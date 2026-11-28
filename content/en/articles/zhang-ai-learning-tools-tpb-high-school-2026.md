@@ -27,7 +27,7 @@ ai_assist:
     agent: Hermes-Agent
 ---
 
-> **Synthesis:** Zhang and An (2026) fitted an extended [[theory-of-planned-behavior|theory of planned behavior]]] model to 513 students in three Hangzhou public high schools, asking what predicts intention to use AI learning tools and three behaviors: seeking AI help, evaluating responses, and applying output. Instrumental attitude led the intention paths, ahead of [[social-norms-ai-use|subjective norms]], perceived behavioral control, and affective attitude; the model explained 57.3% of intention variance. [[anxiety-and-stress|AI anxiety]] was unrelated to intention yet negatively predicted all three behaviors, most strongly applying output. The authors read that split as anxiety acting at enactment rather than during intention formation.
+> **Synthesis:** Zhang and An (2026) fitted an extended [[theory-of-planned-behavior|theory of planned behavior]] model to 513 students in three Hangzhou public high schools, asking what predicts intention to use AI learning tools and three behaviors: seeking AI help, evaluating responses, and applying output. Instrumental attitude led the intention paths, ahead of [[social-norms-ai-use|subjective norms]], perceived behavioral control, and affective attitude; the model explained 57.3% of intention variance. [[anxiety-and-stress|AI anxiety]] was unrelated to intention yet negatively predicted all three behaviors, most strongly applying output. The authors read that split as anxiety acting at enactment rather than during intention formation.
 
 ## Key Findings
 

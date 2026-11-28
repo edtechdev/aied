@@ -1,7 +1,7 @@
 ---
 title: "Libraries"
 created: "2026-11-05T03:32:52-05:00"
-updated: "2026-11-14T08:32:58-05:00"
+updated: "2026-11-28T18:40:00-05:00"
 type: concept
 foundations: [information-and-media-literacy, ai-literacy]
 technology: [generative-ai, llm, recommender-systems-and-learning-paths, knowledge-graph]
@@ -21,7 +21,7 @@ ai_assist:
     agent: hermes-agent
 reviewed_by: [editor]
 connected_concepts: [information-and-media-literacy, librarians, ai-literacy, digital-divide, governance, generative-ai, higher-ed]
-connected_articles: [ayinde-ai-academic-libraries-systematic-review-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026]
+connected_articles: [kolawole-ai-library-employment-competencies-review-2026, ogungbo-ai-library-services-integrative-review-2026, ayinde-ai-academic-libraries-systematic-review-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026]
 ---
 
 > **Libraries** — the institutions that provide access to the scholarly and public record, and the operational systems behind that access: catalogues and discovery layers, reference and research services, collections, and the instruction programs that sit on top. In [[ai-education|AI in education]] they matter twice over: as a setting where [[generative-ai|generative AI]] is being deployed in live services, and as the institution that carries [[information-and-media-literacy|information-literacy]] instruction while its own search layer is rebuilt underneath it.
@@ -45,6 +45,8 @@ A [[meta-analysis-systematic-review|systematic review]] of 29 studies published 
 
 The distribution matters because it describes a library automating the parts of its work that were already transactional — the directional question, the catalogue record, the chat transcript — while the judgment-heavy work remains human. That is consistent with the instructional evidence: an embedded librarian consulted when a recommender was least confident handled mostly source-evaluation questions, not lookup questions ([[ai-assisted-seminar-learning-information-literacy-2026|Huang, 2026]]).
 
+A decade-long integrative review of openly accessible publications traces that movement as a shift from task-specific automation toward conversational assistance and accountable services. [[ogungbo-ai-library-services-integrative-review-2026|Ogungbo (2026)]] reports five tendencies: a widening set of applications, rising expectations of conversational help, stronger demand for AI literacy among staff and users, uneven access across regions and institutions, and growing scrutiny of reliability. The outcome evidence behind those tendencies is thin — most of it rests on a handful of small service evaluations — and the review is integrative, claiming no new database export or citation network.
+
 ## The search layer moves
 
 The library's discovery system is no longer the only route to the record. In a survey of 236 US university students, search engines remained dominant for academic retrieval, but generative AI had become a significant source, with younger and international students more likely to use it and heavy users more satisfied with the answers ([[lund-ai-information-seeking-chatbots-libraries-2026|Lund et al., 2026]]). Behavioral data complicate the [[self-report-measures|self-report]]: at one Chinese university, nine years of loan records covering 3.2 million transactions showed no level or trend change at the January 2023 generative-AI breakpoint, even though a parallel survey of 368 students found substitutive AI use weakly associated with reduced intention to keep using print ([[huang-genai-academic-information-resources-2026|Huang et al., 2026]]). The honest reading is that displacement is real in stated preference and uneven in behavior, which is exactly the kind of gap a library is positioned to measure and a course is not.
@@ -54,6 +56,8 @@ The library's discovery system is no longer the only route to the record. In a s
 Libraries carry AI instruction before they have a [[curriculum-design|curriculum]] for it. A systematic review of 32 studies found integration running through LibGuides, tutorials, workshops and revised modules, with 30 of the 32 studies published in 2024 or 2025 and 11 from the United States ([[mirza-arif-ai-literacy-information-literacy-review-2026|Mirza and Arif, 2026]]). A scientometric map of 1,669 publications in the same period shows the field's center of gravity in a small set of library journals, with the *Journal of Academic Librarianship* both the most productive outlet and the central node of the journal co-citation network ([[jabeen-lux-ai-information-literacy-scientometric-2026|Jabeen and Lux, 2026]]). Neither map shows practice changing; both show a literature growing faster than the evidence of effect.
 
 Staff capacity is the recurring constraint in the survey work: 412 academic librarians across 38 Nigerian institutions were studied for their [[student-engagement|student engagement]] strategies in information literacy and AI instruction, and staff development recurs across reviews as the intervention libraries ask for ([[dada-librarians-information-literacy-ai-nigeria-2026|Dada, 2026]]). The operational question is not whether to train staff but whether the training is tied to a service the library has decided to run.
+
+Staffing is where the reviews disagree with the displacement narrative. [[kolawole-ai-library-employment-competencies-review-2026|Kolawole and Osuagwu (2026)]] ran a PRISMA search that narrowed 1,684 records to 42 studies and found role transformation rather than replacement: dedicated AI librarian posts, AI duties absorbed into reference, instruction, metadata and management work, and five recurring competency clusters led by AI and data literacy and critical evaluation of machine output. Their training finding is the practical one — the literature expects reskilling while reporting little structured support for it.
 
 ## Public access as an AI question
 

@@ -1,7 +1,7 @@
 ---
 title: "What Competencies Do Faculty Need in Regard to AI?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-11-20T08:06:12-05:00"
+updated: "2026-11-28T19:00:00-05:00"
 type: faq
 connected_faqs: [faculty-development-ai, ai-save-instructor-time, top-10-findings-ai-education-instructors]
 connected_podcasts: [orchestrators-not-sages]
@@ -19,6 +19,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-11-12"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: drafting
+    date: "2026-11-28"
     agent: hermes-agent
 ---
 
@@ -61,7 +65,7 @@ A survey can even be predicted too well. [[moreira-choez-explainable-ml-faculty-
 
 Teacher [[agentic-ai|multi-agent]] workflow research adds a second reason to test rather than ask: systems thinking, pedagogical beliefs and [[self-efficacy|self-efficacy]] interact in AI integration, so the same session lands differently on two faculty members with the same subject background. That argues for differentiated programming, and against the one-size-fits-all tool workshop that most institutions run.
 
-The cheap version of performance assessment is a task, not an instrument. Ask each participant to bring one assignment, revise it with the model during the session, and then defend the revision to a colleague: what changed, what it now assesses, what the student can no longer be graded on. That takes twenty minutes and tells you more than any end-of-day rating scale.
+The cheap version of performance assessment is a task, not an instrument. Ask each participant to bring one assignment, revise it with the model during the session, and then defend the revision to a colleague: what changed, what it now assesses, what the student can no longer be graded on. That takes twenty minutes and tells you more than any end-of-day rating scale. A comparison variant tests the same thing with a sharper contrast: ask participants to plan a lesson, have the model draft the same lesson, then account for what they kept, changed or rejected. [[yip-preservice-lesson-planning-genai-judgement-2026|Yip and colleagues (2027)]] ran that sequence with 18 pre-service teachers and found three stable patterns — teacher-centered traditionalists, selective collaborators and emerging strategists — that tracked prior experience and beliefs about whose responsibility a lesson is rather than prompt fluency. Two limits matter if you adopt it: the task produces evidence of evaluative reasoning but no shared standard for judging it, and it is a research interview protocol, not a validated instrument.
 
 ## Expect the weak spot to be integration
 

@@ -1,7 +1,7 @@
 ---
 title: Theory of Planned Behavior
 created: "2026-11-28T14:35:00-05:00"
-updated: "2026-11-28T14:35:00-05:00"
+updated: "2026-11-28T18:20:00-05:00"
 type: concept
 foundations: [academic-integrity]
 technology: [generative-ai]
@@ -9,7 +9,7 @@ audience: [instructors, administrators, researchers]
 level: [higher ed, secondary]
 confidence: high
 connected_concepts: [technology-acceptance-model, motivation, academic-integrity, ai-misuse-learning-harm, self-efficacy, social-norms-ai-use, trust, student-ai-interaction, psychology-education, anxiety-and-stress]
-connected_articles: [zhang-ai-learning-tools-tpb-high-school-2026, liu-genai-truthful-declaration-tpb-deterrence-2026, genai-learning-procrastination-planned-behavior-2026, gonsalves-student-non-compliance-ai-declarations-2025, intentions-academic-misconduct-gait-2026, genai-chatgpt-adoption-ethics-students-2026, sheridan-teaching-academics-genai-plans-2026, xiong-teachers-ai-attitudes-chinese-higher-ed-2026, capability-decision-model-teacher-readiness-2026, feng-ai-literacy-psychological-dimensions-2026]
+connected_articles: [gomargana-tpb-ethical-genai-use-indonesia-2026, zhang-ai-learning-tools-tpb-high-school-2026, liu-genai-truthful-declaration-tpb-deterrence-2026, genai-learning-procrastination-planned-behavior-2026, gonsalves-student-non-compliance-ai-declarations-2025, intentions-academic-misconduct-gait-2026, genai-chatgpt-adoption-ethics-students-2026, sheridan-teaching-academics-genai-plans-2026, xiong-teachers-ai-attitudes-chinese-higher-ed-2026, capability-decision-model-teacher-readiness-2026, feng-ai-literacy-psychological-dimensions-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -41,6 +41,9 @@ The theory of planned behavior answers that question with three beliefs and one 
 **Subjective norm** is what the person believes others expect, and for school-age students the expectation that travels furthest is often an adult's. In [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang's (2026) survey of high school students]], what teachers, parents and peers expected predicted intention more strongly than students' confidence in their own skill. A staffroom that is silent about AI, or a parent who treats it as cheating, is therefore doing normative work whether or not the school has a policy.
 
 **Perceived behavioral control** is the belief that one could perform the behavior — not the skill itself, but the sense of having the skill and the latitude to use it. [[gonsalves-student-non-compliance-ai-declarations-2025|Gonsalves and colleagues (2025)]] describe non-declaration as largely deliberate rather than ignorant, driven by fear of consequences and by doubt that declaring would be handled fairly. Students who believe they cannot disclose safely will not disclose, whatever they think of honesty in the abstract.
+
+The ordering is not fixed. A survey of 560 Indonesian university students who already used generative AI, by [[gomargana-tpb-ethical-genai-use-indonesia-2026|Gomargana and colleagues (2026)]], put perceived behavioral control ahead of attitude, left subjective norms with no significant unique association once both were in the model, and found ethical concern trimming intention only slightly. Where students have the tool and feel competent with it, capability carries the model; in school settings where an adult controls access and permission, the normative path widens. The lever a teacher can move is therefore often the one that decides who is allowed to act.
+
 
 ## When intention and behavior come apart
 
