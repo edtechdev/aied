@@ -1,7 +1,7 @@
 ---
 title: Help-Seeking
 created: "2026-08-06T10:20:04-04:00"
-updated: "2026-11-28T19:35:00-05:00"
+updated: "2026-11-28T20:05:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [help-seeking, metacognition, scaffolding, self-regulated-learning]
@@ -138,3 +138,5 @@ In fully online [[english-education|composition]], availability of the tool is n
 Help-seeking is usually studied as a decision — a judgment about whether asking is worth the cost. A 2026 PLS-SEM study of 392 engineering students and educators in the Philippines suggests that, once [[generative-ai|generative AI]] is embedded, the decision has largely been made already: **habit predicted the displacement of human help-seeking at β = 0.711**, while [[technology-acceptance-model|behavioral intention]] predicted it at β = 0.039, a path statistically indistinguishable from zero. Half the GenAI users in that sample (49.6%) reported asking a person for help less often, and only 15.8% named a human as their first resource when stuck, against 30.4% who named a tool.
 
 Two implications follow for how help-seeking is scaffolded. First, interventions aimed at attitudes or at making asking more attractive compete with a routine that is already automatic — they need to target the routine, not the belief. Second, the one construct that *reduced* displacement was concern about [[academic-integrity|academic integrity]] (β = −0.329), which suggests that preserving human consultation is more plausibly achieved through required interpersonal checkpoints — peer review, oral defense, supervised lab help — than through messaging.([[habit-over-intention-genai-help-seeking-engineering-2026|Pao et al., 2026]])
+
+That survey measures the habit; interviews can say how it forms. [[traberg-help-becomes-habit-genai-reliance-2026|Traberg and colleagues (2026)]] describe a loop across 15 Norwegian students: academic friction makes the tool attractive, repeated useful assistance lowers the deliberation before the next use, and recurrent AI-assisted practice changes how working alone feels. Their themes of drawing lines and protecting the thinking self show students resisting the loop themselves, which places the practical lever at availability during difficult work rather than at intention.

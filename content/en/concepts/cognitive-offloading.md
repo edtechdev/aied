@@ -1,7 +1,7 @@
 ---
 title: Cognitive Offloading
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-28T18:40:00-05:00"
+updated: "2026-11-28T20:05:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -219,6 +219,8 @@ Profile-level evidence sharpens that distinction: among 530 medical undergraduat
 [[hosseini-critical-ai-engagement-framework-2026|Hosseini et al. (2026)]] separate cognitive offloading, delegating effort, from epistemic offloading, delegating the formation, interpretation or justification of a claim; in their account accountability cannot be delegated even when the epistemic work is.
 
 The distinction that keeps the question answerable is task-level, and [[le-cognitive-offloading-competence-assessment-2026|Le (2026)]] sets it out as three separate judgments that assessment practice tends to collapse: whether the product may be accepted, what the task gave the learner a chance to practice, and what may be inferred about the learner's competence. A fluent output settles none of the others. Because the paper is a conceptual synthesis with no participant data, its contribution is the decision aid it proposes — a way to allocate what the tool does and what the learner must do — rather than evidence that any allocation works.
+
+Reliance also has a process, not only a level. In interviews with 15 Norwegian university students, [[traberg-help-becomes-habit-genai-reliance-2026|Traberg and colleagues (2026)]] found that situational help became recurrent without a decision to depend on the tool: friction triggered use, accumulated usefulness lowered deliberation, and AI-assisted practice changed the felt cost of independent work. Their participants drew their own boundaries and described protecting a thinking self, which means a course can support the same move by controlling when the tool is reachable rather than by asking for restraint.
 
 ## Common Misconceptions
 
