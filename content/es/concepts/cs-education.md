@@ -2,7 +2,7 @@
 connected_resources: [liascript, code-viva]
 title: Enseñanza de la informática
 created: "2026-09-28T19:11:56-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-11-28T10:30:00-05:00"
 type: concept
 foundations: [ai-literacy, computational-thinking]
 technology: [generative-ai, llm, prompt-engineering]
@@ -11,7 +11,7 @@ discipline: [stem education, cs education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/cs-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-26T10:35:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -140,6 +140,8 @@ Como la programación es donde la asistencia de la IA es más potente, es tambi�
 La educación en ciencias de la computación se conecta con [[computational-thinking|el pensamiento computacional]], [[stem-education|la educación STEM]], [[automated-assessment|la calificación automatizada]], [[prompt-engineering|la ingeniería de prompts]], [[ai-literacy|la alfabetización en IA]], [[agentic-ai|la IA agéntica]], [[curriculum-design|el diseño curricular]], [[human-ai-collaboration|la colaboración humano-IA]], [[higher-ed|la educación superior]], [[k-12|K-12]] y [[professional-training|la formación profesional]]. Su vecino aplicado más cercano es [[information-technology|la tecnología de la información]]: la educación en informática toma como objeto el programa y el algoritmo, mientras que la educación en TI toma el sistema organizacional desplegado y el juicio del profesional sobre él, y por eso los dos campos debaten daños distintos de la IA (si la generación de código erosiona la habilidad de programación frente a si la resolución de problemas con IA erosiona la habilidad diagnóstica) y piden cosas distintas a sus egresados (si pueden construir un sistema frente a si pueden gobernar los sistemas que administran). Es el dominio donde las herramientas de [[ai-education|IA en educación]] se usan y se construyen a la vez, lo que lo convierte en un banco de pruebas para la [[intelligent-tutoring|tutoría inteligente]], la [[educational-robotics|robótica educativa]], el [[collaborative-learning|aprendizaje colaborativo]], el [[game-based-learning|aprendizaje basado en juegos]] y los riesgos de la [[cognitive-offloading|dependencia excesiva]].
 
 **Una síntesis de 72 estudios y el marco VIE.** [[kumar-genai-computing-education-systematic-review-2026|Kumar, Wongsirichot y Nanthaamornphong (2026)]] revisaron la literatura empírica sobre IA generativa en la educación en informática y programación (de enero de 2022 a abril de 2026, 72 estudios, 33 sedes) y ponen en primer plano exactamente el rasgo estructural que hace distintiva a la disciplina. La IA genera el propio artefacto evaluable, de modo que usar la herramienta, aprender la habilidad y ser evaluado se colapsan en una sola pulsación. Su síntesis de 14 temas encuentra que el efecto más replicado del campo, las ganancias de eficiencia y finalización a corto plazo (36 estudios), es también el más engañoso: esas ganancias no se [[transfer-of-learning|transfieren]] al desempeño sin ayuda (21 estudios), y el [[prior-knowledge|conocimiento previo]] modera si la asistencia se convierte en habilidad duradera o en muleta. La investigación sobre [[ai-detection|detección]] es escasa (3 estudios), mientras que el rediseño de cursos está comparativamente bien evidenciado (25 estudios), y la revisión consolida sus 72 estudios en tres requisitos de diseño interdependientes: verificación, implementación y equidad. Cada uno trata el compromiso crítico con la producción de la IA como un componente calificado y observable del trabajo del estudiante y no como una aspiración dejada a su discreción ([[scaffolding|andamiaje]], [[assessment-validity|validez de la evaluación]]).
+
+- **La orientación institucional sobre el código está casi vacía.** En 27 instituciones canadienses, [[ho-silent-on-code-genai-guidance-polytechnics-2026|Ho et al. (2026)]] encontraron que 12 mencionan el código, casi siempre como un tipo de producto entre muchos, y ninguna nombra un asistente de programación, establece convenciones de atribución del código ni ofrece orientación de evaluación específica para la programación.
 
 ## Implicaciones para el profesorado de informática
 

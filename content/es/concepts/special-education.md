@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: Educación especial
 created: "2026-09-28T19:11:16-04:00"
-updated: "2026-11-15T10:14:32-05:00"
+updated: "2026-11-28T10:30:00-05:00"
 type: concept
 foundations: [ai-education]
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
@@ -10,7 +10,7 @@ connected_faqs: [ai-disabled-neurodivergent-learners]
 level: [special education, k 12, higher ed]
 confidence: high
 translation_of: concepts/special-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-27T09:55:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -19,7 +19,7 @@ ai_assist:
     date: "2026-09-28"
     agent: hermes-agent
 connected_concepts: [differential-effects-across-learner-groups, inclusive-learning, equity-in-ai-education, neurodiversity, universal-design-for-learning, learning-design, student-experience, ai-literacy, k-12, higher-ed, cs-education, generative-ai, discipline-specific-aied]
-connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026]
+connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -48,6 +48,8 @@ La educación especial es un ámbito en el que la capacidad de personalización 
 
 **La IA para la dislexia en la detección, el apoyo y el aprendizaje personalizado.** Una [[meta-analysis-systematic-review|revisión sistemática]] interdisciplinar de 2026 (Dabaghi, D'Urso y Sciarrone, guiada por PRISMA, 2018–2024, n=72) mapea cómo la IA apoya al estudiantado con dislexia en la educación, y encuentra que la IA se usa para la detección, el apoyo asistencial y el aprendizaje personalizado, pero con estas líneas evolucionando en paralelo en lugar de de forma integrada, impulsadas más por la oportunidad tecnológica que por una teoría educativa consolidada. Las herramientas de ayuda educativa basadas en aprendizaje automático se reparten en cinco áreas (aplicaciones específicas, implicación, personalización, recomendación y apoyo genérico), pero enfatizan el rendimiento técnico y la precisión de clasificación y pasan por alto la validez ecológica y el despliegue práctico en el aula. La investigación sobre detección (EEG, seguimiento ocular, modelos de aprendizaje automático) prioriza la intervención temprana y muestra potencial diagnóstico, pero a menudo requiere equipos especializados y entornos controlados, lo que limita su escalabilidad y accesibilidad en contextos escolares típicos. Entre los retos abiertos están la validación experimental limitada, la escalabilidad, las preocupaciones de [[ethics|ética]] y privacidad con datos sensibles del estudiantado, el apoyo y la formación limitados del profesorado, y las barreras lingüísticas y culturales (la mayoría de la investigación se dirige a poblaciones anglófonas).
 
+**Un mapa de seis décadas del campo.** Un análisis bibliométrico de 977 publicaciones indexadas en Scopus entre 1964 y 2024 encontró que la producción se aceleró bruscamente después de 2010, concentrada en Estados Unidos (12,4%) y China (9,0%), con conglomerados orientados a la tecnología más densos que los centrados en la pedagogía ([[nzeyimana-ai-special-education-bibliometric-2026|Nzeyimana y Hussein, 2026]]).
+
 **La delegación cognitiva en estudiantes con dificultades de aprendizaje (SWLD).** [[seung-basham-cognitive-offloading-swld-2026|Seung y Basham (2026)]], una revisión conceptual en una serie especial de *Learning Disability Quarterly* sobre IA para estudiantes con dificultades de aprendizaje, reformulan el uso de la [[generative-ai|IA generativa]] para las SWLD a través de la lente de la [[cognitive-offloading|delegación cognitiva]]. Sostienen que la IA generativa puede ser una **ayuda compensatoria o un atajo** según cómo interactúen las decisiones de delegación con los perfiles cognitivos y [[motivation|motivacionales]] de las SWLD (dificultades de función ejecutiva y memoria de trabajo, mayor carga cognitiva, metas de rendimiento que evitan el esfuerzo, menor autoeficacia académica y expectativas infladas hacia la IA generativa) y con el diseño instruccional. Para la lectura y la escritura, la IA generativa puede andamiar el acceso (nivelación de texto, resumen, salidas [[multimodal|multimodales]], planificación, redacción, retroalimentación de revisión) a la vez que preserva una [[student-engagement|implicación]] de orden superior, pero una delegación excesiva corre el riesgo de saltarse los procesos de comprensión, planificación y monitorización que ya son frágiles en este estudiantado, fomentando una «pereza [[metacognition|metacognitiva]]» y agravando las dificultades de alfabetización en todos los dominios. El artículo sitúa las **[[guardrails|barreras de protección]] instruccionales** como el factor moderador clave y recomienda [[teacher-role|enseñar]] a delegar de forma estratégica, construir una [[ai-literacy|alfabetización en IA]] para calibrar la confianza en las herramientas, secuenciar experiencias de dominio para construir la [[self-efficacy|autoeficacia]] y alinear las tareas y la evaluación con metas de IEP que priorizan el desarrollo de habilidades por encima de la sustitución. Esto extiende la evidencia sobre educación especial a la dimensión de equidad de la delegación: la misma herramienta que rebaja las barreras de acceso puede, si no se protege, sustituir la práctica que las SWLD más necesitan.
 **El contenido de intervención generado por IA necesita controles previos a la generación, no solo revisión.** [[adapted-stories-social-story-intervention-2026|Enkhjargal et al. (2026)]] encontraron que quienes ejercen la práctica valoraron la herramienta codiseñada de Historias Sociales como muy usable (SUS 86,8), pero señalaron que sus imágenes eran genéricamente occidentales y que su rastreador de conducta no encajaba con el juicio clínico vinculado a las metas, restricciones que habrían fijado antes de la generación.
 
@@ -63,6 +65,8 @@ La educación especial es un ámbito en el que la capacidad de personalización 
 - **Use la IA para cerrar (y no ampliar) las brechas de rendimiento.** [[adhd-video-segmentation-computing-education|Los vídeos segmentados por IA]] eliminaron la brecha de rendimiento del TDAH: despliegue IA adaptativa donde la evidencia muestre que iguala los resultados, no donde solo automatiza.
 - **Centre el diseño corporeizado liderado por la discapacidad.** [[embodied-string-learning-blindness-low-vision-musicians|La investigación con músicos ciegos y con baja visión]] muestra que las estrategias no visuales lideradas por la discapacidad superan a las interfaces visuales por defecto: construya y adapte la IA con la experiencia del estudiantado con discapacidad.
 - **Protéjase contra la marginación epistémica.** [[genai-minoritized-knowledges-disability|Las perspectivas críticas]] advierten de que unos datos de entrenamiento centrados en Occidente pueden marginar el conocimiento centrado en la discapacidad: audite el contenido y las herramientas de IA en busca de justicia epistémica junto con la [[equity-in-ai-education|equidad en la educación con IA]].
+
+[[randolph-ai-special-education-replication-2026|Randolph et al. (2026)]] repitieron el estudio sobre metas de IEP y encontraron que la ventaja media no se mantenía en un modelo intraparticipante, con una concordancia pobre entre ChatGPT y las valoraciones humanas, lo que advierte contra tratar las metas redactadas por IA como equivalentes a las escritas por personas.
 
 ## Concepciones erróneas
 

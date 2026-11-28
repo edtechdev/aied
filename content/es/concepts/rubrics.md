@@ -1,7 +1,7 @@
 ---
 title: Rúbricas
 created: "2026-11-23T14:15:00-05:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-11-28T10:30:00-05:00"
 type: concept
 foundations: [academic-integrity, critical-thinking]
 pedagogy: [metacognition, self-regulated-learning, scaffolding]
@@ -11,7 +11,7 @@ ethics: [equity-in-ai-education]
 level: [higher ed]
 confidence: high
 translation_of: concepts/rubrics
-source_updated: "2026-11-22T12:23:33-05:00"
+source_updated: "2026-11-27T06:12:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -20,7 +20,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [assessment, assessment-validity, authentic-assessment, automated-assessment, automated-essay-scoring, ai-feedback-quality, formative-assessment, summative-assessment, peer-assessment, self-assessment, evaluative-judgment, feedback, feedback-literacy, process-oriented-assessment, educational-measurement, human-in-the-loop-ai, prompt-engineering, scaffolding, academic-integrity, equity-in-ai-education, cognitive-offloading, curriculum-design, metacognition, teacher-ai-competency, ai-literacy]
-connected_articles: [rubrics-genai-process-based-assessment-2026, zhao-ai-supported-grading-rubric-refinement-2026, deepshikha-ai-grading-rubric-prompt-engineering-2026, harmogen-ai-assessment-rubric-generation, human-ai-collaboration-design-education-rubric-2026, rubric-aware-grading-rec-cbm, cotal-formative-assessment-scoring-2026, olvet-genai-scoring-open-ended-medical-2026, pecuchova-automated-grading-open-ended-genai-2026, corbin-essay-time-genai-2026, ai-generated-feedback-higher-ed, yasar-llms-iterative-pedagogical-design-2026, zhang-teachers-judge-creativity-genai-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, walton-bearman-assessment-judgment-2025, auto-marking-short-answer-science-2026, lasekan-making-learning-visible-genai-assessment-2026, sharma-judgment-visible-genai-assessment-2026, usher-faraon-who-grades-best-2026, nerantzi-traffic-light-assessment-genai-2026, mccorkle-aligned-genai-course-policy-2025]
+connected_articles: [rubrics-genai-process-based-assessment-2026, zhao-ai-supported-grading-rubric-refinement-2026, deepshikha-ai-grading-rubric-prompt-engineering-2026, harmogen-ai-assessment-rubric-generation, human-ai-collaboration-design-education-rubric-2026, rubric-aware-grading-rec-cbm, cotal-formative-assessment-scoring-2026, olvet-genai-scoring-open-ended-medical-2026, pecuchova-automated-grading-open-ended-genai-2026, corbin-essay-time-genai-2026, ai-generated-feedback-higher-ed, yasar-llms-iterative-pedagogical-design-2026, zhang-teachers-judge-creativity-genai-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, walton-bearman-assessment-judgment-2025, auto-marking-short-answer-science-2026, lasekan-making-learning-visible-genai-assessment-2026, sharma-judgment-visible-genai-assessment-2026, usher-faraon-who-grades-best-2026, nerantzi-traffic-light-assessment-genai-2026, mccorkle-aligned-genai-course-policy-2025, estaphan-ai-aware-rubric-transition-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -54,6 +54,8 @@ Ese argumento se ha repetido, con variaciones, en la literatura de investigació
 Tres movimientos de diseño se repiten. El primero es calificar la interacción y no el artefacto. Las dimensiones de proceso de Oviedo y Díaz, los criterios de colaboración del informe Merit y los niveles de semáforo de [[nerantzi-traffic-light-assessment-genai-2026|Nerantzi]] describen lo que la persona estudiante hizo con la herramienta —prompts, revisiones, verificaciones— y no el aspecto del archivo. El segundo es hacer los criterios lo bastante explícitos para que puedan discutirse. [[zhang-teachers-judge-creativity-genai-2026|Zhang y colegas (2026)]] encuestaron a 654 docentes en China y Estados Unidos y encontraron que los criterios de creatividad a nivel de producto inducen a error si no se acompañan de evidencia de proceso sobre lo que aportó la persona estudiante, y que una rúbrica ajustada al peso que da una población puede no transferirse a otra, una advertencia contra tratar una rúbrica como si fuera independiente del contexto. El tercero es implicar a la persona estudiante en los criterios, lo que conecta las rúbricas con la [[self-assessment|autoevaluación]], la [[feedback-literacy|alfabetización en retroalimentación]] y la [[metacognition|metacognición]].
 
 Parte de este trabajo de diseño se hace ahora con modelos. [[harmogen-ai-assessment-rubric-generation|HARMOGEN-R]] genera rúbricas candidatas con modelos mejorados por razonamiento y las compara con una línea base humana en 308 respuestas abiertas de programación. [[deepshikha-ai-grading-rubric-prompt-engineering-2026|Deepshikha y Singh (2026)]] recalificaron 40 informes de laboratorio de ingeniería de posgrado y encontraron que una rúbrica revisada más un prompt sin supuestos movió la concordancia de forma notable. El prompt cuantificó la jerarquía del error y eliminó la inferencia implícita y el crédito parcial compensatorio, lo que coloca la palanca en la redacción de los criterios y no en la capacidad del modelo. La implicación práctica es que la elaboración de rúbricas se ha convertido en una tarea de [[prompt-engineering|ingeniería de prompts]]: la rúbrica es una especificación que lee el modelo, y las celdas vagas producen una calificación vaga.
+
+Un estudio cualitativo con docentes que pasaban a una rúbrica analítica consciente de la IA informó de una calificación más defendible cuando los criterios nombraban el proceso, la participación y el uso ético de la IA, mientras que el uso encubierto de la IA seguía siendo indetectable ([[estaphan-ai-aware-rubric-transition-2026|Estaphan et al. (2026)]]).
 
 ## Rúbricas y calificación automatizada
 

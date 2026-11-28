@@ -1,7 +1,7 @@
 ---
 title: "¿Cómo evito que el estudiantado dependa en exceso de la IA?"
 created: "2026-09-22T18:57:28-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-11-28T10:30:00-05:00"
 connected_faqs: [study-with-ai, verify-ai-output, asynchronous-online-courses-ai, ai-disabled-neurodivergent-learners]
 weight: 80
 type: faq
@@ -12,7 +12,7 @@ ethics: [trust-calibration]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers]
 level: [higher ed, secondary, k 12]
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-11-27T18:15:00-05:00"
 translation_of: faqs/reducing-over-reliance
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
@@ -132,6 +132,16 @@ La retroalimentación que se dirige a una creencia estable funciona antes de que
 [[lodge-loble-cognitive-offloading-2026|Lodge y Loble (2026)]] recomiendan consignas metacognitivas integradas que hagan a los aprendices detenerse, reflexionar y evaluar su comprensión mientras trabajan, junto con la Instrucción para la Reducción de Carga, que gestiona la carga cognitiva a la vez que permite una independencia progresiva. Una predicción de un minuto antes de una unidad difícil, escrita y comparada después, encaja en esa ventana y no cuesta nada de corregir.
 
 La redacción de la consigna importa menos que su posición. Antes de una unidad, pregunte qué espera el estudiante que sea difícil y por qué. Durante la unidad, pregunte en qué paso se ha atascado y qué ha intentado. Una reflexión al final del proyecto registra sobre todo lo que ocurrió, y por eso cambia tan poco. Mantenga la predicción en la misma página que el trabajo, para que la comparación al final no cueste ningún archivo.
+
+## ¿Puede el estudiantado aprender a reconocerlo?
+
+Sí, con una advertencia que importa para la planificación. El estudiantado puede aprender a notar cuándo una herramienta está pensando en su lugar, pero la habilidad proviene de la práctica de juzgar los resultados contra un estándar, no de usar más la herramienta. Un estudiante al que nunca se le han dado criterios sobre qué es una buena respuesta no tiene nada con lo que comparar la respuesta del modelo. [[yu-verification-without-criteria-2026|Yu y sus colegas (2026)]] llaman al resultado verificación sin criterios.
+
+Su revisión de 65 estudios encontró monitorización y evaluación en casi todos los estudios, y ningún estudio que enseñara a quienes aprenden los criterios con los que debería juzgarse una salida de IA. Las intervenciones introducían pausas y explicaciones, lo que puede producir la apariencia de reflexión sin un estándar contra el que reflexionar. La implicación práctica es enunciar los criterios antes de la primera consulta y pedir después al estudiante que los aplique a la salida.
+
+La evidencia sobre la formación es prometedora e indirecta. [[ai-literacy-evidence|Las intervenciones de alfabetización en IA]] producen ganancias mayores cuando se sitúan dentro de una tarea disciplinar y se repiten más de una vez, y el continuo de cinco etapas es práctico y no está validado. [[suazo-cognitive-offloading-critical-autonomy-review-2026|Suazo y sus colegas (2026)]] encontraron que el diseño de la pedagogía y de la evaluación media el resultado más que la tecnología. Ningún estudio de este conjunto comprueba si el estudiantado traslada ese reconocimiento a una tarea sin ayuda semanas después. Trátelo como una rutina enseñable con una apuesta medible: una frase de criterios antes de la consulta, una comprobación después de la salida y una comparación sin ayuda para ver si la brecha se estrecha.
+
+La versión de esa rutina dirigida al estudiantado está en [[study-with-ai]].
 
 ## Espere que el riesgo se concentre
 

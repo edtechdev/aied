@@ -1,7 +1,7 @@
 ---
 title: Política educativa sobre IA
 created: "2026-09-28T18:22:10-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-11-28T10:30:00-05:00"
 type: concept
 foundations: [academic-integrity, educational-development]
 ethics: [equity-in-ai-education, ethics]
@@ -12,7 +12,7 @@ confidence: high
 institutions: [governance, regulation]
 connected_resources: [campus-ai-framework, institutional-ai-readiness-pack, campus-ai-development, okstate-ai-oer-case-studies-doers-2026]
 translation_of: concepts/educational-policy-ai
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-26T10:35:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -37,7 +37,7 @@ ai_assist:
     date: "2026-10-04"
     agent: hermes-agent
 connected_concepts: [pedagogical-partnerships, regulation, governance, educational-development, equity-in-ai-education, higher-ed, k-12, academic-integrity, ethics, teacher-ai-competency, framing-ai-use-for-students, summative-assessment, chemistry-education, biology-education, stakeholders, student-support-and-success]
-connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, hashem-cheating-habitus-ai-governance-discourse-2026, gillette-partnership-ethics-genai-higher-education-2026, generative-ai-governance-education-scoping-review-2026, sessional-academics-contract-cheating-digital-misconduct-2026, tench-ai-policy-isnt-a-playbook-2026, gai-advocacy-practice-art-education-2026, nash-preservice-teachers-classroom-ai-policies-2026, human-in-the-loop-ai-scoring-national-assessment-2026, mccorkle-aligned-genai-course-policy-2025, chirikov-regulate-ai-syllabi-2026, chirikov-ai-grade-inflation-2026, crompton-governing-genai-higher-ed-delphi-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, wright-transcription-not-generation-2026, baroudi-anticipatory-governance-ai-higher-ed-2026, institutional-ai-policy-health-informatics-2026, credential-cognitive-stewardship-ai-assessment, adarkwah-genai-unesco-policy-2026, genai-policies-higher-ed-computing, institutional-change-framework-ai, ai-assessment-scale-reform, stanford-evidence-base-ai-k12-2026, ai-uk-higher-education-policy-2026, policy-deficit-ai-sel-2026, agarwal-ethical-values-norms-aied-2026, perrotta-zero-shot-governance-2026, el-salvador-ai-tutoring-selection-claim-2026, watson-rainie-ai-challenge-faculty-survey-2026, li-genai-assessment-language-equity-2026, humble-prompt-injection-ai-grading-red-team-2026, coates-governing-academic-integrity-indicators-2025, genai-use-changing-institutional-policy-physics-2026, genai-pisa-decline-countries-2026, williamson-experimental-futuring-ai-prototyping-governance-2026, pandey-davies-he-governance-administrative-ai-2026, chan-ai-policy-gap-2026, jiang-faculty-development-japan-2027, making-ai-work-for-students-ofs-2026]
+connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, hashem-cheating-habitus-ai-governance-discourse-2026, gillette-partnership-ethics-genai-higher-education-2026, generative-ai-governance-education-scoping-review-2026, sessional-academics-contract-cheating-digital-misconduct-2026, tench-ai-policy-isnt-a-playbook-2026, gai-advocacy-practice-art-education-2026, nash-preservice-teachers-classroom-ai-policies-2026, human-in-the-loop-ai-scoring-national-assessment-2026, mccorkle-aligned-genai-course-policy-2025, chirikov-regulate-ai-syllabi-2026, chirikov-ai-grade-inflation-2026, crompton-governing-genai-higher-ed-delphi-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, wright-transcription-not-generation-2026, baroudi-anticipatory-governance-ai-higher-ed-2026, institutional-ai-policy-health-informatics-2026, credential-cognitive-stewardship-ai-assessment, adarkwah-genai-unesco-policy-2026, genai-policies-higher-ed-computing, institutional-change-framework-ai, ai-assessment-scale-reform, stanford-evidence-base-ai-k12-2026, ai-uk-higher-education-policy-2026, policy-deficit-ai-sel-2026, agarwal-ethical-values-norms-aied-2026, perrotta-zero-shot-governance-2026, el-salvador-ai-tutoring-selection-claim-2026, watson-rainie-ai-challenge-faculty-survey-2026, li-genai-assessment-language-equity-2026, humble-prompt-injection-ai-grading-red-team-2026, coates-governing-academic-integrity-indicators-2025, genai-use-changing-institutional-policy-physics-2026, genai-pisa-decline-countries-2026, williamson-experimental-futuring-ai-prototyping-governance-2026, pandey-davies-he-governance-administrative-ai-2026, chan-ai-policy-gap-2026, jiang-faculty-development-japan-2027, making-ai-work-for-students-ofs-2026, yarwood-assessment-policy-power-cda-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -107,6 +107,8 @@ El lado del estudiantado en la regulación por tareas está igualmente moldeado 
 
 **La brecha entre frontera y evidencia en la política de evaluación.** Una auditoría de 30 universidades sobre orientaciones públicas de evaluación con [[generative-ai|IA generativa]] ([[credential-cognitive-stewardship-ai-assessment|Yao 2026]]) encuentra que las políticas institucionales son mejores *clasificando* el uso de IA que explicando qué evidencia de aprendizaje sigue siendo válida en cada clase: la puntuación media de la frontera de delegación (2,47/4) superó la puntuación media del estándar de evidencia (1,89/4), las salvaguardas eran escasas (2,75 de 8) y la orientación era más clara para la sustitución del producto final. El marco de la *custodia cognitiva* (cognitive stewardship) sostiene que las políticas deben hacer visible la lógica de certificación —qué pueden delegar quienes aprenden, qué deben demostrar aún y cómo protegen las instituciones una evidencia justa— en lugar de limitarse a vigilar el uso de IA.
 
+**La IA queda al margen de la política de evaluación.** [[yarwood-assessment-policy-power-cda-2026|Yarwood (2026)]] lee la política de [[assessment|evaluación]] de cinco universidades del Reino Unido y encuentra que el lenguaje específico sobre IA está en gran medida ausente de los documentos centrales. Cuando aparece, se sitúa en orientaciones complementarias y se enmarca en la detección de conductas indebidas más que en el uso formativo, una posición marginal que la autora trata como un hallazgo en sí mismo. La implicación para la [[educational-policy-ai|política]] es que reposicionar la IA como herramienta [[formative-assessment|formativa]] exige que la autoridad y la rendición de cuentas se muevan juntas. Delegar las decisiones sobre IA en el profesorado individual sin marcos que las acompañen lo deja gobernándose a sí mismo a partir de la orientación local que pueda encontrar.
+
 En 36 universidades australianas, 11 finlandesas y 8 de Hong Kong, las orientaciones sobre evaluación con IA generativa eran casi universales, mientras que las políticas de calificación guardaban silencio sobre cómo se representa el logro ([[nieminen-grading-assessment-reform-2026|Nieminen et al. (2026)]]).
 
 **La forma de la política no predice la práctica.** [[villanueva-ai-vulnerability-assessment-audit-2026|Villanueva (2026)]] encontró instituciones con mandato, marco y orientación repartidas por todo el rango de exposición de 53.915 ítems de evaluación australianos, así que una política central prescriptiva no acompañaba a una evaluación menos vulnerable a la IA.
@@ -159,6 +161,8 @@ Una [[meta-analysis-systematic-review|revisión sistemática]] de 65 artículos 
 El mismo déficit tiene un lado de demanda. [[gillette-partnership-ethics-genai-higher-education-2026|Gillette et al. (2026)]] aportan evidencia del lado de la demanda desde una facultad sueca de ciencias sociales: el 31% de las personas participantes en la encuesta y en los grupos focales plantearon la ética sin que se les preguntara, la mayoría quería más orientación institucional, y las consecuencias ambientales de la IA generativa estaban ausentes por completo de los documentos de política.
 
 Los financiadores forman una capa de política propia: de 46 organismos con orientación sobre IA, 12 vincularon reglas específicamente a la financiación, y ninguno de esos instrumentos de financiación recogía las disposiciones de gobernanza que declaraban sus políticas generales ([[chan-ai-policy-gap-2026|Chan, 2026]]).
+
+- **Las estrategias nacionales se comprometen con el procedimiento, no con el cultivo.** [[navarro-rubio-national-ai-strategies-critical-literacy-2026|Navarro-Rubio y Rumayor (2026)]] codificaron 43 estrategias nacionales de IA y encontraron una reflexividad del 25,2% de su máximo posible frente a un 9,6% en cultivo, con la creatividad puntuando en 1 o menos sobre 3 en el 95% de los documentos.
 
 ## Implicaciones para la práctica
 

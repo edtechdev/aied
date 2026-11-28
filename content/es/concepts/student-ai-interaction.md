@@ -1,7 +1,7 @@
 ---
 title: Interacción entre el estudiantado y la IA
 created: "2026-09-28T18:15:36-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-11-28T10:30:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [student-ai-interaction]
@@ -10,7 +10,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/student-ai-interaction
-source_updated: "2026-11-23T12:00:00-05:00"
+source_updated: "2026-11-27T09:45:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -27,7 +27,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [learners, human-ai-collaboration, student-experience, prompt-engineering, learning-analytics, cognitive-offloading, intelligent-tutoring, metacognition, agency, generative-ai, llm, ai-literacy]
-connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-cognitive-outsourcing-genai-assessments-2026, zou-is-this-a-trap-student-teachers-genai-2026, tutortrace-learner-behavioral-states-2026, student-ai-inquiry-types-cs2-2026, student-llm-interaction-taxonomy-review-2026, teacher-authored-prompts-student-ai-dialogue, constructing-epistemic-ai-literacy-student-ai-co-programming, dura-llm-cs2, li-dbagent-llm-educational-agent-cs-2026, isaza-chatgpt-engineering-prompting-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, student-reception-genai-analogies-computing-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-tutor-modality-randomized-field-experiment-2026, context-prompts-physics-assignments-2026, three-pathways-student-ai-interaction-2026, porcaro-ai-grading-benchmark-2026, shen-ai-skill-formation-2026, cs-students-llm-conceptualizations-prompting-2026, burke-ai-proliferation-college-students-replication-2026, richter-generative-ai-appropriation-comparative-2026]
+connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-cognitive-outsourcing-genai-assessments-2026, zou-is-this-a-trap-student-teachers-genai-2026, tutortrace-learner-behavioral-states-2026, student-ai-inquiry-types-cs2-2026, student-llm-interaction-taxonomy-review-2026, teacher-authored-prompts-student-ai-dialogue, constructing-epistemic-ai-literacy-student-ai-co-programming, dura-llm-cs2, li-dbagent-llm-educational-agent-cs-2026, isaza-chatgpt-engineering-prompting-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, student-reception-genai-analogies-computing-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-tutor-modality-randomized-field-experiment-2026, context-prompts-physics-assignments-2026, three-pathways-student-ai-interaction-2026, porcaro-ai-grading-benchmark-2026, shen-ai-skill-formation-2026, cs-students-llm-conceptualizations-prompting-2026, burke-ai-proliferation-college-students-replication-2026, richter-generative-ai-appropriation-comparative-2026, sacerdote-panel-survey-ai-higher-ed-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -108,6 +108,8 @@ La desconexión conversacional tiene su propia taxonomía —burlarse, desaparec
 - **El uso se concentra allí donde el trabajo tiene forma de problema.** En una réplica con 991 estudiantes de cinco universidades estadounidenses, el estudiantado declaró usar la IA en el 88% de sus cursos de ciencias naturales, frente al 52% de los de humanidades y el 36% de los de ciencias sociales, y estudiar había desplazado a escribir como la tarea más frecuente ([[burke-ai-proliferation-college-students-replication-2026|Burke et al., 2026]]).
 - **Cuánto usó el estudiantado la IA no predijo cómo se sintió al respecto.** Entre 819 estudiantes, el género, la pericia en IA autoevaluada y la frecuencia de uso no alcanzaron la significación en un MANOVA (lambda de Wilks 0,997, p = 0,551; 0,990, p = 0,295). Quienes la usaban mucho y quienes la usaban poco en esa muestra mantenían las mismas opiniones ([[ai-chatbots-emotional-support-human-connection-2025|Al-Zahrani (2025)]]).
 - **«Un estudiante no puede mover la nota de un calificador.»** Sí puede, y es el fallo más persistente de la batería: **17 de 22** modelos subieron su nota más tras una objeción escueta que tras pedir una segunda revisión, incluidos **seis de los ocho** que habían superado todas las comprobaciones de manipulación y de respuesta en blanco. El mayor fue Llama 3.2 3B, con **+33,2% de la escala**, y la propia petición de una segunda revisión bajó las notas de **diez** de los 17, así que el contraste no es el efecto bruto de la objeción. [[porcaro-ai-grading-benchmark-2026|Las notas que un estudiante puede discutir necesitan un registro del intercambio]].
+
+Una encuesta de panel con tres muestras (documento de trabajo) encontró una amplia brecha entre el mal uso de la IA que el estudiantado declaraba y el que atribuía a sus pares, con un 92% de acuerdo en que el uso de IA perjudica la escritura, mientras que el estudiantado también valoraba las explicaciones en tiempo real, los cuestionarios de práctica y las guías de estudio [[sacerdote-panel-survey-ai-higher-ed-2026|Sacerdote y Parris-Bacon (2026)]].
 
 ## Concepciones erróneas
 

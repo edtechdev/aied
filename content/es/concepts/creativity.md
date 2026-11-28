@@ -1,7 +1,7 @@
 ---
 title: Creatividad
 created: "2026-09-28T18:23:55-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-11-28T10:30:00-05:00"
 type: concept
 foundations: [critical-thinking, design-thinking]
 pedagogy: [constructivist, problem-solving]
@@ -10,7 +10,7 @@ audience: [learners]
 confidence: high
 discipline: [cs education, math education, writing education]
 translation_of: concepts/creativity
-source_updated: "2026-11-22T12:23:33-05:00"
+source_updated: "2026-11-24T13:05:00-05:00"
 translation_note: "Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -31,7 +31,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [critical-thinking, constructivist, writing-education, student-experience, generative-ai, reducing-ai-misuse, authentic-assessment, collaborative-learning, design-thinking, problem-solving, inquiry-based-learning, cognitive-offloading, scaffolding, arts-and-media-education]
-connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-configurations-creative-phases-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, bicer-genai-pd-math-creativity-2026, incipit-axiom-grounded-scaffolding-literary-creation-2026, jin-emergent-learner-agency-implicit-hai-2026, chatgpt-critical-creative-thinking-review, enhancing-creative-writing-with-robot-llm-integration-the-interplay-of-embodimen, t2i-competence-paradox-2026, mujib-ai-ibl-creative-math-2026, flowcode-ai-creative-coding, trikonet-trivalence-co-creativity-2026, genai-creativity-k12-scoping-review-2026, multi-agent-llm-social-learning, genai-dependence-research-creativity-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, ai-dependence-creativity-motivation-literacy-2026, ai-exemplar-attribution-creativity-education-2026, zhang-teachers-judge-creativity-genai-2026]
+connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-configurations-creative-phases-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, bicer-genai-pd-math-creativity-2026, incipit-axiom-grounded-scaffolding-literary-creation-2026, jin-emergent-learner-agency-implicit-hai-2026, chatgpt-critical-creative-thinking-review, enhancing-creative-writing-with-robot-llm-integration-the-interplay-of-embodimen, t2i-competence-paradox-2026, mujib-ai-ibl-creative-math-2026, flowcode-ai-creative-coding, trikonet-trivalence-co-creativity-2026, genai-creativity-k12-scoping-review-2026, multi-agent-llm-social-learning, genai-dependence-research-creativity-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, ai-dependence-creativity-motivation-literacy-2026, ai-exemplar-attribution-creativity-education-2026, zhang-teachers-judge-creativity-genai-2026, koirala-llm-creativity-knowledge-scoping-2026]
 ---
 
 *Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa.*
@@ -66,6 +66,14 @@ La creatividad abarca el extremo del pensamiento divergente del espectro cogniti
 - **La fuente percibida del [[rubrics|ejemplar]], y no su contenido, da forma a la ideación grupal.** Ejemplares idénticos generados por ChatGPT y etiquetados como producidos por personas frente a por IA cambiaron la creatividad grupal en un estudio de hiperescaneo con fNIRS de 113 díadas: la atribución humana elevó la unicidad de las ideas durante la estimulación y la sincronía interencefálica en las regiones premotora y motora suplementaria, la atribución a la IA solo aumentó el cambio entre vías de ideación, y ninguno de los dos efectos persistió una vez retirados los ejemplares ([[ai-exemplar-attribution-creativity-education-2026|Xiaoyong et al. (2026)]]).
 
 - **La implementación evolutiva, no la capacidad, separa la creatividad asistida por IA de la infancia.** En la primera comparación de neuroimagen entre personas menores y adultas cocreando con ChatGPT, el alumnado de 6–7 años y las personas adultas mantuvieron la misma conversación hablada de cinco minutos dentro de un escáner de resonancia magnética. La creatividad medida fuera del escáner no difería entre grupos. Sin embargo, las personas adultas mostraron una conectividad intrarred significativamente más fuerte en las redes de control frontoparietal, de prominencia y de atención dorsal, y una creatividad más alta predijo un acoplamiento frontoparietal–prominencia más fuerte en las personas adultas pero no en la infancia. Quienes firman el estudio lo interpretan como una diferencia en cómo la cognición creativa se *implementa* durante el diálogo con la IA, no en la capacidad de base. Plantea además una pregunta que los consejos de andamiaje no han tenido que responder: ¿cuándo madura realmente la maquinaria de control que reclama el trabajo creativo asistido por IA? ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus et al. (2026)]])
+
+- **Los cuatro constructos que la literatura confunde.** Una [[meta-analysis-systematic-review|revisión de alcance]] PRISMA-ScR de 99 estudios sobre creatividad y generación de conocimiento con LLM nombra el riesgo metodológico central del campo. La disposición general hacia la IA, la innovación autoinformada, la calidad de la escritura asistida y el rendimiento bruto del modelo son cuatro constructos distintos, y ninguno de ellos mide un efecto del uso de LLM sobre la creatividad de quien aprende ([[koirala-llm-creativity-knowledge-scoping-2026|Koirala et al. (2026)]]). La mezcla de diseños explica por qué hace falta la advertencia: 38 revisiones, 20 encuestas, 18 artículos conceptuales, 16 estudios experimentales y 7 artículos teóricos, de modo que 63 de los 99 registros no son experimentales.
+
+- **La ideación, la evaluación y la validación son pasos separados.** La misma revisión separa proponer una idea candidata de juzgarla. Un modelo puede proponer una hipótesis candidata, pero la novedad todavía tiene que juzgarse frente al trabajo previo, la utilidad frente al problema de investigación y la validez mediante pruebas ([[koirala-llm-creativity-knowledge-scoping-2026|Koirala et al. (2026)]]). Unos flujos de trabajo más rápidos y unas perspectivas alternativas son descripciones del proceso y no ganancias medidas en novedad o validez, que es la disciplina de medición a la que la literatura sobre creatividad vuelve una y otra vez.
+
+- **Los recuentos de temas describen el volumen de publicación, no la fuerza de la evidencia.** Los cinco temas de la revisión son creatividad científica y apoyo a la investigación (39), creatividad en la educación (23), innovación pedagógica y tecnológica (23), desafíos éticos y epistemológicos (12) y colaboración entre personas e IA (2). No se realizó ninguna valoración crítica, así que esas frecuencias no pueden ponderarse por la calidad metodológica ([[koirala-llm-creativity-knowledge-scoping-2026|Koirala et al. (2026)]]).
+
+- **La ganancia individual puede ir en contra de la diversidad colectiva.** En el único ejemplo empírico que la revisión discute, las ideas aportadas por el LLM elevaron las valoraciones de los evaluadores sobre relatos breves individuales, sobre todo en participantes con una línea base más baja. Al mismo tiempo, las salidas se volvieron más similares entre participantes ([[koirala-llm-creativity-knowledge-scoping-2026|Koirala et al. (2026)]]). El rendimiento individual subió y la diversidad colectiva bajó a la vez, lo que convierte la homogeneización en el nivel de despliegue en una consideración de diseño y no en un veredicto.
 
 - **Las ganancias creativas están mediadas por la instrucción; el fracaso es asimétrico.** Las tareas de indagación con andamiaje produjeron ganancias creativas y críticas simultáneas, mientras que el modo de fallo más frecuente fue que la fluencia creativa aumentara al tiempo que disminuía la implicación crítica ([[chatgpt-critical-creative-thinking-review|Li et al. (2026)]]).
 

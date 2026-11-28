@@ -1,7 +1,7 @@
 ---
 title: Críticas a la IA en la educación
 created: "2026-11-21T15:40:00-05:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-11-28T10:30:00-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -13,7 +13,7 @@ ethics: [equity-in-ai-education, digital-divide, trust]
 methods: [meta-analysis-systematic-review, research-methods-aied]
 institutions: [institutional-ai-infrastructure, educational-policy-ai, governance]
 translation_of: concepts/critiques-of-ai-in-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-26T03:25:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -22,7 +22,8 @@ ai_assist:
     date: "2026-11-22"
     agent: hermes-agent
 connected_concepts: [philosophy-of-ai-in-education, critical-pedagogy, limitations-in-aied-research, theory-development-aied, misconceptions, ai-literacy, agency, cognitive-offloading, equity-in-ai-education, digital-divide, institutional-ai-infrastructure, educational-policy-ai, governance, sustainability, teacher-role, educational-development, higher-ed, trust, automation-bias, critical-thinking]
-connected_articles: [watson-generative-ai-meaning-mediating-infrastructure-2026, komodromos-generative-ai-pedagogical-sustainability-2026, videla-why-education-cannot-be-automated-2026, wang-jin-anthropocentrism-learnification-ai-education-2026, williamson-experimental-futuring-ai-prototyping-governance-2026, tlili-double-edged-sword-oer-generative-ai-2026, fajardo-ramos-teacher-education-ai-agenda-2026, li-mroziak-reorienting-critical-ai-literacy, ai-literacy-power-knowledge, caeai-ai-companions-learning-over-performance-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, beyond-agent-label-agentic-ai-governance-2026]
+connected_articles: [watson-generative-ai-meaning-mediating-infrastructure-2026, komodromos-generative-ai-pedagogical-sustainability-2026, videla-why-education-cannot-be-automated-2026, wang-jin-anthropocentrism-learnification-ai-education-2026, williamson-experimental-futuring-ai-prototyping-governance-2026, tlili-double-edged-sword-oer-generative-ai-2026, fajardo-ramos-teacher-education-ai-agenda-2026, li-mroziak-reorienting-critical-ai-literacy, ai-literacy-power-knowledge, caeai-ai-companions-learning-over-performance-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, beyond-agent-label-agentic-ai-governance-2026, ma-ai-cal-rct-rural-china-2026]
+
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -58,6 +59,14 @@ Un segundo grupo ataca el vocabulario antes que la maquinaria. Wang y Jin leen d
 
 Un tercer grupo desplaza la atención de la herramienta a la infraestructura que la rodea. Watson, Morgner y Brezovec tratan la IA generativa como una infraestructura mediadora del significado y denominan a su mecanismo *transducción semántica*: la reformulación de una demanda educativa —una indicación, un encargo, una [[rubrics|rúbrica]], una pregunta de examen, un género o una política— en una forma comunicativamente plausible ([[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner y Brezovec (2026)]]). Como la transducción es selectiva, puede incluir o excluir. Tres lugares se repiten: las brechas de acceso y de capacidad, el reconocimiento erróneo a través de plantillas sobre cómo suena una buena respuesta o una buena persona estudiante, y la deriva normativa en lo que se entiende por pedagogía. La exclusión suele ser una tenaza y no una prohibición: las instituciones elevan las expectativas sobre el ritmo, el pulido y la fluidez idiomática mientras endurecen al mismo tiempo los regímenes de autenticidad.
 
+## Qué dice la evidencia sobre la lógica de diseño
+
+La contrapartida empírica de estas críticas conceptuales es una revisión sistemática de 170 artículos sobre IA agéntica en la educación, codificados a partir de títulos y resúmenes en 23 dimensiones ([[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al. (2026)]]). Sus hallazgos del lado crítico describen un campo que construye a partir de la capacidad técnica y no de una necesidad documentada. Casi la mitad de los artículos justifican el desarrollo aprovechando las capacidades de la IA (49,4 %) o mejorando la implicación (47,6 %), mientras que la equidad aparece solo en el 9,4 %. La teoría está en gran medida ausente: el 90,0 % no moviliza ninguna teoría del aprendizaje.
+
+La calidad de la evidencia es escasa. Solo 5 artículos (2,9 %) cumplen los criterios de evidencia sólida —diseño experimental o cuasiexperimental, grupo de comparación y muestra adecuada—; el 73,5 % aporta evidencia débil. Los grupos de comparación aparecen solo en el 11,2 % de los artículos, los tamaños del efecto en el 9,4 %, y el 61,8 % no nombra ningún desafío. Solo el 18,2 % identifica una laguna en la investigación previa antes de proponer una solución, y el 23,5 % informa de haber consultado al profesorado o al estudiantado.
+
+Un ensayo bien diseñado también puede no devolver nada. Un [[rct|ECA]] registrado con 8.647 estudiantes en 105 escuelas primarias rurales de China comparó un CAL [[adaptive-learning|adaptativo]] impulsado por IA con una versión no adaptativa emparejada y con ningún CAL, y no encontró ninguna ventaja para el brazo de IA ([[ma-ai-cal-rct-rural-china-2026|Ma et al., 2026]]). Su nulo preciso muestra que un método riguroso no garantiza un beneficio que merezca adoptarse.
+
 ## El establecimiento de la agenda, la innovación simulada y la prospectiva experimental
 
 Otros críticos miran quién fija los términos. Fajardo-Ramos, Chiappe y Martínez-Pérez sostienen que la tecnología educativa produce una y otra vez «innovación simulada» —modernización simbólica sin dirección pedagógica— y se preguntan si la educación puede fijar la agenda de la IA en lugar de seguir adaptándose a ella ([[fajardo-ramos-teacher-education-ai-agenda-2026|Fajardo-Ramos, Chiappe y Martínez-Pérez (2026)]]). Williamson y sus colegas estudian la maquinaria política más que el aula, y llaman «prospectiva experimental» al modo de gobernanza anticipatoria en el que el discurso orientado al futuro sobre la IA se convierte en pilotos, prototipos y contratación pública ([[williamson-experimental-futuring-ai-prototyping-governance-2026|Williamson y cols. (2026)]]). Tlili y sus colegas colocan una lectura tecnooptimista y una lectura crítico-realista de los recursos educativos abiertos una junto a la otra y declinan elegir entre ellas ([[tlili-double-edged-sword-oer-generative-ai-2026|Tlili y cols. (2026)]]).
@@ -70,13 +79,23 @@ El movimiento común consiste en tratar la adopción como una decisión polític
 
 Estos argumentos también están en tensión con la autocrítica del propio campo. Los problemas metodológicos documentados en [[limitations-in-aied-research]] —tamaños del efecto inflados en los metaanálisis, incoherencia de constructos, la velocidad a la que los hallazgos envejecen— tienen que ver con la calidad de la evidencia. Estos argumentos tienen que ver con los fines a los que sirve la evidencia. Un estudio riguroso sobre la pregunta equivocada no los responde.
 
+## Implicaciones para la práctica
+
+Estas se derivan de los argumentos anteriores, no de quienes critican, que en su mayoría se niegan a prescribir. Cada una es una pregunta que conviene plantear en el propio contexto.
+
+- **Profesorado.** Pregúntese si una herramienta cambia lo que el estudiantado debe hacer o solo la rapidez con que lo hace. Lo primero es una decisión docente; lo segundo es una decisión de carga de trabajo disfrazada de la primera.
+- **Formación del profesorado.** Incorpore tres preguntas a la revisión de los cursos: quién decidió que esta herramienta pertenece aquí, qué necesidad responde y qué deja de enseñar el curso una vez que la herramienta hace esa parte.
+- **Administración.** Exija evidencia de necesidad antes de contratar; en la revisión del propio campo, la capacidad y la implicación justificaron el desarrollo mucho más a menudo que la equidad.
+- **Personal de gobernanza.** Deje constancia de por qué se eligió un proveedor o un modelo en un lugar donde el personal pueda leerlo, ya que la dependencia de proveedores es un argumento sobre quién decide.
+- **Investigación.** Trate cada crítica como una hipótesis sobre las instituciones y no como una premisa, y diseñe estudios que podrían mostrarla falsa.
+
 ## Lo que las críticas no resuelven
 
 - **No son una alternativa unificada.** De ellas no se deriva ningún programa compartido y varias propuestas se contradicen entre sí.
 - **Son mayoritariamente no empíricas.** Una crítica puede ser sólida y aun así estar equivocada sobre cómo se comportan realmente el profesorado y el estudiantado.
 - **Corren el riesgo de un error simétrico.** Tratar todo uso de la IA como falsa conciencia es tan burdo como tratar toda adopción como progreso.
 - **Se escriben en gran medida en el Norte global.** La crítica de la infraestructura y la transducción es la excepción parcial, y su base de evidencia es desigual.
-- **No dicen a quienes practican qué hacer el lunes.** Su valor está en las preguntas que vuelven posibles, no en una lista de control.
+- **No aportan un programa.** Lo que se sigue para la práctica es un juicio que usted hace frente a su propio contexto, no pasos que prescriban quienes critican ni una lista de control que respaldarían.
 
 ## Concepciones erróneas
 

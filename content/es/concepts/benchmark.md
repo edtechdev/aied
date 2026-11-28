@@ -1,7 +1,7 @@
 ---
 title: Punto de referencia
 created: "2026-09-28T21:03:34-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-11-28T10:30:00-05:00"
 type: concept
 technology: [generative-ai, llm]
 assessment: [assessment]
@@ -10,7 +10,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation, benchmark]
 translation_of: concepts/benchmark
-source_updated: "2026-11-22T12:23:33-05:00"
+source_updated: "2026-11-27T06:02:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -35,7 +35,7 @@ ai_assist:
     date: "2026-10-04"
     agent: hermes-agent
 connected_concepts: [ai-ed-evaluation, bias-mitigation, human-in-the-loop-ai, formative-assessment, knowledge-tracing, generative-ai, automated-essay-scoring]
-connected_articles: [tutor-case-bench-challenging-behaviors-2026, standardized-assessment-llm-english-proficiency-2026, omniphys-multimodal-physics-benchmark-2026, assessment-latent-structure-human-llm-2026, cdpk-pedagogy-benchmark-llms, jeon-isd-agent-bench-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, authentic-products-authenticated-processes-2026, llm-cognitive-diagnosis-handwritten-math, educlaw-bench-pedagogical-llm-agents-2026, responsible-assessment-ai-era-stanford-2026, anvil-ai-educational-animations, icle-plus-plus-essay-scoring, teaching-monster-pck-benchmark-2026, cfes-p24-multimodal-slide-auditing-2026, diagramir-educational-math-diagram-evaluation, eeg-familiarity-automated-assessment-2026, algorag-rag-theoretical-cs-education-2026, muse-vlm-artistic-image-benchmark-2026, studentbench-ai-human-tutoring-gre-2026, bloom-classifier-ai-assisted-questions-2026, llm-benchmark-secondary-science-topics-2026, llm-tutor-pedagogical-metric-degradation-2026, nkrumah-ai-skill-extraction-engineering-2026]
+connected_articles: [tutor-case-bench-challenging-behaviors-2026, standardized-assessment-llm-english-proficiency-2026, omniphys-multimodal-physics-benchmark-2026, assessment-latent-structure-human-llm-2026, cdpk-pedagogy-benchmark-llms, jeon-isd-agent-bench-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, authentic-products-authenticated-processes-2026, llm-cognitive-diagnosis-handwritten-math, educlaw-bench-pedagogical-llm-agents-2026, responsible-assessment-ai-era-stanford-2026, anvil-ai-educational-animations, icle-plus-plus-essay-scoring, teaching-monster-pck-benchmark-2026, cfes-p24-multimodal-slide-auditing-2026, diagramir-educational-math-diagram-evaluation, eeg-familiarity-automated-assessment-2026, algorag-rag-theoretical-cs-education-2026, muse-vlm-artistic-image-benchmark-2026, studentbench-ai-human-tutoring-gre-2026, bloom-classifier-ai-assisted-questions-2026, llm-benchmark-secondary-science-topics-2026, llm-tutor-pedagogical-metric-degradation-2026, nkrumah-ai-skill-extraction-engineering-2026, yu-cc-eval-tcsol-benchmark-2026, chowdhury-geodial-multimodal-tutoring-dataset-2026]
 connected_resources: [gradebench, raid-benchmark-leaderboard, fab-ai-benchmark-leaderboard]
 ---
 
@@ -112,6 +112,10 @@ Las tablas de clasificación de detectores responden a otra pregunta. La [tabla 
 Algunos puntos de referencia existen para comparar el acceso y no la capacidad. [Fab AI](/resources/fab-ai-benchmark-leaderboard/) evalúa modelos para la educación en países de renta baja y media en pedagogía, alfabetización fundacional, necesidades educativas especiales y razonamiento visual, con columnas de precio, número de parámetros y peso abierto junto a la puntuación. La dispersión —modelos de frontera en los noventa bajos y modelos abiertos de menos de 2B entre el 21% y el 43%— hace explícito el compromiso de despliegue.
 
 La distinción merece conservarse. La puntuación de una tabla de clasificación es una afirmación sobre un conjunto fijo de ítems y nunca sobre un aula, y estos tres instrumentos discrepan sobre para qué sirve la medición educativa.
+
+La composición de tareas es lo que una tabla de clasificación puede ocultar. [[yu-cc-eval-tcsol-benchmark-2026|CC-Eval de Yu]] puntúa a once modelos gratuitos o de nivel ligero en seis tareas docentes de igual peso y encuentra que la dispersión dentro de un mismo modelo entre tareas es mayor que la dispersión entre modelos: cultura y pragmática van de 70,5 a 94,9, mientras que el mejor modelo alcanza un 8,9% al localizar el estándar del libro de texto que infringe un pasaje.
+
+[[chowdhury-geodial-multimodal-tutoring-dataset-2026|Chowdhury et al. (2026)]] publicaron GeoDial, 1.341 diálogos de geometría entre docente y estudiante en los que alrededor del 45% de los turnos llevan resaltados de diagrama; los modelos ajustados mejoraron las palabras pero no los resaltados visuales.
 
 ## Concepciones erróneas
 

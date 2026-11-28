@@ -10,10 +10,10 @@ level: [higher ed, k 12]
 confidence: high
 discipline: [cs education, writing education]
 connected_concepts: [generative-ai, llm, prompt-engineering, cs-education, computational-thinking, writing-education, agentic-ai, human-ai-collaboration, ai-literacy, teacher-role, cognitive-offloading]
-connected_articles: [vibe-coding-writing-cs-achievement-2026, gaide-vibe-coding-k12-teachers, vibe-coding-programming-process-visualizer, caee-vibe-coding-simulation-development-engineering-education-2026, prompt-problems-nl-programming-mistakes, code-to-learn-genai-artifact-construction-2026, reshaping-cs-education-genai, flowcode-ai-creative-coding, zimmer-ai-intrapreneurship-faculty-innovation-2026, vibe-coding-design-diversity-2026, ho-invariant-core-faculty-development-2027, lin-teacher-vibe-coding-uncertainty-2026]
-updated: "2026-11-24T16:43:11-05:00"
+connected_articles: [vibe-coding-writing-cs-achievement-2026, gaide-vibe-coding-k12-teachers, vibe-coding-programming-process-visualizer, caee-vibe-coding-simulation-development-engineering-education-2026, prompt-problems-nl-programming-mistakes, code-to-learn-genai-artifact-construction-2026, reshaping-cs-education-genai, flowcode-ai-creative-coding, zimmer-ai-intrapreneurship-faculty-innovation-2026, vibe-coding-design-diversity-2026, ho-invariant-core-faculty-development-2027, lin-teacher-vibe-coding-uncertainty-2026, parlant-teachers-as-makers-genai-2026]
+updated: "2026-11-28T10:30:00-05:00"
 translation_of: "concepts/vibe-coding"
-source_updated: "2026-11-24T12:00:00-05:00"
+source_updated: "2026-11-27T09:55:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -58,6 +58,8 @@ Un estudio comparativo de pensamiento en voz alta pidió a 15 docentes en formac
 - **El profesorado en ejercicio automatizó rutinas que ya conocía.** Las comprobaciones semanales de lectura y las fichas para tableta eran problemas familiares, así que sus artefactos sustituyeron sobre todo la práctica existente: 8 de 13 cayeron en la categoría de sustitución.
 - **El profesorado en formación planteó desde principios pedagógicos.** Sus proyectos construyeron con más frecuencia algo nuevo, con amplificación en 9 de los 15 casos y transformación en 1.
 - **Las personas expertas trabajaron de forma estructural en lugar de esforzarse más en el prompting.** Ejecutaron sondas de capacidad acotadas, hicieron preguntas de aclaración al modelo, descompusieron el artefacto en módulos comprobables y automatizaron verificaciones.
+
+- **Los artefactos creados por el profesorado pueden ser el currículo, y no solo una herramienta para él.** Un artículo de posición documenta cinco artefactos de navegador de [[open-source|código abierto]] construidos con IA para filosofía, derecho, física y matemáticas, y sostiene que la predicción junto con la explicación —y no la manipulación sola— es lo que demuestra comprensión ([[parlant-teachers-as-makers-genai-2026|Parlant, 2026]]).
 
 Esa diferencia refleja la base de conocimientos que aportó cada grupo, no un déficit de habilidad. Por eso los autores sostienen que la preparación docente debería integrar la experiencia pedagógica, contextual y técnica en lugar de limitarse a formar la habilidad de prompting.
 

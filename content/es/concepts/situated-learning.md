@@ -1,13 +1,13 @@
 ---
 title: Aprendizaje situado
 created: "2026-09-28T19:10:59-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-11-28T10:30:00-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [constructivist, experiential-learning, learning-theories, situated-learning, sociocultural-learning]
 confidence: high
 translation_of: concepts/situated-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-28T03:30:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -20,7 +20,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [learner-identity, learning-theories, constructivist, experiential-learning, embodied-learning, distributed-cognition, collaborative-learning, adaptive-learning, personalized-learning, teacher-role, learning-design, ai-education, virtual-and-augmented-reality]
-connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, vargas-situated-learning-ai-review-2024, genai-educational-outcomes-meta-analysis, li-ai-science-situated-learning-teachers-2025, raffaghelli-situated-ai-ethics-2026, vargas-ai-catalyst-situated-learning-2026, panciroli-ai-literacy-episodes-situated-learning, yasar-llms-iterative-pedagogical-design-2026]
+connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, vargas-situated-learning-ai-review-2024, genai-educational-outcomes-meta-analysis, li-ai-science-situated-learning-teachers-2025, raffaghelli-situated-ai-ethics-2026, vargas-ai-catalyst-situated-learning-2026, panciroli-ai-literacy-episodes-situated-learning, yasar-llms-iterative-pedagogical-design-2026, yan-domain-grounded-heritage-chatbot-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -56,6 +56,8 @@ La investigación trata el aprendizaje situado no solo como una teoría abstract
 El aprendizaje situado conecta estrechamente con el [[embodied-learning|aprendizaje corporeizado]] (ambos subrayan el anclaje de la cognición en el contexto y la acción), con la [[distributed-cognition|cognición distribuida]] (el aprendizaje distribuido entre personas, herramientas y contextos), con el [[experiential-learning|aprendizaje experiencial]] y con la teoría [[constructivist|constructivista]]. En la educación con IA fundamenta la crítica del aprendizaje descontextualizado y descorporeizado: un diseño de IA que mantiene a quien aprende anclado en la práctica auténtica preserva la situacionalidad que exige un aprendizaje duradero.
 
 - **Escenarios y activos reutilizables como infraestructura.** [[ai-cosmos-agentic-infrastructure-situated-learning-2026|AI Cosmos (2026)]] operacionaliza el aprendizaje situado como un escenario (objetivo, agentes especializados por rol, conocimiento consultable y un banco de trabajo con estado) más una memoria de activos que preserva los registros de proceso y las trazas de experiencia con su procedencia para que los escenarios posteriores puedan recuperar la práctica previa. Dos ensayos aleatorizados de tres brazos preregistrados encontraron una ventaja de 7,0 puntos en ganancia de aprendizaje frente a un asistente básico en razonamiento jurídico (d = 0,56) y una proporción mayor que alcanzó el dominio del criterio en programación competitiva (68% frente a 45%), mientras que pedir al mismo modelo que actuara como docente no produjo ningún beneficio detectable. Es una prueba poco frecuente de la afirmación de que la situación y el espacio de trabajo portan más del aprendizaje que la explicación conversacional.
+
+- **El conocimiento del lugar como capa situada de un guía conversacional.** Un chatbot GPT-4o anclado en una base de datos curada del patrimonio industrial de Huwei Sugar Town —rasgos de los edificios emblemáticos, resúmenes históricos y material de entrevistas— fue valorado por encima de la aplicación móvil de ChatGPT por 186 estudiantes universitarios. Superó al sistema de propósito general en anclaje cultural y credibilidad (ΔM = 0,65, dz = 0,78), interpretación local (ΔM = 0,56, dz = 0,77) y aprendizaje percibido del patrimonio (ΔM = 0,51, dz = 0,66), sin diferencias significativas de usabilidad ([[yan-domain-grounded-heritage-chatbot-2026|Yan, 2026]]). Lo que aportó la capa situada fue conectividad interpretativa en un lugar cuyo significado vive en las relaciones entre una fábrica, su ferrocarril de vía estrecha y los barrios residenciales del municipio. El estudio midió la percepción y no el aprendizaje, y comparó dos aplicaciones desplegadas en lugar de aislar el anclaje en sí.
 
 ## Concepciones erróneas
 

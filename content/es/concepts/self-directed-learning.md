@@ -2,7 +2,7 @@
 connected_resources: [matt-pocock-skills]
 title: Aprendizaje autodirigido
 created: "2026-09-28T20:10:03-04:00"
-updated: "2026-11-15T10:14:32-05:00"
+updated: "2026-11-28T10:30:00-05:00"
 type: concept
 foundations: [agency]
 pedagogy: [lifelong-learning, motivation, self-efficacy, self-regulated-learning]
@@ -10,7 +10,7 @@ technology: [generative-ai]
 level: [higher ed, adult learning]
 confidence: high
 translation_of: concepts/self-directed-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-24T10:25:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-09-28"
     agent: hermes-agent
 connected_concepts: [self-regulated-learning, agency, self-efficacy, motivation, metacognition, cognitive-offloading, ai-misuse-learning-harm, ai-literacy, adult-learning, lifelong-learning, higher-ed]
-connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026]
+connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -54,6 +54,8 @@ La investigación documenta ambos lados de la relación entre IA generativa y SD
 - **El uso irreflexivo socava el SDL.** [[genai-thoughtless-use-self-directed-learning-2026|Zhao y Gu (2026)]] muestran que usar la IA generativa sin evaluar lo que devuelve causó daño en dos direcciones: redujo directamente el SDL del estudiantado universitario y también erosionó la [[self-efficacy|autoeficacia]] y la [[motivation|motivación]] (el modelo explicó el 75,3% de la varianza del SDL; TUGA β = −0,42). El efecto negativo sobre la motivación fue mayor en los estudiantes varones y sobre la autoeficacia en las estudiantes mujeres. Esto conecta con el riesgo más amplio de [[cognitive-offloading|dependencia excesiva]].
 
 - **Uso no guiado a escala poblacional.** En 4.062 estudiantes de 136 escuelas secundarias alemanas, el uso de IA generativa orientado a completar tareas y el orientado al aprendizaje aumentaron ambos a lo largo de un curso escolar (d = 0,35 y 0,33), y solo el 5% del estudiantado no usó nunca las herramientas; un rendimiento previo más bajo predijo más uso posterior en las seis materias, pero ninguna de las dos formas de uso predijo el rendimiento posterior ([[scherer-self-directed-genai-use-secondary-2026|Scherer et al. (2026)]]).
+
+- **Las herramientas de propósito general sirven como apoyos para el estudio autodirigido.** En una revisión de alcance sobre la IA en la [[medical-education|educación médica]] en países de renta baja y media, el estudiantado de entornos de renta baja y media-alta utilizó ChatGPT, Google Bard y Perplexity para el aprendizaje autodirigido, el análisis de escenarios de casos, la generación de ítems, tareas de lengua y comunicación educativa ([[ma-ai-medical-education-lmic-2026|Ma et al. (2026)]]). Quienes aprendían en países de renta baja recurrieron a herramientas conversacionales accesibles como Snapchat AI para tareas, preparación de exámenes y escritura académica.
 
 - **Descarga cognitiva y delegación.** La [[andragogy-cognitive-delegation-genai-2026|andragogía y la delegación cognitiva]] y el [[learning-by-chatting-genai-impact|aprendizaje conversando con IA generativa]] examinan cómo quien aprende puede delegar el trabajo cognitivo en la IA de formas que se saltan el procesamiento esforzado que el SDL requiere, un modo de fallo de herramientas por lo demás favorables a la autonomía. El [[critical-thinking-genai-scaffolding|andamiaje del pensamiento crítico con IA generativa]] y el [[test-driven-ai-assisted-learning|aprendizaje asistido por IA guiado por pruebas]] modelan diseños más productivos.
 

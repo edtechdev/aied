@@ -2,7 +2,7 @@
 connected_resources: [clarity, writing-rhetoric-studies-in-the-loop]
 title: Escritura
 created: "2026-09-28T19:10:33-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-11-28T10:30:00-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading]
 pedagogy: [metacognition]
@@ -12,7 +12,7 @@ level: [higher ed]
 connected_faqs: [writing-instruction-ai-best-practices, developing-ai-tutor]
 confidence: high
 translation_of: concepts/writing-education
-source_updated: "2026-11-23T12:00:00-05:00"
+source_updated: "2026-11-26T10:35:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -130,6 +130,8 @@ El límite que traza el estudiantado es más fino que el de una política. En un
 Dos síntesis recientes matizan hasta qué punto se sigue esta orientación de diseño en la práctica. Una revisión de 23 estudios empíricos de personalización ([[customizing-ai-writing-pedagogy-systematic-review-2026|Luo, 2026]]) encuentra que, aunque los objetivos se han desplazado hacia los procesos de escritura y las habilidades de orden superior, la vía técnica dominante sigue siendo la [[prompt-engineering|ingeniería de prompts]] (13 de 23 estudios) orientada a optimizar la calidad de la salida, con la [[learning-theories|teoría del aprendizaje]] confinada a la interfaz, de modo que el sistema se comporta «en gran medida de forma ajena a la teoría»: un desajuste que ayuda a explicar la [[cognitive-offloading|dependencia excesiva]] y la revisión superficial que notifican esos mismos estudios. Su reformulación consiste en tratar la personalización como arquitectura y no como redacción: secuenciar etapas, retener respuestas e incorporar bucles de revisión. Un flujo de trabajo estructurado en cinco partes, probado durante 11 semanas con 53 estudiantes saudíes de grado de inglés como lengua extranjera ([[human-ai-collaboration-academic-writing-2026|Alshehri et al., 2026]]), muestra la alternativa en la práctica: el estudiantado enmarca problemas y diseña prompts, redacta, revisa, verifica afirmaciones y citas contra bases de datos académicas y regula su propia dependencia, registrando qué acepta o rechaza y por qué. La competencia en escritura y el [[critical-thinking|pensamiento crítico]] digital subieron juntos en esa condición (15,23 frente a 11,91 y 89,84 frente a 56,18 en la posprueba), mientras que el grupo de control sin IA apenas se movió, aunque el resultado de una sola sede y en parte [[self-report-measures|autoinformado]] es un límite superior preliminar y no un efecto establecido.
 
 Una revisión de alcance de 51 estudios de retroalimentación con IA generativa en segunda lengua encontró que las medidas de calidad de la escritura a menudo no guardaban relación con la retroalimentación que se había pedido al modelo, y que emparejar la IA con la retroalimentación del profesorado superaba a cualquiera de las dos fuentes por separado ([[genai-l2-written-feedback-scoping-review-2026|Crosthwaite y Sun (2026)]]). Esos estudios son abrumadoramente anglófonos, 46 de 51, y el chino y el árabe como primeras lenguas dominantes del estudiantado.
+
+Un borrador revisado no es evidencia de escritura sin ayuda. [[almashour-algorithmic-fluency-illusion-l2-writing-2026|Almashour et al. (2026)]] elevaron 108 borradores en segunda lengua 3,36 puntos en una rúbrica de 20 puntos con apoyo de IA, pero la confianza posterior a la revisión correlacionó solo 0,46 con la escritura producida sin IA de 7 a 14 días después.
 
 Esta postura de acompañar y no redactar es la expresión en el dominio de la escritura del principio general, «[[coach-not-crutch-ai-writing|acompañar en lugar de servir de muleta]]»: identificar la actividad cognitiva que produce aprendizaje (planificar, redactar, evaluar, revisar) y diseñar la IA para sostenerla sin quitársela a quien aprende.
 

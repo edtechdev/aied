@@ -1,7 +1,7 @@
 ---
 title: Ética
 created: "2026-09-25T03:54:01-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-28T10:30:00-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, institutional-ai-policy]
 type: concept
 foundations: [academic-integrity, ai-literacy]
@@ -9,7 +9,7 @@ ethics: [bias-mitigation, equity-in-ai-education, privacy, pedagogical-safety]
 confidence: high
 institutions: [governance, regulation]
 translation_of: concepts/ethics
-source_updated: "2026-11-21T08:52:26-05:00"
+source_updated: "2026-11-24T08:38:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -123,7 +123,7 @@ La ética se conecta con la [[equity-in-ai-education|equidad]], la [[privacy|pri
 
 - **«El marco de la trampa basta para pensar la ética de la IA generativa.»** [[gillette-partnership-ethics-genai-higher-education-2026|Gillette et al., 2026]] sostienen que las instituciones deberían decidir las cuestiones de IA generativa mediante una **ética de la colaboración y no desde un marco de trampa**. El marco determina qué preguntas se hacen, y un marco de mala conducta no puede preguntar por el propósito educativo.
 - **«El profesorado y el estudiantado coinciden en qué es ético.»** [[bilgic-sever-ethical-dimensions-ai-higher-ed-2026|Bilgiç y Sever (2026)]], un estudio de [[mixed-methods-research|métodos mixtos]] con **971 estudiantes y 135 docentes**, encuentra que las dimensiones éticas divergen entre los grupos. Una política redactada desde una perspectiva describirá mal la otra.
-- **«La adopción va por delante del acuerdo ético»:** **La adopción supera el acuerdo ético**:  a lo largo de cuatro semestres en un programa estadounidense de formación del profesorado, el uso de IA generativa por parte del estudiantado **subió del 57% al 83% para la preparación de evaluaciones**. Las normas las está formando la práctica y no al contrario.
+- **«El consenso ético precede al uso.»** **La adopción va por delante del acuerdo ético**: a lo largo de cuatro semestres en un programa estadounidense de formación del profesorado, el uso de IA generativa por parte del estudiantado **subió del 57% al 83% para la preparación de evaluaciones**. Las normas las está formando la práctica y no al contrario.
 
 ## ¿Funciona la enseñanza de la ética?
 

@@ -1,7 +1,7 @@
 ---
 title: Educación médica y en profesiones de la salud
 created: "2026-09-28T19:11:07-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-11-28T10:30:00-05:00"
 type: concept
 foundations: [teacher-role]
 technology: [adaptive-learning, simulation]
@@ -11,7 +11,7 @@ audience: [learners, instructors]
 level: [higher ed]
 confidence: high
 translation_of: concepts/medical-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-24T13:05:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [problem-based-learning, higher-ed, simulation, adaptive-learning, personalized-learning, game-based-learning, experiential-learning, situated-learning, distributed-cognition, teacher-role, assessment, feedback, ai-education, discipline-specific-aied, nursing-education, virtual-and-augmented-reality]
-connected_articles: [wei-ai-pbl-cbl-medical-dental-meta-analysis-2025, zhu-ai-digital-pathology-residents-2026, giancotti-data-provenance-health-ai-curricula-2026, virtual-standardized-patients-osce-evaluation-2026, genai-medical-education-transformation-review-2026, ai-standardized-patient-scaffolding-medical-2026, zhang-platform-scores-miss-ai-teaching-agents-2026, sun-llm-nursing-education-professional-identity-2026, ai-teammate-task-distribution-medical-training-2026, genai-simulate-patient-history-pbl-2026, fowlin-operationalizing-learning-principles-ai, residencyrl-clinical-rl-training-2026, medgame-llm-medical-education-gamification, hdr-brachytherapy-agentic-ai-simulation-2026, alrazeeni-transforming-nursing-education-ai-2026, jiang-ai-powered-simulation-nursing-education-2026, wang-safety-gap-productive-struggle-2026, gen-mentor-dental-radiography-2026, genai-scenario-based-healthcare-education-2026, falahat-chatgpt-grading-pharmacy-exams-2026, olvet-genai-scoring-open-ended-medical-2026, sophie-clinical-communication-ai-assessment-2026, sriram-ethical-ai-medical-education-bibliometric-2026, llm-grading-assistants-public-health-2026, xiang-ai-nursing-education-kas-framework-2026, agency-gap-ai-writing, federated-learning-at-risk-student-prediction-2026, rony-nursing-educators-ai-tpack-2025, bursic-ai-residency-education-curriculum-2026, alshahrani-health-sciences-ai-use-2026, ago-prompt-literacy-allied-health-2026, ai-multifactorial-virology-lab-teaching-2026]
+connected_articles: [wei-ai-pbl-cbl-medical-dental-meta-analysis-2025, zhu-ai-digital-pathology-residents-2026, giancotti-data-provenance-health-ai-curricula-2026, virtual-standardized-patients-osce-evaluation-2026, genai-medical-education-transformation-review-2026, ai-standardized-patient-scaffolding-medical-2026, zhang-platform-scores-miss-ai-teaching-agents-2026, sun-llm-nursing-education-professional-identity-2026, ai-teammate-task-distribution-medical-training-2026, genai-simulate-patient-history-pbl-2026, fowlin-operationalizing-learning-principles-ai, residencyrl-clinical-rl-training-2026, medgame-llm-medical-education-gamification, hdr-brachytherapy-agentic-ai-simulation-2026, alrazeeni-transforming-nursing-education-ai-2026, jiang-ai-powered-simulation-nursing-education-2026, wang-safety-gap-productive-struggle-2026, gen-mentor-dental-radiography-2026, genai-scenario-based-healthcare-education-2026, falahat-chatgpt-grading-pharmacy-exams-2026, olvet-genai-scoring-open-ended-medical-2026, sophie-clinical-communication-ai-assessment-2026, sriram-ethical-ai-medical-education-bibliometric-2026, llm-grading-assistants-public-health-2026, xiang-ai-nursing-education-kas-framework-2026, agency-gap-ai-writing, federated-learning-at-risk-student-prediction-2026, rony-nursing-educators-ai-tpack-2025, bursic-ai-residency-education-curriculum-2026, alshahrani-health-sciences-ai-use-2026, ago-prompt-literacy-allied-health-2026, ai-multifactorial-virology-lab-teaching-2026, ma-ai-medical-education-lmic-2026, koirala-llm-creativity-knowledge-scoping-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -82,6 +82,12 @@ Una segunda brecha de gobernanza se sitúa en el lado de la producción. Las pol
 Una revisión de alcance de 153 informes sobre IA generativa en la educación médica cartografía las aplicaciones —[[simulation|simulación]] y habilidades clínicas como la mayor (47 informes), por delante de la generación de evaluaciones y la retroalimentación (22) y del aprendizaje basado en casos y el razonamiento clínico (21)—, pero solo 13 informes incluían una señal de seguimiento o retención y no se encontró ningún resultado a nivel de paciente ([[genai-medical-education-transformation-review-2026|Zhao et al. (2026)]]).
 
 - **ABP y aprendizaje basado en casos con IA: seis ensayos aleatorizados, dos de ellos de ABC.** [[wei-ai-pbl-cbl-medical-dental-meta-analysis-2025|Wei et al. (2025)]] agruparon cuatro ensayos para conocimiento (46%, IC del 95%: 0,18 a 0,73), tres para satisfacción (0,7, IC del 95%: 0,47 a 0,92), y no pudieron agrupar el razonamiento clínico porque los instrumentos diferían. Solo dos ensayos probaron el aprendizaje basado en casos y la revisión no analizó los formatos por separado, por lo que el resultado respalda diseños de problemas apoyados por IA sin identificar qué características de los casos importan.
+
+- **La adopción sigue el nivel de renta más que la disponibilidad de herramientas.** [[ma-ai-medical-education-lmic-2026|Ma et al. (2026)]] cribaron 8.136 registros hasta quedarse con 33 estudios sobre IA en la educación médica en países de renta baja y media entre marzo de 2015 y marzo de 2025. Solo cuatro de los estudios incluidos procedían de países de renta baja frente a quince de renta media-baja y catorce de renta media-alta, con China e India dominantes. Las aplicaciones siguieron a los recursos: herramientas conversacionales accesibles como Snapchat AI para tareas y preparación de exámenes en entornos de renta baja, [[generative-ai|IA generativa]] de propósito general para el análisis de escenarios de casos y la generación de ítems en entornos de renta media, y sistemas especializados en los de más recursos.
+
+- **La literatura sobre creatividad en las profesiones de la salud no es experimental en su mayoría.** Una revisión de alcance PRISMA-ScR cartografió los LLM en la creatividad y la generación de conocimiento específicamente dentro de la investigación y la educación médicas y sanitarias, con búsquedas en PubMed, Google Scholar y Dimensions el 7 de mayo de 2025, y registró **99** entradas ([[koirala-llm-creativity-knowledge-scoping-2026|Koirala et al. (2026)]]). Su mezcla de diseños es de 38 revisiones, 20 encuestas, 18 trabajos conceptuales, 16 estudios experimentales y 7 trabajos teóricos, así que 63 de los 99 no son experimentales; la elegibilidad exigía una aplicación médica o sanitaria, lo que la convierte en un mapa de disciplina y no de la educación en general.
+
+- **La preparación en enfermería no es un resultado en enfermería.** Dentro del tema de creatividad en la educación de esa revisión (**23** entradas), la distinción interna más clara separa lo que un sistema de IA puede producir de lo que quien aprende puede hacer después sin ayuda. Las entradas de [[nursing-education|enfermería]] que los autores destacan miden asociaciones entre constructos, como la autoeficacia en competencia en IA, las actitudes y la mentalidad innovadora, que no evalúan el efecto de usar un LLM ([[koirala-llm-creativity-knowledge-scoping-2026|Koirala et al. (2026)]]). Leída junto a la propia brecha de evidencia de la disciplina, la prueba práctica sigue siendo la misma: el desempeño asistido tiene que sobrevivir a una tarea sin asistencia antes de contar como aprendizaje.
 
 ### Por qué importa
 

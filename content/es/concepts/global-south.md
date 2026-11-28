@@ -1,7 +1,7 @@
 ---
 title: Sur global
 created: "2026-09-28T19:10:33-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-28T10:30:00-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai]
@@ -9,7 +9,7 @@ ethics: [culturally-relevant-pedagogy, equity-in-ai-education, global-south]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/global-south
-source_updated: "2026-11-19T09:45:00-05:00"
+source_updated: "2026-11-24T10:25:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -22,7 +22,7 @@ ai_assist:
     date: "2026-09-28"
     agent: hermes-agent
 connected_concepts: [differential-effects-across-learner-groups, equity-in-ai-education, generative-ai, culturally-relevant-pedagogy, ai-literacy, higher-ed, k-12, inclusive-learning, technology-acceptance-model, benchmark]
-connected_articles: [genai-assessment-african-higher-education-review-2026, adeniranye-ai-integration-nigerian-higher-education-2026, nguyen-genai-global-south-review-2026, socio-cognitive-genai-adoption-engineering-2026, connected-ai-lesson-planning-vietnam, iks-instruct-dataset-indian-knowledge, nsmq-riddles-science-math-benchmark, genai-minoritized-knowledges-disability, llm-cultural-relevance-k12, genai-integration-constructivist-higher-ed-bangladesh-2026, khlaif-assistive-genai-visually-impaired-2026, culturally-aware-student-stress-chatbot-2026, el-salvador-ai-tutoring-selection-claim-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, ai-ethical-awareness-ghana-students-2026, teachers-contextual-ethical-reasoning-ai-2026, gouroubera-genai-benin-2026]
+connected_articles: [genai-assessment-african-higher-education-review-2026, adeniranye-ai-integration-nigerian-higher-education-2026, nguyen-genai-global-south-review-2026, socio-cognitive-genai-adoption-engineering-2026, connected-ai-lesson-planning-vietnam, iks-instruct-dataset-indian-knowledge, nsmq-riddles-science-math-benchmark, genai-minoritized-knowledges-disability, llm-cultural-relevance-k12, genai-integration-constructivist-higher-ed-bangladesh-2026, khlaif-assistive-genai-visually-impaired-2026, culturally-aware-student-stress-chatbot-2026, el-salvador-ai-tutoring-selection-claim-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, ai-ethical-awareness-ghana-students-2026, teachers-contextual-ethical-reasoning-ai-2026, gouroubera-genai-benin-2026, ma-ai-medical-education-lmic-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -59,6 +59,8 @@ La investigación convencional sobre IA y tecnología educativa ha estado histó
 - **Diseñar para estresores locales bajo restricciones de recursos:** Bashir y Afzal (2026) construyen [[culturally-aware-student-stress-chatbot-2026|Sukoon]] como una respuesta de diseño del Sur global ante un desajuste documentado: los [[conversational-ai|chatbots]] de salud mental entrenados mayoritariamente con datos occidentales y abrumadoramente en inglés, mientras que el estudiantado pakistaní afronta a la vez estresores académicos, económicos, familiares y relacionales y a menudo no puede plantear sus dificultades emocionales a [[parents-and-families|sus familias]], a su [[teacher-role|profesorado]] o a sus pares por el estigma. Las restricciones prácticas de los autores son tan instructivas como su modelo: un [[llm|LLM]] [[open-source|de código abierto]] de acceso gratuito a través de una API alojada por sus bajos requisitos de recursos, un despliegue ligero en Flask para universidades regionales, «las herramientas están disponibles pero suelen ser caras» enumerado como barrera, y el acceso desigual a los modelos de pago señalado como riesgo de dependencia general. También señalan que el clasificador se entrenó con un conjunto de datos público que no representa al estudiantado pakistaní, y se comprometen a recoger datos DASS-21 localmente antes de extraer conclusiones poblacionales.
 - **Evidencia de evaluación escasa y específica de herramientas en la educación superior africana:** [[genai-assessment-african-higher-education-review-2026|Una revisión sistemática PRISMA 2020]] de la investigación empírica publicada entre 2023 y 2025 localizó solo diez estudios, concentrados en Nigeria y Sudáfrica y realizados casi exclusivamente con ChatGPT, de modo que lo que se sabe sobre rediseñar la evaluación para la IA generativa en la educación superior africana se apoya en estudios de muestra pequeña, de una sola institución y [[self-report-measures|autoinformados]], y no en [[learning-gains|ganancias de aprendizaje]] medidas; los autores de la revisión enmarcan sus recomendaciones como orientaciones y no como efectos establecidos.
 - **La equidad es la dimensión menos estudiada de toda la región.** Una [[meta-analysis-systematic-review|revisión de alcance]] PRISMA-ScR de 75 estudios del Sur global (2022–2025) encontró que la equidad era la menos examinada de sus cinco áreas pese a su centralidad para la educación inclusiva, e informó de una brecha entre las posiciones éticas declaradas del estudiantado y su comportamiento ([[nguyen-genai-global-south-review-2026|Nguyen y Perkins, 2026]]).
+
+- **La base de evidencia sobre educación médica se concentra en dos países.** Una revisión de alcance sobre la IA en la educación médica en países de ingresos bajos y medios filtró 8.136 registros hasta 33 estudios, con solo cuatro de países de ingresos bajos y con China e India aportando el mayor número ([[ma-ai-medical-education-lmic-2026|Ma et al. (2026)]]). Los autores señalan su [[research-methods-aied|diseño de búsqueda]] solo en inglés como una causa probable del desequilibrio, y se abstienen de clasificar a los países por su adopción nacional de la IA porque los entornos de política y la inversión pública no se evaluaron de forma consistente.
 
 ## Implicaciones
 

@@ -1,7 +1,7 @@
 ---
 title: Pedagogía crítica
 created: "2026-09-28T20:10:38-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-11-28T10:30:00-05:00"
 type: concept
 foundations: [agency, ai-literacy, critical-thinking, reducing-ai-misuse]
 pedagogy: [critical-pedagogy]
@@ -9,7 +9,7 @@ ethics: [equity-in-ai-education, ethics]
 confidence: high
 connected_resources: [pressing-prompts]
 translation_of: concepts/critical-pedagogy
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-11-24T10:45:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -26,7 +26,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [critical-thinking, ai-literacy, equity-in-ai-education, culturally-relevant-pedagogy, reducing-ai-misuse, agency, ethics, teacher-role, social-emotional-learning, ai-education, pedagogy, critiques-of-ai-in-education]
-connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multimodal-composition-critical-ai-literacy-2026, mcinnes-salvaging-constructive-alignment-genai-2026, benali-genai-academic-writing-2026, avraamidou-ai-colonization-science-education, li-mroziak-reorienting-critical-ai-literacy, ojeda-ramirez-community-based-ai-learning, raffaghelli-situated-ai-ethics-2026, voicu-ai-interpretive-cognition-ssh-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, emancipatory-ai-learner-flourishing-2026, miles-prompt-literacy-human-centered-genai-framework-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026]
+connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multimodal-composition-critical-ai-literacy-2026, mcinnes-salvaging-constructive-alignment-genai-2026, benali-genai-academic-writing-2026, avraamidou-ai-colonization-science-education, li-mroziak-reorienting-critical-ai-literacy, ojeda-ramirez-community-based-ai-learning, raffaghelli-situated-ai-ethics-2026, voicu-ai-interpretive-cognition-ssh-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, emancipatory-ai-learner-flourishing-2026, miles-prompt-literacy-human-centered-genai-framework-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, ayres-critical-ai-literacies-media-literacy-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -83,6 +83,7 @@ Bajo la pedagogía crítica, los educadores no son transmisores neutrales de des
 - Cuente sus episodios críticos. Si la cifra del 26,19% describe su práctica, el objetivo es un cambio en el modo de uso y no un uso menor.
 - Convierta la contratación de tecnología en un objeto enseñable: pregunte junto al estudiantado a quién sirve una herramienta elegida y quién carga con el costo de sus errores.
 - Trate la alfabetización en IA como interrogación del sistema, no solo como competencia con él.
+- Reformule el daño como estructura y no como fallo de quien usa la herramienta. [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] lee el cuidado simulado como un problema de diseño y de incentivos, de modo que el estudiantado analiza la retención, la monetización y el branding de los compañeros conversacionales en lugar de culparse por relacionarse con una máquina que responde.
 - Haga de la justificación el artefacto evaluable. En una unidad de curso que usó el flujo de redacción, revisión y reflexión de [[benali-genai-academic-writing-2026|Benali y Díaz García (2026)]] con 96 estudiantes de último año en 24 grupos, la IA quedó confinada a dos secciones de una propuesta de investigación y toda sugerencia de la IA aceptada o rechazada debía justificarse por escrito. Los informes reflexivos del estudiantado describen ese trabajo de verificación, y no la redacción, como lo que produjo la postura crítica, y por eso el registro del juicio es lo que hay que calificar.
 
 **Para quienes desarrollan y quienes administran**

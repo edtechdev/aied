@@ -1,7 +1,7 @@
 ---
 title: Los entornos de aprendizaje como sistemas
 created: "2026-11-23T14:15:00-05:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-11-28T10:30:00-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition]
@@ -11,7 +11,7 @@ institutions: [governance, educational-policy-ai, change-management, institution
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/learning-environments-as-systems
-source_updated: "2026-11-23T11:20:00-05:00"
+source_updated: "2026-11-26T03:25:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -21,6 +21,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [ai-education, learning-design, curriculum-design, learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition, situated-learning, research-methods-aied, design-based-research, ai-ed-evaluation, change-management, governance, educational-policy-ai, institutional-ai-infrastructure, technology-acceptance-model, network-analysis, learning-analytics, feedback, assessment, agency, human-ai-collaboration, teacher-role, educational-development, critical-thinking, computational-thinking, theories-and-frameworks, learning-sciences, student-engagement, metacognition, shadow-ai]
 connected_articles: [teeni-control-ai-by-design-human-learning-2026, mishra-control-vs-agency-history-2025, leveraging-complex-systems-leading-for-transformative-change, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, gnadlinger-educator-perspectives-its-design-2026, assessment-feedback-trilemma-model-2026, trikonet-trivalence-co-creativity-2026, pandey-davies-he-governance-administrative-ai-2026, ai-higher-ed-service-delivery-systematic-review-2026, nyale-ai-integrated-workplaces-digital-capability-2026, metacognitive-learning-scenarios-taxonomy, in-the-loop-educational-ai-learning-sciences-2026, videla-why-education-cannot-be-automated-2026, watson-generative-ai-meaning-mediating-infrastructure-2026, zhao-genai-literacy-administrative-work-2026, learner-agency-ai-simulation-2026, cheeseman-human-in-the-loop-humanness-higher-ed-2026, activity-theory-teachers-adoption-ai-sem-2026]
+
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -98,15 +99,23 @@ El uso en el nivel de diseño consiste en planificar las consecuencias en nivele
 
 [[zhao-genai-literacy-administrative-work-2026|Zhao (2026)]] muestra lo que ocurre cuando los niveles se estudian por separado. Al encuestar al personal administrativo de centros de formación profesional en el noreste de China, el estudio vincula la alfabetización en IA generativa con el comportamiento laboral innovador —un hallazgo a nivel individual— mientras que las condiciones que hacen posible ese comportamiento se sitúan en el nivel institucional. La brecha entre ambos es donde fracasa la implementación.
 
-[[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner y Brezovec (2026)]] sostienen que la IA generativa importa menos por salidas aisladas que como **infraestructura mediadora del significado**: mediante la transducción semánt reformatea prompts, [[rubrics|rúbricas]], retroalimentación y géneros disciplinares en formas comunicativamente plausibles, cambiando quién puede ser reconocido como participante legítimo. Esa es una afirmación de sistemas sobre el entorno y no sobre la herramienta, y conecta la postura con la [[equity-in-ai-education|equidad]] —la inclusión y la exclusión se vuelven procesos comunicativos selectivos y no propiedades de la capacidad individual.
+[[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner y Brezovec (2026)]] sostienen que la IA generativa importa menos por salidas aisladas que como **infraestructura mediadora del significado**: mediante la transducción semántica reformatea prompts, [[rubrics|rúbricas]], retroalimentación y géneros disciplinares en formas comunicativamente plausibles, cambiando quién puede ser reconocido como participante legítimo. Esa es una afirmación de sistemas sobre el entorno y no sobre la herramienta, y conecta la postura con la [[equity-in-ai-education|equidad]] —la inclusión y la exclusión se vuelven procesos comunicativos selectivos y no propiedades de la capacidad individual.
 
-## Conexiones con conceptos relacionados
+## Límites con conceptos vecinos
 
 La [[ai-education|IA en la educación]] es el concepto paraguas, y esta postura es una de sus lentes analíticas. La postura está más cerca del [[learning-design|diseño del aprendizaje]] y el [[curriculum-design|diseño curricular]] en el nivel del curso, y de los [[research-methods-aied|métodos de investigación]] y la [[ai-ed-evaluation|evaluación]], que deciden qué nivel mide un estudio. La [[governance|gobernanza]], la [[educational-policy-ai|política]] y la [[institutional-ai-infrastructure|infraestructura institucional]] ostentan el nivel institucional; la [[change-management|gestión del cambio]] es la práctica de mover una institución de un estado estable a otro.
 
 Sus vecinos teóricos son las [[learning-theories|teorías del aprendizaje]] y las [[theories-and-frameworks|teorías y marcos]]; la [[activity-theory-aied|teoría de la actividad]], que aporta el diagnóstico de las contradicciones; la [[distributed-cognition|cognición distribuida]] y el [[situated-learning|aprendizaje situado]], que localizan la cognición entre personas y contextos; y el [[network-analysis|análisis de redes]], que operativiza la imagen de partes e interacciones como método.
 
 Dos límites conviene declararlos sin ambigüedad. El [[computational-thinking|pensamiento computacional]] lleva el **pensamiento de sistemas** como una de sus propias prácticas —la capacidad de definir los límites de un sistema y sintetizar interacciones de micro-nivel en comportamiento de macro-nivel—, que es una capacidad *cognitiva* de quien aprende y no una propiedad del entorno; véase esa página para la evidencia dirigida al estudiantado. Y el [[critical-thinking|pensamiento crítico]] no es una tradición de sistemas, aunque ambos se enseñen a menudo juntos. Mantener la postura a nivel de entorno separada de la capacidad a nivel de quien aprende es lo que evita confundirlas.
+
+## Implicaciones para la práctica
+
+- **Profesorado.** Nombre el nivel al que apunta un cambio y pregunte después qué se mueve un nivel por encima y uno por debajo.
+- **Diseñadores de cursos.** Compruebe qué entra en el curso desde las normas institucionales y la política de evaluación antes de culpar a una herramienta por un resultado que produjo el contexto.
+- **Formadores del profesorado.** Busque bucles unidireccionales: un panel que informa sin habilitar la acción deja el juicio del docente donde estaba.
+- **Responsables de la administración.** Planifique la carga de trabajo, el apoyo y la contratación junto con el piloto, porque es ahí donde suele detenerse un cambio exitoso a nivel de curso.
+- **Investigadores.** Declare por separado el nivel que mide y el nivel que afirma, y nombre después el mecanismo por el que un efecto cruzó entre ambos.
 
 ## Concepciones erróneas
 

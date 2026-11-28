@@ -1,7 +1,7 @@
 ---
 title: Implicación del estudiantado
 created: "2026-09-25T04:03:10-04:00"
-updated: "2026-11-17T15:00:00-05:00"
+updated: "2026-11-28T10:30:00-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [motivation, self-regulated-learning, student-engagement]
@@ -11,7 +11,7 @@ level: [higher ed]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/student-engagement
-source_updated: "2026-11-16T05:34:40-05:00"
+source_updated: "2026-11-28T03:30:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -32,7 +32,7 @@ ai_assist:
     date: "2026-09-28"
     agent: hermes-agent
 connected_concepts: [learners, pedagogical-partnerships, community-of-inquiry, eportfolio, online-teaching-and-learning, motivation, self-determination-theory, student-experience, learning-analytics, educational-measurement, self-regulated-learning, cognitive-offloading, metacognition, student-modeling, adaptive-learning, research-methods-aied, higher-ed, framing-ai-use-for-students, stakeholders, self-report-measures, productive-failure, reflection]
-connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, rho-disengaged-conversational-behaviors-2026, assigned-ai-preclass-student-engagement-2026, confident-but-absent-ai-use-absenteeism-2026, gai-advocacy-practice-art-education-2026, e3sense-multimodal-learner-engagement-sensing-2026, student-attention-estimation-fairness-2026, ai-student-engagement-online-learning-review-2025, long-ai-higher-ed-engagement-teaching-methods-2026, genai-motivation-engagement-2026, critical-engagement-code-completion, icap-cognitive-engagement-llm-agents, genai-tutor-engagement-patterns, polished-artifacts-fragile-engagement-2026, ai-availability-student-motivation, genai-performance-vs-learning, scaffolding-critical-engagement-genai-minority-students, engagement-intensity-learner-modeling, learning-engagement-assistant-lea, engagement-assessment-video, engagement-forecasting-its, interactive-learning-dashboards-engagement, tts-dialogue-lessons-learner-characteristics-2026, wang-goal-setting-ai-engagement-2026, chatbot-engagement-genai-competency-emotion-2026, student-ai-conversations-cognitive-engagement-2026, gpt4-feedback-student-activation-2026, genai-writing-program-primary-l2-motivation-engagement, ai-ive-pbl-vocational-design-creativity-2026, domain-specific-chatbot-stem-enthusiasm-2025, ai-literacy-learning-engagement-psych-capital-2026, studentbench-ai-human-tutoring-gre-2026, liu-course-integrated-ai-tutoring-rct-2026, eight-mode-ai-engagement-typology-2026, al-nafjan-genai-eap-writing-engagement-2026, reding-discussion-boards-tam-ai-analytics-2026]
+connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, rho-disengaged-conversational-behaviors-2026, assigned-ai-preclass-student-engagement-2026, confident-but-absent-ai-use-absenteeism-2026, gai-advocacy-practice-art-education-2026, e3sense-multimodal-learner-engagement-sensing-2026, student-attention-estimation-fairness-2026, ai-student-engagement-online-learning-review-2025, long-ai-higher-ed-engagement-teaching-methods-2026, genai-motivation-engagement-2026, critical-engagement-code-completion, icap-cognitive-engagement-llm-agents, genai-tutor-engagement-patterns, polished-artifacts-fragile-engagement-2026, ai-availability-student-motivation, genai-performance-vs-learning, scaffolding-critical-engagement-genai-minority-students, engagement-intensity-learner-modeling, learning-engagement-assistant-lea, engagement-assessment-video, engagement-forecasting-its, interactive-learning-dashboards-engagement, tts-dialogue-lessons-learner-characteristics-2026, wang-goal-setting-ai-engagement-2026, chatbot-engagement-genai-competency-emotion-2026, student-ai-conversations-cognitive-engagement-2026, gpt4-feedback-student-activation-2026, genai-writing-program-primary-l2-motivation-engagement, ai-ive-pbl-vocational-design-creativity-2026, domain-specific-chatbot-stem-enthusiasm-2025, ai-literacy-learning-engagement-psych-capital-2026, studentbench-ai-human-tutoring-gre-2026, liu-course-integrated-ai-tutoring-rct-2026, eight-mode-ai-engagement-typology-2026, al-nafjan-genai-eap-writing-engagement-2026, reding-discussion-boards-tam-ai-analytics-2026, polanco-dewitte-curriculum-tailoring-premium-2025]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -101,6 +101,8 @@ Cuando publicar se califica, un recuento de publicaciones no puede separar la im
 - **Las restricciones de equidad necesitan sujetos reservados para sostenerse.** El regularizador dirigido por género de un estimador multimodal de atención redujo la brecha de MAE de validación de 0,02 a 0,005, pero aumentó tanto la brecha como el error del peor grupo en sujetos reservados, así que la validación repetida a nivel de sujeto y consciente de los subgrupos pertenece a cualquier afirmación sobre detección de implicación ([[student-attention-estimation-fairness-2026|Fragkiadakis et al. (2026)]]).
 
 - **La implicación como señal de modelado del estudiantado:** [[engagement-intensity-learner-modeling|La intensidad de la implicación como señal de modelado del estudiantado]] usa la fuerza de la implicación para informar sistemas de IA adaptativos, y sitúa las métricas de implicación como entradas del [[student-modeling|modelado del estudiantado]] y del [[adaptive-learning|aprendizaje adaptativo]], y no solo como salidas de evaluación.
+
+**La finalización puede ser la medida de la implicación, si la tarea encaja en el tiempo.** En un [[rct|ensayo aleatorizado]] preregistrado en Flandes con 2.440 estudiantes de secundaria, el abandono se trató como el resultado y no como una molestia: el módulo cabía en tres periodos supervisados de 50 minutos, de modo que quien lo dejaba había elegido desimplicarse. La asignación a un chatbot adaptado al currículo elevó la finalización 13,2 puntos porcentuales frente a una línea base de control del 23,8%, mientras que un chatbot genérico no produjo ningún cambio significativo. Las dos herramientas también seleccionaron finalizadores distintos. El brazo genérico retuvo al estudiantado con mayor rendimiento previo (0,079 SD, p < 0,001) y mayor autoconfianza inicial (p = 0,007), mientras que el brazo adaptado neutralizó en gran medida la selección por habilidad (una diferencia de 0,032 SD, p = 0,082) ([[polanco-dewitte-curriculum-tailoring-premium-2025|Polanco-Jiménez y De Witte, 2025]]). La atrición diferencial es, por tanto, a la vez un resultado de implicación que debe informarse y una amenaza para cualquier estimación de aprendizaje calculada solo con quienes completan.
 
 ## Implicación frente a aprendizaje
 

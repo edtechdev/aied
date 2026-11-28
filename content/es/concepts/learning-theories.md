@@ -1,7 +1,7 @@
 ---
 title: Teorías del aprendizaje
 created: "2026-09-28T19:11:03-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-11-28T10:30:00-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [behaviorism, learning-theories, metacognition, self-regulated-learning]
@@ -10,7 +10,7 @@ level: [higher ed]
 confidence: high
 connected_faqs: [research-gaps-aied]
 translation_of: concepts/learning-theories
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-24T01:20:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -62,6 +62,8 @@ Varias familias de teorías del aprendizaje reaparecen en la investigación, cad
 - **Contexto y actividad de aprendizaje.** El [[experiential-learning|aprendizaje experiencial]], el [[active-learning|aprendizaje activo]], el [[project-based-learning|aprendizaje basado en proyectos]], el [[collaborative-learning|aprendizaje colaborativo]], la [[transfer-of-learning|transferencia del aprendizaje]], las [[desirable-difficulties|dificultades deseables]] y el [[embodied-learning|aprendizaje corporeizado]] describen los tipos de actividad y de contexto que producen un aprendizaje duradero.
 
 Una revisión sistemática de 2026 sobre 163 estudios de IA generativa sitúa la literatura en cinco tradiciones teóricas y encuentra dominantes los diseños constructivistas y conectivistas, con los diseños conductistas de refuerzo confinados en gran medida a plataformas adaptativas de nivel primario ([[saranya-pedagogical-practices-genai-learning-theories-2026|Saranya y Saravanan, 2026]]). Quienes hicieron la revisión infirieron la teoría de cada estudio a partir de la práctica descrita, porque los estudios primarios rara vez nombraban una, lo que es en sí mismo un hallazgo sobre cómo informa la teoría el campo.
+
+La brecha teórica se amplía cuando los agentes actúan sin que se les pida. [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al. (2026)]] codifican 170 trabajos sobre IA agéntica en educación y encuentran que 153 (90,0%) no movilizan ninguna teoría del aprendizaje, 6 (3,5%) nombran una y 164 (96,5%) no muestran integración más allá de una mención superficial. Los marcos centrales están casi ausentes: la [[cognitive-offloading|carga cognitiva]] aparece en un trabajo, mientras que la teoría de esquemas y la [[sociocultural-learning|teoría sociocultural]] no aparecen en ninguno, pese a que las tres afectan directamente a cómo un agente debería pautar, estructurar y mediar la enseñanza. La revisión propone la anticipación del andamiaje, la carga de autonomía y la autonomía distribuida como constructos para extender los marcos existentes a agentes que toman la iniciativa.
 
 ## Las teorías del aprendizaje y las ganancias de aprendizaje
 

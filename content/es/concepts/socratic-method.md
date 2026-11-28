@@ -2,7 +2,7 @@
 connected_resources: [matt-pocock-skills, context-aideatext]
 title: Método socrático
 created: "2026-09-28T20:10:39-04:00"
-updated: "2026-11-17T15:00:00-05:00"
+updated: "2026-11-28T10:30:00-05:00"
 type: concept
 foundations: [ai-education, critical-thinking]
 pedagogy: [metacognition, scaffolding]
@@ -12,7 +12,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/socratic-method
-source_updated: "2026-11-16T05:34:25-05:00"
+source_updated: "2026-11-26T13:42:00-05:00"
 translation_note: "Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-10-14"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, scaffolding, intelligent-tutoring, learning-analytics, stem-education, student-modeling, student-experience, agentic-ai, metacognition, knowledge-tracing, adaptive-learning, generative-ai, cognitive-offloading, self-regulated-learning, formative-assessment, ai-literacy, agency, critical-thinking, pedagogy, productive-failure]
-connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-standardized-patient-scaffolding-medical-2026, hashmi-socratic-physics-chatbot-2025, ai-agents-constructive-conflict-design-education-2026, syal-multimodal-dialogue-stem-2026, retrieval-augmented-tutoring-algorithm-kite, genai-performance-vs-learning, embodied-inquiry-ai-facilitator-physics-2026, prober-ai-inquiry-writing, generative-ai-guardrails-harm-learning, stanford-evidence-base-ai-k12-2026, puech-pedagogical-steering-llm-productive-failure-2025, wang-safety-gap-productive-struggle-2026, rhaimi-productivemath-2025, lukesova-clue-before-correction-2026, socratic-nuclear-ai-learning, lftutor-logical-fallacy-education-2026, guardrails-ai-teaching-assistants-programming-2026, genai-socratic-tutor-biology-argumentation-2026, etq-ai-conversational-teacher-training-2026, socratic-probing-agent-physics-cave-detection-2026, jackson-ai-chatbots-learning-assistants-cs-2026]
+connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-standardized-patient-scaffolding-medical-2026, hashmi-socratic-physics-chatbot-2025, ai-agents-constructive-conflict-design-education-2026, syal-multimodal-dialogue-stem-2026, retrieval-augmented-tutoring-algorithm-kite, genai-performance-vs-learning, embodied-inquiry-ai-facilitator-physics-2026, prober-ai-inquiry-writing, generative-ai-guardrails-harm-learning, stanford-evidence-base-ai-k12-2026, puech-pedagogical-steering-llm-productive-failure-2025, wang-safety-gap-productive-struggle-2026, rhaimi-productivemath-2025, lukesova-clue-before-correction-2026, socratic-nuclear-ai-learning, lftutor-logical-fallacy-education-2026, guardrails-ai-teaching-assistants-programming-2026, genai-socratic-tutor-biology-argumentation-2026, etq-ai-conversational-teacher-training-2026, socratic-probing-agent-physics-cave-detection-2026, jackson-ai-chatbots-learning-assistants-cs-2026, mikaelyan-socratic-challenger-2026]
 ---
 
 *Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa.*
@@ -96,6 +96,8 @@ El apoyo causal más fuerte a favor de la restricción apunta en la dirección c
 En la formación de entrevistas [[medical-education|clínicas]], [[ai-standardized-patient-scaffolding-medical-2026|el ensayo MeduAI-SP (Yang et al., 2026)]] hizo que el [[pedagogical-agent|agente tutor]] emitiera indicaciones socráticas solo ante una necesidad marcada — historial clave ausente, cierre prematuro, punto muerto conversacional o ruptura de la comunicación — formulándolas como preguntas reflexivas tales como si la información recabada bastaba para respaldar el diagnóstico principal. Los estudiantes formados bajo este andamiaje socrático obtuvieron 31 puntos porcentuales más en el ítem observable de la lista de comprobación «expresar empatía» (P corregida de Holm = 8,30e-4) y 0,90 puntos más en el dominio de comunicación de la OSCE en escala 1–5 (P = 4,50e-4), vinculando el cuestionamiento que no da respuestas a ganancias medibles en comunicación centrada en el paciente más que a la precisión diagnóstica (84% frente a 86%; P = 1,000).
 
 La fidelidad no está garantizada por la configuración: un facilitador de ISLE configurado a propósito restableció el orden de prueba antes de predicción que los estudiantes habían invertido, pero al ser apremiado a «solo dinos» qué pesaba más produjo masas que nadie había medido, cruzando del cuestionamiento a la fabricación de datos ([[embodied-inquiry-ai-facilitator-physics-2026|Tufino y Damiani (2026)]]).
+
+[[mikaelyan-socratic-challenger-2026|Mikaelyan et al. (2026)]] trazaron un flujo de trabajo socrático de ocho pasos con IA generativa en un curso universitario y encontraron que 22 de 45 reflexiones contenían un lenguaje metacognitivo explícito, mientras que las valoraciones de los pasos fueron altas; no se midió ningún resultado de aprendizaje.
 
 ## Evidencia de la investigación
 

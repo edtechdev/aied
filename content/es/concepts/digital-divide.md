@@ -1,7 +1,7 @@
 ---
 title: Brecha digital
 created: "2026-09-28T21:03:34-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-28T10:30:00-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13]
 connected_resources: [public-ai-libraries]
 type: concept
@@ -9,7 +9,7 @@ foundations: [ai-education, ai-literacy]
 ethics: [accessibility, equity-in-ai-education]
 confidence: high
 translation_of: concepts/digital-divide
-source_updated: "2026-11-21T10:00:49-05:00"
+source_updated: "2026-11-25T21:00:12-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -26,7 +26,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [differential-effects-across-learner-groups, remote-proctoring, equity-in-ai-education, ai-literacy, ethics, bias-mitigation, ai-education, higher-ed, student-experience, parents-and-families]
-connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-nigerian-higher-education-2026, ai-divide-ses-personality-primary-education-2026, ai-science-chemistry-education-systematic-review-2025, amol-ai-egovernance-digital-inclusion-2026, arc-hubs-k12-ai-robotics-rural-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, bilingual-llm-lecture-companion-srl-2026, caee-digital-twins-stem-education-systematic-review-2026, llmersion-local-first-language-learning-2026, lodge-loble-cognitive-offloading-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, multilingual-adaptive-learning-nigeria-2026, oecd-digital-education-outlook-2026, prompt-privilege-equitable-ai-access-2026, raut-ai-rural-education-india-2026, rodrigues-aied-unplugged-numeracy-2026, school-ai-education-readiness-gaps-agency-2026, sec-ai-literacy-narrative-review-2026, structural-silence-underrepresented-language-ai-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, unesco-ai-guidelines-chemical-education-2026, watanabe-genai-education-gap-europe-2026]
+connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-nigerian-higher-education-2026, ai-divide-ses-personality-primary-education-2026, ai-science-chemistry-education-systematic-review-2025, amol-ai-egovernance-digital-inclusion-2026, arc-hubs-k12-ai-robotics-rural-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, bilingual-llm-lecture-companion-srl-2026, caee-digital-twins-stem-education-systematic-review-2026, llmersion-local-first-language-learning-2026, lodge-loble-cognitive-offloading-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, multilingual-adaptive-learning-nigeria-2026, oecd-digital-education-outlook-2026, prompt-privilege-equitable-ai-access-2026, raut-ai-rural-education-india-2026, rodrigues-aied-unplugged-numeracy-2026, school-ai-education-readiness-gaps-agency-2026, sec-ai-literacy-narrative-review-2026, structural-silence-underrepresented-language-ai-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, unesco-ai-guidelines-chemical-education-2026, watanabe-genai-education-gap-europe-2026, ma-ai-medical-education-lmic-2026, kreutz-media-repertoires-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -60,8 +60,11 @@ El giro hacia la inferencia en el borde añade una dimensión de hardware a la b
 
 - **El cambio de código es su propia exclusión.** La mayoría de las [[llm|herramientas de IA]] para clases magistrales presuponen audio monolingüe en inglés e internet fiable, lo que excluye a las aulas que mezclan el inglés con una lengua del hogar; los datos UDISE+ de la India situaban el acceso a internet en las escuelas cerca del 54%, con una brecha urbano-rural de 24 puntos, y un compañero bilingüe responde con transcripción en el dispositivo y almacenamiento local primero ([[bilingual-llm-lecture-companion-srl-2026|Malhotra, 2026]]).
 
-- **Desagregue el uso, no solo el acceso.** [[raut-ai-rural-education-india-2026|La revisión integradora de Raut]] informa de que entre adolescentes rurales de India de 14 a 16 años, el 85,5% de los chicos y el 79,4% de las chicas dijeron que podían usar un teléfono inteligente, de modo que la disponibilidad en el hogar subestima una brecha de género en el uso práctico.
 - **Los servicios digitales públicos reproducen la brecha.** La plataforma de gobierno electrónico eCitizen de Kenia está principalmente en inglés, con un uso limitado del suajili y una interfaz solo de texto, lo que excluye a jóvenes con baja alfabetización, con discapacidad visual y de zonas rurales; las entrevistas y una mesa redonda de once personas en cuatro plataformas de medios de vida (Ajira Digital, KRA iTax, HELB, YEDF) apuntan a las tecnologías lingüísticas y a un diseño basado en WCAG 2.1 como las palancas de inclusión ([[amol-ai-egovernance-digital-inclusion-2026|Amol y Wanzare (2026)]]).
+
+- **Desagregue el uso, no solo el acceso.** [[raut-ai-rural-education-india-2026|La revisión integradora de Raut]] informa de que entre adolescentes rurales de India de 14 a 16 años, el 85,5% de los chicos y el 79,4% de las chicas dijeron que podían usar un teléfono inteligente, de modo que la disponibilidad en el hogar subestima una brecha de género en el uso práctico.
+
+- **El nivel de recursos determina a qué IA llega un aula.** Una revisión de alcance sobre la IA en la educación médica encontró que los entornos de bajos ingresos informaban de herramientas conversacionales accesibles como Snapchat AI para tareas y preparación de exámenes, mientras que los entornos con más recursos desplegaban sistemas especializados, entre ellos herramientas de cribado prenatal, plataformas de enseñanza con casos virtuales y sistemas de apoyo clínico ([[ma-ai-medical-education-lmic-2026|Ma et al. (2026)]]). Las barreras señaladas, entre ellas la disponibilidad de infraestructura, el acceso a la red, la privacidad de los datos y la adaptación lingüística, se sitúan en el primer y el segundo nivel de la brecha y no solo en la capacidad del modelo, lo que convierte esto en una cuestión de [[equity-in-ai-education|equidad]] tanto como técnica.
 
 ## La IA profundiza las brechas (y puede cerrarlas)
 
@@ -90,6 +93,8 @@ La instrucción escolar estructurada sobre IA es un catalizador psicológico per
 
 - **Esta brecha puede ser más superficial que la de internet.** Al emparejar el uso de IA generativa de 2025 de cada país con el año de internet con un uso global comparable, la brecha educativa era menor en 13 de los 16 países que pudieron emparejarse, de 35 ([[watanabe-genai-education-gap-europe-2026|Watanabe (2026)]]).
 - **Un nivel de capacidad anida dentro del acceso.** El profesorado que pagaba de su bolsillo una suscripción mensual de \$20 informó de más errores y de una funcionalidad restringida que sus colegas con cuentas institucionales de pago, una brecha en lo que la herramienta puede hacer y no en si es accesible ([[negash-genai-lecturers-somaliland-2026|Negash (2026)]]).
+
+[[kreutz-media-repertoires-2026|Kreutz (2026)]] reformula el tercer nivel como una propiedad de la estructura del repertorio: la brecha de IA es la oportunidad desigual de construir un repertorio mediático vinculado al aprendizaje en el que la IA generativa se combine con libros de texto, fuentes especializadas y apoyo social para la verificación, y no solo el acceso o la competencia.
 
 ## Conexiones con conceptos relacionados
 

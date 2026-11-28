@@ -1,7 +1,7 @@
 ---
 title: Sistemas de recomendación y rutas de aprendizaje
 created: "2026-09-28T19:10:33-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-11-28T10:30:00-05:00"
 type: concept
 foundations: [curriculum-design]
 technology: [adaptive-learning, knowledge-graph, learning-analytics, personalized-learning]
@@ -12,7 +12,7 @@ audience: [instructors, learners, researchers, instructional designers, software
 level: [higher ed, k 12]
 discipline: [cs education, learning sciences]
 translation_of: concepts/recommender-systems-and-learning-paths
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-26T10:35:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -96,6 +96,8 @@ Los tres conceptos adyacentes cubren terreno contiguo y deberían leerse juntas.
 La base de evidencia tiene una forma consistente: métricas de ordenación offline sólidas y evidencia débil sobre el aprendizaje. Los dos estudios de recomendación anteriores se evalúan sobre registros de interacción históricos y lo dicen, y los autores de FC–GC piden explícitamente evaluaciones docentes, estudios con estudiantes y experimentos basados en resultados. El sesgo de popularidad sobrevivió a un objetivo de entrenamiento consciente de la equidad en un sistema, así que el campo todavía no puede señalar una corrección de reordenación o regularización que cambie de forma fiable la exposición, y las auditorías de equidad siguen limitadas por lo que contienen los registros del LMS. El arranque en frío se aborda arquitectónicamente, mediante la estructura semántica, pero no se contrasta con usuarios genuinamente nuevos en un despliegue real. La eficiencia de las rutas está mejor evidenciada, aunque las cifras de eficiencia siguen apoyándose en un estudio y una familia de algoritmos, y una ruta más corta no es automáticamente mejor si elimina el [[desirable-difficulties|esfuerzo productivo]] que quien aprende necesita. El trabajo formal de optimización de rutas afina la idea en ambas direcciones: garantizar un problema duro dice poco sobre un corpus concreto, ya que un escalador de colinas alcanzó lo más alto de la [[rubrics|rúbrica]] de [[retrieval-spacing-interleaving|intercalado]] en todos los perfiles reales pese a las pruebas de NP-completitud, y una ruta calificada con 3,54 en una rúbrica derivada de la teoría sigue siendo una ruta que nadie ha probado con estudiantes, así que la calidad de la rúbrica es un proxy orientado al diseñador para la evidencia de resultados y no un sustituto de ella. El vocabulario también es inestable: [[ikram-ai-personalized-learning-review-2026|Ikram y sus colegas (2026)]], en una revisión [[meta-analysis-systematic-review|PRISMA]] de 31 artículos indexados en Scopus (2013–2025), informan de efectos cognitivos de medianos a grandes (g = 0,50–0,70) para los sistemas adaptativos habilitados por IA, fuertemente moderados por la calidad de la implementación y el [[research-methods-aied|diseño del estudio]].
 
 La misma literatura ha comenzado a proponer remedios para el estrechamiento, aunque todavía no a ponerlos a prueba. [[najem-behavioral-clustering-adaptive-learning-recommendation-2026|Najem, Zaoui Seghroucheni y Ziti (2026)]] agrupan 14.003 registros de estudiantes a partir de 12 entradas autodeclaradas de tipo conductual, psicológico y ambiental en seis perfiles con K-Means++ y una separación marcada (Silueta 0,62; η² = 0,770 sobre la calificación final, con una diferencia media de 40,17 puntos en la puntuación del examen entre los perfiles más alto y más bajo). Después asignan los perfiles a objetos de aprendizaje mediante una puntuación de afinidad combinada con una matriz de correspondencia de Felder-Silverman y un término de regularización de diversidad (λ = 0,30) cuyo propósito explícito es evitar que un recomendador colapse hacia lo que un perfil ya prefiere. El diseño es la contribución y la evidencia no lo es: la capa de recomendación es conceptual y no informa de ningún despliegue ni medida de resultados, y los autores señalan que las entradas del agrupamiento son proxies autodeclarados y no trazas de interacción del LMS. Es una respuesta candidata a la laguna de regularización, aún a la espera de la validación que el campo dice que le falta.
+
+- **La mayor parte de la exactitud offline puede ser la política de secuenciación de la plataforma.** Sobre ocho conjuntos de datos públicos, [[jdidou-learning-platform-not-learner-recommender-2026|Jdidou (2026)]] encontró que los predictores que no leen más que la última actividad alcanzada llegaban a 0,81–1,00 de la exactitud del mejor método (mediana 0,95), lo que deja una mejora personalizada significativa de solo 0,007–0,102 NDCG@10.
 
 ## Concepciones erróneas
 

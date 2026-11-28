@@ -1,7 +1,7 @@
 ---
 title: Teoría de la autodeterminación
 created: "2026-09-28T18:17:50-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-11-28T10:30:00-05:00"
 type: concept
 foundations: [ai-education, teacher-ai-competency]
 pedagogy: [motivation, self-determination-theory]
@@ -9,7 +9,7 @@ technology: [affective-computing]
 audience: [learners]
 confidence: high
 translation_of: concepts/self-determination-theory
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-24T07:20:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -22,7 +22,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [motivation, student-experience, affective-computing, affective-tutoring, self-regulated-learning, teacher-ai-competency, educational-development, professional-training, cognitive-offloading, student-engagement, ai-education, learning-theories]
-connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, tts-dialogue-lessons-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026]
+connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, tts-dialogue-lessons-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -55,6 +55,8 @@ Un resultado de aula que contrasta muestra que las necesidades no se mueven junt
 Aquí la ganancia motivacional la aportó la autonomía, no la facilidad. Un [[rct|ECA]] de tres brazos encontró que un tutor que retenía las pistas y mantenía al estudiantado construyendo su propia solución fue el único brazo que elevó la motivación intrínseca (2,82 frente a 2,42), mientras que un ChatGPT sin restricciones, que entrega la respuesta, no lo logró (2,64, p = 0,076) ([[bassner-performance-learning-dissociation-ai-programming-2026|Bassner et al. (2026)]]).
 
 Una prueba configuracional afina el argumento: entre 498 estudiantes universitarios de medicina, el uso de IA generativa solo se asoció débilmente con la satisfacción de las necesidades (β = 0,155) y resultó innecesario para una implicación alta, mientras que la satisfacción de la necesidad de competencia fue la condición central en la configuración más fuerte ([[genai-learning-engagement-medical-undergraduates-2026|He et al. (2026)]]).
+
+En el plano colectivo, [[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya y Yildiz Durak (2026)]] clasificaron 18 actividades de modelización matemática mediadas por ChatGPT-4o frente a la autonomía, la competencia y la relación con los demás colectivas, junto con rasgos de [[sociocultural-learning|regulación socialmente compartida]]. ChatGPT-4o se juzgó eficaz para la competencia y la autonomía pero limitado en la relación con los demás, y pocas actividades la abordaban de forma directa.
 
 **Dos trayectorias desde el clima de aprendizaje hasta el uso de la IA.** [[dual-ai-learning-pathways-sdt-2026|Shen y Arunrugstichai (2026)]] integran la SDT con el modelo Hook de implicación conductual para explicar por qué el uso de IA generativa va del apoyo constructivo a la dependencia compulsiva. En datos de encuesta transversal de **508 estudiantes universitarios** con distintos antecedentes de secundaria y contextos actuales (China y Tailandia), los informes retrospectivos de **presión frente a apoyo a la autonomía en la secundaria** predijeron de forma diferencial cuál de las dos trayectorias seguían los estudiantes al llegar a la universidad —una hacia un uso constructivo y autónomo de la IA generativa y otra hacia la dependencia compulsiva—, con resultados consistentes en los análisis multigrupo entre contextos. El modelo vincula los procesos motivacionales de la SDT con la calidad percibida del aprendizaje apoyado por IA, y enmarca el apoyo a la autonomía como una palanca que orienta al estudiantado hacia un uso productivo y no dependiente de la IA.
 

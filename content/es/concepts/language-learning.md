@@ -2,7 +2,7 @@
 connected_resources: [mglearn]
 title: Aprendizaje de lenguas
 created: "2026-09-28T20:12:29-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-11-28T10:30:00-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -11,7 +11,7 @@ discipline: [language learning, writing education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/language-learning
-source_updated: "2026-11-23T12:00:00-05:00"
+source_updated: "2026-11-26T12:50:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -37,7 +37,7 @@ ai_assist:
     agent: hermes-agent
 connected_faqs: [ai-support-reading-comprehension]
 connected_concepts: [eportfolio, writing-education, reading-education, ai-literacy, equity-in-ai-education, assessment-validity, bias-mitigation, inclusive-learning, special-education, intelligent-tutoring, generative-ai, student-experience, higher-ed, k-12, discipline-specific-aied, english-education, speech-and-voice-technologies]
-connected_articles: [chatbots-oral-proficiency-efl-systematic-review, student-ai-interaction-consecutive-interpreting-2026, wu-psychological-adaptation-ai-japanese-learning-2026, llm-agents-5e-esl-grammar-2026, gpt-item-generation-l2-listening-2026, bert-discourse-english-teaching-2026, ai-vs-human-assessment-efl-tpck-2026, governing-unseen-ai-literacy-language-teachers-2026, ai-guided-learning-audiovideo-2026, ai-interlocutor-l2-spoken-dialogue, robot-assisted-language-learning-meta-analysis-2026, self-referential-l2-writing-llm-assessment, ai-scoring-language-bias-physics, genai-linguistic-diversity-academic-writing, dyslexlens-dyslexic-learners-ai, tact-pedagogically-adaptive-esl-tutoring, ai-tools-arab-english-classrooms, structural-silence-underrepresented-language-ai-2026, instructor-designed-ai-tutors-foreign-language-sdt-2026, lukesova-clue-before-correction-2026, chatgpt-english-language-learning-malaysia, liu-emerging-tech-tefl-review-2026, wang-goal-setting-ai-engagement-2026, li-language-educators-genai-review-2026, asr-english-speaking-feedback-metacognition-2026, genai-writing-program-primary-l2-motivation-engagement, llmersion-local-first-language-learning-2026, ai-ethics-tensions-online-pedagogy-2026, ai-speaking-practice-communicative-readiness-2026, genai-social-annotation-epistemic-network-analysis-2026, acoustic-lexical-native-language-identification-learners-2026, xian-process-visualization-feedback-news-translation-2026, wordofa-genai-grammar-instruction-efl-2026, zhang-genai-l2-learning-meta-analysis-2026, wiboolyasarin-ai-chatbots-l2-literacy-2026]
+connected_articles: [chatbots-oral-proficiency-efl-systematic-review, student-ai-interaction-consecutive-interpreting-2026, wu-psychological-adaptation-ai-japanese-learning-2026, llm-agents-5e-esl-grammar-2026, gpt-item-generation-l2-listening-2026, bert-discourse-english-teaching-2026, ai-vs-human-assessment-efl-tpck-2026, governing-unseen-ai-literacy-language-teachers-2026, ai-guided-learning-audiovideo-2026, ai-interlocutor-l2-spoken-dialogue, robot-assisted-language-learning-meta-analysis-2026, self-referential-l2-writing-llm-assessment, ai-scoring-language-bias-physics, genai-linguistic-diversity-academic-writing, dyslexlens-dyslexic-learners-ai, tact-pedagogically-adaptive-esl-tutoring, ai-tools-arab-english-classrooms, structural-silence-underrepresented-language-ai-2026, instructor-designed-ai-tutors-foreign-language-sdt-2026, lukesova-clue-before-correction-2026, chatgpt-english-language-learning-malaysia, liu-emerging-tech-tefl-review-2026, wang-goal-setting-ai-engagement-2026, li-language-educators-genai-review-2026, asr-english-speaking-feedback-metacognition-2026, genai-writing-program-primary-l2-motivation-engagement, llmersion-local-first-language-learning-2026, ai-ethics-tensions-online-pedagogy-2026, ai-speaking-practice-communicative-readiness-2026, genai-social-annotation-epistemic-network-analysis-2026, acoustic-lexical-native-language-identification-learners-2026, xian-process-visualization-feedback-news-translation-2026, wordofa-genai-grammar-instruction-efl-2026, zhang-genai-l2-learning-meta-analysis-2026, wiboolyasarin-ai-chatbots-l2-literacy-2026, monteros-contreras-hybrid-feedback-efl-ecuador-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -112,6 +112,8 @@ La calidad del diseño, y no la frecuencia de uso, fue lo que sostuvo el efecto 
 La síntesis de Zhang, Aubrey, Wu y Chiu de 48 estudios controlados (N = 5196) encuentra que el beneficio de la IA generativa depende de la configuración y no de su presencia. El uso para retroalimentación y evaluación produjo el mayor efecto (g = 1.15) frente a g = 0.28 de la integración instruccional, y los modos dirigidos por quien aprende (g = 0.92) superaron a los autónomos (g = 0.34). La lectura no mostró ningún efecto significativo, y el g = 1.48 destacado en expresión oral cayó a g = 0.65 una vez eliminados tres valores atípicos extremos ([[zhang-genai-l2-learning-meta-analysis-2026|Zhang et al., 2026]]).
 
 Lo que hace pedagógicamente valioso a un chatbot se juzga de forma holística. Una evaluación psicométrica con 533 futuros docentes tailandeses, docentes en ejercicio y profesores universitarios desarrolló un conjunto de 47 ítems de características de diseño para chatbots gamificados de lectura y escritura en L2 construidos a propósito, y lo depuró hasta 39 ítems provisionales ([[wiboolyasarin-ai-chatbots-l2-literacy-2026|Wiboolyasarin et al., 2026]]). Una estructura interpretable de tres componentes (apoyo adaptativo e integrado en el aula, motivación gamificada y seguimiento del progreso, y contenido pedagógicamente rico y culturalmente relevante) convivió con correlaciones factoriales muy altas (0,883–0,926) y no superó las pruebas de validez discriminante. Un modelo bifactorial ajustó mejor: el profesorado valora una percepción general amplia de la calidad del diseño pedagógico con componentes más pequeños específicos del dominio, de modo que los tres dominios organizan las prioridades de diseño pero no son subescalas validadas. El instrumento es provisional y necesita validación independiente antes de usarse con fines evaluativos.
+
+En cuanto a la exactitud escrita, [[monteros-contreras-hybrid-feedback-efl-ecuador-2026|Monteros Campues y Contreras-Falcones (2026)]] no encontraron ninguna ventaja detectable de la retroalimentación con ChatGPT más la del docente frente a la retroalimentación solo del docente a lo largo de seis semanas con 41 escritores de nivel A2. Ambos grupos recibieron mediación docente y los intervalos fueron amplios, así que el resultado no establece ni la equivalencia ni la ausencia de un beneficio.
 
 ## Concepciones erróneas
 

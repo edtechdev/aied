@@ -1,16 +1,16 @@
 ---
 title: "Vibe-Coding Center"
 created: "2026-11-13T14:12:00-05:00"
-updated: "2026-11-13T14:12:00-05:00"
+updated: "2026-11-28T10:30:00-05:00"
 type: resource
-summary: "Una guía de campo para docentes que quieren construir un sitio educativo estático con un asistente de programación con IA: tres archivos Markdown de instrucciones para el diseño, la seguridad y la privacidad del estudiantado, con guías legibles y un paquete descargable."
+summary: "Una guía de campo para docentes que quieren construir un sitio educativo estático con un asistente de programación con IA: cuatro archivos Markdown de instrucciones para el diseño, la seguridad, la privacidad del estudiantado y la reparación, además de una biblioteca de habilidades listas para agentes y un paquete descargable."
 url: https://mguhlin.github.io/vcc/
 source_code: https://github.com/mguhlin/vcc
 author: "Miguel Guhlin"
 resource_type: [ebook or guide, collection of tools]
 access: [free]
 license: "MIT"
-last_verified: "2026-11-13"
+last_verified: "2026-11-24"
 foundations: [ai-literacy, learning-design, design-thinking]
 technology: [generative-ai, open-source, vibe-coding]
 ethics: [accessibility, privacy]
@@ -18,7 +18,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [k 12, higher ed]
 connected_resources: [vibes-diy, fpds-apps-and-resources]
 translation_of: resources/vibe-coding-center
-source_updated: "2026-11-13T12:45:00-05:00"
+source_updated: "2026-11-24T09:45:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -35,7 +35,9 @@ connected_concepts: [vibe-coding, ai-literacy, accessibility, learning-design, d
 
 ## Qué puede hacer con él
 
-Tres archivos de instrucciones concentran la orientación: `WEB_DESIGN.md`, `EDU_COMPLIANCE.md` y `securevcc.md`. Descárguelos en la raíz de un proyecto, complete la plantilla del resumen del proyecto y pida después al asistente que lea y aplique los tres; la guía insiste en que su presencia no equivale a activarlos, así que los archivos tienen que nombrarse en la petición. Guías legibles explican cada uno, incluido un recorrido «Tres comprobaciones esenciales antes de compartir»: recoger menos datos del estudiantado, inspeccionar una clave de API expuesta y ajustar el diseño de una herramienta a su tarea de aprendizaje. El paquete completo añade el sitio en sí, un paquete de indicaciones, una revisión de lanzamiento y scripts de reconstrucción, con un manifiesto SHA-256 para la descarga.
+Cuatro archivos de instrucciones concentran la orientación: `WEB_DESIGN.md`, `EDU_COMPLIANCE.md`, `securevcc.md` y una cuarta guía más reciente, Vibe-Code Rescue, para estabilizar un proyecto que no deja de romperse. Descárguelos en la raíz de un proyecto junto a un `PROJECT_BRIEF.md` completo que registre qué está construyendo y a quién sirve, y pida después al asistente que lea y aplique los cuatro; la guía es explícita en que la presencia no es activación, así que los archivos tienen que nombrarse en la petición. Guías legibles explican cada uno de ellos, incluido un recorrido «cuatro comprobaciones antes de compartir»: recoger menos datos del estudiantado, inspeccionar una clave de API expuesta, ajustar el diseño de una herramienta a su tarea de aprendizaje, y reproducir y reparar un error antes de confiar en la corrección.
+
+Junto a las guías hay una biblioteca de 25 habilidades reutilizables que cubren flujos de trabajo de aprendizaje, escritura, evidencia y desarrollo de aplicaciones, cada una en Markdown con un prompt de configuración y un prompt de uso, además de bocetos conceptuales e ilustraciones principales que sugieren aplicaciones acabadas en lugar de proporcionarlas. Cada habilidad también puede crearse dentro de un proyecto como habilidad de agente. El paquete completo contiene las cuatro guías destacadas, 29 archivos de habilidades listos para agentes contando las propias guías, los archivos de referencia y de procedencia de SecureVCC, ejemplos de punteros para AGENTS.md y CLAUDE.md, el arte principal y los dos explicativos visuales, y el código fuente del sitio con scripts de revisión de recursos y de reconstrucción. Junto a la descarga se incluye un manifiesto SHA-256, y la lectura no requiere cuenta.
 
 La página complementaria de [ejemplos de EduSynth Hub](https://mguhlin.github.io/funquiz/examples.html) muestra los resultados como herramientas estáticas que funcionan y no como capturas de pantalla: un generador de tarjetas de salida que escribe una pregunta en un nivel elegido de la taxonomía SOLO, un portafolio del estudiantado que es un único archivo HTML en GitHub Pages y una biblioteca de recursos de desarrollo profesional con búsqueda, todo ejecutándose en el cliente y sin inicio de sesión en un LMS.
 
@@ -45,4 +47,4 @@ Docentes y [[learning-design|diseñadores instruccionales]] de K-12 y educación
 
 ## Notas y advertencias
 
-El centro ofrece orientación, no un producto de cumplimiento normativo: el sitio no declara conformidad con su propio objetivo WCAG 2.2 AA, responde «no» a la pregunta «¿usar estos archivos hace que mi sitio cumpla la norma?» y advierte de que una revisión de ingeniería no sustituye la autorización del centro ni la revisión jurídica. El estante de seguridad apunta a axe-core, Gitleaks, ZAP y Playwright; son referencias y no software incluido, y las herramientas invasivas están pensadas para un objetivo desechable o explícitamente autorizado. La lectura no requiere cuenta. Reconstruir las páginas HTML requiere Python y `markdown-it-py`, que es una dependencia de compilación y no de quien visita el sitio. El repositorio tiene licencia MIT, mientras que las ilustraciones de terceros y los proyectos enlazados conservan sus propios términos, documentados en `CREDITS.md`.
+El centro ofrece orientación, no un producto de cumplimiento normativo: la guía educativa separa las salvaguardas de ingeniería de la revisión jurídica y de la autorización del centro, de modo que una revisión de ingeniería no sustituye a ninguna de las dos. La guía de seguridad pide evidencia de la fuente y pruebas sintéticas seguras en lugar de tratar un botón oculto, un inicio de sesión que funciona o un informe limpio de un escáner como prueba de que la información privada está protegida. Reconstruir las páginas HTML publicadas requiere Python y la dependencia indicada en `requirements.txt`, que es una dependencia de compilación y no de quien visita el sitio. El repositorio tiene licencia MIT, mientras que las ilustraciones de terceros y los proyectos enlazados conservan sus propios términos, documentados en `CREDITS.md`; el sitio atribuye el refinamiento del diseño a unslop, de Damir Sokolovsky, bajo CC BY 4.0.
