@@ -1,7 +1,7 @@
 ---
 title: Help-Seeking
 created: "2026-08-06T10:20:04-04:00"
-updated: "2026-11-19T09:58:08-05:00"
+updated: "2026-11-28T19:35:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [help-seeking, metacognition, scaffolding, self-regulated-learning]
@@ -57,6 +57,8 @@ The **affordance perspective** explains a key mechanism: when an interface makes
 ### The quality of help-seeking is measurable
 
 Two simple, interpretable indicators — premature hint requests and superficial hint reading — are computable from standard tutoring logs and are consistently associated with reduced [[learning-gains|learning gains]] across semesters, even after controlling for [[prior-knowledge|prior knowledge]]. This makes them practical for [[learning-analytics|learning analytics]] [[visualization|dashboards]] and real-time intervention, unlike complex machine-learned "gaming the system" detectors.([[lak2026-hint-button-unproductive-use|An et al. (2026)]])
+
+A help-seeking route can also open outside the course entirely. In [[lambert-genai-mental-health-support-students-2026|a survey of students at a UK university]], the most common reason students gave for using generative AI was advice when emotionally distressed, ahead of insights into mental health and ahead of using it as a personal therapist or coach — a form of help-seeking that the instructor never sees and cannot scaffold. [[lambert-genai-mental-health-support-students-2026|Lambert and colleagues (2026)]] read the pattern as informal help-seeking, concentrated among students with lower well-being and those with a declared disability. That turns a design question into a duty-of-care one: if a general-purpose tool is where a student first takes distress, the referral path to human support has to be visible from inside that interaction.
 
 ## Designing AI systems to promote productive help-seeking
 

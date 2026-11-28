@@ -1,7 +1,7 @@
 ---
 title: Well-Being
 created: "2026-08-13T18:30:57-04:00"
-updated: "2026-11-23T12:00:00-05:00"
+updated: "2026-11-28T19:35:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [motivation, social-emotional-learning]
@@ -75,6 +75,8 @@ A structural equation model of 502 university faculty found AI literacy predicte
 - **Detector anxiety as a well-being risk.** [[sovereign-hive-titl-further-education-2026|Herron (2026)]] names "flagxiety" — anxiety induced by fear of unreliable [[ai-detection|AI-detector]] allegations — and argues that marginalized further-education learners, whose cognitive uniqueness can be read as misconduct, need relational regulation rather than an unregulated interface that can trigger cognitive shutdown.
 
 **For teachers, competence reaches well-being only through job satisfaction.** [[kayali-ai-literacy-tpack-wellbeing-2026|Kayalı et al. (2026)]] modeled 350 in-service teachers and found [[ai-literacy|AI literacy]] fed every AI-TPACK component strongly (β = 0.65 to 0.73), but the components split on satisfaction: AI technological content knowledge raised it (β = 0.41) while technical knowledge alone lowered it (β = −0.30). Satisfaction then carried the effect to emotional, psychological and social well-being (β = 0.42, 0.68 and 0.57) with no direct paths surviving — though the model explains only 11 percent of satisfaction.
+
+The clearest prevalence figure in a single institution comes from a survey at one large UK university, where a quarter of 2,020 respondents reported using generative AI for mental health support in the previous six months. [[lambert-genai-mental-health-support-students-2026|Lambert and colleagues (2026)]] found use concentrated among students with lower well-being on a validated positive-wellbeing scale, students with a declared disability, students aged 26 to 29, and students identifying as Asian — and 2.7% said they had turned to the tool while experiencing thoughts of self-harm. That is a support route operating outside counseling services, which is why the authors argue universities should anticipate it rather than treat it as a novelty. The limits are steep: one institution, a 9.1% response rate, and self-reported use.
 
 ## Well-being as a design consideration
 
