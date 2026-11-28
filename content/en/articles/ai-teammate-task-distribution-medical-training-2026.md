@@ -19,6 +19,8 @@ page_kind: [framework]
 
 > **Synthesis:** Tsim et al. (2026) propose a conceptual reframing of AI integration in [[medical-education|medical education]]: the problem is not learner *misuse* of [[generative-ai|generative AI]] but *misclassification* — a mechanistic failure of real-time [[metacognition|metacognitive]] evaluation in selecting a subzone-inappropriate [[student-ai-interaction|AI interaction]] mode. They introduce the SCAN framework (Substitute, Complement, Aid, Non-Negotiable), a human-centric decision scheme for generative AI task allocation grounded in Vygotsky's [[sociocultural-learning|Zone of Proximal Development]] and [[metacognition|metacognition]]. The account yields testable predictions about how misclassification can be detected, mitigated, and prevented in the clinical learning environment, and it reframes skill acquisition ([[lifelong-learning|upskilling]]) and failure (de-skilling, never-skilling, mis-skilling) at the individual task level rather than via fixed-phase, cohort-wide treatments.
 
+Tsim et al. treat de-skilling as one of three failure modes; [[deskilling|deskilling]] carries the longer-run evidence.
+
 ## From Misuse to Misclassification
 
 Integrating artificial intelligence — particularly [[generative-ai|generative AI]] — into medical training has prompted widespread concern about learner over-reliance, misuse, and the erosion of foundational clinical competencies. Survey evidence suggests a large gap between exposure and readiness: a recent study found that while 97.1% of graduate medical trainees report no formal AI instruction, 85.5% already use AI tools for clinical decision support and [[writing-education|academic writing]].

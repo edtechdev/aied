@@ -1,7 +1,7 @@
 ---
 title: Empathy
 created: "2026-11-10T21:10:00-05:00"
-updated: "2026-11-14T08:32:58-05:00"
+updated: "2026-11-28T17:05:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [professional-training, experiential-learning, social-emotional-learning]
@@ -43,6 +43,8 @@ AI enters at three distinct points, and conflating them is the main source of co
 3. **AI as an empathic actor.** [[conversational-ai|Chatbots]] that play patients, coaches or companions and are designed to seem understanding, which raises the question of whether the empathy is real, performed, or a substitute for human contact.
 
 The first two are about learners; the third is about systems. A page that mixes them will produce claims like "AI improves empathy" that mean three different things.
+
+[[deskilling|Deskilling]] reaches the affective domain too, when empathy itself is delegated to a machine.
 
 ## Can empathy be taught?
 

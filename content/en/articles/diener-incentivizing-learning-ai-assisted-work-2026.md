@@ -38,7 +38,7 @@ At work, people develop skills through experience: novices acquire skill by comp
 
 ## The accept-or-solve model with evolving skill
 
-The authors extend the accept-or-solve model of Bansal et al. from a single task to a sequence, representing skill as a finite set of ordered levels. When accepting, the worker submits the AI's answer, correct with probability PAI, and skill decays one level with probability ϕd; when solving, the worker spends effort λ, answers correctly with probability p, and rises one level with probability ϕu. A myopic worker maximizes current-task utility, solving only when the accuracy advantage outweighs the effort cost, while a strategic worker discounts future utility and weighs today's effort against future skill. Anna the novice finds bugs in 40% of tasks and Sam the expert in 80%, on a grid of .40 to .80 with ϕu = .02 and ϕd = .01.
+The authors extend the accept-or-solve model of Bansal et al. from a single task to a sequence, representing skill as a finite set of ordered levels. When accepting, the worker submits the AI's answer, correct with probability PAI, and [[deskilling|skill decay]]s one level with probability ϕd; when solving, the worker spends effort λ, answers correctly with probability p, and rises one level with probability ϕu. A myopic worker maximizes current-task utility, solving only when the accuracy advantage outweighs the effort cost, while a strategic worker discounts future utility and weighs today's effort against future skill. Anna the novice finds bugs in 40% of tasks and Sam the expert in 80%, on a grid of .40 to .80 with ϕu = .02 and ϕd = .01.
 
 ## Traps and erosion at high outcome accuracy
 

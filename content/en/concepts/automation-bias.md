@@ -1,7 +1,7 @@
 ---
 title: Automation Bias
 created: "2026-11-04T18:28:28-05:00"
-updated: "2026-11-27T08:50:00-05:00"
+updated: "2026-11-28T17:05:00-05:00"
 type: concept
 foundations: [cognitive-offloading, human-ai-collaboration, ai-literacy]
 pedagogy: [metacognition]
@@ -86,7 +86,7 @@ The concept reaches the research pipeline through annotation. [[ground-truth-rel
 
 For students the mechanism is about who is credited with the thinking. [[polished-artifacts-fragile-engagement-2026|The CSCL analysis of polished artifacts (2026)]] grounds its social-cognitive strand in automation bias — attributing greater epistemic competence to the AI than the situation warrants — and pairs it with a second strand in which polished external products induce closure. [[page-cognitive-partnership-cycle-human-ai-2026|The cognitive partnership cycle (2026)]] lists automation bias among four failure modes that let iteration substitute for thought, alongside [[cognitive-offloading|offloading]], illusion of understanding and recursive error amplification. [[eight-mode-ai-engagement-typology-2026|The engagement typology (2026)]] treats it as one mode among eight: asking the model what the literature says is an Oracle move whose characteristic risk is accepting the answer.
 
-Two papers argue the counterweight is a disposition rather than a rule. [[assessing-student-drive-framework-2025|The Drive framework (2025)]] proposes active [[agency|human agency]] as a cognitive safeguard against automation bias and the skill atrophy that follows offloading. [[sun-llm-nursing-education-professional-identity-2026|The nursing review (2026)]], reading 489 studies across 47 countries through Benner's skill acquisition, cognitive load theory, automation bias and Wenger's identity formation, concludes that the same tool helps or harms depending on whether it displaces work extraneous to competence or constitutive of it.
+Two papers argue the counterweight is a disposition rather than a rule. [[assessing-student-drive-framework-2025|The Drive framework (2025)]] proposes active [[agency|human agency]] as a cognitive safeguard against automation bias and the [[deskilling|skill atrophy]] that follows offloading. [[sun-llm-nursing-education-professional-identity-2026|The nursing review (2026)]], reading 489 studies across 47 countries through Benner's skill acquisition, cognitive load theory, automation bias and Wenger's identity formation, concludes that the same tool helps or harms depending on whether it displaces work extraneous to competence or constitutive of it.
 
 ### When the bias is named as a risk rather than measured
 

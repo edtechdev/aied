@@ -3,7 +3,7 @@
 Canonical reference for inline `[[slug]]` linking. Generated from
 `concepts.registry.yaml` — **edit the registry, never this file**.
 
-**Total concepts:** 254
+**Total concepts:** 255
 
 ## Foundations of AI in education
 
@@ -123,6 +123,7 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 ### Lifelong and professional learning
 
 - **`career-development-and-readiness`** — Career Development and Readiness — phrases: AI career anxiety; career adapt-abilities; career adaptability; career development; career readiness; employability; workforce readiness
+- **`deskilling`** — Deskilling — phrases: cognitive washout; de-skilling; deskilling; never-skilling; skill atrophy; skill decay; skill erosion
 - **`lifelong-learning`** — Lifelong Learning — phrases: continuous learning; life-long learning; lifelong learning; lifelong learning and AI; upskilling
 - **`professional-training`** — Workplace Learning — phrases: professional education; professional training; reskilling; vocational training; workforce development
 

@@ -1,7 +1,7 @@
 ---
 title: Career Development and Readiness
 created: "2026-08-25T07:46:00-04:00"
-updated: "2026-11-15T09:05:00-05:00"
+updated: "2026-11-28T17:05:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [anxiety-and-stress, professional-training]
@@ -26,6 +26,8 @@ connected_articles: [ai-free-gates-engineering-students-india-2026, boyd-swan-em
 ## Introduction
 
 As AI transforms occupations, education's role in career development has broadened from credentialing toward building **adaptability** — the capacity to navigate, adjust, and thrive across changing roles. This concept connects education to employability and links to [[anxiety-and-stress|anxiety and stress]]: students with stronger career adapt-abilities experience less AI anxiety.
+
+Readiness claims that ignore [[deskilling|deskilling]] can outlive the skills they describe.
 
 ## How career development and readiness appears in the research
 - **Career adaptability reduces AI anxiety.** [[wang-career-adapt-abilities-ai-anxiety-english-2026|Wang (2026)]] shows career adapt-abilities significantly and negatively predict AI anxiety among English majors, with core self-evaluations partially mediating the relationship; the low-adaptability group showed the highest AI anxiety. [[duan-ai-anxiety-career-decisions-college-2026|Duan et al.]] confirm the mechanism with SEM: AI anxiety impairs career decisions largely through eroded career adaptability (63.35% of the total effect), and self-efficacy offered limited buffering. [[ustun-ai-anxiety-job-finding-anxiety-2026|Üstün & Danacıoğlu]] add that AI anxiety and negative AI attitudes predict post-graduation job-finding anxiety across 1,057 students, with women, social-science majors, and second-years most affected. [[dag-ai-perceptions-career-anxiety-health-2026|Dağ et al.]] extend this to health-sciences students (821, r = 0.233). Career readiness is thus an empirically validated buffer against [[anxiety-and-stress|career-related AI anxiety]].

@@ -17,6 +17,8 @@ institutions: [educational-policy-ai]
 
 > **Synthesis:** This conceptual paper ([[theory-development-aied|theory development]] in HRD) introduces the **Cognitive Commons** framework, integrating commons theory, HRD scholarship, and [[distributed-cognition|distributed cognition]] to explain how individually rational AI adoption decisions can collectively deplete the shared expertise pool professions require for renewal. It distinguishes **Internalized Mastery** (deep domain knowledge built through sustained practice) from **Distributed Mastery** (orchestrating human–AI systems) and develops the **Validation Tether**: effective AI oversight depends on the very expertise that AI adoption may undermine. Early labor-market and clinical evidence suggests disruption to expertise-regeneration pathways in highly AI-exposed sectors, five factors determine occupational vulnerability, and [[governance|governance]] may form at organizational, professional-association, and policy levels.
 
+The collective depletion it describes is the profession-level case of [[deskilling|deskilling]].
+
 ## Key Findings
 
 1. **The Cognitive Commons as a collective-action problem.** [[generative-ai|Generative AI]] creates a parallel to Hardin's tragedy of the commons: professions share a collective pool of deep expertise that no single organization owns, and rational individual decisions to eliminate entry-level developmental positions can deplete it.

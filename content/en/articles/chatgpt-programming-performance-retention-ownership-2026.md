@@ -20,6 +20,8 @@ reviewed_by: [editor]
 
 > **Synthesis:** In a controlled between-subjects experiment, 55 [[higher-ed|undergraduate]] [[cs-education|computer science]] students at one university completed three introductory C programming tasks with or without ChatGPT-4.5. The AI-assisted group scored 20 points higher on the coding assessment (89% vs. 69%) yet recalled less of the same material immediately (41% vs. 53%) and 48 hours later (39% vs. 52%), and attributed only 45% of the submitted code to themselves against 81% in the no-AI group. Because the loss of recall information over 48 hours did not differ between conditions, the gap reads as weaker encoding during [[cognitive-offloading|AI-assisted work]] rather than faster forgetting, which puts [[generative-ai|generative AI]] assistance and artifact-based [[assessment|assessment]] in direct tension.
 
+The retention gap is the cleanest classroom case of [[deskilling|deskilling]] the corpus holds.
+
 ## Key Findings
 1. **Assisted performance rose while retention fell.** The ChatGPT group scored 89% on the coding assessment against 69% without AI, but 41% vs. 53% on the immediate cued-recall quiz and 39% vs. 52% at 48 hours.
 2. **Ownership halved.** Students who worked with ChatGPT attributed 45% of the submitted code to themselves, compared with 81% in the conventional web-search condition.

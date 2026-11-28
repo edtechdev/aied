@@ -6,7 +6,7 @@ technology: [adaptive-learning, personalized-learning]
 assessment: [assessment]
 confidence: medium
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-11-22T12:10:00-05:00"
+updated: "2026-11-28T17:05:00-05:00"
 reviewed_by: [editor]
 connected_concepts: [adaptive-learning, personalized-learning, intelligent-tutoring, knowledge-tracing, student-modeling, self-regulated-learning, formative-assessment, desirable-difficulties, retrieval-spacing-interleaving]
 connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, neural-symbolic-knowledge-tracing, mesny-innovative-assessment-grading-management-2026, crediting-assisted-work-inflates-mastery-2026, simulating-learner-task-selection, schuetze-knowledge-tracing-forgetting-2026]
@@ -25,6 +25,8 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, neural
 ## Introduction
 
 Mastery learning holds that achievement should be held constant while time and support vary: learners work through small, well-sequenced units and receive corrective feedback until they meet a mastery criterion, instead of being moved on regardless of what they have learned. Bloom's reframing makes frequent [[formative-assessment|formative assessment]] and an explicit definition of competence central to instruction, and it is exactly that combination — diagnosis, feedback, adaptive pacing — that [[adaptive-learning|adaptive learning]] and [[intelligent-tutoring|intelligent tutoring]] automate. AI therefore widens the feasibility of mastery approaches and sharpens the question of whether generated feedback is calibrated well enough to certify it.
+
+Unaided performance at criterion is also the practical test for [[deskilling|deskilling]].
 
 ## Origins and Core Idea
 

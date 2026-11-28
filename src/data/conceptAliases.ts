@@ -73,6 +73,7 @@ export const CONCEPT_ALIASES: Record<string, string[]> = {
   'design-education': ['design pedagogy', 'design learning', 'design studio education', 'industrial design education', 'architectural design education', 'architecture education', 'design studio', 'interior design education', 'studio pedagogy'],
   'design-thinking': ['design process', 'design thinking'],
   'desirable-difficulties': ['cognitive friction', 'desirable difficulties', 'desirable difficulty', 'productive friction', 'productive struggle'],
+  'deskilling': ['cognitive washout', 'de-skilling', 'deskilling', 'never-skilling', 'skill atrophy', 'skill decay', 'skill erosion'],
   'developmental-psychology': ['developmental psychology', 'developmental science', 'developmental appropriateness', 'human development'],
   'differential-effects-across-learner-groups': ['differential effects', 'differential effects across learner groups', 'learner group differences', 'subgroup effects', 'who benefits from ai'],
   'digital-divide': ['access gap', 'digital access', 'digital divide', 'digital inequality', 'technology gap'],

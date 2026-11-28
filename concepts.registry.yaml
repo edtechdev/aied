@@ -2420,6 +2420,16 @@ concepts:
     - faded worked examples
     - worked example effect
     - worked examples
+  deskilling:
+    title: Deskilling
+    aliases:
+    - cognitive washout
+    - de-skilling
+    - deskilling
+    - never-skilling
+    - skill atrophy
+    - skill decay
+    - skill erosion
   writing-education:
     title: Writing
     aliases:
@@ -2546,6 +2556,7 @@ sections:
   - label: Lifelong and professional learning
     items:
     - career-development-and-readiness
+    - deskilling
     - lifelong-learning
     - professional-training
 - heading: Technologies and techniques

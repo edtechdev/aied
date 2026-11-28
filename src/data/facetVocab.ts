@@ -47,7 +47,7 @@ export const FACET_VOCAB = {
     'theories-and-frameworks',
     'theory-development-aied',
   ],
-  // Learning and instruction (67 concepts) — registry section: Learning and instruction
+  // Learning and instruction (68 concepts) — registry section: Learning and instruction
   pedagogy: [
     'active-learning',
     'activity-theory-aied',
@@ -64,6 +64,7 @@ export const FACET_VOCAB = {
     'creativity',
     'critical-pedagogy',
     'desirable-difficulties',
+    'deskilling',
     'developmental-psychology',
     'distributed-cognition',
     'embodied-learning',

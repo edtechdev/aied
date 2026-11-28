@@ -1,7 +1,7 @@
 ---
 title: "Vocational Education and Training"
 created: "2026-09-17T14:04:23-04:00"
-updated: "2026-11-22T12:10:00-05:00"
+updated: "2026-11-28T17:05:00-05:00"
 type: concept
 technology: [human-in-the-loop-ai, intelligent-tutoring, simulation]
 assessment: [authentic-assessment]
@@ -33,6 +33,8 @@ Vocational education and training prepares people for specific occupations — a
 Its neighboring concepts differ chiefly in scope. [[professional-training|Professional training]] covers workplace and corporate upskilling, mostly for people already employed; VET covers initial occupational preparation as well. [[adult-learning|Adult learning]] names learner characteristics rather than occupational specificity. [[higher-ed|Higher education]] names degree-granting study, whereas much VET is organized by qualification frameworks such as NZQA unit standards or the EQF. [[stem-education|STEM education]] and VET overlap in technical domains, but STEM education aims at conceptual understanding while VET aims at usable procedure. [[career-development-and-readiness|Career development and readiness]] names the employability dispositions VET programs are judged by; VET names the instructional system held accountable for producing them.
 
 What is distinctive about AI in VET is a gap between what the sector says it wants and what it builds: [[constructivist|constructivist theory]] is widely espoused while behaviorist drill-and-practice systems dominate and learner-agency designs remain rare. The recurring design question is not whether AI can deliver instruction, but whether it can absorb the parts of vocational learning that are expensive to staff — realistic scenarios, timely feedback, role-played counterparts, oral evidence — without displacing the practice that produces competence.
+
+A curriculum that follows whatever the tool now performs risks [[deskilling|deskilling]] the trade it means to modernize.
 
 ## How AI appears in vocational education and training
 

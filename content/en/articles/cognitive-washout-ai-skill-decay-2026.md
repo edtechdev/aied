@@ -66,4 +66,4 @@ Where most offloading research captures the *moment* of AI use, this paper forma
 
 ## Citation
 
-Yajee, R. (2026). [*After the assistant leaves: Cognitive washout dynamics and the reversibility of AI-induced skill decay*](https://osf.io/preprints/edarxiv/64qz7_v1/). *EdArXiv preprint*.
+Yajee, R. (2026). [*After the assistant leaves: Cognitive washout dynamics and the reversibility of AI-induced [[deskilling|skill decay]]*](https://osf.io/preprints/edarxiv/64qz7_v1/). *EdArXiv preprint*.
