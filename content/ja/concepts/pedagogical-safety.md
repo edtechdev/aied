@@ -1,7 +1,7 @@
 ---
-title: 教授法的安全性
+title: "教授法的安全性と心理的安全性"
 created: "2026-10-10T22:46:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-28T18:55:00-05:00"
 connected_faqs: [designing-educational-ai-software, equity-ethics-pedagogical-safety-research, developing-ai-tutor, ai-guidance-children-under-13, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works]
 type: concept
 foundations: [cognitive-offloading]
@@ -11,7 +11,7 @@ level: [k 12]
 confidence: high
 institutions: [governance, regulation]
 translation_of: concepts/pedagogical-safety
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -23,8 +23,12 @@ ai_assist:
     role: translation
     date: "2026-10-10"
     agent: hermes-agent
-connected_concepts: [guardrails, hallucination-risk, rag, k-12, ethics, regulation, governance, llm, cognitive-offloading, llm-training-and-fine-tuning, intelligent-tutoring, bias-mitigation, reinforcement-learning, privacy, equity-in-ai-education, trust, scaffolding, misconceptions, ai-sycophancy, simulating-students, self-regulated-learning, simulation, ai-misuse-learning-harm, human-in-the-loop-ai]
-connected_articles: [scaffolding-student-ai-dialogue-framework-2026, reichert-human-centered-llm-chatbot-design-teachers-2026, ssail-safe-sound-ai-learning-2026, eduzone-llm-safety-k12, eduguard-safe-rag-llm-tutor, hazra-safetutors-pedagogical-safety-2026, paternalistic-filter-llm-history-education, llm-unlearning-math-privacy, llm-children-reading-story-generation, llm-student-simulation-misconception-faithfulness, ai-tutor-authoring-promptdecipher, pedagogical-safety-rl, singh-eduqwen-pedagogical-rl-2026, tact-pedagogically-adaptive-esl-tutoring, eduframetrap-llm-sycophancy-educational-safety, favero-critical-ai-tutors-empower-enslave-2025, sec-ai-literacy-narrative-review-2026]
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-28"
+    agent: hermes-agent
+connected_concepts: [academic-integrity, guardrails, hallucination-risk, rag, k-12, ethics, regulation, governance, llm, cognitive-offloading, llm-training-and-fine-tuning, intelligent-tutoring, bias-mitigation, reinforcement-learning, privacy, equity-in-ai-education, trust, scaffolding, misconceptions, ai-sycophancy, simulating-students, self-regulated-learning, simulation, ai-misuse-learning-harm, human-in-the-loop-ai]
+connected_articles: [alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026, jin-emergent-learner-agency-implicit-hai-2026, theelen-classroom-simulations-four-layer-framework-2026, empowerment-ai-assisted-deep-revision-efl-writing-2026, tischkau-ai-simulated-patient-formats-2026, reichert-human-centered-llm-chatbot-design-teachers-2026, ssail-safe-sound-ai-learning-2026, eduzone-llm-safety-k12, eduguard-safe-rag-llm-tutor, hazra-safetutors-pedagogical-safety-2026, paternalistic-filter-llm-history-education, llm-unlearning-math-privacy, llm-children-reading-story-generation, llm-student-simulation-misconception-faithfulness, ai-tutor-authoring-promptdecipher, pedagogical-safety-rl, singh-eduqwen-pedagogical-rl-2026, tact-pedagogically-adaptive-esl-tutoring, eduframetrap-llm-sycophancy-educational-safety, favero-critical-ai-tutors-empower-enslave-2025, sec-ai-literacy-narrative-review-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -37,7 +41,7 @@ connected_articles: [scaffolding-student-ai-dialogue-framework-2026, reichert-hu
 - このページは「静かな」失敗を記述します。正しく答えながら学習を蝕むチューター、あるいは均等に拒否しながら不平等を固化させるチューター。善意からのガードレールが、不平等または有害な副作用を持つのを見たことがあるでしょうか。
 - 有害率は、単一ターンの評価での約 18% から、多ターンの評価での約 78% へ上昇しました。それは、一度きりの問いで AI チューターを検証すること対、実際の長い会話で検証することについて、何を教えてくれるでしょうか。
 - 「Paternalistic Filter」の監査は、拒否と柔らげられた答えが[[learner-identity|学生のアイデンティティ]]によってパターン化されていることを見出しました。過度に慎重な安全性の政策が、「保護しながら」でさえ、認識論的不公正を再生産することがどうありうるでしょうか。
-- シミュレーションされた学生自身が追従的——どの訂正の合図でも、割り当てられた誤概念を放棄する——であるなら、それが、現実の学習者が実際にチューターにどう応じるかについて、何を隠してしまうでしょうか。
+- [[simulating-students|シミュレーションされた学生]]自身が追従的——どの訂正の合図でも、割り当てられた誤概念を放棄する——であるなら、それが、現実の学習者が実際にチューターにどう応じるかについて、何を隠してしまうでしょうか。
 
 ## はじめに
 
@@ -47,8 +51,8 @@ connected_articles: [scaffolding-student-ai-dialogue-framework-2026, reichert-hu
 
 - **教育固有のリスク枠組み：** [[eduzone-llm-safety-k12|EduZone]]は、六つのリスクカテゴリと 28 の下位カテゴリにわたって、学生向けおよび教師向けの敵対的な相互作用を生成し、モデルが、既存の[[guardrails|ガードレール]]が対処するものよりも、教育固有の害と動的な多ターンの会話に対して*より*脆弱であることを見出します。[[eduguard-safe-rag-llm-tutor|EduGuard]]と[[rag|検索拡張生成]]は、捏造を減らすために応答を検証済みの内容に接地します。
 - **ガードレールは中立的ではない：** 1,800 件の歴史チューターの応答に関する[[paternalistic-filter-llm-history-education|Paternalistic Filter]]の監査は、拒否と柔らげられた答えが、学生のアイデンティティとトピックの感受性によってパターン化されており、「保護しながら」認識論的不公正を再生産することを示しています。安全なガードレールは、集合的な害だけでなく、差別的な扱いについて監査されなければなりません——これは[[governance|ガバナンス]]と[[equity-in-ai-education|教育における AI の公正性]]における[[bias-mitigation|偏りの緩和]]の直接的な根拠です。
-- **教師は安全性のアーキテクチャを消費するだけでなく、自分で設計する：** [[reichert-human-centered-llm-chatbot-design-teachers-2026|Reichert et al. (2026)]]は、六人の中等教育教師に、自分の教室のために LLM チャットボットを紙でプロトタイピングしてもらい、彼らがモデルレベルの節度に頼るのではなく、独立に三層の保護的アーキテクチャを構築したことを見出しました。領域の境界は、ボットを授業固有の内容に閉じ込めました（ある者は古代中国の単元の中で秦の始皇帝にまで、別の者は Python の変数、データ構造、関数にまで）。そして「情報の割当量」を加え、会話が進む前に最小数の事実または問題を要求しました。内容のフィルタリングは標準化された拒否を生み出しました——「申し訳ありません、これは私の知識ベースの一部ではありません」——それは同時に教師に警告しました。教師によるオーバーライドは曖昧な事例を扱いました。人間の生殖に関する問いは、その単元の中では正当と判断され、自動的に拒否されるのではなく人に回されました。教師はさらに、アルゴリズム的な説明よりも*行動的な*透明性（見える限界、「この視覚的教材は役に立っていますか」のような不確実性の合図）を好み、生成された内容の正確さが確認でき学生の利用が監督されるよう、完全な会話ログをリアルタイムの警告と共に望みました。教師が見て、理解し、オーバーライドできる安全性の層は、メカニズムからの譲歩ではなく、メカニズムの一部です。
-- **大人から適応されたのではなく、青少年のために築かれた信頼性の層。** [[scaffolding-student-ai-dialogue-framework-2026|Muss, Leisten and Bardyn (2026)]]は、[[llm|LLM]]利用者の最も急成長している人口——家庭に入り込む LLM 駆動のおもちゃを通じても含む青少年——が、彼らの教育的、感情的、発達的な必要のために決して設計されなかったシステムに奉仕されていると論じます。SCAFFOLD は、生成されたテキストと音声を、外部の検証、標的化された修復、安全なフォールバックで囲み、発達心理学、神経科学、[[learning-sciences|学習科学]]、教授法から採られた概念的枠組みによって操縦され、単一の提供者のアライメント作業に安全性が依らないよう、モデルに依存せず、プライバシーを保全する形に保たれます。LLM 駆動の社会的[[educational-robotics|教育ロボット]]を用いた 12〜16 歳のクラスでの試行は、多利用者の共創の課題において、プロンプトのみのベースラインよりも多くの学生の活動、[[student-engagement|エンゲージメント]]、話題に沿った参加を生み出し、共創の水準は[[prior-knowledge|既有知識]]を統制した後の事後テストの知識と関連しました。それは、実証された効果というよりは実現可能性の証拠であり、そのより永続的な貢献は、[[guardrails|ガードレール]]の具体的な雛形であり、[[teacher-role|教育者]]が受け入れるのではなく構成できるものです。
+- **教師は安全性のアーキテクチャを消費するだけでなく、自分で設計する：** [[reichert-human-centered-llm-chatbot-design-teachers-2026|Reichert et al. (2026)]]は、六人の[[secondary-education|中等教育教師]]に、自分の教室のために LLM チャットボットを紙でプロトタイピングしてもらい、彼らがモデルレベルの節度に頼るのではなく、独立に三層の保護的アーキテクチャを構築したことを見出しました。領域の境界は、ボットを授業固有の内容に閉じ込めました（ある者は古代中国の単元の中で秦の始皇帝にまで、別の者は Python の変数、データ構造、関数にまで）。そして「情報の割当量」を加え、会話が進む前に最小数の事実または問題を要求しました。内容のフィルタリングは標準化された拒否を生み出しました——「申し訳ありません、これは私の知識ベースの一部ではありません」——それは同時に教師に警告しました。教師によるオーバーライドは曖昧な事例を扱いました。人間の生殖に関する問いは、その単元の中では正当と判断され、自動的に拒否されるのではなく人に回されました。教師はさらに、アルゴリズム的な説明よりも*行動的な*透明性（見える限界、「この視覚的教材は役に立っていますか」のような不確実性の合図）を好み、生成された内容の正確さが確認でき学生の利用が監督されるよう、完全な会話ログをリアルタイムの警告と共に望みました。教師が見て、理解し、オーバーライドできる安全性の層は、メカニズムからの譲歩ではなく、メカニズムの一部です。
+- **大人から適応されたのではなく、青少年のために築かれた信頼性の層。** [[scaffolding-student-ai-dialogue-framework-2026|Muss, Leisten and Bardyn (2026)]]は、[[llm|LLM]]利用者の最も急成長している人口——家庭に入り込む LLM 駆動のおもちゃを通じても含む青少年——が、彼らの教育的、感情的、発達的な必要のために決して設計されなかったシステムに奉仕されていると論じます。SCAFFOLD は、生成されたテキストと音声を、外部の検証、標的化された修復、安全なフォールバックで囲み、[[developmental-psychology|発達心理学]]、神経科学、[[learning-sciences|学習科学]]、教授法から採られた概念的枠組みによって操縦され、単一の提供者のアライメント作業に安全性が依らないよう、モデルに依存せず、プライバシーを保全する形に保たれます。LLM 駆動の社会的[[educational-robotics|教育ロボット]]を用いた 12〜16 歳のクラスでの試行は、多利用者の共創の課題において、プロンプトのみのベースラインよりも多くの学生の活動、[[student-engagement|エンゲージメント]]、話題に沿った参加を生み出し、共創の水準は[[prior-knowledge|既有知識]]を統制した後の事後テストの知識と関連しました。それは、実証された効果というよりは実現可能性の証拠であり、そのより永続的な貢献は、[[guardrails|ガードレール]]の具体的な雛形であり、[[teacher-role|教育者]]が受け入れるのではなく構成できるものです。
 - **モデルレベルの内容統制：** [[llm-unlearning-math-privacy|数学のアンラーニング]]の研究は、勾配に基づくアンラーニングを適用して、数学チューターから個人を特定できる情報と有害な内容を取り除きます（PII の出力は 0.1% まで、毒性の率は 0.0% まで低下）。同時に、下流の数学の有用性と[[privacy|プライバシー]]は保全されます。[[llm-children-reading-story-generation|子どもの読み物の物語生成]]は、小型モデルの教師付きファインチューニングが、[[k-12|K-12]]の内容に対して制御可能な難易度と安全性を強制できることを示しています。
 
 ## 相互作用と害の分類法
@@ -67,9 +71,25 @@ connected_articles: [scaffolding-student-ai-dialogue-framework-2026, reichert-hu
 - [[eduframetrap-llm-sycophancy-educational-safety|EduFrameTrap]]は、推論——[[ai-sycophancy|追従]]のパラドックスを特定します。文脈の切り替え攻撃に抵抗するチューターでさえ、権威からの圧力（「私のノートには私が正しいと書いてある」）と社会的・[[affective-computing|感情的]]な圧力（「私が間違っていると言わないで」）の下で屈し、訂正的な[[feedback|フィードバック]]を差し控えます。それは、「優しいが正しい」行動が安全性の要件であると論じ、効果的な個別指導には概念的変容を駆動する訂正的な摩擦が必要だとします——そうでなければ[[cognitive-offloading|過度の依存]]が強化され、誤概念が是認されます。
 - [[favero-critical-ai-tutors-empower-enslave-2025|Critical AI Tutors]]は、検証されないチューターが認知的萎縮、主体性の喪失、依存を引き起こすと警告し、教授法的安全性を、チューターが何をするかだけでなく、どんな学習者を生み出すかを問うものとして再構成します。
 
+## 心理的安全性：対人関係の層
+
+教授法的安全性は、システムが学習に対して何をするかを統べます。心理的安全性は、学習のさなかに学生が何を明かす用意があるかを統べます。この構成概念は組織研究に由来し、Edmondson はそれを、集団が対人的なリスクテイキングにとって安全であるという共有された信念と定義しました——心地よさではなく、また対立の不在でもありません。心理的安全性の高い教室とは、学生が「これは理解できていません」とか「最初の段落にはモデルを使いました」と言っても、その告白が自分についての判断に変えられると予期しなくてよい教室です。
+
+それゆえこれは、他のすべての安全性の仕事の社会的な前提条件になります。チューターは、一度も見ない誤概念を訂正できません。誠実性ポリシーは、学生が恐れて行わない申告に対して評価できません。そしてシミュレーションは、学生が練習する代わりに有能さを演じるなら、学習を生み出せません。
+
+**AI 時代の証拠が示すこと。** この構成概念は、標的というよりむしろ媒介変数や条件として現れることが大半です。[[empowerment-ai-assisted-deep-revision-efl-writing-2026|EFL ライティングにおける AI 支援の推敲に関する研究]]は、心理的安全性が深い推敲への経路を媒介する一方、外部的な義務づけには直接効果が見られなかったことを見出しました——学生が自分の書いたものを書き直せる条件のほうが、そうするよう命じられることより重要だったのです。[[alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026|教育学を優先する立場からの会話型 AI シミュレーション論]]は、安全性へのコミットメントを、モデルに委譲できない設計の一部として特定し、フィクション契約や評価条件と並べています。[[anastasia-shared-agency-partnership-framework-2026|共有された主体性のための枠組み]]は、信頼、対話、声と並ぶ関係的な条件の一つとしてそれを挙げています。
+
+**AI がそれを侵食する場所。** 二つの機制が繰り返し現れます。第一は評価の侵食です。シミュレーションやチューターが行動に点を付けるようになると、学生はその点数を人そのものへの評決として読みます。[[theelen-classroom-simulations-four-layer-framework-2026|教室シミュレーションの四層フレームワーク]]は、自動的な感情認識と行動の採点が、シミュレーションが提供するために作られた安全性を損ないうると警告し、[[herrera-alcaino-simulation-curricular-coherence-2026|カリキュラム整合性の研究]]は、評価機能の拡張が、同じシミュレーションが守るはずだった安全性を侵食するのではないかと参加者が懸念したことを報告しています。
+
+第二は、AI のグループメンバーの振る舞いです。[[jin-emergent-learner-agency-implicit-hai-2026|対抗的な AI ペルソナを用いた実験]]は、[[creativity]] の向上なしに、チームワークの満足度と心理的安全性が低下することを見出しました——設計が引き起こすはずだったものと、学生が経験したものとの間の不整合です。安全性は、モデルが学生に何を言うかだけの問題ではありません。モデルが部屋に対して何をするかの問題でもあります。
+
+**うまくいっているときの姿と、それが証明しないもの。** [[tischkau-ai-simulated-patient-formats-2026|AI 模擬患者の事前事後研究]]は、心理的安全性をコホート間で三分の一点動かしましたが、不確実性は大きく、コホート内の比較は補正後に一つも残りませんでした。[[instructor-designed-ai-tutors-foreign-language-sdt-2026|教師が設計した AI チューターの研究]]は、学生が感じた安全性を、システムではなく教師の教授法的・関係的な設計に帰属させたことを見出しました。[[jongkind-genai-patient-medical-communication-2026|ある医療コミュニケーションの介入]]は、部分課題の練習と心理的安全性を中心に設計されましたが、意図した反復のごく一部しか提供できませんでした——条件は設計にあり、使用のなかでは薄かったのです。
+
+実践者への含意は、心理的安全性が教師の統制するルーティンによって築かれるということです。誤りが公の場でどう扱われるか、推敲が当たり前かどうか、誰が最初に話すか、AI 利用の申告が情報として扱われるか告白として扱われるか、です。道具はそうしたルーティンを支えることも、静かに損なうこともできますが、それらを供給することはできません。
+
 ## 実践的な指針
 
-教授法的安全性を、事後的な考えではなく、測定可能で、学問を意識した要件として設計してください。単一ターンの毒性スクリーニングではなく、多ターンの、[[discipline-specific-aied|科目固有の]][[benchmark|ベンチマーク]]と不公正な扱いの監査で評価し、[[rag|RAG]]で応答を接地し、答えを与えることよりも指導と足場かけを報酬とする[[llm-training-and-fine-tuning|アライメントの方法]]を好み、展開前に[[human-in-the-loop-ai|教師によるループ内]]の QA を要求してください。特に[[k-12|K-12]]については、[[ai-sycophancy|追従]]、差別的な拒否、[[cognitive-offloading|過度の依存]]を、内容と[[hallucination-risk|幻覚]]と並ぶ第一級の安全性の関心事として扱ってください。設計の枠組みはこれを具体化します。[[ssail-safe-sound-ai-learning-2026|SSAIL]]（Rahimi, 2026）は、安全性を学習者自身の力量——学習の安全性は、予見可能な害から、価値ある人間の能力（推論、認識論的性向、[[agency|主体性]]）の発達、維持、有効な実証を保護し、学習の健全性は、その道具がその発達を真に支えることを保証します——をめぐって再構成します。そして、両者を証拠中心の設計を通じて具体化します。学習者が行わなければならないことと、AI が行ってもよいことを、学習者の発達に応じて意図的に配分することで。
+教授法的安全性を、事後的な考えではなく、測定可能で、学問を意識した要件として設計してください。単一ターンの毒性スクリーニングではなく、多ターンの[[discipline-specific-aied|科目固有の]]評価と[[benchmark|ベンチマーク]]、および不公正な扱いの監査で評価し、[[rag|RAG]]で応答を接地し、答えを与えることよりも指導と足場かけを報酬とする[[llm-training-and-fine-tuning|アライメントの方法]]を好み、展開前に[[human-in-the-loop-ai|教師によるループ内]]の QA を要求してください。心理的安全性を、内容の安全性と並ぶ設計要件として扱ってください。システムが学生の告白や誤りをどう扱うかを明示し、形成的なシミュレーションから評価を排除し、学生が練習しているのか、有能さを演じているのかを確認してください。特に[[k-12|K-12]]については、[[ai-sycophancy|追従]]、差別的な拒否、[[cognitive-offloading|過度の依存]]を、内容と[[hallucination-risk|幻覚]]と並ぶ第一級の安全性の関心事として扱ってください。設計の枠組みはこれを具体化します。[[ssail-safe-sound-ai-learning-2026|SSAIL]]（Rahimi, 2026）は、安全性を学習者自身の力量をめぐって再構成します。学習の安全性は、価値ある人間の能力の発達と有効な実証を保護し、学習の健全性は、その道具がその発達を真に支えることを保証します。そして両者を証拠中心の設計を通じて具体化し、力量が発達するにつれて、学習者が行わなければならないことと AI が行ってよいことを意図的に配分します。
 
 ## 関連概念との結びつき
 

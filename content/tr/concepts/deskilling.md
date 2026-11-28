@@ -1,0 +1,123 @@
+---
+title: "Beceri Körelmesi"
+type: concept
+foundations: [cognitive-offloading]
+pedagogy: [cognitive-psychology, metacognition, prior-knowledge, transfer-of-learning]
+technology: [generative-ai, llm]
+audience: [instructors, instructional designers, learners]
+level: [higher ed, secondary]
+confidence: medium
+connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026]
+created: "2026-11-28T18:50:00-05:00"
+updated: "2026-11-28T18:50:00-05:00"
+translation_of: concepts/deskilling
+source_updated: "2026-11-28T16:29:16-05:00"
+translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
+contributors: [editor]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-28"
+    agent: hermes-agent
+---
+
+*Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
+
+> **Beceri körelmesi (deskilling)** — bir kişinin, bir rolün ya da bir mesleğin zaten sahip olduğu bir yeteneğin, [[generative-ai|üretken YZ]]nin artık onu ayakta tutan işi yapması nedeniyle yitirilmesi. Bir görev sırasında ne olduğunu anlatan [[cognitive-offloading|bilişsel dışa devretme]]den ve çıktıyı değerlendirmeden kabul etmeyi anlatan [[cognitive-surrender|bilişsel teslimiyet]]ten farklıdır. Beceri körelmesi stok etkisidir: beceriden geriye ne kaldığı ve yeniden inşa etmenin bedelini kimin taşıdığı.
+
+## Dikkate Alınması Gereken Sorular
+
+- Dersinizde ya da işinizde önce hangi parçanın kaybolduğunu fark edersiniz — performansı mı, hatırlamayı mı, yoksa görevi yardımsız deneme isteğini mi?
+- Bir öğrenen YZ ile mükemmel bir iş üretip aynısını YZ olmadan tekrarlayamıyorsa, değerlendirme aslında neyi ölçmüştür?
+- Körelmesine izin verilen bir beceriyi yeniden inşa etmenin bedelini kim öder: öğrenen mi, işveren mi, yoksa bir sonraki öğretmen mi?
+- Programınız beceriyi mi öğretiyor, yoksa yalnızca o beceriyi yerine getiren bir aracı yönetmeyi mi?
+
+## Giriş
+
+YZ eğitimi rehberliğinin çoğu, bir öğrenenin bir makineye neyi devredebileceğini sorar. Beceri körelmesi farklı bir soru sorar: bir dönem ya da bir kariyer boyunca devrettikten sonra kişide ne kalır.
+
+Ayrım önemlidir, çünkü iki soru zıt yönlere işaret edebilir. Rutin bir adımı dışa devretmek daha zor iş için kapasite boşaltır. Öğrenenin henüz ustalaşmadığı bir adımı dışa devretmek, o yeteneği inşa edecek alıştırmayı ortadan kaldırır. Aynı devir, kişinin hâlihazırda neye sahip olduğuna bağlı olarak iyi ya da kötüdür.
+
+Bu çalışmalarda üç ayrı kayıp düzeyi yinelenir ve bunlar sıklıkla birbirine karıştırılır. Birey düzeyinde bir beceri körelir ya da hiç oluşmaz. Rol düzeyinde görevler yeniden dağıtılır, böylece bir işin bazı parçaları artık alıştırılmaz. Meslek düzeyinde bir alanın yararlandığı ortak uzmanlık havuzu yenilenmeyi bırakır. Her düzeyin kendi kanıtı ve kendi çözümü vardır.
+
+## Üç kayıp düzeyi
+
+**Birey.** Kişi artık önceden yardımsız yapabildiğini yapamaz ya da onu hiç öğrenmemiştir. Buradaki doğrudan kanıt deneyseldir ve yenidir.
+
+**Rol.** Bir iş yeniden sınıflandırılır; muhakeme gerektiren parçalar makineye geçer ve kişide artık kalan kalır. [[professional-training|Uzmanlık eğitiminde]] ve [[vocational-education|mesleki eğitimde]] kayıp unutma değil, rolün günlük olarak neyi alıştırdığının değişmesidir.
+
+**Meslek.** Genç üyeler, eskiden kıdemli uzmanlığı üreten mücadeleyi atlar; böylece alanın makineyi denetleyebilecek insan stoğu incelir. Bu kişisel bir kusur değil, kolektif eylem sorunudur.
+
+Düzeyler etkileşir. Uzman üretmeyi bırakan bir meslek, bireysel beceri körelmesini fark edecek denetçileri de yitirir. Bu yüzden [[lifelong-learning|yaşam boyu öğrenme]] meselesi müfredat değil yönetişim sorusu olarak sonlanır.
+
+## Bireysel beceriye dair kanıtlar ne gösteriyor
+
+İki çalışma akılda tutmayı doğrudan sınar. [[chatgpt-programming-performance-retention-ownership-2026|55 lisans bilgisayar bilimi öğrencisiyle yapılan kontrollü bir deney]], başlangıç düzeyi C öğrenimini ChatGPT-4.5 ile ve olmadan karşılaştırdı. Destekli grup kodlama değerlendirmesinde %89 alırken desteksiz grup %69'da kaldı; ardından destekli grup aynı materyalden hemen (%41'e karşı %53) ve 48. saatte (%39'a karşı %52) daha az hatırladı. Ayrıca teslim ettikleri kodun %45'ini kendilerine atfettiler; desteksiz grupta bu oran %81'di. 48 saat içindeki unutma koşullar arasında farklılaşmadığından, açık [[cognitive-offloading|YZ destekli çalışma]] sırasında daha zayıf kodlama olarak okunur, sonrasındaki daha hızlı bozulma olarak değil. Bu, [[transfer-of-learning|aktarım]]ın aynadaki görüntüsüdür: hiç kodlanmamış olan taşınamaz.
+
+İkinci çalışma daha büyük ve daha tanısaldır. Kesir aritmetiği alıştırması yapan 704 katılımcıyla ön kayıtlı bir deney, dışa devredilen öğrenme maddelerindeki on puanlık bir artışın, bir test maddesinin sonradan doğru yanıtlanma olasılığında %32 daha düşük olasılıkla ilişkili olduğunu buldu. Dışa devretme aynı zamanda yapışkandı: bir maddeyi dışa devrettikten sonra katılımcılar vakaların %69,7'sinde bir sonrakini de devretti. [[metacognitive-feedback-anti-deskilling-offloading-2026|Maier et al. (2026)]], her seçimden önce sonucu [[metacognition|üst bilişsel]] geri bildirim olarak görünür kılarak dışa devretme olasılığını 0,47'ye düşürdü ve sonraki yardımsız başarı olasılığını 1,51'e yükseltti. Çabaya dayalı bir ödül ikisini de değiştirmedi.
+
+Bu ikili mevcut en güçlü kanıttır ve sınırlarını söylemek gerekir. İkisi de kısa ufukludur ve göreve özgüdür, ikisi de profesyonel işten çok alıştırmayla ilgilidir ve hiçbiri kimseyi bir test oturumunun ötesinde izlemez.
+
+## Merdiven: bir kişi hangi adımları devredebilir
+
+[[prior-knowledge|Ön bilgi]], bir görevin onu yapan kişi için üst düzey mi rutin mi olduğunu belirler. [[akcaoglu-offloading-ladder-experience-2026|Akcaoglu (2026)]] bu gözlem üzerine *dışa devretme merdivenini* kurar: deneyim biriktikçe daha çok adım rutin hâle gelir ve devredilebilir, bu da eğitimin değer verdiği işe zaman bırakır. Merdiven, bir kişinin aracın çıktısı üzerinde [[evaluative-judgment|değerlendirici yargıya]] ulaşmak için yapmayı sürdürmesi gereken çekirdekte durur.
+
+İki bulgu bahsi sabitler. GPT-4 alıştırma desteği verilen öğrenciler alıştırmada %48 daha yüksek puan aldı ama kitabı kapalı sınavda %17 daha düşük aldı ve tek bir 10–15 dakikalık oturum sonraki performansı düşürmeye yetti. Her biri 2.000'den fazla kolonoskopi yapmış endoskopistler arasında, YZ desteği geldiğinde yardımsız saptama %28,4'ten %22,4'e düştü.
+
+Öğretmek için kullanılacak vaka endoskopik olandır. O klinisyenler her ölçüte göre uzmandı ve rutin iş yine de köreldi. “Uzman daha fazlasını devredebilir” merdiven hakkında doğru, sonuç hakkında yanlıştır.
+
+## Duygusal ve ilişkisel beceri körelmesi
+
+Beceri kaybı yordamlarla sınırlı değildir. [[shastry-gray-empathy-offloading-2026|Shastry ve Gray (2026)]], YZ'nin [[empathy|empati]] sağlayabileceğine inanmanın onu sağlama isteğini azaltıp azaltmadığını sınadı. Dört çalışmada (N = 249, 494, 743 ve 737) algılanan YZ empati kapasitesi dışa devretme isteğiyle b = 0,44 düzeyinde birlikte gitti ve bu inancı manipüle etmek isteği yalnızca algılanan kapasite üzerinden hareket ettirdi.
+
+Dördüncü çalışmaları bu güvenceyi karmaşıklaştırır. Doğrudan sorulduğunda katılımcılar YZ'ye arkadaşlarına olduğundan daha az devredeceklerini söyledi; çünkü YZ'nin empati kapasitesini düşük değerlendiriyorlardı. Davranışsal bir ölçümde aynı katılımcılar daha az empati sözcüğü ve daha çok kayıtsızlık sözcüğü kullandı ve YZ'ye giden bir öğrenciyi daha tuhaf ve daha çaresiz buldu. Öz bildirim ile davranış çelişiyor; bu da beceri körelmesini sorarak ölçmeye dair genel bir uyarıdır.
+
+## Kolektif sorun
+
+[[cognitive-commons-ai-expertise-regeneration|Bilişsel Müşterekler çerçevesi]], profesyonel uzmanlığı bireysel olarak akılcı benimsemenin tüketebileceği ortak bir kaynak olarak ele alır. Sürekli alıştırmayla inşa edilen derin alan bilgisi olan İçselleştirilmiş Ustalığı, insan–YZ sistemlerini yönetme becerisi olan Dağıtılmış Ustalıktan ayırır. Merkezî mekanizması Doğrulama Bağıdır: etkili denetim tam olarak benimsemenin aşındırabileceği uzmanlığa bağlıdır.
+
+[[diener-incentivizing-learning-ai-assisted-work-2026|Diener et al. (2026)]] aynı tuzağı bireyler için formelleştirir. Modellerinde acemiler yardımı kabul eder ve destekli doğruluk yüksek kalırken düşük beceri düzeyinde hapsolur; uzmanlar ise araç karşısındaki doğruluk avantajları çözme çabasından küçük olduğunda yaklaşık yüz kabul edilmiş görev sonra bir beceri düzeyi yitirir. Performans baştan sona iyi görünür; kaybın fark edilmemesinin nedeni budur.
+
+[[ai-teammate-task-distribution-medical-training-2026|Tsim et al. (2026)]], sorunu [[medical-education|tıp eğitiminde]] yanlış kullanım değil yanlış sınıflandırma olarak yeniden adlandırır ve başarısızlığı beceri körelmesi, hiç beceri edinmeme ve yanlış beceri edinme olarak ayırır. SCAN çerçeveleri, belirli bir görevin hangi etkileşim kipini taşıyabileceğini sorar; bu da kararı kohort yerine kişi ve görev düzeyine koyar.
+
+## Ölçüm boşluğu
+
+[[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]], neredeyse kimsenin ölçmediği şeyi adlandırır: asistanın günler veya haftalar boyunca çekilmesinden sonra ne olduğu. Makale, tahmin edilebilir parametreleri olan bir arınma eğrisi, dört nitel sonuç (esnek geri sıçrama, kısmi plato, gizil iskele, aşırı toparlanma) ve altı yanlışlanabilir öngörü önerir. Kendi verisini raporlamaz. [[favero-critical-ai-tutors-empower-enslave-2025|Favero'nun (2025) görüş yazısı]], sonraki çalışmaların sınadığı sözlüğü belirledi ve bilişsel olarak körelmiş bir nesil konusunda uyardı; ama onun kanıtını sunmadı.
+
+Kalıcı kayba dair iddiaları, o çalışma var olana kadar öngörü olarak ele alın. “Destek, beceriyi inşa eden alıştırmanın yerini alır” iddiası “beceri temelli olarak gitti” iddiasından çok daha iyi desteklenir.
+
+## YZ beceriyi kaldırmak yerine inşa edebilir mi?
+
+Yönü araç değil etkileşim kipi belirler. 533 üniversite öğrencisiyle yapılan bir ankette [[davor-ai-supported-learning-higher-order-outcomes-2026|YZ görev iskelelemesi]], eleştirel düşünmeyle (0,185) ve teknik problem çözmeyle (0,170) olumlu ilişkiliydi. Aynı modelde bilişsel dışa devretme ters yönde gitti: −0,240 ve −0,312. Tasarım kesitsel ve öz bildirime dayalıdır, dolayısıyla bu bir korelasyondur. Yine de işaretin öğrencinin araçla ne yaptığına bağlı olduğuna dair bu çalışmalardaki en net ifadedir.
+
+İki mekanizma arzu değil sınanabilir şeylerdir. Sonucu her seçimden önce görünür kılmak dışa devretmeyi kesti ve sonraki yardımsız başarıyı yükseltti; bu da kararın kendisini derse dönüştürür. Belirli bir istemde bulunmayı zorunlu kılmak diğeridir: [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] yalnızca soru fazla belirsiz olduğunda müdahale eder ve hedefli [[help-seeking|yardım istemeyi]] öğrencinin ihtiyaç duyduğu bilgi bileşeni ve istediği iskele türüyle tanımlar.
+
+Buraya bir uyarı düşüyor. Lisans elektrodinamik dersinde [[hahn-ai-worked-examples-physics-undergraduate-2026|bir sohbet robotuyla sunulan akıllı çözümlü örnek]], statik bir örneğe göre hiçbir öğrenme avantajı üretmedi; yalnızca kullanılabilirlik arttı. “YZ destekli” tek başına etkin bileşen değildir.
+
+## YZ'yi iyi kullanmak öğretilmesi gereken bir beceridir
+
+Bir insan–YZ sistemini yönetmek kendi başına bir yetenektir; Bilişsel Müşterekler çerçevesi buna Dağıtılmış Ustalık der. Bedelsiz değildir ve genel değildir. Doğrulama okuryazarlığı, aynı 533 öğrencilik çalışmada üst bilişsel öz düzenlemeyi (0,167) öngördü; ama eleştirel düşünmeyi ya da problem çözmeyi doğrudan öngörmedi.
+
+Dürüst konum, [[ai-literacy|YZ okuryazarlığının]] riski azalttığı ama ortadan kaldırmadığıdır. Önemli parçalar dar ve öğretilebilirdir: neyi devredeceğini, sonucu nasıl denetleyeceğini ve sormayı ne zaman bırakacağını bilmek. [[trust-calibration|Güven kalibrasyonu]] ve [[evaluative-judgment|değerlendirici yargı]] aynı yeteneği başka yönlerden adlandırır ve üst bilişsel geri bildirim sonucu, seçim anında kısa bir istemin onu hareket ettirebildiğini gösterir.
+
+## Beceri körelmesine karşı tasarlamak
+
+- **Eğitmenler.** Her ödev için hangi adımın çekirdek olduğuna karar verin ve o adımı yardımsız zorunlu kılın. Çekirdek deneyimle değişiyorsa bunu söyleyin ve gerekliliği düzeye göre çeşitlendirin.
+- **Öğretim tasarımcıları.** Dışa devretmenin sonucunu bir politika belgesinde değil, seçim anında görünür kılın. Hem davranışı hem sonraki performansı değiştirdiğine dair kanıtı olan tek müdahale üst bilişsel geri bildirimdir.
+- **Program yöneticileri.** Bir yerleştirme ya da çıraklığın hangi parçalarının artık gerçekleşmediğini, çünkü bir aracın onları yaptığını denetleyin. Endoskopik bulgu, rutin işin ilk giden ve en son fark edilen şey olduğunu düşündürür.
+- **Değerlendiriciler.** Çekirdeği devrederek tamamlanamayan görevleri tercih edin ve öz bildirimli güveni kişi hakkında değil araç hakkında kanıt olarak ele alın.
+- **Politika belirleyen herkes.** Devir kararını da ürün kadar puanlayın: neyin devredildiğini, neden ve nasıl denetlendiğini. Bu, YZ kullanımını izin verilen bir davranış değil değerlendirilebilir bir beceri yapar.
+- **Öğrenenler.** Her beceri için tek bir yinelenen, yardımsız görevi kişisel kontrol olarak sürdürün. Yeteneğin hâlâ orada olup olmadığının en ucuz testi budur.
+
+## Yaygın yanlış anlamalar
+
+**“Beceri körelmesi yalnızca acemileri etkiler.”** 2.000'i aşkın işlem yapmış endoskopistler yardımsız saptamayı yitirdi. Uzmanlık bazı hatalara karşı korur, kullanılmamaya karşı hiç korumaz.
+
+**“Performans duruyorsa hiçbir şey kaybedilmedi.”** Bu literatürdeki her model destekli çıktıyı yardımsız yetenekten ayırır. Destekli doğruluk yükselirken beceri düşebilir ve [[automation-bias|otomasyon yanlılığı]] kimsenin neden fark etmediğini açıklar.
+
+**“Öğrenenler beceri körelmesi yaşayıp yaşamadıklarını bildirebilir.”** Empati çalışmalarında öz bildirim ile davranış ayrıştı ve güven, yeteneği değil araç kullanımını izledi.
+
+**“Yeniden beceri kazandırma bunu sonradan düzeltir.”** Yeniden eğitim mümkündür ve [[mastery-learning|ustalık öğrenmesi]] ölçüt düzeyinde yardımsız performansın nasıl zorunlu kılınacağını gösterir. Açık soru, yeniden öğrenmenin ilk öğrenmenin maliyetini taşıyıp taşımadığıdır; bu ölçülmemiştir.
+
+**“Bu bir işgücü piyasası sorunu, öğretim sorunu değil.”** Birey düzeyindeki kanıt sınıflardan ve alıştırma oturumlarından gelir; alışkanlığın oluştuğu yer de orasıdır.
