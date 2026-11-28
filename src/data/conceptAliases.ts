@@ -244,7 +244,7 @@ export const CONCEPT_ALIASES: Record<string, string[]> = {
   'teacher-ai-competency': ['teacher ai competence', 'teacher ai competency', 'teacher AI readiness', 'teacher digital competence'],
   'teacher-education': ['initial teacher', 'preservice', 'preservice teacher education', 'preservice teachers', 'teacher education', 'teacher training'],
   'teacher-role': ['educator role', 'educators', 'faculty', 'instructor', 'instructors', 'role of educators', 'teacher', 'teacher agency', 'teacher role', 'teachers', 'teaching role'],
-  'technology-acceptance-model': ['TAM', 'adoption model', 'diffusion of innovation', 'perceived ease of use', 'perceived usefulness', 'technology acceptance', 'technology acceptance model', 'technology adoption', 'technology adoption model', 'technology organisation environment', 'technology organization environment', 'utaut'],
+  'technology-acceptance-model': ['TAM', 'adoption model', 'diffusion of innovation', 'perceived ease of use', 'perceived usefulness', 'technology acceptance', 'technology acceptance model', 'technology adoption', 'technology adoption model', 'technology organisation environment', 'technology organization environment', 'unified theory of acceptance and use of technology', 'utaut', 'utaut2', 'utaut3'],
   'theories-and-frameworks': ['conceptual frameworks', 'frameworks and theories', 'theoretical frameworks', 'theories and frameworks'],
   'theory-development-aied': ['theory building', 'theory development'],
   'theory-of-planned-behavior': ['perceived behavioral control', 'subjective norm', 'TPB', 'theory of planned behaviour'],

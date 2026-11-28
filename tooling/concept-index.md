@@ -173,7 +173,7 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 - **`open-education`** — Open Education — phrases: oer; oers; oep; open content; open courseware; open education; open educational practices; open educational resources; open pedagogy; open textbook; open textbooks
 - **`open-source`** — Open Source — phrases: open models; open source; open weights; open-source; OSS
 - **`samr-model`** — SAMR Model — phrases: SAMR; SAMR framework; SAMR model; Substitution Augmentation Modification Redefinition
-- **`technology-acceptance-model`** — Technology Adoption Models — phrases: TAM; adoption model; diffusion of innovation; perceived ease of use; perceived usefulness; technology acceptance; technology acceptance model; technology adoption; technology adoption model; technology organisation environment; technology organization environment; utaut
+- **`technology-acceptance-model`** — Technology Adoption Models — phrases: TAM; adoption model; diffusion of innovation; perceived ease of use; perceived usefulness; technology acceptance; technology acceptance model; technology adoption; technology adoption model; technology organisation environment; technology organization environment; unified theory of acceptance and use of technology; utaut; utaut2; utaut3
 
 ## AI in the disciplines
 
