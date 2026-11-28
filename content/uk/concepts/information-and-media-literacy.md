@@ -10,9 +10,9 @@ audience: [librarians, instructors, learners, curriculum designers]
 level: [higher ed, k 12, adult learning]
 page_kind: [synthesis]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-28T11:00:00-05:00"
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-25T21:00:12-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed]
-connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026]
+connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026, ayres-critical-ai-literacies-media-literacy-2026, kreutz-media-repertoires-2026]
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
@@ -70,6 +70,10 @@ connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif
 **Персоналізована аргументація — це нинішня модель загрози переконання.** [[salvi-conversational-persuasiveness-gpt4-2025|Salvi та співавтори (2025)]] рандомізували 900 дорослих американців на десятихвилинні онлайн-дебати проти людини або GPT-4, з шістьма звичайними демографічними полями або без них. Неперсоналізований GPT-4 був статистично невідмінний від людського опонента, тоді як персоналізований GPT-4 підвищував шанси досягнення згоди після дебатів на 81,2% і був переконливішим у 64,4% випадків. Учасники розпізнавали ШІ-опонента приблизно в трьох дебатах із чотирьох, але схилялися далі, коли вірили, що опонент — ШІ, тож розпізнання джерела не працювало як імунізація. Маніпуляція була невидимою в прозі: показники стилю мало різнилися між умовами, і це локалізує перевагу в тому, які аргументи обираються, а не в тому, як вони написані.
 
 Дані про програми свідчать, що школи не наздогнали. Експертні інтерв’ю описують [[teacher-education|підготовку вчителів]] як головне обмеження, а не опір студентів, і обстоюють рамку [[critical-pedagogy]], яка трактує оцінювання як етичну й спільну практику, а не навчання інструментів. Замовлений звіт для суспільних медіа виявив, що пропозиція для 14–19-річних зміщується до функціональних навичок ШІ й відходить від критичного оцінювання, хоч у ньому розглянуто понад 40 рамок і опитано 35 експертів ([[ai-literacies-young-adults-2025|the AI literacies report, 2025]]).
+
+Аргумент про сплетіння цих двох грамотностей тепер висловлено прямо. [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] трактує критичні ШІ-грамотності як медіаграмотності, а його аудиторний метод — *сповідальний аудит інтерфейсу* — просить учнів аналізувати транскрипт чатбота так, як вони аналізували б рекламу, називаючи його сигнали, імпліцитні твердження, емоційні важелі та ймовірні стимули.
+
+[[kreutz-media-repertoires-2026|Kreutz (2026)]] поширює підхід медіарепертуару на навчання й твердить, що аналітичною одиницею мають бути відношення між медіапрактиками учня, а не кожен окремий медіум; генеративний ШІ діє водночас як елемент репертуару, діалогічний партнер і посередник між учнем та іншими джерелами.
 
 ## ШІ як захисний інструмент — заяви та застереження
 

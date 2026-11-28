@@ -10,6 +10,8 @@ ethics: [trust-calibration]
 audience: [learners, instructors]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education]
+connected_podcasts: [confident-and-wrong-misconceptions]
+connected_videos: [ai-myths-in-education]
 translation_of: concepts/misconceptions
 source_updated: "2026-11-21T15:40:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."

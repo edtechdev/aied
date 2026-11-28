@@ -9,6 +9,7 @@ foundations: [ai-literacy]
 assessment: [educational-measurement]
 research_method: [literature review]
 level: [higher ed]
+audience: [instructors, researchers, administrators]
 translation_of: faqs/ai-literacy-evidence
 source_updated: "2026-11-13T00:25:09-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
@@ -36,7 +37,7 @@ ai_assist:
 
 **2.** Нехай вони зафіксують власну відповідь до того, як побачать відповідь моделі.
 
-**3.** Оцінюйте критику за тією рубрикою, яку ви вже використовуєте для завдання.
+**3.** Оцінюйте критику за тією [[rubrics|рубрикою]], яку ви вже використовуєте для завдання.
 
 **4.** Проведіть це більше ніж один раз протягом семестру.
 

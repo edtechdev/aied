@@ -1,7 +1,7 @@
 ---
 title: Упередженість до автоматизації
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-28T11:00:00-05:00"
 type: concept
 foundations: [cognitive-offloading, human-ai-collaboration, ai-literacy]
 pedagogy: [metacognition]
@@ -11,7 +11,7 @@ confidence: high
 connected_faqs: [reducing-over-reliance, verify-ai-output]
 contributors: [editor]
 translation_of: concepts/automation-bias
-source_updated: "2026-11-19T09:45:00-05:00"
+source_updated: "2026-11-27T08:50:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 ai_assist:
   - model: meituan/longcat-2.5:free
@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-11-04"
     agent: hermes-agent
 connected_concepts: [trust-calibration, bias-mitigation, cognitive-offloading, human-in-the-loop-ai, explainable-ai, learning-analytics, recommender-systems-and-learning-paths, automated-assessment, scaffolding, self-efficacy, ai-detection, remote-proctoring, ai-literacy]
-connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, human-in-the-loop-ai-scoring-national-assessment-2026, in-the-loop-educational-ai-learning-sciences-2026, factria-responsible-institutional-analytics-2026, ludia-udl-ai-thought-partner-2026, extended-minds-coupling-flexibility-2026, ground-truth-reliability-aied, polished-artifacts-fragile-engagement-2026, page-cognitive-partnership-cycle-human-ai-2026, eight-mode-ai-engagement-typology-2026, assessing-student-drive-framework-2025, sun-llm-nursing-education-professional-identity-2026, geoscience-field-learning-genai-2026, ahmadfard-interactive-oer-review-2026, alshahrani-health-sciences-ai-use-2026, ai-literacy-legal-translation-2026, morales-cevallos-ai-forensic-science-education-2026, rana-genai-design-thinking-2025, kim-overtrust-ai-literacy-2026, haiml-human-centered-ai-metacognitive-model-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, academic-erasure-complexity-ai-writing-2026, llm-fallacy-misattribution]
+connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, human-in-the-loop-ai-scoring-national-assessment-2026, in-the-loop-educational-ai-learning-sciences-2026, factria-responsible-institutional-analytics-2026, ludia-udl-ai-thought-partner-2026, extended-minds-coupling-flexibility-2026, ground-truth-reliability-aied, polished-artifacts-fragile-engagement-2026, page-cognitive-partnership-cycle-human-ai-2026, eight-mode-ai-engagement-typology-2026, assessing-student-drive-framework-2025, sun-llm-nursing-education-professional-identity-2026, geoscience-field-learning-genai-2026, ahmadfard-interactive-oer-review-2026, alshahrani-health-sciences-ai-use-2026, ai-literacy-legal-translation-2026, morales-cevallos-ai-forensic-science-education-2026, rana-genai-design-thinking-2025, kim-overtrust-ai-literacy-2026, haiml-human-centered-ai-metacognitive-model-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, academic-erasure-complexity-ai-writing-2026, llm-fallacy-misattribution, surdilovic-diagnostic-deference-ai-faculty-2026]
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
@@ -101,6 +101,8 @@ connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-di
 Значна частка корпусу перелічує упередженість до автоматизації в моделі загроз, не тестуючи її, і ця різниця важлива для того, яку вагу поняття може нести. [[ahmadfard-interactive-oer-review-2026|Огляд інтерактивних відкритих освітніх ресурсів (2026)]] включає її серед повторюваних ризиків, що підривають суб’єктність здобувача й викладача, — перелічених, а не виміряних. [[alshahrani-health-sciences-ai-use-2026|Опитування в науках про здоров’я (2026)]] читає [[ethics|етичні]] занепокоєння 310 студентів як аргумент за [[professional-training|професійну підготовку]], що явно охоплює упередженість до автоматизації. [[ai-literacy-legal-translation-2026|Дослідження юридичного перекладу (2026)]] просить викладати постредагування й перевірку як оцінювані навички, називаючи тиск упередженості до автоматизації та ілюзії якості, через який хибні переклади легко проґавити. [[morales-cevallos-ai-forensic-science-education-2026|Огляд судово-наукової освіти (2026)]] знаходить упередженість до автоматизації задокументованою в включених дослідженнях і пропонує кейсові вправи, побудовані на описаних збоях. [[rana-genai-design-thinking-2025|Дослідження дизайн-мислення (2025)]] перетворює її на вимогу дизайну: [[scaffolding|опори]], що утримують людське судження в центрі, противага і розвантаженню, і упередженості до автоматизації.
 
 Інше упередження сидить у виході, а не в користувачі. В Есмеральдасі, Еквадор, 90 освітніх і громадських акторів описали, як інструменти для роботи з образами змінювали колір шкіри, текстуру волосся та риси обличчя афро-еквадорських учасників; один назвав це «формою расизму, навіть якщо він цифровий» — репрезентна шкода, яку не фіксує жодна метрика точності ([[medranda-morales-ethnoeducation-ai-literacy-ecuador-2026|Medranda Morales & García Iturralde, 2026]]).
+
+Експеримент у стоматологічній освіті маніпулював лише етикеткою джерела на ідентичних рекомендаціях і виявив близькі показники підкорення та виправлення за атрибуції ШІ та викладачеві, причому оцінки були надто неточними, щоб встановити еквівалентність ([[surdilovic-diagnostic-deference-ai-faculty-2026|Surdilovic et al. (2026)]]).
 
 ## Де свідчення тонкі, змішані або обернені
 

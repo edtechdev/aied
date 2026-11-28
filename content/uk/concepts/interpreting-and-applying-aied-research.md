@@ -2,6 +2,8 @@
 title: Тлумачення та застосування досліджень AIEd
 created: "2026-10-13T20:48:00-04:00"
 type: concept
+connected_podcasts: [performance-illusion]
+connected_videos: [applying-aied-research]
 foundations: [limitations-in-aied-research]
 research_method: [literature review]
 methods: [ai-ed-evaluation, benchmark, research-methods-aied, meta-analysis-systematic-review, quantitative-research]

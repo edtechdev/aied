@@ -1,7 +1,7 @@
 ---
 title: Конструювання навчальної програми
 created: "2026-10-13T21:40:00-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-28T11:00:00-05:00"
 type: concept
 connected_faqs: [incorporating-ai-literacy]
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role]
@@ -13,7 +13,7 @@ level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
 translation_of: concepts/curriculum-design
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-28T03:30:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -30,7 +30,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [pedagogical-partnerships, business-education, learning-design, ai-literacy, scaffolding, educational-development, teacher-role, higher-ed, k-12, stem-education, cs-education, generative-ai, agentic-ai, metacognition, prompt-engineering, collaborative-learning, pedagogy, recommender-systems-and-learning-paths]
-connected_articles: [ai-assisted-se-curriculum-syllabus-analysis-2026, ai-modeling-problem-generation-platform-2026, ai-particle-physics-education-redesign-2026, ai-video-dual-gatekeeping-2026, ase-26-agentic-software-engineering-curriculum, bursic-ai-residency-education-curriculum-2026, caruana-pre-university-ai-education-slr-2026, computing-assessment-genai-workshop-report-2026, critical-media-literacy-education-2026, curriculum-as-code-instructional-design-2026, finkelstein-principled-ai-education-2025, genai-curriculum-analytics-mapping-higher-ed-2026, hingle-collaborative-ai-literacy-2025, icet-ml-education-trust-2026, ithaka-sr-ai-skills-college-graduates-2026, karaismailoglu-ai-lesson-plans-science-experts-2026, kharbach-k12-ai-literacy-frameworks-scoping-review-2026, learnai-just-in-time-ai-cocreation-university-2026, lee-ai-convergence-curriculum-korean-university-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, mcinnes-salvaging-constructive-alignment-genai-2026, mechanical-engineering-ai-curriculum-2026, niri-steam-ai-literacy-review-2026, refrain-amplify-genai-curriculum-2026, reshaping-cs-education-genai, rewriting-curriculum-genai-pedagogy-2026, rodafinos-llm-curriculum-audit-2026, rook-plumb-genai-curricula-student-insights-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, tracing-genai-literacy-interaction-patterns, workforce-readiness-smart-manufacturing-wrl-2026, ying-genai-journalism-assessment-2026, zhou-constructive-alignment-genai-business-2026]
+connected_articles: [ai-assisted-se-curriculum-syllabus-analysis-2026, ai-modeling-problem-generation-platform-2026, ai-particle-physics-education-redesign-2026, ai-video-dual-gatekeeping-2026, ase-26-agentic-software-engineering-curriculum, bursic-ai-residency-education-curriculum-2026, caruana-pre-university-ai-education-slr-2026, computing-assessment-genai-workshop-report-2026, critical-media-literacy-education-2026, curriculum-as-code-instructional-design-2026, finkelstein-principled-ai-education-2025, genai-curriculum-analytics-mapping-higher-ed-2026, hingle-collaborative-ai-literacy-2025, icet-ml-education-trust-2026, ithaka-sr-ai-skills-college-graduates-2026, karaismailoglu-ai-lesson-plans-science-experts-2026, kharbach-k12-ai-literacy-frameworks-scoping-review-2026, learnai-just-in-time-ai-cocreation-university-2026, lee-ai-convergence-curriculum-korean-university-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, mcinnes-salvaging-constructive-alignment-genai-2026, mechanical-engineering-ai-curriculum-2026, niri-steam-ai-literacy-review-2026, refrain-amplify-genai-curriculum-2026, reshaping-cs-education-genai, rewriting-curriculum-genai-pedagogy-2026, rodafinos-llm-curriculum-audit-2026, rook-plumb-genai-curricula-student-insights-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, tracing-genai-literacy-interaction-patterns, workforce-readiness-smart-manufacturing-wrl-2026, ying-genai-journalism-assessment-2026, zhou-constructive-alignment-genai-business-2026, polanco-dewitte-curriculum-tailoring-premium-2025]
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
@@ -48,7 +48,7 @@ connected_articles: [ai-assisted-se-curriculum-syllabus-analysis-2026, ai-modeli
 
 ## Вступ
 
-Конструювання навчальної програми опрацьовує *що* освіти на рівні програми, доповнюючи [[learning-design]], яке опрацьовує *як* на рівні курсу. Статті в цій базі знань досліджують, як ШІ перебудовує навчальні програми в дисциплінах — від розробки програмного забезпечення до архітектури та зеленої освіти, — і як викладачі конструюють навчальні програми, які вбудовують ШІ-грамотність, не жертвуючи дисциплінарними основами.
+Конструювання навчальної програми опрацьовує *що* освіти на рівні програми, доповнюючи [[learning-design]], яке опрацьовує *як* на рівні курсу. Дослідження вивчають, як ШІ перебудовує навчальні програми в дисциплінах — від розробки програмного забезпечення до архітектури та зеленої освіти, — і як викладачі конструюють навчальні програми, які вбудовують ШІ-грамотність, не жертвуючи дисциплінарними основами.
 
 ## Ключові теми досліджень
 
@@ -97,6 +97,8 @@ LearnAI показує, як виглядає вбудований варіан�
 Наслідок на рівні навчальної програми від можливостей моделі полягає в тому, що дизайн, стійкий до ШІ, застаріває. Викладачі обчислювальних наук описували калібровку завдань проти того, чого моделі ще не могли робити, і спостереження, як калібровка втрачала силу, — завдання одного викладача з кібербезпеки вимагали справжнього [[problem-solving|розв’язування задач]] сім чи вісім місяців раніше, а потім просто розв’язувалися, — причому фасилітатор оцінив термін придатності приблизно в один семестр. Структурний висновок семінару полягає в тому, що майже кожна адаптація робилася окремим викладачем в межах одного курсу, без інституційної координації, якої вимагала б стійка навчально-програмна відповідь ([[computing-assessment-genai-workshop-report-2026|Akbar et al., 2026]]).
 
 **Узгодження цілого курсу, коли генеративний ШІ дозволений.** Перепроєктування 2026 року вступного курсу [[physics-education|фізики]] ядра та частинок ([[ai-particle-physics-education-redesign-2026|Mikhasenko et al.]]) інтегрувало три типи діяльності з різними ролями — лекції для понять і нотації, семінарські заняття для стандартної аналітичної практики та домашні завдання як дослідницький «сформований як дослідження» компонент із незвично важкими багатометодними задачами. Повідомлене тертя (неоголошений передумовий вимогливий програмування, недостатньо часу, щоб зрозуміти, а не лише отримати відповіді, та неузгодженість між лекціями, семінарськими заняттями, домашніми завданнями та [[summative-assessment|іспитом]]) ілюструє, що дозвіл на генеративний ШІ змушує до роботи з узгодження навчальної програми в межах цілого курсу, а не до зміни одного типу завдання; їхня рекомендована структура зберігає дозволену дослідницьку роботу зі ШІ як передові завдання, що несуть бонус, тоді як письмовий іспит без допомоги визначає оцінку.
+
+**Інтеграція в навчальну програму — це втручання, а не упаковка.** Попередньо зареєстроване фламандське [[rct|дослідження]] рандомізувало 2 440 учнів середньої школи в межах класів на традиційне навчання, універсальний [[conversational-ai|чат-бот]] або чат-бот, побудований для модуля фінансової грамотності на тому самому хребті моделі. Універсальний інструмент зрівнявся з традиційним навчанням (−0,004 SD), тоді як підібраний інструмент підняв негайне навчання на 0,126 SD. Він зробив це, піднявши завершення модуля на 13,2 процентного пункту, тоді як універсальний інструмент не зрушив нічого ([[polanco-dewitte-curriculum-tailoring-premium-2025|Polanco-Jiménez і De Witte, 2025]]). Для проєктувальників навчальних програм результат переосмислює питання «будувати чи купувати»: віддача прийшла від узгодження вправ, зворотного зв’язку й обсягу з викладеною послідовністю, а не від базової моделі. Те саме дослідження робить завершення результатом проєктування навчальної програми, за яким варто стежити, бо більшість вибірки так і не завершила модуль, а оцінка навчання залежить від того, як трактуються ці відсутні бали.
 
 **Глибина узгодження, а не частота використання, розділяє патерни інтеграції.** На 17 кейсах бізнес-модулів шість вбудовували генеративний ШІ систематично в навчання, вчення та оцінювання (конструктивні), дев’ять робили це неузгоджено (змішані) та два sporadично (ad hoc); конструктивні кейси повідомляли про найсильніші результати в залученості, здібностях та дорельності навчальній програмі ([[zhou-constructive-alignment-genai-business-2026|Zhou et al. (2026)]]).
 

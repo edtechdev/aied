@@ -1,6 +1,7 @@
 ---
 title: Грамотність у зворотному зв’язку
 created: "2026-10-14T01:00:00-04:00"
+updated: "2026-11-28T11:00:00-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, ai-feedback-at-scale]
 foundations: [ai-literacy]
@@ -9,7 +10,7 @@ assessment: [ai-feedback-quality, feedback, feedback-literacy, formative-assessm
 discipline: [writing education]
 confidence: high
 translation_of: concepts/feedback-literacy
-source_updated: "2026-11-04T17:45:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -22,7 +23,7 @@ ai_assist:
     date: "2026-10-14"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, eportfolio, ai-feedback-quality, feedback, formative-assessment, self-regulated-learning, ai-literacy, peer-assessment, self-assessment, writing-education, metacognition, trust-calibration, cognitive-offloading, higher-ed, reflection]
-connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, genai-use-critical-thinking-moderation-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026]
+connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, genai-use-critical-thinking-moderation-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026]
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
@@ -40,9 +41,11 @@ connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feed
 
 Грамотність у зворотному зв’язку має значення, бо добре спроєктований зворотний зв’язок допомагає лише тим студентам, які можуть його інтерпретувати і діяти на його основі. Студент, який не може оцінити, чи є згенерований ШІ зворотний зв’язок точним, або який не знає, як перетворити зворотний зв’язок на конкретну переробку, навчається з того самого зворотного зв’язку набагато менше, ніж більш грамотний у зворотному зв’язку ровесник. Коли ШІ переформовує надання зворотного зв’язку, грамотність у зворотному зв’язку стала ключовою граничною умовою того, чи покращує зворотний зв’язок ШІ навчання.
 
-### Що таке грамотність у зворотному зв’язку
+[[corbin-recognition-feedback-2026|Корбін, Тай і Фленеді (2026)]] ставлять визнання перед грамотністю: здобувач має надати тому, хто дає зворотний зв’язок, право вести, і отримати право відповідати, інакше грамотності нема з чим працювати.
 
-Грамотність у зворотному зв’язку широко вміщується як набір взаємопов’язаних здатностей — здатність цінувати зворотний зв’язок, висувати судження, керувати афектом і вживати дій (за Carless & Boud). Статті бази знань групують грамотність у зворотному зв’язку навколо кількох здатностей:
+## Що таке грамотність у зворотному зв’язку
+
+Грамотність у зворотному зв’язку широко вміщується як набір взаємопов’язаних здатностей — здатність цінувати зворотний зв’язок, висувати судження, керувати афектом і вживати дій (за Carless & Boud). Література групує грамотність у зворотному зв’язку навколо кількох здатностей:
 
 - **Пошук і викликання зворотного зв’язку** — проактивне запитування зворотного зв’язку, а не пасивне його отримання.
 - **Висування суджень** — оцінювання точності й корисності зворотного зв’язку, включно зі зворотним зв’язком, створеним ШІ.
@@ -51,7 +54,7 @@ connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feed
 - **Дія на основі зворотного зв’язку** — перетворення зворотного зв’язку на конкретні переробки чи зміни підходу ([[feedback|Feedback Loop]], [[self-regulated-learning]]).
 - **Судження оцінювальної авторитетності** — додаткова здатність, запропонована [[student-perspectives-ai-writing-grading-2026|AlGhamdi (2026)]]: поряд із цінуванням зворотного зв’язку, висуванням суджень, керуванням афектом і вжиттям дій студентам, які міркують про створений ШІ зворотний зв’язок, потрібно було судити, *яке джерело тримає оцінювальну авторитетність*, віддільно від судження якості зворотного зв’язку. Оскільки учасникам сказали, що ChatGPT створив і бал, і зворотний зв’язок, їхня грамотність у зворотному зв’язку була здійснена над джерелом і легітимністю оцінювання, а не лише над його змістом, і вона породила вимоги валідації викладачем, а не пасивного прийняття.
 
-### Як грамотність у зворотному зв’язку з’являється в дослідженнях
+## Як грамотність у зворотному зв’язку з’являється в дослідженнях
 
 - **Грамотність у зворотному зв’язку як модератор цінності зворотного зв’язку ШІ:** [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]] показують, що грамотність у зворотному зв’язку модерує зв’язок між прийняттям ChatGPT і [[self-regulated-learning]]: студенти з сильнішою грамотністю сприймають більшу вигоду SRL від зворотного зв’язку ШІ, тоді як студенти зі слабкішою грамотністю показують мінімальні або навіть негативні ([[cognitive-offloading|Over-Reliance]]) ефекти. Грамотність у зворотному зв’язку — гранична умова того, чи можуть студенти «осмислити» зворотний зв’язок ШІ.
 
@@ -68,17 +71,19 @@ connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feed
 - **Зворотний зв’язок рівесників і грамотність у зворотному зв’язку:** [[irwin-muller-efl-peer-feedback-literacy|Irwin & Muller (2025)]] позиціонують GenAI всередині зворотного зв’язку рівесників у EFL, щоб тренувати грамотність у зворотному зв’язку й уможливити засвоєння на заняттях з говоріння, а [[scaffolding-srl-feedback-genai-human-peers|scaffolding studies]] порівнюють GenAI проти людських рівесників у плеканні саморегульованого зворотного зв’язку.
 - **Зворотний зв’язок, збережений як довговічні, придатні для консультації дані.** Поєднання ChatGPT з [[eportfolio|е-портфелем]] підвищило результативність говоріння і грамотність у зворотному зв’язку разом (часткове η² = 0,218 для останньої), оскільки студенти трактували архівований зворотний зв’язок від лектора, рівесників і ШІ як дані для узгодження, а не разове виправлення ([[sutama-chatgpt-eportfolio-speaking-2026|Laksana et al. (2026)]]).
 - **Грамотність у зворотному зв’язку в аналітиці навчання та [[visualization|інформаційних панелях]] GenAI:** [[jin-genai-learning-analytics-feedback-literacy|Jin et al. (2025)]] досліджують, як студенти сприймають зворотний зв’язок GenAI-анлітики [[learning-analytics]] з перспективи грамотності у зворотному зв’язку.
-- **Грамотність у зворотному зв’язку як мета проєктування ШІ-грамотності та [[assessment|оцінювання]]:** [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond & Nicholls (2025)]] використовують оцінювання процес-над-артефактом, у якому студенти критикують результат ChatGPT проти рубрики, будуючи грамотність у зворотному зв’язку, психологічну грамотність і грамотності ШІ разом; [[learner-centered-feedback-ai|learner-centered AI feedback]] і [[care-full-feedback-genai|care-full feedback design]] пов’язують якість зворотного зв’язку зі здатністю здобувача взаємодіяти.
+- **Грамотність у зворотному зв’язку як мета проєктування ШІ-грамотності та [[assessment|оцінювання]]:** [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond & Nicholls (2025)]] використовують оцінювання процес-над-артефактом, у якому студенти критикують результат ChatGPT проти [[rubrics|рубрики]], будуючи грамотність у зворотному зв’язку, психологічну грамотність і грамотності ШІ разом; [[learner-centered-feedback-ai|learner-centered AI feedback]] і [[care-full-feedback-genai|care-full feedback design]] пов’язують якість зворотного зв’язку зі здатністю здобувача взаємодіяти.
 
 - **Грамотності у зворотному зв’язку можна навчати, і ШІ може постачати матеріал для практики.** Концептуальний посібник пропонує викладачам генерувати градуйований спектр зразків роботи ШІ — тих, що відповідають усім, частині й жодному з критеріїв — а потім вести студентів через змодельовану критику, керований аналіз у класі та самостійне оцінювання ([[ai-feedback-literacy-assessment-as-learning-2026|Pennington and Hock (2026)]]).
 
-### Чому грамотність у зворотному зв’язку має значення для ШІ в освіті
+- **Грамотність у зворотному зв’язку — це шлях від зворотного зв’язку ШІ до саморегуляції.** У двохвильовому дослідженні 520 китайських студентів бакалаврату [[yuan-genai-feedback-writing-self-regulation-2026|Юань (2026)]] виявив, що грамотність у зворотному зв’язку несла 32,4% зв’язку між використанням зворотного зв’язку генеративного ШІ та пізнішою саморегуляцією письма проти 9,1% через нижчу тривожність щодо письма.
+
+## Чому грамотність у зворотному зв’язку має значення для ШІ в освіті
 
 ШІ змінює зворотний зв’язок у двох напрямах, які обидва підвищують ставки грамотності у зворотному зв’язку. По-перше, ШІ різко збільшує *обсяг і негайність* зворотного зв’язку ([[ai-feedback-quality]], [[feedback|Feedback Loop]]), тож студенти стикаються з набагато більшим зворотним зв’язком, який вони мають сортувати та оцінювати. По-друге, згенерований ШІ зворотний зв’язок несе своєрідні ризики — неточність, [[hallucination-risk|hallucination]] та «ілюзію володіння» — які потребують навичок [[critical-thinking|critical evaluation]] та пильності проти Over-Reliance і [[llm-fallacy-misattribution|misattribution]]. Грамотність у зворотному зв’язку стає тому ключовим компонентом [[ai-literacy]]: знання не лише того, як попросити ШІ про зворотний зв’язок, але й того, як судити, чи варто діяти на основі цього зворотного зв’язку і як перетворити його на справжнє навчання, а не завершення завдання.
 
 [[ai-feedback-ecosystem-higher-education-2026|Bearman and colleagues (2026)]] додають до цього переліку подальшу вимогу. У їхньому дослідженні на воркшопі студенти керували не одним джерелом зворотного зв’язку, а мережею: вони зважували коментарі освітян проти результату ШІ, рубрик, матеріалів курсу і рівесників, і коли людський зворотний зв’язок був повільним, вони продовжували працювати зі ШІ як із тимчасовим утримуванням, переробляючи пізніше, якщо він їх збив зі шляху. Автори припускають, що студенти можуть діяти як власна «людина в циклі», керуючи цими відношеннями від ґранулярного завдання до ширшої траєкторії, що саме є здатністю грамотності у зворотному зв’язку. Їхнє застереження — тонкі чи запізнілі коментарі освітян є тим, що пхне студентів до неперевірених джерел.
 
-### Зв’язки з суміжними поняттями
+## Зв’язки з суміжними поняттями
 
 Грамотність у зворотному зв’язку пов’язується з [[ai-feedback-quality]] і [[feedback|Feedback Loop]] (сторона надання, яку вона доповнює), [[formative-assessment]] (цикл оцінювання, який вона живить), і [[self-regulated-learning]] ([[self-assessment]] і адаптація, які вона підтримує). Це підмножина [[ai-literacy]], коли застосовується до згенерованого ШІ зворотного зв’язку, перетинається з [[peer-assessment]] в колаборативних контекстах і особливо наслідкова для [[writing-education]]. Вона також пов’язується з [[metacognition]] і [[trust-calibration]] — здатністю судити, чи є зворотний зв’язок гідним довіри.
 

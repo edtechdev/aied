@@ -1,14 +1,16 @@
 ---
 title: "Які є найкращі практики та поради щодо проєктування ефективного освітнього програмного забезпечення на базі ШІ?"
 created: "2026-10-13T19:59:00-04:00"
+updated: "2026-11-28T11:00:00-05:00"
 type: faq
 connected_faqs: [developing-ai-tutor, designing-ai-into-learning, making-ai-better-at-supporting-learning]
+connected_podcasts: [friction-is-your-friend]
 weight: 64
 foundations: [learning-design]
 ethics: [accessibility, equity-in-ai-education, pedagogical-safety]
 technology: [edtech-platform]
 translation_of: faqs/designing-educational-ai-software
-source_updated: "2026-11-04T09:40:00-05:00"
+source_updated: "2026-11-20T07:39:42-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -20,6 +22,7 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
+audience: [educational technology developers, software developers, instructional designers]
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
@@ -32,7 +35,7 @@ ai_assist:
 
 **1.** Запишіть, що вирішує система, а що вирішує вчитель. Ця межа стає архітектурою.
 
-**2.** Оцінюйте багатоходову взаємодію з урахуванням дисципліни проти реальної [[curriculum-design|програми]], а не окремі запити проти загальної рубрики безпеки.
+**2.** Оцінюйте багатоходову взаємодію з урахуванням дисципліни проти реальної [[curriculum-design|програми]], а не окремі запити проти загальної [[rubrics|рубрики]] безпеки.
 
 **3.** Закорінюйте відповіді в затвердженому змісті й тримайте компонент перевірки окремо від розмовного.
 

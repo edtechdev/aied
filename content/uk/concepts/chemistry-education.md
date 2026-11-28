@@ -1,6 +1,7 @@
 ---
 title: Хімічна освіта
 created: "2026-10-13T21:30:00-04:00"
+updated: "2026-11-28T11:00:00-05:00"
 type: concept
 foundations: [ai-literacy, philosophy-of-ai-in-education]
 technology: [generative-ai]
@@ -9,7 +10,7 @@ discipline: [chemistry education, stem education, teacher education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/chemistry-education
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -23,6 +24,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [stem-education, physics-education, discipline-specific-aied, generative-ai, ai-literacy, assessment, formative-assessment, feedback, human-ai-collaboration, self-regulated-learning, constructivist, personalized-learning, simulation, critical-thinking, reducing-ai-misuse, cognitive-offloading, ethics, educational-policy-ai, teacher-education, philosophy-of-ai-in-education, higher-ed, k-12, agency, biology-education]
 connected_articles: [ai-science-chemistry-education-systematic-review-2025, unesco-ai-guidelines-chemical-education-2026, context-based-ai-secondary-chemistry-2026, ai-supported-experimental-design-chemistry-2026, instructor-ai-roles-chatgpt-formative-assessment-2026, philosophy-experimentation-ai-chemistry-2026, cvengros-grading-handwritten-chemistry-ai-2026]
+connected_resources: [teacher-dev]
 ---
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
 
@@ -51,6 +53,8 @@ connected_articles: [ai-science-chemistry-education-systematic-review-2025, unes
 **Технічна точність і критична ШІ-грамотність.** Систематичні свідчення показують, що [[llm|ВММ]] можуть визначати базові хімічні терміни, але погано справляються з суворо кількісними завданнями та мають труднощі з просторовим мисленням (наприклад, ЯМР), демонструють надмірну впевненість і чутливість до нотації ([[ai-science-chemistry-education-systematic-review-2025|Erümit & Özdemir Sarıalioğlu]]; висновки ChemBench/QCBench у [[unesco-ai-guidelines-chemical-education-2026|перспективі ЮНЕСКО]]). Це робить **оцінну взаємодію з результатами ШІ** — їхнє опитування, перевірку й звірення з хімічними принципами — центральною навчальною метою, що пов’язується з [[ai-literacy]], [[critical-thinking]] та [[reducing-ai-misuse]].
 
 **Етика, політика та епістемічний дрейф.** [[unesco-ai-guidelines-chemical-education-2026|Перспектива, побудована на настановах ЮНЕСКО]], попереджає про **епістемічний дрейф** — опору на непрозорі алгоритми, що відриває наукове дослідження від причинно-наслідкового розуміння — і закликає до переходу від доставки змісту до **створення знань**, критичної хімічної ШІ-грамотності, оцінювання, яке пріоритезує людське мислення, та закриття глобального [[digital-divide|розриву в доступі]].
+
+**Емоційний зворотний зв’язок може підвищити тривогу, на яку він спрямований.** Семестр емоційного зворотного зв’язку від ШІ в лабораторних роботах дев’ятого класу збігся зі зростанням лабораторної тривоги (F = 4,60) і незмінним відчуттям досягнення, тоді як клас дослідницького навчання під керівництвом учителя виграв (F = 7,92) ([[liu-chemistry-lab-emotional-feedback-2026|Liu et al. (2026)]]).
 
 ### Зв’язки з суміжними поняттями
 

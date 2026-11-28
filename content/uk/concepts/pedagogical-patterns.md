@@ -1,6 +1,7 @@
 ---
 title: "Педагогічні патерни"
 created: "2026-10-13T21:32:00-04:00"
+updated: "2026-11-28T11:00:00-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [pedagogy, scaffolding]
@@ -11,7 +12,7 @@ confidence: high
 connected_faqs: [designing-ai-into-learning]
 contributors: [editor]
 translation_of: concepts/pedagogical-patterns
-source_updated: "2026-11-04T17:29:51-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -32,11 +33,12 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [pedagogy, learning-design, scaffolding, feedback, formative-assessment, peer-assessment, ai-feedback-quality, evaluative-judgment, feedback-literacy, human-in-the-loop-ai, oral-assessment, process-oriented-assessment, productive-failure, retrieval-spacing-interleaving, desirable-difficulties, misconceptions, refutation-text, learning-by-teaching, socratic-method, collaborative-learning, cognitive-offloading, metacognition, prompt-engineering, transfer-of-learning, assessment-validity, academic-integrity, ai-literacy, online-teaching-and-learning, higher-ed, k-12]
 connected_articles: [pairr-ai-peer-review-2025, gift-ai-pairr-business-writing-2025, stillman-dear-gemini-pairr-critical-ai-literacies-2026, ai-peer-feedback-l2-writing-engagement-2026, chang-genai-peer-feedback-collaborative-argumentation-2026, rethinking-ai-writing-feedback-literacy, farrokhnia-genai-feedback-student-revisions-2026, guardrails-ai-teaching-assistants-programming-2026, ai-standardized-patient-scaffolding-medical-2026, hashmi-socratic-physics-chatbot-2025, agent-type-feedback-style-self-directed-learning-2026, adaptive-pretesting-retention, barcaui-chatgpt-cognitive-crutch-knowledge-retention-2025, ai-tutor-modality-randomized-field-experiment-2026, rachatasumrit-example-problem-ratio-2026, adaptive-scaffolding-cognitive-engagement-its, structured-reflection-ai-explanatory-feedback-2026, generative-ai-guardrails-harm-learning, guided-llm-scaffolding-independent-learning, preferred-scaffolding-ai-mathematical-modeling, puech-pedagogical-steering-llm-productive-failure-2025, pedagogy-ai-mistakes, kumar-genai-computing-education-systematic-review-2026, lukesova-clue-before-correction-2026, wang-genai-novice-learner-learning-by-teaching-2026, chatgpt-teachable-agent-programming-lbt-2024, explique-teachable-agent-algorithms-546-students-2026, socrates-students-instructors-llms-lbt-2025, code-review-genai-cs1, asynchronous-oral-assessment-2026, aivaluate-anxiety-assessment-2026, ai-supported-oral-assessment-tvet-2026, quantum-education-its, agentic-education-coding, pbl-biomedical-engineering-genai-2026, walkington-teachers-multi-agent-personalized-problem-generation-2026, zhao-learnlens-feedback-educators-loop, humble-prompt-injection-ai-grading-red-team-2026, golrang-propact-pair-programming-2026, cheng-symbiotic-role-design-human-genai-collaboration-2026, paratutor-parent-child-tutoring, ai-tutors-vs-tenacious-myths-personalized-dialogue-2026, akdogan-heat-temperature-conceptual-change-thesis-2025, ai-supported-inquiry-photosynthesis-respiration-2026, ai-enhanced-flipped-classroom-three-year-2026, flipped-learning-genai-design-education-2026, jing-genai-learning-outcomes-higher-ed-meta-analysis-2026, ai-tutor-statistical-programming-adoption-2026, beck-genai-literacy-economics-hands-on, ccct-cooperative-learning-technique, ai-assisted-seminar-learning-information-literacy-2026, alam-process-oriented-collaborative-essays-2026]
+connected_resources: [learning-design-wiki]
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
 
-> **Педагогічні патерни** — це *впорядковані послідовності* активностей, які дослідження в цій базі знань перевірили, з увагою до того, де [[generative-ai|генеративний ШІ]] входить у послідовність і де [[human-in-the-loop-ai|судження людини]] має залишатися. Там, де [[pedagogy]] каталогізує підходи ([[active-learning|активне навчання]], [[problem-based-learning|проблемно-орієнтоване навчання]], [[collaborative-learning|колаборативне навчання]]), а [[learning-design]] описує, як проєктується курс, ця сторінка каталогізує, що студенти та викладачі фактично *роблять*, у якому порядку, і що сталося, коли це намагалися застосувати. PAIRR — чернетка, враження від рецензування, рецензування ШІ, рефлексія, редагування, — є найкраще задокументованим прикладом, і патерн, що стоїть за ним, повторюється в різних дисциплінах: спочатку зусилля, потім ШІ, людське судження — на вищих ставках.
+> **Педагогічні патерни** — це *впорядковані послідовності* активностей, які дослідження перевірили, з увагою до того, де [[generative-ai|генеративний ШІ]] входить у послідовність і де [[human-in-the-loop-ai|судження людини]] має залишатися. Там, де [[pedagogy]] каталогізує підходи ([[active-learning|активне навчання]], [[problem-based-learning|проблемно-орієнтоване навчання]], [[collaborative-learning|колаборативне навчання]]), а [[learning-design]] описує, як проєктується курс, ця сторінка каталогізує, що студенти та викладачі фактично *роблять*, у якому порядку, і що сталося, коли це намагалися застосувати. PAIRR — чернетка, враження від рецензування, рецензування ШІ, рефлексія, редагування, — є найкраще задокументованим прикладом, і патерн, що стоїть за ним, повторюється в різних дисциплінах: спочатку зусилля, потім ШІ, людське судження — на вищих ставках.
 
 ## Питання для роздумів
 
@@ -109,7 +111,7 @@ connected_articles: [pairr-ai-peer-review-2025, gift-ai-pairr-business-writing-2
 
 ### Критика ШІ, потім редагування
 
-**Доказовість: перевірено — з важливим нульовим результатом.** Чернетка, запит у ШІ зворотного зв'язку, зумовленого рубрикою, критична оцінка цього зворотного зв'язку проти рубрики та джерел, написання плану редагування, редагування та рефлексія.
+**Доказовість: перевірено — з важливим нульовим результатом.** Чернетка, запит у ШІ зворотного зв'язку, зумовленого [[rubrics|рубрикою]], критична оцінка цього зворотного зв'язку проти рубрики та джерел, написання плану редагування, редагування та рефлексія.
 
 Контрольований факторний експеримент 2 × 2 зі 120 студентів-англійців виявив, що приріст якості письма був найвищим для групи, навченої як фільтруванню, так і оцінюванню (M = 7.92), проти 6.10, 4.56 і 3.10 в інших умовах, причому глибоке редагування зросло з 28% до 48%, а перевага збереглася на новій темі і після того, як підтримку ШІ прибрали ([[rethinking-ai-writing-feedback-literacy|Dai, 2026]]). Нульовий результат — навчальна частина: у рандомізованому трьогруповому експерименті зі 70 студентів зворотний зв'язок ШІ з підказкою «ланцюжок міркувань» був значно *вищої якості*, ніж і зворотний зв'язок ШІ з нульовим підказком (p = .01), і зворотний зв'язок викладача (p = .008), проте ця перевага якості **не перейшла у більший приріст від редагування** — зворотний зв'язок викладача давав порівняльне поліпшення ([[farrokhnia-genai-feedback-student-revisions-2026|Farrokhnia et al., 2026]]).
 
@@ -151,6 +153,14 @@ connected_articles: [pairr-ai-peer-review-2025, gift-ai-pairr-business-writing-2
 
 Експеримент у межах суб'єкта зі 26 пар виявив, що умова зворотного зв'язку досягла вищого успіху в налагодженні (t[49.96] = −13.51, p < .0001) і закінчила швидше (t[44.70] = 4.39, p < .0001), хоч і вимагала апаратного забезпечення для [[sensor-and-gaze-analytics|відстеження погляду]] обох та пупілометрії, і не перевіряла перенесення на неконтрольовану роботу в парі ([[golrang-propact-pair-programming-2026|Golrang et al., 2026]]). Квазіексперимент зі 58 аспірантів у 16 групах виявив, що проєктування ролей підвищило бали змісту ментальних карт з 3.65 до 4.59 за шкалою SOLO 1–5 (z = 3.771, p < 0.001), тоді як кількості вузлів і гілок залишилися незмінними, — але без контрольної групи ефекти практики не можна виключити ([[cheng-symbiotic-role-design-human-genai-collaboration-2026|Cheng et al., 2026]]).
 
+### Ітеровані чернетки з оцінюваною співпрацею
+
+**Доказовість: опис практики — один перший прогін, без умови порівняння, без виміряних результатів.**
+
+Студенти пишуть есе в малих командах щонайменше у два документовані етапи, обирають із фіксованого набору тем і отримують оцінку за свідчення ітерації та співпраці, а також за продукт; генеративний ШІ дозволений у зазначених межах, а не заборонений чи обов’язковий.
+
+У модулі першого курсу програми ступеня «бізнес-аналітик» у Лондонському університеті королеви Марії 23 студенти в 11 самовизначених командах написали так ітероване есе на 1 500 слів, причому генеративному ШІ було заборонено подавати згенерований текст і створювати списки літератури. Автори описують загальнопрограмне [[pedagogy|педагогічне]] перепроєктування й повідомляють про початкове спостереження, а не про результати. Їхнє твердження: саме критерії оцінювання, а не інструкції, зробили процесуальні докази несучими, і там, де студенти користувалися інструментом, деякі трактували його вивід як твердження для оспорювання — контраргументи для перевірки, структури для прийняття чи відхилення ([[alam-process-oriented-collaborative-essays-2026|Alam & Jackson, 2026]]).
+
 ### Дискусія з підтримкою ШІ
 
 **Доказовість: змішана — єдине пряме впровадження є описом кейсу.** Студенти аналізують сценарій і відповідають на керовані питання незалежно, запитують у ChatGPT стандартизованою підказкою на ті самі питання, оцінюють відповіді ШІ на точність проти власних, вдосконалюють свою відповідь і завершують уснокласовою дискусією.
@@ -186,7 +196,7 @@ connected_articles: [pairr-ai-peer-review-2025, gift-ai-pairr-business-writing-2
 
 ## Конструктивні пропозиції (ще не перевірені)
 
-Патерни нижче походять від посібника для викладачів, наданого супроводжувачем бази знань (*AI-Ready Course Design*, вересень 2026). Цей посібник прямо стверджує, що його приклади є **конструктивними пропозиціями, а не перевіреними втручаннями**, і жодна стаття в цій базі знань їх не перевіряє. Вони записані тут як конструктивні ідеї, варті спроби та оцінки, і не повинні читатися як докази.
+Патерни нижче походять від посібника для викладачів, наданого супроводжувачем бази знань (*AI-Ready Course Design*, вересень 2026). Цей посібник прямо стверджує, що його приклади є **конструктивними пропозиціями, а не перевіреними втручаннями**, і жодне дослідження їх не перевіряє. Вони записані тут як конструктивні ідеї, варті спроби та оцінки, і не повинні читатися як докази.
 
 - **Аргумент + слід редагування** (композиція, гуманітарні науки). Замініть подання лише есе на початковий тезис, два анотовані уривки з джерел, відредаговане есе і нотатку про рішення на 150 слів; дозвольте критику ШІ після першої чернетки. Оцінюйте зв'язок твердження з доказами та одну прийняту або відкинуту пропозицію, обґрунтовану проти джерел.
 - **Дані + обґрунтоване твердження** (природознавство, лабораторні курси). Замініть відполірований лабораторний звіт на сирі спостереження, графік, нотатку про невизначеність і пояснення, що пов'язує результати з твердженням; ШІ може критикувати надану інтерпретацію, і студенти перевіряють цю критику проти своїх даних.

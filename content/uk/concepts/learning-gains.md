@@ -10,7 +10,7 @@ connected_faqs: [top-10-findings-ai-education-instructors, research-gaps-aied, d
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-gains
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-24T09:30:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -19,7 +19,8 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [rct, meta-analysis-systematic-review, formative-assessment, summative-assessment, cognitive-offloading, math-education, human-in-the-loop-ai, affective-tutoring, theory-development-aied, self-report-measures, research-methods-aied, social-emotional-learning, student-support-and-success]
-connected_articles: [chen-genai-programming-understanding-2026, gardella-copilot-fast-forgettable-2026, epistemological-audit-genai-meta-analyses-2026, contractor-learning-impact-generative-ai-2026, kestin-ai-tutoring-outperforms-active-learning-rct-2025, genai-performance-vs-learning, virtual-tutoring-computer-assisted-learning-takeup-2026, making-ai-tutoring-productive-mastery-math-2026, one-click-away-khanmigo-two-year-school-experiment-2026, ai-literacy-assessment-misalignment, generative-ai-reduced-study-time-math, genai-meta-analysis-programming-learning, liu-ai-literacy-interventions-meta-analysis-2026, chatgpt-hints-human-tutor-learning-gains-2024, generative-ai-guardrails-harm-learning, absent-cognitive-baseline-2026, oecd-digital-education-outlook-2026, ai-changing-teaching-workflows, robot-assisted-language-learning-meta-analysis-2026, genai-educational-outcomes-meta-analysis, young-people-learning-generative-ai-rapid-review-2026, stromberg-generative-ai-learning-penalty-secondary-2026, ai-assisted-collaborative-learning-model-dbr, stanford-evidence-base-ai-k12-2026, jost-llm-programming-education-learning-outcomes, genai-can-harm-teaching-rct-2026, zhao-genai-higher-order-thinking-meta-2026, mujib-ai-ibl-creative-math-2026, ai-enhanced-pbl-chatgpt-scaffolding-2026, ccct-cooperative-learning-technique, scaffolding-srl-feedback-genai-human-peers, learner-ai-interaction-patterns-oop, ai-feedback-critical-thinking-writing-2026, pedagogy-ai-mistakes, computational-thinking-aica-2026, burneo-can-edtech-close-learning-gaps-2026, gpt4-feedback-student-activation-2026, rachatasumrit-example-problem-ratio-2026, oppenheimer-llms-collaborative-learning-partners-2026, weidlich-chatgpt-effect-search-cause-2025, bartos-ai-learning-meta-meta-analysis-2026, oneill-presumed-effective-meta-analysis-2026, ai-supported-instruction-stem-meta-analysis-2026, ai-education-effects-second-order-meta-analysis-2026, studentbench-ai-human-tutoring-gre-2026, rodrigues-aied-unplugged-numeracy-2026]
+connected_articles: [absent-cognitive-baseline-2026, ai-assisted-collaborative-learning-model-dbr, ai-changing-teaching-workflows, ai-education-effects-second-order-meta-analysis-2026, ai-enhanced-pbl-chatgpt-scaffolding-2026, ai-feedback-critical-thinking-writing-2026, ai-literacy-assessment-misalignment, ai-supported-instruction-stem-meta-analysis-2026, bartos-ai-learning-meta-meta-analysis-2026, burneo-can-edtech-close-learning-gaps-2026, ccct-cooperative-learning-technique, chatgpt-hints-human-tutor-learning-gains-2024, chen-genai-programming-understanding-2026, computational-thinking-aica-2026, contractor-learning-impact-generative-ai-2026, epistemological-audit-genai-meta-analyses-2026, gardella-copilot-fast-forgettable-2026, genai-can-harm-teaching-rct-2026, genai-educational-outcomes-meta-analysis, genai-meta-analysis-programming-learning, genai-performance-vs-learning, generative-ai-guardrails-harm-learning, generative-ai-reduced-study-time-math, gpt4-feedback-student-activation-2026, jost-llm-programming-education-learning-outcomes, kestin-ai-tutoring-outperforms-active-learning-rct-2025, learner-ai-interaction-patterns-oop, liu-ai-literacy-interventions-meta-analysis-2026, making-ai-tutoring-productive-mastery-math-2026, mujib-ai-ibl-creative-math-2026, oecd-digital-education-outlook-2026, one-click-away-khanmigo-two-year-school-experiment-2026, oneill-presumed-effective-meta-analysis-2026, oppenheimer-llms-collaborative-learning-partners-2026, pedagogy-ai-mistakes, rachatasumrit-example-problem-ratio-2026, robot-assisted-language-learning-meta-analysis-2026, rodrigues-aied-unplugged-numeracy-2026, scaffolding-srl-feedback-genai-human-peers, smith-online-pretests-generative-ai-physics-2026, stanford-evidence-base-ai-k12-2026, stromberg-generative-ai-learning-penalty-secondary-2026, studentbench-ai-human-tutoring-gre-2026, virtual-tutoring-computer-assisted-learning-takeup-2026, weidlich-chatgpt-effect-search-cause-2025, young-people-learning-generative-ai-rapid-review-2026, zhao-genai-higher-order-thinking-meta-2026, ma-ai-cal-rct-rural-china-2026, polanco-dewitte-curriculum-tailoring-premium-2025]
+updated: "2026-11-28T11:00:00-05:00"
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
@@ -49,11 +50,13 @@ connected_articles: [chen-genai-programming-understanding-2026, gardella-copilot
 - **[[burneo-can-edtech-close-learning-gaps-2026|Метааналіз Світового банку]]** зводить 191 розмір ефекту з 14 RCT, щоб оцінити, що адаптивні та уможливлені ШІ освітні технології підвищують навчання в середньому на ~0,125 sd — вище медіани для освітніх RCT — і водночас не виявляє переваги генеративного ШІ над раннішими адаптивними інструментами.
 - **Здобутки — це взаємодії контенту зі способом навчання, а не сталості.** [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit та ін. (2025)]] показують, що оптимальне відношення прикладів до задач залежить від контенту знань: чиста практика [[retrieval-spacing-interleaving|відтворення]] дає вищі здобутки для дослівних фактів, тоді як інтегрована з прикладами практика (чергування розв'язаних прикладів і задач) дає вищі здобутки для узагальнюваних умінь — прямі свідчення, що «більше практики» не завжди краще і що здобутки залежать від узгодження розкладу тренування з компонентом знань, що засвоюється.
 
-### Проблема вимірювання в епоху ШІ
+## Проблема вимірювання в епоху ШІ
 
 Центральна тема досліджень навчальних здобутків у базі знань полягає в тому, що **генеративний ШІ може здувати видиму продуктивність, не породжуючи навчальних здобутків** — і що вибір міри результату визначає, чи буде це видно. [[generative-ai-reduced-study-time-math|Дослідження]] і [[stromberg-generative-ai-learning-penalty-secondary-2026|дані великомасштабних польових досліджень]] показують різкий розрив: використання ШІ покращує оцінки за підтриманими ШІ домашніми завданнями, водночас *знижуючи* оцінки за інспектованими, закнитковими, несприяними мірами. [[genai-performance-vs-learning|Дослідження продуктивності проти навчання]] і [[young-people-learning-generative-ai-rapid-review-2026|швидкі огляди]] тому розрізняють негайну підтриману ШІ продуктивність і стійке навчання і розглядають несприяні підсумкові міри (див. [[summative-assessment]]) як надійний сигнал справжніх навчальних здобутків.
 
-### Що показують дослідження ефективності
+Базовий рівень теж може бути здутий. На 39 питаннях фізичного претесту правильні відповіді зросли до 36 % від осені 2024 року — у середньому приблизно на 15 % — зі спадами на питаннях, де інструмент відповідав неправильно, тож порівняння «до/після» може зафіксувати здобуток, якого навчання не породило ([[smith-online-pretests-generative-ai-physics-2026|Smith та ін., 2026]]). Претест, що фіксує відправну точку, потребує тих самих несприяних умов, що й післятест.
+
+## Що показують дослідження ефективності
 
 У [[rct|RCT]], [[meta-analysis-systematic-review|метааналізах]] і польових дослідженнях бази знань вимальовується узгоджена картина **ефективності навчання** (які втручання ШІ справді породжують навчальні здобутки і якої величини):
 
@@ -72,7 +75,7 @@ connected_articles: [chen-genai-programming-understanding-2026, gardella-copilot
 
 - **ШІ-тьюторінг може дорівнювати експертному людському тьюторінгу за здобутками на стандартизованих тестах.** В оцінюванні з 2 383 учасників зведений ШІ-тьюторінг був статистично еквівалентний експертному людському тьюторінгу за навчальними здобутками GRE (p = .015), причому обидва вище за контроль без тьюторінгу; автори пропонують собівартість на відсотковий пункт здобутку як одиницю для порівняння тьюторів ([[studentbench-ai-human-tutoring-gre-2026|Northcutt та ін., 2026]]).
 
-### Польова карта ефектів ШІ на навчання й досягнення
+## Польова карта ефектів ШІ на навчання й досягнення
 
 Корпус бази знань — метааналізи, RCT, квазіексперименти й польові дослідження — підтримує витончену, подеколи суперечливу картину. Висновки групуються на позитивні, негативні та умовні ефекти.
 
@@ -94,6 +97,8 @@ connected_articles: [chen-genai-programming-understanding-2026, gardella-copilot
 - **Зловживання підказками корелює з меншим навчанням.** [[lak2026-hint-button-unproductive-use|Дослідження кнопок підказок]] показує, що більше підказок, використаних непродуктивно, корелює з меншим навчанням.
 - **Метааналітичні здобутки в програмуванні ілюзорні.** [[genai-meta-analysis-programming-learning|Метааналіз GenAI і програмування]] виявляє великі здобутки в продуктивності, але не виявляє значного навчального здобутку (g ≈ 0), розділяючи ефективність виконання завдання і стійке навчання.
 
+- **Точний нуль у великому випробуванні [[adaptive-learning|адаптивного]] CAL.** На 8 647 учнях у 105 сільських початкових школах Китаю керована ШІ адаптивна програма дала −0,037 SD проти узгодженої неадаптивної версії, причому інтервал виключав будь-що вище приблизно +0,01 SD. Проти відсутності CAL взагалі оцінка становила −0,036 SD, і жоден терциль базових досягнень не показав позитивного ефекту; звичайний CAL справді дав скромний здобуток учням середнього терцилю ([[ma-ai-cal-rct-rural-china-2026|Ma та ін., 2026]]).
+
 **Умовні та змішані ефекти (контекст визначає напрям):**
 - **Проєктування вирішальне.** Той самий клас інструментів може бути сильним здобутком або чистою шкодою залежно від конфігурації ([[generative-ai-guardrails-harm-learning]], [[stanford-evidence-base-ai-k12-2026]]).
 - **Те, ЯК використовується ШІ, важливіше за те, ЧИ використовується.** [[jost-llm-programming-education-learning-outcomes|Використання для пояснень було нешкідливим; використання для генерації коду — шкідливим]]; [[genai-over-reliance-learning-2026|надмірна залежність]] роз'їдає здобутки.
@@ -102,7 +107,7 @@ connected_articles: [chen-genai-programming-understanding-2026, gardella-copilot
 - **ШІ-IBL підтримує креативність, але не обов'язково розв'язування задач.** [[mujib-ai-ibl-creative-math-2026|Mujib та ін.]] покращили творчу продуктивність і ставлення, але не критичне розв'язування задач.
 - **[[student-experience|Досвід студента]] розходиться з виміряними здобутками.** [[absent-cognitive-baseline-2026|Студенти, для яких ШІ рідний, переоцінюють своє навчання]], і [[ai-literacy-assessment-misalignment|самозвіт не узгоджується з продуктивністю]] — уявлення про здобутки не є надійним свідченством про них.
 
-### Метааналітичні оцінки навчальних здобутків здуті — читайте їх з обережністю
+## Метааналітичні оцінки навчальних здобутків здуті — читайте їх з обережністю
 
 Числа навчальних здобутків, що домінують у зведенні ефективності на цій сторінці, — особливо зведені розміри ефекту з метааналізів — мусять читатися з сильною застерегою: хвиля метадосліджень показує, що позитивні оцінки синтезу в цьому полі здуті упередженням публікації, некогерентністю конструктів і методологічними скороченнями.
 
@@ -115,21 +120,13 @@ connected_articles: [chen-genai-programming-understanding-2026, gardella-copilot
 
 **Головний висновок для чисел здобутків вище:** розглядайте великі зведені розміри ефекту ШІ як верхні межі, а не точкові оцінки. Надавайте перевагу свідченням про навчальні здобутки з добре проєктованих [[rct|RCT]] і польових досліджень із несприяними, стандартизованими мірами результату (RCT із захисними обмеженнями, експерименти Khanmigo та NUMI і метааналіз освітніх технологій Світового банку, згадані вище), і читайте метааналітичні здобутки як умовні та, ймовірно, завищені, доки якість синтезу не покращиться. Проблема також переживає виправлення: з публікацій, що вийшли після відкликання одного проаудитованого метааналізу, 60 % усе ще цитували його як авторитетну підтримку великих навчальних здобутків ChatGPT, і жоден не згадав про відкликання, тож відкликана оцінка продовжує поширюватися. Саме тому сторінка [[limitations-in-aied-research|Обмеження в дослідженнях AIEd]] тепер детально документує кризу метааналітичних свідчень.
 
-### Вимірювання того, що має значення
+## Вимірювання того, що має значення
 
 Навчальні здобутки пов'язані з [[assessment-validity]] — якщо [[assessment|оцінювання]] не вловлює глибшого розуміння, міри навчального здобутку вводять в оману. Вони також перетинаються з [[cognitive-offloading|надмірною залежністю]] і [[cognitive-offloading]], де видимі поліпшення продуктивності можуть маскувати втрати в навчанні, і з [[rct]] (як проєктуванням «золотого стандарту» для виявлення причинних навчальних здобутків), і з [[meta-analysis-systematic-review]] (зведенням розмірів ефекту через дослідження, щоб установити свідчення ефективності поля).
 
 - **Значні здобутки «до/після» від [[pedagogy]] на основі помилок ШІ:** [[pedagogy-ai-mistakes|Hosseini (2026)]] у курсі проєктування баз даних (n=13) показав великі, значні навчальні здобутки на тотожних пунктах «до/після» (середнє 4,25→6,83/7, *d* Коена = 1,49, *p*<.001), причому здобутки не корелювали з попередньою упевненістю в ШІ чи базах даних — проєктована з інтеграцією ШІ критика-удосконалення принесла користь студентам незалежно від початкових уявлень.
 
-## Поширені хибні уявлення
-
-**«Оцінки зросли, отже втручання дало навчання.»** Це дефініційна помилка, якій ця сторінка існує, щоб запобігти, і польові дані показують обидва напрями одразу: використання ШІ підвищує оцінки на сприяних домашніх завданнях, водночас *знижуючи* оцінки на прокторованих, закритих, несприяних вимірах ([[generative-ai-reduced-study-time-math]]; [[stromberg-generative-ai-learning-penalty-secondary-2026]]). Вибір міри визначає, чи здуття видиме, тож здобуток на завданні з дозволеним ШІ — це твердження про продуктивність виконання завдання, а не про [[genai-performance-vs-learning|навчання]].
-
-**«Метааналіз усе вирішив: ефект великий.»** Напрям агрегації та величина агрегації — різні факти, і величина рідко витримує перевірку. [[genai-meta-analysis-programming-learning|Метааналіз GenAI у програмуванні]] виявляє великі *продуктивні* здобутки поряд із **відсутністю значущого навчального здобутку** (g ≈ 0). [[burneo-can-edtech-close-learning-gaps-2026|Метааналіз Світового банку]], зводячи 191 розмір ефекту з 14 RCT, оцінює ~0,125 sd для адаптивних та уможливлених ШІ освітніх технологій — поважно проти медіанного освітнього RCT, але **без переваги генеративного ШІ над раннішими адаптивними інструментами**. Цитування досліджень епохи GPT як категорійного стрибка перебільшує те, що показують зведені свідчення.
-
-**«Більше практики й більше [[personalized-learning|персоналізації]] завжди допомагає.»** Здобутки — це взаємодії змісту й втручання, а не константи. [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit та ін. (2025)]] показують, що оптимальне співвідношення прикладів і задач залежить від того, що вивчається: практика відкликання перемагає для дослівних фактів, практика з інтегрованими прикладами — для узагальнюваних навичок. А [[lak2026-hint-button-unproductive-use|дослідження кнопок підказок]] виявляє негативний зв’язок між обсягом підказок і навчанням. Та сама «підтримка», що допомагає одному компоненту знань, може марнувати інший.
-
-**«Результат відстроченого пост-тесту автоматично є результатом тривалого навчання.»** Затримка необхідна, але не достатня. У цьому корпусі тривале навчання відрізняє *несприяне* вимірювання у відстрочених умовах разом зі свідченням, що ефект не тримається на скафолдингу, якого не буде при перенесенні.
+Найновіші експерименти позначають межу цього патерну, а не суперечать йому. Початківці, які отримали ChatGPT, склали значно більше згенерованих тестів, ніж початківці без нього (410,7 проти 80,7), тоді як їхнє розуміння не покращилося, а студенти середнього рівня не здобули нічого ([[chen-genai-programming-understanding-2026|Chen та ін., 2026]]). Другий експеримент виявив, що 14,09-пунктова перевага Copilot зникла на несприяному повторному тесті через тиждень ([[gardella-copilot-fast-forgettable-2026|Gardella та ін., 2026]]). Стійкість — виняток у цій літературі, тож дослідження, що про неї повідомляє, є свідченням про завдання й дизайн підтримки, а не про допомогу ШІ загалом.
 
 ## Наслідки для практики
 
@@ -150,3 +147,13 @@ connected_articles: [chen-genai-programming-understanding-2026, gardella-copilot
 - Попередньо реєструйте міру результату й зазначайте, чи вона сприяна, чи несприяна. Напрям висновку може перевернутися від самого цього вибору.
 - Звітуйте розміри ефекту проти названого порівняння, а не проти «традиційних підходів» в абстракції. Результат Світового банку інтерпретовний лише тому, що називає свій клас порівняння.
 - Чітко розрізняйте здуття продуктивності й витіснення навчання, бо вони передбачають різні засоби — перепроєктування завдань проти повторного навчання.
+
+## Поширені хибні уявлення
+
+**«Оцінки зросли, отже втручання дало навчання.»** Це дефініційна помилка, якій ця сторінка існує, щоб запобігти, і польові дані показують обидва напрями одразу: використання ШІ підвищує оцінки на сприяних домашніх завданнях, водночас *знижуючи* оцінки на прокторованих, закритих, несприяних вимірах ([[generative-ai-reduced-study-time-math]]; [[stromberg-generative-ai-learning-penalty-secondary-2026]]). Вибір міри визначає, чи здуття видиме, тож здобуток на завданні з дозволеним ШІ — це твердження про продуктивність виконання завдання, а не про [[genai-performance-vs-learning|навчання]].
+
+**«Метааналіз усе вирішив: ефект великий.»** Напрям агрегації та величина агрегації — різні факти, і величина рідко витримує перевірку. [[genai-meta-analysis-programming-learning|Метааналіз GenAI у програмуванні]] виявляє великі *продуктивні* здобутки поряд із **відсутністю значущого навчального здобутку** (g ≈ 0). [[burneo-can-edtech-close-learning-gaps-2026|Метааналіз Світового банку]], зводячи 191 розмір ефекту з 14 RCT, оцінює ~0,125 sd для адаптивних та уможливлених ШІ освітніх технологій — поважно проти медіанного освітнього RCT, але **без переваги генеративного ШІ над раннішими адаптивними інструментами**. Цитування досліджень епохи GPT як категорійного стрибка перебільшує те, що показують зведені свідчення.
+
+**«Більше практики й більше [[personalized-learning|персоналізації]] завжди допомагає.»** Здобутки — це взаємодії змісту й втручання, а не константи. [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit та ін. (2025)]] показують, що оптимальне співвідношення прикладів і задач залежить від того, що вивчається: практика відкликання перемагає для дослівних фактів, практика з інтегрованими прикладами — для узагальнюваних навичок. А [[lak2026-hint-button-unproductive-use|дослідження кнопок підказок]] виявляє негативний зв’язок між обсягом підказок і навчанням. Та сама «підтримка», що допомагає одному компоненту знань, може марнувати інший.
+
+**«Результат відстроченого пост-тесту автоматично є результатом тривалого навчання.»** Затримка необхідна, але не достатня. У цьому корпусі тривале навчання відрізняє *несприяне* вимірювання у відстрочених умовах разом зі свідченням, що ефект не тримається на скафолдингу, якого не буде при перенесенні.

@@ -1,6 +1,7 @@
 ---
 title: Технологічні педагогічні знання змісту (TPACK)
 created: "2026-10-13T22:20:00-04:00"
+updated: "2026-11-28T11:00:00-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role, teacher-ai-competency]
 technology: [generative-ai]
@@ -8,7 +9,7 @@ connected_faqs: [faculty-development-ai]
 audience: [faculty developers, instructors]
 confidence: high
 translation_of: concepts/tpack
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-27T02:02:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -22,14 +23,12 @@ ai_assist:
     agent: hermes-agent
 pedagogy: [tpack]
 connected_concepts: [teacher-ai-competency, educational-development, teacher-role, generative-ai, learning-design, ai-literacy, scaffolding, metacognition, higher-ed, k-12, meta-analysis-systematic-review, teacher-education]
-connected_articles: [ai-literacy-tpack-preservice-2026, wu-li-evaluation-indicator-ai-certificate-programs-2026, pedagogy-first-technology-second-teacher-knowledge-2026, tpack-genai-inservice-teachers-mediation-2026, reclaiming-epistemic-agency-co-agency-2026, crompton-faculty-technology-integration-standards-2026, edurev-100741-tpack-genai-review, ai-tpack-teacher-multi-agent-workflow, ai-tpack-preservice-math-teachers, choi-teacher-ai-interaction-lesson-design-2026, genai-pd-ai-pck-learning-gain-2026, teacher-ai-teaming-five-levels, teacher-ai-adoption-confidence, teacher-education-ai-literacy-sdt-2026, genai-literacy-training-teacher-education-dbr-2026, rail-ed-genai-literacy-teacher-education, sec-ai-literacy-narrative-review-2026, genai-runaway-object-math-higher-ed, ai-changing-teaching-workflows, sutedjo-faculty-genai-tpack-21-2026, ethically-mediated-ai-tpack-china-2026, ai-training-science-teacher-tpack-distance-2026, ai-literacy-ai-integrated-inquiry-science-teaching-2026, chen-osman-preservice-physics-tpack-ctd-pbl-2026, intelligent-tpack-pd-intervention-hongkong-2025, human-ai-collaboration-design-education-rubric-2026, capability-decision-model-teacher-readiness-2026, digital-competence-ai-responsive-pedagogy-2026, khalil-tpack-preservice-genai-attitudes-2026]
+connected_articles: [ai-literacy-tpack-preservice-2026, wu-li-evaluation-indicator-ai-certificate-programs-2026, pedagogy-first-technology-second-teacher-knowledge-2026, tpack-genai-inservice-teachers-mediation-2026, reclaiming-epistemic-agency-co-agency-2026, crompton-faculty-technology-integration-standards-2026, edurev-100741-tpack-genai-review, ai-tpack-teacher-multi-agent-workflow, ai-tpack-preservice-math-teachers, choi-teacher-ai-interaction-lesson-design-2026, genai-pd-ai-pck-learning-gain-2026, teacher-ai-teaming-five-levels, teacher-ai-adoption-confidence, teacher-education-ai-literacy-sdt-2026, genai-literacy-training-teacher-education-dbr-2026, rail-ed-genai-literacy-teacher-education, sec-ai-literacy-narrative-review-2026, genai-runaway-object-math-higher-ed, ai-changing-teaching-workflows, sutedjo-faculty-genai-tpack-21-2026, ethically-mediated-ai-tpack-china-2026, ai-training-science-teacher-tpack-distance-2026, ai-literacy-ai-integrated-inquiry-science-teaching-2026, chen-osman-preservice-physics-tpack-ctd-pbl-2026, intelligent-tpack-pd-intervention-hongkong-2025, human-ai-collaboration-design-education-rubric-2026, capability-decision-model-teacher-readiness-2026, digital-competence-ai-responsive-pedagogy-2026, khalil-tpack-preservice-genai-attitudes-2026, shenoy-genai-teacher-professional-development-framework-2026, wang-faculty-aitpack-support-2026]
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
 
 > **Технологічні [[pedagogy|педагогічні]] знання змісту (TPACK)** — фреймворк (Mishra & Koehler, 2006), що описує інтегровані знання, необхідні викладачам для ефективного використання технологій у викладанні: взаємодію технологічних знань (TK), педагогічних знань (PK) і знань змісту (CK) та їхніх перетинів. В еру ШІ TPACK розширено до **AI-TPACK** / **GenAI-TPACK**, моделюючи те, як викладачі інтегрують генеративний ШІ в інструктування з конкретної предметної області. Це домінантна теоретична лінза для розуміння того, як структурована та будується [[teacher-ai-competency|компетентність викладача щодо ШІ]] через [[educational-development|професійний розвиток]].
-
-Це домінування частково є також артефактом пошуку: у [[meta-analysis-systematic-review|огляді-скаутингу]] за методологією PRISMA 195 досліджень підтримки викладацької освіти технологіями цифрова компетентність, TPACK і DigCompEdu були явними пошуковими дескрипторами, тому частка 46,5% фреймворків компетентності описує відібраний корпус, а не галузь ([[digital-competence-ai-responsive-pedagogy-2026|Patiño Hernández et al. (2026)]]).
 
 ## Питання для роздумів
 
@@ -58,13 +57,19 @@ TPACK стоїть на тому, що ефективна інтеграція �
 
 - **Рамка домінує в галузі за замовчуванням і її розтягують, щоб підігнати.** У керованому PRISMA огляді 78 досліджень [[learning-design|проєктування навчання]] з підтримкою ШІ лише 19 застосували будь-яку названу рамку компетентностей — і TPACK та її варіанти становили **17 із цих 19**, використовувані продуктивно як аналітична лінза, але розтягнуті за межі початкового призначення, оскільки TPACK не була спроєктована для специфічних для ШІ здатностей. Спеціально створені розширення відповідно рідкісні: **Intelligent-TPACK з'явилася лише в п'яти дослідженнях**, зазвичай у парі з [[ai-literacy]] для опрацювання розвиткової прогресії ([[spyropoulou-genai-instructional-design-systematic-review-2026|Spyropoulou & Kameas, 2026]]).
 - **Дослідження просувається без теорії, тоді як політичні рамки залишаються неперевіреними.** Той самий огляд виявив, що **76 % досліджень виводили компетентності з практики без будь-якого теоретичного зіставлення**, і ані DigCompEdu, ані Рамку компетентностей ШІ для вчителів ЮНЕСКО не було застосовано як аналітичну рамку в жодному з 78 — розрив, що йде в обидва боки, оскільки емпірична робота не накопичує спільного словника, а рамки, покликані скеровувати практику, залишаються емпірично неперевіреними в цьому контексті.
+- **Частина цього домінування — артефакт пошуку.** У PRISMA [[meta-analysis-systematic-review|огляді]] 195 досліджень педагогічної освіти з підтримкою технологій цифрова компетентність, TPACK і DigCompEdu були явними пошуковими дескрипторами, тож частка 46,5% у рамках компетентностей описує відібрані дослідження, а не галузь ([[digital-competence-ai-responsive-pedagogy-2026|Patiño Hernández et al. (2026)]]).
 
 ## AI-TPACK і GenAI-TPACK
 
 Ера ШІ привела фреймворк до прочитання «технології з інтелектом». Замість пасивного інструмента генеративний ШІ є активним агентом, який може планувати, генерувати зміст, навчати й адаптуватися, — тому знання інтеграції дедалі більше включає **оркестрування**: вирішення того, коли й як ШІ діє, надає скаффолдинг або поступається [[human-in-the-loop-ai|людському судженню]].
 
+- **Припущення про стабільний інструмент ламається.** [[shenoy-genai-teacher-professional-development-framework-2026|Shenoy and Saarela (2026)]] стверджують, що TPACK будувалася для детермінованих інструментів, чиї результати стабільні й перевірювані, тож імовірнісний вивід GenAI не може накопичуватися як знання про інструмент; натомість розвивається здатність допитувати вивід.
+
 - **Поза дискретними знаннями.** [[ai-tpack-teacher-multi-agent-workflow|Дослідження AI-TPACK]] стверджує, що ефективна інтеграція ШІ виникає не з володіння окремими доменами, а з динамічної взаємодії **системного мислення**, **педагогічних переконань** і **[[self-efficacy]]** — кидаючи виклиз статичним, заснованим на контрольних списках моделям компетентності викладача щодо ШІ. Архетипи викладачів (систематичні оптимізатори, плідні творці, пасивні спостерігачі) виникають із того, як викладачі проєктують багатоагентні інструкційні робочі процеси.
 - **Чого не охоплюють фреймворки інтеграції.** Критика ко-агентності стоїть на тому, що TPACK і [[samr-model|SAMR]] торкаються знань викладача та рівнів упровадження, але залишають недоторканими владу, володіння даними й підзвітність, тому знання інтеграції потребують явної етичної межі, а не ще одного домену знань ([[reclaiming-epistemic-agency-co-agency-2026|Poudyal (2026)]]).
+
+- 
+HACC перепризначає інтегративну роботу, яку TPACK віддає педагогіці викладача, власній метакогніції здобувача, тож інтеграція з боку здобувача опиняється поза межами TPACK ([[dang-human-ai-collaboration-competency-2026|Dang et al. (2026)]]).
 - **Міжрівневі докази на користь педагогічного ядра.** [[pedagogy-first-technology-second-teacher-knowledge-2026|Багаторівневе дослідження 46 викладачів і 2 832 студентів середньої школи]] виявило, що самих технічних знань щодо ШІ було недостатньо — вони навіть дещо знижували сприйняття студентами ШІ для суспільного блага, — тоді як саме педагогічні знання щодо ШІ (TPAIK) формували сприйняття студентів і намір навчатися зі ШІ. Результат зводиться до настанови **«спочатку педагогіка, потім технологія»**, яка відгукується вищезгаданим висновкам про медіюючу роль.
 - **[[ethics|Етика]] як інтегративний медіатор, а не межа.** В опитуванні 454 викладачів університетів ізольовані ШІ-технологічні знання мали *негативний* прямий зв’язок із інтегрованим AI-TPACK (β = −0.303), тоді як їхній сукупний ефект залишався позитивним (β = 0.639), проходячи через педагогічні, змістові та етичні знання ([[ethically-mediated-ai-tpack-china-2026|Chen et al. (2026)]]). Етичні знання також пропускали ефект далі, передбачаючи і педагогічні (β = 0.353), і знання змісту (β = 0.269).
 - **Лінза огляду для всієї галузі.** [[edurev-100741-tpack-genai-review|Систематичний огляд з позиції TPACK]] (Liu & Zhong, 2025) проаналізував 71 емпіричне дослідження GenAI в навчанні студентів, виявивши загалом позитивний ефект (g Хеджеса = 0.752) і визначивши GenAI-грамотність для студентів і **професійний розвиток викладачів у GenAI-TPACK** як два критичні пріоритети для галузі.
@@ -83,8 +88,7 @@ TPACK стоїть на тому, що ефективна інтеграція �
 **AI-TPACK як медіатор між грамотністю та інтеграцією в аудиторію.** Структурна рівняння модель китайських викладачів природничих наук до служіння ([[ai-literacy-ai-integrated-inquiry-science-teaching-2026|Zou, Li, Wang & Du, 2026]]) позиціонує AI-TPACK не як паралельну компетентність, а як механізм передачі, через який загальна [[ai-literacy]] стає практикою викладання. ШІ-грамотність сильно передбачала AI-TPACK, AI-TPACK у свою чергу передбачав [[science-education|викладання природничих наук]] [[self-efficacy]], а самоефективність викладання була найсильнішим одиничним предиктором наміру викладати через дослідницьке [[inquiry-based-learning|навчання]], інтегроване зі ШІ.
 
 Повний серійний ланцюг (ШІ-грамотність → AI-TPACK → самоефективність → намір) був суттєвим, як і окремі опосередковані маршрути через AI-TPACK і через самоефективність; у сукупності більшість асоціації ШІ-грамотності з наміром проходила через ці медіатори, а не напряму, і результат зберігався після контролю за статтю, роком навчання, спеціальністю та частотою використання ШІ. Практичне твердження моделі — це послідовність із точкою входу: ШІ-грамотність необхідна, але недостатня, і робота інтеграції відбувається там, де поєднуються технологічні, педагогічні та знання змісту, — що є також тим місцем, де будується впевненість викладачів у викладанні предмета.
-
-- **Валідація як четверта компетентність.** [[human-ai-collaboration-design-education-rubric-2026|Orhon, Cekerol and Ugur (2026)]] розширюють модель **знаннями валідації ШІ** — піддаванням імовірнісної продукції ШІ дисциплінарно специфічній верифікації, перш ніж розглядати її як доказ легітимного рішення, — і поєднують їх з процесно орієнтованою рубрикою для [[design-education|освіти в галузі дизайну]].
+- **Валідація як четверта компетентність.** [[human-ai-collaboration-design-education-rubric-2026|Orhon, Cekerol and Ugur (2026)]] розширюють модель **знаннями валідації ШІ** — піддаванням імовірнісної продукції ШІ дисциплінарно специфічній верифікації, перш ніж розглядати її як доказ легітимного рішення, — і поєднують їх з процесно орієнтованою [[rubrics|рубрикою]] для [[design-education|освіти в галузі дизайну]].
 
 ## Чому це важливо в освіті на базі ШІ
 
@@ -93,12 +97,18 @@ TPACK є організаційним фреймворком для виклад
 **Посередництво йде переважно через легкість використання.** [[ai-literacy-tpack-preservice-2026|Zhao (2026)]] перевірив шість непрямих шляхів від [[ai-literacy|ШІ-грамотності]] й TPACK до глибокого навчання у 423 майбутніх учителях: TPACK через [[technology-acceptance-model|сприйману легкість використання]] був найбільшим (0,212), а ШІ-грамотність через корисність — найменшим (0,033), тож інтеграційне знання працювало через [[usability-research|зручність]], а не корисність.
 **Компоненти не важать однаково у випадку ШІ.** Серед 988 майбутніх учителів TCK (β = 0,67) і TPK (β = 0,41) передбачали інтегрований AI-TPACK, тоді як TK сам не передбачав (β = −0,10, p = 0,066), а інтегрований TPACK передбачав ставлення до GenAI (β = 0,75) ([[khalil-tpack-preservice-genai-attitudes-2026|Khalil та співавтори, 2026]]).
 
+**Втілення, а не перегляд, за ресурсного обмеження.** Викладачі університету в Сомаліленді описували використання, сформоване інституційною підтримкою, відсутньою політикою та щомісячною підпискою за 20 доларів, яку вони платили самі, — контекст, який TPACK вміщує, не змінюючи своїх компонентів ([[negash-genai-lecturers-somaliland-2026|Negash (2026)]]).
+
+- **Самоефективність — це не компетентність.** Дизайн-орієнтоване дослідження навчання GenAI-грамотності для 29 студентів педагогічних спеціальностей виявило, що один воркшоп підняв самоефективність щодо компетентності зі ШІ, але не педагогічну чи оцінювальну компетентність, а плани уроків за TPACK-рубрикою отримали найнижчі бали за творче застосування GenAI (M = 1.64) ([[genai-literacy-training-teacher-education-dbr-2026|Le et al., 2026]]).
+
 ## Наслідки для проєктування
 
 1. **Тренуйте перетини, а не лише інструменти.** Професійний розвиток має будувати технологічні, педагогічні та знання змісту разом, а не пропонувати ізольоване навчання інструментам, — основний принцип проєктування TPACK.
 2. **Розглядайте ШІ як агента, а не як прилад.** AI-TPACK розширює фреймворк на оркестрування [[agentic-ai|агентів ШІ]], вимагаючи системного мислення та педагогічного судження щодо того, коли ШІ має діяти.
 3. **Диференціюйте професійний розвиток за профілем викладача.** Різним архетипам викладачів (оптимізаторам, творцям, спостерігачам) підходять різні види скаффолдингу — відповідно просунуті фреймворки, швидкий зворотний зв’язок або явне моделювання.
 4. **Оцінюйте інтегровану компетентність.** Орієнтовані на TPACK результати (наприклад, здобутки в AI-PCK) слід вимірювати як інтегровану здатність, а не як самозвітне знайомство з інструментом.
+
+[[wang-faculty-aitpack-support-2026|Wang et al. (2026)]] виявили, що зовнішня підтримка асоціювалася з AI-TPACK викладацького складу, причому найбільший непрямий маршрут ішов через сприйману легкість використання; перехресний дизайн не може встановити напрям впливу.
 
 ## Поширені хибні уявлення
 

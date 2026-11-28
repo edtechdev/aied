@@ -1,6 +1,7 @@
 ---
 title: "Батьки та родини"
 created: "2026-10-13T21:55:00-04:00"
+updated: "2026-11-28T11:00:00-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [conversational-ai]
@@ -10,7 +11,7 @@ confidence: medium
 audience: [instructors, policymakers, researchers]
 level: [preschool, primary education, secondary, k 12]
 translation_of: concepts/parents-and-families
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -24,6 +25,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [developmental-psychology, stakeholders, early-childhood-elementary-ai-education, ai-use-disclosure, ai-literacy, equity-in-ai-education, digital-divide, conversational-ai, self-determination-theory, cognitive-offloading, intelligent-tutoring]
 connected_articles: [ai-connectedness-adolescent-mental-health-2026, paratutor-parent-child-tutoring, liao-role-adaptive-ai-companion-book-talk-2026, family-school-autonomy-support-genai-2026, raise-framework-ai-education-reporting-2026, k12-teachers-ai-companion-literacy-2026, ai-play-framework-early-childhood-2026, all-girls-genai-makerspace-gender-equity-2026, creative-project-approach-ai-early-childhood-2025, demir-akar-ai-media-literacy-children-2026, virtual-tutoring-computer-assisted-learning-takeup-2026, stromberg-generative-ai-learning-penalty-secondary-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, llm-family-education-activity-theory-2026]
+connected_resources: [ai-guidance-by-age]
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
@@ -43,7 +45,9 @@ connected_articles: [ai-connectedness-adolescent-mental-health-2026, paratutor-p
 
 Значна частка часу дітей зі ШІ відбувається поза аудиторією, в умові, яку дослідницька література переважно трактує як тло. Роботи про репетиторство та результати навчання зазвичай базуються в школі, тоді як роботи про настанови для родин зазвичай є порадницькими, а не перевіреними, тому родини водночас є мішеннем великої кількості настав про [[ethics|responsible AI]] і предметом дуже малих доказів про те, чи ці настави працюють.
 
-Ця сторінка трактує домогосподарство як актора саме по собі. Вона охоплює репетиторство батьків і дитини, опосередковане ШІ, компаньйонські та читацькі засоби, які діти зустрічають вдома, що школи роблять і не роблять, повідомляючи родинам про використання ШІ, власну [[ai-literacy]] батьків і те, що відомо про їхні погляди, а також умови доступу та вартості, за яких родини використовують ці засоби. Там, де докази тонкі, сторінка каже про це, а не заповнює прогалину.
+Домогосподарство трактується як актор саме по собі. Докази охоплюють репетиторство батьків і дитини, опосередковане ШІ, компаньйонські та читацькі засоби, які діти зустрічають вдома, що школи роблять і не роблять, повідомляючи родинам про використання ШІ, власну [[ai-literacy|ШІ-грамотність]] батьків і те, що відомо про їхні погляди, а також умови доступу та вартості, за яких родини використовують ці засоби. Там, де докази тонкі, прогалини названі, а не заповнені.
+
+Те, що дитина може зробити з інструментом у певному віці, — питання розвитку, а не вподобань; [[developmental-psychology|психологія розвитку]] дає цей виклад.
 
 ## Батьки як співвиховники вдома
 
@@ -87,7 +91,7 @@ connected_articles: [ai-connectedness-adolescent-mental-health-2026, paratutor-p
 
 [[meta-analysis-systematic-review|Огляд меж]] 2026 року картографує, наскільки далеко пішла галузь. [[llm-family-education-activity-theory-2026|Luo et al. (2026)]] проаналізували 53 дослідження HCI з 6 540 записів із 19 майданчиків через [[activity-theory-aied|теорію діяльності]], і виявили, що література зцентрована на взаємодії дитина–батько і на мові, [[ai-literacy]], та реляційному навчанні, причому 44 із 53 досліджень (83 %) розміщені в конфігураціях дитина–батько. Розмовні, втілені та просторові системи генерують підтримку з контексту розгортальної взаємодії, а LLM перерозподіляють освітню працю, поки родини та установи залишаються відповідальними за тлумачення виходів і вирішення того, як вони входять у практику. Підтримувана [[personalized-learning|personalization]], праця ремонту і те, як родини узгоджують авторитет і правила, — прогалини, які називає огляд, що є тією ж відсутністю, яку цей розділ документує з іншого боку.
 
-**Відношення до інших сторінок.** [[stakeholders]] — стислий огляд усього набору зацікавлених сторін, з родинами, зазначеними як аудиторія, яку ще не охоплено глибоко; ця сторінка є цією глибиною. [[early-childhood-elementary-ai-education]] охоплює розвитковий і [[pedagogy|pedagogical]] домен для молодих здобувачів через школу і дім; ця сторінка слідує за родиною через віки, від дошкільних ігрових діяльностей до домашніх завдань у середній школі. [[ai-use-disclosure]] охоплює, чи кажуть здобувачі іншим, що вони використовували ШІ; ця сторінка охоплює суміжне питання, чи досягає ця інформація дорослих вдома, і що родинам кажуть про використання ШІ в школі.
+**Відношення до інших понять.** [[stakeholders]] — стислий огляд усього набору зацікавлених сторін, з родинами, зазначеними як аудиторія, яку ще не охоплено глибоко; родина тут розглядається глибоко в усіх віках, від дошкільних ігрових діяльностей до домашніх завдань у середній школі. [[early-childhood-elementary-ai-education|Рання дитяча освіта]] охоплює розвитковий і [[pedagogy|педагогічний]] домен для молодих здобувачів через школу і дім. [[ai-use-disclosure|Розкриття використання ШІ]] охоплює, чи кажуть здобувачі іншим, що вони використовували ШІ; суміжне питання — чи досягає ця інформація дорослих вдома, і що родинам кажуть про використання ШІ в школі.
 
 ## Поширені хибні уявлення
 

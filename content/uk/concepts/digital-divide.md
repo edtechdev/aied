@@ -1,6 +1,6 @@
 ---
 title: Цифровий розрив
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-28T11:00:00-05:00"
 created: "2026-10-13T22:10:00-04:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13]
 type: concept
@@ -8,7 +8,7 @@ foundations: [ai-education, ai-literacy]
 ethics: [accessibility, equity-in-ai-education]
 confidence: high
 translation_of: concepts/digital-divide
-source_updated: "2026-11-21T10:00:49-05:00"
+source_updated: "2026-11-25T21:00:12-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,8 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [differential-effects-across-learner-groups, remote-proctoring, equity-in-ai-education, ai-literacy, ethics, bias-mitigation, ai-education, higher-ed, student-experience, parents-and-families]
-connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-nigerian-higher-education-2026, ai-divide-ses-personality-primary-education-2026, ai-science-chemistry-education-systematic-review-2025, amol-ai-egovernance-digital-inclusion-2026, arc-hubs-k12-ai-robotics-rural-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, bilingual-llm-lecture-companion-srl-2026, caee-digital-twins-stem-education-systematic-review-2026, llmersion-local-first-language-learning-2026, lodge-loble-cognitive-offloading-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, multilingual-adaptive-learning-nigeria-2026, oecd-digital-education-outlook-2026, prompt-privilege-equitable-ai-access-2026, raut-ai-rural-education-india-2026, rodrigues-aied-unplugged-numeracy-2026, school-ai-education-readiness-gaps-agency-2026, sec-ai-literacy-narrative-review-2026, structural-silence-underrepresented-language-ai-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, unesco-ai-guidelines-chemical-education-2026, watanabe-genai-education-gap-europe-2026]
+connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-nigerian-higher-education-2026, ai-divide-ses-personality-primary-education-2026, ai-science-chemistry-education-systematic-review-2025, amol-ai-egovernance-digital-inclusion-2026, arc-hubs-k12-ai-robotics-rural-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, bilingual-llm-lecture-companion-srl-2026, caee-digital-twins-stem-education-systematic-review-2026, llmersion-local-first-language-learning-2026, lodge-loble-cognitive-offloading-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, multilingual-adaptive-learning-nigeria-2026, oecd-digital-education-outlook-2026, prompt-privilege-equitable-ai-access-2026, raut-ai-rural-education-india-2026, rodrigues-aied-unplugged-numeracy-2026, school-ai-education-readiness-gaps-agency-2026, sec-ai-literacy-narrative-review-2026, structural-silence-underrepresented-language-ai-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, unesco-ai-guidelines-chemical-education-2026, watanabe-genai-education-gap-europe-2026, ma-ai-medical-education-lmic-2026, kreutz-media-repertoires-2026]
+connected_resources: [public-ai-libraries]
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
@@ -58,6 +59,7 @@ connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-
 - **Публічні цифрові послуги відтворюють розрив.** Кенійська урядова платформа eCitizen переважно англомовна, з обмеженою суахілі та текстовим інтерфейсом, що виключає молодь із низькою грамотністю, з вадами зору та сільську молодь; інтерв’ю та круглий стіл на одинадцять осіб навколо чотирьох платформ засобів до існування (Ajira Digital, KRA iTax, HELB, YEDF) вказують на мовні технології та дизайн за WCAG 2.1 як важелі інклюзії ([[amol-ai-egovernance-digital-inclusion-2026|Amol & Wanzare (2026)]]).
 
 - **Розділяйте використання, а не лише доступ.** [[raut-ai-rural-education-india-2026|Інтегративний огляд Raut]] повідомляє, що серед сільських індійських підлітків у віці 14–16 років 85,5% хлопців і 79,4% дівчат сказали, що вміють користуватися смартфоном, тож наявність пристрою в домогосподарстві недооцінює гендерний розрив у практичному використанні.
+- **Рівень ресурсів визначає, який ШІ доходить до аудиторії.** Скопінг-огляд ШІ в медичній освіті виявив, що середовища з низьким доходом повідомляли про доступні розмовні інструменти, як-от Snapchat AI, для завдань і підготовки до іспитів, тоді як середовища з вищими ресурсами розгортали спеціалізовані системи, включно з інструментами пренатального скринінгу, платформами віртуального кейсового навчання та системами клінічної підтримки ([[ma-ai-medical-education-lmic-2026|Ma та спів­авт. (2026)]]). Повідомлені бар’єри, серед них наявність інфраструктури, доступ до мережі, приватність даних і мовна адаптація, лежать на першому й другому рівнях розриву, а не лише в спроможності моделі, що робить це питанням [[equity-in-ai-education|справедливості]] не меншою мірою, ніж технічним.
 
 ## ШІ поглиблює (і може закривати) розриви
 
@@ -86,6 +88,8 @@ connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-
 - **Ця прірва може бути мілкішою, ніж була інтернетівська.** Зіставивши використання генеративного ШІ кожної країни за 2025 рік із роком інтернету з порівнянним загальним використанням, освітній розрив виявився меншим у 13 із 16 країн, які вдалося зіставити, з-поміж 35 ([[watanabe-genai-education-gap-europe-2026|Watanabe (2026)]]).
 
 - **Всередині доступу сидить рівень можливостей.** Викладачі, які самостійно платили щомісячну підписку у 20 доларів, повідомляли про більше помилок і обмежену функціональність, ніж колеги на оплачених інституційних облікових записах, — розрив у тому, що може робити інструмент, а не в тому, чи доступний він ([[negash-genai-lecturers-somaliland-2026|Negash (2026)]]).
+
+[[kreutz-media-repertoires-2026|Kreutz (2026)]] переосмислює третій рівень як властивість структури репертуару: розрив у ШІ — це нерівна можливість побудувати пов’язаний із навчанням медіарепертуар, у якому генеративний ШІ поєднується з підручниками, фаховими джерелами та соціальною підтримкою для верифікації, а не лише доступ чи компетентність.
 
 ## Зв’язки зі спорідненими поняттями
 

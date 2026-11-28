@@ -1,13 +1,14 @@
 ---
 title: Втілене навчання
 created: "2026-10-13T21:54:00-04:00"
+updated: "2026-11-28T11:00:00-05:00"
 type: concept
 foundations: [computational-thinking]
 pedagogy: [active-learning, embodied-learning, situated-learning]
 technology: [educational-robotics]
 confidence: high
 translation_of: concepts/embodied-learning
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-21T13:30:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -20,7 +21,7 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [educational-robotics, active-learning, experiential-learning, situated-learning, distributed-cognition, computational-thinking, social-emotional-learning, learning-theories, multimodal, assessment-validity, virtual-and-augmented-reality]
-connected_articles: [fonteles-embodied-learning-human-in-the-loop-multimodal-2026, multimodal-embodied-cognition-oral-explanations-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning, roboblockly-conversational-block-robotics-ct-2026, motibo-digital-storytelling-robots-motivation-2026, remind-robot-mediated-roleplay-antibullying-2026, pepper-robot-sign-language-lis-2025, enhancing-creative-writing-with-robot-llm-integration-the-interplay-of-embodimen, robot-assisted-language-learning-meta-analysis-2026, vargas-situated-learning-ai-review-2024, li-ai-science-situated-learning-teachers-2025, vargas-ai-catalyst-situated-learning-2026, videla-embodied-ai-education-choreography, embodied-inquiry-ai-facilitator-physics-2026, kim-ai-embodied-learning-review-2026]
+connected_articles: [fonteles-embodied-learning-human-in-the-loop-multimodal-2026, multimodal-embodied-cognition-oral-explanations-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning, roboblockly-conversational-block-robotics-ct-2026, motibo-digital-storytelling-robots-motivation-2026, remind-robot-mediated-roleplay-antibullying-2026, pepper-robot-sign-language-lis-2025, enhancing-creative-writing-with-robot-llm-integration-the-interplay-of-embodimen, robot-assisted-language-learning-meta-analysis-2026, vargas-situated-learning-ai-review-2024, li-ai-science-situated-learning-teachers-2025, vargas-ai-catalyst-situated-learning-2026, videla-embodied-ai-education-choreography, embodied-inquiry-ai-facilitator-physics-2026, kim-ai-embodied-learning-review-2026, videla-why-education-cannot-be-automated-2026]
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
@@ -38,7 +39,7 @@ connected_articles: [fonteles-embodied-learning-human-in-the-loop-multimodal-202
 
 Втілене навчання тісно пов’язане з теоріями [[active-learning]], [[experiential-learning]] та ситуативними/[[constructivist]] теоріями. Ключове твердження полягає в тому, що фізичний, керований агент допомагає здобувачам пов’язувати абстрактні ідеї з конкретними результатами — програма, яка змушує робота рухатися, або рольова гра з фізичним роботом — так, як цього може не вміти суто екранна взаємодія. Робототехніка є найявнішим втіленням ШІ в освіті, даючи здобувачам щось, що можна побачити, натиснути й спостерігати.
 
-### Як втілене навчання проявляється в дослідженнях бази знань
+## Як втілене навчання проявляється в дослідженнях бази знань
 
 - **Приземлене програмування:** [[roboblockly-conversational-block-robotics-ct-2026|RoboBlockly Studio]] приземлює [[cs-education|блочне програмування]] у втіленому виконанні роботом, створюючи щільний цикл авторства, запуску, спостереження та перегляду, щоб здобувачі бачили, як їхній код стає поведінкою.
 - **Соціально-роботизована взаємодія:** [[educational-robotics|Соціальні роботи]], використовувані для [[storytelling-in-education|сторітелінгу]] ([[motibo-digital-storytelling-robots-motivation-2026|MotiBo]], [[robobuddy-llm-social-robots-classroom-2025|RoboBuddy]]), рольових ігор ([[remind-robot-mediated-roleplay-antibullying-2026|REMind]]) та жестової мови ([[pepper-robot-sign-language-lis-2025|Pepper]]), забезпечують втілену соціальну взаємодію, що підтримує реляційне та [[social-emotional-learning|емоційне]] навчання.
@@ -48,12 +49,13 @@ connected_articles: [fonteles-embodied-learning-human-in-the-loop-multimodal-202
 - **Жест як доказ розуміння:** [[multimodal-embodied-cognition-oral-explanations-2026|Morphew та співавт.]] інтегрують відстеження жестів за допомогою комп’ютерного зору з аналізом [[llm]] мовлення, щоб показати, що поняттєве розуміння статистики в студентів-інженерів виражається як мовленням, так і жестами. Пояснювальні жести з високою упевненістю групуються навколо конкретних понять (особливо середнього значення), а тісний зв’язок між жестом і мовленням сигналізує про узгоджену поняттєву мову, тоді як розбіжність позначає розвивальні ідеї — що позиціонує втілену дію як доказ в [[assessment-validity|оцінюванні]] через [[multimodal|мультимодальну аналітику навчання]], а не лише як механізм навчання.
 - **Фасилітатор лише з мовою тягне дослідження до того, що можна сказати.** У магістерській лабораторії з гідростатики студенти спершу будували модель плавучості власними руками, а потім до них долучався фасилітатор на базі Gemini, щоб застосувати її до нового явища. У трьох парах ШІ утримував послідовність ISLE, але на вимогу «просто скажи нам» видав значення мас, яких ніхто не вимірював, і один віддалений учасник завершив фізично правильний цикл, який був чистим, але невтіленим ([[embodied-inquiry-ai-facilitator-physics-2026|Tufino & Damiani, 2026]]). Урок дизайну — послідовність, а не заміщення: спершу побудуйте модель у тілі, а потім дайте мовній моделі працювати над її застосуванням.
 
-### Втілена інтелігенція та критика невтіленого ШІ
+## Втілена інтелігенція та критика невтіленого ШІ
 
 Другий, більш теоретичний напрям досліджень втіленості в базі знань стосується ролі *тіла* в навчанні, опосередкованому ШІ-[[sociocultural-learning|соціокультурним]] навчанням, — не через фізичних роботів, а через питання, чи самі [[ai-technologies|системи ШІ]] є (або можуть бути) втіленими. Ця робота кидає виклик домінуванню символічних, невтілених моделей ШІ, побудованих на абстрактній обробці інформації:
 
 - **Втілений ШІ як принцип проєктування.** **Рамкова концепція E3-HOT** стверджує, що для підтримки когнітивної агентності здобувачів і [[critical-thinking|високорівневого мислення]] (а не для заохочення [[cognitive-offloading|когнітивного аутсорсингу]]) ШІ слід проєктувати навколо *втіленої інтелігенції* — ситуативного вбудовування, втіленої участі та когнітивного творення — в межах інтегрованого віртуально-реального навчального середовища.([[zhu-e3-hot-embodied-intelligence-sustainable-learning]])
 - **Межі невтіленого [[generative-ai|генеративного ШІ]].** Посткогнітивістські дослідження стверджують, що поточні системи GenAI не мають пропріоцепції, мультимодальної агентності та втіленої практики, і відстоюють «втілений ШІ», ґрунтований на ситуативності, виникненні та сенсомоторному зв’язуванні, пропонуючи перцептивно-[[affective-computing|афективну]] хореографію для взаємодії люди та [[student-ai-interaction|ШІ]].([[videla-embodied-ai-education-choreography]])
+- **Енактивізм переносить пізнання у структурне зв’язування.** [[videla-why-education-cannot-be-automated-2026|Videla, Ross і Aros (2026)]] розвивають радикальний та екстенсивний енактивізм, у якому пізнання є конститутивно світовим, а не репрезентаційним, тож освітні технології стають екологічними учасниками, що розширюють сприйняття і спільну дію, а не когнітивними інструментами, які доставляють вміст.
 - **Втіленість, ситуативність та соціальне конструювання.** У [[science-education|навчанні науці]] інструменти ШІ функціонують як «медіаційні артефакти», які дають змогу цифровим спільнотам практики та перетину меж, пов’язуючи втілене, автентичне дослідження з реальними та міждисциплінарними контекстами.([[li-ai-science-situated-learning-teachers-2025]]) Це пов’язує втіленість із [[situated-learning]] та [[distributed-cognition]].
 
 Втілене навчання пов’язується з [[educational-robotics]], [[educational-robotics]], [[educational-robotics]], [[active-learning]], [[experiential-learning]], [[situated-learning]], [[distributed-cognition]], [[computational-thinking]] і [[social-emotional-learning]].

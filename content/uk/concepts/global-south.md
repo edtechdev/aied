@@ -1,6 +1,6 @@
 ---
 title: Глобальний Південь
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-28T11:00:00-05:00"
 created: "2026-10-13T22:05:00-04:00"
 type: concept
 foundations: [ai-literacy]
@@ -9,7 +9,7 @@ ethics: [culturally-relevant-pedagogy, equity-in-ai-education, global-south]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/global-south
-source_updated: "2026-11-19T09:45:00-05:00"
+source_updated: "2026-11-24T10:25:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -26,7 +26,7 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [differential-effects-across-learner-groups, equity-in-ai-education, generative-ai, culturally-relevant-pedagogy, ai-literacy, higher-ed, k-12, inclusive-learning, technology-acceptance-model, benchmark]
-connected_articles: [genai-assessment-african-higher-education-review-2026, adeniranye-ai-integration-nigerian-higher-education-2026, nguyen-genai-global-south-review-2026, socio-cognitive-genai-adoption-engineering-2026, connected-ai-lesson-planning-vietnam, iks-instruct-dataset-indian-knowledge, nsmq-riddles-science-math-benchmark, genai-minoritized-knowledges-disability, llm-cultural-relevance-k12, genai-integration-constructivist-higher-ed-bangladesh-2026, khlaif-assistive-genai-visually-impaired-2026, culturally-aware-student-stress-chatbot-2026, el-salvador-ai-tutoring-selection-claim-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, ai-ethical-awareness-ghana-students-2026, teachers-contextual-ethical-reasoning-ai-2026, gouroubera-genai-benin-2026]
+connected_articles: [genai-assessment-african-higher-education-review-2026, adeniranye-ai-integration-nigerian-higher-education-2026, nguyen-genai-global-south-review-2026, socio-cognitive-genai-adoption-engineering-2026, connected-ai-lesson-planning-vietnam, iks-instruct-dataset-indian-knowledge, nsmq-riddles-science-math-benchmark, genai-minoritized-knowledges-disability, llm-cultural-relevance-k12, genai-integration-constructivist-higher-ed-bangladesh-2026, khlaif-assistive-genai-visually-impaired-2026, culturally-aware-student-stress-chatbot-2026, el-salvador-ai-tutoring-selection-claim-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, ai-ethical-awareness-ghana-students-2026, teachers-contextual-ethical-reasoning-ai-2026, gouroubera-genai-benin-2026, ma-ai-medical-education-lmic-2026]
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
@@ -48,7 +48,7 @@ connected_articles: [genai-assessment-african-higher-education-review-2026, aden
 
 Масові дослідження ШІ та освітніх технологій історично домінувалися західними, англомовними наборами даних та [[governance|institutional]] контекстами. Це створює дві проблеми: (1) [[ai-technologies|AI systems]], навчені на таких даних, можуть працювати гірше або несправедливо представляти здобувачів у середовищах Глобального Півдня, і (2) оцінювальні [[benchmark|benchmarks]], побудовані в Глобальному Півночі, можуть не відбивати освітні реалії, мови чи традиції знання інших регіонів. Дослідження з контекстів Глобального Півдня в цій базі знань охоплюють культурно обґрунтовані набори даних, бенчмарки та дослідження впровадження технологій, із наслідками для [[ai-literacy]] та для [[higher-ed|higher]] освіти та освіти [[k-12|K-12]].
 
-## Застосунки в базі знань
+## Застосунки
 
 - **Культурно обґрунтовані дані та бенчмарки:** [[iks-instruct-dataset-indian-knowledge|IKS-Instruct]] дає [[multilingual-learning|multilingual]] набір інструкцій із індійських систем знання; [[nsmq-riddles-science-math-benchmark|NSMQ Riddles]] вводить бенчмарк із [[stem-education|STEM]] на базі Гани, один із перших освітніх оцінювальних наборів даних Глобального Півдня.
 
@@ -58,7 +58,7 @@ connected_articles: [genai-assessment-african-higher-education-review-2026, aden
 
 - **Контекстуальне впровадження:** [[socio-cognitive-genai-adoption-engineering-2026|Asag & Al Mamun]] моделюють впровадження [[generative-ai|GenAI]] серед бангладеських студентів [[engineering-education|engineering]] освіти, а [[connected-ai-lesson-planning-vietnam|ConnectED]] розгортає узгоджену з [[curriculum-design|curriculum]] систему планування уроків для в’єтнамської освіти.
 
-- **Потужності, а не інфраструктура, зрушили впровадження серед викладацького складу.** Серед 255 викладачів у Бангладещ ставлення до генеративного ШІ сильно передбачало використання (β = 0.556), а релевантність для конкретної предметної області рухала ставлення (β = 0.413), тоді як інституційне забезпечення технологіями та суб’єктивні норми не були суттєвими предикторами ([[genai-integration-constructivist-higher-ed-bangladesh-2026|Alam et al. (2026)]).
+- **Потужності, а не інфраструктура, зрушили впровадження серед викладацького складу.** Серед 255 викладачів у Бангладещ ставлення до генеративного ШІ сильно передбачало використання (β = 0.556), а релевантність для конкретної предметної області рухала ставлення (β = 0.413), тоді як інституційне забезпечення технологіями та суб’єктивні норми не були суттєвими предикторами ([[genai-integration-constructivist-higher-ed-bangladesh-2026|Alam et al. (2026)]]).
 
 - **ШІ-грамотність від ідентичності в афроеквадорській освіті:** 90 освітніх, молодіжних та спільнотних акторів в Есмеральдасі найвище оцінили афронащадну ідентичність (M = 4,72), а критичну ШІ-грамотність — найнижче (M = 4,60), і фокус-група з трьох учасників описала епізодичне, обмежене завданнями використання ([[medranda-morales-ethnoeducation-ai-literacy-ecuador-2026|Medranda Morales & García Iturralde, 2026]]).
 
@@ -75,6 +75,8 @@ connected_articles: [genai-assessment-african-higher-education-review-2026, aden
 - **Тонкі та специфічні для інструмента докази оцінювання з африканської вищої освіти:** [[genai-assessment-african-higher-education-review-2026|A PRISMA 2020 systematic review]] емпіричних досліджень, опублікованих між 2023 і 2025 роками, виявив лише десять досліджень, зосереджених у Нігерії та Південній Африці і проведених майже винятково на ChatGPT, тому те, що відомо про перепроєктування оцінювання для генеративного ШІ в африканській вищій освіті, спирається на невеликі за обсягом, одноустановчі, [[self-report-measures|самозвітні]] дослідження, а не на виміряні [[learning-gains|навчальні здобутки]] — автори огляду фреймують свої рекомендації як напрями, а не як усталені ефекти.
 
 - **Справедливість — найменш досліджений вимір у всьому регіоні.** [[meta-analysis-systematic-review|Оглядове дослідження]] за PRISMA-ScR 75 досліджень Глобального Півдня (2022–2025) виявило, що справедливість є найменш розглянутою з його п’яти областей, попри її центральність для інклюзивної освіти, і повідомило про прогалину між заявленими етичними позиціями студентів і їхньою поведінкою ([[nguyen-genai-global-south-review-2026|Nguyen & Perkins, 2026]]).
+
+- **Доказова база медичної освіти зосереджена в двох країнах.** Оглядове дослідження ШІ в медичній освіті в країнах із низьким і середнім доходом відсіяло 8 136 записів до 33 досліджень, з яких лише чотири з країн із низьким доходом, а Китай та Індія дали найбільшу кількість ([[ma-ai-medical-education-lmic-2026|Ma et al. (2026)]]). Автори вказують на свій [[research-methods-aied|пошуковий дизайн]], обмежений лише англійською, як імовірну причину дисбалансу, і відмовляються ранжувати країни за національним впровадженням ШІ, оскільки політичні умови та державні інвестиції не оцінювалися послідовно.
 
 ## Наслідки
 

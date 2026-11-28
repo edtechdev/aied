@@ -4,6 +4,8 @@ title: Освітній розвиток
 created: "2026-10-13T21:38:00-04:00"
 updated: "2026-11-23T17:44:00-05:00"
 connected_faqs: [ai-save-instructor-time, faculty-ai-competencies, faculty-development-ai]
+connected_podcasts: [orchestrators-not-sages]
+connected_videos: [educators-ai-evolution]
 type: concept
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role, teacher-ai-competency]
 audience: [faculty developers, instructors]

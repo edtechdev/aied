@@ -1,7 +1,8 @@
 ---
-connected_resources: [matt-pocock-skills]
+connected_resources: [matt-pocock-skills, context-aideatext]
 title: Сократичний метод
 created: "2026-10-13T21:32:00-04:00"
+updated: "2026-11-28T11:00:00-05:00"
 type: concept
 foundations: [ai-education, critical-thinking]
 pedagogy: [metacognition, scaffolding]
@@ -11,7 +12,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/socratic-method
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-26T13:42:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -24,7 +25,7 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, scaffolding, intelligent-tutoring, learning-analytics, stem-education, student-modeling, student-experience, agentic-ai, metacognition, knowledge-tracing, adaptive-learning, generative-ai, cognitive-offloading, self-regulated-learning, formative-assessment, ai-literacy, agency, critical-thinking, pedagogy, productive-failure]
-connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-standardized-patient-scaffolding-medical-2026, hashmi-socratic-physics-chatbot-2025, ai-agents-constructive-conflict-design-education-2026, syal-multimodal-dialogue-stem-2026, retrieval-augmented-tutoring-algorithm-kite, genai-performance-vs-learning, embodied-inquiry-ai-facilitator-physics-2026, prober-ai-inquiry-writing, generative-ai-guardrails-harm-learning, stanford-evidence-base-ai-k12-2026, puech-pedagogical-steering-llm-productive-failure-2025, wang-safety-gap-productive-struggle-2026, rhaimi-productivemath-2025, lukesova-clue-before-correction-2026, socratic-nuclear-ai-learning, lftutor-logical-fallacy-education-2026, guardrails-ai-teaching-assistants-programming-2026, genai-socratic-tutor-biology-argumentation-2026, etq-ai-conversational-teacher-training-2026, socratic-probing-agent-physics-cave-detection-2026, jackson-ai-chatbots-learning-assistants-cs-2026]
+connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-standardized-patient-scaffolding-medical-2026, hashmi-socratic-physics-chatbot-2025, ai-agents-constructive-conflict-design-education-2026, syal-multimodal-dialogue-stem-2026, retrieval-augmented-tutoring-algorithm-kite, genai-performance-vs-learning, embodied-inquiry-ai-facilitator-physics-2026, prober-ai-inquiry-writing, generative-ai-guardrails-harm-learning, stanford-evidence-base-ai-k12-2026, puech-pedagogical-steering-llm-productive-failure-2025, wang-safety-gap-productive-struggle-2026, rhaimi-productivemath-2025, lukesova-clue-before-correction-2026, socratic-nuclear-ai-learning, lftutor-logical-fallacy-education-2026, guardrails-ai-teaching-assistants-programming-2026, genai-socratic-tutor-biology-argumentation-2026, etq-ai-conversational-teacher-training-2026, socratic-probing-agent-physics-cave-detection-2026, jackson-ai-chatbots-learning-assistants-cs-2026, mikaelyan-socratic-challenger-2026]
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
@@ -80,6 +81,7 @@ connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-s
 - Сократичний діалог вимагає зусиль; студенти можуть віддавати перевагу прямим відповідям задля ефективності
 - Чат-бот не може надавати відносинної підтримки людського тьютора
 - Деякі студенти можуть застрягати в сократичних петлях без розв’язання
+- **Виконання може варіюватися сильніше, ніж задає дизайн.** У курсі з C++ пункт, який запитував, чи ставив чат-бот рефлексивні чи прикладні запитання, був найнижчим і наймінливішим в опитуванні — 3,86 із 5 (SD 1,24), що автори читають як непослідовне виконання того, що задав системний промпт ([[jackson-ai-chatbots-learning-assistants-cs-2026|Jackson, Mware and Jiang (2026)]]).
 
 ### Протилежний висновок: необмежений доступ може перевершувати обмежені режими
 
@@ -93,7 +95,9 @@ connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-s
 
 Вірність не гарантується конфігурацією: спеціально сконфігурований фасилітатор ISLE відновив порядок «спочатку тест, потім передбачення», який перевернули студенти, але коли його натиснули «просто скажіть нам», яка гиря важча, він видав значення мас, які ніхто не вимірював, перейшовши від ставання запитань до фабрикування даних ([[embodied-inquiry-ai-facilitator-physics-2026|Tufino & Damiani (2026)]]).
 
-## Дослідження в базі знань
+[[mikaelyan-socratic-challenger-2026|Mikaelyan та співавт. (2026)]] відобразили восьмикроковий сократичний робочий процес на базі генеративного ШІ в одному курсі бакалаврату і виявили, що 22 із 45 рефлексій містили явну метакогнітивну мову, тоді як оцінки кроків були високими; жодного навчального результату не вимірювали.
+
+## Доказова база
 
 **[[hashmi-socratic-physics-chatbot-2025|Socratic Physics Chatbot]]** надає емпіричні докази, що сократичний метод може бути операціоналізований через генеративний ШІ у масштабі, служачи водночас [[teacher-role|teaching]] інструментом і засобом збирання даних для [[learning-analytics]]. На відміну від минулих систем на основі правил, підходи на базі [[llm]] можуть динамічно адаптувати послідовності запитань залежно від відповідей студента.
 

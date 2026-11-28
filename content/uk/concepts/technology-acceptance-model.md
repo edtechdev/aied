@@ -1,6 +1,7 @@
 ---
 title: Моделі прийняття технологій
 created: "2026-10-13T23:45:00-04:00"
+updated: "2026-11-28T11:00:00-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, technology-acceptance-model]
@@ -9,7 +10,7 @@ level: [higher ed]
 confidence: high
 methods: [research-methods-aied]
 translation_of: concepts/technology-acceptance-model
-source_updated: "2026-11-08T09:30:45-05:00"
+source_updated: "2026-11-26T13:40:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -22,7 +23,7 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [business-education, generative-ai, ai-literacy, student-experience, higher-ed, critical-thinking, ethics, trust, cognitive-offloading, self-determination-theory, research-methods-aied, student-modeling, framing-ai-use-for-students]
-connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, high-school-genai-acceptance-tam-physics-2026, dai-genai-frenemy-teaching-autonomy-2026, akbaba-nursing-ai-experiences-tam-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, tian-genai-learning-adoption-pathways-2026, lee-wu-gender-motivation-genai-achievement-2026, alrahmi-org-drivers-ai-adoption-he-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ai-anxiety-strategic-regulation-writing-2026, genai-reliance-types-scale, llm-reliance-types-undergrad, acceptance-ai-english-tools-2026, genai-chatgpt-adoption-ethics-students-2026, mathematics-teachers-chatbot-motivation-2026, pre-service-science-teachers-ai-perceptions-2026, chen-preservice-teachers-chatgpt-lpa-2026, teo-ai-adoption-tertiary-meta-analysis-2026, determinants-chatgpt-use-higher-education-2026, jacome-vasconez-chatgpt-adoption-xai-2026, xai-teachers-trust-edtech-recommendations-2026, age-tiered-ai-literacy-guidebooks-2026, risk-perception-genai-perceived-benefits-2026, capability-decision-model-teacher-readiness-2026, teachers-ai-belief-profiles-talis-2024-2026, genai-learning-procrastination-planned-behavior-2026, kim-overtrust-ai-literacy-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, zhang-ai-enhanced-systems-adoption-ann-nca-2026, pinedo-genai-adoption-marketing-students-2026, stalboerger-faculty-perceptions-2026, reding-discussion-boards-tam-ai-analytics-2026, ai-conversational-interfaces-information-seeking-2026]
+connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, high-school-genai-acceptance-tam-physics-2026, dai-genai-frenemy-teaching-autonomy-2026, akbaba-nursing-ai-experiences-tam-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, tian-genai-learning-adoption-pathways-2026, lee-wu-gender-motivation-genai-achievement-2026, alrahmi-org-drivers-ai-adoption-he-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ai-anxiety-strategic-regulation-writing-2026, genai-reliance-types-scale, llm-reliance-types-undergrad, acceptance-ai-english-tools-2026, genai-chatgpt-adoption-ethics-students-2026, mathematics-teachers-chatbot-motivation-2026, pre-service-science-teachers-ai-perceptions-2026, chen-preservice-teachers-chatgpt-lpa-2026, teo-ai-adoption-tertiary-meta-analysis-2026, determinants-chatgpt-use-higher-education-2026, jacome-vasconez-chatgpt-adoption-xai-2026, xai-teachers-trust-edtech-recommendations-2026, age-tiered-ai-literacy-guidebooks-2026, risk-perception-genai-perceived-benefits-2026, capability-decision-model-teacher-readiness-2026, teachers-ai-belief-profiles-talis-2024-2026, genai-learning-procrastination-planned-behavior-2026, kim-overtrust-ai-literacy-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, zhang-ai-enhanced-systems-adoption-ann-nca-2026, pinedo-genai-adoption-marketing-students-2026, stalboerger-faculty-perceptions-2026, reding-discussion-boards-tam-ai-analytics-2026, ai-conversational-interfaces-information-seeking-2026, emadeldeen-ai-intention-business-tam-2026]
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
@@ -63,6 +64,8 @@ TPB пояснює намір через ставлення, суб’єктив
 ### Поширення інновацій (DOI)
 Теорія DOI Роджерса пояснює впровадження як соціальний процес, у якому інновації поширюються в населеннях з часом, підкреслюючи атрибути інновації (відносна перевага, сумісність, складність, можливість випробування, спостережуваність) і категорії приймачів. Вона з’являється в аналізах бази знань на [[governance|institutional]] рівні, наприклад [[alrahmi-org-drivers-ai-adoption-he-2026|Al-Rahmi et al.]] поєднують рамку «Технологія–Організація–Середовище» (TOE) із DOI, щоб моделювати організаційне впровадження ШІ в саудівських університетах.
 
+На рівні студента [[gocyla-genai-adoption-diffusion-2026|Gocyła and Strzelecki (2026)]] виявили, що відносна перевага, сумісність, простота й спостережуваність передбачали намір користуватися генеративним ШІ, пояснюючи 48,7% дисперсії, тоді як можливість випробування — ні (f² = 0,001): безкоштовний доступ може робити випробування базовим очікуванням, а не диференціатором.
+
 ### Технологія–Організація–Середовище (TOE)
 TOE обрамлює впровадження як таке, що формується технологічним, організаційним і середовищним контекстами — доповнення до TAM/UTAUT на індивідуальному рівні для вивчення інституційного впровадження (див. [[alrahmi-org-drivers-ai-adoption-he-2026]]).
 
@@ -87,6 +90,8 @@ TOE обрамлює впровадження як таке, що формуєт
 
 У двохвильовому інтерв’ю-дослідженні 22 викладачів більше знання про ШІ зробило деяких обачнішими, а не більш сприйнятливими, перевертаючи припущений моделлю напрям від досвіду до легкості використання ([[stalboerger-faculty-perceptions-2026|Stalboerger et al., 2026]]).
 
+Навіть чиста перемога в інтерфейсі може не зрушити намір: коли дорослі віком від 18 до 25 років шукали інформацію про університетські програми через заземлений чат-бот або вебсайт програми. Кожна перцептивна міра віддавала перевагу чат-боту, тоді як поведінковий намір користуватися ним знову не відрізнявся, а технологічна готовність модерувала розмір переваги: найменш комфортні користувачі вигравали найменше ([[ai-conversational-interfaces-information-seeking-2026|Goebert et al., 2026]]).
+
 ## Межі та розширення
 
 Когнітивна зосередженість TAM також недостатньо фіксує емоційні та реляційні виміри використання ШІ. [[akbaba-nursing-ai-experiences-tam-2026|qualitative study of nursing students and faculty]] встановило, що, поряд із чотирма класичними конструкти TAM, учасники — переважно студенти — описували ШІ як джерело психосоціальної підтримки: емоційної зручності під час стресу та конфіденційного простору для рефлексії. Це розширює сприйману корисність почисто здобутків у результативності до [[well-being]] в [[professional-training|professional training]] з високим стресом, натякаючи, що моделі прийняття мають звертати увагу на афективні та психосоціальні чинники, а не лише на інструментальну корисність.
@@ -96,6 +101,8 @@ TOE обрамлює впровадження як таке, що формуєт
 **Сприйняття ризику як розширення, специфічне для виміру.** Опитування 814 китайських студентів університетів ([[risk-perception-genai-perceived-benefits-2026|Du, Ning, Shi & Chen (2026)]]) вкладає теорію когнітивної оцінки та теорію мотивації захисту в TAM/UTAUT2, щоб запитати не про те, чи впроваджують студенти [[generative-ai|generative AI]], а про те, що вони з нього отримують. Припущення родини моделей, що ризик рівномірно придушує впровадження, не витримує перевірки: сприйняття ризику розділяється на виміри інформаційний, безпековий, технічний, [[ethics|ethical]] та правовий, які рухають вигоди в протилежних напрямах. Безпековий ризик — загроза, яку, на переконання студентів, вони можуть керувати через [[privacy|privacy practices]] — був *позитивно* асоційований зі сприйманою академічною допомогою та розвитком умінь, відповідно до подолання, зосередженого на проблемі, тоді як інформаційний ризик, який здобувачі не можуть легко перевірити, розмивав психологічну та емоційну підтримку, повсякденні та дозвільні вигоди через уникання. Порогові аналізи додатково показали ефекти, які змінюють знак понад пороговими точками, специфічними для виміру, а досвід користування мав значення незалежно: студенти з понад річним досвідом користування генеративним ШІ повідомляли про вищі вигоди в чотирьох областях. Практичний наслідок для досліджень прийняття: «сприйманий ризик» є занадто грубим конструкти, щоб його моделювати — керованість, а не сама присутність ризику, визначає, чи залучаються студенти, чи відступають.
 
 Нещодавнє розширення перевертає звичний напрямок, ставлячи [[discipline-specific-aied|предметно-специфічні]] мотиваційні переконання вище за сприйняття TAM, а не поряд із ними. [[high-school-genai-acceptance-tam-physics-2026|Xue, Xu, Qi & Lu (2026)]] повідомляють, що цінність корисності передбачає сприйняту корисність при β = 0,43, а очікування успіху передбачає легкість використання при β = 0,39, тоді як основні шляхи TAM слабшають, але залишаються значущими.
+
+**Корисність може належати набору завдань, а не інструменту.** У чотирьох фокус-групах із 26 студентами STEM-бакалаврату та сама дискусійна дошка була варта їхнього часу, коли підказка вимагала застосування або показувала, як міркували однокурсники, і марною роботою, коли вона вимагала переказу ([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner and Nugent, 2026]]). Автори формулюють висновок як твердження TAM: сприймана корисність прив’язана до того, як побудована підказка, а не до присутності дошки.
 
 **Відповідність завдання–технології як паралельний шлях і необхідність як окреме питання.** Більшість розширень вище додають конструкти *всередину* моделі переконань. Одна споріднена рамка, яку дослідження TAM рідко несуть, — це відповідність завдання–технології (Task–Technology Fit), яка питає, чи збігаються можливості інструмента з вимогами конкретного завдання. [[chu-design-students-ai-agent-tam-ttf-2026|Chu and Liu (2026)]] поєднали обидві на 405 студентах магістратури з дизайну в китайських університетах, і відповідність діяла як другий маршрут до ставлення, а не як детермінанта корисності.
 
@@ -107,9 +114,13 @@ TOE обрамлює впровадження як таке, що формуєт
 
 Аналіз необхідних умов потім відокремив вплив від вимоги. Легкість використання, найвищий предиктор, провалилася цілком (d = 0, p = 0,592). Корисність була необхідною, але малою (d = 0,027, p = 0,011). Автори читають цей розподіл як застереження проти трактування шляхового коефіцієнта як порогу. Сильний коефіцієнт каже, що одиниця легкості купує намір у середньому; лише необхідність каже, чи може інше переконання бути відсутнім.
 
+**Особливості дизайну, проведені через довіру, з DOI поряд із TAM.** [[wang-ai-avatars-tam-doi-adoption-2026|Wang et al. (2026)]] опитали 653 здобувачів про [[ai-avatars-and-synthetic-instructors|аватари ШІ]] і виявили, що найсильніший шлях у їхній об’єднаній моделі TAM–DOI йшов від сприйманої прозорості до [[trust|довіри]] (β = 0,542). Відносна перевага (β = 0,267) і сприймана корисність (β = 0,247) несли намір більше, ніж ставлення (β = 0,126).
+
 Зв’язок ризику з користуванням залежить також від системи: в усіх 49 системах TALIS 2024, які проводили відповідні питання, сприймана корисність ШІ була позитивно асоційована з використанням ШІ, тоді як сприйманий ризик був негативно асоційований в 40 і позитивно в дев’яти ([[teachers-ai-belief-profiles-talis-2024-2026|Fang & Jin (2026)]]).
 
 **Очікування результативності може нести зв’язок, який дослідження прийняття читає як намір користування.** У [[kim-overtrust-ai-literacy-2026|Kim, Kim and Zhang (2026)]] очікування результативності передбачало надмірну довіру до ШІ при B = 0,6107 і було першим посередником, через який самоефективність, внутрішня мотивація та [[motivation|зовнішня мотивація]] досягали надмірної довіри. Непрямий шлях лише через очікування був позитивним для всіх трьох предикторів — 0,1355 (95% CI [0,0542, 0,2330]) для самоефективності, — тож очікування не просто передбачало, чи студенти користуватимуться інструментом.
+
+В опитуванні 521 студента бізнес-бакалаврату в Єгипті [[emadeldeen-ai-intention-business-tam-2026|EmadEldeen et al. (2026)]] виявили, що ставлення є найсильнішим шляхом до наміру, а тривожність позитивно асоційована зі сприйманою легкістю використання — що автори читають як контекстуальне, а не загальне перевертання.
 
 ## Поширені хибні уявлення
 

@@ -10,7 +10,7 @@ discipline: [stem education, cs education]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/educational-robotics
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -24,6 +24,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [early-childhood-elementary-ai-education, computational-thinking, cs-education, stem-education, embodied-learning, human-ai-collaboration, project-based-learning, game-based-learning, llm, motivation, student-engagement, social-emotional-learning, agency, trust, well-being, ethics, privacy, language-learning, k-12, higher-ed, ai-technologies]
 connected_articles: [pepper-social-robot-formal-education-scoping-review-2026, robot-assisted-language-learning-meta-analysis-2026, white-wu-robotics-ai-education-2026, computational-thinking-educational-robotics-secondary-2026, roboblockly-conversational-block-robotics-ct-2026, edusim-llm-robotic-simulation-education-2026, knowledge-based-design-generative-social-robots-2026, teachy-mini-generative-social-robot-higher-ed-2026, motibo-digital-storytelling-robots-motivation-2026, robobuddy-llm-social-robots-classroom-2025, remind-robot-mediated-roleplay-antibullying-2026, task-context-trust-educational-hri-2026, human-autonomy-agency-hri-review-2025, icub-humanoid-storytelling-llm-hri-2025, pepper-robot-sign-language-lis-2025, social-robot-study-companions, enhancing-creative-writing-with-robot-llm-integration-the-interplay-of-embodimen, game-based-gamified-robotics-education-review-2026, bots-blocks-project-based-robotics-education-2026, educational-robotics-pathways-2026, tsingidou-ct-robotics-kindergarten-2026, ai-toys-child-development-2026, creative-project-approach-ai-early-childhood-2025, teaching-with-robots-five-types-perspective-2026, arc-hubs-k12-ai-robotics-rural-2026, teaching-rl-humanoid-robotics-high-school-2026, aifred-desk-robotic-ai-guidance-2026, vlm-task-planning-humanoid-robot-autism-education-2026]
+updated: "2026-11-28T11:00:00-05:00"
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
@@ -43,7 +44,7 @@ connected_articles: [pepper-social-robot-formal-education-scoping-review-2026, r
 
 Докази є тоншими, ніж це випливає з обсягу робіт: огляд ШІ та робототехніки в освіті виявляє, що більшість емпіричних досліджень залучає здобувачів молодше 13 років упродовж чотирьох тижнів або менше, зосереджуючись у кількох країнах, які інвестували раніше за інших, причому [[learning-gains|learning performance]] є найбільш вивченим результатом, а етика, справедливість і політика відстають від впровадження ([[white-wu-robotics-ai-education-2026|White and Wu (2026)]]).
 
-### Соціальні роботи та взаємодія людина–робот
+## Соціальні роботи та взаємодія людина–робот
 
 Два напрями формують соціальний бік робототехніки в освіті.
 
@@ -51,7 +52,7 @@ connected_articles: [pepper-social-robot-formal-education-scoping-review-2026, r
 
 **Взаємодія людина–робот (HRI)** — це міждисциплінарне вивчення того, як люди та роботи взаємодіють, охоплюючи сприйняття, комунікацію, співпрацю та соціальну, когнітивну та [[ethics|ethical]] динаміку цієї взаємодії. В освіті HRI лежить в основі того, як здобувачі сприймають роботів, довіряють їм і навчаються з ними, — чи то програмування робота, розмова з роботом-тьютором, чи відпрацювання соціальних сценаріїв. Дослідження [[research-methods-aied|research]] вивчають, як зовнішній вигляд робота, поведінка, контекст завдання та втілення формують [[usability-research|user experience]], довіру, агентність і навчання. Ключові занепокоєння в освітній HRI включають збереження людської [[agency]], побудову [[trust]], підтримку [[self-efficacy]] та забезпечення того, щоб взаємодія з роботами підтримувала, а не підривала автономію та соціальне навчання. Вона пов’язує робототехніку з [[human-ai-collaboration]] та [[social-emotional-learning]].
 
-### Як роботів використовують в освіті
+## Як роботів використовують в освіті
 
 [[teaching-with-robots-five-types-perspective-2026|Christ et al. (2026)]] додають типологію ролей, а не перелік технологій: їхні п’ять типів аудиторного робота, виведених у майстернях, відрізняються *педагогічною функцією та рівнем абстракції*, а не апаратним забезпеченням. Тип a — неінтерактивна демонстрація узагальнених соціальних патернів (заздалегідь запрограмований театр емоцій з подальшим обговоренням динамік, таких як ескалація або непорозуміння); тип b — інтерактивний робот, що реагує на дотик, підтримує партиципативний фізичний театр, [[embodied-learning|embodied learning]], усвідомлення меж та регулювання емоцій; тип c — партнер із розмовною мовою, який виявляє співчуття та пам’ятає взаємодії з одним учнем, створюючи захищене налаштування «один на один» для самовиявлення; тип d — керується ззовні прихованим фахівцем, як лялька з додатковими ступенями волі, з метою зрівняти соціальну ієрархію; а тип e — неінтерактивний робот, що відтворює дії, нещодавно спостережені в школі, щоб учні могли осмислити ситуативну поведінку, — причому відмінність від типу a і є саме його контекстно-специфічна, а не узагальнена абстракція. Типологія явно заявляє про себе як про неперевірений проєктувальний простір, згрунтований на одній національній програмі психічного здоров’я, тому вона є меню для проєктування та оцінювання ролей роботів, а не доказом того, що будь-яка з них працює.
 
@@ -69,11 +70,13 @@ connected_articles: [pepper-social-robot-formal-education-scoping-review-2026, r
 - **Що насправді робить дошкільна робототехніка для обчислювального мислення.** [[meta-analysis-systematic-review|Систематичний огляд]] 53 досліджень виявив, що [[problem-based-learning|навчання на основі задач]], оповідання історій та скаффолдинг були найчастіше використовуваними стратегіями, причому більшість досліджень не називали жодної рамки обчислювального мислення та використовували ad hoc інструменти оцінювання, а не перевірений інструмент, такий як TechCheck-K ([[tsingidou-ct-robotics-kindergarten-2026|Tsingidou & Sapounidis (2026)]]).
 - **Планування LLM, а не розмова.** [[vlm-task-planning-humanoid-robot-autism-education-2026|Kudláčková (2026)]] використовує візуально-мовну модель, щоб перетворити фотографії Shoebox Tasks — візуально структурованих завдань, які використовують зі здобувачами в спектрі [[neurodiversity|аутизму]], — у задачу PDDL, яку гуманоїд Nao виконує або демонструє, з оцінкою правильності плану на шести завданнях, а не за будь-яким навчальним результатом.
 
-### Втілення та педагогіка
+## Втілення та педагогіка
 
 Визначальна тема в тому, що роботи є ефективними, коли підтримують справжні навчальні цілі, — а не як ізольовані технічні вправи. Роботизований проєктор на столі, пов’язаний із ноутбуком ChatGPT, за раптом доступної допомоги був нижчим (6,7 проти 7,3/10, p = 0,41), але зберіг свій бал після відміни (7,0 проти 4,4/10, p = 0,003), на 60% вищий короткостроковий бал перенесення, — завданнєвий приріст, який автори пояснюють просторовим співрозташуванням, а не загальним заміщенням ([[aifred-desk-robotic-ai-guidance-2026|Orlando et al. (2026)]]). Цінність робота залежить від педагогічного контексту: викладання обчислювального мислення ([[computational-thinking]]), підтримка [[stem-education|STEAM]], формування навичок [[cs-education|programming]], мотивування здобувачів ([[motivation]], [[student-engagement|engagement]]) або підтримка [[social-emotional-learning]] та [[equity-in-ai-education|inclusion]]. Робототехніка також пов’язується з [[project-based-learning]], [[game-based-learning]] та [[experiential-learning]]. Ключові міркування проєктування включають збереження здобувацької [[agency]], побудову [[trust]], підтримку [[self-efficacy]] та згрунтування навчання в [[embodied-learning|embodied interaction]]. В [[language-learning]] [[robot-assisted-language-learning-meta-analysis-2026|meta-analytic evidence]] вказують на ефективність втіленого навчання мови за допомогою роботів.
 
 - **Шляхи до навчання робототехніки на базі ШІ.** [[educational-robotics-pathways-2026|A qualitative study]] студентів старшої школи в навчальній програмі робототехніка + ШІ виявило навчання через реальну практику, проєктування та грайливий творчий вияв (конструкціоністська, епістемологічно-плюралістична лінза).
+
+- Lan і Chen (2026) пропонують тест на те, коли зміна тіла є поверхневою адаптацією. Заміна прийнятна лише тоді, коли інваріантне ядро — мета, порядок фаз, правила розгалуження, критерії, персональні та тональні заборони — його переживає, а конфігурація відхиляється, коли нове тіло додає вимог, не просуваючи мету ([[lan-pedagogical-ai-agents-instructional-proxies-2026|Lan & Chen, 2026]]).
 
 ## Поширені хибні уявлення
 

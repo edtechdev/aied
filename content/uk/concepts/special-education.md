@@ -2,6 +2,7 @@
 connected_resources: [teacherserver]
 title: Спеціальна освіта
 created: "2026-10-13T21:33:00-04:00"
+updated: "2026-11-28T11:00:00-05:00"
 type: concept
 foundations: [ai-education]
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
@@ -9,7 +10,7 @@ connected_faqs: [ai-disabled-neurodivergent-learners]
 level: [special education, k 12, higher ed]
 confidence: high
 translation_of: concepts/special-education
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-27T09:55:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -22,7 +23,7 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [differential-effects-across-learner-groups, inclusive-learning, equity-in-ai-education, neurodiversity, universal-design-for-learning, learning-design, student-experience, ai-literacy, k-12, higher-ed, cs-education, generative-ai, discipline-specific-aied]
-connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026]
+connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026]
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
@@ -51,6 +52,8 @@ connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-c
 
 **ШІ для дислексії: від виявлення через підтримку до персоналізованого навчання.** Міждисциплінарний [[meta-analysis-systematic-review|систематичний огляд]] 2026 року (Dabaghi, D'Urso & Sciarrone, за PRISMA, 2018–2024, n=72) картографує, як ШІ підтримує студентів із дислексією в освіті, виявляючи, що ШІ застосовується для виявлення, асистивної підтримки та персоналізованого навчання — проте ці напрями розвиваються паралельно, а не в інтеграції, і рухає ними більше технологічна можливість, ніж консолідована освітня теорія. Інструменти допомоги навчанню на базі ML розпадаються на п’ять областей (конкретні застосування, залученість, персоналізація, рекомендації, універсальна підтримка), але наголошують на технічній продуктивності та точності класифікації, нехтуючи екологічною валідністю та практичним розгортанням в аудиторії. Дослідження виявлення (ЕЕГ, стеження за поглядом, моделі ML) надають пріоритет ранньому втручанню й показують діагностичну перспективність, але часто вимагають спеціалізованого обладнання та контрольованих середовищ, обмежуючи масштабованість і доступність у типових шкільних умовах. Відкриті виклики включають обмежену експериментальну валідацію, масштабованість, занепокоєння щодо [[ethics]]/приватності стосовно чутливих даних студентів, обмежену підтримку й підготовку викладачів, а також мовні та культурні бар’єри (більшість досліджень спрямована на англомовні популяції).
 
+**Шістдесятирічна мапа галузі.** Бібліометричний аналіз 977 індексованих у Scopus публікацій з 1964 по 2024 рік виявив, що обсяг різко прискорився після 2010 року, зосередившись у Сполучених Штатах (12.4%) і Китаї (9.0%), причому технологічно орієнтовані кластери щільніші за педагогічно зосереджені ([[nzeyimana-ai-special-education-bibliometric-2026|Nzeyimana і Hussein, 2026]]).
+
 **Когнітивне розвантаження для студентів із порушеннями навчання (SWLD).** [[seung-basham-cognitive-offloading-swld-2026|Seung & Basham (2026)]] — концептуальний огляд у спеціальній серії *Learning Disability Quarterly* про ШІ для студентів із порушеннями навчання — переосмислюють використання [[generative-ai|GenAI]] для SWLD через призму [[cognitive-offloading]]. Вони стверджують, що GenAI може бути **компенсаторною допомогою або скороченою дорогою** залежно від того, як рішення про розвантаження взаємодіють із когнітивними та [[motivation|мотиваційними]] профілями SWLD (виклики щодо функцій виконавчого контролю й робочої пам’яті, підвищене когнітивне навантаження, цілі продуктивності, що уникають зусиль, нижча академічна самооцінка та завищені очікування щодо GenAI) і з проєктуванням навчання. Для читання й письма GenAI може забезпечити доступ через скаффолдинг (вирівнювання рівня тексту, узагальнення, [[multimodal]] результати, планування, чернеткування, зворотний зв’язок щодо редагування), зберігаючи при цьому вищу [[student-engagement|залученість]] — проте надмірне розвантаження ризикує обминути процеси розуміння, планування й моніторингу, які для цих здобувачів уже крихкі, плекаючи «[[metacognition|метакогнітивну]] лінь» і накопичуючи труднощі з письмом у різних доменах. Стаття ставить **навчальні [[guardrails]]** як ключовий модеруючий фактор і рекомендує [[teacher-role|навчати]] стратегічному розвантаженню, розвивати [[ai-literacy]] для калібрування довіри до інструментів, послідовно розташовувати досвіди оволодіння для зростання [[self-efficacy]] та узгоджувати завдання й оцінювання з цілями IEP, які надають пріоритет розвитку навичок над заміщенням. Це розширює спеціально-освітнє висвітлення в базі знань на вимір справедливості розвантаження: той самий інструмент, який знижує бар’єри доступу, може, якщо його не обмежити, замінити практику, найбільш необхідну для SWLD.
 **Вміст втручань, згенерований ШІ, потребує контролів до генерації, а не лише перевірки після.** [[adapted-stories-social-story-intervention-2026|Enkhjargal et al. (2026)]] виявили, що практики високо оцінили зручність спільно спроєктованого інструменту Social Story (SUS 86.8), але назвали його зображення узагальнено західними, а трекер поведінки — невідповідним клінічному судженню, пов’язаному з цілями, тобто обмеженнями, які вони встановили б до генерації.
 
@@ -65,6 +68,8 @@ connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-c
 - **Використовуйте ШІ, щоб закривати (а не розширювати) розрив у показниках.** [[adhd-video-segmentation-computing-education|Сегментовані за допомогою ШІ відео]] ліквідували розрив у показниках за СДУГ, — розгортайте адаптивний ШІ там, де докази показують, що він вирівнює результати, а не там, де він лише автоматизує.
 - **Ставте в центр кероване інвалідністю увічнене проєктування.** Дослідження [[embodied-string-learning-blindness-low-vision-musicians|незрячих музикантів і музикантів із частинною втратою зору]] показує, що невізуальні стратегії, керовані інвалідністю, перевершують типові візуальні інтерфейси, — будуйте й адаптуйте ШІ спільно з експертизою здобувачів з інвалідністю.
 - **Оберігайтеся від епістемічної маргіналізації.** [[genai-minoritized-knowledges-disability|Критичні погляди]] застерігають, що західноцентричні навчальні дані можуть маргіналізувати знання, зцентровані на інвалідності, — перевіряйте вміст і інструменти ШІ на епістемічну справедливість поряд із [[equity-in-ai-education]].
+
+[[randolph-ai-special-education-replication-2026|Randolph та співавтори (2026)]] повторили дослідження ШІ за цілями IEP і виявили, що середня перевага не збереглася в моделі в межах учасника, з поганою узгодженістю між оцінками ChatGPT і людськими, що застерігає від розгляду згенерованих ШІ цілей як еквівалентних написаним людьми.
 
 ## Поширені хибні уявлення
 

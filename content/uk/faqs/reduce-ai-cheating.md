@@ -1,15 +1,17 @@
 ---
 title: "Як я можу зменшити списування за допомогою ШІ на своєму курсі?"
 created: "2026-10-13T21:25:00-04:00"
-updated: "2026-11-15T15:42:23-05:00"
+updated: "2026-11-28T11:00:00-05:00"
 type: faq
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education, top-10-findings-ai-education-instructors]
+connected_podcasts: [design-dont-detect]
+connected_videos: [ai-misuse-to-collaboration]
 weight: 88
 foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
 assessment: [assessment]
 contributors: [editor]
 translation_of: faqs/reduce-ai-cheating
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:49:27-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -20,6 +22,7 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
+audience: [instructors, assessment designers]
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
@@ -147,7 +150,7 @@ ai_assist:
 
 ## Що вам заперечать
 
-**«У мене немає часу перепроєктовувати курс цього семестру.»** Не перепроєктовуйте курс. Перепроєктуйте одне завдання: один самостійний крок, один рядок рубрики з балами. Це зміна на дві години, і саме її виокремлює огляд 72 досліджень.
+**«У мене немає часу перепроєктовувати курс цього семестру.»** Не перепроєктовуйте курс. Перепроєктуйте одне завдання: один самостійний крок, один рядок [[rubrics|рубрики]] з балами. Це зміна на дві години, і саме її виокремлює огляд 72 досліджень.
 
 **«Усні захисти неможливі з 300 студентами.»** Тоді не проводьте 300. Дайте вагу компоненту із закритими матеріалами, вимагайте артефактів процесу й робіть вибіркові усні перевірки для робіт, що виглядають неузгодженими з попередніми. Трьомстам студентам не потрібно 300 розмов, щоб змінити розрахунок.
 

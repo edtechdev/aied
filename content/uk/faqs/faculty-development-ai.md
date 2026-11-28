@@ -1,7 +1,10 @@
 ---
 title: "Як спроєктувати професійний розвиток викладацького складу з питань ШІ, який справді змінює практику?"
 created: "2026-10-13T21:30:00-04:00"
+updated: "2026-11-28T11:00:00-05:00"
 connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
+connected_podcasts: [orchestrators-not-sages]
+connected_videos: [educators-ai-evolution]
 weight: 65
 type: faq
 foundations: [educational-development, teacher-role, teacher-ai-competency]
@@ -12,7 +15,7 @@ discipline: [teacher education]
 level: [higher ed, k 12]
 institutions: [change-management]
 translation_of: faqs/faculty-development-ai
-source_updated: "2026-11-06T13:59:54-05:00"
+source_updated: "2026-11-20T08:06:12-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -41,7 +44,7 @@ pedagogy: [tpack]
 
 **2.** Вкладіть перевірку, розкриття й контроль ризиків у робочий шаблон, туди, де їх використовують, щоб стурбований учасник мав куди подіти своє занепокоєння.
 
-**3.** Витратьте години на оцінювання й рубрики — найслабшу на початку ділянку і ту, де виміряний приріст найбільший.
+**3.** Витратьте години на оцінювання й [[rubrics|рубрики]] — найслабшу на початку ділянку і ту, де виміряний приріст найбільший.
 
 **4.** Ведіть [[discipline-specific-aied|дисциплінарні]] когорти, а потім диференціюйте всередині них за досвідом.
 

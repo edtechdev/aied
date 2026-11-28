@@ -4,6 +4,7 @@ created: "2026-10-13T21:30:00-04:00"
 updated: "2026-11-22T04:30:00-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, philosophy-of-ai-in-education]
+technology: [generative-ai]
 level: [higher ed]
 confidence: high
 discipline: [humanities education]

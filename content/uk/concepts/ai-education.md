@@ -1,7 +1,7 @@
 ---
 title: "ШІ в освіті"
 created: "2026-10-13T21:40:00-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-28T11:00:00-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, teacher-role]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -14,7 +14,7 @@ connected_faqs: [top-10-findings-ai-education-instructors]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/ai-education
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-24T07:40:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:

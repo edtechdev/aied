@@ -1,6 +1,7 @@
 ---
 title: Навчання на основі задач
 created: "2026-10-13T21:50:00-04:00"
+updated: "2026-11-28T11:00:00-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [active-learning, collaborative-learning, scaffolding]
@@ -9,7 +10,7 @@ discipline: [medical education, engineering education]
 level: [higher ed]
 confidence: high
 translation_of: concepts/problem-based-learning
-source_updated: "2026-11-07T13:20:00-05:00"
+source_updated: "2026-11-24T08:15:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -23,6 +24,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [project-based-learning, case-based-learning, active-learning, collaborative-learning, scaffolding, critical-thinking, metacognition, cognitive-offloading, authentic-assessment, generative-ai, ai-literacy, medical-education, engineering-education, higher-ed, productive-failure]
 connected_articles: [chen-pbl-pjbl-genai-meta-analysis-2026, pbl-structural-conditions-ai-2026, educators-engagement-ai-pbl-review-2026, genai-simulate-patient-history-pbl-2026, learn-framework-responsible-genai-pbl-2026, ai-enhanced-pbl-chatgpt-scaffolding-2026, pbl-biomedical-engineering-genai-2026, ai-pbl-computational-thinking-2026, genai-counter-learner-groupthink-2025, dai-chatbots-problem-posing-primary-2026, jiang-chatgpt-inquiry-steam-review-2026, kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, genai-scenario-based-healthcare-education-2026, chen-osman-preservice-physics-tpack-ctd-pbl-2026, facilitator-vs-ai-mediated-pbl-pharmacology-2026]
+connected_faqs: [ai-help-hurt-collaborative-learning]
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
@@ -60,6 +62,8 @@ connected_articles: [chen-pbl-pjbl-genai-meta-analysis-2026, pbl-structural-cond
 - **Предметні імплементації.** Рамки ПЗЗ для [[engineering-education|біомедичної інженерії]] використовують GenAI для узагальнення та підтримки кодування з пакетами відтворюваності ([[pbl-biomedical-engineering-genai-2026|Nnamdi et al. 2026]]); ПЗЗ з підтримкою ШІ посилює [[computational-thinking|обчислювальне мислення]] в [[educational-robotics|робототехніці]] ([[ai-pbl-computational-thinking-2026|ПЗЗ з підтримкою ШІ для обчислювального мислення]]); а віртуальні пацієнти на базі GenAI підтримують туторіали зі збирання медичного анамнезу ([[genai-simulate-patient-history-pbl-2026|Mool et al. (2026)]]).
 - **Синтез доказів.** [[educators-engagement-ai-pbl-review-2026|Amdan et al. (2026)]] [[meta-analysis-systematic-review|систематично оглядають]] 50 досліджень (2015–2024) про залученість викладачів до ШІ в ПЗЗ у межах рамки [[human-ai-collaboration|взаємодії людини та комп’ютера]].
 - **GenAI в сценарійному ПЗЗ.** [[genai-scenario-based-healthcare-education-2026|Neto and colleagues (2026)]] включають навчання на основі задач до сценарійних підходів у своєму систематичному огляді GenAI в освіті охорони здоров’я, виявивши, що [[prompt-engineering|проєктування підказок]] функціонує як навчальна специфікація і що гібридна колаборація людини та ШІ перевершує повністю автоматизовані підходи. Огляд підкреслює потребу в сильнішому узгодженні згенерованого контенту з навчальними рамками й у більш відтворюваних практиках формулювання підказок у контекстах ПЗЗ.
+
+- **Поетапне зняття підтримки перетворює остаточний вибір на завдання судження.** У дослідженні [[abril-jimenez-human-centred-engineering-genai-2026|Abril-Jimenez et al. (2026)]] 105 студентів другого курсу інженерних спеціальностей використовували GenAI, щоб дослідити проблему й побудувати прототипи, а потім обирали рішення з навмисно обмеженими інструментами та заздалегідь визначеними критеріями. Автори приписують критичне оцінювання саме цьому обмеженню, а не інструменту.
 
 - **ШІ може нести доставку знань тьютором, але не соціальну регуляцію групового навчання.** У чотиритижневому квазіексперименті з фармакології [[facilitator-vs-ai-mediated-pbl-pharmacology-2026|Shetty & Rao (2026)]] виявили, що ПЗЗ з опосередкуванням ШІ відповідало фасилітаторному ПЗЗ за академічними здобутками (міжгрупове p = 0,474), тоді як групи з фасилітатором зберегли переваги в груповій динаміці (26,51 проти 24,74, p = 0,035) і критичному мисленні (14,75 проти 13,09, p < 0,001).
 

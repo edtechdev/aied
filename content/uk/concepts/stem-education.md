@@ -1,6 +1,7 @@
 ---
 title: Освіта в галузі STEM
 created: "2026-10-13T22:10:00-04:00"
+updated: "2026-11-28T11:00:00-05:00"
 type: concept
 foundations: [computational-thinking]
 technology: [intelligent-tutoring]
@@ -9,7 +10,7 @@ discipline: [cs education, math education, physics education]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/stem-education
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-16T22:45:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -23,16 +24,17 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [learner-identity, business-education, cs-education, math-education, physics-education, computational-thinking, k-12, higher-ed, intelligent-tutoring, automated-assessment, formative-assessment, personalized-learning, llm, discipline-specific-aied, teacher-education, chemistry-education, biology-education]
 connected_articles: [ai-pedagogical-accompaniment-amico, lnenicka-secondary-students-genai-stem-2026, dai-chatbots-problem-posing-primary-2026, jiang-chatgpt-inquiry-steam-review-2026, niri-steam-ai-literacy-review-2026, bin-bakheet-adaptive-ai-stem-deep-learning-2026, chen-preservice-teachers-chatgpt-lpa-2026, zhang-ct-ai-training-test-2026, liu-tool-tutor-crutch-programming-2026, becker-chatgpt-typology-physics-2026, ai-powered-personalized-learning-elementary-fractions-2026, concept-catalyst-engineering-scaffolds, generative-ai-reduced-study-time-math, avraamidou-ai-colonization-science-education, ai-science-chemistry-education-systematic-review-2025, ai-information-extraction-undergraduate-thesis-2026, simulation-assisted-drone-learning-stem-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, ai-supported-instruction-stem-meta-analysis-2026, caee-digital-twins-stem-education-systematic-review-2026, structured-genai-training-physics-problem-solving-rct-2026, intelligent-tutoring-mathematics-education-review-2026]
+connected_resources: [teacher-dev]
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
 
-> **Освіта в галузі STEM** — освіта в галузях науки, технологій, інженерії та математики (STEM) є найпоширенішою предметною областю [[ai-education|досліджень зі штучного інтелекту в освіті]] [[research-methods-aied|наукових досліджень]] у базі знань. Структуровані знання STEM, чіткі відповіді «правильно/неправильно» та обчислювальна природа роблять її ідеальним полігоном для [[intelligent-tutoring|тьюторінгу на основі ШІ]] та оцінювання.
+> **Освіта в галузі STEM** — освіта в галузях науки, технологій, інженерії та математики (STEM) є найпоширенішою предметною областю [[ai-education|досліджень зі штучного інтелекту в освіті]] [[research-methods-aied|наукових досліджень]]. Структуровані знання STEM, чіткі відповіді «правильно/неправильно» та обчислювальна природа роблять її ідеальним полігоном для [[intelligent-tutoring|тьюторінгу на основі ШІ]] та оцінювання.
 
 ## Питання для роздумів
 
 - STEM є найпоширенішою предметною областю досліджень зі ШІ в освіті, бо її знання структуровані й мають чіткі відповіді «правильно/неправильно». Чи вважаєте ви, що це робить STEM найпростішим місцем для навчання зі ШІ — чи, можливо, місцем, де обмеження ШІ найлегше замаскувати?
-- Сторінка посилається на дослідження, яке показує, що впровадження ШІ в школах «стратифіковане за дисциплінами» — нормалізоване в інформатиці, суворо заборонене в математиці. Як ви думаєте, чому предметна культура так сильно впливає на сприйняття ШІ, і які наслідки це має для здобувачів?
+- Впровадження ШІ в школах «стратифіковане за дисциплінами»: нормалізоване в інформатиці, суворо заборонене в математиці. Як ви думаєте, чому предметна культура так сильно впливає на сприйняття ШІ, і які наслідки це має для здобувачів?
 - Якщо здобувач математики використовує ШІ переважно для перевірки розв’язків і отримання пояснень, це скаффолдинг чи милиця? Що визначає різницю, і де ви провели б межу?
 - Беручи до уваги, що завдання STEM часто мають перевіряємі відповіді, які, на вашу думку, види використання ШІ в STEM справді будують розуміння, а які лише створюють результат, що виглядає правильним?
 - Як ті самі якості, що роблять STEM ідеальним для тьюторінгу зі ШІ — чіткі відповіді, обчислювана правильність, — применшують ті аспекти науки та інженерії, які є заплутаними, відкритими та заснованими на судженні?
@@ -40,6 +42,8 @@ connected_articles: [ai-pedagogical-accompaniment-amico, lnenicka-secondary-stud
 ## Вступ
 
 ### STEM як головна предметна область AIED
+
+Розділ дисциплін розкладає предметні сторінки на чотири кластери — [[humanities-education|гуманітарні науки й мистецтва]], [[social-sciences-education|соціальні науки]], STEM і [[professions-education|професії]] — і STEM є найбільшим із них із великим відривом, що саме по собі є знахідкою про те, де накопичуються докази ШІ в освіті.
 
 - **Математика:** дослідження [[math-education|освіти з математики]] охоплюють [[generative-ai-reduced-study-time-math|вплив генеративного ШІ на вивчення математики]], [[ai-powered-personalized-learning-elementary-fractions-2026|тьюторінг із дробів для молодших класів]] та [[student-math-competence-clustering|кластеризацію компетентностей]].
 - **Докази щодо ITS з математики є обмеженими й умовними.** Структурований наративний огляд 20 публікацій (2020 — квітень 2026) виявив найчіткішу виміряну перевагу для діагностичного [[feedback|зворотного зв’язку]] в реальному часі, накладеного на ту саму адаптивну систему, проте дійшов висновку, що інтелектуальне тьюторство підтримує навчання математики лише тоді, коли поєднуються валідне [[student-modeling|моделювання здобувача]], відкалібрований скаффолдинг і посередництво викладача, а масштабованість є технічною, а не освітньою ([[intelligent-tutoring-mathematics-education-review-2026|Ogunsakin et al. (2026)]]).

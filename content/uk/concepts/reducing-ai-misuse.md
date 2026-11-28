@@ -3,6 +3,8 @@ title: Зменшення неправильного використання Ш
 created: "2026-10-13T21:40:00-04:00"
 updated: "2026-11-23T17:44:00-05:00"
 connected_faqs: [reduce-ai-cheating, should-we-use-ai-detectors, designing-ai-into-learning, addressing-common-misconceptions-ai-education, course-ai-policy, reducing-over-reliance]
+connected_podcasts: [design-dont-detect]
+connected_videos: [ai-misuse-to-collaboration]
 type: concept
 foundations: [academic-integrity, ai-literacy]
 pedagogy: [metacognition, motivation, scaffolding, self-regulated-learning]

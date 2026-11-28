@@ -1,7 +1,7 @@
 ---
 title: Навчальні середовища як системи
 created: "2026-11-23T11:20:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-28T11:00:00-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition]
@@ -11,7 +11,7 @@ institutions: [governance, educational-policy-ai, change-management, institution
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/learning-environments-as-systems
-source_updated: "2026-11-23T11:20:00-05:00"
+source_updated: "2026-11-26T03:25:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -21,6 +21,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [ai-education, learning-design, curriculum-design, learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition, situated-learning, research-methods-aied, design-based-research, ai-ed-evaluation, change-management, governance, educational-policy-ai, institutional-ai-infrastructure, technology-acceptance-model, network-analysis, learning-analytics, feedback, assessment, agency, human-ai-collaboration, teacher-role, educational-development, critical-thinking, computational-thinking, theories-and-frameworks, learning-sciences, student-engagement, metacognition, shadow-ai]
 connected_articles: [teeni-control-ai-by-design-human-learning-2026, mishra-control-vs-agency-history-2025, leveraging-complex-systems-leading-for-transformative-change, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, gnadlinger-educator-perspectives-its-design-2026, assessment-feedback-trilemma-model-2026, trikonet-trivalence-co-creativity-2026, pandey-davies-he-governance-administrative-ai-2026, ai-higher-ed-service-delivery-systematic-review-2026, nyale-ai-integrated-workplaces-digital-capability-2026, metacognitive-learning-scenarios-taxonomy, in-the-loop-educational-ai-learning-sciences-2026, videla-why-education-cannot-be-automated-2026, watson-generative-ai-meaning-mediating-infrastructure-2026, zhao-genai-literacy-administrative-work-2026, learner-agency-ai-simulation-2026, cheeseman-human-in-the-loop-humanness-higher-ed-2026, activity-theory-teachers-adoption-ai-sem-2026]
+
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
@@ -100,13 +101,21 @@ connected_articles: [teeni-control-ai-by-design-human-learning-2026, mishra-cont
 
 [[watson-generative-ai-meaning-mediating-infrastructure-2026|Уотсон, Моргнер і Брезовець (2026)]] стверджують, що генеративний ШІ важить менше через ізольовані виходи, ніж як **інфраструктура, що опосередковує сенс**: через семантичну трансдукцію він переформатовує підказки, [[rubrics|рубрики]], зворотний зв’язок і дисциплінарні жанри в комунікативно правдоподібні форми, змінюючи те, хто може бути визнаний легітимним учасником. Це системне твердження про середовище, а не про інструмент, і воно пов’язує позицію з [[equity-in-ai-education|справедливістю]] — включення і виключення стають вибірковими комунікативними процесами, а не властивостями індивідуальних здібностей.
 
-## Зв’язки зі спорідненими поняттями
+## Межі із сусідніми поняттями
 
 [[ai-education|ШІ в освіті]] — поняття-парасолька, і ця позиція є однією з його аналітичних лінз. Найближча позиція до [[learning-design|проєктування навчання]] і [[curriculum-design|проєктування навчальної програми]] на рівні курсу, а також до [[research-methods-aied|методів дослідження]] і [[ai-ed-evaluation|оцінювання]], які вирішують, на якому рівні вимірює дослідження. [[governance|Врядування]], [[educational-policy-ai|політика]] і [[institutional-ai-infrastructure|інституційна інфраструктура]] володіють інституційним рівнем; [[change-management|управління змінами]] — це практика переведення установи з одного стабільного стану в інший.
 
 Її теоретичні сусіди — [[learning-theories|теорії навчання]] і [[theories-and-frameworks|теорії та рамки]]; [[activity-theory-aied|теорія діяльності]], яка постачає діагностику суперечностей; [[distributed-cognition|розподілена когніція]] і [[situated-learning|ситуативне навчання]], які локалізують когніцію між людьми та середовищами; і [[network-analysis|мережевий аналіз]], який операціоналізує картину «частини та взаємодії» як метод.
 
 Два кордони варто проговорити прямо. [[computational-thinking|Обчислювальне мислення]] несе **системне мислення** як одну зі власних практик — здатність визначати межі системи й синтезувати мікрорівневі взаємодії в макрорівневу поведінку — що є *когнітивною* здатністю здобувача, а не властивістю середовища; свідчення, адресоване учням, дивіться на тій сторінці. А [[critical-thinking|критичне мислення]] не є системною традицією, хоча їх часто викладають разом. Тримання позиції на рівні середовища окремо від здатності на рівні здобувача й є тим, що убезпечує ці два поняття від змішування.
+
+## Наслідки для практики
+
+- **Викладачі.** Називайте рівень, на який націлена зміна, а потім питайте, що рухається на один рівень вище й на один рівень нижче.
+- **Проєктувальники курсів.** Перевіряйте, що входить у курс з інституційних правил і політики оцінювання, перш ніж звинувачувати інструмент у результаті, який породило середовище.
+- **Розробники викладацького складу.** Шукайте односторонні петлі: дашборд, що звітує, не уможливлюючи дії, залишає судження викладача там, де воно було.
+- **Адміністратори.** Плануйте навантаження, підтримку й закупівлі разом із пілотом, бо саме там успішна зміна на рівні курсу зазвичай зупиняється.
+- **Дослідники.** Розділяйте рівень, який ви вимірюєте, і рівень, на який ви претендуєте, а потім називайте механізм, яким ефект перейшов між ними.
 
 ## Поширені хибні уявлення
 

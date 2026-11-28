@@ -1,7 +1,7 @@
 ---
 title: Підтримка та успішність здобувачів
 created: "2026-10-13T22:55:00-04:00"
-updated: "2026-11-11T07:40:00-05:00"
+updated: "2026-11-28T11:00:00-05:00"
 type: concept
 foundations: [ai-education, human-ai-collaboration]
 pedagogy: [help-seeking, student-experience, student-engagement]
@@ -29,7 +29,7 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 translation_of: concepts/student-support-and-success
-source_updated: "2026-11-11T07:40:00-05:00"
+source_updated: "2026-11-19T10:16:37-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 connected_concepts: [higher-ed, student-experience, learning-gains, learning-analytics, student-modeling, knowledge-tracing, recommender-systems-and-learning-paths, help-seeking, well-being, career-development-and-readiness, administrator, stakeholders, change-management, governance, educational-policy-ai, equity-in-ai-education, privacy, human-in-the-loop-ai, rct]
 connected_articles: [cefa-ai-learner-support-review-2026, mata-sustaining-ai-enabled-student-support-2026, chatbot-outreach-course-performance-2026, lopez-pernas-llm-appropriate-student-support-2026, sc2r-counterfactual-recourse-educational-2026, fairness-theatre-early-warning-systems-2026, at-risk-students-ml-prediction, predicting-attrition-competitive-programming, villegas-ch-federated-explainable-learning-analytics-2026, precision-education-student-digital-twins-2026, learning-analytics-to-educational-interventions-2026, course-specific-rag-help-seeking-higher-ed-2026, virtual-tutoring-computer-assisted-learning-takeup-2026, najem-behavioral-clustering-adaptive-learning-recommendation-2026, trace-course-grade-prediction-2026, zhang-ml-student-progress-programming-2026, ai-higher-ed-service-delivery-systematic-review-2026, sposato-ai-educational-leadership-taxonomy-2025, students-at-stake-ai-deployment-risks-2026, ai-campus-wellbeing-tools, shastry-gray-empathy-offloading-2026, coursegraph-cs-course-comparison-2026, credentials-carry-evidence-ai-agents-2026, akcapinar-ai-cheating-risk-lms-prediction-2026, rienties-institutional-ai-assistant-co-design-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, ai-conversational-interfaces-information-seeking-2026]
@@ -93,6 +93,8 @@ connected_articles: [cefa-ai-learner-support-review-2026, mata-sustaining-ai-ena
 
 Пояснення авторів цієї закономірності є центральним твердженням сторінки: нагадування діє на рішення, яке є дискретним та близькостроковим, тоді як збереження та GPA є накопичувальними і формуються викладанням, фінансами, зайнятістю, сімейними обставинами та попередньою підготовкою. Вони діходять висновку, що комунікація через інструмент на кшталт цього, **сама по собі**, може бути недостатньою, щоб їх змінити, — і що ці нулі є точними, а не недопотужними. Рання реєстрація все ще несе інституційну цінність для планування персоналу та простору навіть там, де результати навчання не рухаються.
 
+Канал підтримки може рухати інституційне навантаження, не рухаючи жодної сходинки цієї драбини. У курсі з інженерного дизайну для першого курсу на понад 800 студентів кількість питань через форму допомоги на студента впала з 1,16 до 0,5, тобто на 57%, тоді як розподіл типів звернень зберігся: 29% завдання, 33% оцінки, 27% програмне забезпечення і 11% інше ([[gupta-ai-virtual-assistant-adoption-engineering-2026|Gupta et al., 2026]]). Автори прямо кажуть, що це результат навантаження, а не результат досягнення, — облік, який бізнес-кейс підтримки зазвичай опускає.
+
 ## Справедливість і ризики дій за оцінкою
 
 Системи підтримки діють на здобувачів, що робить їхні режими відмови відмінними від режимів тьютора. Стрес-тест шести постфактум втручань у справедливість на реплікованій контрольованій постачальником системі раннього попередження, побудованій із 168 550 записів здобувачів, виявив, що втручання не доставляють ту справедливість, яку обіцяють ([[fairness-theatre-early-warning-systems-2026|МакКонвей і співавтори, 2026]])). Огляд на захист інтересів здобувачів організовує поверхню ризику навколо прийому, набору та фінансової допомоги та **послуг для успішності здобувачів** — областей, де інституційний ШІ найпряміше впливає на здобувачів ([[students-at-stake-ai-deployment-risks-2026|Student Defense, 2026]])). Приватність і справедливість є тут структурними, а не випадковими: федеративне навчання існує, бо обмін записами здобувачів між установами є неприйнятним, і саме компонент [[human-in-the-loop-ai|«людина в петлі»]] в програмі CSUN — адміністратори, які відповідають на те, на що чатбот не міг, а потім вплітають відповідь назад у його базу знань, — є тим, що, як стверджують автори, досягає здобувачів, які ігнорують електронну пошту та телефон.
@@ -114,3 +116,9 @@ connected_articles: [cefa-ai-learner-support-review-2026, mata-sustaining-ai-ena
 **«Драбина результатів згортається: залученість — це утримання».** Кожна сходинка вимірює інше — згоду взяти участь, відповідь, стійкість, завершення — і програма може рухати нижчі сходинки, залишаючи вищі плоскими. Звітування про частку тих, хто відповів, як про успіх чинить саме цю підміну.
 
 **«Занепокоєння щодо справедливості — причина припинити використовувати дані».** Це причина діяти за оцінками обачно. Дія за прогнозом може розподіляти підтримку, а може розподіляти підозру, і ризик концентрується на студентах, яких модель класифікує найменш прихильно, — що робить засобом виправлення урядування використанням, а не відмову від вимірювання.
+
+## Чатботи проти вебсайтів для інституційної інформації
+
+Студентські служби дедалі частіше приймають питання через розмовного помічника, і рандомізований експеримент 2026 року перевірив цей компроміс напряму: 299 дорослих віком 18–25 років шукали п’ять фрагментів інформації про програму або через університетський вебсайт, або через помічника GPT-4o, заземленого на PDF-файлах програми. Чатбот був швидшим (312 с проти 505 с) і точнішим (95,6% проти 78,5%, OR = 7,84), і його оцінили краще за кожним перцептивним показником, крім поведінкового наміру, який не відрізнявся.([[ai-conversational-interfaces-information-seeking-2026|Goebert et al., 2026]])
+
+Виняток — той, що має операційне значення: на питанні про те, до кого звертатися щодо перевизначення курсу, переміг вебсайт — 96,5% проти 85,2%. Інформація, прив’язана до названої особи чи офісу, — це те, де навігаційний сайт усе ще перемагає згенеровану відповідь, тож помічника краще розгортати як шар над сайтом, а не як його заміну.

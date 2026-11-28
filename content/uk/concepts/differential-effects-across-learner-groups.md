@@ -1,6 +1,6 @@
 ---
 title: Диференційовані ефекти в різних групах здобувачів
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-28T11:00:00-05:00"
 created: "2026-10-13T22:05:00-04:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, digital-divide, accessibility, neurodiversity, multilingual-learning, bias-mitigation, culturally-relevant-pedagogy]
@@ -13,7 +13,7 @@ page_kind: [evaluation, synthesis]
 confidence: medium
 connected_faqs: [equity-ethics-pedagogical-safety-research, research-gaps-aied, ai-bias-fairness-education]
 translation_of: concepts/differential-effects-across-learner-groups
-source_updated: "2026-11-21T08:41:49-05:00"
+source_updated: "2026-11-25T09:35:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -30,7 +30,7 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [equity-in-ai-education, inclusive-learning, digital-divide, neurodiversity, accessibility, special-education, multilingual-learning, language-learning, bias-mitigation, culturally-relevant-pedagogy, universal-design-for-learning, assistive-technology, global-south, personalized-learning, learners, learner-identity, interpreting-and-applying-aied-research]
-connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-video-segmentation-computing-education, ai-divide-ses-personality-primary-education-2026, ai-tutoring-micro-rct-gcse-science-2026, all-girls-genai-makerspace-gender-equity-2026, arc-hubs-k12-ai-robotics-rural-2026, assistive-tech-neurodivergent-higher-ed-review-2026, bjet-genai-engagement-minority-ethnic-students-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, demographic-signals-llm-student-assessment-2026, edufair-bench-pedagogical-fairness-llm-tutors-2026, fairness-theatre-early-warning-systems-2026, genai-minoritized-knowledges-disability, gender-bias-transfer-llm-writing, hadra-ai-detector-accuracy-efl-2026, international-students-conversational-ai-adaptation, liu-course-integrated-ai-tutoring-rct-2026, marked-pedagogies-linguistic-bias-writing-feedback, nagy-ai-use-domestic-international-students-2026, neurodivergent-computing-students, petricini-ai-literacy-communication-equity-2026, porcaro-ai-grader-reliability-2026, porcaro-ai-grading-benchmark-2026, robot-assisted-language-learning-meta-analysis-2026, structural-silence-underrepresented-language-ai-2026, student-ai-inquiry-types-cs2-2026, student-attention-estimation-fairness-2026, wang-genai-metacognitive-prompting-preconceptions-2026, zhang-ai-students-disabilities-meta-analysis-2024]
+connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-video-segmentation-computing-education, ai-divide-ses-personality-primary-education-2026, ai-tutoring-micro-rct-gcse-science-2026, all-girls-genai-makerspace-gender-equity-2026, arc-hubs-k12-ai-robotics-rural-2026, assistive-tech-neurodivergent-higher-ed-review-2026, bjet-genai-engagement-minority-ethnic-students-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, demographic-signals-llm-student-assessment-2026, edufair-bench-pedagogical-fairness-llm-tutors-2026, fairness-theatre-early-warning-systems-2026, genai-minoritized-knowledges-disability, gender-bias-transfer-llm-writing, hadra-ai-detector-accuracy-efl-2026, international-students-conversational-ai-adaptation, liu-course-integrated-ai-tutoring-rct-2026, marked-pedagogies-linguistic-bias-writing-feedback, nagy-ai-use-domestic-international-students-2026, neurodivergent-computing-students, petricini-ai-literacy-communication-equity-2026, porcaro-ai-grader-reliability-2026, porcaro-ai-grading-benchmark-2026, robot-assisted-language-learning-meta-analysis-2026, structural-silence-underrepresented-language-ai-2026, student-ai-inquiry-types-cs2-2026, student-attention-estimation-fairness-2026, wang-genai-metacognitive-prompting-preconceptions-2026, zhang-ai-students-disabilities-meta-analysis-2024, li-visual-ai-equity-tension-2026]
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
@@ -57,6 +57,8 @@ connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-vide
 **Дослідження однієї групи не є дослідженням диференційованого ефекту.** Більшість літератури в цій області вимірює одну групу за відсутності групи порівняння. [[zhang-ai-students-disabilities-meta-analysis-2024|Zhang та співавт. (2024)]] об’єднали 29 (квазі-)експериментальних досліджень ШІ для студентів з інвалідністю і виявили середній позитивний ефект (g Геджса = 0.588, 95% CI [0.349, 0.826]) — без нейротипової групи порівняння. Це говорить, що втручання допомогло, а не що воно допомогло цій групі інакше.
 
 **Аналізи підгруп зазвичай надто малі, щоб відповісти на питання.** [[ai-tutoring-micro-rct-gcse-science-2026|Мікро-РВД з природничих наук для GCSE]] є незвично явним: його взаємодія «втручання × статус» становила 0.57 бала (95% CI від −2.25 до 3.39), зі стратифікованими оцінками g = 0.28 (95% CI від −0.04 до 0.59) для однієї групи й g = 0.35 (95% CI від 0.18 до 0.52) для іншої. Інтервал підгрупи, що перекриває нуль, — це питання для локального пілотного проєкту, а не підстава для правила на весь клас.
+
+**Середнє може зростати, тоді як розподіл розколюється.** [[li-visual-ai-equity-tension-2026|Li та співавт. (2026)]] виявили, що структурований візуальний тьютор на базі ШІ оцінювали вище за зручність використання та сприйняту ефективність, ніж текстовий чат-бот, проте ті самі дані показали нижчі оцінки від здобувачів із некомфортним попереднім досвідом чат-ботів і від тих, хто працював на планшеті чи телефоні, а не на ноутбуці.
 
 **Демографічні атрибути зазвичай змодельовані.** Справжня демографія здобувачів рідко долучається до вхідних даних моделі, тому аудити пропонують замість цього персони. [[demographic-signals-llm-student-assessment-2026|Rooein, Benedetto і Hovy (2026)]] прогнали шість налаштованих за інструкціями моделей на трьох освітніх задачах в умовах типових для моделі, з явною персоною та з неявною історією — 192 480 викликів виведення — і виявили, що і явні персони, і *неявні* історії розмов зміщують поведінку моделі. Їхнє розрізнення варто зберегти: усвідомленість відмінностей здобувачів може бути бажаною (пристосування зворотного зв’язку до рідної мови здобувача), тоді як та сама чутливість є шкодою, коли вона зміщує оцінку тотожної роботи.
 

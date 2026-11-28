@@ -1,6 +1,6 @@
 ---
 connected_resources: [writing-rhetoric-studies-in-the-loop]
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-28T11:00:00-05:00"
 title: Пом’якшення упередженості
 created: "2026-10-13T21:55:00-04:00"
 type: concept
@@ -11,7 +11,7 @@ audience: [learners, instructors]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/bias-mitigation
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-27T01:40:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,8 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [differential-effects-across-learner-groups, automation-bias, explainable-ai, guardrails, equity-in-ai-education, ethics, ai-ed-evaluation, automated-assessment, automated-essay-scoring, educational-measurement, knowledge-tracing, llm, generative-ai, privacy, human-in-the-loop-ai, trust, cognitive-offloading, ai-literacy, student-experience, ai-education, recommender-systems-and-learning-paths]
-connected_articles: [face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, nspa-neuro-symbolic-pedagogical-alignment-2026, ai-scoring-language-bias-physics, gender-bias-transfer-llm-writing, paternalistic-filter-llm-history-education, fair-explainable-edu-recommendations, temporal-smoothness-debiased-kt, ground-truth-reliability-aied, data-annotations-pedagogical-hints, xai-education-framework, antiskillbench-persona-skills-privacy-2026, genai-minoritized-knowledges-disability, marked-pedagogies-linguistic-bias-writing-feedback, lopez-pernas-llm-appropriate-student-support-2026, bias-representation-text-to-image-education-2026, agarwal-ethical-values-norms-aied-2026, nlp-student-evaluation-teaching-scoping-review-2026, genai-social-bias-software-engineering-education-2026, fairness-theatre-early-warning-systems-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026]
+connected_articles: [face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, nspa-neuro-symbolic-pedagogical-alignment-2026, ai-scoring-language-bias-physics, gender-bias-transfer-llm-writing, paternalistic-filter-llm-history-education, fair-explainable-edu-recommendations, temporal-smoothness-debiased-kt, ground-truth-reliability-aied, data-annotations-pedagogical-hints, xai-education-framework, antiskillbench-persona-skills-privacy-2026, genai-minoritized-knowledges-disability, marked-pedagogies-linguistic-bias-writing-feedback, lopez-pernas-llm-appropriate-student-support-2026, bias-representation-text-to-image-education-2026, agarwal-ethical-values-norms-aied-2026, nlp-student-evaluation-teaching-scoping-review-2026, genai-social-bias-software-engineering-education-2026, fairness-theatre-early-warning-systems-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, villegas-ch-algorithmic-bias-reweighting-2026]
+connected_faqs: [ai-bias-fairness-education]
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
@@ -82,13 +83,15 @@ connected_articles: [face-value-how-avatar-identity-shapes-epistemic-trust-in-ai
 
 - **Моделювання, усвідомлене справедливості:** [[fair-explainable-edu-recommendations|The Hybrid HKG-GRU framework]] інтегрує **Group Distributionally Robust Optimization (GroupDRO)** для справедливості поряд із пояснюваністю та контрфактичною стабільністю, оцінюється на логах Moodle (152 студенти, ~150k взаємодій). Це демонструє, що рекомендаційні системи можна натренувати бути справедливими та прозорими, а не лише точними.
 - **Оцінювачі знеупередження:** [[temporal-smoothness-debiased-kt|Temporal Smoothness Doubly Robust (TSDR) learning]] поєднує модель схильності з моделлю імпутації помилок, утримуючи неупередженість, якщо хоча б одна з них правильна, щоб зняти упередженість відбору з оцінок володіння при трасуванні знань.
-- **Пом’якшення на рівні підказок:** [[gender-bias-transfer-llm-writing|the gender-bias study]] показує, що нейтральна підказка здебільшого уникає індукування гендерно диференційованої мови, тож конструкція підказки є практичним важливелем пом’якшення.
+- **Пом’якшення на рівні підказок:** [[gender-bias-transfer-llm-writing|the gender-bias study]] показує, що нейтральна підказка здебільшого уникає індукування гендерно диференційованої мови, тож конструкція підказки є практичним важелем пом’якшення.
 - **Діалектно-інваріантне тренування:** [[nspa-neuro-symbolic-pedagogical-alignment-2026|Fang and Liu (2026)]] показують, що тренування діалектної інваріантності перевершує її латання: викидання контрастивного члена перенесення стилю майже потроїло частоту контрфактичного перевертання (з 4,3% до 11,8%) і розширило розрив хибних від’ємних для нестандартного діалекту на десять пунктів, вартуючи лише 0,8 Macro-F1 і зрізавши хибні від’ємні африкансько-американського народного англійського на 18,4 пункти.
 - **Валідоване, незалежне від мови оцінювання:** вирішення [[ai-scoring-language-bias-physics|scoring bias]] потребує оцінювання, яке відокремлює концептуальне розуміння від мовної якості, та аудиту балів на мовну упередженість.
 - **Пояснюваність:** [[xai-education-framework|XAI in education]] дає прозорість у те, чому система дала певний бал або рекомендацію, дозволяючи виявляти та виправляти упереджену поведінку й підтримуючи [[trust]].
 - **Аудит усього конвеєра:** [[antiskillbench-persona-skills-privacy-2026|persona-skills auditing]] і систематичні аудити на кшталт дослідження патерналістичного фільтра показують цінність аудиту моделей за різними умовами ідентичності перед розгортанням.
 - **Вимірювання справедливості здебільшого відсутнє там, де аналіз масштабується.** Огляд-скопінг PRISMA-ScR із 421 дослідження, що застосовують NLP до оцінювання викладання студентами, знайшов формальну метрику справедливості лише в 8 дослідженнях (1,9%) і ризик інституційного використання в 18, тоді як обмеження дослідження з’являлися в 70,5% і захисти приватності в 42,3%; автори читають це співіснування як [[llm|LLM]] ухвалення, що розширює технічний репертуар без пропорційних здобутків у валідації чи звітності про відповідальне використання ([[nlp-student-evaluation-teaching-scoping-review-2026|Eicher & da Silva (2026)]]).
 - **Розмір групи не є проксі невигідного становища:** два з шести постхок методів справедливості спрямовували виправлення на вже привілейовані групи, бо використовували розмір групи для визначення невигідного становища; перепризначення невигідного становища за спостережуваною диспарністю перенаправило один метод, але залишило інший, що перевертає нуль прогнозів, — межа на те, що може стверджувати постхок-пом’якшення ([[fairness-theatre-early-warning-systems-2026|McConvey et al. (2026)]]).
+
+[[villegas-ch-algorithmic-bias-reweighting-2026|Villegas-Ch та співавтори (2026)]] порівнювали перезважування зі змагальним знеупередженням на двох наборах даних для прогнозування й виявили, що жоден підхід не домінував: змагальне тренування підвищило точність в ASSISTments, розширивши при цьому два показники диспарності, а в OULAD патерн був зворотним.
 
 ## Пом’якшення вздовж конвеєра ШІ
 

@@ -1,6 +1,7 @@
 ---
 title: Теорія самодетермінації
 created: "2026-10-13T21:45:00-04:00"
+updated: "2026-11-28T11:00:00-05:00"
 type: concept
 foundations: [ai-education, teacher-ai-competency]
 pedagogy: [motivation, self-determination-theory]
@@ -8,7 +9,7 @@ technology: [affective-computing]
 audience: [learners]
 confidence: high
 translation_of: concepts/self-determination-theory
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-24T07:20:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -21,7 +22,7 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [motivation, student-experience, affective-computing, affective-tutoring, self-regulated-learning, teacher-ai-competency, educational-development, professional-training, cognitive-offloading, student-engagement, ai-education, learning-theories]
-connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, tts-dialogue-lessons-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026]
+connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, tts-dialogue-lessons-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
@@ -54,11 +55,13 @@ SDT дедалі більше використовується в [[research-met
 
 Конфігураційний тест загострює пункт: серед 498 студентів-медиків використання GAI було лише слабо пов’язане із задоволеністю потреб (β = 0.155) і виявилося непотрібним для високої залученості, тоді як задоволеність потреби компетентності було основним станом у найсильнішій конфігурації ([[genai-learning-engagement-medical-undergraduates-2026|He et al. (2026)]]).
 
+На колективному рівні [[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya і Yıldız Durak (2026)]] класифікували 18 видів діяльності з математичного моделювання, опосередкованих ChatGPT-4o, за колективною автономією, компетентністю та спорідненістю, поряд із ознаками [[sociocultural-learning|соціально спільного регулювання]]. ChatGPT-4o визнали ефективним для компетентності та автономії, але обмеженим щодо спорідненості, і мало які діяльності прямо спрямовувалися на неї.
+
 **Двійні шляхи від навчального клімату до використання ШІ.** [[dual-ai-learning-pathways-sdt-2026|Shen and Arunrugstichai (2026)]] інтегрують SDT з моделлю Hook поведінкової залученості, щоб пояснити, чому використання GenAI коливається від конструктивної підтримки до компульсивної залежності. У даних поперечного опитування **508 студентів університету** з різним досвідом старшої школи та поточним контекстом (Китай і Таїланд) ретроспективні повідомлення про **тиск старшої школи проти підтримки автономії** диференційовано передбачали, яким із двох шляхів студенти йшли в університет — одним до конструктивного, автономного використання GenAI, іншим до компульсивної залежності — з результатами, узгодженими в міжконтекстуальних багатогрупових аналізах. Модель пов’язує мотиваційні процеси SDT із сприйнятою якістю навчання з підтримкою ШІ, висвітлюючи підтримку автономії як важіль, що спрямовує студентів до продуктивного, а не залежного використання ШІ.
 
 - **ChatGPT і потреби SDT в мовному навчанні:** [[chatgpt-english-language-learning-malaysia|Annamalai et al. (2026)]] використовували лінзу SDT зі 25 студентами малайзійського університету, виявивши, що ChatGPT підтримує автономію, спорідненість і компетентність у [[language-learning|English language learning]] навчанні англійської мови — покращуючи граматику, письмо та розмовні завдання, водночас дозволяючи [[teacher-role|educators]] педагогам зосереджуватися на навчанні вищого порядку.
 
-**SDT, застосована до власної практики викладачів, опосередкованої ШІ.** [[claassen-learning-analytics-genai-learning-design-2026|Claassen et al. (2026)]] використовували SDT як інтерпретаційну лінзу на те, як викладачі інтегрують [[learning-analytics|learning analytics]] аналітику навчання і генеративний ШІ в [[learning-design|learning design]] проєктування навчання — виявивши, що підтримка базових потреб викладачів (автономії, компетентності, спорідненості) сприяє креативному [[problem-solving]] розв’язуванню задач, якого вимагає їхня проєктна робота. У їхньому аналізі ENA використання GenAI було пов’язане з проєктуванням для самодетермінації студентів (наприклад, співстворення рубрик оцінювання зі студентами), розширюючи SDT від здобувачів до педагогів, які будують підтримуючі потреби середовища, опосередковані ШІ.
+**SDT, застосована до власної практики викладачів, опосередкованої ШІ.** [[claassen-learning-analytics-genai-learning-design-2026|Claassen et al. (2026)]] використовували SDT як інтерпретаційну лінзу на те, як викладачі інтегрують [[learning-analytics|learning analytics]] аналітику навчання і генеративний ШІ в [[learning-design|learning design]] проєктування навчання — виявивши, що підтримка базових потреб викладачів (автономії, компетентності, спорідненості) сприяє креативному [[problem-solving]] розв’язуванню задач, якого вимагає їхня проєктна робота. У їхньому аналізі ENA використання GenAI було пов’язане з проєктуванням для самодетермінації студентів (наприклад, співстворення [[rubrics|рубрик]] оцінювання зі студентами), розширюючи SDT від здобувачів до педагогів, які будують підтримуючі потреби середовища, опосередковані ШІ.
 
 Що стосується самих викладачів, співпраця зі ШІ ріже обидва боки: дослідження трьох хвиль із 468 викладачів університету виявило, що вона підвищила залученість у роботу через психологічну доступність, знижуючи її через відчуженість від роботи, і [[teacher-ai-competency|digital competency]] цифрова компетентність посилила перший шлях і послабила другий ([[teacher-ai-collaboration-work-engagement-2026|Sun et al. (2026)]]).
 
