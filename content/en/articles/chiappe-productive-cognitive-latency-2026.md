@@ -1,7 +1,7 @@
 ---
 title: "Productive Cognitive Latency: A Pedagogical Response to the Educational Paradox of Generative AI"
 created: "2026-11-27T07:45:00-05:00"
-updated: "2026-11-27T07:45:00-05:00"
+updated: "2026-11-28T20:25:00-05:00"
 type: article
 published: "2026-11-24"
 sources: ['raw/papers/chiappe-productive-cognitive-latency-2026.md']
@@ -12,13 +12,13 @@ research_method: [theoretical analysis]
 discipline: []
 level: []
 audience: [instructors, researchers]
-pedagogy: []
-technology: []
+pedagogy: [productive-failure]
+technology: [generative-ai]
 assessment: []
 methods: []
 institutions: []
 ethics: []
-foundations: []
+foundations: [cognitive-offloading]
 contributors: [editor]
 ai_assist:
   - model: tencent/hy4-flash:free
@@ -29,7 +29,7 @@ source_depth: full text
 verified: [citation]
 ---
 
-> **Synthesis:** Chiappe and colleagues (2026) propose Productive Cognitive Latency (PCL) as a [[pedagogy|pedagogical]] construct for regulating when and how much [[generative-ai]] [[problem-solving]] capacity becomes available to a learner. The article begins from a paradox of cognitive benefit: learners with more knowledge are better placed to evaluate and direct AI assistance, while learners with less knowledge may need more help and be less able to judge what they receive. Repeated interactions can therefore form a virtuous cycle of cognitive expansion or a vicious cycle of cognitive contraction, depending on which operations remain with the learner. PCL is defined as the pedagogically regulated space during which a formatively valuable cognitive operation still requires learner activity before an external system resolves it; latency is not a fixed delay and does not mean starting every task without AI. The authors connect the construct to [[scaffolding]], cognitive offloading, [[desirable-difficulties|desirable difficulties]], generative learning, expertise reversal, and [[productive-failure|productive failure]], then outline how generative tutors and research designs could test it. This is a theoretical proposal: the article reports no empirical data, and its mechanisms are explicitly described as requiring validation across learning contexts.
+> **Synthesis:** Chiappe and colleagues (2026) propose Productive Cognitive Latency (PCL) as a [[pedagogy|pedagogical]] construct for regulating when and how much [[generative-ai]] [[problem-solving]] capacity becomes available to a learner. The article begins from a paradox of cognitive benefit: learners with more knowledge are better placed to evaluate and direct AI assistance, while learners with less knowledge may need more help and be less able to judge what they receive. Repeated interactions can therefore form a virtuous cycle of cognitive expansion or a vicious cycle of cognitive contraction, depending on which operations remain with the learner. PCL is defined as the pedagogically regulated space during which a formatively valuable cognitive operation still requires learner activity before an external system resolves it; latency is not a fixed delay and does not mean starting every task without AI. The authors connect the construct to [[scaffolding]], [[cognitive-offloading|cognitive offloading]], [[desirable-difficulties|desirable difficulties]], generative learning, expertise reversal, and [[productive-failure|productive failure]], then outline how generative tutors and research designs could test it. This is a theoretical proposal: the article reports no empirical data, and its mechanisms are explicitly described as requiring validation across learning contexts.
 
 ## Key Findings
 1. **A paradox sits at the center.** The same tool can expand a knowledgeable learner's judgment and substitute the very operations through which a less knowledgeable learner would develop that judgment.

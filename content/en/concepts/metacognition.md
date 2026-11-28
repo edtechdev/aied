@@ -2,7 +2,7 @@
 connected_resources: [student-guide-to-ai]
 title: Metacognition
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-24T07:20:00-05:00"
+updated: "2026-11-28T20:50:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition, scaffolding, self-regulated-learning]
@@ -113,6 +113,8 @@ The cost is conditional. Task complexity strengthened that path (index -0.39, 95
 **External prompting starts monitoring; it rarely completes it.** In 14 groups prompted by an agent, groups initiated regulation after 55% of prompts, yet a shared strategic change followed in only 9 of 58 cases (16%), with 7% partial ([[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts et al. (2026)]]). Individual monitoring does not become shared adaptation unless the group takes joint ownership, and prompts about lacking sharedness made students defensive.
 
 Across 65 studies, monitoring and evaluation were each reported in 93.85% and planning in 78.46%, yet where [[metacognition|metacognitive]] laziness was reported, planning sat apart from that cluster — a configuration the authors name *verification without criteria*: a forethought phase never completed rather than a decline in performance ([[yu-verification-without-criteria-2026|Yu et al. (2026)]]).
+
+Survey work puts a number on that skip. [[najib-scaffolding-metacognition-offloading-writing-2026|Najib (2026)]] modeled questionnaire responses from 248 Indonesian university students who use generative AI for academic writing and found metacognitive awareness the strongest negative path to AI-induced cognitive offloading, ahead of instructional scaffolding. Offloading in turn predicted lower self-rated independent writing competence, and both indirect paths were significant. Every construct came from the same self-report instrument, so read the ordering as students' own account of where monitoring fails, not as a measured writing outcome.
 
 ## The Engagement–Motivation Distinction
 

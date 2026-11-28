@@ -2,7 +2,7 @@
 connected_resources: [process-feedback]
 title: Self-Regulated Learning
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-27T09:55:00-05:00"
+updated: "2026-11-28T20:50:00-05:00"
 type: concept
 pedagogy: [metacognition, scaffolding, self-regulated-learning]
 technology: [generative-ai, llm, personalized-learning]
@@ -168,6 +168,8 @@ The collective lesson: **SRL is the core mechanism distinguishing critical from 
 Which support is in play decides which mediator carries the association: among 3,003 Chinese pre-service teachers, perceived AI tool support ran to innovative competence mainly through AI [[self-efficacy|self-efficacy]] (60.88% of that path's total effect), while perceived school-based intelligent environment support ran mainly through self-regulated learning (29.64% versus 18.60%) ([[preservice-teachers-ai-support-innovative-competence-2026|Liu et al. (2026)]]).
 
 Students reported more procrastination (β = 0.525) alongside perceived performance gains, which separates delaying study work because AI is available from delaying it with AI's help — a distinction a single self-regulation score cannot carry ([[gouroubera-genai-benin-2026|Gouroubera et al., 2026]]).
+
+One survey supplies the ordering between scaffold and self-regulation. [[najib-scaffolding-metacognition-offloading-writing-2026|Najib (2026)]] found that both perceived scaffolding and metacognitive awareness were negatively associated with AI-induced offloading, and that metacognitive awareness carried the larger path to self-rated independent writing competence. The practical reading is that a scaffold which does not build monitoring can be absorbed into the shortcut: students who reported more structure also reported less delegation, but only where they also reported regulating their own process. The measurement is one self-report questionnaire at one university, so the ordering is a hypothesis about mechanism rather than a tested sequence.
 
 ## Implications
 

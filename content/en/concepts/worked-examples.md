@@ -1,7 +1,7 @@
 ---
 title: Worked Examples
-created: "2026-11-28T15:45:00-05:00"
-updated: "2026-11-28T15:45:00-05:00"
+created: "2026-11-28T14:43:27-05:00"
+updated: "2026-11-28T20:25:00-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [scaffolding, desirable-difficulties]
@@ -62,6 +62,8 @@ The practical risk in an AI-supported course is that the example becomes the fir
 Two design rules follow from the studies above. First, tie the example to the knowledge being learned — examples for skills, practice and retrieval for facts. Second, make the withdrawal a visible rule rather than a judgment call, so a student who no longer needs the example does not keep receiving it.
 
 The harder rule is about timing. A student who has not yet tried does not know what to look for in an example, and one who has struggled productively is ready to see the structure. Placing the example after an attempt — even an unsuccessful one — preserves the [[productive-failure|productive struggle]] that the example is meant to inform.
+
+Access to a generative solver is a different design problem from presenting a static example. [[chiappe-productive-cognitive-latency-2026|Chiappe, Ortega González and Dans Álvarez de Sotomayor (2026)]] propose *productive cognitive latency*: the regulated interval in which a formatively valuable operation must still be performed by the learner before the system resolves it. The paradox they name is the same asymmetry that governs example use: learners with more knowledge can evaluate assistance better, so unregulated access widens the gap it is meant to close. Their rule is that the interval is designed rather than left to a fixed delay.
 
 ## Practical guidance
 
