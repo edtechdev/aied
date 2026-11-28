@@ -1,7 +1,7 @@
 ---
 title: הנדסת הנחיות
 created: "2026-10-12T20:05:00-04:00"
-updated: "2026-11-23T13:10:00-05:00"
+updated: "2026-11-28T13:40:00-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer]
 foundations: [ai-literacy]
@@ -12,7 +12,7 @@ level: [higher ed]
 confidence: high
 connected_resources: [eduprompts, matt-pocock-skills, pedagogical-promptbook, writing-rhetoric-studies-in-the-loop, elearning-prompt-library]
 translation_of: concepts/prompt-engineering
-source_updated: "2026-11-23T13:10:00-05:00"
+source_updated: "2026-11-28T13:25:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -21,7 +21,7 @@ ai_assist:
     date: "2026-10-12"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, vibe-coding, guardrails, scaffolding, ai-literacy, agentic-ai, metacognition, curriculum-design, cognitive-offloading, writing-education, k-12, generative-ai, learning-design, cs-education, higher-ed, ai-technologies]
-connected_articles: [li-who-benefits-llms-prompt-engineering-equity-2026, lei-fan-genai-prompting-strategies-2026, wang-teacher-student-centered-agents-physics-2026, gpt-item-generation-l2-listening-2026, llm-interaction-depth-task-quality-recall-2026, ye-arpg-real-time-coaching-llm-prompting-2026, dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026, prompt-privilege-equitable-ai-access-2026, principal-trait-analysis-human-ai-skills-2026, llms-text-linguistics-teaching-2026, idea-framework-metacognitive-genai-2026, lin-llm-interactive-lesson-generation, aaai2026-prompting-literacy-k12, ase-26-agentic-software-engineering-curriculum, choi-anchor-aes-prompting-2025, guided-llm-scaffolding-independent-learning, learning-to-prompt-adaptive-tutoring, misiejuk-cognitive-offloading-prompting-2026, tracing-genai-literacy-interaction-patterns, unesco-ai-guidelines-chemical-education-2026, isaza-chatgpt-engineering-prompting-2026, student-ai-conversations-cognitive-engagement-2026, yasar-llms-iterative-pedagogical-design-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, miles-prompt-literacy-human-centered-genai-framework-2026, teacher-ai-literacy-prompt-feedback-quality-2026, llm-feedback-focus-adaptivity-student-writing-2026, middle-school-genai-steam-interactions-2026, ecd-prompts-automated-essay-scoring-2026, fang-human-ai-collaboration-patterns-instructional-design-2026, han-prompt-literacy-ai-dependence-design-2026, gold-genai-curriculum-design-preservice-2026, kumar-picprompt-game-prompt-engineering-k12-2026]
+connected_articles: [ali-grip-goal-responsive-prompting-2026, li-who-benefits-llms-prompt-engineering-equity-2026, lei-fan-genai-prompting-strategies-2026, wang-teacher-student-centered-agents-physics-2026, gpt-item-generation-l2-listening-2026, llm-interaction-depth-task-quality-recall-2026, ye-arpg-real-time-coaching-llm-prompting-2026, dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026, prompt-privilege-equitable-ai-access-2026, principal-trait-analysis-human-ai-skills-2026, llms-text-linguistics-teaching-2026, idea-framework-metacognitive-genai-2026, lin-llm-interactive-lesson-generation, aaai2026-prompting-literacy-k12, ase-26-agentic-software-engineering-curriculum, choi-anchor-aes-prompting-2025, guided-llm-scaffolding-independent-learning, learning-to-prompt-adaptive-tutoring, misiejuk-cognitive-offloading-prompting-2026, tracing-genai-literacy-interaction-patterns, unesco-ai-guidelines-chemical-education-2026, isaza-chatgpt-engineering-prompting-2026, student-ai-conversations-cognitive-engagement-2026, yasar-llms-iterative-pedagogical-design-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, miles-prompt-literacy-human-centered-genai-framework-2026, teacher-ai-literacy-prompt-feedback-quality-2026, llm-feedback-focus-adaptivity-student-writing-2026, middle-school-genai-steam-interactions-2026, ecd-prompts-automated-essay-scoring-2026, fang-human-ai-collaboration-patterns-instructional-design-2026, han-prompt-literacy-ai-dependence-design-2026, gold-genai-curriculum-design-preservice-2026, kumar-picprompt-game-prompt-engineering-k12-2026]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -94,6 +94,7 @@ connected_articles: [li-who-benefits-llms-prompt-engineering-equity-2026, lei-fa
 - **הנחיות טובות יותר הפחיתו איטרציה בלי להעלות את איכות הפלט.** מורים שקיבלו הכשרה ב‑AI לפני ניסוי תכנת שיעור כתבו הנחיות ארוכות ומפורטות יותר שנזקקו פחות עידון, בעוד מורים לא-מאומנים השתמשו בהנחיות קצרות יותר ונזקקו ליותר איטרציות לאחר מכן, ובכל זאת דירוגי מומחים מעוורים של החומרים שנוצרו היו שווים ([[appel-genai-teacher-lesson-preparation-experiment-2026|Appel et al., 2026]]). אומנות ההנחיה כאן קנתה פחות סבבי תיקון, לא טיוטה ראשונה חזקה יותר.
 
 - **סטודנטים מזהים יישור כוונה כקשיים, לא את התחביר.** בסקר של 234 סטודנטים סיניים באוניברסיטה, [[lei-fan-genai-prompting-strategies-2026|Fan ו‑Liu (2026)]] מצאו שעידון לאחר פלט גרוע היה היכולת הזוכה לתמיכה הרבה ביותר (72.2%) בעוד קביעת אילוצי פלט הייתה הפחותה (66.2%, עם 22.2% אדישים). העדפות אסטרטגיה בקושי זזו בין מטלת מחקר לבריף יצירתי: מתוך ארבעה זוגות מותאמים רק מפרט פורמט הפלט נבדל לאחר תיקון (0.26 נקודות, dz = 0.233, p מתוקן-BH = .002). תבנית קבועה של תפקיד–משימה–פורמט משכה את התמיכה החלשה ביותר מבין כל אסטרטגיה כללית, 59.4%. בקרב 12.8% שהשיבו לשאלה פתוחה, יישור כוונת ההנחיה הופיע ב‑40.0% מההערות, והוספת פרטים לא תיקנה באופן מהימן חילופי דברים תקועים. הכול [[self-report-measures|דיווח עצמי]] משאלון אחד.
+- **ההיגיון תלוי במידת הגיבוש של המטרה.** הסקירה של Ali, Muneeb ו-Wong (2026) של 108 מחקרים מסווגת 30 היגיונות הנחיה לשלוש משפחות תפקודיות — zero-shot כאבני בניין, few-shot כפיגום אופציונלי, שרשרת-מחשבה כתכנית אב — וטוענת שמטרות גמישות דורשות איטרציה בסגנון שותף ואילו מטרות מוגדרות דורשות הנחיה בסגנון כלי ([[ali-grip-goal-responsive-prompting-2026|GRIP]]). הוראה של השיטות בלי ההתאמה הזו מותירה לומדים שאינם מסוגלים לבחור ביניהן.
 
 ## תפיסות מוטעות נפוצות
 

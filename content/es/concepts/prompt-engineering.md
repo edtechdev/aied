@@ -1,7 +1,7 @@
 ---
 title: Ingeniería de prompts
 created: "2026-09-25T03:54:13-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-11-28T13:40:00-05:00"
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer]
 type: concept
 foundations: [ai-literacy]
@@ -12,7 +12,7 @@ level: [higher ed]
 confidence: high
 connected_resources: [eduprompts, matt-pocock-skills, pedagogical-promptbook, writing-rhetoric-studies-in-the-loop, elearning-prompt-library]
 translation_of: concepts/prompt-engineering
-source_updated: "2026-11-23T13:10:00-05:00"
+source_updated: "2026-11-28T13:25:00-05:00"
 translation_note: "Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -33,7 +33,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, vibe-coding, guardrails, scaffolding, ai-literacy, agentic-ai, metacognition, curriculum-design, cognitive-offloading, writing-education, k-12, generative-ai, learning-design, cs-education, higher-ed, ai-technologies]
-connected_articles: [li-who-benefits-llms-prompt-engineering-equity-2026, lei-fan-genai-prompting-strategies-2026, wang-teacher-student-centered-agents-physics-2026, gpt-item-generation-l2-listening-2026, llm-interaction-depth-task-quality-recall-2026, ye-arpg-real-time-coaching-llm-prompting-2026, dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026, prompt-privilege-equitable-ai-access-2026, principal-trait-analysis-human-ai-skills-2026, llms-text-linguistics-teaching-2026, idea-framework-metacognitive-genai-2026, lin-llm-interactive-lesson-generation, aaai2026-prompting-literacy-k12, ase-26-agentic-software-engineering-curriculum, choi-anchor-aes-prompting-2025, guided-llm-scaffolding-independent-learning, learning-to-prompt-adaptive-tutoring, misiejuk-cognitive-offloading-prompting-2026, tracing-genai-literacy-interaction-patterns, unesco-ai-guidelines-chemical-education-2026, isaza-chatgpt-engineering-prompting-2026, student-ai-conversations-cognitive-engagement-2026, yasar-llms-iterative-pedagogical-design-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, miles-prompt-literacy-human-centered-genai-framework-2026, teacher-ai-literacy-prompt-feedback-quality-2026, llm-feedback-focus-adaptivity-student-writing-2026, middle-school-genai-steam-interactions-2026, ecd-prompts-automated-essay-scoring-2026, fang-human-ai-collaboration-patterns-instructional-design-2026, han-prompt-literacy-ai-dependence-design-2026, gold-genai-curriculum-design-preservice-2026, kumar-picprompt-game-prompt-engineering-k12-2026]
+connected_articles: [ali-grip-goal-responsive-prompting-2026, li-who-benefits-llms-prompt-engineering-equity-2026, lei-fan-genai-prompting-strategies-2026, wang-teacher-student-centered-agents-physics-2026, gpt-item-generation-l2-listening-2026, llm-interaction-depth-task-quality-recall-2026, ye-arpg-real-time-coaching-llm-prompting-2026, dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026, prompt-privilege-equitable-ai-access-2026, principal-trait-analysis-human-ai-skills-2026, llms-text-linguistics-teaching-2026, idea-framework-metacognitive-genai-2026, lin-llm-interactive-lesson-generation, aaai2026-prompting-literacy-k12, ase-26-agentic-software-engineering-curriculum, choi-anchor-aes-prompting-2025, guided-llm-scaffolding-independent-learning, learning-to-prompt-adaptive-tutoring, misiejuk-cognitive-offloading-prompting-2026, tracing-genai-literacy-interaction-patterns, unesco-ai-guidelines-chemical-education-2026, isaza-chatgpt-engineering-prompting-2026, student-ai-conversations-cognitive-engagement-2026, yasar-llms-iterative-pedagogical-design-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, miles-prompt-literacy-human-centered-genai-framework-2026, teacher-ai-literacy-prompt-feedback-quality-2026, llm-feedback-focus-adaptivity-student-writing-2026, middle-school-genai-steam-interactions-2026, ecd-prompts-automated-essay-scoring-2026, fang-human-ai-collaboration-patterns-instructional-design-2026, han-prompt-literacy-ai-dependence-design-2026, gold-genai-curriculum-design-preservice-2026, kumar-picprompt-game-prompt-engineering-k12-2026]
 ---
 
 *Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa.*
@@ -103,6 +103,7 @@ La ingeniería de prompts se conecta con el [[scaffolding|andamiaje]]: los promp
 - **Mejores prompts redujeron la iteración sin elevar la calidad del resultado.** El profesorado que recibió formación en IA antes de un experimento de preparación de clases escribió prompts más largos y detallados que necesitaron menos refinamiento, mientras que el profesorado sin formación usó prompts más cortos y requirió más iteraciones posteriores, y aun así las valoraciones de expertos a ciegas sobre los materiales resultantes fueron iguales ([[appel-genai-teacher-lesson-preparation-experiment-2026|Appel et al., 2026]]). El oficio del prompt compró aquí menos rondas de corrección, no un primer borrador más sólido.
 
 - **El estudiantado señala la alineación de la intención como la dificultad, no la sintaxis.** Al encuestar a 234 estudiantes universitarios chinos, [[lei-fan-genai-prompting-strategies-2026|Fan y Liu (2026)]] encontraron que refinar tras una salida deficiente era la capacidad más respaldada (72,2%) mientras que fijar restricciones a la salida era la menos respaldada (66,2%, con un 22,2% neutral). Las preferencias de estrategia apenas se movieron entre una tarea de investigación y un encargo creativo: de cuatro pares emparejados solo la especificación del formato de salida difirió tras la corrección (0,26 puntos, dz = 0,233, p ajustada por BH = 0,002). Una plantilla fija de rol, tarea y formato obtuvo el apoyo más débil de cualquier estrategia general, con un 59,4%. Entre el 12,8% que respondió a una pregunta abierta, la alineación de la intención apareció en el 40,0% de los comentarios, y añadir más detalle no arreglaba de forma fiable un intercambio atascado. Todo ello es [[self-report-measures|autoinforme]] de un único cuestionario.
+- **La lógica depende de lo definido que esté el objetivo.** La revisión de 108 estudios de Ali, Muneeb y Wong (2026) ordena 30 lógicas de prompting en tres familias funcionales —el prompting de cero disparos como bloque de construcción, el de pocos disparos como andamiaje opcional y el de cadena de pensamiento como plano— y sostiene que los objetivos flexibles exigen una iteración al estilo de un socio, mientras que los objetivos especificados exigen un prompt al estilo de una herramienta ([[ali-grip-goal-responsive-prompting-2026|GRIP]]). Enseñar los métodos sin esa correspondencia deja al estudiantado incapaz de elegir entre ellos.
 
 ## Concepciones erróneas
 

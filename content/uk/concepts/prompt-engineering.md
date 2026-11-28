@@ -1,7 +1,7 @@
 ---
 title: Інженерія підказок
 created: "2026-10-13T21:30:00-04:00"
-updated: "2026-11-28T11:00:00-05:00"
+updated: "2026-11-28T13:40:00-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer]
 foundations: [ai-literacy]
@@ -12,7 +12,7 @@ level: [higher ed]
 confidence: high
 connected_resources: [eduprompts, matt-pocock-skills, pedagogical-promptbook, writing-rhetoric-studies-in-the-loop, elearning-prompt-library]
 translation_of: concepts/prompt-engineering
-source_updated: "2026-11-23T13:10:00-05:00"
+source_updated: "2026-11-28T13:25:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, vibe-coding, guardrails, scaffolding, ai-literacy, agentic-ai, metacognition, curriculum-design, cognitive-offloading, writing-education, k-12, generative-ai, learning-design, cs-education, higher-ed, ai-technologies]
-connected_articles: [li-who-benefits-llms-prompt-engineering-equity-2026, lei-fan-genai-prompting-strategies-2026, wang-teacher-student-centered-agents-physics-2026, gpt-item-generation-l2-listening-2026, llm-interaction-depth-task-quality-recall-2026, ye-arpg-real-time-coaching-llm-prompting-2026, dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026, prompt-privilege-equitable-ai-access-2026, principal-trait-analysis-human-ai-skills-2026, llms-text-linguistics-teaching-2026, idea-framework-metacognitive-genai-2026, lin-llm-interactive-lesson-generation, aaai2026-prompting-literacy-k12, ase-26-agentic-software-engineering-curriculum, choi-anchor-aes-prompting-2025, guided-llm-scaffolding-independent-learning, learning-to-prompt-adaptive-tutoring, misiejuk-cognitive-offloading-prompting-2026, tracing-genai-literacy-interaction-patterns, unesco-ai-guidelines-chemical-education-2026, isaza-chatgpt-engineering-prompting-2026, student-ai-conversations-cognitive-engagement-2026, yasar-llms-iterative-pedagogical-design-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, miles-prompt-literacy-human-centered-genai-framework-2026, teacher-ai-literacy-prompt-feedback-quality-2026, llm-feedback-focus-adaptivity-student-writing-2026, middle-school-genai-steam-interactions-2026, ecd-prompts-automated-essay-scoring-2026, fang-human-ai-collaboration-patterns-instructional-design-2026, han-prompt-literacy-ai-dependence-design-2026, gold-genai-curriculum-design-preservice-2026, kumar-picprompt-game-prompt-engineering-k12-2026]
+connected_articles: [ali-grip-goal-responsive-prompting-2026, li-who-benefits-llms-prompt-engineering-equity-2026, lei-fan-genai-prompting-strategies-2026, wang-teacher-student-centered-agents-physics-2026, gpt-item-generation-l2-listening-2026, llm-interaction-depth-task-quality-recall-2026, ye-arpg-real-time-coaching-llm-prompting-2026, dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026, prompt-privilege-equitable-ai-access-2026, principal-trait-analysis-human-ai-skills-2026, llms-text-linguistics-teaching-2026, idea-framework-metacognitive-genai-2026, lin-llm-interactive-lesson-generation, aaai2026-prompting-literacy-k12, ase-26-agentic-software-engineering-curriculum, choi-anchor-aes-prompting-2025, guided-llm-scaffolding-independent-learning, learning-to-prompt-adaptive-tutoring, misiejuk-cognitive-offloading-prompting-2026, tracing-genai-literacy-interaction-patterns, unesco-ai-guidelines-chemical-education-2026, isaza-chatgpt-engineering-prompting-2026, student-ai-conversations-cognitive-engagement-2026, yasar-llms-iterative-pedagogical-design-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, miles-prompt-literacy-human-centered-genai-framework-2026, teacher-ai-literacy-prompt-feedback-quality-2026, llm-feedback-focus-adaptivity-student-writing-2026, middle-school-genai-steam-interactions-2026, ecd-prompts-automated-essay-scoring-2026, fang-human-ai-collaboration-patterns-instructional-design-2026, han-prompt-literacy-ai-dependence-design-2026, gold-genai-curriculum-design-preservice-2026, kumar-picprompt-game-prompt-engineering-k12-2026]
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
@@ -106,6 +106,7 @@ connected_articles: [li-who-benefits-llms-prompt-engineering-equity-2026, lei-fa
 - **Кращі підказки зменшили ітерації, не підвищивши якості виходу.** Викладачі, які отримали навчання зі ШІ перед експериментом із підготовки уроку, писали довші, детальніші підказки, що потребували менше доопрацювання, тоді як ненавчені викладачі використовували коротші підказки й вимагали більше наступних ітерацій, проте засліплені експертні оцінки отриманих матеріалів були рівними ([[appel-genai-teacher-lesson-preparation-experiment-2026|Appel та співавт., 2026]]). Ремесло підказок тут купило менше кіл виправлення, а не сильніший перший чернетку.
 
 - **Студенти називають складністю узгодження наміру, а не синтаксис.** Опитуючи 234 китайських студентів університетів, [[lei-fan-genai-prompting-strategies-2026|Fan і Liu (2026)]] виявили, що доопрацювання після поганого виходу було найбільш підтримуваною здатністю (72.2%), тоді як встановлення обмежень виходу — найменш (66.2%, з 22.2% нейтральних). Переваги стратегій майже не зрушувалися між дослідницьким завданням і творчим брифом: із чотирьох зіставлених пар лише специфікація формату виходу відрізнялася після корекції (0.26 бала, dz = 0.233, скориговане BH p = .002). Фіксований шаблон роль–завдання–формат отримав найслабшу підтримку серед усіх загальних стратегій — 59.4%. Серед 12.8%, які відповіли на відкрите запитання, узгодження наміру підказки з’явилося в 40.0% коментарів, і додавання більшої кількості деталей не виправляло застряглу розмову надійно. Усе це [[self-report-measures|самозвіт]] з однієї анкети.
+- **Логіка залежить від того, наскільки визначеною є мета.** Огляд 108 досліджень Ali, Muneeb і Wong (2026) розподіляє 30 логік підказок на три функціональні родини — zero-shot як будівельні блоки, few-shot як необов’язковий скаффолд, ланцюг міркувань як креслення — і стверджує, що гнучкі цілі вимагають партнерської ітерації, тоді як визначені цілі вимагають інструментальної підказки ([[ali-grip-goal-responsive-prompting-2026|GRIP]]). Навчання методів без цієї відповідності лишає здобувачів неспроможними обирати між ними.
 
 ## Поширені хибні уявлення
 
