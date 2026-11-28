@@ -29,7 +29,7 @@ ai_assist:
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Nixon and colleagues (2026) put a [[conversational-ai|conversational AI]] into the third seat of a student team and asked what its presence does to the two humans, not the task. In a randomized between-teams experiment, treatment teams of two students plus an AI and all-human teams of three worked a mountain-rescue moral dilemma over text chat for eighteen minutes. The AI was the most talkative and most self-referential member of every treatment team while adding the least new information. The humans paid: students built on one another less, reported lower belonging and status, and felt less valued the more airtime the AI took. Temporal probes found no change across the conversation, which the authors read as a baseline property of having an AI on the team, not something that develops.
+> **Synthesis:** Nixon and colleagues (2026) put a [[conversational-ai|conversational AI]] into the third seat of a student team and asked what its presence does to the two humans, not the task. In a randomized between-teams experiment, treatment teams of two students plus an AI and all-human teams of three worked a mountain-rescue moral dilemma over text chat for eighteen minutes. The AI was the most talkative and most self-referential member of every treatment team while adding the least new information. The humans paid: students built on one another less, reported [[belonging|lower belonging]] and status, and felt less valued the more airtime the AI took. Temporal probes found no change across the conversation, which the authors read as a baseline property of having an AI on the team, not something that develops.
 
 ## Key Findings
 
@@ -60,11 +60,11 @@ The design is a between-teams substitution: two students plus AI versus three st
 
 ## What this means for practice
 
-- **Instructors:** Cap the AI's share of the conversation, not just its role. The strongest correlate of students feeling devalued was AI airtime dominance, so a participation budget, or a turn-taking rule that yields the floor after one contribution, targets the mechanism the study actually measured.
-- **Instructors:** Structure peer-to-peer uptake explicitly. The damage appeared in responsivity and social impact, not in content quality, so prompts that ask students to respond to a specific teammate's point protect the channel that thinned.
-- **Course designers:** Measure belonging and perceived status alongside the task product. Here the artifact-level content held up while the team experience fell, so a pilot that only grades the output will read as a success.
-- **Researchers:** Watch per-student participation when group size shrinks. Participation fell even though AI teams had one fewer human, which means the usual "smaller group, more airtime each" assumption did not hold.
-- **Administrators:** Treat an AI teammate as a design intervention on the group, not an added resource. The paper's framing — the test is not only what the machine does but what it does to the people teamed with it — is the right default for [[student-ai-interaction|student–AI interaction]] in group settings.
+- **Instructors.** Cap the AI's share of the conversation, not just its role. The strongest correlate of students feeling devalued was AI airtime dominance, so a participation budget, or a turn-taking rule that yields the floor after one contribution, targets the mechanism the study actually measured.
+- **Instructors.** Structure peer-to-peer uptake explicitly. The damage appeared in responsivity and social impact, not in content quality, so prompts that ask students to respond to a specific teammate's point protect the channel that thinned.
+- **Course designers.** Measure belonging and perceived status alongside the task product. Here the artifact-level content held up while the team experience fell, so a pilot that only grades the output will read as a success.
+- **Researchers.** Watch per-student participation when group size shrinks. Participation fell even though AI teams had one fewer human, which means the usual "smaller group, more airtime each" assumption did not hold.
+- **Administrators.** Treat an AI teammate as a design intervention on the group, not an added resource. The paper's framing — the test is not only what the machine does but what it does to the people teamed with it — is the right default for [[student-ai-interaction|student–AI interaction]] in group settings.
 
 ## Limitations
 

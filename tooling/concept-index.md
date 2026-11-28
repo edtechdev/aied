@@ -3,7 +3,7 @@
 Canonical reference for inline `[[slug]]` linking. Generated from
 `concepts.registry.yaml` — **edit the registry, never this file**.
 
-**Total concepts:** 250
+**Total concepts:** 254
 
 ## Foundations of AI in education
 
@@ -86,6 +86,7 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 - **`icap-framework`** — ICAP Framework — phrases: icap; ICAP framework; interactive-constructive-active-passive
 - **`learning-theories`** — Learning Theories — phrases: learning science; learning theories; learning theory; theories of learning
 - **`metacognition`** — Metacognition — phrases: meta-cognition; meta-cognitive; metacognition; metacognitive; self-monitoring
+- **`mindset`** — Mindset — phrases: fixed mindset; growth mindset; implicit theories of intelligence; mindset
 - **`motivation`** — Motivation — phrases: achievement goal; achievement goals; extrinsic motivation; goal orientation; goal orientations; intrinsic motivation; learner motivation; motivation; motivational; student motivation
 - **`prior-knowledge`** — Prior Knowledge — phrases: activate prior knowledge; activation of prior knowledge; prior knowledge; prior knowledge activation; prior knowledge state; prior-knowledge
 - **`reflection`** — Reflection — phrases: journaling; learning journal; learning journals; reflection; reflection quality; reflective discourse; reflective journal; reflective journals; reflective practice; reflective prompts; reflective writing; reflections; self-reflection; written reflections
@@ -97,12 +98,15 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 - **`self-regulated-learning`** — Self-Regulated Learning — phrases: self regulated; self regulated learning; self-regulated learning; self-regulation; SRL; strategic regulation
 - **`situated-learning`** — Situated Learning — phrases: authentic context learning; situated; situated cognition; situated learning
 - **`sociocultural-learning`** — Sociocultural Learning — phrases: apprenticeship; community of practice; cultural-historical activity theory; mediated learning; mediation; more knowledgeable other; socio-cultural; sociocultural; sociocultural learning; sociocultural theory; Vygotsky; zone of proximal development; zpd
+- **`theory-of-planned-behavior`** — Theory of Planned Behavior — phrases: perceived behavioral control; subjective norm; TPB; theory of planned behaviour
 - **`tpack`** — Technological Pedagogical Content Knowledge (TPACK) — phrases: technological pedagogical content knowledge
 - **`transfer-of-learning`** — Transfer of Learning — phrases: far transfer; knowledge transfer; learning transfer; transfer; transfer of learning
+- **`worked-examples`** — Worked Examples — phrases: completion problems; example-problem pairs; faded worked examples; worked example effect; worked examples
 
 ### Learner engagement and experience
 
 - **`anxiety-and-stress`** — Anxiety and Stress — phrases: AI anxiety; AI stress; AI-induced anxiety; academic stress; anxiety; learner anxiety; productive AI anxiety; remote proctoring anxiety; stress; student anxiety; surveillance stress; test anxiety
+- **`belonging`** — Belonging — phrases: belonging; belongingness; sense of belonging; school belonging; student belonging
 - **`creativity`** — Creativity — phrases: creative; creative skills; creative thinking; creativity; divergent thinking
 - **`empathy`** — Empathy — phrases: ai empathy; empathy; empathy measurement; empathy training; empathic ai; teaching empathy
 - **`help-seeking`** — Help-Seeking — phrases: help avoidance; help seeking; help seeking behavior; help seeking behaviour; help-seeking; hint seeking
@@ -169,7 +173,7 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 - **`open-education`** — Open Education — phrases: oer; oers; oep; open content; open courseware; open education; open educational practices; open educational resources; open pedagogy; open textbook; open textbooks
 - **`open-source`** — Open Source — phrases: open models; open source; open weights; open-source; OSS
 - **`samr-model`** — SAMR Model — phrases: SAMR; SAMR framework; SAMR model; Substitution Augmentation Modification Redefinition
-- **`technology-acceptance-model`** — Technology Adoption Models — phrases: TAM; adoption model; diffusion of innovation; perceived ease of use; perceived usefulness; technology acceptance; technology acceptance model; technology adoption; technology adoption model; technology organisation environment; technology organization environment; theory of planned behavior; theory of planned behaviour; utaut
+- **`technology-acceptance-model`** — Technology Adoption Models — phrases: TAM; adoption model; diffusion of innovation; perceived ease of use; perceived usefulness; technology acceptance; technology acceptance model; technology adoption; technology adoption model; technology organisation environment; technology organization environment; utaut
 
 ## AI in the disciplines
 
@@ -347,7 +351,7 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 - **`guardrails`** — Guardrails — phrases: AI guardrails; content guardrails; guardrailed tutor; guardrails; hint-not-answer; pedagogical guardrails; safety guardrails
 - **`hallucination-risk`** — Hallucination Risk — phrases: AI hallucination; hallucination; hallucination risk; hallucinations; LLM hallucination
 - **`legal-issues-and-risks`** — Legal Issues and Risks — phrases: legal risk; legal risks; legal issues; legal challenge; legal exposure; lawsuit; lawsuits; litigation; due process; natural justice; procedural fairness; wrongful accusation; false accusation; falsely accused; defamation
-- **`pedagogical-safety`** — Pedagogical Safety — phrases: AI safety in education; pedagogical safety; safe tutoring; safety in tutoring
+- **`pedagogical-safety`** — Pedagogical and Psychological Safety — phrases: AI safety in education; pedagogical safety; psychological safety; psychological safety in learning; safe tutoring; safety in tutoring; team psychological safety
 - **`privacy`** — Privacy — phrases: data privacy; data protection; privacy; student privacy
 - **`sustainability`** — Sustainability — phrases: education for sustainable development; green skills; SDGs; sustainability; sustainable development; sustainable development goals
 - **`trust`** — Trust — phrases: trust; trust in AI; trustworthiness

@@ -1,7 +1,7 @@
 ---
 title: Psychology Education
 created: "2026-11-17T06:03:44-05:00"
-updated: "2026-11-24T18:20:00-05:00"
+updated: "2026-11-28T16:10:00-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [student-ai-interaction]
@@ -77,6 +77,8 @@ Every one of those studies is about students who happen to be psychology student
 AI-in-education research runs on a small set of psychological theories that were built long before it. Naming them matters, because each predicts something different about whether a tool helps.
 
 [[cognitive-offloading|Cognitive offloading]] says a tool that removes effort removes the learning with it. [[productive-failure|Productive failure]] says the struggle before the answer is where the instruction happens. [[scaffolding|Scaffolding]] says help has to be scheduled and withdrawn, not simply provided. A study can cite all three and still design a tool that satisfies none of them, which is why the theory belongs in the methods section rather than the introduction.
+
+Three more bring the person and the group into view. [[mindset|Mindset]] asks whether ability is treated as fixed, [[belonging|belonging]] asks whether the student counts as a member, and [[theory-of-planned-behavior|the theory of planned behavior]] asks whether a stated intention becomes action. Each explains a different failure — a student who gives up, one who withdraws, one who says the right thing and does otherwise — and none is a property of the tool.
 
 The frames that recur most here are individual-cognition ones: [[self-regulated-learning|self-regulated learning]] and [[metacognition]], self-efficacy, [[self-determination-theory|self-determination theory]] for motivation, and [[feedback]] through its [[feedback-literacy|literacy]] variant. The studies in the section above are typical of the pattern: each takes a construct from this family, measures it as the mechanism, and reports which way the path runs. Akkurt is the exception, and the more interesting one: a [[situated-learning|situated]] design in which a trainee rehearses a practice rather than acquiring a proposition.
 

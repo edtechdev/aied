@@ -42,7 +42,7 @@ verified: [citation, numbers]
 
 Searches ran in PubMed, Scopus, Web of Science, SpringerLink, ScienceDirect, Google Scholar, Wiley Online Library and IEEE Xplore for English-language empirical studies from January 2010 to May 2026. Eligible studies involved healthcare professional learners, used an AI-based educational tool for teaching, simulation, feedback, communication training, reflection or assessment, and reported at least one affective-domain outcome. The protocol was registered with PROSPERO (CRD420261401425) and reporting followed PRISMA 2020. Quality was appraised with JBI critical appraisal tools, with CASP as a supplementary aid for qualitative and mixed-methods work.
 
-The included studies range from small feasibility evaluations to cohort studies of around a hundred learners. Typical tools are ChatGPT-based simulated patients with automated feedback, LLM virtual patients with voice, and OSCE-style AI assessment of history taking. Reported effects are mostly student-reported: high usability, psychological safety, motivation, and increased comfort with history taking. One study of 24 students generating 93 survey responses reported a 14.6% increase in comfort with history taking; another with 106 students found 69% felt a virtual patient increased their confidence.
+The included studies range from small feasibility evaluations to cohort studies of around a hundred learners. Typical tools are ChatGPT-based simulated patients with automated feedback, LLM virtual patients with voice, and OSCE-style AI assessment of history taking. Reported effects are mostly student-reported: high usability, [[pedagogical-safety|psychological safety]], motivation, and increased comfort with history taking. One study of 24 students generating 93 survey responses reported a 14.6% increase in comfort with history taking; another with 106 students found 69% felt a virtual patient increased their confidence.
 
 ## Why the outcome gap matters
 
@@ -54,10 +54,10 @@ The concern about emotional realism cuts in the same direction. If a simulated p
 
 ## What this means for practice
 
-- **Use AI where the evidence is strongest:** repeated rehearsal, immediate structured feedback, and low-stakes practice before real or standardized patients.
-- **Do not report self-efficacy as empathy.** If the outcome is affective, measure it with observation, standardized patients or patient ratings, not only a confidence scale.
-- **Keep a human in the loop for the relational parts.** The review's conclusion is complementarity, not substitution, and the studies it cites give no basis for replacing facilitated debriefing.
-- **Design for transfer.** Voice, avatar and scenario realism are the levers the primary studies identify, and none of them has been tested against downstream clinical behavior.
+- **Instructional designers.** Use AI where the evidence is strongest: repeated rehearsal, immediate structured feedback, and low-stakes practice before real or standardized patients.
+- **Researchers.** Do not report self-efficacy as empathy. If the outcome is affective, measure it with observation, standardized patients or patient ratings, not only a confidence scale.
+- **Instructional designers.** Keep a human in the loop for the relational parts. The review's conclusion is complementarity, not substitution, and the studies it cites give no basis for replacing facilitated debriefing.
+- **Instructional designers.** Design for transfer. Voice, avatar and scenario realism are the levers the primary studies identify, and none of them has been tested against downstream clinical behavior.
 
 ## Limitations
 

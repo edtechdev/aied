@@ -22,7 +22,7 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** A survey of 455 final-year [[higher-ed|undergraduates]] in Jakarta finds that [[ai-literacy|AI literacy]] travels to employment prospects by a specific route: it raises [[career-development-and-readiness|career adaptability]], and adaptability in turn is what students read as employability. The direct path is strong on its own, but the mediation result is the paper's argument — technical fluency matters because it strengthens the capacity to adapt, not as a credential in itself. The expected moderator, growth mindset, did nothing: it neither strengthened nor weakened any path.
+> **Synthesis:** A survey of 455 final-year [[higher-ed|undergraduates]] in Jakarta finds that [[ai-literacy|AI literacy]] travels to employment prospects by a specific route: it raises [[career-development-and-readiness|career adaptability]], and adaptability in turn is what students read as employability. The direct path is strong on its own, but the mediation result is the paper's argument — technical fluency matters because it strengthens the capacity to adapt, not as a credential in itself. The expected moderator, [[mindset|growth mindset]], did nothing: it neither strengthened nor weakened any path.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: Student Support and Success
 created: "2026-10-01T20:31:35-04:00"
-updated: "2026-11-19T10:16:37-05:00"
+updated: "2026-11-28T16:10:00-05:00"
 type: concept
 foundations: [ai-education, human-ai-collaboration]
 pedagogy: [help-seeking, student-experience, student-engagement]
@@ -92,13 +92,15 @@ Durability in this literature is an organizational property, not a technical one
 
 ## Connections to related concepts
 
-Student support connects to [[student-experience|student experience]] as the student-facing counterpart — the same technologies seen from the student's side rather than the institution's — and to [[help-seeking|help-seeking]] for the mechanism by which students who need support actually obtain it; outreach and course-specific assistants are both attempts to lower the cost of asking. [[learning-analytics|Learning analytics]] owns the prediction that feeds allocation, [[student-modeling|student modeling]] and [[knowledge-tracing|knowledge tracing]] the models underneath it, and [[recommender-systems-and-learning-paths|recommender systems and learning paths]] the recommendation layer. It connects to [[well-being|well-being]] through campus mental-health and prevention systems, to [[career-development-and-readiness|career development and readiness]] as the outcome that follows completion, to [[equity-in-ai-education|equity]] and [[privacy|privacy]] through the risks of acting on scores, and to [[administrator|administrator]], [[stakeholders|stakeholders]], and [[change-management|change management]] as the roles and processes that decide whether any of it is sustained. [[learning-gains|Learning gains]] is the adjacent measurement node: its outcomes are administrative rather than instructional, and the two do not move together.
+Student support connects to [[student-experience|student experience]] as the student-facing counterpart — the same technologies seen from the student's side rather than the institution's — and to [[help-seeking|help-seeking]] for the mechanism by which students who need support actually obtain it; outreach and course-specific assistants are both attempts to lower the cost of asking. [[learning-analytics|Learning analytics]] owns the prediction that feeds allocation, [[student-modeling|student modeling]] and [[knowledge-tracing|knowledge tracing]] the models underneath it, and [[recommender-systems-and-learning-paths|recommender systems and learning paths]] the recommendation layer. It connects to [[well-being|well-being]] through campus mental-health and prevention systems, to [[career-development-and-readiness|career development and readiness]] as the outcome that follows completion, to [[equity-in-ai-education|equity]] and [[privacy|privacy]] through the risks of acting on scores, and to [[administrator|administrator]], [[stakeholders|stakeholders]], and [[change-management|change management]] as the roles and processes that decide whether any of it is sustained. It also connects to [[belonging|belonging]], the outcome most support work is trying to produce, and to [[pedagogical-safety|psychological safety]] as the condition under which students admit they need help in the first place.
+
+ [[learning-gains|Learning gains]] is the adjacent measurement node: its outcomes are administrative rather than instructional, and the two do not move together.
 
 ## Common Misconceptions
 
 **"Predicting which students will struggle is the intervention."** Prediction is the input to support and is not support. The evidence separates them deliberately. An early-warning dashboard that ends in a score has added measurement without adding help.
 
-**"A retention programme that raised persistence proves the AI worked."** It proves the program did, and the AI layer must be evaluated separately from the outreach it triggers. A four-year randomized study of CSUNny, a non-generative text-message chatbot at California State University, Northridge, followed **two undergraduate cohorts (N = 8,708)** through **eight semesters** with **annual opt-out rates never exceeding 4%** — a strong receptivity result about *messaging*, and not evidence that a generative or predictive system would achieve the same.
+**"A retention program that raised persistence proves the AI worked."** It proves the program did, and the AI layer must be evaluated separately from the outreach it triggers. The CSUNny trial shows the limit directly: an opt-out rate below 4% across eight semesters is a result about *messaging*, not evidence that a generative or predictive system would achieve the same.
 
 **"The outcome ladder collapses: engagement is retention."** Each rung measures something different — opting in, responding, persisting, completing — and a program can move the lower rungs while leaving the upper ones flat. Reporting the responsive share as a success commits precisely that substitution.
 

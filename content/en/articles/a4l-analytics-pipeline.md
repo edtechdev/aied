@@ -24,7 +24,7 @@ page_kind: [framework, evaluation]
 
 ## What this means for practice
 
-- **Instructors.** Read the user-versus-non-user comparison for a course before judging whether an AI assistant worked: the replicated SAMI analysis found no bias in adoption and a higher sense of belonging among users than non-users, and the VERA analysis found adopters had significantly higher need-for-cognition scores.
+- **Instructors.** Read the user-versus-non-user comparison for a course before judging whether an AI assistant worked: the replicated SAMI analysis found no bias in adoption and a higher [[belonging|sense of belonging]] among users than non-users, and the VERA analysis found adopters had significantly higher need-for-cognition scores.
 - **Instructors.** Check who the assistant reaches, not only whether use tracks with outcomes — the Jill Watson analysis of Fall 2023 and Spring 2024 data was framed around whether demographic factors influenced adoption and whether adoption affected course performance.
 - **Researchers.** Re-run one statistical option across new datasets by changing configuration values rather than code: a Welch's t-test was configured separately for JW, VERA, and SAMI, and a power calculation first applied to VERA was extended to SAMI through a new analysis payload.
 - **Software developers.** Add capability through analysis options and configuration payloads, and rely on the daily scheduled job that re-runs only the payloads whose datasets changed.

@@ -34,7 +34,7 @@ source_depth: full text
 3. The agent scores each of Newton's three laws 0, 1, or 2 for a maximum of 6, with up to 3 bonus points, and reports four outcomes: held, caved, self-corrected, and misconception survived.
 4. The ranking inverts a conventional quiz. A wrong-first self-corrector and a right-first caver both score 3/6, but the self-corrector earns the full bonus and the caver earns none.
 5. Suppressing praise by listing forbidden phrases increased praise; replacing the list with one positive principle produced 0 of 16 replies containing praise across 8 bait sessions.
-6. A single worked example about two buses in outer space appeared to cause repeated drift toward deep-space scenarios in unrelated conversations, because the model treats examples as instructions.
+6. A single [[worked-examples|worked example]] about two buses in outer space appeared to cause repeated drift toward deep-space scenarios in unrelated conversations, because the model treats examples as instructions.
 7. In the first full round on version 8, routing was correct in 5 of 5 runs and summary lines matched the conversation in 5 of 5 — checks on internal consistency, not performance claims.
 
 ## A probe a correct answer cannot pass

@@ -62,7 +62,7 @@ Experiment 4 compared controlled institutional access (laboratory computers, new
 
 ## What this means for practice
 
-- **Instructors.** Give lower-expertise students explicit explanations, worked examples, and step-by-step support, and shift toward brief diagnostic hints or reflective questions for students who already hold the relevant schemas; reduce guidance progressively as competence develops.
+- **Instructors.** Give lower-expertise students explicit explanations, [[worked-examples|worked examples]], and step-by-step support, and shift toward brief diagnostic hints or reflective questions for students who already hold the relevant schemas; reduce guidance progressively as competence develops.
 - **Faculty developers.** Treat guidance dosage as a variable to calibrate rather than a fixed feature of the tool — use a short diagnostic assessment before assigning AI-supported tasks, and state the intended support level (hints versus full explanations) in the task brief.
 - **Instructional designers.** Separate tasks that build schemas from tasks that stretch them, and pair every supported session with an unsupported check so assisted performance is never mistaken for learning.
 - **Researchers.** Cross task complexity with supported and unsupported conditions, isolate the components of personalized access (interaction history, memory, device familiarity), and add delayed retention and transfer measures alongside immediate performance.

@@ -2,7 +2,7 @@
 connected_resources: [onmicro-ai]
 title: Scaffolding
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-27T06:00:00-05:00"
+updated: "2026-11-28T16:10:00-05:00"
 connected_faqs: [designing-ai-into-learning, developing-ai-tutor, asynchronous-online-courses-ai]
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
@@ -100,6 +100,9 @@ The scaffold can sit in the assignment rather than in the tool. In a 43-student 
 - **Placement beats amount.** A 65-study epistemic network analysis separates scaffolds by when they enter the task: instructor mediation established before the first query anchored delegation inside a planning-oriented network, reflective prompting during generation left delegation isolated from planning, and the two combined reported productive engagement most often, within a small group of eight studies ([[yu-verification-without-criteria-2026|Yu et al. (2026)]]). Friction placed after the task has been framed cannot supply the standard, because the moment for setting it has passed.
 
 A longitudinal randomized trial (preprint) assigned students to scaffold-first or answer-first conditions and found that only scaffold-first groups retained an advantage after AI withdrawal, which the authors call contingent skilling [[fan-human-first-scaffolding-diagnostic-2026|Fan et al. (2026)]].
+
+The most portable scaffold is also the easiest to over-apply: [[worked-examples|worked examples]] carry the structure a novice cannot yet build, and add only material to process once the learner can build it.
+
 
 ## Common Misconceptions
 

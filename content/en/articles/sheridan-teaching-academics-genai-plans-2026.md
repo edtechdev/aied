@@ -1,6 +1,6 @@
 ---
 title: "From Automation to Engagement: Teaching Academics’ Future Plans for AI in Higher Education"
-created: "2026-11-18T05:30:00-05:00"
+created: "2026-11-18T05:23:03-05:00"
 updated: "2026-11-18T05:30:00-05:00"
 type: article
 evidence_context: educational
@@ -39,7 +39,7 @@ verified: [citation, numbers, links]
 
 ## What the study did
 
-The data come from an online Qualtrics questionnaire with five open-ended questions, each written to elicit one part of the Theory of Planned Behavior: Q1 on how GenAI might affect the future of academic teaching, Q2 on future plans, Q3 on infrastructure, resources, workload, and culture, Q4 on features that could assist teaching, and Q5 on the reservations of the resistant. Response counts differed: Q1 n = 431, Q2 n = 495, Q3 n = 472, Q4 n = 419, and Q5 n = 411.
+The data come from an online Qualtrics questionnaire with five open-ended questions, each written to elicit one part of the [[theory-of-planned-behavior|Theory of Planned Behavior]]: Q1 on how GenAI might affect the future of academic teaching, Q2 on future plans, Q3 on infrastructure, resources, workload, and culture, Q4 on features that could assist teaching, and Q5 on the reservations of the resistant. Response counts differed: Q1 n = 431, Q2 n = 495, Q3 n = 472, Q4 n = 419, and Q5 n = 411.
 
 Recruitment ran on two tracks: emails and newsletters to the authors' professional networks, which produced a snowball sample, and invitations through the Prolific platform. Eligibility required teaching in a college or university within the previous five years. The sample covered 20 disciplines and 24 countries, was 63% female, and leaned early career: 315 respondents (60%) reported five years or less of teaching experience. Five independent teaching academics reviewed the questions for face validity.
 

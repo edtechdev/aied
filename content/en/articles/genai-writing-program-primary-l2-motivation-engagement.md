@@ -15,7 +15,7 @@ sources: ['raw/papers/genai-writing-program-primary-l2-motivation-engagement.md'
 confidence: high
 ---
 
-> **Synthesis:** Lu and colleagues (2026) ran a nine-week GenAI-supported opinion-writing program with 301 Grade 5 and 6 students in Eastern China, randomly assigning eight intact classes to the program or to conventional instruction. The program raised students' ideal L2 writing self, academic buoyancy, and behavioral and emotional engagement, and improved language use — but it did not move growth mindset, cognitive or [[metacognition|metacognitive]] engagement, or organization, and the effects were small. The value of the study lies in that pattern: it shows which dimensions of young learners' writing development a GenAI program can shift, and it names the risks — [[cognitive-offloading|over-reliance]], shortcut-seeking, and diminished self-monitoring — that come with it.
+> **Synthesis:** Lu and colleagues (2026) ran a nine-week GenAI-supported opinion-writing program with 301 Grade 5 and 6 students in Eastern China, randomly assigning eight intact classes to the program or to conventional instruction. The program raised students' ideal L2 writing self, academic buoyancy, and behavioral and emotional engagement, and improved language use — but it did not move [[mindset|growth mindset]], cognitive or [[metacognition|metacognitive]] engagement, or organization, and the effects were small. The value of the study lies in that pattern: it shows which dimensions of young learners' writing development a GenAI program can shift, and it names the risks — [[cognitive-offloading|over-reliance]], shortcut-seeking, and diminished self-monitoring — that come with it.
 
 ## Overview
 

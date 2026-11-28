@@ -1,7 +1,7 @@
 ---
 title: Prior Knowledge
 created: "2026-08-22T01:20:00-04:00"
-updated: "2026-11-14T08:32:58-05:00"
+updated: "2026-11-28T16:10:00-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [constructivist, learning-theories, metacognition, prior-knowledge, scaffolding]
@@ -53,6 +53,7 @@ Generative AI has made prior knowledge a central design consideration rather tha
 - **Student modeling and memory.** AI systems increasingly model learners' prior-knowledge state and longitudinal memory (e.g., incorporating prior-knowledge state and forgetting curves into tutoring memory), enabling spaced repetition and adaptive review that build on what each learner already knows.([[nie-personavlm-long-term-personalization-2026|Nie et al., 2026]])
 - **A personalized-adaptation lever.** Because learners differ widely in prior knowledge, adaptation must be tuned to the individual — a core argument for [[personalized-learning|personalized learning]] and adaptive [[scaffolding|scaffolding]] that meet learners at their actual current state rather than a class-average assumption.
 - **Prior knowledge was the one learner characteristic that moderated adaptive support.** Learners who already knew the content gained more (g = .74, 95% CI [.42, 1.05]) than those who did not (g = .63 [.46, .80]), and both benefited, which fits adaptivity withdrawing redundant help rather than an expertise reversal ([[gao-adaptive-support-collaborative-learning-meta-2026|Gao et al., 2026]]).
+- **A framework that starts from the gap.** [[bridging-instructional-design-framework-math|A bridging instructional-design framework]] for mathematics treats the missing pedagogical criteria, not the missing tools, as the problem, and sequences digital resources against the prior knowledge each is meant to build on.
 
 ## Implications for designing AI in education
 

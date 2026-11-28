@@ -45,7 +45,7 @@ ethics: []
 
 ## Why Rogers instead of another TAM
 
-The authors' framing claim is about saturation, not novelty. Research on student generative AI adoption, they write, is largely built on TAM, UTAUT and the theory of planned behavior; DOI-based work on students amounts to three known studies. Those three disagree in instructive ways: compatibility and observability have shown relatively stable effects, while relative advantage, ease of use and trialability vary by study, which the authors attribute to national context, measurement choices and which technology was examined.
+The authors' framing claim is about saturation, not novelty. Research on student generative AI adoption, they write, is largely built on TAM, UTAUT and the [[theory-of-planned-behavior|theory of planned behavior]]; DOI-based work on students amounts to three known studies. Those three disagree in instructive ways: compatibility and observability have shown relatively stable effects, while relative advantage, ease of use and trialability vary by study, which the authors attribute to national context, measurement choices and which technology was examined.
 
 That disagreement is the opening. [[quantitative-research|PLS-SEM]] on a parsimonious five-predictor model asks whether Rogers' original attributes still carry information about [[generative-ai|GenAI]] adoption. The authors excluded moderators to test the core framework first, which also limits the design: personal innovativeness, prior experience and disciplinary background are named as the heterogeneity they did not model.
 
@@ -69,10 +69,10 @@ The paper also declines to look at consequences: whether intent predicts [[criti
 
 ## What this means for practice
 
-- **Instructors:** Make the advantage concrete and course-specific — name the task, the time saved, the quality difference — and stop designing around a first trial. Students have already experimented; spend contact time on judging output.
-- **Administrators:** Put resources into ease of use and skill support: prompt practice, output checking, judgment about when the tool is the wrong instrument. Simplicity and observability both moved intention, and both are teachable.
-- **Faculty developers:** Build visible peer demonstration into workshops. Observability was significant, which makes a colleague's working example a diffusion mechanism, not just a morale feature.
-- **Researchers:** Report effect sizes beside significance in DOI replications. Four significant paths with small effects is a different claim from four strong predictors.
+- **Instructors.** Make the advantage concrete and course-specific — name the task, the time saved, the quality difference — and stop designing around a first trial. Students have already experimented; spend contact time on judging output.
+- **Administrators.** Put resources into ease of use and skill support: prompt practice, output checking, judgment about when the tool is the wrong instrument. Simplicity and observability both moved intention, and both are teachable.
+- **Faculty developers.** Build visible peer demonstration into workshops. Observability was significant, which makes a colleague's working example a diffusion mechanism, not just a morale feature.
+- **Researchers.** Report effect sizes beside significance in DOI replications. Four significant paths with small effects is a different claim from four strong predictors.
 
 ## Limitations
 

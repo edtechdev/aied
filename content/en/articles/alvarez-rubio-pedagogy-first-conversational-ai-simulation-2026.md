@@ -48,7 +48,7 @@ That fourth is where transfer fails. A commitment is an utterance by which a spe
 
 The decisive move separates performing a function from answering for it. Answerability is a relation to those who may demand reasons, not a property of an utterance, and where nobody holds it the responsibility gap opens. Delegable functions pass execution or conveyance and let the teacher correct a failure. Partly delegable ones let the agent state what it cannot underwrite. Non-delegable ones are where performing the function and answering for it are the same act.
 
-Applied to preparation, that yields six verdicts. Diagnosing what a learner grasps and supplying what is missing is delegable, since collective instruction cannot adapt to individual [[prior-knowledge|prior knowledge]]. Orienting students to logistics is delegable conveyance. Stating objectives is only partly delegable. The fiction contract, the [[pedagogical-safety|psychological safety]] commitment, and the terms of [[summative-assessment|assessment]] are not delegable at all.
+Applied to preparation, that yields six verdicts. Diagnosing what a learner grasps and supplying what is missing is delegable, since collective instruction cannot adapt to individual [[prior-knowledge|prior knowledge]]. Orienting students to logistics is delegable conveyance. Stating objectives is only partly delegable. The fiction contract, the [[pedagogical-safety|psychological safety]]] commitment, and the terms of [[summative-assessment|assessment]] are not delegable at all.
 
 The test travels as three questions: what would pass to the agent; whether the teacher could correct a failure; and whether anyone could be asked to stand behind the agent's words. A function with no answer to the third is not a candidate.
 

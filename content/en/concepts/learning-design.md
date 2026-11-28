@@ -1,7 +1,7 @@
 ---
 title: Learning Design
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-23T11:40:00-05:00"
+updated: "2026-11-28T16:10:00-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role]
 pedagogy: [scaffolding]
@@ -82,6 +82,8 @@ A three-course MOOC series makes the designer's own workflow the object of instr
 ## How learning design determines learning gains
 
 Learning design is the lever that decides whether AI produces [[learning-gains|learning gains]] or merely AI-inflated performance. The evidence is consistent on this: **the same AI tool yields large gains or net harm depending on how the learning experience is designed around it.** [[instructional-guidance-genai-learning|Hou et al.]] showed that a five-step prompting framework grounded in learning theory significantly improved higher-order cognitive outcomes, while access to AI alone did not; [[genai-mindtool-generative-learning|mindtool]] and [[airis-cognitively-activated-ai-physics-2026|AIRIS]] frameworks preserve the learner's cognitive work so that durable gains (rather than task-efficiency) result. Design choices that protect [[learning-gains|learning gains]] — scaffolding that requires a student attempt, [[formative-assessment|formative assessment]] with unassisted outcome measures, and pedagogical structure that keeps the learner the agent — mirror the field's finding (see [[learning-gains|learning gains]]) that AI is a strong gain when it coaches and a harm when it answers. Conversely, poorly designed AI-integrated lessons fall prey to the [[cognitive-offloading|performance-learning gap]], where apparent success masks no learning.
+
+ Where an example sits relative to a student attempt is one of those choices: [[worked-examples|worked examples]] placed before an attempt supply structure, while the same examples offered as a running answer key remove the practice they were meant to prepare.
 
 ## Practical guidance for designers and developers
 

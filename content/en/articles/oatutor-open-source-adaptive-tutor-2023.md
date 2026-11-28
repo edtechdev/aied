@@ -21,7 +21,7 @@ Despite decades of validated tutoring principles, no adaptive tutoring system ha
 
 OATutor was iteratively developed over three years (from late 2019) with field trials in classrooms and feedback from students, teachers, and researchers. Its core architecture implements established ITS design principles:
 
-- **Hints & worked examples** — on-demand declarative help or full worked solutions, shown one at a time to reduce [[cognitive-offloading|cognitive load]].
+- **Hints & [[worked-examples|worked examples]]** — on-demand declarative help or full worked solutions, shown one at a time to reduce [[cognitive-offloading|cognitive load]].
 - **[[scaffolding|scaffolding]] / tutored [[problem-solving|problem solving]]** — problems broken into steps with sub-questions that communicate the underlying goal structure.
 - **Mastery estimation** — Bayesian Knowledge Tracing (BKT), a Hidden Markov Model that estimates cognitive mastery per skill, so the tutor withholds problems the student is not ready for and advances them when appropriate.
 - **Immediate feedback** — real-time correctness feedback upon answer submission.

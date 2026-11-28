@@ -1,7 +1,7 @@
 ---
 title: Motivation
 created: "2026-08-10T17:38:45-04:00"
-updated: "2026-11-19T13:45:26-05:00"
+updated: "2026-11-28T16:10:00-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [motivation, self-determination-theory, student-engagement]
@@ -76,7 +76,9 @@ Motivation also operates upstream of technology perception, not only alongside i
 
 **Motivational regulation is the thinnest construct in this literature.** Across 39 studies, [[pan-generative-ai-student-motivation-sdt-review-2026|Pan, Abuhassna and Jiang (2026)]] found autonomous motivation measured in 2 studies, with identified regulation and controlled motivation in 1 each, against 17 studies measuring basic psychological needs and 10 measuring engagement. The authors call that gap the review's central problem, because regulation asks why a student is motivated while need satisfaction asks only whether the setting supported them.
 
-## Connections to related concepts
+## Connections to related concepts**Two beliefs that sit between motivation and action.** [[mindset|Mindset]] research asks whether a student reads difficulty as information about the strategy or about themselves; the AI-era evidence here is mixed, with one survey finding a growth mindset buffering career threat and another finding no moderation at all. [[theory-of-planned-behavior|The theory of planned behavior]] adds the step motivation research often skips: a student can want the outcome and still not act, because intention also depends on what peers expect and on whether the action feels possible.
+
+
 
 Motivation is the parent construct of [[self-determination-theory|self-determination theory]], which specifies the psychological needs (autonomy, competence, relatedness) that sustain intrinsic motivation. It connects to [[student-experience|student experience]] as the experiential layer of motivated engagement, to [[student-engagement|student engagement]] as its measurable dimension, and to [[affective-computing|affective computing]] for the emotional mechanisms that shape motivation. Motivation also connects to [[cognitive-offloading|Over-Reliance]] (AI reducing [[desirable-difficulties|productive struggle]]), [[self-regulated-learning|self-regulated learning]] (motivated learners self-regulate), and [[teacher-role|teacher role]] (motivation applies to educators as well as students).
 

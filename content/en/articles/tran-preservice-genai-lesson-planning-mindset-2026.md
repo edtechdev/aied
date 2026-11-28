@@ -46,7 +46,7 @@ verified: [citation, numbers]
 
 Each participant completed the same task: build a lesson plan using any [[llm|large language model]] tool of their choice in 60 minutes under open-exam conditions. Screen capture turned every action into a timestamped event, and two independent coders classified 753 events using a scheme adapted from earlier process-mining research on multi-tool writing. Calibration over 20% of the recordings reached Cohen's kappa = 0.89 before the remaining data were coded.
 
-Group 1 received 120 minutes covering AI [[pedagogy]], [[ethics]], growth mindset and human-centered [[learning-design|instructional design]], grounded in TPACK and UNESCO's AI Competency Framework for Teachers. Group 2 received 120 minutes of tool practice: prompt crafting plus guided generation of lesson plans, videos, infographics, songs, rubrics and slides.
+Group 1 received 120 minutes covering AI [[pedagogy]], [[ethics]], [[mindset|growth mindset]] and human-centered [[learning-design|instructional design]], grounded in TPACK and UNESCO's AI Competency Framework for Teachers. Group 2 received 120 minutes of tool practice: prompt crafting plus guided generation of lesson plans, videos, infographics, songs, rubrics and slides.
 
 The contrast sits in the loops. Mindset-trained participants read the model's output, then revised the prompt or the content, then returned. Tools-only participants read, copied, pasted and edited inside the document. Secondary actions such as multimedia prompting (47.1% in Group 1, 82.4% in Group 2) appeared late in the former and without triggering further cycles in the latter.
 

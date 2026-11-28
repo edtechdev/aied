@@ -1,6 +1,6 @@
 ---
 title: "\"Can a Robot Really Care About Me?\" How Perceiving a Tutor as Human or AI Affects Computer Science Students' Attitudes and Experiences"
-created: "2026-11-17T09:40:00-05:00"
+created: "2026-11-17T09:29:14-05:00"
 updated: "2026-11-17T09:40:00-05:00"
 type: article
 authors: ["Vu, T.", "Shi, W.", "Hsu, S."]
@@ -26,13 +26,13 @@ ai_assist:
     role: drafting
 ---
 
-> **Synthesis:** Twenty-seven introductory [[cs-education|computer science]] students each worked through two text-based Python tutoring sessions and were told one tutor was human and the other [[conversational-ai|AI]]. Both were the same person following one protocol. Participants rated both tutors favorably and found the [[feedback]] similarly instructive: competence need satisfaction was identical at a median of 10.0 out of 12, and participants described the two sessions as nearly interchangeable. The human-labeled tutor scored higher on relatedness (median 19.0 against 16.0 out of 24, p = .0380, r = .40) and enjoyment (11.0 against 10.0, p = .0482), but no survey comparison survived Bonferroni correction at α = .0125. Eleven of 27 participants said outright that they doubted an AI could care about them, nine described talking to the human more casually, and eight addressed the AI in shorter, more explicit requests. The study's argument is that [[self-determination-theory|psychological need]] support is a separate design target from instructional quality.
+> **Synthesis:** Twenty-seven introductory [[cs-education|computer science]] students each worked through two text-based Python tutoring sessions and were told one tutor was human and the other [[conversational-ai|AI]], though both were the same person following one protocol. Participants rated both tutors favorably and found the [[feedback]] similarly instructive: competence need satisfaction was identical, and participants described the two sessions as nearly interchangeable. The human-labeled tutor scored higher on relatedness and enjoyment, but no survey comparison survived Bonferroni correction, and eleven of 27 participants said outright that they doubted an AI could care about them while nine described talking to the human more casually and eight addressed the AI in shorter, more explicit requests. The study's argument is that [[self-determination-theory|psychological need]] support is a separate design target from instructional quality.
 
 ## Key Findings
 
-- **Feedback quality did not split along tutor identity.** Median competence need satisfaction was 10.0 out of 12 under both labels (p = .8048), and 13 participants said the two sessions felt indistinguishable.
-- **Relatedness favored the human label, narrowly.** Median relatedness was 19.0 out of 24 for the human against 16.0 for the AI (p = .0380, r = .40), driven by "The tutor cares about me."
-- **No survey difference survived correction.** Perceived autonomy support (29.0 against 27.0, p = .0787) and enjoyment (11.0 against 10.0, p = .0482) also leaned human, but none cleared the Bonferroni threshold of α = .0125.
+- **Feedback quality did not split along tutor identity.** Median competence need satisfaction was identical under both labels, and 13 participants said the two sessions felt indistinguishable.
+- **Relatedness favored the human label, narrowly.** Median relatedness was higher for the human than for the AI, driven by "The tutor cares about me," though the gap did not survive correction.
+- **No survey difference survived correction.** Perceived autonomy support and enjoyment also leaned human, but none cleared the Bonferroni threshold.
 - **Care was the sticking point.** Eleven of 27 participants questioned whether an AI could genuinely care about them, and several read its praise, humor, and emoji as artificial rather than supportive.
 - **Human presence cut both ways.** Five participants reported more pressure or anxiety with the human tutor, while four said the human motivated them more; the same social presence reassured some and inhibited others.
 - **Communication tracked the believed partner.** Nine participants used more casual language with the human tutor and eight used shorter, more explicit requests with the AI, while 14 reported no difference at all.
@@ -63,10 +63,10 @@ Seven participants assumed the human would infer context and nuance, so they ela
 
 ## What this means for practice
 
-- **Instructors:** Do not treat a warm AI persona as a substitute for relatedness. If belonging is the goal, budget human contact for it and use the AI tutor for the lower-stakes practice where students say they feel less judged.
-- **Instructors:** Ask students to write complete questions to an AI tutor rather than terse prompts. The study's participants shortened and flattened their messages for the AI, which removes exactly the reasoning that makes help productive.
-- **Instructional designers:** Build escalation to a human into the workflow and name it in the interface, since the students who wanted accountability wanted to know a person was reachable, not to receive more encouragement from a bot.
-- **Researchers:** Measure need satisfaction alongside perceived feedback quality. The two moved independently here, and a study that reported only feedback ratings would have concluded the tutors were equivalent.
+- **Instructors.** Do not treat a warm AI persona as a substitute for relatedness. [[belonging|If belonging is the goal]], budget human contact for it and use the AI tutor for the lower-stakes practice where students say they feel less judged.
+- **Instructors.** Ask students to write complete questions to an AI tutor rather than terse prompts. The study's participants shortened and flattened their messages for the AI, which removes exactly the reasoning that makes help productive.
+- **Instructional designers.** Build escalation to a human into the workflow and name it in the interface, since the students who wanted accountability wanted to know a person was reachable, not to receive more encouragement from a bot.
+- **Researchers.** Measure need satisfaction alongside perceived feedback quality. The two moved independently here, and a study that reported only feedback ratings would have concluded the tutors were equivalent.
 
 ## Limitations
 

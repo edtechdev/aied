@@ -1,7 +1,7 @@
 ---
 title: Learner Identity
 created: "2026-08-27T08:10:00-04:00"
-updated: "2026-11-14T08:32:58-05:00"
+updated: "2026-11-28T16:10:00-05:00"
 type: concept
 foundations: [agency, learner-identity]
 discipline: [stem education]
@@ -72,7 +72,7 @@ Learner identity is the **student-facing** counterpart to teacher identity. Teac
 
 ## Connections
 
-Learner identity connects to [[agency|agency]] (identity is enacted through agentic authorship), [[self-efficacy|self-efficacy]] (competence beliefs that sustain identity), [[motivation|motivation]] and [[self-determination-theory|self-determination theory]] (identity formation satisfies needs for autonomy and competence), [[student-experience|student experience]] and [[student-engagement|student engagement]], and [[stem-education|STEM education]] (where disciplinary identity is a key outcome and predictor of persistence). It is also shaped by [[situated-learning|situated learning]] and [[critical-pedagogy|critical pedagogy]] (identity as participation and as power-laden negotiation) and connects to [[authentic-assessment|authentic assessment]] (tasks that let learners perform and thus claim an identity). Its [[higher-ed|higher education]] and [[k-12]] relevance spans both schooling and professional preparation.
+Learner identity connects to [[agency|agency]] (identity is enacted through agentic authorship), [[self-efficacy|self-efficacy]] (competence beliefs that sustain identity), [[motivation|motivation]] and [[self-determination-theory|self-determination theory]] (identity formation satisfies needs for autonomy and competence), [[student-experience|student experience]] and [[student-engagement|student engagement]], and [[stem-education|STEM education]] (where disciplinary identity is a key outcome and predictor of persistence). It is also shaped by [[situated-learning|situated learning]] and [[critical-pedagogy|critical pedagogy]] (identity as participation and as power-laden negotiation) and connects to [[authentic-assessment|authentic assessment]] (tasks that let learners perform and thus claim an identity). Its [[higher-ed|higher education]] and [[k-12]] relevance spans both schooling and professional preparation. Two constructs sit closest to it: [[belonging|belonging]], whether a student counts as a member of the community whose identity is on offer, and [[mindset|mindset]], whether the ability that identity rests on is treated as developable.
 
 ## Common Misconceptions
 

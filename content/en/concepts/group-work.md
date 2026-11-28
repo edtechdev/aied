@@ -1,7 +1,7 @@
 ---
 title: Group Work
 created: "2026-09-10T05:34:38-04:00"
-updated: "2026-11-24T08:15:00-05:00"
+updated: "2026-11-28T16:10:00-05:00"
 type: concept
 foundations: [academic-integrity, agency]
 pedagogy: [collaborative-learning]
@@ -97,7 +97,8 @@ A second line of research treats AI as a participant rather than a tool, and its
 - **Assess process, not only product.** [[peer-assessment|Peer assessment]], intermediate deliverables, and reflective contributions create the interactions through which norms and shared understanding are actually constructed.
 - **Grade the network, not the isolated performer.** A conceptual reassessment of GenAI-era equity argues group work should be assessed as a documented synthesis across perspectives, an "integrated knowledge network," rather than as isolated performance under artificial constraints ([[dollinger-equitable-assessment-ai-2026|Dollinger & Nieminen, 2026]]).
 - **Do not rely on a coherence criterion alone.** A [[rubrics|rubric]] line demanding integration does not produce collaboration if the task structure still permits divide-and-conquer; the workflow has to require joint work.
-- **Design access deliberately.** Whether the group shares one AI interface or each member prompts privately changes the transparency of the collaboration and the cost of sustaining a shared cognitive model.
+- **Design access deliberately.**- **Treat belonging as a group outcome.** [[nixon-social-cost-ai-teammate-2026|AI teammates that take the most airtime]] leave the product intact while students build on each other less and report lower [[belonging|belonging]], so a group that looks productive can be losing what the group work was for.
+ Whether the group shares one AI interface or each member prompts privately changes the transparency of the collaboration and the cost of sustaining a shared cognitive model.
 - **Decide, visibly, what the AI's role is.** A neutral mediator is trusted; an advisor or challenger is not, unless that role is explicit and intended. A contrarian persona can counter groupthink, but only as a designed feature with its psychological-safety costs acknowledged.
 - **Balance efficiency against self-regulation.** Collaborative AI that maximizes task efficiency can undercut learners' regulatory engagement; design should deliberately protect space for concerted interpretation.
 - **Prefer an argumentative partner over an answer-giver.** Structure AI to surface disagreement rather than smooth it over, so group work preserves the cognitive conflict that builds understanding.

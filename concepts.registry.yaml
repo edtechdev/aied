@@ -352,6 +352,14 @@ concepts:
     - item generation
     - item writing
     - question generation
+  belonging:
+    title: Belonging
+    aliases:
+    - belonging
+    - belongingness
+    - sense of belonging
+    - school belonging
+    - student belonging
   behaviorism:
     title: Behaviorism
     aliases:
@@ -1496,6 +1504,13 @@ concepts:
     - metaphor in education
     - metaphors
     - metaphors and analogies
+  mindset:
+    title: Mindset
+    aliases:
+    - fixed mindset
+    - growth mindset
+    - implicit theories of intelligence
+    - mindset
   misconceptions:
     title: Misconceptions about AI
     aliases:
@@ -1666,12 +1681,15 @@ concepts:
     - teaching pattern
     - teaching patterns
   pedagogical-safety:
-    title: Pedagogical Safety
+    title: Pedagogical and Psychological Safety
     aliases:
     - AI safety in education
     - pedagogical safety
+    - psychological safety
+    - psychological safety in learning
     - safe tutoring
     - safety in tutoring
+    - team psychological safety
   pedagogy:
     title: Pedagogies and Teaching Strategies
     aliases:
@@ -2267,8 +2285,6 @@ concepts:
     - technology adoption model
     - technology organisation environment
     - technology organization environment
-    - theory of planned behavior
-    - theory of planned behaviour
     - utaut
   theories-and-frameworks:
     title: Theories and Frameworks
@@ -2277,6 +2293,13 @@ concepts:
     - frameworks and theories
     - theoretical frameworks
     - theories and frameworks
+  theory-of-planned-behavior:
+    title: Theory of Planned Behavior
+    aliases:
+    - perceived behavioral control
+    - subjective norm
+    - TPB
+    - theory of planned behaviour
   theory-development-aied:
     title: Theory Development in AI in Education
     aliases:
@@ -2393,6 +2416,14 @@ concepts:
     - well being
     - well-being
     - wellbeing
+  worked-examples:
+    title: Worked Examples
+    aliases:
+    - completion problems
+    - example-problem pairs
+    - faded worked examples
+    - worked example effect
+    - worked examples
   writing-education:
     title: Writing
     aliases:
@@ -2485,21 +2516,25 @@ sections:
     - self-regulated-learning
     - self-determination-theory
     - motivation
+    - mindset
     - self-efficacy
     - self-directed-learning
     - metacognition
     - reflection
     - desirable-difficulties
+    - worked-examples
     - transfer-of-learning
     - prior-knowledge
     - icap-framework
     - tpack
+    - theory-of-planned-behavior
     - refutation-text
     - activity-theory-aied
     - retrieval-spacing-interleaving
   - label: Learner engagement and experience
     items:
     - student-engagement
+    - belonging
     - help-seeking
     - social-emotional-learning
     - empathy

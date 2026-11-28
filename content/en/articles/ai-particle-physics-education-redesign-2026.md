@@ -65,7 +65,7 @@ The plan for the next KT1 course reflects three changes, all of which reduce the
 
 1. A written examination will be the focus of the course and determine the final grade, with homework counting only toward bonus points, and multiple mock examinations offered so students can practice solving standard problems without assistance.
 2. Traditional tutorial problems will be given well in advance so students can come prepared and participate in active classroom discussion, shifting the focus from independent work toward the group discussion that preparation makes possible.
-3. Parts of the research-shaped problems may remain as advanced or bonus work with AI still available during study, accompanied by prerequisite preparation, worked examples, [[feedback|feedback]], and explicit consolidation.
+3. Parts of the research-shaped problems may remain as advanced or bonus work with AI still available during study, accompanied by prerequisite preparation, [[worked-examples|worked examples]], [[feedback|feedback]], and explicit consolidation.
 
 Beyond these changes, the authors pose three broader questions for the physics community: what foundational knowledge future physicists should be able to reproduce unaided; to what extent research-shaped tasks belong in an undergraduate course; and how [[physics-education|physics education]] should cultivate commonly required scientific skills. They also argue that [[ai-literacy|AI literacy]] should be taught early, including how to verify generated answers and how to use AI as a teacher instead of blindly copying its output, and that exposure to research problems and foundational knowledge are distinct educational achievements that cannot be assumed to train or demonstrate one another.
 

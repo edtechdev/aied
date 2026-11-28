@@ -14,7 +14,7 @@ discipline: [writing education, language learning]
 level: [higher ed]
 ---
 
-> **Synthesis:** Using survey data from 327 Chinese EFL undergraduates and partial least squares structural equation modeling (PLS-SEM), this study tests whether [[ai-literacy|AI prompting literacy]] or top-down external mandates better drive deep-revision engagement in AI-assisted [[writing-education|academic writing]]. It finds that [[prompt-engineering|prompting]] literacy predicts deep revision through the parallel psychological mediators of perceived competence, intrinsic motivation, and psychological safety — while external mandates show no direct effect — reframing AI adoption from enforcement to [[motivation|internal need satisfaction]].
+> **Synthesis:** Using survey data from 327 Chinese EFL undergraduates and partial least squares structural equation modeling (PLS-SEM), this study tests whether [[ai-literacy|AI prompting literacy]] or top-down external mandates better drive deep-revision engagement in AI-assisted [[writing-education|academic writing]]. It finds that [[prompt-engineering|prompting]] literacy predicts deep revision through the parallel psychological mediators of perceived competence, intrinsic motivation, and [[pedagogical-safety|psychological safety]] — while external mandates show no direct effect — reframing AI adoption from enforcement to [[motivation|internal need satisfaction]].
 
 ## Key Findings
 

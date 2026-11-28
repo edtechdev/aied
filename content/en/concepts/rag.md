@@ -1,7 +1,7 @@
 ---
 title: RAG (Retrieval-Augmented Generation)
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-28T03:30:00-05:00"
+updated: "2026-11-28T16:10:00-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning]
 technology: [generative-ai, intelligent-tutoring, knowledge-graph, llm, llm-training-and-fine-tuning, edtech-platform]
@@ -44,6 +44,9 @@ A local variant of the pattern is documented for physics teaching. [[beznosko-lo
 - **Retrieving on a summary instead of the student's words (LC-RAG).** Collaborative talk often has no semantic link to the indexed materials: students say "put that position block there," so a discourse-only retriever returns unrelated chunks, and the authors' example is a passage about a 1990s cartoon pulled from a physics and computing textbook. Log-contextualized RAG has an LLM summarize each segment of work from its discourse plus the environment log (which model component is being edited), then retrieves on that summary. Across 216 collaborative modeling segments and five embedding models judged by GPT-4o, it beat the discourse baseline in four models, from 0.403 to 0.620 win rates, and retrieved a tighter set of chunks (167 unique against 267 of 7,386). It lost in one model because the summaries became more specific to the task than the general textbook collection was: query scope and source scope have to be matched deliberately ([[cohn-lc-rag-log-contextualized-retrieval-2025|Cohn et al., 2025]]).
 
 [[henriksen-rucai-local-first-teaching-assistant-2026|Henriksen (2026)]] describes a local-first course RAG that freezes a teacher-selected corpus and prompt into student instances, so published contexts stay fixed while the teacher keeps working on the live course.
+
+Retrieval also serves domains where an answer is argued in steps rather than quoted: [[algorag-rag-theoretical-cs-education-2026|AlgoRAG]] retrieves over curated theoretical-computer-science questions and is scored on whether the reasoning steps appear, not whether a key sentence matches.
+
 
 ## RAG vs fine-tuning
 

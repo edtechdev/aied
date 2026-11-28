@@ -42,7 +42,7 @@ The framework translates learning theory principles into observable pedagogical 
 
 Prior Knowledge Requirements comes from meaningful learning theory: new concepts are incorporated through their relationship with existing cognitive structures, so a resource becomes inadequate when it assumes knowledge that has not been previously acquired, constraining possibilities for understanding. Type of Conceptual Construction comes from APOS theory, used not to describe learners' internal cognitive states but as an analytical lens on the resource — which levels of conceptual construction its design and instructional uses make accessible. Predominant Representation draws on semiotic representation registers, where graphical, symbolic, or verbal forms offer distinct ways of approaching the same content, and where the predominant representation and the coordination of multiple representations shape the understanding a resource can support. Mathematical Content Addressed anchors the set in topic and approach.
 
-## A worked example: secant to tangent
+## A [[worked-examples|worked example]]: secant to tangent
 
 The illustrative resource is an interactive applet of the secant–tangent transition: a function represented graphically with a secant line defined by two points, one varying with a parameter h, so that as h approaches zero the secant line converges to the tangent line at a given point. Mathematical Content Addressed is the derivative at a point, conceptual. Prior Knowledge Requirements list the notion of function, graphical interpretation, and slope of a line as essential, with secant and tangent lines as recommended. Predominant Representation is graphical, multiple representations yes, coordination implicit; Type of Conceptual Construction is process. Although the interaction involves actions such as manipulating the parameter, the authors explain, the resource's main contribution is making the transition from secant to tangent accessible as a process, consistent with the process level in APOS theory.
 
@@ -50,7 +50,7 @@ The illustrative resource is an interactive applet of the secant–tangent trans
 
 - **Instructors.** The four variables work as a review checklist: the topic and approach covered, the prior concepts assumed and how essential they are, the dominant representation and whether representations are coordinated, and the level of conceptual construction actually supported.
 - **Learners.** The framework characterizes resources, not students, which is a useful caution: a resource assuming knowledge not previously acquired constrains what can be understood, so prior-knowledge requirements are worth surfacing when sequencing study.
-- Teaching-support systems could store the variables as metadata, organizing resources by pedagogical properties rather than topic label alone — though the conceptual dimension alone is insufficient, since the framework's potential depends on the three dimensions still left for future work.
+- **Instructional designers.** Teaching-support systems could store the variables as metadata, organizing resources by pedagogical properties rather than topic label alone — though the conceptual dimension alone is insufficient, since the framework's potential depends on the three dimensions still left for future work.
 
 ## Limitations
 

@@ -2,7 +2,7 @@
 connected_resources: [openmaic, primer]
 title: Simulation
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-11-19T13:45:26-05:00"
+updated: "2026-11-28T16:10:00-05:00"
 type: concept
 pedagogy: [active-learning, experiential-learning]
 technology: [adaptive-learning, pedagogical-agent, reinforcement-learning]
@@ -76,6 +76,8 @@ Simulation-based learning now includes synthetic patients, students and role-pla
 Most work on simulated conversation asks how faithfully an agent plays its part. [[alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026|Álvarez-Rubio (2026)]] asks the prior question: what a [[teacher-role|teacher]] cannot hand over at all across the simulation cycle of briefing, scenario, and debrief. The paper separates four delegation operations: execution, conveyance, facilitation, and the undertaking of a commitment. Execution and conveyance let the teacher correct a failure afterward; facilitation hands over judgment about an activity's structure. The fourth fails differently, because a commitment's essential condition is answerability as a relation to those who may demand reasons. An agent can perform a debriefing function; it cannot be the party who answers for it. On this account a chatbot that debriefs as well as a human never becomes answerable, so stronger debriefing evidence cannot move the line.
 
 The framework travels as a test rather than a catalog. Three questions decide any function: what would pass to the agent, whether the teacher could correct a failure, and who could be asked to stand behind the agent's words. A function with no answer to the third is not a candidate. Applied to preparation, the test yields six verdicts — diagnosis and logistics delegable, stated objectives partly delegable, and the fiction contract, psychological safety, and assessment terms refused. In the debrief the paper sets out three stances an agent might hold, expert, character, and Maieutic, and reports the Maieutic failure mode: an agent built to teach by never answering left students frustrated. It is a design framework, not an outcome study. The authors state that no data were collected for research, and the deployment reported is a pilot read through the teacher's own observations.
+
+Whether simulated patients reach the affective outcomes they are built for is a separate question. [[ismail-affective-domain-ai-healthcare-review-2026|A review of the affective domain in AI-supported healthcare education]] finds the literature small and the outcomes mostly self-reported confidence, with few studies measuring observed communication.
 
 ## Common Misconceptions
 

@@ -58,16 +58,16 @@ Connection was also more stable: the between-person factor explained 85% to 89% 
 
 ## The education bridge, stated as inference
 
-For education this is context, not a classroom finding, and the transfer has to be argued rather than assumed. The sample was adults in four Western countries recruited through Prolific, not students, and the study measured loneliness and social connection rather than learning, course belonging or persistence. Nothing in the design tested a campus tutoring bot, an advising assistant or a study companion, and nothing tested whether the associations differ for learners.
+For education this is context, not a classroom finding, and the transfer has to be argued rather than assumed. The sample was adults in four Western countries recruited through Prolific, not students, and the study measured loneliness and social connection rather than learning, [[belonging|course belonging]] or persistence. Nothing in the design tested a campus tutoring bot, an advising assistant or a study companion, and nothing tested whether the associations differ for learners.
 
 What the results do is reframe a design question. A [[student-support-and-success|student support]] chatbot that is warm, always available and explicitly framed as companionship sits close to the configuration this study measured, and in that configuration heavier use tracked more isolation on the single-item measure. The inference, not a finding, is that institutions offering companion-style support should ask whether heavy users are also the students [[well-being|well-being]] services are trying to reach in person. Whether that holds on a campus is untested, and the authors' caution about exploratory analyses applies with more force to any education application.
 
 ## What this means for practice
 
-- **Instructors:** Watch for students who describe a chatbot as a friend or as their main outlet for talking about the day, and treat that disclosure as a reason to check in rather than as engagement with a tool.
-- **Student support and advising staff:** Ask about companion-style chatbot use when screening for isolation. Feeling less connected predicted more use four months later, so use can be an early marker rather than only a consequence.
-- **Administrators:** Do not adopt time-in-conversation or daily-active use as a success metric for a well-being-oriented assistant. The paper's only evidence of harm runs through heavier use on the single-item isolation measure.
-- **Researchers:** Measure loneliness with more than one instrument and report both. The direction of the effect changed between a single item and a 20-item scale, and a single scale would have hidden half the pattern.
+- **Instructors.** Watch for students who describe a chatbot as a friend or as their main outlet for talking about the day, and treat that disclosure as a reason to check in rather than as engagement with a tool.
+- **Student support and advising staff.** Ask about companion-style chatbot use when screening for isolation. Feeling less connected predicted more use four months later, so use can be an early marker rather than only a consequence.
+- **Administrators.** Do not adopt time-in-conversation or daily-active use as a success metric for a well-being-oriented assistant. The paper's only evidence of harm runs through heavier use on the single-item isolation measure.
+- **Researchers.** Measure loneliness with more than one instrument and report both. The direction of the effect changed between a single item and a 20-item scale, and a single scale would have hidden half the pattern.
 
 ## Limitations
 

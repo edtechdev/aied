@@ -22,7 +22,7 @@ page_kind: [evaluation]
 
 - Positive perceptions of generative-AI-based pronunciation feedback were significantly associated with greater willingness to communicate in English among Chinese EFL learners.
 - English pronunciation self-efficacy partially mediated the association: the indirect effect accounted for 69.9% of the total effect, while the direct effect of GenAI feedback perception on WTC remained significant.
-- The results suggest pronunciation self-efficacy is an important but not exclusive mechanism — GenAI feedback may also relate to WTC through other routes such as reduced communication [[anxiety-and-stress|anxiety]] and enhanced psychological safety.
+- The results suggest pronunciation self-efficacy is an important but not exclusive mechanism — GenAI feedback may also relate to WTC through other routes such as reduced communication [[anxiety-and-stress|anxiety]] and enhanced [[pedagogical-safety|psychological safety]].
 - The study conceptualizes GenAI feedback as a technology-mediated environmental influence and pronunciation self-efficacy as a personal cognitive factor within [[self-regulated-learning|Bandura's Social Cognitive Theory]], extending the framework to the Chinese EFL context and to intelligent feedback [[ai-technologies|technologies]].
 
 ## Study Design & Method

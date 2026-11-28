@@ -27,7 +27,7 @@ ai_assist:
     agent: Hermes-Agent
 ---
 
-> **Synthesis:** Zhang and An (2026) fitted an extended [[theories-and-frameworks|theory of planned behavior]] model to 513 students in three Hangzhou public high schools, asking what predicts intention to use AI learning tools and three behaviors: seeking AI help, evaluating responses, and applying output. Instrumental attitude led the intention paths, ahead of [[social-norms-ai-use|subjective norms]], perceived behavioral control, and affective attitude; the model explained 57.3% of intention variance. [[anxiety-and-stress|AI anxiety]] was unrelated to intention (β = 0.056, p = 0.123) yet negatively predicted all three behaviors, most strongly applying output (β = −0.247). The authors read that split as anxiety acting at enactment rather than during intention formation.
+> **Synthesis:** Zhang and An (2026) fitted an extended [[theory-of-planned-behavior|theory of planned behavior]]] model to 513 students in three Hangzhou public high schools, asking what predicts intention to use AI learning tools and three behaviors: seeking AI help, evaluating responses, and applying output. Instrumental attitude led the intention paths, ahead of [[social-norms-ai-use|subjective norms]], perceived behavioral control, and affective attitude; the model explained 57.3% of intention variance. [[anxiety-and-stress|AI anxiety]] was unrelated to intention yet negatively predicted all three behaviors, most strongly applying output. The authors read that split as anxiety acting at enactment rather than during intention formation.
 
 ## Key Findings
 
@@ -65,10 +65,10 @@ The authors' interpretation is dual-route: intention reports draw on reflective 
 
 ## What this means for practice
 
-- **Instructors:** Skip the novelty pitch. Show what AI does for comprehension, error checking, and revision time; that was the strongest intention path (β = 0.447).
-- **Administrators:** Align the message across teachers, parents, and peers. Subjective norms (β = 0.374) outperformed students' capability, so contradictory rules undercut adoption more than a missing workshop.
-- **Designers:** Target the three stages separately: onboarding builds confidence to start, prompts support verification, and adoption support addresses reliability and disclosure, where anxiety bites hardest (β = −0.247).
-- **Instructors and counselors:** Ask about worry, not just willingness. A student who plans to use AI may still avoid it, and work on misinformation, overreliance, and integrity reaches behavior attitude change will not.
+- **Instructors.** Skip the novelty pitch. Show what AI does for comprehension, error checking, and revision time; that was the strongest intention path (β = 0.447).
+- **Administrators.** Align the message across teachers, parents, and peers. Subjective norms (β = 0.374) outperformed students' capability, so contradictory rules undercut adoption more than a missing workshop.
+- **Instructional designers.** Target the three stages separately: onboarding builds confidence to start, prompts support verification, and adoption support addresses reliability and disclosure, where anxiety bites hardest (β = −0.247).
+- **Instructors and counselors.** Ask about worry, not just willingness. A student who plans to use AI may still avoid it, and work on misinformation, overreliance, and integrity reaches behavior attitude change will not.
 
 ## Limitations
 

@@ -47,12 +47,13 @@ export const FACET_VOCAB = {
     'theories-and-frameworks',
     'theory-development-aied',
   ],
-  // Learning and instruction (63 concepts) — registry section: Learning and instruction
+  // Learning and instruction (67 concepts) — registry section: Learning and instruction
   pedagogy: [
     'active-learning',
     'activity-theory-aied',
     'anxiety-and-stress',
     'behaviorism',
+    'belonging',
     'bloom-taxonomy',
     'career-development-and-readiness',
     'case-based-learning',
@@ -79,6 +80,7 @@ export const FACET_VOCAB = {
     'mastery-learning',
     'metacognition',
     'metaphors-and-analogies',
+    'mindset',
     'motivation',
     'online-teaching-and-learning',
     'pedagogical-partnerships',
@@ -108,10 +110,12 @@ export const FACET_VOCAB = {
     'student-engagement',
     'student-experience',
     'student-support-and-success',
+    'theory-of-planned-behavior',
     'tpack',
     'transfer-of-learning',
     'video-education',
     'well-being',
+    'worked-examples',
   ],
   // Technologies and techniques (38 concepts) — registry section: Technologies and techniques
   technology: [

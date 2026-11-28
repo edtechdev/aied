@@ -1,7 +1,7 @@
 ---
 title: Theories and Frameworks
 created: "2026-09-19T05:40:00-04:00"
-updated: "2026-11-23T11:40:00-05:00"
+updated: "2026-11-28T16:10:00-05:00"
 type: concept
 foundations: [ai-education, theory-development-aied, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]
@@ -35,6 +35,8 @@ These explain mechanisms: they name the parts that do the work and predict what 
 - **[[learning-theories|Learning theories (umbrella)]]** — the family as a whole, including the classical poles of [[behaviorism|behaviorism]] and [[constructivist|constructivism]] and the "constructivism in name, behaviorism in practice" gap that recurs in AI implementations. Connectivism and cognitive load theory are covered here too.
 - **[[constructivist|Constructivism]]** — learning as active knowledge construction. It underwrites [[project-based-learning|project-based]] work, dialogue-based [[intelligent-tutoring|AI tutoring]], and the critique that drill-and-feedback systems violate their own stated pedagogy.
 - **[[sociocultural-learning|Sociocultural theory]]** — learning as mediated by tools and social interaction, which is why AI gets theorized as a mediating artifact rather than a mere aid.
+
+- **[[mindset|Mindset]] and [[belonging|Belonging]]** — two beliefs about the self that explain persistence: whether ability is treated as developable, and whether the student counts as a member of the group whose knowledge is on offer. Neither is a property of a tool, so both apply whatever technology is in use.
 - **[[activity-theory-aied|Activity theory]]** — takes the whole activity system, contradictions included, as the unit of analysis. Common in teacher-facing AI studies, where the interesting finding is usually the tension among tools, rules, and community.
 - **[[situated-learning|Situated learning]]** and **[[embodied-learning|Embodied learning]]** — learning as tied to context and to the body, the counterweight to treating AI as a purely linguistic medium.
 - **[[distributed-cognition|Distributed cognition]]** — thinking spread across people and artifacts, which frames AI assistance as a redistribution of cognitive labor rather than a substitution for it.
@@ -58,7 +60,7 @@ These explain mechanisms: they name the parts that do the work and predict what 
 
 - **[[tpack|TPACK]]** — the teacher knowledge that blends technology, pedagogy, and content; the default framework for teacher-facing AI studies.
 - **[[bloom-taxonomy|Bloom's Taxonomy]]** — the shared vocabulary for the cognitive demand of tasks, used both to code items and to sequence them; in AI in education it has become as much a measurement problem as a design one.
-- **[[technology-acceptance-model|Adoption models]]** — intention as a function of perceived usefulness and ease of use. Used widely enough that the field's reliance on intention rather than behavior is a standing critique.
+- **[[technology-acceptance-model|Adoption models]]** — intention as a function of perceived usefulness and ease of use. Used widely enough that the field's reliance on intention rather than behavior is a standing critique. [[theory-of-planned-behavior|The theory of planned behavior]] is the other half of that family: it keeps the social expectation that adoption models drop, and it explains intention–behavior gaps that perceived usefulness alone cannot.
 - **Expectation-confirmation model (ECM)** — satisfaction as the confirmation of prior expectations, with continuance rather than initial adoption as the outcome. In a one-semester sociology methods pilot with 24 undergraduates, 87% rated Copilot good or excellent and 91% would recommend it, but only 57% intended to keep using it ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). The gap is the model's point: a satisfied user can still decline to return, so satisfaction and continuance need separate measures.
 - **[[icap-framework|ICAP]]** — ranks engagement as passive, active, constructive, interactive; useful for asking what mode an [[student-ai-interaction|AI interaction]] actually affords.
 - **[[samr-model|SAMR]]** — substitution through redefinition. Popular as a maturity story, weak as a measurement instrument.

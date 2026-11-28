@@ -1,6 +1,6 @@
 ---
 title: "Socioeconomic Status and AI Use for Schoolwork in Relation to Adolescents’ School Belonging and Loneliness in Four Chinese Regions"
-created: "2026-11-27T15:30:00-05:00"
+created: "2026-11-27T13:14:50-05:00"
 updated: "2026-11-27T15:30:00-05:00"
 type: article
 published: "2026-11-19"
@@ -29,7 +29,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Xu and colleagues analyzed PISA 2025 data from 11,883 adolescents in 374 schools in four Chinese regions. After adjustment for sex, age, and school, higher economic, social, and cultural status and more frequent AI use for schoolwork were each associated with lower school loneliness and greater school belonging. Peer academic [[help-seeking]] moderated the status–loneliness association after false-discovery-rate correction: the negative association weakened as help-seeking increased, but the effect was small. Family support did not moderate either outcome, and neither moderator changed the association between status and belonging. The cross-sectional, unweighted analysis shows adjusted associations, not causal effects, and the authors describe the help-seeking result as a limited compensatory pattern.
+> **Synthesis:** Xu and colleagues analyzed PISA 2025 data from 11,883 adolescents in 374 schools in four Chinese regions. After adjustment for sex, age, and school, higher economic, social, and cultural status and more frequent AI use for schoolwork were each associated with lower school loneliness and greater [[belonging|school belonging]]. Peer academic [[help-seeking]] moderated the status–loneliness association after false-discovery-rate correction: the negative association weakened as help-seeking increased, but the effect was small. Family support did not moderate either outcome, and neither moderator changed the association between status and belonging. The cross-sectional, unweighted analysis shows adjusted associations, not causal effects, and the authors describe the help-seeking result as a limited compensatory pattern.
 
 ## Key Findings
 1. **Socioeconomic status tracked both outcomes.** Higher economic, social, and cultural status was associated with lower school loneliness and greater school belonging.

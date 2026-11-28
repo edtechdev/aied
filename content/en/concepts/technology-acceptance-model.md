@@ -1,7 +1,7 @@
 ---
 title: Technology Adoption Models
 created: "2026-08-18T14:55:00-04:00"
-updated: "2026-11-26T13:40:00-05:00"
+updated: "2026-11-28T16:10:00-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, technology-acceptance-model]
@@ -108,7 +108,9 @@ Risk's link to use also depends on the system: across the 49 TALIS 2024 systems 
 
 In a survey of 521 business undergraduates in Egypt, [[emadeldeen-ai-intention-business-tam-2026|EmadEldeen et al. (2026)]] found attitude the strongest path to intention and anxiety positively associated with perceived ease of use — which the authors read as contextual, not a general reversal.
 
-## Common Misconceptions
+## Common Misconceptions**The intention family has a second member.** [[theory-of-planned-behavior|The theory of planned behavior]] keeps what TAM drops: the expectation of people who matter, and the person's felt control over acting at all. Studies here often merge the two, and the merge is worth naming, because the levers differ — a tool that looks useful may still go unused if students expect peers to disapprove or doubt they can comply without penalty.
+
+
 
 - **"TAM's constructs explain adoption."** [[socio-cognitive-genai-adoption-engineering-2026|Asag and Al Mamun]] integrated TAM with UTAUT for engineering students in Bangladesh and explained **64% of** the variance. Substantial and incomplete at once: roughly a third of what drives adoption sits outside the classic acceptance constructs.
 - **"Acceptance models need no domain modification."** Adding **perceived artificial autonomy** — how independently teachers believe GenAI can carry out an assigned instructional task — and **risk aversion** to the classic constructs changed the model materially. The original constructs were built for tools without agency, and GenAI has perceived agency.
