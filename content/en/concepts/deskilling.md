@@ -1,7 +1,7 @@
 ---
 title: Deskilling
-created: "2026-11-28T16:52:00-05:00"
-updated: "2026-11-28T17:22:00-05:00"
+created: "2026-11-28T16:29:16-05:00"
+updated: "2026-11-28T16:29:16-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [cognitive-psychology, metacognition, prior-knowledge, transfer-of-learning]

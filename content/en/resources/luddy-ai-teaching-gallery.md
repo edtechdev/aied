@@ -1,7 +1,7 @@
 ---
 title: "Luddy AI Teaching Gallery"
-created: "2026-11-28T18:24:00-05:00"
-updated: "2026-11-28T18:24:00-05:00"
+created: "2026-11-28T17:08:50-05:00"
+updated: "2026-11-28T17:08:50-05:00"
 type: resource
 summary: "Akesha Horton's index of AI teaching tools built for faculty and students at Indiana University's Luddy School: a course-audit consultant, a structured AI-response activity, eleven Canvas plugins, a six-month faculty program, and faculty guides, each with a live page and most with source code."
 url: https://akesha.github.io/gallery/
