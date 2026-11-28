@@ -1,7 +1,7 @@
 ---
-title: "Knjižnica poticaja za e-learning"
+title: "Knjižnica poticaja za e-learning i ActionMap Prompt Studio"
 created: "2026-11-23T09:12:00-05:00"
-updated: "2026-11-23T13:10:00-05:00"
+updated: "2026-11-28T17:58:00-05:00"
 type: resource
 summary: "Sunil Iyerova MIT-licencirana GitHub zbirka od 22 AI poticaja za kopiranje i lijepljenje, namijenjenih obrazovnim dizajnerima i e-learning programerima, svaki označen teorijom učenja koju primjenjuje."
 url: https://github.com/linuxsunil/elearning-prompt-library

@@ -1,7 +1,7 @@
 ---
-title: "eLearning پرامپٹ لائبریری"
+title: "eLearning پرامپٹ لائبریری اور ActionMap Prompt Studio"
 created: "2026-11-23T09:12:00-05:00"
-updated: "2026-11-23T13:10:00-05:00"
+updated: "2026-11-28T17:58:00-05:00"
 type: resource
 summary: "سنیل ایئر کا MIT لائسنس یافتہ GitHub مجموعہ: تدریسی ڈیزائنرز اور eLearning ڈویلپرز کے لیے 22 نقل اور چسپاں کرنے والے AI پرامپٹس، ہر ایک اُس سیکھنے کے نظریے کے ساتھ نشان زد ہے جو وہ لاگو کرتا ہے۔"
 url: https://github.com/linuxsunil/elearning-prompt-library

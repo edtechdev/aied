@@ -1,7 +1,7 @@
 ---
-title: "Maktaba ya Ilani za eLearning"
+title: "Maktaba ya Ilani za eLearning na ActionMap Prompt Studio"
 created: "2026-11-23T09:12:00-05:00"
-updated: "2026-11-23T13:10:00-05:00"
+updated: "2026-11-28T17:58:00-05:00"
 type: resource
 summary: "Mkusanyiko wa GitHub wa Sunil Iyer wenye leseni ya MIT wa ilani 22 za AI zinazoweza kunakiliwa na kubandikwa kwa wabunifu wa mafunzo na watengenezaji wa eLearning, kila moja ikiwa imewekwa alama ya nadharia ya kujifunza inayotumika."
 url: https://github.com/linuxsunil/elearning-prompt-library

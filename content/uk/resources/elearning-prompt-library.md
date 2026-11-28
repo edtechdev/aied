@@ -1,7 +1,7 @@
 ---
-title: "Бібліотека підказок для eLearning"
+title: "Бібліотека підказок для eLearning і ActionMap Prompt Studio"
 created: "2026-11-23T09:12:00-05:00"
-updated: "2026-11-23T13:10:00-05:00"
+updated: "2026-11-28T17:58:00-05:00"
 type: resource
 summary: "Колекція Sunil Iyer на GitHub з ліцензією MIT: 22 підказки ШІ, що копіюються й вставляються, для інструкційних дизайнерів і розробників eLearning, кожна позначена теорією навчання, яку вона застосовує."
 url: https://github.com/linuxsunil/elearning-prompt-library

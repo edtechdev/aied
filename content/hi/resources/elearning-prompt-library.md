@@ -1,7 +1,7 @@
 ---
-title: "ई-लर्निंग प्रॉम्प्ट लाइब्रेरी"
+title: "ई-लर्निंग प्रॉम्प्ट लाइब्रेरी और ActionMap Prompt Studio"
 created: "2026-11-23T09:12:00-05:00"
-updated: "2026-11-23T13:10:00-05:00"
+updated: "2026-11-28T17:58:00-05:00"
 type: resource
 summary: "Sunil Iyer का MIT-लाइसेंस वाला GitHub संग्रह: शिक्षण-डिज़ाइनरों और ई-लर्निंग डेवलपर्स के लिए 22 कॉपी-पेस्ट एआई प्रॉम्प्ट, प्रत्येक उस सीखने के सिद्धांत से अंकित जिसे वह लागू करता है।"
 url: https://github.com/linuxsunil/elearning-prompt-library

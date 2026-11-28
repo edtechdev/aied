@@ -1,7 +1,7 @@
 ---
-title: "Βιβλιοθήκη προτροπών eLearning"
+title: "Βιβλιοθήκη προτροπών eLearning και ActionMap Prompt Studio"
 created: "2026-11-23T09:12:00-05:00"
-updated: "2026-11-23T13:10:00-05:00"
+updated: "2026-11-28T17:58:00-05:00"
 type: resource
 summary: "Η συλλογή GitHub του Sunil Iyer με άδεια MIT: 22 προτροπές ΤΝ έτοιμες για αντιγραφή και επικόλληση για ειδικούς σχεδιασμού μάθησης και προγραμματιστές eLearning, η καθεμία με ετικέτα τη θεωρία μάθησης που εφαρμόζει."
 url: https://github.com/linuxsunil/elearning-prompt-library

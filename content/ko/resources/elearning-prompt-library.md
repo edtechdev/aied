@@ -1,7 +1,7 @@
 ---
-title: "eLearning 프롬프트 라이브러리"
+title: "eLearning 프롬프트 라이브러리 및 ActionMap Prompt Studio"
 created: "2026-11-23T09:12:00-05:00"
-updated: "2026-11-23T13:10:00-05:00"
+updated: "2026-11-28T17:58:00-05:00"
 type: resource
 summary: "Sunil Iyer의 MIT 라이선스 GitHub 모음집으로, 교수 설계자와 eLearning 개발자를 위한 복사-붙여넣기용 AI 프롬프트 22개를 각각 적용하는 학습 이론 태그와 함께 담고 있습니다."
 url: https://github.com/linuxsunil/elearning-prompt-library

@@ -1,7 +1,7 @@
 ---
-title: "eLearning-Prompt-Bibliothek"
+title: "eLearning-Prompt-Bibliothek und ActionMap Prompt Studio"
 created: "2026-11-23T09:12:00-05:00"
-updated: "2026-11-23T13:10:00-05:00"
+updated: "2026-11-28T17:58:00-05:00"
 type: resource
 summary: "Sunil Iyers MIT-lizenzierte GitHub-Sammlung mit 22 kopierfertigen KI-Prompts für Instructional Designer und eLearning-Entwickler, jeder mit der Lerntheorie versehen, die er anwendet."
 url: https://github.com/linuxsunil/elearning-prompt-library

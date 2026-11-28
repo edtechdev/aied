@@ -1,7 +1,7 @@
 ---
-title: "مكتبة مطالبات التعلّم الإلكتروني"
+title: "مكتبة مطالبات التعلّم الإلكتروني وActionMap Prompt Studio"
 created: "2026-11-23T09:12:00-05:00"
-updated: "2026-11-23T13:10:00-05:00"
+updated: "2026-11-28T17:58:00-05:00"
 type: resource
 summary: "مجموعة GitHub المرخَّصة بـMIT من Sunil Iyer تضم 22 مطالبة ذكاء اصطناعي جاهزة للنسخ واللصق لمصمّمي التعليم ومطوّري التعلّم الإلكتروني، وكل واحدة موسومة بنظرية التعلّم التي تطبّقها."
 url: https://github.com/linuxsunil/elearning-prompt-library

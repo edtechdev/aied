@@ -1,7 +1,7 @@
 ---
-title: "ই-লার্নিং প্রম্পট লাইব্রেরি"
+title: "ই-লার্নিং প্রম্পট লাইব্রেরি এবং ActionMap Prompt Studio"
 created: "2026-11-23T09:12:00-05:00"
-updated: "2026-11-23T13:10:00-05:00"
+updated: "2026-11-28T17:58:00-05:00"
 type: resource
 summary: "Sunil Iyer-এর MIT-লাইসেন্সপ্রাপ্ত GitHub সংগ্রহ — ইনস্ট্রাকশনাল ডিজাইনার ও ই-লার্নিং ডেভেলপারদের জন্য ২২টি কপি-পেস্টযোগ্য এআই প্রম্পট, প্রতিটি তা প্রয়োগ করা শেখার তত্ত্ব দিয়ে চিহ্নিত।"
 url: https://github.com/linuxsunil/elearning-prompt-library

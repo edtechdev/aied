@@ -1,7 +1,7 @@
 ---
-title: "eLearning-ledetekstbibliotek"
+title: "eLearning-ledetekstbibliotek og ActionMap Prompt Studio"
 created: "2026-11-23T09:12:00-05:00"
-updated: "2026-11-23T13:10:00-05:00"
+updated: "2026-11-28T17:58:00-05:00"
 type: resource
 summary: "Sunil Iyers MIT-lisensierte GitHub-samling med 22 kopier-og-lim inn AI-ledetekster for instruksjonsdesignere og eLearning-utviklere, hver merket med læringsteorien den bruker."
 url: https://github.com/linuxsunil/elearning-prompt-library

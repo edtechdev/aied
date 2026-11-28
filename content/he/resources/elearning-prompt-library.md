@@ -1,7 +1,7 @@
 ---
-title: "ספריית ההנחיות ל-eLearning"
+title: "ספריית ההנחיות ל-eLearning וActionMap Prompt Studio"
 created: "2026-11-23T09:12:00-05:00"
-updated: "2026-11-23T13:10:00-05:00"
+updated: "2026-11-28T17:58:00-05:00"
 type: resource
 summary: "אוסף GitHub ברישיון MIT של Sunil Iyer: 22 הנחיות AI להעתקה והדבקה למעצבי הוראה ומפתחי eLearning, כל אחת מתויגת עם תורת הלמידה שהיא מיישמת."
 url: https://github.com/linuxsunil/elearning-prompt-library

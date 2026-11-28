@@ -1,7 +1,7 @@
 ---
-title: "Knižnica promptov pre eLearning"
+title: "Knižnica promptov pre eLearning a ActionMap Prompt Studio"
 created: "2026-11-23T09:12:00-05:00"
-updated: "2026-11-23T13:10:00-05:00"
+updated: "2026-11-28T17:58:00-05:00"
 type: resource
 summary: "Kolekcia Sunila Iyera na GitHub pod licenciou MIT: 22 promptov AI pripravených na skopírovanie pre inštrukčných dizajnérov a vývojárov eLearningu, každý označený teóriou učenia, ktorú aplikuje."
 url: https://github.com/linuxsunil/elearning-prompt-library

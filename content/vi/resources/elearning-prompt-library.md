@@ -1,7 +1,7 @@
 ---
-title: "Thư viện Prompt eLearning"
+title: "Thư viện Prompt eLearning và ActionMap Prompt Studio"
 created: "2026-11-23T09:12:00-05:00"
-updated: "2026-11-23T13:10:00-05:00"
+updated: "2026-11-28T17:58:00-05:00"
 type: resource
 summary: "Bộ sưu tập GitHub được cấp phép MIT của Sunil Iyer gồm 22 prompt AI sao chép-dán sẵn dành cho nhà thiết kế giảng dạy và nhà phát triển eLearning, mỗi prompt được gắn thẻ lý thuyết học tập mà nó áp dụng."
 url: https://github.com/linuxsunil/elearning-prompt-library

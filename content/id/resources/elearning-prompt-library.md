@@ -1,7 +1,7 @@
 ---
-title: "Pustaka Prompt eLearning"
+title: "Pustaka Prompt eLearning dan ActionMap Prompt Studio"
 created: "2026-11-23T09:12:00-05:00"
-updated: "2026-11-23T13:10:00-05:00"
+updated: "2026-11-28T17:58:00-05:00"
 type: resource
 summary: "Koleksi GitHub berlisensi MIT oleh Sunil Iyer: 22 prompt AI siap salin-tempel untuk perancang instruksional dan pengembang eLearning, masing-masing ditandai dengan teori belajar yang diterapkannya."
 url: https://github.com/linuxsunil/elearning-prompt-library

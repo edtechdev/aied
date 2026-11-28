@@ -1,7 +1,7 @@
 ---
-title: "eLearning 提示库"
+title: "eLearning 提示库和 ActionMap Prompt Studio"
 created: "2026-11-23T09:12:00-05:00"
-updated: "2026-11-23T13:10:00-05:00"
+updated: "2026-11-28T17:58:00-05:00"
 type: resource
 summary: "Sunil Iyer 的 MIT 许可 GitHub 合集，收录 22 条面向教学设计师和 eLearning 开发者的现成 AI 提示，每条都标注了它所应用的学习理论。"
 url: https://github.com/linuxsunil/elearning-prompt-library

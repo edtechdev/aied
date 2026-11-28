@@ -1,7 +1,7 @@
 ---
-title: "Libreria di prompt per l'eLearning"
+title: "Libreria di prompt per l'eLearning e ActionMap Prompt Studio"
 created: "2026-11-23T09:12:00-05:00"
-updated: "2026-11-23T13:10:00-05:00"
+updated: "2026-11-28T17:58:00-05:00"
 type: resource
 summary: "La raccolta GitHub con licenza MIT di Sunil Iyer: 22 prompt di IA copiabili e incollabili per progettisti didattici e sviluppatori di eLearning, ciascuno etichettato con la teoria dell'apprendimento che applica."
 url: https://github.com/linuxsunil/elearning-prompt-library

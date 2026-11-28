@@ -1,7 +1,7 @@
 ---
-title: "Biblioteka promptów do eLearningu"
+title: "Biblioteka promptów do eLearningu i ActionMap Prompt Studio"
 created: "2026-11-23T09:12:00-05:00"
-updated: "2026-11-23T13:10:00-05:00"
+updated: "2026-11-28T17:58:00-05:00"
 type: resource
 summary: "Kolekcja na licencji MIT autorstwa Sunila Iyera, dostępna na GitHubie: 22 gotowe do skopiowania prompty SI dla projektantów nauczania i twórców eLearningu, każdy oznaczony teorią uczenia się, którą stosuje."
 url: https://github.com/linuxsunil/elearning-prompt-library
