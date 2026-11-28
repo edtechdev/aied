@@ -431,3 +431,9 @@
   hosts: []
   reason: 'The toolkit is the reproducibility package for the Kadir article and the article links it directly in prose; the intelligent-tutoring concept page would gain an implementation example, not a changed claim, so no concept host.'
 
+- resource: luddy-ai-teaching-gallery
+  reviewed: '2026-11-28'
+  hosts:
+  - educational-development
+  - ai-literacy
+  reason: 'The course-audit consultant and the six-month faculty program are faculty-development instruments, so educational-development hosts it; DAIL is a student AI-literacy activity, so ai-literacy does too. Not listed on assessment: the tools act on course design and student reasoning, and the page does not change what assessment-validity claims.'

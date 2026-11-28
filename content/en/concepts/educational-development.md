@@ -1,8 +1,8 @@
 ---
-connected_resources: [education-agent-skills, fpds-apps-and-resources]
+connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 title: Educational Development
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-22T12:10:00-05:00"
+updated: "2026-11-28T18:30:00-05:00"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
