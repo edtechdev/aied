@@ -34,7 +34,7 @@ verified: [citation, numbers, links]
 3. **Deliberation fell as usefulness accumulated.** Students reported less weighing of whether to use the tool before each subsequent use — the shift from a decision to a default that the authors compare to habitualization in information-systems research.
 4. **Independent work began to feel different.** Recurrent AI-assisted practice changed how participants experienced performing the underlying task alone, which is the finding with the longest reach: the tool alters the baseline against which effort is judged.
 5. **Students tried to regulate themselves.** Themes captured in "Drawing Lines" and "Protecting the Thinking Self" show participants setting boundaries, and the authors read these as attempts to interrupt the developing loop rather than as evidence that the loop is harmless.
-6. **Six themes, three patterns.** The analysis organizes the accounts into three interconnected patterns supported by six themes, and the authors offer the process model as a proposal requiring longitudinal testing.
+6. **Six themes, three patterns.** The analysis organizes the accounts into three interconnected patterns supported by six themes, and the authors offer the process model as a proposal requiring [[longitudinal-research|longitudinal]] testing.
 
 ## What this means for practice
 
@@ -48,7 +48,7 @@ verified: [citation, numbers, links]
 
 - Retrospective accounts: participants described change over time, but no one was observed through the process, so the sequence is a reconstruction.
 - Fifteen purposively sampled students at Norwegian institutions, chosen for variation across eight disciplines rather than for representativeness; the findings describe mechanisms, not prevalence.
-- Self-report throughout, with no measure of actual delegation frequency or performance.
+- [[self-report-measures|Self-report]] throughout, with no measure of actual delegation frequency or performance.
 - The process model is offered as a proposal — the authors are explicit that its mechanisms require empirical validation.
 - Sensitizing concepts came from affordance and practice perspectives, which shapes what the analysis could see: the interviews surface how students account for use, not how learning outcomes changed.
 

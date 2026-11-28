@@ -33,7 +33,7 @@ verified: [citation, numbers, quotes]
 
 > **Synthesis:** Raman, Tang and Nedungadi (2026) code 170 agentic-AI-in-education papers from Scopus (2022-2026) against the ADO-TCM framework across 23 dimensions. The field they describe runs on technical capability rather than pedagogy: 90.0% of papers engage no [[learning-theories|learning theory]], 57.1% never state whether their agents act autonomously or under supervision, only 11.2% use comparison groups, and 5 (2.9%) meet the authors' strong-evidence criteria. Stated rationales cluster on leveraging AI capabilities (49.4%) and enhancing engagement (47.6%), while [[equity-in-ai-education|equity]] appears in 9.4%. Coverage inverts enrollment — [[higher-ed|undergraduate]] 21.8% against [[k-12]] 8.8%, and 60.0% of abstracts name no level. The review closes with three propositions ([[scaffolding]] anticipation, autonomy load, distributed autonomy) and evidence, reporting and equity standards.
 
-*[[meta-analysis-systematic-review|Systematic review]] of 170 [[primary-education|primary]] studies (219 coded) from one database (Scopus), English-language, 2022-2026, coded from titles and abstracts by three raters across 23 ADO-TCM dimensions (Fleiss' Kappa 0.79; stability 0.91). Frequencies describe what abstracts report, not the full texts.*
+*[[meta-analysis-systematic-review|Systematic review]] of 170 primary studies (219 coded) from one database (Scopus), English-language, 2022-2026, coded from titles and abstracts by three raters across 23 ADO-TCM dimensions (Fleiss' Kappa 0.79; stability 0.91). Frequencies describe what abstracts report, not the full texts.*
 
 ## Key Findings
 

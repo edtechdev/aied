@@ -37,7 +37,7 @@ verified: [citation, numbers]
 2. **Human raters preferred SEAMS on style.** Against three baselines, annotators judged SEAMS closer to the original author's style 71.3% (±6.2) of the time versus zero-shot content-and-structure, 66.5% (±6.6) versus cluster summary, and 67.1% (±5.7) versus DP-Prompt; the advantage persisted without boilerplate items.
 3. **Attribution risk fell across attackers and datasets.** SEAMS reduced the mean reciprocal rank ratio relative to real posts for all three attackers on all three datasets, with the largest reduction against LUAR; the advantage held across random seeds.
 4. **Cluster aggregation added protection.** SEAMS was below its single-partition variant SEAMS-1 on six of nine attacker–dataset pairs.
-5. **Style fidelity was the hard part.** Content and structure were reliably preserved; maintaining an authentic student register remained the [[primary-education|primary]] bottleneck, which is why style-conditioned exemplars mattered.
+5. **Style fidelity was the hard part.** Content and structure were reliably preserved; maintaining an authentic student register remained the primary bottleneck, which is why style-conditioned exemplars mattered.
 6. **The pipeline is more expensive than it first appears.** SEAMS costs five times as many [[llm]] calls as SEAMS-1 but only about 17% more total tokens per post, since each call carries a shorter prompt.
 ## Why student text is hard to share
 

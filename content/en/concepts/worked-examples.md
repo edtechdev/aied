@@ -1,7 +1,7 @@
 ---
 title: Worked Examples
 created: "2026-11-28T14:43:27-05:00"
-updated: "2026-11-28T20:25:00-05:00"
+updated: "2026-11-28T16:10:00-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [scaffolding, desirable-difficulties]
@@ -25,9 +25,9 @@ ai_assist:
 
 - When you show a solution on the board, what are students supposed to be doing while you show it? If you cannot name the activity, what are they learning?
 - Worked examples help novices and can hurt students who already have the prior knowledge. How would you know which group a given student is in before you choose?
-- A worked example removes the search that makes problem-solving effortful. When does that removal help, and when does it take away the learning?
+- A worked example removes the search that makes [[problem-solving]] effortful. When does that removal help, and when does it take away the learning?
 - Students often prefer the static example to an interactive version. What does that preference tell you about what they are using it for?
-- If an AI tutor can generate an example on demand, what stops it from becoming the default answer to every struggle?
+- If an [[intelligent-tutoring|AI tutor]] can generate an example on demand, what stops it from becoming the default answer to every struggle?
 
 ## Introduction
 
@@ -41,17 +41,17 @@ The mechanism is about attention. When a learner has no relevant prior knowledge
 
 [[yusuf-genai-expertise-reversal-cognitive-load-2026|Yusuf's experiments with GenAI support]] show the boundary clearly. Support reduced extraneous load and raised unsupported performance most for lower-expertise learners, and detailed guidance helped them. With higher-expertise learners, the same high guidance raised extraneous load and lowered scores, because the guidance had become material to be processed rather than structure to be borrowed. That is the expertise reversal effect, and it is the single most important caveat for anyone tempted to standardise examples across a cohort.
 
-[[naim-bypass-offload-scaffold-llm-learning-2026|A study of bypass, offload and scaffold pathways with LLMs]] locates the same moderation in prior knowledge: the same support that scaffolds one student bypasses another. [[llm-adaptive-programming-error-explanations-2026|Work on adaptive error explanations in programming]] makes the design consequence explicit by treating expertise reversal as a reason to adapt the amount of guidance rather than choosing a level in advance.
+[[naim-bypass-offload-scaffold-llm-learning-2026|A study of bypass, offload and scaffold pathways with LLMs]] locates the same moderation in prior knowledge: the same support that [[scaffolding|scaffolds]] one student bypasses another. [[llm-adaptive-programming-error-explanations-2026|Work on adaptive error explanations in programming]] makes the design consequence explicit by treating expertise reversal as a reason to adapt the amount of guidance rather than choosing a level in advance.
 
 ## The caveats that decide whether an example helps
 
 **What the knowledge is decides the ratio.** [[rachatasumrit-example-problem-ratio-2026|An experiment manipulating the mix of examples and problems]] found the optimum depends on the content: studying examples supported generalizable skill learning, while practice testing supported verbatim fact learning, with no single example-to-problem ratio that suited both. A course that settles on one schedule is optimizing for one kind of knowledge and neglecting the other.
 
-**Delivery format buys usability, not learning.** [[hahn-ai-worked-examples-physics-undergraduate-2026|A comparison of a static worked example, an AI-scripted worked example and a conversational intelligent example]] found every condition improving, with no reliable difference between them in learning. At a four-week follow-up the static condition did better than the script condition, and students given free choice overwhelmingly used the static material. The conversational version scored higher on usability. An AI wrapper therefore has to justify itself on engagement or availability, not on learning.
+**Delivery format buys [[usability-research|usability]], not learning.** [[hahn-ai-worked-examples-physics-undergraduate-2026|A comparison of a static worked example, an AI-scripted worked example and a conversational intelligent example]] found every condition improving, with no reliable difference between them in learning. At a four-week follow-up the static condition did better than the script condition, and students given free choice overwhelmingly used the static material. The conversational version scored higher on usability. An AI wrapper therefore has to justify itself on engagement or availability, not on learning.
 
 **Examples can crowd out the effort that produces understanding.** Worked examples belong to the same family as [[desirable-difficulties|desirable difficulties]], but they point the other way: they remove a difficulty deliberately. [[zhang-perceptual-scaffolding-desirable-difficulties-math-2026|Work on perceptual scaffolding in mathematics]] shows the tension in practice, where support that makes a problem legible can also make it too easy to think with. The question is not whether to scaffold but which processing the scaffold leaves to the student.
 
-**Adaptive scheduling outperforms a fixed diet.** [[adaptive-scaffolding-cognitive-engagement-its|An intelligent tutoring study comparing adaptive policies]] found both adaptive policies beating non-adaptive instruction, and the reinforcement-learning policy chose guided examples for most of its assignments while still outperforming a fixed sequence. [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] reaches the same conclusion from the help-seeking side: adaptive timing that fires only on vague questions avoids becoming the expertise reversal problem. [[oatutor-open-source-adaptive-tutor-2023|OATutor]] shows the same principle in an open-source tutor, where example-guided practice is sequenced rather than offered everywhere.
+**Adaptive scheduling outperforms a fixed diet.** [[adaptive-scaffolding-cognitive-engagement-its|An intelligent tutoring study comparing adaptive policies]] found both adaptive policies beating non-[[adaptive-learning|adaptive instruction]], and the [[reinforcement-learning]] policy chose guided examples for most of its assignments while still outperforming a fixed sequence. [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] reaches the same conclusion from the [[help-seeking]] side: adaptive timing that fires only on vague questions avoids becoming the expertise reversal problem. [[oatutor-open-source-adaptive-tutor-2023|OATutor]] shows the same principle in an [[open-source]] tutor, where example-guided practice is sequenced rather than offered everywhere.
 
 **A worked example is not a substitute for feedback on the learner's own attempt.** The examples literature is about initial acquisition. Once a student is producing work, the question shifts to what the [[feedback|feedback]] says about their attempt, and an example of a correct solution answers a different question.
 
@@ -78,4 +78,4 @@ Access to a generative solver is a different design problem from presenting a st
 - **"More worked examples means more support."** Beyond the point where a learner has the structure, an example adds material to process rather than structure to borrow, and higher-expertise students do worse with it.
 - **"A conversational example must teach more than a printed one."** Usability and preference moved in the comparison; learning did not, and students chose the static version when given the choice.
 - **"Worked examples and productive struggle are opposites, so pick one."** They are sequenced: the struggle makes the example legible, and the example makes the next struggle productive.
-- **"Examples are a safe default because they cannot harm anyone."** They can, for learners who already have the knowledge, and they can quietly replace the retrieval practice that facts need.
+- **"Examples are a safe default because they cannot harm anyone."** They can, for learners who already have the knowledge, and they can quietly replace the [[retrieval-spacing-interleaving|retrieval practice]] that facts need.

@@ -55,7 +55,7 @@ Four of the sixteen formal checklist criteria are proactively prevented during g
 
 The wrong answers are the most informative result. In one worked example, a transcript contrasted descriptive and educational approaches with problematic ones, and the extracted concept flattened that into three equivalent categories. The generated item then asked which two approaches were discussed, and the intended grouping was lost. Every one of the fifteen outright errors originated upstream, in concept extraction or rewriting, not in the question itself.
 
-Two patterns recurred in what instructors rejected. Examples presented as illustration were treated as core content, so questions became technically accurate but misaligned. And nuance was compressed into false definitiveness: a qualified explanation could come back as a stem asking for THE [[primary-education|primary]] characteristic, which narrows the original claim in a way the source never did.
+Two patterns recurred in what instructors rejected. Examples presented as illustration were treated as core content, so questions became technically accurate but misaligned. And nuance was compressed into false definitiveness: a qualified explanation could come back as a stem asking for THE primary characteristic, which narrows the original claim in a way the source never did.
 
 The authors draw a useful line from this. Items targeting declarative, explicitly stated knowledge came out cleanly as single-best-answer questions. Items meant to assess contextual, procedural or inferential knowledge produced ambiguity and overlapping options far more often.
 

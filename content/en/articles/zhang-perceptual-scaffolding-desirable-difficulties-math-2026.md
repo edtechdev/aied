@@ -22,7 +22,7 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Zhang, Pradhan, Lee, Pei, Sales and Ottmar fit a cue-condition-specific [[knowledge-tracing|Bayesian knowledge tracing]] (BKT) model to an open dataset of 688 U.S. sixth graders solving order-of-operations problems, testing how congruent and incongruent spacing and color cues embedded in the [[visualization|training materials]] shifted guessing, slipping, learning and forgetting. Congruent cues raised guessing and lowered slipping — immediate scaffolding — while incongruent color cues impaired immediate performance yet produced the highest learning rate and the lowest forgetting rate, the signature of a [[desirable-difficulties|desirable difficulty]]. BKT-based classifications of the cues aligned with behavior-based classifications for five of eight cue conditions, supporting the framework as a lens on the assistance dilemma of perceptual [[scaffolding|support]] in math education.
+> **Synthesis:** Zhang, Pradhan, Lee, Pei, Sales and Ottmar fit a cue-condition-specific [[knowledge-tracing|Bayesian knowledge tracing]] (BKT) model to an open dataset of 688 U.S. sixth graders solving order-of-operations problems, testing how congruent and incongruent spacing and color cues embedded in the [[visualization|training materials]] shifted guessing, slipping, learning and forgetting. Congruent cues raised guessing and lowered slipping — immediate scaffolding — while incongruent color cues impaired immediate performance yet produced the highest learning rate and the lowest forgetting rate, the signature of a [[desirable-difficulties|desirable difficulty]]. BKT-based classifications of the cues aligned with behavior-based classifications for five of eight cue conditions, supporting the framework as a lens on the assistance dilemma of perceptual [[scaffolding|support]] in [[math-education|math education]].
 
 ## Key Findings
 
@@ -39,7 +39,7 @@ The intervention embedded spacing and color cues around the operators of three-o
 
 The guessing and slipping results distinguish the two ways congruent cues help. Higher guessing means students who had not mastered the operational rules could still land on the correct high-precedence suboperation from the visual salience of the highlight; lower slipping means students who knew the rules made fewer careless errors. Both moved in the scaffold direction for CSCC, CSNC and NSCC. The model's prediction performance was comparable across conditions — accuracy 0.691 to 0.708, F1-score 0.724 to 0.750, RMSE 0.443 to 0.450 — so the parameter differences sit on models of roughly equal quality.
 
-The behavioral appendix reproduces the same rank order: intervention accuracy rose significantly for NSCC (B = 0.30, p = .006), ISCC (B = 0.27, p = .013), CSNC (B = 0.39, p = .001) and CSCC (B = 0.34, p = .001) relative to the no-cue condition, with pretest accuracy as a covariate and teacher as a random effect.
+The behavioral appendix reproduces the same rank order: intervention accuracy rose significantly for NSCC (B = 0.30, p = .006), ISCC (B = 0.27, p = .013), CSNC (B = 0.39, p = .001) and CSCC (B = 0.34, p = .001) relative to the no-cue condition, with pretest accuracy as a covariate and [[teacher-role|teacher]] as a random effect.
 
 ## Incongruent Color Cues as Desirable Difficulties
 
@@ -56,7 +56,7 @@ The second research goal was methodological: can BKT parameters stand in for the
 - **Instructional designers.** Design math materials by the two perceptual levers, not one. Congruent spacing around high-order operators scaffolded both immediate solving and, in the CSNC condition, later retention (learning rate 0.0341), while incongruent color traded immediate accuracy for the highest learning rate (0.0379) and lowest forgetting rate (0.0054) — a textbook desirable-difficulty profile worth exploiting deliberately in practice sets.
 - **Instructional designers.** Expect an immediate-performance dip when introducing misleading cues. NSIC's guessing rate fell to 0.190, so teachers and platforms that adopt incongruent color to build retention should expect lower in-intervention scores and should not read that dip as failure of learning (the behavioral post-test model showed learning only in CSNC, B = 0.33, p = .011).
 - **Instructional designers.** Do not treat the retention benefit as established yet. The learning and forgetting differences behind the desirable-difficulty claim only approached significance, so adoption should be framed as promising design rather than confirmed effect.
-- **Instructional designers.** Treat this as one more reason to check the visual presentation of math in digital tools. The intervention was fully online (Pavlovia) with feedback and worked examples, and the cue effect showed up in an open dataset — perceptual formatting is a measurable design variable in the same systems that host AI tutoring.
+- **Instructional designers.** Treat this as one more reason to check the visual presentation of math in digital tools. The intervention was fully online (Pavlovia) with feedback and worked examples, and the cue effect showed up in an open dataset — perceptual formatting is a measurable design variable in the same systems that host [[intelligent-tutoring|AI tutoring]].
 
 ## Limitations
 

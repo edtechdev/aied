@@ -69,7 +69,7 @@ Discriminant validity between capability and perceived behavioral control is to 
 ## Limitations
 
 - The model has not been empirically validated; the author states that its structural plausibility still requires testing against the disconfirmation conditions, and the paper presents no data of its own.
-- Causal ordering remains theoretical. Until longitudinal or quasi-experimental designs separate capability, belief, intention and behavior, the upstream placement of AI-TPACK is an argument rather than a finding.
+- Causal ordering remains theoretical. Until [[longitudinal-research|longitudinal]] or quasi-experimental designs separate capability, belief, intention and behavior, the upstream placement of AI-TPACK is an argument rather than a finding.
 - The model deliberately brackets AI co-agency, so it explains teachers' adoption decisions and their enactment but not the distribution of agency during human–AI instruction — a boundary the author expects to narrow as classroom AI grows more autonomous.
 - Scope exclusions are acknowledged: the model is silent on student-level outcomes, may need adaptation across school phases, subjects and national policy contexts, and does not yet incorporate teacher [[anxiety-and-stress|anxiety]] about job displacement, trust or professional identity.
 

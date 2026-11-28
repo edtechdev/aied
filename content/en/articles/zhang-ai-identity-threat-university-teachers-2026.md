@@ -1,6 +1,6 @@
 ---
 title: "AI Identity Threat and Job Crafting Among University Teachers"
-created: "2026-11-27T13:20:00-05:00"
+created: "2026-11-27T13:14:50-05:00"
 updated: "2026-11-27T13:20:00-05:00"
 type: article
 published: "2026-11-16"
@@ -43,7 +43,7 @@ verified: [citation, numbers]
 
 Data were collected in February, April, and July 2026 at two provincially administered comprehensive universities in central China, approximately two and three months apart. The baseline group included 563 teachers; 544 responded at T2 (96.6%) and 526 at T3 (93.4%). At baseline, 68.4% were women, 72.8% held a doctorate, and 75.5% were in the lecturer-or-below category; natural sciences accounted for 40.5%. AI identity threat was measured with 12 adapted items on a seven-point agreement scale (α = 0.955–0.958), supervisor-directed feedback seeking with five items on a seven-point frequency scale (α = 0.923–0.938), and individual job crafting with six items on a seven-point frequency scale (α = 0.940–0.945). The feedback and crafting items were answered in relation to AI use or AI-related changes in academic work.
 
-The [[primary-education|primary]] random-intercept cross-lagged panel model used 69 item indicators with scalar invariance constraints and fit as χ²(2301) = 2896.517, CFI = 0.983, TLI = 0.983, RMSEA = 0.021 (90% CI [0.019, 0.024]), and SRMR = 0.029. Separate measurement models for each construct met strict-invariance criteria; strict-model CFI values were 0.989 for threat, 0.985 for feedback seeking, and 0.981 for crafting. The authors note that high alpha values may reflect scale length and overlapping item content, especially repeated wording about respect and recognition among the threat items.
+The primary random-intercept cross-lagged panel model used 69 item indicators with scalar invariance constraints and fit as χ²(2301) = 2896.517, CFI = 0.983, TLI = 0.983, RMSEA = 0.021 (90% CI [0.019, 0.024]), and SRMR = 0.029. Separate measurement models for each construct met strict-invariance criteria; strict-model CFI values were 0.989 for threat, 0.985 for feedback seeking, and 0.981 for crafting. The authors note that high alpha values may reflect scale length and overlapping item content, especially repeated wording about respect and recognition among the threat items.
 
 ## What changed within teachers
 

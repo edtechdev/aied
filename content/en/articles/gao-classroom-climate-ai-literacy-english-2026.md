@@ -1,6 +1,6 @@
 ---
 title: "Classroom Social Climate, AI Literacy, and Student Engagement in AI-Mediated English Learning: Linear and Configurational Perspectives"
-created: "2026-11-27T14:00:00-05:00"
+created: "2026-11-27T13:14:50-05:00"
 updated: "2026-11-27T14:00:00-05:00"
 type: article
 published: "2026-11-10"
@@ -35,7 +35,7 @@ verified: [citation, numbers]
 1. **One university, one questionnaire.** All 570 participants were EFL students at a single university in eastern China who reported using AI tools for English learning in the preceding semester.
 2. **Two complementary analyses were combined.** Net statistical associations were estimated with structural equation modeling, while fuzzy-set analysis identified combinations of conditions linked to high and low engagement.
 3. **Climate and AI literacy both tracked engagement.** Each resource was directly associated with engagement and also associated with resilience and self-efficacy.
-4. **Psychological resources carried part of the association.** Resilience and self-efficacy were each linked to engagement, and the indirect routes through them were statistically supported in the [[primary-education|primary]] model.
+4. **Psychological resources carried part of the association.** Resilience and self-efficacy were each linked to engagement, and the indirect routes through them were statistically supported in the primary model.
 5. **Nothing was necessary on its own.** No individual condition reached the necessity threshold for either high or low engagement.
 6. **Different combinations accompanied high and low engagement.** Supportive climate paired with a psychological resource, or AI literacy paired with a psychological resource, appeared in the high-engagement solutions; low engagement clustered around several absent resources.
 7. **The indirect paths were fragile.** A method-factor sensitivity analysis reduced one path and removed statistical support for some of the indirect associations.

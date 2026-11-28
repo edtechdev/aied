@@ -37,7 +37,7 @@ verified: [citation, numbers]
 
 ## Three families, three functions
 
-The review's taxonomy is not a list of tricks but a functional sorting. Zero-shot prompting, in which the user instructs without worked examples, is where most [[generative-ai|GenAI]] use begins and is the family most accessible to non-experts: modest wording changes — clarifying intent, naming an audience, constraining format — move output quality, though the same logics stay sensitive to under-specification. Few-shot prompting adds exemplars and so stabilizes a pattern the user finds easier to demonstrate than to describe; its cost is preparation and the risk that poor exemplars narrow the space or reproduce surface form. Chain-of-thought prompting structures intermediate reasoning, which suits inference and multistep judgment but can add verbosity and the appearance of rigor without the substance.
+The review's taxonomy is not a list of tricks but a functional sorting. Zero-shot prompting, in which the user instructs without [[worked-examples|worked examples]], is where most [[generative-ai|GenAI]] use begins and is the family most accessible to non-experts: modest wording changes — clarifying intent, naming an audience, constraining format — move output quality, though the same logics stay sensitive to under-specification. Few-shot prompting adds exemplars and so stabilizes a pattern the user finds easier to demonstrate than to describe; its cost is preparation and the risk that poor exemplars narrow the space or reproduce surface form. Chain-of-thought prompting structures intermediate reasoning, which suits inference and multistep judgment but can add verbosity and the appearance of rigor without the substance.
 
 The authors are careful about what that sorting licenses. The families overlap, several logics sit on their boundaries, and the specialized logics are compositions of the three rather than a fourth family. Their warning is aimed at the genre as much as at the field: a longer inventory of named methods is not progress if none of it tells a user which method fits the task in front of them.
 
@@ -51,12 +51,12 @@ For flexible goals the authors describe iterative context-building — explorato
 
 Attention marking addresses what comes after a usable draft exists. Rather than asking for a rewrite, the user pastes the output back with annotations — square brackets, slashes, double hyphens, brief comments — and instructs the model to revise only what is marked. The authors illustrate the underlying idea with a riddle ("I am between 7 and 9 but not 8") whose answer shifts when a phrase is quoted or a bracketed hint is appended. Their demonstrations used GPT-4.1 through Poe in March 2026.
 
-The same practice appears inside specialized logics. Directional Stimulus Prompting has the model generate its own hints before answering, which turns a manual annotation into a procedural step and makes the interaction look more tool-like from the user's side; its educational extension cycles hints with learner feedback until the task is clear. That is the partner-tool duality: tool-like in orchestration, partner-like in use, from one system.
+The same practice appears inside specialized logics. Directional Stimulus Prompting has the model generate its own hints before answering, which turns a manual annotation into a procedural step and makes the interaction look more tool-like from the user's side; its educational extension cycles hints with [[feedback|learner feedback]] until the task is clear. That is the partner-tool duality: tool-like in orchestration, partner-like in use, from one system.
 
 ## What this means for practice
 
 - **Instructors.** teach the goal question before the prompt template. Ask students whether they know what a good answer looks like yet; if not, the first prompts should surface options, not demand a deliverable.
-- **Instructional designers.** build the two modes into an assignment's scaffolding — an exploratory phase for framing and a structured phase for execution — rather than providing one exemplary prompt that implies the goal was never in question.
+- **Instructional designers.** build the two modes into an assignment's [[scaffolding]] — an exploratory phase for framing and a structured phase for execution — rather than providing one exemplary prompt that implies the goal was never in question.
 - **Students.** when an output is nearly right, annotate the parts that need work and ask for a targeted revision; regenerating the whole draft discards what was already acceptable.
 - **Researchers.** treat goal conditions as a variable. Prompt designs alone may not capture partner-mode work, so record the turns in which the task became clear, and what was taken up or dropped.
 

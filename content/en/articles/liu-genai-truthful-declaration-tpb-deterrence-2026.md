@@ -62,7 +62,7 @@ That caveat matters for how the page should be used. The robust finding — the 
 
 - **Instructors.** State the declaration threshold explicitly and apply it identically across assignments. Ambiguity about what counts as reportable use is what makes a declaration feel risky rather than routine.
 - **Administrators.** Treat the declaration form and the misconduct process as one system. If truthful disclosure reliably triggers investigation, students will rationally decline to disclose, and the transparency data the institution collects will describe the careful students rather than the actual use.
-- **Assessment designers.** Separate "what did you use" from "was it permitted" in the workflow so that a declaration cannot automatically become an accusation. The model implies those two questions carry opposite motivational weight.
+- **Assessment designers.** Separate "what did you use" from "was it permitted" in the workflow so that a declaration cannot automatically become an accusation. The model implies those two questions carry opposite [[motivation|motivational]] weight.
 - **Policymakers.** Invest in detection credibility for concealment rather than in escalation of penalties. The severity paths were negative or unstable, while the detection-certainty path was consistently positive.
 
 ## Limitations

@@ -1,7 +1,7 @@
 ---
 title: Technology Adoption Models
 created: "2026-08-18T14:55:00-04:00"
-updated: "2026-11-28T16:10:00-05:00"
+updated: "2026-11-28T16:25:00-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, technology-acceptance-model]
@@ -33,7 +33,7 @@ connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, high-school-genai-ac
 ## The model family
 
 ### Technology Acceptance Model (TAM)
-Proposed by Davis (1989), TAM explains adoption through two core beliefs — **Perceived Usefulness (PU)** and **Perceived Ease of Use (PEOU)** — which shape users' **Attitude (ATT)**, then **Behavioral Intention (BI)**, then actual usage. Grounded in information-systems theory (adapted from the Theory of Reasoned Action), TAM has become the dominant framework for [[generative-ai|GenAI]] adoption in education. In educational GenAI research it is frequently extended with [[ai-literacy|AI literacy]], [[trust|trust]], social influence, [[self-determination-theory|self-determination]], and **critical use** to capture adoption complexity beyond simple uptake.
+Proposed by Davis (1989), TAM explains adoption through two core beliefs — **Perceived Usefulness (PU)** and **Perceived Ease of Use (PEOU)** — which shape users' **Attitude (ATT)**, then **Behavioral Intention (BI)**, then actual usage. Grounded in information-[[learning-environments-as-systems|systems theory]] (adapted from the Theory of Reasoned Action), TAM has become the dominant framework for [[generative-ai|GenAI]] adoption in education. In educational GenAI research it is frequently extended with [[ai-literacy|AI literacy]], [[trust|trust]], social influence, [[self-determination-theory|self-determination]], and **critical use** to capture adoption complexity beyond simple uptake.
 
 ### UTAUT / UTAUT2 / UTAUT3
 The **Unified Theory of Acceptance and Use of Technology** consolidates TAM with eight prior models into four core determinants — performance expectancy, effort expectancy, social influence, and facilitating conditions (with UTAUT2 adding hedonic motivation, price value, and habit; UTAUT3 adding personal innovativeness). UTAUT is applied across teacher and student populations: [[mathematics-teachers-chatbot-motivation-2026|Austrian secondary math teachers]] (UTAUT with 448 teachers), [[pre-service-science-teachers-ai-perceptions-2026|pre-service science teachers in Ghana]] (UTAUT + TPB), and [[tian-genai-learning-adoption-pathways-2026|students in Lesotho]] (UTAUT3 + ARCS, using PLS-SEM and fsQCA). [[jacome-vasconez-chatgpt-adoption-xai-2026|Jácome-Vásconez et al.]] extend UTAUT2 with explainable AI (Random Forest, SHAP, NCA, IPMA, K-Means) for 522 university students, finding **habit** the strongest predictor of ChatGPT intention and showing that **effort expectancy is a necessary condition rather than a linear driver** — a result only visible when XAI complements the regression.
@@ -76,7 +76,7 @@ Adding a [[tpack|TPACK]]-family capability alongside belief frameworks such as t
 
 In a two-wave interview study of 22 faculty, learning more about AI made some more cautious rather than more accepting, reversing the model's assumed direction from experience to ease of use ([[stalboerger-faculty-perceptions-2026|Stalboerger et al., 2026]]).
 
-Even a clean interface win need not move intention: when adults aged 18 to 25 looked for university program information through a grounded chatbot or the program's website. Every perceptual measure favored the chatbot while behavioral intention to use it again did not differ, and technology readiness moderated the size of the advantage, with the least comfortable users gaining least ([[ai-conversational-interfaces-information-seeking-2026|Goebert et al., 2026]]).
+Even a clean interface win need not move intention: when adults aged 18 to 25 looked for university program information through a grounded [[conversational-ai|chatbot]] or the program's website. Every perceptual measure favored the chatbot while behavioral intention to use it again did not differ, and technology readiness moderated the size of the advantage, with the least comfortable users gaining least ([[ai-conversational-interfaces-information-seeking-2026|Goebert et al., 2026]]).
 
 ## Limits and extensions
 
@@ -90,13 +90,13 @@ A recent extension inverts the usual direction, placing [[discipline-specific-ai
 
 **Usefulness can belong to the task set rather than the tool.** In four focus groups with 26 STEM undergraduates, the same discussion board was worth their time when the prompt asked for application or showed how classmates reasoned, and busywork when it asked for restatement ([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner and Nugent, 2026]]). The authors state the conclusion as a TAM claim: perceived usefulness attaches to how the prompt is built rather than to the presence of the board.
 
-**Task–technology fit as a parallel path, and necessity as a separate question.** Most extensions above add constructs *inside* the belief model. One sibling framework that TAM studies rarely carry is Task–Technology Fit, which asks whether a tool's capabilities match the demands of the specific task. [[chu-design-students-ai-agent-tam-ttf-2026|Chu and Liu (2026)]] joined the two in 405 design graduate students at Chinese universities, and fit acted as a second route into attitude rather than a determinant of usefulness.
+**Task–technology fit as a parallel path, and necessity as a separate question.** Most extensions above add constructs *inside* the belief model. One sibling framework that TAM studies rarely carry is Task–Technology Fit, which asks whether a tool's capabilities match the demands of the specific task. [[chu-design-students-ai-agent-tam-ttf-2026|Chu and Liu (2026)]] joined the two in 405 design [[graduate-education|graduate]] students at Chinese universities, and fit acted as a second route into attitude rather than a determinant of usefulness.
 
 Task characteristics fed fit at β = 0.322 and technology characteristics at β = 0.266. Fit then fed attitude at β = 0.224, beside perceived usefulness (0.376) and perceived ease of use (0.185), and attitude fed intention at β = 0.388. Self-efficacy carried the largest upstream coefficients, 0.458 on usefulness and 0.394 on ease of use. Perceived enjoyment raised ease of use (0.220) and left usefulness untouched (−0.033, p = 0.483) — an instrumental/affective split the classic model does not draw.
 
 The methodological addition is the more transferable part. A multilayer-perceptron network reproduced the PLS-SEM importance ranking in all four models. Necessary condition analysis then found only two floors: self-efficacy for usefulness (d = 0.125, p = 0.015) and attitude for intention (d = 0.132, p < 0.001). Attitude at 22.1%, 34.3% and 46.4% of its scale was required for intention at 80%, 90% and 100%, so attitude behaves as a gate rather than a weight, which is a different claim from a path coefficient of 0.388. The caution sits in the outcome: R² = 0.150 and Q² = 0.011 for intention say the ten hypothesized paths leave most of the variance elsewhere.
 
-**Design features upstream of the beliefs, and importance that is not necessity.** [[zhang-ai-enhanced-systems-adoption-ann-nca-2026|Zhang, Xin and Qing (2026)]] put six system features in front of the two TAM beliefs for 301 Chinese university students, borrowing a stimulus–organism–response frame. Personalization and interactivity moved perceived usefulness alone, while intelligence and content completeness moved ease of use alone. Responsiveness moved both; anthropomorphism moved neither. The model explained R² = 0.244 of intention (SRMR = 0.033), with ease of use ahead of usefulness on intention (β = 0.340 against 0.265). Ten-fold cross-validated network importance agreed, ranking ease of use at 100% against 84.70% for usefulness.
+**Design features upstream of the beliefs, and importance that is not necessity.** [[zhang-ai-enhanced-systems-adoption-ann-nca-2026|Zhang, Xin and Qing (2026)]] put six system features in front of the two TAM beliefs for 301 Chinese university students, borrowing a stimulus–organism–response frame. [[personalized-learning|Personalization]] and interactivity moved perceived usefulness alone, while intelligence and content completeness moved ease of use alone. Responsiveness moved both; anthropomorphism moved neither. The model explained R² = 0.244 of intention (SRMR = 0.033), with ease of use ahead of usefulness on intention (β = 0.340 against 0.265). Ten-fold cross-validated network importance agreed, ranking ease of use at 100% against 84.70% for usefulness.
 
 Necessary condition analysis then separated influence from requirement. Ease of use, the top-ranked predictor, failed outright (d = 0, p = 0.592). Usefulness was necessary but small (d = 0.027, p = 0.011). The authors read the split as a caution against treating a path coefficient as a floor. A strong coefficient says a unit of ease buys intention on average; only necessity says whether the other belief can be absent.
 
@@ -108,7 +108,9 @@ Risk's link to use also depends on the system: across the 49 TALIS 2024 systems 
 
 In a survey of 521 business undergraduates in Egypt, [[emadeldeen-ai-intention-business-tam-2026|EmadEldeen et al. (2026)]] found attitude the strongest path to intention and anxiety positively associated with perceived ease of use — which the authors read as contextual, not a general reversal.
 
-## Common Misconceptions**The intention family has a second member.** [[theory-of-planned-behavior|The theory of planned behavior]] keeps what TAM drops: the expectation of people who matter, and the person's felt control over acting at all. Studies here often merge the two, and the merge is worth naming, because the levers differ — a tool that looks useful may still go unused if students expect peers to disapprove or doubt they can comply without penalty.
+## Common Misconceptions
+
+**The intention family has a second member.** [[theory-of-planned-behavior|The theory of planned behavior]] keeps what TAM drops: the expectation of people who matter, and the person's felt control over acting at all. Studies here often merge the two, and the merge is worth naming, because the levers differ — a tool that looks useful may still go unused if students expect peers to disapprove or doubt they can comply without penalty.
 
 
 

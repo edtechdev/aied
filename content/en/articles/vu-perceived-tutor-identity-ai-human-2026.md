@@ -30,11 +30,11 @@ ai_assist:
 
 ## Key Findings
 
-- **Feedback quality did not split along tutor identity.** Median competence need satisfaction was identical under both labels, and 13 participants said the two sessions felt indistinguishable.
+- **[[ai-feedback-quality|Feedback quality]] did not split along tutor identity.** Median competence need satisfaction was identical under both labels, and 13 participants said the two sessions felt indistinguishable.
 - **Relatedness favored the human label, narrowly.** Median relatedness was higher for the human than for the AI, driven by "The tutor cares about me," though the gap did not survive correction.
 - **No survey difference survived correction.** Perceived autonomy support and enjoyment also leaned human, but none cleared the Bonferroni threshold.
 - **Care was the sticking point.** Eleven of 27 participants questioned whether an AI could genuinely care about them, and several read its praise, humor, and emoji as artificial rather than supportive.
-- **Human presence cut both ways.** Five participants reported more pressure or anxiety with the human tutor, while four said the human motivated them more; the same social presence reassured some and inhibited others.
+- **Human presence cut both ways.** Five participants reported more pressure or [[anxiety-and-stress|anxiety]] with the human tutor, while four said the human motivated them more; the same [[community-of-inquiry|social presence]] reassured some and inhibited others.
 - **Communication tracked the believed partner.** Nine participants used more casual language with the human tutor and eight used shorter, more explicit requests with the AI, while 14 reported no difference at all.
 
 ## One tutor behind both identities
@@ -53,7 +53,7 @@ Wilcoxon signed-rank tests found higher medians under the human label for autono
 
 Nineteen participants described a positive impression of the human tutor and 20 of the AI tutor; 13 said the delivery and style felt similar. What diverged was social meaning. Eleven questioned whether an AI could provide genuine connection, one asking directly "can a robot really care about me?" and another preferring a person who "has got my back" to a bot "simulating" the same support. Warmth read as scripted: one participant asked why an AI would say "haha" when it is not laughing.
 
-Human presence also created accountability that some students wanted and others avoided. Five reported more pressure or anxiety with the human tutor, including reluctance to ask questions or make mistakes, while others said knowing a person was there made them try harder — a [[motivation]] effect that ran through social presence rather than through any difference in the hints. Even errors were excused differently: one participant waved off an AI grading mistake as "just AI doesn't remember a lot," another forgave the human with "we humans make mistakes." Both excuses turn on the same [[trust]] question, answered by different beliefs about the tutor.
+Human presence also created accountability that some students wanted and others avoided. Five reported more pressure or anxiety with the human tutor, including reluctance to ask questions or make mistakes, while others said knowing a person was there made them try harder — a [[motivation]] effect that ran through social presence rather than through any difference in the hints. Even errors were excused differently: one participant waved off an [[automated-assessment|AI grading]] mistake as "just AI doesn't remember a lot," another forgave the human with "we humans make mistakes." Both excuses turn on the same [[trust]] question, answered by different beliefs about the tutor.
 
 ## Talking to a tutor you believe is a machine
 
@@ -73,7 +73,7 @@ Seven participants assumed the human would infer context and nuance, so they ela
 - No manipulation check was run, and several participants described the "human" tutor as scripted or AI-like, which would compress the difference between conditions.
 - The sample is 27 students from two courses at one institution, and the session was a single brief first encounter with an unfamiliar tutor rather than a term-long relationship.
 - The tutoring covered Explain-in-Plain-English problems, where correctness can be judged objectively; feedback on essays or historical argument would raise different [[trust]] questions.
-- The researcher who played the tutor also conducted the qualitative coding, and interview questions asked participants to explain differences they had just rated.
+- The researcher who played the tutor also conducted the [[qualitative-research|qualitative]] coding, and interview questions asked participants to explain differences they had just rated.
 - All outcomes are [[self-report-measures|self-reported]] perceptions, with no measure of learning, transfer, or subsequent help-seeking behavior.
 
 ## Citation

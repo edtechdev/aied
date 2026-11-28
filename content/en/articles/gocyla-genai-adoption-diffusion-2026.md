@@ -65,7 +65,7 @@ Of 252 responses, 234 were analysable. Thirty students piloted a five-point inst
 
 The sample is convenience-based, recruited through university mailing lists and information systems across several Polish institutions, so it cannot represent Polish higher education. Statistically it suits the estimator, and the sensitivity analysis in G*Power put the minimum detectable effect at f² = 0.056, while the confirmed paths ran as low as 0.028; the authors allow that the trialability null may reflect insufficient power.
 
-The paper also declines to look at consequences: whether intent predicts [[critical-thinking|critical thinking]], creativity or [[academic-integrity|academic integrity]] is left to future research, so it describes the spread of a tool without saying what the spread does to learning.
+The paper also declines to look at consequences: whether intent predicts [[critical-thinking|critical thinking]], [[creativity]] or [[academic-integrity|academic integrity]] is left to future research, so it describes the spread of a tool without saying what the spread does to learning.
 
 ## What this means for practice
 

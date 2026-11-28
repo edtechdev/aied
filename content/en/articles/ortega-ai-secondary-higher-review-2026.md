@@ -67,7 +67,7 @@ The discussion expands beyond the six included studies to related reviews about 
 - Screening and quality appraisal were conducted primarily by one reviewer; external cross-checking covered only a subset.
 - Higher-education samples predominate, so generalization to secondary students is limited.
 - The search used narrow keyword combinations requiring all three conceptual blocks to appear together, which the authors note produced a small final set.
-- Most included studies were cross-sectional, so predictive language in the [[primary-education|primary]] sources does not establish causal or developmental order.
+- Most included studies were cross-sectional, so predictive language in the primary sources does not establish causal or developmental order.
 
 ## Citation
 Ortega Caballero M, Gómez-Alvado Abderrahman V, Ortega Caballero I and Nieto Regaña I (2026) Artificial Intelligence in Secondary and Higher Education: A Systematic Review of Learning, Motivations, Academic Emotions and Educational Risks. International Journal of Educational Methodology 12(4):271–285. https://doi.org/10.12973/ijem.12.4.271

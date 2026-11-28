@@ -65,7 +65,7 @@ The development ran from September 27 to October 4, 2026, through eight versions
 - No real students have used the agent, and no student has used it in a course; the planned pre/post pilot has not been run.
 - The evidence is circular: the author wrote the personas and the scoring rules, and the same model family generated both the persona responses and the agent's replies.
 - The four-outcome scheme is proposed, not validated; whether its scores track a validated concept inventory is untested, as is agreement with instructor scoring of transcripts.
-- Some failures persisted through version 8, including improvised probes that leave the setting or lean toward the answer, occasional cap violations, unprompted empathy, and generous scoring of tentative answers.
+- Some failures persisted through version 8, including improvised probes that leave the setting or lean toward the answer, occasional cap violations, unprompted [[empathy]], and generous scoring of tentative answers.
 - The agent does not authenticate, so a student with another person supplying responses in real time can score well; proctoring and transcript review are needed where identity matters.
 - The full system prompt and question bank are not released with the paper, so the design rules cannot be reproduced directly from the text.
 

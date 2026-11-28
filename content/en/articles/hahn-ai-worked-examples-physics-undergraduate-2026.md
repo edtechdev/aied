@@ -61,7 +61,7 @@ The preference data matter for implementation. Students given a choice overwhelm
 
 - **Instructors.** Keep the worked example as the core artifact. Add a conversational layer only where it serves a specific need — follow-up questions, alternative explanations, navigation — and state that purpose to students.
 - **Physics faculty developers.** Treat usability gains as a separate outcome from learning gains. Ask students both, and do not read a smoother experience as evidence of deeper understanding.
-- **Instructional designers.** Preserve the solution structure of a proven worked example when adding AI delivery; change the channel, not the scaffolding, so the comparison stays interpretable.
+- **Instructional designers.** Preserve the solution structure of a proven worked example when adding AI delivery; change the channel, not the [[scaffolding]], so the comparison stays interpretable.
 - **Researchers.** Report follow-up tests with their attrition and baseline balance. Short-term, equal-outcome comparisons are the norm in this literature and cannot distinguish "no benefit" from "benefit that fades".
 
 ## Limitations

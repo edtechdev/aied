@@ -936,13 +936,9 @@ concepts:
   graduate-education:
     title: Graduate Education
     aliases:
-    - doctoral
     - doctoral students
-    - graduate
     - graduate education
     - graduate school
-    - graduates
-    - master's
     - phd
     - postgraduate
     - postgraduate education
@@ -1151,8 +1147,6 @@ concepts:
     aliases:
     - learners and students
     - students and learners
-    - learner population
-    - student population
   learner-identity:
     title: Learner Identity
     aliases:
@@ -1355,7 +1349,6 @@ concepts:
     - elementary education
     - elementary school
     - grade school
-    - primary
     - primary education
     - primary school
   secondary-education:

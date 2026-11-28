@@ -45,7 +45,7 @@ verified: [citation, numbers]
 
 The comparison is easy to misread as AI versus human, and the paper is explicit that it is not. In the AI condition, a model received test performance data and prompts and produced the feedback. In the hybrid condition, course educators first wrote rule-based formative feedback linked to assessment criteria, item mappings, performance bands and learning objectives, drawing on Sadler and Harden; those rules ran through Excel automation that analyzed performance by topic and learning outcome. [[generative-ai|ChatGPT]] 5.0 was then used to extend that educator-validated feedback with personalized feedforward.
 
-That ordering matters for what the study can claim. The AI did not perform the [[primary-education|primary]] analysis of student performance in the hybrid arm, so the difference under test is whether a student notices educator-designed structure behind the feedback, not whether a human or a machine wrote the sentences.
+That ordering matters for what the study can claim. The AI did not perform the primary analysis of student performance in the hybrid arm, so the difference under test is whether a student notices educator-designed structure behind the feedback, not whether a human or a machine wrote the sentences.
 
 ## What students reported, and what the average hides
 

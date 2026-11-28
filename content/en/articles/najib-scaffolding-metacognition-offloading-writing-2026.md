@@ -25,25 +25,25 @@ ai_assist:
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Najib surveyed 248 Indonesian university students who use [[generative-ai|generative AI]] for English academic writing and modeled the paths between [[scaffolding|instructional scaffolding]], [[metacognition|metacognitive awareness]], AI-induced [[cognitive-offloading|cognitive offloading]] and self-reported independent writing competence. Both pedagogical structure and metacognitive awareness were negatively associated with offloading, offloading was negatively associated with competence, and the indirect paths were significant — so offloading behaves as the mechanism through which teaching and self-regulation reach writing. The finding to trust is the shape of the model, not its size: every variable comes from one self-report questionnaire, so "competence" here is students' judgment of their own independence, not a writing assessment.
+> **Synthesis:** Najib surveyed 248 Indonesian university students who use [[generative-ai|generative AI]] for English [[writing-education|academic writing]] and modeled the paths between [[scaffolding|instructional scaffolding]], [[metacognition|metacognitive awareness]], AI-induced [[cognitive-offloading|cognitive offloading]] and [[self-report-measures|self-reported]] independent writing competence. Both [[pedagogy|pedagogical]] structure and metacognitive awareness were negatively associated with offloading, offloading was negatively associated with competence, and the indirect paths were significant — so offloading behaves as the mechanism through which teaching and [[self-regulated-learning|self-regulation]] reach writing. The finding to trust is the shape of the model, not its size: every variable comes from one self-report questionnaire, so "competence" here is students' judgment of their own independence, not a writing assessment.
 
 ## Key Findings
 
 - **Scaffolding was associated with less offloading.** Students who reported more instructional structure around AI use reported delegating less of their writing to the tool, and scaffolding also had a direct positive path to independent writing competence.
-- **Metacognitive awareness carried the stronger associations.** Its path to offloading was the largest in the model, and its direct path to competence exceeded scaffolding's, which places self-regulation above instructional design in this sample.
+- **Metacognitive awareness carried the stronger associations.** Its path to offloading was the largest in the model, and its direct path to competence exceeded scaffolding's, which places self-regulation above [[learning-design|instructional design]] in this sample.
 - **Offloading predicted lower independent competence.** Students who reported more delegation also reported less confidence in writing without the tool, which is what makes offloading a mechanism rather than a side effect.
 - **Both mediation paths were significant.** Offloading mediated the association of scaffolding with competence and the association of metacognitive awareness with competence.
 - **The model explained a moderate share of variance.** Measurement was assessed through indicator reliability, internal consistency, convergent validity and discriminant validity before any structural path was read.
-- **The sample was screened hard.** Of 265 responses, 248 survived screening for missing data, uniform responding and eligibility; participants were 19 to 24 years old, 62.5% female, across several disciplines including English language education and informatics.
+- **The sample was screened hard.** Of 265 responses, 248 survived screening for missing data, uniform responding and eligibility; participants were 19 to 24 years old, 62.5% female, across several disciplines including English [[language-learning|language education]] and informatics.
 
 In the structural model, scaffolding to offloading was β = 0.312 (t = 4.215), metacognitive awareness to offloading β = 0.385 (t = 5.182), offloading to competence β = 0.284 (t = 3.941), scaffolding to competence β = 0.245 (t = 3.112), and metacognitive awareness to competence β = 0.321 (t = 4.428). The indirect paths through offloading were β = 0.089 and β = 0.109, both significant at p < .01; the coefficients of determination were R² = 0.384 and a reported 49.2%.
 
 ## What this means for practice
 
-- **Instructors.** Structure the AI use, not just the task. The scaffolding path means students who were given staged guidance, feedback and explicit process steps reported delegating less of their writing to the tool.
+- **Instructors.** Structure the AI use, not just the task. The scaffolding path means students who were given staged guidance, [[feedback|feedback]] and explicit process steps reported delegating less of their writing to the tool.
 - **Instructors.** Teach the self-monitoring, because it carried the larger association. Asking students to plan, monitor and evaluate their own drafting before consulting the model is the move the model favors.
 - **Writing program leads.** Treat "independent competence" as a design target with a measure attached. The study's own measure is self-report, so a program that wants the claim needs a writing sample before and after, not a survey.
-- **Researchers.** The model is cross-sectional and single-source. Common-method variance is a live alternative explanation for every path reported here, and a longitudinal design with independent writing scores is the obvious next step.
+- **Researchers.** The model is cross-sectional and single-source. Common-method variance is a live alternative explanation for every path reported here, and a [[longitudinal-research|longitudinal design]] with independent writing scores is the obvious next step.
 
 ## Limitations
 

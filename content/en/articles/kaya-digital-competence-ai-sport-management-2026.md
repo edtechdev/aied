@@ -1,6 +1,6 @@
 ---
 title: "Multidimensional Associations Between Digital Competence and AI-Related Competencies in Sport Management Students"
-created: "2026-11-27T14:40:00-05:00"
+created: "2026-11-27T13:14:50-05:00"
 updated: "2026-11-27T14:40:00-05:00"
 type: article
 published: "2026-10-29"
@@ -66,7 +66,7 @@ After Holm correction, the formal-education groups differed only on AI Literacy 
 - Formal AI education and AI tool use were single binary [[self-report-measures|self-report]] items with no detail on duration, quality, tool type or purpose.
 - Postgraduates were only 5.5% of the sample and were analyzed with undergraduates, with no separate sensitivity analysis.
 - The Turkish MAILS was evaluated in the same sample used for the substantive analyses, without separate pilot testing, cognitive interviewing or independent cross-cultural validation.
-- Some conceptual overlap between COBADI® Problem-Solving and MAILS AI [[problem-solving|Problem Solving]] may have contributed to the observed associations, and [[primary-education|primary]] models were not adjusted for covariates.
+- Some conceptual overlap between COBADI® Problem-Solving and MAILS AI [[problem-solving|Problem Solving]] may have contributed to the observed associations, and primary models were not adjusted for covariates.
 
 ## Citation
 Kaya A, Yurtseven CN, Öz F, Çamiçi F, Bayansalduz M, Ekinci S and Turhal SN (2026) Multidimensional Associations Between Digital Competence and AI-Related Competencies in Sport Management Students. Behavioral Sciences 16:2032. https://doi.org/10.3390/bs16112032

@@ -58,7 +58,7 @@ The phases are constituted by demands rather than content, which is why the preb
 
 ## Stances: expert, character, maieutic
 
-An Expert agent holds knowledge the learner does not: it may explain, supply worked examples, and press toward application, but not withhold what the learner needs in order to elicit it. A Character agent holds a role rather than knowledge, and may respond in character, resist, and react, but not step outside the role to instruct or evaluate. A Maieutic agent holds no position on the content: it may question and return a formulation for confirmation, but not interpret, advise, or answer.
+An Expert agent holds knowledge the learner does not: it may explain, supply [[worked-examples|worked examples]], and press toward application, but not withhold what the learner needs in order to elicit it. A Character agent holds a role rather than knowledge, and may respond in character, resist, and react, but not step outside the role to instruct or evaluate. A Maieutic agent holds no position on the content: it may question and return a formulation for confirmation, but not interpret, advise, or answer.
 
 A preceding course tested the distinction. A Maieutic agent built to teach by never answering did not work: students were frustrated, because discovering what one does not know is difficult and a course is short. The [[scaffolding|scaffolding]] evidence predicts the same failure: low prior knowledge needs examples, while high prior knowledge benefits from reflection.
 
@@ -103,7 +103,7 @@ A chatbot that debriefs as well as a human does not thereby become answerable, a
 ## Limitations
 
 - One course, one teacher, one institution, and a cohort of 33 students; no data were collected or analyzed, no reflective output was examined, and there was no comparison group.
-- No analysis of agent errors or hallucinations was undertaken, and role drift was checked informally rather than tested.
+- No analysis of agent errors or [[hallucination-risk|hallucinations]] was undertaken, and role drift was checked informally rather than tested.
 - The agents run on a hosted model the vendor updates without notice, so what reproduces is the pedagogical specification rather than the behavior it produced.
 - The Briefer's diagnosis of prior knowledge proceeds through conversation and was not validated against an independent measure.
 - Two ethical arrangements rest on undertakings: the teacher's access to reflective conversations was governed by her promise, and no alternative route was specified in advance.

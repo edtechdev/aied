@@ -41,7 +41,7 @@ The [[rct|randomized controlled trial]] ran for two months starting in late Marc
 2. **The largest benefits went to the least-effective tutors.** Students of lower-rated tutors improved mastery by 9 p.p. (56% → 65%) and of lower-experienced tutors by 7 p.p. (61% → 68%); treated students of lower-rated/experienced tutors performed at or above the level of higher-rated/experienced tutors' students in the control group.
 3. **Tutoring language shifted toward high-quality strategies.** Treatment tutors were roughly 2 standard deviations more likely (log-odds) to prompt students to explain and ask questions to guide thinking, and less likely to give away the answer — a mechanism consistent with the [[learning-gains|learning gains]].
 4. **Extremely low cost.** Tutor CoPilot cost only ~\$20 per tutor annually based on usage during the study — orders of magnitude below traditional training programs.
-5. **No significant change in student survey outcomes** (perceived care, mindset, ratings) — the effects concentrated in the proximal mastery measure.
+5. **No significant change in student survey outcomes** (perceived care, [[mindset]], ratings) — the effects concentrated in the proximal mastery measure.
 6. **Proximal gains did not translate to end-of-year test scores.** No statistically significant improvement appeared on year-end math assessments, which the authors attribute to limited treatment exposure over the short (two-month) window.
 
 ## Tutor perceptions and limitations

@@ -42,7 +42,7 @@ A socialist humanist approach must also address the material and social realitie
 ## Limitations
 
 - This is a literature review with no primary data collection; its humanist framework is synthesized from Fromm, Knowles, and Mezirow, so it can propose a conceptual bridge but cannot report an effect size for any AI literacy program.
-- The author's own limitations section identifies significant "opaque areas" and a lack of extensive longitudinal data on the efficacy of different AI literacy programs.
+- The author's own limitations section identifies significant "opaque areas" and a lack of extensive [[longitudinal-research|longitudinal]] data on the efficacy of different AI literacy programs.
 - Scope is deliberately narrowed: the review does not explore socialist humanism as a political movement, the full breadth of adult learning theories, or specific AI literacy program efficacies.
 - No systematic search protocol or coding scheme is reported, and sources were identified partly through the Elicit research tool.
 

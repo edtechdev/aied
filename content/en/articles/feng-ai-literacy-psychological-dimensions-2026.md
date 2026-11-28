@@ -55,7 +55,7 @@ The review sorts AI literacy into four interacting constructs — cognition, emo
 
 The counts are uneven: reasoning appears in twenty articles, attitudes in sixteen, self-efficacy and motivation in nine each, metacognition in eight, cognitive readiness in seven, emotional readiness in six. Elements a questionnaire can ask about directly get measured; regulating one's response to a confident wrong answer is the least studied.
 
-The authors read this as support for importing [[self-determination-theory|self-determination theory]], the [[theory-of-planned-behavior|theory of planned behavior]] and UTAUT, and recommend structured [[reflection|reflection]], open discussion of uncertainty and ethical disagreement, and tasks that build [[motivation|intrinsic motivation]]. That is a [[curriculum-design|curriculum]] claim, not a measurement claim: nothing shows that raising emotional readiness improves AI use, only that the field placed it in the construct.
+The authors read this as support for importing [[self-determination-theory|self-determination theory]], the [[theory-of-planned-behavior|theory of planned behavior]] and [[technology-acceptance-model|UTAUT]], and recommend structured [[reflection|reflection]], open discussion of uncertainty and ethical disagreement, and tasks that build [[motivation|intrinsic motivation]]. That is a [[curriculum-design|curriculum]] claim, not a measurement claim: nothing shows that raising emotional readiness improves AI use, only that the field placed it in the construct.
 
 ## What the dimensions ask a school to change
 

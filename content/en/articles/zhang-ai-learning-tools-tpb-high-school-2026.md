@@ -32,7 +32,7 @@ ai_assist:
 ## Key Findings
 
 1. **Usefulness, not enjoyment, carried intention.** Students who saw AI tools as ways to understand material, check their own gaps, and save time were more willing to use them than students who found the tools merely pleasant.
-2. **Adult approval outweighed capability.** What teachers, parents, and peers expected mattered more than students' confidence in their own skill, so the social message may move intention more than another lesson on tool mechanics.
+2. **Adult approval outweighed capability.** What teachers, [[parents-and-families|parents]], and peers expected mattered more than students' confidence in their own skill, so the social message may move intention more than another lesson on tool mechanics.
 3. **Anxiety left intention intact but shrank actual use.** Anxious students still said they planned to use AI, yet reported less asking for help, less checking of answers, and less use of AI output.
 4. **The penalty was largest where the stakes are highest.** Anxiety's strongest negative path ran to applying AI output, where AI text enters a student's submitted work.
 5. **Confidence predicts who starts, not who judges well.** Perceived control mattered most for seeking help and least for evaluating responses, so skill-building buys entry more than judgment.
@@ -61,14 +61,14 @@ The gradient is one of difficulty: asking is cheap and reversible, judging takes
 
 The distinctive result is a dissociation: anxiety did not shift stated willingness (β = 0.056, p = 0.123), and its indirect effects through intention were nonsignificant (0.013 and 0.014, intervals crossing zero). Its influence ran directly and negatively to behavior: seeking (β = −0.112, p = 0.004), evaluating (β = −0.131), applying (β = −0.247).
 
-The authors' interpretation is dual-route: intention reports draw on reflective judgments about usefulness, approval, and capability, while anxiety surfaces at use, when a student weighs whether an answer is trustworthy and whether a teacher would read reliance as cheating. The weight of the two routes still needs replication. The result also supports a point about [[student-ai-interaction|student-AI interaction]]: what students say about AI and what they do with it need separate measurement.
+The authors' interpretation is dual-route: intention reports draw on reflective judgments about usefulness, approval, and capability, while anxiety surfaces at use, when a student weighs whether an answer is trustworthy and whether a [[teacher-role|teacher]] would read reliance as cheating. The weight of the two routes still needs replication. The result also supports a point about [[student-ai-interaction|student-AI interaction]]: what students say about AI and what they do with it need separate measurement.
 
 ## What this means for practice
 
 - **Instructors.** Skip the novelty pitch. Show what AI does for comprehension, error checking, and revision time; that was the strongest intention path (β = 0.447).
 - **Administrators.** Align the message across teachers, parents, and peers. Subjective norms (β = 0.374) outperformed students' capability, so contradictory rules undercut adoption more than a missing workshop.
 - **Instructional designers.** Target the three stages separately: onboarding builds confidence to start, prompts support verification, and adoption support addresses reliability and disclosure, where anxiety bites hardest (β = −0.247).
-- **Instructors and counselors.** Ask about worry, not just willingness. A student who plans to use AI may still avoid it, and work on misinformation, overreliance, and integrity reaches behavior attitude change will not.
+- **Instructors and counselors.** Ask about worry, not just willingness. A student who plans to use AI may still avoid it, and work on misinformation, [[cognitive-offloading|overreliance]], and integrity reaches behavior attitude change will not.
 
 ## Limitations
 

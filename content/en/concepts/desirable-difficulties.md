@@ -2,7 +2,7 @@
 connected_resources: [agentic-builds]
 title: Desirable Difficulties
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-28T16:10:00-05:00"
+updated: "2026-11-28T16:25:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [cognitive-psychology, desirable-difficulties, learning-theories, metacognition, scaffolding, self-regulated-learning]
@@ -56,7 +56,7 @@ Three related constructs describe the zone in which desirable difficulties opera
 
 Productive failure is the structured, theory-driven version of this idea: [[productive-failure|Kapur's productive failure]] (PF) formalizes productive struggle as a two-phase design (generation & exploration *before* instruction, then consolidation & knowledge assembly). The AI-era PF literature supplies a concrete design vocabulary for preserving desirable difficulty: [[kim-ai-productive-failure-adult-2026|Kim et al. (2026)]] derive AI design principles ([[human-ai-collaboration|human-AI collaboration]], reflective design, non-directive support) that keep AI from erasing the struggle; [[puech-pedagogical-steering-llm-productive-failure-2025|Puech et al. (2025)]] show [[llm|LLM]] tutors can be steered to withhold solutions and elicit multiple attempts; [[wang-safety-gap-productive-struggle-2026|Wang & Shan (2026)]] formalize the "Safety Gap" — the divergence between AI-assisted performance and unassisted capability — as the cost of removing struggle; and [[rhaimi-productivemath-2025|ProductiveMath]] uses AI to lower the burden of designing PF problems. These show that desirable-difficulty principles translate into concrete AI design choices.
 
-Constraint can carry the same design logic inside a writing classroom. In a nine-week argumentative-writing unit, [[making-ai-annoying-constrained-writing-2026|Konradt, Boote and Taub (2026)]] gave four high-school students teacher-delimited chatbots that asked questions instead of generating prose; students pushed back on AI output instead of consuming it, developing prompt literacy alongside counterargument and evidence-integration gains.
+Constraint can carry the same design logic inside a writing classroom. In a nine-week argumentative-writing unit, [[making-ai-annoying-constrained-writing-2026|Konradt, Boote and Taub (2026)]] gave four high-school students [[teacher-role|teacher]]-delimited chatbots that asked questions instead of generating prose; students pushed back on AI output instead of consuming it, developing [[prompt-engineering|prompt literacy]] alongside counterargument and evidence-integration gains.
 
 ## Desirable Difficulties vs. Cognitive Friction vs. Productive Friction
 
@@ -64,7 +64,7 @@ Because AI is designed to be frictionless — instantly generating summaries, so
 
 | Feature | Desirable Difficulties | Productive / Cognitive Friction |
 |---|---|---|
-| Primary goal | Maximizing long-term memory and knowledge transfer | Preventing [[cognitive-offloading|cognitive offloading]] and maintaining [[active-learning|active engagement]] |
+| [[primary-education|Primary]] goal | Maximizing long-term memory and knowledge transfer | Preventing [[cognitive-offloading|cognitive offloading]] and maintaining [[active-learning|active engagement]] |
 | Scientific root | Cognitive science & psychology (Bjork, 1994) | Human–Computer Interaction (HCI) & UX design |
 | The "threat" | The illusion of competence (thinking you know it because it feels easy now) | [[automation-bias|Automation bias]] (letting the machine do the thinking for you) |
 | AI implementation | Algorithms that time and structure practice (spacing, interleaving, retrieval) | [[conversational-ai|Chatbot]] guardrails and UI roadblocks that force the learner to do the work |

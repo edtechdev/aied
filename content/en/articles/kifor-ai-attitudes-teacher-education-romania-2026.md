@@ -1,6 +1,6 @@
 ---
 title: "AI Attitudes and Reported GenAI Use Among Teacher-Education Students at a Romanian University: Associations with Perceived Extraneous Load and Perceived Learning Enhancement"
-created: "2026-11-27T14:20:00-05:00"
+created: "2026-11-27T13:14:50-05:00"
 updated: "2026-11-27T14:20:00-05:00"
 type: article
 published: "2026-11-03"
@@ -33,7 +33,7 @@ verified: [citation, numbers]
 
 ## Key Findings
 1. **A single university sample.** All 472 responses came from initial teacher-education programs at one Romanian university, with no calculated response rate.
-2. **Four regression models were specified.** The [[primary-education|primary]] specification was documented after earlier data examination but before the final analyses; the study was not preregistered.
+2. **Four regression models were specified.** The primary specification was documented after earlier data examination but before the final analyses; the study was not preregistered.
 3. **Positive attitudes accompanied both use patterns.** Favorable views were associated with strategic and shortcut reported use, not only with the strategic item set.
 4. **Lower negativity was less informative.** The reverse-scored negative attitude index did not meet the focal multiplicity criterion in either use model.
 5. **Perceived explanation difficulty was not clearly related to use.** Neither use index showed a clear association with perceived AI-related extraneous load.

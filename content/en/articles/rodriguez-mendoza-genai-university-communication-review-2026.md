@@ -1,6 +1,6 @@
 ---
 title: "Generative Artificial Intelligence in University Institutional Communication: A Systematic Review of Digital Practices, Transparency, Governance, and Stakeholder Trust (2022-2026)"
-created: "2026-11-27T16:00:00-05:00"
+created: "2026-11-27T13:14:50-05:00"
 updated: "2026-11-27T16:00:00-05:00"
 type: article
 published: "2026-11-16"
@@ -29,7 +29,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Rodriguez-Mendoza and colleagues reviewed 20 studies of [[generative-ai]] in university institutional communication, separating deployed services from prototypes, surveys, and conceptual proposals. Chatbots and virtual assistants, content generation, and admissions guidance were the most frequently coded applications, while explicit [[ai-use-disclosure]] appeared in only one study under the review's dedicated transparency code and stakeholder [[trust]] was directly coded in only two. The review finds support for context-dependent use in university information services but no general evidence that AI improves institutional trust or reputation. Most appraisal judgments were Unclear because [[primary-education|primary]] reports lacked methodological detail. The authors argue that technical accuracy, service experience, perceived message credibility, and trust in the university are distinct outcomes that should not be pooled into a single claim of effectiveness.
+> **Synthesis:** Rodriguez-Mendoza and colleagues reviewed 20 studies of [[generative-ai]] in university institutional communication, separating deployed services from prototypes, surveys, and conceptual proposals. Chatbots and virtual assistants, content generation, and admissions guidance were the most frequently coded applications, while explicit [[ai-use-disclosure]] appeared in only one study under the review's dedicated transparency code and stakeholder [[trust]] was directly coded in only two. The review finds support for context-dependent use in university information services but no general evidence that AI improves institutional trust or reputation. Most appraisal judgments were Unclear because primary reports lacked methodological detail. The authors argue that technical accuracy, service experience, perceived message credibility, and trust in the university are distinct outcomes that should not be pooled into a single claim of effectiveness.
 
 ## Key Findings
 1. **The corpus was small and heterogeneous.** Twenty studies survived a multi-stage selection process spanning 2022 to the October 2026 search cutoff.

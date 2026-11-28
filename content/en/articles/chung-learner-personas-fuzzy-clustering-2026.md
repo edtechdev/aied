@@ -1,6 +1,6 @@
 ---
 title: "Are Learner Personas Warranted? A Fuzzy-Clustering Diagnostic of Level and Shape in Learning-Attitude Profiles"
-created: "2026-11-27T15:40:00-05:00"
+created: "2026-11-27T13:14:50-05:00"
 updated: "2026-11-27T15:40:00-05:00"
 type: article
 published: "2026-10-20"
@@ -34,7 +34,7 @@ verified: [citation, numbers]
 ## Key Findings
 1. **Fuzzy partitions were used as a diagnostic, not a type generator.** The paper treats clustering as a check on persona claims rather than as a way to produce learner types.
 2. **Seventeen responses were screened out.** Respondents with no variation across all 30 items were removed, leaving 90 cases; screening rates differed sharply by cohort.
-3. **The two-cluster solution looked attractive at first.** Four validity indices simultaneously favored two clusters at the [[primary-education|primary]] fuzzifier value, and the choice was unchanged at two alternative values.
+3. **The two-cluster solution looked attractive at first.** Four validity indices simultaneously favored two clusters at the primary fuzzifier value, and the choice was unchanged at two alternative values.
 4. **The clusters were ordered, not configured.** Centroids were positive on all six constructs or negative on all six, with no high-on-one and low-on-another pattern.
 5. **Profile level dominated profile shape.** Elevation accounted for most standardized variance, and fuzzy clustering of shape alone gave weak partitions.
 6. **Assignment certainty was conditional.** Many learners met the threshold for a dominant cluster only narrowly, and a third had substantial membership in a second cluster.

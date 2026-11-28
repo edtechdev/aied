@@ -233,10 +233,10 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 - **`adult-learning`** — Adult Learners — phrases: adult education; adult learner; adult learners; adult learning; andragogy; continuing education; lifelong learner; mature students
 - **`early-childhood-elementary-ai-education`** — Early Childhood Education — phrases: AI toys; child development; early childhood; kindergarten; young children
 - **`education-levels`** — Levels of Education — phrases: levels of education; education levels; level of education; schooling bands
-- **`graduate-education`** — Graduate Education — phrases: doctoral; doctoral students; graduate; graduate education; graduate school; graduates; master's; phd; postgraduate; postgraduate education
+- **`graduate-education`** — Graduate Education — phrases: doctoral students; graduate education; graduate school; phd; postgraduate; postgraduate education
 - **`higher-ed`** — Higher Education — phrases: college; college students; higher education; higher-ed; post-secondary; postsecondary; tertiary; universities; university
 - **`k-12`** — K-12 — phrases: K-12 education; k-12; school; schools
-- **`primary-education`** — Primary Education — phrases: elementary; elementary education; elementary school; grade school; primary; primary education; primary school
+- **`primary-education`** — Primary Education — phrases: elementary; elementary education; elementary school; grade school; primary education; primary school
 - **`secondary-education`** — Secondary Education — phrases: high school; junior high; middle school; secondary; secondary education; secondary school
 - **`special-education`** — Special Education — phrases: disabled learners; disabled students; exceptional learners; learners with disabilities; special education; special needs; special needs education; students with disabilities
 - **`undergraduate-education`** — Undergraduate Education — phrases: bachelor; bachelors; undergraduate; undergraduate education; undergraduates
@@ -307,7 +307,7 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 
 - **`administrator`** — Administrators — phrases: admin; administration; administrator; administrator perspective; administrators; edtech administrator; education administrator; institutional leader
 - **`educational-technology-developers`** — Educational Technology Developers — phrases: educational technology developers; edtech designers; edtech developers; educational software developers; edtech companies
-- **`learners`** — Learners — phrases: learners and students; students and learners; learner population; student population
+- **`learners`** — Learners — phrases: learners and students; students and learners
 - **`librarians`** — Librarians — phrases: academic librarian; embedded librarian; information science; librarian; librarians; school librarian
 - **`parents-and-families`** — Parents and Families — phrases: parents and families; caregivers; families; family engagement; home learning; parent involvement; parental involvement; parents
 - **`stakeholders`** — Stakeholders — phrases: instructional designers; policymakers; stakeholder; stakeholders

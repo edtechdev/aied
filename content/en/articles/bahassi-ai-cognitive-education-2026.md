@@ -1,6 +1,6 @@
 ---
 title: "From Artificial Intelligence to Cognitive Education: A Cross-Dimensional Analysis of Technologies, Applications, and Educational Systems"
-created: "2026-11-27T16:20:00-05:00"
+created: "2026-11-27T13:14:50-05:00"
 updated: "2026-11-27T16:20:00-05:00"
 type: article
 published: "2026-11-13"
@@ -35,7 +35,7 @@ verified: [citation, numbers]
 1. **Three dimensions structure the review.** Educational applications, [[ai-technologies|AI technologies]] and the systems or platforms that implement them are analyzed together rather than in isolation.
 2. **The corpus is modest after screening.** Two searches produced 9698 records; 94 articles remained after duplicate removal and two screening stages.
 3. **Coding used predefined dimensions.** Each study could receive multiple application, technology and system codes, and co-occurrence counts describe documents rather than effects.
-4. **Common pairings are reported separately for [[primary-education|primary]] studies and reviews.** The authors distinguish document-level co-occurrences in primary work from the broader coverage supplied by reviews.
+4. **Common pairings are reported separately for primary studies and reviews.** The authors distinguish document-level co-occurrences in primary work from the broader coverage supplied by reviews.
 5. **Six functional orientations are proposed.** Automation, assistance, intelligence, adaptation, generation and cognition describe what systems aim to do.
 6. **Six cognitive capabilities are examined.** Perception, learning, context awareness, reasoning, adaptation and interaction are assessed through an interpretive rubric.
 7. **No platform met the cognition criterion.** The authors treat this as a limitation of current systems and of the proposed framework's evidence base, not as a measured learning outcome.
