@@ -1,6 +1,6 @@
 ---
 title: "An AI-supported chatbot model integrating adaptive TPACK and ecopedagogical reflection in green energy science education"
-created: "2026-11-28T18:00:00-05:00"
+created: "2026-11-28T15:04:32-05:00"
 updated: "2026-11-28T18:00:00-05:00"
 type: article
 page_kind: [design case]

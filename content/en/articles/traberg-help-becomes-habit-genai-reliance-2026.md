@@ -1,6 +1,6 @@
 ---
 title: "When Help Becomes Habit: The Development of Self-Reinforcing GenAI Reliance in Academic Learning Practices"
-created: "2026-11-28T19:55:00-05:00"
+created: "2026-11-28T15:22:51-05:00"
 updated: "2026-11-28T19:55:00-05:00"
 type: article
 sources: ['raw/papers/traberg-help-becomes-habit-genai-reliance-2026.md']

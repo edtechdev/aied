@@ -1,6 +1,6 @@
 ---
 title: "Generative AI Use for Mental Health Support Among Students at a UK University: Cross-Sectional Study"
-created: "2026-11-28T19:20:00-05:00"
+created: "2026-11-28T15:13:38-05:00"
 updated: "2026-11-28T19:20:00-05:00"
 type: article
 sources: ['raw/papers/lambert-genai-mental-health-support-students-2026.md']

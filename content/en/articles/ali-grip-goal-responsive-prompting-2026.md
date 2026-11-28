@@ -1,6 +1,6 @@
 ---
 title: "Clarifying Prompt Engineering for Direct User Interactions with Generative AI: An Integrative Review of Prompting Logics and the GRIP Framework"
-created: "2026-11-28T13:20:00-05:00"
+created: "2026-11-28T13:09:22-05:00"
 updated: "2026-11-28T13:20:00-05:00"
 type: article
 technology: [prompt-engineering, generative-ai, llm]

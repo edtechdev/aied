@@ -1,6 +1,6 @@
 ---
 title: "Mitigating AI-Induced Cognitive Offloading in English Academic Writing: A SmartPLS Structural Equation Modeling of Scaffolding Strategies and Metacognitive Awareness"
-created: "2026-11-28T20:40:00-05:00"
+created: "2026-11-28T15:30:32-05:00"
 updated: "2026-11-28T20:40:00-05:00"
 type: article
 sources: ['raw/papers/najib-scaffolding-metacognition-offloading-writing-2026.md']

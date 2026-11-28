@@ -1,6 +1,6 @@
 ---
 title: "Beyond Adoption: Extending the Theory of Planned Behavior to Explain Ethical Use of Generative AI among Indonesian University Students"
-created: "2026-11-28T18:10:00-05:00"
+created: "2026-11-28T15:04:32-05:00"
 updated: "2026-11-28T18:10:00-05:00"
 type: article
 sources: ['raw/papers/gomargana-tpb-ethical-genai-use-indonesia-2026.md']
