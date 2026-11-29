@@ -1,7 +1,7 @@
 ---
 title: למידה מסתגלת
 created: "2026-10-12T19:40:00-04:00"
-updated: "2026-11-29T13:06:59-05:00"
+updated: "2026-11-29T15:45:03-05:00"
 type: concept
 pedagogy: [scaffolding]
 technology: [cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, student-modeling]
@@ -66,7 +66,7 @@ connected_articles: [adapt-adaptive-lesson-plan-transformer, adaptive-ai-scaffol
 
 אימוץ, ולא מנגנון ההסתגלות, היה האילוץ המחייב בניסוי אקראי מבוקר בן שנתיים במחוז: קיפול ההרשמה לשלב בודד העלה את האימוץ במפגש הראשון מכ-45% ל-83% על שינויי עיצוב בלבד, ותשואות הכוונה-לטיפול גדלו ככל שהאימוץ עלה ([[virtual-tutoring-computer-assisted-learning-takeup-2026|Oreopoulos et al. (2026)]]).
 
-**התאימו את תנאי-הנגד לפני שמזקפים את ההסתגלות.** בניסוי אקראי מבוקר רשום ([[rct|RCT]]) של 8,647 תלמידים ב-105 בתי ספר יסודיים כפריים בסין, תוכנית CAL מונעת-בינה מלאכותית ו[[adaptive-learning|מסתגלת]] הושוותה לגרסה לא-מסתגלת על פני תוכן, חומרה, לוח זמנים, משחוק ומשוב. ההסתגלות לבדה הניבה -0.037 SD לעומת CAL רגיל, כאשר הרווח בר-הסמך שולל אפקט חיובי משמעותי ([[ma-ai-cal-rct-rural-china-2026|Ma et al., 2026]]).
+- **התאימו את תנאי-הנגד לפני שמזקפים את ההסתגלות.** בניסוי אקראי מבוקר רשום ([[rct|RCT]]) של 8,647 תלמידים ב-105 בתי ספר יסודיים כפריים בסין, תוכנית CAL מונעת-בינה מלאכותית ו[[adaptive-learning|מסתגלת]] הושוותה לגרסה לא-מסתגלת על פני תוכן, חומרה, לוח זמנים, משחוק ומשוב. ההסתגלות לבדה הניבה -0.037 SD לעומת CAL רגיל, כאשר הרווח בר-הסמך שולל אפקט חיובי משמעותי ([[ma-ai-cal-rct-rural-china-2026|Ma et al., 2026]]).
 
 סקירה מיושרת-PRISMA של 44 מחקרים מוצאת שספרות המעורבות נטתה ל[[student-engagement|מעורבות התנהגותית]] ודלה ביותר במעורבות סוכנית, ומדווחת על אפקט חידושיות — מעורבות מדעיכה לאורך זמן במחקרים אורכיים של ALEKS ו-W-Pal לאחר שחידושיות הכלי דעכה ([[simon-student-engagement-adaptive-learning-2026|Simon, Zeng & Fryer (2026)]]).
 

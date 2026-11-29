@@ -1,7 +1,7 @@
 ---
 title: "विषयों में AIEd"
 created: "2026-08-16T09:41:18-04:00"
-updated: "2026-11-20T04:25:00-05:00"
+updated: "2026-11-29T15:46:00-05:00"
 type: concept
 foundations: [ai-education]
 discipline: [stem education, math education, physics education, cs education, language learning, writing education, medical education, humanities education, business education, design education, information technology, vocational education, nursing education, learning sciences]
@@ -11,6 +11,10 @@ source_updated: "2026-11-17T07:55:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -101,6 +105,8 @@ connected_articles: [yang-pe-teachers-ai-perceptions-2026, xia-ai-interdisciplin
 **सामाजिक विज्ञान अपने दांव के सापेक्ष सबसे पतले हैं।** [[business-education|व्यवसाय शिक्षा]] तीनों में सबसे बड़ा साहित्य वहन करती है, [[civic-and-political-education|नागरिक और राजनीतिक शिक्षा]] बिना किसी एक मापे गए नागरिक परिणाम के एक लोकतांत्रिक समस्या का वर्णन करती है, और [[environmental-education|पर्यावरण शिक्षा]] AI को शिक्षण-सहायक के रूप में और AI को ऊर्जा-लागत के रूप में — दो हिस्सों में बँटी है।
 
 **पेशे अच्छी तरह कवर किए गए हैं और सबसे कम एकीकृत हैं।** [[medical-education|चिकित्सा शिक्षा]] (जिसमें [[nursing-education|नर्सिंग]] सबसे अधिक अध्ययनित कार्यक्रम है), [[teacher-education|शिक्षक शिक्षा]] और [[legal-education|विधिक शिक्षा]] के पर्याप्त साहित्य हैं, और [[information-technology|सूचना प्रौद्योगिकी]], [[libraries|पुस्तकालय]] तथा [[vocational-education|व्यावसायिक शिक्षा]] धारा को अभ्यास तक विस्तारित करते हैं। उनका साझा प्रश्न — क्या प्रमाणित किया जा रहा निर्णय उम्मीदवार का अपना था — कार्यक्रमों के पार शायद ही कभी पूछा जाता है, और यही वह है जिसे एकत्र करने के लिए [[professions-education|पेशा शिक्षा]] मौजूद है।
+
+यह संकेंद्रण व्यापक साहित्य के अनुरूप है: [[xia-ai-interdisciplinary-higher-education-review-2026|Xia et al. (2026)]] की समीक्षा में AI-समर्थित उच्च शिक्षा में STEM सबसे सामान्य अनुविषयीय रूप पाया गया (n = 26), जो गैर-STEM क्षेत्रों (n = 10) और STEAM (n = 2) से काफ़ी आगे है। चेतावनी विषय-स्तरीय है: AI-शिक्षा साक्ष्य वहाँ सबसे तेज़ी से एकत्र होते हैं जहाँ संगणकीय उपकरण-व्यवस्था को समाहित करना सबसे आसान है, अनिवार्य रूप से वहाँ नहीं जहाँ AI का शैक्षिक मूल्य सबसे अधिक है।
 
 उस प्रमाण में व्यावसायिक धारा सबसे पतली है: व्यावसायिक शिक्षा और प्रशिक्षण की 26 अध्ययनों की एक व्यवस्थित समीक्षा में VET के कार्य-आधारित स्वभाव के बावजूद कोई भी अध्ययन कार्यस्थल सेटिंग्स में नहीं किया गया था, केवल पाँच यादृच्छिक प्रयोग, और केवल तीन डिज़ाइन जिनमें शिक्षार्थियों को सक्रिय भूमिका मिली ([[ai-vocational-education-training-review|Deutscher et al. (2026)]])।
 

@@ -1,7 +1,7 @@
 ---
 title: העברת למידה
 created: "2026-10-12T19:15:00-04:00"
-updated: "2026-11-29T13:13:17-05:00"
+updated: "2026-11-29T15:43:07-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, metacognition, scaffolding, transfer-of-learning]
@@ -53,6 +53,8 @@ connected_articles: [yan-agentivism-learning-theory-ai-2026, layer-sensitive-cog
 מוכנות אינה העברה: תרגול דיבור בסיוע בינה מלאכותית נלווה ל[[anxiety-and-stress|חשש דיבור]] נמוך יותר ולנכונות גבוהה יותר לתקשר עם בני אדם, אך אף אחד משני המחקרים לא צפה בדיבור אנושי, כך שהדרך מתרגול מול AI ליכולת תקשורת אנושית נותרת הצעה פדגוגית שאינה נבדקה ([[ai-speaking-practice-communicative-readiness-2026|Wang & Li (2026)]]).
 
 ### פרדוקס ההעברה
+
+סטודנטים המשתמשים בבינה מלאכותית מציגים בדרך כלל **שיפור מיידי וניתן-למדידה** במשימות שבהן הבינה המלאכותית זמינה. אך כאשר מסירים את הבינה המלאכותית:
 
 - ההשפעות הופכות **מעורבות או שליליות**
 - השיפורים לעיתים קרובות **אינם מועברים** להגדרות לא-נמדדות

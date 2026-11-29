@@ -11,8 +11,8 @@ audience: [instructors, learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/group-work
-source_updated: "2026-11-28T16:25:00-05:00"
-updated: "2026-11-29T13:06:16-05:00"
+source_updated: "2026-11-29T15:45:00-05:00"
+updated: "2026-11-29T15:45:03-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:

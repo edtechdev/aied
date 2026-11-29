@@ -1,7 +1,7 @@
 ---
 title: आइटम रिस्पॉन्स थ्योरी (IRT)
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-29T13:13:17-05:00"
+updated: "2026-11-29T15:45:42-05:00"
 type: concept
 technology: [knowledge-tracing, student-modeling]
 assessment: [assessment-validity, educational-measurement, psychometrically-aware-ai]
@@ -67,6 +67,8 @@ IRT योग्यता (θ) और प्रश्न-पैरामीट�
 - [[ai-second-language-listening-speaking-assessment-2025|Goh और Aryadoust (2025)]] सीमा को रेखांकित करते हैं: IRT जनसंख्या-स्तरीय प्रश्नों का उत्तर देता है, जबकि अधिगम के रूप में मूल्यांकन पूछता है कि कोई व्यक्ति बदला या नहीं, जिसके लिए वे तर्क देते हैं कि लेटेंट मार्कोव दृष्टिकोण जैसे इडियोग्राफिक मॉडल आवश्यक हैं।
 
 ## संबंध
+
+IRT [[educational-measurement|शैक्षणिक मापन]] और [[assessment-validity|मूल्यांकन की वैधता]] का आधार है, [[adaptive-learning|अनुकूली अधिगम]] (अनुकूली प्रश्न-चयन) और [[student-modeling|शिक्षार्थी मॉडलिंग]] को सहारा देता है, और [[psychometrically-aware-ai|मनोमापन-सचेत एआई]] (मापन सिद्धांत के साथ संरेखित AI मूल्यांकन) तथा [[knowledge-tracing|ज्ञान अनुरेखण]] से जुड़ता है। यह प्रोग्रामिंग मूल्यांकन के लिए [[llm-difficulty-calibration-programming-exams-2026|LLM कठिनाई अंशांकन]] में भी आता है।
 
 ## सामान्य भ्रांतियाँ
 
