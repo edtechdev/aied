@@ -12,7 +12,7 @@ level: [higher ed, k 12]
 confidence: high
 methods: [benchmark]
 ethics: [pedagogical-safety, trust-calibration]
-updated: "2026-11-15T16:03:31-05:00"
+updated: "2026-11-29T16:10:49-05:00"
 translation_of: faqs/making-simulated-students-behave-like-learners
 source_updated: "2026-11-13T00:25:09-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
@@ -88,7 +88,7 @@ Två jämförelser visar vad validering kostar.
 
 Vid benchmarkning av nio simuleringsmetoder mot sju referensbaserade mått på 382 undanhållna dialoger från den största offentliga samlingen av verkliga student-handledar-dialoger i matematik, låg promptning efter [[llm-training-and-fine-tuning|finjustering]] på dialoghandlingar (0,4998 mot 0,6840), ROUGE-L (0,1648 mot 0,3212) och cosinuslikhet (0,5460 mot 0,7390). Den bästa testade metoden, preferensoptimering på en 8B-modell, slog övervakad finjustering bara marginellt och var sämre på fel, och en mänsklig utvärdering med tre handledare reproducerade rangordningen ([[simulated-students-tutoring-dialogues-2026|Scarlatos et al., 2026]]). Toppen av den här stegen ligger nära mitten, så baslinjen du rapporterar avgör hur imponerande ditt eget tal ser ut.
 
-SWIM är den tydligaste jämförelsen av promptning, finjustering och förstärkningsinlärning, eftersom den poängsätter varje genererad uppsats mot en målegenskapsprofil i stället för att bedöma den impressionistiskt. Rubrikförankrad promptning gav begränsad kontroll även för starka proprietära modeller, med bästa genomsnittliga egenskaps-QWK på 0,577 (Claude Sonnet) och 0,422 (GPT-5.4), och nära noll för en öppen 7B-modell. Övervakad finjustering på verkliga poäng-uppsats-par nådde 0,474 ± 0,023 för den 7B-modellen. GRPO med en belöning härledd från [[automated-essay-scoring|automatisk uppsatspoängsättning]] nådde 0,618 ± 0,005, med vinster som höll i sig hos två oberoende bedömare som policyn aldrig tränats mot ([[swim-student-writing-simulation-2026|SWIM]]).
+SWIM är den tydligaste jämförelsen av promptning, finjustering och förstärkningsinlärning, eftersom den poängsätter varje genererad uppsats mot en målegenskapsprofil i stället för att bedöma den impressionistiskt. [[rubrics|Rubrik]]förankrad promptning gav begränsad kontroll även för starka proprietära modeller, med bästa genomsnittliga egenskaps-QWK på 0,577 (Claude Sonnet) och 0,422 (GPT-5.4), och nära noll för en öppen 7B-modell. Övervakad finjustering på verkliga poäng-uppsats-par nådde 0,474 ± 0,023 för den 7B-modellen. GRPO med en belöning härledd från [[automated-essay-scoring|automatisk uppsatspoängsättning]] nådde 0,618 ± 0,005, med vinster som höll i sig hos två oberoende bedömare som policyn aldrig tränats mot ([[swim-student-writing-simulation-2026|SWIM]]).
 
 Promptning producerade också en idealiserad population snarare än en realistisk: genomsnittlig normaliserad totalpoäng 0,74 mot 0,58 för verkliga studenter, och en medianlängd på 304 ord mot 167. De tränade modellerna återvann människornas poäng- och längdfördelningar utan någon längdövervakning. En sak förblev svår: autentisk lågkompetent form. Tränade modeller återvann syntax men skrev för få stav- och grammatikfel, medan promptning simulerade svaghet genom ytlig förvrängning, stavfel sprejade över annars kompetent prosa.
 

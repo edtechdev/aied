@@ -1,6 +1,7 @@
 ---
 title: "Snorkl"
 created: "2026-10-07T09:15:00-04:00"
+updated: "2026-11-29T16:10:47-05:00"
 type: resource
 summary: "Un instrument de clasă care le dă elevilor feedback IA instant pe explicații înregistrate vocal și desenate ale gândirii lor, și profesorilor analitice despre acele explicații."
 url: https://snorkl.app/
@@ -33,7 +34,7 @@ connected_concepts: [formative-assessment, ai-feedback-quality, feedback, multim
 
 ## Ce poți face cu el
 
-Elevii înregistrează o explicație vocală în timp ce desenează pe o tablă albă. Feedbackul se întoarce în câteva secunde pe acel răspuns [[multimodal]]. Profesorii își creează propriile activități sau apelează la o bibliotecă de activități aliniate la standarde, așa că criteriile de feedback urmează programa, nu furnizorul: FAQ-ul spune că instrumentul suportă toate disciplinele și vârstele din K-12 și listează 64 de limbi pentru feedback, fie în limba vorbită de elev, fie în una aleasă de profesor. Un tablou de bord pentru profesor scoate la iveală tipare la nivel de clasă, cum ar fi concepțiile greșite frecvente și exemplele model; temele pleacă printr-un link LMS sau un cod de alăturare, cu autentificare Google, Microsoft sau Clever.
+Elevii înregistrează o explicație vocală în timp ce desenează pe o tablă albă. Feedbackul se întoarce în câteva secunde pe acel răspuns [[multimodal]]. Profesorii își creează propriile activități sau apelează la o bibliotecă de activități aliniate la standarde, așa că criteriile de feedback urmează programa, nu furnizorul: FAQ-ul spune că instrumentul suportă toate disciplinele și vârstele din K-12 și listează 64 de limbi pentru feedback, fie în limba vorbită de elev, fie în una aleasă de profesor. Un tablou de bord pentru profesor scoate la iveală tipare la nivel de clasă, cum ar fi concepțiile greșite frecvente și [[rubrics|exemplele model]]; temele pleacă printr-un link LMS sau un cod de alăturare, cu autentificare Google, Microsoft sau Clever.
 
 ## Pentru cine este
 

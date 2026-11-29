@@ -12,7 +12,7 @@ assessment: [feedback]
 discipline: [math education, writing education]
 methods: [ai-ed-evaluation]
 ethics: [pedagogical-safety]
-updated: "2026-11-15T16:03:31-05:00"
+updated: "2026-11-29T16:11:21-05:00"
 translation_of: faqs/developing-ai-tutor
 source_updated: "2026-11-13T00:25:09-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
@@ -156,7 +156,7 @@ Skrivande har inget enda rätt svar, så verifiering är omdöme och designarbet
 
 **En förmågemodell.** Följ argumentation (tesens precision, samstämmighet mellan påstående och evidens, motargument), organisation (styckefokus, logisk progression, övergångar), evidens (källans relevans, integrering, tolkning), revidering (global och meningsnära revidering, utvärdering av återkoppling) och stil (klarhet, grammatik, röst). Var och en blir en separat signal i studentmodellen, vilket är det som gör riktad återkoppling möjlig över huvud taget.
 
-**Förankra coachen i uppgiften.** Hämta instruktionerna, lärarens bedömningsmatris, kurslitteraturen, citeringskraven, genrekonventionerna, lärarens exempel och policyn för AI-användning, så att återkopplingen kan säga ”din lärares bedömningsmatris kräver att du kopplar varje huvudpåstående till evidens från minst två kursartiklar” i stället för att hitta på generiska förväntningar. Generiska råd är standardfelet hos ett oförankrat skrivverktyg, och studenter märker det inom två sessioner.
+**Förankra coachen i uppgiften.** Hämta instruktionerna, lärarens [[rubrics|bedömningsmatris]], kurslitteraturen, citeringskraven, genrekonventionerna, lärarens exempel och policyn för AI-användning, så att återkopplingen kan säga ”din lärares bedömningsmatris kräver att du kopplar varje huvudpåstående till evidens från minst två kursartiklar” i stället för att hitta på generiska förväntningar. Generiska råd är standardfelet hos ett oförankrat skrivverktyg, och studenter märker det inom två sessioner.
 
 **Sätt tillåtelser per fas.** AI-inblandning i olika faser påverkar upplevt ägande olika. Stöd i planeringen minskar ägandet mindre än stöd i skrivandet, och AI-genererat utkast ger den största minskningen ([[ai-writing-support-stage-ownership-2026|Från planering till revidering]]). Den upptäckten översätts direkt till en tabell över tillåtelser. I planeringen ställer coachen frågor, jämför positioner, utmanar antaganden och kritiserar dispositionen, och genererar inte argumentet. I skrivandet producerar studenten prosa först och coachen utvecklar i stället för att ta över. I revideringen diagnostiserar coachen och stannar där: oklara påståenden, saknad evidens, evidens som inte stöder påståendet, organisatoriska problem, utkastet mot bedömningsmatrisen. I redigeringen, efter revideringen, hanterar den grammatik, interpunktion, koncisehet och citeringsformat.
 

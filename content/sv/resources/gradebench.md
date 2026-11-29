@@ -1,7 +1,7 @@
 ---
 title: "GradeBench"
 created: "2026-11-17T06:39:43-05:00"
-updated: "2026-11-17T13:05:00-05:00"
+updated: "2026-11-29T16:10:49-05:00"
 type: resource
 summary: "En offentlig topplista för frontiermodeller som bedömer verkliga handskrivna universitetssvar i STEM mot de matrispunkter som läraren valt."
 url: https://gradebench.com/
@@ -27,7 +27,7 @@ connected_concepts: [automated-assessment, assessment-validity, benchmark]
 
 *Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*
 
-GradeBench ställer en smal och användbar fråga om [[automated-assessment|automatisk bedömning]]: givet en students handskrivna svar, lärarens bedömningsmatris, en referenslösning och de matrispunkter som läraren faktiskt valt – väljer en frontiermodell samma punkter? Guldetiketterna är faktiska val av matrispunkter gjorda av lärare och undervisningsassistenter på tentor och quiz, inte ombedömda modellutdata.
+GradeBench ställer en smal och användbar fråga om [[automated-assessment|automatisk bedömning]]: givet en students handskrivna svar, lärarens [[rubrics|bedömningsmatris]], en referenslösning och de matrispunkter som läraren faktiskt valt – väljer en frontiermodell samma punkter? Guldetiketterna är faktiska val av matrispunkter gjorda av lärare och undervisningsassistenter på tentor och quiz, inte ombedömda modellutdata.
 
 ## Vad du kan göra med den
 

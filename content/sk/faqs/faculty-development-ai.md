@@ -13,7 +13,7 @@ audience: [faculty developers, administrators]
 discipline: [teacher education]
 level: [higher ed, k 12]
 institutions: [change-management]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-11-29T16:11:14-05:00"
 translation_of: faqs/faculty-development-ai
 source_updated: "2026-11-20T08:06:12-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
@@ -40,7 +40,7 @@ Záver pre poradu: štandardizujte cyklus stretnutí, v ktorom každý účastn�
 
 **2.** Vložte overovanie, priznanie a kontrolu rizika do pracovnej šablóny, kde sa používajú, aby mal nervózny účastník kam dať svoju obavu.
 
-**3.** Hodiny venujte hodnoteniu a kritériám, teda oblasti, ktorá je na začiatku najslabšia a v ktorej je nameraný zisk najväčší.
+**3.** Hodiny venujte hodnoteniu a [[rubrics|kritériám]], teda oblasti, ktorá je na začiatku najslabšia a v ktorej je nameraný zisk najväčší.
 
 **4.** Veďte [[discipline-specific-aied|kohorty podľa disciplín]] a potom v nich diferencujte podľa skúseností.
 

@@ -1,6 +1,7 @@
 ---
 title: "Process Feedback"
 created: "2026-09-23T17:45:00-04:00"
+updated: "2026-11-29T16:10:47-05:00"
 type: resource
 summary: "O alternativă gratuită, bazată pe proces, la detectarea IA: înregistrează cum a fost produs un text și transformă asta într-un raport pentru o conversație despre învățare, nu într-o sentință."
 url: https://processfeedback.org/
@@ -33,7 +34,7 @@ connected_concepts: [academic-integrity, metacognition, writing-education, self-
 
 ## Ce poți face cu el
 
-Un profesor poate vedea raportul pentru un student sau poate încărca sute deodată dintr-un tablou de bord, iar studenții își pot vedea propriile rapoarte și [[metacognition|reflecta]] asupra lor. Funcționează în Google Docs printr-o extensie de browser, în spațiul de scriere propriu al proiectului și în editoarele LMS precum Canvas, cu integrare LTI disponibilă; un raport poate fi descărcat și ca PDF și încărcat pe orice platformă. Proiectul publică îndemnuri de reflecție pentru ghidarea autorevizuirii studenților, îndrumări pentru citirea tiparelor de folosire a IA și ghiduri pentru profesori.
+Un profesor poate vedea raportul pentru un student sau poate încărca sute deodată dintr-un tablou de bord, iar studenții își pot vedea propriile rapoarte și [[reflection|reflecta]] asupra lor. Funcționează în Google Docs printr-o extensie de browser, în spațiul de scriere propriu al proiectului și în editoarele LMS precum Canvas, cu integrare LTI disponibilă; un raport poate fi descărcat și ca PDF și încărcat pe orice platformă. Proiectul publică îndemnuri de reflecție pentru ghidarea autorevizuirii studenților, îndrumări pentru citirea tiparelor de folosire a IA și ghiduri pentru profesori.
 
 ## Pentru cine este
 

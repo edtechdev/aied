@@ -8,7 +8,7 @@ ethics: [ai-use-disclosure, multilingual-learning]
 weight: 80
 audience: [instructors, instructional designers]
 discipline: [engineering education, humanities education, writing education]
-updated: "2026-11-15T16:26:08-05:00"
+updated: "2026-11-29T16:10:47-05:00"
 type: faq
 translation_of: faqs/writing-instruction-ai-best-practices
 source_updated: "2026-11-13T00:25:09-05:00"
@@ -87,7 +87,7 @@ Unsprezece rânduri sunt mai mult decât au nevoie majoritatea lucrărilor. Redu
 
 ## Ține feedbackul uman în buclă
 
-Cel mai mare studiu de sală de aici este [[pairr-ai-peer-review-2025|PAIRR]]: 654 de studenți din zece cursuri de scris și trei cursuri [[stem-education|STEM]] cu scriere intensivă. Au redactat, au parcurs [[peer-assessment|evaluarea între colegi]], au obținut feedback IA bazat pe rubrică, au comparat și evaluat ambele surse, au scris planuri de revizie, au revizuit și au reflectat. 58% au preferat feedbackul combinat, de la colegi și de la IA. 6% au preferat doar feedbackul IA. Studenții au găsit IA utilă pentru sfaturi largi de revizie orientate de rubrică, iar colegii au furnizat cunoaștere contextuală și un răspuns autentic de public.
+Cel mai mare studiu de sală de aici este [[pairr-ai-peer-review-2025|PAIRR]]: 654 de studenți din zece cursuri de scris și trei cursuri [[stem-education|STEM]] cu scriere intensivă. Au redactat, au parcurs [[peer-assessment|evaluarea între colegi]], au obținut feedback IA bazat pe [[rubrics|rubrică]], au comparat și evaluat ambele surse, au scris planuri de revizie, au revizuit și au reflectat. 58% au preferat feedbackul combinat, de la colegi și de la IA. 6% au preferat doar feedbackul IA. Studenții au găsit IA utilă pentru sfaturi largi de revizie orientate de rubrică, iar colegii au furnizat cunoaștere contextuală și un răspuns autentic de public.
 
 Fii exact în privința afirmației. PAIRR a măsurat experiența studenților și evaluarea feedbackului, nu [[learning-gains|rezultatele de învățare]] pe termen lung, așa că este o dovadă puternică pentru un design de feedback și o dovadă mai slabă că scrisul se îmbunătățește luni mai târziu. Păstrează pasul cu colegii chiar și când pasul cu IA este mai rapid. Multă din munca de [[feedback|evaluare prin feedback]] se petrece în comparația dintre cele două surse, iar eliminarea ei scoate exact partea pe care studenții au spus că o prețuiesc.
 

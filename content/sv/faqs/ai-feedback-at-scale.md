@@ -10,7 +10,7 @@ methods: [mixed-methods-research, meta-analysis-systematic-review]
 research_method: [experiment]
 audience: [instructors, assessment designers, assessment professionals]
 level: [higher ed, secondary]
-updated: "2026-11-15T16:03:31-05:00"
+updated: "2026-11-29T16:11:21-05:00"
 translation_of: faqs/ai-feedback-at-scale
 source_updated: "2026-11-13T00:25:09-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
@@ -28,7 +28,7 @@ ai_assist:
 
 *Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*
 
-Det är vecka sex. Du har en trave utkast, en bedömningsmatris du tror på och en växande misstanke om att en tredjedel av dina kommentarer skummas och glöms. En kollega nämner att ett verktyg nu kommenterar varje utkast inom timmen. Institutionsmötet behöver ett svar: är det här en uppgradering, eller ett snabbare sätt att producera text som ingen läser?
+Det är vecka sex. Du har en trave utkast, en [[rubrics|bedömningsmatris]] du tror på och en växande misstanke om att en tredjedel av dina kommentarer skummas och glöms. En kollega nämner att ett verktyg nu kommenterar varje utkast inom timmen. Institutionsmötet behöver ett svar: är det här en uppgradering, eller ett snabbare sätt att producera text som ingen läser?
 
 Här är det korta svaret: AI-återkoppling förtjänar sin plats genom täckning, timing och konsekvens, inom ett snävt band. Språkarbete på korrekturläsningsnivå och matrisstyrda förstakommentarer är värda att automatisera. Räckvidden är det billiga. I ett klusterrandomiserat experiment med 1 176 förstaårsstudenter slog reflekterande och hybrida designer direkt AI-kritik på fördröjd [[transfer-of-learning|transfer]] utan AI. I ett randomiserat uppsatssexperiment med 70 studenter gav bättre betygsatt AI-återkoppling inte bättre revisioner än en erfaren [[teacher-role|lärares]]. Vad en student gör med en kommentar avgör utfallet, och [[feedback-literacy|återkopplingskompetens]] skiljer de studenter som vinner något från dem som kopierar.
 

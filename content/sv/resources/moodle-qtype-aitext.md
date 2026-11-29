@@ -1,7 +1,7 @@
 ---
 title: "Moodle-frågetypen AI Text"
 created: "2026-11-12T11:32:00-05:00"
-updated: "2026-11-16T19:27:34-05:00"
+updated: "2026-11-29T16:10:49-05:00"
 type: resource
 summary: "En frågetyp med öppen källkod för Moodle (GPL v3) som betygsätter fritextsvar med en stor språkmodell mot en prompt per fråga och ett valfritt bedömningsschema, med OpenAI, Azure eller en självdriftad Ollama-modell, och visar AI:ns återkoppling för en mänsklig bedömare."
 url: https://github.com/marcusgreen/moodle-qtype_aitext
@@ -34,7 +34,7 @@ connected_concepts: [automated-essay-scoring, ai-feedback-quality, formative-ass
 
 *Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*
 
-De flesta AI-integrationer för quiz skickar varje svar till ett fast bedömningsanrop. Den här Moodle-frågetypen gör det motsatta: läraren skriver bedömningskriterierna. Varje fråga bär en **prompt** som talar om för modellen hur svaret ska utvärderas och ett valfritt **bedömningsschema** som beskriver hur poäng ges, så en uppgift som ”skriv en mening i preteritum” kan ange tio poäng för inga fel, noll för trasig grammatik och en poängs avdrag per stavfel. Modellen returnerar en poäng och [[feedback|återkoppling]], och en lärare kan se den återkopplingen bredvid svaret när den bedömer för hand.
+De flesta AI-integrationer för quiz skickar varje svar till ett fast bedömningsanrop. Den här Moodle-frågetypen gör det motsatta: läraren skriver [[rubrics|bedömningskriterierna]]. Varje fråga bär en **prompt** som talar om för modellen hur svaret ska utvärderas och ett valfritt **bedömningsschema** som beskriver hur poäng ges, så en uppgift som ”skriv en mening i preteritum” kan ange tio poäng för inga fel, noll för trasig grammatik och en poängs avdrag per stavfel. Modellen returnerar en poäng och [[feedback|återkoppling]], och en lärare kan se den återkopplingen bredvid svaret när den bedömer för hand.
 
 ## Vad du kan göra med den
 

@@ -12,7 +12,7 @@ ethics: [equity-in-ai-education, pedagogical-safety, trust-calibration]
 weight: 95
 audience: [instructors, instructional designers, administrators, policymakers, learners, researchers, parents and families]
 institutions: [governance]
-updated: "2026-11-19T19:35:52-05:00"
+updated: "2026-11-29T16:12:48-05:00"
 type: faq
 translation_of: faqs/addressing-common-misconceptions-ai-education
 source_updated: "2026-11-18T16:55:00-05:00"
@@ -53,7 +53,7 @@ Päť presvedčení rozhoduje o tom, či zvyšok argumentu vôbec niečo znamen�
 
 V terénnom experimente s takmer 1 000 stredoškolskými študentmi [[math-education|matematiky]] neobmedzený prístup ku generatívnej AI zlepšil výkon počas asistovaného precvičovania a znížil neskorší výkon v skúške bez pomoci. Verzia so zábranami, ktorá poskytovala náznaky namiesto úplných odpovedí, odstránila pozorovanú [[ai-misuse-learning-harm|škodu na učení]] ([[generative-ai-guardrails-harm-learning|Generatívna AI bez zábran môže škodiť učeniu]]). Oba výsledky sú skutočné a stoja na rôznych meraniach: len jedno z nich je meranie, ktoré potvrdzuje výpis známok. Štúdia vám dáva smer a žiadnu veľkosť účinku pre váš kurz.
 
-Študenti robia rovnakú inferenciu o svojej vlastnej práci a odpoveď je tá istá: produkt ukazuje, čo vytvorili študent a nástroj spolu. Štyri otázky položené so zatvoreným oknom chatu vám povedia, čo sa stalo. Dokážu vysvetliť uvažovanie? Vyriešiť podobný problém? Nájsť slabiny vo vygenerovanej odpovedi? Preniesť myšlienku do nového kontextu? Ak sú čestné odpovede nie, pozeráte sa na asistovaný výkon pod menom učenia. Vložte jednu z tých štyroch do [[assessment|hodnotenia]] a povedzte to v kritériách.
+Študenti robia rovnakú inferenciu o svojej vlastnej práci a odpoveď je tá istá: produkt ukazuje, čo vytvorili študent a nástroj spolu. Štyri otázky položené so zatvoreným oknom chatu vám povedia, čo sa stalo. Dokážu vysvetliť uvažovanie? Vyriešiť podobný problém? Nájsť slabiny vo vygenerovanej odpovedi? Preniesť myšlienku do nového kontextu? Ak sú čestné odpovede nie, pozeráte sa na asistovaný výkon pod menom učenia. Vložte jednu z tých štyroch do [[assessment|hodnotenia]] a povedzte to v [[rubrics|kritériách]].
 
 ### „Študenti majú spätnú väzbu radi, takže spätná väzba funguje.“
 

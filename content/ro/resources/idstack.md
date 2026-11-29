@@ -1,6 +1,7 @@
 ---
 title: "idstack"
 created: "2026-09-24T05:08:48-04:00"
+updated: "2026-11-29T16:10:47-05:00"
 type: resource
 summary: "Un set open-source de unsprezece competențe Claude Code care auditează un curs față de baza de dovezi a designului instrucțional, etichetând fiecare recomandare cu nivelul ei de dovezi."
 url: https://idstack.org/
@@ -33,7 +34,7 @@ connected_concepts: [learning-design, design-thinking, online-teaching-and-learn
 
 *Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*
 
-**idstack** este o colecție cu sursă deschisă de unsprezece competențe pentru [[learning-design|design instrucțional]] bazat pe dovezi, distribuită ca plugin Claude Code, cu o extensie însoțitoare de panou lateral pentru Chrome. În loc să schițeze un curs, competențele îl auditează: clasifică obiectivele după taxonomia Bloom revizuită, verifică alinierea constructivă între obiective, activități și evaluări, semnalează probleme de încărcare cognitivă și revizuiesc accesibilitatea față de WCAG 2.1 AA și Universal Design for Learning. Fiecare recomandare poartă un nivel de dovezi, de la T1 pentru meta-analize și studii randomizate până la T5 pentru opinia experților. Proiectul declară că citările sale se sprijină pe 108 studii recenzate inter-pares din unsprezece domenii de cercetare; acel număr este afirmația proiectului, iar bibliografia este publicată în Markdown, astfel încât un evaluator o poate verifica.
+**idstack** este o colecție cu sursă deschisă de unsprezece competențe pentru [[learning-design|design instrucțional]] bazat pe dovezi, distribuită ca plugin Claude Code, cu o extensie însoțitoare de panou lateral pentru Chrome. În loc să schițeze un curs, competențele îl auditează: clasifică obiectivele după [[bloom-taxonomy|taxonomia Bloom]] revizuită, verifică alinierea constructivă între obiective, activități și evaluări, semnalează probleme de încărcare cognitivă și revizuiesc accesibilitatea față de WCAG 2.1 AA și Universal Design for Learning. Fiecare recomandare poartă un nivel de dovezi, de la T1 pentru meta-analize și studii randomizate până la T5 pentru opinia experților. Proiectul declară că citările sale se sprijină pe 108 studii recenzate inter-pares din unsprezece domenii de cercetare; acel număr este afirmația proiectului, iar bibliografia este publicată în Markdown, astfel încât un evaluator o poate verifica.
 
 Cursurile intră printr-o conexiune la API-ul Canvas, un fișier IMS Common Cartridge, un pachet SCORM, un export PDF dintr-un instrument de autorare sau documente lipite. Un manifest de proiect partajat ține minte cursul între sesiuni, iar o competență de pipeline înlănțuie etapele de design sărind peste munca deja făcută. Recenziile raportează față de cele opt standarde Quality Matters și cadrul Community of Inquiry, separând prezența didactică, socială și cognitivă, apoi ordonează recomandările după gravitate.
 

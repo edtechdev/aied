@@ -7,7 +7,7 @@ weight: 70
 foundations: [ai-literacy, educational-development, teacher-role, teacher-ai-competency]
 audience: [faculty developers, instructors]
 level: [adult learning]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-11-29T16:11:14-05:00"
 type: faq
 translation_of: faqs/faculty-ai-competencies
 source_updated: "2026-11-28T19:00:00-05:00"
@@ -61,7 +61,7 @@ Prieskum sa dokonca dá predpovedať až príliš dobre. [[moreira-choez-explain
 
 Výskum [[agentic-ai|multiagentových]] pracovných postupov učiteľa pridáva druhý dôvod testovať a nie sa pýtať: systémové myslenie, pedagogické presvedčenia a [[self-efficacy|sebadôvera]] sa pri integrácii AI ovplyvňujú navzájom, takže to isté sedenie dopadne inak na dvoch učiteľov s tým istým predmetovým zázemím. To argumentuje za diferencované programovanie a proti workshopu jedného nástroja pre všetkých, ktorý väčšina inštitúcií robí.
 
-Lacná verzia hodnotenia výkonu je úloha, nie inštrument. Požiadajte každého účastníka, aby priniesol jedno zadanie, počas sedenia ho s modelom prepracoval a potom obhájil prepracovanie pred kolegom: čo sa zmenilo, čo teraz hodnotí, za čo už študent nemôže byť známkovaný. To trvá dvadsať minút a povie vám viac než akákoľvek hodnotiaca škála na konci dňa.
+Lacná verzia hodnotenia výkonu je úloha, nie inštrument. Požiadajte každého účastníka, aby priniesol jedno zadanie, počas sedenia ho s modelom prepracoval a potom obhájil prepracovanie pred kolegom: čo sa zmenilo, čo teraz hodnotí, za čo už študent nemôže byť známkovaný. To trvá dvadsať minút a povie vám viac než akákoľvek hodnotiaca škála na konci dňa. Porovnávacia varianta testuje to isté s ostrejším kontrastom: požiadajte účastníkov, aby naplánovali hodinu, nechajte model navrhnúť tú istú hodinu a potom zdôvodnite, čo ponechali, zmenili alebo odmietli. [[yip-preservice-lesson-planning-genai-judgement-2026|Yip et al. (2027)]] absolvovali túto sekvenciu s 18 budúcimi učiteľmi a našli tri stabilné vzorce — tradicionalisti orientovaní na učiteľa, selektívni spolupracovníci a vznikajúci stratégovia — ktoré sledovali predchádzajúcu skúsenosť a presvedčenia o tom, koho zodpovednosťou je hodina, a nie plynulosť v promptovaní. Pri prevzatí záležia dve obmedzenia: úloha prináša dôkaz hodnotiaceho uvažovania, ale žiadny spoločný štandard na jeho posúdenie, a je to výskumný rozhovorový protokol, nie validovaný nástroj.
 
 ## Očakávajte, že slabým miestom bude integrácia
 

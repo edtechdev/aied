@@ -1,6 +1,7 @@
 ---
 title: "Snorkl"
 created: "2026-10-07T09:15:00-04:00"
+updated: "2026-11-29T16:10:31-05:00"
 type: resource
 summary: "Nástroj do triedy, ktorý dáva študentom okamžitú spätnú väzbu AI k nahratým hovoreným a kresleným vysvetleniam ich myslenia a učiteľom analytiku týchto vysvetlení."
 url: https://snorkl.app/
@@ -33,7 +34,7 @@ connected_concepts: [formative-assessment, ai-feedback-quality, feedback, multim
 
 ## Čo s tým môžete robiť
 
-Študenti nahrajú hlasové vysvetlenie a pritom kreslia na tabuli. Spätná väzba sa vráti v priebehu sekúnd k tejto [[multimodal|multimodálnej]] odpovedi. Učitelia tvoria vlastné aktivity alebo čerpajú z knižnice aktivít zladených so štandardmi, takže kritériá spätnej väzby sledujú kurikulum, nie dodávateľa: FAQ uvádza, že nástroj podporuje všetky predmety a vekové skupiny K–12, a vymenúva 64 jazykov spätnej väzby, v jazyku, ktorým študent hovorí, alebo v tom, ktorý zvolí učiteľ. Dashboard učiteľa odhaľuje vzorce na úrovni triedy, ako bežné mylné predstavy a vzorové práce; zadania sa rozosielajú odkazom v LMS alebo kódom na pripojenie, s prihlásením cez Google, Microsoft alebo Clever.
+Študenti nahrajú hlasové vysvetlenie a pritom kreslia na tabuli. Spätná väzba sa vráti v priebehu sekúnd k tejto [[multimodal|multimodálnej]] odpovedi. Učitelia tvoria vlastné aktivity alebo čerpajú z knižnice aktivít zladených so štandardmi, takže kritériá spätnej väzby sledujú kurikulum, nie dodávateľa: FAQ uvádza, že nástroj podporuje všetky predmety a vekové skupiny K–12, a vymenúva 64 jazykov spätnej väzby, v jazyku, ktorým študent hovorí, alebo v tom, ktorý zvolí učiteľ. Dashboard učiteľa odhaľuje vzorce na úrovni triedy, ako bežné mylné predstavy a [[rubrics|vzorové práce]]; zadania sa rozosielajú odkazom v LMS alebo kódom na pripojenie, s prihlásením cez Google, Microsoft alebo Clever.
 
 ## Pre koho je to určené
 

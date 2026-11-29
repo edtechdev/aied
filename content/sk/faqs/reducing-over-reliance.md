@@ -12,7 +12,7 @@ ethics: [trust-calibration]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers]
 level: [higher ed, secondary, k 12]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-11-29T16:12:48-05:00"
 translation_of: faqs/reducing-over-reliance
 source_updated: "2026-11-27T18:15:00-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
@@ -126,6 +126,16 @@ Spätná väzba, ktorá cieli na stabilné presvedčenie, funguje pred začiatko
 
 Formulácia promptu je menej dôležitá než jeho umiestnenie. Pred lekciou sa pýtajte, čo študent očakáva ako ťažké a prečo. Počas nej sa pýtajte, na ktorom kroku uviazol a čo už vyskúšal. Reflexia na konci projektu väčšinou zaznamenáva, čo sa stalo, a preto mení tak málo. Nechajte predpoveď na tej istej strane ako prácu, aby porovnanie na konci nič nestálo na archiváciu.
 
+## Môžu sa študenti naučiť to rozpoznať?
+
+Áno, s výhradou, ktorá je dôležitá pre plánovanie. Študenti sa dokážu naučiť všímať si, kedy nástroj myslí za nich, ale zručnosť prichádza z praxe v posudzovaní výstupu voči štandardu, nie z častejšieho používania nástroja. Študent, ktorý nikdy nedostal kritériá dobrej odpovede, nemá s čím porovnať odpoveď modelu. [[yu-verification-without-criteria-2026|Yu a kolegovia (2026)]] nazývajú výsledok overovaním bez kritérií.
+
+Ich prehľad 65 štúdií našiel monitorovanie a hodnotenie takmer v každej štúdii a ani jednu, ktorá by učila študentov kritériá, podľa ktorých sa má výstup AI posudzovať. Intervencie nabádali na pauzy a vysvetlenia, čo môže vytvoriť zdanie reflexie bez štandardu, voči ktorému by sa dalo reflektovať. Praktickým dôsledkom je uviesť kritériá pred prvým dopytom a potom požiadať študenta, aby ich na výstup použil.
+
+Dôkazy o tréningu sú sľubné a nepriame. [[ai-literacy-evidence|Intervencie v AI gramotnosti]] prinášajú väčší zisk, keď sedia vnútri odborovej úlohy a prebehnú viac než raz, a päťstupňové kontinuum je založené na praxi, nie overené. [[suazo-cognitive-offloading-critical-autonomy-review-2026|Suazo a kolegovia (2026)]] zistili, že výsledok viac sprostredkúva pedagogika a dizajn hodnotenia než technológia. Žiadna štúdia tu netestuje, či si študenti rozpoznávanie prenesú do neasistovanej úlohy o týždne neskôr. Berte to ako naučiteľnú rutinu s merateľnou stávkou: jedna veta s kritériami pred dopytom, jedna kontrola po výstupe a neasistované porovnanie, ktoré ukáže, či sa medzera zúži.
+
+Študentom určená verzia tejto rutiny je v [[study-with-ai|štúdiu s AI]].
+
 ## Očakávajte, že riziko sa zhlukuje
 
 [[lodge-loble-cognitive-offloading-2026|Lodge a Loble (2026)]] lokalizujú riziko do predchádzajúcich vedomostí a samoregulácie a pomenúvajú **metakognitívnu medzeru v [[equity-in-ai-education|rovnosti]]**: dobré používanie AI vyžaduje zdroje, ktoré nováčikom chýbajú, takže študenti, ktorí prax potrebujú najviac, najpravdepodobnejšie delegujú samotné učenie. Uvádzajú, že 80 % austrálskych študentov už AI používa a že to robia dve tretiny učiteľov nižšieho stredného vzdelávania (OECD 2025).
@@ -170,7 +180,7 @@ Zostáva vám rozumná stávka za nízku cenu. Zmeňte jedno zadanie, zachovajte
 
 **„Nezlyhnú slabší študenti na kontrole bez pomoci?“** Niekedy áno a ten výsledok je informácia, nie verdikt. Kontrola bez nástroja, na ktorej veľká časť triedy zlyhá, hovorí, že výkon niesla prax, čo je vec, ktorú ste potrebovali vedieť. Zvážte ju ako dôkaz, preučte to, čo odhalila, a ponúknite druhý pokus na paralelnej úlohe. Žiadna štúdia tu netestuje, či preučenie po neúspešnej kontrole bez pomoci obnoví učenie, takže tá časť je váš odborný úsudok.
 
-**„Niektorí moji študenti používajú AI ako poctivé lešenie. Mám im v tom zabrániť?“** Nie. Študent, ktorý si prečíta nápovedu, skúsi krok a overí výsledok, robí duplicitné odľahčenie, ktoré prežije odstránenie nástroja. Chcete úlohu, ktorá toto použitie udrží dostupné a exekutívnu verziu urobí menej odmeňujúcou, čo je otázka toho, čo zadanie zbiera a za čo platí hodnotiace kritérium.
+**„Niektorí moji študenti používajú AI ako poctivé lešenie. Mám im v tom zabrániť?“** Nie. Študent, ktorý si prečíta nápovedu, skúsi krok a overí výsledok, robí duplicitné odľahčenie, ktoré prežije odstránenie nástroja. Chcete úlohu, ktorá toto použitie udrží dostupné a exekutívnu verziu urobí menej odmeňujúcou, čo je otázka toho, čo zadanie zbiera a za čo platí [[rubrics|hodnotiace kritérium]].
 
 **„Dôkazy sú tenké, tak prečo niečo meniť?“** Tenké sú na konkrétnych miestach, ktoré limity vyššie pomenúvajú. Naprieč štúdiami je konzistentný smer: umiestnenie, viditeľné overovanie a meranie bez pomoci. Jedno zmenené zadanie so zachovaným neasistovaným výsledkom je na tento základ dosť malá stávka.
 

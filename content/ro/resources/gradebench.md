@@ -1,7 +1,7 @@
 ---
 title: "GradeBench"
 created: "2026-11-17T06:39:43-05:00"
-updated: "2026-11-17T13:05:00-05:00"
+updated: "2026-11-29T16:10:47-05:00"
 type: resource
 summary: "Un clasament public pentru modele de frontieră care evaluează răspunsuri universitare STEM reale, scrise de mână, în raport cu itemii de rubrică selectați de instructor."
 url: https://gradebench.com/
@@ -27,7 +27,7 @@ connected_concepts: [automated-assessment, assessment-validity, benchmark]
 
 *Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*
 
-GradeBench pune o întrebare îngustă și utilă despre [[automated-assessment|evaluarea automată]]: având răspunsul scris de mână al unui student, rubrica instructorului, o soluție de referință și itemii de rubrică pe care instructorul i-a selectat efectiv, un model de frontieră selectează aceiași itemi? Etichetele gold sunt selecții reale de itemi de rubrică făcute de instructori și de asistenți didactici (TA) la examene și teste, nu ieșiri de model reevaluate.
+GradeBench pune o întrebare îngustă și utilă despre [[automated-assessment|evaluarea automată]]: având răspunsul scris de mână al unui student, [[rubrics|rubrica]] instructorului, o soluție de referință și itemii de rubrică pe care instructorul i-a selectat efectiv, un model de frontieră selectează aceiași itemi? Etichetele gold sunt selecții reale de itemi de rubrică făcute de instructori și de asistenți didactici (TA) la examene și teste, nu ieșiri de model reevaluate.
 
 ## Ce poți face cu el
 

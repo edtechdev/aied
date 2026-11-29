@@ -12,7 +12,7 @@ ethics: [equity-in-ai-education, pedagogical-safety, trust-calibration]
 weight: 95
 audience: [instructors, instructional designers, administrators, policymakers, learners, researchers, parents and families]
 institutions: [governance]
-updated: "2026-11-19T19:35:52-05:00"
+updated: "2026-11-29T16:11:21-05:00"
 type: faq
 translation_of: faqs/addressing-common-misconceptions-ai-education
 source_updated: "2026-11-18T16:55:00-05:00"
@@ -53,7 +53,7 @@ Fem föreställningar avgör om resten av argumentet spelar någon roll. Var och
 
 I ett fältexperiment med nära 1 000 gymnasieelever i [[math-education|matematik]] förbättrade obegränsad tillgång till generativ AI prestationen under assisterad träning och sänkte den senare prestationen på prov utan stöd. En version med skyddsräcken som gav ledtrådar i stället för fullständiga svar tog bort den observerade [[ai-misuse-learning-harm|lärandeskadan]] ([[generative-ai-guardrails-harm-learning|Generativ AI utan skyddsräcken kan skada lärandet]]). Båda resultaten är verkliga, och de vilar på olika mått: bara ett av dem är det mått som ett examensbevis intygar. Studien ger dig en riktning och ingen effektstorlek för din kurs.
 
-Studenter gör samma slutledning om sitt eget arbete, och svaret är detsamma: produkten visar vad studenten och verktyget åstadkom tillsammans. Fyra frågor som ställs med chattfönstret stängt säger vad som hände. Kan de förklara resonemanget? Lösa ett liknande problem? Hitta svagheterna i det genererade svaret? Bära idén vidare in i ett nytt sammanhang? Om de ärliga svaren är nej tittar du på assisterad prestation under namnet lärande. Sätt in en av de fyra i [[assessment|bedömningen]] och säg det i bedömningskriterierna.
+Studenter gör samma slutledning om sitt eget arbete, och svaret är detsamma: produkten visar vad studenten och verktyget åstadkom tillsammans. Fyra frågor som ställs med chattfönstret stängt säger vad som hände. Kan de förklara resonemanget? Lösa ett liknande problem? Hitta svagheterna i det genererade svaret? Bära idén vidare in i ett nytt sammanhang? Om de ärliga svaren är nej tittar du på assisterad prestation under namnet lärande. Sätt in en av de fyra i [[assessment|bedömningen]] och säg det i [[rubrics|bedömningskriterierna]].
 
 ### ”Studenterna gillar återkopplingen, alltså fungerar återkopplingen.”
 

@@ -1,6 +1,7 @@
 ---
 title: "Playlab"
 created: "2026-09-20T16:45:00-04:00"
+updated: "2026-11-29T16:11:14-05:00"
 type: resource
 summary: "Nezisková platforma na tvorbu, kde si vzdelávatelia stavajú, zdieľajú a hodnotia vlastné AI aplikácie ukotvené v ich kurikule, na modeli podľa voľby a s vstavaným prehľadom pre učiteľa."
 url: https://www.playlab.ai/
@@ -30,7 +31,7 @@ connected_concepts: [ai-literacy, learning-design, generative-ai, rag, human-in-
 
 *Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom.*
 
-**Playlab** je platforma na tvorbu, kde si vzdelávatelia stavajú vlastné AI aplikácie namiesto výberu zo šablóny niekoho iného. Aplikácia je [[rag|ukotvená vo vašom vlastnom kurikule]], rubrikách a referenciách, nie vo všeobecných vedomostiach modelu, beží na modeli, ktorý si vyberiete (Anthropic, OpenAI, Google, Meta), s viditeľnými nákladmi počas stavby, a môže čerpať z vopred zmapovaných [[knowledge-graph|pojmových grafov]] pre Illustrative Mathematics, OpenSciEd, štátne štandardy a OER Commons.
+**Playlab** je platforma na tvorbu, kde si vzdelávatelia stavajú vlastné AI aplikácie namiesto výberu zo šablóny niekoho iného. Aplikácia je [[rag|ukotvená vo vašom vlastnom kurikule]], [[rubrics|rubrikách]] a referenciách, nie vo všeobecných vedomostiach modelu, beží na modeli, ktorý si vyberiete (Anthropic, OpenAI, Google, Meta), s viditeľnými nákladmi počas stavby, a môže čerpať z vopred zmapovaných [[knowledge-graph|pojmových grafov]] pre Illustrative Mathematics, OpenSciEd, štátne štandardy a OER Commons.
 
 ## Čo s tým môžete robiť
 Stavajte a remixujte: začnite od nuly alebo prispôsobte aplikáciu z komunitnej galérie (stovky aplikácií, vrátane tých, ktoré postavili študenti). Správanie riaďte pre každú aplikáciu — vstup obrázka a hlasu, pamäť a profily alebo Avoid Answer Generation, ktorý študentov vedie k odpovedi, namiesto toho, aby im ju odovzdal. K dispozícii je aj editor dokumentov s exportom do Docx a Drive, spúšťanie Pythonu, matematický vstup a spracovanie obrázkov. Učitelia môžu [[human-in-the-loop-ai|prezerať akýkoľvek rozhovor so študentom]] a automatizované príznaky môžu rozhovor pozastaviť a upozorniť učiteľa. Menoslovia sa pripájajú cez Clever, ClassLink alebo Google SSO.

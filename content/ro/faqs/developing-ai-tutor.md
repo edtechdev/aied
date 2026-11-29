@@ -12,7 +12,7 @@ assessment: [feedback]
 discipline: [math education, writing education]
 methods: [ai-ed-evaluation]
 ethics: [pedagogical-safety]
-updated: "2026-11-15T16:22:37-05:00"
+updated: "2026-11-29T16:13:07-05:00"
 translation_of: faqs/developing-ai-tutor
 source_updated: "2026-11-13T00:25:09-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
@@ -156,7 +156,7 @@ Scrierea nu are un singur răspuns corect, așa că verificarea este judecată, 
 
 **Un model de capabilități.** Urmărește argumentarea (specificitatea tezei, alinierea afirmație-evidență, contraargumentul), organizarea (focusul paragrafului, progresia logică, tranzițiile), dovezile (relevanța sursei, integrarea, interpretarea), revizuirea (revizuire globală și la nivel de propoziție, evaluarea feedbackului) și stilul (claritate, gramatică, voce). Fiecare devine un semnal separat în modelul învățăcelului, ceea ce este exact ce face feedbackul țintit posibil.
 
-**Ancorează antrenorul în temă.** Regăsește instrucțiunile, rubrica instructorului, lecturile de curs, cerințele de citare, convențiile de gen, exemplele instructorului și politica de folosire a IA, astfel încât feedbackul să poată spune „rubrica instructorului tău îți cere să legi fiecare afirmație majoră de dovezi din cel puțin două lecturi de curs” în loc să inventeze așteptări generice. Sfatul generic este eșecul implicit al unui instrument de scriere neancorat, iar studenții își dau seama în două sesiuni.
+**Ancorează antrenorul în temă.** Regăsește instrucțiunile, [[rubrics|rubrica]] instructorului, lecturile de curs, cerințele de citare, convențiile de gen, exemplele instructorului și politica de folosire a IA, astfel încât feedbackul să poată spune „rubrica instructorului tău îți cere să legi fiecare afirmație majoră de dovezi din cel puțin două lecturi de curs” în loc să inventeze așteptări generice. Sfatul generic este eșecul implicit al unui instrument de scriere neancorat, iar studenții își dau seama în două sesiuni.
 
 **Setează permisiuni pe etapă.** Implicarea IA în etape diferite afectează diferit proprietatea percepută. Sprijinul la planificare reduce proprietatea mai puțin decât sprijinul la redactare, iar redactarea generată de IA produce cea mai mare scădere ([[ai-writing-support-stage-ownership-2026|De la planificare la revizuire]]). Acea constatare se convertește direct într-un tabel de permisiuni. La planificare, antrenorul pune întrebări, compară poziții, contestă presupuneri și critică schițe, și nu generează argumentul. La redactare, învățăcelul produce mai întâi proză, iar antrenorul dezvoltă în loc să preia. La revizuire, antrenorul diagnostichează și se oprește acolo: afirmații neclare, dovezi lipsă, dovezi care nu susțin afirmația, probleme de organizare, schița față de rubrică. La editare, după revizuire, se ocupă de gramatică, punctuație, concizie și formatarea citărilor.
 

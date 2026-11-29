@@ -10,7 +10,7 @@ methods: [mixed-methods-research, meta-analysis-systematic-review]
 research_method: [experiment]
 audience: [instructors, assessment designers, assessment professionals]
 level: [higher ed, secondary]
-updated: "2026-11-15T16:19:27-05:00"
+updated: "2026-11-29T16:13:07-05:00"
 translation_of: faqs/ai-feedback-at-scale
 source_updated: "2026-11-13T00:25:09-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
@@ -28,7 +28,7 @@ ai_assist:
 
 *Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*
 
-Este săptămâna a șasea. Ai un teanc de schițe, o grilă de evaluare în care crezi și o suspiciune crescândă că o treime dintre comentariile tale sunt parcurse în diagonală și uitate. Un coleg menționează că un instrument comentează acum fiecare schiță în decurs de o oră. Ședința de departament are nevoie de un răspuns: este o îmbunătățire sau o cale mai rapidă de a produce text pe care nimeni nu îl citește?
+Este săptămâna a șasea. Ai un teanc de schițe, o [[rubrics|grilă de evaluare]] în care crezi și o suspiciune crescândă că o treime dintre comentariile tale sunt parcurse în diagonală și uitate. Un coleg menționează că un instrument comentează acum fiecare schiță în decurs de o oră. Ședința de departament are nevoie de un răspuns: este o îmbunătățire sau o cale mai rapidă de a produce text pe care nimeni nu îl citește?
 
 Răspunsul scurt pe care să îl dai unui coleg: feedbackul de IA își câștigă locul pe acoperire, promptitudine și consistență, într-o bandă îngustă. Corectura lingvistică la scară mare și comentariile de primă trecere ghidate de grilă merită automatizate. Acoperirea este partea ieftină. Într-un experiment randomizat pe clustere cu 1.176 studenți din anul întâi, designurile reflexive și hibride au depășit critica IA directă la [[transfer-of-learning|transferul]] întârziat, fără IA. Într-un experiment randomizat pe eseuri cu 70 de studenți, feedbackul de IA mai bine cotat nu a produs revizuiri mai bune decât cele ale unui [[teacher-role|profesor]] experimentat. Ce face un student cu un comentariu decide rezultatul, iar [[feedback-literacy|alfabetizarea în feedback]] îi separă pe studenții care câștigă de cei care copiază.
 

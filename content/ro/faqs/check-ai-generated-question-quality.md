@@ -1,7 +1,7 @@
 ---
 title: "Cum verific dacă întrebările de quiz și de examen generate de IA sunt cu adevărat bune?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T16:17:19-05:00"
+updated: "2026-11-29T16:13:07-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, redesign-assessment-ai-era, checking-whether-educational-ai-works, does-ai-help-students-learn]
 weight: 78
@@ -24,7 +24,7 @@ ai_assist:
 
 *Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*
 
-Ceri douăzeci de întrebări din notițele tale de curs. Ele vin înapoi cu barem, explicații, etichete de dificultate și categorii din taxonomia lui Bloom, într-un document formatat care arată terminat. Numele tău urmează să apară pe el.
+Ceri douăzeci de întrebări din notițele tale de curs. Ele vin înapoi cu barem, explicații, etichete de dificultate și categorii din [[bloom-taxonomy|taxonomia lui Bloom]], într-un document formatat care arată terminat. Numele tău urmează să apară pe el.
 
 Iată răspunsul scurt: întrebările generate sunt candidate, nu o evaluare. Rezolvă fiecare item singur, verifică ce cere itemul ca studentul să facă de fapt și află cum răspund studenții la el înainte ca el să conteze. În cele două studii cele mai mari, semnalul interesant nu este că generarea funcționează, ci unde eșuează. Generarea iterativă într-un flux de lucru specific cursului a produs examene cu alegere multiplă utilizabile în 71 de clase universitare ([[assessing-quality-ai-generated-exams-field-2025|Isley et al., 2025]]). Într-un audit de știința datelor pe 311 întrebări implementate, etichetele de dificultate ale modelului au urmat aproape perfect nivelurile Bloom pe care le generase alături de ele (Spearman ρ = 0,90), în timp ce au urmat ce au obținut de fapt studenții la ρ = 0,06 ([[student-llm-use-ai-question-difficulty-data-science-2026|An și Wang, 2026]]). Eticheta descria promptul, nu măsura itemul.
 
@@ -60,7 +60,7 @@ Verifică apoi alinierea: răspunsul furnizează dovezi pentru rezultatul inten�
 
 Citește formularea așa cum ar citi-o un student. Informația necesară este prezentă și a fost eliminată ambiguitatea care nu are legătură cu constructul tău?
 
-Privește opțiunile și regulile de punctare împreună. Distractorii sunt plauzibili și distincți între ei și față de barem, iar baremul recunoaște răspunsurile alternative legitime pe care grila ta le-ar credita?
+Privește opțiunile și regulile de punctare împreună. Distractorii sunt plauzibili și distincți între ei și față de barem, iar baremul recunoaște răspunsurile alternative legitime pe care [[rubrics|grila]] ta le-ar credita?
 
 În fine, întreabă pe cine exclude itemul. Volumul de lectură, contextul cultural, elementele vizuale și formatarea pot impune cerințe fără legătură cu rezultatul. Pentru un student multilingv sau cu dizabilități, un item care recompensează cititul rapid măsoară ceva ce nu ai intenționat, iar [[differential-effects-across-learner-groups|performanța pe subgrupuri]] este locul unde asta se vede.
 

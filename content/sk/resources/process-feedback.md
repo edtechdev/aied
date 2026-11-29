@@ -1,6 +1,7 @@
 ---
 title: "Process Feedback"
 created: "2026-09-23T17:45:00-04:00"
+updated: "2026-11-29T16:11:14-05:00"
 type: resource
 summary: "Bezplatná procesná alternatíva k detekcii AI: zaznamenáva, ako text vznikol, a mení to na správu pre rozhovor o učení namiesto rozsudku."
 url: https://processfeedback.org/
@@ -33,7 +34,7 @@ connected_concepts: [academic-integrity, metacognition, writing-education, self-
 
 ## Čo s tým môžete robiť
 
-Učiteľ môže zobraziť správu pre jedného študenta alebo z dashboardu učiteľa naraz načítať stovky a študenti môžu vidieť svoje vlastné správy a [[metacognition|reflektovať]] ich. Funguje v Google Docs cez rozšírenie prehliadača, vo vlastnom písacom priestore projektu a v editoroch LMS, ako je Canvas, s dostupnou integráciou LTI; správu možno aj stiahnuť ako PDF a nahrať na akúkoľvek platformu. Projekt zverejňuje reflexné podnety na vedenie študentského sebahodnotenia, návod na čítanie vzorcov používania AI a príručky pre učiteľov.
+Učiteľ môže zobraziť správu pre jedného študenta alebo z dashboardu učiteľa naraz načítať stovky a študenti môžu vidieť svoje vlastné správy a [[reflection|reflektovať]] ich. Funguje v Google Docs cez rozšírenie prehliadača, vo vlastnom písacom priestore projektu a v editoroch LMS, ako je Canvas, s dostupnou integráciou LTI; správu možno aj stiahnuť ako PDF a nahrať na akúkoľvek platformu. Projekt zverejňuje reflexné podnety na vedenie študentského sebahodnotenia, návod na čítanie vzorcov používania AI a príručky pre učiteľov.
 
 ## Pre koho je to určené
 

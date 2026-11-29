@@ -12,7 +12,7 @@ assessment: [feedback]
 discipline: [math education, writing education]
 methods: [ai-ed-evaluation]
 ethics: [pedagogical-safety]
-updated: "2026-11-15T16:27:26-05:00"
+updated: "2026-11-29T16:12:48-05:00"
 translation_of: faqs/developing-ai-tutor
 source_updated: "2026-11-13T00:25:09-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
@@ -156,7 +156,7 @@ Písanie nemá jedinú správnu odpoveď, takže overovaním je úsudok a dizajn
 
 **Model schopností.** Sledujte argumentáciu (konkrétnosť tézy, súlad tvrdenia a dôkazu, protiargument), organizáciu (zameranie odseku, logický postup, prechody), dôkazy (relevantnosť zdroja, integrácia, interpretácia), revíziu (globálna revízia a revízia na úrovni viet, hodnotenie spätnej väzby) a štýl (jasnosť, gramatika, hlas). Každá z nich sa stáva samostatným signálom v modeli študenta, čo je to, čo cielenú spätnú väzbu vôbec umožňuje.
 
-**Zakotvite kouča v zadaní.** Načítajte pokyny, rubriku vyučujúceho, čítania z kurzu, požiadavky na citovanie, žánrové konvencie, príklady vyučujúceho a politiku používania AI, aby spätná väzba mohla povedať „rubrika vášho vyučujúceho žiada spojiť každé hlavné tvrdenie s dôkazom aspoň z dvoch čítaní kurzu“ namiesto vymýšľania všeobecných očakávaní. Všeobecná rada je predvoleným zlyhaním nezakotveného nástroja na písanie a študenti to spoznajú do dvoch sedení.
+**Zakotvite kouča v zadaní.** Načítajte pokyny, [[rubrics|rubriku]] vyučujúceho, čítania z kurzu, požiadavky na citovanie, žánrové konvencie, príklady vyučujúceho a politiku používania AI, aby spätná väzba mohla povedať „rubrika vášho vyučujúceho žiada spojiť každé hlavné tvrdenie s dôkazom aspoň z dvoch čítaní kurzu“ namiesto vymýšľania všeobecných očakávaní. Všeobecná rada je predvoleným zlyhaním nezakotveného nástroja na písanie a študenti to spoznajú do dvoch sedení.
 
 **Nastavte povolenia po fázach.** Zapojenie AI v rôznych fázach ovplyvňuje vnímané vlastníctvo rôzne. Podpora pri plánovaní znižuje vlastníctvo menej než podpora pri tvorení textu a text vytvorený AI produkuje najväčší pokles ([[ai-writing-support-stage-ownership-2026|From Planning to Revision]]). Toto zistenie sa priamo prevádza do tabuľky povolení. Pri plánovaní kouč kladie otázky, porovnáva pozície, spochybňuje predpoklady a kritizuje osnovy, a argument negeneruje. Pri tvorení textu študent najprv produkuje prózu a kouč ju rozvíja, namiesto toho, aby ju prevzal. Pri revízii kouč diagnostikuje a tam sa zastaví: nejasné tvrdenia, chýbajúce dôkazy, dôkazy, ktoré tvrdenie nepodporujú, organizačné problémy, koncept proti rubrike. Pri editovaní, po revízii, rieši gramatiku, interpunkciu, výstižnosť a formátovanie citácií.
 

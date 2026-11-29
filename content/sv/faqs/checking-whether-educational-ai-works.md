@@ -14,7 +14,7 @@ discipline: [writing education, math education]
 confidence: high
 methods: [benchmark, ai-ed-evaluation]
 ethics: [pedagogical-safety, trust-calibration]
-updated: "2026-11-15T16:03:31-05:00"
+updated: "2026-11-29T16:11:21-05:00"
 translation_of: faqs/checking-whether-educational-ai-works
 source_updated: "2026-11-13T00:25:09-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
@@ -52,7 +52,7 @@ Två familjer av siffror dominerar den här litteraturen. Båda mäter hur nära
 
 **Överensstämmelsepoäng** (QWK, kvadratiskt viktad kappa) mäter hur nära modellens betyg ligger en människas. En modell kan matcha bedömaren på slutbetyget medan den har fel om varför, och varför är den del studenten lär sig av.
 
-En student kan nå ett fel svar via en fel väg som ser ut som en riktig, och ingen likhetspoäng märker det. Om resonemanget är det du bryr dig om måste måttet läsa det: en bedömningsmatris tillämpad av en person, eller en kontroll skriven för just det steget.
+En student kan nå ett fel svar via en fel väg som ser ut som en riktig, och ingen likhetspoäng märker det. Om resonemanget är det du bryr dig om måste måttet läsa det: en [[rubrics|bedömningsmatris]] tillämpad av en person, eller en kontroll skriven för just det steget.
 
 Assistenten för kursen i linjära styrsystem rapporterar detta på rätt sätt. Dess bästa konfiguration nådde en likhetspoäng på **0,4093** mot referenssvar, med förbättringen mätt tillförlitligt över noll, och författarna anger rakt ut att siffrorna mäter formulering och format ([[lora-finetuned-control-systems-course-qa-2026|finjusterad fråge-och-svar-modell för en kurs i styrsystem]]). Poängen är oansenlig och artikeln är ändå användbar, eftersom den säger vad poängen täcker.
 

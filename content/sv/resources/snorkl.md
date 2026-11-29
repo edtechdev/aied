@@ -17,6 +17,7 @@ audience: [instructors, learners, administrators]
 confidence: medium
 translation_of: resources/snorkl
 source_updated: "2026-10-07T09:15:00-04:00"
+updated: "2026-11-29T16:10:35-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
@@ -33,7 +34,7 @@ connected_concepts: [formative-assessment, ai-feedback-quality, feedback, multim
 
 ## Vad du kan göra med det
 
-Studenter spelar in en röstförklaring medan de ritar på en whiteboard. Återkopplingen kommer tillbaka inom sekunder på det [[multimodal|multimodala]] svaret. Lärare skapar egna aktiviteter eller hämtar från ett bibliotek av standardanpassade sådana, så återkopplingskriterierna följer läroplanen snarare än leverantörens: FAQ säger att verktyget stöder alla ämnen och åldrar i grund- och gymnasieskola och listar 64 språk för återkopplingen, antingen elevens talade språk eller ett som läraren väljer. En lärarinstrumentpanel synliggör mönster på klassnivå, som vanliga missuppfattningar och förebilder; uppgifter skickas via länk till lärplattformen eller en anslutningskod, med inloggning via Google, Microsoft eller Clever.
+Studenter spelar in en röstförklaring medan de ritar på en whiteboard. Återkopplingen kommer tillbaka inom sekunder på det [[multimodal|multimodala]] svaret. Lärare skapar egna aktiviteter eller hämtar från ett bibliotek av standardanpassade sådana, så återkopplingskriterierna följer läroplanen snarare än leverantörens: FAQ säger att verktyget stöder alla ämnen och åldrar i grund- och gymnasieskola och listar 64 språk för återkopplingen, antingen elevens talade språk eller ett som läraren väljer. En lärarinstrumentpanel synliggör mönster på klassnivå, som vanliga missuppfattningar och [[rubrics|förebilder]]; uppgifter skickas via länk till lärplattformen eller en anslutningskod, med inloggning via Google, Microsoft eller Clever.
 
 ## Vem det är för
 

@@ -7,7 +7,7 @@ technology: [generative-ai]
 connected_faqs: [faculty-development-ai]
 audience: [faculty developers, instructors]
 confidence: high
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-11-29T16:11:21-05:00"
 translation_of: "concepts/tpack"
 source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
@@ -29,8 +29,6 @@ connected_articles: [riandi-chatbot-tpack-ecopedagogy-green-energy-2026, ai-lite
 *Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*
 
 > **Teknologiskt [[pedagogy|pedagogiskt]] ämneskunnande (TPACK)** — ramverket (Mishra & Koehler, 2006) som beskriver den integrerade kunskap lärare behöver för att använda teknik effektivt i undervisningen: samspelet mellan teknologisk kunskap (TK), pedagogisk kunskap (PK) och ämneskunskap (CK) samt deras skärningspunkter. I AI-eran har TPACK utvidgats till **AI-TPACK**/**GenAI-TPACK**, som modellerar hur lärare integrerar generativ AI i ämnesspecifik undervisning. Det är den dominerande teoretiska linsen för att förstå hur [[teacher-ai-competency|lärarnas AI-kompetens]] är strukturerad och byggs genom [[educational-development|fortbildning]].
-
-Den dominansen är också delvis en artefakt av sökningen: i en PRISMA-[[meta-analysis-systematic-review|scopinggranskning]] av 195 teknikstödda lärarutbildningsstudier var digital kompetens, TPACK och DigCompEdu uttalade sökbeskrivningar, så andelen kompetensramverk på 46,5 % beskriver den hämtade korpusen snarare än fältet ([[digital-competence-ai-responsive-pedagogy-2026|Patiño Hernández m.fl. (2026)]]).
 
 ## Frågor att fundera över
 
@@ -59,6 +57,7 @@ TPACK hävdar att effektiv teknikintegration inte är summan av separata kunskap
 
 - **Ramverket dominerar fältet som standard och sträcks för att passa.** I en PRISMA-ledd genomgång av 78 studier om AI-stödd [[learning-design|instruktionsdesign]] tillämpade bara 19 något namngivet kompetensramverk — och TPACK och dess varianter stod för **17 av dessa 19**, använda produktivt som analytisk lins men sträckta bortom sitt ursprungliga tillämpningsområde, eftersom TPACK inte designades för AI-specifika förmågor. Ändamålsbyggda utvidgningar är motsvarande sällsynta: **Intelligent-TPACK förekom i bara fem studier**, vanligen i kombination med [[ai-literacy|AI-kompetens]] för att hantera utvecklingsprogression ([[spyropoulou-genai-instructional-design-systematic-review-2026|Spyropoulou & Kameas, 2026]]).
 - **Forskningen fortskrider oteoretiserad medan policyramverken förblir oprövade.** Samma genomgång fann att **76 % av studierna härledde kompetenser ur praktik utan någon teoretisk mappning alls**, och varken DigCompEdu eller UNESCO:s AI Competency Framework for Teachers tillämpades som analytiskt ramverk i någon av de 78 — en klyfta som löper i båda riktningarna, eftersom empiriskt arbete inte ackumulerar något gemensamt vokabulär medan ramverken som ska vägleda praktiken förblir empiriskt oprövade i detta sammanhang.
+- **En del av den dominansen är en artefakt av sökningen.** I en PRISMA-[[meta-analysis-systematic-review|scopinggranskning]] av 195 teknikstödda lärarutbildningsstudier var digital kompetens, TPACK och DigCompEdu uttalade sökbeskrivningar, så andelen kompetensramverk på 46,5 % beskriver den hämtade korpusen snarare än fältet ([[digital-competence-ai-responsive-pedagogy-2026|Patiño Hernández m.fl. (2026)]]).
 
 ## AI-TPACK och GenAI-TPACK
 

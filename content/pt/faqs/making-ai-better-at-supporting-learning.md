@@ -1,7 +1,7 @@
 ---
 title: "Como podemos fazer a IA apoiar melhor a aprendizagem na nossa própria disciplina?"
 created: "2026-10-02T08:07:09-04:00"
-updated: "2026-11-15T15:37:46-05:00"
+updated: "2026-11-29T16:10:34-05:00"
 connected_faqs: [training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works, developing-ai-tutor, designing-educational-ai-software]
 weight: 74
 type: faq
@@ -44,7 +44,7 @@ O treinamento é real e às vezes necessário. É a terceira ou a quarta coisa a
 
 **2.** Coloque a recuperação sobre seus próprios materiais à frente do modelo. É o maior ganho único aqui relatado para o custo, e é reversível.
 
-**3.** Engenheire o prompt contra a sua rubrica e itere até a melhoria parar. O platô é o sinal de que o treinamento pode acrescentar algo.
+**3.** Engenheire o prompt contra a sua [[rubrics|rubrica]] e itere até a melhoria parar. O platô é o sinal de que o treinamento pode acrescentar algo.
 
 **4.** Adapte os pesos com [[llm-training-and-fine-tuning|LoRA]] quando o alvo for estável e estreito: um formato, uma rubrica, um nível de leitura, um vocabulário de domínio.
 

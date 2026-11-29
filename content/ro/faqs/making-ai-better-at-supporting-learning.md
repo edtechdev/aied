@@ -14,7 +14,7 @@ discipline: [writing education]
 confidence: high
 methods: [benchmark]
 ethics: [pedagogical-safety]
-updated: "2026-11-15T16:22:37-05:00"
+updated: "2026-11-29T16:13:07-05:00"
 translation_of: faqs/making-ai-better-at-supporting-learning
 source_updated: "2026-11-13T00:25:09-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
@@ -40,7 +40,7 @@ Antrenarea este reală și uneori necesară. Este al treilea sau al patrulea luc
 
 **2.** Pune regăsirea peste propriile tale materiale în fața modelului. Este cel mai mare câștig raportat aici în raport cu costul și este reversibil.
 
-**3.** Construiește promptul față de rubrica ta și iterează până când îmbunătățirea se oprește. Platoul este semnalul că antrenarea ar putea adăuga ceva.
+**3.** Construiește promptul față de [[rubrics|rubrica]] ta și iterează până când îmbunătățirea se oprește. Platoul este semnalul că antrenarea ar putea adăuga ceva.
 
 **4.** Adaptează ponderile cu [[llm-training-and-fine-tuning|LoRA]] atunci când ținta este stabilă și îngustă: un format, o rubrică, un nivel de lectură, un vocabular de domeniu.
 

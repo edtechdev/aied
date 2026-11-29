@@ -1,7 +1,7 @@
 ---
 title: "GradeBench"
 created: "2026-11-17T06:39:43-05:00"
-updated: "2026-11-17T13:05:00-05:00"
+updated: "2026-11-29T16:11:14-05:00"
 type: resource
 summary: "Verejný rebríček frontier modelov, ktoré hodnotia skutočné rukou písané univerzitné odpovede z STEM podľa položiek rubriky, ktoré vybral vyučujúci."
 url: https://gradebench.com/
@@ -27,7 +27,7 @@ connected_concepts: [automated-assessment, assessment-validity, benchmark]
 
 *Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom.*
 
-GradeBench kladie úzku, užitočnú otázku o [[automated-assessment|automatizovanom hodnotení]]: keď dostane rukou písanú odpoveď študenta, rubriku vyučujúceho, referenčné riešenie a položky rubriky, ktoré vyučujúci skutočne vybral, vyberie frontier model tie isté položky? Zlaté štítky sú skutočné výbery položiek rubriky od učiteľov a asistentov výučby zo skúšok a kvízov, nie prehodnotené výstupy modelov.
+GradeBench kladie úzku, užitočnú otázku o [[automated-assessment|automatizovanom hodnotení]]: keď dostane rukou písanú odpoveď študenta, [[rubrics|rubriku]] vyučujúceho, referenčné riešenie a položky rubriky, ktoré vyučujúci skutočne vybral, vyberie frontier model tie isté položky? Zlaté štítky sú skutočné výbery položiek rubriky od učiteľov a asistentov výučby zo skúšok a kvízov, nie prehodnotené výstupy modelov.
 
 ## Čo s tým môžete robiť
 

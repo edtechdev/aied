@@ -17,6 +17,7 @@ confidence: high
 connected_resources: [pause-ai-use-self-examination]
 translation_of: resources/process-feedback
 source_updated: "2026-10-24T08:37:08-04:00"
+updated: "2026-11-29T16:10:35-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
@@ -33,7 +34,7 @@ connected_concepts: [academic-integrity, metacognition, writing-education, self-
 
 ## Vad du kan göra med det
 
-En lärare kan visa en rapport för en student eller ladda hundratals samtidigt från en lärarinstrumentpanel, och studenter kan se sina egna rapporter och [[metacognition|reflektera]] över dem. Det fungerar i Google Docs genom ett webbläsartillägg, i projektets eget skrivutrymme och i lärplattformars redigerare som Canvas, med LTI-integration tillgänglig; en rapport kan också laddas ner som PDF och laddas upp till vilken plattform som helst. Projektet publicerar reflektionspromptar för att vägleda studenters självgranskning, vägledning i att läsa mönster i AI-användning och lärarguider.
+En lärare kan visa en rapport för en student eller ladda hundratals samtidigt från en lärarinstrumentpanel, och studenter kan se sina egna rapporter och [[reflection|reflektera]] över dem. Det fungerar i Google Docs genom ett webbläsartillägg, i projektets eget skrivutrymme och i lärplattformars redigerare som Canvas, med LTI-integration tillgänglig; en rapport kan också laddas ner som PDF och laddas upp till vilken plattform som helst. Projektet publicerar reflektionspromptar för att vägleda studenters självgranskning, vägledning i att läsa mönster i AI-användning och lärarguider.
 
 ## Vem det är för
 

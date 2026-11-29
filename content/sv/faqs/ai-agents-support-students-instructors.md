@@ -7,7 +7,7 @@ weight: 66
 audience: [instructors, learners, administrators]
 foundations: [agentic-ai, ai-literacy, cognitive-offloading]
 technology: [human-in-the-loop-ai, intelligent-tutoring, pedagogical-agent]
-updated: "2026-11-19T19:35:52-05:00"
+updated: "2026-11-29T16:11:21-05:00"
 type: faq
 translation_of: faqs/ai-agents-support-students-instructors
 source_updated: "2026-11-18T15:25:00-05:00"
@@ -24,7 +24,7 @@ ai_assist:
 
 En leverantörsdemo pågår i fyrtio minuter. Agenten läser kursplanen, skriver utkast till nästa veckas quiz, flaggar tre studenter som inte har öppnat läsningen och erbjuder sig att mejla dem. Din prorektor vill ha ett licensbeslut innan månaden är slut.
 
-En [[agentic-ai|agent]] planerar, anropar verktyg, håller kontext, delar upp arbetet i deluppgifter och anpassar sig över turer, vilket är mer än en [[conversational-ai|chattbot]] gör. De student- och lärarroller som det öppnar upp är verkliga. Evidensen visar inte att mer autonomi ger mer lärande: i den enda direkta jämförelsen här stod en agent och en chattbot lika. Sätt autonomi där en människa kontrollerar utfallet, låt planeringen stanna hos studenten, och poängsätt undervisningskvaliteten mot din egen bedömningsmatris.
+En [[agentic-ai|agent]] planerar, anropar verktyg, håller kontext, delar upp arbetet i deluppgifter och anpassar sig över turer, vilket är mer än en [[conversational-ai|chattbot]] gör. De student- och lärarroller som det öppnar upp är verkliga. Evidensen visar inte att mer autonomi ger mer lärande: i den enda direkta jämförelsen här stod en agent och en chattbot lika. Sätt autonomi där en människa kontrollerar utfallet, låt planeringen stanna hos studenten, och poängsätt undervisningskvaliteten mot din egen [[rubrics|bedömningsmatris]].
 
 ## Kortversionen
 

@@ -12,7 +12,7 @@ ethics: [trust-calibration]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers]
 level: [higher ed, secondary, k 12]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-11-29T16:13:07-05:00"
 translation_of: faqs/reducing-over-reliance
 source_updated: "2026-11-27T18:15:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
@@ -126,6 +126,16 @@ Feedbackul care vizează o convingere stabilă funcționează înainte de încep
 
 Formularea promptului contează mai puțin decât poziția lui. Înainte de o unitate, întreabă ce se așteaptă studentul să fie greu și de ce. În timpul ei, întreabă la ce pas s-a blocat și ce a încercat. O reflecție de final de proiect înregistrează în mare ce s-a întâmplat, de aceea schimbă atât de puțin. Ține predicția pe aceeași pagină cu lucrarea, ca să nu coste nimic comparația de la final.
 
+## Pot învăța studenții să o recunoască?
+
+Da, cu o rezervă care contează pentru planificare. Studenții pot învăța să observe când un instrument gândește în locul lor, dar deprinderea vine din exersarea judecării rezultatului față de un standard, nu din folosirea mai multă a instrumentului. Un student căruia nu i s-au dat niciodată criterii pentru un răspuns bun nu are cu ce să compare răspunsul modelului. [[yu-verification-without-criteria-2026|Yu și colegii (2026)]] numesc rezultatul verificare fără criterii.
+
+Trecerea lor în revistă a 65 de studii a găsit monitorizare și evaluare în aproape fiecare studiu și niciun studiu care să îi învețe pe cursanți criteriile după care ar trebui judecat un rezultat al IA. Intervențiile cereau pauze și explicații, ceea ce poate produce aparența reflecției fără un standard față de care să reflectezi. Implicația practică este să enunți criteriile înainte de prima interogare, apoi să ceri studentului să le aplice asupra rezultatului.
+
+Dovezile despre instruire sunt promițătoare și indirecte. [[ai-literacy-evidence|Intervențiile de alfabetizare în IA]] produc câștiguri mai mari când se află în interiorul unei sarcini disciplinare și se desfășoară mai mult de o dată, iar continuumul în cinci etape este bazat pe practică, nu validat. [[suazo-cognitive-offloading-critical-autonomy-review-2026|Suazo și colegii (2026)]] au constatat că pedagogia și designul evaluării mediază rezultatul mai mult decât tehnologia. Niciun studiu de aici nu testează dacă studenții duc recunoașterea într-o sarcină neasistată săptămâni mai târziu. Trateaz-o ca pe o rutină care se poate preda, cu un pariu măsurabil: o frază de criterii înainte de interogare, o verificare după rezultat și o comparație neasistată pentru a vedea dacă decalajul se îngustează.
+
+Versiunea pentru studenți a acelei rutine este în [[study-with-ai|Cum să înveți cu IA]].
+
 ## Așteaptă-te ca riscul să se grupeze
 
 [[lodge-loble-cognitive-offloading-2026|Lodge și Loble (2026)]] localizează riscul în cunoștințele prealabile și în autoreglare și numesc un **decalaj metacognitiv de [[equity-in-ai-education|echitate]]**: folosirea bună a IA cere resurse pe care începătorii nu le au, așa că studenții care au cea mai mare nevoie de exersare sunt cei mai susceptibili să delege învățarea însăși. Ei raportează că 80% dintre studenții australieni folosesc deja IA și că două treimi dintre profesorii din primele clase de gimnaziu o fac (OECD 2025).
@@ -170,7 +180,7 @@ Rămâi deci cu un pariu rezonabil, făcut ieftin. Schimbă o temă, păstrează
 
 **„Studenții mai slabi nu vor pica pur și simplu verificarea neasistată?”** Uneori vor pica, iar rezultatul acela este informație, nu o sentință. O verificare fără instrument la care pică o bună parte dintr-o grupă spune că exersarea ducea performanța, ceea ce este exact lucrul pe care trebuia să îl știi. Cântărește-o ca dovadă, predă din nou ce scoate la iveală și oferă o a doua încercare pe o sarcină paralelă. Niciun studiu de aici nu testează dacă predarea din nou după o verificare neasistată picată recuperează învățarea, așa că partea aceea este judecata ta profesională.
 
-**„Unii dintre studenții mei folosesc IA ca sprijin de tip schelă onest. Ar trebui să îi opresc?”** Nu. Un student care citește un indiciu, încearcă pasul și verifică rezultatul face descărcarea duplicativă care supraviețuiește scoaterii instrumentului. Ce vrei este o sarcină care ține acea folosire disponibilă și face versiunea executivă mai puțin recompensatoare, ceea ce ține de ce anume colectează sarcina și de ce anume plătește rubrica.
+**„Unii dintre studenții mei folosesc IA ca sprijin de tip schelă onest. Ar trebui să îi opresc?”** Nu. Un student care citește un indiciu, încearcă pasul și verifică rezultatul face descărcarea duplicativă care supraviețuiește scoaterii instrumentului. Ce vrei este o sarcină care ține acea folosire disponibilă și face versiunea executivă mai puțin recompensatoare, ceea ce ține de ce anume colectează sarcina și de ce anume plătește [[rubrics|rubrica]].
 
 **„Dovada este subțire, deci de ce să schimb ceva?”** Este subțire în locuri anume, pe care limitele de mai sus le numesc. Ce este consistent între studii este direcția: plasare, verificare vizibilă și o măsură neasistată. O singură temă schimbată, cu rezultatul neasistat păstrat, este un pariu suficient de mic ca să îl rulezi pe această bază.
 

@@ -27,7 +27,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [interpreting-and-applying-aied-research, research-methods-aied, rct, ai-ed-evaluation, ai-assisted-educational-research, benchmark, educational-measurement, assessment-validity, learning-gains, summative-assessment, ai-education, higher-ed, simulation]
 connected_articles: [edurev-100741-tpack-genai-review, genai-meta-analysis-programming-learning, ai-vocational-education-training-review, ai-collaborative-learning-systematic-review, genai-higher-education-systematic-review-2026, zerkouk-comprehensive-review-its-2025, chatgpt-critical-creative-thinking-review, stanford-evidence-base-ai-k12-2026, liu-ai-literacy-interventions-meta-analysis-2026, genai-writing-performance-meta-analysis-2026, ai-literacy-heptagon-2026, genai-scenario-based-healthcare-education-2026, alsheikh-mapping-ai-integration-higher-education-2026, agarwal-ethical-values-norms-aied-2026, li-language-educators-genai-review-2026, dabaghi-ai-dyslexia-education-review-2026, riedmann-reinforcement-learning-education-review-2026, weidlich-chatgpt-effect-search-cause-2025, bartos-ai-learning-meta-meta-analysis-2026, oneill-presumed-effective-meta-analysis-2026, teacher-intervention-k12-ai-based-instruction-2026, chen-digital-ai-foreign-language-skills-meta-analysis-2026, jing-genai-learning-outcomes-higher-ed-meta-analysis-2026, yu-k12-ai-education-ai-literacy-meta-analysis-2026, yalcin-genai-programming-education-systematic-review-2026, genai-cognitive-offloading-learner-agency-review-2026, khodjaev-genai-outcomes-meta-analysis-2026, tie-responsible-genai-use-academic-writing-review-2026, kim-ai-embodied-learning-review-2026, govea-sotomayor-personalized-learning-meta-analysis-2026]
-updated: "2026-11-29T13:58:54-05:00"
+updated: "2026-11-29T16:10:42-05:00"
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -154,6 +154,8 @@ updated: "2026-11-29T13:58:54-05:00"
 6. **Нескорректированное p-значение модератора — не находка.** Ходжаев и коллеги (2026) сообщают о трёх модераторах из семи при p < .05 без коррекции, и ни один не выжил после поправки Холма, однако в обсуждении их гипотеза об уровне образования названа поддержанной при padj = .233 ([[khodjaev-genai-outcomes-meta-analysis-2026|Khodjaev et al. (2026)]]). Сообщайте скорректированное значение или сообщайте модератор как нулевой.
 
 ## GenAI в сценарном обучении в здравоохранении
+
+- **Обзор PRISMA 2020 по GenAI в сценарном обучении в здравоохранении.** Нето и коллеги (2026) систематически искали в пяти базах данных (9 ноября 2025 года) рецензируемые исследования GenAI в медицинском образовании на основе сценариев, кейсов, проблемно- и [[simulation|моделирование]]-ориентированного обучения, отобрав 1 151 запись до 23 включённых исследований, оценённых с помощью инструмента оценки [[mixed-methods-research|смешанных методов]] (MMAT). Их тематический синтез выявил шесть сквозных тем, опирающихся на [[prompt-engineering|дизайн промптов]] как на спецификацию инструктажа, и документировал пробелы в стандартизации валидации, лонгитюдных/сравнительных дизайнах и количественной оценке эффективности — образец строгого [[medical-education|предметно-специфичного]] систематического обзора GenAI.
 
 ## Распространённые заблуждения
 

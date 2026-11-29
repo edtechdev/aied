@@ -10,7 +10,7 @@ methods: [mixed-methods-research, meta-analysis-systematic-review]
 research_method: [experiment]
 audience: [instructors, assessment designers, assessment professionals]
 level: [higher ed, secondary]
-updated: "2026-11-15T16:27:26-05:00"
+updated: "2026-11-29T16:12:48-05:00"
 translation_of: faqs/ai-feedback-at-scale
 source_updated: "2026-11-13T00:25:09-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
@@ -28,7 +28,7 @@ ai_assist:
 
 *Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom.*
 
-Je šiesty týždeň. Máte kopu konceptov, rubriku, ktorej veríte, a rastúce podozrenie, že tretinu vašich komentárov študenti prelistujú a zabudnú. Kolega spomenie, že nejaký nástroj teraz komentuje každý koncept do hodiny. Na porade katedry treba odpoveď: je to vylepšenie, alebo rýchlejší spôsob, ako vyprodukovať text, ktorý nikto nečíta?
+Je šiesty týždeň. Máte kopu konceptov, [[rubrics|rubriku]], ktorej veríte, a rastúce podozrenie, že tretinu vašich komentárov študenti prelistujú a zabudnú. Kolega spomenie, že nejaký nástroj teraz komentuje každý koncept do hodiny. Na porade katedry treba odpoveď: je to vylepšenie, alebo rýchlejší spôsob, ako vyprodukovať text, ktorý nikto nečíta?
 
 Tu je krátka odpoveď: spätná väzba od AI si svoje miesto zaslúži v pokrytí, včasnosti a konzistencii, a to v úzkom pásme. Jazyková práca na úrovni korektúry a prvé komentáre vedené rubrikou sa oplatí automatizovať. Dosah je tá lacná časť. V zhlukovo randomizovanom experimente s 1 176 študentmi prvého ročníka reflexívne a hybridné dizajny porazili priamu kritiku AI v oneskorenom [[transfer-of-learning|transfere]] bez AI. V randomizovanom experimente s esejami so 70 študentmi lepšie hodnotená spätná väzba AI nepriniesla lepšie revízie než spätná väzba skúseného [[teacher-role|učiteľa]]. O výsledku rozhoduje to, čo študent s komentárom urobí, a [[feedback-literacy|gramotnosť spätnej väzby]] oddeľuje študentov, ktorí získavajú, od tých, ktorí kopírujú.
 

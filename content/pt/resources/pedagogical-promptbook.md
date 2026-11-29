@@ -1,7 +1,7 @@
 ---
 title: "O Promptbook Pedagógico"
 created: "2026-09-24T05:37:41-04:00"
-updated: "2026-09-24T05:37:41-04:00"
+updated: "2026-11-29T16:10:34-05:00"
 type: resource
 summary: "Um livro de acesso aberto de prompts avaliados para práticas de ensino e design instrucional baseadas em evidências, em que cada capítulo publica o prompt, seu processo de desenvolvimento e seus resultados de avaliação."
 url: https://edtechbooks.org/promptbook
@@ -34,7 +34,7 @@ connected_concepts: [learning-design, prompt-engineering, generative-ai, pedagog
 
 **O Promptbook Pedagógico** reúne prompts que carregam suas evidências consigo. Cada capítulo toma uma prática já estabelecida, revisa a pesquisa por trás dela, acompanha os autores pelas iterações que transformaram essa pesquisa em um prompt funcional, relata como o desempenho do prompt foi avaliado e então imprime o prompt completo e quaisquer materiais de apoio. Essa estrutura o distingue das bibliotecas de prompts que circulam sem justificativa: o leitor pode ver contra o que um prompt foi testado e como ele mudou, e decidir se a evidência se aplica ao seu próprio curso.
 
-Os capítulos abrangem [[learning-design|design instrucional]] e prática de ensino, e não uma única disciplina. Incluem incorporar aprendizagem cognitiva em prompts de agentes de IA, tornar visível a intenção pedagógica durante o design do curso, uma variante de pense-emparelhe-compartilhe que trata uma [[generative-ai|IA generativa]] como um par colaborativo, role-play dialógico com teóricos da aprendizagem para professores em formação, um autograder de fórum da [[community-of-inquiry|Comunidade de Investigação]], sistemas de [[formative-assessment|feedback]] [[feedback|formativo]] para tutoria, auxílio de correção em matemática manuscrita, design reverso para [[authentic-assessment|avaliação autêntica]], o modelo motivacional ARCS, alinhamento construtivo por meio da taxonomia de Bloom, tutoria entre pares para avaliar fontes e as condições de aprendizagem de Gagné.
+Os capítulos abrangem [[learning-design|design instrucional]] e prática de ensino, e não uma única disciplina. Incluem incorporar aprendizagem cognitiva em prompts de agentes de IA, tornar visível a intenção pedagógica durante o design do curso, uma variante de pense-emparelhe-compartilhe que trata uma [[generative-ai|IA generativa]] como um par colaborativo, role-play dialógico com teóricos da aprendizagem para professores em formação, um autograder de fórum da [[community-of-inquiry|Comunidade de Investigação]], sistemas de [[formative-assessment|feedback]] [[feedback|formativo]] para tutoria, auxílio de correção em matemática manuscrita, design reverso para [[authentic-assessment|avaliação autêntica]], o modelo motivacional ARCS, alinhamento construtivo por meio da [[bloom-taxonomy|taxonomia de Bloom]], tutoria entre pares para avaliar fontes e as condições de aprendizagem de Gagné.
 
 ## O que saber antes de usar
 

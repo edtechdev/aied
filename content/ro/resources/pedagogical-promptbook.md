@@ -1,6 +1,7 @@
 ---
 title: "Caietul de prompturi pedagogice"
 created: "2026-09-24T05:37:41-04:00"
+updated: "2026-11-29T16:10:47-05:00"
 type: resource
 summary: "O carte cu acces deschis de prompturi evaluate pentru practici didactice bazate pe dovezi, fiecare capitol publicând promptul, procesul lui de dezvoltare și rezultatele evaluării."
 url: https://edtechbooks.org/promptbook
@@ -33,7 +34,7 @@ connected_concepts: [learning-design, prompt-engineering, generative-ai, pedagog
 
 **Caietul de prompturi pedagogice** adună prompturi care își poartă dovezile cu ele. Fiecare capitol ia o practică consacrată, trece în revistă cercetarea din spatele ei, urmărește autorii prin iterațiile care au transformat acea cercetare într-un prompt funcțional, raportează cum a fost evaluată performanța promptului și apoi tipărește promptul integral și orice materiale de sprijin. Acea structură îl distinge de bibliotecile de prompturi care circulă fără justificare: un cititor poate vedea față de ce a fost testat un prompt și cum s-a schimbat, și poate decide dacă dovezile se aplică propriului curs.
 
-Capitolele acoperă [[learning-design|designul instrucțional]] și practica didactică, nu o singură disciplină. Ele includ încorporarea uceniciei cognitive în prompturile pentru agenți IA, vizibilizarea intenției pedagogice în timpul designului de curs, o variantă think-pair-share care tratează o [[generative-ai|IA generativă]] ca peer colaborativ, joc de rol dialogic cu teoreticieni ai învățării pentru viitori profesori, un autograder de forum [[community-of-inquiry|Community of Inquiry]], sisteme [[formative-assessment|formative]] de [[feedback]] pentru tutorat, ajutor la notarea matematicii scrise de mână, design invers pentru [[authentic-assessment|evaluare autentică]], modelul motivațional ARCS, aliniere constructivă prin taxonomia Bloom, tutorat între colegi pentru evaluarea surselor și condițiile învățării ale lui Gagné.
+Capitolele acoperă [[learning-design|designul instrucțional]] și practica didactică, nu o singură disciplină. Ele includ încorporarea uceniciei cognitive în prompturile pentru agenți IA, vizibilizarea intenției pedagogice în timpul designului de curs, o variantă think-pair-share care tratează o [[generative-ai|IA generativă]] ca peer colaborativ, joc de rol dialogic cu teoreticieni ai învățării pentru viitori profesori, un autograder de forum [[community-of-inquiry|Community of Inquiry]], sisteme [[formative-assessment|formative]] de [[feedback]] pentru tutorat, ajutor la notarea matematicii scrise de mână, design invers pentru [[authentic-assessment|evaluare autentică]], modelul motivațional ARCS, aliniere constructivă prin [[bloom-taxonomy|taxonomia Bloom]], tutorat între colegi pentru evaluarea surselor și condițiile învățării ale lui Gagné.
 
 ## Ce trebuie să știi înainte de a-l folosi
 

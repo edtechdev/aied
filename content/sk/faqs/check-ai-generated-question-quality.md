@@ -1,7 +1,7 @@
 ---
 title: "Ako zistím, či sú kvízové a skúšobné otázky vytvorené AI skutočne dobré?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T16:27:26-05:00"
+updated: "2026-11-29T16:12:48-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, redesign-assessment-ai-era, checking-whether-educational-ai-works, does-ai-help-students-learn]
 weight: 78
@@ -24,7 +24,7 @@ ai_assist:
 
 *Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom.*
 
-Požiadate o dvadsať otázok zo svojich prednáškových poznámok. Prídu s kľúčom odpovedí, vysvetleniami, štítkami obtiažnosti a kategóriami Bloomovej taxonómie, vo formátovanom dokumente, ktorý vyzerá hotový. Vaše meno sa naň o chvíľu dostane.
+Požiadate o dvadsať otázok zo svojich prednáškových poznámok. Prídu s kľúčom odpovedí, vysvetleniami, štítkami obtiažnosti a kategóriami [[bloom-taxonomy|Bloomovej taxonómie]], vo formátovanom dokumente, ktorý vyzerá hotový. Vaše meno sa naň o chvíľu dostane.
 
 Tu je krátka odpoveď: vygenerované otázky sú kandidáti, nie hodnotenie. Vyriešte každú sami, preverte, čo položka od študenta skutočne žiada, a zistite, ako študenti na ňu reagujú, kým sa začne počítať. V dvoch najväčších štúdiách nie je zaujímavým signálom to, že generovanie funguje, ale to, kde zlyháva. Iteratívne generovanie v rámci pracovného postupu špecifického pre kurz vyprodukovalo použiteľné skúšky s výberom z viacerých možností v 71 vysokoškolských triedach ([[assessing-quality-ai-generated-exams-field-2025|Isley et al., 2025]]). V audite 311 nasadených otázok z dátovej vedy štítky obtiažnosti modelu sledovali Bloomove úrovne, ktoré vygeneroval spolu s nimi, takmer dokonale (Spearman ρ = 0,90), kým so skutočným skóre študentov korelovali na ρ = 0,06 ([[student-llm-use-ai-question-difficulty-data-science-2026|An a Wang, 2026]]). Štítok bol opisom promptu, nie meraním položky.
 
@@ -60,7 +60,7 @@ Potom sa spýtajte, čo odpovedanie na položku od študenta skutočne vyžaduje
 
 Prečítajte formuláciu tak, ako by ju čítal študent. Sú potrebné informácie prítomné a odstránila sa nejednoznačnosť nesúvisiaca s vaším konštruktom?
 
-Pozrite sa na možnosti a pravidlá skórovania spolu. Sú distraktory vierohodné a navzájom odlišné aj od kľúča a uznáva kľúč legitímne alternatívne odpovede, ktoré by vaša rubrika ohodnotila?
+Pozrite sa na možnosti a pravidlá skórovania spolu. Sú distraktory vierohodné a navzájom odlišné aj od kľúča a uznáva kľúč legitímne alternatívne odpovede, ktoré by vaša [[rubrics|rubrika]] ohodnotila?
 
 Nakoniec sa spýtajte, koho položka vylučuje. Čítacia záťaž, kultúrny kontext, vizuály a formátovanie môžu uvaliť nároky nesúvisiace s výsledkom. Pre viacjazyčného študenta alebo študenta s postihnutím položka, ktorá odmeňuje rýchle čítanie, meria niečo, čo ste nezamýšľali, a [[differential-effects-across-learner-groups|výkon podskupín]] je miesto, kde sa to ukáže.
 

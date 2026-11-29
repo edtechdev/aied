@@ -6,7 +6,7 @@ weight: 84
 audience: [instructors, assessment designers]
 foundations: [academic-integrity]
 assessment: [assessment, assessment-validity, authentic-assessment]
-updated: "2026-11-19T19:40:00-05:00"
+updated: "2026-11-29T16:10:49-05:00"
 type: faq
 translation_of: faqs/redesign-assessment-ai-era
 source_updated: "2026-11-18T06:05:00-05:00"
@@ -23,7 +23,7 @@ ai_assist:
 
 Du sitter förmodligen med en uppgift som fungerade i åratal och som nu ger dig arbete du inte kan försvara. Betyget säger A; produkten kan till stor del vara verktygets. Eller en student bestrider ett lågt betyg på grunder du inte kan kontrollera, eller ditt program skriver om sin bedömningspolicy och frågar vad som borde ändras i din kurs till nästa termin.
 
-Det korta svaret: bestäm vad betyget ska vara evidens **för**, lägg in minst ett steg i uppgiften som studenten genomför utan verktyget, och låt bedömningsmatrisen betala för resonemanget och inte bara för produkten. En omdesign som hoppar över det andra och tredje steget ändrar hur arbetet produceras utan att ändra vad betyget kan stödja.
+Det korta svaret: bestäm vad betyget ska vara evidens **för**, lägg in minst ett steg i uppgiften som studenten genomför utan verktyget, och låt [[rubrics|bedömningsmatrisen]] betala för resonemanget och inte bara för produkten. En omdesign som hoppar över det andra och tredje steget ändrar hur arbetet produceras utan att ändra vad betyget kan stödja.
 
 ## Kortversionen
 

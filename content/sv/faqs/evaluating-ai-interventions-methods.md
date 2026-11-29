@@ -7,7 +7,7 @@ audience: [instructors, researchers, faculty developers]
 assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, research-methods-aied]
-updated: "2026-11-15T16:03:31-05:00"
+updated: "2026-11-29T16:10:49-05:00"
 type: faq
 translation_of: faqs/evaluating-ai-interventions-methods
 source_updated: "2026-11-13T00:25:09-05:00"
@@ -54,7 +54,7 @@ Misslyckandemönstret är lätt att reproducera. Ett [[generative-ai|allmänt ve
 
 Syntesen [[ai-ed-evaluation|Utvärdering av AI i utbildning]] rekommenderar oassisterad lärandevinst, fördröjd retention, transfer till en ny uppgift, resonemangskvalitet, [[misconceptions|missuppfattningar]], upptag av återkoppling och resultat i undergrupper. Engagemang, nöjdhet, AI-användningsloggar, [[self-efficacy|tilltro till egen förmåga]] och [[technology-acceptance-model|upplevd användbarhet]] är rimliga sekundära mått och dåliga ersättningar för lärande. Arbetsbelastning och tidsbesparing räknas som implementeringsutfall, en annan fråga.
 
-Klassrumsminimumet är en baslinje, insatsen, ett omedelbart eftermått och ett senare oassisterat mått. Lägg till en jämförelsebetingelse där du kan: befintlig praktik, ingen AI, obegränsad AI mot stöttad AI, eller två alternativa designer. Poängsätt assisterad och oassisterad prestation med separata instrument, eftersom en enda bedömningsmatris blandar dem.
+Klassrumsminimumet är en baslinje, insatsen, ett omedelbart eftermått och ett senare oassisterat mått. Lägg till en jämförelsebetingelse där du kan: befintlig praktik, ingen AI, obegränsad AI mot stöttad AI, eller två alternativa designer. Poängsätt assisterad och oassisterad prestation med separata instrument, eftersom en enda [[rubrics|bedömningsmatris]] blandar dem.
 
 ## Läs varje siffra som en hypotes
 

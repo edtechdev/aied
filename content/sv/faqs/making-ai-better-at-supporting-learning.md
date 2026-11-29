@@ -14,7 +14,7 @@ discipline: [writing education]
 confidence: high
 methods: [benchmark]
 ethics: [pedagogical-safety]
-updated: "2026-11-15T16:03:31-05:00"
+updated: "2026-11-29T16:10:49-05:00"
 translation_of: faqs/making-ai-better-at-supporting-learning
 source_updated: "2026-11-13T00:25:09-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
@@ -40,7 +40,7 @@ Träning är verkligt och ibland nödvändigt. Det är det tredje eller fjärde 
 
 **2.** Sätt retrieval över ditt eget material framför modellen. Det är den största enskilda vinsten som rapporteras här i förhållande till kostnaden, och den är reversibel.
 
-**3.** Konstruera prompten mot din rubrik och iterera tills förbättringen upphör. Platån är signalen om att träning kan tillföra något.
+**3.** Konstruera prompten mot din [[rubrics|rubrik]] och iterera tills förbättringen upphör. Platån är signalen om att träning kan tillföra något.
 
 **4.** Anpassa vikterna med [[llm-training-and-fine-tuning|LoRA]] när målet är stabilt och snävt: ett format, en rubrik, en läsnivå, en domänvokabulär.
 
