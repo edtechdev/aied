@@ -1,6 +1,7 @@
 ---
 title: "Process Feedback"
 created: "2026-09-23T17:45:00-04:00"
+updated: "2026-11-29T16:04:42-05:00"
 type: resource
 summary: "Bezpłatna alternatywa dla detekcji SI oparta na procesie: zapisuje, jak powstał tekst, i zamienia to w raport do rozmowy o uczeniu się, a nie w wyrok."
 url: https://processfeedback.org/
@@ -33,7 +34,7 @@ connected_concepts: [academic-integrity, metacognition, writing-education, self-
 
 ## Co można z nim zrobić
 
-Nauczyciel może obejrzeć raport jednego studenta albo wczytać setki naraz z pulpitu nauczyciela, a studenci mogą obejrzeć własne raporty i [[metacognition|zreflektować]] je. Narzędzie działa w Dokumentach Google przez rozszerzenie przeglądarki, we własnej przestrzeni pisania projektu oraz w edytorach LMS, takich jak Canvas, z dostępną integracją LTI; raport można też pobrać jako PDF i wgrać na dowolną platformę. Projekt publikuje prompty refleksyjne do prowadzenia samodzielnego przeglądu przez studenta, wskazówki czytania wzorców użycia SI oraz przewodniki dla nauczycieli.
+Nauczyciel może obejrzeć raport jednego studenta albo wczytać setki naraz z pulpitu nauczyciela, a studenci mogą obejrzeć własne raporty i [[reflection|zreflektować]] je. Narzędzie działa w Dokumentach Google przez rozszerzenie przeglądarki, we własnej przestrzeni pisania projektu oraz w edytorach LMS, takich jak Canvas, z dostępną integracją LTI; raport można też pobrać jako PDF i wgrać na dowolną platformę. Projekt publikuje prompty refleksyjne do prowadzenia samodzielnego przeglądu przez studenta, wskazówki czytania wzorców użycia SI oraz przewodniki dla nauczycieli.
 
 ## Dla kogo
 

@@ -1,6 +1,7 @@
 ---
 title: "Snorkl"
 created: "2026-10-07T09:15:00-04:00"
+updated: "2026-11-29T16:04:42-05:00"
 type: resource
 summary: "Narzędzie klasowe, które daje studentom natychmiastową informację zwrotną SI o nagranych ustnych i rysowanych wyjaśnieniach, a nauczycielom analitykę tych wyjaśnień."
 url: https://snorkl.app/
@@ -33,7 +34,7 @@ connected_concepts: [formative-assessment, ai-feedback-quality, feedback, multim
 
 ## Co można z nim zrobić
 
-Studenci nagrywają wyjaśnienie głosem, rysując jednocześnie na tablicy. Informacja zwrotna wraca w kilka sekund, dotycząc tej [[multimodal|odpowiedzi multimodalnej]]. Nauczyciele tworzą własne aktywności albo korzystają z biblioteki zgodnych ze standardami, więc kryteria informacji zwrotnej podążają za programem, a nie za dostawcą: FAQ mówi, że narzędzie obsługuje wszystkie przedmioty i wieki K-12, i wymienia 64 języki informacji zwrotnej, w języku mówionym studenta albo wybranym przez nauczyciela. Pulpit nauczyciela wydobywa wzorce na poziomie klasy, takie jak częste błędne wyobrażenia i prace wzorcowe; zadania wychodzą linkiem LMS lub kodem dołączenia, z logowaniem Google, Microsoft lub Clever.
+Studenci nagrywają wyjaśnienie głosem, rysując jednocześnie na tablicy. Informacja zwrotna wraca w kilka sekund, dotycząc tej [[multimodal|odpowiedzi multimodalnej]]. Nauczyciele tworzą własne aktywności albo korzystają z biblioteki zgodnych ze standardami, więc kryteria informacji zwrotnej podążają za programem, a nie za dostawcą: FAQ mówi, że narzędzie obsługuje wszystkie przedmioty i wieki K-12, i wymienia 64 języki informacji zwrotnej, w języku mówionym studenta albo wybranym przez nauczyciela. Pulpit nauczyciela wydobywa wzorce na poziomie klasy, takie jak częste błędne wyobrażenia i [[rubrics|prace wzorcowe]]; zadania wychodzą linkiem LMS lub kodem dołączenia, z logowaniem Google, Microsoft lub Clever.
 
 ## Dla kogo
 

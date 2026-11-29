@@ -1,7 +1,7 @@
 ---
 title: "Aprendizagem situada"
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-11-29T13:58:54-05:00"
+updated: "2026-11-29T16:10:00-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [constructivist, experiential-learning, learning-theories, situated-learning, sociocultural-learning]
@@ -60,6 +60,8 @@ A pesquisa desta base de conhecimento trata a aprendizagem situada não merament
 A aprendizagem situada se conecta de perto à [[embodied-learning|aprendizagem incorporada]] (ambas estressam a ancoragem da cognição no contexto e na ação), à [[distributed-cognition|cognição distribuída]] (aprendizagem distribuída por pessoas, ferramentas e contextos), à [[experiential-learning|aprendizagem experiencial]] e à teoria [[constructivist|construtivista]]. Na educação com IA, ela fundamenta a crítica da aprendizagem descontextualizada e desincorporada: o desenho de IA que mantém quem aprende ancorado na prática autêntica preserva a situacionalidade que a aprendizagem durável exige.
 
 - **Cenários e ativos reutilizáveis como infraestrutura.** [[ai-cosmos-agentic-infrastructure-situated-learning-2026|AI Cosmos (2026)]] operacionaliza a aprendizagem situada como um cenário — objetivo, agentes especializados por papel, conhecimento consultável e uma bancada de trabalho com estado — mais uma memória de ativos que preserva registros de processo e rastros de experiência com sua proveniência, para que cenários posteriores recuperem a prática anterior. Dois ensaios randomizados pré-registrados de três braços encontraram uma vantagem de 7,0 pontos no ganho de aprendizagem sobre um assistente básico em raciocínio jurídico (d = 0,56) e uma parcela maior alcançando maestria criterial em programação competitiva (68% contra 45%), enquanto pedir ao mesmo modelo que atuasse como professor não produziu benefício detectável. É um teste raro da afirmação de que a situação e a bancada de trabalho carregam mais da aprendizagem do que a explicação conversacional.
+
+- **O conhecimento do lugar como camada situada de um guia conversacional.** Um chatbot GPT-4o ancorado em um banco de dados curado do patrimônio industrial da Huwei Sugar Town — características dos marcos, resumos históricos e material de entrevistas — foi avaliado acima do aplicativo móvel do ChatGPT por 186 estudantes universitários. Ele superou o sistema de uso geral no enraizamento e na credibilidade cultural (ΔM = 0,65, dz = 0,78), na interpretação local (ΔM = 0,56, dz = 0,77) e na aprendizagem percebida sobre o patrimônio (ΔM = 0,51, dz = 0,66), sem diferença significativa de usabilidade ([[yan-domain-grounded-heritage-chatbot-2026|Yan, 2026]]). O que a camada situada comprou foi conexão interpretativa em um lugar cujo significado vive nas relações entre uma fábrica, sua ferrovia de bitola estreita e os bairros residenciais da cidade. O estudo mediu percepção, e não aprendizagem, porém, e comparou dois aplicativos implantados em vez de isolar o enraizamento em si.
 
 ## Ideias equivocadas comuns
 

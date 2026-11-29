@@ -1,7 +1,7 @@
 ---
 title: 메타분석과 체계적 문헌고찰
 created: "2026-08-14T05:24:40-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-11-29T16:08:00-05:00"
 type: concept
 foundations: [ai-education]
 connected_faqs: [reporting-interpreting-aied-research]
@@ -152,6 +152,8 @@ connected_articles: [edurev-100741-tpack-genai-review, genai-meta-analysis-progr
 6. **보정하지 않은 조절 변수 p값은 발견이 아닙니다.** Khodjaev 등(2026)은 일곱 개 조절 변수 가운데 세 개를 보정하지 않은 p < .05로 보고하고 Holm 보정을 통과한 것은 없었지만, 논의에서는 교육 수준 가설을 padj = .233에서 지지되었다고 서술합니다([[khodjaev-genai-outcomes-meta-analysis-2026|Khodjaev 등(2026)]]). 보정된 값을 보고하거나 조절 변수를 귀무로 보고하십시오.
 
 ## 보건 의료 시나리오 학습에서의 생성형 AI
+
+- **보건 의료 시나리오 학습에서의 생성형 AI에 관한 PRISMA 2020 고찰.** Neto와 동료들(2026)은 시나리오, 사례, 문제, 그리고 [[simulation|시뮬레이션]] 기반 보건 의료 교육에 걸친 동료 검토 생성형 AI 연구를 위해 다섯 개 데이터베이스를 체계적으로 검색하고(2025년 11월 9일), 기록 1,151건을 선별하여 포함 연구 23편으로 줄였으며, 이들은 [[mixed-methods-research|Mixed Methods]] Appraisal Tool(MMAT)로 평가되었습니다. 그들의 주제적 종합은 교수 명세로서의 [[prompt-engineering|프롬프트 설계]]에 닻을 둔 여섯 가지 교차 주제를 드러냈고, 검증 표준화, 종단·비교 설계, 효율 정량화의 공백을 문서화했습니다 — 엄밀한 [[medical-education|영역 특정]] 생성형 AI 체계적 고찰을 위한 하나의 본보기입니다.
 
 ## 흔한 오해
 

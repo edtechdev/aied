@@ -12,7 +12,7 @@ level: [higher ed, k 12]
 confidence: high
 methods: [benchmark]
 ethics: [pedagogical-safety, trust-calibration]
-updated: "2026-11-15T16:28:17-05:00"
+updated: "2026-11-29T16:04:51-05:00"
 translation_of: faqs/making-simulated-students-behave-like-learners
 source_updated: "2026-11-13T00:25:09-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
@@ -88,7 +88,7 @@ To sammenligninger viser hva validering koster.
 
 Ved å benchmarke ni simuleringsmetoder mot sju referansebaserte målinger på 382 tilbakeholdte dialoger fra det største offentlige korpuset av ekte student-veileder-dialoger i matematikk, kom prompting bak [[llm-training-and-fine-tuning|finjustering]] på dialoghandlinger (0,4998 mot 0,6840), ROUGE-L (0,1648 mot 0,3212) og cosinuslikhet (0,5460 mot 0,7390). Den beste metoden som ble testet, preferanseoptimalisering på en 8B-modell, slo overvåket finjustering bare marginalt og var dårligere på feil, og en menneskelig evaluering med tre veiledere reproduserte den rangeringen ([[simulated-students-tutoring-dialogues-2026|Scarlatos et al., 2026]]). Toppen av denne stigen ligger nær midten, så referansen du rapporterer, avgjør hvor imponerende ditt eget tall ser ut.
 
-SWIM er den klareste sammenligningen av prompting, finjustering og forsterkningslæring, fordi den skårer hvert genererte essay mot en målrettet trekkprofil snarere enn å vurdere det impressionistisk. Rubrikkforankret prompting ga begrenset kontroll selv for sterke proprietære modeller, med beste gjennomsnittlige trekk-QWK på 0,577 (Claude Sonnet) og 0,422 (GPT-5.4), og nær null for en åpen 7B-modell. Overvåket finjustering på ekte skår-essay-par nådde 0,474 ± 0,023 for den 7B-modellen. GRPO med en belønning utledet fra [[automated-essay-scoring|automatisert essayskåring]] nådde 0,618 ± 0,005, med gevinster som holdt seg hos to uavhengige skårere som policyen aldri trente mot ([[swim-student-writing-simulation-2026|SWIMs skrivesimulator]]).
+SWIM er den klareste sammenligningen av prompting, finjustering og forsterkningslæring, fordi den skårer hvert genererte essay mot en målrettet trekkprofil snarere enn å vurdere det impressionistisk. [[rubrics|Rubrikk]]forankret prompting ga begrenset kontroll selv for sterke proprietære modeller, med beste gjennomsnittlige trekk-QWK på 0,577 (Claude Sonnet) og 0,422 (GPT-5.4), og nær null for en åpen 7B-modell. Overvåket finjustering på ekte skår-essay-par nådde 0,474 ± 0,023 for den 7B-modellen. GRPO med en belønning utledet fra [[automated-essay-scoring|automatisert essayskåring]] nådde 0,618 ± 0,005, med gevinster som holdt seg hos to uavhengige skårere som policyen aldri trente mot ([[swim-student-writing-simulation-2026|SWIMs skrivesimulator]]).
 
 Prompting produserte også en idealisert populasjon snarere enn en realistisk: gjennomsnittlig normalisert totalskår 0,74 mot 0,58 for ekte studenter, og en medianlengde på 304 ord mot 167. De trente modellene gjenopprettet fordelingene for menneskelige skårer og lengder uten noen lengdeveiledning. Én ting forble vanskelig: autentisk lavkompetanseform. Trente modeller gjenopprettet syntaks, men skrev for få stave- og grammatikkfeil, mens prompting simulerte svakhet gjennom overfladisk korrupsjon, stavefeil spredt utover ellers kompetent prosa.
 

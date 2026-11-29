@@ -1,7 +1,7 @@
 ---
 title: "Como sei se as questões de quiz e de prova geradas por IA são realmente boas?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T15:37:46-05:00"
+updated: "2026-11-29T16:05:24-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, redesign-assessment-ai-era, checking-whether-educational-ai-works, does-ai-help-students-learn]
 weight: 78
@@ -24,7 +24,7 @@ ai_assist:
 
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
 
-Você pede vinte questões a partir das suas notas de aula. Elas voltam com gabaritos, explicações, rótulos de dificuldade e categorias da taxonomia de Bloom, em um documento formatado que parece pronto. Seu nome está prestes a entrar nele.
+Você pede vinte questões a partir das suas notas de aula. Elas voltam com gabaritos, explicações, rótulos de dificuldade e categorias da [[bloom-taxonomy|taxonomia de Bloom]], em um documento formatado que parece pronto. Seu nome está prestes a entrar nele.
 
 Aqui está a resposta curta: questões geradas são candidatas, não uma avaliação. Resolva cada uma você mesmo, verifique o que o item exige que o estudante faça de fato, e descubra como os estudantes respondem a ele antes que conte. Nos dois maiores estudos, o sinal interessante não é que a geração funciona, e sim onde ela falha. A geração iterativa dentro de um fluxo de trabalho específico do curso produziu provas de múltipla escolha utilizáveis em 71 turmas de faculdade ([[assessing-quality-ai-generated-exams-field-2025|Isley et al., 2025]]). Em uma auditoria de ciência de dados com 311 questões implantadas, os rótulos de dificuldade do modelo acompanharam quase perfeitamente os níveis de Bloom que ele mesmo havia gerado junto (ρ de Spearman = 0,90), enquanto acompanharam a nota real dos estudantes a ρ = 0,06 ([[student-llm-use-ai-question-difficulty-data-science-2026|An e Wang, 2026]]). O rótulo era uma descrição do prompt, não uma medida do item.
 
@@ -60,7 +60,7 @@ Verifique o alinhamento em seguida: responder fornece evidência do resultado pr
 
 Leia o enunciado como um estudante leria. A informação necessária está presente, e a ambiguidade sem relação com o seu construto foi removida?
 
-Olhe as opções e as regras de pontuação juntas. Os distratores são plausíveis e distintos entre si e do gabarito, e o gabarito reconhece respostas alternativas legítimas que a sua rubrica creditaria?
+Olhe as opções e as regras de pontuação juntas. Os distratores são plausíveis e distintos entre si e do gabarito, e o gabarito reconhece respostas alternativas legítimas que a sua [[rubrics|rubrica]] creditaria?
 
 Por fim, pergunte quem o item exclui. Carga de leitura, contexto cultural, imagens e formatação podem impor exigências sem relação com o resultado. Para um estudante multilíngue ou com deficiência, um item que premia leitura rápida está medindo algo que você não pretendia, e é em [[differential-effects-across-learner-groups|desempenho por subgrupo]] que isso aparece.
 

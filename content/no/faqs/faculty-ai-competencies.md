@@ -7,7 +7,7 @@ weight: 70
 foundations: [ai-literacy, educational-development, teacher-role, teacher-ai-competency]
 audience: [faculty developers, instructors]
 level: [adult learning]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-11-29T16:04:51-05:00"
 type: faq
 translation_of: faqs/faculty-ai-competencies
 source_updated: "2026-11-28T19:00:00-05:00"
@@ -61,7 +61,7 @@ Forskning på læreres [[agentic-ai|multiagent]]-arbeidsflyter gir en annen grun
 
 En spørreundersøkelse kan til og med predikeres for godt. [[moreira-choez-explainable-ml-faculty-digital-competence-2026|Moreira-Choez mfl. (2026)]] klassifiserte 314 av 315 undervisere i kompetansebånd fra en skala med 300 ledd med α = 0,997 og ingen faktoranalyse, og institusjonstilhørighet var den største bidragsyteren — et tegn på at skårene sporet hvor folk jobber, ikke hva de kan.
 
-Den billige versjonen av prestasjonsvurdering er en oppgave, ikke et instrument. Be hver deltaker ta med én oppgave, revidere den med modellen i løpet av økten og deretter forsvare revisjonen for en kollega: hva som ble endret, hva den nå vurderer, og hva studenten ikke lenger kan vurderes på. Det tar tjue minutter og sier deg mer enn enhver vurderingsskala ved dagens slutt.
+Den billige versjonen av prestasjonsvurdering er en oppgave, ikke et instrument. Be hver deltaker ta med én oppgave, revidere den med modellen i løpet av økten og deretter forsvare revisjonen for en kollega: hva som ble endret, hva den nå vurderer, og hva studenten ikke lenger kan vurderes på. Det tar tjue minutter og sier deg mer enn enhver vurderingsskala ved dagens slutt. En sammenligningsvariant tester det samme med en skarpere kontrast: be deltakerne planlegge en time, la modellen lage et utkast til den samme timen, og redegjør deretter for hva de beholdt, endret eller forkastet. [[yip-preservice-lesson-planning-genai-judgement-2026|Yip og kolleger (2027)]] kjørte den sekvensen med 18 lærerstudenter og fant tre stabile mønstre — lærersentrerte tradisjonalister, selektive samarbeidspartnere og fremvoksende strateger — som fulgte tidligere erfaring og oppfatninger om hvis ansvar en time er, snarere enn promptflyt. To begrensninger betyr noe hvis du tar den i bruk: oppgaven gir bevis på evaluerende resonnement, men ingen felles standard for å vurdere det, og den er en forskningsintervjuprotokoll, ikke et validert instrument.
 
 ## Forvent at svakheten er integrasjon
 

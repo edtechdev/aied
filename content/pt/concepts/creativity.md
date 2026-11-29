@@ -1,7 +1,7 @@
 ---
 title: Criatividade
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-11-29T13:50:27-05:00"
+updated: "2026-11-29T16:06:17-05:00"
 type: concept
 foundations: [critical-thinking, design-thinking]
 pedagogy: [constructivist, problem-solving]
@@ -77,6 +77,8 @@ Uma pesquisa nacional complica esse padrão: entre 5.764 estudantes universitár
 - **O ganho individual pode trocar contra a diversidade coletiva.** No único exemplo empírico que a revisão discute, ideias fornecidas por LLM elevaram as avaliações dos avaliadores sobre as saídas individuais de contos, sobretudo para os participantes com linha de base mais baixa. As saídas se tornaram mais semelhantes entre os participantes ao mesmo tempo ([[koirala-llm-creativity-knowledge-scoping-2026|Koirala et al. (2026)]]). O desempenho individual subiu e a diversidade coletiva caiu juntos, o que faz da homogeneização no nível da implantação uma consideração de desenho, e não um veredito.
 
 - **Os ganhos criativos são mediados instrucionalmente; a falha é assimétrica.** Tarefas de investigação com andaimento produziram ganhos criativos e críticos simultâneos, enquanto o modo de falha mais comum foi a fluência criativa subir à medida que o engajamento crítico declinava ([[chatgpt-critical-creative-thinking-review|Li et al. (2026)]]).
+
+**Os professores podem ler a criatividade de forma diferente entre contextos.** Em um estudo de dois países, [[zhang-teachers-judge-creativity-genai-2026|Zhang et al. (2026)]] pediram a 654 professores do ensino superior na China e nos Estados Unidos que julgassem a criatividade de artefatos estudantis assistidos por GenAI. Novidade, resolução, estética e afeto formaram um núcleo avaliativo compartilhado, mas as amostras ponderaram as pistas de forma diferente — os professores chineses deram mais peso à diversidade e à transferibilidade, os professores dos Estados Unidos à inspiração e ao afeto —, uma diferença que os autores leem como associada ao contexto, e não como um efeito cultural puro. O ponto prático: julgar a criatividade do artefato não é o mesmo que atribuir criatividade ao estudante, e os dois divergem quando o artefato é feito com IA.
 
 ## A criatividade nos domínios
 

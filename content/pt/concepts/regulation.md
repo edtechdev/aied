@@ -1,7 +1,7 @@
 ---
 title: Regulação da IA na educação
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T13:55:17-05:00"
+updated: "2026-11-29T16:10:00-05:00"
 type: concept
 foundations: [academic-integrity]
 ethics: [equity-in-ai-education, ethics, privacy, pedagogical-safety]
@@ -55,6 +55,7 @@ A regulação é a camada legal e política da [[governance|governança]] da IA:
 - **A ética como regulação:** os frameworks de [[ethics|ética]] servem cada vez mais a funções regulatórias — o [[ai-ethics-education-public-discourse|discurso público sobre ética da IA]] molda as expectativas de política, e a [[league-ethical-governance-student-data-2026|governança ética dos dados dos estudantes]] mostra como princípios de ética endurecem em regras vinculantes.
 - **Lei de igualdades e de ajustes razoáveis:** Regras de IA excessivamente abrangentes podem colidir com deveres estatutários. [[wright-transcription-not-generation-2026|Wright (2026)]] argumenta que proibições que barram a \"[[generative-ai|IA generativa]]\" sem distinguir geração de conteúdo de conversão de formato capturam ferramentas de transcrição por IA e podem engatar o dever de ajuste razoável sob o UK Equality Act 2010, o Americans with Disabilities Act dos EUA e o Australian Disability Discrimination Act 1992 — tornando a redação de uma proibição uma questão regulatória, e não apenas de integridade acadêmica (ver [[legal-issues-and-risks|questões legais e riscos]]). [[li-genai-assessment-language-equity-2026|Li (2026)]] estende a mesma colisão ao contexto linguístico: regras de avaliação que não separam apoio linguístico legítimo de substituição substantiva impõem cargas de conformidade enviesadas por coorte a estudantes que usam inglês como língua adicional, e o framework desenhado para corrigir isso é defendido pelo raciocínio de discriminação indireta mais a expectativa do direito administrativo de que um tomador de decisão possa declarar a regra aplicada, a evidência em que se apoiou e por que o resultado foi proporcional — o padrão que uma impugnação em revisão aplica a uma decisão administrativa.
 - **Conformidade e responsabilização:** a [[student-regulatory-awareness-genai|consciência regulatória dos estudantes]] examina se os estudantes de fato conhecem e seguem as regras de IA, e o [[dot-framework-survey-2026|framework de adoção de tecnologia]] explora como preocupações regulatórias e éticas influenciam as decisões de adoção.
+- **Regulação da avaliação:** o Ofqual (2024) sustenta que um sistema de IA atuando como único corretor do trabalho de um estudante não cumpre seus regulamentos, e o Regulamento de IA da UE classifica como de alto risco os sistemas que avaliam resultados de aprendizagem ([[kainth-classification-vs-generative-ai-grading-2026|Kainth, 2026]]). Kainth lê ambos como o estabelecimento de um teste de transparência — para especialistas da matéria, características relevantes para o construto, repetibilidade e dados de treinamento especificáveis — que classificadores por questão passam e corretores generativos com prompt falham.
 
 ## A lacuna de governança
 

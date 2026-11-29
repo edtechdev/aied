@@ -1,7 +1,7 @@
 ---
 title: Letramento em feedback
 created: "2026-08-15T19:02:13-04:00"
-updated: "2026-11-29T13:51:48-05:00"
+updated: "2026-11-29T16:10:00-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, ai-feedback-at-scale]
 foundations: [ai-literacy]
@@ -80,6 +80,7 @@ O letramento em feedback é amplamente enquadrado como um conjunto de capacidade
 - **Ferramentas automatizadas de feedback para o desenvolvimento do letramento:** [[tubino-adachi-ai-automated-feedback-literacy|Tubino & Adachi (2025)]] argumentam que as ferramentas de feedback automatizado por IA deveriam ser reenquadradas como instrumentos para *desenvolver* o letramento em feedback dos estudantes, e não apenas para fornecer mais feedback.
 
 - **Feedback de pares e letramento em feedback:** [[irwin-muller-efl-peer-feedback-literacy|Irwin & Muller (2025)]] posicionam a GenAI dentro do feedback de pares em EFL para treinar o letramento em feedback e viabilizar a incorporação em aulas de fala, e os [[scaffolding-srl-feedback-genai-human-peers|estudos de andaimento]] comparam GenAI versus pares humanos no fomento do feedback autorregulado.
+- **Feedback armazenado como dado durável e consultável.** Emparelhar o ChatGPT com um [[eportfolio|e-portfólio]] elevou juntos o desempenho na fala e o letramento em feedback (η² parcial = 0,218 para este último), à medida que os estudantes tratavam o feedback arquivado do docente, dos pares e da IA como dados a reconciliar, e não como uma correção pontual ([[sutama-chatgpt-eportfolio-speaking-2026|Laksana et al. (2026)]]).
 
 - **O letramento em feedback como meta do letramento em IA e do [[assessment|desenho da avaliação]]:** [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond & Nicholls (2025)]] usam uma avaliação de processo sobre artefato em que os estudantes criticam a saída do ChatGPT contra uma [[rubrics|rubrica]] para construir letramentos em feedback, psicológico e em IA juntos; o [[learner-centered-feedback-ai|feedback de IA centrado em quem aprende]] e o [[care-full-feedback-genai|desenho de feedback cuidadoso]] ligam a qualidade do feedback à capacidade de quem aprende de se engajar.
 

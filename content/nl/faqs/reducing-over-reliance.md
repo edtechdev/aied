@@ -12,7 +12,7 @@ ethics: [trust-calibration]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers]
 level: [higher ed, secondary, k 12]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-11-29T16:05:23-05:00"
 translation_of: faqs/reducing-over-reliance
 source_updated: "2026-11-27T18:15:00-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
@@ -126,6 +126,16 @@ Feedback die op een stabiele overtuiging mikt, werkt vóór een taak begint. Fee
 
 De formulering van de prompt doet er minder toe dan haar positie. Vraag vóór een eenheid wat de student verwacht dat moeilijk wordt en waarom. Vraag tijdens de eenheid bij welke stap hij vastzit en wat hij al heeft geprobeerd. Een reflectie aan het eind van een project legt vooral vast wat er is gebeurd, en daarom verandert zij zo weinig. Houd de voorspelling op dezelfde pagina als het werk, zodat de vergelijking achteraf geen administratie kost.
 
+## Kunnen studenten dit leren herkennen?
+
+Ja, met een voorbehoud dat voor de planning uitmaakt. Studenten kunnen leren opmerken wanneer een tool het denkwerk voor hen doet, maar die vaardigheid komt uit oefening in het beoordelen van output tegen een standaard, niet uit meer gebruik van de tool. Een student aan wie nooit criteria voor een goed antwoord zijn gegeven, heeft niets om het antwoord van het model tegen af te zetten. [[yu-verification-without-criteria-2026|Yu en collega's (2026)]] noemen dat resultaat verificatie zonder criteria.
+
+Hun review van 65 studies vond monitoring en evaluatie in bijna elke studie, en geen enkele studie die lerenden de criteria leerde waarmee een AI-output zou moeten worden beoordeeld. De interventies zetten aan tot pauzes en uitleg, wat de schijn van reflectie kan opleveren zonder een standaard om tegen te reflecteren. De praktische consequentie is dat u de criteria vaststelt vóór de eerste query en de student vraagt ze vervolgens op de output toe te passen.
+
+Het trainingsbewijs is veelbelovend en indirect. [[ai-literacy-evidence|Interventies voor AI-geletterdheid]] leveren grotere winst op wanneer zij binnen een vakinhoudelijke taak liggen en meer dan eens plaatsvinden, en het continuüm van vijf fasen is op de praktijk gebaseerd in plaats van gevalideerd. [[suazo-cognitive-offloading-critical-autonomy-review-2026|Suazo en collega's (2026)]] vonden dat pedagogiek en toetsontwerp de uitkomst sterker mediëren dan de technologie zelf. Geen enkele studie hier toetst of studenten de herkenning weken later meenemen naar een ongesteunde taak. Behandel het als een aan te leren routine met een meetbare inzet: één criteriumzin vóór de query, één controle na de output, en een ongesteunde vergelijking om te zien of de kloof smaller wordt.
+
+De studentgerichte versie van die routine staat in [[study-with-ai|studeren met AI]].
+
 ## Verwacht dat het risico zich ophoopt
 
 [[lodge-loble-cognitive-offloading-2026|Lodge en Loble (2026)]] situeren het risico in voorkennis en zelfregulatie en noemen een **metacognitieve [[equity-in-ai-education|rechtvaardigheidskloof]]**: AI goed gebruiken vraagt om hulpbronnen die beginners missen, dus de studenten die de oefening het meest nodig hebben, besteden het leren zelf het liefst uit. Zij rapporteren dat 80% van de Australische studenten al AI gebruikt en dat twee derde van de docenten in de onderbouw van het voortgezet onderwijs dat doet (OECD 2025).
@@ -170,7 +180,7 @@ Dat laat u achter met een redelijke gok, goedkoop uitgevoerd. Verander één opd
 
 **"Zullen de zwakkere studenten de ongesteunde controle niet gewoon niet halen?"** Soms wel, en dat resultaat is informatie en geen vonnis. Een toolvrije controle die een groot deel van een klas niet haalt, zegt dat de oefening de prestatie droeg, en dat was juist wat u moest weten. Weeg het als bewijs, onderwijs opnieuw wat het blootlegt, en bied een tweede poging aan op een parallelle taak. Geen enkele studie hier toetst of opnieuw onderwijzen na een mislukte ongesteunde controle het leren herstelt, dus dat deel is uw professionele oordeel.
 
-**"Sommige van mijn studenten gebruiken AI als een eerlijk hulpmiddel. Moet ik ze tegenhouden?"** Nee. Een student die een hint leest, de stap probeert en het resultaat controleert, doet de duplicerende offloading die de tool overleeft wanneer zij wordt verwijderd. Wat u wilt is een taak die dat gebruik beschikbaar houdt en de uitvoerende versie minder lonend maakt, en dat is een kwestie van wat de taak inzamelt en waarvoor de rubric betaalt.
+**"Sommige van mijn studenten gebruiken AI als een eerlijk hulpmiddel. Moet ik ze tegenhouden?"** Nee. Een student die een hint leest, de stap probeert en het resultaat controleert, doet de duplicerende offloading die de tool overleeft wanneer zij wordt verwijderd. Wat u wilt is een taak die dat gebruik beschikbaar houdt en de uitvoerende versie minder lonend maakt, en dat is een kwestie van wat de taak inzamelt en waarvoor de [[rubrics|rubric]] betaalt.
 
 **"Het bewijs is dun, dus waarom zou ik iets veranderen?"** Het is dun op specifieke punten, die de grenzen hierboven noemen. Wat consistent is over de studies heen is de richting: plaatsing, zichtbaar controleren en een ongesteunde meting. Eén gewijzigde opdracht, met het ongesteunde resultaat bewaard, is een kleine genoeg gok om op die basis te wagen.
 

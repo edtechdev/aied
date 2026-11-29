@@ -7,7 +7,7 @@ technology: [generative-ai]
 connected_faqs: [faculty-development-ai]
 audience: [faculty developers, instructors]
 confidence: high
-updated: "2026-11-29T13:50:01-05:00"
+updated: "2026-11-29T16:05:23-05:00"
 translation_of: "concepts/tpack"
 source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
@@ -68,7 +68,7 @@ Het AI-tijdperk heeft het kader in de richting van een technologie-met-intellige
 - **Voorbij afzonderlijke kennis.** [[ai-tpack-teacher-multi-agent-workflow|AI-TPACK-onderzoek]] betoogt dat effectieve AI-integratie niet voortkomt uit het bezitten van afzonderlijke domeinen maar uit het dynamische samenspel van **[[learning-environments-as-systems|systeemdenken]]**, **pedagogische overtuigingen** en **[[self-efficacy|zelfeffectiviteit]]** — wat statische, checklistgebaseerde modellen van docentcompetentie ter discussie stelt. Docentsarchetypen (Systematic Optimizers, Prolific Creators, Passive Observers) komen voort uit hoe docenten instructieworkflows met meerdere agenten ontwerpen.
 
 - **Wat integratiekaders buiten beschouwing laten.** Een co-agencykritiek stelt dat TPACK en [[samr-model|SAMR]] docentkennis en adoptieniveaus behandelen maar macht, data-eigendom en verantwoording ongemoeid laten, zodat integratiekennis een expliciete ethische grens nodig heeft in plaats van nog een kennisdomein ([[reclaiming-epistemic-agency-co-agency-2026|Poudyal (2026)]]).
-HACC wijst het integratiewerk dat TPACK bij de pedagogiek van de docent legt toe aan de eigen [[metacognition|metacognitie]] van de lerende, zodat integratie aan de kant van de lerende buiten het bereik van TPACK valt ([[dang-human-ai-collaboration-competency-2026|Dang et al. (2026)]]).
+- HACC wijst het integratiewerk dat TPACK bij de pedagogiek van de docent legt toe aan de eigen [[metacognition|metacognitie]] van de lerende, zodat integratie aan de kant van de lerende buiten het bereik van TPACK valt ([[dang-human-ai-collaboration-competency-2026|Dang et al. (2026)]]).
 
 - **Bewijs over niveaus heen voor de pedagogische kern.** [[pedagogy-first-technology-second-teacher-knowledge-2026|Een multilevelstudie onder 46 docenten en 2.832 middelbare scholieren]] vond dat technische AI-kennis alleen onvoldoende was — en zelfs enigszins dempte hoe studenten AI voor het maatschappelijk goed zagen — terwijl pedagogische AI-kennis (TPAIK) de percepties en de gedragsintentie van studenten om AI te leren aanstuurde. Het resultaat valt samen te vatten als de richtlijn **„pedagogiek eerst, technologie tweede"**, die de bevindingen over de mediërende rol hierboven weerspiegelt.
 - **[[ethics|Ethiek]] als integratieve mediator, niet als grens.** In een enquête onder 454 universitaire docenten had geïsoleerde technisch-AI-kennis een *negatieve* directe associatie met geïntegreerde AI-TPACK (β = −0,303) terwijl het totale effect positief bleef (β = 0,639), lopend via pedagogische, inhoudelijke en ethische kennis ([[ethically-mediated-ai-tpack-china-2026|Chen et al. (2026)]]). Ethische kennis kanaliseerde het effect ook verder en voorspelde zowel pedagogische (β = 0,353) als inhoudelijke kennis (β = 0,269).

@@ -1,7 +1,7 @@
 ---
 title: "Transferência da aprendizagem"
 created: "2026-05-07T18:02:28-04:00"
-updated: "2026-11-29T13:55:17-05:00"
+updated: "2026-11-29T16:05:24-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, metacognition, scaffolding, transfer-of-learning]
@@ -100,12 +100,16 @@ A evidência limitada sugere que a transferência é possível quando:
 
 Isso se alinha à pesquisa sobre [[intelligent-tutoring|tutoria por IA]] que mostra que ferramentas específicas de tutoria com salvaguardas pedagógicas superam [[conversational-ai|chatbots]] de uso geral, e aos princípios de [[scaffolding|andaimes]] sobre desvanecer o apoio à medida que a competência cresce.
 
+### Perguntas não respondidas
+
 1. **Escala de tempo:** A transferência melhora ao longo de semanas/meses de uso, ou a dependência se aprofunda?
 2. **Diferenças de domínio:** A transferência é melhor em domínios bem estruturados (matemática) vs. domínios mal estruturados (escrita)?
 3. **Diferenças individuais:** Estudantes com muito [[prior-knowledge|conhecimento prévio]] sofrem menos perda de transferência que novatos?
 4. **Remediação de competência:** Sessões explícitas de prática "sem IA" conseguem reverter a dependência da ferramenta?
 
 A questão da escala temporal agora tem uma formalização. [[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]] nomeia de *washout* cognitivo o intervalo posterior à retirada do apoio e lhe dá quatro desfechos candidatos: rebote elástico, platô parcial, andaime latente e sobre-recuperação. A reversibilidade, argumenta o artigo, é o que determina a gravidade, e ele propõe um protocolo pré-registrável de três braços e vinte e duas semanas para medi-la. Os estudos acima testaram a transferência horas depois de a assistência terminar, de modo que as semanas seguintes são a parte da primeira pergunta em aberto desta página que permanece genuinamente sem medição.
+
+### Conexões com conceitos relacionados
 
 A transferência da aprendizagem se conecta à [[metacognition|metacognição]] (automonitoramento da compreensão), à Teoria da Carga Cognitiva (carga germânica vs. externa), às [[desirable-difficulties|dificuldades desejáveis]] (luta produtiva), aos [[scaffolding|andaimes]] (apoio que desvanece), à [[cognitive-offloading|dependência excessiva]] (dependência da ferramenta) e à [[sociocultural-learning|aprendizagem sociocultural]] (a IA de uso geral opera fora da ZPD ao completar o trabalho pelos estudantes). Ela é a ponte entre o desempenho assistido e a aprendizagem genuína — a distinção entre [[stanford-evidence-base-ai-k12-2026|Walker et al. (2026)]] e a questão central para a eficácia da [[intelligent-tutoring|tutoria por IA]].
 

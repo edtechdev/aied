@@ -1,7 +1,7 @@
 ---
 title: Teoria da atividade
 created: "2026-08-26T08:20:00-04:00"
-updated: "2026-11-29T13:51:48-05:00"
+updated: "2026-11-29T16:06:17-05:00"
 type: concept
 foundations: [teacher-role]
 pedagogy: [activity-theory-aied, learning-theories, sociocultural-learning]
@@ -76,6 +76,8 @@ A IA introduz novas **ferramentas/artefatos mediadores** nos sistemas de ativida
 ## Teoria da atividade e frameworks relacionados
 
 A teoria da atividade se situa dentro da família [[sociocultural-learning|sociocultural]] e é frequentemente pareada, ou contrastada, com outros frameworks: **[[distributed-cognition|cognição distribuída]]** e **[[situated-learning|aprendizagem situada]]** compartilham sua ênfase em contexto e mediação; **[[community-of-inquiry|comunidade de investigação]]** e comunidades de prática compartilham sua orientação coletiva; e modelos de **aceitação de tecnologia** (por exemplo, [[technology-acceptance-model|TAM]]) oferecem uma explicação contrastante, mais centrada em crenças individuais, da adoção, que a teoria da atividade critica por achatarem as dimensões coletiva e estrutural. Na pesquisa em AIED, a teoria da atividade é frequentemente combinada com outras teorias — por exemplo, pareada com a [[self-determination-theory|Teoria da Autodeterminação]] no desenho de intervenções de desenvolvimento profissional docente, ou com a teoria dos sistemas ecológicos em frameworks de ética da IA situada [[raffaghelli-situated-ai-ethics-2026|(Raffaghelli et al., 2026)]].
+
+A teoria da atividade é uma das tradições sistêmicas nas quais [[learning-environments-as-systems|ambientes de aprendizagem como sistemas]] se apoia. Seu sistema de atividade — sujeito, objeto, ferramentas, comunidade, regras, divisão do trabalho — é o modelo de partes e interações mais plenamente especificado, e sua insistência em que as contradições impulsionam o desenvolvimento o torna um instrumento diagnóstico, e não apenas uma descrição.
 
 ## Temas centrais de pesquisa
 

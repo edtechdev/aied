@@ -2,7 +2,7 @@
 connected_resources: [lesson-md, liascript, onmicro-ai, teacher-dev]
 title: Plataforma Edtech
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T13:51:48-05:00"
+updated: "2026-11-29T16:06:17-05:00"
 connected_faqs: [designing-educational-ai-software]
 type: concept
 foundations: [ai-education]
@@ -93,6 +93,8 @@ O próprio paradigma de plataforma está evoluindo. O **MAIC** (Massive AI-empow
 ### Camadas construídas para fins específicos sobre modelos gerais
 
 Plataformas podem personalizar além dos dados de desempenho. A **Taklif.AI** é uma plataforma movida por LLM que gera tarefas universitárias com base nos **interesses extracurriculares e contextos culturais** dos estudantes, alinhando-se à [[culturally-relevant-pedagogy|pedagogia culturalmente relevante]] e saindo de tarefas uniformes para todos rumo ao engajamento dirigido por interesses. ([[taklif-ai-interest-based-personalized-assignments|Kurdya et al., 2026]])
+
+A contribuição da plataforma é frequentemente a estrutura que falta a um modelo geral. O [[learnmate2-llm-adaptive-learning|LearnMate²]] envolve um LLM em planejamento de estudo, ajuda no contexto e atividades responsivas ao desempenho e, em uma comparação com 16 participantes, superou a Khan Academy pareada com o Gemini 2.5 Pro nos dois quizzes (M = 13,375 vs 10,875, p = 0,0126; 7,875 vs 5,875, p = 0,0012). O [[edusim-llm-robotic-simulation-education-2026|EduSim-LLM]] traduz instruções em linguagem natural em comportamento de robô no CoppeliaSim para iniciantes, tendo sucesso em 100% das tarefas simples, mas em 88,9% das complexas, ao longo de 108 casos.
 
 ## Implicações para design e pesquisa
 

@@ -1,7 +1,7 @@
 ---
 title: "GradeBench"
 created: "2026-11-17T06:39:43-05:00"
-updated: "2026-11-17T13:05:00-05:00"
+updated: "2026-11-29T16:04:42-05:00"
 type: resource
 summary: "Publiczny ranking czołowych modeli oceniających rzeczywiste, odręczne odpowiedzi studentów z przedmiotów STEM na uczelniach wyższych według punktów rubryki wybranych przez wykładowcę."
 url: https://gradebench.com/
@@ -27,7 +27,7 @@ connected_concepts: [automated-assessment, assessment-validity, benchmark]
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
 
-GradeBench zadaje wąskie, użyteczne pytanie o [[automated-assessment|automatyczne ocenianie]]: czy — mając odręczną odpowiedź studenta, rubrykę wykładowcy, rozwiązanie referencyjne i punkty rubryki, które wykładowca rzeczywiście wybrał — czołowy model wybierze te same punkty? Złote etykiety to rzeczywiste wybory punktów rubryki dokonane przez wykładowców i asystentów nauczania na egzaminach i quizach, a nie ponownie ocenione wyniki modeli.
+GradeBench zadaje wąskie, użyteczne pytanie o [[automated-assessment|automatyczne ocenianie]]: czy — mając odręczną odpowiedź studenta, [[rubrics|rubrykę]] wykładowcy, rozwiązanie referencyjne i punkty rubryki, które wykładowca rzeczywiście wybrał — czołowy model wybierze te same punkty? Złote etykiety to rzeczywiste wybory punktów rubryki dokonane przez wykładowców i asystentów nauczania na egzaminach i quizach, a nie ponownie ocenione wyniki modeli.
 
 ## Co można z nim zrobić
 

@@ -1,7 +1,7 @@
 ---
 title: 네트워크 분석
 created: "2026-08-22T01:40:00-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-11-29T16:08:00-05:00"
 type: concept
 technology: [knowledge-graph, learning-analytics]
 confidence: high
@@ -57,6 +57,8 @@ connected_articles: [caeai-response-length-ai-ethics-education-2026, penny-trans
 - **AI 리터러시와 상호작용 서명 추적.** 상호작용 기록에 대한 ENA는 [[llm|LLM]] 사용의 구별되는 패턴들(반복적 전략적 정제 대 선형적 명령)을 확인하여, 학습자 [[ai-literacy|숙련도]]와 발달을 구별합니다. ([[tracing-genai-literacy-interaction-patterns|Chen and Jia, 2026]])
 - **담론과 틀짓기 분석.** ENA는 [[qualitative-research|질적]]이고 [[multimodal|멀티모달 AI]] 데이터(예: 교육에서의 [[generative-ai|ChatGPT]]에 관한 YouTube 틀)에 적용되어 공적·학문적 담론의 구조를 드러냅니다. ([[youtube-frames-chatgpt-education|Chen, 2026]])
 - **[[self-report-measures|자기보고]]와 제품 지표 보완.** 네트워크 방법들이 관찰된 행동 데이터를 사용하기 때문에, 그것들은 학습자들이 주장하는 것과 실제로 하는 것 사이의 불일치를 드러낼 수 있습니다 — 이는 피드백 수용 문헌에서 되풀이되는 발견입니다.
+
+- **서술적 요약이 아닌 검증 수량으로서의 그래프 구조.** [[synthetic-educational-data-structural-fidelity-2026|Inoue & Yasutake (2026)]]는 고정된 유클리드 임계값에서 학습자들에 대한 주별 근접 그래프의 연결 성분 개수인 β0를 추적하여 합성 집단이 실제 집단을 재현하는지 검정합니다. 이 측도를 선호하는 이유는 그래프만으로 고정되고, 모듈성 최대화와 달리 최적화나 난수 시드가 필요 없으며, 학습자의 7분의 1에서 3분의 1이 하나의 성분에 홀로 남아 있어도 여전히 정의되기 때문입니다.
 
 ## 방법론적 고려 사항들
 

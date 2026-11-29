@@ -1,7 +1,7 @@
 ---
 title: 상황 학습
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-11-29T16:06:07-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [constructivist, experiential-learning, learning-theories, situated-learning, sociocultural-learning]
@@ -56,6 +56,8 @@ connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, va
 상황 학습은 [[embodied-learning|구현된 학습]](둘 다 인지가 맥락과 행동에 기반함을 강조합니다), [[distributed-cognition|분산 인지]](사람, 도구, 맥락에 분산된 학습), [[experiential-learning|경험 학습]], 그리고 [[constructivist|구성주의]] 이론과 긴밀하게 연결됩니다. AI 교육에서 그것은 맥락이 분리되고 구체화되지 않은 학습에 대한 비판의 토대가 됩니다. 학습자를 실제적 실천에 닻을 붙잡아 두는 AI 설계는 지속 가능한 학습이 요구하는 상황성을 보존합니다.
 
 - **기반 구조로서의 시나리오와 재사용 가능한 자산.** [[ai-cosmos-agentic-infrastructure-situated-learning-2026|AI Cosmos(2026)]]는 상황 학습을 시나리오 — 목표, 역할 전문화 에이전트, 질의 가능한 지식, 상태를 지닌 워크벤치 — 로 운용하며, 나아가 과정 기록과 경험 흔적을 출처와 함께 보존하여 이후 시나리오가 이전 실천을 검색할 수 있게 하는 자산 기억을 더합니다. 사전 등록된 세 개 팔 무작위 시험 두 건에서 법적 추론에서 기본 어시스턴트보다 7.0점의 학습 이득 우위를 보였고(d = 0.56), 경쟁 프로그래밍에서는 기준 숙달에 도달한 비율이 더 높았으며(68% 대 45%), 같은 모형에 교사 역할을 하도록 프롬프트한 경우에는 감지 가능한 이득이 없었습니다. 상황과 작업 공간이 대화적 설명보다 학습을 더 많이 나른다는 주장을 시험한 드문 사례입니다.
+
+- **대화형 안내자의 상황적 층위로서의 장소 지식.** 후웨이 설탕 마을(Huwei Sugar Town)의 산업 유산 — 랜드마크 요소, 역사 요약, 인터뷰 자료 — 를 담은 선별된 데이터베이스에 기반을 둔 GPT-4o 챗봇은 186명의 대학생에게 ChatGPT 모바일 앱보다 높은 평가를 받았습니다. 그것은 문화적 근거와 신뢰성(ΔM = 0.65, dz = 0.78), 지역적 해석(ΔM = 0.56, dz = 0.77), 지각된 유산 학습(ΔM = 0.51, dz = 0.66)에서 범용 시스템을 앞섰고, 사용성에서는 유의한 차이가 없었습니다([[yan-domain-grounded-heritage-chatbot-2026|Yan, 2026]]). 상황적 층위가 더한 것은 공장, 협궤 철도, 마을의 주거 구역 사이의 관계에 의미가 사는 장소에서의 해석적 연결성이었습니다. 다만 이 연구는 학습이 아니라 지각을 측정했고, 근거 자체를 분리해 내기보다 이미 배포된 두 응용을 비교했습니다.
 
 ## 흔한 오해
 

@@ -1,6 +1,7 @@
 ---
 title: "Pedagogiczny zeszyt promptów"
 created: "2026-09-24T05:37:41-04:00"
+updated: "2026-11-29T16:04:42-05:00"
 type: resource
 summary: "Otwarto dostępna książka z ocenionymi promptami do praktyk nauczania i projektowania opartych na dowodach; każdy rozdział publikuje prompt, proces jego powstania i wyniki ewaluacji."
 url: https://edtechbooks.org/promptbook
@@ -33,7 +34,7 @@ connected_concepts: [learning-design, prompt-engineering, generative-ai, pedagog
 
 **Pedagogiczny zeszyt promptów** zbiera prompty, które niosą ze sobą swoje dowody. Każdy rozdział bierze jedną ugruntowaną praktykę, przegląda badania, które za nią stoją, prowadzi czytelnika przez iteracje, które zamieniły te badania w działający prompt, relacjonuje, jak oceniono działanie promptu, a potem drukuje pełny prompt i materiały wspierające. Ta struktura odróżnia książkę od bibliotek promptów krążących bez uzasadnienia: czytelnik widzi, wobec czego prompt testowano i jak się zmieniał, i może zdecydować, czy dowody pasują do jego kursu.
 
-Rozdziały obejmują [[learning-design|projektowanie nauczania]] i praktykę dydaktyczną, a nie jeden przedmiot. Wśród nich: wpisanie terminowania poznawczego w prompty agentów SI, uczynienie intencji pedagogicznej widoczną podczas projektowania kursu, wariant think-pair-share, który traktuje [[generative-ai|generatywną SI]] jako partnera współpracy, dialogowa gra ról z teoretykami uczenia się dla przyszłych nauczycieli, autoskorowanie forum w duchu [[community-of-inquiry|Community of Inquiry]], systemy [[formative-assessment|formatywnej]] [[feedback|informacji zwrotnej]] do korepetycji, pomoc w ocenianiu odręcznej matematyki, projektowanie odwrotne dla [[authentic-assessment|oceniania autentycznego]], model motywacyjny ARCS, zgodność konstruktywną przez taksonomię Blooma, korepetycje rówieśnicze w ocenie źródeł i warunki uczenia się Gagnégo.
+Rozdziały obejmują [[learning-design|projektowanie nauczania]] i praktykę dydaktyczną, a nie jeden przedmiot. Wśród nich: wpisanie terminowania poznawczego w prompty agentów SI, uczynienie intencji pedagogicznej widoczną podczas projektowania kursu, wariant think-pair-share, który traktuje [[generative-ai|generatywną SI]] jako partnera współpracy, dialogowa gra ról z teoretykami uczenia się dla przyszłych nauczycieli, autoskorowanie forum w duchu [[community-of-inquiry|Community of Inquiry]], systemy [[formative-assessment|formatywnej]] [[feedback|informacji zwrotnej]] do korepetycji, pomoc w ocenianiu odręcznej matematyki, projektowanie odwrotne dla [[authentic-assessment|oceniania autentycznego]], model motywacyjny ARCS, zgodność konstruktywną przez [[bloom-taxonomy|taksonomię Blooma]], korepetycje rówieśnicze w ocenie źródeł i warunki uczenia się Gagnégo.
 
 ## Co warto wiedzieć przed użyciem
 

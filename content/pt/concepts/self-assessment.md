@@ -1,7 +1,7 @@
 ---
 title: Autoavaliação
 created: "2026-09-21T11:21:57-04:00"
-updated: "2026-11-29T13:58:54-05:00"
+updated: "2026-11-29T16:05:24-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition, self-regulated-learning, scaffolding]
@@ -34,7 +34,7 @@ connected_articles: [self-directed-growth-generative-ai-learning-analytics, age-
 
 *Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa.*
 
-> **A autoavaliação** — julgar seu próprio trabalho, competência ou progresso contra critérios, e as práticas e instrumentos construídos sobre esse ato. O termo carrega duas faces fáceis de colapsar em uma. Como **técnica instrucional**, ela é autoatribuição de nota, autorrevisão baseada em rubrica, autoverificação e reflexão guiada: atividades destinadas a desenvolver o [[metacognition|monitoramento]] e o [[evaluative-judgment|juízo]] dos quais a [[self-regulated-learning|aprendizagem autorregulada]] depende. Como **medida educacional**, ela é um [[self-report-measures|instrumento de autorrelato]], no qual a estimativa de um aprendiz sobre sua própria habilidade, confiança ou aprendizagem substitui uma observação que ninguém fez. Ela fica ao lado da [[peer-assessment|avaliação por pares]] como a outra metade dos estudantes-como-avaliadores, e herda a mesma dependência de [[scaffolding|suporte]] e critérios explícitos. Ambas as faces giram sobre a mesma faculdade e ambas falham na mesma direção: a estimativa é sistematicamente generosa, e quanto mais o trabalho submetido de um aprendiz pode ser produzido por uma ferramenta de [[generative-ai|IA generativa]], menos esse trabalho diz se a faculdade está presente.
+> **A autoavaliação** — julgar seu próprio trabalho, competência ou progresso contra critérios, e as práticas e instrumentos construídos sobre esse ato. O termo carrega duas faces fáceis de colapsar em uma. Como **técnica instrucional**, ela é autoatribuição de nota, autorrevisão baseada em [[rubrics|rubrica]], autoverificação e reflexão guiada: atividades destinadas a desenvolver o [[metacognition|monitoramento]] e o [[evaluative-judgment|juízo]] dos quais a [[self-regulated-learning|aprendizagem autorregulada]] depende. Como **medida educacional**, ela é um [[self-report-measures|instrumento de autorrelato]], no qual a estimativa de um aprendiz sobre sua própria habilidade, confiança ou aprendizagem substitui uma observação que ninguém fez. Ela fica ao lado da [[peer-assessment|avaliação por pares]] como a outra metade dos estudantes-como-avaliadores, e herda a mesma dependência de [[scaffolding|suporte]] e critérios explícitos. Ambas as faces giram sobre a mesma faculdade e ambas falham na mesma direção: a estimativa é sistematicamente generosa, e quanto mais o trabalho submetido de um aprendiz pode ser produzido por uma ferramenta de [[generative-ai|IA generativa]], menos esse trabalho diz se a faculdade está presente.
 
 ## Questões a considerar
 

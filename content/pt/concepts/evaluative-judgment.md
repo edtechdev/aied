@@ -1,7 +1,7 @@
 ---
 title: "Juízo avaliativo"
 created: "2026-09-10T05:58:00-04:00"
-updated: "2026-11-29T13:51:48-05:00"
+updated: "2026-11-29T16:10:00-05:00"
 type: concept
 foundations: [academic-integrity, critical-thinking]
 pedagogy: [metacognition, self-regulated-learning]
@@ -117,6 +117,8 @@ A prescrição também está, até agora, sem implementação no registro empír
 - **Prefira feedback híbrido e reflexivo à saída direta.** A autoavaliação antes da crítica da IA, ou auto + pares + IA, preserva a [[agency|agência]] que o feedback direto de IA corrói; desenhe o ambiente de feedback em vez de apenas acrescentar uma ferramenta.
 - **Construa rumo ao julgamento sustentável, não a consertos momentâneos.** O feedback que não consegue transferir para a próxima tarefa não treina nada duradouro.
 - **Combine com processo e orais.** Artefatos de processo e explicações orais curtas mostram o julgamento em ação onde um produto final não consegue, o que é uma razão central pela qual o redesenho da avaliação na era da IA depende deles.
+
+- **Torne visível o julgamento retido com sondas de dívida de compreensão.** [[judgment-centred-software-engineering-education-2026|Mahmoud (2026)]] define quatro obrigações transversais — explicar, verificar, modificar e prestar contas — que tornam visível a competência retida em todos os níveis de integração com IA, e propõe pedidos de alteração postergados, apresentações de código, testes desenhados de forma independente, localização de defeitos e depuração ao vivo como sondas que comparam o que foi produzido com o que ainda pode ser demonstrado. Sob capacidade [[agentic-ai|agêntica]], o alvo da avaliação passa para a supervisão — contratos de tarefa, fronteiras de permissão, sandboxes, harnesses de avaliação, revisão de diffs, rollback e responsabilização humana —, deslocando a avaliação da autoria visível para o julgamento visível.
 
 **Julgar um artefato não é julgar o estudante.** [[zhang-teachers-judge-creativity-genai-2026|Zhang et al. (2026)]] explicitam a distinção para o trabalho assistido por IA generativa: os julgamentos dos professores no nível do produto sobre novidade, resolução, estética e afeto — um núcleo compartilhado por 654 professores na China e nos Estados Unidos — descrevem o artefato, e não a contribuição do estudante para ele, e os dois divergem quando o artefato é feito com IA. Eles recomendam emparelhar critérios de produto com evidência de processo — prompts, decisões de revisão, justificativas reflexivas —, o mesmo deslocamento da saída para o julgamento [[process-oriented-assessment|orientado ao processo]].
 

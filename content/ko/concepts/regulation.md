@@ -1,7 +1,7 @@
 ---
 title: 교육에서의 AI 규제
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-11-29T16:08:00-05:00"
 type: concept
 foundations: [academic-integrity]
 ethics: [equity-in-ai-education, ethics, privacy, pedagogical-safety]
@@ -51,6 +51,7 @@ connected_articles: [institutional-change-framework-ai, genai-policies-higher-ed
 - **규제로서의 윤리:** [[ethics|윤리]] 체계는 점점 규제적 기능을 수행합니다 — [[ai-ethics-education-public-discourse|AI 윤리에 관한 공적 담론]]은 정책적 기대를 형성하고, [[league-ethical-governance-student-data-2026|학생 데이터의 윤리적 거버넌스]]는 윤리 원칙이 구속력 있는 규칙으로 굳어지는 방식을 보여 줍니다.
 - **평등과 합리적 조정 법률:** 지나치게 포괄적인 AI 규칙은 법정 의무와 충돌할 수 있습니다. [[wright-transcription-not-generation-2026|Wright(2026)]]는 콘텐츠 생성과 형식 변환을 구분하지 않고 "[[generative-ai|생성형 AI]]"를 금지하는 금지 규정이 AI 전사 도구를 포착하며, 영국 평등법 2010, 미국 장애인법, 호주 장애차별금지법 1992에 따른 합리적 조정 의무를 유발할 수 있다고 주장합니다 — 이로써 금지 규정의 문안 작성은 학문적 정직성의 문제일 뿐만 아니라 규제의 문제가 됩니다([[legal-issues-and-risks|법적 문제와 위험]] 참조). [[li-genai-assessment-language-equity-2026|Li(2026)]]는 같은 충돌을 언어 배경으로 확장합니다. 정당한 언어 지원과 실질적 대체를 구분하지 않는 평가 규칙은 영어를 제2언어로 쓰는 학생들에게 집단이 기운 부담을 부과하며, 이를 바로잡기 위해 설계된 체계는 간접차별 논증과 결정자가 적용한 규칙·의존한 증거·결과가 비례적이었던 이유를 밝힐 수 있어야 한다는 행정법적 기대를 통해 방어됩니다 — 이는 심사에서 행정 결정에 적용되는 기준입니다.
 - **준수와 책임성:** [[student-regulatory-awareness-genai|학생의 규제 인식]]은 학습자가 실제로 AI 규칙을 알고 따르는지를 검토하며, [[dot-framework-survey-2026|기술 수용 체계]]는 규제적·윤리적 우려가 수용 결정에 어떤 영향을 미치는지를 탐구합니다.
+- **평가 규제:** Ofqual(2024)은 학생 작업의 단독 채점자로 작동하는 AI 시스템은 그 규정을 준수하지 않는다고 봅니다. 그리고 EU AI법은 학습 성과를 평가하는 시스템을 고위험으로 분류합니다([[kainth-classification-vs-generative-ai-grading-2026|Kainth, 2026]]). Kainth는 이 두 가지를 모두 교과 전문가에 대한 투명성, 구인 관련 특성, 반복 가능성, 명세 가능한 훈련 데이터라는 시험으로 읽으며, 이 시험은 문항별 분류기는 통과하지만 프롬프트 기반 생성형 채점자는 실패합니다.
 
 ## 거버넌스 격차
 

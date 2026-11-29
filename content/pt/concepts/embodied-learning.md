@@ -1,7 +1,7 @@
 ---
 title: Aprendizagem Incorporada
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-29T13:51:48-05:00"
+updated: "2026-11-29T16:06:17-05:00"
 type: concept
 foundations: [computational-thinking]
 pedagogy: [active-learning, embodied-learning, situated-learning]
@@ -53,14 +53,13 @@ A aprendizagem incorporada está intimamente relacionada ao [[active-learning|ap
 - **O gesto como evidência de compreensão:** [[multimodal-embodied-cognition-oral-explanations-2026|Morphew et al.]] integram rastreamento de gestos por visão computacional com análise de fala por [[llm|LLM]] para mostrar que a compreensão conceitual de estatística dos estudantes de engenharia se expressa tanto pela fala quanto pelo gesto. Gestos explicativos de alta confiança se agrupam em torno de conceitos específicos (especialmente a média), e um acoplamento estreito entre gesto e fala sinaliza uma fala conceitual coerente, enquanto a divergência marca ideias em desenvolvimento — posicionando a ação incorporada como evidência na [[assessment-validity|avaliação]] via análise de aprendizagem [[multimodal|multimodal]], e não apenas como um mecanismo de aprendizagem.
 - **Um facilitador apenas de linguagem puxa a investigação para o que pode ser dito.** Em um laboratório de hidrostática de mestrado, os estudantes construíram o modelo de empuxo à mão antes de um facilitador baseado em Gemini se juntar para aplicá-lo a um novo fenômeno. Ao longo de três duplas, a IA sustentou a sequência ISLE, mas, pressionada a "apenas nos diga", produziu valores de massa que ninguém havia medido, e um participante remoto completou um ciclo fisicamente correto que era limpo, mas desincorporado ([[embodied-inquiry-ai-facilitator-physics-2026|Tufino e Damiani, 2026]]). A lição de desenho é a sequência, e não a substituição: construir o modelo no corpo primeiro, e só então deixar o modelo de linguagem trabalhar na aplicação dele.
 
-## Como a aprendizagem incorporada aparece na pesquisa da base de conhecimento
-
 ## Inteligência incorporada e a crítica da IA desincorporada
 
 Uma segunda vertente, mais teórica, da pesquisa em incorporação da base de conhecimento diz respeito ao papel do *corpo* na aprendizagem [[sociocultural-learning|mediada]] por IA — não por meio de robôs físicos, mas por meio da questão de saber se os próprios [[ai-technologies|sistemas de IA]] são (ou podem ser) incorporados. Esse trabalho desafia o domínio de modelos simbólicos e desincorporados de IA construídos sobre processamento abstrato de informação:
 
 - **A IA incorporada como princípio de design.** O **framework E3-HOT** argumenta que, para sustentar a agência cognitiva dos aprendizes e o [[critical-thinking|pensamento de ordem superior]] (em vez de incentivar a [[cognitive-offloading|terceirização cognitiva]]), a IA deveria ser projetada em torno da *inteligência incorporada* — encaixe situacional, participação incorporada e criação cognitiva — dentro de um ambiente de aprendizagem integrado virtual–real. ([[zhu-e3-hot-embodied-intelligence-sustainable-learning|Zhu, 2026]])
 - **Os limites da [[generative-ai|IA generativa]] desincorporada.** A scholarship pós-cognitivista argumenta que os sistemas atuais de GenAI carecem de propriocepção, agência multimodal e prática incorporada, e defende uma "IA incorporada" fundamentada em situacionalidade, emergência e acoplamento sensório-motor, propondo uma coreografia perceptual–[[affective-computing|afetiva]] para a interação humano–[[student-ai-interaction|IA]]. ([[videla-embodied-ai-education-choreography|Videla, 2026]])
+- **O enativismo desloca a cognição para o acoplamento estrutural.** [[videla-why-education-cannot-be-automated-2026|Videla, Ross e Aros (2026)]] desenvolvem um enativismo radical e extensivo, no qual a cognição é constitutivamente mundana em vez de representacional, de modo que as tecnologias educacionais se tornam participantes ecológicos que ampliam a percepção e a ação conjunta, e não ferramentas cognitivas que entregam conteúdo.
 - **Incorporação, situacionalidade e construção social.** Na [[science-education|aprendizagem de ciências]], ferramentas de IA funcionam como "artefatos mediacionais" que habilitam comunidades digitais de prática e travessia de fronteiras, conectando investigação incorporada e autêntica a contextos do mundo real e interdisciplinares. ([[li-ai-science-situated-learning-teachers-2025|Li, 2025]]) Isso liga a incorporação ao [[situated-learning|aprendizado situado]] e à [[distributed-cognition|cognição distribuída]].
 
 A aprendizagem incorporada se conecta à [[educational-robotics|robótica educacional]], [[educational-robotics|robôs]], [[educational-robotics|robôs]], ao [[active-learning|aprendizado ativo]], à [[experiential-learning|aprendizagem experiencial]], ao [[situated-learning|aprendizado situado]], à [[distributed-cognition|cognição distribuída]], ao [[computational-thinking|pensamento computacional]] e à [[social-emotional-learning|aprendizagem socioemocional]].

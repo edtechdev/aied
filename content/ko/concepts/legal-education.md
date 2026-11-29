@@ -1,7 +1,7 @@
 ---
 title: 법학 교육
 created: "2026-09-18T05:10:00-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-11-29T16:08:00-05:00"
 type: concept
 foundations: [academic-integrity, critical-thinking, reducing-ai-misuse]
 pedagogy: [career-development-and-readiness, experiential-learning, professional-training, socratic-method]
@@ -79,6 +79,8 @@ Gutowski와 Hurley는 0–5 [[rubrics|루브릭]]으로 정책을 다섯 차원�
 판례 학습법은 더 넓은 [[case-based-learning|사례 기반 학습]] 계열의 한 구성원이며, 그 페이지는 준비된 사례와 사례 토론을 문제 기반 탐구 및 시뮬레이션과 구별합니다.
 
 **평가 타당도는 전문 역량과 분리될 수 없습니다.** 법학 시기에의 [[cognitive-offloading|과도한 의존]]은 독자적 법률 분석과 변론을 요구하는 업무에 대비하지 못한 졸업생을 남길 것이라 우려되며, 유창한 산출물에 보상을 주는 채점은 학생의 이해와 모델의 이해를 구별할 수 없습니다. 따라서 [[assessment-validity|타당도]] 문제는 학문적 문제가 아닙니다.
+
+법 맥락 실험에서 재판부 민사 사건을 다루는 비전문 의사결정자 186명은 시스템이 자기 입장을 보류했을 때 잘못된 AI 입장에 훨씬 덜 따랐지만(5.7–8.2% 대 42.0–60.5%), 측정 가능한 판단력을 얻지는 못했습니다 — 교정적이라기보다 보호적이며, 법학생이 아니라 비전문 의사결정자에게서 측정된 결과입니다([[tuo-armada-multi-agent-debate-overreliance-2026|Tuo et al., 2026]]).
 
 **공개(disclosure) 규범은 불확정하고 중대합니다.** Gutowski와 Hurley는 AI의 어떤 사용이든 공개되어야 하는지에 대한 이견, 학생 공개 양식에 대한 제안, 그리고 인용 관행에 대한 합의 부재를 보고하며, Bluebook(미국 법률 인용 지침서)은 여전히 생성 AI 인용에 대해 침묵하고 있습니다. 이들은 또한 공개 요건이 결국 학생이 검색 엔진을 사용했다고 적는 것만큼 무의미해 보이게 될 것이라고 예측하는데, 이는 지금 작성되고 있는 규칙의 수명에 관한 예측입니다.
 

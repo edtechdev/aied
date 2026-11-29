@@ -1,7 +1,7 @@
 ---
 title: 교육 분야 AI 개입 평가
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-11-29T16:06:07-05:00"
 type: concept
 foundations: [agentic-ai, teacher-role]
 technology: [generative-ai, human-in-the-loop-ai, llm]
@@ -95,7 +95,7 @@ connected_articles: [tutor-case-bench-challenging-behaviors-2026, vira-bench-ped
 
 ## 관련 개념과의 연결
 
-교육 분야 AI 개입 평가는 지식베이스의 방법과 위험의 중심에 놓입니다. 이 평가는 [[assessment|평가]]와 [[automated-assessment|자동화 평가]] 안에서 [[assessment-validity|평가 타당도]], [[educational-measurement|교육 측정]], [[benchmark|벤치마크]]를 구현합니다. 인간 감독에 대한 요구는 [[human-in-the-loop-ai|인간 개입]]와 [[teacher-role|교수]]에, 신뢰성에 대한 초점은 [[hallucination-risk|환각 위험]], [[automated-assessment|Confidence Aware AI Assessment]], [[trust-calibration|신뢰 보정]]에 연결됩니다. 수행의 평가와 학습의 평가 사이의 구분은 [[genai-performance-vs-learning|수행 대 학습]]과 [[student-modeling|학습자 모델링과 적응형 수업]]에, 교수법적 에이전트의 평가는 [[intelligent-tutoring|지능형 튜터링]], [[llm-training-and-fine-tuning|LLM 훈련과 미세 조정]], [[pedagogical-safety|교수법적 안전과 심리적 안전]]에 연결됩니다.
+교육 분야 AI 개입 평가는 지식베이스의 방법과 위험의 중심에 놓입니다. 이 평가는 [[assessment|평가]]와 [[automated-assessment|자동화 평가]] 안에서 [[assessment-validity|평가 타당도]], [[educational-measurement|교육 측정]], [[benchmark|벤치마크]]를 구현합니다. 인간 감독에 대한 요구는 [[human-in-the-loop-ai|인간 개입]]와 [[teacher-role|교수]]에, 신뢰성에 대한 초점은 [[hallucination-risk|환각 위험]], [[automated-assessment|Confidence Aware AI Assessment]], [[trust-calibration|신뢰 보정]]에 연결됩니다. 수행의 평가와 학습의 평가 사이의 구분은 [[genai-performance-vs-learning|수행 대 학습]]과 [[student-modeling|학습자 모델링과 적응형 수업]]에, 교수법적 에이전트의 평가는 [[intelligent-tutoring|지능형 튜터링]], [[llm-training-and-fine-tuning|LLM 훈련과 미세 조정]], [[pedagogical-safety|교수법적 안전과 심리적 안전]]에 연결됩니다. 그 평가가 수행되는 수준 — 학습자, 강좌, 기관, 정책 — 은 그 자체로 하나의 결정이며, 그것이 [[learning-environments-as-systems|학습 환경을 시스템으로 보기]]의 주제입니다.
 
 ## 학습 성과 평가하기
 

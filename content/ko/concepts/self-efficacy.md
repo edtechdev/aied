@@ -1,7 +1,7 @@
 ---
 title: 자기효능감
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-11-29T16:06:07-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [motivation, self-efficacy, self-regulated-learning]
@@ -61,12 +61,11 @@ connected_articles: [wang-ai-assisted-blended-teaching-crop-breeding-2026, ai-pr
 - **로보틱스와 [[experiential-learning|실습 학습]]:** [[remind-robot-mediated-roleplay-antibullying-2026|REMind]]의 로봇 매개 역할 놀이는 아이들의 반따돌림 개입에 대한 자기효능감을 길렀습니다. 로보틱스와 [[embodied-learning|체화된 학습]]은 일반적으로 과제를 관찰 가능한 결과에 뿌리내림으로써 확신을 키웁니다.
 - **아이들의 창조적 자기효능감:** [[niu-genai-children-creative-thinking-cognitive-development-review-2026|Niu 외(2026)]]는 만 6세에서 15세 아이들의 생성형 AI에 관한 1차 연구 22건의 체계적 [[meta-analysis-systematic-review|범위 검토]]에서, 창조적 자기효능감의 이득이 [[creativity|발산적 사고]]와 서사적 창조성과 함께 모여 나타나며, 주로 아이디어와 산출물 사이의 장벽을 낮추는 텍스트-이미지 도구를 통해 이루어진다고 보고합니다. 그들은 효능을 주장하는 데까지 나아가지 않습니다. 설계들이 이질적이고, 이 검토는 비판적 평가를 수행하지 않았으며, 코퍼스는 장애, 낮은 연결성, 소외된 학습자에 관해 거의 침묵하므로, 창조적 확신은 이 분야가 확인한 결과가 아니라 상승했다고 보고되는 결과입니다.
 - **교사 자기효능감:** [[teacher-ai-competency|교사 AI 역량]] 연구는 AI 사용에 대한 교사의 확신을 기르는 [[educational-development|전문성 개발]]을 검토하며, 이것은 도입과 통합에 영향을 줍니다. [[ai-supported-ementoring-efl-preservice-2026|Ismael, Luo & Li (2026)]]는 AI 지원 e-멘토링 모형이 EFL 예비 교사의 자기효능감과 정서 지능을 실습 기간에 높인다는 준실험적 증거를 더합니다. 실험 집단은 두 측정 모두에서 통제 집단보다 실질적으로 더 큰 이득을 얻었고, 모든 자기효능감 하위 영역에 걸친 이득을 보였으며 — 저자들은 그것을 AI 단독이 아니라 구조화된 성찰 순환 안에서 AI가 매개된 멘토링에 돌립니다.
-- **피드백과 확신:** [[ai-feedback-quality|AI 피드백]]과 [[intelligent-tutoring|튜터링]]은 실행 가능하고 지지적인 피드백을 제공함으로써 학습자의 자기효능감을 키울 수 있습니다.
-- **AI [[problem-solving|문제 해결]]에서의 역량 강화:** [[ai-literacy-course-satisfaction-pbl-scale-2026|Zhu and Kong (2026)]]는 문제 해결에 AI를 쓰는 데 대한 학생의 역량 강화가 인식된 [[project-based-learning|프로젝트 기반 학습]]과 AI 리터러시 강의에 대한 만족도의 관계를 매개한다는 것을 발견합니다. 그들의 SEM 분석(학생 1,027명)에서, PBL은 학생들이 AI를 문제 해결에 쓰도록 역량을 갖추게 하는 조건을 길렀고, 그것이 다시 강의 만족을 이끌었습니다 — 이것은 AI 리터러시 교육에서 학생의 확신과 능력을 기르는 것이 핵심 메커니즘이라는 증거입니다.
-
 - **AI에 대한 교사의 확신은 역동적이고 보정된 신념입니다.** 59개 연구의 체계적 검토([[chen-teacher-self-efficacy-ai-collaboration-review-2026|Chen and Liu, 2026]])는 교사의 AI 자기효능감에 관해 검증된 표준 측정 도구가 없음을 발견했고, 과도하게 확신에 찬 효능감은 더 나은 협업이 아니라 AI에 대한 [[cognitive-offloading|과의존]]을 예측한다고 경고했습니다.
 - **피드백과 확신:** [[ai-feedback-quality|AI 피드백]]과 [[intelligent-tutoring|튜터링]]은 실행 가능하고 지지적인 피드백을 제공함으로써 학습자의 자기효능감을 키울 수 있습니다.
 - **AI [[problem-solving|문제 해결]]에서의 역량 강화:** [[ai-literacy-course-satisfaction-pbl-scale-2026|Zhu and Kong (2026)]]는 문제 해결에 AI를 쓰는 데 대한 학생의 역량 강화가 인식된 [[project-based-learning|프로젝트 기반 학습]]과 AI 리터러시 강의에 대한 만족도의 관계를 매개한다는 것을 발견합니다. 그들의 SEM 분석(학생 1,027명)에서, PBL은 학생들이 AI를 문제 해결에 쓰도록 역량을 갖추게 하는 조건을 길렀고, 그것이 다시 강의 만족을 이끌었습니다 — 이것은 AI 리터러시 교육에서 학생의 확신과 능력을 기르는 것이 핵심 메커니즘이라는 증거입니다.
+
+자기효능감은 [[motivation|동기]], [[self-regulated-learning|자기조절 학습]], [[student-experience|학생 경험]], [[ai-literacy|AI 리터러시]], [[agency|주체성]], [[educational-robotics|교육 로보틱스]]와 연결됩니다. 자기효능감을 기르는 것은 AI가 참여와 학습을 뒷받침하는 핵심 메커니즘입니다. 자기효능감은 거의 전적으로 [[self-report-measures|자기보고]]로 측정되므로, 관찰된 행동과의 연관에는 통상적인 주의가 필요합니다.
 
 - **도구와 학습 사이의 축으로서의 AIGC 자기효능감.** [[aigc-affordance-student-self-regulation-2026|Liang 외(2026)]]는 AI 생성 콘텐츠에 대한 인식된 가능성이 AIGC 자기효능감을 높이고(beta = 0.583), 그것이 학습 동기(간접 효과 0.329)와 자기조절 학습(0.145)으로 가는 경로를 매개하며, 가능성에서 자기효능감을 거쳐 동기를 지나 자기 [[regulation|교육에서의 AI 규제]]으로 가는 연속 경로도 유의하다는 것을(0.173) 발견합니다. 이 발견을 유용하게 만드는 대비는 AI [[assessment|평가]] 피드백의 질이 자기효능감을 예측하지 *않았다*는 것(beta = 0.131, n.s.)이지만 강하게 만족을 예측했다는 것입니다 — 도구에 대한 확신은 그것으로부터 좋은 산출을 받는 것이 아니라 그것을 지휘함으로써 길러집니다.
 - **한 학기 [[rct|RCT]]에서 처리 효과가 없음 — 확신은 강의 시간과 함께 상승했다.** [[thoeni-ai-chatbots-higher-education-expectations-evidence-2026|Thoeni와 Fryer(2026)]]의 마케팅 원리 강의 학부생 454명에 대한 무작위 현장 실험에서, 자기효능감은 모든 학생에 대해 학기 동안 상승했고(시간 효과 β = 0.099, p = 0.0009, Cohen's ƒ2 = 0.025), 집단 효과(p = 0.1162)나 집단 × 시간 상호작용(p = 0.5306, d = 0.023)은 유의하지 않아, [[rag|RAG]] 챗봇은 아무것도 더하지 않았습니다. AI 지원 강의에서의 확신 이득은 도구가 아니라 강의의 진행을 따를 수 있습니다 — 이것은 이 분야가 거의 전적으로 [[self-report-measures|자기보고]]로 측정하는 구성개념에 대한 귀인 위험입니다.

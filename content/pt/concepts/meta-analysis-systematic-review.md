@@ -1,7 +1,7 @@
 ---
 title: Meta-Análise e Revisão Sistemática
 created: "2026-08-14T05:24:40-04:00"
-updated: "2026-11-29T13:58:54-05:00"
+updated: "2026-11-29T16:10:00-05:00"
 type: concept
 foundations: [ai-education]
 connected_faqs: [reporting-interpreting-aied-research]
@@ -155,6 +155,8 @@ Dentro da paisagem metodológica, a meta-análise e a revisão sistemática são
 6. **Um p-valor de moderador não corrigido não é um achado.** Khodjaev et al. (2026) relatam três de sete moderadores em p < 0,05 sem correção, nenhum sobrevivendo à correção de Holm, e ainda assim sua discussão chama sua hipótese de nível educacional de sustentada em padj = 0,233 ([[khodjaev-genai-outcomes-meta-analysis-2026|Khodjaev et al. (2026)]]). Relate o valor corrigido ou relate o moderador como nulo.
 
 ## GenAI na Aprendizagem por Cenários em Saúde
+
+- **Revisão PRISMA 2020 sobre GenAI na aprendizagem por cenários em saúde.** Neto e colegas (2026) buscaram sistematicamente em cinco bases de dados (9 nov. 2025) estudos revisados por pares sobre GenAI em educação em saúde baseada em cenários, casos, problemas e [[simulation|simulação]], triando 1.151 registros até 23 estudos incluídos, avaliados com o [[mixed-methods-research|Mixed Methods]] Appraisal Tool (MMAT). Sua síntese temática revelou seis temas transversais ancorados no [[prompt-engineering|desenho de prompts]] como especificação instrucional, e documentou lacunas na padronização da validação, em desenhos longitudinais e comparativos e na quantificação de eficiência — um modelo para revisões sistemáticas rigorosas de GenAI [[medical-education|específicas de domínio]].
 
 ## Ideias equivocadas comuns
 
