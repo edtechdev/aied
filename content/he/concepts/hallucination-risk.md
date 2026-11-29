@@ -1,7 +1,7 @@
 ---
 title: סיכון להזיה
 created: "2026-10-12T20:30:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-28T22:05:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [generative-ai, human-in-the-loop-ai, llm]
@@ -11,7 +11,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/hallucination-risk
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -28,9 +28,8 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [cognitive-offloading, human-in-the-loop-ai, ai-ed-evaluation, pedagogical-safety, knowledge-tracing, rag, academic-integrity, teacher-role, multimodal, generative-ai, llm, productive-failure]
-connected_articles: [authentic-assessments-generative-ai-pilot-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026]
+connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-critical-ai-literacies-media-literacy-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, lau-critical-thinking-ai-use-scale-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026]
 ---
-
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
 
 > **סיכון להזיה** — הסכנה שמערכות בינה מלאכותית מפיקות תוכן סביר אך שגוי עובדתית או מומצא בהקשרים חינוכיים, היכן שהטעויות כאלה עשויות להטעות את [[learners]], לפגוע ב[[trust]], ולייצר הערכות לא-תקפות. הזיה היא בעלת-השלכות במיוחד בחינוך מכיוון שסטודנטים עלולים לחלוק בידע התחום כדי לזהות טעויות בינה מלאכותית, ומורים עלולים להסתמך על אבחונים או משוב שנוצרו על ידי בינה מלאכותית ונשמעים סמכותיים אך אינם מבוססים.
@@ -75,6 +74,8 @@ connected_articles: [authentic-assessments-generative-ai-pilot-2026, bauyrzhan-g
 **רמזי אמינות יכולים דווקא להגביר את הציות לעומת זאת.** התנועה ההפוכה מופיעה כאשר פלט לא-אמין מולבש: הוספת ציטטונים ואותות אמינות לממשק הדיבייט הרב-סוכני ARMADA העלתה את שיעור המשתתפים שעברו משיפוט ראשוני נכון לעמדת AI שגויה ב-112% (31.8% מול 15.0%), ובדיקה ידנית מצאה שחלק מן המקרים המצוטטים יוחסו בטעות למקורות לא-רלוונטיים או פיקטיביים ([[tuo-armada-multi-agent-debate-overreliance-2026|Tuo et al., 2026]]).
 
 מצב כשל נפרד הוא הבעיה הבלתי-מוצקת. ב[[bauyrzhan-genai-inorganic-chemistry-verification-2026|מדגם גישוי של שלושה צ'אטבוטים על 42 בעיות כימיה אי-אורגנית]], כל צ'אטבוט ענה על הצהרות פגומות בביטחון, בלי לסמן את הפגם, לבקש הבהרה או לסרב, וסימני אי-ודאות מעולם לא הגיעו למסקנה. הכשל אינו תשובה שגויה אלא הנחת-יסוד שגויה שהתקבלה בשקט.
+
+זיהוי הוא דבר אחד; הנטייה להסתכל היא דבר אחר. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] מצאו שמבוגרים עם ציונים גבוהים יותר במדד לחשיבה ביקורתית בשימוש ב-AI שפטו את נכונות הטענות בצורה מדויקת יותר במשימת בדיקת עובדות ב-GPT-4o, והיתרון התרחב כשהצ'אטבוט לא הציע ראיה שמישה — התנאי שבו הקשה ביותר לזהות טענה הזויה. ממד האימות, ולא המוטיבציה הכללית או הרפלקציה, נשא את האפקט, מה שממקם עמידות בפני הזיות בהרגל בדיקה ולא בעמדות כלפי AI.
 
 ## תפיסות מוטעות נפוצות
 

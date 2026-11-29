@@ -1,7 +1,7 @@
 ---
 title: "विश्वास कैलिब्रेशन"
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-28T22:05:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
 pedagogy: [metacognition]
@@ -10,7 +10,7 @@ audience: [learners]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education, reducing-over-reliance, verify-ai-output, study-with-ai]
 translation_of: concepts/trust-calibration
-source_updated: "2026-11-19T09:45:00-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
@@ -27,9 +27,8 @@ ai_assist:
     date: "2026-10-14"
     agent: hermes-agent
 connected_concepts: [automation-bias, explainable-ai, ai-literacy, cognitive-offloading, hallucination-risk, metacognition, self-regulated-learning, human-ai-collaboration, misconceptions, reducing-ai-misuse, pedagogical-safety, self-report-measures, ai-misuse-learning-harm, cognitive-surrender]
-connected_articles: [shi-human-ai-complementarity-safety-2026, children-verification-ai-suggestions-game-2026, student-perspectives-ai-writing-grading-2026, tuo-armada-multi-agent-debate-overreliance-2026, du-yuan-epistemic-dependence-2026, icet-ml-education-trust-2026, pearls-epistemic-verification-2026, fouad-bentley-trust-utility-gap-physics-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, agentic-literacy-debt, trust-reliance-ai-education-2026, calibrating-trustworthiness-llm-education-2026, llm-fallacy-misattribution, ai-partner-science-epistemic-vigilance, ai-advice-suppresses-ikt-suspension-2026, ai-overreliance-complex-adaptive-system-2026, xai-teachers-trust-edtech-recommendations-2026, student-reception-genai-analogies-computing-2026, trust-calibration-chatbots-design-problem-2026, humble-prompt-injection-ai-grading-red-team-2026, li-explainable-trustworthy-llm-teacher-assessment-2025, gpt4-handwritten-math-exam-grading-2026, bounded-reliance-ai-writing-feedback-2026, abramson-trust-interaction-design-ai-enabled-systems-review-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, ren-metacognitive-awareness-genai-reliance-2026, trust-calibration-genai-collaborative-regulation-2026, hu-psychological-predictors-continued-chatgpt-use-2026, kenzhebayeva-ai-role-rotation-pedagogical-model-2026, student-llm-use-ai-question-difficulty-data-science-2026, nazaretsky-trust-instrument-ai-edtech-2025, children-design-trustworthy-ai-chatbots-2026, yang-ai-advice-agreement-trust-self-efficacy-pe-2026, kim-overtrust-ai-literacy-2026, trust-ai-assistants-consistently-wrong-2026, bego-course-guided-chatgpt-trust-attitudes-2026, jacobs-young-learners-multimodal-genai-scratch-2026]
+connected_articles: [abramson-trust-interaction-design-ai-enabled-systems-review-2026, agentic-literacy-debt, ai-advice-suppresses-ikt-suspension-2026, ai-overreliance-complex-adaptive-system-2026, ai-partner-science-epistemic-vigilance, bego-course-guided-chatgpt-trust-attitudes-2026, bounded-reliance-ai-writing-feedback-2026, calibrating-trustworthiness-llm-education-2026, children-design-trustworthy-ai-chatbots-2026, children-verification-ai-suggestions-game-2026, du-yuan-epistemic-dependence-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, fouad-bentley-trust-utility-gap-physics-2026, gpt4-handwritten-math-exam-grading-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, hu-psychological-predictors-continued-chatgpt-use-2026, humble-prompt-injection-ai-grading-red-team-2026, icet-ml-education-trust-2026, jacobs-young-learners-multimodal-genai-scratch-2026, kenzhebayeva-ai-role-rotation-pedagogical-model-2026, kim-overtrust-ai-literacy-2026, lau-critical-thinking-ai-use-scale-2026, li-explainable-trustworthy-llm-teacher-assessment-2025, llm-fallacy-misattribution, nazaretsky-trust-instrument-ai-edtech-2025, pearls-epistemic-verification-2026, ren-metacognitive-awareness-genai-reliance-2026, shi-human-ai-complementarity-safety-2026, student-llm-use-ai-question-difficulty-data-science-2026, student-perspectives-ai-writing-grading-2026, student-reception-genai-analogies-computing-2026, trust-ai-assistants-consistently-wrong-2026, trust-calibration-chatbots-design-problem-2026, trust-calibration-genai-collaborative-regulation-2026, trust-reliance-ai-education-2026, tuo-armada-multi-agent-debate-overreliance-2026, xai-teachers-trust-edtech-recommendations-2026, xia-curiosity-ai-trust-dependence-2026, yang-ai-advice-agreement-trust-self-efficacy-pe-2026]
 ---
-
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
 
 > **विश्वास कैलिब्रेशन** — किसी AI प्रणाली में अपने विश्वास को दिए गए संदर्भ में उसकी वास्तविक विश्वसनीयता के साथ संरेखित करने की अधिचेतना क्षमता; यह जानना कि उसके आउटपुट पर कब भरोसा करना है और कब प्रश्न करना है। विश्वास कैलिब्रेशन [[cognitive-offloading|अति-निर्भरता]] का सीधा प्रतिकार है — यह विश्वास को AI की आत्मविश्वासपूर्ण धाराप्रवाहता के बजाय साक्ष्यों से मिलाने का कौशल है।
@@ -115,6 +114,8 @@ AI का अपना संभाव्यता आउटपुट भी य
 - **सतही पहचान संकेत क्षमता से स्वतंत्र रूप से विश्वास हिलाते हैं।** दो प्रयोगों में (N = 396), सीखने वालों ने सफेद [[ai-avatars-and-synthetic-instructors|अवतार]] — और STEM में एशियाई पुरुष अवतार — को अधिक विश्वसनीय और योग्य दर्ज किया, प्रत्येक माप पर पुराने काली महिला अवतार को दंडित किया, और नस्लीय समूह-भीतर मार्गदर्शन को अधिक तेज़ी से अपनाया ([[face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning|अन्थिस और किरियाकीडू-ज़कारूडीऊ (2026)]])।
 - **स्रोत लेबल स्वीकृति को हिलाता है, विवेक-शक्ति सुधारे बिना।** जब 103 प्रतिभागियों ने ChatGPT या कंप्यूटर लेबल वाले उत्तरों का आकलन किया, तो ChatGPT लेबल के अंतर्गत स्वीकृति अधिक थी (68.0% बनाम 63.4%, p = 0.002), फिर भी संकेत-पहचान में स्रोत का कोई अंतर संवेदनशीलता (p = 0.930) या मानदंड (p = 0.082) में नहीं मिला ([[chatgpt-source-cue-answer-acceptance-2026|Fabio, Rantuccio और Bruno, 2026]])। लेबल शुद्धता बढ़ाए बिना विश्वास बढ़ाता है।
 - **निर्भरता केवल एक विश्वास नहीं, एक मूल्य-युक्त निर्णय है।** 324-परिदृश्य बेंचमार्क में, सात में से पाँच मॉडलों ने शून्य अपेक्षित सूचना-मूल्य पर भी सत्यापन खरीदा या सुरक्षा-उपायों की अधिक खरीद की, और स्पष्ट पश्च-संभाव्यताएँ देने से कुछ त्रुटियाँ ठीक हुईं जबकि अन्य पैदा हुईं ([[llm-calibrated-reliance-imperfect-partners-2026|Chu और Huang (2026)]])।
+
+सत्यापन कैलिब्रेशन का दृश्य पक्ष भी है, और अब यह प्रवृत्ति के रूप में मापा जा सकता है। [[lau-critical-thinking-ai-use-scale-2026|लाउ एट अल. (2026)]] रिपोर्ट करते हैं कि जो वयस्क AI के दावों को अधिक बार और अधिक रास्तों से सत्यापित करते हैं, वे चैटबॉट तथ्य-जाँच कार्य में सत्यता का भी अधिक सटीक निर्णय करते हैं, जिसमें वह स्थिति भी शामिल है जब उपकरण कोई उपयोगी स्रोत नहीं देता। उनका पैमाना जाँचने की प्रवृत्ति को समझने की प्रेरणा से और AI के परिणामों पर चिंतन से अलग करता है, जिससे कैलिब्रेशन शोध उस उपयोगकर्ता में भेद कर सकता है जो नियमित रूप से जाँचता है और उसमें जो केवल तब जाँचता है जब कार्य सत्यापन को प्रमुख बना देता है।
 
 ## अभ्यास के लिए निहितार्थ
 

@@ -9,9 +9,9 @@ ethics: [hallucination-risk, trust-calibration]
 research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
-updated: "2026-11-15T16:22:16-05:00"
+updated: "2026-11-28T22:05:00-05:00"
 translation_of: faqs/verify-ai-output
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -20,7 +20,6 @@ ai_assist:
     date: "2026-10-29"
     agent: hermes-agent
 ---
-
 *Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja.*
 
 On viikko ennen kuin arvosanat on annettava, ja kaksi palautusta viittaa lähteisiin, joita ei ole olemassa. Molemmat opiskelijat sanovat tarkistaneensa. Toinen avasi linkin. Toinen luki kappaleen ja päätti, että se kuulosti oikealta. Olet jo sanonut tälle ryhmälle, että [[conversational-ai|chatbotin]] antamat tiedot on varmistettava, eikä sanominen tuottanut käyttäytymistä.
@@ -120,6 +119,8 @@ Kirjoita mihin tahansa tulkitsevaan asiaan perustelu omin sanoin. Keksitty perus
 **”Useammat varoitukset korjaavat ne, jotka eivät osaa erottaa.”** Varoitukset siirtävät kriteeriä. Ne eivät nosta herkkyyttä, ja herkkyys on se, mikä erottaa opiskelijan, joka huomaa virheen, siitä, joka ei.
 
 **”Tunnistin tukee politiikkaa.”** Edellä esitetyllä näytöllä tunnistimen pistemäärä ei täytä standardia, jota rehellisyystapaus vaatii, ihmisen ja tekoälyn jako ei pidä tekoälyn kanssa tehdylle työlle, ja järjestelmä maksaa sinulle sen [[trust|luottamuksen]], jonka tarvitset, jotta opiskelijat ilmoittaisivat mitään.
+
+Vaadittava tapa on mitattavissa, mistä on apua, kun opiskelija vakuuttaa olevansa huolellinen. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] havaitsivat, että aikuiset, jotka saivat korkeammat pisteet tekoälyn käytön kriittisen ajattelun mittarilla, verifioivat useammin ja useampia reittejä pitkin sekä arvioivat väitteitä chatbotin faktantarkistustehtävässä tarkemmin, ja suurin ero oli silloin, kun työkalu ei tarjonnut käyttökelpoista näyttöä. Huolellisuus on heidän aineistossaan sitä, mitä joku tekee tukemattoman vastauksen kanssa, ei sitä, mitä hän sanoo tarkistamisesta.
 
 ## Mitä sinulle tullaan vastaamaan
 

@@ -1,7 +1,7 @@
 ---
 title: "Como ensino os estudantes a verificar a saída da IA?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-11-15T15:37:46-05:00"
+updated: "2026-11-28T22:05:00-05:00"
 connected_faqs: [incorporating-ai-literacy, study-with-ai, reducing-over-reliance, asynchronous-online-courses-ai]
 weight: 65
 type: faq
@@ -11,7 +11,7 @@ research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 translation_of: faqs/verify-ai-output
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,6 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 ---
-
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
 
 É a semana antes do prazo das notas e duas entregas citam fontes que não existem. Os dois estudantes dizem que verificaram. Um abriu o link. O outro leu o parágrafo e achou que soava certo. Você já disse a esta turma para verificar o que o [[conversational-ai|chatbot]] entrega, e dizer não produziu o comportamento.
@@ -124,6 +123,8 @@ Desconfie da sensação de que a prosa lê bem. Iniciantes a quem se pediu expli
 **"Mais avisos vão consertar os estudantes que não conseguem distinguir."** Avisos movem o critério. Não elevam a sensibilidade, e é a sensibilidade que separa um estudante que percebe a falha de um que não percebe.
 
 **"Um detector dá respaldo à política."** Pela evidência acima, a pontuação de um detector não atinge o padrão que um caso de integridade exige, a divisão humano versus IA não se sustenta para trabalho feito com IA, e o regime custa a você a [[trust|confiança]] de que precisa para que os estudantes declarem qualquer coisa.
+
+O hábito que se pede é mensurável, o que ajuda quando um estudante insiste que é cuidadoso. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] descobriram que adultos com pontuações mais altas em pensamento crítico no uso de IA verificavam com mais frequência e por mais caminhos, e julgavam afirmações com mais acurácia em uma tarefa de verificação de fatos com chatbot, com a maior diferença onde a ferramenta não oferecia evidência utilizável. O cuidado, nos dados deles, é o que alguém faz com uma resposta sem sustentação, não o que diz sobre checar.
 
 ## O que vai voltar contra você
 

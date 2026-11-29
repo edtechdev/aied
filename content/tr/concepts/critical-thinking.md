@@ -2,7 +2,7 @@
 connected_resources: [pressing-prompts, student-guide-to-ai]
 title: Eleştirel Düşünme
 created: "2026-10-14T22:20:00-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-28T22:05:00-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, cognitive-offloading]
 pedagogy: [scaffolding, socratic-method]
@@ -11,7 +11,7 @@ connected_faqs: [verify-ai-output]
 level: [higher ed]
 confidence: medium
 translation_of: concepts/critical-thinking
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -24,9 +24,8 @@ ai_assist:
     date: "2026-11-21"
     agent: hermes-agent
 connected_concepts: [metacognition, cognitive-offloading, ai-literacy, generative-ai, higher-ed, problem-based-learning, intelligent-tutoring, educational-development, teacher-role, student-experience, chemistry-education, biology-education, cognitive-surrender, reflection]
-connected_articles: [ai-overreliance-complex-adaptive-system-2026, akgun-toker-genai-critical-thinking-transactive-memory-2026, avraamidou-ai-colonization-science-education, caeai-ai-companions-learning-over-performance-2026, cetin-ai-comparative-reflection-modelling-2026, chen-chatgpt-assisted-teacher-feedback-critical-thinking-2026, cognitive-commons-ai-expertise-regeneration, critical-thinking-paradox-genai-learning-2026, daoism-ai-education-philosophy-2026, davor-ai-supported-learning-higher-order-outcomes-2026, genai-dependence-research-creativity-2026, genai-support-threaten-learning-k20-expert-consensus-2026, genai-use-critical-thinking-moderation-2026, illmann-gen-cor-log-data-indicators-2026, kenzhebayeva-ai-role-rotation-pedagogical-model-2026, lara-nieto-critical-thinking-ai-scale-2026, layer-sensitive-cognitive-offloading-writing-2026, lftutor-logical-fallacy-education-2026, li-mroziak-reorienting-critical-ai-literacy, lu-ai-multimodal-writing-critical-thinking-2026, luo-ibl-patterns-llm-bloom-2026, melanou-genai-learning-dynamics-longitudinal-2026, motivational-gain-trumping-cognitive-offloading-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, pearls-epistemic-verification-2026, pedagogy-ai-mistakes, probing-ai-generated-physics-solutions-2026, ren-metacognitive-awareness-genai-reliance-2026, shaw-nave-cognitive-surrender-2026, shojaei-genai-dependence-critical-thinking-employability-2026, student-reception-genai-analogies-computing-2026, vega-baudrit-genai-university-chemistry-education-review-2026, zapata-hernandez-genai-cognitive-infrastructure-review-2026, zhao-genai-higher-order-thinking-meta-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning]
+connected_articles: [abao-genai-critical-thinking-stem-review-2026, ai-overreliance-complex-adaptive-system-2026, akgun-toker-genai-critical-thinking-transactive-memory-2026, avraamidou-ai-colonization-science-education, ayres-critical-ai-literacies-media-literacy-2026, caeai-ai-companions-learning-over-performance-2026, cetin-ai-comparative-reflection-modelling-2026, chen-chatgpt-assisted-teacher-feedback-critical-thinking-2026, cognitive-commons-ai-expertise-regeneration, critical-thinking-paradox-genai-learning-2026, daoism-ai-education-philosophy-2026, davor-ai-supported-learning-higher-order-outcomes-2026, genai-dependence-research-creativity-2026, genai-support-threaten-learning-k20-expert-consensus-2026, genai-use-critical-thinking-moderation-2026, illmann-gen-cor-log-data-indicators-2026, joung-math-error-genai-literacy-2026, kenzhebayeva-ai-role-rotation-pedagogical-model-2026, lara-nieto-critical-thinking-ai-scale-2026, lau-critical-thinking-ai-use-scale-2026, layer-sensitive-cognitive-offloading-writing-2026, lftutor-logical-fallacy-education-2026, li-mroziak-reorienting-critical-ai-literacy, lu-ai-multimodal-writing-critical-thinking-2026, luo-ibl-patterns-llm-bloom-2026, melanou-genai-learning-dynamics-longitudinal-2026, motivational-gain-trumping-cognitive-offloading-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, pearls-epistemic-verification-2026, pedagogy-ai-mistakes, probing-ai-generated-physics-solutions-2026, ren-metacognitive-awareness-genai-reliance-2026, shaw-nave-cognitive-surrender-2026, shojaei-genai-dependence-critical-thinking-employability-2026, student-reception-genai-analogies-computing-2026, vega-baudrit-genai-university-chemistry-education-review-2026, zapata-hernandez-genai-cognitive-infrastructure-review-2026, zhao-genai-higher-order-thinking-meta-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning]
 ---
-
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
 > **Eleştirel düşünme** — bilgiyi analiz etme, değerlendirme ve sentezleme yeteneği — hem YZ araçlarının geliştirmesine yardımcı olabileceği bir beceri hem de öğrencilerin YZ kullanırken uygulamak zorunda olduğu bir yetkinliktir. [[ai-education|Eğitimde yapay zeka]] [[research-methods-aied|araştırmalarında]] eleştirel düşünme iki birbiriyle ilişkili biçimde görünür: bir öğrenme hedefi olarak (öğrencilere eleştirel düşünmeyi [[teacher-role|öğretmek]]) ve eleştirel olmayan YZ bağımlılığına karşı bir güvence olarak.
@@ -82,6 +81,8 @@ Daha geniş bir enine kesit anket tersi yönü işaret etmektedir: 1.157 Çinli 
 - **Çevrimiçi akıl yürütme arama davranışından ölçülebilir ve ikiye ayrılır.** Analiz edilebilir günlüklere sahip, açık bir ağda arama yapan 459 birinci sınıf öğrencisi boyunca [[illmann-gen-cor-log-data-indicators-2026|Illmann ve ark. (2026)]], sorgu formüle etmenin ile sonuç sayfası incelemenin ayrı, ilişkisiz faktörler oluşturduğunu buldu; bu nedenle tek bir edinim puanı yapıyı yanlış temsil eder.
 
 [[lara-nieto-critical-thinking-ai-scale-2026|Lara Nieto-Márquez ve ark. (2026)]], YZ ile eleştirel düşünmenin ilk amaca yönelik ölçümünü sundu ve önerilen üç alanın birbirini ayırırken fazlasıyla örtüştüğünü buldu: gizli korelasyonlar çok yüksekti, çıkarılan ortalama varyans karelenmiş korelasyonların altına düştü ve ayırt edici geçerlik kriteri hiçbir faktör için karşılanmadı. Toplam puan güvenilirdir, ancak boyutlar geçici olmaya devam ediyor.
+
+Ölçüm sorunu, genel amaçlı testler yerine doğrudan ele alınıyor. [[lau-critical-thinking-ai-use-scale-2026|Lau ve ark. (2026)]], altı çalışma ve 1.341 yetişkin üzerinden, YZ kullanımında eleştirel düşünmenin 13 maddelik bir ölçütünü geliştirdi; ölçüt tek bir üst düzey faktör altında üç boyut barındırıyor — doğrulama, YZ’yi anlama motivasyonu ve sorumlu YZ üzerine düşünme. Kriter kanıtı bu literatürde ender görülür: puanlar bir sohbet botu olgu doğrulama görevinde doğruluğu yordadı ve avantaj, araç kullanılabilir hiçbir kanıt sunmadığında büyüdü. Davranışsal etkiyi doğrulama taşıdı ve ölçüt, YZ’ye yönelik olumlu tutumlardan çok eleştirel düşünme eğilimiyle çok daha güçlü ilişkiliydi.
 
 ## Diğer kavramlarla bağlantılar
 

@@ -1,7 +1,7 @@
 ---
 title: 신뢰 보정
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-28T22:05:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
 pedagogy: [metacognition]
@@ -10,7 +10,7 @@ audience: [learners]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education, reducing-over-reliance, verify-ai-output, study-with-ai]
 translation_of: concepts/trust-calibration
-source_updated: "2026-11-19T09:45:00-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -27,9 +27,8 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [automation-bias, explainable-ai, ai-literacy, cognitive-offloading, hallucination-risk, metacognition, self-regulated-learning, human-ai-collaboration, misconceptions, reducing-ai-misuse, pedagogical-safety, self-report-measures, ai-misuse-learning-harm, cognitive-surrender]
-connected_articles: [shi-human-ai-complementarity-safety-2026, children-verification-ai-suggestions-game-2026, student-perspectives-ai-writing-grading-2026, tuo-armada-multi-agent-debate-overreliance-2026, du-yuan-epistemic-dependence-2026, icet-ml-education-trust-2026, pearls-epistemic-verification-2026, fouad-bentley-trust-utility-gap-physics-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, agentic-literacy-debt, trust-reliance-ai-education-2026, calibrating-trustworthiness-llm-education-2026, llm-fallacy-misattribution, ai-partner-science-epistemic-vigilance, ai-advice-suppresses-ikt-suspension-2026, ai-overreliance-complex-adaptive-system-2026, xai-teachers-trust-edtech-recommendations-2026, student-reception-genai-analogies-computing-2026, trust-calibration-chatbots-design-problem-2026, humble-prompt-injection-ai-grading-red-team-2026, li-explainable-trustworthy-llm-teacher-assessment-2025, gpt4-handwritten-math-exam-grading-2026, bounded-reliance-ai-writing-feedback-2026, abramson-trust-interaction-design-ai-enabled-systems-review-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, ren-metacognitive-awareness-genai-reliance-2026, trust-calibration-genai-collaborative-regulation-2026, hu-psychological-predictors-continued-chatgpt-use-2026, kenzhebayeva-ai-role-rotation-pedagogical-model-2026, student-llm-use-ai-question-difficulty-data-science-2026, nazaretsky-trust-instrument-ai-edtech-2025, children-design-trustworthy-ai-chatbots-2026, yang-ai-advice-agreement-trust-self-efficacy-pe-2026, kim-overtrust-ai-literacy-2026, trust-ai-assistants-consistently-wrong-2026, bego-course-guided-chatgpt-trust-attitudes-2026, jacobs-young-learners-multimodal-genai-scratch-2026]
+connected_articles: [abramson-trust-interaction-design-ai-enabled-systems-review-2026, agentic-literacy-debt, ai-advice-suppresses-ikt-suspension-2026, ai-overreliance-complex-adaptive-system-2026, ai-partner-science-epistemic-vigilance, bego-course-guided-chatgpt-trust-attitudes-2026, bounded-reliance-ai-writing-feedback-2026, calibrating-trustworthiness-llm-education-2026, children-design-trustworthy-ai-chatbots-2026, children-verification-ai-suggestions-game-2026, du-yuan-epistemic-dependence-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, fouad-bentley-trust-utility-gap-physics-2026, gpt4-handwritten-math-exam-grading-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, hu-psychological-predictors-continued-chatgpt-use-2026, humble-prompt-injection-ai-grading-red-team-2026, icet-ml-education-trust-2026, jacobs-young-learners-multimodal-genai-scratch-2026, kenzhebayeva-ai-role-rotation-pedagogical-model-2026, kim-overtrust-ai-literacy-2026, lau-critical-thinking-ai-use-scale-2026, li-explainable-trustworthy-llm-teacher-assessment-2025, llm-fallacy-misattribution, nazaretsky-trust-instrument-ai-edtech-2025, pearls-epistemic-verification-2026, ren-metacognitive-awareness-genai-reliance-2026, shi-human-ai-complementarity-safety-2026, student-llm-use-ai-question-difficulty-data-science-2026, student-perspectives-ai-writing-grading-2026, student-reception-genai-analogies-computing-2026, trust-ai-assistants-consistently-wrong-2026, trust-calibration-chatbots-design-problem-2026, trust-calibration-genai-collaborative-regulation-2026, trust-reliance-ai-education-2026, tuo-armada-multi-agent-debate-overreliance-2026, xai-teachers-trust-edtech-recommendations-2026, xia-curiosity-ai-trust-dependence-2026, yang-ai-advice-agreement-trust-self-efficacy-pe-2026]
 ---
-
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
 > **신뢰 보정** — 주어진 맥락에서 AI 시스템에 대한 자신의 확신을 그 실제 신뢰성에 맞추는 메타인지적 역량으로, 언제 그 산출물을 신뢰하고 언제 의심해야 할지 아는 것입니다. 신뢰 보정은 [[cognitive-offloading|과의존]]에 대한 직접적인 해독제입니다. AI의 자신감 넘치는 유창함이 아니라 증거에 신뢰를 맞추는 기술입니다.
@@ -117,6 +116,8 @@ AI 자체의 확률 출력도 그 기술을 가르칠 수 있습니다. 초보�
 - **표면적 정체성 단서가 능력과 무관하게 신뢰를 움직인다.** 두 실험(N = 396)에 걸쳐, 학습자는 백인 [[ai-avatars-and-synthetic-instructors|아바타]]를, 그리고 STEM에서는 아시아 남성 아바타를 더 신뢰할 만하고 유능하다고 평가했고, 나이가 더 많은 흑인 여성 아바타는 모든 측정에서 불이익을 받았으며, 인종적 내집단의 조언을 더 쉽히 받아들였습니다([[face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning|Anthis & Kyriakidou-Zacharoudiou (2026)]]).
 - **출처 레이블은 판별을 개선하지 않으면서 수용을 움직입니다.** 103명의 참가자가 ChatGPT 또는 컴퓨터로 표시된 답을 판정했을 때 수용은 ChatGPT 레이블에서 더 높았지만(68.0% 대 63.4%, p = 0.002), 신호 탐지 분석은 민감도(p = 0.930)나 준거(p = 0.082)에서 출처 차이를 찾지 못했습니다([[chatgpt-source-cue-answer-acceptance-2026|Fabio, Rantuccio & Bruno, 2026]]). 레이블은 정확도를 높이지 않고 신뢰를 높입니다.
 - **의존은 신념만이 아니라 가격이 매겨진 결정입니다.** 324개 시나리오 벤치마크에서 일곱 모형 중 다섯이 정보의 기대가치가 0인 검증을 사거나 안전장치를 과하게 구매했고, 명시적 사후확률을 제공하자 일부 오류는 고쳐지고 다른 오류는 생겼습니다([[llm-calibrated-reliance-imperfect-partners-2026|Chu & Huang (2026)]]).
+
+검증은 보정의 관찰 가능한 측면이기도 하며, 이제 성향으로 측정할 수 있습니다. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]]는 AI의 주장을 더 자주, 더 많은 경로로 검증하는 성인이 챗봇 팩트체크 과제에서도 진위를 더 정확하게 판단한다고 보고합니다. 도구가 쓸 만한 출처를 제공하지 않을 때도 마찬가지입니다. 그들의 척도는 확인하려는 경향을 이해하려는 동기, 그리고 AI의 결과에 대한 성찰과 분리하므로, 보정 연구는 일상적으로 확인하는 사용자와 과제가 검증을 두드러지게 만들 때에만 확인하는 사용자를 구별할 수 있습니다.
 
 ## 실천을 위한 함의
 

@@ -9,9 +9,9 @@ ethics: [hallucination-risk, trust-calibration]
 research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
-updated: "2026-11-15T16:05:39-05:00"
+updated: "2026-11-28T22:05:00-05:00"
 translation_of: faqs/verify-ai-output
-source_updated: "2026-11-21T02:02:25-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -20,7 +20,6 @@ ai_assist:
     date: "2026-10-29"
     agent: hermes-agent
 ---
-
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*
 
 Ini minggu sebelum nilai jatuh tempo dan dua kiriman mengutip sumber yang tidak ada. Kedua siswa mengatakan mereka sudah memeriksanya. Yang satu membuka tautannya. Yang lain membaca paragrafnya dan memutuskan bahwa bunyinya sudah benar. Anda sudah memberi tahu kelas ini untuk memverifikasi apa yang diberikan [[conversational-ai|chatbot]] kepada mereka, dan pemberitahuan itu tidak menghasilkan perilakunya.
@@ -122,6 +121,8 @@ Curigailah perasaan bahwa prosanya terbaca dengan baik. Pemula yang diminta menj
 **“Peringatan yang lebih banyak akan memperbaiki siswa yang tidak dapat membedakan.”** Peringatan menggeser kriteria. Ia tidak menaikkan sensitivitas, dan sensitivitas itulah yang memisahkan siswa yang dapat melihat cacatnya dari yang tidak.
 
 **“Detektor menopang kebijakannya.”** Berdasarkan bukti di atas, skor detektor gagal memenuhi standar yang dituntut kasus integritas, pemisahan manusia-versus-AI tidak berlaku untuk karya yang dibuat dengan AI, dan rezimnya menghabiskan [[trust|kepercayaan]] yang Anda butuhkan agar siswa mengungkapkan apa pun.
+
+Kebiasaan yang diminta dapat diukur, yang membantu ketika seorang siswa bersikeras bahwa dirinya cermat. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] menemukan bahwa orang dewasa yang berskor lebih tinggi dalam berpikir kritis pada penggunaan AI lebih sering dan melalui lebih banyak jalur memverifikasi, serta menilai klaim dalam tugas pemeriksaan fakta dengan chatbot secara lebih akurat, dengan kesenjangan terlebar di tempat alat itu tidak menawarkan bukti yang dapat dipakai. Kecermatan dalam data mereka adalah apa yang dilakukan seseorang terhadap jawaban yang tidak didukung, bukan apa yang mereka katakan tentang memeriksa.
 
 ## Apa yang akan kembali kepada Anda
 

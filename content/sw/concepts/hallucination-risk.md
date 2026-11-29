@@ -1,6 +1,6 @@
 ---
 title: Hatari ya Kutunga Vitu Visivyokuwepo
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-28T22:05:00-05:00"
 created: "2026-10-13T06:18:00-04:00"
 type: concept
 foundations: [cognitive-offloading]
@@ -11,7 +11,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/hallucination-risk
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -24,9 +24,8 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [cognitive-offloading, human-in-the-loop-ai, ai-ed-evaluation, pedagogical-safety, knowledge-tracing, rag, academic-integrity, teacher-role, multimodal, generative-ai, llm, productive-failure]
-connected_articles: [authentic-assessments-generative-ai-pilot-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026]
+connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-critical-ai-literacies-media-literacy-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, lau-critical-thinking-ai-use-scale-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026]
 ---
-
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
 
 > **Hatari ya Kutunga Vitu Visivyokuwepo** — hatari kwamba mifumo ya AI inazalisha maudhui yanayoonekana kuwa ya kweli lakini yasiyo sahihi kiutenda au yaliyoandaliwa katika miktadha ya elimu, ambapo makosa kama haya yanaweza kuwapotosha [[learners]], kudhoofisha [[trust]], na kuzalisha tathmini batili. Kutunga vitu visivyokuwepo ni muhimu hasa katika elimu kwa sababu wanafunzi wanaweza kukosa maarifa ya taaluma ya kugundua makosa ya AI, na walimu wanaweza kutegemea utambuzi au maoni yanayozalishwa na AI ambayo yanaonekana yenye mamlaka lakini hayana msingi.
@@ -71,6 +70,8 @@ Ulinzi dhidi ya uandishi kama huo unabeba mabadilishano yake: mtiririko wa ulinz
 **Vidokezo vya uaminifu vinaweza kuongeza utii badala yake.** Mwendo kinyume unaonekana pale matokeo yasiyotegemewa yanapopambwa: kuongeza marejeleo na ishara za uaminifu kwenye kiolesura cha mijadala ya ARMADA kulipandisha sehemu ya washiriki waliohama kutoka hukumu sahihi ya awali kuelekea msimamo usio sahihi wa AI kwa asilimia 112 (asilimia 31.8 dhidi ya 15.0), na ukaguzi wa mkono uligundua baadhi ya kesi zilizotajwa zikihusishwa vibaya na marejeleo yasiyohusika au ya kutunga ([[tuo-armada-multi-agent-debate-overreliance-2026|Tuo et al., 2026]]).
 
 Hali tofauti ya kushindwa ni swali lisilo sahihi (ill-posed). Katika [[bauyrzhan-genai-inorganic-chemistry-verification-2026|utafiti wa kuchunguza wa kigezo cha chatbot tatu kwenye maswali 42 ya kemia yasiyo ya organiki]], kila chatbot ilijibu kauli zilizo na kasoro kwa ujasiri, bila kutaja kasoro hiyo, kuuliza ufafanuzi au kukataa, na alama za kutokuwa na uhakika hazikuwahi kufikia hitimisho. Kushindwa huku si jibu lisilo sahihi bali msingi potofu uliokubaliwa kimya.
+
+Kugundua ni jambo moja; mwelekeo wa kuangalia ni jingine. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] waligundua kwamba watu wazima waliopata alama za juu katika kipimo cha ufikiri mahususi katika matumizi ya AI walihukumu ukweli kwa usahihi zaidi katika kazi ya kuhakiki ukweli ya GPT-4o, na faida iliongezeka pale chatbot haikutoa ushahidi unaofanya kazi — hali ambayo madai ya kutunga vitu visivyokuwepo ni magumu zaidi kuyagundua. Pande ya uthibitishaji, na si motisha ya jumla au tafakari, ndiyo iliyoleta athari, hali inayoweka ustahimilivu wa kutunga vitu visivyokuwepo katika tabia ya kukagua badala ya mitazamo kuelekea AI.
 
 ## Dhana Potofu za Kawaida
 

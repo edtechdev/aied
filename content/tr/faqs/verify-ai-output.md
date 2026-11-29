@@ -1,7 +1,7 @@
 ---
 title: "Öğrencilere YZ Çıktısını Nasıl Doğrulamayı Öğretebilirim?"
 created: "2026-10-14T21:30:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-28T22:05:00-05:00"
 connected_faqs: [incorporating-ai-literacy, study-with-ai, reducing-over-reliance, asynchronous-online-courses-ai]
 weight: 65
 type: faq
@@ -11,7 +11,7 @@ research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 translation_of: faqs/verify-ai-output
-source_updated: "2026-11-21T02:02:25-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,6 @@ ai_assist:
     date: "2026-11-21"
     agent: hermes-agent
 ---
-
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
 Notların teslim edilmesine bir hafta kaldı ve iki ödev, var olmayan kaynaklara atıf yapıyor. İki öğrenci de kontrol ettiklerini söylüyor. Biri bağlantıyı açmış. Diğeri paragrafı okumuş ve kulağa doğru geldiğine karar vermiş. Bu sınıfa [[conversational-ai|sohbet robotu]]nun verdiği şeyleri doğrulamalarını zaten söylediniz ve söylemek davranışı üretmedi.
@@ -130,6 +129,8 @@ Düzyazının akıcı okunduğu duygusuna güvenmeyin. LLM tarafından üretilen
 **"Daha fazla uyarı ayırt edemeyen öğrencileri düzeltir."** Uyarılar ölçütü kaydırır. Duyarlılığı yükseltmezler ve kusuru fark edebilen öğrenciyi edemeyenden ayıran şey duyarlılıktır.
 
 **"Bir dedektör politikayı destekler."** Yukarıdaki kanıtlara göre bir dedektör puanı dürüstlük vakasının gerektirdiği standardı karşılamaz, insan-YZ ayrımı YZ ile üretilmiş işler için geçerli değildir ve bu rejim, öğrencilerin herhangi bir şeyi açıklaması için ihtiyaç duyduğunuz [[trust|güveni]] size kaybettirir.
+
+İstenen alışkanlık ölçülebilir; bu, bir öğrencinin dikkatli olduğu konusunda ısrar etmesi durumunda işe yarar. [[lau-critical-thinking-ai-use-scale-2026|Lau ve ark. (2026)]], YZ kullanımında eleştirel düşünmede daha yüksek puan alan yetişkinlerin daha sık ve daha çok yoldan doğruladığını, bir sohbet botu olgu doğrulama görevindeki iddiaları daha isabetli yargıladığını ve en geniş farkın araç kullanılabilir hiçbir kanıt sunmadığında ortaya çıktığını bulmuştur. Onların verilerinde dikkatlilik, kişinin desteksiz bir cevapla ne yaptığıdır; kontrol etme hakkında söyledikleri değil.
 
 ## Size geri dönecek itirazlar
 

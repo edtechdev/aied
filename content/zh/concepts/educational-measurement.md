@@ -1,7 +1,7 @@
 ---
 title: 教育测量
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-18T03:14:47-05:00"
+updated: "2026-11-28T22:05:00-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [educational-nlp, knowledge-tracing, learning-analytics]
@@ -9,7 +9,7 @@ assessment: [assessment-validity, item-response-theory, psychometrically-aware-a
 connected_faqs: [ai-literacy-evidence, evaluating-ai-interventions-methods]
 confidence: medium
 translation_of: concepts/educational-measurement
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -26,9 +26,8 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [interpreting-and-applying-aied-research, item-response-theory, assessment-validity, psychometrically-aware-ai, knowledge-tracing, student-modeling, educational-nlp, learning-analytics, ai-ed-evaluation, ai-assisted-educational-research, automated-assessment, limitations-in-aied-research, ai-literacy, technology-acceptance-model, self-efficacy, benchmark, self-report-measures, motivation, student-engagement]
-connected_articles: [guo-ai-literacy-developmental-paces-2026, human-in-the-loop-ai-scoring-national-assessment-2026, semantic-variability-llm-conversation-assessment-2026, causal-modeling-competency-assessment-2026, assessment-latent-structure-human-llm-2026, jin-glat-genai-literacy-assessment, icap-cognitive-engagement-llm-agents, roe-assessment-twins-2026, ai-literacy-heptagon-2026, ai-literacy-assessment-misalignment, teacher-education-ai-literacy-sdt-2026, acceptance-ai-english-tools-2026, llm-difficulty-calibration-programming-exams-2026, llm-item-difficulty-prediction, multimodal-item-parameter-estimation-2026, ai-scoring-language-bias-physics, ai-writes-code-student-writes-model-2026, assessing-student-drive-framework-2025, xiong-ai-educational-measurement-review-2026, questionnaire-teachers-genai-uses-validation-2026, personalized-neural-cognitive-architecture-search-2026, razavi-powers-item-difficulty-llm-2026, cvengros-grading-handwritten-chemistry-ai-2026, age-tiered-ai-literacy-guidebooks-2026, proiqa-math-item-quality-assessment-2026, competent-generative-ai-use-measures-review-2026, bayesian-consensus-irt-item-banks-2026, el-salvador-ai-tutoring-selection-claim-2026, know-when-to-trust-ai-scoring-reliability-2026, ai-literacy-self-assessment-questionnaire-primary-2025, assessing-teachers-ai-literacy-measurement-tools-2026, mental-health-literacy-students-llms-2026, studentbench-ai-human-tutoring-gre-2026, student-llm-use-ai-question-difficulty-data-science-2026, edubehaviors-auditable-coding-educational-dialogues-2026, synthetic-educational-data-structural-fidelity-2026, ai-empathy-scale-psychometric-evaluation-2026, genai-srl-l2-writing-scale-2026, bloom-taxonomy-llm-item-classification-2026, llm-benchmark-secondary-science-topics-2026, worden-foundationalassist-knowledge-tracing-dataset-2026, same-construct-same-conclusion-self-report-vs-performance-2026, chang-ai-cognitive-offloading-scale-2026, tassilova-ai-anxiety-scale-russian-2026]
+connected_articles: [acceptance-ai-english-tools-2026, age-tiered-ai-literacy-guidebooks-2026, ai-empathy-scale-psychometric-evaluation-2026, ai-literacy-assessment-misalignment, ai-literacy-heptagon-2026, ai-literacy-self-assessment-questionnaire-primary-2025, ai-scoring-language-bias-physics, ai-writes-code-student-writes-model-2026, assessing-student-drive-framework-2025, assessing-teachers-ai-literacy-measurement-tools-2026, assessment-latent-structure-human-llm-2026, bayesian-consensus-irt-item-banks-2026, bloom-taxonomy-llm-item-classification-2026, causal-modeling-competency-assessment-2026, chang-ai-cognitive-offloading-scale-2026, competent-generative-ai-use-measures-review-2026, cvengros-grading-handwritten-chemistry-ai-2026, edubehaviors-auditable-coding-educational-dialogues-2026, el-salvador-ai-tutoring-selection-claim-2026, genai-srl-l2-writing-scale-2026, guo-ai-literacy-developmental-paces-2026, human-in-the-loop-ai-scoring-national-assessment-2026, icap-cognitive-engagement-llm-agents, jin-glat-genai-literacy-assessment, know-when-to-trust-ai-scoring-reliability-2026, lau-critical-thinking-ai-use-scale-2026, llm-benchmark-secondary-science-topics-2026, llm-difficulty-calibration-programming-exams-2026, llm-item-difficulty-prediction, mental-health-literacy-students-llms-2026, multimodal-item-parameter-estimation-2026, personalized-neural-cognitive-architecture-search-2026, proiqa-math-item-quality-assessment-2026, questionnaire-teachers-genai-uses-validation-2026, razavi-powers-item-difficulty-llm-2026, roe-assessment-twins-2026, same-construct-same-conclusion-self-report-vs-performance-2026, semantic-variability-llm-conversation-assessment-2026, student-llm-use-ai-question-difficulty-data-science-2026, studentbench-ai-human-tutoring-gre-2026, synthetic-educational-data-structural-fidelity-2026, tassilova-ai-anxiety-scale-russian-2026, teacher-education-ai-literacy-sdt-2026, worden-foundationalassist-knowledge-tracing-dataset-2026, xiong-ai-educational-measurement-review-2026]
 ---
-
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
 > **教育测量** —— 用于量化和验证学习及其构念的心理测量理论与方法——贯穿于[[item-response-theory]]、[[knowledge-tracing]]与[[assessment-validity]]各页。[[llm]]时代迫使测量学把经典心理测量学与新的 AI 生成的作答流调和起来：自动评分、AI 预测的难度与[[multimodal]]痕迹都必须对照既有的测量原则加以验证，以保持信度与效度。
@@ -113,6 +112,8 @@ AI 素养是工具覆盖最丰富的构念。存在两大族：**基于表现的
 自动选题可以在不重塑工具的前提下缩短它：在一个合并的两波样本（N = 305、342）上做的蚁群优化产出一个 12 项简版，在各维度上与完整量表相关 r = 0.910–0.944，尽管每个维度只有两个题目覆盖的内容范围更窄（[[genai-srl-l2-writing-scale-2026|Wang、Zhang 与 Zhang（2026）]]）。
 
 - **为一个 AI 特定构念验证量表。** [[chang-ai-cognitive-offloading-scale-2026|Chang（2026）]]走完了[[cognitive-offloading|认知卸载]]的验证序列：26 个候选题目被缩减为 20 个，覆盖三种功能（5 个记忆、10 个辅助、5 个思考），研究一（N = 665）在抽取前报告 KMO = 0.965 与 χ²(325) = 8904.89。研究二（N = 1,123）拟合二阶模型，CFI = 0.951、TLI = 0.944、RMSEA = 0.047、SRMR = 0.036，CR 0.840–0.906、AVE 0.501–0.570、α = 0.944，一个月重测为 0.937（n = 99）。跨性别的完全标量不变性成立，ΔCFI ≤ 0.001。局限属于同一份说明：没有报告 CVI、没有 HTMT、也没有潜因子相关，因此区分效度与内容效度是被断言而非被证明的。一阶三因子模型的 SRMR 为 0.158，而单因子模型为 0.051，且若干题目衡量的是对依赖的态度而非行为。
+
+效标问题正是多数 AI 工具止步之处，而一份新近的量表显示了基于任务的证据是什么样子。[[lau-critical-thinking-ai-use-scale-2026|Lau 等（2026）]]在六项研究、1,341 名成人中开发了一份 13 题的测量，确认了一个高阶因子之下的三个因子，保持了跨性别的不变性，并报告了一周 0.70、两周 0.65 的重测系数。值得照搬的是其中的效标研究：一项 GPT-4o 事实核查任务，其中证据分别处于存在、损坏、无关或缺失的状态，按真实性判断的准确率计分，分数越高，在不存在可用证据时的判断越好。
 
 ## 问题与局限：测量可能遗漏或弄错什么
 

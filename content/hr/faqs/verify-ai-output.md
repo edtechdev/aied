@@ -9,9 +9,9 @@ ethics: [hallucination-risk, trust-calibration]
 research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
-updated: "2026-11-15T16:22:24-05:00"
+updated: "2026-11-28T22:05:00-05:00"
 translation_of: faqs/verify-ai-output
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
@@ -20,7 +20,6 @@ ai_assist:
     date: "2026-10-29"
     agent: hermes-agent
 ---
-
 *Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*
 
 Tjedan je prije roka za ocjene i dva rada citiraju izvore koji ne postoje. Oba studenta kažu da su provjerili. Jedan je otvorio poveznicu. Drugi je pročitao odlomak i zaključio da zvuči ispravno. Već ste ovom kolegiju rekli da provjere što im [[conversational-ai|chatbot]] daje, a to što ste rekli nije proizvelo ponašanje.
@@ -120,6 +119,8 @@ Ne vjerujte osjećaju da se tekst dobro čita. Početnici koji su trebali objasn
 **„Više upozorenja popravit će studente koji ne razlikuju.“** Upozorenja pomiču kriterij. Ne podižu osjetljivost, a osjetljivost je ono što razlikuje studenta koji uoči manjkavost od onoga koji ne može.
 
 **„Detektor podupire politiku.“** Prema dokazima gore, rezultat detektora ne zadovoljava standard koji traži slučaj [[academic-integrity|čestitosti]], podjela čovjek nasuprot umjetnoj inteligenciji ne vrijedi za rad nastao s umjetnom inteligencijom, a režim vas košta [[trust|povjerenja]] koje trebate da bi studenti ikoga prijavili.
+
+Tražena navika mjerljiva je, što pomaže kada student ustvrdi da je pažljiv. [[lau-critical-thinking-ai-use-scale-2026|Lau i sur. (2026)]] pronašli su da su odrasli s višim rezultatom na kritičkom mišljenju u upotrebi umjetne inteligencije provjeravali češće i više puteva te točnije prosudili tvrdnje na zadatku provjere činjenica s chatbotom, s najvećim jazom ondje gdje alat nije nudio upotrebljive dokaze. Pažljivost je u njihovim podacima ono što netko čini s nepotkrijepljenim odgovorom, a ne ono što govori o provjeravanju.
 
 ## Što će vam se vratiti
 

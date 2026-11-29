@@ -1,7 +1,7 @@
 ---
 title: 교육 측정
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-08T00:14:58-05:00"
+updated: "2026-11-28T22:05:00-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [educational-nlp, knowledge-tracing, learning-analytics]
@@ -9,7 +9,7 @@ assessment: [assessment-validity, item-response-theory, psychometrically-aware-a
 connected_faqs: [ai-literacy-evidence, evaluating-ai-interventions-methods]
 confidence: medium
 translation_of: concepts/educational-measurement
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -18,9 +18,8 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [interpreting-and-applying-aied-research, item-response-theory, assessment-validity, psychometrically-aware-ai, knowledge-tracing, student-modeling, educational-nlp, learning-analytics, ai-ed-evaluation, ai-assisted-educational-research, automated-assessment, limitations-in-aied-research, ai-literacy, technology-acceptance-model, self-efficacy, benchmark, self-report-measures, motivation, student-engagement]
-connected_articles: [guo-ai-literacy-developmental-paces-2026, human-in-the-loop-ai-scoring-national-assessment-2026, semantic-variability-llm-conversation-assessment-2026, causal-modeling-competency-assessment-2026, assessment-latent-structure-human-llm-2026, jin-glat-genai-literacy-assessment, icap-cognitive-engagement-llm-agents, roe-assessment-twins-2026, ai-literacy-heptagon-2026, ai-literacy-assessment-misalignment, teacher-education-ai-literacy-sdt-2026, acceptance-ai-english-tools-2026, llm-difficulty-calibration-programming-exams-2026, llm-item-difficulty-prediction, multimodal-item-parameter-estimation-2026, ai-scoring-language-bias-physics, ai-writes-code-student-writes-model-2026, assessing-student-drive-framework-2025, xiong-ai-educational-measurement-review-2026, questionnaire-teachers-genai-uses-validation-2026, personalized-neural-cognitive-architecture-search-2026, razavi-powers-item-difficulty-llm-2026, cvengros-grading-handwritten-chemistry-ai-2026, age-tiered-ai-literacy-guidebooks-2026, proiqa-math-item-quality-assessment-2026, competent-generative-ai-use-measures-review-2026, bayesian-consensus-irt-item-banks-2026, el-salvador-ai-tutoring-selection-claim-2026, know-when-to-trust-ai-scoring-reliability-2026, ai-literacy-self-assessment-questionnaire-primary-2025, assessing-teachers-ai-literacy-measurement-tools-2026, mental-health-literacy-students-llms-2026, studentbench-ai-human-tutoring-gre-2026, student-llm-use-ai-question-difficulty-data-science-2026, edubehaviors-auditable-coding-educational-dialogues-2026, synthetic-educational-data-structural-fidelity-2026, ai-empathy-scale-psychometric-evaluation-2026, genai-srl-l2-writing-scale-2026, bloom-taxonomy-llm-item-classification-2026, llm-benchmark-secondary-science-topics-2026, worden-foundationalassist-knowledge-tracing-dataset-2026, same-construct-same-conclusion-self-report-vs-performance-2026, chang-ai-cognitive-offloading-scale-2026, tassilova-ai-anxiety-scale-russian-2026]
+connected_articles: [acceptance-ai-english-tools-2026, age-tiered-ai-literacy-guidebooks-2026, ai-empathy-scale-psychometric-evaluation-2026, ai-literacy-assessment-misalignment, ai-literacy-heptagon-2026, ai-literacy-self-assessment-questionnaire-primary-2025, ai-scoring-language-bias-physics, ai-writes-code-student-writes-model-2026, assessing-student-drive-framework-2025, assessing-teachers-ai-literacy-measurement-tools-2026, assessment-latent-structure-human-llm-2026, bayesian-consensus-irt-item-banks-2026, bloom-taxonomy-llm-item-classification-2026, causal-modeling-competency-assessment-2026, chang-ai-cognitive-offloading-scale-2026, competent-generative-ai-use-measures-review-2026, cvengros-grading-handwritten-chemistry-ai-2026, edubehaviors-auditable-coding-educational-dialogues-2026, el-salvador-ai-tutoring-selection-claim-2026, genai-srl-l2-writing-scale-2026, guo-ai-literacy-developmental-paces-2026, human-in-the-loop-ai-scoring-national-assessment-2026, icap-cognitive-engagement-llm-agents, jin-glat-genai-literacy-assessment, know-when-to-trust-ai-scoring-reliability-2026, lau-critical-thinking-ai-use-scale-2026, llm-benchmark-secondary-science-topics-2026, llm-difficulty-calibration-programming-exams-2026, llm-item-difficulty-prediction, mental-health-literacy-students-llms-2026, multimodal-item-parameter-estimation-2026, personalized-neural-cognitive-architecture-search-2026, proiqa-math-item-quality-assessment-2026, questionnaire-teachers-genai-uses-validation-2026, razavi-powers-item-difficulty-llm-2026, roe-assessment-twins-2026, same-construct-same-conclusion-self-report-vs-performance-2026, semantic-variability-llm-conversation-assessment-2026, student-llm-use-ai-question-difficulty-data-science-2026, studentbench-ai-human-tutoring-gre-2026, synthetic-educational-data-structural-fidelity-2026, tassilova-ai-anxiety-scale-russian-2026, teacher-education-ai-literacy-sdt-2026, worden-foundationalassist-knowledge-tracing-dataset-2026, xiong-ai-educational-measurement-review-2026]
 ---
-
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
 > **교육 측정** — 학습과 그 구인을 정량화하고 타당화하는 심리측정 이론과 방법 — 은 이 지식 기반의 [[item-response-theory]], [[knowledge-tracing]], [[assessment-validity]] 페이지를 관통합니다. [[llm]] 시대는 측정으로 하여금 고전적 심리측정학과 새로운 AI 생성 응답 흐름을 조화시켜야 하게 만듭니다. 자동 채점, AI가 예측한 난이도, [[multimodal]] 흔적은 신뢰도와 타당도를 보존하기 위해 확립된 측정 원리에 맞춰 타당화되어야 합니다.
@@ -101,6 +100,8 @@ AI 리터러시는 이 지식 기반에서 가장 풍부한 검사 도구 보유
 
 자동화된 문항 선택은 검사 도구를 형태를 바꾸지 않으면서 단축할 수 있습니다. 병합된 두 물결 표본(N = 305, 342)에 대한 개미 군집 최적화는 각 차원에서 전체 척도와 r = 0.910–0.944로 상관하는 12문항 단축형을 만들어 냈으나, 차원당 두 문항은 더 좁은 내용 범위를 다룹니다([[genai-srl-l2-writing-scale-2026|Wang, Zhang, Zhang(2026)]]).
 - **AI 특화 구인을 위한 척도 타당화.** [[chang-ai-cognitive-offloading-scale-2026|Chang(2026)]]은 [[cognitive-offloading|인지적 오프로딩]]을 위한 절차를 따라갑니다. 26개 후보 문항을 세 기능(기억 5개, 보조 10개, 사고 5개)에 걸쳐 20개로 줄였고, N = 665의 연구 1은 추출 전에 KMO = 0.965, χ²(325) = 8904.89를 보고했습니다. N = 1,123의 연구 2는 2차 모형을 CFI = 0.951, TLI = 0.944, RMSEA = 0.047, SRMR = 0.036으로 적합했으며, CR 0.840–0.906, AVE 0.501–0.570, α = 0.944, 한 달 재검사 0.937(n = 99)이었습니다. 성별에 걸친 완전한 스칼라 불변성이 ΔCFI ≤ 0.001로 성립했습니다. 한계도 같은 설명에 속합니다. CVI, HTMT, 잠재 요인 상관이 보고되지 않아 판별 타당도와 내용 타당도는 입증된 것이 아니라 주장된 것입니다. 1차 3요인 모형은 또한 SRMR = 0.158을 기록했는데, 이는 1요인 모형의 0.051과 대비되며, 여러 문항은 행동이 아니라 의존에 대한 태도를 지칭합니다.
+
+기준 문제는 대부분의 AI 도구가 좌초하는 지점이며, 최근의 한 척도는 과제 기반 증거가 어떤 모습인지 보여 줍니다. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]]는 6개 연구와 성인 1,341명을 대상으로 13문항 척도를 개발했고, 고차 요인 아래 세 요인을 확인했으며, 성별에 걸친 불변성을 성립시켰고, 1주 재검사 계수 0.70과 2주 0.65를 보고했습니다. 본받을 만한 것은 기준 연구 부분입니다. 증거가 존재하거나, 깨졌거나, 무관하거나, 없도록 설계한 GPT-4o 팩트체크 과제에서 진위 정확성을 채점했고, 쓸 만한 증거가 없을 때 높은 점수가 더 나은 판단을 예측했습니다.
 
 ## 문제와 한계: 측정이 놓치거나 틀릴 수 있는 것
 

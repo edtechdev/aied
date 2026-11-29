@@ -9,9 +9,9 @@ ethics: [hallucination-risk, trust-calibration]
 research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
-updated: "2026-11-15T16:24:38-05:00"
+updated: "2026-11-28T22:05:00-05:00"
 translation_of: faqs/verify-ai-output
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
@@ -20,7 +20,6 @@ ai_assist:
     date: "2026-10-29"
     agent: hermes-agent
 ---
-
 *Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*
 
 Egy héttel a jegyek leadása előtt két beadandó olyan forrásokra hivatkozik, amelyek nem léteznek. Mindkét hallgató azt mondja, hogy ellenőrizte. Az egyik megnyitotta a hivatkozást. A másik elolvasta a bekezdést, és úgy döntött, hogy jól hangzik. Ön már megmondta ennek az osztálynak, hogy ellenőrizze, mit ad neki a [[conversational-ai|chatbot]], és a megmondás nem hozta létre a viselkedést.
@@ -120,6 +119,8 @@ Ne higgyen annak az érzésnek, hogy a próza jól olvasható. A kezdők, akiket
 **„A több figyelmeztetés helyrehozza azokat, akik nem tudnak különbséget tenni.”** A figyelmeztetések a kritériumot mozdítják. Az érzékenységet nem emelik, pedig az érzékenység választja el azt a hallgatót, aki észreveszi a hibát, attól, aki nem.
 
 **„Egy detektor alátámasztja a szabályzatot.”** A fenti bizonyítékok szerint egy detektor pontszáma megbukik azon a mércén, amelyet egy integritási ügy megkövetel, az ember kontra MI felosztás nem áll meg a MI-vel készült munkánál, és a rendszer elveszi Öntől azt a [[trust|bizalmat]], amelyre szükség van ahhoz, hogy a hallgatók egyáltalán bármit bevalljanak.
+
+A kért szokás mérhető, ami segít, amikor egy hallgató azt állítja, hogy óvatos. [[lau-critical-thinking-ai-use-scale-2026|Lau és mtsai. (2026)]] azt találták, hogy az MI használata közbeni kritikus gondolkodásban magasabb pontszámot elérő felnőttek gyakrabban és több útvonalon ellenőriztek, és pontosabban ítélték meg az állításokat egy chatbotos tényellenőrzési feladatban, a legszélesebb réssel ott, ahol az eszköz nem kínált felhasználható bizonyítékot. Amit az óvatosság az ő adataikban jelent, az az, amit valaki egy nem alátámasztott válasszal tesz, és nem az, amit az ellenőrzésről mond.
 
 ## Mi jön vissza Önre
 

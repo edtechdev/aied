@@ -9,9 +9,9 @@ ethics: [hallucination-risk, trust-calibration]
 research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-11-28T22:05:00-05:00"
 translation_of: faqs/verify-ai-output
-source_updated: "2026-11-21T02:02:25-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,6 @@ ai_assist:
     date: "2026-11-22"
     agent: hermes-agent
 ---
-
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
 
 È la settimana prima della consegna dei voti e due elaborati citano fonti che non esistono. Entrambi gli studenti dicono di aver controllato. Uno ha aperto il link. L'altro ha letto il paragrafo e ha deciso che suonava giusto. Hai già detto a questa classe di verificare quello che il [[conversational-ai|chatbot]] le dà, e dirlo non ha prodotto il comportamento.
@@ -129,6 +128,8 @@ Diffida della sensazione che la prosa scorra bene. Ai principianti che dovevano 
 **"Più avvertimenti sistemeranno gli studenti che non sanno distinguere."** Gli avvertimenti spostano il criterio. Non alzano la sensibilità, e la sensibilità è ciò che separa uno studente che riconosce il difetto da uno che non ci riesce.
 
 **"Un rilevatore sostiene la politica."** Sull'evidenza citata sopra, un punteggio di rilevamento non supera lo standard che un caso di integrità richiede, la divisione umano-contro-IA non regge per lavori fatti con l'IA, e il regime ti costa la [[trust|fiducia]] che ti serve perché gli studenti dichiarino qualcosa.
+
+L'abitudine richiesta è misurabile, il che aiuta quando uno studente sostiene di essere attento. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] hanno trovato che gli adulti con punteggi più alti nel pensiero critico nell'uso dell'IA verificavano più spesso e per più vie, e giudicavano le affermazioni in un compito di fact-checking con un chatbot con maggiore accuratezza, con il divario più ampio dove lo strumento non offriva evidenze utilizzabili. L'attenzione nei loro dati è ciò che qualcuno fa con una risposta non supportata, non ciò che dice di controllare.
 
 ## Che cosa ti tornerà indietro
 

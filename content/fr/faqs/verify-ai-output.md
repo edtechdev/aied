@@ -1,7 +1,7 @@
 ---
 title: "Comment apprendre aux étudiants à vérifier les productions de l'IA ?"
 created: "2026-09-22T19:10:56-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-28T22:05:00-05:00"
 weight: 65
 type: faq
 foundations: [academic-integrity, ai-literacy, cognitive-offloading, critical-thinking]
@@ -9,7 +9,7 @@ ethics: [hallucination-risk, trust-calibration]
 research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
-source_updated: "2026-11-21T02:02:25-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_of: faqs/verify-ai-output
 translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
 contributors: [editor]
@@ -32,7 +32,6 @@ ai_assist:
     agent: hermes-agent
 connected_faqs: [incorporating-ai-literacy, study-with-ai, reducing-over-reliance, asynchronous-online-courses-ai]
 ---
-
 *Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle.*
 
 C'est la semaine avant la remise des notes et deux copies citent des sources qui n'existent pas. Les deux étudiants affirment avoir vérifié. L'un a ouvert le lien. L'autre a lu le paragraphe et a décidé que cela sonnait juste. Vous avez déjà dit à cette classe de vérifier ce que le [[conversational-ai|chatbot]] lui donne, et le fait de le dire n'a pas produit le comportement.
@@ -134,6 +133,8 @@ Méfiez-vous du sentiment que la prose se lit bien. Des novices à qui l'on dema
 **« Davantage d'avertissements corrigeront les étudiants qui ne savent pas faire la différence. »** Les avertissements déplacent le critère. Ils n'augmentent pas la sensibilité, et c'est la sensibilité qui sépare l'étudiant capable de repérer le défaut de celui qui ne l'est pas.
 
 **« Un détecteur appuie la politique. »** Au vu des preuves ci-dessus, un score de détecteur échoue à la norme qu'exige un dossier d'intégrité, la séparation humain contre IA ne tient pas pour un travail fait avec l'IA, et le régime vous coûte la [[trust|confiance]] dont vous avez besoin pour que les étudiants déclarent quoi que ce soit.
+
+L'habitude qu'on exige est mesurable, ce qui aide quand un étudiant insiste sur le fait qu'il est prudent. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] constatent que les adultes mieux notés en pensée critique dans l'usage de l'IA vérifiaient plus souvent et par plus de voies, et jugeaient plus exactement les affirmations dans une tâche de vérification des faits avec un chatbot, l'écart le plus large apparaissant là où l'outil n'offrait aucune preuve exploitable. La prudence, dans leurs données, est ce qu'on fait d'une réponse non étayée, non ce qu'on dit de la vérification.
 
 ## Les objections que vous entendrez
 

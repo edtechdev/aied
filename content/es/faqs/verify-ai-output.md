@@ -1,7 +1,7 @@
 ---
 title: "¿Cómo enseño a los estudiantes a verificar los resultados de la IA?"
 created: "2026-09-22T18:29:06-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-11-28T22:05:00-05:00"
 connected_faqs: [incorporating-ai-literacy, study-with-ai, reducing-over-reliance, asynchronous-online-courses-ai]
 weight: 65
 type: faq
@@ -10,7 +10,7 @@ ethics: [hallucination-risk, trust-calibration]
 research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
-source_updated: "2026-11-21T02:02:25-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_of: faqs/verify-ai-output
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
@@ -28,7 +28,6 @@ ai_assist:
     date: "2026-09-22"
     agent: hermes-agent
 ---
-
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
 Es la semana antes de que se entreguen las calificaciones y dos trabajos citan fuentes que no existen. Ambos estudiantes dicen que las comprobaron. Uno abrió el enlace. El otro leyó el párrafo y decidió que sonaba bien. Usted ya le dijo a esta clase que verificara lo que le daba el [[conversational-ai|chatbot]], y decirlo no produjo la conducta.
@@ -130,6 +129,8 @@ Desconfíe de la sensación de que la prosa se lee bien. A los novatos a quienes
 **"Más advertencias arreglarán a los estudiantes que no saben distinguir."** Las advertencias mueven el criterio. No elevan la sensibilidad, y la sensibilidad es lo que separa a un estudiante que puede detectar el defecto de uno que no.
 
 **"Un detector respalda la política."** Con la evidencia anterior, la puntuación de un detector no cumple el estándar que exige un caso de integridad, la división humano frente a IA no se sostiene para trabajos hechos con IA, y el régimen le cuesta la [[trust|confianza]] que necesita para que los estudiantes revelen algo.
+
+El hábito que se pide es medible, lo que ayuda cuando un estudiante insiste en que es cuidadoso. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] encontraron que los adultos con puntuaciones más altas en pensamiento crítico en el uso de la IA verificaban con más frecuencia y por más vías, y juzgaban las afirmaciones de una tarea de comprobación de datos con un chatbot con mayor exactitud, con la brecha más amplia allí donde la herramienta no ofrecía evidencia utilizable. El cuidado, en sus datos, es lo que alguien hace con una respuesta sin respaldo, no lo que dice sobre comprobar.
 
 ## Lo que le van a responder
 

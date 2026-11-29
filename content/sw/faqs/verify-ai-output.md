@@ -10,7 +10,7 @@ research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 translation_of: faqs/verify-ai-output
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -22,9 +22,8 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
-updated: "2026-11-15T16:26:08-05:00"
+updated: "2026-11-28T22:05:00-05:00"
 ---
-
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
 
 Ni wiki moja kabla ya alama kutolewa, na uwasilishaji mbili unataja vyanzo ambavyo havipo. Wanafunzi wote wawili wanasema walikagua. Mmoja alifungua kiungo. Mwingine alisoma aya na kuamua inasikika sawa. Tayari umeliambia darasa hili lithibitishe kile [[conversational-ai|chatbot]] inachowapa, na kuwaambia hakukuzalisha tabia hiyo.
@@ -124,6 +123,8 @@ Usiamini hisia kwamba maandishi yanasomeka vizuri. Wageni walioombwa kueleza msi
 **"Maonyo zaidi yatawarekebisha wanafunzi wasioweza kutofautisha."** Maonyo huhamisha kigezo. Hayaongezi usikivu, na usikivu ndio unaotenganisha mwanafunzi anayeweza kuona kasoro na yule asiyeuweza.
 
 **"Kigunduzi kinaunga mkono sera."** Kwa ushahidi ulio juu, alama ya kigunduzi haifikii kiwango ambacho kesi ya uadilifu inahitaji, mgawanyo wa binadamu dhidi ya AI haushikilii kazi iliyofanywa pamoja na AI, na utaratibu huo unakugharimu [[trust|uaminifu]] unaouhitaji ili wanafunzi wafichue chochote.
+
+Tabia inayotakiwa inaweza kupimwa, jambo linalosaidia pale mwanafunzi anaposisitiza kuwa yeye ni mwangalifu. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] waligundua kwamba watu wazima waliopata alama za juu katika ufikiri mahususi katika matumizi ya AI walithibitisha mara nyingi zaidi na kwa njia nyingi zaidi, na wakahukumu madai katika kazi ya kuhakiki ukweli na chatbot kwa usahihi zaidi, pengo kubwa zaidi likiwa pale chombo hakikutoa ushahidi unaoweza kutumika. Uangalifu katika data yao ni kile mtu anachofanya na jibu lisilo na msingi, si kile anachosema kuhusu kukagua.
 
 ## Yatakayokujia
 

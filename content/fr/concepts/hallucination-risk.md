@@ -1,7 +1,7 @@
 ---
 title: "Risque d'hallucination"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-28T22:05:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [generative-ai, human-in-the-loop-ai, llm]
@@ -11,7 +11,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/hallucination-risk
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -28,9 +28,8 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [cognitive-offloading, human-in-the-loop-ai, ai-ed-evaluation, pedagogical-safety, knowledge-tracing, rag, academic-integrity, teacher-role, multimodal, generative-ai, llm, productive-failure]
-connected_articles: [authentic-assessments-generative-ai-pilot-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026]
+connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-critical-ai-literacies-media-literacy-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, lau-critical-thinking-ai-use-scale-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026]
 ---
-
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
 
 > **Risque d'hallucination** — le danger que des systèmes d'IA produisent, dans des contextes éducatifs, des contenus plausibles mais factuellement incorrects ou fabriqués, là où de telles erreurs peuvent tromper les [[learners|apprenants]], éroder la [[trust|confiance]] et produire des évaluations invalides. L'hallucination est particulièrement lourde de conséquences en éducation parce que les étudiants peuvent manquer des connaissances disciplinaires nécessaires pour détecter les erreurs de l'IA, et que les enseignants peuvent s'appuyer sur des diagnostics ou des rétroactions générés par l'IA qui semblent faire autorité mais sont infondés.
@@ -75,6 +74,8 @@ Les **approches d'atténuation** incluent les conceptions d'[[human-in-the-loop-
 **Les indices de crédibilité peuvent au contraire amplifier la déférence.** Le mouvement inverse apparaît lorsqu'une production peu fiable est habillée : ajouter des citations et des signaux de crédibilité à l'interface de débat ARMADA a fait grimper de 112% la proportion de participants abandonnant un jugement initial correct pour une position incorrecte de l'IA (31.8% contre 15.0%), et une vérification manuelle a trouvé que certains cas cités étaient attribués à des références hors sujet ou fictives ([[tuo-armada-multi-agent-debate-overreliance-2026|Tuo et al., 2026]]).
 
 Un mode de défaillance distinct est le problème mal posé. Dans [[bauyrzhan-genai-inorganic-chemistry-verification-2026|un benchmark exploratoire de trois chatbots sur 42 problèmes de chimie inorganique]], chaque chatbot a répondu avec assurance à des énoncés défectueux, sans signaler le défaut, demander des précisions ni refuser, et les marqueurs d'incertitude n'atteignaient jamais la conclusion. La défaillance n'est pas une mauvaise réponse mais une prémisse fausse acceptée en silence.
+
+Détecter est une chose ; la disposition à regarder en est une autre. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] constatent que les adultes mieux notés sur une mesure de pensée critique dans l'usage de l'IA jugeaient la véracité plus exactement dans une tâche de vérification des faits avec GPT-4o, et l'avantage s'élargissait quand le chatbot n'offrait aucune preuve exploitable — la condition où une affirmation hallucinée est la plus difficile à repérer. C'est la facette de vérification, et non la motivation générale ou la réflexion, qui portait l'effet, ce qui situe la résistance aux hallucinations dans une habitude de vérification plutôt que dans les attitudes envers l'IA.
 
 ## Idées fausses courantes
 

@@ -1,7 +1,7 @@
 ---
 title: Risco de alucinação
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-28T22:05:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [generative-ai, human-in-the-loop-ai, llm]
@@ -11,7 +11,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/hallucination-risk
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -28,9 +28,8 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [cognitive-offloading, human-in-the-loop-ai, ai-ed-evaluation, pedagogical-safety, knowledge-tracing, rag, academic-integrity, teacher-role, multimodal, generative-ai, llm, productive-failure]
-connected_articles: [authentic-assessments-generative-ai-pilot-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026]
+connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-critical-ai-literacies-media-literacy-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, lau-critical-thinking-ai-use-scale-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026]
 ---
-
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
 
 > **Risco de alucinação** — o perigo de que sistemas de IA gerem conteúdo plausível, mas factualmente incorreto ou fabricado em contextos educacionais, onde tais erros podem enganar [[learners|quem aprende]], minar a [[trust|confiança]] e produzir avaliações inválidas. A alucinação é particularmente consequente na educação porque os estudantes podem não ter o conhecimento de domínio para detectar erros da IA, e os professores podem depender de diagnósticos ou feedback gerados por IA que parecem autoritativos, mas são infundados.
@@ -75,6 +74,8 @@ As **abordagens de mitigação** incluem desenhos de [[human-in-the-loop-ai|huma
 **Sinais de credibilidade podem amplificar a deferência.** O movimento oposto aparece quando uma saída não confiável é embelezada: acrescentar citações e sinais de credibilidade à interface de debate ARMADA elevou a fração de participantes que trocavam um julgamento inicial correto por uma posição incorreta da IA em 112% (31,8% vs. 15,0%), e a verificação manual encontrou alguns casos citados atribuídos a referências irrelevantes ou fictícias ([[tuo-armada-multi-agent-debate-overreliance-2026|Tuo et al., 2026]]).
 
 Um modo de falha distinto é o problema mal-posto. Em [[bauyrzhan-genai-inorganic-chemistry-verification-2026|um benchmark exploratório de três chatbots em 42 problemas de química inorgânica]], todos os chatbots responderam com confiança a afirmações defeituosas, sem sinalizar o defeito, pedir esclarecimento ou recusar, e os marcadores de incerteza nunca chegaram à conclusão. A falha não é uma resposta errada, mas uma premissa falsa aceita em silêncio.
+
+Detectar é uma coisa; a disposição de olhar é outra. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] descobriram que adultos com pontuações mais altas em uma medida de pensamento crítico no uso de IA julgaram a veracidade com mais acurácia em uma tarefa de verificação de fatos com GPT-4o, e a vantagem se ampliou quando o chatbot não oferecia evidência funcional — a condição em que uma afirmação alucinada é mais difícil de flagrar. A faceta de verificação, e não a motivação geral ou a reflexão, sustentou o efeito, o que situa a resiliência a alucinações em um hábito de checagem, e não em atitudes em relação à IA.
 
 ## Ideias equivocadas comuns
 

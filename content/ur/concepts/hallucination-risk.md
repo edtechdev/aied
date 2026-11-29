@@ -9,9 +9,9 @@ connected_faqs: [verify-ai-output]
 page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
-updated: "2026-11-24T20:00:00-05:00"
+updated: "2026-11-28T22:05:00-05:00"
 translation_of: "concepts/hallucination-risk"
-source_updated: "2026-11-24T10:45:00-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
@@ -20,9 +20,8 @@ ai_assist:
     date: "2026-11-24"
     agent: hermes-agent
 connected_concepts: [cognitive-offloading, human-in-the-loop-ai, ai-ed-evaluation, pedagogical-safety, knowledge-tracing, rag, academic-integrity, teacher-role, multimodal, generative-ai, llm, productive-failure]
-connected_articles: [authentic-assessments-generative-ai-pilot-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026, ayres-critical-ai-literacies-media-literacy-2026]
+connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-critical-ai-literacies-media-literacy-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, lau-critical-thinking-ai-use-scale-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026]
 ---
-
 *انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔*
 
 > **ہیلوسینیشن کا خطرہ** — یہ خطرہ کہ AI نظام تعلیمی سیاق و سباق میں قابلِ یقین مگر حقیقتاً غلط یا من گھڑت مواد پیدا کریں، جہاں ایسی غلطیاں [[learners|سیکھنے والوں]] کو گمراہ کر سکتی ہیں، [[trust|اعتماد]] کو نقصان پہنچا سکتی ہیں اور بے بنیاد جانچ پیدا کر سکتی ہیں۔ تعلیم میں ہیلوسینیشن خاص طور پر سنگین ہے کیونکہ طلبہ کے پاس AI کی غلطیاں پکڑنے کا شعبہ جاتی علم کم ہو سکتا ہے، اور اساتذہ AI کے تیار کردہ ایسے تشخیصی نتائج یا فیڈبیک پر بھروسا کر سکتے ہیں جو مستند معلوم ہوتے ہیں مگر بے بنیاد ہیں۔
@@ -69,6 +68,8 @@ connected_articles: [authentic-assessments-generative-ai-pilot-2026, bauyrzhan-g
 ایک الگ ناکامی کی صورت نامعلوم طرز کا مسئلہ ہے۔ [[bauyrzhan-genai-inorganic-chemistry-verification-2026|تین چیٹ بوٹس پر 42 غیر نامیاتی کیمیائی مسائل پر ایک اخباری بینچ مارک]] میں ہر چیٹ بوٹ نے بھرپور غلط عبارتوں کو پراعتماد انداز میں جواب دیا، نہ نقص کی نشاندہی کی، نہ وضاحت مانگی، نہ انکار کیا، اور شک کے اشارے کبھی نتیجے تک نہیں پہنچے۔ ناکامی غلط جواب نہیں بلکہ خاموشی سے قبول کیا گیا بے بنیاد مفروضہ ہے۔
 
 **علمی لاپروائی ایک الگ ناکامی کی صورت ہے۔** [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] شعاں پیداوار کو ثبوتی پابندی سے بے چین کہتے ہیں، اور اُس کی علمی لیٹریسی اس فاصلے کو نشانہ بناتی ہے جو پراعتماد، سچ جیسے لگنے والے نظام اور غیر موجود بنیاد کے درمیان ہے۔
+
+پکڑنا ایک بات ہے؛ دیکھنے کا رجحان دوسری۔ [[lau-critical-thinking-ai-use-scale-2026|Lau وغیرہ (2026)]] نے پایا کہ AI کے استعمال میں تنقیدی سوچ کے پیمانے پر زیادہ اسکور کرنے والے بالغوں نے GPT-4o فیکٹ چیکنگ ٹاسک پر سچائی کا زیادہ درست فیصلہ کیا، اور یہ برتری اُس وقت وسیع ہوئی جب چیٹ بوٹ نے کوئی کارآمد شہادت پیش نہیں کی — یعنی وہ حالت جس میں گھڑا ہوا دعویٰ پکڑنا سب سے مشکل ہوتا ہے۔ اثر تصدیق کی جہت نے پیدا کیا، نہ کہ عمومی تحریک یا غور نے، جو گھڑی ہوئی باتوں کے خلاف مزاحمت کو AI کے بارے میں رویوں کے بجائے تصدیق کرنے کی عادت میں رکھتا ہے۔
 
 ## عام غلط فہمیاں
 

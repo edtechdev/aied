@@ -9,9 +9,9 @@ ethics: [hallucination-risk, trust-calibration]
 research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
-updated: "2026-11-15T16:01:30-05:00"
+updated: "2026-11-28T22:05:00-05:00"
 translation_of: faqs/verify-ai-output
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
@@ -20,7 +20,6 @@ ai_assist:
     date: "2026-10-29"
     agent: hermes-agent
 ---
-
 *Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*
 
 Det er ugen før karaktererne skal gives, og to besvarelser citerer kilder, der ikke findes. Begge studerende siger, at de tjekkede. Den ene åbnede linket. Den anden læste afsnittet og syntes, det lød rigtigt. Du har allerede fortalt klassen, at de skal verificere det, [[conversational-ai|chatrobotten]] giver dem, og det at fortælle det frembragte ikke adfærden.
@@ -120,6 +119,8 @@ Mislyd følelsen af, at prosaen læser godt. Novicer, der blev bedt om at forkla
 **»Flere advarsler vil rette de studerende, der ikke kan se forskel.«** Advarsler flytter kriteriet. De hæver ikke sensitiviteten, og sensitiviteten er det, der adskiller en studerende, der kan se fejlen, fra en, der ikke kan.
 
 **»En detektor bakker politikken op.«** På evidensen ovenfor fejler en detektorscore den standard, en [[academic-integrity|integritetssag]] kræver, opdelingen menneske mod AI holder ikke for arbejde lavet med AI, og regimet koster dig den [[trust|tillid]], du har brug for, for at studerende vil oplyse noget som helst.
+
+Den vane, der efterspørges, er målbar, og det hjælper, når en studerende insisterer på, at de er omhyggelige. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] fandt, at voksne, der scorede højere på kritisk tænkning i AI-brug, verificerede oftere og ad flere veje og vurderede påstande i en faktatjekopgave med en chatbot mere præcist, med den største forskel dér, hvor værktøjet ikke tilbød brugbar evidens. Omhyggelighed er i deres data, hvad nogen gør ved et uunderbygget svar, ikke hvad de siger om at tjekke.
 
 ## Hvad du vil få tilbage
 

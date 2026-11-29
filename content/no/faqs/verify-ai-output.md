@@ -9,9 +9,9 @@ ethics: [hallucination-risk, trust-calibration]
 research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
-updated: "2026-11-15T16:28:17-05:00"
+updated: "2026-11-28T22:05:00-05:00"
 translation_of: faqs/verify-ai-output
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
 ai_assist:
@@ -20,7 +20,6 @@ ai_assist:
     date: "2026-10-29"
     agent: hermes-agent
 ---
-
 *Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare.*
 
 Det er uken før karakterene skal settes, og to besvarelser viser til kilder som ikke finnes. Begge studentene sier de sjekket. Én åpnet lenken. Den andre leste avsnittet og syntes det hørtes riktig ut. Du har allerede fortalt dette kullet at de må verifisere det [[conversational-ai|chatboten]] gir dem, og det å si det produserte ikke atferden.
@@ -120,6 +119,8 @@ Mistro følelsen av at prosaen leser godt. Nybegynnere som ble bedt om å forkla
 **«Flere advarsler vil fikse studentene som ikke kan se forskjell.»** Advarsler flytter kriteriet. De hever ikke sensitiviteten, og sensitivitet er det som skiller en student som kan oppdage feilen, fra en som ikke kan.
 
 **«En detektor støtter opp under policyen.»** Etter belegget over feiler en detektorskår det kravet en integritetssak stiller, delingen menneske mot AI holder ikke for arbeid laget med AI, og regimet koster deg den [[trust|tilliten]] du trenger for at studenter skal oppgi noe som helst.
+
+Vanen det spørres etter, er målbar, noe som hjelper når en student insisterer på å være nøye. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] fant at voksne som skåret høyere på kritisk tenkning i AI-bruk, verifiserte oftere og via flere ruter, og vurderte påstander i en faktasjekkoppgave med chatbot mer nøyaktig, med den største forskjellen der verktøyet ikke bød på brukbart belegg. Nøyaktighet er i deres data hva noen gjør med et ubegrunnet svar, ikke hva de sier om å kontrollere.
 
 ## Hva som kommer tilbake på deg
 

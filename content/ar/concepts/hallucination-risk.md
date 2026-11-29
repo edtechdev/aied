@@ -10,7 +10,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/hallucination-risk
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -26,11 +26,10 @@ ai_assist:
     role: translation
     date: "2026-11-22"
     agent: hermes-agent
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-28T22:05:00-05:00"
 connected_concepts: [cognitive-offloading, human-in-the-loop-ai, ai-ed-evaluation, pedagogical-safety, knowledge-tracing, rag, academic-integrity, teacher-role, multimodal, generative-ai, llm, productive-failure]
-connected_articles: [authentic-assessments-generative-ai-pilot-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026]
+connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-critical-ai-literacies-media-literacy-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, lau-critical-thinking-ai-use-scale-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026]
 ---
-
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
 
 > **خطر الهلوسة** — الخطر المتمثّل في أن تُنتج أنظمة الذكاء الاصطناعي محتوى معقول الظهور لكنه غير صحيح واقعيًا أو موضوعةً في سياقات تعليمية، حيث تستطيع مثل هذه الأخطاء أن تُضلّ [[learners|المتعلّمين]]، وتُضعف [[trust|الثقة]]، وتُنتج تقييماتٍ غير صادقة. والهلوسة ذات تتبّعٍ خاص في التعليم لأن الطلاب قد يفتقرون إلى معرفة المجال لكشف أخطاء الذكاء الاصطناعي، وقد يعتمد المعلّمون على تشخيصات أو تغذية راجعة مولَّدة بالذكاء الاصطناعي تبدو ذات سلطة وهي بلا أساس.
@@ -75,6 +74,8 @@ connected_articles: [authentic-assessments-generative-ai-pilot-2026, bauyrzhan-g
 **إشارات المصداقية قد تضخّم الخضوع بدلًا من ذلك.** يظهر الاتجاه المعاكس عندما يُزَيَّن مخرَج غير موثوق: فإضافة الاستشهادات وإشارات المصداقية إلى واجهة نقاش ARMADA رفعت نسبة المشاركين الذين تحوّلوا عن حكم أوّلي صحيح إلى موقف ذكاء اصطناعي خاطئ بنسبة 112% (31.8% مقابل 15.0%)، ووجد الفحص اليدوي بعض الحالات المستشهَد بها منسوبةً خطأً إلى مراجع غير ذات صلة أو ملفّقة ([[tuo-armada-multi-agent-debate-overreliance-2026|Tuo et al., 2026]]).
 
 وثمة نمط فشل مختلف هو المسألة غير المطروحة طرحاً سليماً. في [[bauyrzhan-genai-inorganic-chemistry-verification-2026|معيار استكشافي لثلاثة روبوتات محادثة على 42 مسألة كيمياء غير عضوية]]، أجاب كلُّ روبوت بثقة عن عبارات معيبة دون أن يُشير إلى العيب ولا أن يطلب توضيحًا ولا أن يرفض، ولم تبلغ علامات عدم اليقين الخلاصة أبدًا. والفشل هنا ليس جوابًا خاطئًا بل مقدّمة كاذبة تُقبل بصمت.
+
+الكشف شيء، والنزعة إلى البحث شيء آخر. فقد وجد [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] أن البالغين الحاصلين على درجات أعلى في مقياس للتفكير النقدي في استخدام الذكاء الاصطناعي حكموا على صحة الادعاءات بدقة أكبر في مهمة تحقق من الوقائع بـGPT-4o، واتسعت الميزة حين لم يقدّم روبوت المحادثة أي دليل عامل — وهي الحالة التي يصعب فيها كشف ادعاء مُهلوس. ووجه التحقق، لا الدافعية العامة ولا التأمل، هو ما حرّك الأثر، ما يضع مرونة التصدي للهلوسة في عادة فحص لا في المواقف تجاه الذكاء الاصطناعي.
 
 ## المفاهيم الخاطئة الشائعة
 

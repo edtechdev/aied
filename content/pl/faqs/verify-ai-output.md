@@ -9,9 +9,9 @@ ethics: [hallucination-risk, trust-calibration]
 research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
-updated: "2026-11-15T15:49:44-05:00"
+updated: "2026-11-28T22:05:00-05:00"
 translation_of: faqs/verify-ai-output
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -20,7 +20,6 @@ ai_assist:
     date: "2026-10-29"
     agent: hermes-agent
 ---
-
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
 
 Jest tydzień przed wystawieniem ocen i dwie prace cytują źródła, które nie istnieją. Obaj studenci twierdzą, że sprawdzili. Jeden otworzył link. Drugi przeczytał akapit i uznał, że brzmi prawidłowo. Grupa została już poinformowana, że trzeba weryfikować to, co daje [[conversational-ai|chatbot]], i samo poinformowanie nie wytworzyło zachowania.
@@ -120,6 +119,8 @@ Warto nie ufać poczuciu, że proza czyta się dobrze. Nowicjusze proszeni o wyj
 **„Więcej ostrzeżeń naprawi studentów, którzy nie potrafią odróżnić”.** Ostrzeżenia przesuwają kryterium. Nie podnoszą czułości, a czułość jest tym, co odróżnia studenta, który potrafi dostrzec wadę, od tego, który nie potrafi.
 
 **„Detektor wspiera politykę”.** Wobec powyższych dowodów wynik detektora nie spełnia standardu wymaganego w sprawie o rzetelność, podział człowiek kontra SI nie utrzymuje się dla prac tworzonych z SI, a reżim kosztuje [[trust|zaufanie]] potrzebne do tego, by studenci cokolwiek ujawniali.
+
+Poszukiwany nawyk jest mierzalny, co pomaga, gdy student upiera się, że jest ostrożny. [[lau-critical-thinking-ai-use-scale-2026|Lau i in. (2026)]] stwierdzili, że dorośli z wyższym wynikiem myślenia krytycznego w korzystaniu z SI weryfikowali częściej i na więcej sposobów oraz trafniej oceniali twierdzenia w zadaniu sprawdzania faktów z chatbotem, a najszersza różnica wystąpiła tam, gdzie narzędzie nie oferowało użytecznych dowodów. Ostrożność w ich danych to to, co ktoś robi z niepopartą odpowiedzią, a nie to, co mówi o sprawdzaniu.
 
 ## Co się na Tobie odbije
 

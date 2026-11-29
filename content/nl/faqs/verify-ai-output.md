@@ -9,9 +9,9 @@ ethics: [hallucination-risk, trust-calibration]
 research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
-updated: "2026-11-15T15:46:36-05:00"
+updated: "2026-11-28T22:05:00-05:00"
 translation_of: faqs/verify-ai-output
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -20,7 +20,6 @@ ai_assist:
     date: "2026-10-29"
     agent: hermes-agent
 ---
-
 *Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker.*
 
 Het is de week voordat de cijfers binnen moeten zijn en twee inzendingen citeren bronnen die niet bestaan. Beide studenten zeggen dat ze het hebben gecontroleerd. De een opende de link. De ander las de alinea en vond dat die klopte. U hebt deze klas al verteld dat ze moeten verifiëren wat de [[conversational-ai|chatbot]] geeft, en dat vertellen heeft het gedrag niet opgeleverd.
@@ -120,6 +119,8 @@ Wantrouw het gevoel dat het proza goed leest. Beginners die LLM-gegenereerde cod
 **‘Meer waarschuwingen lossen de studenten op die het niet kunnen zien.’** Waarschuwingen verschuiven het criterium. Ze verhogen de gevoeligheid niet, en gevoeligheid is wat een student die de fout ziet scheidt van een die dat niet kan.
 
 **‘Een detector ondersteunt het beleid.’** Op het bewijs hierboven haalt een detectorscore de standaard niet die een integriteitszaak vereist, houdt de tweedeling mens tegen AI geen stand voor werk dat met AI is gemaakt, en kost het regime u het [[trust|vertrouwen]] dat u nodig hebt om studenten überhaupt iets te laten melden.
+
+De gewoonte waarom gevraagd wordt is meetbaar, wat helpt wanneer een student volhoudt dat hij zorgvuldig is. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] vonden dat volwassenen die hoger scoorden op kritisch denken in AI-gebruik vaker en via meer routes verifieerden, en beweringen in een factchecktaak met een chatbot nauwkeuriger beoordeelden, met de grootste kloof waar de tool geen bruikbaar bewijs bood. Zorgvuldigheid is in hun data wat iemand doet met een ongesteund antwoord, niet wat iemand zegt over controleren.
 
 ## Wat er op u afkomt
 

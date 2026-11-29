@@ -2,7 +2,7 @@
 connected_resources: [pressing-prompts, student-guide-to-ai]
 title: "आलोचनात्मक सोच"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-28T22:05:00-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, cognitive-offloading]
 pedagogy: [scaffolding, socratic-method]
@@ -11,7 +11,7 @@ connected_faqs: [verify-ai-output]
 level: [higher ed]
 confidence: medium
 translation_of: concepts/critical-thinking
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
@@ -24,9 +24,8 @@ ai_assist:
     date: "2026-11-20"
     agent: hermes-agent
 connected_concepts: [metacognition, cognitive-offloading, ai-literacy, generative-ai, higher-ed, problem-based-learning, intelligent-tutoring, educational-development, teacher-role, student-experience, chemistry-education, biology-education, cognitive-surrender, reflection]
-connected_articles: [ai-overreliance-complex-adaptive-system-2026, akgun-toker-genai-critical-thinking-transactive-memory-2026, avraamidou-ai-colonization-science-education, caeai-ai-companions-learning-over-performance-2026, cetin-ai-comparative-reflection-modelling-2026, chen-chatgpt-assisted-teacher-feedback-critical-thinking-2026, cognitive-commons-ai-expertise-regeneration, critical-thinking-paradox-genai-learning-2026, daoism-ai-education-philosophy-2026, davor-ai-supported-learning-higher-order-outcomes-2026, genai-dependence-research-creativity-2026, genai-support-threaten-learning-k20-expert-consensus-2026, genai-use-critical-thinking-moderation-2026, illmann-gen-cor-log-data-indicators-2026, kenzhebayeva-ai-role-rotation-pedagogical-model-2026, lara-nieto-critical-thinking-ai-scale-2026, layer-sensitive-cognitive-offloading-writing-2026, lftutor-logical-fallacy-education-2026, li-mroziak-reorienting-critical-ai-literacy, lu-ai-multimodal-writing-critical-thinking-2026, luo-ibl-patterns-llm-bloom-2026, melanou-genai-learning-dynamics-longitudinal-2026, motivational-gain-trumping-cognitive-offloading-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, pearls-epistemic-verification-2026, pedagogy-ai-mistakes, probing-ai-generated-physics-solutions-2026, ren-metacognitive-awareness-genai-reliance-2026, shaw-nave-cognitive-surrender-2026, shojaei-genai-dependence-critical-thinking-employability-2026, student-reception-genai-analogies-computing-2026, vega-baudrit-genai-university-chemistry-education-review-2026, zapata-hernandez-genai-cognitive-infrastructure-review-2026, zhao-genai-higher-order-thinking-meta-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning]
+connected_articles: [abao-genai-critical-thinking-stem-review-2026, ai-overreliance-complex-adaptive-system-2026, akgun-toker-genai-critical-thinking-transactive-memory-2026, avraamidou-ai-colonization-science-education, ayres-critical-ai-literacies-media-literacy-2026, caeai-ai-companions-learning-over-performance-2026, cetin-ai-comparative-reflection-modelling-2026, chen-chatgpt-assisted-teacher-feedback-critical-thinking-2026, cognitive-commons-ai-expertise-regeneration, critical-thinking-paradox-genai-learning-2026, daoism-ai-education-philosophy-2026, davor-ai-supported-learning-higher-order-outcomes-2026, genai-dependence-research-creativity-2026, genai-support-threaten-learning-k20-expert-consensus-2026, genai-use-critical-thinking-moderation-2026, illmann-gen-cor-log-data-indicators-2026, joung-math-error-genai-literacy-2026, kenzhebayeva-ai-role-rotation-pedagogical-model-2026, lara-nieto-critical-thinking-ai-scale-2026, lau-critical-thinking-ai-use-scale-2026, layer-sensitive-cognitive-offloading-writing-2026, lftutor-logical-fallacy-education-2026, li-mroziak-reorienting-critical-ai-literacy, lu-ai-multimodal-writing-critical-thinking-2026, luo-ibl-patterns-llm-bloom-2026, melanou-genai-learning-dynamics-longitudinal-2026, motivational-gain-trumping-cognitive-offloading-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, pearls-epistemic-verification-2026, pedagogy-ai-mistakes, probing-ai-generated-physics-solutions-2026, ren-metacognitive-awareness-genai-reliance-2026, shaw-nave-cognitive-surrender-2026, shojaei-genai-dependence-critical-thinking-employability-2026, student-reception-genai-analogies-computing-2026, vega-baudrit-genai-university-chemistry-education-review-2026, zapata-hernandez-genai-cognitive-infrastructure-review-2026, zhao-genai-higher-order-thinking-meta-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning]
 ---
-
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
 
 > **आलोचनात्मक सोच** — जानकारी का विश्लेषण, मूल्यांकन और संश्लेषण करने की क्षमता — एक ऐसा कौशल भी है जिसके विकास में AI उपकरण मदद कर सकते हैं, और एक ऐसी दक्षता भी जिसका छात्रों को AI का उपयोग करते समय पालन करना चाहिए। [[ai-education|शिक्षा में AI]] [[research-methods-aied|शोध]] में, आलोचनात्मक सोच दो परस्पर संबद्ध रूपों में दिखाई देती है: एक अधिगम उद्देश्य के रूप में ([[teacher-role|शिक्षण]] छात्रों को आलोचनात्मक रूप से सोचना सिखाना) और AI पर अनालोचनात्मक निर्भरता के विरुद्ध एक सुरक्षा-कवच के रूप में।
@@ -88,6 +87,8 @@ GenAI उपयोग और स्व-रिपोर्ट की गई आ�
 - **ऑनलाइन तर्क को खोज-व्यवहार से मापा जा सकता है, और वह दो में बँटता है।** खुले वेब पर खोज करते हुए विश्लेषण-योग्य लॉग वाले 459 प्रथम-वर्ष छात्रों में, [[illmann-gen-cor-log-data-indicators-2026|Illmann et al. (2026)]] ने पाया कि प्रश्न-निरूपण और परिणाम-पृष्ठ निरीक्षण अलग-अलग, असहसंबद्ध कारक बनाते हैं, इसलिए एकल अधिग्रहण स्कोर रचना का गलत प्रतिनिधित्व करता है।
 
 [[lara-nieto-critical-thinking-ai-scale-2026|लारा निएतो-मार्केज़ सहित (2026)]] ने AI के साथ आलोचनात्मक सोच का पहला उद्देश्य-निर्मित माप प्रदान किया और पाया कि इसके तीन प्रस्तावित डोमेन अलग करने के लिए बहुत अधिक अधिव्यापी थे: लेटेंट सहसंबंध बहुत अधिक थे, औसत निष्कर्षित वैरिएंस सहसंबंधों के वर्ग से नीचे रहा, और विभेदक-वैधता का मानदंड किसी भी कारक के लिए पूरा नहीं हुआ। कुल स्कोर भरोसेमंद है, लेकिन आयाम अभी भी अनुबंधित हैं।
+
+मापन की समस्या अब सामान्य-प्रयोजन परीक्षणों के बजाय सीधे निशाने पर ली जा रही है। [[lau-critical-thinking-ai-use-scale-2026|लाउ सहित (2026)]] ने छह अध्ययनों और 1,341 वयस्कों में AI उपयोग में आलोचनात्मक सोच का 13 मदों वाला माप बनाया, जिसमें एक उच्चतर-क्रम कारक के अंतर्गत तीन आयाम हैं — सत्यापन, AI को समझने की प्रेरणा और ज़िम्मेदार AI पर चिंतन। इसका मानदंड-साक्ष्य इस साहित्य में दुर्लभ है: स्कोर ने चैटबॉट तथ्य-जाँच कार्य पर सटीकता का पूर्वानुमान लगाया, और बढ़त तब बढ़ी जब उपकरण ने कोई उपयोगी साक्ष्य नहीं दिया। व्यवहारिक प्रभाव सत्यापन से आया, और माप आलोचनात्मक सोच की प्रवृत्ति से AI के प्रति सकारात्मक दृष्टिकोण की तुलना में कहीं अधिक मज़बूती से जुड़ा था।
 
 ## अन्य अवधारणाओं से संबंध
 

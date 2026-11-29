@@ -17,16 +17,15 @@ ai_assist:
     role: translation
     date: '2026-10-11'
     agent: hermes-agent
-updated: "2026-11-24T02:05:00-05:00"
-source_updated: "2026-11-19T09:45:00-05:00"
+updated: "2026-11-28T22:05:00-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_of: concepts/trust-calibration
 translation_note: 英語ページの自動翻訳です。母語話者による確認はまだ行われていません。
 contributors:
 - editor
 connected_concepts: [automation-bias, explainable-ai, ai-literacy, cognitive-offloading, hallucination-risk, metacognition, self-regulated-learning, human-ai-collaboration, misconceptions, reducing-ai-misuse, pedagogical-safety, self-report-measures, ai-misuse-learning-harm, cognitive-surrender]
-connected_articles: [shi-human-ai-complementarity-safety-2026, children-verification-ai-suggestions-game-2026, student-perspectives-ai-writing-grading-2026, tuo-armada-multi-agent-debate-overreliance-2026, du-yuan-epistemic-dependence-2026, icet-ml-education-trust-2026, pearls-epistemic-verification-2026, fouad-bentley-trust-utility-gap-physics-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, agentic-literacy-debt, trust-reliance-ai-education-2026, calibrating-trustworthiness-llm-education-2026, llm-fallacy-misattribution, ai-partner-science-epistemic-vigilance, ai-advice-suppresses-ikt-suspension-2026, ai-overreliance-complex-adaptive-system-2026, xai-teachers-trust-edtech-recommendations-2026, student-reception-genai-analogies-computing-2026, trust-calibration-chatbots-design-problem-2026, humble-prompt-injection-ai-grading-red-team-2026, li-explainable-trustworthy-llm-teacher-assessment-2025, gpt4-handwritten-math-exam-grading-2026, bounded-reliance-ai-writing-feedback-2026, abramson-trust-interaction-design-ai-enabled-systems-review-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, ren-metacognitive-awareness-genai-reliance-2026, trust-calibration-genai-collaborative-regulation-2026, hu-psychological-predictors-continued-chatgpt-use-2026, kenzhebayeva-ai-role-rotation-pedagogical-model-2026, student-llm-use-ai-question-difficulty-data-science-2026, nazaretsky-trust-instrument-ai-edtech-2025, children-design-trustworthy-ai-chatbots-2026, yang-ai-advice-agreement-trust-self-efficacy-pe-2026, kim-overtrust-ai-literacy-2026, trust-ai-assistants-consistently-wrong-2026, bego-course-guided-chatgpt-trust-attitudes-2026, jacobs-young-learners-multimodal-genai-scratch-2026]
+connected_articles: [abramson-trust-interaction-design-ai-enabled-systems-review-2026, agentic-literacy-debt, ai-advice-suppresses-ikt-suspension-2026, ai-overreliance-complex-adaptive-system-2026, ai-partner-science-epistemic-vigilance, bego-course-guided-chatgpt-trust-attitudes-2026, bounded-reliance-ai-writing-feedback-2026, calibrating-trustworthiness-llm-education-2026, children-design-trustworthy-ai-chatbots-2026, children-verification-ai-suggestions-game-2026, du-yuan-epistemic-dependence-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, fouad-bentley-trust-utility-gap-physics-2026, gpt4-handwritten-math-exam-grading-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, hu-psychological-predictors-continued-chatgpt-use-2026, humble-prompt-injection-ai-grading-red-team-2026, icet-ml-education-trust-2026, jacobs-young-learners-multimodal-genai-scratch-2026, kenzhebayeva-ai-role-rotation-pedagogical-model-2026, kim-overtrust-ai-literacy-2026, lau-critical-thinking-ai-use-scale-2026, li-explainable-trustworthy-llm-teacher-assessment-2025, llm-fallacy-misattribution, nazaretsky-trust-instrument-ai-edtech-2025, pearls-epistemic-verification-2026, ren-metacognitive-awareness-genai-reliance-2026, shi-human-ai-complementarity-safety-2026, student-llm-use-ai-question-difficulty-data-science-2026, student-perspectives-ai-writing-grading-2026, student-reception-genai-analogies-computing-2026, trust-ai-assistants-consistently-wrong-2026, trust-calibration-chatbots-design-problem-2026, trust-calibration-genai-collaborative-regulation-2026, trust-reliance-ai-education-2026, tuo-armada-multi-agent-debate-overreliance-2026, xai-teachers-trust-edtech-recommendations-2026, xia-curiosity-ai-trust-dependence-2026, yang-ai-advice-agreement-trust-self-efficacy-pe-2026]
 ---
-
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
 > **信頼の較正（Trust Calibration）** — 与えられた文脈においてAIシステムへの自分の確信をその実際の信頼性に合わせ、その出力をいつ信頼し、いつ疑問を持つべきかを知るメタ認知的な能力です。信頼の較正は[[cognitive-offloading|過度な依存]]への直接の解毒剤です。信頼をAIの自信に満ちた流暢さではなく証拠に一致させる技です。
@@ -124,6 +123,8 @@ AI が採点や認定に触れると、出所は一級の要件として扱わ�
 - **表面的なアイデンティティの手がかりは能力から独立して信頼を動かす。** 2つの実験を通じて（N = 396）、学習者は白人[[ai-avatars-and-synthetic-instructors|アバター]]を——そしてSTEMではアジア人男性のアバターを——より信頼でき有能だと評価し、年配の黒人女性のアバターをすべての尺度で不利に扱い、人種的な内集団の導きをより容易に採用しました（[[face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning|Anthis & Kyriakidou-Zacharoudiou（2026）]]）。
 - **出所のラベルは、識別を改善せずに受容を動かす。** 103 人の参加者が ChatGPT または computer とラベルされた答えを判断したとき、ChatGPT のラベルのもとで受容は高く（68.0% 対 63.4%、p = 0.002）、しかし信号検出では感度（p = 0.930）にも基準（p = 0.082）にも情報源の差は見られませんでした（[[chatgpt-source-cue-answer-acceptance-2026|Fabio, Rantuccio & Bruno, 2026]]）。ラベルは正確さを上げずに信頼を上げるのです。
 - **依存は信念だけでなく、値段のついた決定である。** 324 のシナリオからなるベンチマークで、七つのモデルのうち五つが、情報の期待値がゼロの検証を買ったり、安全策を過剰に購入したりし、明示的な事後分布を与えると一部の誤りは直ったものの別の誤りを生みました（[[llm-calibrated-reliance-imperfect-partners-2026|Chu & Huang (2026)]]）。
+
+検証は較正の観察可能な側面でもあり、いまや性向として測定できます。[[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]]は、AIの主張をより頻繁に、より多くの経路で検証する成人ほど、チャットボットのファクトチェック課題でも真偽をより正確に判断することを報告しています。ツールが使える出典を提供しない場合も含めてです。彼らの尺度は、確認する傾向を、理解しようとする動機やAIの帰結についての省察から切り離すため、較正の研究は、日常として確認する利用者と、課題が検証を顕在化させたときにだけ確認する利用者とを区別できます。
 
 ## 実践への含意
 

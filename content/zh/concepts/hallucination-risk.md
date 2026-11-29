@@ -1,7 +1,7 @@
 ---
 title: 幻觉风险
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-28T22:05:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [generative-ai, human-in-the-loop-ai, llm]
@@ -11,7 +11,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/hallucination-risk
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -28,9 +28,8 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [cognitive-offloading, human-in-the-loop-ai, ai-ed-evaluation, pedagogical-safety, knowledge-tracing, rag, academic-integrity, teacher-role, multimodal, generative-ai, llm, productive-failure]
-connected_articles: [authentic-assessments-generative-ai-pilot-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026]
+connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-critical-ai-literacies-media-literacy-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, lau-critical-thinking-ai-use-scale-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026]
 ---
-
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
 > **幻觉风险**——人工智能系统在教育情境中生成看似合理但事实上错误或凭空编造的内容的危险，此类错误可能误导[[learners|学习者]]、损害[[trust|信任]]，并导致无效的评估。幻觉在教育中后果尤其严重，因为学生可能缺乏发现人工智能错误的领域知识，而教师可能依赖那些听起来权威实则毫无依据的人工智能生成诊断或反馈。
@@ -75,6 +74,8 @@ connected_articles: [authentic-assessments-generative-ai-pilot-2026, bauyrzhan-g
 **可信度线索反而会放大顺从。**当一个不可靠的输出被装扮起来时，出现了相反的动向：在 ARMADA 辩论界面上加入引注与可信度信号，把参与者从正确的初始判断转向错误的 AI 立场的比例抬高了 112%（31.8% 对 15.0%），而人工核查发现一些被引用的案例被错误归因给无关或虚构的参考文献（[[tuo-armada-multi-agent-debate-overreliance-2026|Tuo 等，2026]]）。
 
 还有一种不同的失效模式是问题本身不成立。[[bauyrzhan-genai-inorganic-chemistry-verification-2026|一项对三个聊天机器人在 42 道无机化学题上的探索性基准测试]]中，每个聊天机器人都自信地回答了有缺陷的陈述，既不指出缺陷，也不请求澄清或拒绝作答，不确定性标记从未出现在结论中。这种失效不是答案错误，而是一个被静默接受的虚假前提。
+
+检测是一回事，去看的倾向是另一回事。[[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]]发现，在 AI 使用中批判性思维测量上得分更高的成人，在 GPT-4o 事实核查任务上对真实性的判断更准确，而当聊天机器人没有提供任何有效证据时这一优势扩大——这正是幻觉性主张最难被抓住的条件。起作用的是核查这一维度，而非一般动机或反思，这把幻觉韧性定位在一种检查习惯上，而不是在对 AI 的态度上。
 
 ## 常见误解
 

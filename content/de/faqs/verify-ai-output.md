@@ -1,7 +1,7 @@
 ---
 title: "Wie lehre ich Studierende, KI-Ausgaben zu verifizieren?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-11-15T15:44:25-05:00"
+updated: "2026-11-28T22:05:00-05:00"
 connected_faqs: [incorporating-ai-literacy, study-with-ai, reducing-over-reliance, asynchronous-online-courses-ai]
 weight: 65
 type: faq
@@ -11,7 +11,7 @@ research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 translation_of: faqs/verify-ai-output
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,6 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 ---
-
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
 Es ist die Woche vor der Notenabgabe, und zwei eingereichte Arbeiten zitieren Quellen, die es nicht gibt. Beide Studierenden sagen, sie hätten nachgeprüft. Die eine hat den Link geöffnet. Der andere hat den Absatz gelesen und entschieden, er klinge richtig. Sie haben dieser Gruppe bereits gesagt, sie solle prüfen, was der [[conversational-ai|Chatbot]] ihr liefert, und das bloße Sagen hat das Verhalten nicht erzeugt.
@@ -124,6 +123,8 @@ Misstrauen Sie dem Gefühl, dass die Prosa sich gut liest. Novizen, die LLM-gene
 **„Mehr Warnungen werden die Studierenden reparieren, die nicht unterscheiden können.“** Warnungen verschieben das Kriterium. Sie erhöhen die Sensitivität nicht, und die Sensitivität ist es, was eine studierende Person, die den Fehler erkennt, von einer unterscheidet, die es nicht kann.
 
 **„Ein Detektor stützt die Policy ab.“** Nach der obigen Evidenz verfehlt ein Detektorwert den Standard, den ein Integritätsfall verlangt, die Trennung Mensch gegen KI trägt für Arbeiten mit KI nicht, und das Regime kostet Sie das [[trust|Vertrauen]], das Sie brauchen, damit Studierende überhaupt etwas offenlegen.
+
+Die geforderte Gewohnheit ist messbar, was hilft, wenn eine studierende Person darauf beharrt, sorgfältig zu sein. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] fanden, dass Erwachsene mit höheren Werten für kritisches Denken bei der KI-Nutzung häufiger und über mehr Wege verifizierten und Behauptungen in einer Faktenprüfungsaufgabe mit einem Chatbot genauer beurteilten, mit der größten Lücke dort, wo das Werkzeug keine brauchbare Evidenz bot. Sorgfalt ist in ihren Daten das, was jemand mit einer unbelegten Antwort tut, und nicht das, was jemand über das Prüfen sagt.
 
 ## Was Ihnen entgegenkommen wird
 

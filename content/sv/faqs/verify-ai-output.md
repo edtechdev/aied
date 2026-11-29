@@ -9,9 +9,9 @@ ethics: [hallucination-risk, trust-calibration]
 research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
-updated: "2026-11-15T16:03:31-05:00"
+updated: "2026-11-28T22:05:00-05:00"
 translation_of: faqs/verify-ai-output
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
@@ -20,8 +20,6 @@ ai_assist:
     date: "2026-10-29"
     agent: hermes-agent
 ---
-
-
 *Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*
 
 Det är veckan innan betygen ska sättas och två inlämningar citerar källor som inte finns. Båda studenterna säger att de kontrollerade. En öppnade länken. Den andra läste stycket och tyckte att det lät rätt. Du har redan sagt till den här klassen att verifiera det [[conversational-ai|chattboten]] ger dem, och det du sade ledde inte till beteendet.
@@ -121,6 +119,8 @@ Misstro känslan av att texten läser bra. Noviser som ombads förklara LLM-gene
 **”Fler varningar löser de studenter som inte kan avgöra.”** Varningar förskjuter kriteriet. De höjer inte sensitiviteten, och sensitiviteten är det som skiljer en student som kan upptäcka bristen från en som inte kan.
 
 **”En detektor stöder policyn.”** Enligt evidensen ovan klarar en detektorpoäng inte den standard ett integritetsärende kräver, uppdelningen människa mot AI håller inte för arbete gjort med AI, och regimen kostar dig den [[trust|tillit]] du behöver för att studenter ska redovisa något alls.
+
+Vanan som efterfrågas går att mäta, vilket hjälper när en student hävdar att den är noggrann. [[lau-critical-thinking-ai-use-scale-2026|Lau m.fl. (2026)]] fann att vuxna med högre poäng på kritiskt tänkande i AI-användning verifierade oftare och via fler vägar, och bedömde påståenden i en faktakontrolluppgift med chatbot mer träffsäkert, med det största gapet där verktyget inte erbjöd något användbart underlag. Noggrannhet är i deras data vad någon gör med ett svar som saknar underlag, inte vad de säger om att kontrollera.
 
 ## Vad som kommer att slå tillbaka mot dig
 

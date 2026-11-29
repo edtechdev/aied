@@ -2,7 +2,7 @@
 connected_resources: [pressing-prompts, student-guide-to-ai]
 title: Критическое мышление
 created: "2026-10-13T21:20:00-04:00"
-updated: "2026-11-28T20:05:00-05:00"
+updated: "2026-11-28T22:05:00-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, cognitive-offloading]
 pedagogy: [scaffolding, socratic-method]
@@ -11,7 +11,7 @@ connected_faqs: [verify-ai-output]
 level: [higher ed]
 confidence: medium
 translation_of: concepts/critical-thinking
-source_updated: "2026-11-27T02:00:00-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -28,10 +28,9 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [metacognition, cognitive-offloading, ai-literacy, generative-ai, higher-ed, problem-based-learning, intelligent-tutoring, educational-development, teacher-role, student-experience, chemistry-education, biology-education, cognitive-surrender, reflection]
-connected_articles: [ai-overreliance-complex-adaptive-system-2026, akgun-toker-genai-critical-thinking-transactive-memory-2026, avraamidou-ai-colonization-science-education, caeai-ai-companions-learning-over-performance-2026, cetin-ai-comparative-reflection-modelling-2026, chen-chatgpt-assisted-teacher-feedback-critical-thinking-2026, cognitive-commons-ai-expertise-regeneration, critical-thinking-paradox-genai-learning-2026, daoism-ai-education-philosophy-2026, davor-ai-supported-learning-higher-order-outcomes-2026, genai-dependence-research-creativity-2026, genai-support-threaten-learning-k20-expert-consensus-2026, genai-use-critical-thinking-moderation-2026, illmann-gen-cor-log-data-indicators-2026, kenzhebayeva-ai-role-rotation-pedagogical-model-2026, lara-nieto-critical-thinking-ai-scale-2026, layer-sensitive-cognitive-offloading-writing-2026, lftutor-logical-fallacy-education-2026, li-mroziak-reorienting-critical-ai-literacy, lu-ai-multimodal-writing-critical-thinking-2026, luo-ibl-patterns-llm-bloom-2026, melanou-genai-learning-dynamics-longitudinal-2026, motivational-gain-trumping-cognitive-offloading-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, pearls-epistemic-verification-2026, pedagogy-ai-mistakes, probing-ai-generated-physics-solutions-2026, ren-metacognitive-awareness-genai-reliance-2026, shaw-nave-cognitive-surrender-2026, shojaei-genai-dependence-critical-thinking-employability-2026, student-reception-genai-analogies-computing-2026, vega-baudrit-genai-university-chemistry-education-review-2026, zapata-hernandez-genai-cognitive-infrastructure-review-2026, zhao-genai-higher-order-thinking-meta-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning, ayres-critical-ai-literacies-media-literacy-2026, abao-genai-critical-thinking-stem-review-2026, joung-math-error-genai-literacy-2026]
+connected_articles: [abao-genai-critical-thinking-stem-review-2026, ai-overreliance-complex-adaptive-system-2026, akgun-toker-genai-critical-thinking-transactive-memory-2026, avraamidou-ai-colonization-science-education, ayres-critical-ai-literacies-media-literacy-2026, caeai-ai-companions-learning-over-performance-2026, cetin-ai-comparative-reflection-modelling-2026, chen-chatgpt-assisted-teacher-feedback-critical-thinking-2026, cognitive-commons-ai-expertise-regeneration, critical-thinking-paradox-genai-learning-2026, daoism-ai-education-philosophy-2026, davor-ai-supported-learning-higher-order-outcomes-2026, genai-dependence-research-creativity-2026, genai-support-threaten-learning-k20-expert-consensus-2026, genai-use-critical-thinking-moderation-2026, illmann-gen-cor-log-data-indicators-2026, joung-math-error-genai-literacy-2026, kenzhebayeva-ai-role-rotation-pedagogical-model-2026, lara-nieto-critical-thinking-ai-scale-2026, lau-critical-thinking-ai-use-scale-2026, layer-sensitive-cognitive-offloading-writing-2026, lftutor-logical-fallacy-education-2026, li-mroziak-reorienting-critical-ai-literacy, lu-ai-multimodal-writing-critical-thinking-2026, luo-ibl-patterns-llm-bloom-2026, melanou-genai-learning-dynamics-longitudinal-2026, motivational-gain-trumping-cognitive-offloading-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, pearls-epistemic-verification-2026, pedagogy-ai-mistakes, probing-ai-generated-physics-solutions-2026, ren-metacognitive-awareness-genai-reliance-2026, shaw-nave-cognitive-surrender-2026, shojaei-genai-dependence-critical-thinking-employability-2026, student-reception-genai-analogies-computing-2026, vega-baudrit-genai-university-chemistry-education-review-2026, zapata-hernandez-genai-cognitive-infrastructure-review-2026, zhao-genai-higher-order-thinking-meta-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning]
 
 ---
-
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
 
 > **Критическое мышление** — способность анализировать, оценивать и синтезировать информацию, — является и навыком, который инструменты ИИ могут помочь развить, и компетенцией, которую студенты должны применять при использовании ИИ. В [[ai-education|AI in education]] [[research-methods-aied|research]] критическое мышление появляется в двух взаимосвязанных формах: как учебная цель ([[teacher-role|teaching]] студентов критическому мышлению) и как защита от некритичной опоры на ИИ.
@@ -90,6 +89,8 @@ connected_articles: [ai-overreliance-complex-adaptive-system-2026, akgun-toker-g
 [[lara-nieto-critical-thinking-ai-scale-2026|Lara Nieto-Márquez et al. (2026)]] предложили первый специально созданный измеритель критического мышления с ИИ и обнаружили, что три предполагаемых домена слишком сильно перекрываются, чтобы их разделить: латентные корреляции были очень высокими, извлечённая средняя дисперсия падала ниже квадратов корреляций, и критерий дивергентной валидности не выполнялся ни для одного фактора. Суммарный балл надёжен, но измерения остаются предварительными.
 
 На курсе математики [[joung-math-error-genai-literacy-2026|Joung (2026)]] предлагал студентам оценивать разобранные решения с ошибками GPT-4o, намеренно встроенными преподавателем; обнаружение ошибок улучшилось сильнее, чем вычисления, но перенос за пределы курса не измерялся.
+
+Проблема измерения решается напрямую, а не через тесты общего назначения. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] построили измеритель из 13 пунктов для критического мышления при использовании ИИ в шести исследованиях на 1 341 взрослом, с тремя фасетами — проверкой, мотивацией понимать ИИ и рефлексией об ответственном ИИ — под одним фактором высшего порядка. Критериальные свидетельства в этой литературе редки: баллы предсказывали точность в задаче проверки фактов с чат-ботом, и преимущество росло, когда инструмент не давал пригодных доказательств. Поведенческий эффект несла проверка, а сама мера была связана гораздо сильнее с предрасположенностью к критическому мышлению, чем с позитивными установками к ИИ.
 
 ## Связи с другими концепциями
 

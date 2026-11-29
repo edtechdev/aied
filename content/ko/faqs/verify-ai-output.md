@@ -1,7 +1,7 @@
 ---
 title: "학생에게 AI 출력을 검증하도록 어떻게 가르칠까요?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-11-15T15:46:45-05:00"
+updated: "2026-11-28T22:05:00-05:00"
 connected_faqs: [incorporating-ai-literacy, study-with-ai, reducing-over-reliance, asynchronous-online-courses-ai]
 weight: 65
 type: faq
@@ -11,7 +11,7 @@ research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 translation_of: faqs/verify-ai-output
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,6 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 ---
-
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
 성적 마감 전 주인데 두 편의 제출물이 존재하지 않는 출처를 인용하고 있습니다. 두 학생 모두 확인했다고 말합니다. 한 명은 링크를 열었습니다. 다른 한 명은 문단을 읽고 그럴듯하게 들린다고 판단했습니다. 여러분은 이미 이 반에 [[conversational-ai|챗봇]]이 주는 것을 검증하라고 말했지만, 그 말은 행동을 만들어 내지 못했습니다.
@@ -124,6 +123,8 @@ Gousopoulos는 그 귀결을 곧바로 이끌어 냅니다. AI가 산출물을 �
 **"경고를 더 하면 구별하지 못하는 학생이 고쳐질 것입니다."** 경고는 준거를 옮깁니다. 민감도를 높이지는 않으며, 결함을 알아챌 수 있는 학생과 그렇지 못한 학생을 가르는 것이 민감도입니다.
 
 **"탐지기가 정책을 뒷받침합니다."** 위의 증거에 따르면 탐지기 점수는 진실성 사건이 요구하는 기준을 충족하지 못하고, 인간 대 AI의 분할은 AI와 함께 만든 작업에서 성립하지 않으며, 그 체제는 학생이 무언가를 공개하는 데 필요한 [[trust|신뢰]]를 여러분에게서 앗아 갑니다.
+
+요구되는 습관은 측정 가능하며, 학생이 자신은 신중하다고 주장할 때 도움이 됩니다. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]]는 AI 사용에서의 비판적 사고 점수가 높은 성인일수록 더 자주, 더 많은 경로로 검증했고 챗봇 팩트체크 과제에서 주장을 더 정확하게 판단했으며, 도구가 쓸 만한 증거를 제공하지 않았을 때 격차가 가장 컸음을 발견했습니다. 그들의 데이터에서 신중함이란 뒷받침되지 않는 답에 대해 무엇을 하는가이며, 확인에 대해 무엇을 말하는가가 아닙니다.
 
 ## 여러분이 듣게 될 반론
 

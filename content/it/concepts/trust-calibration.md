@@ -1,7 +1,7 @@
 ---
 title: Calibrazione della fiducia
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-28T22:05:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
 pedagogy: [metacognition]
@@ -10,7 +10,7 @@ audience: [learners]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education, reducing-over-reliance, verify-ai-output, study-with-ai]
 translation_of: concepts/trust-calibration
-source_updated: "2026-11-19T09:45:00-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -31,9 +31,8 @@ ai_assist:
     date: "2026-11-24"
     agent: hermes-agent
 connected_concepts: [automation-bias, explainable-ai, ai-literacy, cognitive-offloading, hallucination-risk, metacognition, self-regulated-learning, human-ai-collaboration, misconceptions, reducing-ai-misuse, pedagogical-safety, self-report-measures, ai-misuse-learning-harm, cognitive-surrender]
-connected_articles: [shi-human-ai-complementarity-safety-2026, children-verification-ai-suggestions-game-2026, student-perspectives-ai-writing-grading-2026, tuo-armada-multi-agent-debate-overreliance-2026, du-yuan-epistemic-dependence-2026, icet-ml-education-trust-2026, pearls-epistemic-verification-2026, fouad-bentley-trust-utility-gap-physics-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, agentic-literacy-debt, trust-reliance-ai-education-2026, calibrating-trustworthiness-llm-education-2026, llm-fallacy-misattribution, ai-partner-science-epistemic-vigilance, ai-advice-suppresses-ikt-suspension-2026, ai-overreliance-complex-adaptive-system-2026, xai-teachers-trust-edtech-recommendations-2026, student-reception-genai-analogies-computing-2026, trust-calibration-chatbots-design-problem-2026, humble-prompt-injection-ai-grading-red-team-2026, li-explainable-trustworthy-llm-teacher-assessment-2025, gpt4-handwritten-math-exam-grading-2026, bounded-reliance-ai-writing-feedback-2026, abramson-trust-interaction-design-ai-enabled-systems-review-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, ren-metacognitive-awareness-genai-reliance-2026, trust-calibration-genai-collaborative-regulation-2026, hu-psychological-predictors-continued-chatgpt-use-2026, kenzhebayeva-ai-role-rotation-pedagogical-model-2026, student-llm-use-ai-question-difficulty-data-science-2026, nazaretsky-trust-instrument-ai-edtech-2025, children-design-trustworthy-ai-chatbots-2026, yang-ai-advice-agreement-trust-self-efficacy-pe-2026, kim-overtrust-ai-literacy-2026, trust-ai-assistants-consistently-wrong-2026, bego-course-guided-chatgpt-trust-attitudes-2026, jacobs-young-learners-multimodal-genai-scratch-2026]
+connected_articles: [abramson-trust-interaction-design-ai-enabled-systems-review-2026, agentic-literacy-debt, ai-advice-suppresses-ikt-suspension-2026, ai-overreliance-complex-adaptive-system-2026, ai-partner-science-epistemic-vigilance, bego-course-guided-chatgpt-trust-attitudes-2026, bounded-reliance-ai-writing-feedback-2026, calibrating-trustworthiness-llm-education-2026, children-design-trustworthy-ai-chatbots-2026, children-verification-ai-suggestions-game-2026, du-yuan-epistemic-dependence-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, fouad-bentley-trust-utility-gap-physics-2026, gpt4-handwritten-math-exam-grading-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, hu-psychological-predictors-continued-chatgpt-use-2026, humble-prompt-injection-ai-grading-red-team-2026, icet-ml-education-trust-2026, jacobs-young-learners-multimodal-genai-scratch-2026, kenzhebayeva-ai-role-rotation-pedagogical-model-2026, kim-overtrust-ai-literacy-2026, lau-critical-thinking-ai-use-scale-2026, li-explainable-trustworthy-llm-teacher-assessment-2025, llm-fallacy-misattribution, nazaretsky-trust-instrument-ai-edtech-2025, pearls-epistemic-verification-2026, ren-metacognitive-awareness-genai-reliance-2026, shi-human-ai-complementarity-safety-2026, student-llm-use-ai-question-difficulty-data-science-2026, student-perspectives-ai-writing-grading-2026, student-reception-genai-analogies-computing-2026, trust-ai-assistants-consistently-wrong-2026, trust-calibration-chatbots-design-problem-2026, trust-calibration-genai-collaborative-regulation-2026, trust-reliance-ai-education-2026, tuo-armada-multi-agent-debate-overreliance-2026, xai-teachers-trust-edtech-recommendations-2026, xia-curiosity-ai-trust-dependence-2026, yang-ai-advice-agreement-trust-self-efficacy-pe-2026]
 ---
-
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
 
 > **Calibrazione della fiducia** — la capacità metacognitiva di allineare la propria fiducia in un sistema di IA alla sua effettiva affidabilità in un dato contesto, sapendo quando fidarsi e quando mettere in discussione il suo output. La calibrazione della fiducia è l'antidoto diretto al [[cognitive-offloading|sovraffidamento]]: è l'abilità di adattare la fiducia alle evidenze anziché alla fluenza sicura di un'IA.
@@ -118,6 +117,8 @@ La calibrazione della fiducia è centrale per l'[[ai-literacy|alfabetizzazione a
 - **Segnali di identità superficiale muovono la fiducia indipendentemente dalla capacità.** Attraverso due esperimenti (N = 396), i discenti valutavano gli [[ai-avatars-and-synthetic-instructors|avatar]] bianchi — e gli avatar maschili asiatici nelle discipline STEM — come più credibili e competenti, penalizzavano gli avatar di donne nere anziane su ogni misura, e adottavano più prontamente le indicazioni del proprio gruppo razziale ([[face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning|Anthis & Kyriakidou-Zacharoudiou (2026)]]).
 - **Un'etichetta di fonte muove l'accettazione senza migliorare la discriminazione.** Quando 103 partecipanti giudicavano risposte etichettate come ChatGPT o come computer, l'accettazione era più alta con l'etichetta ChatGPT (68,0% contro 63,4%, p = 0,002), eppure la teoria della detezione del segnale non trovava differenze di fonte nella sensibilità (p = 0,930) né nel criterio (p = 0,082) ([[chatgpt-source-cue-answer-acceptance-2026|Fabio, Rantuccio e Bruno, 2026]]). L'etichetta alza la fiducia senza alzare l'accuratezza.
 - **La dipendenza è una decisione con un prezzo, non solo una credenza.** In un benchmark di 324 scenari, cinque modelli su sette compravano la verifica con valore atteso dell'informazione pari a zero o acquistavano salvaguardie in eccesso, e fornire posterior espliciti correggeva alcuni errori creandone altri ([[llm-calibrated-reliance-imperfect-partners-2026|Chu e Huang (2026)]]).
+
+La verifica è anche il lato osservabile della calibrazione, e oggi è misurabile come disposizione. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] riportano che gli adulti che verificano le affermazioni dell'IA più spesso e per più vie giudicano anche la veridicità con maggiore accuratezza in un compito di fact-checking con un chatbot, compreso il caso in cui lo strumento non fornisce alcuna fonte utilizzabile. La loro scala separa la tendenza a controllare dalla motivazione a capire e dalla riflessione sulle conseguenze dell'IA, il che consente alla ricerca sulla calibrazione di distinguere un utente che controlla per abitudine da uno che controlla solo quando il compito rende la verifica saliente.
 
 ## Implicazioni per la pratica
 

@@ -9,9 +9,9 @@ ethics: [hallucination-risk, trust-calibration]
 research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
-updated: "2026-11-15T16:27:26-05:00"
+updated: "2026-11-28T22:05:00-05:00"
 translation_of: faqs/verify-ai-output
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
@@ -20,7 +20,6 @@ ai_assist:
     date: "2026-10-29"
     agent: hermes-agent
 ---
-
 *Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom.*
 
 Je týždeň pred uzávierkou známok a dve odovzdania citujú zdroje, ktoré neexistujú. Obaja študenti tvrdia, že si ich skontrolovali. Jeden otvoril odkaz. Druhý prečítal odsek a rozhodol, že znie správne. Tejto triede ste už povedali, aby si overovali, čo im [[conversational-ai|chatbot]] dáva, a to povedanie neprinieslo správanie.
@@ -120,6 +119,8 @@ Nedôverujte pocitu, že próza znie dobre. Nováčikovia požiadaní vysvetliť
 **„Viac varovaní napraví študentov, ktorí nedokážu rozlíšiť.“** Varovania posúvajú kritérium. Nezvyšujú citlivosť a citlivosť je to, čo oddeľuje študenta, ktorý chybu postrehne, od toho, ktorý nie.
 
 **„Detektor podopiera politiku.“** Podľa dôkazov vyššie skóre detektora nespĺňa normu, ktorú prípad integrity vyžaduje, rozdelenie človek verzus AI neplatí pre prácu vytvorenú s AI a režim vás stojí [[trust|dôveru]], ktorú potrebujete, aby študenti čokoľvek priznali.
+
+Návyk, o ktorý tu ide, je merateľný, čo pomáha, keď študent trvá na tom, že je opatrný. [[lau-critical-thinking-ai-use-scale-2026|Lau a spol. (2026)]] zistili, že dospelí s vyšším skóre kritického myslenia pri používaní AI overovali častejšie a viacerými cestami a presnejšie hodnotili tvrdenia v úlohe overovania faktov s chatbotom, pričom najväčší rozdiel bol tam, kde nástroj neponúkol žiadny použiteľný dôkaz. Opatrnosť je v ich dátach to, čo človek urobí s nepodloženou odpoveďou, a nie to, čo hovorí o overovaní.
 
 ## Čo sa vám vráti
 

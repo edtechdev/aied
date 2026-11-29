@@ -1,6 +1,6 @@
 ---
 title: Риск галлюцинаций
-updated: "2026-11-28T20:20:00-05:00"
+updated: "2026-11-28T22:05:00-05:00"
 created: "2026-10-13T20:15:00-04:00"
 type: concept
 foundations: [cognitive-offloading]
@@ -11,7 +11,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/hallucination-risk
-source_updated: "2026-11-24T10:45:00-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -28,9 +28,8 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [cognitive-offloading, human-in-the-loop-ai, ai-ed-evaluation, pedagogical-safety, knowledge-tracing, rag, academic-integrity, teacher-role, multimodal, generative-ai, llm, productive-failure]
-connected_articles: [authentic-assessments-generative-ai-pilot-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026, ayres-critical-ai-literacies-media-literacy-2026]
+connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-critical-ai-literacies-media-literacy-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, lau-critical-thinking-ai-use-scale-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026]
 ---
-
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
 
 > **Риск галлюцинаций** — опасность того, что системы ИИ генерируют правдоподобное, но фактически неверное или сфабрикованное содержание в образовательных контекстах, где такие ошибки могут вводить в заблуждение [[learners|учащихся]], подрывать [[trust|доверие]] и делать оценивание недействительным. Галлюцинации особенно значимы в образовании, потому что студенты могут не обладать знаниями в предметной области, необходимыми для обнаружения ошибок ИИ, а преподаватели могут опираться на сгенерированные ИИ диагнозы или обратную связь, которые выглядят авторитетно, но необоснованны.
@@ -77,6 +76,8 @@ connected_articles: [authentic-assessments-generative-ai-pilot-2026, bauyrzhan-g
 Отдельный режим отказа — некорректно поставленная задача. В [[bauyrzhan-genai-inorganic-chemistry-verification-2026|исследовательском бенчмарке трёх чат-ботов на 42 задачах по неорганической химии]] каждый чат-бот уверенно отвечал на дефектные утверждения, не отмечая дефект, не запрашивая уточнений и не отказываясь, а маркеры неопределённости никогда не достигали вывода. Отказ — это не неверный ответ, а молчаливо принятая ложная посылка.
 
 **Эпистемологическое безразличие — отдельный режим отказа.** [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] называет беглые выводы, оторванные от доказательного ограничения, а её эпистемическая грамотность нацелена на разрыв между уверенной, правдоподобно звучащей системой и отсутствующим заземлением.
+
+Обнаружение — одно, а склонность смотреть — другое. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] обнаружили, что взрослые с более высокими баллами по мере критического мышления при использовании ИИ точнее оценивали достоверность в задаче проверки фактов с GPT-4o, и преимущество расширялось, когда чат-бот не предлагал работающих доказательств, — в условии, где сфабрикованное утверждение труднее всего поймать. Эффект двигала фасета проверки, а не общая мотивация или рефлексия, что помещает устойчивость к галлюцинациям в привычку проверять, а не в установки к ИИ.
 
 ## Распространённые заблуждения
 

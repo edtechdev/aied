@@ -9,9 +9,9 @@ ethics: [hallucination-risk, trust-calibration]
 research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
-updated: "2026-11-15T16:09:02-05:00"
+updated: "2026-11-28T22:05:00-05:00"
 translation_of: faqs/verify-ai-output
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -20,7 +20,6 @@ ai_assist:
     date: "2026-10-29"
     agent: hermes-agent
 ---
-
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
 
 Đó là tuần trước hạn nộp điểm và hai bài nộp trích dẫn những nguồn không tồn tại. Cả hai sinh viên đều nói rằng mình đã kiểm tra. Một người mở đường liên kết. Người kia đọc đoạn văn và thấy nó nghe có vẻ đúng. Bạn đã nói với lớp này rằng phải kiểm chứng những gì [[conversational-ai|chatbot]] đưa cho họ, và việc nói ra đó không tạo ra hành vi.
@@ -120,6 +119,8 @@ Với bất cứ thứ gì mang tính diễn giải, hãy viết lý do bằng l
 **'Thêm cảnh báo sẽ sửa được những sinh viên không phân biệt nổi.'** Cảnh báo làm dịch chuyển tiêu chí. Chúng không nâng độ nhạy, và độ nhạy là thứ phân biệt một sinh viên nhận ra được lỗi với một sinh viên không nhận ra được.
 
 **'Một công cụ phát hiện sẽ củng cố chính sách.'** Theo bằng chứng ở trên, điểm của công cụ phát hiện không đạt chuẩn mà một vụ việc liêm chính yêu cầu, sự phân đôi người với AI không đứng vững với công việc được làm cùng AI, và chế độ đó lấy đi của bạn [[trust|niềm tin]] mà bạn cần để sinh viên khai báo bất cứ điều gì.
+
+Thói quen mà ta đang đòi hỏi là thứ đo được, điều này hữu ích khi một sinh viên khăng khăng rằng mình cẩn thận. [[lau-critical-thinking-ai-use-scale-2026|Lau và cộng sự (2026)]] phát hiện những người trưởng thành có điểm tư duy phản biện trong việc sử dụng AI cao hơn đã kiểm chứng thường xuyên hơn và bằng nhiều con đường hơn, đồng thời phán đoán các phát biểu trong một nhiệm vụ kiểm chứng thông tin với chatbot chính xác hơn, với khoảng cách rộng nhất ở nơi công cụ không đưa ra bằng chứng nào dùng được. Sự cẩn thận trong dữ liệu của họ là điều một người làm với một câu trả lời không được chống đỡ, chứ không phải điều họ nói về việc kiểm tra.
 
 ## Những gì sẽ quay lại với bạn
 

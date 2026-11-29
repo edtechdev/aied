@@ -1,7 +1,7 @@
 ---
 title: "我该如何教学生核查人工智能的输出？"
 created: "2026-09-22T19:41:47-04:00"
-updated: "2026-11-15T15:44:17-05:00"
+updated: "2026-11-28T22:05:00-05:00"
 weight: 65
 type: faq
 foundations: [academic-integrity, ai-literacy, cognitive-offloading, critical-thinking]
@@ -9,7 +9,7 @@ ethics: [hallucination-risk, trust-calibration]
 research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_of: faqs/verify-ai-output
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
@@ -26,8 +26,8 @@ ai_assist:
     role: translation
     date: "2026-10-09"
     agent: hermes-agent
+connected_faqs: [incorporating-ai-literacy, study-with-ai, reducing-over-reliance, asynchronous-online-courses-ai]
 ---
-
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
 正是成绩截止前的那一周，两份提交引用了并不存在的来源。两个学生都说自己查过。一个点开了链接，另一个读了那段话，觉得听起来是对的。你已经在这个班说过要核实[[conversational-ai|聊天机器人]]给的东西，而“说过”并没有产生行为。
@@ -127,6 +127,8 @@ Gousopoulos 直接推出了后果。如果 AI 能产出那件产物，产物就�
 **“多给些警告就能修好那些分辨不出的学生。”** 警告改变的是标准，不是敏感度，而敏感度才是把能看出缺陷的学生和看不出的学生分开的东西。
 
 **“检测器能撑住政策。”** 依据上面的证据，检测器分数达不到诚信案件所需的标准，人／AI 的二分对与 AI 一起做出的作品不成立，而这套体制会消耗掉你让学生愿意披露任何东西所需要的[[trust|信任]]。
+
+所要的那种习惯是可测量的，这在学生坚称自己很细心时很有用。[[lau-critical-thinking-ai-use-scale-2026|Lau 等（2026）]]发现，在 AI 使用中批判性思维上得分更高的成人，核查得更频繁、途径更多，对聊天机器人事实核查任务中主张的判断也更准确，而当工具未提供任何可用证据时差距最大。在他们的数据里，细心是一个人面对一个没有支撑的答案时做了什么，而不是他们关于核查说了什么。
 
 ## 你会听到的反对意见
 

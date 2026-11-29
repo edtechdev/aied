@@ -9,9 +9,9 @@ ethics: [hallucination-risk, trust-calibration]
 research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
-updated: "2026-11-15T16:23:22-05:00"
+updated: "2026-11-28T22:05:00-05:00"
 translation_of: faqs/verify-ai-output
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -20,7 +20,6 @@ ai_assist:
     date: "2026-10-29"
     agent: hermes-agent
 ---
-
 *Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*
 
 Este săptămâna dinaintea încheierii notelor și două lucrări citează surse care nu există. Amândoi studenții spun că au verificat. Unul a deschis linkul. Celălalt a citit paragraful și a decis că sună bine. Ai spus deja acestei clase să verifice ce îi dă [[conversational-ai|chatbotul]], iar spusul nu a produs comportamentul.
@@ -120,6 +119,8 @@ Nu te încrede în sentimentul că proza sună bine. Novicii rugați să explice
 **„Mai multe avertizări îi vor repara pe studenții care nu pot să își dea seama.”** Avertizările mută criteriul. Nu ridică sensibilitatea, iar sensibilitatea este ce separă un student care poate sesiza defectul de unul care nu poate.
 
 **„Un detector susține politica.”** Pe dovezile de mai sus, un scor de detector nu îndeplinește standardul pe care îl cere un caz de integritate, dihotomia om versus IA nu se ține pentru lucrări făcute cu IA, iar regimul te costă [[trust|încrederea]] de care ai nevoie ca studenții să declare ceva.
+
+Obiceiul cerut este măsurabil, ceea ce ajută când un student insistă că este atent. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] au constatat că adulții cu scoruri mai mari la gândirea critică în utilizarea IA verificau mai des și pe mai multe căi și judecau afirmațiile mai acurat într-o sarcină de verificare a faptelor cu un chatbot, cu cea mai mare diferență acolo unde instrumentul nu oferea dovezi utilizabile. Atenția, în datele lor, este ceea ce face cineva cu un răspuns nesprijinit, nu ceea ce spune despre verificare.
 
 ## Ce se va întoarce împotriva ta
 

@@ -1,7 +1,7 @@
 ---
 title: "বিশ্বাস ক্রমাঙ্কন"
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-11-25T12:42:37-05:00"
+updated: "2026-11-28T22:05:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
 pedagogy: [metacognition]
@@ -10,9 +10,9 @@ audience: [learners]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education, reducing-over-reliance, verify-ai-output, study-with-ai]
 connected_concepts: [automation-bias, explainable-ai, ai-literacy, cognitive-offloading, hallucination-risk, metacognition, self-regulated-learning, human-ai-collaboration, misconceptions, reducing-ai-misuse, pedagogical-safety, self-report-measures, ai-misuse-learning-harm, cognitive-surrender]
-connected_articles: [shi-human-ai-complementarity-safety-2026, children-verification-ai-suggestions-game-2026, student-perspectives-ai-writing-grading-2026, tuo-armada-multi-agent-debate-overreliance-2026, du-yuan-epistemic-dependence-2026, icet-ml-education-trust-2026, pearls-epistemic-verification-2026, fouad-bentley-trust-utility-gap-physics-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, agentic-literacy-debt, trust-reliance-ai-education-2026, calibrating-trustworthiness-llm-education-2026, llm-fallacy-misattribution, ai-partner-science-epistemic-vigilance, ai-advice-suppresses-ikt-suspension-2026, ai-overreliance-complex-adaptive-system-2026, xai-teachers-trust-edtech-recommendations-2026, student-reception-genai-analogies-computing-2026, trust-calibration-chatbots-design-problem-2026, humble-prompt-injection-ai-grading-red-team-2026, li-explainable-trustworthy-llm-teacher-assessment-2025, gpt4-handwritten-math-exam-grading-2026, bounded-reliance-ai-writing-feedback-2026, abramson-trust-interaction-design-ai-enabled-systems-review-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, ren-metacognitive-awareness-genai-reliance-2026, trust-calibration-genai-collaborative-regulation-2026, hu-psychological-predictors-continued-chatgpt-use-2026, kenzhebayeva-ai-role-rotation-pedagogical-model-2026, student-llm-use-ai-question-difficulty-data-science-2026, nazaretsky-trust-instrument-ai-edtech-2025, children-design-trustworthy-ai-chatbots-2026, yang-ai-advice-agreement-trust-self-efficacy-pe-2026, kim-overtrust-ai-literacy-2026, trust-ai-assistants-consistently-wrong-2026, bego-course-guided-chatgpt-trust-attitudes-2026, jacobs-young-learners-multimodal-genai-scratch-2026, xia-curiosity-ai-trust-dependence-2026]
+connected_articles: [abramson-trust-interaction-design-ai-enabled-systems-review-2026, agentic-literacy-debt, ai-advice-suppresses-ikt-suspension-2026, ai-overreliance-complex-adaptive-system-2026, ai-partner-science-epistemic-vigilance, bego-course-guided-chatgpt-trust-attitudes-2026, bounded-reliance-ai-writing-feedback-2026, calibrating-trustworthiness-llm-education-2026, children-design-trustworthy-ai-chatbots-2026, children-verification-ai-suggestions-game-2026, du-yuan-epistemic-dependence-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, fouad-bentley-trust-utility-gap-physics-2026, gpt4-handwritten-math-exam-grading-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, hu-psychological-predictors-continued-chatgpt-use-2026, humble-prompt-injection-ai-grading-red-team-2026, icet-ml-education-trust-2026, jacobs-young-learners-multimodal-genai-scratch-2026, kenzhebayeva-ai-role-rotation-pedagogical-model-2026, kim-overtrust-ai-literacy-2026, lau-critical-thinking-ai-use-scale-2026, li-explainable-trustworthy-llm-teacher-assessment-2025, llm-fallacy-misattribution, nazaretsky-trust-instrument-ai-edtech-2025, pearls-epistemic-verification-2026, ren-metacognitive-awareness-genai-reliance-2026, shi-human-ai-complementarity-safety-2026, student-llm-use-ai-question-difficulty-data-science-2026, student-perspectives-ai-writing-grading-2026, student-reception-genai-analogies-computing-2026, trust-ai-assistants-consistently-wrong-2026, trust-calibration-chatbots-design-problem-2026, trust-calibration-genai-collaborative-regulation-2026, trust-reliance-ai-education-2026, tuo-armada-multi-agent-debate-overreliance-2026, xai-teachers-trust-edtech-recommendations-2026, xia-curiosity-ai-trust-dependence-2026, yang-ai-advice-agreement-trust-self-efficacy-pe-2026]
 translation_of: concepts/trust-calibration
-source_updated: "2026-11-25T09:35:00-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -20,7 +20,6 @@ ai_assist:
     date: "2026-11-25"
     agent: hermes-agent
 ---
-
 *ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।*
 > **বিশ্বাস ক্রমাঙ্কন** — একটি এআই সিস্টেমের প্রতি নিজের আস্থাকে প্রদত্ত প্রেক্ষাপটে তার প্রকৃত নির্ভরযোগ্যতার সঙ্গে মেলানোর অধিজ্ঞানমূলক সক্ষমতা; কখন বিশ্বাস করবেন আর কখন তার আউটপুট নিয়ে প্রশ্ন তুলবেন তা জানা। বিশ্বাস ক্রমাঙ্কন হলো [[cognitive-offloading|অতি-নির্ভরতা]]র সরাসরি প্রতিষেধক: এটি প্রমাণের সঙ্গে বিশ্বাস মেলানোর দক্ষতা, এআইয়ের আত্মবিশ্বাসী সাবলীলতার সঙ্গে নয়।
 
@@ -117,6 +116,8 @@ ai_assist:
 - **পৃষ্ঠতল পরিচয় সংকেত সামর্থ্য নির্বিশেষে বিশ্বাস সরায়।** দুটি পরীক্ষায় (N = 396), শিক্ষার্থীরা শ্বেতাঙ্গ [[ai-avatars-and-synthetic-instructors|অ্যাভাটার]] — এবং STEM-এ এশীয় পুরুষ অ্যাভাটার — বেশি বিশ্বাসযোগ্য ও যোগ্য রেট করেছে, প্রতিটি পরিমাপে বয়স্ক কৃষ্ণাঙ্গ নারী অ্যাভাটারকে শাস্তি দিয়েছে, এবং বর্ণগত অন্তর্গোষ্ঠীর নির্দেশনা আরও সহজে গ্রহণ করেছে ([[face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning|Anthis & Kyriakidou-Zacharoudiou (2026)]])।
 - **একটি উৎস লেবেল বৈষম্য উন্নত না করেই গ্রহণ সরায়।** 103 জন অংশগ্রহণকারী ChatGPT বা কম্পিউটার লেবেলযুক্ত উত্তর বিচার করার সময়, ChatGPT লেবেলের অধীনে গ্রহণ বেশি ছিল (68.0% বনাম 63.4%, p = 0.002), তবুও সংকেত সনাক্তকরণে সংবেদনশীলতা (p = 0.930) বা মানদণ্ডে (p = 0.082) কোনো উৎস পার্থক্য পাওয়া যায়নি ([[chatgpt-source-cue-answer-acceptance-2026|Fabio, Rantuccio & Bruno, 2026]])। লেবেল নির্ভুলতা না বাড়িয়েই বিশ্বাস বাড়ায়।
 - **নির্ভরতা কেবল একটি বিশ্বাস নয়, একটি মূল্যায়িত সিদ্ধান্ত।** একটি 324-পরিস্থিতি বেঞ্চমার্কে, সাতটি মডেলের পাঁচটি শূন্য প্রত্যাশিত তথ্যমূল্য দিয়ে যাচাই কিনেছে বা অতিরিক্ত সুরক্ষা কিনেছে, এবং স্পষ্ট পরবর্তী সম্ভাব্যতা সরবরাহ করা কিছু ভুল ঠিক করেছে আবার নতুন ভুল তৈরি করেছে ([[llm-calibrated-reliance-imperfect-partners-2026|Chu & Huang (2026)]])।
+
+যাচাইকরণই ক্রমাঙ্কনের পর্যবেক্ষণযোগ্য দিক, এবং এখন তা একটি প্রবণতা হিসেবে মাপা যায়। [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] রিপোর্ট করেন যে যারা এআইয়ের দাবি বেশি বার ও বেশি পথে যাচাই করেন, তারা চ্যাটবট তথ্য-যাচাই কাজে সত্যতাও বেশি নির্ভুলভাবে বিচার করেন, এমনকি যখন সরঞ্জামটি কোনো ব্যবহারযোগ্য উৎস দেয় না তখনও। তাদের স্কেল যাচাইয়ের ঝোঁককে বোঝার প্রেরণা থেকে এবং এআইয়ের পরিণতি নিয়ে প্রতিফলন থেকে আলাদা করে, যা ক্রমাঙ্কন-গবেষণাকে এমন একজন ব্যবহারকারীকে, যিনি রুটিন হিসেবেই যাচাই করেন, তাঁর থেকে আলাদা করতে দেয় যিনি কেবল কাজটি যাচাইকে স্পষ্ট করে তুললেই যাচাই করেন।
 
 ## অনুশীলনের জন্য তাৎপর্য
 

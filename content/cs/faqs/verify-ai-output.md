@@ -9,9 +9,9 @@ ethics: [hallucination-risk, trust-calibration]
 research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
-updated: "2026-11-15T16:26:33-05:00"
+updated: "2026-11-28T22:05:00-05:00"
 translation_of: faqs/verify-ai-output
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
@@ -20,7 +20,6 @@ ai_assist:
     date: "2026-10-29"
     agent: hermes-agent
 ---
-
 *Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím.*
 
 Je týden před uzávěrkou známek a dvě odevzdání citují zdroje, které neexistují. Oba studenti tvrdí, že si je ověřili. Jeden otevřel odkaz. Druhý si přečetl odstavec a rozhodl, že to zní správně. Této třídě jste už říkali, ať si ověřuje, co jí [[conversational-ai|chatbot]] dává, a to sdělení to chování nevyvolalo.
@@ -120,6 +119,8 @@ Nedůvěřujte pocitu, že se próza čte dobře. Nováčci požádaní o vysvě
 **„Víc varování napraví studenty, kteří to neumějí rozlišit.“** Varování posouvají kritérium. Nezvyšují senzitivitu a senzitivita je to, co odděluje studenta, který vadu najde, od toho, který ne.
 
 **„Detektor podporuje zásadu.“** Podle důkazů výše skóre detektoru nesplňuje standard, který případ integrity vyžaduje, rozdělení člověk versus AI neplatí pro práci vytvořenou s AI a režim vás stojí [[trust|důvěru]], kterou potřebujete, aby studenti cokoli přiznali.
+
+Návyk, o který se žádá, je měřitelný, což pomáhá, když student trvá na tom, že je pečlivý. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] zjistili, že dospělí s vyšším skóre v kritickém myšlení při používání AI ověřovali častěji a více cestami a tvrzení v úloze ověřování faktů s chatbotem posuzovali přesněji, s nejširším rozdílem tam, kde nástroj nabízel žádný použitelný důkaz. Pečlivost je v jejich datech to, co člověk udělá s nepodloženou odpovědí, ne to, co říká o ověřování.
 
 ## Co vám na to řeknou
 

@@ -1,6 +1,6 @@
 ---
 title: Небезпека галюцинацій
-updated: "2026-11-28T11:00:00-05:00"
+updated: "2026-11-28T22:05:00-05:00"
 created: "2026-10-13T21:30:00-04:00"
 type: concept
 foundations: [cognitive-offloading]
@@ -11,7 +11,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/hallucination-risk
-source_updated: "2026-11-24T10:45:00-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -28,9 +28,8 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [cognitive-offloading, human-in-the-loop-ai, ai-ed-evaluation, pedagogical-safety, knowledge-tracing, rag, academic-integrity, teacher-role, multimodal, generative-ai, llm, productive-failure]
-connected_articles: [authentic-assessments-generative-ai-pilot-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026, ayres-critical-ai-literacies-media-literacy-2026]
+connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-critical-ai-literacies-media-literacy-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, lau-critical-thinking-ai-use-scale-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026]
 ---
-
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
 
 > **Небезпека галюцинацій** — це загроза того, що системи ШІ генерують правдоподібний, але фактично неправильний або вигаданий контент в освітніх контекстах, де такі помилки можуть ввести в оману [[learners]], підірвати [[trust]] і дати недійсні оцінювання. Галюцинації особливо злодійливі в освіті, бо студенти можуть не мати предметних знань для виявлення помилок ШІ, а викладачі можуть покладатися на згенеровані ШІ діагнози чи зворотний зв’язок, які звучать авторитетно, але є безпідставними.
@@ -77,6 +76,8 @@ connected_articles: [authentic-assessments-generative-ai-pilot-2026, bauyrzhan-g
 Окремим режимом відмов є некоректно поставлена задача. У [[bauyrzhan-genai-inorganic-chemistry-verification-2026|дослідницькому бенчмарку трьох чатботів на 42 задачах з неорганічної хімії]] кожен чатбот упевнено відповідав на дефектні твердження, не позначаючи дефект, не питаючи уточнення і не відмовляючись, а маркери невпевненості ніколи не досягали висновку. Відмова — це не неправильна відповідь, а хибна передумова, прийнята мовчки.
 
 **Епістемологічна байдужість — окремий режим відмов.** [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] називає плавні результати, відірвані від доказових обмежень, а його епістемічна грамотність націлюється на розрив між упевненою, правдоподібною системою та відсутнім заземленням.
+
+Виявляти — це одне; схильність дивитися — інше. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] виявили, що дорослі з вищими балами за виміром критичного мислення у використанні ШІ точніше судили про достовірність у завданні з перевірки фактів на GPT-4o, і перевага розширювалася, коли чат-бот не пропонував жодних робочих доказів — тобто в умові, де згалюциноване твердження найважче впіймати. Ефект спричиняла саме грань перевірки, а не загальна мотивація чи рефлексія, що локалізує стійкість до галюцинацій у звичці перевіряти, а не в ставленнях до ШІ.
 
 ## Поширені хибні уявлення
 

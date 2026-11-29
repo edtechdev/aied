@@ -2,7 +2,7 @@
 connected_resources: [pressing-prompts, student-guide-to-ai]
 title: חשיבה ביקורתית
 created: "2026-10-12T19:45:00-04:00"
-updated: "2026-11-23T12:15:00-05:00"
+updated: "2026-11-28T22:05:00-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, cognitive-offloading]
 pedagogy: [scaffolding, socratic-method]
@@ -11,7 +11,7 @@ connected_faqs: [verify-ai-output]
 level: [higher ed]
 confidence: medium
 translation_of: concepts/critical-thinking
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -28,9 +28,8 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [metacognition, cognitive-offloading, ai-literacy, generative-ai, higher-ed, problem-based-learning, intelligent-tutoring, educational-development, teacher-role, student-experience, chemistry-education, biology-education, cognitive-surrender, reflection]
-connected_articles: [ai-overreliance-complex-adaptive-system-2026, akgun-toker-genai-critical-thinking-transactive-memory-2026, avraamidou-ai-colonization-science-education, caeai-ai-companions-learning-over-performance-2026, cetin-ai-comparative-reflection-modelling-2026, chen-chatgpt-assisted-teacher-feedback-critical-thinking-2026, cognitive-commons-ai-expertise-regeneration, critical-thinking-paradox-genai-learning-2026, daoism-ai-education-philosophy-2026, davor-ai-supported-learning-higher-order-outcomes-2026, genai-dependence-research-creativity-2026, genai-support-threaten-learning-k20-expert-consensus-2026, genai-use-critical-thinking-moderation-2026, illmann-gen-cor-log-data-indicators-2026, kenzhebayeva-ai-role-rotation-pedagogical-model-2026, lara-nieto-critical-thinking-ai-scale-2026, layer-sensitive-cognitive-offloading-writing-2026, lftutor-logical-fallacy-education-2026, li-mroziak-reorienting-critical-ai-literacy, lu-ai-multimodal-writing-critical-thinking-2026, luo-ibl-patterns-llm-bloom-2026, melanou-genai-learning-dynamics-longitudinal-2026, motivational-gain-trumping-cognitive-offloading-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, pearls-epistemic-verification-2026, pedagogy-ai-mistakes, probing-ai-generated-physics-solutions-2026, ren-metacognitive-awareness-genai-reliance-2026, shaw-nave-cognitive-surrender-2026, shojaei-genai-dependence-critical-thinking-employability-2026, student-reception-genai-analogies-computing-2026, vega-baudrit-genai-university-chemistry-education-review-2026, zapata-hernandez-genai-cognitive-infrastructure-review-2026, zhao-genai-higher-order-thinking-meta-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning]
+connected_articles: [abao-genai-critical-thinking-stem-review-2026, ai-overreliance-complex-adaptive-system-2026, akgun-toker-genai-critical-thinking-transactive-memory-2026, avraamidou-ai-colonization-science-education, ayres-critical-ai-literacies-media-literacy-2026, caeai-ai-companions-learning-over-performance-2026, cetin-ai-comparative-reflection-modelling-2026, chen-chatgpt-assisted-teacher-feedback-critical-thinking-2026, cognitive-commons-ai-expertise-regeneration, critical-thinking-paradox-genai-learning-2026, daoism-ai-education-philosophy-2026, davor-ai-supported-learning-higher-order-outcomes-2026, genai-dependence-research-creativity-2026, genai-support-threaten-learning-k20-expert-consensus-2026, genai-use-critical-thinking-moderation-2026, illmann-gen-cor-log-data-indicators-2026, joung-math-error-genai-literacy-2026, kenzhebayeva-ai-role-rotation-pedagogical-model-2026, lara-nieto-critical-thinking-ai-scale-2026, lau-critical-thinking-ai-use-scale-2026, layer-sensitive-cognitive-offloading-writing-2026, lftutor-logical-fallacy-education-2026, li-mroziak-reorienting-critical-ai-literacy, lu-ai-multimodal-writing-critical-thinking-2026, luo-ibl-patterns-llm-bloom-2026, melanou-genai-learning-dynamics-longitudinal-2026, motivational-gain-trumping-cognitive-offloading-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, pearls-epistemic-verification-2026, pedagogy-ai-mistakes, probing-ai-generated-physics-solutions-2026, ren-metacognitive-awareness-genai-reliance-2026, shaw-nave-cognitive-surrender-2026, shojaei-genai-dependence-critical-thinking-employability-2026, student-reception-genai-analogies-computing-2026, vega-baudrit-genai-university-chemistry-education-review-2026, zapata-hernandez-genai-cognitive-infrastructure-review-2026, zhao-genai-higher-order-thinking-meta-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning]
 ---
-
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
 
 > **חשיבה ביקורתית** — היכולת לנתח, להעריך ולסנתז מידע — היא גם מיומנות שכלי AI יכולים לעזור לפתח וגם מיומנות שתלמידים חייבים להחיל בעת שימוש ב-AI. ב[[ai-education|AI בחינוך]] [[research-methods-aied|מחקר]], חשיבה ביקורתית מופיעה בשתי צורות קשורות זו לזו: כמטרת למידה ([[teacher-role|הוראת]] תלמידים לחשוב ביקורתית) וכמגן מפני הסתמכות בלתי-ביקורתית על AI.
@@ -86,6 +85,8 @@ connected_articles: [ai-overreliance-complex-adaptive-system-2026, akgun-toker-g
 - **חשיבה מקוונת ניתנת למדידה מהתנהגות חיפוש, והיא מתפצלת לשניים.** בקרב 459 סטודנטים בשנתם הראשונה עם יומנים ניתנים לניתוח שחיפשו ברשת פתוחה, [[illmann-gen-cor-log-data-indicators-2026|Illmann ואח' (2026)]] מצאו שעיצוב שאילתות ובדיקת דפי תוצאות ייצרו גורמים נפרדים ובלתי-קורלטיביים, כך שציון רכישה יחיד מציג את המבנה באופן מטעה.
 
 [[lara-nieto-critical-thinking-ai-scale-2026|Lara Nieto-Márquez ואח' (2026)]] סיפקו את המדד הראשון שתוכנן במיוחד לחשיבה ביקורתית עם AI, ומצאו ששלושת התחומים המוצעים חופפים יתר על המידה כדי להיפרד: הקורלציות החבויות היו גבוהות מאוד, השונות הממוצעת שנחלצה ירדה מתחת לקורלציות המרובעות, וקריטריון תוקף-הבדלים לא התקיים אף עבור גורם אחד. הציון הכולל אמין, אך הממדים נותרו זמניים.
+
+בעיית המדידה מותקפת כעת ישירות ולא באמצעות מבחנים כלליים. [[lau-critical-thinking-ai-use-scale-2026|Lau ואח' (2026)]] בנו מדד בן 13 פריטים לחשיבה ביקורתית בשימוש ב-AI על פני שישה מחקרים ו-1,341 מבוגרים, עם שלושה ממדים — אימות, מוטיבציה להבין AI ורפלקציה על AI אחראי — תחת גורם מסדר-שני אחד. ראיות הקריטריון שלו נדירות בספרות הזו: הציונים חזו את הדיוק במשימת בדיקת עובדות עם צ'אטבוט, והיתרון גדל כשהכלי לא סיפק ראיה שמישה. האימות נשא את האפקט ההתנהגותי, והמדד היה קשור הרבה יותר לנטייה לחשיבה ביקורתית מאשר לעמדות חיוביות כלפי AI.
 
 ## קשרים למושגים אחרים
 

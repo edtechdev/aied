@@ -1,7 +1,7 @@
 ---
 title: "হ্যালুসিনেশন ঝুঁকি"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-25T07:37:11-05:00"
+updated: "2026-11-28T22:05:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [generative-ai, human-in-the-loop-ai, llm]
@@ -11,9 +11,9 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 connected_concepts: [cognitive-offloading, human-in-the-loop-ai, ai-ed-evaluation, pedagogical-safety, knowledge-tracing, rag, academic-integrity, teacher-role, multimodal, generative-ai, llm, productive-failure]
-connected_articles: [authentic-assessments-generative-ai-pilot-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026, ayres-critical-ai-literacies-media-literacy-2026]
+connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-critical-ai-literacies-media-literacy-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, lau-critical-thinking-ai-use-scale-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026]
 translation_of: concepts/hallucination-risk
-source_updated: "2026-11-24T10:45:00-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: tencent/hy4-flash:free
@@ -21,7 +21,6 @@ ai_assist:
     date: "2026-11-25"
     agent: hermes-agent
 ---
-
 *ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।*
 > **হ্যালুসিনেশন ঝুঁকি** — শিক্ষামূলক প্রসঙ্গে এআই সিস্টেম এমন সম্ভাব্যভাবে সঠিক কিন্তু বাস্তবে ভুল বা কল্পিত তথ্য তৈরি করার বিপদ, যেখানে এই ধরনের ভুল [[learners|শিক্ষার্থীদের]] বিভ্রান্ত করতে পারে, [[trust|বিশ্বাস]] দুর্বল করতে পারে এবং অবৈধ মূল্যায়ন সৃষ্টি করতে পারে। শিক্ষায় হ্যালুসিনেশন বিশেষভাবে গুরুত্বপূর্ণ, কারণ শিক্ষার্থীদের বিষয়ভিত্তিক জ্ঞান এআই-এর ভুল শনাক্ত করার জন্য যথেষ্ট নাও হতে পারে, আবার শিক্ষকরা এআই-উৎপাদিত এমন নির্ণয় বা প্রতিক্রিয়ার ওপর নির্ভর করতে পারেন যা কর্তৃত্বপূর্ণ মনে হলেও ভিত্তিহীন।
 
@@ -67,6 +66,8 @@ ai_assist:
 একটি আলাদা ব্যর্থতার ধরণ হলো অসুস্থ-উপস্থাপিত সমস্যা। [[bauyrzhan-genai-inorganic-chemistry-verification-2026|42টি অজৈব রসায়ন সমস্যার ওপর তিনটি চ্যাটবটের একটি অন্বেষণমূলক বেঞ্চমার্ক]]-এ প্রতিটি চ্যাটবট ত্রুটিপূর্ণ বক্তব্যের আত্মবিশ্বাসী উত্তর দিয়েছে, ত্রুটিটি চিহ্নিত না করেই, স্পষ্টীকরণ না চেয়ে বা অস্বীকার না করেই, এবং অনিশ্চয়তার চিহ্নগুলো কখনো সিদ্ধান্তে পৌঁছায়নি। ব্যর্থতাটি ভুল উত্তর নয়, বরং নীরবভাবে একটি মিথ্যা প্রান্তিকা গ্রহণ করা।
 
 **জ্ঞানতাত্ত্বিক উদাসীনতা একটি পৃথক ব্যর্থতার ধরণ।** [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] প্রমাণগত বাধার সঙ্গে সংযোগহীন সাবলীল ফলাফলকে নামকরণ করেছেন, এবং তার জ্ঞানগত সাক্ষরতা লক্ষ্য করে আত্মবিশ্বাসী, সত্য-শোনা একটি সিস্টেম ও অনুপস্থিত ভিত্তির মধ্যেকার ফাঁককে।
+
+সনাক্তকরণ এক জিনিস; খোঁজার প্রবণতা আরেক জিনিস। [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] দেখেছেন যে এআই ব্যবহারে সমালোচনামূলক চিন্তার একটি পরিমাপে উচ্চতর স্কোর করা প্রাপ্তবয়স্করা GPT-4o তথ্য-যাচাই কাজে সত্যতা বেশি নির্ভুলভাবে বিচার করেছেন, এবং চ্যাটবট কোনো কার্যকর প্রমাণ না দিলে সুবিধাটি আরও প্রশস্ত হয়েছে — যে অবস্থায় হ্যালুসিনেটেড দাবি ধরা সবচেয়ে কঠিন। প্রভাব চালিয়েছে যাচাইয়ের দিকটি, সাধারণ প্রেরণা বা প্রতিফলন নয়, যা হ্যালুসিনেশন মোকাবিলার সক্ষমতাকে এআই-এর প্রতি মনোভাবের বদলে যাচাইয়ের অভ্যাসে স্থাপন করে।
 
 ## সাধারণ ভুল ধারণা
 
