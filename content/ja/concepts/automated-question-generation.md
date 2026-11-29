@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: 自動問題生成
 created: "2026-10-10T22:09:46-04:00"
-updated: "2026-11-29T13:30:34-05:00"
+updated: "2026-11-29T15:58:33-05:00"
 type: concept
 technology: [adaptive-learning, educational-nlp, generative-ai, llm, personalized-learning]
 assessment: [assessment, automated-assessment, automated-question-generation, educational-measurement, formative-assessment]
@@ -80,7 +80,7 @@ AQGにおける中心的な課題は**品質管理**です。
 - **項目作成[[rubrics|ルーブリック]]は、整合性より先に合格する。** GPT-4が生成した27問の化学項目は、22件の二値の項目作成基準のうち平均87.71%を満たしましたが、専門用語を抑えられたのは33.33%、選択肢の長さを揃えられたのは48.15%にとどまり、能力水準の整合性はラッシュモデルが示唆する難易度に対して25.93%の完全一致でした（[[rodemer-ai-generated-mcq-chemistry-assessment-2026|Rodemer et al.（2026）]]）。重要なのはチェックリストではなく、実測された難易度です。
 
 - **認知的レベルの自動ラベル付けは、生成項目にはそのまま適用できない。** 精選された項目バンクで訓練されたブルーム分類法の分類器は、AI生成の問題では性能が崩壊しました——分布内ではマクロF1が0.88から、分布外では0.48と0.20に低下しました——これは、生成項目が平均してはるかに多くの語数を含み（18.2語 対 9.3語）、精選されたコーパスと共有するブルーム誘発動詞が中央値で10.5%にとどまるためです（より近い項目集合では35.1%）。ラベル付けされた分布外データでの再訓練が最大の単一の改善となり、その基準はおよそN > 1,000個のラベル付きサンプルでした（[[bloom-classifier-ai-assisted-questions-2026|Castanares et al., 2026]]）。
-Gemini-2.5-flash は、315 個の Python データサイエンスの Parsons 問題に対して 1,260 個の意味的な妨害選択肢を生成し、750 個（59.52%）がすべての包含チェックに合格しました。コンパイルできたのはその半数強で、コンパイルできたものの 90.78% はプログラムの出力も変えていました（[[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]）。
+- Gemini-2.5-flash は、315 個の Python データサイエンスの Parsons 問題に対して 1,260 個の意味的な妨害選択肢を生成し、750 個（59.52%）がすべての包含チェックに合格しました。コンパイルできたのはその半数強で、コンパイルできたものの 90.78% はプログラムの出力も変えていました（[[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]）。
 
 ## アダプティブ学習と個別最適化における役割
 

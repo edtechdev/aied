@@ -14,7 +14,7 @@ discipline: [writing education]
 confidence: high
 methods: [benchmark]
 ethics: [pedagogical-safety]
-updated: "2026-11-15T16:20:35-05:00"
+updated: "2026-11-29T16:00:00-05:00"
 translation_of: faqs/making-ai-better-at-supporting-learning
 source_updated: "2026-11-13T00:25:09-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
@@ -40,7 +40,7 @@ Treniranje je stvarno i katkad nužno. To je treća ili četvrta stvar koju treb
 
 **2.** Stavite pronalaženje po vlastitim materijalima ispred modela. To je najveći pojedinačni dobitak zabilježen ovdje s obzirom na cijenu i reverzibilan je.
 
-**3.** Izradite poticaj prema svojoj rubrici i iterirajte dok poboljšanje ne stane. Plato je signal da bi treniranje moglo nešto dodati.
+**3.** Izradite poticaj prema svojoj [[rubrics|rubrici]] i iterirajte dok poboljšanje ne stane. Plato je signal da bi treniranje moglo nešto dodati.
 
 **4.** Prilagodite težine s [[llm-training-and-fine-tuning|LoRA-om]] kad je cilj stabilan i uzak: format, rubrika, razina čitljivosti, rječnik domene.
 

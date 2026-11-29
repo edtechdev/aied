@@ -1,7 +1,7 @@
 ---
 title: Transfer dell'apprendimento
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-29T13:30:34-05:00"
+updated: "2026-11-29T15:57:30-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, metacognition, scaffolding, transfer-of-learning]
@@ -115,6 +115,8 @@ Il problema della scala temporale ha ora una formalizzazione. [[cognitive-washou
 Il transfer dell'apprendimento si collega alla [[metacognition|metacognizione]] (auto-monitoraggio della comprensione), alla Teoria del Carico Cognitivo (carico pertinente vs. estraneo), alle [[desirable-difficulties|difficoltà desiderabili]] (lotta produttiva), allo [[scaffolding|scaffolding]] (dissolvenza del supporto), al [[cognitive-offloading|sovra-affidamento]] (dipendenza dallo strumento), e all'[[sociocultural-learning|apprendimento socioculturale]] (l'IA di uso generale opera al di fuori della ZPD completando il lavoro al posto degli studenti). È il ponte tra performance assistita e apprendimento genuino — la distinzione tra [[stanford-evidence-base-ai-k12-2026|Walker (2026)]] e la questione centrale per l'efficacia del [[intelligent-tutoring|tutoring con IA]].
 
 ## Idee sbagliate comuni
+
+**"I guadagni nei compiti assistiti dall'IA dimostrano un apprendimento trasferibile."** Il pattern opposto è quello che l'evidenza trova: **tutti e cinque gli studi** nella sintesi qui riportata mostrano un **transfer negativo o nullo** quando l'IA di uso generale è l'intervento — studenti di matematica delle superiori con voti di pratica più alti che ottengono **circa il 17% in meno** negli esami finali a libro chiuso, e uno studio sulla scrittura di saggi in cui **l'83% non è riuscito a ricordare** le proprie citazioni. La performance assistita immediata è la misura meno trasferibile disponibile.
 
 **"Se uno studente riesce a farlo con l'IA, allora sa farlo."** Questa è la definizione del fallimento, non la sua assenza. Il transfer richiede che la capacità sopravviva alla rimozione del supporto, e gli studi che ne testano la rimozione trovano che la capacità era nello strumento. Un discente che riesce a produrre un manufatto mentre il ragionamento viene svolto altrove è stato addestrato a un'abilità diversa: usare lo strumento.
 

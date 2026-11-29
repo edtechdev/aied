@@ -1,7 +1,7 @@
 ---
 title: Meta-analisi e revisione sistematica
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-08T14:09:36-05:00"
+updated: "2026-11-29T16:01:00-05:00"
 type: concept
 foundations: [ai-education]
 connected_faqs: [reporting-interpreting-aied-research]
@@ -153,6 +153,8 @@ Nel panorama metodologico della base di conoscenza, la meta-analisi e la revisio
 6. **Un p-value di moderatore non corretto non è un risultato.** Khodjaev et al. (2026) riportano tre dei sette moderatori a p < .05 non corretti, nessuno sopravvissuto alla correzione di Holm, eppure la loro discussione definisce supportata la propria ipotesi sul livello di istruzione a padj = .233 ([[khodjaev-genai-outcomes-meta-analysis-2026|Khodjaev et al. (2026)]]). Riportare il valore corretto o riportare il moderatore come nullo.
 
 ## GenAI nell'apprendimento per scenari in ambito sanitario
+
+- **Revisione PRISMA 2020 di GenAI nell'apprendimento per scenari in ambito sanitario.** Neto e colleghi (2026) hanno cercato sistematicamente in cinque basi di dati (9 novembre 2025) studi peer-reviewed su GenAI nella formazione sanitaria basata su scenari, casi, problemi e [[simulation|simulazione]], selezionando 1.151 record fino a 23 studi inclusi e valutati con il [[mixed-methods-research|Mixed Methods]] Appraisal Tool (MMAT). La loro sintesi tematica ha fatto emergere sei temi trasversali ancorati al [[prompt-engineering|design dei prompt]] come specificazione didattica, e ha documentato lacune nella standardizzazione della validazione, nei disegni longitudinali/comparativi e nella quantificazione dell'efficienza — un modello per una revisione sistematica GenAI rigorosa e specifica di un [[medical-education|dominio]].
 
 ## Idee sbagliate comuni
 

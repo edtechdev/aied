@@ -1,7 +1,7 @@
 ---
 title: 활동 이론
 created: "2026-08-26T08:20:00-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-11-29T15:58:31-05:00"
 type: concept
 foundations: [teacher-role]
 pedagogy: [activity-theory-aied, learning-theories, sociocultural-learning]
@@ -73,6 +73,8 @@ AI는 기존 교육 활동 체계에 새로운 **도구/매개 인공물**을 �
 ## 활동 이론과 관련 틀들
 
 활동 이론은 [[sociocultural-learning|사회문화적]] 계열에 속하며, 종종 다른 틀들과 짝지어지거나 대비됩니다. **[[distributed-cognition|분산 인지]]**와 **[[situated-learning|상황적 학습]]**은 맥락과 매개에 대한 강조를 공유하고, **[[community-of-inquiry|탐구 공동체]]**와 실행 공동체(communities of practice)는 집단적 지향을 공유합니다. 그리고 **기술 수용** 모델(예: [[technology-acceptance-model|TAM]])은 활동 이론이 집단적·구조적 차원을 평평하게 만든다고 비판하는, 대비되는 보다 개인 중심의 신념 기반 도입 설명을 제공합니다. AIED 연구에서 활동 이론은 종종 다른 이론들과 결합됩니다 — 예를 들어 교사 전문성 개발 개입 설계에서 [[self-determination-theory|자기결정이론]]과 짝지어지거나, 상황화된 AI 윤리 틀에서 생태학적 체계 이론과 함께 [[raffaghelli-situated-ai-ethics-2026|(Raffaghelli et al., 2026)]].
+
+활동 이론은 [[learning-environments-as-systems|학습 환경을 시스템으로 보기]]가 끌어오는 체계 전통 가운데 하나입니다. 그 활동 체계 — 주체, 대상, 도구, 공동체, 규칙, 노동의 분배 — 는 가장 완전하게 명세된 부분-상호작용 모형이며, 모순이 발전을 이끈다는 그 주장은 활동 이론을 단지 서술이 아니라 진단 도구로 만듭니다.
 
 ## 주요 연구 주제
 

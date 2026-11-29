@@ -1,7 +1,7 @@
 ---
 title: 教育 NLP
 created: "2026-10-10T22:40:12-04:00"
-updated: "2026-11-29T13:30:34-05:00"
+updated: "2026-11-29T15:58:54-05:00"
 type: concept
 confidence: medium
 technology: [educational-nlp, intelligent-tutoring, student-modeling, knowledge-tracing, adaptive-learning]
@@ -47,6 +47,8 @@ connected_articles: [embedding-similarity-clustering-handwritten-physics-2026, l
 - **可読性と[[curriculum-design|カリキュラム]]の整合。** Bird (2026) は、トランスフォーマーのテキスト分類を計算言語学的な特徴量と融合させ、英国のキーステージによって英文学を分類し、F1 0.996 に達しました——[[vocabulary-difficulty-prediction|語彙困難度予測]]と[[llm-item-difficulty-prediction|項目困難度予測]]にとっての、[[educational-measurement|教育測定]]と読解水準の整合のためのデータ駆動型の補完です。
 
 - **生成されたテキストは、それ自体が[[reading-education|可読性の負担]]を抱えています。** Clark ら (2026) は、最近のモデルが、処理研究が理解のコストと結びつける構文——低頻度の n-gram、名詞の重ね合わせ、名詞由来動詞、長い依存関係、短縮された目的格関係節——を、意味を保った言い換えやジャンルを揃えた人間のベースラインと比べて過剰に用いていることを見出し、そのパターンを、明瞭さではなく情報密度を報いる事後訓練に帰しています（[[clark-ai-generated-language-readability-2026|Clark (2026)]]）。したがってテキストの困難度の測定は、モデルが書くものにも当てはまり、単純化を求められる学習者向けのテキストだけにとどまりません。
+
+- **意味的類似性はカリキュラムの整合にとって弱い信号です。** 3,837組の歯科の学習目標と要旨の対を選別したとき、埋め込み検索に自然言語推論の点検を加えても、高い類似度（コサイン0.90〜1.00）で一致した項目の22.9%が中立または矛盾と判定され、専門家がラベル付けした正確さは0.69から0.73に上がりました（[[nlp-reading-lists-dental-education-2026|Yasmin et al. (2026)]]）。
 
 - **説明は帰属と交換可能ではない。** [[shap-llm-rationales-teaching-quality-assessment|Bueno et al. (2026)]]は、SHAP による帰属が[[rubrics|ルーブリック]]得点を確実に動かす文を同定しモデル系列を超えて移行した一方、LLM が生成した理由づけは限定的で一貫性のない影響しか及ぼさなかったことを見出しました——微調整された PLM がプロンプトを付与された LLM を正確さで上回ったにもかかわらず、です。
 - **科学における短答評価。** Morley et al. の[[meta-analysis-systematic-review|スコーピングレビュー]]は、短答科学問題のトランスフォーマーベースの自動採点（2017–2024年初頭）について、BERT 系列のモデルが[[automated-assessment|自由記述の採点]]の分野の主役となったことを、より大きな[[llm|LLM]]が[[prompt-engineering|プロンプティング]]を通じて採用される前に示し、領域知識——追加の事前訓練、ルーブリックや教科書のデータ、メタ学習——で増強されたモデルは、それらを持たないモデルを一貫して上回りました（[[auto-marking-short-answer-science-2026|短答科学問題の自動採点]]）。

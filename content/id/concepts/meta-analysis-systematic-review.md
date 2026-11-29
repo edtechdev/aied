@@ -8,7 +8,7 @@ research_method: [literature review]
 page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation, meta-analysis-systematic-review, research-methods-aied]
-updated: "2026-11-24T17:30:28-05:00"
+updated: "2026-11-29T15:58:00-05:00"
 translation_of: "concepts/meta-analysis-systematic-review"
 source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
@@ -151,6 +151,8 @@ Dalam lanskap metodologis basis pengetahuan ini, meta-analisis dan tinjauan sist
 6. **Nilai p moderator yang tidak dikoreksi bukanlah temuan.** Khodjaev et al. (2026) melaporkan tiga dari tujuh moderator pada p < 0,05 tanpa koreksi, tidak satu pun bertahan setelah koreksi Holm, namun diskusi mereka menyebut hipotesis jenjang pendidikannya didukung pada padj = 0,233 ([[khodjaev-genai-outcomes-meta-analysis-2026|Khodjaev et al. (2026)]]). Laporkan nilai terkoreksinya atau laporkan moderatornya sebagai nol.
 
 ## GenAI dalam Pembelajaran Skenario Layanan Kesehatan
+
+- **Tinjauan PRISMA 2020 atas GenAI dalam pembelajaran skenario layanan kesehatan.** Neto dan kolega (2026) menelusuri lima basis data secara sistematis (9 Nov 2025) untuk studi GenAI yang ditelaah sejawat dalam pendidikan layanan kesehatan berbasis skenario, kasus, masalah, dan [[simulation|simulasi]], menyaring 1.151 rekaman menjadi 23 studi yang disertakan dan dinilai dengan [[mixed-methods-research|Mixed Methods]] Appraisal Tool (MMAT). Sintesis tematik mereka memunculkan enam tema lintas bidang yang berpangkal pada [[prompt-engineering|desain prompt]] sebagai spesifikasi instruksional, dan mendokumentasikan celah dalam standardisasi validasi, desain longitudinal/komparatif, serta kuantifikasi efisiensi — sebuah templat bagi tinjauan sistematis GenAI [[medical-education|khas domain]] yang ketat.
 
 ## Miskonsepsi Umum
 

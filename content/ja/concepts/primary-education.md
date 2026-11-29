@@ -1,7 +1,7 @@
 ---
 title: "初等教育におけるAI"
 created: "2026-11-19T04:10:00-05:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-11-29T15:58:33-05:00"
 type: concept
 pedagogy: [scaffolding, game-based-learning, self-regulated-learning, social-emotional-learning]
 technology: [adaptive-learning, intelligent-tutoring, conversational-ai, generative-ai]
@@ -118,7 +118,7 @@ connected_articles: [ai-elementary-language-education-review-2026, guo-ai-litera
 - **モデルを選ぶ前にデータの置き場所を決める。** 1Bから13Bパラメータの学校内ホストの小型[[llm|言語モデル]]で、学校ネットワークからのみ到達可能とし外部への送信を禁止する構成は、推論の深さと引き換えにアーキテクチャ上のプライバシーを得る。試金石は、指導者が子どものデータに何が起きるかを説明し制御できるかである（[[zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026|Zulfiqar and Iqbal, 2026]]）。
 
 - **[[equity-in-ai-education|公平性]]の梃子として、アクセスではなくスキルを扱う。** オランダの6年生4,497名において、背景と[[learning-gains|達成度]]の結びつきを媒介したのはAI使用の強度ではなくデジタルリテラシーだった（[[ai-divide-ses-personality-primary-education-2026|Wang et al., 2026]]）。
-コンピュータサイエンスの素養がほとんどない韓国の初等教員8名は、6か月間隔週で集まり、ツールを選ぶ段階から、自分たちのクイズ生成器、データ収集アプリ、対話相手を作る段階へと進んだ（[[noh-curators-creators-vibe-coding-cop-2026|Noh, 2026]]）。彼らは単発の技術研修を、その後戻ることのないものと述べ、小さな成功体験と、未完成の仕事を持ち込める常設の場があったことを変化の理由に挙げた。
+- コンピュータサイエンスの素養がほとんどない韓国の初等教員8名は、6か月間隔週で集まり、ツールを選ぶ段階から、自分たちのクイズ生成器、データ収集アプリ、対話相手を作る段階へと進んだ（[[noh-curators-creators-vibe-coding-cop-2026|Noh, 2026]]）。彼らは単発の技術研修を、その後戻ることのないものと述べ、小さな成功体験と、未完成の仕事を持ち込める常設の場があったことを変化の理由に挙げた。
 
 ## 関連領域
 

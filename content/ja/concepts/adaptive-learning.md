@@ -1,7 +1,7 @@
 ---
 title: 適応学習
 created: "2026-10-10T21:52:23-04:00"
-updated: "2026-11-29T13:30:34-05:00"
+updated: "2026-11-29T15:58:33-05:00"
 type: concept
 pedagogy: [scaffolding]
 technology: [cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, student-modeling]
@@ -58,7 +58,7 @@ PRISMA 2020 に準拠したレビューは、959 件の記録を 22 件の高等
 
 二年間の学区を対象とした RCT では、適応のメカニズムではなく導入率が拘束条件でした。登録の手続きを一段階にまとめるだけで、初回セッションの導入率は設計上の変更のみによっておよそ 45% から 83% に上がり、intent-to-treat の伸びは導入率の上昇とともに大きくなりました（[[virtual-tutoring-computer-assisted-learning-takeup-2026|Oreopoulos et al. (2026)]]）。
 
-**適応性を評価する前に、対照条件を揃える。** 中国の農村部の小学校105校、8,647人の学生を対象とした登録済みの[[rct|RCT]]では、AI駆動の[[adaptive-learning|適応的]]CALプログラムが、内容、ハードウェア、スケジュール、ゲーミフィケーション、フィードバックについて非適応版と揃えられました。適応性だけでは、通常のCALに対して−0.037 SDで、その区間は意味のある正の効果を排除しました（[[ma-ai-cal-rct-rural-china-2026|Ma ら（2026）]]）。
+- **適応性を評価する前に、対照条件を揃える。** 中国の農村部の小学校105校、8,647人の学生を対象とした登録済みの[[rct|RCT]]では、AI駆動の[[adaptive-learning|適応的]]CALプログラムが、内容、ハードウェア、スケジュール、ゲーミフィケーション、フィードバックについて非適応版と揃えられました。適応性だけでは、通常のCALに対して−0.037 SDで、その区間は意味のある正の効果を排除しました（[[ma-ai-cal-rct-rural-china-2026|Ma ら（2026）]]）。
 
 44 研究の PRISMA 準拠レビューは、関与に関する文献が[[student-engagement|行動的な関与]]に偏り、行為主体的な関与については最も薄いことを見出し、また新奇性効果——ALEKS と W-Pal の縦断的研究において、ツールの新奇性が薄れた後に時間の経過とともに関与が低下する現象——を報告しています（[[simon-student-engagement-adaptive-learning-2026|Simon, Zeng & Fryer (2026)]]）。
 

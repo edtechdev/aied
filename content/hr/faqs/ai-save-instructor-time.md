@@ -6,7 +6,7 @@ weight: 78
 foundations: [ai-literacy, educational-development, teacher-role]
 assessment: [ai-feedback-quality]
 audience: [instructors, faculty developers]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-11-29T16:00:00-05:00"
 type: faq
 translation_of: faqs/ai-save-instructor-time
 source_updated: "2026-11-21T11:03:45-05:00"
@@ -25,7 +25,7 @@ ai_assist:
 
 Oboje opisujete isti alat. On štedi vrijeme na sastavljanju materijala koji biste ionako uređivali, a troši vrijeme kada ga usmjerite na prosudbu o određenom studentu. Hoće li ušteda postati vaša, ovisi o odluci koju većina nastavnika nikada ne donese: čemu služe vraćeni sati.
 
-Osnovni zaključak za sastanak: predajte prvi nacrt i zadržite prosudbu. Skice nastavnih jedinica, riješeni primjeri, pitanja za raspravu, [[formative-assessment|formativna]] pitanja za provjeru, alternativna objašnjenja, formulacije rubrika i rutinski administrativni tekst posao je koji možete specificirati, provjeriti i ispraviti. Ciljevi, završne ocjene i svaka prosudba o određenom učeniku ostaju uz vas. Imenujte što oslobođeni sat kupuje, jer dokazi o uštedi vremena dokazi su o tome kamo vrijeme odlazi.
+Osnovni zaključak za sastanak: predajte prvi nacrt i zadržite prosudbu. Skice nastavnih jedinica, riješeni primjeri, pitanja za raspravu, [[formative-assessment|formativna]] pitanja za provjeru, alternativna objašnjenja, formulacije [[rubrics|rubrika]] i rutinski administrativni tekst posao je koji možete specificirati, provjeriti i ispraviti. Ciljevi, završne ocjene i svaka prosudba o određenom učeniku ostaju uz vas. Imenujte što oslobođeni sat kupuje, jer dokazi o uštedi vremena dokazi su o tome kamo vrijeme odlazi.
 
 ## Kratka verzija
 
@@ -47,6 +47,8 @@ Drugi skup podataka u istom radu, više od 104.000 poruka od preko 15.000 edukat
 
 To je preraspodjela, a ne smanjenje: ono što dobivate od [[generative-ai|generativne umjetne inteligencije]] jest razlika između prazne stranice i nacrta koji je dovoljno određen da se s njim možete prepirati.
 
+Dva pokusa o nastavničkim odlukama stavljaju isti nalaz na sat. U 68 engleskih srednjih škola vrijeme pripreme nastave za prirodoslovlje u 7. i 8. razredu palo je s 81,5 na 56,2 minute tjedno, ušteda od 25,3 minute, bez otkrivenog gubitka kvalitete ([[roy-chatgpt-lesson-preparation-nfer-2024|Roy i sur., 2024]]). Doza je bila mala i smanjivala se: alat je pokrio 39% predloženih nastavnih jedinica u prvih pet tjedana i 29% u sljedećem razdoblju. Pokus s alatom Aila u osnovnim školama našao je vrijeme planiranja od 2,51 sat tjedno nasuprot 3,32, petinu manje, na alatu koji je dosegnuo 7% nastavnih jedinica i opadao tijekom semestra ([[roy-aila-lesson-planning-teacher-choices-2026|Roy i sur., 2026]]).
+
 ## Uskladite zadatak s onim što alat radi dobro
 
 Kvaliteta je neravnomjerna u obrascu koji je dovoljno stabilan da se prema njemu planira. Neovisni ocjenjivači preferirali su verzije zaključaka nastavnih jedinica i izlaznih listića koje je dala umjetna inteligencija u 59,7% slučajeva pred materijalima koje su osmislili stručnjaci, a materijal umjetne inteligencije za srednjoškolski sadržaj u 59,2% slučajeva. Ušteda raste i tamo gdje je vaše samopouzdanje najniže: poučavanje izvan vlastitog predmeta slučaj je s najvećim jazom između onoga što vam alat daje i onoga što biste napisali sami.
@@ -54,6 +56,8 @@ Kvaliteta je neravnomjerna u obrascu koji je dovoljno stabilan da se prema njemu
 Dvije kategorije idu u suprotnom smjeru. Na materijalu za osnovnoškolsku razinu ljudi su preferirani u otprilike 65% slučajeva zbog razvojne primjerenosti. Ciljane [[scaffolding|postupne potpore]] za [[multilingual-learning|višejezične]] [[learners|učenike i studente]] u [[special-education|posebnom obrazovanju]] vraćale su se neutralne, a ne pogrešne, što je gore nego što zvuči, jer neutralnu potporu gradite iznova od početka.
 
 Test koji to predviđa prije nego što potrošite večer: možete li specificirati zahtjev dovoljno precizno da provjerite izlaz? Izlazni listić o jednom cilju, da. Odgovara li odlomak određenom devetogodišnjaku koji čita dvije godine ispod razine razreda, ne.
+
+Obuka je slučaj koji čisto razdvaja dva učinka. U pokusu s tri kraka pristup ChatGPT-u smanjio je vrijeme pripreme za 34%, a prethodna obuka smanjila ga je za dodatnih 21%, dok dodatna obuka nije proizvela dodatni dobitak u zaslijepljenim ocjenama kvalitete ([[appel-genai-teacher-lesson-preparation-experiment-2026|Appel i sur., 2026]]). Brže i bolje razišli su se: obučena strategija bila je brža, a ne bolja.
 
 ## Dajte vraćenom satu odredište
 

@@ -1,7 +1,7 @@
 ---
 title: グループ学習
 created: "2026-10-10T22:38:13-04:00"
-updated: "2026-11-29T13:30:34-05:00"
+updated: "2026-11-29T15:58:33-05:00"
 type: concept
 foundations: [academic-integrity, agency]
 pedagogy: [collaborative-learning]
@@ -12,7 +12,7 @@ audience: [instructors, learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/group-work
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-11-29T15:45:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:

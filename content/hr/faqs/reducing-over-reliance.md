@@ -12,7 +12,7 @@ ethics: [trust-calibration]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers]
 level: [higher ed, secondary, k 12]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-11-29T16:00:00-05:00"
 translation_of: faqs/reducing-over-reliance
 source_updated: "2026-11-27T18:15:00-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
@@ -126,6 +126,16 @@ Povratna informacija koja cilja na stabilno uvjerenje djeluje prije početka zad
 
 Formulacija pitanja manje je važna od njegova položaja. Prije cjeline pitajte što učenik očekuje da će biti teško i zašto. Tijekom nje pitajte na kojem su koraku zapeli i što su pokušali. Promišljanje na kraju projekta uglavnom bilježi što se dogodilo, i zato tako malo mijenja. Držite predviđanje na istoj stranici kao i rad, da usporedba na kraju ne zahtijeva traženje po arhivi.
 
+## Mogu li učenici to naučiti prepoznati?
+
+Da, uz ogradu koja je važna za planiranje. Učenici mogu naučiti primijetiti kada alat misli umjesto njih, ali vještina dolazi iz vježbe procjene izlaza prema standardu, a ne iz češće upotrebe alata. Učenik koji nikada nije dobio kriterije za dobar odgovor nema s čime usporediti odgovor modela. [[yu-verification-without-criteria-2026|Yu i kolege (2026)]] rezultat nazivaju provjerom bez kriterija.
+
+Njihov pregled 65 studija našao je praćenje i procjenu u gotovo svakoj studiji, a nijednu studiju koja je učenike poučavala kriterijima po kojima treba prosuditi izlaz umjetne inteligencije. Intervencije su poticale stanke i objašnjenja, što može proizvesti izgled promišljanja bez standarda prema kojem bi se promišljalo. Praktična je implikacija navesti kriterije prije prvog upita, a zatim zamoliti učenika da ih primijeni na izlaz.
+
+Dokazi o osposobljavanju obećavaju i neizravni su. [[ai-literacy-evidence|Intervencije za pismenost u području umjetne inteligencije]] daju veće dobitke kad se nalaze unutar disciplinarnog zadatka i provode više od jednom, a kontinuum od pet faza utemeljen je na praksi, a ne validiran. [[suazo-cognitive-offloading-critical-autonomy-review-2026|Suazo i kolege (2026)]] našli su da pedagogija i dizajn procjene posreduju ishod više nego tehnologija. Nijedna studija ovdje ne ispituje prenose li učenici to prepoznavanje u zadatak bez pomoći tjednima kasnije. Tretirajte to kao rutinu kojoj se može poučavati, s mjerljivom okladom: jedna rečenica s kriterijima prije upita, jedna provjera nakon izlaza i usporedba bez pomoći koja pokazuje smanjuje li se jaz.
+
+Verzija te rutine za učenike nalazi se u [[study-with-ai|učenju s umjetnom inteligencijom]].
+
 ## Očekujte da će se rizik zgusnuti
 
 [[lodge-loble-cognitive-offloading-2026|Lodge i Loble (2026)]] smještaju rizik u [[prior-knowledge|prethodno znanje]] i samoregulaciju i imenuju **metakognitivni [[equity-in-ai-education|jaz u ravnopravnosti]]**: dobra upotreba umjetne inteligencije traži resurse koje početnici nemaju, pa učenici kojima je praksa najpotrebnija najvjerojatnije delegiraju samo učenje. Navode da 80% australskih učenika već upotrebljava umjetnu inteligenciju i da to čini dvije trećine nastavnika u nižim razredima srednje škole (OECD 2025).
@@ -170,7 +180,7 @@ Ostaje vam razumna oklada, jeftino napravljena. Promijenite jedan zadatak, zadr�
 
 **„Neće li slabiji učenici jednostavno pasti na provjeri bez pomoći?“** Ponekad hoće, a taj je rezultat informacija, a ne presuda. Provjera bez alata na kojoj većina razreda padne kaže da je praksa nosila učinak, što je upravo ono što ste trebali znati. Odvagnite je kao dokaz, ponovno poučite ono što otkrije i ponudite drugi pokušaj na paralelnom zadatku. Nijedna studija ovdje ne ispituje oporavlja li ponovno poučavanje nakon neuspjele provjere bez pomoći učenje, pa je taj dio vaša profesionalna prosudba.
 
-**„Neki moji učenici upotrebljavaju umjetnu inteligenciju kao poštenu postupnu potporu. Trebam li ih zaustaviti?“** Ne. Učenik koji pročita nagovještaj, pokuša korak i provjeri rezultat čini duplikativno rasterećenje koje preživi uklanjanje alata. Želite zadatak koji tu upotrebu drži dostupnom, a izvršnu verziju čini manje nagrađujućom, a to je pitanje onoga što zadatak prikuplja i što rubrika plaća.
+**„Neki moji učenici upotrebljavaju umjetnu inteligenciju kao poštenu postupnu potporu. Trebam li ih zaustaviti?“** Ne. Učenik koji pročita nagovještaj, pokuša korak i provjeri rezultat čini duplikativno rasterećenje koje preživi uklanjanje alata. Želite zadatak koji tu upotrebu drži dostupnom, a izvršnu verziju čini manje nagrađujućom, a to je pitanje onoga što zadatak prikuplja i što [[rubrics|rubrika]] plaća.
 
 **„Dokazi su slabi, pa zašto bilo što mijenjati?“** Slabi su na određenim mjestima, koja gornje granice imenuju. Ono što je dosljedno u studijama jest smjer: smještaj, vidljiva provjera i mjerenje bez pomoći. Jedan promijenjen zadatak, uz zadržan rezultat bez pomoći, dovoljno je mala oklada da se na toj osnovi izvede.
 

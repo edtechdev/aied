@@ -1,7 +1,7 @@
 ---
 title: 경험 학습
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-29T13:50:01-05:00"
+updated: "2026-11-29T15:58:31-05:00"
 type: concept
 pedagogy: [active-learning, embodied-learning, experiential-learning, project-based-learning]
 level: [higher ed]
@@ -36,7 +36,7 @@ connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, genai-coun
 
 ## 들어가며
 
-경험 학습은 [[active-learning|능동적 학습]], [[project-based-learning|프로젝트 기반 학습]], [[embodied-learning|구현된 학습]], [[simulation|모의]]과 밀접하게 관련되어 있습니다. 그것은 AI, 사이버보안, [[educational-robotics|로봇공학]] 교육에 특히 적절한데, 학생들이 강의만이 아니라 응용 맥락에서 도구와 시스템으로 작업하며 기술을 발전시키기 때문입니다. 핵심 근거는 [[higher-ed|고등 교육]] 전문가 준비에서의 이론-실무 간극을 메우는 것입니다.
+경험 학습은 [[active-learning|능동적 학습]], [[project-based-learning|프로젝트 기반 학습]], [[embodied-learning|구현된 학습]], [[simulation|모의]]과 밀접하게 관련되어 있습니다. 그것은 AI, 사이버보안, 로봇공학 교육에 특히 적절한데, 학생들이 강의만이 아니라 응용 맥락에서 도구와 시스템으로 작업하며 기술을 발전시키기 때문입니다. 핵심 근거는 고등 교육 전문가 준비에서의 이론-실무 간극을 메우는 것입니다.
 
 ## 지식베이스의 연구에 경험 학습이 나타나는 방식
 
@@ -54,6 +54,8 @@ connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, genai-coun
 ## AI 지원 교육과정에서의 직접 손대는 학습의 두 형태
 
 AI 지원 [[design-education|설계 교육]]에서의 직접 손대는 학습에 관한 동료 검토 연구 32건에 관한 주제 검토([[hands-on-learning-necessity-age-of-ai-review-2026|Yu, Liu & Zhu, 2026]])는 AI가 경험 학습을 대체하기보다 재조직한다고 주장하며, 지식베이스의 다른 출처들이 붕괴시키는 경향이 있는 구분을 끌어냅니다: 신체적 행동, 도구, 자료에 의존하는 *체화된 직접 손대기*와, 계속된 조작, 판단, AI 생성 산출물의 조정을 통해 발전하는 *인지적 직접 손대기*. 둘은 같은 행동–피드백–성찰–정련 순환을 돌지만, 서로 다른 원천에서 피드백을 끌어냅니다 — 첫 번째 경우 실제적 자료 저항, 두 번째 경우 언어와 시각 결과 — 그러므로 둘은 동등하거나 서로 대신할 수 있는 것으로 취급되어서는 안 됩니다. 그 검토의 경계는 생성 효율성이 탐색 단계를 압축할 수 있다는 것입니다: 포함된 여러 연구는 감소된 탐색적 스케치와 점진적 시행착오를 보고하므로, AI가 가능하게 하는 더 많은 반복이 더 큰 반복적 깊이를 뜻할 필요는 없으며, 학생들은 직접 손대는 작업을 교육적으로 만드는 실패와 자료 제약의 조우를 놓칠 수 있습니다. 이와 일관되게, 검토된 작업에서 [[prompt-engineering|프롬프트 작성]]만으로는 [[creativity|창의성]]가 오르지 않았던 반면 다단계 조작(생성, 수정, 선택)은 그랬습니다 — 학습이 생성이 아니라 학습자의 판단에 놓인다는 것을 다시 위치짓습니다.
+
+경험 학습은 [[active-learning|능동적 학습]], [[project-based-learning|프로젝트 기반 학습]], [[embodied-learning|구현된 학습]], [[simulation|모의]], [[educational-robotics|교육용 로봇공학]], 그리고 [[higher-ed|고등 교육]]의 전문가 준비와 연결됩니다.
 
 업무 통합 경험이 고급 역량의 구속 조건이 될 수 있습니다: 스마트 제조 랩의 후원 캡스톤 프로젝트 89건에 걸쳐, [[career-development-and-readiness|Workforce Readiness]] Level 6에서 7로의 발전은 추가 강좌가 아니라 산업에 내장된 배치에 의해 관문이었습니다([[workforce-readiness-smart-manufacturing-wrl-2026|Smith 등(2026)]]).
 

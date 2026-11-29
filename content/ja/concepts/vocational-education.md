@@ -10,7 +10,7 @@ audience: [instructors, curriculum designers, institutions]
 level: [adult learning, higher ed]
 connected_resources: [unesco-2026-integrating-ai-in-tvet-guide]
 confidence: high
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-11-29T15:58:10-05:00"
 source_updated: "2026-11-28T17:05:00-05:00"
 translation_of: concepts/vocational-education
 translation_note: 英語ページの自動翻訳です。母語話者による確認はまだ行われていません。
@@ -49,7 +49,7 @@ connected_articles: [wang-legacy-curriculum-ai-cte-renewal-2026, ai-vocational-e
 
 AI in VETで独特なのは、その分野が求めると言うものと実際に作るものとの間の隔たりです。[[constructivist|構成主義的な理論]]は広く標榜される一方、行動主義的なドリル・アンド・プラクティスシステムが支配的で、学習者主体性のあるデザインは稀なままです。繰り返し現れるデザインの問いは、AIが教授を提供できるかどうかではなく、力量を生み出す実践を追いやることなく、人員をかけるのに費用のかかる職業学習の部分——現実的なシナリオ、適時のフィードバック、役割を演じられる相手、口頭の証拠——を吸収できるかどうかです。
 
-- ツールが今できることに追随するカリキュラムは、近代化しようとする職業そのものを[[deskilling|技能喪失]]に追いやる危険があります。
+ツールが今できることに追随するカリキュラムは、近代化しようとする職業そのものを[[deskilling|技能喪失]]に追いやる危険があります。
 
 ## 職業教育訓練におけるAIの現れ
 

@@ -1,7 +1,7 @@
 ---
 title: 教授学的パートナーシップ
 created: "2026-10-10T22:46:00-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-11-29T15:58:33-05:00"
 type: concept
 foundations: [agency, curriculum-design, learning-design, teacher-role]
 pedagogy: [collaborative-learning, pedagogical-partnerships, pedagogy, student-engagement]
@@ -64,6 +64,7 @@ connected_articles: [guided-inquiry-genai-course-policy-2026, lo-co-creating-cus
 
 - **AI 政策の共設計者としての学生。** 学生に AI の規則を押しつけるのではなく、パートナーシップは学生を、コースおよび機関レベルの AI 政策の共創者として位置づけます。例えば、学生が[[generative-ai|生成 AI]]コース政策を共設計した探究型学習の活動は、研修、標準化された開示、制度的支援、意思決定への関与をめぐる学生の優先事項を表面化させました（[[guided-inquiry-genai-course-policy-2026|Hingle and Johri (2026)]]）。
 - **AI ツールの共創者としての学生。** students-as-partners の枠組みの中で、学生は教授法上の目標と整合した独自の AI[[conversational-ai|チャットボット]]を共設計し、改良してきました——このアプローチは SaP のパラダイムを AI ツール自身にまで広げ、責任ある AI イノベーションにおいて学生の声を中心に位置づけます（[[lo-co-creating-custom-gpts-sap-2026|Lo (2026)]]）。
+- **大規模な共創と、慎重な測定。** 710 人の学生が履修するソフトウェア設計コースでは、学生たちは[[intelligent-tutoring|AI 家庭教師]]を*使う*のではなく、ピアのために自ら構築しました。設計の自由度が最大の肯定的テーマ（22.3%）であり、不明確な指示が最大の不満（23.7%）でしたが、知覚された学習はクイズ得点と r = 0.161 から 0.315 の範囲でのみ相関し、設計には統制群がありませんでした（[[zangari-student-created-ai-agents-codesigned-instruction-2026|Zangari et al. (2026)]]）。ツールを構築することはもっともらしい教授法であり、この証拠からすれば未証明のものでもあります。だからこそ、その根拠は成果の向上ではなく設計活動そのものに置かれるのです。
 
 - **[[self-assessment|自己評価]]によって評価される、クラス全体の共設計。** 情報学プログラムの一年次コースでは、学生と教員が第 1 週にコースの目標と政策を共設計し、学期を通じてそれらを再検討しました。最終成果物ではなく、個人の目標、チームの目標、共有された[[rubrics|ルーブリック]]に対して、学生が自分自身と自分のグループを評価しました（[[maybee-disruptive-partnerships-sap-2025|Maybee, LeGrand & Fundator (2025)]]）。
 - **評価と AI における共創。** 学生とスタッフのパートナーシップは、コース課題の評価において AI 生成の成果物を共評価し、評価規準を共設計してきました。これにより、AI の利点と限界についての理解が深まり、[[self-regulated-learning|自己調整学習]]が支えられました（[[williams-ingle-assessment-co-creation-ai-2025|Williams and Ingle (2025)]]）。

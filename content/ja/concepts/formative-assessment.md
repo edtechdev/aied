@@ -1,7 +1,7 @@
 ---
 title: 形成的評価
 created: "2026-10-10T21:53:10-04:00"
-updated: "2026-11-29T13:30:34-05:00"
+updated: "2026-11-29T15:58:54-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding]
@@ -48,10 +48,16 @@ connected_articles: [llm-multi-agent-conversation-assessment-2025, causal-modeli
 
 AIシステムは複数のモダリティにわたり形成的評価の設問を生成しますが、信頼性は型によって異なります。
 
+- **多肢選択問題：** [[code-gen|Duan et al.（2026）]]は、7つの教育学的次元にわたって検証したとき、[[agentic-ai|エージェント型AI]]がコーディング理解のための多肢選択問題を確実に生成できることを示しています——成功率は概念の整合で**98.6%**、フィードバックの質で**79.9%**に達し、AIが検証可能な次元で最も強く、教授上の判断の次元で最も弱いことを示唆します。これはより広く[[automated-question-generation|自動問題生成]]につながります。
+- **各選択肢に付されたフィードバック。** [[cassano-llm-mcq-video-transcripts-2026|Cassano et al.（2026）]]は、生成プロンプトにItem-Writing Flawsのチェックリストを埋め込み、自己完結した幹、正解1つ、誤答3つ、そして各選択肢への短いフィードバックを返す多肢選択項目を構築しています。
+- **構成ではなく改良。** 同じ研究で、7名の教員が自分のMOOC動画から取った257項目を判定し、準備時間が最大80%減ると見積もり、自分たちの役割をゼロから構成することではなく、使える草稿を改良することだと述べています。
+
 - **易しすぎる生成問題集は形成的な情報を与えない。** 10週間の導入において、AIが生成した練習問題の約70%はすべての学生が正答しました（p = 1.0）。そのため15分から20分ごとに実施された低リスクの小テストは好評でしたが、教授を適応化するための識別情報はほとんど含んでいませんでした（[[student-llm-use-ai-question-difficulty-data-science-2026|An & Wang（2026）]]）。
 - **自動エッセイ採点：** マルチエージェントのフレームワーク（例えばMASS）は、[[automated-essay-scoring|エッセイ採点]]において単体の[[llm|LLM]]よりも一貫性を改善しますが、マルチエージェントによる採点決定の[[explainable-ai|解釈可能性]]は未解決の課題です。
 - **形成的採点のパイプライン：** [[cotal-formative-assessment-scoring-2026|CoTAL]]は、Chain-of-Thoughtプロンプティングを[[active-learning|アクティブラーニング]]とEvidence-Centered Designと結合し、人間がループに入る[[prompt-engineering|プロンプトエンジニアリング]]によって汎化可能な形成的評価の採点を生み出します。
 - **高頻度の[[automated-assessment|自動採点される評価]]：** [[automated-formative-assessments-a-level-sciences|Aレベル理科における自動形成的評価]]は、高頻度で自動採点される形成的評価が[[learning-gains|学習成果]]に与える影響を調べます。[[science-education|理科]]における短答式自動採点のスコーピングレビュー（2017年〜2024年初頭）は、この形成的短答式のユースケースが実際に牽引力を持つ分野であることを確認しています。BERT系モデルは2021年まで自動採点を支配し、その後~2022年からより大きな[[llm|LLM]]のプロンプティングに移り、ドメイン拡張・[[rubrics|rubric-aware]]・Chain-of-Thoughtのモデルが最も良好な成績を収めました — しかしレビューが求める包括的な評価と、未解決の[[bias-mitigation|公平性]]と説明可能性のギャップは、そうしたシステムを媒介されない[[summative-assessment|総括的]]・高リスクな利用に拡張することに警鐘を鳴らしています（[[auto-marking-short-answer-science-2026|Morley et al.（2026）]]）。
+
+- **ゲーミフィケーションされた小テストは、教えることなく楽しめることがある。** 34名の音楽学の学部生は、従来のチュートリアル指導との比較で適応的なAI小テストを最も低く評価し（5点満点でM = 2.74）、推奨するかどうかで21対13に分かれましたが、推奨は話題の理解（3.81対3.62、p = 0.420）ではなく、アプリの使用感（今後の利用3.52対1.54）を追っていました（[[lee-ai-music-quiz-disciplinary-thinking-2026|Lee et al.（2026）]]）。
 
 ## AIが生成するフィードバック
 

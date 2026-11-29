@@ -1,7 +1,7 @@
 ---
 title: "Hogyan ellenőrizzem, hogy az MI-vel generált kvíz- és vizsgakérdések valóban jók-e?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T16:18:05-05:00"
+updated: "2026-11-29T15:58:21-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, redesign-assessment-ai-era, checking-whether-educational-ai-works, does-ai-help-students-learn]
 weight: 78
@@ -24,7 +24,7 @@ ai_assist:
 
 *Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*
 
-Húsz kérdést kér az előadásjegyzeteiből. Válaszkulcsokkal, magyarázatokkal, nehézségi címkékkel és Bloom-taxonómiai kategóriákkal jönnek vissza, egy formázott dokumentumban, amely késznek látszik. A neve mindjárt rákerül.
+Húsz kérdést kér az előadásjegyzeteiből. Válaszkulcsokkal, magyarázatokkal, nehézségi címkékkel és [[bloom-taxonomy|Bloom-taxonómiai]] kategóriákkal jönnek vissza, egy formázott dokumentumban, amely késznek látszik. A neve mindjárt rákerül.
 
 Íme a rövid válasz: a generált kérdések jelöltek, nem értékelés. Oldjon meg mindegyiket maga, ellenőrizze, mit követel meg az item a diáktól ténylegesen, és tudja meg, hogyan válaszolnak rá a diákok, mielőtt számít. A két legnagyobb vizsgálatban az érdekes jel nem az, hogy a generálás működik, hanem hogy hol vall kudarcot. A kurzusspecifikus munkafolyamaton belüli iteratív generálás használható feleletválasztós vizsgákat termelt 71 egyetemi osztályban ([[assessing-quality-ai-generated-exams-field-2025|Isley és mtsai, 2025]]). Egy adattudományi auditban 311 telepített kérdés esetében a modell nehézségi címkéi csaknem tökéletesen követték az általa mellé generált Bloom-szinteket (Spearman ρ = 0,90), miközben a diákok tényleges pontszámait ρ = 0,06 szinten követték ([[student-llm-use-ai-question-difficulty-data-science-2026|An és Wang, 2026]]). A címke a prompt leírása volt, nem az item mérése.
 
@@ -60,7 +60,7 @@ Ezután az illeszkedést ellenőrizze: a válaszolás bizonyítékot szolgáltat
 
 Olvassa a megfogalmazást úgy, ahogy egy diák olvasná. Jelen van-e a szükséges információ, és eltávolították-e a konstruktumához nem kapcsolódó kétértelműséget?
 
-Nézze az opciókat és a pontozási szabályokat együtt. Valószínűek-e és különböznek-e egymástól és a kulcstól a zavaró opciók, és elismeri-e a kulcs azokat a jogos alternatív válaszokat, amelyeket a rubrikája pontozna?
+Nézze az opciókat és a pontozási szabályokat együtt. Valószínűek-e és különböznek-e egymástól és a kulcstól a zavaró opciók, és elismeri-e a kulcs azokat a jogos alternatív válaszokat, amelyeket a [[rubrics|rubrikája]] pontozna?
 
 Végül kérdezze meg, kit zár ki az item. Az olvasási terhelés, a kulturális kontextus, a vizuális elemek és a formázás a kimenethez nem kapcsolódó követelményeket róhat. Egy többnyelvű vagy fogyatékossággal élő diák esetében egy item, amely a gyors olvasást jutalmazza, valami olyasmit mér, amit nem szándékolt, és a [[differential-effects-across-learner-groups|alcsoportok teljesítménye]] az, ahol ez megmutatkozik.
 

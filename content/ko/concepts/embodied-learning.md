@@ -1,7 +1,7 @@
 ---
 title: 구현된 학습
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-11-29T15:58:31-05:00"
 type: concept
 foundations: [computational-thinking]
 pedagogy: [active-learning, embodied-learning, situated-learning]
@@ -49,14 +49,13 @@ connected_articles: [fonteles-embodied-learning-human-in-the-loop-multimodal-202
 - **이해의 증거로서의 제스처:** [[multimodal-embodied-cognition-oral-explanations-2026|Morphew et al.]]는 컴퓨터 비전 제스처 추적을 [[llm|대규모 언어 모델]] 음성 분석과 통합하여, 공학 학생들의 통계 개념 이해가 말과 제스처를 모두 통해 표현된다는 것을 보여줍니다. 높은 신뢰도의 설명적 제스처는 특정 개념(특히 평균) 주변에 모이며, 제스처–말의 긴밀한 결합은 정합적인 개념적 담론을 신호하고, 그 괴리는 발전 중인 아이디어를 표시합니다 — 이는 구현된 행동을 학습 메커니즘으로서뿐 아니라 [[multimodal|멀티모달 학습 분석]]을 통한 [[assessment-validity|평가]]의 증거로 자리매김합니다.
 - **언어 전용 촉진자는 탐구를 말할 수 있는 것 쪽으로 끌어당깁니다.** 석사 과정 유체 정역학 실험실에서 학생들은 Gemini 기반 촉진자가 새 현상에 적용하러 합류하기 전에 손으로 부력 모형을 만들었습니다. 세 쌍에 걸쳐 AI는 ISLE 순서를 유지했지만 "그냥 알려 달라"고 압박받자 아무도 측정하지 않은 질량 값을 만들어 냈고, 한 원격 참가자는 물리적으로 정확하지만 깔끔하고 비구현적인 순환을 완료했습니다([[embodied-inquiry-ai-facilitator-physics-2026|Tufino & Damiani, 2026]]). 설계 교훈은 대체가 아니라 순서입니다: 먼저 몸으로 모형을 만들고, 그다음 언어 모형이 그것을 적용하도록 하십시오.
 
-## 구현된 학습이 이 문서고의 연구에 드러나는 방식
-
 ## 구현된 지능과 비구현된 AI에 대한 비판
 
 이 문서고의 구현 연구에서 두 번째이자 더 이론적인 흐름은 AI-[[sociocultural-learning|매개 학습]]에서 *몸*의 역할 — 물리적 로봇을 통해서가 아니라, [[ai-technologies|AI 시스템]] 그 자체가 구현되는지(또는 구현될 수 있는지)의 문제를 통해서 — 을 다룹니다. 이 연구는 추상적 정보 처리에 기반한 상징적이고 비구현된 AI 모형의 지배에 도전합니다:
 
 - **설계 원리로서의 구현된 AI.** **E3-HOT 틀**은 ([[cognitive-offloading|인지적 아웃소싱]]을 부추리기보다) 학습자의 인지적 행위성과 [[critical-thinking|고차원적 사고]]를 지탱하기 위해, AI가 가상–실재 통합 학습 환경 안에서 *구현된 지능* — 상황적 내재화, 구현된 참여, 인지적 창조 — 을 중심에 두고 설계되어야 한다고 주장합니다.([[zhu-e3-hot-embodied-intelligence-sustainable-learning|Zhu, 2026]])
 - **비구현된 [[generative-ai|생성 AI]]의 한계.** 후인지주의 학술 연구는 현재의 GenAI 시스템에 고유감각, 멀티모달 행위성, 구현된 실천이 결여되어 있다고 주장하고, 상황성, 창발, 감각운동적 결합에 뿌리를 둔 "구현된 AI"를 옹호하며, 인간–[[student-ai-interaction|AI 상호작용]]을 위한 지각–[[affective-computing|정서]]적 안무를 제안합니다.([[videla-embodied-ai-education-choreography|Videla, 2026]])
+- **인액티비즘은 인지를 구조적 결합 속으로 옮깁니다.** [[videla-why-education-cannot-be-automated-2026|Videla, Ross, Aros(2026)]]는 인지가 표상적인 것이 아니라 구성적으로 세계에 속한다고 보는 급진적·확장적 인액티비즘을 전개하며, 따라서 교육 기술은 내용을 전달하는 인지 도구가 아니라 지각과 공동 행위를 확장하는 생태적 참여자가 됩니다.
 - **구현, 상황성, 사회적 구성.** [[science-education|과학 학습]]에서 AI 도구는 디지털 실천 공동체와 경계 횡단을 가능하게 하는 "매개 산물"로 기능하며, 구현된 실제적 탐구를 실세계 및 학제간 맥락에 연결합니다.([[li-ai-science-situated-learning-teachers-2025|Li, 2025]]) 이것은 구현을 [[situated-learning|상황 학습]]과 [[distributed-cognition|분산 인지]]에 묶습니다.
 
 구현된 학습은 [[educational-robotics|교육에서의 로봇]], [[educational-robotics|교육에서의 로봇]], [[educational-robotics|교육에서의 로봇]], [[active-learning|능동적 학습]], [[experiential-learning|경험 학습]], [[situated-learning|상황 학습]], [[distributed-cognition|분산 인지]], [[computational-thinking|컴퓨팅 사고]], 그리고 [[social-emotional-learning|사회정서학습]]과 연결됩니다.

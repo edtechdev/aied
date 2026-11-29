@@ -1,7 +1,7 @@
 ---
 title: 창의성
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-11-29T15:58:31-05:00"
 type: concept
 foundations: [critical-thinking, design-thinking]
 pedagogy: [constructivist, problem-solving]
@@ -77,6 +77,8 @@ connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-c
 
 - **신체화는 고르게 보답하지 않습니다.** 물리적 로봇과 높은 창의성을 가진 모형을 짝지은 것이 인간-인간 및 텍스트 기반 협력에 비해 독창성을 유의미하게 높인 반면, 인간 조건과 텍스트 기반 조건은 심상과 음성에서 우위를 유지했습니다. 이는 로봇이 양식을 개선하지 않으면서 AI의 산출물을 증폭시킨다는 신체화의 역설입니다([[enhancing-creative-writing-with-robot-llm-integration-the-interplay-of-embodimen|Liu & Song(2026)]]).
 - **AI 시대에 인간의 창의성을 재확인하기.** 생성형 AI의 등장은 교육 분야로 하여금 인간 창의성의 가치를 재확인하도록 요구합니다. 예술·디자인 교육을 위한 [[project-based-learning|프로젝트 기반]] 디지털 [[storytelling-in-education|스토리텔링]] 프레임워크는 AI가 결여한 정서적·문화적·서사적 역량을 기르기 위해 명시적으로 설계되어, 학생들이 지역 문화유산으로부터 [[multimodal|멀티모달 AI]] 서사를 만들어 내며, 창의성을 AI 통합 학습에서의 뚜렷하게 인간적인 기여로 자리매김합니다.
+
+**교사들은 맥락에 따라 창의성을 다르게 읽을 수 있습니다.** 두 나라를 대상으로 한 연구에서 [[zhang-teachers-judge-creativity-genai-2026|Zhang 등(2026)]]은 중국과 미국의 고등교육 교사 654명에게 생성형 AI의 도움을 받은 학생 산출물의 창의성을 판단하도록 요청했습니다. 참신성, 해결성, 미학, 정서는 공유된 평가 핵심을 이루었지만, 두 표본은 단서에 서로 다른 무게를 두었습니다 — 중국 교사들은 다양성과 전이 가능성에, 미국 교사들은 영감과 정서에 더 무게를 두었으며, 저자들은 이 차이를 깔끔한 문화적 효과라기보다 맥락과 연관된 것으로 읽습니다. 실천적 요점은 이것입니다. 산출물의 창의성을 판단하는 것은 학생에게 창의성을 귀속시키는 것과 같지 않으며, 산출물이 AI로 만들어질 때 그 둘은 갈라집니다.
 
 ## 영역을 가로지르는 창의성
 

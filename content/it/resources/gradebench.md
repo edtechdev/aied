@@ -1,7 +1,7 @@
 ---
 title: "GradeBench"
 created: "2026-11-17T06:39:43-05:00"
-updated: "2026-11-17T13:05:00-05:00"
+updated: "2026-11-29T15:57:30-05:00"
 type: resource
 summary: "Una classifica pubblica per modelli frontier che valutano risposte universitarie STEM realmente scritte a mano rispetto agli item della rubrica selezionati dal docente."
 url: https://gradebench.com/
@@ -22,12 +22,16 @@ ai_assist:
     role: translation
     date: "2026-11-19"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
 connected_concepts: [automated-assessment, assessment-validity, benchmark]
 ---
 
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
 
-GradeBench pone una domanda circoscritta e utile sulla [[automated-assessment|valutazione automatizzata]]: data la risposta scritta a mano di uno studente, la rubrica del docente, una soluzione di riferimento e gli item della rubrica effettivamente selezionati dal docente, un modello frontier seleziona gli stessi item? Le etichette gold sono le selezioni di rubrica reali di docenti e assistenti didattici (TA) tratte da esami e quiz, non output di modelli ri-valutati.
+GradeBench pone una domanda circoscritta e utile sulla [[automated-assessment|valutazione automatizzata]]: data la risposta scritta a mano di uno studente, la [[rubrics|rubrica]] del docente, una soluzione di riferimento e gli item della rubrica effettivamente selezionati dal docente, un modello frontier seleziona gli stessi item? Le etichette gold sono le selezioni di rubrica reali di docenti e assistenti didattici (TA) tratte da esami e quiz, non output di modelli ri-valutati.
 
 ## Cosa puoi farci
 

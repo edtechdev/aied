@@ -16,7 +16,7 @@ level: [k 12, higher ed]
 audience: [instructors, instructional designers, educational technology developers]
 confidence: high
 connected_resources: [teacherserver, eduprompts]
-updated: "2026-11-03T13:20:00-05:00"
+updated: "2026-11-29T15:57:30-05:00"
 translation_of: resources/playlab
 source_updated: "2026-10-24T08:37:08-04:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
@@ -30,12 +30,16 @@ ai_assist:
     role: translation
     date: "2026-11-03"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
 connected_concepts: [ai-literacy, learning-design, generative-ai, rag, human-in-the-loop-ai, privacy, guardrails, educational-technology-developers, teacher-ai-competency]
 ---
 
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
 
-**Playlab** è una piattaforma di creazione in cui gli insegnanti costruiscono le proprie app di IA anziché scegliere tra i template di qualcun altro. Un'app è [[rag|fondata sul proprio curricolo]], sui propri criteri di valutazione e riferimenti anziché sulla conoscenza generale del modello, gira su un modello scelto da te (Anthropic, OpenAI, Google, Meta) con il costo visibile durante la creazione, e può attingere a [[knowledge-graph|grafi di conoscenza]] pre-mappati per Illustrative Mathematics, OpenSciEd, gli standard statali e OER Commons.
+**Playlab** è una piattaforma di creazione in cui gli insegnanti costruiscono le proprie app di IA anziché scegliere tra i template di qualcun altro. Un'app è [[rag|fondata sul proprio curricolo]], sui propri [[rubrics|criteri di valutazione]] e riferimenti anziché sulla conoscenza generale del modello, gira su un modello scelto da te (Anthropic, OpenAI, Google, Meta) con il costo visibile durante la creazione, e può attingere a [[knowledge-graph|grafi di conoscenza]] pre-mappati per Illustrative Mathematics, OpenSciEd, gli standard statali e OER Commons.
 
 ## Che cosa puoi farci
 

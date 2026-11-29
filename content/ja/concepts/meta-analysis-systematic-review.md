@@ -1,7 +1,7 @@
 ---
 title: メタアナリシスと系統的レビュー
 created: "2026-10-10T22:45:45-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T15:58:54-05:00"
 type: concept
 foundations: [ai-education]
 connected_faqs: [reporting-interpreting-aied-research]
@@ -147,6 +147,8 @@ connected_articles: [edurev-100741-tpack-genai-review, genai-meta-analysis-progr
 6. **補正されていない調節変数のp値は知見ではない。** Khodjaev ら（2026）は7つの調節変数のうち3つを補正なしの p < .05 で報告し、Holm補正を生き延びたものはありませんでしたが、議論では教育段階に関する仮説を padj = .233 で支持されたと述べています（[[khodjaev-genai-outcomes-meta-analysis-2026|Khodjaev ら（2026）]]）。補正後の値を報告するか、その調節変数をヌルとして報告してください。
 
 ## 医療シナリオ学習における生成AI
+
+- **医療シナリオ学習における生成AIのPRISMA 2020レビュー。** Neto ら（2026年）は、シナリオ、症例、問題、そして[[simulation|シミュレーション]]に基づく医療教育にわたる査読済みの生成AI研究を対象に、5つのデータベースを系統的に検索し（2025年11月9日）、1,151件の記録から23の採用研究を選び出して、[[mixed-methods-research|混合研究法]]評価ツール（MMAT）で評価しました。テーマ的統合からは6つの横断的テーマが得られ、その軸は教学的仕様としての[[prompt-engineering|プロンプト設計]]に置かれています。また、検証の標準化、縦断的・比較デザイン、効率の定量化におけるギャップが記録されており、これは厳密な[[medical-education|領域固有]]の生成AI系統的レビューの手本です。
 
 ## よくある誤解
 

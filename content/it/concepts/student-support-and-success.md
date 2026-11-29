@@ -1,7 +1,7 @@
 ---
 title: Sostegno e successo degli studenti
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-29T13:26:08-05:00"
+updated: "2026-11-29T15:58:08-05:00"
 type: concept
 foundations: [ai-education, human-ai-collaboration]
 pedagogy: [help-seeking, student-experience, student-engagement]
@@ -124,3 +124,9 @@ I [[learning-gains|guadagni di apprendimento]] sono il nodo di misurazione adiac
 **«La scala degli esiti collassa: il coinvolgimento è la persistenza.»** Ogni gradino misura una cosa diversa — aderire, rispondere, persistere, completare — e un programma può muovere i gradini più bassi lasciando piatti quelli più alti. Riportare la quota di chi risponde come un successo commette esattamente questa sostituzione.
 
 **«Una preoccupazione di equità è un motivo per smettere di usare i dati.»** È un motivo per agire sui punteggi con cautela. Agire su un predittore può distribuire sostegno e può distribuire sospetto, e il rischio si concentra sugli studenti che il modello classifica meno favorevolmente — il che rende il rimedio una governance dell'uso, non l'abbandono della misurazione.
+
+## Chatbot e siti web per le informazioni istituzionali
+
+I servizi per gli studenti gestiscono sempre più spesso le domande tramite un assistente conversazionale, e un esperimento randomizzato del 2026 ha verificato direttamente il compromesso: 299 adulti di età 18–25 hanno cercato cinque informazioni sul programma attraverso un sito universitario o un assistente GPT-4o fondato sui PDF del programma. Il chatbot era più veloce (312 s contro 505 s) e più accurato (95,6% contro 78,5%, OR = 7,84), e valutato meglio su ogni misura percettiva tranne l'intenzione comportamentale, che non differiva.([[ai-conversational-interfaces-information-seeking-2026|Goebert et al., 2026]])
+
+L'eccezione è quella operativamente importante: sulla domanda su chi contattare per un'eccezione a un corso, ha vinto il sito, 96,5% contro 85,2%. Le informazioni legate a una persona o a un ufficio con un nome sono il punto in cui un sito navigabile batte ancora una risposta generata, quindi l'assistente è meglio dispiegato come strato sopra il sito che come suo sostituto.

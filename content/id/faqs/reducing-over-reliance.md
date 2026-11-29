@@ -12,7 +12,7 @@ ethics: [trust-calibration]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers]
 level: [higher ed, secondary, k 12]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-11-29T15:58:00-05:00"
 translation_of: faqs/reducing-over-reliance
 source_updated: "2026-11-27T18:15:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
@@ -125,6 +125,16 @@ Umpan balik yang menyasar keyakinan yang stabil bekerja sebelum tugas dimulai. U
 [[lodge-loble-cognitive-offloading-2026|Lodge dan Loble (2026)]] merekomendasikan prompt metakognitif terintegrasi yang membuat pembelajar berhenti sejenak, merenung, dan menilai pemahaman mereka saat mereka bekerja, bersama Instruksi Pengurangan Beban, yang mengelola beban kognitif sambil memungkinkan kemandirian yang progresif. Prediksi satu menit sebelum unit yang sulit, yang dituliskan dan dibandingkan sesudahnya, cocok dengan jendela itu dan tidak memerlukan biaya untuk dinilai.
 
 Rumusan prompt kurang penting daripada posisinya. Sebelum unit, tanyakan apa yang mahasiswa perkirakan akan sulit dan mengapa. Selama unit, tanyakan pada langkah mana mereka macet dan apa yang sudah mereka coba. Refleksi di akhir proyek sebagian besar hanya mencatat apa yang terjadi, yang menjelaskan mengapa ia begitu sedikit mengubah. Simpan prediksinya di halaman yang sama dengan pekerjaannya, sehingga perbandingan di akhir tidak memerlukan pengarsipan.
+
+## Bisakah siswa belajar mengenalinya?
+
+Ya, dengan satu catatan yang penting bagi perencanaan. Siswa dapat belajar menyadari ketika sebuah alat yang melakukan berpikir untuk mereka, tetapi keterampilan itu datang dari latihan menilai keluaran terhadap suatu standar, bukan dari lebih sering menggunakan alatnya. Siswa yang tidak pernah diberi kriteria untuk jawaban yang baik tidak memiliki apa pun untuk membandingkan jawaban model. [[yu-verification-without-criteria-2026|Yu dan kolega (2026)]] menyebut hasilnya verifikasi tanpa kriteria.
+
+Tinjauan mereka atas 65 studi menemukan pemantauan dan evaluasi di hampir setiap studi, dan tidak ada studi yang mengajarkan kriteria yang dengannya keluaran AI semestinya dinilai. Intervensinya mendorong jeda dan penjelasan, yang dapat menghasilkan tampilan refleksi tanpa standar untuk direfleksikan. Implikasi praktisnya adalah menyatakan kriterianya sebelum kueri pertama, lalu meminta siswa menerapkannya pada keluarannya.
+
+Bukti pelatihannya menjanjikan dan tidak langsung. [[ai-literacy-evidence|Intervensi literasi AI]] menghasilkan keuntungan yang lebih besar ketika berada di dalam tugas disipliner dan dijalankan lebih dari sekali, dan kontinum lima tahapnya berbasis praktik alih-alih tervalidasi. [[suazo-cognitive-offloading-critical-autonomy-review-2026|Suazo dan kolega (2026)]] menemukan bahwa pedagogi dan desain penilaian memediasi hasilnya lebih daripada teknologinya. Tidak ada studi di sini yang menguji apakah siswa membawa pengenalan itu ke tugas tanpa bantuan beberapa pekan kemudian. Perlakukan ini sebagai rutinitas yang dapat diajarkan dengan taruhan yang terukur: satu kalimat kriteria sebelum kueri, satu pemeriksaan setelah keluaran, dan satu perbandingan tanpa bantuan untuk melihat apakah kesenjangannya menyempit.
+
+Versi rutinitas itu yang dihadapkan kepada siswa ada di [[study-with-ai]].
 
 ## Perkirakan risikonya mengelompok
 

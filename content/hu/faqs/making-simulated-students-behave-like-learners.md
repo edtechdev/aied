@@ -12,7 +12,7 @@ level: [higher ed, k 12]
 confidence: high
 methods: [benchmark]
 ethics: [pedagogical-safety, trust-calibration]
-updated: "2026-11-15T16:22:38-05:00"
+updated: "2026-11-29T15:58:21-05:00"
 translation_of: faqs/making-simulated-students-behave-like-learners
 source_updated: "2026-11-13T00:25:09-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
@@ -88,7 +88,7 @@ Két összehasonlítás megmutatja, mibe kerül a validálás.
 
 Kilenc szimulációs módszert mérve hét referenciaalapú metrikán 382 held-out párbeszéden a valódi diák-tutor matematikai párbeszédek legnagyobb nyilvános gyűjteményéből, a promptolás elmaradt a [[llm-training-and-fine-tuning|finomhangolás]] mögött a dialógusaktusokban (0,4998 szemben 0,6840), a ROUGE-L-ben (0,1648 szemben 0,3212) és a koszinusz-hasonlóságban (0,5460 szemben 0,7390). A tesztelt legjobb módszer, a preferenciaoptimalizálás egy 8B modellen, csak marginálisan múlta felül a felügyelt finomhangolást, és rosszabb volt a hibáknál, háromtutoros emberi értékelés pedig ugyanezt a rangsort hozta ([[simulated-students-tutoring-dialogues-2026|Scarlatos és mtsai, 2026]]). A létra teteje közel van a középhez, tehát az, hogy milyen alapvonalat jelent, eldönti, mennyire tűnik meggyőzőnek a saját száma.
 
-A SWIM a legvilágosabb összehasonlítás a promptolás, a finomhangolás és a megerősítéses tanulás között, mert minden generált esszét egy céljellemző-profilhoz mér, nem benyomásszerűen ítéli meg. A rubrikára épülő promptolás korlátozott kontrollt adott még az erős, zárt modelleknél is, a legjobb átlagos jellemző-QWK 0,577 (Claude Sonnet) és 0,422 (GPT-5.4) volt, egy nyílt 7B modellnél pedig közel nulla. A valódi pontszám-esszé párokon végzett felügyelt finomhangolás 0,474 ± 0,023-at ért el annál a 7B modellnél. Az [[automated-essay-scoring|automatikus esszéértékelésből]] származtatott jutalommal dolgozó GRPO 0,618 ± 0,005-öt ért el, a nyereség pedig megmaradt két független pontozónál, amelyekre a politika soha nem tanult ([[swim-student-writing-simulation-2026|SWIM]]).
+A SWIM a legvilágosabb összehasonlítás a promptolás, a finomhangolás és a megerősítéses tanulás között, mert minden generált esszét egy céljellemző-profilhoz mér, nem benyomásszerűen ítéli meg. A [[rubrics|rubrikára]] épülő promptolás korlátozott kontrollt adott még az erős, zárt modelleknél is, a legjobb átlagos jellemző-QWK 0,577 (Claude Sonnet) és 0,422 (GPT-5.4) volt, egy nyílt 7B modellnél pedig közel nulla. A valódi pontszám-esszé párokon végzett felügyelt finomhangolás 0,474 ± 0,023-at ért el annál a 7B modellnél. Az [[automated-essay-scoring|automatikus esszéértékelésből]] származtatott jutalommal dolgozó GRPO 0,618 ± 0,005-öt ért el, a nyereség pedig megmaradt két független pontozónál, amelyekre a politika soha nem tanult ([[swim-student-writing-simulation-2026|SWIM]]).
 
 A promptolás idealizált populációt is termelt a valószerű helyett: az átlagos normalizált összpontszám 0,74 volt a valódi diákok 0,58-ával szemben, a medián hossz pedig 304 szó a 167-tel szemben. A tanított modellek visszaadták az emberi pontszám- és hosszeloszlást bármilyen hosszfelügyelet nélkül. Egy dolog nehéz maradt: a hiteles, alacsony jártasságú forma. A tanított modellek visszaadták a szintaxist, de túl kevés helyesírási és nyelvtani hibát írtak, míg a promptolás felületi rontással szimulálta a gyengeséget, helyesírási hibákat permetezve egyébként kompetens prózára.
 

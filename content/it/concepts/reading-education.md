@@ -1,7 +1,7 @@
 ---
 title: Educazione alla lettura
 created: "2026-11-08T12:00:00-05:00"
-updated: "2026-11-29T13:30:34-05:00"
+updated: "2026-11-29T16:01:00-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding, motivation, cognitive-psychology]
@@ -93,6 +93,8 @@ Per i discenti con dislessia, una [[meta-analysis-systematic-review|revisione gu
 ## Cosa mostra e cosa non mostra l'evidenza
 
 La linea è ricca di misurazioni e povera di esiti. Ci sono strumenti validati (AIR), modelli di difficoltà validati (CLARA, Bird) e un insieme crescente di strumenti di generazione e semplificazione. Ci sono pochissimi studi controllati che collegano un intervento sulla lettura a guadagni di comprensione, e diversi studi di valutazione confondono la fonte del passaggio con la somministrazione o la sorveglianza. Le dimensioni dei campioni sono piccole: 53 studenti nel caso di valutazione della lettura, 24 nello studio sulle letture su misura, 200 studenti di seconda media nel quasi-esperimento più grande. L'evidenza documenta uno spazio di progettazione, non un effetto stabilito.
+
+La fluidità nella prima infanzia delle elementari è finora l'eccezione: in una scuola, gli studenti di prima e seconda elementare che hanno registrato almeno 10 minuti a settimana per 6 settimane hanno superato i coetanei a basso dosaggio (g = 0,56), un contrasto di dosaggio anziché una sperimentazione ([[burns-ai-tutor-reading-growth-2026|Burns e Morton (2026)]]).
 
 [[kreijkes-llm-note-taking-reading-comprehension-2026|Kreijkes e colleghi (2026)]] hanno verificato se un chatbot aiuti i lettori in un esperimento preregistrato con 344 studenti del decimo anno (Year 10) in sette scuole secondarie inglesi. Ogni studente ha letto due passaggi di storia con un LLM, con la presa di appunti, o con entrambi; tre giorni dopo, la sola presa di appunti ha battuto l'LLM sulla ritenzione letterale (d = 0,44), sulla comprensione (d = 0,38) e sul ricordo libero (d = 0,21). LLM + appunti ha recuperato terreno sui primi due ma non sul ricordo libero (beta = −0,08, p = .854). Gli studenti hanno giudicato l'LLM più facile, più utile e più piacevole pur ottenendo punteggi inferiori, e il 25,63% di quelli nella condizione combinata ha copiato più del 70% della sua formulazione nei propri appunti.
 

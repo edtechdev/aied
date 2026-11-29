@@ -1,7 +1,7 @@
 ---
 title: プロンプトエンジニアリング
 created: "2026-10-10T22:45:39-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-11-29T15:58:10-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer]
 foundations: [ai-literacy]
@@ -93,7 +93,7 @@ connected_articles: [ali-grip-goal-responsive-prompting-2026, li-who-benefits-ll
 
 - **LLM と人間のコーディングの一致を左右するのは、プロンプトの文言ではなくモデルの同一性である。**[[keith-llm-prompting-human-coding-theory-concepts-essays-2026|Keith et al. (2026)]] の統制された分解分析では、プロンプトの種類は有意ではなく(F = 1.77、p = 0.136、部分 η² = .03)、モデル要因が部分 η² = .19 を担っていた。定義や詳細な指示を追加すると、正しい定義の判断における誤りは減少した一方で、列挙の検出は損なわれた。また価格は品質と連動せず、Gemini 2.5 Pro は \$178.13 を要しながら、\$56.77 の GPT-4.1 Full を下回った。
 - **理論の全文ではなく、その名称を投入する。**[[zambrano-llm-human-ai-codebook-development-2026|Zambrano et al. (2026)]] は、理論名を与えるプロンプティングが、論文を提供する方式よりも有用性(4.40 対 3.20)と具体性(3.80 対 2.40)で優れ、全文が勝ったのは理論的整合性(4.60 対 3.60)のみであったことを示している。
-検証済みの例示4件を加えると、生成されたParsons課題のディストラクタのコンパイル可能性が0.5787から0.6417へ上昇し、相対的に10.91%改善した。一方、論理に基づくディストラクタではばらつきが増加した（30.4%から34.2%）が、手法に基づくものでは増加しなかった（22.1%から21.3%）（[[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]）。
+- 検証済みの例示4件を加えると、生成されたParsons課題のディストラクタのコンパイル可能性が0.5787から0.6417へ上昇し、相対的に10.91%改善した。一方、論理に基づくディストラクタではばらつきが増加した（30.4%から34.2%）が、手法に基づくものでは増加しなかった（22.1%から21.3%）（[[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]）。
 
 ## より広い概念とのつながり
 

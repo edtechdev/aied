@@ -14,7 +14,7 @@ audience: [researchers, instructors]
 level: [higher ed]
 page_kind: [evaluation]
 confidence: medium
-updated: "2026-11-15T16:19:08-05:00"
+updated: "2026-11-29T15:58:21-05:00"
 translation_of: faqs/how-can-ai-assist-with-educational-research
 source_updated: "2026-11-13T00:25:09-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
@@ -38,7 +38,7 @@ A rövid válasz arra a megbeszélésre: a MI elvégezheti a keresést, az első
 
 **2.** Az automatizálást a szűrésre tegye. Az adatkinyerés, az egyeztetés és a szintézis maradjon embereknél.
 
-**3.** Rögzítse a kódkönyvet és a rubrikát, mielőtt egy automatizált kör hozzányúl az adatokhoz.
+**3.** Rögzítse a kódkönyvet és a [[rubrics|rubrikát]], mielőtt egy automatizált kör hozzányúl az adatokhoz.
 
 **4.** Döntse el, mit jelent az ellenőrzés, és ki írja alá. A modell és a kódoló közötti egyezés hasonlósági mérték, nem minőségi eredmény.
 

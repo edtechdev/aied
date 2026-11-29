@@ -7,7 +7,7 @@ weight: 70
 foundations: [ai-literacy, educational-development, teacher-role, teacher-ai-competency]
 audience: [faculty developers, instructors]
 level: [adult learning]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-11-29T16:00:00-05:00"
 type: faq
 translation_of: faqs/faculty-ai-competencies
 source_updated: "2026-11-28T19:00:00-05:00"
@@ -61,7 +61,7 @@ Anketa se može čak i predvidjeti previše dobro. [[moreira-choez-explainable-m
 
 Istraživanje [[agentic-ai|višeagentskih]] tijekova rada nastavnika dodaje drugi razlog za testiranje umjesto pitanja: sustavno mišljenje, pedagoška uvjerenja i [[self-efficacy|samodjelotvornost]] međusobno djeluju u integraciji umjetne inteligencije, pa ista sesija različito pada na dvoje članova osoblja iste predmetne pozadine. To govori u prilog diferenciranom programu i protiv radionice o alatu po jednoj mjeri za sve, koju većina ustanova provodi.
 
-Jeftina inačica vrednovanja izvedbe jest zadatak, a ne instrument. Zamolite svakog sudionika da donese jedan zadatak, da ga tijekom sesije revidira s modelom i zatim obrani reviziju pred kolegom: što se promijenilo, što se sada ocjenjuje, za što se student više ne može ocijeniti. To traje dvadeset minuta i kaže više od bilo koje ljestvice procjene na kraju dana.
+Jeftina inačica vrednovanja izvedbe jest zadatak, a ne instrument. Zamolite svakog sudionika da donese jedan zadatak, da ga tijekom sesije revidira s modelom i zatim obrani reviziju pred kolegom: što se promijenilo, što se sada ocjenjuje, za što se student više ne može ocijeniti. To traje dvadeset minuta i kaže više od bilo koje ljestvice procjene na kraju dana. Inačica s usporedbom testira istu stvar s oštrijim kontrastom: zamolite sudionike da isplaniraju nastavnu jedinicu, neka model sastavi istu nastavnu jedinicu, a zatim obrazlože što su zadržali, promijenili ili odbili. [[yip-preservice-lesson-planning-genai-judgement-2026|Yip i kolege (2027.)]] proveli su taj slijed s 18 budućih nastavnika i našli tri stabilna obrasca — tradicionale usmjerene na nastavnika, selektivne suradnike i nastajuće strategije — koji su pratili prethodno iskustvo i uvjerenja o tome čija je odgovornost nastavna jedinica, a ne tečnost u upitima. Dvije su granice važne ako to usvojite: zadatak daje dokaze o evaluativnom rasuđivanju, ali nikakav zajednički standard za njegovo prosuđivanje, i to je istraživački intervju-protokol, a ne validirani instrument.
 
 ## Očekujte da će slaba točka biti integracija
 
