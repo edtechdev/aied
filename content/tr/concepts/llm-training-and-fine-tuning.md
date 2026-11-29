@@ -4,6 +4,7 @@ created: "2026-10-14T23:00:00-04:00"
 updated: "2026-11-21T17:00:00-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works]
+connected_resources: [omniedu]
 foundations: [ai-education]
 pedagogy: [scaffolding]
 technology: [generative-ai, llm, intelligent-tutoring, adaptive-learning, reinforcement-learning, open-source, educational-nlp]
@@ -13,7 +14,7 @@ confidence: high
 methods: [benchmark]
 ethics: [pedagogical-safety]
 translation_of: concepts/llm-training-and-fine-tuning
-source_updated: "2026-11-21T05:22:19-05:00"
+source_updated: "2026-11-29T02:35:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -44,7 +45,7 @@ connected_articles: [singh-eduqwen-pedagogical-rl-2026, learnlm-improving-gemini
 
 ## Giriş
 
-Eğitim YZ geliştirme, iki yönden aynı duvara çarpar. Genel amaçlı dil modelleri, yardımseverlik insan tercihi üzerinde sonradan eğitilir; bu pratikte hızlı ve eksiksiz yanıt vermek anlamına gelir. Öğretmenlik bunun tersini gerektirir, çünkü [[pedagogy|pedagojik]] amaç bir öğrencinin yanıta kendisinin ulaşmasına yardım etmektir, onu eline tutuşturmak değil. Aynı zamanda genel bir model müfredatınız, rubriğiniz veya kurumunuzun sesi hakkında hiçbir şey bilmez ve ne kadar istek metni mühendisliği yapılırsa yapılsın bunları güvenilir biçimde kuramaz.
+Eğitim YZ geliştirme, iki yönden aynı duvara çarpar. Genel amaçlı dil modelleri, yardımseverlik insan tercihi üzerinde sonradan eğitilir; bu pratikte hızlı ve eksiksiz yanıt vermek anlamına gelir. Öğretmenlik bunun tersini gerektirir, çünkü [[pedagogy|pedagojik]] amaç bir öğrencinin yanıta kendisinin ulaşmasına yardım etmektir, onu eline tutuşturmak değil. Aynı zamanda genel bir model müfredatınız, [[rubrics|rubriğiniz]] veya kurumunuzun sesi hakkında hiçbir şey bilmez ve ne kadar istek metni mühendisliği yapılırsa yapılsın bunları güvenilir biçimde kuramaz.
 
 Önemli olan, bir modele gönderdiğiniz metni değil modelin kendisini değiştiren tekniklerdir. Bunlar bir **artan bağlılık merdiveni** üzerinde dururlar: istek metni, ardından getiri, ardından parametre-verimli uyarlama, ardından tam ince ayar, ardından tercih veya ödül sinyalleriyle son eğitim. Her basamak, bir öncekinden daha fazla veri, daha fazla hesaplama ve daha fazla değerlendirme disiplini gerektirir ve belirli bir ölçüm tırmanışı gerekçelendirmedikçe her biri altındaki basamaktan daha kötü bir ilk seçimdir. Araştırma literatürünün çoğu yalnızca bu merdivenin tepesini bildirir; bu da bir geliştiricinin, getirinin yeterli olacağı yerde eğitime uzanmasını kolaylaştırır.
 

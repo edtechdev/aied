@@ -4,6 +4,7 @@ created: "2026-10-13T22:05:00-04:00"
 updated: "2026-11-28T11:00:00-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works]
+connected_resources: [omniedu]
 foundations: [ai-education]
 pedagogy: [scaffolding]
 technology: [generative-ai, llm, intelligent-tutoring, adaptive-learning, reinforcement-learning, open-source, educational-nlp]
@@ -13,7 +14,7 @@ confidence: high
 methods: [benchmark]
 ethics: [pedagogical-safety]
 translation_of: concepts/llm-training-and-fine-tuning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T02:35:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:

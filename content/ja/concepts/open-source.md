@@ -11,10 +11,10 @@ ethics: [privacy]
 audience: [software developers, instructors, administrators, researchers]
 discipline: [stem education, writing education]
 confidence: medium
-connected_resources: [claw-ed, education-agent-skills, lesson-md, liascript, onmicro-ai, vibes-diy, mindrouter, amplify-genai]
+connected_resources: [claw-ed, education-agent-skills, lesson-md, liascript, onmicro-ai, vibes-diy, mindrouter, amplify-genai, omniedu]
 methods: [benchmark]
 translation_of: concepts/open-source
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T02:35:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -45,7 +45,7 @@ connected_articles: [shen-sustainable-ai-knowledge-base-cs-education-2026, oatut
 
 ## オープンなモデルとオープンウェイト
 
-オープンウェイトが最も重要になるのは、学生データが学外に出られない場合です。[[lata-ferpa-compliant-local-llm-autograder|LaTA]]は、上級の[[stem-education|STEM]]のコースワークのための、差し替え式で FERPA 準拠のローカルな[[llm|LLM]]自動採点器で、教師が作成したルーブリックと模範解答に基づき、提出ごとの限界費用はゼロです。[[programming-its|SCRIPT]]は、ビーレフェルト大学の Python の[[intelligent-tutoring|チューリングシステム]]で、意図的に**商用 LLM API を避け**、GDPR と EU AI Act（AI 教育の一部の用途を高リスクに分類する）を満たすためにオープンウェイトの Llama-70B モデルを自己ホストし、IP ログをチューリングシステムから分離し、仮名のユーザー名を用い、キーストロークは明示的な同意がある場合にのみ記録します——著者らはこの選択を、環境負荷の低減と再現性の向上にも帰しています。
+オープンウェイトが最も重要になるのは、学生データが学外に出られない場合です。[[lata-ferpa-compliant-local-llm-autograder|LaTA]]は、上級の[[stem-education|STEM]]のコースワークのための、差し替え式で FERPA 準拠のローカルな[[llm|LLM]]自動採点器で、教師が作成した[[rubrics|ルーブリック]]と模範解答に基づき、提出ごとの限界費用はゼロです。[[programming-its|SCRIPT]]は、ビーレフェルト大学の Python の[[intelligent-tutoring|チューリングシステム]]で、意図的に**商用 LLM API を避け**、GDPR と EU AI Act（AI 教育の一部の用途を高リスクに分類する）を満たすためにオープンウェイトの Llama-70B モデルを自己ホストし、IP ログをチューリングシステムから分離し、仮名のユーザー名を用い、キーストロークは明示的な同意がある場合にのみ記録します——著者らはこの選択を、環境負荷の低減と再現性の向上にも帰しています。
 
 品質はもはや開放性の自動的な対価ではありません。[[singh-eduqwen-pedagogical-rl-2026|EduQwen]]は、オープンなモデル群に[[reinforcement-learning|強化学習]]（DAPO）と教師ありファインチューニングを適用し、440 件の困難な負例を採掘し、40,000 件の合成的な応答を生成して難易度順の 1,050 例に絞り込み、教授法ベンチマークで **96.52%** に到達しました——Gemini-3 Pro の 90.55% を上回り、32B の密なパラメータでです。[[aiawe-automated-writing-evaluation|AiAWE]]は、[[automated-essay-scoring|自動作文評価]]について同様の結論に到達しています。LoRA で適応させたオープンウェイトの Gemma-3-27B-it は、480 篇の TOEFL エッセイにおいて LLaMA-3.3-70B とファインチューニングされた GPT-3.5 のベースラインを上回り、民生グレードのサーバーで動作します。目覚ましい副次的な知見として、パラメータ数は LoRA 適応下での下流性能の信頼できる予測変数では*ない*ことが挙げられます。反対のエビデンスも同等に扱うに値します。[[mllm-scientific-visualization-literacy|6 つの MLLM のベンチマーク]]（クローズ 3 つ、オープン 3 つ）は、科学の[[visualization|視覚化]]リテラシーに関して、すべてのオープンソースモデルが人間のベースラインを下回り、Gemini はいくつかの部分集合で人間の平均を上回ったことを見出しました。開放性が上げるのは制御の上限であり、能力の上限ではありません。
 
@@ -54,6 +54,8 @@ OmniEdu は重みだけでなくパイプライン全体を公開しています
 ## オープンなツール、家庭教師、研究インフラ
 
 オープンなコードの最も明快な事例は再現です。[[oatutor-open-source-adaptive-tutor-2023|OATutor]]——ITS の原則に基づいて構築された最初の完全にオープンな適応的チューリングシステム——は、**MIT ライセンスのコードベース**を OpenStax の代数教科書からの**クリエイティブ・コモンズ（CC BY）のコンテンツライブラリ**と対にし、加えて[[knowledge-tracing|知識トレーシング]]、A/B テスト、LTI サポートを備えています。その明示的なデザイン目標は、研究者が実験を実行し、次にエンドツーエンドのフレームワーク、コンテンツ、プラットフォーム全体をリポジトリのリンクとして公開できるようにすることです。[[stanbkt-bayesian-knowledge-tracing|StanBKT]]は、手法の層で同じ議論を展開し、期待値最大化による点推定を完全なベイズ推論（HMC、変分推論、Pathfinder、最適化）に置き換え、適応的な介入の A/B 比較が依存する不確実性を露出させるオープンな Python パッケージを提供します。[[deeptutor]]は、トレース・フォレスト型の学習者メモリを備えた完全な[[agentic-ai|エージェント化]]したチューリングフレームワークを公開しています——Apache 2.0 で、2026 年末までには、論文がベンチマークしたパイプラインだけでなく完全な学習ワークスペースを備えます——そして[[mooc-to-maic|MAIC]]の教室生成器 OpenMAIC は、それを評価する研究とともに MIT で提供されるので、コースは読まれるためだけでなく、生成し自己ホストし検査することができます。[[vismatic-secure-sandbox-cs-education|VISMATIC]]は、過程指向の監視のためのコンテナ化されたサンドボックスを公開しており、他の教育機関はベンダー版ではなく、インテグリティのモデルそのものを採用できます。オープンなコードは透明性の負担も負います。[[kar-mathbuddy-affective-math-tutoring-2025|MathBuddy]]の情動を認識するチューリングのプロンプトのスクリプトは、検査とさらなる[[llm-training-and-fine-tuning|教授法的な訓練]]の仕事のために公開されています。オープンなインフラは、教育エージェントが何をすべきかの基準点を定めます。このナレッジベースの[[agentic-ai-education-scoping-review|474 件のエージェント AI 研究のスコーピングレビュー]]は、急成長中のオープンソースのエージェントプロジェクトをその「フロンティア・エージェントのパラダイム」ベンチマークとして用い、教育システムが今なお、統治されたツールのオーケストレーション、持続的なメモリ、長期の計画、監査可能な行動を欠いていることを見出しています。
+
+[[zhao-deeptutor-agentic-personalized-tutoring-2026|DeepTutor]]は公開済みインフラの事例です。Apache 2.0 で、2026 年末には v1.6 を超え、同じ機能を `deeptutor` CLI、検査可能なトレース・フォレスト、EduHub のスキル配布を通じて提供しており、論文だけに留まるものではありません。
 
 ## オープンなベンチマーク、データセット、方法の透明性
 

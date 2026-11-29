@@ -11,10 +11,10 @@ ethics: [privacy]
 audience: [software developers, instructors, administrators, researchers]
 discipline: [stem education, writing education]
 confidence: medium
-connected_resources: [claw-ed, education-agent-skills, lesson-md, liascript, onmicro-ai, vibes-diy, mindrouter, amplify-genai]
+connected_resources: [claw-ed, education-agent-skills, lesson-md, liascript, onmicro-ai, vibes-diy, mindrouter, amplify-genai, omniedu]
 methods: [benchmark]
 translation_of: concepts/open-source
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-29T02:35:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -45,7 +45,7 @@ connected_articles: [shen-sustainable-ai-knowledge-base-cs-education-2026, oatut
 
 ## 공개 모델과 공개 가중치
 
-공개 가중치는 학생 데이터가 캠퍼스를 벗어날 수 없는 곳에서 가장 중요합니다. [[lata-ferpa-compliant-local-llm-autograder|LaTA]]는 교수자가 작성한 루브릭과 참고 풀이를 바탕으로, 제출물당 한계 비용이 제로인 고학년 [[stem-education|STEM]] 강좌용 FERPA 준수 로컬 [[llm]] 자동 채점 도구입니다. [[programming-its|SCRIPT]]는 빌레펠트 대학의 파이썬 [[intelligent-tutoring|튜터링 시스템]]으로, 의도적으로 **상용 LLM API를 피하고** 공개 가중치 Llama-70B 모델을 자체 호스팅하여 GDPR과 EU AI Act(AI의 일부 교육 활용을 고위험으로 분류함)를 충족합니다. 또한 튜터링 시스템과 IP 로그를 분리하고, 가명 사용자 이름을 사용하며, 명시적 동의가 있을 때만 키스트로크를 기록합니다. 저자들은 이 선택이 환경 영향 감소와 재현성 향상에도 기여했다고 평가합니다.
+공개 가중치는 학생 데이터가 캠퍼스를 벗어날 수 없는 곳에서 가장 중요합니다. [[lata-ferpa-compliant-local-llm-autograder|LaTA]]는 교수자가 작성한 [[rubrics|루브릭]]과 참고 풀이를 바탕으로, 제출물당 한계 비용이 제로인 고학년 [[stem-education|STEM]] 강좌용 FERPA 준수 로컬 [[llm]] 자동 채점 도구입니다. [[programming-its|SCRIPT]]는 빌레펠트 대학의 파이썬 [[intelligent-tutoring|튜터링 시스템]]으로, 의도적으로 **상용 LLM API를 피하고** 공개 가중치 Llama-70B 모델을 자체 호스팅하여 GDPR과 EU AI Act(AI의 일부 교육 활용을 고위험으로 분류함)를 충족합니다. 또한 튜터링 시스템과 IP 로그를 분리하고, 가명 사용자 이름을 사용하며, 명시적 동의가 있을 때만 키스트로크를 기록합니다. 저자들은 이 선택이 환경 영향 감소와 재현성 향상에도 기여했다고 평가합니다.
 
 품질은 더 이상 공개성이 치러야 하는 자동적인 대가가 아닙니다. [[singh-eduqwen-pedagogical-rl-2026|EduQwen]]은 공개 모델 패밀리에 [[reinforcement-learning|강화 학습]](DAPO)과 지도 미세 조정을 적용하여, 440개의 어려운 부정 예시를 채굴하고, 40,000개의 합성 응답을 생성해 난이도 순으로 정렬된 1,050개의 예시로 축소 선별하고, 교수학 벤치마크에서 **96.52%**에 도달했습니다. 이는 Gemini-3 Pro의 90.55%를 웃도는 수치이며 32B 밀집 파라미터에서 달성한 것입니다. [[aiawe-automated-writing-evaluation|AiAWE]]는 [[automated-essay-scoring|자동 서술 평가]]에서도 유사한 결론에 이릅니다. LoRA로 적응된 공개 가중치 Gemma-3-27B-it이 480개의 TOEFL 에세이에서 LLaMA-3.3-70B와 미세 조정된 GPT-3.5 기준선을 능가하고, 소비자용 서버에서 실행되며, LoRA 적응 하에서 파라미터 수가 하위 성능의 신뢰할 만한 예측 변수가 *아니라*는 놀라운 부수적 발견을 함께 보여줍니다. 반증에도 동등한 지면을 할애할 만합니다. [[mllm-scientific-visualization-literacy|여섯 개 MLLM에 대한 벤치마크]](폐쇄형 셋, 공개형 셋)는 모든 공개 소스 모델이 과학 [[visualization]] 리터러시에서 인간 기준선 아래에 있는 반면 Gemini는 여러 부분 집합에서 인간 평균을 웃돌았음을 발견했습니다. 공개성이 천장을 높이는 것은 통제력이지 능력이 아닙니다.
 
@@ -54,6 +54,8 @@ OmniEdu는 가중치만이 아니라 전체 파이프라인을 공개합니다. 
 ## 공개 도구, 튜터, 연구 인프라
 
 공개 코드에 대한 가장 분명한 논거는 재현입니다. [[oatutor-open-source-adaptive-tutor-2023|OATutor]]는 ITS 원리에 기반해 구축된 최초의 완전 공개 적응형 튜터링 시스템으로, **MIT 라이선스 코드베이스**와 OpenStax 대수 교과서에서 나온 **크리에이티브 커먼즈(CC BY) 콘텐츠 라이브러리**를 짝지으며, 여기에 [[knowledge-tracing|지식 추적]], A/B 테스트, LTI 지원을 더합니다. 이 시스템의 명시적 설계 목표는 연구자가 실험을 실행한 뒤 전체 엔드투엔드 프레임워크, 콘텐츠, 플랫폼을 저장소 링크 하나로 공개할 수 있게 하는 것입니다. [[stanbkt-bayesian-knowledge-tracing|StanBKT]]는 방법론 층위에서 같은 논증을 합니다. 기댓값 최대화 점추정을 완전한 베이즈 추론(HMC, 변분 추론, Pathfinder, 최적화)으로 대체하여, 적응형 개입의 A/B 비교가 의존하는 불확실성을 노출하는 공개 파이썬 패키지를 제공합니다. [[deeptutor]]는 트레이스 포레스트 학습자 기억을 지닌 완전한 [[agentic-ai|에이전트]] 튜터링 프레임워크를 공개합니다. Apache 2.0이며, 2026년 말에는 논문이 벤치마킹한 파이프라인만이 아니라 완전한 학습 작업 공간이 되었습니다. 그리고 [[mooc-to-maic|MAIC]]의 교실 생성기 OpenMAIC은 그것을 평가하는 연구와 함께 MIT로 제공되어, 강좌를 읽기만 하는 것이 아니라 생성하고 자체 호스팅하며 검사할 수 있게 합니다. [[vismatic-secure-sandbox-cs-education|VISMATIC]]는 과정 중심 모니터링을 위한 컨테이너 샌드박스를 공개하여, 다른 기관이 벤더의 버전이 아니라 그 무결성 모델을 도입할 수 있게 합니다. 공개 코드는 투명성의 부담도 함께 짊어집니다. [[kar-mathbuddy-affective-math-tutoring-2025|MathBuddy]]의 정서 인지 튜터링 프롬프트를 위한 스크립트는 검사와 추가 [[llm-training-and-fine-tuning|교수학적 훈련]] 작업을 위해 공개되어 있습니다. 공개 인프라는 교육 에이전트가 무엇을 해야 하는지의 기준점을 제시합니다. 이 지식베이스의 [[agentic-ai-education-scoping-review|474개 에이전트 AI 연구에 관한 스코핑 리뷰]]는 빠르게 성장하는 공개 소스 에이전트 프로젝트를 "최전선 에이전트 패러다임" 벤치마크로 삼고, 교육 시스템이 여전히 거버넌스가 갖춰진 도구 오케스트레이션, 지속적 기억, 장기 지평 계획, 감사 가능한 행동을 갖추지 못했음을 발견합니다.
+
+[[zhao-deeptutor-agentic-personalized-tutoring-2026|DeepTutor]]는 공개된 인프라의 사례입니다. Apache 2.0이며 2026년 말에는 v1.6을 넘어섰고, 동일한 기능을 `deeptutor` CLI, 검사 가능한 트레이스 포레스트, EduHub 스킬 배포를 통해 제공하며 논문에만 머물지 않습니다.
 
 ## 공개 벤치마크, 데이터셋, 방법론 투명성
 

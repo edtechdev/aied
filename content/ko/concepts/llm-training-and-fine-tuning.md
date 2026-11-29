@@ -4,6 +4,7 @@ created: "2026-05-07T10:44:35-04:00"
 updated: "2026-11-08T00:14:58-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works]
+connected_resources: [omniedu]
 foundations: [ai-education]
 pedagogy: [scaffolding]
 technology: [generative-ai, llm, intelligent-tutoring, adaptive-learning, reinforcement-learning, open-source, educational-nlp]
@@ -13,7 +14,7 @@ confidence: high
 methods: [benchmark]
 ethics: [pedagogical-safety]
 translation_of: concepts/llm-training-and-fine-tuning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T02:35:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -40,7 +41,7 @@ connected_articles: [singh-eduqwen-pedagogical-rl-2026, learnlm-improving-gemini
 
 ## 들어가며
 
-교육 AI 개발은 두 방향에서 같은 벽에 부딪힙니다. 범용 언어 모델은 유용함에 대한 인간의 선호로 사후 훈련되는데, 이는 실제로 즉시 완전히 대답한다는 뜻입니다. 반면 튜터링은 정반대를 요구합니다. [[pedagogy|교수학적]] 목표가 대답을 건네는 것이 아니라 학생이 대답에 도달하도록 돕는 것이기 때문입니다. 동시에 일반 모델은 여러분의 교육과정, 루브릭, 기관의 어조에 대해 아무것도 모르며, 아무리 프롬프트 엔지니어링을 해도 그것들을 신뢰성 있게 설치하지는 못합니다.
+교육 AI 개발은 두 방향에서 같은 벽에 부딪힙니다. 범용 언어 모델은 유용함에 대한 인간의 선호로 사후 훈련되는데, 이는 실제로 즉시 완전히 대답한다는 뜻입니다. 반면 튜터링은 정반대를 요구합니다. [[pedagogy|교수학적]] 목표가 대답을 건네는 것이 아니라 학생이 대답에 도달하도록 돕는 것이기 때문입니다. 동시에 일반 모델은 여러분의 교육과정, [[rubrics|루브릭]], 기관의 어조에 대해 아무것도 모르며, 아무리 프롬프트 엔지니어링을 해도 그것들을 신뢰성 있게 설치하지는 못합니다.
 
 이 페이지는 모델이 아니라 여러분이 보내는 텍스트를 바꾸는 기법들을 다룹니다. 그것들은 **점점 더 큰 헌신의 사다리** 위에 놓여 있습니다. 프롬프트, 그다음 검색, 그다음 파라미터 효율적 적응, 그다음 완전 미세 조정, 그다음 선호 또는 보상 신호를 사용한 사후 훈련입니다. 각 단은 마지막보다 더 많은 데이터, 더 많은 계산, 더 많은 평가 규율을 요구하고, 특정한 측정이 그 상승을 정당화하지 않는 한 아래 단보다 나쁜 첫 선택입니다. 연구 문헌의 상당 부분은 그 사다리의 꼭대기만 보고하여, 개발자가 검색으로 충분했을 때 훈련에 손을 뻗기 쉽게 만듭니다.
 
@@ -121,7 +122,7 @@ LoRA와 그 친척들은 대부분의 교육 팀이 실제로 일할 곳이며, 
 
 같은 기계장치는 점점 학생을 시뮬레이션하는 데 향하며, 이것은 튜터를 평가하는 경제를 바꿉니다. 학습자를 모집하는 대신 여러분은 그것들을 생성합니다.
 
-그 주의점은 시뮬레이션된 학생이 다른 어떤 도구처럼 검증되어야 한다는 것입니다. 실제 학생–튜터 수학 대화의 가장 큰 공개 코퍼스에서 온 **382개의 홀드아웃 대화**에 미세 조정된 모델과 프롬프트된 모델을 벤치마킹한 것 — 언어적, 행동적, 인지적 측면에 걸친 일곱 개의 지표를 사용하여 — 은 시뮬레이션된 학생이 학생처럼 행동하는지에 관한 이 분야의 가장 직접적인 시험을 만들어냈습니다([[simulated-students-tutoring-dialogues-2026]]). 두 개의 추가 접근법은 충실성을 밀어붙입니다. INSIDE는 LLM을 *행동하고* *생각하는* 면 모두에서 학생처럼 미세 조정하여, 인지적, 정서적, 행동적 차원에 걸쳐 블룸의 분류에 접지된 내면 대화를 생성하고, 짝지어진 사고 추적과 행동에 훈련됩니다([[inside-llm-student-simulator-reasoning-2026]]). 그리고 역사 인식 프로필은 정적인 페르소나가 아니라 학생의 이전 궤적에 조건화된 시뮬레이션을 만듭니다([[history-aware-student-simulation]]). 개발자를 위해 실용적 교훈은 시뮬레이터가 측정 도구이며 그것이 함축하는 모든 타당성 질문을 물려받는다는 것입니다.
+그 주의점은 시뮬레이션된 학생이 다른 어떤 도구처럼 검증되어야 한다는 것입니다. 실제 학생–튜터 수학 대화의 가장 큰 공개 코퍼스에서 온 **382개의 홀드아웃 대화**에 미세 조정된 모델과 프롬프트된 모델을 벤치마킹한 것 — 언어적, 행동적, 인지적 측면에 걸친 일곱 개의 지표를 사용하여 — 은 시뮬레이션된 학생이 학생처럼 행동하는지에 관한 이 분야의 가장 직접적인 시험을 만들어냈습니다([[simulated-students-tutoring-dialogues-2026]]). 두 개의 추가 접근법은 충실성을 밀어붙입니다. INSIDE는 LLM을 *행동하고* *생각하는* 면 모두에서 학생처럼 미세 조정하여, 인지적, 정서적, 행동적 차원에 걸쳐 [[bloom-taxonomy|블룸의 분류]]에 접지된 내면 대화를 생성하고, 짝지어진 사고 추적과 행동에 훈련됩니다([[inside-llm-student-simulator-reasoning-2026]]). 그리고 역사 인식 프로필은 정적인 페르소나가 아니라 학생의 이전 궤적에 조건화된 시뮬레이션을 만듭니다([[history-aware-student-simulation]]). 개발자를 위해 실용적 교훈은 시뮬레이터가 측정 도구이며 그것이 함축하는 모든 타당성 질문을 물려받는다는 것입니다.
 
 Mistral-7B에서 16개의 Python 지식 구성요소를 언러닝하면 정확도가 목표 수준으로 떨어지고 코치 안내 재학습이 그것을 회복시켜, 시뮬레이터에게 프롬프트된 페르소나가 아니라 다이얼로 조절 가능한 지식 상태를 부여합니다([[simulating-novice-students-machine-unlearning-2026|Song, Guo & Lin (2026)]]).
 

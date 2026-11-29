@@ -3,6 +3,7 @@ title: "LLM کی تربیت اور فائن ٹیوننگ"
 created: "2026-05-07T10:44:35-04:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works]
+connected_resources: [omniedu]
 foundations: [ai-education]
 pedagogy: [scaffolding]
 technology: [generative-ai, llm, intelligent-tutoring, adaptive-learning, reinforcement-learning, open-source, educational-nlp]
@@ -13,7 +14,7 @@ methods: [benchmark]
 ethics: [pedagogical-safety]
 updated: "2026-11-24T20:00:00-05:00"
 translation_of: "concepts/llm-training-and-fine-tuning"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T02:35:00-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:

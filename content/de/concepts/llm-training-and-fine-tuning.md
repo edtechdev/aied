@@ -4,6 +4,7 @@ created: "2026-05-07T10:44:35-04:00"
 updated: "2026-11-19T03:30:00-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works]
+connected_resources: [omniedu]
 foundations: [ai-education]
 pedagogy: [scaffolding]
 technology: [generative-ai, llm, intelligent-tutoring, adaptive-learning, reinforcement-learning, open-source, educational-nlp]
@@ -13,7 +14,7 @@ confidence: high
 methods: [benchmark]
 ethics: [pedagogical-safety]
 translation_of: concepts/llm-training-and-fine-tuning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T02:35:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -44,7 +45,7 @@ connected_articles: [singh-eduqwen-pedagogical-rl-2026, learnlm-improving-gemini
 
 ## Einführung
 
-Entwicklung von Bildungs-KI läuft aus zwei Richtungen auf dieselbe Wand. Allgemeine Sprachmodelle sind auf menschliche Präferenz für Hilfsbereitschaft nachtrainiert, was in der Praxis bedeutet, prompt und vollständig zu antworten; Tutoring erfordert das Gegenteil, weil das [[pedagogy|pädagogische]] Ziel ist, einer Studentin zu helfen, die Antwort zu erreichen, statt sie zu überreichen. Gleichzeitig weiß ein allgemeines Modell nichts über Ihr Curriculum, Ihre Rubrik oder die Stimme Ihrer Institution, und keine Menge an Prompt-Engineering installiert die verlässlich.
+Entwicklung von Bildungs-KI läuft aus zwei Richtungen auf dieselbe Wand. Allgemeine Sprachmodelle sind auf menschliche Präferenz für Hilfsbereitschaft nachtrainiert, was in der Praxis bedeutet, prompt und vollständig zu antworten; Tutoring erfordert das Gegenteil, weil das [[pedagogy|pädagogische]] Ziel ist, einer Studentin zu helfen, die Antwort zu erreichen, statt sie zu überreichen. Gleichzeitig weiß ein allgemeines Modell nichts über Ihr Curriculum, Ihre [[rubrics|Rubrik]] oder die Stimme Ihrer Institution, und keine Menge an Prompt-Engineering installiert die verlässlich.
 
 Diese Seite behandelt die Techniken, die ein Modell verändern statt den Text, den Sie senden. Sie sitzen auf einer **Leiter zunehmender Bindung**: Prompting, dann Abruf, dann parametereffiziente Anpassung, dann volle Feinabstimmung, dann Post-Training mit Präferenz- oder Belohnungssignalen. Jede Sprosse kostet mehr Daten, mehr Rechenleistung und mehr Evaluationsdisziplin als die letzte, und jede ist eine schlechtere erste Wahl als die Sprosse darunter, es sei denn, eine spezifische Messung rechtfertigt den Aufstieg. Viel der Forschungsliteratur berichtet nur die Spitze dieser Leiter, was es für einen Entwickelnden leicht macht, nach Training zu greifen, wenn Abruf genügt hätte.
 
@@ -125,7 +126,7 @@ Die Trainingsdaten sind selbst etwas, das Modelle kuratieren können: Edu-QuRati
 
 Dieselbe Maschinerie wird zunehmend darauf gerichtet, Lernende zu simulieren, was die Ökonomie der Evaluation eines Tutors verändert: Statt Lernende zu rekrutieren, generiert man sie.
 
-Die Einschränkung lautet, dass simulierte Lernende wie jedes andere Instrument validiert werden müssen. Ein Benchmarking feinabgestimmter und durch Prompting gesteuerter Modelle anhand von **382 zurückgehaltenen Dialogen** aus der größten öffentlichen Sammlung realer Mathematikdialoge zwischen Lernenden und Tutorinnen bzw. Tutoren — über sieben Metriken hinweg, die linguistische, verhaltensbezogene und kognitive Aspekte abdecken — lieferte den bislang direktesten Test des Feldes für die Frage, ob sich simulierte Lernende wie Lernende verhalten ([[simulated-students-tutoring-dialogues-2026|Scarlatos et al., 2026]]). Zwei weitere Ansätze treiben die Wirklichkeitstreue voran: INSIDE stimmt LLMs darauf fein ab, sich wie Lernende zu *verhalten* und wie Lernende zu *denken*, erzeugt dabei inneren Dialog auf der Grundlage von Blooms Taxonomie über kognitive, affektive und Handlungsdimensionen hinweg und trainiert mit gepaarten Denkspuren und Aktionen ([[inside-llm-student-simulator-reasoning-2026|Niousha et al., 2026]]); verlaufsbewusste Profile wiederum machen die Simulation vom bisherigen Lernweg einer Person abhängig statt von einer statischen Persona ([[history-aware-student-simulation|Duan et al., 2026]]). Für Entwicklerinnen und Entwickler ist die praktische Lehre daraus: Ein Simulator ist ein Messinstrument und erbt damit jede Validitätsfrage, die sich daraus ergibt.
+Die Einschränkung lautet, dass simulierte Lernende wie jedes andere Instrument validiert werden müssen. Ein Benchmarking feinabgestimmter und durch Prompting gesteuerter Modelle anhand von **382 zurückgehaltenen Dialogen** aus der größten öffentlichen Sammlung realer Mathematikdialoge zwischen Lernenden und Tutorinnen bzw. Tutoren — über sieben Metriken hinweg, die linguistische, verhaltensbezogene und kognitive Aspekte abdecken — lieferte den bislang direktesten Test des Feldes für die Frage, ob sich simulierte Lernende wie Lernende verhalten ([[simulated-students-tutoring-dialogues-2026|Scarlatos et al., 2026]]). Zwei weitere Ansätze treiben die Wirklichkeitstreue voran: INSIDE stimmt LLMs darauf fein ab, sich wie Lernende zu *verhalten* und wie Lernende zu *denken*, erzeugt dabei inneren Dialog auf der Grundlage von [[bloom-taxonomy|Blooms Taxonomie]] über kognitive, affektive und Handlungsdimensionen hinweg und trainiert mit gepaarten Denkspuren und Aktionen ([[inside-llm-student-simulator-reasoning-2026|Niousha et al., 2026]]); verlaufsbewusste Profile wiederum machen die Simulation vom bisherigen Lernweg einer Person abhängig statt von einer statischen Persona ([[history-aware-student-simulation|Duan et al., 2026]]). Für Entwicklerinnen und Entwickler ist die praktische Lehre daraus: Ein Simulator ist ein Messinstrument und erbt damit jede Validitätsfrage, die sich daraus ergibt.
 
 Das Unlearning von 16 Python-Wissenskomponenten in Mistral-7B senkt die Genauigkeit auf ein Zielniveau, und ein coach-geleitetes Wiedererlernen stellt sie wieder her — so erhält ein Simulator einen einstellbaren Wissenszustand statt einer per Prompt erzeugten Persona ([[simulating-novice-students-machine-unlearning-2026|Song, Guo & Lin (2026)]]).
 

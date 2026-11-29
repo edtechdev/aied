@@ -39,7 +39,7 @@
   - agentic-ai
   - intelligent-tutoring
   reason: Listed on the concept page(s) shown.
-- resource: drawsplat
+- resource: splatworks
   reviewed: '2026-09-28'
   hosts:
   - accessibility
@@ -437,3 +437,10 @@
   - educational-development
   - ai-literacy
   reason: 'The course-audit consultant and the six-month faculty program are faculty-development instruments, so educational-development hosts it; DAIL is a student AI-literacy activity, so ai-literacy does too. Not listed on assessment: the tools act on course design and student reasoning, and the page does not change what assessment-validity claims.'
+
+- resource: omniedu
+  reviewed: '2026-11-29'
+  hosts:
+  - llm-training-and-fine-tuning
+  - open-source
+  reason: 'llm-training-and-fine-tuning argues how corpora and supervision shape a fine-tune; OmniEdu is a complete, inspectable instance of that argument — the mixture, the six-stage filter, and the LLaMA-Factory configuration at three scales — so it belongs there as the worked example. open-source already hosts the open education-model releases, and this one ships weights, data and training code under an explicit licence split. Not listed on curriculum-design or intelligent-tutoring: those pages would gain a product mention, not a changed claim about designing curriculum or tutoring.'

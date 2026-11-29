@@ -4,6 +4,7 @@ created: "2026-05-07T10:44:35-04:00"
 updated: "2026-11-18T03:14:49-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works]
+connected_resources: [omniedu]
 foundations: [ai-education]
 pedagogy: [scaffolding]
 technology: [generative-ai, llm, intelligent-tutoring, adaptive-learning, reinforcement-learning, open-source, educational-nlp]
@@ -13,7 +14,7 @@ confidence: high
 methods: [benchmark]
 ethics: [pedagogical-safety]
 translation_of: concepts/llm-training-and-fine-tuning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T02:35:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -44,7 +45,7 @@ connected_articles: [singh-eduqwen-pedagogical-rl-2026, learnlm-improving-gemini
 
 ## 引言
 
-教育 AI 开发从两个方向撞上同一堵墙。通用语言模型针对人类对"有用"的偏好做了后训练，实践中这意味着迅速而完整地作答；辅导恰恰相反，因为[[pedagogy|教学目标]]是把学生送到答案面前，而不是把答案递过去。与此同时，一个通用模型对你的课程、你的量规、你机构的口吻一无所知，而无论多少提示工程都无法可靠地把它们装进去。
+教育 AI 开发从两个方向撞上同一堵墙。通用语言模型针对人类对"有用"的偏好做了后训练，实践中这意味着迅速而完整地作答；辅导恰恰相反，因为[[pedagogy|教学目标]]是把学生送到答案面前，而不是把答案递过去。与此同时，一个通用模型对你的课程、你的[[rubrics|量规]]、你机构的口吻一无所知，而无论多少提示工程都无法可靠地把它们装进去。
 
 本页涵盖的是改变模型而非改变你发给它的文字的那些技术。它们处在一条**承诺递增的阶梯**上：提示，然后是检索，然后是参数高效适配，然后是全量微调，再是用偏好或奖励信号做后训练。每一级都比上一级耗费更多数据、更多算力与更多评估纪律；除有具体测量证明该爬这一级之外，每一级都是比下一级更糟的首选。研究文献大多只报告这条阶梯的顶端，这使开发者很容易伸手去够训练，而检索本已足够。
 
@@ -125,7 +126,7 @@ LoRA 及其同类是大多数教育团队实际工作的地方，而文献中包
 
 同样的机器日益被指向模拟学生，这改变了评估一个导师的经济学：不再招募学习者，而是生成他们。
 
-告诫是，模拟学生必须像其他任何工具一样被验证。在**382 段留出对话**上对微调与提示模型做基准测试——取自最大的真实学生—导师数学对话公开语料，横跨语言、行为与认知七个指标——产出了该领域对"模拟学生是否表现得像学生"最直接的检验（[[simulated-students-tutoring-dialogues-2026]]）。另两种进路在保真度上加压：INSIDE 微调 LLM 使之既*行动*又*思考*得像学生，生成扎根于 Bloom 分类法的内部对话，横跨认知、情感与动作维度，并在成对的思考轨迹与动作上训练（[[inside-llm-student-simulator-reasoning-2026]]）；而历史感知画像把模拟条件设在一个学生先前的轨迹上，而非静态人格（[[history-aware-student-simulation]]）。对开发者而言，实用的教训是：模拟器是一台测量仪器，并承袭这所暗示的每一个效度问题。
+告诫是，模拟学生必须像其他任何工具一样被验证。在**382 段留出对话**上对微调与提示模型做基准测试——取自最大的真实学生—导师数学对话公开语料，横跨语言、行为与认知七个指标——产出了该领域对"模拟学生是否表现得像学生"最直接的检验（[[simulated-students-tutoring-dialogues-2026]]）。另两种进路在保真度上加压：INSIDE 微调 LLM 使之既*行动*又*思考*得像学生，生成扎根于 [[bloom-taxonomy|Bloom 分类法]]的内部对话，横跨认知、情感与动作维度，并在成对的思考轨迹与动作上训练（[[inside-llm-student-simulator-reasoning-2026]]）；而历史感知画像把模拟条件设在一个学生先前的轨迹上，而非静态人格（[[history-aware-student-simulation]]）。对开发者而言，实用的教训是：模拟器是一台测量仪器，并承袭这所暗示的每一个效度问题。
 
 从 Mistral-7B 遗忘 16 个 Python 知识点会把准确率降到目标水平，而教练引导的再学习能把它恢复，这给模拟器一个可调节的知识状态，而非一个提示出来的人格（[[simulating-novice-students-machine-unlearning-2026|Song、Guo 与 Lin（2026）]]）。
 

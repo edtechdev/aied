@@ -3,6 +3,7 @@ title: Entrenamiento y ajuste fino de LLM
 created: "2026-09-28T20:10:35-04:00"
 updated: "2026-11-23T14:15:00-05:00"
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works]
+connected_resources: [omniedu]
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding]
@@ -13,7 +14,7 @@ confidence: high
 methods: [benchmark]
 ethics: [pedagogical-safety]
 translation_of: concepts/llm-training-and-fine-tuning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T02:35:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:

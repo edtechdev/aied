@@ -3,6 +3,7 @@ title: Mafunzo ya LLM na Urekebishaji Mahususi (Fine-Tuning)
 created: "2026-10-13T05:20:00-04:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works]
+connected_resources: [omniedu]
 foundations: [ai-education]
 pedagogy: [scaffolding]
 technology: [generative-ai, llm, intelligent-tutoring, adaptive-learning, reinforcement-learning, open-source, educational-nlp]
@@ -12,7 +13,7 @@ confidence: high
 methods: [benchmark]
 ethics: [pedagogical-safety]
 translation_of: concepts/llm-training-and-fine-tuning
-source_updated: "2026-11-05T21:30:00-05:00"
+source_updated: "2026-11-29T02:35:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -39,7 +40,7 @@ connected_articles: [singh-eduqwen-pedagogical-rl-2026, learnlm-improving-gemini
 
 ## Utangulizi
 
-Ukuzaji wa AI ya kielimu hukumbana na ukuta ule ule kutoka mwelekeo miwili. Mifano ya lugha ya matumizi ya jumla hufunzwa baadae juu ya upendeleo wa binadamu kwa kusaidia, ambalo kwa vitendo maana yake ni kujibu haraka na kamili; ualimu unahitaji kinyume chake, kwa sababu lengo la [[pedagogy|kipolojia]] ni kumsaidia mwanafunzi kufikia jibu badala ya kumpatia moja kwa moja. Wakati huohuo, mfano wa jumla haujui chochote kuhusu mtaala wako, rubriki yako, au sauti ya taasisi yako, na hakuna kiwango cha uhandisi wa ilani kinachoweza kuziweka kwa uhakika.
+Ukuzaji wa AI ya kielimu hukumbana na ukuta ule ule kutoka mwelekeo miwili. Mifano ya lugha ya matumizi ya jumla hufunzwa baadae juu ya upendeleo wa binadamu kwa kusaidia, ambalo kwa vitendo maana yake ni kujibu haraka na kamili; ualimu unahitaji kinyume chake, kwa sababu lengo la [[pedagogy|kipolojia]] ni kumsaidia mwanafunzi kufikia jibu badala ya kumpatia moja kwa moja. Wakati huohuo, mfano wa jumla haujui chochote kuhusu mtaala wako, [[rubrics|rubriki yako]], au sauti ya taasisi yako, na hakuna kiwango cha uhandisi wa ilani kinachoweza kuziweka kwa uhakika.
 
 Ukurasa huu unashughulikia mbinu zinazobadilisha mfano badala ya maandishi unayomtumia. Zinatia **ngazi za kujitoa kwa mtandaoni**: uundaji wa ilani, kisha upatikanaji, kisha marekebisho yanayoboresha ufanisi wa vigezo (parameter-efficient), kisha urekebishaji mahususi kamili, kisha mafunzo ya baadae kwa ishara za upendeleo au zawadi. Kila ngazi inagharimu data zaidi, nguvu ya kompyuta zaidi, na nidhamu zaidi ya tathmini kuliko ile iliyopo chini yake, na kila moja ni chaguo baya la kwanza kuliko ngazi iliyo chini yake isipokuwa kipimo mahususi kihakikishe kupanda. Nyingi ya maandiko ya utafiti huripoti sehemu ya juu tu ya ngazi hiyo, na hilo inafanya iwe rahisi kwa mtengenezaji kufikia mafunzo wakati upatikanaji ungelitosha.
 
@@ -110,6 +111,8 @@ Marekebisho hufundisha mfano *nini cha kuzalisha*; mafunzo ya baadae hufundisha 
 
 **Ubora wa usimamizi hushinda wingi wa usimamizi.** Mwendelezo wa SWIM kwa [[simulation|kigeuzi cha kuandika]] ni onyesho laini zaidi. Uundaji wa ilani uliotokana na rubriki ulitoa udhibiti mdogo wa ujuzi (wastani bora wa trait QWK 0.577 kwa Claude Sonnet, 0.422 kwa GPT-5.4, karibu sifuri kwa mfano wa wazi wa 7B); mafunzo ya usimamizi yalipandisha mfano huo wa 7B hadi **0.474 ± 0.023**. GRPO dhidi ya zawadi iliyotolewa na alama-za-insha-za-kiotomatiki ilipanda zaidi hadi **0.618 ± 0.005** katika kila trait na ilani, zawadi iliundwa kama usahihi wa trait uliosawazishwa kwa utendaji kwa sababu zawadi za kulinganisha kamili ni adimu sana katika mpangilio wa trait nyingi ([[swim-student-writing-simulation-2026]]). Utafiti wa kuunda dhana potofu unafikia hitimisho kali zaidi kuhusu *nini* usimamizi lazima uwe nao: mifano iliyorekebishwa kwa maelekezo ilijifunza dhana potofu za aljebra tu ikiwa ilifunzwa kwa **nyenzo za suluhisho za kiwango cha hatua**, na usahihi ukibaki **chini ya 30% katika kila ukubwa wa data** ikiwa ilifunzwa kwa majibu ya mwisho peke yake. Jukumu lake la mwanafunzi liliweka kosa la kujifunza kwa ujumla hadi mifano sahihi ilivyochanganywa wazi kwa uwiano wa chini kama **moja kati ya nne**, wakati jukumu la mwalimu halikuonyesha gharama kama hiyo, likidumisha usahihi sahihi kutoka **93% hadi 98%** katika dhana potofu kumi zilizofunzwa pamoja ([[misconception-acquisition-dynamics-llms-2026]]).
 
+**Gharama ya mafunzo inaweza kupunguzwa bila kuacha usahihi.** Kutupa mazao ya GRPO yenye faida ndogo kwa kiwango cha 0.5 kulipunguza mafunzo kutoka saa 14.1 hadi 7.2 na kuongeza F1 kidogo, wakati zawadi ya nafasi iliyopimwa kwa cheo na hatua ya mafunzo ilishinda ile tuli ([[srjudge-knowledge-concept-tagging-2026|Yang et al. (2026)]]).
+
 Data ya mafunzo yenyewe ni kitu mifano inaweza kupanga: Edu-QuRating inarekebisha ufupishaji wa upendeleo kwa upangaji wa data ya kielimu, ikichukua nafasi ya alama moja ya "je, hii ni ya kielimu?" na vipimo 20 vya rubriki vinavyohusu usahihi wa ukweli, muundo wa kipolojia na ufaa wa kiwango ([[garrod-edu-qurating-educational-data-curation-2026]]).
 
 **Nadharia inaweza kuwa ngazi ya msaada ya mafunzo.** Kwa mawakala wanaootomatisha [[learning-design|muundo wa mifumo ya mafunzo]], mseto wa mifumo ya kitamaduni ya ADDIE na Dick & Carey pamoja na mantiki ya mtindo wa ReAct ulishinda nadharia safi (iliyo na muundo lakini haisuguamizi) na mawakala wa mbinu tu (yanasuguamizi lakini hayana msingi), katika hali **25,795** kutoka kwenye matriki ya muktadha ya vigezo 51 yenye itifaki ya mahakimu wengi kupunguza upendeleo wa LLM-kama-mhakimu ([[jeon-isd-agent-bench-2026]]). Na utafiti wa *lebo* za usimamizi uligundua kuwa kupa kila mfano wa mafunzo tabia moja lengwa — ujuzi wa somo, msingi wa mtaala, mantiki ya uchunguzi, au [[scaffolding|ngazi za msaada]] — lilipandisha kila kiwango cha mfano kilichojaribiwa, na faida kubwa zaidi katika ngazi za msaada na katika kutumia historia ya mwanafunzi, wakati uchunguzi wa hali ya maarifa ulibaki dhaifu zaidi kwa **54.04%** ([[omniedu-open-educational-foundation-models-2026]]).
@@ -118,7 +121,9 @@ Data ya mafunzo yenyewe ni kitu mifano inaweza kupanga: Edu-QuRating inarekebish
 
 Mifumo hiyo hiyo inaelekezwa zaidi kwa kuiga wanafunzi, ambayo hubadilisha uchumi wa kutathmini mwalimu: badala ya kuajiri wenye kujifunza, unawazalisha.
 
-Onyo ni kwamba wanafunzi walioigwa lazima wahakikiwe kama chombo kingine chochote. Kupima kiwango cha mifano iliyorekebishwa na iliyoilaniwa kwa **mazungumzo 382 yaliyowekwa kando** kutoka kwenye korpus kubwa zaidi ya umma ya mazungumzo halisi ya hisabati kati ya mwanafunzi na mwalimu — katika vipimo saba vinavyoenea katika mambo ya lugha, tabia na ujuzi wa kiakili — kulizalisha jaribio la moja kwa moja zaidi la uwanja juu ya kama wanafunzi walioigwa hutenda kama wanafunzi ([[simulated-students-tutoring-dialogues-2026]]). Njia mbili zaidi zinasukuma juu ya uaminifu: INSIDE hurekebisha LLM ili *kutenda* na *kufikiri* kama wanafunzi, ikizalisha mazungumzo ya ndani yaliyotokana na Taxonomy ya Bloom katika vipimo vya kiakili, hisia na hatua, na ikifunzwa kwa nyenzo za fikra na hatua zilizojumuishwa ([[inside-llm-student-simulator-reasoning-2026]]), na profaili zinazojua historia huweka uigizaji kwenye njia ya awali ya mwanafunzi badala ya persona tuli ([[history-aware-student-simulation]]). Kwa mtengenezaji, somo la vitendo ni kwamba kigeuzi ni chombo cha kupima na kurithi kila swali la uhalali ambalo hilo linaimaanisha.
+Onyo ni kwamba wanafunzi walioigwa lazima wahakikiwe kama chombo kingine chochote. Kupima kiwango cha mifano iliyorekebishwa na iliyoilaniwa kwa **mazungumzo 382 yaliyowekwa kando** kutoka kwenye korpus kubwa zaidi ya umma ya mazungumzo halisi ya hisabati kati ya mwanafunzi na mwalimu — katika vipimo saba vinavyoenea katika mambo ya lugha, tabia na ujuzi wa kiakili — kulizalisha jaribio la moja kwa moja zaidi la uwanja juu ya kama wanafunzi walioigwa hutenda kama wanafunzi ([[simulated-students-tutoring-dialogues-2026]]). Njia mbili zaidi zinasukuma juu ya uaminifu: INSIDE hurekebisha LLM ili *kutenda* na *kufikiri* kama wanafunzi, ikizalisha mazungumzo ya ndani yaliyotokana na [[bloom-taxonomy|Taxonomy ya Bloom]] katika vipimo vya kiakili, hisia na hatua, na ikifunzwa kwa nyenzo za fikra na hatua zilizojumuishwa ([[inside-llm-student-simulator-reasoning-2026]]), na profaili zinazojua historia huweka uigizaji kwenye njia ya awali ya mwanafunzi badala ya persona tuli ([[history-aware-student-simulation]]). Kwa mtengenezaji, somo la vitendo ni kwamba kigeuzi ni chombo cha kupima na kurithi kila swali la uhalali ambalo hilo linaimaanisha.
+
+Unlearning ya vipengele 16 vya maarifa ya Python kutoka Mistral-7B hushusha usahihi hadi kiwango lengwa, na kujifunza upya kwa mwongozo wa kocha kunaurejesha, hivyo kukipa kigeuzi hali ya maarifa inayoweza kudhibitiwa badala ya persona iliyoilaniwa ([[simulating-novice-students-machine-unlearning-2026|Song, Guo & Lin (2026)]]).
 
 ## Kile kinakwenda vibaya
 

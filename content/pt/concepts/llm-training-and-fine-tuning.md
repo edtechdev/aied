@@ -4,6 +4,7 @@ created: "2026-05-07T10:44:35-04:00"
 updated: "2026-11-19T20:05:00-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works]
+connected_resources: [omniedu]
 foundations: [ai-education]
 pedagogy: [scaffolding]
 technology: [generative-ai, llm, intelligent-tutoring, adaptive-learning, reinforcement-learning, open-source, educational-nlp]
@@ -13,7 +14,7 @@ confidence: high
 methods: [benchmark]
 ethics: [pedagogical-safety]
 translation_of: concepts/llm-training-and-fine-tuning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T02:35:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -44,7 +45,7 @@ connected_articles: [singh-eduqwen-pedagogical-rl-2026, learnlm-improving-gemini
 
 ## Introdução
 
-O desenvolvimento de IA educacional bate na mesma parede a partir de duas direções. Modelos de linguagem de uso geral são pós-treinados sobre preferência humana por prestatividade, o que na prática significa responder pronta e completamente; a tutoria exige o oposto, porque o objetivo [[pedagogy|pedagógico]] é ajudar um estudante a chegar à resposta, e não entregá-la. Ao mesmo tempo, um modelo geral não sabe nada sobre seu currículo, sua rubrica ou a voz da sua instituição, e nenhuma quantidade de prompt engineering instala essas coisas de forma confiável.
+O desenvolvimento de IA educacional bate na mesma parede a partir de duas direções. Modelos de linguagem de uso geral são pós-treinados sobre preferência humana por prestatividade, o que na prática significa responder pronta e completamente; a tutoria exige o oposto, porque o objetivo [[pedagogy|pedagógico]] é ajudar um estudante a chegar à resposta, e não entregá-la. Ao mesmo tempo, um modelo geral não sabe nada sobre seu currículo, sua [[rubrics|rubrica]] ou a voz da sua instituição, e nenhuma quantidade de prompt engineering instala essas coisas de forma confiável.
 
 Esta página cobre as técnicas que mudam um modelo, e não o texto que você lhe envia. Elas se situam em uma **escada de compromisso crescente**: prompting, depois recuperação, depois adaptação eficiente em parâmetros, depois ajuste fino completo, depois pós-treinamento com sinais de preferência ou recompensa. Cada degrau custa mais dados, mais computação e mais disciplina de avaliação que o anterior, e cada um é uma primeira escolha pior que o degrau abaixo dele, a menos que uma medição específica justifique a subida. Muito da literatura de pesquisa relata apenas o topo dessa escada, o que torna fácil para um desenvolvedor recorrer ao treinamento quando a recuperação teria sido suficiente.
 
@@ -125,7 +126,7 @@ Os dados de treinamento são eles próprios algo que modelos podem curar: o Edu-
 
 A mesma maquinaria é cada vez mais apontada para simular estudantes, o que muda a economia de avaliar um tutor: em vez de recrutar quem aprende, você o gera.
 
-A cautela é que estudantes simulados precisam ser validados como qualquer outro instrumento. Usar como referência modelos ajustados e instruídos sobre **382 diálogos retidos** do maior corpus público de diálogos reais de matemática estudante–tutor — ao longo de sete métricas abrangendo aspectos linguísticos, comportamentais e cognitivos — produziu o teste mais direto do campo sobre se estudantes simulados se comportam como estudantes ([[simulated-students-tutoring-dialogues-2026]]). Duas abordagens adicionais pressionam a fidelidade: o INSIDE ajusta LLMs para tanto *agir* quanto *pensar* como estudantes, gerando diálogo interno ancorado na Taxonomia de Bloom ao longo de dimensões cognitivas, afetivas e de ação, e treinando sobre pares de rastros-de-pensamento e ações ([[inside-llm-student-simulator-reasoning-2026]]), e perfis cientes de histórico condicionam a simulação à trajetória prévia de um estudante, em vez de a uma persona estática ([[history-aware-student-simulation]]). Para um desenvolvedor, a lição prática é que um simulador é um instrumento de medição e herda toda questão de validade que isso implica.
+A cautela é que estudantes simulados precisam ser validados como qualquer outro instrumento. Usar como referência modelos ajustados e instruídos sobre **382 diálogos retidos** do maior corpus público de diálogos reais de matemática estudante–tutor — ao longo de sete métricas abrangendo aspectos linguísticos, comportamentais e cognitivos — produziu o teste mais direto do campo sobre se estudantes simulados se comportam como estudantes ([[simulated-students-tutoring-dialogues-2026]]). Duas abordagens adicionais pressionam a fidelidade: o INSIDE ajusta LLMs para tanto *agir* quanto *pensar* como estudantes, gerando diálogo interno ancorado na [[bloom-taxonomy|Taxonomia de Bloom]] ao longo de dimensões cognitivas, afetivas e de ação, e treinando sobre pares de rastros-de-pensamento e ações ([[inside-llm-student-simulator-reasoning-2026]]), e perfis cientes de histórico condicionam a simulação à trajetória prévia de um estudante, em vez de a uma persona estática ([[history-aware-student-simulation]]). Para um desenvolvedor, a lição prática é que um simulador é um instrumento de medição e herda toda questão de validade que isso implica.
 
 A desaprendizagem de 16 componentes de conhecimento de Python do Mistral-7B derruba a precisão para um nível-alvo, e o reaprendizado guiado por coach a recupera, dando a um simulador um estado de conhecimento ajustável em vez de uma persona instruída por prompt ([[simulating-novice-students-machine-unlearning-2026|Song, Guo & Lin (2026)]]).
 
