@@ -9,9 +9,9 @@ ethics: [hallucination-risk, trust-calibration]
 research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-29T01:10:00-05:00"
 translation_of: faqs/verify-ai-output
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-29T01:05:00-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
 
 Egy héttel a jegyek leadása előtt két beadandó olyan forrásokra hivatkozik, amelyek nem léteznek. Mindkét hallgató azt mondja, hogy ellenőrizte. Az egyik megnyitotta a hivatkozást. A másik elolvasta a bekezdést, és úgy döntött, hogy jól hangzik. Ön már megmondta ennek az osztálynak, hogy ellenőrizze, mit ad neki a [[conversational-ai|chatbot]], és a megmondás nem hozta létre a viselkedést.
 
-Az ellenőrzés olyan sorozat, amelyet be lehet építeni egy feladatba. Döntse el, mi számít helyesnek, mielőtt a feladat elkezdődik, késztesse a hallgatót arra, hogy írásban elkötelezze magát egy várakozás mellett, küldje el a nyilvántartáshoz a prózáról alkotott benyomása helyett, és osztályozza azt a nyilvántartást, amelyet előállít. Egy rubrikasor, amely azt mondja, hogy „ellenőrizte a forrásokat”, ebből semmit nem mér.
+Az ellenőrzés olyan sorozat, amelyet be lehet építeni egy feladatba. Döntse el, mi számít helyesnek, mielőtt a feladat elkezdődik, késztesse a hallgatót arra, hogy írásban elkötelezze magát egy várakozás mellett, küldje el a nyilvántartáshoz a prózáról alkotott benyomása helyett, és osztályozza azt a nyilvántartást, amelyet előállít. Egy [[rubrics|rubrika]]sor, amely azt mondja, hogy „ellenőrizte a forrásokat”, ebből semmit nem mér.
 
 ## A rövid változat
 
@@ -47,6 +47,8 @@ Az ellenőrzés olyan sorozat, amelyet be lehet építeni egy feladatba. Döntse
 Ugyanez az áttekintés egy második határvonalat is húz a [[trust|bizalom]] és a támaszkodás között. A [[trust-calibration|támaszkodás kalibrációja]] azt kérdezi, hogy egy támaszkodási döntés megfelelő volt-e a kimenet tényleges minőségének fényében, ami az ítéletet egy döntéshez és egy kimenethez köti. Egy auditált vizsgálat azt találta, hogy a hamis [[generative-ai|ChatGPT]]-információ elmozdította a résztvevők jelentett bizalmát, és soha nem rögzítette, hogy később elfogadtak vagy elutasítottak-e egy konkrét javaslatot. Egy másik 78 fordítóhallgató elfogadási és elutasítási döntéseit naplózta ChatGPT-[[feedback|visszajelzés]] esetén, de független szakértői értékelés nélkül egy elfogadás nem nevezhető megfelelőnek, egy elutasítás pedig nem nevezhető indokoltnak. A kimenet minőségére vonatkozó alapszintű igazság nélkül a támaszkodás egyáltalán nem osztályozható.
 
 Ez a tervezési következmény, és ez az első dolog, amit rendbe kell tenni. Mielőtt ellenőrzési feladatot állít be, írjon két rövid leírást: hogyan néz ki egy helyes kimenet ehhez a feladathoz, és hogyan néz ki egy hihető, de rossz kimenet. Egy-egy elegendő. A hallgatóknak ekkor van mércéjük, amihez ellenőrizniük kell, Önnek pedig van valami, amihez az ellenőrzést mérni tudja azon kívül, hogy a hallgató óvatosnak hangzik-e.
+
+A kutatási irodalom nem tartott lépést ezzel a tanáccsal. A 65 empirikus vizsgálatot (2022–2026) feldolgozó szisztematikus áttekintés azt találta, hogy egyik sem tanította meg a hallgatóknak az MI-kimenet megítélésének kritériumait, és hogy egyikben sem jelentek meg a visszajelzés-írástudás állványai: a tervek szüneteket és magyarázatokat írtak elő, miközben olyan mércét tételeztek fel, amelyet soha nem szolgáltattak ([[yu-verification-without-criteria-2026|Yu és mtsai (2026)]]).
 
 ## Késztesse őket elköteleződésre, mielőtt az eszköz válaszol
 

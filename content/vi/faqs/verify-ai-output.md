@@ -9,9 +9,9 @@ ethics: [hallucination-risk, trust-calibration]
 research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-29T01:10:00-05:00"
 translation_of: faqs/verify-ai-output
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-29T01:05:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
 
 Đó là tuần trước hạn nộp điểm và hai bài nộp trích dẫn những nguồn không tồn tại. Cả hai sinh viên đều nói rằng mình đã kiểm tra. Một người mở đường liên kết. Người kia đọc đoạn văn và thấy nó nghe có vẻ đúng. Bạn đã nói với lớp này rằng phải kiểm chứng những gì [[conversational-ai|chatbot]] đưa cho họ, và việc nói ra đó không tạo ra hành vi.
 
-Kiểm chứng là một chuỗi bước bạn có thể xây vào bài tập. Hãy quyết định thế nào là đúng trước khi nhiệm vụ bắt đầu, cho sinh viên cam kết một kỳ vọng bằng văn bản, đưa họ đến bản ghi thay vì ấn tượng của họ về văn xuôi, và chấm điểm bản ghi họ tạo ra. Một dòng rubric ghi 'đã kiểm tra nguồn' không đo được điều nào trong số đó.
+Kiểm chứng là một chuỗi bước bạn có thể xây vào bài tập. Hãy quyết định thế nào là đúng trước khi nhiệm vụ bắt đầu, cho sinh viên cam kết một kỳ vọng bằng văn bản, đưa họ đến bản ghi thay vì ấn tượng của họ về văn xuôi, và chấm điểm bản ghi họ tạo ra. Một dòng [[rubrics|rubric]] ghi 'đã kiểm tra nguồn' không đo được điều nào trong số đó.
 
 ## Tóm tắt
 
@@ -47,6 +47,8 @@ Kiểm chứng là một chuỗi bước bạn có thể xây vào bài tập. H
 Cùng tổng quan đó vẽ thêm một đường thứ hai, giữa [[trust|niềm tin]] và việc dựa vào. [[trust-calibration|Hiệu chỉnh mức dựa vào]] hỏi liệu một quyết định dựa vào có thích hợp với chất lượng thực tế của đầu ra hay không, điều này gắn phán đoán với một quyết định và một đầu ra. Một nghiên cứu được kiểm toán phát hiện thông tin sai của [[generative-ai|ChatGPT]] làm thay đổi niềm tin mà người tham gia tự báo cáo và không hề ghi lại liệu sau đó họ có chấp nhận hay bác bỏ một khuyến nghị cụ thể nào không. Một nghiên cứu khác ghi lại các quyết định chấp nhận và bác bỏ đối với [[feedback|phản hồi]] của ChatGPT ở 78 sinh viên dịch thuật, nhưng không có đánh giá độc lập của chuyên gia thì một sự chấp nhận không thể được gọi là thích hợp và một sự bác bỏ không thể được gọi là có căn cứ. Không có chân lý nền về chất lượng đầu ra, mức dựa vào hoàn toàn không thể được phân loại.
 
 Đó là hệ quả về thiết kế, và là thứ đầu tiên cần sửa. Trước khi bạn đặt một nhiệm vụ kiểm chứng, hãy viết hai mô tả ngắn: một đầu ra đúng trông như thế nào với nhiệm vụ này, và một đầu ra nghe hợp lý nhưng sai trông như thế nào. Mỗi loại một cái là đủ. Sinh viên khi đó có một chuẩn để đối chiếu, và bạn có một thứ để chấm bước kiểm tra đối chiếu với, thay vì chỉ xem sinh viên có vẻ cẩn thận hay không.
+
+Tài liệu nghiên cứu vẫn chưa theo kịp lời khuyên đó. Một tổng quan hệ thống gồm 65 nghiên cứu thực nghiệm (2022–2026) phát hiện rằng không nghiên cứu nào dạy người học các tiêu chí để đánh giá đầu ra của AI, và không nghiên cứu nào có giàn giáo về năng lực phản hồi; các thiết kế kêu gọi dừng lại và giải thích trong khi giả định một chuẩn mực mà chúng không hề cung cấp ([[yu-verification-without-criteria-2026|Yu và cộng sự (2026)]]).
 
 ## Cho họ cam kết trước khi công cụ trả lời
 

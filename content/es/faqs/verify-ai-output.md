@@ -1,7 +1,7 @@
 ---
 title: "¿Cómo enseño a los estudiantes a verificar los resultados de la IA?"
 created: "2026-09-22T18:29:06-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-29T01:10:00-05:00"
 connected_faqs: [incorporating-ai-literacy, study-with-ai, reducing-over-reliance, asynchronous-online-courses-ai]
 weight: 65
 type: faq
@@ -10,7 +10,7 @@ ethics: [hallucination-risk, trust-calibration]
 research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-29T01:05:00-05:00"
 translation_of: faqs/verify-ai-output
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]

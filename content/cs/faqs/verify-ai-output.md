@@ -9,9 +9,9 @@ ethics: [hallucination-risk, trust-calibration]
 research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-29T01:10:00-05:00"
 translation_of: faqs/verify-ai-output
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-29T01:05:00-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
 
 Je týden před uzávěrkou známek a dvě odevzdání citují zdroje, které neexistují. Oba studenti tvrdí, že si je ověřili. Jeden otevřel odkaz. Druhý si přečetl odstavec a rozhodl, že to zní správně. Této třídě jste už říkali, ať si ověřuje, co jí [[conversational-ai|chatbot]] dává, a to sdělení to chování nevyvolalo.
 
-Ověřování je sled kroků, který můžete zabudovat do úkolu. Rozhodněte, co se počítá jako správné, dřív než úkol začne, nechte studenta zavázat se k očekávání písemně, pošlete ho k záznamu místo k jeho dojmu z prózy a hodnoťte záznam, který vytvoří. Řádek rubriky, který říká „ověřené zdroje“, z toho neměří nic.
+Ověřování je sled kroků, který můžete zabudovat do úkolu. Rozhodněte, co se počítá jako správné, dřív než úkol začne, nechte studenta zavázat se k očekávání písemně, pošlete ho k záznamu místo k jeho dojmu z prózy a hodnoťte záznam, který vytvoří. Řádek [[rubrics|rubriky]], který říká „ověřené zdroje“, z toho neměří nic.
 
 ## Stručná verze
 
@@ -47,6 +47,8 @@ Ověřování je sled kroků, který můžete zabudovat do úkolu. Rozhodněte, 
 Stejný přehled vede druhou linii, mezi [[trust|důvěrou]] a spoléháním. [[trust-calibration|Kalibrace spoléhání]] se ptá, zda bylo rozhodnutí o spoléhání přiměřené vzhledem ke skutečné kvalitě výstupu, což váže úsudek k jednomu rozhodnutí a jednomu výstupu. Jedna auditovaná studie zjistila, že nepravdivé informace z [[generative-ai|ChatGPT]] posunuly vykazovanou důvěru účastníků, a nikdy nezaznamenala, zda později přijali nebo odmítli konkrétní doporučení. Jiná zaznamenala rozhodnutí o přijetí a odmítnutí u [[feedback|zpětné vazby]] ChatGPT u 78 studentů překladu, ale bez nezávislého odborného hodnocení nelze přijetí nazvat přiměřeným a odmítnutí nelze nazvat odůvodněným. Bez základní pravdy o kvalitě výstupu nelze spoléhání vůbec klasifikovat.
 
 To je designový důsledek a je to první věc, kterou je třeba opravit. Než zadáte úkol na ověřování, napište dva krátké popisy: jak vypadá správný výstup pro tento úkol a jak vypadá pravděpodobný, ale špatný výstup. Jeden od každého stačí. Studenti pak mají standard, proti kterému kontrolují, a vy máte něco, proti čemu kontrolu oznámkujete, místo toho, zda student zní pečlivě.
+
+Výzkumná literatura na tuto radu ještě nedohonila. Systematický přehled 65 empirických studií (2022–2026) zjistil, že žádná z nich neučila studenty kritéria pro posuzování výstupu AI a že se v žádné z nich neobjevil scaffolding pro gramotnost v oblasti zpětné vazby — návrhy vyžadovaly pauzy a vysvětlení, a přitom předpokládaly standard, který nikdy nedodaly ([[yu-verification-without-criteria-2026|Yu et al. (2026)]]).
 
 ## Nechte je zavázat se dřív, než nástroj odpoví
 

@@ -9,9 +9,9 @@ ethics: [hallucination-risk, trust-calibration]
 research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-29T01:10:00-05:00"
 translation_of: faqs/verify-ai-output
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-29T01:05:00-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
 
 Je týždeň pred uzávierkou známok a dve odovzdania citujú zdroje, ktoré neexistujú. Obaja študenti tvrdia, že si ich skontrolovali. Jeden otvoril odkaz. Druhý prečítal odsek a rozhodol, že znie správne. Tejto triede ste už povedali, aby si overovali, čo im [[conversational-ai|chatbot]] dáva, a to povedanie neprinieslo správanie.
 
-Overovanie je sekvencia, ktorú dokážete zabudovať do úlohy. Rozhodnite, čo sa počíta ako správne, skôr než úloha začne, nechajte študenta písomne sa zaviazať k očakávaniu, pošlite ho k záznamu namiesto jeho dojmu z prózy a hodnotte záznam, ktorý vytvorí. Riadok rubriky, ktorý hovorí „skontroloval zdroje“, nemeria nič z toho.
+Overovanie je sekvencia, ktorú dokážete zabudovať do úlohy. Rozhodnite, čo sa počíta ako správne, skôr než úloha začne, nechajte študenta písomne sa zaviazať k očakávaniu, pošlite ho k záznamu namiesto jeho dojmu z prózy a hodnotte záznam, ktorý vytvorí. Riadok [[rubrics|rubriky]], ktorý hovorí „skontroloval zdroje“, nemeria nič z toho.
 
 ## Stručná verzia
 
@@ -47,6 +47,8 @@ Overovanie je sekvencia, ktorú dokážete zabudovať do úlohy. Rozhodnite, čo
 Ten istý prehľad kreslí druhú líniu, medzi [[trust|dôverou]] a spoľahnutím. [[trust-calibration|Kalibrácia spoľahnutia]] sa pýta, či bolo rozhodnutie o spoľahnutí primerané vzhľadom na skutočnú kvalitu výstupu, čo viaže úsudok na jedno rozhodnutie a jeden výstup. Jedna auditovaná štúdia zistila, že nepravdivé informácie od [[generative-ai|ChatGPT]] posunuli uvádzanú dôveru účastníkov, a nikdy nezaznamenala, či neskôr prijali alebo odmietli konkrétne odporúčanie. Iná zaznamenala rozhodnutia prijať a odmietnuť pri [[feedback|spätnej väzbe]] ChatGPT u 78 študentov prekladu, ale bez nezávislého odborného hodnotenia nemožno prijatie nazvať primeraným ani odmietnutie odôvodneným. Bez základnej pravdy o kvalite výstupu sa spoľahnutie nedá vôbec klasifikovať.
 
 To je dôsledok pre dizajn a je to prvá vec, ktorú treba opraviť. Skôr než nastavíte overovaciu úlohu, napíšte dva krátke opisy: ako vyzerá správny výstup pre túto úlohu a ako vyzerá vierohodný, ale nesprávny výstup. Jeden od každého stačí. Študenti potom majú normu, proti ktorej kontrolujú, a vy máte niečo, proti čomu kontrolu oznámkujete, iné než to, či študent znie starostlivo.
+
+Výskumná literatúra túto radu ešte nedobehla. Systematický prehľad 65 empirických štúdií (2022–2026) zistil, že ani jedna neučila študentov kritériá na posudzovanie výstupu AI a že podporné lešenie gramotnosti v spätnej väzbe sa neobjavilo v žiadnej z nich; dizajny nabádali na pauzy a vysvetlenia, pričom predpokladali normu, ktorú nikdy neposkytli ([[yu-verification-without-criteria-2026|Yu a kol. (2026)]]).
 
 ## Nechajte ich zaujať stanovisko skôr, než nástroj odpovie
 

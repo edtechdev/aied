@@ -9,9 +9,9 @@ ethics: [hallucination-risk, trust-calibration]
 research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-29T01:10:00-05:00"
 translation_of: faqs/verify-ai-output
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-29T01:05:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
 
 Este săptămâna dinaintea încheierii notelor și două lucrări citează surse care nu există. Amândoi studenții spun că au verificat. Unul a deschis linkul. Celălalt a citit paragraful și a decis că sună bine. Ai spus deja acestei clase să verifice ce îi dă [[conversational-ai|chatbotul]], iar spusul nu a produs comportamentul.
 
-Verificarea este o secvență pe care o poți construi într-o lucrare. Decide ce contează ca fiind corect înainte să înceapă sarcina, fă studentul să se angajeze în scris la o așteptare, trimite-l la înregistrarea sursei în loc de impresia lui despre proză și notează înregistrarea pe care o produce. O linie de rubrică ce spune „a verificat sursele” nu măsoară nimic din toate acestea.
+Verificarea este o secvență pe care o poți construi într-o lucrare. Decide ce contează ca fiind corect înainte să înceapă sarcina, fă studentul să se angajeze în scris la o așteptare, trimite-l la înregistrarea sursei în loc de impresia lui despre proză și notează înregistrarea pe care o produce. O linie de [[rubrics|rubrică]] ce spune „a verificat sursele” nu măsoară nimic din toate acestea.
 
 ## Pe scurt
 
@@ -47,6 +47,8 @@ Verificarea este o secvență pe care o poți construi într-o lucrare. Decide c
 Aceeași trecere în revistă trasează o a doua linie, între [[trust|încredere]] și încrederea în rezultat. [[trust-calibration|Calibrarea încrederii]] întreabă dacă o decizie de a te baza pe rezultat a fost potrivită dată fiind calitatea reală a rezultatului, ceea ce leagă judecata de o singură decizie și un singur rezultat. Un studiu auditat a constatat că informațiile false date de [[generative-ai|ChatGPT]] au modificat încrederea raportată a participanților și nu a înregistrat niciodată dacă aceștia au acceptat sau au respins ulterior o recomandare specifică. Altul a înregistrat decizii de acceptare și respingere asupra [[feedback|feedbackului]] dat de ChatGPT pentru 78 de studenți traducători, dar fără o evaluare independentă a expertului o acceptare nu poate fi numită potrivită și o respingere nu poate fi numită justificată. Fără un adevăr de referință despre calitatea rezultatului, încrederea în rezultat nu poate fi clasificată deloc.
 
 Aceasta este consecința de design și este primul lucru de reparat. Înainte să stabiliști o sarcină de verificare, scrie două descrieri scurte: cum arată un rezultat corect pentru această sarcină și cum arată un rezultat plauzibil, dar greșit. Una din fiecare este de ajuns. Studenții au atunci un standard față de care să verifice, iar tu ai ceva față de care să notezi verificarea, altfel decât dacă studentul pare atent.
+
+Literatura de cercetare nu a ținut pasul cu acest sfat. O trecere în revistă sistematică a 65 de studii empirice (2022–2026) a constatat că niciunul nu le preda studenților criteriile după care să judece rezultatul IA și că în niciunul dintre ele nu apăreau structuri de sprijin pentru alfabetizarea în feedback — intervențiile cereau pauze și explicații presupunând un standard pe care nu îl furnizau niciodată ([[yu-verification-without-criteria-2026|Yu et al. (2026)]]).
 
 ## Fă-i să se angajeze înainte ca instrumentul să răspundă
 

@@ -9,9 +9,9 @@ ethics: [hallucination-risk, trust-calibration]
 research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-29T01:10:00-05:00"
 translation_of: faqs/verify-ai-output
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-29T01:05:00-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
 
 On viikko ennen kuin arvosanat on annettava, ja kaksi palautusta viittaa lähteisiin, joita ei ole olemassa. Molemmat opiskelijat sanovat tarkistaneensa. Toinen avasi linkin. Toinen luki kappaleen ja päätti, että se kuulosti oikealta. Olet jo sanonut tälle ryhmälle, että [[conversational-ai|chatbotin]] antamat tiedot on varmistettava, eikä sanominen tuottanut käyttäytymistä.
 
-Varmistaminen on järjestys, jonka voi rakentaa tehtävään. Päätä, mikä lasketaan oikeaksi, ennen kuin tehtävä alkaa, anna opiskelijan sitoutua odotukseensa kirjallisesti, lähetä hänet tietueen luo oman proosavaikutelmansa sijaan ja arvioi se, mitä hän tuottaa. Arviointimatriisin rivi ”lähteet tarkistettu” ei mittaa mitään tuosta.
+Varmistaminen on järjestys, jonka voi rakentaa tehtävään. Päätä, mikä lasketaan oikeaksi, ennen kuin tehtävä alkaa, anna opiskelijan sitoutua odotukseensa kirjallisesti, lähetä hänet tietueen luo oman proosavaikutelmansa sijaan ja arvioi se, mitä hän tuottaa. [[rubrics|Arviointimatriisin]] rivi ”lähteet tarkistettu” ei mittaa mitään tuosta.
 
 ## Lyhyt versio
 
@@ -47,6 +47,8 @@ Varmistaminen on järjestys, jonka voi rakentaa tehtävään. Päätä, mikä la
 Sama katsaus vetää toisen rajan [[trust|luottamuksen]] ja nojautumisen välille. [[trust-calibration|Nojautumisen kalibrointi]] kysyy, oliko nojautumispäätös sopiva tuotoksen todellisen laadun kannalta, mikä sitoo harkinnan yhteen päätökseen ja yhteen tuotokseen. Yhdessä auditoidussa tutkimuksessa väärä [[generative-ai|ChatGPT]]-tieto muutti osallistujien raportoimaa luottamusta eikä lainkaan kirjannut, hyväksyivätkö vai hylkäsivätkö he myöhemmin tietyn suosituksen. Toinen kirjasi hyväksymis- ja hylkäämispäätökset ChatGPT:n [[feedback|palautteesta]] 78 käännösopiskelijalta, mutta ilman riippumatonta asiantuntija-arviointia hyväksymistä ei voida kutsua sopivaksi eikä hylkäämistä perustelluksi. Ilman riippumatonta tietoa tuotoksen todellisesta laadusta nojautumista ei voi lainkaan luokitella.
 
 Siinä on suunnittelun seuraus, ja se on ensimmäinen asia, joka on korjattava. Ennen kuin asetat varmistustehtävän, kirjoita kaksi lyhyttä kuvausta: miltä oikea tuotos näyttää tässä tehtävässä ja miltä uskottava mutta väärä tuotos näyttää. Yksi kutakin riittää. Opiskelijoilla on silloin standardi, jota vasten tarkistaa, ja sinulla on jotain, mitä vasten arvioida tarkistus muuten kuin sen perusteella, kuulostaako opiskelija huolelliselta.
+
+Tutkimuskirjallisuus ei ole pysynyt tuon neuvon tahdissa. Järjestelmällinen katsaus 65 empiirisestä tutkimuksesta (2022–2026) havaitsi, ettei yksikään niistä opettanut oppijoille kriteerejä tekoälyn tuotoksen arvioimiseksi ja ettei palautelukutaidon tukirakenteita esiintynyt yhdessäkään niistä: asetelmat kehottivat pysähtymään ja selittämään olettaen samalla standardin, jota ne eivät koskaan tarjonneet ([[yu-verification-without-criteria-2026|Yu ym. (2026)]]).
 
 ## Anna heidän sitoutua ennen kuin työkalu vastaa
 

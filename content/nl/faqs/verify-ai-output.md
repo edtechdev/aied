@@ -9,9 +9,9 @@ ethics: [hallucination-risk, trust-calibration]
 research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-29T01:10:00-05:00"
 translation_of: faqs/verify-ai-output
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-29T01:05:00-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
 
 Het is de week voordat de cijfers binnen moeten zijn en twee inzendingen citeren bronnen die niet bestaan. Beide studenten zeggen dat ze het hebben gecontroleerd. De een opende de link. De ander las de alinea en vond dat die klopte. U hebt deze klas al verteld dat ze moeten verifiëren wat de [[conversational-ai|chatbot]] geeft, en dat vertellen heeft het gedrag niet opgeleverd.
 
-Verificatie is een reeks die u in een opdracht kunt inbouwen. Beslis wat als correct telt voordat de taak begint, laat de student een verwachting op schrift vastleggen, stuur de student naar de bron zelf in plaats van naar de eigen indruk van het proza, en beoordeel het verslag dat de student oplevert. Een rubriekregel die ‘bronnen gecontroleerd’ zegt, meet daar niets van.
+Verificatie is een reeks die u in een opdracht kunt inbouwen. Beslis wat als correct telt voordat de taak begint, laat de student een verwachting op schrift vastleggen, stuur de student naar de bron zelf in plaats van naar de eigen indruk van het proza, en beoordeel het verslag dat de student oplevert. Een [[rubrics|rubriekregel]] die ‘bronnen gecontroleerd’ zegt, meet daar niets van.
 
 ## De korte versie
 
@@ -47,6 +47,8 @@ Verificatie is een reeks die u in een opdracht kunt inbouwen. Beslis wat als cor
 Dezelfde review trekt een tweede lijn, tussen [[trust|vertrouwen]] en afhankelijkheid. [[trust-calibration|Kalibratie van afhankelijkheid]] vraagt of een afhankelijkheidsbeslissing gepast was gezien de werkelijke kwaliteit van de output, wat het oordeel vastknoopt aan één beslissing en één output. Een geauditeerde studie vond dat onjuiste [[generative-ai|ChatGPT]]-informatie het gerapporteerde vertrouwen van deelnemers verschoof en nooit vastlegde of ze later een specifieke aanbeveling aanvaardden of verwierpen. Een andere legde aanvaard- en verwerpbeslissingen op [[feedback|feedback van ChatGPT]] vast voor 78 vertaalstudenten, maar zonder onafhankelijke deskundige evaluatie kan een aanvaarding niet gepast worden genoemd en een verwerping niet gerechtvaardigd. Zonder grondwaarheid over de kwaliteit van de output kan afhankelijkheid helemaal niet worden geclassificeerd.
 
 Dat is de ontwerpconsequentie, en het is het eerste dat u moet repareren. Voordat u een verificatietaak opzet, schrijft u twee korte beschrijvingen: hoe een correcte output er voor deze taak uitziet, en hoe een plausibele maar foute output eruitziet. Eén van elk is genoeg. Studenten hebben dan een norm om tegen te controleren, en u hebt iets om de controle tegen te beoordelen anders dan of de student zorgvuldig klinkt.
+
+De onderzoeksliteratuur heeft dat advies nog niet ingehaald. Een systematische review van 65 empirische studies (2022–2026) vond dat geen van hen lerenden de criteria leerde om AI-output te beoordelen, en dat scaffolds voor feedbackgeletterdheid in geen van hen voorkwamen — de ontwerpen vroegen om pauzes en uitleg en vooronderstelden daarbij een norm die ze nooit leverden ([[yu-verification-without-criteria-2026|Yu et al. (2026)]]).
 
 ## Laat ze zich vastleggen voordat het hulpmiddel antwoordt
 

@@ -1,7 +1,7 @@
 ---
 title: "Como ensino os estudantes a verificar a saída da IA?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-29T01:10:00-05:00"
 connected_faqs: [incorporating-ai-literacy, study-with-ai, reducing-over-reliance, asynchronous-online-courses-ai]
 weight: 65
 type: faq
@@ -11,7 +11,7 @@ research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 translation_of: faqs/verify-ai-output
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-29T01:05:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ ai_assist:
 
 É a semana antes do prazo das notas e duas entregas citam fontes que não existem. Os dois estudantes dizem que verificaram. Um abriu o link. O outro leu o parágrafo e achou que soava certo. Você já disse a esta turma para verificar o que o [[conversational-ai|chatbot]] entrega, e dizer não produziu o comportamento.
 
-A verificação é uma sequência que você pode embutir numa tarefa. Decida o que conta como correto antes de a tarefa começar, faça o estudante se comprometer por escrito com uma expectativa, mande-o ao registro em vez de à sua impressão sobre a prosa, e avalie o registro que ele produz. Uma linha de rubrica que diz "verificou as fontes" não mede nada disso.
+A verificação é uma sequência que você pode embutir numa tarefa. Decida o que conta como correto antes de a tarefa começar, faça o estudante se comprometer por escrito com uma expectativa, mande-o ao registro em vez de à sua impressão sobre a prosa, e avalie o registro que ele produz. Uma linha de [[rubrics|rubrica]] que diz "verificou as fontes" não mede nada disso.
 
 ## A versão curta
 
@@ -51,6 +51,8 @@ A verificação é uma sequência que você pode embutir numa tarefa. Decida o q
 A mesma revisão traça uma segunda linha, entre [[trust|confiança]] e confiança em uso. A [[trust-calibration|calibração da confiança em uso]] pergunta se uma decisão de confiar foi apropriada dada a qualidade real do resultado, o que amarra o julgamento a uma decisão e a um resultado. Um estudo auditado descobriu que informações falsas do [[generative-ai|ChatGPT]] deslocaram a confiança relatada dos participantes e nunca registrou se eles depois aceitaram ou rejeitaram uma recomendação específica. Outro registrou decisões de aceitar e rejeitar sobre o [[feedback|feedback]] do ChatGPT de 78 estudantes de tradução, mas sem avaliação independente por especialista uma aceitação não pode ser chamada de apropriada, e uma rejeição não pode ser chamada de justificada. Sem verdade de referência sobre a qualidade do resultado, a confiança em uso não pode ser classificada de modo algum.
 
 Essa é a consequência para o desenho, e é a primeira coisa a consertar. Antes de montar uma tarefa de verificação, escreva duas descrições curtas: como é um resultado correto nesta tarefa, e como é um resultado plausível, mas errado. Uma de cada basta. Os estudantes passam então a ter um padrão contra o qual checar, e você passa a ter algo contra o que avaliar a checagem que não seja se o estudante parece cuidadoso.
+
+A literatura de pesquisa ainda não alcançou esse conselho. Uma revisão sistemática de 65 estudos empíricos (2022–2026) constatou que nenhum deles ensinava aos estudantes os critérios para julgar o resultado da IA, e que andaimes de letramento em feedback não apareceram em nenhum deles — os desenhos pediam pausas e explicações enquanto pressupunham um padrão que nunca forneciam ([[yu-verification-without-criteria-2026|Yu et al. (2026)]]).
 
 ## Faça-os se comprometer antes que a ferramenta responda
 

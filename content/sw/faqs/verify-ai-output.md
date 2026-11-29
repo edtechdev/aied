@@ -10,7 +10,7 @@ research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 translation_of: faqs/verify-ai-output
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-29T01:05:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -22,13 +22,13 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-29T01:10:00-05:00"
 ---
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
 
 Ni wiki moja kabla ya alama kutolewa, na uwasilishaji mbili unataja vyanzo ambavyo havipo. Wanafunzi wote wawili wanasema walikagua. Mmoja alifungua kiungo. Mwingine alisoma aya na kuamua inasikika sawa. Tayari umeliambia darasa hili lithibitishe kile [[conversational-ai|chatbot]] inachowapa, na kuwaambia hakukuzalisha tabia hiyo.
 
-Uthibitishaji ni mfululizo unaoweza kuujenga ndani ya kazi. Amua kinachohesabiwa kuwa sahihi kabla kazi haijaanza, mfanye mwanafunzi ajitolee matarajio kwa maandishi, wapeleke kwenye kumbukumbu badala ya hisia yake kuhusu maandishi, na pima kumbukumbu anayozalisha. Mstari wa rubriki unaosema "alikagua vyanzo" haupimi chochote kati ya hivyo.
+Uthibitishaji ni mfululizo unaoweza kuujenga ndani ya kazi. Amua kinachohesabiwa kuwa sahihi kabla kazi haijaanza, mfanye mwanafunzi ajitolee matarajio kwa maandishi, wapeleke kwenye kumbukumbu badala ya hisia yake kuhusu maandishi, na pima kumbukumbu anayozalisha. Mstari wa [[rubrics|rubriki]] unaosema "alikagua vyanzo" haupimi chochote kati ya hivyo.
 
 ## Toleo fupi
 
@@ -51,6 +51,8 @@ Uthibitishaji ni mfululizo unaoweza kuujenga ndani ya kazi. Amua kinachohesabiwa
 Mapitio hayo hayo yanachora mstari wa pili, kati ya [[trust]] na utegemezi. [[trust-calibration|Urekebishaji wa Uaminifu]] huuliza kama uamuzi wa kutegemea ulikuwa unaofaa kutokana na ubora halisi wa matokeo, jambo linalounganisha hukumu na uamuzi mmoja na matokeo mmoja. Utafiti mmoja uliokaguliwa uligundua kwamba taarifa za uongo za [[generative-ai|ChatGPT]] zilibadilisha uaminifu ulioripotiwa wa washiriki, na haukurekodi kamwe kama baadaye walikubali au kukataa pendekezo mahususi. Mwingine ulirekodi maamuzi ya kukubali na kukataa kuhusu [[feedback|maoni]] ya ChatGPT kwa wanafunzi 78 wa tafsiri, lakini bila tathmini huru ya mtaalamu, kukubali hakuwezi kuitwa kunaofaa na kukataa hakuwezi kuitwa kuhalalishwa. Bila ukweli wa msingi kuhusu ubora wa matokeo, utegemezi hauwezi kuainishwa kabisa.
 
 Hilo ni tokeo la kubuni, na ndilo jambo la kwanza la kurekebisha. Kabla ya kuweka kazi ya uthibitishaji, andika maelezo mawili mafupi: matokeo sahihi yanaonekanaje kwa kazi hii, na matokeo yanayowezekana lakini mabaya yanaonekanaje. Kimoja cha kila aina kinatosha. Wanafunzi wanakuwa na kiwango cha kukagua kwa kutumia, na wewe unakuwa na kitu cha kupimia ukaguzi kwa kutumia, badala ya kuangalia kama mwanafunzi anaonekana mwangalifu.
+
+Maandiko ya utafiti bado hayajafikia ushauri huo. Mapitio ya kimfumo ya tafiti 65 za majaribio (2022–2026) yaligundua kwamba hakuna hata moja iliyowafundisha wanafunzi vigezo vya kupima matokeo ya AI, na kwamba ngazi za msaada za ujuzi wa maoni hazikuonekana katika yoyote kati yao; miundo ilihimiza mapumziko na maelezo huku ikidhani kiwango ambacho haikuwahi kutoa ([[yu-verification-without-criteria-2026|Yu na wenzake (2026)]]).
 
 ## Wafanye wajitolee kabla chombo hakijajibu
 

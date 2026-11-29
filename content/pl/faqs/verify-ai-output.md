@@ -9,9 +9,9 @@ ethics: [hallucination-risk, trust-calibration]
 research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-29T01:10:00-05:00"
 translation_of: faqs/verify-ai-output
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-29T01:05:00-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
 
 Jest tydzień przed wystawieniem ocen i dwie prace cytują źródła, które nie istnieją. Obaj studenci twierdzą, że sprawdzili. Jeden otworzył link. Drugi przeczytał akapit i uznał, że brzmi prawidłowo. Grupa została już poinformowana, że trzeba weryfikować to, co daje [[conversational-ai|chatbot]], i samo poinformowanie nie wytworzyło zachowania.
 
-Weryfikacja jest sekwencją, którą można wbudować w zadanie. Należy zdecydować, co uchodzi za poprawne, zanim zadanie się zacznie, sprawić, by student zapisał oczekiwanie, odesłać go do rejestru zamiast do wrażenia o prozie i ocenić rejestr, który wytworzy. Wiersz rubryki mówiący „sprawdzone źródła” nie mierzy niczego z tego.
+Weryfikacja jest sekwencją, którą można wbudować w zadanie. Należy zdecydować, co uchodzi za poprawne, zanim zadanie się zacznie, sprawić, by student zapisał oczekiwanie, odesłać go do rejestru zamiast do wrażenia o prozie i ocenić rejestr, który wytworzy. Wiersz [[rubrics|rubryki]] mówiący „sprawdzone źródła” nie mierzy niczego z tego.
 
 ## W skrócie
 
@@ -47,6 +47,8 @@ Weryfikacja jest sekwencją, którą można wbudować w zadanie. Należy zdecydo
 Ten sam przegląd rysuje drugą linię, między [[trust|zaufaniem]] a poleganiem. [[trust-calibration|Kalibracja polegania]] pyta, czy decyzja o poleganiu była odpowiednia ze względu na faktyczną jakość wyniku, co wiąże osąd z jedną decyzją i jednym wynikiem. Jedno z audytowanych badań wykazało, że fałszywa informacja od [[generative-ai|ChatGPT]] zmieniła deklarowane zaufanie uczestników, i nigdy nie odnotowało, czy później przyjęli lub odrzucili konkretne zalecenie. Inne rejestrowało decyzje o przyjęciu i odrzuceniu w [[feedback|informacji zwrotnej]] ChatGPT u 78 studentów tłumaczenia, ale bez niezależnej oceny eksperckiej przyjęcia nie można nazwać odpowiednim, a odrzucenia uzasadnionym. Bez wiedzy o rzeczywistej jakości wyniku polegania nie da się w ogóle sklasyfikować.
 
 To jest konsekwencja projektowa i pierwsza rzecz do naprawienia. Zanim zostanie ustawione zadanie weryfikacyjne, trzeba napisać dwa krótkie opisy: jak wygląda poprawny wynik tego zadania i jak wygląda wynik prawdopodobny, ale błędny. Po jednym wystarczy. Studenci mają wtedy standard, wobec którego sprawdzają, a prowadzący ma coś, wobec czego można ocenić sprawdzenie, inne niż wrażenie, że student brzmi starannie.
+
+Literatura badawcza nie dogoniła tej rady. Systematyczny przegląd 65 badań empirycznych (2022–2026) wykazał, że żadne z nich nie uczyło studentów kryteriów oceny wyników SI i że w żadnym z nich nie pojawiły się rusztowania kompetencji w zakresie informacji zwrotnej — projekty zachęcały do pauz i wyjaśnień, zakładając standard, którego nigdy nie dostarczały ([[yu-verification-without-criteria-2026|Yu i in. (2026)]]).
 
 ## Pozwól im zobowiązać się, zanim narzędzie odpowie
 

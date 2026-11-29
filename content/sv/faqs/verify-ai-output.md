@@ -9,9 +9,9 @@ ethics: [hallucination-risk, trust-calibration]
 research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-29T01:10:00-05:00"
 translation_of: faqs/verify-ai-output
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-29T01:05:00-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
 
 Det är veckan innan betygen ska sättas och två inlämningar citerar källor som inte finns. Båda studenterna säger att de kontrollerade. En öppnade länken. Den andra läste stycket och tyckte att det lät rätt. Du har redan sagt till den här klassen att verifiera det [[conversational-ai|chattboten]] ger dem, och det du sade ledde inte till beteendet.
 
-Verifiering är en sekvens du kan bygga in i en uppgift. Bestäm vad som räknas som korrekt innan uppgiften börjar, låt studenten skriftligt binda sig till en förväntan, skicka dem till källposten i stället för till deras intryck av texten, och betygsätt den dokumentation de producerar. En rubrikrad som säger ”kontrollerade källor” mäter inget av det.
+Verifiering är en sekvens du kan bygga in i en uppgift. Bestäm vad som räknas som korrekt innan uppgiften börjar, låt studenten skriftligt binda sig till en förväntan, skicka dem till källposten i stället för till deras intryck av texten, och betygsätt den dokumentation de producerar. En [[rubrics|rubrik]]rad som säger ”kontrollerade källor” mäter inget av det.
 
 ## Kortversionen
 
@@ -47,6 +47,8 @@ Verifiering är en sekvens du kan bygga in i en uppgift. Bestäm vad som räknas
 Samma genomgång drar en andra gräns, mellan [[trust|tillit]] och förlitande. [[trust-calibration|Kalibrering av tillit]] frågar om ett förlitandebeslut var lämpligt givet outputens faktiska kvalitet, vilket binder omdömet till ett beslut och en output. En granskad studie fann att falsk [[generative-ai|ChatGPT]]-information försköt deltagarnas rapporterade tillit och aldrig registrerade om de senare accepterade eller förkastade en specifik rekommendation. En annan loggade accept- och förkastandebeslut på ChatGPT-[[feedback|återkoppling]] för 78 översättningsstudenter, men utan oberoende expertvärdering kan ett accepterande inte kallas lämpligt och ett förkastande inte kallas motiverat. Utan grundsanning om outputens kvalitet kan förlitande inte klassificeras alls.
 
 Det är designkonsekvensen, och det är det första att rätta till. Innan du sätter en verifieringsuppgift, skriv två korta beskrivningar: hur en korrekt output ser ut för den här uppgiften, och hur en sannolik men felaktig output ser ut. En av varje räcker. Studenterna har då en standard att kontrollera mot, och du har något att bedöma kontrollen mot annat än om studenten låter noggrann.
+
+Forskningslitteraturen har inte hunnit ikapp det rådet. En systematisk översikt av 65 empiriska studier (2022–2026) fann att ingen av dem lärde de lärande kriterierna för att bedöma AI-output, och att stöttning för återkopplingskompetens inte förekom i någon av dem; uppläggen uppmanade till pauser och förklaringar men förutsatte en standard som de aldrig tillhandahöll ([[yu-verification-without-criteria-2026|Yu m.fl. (2026)]]).
 
 ## Låt dem binda sig innan verktyget svarar
 

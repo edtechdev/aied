@@ -1,7 +1,7 @@
 ---
 title: "Öğrencilere YZ Çıktısını Nasıl Doğrulamayı Öğretebilirim?"
 created: "2026-10-14T21:30:00-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-29T01:10:00-05:00"
 connected_faqs: [incorporating-ai-literacy, study-with-ai, reducing-over-reliance, asynchronous-online-courses-ai]
 weight: 65
 type: faq
@@ -11,7 +11,7 @@ research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 translation_of: faqs/verify-ai-output
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-29T01:05:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -32,7 +32,7 @@ ai_assist:
 
 Notların teslim edilmesine bir hafta kaldı ve iki ödev, var olmayan kaynaklara atıf yapıyor. İki öğrenci de kontrol ettiklerini söylüyor. Biri bağlantıyı açmış. Diğeri paragrafı okumuş ve kulağa doğru geldiğine karar vermiş. Bu sınıfa [[conversational-ai|sohbet robotu]]nun verdiği şeyleri doğrulamalarını zaten söylediniz ve söylemek davranışı üretmedi.
 
-Doğrulama, bir ödeve yerleştirebileceğiniz bir sıralamadır. Görev başlamadan önce neyin doğru sayılacağına karar verin, öğrencinin bir beklentiyi yazılı olarak taahhüt etmesini sağlayın, onları düzyazıya ilişkin izlenimlerine değil kayda gönderin ve ürettikleri kaydı notlandırın. "Kaynakları kontrol etti" diyen bir rubrik satırı bunların hiçbirini ölçmez.
+Doğrulama, bir ödeve yerleştirebileceğiniz bir sıralamadır. Görev başlamadan önce neyin doğru sayılacağına karar verin, öğrencinin bir beklentiyi yazılı olarak taahhüt etmesini sağlayın, onları düzyazıya ilişkin izlenimlerine değil kayda gönderin ve ürettikleri kaydı notlandırın. "Kaynakları kontrol etti" diyen bir [[rubrics|rubrik]] satırı bunların hiçbirini ölçmez.
 
 ## Kısa özet
 

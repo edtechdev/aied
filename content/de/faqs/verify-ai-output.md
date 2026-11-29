@@ -1,7 +1,7 @@
 ---
 title: "Wie lehre ich Studierende, KI-Ausgaben zu verifizieren?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-29T01:10:00-05:00"
 connected_faqs: [incorporating-ai-literacy, study-with-ai, reducing-over-reliance, asynchronous-online-courses-ai]
 weight: 65
 type: faq
@@ -11,7 +11,7 @@ research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 translation_of: faqs/verify-ai-output
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-29T01:05:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ ai_assist:
 
 Es ist die Woche vor der Notenabgabe, und zwei eingereichte Arbeiten zitieren Quellen, die es nicht gibt. Beide Studierenden sagen, sie hätten nachgeprüft. Die eine hat den Link geöffnet. Der andere hat den Absatz gelesen und entschieden, er klinge richtig. Sie haben dieser Gruppe bereits gesagt, sie solle prüfen, was der [[conversational-ai|Chatbot]] ihr liefert, und das bloße Sagen hat das Verhalten nicht erzeugt.
 
-Verifikation ist eine Abfolge, die Sie in eine Aufgabe einbauen können. Legen Sie vor dem Start der Aufgabe fest, was als korrekt gilt, lassen Sie die studierende Person eine Erwartung schriftlich festhalten, schicken Sie sie zum Beleg statt zu ihrem Eindruck von der Prosa, und bewerten Sie den Beleg, den sie erzeugt. Eine Rubrikzeile, die „Quellen geprüft“ sagt, misst davon nichts.
+Verifikation ist eine Abfolge, die Sie in eine Aufgabe einbauen können. Legen Sie vor dem Start der Aufgabe fest, was als korrekt gilt, lassen Sie die studierende Person eine Erwartung schriftlich festhalten, schicken Sie sie zum Beleg statt zu ihrem Eindruck von der Prosa, und bewerten Sie den Beleg, den sie erzeugt. Eine [[rubrics|Rubrik]]zeile, die „Quellen geprüft“ sagt, misst davon nichts.
 
 ## Die kurze Version
 
@@ -51,6 +51,8 @@ Verifikation ist eine Abfolge, die Sie in eine Aufgabe einbauen können. Legen S
 Dieselbe Übersicht zieht eine zweite Linie, die zwischen [[trust|Vertrauen]] und Abhängigkeit verläuft. [[trust-calibration|Abhängigkeitskalibrierung]] fragt, ob eine Abhängigkeitsentscheidung angesichts der tatsächlichen Qualität der Ausgabe angemessen war, was das Urteil an eine Entscheidung und eine Ausgabe bindet. Eine begutachtete Studie fand, dass falsche [[generative-ai|ChatGPT]]-Informationen das berichtete Vertrauen der Teilnehmenden verschoben, und hielt nie fest, ob diese später eine bestimmte Empfehlung annahmen oder ablehnten. Eine andere Studie protokollierte Annahme- und Ablehnungsentscheidungen zu ChatGPT-[[feedback|Rückmeldung]] bei 78 Translationsstudierenden, doch ohne unabhängige Expertenbewertung lässt sich eine Annahme nicht angemessen und eine Ablehnung nicht begründet nennen. Ohne Grundwahrheit über die Qualität der Ausgabe lässt sich Abhängigkeit überhaupt nicht klassifizieren.
 
 Das ist die Designfolge, und es ist das Erste, was zu reparieren ist. Bevor Sie eine Verifikationsaufgabe stellen, schreiben Sie zwei kurze Beschreibungen: wie eine korrekte Ausgabe für diese Aufgabe aussieht, und wie eine plausible, aber falsche Ausgabe aussieht. Je eine reicht. Die Studierenden haben dann einen Maßstab, gegen den sie prüfen können, und Sie haben etwas, woran Sie die Prüfung bewerten können, außer daran, ob die studierende Person sorgfältig klingt.
+
+Die Forschungsliteratur ist diesem Rat noch nicht gefolgt. Eine systematische Übersicht über 65 empirische Studien (2022–2026) ergab, dass keine von ihnen den Lernenden die Kriterien für die Beurteilung von KI-Ausgabe vermittelte und dass Scaffolding für Feedbackkompetenz in keiner von ihnen vorkam — die Designs regten Pausen und Erklärungen an und setzten dabei einen Maßstab voraus, den sie nie lieferten ([[yu-verification-without-criteria-2026|Yu et al. (2026)]]).
 
 ## Lassen Sie sie sich festlegen, bevor das Werkzeug antwortet
 

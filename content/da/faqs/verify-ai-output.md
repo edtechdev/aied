@@ -9,9 +9,9 @@ ethics: [hallucination-risk, trust-calibration]
 research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-29T01:10:00-05:00"
 translation_of: faqs/verify-ai-output
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-29T01:05:00-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
 
 Det er ugen før karaktererne skal gives, og to besvarelser citerer kilder, der ikke findes. Begge studerende siger, at de tjekkede. Den ene åbnede linket. Den anden læste afsnittet og syntes, det lød rigtigt. Du har allerede fortalt klassen, at de skal verificere det, [[conversational-ai|chatrobotten]] giver dem, og det at fortælle det frembragte ikke adfærden.
 
-Verifikation er en sekvens, du kan bygge ind i en opgave. Beslut, hvad der tæller som korrekt, før opgaven begynder, få den studerende til at forpligte sig skriftligt på en forventning, send dem til registret i stedet for til deres indtryk af prosaen, og bedøm det register, de producerer. En rubriklinje, der siger »tjekkede kilder«, måler intet af det.
+Verifikation er en sekvens, du kan bygge ind i en opgave. Beslut, hvad der tæller som korrekt, før opgaven begynder, få den studerende til at forpligte sig skriftligt på en forventning, send dem til registret i stedet for til deres indtryk af prosaen, og bedøm det register, de producerer. En [[rubrics|rubrik]]linje, der siger »tjekkede kilder«, måler intet af det.
 
 ## Den korte version
 
@@ -47,6 +47,8 @@ Verifikation er en sekvens, du kan bygge ind i en opgave. Beslut, hvad der tæll
 Den samme gennemgang drager en anden grænse, mellem [[trust|tillid]] og afhængighed. [[trust-calibration|Kalibrering af afhængighed]] spørger, om en afhængighedsbeslutning var passende givet outputtets faktiske kvalitet, hvilket binder dommen til én beslutning og ét output. Ét revideret studie fandt, at falsk [[generative-ai|ChatGPT]]-information flyttede deltagernes rapporterede tillid og aldrig registrerede, om de senere accepterede eller forkastede en bestemt anbefaling. Et andet loggede accept- og forkastelsesbeslutninger på ChatGPT-[[feedback]] for 78 oversættelsesstuderende, men uden en uafhængig ekspertvurdering kan en accept ikke kaldes passende, og en forkastelse kan ikke kaldes berettiget. Uden grundsandhed om outputkvalitet kan afhængighed slet ikke klassificeres.
 
 Det er designkonsekvensen, og det er det første, der skal rettes. Før du sætter en verifikationsopgave, skal du skrive to korte beskrivelser: hvordan et korrekt output ser ud for denne opgave, og hvordan et plausibelt, men forkert output ser ud. Én af hver er nok. De studerende har så en standard at kontrollere imod, og du har noget at bedømme kontrollen imod andet end, hvor omhyggelig den studerende lyder.
+
+Forskningslitteraturen har endnu ikke indhentet den rådgivning. Et systematisk review af 65 empiriske studier (2022–2026) fandt, at ingen af dem lærte de studerende kriterierne for at vurdere AI-output, og at der ikke optrådte stilladser for feedbackkompetence i noget af dem — designene opfordrede til pauser og forklaringer, mens de forudsatte en standard, de aldrig leverede ([[yu-verification-without-criteria-2026|Yu m.fl. (2026)]]).
 
 ## Få dem til at forpligte sig, før værktøjet svarer
 

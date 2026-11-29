@@ -9,9 +9,9 @@ ethics: [hallucination-risk, trust-calibration]
 research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-29T01:10:00-05:00"
 translation_of: faqs/verify-ai-output
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-29T01:05:00-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
 
 Tjedan je prije roka za ocjene i dva rada citiraju izvore koji ne postoje. Oba studenta kažu da su provjerili. Jedan je otvorio poveznicu. Drugi je pročitao odlomak i zaključio da zvuči ispravno. Već ste ovom kolegiju rekli da provjere što im [[conversational-ai|chatbot]] daje, a to što ste rekli nije proizvelo ponašanje.
 
-Provjera je slijed koji možete ugraditi u zadatak. Odlučite što se računa kao točno prije nego zadatak počne, neka student u pisanom obliku zapiše očekivanje, pošaljite ga na zapis umjesto na njegov dojam o tekstu i ocjenjujte zapis koji proizvede. Redak u rubrici koji kaže „provjerio izvore“ ne mjeri ništa od toga.
+Provjera je slijed koji možete ugraditi u zadatak. Odlučite što se računa kao točno prije nego zadatak počne, neka student u pisanom obliku zapiše očekivanje, pošaljite ga na zapis umjesto na njegov dojam o tekstu i ocjenjujte zapis koji proizvede. Redak u [[rubrics|rubrici]] koji kaže „provjerio izvore“ ne mjeri ništa od toga.
 
 ## Kratka verzija
 
@@ -47,6 +47,8 @@ Provjera je slijed koji možete ugraditi u zadatak. Odlučite što se računa ka
 Isti pregled povlači drugu crtu, između [[trust|povjerenja]] i oslanjanja. [[trust-calibration|Kalibracija oslanjanja]] pita je li odluka o oslanjanju bila primjerena s obzirom na stvarnu kvalitetu rezultata, što prosudbu veže uz jednu odluku i jedan rezultat. Jedna revidirana studija našla je da su lažne informacije [[generative-ai|ChatGPT]]-a pomaknule prijavljeno povjerenje sudionika i nikada nije zabilježila jesu li poslije prihvatili ili odbili konkretnu preporuku. Druga je bilježila odluke o prihvaćanju i odbijanju na [[feedback|povratnim informacijama]] ChatGPT-a kod 78 studenata prevođenja, ali bez neovisne stručne procjene prihvaćanje se ne može nazvati primjerenim, a odbijanje opravdanim. Bez istinitog stanja o kvaliteti rezultata oslanjanje se uopće ne može klasificirati.
 
 To je dizajnerska posljedica i prvo što treba popraviti. Prije nego postavite zadatak provjere, napišite dva kratka opisa: kako izgleda točan rezultat za ovaj zadatak i kako izgleda uvjerljiv, ali pogrešan rezultat. Po jedan je dovoljan. Studenti tada imaju mjerilo prema kojem provjeravaju, a vi imate nešto prema čemu provjeru ocjenjujete, osim dojma o tome djeluje li student pažljivo.
+
+Istraživačka literatura nije sustigla taj savjet. Sustavni pregled 65 empirijskih studija (2022–2026) pokazao je da nijedna od njih nije poučavala studente kriterijima za prosudbu rezultata umjetne inteligencije i da se potpore za pismenost o povratnim informacijama nisu pojavile ni u jednoj, a nacrti su pritom poticali stanke i objašnjenja, pretpostavljajući mjerilo koje nikada nisu pružili ([[yu-verification-without-criteria-2026|Yu i sur. (2026)]]).
 
 ## Neka se izjasne prije nego alat odgovori
 

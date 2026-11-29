@@ -1,7 +1,7 @@
 ---
 title: "我该如何教学生核查人工智能的输出？"
 created: "2026-09-22T19:41:47-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-29T01:10:00-05:00"
 weight: 65
 type: faq
 foundations: [academic-integrity, ai-literacy, cognitive-offloading, critical-thinking]
@@ -9,7 +9,7 @@ ethics: [hallucination-risk, trust-calibration]
 research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-29T01:05:00-05:00"
 translation_of: faqs/verify-ai-output
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
@@ -32,7 +32,7 @@ connected_faqs: [incorporating-ai-literacy, study-with-ai, reducing-over-relianc
 
 正是成绩截止前的那一周，两份提交引用了并不存在的来源。两个学生都说自己查过。一个点开了链接，另一个读了那段话，觉得听起来是对的。你已经在这个班说过要核实[[conversational-ai|聊天机器人]]给的东西，而“说过”并没有产生行为。
 
-核实是一套可以写进作业的流程。在任务开始前就确定什么算正确，让学生用书面形式先给出预期，把他们送到记录本身而不是他们对文字的印象那里，然后评他们产出的那份记录。量规里写一句“核查了来源”，以上这些一样都没测到。
+核实是一套可以写进作业的流程。在任务开始前就确定什么算正确，让学生用书面形式先给出预期，把他们送到记录本身而不是他们对文字的印象那里，然后评他们产出的那份记录。[[rubrics|量规]]里写一句“核查了来源”，以上这些一样都没测到。
 
 ## 简版要点
 
@@ -55,6 +55,8 @@ connected_faqs: [incorporating-ai-literacy, study-with-ai, reducing-over-relianc
 同一篇综述还划了第二条线，在[[trust|信任]]与依赖之间。[[trust-calibration|依赖校准]]问的是：在输出实际质量既定的情况下，这个依赖决策是否恰当——这把判断系在某一个决策和某一份输出上。一项经过审计的研究发现，[[generative-ai|ChatGPT]] 的错误信息改变了参与者自报的信任，却从未记录他们后来是否接受了某条具体建议。另一项研究记录了 78 名翻译专业学生对 ChatGPT [[feedback]]的接受与拒绝决策，但没有独立的专家评价，一次接受就不能被称为恰当，一次拒绝也不能被称为有据。没有关于输出质量的基准真相，依赖根本无法分类。
 
 这就是设计上的后果，也是首先要修的东西。在布置核实任务之前，写两段简短的描述：对这项任务来说，正确的输出长什么样；看起来合理但实际错误的输出长什么样。各写一个就够。学生于是有了可对照的标准，你也有了除“学生听起来是否仔细”之外的东西来评这次核查。
+
+研究文献还没有跟上这条建议。一项涵盖 65 项实证研究（2022–2026）的系统综述发现，没有任何一项研究教学习者判断 AI 输出的标准，也没有任何一项包含反馈素养脚手架；这些设计要求暂停并作出解释，却预设了一套它们从未提供的标准（[[yu-verification-without-criteria-2026|Yu 等（2026）]]）。
 
 ## 让学生在工具作答之前先表态
 
