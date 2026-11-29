@@ -13,7 +13,7 @@ page_kind: [synthesis]
 confidence: medium
 connected_resources: [public-ai-libraries]
 connected_concepts: [information-and-media-literacy, librarians, ai-literacy, digital-divide, governance, generative-ai, higher-ed]
-connected_articles: [ayinde-ai-academic-libraries-systematic-review-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026]
+connected_articles: [kolawole-ai-library-employment-competencies-review-2026, ogungbo-ai-library-services-integrative-review-2026, ayinde-ai-academic-libraries-systematic-review-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026]
 updated: "2026-11-24T15:51:30-05:00"
 translation_of: "concepts/libraries"
 source_updated: "2026-11-14T08:32:58-05:00"

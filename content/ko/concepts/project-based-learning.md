@@ -18,11 +18,12 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [problem-based-learning, active-learning, experiential-learning, collaborative-learning, educational-robotics, game-based-learning, computational-thinking, higher-ed, pedagogy, arts-and-media-education]
 connected_articles: [chen-pbl-pjbl-genai-meta-analysis-2026, pbl-structural-conditions-ai-2026, genai-counter-learner-groupthink-2025, bots-blocks-project-based-robotics-education-2026, game-based-gamified-robotics-education-review-2026, genai-literacy-training-teacher-education-dbr-2026, roboblockly-conversational-block-robotics-ct-2026, white-wu-robotics-ai-education-2026, educational-robotics-pathways-2026, tsingidou-ct-robotics-kindergarten-2026, creative-project-approach-ai-early-childhood-2025, spec-driven-development-ai-agents-sdpbl-2026, ai-ive-pbl-vocational-design-creativity-2026]
+connected_faqs: [ai-help-hurt-collaborative-learning]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
-> **프로젝트 기반 학습(PBL)** — 학생이 탐구, 문제 해결, 지식을 유형적 결과물을 생산하는 데 적용하기를 요구하는 장기적이고 실제 세계적인 프로젝트에 참여함으로써 배우는 능동적이고 학습자 중심적인 [[pedagogy]]입니다. PBL은 학생 [[agency|자율성]], 협업, [[authentic-assessment|실과제 과제]]를 강조하며, 학습자에게 실습적이고 의미 있는 프로젝트를 제공하기 위해 [[educational-robotics|교육용 로봇공학]]과 AI를 포함한 기술과 함께 널리 사용됩니다. 이것은 순수하게 이론적이거나 강의 중심의 수업과 대조됩니다.
+> **프로젝트 기반 학습(PBL)** — 학생이 탐구, 문제 해결, 지식을 유형적 결과물을 생산하는 데 적용하기를 요구하는 장기적이고 실제 세계적인 프로젝트에 참여함으로써 배우는 능동적이고 학습자 중심적인 [[pedagogy|교수법과 교수 전략]]입니다. PBL은 학생 [[agency|자율성]], 협업, [[authentic-assessment|실과제 과제]]를 강조하며, 학습자에게 실습적이고 의미 있는 프로젝트를 제공하기 위해 [[educational-robotics|교육용 로봇공학]]과 AI를 포함한 기술과 함께 널리 사용됩니다. 이것은 순수하게 이론적이거나 강의 중심의 수업과 대조됩니다.
 
 ## 생각해 볼 질문들
 
@@ -35,7 +36,7 @@ connected_articles: [chen-pbl-pjbl-genai-meta-analysis-2026, pbl-structural-cond
 
 ## 들어가며
 
-PBL은 [[active-learning]], [[experiential-learning]], [[collaborative-learning]], [[constructivist]] 교수법과 밀접한 관련이 있습니다. 그것은 특히 AI와 로봇공학 교육에서 가치 있는데, 이 분야들은 본질적으로 응용적이기 때문입니다: 학습자는 로봇, 알고리즘, 시스템을 프로젝트 맥락에서 만들고 시험함으로써 가장 잘 이해합니다. PBL은 또한 [[computational-thinking]], 문제 해결, [[self-regulated-learning|자기 주도]]를 기릅니다.
+PBL은 [[active-learning|능동적 학습]], [[experiential-learning|경험 학습]], [[collaborative-learning|협력 학습]], [[constructivist|구성주의]] 교수법과 밀접한 관련이 있습니다. 그것은 특히 AI와 로봇공학 교육에서 가치 있는데, 이 분야들은 본질적으로 응용적이기 때문입니다: 학습자는 로봇, 알고리즘, 시스템을 프로젝트 맥락에서 만들고 시험함으로써 가장 잘 이해합니다. PBL은 또한 [[computational-thinking|컴퓨팅 사고]], 문제 해결, [[self-regulated-learning|자기 주도]]를 기릅니다.
 
 프로젝트 기반 학습은 [[problem-based-learning|문제 기반 학습]]과 밀접한 관련이 있지만 구분됩니다: 둘 다 학습자 중심이고 맥락 주도적이지만, 문제 기반 학습은 해결이 탐구와 지식 구성을 요구하는 비구조적 *문제*를 중심에 두는 반면, 프로젝트 기반 학습은 유형적 *프로젝트*나 산출물을 생산하는 것을 중심에 둡니다. 둘은 자주 혼동되며, 많은 AI 교육 프레임워크가 둘 모두에 의존합니다(AI 시대의 다루음은 [[problem-based-learning|문제 기반 학습]] 페이지를 참고하십시오).
 
@@ -46,22 +47,22 @@ PBL은 [[active-learning]], [[experiential-learning]], [[collaborative-learning]
 - **게임화 결합:** [[game-based-gamified-robotics-education-review-2026|체계적 검토]]는 로봇공학 교육의 [[game-based-learning|게임화]]가 프로젝트 기반 학습을 강하게 선호한다는 것을 발견했습니다(p = .009).
 
 이 결합에 대한 유일한 3수준 [[meta-analysis-systematic-review|메타분석]]은 22건의 대조 연구(66개 효과크기, 2023년 1월부터 2026년 4월까지)를 종합하여 생성형 AI가 지원하는 PBL/PjBL의 큰 효과를 추정하며, g = 0.819, 95% CI [0.655, 0.983]이지만, 저자들의 PET-PEESE 민감도 분석이 그 추정치를 g = 0.378로 낮추므로, 주목할 만한 수치는 잠재적으로 부풀려진 것으로 읽어야 합니다 ([[chen-pbl-pjbl-genai-meta-analysis-2026|Chen et al. 2026)]]). 도구 유형이 효과를 유의하게 조절했습니다(QM = 14.301, p < .001): 직접 사용된 일반 챗봇은 코스 플랫폼, 가상 환자, 에이전트로 맞춤화된 시스템(g = 0.455)보다 더 높게 종합되었으며(g = 0.970), 이는 어떤 모델을 선택하는지보다 도구가 어떻게 내장되느냐가 더 중요함을 시사합니다.
-- **AI 리터러시와 공동 설계:** PBL은 학습자들이 AI 도구나 자료를 공동 창작하는 많은 [[ai-literacy|AI 리터러시]]와 [[teacher-education]] 개입의 기반이 됩니다.
+- **AI 리터러시와 공동 설계:** PBL은 학습자들이 AI 도구나 자료를 공동 창작하는 많은 [[ai-literacy|AI 리터러시]]와 [[teacher-education|교사 교육]] 개입의 기반이 됩니다.
 - **AI 에이전트가 지원하는 소프트웨어 PBL:** [[spec-driven-development-ai-agents-sdpbl-2026|Tanaka et al. (2026)]]는 팀 기반 학부 소프트웨어 PBL 수업에 사양 주도 개발(Spec-Driven Development)을 [[agentic-ai|AI 에이전트]]와 함께 내장하여, 프로젝트를 조사, 계획, 구현, 검토 단계로 구조화하고 교수자가 운영하는 이해도 점검과 짝지었습니다.
-- **내장 교수 에이전트를 갖춘 몰입형 VR 스튜디오:** [[ai-ive-pbl-vocational-design-creativity-2026|Jin et al. (2026)]]는 직업 [[design-education|디자인 교육]]을 위해 **AI-IVE-PBL** 모델을 규정하며, PBL을 AI가 활성화한 몰입형 가상 환경([[virtual-and-augmented-reality|VR]] 헤드셋과 [[llm]] 기반 교수 조교)과 짝지었습니다. 직업 학습자들을 위한 PBL의 관례적 제약 — 제한된 장비, 재현하기 어려운 시나리오, 지연된 교사 [[scaffolding]] — 은 몰입과 세션 내 에이전트에 의해 흡수되며, 이 모델은 단계별로 명명된 행위자와 산출물을 갖춘 5단계 순환(발견, 구상, 모델링, 소통, 정제)으로 기술되며, 지속적인 아이디어 발전 담화에 의해 추동됩니다. 12주 준실험(n = 63)에서 해당 조건은 디자인 능력과 창의적 능력을 높이고 인지적, 행동적 [[student-engagement|참여]]를 향상시켰으나, 관념적 새로움(혁신적 사고)과 정의적 참여는 변하지 않았습니다 — 이는 프로젝트 가치의 디자인 특정 부분과 관념적 부분이 함께 움직이지 않는다는 상기입니다.
+- **내장 교수 에이전트를 갖춘 몰입형 VR 스튜디오:** [[ai-ive-pbl-vocational-design-creativity-2026|Jin et al. (2026)]]는 직업 [[design-education|디자인 교육]]을 위해 **AI-IVE-PBL** 모델을 규정하며, PBL을 AI가 활성화한 몰입형 가상 환경([[virtual-and-augmented-reality|VR]] 헤드셋과 [[llm|대규모 언어 모델]] 기반 교수 조교)과 짝지었습니다. 직업 학습자들을 위한 PBL의 관례적 제약 — 제한된 장비, 재현하기 어려운 시나리오, 지연된 교사 [[scaffolding|스캐폴딩]] — 은 몰입과 세션 내 에이전트에 의해 흡수되며, 이 모델은 단계별로 명명된 행위자와 산출물을 갖춘 5단계 순환(발견, 구상, 모델링, 소통, 정제)으로 기술되며, 지속적인 아이디어 발전 담화에 의해 추동됩니다. 12주 준실험(n = 63)에서 해당 조건은 디자인 능력과 창의적 능력을 높이고 인지적, 행동적 [[student-engagement|참여]]를 향상시켰으나, 관념적 새로움(혁신적 사고)과 정의적 참여는 변하지 않았습니다 — 이는 프로젝트 가치의 디자인 특정 부분과 관념적 부분이 함께 움직이지 않는다는 상기입니다.
 - **규모 있는 에이전트 설계자로서의 학생:** [[zangari-student-created-ai-agents-codesigned-instruction-2026|Zangari et al. (2026)]]는 700명 규모의 소프트웨어 설계 강좌에서 345명의 학부생이 각자 [[conversational-ai|대화형 에이전트]]를 만들어 동료에게 세 가지 디자인 패턴을 설명하게 했습니다 — A부분은 비계가 놓인 Dialogflow CX 실습, B부분은 개방형 설계 과제. 개방성은 가장 긍정적인 주제(22.3%)였고 불분명한 지시가 부정 주제 1위(23.7%)를 차지했으며, 지각된 학습은 퀴즈 점수와 다소 낮게만 상관되었습니다(r = 0.161–0.315). PBL에 대한 설계 교훈은, 학생이 만든 산출물이 자기 주도 교실의 소유권 이점을 AI 도구 맥락으로 옮길 수 있지만, 탐색적이고 대조군이 없는 증거는 인과적 우위가 아니라 참여 주장만을 뒷받침한다는 것입니다.
 
-PBL은 [[active-learning]], [[experiential-learning]], [[collaborative-learning]], [[educational-robotics]], [[game-based-learning]], [[computational-thinking]], 그리고 [[higher-ed]]/[[k-12]] 교수법과 연결됩니다.
+PBL은 [[active-learning|능동적 학습]], [[experiential-learning|경험 학습]], [[collaborative-learning|협력 학습]], [[educational-robotics|교육에서의 로봇]], [[game-based-learning|게임 기반 학습]], [[computational-thinking|컴퓨팅 사고]], 그리고 [[higher-ed|고등 교육]]/[[k-12]] 교수법과 연결됩니다.
 
 - **PBL은 AI 기반 로봇공학 학습을 뒷받침합니다.** [[educational-robotics-pathways-2026|경로 연구]]는 프로젝트 기반 로봇공학+AI 커리큘럼이 고등학생들이 실제 세계 실천, 설계, 그리고 놀이 같은 창의적 표현에 참여함으로써 배우게 한다는 것을 보여줍니다.
 
 ## AI 리터러시 수업에서의 PBL
 
-- **AI 리터러시 수업에서 PBL 측정하기.** Zhu and Kong (2026)은 홍콩 중등 및 대학생들의 경험에 기반하여 AI 프로젝트 기반 학습 척도(AI-PBLS)를 개발하고 검증하여, 인식된 PBL이 AI [[problem-solving]]과 AI [[ethics|윤리]]적 인식에서의 역량 부여(empowerment)라는 매개 메커니즘을 통해 AI 리터러시 수업 만족도를 높인다는 것을 보여주었습니다. 이 척도는 [[research-methods-aied|연구자]]들에게 검증된 도구를 제공하며, 매개 발견은 PBL이 [[ai-education|AI 교육]]에서 내용뿐 아니라 자신감과 윤리적 추론을 쌓는 수단이라는 논거를 강화합니다.
+- **AI 리터러시 수업에서 PBL 측정하기.** Zhu and Kong (2026)은 홍콩 중등 및 대학생들의 경험에 기반하여 AI 프로젝트 기반 학습 척도(AI-PBLS)를 개발하고 검증하여, 인식된 PBL이 AI [[problem-solving|문제 해결]]과 AI [[ethics|윤리]]적 인식에서의 역량 부여(empowerment)라는 매개 메커니즘을 통해 AI 리터러시 수업 만족도를 높인다는 것을 보여주었습니다. 이 척도는 [[research-methods-aied|연구자]]들에게 검증된 도구를 제공하며, 매개 발견은 PBL이 [[ai-education|AI 교육]]에서 내용뿐 아니라 자신감과 윤리적 추론을 쌓는 수단이라는 논거를 강화합니다.
 
 ### AI 시대의 디지털 스토리텔링과 함께하는 PBL
 
-- [[storytelling-in-education|디지털 스토리텔링]]과 결합된 프로젝트 기반 학습은 미술과 디자인 교육에서 [[generative-ai|생성형 AI]]에 대한 교수법적 응답을 제공합니다. 426명의 학부생을 대상으로 한 15주 내재적 사례 연구는 PBL-DS 프레임워크를 구현했는데, 디지털 스토리텔링이 학생들이 지역 문화유산을 정서적으로 울림 있는 [[multimodal]] 서사로 번역하는 주된 방법론으로 기능하며, AI가 결여한 창의적 역량을 기르는 것이었습니다.
+- [[storytelling-in-education|디지털 스토리텔링]]과 결합된 프로젝트 기반 학습은 미술과 디자인 교육에서 [[generative-ai|생성형 AI]]에 대한 교수법적 응답을 제공합니다. 426명의 학부생을 대상으로 한 15주 내재적 사례 연구는 PBL-DS 프레임워크를 구현했는데, 디지털 스토리텔링이 학생들이 지역 문화유산을 정서적으로 울림 있는 [[multimodal|멀티모달 AI]] 서사로 번역하는 주된 방법론으로 기능하며, AI가 결여한 창의적 역량을 기르는 것이었습니다.
 
 ## 실천을 위한 함의
 

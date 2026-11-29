@@ -47,4 +47,4 @@ Zestaw narzędzi jest prototypem badawczym, a nie integracją z LMS ani hostowan
 
 ## Powiązane pojęcia
 
-[[intelligent-tutoring]], [[llm]], [[agentic-ai]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]
+[[intelligent-tutoring]], [[llm]], [[agentic-ai|SI agentowa]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]

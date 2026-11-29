@@ -47,4 +47,4 @@ ai_assist:
 
 ## 関連する概念
 
-[[intelligent-tutoring]]、[[llm]]、[[agentic-ai]]、[[knowledge-tracing]]、[[assessment]]、[[explainable-ai]]
+[[intelligent-tutoring|知的個別指導]]、[[llm|大規模言語モデル（LLM）]]、[[agentic-ai|エージェンティックAI]]、[[knowledge-tracing|知識追跡]]、[[assessment|評価]]、[[explainable-ai|説明可能AI]]

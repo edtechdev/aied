@@ -95,7 +95,6 @@ Phía hỗ trợ có rủi ro riêng. [[shojaei-genai-dependence-critical-thinki
 
 Logic tương tự áp dụng trước khi sinh viên bước vào thị trường lao động. [[diener-incentivizing-learning-ai-assisted-work-2026|Diener và cộng sự (2026)]] mô hình hóa việc AI hỗ trợ như một chuỗi trong đó kỹ năng lớn lên nhờ luyện tập độc lập và mai một khi người lao động chấp nhận câu trả lời của AI. Trong mô hình của họ, người mới có thể bị kẹt ở mức kỹ năng thấp và chuyên gia có thể mất kỹ năng ngay cả khi độ chính xác của đầu ra vẫn cao, và những người lao động có chiến lược có thể tự giải quyết ngay cả khi AI chính xác hơn, vì kỹ năng trong tương lai có giá trị. Bài báo là lý thuyết, không phải một can thiệp, nhưng nó làm sắc thêm câu hỏi về chương trình: hãy sắp xếp và thưởng cho việc luyện tập độc lập thay vì giả định rằng đầu ra có AI hỗ trợ xây được năng lực giám sát công việc.
 
-
 Với việc rà soát chương trình, hãy tách các phép đo. Hiệu suất học phần, năng lực AI được thể hiện, đánh giá của người giám sát thực tập, tình trạng việc làm và chất lượng công việc là những kết quả khác nhau với những chân trời thời gian khác nhau, và một can thiệp duy nhất không thể xác lập được tất cả. [[ai-literacy-evidence|Bằng chứng về năng lực AI]] là bản kiểm kê trung thực về điều mà các nghiên cứu can thiệp thực sự ủng hộ.
 
 ## Giải quyết nỗi lo nghề nghiệp mà không hứa hẹn sự chắc chắn

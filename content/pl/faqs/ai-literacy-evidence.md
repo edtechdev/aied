@@ -33,7 +33,7 @@ Odpowiedź dla tej sali, i stan dowodów w [[higher-ed|szkolnictwie wyższym]], 
 
 **2.** Sprawić, by zadeklarowali własną odpowiedź, zanim zobaczą odpowiedź modelu.
 
-**3.** Oceniać krytykę, posługując się rubryką, której już używa się do tego zadania.
+**3.** Oceniać krytykę, posługując się [[rubrics|rubryką]], której już używa się do tego zadania.
 
 **4.** Przeprowadzić to więcej niż raz w ciągu semestru.
 

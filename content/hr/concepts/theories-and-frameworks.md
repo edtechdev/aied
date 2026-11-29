@@ -27,7 +27,7 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 
 *Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*
 
-> **Teorije i okviri** — radni inventar objašnjavajućih i organizacijskih struktura koje ova baza znanja doista rabi. Teorije objašnjavaju zašto se učenje događa ([[learning-theories]], [[self-determination-theory]], [[sociocultural-learning]], [[activity-theory-aied|teorija aktivnosti]]); okviri organiziraju odluke o dizajnu, poučavanju i usvajanju ([[tpack]], [[samr-model|SAMR]], [[technology-acceptance-model|modeli usvajanja tehnologije]], [[icap-framework|ICAP]], [[universal-design-for-learning|univerzalni dizajn za učenje]]); modeli čine tvrdnje o učenju provjerljivima i izračunljivima ([[item-response-theory|teorija odgovora na česticu]], [[assessment-validity]], [[knowledge-tracing]]). Ovu stranicu rabite da pronađete leću na kojoj studija počiva ili da odaberete jednu za vlastiti rad.
+> **Teorije i okviri** — radni inventar objašnjavajućih i organizacijskih struktura koje ova baza znanja doista rabi. Teorije objašnjavaju zašto se učenje događa ([[learning-theories]], [[self-determination-theory]], [[sociocultural-learning]], [[activity-theory-aied|teorija aktivnosti]]); okviri organiziraju odluke o dizajnu, poučavanju i usvajanju ([[tpack|tehnološko pedagoško sadržajno znanje]], [[samr-model|SAMR]], [[technology-acceptance-model|modeli usvajanja tehnologije]], [[icap-framework|ICAP]], [[universal-design-for-learning|univerzalni dizajn za učenje]]); modeli čine tvrdnje o učenju provjerljivima i izračunljivima ([[item-response-theory|teorija odgovora na česticu]], [[assessment-validity]], [[knowledge-tracing]]). Ovu stranicu rabite da pronađete leću na kojoj studija počiva ili da odaberete jednu za vlastiti rad.
 
 ## Pitanja za razmatranje
 
@@ -116,7 +116,7 @@ Dvije susjedne stranice namjerno se bave nečim drugim. [[philosophy-of-ai-in-ed
 ## Odabir leće kada je pitanje praktično
 
 - **Nastavnici** koji kreću od problema mogu raditi unatrag: ako se učenici ne angažiraju, [[icap-framework|ICAP]] i [[self-determination-theory|SDT]] imenuju različite uzroke i sugeriraju različita rješenja; ako je pitanje treba li alat uopće usvojiti, [[technology-acceptance-model|modeli usvajanja]] i [[samr-model|SAMR]] pitaju o njemu različite stvari.
-- **Dizajneri učenja** najviše dobivaju od dizajnerskih okvira — [[universal-design-for-learning|UDL]], [[learning-design]] i [[scaffolding|postupna potpora]] — u paru s teorijom koja predviđa što se događa kada se potpora ukloni.
+- **Dizajneri učenja** najviše dobivaju od dizajnerskih okvira — [[universal-design-for-learning|UDL]], [[learning-design|oblikovanje učenja]] i [[scaffolding|postupna potpora]] — u paru s teorijom koja predviđa što se događa kada se potpora ukloni.
 - **Istraživači** trebaju navesti koji čvor studija tvrdi i može li ga nacrt doista testirati; mjerni modeli ([[item-response-theory|IRT]], [[assessment-validity]], [[self-report-measures]]) odlučuju podupire li izvješćeni ishod tu tvrdnju.
 - **Administratori** susreću te okvire kao pitanja usvajanja i promjene, gdje se fazni model često rabi kao priča o zrelosti, a ne kao instrument.
 

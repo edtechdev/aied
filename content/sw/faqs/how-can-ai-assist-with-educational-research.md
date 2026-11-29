@@ -82,7 +82,7 @@ Kwa hiyo hatua ya uthibitishaji inahitaji kiwango cha dhahabu ambacho si matokeo
 
 ## Tafuta haraka, kisha kagua kila chanzo mwenyewe
 
-Utafutaji unaozalisha hufanya muhtasari, hupendekeza, huunganisha na huzungumza, jambo linaloyumbisha mpangilio wa zamani ambapo mfumo hupata na msomaji hufasiri ([[genai-academic-search-workshop]]). Ichukulie kama chombo cha ugunduzi. Ripoti ya warsha ina tahadhari mbili: uwezo hautofanani, huku wanataaluma wanaotajwa sana wakijengwa upya kwa kiwango cha takriban mara mbili cha wenzao wanaotajwa kidogo, na [[librarians|mtaalamu wa maktaba]] alieleza pengo la uaminifu ambapo wanafunzi waliutegemea kupita kiasi utafutaji unaozalisha wakati wahadhiri hawakuutegemea.
+Utafutaji unaozalisha hufanya muhtasari, hupendekeza, huunganisha na huzungumza, jambo linaloyumbisha mpangilio wa zamani ambapo mfumo hupata na msomaji hufasiri ([[genai-academic-search-workshop|Liu, 2026]]). Ichukulie kama chombo cha ugunduzi. Ripoti ya warsha ina tahadhari mbili: uwezo hautofanani, huku wanataaluma wanaotajwa sana wakijengwa upya kwa kiwango cha takriban mara mbili cha wenzao wanaotajwa kidogo, na [[librarians|mtaalamu wa maktaba]] alieleza pengo la uaminifu ambapo wanafunzi waliutegemea kupita kiasi utafutaji unaozalisha wakati wahadhiri hawakuutegemea.
 
 Uthibitishaji wa marejeo ndiko hili linakuwa jambo lisilojadilika, na kushindwa hukusanyika katika sehemu ya waandishi, ile inayobeba sifa. [[citation-errors-hallucinations-computing-education-2026|Denny na wenzake (2026)]] walikagua machapisho 723,930 na marejeo 15,872,533 na kuthibitisha marejeo 30 yaliyotungwa katika makala 14 za elimu ya kompyuta, yote ya 2025 na 2026. Kumi na saba kati ya 30 yalikuwa mseto: kichwa halisi kikiwa kimeambatanishwa na waandishi waliotungwa au wasio sahihi. Idadi iliyothibitishwa katika kongamano moja la kiufundi ilipanda kutoka 3 mwaka 2025 hadi 17 mwaka 2026, katika 2.3% ya makala za mikutano ya mwaka huo. Jumla yao ni kikomo cha chini kilichokusudiwa, na vikagua vya kiotomatiki hurithi kasoro za metadata wanazozichukulia kama ukweli wa msingi. Kagua waandishi kwanza.
 
@@ -90,7 +90,7 @@ Uthibitishaji wa marejeo ndiko hili linakuwa jambo lisilojadilika, na kushindwa 
 
 Kazi za upimaji wa kiotomatiki zinaweza kuonekana sahihi na za utabiri wakati zikibaki zisizoeleweka. [[ai-methodologies-science-education-research-2026|Martin na wenzake]] wanaweka hili kwa tatizo la upimaji wa kimajina la Chang: kupima kiasi kunahitaji sheria inayokihusisha na kitu kinachoonekana, na sheria hiyo haiwezi kujaribiwa bila kujua kiasi hicho tayari. Kazi za upimaji zinazotokana na AI hujitokeza kutoka data ya mafunzo na uboreshaji badala ya kutoka kwa mtafiti, kwa hiyo kazi ya [[explainable-ai|ufafanuzi]] ni muhimu kuonyesha kama modeli inafuata ufahamu wa maana au maneno muhimu pekee.
 
-Kushindwa ni dhahiri. Katika [[zhang-platform-scores-miss-ai-teaching-agents-2026|tathmini ya mawakala wanane wa kufundisha wa AI]], wakala aliyepangwa wa tatu kwa alama ya jukwaa lenyewe alipangwa wa mwisho kwa vigezo vilivyothibitishwa na wataalamu. Kutokubaliana kati ya binadamu na mashine ni kwa utaratibu badala ya kwa bahati, na uwekaji wa vigezo kivitendo mara nyingi ni muhimu zaidi kuliko ustadi wa kuandika maswali ([[machines-misread-pedagogical-quality|Tseng na wenzake, 2026]]). Kabla alama ya kiotomatiki kuwa chombo chako, ithibitishe dhidi ya kipimo kinachohusiana na uwezo unaokusudia kuusoma. Kwa vipimo vyenyewe, tazama [[evaluating-ai-interventions-methods]].
+Kushindwa ni dhahiri. Katika [[zhang-platform-scores-miss-ai-teaching-agents-2026|tathmini ya mawakala wanane wa kufundisha wa AI]], wakala aliyepangwa wa tatu kwa alama ya jukwaa lenyewe alipangwa wa mwisho kwa vigezo vilivyothibitishwa na wataalamu. Kutokubaliana kati ya binadamu na mashine ni kwa utaratibu badala ya kwa bahati, na uwekaji wa vigezo kivitendo mara nyingi ni muhimu zaidi kuliko ustadi wa kuandika maswali ([[machines-misread-pedagogical-quality|Tseng na wenzake, 2026]]). Kabla alama ya kiotomatiki kuwa chombo chako, ithibitishe dhidi ya kipimo kinachohusiana na uwezo unaokusudia kuusoma. Kwa vipimo vyenyewe, tazama [[evaluating-ai-interventions-methods|vipimo]].
 
 ## Andika sehemu ya mbinu ili mtu wa nje aweze kuikagua
 
@@ -114,7 +114,7 @@ Bainisha vigezo vyako mapema na uviweke wazi. Utafiti mdogo wa ndani hauwezi kur
 
 Ripoti nafasi ya AI, uthibitishaji uliofanya, na mipaka ya muundo wa kozi moja na mchunguzi mmoja. Maelezo ya mtiririko wa kazi si matokeo ya ufanisi.
 
-Chukulia kuiga kikundi kama chaguo la hali ya juu badala ya chaguo-msingi. Wanafunzi walioigwa huelekea kufunika robo ya rahisi zaidi ya tabia halisi ya mwanafunzi na mara chache huthibitishwa baada ya matumizi ([[simulating-students]]). Soma [[making-simulated-students-behave-like-learners]] kabla ya kuamini uamuzi wa [[simulation|kiiga]].
+Chukulia kuiga kikundi kama chaguo la hali ya juu badala ya chaguo-msingi. Wanafunzi walioigwa huelekea kufunika robo ya rahisi zaidi ya tabia halisi ya mwanafunzi na mara chache huthibitishwa baada ya matumizi ([[simulating-students|kutengeneza wanafunzi bandia]]). Soma [[making-simulated-students-behave-like-learners|tunawezaje kufanya mwanafunzi aaniaye aonyeshe tabia kama mwanafunzi wa kweli?]] kabla ya kuamini uamuzi wa [[simulation|kiiga]].
 
 ## Watafiti wanakosea nini kuhusu hili
 
@@ -136,7 +136,7 @@ AI huondoa kazi kwenye mradi. Utafiti wa kisa wa siku 115 uligundua upeo uliogaw
 
 **"Hatuwezi kukagua modeli ya umiliki, kwa hiyo hakuna cha kuripoti."** PRISMA-LLM inaomba ufichuzi wa utekelezaji kama tabaka tofauti na kina cha tathmini. Mfumo, toleo, maswali, kile ambacho wanadamu walikagua, na wapi ulishindwa vyote vinaweza kuripotiwa kwa modeli iliyofungwa.
 
-**"Kamati ya maadili haitakubali hili kamwe."** Ufikiaji wa modeli ulikuwa wa umiliki katika 84.1% ya makala zilizochunguzwa, ambayo inamaanisha maandishi ya wanafunzi kwa kawaida hutoka taasisi yako. Kusanya kile tu ambacho kusudi la kielimu linahitaji, kagua kama data ya wanafunzi inafunza modeli za muuzaji, na pendelea data ya ndani au ya kutengenezwa pale unyeti unapokuwa mkubwa. [[equity-ethics-pedagogical-safety-research]] inashughulikia majukumu kwa ukamilifu.
+**"Kamati ya maadili haitakubali hili kamwe."** Ufikiaji wa modeli ulikuwa wa umiliki katika 84.1% ya makala zilizochunguzwa, ambayo inamaanisha maandishi ya wanafunzi kwa kawaida hutoka taasisi yako. Kusanya kile tu ambacho kusudi la kielimu linahitaji, kagua kama data ya wanafunzi inafunza modeli za muuzaji, na pendelea data ya ndani au ya kutengenezwa pale unyeti unapokuwa mkubwa. [[equity-ethics-pedagogical-safety-research|Utafiti wa AI katika elimu unapaswa kujumuisha usawa, upatikanaji, faragha, maadili,]] inashughulikia majukumu kwa ukamilifu.
 
 **"Hili litakuwa polepole kuliko kufanya kwa mkono."** Kwa mradi mdogo mara nyingi ndivyo. Hoja ya kuliunga mkono inasimama juu ya upeo kwa kiwango kikubwa, na hoja ya kutolikuza kupita kiasi inasimama juu ya maelezo yale yale ya siku 115.
 
@@ -154,4 +154,4 @@ AI huondoa kazi kwenye mradi. Utafiti wa kisa wa siku 115 uligundua upeo uliogaw
 
 ## Wapi pa kwenda baadaye
 
-Maswali yanayoandamana nayo ni [[evaluating-ai-interventions-methods]] kuhusu jinsi ya kupima afua, [[reporting-interpreting-aied-research]] kuhusu kuripoti mfumo na matumizi yako mwenyewe ya AI, na [[research-gaps-aied]] kuhusu wapi fasihi ni nyembamba. [[equity-ethics-pedagogical-safety-research]] inashughulikia data ya wanafunzi, na [[ai-assisted-educational-research]] ni ukurasa kamili wa dhana ulio nyuma ya huu.
+Maswali yanayoandamana nayo ni [[evaluating-ai-interventions-methods|vipimo]] kuhusu jinsi ya kupima afua, [[reporting-interpreting-aied-research|ni mbinu zipi bora za kuripoti]] kuhusu kuripoti mfumo na matumizi yako mwenyewe ya AI, na [[research-gaps-aied|ni pengo gani lililo wazi katika fasihi ya utafiti kuhusu akili bandia katika elimu?]] kuhusu wapi fasihi ni nyembamba. [[equity-ethics-pedagogical-safety-research|Utafiti wa AI katika elimu unapaswa kujumuisha usawa, upatikanaji, faragha, maadili,]] inashughulikia data ya wanafunzi, na [[ai-assisted-educational-research|utafiti wa kielimu unaosaidiwa]] ni ukurasa kamili wa dhana ulio nyuma ya huu.

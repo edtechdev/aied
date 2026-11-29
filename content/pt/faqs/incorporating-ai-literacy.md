@@ -1,15 +1,16 @@
 ---
 title: "Como devo incorporar a alfabetização em IA no meu curso?"
 created: "2026-08-24T09:50:00-04:00"
-updated: "2026-11-15T15:37:46-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 type: faq
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
+connected_podcasts: [friction-is-your-friend]
 weight: 86
 foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
 level: [higher ed]
 translation_of: faqs/incorporating-ai-literacy
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:39:42-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -67,7 +68,7 @@ O padrão em torno do qual vale construir uma tarefa é a produção plausível 
 
 Trate isso como uma competência que você ensina, porque ela não vem junto com o conhecimento da matéria. Na síntese da educação em computação, os estudantes tiveram desempenho significativamente *pior* ao corrigir código gerado por IA do que em tarefas tradicionais de [[summative-assessment|exame]] de programação. Isso é evidência direta de que avaliar e reparar a produção não se transfere automaticamente da habilidade disciplinar geral, e de que, sem instrução, os estudantes reenviarão trabalho incorreto sem perceber. A revisão incorpora isso ao seu framework VIE (Verification, Implementation, Equity) e argumenta que o engajamento crítico deve ser um componente avaliado e observável do trabalho do estudante, chamando-o de "o mecanismo comum que liga toda intervenção eficaz no corpus".
 
-Versão prática: uma linha da rubrica para o erro que você esperava que eles pegassem, uma para o reparo, uma para a justificativa. Se a crítica não carrega pontos, ela recebe três frases na saída da porta.
+Versão prática: uma linha da [[rubrics|rubrica]] para o erro que você esperava que eles pegassem, uma para o reparo, uma para a justificativa. Se a crítica não carrega pontos, ela recebe três frases na saída da porta.
 
 ## Torne isso específico do seu campo, e repita
 
@@ -159,4 +160,4 @@ A confiança é um proxy utilizável. O autorrelato e o desempenho divergem nest
 
 ## Para onde ir em seguida
 
-[[ai-literacy-evidence|Qual é a evidência sobre intervenções de letramento em IA no ensino superior?]] é a avaliação honesta de quão forte é essa base e onde ela se estreita. [[how-ai-impacts-students|Como a IA está impactando os estudantes?]] cobre o lado do estudante, [[verify-ai-output]] cobre o hábito de verificação de que os estudantes precisam, e [[ai-literacy-assessment-misalignment|Desalinhamento na avaliação de letramento em IA]] é o lugar a buscar se você está construindo a medida em vez da aula. [[cognitive-offloading|dependência excessiva]] explica o mecanismo por baixo da regra de compromisso primeiro.
+[[ai-literacy-evidence|Qual é a evidência sobre intervenções de letramento em IA no ensino superior?]] é a avaliação honesta de quão forte é essa base e onde ela se estreita. [[how-ai-impacts-students|Como a IA está impactando os estudantes?]] cobre o lado do estudante, [[verify-ai-output|como ensino os estudantes a verificar a saída da IA?]] cobre o hábito de verificação de que os estudantes precisam, e [[ai-literacy-assessment-misalignment|Desalinhamento na avaliação de letramento em IA]] é o lugar a buscar se você está construindo a medida em vez da aula. [[cognitive-offloading|dependência excessiva]] explica o mecanismo por baixo da regra de compromisso primeiro.

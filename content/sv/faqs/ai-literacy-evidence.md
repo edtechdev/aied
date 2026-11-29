@@ -21,7 +21,6 @@ ai_assist:
     agent: hermes-agent
 ---
 
-
 *Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*
 
 Prorektorns kansli vill ha ett AI-kompetensmål i varje grundutbildningsprogram till nästa höst, och planen på bordet är en tvåtimmars workshop plus en modul i bibliotekets handledning. Eller så har ett anslag finansierat ”AI-kompetens” vid ditt lärosäte och första kommittémötet handlar om vad pengarna ska köpas för. Någon i rummet kommer att fråga vad studenterna ska kunna göra efteråt, och det som avgör saken är ett designargument.
@@ -34,7 +33,7 @@ Svaret för det rummet, och läget för evidensen inom [[higher-ed|högre utbild
 
 **2.** Låt dem binda sig vid sitt eget svar innan de ser modellens.
 
-**3.** Betygssätt kritiken med den bedömningsmall du redan använder för uppgiften.
+**3.** Betygssätt kritiken med den [[rubrics|bedömningsmall]] du redan använder för uppgiften.
 
 **4.** Kör det mer än en gång under terminen.
 
@@ -126,4 +125,4 @@ Kompetens är en färdighet som överförs mellan verktyg. Dai och Chan fann for
 
 ## Vart du går härnäst
 
-[[incorporating-ai-literacy|Hur ska jag integrera AI-kompetens i min kurs?]] tar designfrågan in i kursplaneringen. [[ai-literacy|AI-kompetens]] håller begreppet och dess mätdebatt, och [[research-gaps-aied|sidan om forskningsluckor]] täcker var den här litteraturen fortfarande är tunn.
+[[incorporating-ai-literacy|Hur ska jag integrera AI-kompetens]] tar designfrågan in i kursplaneringen. [[ai-literacy|AI-kompetens]] håller begreppet och dess mätdebatt, och [[research-gaps-aied|sidan om forskningsluckor]] täcker var den här litteraturen fortfarande är tunn.

@@ -28,12 +28,13 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [differential-effects-across-learner-groups, automation-bias, explainable-ai, guardrails, equity-in-ai-education, ethics, ai-ed-evaluation, automated-assessment, automated-essay-scoring, educational-measurement, knowledge-tracing, llm, generative-ai, privacy, human-in-the-loop-ai, trust, cognitive-offloading, ai-literacy, student-experience, ai-education, recommender-systems-and-learning-paths]
-connected_articles: [face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, nspa-neuro-symbolic-pedagogical-alignment-2026, ai-scoring-language-bias-physics, gender-bias-transfer-llm-writing, paternalistic-filter-llm-history-education, fair-explainable-edu-recommendations, temporal-smoothness-debiased-kt, ground-truth-reliability-aied, data-annotations-pedagogical-hints, xai-education-framework, antiskillbench-persona-skills-privacy-2026, genai-minoritized-knowledges-disability, marked-pedagogies-linguistic-bias-writing-feedback, lopez-pernas-llm-appropriate-student-support-2026, bias-representation-text-to-image-education-2026, agarwal-ethical-values-norms-aied-2026, nlp-student-evaluation-teaching-scoping-review-2026, genai-social-bias-software-engineering-education-2026, fairness-theatre-early-warning-systems-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026]
+connected_articles: [face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, nspa-neuro-symbolic-pedagogical-alignment-2026, ai-scoring-language-bias-physics, gender-bias-transfer-llm-writing, paternalistic-filter-llm-history-education, fair-explainable-edu-recommendations, temporal-smoothness-debiased-kt, ground-truth-reliability-aied, data-annotations-pedagogical-hints, xai-education-framework, antiskillbench-persona-skills-privacy-2026, genai-minoritized-knowledges-disability, marked-pedagogies-linguistic-bias-writing-feedback, lopez-pernas-llm-appropriate-student-support-2026, bias-representation-text-to-image-education-2026, agarwal-ethical-values-norms-aied-2026, nlp-student-evaluation-teaching-scoping-review-2026, genai-social-bias-software-engineering-education-2026, fairness-theatre-early-warning-systems-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, villegas-ch-algorithmic-bias-reweighting-2026]
+connected_faqs: [ai-bias-fairness-education]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
 
-> **צמצום הטיה בחינוך AI** — הזיהוי, המדידה וההפחתה של התנהגות לא הוגנת, מעוגנת-זהות ב[[intelligent-tutoring|חונכי AI]], במדרגים, בממליצים ובמערכות חינוכיות. הטיה יכולה להיכנס בכל שלב בצינור AI — נתוני אימון, התנהגות מודל, הנחיות, ניקוד, ופריסה — ולהתבטא בטיפול דיפרנציאלי בלומדים על בסיס שפה, מגדר, גזע, תרבות או מאפייני זהות אחרים. צמצום משתרע על אירור נתונים, אלגוריתמי הסרת-הטיה, [[prompt-engineering|עיצוב הנחיות]], שיטות ניקוד הוגן, [[explainable-ai|הסבריות]], והערכה. זהו הנקם הטכני ל[[equity-in-ai-education]] ודאגת הליבה של [[ethics]] בחינוך AI.
+> **צמצום הטיה בחינוך AI** — הזיהוי, המדידה וההפחתה של התנהגות לא הוגנת, מעוגנת-זהות ב[[intelligent-tutoring|חונכי AI]], במדרגים, בממליצים ובמערכות חינוכיות. הטיה יכולה להיכנס בכל שלב בצינור AI — נתוני אימון, התנהגות מודל, הנחיות, ניקוד, ופריסה — ולהתבטא בטיפול דיפרנציאלי בלומדים על בסיס שפה, מגדר, גזע, תרבות או מאפייני זהות אחרים. צמצום משתרע על אירור נתונים, אלגוריתמי הסרת-הטיה, [[prompt-engineering|עיצוב הנחיות]], שיטות ניקוד הוגן, [[explainable-ai|הסבריות]], והערכה. זהו הנקם הטכני ל[[equity-in-ai-education|שוויון]] ודאגת הליבה של [[ethics|אתיקה]] בחינוך AI.
 
 ## שאלות למחשבה
 
@@ -82,7 +83,7 @@ connected_articles: [face-value-how-avatar-identity-shapes-epistemic-trust-in-ai
 - **צמצום ברמת ההנחיה:** [[gender-bias-transfer-llm-writing|מחקר הטיית המגדר]] מראה שהנחיה ניטרלית נמנעת ברובה מהטיית שפה מבדלת-מגדר, ולכן עיצוב הנחיה הוא מנוף צמצום פרקטי.
 - **אימון בלתי-תלוי-ניב:** [[nspa-neuro-symbolic-pedagogical-alignment-2026|Fang and Liu (2026)]] מראים שאימון בלתי-תלות ניב מנצח תיקון שלו מאוחר יותר: הוצאת טרם ה-contrastive של העברת סגנון כמעט שילשה את שיעור ה flipping נוגדת-עובדתי (4.3% ל-11.8%) והרחיבה את פער שליליים-כוזבים של ניב לא-סטנדרטי בעשר נקודות, בעוד עלותה רק 0.8 Macro-F1 וקיצצה שליליים-כוזבים של אנגלית ורנקולרית אפריקאית-אמריקאית ב-18.4 נקודות.
 - **ניקוד מאומת, בלתי-תלוי-שפה:** התייחסות ל[[ai-scoring-language-bias-physics|הטיית ניקוד]] דורשת ניקוד שמפריד הבנה מושגית מאיכות לשונית, וביקור ציונים להטיית שפה.
-- **הסבריות:** [[xai-education-framework|XAI בחינוך]] מספקת שקיפות לגבי מדוע מערכת הפיקה ציון או המלצה נתונה, ומאפשרת זיהוי ותיקון של התנהגות מוטה ותמיכה ב[[trust]].
+- **הסבריות:** [[xai-education-framework|XAI בחינוך]] מספקת שקיפות לגבי מדוע מערכת הפיקה ציון או המלצה נתונה, ומאפשרת זיהוי ותיקון של התנהגות מוטה ותמיכה ב[[trust|אמון]].
 - **ביקור צינור-רחב:** [[antiskillbench-persona-skills-privacy-2026|ביקור מיומנויות-פרסונה]] וביקורים שיטתיים כמו מחקר המסנן הפטרנליסטי מראים את הערך של ביקור מודלים בתנאי זהות לפני פריסה.
 - **מדידת הוגנות חסרה ברובה היכן שהניתוח מתרחב.** סקירת היקף PRISMA-ScR של 421 מחקרים המחילים NLP על הערכת הוראה של סטודנטים מצאה מדד הוגנות רשמי ב-8 מחקרים בלבד (1.9%) וסיכון שימוש מוסדי ב-18, בעוד מגבלות מחקר הופיעו ב-70.5% והגנות פרטיות ב-42.3%; המחברים קוראים את הד coexisting כ[[llm|אימוץ LLM]] מרחיב את הרפרטואר הטכני בלי רווחים פרופורציונליים בולידציה או בדיווח שימוש-אחראי ([[nlp-student-evaluation-teaching-scoping-review-2026|Eicher & da Silva (2026)]]).
 - **גודל קבוצה אינו ייצוג חוסר-יתרון:** שתיים מתוך שש שיטות הוגנות פוסט-הוק ניהלו תיקונים לקבוצות שכבר-מעובדות מכיוון שהשתמשו בגודל קבוצה להגדרת חוסר-יתרון; הקצאה מחדש של חוסר-יתרון על ידי פער נצפה ניהלה שיטה אחת אך השאירה את השנייה הופכת אפס תחזיות — גבול על מה שצמצום פוסט-הוק יכול לטעון ([[fairness-theatre-early-warning-systems-2026|McConvey et al. (2026)]]).
@@ -100,7 +101,7 @@ connected_articles: [face-value-how-avatar-identity-shapes-epistemic-trust-in-ai
 
 ## קשר למושגים קשורים
 
-צמצום הטיה הוא המנגנון הטכני שממנו [[equity-in-ai-education|שוויון]] מופעל, ודרישת הליבה של [[ethics]] ועיצוב AI אחראי. זה מתחבר ל[[ai-ed-evaluation]] (הטיה כקריטריון הערכה), ל[[educational-measurement]] ול[[assessment-validity]] (הוגנות בניקוד), ול[[privacy]] (כדאגת AI-אחראי קשורה). זה מתחבר גם ל[[cognitive-offloading|הסתמכות מופרזת]] (מכיוון שמערכות מוטות מזיקות במיוחד כאשר נסמכות יותר מדי) ול[[ai-literacy]] (עזרה למשתמשים לזהות ולהטיל ספק ב-AI מוטה).
+צמצום הטיה הוא המנגנון הטכני שממנו [[equity-in-ai-education|שוויון]] מופעל, ודרישת הליבה של [[ethics|אתיקה]] ועיצוב AI אחראי. זה מתחבר ל[[ai-ed-evaluation|הערכת מערכות בינה מלאכותית בחינוך]] (הטיה כקריטריון הערכה), ל[[educational-measurement|מדידה חינוכית]] ול[[assessment-validity|תוקף ההערכה]] (הוגנות בניקוד), ול[[privacy|פרטיות]] (כדאגת AI-אחראי קשורה). זה מתחבר גם ל[[cognitive-offloading|הסתמכות מופרזת]] (מכיוון שמערכות מוטות מזיקות במיוחד כאשר נסמכות יותר מדי) ול[[ai-literacy|אוריינות AI]] (עזרה למשתמשים לזהות ולהטיל ספק ב-AI מוטה).
 
 ## השלכות עבור AI בחינוך
 
@@ -110,7 +111,7 @@ connected_articles: [face-value-how-avatar-identity-shapes-epistemic-trust-in-ai
 - **הפכו מערכות להסבריות:** שקיפות להחלטות AI חיונית לזיהוי ותיקון הטיה.
 - **שלבו צמצום טכני ואנושי:** צרפו אלגוריתמי הסרת-הטיה לפיקוח אדם-בלולאה, במיוחד למקרי סיכון גבוה או ביטחון נמוך.
 
-כל מה שבעמוד הזה עוסק בהטיה שבתוך המערכת. [[automation-bias]] עוסק בהטיה באדם שקורא את הפלט שלה — קבלת המלצה שאדם היה מטיל בה ספק אילו הגיע אליה לבדו — והיא שורדת גם כאשר המודל מדויק.
+כל מה שבעמוד הזה עוסק בהטיה שבתוך המערכת. [[automation-bias|הטיית אוטומציה]] עוסק בהטיה באדם שקורא את הפלט שלה — קבלת המלצה שאדם היה מטיל בה ספק אילו הגיע אליה לבדו — והיא שורדת גם כאשר המודל מדויק.
 
 ## תפיסות מוטעות נפוצות
 

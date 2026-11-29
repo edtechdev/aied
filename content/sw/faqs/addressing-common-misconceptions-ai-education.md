@@ -57,7 +57,7 @@ Imani tano huamua kama sehemu iliyobaki ya hoja hii ina maana. Kila moja inachuk
 
 Katika jaribio la uwandani na takriban wanafunzi 1,000 wa [[math-education|hisabati]] wa shule za sekondari, upatikanaji huria wa AI ya kizalishaji uliboresha utendaji wakati wa mazoezi yaliyosaidiwa na kupunguza utendaji wa baadaye katika mtihani bila msaada. Toleo lenye ulinzi lililotumia vidokezo badala ya majibu kamili liliondoa [[ai-misuse-learning-harm|madhara ya kujifunza]] yaliyoonekana ([[generative-ai-guardrails-harm-learning|AI ya Kizalishaji Isiyo na Ulinzi Inaweza Kuathiri Kujifunza]]). Matokeo yote mawili ni halisi, na yanakaa kwenye vipimo tofauti: ni kimoja tu kati yao ndicho kipimo ambacho hati ya alama inathibitisha. Utafiti unakupa mwelekeo na haukupi ukubwa wa athari kwa kozi yako.
 
-Wanafunzi hufanya uamuzi huo huo kwa kazi zao wenyewe, na jibu ni lile lile: bidhaa inaonyesha kile mwanafunzi na zana walikizalisha kwa pamoja. Maswali manne yanayoulizwa dirisha la mazungumzo likiwa limefungwa hukuambia kilichotokea. Je, anaweza kueleza hoja? Kutatua tatizo kama hilo? Kupata udhaifu katika jibu lililozalishwa? Kupeleka wazo hilo katika muktadha mpya? Kama majibu ya kweli ni hapana, unaangalia utendaji uliosaidiwa kwa jina la kujifunza. Weka moja ya hayo manne ndani ya [[assessment]] na useme hivyo katika [[rubrics|rubriki]].
+Wanafunzi hufanya uamuzi huo huo kwa kazi zao wenyewe, na jibu ni lile lile: bidhaa inaonyesha kile mwanafunzi na zana walikizalisha kwa pamoja. Maswali manne yanayoulizwa dirisha la mazungumzo likiwa limefungwa hukuambia kilichotokea. Je, anaweza kueleza hoja? Kutatua tatizo kama hilo? Kupata udhaifu katika jibu lililozalishwa? Kupeleka wazo hilo katika muktadha mpya? Kama majibu ya kweli ni hapana, unaangalia utendaji uliosaidiwa kwa jina la kujifunza. Weka moja ya hayo manne ndani ya [[assessment|tathmini]] na useme hivyo katika [[rubrics|rubriki]].
 
 ### "Wanafunzi wanapenda maoni, kwa hiyo maoni yanafanya kazi."
 
@@ -69,7 +69,7 @@ Wastani huficha hasa yale mabadiliko yanayoamua swali la usawa. Athari hutofauti
 
 ### "Waliripoti kwamba walijifunza mengi."
 
-[[self-report-measures|Ripoti ya kibinafsi]] hupima mtazamo, kukubalika, [[anxiety-and-stress|wasiwasi]], na [[self-efficacy]], na ni nzuri kwa yote manne. Si kipimo cha uwezo ulioonyeshwa, kwa sababu watu wanaweza kuwa na kujiamini na wakosea, au kuwa na ujuzi na kujikosa imani. Muhtasari wa wiki wa utafiti kuhusu ujuzi wa AI kwa walimu unaripoti pengo kubwa kati ya [[self-assessment|tathmini ya kibinafsi]] na utendaji uliopimwa, na wakufunzi ndani yake walikadiria uwezo wao juu sana ([[ai-literacy-assessment-misalignment|Tathmini ya Elimu ya AI: Ripoti ya Kibinafsi dhidi ya Kutokulingana kwa Utendaji]]). Oanisha kila ripoti ya kibinafsi na kazi: tambua kosa katika matokeo, thibitisha chanzo, chagua mkakati wa matumizi, gundua upendeleo au usifa, rekebisha jibu lenye kasoro, sawazisha kujiamini dhidi ya usahihi. Kipengele kimoja kama hicho katika dodoso hubadilisha maoni kuwa matokeo.
+[[self-report-measures|Ripoti ya kibinafsi]] hupima mtazamo, kukubalika, [[anxiety-and-stress|wasiwasi]], na [[self-efficacy|uwezo binafsi]], na ni nzuri kwa yote manne. Si kipimo cha uwezo ulioonyeshwa, kwa sababu watu wanaweza kuwa na kujiamini na wakosea, au kuwa na ujuzi na kujikosa imani. Muhtasari wa wiki wa utafiti kuhusu ujuzi wa AI kwa walimu unaripoti pengo kubwa kati ya [[self-assessment|tathmini ya kibinafsi]] na utendaji uliopimwa, na wakufunzi ndani yake walikadiria uwezo wao juu sana ([[ai-literacy-assessment-misalignment|Tathmini ya Elimu ya AI: Ripoti ya Kibinafsi dhidi ya Kutokulingana kwa Utendaji]]). Oanisha kila ripoti ya kibinafsi na kazi: tambua kosa katika matokeo, thibitisha chanzo, chagua mkakati wa matumizi, gundua upendeleo au usifa, rekebisha jibu lenye kasoro, sawazisha kujiamini dhidi ya usahihi. Kipengele kimoja kama hicho katika dodoso hubadilisha maoni kuwa matokeo.
 
 ### "Mwanafunzi aliyeigwa ni mbadala wa bei nafuu wa mwanafunzi halisi."
 
@@ -93,7 +93,6 @@ Mara ngapi hakuambii kitu. Mwanafunzi anaweza kutumia AI kila siku kulinganisha 
 
 Utafiti mmoja sasa unapima dai hilo badala ya kulidai. Katika tathmini ya taasisi nne kuhusu itifaki ya hatua nne — maelezo ya AI, kisha matatizo ya mazoezi yanayojizalisha mwanafunzi mwenyewe, kisha jaribio huru — kujiamini baada ya kushiriki katika kutatua matatizo peke yake kulifuata thamani inayotambulika ya maelezo (r_s = 0.37) na ya mazoezi yaliyorudiwa (r_s = 0.35), huku kiwango cha matumizi ya AI kikiwa hakina uhusiano wowote (r_s = 0.02, p = 0.749) ([[paul-pair-framework-genai-active-learning-physics-2026|Paul dkk., 2026]]). Chukulia kiwango cha matumizi kama kigezo usichoweza kukitenda. Unachoweza kubainisha ni mfululizo: AI hufanya nini kwanza, mwanafunzi anapaswa kujaribu nini bila msaada, na nini hukaguliwa baadaye.
 
-
 ### "Kukamilisha haraka kunamaanisha kujifunza kwa ufanisi zaidi."
 
 AI huondoa kazi za ukarani, mkanganyiko wa muundo, na kurudia, ambayo ni faida. Pia huondoa kuvuta kumbukumbu, kupanga, kuandika rasimu, kurekebisha hitilafu, na kuhariri, ambavyo ujuzi hujengeka kupitia hivyo, na hiyo ni hasara. Tofauti inayostahimili kukutana na kazi halisi ni uhamishaji unaosaidia dhidi ya uhamishaji unaochukua nafasi: mmoja huachilia umakini kwa fikra ngumu zaidi, mwingine hufanya fikra ulizopaswa kujifunza ([[cognitive-offloading|Uhamishaji wa Kiakili]], [[reducing-ai-misuse|Kupunguza Matumizi Mabaya ya AI]]). Mfululizo unaozuia wa pili kutokea ni mfupi. Fanya jaribio, shauriana na zana kwa vidokezo, mifano, au ulinganisho, rekebisha kwa hukumu yako mwenyewe, kisha toa maelezo mafupi bila msaada. Ugumu si lengo; kuhifadhi kazi ya kiakili ndilo lengo.
@@ -108,7 +107,7 @@ Mfumo unaozalisha jibu na mfumo unaozalisha mwanafunzi ni bidhaa tofauti, na mat
 
 ### "Wape wanafunzi mwalimu wa AI mwenye nguvu na kujifunza kutaboresha."
 
-Upatikanaji si ubunifu wa mafundisho. Mfano huo huo husaidia kujifunza wakati unahitaji jaribio kwanza, vidokezo badala ya suluhisho, unaomba hoja, unarekebisha dhana potofu, unapunguza msaada hatua kwa hatua, na unaishia na ukaguzi bila msaada. Unadhoofisha kujifunza wakati unajibu papo hapo, unafanya upangaji, na unazawadia kutafuta jibu. Thamani iko katika mfumo wa [[pedagogy|kifundisho]] unaozunguka, ambao ni hoja iliyo katika [[learning-design|Ubuni wa Mafunzo]] na mantiki ya ubunifu iliyo nyuma ya [[scaffolding]]. Kabla ya kuzindua mwalimu wa AI, pitisha somo moja ndani yake mwenyewe na uhesabu ni mara ngapi inakuruhusu kuepuka kufikiri.
+Upatikanaji si ubunifu wa mafundisho. Mfano huo huo husaidia kujifunza wakati unahitaji jaribio kwanza, vidokezo badala ya suluhisho, unaomba hoja, unarekebisha dhana potofu, unapunguza msaada hatua kwa hatua, na unaishia na ukaguzi bila msaada. Unadhoofisha kujifunza wakati unajibu papo hapo, unafanya upangaji, na unazawadia kutafuta jibu. Thamani iko katika mfumo wa [[pedagogy|kifundisho]] unaozunguka, ambao ni hoja iliyo katika [[learning-design|Ubuni wa Mafunzo]] na mantiki ya ubunifu iliyo nyuma ya [[scaffolding|ngazi za msaada]]. Kabla ya kuzindua mwalimu wa AI, pitisha somo moja ndani yake mwenyewe na uhesabu ni mara ngapi inakuruhusu kuepuka kufikiri.
 
 ### "Mwalimu wa AI anayetoa jibu sahihi ni mwalimu mzuri."
 
@@ -116,7 +115,7 @@ Usahihi ni lazima na hautoshi. Jibu sahihi linaweza kufika mapema mno, kufichua 
 
 ### "Uendeshaji zaidi wa kiotomatiki na ubinafsishaji zaidi ni bora."
 
-[[personalized-learning|ubinafsishaji]] unaweza kusaidia kujifunza na unaweza kugeuka kuwa upendeleo kupita kiasi. Wakati mfumo unapanga, unafuatilia, unaamua kile chenye maana, na unakamilisha hatua ngumu, mwanafunzi anakuwa wa haraka zaidi na mwenye uwakala mdogo, na [[self-regulated-learning|kujidhibiti]] ndicho kinachotoka chumbani kwa utulivu. Tatizo la ubunifu ni kuondoa vizuizi visivyohitajika huku ukihifadhi juhudi inayohusiana na lengo. Vipengele vinavyostahimili: majaribio ya lazima, maagizo ya maelezo, vidokezo vilivyocheleweshwa, msaada unaoweza kubadilishwa, kupunguza msaada hatua kwa hatua, kutafakari mapendekezo ya mfumo, mazoezi ya mara kwa mara bila msaada, na njia inayoonekana ya kuipitisha. [[agentic-ai|AI yenye Uwakala]] na [[agency]] zinashughulikia kile kinachotokea mfumo unapoanza kufanya maamuzi.
+[[personalized-learning|ubinafsishaji]] unaweza kusaidia kujifunza na unaweza kugeuka kuwa upendeleo kupita kiasi. Wakati mfumo unapanga, unafuatilia, unaamua kile chenye maana, na unakamilisha hatua ngumu, mwanafunzi anakuwa wa haraka zaidi na mwenye uwakala mdogo, na [[self-regulated-learning|kujidhibiti]] ndicho kinachotoka chumbani kwa utulivu. Tatizo la ubunifu ni kuondoa vizuizi visivyohitajika huku ukihifadhi juhudi inayohusiana na lengo. Vipengele vinavyostahimili: majaribio ya lazima, maagizo ya maelezo, vidokezo vilivyocheleweshwa, msaada unaoweza kubadilishwa, kupunguza msaada hatua kwa hatua, kutafakari mapendekezo ya mfumo, mazoezi ya mara kwa mara bila msaada, na njia inayoonekana ya kuipitisha. [[agentic-ai|AI yenye Uwakala]] na [[agency|wakala wa mwanafunzi]] zinashughulikia kile kinachotokea mfumo unapoanza kufanya maamuzi.
 
 ### "Mfano mkubwa zaidi hufanya mwalimu wa AI kuwa salama zaidi."
 
@@ -140,7 +139,7 @@ Jukwaa hutoa uwezo. Uboreshaji unahitaji upatanisho katika [[curriculum-design|m
 
 ### "Alama ya kipimo cha rejea inathibitisha kuwa inafaa kielimu."
 
-Kipimo cha rejea hupima utendaji chini ya masharti ya kipimo hicho. Mfano unaweza kutatua matatizo magumu, kuandika maelezo ya ufasaha, na kupata alama nzuri katika rubriki ya ualimu huku ukishindwa kuboresha uhifadhi wa maarifa, [[transfer-of-learning|uhamisho]], [[self-regulated-learning|kujidhibiti]], au matokeo ya usawa. Tenga matokeo ya kipimo cha rejea mbali na uaminifu wa kiufundi, ubora wa kifundisho, usalama, [[usability-research|upatikanaji wa matumizi]], mzigo wa utekelezaji, ukubalikaji darasani, na [[learning-gains|faida za kujifunza]] bila msaada. Ni majaribio ya uwandani na wanafunzi halisi, sharti la ulinganisho linalofaa, na kipimo cha matokeo chenye maana pekee yanayozungumza na swali unaloliamua kwa kweli ([[benchmark]]). Watafiti wanadaiwa nidhamu hiyo hiyo upande wa pili: sema ni kiungo kipi katika mnyororo huo ambacho utafiti unakichukua.
+Kipimo cha rejea hupima utendaji chini ya masharti ya kipimo hicho. Mfano unaweza kutatua matatizo magumu, kuandika maelezo ya ufasaha, na kupata alama nzuri katika rubriki ya ualimu huku ukishindwa kuboresha uhifadhi wa maarifa, [[transfer-of-learning|uhamisho]], [[self-regulated-learning|kujidhibiti]], au matokeo ya usawa. Tenga matokeo ya kipimo cha rejea mbali na uaminifu wa kiufundi, ubora wa kifundisho, usalama, [[usability-research|upatikanaji wa matumizi]], mzigo wa utekelezaji, ukubalikaji darasani, na [[learning-gains|faida za kujifunza]] bila msaada. Ni majaribio ya uwandani na wanafunzi halisi, sharti la ulinganisho linalofaa, na kipimo cha matokeo chenye maana pekee yanayozungumza na swali unaloliamua kwa kweli ([[benchmark|kigezo cha kupima]]). Watafiti wanadaiwa nidhamu hiyo hiyo upande wa pili: sema ni kiungo kipi katika mnyororo huo ambacho utafiti unakichukua.
 
 ### "Ni ya kuaminika, kwa hiyo alama ni halali."
 
@@ -156,7 +155,7 @@ Mapitio ni jukumu la uwajibikaji, si kipengele cha kurekebisha makosa, kwa sabab
 
 ### "Upatikanaji, faragha, na usawa vinaweza kuongezwa baada ya bidhaa ya msingi kufanya kazi."
 
-Haya ni mahitaji ya ubunifu. Njia ya kuingiza taarifa, kiwango cha kusoma, mawazo kuhusu lugha, mahitaji ya kifaa, uhifadhi wa data, ubinafsishaji, na upendeleo wa mfano huamua nani anaweza kutumia mfumo na nani anadhurika nao, na kuongeza vipengele baadaye huwa kunaboresha kiolesura huku kikiacha mtiririko wa kazi, muundo wa data, na mantiki ya maamuzi bila mabadiliko. Washirikishe wanafunzi na waelimishaji wanaoathirika mapema, pima na watumiaji mbalimbali, kusanya kiwango cha chini, toa njia mbadala zinazopatikana, na chunguza matokeo tofauti. Mfumo ambao faida zake hazipatikani au hazigawanywi kwa usawa si wenye ufanisi wa kielimu, wastani wake uwe upi ([[accessibility]], [[universal-design-for-learning|Ubunifu wa Ulimwengu kwa Kujifunza]], [[privacy]]).
+Haya ni mahitaji ya ubunifu. Njia ya kuingiza taarifa, kiwango cha kusoma, mawazo kuhusu lugha, mahitaji ya kifaa, uhifadhi wa data, ubinafsishaji, na upendeleo wa mfano huamua nani anaweza kutumia mfumo na nani anadhurika nao, na kuongeza vipengele baadaye huwa kunaboresha kiolesura huku kikiacha mtiririko wa kazi, muundo wa data, na mantiki ya maamuzi bila mabadiliko. Washirikishe wanafunzi na waelimishaji wanaoathirika mapema, pima na watumiaji mbalimbali, kusanya kiwango cha chini, toa njia mbadala zinazopatikana, na chunguza matokeo tofauti. Mfumo ambao faida zake hazipatikani au hazigawanywi kwa usawa si wenye ufanisi wa kielimu, wastani wake uwe upi ([[accessibility|ufikivu]], [[universal-design-for-learning|Ubunifu wa Ulimwengu kwa Kujifunza]], [[privacy|faragha]]).
 
 ### "Chatbot ni salama kwa watoto ikiwa inazuia maudhui yenye sumu."
 
@@ -311,7 +310,7 @@ Uingiliaji huo hutokea ndani ya taaluma, katika hatua ambayo zana inafanya mazoe
 
 **1.** Chukua imani tatu unazozisikia zaidi na uandike kila moja kama ukanushaji: imani, kwa nini inaonekana kuwa kweli, marekebisho, mbadala, matumizi. Ukurasa mmoja, bila marejeo.
 
-**2.** Ongeza kipengele kimoja bila msaada katika [[assessment]] unayofanya tayari, na kipe uzito wa kutosha ili matokeo yawe na maana.
+**2.** Ongeza kipengele kimoja bila msaada katika [[assessment|tathmini]] unayofanya tayari, na kipe uzito wa kutosha ili matokeo yawe na maana.
 
 **3.** Andika upya kifungu cha AI cha kozi moja ili kitaje kitendo na hatua, na uchague moja ya masharti manne kwa kila hatua ya kazi.
 

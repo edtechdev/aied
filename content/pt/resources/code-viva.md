@@ -41,7 +41,7 @@ Os envios vêm de uma exportação do Gradescope, de um zip baixado do Canvas, d
 
 ## Para quem é
 
-Instrutores de cursos de programação que querem evidência de que um estudante consegue explicar o próprio código, e que preferem conversar com uma lista curta de estudantes em vez de com todos; as perguntas sobre commits fazem dele uma forma de [[process-oriented-assessment]].
+Instrutores de cursos de programação que querem evidência de que um estudante consegue explicar o próprio código, e que preferem conversar com uma lista curta de estudantes em vez de com todos; as perguntas sobre commits fazem dele uma forma de [[process-oriented-assessment|avaliação orientada ao processo]].
 
 ## Notas e ressalvas
 

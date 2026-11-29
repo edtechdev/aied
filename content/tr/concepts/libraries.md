@@ -27,7 +27,7 @@ ai_assist:
     date: "2026-11-21"
     agent: hermes-agent
 connected_concepts: [information-and-media-literacy, librarians, ai-literacy, digital-divide, governance, generative-ai, higher-ed]
-connected_articles: [ayinde-ai-academic-libraries-systematic-review-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026]
+connected_articles: [kolawole-ai-library-employment-competencies-review-2026, ogungbo-ai-library-services-integrative-review-2026, ayinde-ai-academic-libraries-systematic-review-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026]
 ---
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
@@ -45,7 +45,7 @@ connected_articles: [ayinde-ai-academic-libraries-systematic-review-2026, mirza-
 
 Kütüphane, eğitim sisteminin her zaman bilgiye erişim işinde olan parçasıdır; bu yüzden YZ oraya bir yenilik olarak değil, tedarik zincirindeki bir değişiklik olarak gelir. Bu sayfada iki literatür buluşur. Biri kütüphaneleri benimseyiciler olarak inceler: YZ ile ne yapıyorlar, onları ne durduruyor ve iş teknik hizmetler, danışma, koleksiyonlar, ödünç verme, öğretim ve personel gelişimi arasında nasıl dağılıyor. Diğeri kütüphaneleri altyapı olarak inceler: öğrencilerin ve kamunun aramayla ilk karşılaştığı yer ve dolayısıyla aramadan senteze geçişin ilk hissedildiği yer.
 
-Sayfa, insanları ve mesleki rollerini kapsayan [[librarians]] sayfasından ve öğrettikleri yapıyı kapsayan [[information-and-media-literacy]] sayfasından bilinçli olarak ayrıdır. Bu sayfa kurum hakkındadır: hizmetleri, sistemleri, kadro modeli ve kamusal yükümlülüğü.
+Sayfa, insanları ve mesleki rollerini kapsayan [[librarians|kütüphaneciler]] sayfasından ve öğrettikleri yapıyı kapsayan [[information-and-media-literacy|bilgi]] sayfasından bilinçli olarak ayrıdır. Bu sayfa kurum hakkındadır: hizmetleri, sistemleri, kadro modeli ve kamusal yükümlülüğü.
 
 ## YZ kütüphane işleyişine nasıl girer
 

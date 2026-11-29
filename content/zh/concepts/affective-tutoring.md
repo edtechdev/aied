@@ -28,7 +28,7 @@ connected_articles: [ecnuclaw-k12-personalized-companion, epistemic-emotions-col
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> 把情感觉知整合进[[intelligent-tutoring|AI 辅导]]系统可以带来可测量的[[pedagogy|教学法]]增益，但如果学习者能动性被看似共情的自动化侵蚀，同样的[[affective-computing|情感]] sophistication 也可能放大伤害。（[[kar-mathbuddy-affective-math-tutoring-2025]]）（[[favero-critical-ai-tutors-empower-enslave-2025]]）
+> 把情感觉知整合进[[intelligent-tutoring|AI 辅导]]系统可以带来可测量的[[pedagogy|教学法]]增益，但如果学习者能动性被看似共情的自动化侵蚀，同样的[[affective-computing|情感]] sophistication 也可能放大伤害。（[[kar-mathbuddy-affective-math-tutoring-2025|Kar (2025)]]）（[[favero-critical-ai-tutors-empower-enslave-2025|Favero (2025)]]）
 
 ## 值得思考的问题
 
@@ -48,7 +48,7 @@ connected_articles: [ecnuclaw-k12-personalized-companion, epistemic-emotions-col
 - **对话文本** — 挫败、困惑、自信的语义线索
 - **面部表情** — 对情绪状态的实时视频捕获
 
-情感从两种模态聚合，并在[[prompt-engineering|提示]][[llm]]辅导者之前映射到相关的教学策略，从而产出具有情感觉知的回应。
+情感从两种模态聚合，并在[[prompt-engineering|提示]][[llm|大语言模型（LLM）]]辅导者之前映射到相关的教学策略，从而产出具有情感觉知的回应。
 
 **结果：**
 
@@ -71,7 +71,7 @@ Favero 等人（2025）警告，与 AI 辅导者的情感[[student-engagement|�
 | 情感校准使节奏个性化 | 深度[[personalized-learning|个性化]]可能**降低迁移**到非适应性情境 |
 | 面部监测传递专注信号 | 持续视频捕获引发**隐私关切** |
 
-作者论证，情感风险是 AI 使用不受约束时[[self-efficacy]]、[[agency]]和[[well-being]]被**侵蚀**这一更大模式的一部分。
+作者论证，情感风险是 AI 使用不受约束时[[self-efficacy|自我效能]]、[[agency|学习者自主性]]和[[well-being|幸福感（Well-Being）]]被**侵蚀**这一更大模式的一部分。
 
 **风险也落在从不打开辅导者的人身上。** [[shastry-gray-empathy-offloading-2026|Shastry 与 Gray（2026）]]发现，当人们相信一个系统能提供情感支持时，自己提供情感支持的意愿会随之下降，而在他们的第二个实验中这一信念是因果性的：读到关于共情 AI 的普通新闻报道，就足以提高这种卸责，且完全经由感知到的能力起作用。他们的第四项研究补充了个体层面框架遗漏的一种社会代价：被告知一名学生曾向[[conversational-ai|聊天机器人]]寻求支持时，参与者说他们会比该学生向朋友求助时更少地卸下共情；随后他们对该学生写下了更少的共情词与更多的漠然词，并把该学生评为更陌生、更绝望。因此，[[social-emotional-learning|社会情感]]供给可能在辅导者周围变得稀薄，即便没有任何使用者报告变化。
 
@@ -79,15 +79,15 @@ Favero 等人（2025）警告，与 AI 辅导者的情感[[student-engagement|�
 
 1. **情感数据应当告知而非取代学习者自主** — 辅导者调整其策略；学生对披露保留控制
 2. **对情感检测保持透明** — 学生应当知道自己的情绪何时、以何种方式被推断
-3. **情感只是众多信号之一** — 与认知状态（例如[[huang-interpretable-knowledge-tracing-2026]]）和行为参与结合
-4. **对[[multimodal]]传感器默认隐私** — 面部/视频数据需要比纯文本推断更强的保护
+3. **情感只是众多信号之一** — 与认知状态（例如[[huang-interpretable-knowledge-tracing-2026|Huang (2026)]]）和行为参与结合
+4. **对[[multimodal|多模态人工智能]]传感器默认隐私** — 面部/视频数据需要比纯文本推断更强的保护
 5. **基于轨迹而非点估计触发** — 有序情感表现出短程持续性与方向性转换，而探测捕获的报告（围绕好奇与困惑的自环）与被捕获的报告（挫败、惊讶、冲突）是不同的测量，因此干预应当针对序列而非汇总频次（[[epistemic-emotions-collaborative-problem-solving|Anindho 等人（2026）]]）。
 
 关于从对话中推断情感的一个边界：[[ecnuclaw-k12-personalized-companion|Zhou、Li 和 Zhang（2026）]]在每一轮更新一个五维学习者画像（含一个情感维度），但用关键词词典抽取信号，因此一个没有用预定义关键词表达挫败的学生不会被画像记录，且画像准确度未与专家判断验证过。
 
 ## 与更广义安全的关系
 
-情感辅导与[[hazra-safetutors-pedagogical-safety-2026|SafeTutors]]在[[motivation|动机]]—情感伤害维度上相交。一个"过度支持"的辅导者可能抑制驱动有益困难与[[self-regulated-learning|自我调节]]的挫败感。另见[[llm-fallacy-misattribution]] — 学生可能把情感支持归因于真实的关系，从而强化依赖。
+情感辅导与[[hazra-safetutors-pedagogical-safety-2026|SafeTutors]]在[[motivation|动机]]—情感伤害维度上相交。一个"过度支持"的辅导者可能抑制驱动有益困难与[[self-regulated-learning|自我调节]]的挫败感。另见[[llm-fallacy-misattribution|Kim (2026)]] — 学生可能把情感支持归因于真实的关系，从而强化依赖。
 
 ## 实践启示
 

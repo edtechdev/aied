@@ -27,7 +27,7 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 
 *Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*
 
-> **Teorier och ramverk** — kunskapsbasens faktiska arbetsinventarium av förklarande och organiserande strukturer. Teorier förklarar varför lärande sker ([[learning-theories]], [[self-determination-theory]], [[sociocultural-learning]], [[activity-theory-aied|aktivititetsteori]]); ramverk organiserar design-, undervisnings- och adoptionsbeslut ([[tpack]], [[samr-model|SAMR]], [[technology-acceptance-model|modeller för teknikadoption]], [[icap-framework|ICAP]], [[universal-design-for-learning|universell design för lärande]]); modeller gör lärandepåståenden prövbara och beräkningsbara ([[item-response-theory|item response-teori]], [[assessment-validity]], [[knowledge-tracing]]). Använd den här sidan för att hitta den lins en studie vilar på, eller för att välja en för ditt eget arbete.
+> **Teorier och ramverk** — kunskapsbasens faktiska arbetsinventarium av förklarande och organiserande strukturer. Teorier förklarar varför lärande sker ([[learning-theories]], [[self-determination-theory]], [[sociocultural-learning]], [[activity-theory-aied|aktivititetsteori]]); ramverk organiserar design-, undervisnings- och adoptionsbeslut ([[tpack|teknologiskt pedagogiskt ämneskunnande]], [[samr-model|SAMR]], [[technology-acceptance-model|modeller för teknikadoption]], [[icap-framework|ICAP]], [[universal-design-for-learning|universell design för lärande]]); modeller gör lärandepåståenden prövbara och beräkningsbara ([[item-response-theory|item response-teori]], [[assessment-validity]], [[knowledge-tracing]]). Använd den här sidan för att hitta den lins en studie vilar på, eller för att välja en för ditt eget arbete.
 
 ## Frågor att fundera över
 
@@ -116,7 +116,7 @@ Två närliggande sidor handlar medvetet om något annat. [[philosophy-of-ai-in-
 ## Att välja en lins när frågan är praktisk
 
 - **Lärare** som utgår från ett problem kan arbeta baklänges: om eleverna inte engagerar sig namnger [[icap-framework|ICAP]] och [[self-determination-theory|SDT]] olika orsaker och föreslår olika åtgärder; om frågan är om ett verktyg alls ska införas ställer [[technology-acceptance-model|adoptionsmodeller]] och [[samr-model|SAMR]] olika frågor om det.
-- **Lärandedesigners** får mest ut av designramarna — [[universal-design-for-learning|UDL]], [[learning-design]] och [[scaffolding]] — parade med en teori som förutsäger vad som händer när struktureringen tas bort.
+- **Lärandedesigners** får mest ut av designramarna — [[universal-design-for-learning|UDL]], [[learning-design|lärandedesign]] och [[scaffolding]] — parade med en teori som förutsäger vad som händer när struktureringen tas bort.
 - **Forskare** bör ange vilken nod en studie påstår sig handla om och om designen faktiskt kan pröva den; mätmodellerna ([[item-response-theory|IRT]], [[assessment-validity]], [[self-report-measures]]) avgör om ett rapporterat utfall stöder det påståendet.
 - **Administratörer** möter dessa ramverk som adoptions- och förändringsfrågor, där en stadiemodell ofta används som mognadsberättelse snarare än som instrument.
 

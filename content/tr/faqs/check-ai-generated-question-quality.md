@@ -60,7 +60,7 @@ Ardından hizalanmayı kontrol edin: yanıtlamak, amaçlanan çıktı için mi y
 
 İfadeyi bir öğrencinin okuyacağı gibi okuyun. Gereken bilgi var mı ve yapınızla ilgisi olmayan belirsizlik giderilmiş mi?
 
-Seçeneklere ve notlandırma kurallarına birlikte bakın. Çeldiriciler makul ve hem birbirlerinden hem de anahtardan ayrı mı; anahtar, ölçütünüzün puan vereceği meşru alternatif yanıtları tanıyor mu?
+Seçeneklere ve notlandırma kurallarına birlikte bakın. Çeldiriciler makul ve hem birbirlerinden hem de anahtardan ayrı mı; anahtar, [[rubrics|ölçütünüzün]] puan vereceği meşru alternatif yanıtları tanıyor mu?
 
 Son olarak, maddenin kimi dışladığını sorun. Okuma yükü, kültürel bağlam, görseller ve biçimlendirme, çıktıyla ilgisiz talepler yükleyebilir. Çok dilli ya da engelli bir öğrenci için hızlı okumayı ödüllendiren bir madde, amaçlamadığınız bir şeyi ölçüyordur ve bu, [[differential-effects-across-learner-groups|alt grup performansında]] ortaya çıkar.
 
@@ -93,7 +93,6 @@ Giriş düzeyi bir sosyoloji dersinde çıktı, yapısal bir açıklamayı birey
 Eğitmen senaryonun anahtarı gerçekten desteklediğini, iki seçeneğin aynı fikri ifade etmediğini ve yanıtlamanın dersin hiç tanıtmadığı terminolojiye bağlı olmadığını kontrol eder. Tek satırlık bir izleme sorusu, "hangi ayrıntı seçiminizi destekliyor?", seçilen seçeneğin gizlediği akıl yürütmeyi ortaya çıkarır. Bu uyarlama bir madde biçimi olarak test edilmemiştir ve değeri daha dardır: yukarıdaki inceleme soruları bir madde uygulanmadan önce yanıtlanabilir ve kötü bir anahtar öğrenciler görmeden onarılabilir.
 
 Öğrenciler ölçekte hoşnutsuzluk bildirdiğinde, bu sinyalin bir yapısı vardır. Bir ders kitabı platformunda sunulan alıştırma sorularının 5.214.211 oturumluk analizinde, 1.000 oturum başına 2,00 olumsuz oy gelirken 3,31 olumlu oy geldi ve 809.848 sorunun yalnızca 22.844'ü hiç puan aldı ([[johnson-student-ratings-automatically-generated-questions-2025|Johnson ve ark., 2025]]). Oylardaki örüntü rastgele değildi: zarf yanıtı isteyen sorular 1.000 oturum başına 5,23 olumsuz oy alırken sıfat yanıtı isteyenler 1,76 aldı; cümle önemi (olasılık oranı 2,38) ve yanıt metni benzerliği (1,64) de puanlamayı etkiledi. Yazarların ayarlanmış pratik kuralı, her iki önem sinyali de mevcut olduğunda 1.000 oturum başına yaklaşık 1,62 olumsuz oydu. Pratik nokta şu: öğrenci puanlamaları yavaş ama gerçek bir ölçüm kanalıdır; sürekli beğenilmeyen soruları kaldıran bir platform döngüyü kapatır ve birkaç maddeyi pilotlayan bir eğitmen, öğrencinin hangi ayrıntıdan kuşku duyduğunu sorarak aynı sinyali daha hızlı alır.
-
 
 Kendi alıştırma sorularını üreten öğrenciler için aynı kural kendi düzeylerinde geçerlidir: maddeyi deneyin, açıklamayı ders kaynaklarına karşı kontrol edin ve çözülemeyen durumları konuyu bilen birine getirin. Öğrencileri üretilen anahtarları eleştirmeden kabul etmeye alıştıran [[study-with-ai|çalışma pratiği]], yanlış alışkanlığı öğretir.
 

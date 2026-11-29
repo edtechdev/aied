@@ -26,7 +26,6 @@ ai_assist:
     agent: hermes-agent
 ---
 
-
 *Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*
 
 Ärendet säger ”finjustera modellen på vårt kursmaterial”. Budgeten är godkänd, ett GPU-pass är bokat till nästa månad, och en doktorand har fått i uppgift att sätta ihop ett dataset. Ingen på mötet har frågat vad en enkel prompt får för poäng, eller vad en nyckelordssökning får för poäng, på samma frågor.

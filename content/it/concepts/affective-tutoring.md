@@ -32,7 +32,7 @@ connected_articles: [ecnuclaw-k12-personalized-companion, epistemic-emotions-col
 
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
 
-> Integrare la consapevolezza emotiva nei sistemi di [[intelligent-tutoring|tutoraggio con IA]] può produrre guadagni [[pedagogy|pedagogici]] misurabili, ma la stessa sofisticatezza [[affective-computing|affettiva]] rischia di amplificare i danni se l'agentività di chi apprende viene eroda da un'automazione dall'apparenza empatica.([[kar-mathbuddy-affective-math-tutoring-2025]])([[favero-critical-ai-tutors-empower-enslave-2025]])
+> Integrare la consapevolezza emotiva nei sistemi di [[intelligent-tutoring|tutoraggio con IA]] può produrre guadagni [[pedagogy|pedagogici]] misurabili, ma la stessa sofisticatezza [[affective-computing|affettiva]] rischia di amplificare i danni se l'agentività di chi apprende viene eroda da un'automazione dall'apparenza empatica.([[kar-mathbuddy-affective-math-tutoring-2025|Kar, 2025]])([[favero-critical-ai-tutors-empower-enslave-2025|Favero, 2025]])
 
 ## Domande da considerare
 
@@ -52,7 +52,7 @@ L'esempio funzionante più chiaro è MathBuddy, che modella l'affetto dello stud
 - **Testo conversazionale** — indizi semantici di frustrazione, confusione, fiducia
 - **Espressioni facciali** — acquisizione video in tempo reale dello stato emotivo
 
-Le emozioni sono aggregate da entrambe le modalità e mappate sulle strategie pedagogiche rilevanti prima di [[prompt-engineering|formulare il prompt]] per il tutor [[llm]], producendo risposte emotivamente consapevoli.
+Le emozioni sono aggregate da entrambe le modalità e mappate sulle strategie pedagogiche rilevanti prima di [[prompt-engineering|formulare il prompt]] per il tutor [[llm|grandi modelli di linguaggio]], producendo risposte emotivamente consapevoli.
 
 **Risultati:**
 
@@ -75,7 +75,7 @@ Favero et al. (2025) avvertono che l'[[student-engagement|engagement]] emotivo c
 | La calibrazione affettiva personalizza l'andamento | Una [[personalized-learning|personalizzazione]] profonda può **ridurre il trasferimento** a contesti non adattivi |
 | Il monitoraggio facciale segnala attenzione | L'acquisizione video continua solleva **preoccupazioni di privacy** |
 
-Gli autori sostengono che i rischi emotivi fanno parte di un quadro più ampio di **erosione dell'[[self-efficacy|autoefficacia]], dell'[[agency]] e del [[well-being|benessere]]** quando l'uso dell'IA non è controllato.
+Gli autori sostengono che i rischi emotivi fanno parte di un quadro più ampio di **erosione dell'[[self-efficacy|autoefficacia]], dell'[[agency|agentività di chi apprende]] e del [[well-being|benessere]]** quando l'uso dell'IA non è controllato.
 
 **Il rischio ricade anche su chi non apre mai il tutor.** [[shastry-gray-empathy-offloading-2026|Shastry e Gray (2026)]] hanno trovato che la disponibilità a fornire supporto emotivo in prima persona cala quanto più si crede che un sistema possa fornirlo, e nel loro secondo esperimento quella credenza era causale: leggere una normale copertura giornalistica sull'IA empatica bastava ad alzare l'offloading, interamente attraverso la capacità percepita. Il loro quarto studio aggiunge un costo sociale che l'inquadratura a livello individuale manca. Detto che uno studente si era rivolto a un [[conversational-ai|chatbot]] per supporto, i partecipanti dicevano che avrebbero fatto offloading meno che se lo studente si fosse rivolto a un amico. Poi scrivevano meno parole di empatia e più parole di indifferenza su quello studente, e lo valutavano come più estraneo e più disperato. La provvista [[social-emotional-learning|socio-emotiva]] può quindi assottigliarsi attorno al tutor anche quando nessuno che lo usa riporta un cambiamento.
 
@@ -83,7 +83,7 @@ Gli autori sostengono che i rischi emotivi fanno parte di un quadro più ampio d
 
 1. **I dati affettivi dovrebbero informare, non sostituire, l'autonomia di chi apprende** — il tutor adatta la propria strategia; lo studente conserva il controllo su ciò che divulga
 2. **Trasparenza sul rilevamento dell'affetto** — gli studenti dovrebbero sapere quando e come le loro emozioni vengono inferite
-3. **L'affetto come un segnale tra molti** — combinare con lo stato cognitivo (ad esempio [[huang-interpretable-knowledge-tracing-2026]]) e l'engagement comportamentale
+3. **L'affetto come un segnale tra molti** — combinare con lo stato cognitivo (ad esempio [[huang-interpretable-knowledge-tracing-2026|Huang (2026)]]) e l'engagement comportamentale
 4. **Privacy by default per i sensori [[multimodal|multimodali]]** — i dati facciali/video richiedono protezioni più forti rispetto all'inferenza basata sul solo testo
 5. **Innescare sulle traiettorie, non su stime puntuali** — l'affetto ordinato mostra persistenza a breve raggio e transizioni direzionali, e i resoconti catturati da una sonda (auto-anelli attorno a curiosità e confusione) sono una misurazione diversa da quelli auto-catturati (frustrazione, sorpresa, conflitto), per cui gli interventi dovrebbero agganciarsi alla sequenza piuttosto che alle frequenze di sintesi ([[epistemic-emotions-collaborative-problem-solving|Anindho et al. (2026)]]).
 
@@ -91,7 +91,7 @@ Un limite all'inferenza dell'affetto dal dialogo: [[ecnuclaw-k12-personalized-co
 
 ## Relazione con la sicurezza più ampia
 
-Il tutoraggio affettivo si interseca con [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] nella dimensione di danno [[motivation|motivazionale]]-affettivo. Un tutor affettivo "troppo supportivo" può sopprimere la frustrazione che guida la lotta produttiva e l'[[self-regulated-learning|autoregolazione]]. Vedi anche [[llm-fallacy-misattribution]] — gli studenti possono attribuire il supporto emotivo a una relazione genuina, rafforzando la dipendenza.
+Il tutoraggio affettivo si interseca con [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] nella dimensione di danno [[motivation|motivazionale]]-affettivo. Un tutor affettivo "troppo supportivo" può sopprimere la frustrazione che guida la lotta produttiva e l'[[self-regulated-learning|autoregolazione]]. Vedi anche [[llm-fallacy-misattribution|Kim (2026)]] — gli studenti possono attribuire il supporto emotivo a una relazione genuina, rafforzando la dipendenza.
 
 ## Mettere in pratica il tutoraggio affettivo
 
@@ -112,7 +112,6 @@ Il tutoraggio affettivo si interseca con [[hazra-safetutors-pedagogical-safety-2
 
 - Riporta la baseline contro cui misuri il tuo tasso di vittoria, e dichiara chiaramente che si tratta di un giudizio comparativo. Poi misura ciò di cui il campo ha davvero bisogno: il trasferimento a contesti non adattivi, la ritenzione dopo il ritiro del tutor, e se i guadagni reggono quando il canale emotivo è spento.
 - Valida i profili affettivi contro il giudizio di esperti prima di usarli come variabili indipendenti.
-
 
 ## Idee sbagliate comuni
 

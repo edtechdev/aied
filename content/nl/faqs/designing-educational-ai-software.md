@@ -2,15 +2,16 @@
 title: "Wat zijn best practices en tips voor het ontwerpen van doeltreffende educatieve AI-software?"
 created: "2026-08-25T09:20:00-04:00"
 connected_faqs: [developing-ai-tutor, designing-ai-into-learning, making-ai-better-at-supporting-learning]
+connected_podcasts: [friction-is-your-friend]
 weight: 64
 audience: [educational technology developers, software developers, instructional designers]
 foundations: [learning-design]
 ethics: [accessibility, equity-in-ai-education, pedagogical-safety]
 technology: [edtech-platform]
-updated: "2026-11-08T04:14:23-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 translation_of: faqs/designing-educational-ai-software
-source_updated: "2026-11-04T09:40:00-05:00"
+source_updated: "2026-11-20T07:39:42-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -30,7 +31,7 @@ Het antwoord is smaller dan de meeste productspecificaties veronderstellen. Educ
 
 **1.** Schrijf op wat het systeem beslist en wat een docent beslist. Die grens wordt de architectuur.
 
-**2.** Evalueer interactie over meerdere beurten, met aandacht voor de discipline, tegen een echt [[curriculum-design|curriculum]], niet losse prompts tegen een algemene veiligheidsrubriek.
+**2.** Evalueer interactie over meerdere beurten, met aandacht voor de discipline, tegen een echt [[curriculum-design|curriculum]], niet losse prompts tegen een algemene [[rubrics|veiligheidsrubriek]].
 
 **3.** Grond antwoorden in goedgekeurde inhoud, en houd de verifiërende component gescheiden van de conversationele.
 
@@ -72,7 +73,7 @@ Houd de rubriek en de instructies buiten het contextvenster dat de student behee
 
 ## Scaffold het werk in plaats van het te voltooien
 
-Een systeem dat antwoordt, beëindigt het denken waarvoor het is gekocht. Twee dingen horen in de ticket: een pogingsdrempel, zodat er geen output verschijnt voordat de student iets vastlegt, en een [[human-in-the-loop-ai|menselijk escalatiepad]] met een genoemde bestemming, wat voor een klasproduct de docent betekent, in een vorm waar een docent iets mee kan. [[scaffolding]] en het [[socratic-method|socratische]] patroon zijn de productversies van wat een lesplan met de hand doet; [[developing-ai-tutor]] behandelt diagnose, hintladders en feedback in detail.
+Een systeem dat antwoordt, beëindigt het denken waarvoor het is gekocht. Twee dingen horen in de ticket: een pogingsdrempel, zodat er geen output verschijnt voordat de student iets vastlegt, en een [[human-in-the-loop-ai|menselijk escalatiepad]] met een genoemde bestemming, wat voor een klasproduct de docent betekent, in een vorm waar een docent iets mee kan. [[scaffolding]] en het [[socratic-method|socratische]] patroon zijn de productversies van wat een lesplan met de hand doet; [[developing-ai-tutor|Wat zijn de beste praktijken voor het ontwikkelen van een effectieve AI-tutor?]] behandelt diagnose, hintladders en feedback in detail.
 
 ## Zet toegankelijkheid en rechtvaardigheid in de specificatie
 
@@ -100,7 +101,6 @@ De docent is het vangnet. Alle zes docenten in de ontwerpstudie vroegen om loggi
 
 Genot is geen vervanging voor passendheid. In een enquête onder 405 ontwerpstudenten ([[chu-design-students-ai-agent-tam-ttf-2026|Chu & Liu (2026)]]) had taak-technologiepassendheid een eigen pad naar attitude (β = 0,224) naast [[technology-acceptance-model|waargenomen bruikbaarheid]], en de kenmerken van de taak stuurden de passendheid sterker dan de kenmerken van de tool (β = 0,322 tegen 0,266). Waargenomen plezier verhoogde het gebruiksgemak en deed niets voor de bruikbaarheid (β = −0,033, p = 0,483). Plezier is het bouwen waard, maar het vervangt niet het afstemmen van de functies op de stappen van de opdracht.
 
-
 Toegankelijkheid is een latere ticket. Ze staat in de specificatie of ze wordt een herschrijving, en gegenereerde alt-tekst en ondertiteling hebben nog steeds een menselijke controle nodig.
 
 ## Wat er op u afkomt
@@ -127,4 +127,4 @@ Toegankelijkheid is een latere ticket. Ze staat in de specificatie of ze wordt e
 
 ## Waar u verder kunt gaan
 
-[[developing-ai-tutor]] behandelt de bouw, en [[designing-ai-into-learning]] behandelt de pedagogische standaardinstellingen eromheen. Voor de vraag of het ding werkt zodra het is uitgerold, zie [[checking-whether-educational-ai-works]]; voor de veiligheidsconcepten achter het testplan, [[pedagogical-safety]] en [[hallucination-risk]]; voor de inkoopcontext, [[legal-issues-and-risks]].
+[[developing-ai-tutor|Wat zijn de beste praktijken voor het ontwikkelen van een effectieve AI-tutor?]] behandelt de bouw, en [[designing-ai-into-learning|hoe moet AI worden ingebed in de leerervaring?]] behandelt de pedagogische standaardinstellingen eromheen. Voor de vraag of het ding werkt zodra het is uitgerold, zie [[checking-whether-educational-ai-works|hoe weten we of een educatieve AI correct werkt en niet alleen goed scoort?]]; voor de veiligheidsconcepten achter het testplan, [[pedagogical-safety]] en [[hallucination-risk]]; voor de inkoopcontext, [[legal-issues-and-risks]].

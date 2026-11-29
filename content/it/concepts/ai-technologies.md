@@ -25,7 +25,7 @@ connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-educat
 
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
 
-> **Tecnologie** — i modelli, le architetture e i metodi che alimentano i sistemi di educazione con IA, e il concetto ombrello per la copertura da parte della knowledge base dello strato tecnico. Laddove [[pedagogy|pedagogia]] e [[learning-theories|teorie dell'apprendimento]] riguardano *come avvengono insegnamento e apprendimento*, e [[ai-ed-evaluation|valutazione dell'AIED]] riguarda *se l'IA funziona*, questa pagina ancora il filone *tecnico*: i sistemi di IA ([[llm|grandi modelli linguistici]], [[generative-ai|IA generativa]], [[multimodal|modelli multimodali]], [[educational-robotics|robot]]) e le tecniche usate per costruirli, controllarli e distribuirli ([[prompt-engineering]], [[rag|retrieval-augmented generation]], [[reinforcement-learning|apprendimento per rinforzo]], [[educational-nlp]], [[knowledge-graph|grafi di conoscenza]], [[agentic-ai|orchestrazione agentica]]).
+> **Tecnologie** — i modelli, le architetture e i metodi che alimentano i sistemi di educazione con IA, e il concetto ombrello per la copertura da parte della knowledge base dello strato tecnico. Laddove [[pedagogy|pedagogia]] e [[learning-theories|teorie dell'apprendimento]] riguardano *come avvengono insegnamento e apprendimento*, e [[ai-ed-evaluation|valutazione dell'AIED]] riguarda *se l'IA funziona*, questa pagina ancora il filone *tecnico*: i sistemi di IA ([[llm|grandi modelli linguistici]], [[generative-ai|IA generativa]], [[multimodal|modelli multimodali]], [[educational-robotics|robot]]) e le tecniche usate per costruirli, controllarli e distribuirli ([[prompt-engineering|prompt engineering]], [[rag|retrieval-augmented generation]], [[reinforcement-learning|apprendimento per rinforzo]], [[educational-nlp|NLP educativo]], [[knowledge-graph|grafi di conoscenza]], [[agentic-ai|orchestrazione agentica]]).
 
 ## Domande da considerare
 
@@ -65,16 +65,16 @@ Una tassonomia basata sulle funzioni arriva più lontano nella formazione profes
 Il filone tecnico è inseparabile dagli altri temi della knowledge base:
 
 - **Pedagogia:** le scelte tecniche incarnano assunti pedagogici — un tutor [[intelligent-tutoring|tutor]] costruito sul [[socratic-method|prompting socratico]] ragiona con i discenti, mentre un modello che genera risposte può tendere per default alla fornitura diretta (vedi [[pedagogy|pedagogie e strategie di insegnamento]]).
-- **Valutazione e valutazione dell'AIED:** [[ai-ed-evaluation]] e i [[benchmark|benchmark]] determinano se i sistemi di IA funzionano realmente; la [[assessment|valutazione]] e la [[automated-assessment|valutazione automatizzata]] usano lo stack tecnico per valutare e generare.
-- **Uso responsabile:** le tecniche tecniche sono centrali per la [[reducing-ai-misuse|riduzione dell'uso improprio dell'IA]] — il fondamento della [[rag|RAG]], le [[guardrails|guardrail]], lo [[prompt-engineering]] [[scaffolding]], e la [[human-in-the-loop-ai|supervisione umana]] plasmano se l'IA supporta o mina l'apprendimento ([[cognitive-offloading]], [[hallucination-risk]]).
+- **Valutazione e valutazione dell'AIED:** [[ai-ed-evaluation|valutazione dell'IA in educazione]] e i [[benchmark|benchmark]] determinano se i sistemi di IA funzionano realmente; la [[assessment|valutazione]] e la [[automated-assessment|valutazione automatizzata]] usano lo stack tecnico per valutare e generare.
+- **Uso responsabile:** le tecniche tecniche sono centrali per la [[reducing-ai-misuse|riduzione dell'uso improprio dell'IA]] — il fondamento della [[rag|RAG]], le [[guardrails|guardrail]], lo [[prompt-engineering|prompt engineering]] [[scaffolding]], e la [[human-in-the-loop-ai|supervisione umana]] plasmano se l'IA supporta o mina l'apprendimento ([[cognitive-offloading|offloading cognitivo]], [[hallucination-risk|rischio di allucinazione]]).
 
 **L'attenzione della ricerca si concentra su una fetta ristretta dell'ecosistema di strumenti.** Mappando 85 strumenti di IA contro la letteratura STEM e ingegneristica, [[beyond-chatgpt-stem-ai-tool-mapping-2026|Terkowsky et al. (2026)]] hanno rilevato che solo 36 erano visibili nella ricerca e che l'[[conversational-ai|IA conversazionale]]/gli LLM rappresentavano il 73,7% delle 927 connessioni articolo-strumento, con 23 pubblicazioni in un contesto di laboratorio consolidato.
 
 ## Implicazioni per l'IA in educazione
 
-- **L'alfabetizzazione tecnica supporta l'uso critico:** comprendere i modelli e le tecniche sottostanti aiuta educatori e discenti a usare bene l'IA e a valutarla criticamente (vedi [[ai-literacy]]).
+- **L'alfabetizzazione tecnica supporta l'uso critico:** comprendere i modelli e le tecniche sottostanti aiuta educatori e discenti a usare bene l'IA e a valutarla criticamente (vedi [[ai-literacy|alfabetizzazione sull'IA]]).
 - **Scegliere la tecnologia per intento pedagogico:** il sistema e la tecnica di IA dovrebbero seguire la [[pedagogy|strategia di insegnamento]], non il contrario.
-- **Valutare lo strato tecnico:** la ricerca su [[ai-ed-evaluation]] e i [[benchmark|benchmark]] valuta i sistemi di IA su affidabilità, pedagogia ed [[equity-in-ai-education|equità]], non solo sull'accuratezza principale.
+- **Valutare lo strato tecnico:** la ricerca su [[ai-ed-evaluation|valutazione dell'IA in educazione]] e i [[benchmark|benchmark]] valuta i sistemi di IA su affidabilità, pedagogia ed [[equity-in-ai-education|equità]], non solo sull'accuratezza principale.
 - **Robot e agenti fanno parte dello stack:** i sistemi [[educational-robotics|incarnati]] e [[agentic-ai|agentici]] estendono il repertorio tecnico oltre il testo — e portano le proprie considerazioni di design e sicurezza.
 
 ## Idee sbagliate comuni

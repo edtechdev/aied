@@ -2,14 +2,16 @@
 title: "Hvordan kan jeg reducere AI-snyd i mit kursus?"
 created: "2026-08-25T09:20:00-04:00"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education, top-10-findings-ai-education-instructors]
+connected_videos: [ai-misuse-to-collaboration]
+connected_podcasts: [design-dont-detect]
 weight: 88
 audience: [instructors, assessment designers]
 foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
 assessment: [assessment]
-updated: "2026-11-15T16:01:30-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 type: faq
 translation_of: faqs/reduce-ai-cheating
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:49:27-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
@@ -41,28 +43,27 @@ Svaret, du kan give en kollega: stop med at forsøge at bevise, hvem der skrev a
 
 Syntesen [[academic-integrity|Akademisk integritet]] rapporterer betydelige begrænsninger i AI-tekstdetektion og argumenterer for, at integritet i den generative AI-tidsalder i stigende grad er et spørgsmål om bedømmelsesdesign frem for blot et detektionsspørgsmål. Tag tallene med til mødet, hvor du begrunder det over for en, der allerede har købt en licens.
 
-I et kontrolleret studium af 642 offentliggjorte engelske abstracts markerede to kommercielle detektorer retningslinjekonform let AI-*redigering* i 38-80 % af tilfældene. De markerede uændrede originaler fra 2023-25 i 9-15 %, med ikke-[[stem-education|STEM]]-arbejde langt over STEM ved p<0,001. Efter AI-»humanisering« fangede de samme værktøjer under 4 % af de AI-mærkede omskrivninger ([[karr-ai-detection-humanization-2026]]). Læs de tre tal i rækkefølge. Tilladt brug blev markeret oftere end forbudt brug, og forbudt brug var for det meste usynlig, når nogen først havde kørt den gennem en parafraserer. Det er integritetens catch-22: detektoren straffer ærlig hjælp og muliggør samtidig bevidst omgåelse.
+I et kontrolleret studium af 642 offentliggjorte engelske abstracts markerede to kommercielle detektorer retningslinjekonform let AI-*redigering* i 38-80 % af tilfældene. De markerede uændrede originaler fra 2023-25 i 9-15 %, med ikke-[[stem-education|STEM]]-arbejde langt over STEM ved p<0,001. Efter AI-»humanisering« fangede de samme værktøjer under 4 % af de AI-mærkede omskrivninger ([[karr-ai-detection-humanization-2026|Karr, 2026]]). Læs de tre tal i rækkefølge. Tilladt brug blev markeret oftere end forbudt brug, og forbudt brug var for det meste usynlig, når nogen først havde kørt den gennem en parafraserer. Det er integritetens catch-22: detektoren straffer ærlig hjælp og muliggør samtidig bevidst omgåelse.
 
-Felteviden peger samme vej. I et skjult studium blev 94 % af fuldt AI-genererede afleveringer, der blev injiceret i live-onlineeksamener på tværs af fem psykologimoduler, ikke opdaget, og AI-arbejdet scorede i gennemsnit højere end de rigtige studerende ([[teichmann-detecting-undetectable-misconduct-2026]]). Vanderbilt University deaktiverede sin licenserede detektor, efter at det ikke lykkedes at validere en annonceret falsk-positiv-rate på 1 %, en rate der ville indebære omkring 750 fejlmærkede studerende blandt 75.000 årlige afleveringer.
+Felteviden peger samme vej. I et skjult studium blev 94 % af fuldt AI-genererede afleveringer, der blev injiceret i live-onlineeksamener på tværs af fem psykologimoduler, ikke opdaget, og AI-arbejdet scorede i gennemsnit højere end de rigtige studerende ([[teichmann-detecting-undetectable-misconduct-2026|Teichmann, 2026]]). Vanderbilt University deaktiverede sin licenserede detektor, efter at det ikke lykkedes at validere en annonceret falsk-positiv-rate på 1 %, en rate der ville indebære omkring 750 fejlmærkede studerende blandt 75.000 årlige afleveringer.
 
-Intet af det fastslår, at detektion aldrig virker. Det fastslår den fejlprofil, du må leve med. En markeret studerende er en person med en klageadgang, og resultatet fra de 642 abstracts siger, at markeringen rammer hårdest på studerende, der gjorde det tilladte. Det fulde argument for, hvorfor dette ændrer, hvad en karakter kan understøtte, står i [[redesign-assessment-ai-era]].
+Intet af det fastslår, at detektion aldrig virker. Det fastslår den fejlprofil, du må leve med. En markeret studerende er en person med en klageadgang, og resultatet fra de 642 abstracts siger, at markeringen rammer hårdest på studerende, der gjorde det tilladte. Det fulde argument for, hvorfor dette ændrer, hvad en karakter kan understøtte, står i [[redesign-assessment-ai-era|hvordan redesigner jeg bedømmelsen, så en karakter stadig siger noget forsvarligt om, hvad den studerende ved eller kan?]].
 
 ## Ændr det, opgaven gør let
 
 Et treårigt datalogikursus viser, hvor langt en stilladseret deklareringsarbejdsgang kan flytte adfærd. [[shakil-scaffolding-genai-ethical-essay-2026|Shakil et al. (2026)]] krævede et selvstændigt udkast med en checkliste på fire punkter, et AI-trin til at forfine frem for at omskrive, en deklareringsformular og en struktureret refleksion, hvor et manglende udkast eller en manglende formular gav nul. Tilslutningen steg fra omkring to tredjedele af de studerende under en frivillig politik til 93 % i det stilladserede år; 81 % og 84 % af AI-brugerne rapporterede at afvise eller ændre forslag, bedømmere kodede 77–81 % af besvarelserne for kritisk engagement, og AI-brug forudsagde ikke selvstændigt essaykvalitet, efter at tidligere skrivefærdighed var kontrolleret. Det er en erfaringsrapport fra et enkelt kursus, ikke et kontrolleret forsøg, men den viser integritetsarbejdet flytte sig fra detektion til de betingelser, hvorunder studerende deklarerer og reviderer.
 
-
 Syntesen [[reducing-ai-misuse|At reducere misbrug af AI]] placerer redesign i Tier 1 af en strukturel grund: det virker, uanset om en studerende vælger den rigtige adfærd, fordi det begrænser omgivelserne i stedet for at afhænge af motivation.
 
 Begynd med en etiket. [[ai-assessment-scale-reform|AI Assessment Scale (AIAS)]] giver hver opgave et AI-brugsniveau, fra »ingen AI« over »AI kun til idéudvikling« og »AI-assistance med kildeangivelse« til »fuld AI-brug«, så forventningen er eksplicit og håndhævelig frem for udledt.
 
-Ændr derefter artefakten. Et [[meta-analysis-systematic-review|systematisk review]] af 72 studier om generativ AI i [[cs-education|datalogiundervisning]] vurderer redesign som både gennemførligt og med størst effekt og fremhæver ét greb: tilføj et mundtligt eller på anden måde proces-synligt element til mindst én afgørende bedømmelse per kursus. Det kaldes den enkeltstående mest effektive intervention i gennemgangen. Detektion er det tyndeste område, reviewet dækker, med kun 3 studier, mod at 60-80 % af datalogistuderende rapporterer brug af generativ AI i kursusarbejde, typisk uden udtrykkelig undervisertilladelse, og 70 % af en national underviserstikprøve udtrykkeligt beder om oplæring i AI-resistent bedømmelsesdesign ([[kumar-genai-computing-education-systematic-review-2026]]).
+Ændr derefter artefakten. Et [[meta-analysis-systematic-review|systematisk review]] af 72 studier om generativ AI i [[cs-education|datalogiundervisning]] vurderer redesign som både gennemførligt og med størst effekt og fremhæver ét greb: tilføj et mundtligt eller på anden måde proces-synligt element til mindst én afgørende bedømmelse per kursus. Det kaldes den enkeltstående mest effektive intervention i gennemgangen. Detektion er det tyndeste område, reviewet dækker, med kun 3 studier, mod at 60-80 % af datalogistuderende rapporterer brug af generativ AI i kursusarbejde, typisk uden udtrykkelig undervisertilladelse, og 70 % af en national underviserstikprøve udtrykkeligt beder om oplæring i AI-resistent bedømmelsesdesign ([[kumar-genai-computing-education-systematic-review-2026|Kumar, 2026]]).
 
 Menuen, nogenlunde i rækkefølge efter, hvor godt hver mulighed overlever et stort hold.
 
-Uden støtte, i lokalet, lukket bog: eksamener med opsyn, quizzes, tidsbegrænset skrivning. Vægt disse tungere, end du plejede, fordi hjemmearbejde er den artefakt, AI puster op. [[oral-assessment|Mundtlige eksamener]] og forsvar virker af samme grund, da realtidsdialog er svær at udlicitere ([[fenton-oral-exams-ai-authentic-assessment-2025]]).
+Uden støtte, i lokalet, lukket bog: eksamener med opsyn, quizzes, tidsbegrænset skrivning. Vægt disse tungere, end du plejede, fordi hjemmearbejde er den artefakt, AI puster op. [[oral-assessment|Mundtlige eksamener]] og forsvar virker af samme grund, da realtidsdialog er svær at udlicitere ([[fenton-oral-exams-ai-authentic-assessment-2025|Fenton, 2025]]).
 
-Procesartefakter: udkast, ræsonnementsspor, annoteret »vis din tænkning«, revisionslogge, så *processen* er synlig i stedet for kun produktet ([[authentic-products-authenticated-processes-2026]]). [[authentic-assessment|Autentiske opgaver]] virker sammen med dem: lokale cases, praktikmateriale, den studerendes egne data, alt hvad der er svært at delegere ([[kirsanov-beyond-detection-ai-online-assessments-2026]]).
+Procesartefakter: udkast, ræsonnementsspor, annoteret »vis din tænkning«, revisionslogge, så *processen* er synlig i stedet for kun produktet ([[authentic-products-authenticated-processes-2026|Tsiligkiris, 2026]]). [[authentic-assessment|Autentiske opgaver]] virker sammen med dem: lokale cases, praktikmateriale, den studerendes egne data, alt hvad der er svært at delegere ([[kirsanov-beyond-detection-ai-online-assessments-2026|Kirsanov, 2026]]).
 
 Variation af opgaven per studerende, hvor hver studerende får en overfladisk forskellig, men konstruktækvivalent version, gør kopiering strukturelt ubrugelig. Behandl garantien som betinget af formåen: [[varia-construct-equivalent-assessment-variant-generation-2026|VARIA]] fandt, at frontiermodeller kun nåede 0,81-0,88 på en samlet integritetsscore, mens ikke-frontiermodeller kollapser til 0,50-0,55. Hvis dine varianter ikke er ækvivalente, har du købt beskyttelse mod deling med uretfærdighed mellem studerende som følge.
 
@@ -70,7 +71,7 @@ Variation af opgaven per studerende, hvor hver studerende får en overfladisk fo
 
 Det er den del, undervisere springer over, og det er her, det kausale belæg er stærkest.
 
-I et felt-[[rct|RCT]] hævede en ubeskyttet ChatGPT-lignende tutor præstationen i øvelse med støtte med 48 % og sænkede scoren på eksamen uden støtte med 17 %. En version med guardrails, der gav hints i stedet for svar og var seedet med [[teacher-role|lærer]]skabt probleminformation, eliminerede skaden helt ([[generative-ai-guardrails-harm-learning]]). I større skala fandt et studium af 26.811 studerende, at udlicitering af hjemmearbejde hævede hjemmearbejdsscore med 18 %, mens den sænkede scoren på [[summative-assessment|lukkede bøgers eksamen]] med 20 % inden for seks måneder ([[stromberg-generative-ai-learning-penalty-secondary-2026]]).
+I et felt-[[rct|RCT]] hævede en ubeskyttet ChatGPT-lignende tutor præstationen i øvelse med støtte med 48 % og sænkede scoren på eksamen uden støtte med 17 %. En version med guardrails, der gav hints i stedet for svar og var seedet med [[teacher-role|lærer]]skabt probleminformation, eliminerede skaden helt ([[generative-ai-guardrails-harm-learning|Bastani, 2025]]). I større skala fandt et studium af 26.811 studerende, at udlicitering af hjemmearbejde hævede hjemmearbejdsscore med 18 %, mens den sænkede scoren på [[summative-assessment|lukkede bøgers eksamen]] med 20 % inden for seks måneder ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg, 2026]]).
 
 Bemærk formen på begge resultater. Gevinsten og tabet lander på forskellige mål, og kun ét af dem er det, du certificerer. Et enkelt RCT kan ikke give dig størrelsen af effekten i dit kursus. Det giver dig retningen, og begge studier peger samme vej.
 
@@ -112,9 +113,9 @@ Sekvensen, der bærer disse principper, er kort nok til at trykke på en opgaveb
 
 ## Gør deklarationen specifik og billig at udfylde
 
-Erstat den generiske »jeg brugte AI«-afkrydsning med en [[discipline-specific-aied|domænespecifik]] deklarationsramme, der knytter brug til kognitive stadier, som strukturel planlægning versus indholdsgenerering ([[genai-declaration-frameworks-higher-education]]). Et forsidedokument, der spørger, hvilke stadier, hvilket værktøj, hvilke prompts og hvordan outputtet blev evalueret, gør mere arbejde end et ja eller nej.
+Erstat den generiske »jeg brugte AI«-afkrydsning med en [[discipline-specific-aied|domænespecifik]] deklarationsramme, der knytter brug til kognitive stadier, som strukturel planlægning versus indholdsgenerering ([[genai-declaration-frameworks-higher-education|Micallef and Petrovska, 2026]]). Et forsidedokument, der spørger, hvilke stadier, hvilket værktøj, hvilke prompts og hvordan outputtet blev evalueret, gør mere arbejde end et ja eller nej.
 
-To betingelser gør den ærlig. Deklarationen skal være sikker, fordi straffende eller vage politikker aktivt driver fortielse ([[gonsalves-student-non-compliance-ai-declarations-2025]]), og studerende vejer risikoen ved at fortælle dig noget mod risikoen ved ikke at gøre det ([[chang-should-i-tell-my-teacher-ai-disclosure-2026]]).
+To betingelser gør den ærlig. Deklarationen skal være sikker, fordi straffende eller vage politikker aktivt driver fortielse ([[gonsalves-student-non-compliance-ai-declarations-2025|Gonsalves, 2025]]), og studerende vejer risikoen ved at fortælle dig noget mod risikoen ved ikke at gøre det ([[chang-should-i-tell-my-teacher-ai-disclosure-2026|Chang, 2026]]).
 
 Aritmetikken skal også tale for at fortælle. [[mohamed-temimi-assessment-imperfect-information-disclosure-2026|Mohamed og Temimi]] modellerer dette som et problem med ufuldstændig information frem for moral. Deklaration er kun attraktiv, så længe prisen for ærlighed holdes lav, og da en detektors falske positiver også rammer ærlige studerende, kan stærkere overvågning gøre fortielse relativt mere attraktiv, når øget følsomhed producerer flere nye falske positiver end nye sande positiver. Læs en deklareret brug som kontekst frem for en tilståelse, og design for den studerende, der er mest fristet til at fortie.
 
@@ -122,11 +123,11 @@ Aritmetikken skal også tale for at fortælle. [[mohamed-temimi-assessment-imper
 
 Syntesen om at reducere misbrug af AI placerer [[ai-literacy|AI-kompetence]] og [[prompt-engineering|prompting]]-undervisning i Tier 2, under strukturel forandring.
 
-Det målte eksempel er et [[k-12|K-12]]-modul med scenariebaseret promptøvelse og en [[llm]]-autograder. Det forbedrede den faktiske promptingfærdighed og hævede tilliden til at bruge AI til læring med 10,4 %, hvor 87 % rapporterede, at de havde lært at bruge AI ansvarligt ([[aaai2026-prompting-literacy-k12]]).
+Det målte eksempel er et [[k-12|K-12]]-modul med scenariebaseret promptøvelse og en [[llm]]-autograder. Det forbedrede den faktiske promptingfærdighed og hævede tilliden til at bruge AI til læring med 10,4 %, hvor 87 % rapporterede, at de havde lært at bruge AI ansvarligt ([[aaai2026-prompting-literacy-k12|Xiao, 2026]]).
 
-Hvad studerende faktisk tror, er mindre kynisk, end panikken antyder. Blandt 504 sociologistuderende havde 65 % brugt generativ AI til kursusarbejde, men kun 3 % til at generere opgavetekst og 2 % til at generere et helt udkast. 81 % havde fået en eller anden AI-vejledning, og kun 46 % fandt den meget klar ([[student-genai-use-views-writing]]). Utydelighed, ikke trods, er det praktiske problem, og derfor flytter en klar regel plus en undervist sekvens mere adfærd end en advarsel. [[mulisa-students-genai-integrity-perspectives-2026|Mulisa og Mezgebu (2026)]] beskriver studerende, der spørger, om generativ AI er et værktøj, der letter snyd, eller en partner, der støtter læring, og det spørgsmål er, hvad dine forventninger bør svare på.
+Hvad studerende faktisk tror, er mindre kynisk, end panikken antyder. Blandt 504 sociologistuderende havde 65 % brugt generativ AI til kursusarbejde, men kun 3 % til at generere opgavetekst og 2 % til at generere et helt udkast. 81 % havde fået en eller anden AI-vejledning, og kun 46 % fandt den meget klar ([[student-genai-use-views-writing|Kuznetsov, 2026]]). Utydelighed, ikke trods, er det praktiske problem, og derfor flytter en klar regel plus en undervist sekvens mere adfærd end en advarsel. [[mulisa-students-genai-integrity-perspectives-2026|Mulisa og Mezgebu (2026)]] beskriver studerende, der spørger, om generativ AI er et værktøj, der letter snyd, eller en partner, der støtter læring, og det spørgsmål er, hvad dine forventninger bør svare på.
 
-Den skade, der er værd at undervise eksplicit i, er [[ai-misuse-learning-harm|gabet mellem præstation og læring]]: præstationen stiger nu, læringen falder senere, og [[student-experience|den studerende oplever]] kun det første. [[ai-tools-academic-work-cheating-2026]] og [[student-rationalization-ai-writing]] dækker peer-norm- og rationaliseringssiden, inklusive »alle gør det«-forsvaret, som en klar norm punkterer. For hvor stærkt dette grundlag er, se [[ai-literacy-evidence]] og [[top-10-findings-ai-education-instructors]].
+Den skade, der er værd at undervise eksplicit i, er [[ai-misuse-learning-harm|gabet mellem præstation og læring]]: præstationen stiger nu, læringen falder senere, og [[student-experience|den studerende oplever]] kun det første. [[ai-tools-academic-work-cheating-2026|Padhy (2026)]] og [[student-rationalization-ai-writing|Kim (2026)]] dækker peer-norm- og rationaliseringssiden, inklusive »alle gør det«-forsvaret, som en klar norm punkterer. For hvor stærkt dette grundlag er, se [[ai-literacy-evidence|hvilken evidens findes der for AI-kompetenceindsatser]] og [[top-10-findings-ai-education-instructors|hvilke 10 væsentlige fund fra forskningen i AI i uddannelse bør undervisere kende til?]].
 
 ## Hvad undervisere gør forkert her
 
@@ -144,7 +145,7 @@ En afkrydsning er en deklaration. En afkrydsning registrerer, at en studerende k
 
 ## Hvad du bliver mødt med
 
-**»Jeg har ikke tid til at redesigne et kursus i dette semester.«** Redesign ikke kurset. Redesign én opgave: et trin uden støtte, en rubriklinje med point. Det er en ændring på to timer, og det er den ændring, reviewet af 72 studier fremhæver.
+**»Jeg har ikke tid til at redesigne et kursus i dette semester.«** Redesign ikke kurset. Redesign én opgave: et trin uden støtte, en [[rubrics|rubriklinje]] med point. Det er en ændring på to timer, og det er den ændring, reviewet af 72 studier fremhæver.
 
 **»Mundtlige forsvar er umulige med 300 studerende.«** Så kør ikke 300 af dem. Vægt den lukkede-bogs-komponent, kræv procesartefakter, og tag stikprøver af mundtlige tjek på de afleveringer, der ser inkonsistente ud med tidligere arbejde. 300 studerende behøver ikke 300 samtaler for at ændre kalkulen.
 
@@ -170,4 +171,4 @@ En afkrydsning er en deklaration. En afkrydsning registrerer, at en studerende k
 
 ## Videre herfra
 
-[[redesign-assessment-ai-era]] er bedømmelsesdesignets følgesvend og stedet at begynde, hvis dit spørgsmål er, hvad karakteren er belæg for. [[should-we-use-ai-detectors]] håndterer detektorbeslutningen direkte, [[course-ai-policy]] dækker den ordlyd, studerende faktisk læser, og [[ai-assessment-scale-reform]] leverer etiketskemaet. På undervisningssiden dækker [[ai-literacy-evidence]] og [[ai-misuse-learning-harm]], hvad kompetencearbejdet er værd, og hvorfor skaden opstår.
+[[redesign-assessment-ai-era|Hvordan redesigner jeg bedømmelsen, så en karakter stadig siger noget forsvarligt om, hvad den studerende ved eller kan?]] er bedømmelsesdesignets følgesvend og stedet at begynde, hvis dit spørgsmål er, hvad karakteren er belæg for. [[should-we-use-ai-detectors|Skal vi bruge AI-detektorer?]] håndterer detektorbeslutningen direkte, [[course-ai-policy|hvordan skriver jeg en AI-politik for]] dækker den ordlyd, studerende faktisk læser, og [[ai-assessment-scale-reform|Perkins et al. (2026)]] leverer etiketskemaet. På undervisningssiden dækker [[ai-literacy-evidence|hvilken evidens findes der for AI-kompetenceindsatser]] og [[ai-misuse-learning-harm]], hvad kompetencearbejdet er værd, og hvorfor skaden opstår.

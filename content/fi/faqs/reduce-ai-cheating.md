@@ -2,14 +2,16 @@
 title: "Miten voin vähentää tekoälyhuijaamista kurssillani?"
 created: "2026-08-25T09:20:00-04:00"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education, top-10-findings-ai-education-instructors]
+connected_videos: [ai-misuse-to-collaboration]
+connected_podcasts: [design-dont-detect]
 weight: 88
 audience: [instructors, assessment designers]
 foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
 assessment: [assessment]
-updated: "2026-11-15T16:19:55-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 type: faq
 translation_of: faqs/reduce-ai-cheating
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:49:27-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -41,9 +43,9 @@ Vastaus, jonka voit antaa kollegalle: lopeta todistamasta, kuka työn kirjoitti,
 
 [[academic-integrity|Akateemisen rehellisyyden]] synteesi raportoi merkittäviä rajoituksia tekoälytekstin havaitsemisessa ja väittää, että rehellisyys generatiivisen tekoälyn aikakaudella on yhä enemmän arvioinnin suunnittelun ongelma eikä yksinkertaisesti havaitsemisen ongelma. Kanna luvut mukanasi kokoukseen, jossa perustelet tätä jollekulle, joka on jo ostanut lisenssin.
 
-Kontrolloidussa tutkimuksessa, jossa oli 642 julkaistua englanninkielistä tiivistelmää, kaksi kaupallista ilmaisinta merkitsi ohjeiden mukaisen kevyen tekoälymuokkauksen 38 %:sta 80 %:iin tapauksista. Muokkaamattomia vuosien 2023-25 alkuperäistekstejä ne merkitsivät 9 %:sta 15 %:iin, ja muut kuin [[stem-education|STEM]]-alat olivat selvästi STEM-alojen yläpuolella, p<0,001. Kun tekoäly ”inhimillistettiin”, samat työkalut havaitsivat alle 4 % tekoälyllä merkityistä uudelleenkirjoituksista ([[karr-ai-detection-humanization-2026]]). Lue nuo kolme järjestyksessä. Sallittu käyttö merkittiin useammin kuin kielletty käyttö, ja kielletty käyttö oli pääosin näkymätöntä, kun joku oli ajanut sen parafraasityökalun läpi. Tämä on rehellisyyden Catch-22: ilmaisin rankaisee rehellistä apua ja mahdollistaa tahallisen kiertämisen.
+Kontrolloidussa tutkimuksessa, jossa oli 642 julkaistua englanninkielistä tiivistelmää, kaksi kaupallista ilmaisinta merkitsi ohjeiden mukaisen kevyen tekoälymuokkauksen 38 %:sta 80 %:iin tapauksista. Muokkaamattomia vuosien 2023-25 alkuperäistekstejä ne merkitsivät 9 %:sta 15 %:iin, ja muut kuin [[stem-education|STEM]]-alat olivat selvästi STEM-alojen yläpuolella, p<0,001. Kun tekoäly ”inhimillistettiin”, samat työkalut havaitsivat alle 4 % tekoälyllä merkityistä uudelleenkirjoituksista ([[karr-ai-detection-humanization-2026|Karr, 2026]]). Lue nuo kolme järjestyksessä. Sallittu käyttö merkittiin useammin kuin kielletty käyttö, ja kielletty käyttö oli pääosin näkymätöntä, kun joku oli ajanut sen parafraasityökalun läpi. Tämä on rehellisyyden Catch-22: ilmaisin rankaisee rehellistä apua ja mahdollistaa tahallisen kiertämisen.
 
-Kenttänäyttö kulkee samaan suuntaan. Peitetyssä tutkimuksessa 94 % täysin tekoälyn tuottamista palautuksista, jotka vietiin eläviin verkkotentteihin viidellä psykologian moduulilla, jäi havaitsematta, ja tekoälytyö sai keskimäärin paremmat pisteet kuin oikeat opiskelijat ([[teichmann-detecting-undetectable-misconduct-2026]]). Vanderbiltin yliopisto poisti käytöstä lisensoidun ilmaisimensa, kun se ei onnistunut vahvistamaan mainostettua 1 %:n väärän positiivisen osuutta, joka tarkoittaisi karkeasti 750 väärin merkittyä opiskelijaa 75 000 vuosittaisen palautuksen joukossa.
+Kenttänäyttö kulkee samaan suuntaan. Peitetyssä tutkimuksessa 94 % täysin tekoälyn tuottamista palautuksista, jotka vietiin eläviin verkkotentteihin viidellä psykologian moduulilla, jäi havaitsematta, ja tekoälytyö sai keskimäärin paremmat pisteet kuin oikeat opiskelijat ([[teichmann-detecting-undetectable-misconduct-2026|Teichmann, 2026]]). Vanderbiltin yliopisto poisti käytöstä lisensoidun ilmaisimensa, kun se ei onnistunut vahvistamaan mainostettua 1 %:n väärän positiivisen osuutta, joka tarkoittaisi karkeasti 750 väärin merkittyä opiskelijaa 75 000 vuosittaisen palautuksen joukossa.
 
 Mikään tästä ei osoita, ettei havaitseminen koskaan toimi. Se osoittaa virheprofiilin, jonka kanssa sinun on elettävä. Merkitty opiskelija on ihminen, jolla on valitusoikeus, ja 642 tiivistelmän tulos kertoo, että merkintä osuu kovimmin niihin opiskelijoihin, jotka tekivät sallitun asian. Täysi perustelu sille, miksi tämä muuttaa sitä, mitä arvosana voi tukea, on sivulla [[redesign-assessment-ai-era|Arvioinnin uudelleensuunnittelu tekoälyn aikakaudella]].
 
@@ -57,12 +59,11 @@ Muuta sitten artefaktia. 72 tutkimuksen [[meta-analysis-systematic-review|system
 
 Kolmevuotinen tietojenkäsittelyn kurssi näyttää, miten pitkälle tuettu ilmoitusmenettely voi siirtää käyttäytymistä. [[shakil-scaffolding-genai-ethical-essay-2026|Shakil ym. (2026)]] vaativat itsenäisen luonnoksen ja nelikohtaisen tarkistuslistan, tekoälyllä tehdyn ”hio, älä kirjoita uudelleen” -vaiheen, ilmoituslomakkeen ja jäsennellyn pohdinnan, ja puuttuva luonnos tai lomake tuotti nollan. Käyttöönotto nousi noin kahdesta kolmasosasta opiskelijoista vapaaehtoisen käytännön aikana 93 %:iin tuetulla vuodella; 81 % ja 84 % tekoälyn käyttäjistä raportoi hylänneensä tai muokanneensa ehdotuksia, arvioijat koodasivat 77-81 % palautuksista kriittisen sitoutumisen merkiksi, eikä tekoälyn käyttö ennustanut esseelaatua itsenäisesti, kun aiempi kirjoitustaito oli kontrolloitu. Kyse on yhden kurssin kokemusraportista, ei kontrolloidusta kokeesta, mutta se näyttää rehellisyystyön siirtyvän tunnistuksesta niihin olosuhteisiin, joissa opiskelijat ilmoittavat ja muokkaavat.
 
-
 Valikko, suurin piirtein siinä järjestyksessä, miten hyvin kukin vaihtoehto kestää suuren ryhmän.
 
-Ilman tukea, luokassa, kirjat kiinni: valvotut kokeet, pikatestit, aikarajoitettu kirjoittaminen. Painota näitä enemmän kuin ennen, koska kotitehtävät ovat se artefakti, jota tekoäly paisuttaa. [[oral-assessment|Suulliset kuulustelut]] ja puolustukset toimivat samasta syystä, koska reaaliaikaista vuoropuhelua on vaikea ulkoistaa ([[fenton-oral-exams-ai-authentic-assessment-2025]]).
+Ilman tukea, luokassa, kirjat kiinni: valvotut kokeet, pikatestit, aikarajoitettu kirjoittaminen. Painota näitä enemmän kuin ennen, koska kotitehtävät ovat se artefakti, jota tekoäly paisuttaa. [[oral-assessment|Suulliset kuulustelut]] ja puolustukset toimivat samasta syystä, koska reaaliaikaista vuoropuhelua on vaikea ulkoistaa ([[fenton-oral-exams-ai-authentic-assessment-2025|Fenton, 2025]]).
 
-Prosessiartefaktit: luonnokset, päättelyjäljet, merkityt ”näytä ajattelusi” -kohdat, muutoslokit, jotta *prosessi* tulee näkyviin eikä vain tuote ([[authentic-products-authenticated-processes-2026]]). [[authentic-assessment|Autenttiset tehtävät]] toimivat niiden rinnalla: paikalliset tapaukset, harjoittelumateriaali, opiskelijan oma data, mikä tahansa vaikeasti delegoitava ([[kirsanov-beyond-detection-ai-online-assessments-2026]]).
+Prosessiartefaktit: luonnokset, päättelyjäljet, merkityt ”näytä ajattelusi” -kohdat, muutoslokit, jotta *prosessi* tulee näkyviin eikä vain tuote ([[authentic-products-authenticated-processes-2026|Tsiligkiris, 2026]]). [[authentic-assessment|Autenttiset tehtävät]] toimivat niiden rinnalla: paikalliset tapaukset, harjoittelumateriaali, opiskelijan oma data, mikä tahansa vaikeasti delegoitava ([[kirsanov-beyond-detection-ai-online-assessments-2026|Kirsanov, 2026]]).
 
 Opiskelijakohtainen tehtävävariaatio, jossa jokainen saa pinnaltaan erilaisen mutta rakenteeltaan vastaavan version, tekee kopioinnista rakenteellisesti hyödytöntä. Kohtele takeita kyvykkyysehdollisena: [[varia-construct-equivalent-assessment-variant-generation-2026|VARIA]] havaitsi, että huippuluokan generaattorit ylsivät yhteisellä rehellisyyspisteellä vain 0,81:stä 0,88:aan, kun taas muut mallit putosivat 0,50:stä 0,55:een. Jos varianttisi eivät ole vastaavia, olet ostanut suojan jakamista vastaan opiskelijoiden välisen epäreiluuden hinnalla.
 
@@ -70,7 +71,7 @@ Opiskelijakohtainen tehtävävariaatio, jossa jokainen saa pinnaltaan erilaisen 
 
 Tämän osan opettajat ohittavat, ja juuri tässä kausaalinäyttö on vahvinta.
 
-Kenttäkokeessa ([[rct|satunnaistettu kontrolloitu koe]]) suojaamaton ChatGPT-tyylinen tuutori nosti tuetun harjoittelun suoriutumista 48 % ja laski ilman tukea tehdyn kokeen pisteitä 17 %. Suojakaiteilla varustettu versio, joka antaa vihjeitä vastaamisen sijaan ja johon on syötetty [[teacher-role|opettajan]] laatimaa tehtävätietoa, poisti haitan kokonaan ([[generative-ai-guardrails-harm-learning]]). Suuremmassa mittakaavassa 26 811 opiskelijan tutkimus havaitsi, että kotitehtävien ulkoistaminen nosti kotitehtäväpisteitä 18 % ja laski [[summative-assessment|kirjat kiinni -kokeen]] pisteitä 20 % kuuden kuukauden kuluessa ([[stromberg-generative-ai-learning-penalty-secondary-2026]]).
+Kenttäkokeessa ([[rct|satunnaistettu kontrolloitu koe]]) suojaamaton ChatGPT-tyylinen tuutori nosti tuetun harjoittelun suoriutumista 48 % ja laski ilman tukea tehdyn kokeen pisteitä 17 %. Suojakaiteilla varustettu versio, joka antaa vihjeitä vastaamisen sijaan ja johon on syötetty [[teacher-role|opettajan]] laatimaa tehtävätietoa, poisti haitan kokonaan ([[generative-ai-guardrails-harm-learning|Bastani, 2025]]). Suuremmassa mittakaavassa 26 811 opiskelijan tutkimus havaitsi, että kotitehtävien ulkoistaminen nosti kotitehtäväpisteitä 18 % ja laski [[summative-assessment|kirjat kiinni -kokeen]] pisteitä 20 % kuuden kuukauden kuluessa ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg, 2026]]).
 
 Huomaa molempien tulosten muoto. Hyöty ja menetys osuvat eri mittareihin, ja vain toinen niistä on se, jonka sinä vahvistat. Yksi koe ei anna sinulle vaikutuksen kokoa omalla kurssillasi. Se antaa suunnan, ja molemmat tutkimukset osoittavat samaan suuntaan.
 
@@ -112,9 +113,9 @@ Jakso, joka kantaa nämä periaatteet, on niin lyhyt, että sen voi painaa teht�
 
 ## Tee ilmoituksesta täsmällinen ja halpa täyttää
 
-Korvaa yleinen ”käytin tekoälyä” -valintaruutu [[discipline-specific-aied|alakohtaisella]] ilmoituskehyksellä, joka kartoittaa käytön kognitiivisiin vaiheisiin, esimerkiksi rakenteellinen suunnittelu vastaan sisällön tuottaminen ([[genai-declaration-frameworks-higher-education]]). Kansilehti, joka kysyy mitkä vaiheet, mikä työkalu, mitkä kehotteet ja miten tuotos arvioitiin, tekee enemmän työtä kuin kyllä tai ei.
+Korvaa yleinen ”käytin tekoälyä” -valintaruutu [[discipline-specific-aied|alakohtaisella]] ilmoituskehyksellä, joka kartoittaa käytön kognitiivisiin vaiheisiin, esimerkiksi rakenteellinen suunnittelu vastaan sisällön tuottaminen ([[genai-declaration-frameworks-higher-education|Micallef and Petrovska, 2026]]). Kansilehti, joka kysyy mitkä vaiheet, mikä työkalu, mitkä kehotteet ja miten tuotos arvioitiin, tekee enemmän työtä kuin kyllä tai ei.
 
-Kaksi ehtoa tekee siitä rehellisen. Ilmoittamisen on oltava turvallista, koska rankaisevat tai epämääräiset käytännöt ajavat aktiivisesti salailuun ([[gonsalves-student-non-compliance-ai-declarations-2025]]), ja opiskelijat punnitsevat kertomisen riskiä kertomatta jättämisen riskiä vastaan ([[chang-should-i-tell-my-teacher-ai-disclosure-2026]]).
+Kaksi ehtoa tekee siitä rehellisen. Ilmoittamisen on oltava turvallista, koska rankaisevat tai epämääräiset käytännöt ajavat aktiivisesti salailuun ([[gonsalves-student-non-compliance-ai-declarations-2025|Gonsalves, 2025]]), ja opiskelijat punnitsevat kertomisen riskiä kertomatta jättämisen riskiä vastaan ([[chang-should-i-tell-my-teacher-ai-disclosure-2026|Chang, 2026]]).
 
 Myös laskutoimituksen on suosittava kertomista. [[mohamed-temimi-assessment-imperfect-information-disclosure-2026|Mohamed ja Temimi]] mallintavat tämän epätäydellisen tiedon ongelmaksi eikä moraalikysymykseksi. Ilmoittaminen on houkuttelevaa vain niin kauan kuin rehellisyyden hinta pysyy alhaisena, ja koska ilmaisimen väärät positiiviset osuvat myös rehellisiin opiskelijoihin, voimakkaampi valvonta voi tehdä salailusta suhteellisesti houkuttelevampaa aina, kun lisäherkkyys tuottaa enemmän uusia vääriä positiivisia kuin uusia oikeita positiivisia. Lue ilmoitettu käyttö asiayhteytenä eikä tunnustuksena ja suunnittele sen opiskelijan varalle, jota salailu houkuttaa eniten.
 
@@ -122,9 +123,9 @@ Myös laskutoimituksen on suosittava kertomista. [[mohamed-temimi-assessment-imp
 
 Tekoälyn väärinkäytön vähentämistä käsittelevä synteesi sijoittaa [[ai-literacy|tekoälylukutaidon]] ja [[prompt-engineering|kehotteiden kirjoittamisen]] opetuksen tasolle 2, rakenteellisen muutoksen alapuolelle.
 
-Mitattu esimerkki on [[k-12|perusopetuksen]] moduuli, jossa käytettiin skenaariopohjaista kehoteharjoittelua ja [[llm|LLM]]-pohjaista automaattista arvioijaa. Se paransi todellista kehottamistaitoa ja nosti luottamusta tekoälyn käyttöön oppimisessa 10,4 %, ja 87 % raportoi oppineensa käyttämään tekoälyä vastuullisesti ([[aaai2026-prompting-literacy-k12]]).
+Mitattu esimerkki on [[k-12|perusopetuksen]] moduuli, jossa käytettiin skenaariopohjaista kehoteharjoittelua ja [[llm|LLM]]-pohjaista automaattista arvioijaa. Se paransi todellista kehottamistaitoa ja nosti luottamusta tekoälyn käyttöön oppimisessa 10,4 %, ja 87 % raportoi oppineensa käyttämään tekoälyä vastuullisesti ([[aaai2026-prompting-literacy-k12|Xiao, 2026]]).
 
-Kun 504 sosiologian opiskelijasta 65 % oli käyttänyt generatiivista tekoälyä kurssitöissään, vain 3 % oli käyttänyt sitä tehtävätekstin tuottamiseen ja 2 % kokonaisen luonnoksen tuottamiseen. 81 % oli saanut jonkinlaista ohjausta tekoälystä ja vain 46 % piti sitä hyvin selvänä ([[student-genai-use-views-writing]]). Käytännön ongelma on epämääräisyys, ei uhma, minkä vuoksi selkeä sääntö ja opetettu jakso muuttavat käyttäytymistä enemmän kuin varoitus. [[mulisa-students-genai-integrity-perspectives-2026|Mulisa ja Mezgebu (2026)]] kuvaavat opiskelijoita, jotka kysyvät, onko generatiivinen tekoäly väline, joka helpottaa huijaamista, vai kumppani, joka tukee oppimista, ja juuri siihen kysymykseen odotustesi pitäisi vastata.
+Kun 504 sosiologian opiskelijasta 65 % oli käyttänyt generatiivista tekoälyä kurssitöissään, vain 3 % oli käyttänyt sitä tehtävätekstin tuottamiseen ja 2 % kokonaisen luonnoksen tuottamiseen. 81 % oli saanut jonkinlaista ohjausta tekoälystä ja vain 46 % piti sitä hyvin selvänä ([[student-genai-use-views-writing|Kuznetsov, 2026]]). Käytännön ongelma on epämääräisyys, ei uhma, minkä vuoksi selkeä sääntö ja opetettu jakso muuttavat käyttäytymistä enemmän kuin varoitus. [[mulisa-students-genai-integrity-perspectives-2026|Mulisa ja Mezgebu (2026)]] kuvaavat opiskelijoita, jotka kysyvät, onko generatiivinen tekoäly väline, joka helpottaa huijaamista, vai kumppani, joka tukee oppimista, ja juuri siihen kysymykseen odotustesi pitäisi vastata.
 
 Haita, joka kannattaa opettaa nimenomaisesti, on [[ai-misuse-learning-harm|suoriutumisen ja oppimisen kuilu]]: suoriutuminen nousee nyt, oppiminen laskee myöhemmin, ja [[student-experience|opiskelija kokee]] vain ensimmäisen. [[ai-tools-academic-work-cheating-2026|Tekoälytyökalut akateemisessa työssä]] ja [[student-rationalization-ai-writing|opiskelijoiden rationalisointi tekoälykirjoittamiseen]] käsittelevät vertaisnormien ja rationalisoinnin puolta, mukaan lukien ”kaikkihan tekee tätä” -puolustus, jonka selkeä normi tyhjentää. Siitä, miten vahva tämä perusta on, katso [[ai-literacy-evidence|tekoälylukutaidon näyttö]] ja [[top-10-findings-ai-education-instructors|kymmenen keskeistä löydöstä opettajille]].
 
@@ -144,7 +145,7 @@ Valintaruutu on ilmoitus. Valintaruutu kirjaa, että opiskelija klikkasi. Vaihei
 
 ## Mitä sinulle esitetään vastaan
 
-**”Minulla ei ole aikaa suunnitella kurssia uudelleen tällä lukukaudella.”** Älä suunnittele kurssia uudelleen. Suunnittele yksi tehtävä uudelleen: yksi vaihe ilman tukea, yksi arviointimatriisin rivi pisteineen. Se on kahden tunnin muutos, ja se on muutos, jonka 72 tutkimuksen katsaus nostaa esiin.
+**”Minulla ei ole aikaa suunnitella kurssia uudelleen tällä lukukaudella.”** Älä suunnittele kurssia uudelleen. Suunnittele yksi tehtävä uudelleen: yksi vaihe ilman tukea, yksi [[rubrics|arviointimatriisin]] rivi pisteineen. Se on kahden tunnin muutos, ja se on muutos, jonka 72 tutkimuksen katsaus nostaa esiin.
 
 **”Suulliset puolustukset ovat mahdottomia 300 opiskelijalla.”** Silloin älä pidä niitä 300:lle. Painota kirjat kiinni -osuutta, vaadi prosessiartefakteja ja ota suullisia tarkistuksia otoksena niistä palautuksista, jotka näyttävät olevan ristiriidassa aiempien töiden kanssa. Kolmensadan opiskelijan ei tarvitse käydä 300 keskustelua, jotta laskelma muuttuu.
 

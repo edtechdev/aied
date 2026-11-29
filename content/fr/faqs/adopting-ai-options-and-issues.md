@@ -47,7 +47,7 @@ Un enseignant ou un étudiant prend une décision sur les données avant une dé
 
 Sachez ce que l'outil fait bien. Le texte généré est le plus fort en rédaction, restructuration et résumé, et le plus faible en arithmétique, en citations et en tout ce qui exige des faits à jour. Sachez aussi ce qu'il vous coûte. Un palier gratuit est gratuit parce que l'usage est le produit ou parce que le palier changera, et l'un comme l'autre est une raison de garder une sortie en tête.
 
-Deux questions demeurent. Qui d'autre est concerné, puisqu'un outil qui refaçonne un cours est une décision pour les étudiants qui le suivent. Et si son usage est autorisé : lisez la politique une fois s'il en existe une, et s'il n'y en a pas, les éléments sur [[shadow-ai]] suggèrent que vous faites déjà de la politique par défaut.
+Deux questions demeurent. Qui d'autre est concerné, puisqu'un outil qui refaçonne un cours est une décision pour les étudiants qui le suivent. Et si son usage est autorisé : lisez la politique une fois s'il en existe une, et s'il n'y en a pas, les éléments sur [[shadow-ai|IA fantôme]] suggèrent que vous faites déjà de la politique par défaut.
 
 L'heuristique brutale : utilisez l'outil autorisé quand il est à portée, et quand il ne l'est pas, notez ce que vous avez fait et pourquoi. C'est cette trace qui vous protège si le jugement est contesté plus tard.
 
@@ -63,7 +63,7 @@ Une plateforme que vous hébergez garde les données plus près. [Amplify GenAI]
 
 Une passerelle au-dessus de fournisseurs mixtes place une seule porte d'entrée devant plusieurs d'entre eux. Elle porte les quotas, le SSO, la journalisation et le routage régional ; Fontys en a exploité une pour 300 utilisateurs sous un plafond mensuel de \$500 qui n'a jamais été franchi, et [MindRouter](/aied/resources/mindrouter/) ajoute un ordonnancement pondéré par les rôles et une mesure de l'énergie.
 
-Votre propre inférence est la forme la plus coûteuse et la plus indépendante. Les deux services de Purdue ont atteint plus de 1000 utilisateurs sur 10+ modèles [[open-source]] pour environ \$100,000 de matériel, avant le personnel. Elle répond à un régulateur sans demander la permission à un fournisseur.
+Votre propre inférence est la forme la plus coûteuse et la plus indépendante. Les deux services de Purdue ont atteint plus de 1000 utilisateurs sur 10+ modèles [[open-source|open source]] pour environ \$100,000 de matériel, avant le personnel. Elle répond à un régulateur sans demander la permission à un fournisseur.
 
 La dernière forme est l'IA à l'intérieur d'outils que vous exploitez déjà : un type de question Moodle, le partenaire IA d'une plateforme de discussion, un outil de retour sur dissertation. Un faible effort et un changement cours par cours, avec peu d'apprentissage au centre.
 

@@ -40,7 +40,7 @@ connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teac
 
 ## Introdução
 
-Aprender ensinando é o achado, geralmente atribuído ao efeito do protegido, de que preparar-se para ensinar — e de fato explicar a outra pessoa ou a um agente ensinável — produz processamento mais profundo do que estudar sozinho. As demandas do ensino forçam quem aprende a organizar o conhecimento, antecipar [[misconceptions|equívocos]] e gerar explicações, o que revela lacunas na própria compreensão e fortalece a [[metacognition|metacognição]]. A IA entra na ideia pelas duas direções: sistemas de [[intelligent-tutoring|tutoria]] e agentes ensináveis podem fazer o papel do estudante, enquanto uma literatura crescente pergunta o que acontece com a aprendizagem quando a máquina, e não quem aprende, fornece a explicação ([[generative-ai]], [[cs-education]]).
+Aprender ensinando é o achado, geralmente atribuído ao efeito do protegido, de que preparar-se para ensinar — e de fato explicar a outra pessoa ou a um agente ensinável — produz processamento mais profundo do que estudar sozinho. As demandas do ensino forçam quem aprende a organizar o conhecimento, antecipar [[misconceptions|equívocos]] e gerar explicações, o que revela lacunas na própria compreensão e fortalece a [[metacognition|metacognição]]. A IA entra na ideia pelas duas direções: sistemas de [[intelligent-tutoring|tutoria]] e agentes ensináveis podem fazer o papel do estudante, enquanto uma literatura crescente pergunta o que acontece com a aprendizagem quando a máquina, e não quem aprende, fornece a explicação ([[generative-ai|IA generativa]], [[cs-education|ensino de ciência da computação]]).
 
 ## O efeito do protegido
 
@@ -106,7 +106,7 @@ A [[research-methods-aied|pesquisa]] acima converge em alguns padrões reutiliz�
 
 ### Dicas para desenvolvedores
 
-- **Prefira restrições duras à persona isoladamente.** Fazer prompting por \"incerteza\" ou por \"uma persona de estudante\" é pouco confiável; force explicitamente erros e um ciclo de esclarecimento. (Veja [[prompting-teachability-novice-personas-lbt-2026]].)
+- **Prefira restrições duras à persona isoladamente.** Fazer prompting por \"incerteza\" ou por \"uma persona de estudante\" é pouco confiável; force explicitamente erros e um ciclo de esclarecimento. (Veja [[prompting-teachability-novice-personas-lbt-2026|Miller and Bosch (2026)]].)
 - **Construa um critério de conclusão.** Defina *quando o estudante explicou o bastante* (o Explique usou uma função de ferramenta de LLM atrelada aos objetivos de aprendizagem do conceito) para que a interação termine na compreensão, e não em um limite de tempo ou em uma contagem fixa de turnos.
 - **Registre e codifique o diálogo.** O Explique usou detecção de palavras por minuto mais codificação semântica por LLM para classificar as interações como Detalhada / Mínima / Uso de Conteúdo Externo — esse sinal é como você detecta o contorno e o declínio do engajamento antes que se tornem um problema.
 - **Dê aos instrutores um painel.** As taxas de conclusão e os padrões [[qualitative-research|qualitativos]] nas interações de ensino permitem que um humano intervenha quando o esforço cai (os instrutores do Explique monitoravam exatamente isso).

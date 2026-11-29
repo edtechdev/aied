@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [research-methods-aied, ai-ed-evaluation, educational-measurement, generative-ai, higher-ed, ai-education, student-support-and-success]
-connected_articles: [roy-aila-lesson-planning-teacher-choices-2026, generative-ai-education-productivity-gaps, genai-can-harm-teaching-rct-2026, access-not-enough-ai-tutoring-2026, ai-tutoring-micro-rct-gcse-science-2026, studentbench-ai-human-tutoring-gre-2026, liu-course-integrated-ai-tutoring-rct-2026, barcaui-chatgpt-cognitive-crutch-knowledge-retention-2025]
+connected_articles: [roy-aila-lesson-planning-teacher-choices-2026, generative-ai-education-productivity-gaps, genai-can-harm-teaching-rct-2026, access-not-enough-ai-tutoring-2026, ai-tutoring-micro-rct-gcse-science-2026, studentbench-ai-human-tutoring-gre-2026, liu-course-integrated-ai-tutoring-rct-2026, barcaui-chatgpt-cognitive-crutch-knowledge-retention-2025, polanco-dewitte-curriculum-tailoring-premium-2025]
 ---
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
@@ -64,7 +64,7 @@ connected_articles: [roy-aila-lesson-planning-teacher-choices-2026, generative-a
 - **نقاط القوة:** أقوى استدلال سببي؛ قياس نظيف للناتج؛ يدعم تقدير حجم الأثر؛ يوازن المُشوِّشات بالعشوائية.
 - **الحدود:** مكلف وبطيء؛ والإعدادات الاصطناعية قد تُخفض الصدق البيئي؛ وأدوات الذكاء الاصطناعي تتغيّر أسرع مما تستطيع التجارب أن تُجرى؛ والعيّنات الصغيرة غالبًا ضعيفة القدرة على كشاف الآثار المعنوية؛ والقيود الأخلاقية على حجب ذكاء اصطناعي قد يكون مفيدًا عن مجموعة ضابطة. واثنان من تلك الحدود يغيّران شكلهما عندما يكون الإسناد عنقوديًا: فتصبح العيّنة الفعّالة عدد *العنقودات* لا عدد الطلاب، فيمكن أن تكون التجربة كبيرةً بعدد الرؤوس ورقيقةً بذلك المقياس — فـ2,379 طالبًا عند Liu et al. تستند إلى 34 عنقودًا على مستوى المعلّم — وعندما يكون قبول الاستخدام طوعيًا ومنخفضًا، يجيب تقدير النية-إلى-المعاملة عن سؤال هل غيّر عرض الأداة النواتج، لا هل غيّر استخدامها ذلك.
 
-وللمعالجة الأكمل للتصميم التجريبي في الذكاء الاصطناعي في التعليم — بما في ذلك متى تكون التجربة العشوائية المضبوطة مناسبةً مقابل شبه التجريبية أو المسحية أو الحاسوبية — انظر [[research-methods-aied]].
+وللمعالجة الأكمل للتصميم التجريبي في الذكاء الاصطناعي في التعليم — بما في ذلك متى تكون التجربة العشوائية المضبوطة مناسبةً مقابل شبه التجريبية أو المسحية أو الحاسوبية — انظر [[research-methods-aied|مناهج البحث في AIED]].
 
 ## المفاهيم الخاطئة الشائعة
 

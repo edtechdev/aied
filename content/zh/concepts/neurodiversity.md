@@ -44,7 +44,7 @@ connected_articles: [adhd-video-segmentation-computing-education, ai-learning-to
 
 ## 引言
 
-神经多样性范式把[[special-education]]与[[accessibility]]工作的目标从"修复学习者"转向"改造环境"。它与[[universal-design-for-learning]]和[[inclusive-learning]]重叠，但更强调肯定身份与基于优势的设计，而非作为补偿的 accommodations。
+神经多样性范式把[[special-education|特殊教育]]与[[accessibility|可及性]]工作的目标从"修复学习者"转向"改造环境"。它与[[universal-design-for-learning|通用学习设计]]和[[inclusive-learning|包容性学习]]重叠，但更强调肯定身份与基于优势的设计，而非作为补偿的 accommodations。
 
 在AI时代，这一框架变成一项设计检验而非口号。[[generative-ai|生成式AI]]为神经多样性学习者提供了真实的希望 —— 替代性的投入、表征与表达方式、对执行功能的支持、以及减少额外负荷 —— 也带来真实的风险，因为假定一种主导沟通风格、把支持门控于正式诊断之后、或鼓励依赖的工具，可能恰好使它们声称服务的那些学习者处于不利。本页逐类映射证据实际显示了什么，以及证据在哪里中断。
 
@@ -55,7 +55,7 @@ connected_articles: [adhd-video-segmentation-computing-education, ai-learning-to
 [[assistive-tech-neurodivergent-higher-ed-review-2026|一篇PRISMA-ScR范围综述（Rempel等人，2026）]]检索了五个数据库与十年文献（2015–2025），从766条记录筛出40项关于[[higher-ed|高等教育]]中神经多样性学生数字辅助技术的实证研究。该领域已围绕[[generative-ai|生成式AI]]重组 —— 40项研究中有15项 —— 沉浸式格式以11项居次。其核心批判是一项设计批判：围绕正式诊断组织的个体 accommodations 与神经类型专属工具，无法应对横跨神经类型的功能差异，因此它转而推荐通用设计与参与式开发。它还指出，最具沉浸感的工具最不可规模化。
 - **小学课堂呈现同样的集中。** 一项针对神经包容小学课堂教育技术的范围综述（筛选 3,340 条记录，纳入 93 项研究）发现，证据集中在自闭症学习者与个体化的学业和认知支持上，而社交、沟通与同伴互动结果被忽视，教育价值主要由研究者而非课堂使用者来验证（[[gibson-neuro-inclusive-edtech-scoping-2026|Gibson、Tervola 与 Goodacre（2026）]]）。
 
-[[dabaghi-ai-dyslexia-education-review-2026|对AI用于阅读障碍的跨学科综述（Dabaghi、D'Urso与Sciarrone，2026）]]涵盖2018–2024年的72项研究，发现AI被用于检测、辅助支持与[[personalized-learning|个性化]]，这些脉络平行演进而非走向整合，且该领域更多由技术机会而非整合的教育理论驱动。其检测研究（[[sensor-and-gaze-analytics|EEG]]、眼动追踪、[[machine-learning]]模型）对早期干预显示出诊断前景，但常需要专门设备与受控条件，这限制了在普通课堂中的使用。这是整条脉络持续未通过的那个实践检验：支持必须嵌入学生实际在修的课程。
+[[dabaghi-ai-dyslexia-education-review-2026|对AI用于阅读障碍的跨学科综述（Dabaghi、D'Urso与Sciarrone，2026）]]涵盖2018–2024年的72项研究，发现AI被用于检测、辅助支持与[[personalized-learning|个性化]]，这些脉络平行演进而非走向整合，且该领域更多由技术机会而非整合的教育理论驱动。其检测研究（[[sensor-and-gaze-analytics|EEG]]、眼动追踪、[[machine-learning|机器学习]]模型）对早期干预显示出诊断前景，但常需要专门设备与受控条件，这限制了在普通课堂中的使用。这是整条脉络持续未通过的那个实践检验：支持必须嵌入学生实际在修的课程。
 
 ## 课堂中的自闭症与ADHD
 
@@ -78,7 +78,7 @@ connected_articles: [adhd-video-segmentation-computing-education, ai-learning-to
 - **按诊断开门的支持排除了它未点名的学习者。** [[meta-analysis-systematic-review|范围综述]]的批判直接适用于AI功能的部署方式：如果一个功能由 accommodations 信函解锁，有功能差异但无诊断的学习者永远见不到它。
 - **检测驱动的流程会阻碍合法的 accommodations 使用。** 当某项语言技术充当神经多样性学习者有效的 accommodation 时，一刀切的禁令或阻碍其合法使用的检测驱动流程会引发平等议题：[[ai-detection|检测]]文献所记录的这起被撤销的不端行为案件涉及一名自闭症谱系支持项目中的学生（[[angelier-ai-detection-pitfalls-inclusive-assessment-2026|Angelier（2026）]]）。
 - **工具可以在认识论上排除人，而不只是做得差。** [[genai-minoritized-knowledges-disability|Tali-Otmani（2026）]]论证，以英语为中心、西方中心的训练数据使非霸权式的认识方式边缘化，并把残障学习者的处境置于该批判的中心 —— 这是对"包容性"AI仍可能编码"谁的知识算数"的警告。
-- **行为信号被不认识学习者的系统读取。** 在[[learning-analytics]]与[[student-modeling]]中对[[student-engagement|投入]]、挣扎或注意力的解读，假定了一种规范的反应模式；关于该假定的公平证据见[[differential-effects-across-learner-groups|不同学习者群体间的差异效应]]。
+- **行为信号被不认识学习者的系统读取。** 在[[learning-analytics|学习分析]]与[[student-modeling|学习者建模与自适应教学]]中对[[student-engagement|投入]]、挣扎或注意力的解读，假定了一种规范的反应模式；关于该假定的公平证据见[[differential-effects-across-learner-groups|不同学习者群体间的差异效应]]。
 - **依赖是设计的结果，而非学习者的失败。** 鉴于上述依赖路径，对任何AI功能应问的问题是：它是否替代了该作业存在以培养的高阶过程 —— 这正是Seung与Basham为学习障碍所提出的要点。
 
 ## 证据薄弱之处
@@ -92,7 +92,7 @@ connected_articles: [adhd-video-segmentation-computing-education, ai-learning-to
 
 ## 关联
 
-神经多样性连接到[[special-education]]、[[inclusive-learning]]、[[universal-design-for-learning]]与[[equity-in-ai-education]]。它为AI如何被部署以服务[[student-experience]]、以及评估和素养项目如何设计得在认知变异性上公平，两者都提供信息。关于这些发现如何与其他学习者群体 —— 语言、性别、社会经济地位、地理 —— 并列，见[[differential-effects-across-learner-groups|不同学习者群体间的差异效应]]。
+神经多样性连接到[[special-education|特殊教育]]、[[inclusive-learning|包容性学习]]、[[universal-design-for-learning|通用学习设计]]与[[equity-in-ai-education|公平性]]。它为AI如何被部署以服务[[student-experience|学生体验]]、以及评估和素养项目如何设计得在认知变异性上公平，两者都提供信息。关于这些发现如何与其他学习者群体 —— 语言、性别、社会经济地位、地理 —— 并列，见[[differential-effects-across-learner-groups|不同学习者群体间的差异效应]]。
 
 [[deep-adhd-ai-cognitive-emotional-ethical-2026|Deep、Ghosh 与 Natoli]]对 28 项关于面向 ADHD 大学生的人工智能研究的综述，把证据分为支持、预测与伦理三类。预测是最薄的一环：一个瞳孔测量模型达到 AUROC 0.856，而一个 SVM 分类器只达到 66.1 至 68.8% 的准确率，低于临床可用水平。执行功能的权衡是这里的伦理核心——一个替代某项要求的工具，也可能吸收掉本可培养该项能力的练习（[[executive-function|执行功能]]）。
 

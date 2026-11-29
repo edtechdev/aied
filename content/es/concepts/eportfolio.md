@@ -28,7 +28,7 @@ connected_articles: [ni-lam-multiliteracies-ai-portfolio-2026, sutama-chatgpt-ep
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
-> **Portafolio electrónico (e-portfolio)** — una colección digital del trabajo, las reflexiones y las evidencias de logro de quien aprende, utilizada para la [[assessment]], el aprendizaje y la valoración. En la era de la IA, los portafolios electrónicos han emergido como una forma de evaluación relativamente **robusta frente a la IA y asistida por IA**: capturan el *proceso* del aprendizaje (el razonamiento, los borradores, la reflexión) y no solo el producto final, lo que los hace valiosos frente al colapso del producto como indicio, y la [[generative-ai|IA generativa]] puede apoyar su creación, la [[feedback]] y su evaluación.
+> **Portafolio electrónico (e-portfolio)** — una colección digital del trabajo, las reflexiones y las evidencias de logro de quien aprende, utilizada para la [[assessment|evaluación]], el aprendizaje y la valoración. En la era de la IA, los portafolios electrónicos han emergido como una forma de evaluación relativamente **robusta frente a la IA y asistida por IA**: capturan el *proceso* del aprendizaje (el razonamiento, los borradores, la reflexión) y no solo el producto final, lo que los hace valiosos frente al colapso del producto como indicio, y la [[generative-ai|IA generativa]] puede apoyar su creación, la [[feedback|retroalimentación]] y su evaluación.
 
 ## Preguntas para reflexionar
 

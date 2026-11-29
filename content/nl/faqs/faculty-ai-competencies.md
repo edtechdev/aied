@@ -2,14 +2,15 @@
 title: "Welke competenties hebben docenten nodig met betrekking tot AI?"
 created: "2026-08-25T09:20:00-04:00"
 connected_faqs: [faculty-development-ai, ai-save-instructor-time, top-10-findings-ai-education-instructors]
+connected_podcasts: [orchestrators-not-sages]
 weight: 70
 foundations: [ai-literacy, educational-development, teacher-role, teacher-ai-competency]
 audience: [faculty developers, instructors]
 level: [adult learning]
-updated: "2026-11-15T15:46:36-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 translation_of: faqs/faculty-ai-competencies
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-28T19:00:00-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -60,11 +61,11 @@ Een enquête kan zelfs te goed voorspeld worden. [[moreira-choez-explainable-ml-
 
 Onderzoek naar [[agentic-ai|multi-agent]]-workflows van docenten geeft een tweede reden om te toetsen in plaats van te vragen: systeemdenken, didactische overtuigingen en [[self-efficacy]] werken op elkaar in bij AI-integratie, dus dezelfde sessie landt anders bij twee docenten met dezelfde vakachtergrond. Dat pleit voor gedifferentieerd aanbod, en tegen de aanpak met één maat voor iedereen die de meeste instellingen hanteren.
 
-De goedkope versie van prestatiebeoordeling is een taak, geen instrument. Vraag elke deelnemer één opdracht mee te nemen, die tijdens de sessie met het model te herzien, en de herziening daarna tegenover een collega te verdedigen: wat er veranderde, wat er nu wordt getoetst, waarop de student niet meer beoordeeld kan worden. Dat kost twintig minuten en vertelt u meer dan welke beoordelingsschaal aan het eind van de dag dan ook.
+De goedkope versie van prestatiebeoordeling is een taak, geen instrument. Vraag elke deelnemer één opdracht mee te nemen, die tijdens de sessie met het model te herzien, en de herziening daarna tegenover een collega te verdedigen: wat er veranderde, wat er nu wordt getoetst, waarop de student niet meer beoordeeld kan worden. Dat kost twintig minuten en vertelt u meer dan welke beoordelingsschaal aan het eind van de dag dan ook. Een vergelijkingsvariant toetst hetzelfde met een scherper contrast: vraag deelnemers een les voor te bereiden, laat het model dezelfde les opstellen en laat hen daarna verantwoorden wat ze behielden, veranderden of verwierpen. [[yip-preservice-lesson-planning-genai-judgement-2026|Yip et al. (2027)]] voerden die reeks uit met 18 aanstaande docenten en vonden drie stabiele patronen — docentgerichte traditionalisten, selectieve samenwerkers en opkomende strategen — die samenhingen met eerdere ervaring en met overtuigingen over wiens verantwoordelijkheid een les is, niet met promptvaardigheid. Twee beperkingen doen ertoe als u het overneemt: de taak levert bewijs van evaluatief redeneren maar geen gedeelde standaard om dat te beoordelen, en het is een onderzoeksinterviewprotocol, geen gevalideerd instrument.
 
 ## Verwacht dat het zwakke punt integratie is
 
-Recent onderzoek in het hoger onderwijs zet cijfers op waar de competentie van docenten sterk is en waar zij breekt. [[sutedjo-faculty-genai-tpack-21-2026|Een enquête onder 127 docenten aan een grote Amerikaanse onderzoeksuniversiteit]] met het [[tpack]]-21-instrument vond zelf ervaren [[pedagogy|pedagogische]] inhoudskennis hoog (M = 4,70) en [[tpack|inhoudskennis]] bijna op het plafond (M = 5,15). De technologie-geïntegreerde domeinen lagen duidelijk lager: technologisch-pedagogische kennis (M = 2,62), technologisch-inhoudelijke kennis (M = 2,75) en holistische TPACK (M = 2,55, de laagste van zeven).
+Recent onderzoek in het hoger onderwijs zet cijfers op waar de competentie van docenten sterk is en waar zij breekt. [[sutedjo-faculty-genai-tpack-21-2026|Een enquête onder 127 docenten aan een grote Amerikaanse onderzoeksuniversiteit]] met het [[tpack|technological pedagogical content knowledge]]-21-instrument vond zelf ervaren [[pedagogy|pedagogische]] inhoudskennis hoog (M = 4,70) en [[tpack|inhoudskennis]] bijna op het plafond (M = 5,15). De technologie-geïntegreerde domeinen lagen duidelijk lager: technologisch-pedagogische kennis (M = 2,62), technologisch-inhoudelijke kennis (M = 2,75) en holistische TPACK (M = 2,55, de laagste van zeven).
 
 Lees de kloof goed. Dit zijn mensen die hun vak kennen en weten hoe ze het moeten onderwijzen, en die niet weten hoe ze een model deel van beide maken. Inhoudelijke expertise voorspelde kennis van GenAI-integratie niet (CK-correlaties r = 0,11 tot 0,15, alle niet-significant), dus een programma kan niet aannemen dat vakbekwaamheid overdraagt. Het moet bekwaamheid opbouwen via gericht, [[discipline-specific-aied|disciplinespecifiek]] werk.
 
@@ -84,7 +85,7 @@ Kwaliteitswinst bewijst niet dat de praktijk is geïnternaliseerd. Dertien docen
 
 ## Dek de delen van de rol buiten het lesgeven
 
-Competentie is ook een institutionele vraag, en de meeste kaders beantwoorden er maar een deel van. [[crompton-faculty-technology-integration-standards-2026|Ontwerpgericht onderzoek met 114 deelnemers aan 28 Amerikaanse instellingen en 11 landen]] leverde zes technologiestandaarden voor docenten over de volledige academische rol: docent, coördinator, leider, onderzoeker, lerende en bijdrager. De reden van de auteurs om ze te bouwen is het nuttige deel. Bestaande kaders ([[tpack]], [[samr-model|SAMR]]) en docentstandaarden (ISTE, UNESCO, DigCompEdu) richten zich op [[k-12]]-docenten of dekken alleen de onderwijsdimensie.
+Competentie is ook een institutionele vraag, en de meeste kaders beantwoorden er maar een deel van. [[crompton-faculty-technology-integration-standards-2026|Ontwerpgericht onderzoek met 114 deelnemers aan 28 Amerikaanse instellingen en 11 landen]] leverde zes technologiestandaarden voor docenten over de volledige academische rol: docent, coördinator, leider, onderzoeker, lerende en bijdrager. De reden van de auteurs om ze te bouwen is het nuttige deel. Bestaande kaders ([[tpack|technological pedagogical content knowledge]], [[samr-model|SAMR]]) en docentstandaarden (ISTE, UNESCO, DigCompEdu) richten zich op [[k-12]]-docenten of dekken alleen de onderwijsdimensie.
 
 Voor een docentontwikkelaar herkadert dat het verzoek. Een afdeling die om een AI-workshop voor haar docenten vraagt, vraagt naar één van zes rollen. De coördinatoren van dezelfde afdeling nemen beslissingen op programmaniveau, haar onderzoekers schrijven met deze tools, en haar leiders keuren aankopen goed. Eén sessie kan ze niet allemaal bedienen, en doen alsof dat wel kan, is hoe een programma eindigt met hoge opkomst en geen verandering in de praktijk.
 
@@ -132,4 +133,4 @@ Verzet is een kennisgat dat gevuld moet worden. Risico-aversie voorspelde intent
 
 ## Waar u verder kunt gaan
 
-Het studentgerichte tegenstuk is [[incorporating-ai-literacy]], en [[ai-literacy-evidence]] behandelt hoe sterk die bewijsbasis voor geletterdheid is. Voor de samenvatting van het onderzoek voor docenten, zie [[top-10-findings-ai-education-instructors]]; [[teacher-ai-competency|AI-competentie van docenten]] en [[educational-development|Docentontwikkeling]] bevatten het kadermateriaal, en [[course-ai-policy]] is het document dat het meeste van dit ontwikkelwerk uiteindelijk oplevert.
+Het studentgerichte tegenstuk is [[incorporating-ai-literacy|hoe integreer ik AI-geletterdheid in mijn cursus?]], en [[ai-literacy-evidence|wat is het bewijs over interventies voor AI-geletterdheid in het hoger onderwijs?]] behandelt hoe sterk die bewijsbasis voor geletterdheid is. Voor de samenvatting van het onderzoek voor docenten, zie [[top-10-findings-ai-education-instructors|wat zijn de 10 belangrijkste bevindingen uit onderzoek naar AI in het onderwijs die docenten moeten kennen?]]; [[teacher-ai-competency|AI-competentie van docenten]] en [[educational-development|Docentontwikkeling]] bevatten het kadermateriaal, en [[course-ai-policy|hoe schrijf ik een AI-beleid voor mijn cursus en communiceer ik dat naar studenten?]] is het document dat het meeste van dit ontwikkelwerk uiteindelijk oplevert.

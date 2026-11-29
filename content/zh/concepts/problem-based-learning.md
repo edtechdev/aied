@@ -24,6 +24,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [project-based-learning, case-based-learning, active-learning, collaborative-learning, scaffolding, critical-thinking, metacognition, cognitive-offloading, authentic-assessment, generative-ai, ai-literacy, medical-education, engineering-education, higher-ed, productive-failure]
 connected_articles: [chen-pbl-pjbl-genai-meta-analysis-2026, pbl-structural-conditions-ai-2026, educators-engagement-ai-pbl-review-2026, genai-simulate-patient-history-pbl-2026, learn-framework-responsible-genai-pbl-2026, ai-enhanced-pbl-chatgpt-scaffolding-2026, pbl-biomedical-engineering-genai-2026, ai-pbl-computational-thinking-2026, genai-counter-learner-groupthink-2025, dai-chatbots-problem-posing-primary-2026, jiang-chatgpt-inquiry-steam-review-2026, kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, genai-scenario-based-healthcare-education-2026, chen-osman-preservice-physics-tpack-ctd-pbl-2026, facilitator-vs-ai-mediated-pbl-pharmacology-2026]
+connected_faqs: [ai-help-hurt-collaborative-learning]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -34,7 +35,7 @@ connected_articles: [chen-pbl-pjbl-genai-meta-analysis-2026, pbl-structural-cond
 
 - 在问题导向学习中，*问题*是[[curriculum-design|课程]]的驱动力——而不是在别处讲授的内容的例证。你能回忆起某次因为先解决了一个真实的问题，而深刻学会了某件事的经历吗？
 - 本页主张，PBL 的特征（问题驱动的探究、协作、引导、反思）恰恰是 AI 成为有生产性的伙伴而非捷径的条件。为什么会这样？
-- AI 切断了提交的作业与产生它的努力之间的联系——即"作业作为代理"问题。评价过程而不只是产品有何帮助，又是什么让过程[[assessment]]难以评价？
+- AI 切断了提交的作业与产生它的努力之间的联系——即"作业作为代理"问题。评价过程而不只是产品有何帮助，又是什么让过程[[assessment|评估]]难以评价？
 - PBL 起源于医学教育，部分原因在于专业能力需要适应性判断，而非例行执行。两者之间的差别是什么，AI 又如何改变我们训练的是哪一种？
 - 如果 AI 现在能让更多学生触及"棘手问题"和复杂的真实案例，那么当挑战变得更容易获得时，可能会失去什么？
 - PBL 情境中的 AI 应当在给出问题、给出提示、给出答案之间的界线上划在哪里？是什么决定了在任何一个时刻哪一步是正确的动作？
@@ -56,7 +57,7 @@ PBL 起源于医学教育（McMaster University，20 世纪 60 年代），此�
 把 GenAI 支持的 PBL 与项目导向学习合并考察的三层级元分析，把产品与解题表现单独放在一个模型中，正是因为它测量的是人机协作产出、而非内化的学习，而这个估计正是审阅者报告的最大值（g = 1.958），却只建立在六项研究之上，并带有跨越零的近似 95% 预测区间 [−0.740, 4.656]——即上面那条"作业作为代理"告诫的[[quantitative-research|定量]]形式（[[chen-pbl-pjbl-genai-meta-analysis-2026|Chen 等人 2026]]）。
 - **ChatGPT 作为[[scaffolding|适应性支架]]。**[[ai-enhanced-pbl-chatgpt-scaffolding-2026|La Sunra 等人（2026）]]展示了整合进一个 AI 增强 PBL 框架中作为适应性支架的 ChatGPT，如何提升 K-12（120 名八年级学生）中的[[critical-thinking|批判性思维]]和[[personalized-learning|个性化学习]]。这把 AI 当作 PBL 内部的支持，而非答题机器。
 - **注入争议的智能体可以对抗群体思维。** 一个生成式 AI 智能体在跨专业 PBL 环节的三个固定时点发声，引入争议性视角；学生报告说，反驳它给了他们一个社会可接受的开口方式，而分歧本身即便在他们拒绝智能体回应时也激发了反思（[[genai-counter-learner-groupthink-2025|Wiss 等人（2025）]]）。
-- **来自师范生培养的准实验证据。**[[chen-osman-preservice-physics-tpack-ctd-pbl-2026|Chen 和 Osman（2026）]]把一个为期八周的 AI 支持 CTD-PBL 模块与传统教学进行对比，对象为 130 名三年制师范[[physics-education|物理]]教师（每组 65 人），DeepSeek 通过任务特定的提示模板用作有边界的支架——生成教学设想、组织资源、比较讲解、同伴反馈提示与修订规划——并且每一项 AI 输出都必须在进入教学人工物之前，通过内容准确性、教学适当性、可行性和[[ethics]]的核验。模块组报告出更高的后测[[tpack|TPACK]]（M = 4.04 vs. 3.40, d = 1.02）和更高的感知到的[[problem-solving|协作式问题解决]]（M = 3.62 vs. 3.05, d = 0.88），而最大的交互效应落在共享知识建构和社会调节上——正是上面结构论证所预测的、AI 应当强化而非绕开的那些协作过程维度。作者明确指出，AI 并未被分离为自变量：这种差异性变化附属于整个条件——问题导向的任务、结构化协作、[[teacher-role|教师]]支架、[[peer-assessment|同伴反馈]]和反思性修订——而两项结果都是[[self-report-measures|自报]]的感知，而非观察到的实践。
+- **来自师范生培养的准实验证据。**[[chen-osman-preservice-physics-tpack-ctd-pbl-2026|Chen 和 Osman（2026）]]把一个为期八周的 AI 支持 CTD-PBL 模块与传统教学进行对比，对象为 130 名三年制师范[[physics-education|物理]]教师（每组 65 人），DeepSeek 通过任务特定的提示模板用作有边界的支架——生成教学设想、组织资源、比较讲解、同伴反馈提示与修订规划——并且每一项 AI 输出都必须在进入教学人工物之前，通过内容准确性、教学适当性、可行性和[[ethics|伦理]]的核验。模块组报告出更高的后测[[tpack|TPACK]]（M = 4.04 vs. 3.40, d = 1.02）和更高的感知到的[[problem-solving|协作式问题解决]]（M = 3.62 vs. 3.05, d = 0.88），而最大的交互效应落在共享知识建构和社会调节上——正是上面结构论证所预测的、AI 应当强化而非绕开的那些协作过程维度。作者明确指出，AI 并未被分离为自变量：这种差异性变化附属于整个条件——问题导向的任务、结构化协作、[[teacher-role|教师]]支架、[[peer-assessment|同伴反馈]]和反思性修订——而两项结果都是[[self-report-measures|自报]]的感知，而非观察到的实践。
 - **负责任使用框架。**[[learn-framework-responsible-genai-pbl-2026|Uden & Hwang（2026）]]推进了受神经科学启发的 **LEARN** 框架（[[lifelong-learning|终身学习]]、投入、主动加工、反思、神经科学设计），用以在 PBL 内部对生成式 AI 的使用进行伦理锚定，对抗[[cognitive-offloading|认知卸载]]和诚信侵蚀。
 - **领域实现。**[[engineering-education|生物医学工程]]的 PBL 框架用 GenAI 做摘要和编程支持，并附带可复现包（[[pbl-biomedical-engineering-genai-2026|Nnamdi 等人 2026]]）；AI 支持的 PBL 在[[educational-robotics|机器人教育]]中增强[[computational-thinking|计算思维]]（[[ai-pbl-computational-thinking-2026|面向计算思维的 AI 支持 PBL]]）；而支持生成式 AI 的虚拟病人用于病史采集教学（[[genai-simulate-patient-history-pbl-2026|Mool 等人 2026]]）。
 - **证据综合。**[[educators-engagement-ai-pbl-review-2026|Amdan 等人（2026）]]在[[human-ai-collaboration|人机交互]]框架下，[[meta-analysis-systematic-review|系统综述]]了 50 项（2015–2024）关于教育者在 PBL 中与 AI 交互的研究。
@@ -78,7 +79,7 @@ PBL 与[[project-based-learning|项目导向学习]]密切相关——两者都�
 
 ### 生产性失败与 PBL
 
-[[productive-failure|生产性失败（PF）]]与 PBL 共享[[constructivist]]核心——[[learners]]先接触问题再接受讲授——但结构不同：PF 刻意延后讲授和支架，直到学习者*在*努力生成解决方案*之后*；而 PBL 把引导嵌入全程。AI 时代的 PF 文献直接启发 AI 在问题导向情境中应有的行为：[[kim-ai-productive-failure-adult-2026|Kim 等人（2026）]]表明，AI 应在 PF 各阶段以非指导性支持保全[[desirable-difficulties|生产性挣扎]]；[[puech-pedagogical-steering-llm-productive-failure-2025|Puech 等人（2025）]]证明[[llm]][[intelligent-tutoring|导师]]可以被引导去保留答案、并引出多种解法尝试；而[[rhaimi-productivemath-2025|ProductiveMath]]用 AI 协助设计高质量的 PF/PBL 式问题。那个设计问题——AI 何时该给出问题、提示或答案——是两种[[pedagogy|教学法]]共有的。
+[[productive-failure|生产性失败（PF）]]与 PBL 共享[[constructivist|建构主义]]核心——[[learners|学习者]]先接触问题再接受讲授——但结构不同：PF 刻意延后讲授和支架，直到学习者*在*努力生成解决方案*之后*；而 PBL 把引导嵌入全程。AI 时代的 PF 文献直接启发 AI 在问题导向情境中应有的行为：[[kim-ai-productive-failure-adult-2026|Kim 等人（2026）]]表明，AI 应在 PF 各阶段以非指导性支持保全[[desirable-difficulties|生产性挣扎]]；[[puech-pedagogical-steering-llm-productive-failure-2025|Puech 等人（2025）]]证明[[llm|大语言模型（LLM）]][[intelligent-tutoring|导师]]可以被引导去保留答案、并引出多种解法尝试；而[[rhaimi-productivemath-2025|ProductiveMath]]用 AI 协助设计高质量的 PF/PBL 式问题。那个设计问题——AI 何时该给出问题、提示或答案——是两种[[pedagogy|教学法]]共有的。
 
 ## 常见误解
 

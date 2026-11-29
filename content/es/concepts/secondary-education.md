@@ -66,7 +66,7 @@ Los mismos estudiantes son los que más rápido adoptan. En Suiza, el 84 % de lo
 
 ## Evaluación, integridad y presión de exámenes
 
-- **La concordancia en la corrección puede ser alta y aun así estar sesgada.** Un corrector comercial basado en [[llm]] igualó las notas de [[physics-education|física]] de GCSE de AQA con κ ponderada cuadrática = 0.885 en 71 ítems polémicos, pero sobrecalificó 0.30 puntos de media y 6 puntos en una pregunta ([[ai-marking-accuracy-gcse-physics-2026|Bozdag y Qiu, 2026]]).
+- **La concordancia en la corrección puede ser alta y aun así estar sesgada.** Un corrector comercial basado en [[llm|grandes modelos de lenguaje]] igualó las notas de [[physics-education|física]] de GCSE de AQA con κ ponderada cuadrática = 0.885 en 71 ítems polémicos, pero sobrecalificó 0.30 puntos de media y 6 puntos en una pregunta ([[ai-marking-accuracy-gcse-physics-2026|Bozdag y Qiu, 2026]]).
 
 - **Un kappa no muestra si un corrector puede ser manipulado.** En 22 modelos con instrucciones, 14 subieron una nota más de un 5 % de la escala cuando la respuesta llevaba una nota del alumno, uno lo hizo un 83.2 %, y describir al estudiante como fuerte elevó la nota en 28 de 66 pares modelo-tarea ([[porcaro-ai-grading-benchmark-2026|Porcaro, 2026]]).
 

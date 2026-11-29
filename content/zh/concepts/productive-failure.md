@@ -50,7 +50,7 @@ connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-ste
 - **让学习者为从指导中学习做好准备**——他们知道自己不知道什么，并能把新材料与自己的尝试联系起来。
 - **增强知识迁移与持久技能**（[[critical-thinking|批判性思维]]、韧性、沟通），减少对犯错的恐惧，并促进对学习的积极态度。
 
-PF 框架已通过若干相关设计得到扩展，包括**替代性失败（vicarious failure）**、**解法多样性（solution diversity）**与**自适应引导（adaptive guidance）**（Braas et al., 2025; Brand et al., 2025）。案例可以为那次初次尝试提供共享的问题空间，尽管基于案例的证据基础尚未直接检验这一配对（[[case-based-learning]]）。
+PF 框架已通过若干相关设计得到扩展，包括**替代性失败（vicarious failure）**、**解法多样性（solution diversity）**与**自适应引导（adaptive guidance）**（Braas et al., 2025; Brand et al., 2025）。案例可以为那次初次尝试提供共享的问题空间，尽管基于案例的证据基础尚未直接检验这一配对（[[case-based-learning|案例式学习]]）。
 
 ## 从失误与错误中学习
 

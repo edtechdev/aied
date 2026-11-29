@@ -20,7 +20,6 @@ ai_assist:
     agent: hermes-agent
 ---
 
-
 *Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*
 
 Du använder AI i kursarbetet och det går bra, förutom att den [[summative-assessment|stängda tentan]] kändes som att läsa någon annans anteckningar. Eller så säger en vän att hen inte skrev något och ändå fick A, och du undrar vad det betyder för dig. Eller så har du börjat ställa fler frågor till en chattbot än du ställer till din lärare.
@@ -113,5 +112,5 @@ Den emotionella sidan kan också vara god. I en [[qualitative-research|kvalitati
 
 ## Vart du går härnäst
 
-[[does-ai-help-students-learn|Hjälper AI-användning faktiskt studenter att lära sig?]] är evidensfrågan bakom de här svaren, och [[study-with-ai|att studera med AI]] täcker arbetsrutiner. [[ai-anxiety-wellbeing|AI, ångest och välbefinnande]] tar ångestsidan vidare, och [[guardrails|skyddsräcken]] förklarar hur ett stöd blir en ersättning. Kursdesignperspektivet finns i [[incorporating-ai-literacy|Hur ska jag integrera AI-kompetens i min kurs?]] och [[ai-literacy-evidence|Vad säger evidensen om insatser för AI-kompetens i högre utbildning?]].
+[[does-ai-help-students-learn|Hjälper AI-användning faktiskt studenter att lära sig?]] är evidensfrågan bakom de här svaren, och [[study-with-ai|att studera med AI]] täcker arbetsrutiner. [[ai-anxiety-wellbeing|AI, ångest och välbefinnande]] tar ångestsidan vidare, och [[guardrails|skyddsräcken]] förklarar hur ett stöd blir en ersättning. Kursdesignperspektivet finns i [[incorporating-ai-literacy|Hur ska jag integrera AI-kompetens]] och [[ai-literacy-evidence|Vad säger evidensen om insatser för AI-kompetens i högre utbildning?]].
 

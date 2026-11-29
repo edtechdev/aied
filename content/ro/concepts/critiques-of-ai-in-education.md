@@ -76,7 +76,7 @@ Alții susțin argumentul civic: că modelul dominant de utilizare sacrifică pr
 
 Mișcarea comună este de a trata adoptarea ca o decizie politică și filosofică, nu ca una tehnică. Cerința comună este ca educația să-și stabilească propria agendă. Unde diverg criticile este în ceea ce ar trebui să înlocuiască aranjamentul actual: abordările enactiviste vor ca participarea întrupată să fie restabilită, cele inspirate de pedagogia critică vor ca puterea să devină vizibilă, cele infrastructurale vor ca selecția să fie contestabilă, iar cele privind sustenabilitatea vor ca valoarea durabilă a învățării să fie pusă înaintea eficienței ([[komodromos-generative-ai-pedagogical-sustainability-2026|Komodromos (2026)]]).
 
-Aceste argumente sunt și ele în tensiune cu auto-critica proprie a domeniului. Problemele metodologice documentate în [[limitations-in-aied-research]] — dimensiuni de efect meta-analitice umflate, incoerența constructului, viteza cu care rezultatele îmbătrânesc — vorbesc despre calitatea dovezilor. Aceste argumente vorbesc despre scopurile pentru care sunt folosite dovezile. Un studiu riguros asupra unei întrebări greșite nu le răspunde.
+Aceste argumente sunt și ele în tensiune cu auto-critica proprie a domeniului. Problemele metodologice documentate în [[limitations-in-aied-research|limitările cercetării aIEd]] — dimensiuni de efect meta-analitice umflate, incoerența constructului, viteza cu care rezultatele îmbătrânesc — vorbesc despre calitatea dovezilor. Aceste argumente vorbesc despre scopurile pentru care sunt folosite dovezile. Un studiu riguros asupra unei întrebări greșite nu le răspunde.
 
 ## Implicații pentru practică
 

@@ -2,15 +2,16 @@
 title: "Jak mám do svého kurzu začlenit gramotnost v oblasti AI?"
 created: "2026-08-24T09:50:00-04:00"
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
+connected_podcasts: [friction-is-your-friend]
 weight: 86
 foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
 level: [higher ed]
 audience: [instructors, instructional designers]
-updated: "2026-11-15T16:30:24-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 type: faq
 translation_of: faqs/incorporating-ai-literacy
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:39:42-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
@@ -64,7 +65,7 @@ Vzorec, kolem kterého stojí za to stavět úkol, je věrohodně vypadající, 
 
 Berte to jako kompetenci, kterou učíte, protože nepřichází se znalostí předmětu. V syntéze informatického vzdělávání si studenti vedli výrazně *hůř* při opravě kódů generovaných AI než u tradičních programovacích [[summative-assessment|zkouškových]] úloh. To je přímý důkaz, že hodnocení a oprava výstupu se automaticky nepřenáší z obecné oborové dovednosti a že bez výuky studenti znovu odevzdají nesprávnou práci, aniž by si toho všimli. Přehled to skládá do svého rámce VIE (Verification, Implementation, Equity) a tvrdí, že kritické zapojení má být známkovanou, pozorovatelnou součástí studentské práce, a nazývá je „společným mechanismem spojujícím každou účinnou intervenci v korpusu.“
 
-Praktická verze: jeden řádek rubriky pro chybu, kterou jste čekali, že najdou, jeden pro opravu, jeden pro zdůvodnění. Pokud kritika nenosí žádné body, dostane tři věty na cestě ze dveří.
+Praktická verze: jeden řádek [[rubrics|rubriky]] pro chybu, kterou jste čekali, že najdou, jeden pro opravu, jeden pro zdůvodnění. Pokud kritika nenosí žádné body, dostane tři věty na cestě ze dveří.
 
 ## Udělejte to specifické pro svůj obor a opakujte to
 
@@ -156,4 +157,4 @@ Jistota je použitelný zástupný ukazatel. Sebeposuzování a výkon se v tét
 
 ## Kam dál
 
-[[ai-literacy-evidence|Jaké jsou důkazy o intervencích gramotnosti v oblasti AI na vysokých školách?]] je poctivé posouzení toho, jak silná tato základna je a kde se protrhává. [[how-ai-impacts-students]] pokrývá studentskou stranu, [[verify-ai-output]] pokrývá návyk ověřování, který studenti potřebují, a [[ai-literacy-assessment-misalignment]] je místo, kam jít, pokud stavíte měření, ne lekci. [[cognitive-offloading]] vysvětluje mechanismus pod pravidlem zavázání se jako první.
+[[ai-literacy-evidence|Jaké jsou důkazy o intervencích gramotnosti v oblasti AI na vysokých školách?]] je poctivé posouzení toho, jak silná tato základna je a kde se protrhává. [[how-ai-impacts-students|Jak AI ovlivňuje studenty?]] pokrývá studentskou stranu, [[verify-ai-output|jak naučím studenty ověřovat výstupy AI?]] pokrývá návyk ověřování, který studenti potřebují, a [[ai-literacy-assessment-misalignment|Zhang (2026)]] je místo, kam jít, pokud stavíte měření, ne lekci. [[cognitive-offloading|Kognitivní odklánění]] vysvětluje mechanismus pod pravidlem zavázání se jako první.

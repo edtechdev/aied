@@ -43,7 +43,7 @@ pelajaran. Bab-bab itu mencakup penyematan cognitive apprenticeship dalam prompt
 pedagogis terlihat selama desain mata kuliah, varian think-pair-share yang memperlakukan
 [[generative-ai|AI generatif]] sebagai rekan kolaboratif, role-play dialogis dengan teoretisi belajar untuk
 guru prajabatan, penilai otomatis forum [[community-of-inquiry|Community of Inquiry]], sistem
-[[formative-assessment|formatif]] [[feedback]] untuk bimbingan, bantuan penilaian pada matematika tulisan
+[[formative-assessment|formatif]] [[feedback|umpan balik]] untuk bimbingan, bantuan penilaian pada matematika tulisan
 tangan, backward design untuk [[authentic-assessment|asesmen autentik]], model motivasi ARCS, keselarasan
 konstruktif melalui [[bloom-taxonomy|taksonomi Bloom]], tutor sebaya untuk mengevaluasi sumber, dan kondisi belajar Gagné.
 

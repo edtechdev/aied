@@ -39,7 +39,7 @@ Her madde yayımlanmış bir makaleye dayanır ve herhangi bir sorudaki atfı �
 
 ## Kimler için
 
-Kendi yapay zeka alışkanlıklarını incelemek için özel bir yönlendirme isteyen öğrenciler, eğitmenler ve araştırmacılar; ayrıca kimse hakkında veri toplamadan [[cognitive-offloading]] üzerine bir tartışma başlatıcısı isteyen kurslar. Hiçbir şey saklamadığı için kurumsal bir veri anlaşması olmadan bir derste kullanılabilir — bedeli ise öğrencilerinizle ilgili olarak size grup düzeyinde hiçbir şey söyleyememesidir.
+Kendi yapay zeka alışkanlıklarını incelemek için özel bir yönlendirme isteyen öğrenciler, eğitmenler ve araştırmacılar; ayrıca kimse hakkında veri toplamadan [[cognitive-offloading|bilişsel yükü dışarı aktarma]] üzerine bir tartışma başlatıcısı isteyen kurslar. Hiçbir şey saklamadığı için kurumsal bir veri anlaşması olmadan bir derste kullanılabilir — bedeli ise öğrencilerinizle ilgili olarak size grup düzeyinde hiçbir şey söyleyememesidir.
 
 ## Notlar
 

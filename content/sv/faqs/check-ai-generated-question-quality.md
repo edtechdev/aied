@@ -24,7 +24,7 @@ ai_assist:
 
 *Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*
 
-Du ber om tjugo frågor utifrån dina föreläsningsanteckningar. Du får tillbaka dem med facit, förklaringar, svårighetsgrader och Bloom-taxonomiska kategorier, i ett formaterat dokument som ser färdigt ut. Ditt namn ska strax stå på det.
+Du ber om tjugo frågor utifrån dina föreläsningsanteckningar. Du får tillbaka dem med facit, förklaringar, svårighetsgrader och [[bloom-taxonomy|Bloom-taxonomiska]] kategorier, i ett formaterat dokument som ser färdigt ut. Ditt namn ska strax stå på det.
 
 Här är det korta svaret: genererade frågor är kandidater, inte en bedömning. Lös varje fråga själv, kontrollera vad uppgiften kräver att en student faktiskt gör, och ta reda på hur studenterna svarar på den innan den räknas. I de två största studierna är den intressanta signalen inte att generering fungerar utan var den fallerar. Iterativ generering inuti ett kursanpassat arbetsflöde gav användbara flervalstentamina i 71 högskoleklasser ([[assessing-quality-ai-generated-exams-field-2025|Isley m.fl., 2025]]). I en datavetenskaplig granskning av 311 frågor i drift följde modellens svårighetsgrader nästan perfekt de Bloom-nivåer den hade genererat tillsammans med dem (Spearman ρ = 0,90) medan de följde vad studenterna faktiskt presterade med ρ = 0,06 ([[student-llm-use-ai-question-difficulty-data-science-2026|An och Wang, 2026]]). Graderingen var en beskrivning av prompten, inte en mätning av frågan.
 
@@ -60,7 +60,7 @@ Kontrollera sedan alignment: ger svaret evidens för det avsedda målet, eller f
 
 Läs formuleringen som en student skulle göra. Finns den nödvändiga informationen där, och har oklarheter som inte hör till din konstrukt tagits bort?
 
-Granska alternativen och poängreglerna tillsammans. Är distraktorerna rimliga och åtskilda från varandra och från facit, och erkänner facit legitima alternativa svar som din matris skulle ge poäng för?
+Granska alternativen och poängreglerna tillsammans. Är distraktorerna rimliga och åtskilda från varandra och från facit, och erkänner facit legitima alternativa svar som din [[rubrics|matris]] skulle ge poäng för?
 
 Fråga slutligen vem frågan utesluter. Läsmängd, kulturell kontext, bilder och formatering kan ställa krav som inte hör till målet. För en flerspråkig student eller en student med funktionsnedsättning mäter en fråga som belönar snabb läsning något du inte avsåg, och [[differential-effects-across-learner-groups|delgruppers prestation]] är där det syns.
 
@@ -93,7 +93,6 @@ I en introduktionskurs i sociologi kan målet vara att skilja en strukturell fö
 Läraren kontrollerar att scenariot verkligen stöder facit, att inga två alternativ uttrycker samma idé och att svaret inte beror på terminologi som kursen aldrig har introducerat. En enradig följdfråga, "vilken detalj stöder ditt val?", synliggör det resonemang som det valda alternativet döljer. Anpassningen är oprövad som frågeformat, och dess värde är snävare: granskningsfrågorna ovan kan besvaras innan en fråga administreras, och ett dåligt facit kan repareras innan studenterna ser det.
 
 När studenter signalerar ogillande i stor skala har signalen struktur. I en analys av 5 214 211 sessioner med övningsfrågor som presenterades i en läroboksplattform kom tummen ner med 2,00 per 1 000 sessioner mot 3,31 tummen upp, och bara 22 844 av 809 848 frågor fick någonsin en bedömning ([[johnson-student-ratings-automatically-generated-questions-2025|Johnson m.fl., 2025]]). Mönstret i rösterna var inte slumpmässigt: frågor som krävde adverbssvar drog 5,23 tummen ner per 1 000 mot 1,76 för adjektivssvar, och satsens vikt (oddskvot 2,38) och likheten mellan svarsalternativen (1,64) påverkade också betyget. Författarnas justerade tumregel var omkring 1,62 ogillanden per 1 000 när båda viktsignalerna fanns. Den praktiska poängen är att studentbetyg är en långsam men verklig mätkanal: en plattform som tar bort frågor som upprepade gånger ogillas sluter loopen, och en lärare som pilotprövar några frågor får samma signal snabbare genom att fråga vilken detalj studenten tvivlade på.
-
 
 För studenter som genererar sina egna övningsfrågor gäller samma regel på deras nivå: försök lösa frågan, kontrollera förklaringen mot kurskällorna och ta de fall som inte går att lösa till någon som kan ämnet. [[study-with-ai|Studiepraktik]] som tränar studenter att okritiskt acceptera genererade facit lär ut fel vana.
 

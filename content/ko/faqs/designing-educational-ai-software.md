@@ -1,15 +1,16 @@
 ---
 title: "효과적인 교육용 AI 소프트웨어를 설계하기 위한 모범 사례와 팁은 무엇인가?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-11-07T23:52:37-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 connected_faqs: [developing-ai-tutor, designing-ai-into-learning, making-ai-better-at-supporting-learning]
+connected_podcasts: [friction-is-your-friend]
 weight: 64
 foundations: [learning-design]
 ethics: [accessibility, equity-in-ai-education, pedagogical-safety]
 technology: [edtech-platform]
 translation_of: faqs/designing-educational-ai-software
-source_updated: "2026-11-04T09:40:00-05:00"
+source_updated: "2026-11-20T07:39:42-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -33,7 +34,7 @@ ai_assist:
 
 **1.** 시스템이 결정하는 것과 교사가 결정하는 것을 적어 두십시오. 그 경계가 곧 아키텍처가 됩니다.
 
-**2.** 단일 프롬프트를 일반 안전 루브릭에 대는 것이 아니라, 실제 [[curriculum-design|교육과정]]에 대해 다중 턴의 분과 인식 상호작용을 평가하십시오.
+**2.** 단일 프롬프트를 일반 안전 [[rubrics|루브릭]]에 대는 것이 아니라, 실제 [[curriculum-design|교육과정]]에 대해 다중 턴의 분과 인식 상호작용을 평가하십시오.
 
 **3.** 응답을 승인된 콘텐츠에 근거하게 하고, 검증 구성 요소를 대화 구성 요소와 분리해 두십시오.
 
@@ -75,17 +76,17 @@ ai_assist:
 
 ## 일을 완수해 주지 말고 비계를 대십시오
 
-답을 주는 시스템은 그것이 지원하려고 도입된 사고를 끝냅니다. 티켓에 두 가지가 들어가야 합니다. 학생이 무언가를 확정하기 전에는 어떤 출력도 나오지 않게 하는 시도 게이트, 그리고 목적지가 명명된 [[human-in-the-loop-ai|인간 상향 경로]]입니다. 교실 제품에서 그것은 교사를 뜻하고, 교사가 실행할 수 있는 형태여야 합니다. [[scaffolding]]과 [[socratic-method|소크라테스식]] 패턴은 수업 계획서가 손으로 하는 일의 제품 판본이며, 진단, 힌트 사다리, 피드백은 [[developing-ai-tutor]]가 자세히 다룹니다.
+답을 주는 시스템은 그것이 지원하려고 도입된 사고를 끝냅니다. 티켓에 두 가지가 들어가야 합니다. 학생이 무언가를 확정하기 전에는 어떤 출력도 나오지 않게 하는 시도 게이트, 그리고 목적지가 명명된 [[human-in-the-loop-ai|인간 상향 경로]]입니다. 교실 제품에서 그것은 교사를 뜻하고, 교사가 실행할 수 있는 형태여야 합니다. [[scaffolding|스캐폴딩]]과 [[socratic-method|소크라테스식]] 패턴은 수업 계획서가 손으로 하는 일의 제품 판본이며, 진단, 힌트 사다리, 피드백은 [[developing-ai-tutor|효과적인 AI 튜터를 개발하는 모범 사례는 무엇입니까?]]가 자세히 다룹니다.
 
 ## 접근성과 형평성을 스펙에 넣으십시오
 
-접근성 요구 사항은 스프린트에 넣을 만큼 구체적입니다. 키보드 조작성, 화면 낭독기 호환성, 자막과 전사, 적절한 대비, 사용 가능한 텍스트 대체물, 보조 [[ai-technologies|기술]]과의 호환성입니다. AI가 생성한 접근성 기능도 품질 점검이 필요합니다. [[accessibility]]를 보십시오.
+접근성 요구 사항은 스프린트에 넣을 만큼 구체적입니다. 키보드 조작성, 화면 낭독기 호환성, 자막과 전사, 적절한 대비, 사용 가능한 텍스트 대체물, 보조 [[ai-technologies|기술]]과의 호환성입니다. AI가 생성한 접근성 기능도 품질 점검이 필요합니다. [[accessibility|접근성]]를 보십시오.
 
-형평성 시험은 전체 파이프라인을 살피고, 총체적 정확도에 의존하지 말고 언어, 장애, 문화, 그 밖의 관련 학습자 특성에 따라 행동을 분해해야 합니다. 평균적으로 좋은 점수를 받고 한 집단에서 나쁜 점수를 받는 시스템은 그 집단에 실패를 배송한 것입니다. [[bias-mitigation]]와 [[equity-in-ai-education|형평성]]을 보십시오.
+형평성 시험은 전체 파이프라인을 살피고, 총체적 정확도에 의존하지 말고 언어, 장애, 문화, 그 밖의 관련 학습자 특성에 따라 행동을 분해해야 합니다. 평균적으로 좋은 점수를 받고 한 집단에서 나쁜 점수를 받는 시스템은 그 집단에 실패를 배송한 것입니다. [[bias-mitigation|편향 완화]]와 [[equity-in-ai-education|형평성]]을 보십시오.
 
 ## 그것을 쓸 사람들과 함께 설계하십시오
 
-[[ko-hughes-vsd-student-centered-its-2026|Ko와 Hughes]]는 지역대학 학생과 강사, 곧 학습 플랫폼 설계에서 역사적으로 배제되어 온 집단과 함께 [[intelligent-tutoring|지능형 튜터링 시스템]]에 가치 민감 설계를 적용했습니다. 이들은 해결하기보다 관리해야 할 가치 긴장을 발견했습니다. 투명성 대 해석 가능성, [[privacy|프라이버시]] 대 교수적 통찰, [[agency|학생 주체성]] 대 시스템 주도 [[scaffolding]]입니다. 학생들은 날것의 모델 투명성보다 협력적이고 인간화된 설명을 선호했고, 프로토타입은 [[explainable-ai]], 인간 참여, 프라이버시 통제에 걸쳐 16개의 가치 정렬 기능을 담았습니다.
+[[ko-hughes-vsd-student-centered-its-2026|Ko와 Hughes]]는 지역대학 학생과 강사, 곧 학습 플랫폼 설계에서 역사적으로 배제되어 온 집단과 함께 [[intelligent-tutoring|지능형 튜터링 시스템]]에 가치 민감 설계를 적용했습니다. 이들은 해결하기보다 관리해야 할 가치 긴장을 발견했습니다. 투명성 대 해석 가능성, [[privacy|프라이버시]] 대 교수적 통찰, [[agency|학생 주체성]] 대 시스템 주도 [[scaffolding|스캐폴딩]]입니다. 학생들은 날것의 모델 투명성보다 협력적이고 인간화된 설명을 선호했고, 프로토타입은 [[explainable-ai|설명 가능한 AI]], 인간 참여, 프라이버시 통제에 걸쳐 16개의 가치 정렬 기능을 담았습니다.
 
 [[wang-teacher-ai-co-design-review-2026|Wang, Liu and Islam의 검토]]는 실증 연구 28편을 다루며 도구 선택을 위한 어휘를 더합니다. [[generative-ai|생성형 AI]]는 주로 수업 계획, 프롬프트 생성, 창의적 발상에 쓰이고, AI는 공동 설계자보다 조교나 콘텐츠 생성자로 훨씬 자주 활동하며, 교사가 어떤 도구가 어떤 설계 문제에 맞는지 판단하는 데 쓸 수 있는 네 가지 제공성, 곧 효율성, 반응성, [[creativity|창의성]], [[equity-in-ai-education|형평성]]이 있습니다.
 
@@ -102,7 +103,6 @@ ai_assist:
 교사가 폴백이다. 설계 연구의 교사 여섯 명 모두 기록, 경보, 재정 권한을 전문적 책임의 조건으로 요구했습니다. 지원 티켓은 재정 권한이 아닙니다.
 
 즐거움은 적합성의 대체물이다. 디자인 대학원생 405명을 대상으로 한 조사([[chu-design-students-ai-agent-tam-ttf-2026|Chu & Liu (2026)]])에서 과업–기술 적합성은 [[technology-acceptance-model|인지된 유용성]]과 나란히 태도로 향하는 고유한 경로를 지녔고(β = 0.224), 적합성을 이끈 것은 도구의 특성보다 과업의 특성이었습니다(β = 0.322 대 0.266). 인지된 즐거움은 사용 용이성을 높였지만 유용성에는 아무것도 하지 못했습니다(β = −0.033, p = 0.483). 즐거움은 만들 가치가 있지만, 기능을 과제의 단계에 맞추는 일을 대신하지는 못합니다.
-
 
 접근성은 나중 티켓이다. 스펙에 있거나 재작성이 되거나 둘 중 하나이고, 생성된 대체 텍스트와 자막은 여전히 사람의 점검이 필요합니다.
 
@@ -130,4 +130,4 @@ ai_assist:
 
 ## 다음에 볼 곳
 
-구축은 [[developing-ai-tutor]]가, 그 주변의 교수학적 기본값은 [[designing-ai-into-learning]]이 다룹니다. 배치 후 실제로 작동하는지는 [[checking-whether-educational-ai-works]]를, 시험 계획의 배경이 되는 안전 개념은 [[pedagogical-safety]]와 [[hallucination-risk]]를, 조달 맥락은 [[legal-issues-and-risks]]를 보십시오.
+구축은 [[developing-ai-tutor|효과적인 AI 튜터를 개발하는 모범 사례는 무엇입니까?]]가, 그 주변의 교수학적 기본값은 [[designing-ai-into-learning|aI를 학습 경험에 어떻게 설계해야 합니까?]]이 다룹니다. 배치 후 실제로 작동하는지는 [[checking-whether-educational-ai-works|교육 aI가 올바르게 작동하고 있는지를, 점수만 잘 받는 것이 아니라, 어떻게 알 수 있을까요?]]를, 시험 계획의 배경이 되는 안전 개념은 [[pedagogical-safety|교수법적 안전과 심리적 안전]]와 [[hallucination-risk|환각 위험]]를, 조달 맥락은 [[legal-issues-and-risks|법적 쟁점과 위험]]를 보십시오.

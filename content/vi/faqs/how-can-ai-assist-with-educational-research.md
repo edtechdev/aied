@@ -38,7 +38,7 @@ Câu trả lời ngắn cho cuộc họp đó: AI có thể đảm nhận việc
 
 **2.** Đặt tự động hóa vào khâu sàng lọc. Giữ việc trích xuất dữ liệu, đối chiếu và tổng hợp ở phía con người.
 
-**3.** Chốt bộ mã và rubric trước khi một lượt tự động chạm vào dữ liệu.
+**3.** Chốt bộ mã và [[rubrics|rubric]] trước khi một lượt tự động chạm vào dữ liệu.
 
 **4.** Quyết định thẩm định nghĩa là gì và ai ký nhận. Sự đồng thuận giữa một mô hình và một người mã hóa là một phép đo tương đồng, không phải một kết quả về chất lượng.
 
@@ -65,7 +65,6 @@ Phần lớn lợi ích đến từ hai quyết định thiết kế. Hãy viế
 Việc ủy thác có thể chi tiết hơn nhiều so với kiểu được ăn cả, mất cả. [[agreement-not-quality-llm-coding-verification|Một nghiên cứu thẩm định mù]] phân loại 15 trong 72 mục của bộ mã là thực sự cần chuyên môn của con người, 12 mục phù hợp hơn với một mô hình, và 16 mục phù hợp với việc phân loại dựa trên độ tin cậy. Hãy phân loại các mục của bạn theo cách đó và khoản tiết kiệm công sức sẽ rơi vào nơi an toàn.
 
 Mô hình hóa chủ đề có thể mở rộng cấu trúc đó mà không chiếm lấy việc diễn giải. [[ober-prompt-engineering-interview-transcripts-2026|Ober, Courey và Flor (2026)]] kết hợp mã hóa có neo, các embedding SentenceBERT được gom cụm bằng Affinity Propagation, và việc gán nhãn bằng GPT-4 trên sáu nhóm tập trung với 13 giáo viên. Rà soát của con người đã bỏ 18 cụm giao tiếp và 16 cụm năng lực số vốn là nội dung hội thoại thừa, còn lại 14 và 16 cụm có nghĩa; ChatGPT-4o và Copilot đồng thuận ở 33,3% và 43,8% số nhãn, với độ tương đồng cosine 0,835–0,880, và rà soát của con người không tìm thấy ảo giác rõ ràng. Nghiên cứu này là một quy trình đã làm sẵn, không phải một phép so sánh: nó không có nhánh chỉ có con người hay chỉ có AI, và 13 giáo viên không thể xác lập tính khái quát. Hãy dùng nó để thấy sự phân công lao động, chứ không phải như bằng chứng rằng cách kết hợp vượt qua các phương án khác.
-
 
 ## Quyết định thẩm định nghĩa là gì và ai ký nhận
 

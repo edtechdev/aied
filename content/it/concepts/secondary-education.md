@@ -66,7 +66,7 @@ Gli stessi studenti adottano più in fretta. In Svizzera, l'84% dei 14–19enni 
 
 ## Valutazione, integrità e pressione degli esami
 
-- **La concordanza di correzione può essere alta e comunque essere distorta.** Un correttore [[llm]] commerciale ha replicato i voti AQA GCSE di [[physics-education|fisica]] con κ quadratico ponderato = 0,885 su 71 item controversi, ma ha sovra-corretto di 0,30 punti in media e di 6 punti su un quesito ([[ai-marking-accuracy-gcse-physics-2026|Bozdag e Qiu, 2026]]).
+- **La concordanza di correzione può essere alta e comunque essere distorta.** Un correttore [[llm|grandi modelli di linguaggio]] commerciale ha replicato i voti AQA GCSE di [[physics-education|fisica]] con κ quadratico ponderato = 0,885 su 71 item controversi, ma ha sovra-corretto di 0,30 punti in media e di 6 punti su un quesito ([[ai-marking-accuracy-gcse-physics-2026|Bozdag e Qiu, 2026]]).
 
 - **Un kappa non mostra se un correttore si può manipolare.** Tra 22 modelli invitati, 14 hanno alzato un voto di più del 5% della scala quando la risposta portava una nota, uno dell'83,2%, e descrivere lo studente come forte ha alzato il voto in 28 delle 66 coppie modello-compito ([[porcaro-ai-grading-benchmark-2026|Porcaro, 2026]]).
 

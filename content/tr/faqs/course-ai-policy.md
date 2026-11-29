@@ -3,6 +3,7 @@ title: "Bir Kurs YZ Politikası Nasıl Yazılır ve Öğrencilere Nasıl Duyurul
 created: "2026-10-14T21:30:00-04:00"
 updated: "2026-11-21T17:00:00-05:00"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
+connected_podcasts: [design-dont-detect]
 weight: 70
 type: faq
 foundations: [academic-integrity, framing-ai-use-for-students, reducing-ai-misuse]
@@ -30,7 +31,6 @@ ai_assist:
     role: translation
     date: "2026-11-21"
     agent: hermes-agent
-
 ---
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
@@ -149,7 +149,7 @@ Politikayı yazmak iletişimin kendisidir. Kim ve arkadaşları gerçek politika
 
 **"Öğrenciler sadece saklar."** Bazıları saklar ve tasarım sorusu, kuralınızın hangi öğrencileri cezbettiğidir. Caydırma, bir dedektörün ham yakalama oranından çok gizli kullanım ile meşru iş arasındaki **ayırt ediciliğinden** geçer. Ek duyarlılık, yeni doğru pozitiflerden çok yeni yanlış pozitif ürettiğinde, **daha güçlü izleme saklamayı görece daha çekici kılabilir**; çünkü dürüst öğrenciler, gizli kullanıcılar teşhis edilmeden önce cezalandırılır. İzin ve beyan ayrı kollardır: izin kabul edilebilir kullanımın sınırını kaydırır, beyan görünürlüğü değiştirir. Görevinizin en çok saklamaya meyilli öğrenciyi nerede çektiğini teşhis edin ve o öğrenci için tasarlayın.
 
-**"Saptayamadığım araçları yasaklamak istemiyorum."** Zorunda değilsiniz. Yasak, izleme, beyanla birlikte izinli kullanım ve yeniden tasarım ile birlikte dört tasarım yanıtından biridir. Yeniden tasarım görevin neyi ödüllendirdiğini değiştirir ve rubrik hâlâ ağırlıklı olarak nihai ürünü notlandırıyorsa kozmetik kalır. [[teaching-intro-ai-course-redesign-bill-of-rights-2026|Pisan (2026)]] düzeylerin açıkça belirtildiğini gösteriyor: [[cs-education|giriş programlama]] dersinde YZ yasak, çünkü ilk döngüleri dışsallaştırmak öğretilen şeyi ortadan kaldırır; veri yapıları projelerinde teşvik ediliyor (Copilot'a izin var) ve kâğıt-kalem sınavlarında yasak; üst düzey sistemler dersinde bir çalışma ve gözden geçirme yardımı; ve YZ dersinin kendisinde **zorunlu**, burada tek bir sınır ağırlığın çoğunu taşıyordu. Model kod yazabilir ve yansımalar öğrencinin kendi sesinde olmalı. Sınavlar tamamen kaldırıldı ve değerlendirme, bir modelin sessizce hayalet yazarlık yapamayacağı işe taşındı.
+**"Saptayamadığım araçları yasaklamak istemiyorum."** Zorunda değilsiniz. Yasak, izleme, beyanla birlikte izinli kullanım ve yeniden tasarım ile birlikte dört tasarım yanıtından biridir. Yeniden tasarım görevin neyi ödüllendirdiğini değiştirir ve [[rubrics|rubrik]] hâlâ ağırlıklı olarak nihai ürünü notlandırıyorsa kozmetik kalır. [[teaching-intro-ai-course-redesign-bill-of-rights-2026|Pisan (2026)]] düzeylerin açıkça belirtildiğini gösteriyor: [[cs-education|giriş programlama]] dersinde YZ yasak, çünkü ilk döngüleri dışsallaştırmak öğretilen şeyi ortadan kaldırır; veri yapıları projelerinde teşvik ediliyor (Copilot'a izin var) ve kâğıt-kalem sınavlarında yasak; üst düzey sistemler dersinde bir çalışma ve gözden geçirme yardımı; ve YZ dersinin kendisinde **zorunlu**, burada tek bir sınır ağırlığın çoğunu taşıyordu. Model kod yazabilir ve yansımalar öğrencinin kendi sesinde olmalı. Sınavlar tamamen kaldırıldı ve değerlendirme, bir modelin sessizce hayalet yazarlık yapamayacağı işe taşındı.
 
 **"Kurumumun politikası bunu zaten kapsıyor."** Düşündüğünüzden az. Boşluk iki yöne de gider: izlencelerin %92'si açık yönergeler veriyor, yerel kurallar kurumsal rehberlikten sapıyor ve yalnızca 47 kurumda her iki düzey de saptanabildi. Satın alma, veri ve inceleme döngüleri [[institutional-ai-policy|Kurumsal Bir YZ Politikası Nasıl Yazılır ve Uygulanır?]] sayfasına ait, ama sınıf düzeyindeki çeviri sizin. Nash ve Burriss, kurumların öğretmenleri benimsemeye olduğu kadar direnmeye de donatması gerektiği sonucuna varıyor; bunun için gereken şey, bir eğitmenin belirli bir YZ kullanımını geri kalmış olarak çerçevelenmeden reddetmesini sağlayan rehberlik ve [[educational-development|mesleki gelişimdir]]. Katılımcılarının teknobelirlenimciliği kendi [[pedagogy|pedagojik]] taahhütleriyle çelişiyordu. Kurumsal bir politika, sizin yargınız için bir siper değildir.
 
@@ -169,4 +169,4 @@ Politikayı yazmak iletişimin kendisidir. Kim ve arkadaşları gerçek politika
 
 ## Bundan sonra nereye gidilir
 
-Yönetişim, veri politikası, satın alma ve inceleme döngüleri [[institutional-ai-policy|Kurumsal Bir YZ Politikası Nasıl Yazılır ve Uygulanır?]] sayfasına aittir; zorunlu kurumsal ve bölge kuralları [[educational-policy-ai]] ve [[governance]] sayfalarında yer alır. Bir notun hâlâ savunulabilir bir çıkarımı desteklemesi için görevi yeniden kurmak [[redesign-assessment-ai-era]], uygulama tartışması [[reduce-ai-cheating]], dedektör kararı [[should-we-use-ai-detectors]] ve etiket şeması [[ai-assessment-scale-reform]] sayfasındadır.
+Yönetişim, veri politikası, satın alma ve inceleme döngüleri [[institutional-ai-policy|Kurumsal Bir YZ Politikası Nasıl Yazılır ve Uygulanır?]] sayfasına aittir; zorunlu kurumsal ve bölge kuralları [[educational-policy-ai|eğitimde YZ politikası]] ve [[governance|YZ yönetişimi]] sayfalarında yer alır. Bir notun hâlâ savunulabilir bir çıkarımı desteklemesi için görevi yeniden kurmak [[redesign-assessment-ai-era|notanın öğrencinin ne bildiği ya da ne yapabildiği konusunda hâlâ savunulabilir bir şey söylemesi i̇çin değerlendirmeyi nasıl yeniden tasarlarım?]], uygulama tartışması [[reduce-ai-cheating|kursumda YZ ile aldatmayı nasıl azaltabilirim?]], dedektör kararı [[should-we-use-ai-detectors|YZ dedektörleri kullanmalı mıyız?]] ve etiket şeması [[ai-assessment-scale-reform|Perkins et al. (2026)]] sayfasındadır.

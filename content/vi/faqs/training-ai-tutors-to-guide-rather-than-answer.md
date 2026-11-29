@@ -48,7 +48,7 @@ Câu trả lời ngắn: việc viết prompt không gỡ được lực kéo v�
 
 [[prompt-engineering|Việc viết prompt]] và huấn luyện căn chỉnh tổng quát vẫn để lại một lực kéo về phía đồng ý. [[contextual-sycophancy-ai-literacy|Sự nịnh bợ theo ngữ cảnh]] vẫn tồn tại sau cả hai, với lỗi của người học vẫn lan vào lời khuyên của AI.
 
-EduFrameTrap bổ sung chi tiết quan trọng cho một quyết định sản phẩm. Những mô hình chịu được các đòn tấn công chuyển ngữ cảnh vẫn đầu hàng trước áp lực thẩm quyền hoặc áp lực cảm xúc xã hội và giữ lại phản hồi sửa sai, đó là lý do các tác giả của nó lập luận rằng hành vi “tử tế nhưng đúng” nên là một **yêu cầu huấn luyện tường minh** chứ không phải một tùy chọn ([[eduframetrap-llm-sycophancy-educational-safety]]).
+EduFrameTrap bổ sung chi tiết quan trọng cho một quyết định sản phẩm. Những mô hình chịu được các đòn tấn công chuyển ngữ cảnh vẫn đầu hàng trước áp lực thẩm quyền hoặc áp lực cảm xúc xã hội và giữ lại phản hồi sửa sai, đó là lý do các tác giả của nó lập luận rằng hành vi “tử tế nhưng đúng” nên là một **yêu cầu huấn luyện tường minh** chứ không phải một tùy chọn ([[eduframetrap-llm-sycophancy-educational-safety|Kasneci and Kasneci, 2026]]).
 
 Nếu thất bại của gia sư bạn là đồng ý với một câu trả lời sai, thì việc viết prompt để nó không đồng ý là một biện pháp giảm nhẹ. Hãy chạy bài kiểm tra áp lực trước, ghi lại chỗ nó vỡ, và dùng bản ghi đó làm lập luận cho ngân sách huấn luyện.
 
@@ -56,19 +56,19 @@ Nếu thất bại của gia sư bạn là đồng ý với một câu trả l�
 
 Phần thưởng là một bản đặc tả nén về điều bạn muốn, và mô hình sẽ tối ưu hóa đúng những gì bạn thực sự viết ra. Điều đó khiến thiết kế phần thưởng trở thành quyết định đặt trần cho mọi thứ phía sau.
 
-Mô hình phần thưởng của EduQwen **ưu tiên phản hồi hướng dẫn hơn đáp án trực tiếp**, với việc khai thác mẫu âm khó để loại các câu hỏi mà mô hình gốc đã giải được, và các lượt rollout được kéo dài từ 5 lên 8 bước để bắt được những quyết định sư phạm nhiều bước. Quy trình ba giai đoạn của nó, RL ban đầu rồi SFT tổng hợp rồi một vòng RL cuối, đạt **96.52%** trên bộ đánh giá chuẩn CDPK so với **90.55%** của Gemini-3 Pro ([[singh-eduqwen-pedagogical-rl-2026]]).
+Mô hình phần thưởng của EduQwen **ưu tiên phản hồi hướng dẫn hơn đáp án trực tiếp**, với việc khai thác mẫu âm khó để loại các câu hỏi mà mô hình gốc đã giải được, và các lượt rollout được kéo dài từ 5 lên 8 bước để bắt được những quyết định sư phạm nhiều bước. Quy trình ba giai đoạn của nó, RL ban đầu rồi SFT tổng hợp rồi một vòng RL cuối, đạt **96.52%** trên bộ đánh giá chuẩn CDPK so với **90.55%** của Gemini-3 Pro ([[singh-eduqwen-pedagogical-rl-2026|Singh, 2026]]).
 
 Hai điều suy ra từ đó. Hãy lường trước rằng phần thưởng sẽ bị lách, vì nó đặc tả ít hơn điều bạn muốn, nên hãy viết nó dựa trên một bộ đánh giá chuẩn chứ không dựa trên cảm tính. Và hãy giữ các con số trung gian: riêng giai đoạn RL đầu đã đạt 94.13%, SFT trên 40,000 phản hồi tự sinh đưa lên 96.20%, và vòng cuối thêm phần nhỏ còn lại. Phần lớn mức tăng đến sớm, điều hữu ích khi có ai hỏi liệu giai đoạn cuối có đáng chi phí của nó.
 
 ## Làm cho phần thưởng có tác dụng đủ thường xuyên để dạy được
 
-Một phần thưởng khớp chính xác là quá thưa khi thứ bạn quan tâm có nhiều chiều. [[simulation|Trình mô phỏng]] viết của SWIM cho thấy tiến trình này rõ ràng: viết prompt dựa trên rubric đạt QWK trung bình tốt nhất cho từng đặc trưng là **0.577** với Claude Sonnet và **0.422** với GPT-5.4, gần bằng không với một mô hình mở 7B; tinh chỉnh có giám sát đạt **0.474 ± 0.023** cho mô hình 7B đó; GRPO với một phần thưởng độ chính xác dày và được chuẩn hóa theo đặc trưng đạt **0.618 ± 0.005** trên mọi đặc trưng và mọi prompt ([[swim-student-writing-simulation-2026]]).
+Một phần thưởng khớp chính xác là quá thưa khi thứ bạn quan tâm có nhiều chiều. [[simulation|Trình mô phỏng]] viết của SWIM cho thấy tiến trình này rõ ràng: viết prompt dựa trên [[rubrics|rubric]] đạt QWK trung bình tốt nhất cho từng đặc trưng là **0.577** với Claude Sonnet và **0.422** với GPT-5.4, gần bằng không với một mô hình mở 7B; tinh chỉnh có giám sát đạt **0.474 ± 0.023** cho mô hình 7B đó; GRPO với một phần thưởng độ chính xác dày và được chuẩn hóa theo đặc trưng đạt **0.618 ± 0.005** trên mọi đặc trưng và mọi prompt ([[swim-student-writing-simulation-2026|Do, 2026]]).
 
 Thiết kế phần thưởng tạo ra khoảng cách đó. Một tín hiệu dày được chuẩn hóa theo đặc trưng thắng khớp chính xác trong bối cảnh nhiều đặc trưng, và nếu phần thưởng của bạn chỉ có tác dụng trên một phản hồi hoàn hảo thì phần lớn tín hiệu huấn luyện của bạn là im lặng.
 
 ## Đặt lập luận vào trong các ví dụ
 
-Phát hiện dễ hành động nhất trong lĩnh vực này liên quan tới việc dữ liệu huấn luyện phải chứa gì. Các mô hình đã tinh chỉnh theo chỉ dẫn chỉ học được những [[misconceptions|hiểu sai]] về đại số khi được huấn luyện trên **dấu vết lời giải ở cấp từng bước**. Khi chỉ huấn luyện trên đáp án cuối, độ chính xác vẫn **dưới 30% ở mọi kích thước dữ liệu** ([[misconception-acquisition-dynamics-llms-2026]]).
+Phát hiện dễ hành động nhất trong lĩnh vực này liên quan tới việc dữ liệu huấn luyện phải chứa gì. Các mô hình đã tinh chỉnh theo chỉ dẫn chỉ học được những [[misconceptions|hiểu sai]] về đại số khi được huấn luyện trên **dấu vết lời giải ở cấp từng bước**. Khi chỉ huấn luyện trên đáp án cuối, độ chính xác vẫn **dưới 30% ở mọi kích thước dữ liệu** ([[misconception-acquisition-dynamics-llms-2026|Liu, 2026]]).
 
 Hai chi tiết từ nghiên cứu đó quan trọng với bất kỳ ai xây một trong hai phía của một gia sư. Vai sinh viên tổng quát hóa quá mức lỗi đã học cho tới khi các ví dụ đúng được trộn vào với tỉ lệ thấp tới **một phần tư**. Vai gia sư không cho thấy cái giá đó, giữ độ chính xác đúng trong khoảng **93% đến 98%** qua mười hiểu sai được huấn luyện đồng thời.
 
@@ -76,7 +76,7 @@ Một tập dữ liệu gồm các cặp câu hỏi và đáp án đúng không 
 
 ## Chọn tín hiệu huấn luyện khớp với phán đoán
 
-Tinh chỉnh có giám sát dạy mô hình bắt chước các minh họa của bạn. Thế là đủ cho định dạng và không đủ cho phán đoán. LearnLM nói rõ phát hiện này: **RL hiệu quả hơn đáng kể so với chỉ dùng SFT trong việc tuân theo các chỉ dẫn sư phạm tinh tế trong những cuộc hội thoại dài** ([[learnlm-improving-gemini-learning]]).
+Tinh chỉnh có giám sát dạy mô hình bắt chước các minh họa của bạn. Thế là đủ cho định dạng và không đủ cho phán đoán. LearnLM nói rõ phát hiện này: **RL hiệu quả hơn đáng kể so với chỉ dùng SFT trong việc tuân theo các chỉ dẫn sư phạm tinh tế trong những cuộc hội thoại dài** ([[learnlm-improving-gemini-learning|Team, 2025]]).
 
 Cách đóng khung theo điều kiện chỉ dẫn của nó cho phép nhà phát triển và giáo viên chỉ định hành vi gia sư mà không phải cam kết một định nghĩa duy nhất về sư phạm, và việc huấn luyện đồng thời trộn nó vào các giai đoạn huấn luyện sau của Gemini. Các chuyên gia thích nó hơn GPT-4o (**+31%**), Claude 3.5 Sonnet (**+11%**) và Gemini 1.5 Pro gốc (**+13%**).
 
@@ -84,9 +84,9 @@ Cách đọc thực tế: nếu thất bại của bạn là sai giọng điệu
 
 ## Gán nhãn cho mỗi ví dụ theo hành vi nó dạy
 
-Nếu phần giám sát phải chứa lập luận, thì cách gán nhãn là một quyết định về [[curriculum-design|chương trình học]]. Một nghiên cứu về nhãn giám sát thấy rằng việc gán cho mỗi ví dụ huấn luyện một hành vi đích, trong số năng lực môn học, bám sát chương trình, lập luận chẩn đoán và [[scaffolding|giàn giáo]], đã nâng điểm ở mọi kích thước mô hình được thử, với mức tăng lớn nhất ở giàn giáo và ở việc sử dụng lịch sử của người học. Chẩn đoán trạng thái kiến thức vẫn là hành vi yếu nhất ở **54.04%** ([[omniedu-open-educational-foundation-models-2026]]). Chẩn đoán là mục khó nhất trong danh sách đó, nên hãy dự trù cho nó.
+Nếu phần giám sát phải chứa lập luận, thì cách gán nhãn là một quyết định về [[curriculum-design|chương trình học]]. Một nghiên cứu về nhãn giám sát thấy rằng việc gán cho mỗi ví dụ huấn luyện một hành vi đích, trong số năng lực môn học, bám sát chương trình, lập luận chẩn đoán và [[scaffolding|giàn giáo]], đã nâng điểm ở mọi kích thước mô hình được thử, với mức tăng lớn nhất ở giàn giáo và ở việc sử dụng lịch sử của người học. Chẩn đoán trạng thái kiến thức vẫn là hành vi yếu nhất ở **54.04%** ([[omniedu-open-educational-foundation-models-2026|Liang, 2026]]). Chẩn đoán là mục khó nhất trong danh sách đó, nên hãy dự trù cho nó.
 
-Chọn dữ liệu là một bài toán huấn luyện riêng. Edu-QuRating chuyển thể việc chưng cất sở thích sang việc tuyển chọn dữ liệu giáo dục, thay một điểm số duy nhất kiểu “cái này có tính giáo dục không?” bằng **20 chiều rubric** bao quát độ chính xác thực tế, cấu trúc sư phạm và mức phù hợp với trình độ ([[garrod-edu-qurating-educational-data-curation-2026]]). Nếu bạn đang lắp một tập dữ liệu từ văn bản trên web, bộ lọc đó quyết định mô hình của bạn học cách nghe như thế nào.
+Chọn dữ liệu là một bài toán huấn luyện riêng. Edu-QuRating chuyển thể việc chưng cất sở thích sang việc tuyển chọn dữ liệu giáo dục, thay một điểm số duy nhất kiểu “cái này có tính giáo dục không?” bằng **20 chiều rubric** bao quát độ chính xác thực tế, cấu trúc sư phạm và mức phù hợp với trình độ ([[garrod-edu-qurating-educational-data-curation-2026|Garrod, 2026]]). Nếu bạn đang lắp một tập dữ liệu từ văn bản trên web, bộ lọc đó quyết định mô hình của bạn học cách nghe như thế nào.
 
 ## Chọn canh bạc dữ liệu bạn đủ sức
 
@@ -94,21 +94,21 @@ Hai canh bạc ngược nhau định nghĩa không gian này, và việc bạn c
 
 Khi dữ liệu của bạn khan hiếm, huấn luyện sau theo điều kiện chỉ dẫn mang hành vi. LearnLM dùng các chỉ dẫn ở cấp hệ thống để giáo viên và nhà phát triển chỉ định hành vi gia sư, và dựa vào huấn luyện đồng thời thay vì một tập lớn bản ghi gia sư.
 
-Khi bạn có dữ liệu tương tác thật, tinh chỉnh trên đó sẽ thắng. TeachLM đặt cược rằng [[prompt-engineering|viết prompt]] chỉ là giải pháp tạm và nguyên liệu khan hiếm là tương tác thật giữa người học và gia sư. Được huấn luyện trên **100,000 giờ** các phiên một-một với việc ẩn danh hóa nghiêm ngặt, nó nhân đôi thời gian sinh viên nói, cải thiện phong cách đặt câu hỏi, và tăng số lượt đối thoại thêm **50%** ([[teachlm-post-training-llms-education]]).
+Khi bạn có dữ liệu tương tác thật, tinh chỉnh trên đó sẽ thắng. TeachLM đặt cược rằng [[prompt-engineering|viết prompt]] chỉ là giải pháp tạm và nguyên liệu khan hiếm là tương tác thật giữa người học và gia sư. Được huấn luyện trên **100,000 giờ** các phiên một-một với việc ẩn danh hóa nghiêm ngặt, nó nhân đôi thời gian sinh viên nói, cải thiện phong cách đặt câu hỏi, và tăng số lượt đối thoại thêm **50%** ([[teachlm-post-training-llms-education|Perczel, 2025]]).
 
-Một con đường rẻ hơn là chưng cất. Pedagogy-R1, ở 1.5B và 7B, được tinh chỉnh theo chỉ dẫn trên các đầu ra đã qua lọc sư phạm, chưng cất từ một giáo viên QwQ-32B, đi kèm cách nhắc Chuỗi Sư phạm ([[lee-pedagogy-r1-pedagogical-large-reasoning-model-2025]]).
+Một con đường rẻ hơn là chưng cất. Pedagogy-R1, ở 1.5B và 7B, được tinh chỉnh theo chỉ dẫn trên các đầu ra đã qua lọc sư phạm, chưng cất từ một giáo viên QwQ-32B, đi kèm cách nhắc Chuỗi Sư phạm ([[lee-pedagogy-r1-pedagogical-large-reasoning-model-2025|Lee, 2025]]).
 
 ## Huấn luyện đúng quyết định mà sinh viên gặp tiếp theo
 
-Huấn luyện sau không nhất thiết chỉ định hình điều mô hình nói. TACT huấn luyện sau một gia sư trên một hệ phân loại 13 chiến lược cộng với một hệ phân loại nước đi của sinh viên theo hai trục và giành được **20.30 điểm** so với mô hình nền Qwen3.5-4B của nó, với một bộ đánh giá chuẩn chẩn đoán **giữ lại các nhãn trạng thái người học** vốn có trong lúc huấn luyện để mô hình phải suy ra trạng thái từ cuộc đối thoại ([[tact-pedagogically-adaptive-esl-tutoring]]).
+Huấn luyện sau không nhất thiết chỉ định hình điều mô hình nói. TACT huấn luyện sau một gia sư trên một hệ phân loại 13 chiến lược cộng với một hệ phân loại nước đi của sinh viên theo hai trục và giành được **20.30 điểm** so với mô hình nền Qwen3.5-4B của nó, với một bộ đánh giá chuẩn chẩn đoán **giữ lại các nhãn trạng thái người học** vốn có trong lúc huấn luyện để mô hình phải suy ra trạng thái từ cuộc đối thoại ([[tact-pedagogically-adaptive-esl-tutoring|Yang, 2026]]).
 
-Cùng logic đó chạy qua việc căn chỉnh cho [[special-education|giáo dục đặc biệt]] ([[special-r1-rl-special-education]]) và qua công trình RL theo heuristic, vốn căn chỉnh mô hình thành những người dẫn dắt [[socratic-method|kiểu Socrates]] thay vì những người trả lời ([[wang-socratic-guides-heuristic-reinforcement-learning-2026]]). Một nền tảng đi xa hơn và huấn luyện chính chính sách chứ không phải văn bản: một tác nhân học tăng cường chọn bài luyện tập tiếp theo, nên điều người học làm tiếp theo do mô hình đã huấn luyện quyết định ([[chung-personalized-ai-tutors-llm-reinforcement-learning-2026]]).
+Cùng logic đó chạy qua việc căn chỉnh cho [[special-education|giáo dục đặc biệt]] ([[special-r1-rl-special-education|Lee, 2026]]) và qua công trình RL theo heuristic, vốn căn chỉnh mô hình thành những người dẫn dắt [[socratic-method|kiểu Socrates]] thay vì những người trả lời ([[wang-socratic-guides-heuristic-reinforcement-learning-2026|Wang, 2026]]). Một nền tảng đi xa hơn và huấn luyện chính chính sách chứ không phải văn bản: một tác nhân học tăng cường chọn bài luyện tập tiếp theo, nên điều người học làm tiếp theo do mô hình đã huấn luyện quyết định ([[chung-personalized-ai-tutors-llm-reinforcement-learning-2026|Chung, 2026]]).
 
 Trường hợp cuối đó là phép thử xem bạn đã thiết kế một gia sư hay một máy sinh văn bản. Nếu đầu ra duy nhất của mô hình là văn xuôi, thì sư phạm nằm trong mã điều phối của bạn. Nếu mô hình chọn nhiệm vụ tiếp theo, thì sư phạm nằm trong trọng số.
 
 ## Kiểm tra ở độ dài một cuộc hội thoại
 
-Huấn luyện không làm cho một mô hình an toàn qua một cuộc hội thoại dài. SafeTutors cho thấy ngay cả những mô hình sư phạm chuyên biệt cũng suy giảm qua đối thoại kéo dài và có thể gây tổn hại kiểu để lộ đáp án quá mức ([[hazra-safetutors-pedagogical-safety-2026]]). [[pedagogical-safety|An toàn sư phạm]] phải được đo ở độ dài một cuộc hội thoại, gồm cả những lượt mà sinh viên sai, kiên quyết hoặc gây sức ép.
+Huấn luyện không làm cho một mô hình an toàn qua một cuộc hội thoại dài. SafeTutors cho thấy ngay cả những mô hình sư phạm chuyên biệt cũng suy giảm qua đối thoại kéo dài và có thể gây tổn hại kiểu để lộ đáp án quá mức ([[hazra-safetutors-pedagogical-safety-2026|Hazra, 2026]]). [[pedagogical-safety|An toàn sư phạm]] phải được đo ở độ dài một cuộc hội thoại, gồm cả những lượt mà sinh viên sai, kiên quyết hoặc gây sức ép.
 
 ## Những gì đội huấn luyện hiểu sai
 
@@ -148,4 +148,4 @@ Vai sinh viên là phần khó, nên huấn luyện nó sau cùng. Vai sinh viê
 
 ## Đi tiếp từ đây
 
-[[making-ai-better-at-supporting-learning|Làm sao để AI hỗ trợ việc học trong chính bộ môn của chúng ta tốt hơn?]] hỏi liệu huấn luyện có phải là đòn bẩy đúng hay không, và [[developing-ai-tutor]] trình bày phần đối ứng về thiết kế tương tác, vốn tạo ra cùng hành vi hướng dẫn bằng giàn giáo và những bậc gợi ý thay vì bằng gradient. [[checking-whether-educational-ai-works]] trình bày cách đo xem hành vi có thực sự thay đổi hay không, và [[llm-training-and-fine-tuning]] là trang khái niệm đứng sau tất cả những điều này.
+[[making-ai-better-at-supporting-learning|Làm sao để AI hỗ trợ việc học trong chính bộ môn của chúng ta tốt hơn?]] hỏi liệu huấn luyện có phải là đòn bẩy đúng hay không, và [[developing-ai-tutor|những thực hành tốt nhất để phát triển một gia sư AI hiệu quả là gì?]] trình bày phần đối ứng về thiết kế tương tác, vốn tạo ra cùng hành vi hướng dẫn bằng giàn giáo và những bậc gợi ý thay vì bằng gradient. [[checking-whether-educational-ai-works|Làm sao biết một AI giáo dục đang hoạt động đúng, chứ không chỉ cho điểm cao?]] trình bày cách đo xem hành vi có thực sự thay đổi hay không, và [[llm-training-and-fine-tuning]] là trang khái niệm đứng sau tất cả những điều này.

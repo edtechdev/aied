@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-11-07"
     agent: hermes-agent
 connected_concepts: [information-and-media-literacy, librarians, ai-literacy, digital-divide, governance, generative-ai, higher-ed]
-connected_articles: [ayinde-ai-academic-libraries-systematic-review-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026]
+connected_articles: [kolawole-ai-library-employment-competencies-review-2026, ogungbo-ai-library-services-integrative-review-2026, ayinde-ai-academic-libraries-systematic-review-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026]
 ---
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
@@ -41,7 +41,7 @@ connected_articles: [ayinde-ai-academic-libraries-systematic-review-2026, mirza-
 
 पुस्तकालय शिक्षा-प्रणाली का वह हिस्सा है जो हमेशा सूचना-पहुँच के काम में रहा है, इसीलिए AI वहाँ नई चीज़ के बजाय आपूर्ति-शृंखला में बदलाव के रूप में पहुँचता है। इस पेज पर दो साहित्य मिलते हैं। एक पुस्तकालयों को अपनाने वालों के रूप में अध्ययन करता है: वे AI के साथ क्या कर रहे हैं, क्या रोकता है, और काम तकनीकी सेवाओं, संदर्भ, संग्रह, परिचालन, निर्देश और स्टाफ़-विकास में कैसे बँटा है। दूसरा पुस्तकालयों को अवसंरचना के रूप में अध्ययन करता है: वह जगह जहाँ विद्यार्थी और जनता खोज से मिलते ही हैं, और इसलिए जहाँ खोज से संश्लेषण की ओर बदलाव सबसे पहले महसूस होता है।
 
-यह पेज जानबूझकर [[librarians]] से अलग है, जो लोगों और उनकी पेशेवर भूमिका को कवर करता है, और [[information-and-media-literacy]] से भी, जो उस निर्माण को कवर करता है जो वे पढ़ाते हैं। यह पेज संस्था के बारे में है: उसकी सेवाएँ, उसकी प्रणालियाँ, उसका स्टाफ़िंग मॉडल और उसका सार्वजनिक दायित्व।
+यह पेज जानबूझकर [[librarians|पुस्तकालय अधिकारी]] से अलग है, जो लोगों और उनकी पेशेवर भूमिका को कवर करता है, और [[information-and-media-literacy|सूचना और मीडिया साक्षरता]] से भी, जो उस निर्माण को कवर करता है जो वे पढ़ाते हैं। यह पेज संस्था के बारे में है: उसकी सेवाएँ, उसकी प्रणालियाँ, उसका स्टाफ़िंग मॉडल और उसका सार्वजनिक दायित्व।
 
 ## AI पुस्तकालय-संचालन में कैसे प्रवेश करता है
 

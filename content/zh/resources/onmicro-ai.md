@@ -36,7 +36,7 @@ connected_concepts: [teacher-ai-competency, learning-design, open-source, intell
 
 ## 你能用它做什么
 
-应用可嵌入 Canvas、Moodle、Blackboard 或任何 [[edtech-platform|支持 LTI 的平台]]，成绩与访问权限可以同步；已发布的示例包括一个医患沟通 [[simulation]]、一个在学生进入下一步之前先评分的案例研究反馈应用，以及一个简短的语言练习挑战。使用分析正是该项目给出的优先选择应用而非定制 [[conversational-ai|聊天机器人]]的理由：设计好的流程可以被观察和修订，而开放式聊天做不到。可以选择各大模型提供方的模型，平台还会追踪每个应用的运行成本。
+应用可嵌入 Canvas、Moodle、Blackboard 或任何 [[edtech-platform|支持 LTI 的平台]]，成绩与访问权限可以同步；已发布的示例包括一个医患沟通 [[simulation|模拟]]、一个在学生进入下一步之前先评分的案例研究反馈应用，以及一个简短的语言练习挑战。使用分析正是该项目给出的优先选择应用而非定制 [[conversational-ai|聊天机器人]]的理由：设计好的流程可以被观察和修订，而开放式聊天做不到。可以选择各大模型提供方的模型，平台还会追踪每个应用的运行成本。
 
 ## 适用对象
 

@@ -1,7 +1,7 @@
 ---
 title: "Hoe kan AI samenwerkend leren in mijn cursus ondersteunen of schaden?"
 created: "2026-11-24T08:05:00-05:00"
-updated: "2026-11-24T12:01:45-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 connected_faqs: [group-work-ai, asynchronous-online-courses-ai]
 weight: 80
@@ -15,7 +15,7 @@ level: [higher ed, k 12]
 confidence: medium
 contributors: [editor]
 translation_of: faqs/ai-help-hurt-collaborative-learning
-source_updated: "2026-11-24T08:05:00-05:00"
+source_updated: "2026-11-26T04:20:00-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 ai_assist:
   - model: meituan/longcat-2.5:free
@@ -26,101 +26,95 @@ ai_assist:
 
 *Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker.*
 
-Twee studenten leveren een groepsrapport in dat geen van beiden kan verklaren. Een derde groep produceert een vlakke consensus waarin niemand heeft gediscussieerd, omdat het snelst plausibele antwoord het eerst kwam en het instrument het makkelijk maakte om te stoppen met zoeken. Een vierde voert zijn hele onderhandeling in één gedeeld chatvenster, en je kunt niet zeggen of ze samen dachten of prompts achter elkaar doorstuurden.
+Twee studenten leveren een groepsrapport in dat geen van beiden kan uitleggen. Een derde groep produceert een vlakke consensus waar niemand tegenin is gegaan, omdat het snelst plausibele antwoord er als eerste was en de tool het gemakkelijk maakte om te stoppen met zoeken. Een vierde voert de hele onderhandeling in één gedeeld chatvenster, en je kunt niet zien of ze samen dachten of prompts in de rij zetten.
 
-Het eerlijke antwoord is dat het bewijs de voordelen van AI bij samenwerkend leren ondersteunt en de meeste risico's conceptueel laat. Goed ondersteund is dat AI de coördinatie kan versnellen, ideeën kan aanleveren, feedback kan geven en de drempel voor deelname aan een discussie kan verlagen. Wat veel minder vaststaat, is dat het de interactie beschermt waar die winsten afhangen, en het sterkste ontwerpsignaal in de literatuur is dat efficiëntiewinst en interactieverlies hetzelfde mechanisme kunnen zijn ([[wei-perkins-genai-student-collaboration-scoping-2026|Wei en Perkins, 2026]]). De bruikbare vraag is dus niet of AI toegestaan moet worden, maar waar in het werk van de groep het denkt en waar het alleen tekst rondschuift.
+Het eerlijke antwoord is dat het bewijs de voordelen van AI in samenwerkend leren ondersteunt en de meeste risico's conceptueel laat. Wat goed onderbouwd is, is dat AI de coördinatie kan versnellen, ideeën kan aanreiken, feedback kan geven en de drempel om aan een discussie deel te nemen kan verlagen. Wat veel minder vaststaat, is dat zij de interactie beschermt waarop die winst berust, en het sterkste ontwerpsignaal in de literatuur is dat efficiëntie en interactieverlies hetzelfde mechanisme kunnen zijn ([[wei-perkins-genai-student-collaboration-scoping-2026|Wei en Perkins, 2026]]). De nuttige vraag is dus niet of AI moet worden toegestaan, maar waar in het werk van de groep zij het denken doet en waar zij alleen tekst verplaatst.
+
+Wat volgt is het of en het waarom: wat het onderzoek laat zien, hoe sterk elke bewering is, en hoe je herkent in welk patroon je groep zit. [[group-work-ai]] beantwoordt wat je er in de opdracht zelf aan doet — de formulering van de brief, de AI-verklaring, de volgorde en de rubric.
 
 ## De korte versie
 
-**1.** Zet het instrument neer waar de gedeelde regulatie van de groep plaatsvindt, niet waar individuele onderdelen worden geschreven.
+**1.** De voordelen zijn gemeten; de meeste schade wordt betoogd. Groepskennis, ideeëngeneratie, reflectief denken, coördinatie en feedback zijn empirisch onderbouwd. Zorg over privacy, transparantie, bias en nauwkeurigheid wordt grotendeels conceptueel besproken.
 
-**2.** Maak van de prompt een groepsartefact. Een gedeeld document of gedeeld interface geeft je iets om te lezen en de groep iets om over te twisten; privé-prompten geeft elk lid een andere assistent en niemand een gemeenschappelijke registratie.
+**2.** Ondersteuning werkt als zij cognitief, op groepsniveau, kort en gestuurd door het systeem of de docent is. Dat is het profiel dat in 83 gepoolde studies effecten opleverde, en het tegenovergestelde is het profiel dat dat niet deed.
 
-**3.** Geef AI een expliciete rol die tegenspraak ondersteunt in plaats van overeenstemming, zoals het tegenargument dat voorkomt dat een snelle consensus sluit.
+**3.** De winst en het verlies delen een mechanisme. AI comprimeert de onderhandeling die gedeeld begrip oplevert, dus snelheid en interactieverlies komen samen, tenzij de onderhandeling als verplicht werk opnieuw wordt ingebouwd.
 
-**4.** Bescherm één fase waarin het hele team moet praten, en zorg dat die fase iets oplevert dat je verzamelt.
+**4.** Ondoorzichtigheid is meer een synchronieprobleem dan een toolprobleem. Synchrone groepen die één interface delen, onderhandelen openlijk over de tool; asynchrone groepen prompten privé en wassen de output voordat ze die delen.
 
-**5.** Vereis in online en asynchroon werk het besluitspoor: prompts, bewerkingen en wie die heeft bijgedragen, want dat is de enige versie van het proces die je ooit zult zien.
+**5.** Homogenisering is het stille risico. Meer innovatieve suggesties per verzoek verhoogden de algehele innovativiteit van deelnemers niet, en de ideeën convergeerden naar een smallere set.
 
-**6.** Houd één component vrij die elk lid alleen beantwoordt, zodat een groepscijfer een benadering blijft van begrip in plaats van van wie het beste schreef.
+**6.** Een agent kan veranderen wie er spreekt; hij verandert zelden wat de groep besluit. Prompting start het monitoren en maakt het werk niet af.
 
-## Waar de hulp echt is
+## Wat de gepoolde evidentie zegt
 
-[[gao-adaptive-support-collaborative-learning-meta-2026|Gao et al. (2026)]] bundelden 83 experimentele en quasi-experimentele studies naar adaptieve ondersteuning in [[collaborative-learning|samenwerkend leren]], gerapporteerd in 80 artikelen tussen 2004 en 2023, en vonden een middelgroot positief effect. De winsten waren ongelijk verdeeld op een manier die aansluit bij wat docenten echt willen: groot voor individuele kennis, middelgroot voor groepsproducten en groepsprocessen, klein voor affect, en afwezig voor ervaren cognitieve belasting. De voorwaarden die sterke van zwakke interventies scheidden, waren consistent: cognitieve triggers zoals voorkennis en foutpatronen werkten beter dan sociale of affectieve, gericht zijn op de gezamenlijke activiteit van de groep werkte beter dan gericht zijn op individuen, systeem- of docentcontrole klopte leerling- en gedeelde controle, en korte episodes klopten zowel eenmalige sessies als implementaties van een maand of langer.
+[[gao-adaptive-support-collaborative-learning-meta-2026|Gao et al. (2026)]] poolde 83 experimentele en quasi-experimentele studies naar adaptieve ondersteuning in [[collaborative-learning|samenwerkend leren]], gerapporteerd in 80 artikelen tussen 2004 en 2023, en vond een middelgroot positief effect. De winsten waren ongelijk verdeeld op een manier die aansluit bij wat docenten werkelijk willen: groot voor individuele kennis, middelgroot voor groepsproducten en groepsprocessen, klein voor affect, en afwezig voor ervaren cognitieve belasting.
 
-Lees dat als een ontwerpbrief in plaats van een vonnis. Ondersteuning gericht op wat de groep samen doet, uitgelokt door wat haar leden weten, kort arriveert en zich dan terugtrekt, is het profiel dat effecten opleverde. Ondersteuning die gevoelens monitort of het hele semester draait, is het profiel dat dat niet deed.
+De voorwaarden die sterke van zwakke interventies scheidden, waren consistent:
 
-Drie mechanismen komen herhaaldelijk naar voren. Ideeëngeneratie en alternatieve oplossingen zijn het vaakst gerapporteerde voordeel, en [[llm-critical-thinking-teamwork-review|Martínez-Peláez et al. (2025)]] voegen een nuttige omkeer toe: grote taalmodellen leveren vaak onvolledig of onjuist materiaal, wat studenten dwingt het te bevragen, te verifiëren en te verbeteren in plaats van te accepteren. Lagere deelnamebarrières zijn belangrijk voor stillere leden. En [[genai-counter-learner-groupthink-2025|Wiss et al. (2025)]] laten een rol zien die niets met schrijven te maken heeft: hun CALIE-agent nam deel aan twaalf interprofessionele teams in een virtuele sessie van [[problem-based-learning|probleemgestuurd leren]] en werd gevraagd om controversiële standpunten in te brengen en groepsdenken tegen te gaan. Onder 158 ondervraagden uit zeven masterprogramma's in de gezondheidsberoepen rapporteerden studenten dat de agent de groepsdynamiek verbeterde, kritisch denken en engagement stimuleerde en het potentieel van groepsdenken beperkte.
+- **Cognitieve triggers verslaan sociale of affectieve.** Voorkennis en foutpatronen leverden effecten op; monitoren hoe studenten zich voelden niet.
+- **De gezamenlijke activiteit van de groep verslaat het individu.** Ondersteuning gericht op wat de groep samen doet, presteerde beter dan ondersteuning gericht op haar leden.
+- **Systeem- of docentsturing verslaat leerlingsturing en gedeelde sturing.** De tool of de docent laten beslissen wanneer ondersteuning komt, werkte beter dan dat aan studenten overlaten.
+- **Korte episodes verslaan lange implementaties.** Korte adaptieve ondersteuning presteerde beter dan zowel eenmalige sessies als implementaties van een maand of langer.
 
-## Waar de schade zit en hoe stevig zij is
+Lees dat als een ontwerpbrief in plaats van een vonnis. Ondersteuning die wordt uitgelokt door wat leden weten, gericht is op hun gezamenlijke werk, kort arriveert en zich dan terugtrekt, is het profiel dat effecten opleverde.
 
-De schadekant is als bewijs dunner en als risico dikker, en het is de moeite waard om ze te scheiden.
+## Waarom de hulp en de schade hetzelfde mechanisme delen
 
-Interactieverlies is de beter ondersteunde bezorgdheid. AI-gemedieerde communicatie comprimeert onderhandeling en collectieve zingeving: de groep bereikt een coherent resultaat terwijl ze minder van het gesprek besteedt dat er een produceert. Efficiëntiewinst en interactieverlies kunnen hetzelfde mechanisme zijn, dus je krijgt de snelheid zelden zonder het verlies, tenzij je de onderhandeling als verplichte arbeid opnieuw inbouwt ([[wei-perkins-genai-student-collaboration-scoping-2026|Wei en Perkins, 2026]]).
+[[wei-perkins-genai-student-collaboration-scoping-2026|Wei en Perkins (2026)]] bekeken 18 Engelstalige studies die tussen januari 2023 en maart 2025 zijn gepubliceerd. Zij rapporteren de voordelenkant als empirisch onderbouwd en de risicokant als grotendeels conceptueel, waarbij het meeste onderzoek kortlopend is en er weinig longitudinaal werk bestaat naar groepsdynamiek of cognitieve ontwikkeling.
 
-Ondoorzichtigheid is de tweede, en online is hij erger. [[xu-genai-collaborative-space-2026|Xu et al. (2026)]] observeerden en interviewden 27 hoger-onderwijsstudenten door de lens van gedistribueerde cognitie, en het contrast loopt langs de synchronielijn. In synchrone groepen die op één gedeelde generatieve AI-interface werkten, hielden teams gedeeld bewustzijn in stand, construeerden prompts samen, behandelden de chat als gedeeld extern geheugen en onderhandelden openlijk over de rol van het instrument. In asynchrone teamwerk gebruikten studenten het instrument individueel en herschreven of ontdeden ze uitvoer voordat ze die deelden, waardoor de invloed van AI op beslissingen ondoorzichtig en moeilijk te traceren werd. Dezelfde studenten, hetzelfde instrument, andere zichtbaarheid.
+De dragende bevinding is een afweging, geen lijst. Groepswerk werd efficiënter, met minder vraag naar communicatie, onderhandeling en collectieve zingeving. Efficiëntiewinst en interactieverlies kunnen hetzelfde mechanisme zijn, wat betekent dat je de snelheid niet krijgt zonder het verlies, tenzij je de onderhandeling als verplicht werk opnieuw inbouwt.
 
-De derde is homogenisering en offloading. Het gerandomiseerde bewijs waar Wei en Perkins op terugvinden, toonde dat AI innovatiere suggesties produceerde zonder de algehele innovativiteit van de deelnemers significant te verhogen, terwijl het ideeën homogeniseerde en [[cognitive-offloading|cognitieve offloading]] uitlokte. Een groep kan sneller convergeren naar een smallere set antwoorden, wat op goede coördinatie lijkt.
+Die ene zin beslist de meeste ontwerpvragen die volgen. Zij is ook de reden dat het antwoord niet ‘meer AI’ of ‘minder AI’ is: hetzelfde gebruik kan een groep beter materiaal laten produceren en tegelijk het proces uithollen dat het materiaal van hen maakte.
 
-Ten slotte is er de moderatiestrik. Een agent die gevraagd wordt de groep te reguleren, kan het proces beginnen en er toch in mislukken het af te ronden. [[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts et al. (2026)]] voerden een Wizard-of-Oz-studie uit waarin een metacognitieve agent 14 groepen leraren in opleiding tijdens een 60-minuten-onderzoekstaak prompts gaf. Groepen startten na 55% van de prompts enige regulatie, maar een gedeelde strategische verandering volgde slechts in 9 van de 58 gevallen, met 7% gedeeltelijk. Prompts over het ontbreken van een gedeeld perspectief werden het minst geaccepteerd en riepen open verdediging op. [[chen-genai-team-moderator-cscl-shared-regulation-2026|Chen et al., 2026]] testten een soortgelijk idee positiever: gedurende 16 weken met 64 bachelorstudenten verhoogde een adaptieve agent voor [[self-regulated-learning|sociaal gedeelde regulatie]] de gelijkheid van participatie ten opzichte van statische werkbladen, maar niet de intensiteit van het gesprek. Beide wijzen dezelfde kant op, en het is een smalle bewering: een agent kan verdelen wie spreekt, en prompting alleen verandert zelden wat de groep besluit te doen.
+## Waar de schade vaststaat, en waar zij alleen wordt betoogd
 
-## Ontwerp het gebruik van AI door de groep, in plaats van het toe te staan of te verbieden
+De schadekant is dunner als bewijs en dikker als risico, en dat verschil doet ertoe wanneer je een ontwerpkeuze tegenover een collega verdedigt.
 
-Start bij de fase, niet bij de cursus. Benoem de stadia die AI-open zijn en de stadia die juist zonder AI moeten worden uitgewerkt, en zeg in één zin per stadium waarom. Het patroon van Gao et al. suggereert dat de AI-open fasen degene zijn die alternatieven produceren en feedback geven, en de beschermde fasen degene waarin de groep beslist wat ze denkt.
+**Vastgesteld: interactieverlies.** AI-gemedieerde communicatie comprimeert onderhandeling en collectieve zingeving. De groep komt tot een samenhangende output terwijl zij minder van het gesprek besteedt dat er een oplevert.
 
-Maak de onderhandeling dan zichtbaar. [[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya en Yildiz Durak (2026)]] classificeerden 18 ChatGPT-4o-gemedieerde wiskundige modelleeractiviteiten tegen de vier kenmerken van [[sociocultural-learning|sociaal gedeelde regulatie]] en de collectieve behoeften van de [[self-determination-theory|zelfdeterminatietheorie]], en rapporteerden dat het instrument competentie en autonomie goed bediende maar tekort schoot bij verbondenheid. Dat is een concreet argument om van de groep te eisen dat ze over het instrument praten in plaats van het alleen maar te gebruiken, want de behoefte die het meest onvervuld blijft, is degene die niemand noemt.
+**Vastgesteld: ondoorzichtigheid in asynchroon werk.** [[xu-genai-collaborative-space-2026|Xu et al. (2026)]] observeerden en interviewden 27 studenten uit het hoger onderwijs door de lens van gedistribueerde cognitie, en het contrast loopt langs de synchronielijn. In synchrone groepen die op één gedeelde generatieve AI-interface werkten, hielden teams gedeeld bewustzijn vast, construeerden zij prompts samen, behandelden zij de chat als gedeeld extern geheugen en onderhandelden zij openlijk over de rol van de tool. In asynchroon teamwerk gebruikten studenten de tool individueel en herschreven of ontlabelden zij outputs voordat ze die deelden, waardoor de invloed van AI op beslissingen ondoorzichtig en moeilijk traceerbaar werd. Dezelfde studenten, dezelfde tool, andere zichtbaarheid.
 
-Geef het instrument een rol met een functieomschrijving. Conceptassistent, advocaat van de duivel, samenvatter van de eigen tekst van de groep of uitlegger van het concept van een lid produceren allemaal ander gedrag. De counter-learner van Wiss et al. is het duidelijkste voorbeeld van een rol die gekozen is om overeenstemming moeilijker in plaats van makkelijker te maken.
+**Deels vastgesteld: homogenisering en offloading.** Het gerandomiseerde bewijs waarop Wei en Perkins zich baseren, vond dat AI meer innovatieve suggesties opleverde zonder de algehele innovativiteit van deelnemers significant te verhogen, terwijl het ideeën homogeniseerde en [[cognitive-offloading|cognitieve offloading]] uitlokte. Een groep kan sneller convergeren naar een smallere set antwoorden, wat op goede coördinatie lijkt.
 
-Voor [[project-based-learning|projectmatig]] en [[problem-based-learning|probleemgestuurd]] leren kun je het instrument afbeelden op de fasen die de regulatie dragen. [[ai-project-hybrid-learning-self-regulated-2026|Priyambudi et al. (2026)]] bouwden een projectmatig hybride model dat vooruitdenken, uitvoering en zelfreflectie afbeeldt op projectsyntax, waarbij AI optreedt als metacognitieve scaffolding en een cognitieve gesprekspartner in plaats van een inhoudelijke bron. Hun uitgangspunt was leerzaam: onder 65 studenten Engelse literatuur lag zelfregulerend leren gemiddeld op 2.21 op een 4-puntschaal, slechts 24.4% stelde leerdoelen en 17.8% evalueerde zichzelf. Het instrument was gericht op de fasen die studenten al oversloegen, en dat is het deel dat generaliseert.
+**Betoogd, niet aangetoond: de moderatiestrik.** Een agent die gevraagd wordt de groep te reguleren, kan het proces beginnen en het niet afmaken. [[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts et al. (2026)]] gaven 14 groepen aanstaande docenten tijdens een onderzoeksopdracht van 60 minuten prompts: groepen startten na 55% van de prompts enige regulatie, maar een gedeelde strategische verandering volgde slechts in 9 van de 58 gevallen, met 7% gedeeltelijk. Prompts over een ontbrekend gedeeld perspectief werden het minst geaccepteerd en riepen openlijke verdediging op. [[chen-genai-team-moderator-cscl-shared-regulation-2026|Chen et al. (2026)]] testten een vergelijkbaar idee positiever: over 16 weken met 64 bachelorstudenten verhoogde een adaptieve agent voor [[self-regulated-learning|sociaal gedeelde regulatie]] de gelijkheid van participatie ten opzichte van statische werkbladen, zij het niet de intensiteit van het gesprek.
 
-## Online en asynchroon groepswerk
+## Welke rollen de interactie veranderen
 
-Het asynchrone geval heeft een eigen ontwerp nodig, omdat de zichtbare gedeelde interface precies datgene verdwijnt. Xu et al. vonden dat studenten die asynchroon werkten AI individueel gebruikten en uitvoer opschudden voordat ze die deelden, zodat de echte redenering van de groep nooit de gedeelde ruimte bereikte.
+Rollen doen meer dan toestemming, omdat een rol bepaalt wat de tool met het gesprek doet. Vier zijn gedocumenteerd.
 
-Praktische antwoorden:
+**Ideeëngeneratie en alternatieven** is het vaakst gerapporteerde voordeel, en [[llm-critical-thinking-teamwork-review|Martínez-Peláez et al. (2025)]] voegen een nuttige omkering toe: grote taalmodellen leveren vaak onvolledig of onjuist materiaal, wat studenten dwingt het te bevragen, te verifiëren en te verbeteren in plaats van het te accepteren. Het voordeel hangt af van de verificatierespons, niet van de output.
 
-- Vereis het promptlog als levering, in een gedeeld bestand met tijdstempels, zodat het AI-gebruik van de groep leesbaar wordt in plaats van afgeleid.
-- Geef elk lid een roulerende rol op de gedeelde draad, zoals vraagsteller, scepticus of samenvatter, zodat één persoon niet de enige tussenpersoon van de groep met het instrument is.
-- Voer een synchroon controlepunt uit, ook een kort, waarop de groep afstemt wat het instrument parallel heeft geproduceerd. Die afstemming is de interactie die het asynchrone formaat weghaalt.
-- Gebruik vroeg kleine, begrensde taken, in lijn met de bevinding van Gao et al. dat korte adaptieve episodes zowel eenmalige sessies als semestrelange implementaties overtroffen.
+**Bewuste tegenspraak** is het minst intuïtief en het best gedocumenteerd. [[genai-counter-learner-groupthink-2025|Wiss et al. (2025)]] brachten twaalf interprofessionele teams samen in een virtuele sessie van [[problem-based-learning|probleemgestuurd leren]] met een agent die was geprompt om controversiële standpunten in te brengen en groepsdenken tegen te gaan. Onder 158 respondenten uit zeven masteropleidingen in de gezondheidsberoepen rapporteerden studenten een betere groepsdynamiek, gestimuleerd kritisch denken en meer betrokkenheid, en beperkt groepsdenken.
 
-De kanttekening is dat niets hiervan als pakket is getest. Xu et al. is een kwalitatieve studie met 27 studenten, en de ontwerpaanbevelingen zijn gevolgtrekkingen uit wat de asynchrone groepen niet konden zien.
+**Metacognitieve scaffolding van het proces** is waar het bewijs het meest voorwaardelijk is. [[ai-project-hybrid-learning-self-regulated-2026|Priyambudi et al. (2026)]] legden vooruitdenken, uitvoering en zelfreflectie op projectfasen, waarbij AI als scaffolding en cognitieve gesprekspartner fungeerde in plaats van als inhoudsbron. Hun nulmeting is het nuttige deel: onder 65 studenten Engelse literatuur lag zelfregulerend leren gemiddeld op 2,21 op een schaal van 4, stelde slechts 24,4% leerdoelen en evalueerde 17,8% zichzelf. Zij richtten de tool op fasen die studenten al oversloegen.
 
-## Wat docenten hierover verkeerd doen
+**Verbondenheid is wat de tool niet levert.** [[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya en Yildiz Durak (2026)]] classificeerden 18 door ChatGPT-4o bemiddelde wiskundige modelleeractiviteiten tegen [[sociocultural-learning|sociaal gedeelde regulatie]] en de [[self-determination-theory|zelfdeterminatietheorie]], en vonden dat de tool competentie en autonomie diende maar tekortschoot bij verbondenheid. De behoefte die het vaakst onvervuld blijft, is degene die niemand benoemt, wat een argument is om de groep over de tool te laten praten in plaats van haar alleen te gebruiken.
 
-Een permissief cursusbeleid bepaalt wat groepen doen. Hetzelfde institutionele beleid produceerde tegenstrijdige groepsconclusies afhankelijk van de taak en de risicobeleving van de groep, dus de beslissing ligt in de opdracht, of de docent dat wil of niet.
+## Hoe je herkent wat er in je cursus gebeurt
 
-Meer AI betekent betere samenwerking. Het bewijs ondersteunt voordelen en laat de risicokant grotendeels conceptueel, maar de specifieke schades hierboven zijn voldoende om interactie te beschermen in plaats van gebruik te maximaliseren.
+Je hebt geen studie nodig om het patroon te zien. Deze vijf signalen wijzen op specifieke mechanismen, en elk ervan heeft een klein antwoord dat één lesuur kost.
 
-De groep prompts geven om te reguleren lost het op. Roberts et al. maten een grote kloof tussen geaccepteerde prompts en gewijzigde strategieën. Prompting start monitoring; het rondt het werk niet af.
+**Het gesprek herhaalt de chat.** Leden herhalen de output in plaats van ertegenin te gaan, en verschillende groepen komen op dezelfde formulering uit. Dat is homogenisering, en het antwoord is een fase van tegenspraak met een verplicht artefact.
 
-Een gedeelde map betekent een gedeeld proces. De registraties die overleven, zijn degene die de groep daar heeft neergelegd. Vraag naar het besluitartefact, niet naar het archief.
+**Het eerste plausibele antwoord beëindigt de discussie.** Niemand houdt een minderheidsstandpunt lang genoeg vast om het te toetsen. Dat is het risico op groepsdenken waartegen Wiss et al. ontwierpen, en het antwoord is één lid aanwijzen dat de andere kant moet bepleiten.
 
-Een agent houdt de groep op koers. Chen et al. vonden herverdeling van participatie, niet meer ervan, en Roberts et al. vonden dat prompts over gedeeld perspectief weerstand oproepen. Positionering telt meer dan aanwezigheid.
+**Prompts worden geaccepteerd en er verandert niets.** Studenten zijn het erover eens dat de groep onsamenhangend werkt en gaan daarna op dezelfde manier door. Roberts et al. maten precies deze kloof, en het antwoord is een beslissingsartefact in plaats van nog een prompt.
 
-## De bezwaren die je zult horen
+**Niemand noemt de tool als het over het werk gaat.** De groep bespreekt inhoud en nooit de rol van de assistent. Het verbondenheidstekort van Kaya en Yildiz Durak wijst hierheen, en het antwoord is vijf minuten over waar de tool voor dient.
 
-**"Groepswerk is al oneerlijk, en AI maakt het erger."** Het eerlijkheidsprobleem is ouder dan het instrument, en AI maakt een deel goedkoper: één lid kan nu alleen een plausibel onderdeel produceren. Individuele controlepunten en een zichtbaar proces hebben een ontwerpgrondslag, en geen van beide heeft aangetoond free-riding te verminderen.
+**Parallel privéprompten, opgeschoond voor het delen.** Dat is de asynchrone fout die Xu et al. documenteerden, en zij is onzichtbaar in het eindproduct. Het antwoord is een gedeeld promptlogboek of een synchroon controlepunt.
 
-**"Ik kan op dit deelnemersaantal geen proces beoordelen."** Je hoeft niet alles te beoordelen. Beoordeel het artefact dat alleen bestaat als het proces plaatsvond: het promptlog, de onderhandelingsverklaring, de korte individuele uitleg. Alle drie zijn begrensd.
+Voor de versie van deze antwoorden op opdrachtniveau — wat je in de brief schrijft, wat de verklaring vraagt, hoe je de fasen ordent, wat er in de rubric komt — zie [[group-work-ai]].
 
-**"Studenten zullen privé prompten, wat ik ook voorschrijf."** Sommigen zullen dat. Ontwerp voor het zichtbare geval, en behandel het privégeval als onbekend in plaats van als wangedrag dat opgepakt moet worden.
+## Waar het bewijs dun is
 
-**"Is dit niet een beleidsvraag voor de faculteit?"** De faculteit stelt de standaard vast. Hij kan je opdracht niet sequenceren, de fasen niet kiezen of beslissen waar de prompts leven.
+- **Geen controlevergelijkingen.** Niets hier toetst een groep waarin AI is toegestaan tegen een groep zonder AI op samenwerkingsuitkomsten, dus de ontwerpaanbevelingen zijn gevolgtrekkingen uit mechanismen, geen gemeten effecten.
+- **De risicokant is grotendeels conceptueel.** Wei en Perkins zeggen expliciet dat zorgen over privacy, transparantie, bias en nauwkeurigheid vaker worden besproken dan aangetoond.
+- **De steekproeven zijn klein en beslaan één cursus.** Zevenentwintig studenten, 14 groepen, 64 bachelorstudenten, 158 respondenten, 65 studenten: dat zijn patronen om tegen je eigen cursus te toetsen, geen verdelingen om te verwachten.
+- **Korte looptijden.** De meeste studies lopen van één sessie tot één semester, en geen enkele volgt een cohort lang genoeg om te laten zien of samenwerkingsgewoonten overdragen naar werk zonder de tool.
+- **Agentstudies meten perceptie evenzeer als gedrag.** Wiss et al. rapporteren wat studenten over groepsdynamiek zeiden; Roberts et al. codeerden wat groepen deden. Lees ze als verschillende soorten beweringen.
 
-## Wat je deze week kunt doen
+## Waar je verder kunt gaan
 
-**1.** Kies één aankomende groepstaak en markeer twee fasen als AI-vrij, met een reden in één zin per fase.
-
-**2.** Beslis waar de prompts zullen leven, en schrijf dat als eis in plaats van voorkeur in de briefing.
-
-**3.** Voeg een tegenargumentstap toe: vijf minuten waarin één lid argumenteert tegen het huidige leidende antwoord van de groep, met of zonder AI.
-
-**4.** Voeg bij online of asynchroon groepswerk het promptlog toe aan de inleverchecklist.
-
-**5.** Voeg één individueel controlepunt aan het beoordelingsschema toe, beoordeeld op begrip van een onderdeel dat de student niet heeft opgesteld.
-
-## Waarheen vervolgens
-
-[[group-work-ai]] behandelt de omgang met AI in groeps- en samenwerkingsopdrachten, inclusief sequencing en beoordeling. [[collaborative-learning|Samenwerkend leren]] draagt het onderliggende onderzoek over wat groepswerk productief maakt, en [[metacognition|metacognitie]] en [[self-regulated-learning|zelfregulerend leren]] behandelen de individuele capaciteiten waar het groepsproces op steunt. [[online-teaching-and-learning|Online lesgeven en leren]] behandelt de context op afstand, [[pedagogical-patterns|pedagogische patronen]] behandelen de terugkerende ontwerpen die deze opdrachten gebruiken, en [[asynchronous-online-courses-ai|asynchrone online cursussen]] behandelt het formaat waarin AI-gebruik het snelst onzichtbaar wordt.
+[[group-work-ai]] is de begeleidende pagina: zij vertaalt het mechanisme hierboven naar de formulering van de brief, een ingeleverde AI-verklaring, een volgorde die opdeling weerstaat en rubricregels. [[collaborative-learning|Samenwerkend leren]] bevat het onderliggende onderzoek naar wat groepswerk productief maakt, [[metacognition|metacognitie]] en [[self-regulated-learning|zelfregulerend leren]] behandelen de individuele vermogens waarop de groep steunt, en [[online-teaching-and-learning|Online onderwijzen en leren]] en [[asynchronous-online-courses-ai|asynchrone online cursussen]] behandelen het format waarin AI-gebruik het snelst onzichtbaar wordt.

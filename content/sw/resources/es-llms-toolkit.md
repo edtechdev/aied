@@ -47,4 +47,4 @@ Seti ya zana ni mfano wa awali wa utafiti, si muunganisho wa LMS au huduma ya uf
 
 ## Dhana Zilizounganishwa
 
-[[intelligent-tutoring]], [[llm]], [[agentic-ai]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]
+[[intelligent-tutoring|Ufafanuzi wa akili bandia]], [[llm|mifano mikubwa ya lugha]], [[agentic-ai|akili bandia inayojitegemea]], [[knowledge-tracing|ufuatiliaji wa maarifa]], [[assessment|tathmini]], [[explainable-ai|AI inayoelezekana]]

@@ -2,14 +2,15 @@
 title: "Millaista osaamista opetushenkilöstö tarvitsee tekoälyn suhteen?"
 created: "2026-08-25T09:20:00-04:00"
 connected_faqs: [faculty-development-ai, ai-save-instructor-time, top-10-findings-ai-education-instructors]
+connected_podcasts: [orchestrators-not-sages]
 weight: 70
 foundations: [ai-literacy, educational-development, teacher-role, teacher-ai-competency]
 audience: [faculty developers, instructors]
 level: [adult learning]
-updated: "2026-11-15T16:23:55-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 type: faq
 translation_of: faqs/faculty-ai-competencies
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-28T19:00:00-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -60,7 +61,7 @@ Kysely voidaan jopa ennustaa liian hyvin. [[moreira-choez-explainable-ml-faculty
 
 Opettajien [[agentic-ai|moniagenttisten]] työnkulkujen tutkimus antaa toisen syyn testata kysymisen sijaan: järjestelmäajattelu, pedagogiset uskomukset ja [[self-efficacy|minäpystyvyys]] ovat vuorovaikutuksessa tekoälyn integraatiossa, joten sama istunto laskeutuu eri tavoin kahdelle opettajalle, joilla on sama aine taustallaan. Se puoltaa eriyttämistä ja on vastaan sitä kaikille sopivaa työkalutyöpajaa, jota useimmat oppilaitokset vetävät.
 
-Halpa versio suoriutumisen arvioinnista on tehtävä, ei mittari. Pyydä jokaista osallistujaa tuomaan yksi tehtävänanto, muokkaamaan sitä mallin kanssa istunnon aikana ja puolustamaan muokkaus kollegalleen: mikä muuttui, mitä se nyt arvioi, mistä opiskelijaa ei enää voi arvostella. Siihen menee kaksikymmentä minuuttia, ja se kertoo sinulle enemmän kuin mikään päivän päätteeksi täytettävä arviointiasteikko.
+Halpa versio suoriutumisen arvioinnista on tehtävä, ei mittari. Pyydä jokaista osallistujaa tuomaan yksi tehtävänanto, muokkaamaan sitä mallin kanssa istunnon aikana ja puolustamaan muokkaustaan kollegalleen: mikä muuttui, mitä se nyt arvioi, mistä opiskelijaa ei enää voi arvostella. Siihen menee kaksikymmentä minuuttia, ja se kertoo sinulle enemmän kuin mikään päivän päätteeksi täytettävä arviointiasteikko. Vertailumuunnos testaa samaa terävämmällä kontrastilla: pyydä osallistujia suunnittelemaan tunti, anna mallin luonnostella sama tunti ja pyydä sitten selittämään, minkä he pitivät, muuttivat tai hylkäsivät. [[yip-preservice-lesson-planning-genai-judgement-2026|Yip ym. (2027)]] toteuttivat tuon sekvenssin 18 opettajaopiskelijalle ja löysivät kolme pysyvää kuviota — opettajakeskeiset traditionalistit, valikoivat yhteistyöntekijät ja esiinnousevat strategistit — jotka seurasivat aiempaa kokemusta ja käsityksiä siitä, kenen vastuulla tunti on, eivät kehotetaituruutta. Kaksi rajaa on syytä ottaa huomioon, jos otat sen käyttöön: tehtävä tuottaa näyttöä arvioivasta päättelystä mutta ei yhteistä standardia sen arvioimiseen, ja se on tutkimushaastattelun protokolla, ei validoitu mittari.
 
 ## Odota heikon kohdan olevan integraatio
 
@@ -84,7 +85,7 @@ Laadun paraneminen ei todista, että käytäntö on sisäistetty. Kolmetoista op
 
 ## Kata roolin osat opetuksen ulkopuolelta
 
-Osaaminen on myös institutionaalinen kysymys, ja useimmat viitekehykset vastaavat siihen vain osittain. [[crompton-faculty-technology-integration-standards-2026|Suunnittelupohjainen tutkimus, jossa oli 114 osallistujaa 28 yhdysvaltalaisessa oppilaitoksessa ja 11 maassa]], tuotti kuusi opetushenkilöstön teknologiastandardia, jotka kattavat koko akateemisen roolin: opettaja, koordinaattori, johtaja, tutkija, oppija ja osallistuja. Kirjoittajien syy niiden rakentamiseen on se hyödyllinen osa. Olemassa olevat viitekehykset ([[tpack]], [[samr-model|SAMR]]) ja kasvattajastandardit (ISTE, UNESCO, DigCompEdu) käsittelevät [[k-12|perusopetuksen]] opettajia tai kattavat vain opetuksen ulottuvuuden.
+Osaaminen on myös institutionaalinen kysymys, ja useimmat viitekehykset vastaavat siihen vain osittain. [[crompton-faculty-technology-integration-standards-2026|Suunnittelupohjainen tutkimus, jossa oli 114 osallistujaa 28 yhdysvaltalaisessa oppilaitoksessa ja 11 maassa]], tuotti kuusi opetushenkilöstön teknologiastandardia, jotka kattavat koko akateemisen roolin: opettaja, koordinaattori, johtaja, tutkija, oppija ja osallistuja. Kirjoittajien syy niiden rakentamiseen on se hyödyllinen osa. Olemassa olevat viitekehykset ([[tpack|teknologis-pedagoginen aineenosasisältöosaaminen]], [[samr-model|SAMR]]) ja kasvattajastandardit (ISTE, UNESCO, DigCompEdu) käsittelevät [[k-12|perusopetuksen]] opettajia tai kattavat vain opetuksen ulottuvuuden.
 
 Opetuksen kehittäjälle se kehystää pyynnön uudelleen. Laitos, joka pyytää tekoälytyöpajaa opettajilleen, kysyy yhdestä kuudesta roolista. Saman laitoksen koordinaattorit tekevät ohjelmatason päätöksiä, sen tutkijat kirjoittavat näillä työkaluilla ja sen johtajat hyväksyvät hankintoja. Yksi istunto ei voi palvella heitä kaikkia, ja sen teeskenteleminen on se, miten ohjelmaan saadaan korkea osallistumisluku eikä lainkaan muutosta käytännössä.
 
@@ -132,4 +133,4 @@ Vastustus on täytettävä tietoaukko. Riskin karttaminen ennusti aikomusta nega
 
 ## Minne seuraavaksi
 
-Opiskelijoihin suunnattu vastine on [[incorporating-ai-literacy]], ja [[ai-literacy-evidence]] kattaa sen, kuinka vahva tuo lukutaidon näyttöpohja on. Opettajille suunnatun yhteenvedon tutkimuksesta löydät kohdasta [[top-10-findings-ai-education-instructors]]; [[teacher-ai-competency|Opettajan tekoälyosaaminen]] ja [[educational-development|Opetuksen kehittäminen]] kantavat viitekehysmateriaalin, ja [[course-ai-policy]] on se asiakirja, jonka suurin osa tästä kehittämistyöstä lopulta tuottaa.
+Opiskelijoihin suunnattu vastine on [[incorporating-ai-literacy|miten sisällytän tekoälylukutaidon kurssiini?]], ja [[ai-literacy-evidence|mitä näyttöä tekoälylukutaidon interventioista korkeakoulutuksessa on?]] kattaa sen, kuinka vahva tuo lukutaidon näyttöpohja on. Opettajille suunnatun yhteenvedon tutkimuksesta löydät kohdasta [[top-10-findings-ai-education-instructors|mitkä ovat 10 keskeistä löydöstä tekoälyn koulutustutkimuksesta, jotka opettajan pitäisi tietää?]]; [[teacher-ai-competency|Opettajan tekoälyosaaminen]] ja [[educational-development|Opetuksen kehittäminen]] kantavat viitekehysmateriaalin, ja [[course-ai-policy|miten kirjoitan kurssin tekoälykäytännön ja viestin siitä opiskelijoille?]] on se asiakirja, jonka suurin osa tästä kehittämistyöstä lopulta tuottaa.

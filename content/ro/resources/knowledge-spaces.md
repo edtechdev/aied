@@ -46,4 +46,4 @@ Depozitul este licențiat MIT și poate fi clonat liber, dar nu este un instrume
 
 ## Concepte conexe
 
-[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design]], [[intelligent-tutoring]]
+[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design|designul curriculumului]], [[intelligent-tutoring]]

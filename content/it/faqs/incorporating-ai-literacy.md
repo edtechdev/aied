@@ -2,6 +2,7 @@
 title: "Come posso integrare l'alfabetizzazione sull'IA nel mio corso?"
 created: "2026-10-14T21:55:00-04:00"
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
+connected_podcasts: [friction-is-your-friend]
 weight: 86
 foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
@@ -47,7 +48,7 @@ Il punto essenziale: aggiungi un passo a un lavoro che già valuti, in cui gli s
 
 ## Non aggiungere una lezione, aggiungi un passo a un lavoro che già valuti
 
-La mossa istituzionale predefinita è un modulo a sé stante, di solito all'inizio del semestre, su come funzionano i [[llm|grandi modelli linguistici]] e su come scrivere i prompt. La sintesi [[ai-literacy]] sostiene un assetto diverso: gli studenti sviluppano un'alfabetizzazione più utile quando usano, interrogano, verificano, criticano e decidono sull'IA dentro compiti autentici del corso, ripetutamente. Il movimento verso la valutazione critica è più evidente dove quelle esperienze sono sostenute e incorporate invece che erogate una volta sola ([[ai-literacy-continuum-higher-education|A Practical Five-Stage Continuum for AI Literacy in Higher Education]]).
+La mossa istituzionale predefinita è un modulo a sé stante, di solito all'inizio del semestre, su come funzionano i [[llm|grandi modelli linguistici]] e su come scrivere i prompt. La sintesi [[ai-literacy|alfabetizzazione sull'IA]] sostiene un assetto diverso: gli studenti sviluppano un'alfabetizzazione più utile quando usano, interrogano, verificano, criticano e decidono sull'IA dentro compiti autentici del corso, ripetutamente. Il movimento verso la valutazione critica è più evidente dove quelle esperienze sono sostenute e incorporate invece che erogate una volta sola ([[ai-literacy-continuum-higher-education|A Practical Five-Stage Continuum for AI Literacy in Higher Education]]).
 
 L'evidenza [[quantitative-research|quantitativa]] punta nella stessa direzione. Una [[liu-ai-literacy-interventions-meta-analysis-2026|meta-analisi di 59 interventi di alfabetizzazione all'IA]] ha trovato gli effetti più grandi per le pedagogie integrate e riflessive. Avverte anche che gli interventi centrati sulla conoscenza mostrano effetti *misurati* più grandi di quelli che puntano a competenze, atteggiamenti o etica. Tienilo presente quando scegli cosa misurare.
 
@@ -57,7 +58,7 @@ Il beneficio dipende anche dalla [[prior-knowledge|conoscenza pregressa]]. Gli s
 
 ## Falli impegnare prima che lo strumento risponda
 
-Prima il pensiero, poi l'IA. Chiedi agli studenti di formare un'interpretazione, una soluzione, un argomento, una previsione o una bozza iniziale prima di consultare qualcosa. Poi confrontano il loro pensiero con l'output, nominano le concordanze e le discrepanze, verificano le affermazioni e decidono cosa adottare. Questo impedisce allo strumento di sostituirsi al lavoro cognitivo che il compito esiste per sviluppare, che è la preoccupazione dietro [[cognitive-offloading]] e [[ai-misuse-learning-harm]]: la prestazione immediata può migliorare mentre l'apprendimento indipendente peggiora.
+Prima il pensiero, poi l'IA. Chiedi agli studenti di formare un'interpretazione, una soluzione, un argomento, una previsione o una bozza iniziale prima di consultare qualcosa. Poi confrontano il loro pensiero con l'output, nominano le concordanze e le discrepanze, verificano le affermazioni e decidono cosa adottare. Questo impedisce allo strumento di sostituirsi al lavoro cognitivo che il compito esiste per sviluppare, che è la preoccupazione dietro [[cognitive-offloading|offloading cognitivo]] e [[ai-misuse-learning-harm|uso improprio dell'IA]]: la prestazione immediata può migliorare mentre l'apprendimento indipendente peggiora.
 
 Ciò che accade senza quella struttura è ben documentato. Lo studio presage-process-product di Yan et al. su 38 studenti universitari ha trovato che il 76,32% si affidava a un pattern a turno unico: chiedi, ottieni una risposta, fermati, e il 78,94% integrava l'IA generativa solo prima di iniziare o dopo aver steso la bozza. Anche gli studenti orientati alla padronanza ricadevano su processi di superficie. Gli autori chiamano il risultato paradosso dell'efficienza, dove la velocità si guadagna a spese del lavoro cognitivo che costruisce gli schemi, e citano uno studente: "la velocità con cui te lo dimentichi è anche molto alta". Collocano la causa in un vuoto istituzionale, dove i docenti vietano di copiare ma raramente insegnano un uso produttivo ([[yan-cognitive-outsourcing-genai-assessments-2026|From cognitive outsourcing to reallocation]]).
 
@@ -163,4 +164,4 @@ La fiducia è un proxy utilizzabile. Autodichiarazione e prestazione divergono i
 
 ## Dove andare ora
 
-[[ai-literacy-evidence|What is the evidence on AI literacy interventions in higher education?]] è la valutazione onesta di quanto sia solida questa base e dove si assottiglia. [[how-ai-impacts-students]] copre il lato studente, [[verify-ai-output]] copre l'abitudine alla verifica di cui gli studenti hanno bisogno, e [[ai-literacy-assessment-misalignment]] è il posto dove andare se stai costruendo la misura anziché la lezione. [[cognitive-offloading]] spiega il meccanismo sotto la regola dell'impegnarsi prima.
+[[ai-literacy-evidence|What is the evidence on AI literacy interventions in higher education?]] è la valutazione onesta di quanto sia solida questa base e dove si assottiglia. [[how-ai-impacts-students|Qual è l'impatto dell'IA sugli studenti?]] copre il lato studente, [[verify-ai-output|come insegno agli studenti a verificare l'output dell'IA?]] copre l'abitudine alla verifica di cui gli studenti hanno bisogno, e [[ai-literacy-assessment-misalignment|Zhang (2026)]] è il posto dove andare se stai costruendo la misura anziché la lezione. [[cognitive-offloading|Offloading cognitivo]] spiega il meccanismo sotto la regola dell'impegnarsi prima.

@@ -2,14 +2,15 @@
 title: "Aké kompetencie potrebujú vysokoškolskí učitelia v súvislosti s AI?"
 created: "2026-08-25T09:20:00-04:00"
 connected_faqs: [faculty-development-ai, ai-save-instructor-time, top-10-findings-ai-education-instructors]
+connected_podcasts: [orchestrators-not-sages]
 weight: 70
 foundations: [ai-literacy, educational-development, teacher-role, teacher-ai-competency]
 audience: [faculty developers, instructors]
 level: [adult learning]
-updated: "2026-11-15T16:27:26-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 translation_of: faqs/faculty-ai-competencies
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-28T19:00:00-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:

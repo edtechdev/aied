@@ -1,8 +1,9 @@
 ---
 title: "Öğrencilerin YZ’ye Aşırı Güvenmesini Nasıl Önlerim?"
 created: "2026-10-14T10:36:01-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 connected_faqs: [study-with-ai, verify-ai-output, asynchronous-online-courses-ai, ai-disabled-neurodivergent-learners]
+connected_podcasts: [design-dont-detect]
 weight: 80
 type: faq
 foundations: [cognitive-offloading, reducing-ai-misuse]
@@ -13,7 +14,7 @@ research_method: [literature review, experiment]
 audience: [instructors, instructional designers]
 level: [higher ed, secondary, k 12]
 translation_of: faqs/reducing-over-reliance
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-11-27T18:15:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -133,6 +134,16 @@ Bu etiketler görevinizi de teşhis eder. Bir sınıfın çoğu yürütücü kul
 
 İstemin ifadesi konumundan daha az önemli. Üniteden önce öğrenciye neyin zor olmasını beklediğini ve nedenini sorun. Ünite sırasında hangi adımda tıkandığını ve ne denediğini sorun. Proje sonu yansıtması çoğunlukla ne olduğunu kaydeder, bu yüzden bu kadar az şey değiştirir. Tahmini çalışmayla aynı sayfada tutun, böylece sondaki karşılaştırma hiçbir dosyalama gerektirmez.
 
+## Öğrenciler bunu tanımayı öğrenebilir mi?
+
+Evet, planlama açısından önemli bir şartla. Öğrenciler bir aracın kendileri yerine düşündüğünü fark etmeyi öğrenebilir, ama beceri aracı daha çok kullanmaktan değil, çıktıyı bir standarda karşı yargılama alıştırmasından gelir. İyi bir yanıtın ölçütleri hiç verilmemiş bir öğrencinin, modelin yanıtını karşılaştıracağı bir şeyi yoktur. [[yu-verification-without-criteria-2026|Yu ve ark. (2026)]] bu sonucu ölçütsüz doğrulama diye adlandırıyor.
+
+65 çalışmalık incelemeleri neredeyse her çalışmada izleme ve değerlendirme buldu, ama bir YZ çıktısının hangi ölçütlerle yargılanacağını öğrencilere öğreten tek bir çalışma bulamadı. Müdahaleler duraklamaları ve açıklamaları istemledi; bu, karşılaştıracak bir standart olmadan yansıtma görüntüsü üretebilir. Pratik sonuç şu: ölçütleri ilk sorgudan önce belirtin, sonra öğrenciden bunları çıktıya uygulamasını isteyin.
+
+Eğitim kanıtı umut verici ve dolaylı. [[ai-literacy-evidence|YZ okuryazarlığı kanıtları]], bir disiplin görevinin içine yerleştiğinde ve birden fazla kez yürütüldüğünde daha büyük kazanç üretiyor; beş aşamalı süreklilik ise doğrulanmış değil, uygulamaya dayalı. [[suazo-cognitive-offloading-critical-autonomy-review-2026|Suazo ve ark. (2026)]], sonucu teknolojiden çok pedagoji ve değerlendirme tasarımının belirlediğini buldu. Buradaki hiçbir çalışma, öğrencilerin bu tanımayı haftalar sonra desteksiz bir göreve taşıyıp taşımadığını sınamıyor. Onu ölçülebilir bir bahsi olan öğretilebilir bir rutin olarak ele alın: sorgudan önce bir ölçüt cümlesi, çıktıdan sonra bir kontrol ve açığın daralıp daralmadığını görmek için desteksiz bir karşılaştırma.
+
+Bu rutinin öğrenciye dönük sürümü [[study-with-ai|çalışma pratiği]] sayfasında.
+
 ## Riskin kümelenmesini bekleyin
 
 [[lodge-loble-cognitive-offloading-2026|Lodge ve Loble (2026)]] riski ön bilgide ve öz düzenlemede konumlandırıyor ve bir **üstbilişsel [[equity-in-ai-education|hakkaniyet]] açığı** adlandırıyor: YZ'yi iyi kullanmak, acemilerin sahip olmadığı kaynakları gerektirir; yani alıştırmaya en çok ihtiyaç duyan öğrenciler, öğrenmenin kendisini devretmeye en yatkın olanlar. Avustralyalı öğrencilerin %80'inin YZ'yi zaten kullandığını ve ortaokulun erken sınıflarındaki öğretmenlerin üçte ikisinin kullandığını aktarıyorlar (OECD 2025).
@@ -147,7 +158,7 @@ Bağlam kişi kadar önemli ve bağlamın bir kısmını dersiniz denetler. [[ai
 
 Bu derlemde hiçbir şey, belirli bir aşırı güven müdahalesinin farklı ortamlarda ya da dönemlerde tutup tutmadığını sınamıyor. Önce düşün, N = 196 olan tek bir deneye dayanıyor. Yanıtı esirgeme sonucu kendi denemesinden değil [[brcic-effortless-trap-productive-struggle-2026|Brcic ve Frljic'in (2026)]] sentezinden geliyor. Sürtünme savı yeni veri içermeyen kavramsal bir yorum. [[ai-overreliance-complex-adaptive-system-2026|Biswas (2026)]] modelin sınırlarını söylüyor: dışsal ve durağan YZ kalitesi, sabit bir ağ, biçimselleştirilmiş doğrulama. Gerçek değerleri kestirmek, görev başına doğrulama oranlarının, toplumsal kanıt gücünün ve güvenin doğrulanmış kullanıma karşı doğrulanmamış kullanımdan sonra nasıl güncellendiğinin boylamsal izlerini gerektirir.
 
-Ölçüm en zayıf halka olmayı sürdürüyor. Anket tasarımları baskın ve hem [[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich (2025)]] hem de [[genai-over-reliance-learning-2026|Gao, Sun ve Khan (2026)]] boylamsal ve deneysel izleme çağrısı yapıyor. [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE'un [[educational-measurement|psikometrisi]] yok ve yetişkinler için kuruldu. Hakkaniyet açığının öğretimle kapatılıp kapatılamayacağı gösterilmiş değil, kuramsallaştırılmış durumda.
+Ölçüm en zayıf halka olmayı sürdürüyor. Anket tasarımları baskın ve hem [[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich (2025)]] hem de [[genai-over-reliance-learning-2026|Gao, Sun ve Khan (2026)]] boylamsal ve deneysel izleme çağrısı yapıyor. [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE'un]] [[educational-measurement|psikometrisi]] yok ve yetişkinler için kuruldu. Hakkaniyet açığının öğretimle kapatılıp kapatılamayacağı gösterilmiş değil, kuramsallaştırılmış durumda.
 
 Geriye makul ve ucuza mal olan bir bahis kalıyor. Bir ödevi değiştirin, desteksiz ölçümü koruyun ve destekli ile desteksiz çalışma arasındaki açığın daralıp daralmadığına bakın. Bu sayıların gücüne dayanarak bir dersi baştan kurmayın.
 
@@ -177,7 +188,7 @@ Geriye makul ve ucuza mal olan bir bahis kalıyor. Bir ödevi değiştirin, dest
 
 **"Zayıf öğrenciler desteksiz kontrolden geçemeyecek mi?"** Bazen geçemeyecekler ve bu sonuç bir hüküm değil bilgidir. Sınıfın çoğunun geçemediği araçsız bir kontrol, performansı alıştırmanın taşıdığını söyler; bilmeniz gereken şey de buydu. Onu kanıt olarak tartın, ortaya çıkardığı şeyi yeniden öğretin ve paralel bir görevde ikinci bir deneme sunun. Buradaki hiçbir çalışma, başarısız bir desteksiz kontrolden sonra yeniden öğretmenin öğrenmeyi geri kazandırıp kazandırmadığını sınamıyor; o kısım sizin mesleki yargınız.
 
-**"Öğrencilerimin bazıları YZ'yi dürüst bir iskele olarak kullanıyor. Onları durdurmam mı gerekiyor?"** Hayır. Bir ipucu okuyup adımı deneyen ve sonucu kontrol eden öğrenci, araç kaldırıldığında ayakta kalan çoğaltıcı yük boşaltmayı yapıyor. İstediğiniz, o kullanımı açık tutan ve yürütücü sürümü daha az ödüllendirici kılan bir görev; bu da görevin neyi topladığı ve rubriğin neye ödediği meselesi.
+**"Öğrencilerimin bazıları YZ'yi dürüst bir iskele olarak kullanıyor. Onları durdurmam mı gerekiyor?"** Hayır. Bir ipucu okuyup adımı deneyen ve sonucu kontrol eden öğrenci, araç kaldırıldığında ayakta kalan çoğaltıcı yük boşaltmayı yapıyor. İstediğiniz, o kullanımı açık tutan ve yürütücü sürümü daha az ödüllendirici kılan bir görev; bu da görevin neyi topladığı ve [[rubrics|rubriğin]] neye ödediği meselesi.
 
 **"Kanıt zayıf, o zaman neden bir şey değiştireyim?"** Belirli yerlerde zayıf ve yukarıdaki sınırlar o yerleri adlandırıyor. Çalışmalar arasında tutarlı olan yön: yerleştirme, görünür kontrol ve desteksiz bir ölçüm. Desteksiz sonucu koruyarak değiştirilmiş tek bir ödev, bu temelde çalıştırılabilecek kadar küçük bir bahis.
 
@@ -195,4 +206,4 @@ Geriye makul ve ucuza mal olan bir bahis kalıyor. Bir ödevi değiştirin, dest
 
 ## Bundan sonra nereye
 
-Komşu soru, yani YZ'nin hiç öğrenme üretip üretmediği, [[does-ai-help-students-learn]] sayfasında ele alınıyor. [[reduce-ai-cheating]] dürüstlüğü ve tespitin sınırlarını, [[redesign-assessment-ai-era]] ise bu sayfanın varsaydığı değerlendirme mimarisini kapsıyor. Altındaki fikirler için [[cognitive-offloading]], [[metacognition]] ve [[desirable-difficulties]] sayfalarına bakın.
+Komşu soru, yani YZ'nin hiç öğrenme üretip üretmediği, [[does-ai-help-students-learn|YZ kullanmak gerçekten öğrencilerimin öğrenmesine yardımcı oluyor mu?]] sayfasında ele alınıyor. [[reduce-ai-cheating|Kursumda YZ ile aldatmayı nasıl azaltabilirim?]] dürüstlüğü ve tespitin sınırlarını, [[redesign-assessment-ai-era|notanın öğrencinin ne bildiği ya da ne yapabildiği konusunda hâlâ savunulabilir bir şey söylemesi i̇çin değerlendirmeyi nasıl yeniden tasarlarım?]] ise bu sayfanın varsaydığı değerlendirme mimarisini kapsıyor. Altındaki fikirler için [[cognitive-offloading|bilişsel yükü dışarı aktarma]], [[metacognition|metabiliş]] ve [[desirable-difficulties|i̇stenen zorluklar]] sayfalarına bakın.

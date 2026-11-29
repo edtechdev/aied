@@ -69,7 +69,6 @@ Obraz [[higher-ed|vysokoškolského vzdělávání]] je nejslabší částí dů
 
 Primární výuka má teď vlastní scoping review. [[gibson-neuro-inclusive-edtech-scoping-2026|Gibson, Tervola a Goodacre (2026)]] proscreenovali 3 340 záznamů v šesti databázích a zařadili 93 studií o EdTech pro neuroinkluzivní třídy na prvním stupni. Autismus byl nejstudovanějším profilem (n = 37, 39,8 %); rozšířená realita (n = 26), robotika (n = 14) a systémy řízené AI (n = 12) vedly mezi kategoriemi technologií, zatímco asistivní a přístupové technologie spadly pod 5 %. Sociální a komunikační výsledky i výsledky vzájemné interakce byly opomenuty; procesy návrhu nebyly uvedeny u 43,0 % studií, design vedený výzkumníky u 39,8 % a kodesign u 17,2 %, zatímco jen jedna studie (1,1 %) měla děti jako partnery v designu. Přehled neprokazuje, že nějaký produkt funguje; ukazuje, kde je primární evidence tenká a čí úsudek se počítá jako hodnota.
 
-
 ## Rozhodněte se, zda měníte design, nebo úpravu
 
 Univerzální design odstraňuje potřebu, aby se student sám identifikoval jako někdo, kdo potřebuje zvláštní opatření. Přiměřená úprava vyžaduje právě to a stigma je součástí nákladů. Když se tedy bariéra ukáže jako společná, změna designu je lepší koupě: zasáhne studenty, kteří se nikdy nepřihlásí.
@@ -158,4 +157,4 @@ Podporu nese nástroj a výuka je navíc. Soudní praxe považuje nevyučovaný 
 
 ## Kam dál
 
-[[universal-design-for-learning]] pokrývá designový přístup, který brání bariérám dřív, než vzniknou, [[assistive-technology]] vrstvu nástrojů, kterou student používá, [[accessibility]] to, zda formát lze vůbec vnímat a ovládat, a [[neurodiversity]] hledisko, které bere odlišnost jako rozmanitost, a ne deficit, to vše pod zastřešením [[inclusive-learning]]. [[reducing-over-reliance]] pokrývá nadměrnou závislost a inverzní efekty, které rozhodují o tom, zda nástroj pomáhá dál, a [[equity-ethics-pedagogical-safety-research|začlenění rovnosti, dostupnosti, soukromí, etiky a pedagogické bezpečnosti do výzkumu AIED]] pokrývá povinnosti na straně výzkumu.
+[[universal-design-for-learning]] pokrývá designový přístup, který brání bariérám dřív, než vzniknou, [[assistive-technology]] vrstvu nástrojů, kterou student používá, [[accessibility]] to, zda formát lze vůbec vnímat a ovládat, a [[neurodiversity]] hledisko, které bere odlišnost jako rozmanitost, a ne deficit, to vše pod zastřešením [[inclusive-learning]]. [[reducing-over-reliance|Jak zabránit tomu, aby studenti nadměrně spoléhali]] pokrývá nadměrnou závislost a inverzní efekty, které rozhodují o tom, zda nástroj pomáhá dál, a [[equity-ethics-pedagogical-safety-research|začlenění rovnosti, dostupnosti, soukromí, etiky a pedagogické bezpečnosti do výzkumu AIED]] pokrývá povinnosti na straně výzkumu.

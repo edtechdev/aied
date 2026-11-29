@@ -74,7 +74,7 @@ Rekomendasinya bersifat prosedural: pedoman yang jelas dan komprehensif apa pun 
 
 Tiga hal membuat pendidikan hukum lebih dari sekadar satu area mata pelajaran lagi.
 
-Metode kasus adalah salah satu anggota keluarga [[case-based-learning]] yang lebih luas; halaman itu membedakan kasus yang disiapkan dan diskusi kasus dari inkuiri berbasis masalah dan simulasi.
+Metode kasus adalah salah satu anggota keluarga [[case-based-learning|pembelajaran berbasis kasus]] yang lebih luas; halaman itu membedakan kasus yang disiapkan dan diskusi kasus dari inkuiri berbasis masalah dan simulasi.
 
 **Validitas penilaian tidak terpisahkan dari kompetensi profesional.** [[cognitive-offloading|Over-reliance]] selama sekolah hukum dikhawatirkan membuat lulusan kurang siap untuk pekerjaan yang menuntut analisis hukum dan advokasi independen, dan penilaian yang menghadiahi keluaran lancar tidak dapat membedakan pemahaman seorang siswa dari pemahaman model. Pertanyaan [[assessment-validity|validitas]] karena itu bukan pertanyaan akademis.
 

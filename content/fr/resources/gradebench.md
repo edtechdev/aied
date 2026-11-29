@@ -35,7 +35,7 @@ GradeBench pose une question étroite et utile sur l'[[automated-assessment|éva
 
 ## Ce que vous pouvez en faire
 
-Lisez le classement avant de faire confiance à la revendication de précision d'un fournisseur de notation, et lisez la construction des tâches avant de faire confiance au classement. Le [[benchmark]] contient 464 tâches tirées de 125 questions réparties sur 45 cours [[higher-ed|universitaires]] dans plus de dix établissements, limitées aux items d'examen et de quiz à réponse libre qu'un professeur ou un assistant d'enseignement a examinés ligne par ligne, et orientées vers le crédit partiel — les tâches à note maximale et à note nulle sont plafonnées à 5 % chacune, car les modèles les trouvent faciles.
+Lisez le classement avant de faire confiance à la revendication de précision d'un fournisseur de notation, et lisez la construction des tâches avant de faire confiance au classement. Le [[benchmark|référentiel]] contient 464 tâches tirées de 125 questions réparties sur 45 cours [[higher-ed|universitaires]] dans plus de dix établissements, limitées aux items d'examen et de quiz à réponse libre qu'un professeur ou un assistant d'enseignement a examinés ligne par ligne, et orientées vers le crédit partiel — les tâches à note maximale et à note nulle sont plafonnées à 5 % chacune, car les modèles les trouvent faciles.
 
 Le classement actuel plafonne bien en dessous de l'accord entre humains : le meilleur modèle atteint 57,3 % de correspondance exacte de grille, et le site met en regard la précision et le coût pour 1 000 réponses, où un modèle en retard de 0,8 point coûte environ un septième de ce prix. Cet axe de coût est la partie pratiquement utile, car la notation est une opération de volume.
 

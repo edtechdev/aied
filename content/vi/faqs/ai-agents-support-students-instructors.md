@@ -24,7 +24,7 @@ ai_assist:
 
 Một buổi demo của nhà cung cấp kéo dài bốn mươi phút. Tác tử đọc đề cương, soạn bài kiểm tra tuần sau, gắn cờ ba sinh viên chưa mở tài liệu đọc, và đề nghị gửi email cho họ. Hiệu trưởng của bạn muốn có quyết định mua giấy phép trước cuối tháng.
 
-Một [[agentic-ai|tác tử]] lập kế hoạch, gọi công cụ, giữ ngữ cảnh, chia việc thành các nhiệm vụ con và thích ứng qua các lượt, tức là làm nhiều hơn một [[conversational-ai|chatbot]]. Những vai trò phía sinh viên và phía giảng viên mà điều đó mở ra là có thật. Bằng chứng không cho thấy nhiều quyền tự chủ hơn tạo ra nhiều việc học hơn: trong nghiên cứu so sánh trực tiếp duy nhất ở đây, một tác tử và một chatbot hòa nhau. Hãy đặt quyền tự chủ ở nơi có người kiểm tra đầu ra, giữ việc lập kế hoạch với người học, và chấm chất lượng giảng dạy theo rubric của chính bạn.
+Một [[agentic-ai|tác tử]] lập kế hoạch, gọi công cụ, giữ ngữ cảnh, chia việc thành các nhiệm vụ con và thích ứng qua các lượt, tức là làm nhiều hơn một [[conversational-ai|chatbot]]. Những vai trò phía sinh viên và phía giảng viên mà điều đó mở ra là có thật. Bằng chứng không cho thấy nhiều quyền tự chủ hơn tạo ra nhiều việc học hơn: trong nghiên cứu so sánh trực tiếp duy nhất ở đây, một tác tử và một chatbot hòa nhau. Hãy đặt quyền tự chủ ở nơi có người kiểm tra đầu ra, giữ việc lập kế hoạch với người học, và chấm chất lượng giảng dạy theo [[rubrics|rubric]] của chính bạn.
 
 ## Tóm tắt
 
@@ -100,4 +100,4 @@ Quyền truy cập thu hẹp khoảng cách công bằng. Quyền truy cập kh�
 
 ## Đi tiếp từ đây
 
-[[developing-ai-tutor]] trình bày bản dựng hướng tới sinh viên từ mục tiêu tới thang trợ giúp, và [[evaluating-ai-interventions-methods]] trình bày việc thứ đó có hiệu quả hay không. [[intelligent-tutoring]] và [[ai-literacy]] cung cấp từ vựng thiết kế mà các khuyến nghị giả định.
+[[developing-ai-tutor|Những thực hành tốt nhất để phát triển một gia sư AI hiệu quả là gì?]] trình bày bản dựng hướng tới sinh viên từ mục tiêu tới thang trợ giúp, và [[evaluating-ai-interventions-methods|giảng viên có thể dùng những thước đo và phương pháp nghiên cứu nào để đánh giá các can thiệp liên quan đến AI?]] trình bày việc thứ đó có hiệu quả hay không. [[intelligent-tutoring]] và [[ai-literacy|năng lực AI]] cung cấp từ vựng thiết kế mà các khuyến nghị giả định.

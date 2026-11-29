@@ -36,13 +36,13 @@ connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-b
 
 ## 引言
 
-GBL扎根于[[motivation]]、[[student-engagement]]与[[active-learning]]理论：游戏提供内在动机、即时反馈与真实的问题语境。它与[[simulation]]、[[project-based-learning]]及[[educational-robotics]]相互重叠。GBL与[[educational-robotics]]、[[computational-thinking]]和[[cs-education]]尤其相关，在这些领域游戏能使抽象的技术概念变得具体而有趣。
+GBL扎根于[[motivation|动机]]、[[student-engagement|学生参与]]与[[active-learning|主动学习]]理论：游戏提供内在动机、即时反馈与真实的问题语境。它与[[simulation|模拟]]、[[project-based-learning|基于项目的学习（Project-Based learning）]]及[[educational-robotics|教育机器人（Robots in education）]]相互重叠。GBL与[[educational-robotics|教育机器人（Robots in education）]]、[[computational-thinking|计算思维]]和[[cs-education|计算机科学教育]]尤其相关，在这些领域游戏能使抽象的技术概念变得具体而有趣。
 
 ## GBL如何出现在知识库的研究中
 
 - **机器人教育：** 一项关于机器人教育中游戏化学习与游戏化的[[game-based-gamified-robotics-education-review-2026|比较系统综述]]发现，GBL在非正式情境中更普遍，而游戏化在正式课堂中占主导并偏向[[project-based-learning|项目式学习]]。
 - **由机器人中介的游戏：** [[remind-robot-mediated-roleplay-antibullying-2026|REMind]] 是一个由机器人中介的反霸凌干预角色扮演游戏，[[motibo-digital-storytelling-robots-motivation-2026|MotiBo]] 用互动式[[storytelling-in-education|数字讲故事]]来提升动机。
-- **模拟游戏中的AI [[conversational-ai|对话智能体]]：** Wenzel、Geiger 与 Liening（2026）从横跨认知、动机、[[affective-computing|情感]]与[[sociocultural-learning|社会文化]]参与的、由理论驱动的元需求出发，推导出CAIS-GBL框架——数字游戏化学习中AI对话智能体的四条设计原则与十五项设计特性——并采取[[equity-in-ai-education|公平]]以设计求的立场。他们在商业模拟游戏中实例化的智能体（Lara）在认知与[[community-of-inquiry|社会临场感]]以及[[self-regulated-learning]]支持方面获得正面评价，弥补了模拟游戏中[[formative-assessment|形成性]]反馈与结构化反思有限这一常见缺口。
+- **模拟游戏中的AI [[conversational-ai|对话智能体]]：** Wenzel、Geiger 与 Liening（2026）从横跨认知、动机、[[affective-computing|情感]]与[[sociocultural-learning|社会文化]]参与的、由理论驱动的元需求出发，推导出CAIS-GBL框架——数字游戏化学习中AI对话智能体的四条设计原则与十五项设计特性——并采取[[equity-in-ai-education|公平]]以设计求的立场。他们在商业模拟游戏中实例化的智能体（Lara）在认知与[[community-of-inquiry|社会临场感]]以及[[self-regulated-learning|自我调节学习]]支持方面获得正面评价，弥补了模拟游戏中[[formative-assessment|形成性]]反馈与结构化反思有限这一常见缺口。
 
 - **AI-GBL的有效性：** 一项覆盖 55 项 AI 支持的游戏化学习研究的[[meta-analysis-systematic-review|元分析]]报告了知识、内在动机与情感参与上的增益，但只有4项研究（7%）达到其高质量门槛，且只有4项（7%）是[[rct|RCT]]（[[ai-game-based-learning-systematic-review-2026|Kaşarcı & Yurt，2026]]）。有效性取决于把AI机制与一个明确的[[learning-theories|学习理论]]对齐。
 
@@ -58,14 +58,14 @@ GBL扎根于[[motivation]]、[[student-engagement]]与[[active-learning]]理论�
 
 ## 游戏化
 
-**游戏化**是把游戏设计元素（积分、徽章、等级、排行榜、挑战、进度条）应用于非游戏语境，以激励并吸引用户。与学习*通过*一个游戏发生的游戏化学习不同，游戏化把游戏机制叠加到已有的学习活动之上，而不把它变成完整的游戏。它在教育中被用来提升动机、[[student-engagement]]与坚持性，并被广泛应用于正式课堂情境。
+**游戏化**是把游戏设计元素（积分、徽章、等级、排行榜、挑战、进度条）应用于非游戏语境，以激励并吸引用户。与学习*通过*一个游戏发生的游戏化学习不同，游戏化把游戏机制叠加到已有的学习活动之上，而不把它变成完整的游戏。它在教育中被用来提升动机、[[student-engagement|学生参与]]与坚持性，并被广泛应用于正式课堂情境。
 
-游戏化扎根于动机理论，特别是[[self-determination-theory]]（支持自主、胜任与关联）以及行为改变框架。它在应用领域如机器人学中与[[project-based-learning]]展现出特别的协同。在本知识库的研究中：
+游戏化扎根于动机理论，特别是[[self-determination-theory|自我决定理论]]（支持自主、胜任与关联）以及行为改变框架。它在应用领域如机器人学中与[[project-based-learning|基于项目的学习（Project-Based learning）]]展现出特别的协同。在本知识库的研究中：
 
 - **机器人教育：** 该比较综述发现，游戏化在机器人教育的正式课堂中占主导（p < .001），并强烈偏向[[project-based-learning|项目式学习]]（p = .009），而游戏化学习在非正式情境中更常见。
 - **参与与动机：** 游戏化在本知识库中被用于在AI、[[cs-education|编程]]与[[stem-education|STEM]]学习情境中提升学习者参与与动机。[[genai-motivation-engagement-2026|生成式AI、动机与参与]]研究考察类游戏元素如何与AI结合以维持学习者兴趣。两项2026年的研究把游戏化与AI支持条件对照传统教学做了扩展比较：[[nasa-tlx-workload-gamified-ai-2026|一项NASA-TLX研究]]测量了传统、游戏化与AI支持学习条件下的感知负荷，[[arcs-motivational-ergonomics-gamified-ai-2026|一项ARCS研究]]考察了游戏化与AI支持学习中的动机"人因学"，对[[professional-training|职场培训]]有启示。二者共同说明，类游戏与AI支持设计的动机益处取决于它们如何塑造[[motivation|感知努力]]、负荷与注意力（例如ARCS的注意/相关性维度），而非取决于游戏化本身。
 
-GBL与游戏化共同连接到[[educational-robotics]]、[[student-engagement]]、[[motivation]]、[[self-determination-theory]]、[[active-learning]]、[[simulation]]、[[project-based-learning]]与[[computational-thinking]]。
+GBL与游戏化共同连接到[[educational-robotics|教育机器人（Robots in education）]]、[[student-engagement|学生参与]]、[[motivation|动机]]、[[self-determination-theory|自我决定理论]]、[[active-learning|主动学习]]、[[simulation|模拟]]、[[project-based-learning|基于项目的学习（Project-Based learning）]]与[[computational-thinking|计算思维]]。
 
 ## 对实践的启示
 

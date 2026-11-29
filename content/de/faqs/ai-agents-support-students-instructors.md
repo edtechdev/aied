@@ -28,7 +28,7 @@ ai_assist:
 
 Eine Anbieter-Demo läuft vierzig Minuten. Der Agent liest den Syllabus, entwirft das Quiz für nächste Woche, markiert drei Studierende, die die Lektüre nicht geöffnet haben, und bietet an, ihnen zu schreiben. Ihre Hochschulleitung will bis Ende des Monats eine Lizenzentscheidung.
 
-Ein [[agentic-ai|Agent]] plant, ruft Werkzeuge auf, hält Kontext, zerlegt Arbeit in Teilaufgaben und passt sich über Züge hinweg an, was mehr ist als ein [[conversational-ai|Chatbot]]. Die Rollen auf Seiten der Studierenden und der Lehrenden, die das eröffnet, sind real. Die Evidenz zeigt nicht, dass mehr Autonomie mehr Lernen erzeugt: In der einzigen direkten Vergleichsstudie hier lagen ein Agent und ein Chatbot gleichauf. Setzen Sie Autonomie dort ein, wo ein Mensch die Ausgabe prüft, lassen Sie die Planung bei der lernenden Person, und bewerten Sie die Lehrqualität gegen Ihre eigene Rubrik.
+Ein [[agentic-ai|Agent]] plant, ruft Werkzeuge auf, hält Kontext, zerlegt Arbeit in Teilaufgaben und passt sich über Züge hinweg an, was mehr ist als ein [[conversational-ai|Chatbot]]. Die Rollen auf Seiten der Studierenden und der Lehrenden, die das eröffnet, sind real. Die Evidenz zeigt nicht, dass mehr Autonomie mehr Lernen erzeugt: In der einzigen direkten Vergleichsstudie hier lagen ein Agent und ein Chatbot gleichauf. Setzen Sie Autonomie dort ein, wo ein Mensch die Ausgabe prüft, lassen Sie die Planung bei der lernenden Person, und bewerten Sie die Lehrqualität gegen Ihre eigene [[rubrics|Rubrik]].
 
 ## Die kurze Version
 
@@ -104,4 +104,4 @@ Zugang schließt die Gerechtigkeitslücke. Ungleicher Zugang zu leistungsfähige
 
 ## Wohin als Nächstes
 
-[[developing-ai-tutor]] behandelt den Aufbau für Studierende vom Ziel bis zur Hilfeleiter, und [[evaluating-ai-interventions-methods]] behandelt, ob die Sache gewirkt hat. [[intelligent-tutoring|Intelligentes Tutoring]] und [[ai-literacy|KI-Kompetenz]] liefern das Designvokabular, das diese Seite voraussetzt.
+[[developing-ai-tutor|Was sind Best Practices für die Entwicklung eines wirksamen KI-Tutors?]] behandelt den Aufbau für Studierende vom Ziel bis zur Hilfeleiter, und [[evaluating-ai-interventions-methods|Welche Maße]] behandelt, ob die Sache gewirkt hat. [[intelligent-tutoring|Intelligentes Tutoring]] und [[ai-literacy|KI-Kompetenz]] liefern das Designvokabular, das diese Seite voraussetzt.

@@ -26,7 +26,7 @@ connected_articles: [genai-learning-motivation-meta-analysis-2026, typology-gene
 
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
 
-> **IA generativa** — sistemas de IA capazes de produzir texto, código, imagens e outros conteúdos, sendo os mais proeminentes os grandes modelos de linguagem como GPT-4 e Claude. A IA generativa é a tecnologia que impulsiona a atual onda de [[ai-education|pesquisa em IA na educação]] ([[research-methods-aied]]).
+> **IA generativa** — sistemas de IA capazes de produzir texto, código, imagens e outros conteúdos, sendo os mais proeminentes os grandes modelos de linguagem como GPT-4 e Claude. A IA generativa é a tecnologia que impulsiona a atual onda de [[ai-education|pesquisa em IA na educação]] ([[research-methods-aied|métodos de pesquisa em AIED]]).
 
 ## Perguntas para refletir
 

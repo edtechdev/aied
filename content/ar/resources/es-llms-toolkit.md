@@ -47,4 +47,4 @@ ai_assist:
 
 ## المفاهيم المرتبطة
 
-[[intelligent-tutoring]], [[llm]], [[agentic-ai]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]
+[[intelligent-tutoring|التدريس الذكي]], [[llm|النماذج اللغوية الكبيرة]], [[agentic-ai|الذكاء الاصطناعي الوكيلي]], [[knowledge-tracing|تتبّع المعرفة]], [[assessment|التقويم]], [[explainable-ai|الذكاء الاصطناعي القابل للتفسير]]

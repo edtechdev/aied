@@ -46,4 +46,4 @@ Das Repository ist MIT-lizenziert und kostenlos klonbar, aber kein eigenständig
 
 ## Verbundene Konzepte
 
-[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design]], [[intelligent-tutoring]]
+[[adaptive-learning|Adaptives Lernen]], [[knowledge-graph|Wissensgraph]], [[assessment|Leistungsbeurteilung]], [[personalized-learning|Personalisiertes Lernen]], [[learning-analytics|Lernanalyse]], [[curriculum-design]], [[intelligent-tutoring|Intelligentes Tutoring]]

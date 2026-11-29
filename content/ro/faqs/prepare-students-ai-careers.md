@@ -127,6 +127,6 @@ Ce ajută este investigația la scara la care un student poate acționa: ce sarc
 
 ## Încotro mai departe
 
-[[career-development-and-readiness]] este pagina de concept pentru angajabilitate, adaptabilitate și dovezi despre forța de muncă, iar [[ai-literacy]] acoperă ce înseamnă alfabetizarea dincolo de operarea instrumentelor. Pentru a o construi într-un curs anume, vezi [[incorporating-ai-literacy|integrarea alfabetizării în IA]] și [[faculty-ai-competencies|ce competențe le trebuie cadrelor didactice]].
+[[career-development-and-readiness]] este pagina de concept pentru angajabilitate, adaptabilitate și dovezi despre forța de muncă, iar [[ai-literacy|alfabetizare în IA]] acoperă ce înseamnă alfabetizarea dincolo de operarea instrumentelor. Pentru a o construi într-un curs anume, vezi [[incorporating-ai-literacy|integrarea alfabetizării în IA]] și [[faculty-ai-competencies|ce competențe le trebuie cadrelor didactice]].
 
 Pentru [[assessment|designul de evaluare]] care face performanța sprijinită și cea independentă distingibile, vezi [[redesign-assessment-ai-era|reproiectarea evaluării în era IA]] și [[ai-grading-fairness-reliability|notarea cu IA]]. Pentru cum să împiedici sprijinul să devină dependență, vezi [[reducing-over-reliance|reducerea supra-dependenței]].

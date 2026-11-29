@@ -52,9 +52,9 @@ Het faalpatroon is gemakkelijk te reproduceren. Een [[generative-ai|algemeen hul
 
 ## Meet de uitkomsten die u werkelijk belangrijk vindt
 
-De synthese [[ai-ed-evaluation|AI Ed Evaluation]] beveelt aan: leerwinst zonder hulp, uitgestelde retentie, transfer naar een nieuwe taak, kwaliteit van redeneren, [[misconceptions]], het opnemen van feedback, en prestatie van subgroepen. Betrokkenheid, tevredenheid, AI-gebruikslogboeken, [[self-efficacy]] en [[technology-acceptance-model|waargenomen bruikbaarheid]] zijn redelijke secundaire maten en slechte vervangers voor leren. Werkdruk en tijdwinst gelden als implementatie-uitkomsten, een andere vraag.
+De synthese [[ai-ed-evaluation|AI Ed Evaluation]] beveelt aan: leerwinst zonder hulp, uitgestelde retentie, transfer naar een nieuwe taak, kwaliteit van redeneren, [[misconceptions|misvattingen over AI]], het opnemen van feedback, en prestatie van subgroepen. Betrokkenheid, tevredenheid, AI-gebruikslogboeken, [[self-efficacy]] en [[technology-acceptance-model|waargenomen bruikbaarheid]] zijn redelijke secundaire maten en slechte vervangers voor leren. Werkdruk en tijdwinst gelden als implementatie-uitkomsten, een andere vraag.
 
-Het minimum op klasniveau is een nulmeting, de interventie, een directe nameting en een latere meting zonder hulp. Voeg waar mogelijk een vergelijkingsconditie toe: bestaande praktijk, geen AI, onbeperkte AI tegenover gescaffolde AI, of twee alternatieve ontwerpen. Scoor ondersteunde en niet-ondersteunde prestatie met aparte instrumenten, want één rubric zal ze vermengen.
+Het minimum op klasniveau is een nulmeting, de interventie, een directe nameting en een latere meting zonder hulp. Voeg waar mogelijk een vergelijkingsconditie toe: bestaande praktijk, geen AI, onbeperkte AI tegenover gescaffolde AI, of twee alternatieve ontwerpen. Scoor ondersteunde en niet-ondersteunde prestatie met aparte instrumenten, want één [[rubrics|rubric]] zal ze vermengen.
 
 ## Lees elk getal als een hypothese
 

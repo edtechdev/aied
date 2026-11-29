@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [learner-identity, eportfolio, problem-based-learning, assessment, assessment-validity, formative-assessment, automated-assessment, academic-integrity, ai-detection, self-regulated-learning, metacognition, ai-ed-evaluation, higher-ed, generative-ai, ai-education, feedback, summative-assessment, arts-and-media-education, reflection]
-connected_articles: [thapa-lewis-process-oriented-assessment-2026, ivory-psychology-assessment-integrity-2026, paternalistic-filter-llm-history-education, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, benali-genai-academic-writing-2026, ying-genai-journalism-assessment-2026, pedlow-genai-selfassessment-2026, dollinger-equitable-assessment-ai-2026, sutama-chatgpt-eportfolio-speaking-2026, ni-lam-multiliteracies-ai-portfolio-2026, genai-simulate-patient-history-pbl-2026, pbl-structural-conditions-ai-2026, zhan-boud-du-authentic-assessment-scoping-review-2025, beyond-detection-authentic-assessment-ai-2025, responsible-assessment-ai-era-stanford-2026, authentic-products-authenticated-processes-2026, tool-invariant-framework-agentic-ai, cong-confidence-asag-2026, llm-fallacy-misattribution, universities-ai-era-rethinking, ssaho-ai-academic-integrity-review-2025, fenton-oral-exams-ai-authentic-assessment-2025, roe-assessment-twins-2026, lodge-adaptive-capabilities-genai-future-2026, asynchronous-oral-assessment-2026, assessing-student-drive-framework-2025, mesny-innovative-assessment-grading-management-2026, chen-zou-genai-group-assessment-agency-2026, teacher-educators-ai-integration-preservice-2026, sharma-judgment-visible-genai-assessment-2026, munoz-misconduct-allegation-evidence-2026, hadra-ai-detector-accuracy-efl-2026, wright-transcription-not-generation-2026, authentic-assessments-generative-ai-pilot-2026, ai-ethics-tensions-online-pedagogy-2026, villanueva-ai-vulnerability-assessment-audit-2026]
+connected_articles: [ai-ethics-tensions-online-pedagogy-2026, assessing-student-drive-framework-2025, asynchronous-oral-assessment-2026, austin-bloom-taxonomy-generative-ai-2026, authentic-assessments-generative-ai-pilot-2026, authentic-products-authenticated-processes-2026, benali-genai-academic-writing-2026, beyond-detection-authentic-assessment-ai-2025, chen-zou-genai-group-assessment-agency-2026, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, cong-confidence-asag-2026, dollinger-equitable-assessment-ai-2026, fenton-oral-exams-ai-authentic-assessment-2025, genai-simulate-patient-history-pbl-2026, hadra-ai-detector-accuracy-efl-2026, ivory-psychology-assessment-integrity-2026, llm-fallacy-misattribution, lodge-adaptive-capabilities-genai-future-2026, mesny-innovative-assessment-grading-management-2026, munoz-misconduct-allegation-evidence-2026, ni-lam-multiliteracies-ai-portfolio-2026, paternalistic-filter-llm-history-education, pbl-structural-conditions-ai-2026, pedlow-genai-selfassessment-2026, responsible-assessment-ai-era-stanford-2026, roe-assessment-twins-2026, sharma-judgment-visible-genai-assessment-2026, ssaho-ai-academic-integrity-review-2025, sutama-chatgpt-eportfolio-speaking-2026, teacher-educators-ai-integration-preservice-2026, thapa-lewis-process-oriented-assessment-2026, tool-invariant-framework-agentic-ai, universities-ai-era-rethinking, villanueva-ai-vulnerability-assessment-audit-2026, wright-transcription-not-generation-2026, ying-genai-journalism-assessment-2026, zhan-boud-du-authentic-assessment-scoping-review-2025, yarwood-assessment-policy-power-cda-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -42,7 +42,7 @@ connected_articles: [thapa-lewis-process-oriented-assessment-2026, ivory-psychol
 
 ## 引言
 
-真实性评估处于[[assessment]]在 AI 时代如何被重新思考的核心。它连接到[[assessment-validity]]（评估测量的是它声称的东西吗？）、[[formative-assessment]]（为学习提供信息的真实性任务）与[[academic-integrity]]（从检测转向设计 AI 使用被预期与声明的任务）。它是知识库评估重新设计文献中的一个核心回应。
+真实性评估处于[[assessment|评估]]在 AI 时代如何被重新思考的核心。它连接到[[assessment-validity|评估效度]]（评估测量的是它声称的东西吗？）、[[formative-assessment|形式性评估]]（为学习提供信息的真实性任务）与[[academic-integrity|学术诚信]]（从检测转向设计 AI 使用被预期与声明的任务）。它是知识库评估重新设计文献中的一个核心回应。
 
 ## 真实性的演进
 
@@ -71,7 +71,7 @@ connected_articles: [thapa-lewis-process-oriented-assessment-2026, ivory-psychol
 - **过程证据的机构基础设施。**一个受托的质量保证框架把过程论证变成政策，把学习过程痕迹——时间戳编辑、资源使用、元认知提示——当作成绩单无法显示的持久证据，并引用解释表现方差比产品特征更多的过程特征（[[lodge-adaptive-capabilities-genai-future-2026|Lodge 等人（2026）]]）。
 
 - **可规模化的口头评估，带一个评分告诫。**[[asynchronous-oral-assessment-2026|Pentland、Lowenthal 与 Krier（2026）]]递送了限时、不可回访的录制回应，对照嵌入式量规评分，发现学生的分数超过了自己的现场多选题考试；他们强调这是格式效应而非[[learning-gains|学习收益]]，LLM 重新评分与教师的一致度为 ICC = 0.73 与 0.60。
-- [[fenton-oral-exams-ai-authentic-assessment-2025|重新思考口试]]把口试/口头评估定位为一种低技术、本质上抗 AI 的真实性替代——其实时、互动的对话检验理解、[[critical-thinking|批判性思维]]与推理（而非记忆），镜像专业实践，并防止学生用 AI 生成并背诵答案。它提供了一套具体的实用建议（清晰量规、标准化内容、评估者培训、[[prompt-engineering|提示]]指南、[[bias-mitigation|偏见缓解]]）以在高中与高等教育中重新引入[[oral-assessment]]。
+- [[fenton-oral-exams-ai-authentic-assessment-2025|重新思考口试]]把口试/口头评估定位为一种低技术、本质上抗 AI 的真实性替代——其实时、互动的对话检验理解、[[critical-thinking|批判性思维]]与推理（而非记忆），镜像专业实践，并防止学生用 AI 生成并背诵答案。它提供了一套具体的实用建议（清晰量规、标准化内容、评估者培训、[[prompt-engineering|提示]]指南、[[bias-mitigation|偏见缓解]]）以在高中与高等教育中重新引入[[oral-assessment|口语考评]]。
 - [[eportfolio|电子作品集评估]]是另一种抗 AI 捏造的真实性、过程本位形式：[[zhan-boud-du-authentic-assessment-scoping-review-2025|Zhan、Boud 与 Du（2025）]]把社会贡献作品集列为对生成式 AI 最稳健的真实性形式之一，[[beyond-detection-authentic-assessment-ai-2025|Beyond Detection]]推荐带注释的作品集与实时探查推理的录制走查。[[ni-lam-multiliteracies-ai-portfolio-2026|Ni 与 Lam（2026）]]与[[sutama-chatgpt-eportfolio-speaking-2026|Laksana 等人（2026）]]表明生成式 AI 能协助作品集过程——反馈、起草、反思——而作品集的推理痕迹与草稿保存真实性。
 - **真实性标准本身可以约束 AI 使用。**[[chen-zou-genai-group-assessment-agency-2026|Chen 与 Zou（2026）]]发现，一份要求学生把小组汇报扎根于自己第一手的教学经验、并反思共同课堂观察的量规，使 15 个学生小组中的七个*刻意减少*了生成式 AI 使用。学生论证该工具无法满足认识上的要求——"AI 只知道你打字的那一刻"——因为它缺少同学与[[teacher-role|教师]]所拥有的纵向的、情境性的知识。两层都重要：任务的真实性与把个人思考贡献给一个小组的关系真实性，后者把重度 AI 使用重新框定为对同伴的搭便车。设计意涵是，真实性的、基于经验的标准即使没有执行也做着评估工作——它们提供了政策声明无法提供的克制理由。
 
@@ -90,7 +90,7 @@ connected_articles: [thapa-lewis-process-oriented-assessment-2026, ivory-psychol
 退却带来一个证据成本，案卷证据使其可见。[[munoz-misconduct-allegation-evidence-2026|Munoz 等人（2026）]]对 1,162 项生成式 AI 不当行为指控进行编码，发现最强的证据类型由调查或监督产生，而非由指控产生，且草稿、监督会议与汇报等过程证据只在这些实践已存在之处出现——因此在未重新设计的评估中，本文献推荐的过程证据根本不可得，案件只能依赖更弱的类别。取代它的是其语料中最弱的材料：[[ai-detection|检测器]]输出在所有类别中获得最低的证明力评级，而[[hadra-ai-detector-accuracy-efl-2026|Hadra 等人（2026）]]说明了原因——在 192 篇文本上宏准确率为 0.69（Originality）与 0.61（Turnitin），在人—AI 混合写作上近乎完全失败，且倾向于把 EFL 学生作业误读为 AI。[[wright-transcription-not-generation-2026|Wright（2026）]]补充了规则设计维度：按平台身份而非功能书写的禁止规定，因定义上的意外而过度包容，因此一个被管制的格式可以惩罚一个并未做规则本欲阻止之事的学生，且对依赖转录工具以获取[[accessibility|无障碍性]]的学生打击最重。合起来读，这种退却以可用的证明力最弱的证据，替代了真实性设计本会首先生成的过程证据。
 
 - **自我调节学习：**真实性评估中的学生能动性（选择、自我反思、共同设计）镜像[[self-regulated-learning|预思 → 表现 → 自我反思]]循环，尽管被打分的反思有沦为表演的风险。
-- **元认知：**[[metacognition]]是学生对照共同设计的量规评估自己作品所必需的；当 AI 提供量规、反馈与监控时，学生的元认知实践可能被取代。
+- **元认知：**[[metacognition|元认知]]是学生对照共同设计的量规评估自己作品所必需的；当 AI 提供量规、反馈与监控时，学生的元认知实践可能被取代。
 - **形成性与可持续反馈：**真实性评估强调[[formative-assessment|形成性]]、面向未来的、能迁移到后续情境的反馈。
 
 ## 对教育中 AI 的意涵

@@ -41,7 +41,7 @@ connected_concepts: [teacher-ai-competency, generative-ai, vibe-coding, ai-liter
 
 ## Kimler için
 
-Küçük bir araç oluşturmak için [[generative-ai|üretici YZ]] kullanmış ve onu barındıracak güvenilir bir yer arayan K-12 öğretmenleri birincil kitledir; platform geliştiricilerden çok [[vibe-coding]] için tasarlanmıştır. Öğretim tasarımcıları ve öğretmen eğitimcileri koleksiyonları örnek olarak ve [[teacher-ai-competency|öğretmen YZ yetkinliği]] inşa etmenin düşük riskli bir yolu olarak kullanabilir.
+Küçük bir araç oluşturmak için [[generative-ai|üretici YZ]] kullanmış ve onu barındıracak güvenilir bir yer arayan K-12 öğretmenleri birincil kitledir; platform geliştiricilerden çok [[vibe-coding|vibe coding]] için tasarlanmıştır. Öğretim tasarımcıları ve öğretmen eğitimcileri koleksiyonları örnek olarak ve [[teacher-ai-competency|öğretmen YZ yetkinliği]] inşa etmenin düşük riskli bir yolu olarak kullanabilir.
 
 ## Notlar ve uyarılar
 

@@ -25,7 +25,7 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **学习者建模与自适应教学** —— 这是关于 AI 如何表征学习者（他们知道什么、感受什么、需要什么）以及如何利用这些表征来调整 [[teacher-role|教学]]的总括性概念。该家族横跨*建模*层——**学生建模**、[[knowledge-tracing]]、[[cognitive-diagnosis]] 与 [[simulating-students|模拟学生]]——以及消费这些模型的*自适应系统*——[[intelligent-tutoring]]、[[adaptive-learning]] 与 [[personalized-learning]]。共同的问题是：*一个系统如何知道一个学习者知道什么，以及接下来该教什么？*
+> **学习者建模与自适应教学** —— 这是关于 AI 如何表征学习者（他们知道什么、感受什么、需要什么）以及如何利用这些表征来调整 [[teacher-role|教学]]的总括性概念。该家族横跨*建模*层——**学生建模**、[[knowledge-tracing|知识追踪]]、[[cognitive-diagnosis|认知诊断]] 与 [[simulating-students|模拟学生]]——以及消费这些模型的*自适应系统*——[[intelligent-tutoring|智能辅导]]、[[adaptive-learning|自适应学习]] 与 [[personalized-learning|个性化学习]]。共同的问题是：*一个系统如何知道一个学习者知道什么，以及接下来该教什么？*
 
 ## 值得思考的问题
 
@@ -44,12 +44,12 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal
 这些概念回答"这个学习者知道什么、感受什么、需要什么？"——即家族的表示侧。
 
 - **学生建模** —— 把学习者特征（知识、技能、[[affective-computing|情感]]状态、[[student-engagement|投入度]]、偏好）以计算形式表示的广义实践。它是这一层内部的总括术语，涵盖表征一个学习者的所有方式。
-- **[[knowledge-tracing]]** —— 通过跟踪练习上的表现并预测未来的掌握，来建模认知知识*随时间*变化的具体实践。它把学习的时间动力学形式化——知识何时获得、如何衰减，以及概念如何关联。
-- **[[cognitive-diagnosis]]** —— 对学习者已掌握哪些具体技能或知识成分做细粒度 [[assessment]]，产出一份掌握画像，以支持有针对性的补救。
-- **[[simulating-students|模拟学生]]** —— 按需*合成*生成学习者，而非表征一个真实的学习者，使 [[pedagogy]] 与 AI 系统能被离线测试或训练。
+- **[[knowledge-tracing|知识追踪]]** —— 通过跟踪练习上的表现并预测未来的掌握，来建模认知知识*随时间*变化的具体实践。它把学习的时间动力学形式化——知识何时获得、如何衰减，以及概念如何关联。
+- **[[cognitive-diagnosis|认知诊断]]** —— 对学习者已掌握哪些具体技能或知识成分做细粒度 [[assessment|评估]]，产出一份掌握画像，以支持有针对性的补救。
+- **[[simulating-students|模拟学生]]** —— 按需*合成*生成学习者，而非表征一个真实的学习者，使 [[pedagogy|教学法与教学策略]] 与 AI 系统能被离线测试或训练。
 - **学习者模型的一个因果形式化。** [[causal-modeling-competency-assessment-2026|Mangili et al.（2026）]] 用从专家那里 elicitate 出来的结构因果模型，取代含噪门的贝叶斯网络，使提示成为显式的内生变量，从而让模型能够追问"如果学生没有使用他们所用的那些帮助，会答出什么"——预测性略差，却能表达联想式模型无法表达的反事实。
 
-关于 [[zhang-ml-student-progress-programming-2026|Zhang、Jeffries 与 Koprinska（2025）]] 的研究表明，忠实的表征并不需要最复杂的模型家族：一个轻量、内在地可解释的决策树学生模型——由课程内容交互特征（而非丰富的遥测数据）构建——能在大规模在线 [[cs-education|编程]]课程中预测模块级的进度（准确率 85–91%），并区分出疏离的高风险者、疏离却成功者，以及投入的高表现者这些 [[student-engagement|投入度]]画像，支持大规模 [[learning-analytics]] 的早期预警。
+关于 [[zhang-ml-student-progress-programming-2026|Zhang、Jeffries 与 Koprinska（2025）]] 的研究表明，忠实的表征并不需要最复杂的模型家族：一个轻量、内在地可解释的决策树学生模型——由课程内容交互特征（而非丰富的遥测数据）构建——能在大规模在线 [[cs-education|编程]]课程中预测模块级的进度（准确率 85–91%），并区分出疏离的高风险者、疏离却成功者，以及投入的高表现者这些 [[student-engagement|投入度]]画像，支持大规模 [[learning-analytics|学习分析]] 的早期预警。
 
 一个预测性学习者模型也可以建立在注册的结构之上，而非轨迹数据：TRACE 把每个学期编码为一组无序的课程集合，并联合预测课程集合与成绩，在 5,326 名学生、十年的数据上把成绩预测误差降到 0.1339 MAE——比只预测成绩的模型低 46.4%（[[trace-course-grade-prediction-2026|Savala（2026）]]）。
 
@@ -65,15 +65,15 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal
 
 这些概念回答"接下来该教什么？"——即消费模型的应用侧。
 
-- **[[intelligent-tutoring]]** —— 使用学生模型与掌握估计来选题并提供步骤级指导的系统，是学习者建模的经典应用。
-- **[[adaptive-learning]]** —— 依据学习者模型调整内容、进度或难度的系统。
-- **[[personalized-learning]]** —— 依据个体学习者的特征与偏好，对教学、内容与路径做更广义的定制。
+- **[[intelligent-tutoring|智能辅导]]** —— 使用学生模型与掌握估计来选题并提供步骤级指导的系统，是学习者建模的经典应用。
+- **[[adaptive-learning|自适应学习]]** —— 依据学习者模型调整内容、进度或难度的系统。
+- **[[personalized-learning|个性化学习]]** —— 依据个体学习者的特征与偏好，对教学、内容与路径做更广义的定制。
 
 ## 各成员如何关联
 
-这些概念构成一条管线，而非彼此竞争：**学生建模**是总括性的表征；[[knowledge-tracing]] 与 [[cognitive-diagnosis]] 是填充它的具体建模方法；[[simulating-students|模拟]] *生成*学习者而非表征真实的学习者；而 [[intelligent-tutoring]]、[[adaptive-learning]] 与 [[personalized-learning]] 是消费这些模型以调整教学的系统。
+这些概念构成一条管线，而非彼此竞争：**学生建模**是总括性的表征；[[knowledge-tracing|知识追踪]] 与 [[cognitive-diagnosis|认知诊断]] 是填充它的具体建模方法；[[simulating-students|模拟]] *生成*学习者而非表征真实的学习者；而 [[intelligent-tutoring|智能辅导]]、[[adaptive-learning|自适应学习]] 与 [[personalized-learning|个性化学习]] 是消费这些模型以调整教学的系统。
 
-**学生建模与模拟学生的区别**是需要理清的关键区分。学生建模是关于**表征一个真实的学习者**——从真实学生的数据中*构建*模型，使自适应系统能对这个人采取行动。相比之下，模拟学生按需**生成一个合成的学习者**，以顶替真实的学习者，使教学法与 AI 能被离线评估或训练。两者密切相关而非可以互换：模拟学生通常*嵌入*一个学生模型（一个认识状态、[[misconceptions|误解]]集合，或投入度画像），并依赖 [[knowledge-tracing]] 与 [[cognitive-diagnosis]] 形式化的相同构念。它们的目的分道扬镳——学生建模服务于通过为真实个体的决策提供信息来实现实时适应，而 [[simulation]] 制造学习者来测试系统（并日益用于审计 AI，例如 [[lopez-pernas-llm-appropriate-student-support-2026|López-Pernas et al.（2026）]]），而非对任何真实个体采取行动。
+**学生建模与模拟学生的区别**是需要理清的关键区分。学生建模是关于**表征一个真实的学习者**——从真实学生的数据中*构建*模型，使自适应系统能对这个人采取行动。相比之下，模拟学生按需**生成一个合成的学习者**，以顶替真实的学习者，使教学法与 AI 能被离线评估或训练。两者密切相关而非可以互换：模拟学生通常*嵌入*一个学生模型（一个认识状态、[[misconceptions|误解]]集合，或投入度画像），并依赖 [[knowledge-tracing|知识追踪]] 与 [[cognitive-diagnosis|认知诊断]] 形式化的相同构念。它们的目的分道扬镳——学生建模服务于通过为真实个体的决策提供信息来实现实时适应，而 [[simulation|模拟]] 制造学习者来测试系统（并日益用于审计 AI，例如 [[lopez-pernas-llm-appropriate-student-support-2026|López-Pernas et al.（2026）]]），而非对任何真实个体采取行动。
 
 **知识追踪与学生建模**是另一个常见的混淆。知识追踪专门建模认知知识随时间的变化；学生建模是涵盖学习者一切方面（情感状态、投入度、偏好）的更广义实践。知识追踪是*一种*聚焦于认知—时间维度的学生建模。知识追踪的构念也为 [[simulating-students|模拟学生]]提供信息——一个模拟学习者的认知状态，通常用与知识追踪所建模的相同掌握／衰减动力学来形式化，因此模拟是一种*生成*知识状态的方式，而那些状态通常是追踪方法从真实作答数据中*推断*出来的。
 
@@ -83,13 +83,13 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal
 
 ## 共同的效度挑战
 
-横跨整个家族，决定性的效度挑战是同一个：学习者表征必须**忠实地反映学习者真实的状态**，而非系统的默认假设。对**学生建模**与 [[knowledge-tracing]] 而言，这意味着模型必须真正捕捉到学习者知道什么（[[ai-ed-evaluation|评估]]与 [[assessment-validity|测量效度]]）。对 [[simulating-students|模拟]]而言，这意味着合成的学习者必须展现出真实的不完美，而非模型的全部能力或 [[ai-sycophancy|谄媚式]]的附和。消费了有缺陷模型的自适应系统，会继承并传播那个错误。
+横跨整个家族，决定性的效度挑战是同一个：学习者表征必须**忠实地反映学习者真实的状态**，而非系统的默认假设。对**学生建模**与 [[knowledge-tracing|知识追踪]] 而言，这意味着模型必须真正捕捉到学习者知道什么（[[ai-ed-evaluation|评估]]与 [[assessment-validity|测量效度]]）。对 [[simulating-students|模拟]]而言，这意味着合成的学习者必须展现出真实的不完美，而非模型的全部能力或 [[ai-sycophancy|谄媚式]]的附和。消费了有缺陷模型的自适应系统，会继承并传播那个错误。
 
 从游戏玩法推断学习者状态的模型达到了 0.848–0.913 的 AUC，但 55 项被综述的研究中只有两项审计了它们的人口统计偏差，只有一项考察了按学习者能力的差异结果（[[ai-game-based-learning-systematic-review-2026|Kaşarcı 与 Yurt（2026）]]）。
 
 有些预期的信号可能根本无法从对话中恢复：学习情境框架的试点恢复了 91.4% 的误解与 100% 的[[anxiety-and-stress|焦虑]]，但尽责性只有 68.6%、语言熟练度只有 60%，因此一个具备情境感知的模型应捕捉那些显现缓慢的特质，而非等待对话把它们暴露出来（[[learning-context-framework-context-aware-ai-education-2026|Liu et al.（2026）]]）。
 
-生理与注视信号拓宽了建模基础：眼动追踪、脑电、皮肤电活动与心率如今被用来推断投入、注意与认知负荷（[[sensor-and-gaze-analytics]]）。从信号到心理状态的推断是薄弱环节，因为身体可以被记录，其状态却未必被识别。
+生理与注视信号拓宽了建模基础：眼动追踪、脑电、皮肤电活动与心率如今被用来推断投入、注意与认知负荷（[[sensor-and-gaze-analytics|传感器与注视分析]]）。从信号到心理状态的推断是薄弱环节，因为身体可以被记录，其状态却未必被识别。
 
 [[edumirror-educational-social-dynamics|Lin et al.（2026）]] 暴露了这类合成学习者被验证方式中的循环论证：他们的 EduMirror 智能体在事后施用心理测量[[self-report-measures|问卷]]，并把与智能体内部价值表征的一致性读作心理学效度，但由于 Surveyor 测量的维度已编码在那个价值系统之中，这项检查只是一致性检查，而非独立的验证。
 
@@ -102,7 +102,7 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal
 
 ## LLM 时代的建模
 
-近期的进展用 [[llm|LLM]] 做更丰富的建模。[[xie-hillm-cd-2026|HiLLM-CD 框架]]把学生表示为熟练度树；[[multimodal-knowledge-graph-educational-reasoning|多模态方法]]从多样数据源构建证据 grounded 的知识表征；[[inside-llm-student-simulator-reasoning-2026|LLM 如今能模拟带推理的学生]]。LLM 使模型构建得以从教育文本自动完成，并提高了 [[simulating-students|学生模拟]]的保真度，减少对专家标注的依赖——同时使上述保真度顾虑更为尖锐。学习者模型的信号也会为 LLM 推理*提供依据*：[[reddig-maclellan-personalized-feedback-llm-2026|Reddig、Arora 与 MacLellan（2025）]] 发现，把学生的贝叶斯 [[knowledge-tracing]] 技能估计连同辅导工具的界面结构一起喂给 GPT-4，显著改善了它的错误诊断（因式分解上逻辑错误识别从 40% 升到 81%；整体约 87.8%），而多步问题与包含多个错误的回答仍是最弱的情形——这表明把一个正式的学习者模型耦合到 LLM 上，能强化（但无法保证）对真实学生的可靠推断。[[colearn-agentic-tutor-co-learning-loop-2026|CoLearn（He et al.，2026）]] 展示了这种耦合的持久版本长什么样：掌握与被挖掘的误解按（学习者，学科）存储，而非作为每会话的日志，使证据能跨会话累积；该记忆由一个 LLM 评分的观察函数写入，同时通过掌握度条与一个标明每道生成题目被选来探测什么的标签，对学习者保持可检视。它的对照使写入这一步变得显式——在读取记忆但不再更新时，指向真正薄弱技能的条目占比从 0.72 降到 0.57——并且它使本页的限定保持完好：被存储的掌握度是智能体对学习者的信念，而非对其知识的测量。
+近期的进展用 [[llm|LLM]] 做更丰富的建模。[[xie-hillm-cd-2026|HiLLM-CD 框架]]把学生表示为熟练度树；[[multimodal-knowledge-graph-educational-reasoning|多模态方法]]从多样数据源构建证据 grounded 的知识表征；[[inside-llm-student-simulator-reasoning-2026|LLM 如今能模拟带推理的学生]]。LLM 使模型构建得以从教育文本自动完成，并提高了 [[simulating-students|学生模拟]]的保真度，减少对专家标注的依赖——同时使上述保真度顾虑更为尖锐。学习者模型的信号也会为 LLM 推理*提供依据*：[[reddig-maclellan-personalized-feedback-llm-2026|Reddig、Arora 与 MacLellan（2025）]] 发现，把学生的贝叶斯 [[knowledge-tracing|知识追踪]] 技能估计连同辅导工具的界面结构一起喂给 GPT-4，显著改善了它的错误诊断（因式分解上逻辑错误识别从 40% 升到 81%；整体约 87.8%），而多步问题与包含多个错误的回答仍是最弱的情形——这表明把一个正式的学习者模型耦合到 LLM 上，能强化（但无法保证）对真实学生的可靠推断。[[colearn-agentic-tutor-co-learning-loop-2026|CoLearn（He et al.，2026）]] 展示了这种耦合的持久版本长什么样：掌握与被挖掘的误解按（学习者，学科）存储，而非作为每会话的日志，使证据能跨会话累积；该记忆由一个 LLM 评分的观察函数写入，同时通过掌握度条与一个标明每道生成题目被选来探测什么的标签，对学习者保持可检视。它的对照使写入这一步变得显式——在读取记忆但不再更新时，指向真正薄弱技能的条目占比从 0.72 降到 0.57——并且它使本页的限定保持完好：被存储的掌握度是智能体对学习者的信念，而非对其知识的测量。
 
 语言可以取代 ID 嵌入作为表征：PLCD 把 LLM 导出的概念图式与练习过程图作为先验，在 XES3G5M 上达到 83.51% 的准确率，其中最大的增益出现在冷启动——新概念上比 KCD 高 4.60 个 ACC 点、新练习上高 4.00 点——在这些地方基于 ID 的模型没有历史（[[process-grounded-language-cognitive-diagnosis-2026|Liu et al.（2026）]]）。
 
@@ -112,11 +112,11 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal
 
 一个只预测风险的学习者模型不足以支撑决策：把一个校准过的风险模型与在离散行动上的整数规划追索权耦合——并按时机、预算、不可变性与可得性约束加以验证——产出了紧凑的干预计划，而仅靠优化会接受不可执行的方案（[[sc2r-counterfactual-recourse-educational-2026|Le、Abel 与 Laforge（2026）]]）。
 
-一个黑箱估计器也可以被蒸馏成一个小型自解释模型：一条两阶段管线把一个拟合好的估计器及其事后解释变成一个 20 亿参数的"mentee"，它在给出估计的同时返回一段叙述，且这段叙述是被按其忠实性（而非流畅性）审计的（[[distilling-self-explaining-lm-learning-analytics-2026]]）。
+一个黑箱估计器也可以被蒸馏成一个小型自解释模型：一条两阶段管线把一个拟合好的估计器及其事后解释变成一个 20 亿参数的"mentee"，它在给出估计的同时返回一段叙述，且这段叙述是被按其忠实性（而非流畅性）审计的（[[distilling-self-explaining-lm-learning-analytics-2026|Pan (2026)]]）。
 
 ## 与其他概念的联系
 
-学习者建模与自适应教学汇入 [[learning-analytics]]（[[visualization|仪表盘]]与干预）、[[formative-assessment]]（由分析驱动的评估）与 [[feedback]]（系统告知学习者的内容）。它作为 AI 教育的一个核心支流与 [[ai-education]] 相连。
+学习者建模与自适应教学汇入 [[learning-analytics|学习分析]]（[[visualization|仪表盘]]与干预）、[[formative-assessment|形式性评估]]（由分析驱动的评估）与 [[feedback|反馈]]（系统告知学习者的内容）。它作为 AI 教育的一个核心支流与 [[ai-education|AI 教育]] 相连。
 
 ## 常见误解
 

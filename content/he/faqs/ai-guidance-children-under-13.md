@@ -82,7 +82,7 @@ ai_assist:
 
 [[family-school-autonomy-support-genai-2026|Fan, Li and Zhang (2026)]] מפרמלים את ההסדרים כמודלים אדיטיבי, סינרגטי ופיצוי, ואומרים בפירוש שלגרסה הסינרגטית אין ראיות תומכות. הסדר משפחה–בית ספר שעובד חייב להיבנות במכוון, כלומר לספר להורים מה לעשות בבית ולא רק מה לא לעשות.
 
-גילוי המידע הוא עבודתו של בית הספר, לא חקירה של המשפחה. כתבו באילו כלים בית הספר משתמש, אילו נתונים הם שומרים ואיך משפחה יכולה לשאול. [[privacy]], [[pedagogical-safety|בטיחות פדגוגית]] ו[[ai-use-disclosure|גילוי שימוש בבינה מלאכותית]] מכסים את התוכן, ו[[equity-ethics-pedagogical-safety-research|הסינתזה של שוויון, אתיקה, פרטיות ובטיחות]] מכסה עד כמה דק רובו של זה בפועל.
+גילוי המידע הוא עבודתו של בית הספר, לא חקירה של המשפחה. כתבו באילו כלים בית הספר משתמש, אילו נתונים הם שומרים ואיך משפחה יכולה לשאול. [[privacy|פרטיות]], [[pedagogical-safety|בטיחות פדגוגית]] ו[[ai-use-disclosure|גילוי שימוש בבינה מלאכותית]] מכסים את התוכן, ו[[equity-ethics-pedagogical-safety-research|הסינתזה של שוויון, אתיקה, פרטיות ובטיחות]] מכסה עד כמה דק רובו של זה בפועל.
 
 ## בדקו את הכלי לפני שאתם מאמצים אותו
 
@@ -176,4 +176,4 @@ ai_assist:
 
 ## לאן ללכת הלאה
 
-[[how-ai-impacts-students]] מכסה מה הכלים עושים ללמידה, ו[[incorporating-ai-literacy]] עם [[ai-literacy|אוריינות AI]] מכסים מה ללמד. [[parents-and-families|הורים ומשפחות]] ו[[early-childhood-elementary-ai-education|חינוך לגיל הרך]] מחזיקים את בסיס המחקר, ו[[equity-ethics-pedagogical-safety-research|the equity, ethics, privacy and safety synthesis]] הוא המקום שבו הטיעון על פרטיות ובטיחות ממשיך. אם השאלה שלכם היא הצד של הערכה אצל תלמידים מבוגרים יותר, [[should-we-use-ai-detectors]] ו[[reduce-ai-cheating]] לוקחים את זה הלאה.
+[[how-ai-impacts-students|כיצד בינה מלאכותית משפיעה על תלמידים?]] מכסה מה הכלים עושים ללמידה, ו[[incorporating-ai-literacy|כיצד ישלב אוריינות AI בקורס שלי?]] עם [[ai-literacy|אוריינות AI]] מכסים מה ללמד. [[parents-and-families|הורים ומשפחות]] ו[[early-childhood-elementary-ai-education|חינוך לגיל הרך]] מחזיקים את בסיס המחקר, ו[[equity-ethics-pedagogical-safety-research|the equity, ethics, privacy and safety synthesis]] הוא המקום שבו הטיעון על פרטיות ובטיחות ממשיך. אם השאלה שלכם היא הצד של הערכה אצל תלמידים מבוגרים יותר, [[should-we-use-ai-detectors|האם עלינו להשתמש במזהי בינה מלאכותית?]] ו[[reduce-ai-cheating|כיצד אוכל לצמצם רמאות בבינה מלאכותית בקורס שלי?]] לוקחים את זה הלאה.

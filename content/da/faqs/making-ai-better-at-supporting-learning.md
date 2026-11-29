@@ -40,7 +40,7 @@ Træning er reel og nogle gange nødvendig. Det er den tredje eller fjerde ting,
 
 **2.** Sæt retrieval over dine egne materialer foran modellen. Det er den største enkeltstående gevinst, der rapporteres her, for prisen, og den kan rulles tilbage.
 
-**3.** Engineering prompten op imod din rubrik, og iterér, indtil forbedringen stopper. Plateauet er signalet om, at træning måske kan tilføje noget.
+**3.** Engineering prompten op imod din [[rubrics|rubrik]], og iterér, indtil forbedringen stopper. Plateauet er signalet om, at træning måske kan tilføje noget.
 
 **4.** Tilpas vægtene med [[llm-training-and-fine-tuning|LoRA]], når målet er stabilt og snævert: et format, en rubrik, et læseniveau, et fagligt ordforråd.
 
@@ -60,7 +60,7 @@ Springer du dette trin over, kan du ikke afgøre, om din finjustering hjalp. Væ
 
 At tilføje [[rag|retrieval-augmented generation]] over kursusmaterialerne, uden nogen finjustering overhovedet, løftede det samme system fra 52,3 % til **66,6 %**. Den gevinst kom fra et indeks, og den kommer med en egenskab, en træningskørsel ikke har: når dine dokumenter ændrer sig, genindekserer du.
 
-To andre resultater peger samme vej. En [[meta-analysis-systematic-review|PRISMA-gennemgang]] af 23 empiriske studier om tilpasning af AI til [[writing-education|skriveundervisning]] fandt **[[prompt-engineering|prompt-engineering]] dominerende (N = 13), foran finjustering (N = 7)** ([[customizing-ai-writing-pedagogy-systematic-review-2026]]). Hvor en vidensbase skal forblive aktuel, er retrieval det eneste håndtag, der forbliver aktuelt uden at køre et træningsjob igen.
+To andre resultater peger samme vej. En [[meta-analysis-systematic-review|PRISMA-gennemgang]] af 23 empiriske studier om tilpasning af AI til [[writing-education|skriveundervisning]] fandt **[[prompt-engineering|prompt-engineering]] dominerende (N = 13), foran finjustering (N = 7)** ([[customizing-ai-writing-pedagogy-systematic-review-2026|Luo, 2026]]). Hvor en vidensbase skal forblive aktuel, er retrieval det eneste håndtag, der forbliver aktuelt uden at køre et træningsjob igen.
 
 Retrieval har også en [[pedagogy|pædagogisk]] form. At forankre en model i dine egne gennemarbejdede eksempler og rubrikker er, hvordan den holder sig inden for det [[scaffolding|stilladsning]], du har designet, og svarer på det niveau, du har sat, i stedet for at drive ud i generisk rådgivning. Den drift er den mest almindelige klage over færdige tutorværktøjer, og det er oftere et retrievalproblem end et vægtproblem.
 
@@ -68,10 +68,10 @@ Retrieval har også en [[pedagogy|pædagogisk]] form. At forankre en model i din
 
 Promptarbejde er ikke en forberedelse, man laver, mens man venter på GPU'en. To resultater viser, hvad det opnår alene:
 
-- **Rubrikstyret prompting, iterativt samforfinet, løftede overensstemmelsen mellem LLM og menneske på studerendes designarbejde fra 54,75 % til 81,25 %** (Cronbachs alfa 0,393 til 0,798), uden nogen finjustering overhovedet ([[yasar-llms-iterative-pedagogical-design-2026]]).
-- En litteraturforankret tilpasset prompt fremkaldte målrettede matematiske [[misconceptions|misforståelser]] med **0,98** i tilstedeværelse, mod **0,40** for en bred prompt ([[zhuang-zhang-chatgpt-math-teacher-education-2026]]).
+- **Rubrikstyret prompting, iterativt samforfinet, løftede overensstemmelsen mellem LLM og menneske på studerendes designarbejde fra 54,75 % til 81,25 %** (Cronbachs alfa 0,393 til 0,798), uden nogen finjustering overhovedet ([[yasar-llms-iterative-pedagogical-design-2026|Yaşar, 2026]]).
+- En litteraturforankret tilpasset prompt fremkaldte målrettede matematiske [[misconceptions|misforståelser]] med **0,98** i tilstedeværelse, mod **0,40** for en bred prompt ([[zhuang-zhang-chatgpt-math-teacher-education-2026|Zhuang and Zhang, 2025]]).
 
-Det praktiske signal er **plateauet**. I studiet om opgavegenerering stoppede iterativ promptforfining med at forbedre, og finjustering af GPT-4.1 *på den optimerede prompt* tilføjede derefter den resterende gevinst ([[gpt-item-generation-l2-listening-2026]]). Et plateau efter reelt promptarbejde er evidens for, at træning har plads til at tilføje noget. At gribe efter træning, før man har nået et, er gætteri, og gætteri koster en måned.
+Det praktiske signal er **plateauet**. I studiet om opgavegenerering stoppede iterativ promptforfining med at forbedre, og finjustering af GPT-4.1 *på den optimerede prompt* tilføjede derefter den resterende gevinst ([[gpt-item-generation-l2-listening-2026|Aryadoust and Wong, 2026]]). Et plateau efter reelt promptarbejde er evidens for, at træning har plads til at tilføje noget. At gribe efter træning, før man har nået et, er gætteri, og gætteri koster en måned.
 
 Bemærk, hvad resultatet om opgavegenerering antyder om rækkefølgen. Finjusteringen blev bygget på den optimerede prompt, så promptarbejdet var ikke spildt, da holdet til sidst trænede. Det billige trin er også specifikationen for det dyre.
 
@@ -79,9 +79,9 @@ Bemærk, hvad resultatet om opgavegenerering antyder om rækkefølgen. Finjuster
 
 Tilpasning betaler sig, når du har brug for, at modellen pålideligt holder en egenskab: et læseniveau, et outputformat, et domæne den mangler. Det tilbagevendende resultat er, at **målretning slår størrelse**.
 
-- Tre **8B**-modeller finjusteret på et ekspertdesignet [[curriculum-design|læsepensum]] for børn overgik zero-shot GPT-4o og Llama 3.3 70B på sværhedsgraderelaterede målinger, med ubetydelige sikkerhedsproblemer. Forfatterne rammer det ind som **styrbarhed frem for skala** ([[llm-children-reading-story-generation]]).
-- Et instruktionsdatasæt med **24.795** eksempler forankret i indiske videnssystemer gav en **7B**-finjustering, der scorede **6,39** hos et eksternt panel med fem dommere, inden for **0,15** af en stærk generel referencemodel til en brøkdel af udrulningsomkostningen. Den samme basismodel scorede **nær nul på domænespecifikke dimensioner** uden finjusteringen ([[iks-instruct-dataset-indian-knowledge]]). Det gab mellem at være kompetent generelt og kompetent her er hele argumentet for domænetilpasning.
-- Én enkelt [[llm-training-and-fine-tuning|LoRA]]-adapter trænet på omkring **3.900** samlede bedømte eksempler bragte fem små [[open-source|åbne modeller]] (4B til 30B) på niveau med eller bedre end en menneskelig bedømmer på tværs af to datalogieksamener ([[llm-graders-computer-science-exams-2026]]). Én adapter, ét datasæt, flere basismodeller: det er den udrulningsform, et lille hold kan køre.
+- Tre **8B**-modeller finjusteret på et ekspertdesignet [[curriculum-design|læsepensum]] for børn overgik zero-shot GPT-4o og Llama 3.3 70B på sværhedsgraderelaterede målinger, med ubetydelige sikkerhedsproblemer. Forfatterne rammer det ind som **styrbarhed frem for skala** ([[llm-children-reading-story-generation|Shen, 2026]]).
+- Et instruktionsdatasæt med **24.795** eksempler forankret i indiske videnssystemer gav en **7B**-finjustering, der scorede **6,39** hos et eksternt panel med fem dommere, inden for **0,15** af en stærk generel referencemodel til en brøkdel af udrulningsomkostningen. Den samme basismodel scorede **nær nul på domænespecifikke dimensioner** uden finjusteringen ([[iks-instruct-dataset-indian-knowledge|Singaravelu et al., 2026]]). Det gab mellem at være kompetent generelt og kompetent her er hele argumentet for domænetilpasning.
+- Én enkelt [[llm-training-and-fine-tuning|LoRA]]-adapter trænet på omkring **3.900** samlede bedømte eksempler bragte fem små [[open-source|åbne modeller]] (4B til 30B) på niveau med eller bedre end en menneskelig bedømmer på tværs af to datalogieksamener ([[llm-graders-computer-science-exams-2026|Habibullah, 2026]]). Én adapter, ét datasæt, flere basismodeller: det er den udrulningsform, et lille hold kan køre.
 
 Ordet *stabilt* i overskriften bærer vægten. Format, rubrik, læseniveau og fagligt ordforråd er stabile mål. Prosa, der er præget af dømmekraft, har ikke et sådant mål, og det er der, tilpasning fejler, som de næste to afsnit viser.
 
@@ -89,13 +89,13 @@ Ordet *stabilt* i overskriften bærer vægten. Format, rubrik, læseniveau og fa
 
 Tilpasning lærer en model *hvad den skal producere*. Eftertræning lærer den *hvordan den skal opføre sig*. For tutoring er den skelnen hele problemet: generelle modeller er eftertrænet på menneskelig præference for hjælpsomhed, hvilket betyder at svare hurtigt, og undervisning kræver, at man tilbageholder svaret.
 
-De stærkeste pædagogiske resultater i denne litteratur findes her. EduQwens belønningsmodel prioriterede eksplicit **vejledende svar frem for direkte svar**, og dens tre-trins-pipeline nåede **96,52 %** på CDPK-benchmarken mod Gemini-3 Pros **90,55 %** ([[singh-eduqwen-pedagogical-rl-2026]]). SWIMs skrive[[simulation|simulator]] bevægede sig fra rubrikforankret prompting (bedste QWK **0,577**) til superviseret finjustering (**0,474 ± 0,023**) til [[reinforcement-learning|forstærkningslæring]] (**0,618 ± 0,005**) på tværs af hver egenskab og prompt ([[swim-student-writing-simulation-2026]]).
+De stærkeste pædagogiske resultater i denne litteratur findes her. EduQwens belønningsmodel prioriterede eksplicit **vejledende svar frem for direkte svar**, og dens tre-trins-pipeline nåede **96,52 %** på CDPK-benchmarken mod Gemini-3 Pros **90,55 %** ([[singh-eduqwen-pedagogical-rl-2026|Singh, 2026]]). SWIMs skrive[[simulation|simulator]] bevægede sig fra rubrikforankret prompting (bedste QWK **0,577**) til superviseret finjustering (**0,474 ± 0,023**) til [[reinforcement-learning|forstærkningslæring]] (**0,618 ± 0,005**) på tværs af hver egenskab og prompt ([[swim-student-writing-simulation-2026|Do, 2026]]).
 
 Læs SWIM-tallene omhyggeligt, fordi det midterste trin gik baglæns. Superviseret finjustering på demonstrationer gjorde simulatoren dårligere end den prompt, den startede fra, og kun belønningssignalet genvandt tabet og slog derefter baselinen. Hvis din plan stopper ved superviseret finjustering, kan planen være en omvej.
 
 ## Superviser på trinniveau
 
-Ét fund her er let at overse og dyrt at ignorere: **supervisionskvalitet slår supervisionsmængde**. Instruktionstunede modeller lærte kun algebraiske misforståelser, når de blev trænet på **løsningsspor på trinniveau**. Trænet på slutsvar alene forblev nøjagtigheden **under 30 % ved hver datastørrelse** ([[misconception-acquisition-dynamics-llms-2026]]).
+Ét fund her er let at overse og dyrt at ignorere: **supervisionskvalitet slår supervisionsmængde**. Instruktionstunede modeller lærte kun algebraiske misforståelser, når de blev trænet på **løsningsspor på trinniveau**. Trænet på slutsvar alene forblev nøjagtigheden **under 30 % ved hver datastørrelse** ([[misconception-acquisition-dynamics-llms-2026|Liu, 2026]]).
 
 Hvis dine træningseksempler er par af spørgsmål og korrekt svar, træner du det forkerte, og flere eksempler reparerer det ikke. Det, du har brug for, er mellemarbejdet: det forkerte sving, det trin hvor den studerende gik galt, rettelsen. At indsamle det er et dataengineeringproblem med en pædagogisk begrænsning, og det betyder normalt, at man logger sessioner i stedet for at skrabe facitlister.
 
@@ -103,13 +103,13 @@ Hvis dine træningseksempler er par af spørgsmål og korrekt svar, træner du d
 
 Det er den del, begejstringen springer over.
 
-**Dømmekraftspræget tekst.** I WrAFT gav det samme projekt, som finjusterede med succes til *bedømmelse* af opgaver (QWK 0,84), afkortet og uparserbart output, da det finjusterede til *feedback*, mens direkte prompting af Claude 3.7 gav den feedback, lærerne vurderede højest ([[wraft-automated-writing-evaluation-argumentative-2026]]). Finjusteringen lærte modellen at ramme en score, og det var det eneste, den lærte.
+**Dømmekraftspræget tekst.** I WrAFT gav det samme projekt, som finjusterede med succes til *bedømmelse* af opgaver (QWK 0,84), afkortet og uparserbart output, da det finjusterede til *feedback*, mens direkte prompting af Claude 3.7 gav den feedback, lærerne vurderede højest ([[wraft-automated-writing-evaluation-argumentative-2026|Labib, 2026]]). Finjusteringen lærte modellen at ramme en score, og det var det eneste, den lærte.
 
-**Transfer mellem modeller.** Skala er ikke en pålidelig forudsigelse for downstream-præstation under LoRA-tilpasning, og **identiske hyperparametre gav kvalitativt forskellig adfærd på tværs af arkitekturer** ([[aiawe-automated-writing-evaluation]]). En opskrift, der virkede på én model, er ikke en opskrift.
+**Transfer mellem modeller.** Skala er ikke en pålidelig forudsigelse for downstream-præstation under LoRA-tilpasning, og **identiske hyperparametre gav kvalitativt forskellig adfærd på tværs af arkitekturer** ([[aiawe-automated-writing-evaluation|Gayed, 2026]]). En opskrift, der virkede på én model, er ikke en opskrift.
 
 **Arkitektur frem for parameterantal.** Finjustering af tre åbne tekst-til-billede-modeller på 1.000 billeder af kernefysik med billedtekst forbedrede Stable Diffusion XL betydeligt, gav begrænsede gevinster for SD-v3.5-Medium og gav **slet ingen målbar forbedring for Flux.1** ([[nuclear-diffusion-text-to-image-learning-2026]]).
 
-**Problemet var validering.** En frontiermodel, utrænet GPT-4, producerede omkring **35 %** for generelle, forkerte eller svarafslørende hints, når den forfattede tutoringfeedback, og dens egne automatiske kvalitetskontroller var uenige med menneskelig dømmekraft ([[reddig-maclellan-personalized-feedback-llm-2026]]). Det er et filtreringsproblem, og en LoRA løser det ikke.
+**Problemet var validering.** En frontiermodel, utrænet GPT-4, producerede omkring **35 %** for generelle, forkerte eller svarafslørende hints, når den forfattede tutoringfeedback, og dens egne automatiske kvalitetskontroller var uenige med menneskelig dømmekraft ([[reddig-maclellan-personalized-feedback-llm-2026|Reddig, 2025]]). Det er et filtreringsproblem, og en LoRA løser det ikke.
 
 Mønstret på tværs af alle fire: tilpasning flytter pålideligt en model mod et mål, du kan specificere og score. Den tilføjer ingen dømmekraft, og en pipeline, der mangler en kontrol, sender stadig dårligt output ud.
 
@@ -117,15 +117,15 @@ Mønstret på tværs af alle fire: tilpasning flytter pålideligt en model mod e
 
 For tilpasningstrinnet er barren lavere, end de fleste hold antager: **et par hundrede til et par tusind eksempler og én GPU**. LoRA træner et lille antal tilføjede parametre og lader basisvægtene være frosne, så flere modeller kan betjenes fra én adapter.
 
-Rang er en afvejning snarere end et hjul, man skruer op. Gevinst per million adapterparametre faldt monotont, efterhånden som rangen steg, og justering på kursusniveau var en beslutning om skala og rang snarere end en gratis opgradering ([[lora-finetuned-control-systems-course-qa-2026]]).
+Rang er en afvejning snarere end et hjul, man skruer op. Gevinst per million adapterparametre faldt monotont, efterhånden som rangen steg, og justering på kursusniveau var en beslutning om skala og rang snarere end en gratis opgradering ([[lora-finetuned-control-systems-course-qa-2026|Lu et al., 2026]]).
 
-Hvilke lag du tilpasser, er også et reelt valg. At opdatere **kun de sidste fire Transformer-lag** i en BERT-baseret diskursanalysator slog både at tilpasse kun det øverste lag og finjustering i fuld dybde ([[bert-discourse-english-teaching-2026]]). Tre konfigurationer, tre forskellige resultater, og den billigste vandt.
+Hvilke lag du tilpasser, er også et reelt valg. At opdatere **kun de sidste fire Transformer-lag** i en BERT-baseret diskursanalysator slog både at tilpasse kun det øverste lag og finjustering i fuld dybde ([[bert-discourse-english-teaching-2026|Wang, 2026]]). Tre konfigurationer, tre forskellige resultater, og den billigste vandt.
 
 Den omkostning, der er let at undervurdere, er evalueringen, som er større end computerregningen. Se [[checking-whether-educational-ai-works|Hvordan ved vi, at en pædagogisk AI fungerer korrekt og ikke bare scorer godt?]]
 
 ## Kalibrér dine forventninger
 
-Model- og promptvalg tegner sig tilsammen for kun omkring **15 %** af misforholdet mellem LLM'er og studerendes [[learning-gains|læringsudbytte]], og i det studie gjorde benchmark-vægtning og enighedsafstemning i ensembler tilpasningen *værre* ([[educational-llm-alignment]]). Forudtræningsdata er det dominerende håndtag for, hvordan en model opfører sig, og det er det ene håndtag, du ikke kan trække i.
+Model- og promptvalg tegner sig tilsammen for kun omkring **15 %** af misforholdet mellem LLM'er og studerendes [[learning-gains|læringsudbytte]], og i det studie gjorde benchmark-vægtning og enighedsafstemning i ensembler tilpasningen *værre* ([[educational-llm-alignment|Hardy and Kim, 2026]]). Forudtræningsdata er det dominerende håndtag for, hvordan en model opfører sig, og det er det ene håndtag, du ikke kan trække i.
 
 Intet af det taler imod arbejdet ovenfor. Det taler imod at forvente, at en finjustering retter et designproblem. Hvis problemet er, at din tutor svarer for beredvilligt, kan træning adressere det. Hvis problemet er, at dine lærende ikke engagerer sig i den, vil træning ikke, og tallet 15 % siger, at pengene er bedre brugt andre steder.
 

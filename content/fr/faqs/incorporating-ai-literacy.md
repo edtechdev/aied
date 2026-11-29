@@ -30,6 +30,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
+connected_podcasts: [friction-is-your-friend]
 ---
 
 *Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle.*
@@ -62,7 +63,7 @@ Le bénéfice dépend aussi des [[prior-knowledge|connaissances préalables]]. L
 
 ## Faites-les s'engager avant que l'outil ne réponde
 
-Réfléchir d'abord, l'IA ensuite. Demandez aux étudiants de former une interprétation, une solution, un argument, une prédiction ou un brouillon initial avant de consulter quoi que ce soit. Ils comparent ensuite leur réflexion avec la production, nomment les accords et les écarts, vérifient les affirmations et décident de ce qu'ils adoptent. Cela empêche l'outil de se substituer au travail cognitif que le devoir existe pour développer, ce qui est la préoccupation derrière [[cognitive-offloading]] et [[ai-misuse-learning-harm]] : la performance immédiate peut s'améliorer tandis que l'apprentissage autonome souffre.
+Réfléchir d'abord, l'IA ensuite. Demandez aux étudiants de former une interprétation, une solution, un argument, une prédiction ou un brouillon initial avant de consulter quoi que ce soit. Ils comparent ensuite leur réflexion avec la production, nomment les accords et les écarts, vérifient les affirmations et décident de ce qu'ils adoptent. Cela empêche l'outil de se substituer au travail cognitif que le devoir existe pour développer, ce qui est la préoccupation derrière [[cognitive-offloading|délestage cognitif]] et [[ai-misuse-learning-harm|usages abusifs de l'IA]] : la performance immédiate peut s'améliorer tandis que l'apprentissage autonome souffre.
 
 Ce qui se passe sans cette structure est bien documenté. L'étude présage-processus-produit de Yan et al. auprès de 38 étudiants de licence a constaté que 76.32% s'appuyaient sur le schéma à un seul tour — demander, obtenir une réponse, s'arrêter — et que 78.94% n'intégraient l'IA générative qu'avant de commencer ou après avoir rédigé. Même les étudiants orientés vers la maîtrise se rabattaient sur des processus de surface. Les auteurs appellent ce résultat un paradoxe d'efficacité, où la vitesse est gagnée au prix du travail cognitif qui construit les schémas, et citent un étudiant : « la vitesse à laquelle on oublie est très rapide aussi ». Ils situent la cause dans un vide institutionnel, où les enseignants interdisent la copie mais enseignent rarement un usage productif ([[yan-cognitive-outsourcing-genai-assessments-2026|From cognitive outsourcing to reallocation]]).
 
@@ -168,4 +169,4 @@ La confiance est un indicateur utilisable. L'auto-déclaration et la performance
 
 ## Où aller ensuite
 
-[[ai-literacy-evidence|Quelles sont les preuves sur les interventions de littératie en IA dans l'enseignement supérieur ?]] est l'évaluation honnête de la solidité de cette base et de l'endroit où elle s'amincit. [[how-ai-impacts-students]] couvre le versant étudiant, [[verify-ai-output]] couvre l'habitude de vérification dont les étudiants ont besoin, et [[ai-literacy-assessment-misalignment]] est l'endroit où aller si vous construisez la mesure plutôt que la leçon. [[cognitive-offloading]] explique le mécanisme sous-jacent à la règle de l'engagement préalable.
+[[ai-literacy-evidence|Quelles sont les preuves sur les interventions de littératie en IA dans l'enseignement supérieur ?]] est l'évaluation honnête de la solidité de cette base et de l'endroit où elle s'amincit. [[how-ai-impacts-students|Quel est l'impact de l'IA sur les étudiants ?]] couvre le versant étudiant, [[verify-ai-output|comment apprendre aux étudiants à vérifier les productions de l'IA ?]] couvre l'habitude de vérification dont les étudiants ont besoin, et [[ai-literacy-assessment-misalignment|Zhang (2026)]] est l'endroit où aller si vous construisez la mesure plutôt que la leçon. [[cognitive-offloading|Délestage cognitif]] explique le mécanisme sous-jacent à la règle de l'engagement préalable.

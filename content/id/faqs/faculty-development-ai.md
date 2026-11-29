@@ -2,6 +2,8 @@
 title: "Bagaimana saya merancang pengembangan fakultas untuk AI yang benar-benar mengubah praktik?"
 created: "2026-09-16T15:58:20-04:00"
 connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
+connected_videos: [educators-ai-evolution]
+connected_podcasts: [orchestrators-not-sages]
 weight: 65
 type: faq
 foundations: [educational-development, teacher-role, teacher-ai-competency]
@@ -57,7 +59,6 @@ Dua hasil lain menjelaskan mengapa demonstrasi tidak menular. Dalam [[pishtari-t
 Apa yang dibagi studi-studi itu: pembelajarannya datang dari mengritik dan merevisi materi. Orang memperbaiki benda yang ada di depan mereka, dan mereka memperbaikinya lebih cepat ketika seorang kolega ikut membacanya.
 
 Kompetensi penelitian dapat menjadi sasarannya, bukan efek samping. Dalam program enam pekan berbantuan AI bersama 105 guru kimia, setiap dimensi yang diukur membaik dari pretes ke postes (dz Cohen = 0,47 hingga 0,63), dan perubahan terbesar adalah kompetensi penelitian, yang naik dari 3,50 (SD = 0,88) menjadi 4,16 (SD = 0,52; dz = 0,63) ([[ussenbay-chemistry-teachers-ai-professional-development-2026|Ussenbay dkk. (2026)]]). Guru bergeser dari menggambarkan AI sebagai alat pencarian dan penulisan menjadi menggambarkannya sebagai dukungan untuk perencanaan penelitian dan keputusan berbasis data. Rancangannya adalah studi satu kelompok pre-post, jadi perlakukan perolehan itu sebagai bukti program alih-alih efek kausal; yang ditambahkannya adalah cara konkret untuk menjadikan peran Peneliti bagian dari siklus pengembangan profesional yang sama.
-
 
 ## Berhenti memperlakukan keterampilan sebagai keping yang hilang
 

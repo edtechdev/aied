@@ -22,7 +22,7 @@ ai_assist:
     date: "2026-11-20"
     agent: hermes-agent
 connected_concepts: [llm, generative-ai, hallucination-risk, knowledge-graph, edtech-platform, intelligent-tutoring, llm-training-and-fine-tuning, pedagogical-safety, k-12, higher-ed, ai-technologies]
-connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedback-implementation-2026, roy-aila-lesson-planning-teacher-choices-2026, eduguard-safe-rag-llm-tutor, eduzone-llm-safety-k12, retrieval-augmented-tutoring-algorithm-kite, structrag-diagram-reasoning-ai-tutoring, book-level-synthetic-textbook-organization, veriforge-narrative-drafting-scaffolding-2026, pchl-he-framework-genai-content-creation-2026, algorag-rag-theoretical-cs-education-2026, course-specific-rag-help-seeking-higher-ed-2026, wiki-llm-indexing-ml-classes-2026, on-premises-rag-tutoring-business-education-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, ai-multifactorial-virology-lab-teaching-2026]
+connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedback-implementation-2026, roy-aila-lesson-planning-teacher-choices-2026, eduguard-safe-rag-llm-tutor, eduzone-llm-safety-k12, retrieval-augmented-tutoring-algorithm-kite, structrag-diagram-reasoning-ai-tutoring, book-level-synthetic-textbook-organization, veriforge-narrative-drafting-scaffolding-2026, pchl-he-framework-genai-content-creation-2026, algorag-rag-theoretical-cs-education-2026, course-specific-rag-help-seeking-higher-ed-2026, wiki-llm-indexing-ml-classes-2026, on-premises-rag-tutoring-business-education-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, ai-multifactorial-virology-lab-teaching-2026, henriksen-rucai-local-first-teaching-assistant-2026, yan-domain-grounded-heritage-chatbot-2026]
 ---
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
@@ -44,7 +44,7 @@ connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedb
 ## शिक्षा में RAG का उपयोग
 
 - **संकेत-अभिज्ञता के साथ डोमेन-विशिष्ट पुनर्प्राप्ति:** [[algorag-rag-theoretical-cs-education-2026|AlgoRAG]] सैद्धांतिक [[cs-education|कंप्यूटर विज्ञान]] पाठ्यक्रमों के लिए पाठ्यपुस्तकों, 847 व्याख्यान स्लाइड्स, 312 हल किए गए अभ्यास प्रश्नों, 156 कार्यशील प्रमाण टेम्पलेट्स और 89 जटिलता वर्कशीट्स को अनुक्रमित करता है, साथ ही गणितीय इकाई पहचान (mathematical entity recognition) और संकेत-अभिज्ञता युक्त पुनर्क्रमण (notation-aware re-ranking) जोड़ता है; इसने सभी 179 प्रशिक्षक-रचित परीक्षा प्रश्नों का उत्तर 240-सेकंड की समय-सीमा के भीतर दिया (औसतन 38.0 सेकंड) लेकिन BLEU-4 = 0.0000 और 0.7620 का रूब्रिक स्कोर प्राप्त किया, जो इस आर्किटेक्चर के मूल्य और उसका आकलन करने वाले मेट्रिक्स की सीमाओं — दोनों को दर्शाता है।
-- **हैलुसिनेशन में कमी:** [[eduguard-safe-rag-llm-tutor|EduGuard]] और [[eduzone-llm-safety-k12|EduZone]] RAG का उपयोग AI ट्यूटर के उत्तरों को सत्यापित शैक्षिक सामग्री में आधारित रखने के लिए करते हैं, जिससे [[hallucination-risk]] कम होता है।
+- **हैलुसिनेशन में कमी:** [[eduguard-safe-rag-llm-tutor|EduGuard]] और [[eduzone-llm-safety-k12|EduZone]] RAG का उपयोग AI ट्यूटर के उत्तरों को सत्यापित शैक्षिक सामग्री में आधारित रखने के लिए करते हैं, जिससे [[hallucination-risk|हैलुसिनेशन जोखिम]] कम होता है।
 
 - **मार्गदर्शन एक डायल है और आधारीकरण प्राथमिकता नहीं जीतता।** [[levonian-safe-relevant-generative-chats-math-its-2025|Levonian et al. (2025)]] ने नौ शिक्षकों और डिज़ाइनरों से तीन प्रॉम्प्ट-मार्गदर्शन स्तरों पर RAG-उत्तरित गणित प्रश्नों को क्रमबद्ध करवाया: कम-मार्गदर्शन वाले उत्तर उच्च-मार्गदर्शन पर 63.8% बार जोड़ीवार पसंद किए गए, भले ही उच्च मार्गदर्शन को सबसे अधिक आधारित माना गया (0-2 पैमाने पर माध्य 0.90)। पुनर्प्राप्त दस्तावेज़ की प्रासंगिकता अनुभूत आधारीकरण से सहसंबद्ध थी (r = 0.56, p < 0.001) लेकिन प्राथमिकता से कोई सार्थक संबंध नहीं दिखा — आधारीकरण तय करता है कि ट्यूटर क्या कहता है, यह नहीं कि छात्र उसे पसंद करते हैं।
 - **आधारीकरण उतना ही अच्छा है जितनी स्रोत की जाँच:** केवल 12 में से 1 प्रतिभागी ने जानबूझकर बेमेल किया गया स्रोत कार्ड (source card) नोटिस किया, इसलिए एक प्रोवेनेंस लेबल (provenance label) पुनर्प्राप्त सामग्री को सत्यापित करने के न्योते के बजाय अधिकार का मुहर बन सकता है ([[veriforge-narrative-drafting-scaffolding-2026|Sun et al. (2026)]]).
@@ -62,7 +62,7 @@ connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedb
 
 ## RAG बनाम फाइन-ट्यूनिंग
 
-RAG [[llm]] के फाइन-ट्यूनिंग के लिए एक पूरक भूमिका निभाता है — पुनर्प्राप्ति बिना पुनः प्रशिक्षण के अद्यतित, डोमेन-विशिष्ट आधार प्रदान करती है, जबकि फाइन-ट्यूनिंग [[pedagogy|शैक्षिक]] व्यवहारों को अंतर्निहित करता है। ज्ञान आधार का अनुसंधान दोनों दृष्टिकोणों और उनके संयोजन की खोज करता है।
+RAG [[llm|बड़े भाषा मॉडल]] के फाइन-ट्यूनिंग के लिए एक पूरक भूमिका निभाता है — पुनर्प्राप्ति बिना पुनः प्रशिक्षण के अद्यतित, डोमेन-विशिष्ट आधार प्रदान करती है, जबकि फाइन-ट्यूनिंग [[pedagogy|शैक्षिक]] व्यवहारों को अंतर्निहित करता है। ज्ञान आधार का अनुसंधान दोनों दृष्टिकोणों और उनके संयोजन की खोज करता है।
 
 ## सामान्य भ्रांतियाँ
 

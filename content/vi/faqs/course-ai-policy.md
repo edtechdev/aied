@@ -2,6 +2,7 @@
 title: "Làm thế nào để tôi viết chính sách AI cho khóa học và truyền đạt nó tới sinh viên?"
 created: "2026-09-16T15:58:20-04:00"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
+connected_podcasts: [design-dont-detect]
 weight: 70
 type: faq
 foundations: [academic-integrity, framing-ai-use-for-students, reducing-ai-misuse]
@@ -12,9 +13,9 @@ audience: [instructors, curriculum designers]
 level: [higher ed, secondary]
 methods: [qualitative-research]
 institutions: [educational-policy-ai]
-updated: "2026-11-15T16:05:18-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 translation_of: faqs/course-ai-policy
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:49:27-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -140,7 +141,7 @@ Viết chính sách là việc truyền đạt. Kim và các cộng sự tìm ra
 
 **“Sinh viên sẽ chỉ che giấu thôi.”** Một số sẽ làm vậy, và câu hỏi thiết kế là quy tắc của bạn cám dỗ những sinh viên nào. Việc răn đe đi qua **khả năng phân biệt** của một công cụ phát hiện giữa việc dùng AI che giấu và bài làm hợp pháp, chứ không đi qua tỷ lệ bắt được thô của nó. Khi độ nhạy tăng thêm tạo ra nhiều dương tính giả mới hơn là dương tính thật mới, **giám sát mạnh hơn có thể làm cho việc che giấu trở nên hấp dẫn hơn một cách tương đối**, vì sinh viên trung thực bị phạt nhanh hơn là người dùng che giấu bị nhận diện. Cho phép và khai báo là hai đòn bẩy riêng: cho phép dịch chuyển ranh giới của cách dùng chấp nhận được, khai báo thay đổi mức độ nhìn thấy. Hãy chẩn đoán nơi nhiệm vụ của bạn kéo theo sinh viên dễ bị cám dỗ che giấu nhất, và thiết kế cho chính sinh viên đó.
 
-**“Tôi không muốn cấm những công cụ tôi không phát hiện được.”** Bạn không cần phải cấm. Lệnh cấm là một trong bốn phản ứng thiết kế, cùng với giám sát, cho phép dùng kèm khai báo, và thiết kế lại. Thiết kế lại thay đổi thứ mà nhiệm vụ tưởng thưởng, và vẫn chỉ là bề mặt nếu rubric còn chủ yếu chấm sản phẩm cuối. [[teaching-intro-ai-course-redesign-bill-of-rights-2026|Pisan (2026)]] cho thấy các cấp độ được nêu rõ: AI bị cấm trong khóa [[cs-education|lập trình nhập môn]], vì thuê ngoài những vòng lặp đầu tiên là bỏ đi chính thứ đang được dạy; được khuyến khích trong các dự án ở môn cấu trúc dữ liệu (cho phép Copilot) và bị cấm trong các kỳ thi viết giấy bút; là công cụ hỗ trợ học và ôn tập trong khóa hệ thống bậc cao; và **bắt buộc** trong chính khóa về AI, nơi một ranh giới gánh phần lớn trọng lượng. Mô hình được viết mã, và phần suy ngẫm phải bằng giọng của chính sinh viên. Các kỳ thi bị bỏ hoàn toàn, và việc đánh giá chuyển sang những bài làm mà một mô hình không thể lặng lẽ viết hộ.
+**“Tôi không muốn cấm những công cụ tôi không phát hiện được.”** Bạn không cần phải cấm. Lệnh cấm là một trong bốn phản ứng thiết kế, cùng với giám sát, cho phép dùng kèm khai báo, và thiết kế lại. Thiết kế lại thay đổi thứ mà nhiệm vụ tưởng thưởng, và vẫn chỉ là bề mặt nếu [[rubrics|rubric]] còn chủ yếu chấm sản phẩm cuối. [[teaching-intro-ai-course-redesign-bill-of-rights-2026|Pisan (2026)]] cho thấy các cấp độ được nêu rõ: AI bị cấm trong khóa [[cs-education|lập trình nhập môn]], vì thuê ngoài những vòng lặp đầu tiên là bỏ đi chính thứ đang được dạy; được khuyến khích trong các dự án ở môn cấu trúc dữ liệu (cho phép Copilot) và bị cấm trong các kỳ thi viết giấy bút; là công cụ hỗ trợ học và ôn tập trong khóa hệ thống bậc cao; và **bắt buộc** trong chính khóa về AI, nơi một ranh giới gánh phần lớn trọng lượng. Mô hình được viết mã, và phần suy ngẫm phải bằng giọng của chính sinh viên. Các kỳ thi bị bỏ hoàn toàn, và việc đánh giá chuyển sang những bài làm mà một mô hình không thể lặng lẽ viết hộ.
 
 **“Chính sách của trường tôi đã bao quát việc này rồi.”** Ít hơn bạn tưởng. Khoảng cách chạy theo cả hai hướng: 92% đề cương đưa ra hướng dẫn rõ ràng, các quy tắc tại chỗ lệch khỏi hướng dẫn của cơ sở, và chỉ 47 cơ sở là phát hiện được cả hai cấp. Việc mua sắm, dữ liệu và các chu kỳ rà soát thuộc về [[institutional-ai-policy|Làm thế nào để viết và triển khai chính sách AI của cơ sở đào tạo?]], nhưng phần chuyển dịch vào lớp học là của bạn. Nash và Burriss kết luận rằng các cơ sở đào tạo phải trang bị cho giáo viên khả năng phản đối cũng như khả năng chấp nhận, cùng với hướng dẫn và [[educational-development|phát triển chuyên môn]] để một giảng viên có thể từ chối một cách dùng AI cụ thể mà không bị gán là lạc hậu. Thuyết công nghệ quyết định của những người tham gia trong nghiên cứu của họ mâu thuẫn với chính những cam kết [[pedagogy|sư phạm]] của họ. Một chính sách của cơ sở đào tạo không phải là tấm bình phong cho phán đoán của bạn.
 
@@ -160,4 +161,4 @@ Viết chính sách là việc truyền đạt. Kim và các cộng sự tìm ra
 
 ## Đi tiếp từ đây
 
-Quản trị, chính sách dữ liệu, mua sắm và các chu kỳ rà soát thuộc về [[institutional-ai-policy|Làm thế nào để viết và triển khai chính sách AI của cơ sở đào tạo?]]; các quy tắc bắt buộc của cơ sở đào tạo và của học khu nằm ở [[educational-policy-ai]] và [[governance]]. Việc xây dựng lại nhiệm vụ để một điểm số vẫn hỗ trợ được một suy luận có thể bảo vệ nằm ở [[redesign-assessment-ai-era]], lập luận về thực thi nằm ở [[reduce-ai-cheating]], quyết định về công cụ phát hiện nằm ở [[should-we-use-ai-detectors]], và sơ đồ nhãn nằm ở [[ai-assessment-scale-reform]].
+Quản trị, chính sách dữ liệu, mua sắm và các chu kỳ rà soát thuộc về [[institutional-ai-policy|Làm thế nào để viết và triển khai chính sách AI của cơ sở đào tạo?]]; các quy tắc bắt buộc của cơ sở đào tạo và của học khu nằm ở [[educational-policy-ai]] và [[governance]]. Việc xây dựng lại nhiệm vụ để một điểm số vẫn hỗ trợ được một suy luận có thể bảo vệ nằm ở [[redesign-assessment-ai-era|làm sao thiết kế lại đánh giá để điểm số vẫn cho tôi biết điều gì đó bảo vệ được về những gì sinh viên biết hoặc có thể làm?]], lập luận về thực thi nằm ở [[reduce-ai-cheating|làm thế nào để giảm gian lận AI trong khóa học của tôi?]], quyết định về công cụ phát hiện nằm ở [[should-we-use-ai-detectors|chúng ta có nên dùng công cụ phát hiện AI?]], và sơ đồ nhãn nằm ở [[ai-assessment-scale-reform|Perkins et al. (2026)]].

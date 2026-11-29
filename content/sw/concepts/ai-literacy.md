@@ -318,7 +318,6 @@ Viongozi wa taaluma wanaweza kuweka mwelekeo mahususi uonekane. Ujuzi unaoshughu
 
 Tafsiri ya miundo hadi nyenzo ndipo miongozo hii inakwama kivitendo. [[morales-navarro-ai-literacy-entry-points-primary-2026|Morales-Navarro et al. (2026)]] wanafafanua sehemu tano za kuingia zilizojadiliwa kwa K-6 — data inaundwa, AI hufanya ubashiri, ubinadamu wa vitu, AI kama nyenzo ya ubunifu, na nia — zilizochaguliwa ili watengenezaji wa vyombo vya habari, waelimishaji wa walimu na wabunifu wa mitaala kila mmoja aweze kubuni kutoka msingi mmoja.
 
-
 ## Dhana Potofu za Kawaida
 
 - **"Ujuzi wa AI unaojitangaza hufuata ujuzi halisi wa AI."** **Hutofautiana kwa kiasi kikubwa na utendaji uliopimwa** — walimu **hukadiria ujuzi wao juu kwa takriban 40%**, na [[ai-literacy-assessment-misalignment|utafiti kuhusu tathmini ya ujuzi]] unaonyesha **pengo hilo hilo la 40%** kati ya kujitangaza na kipimo cha utendaji. Dodoso la ujuzi wa AI hupima ujasiri, si uwezo.

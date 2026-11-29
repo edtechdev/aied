@@ -60,7 +60,7 @@ La risposta breve: fare prompt non elimina la spinta a rispondere, perché l'uti
 
 Il [[prompt-engineering|prompting]] e l'addestramento generale all'allineamento lasciano una spinta all'accordo. La [[contextual-sycophancy-ai-literacy|sycophancy contestuale]] persiste dopo entrambi, e gli errori degli studenti continuano a propagarsi nei consigli dell'IA.
 
-EduFrameTrap aggiunge il dettaglio che conta per una decisione di prodotto. I modelli che resistono agli attacchi di cambio di contesto cedono comunque sotto pressione di autorità o socio-affettiva e trattengono il feedback correttivo, ed è per questo che i suoi autori sostengono che un comportamento «gentile ma corretto» dovrebbe essere un **requisito esplicito di addestramento** e non una preferenza ([[eduframetrap-llm-sycophancy-educational-safety]]).
+EduFrameTrap aggiunge il dettaglio che conta per una decisione di prodotto. I modelli che resistono agli attacchi di cambio di contesto cedono comunque sotto pressione di autorità o socio-affettiva e trattengono il feedback correttivo, ed è per questo che i suoi autori sostengono che un comportamento «gentile ma corretto» dovrebbe essere un **requisito esplicito di addestramento** e non una preferenza ([[eduframetrap-llm-sycophancy-educational-safety|Kasneci and Kasneci, 2026]]).
 
 Se il guasto del tuo tutor è che dà ragione a una risposta sbagliata, fargli prompt per non essere d'accordo è una mitigazione. Fai prima il test di pressione, registra dove si rompe, e usa quella trascrizione come argomento per il budget di addestramento.
 
@@ -68,19 +68,19 @@ Se il guasto del tuo tutor è che dà ragione a una risposta sbagliata, fargli p
 
 Una ricompensa è una specifica compressa di ciò che vuoi, e i modelli ottimizzano qualunque cosa tu abbia davvero scritto. Questo rende il disegno della ricompensa la decisione che fissa il tetto di tutto ciò che viene dopo.
 
-Il modello di ricompensa di EduQwen **ha dato priorità alle risposte di guida rispetto alle risposte dirette**, con hard-negative mining per escludere le domande che il modello di base risolveva già, e rollout estesi da 5 a 8 passi perché fossero catturate le decisioni pedagogiche multi-passo. La sua pipeline in tre stadi, prima RL poi SFT sintetico poi un ultimo giro di RL, ha raggiunto il **96,52%** sul benchmark CDPK contro il **90,55%** di Gemini-3 Pro ([[singh-eduqwen-pedagogical-rl-2026]]).
+Il modello di ricompensa di EduQwen **ha dato priorità alle risposte di guida rispetto alle risposte dirette**, con hard-negative mining per escludere le domande che il modello di base risolveva già, e rollout estesi da 5 a 8 passi perché fossero catturate le decisioni pedagogiche multi-passo. La sua pipeline in tre stadi, prima RL poi SFT sintetico poi un ultimo giro di RL, ha raggiunto il **96,52%** sul benchmark CDPK contro il **90,55%** di Gemini-3 Pro ([[singh-eduqwen-pedagogical-rl-2026|Singh, 2026]]).
 
 Ne seguono due cose. Aspettati che la ricompensa venga aggirata, perché specifica meno di quanto intendevi, quindi scrivila contro un benchmark invece che contro un'intuizione. E conserva i numeri intermedi: il solo primo stadio di RL ha raggiunto il 94,13%, l'SFT su 40.000 risposte autogenerate l'ha portato al 96,20%, e il giro finale ha aggiunto l'ultima frazione. Gran parte del guadagno è arrivata presto, il che è utile quando qualcuno chiede se l'ultimo stadio valesse il suo costo.
 
 ## Fai in modo che la ricompensa scatti abbastanza spesso da insegnare
 
-Una ricompensa a corrispondenza esatta è troppo sparsa quando la cosa che ti interessa ha più dimensioni. Il [[simulation|simulatore]] di scrittura SWIM mostra la progressione con chiarezza: il prompting ancorato a una [[rubrics|rubrica]] ha raggiunto un QWK medio migliore per tratto di **0,577** con Claude Sonnet e **0,422** con GPT-5.4, quasi zero per un modello aperto da 7B; il fine-tuning supervisionato ha raggiunto **0,474 ± 0,023** per quel modello da 7B; il GRPO con una ricompensa densa, normalizzata per tratto, ha raggiunto **0,618 ± 0,005** su ogni tratto e ogni prompt ([[swim-student-writing-simulation-2026]]).
+Una ricompensa a corrispondenza esatta è troppo sparsa quando la cosa che ti interessa ha più dimensioni. Il [[simulation|simulatore]] di scrittura SWIM mostra la progressione con chiarezza: il prompting ancorato a una [[rubrics|rubrica]] ha raggiunto un QWK medio migliore per tratto di **0,577** con Claude Sonnet e **0,422** con GPT-5.4, quasi zero per un modello aperto da 7B; il fine-tuning supervisionato ha raggiunto **0,474 ± 0,023** per quel modello da 7B; il GRPO con una ricompensa densa, normalizzata per tratto, ha raggiunto **0,618 ± 0,005** su ogni tratto e ogni prompt ([[swim-student-writing-simulation-2026|Do, 2026]]).
 
 Quel divario è prodotto dal disegno della ricompensa. Un segnale denso e normalizzato per tratto batte la corrispondenza esatta in un contesto multi-tratto, e se la tua ricompensa scatta solo su una risposta perfetta, la maggior parte del tuo segnale di addestramento è silenzio.
 
 ## Metti il ragionamento negli esempi
 
-Il risultato più azionabile in quest'area riguarda ciò che i dati di addestramento devono contenere. I modelli istruiti con istruzioni hanno imparato i [[misconceptions|fraintendimenti]] di algebra solo se addestrati su **tracce di soluzione a livello di passo**. Addestrati solo sulle risposte finali, l'accuratezza è rimasta **sotto il 30% a ogni dimensione del dataset** ([[misconception-acquisition-dynamics-llms-2026]]).
+Il risultato più azionabile in quest'area riguarda ciò che i dati di addestramento devono contenere. I modelli istruiti con istruzioni hanno imparato i [[misconceptions|fraintendimenti]] di algebra solo se addestrati su **tracce di soluzione a livello di passo**. Addestrati solo sulle risposte finali, l'accuratezza è rimasta **sotto il 30% a ogni dimensione del dataset** ([[misconception-acquisition-dynamics-llms-2026|Liu, 2026]]).
 
 Due dettagli di quello studio contano per chi costruisce l'uno o l'altro lato di un tutor. Il ruolo di studente ha generalizzato eccessivamente l'errore appreso finché non sono stati mescolati esempi corretti a rapporti bassi come **uno su quattro**. Il ruolo di tutor non ha mostrato quel costo, mantenendo l'accuratezza corretta dal **93% al 98%** su dieci fraintendimenti addestrati insieme.
 
@@ -88,7 +88,7 @@ Un dataset di coppie domanda-risposta corretta non può insegnare a un modello a
 
 ## Scegli il segnale di addestramento che corrisponde al giudizio
 
-Il fine-tuning supervisionato insegna al modello a imitare le tue dimostrazioni. Basta per il formato e non basta per il giudizio. LearnLM dichiara il risultato esplicitamente: **l'RL è sostanzialmente più efficace dell'SFT da solo per seguire istruzioni pedagogiche sfumate in conversazioni lunghe** ([[learnlm-improving-gemini-learning]]).
+Il fine-tuning supervisionato insegna al modello a imitare le tue dimostrazioni. Basta per il formato e non basta per il giudizio. LearnLM dichiara il risultato esplicitamente: **l'RL è sostanzialmente più efficace dell'SFT da solo per seguire istruzioni pedagogiche sfumate in conversazioni lunghe** ([[learnlm-improving-gemini-learning|Team, 2025]]).
 
 La sua impostazione condizionata dalle istruzioni permette a sviluppatori e docenti di specificare il comportamento del tutor senza impegnarsi su una sola definizione di pedagogia, e il co-addestramento la mescola negli stadi di post-addestramento di Gemini. Gli esperti l'hanno preferita a GPT-4o (**+31%**), a Claude 3.5 Sonnet (**+11%**) e a Gemini 1.5 Pro di base (**+13%**).
 
@@ -96,9 +96,9 @@ La lettura pratica: se il tuo guasto è un tono sbagliato o un formato mancante,
 
 ## Etichetta ogni esempio con il comportamento che insegna
 
-Se la supervisione deve contenere ragionamento, lo schema di etichettatura è una decisione di [[curriculum-design|curricolo]]. Uno studio sulle etichette di supervisione ha trovato che assegnare a ogni esempio di addestramento un comportamento obiettivo, tra competenza disciplinare, ancoraggio al curricolo, ragionamento diagnostico e impalcatura, ha alzato i punteggi a ogni dimensione di modello testata, con i guadagni maggiori nell'[[scaffolding|impalcatura]] e nell'uso della storia dello studente. La diagnosi dello stato di conoscenza è rimasta il comportamento più debole, al **54,04%** ([[omniedu-open-educational-foundation-models-2026]]). La diagnosi è la voce più difficile di quell'elenco, quindi mettila a budget.
+Se la supervisione deve contenere ragionamento, lo schema di etichettatura è una decisione di [[curriculum-design|curricolo]]. Uno studio sulle etichette di supervisione ha trovato che assegnare a ogni esempio di addestramento un comportamento obiettivo, tra competenza disciplinare, ancoraggio al curricolo, ragionamento diagnostico e impalcatura, ha alzato i punteggi a ogni dimensione di modello testata, con i guadagni maggiori nell'[[scaffolding|impalcatura]] e nell'uso della storia dello studente. La diagnosi dello stato di conoscenza è rimasta il comportamento più debole, al **54,04%** ([[omniedu-open-educational-foundation-models-2026|Liang, 2026]]). La diagnosi è la voce più difficile di quell'elenco, quindi mettila a budget.
 
-La selezione dei dati è un problema di addestramento a sé. Edu-QuRating adatta la distillazione delle preferenze alla curatela dei dati educativi, sostituendo un unico punteggio «questo è educativo?» con **20 dimensioni di rubrica** che coprono accuratezza fattuale, struttura pedagogica e adeguatezza al livello ([[garrod-edu-qurating-educational-data-curation-2026]]). Se stai assemblando un corpus da testo web, quel filtro decide come imparerà a suonare il tuo modello.
+La selezione dei dati è un problema di addestramento a sé. Edu-QuRating adatta la distillazione delle preferenze alla curatela dei dati educativi, sostituendo un unico punteggio «questo è educativo?» con **20 dimensioni di rubrica** che coprono accuratezza fattuale, struttura pedagogica e adeguatezza al livello ([[garrod-edu-qurating-educational-data-curation-2026|Garrod, 2026]]). Se stai assemblando un corpus da testo web, quel filtro decide come imparerà a suonare il tuo modello.
 
 ## Scegli la scommessa sui dati che puoi permetterti
 
@@ -106,21 +106,21 @@ Due scommesse opposte definiscono lo spazio, e quale prendi dipende da cosa hai 
 
 Quando i tuoi dati sono scarsi, è il post-addestramento condizionato dalle istruzioni a portare il comportamento. LearnLM usa istruzioni a livello di sistema che permettono a docenti e sviluppatori di specificare il comportamento del tutor e si affida al co-addestramento invece che a un grande corpus di trascrizioni di tutoring.
 
-Quando hai dati di interazione autentici, il fine-tuning su quelli vince. TeachLM scommette che il [[prompt-engineering|prompt engineering]] sia un tampone e che l'ingrediente scarso sia l'interazione reale tra studente e tutor. Addestrato su **100.000 ore** di sessioni uno a uno con un anonimizzato rigoroso, raddoppia il tempo di parola degli studenti, migliora lo stile delle domande e aumenta i turni di dialogo del **50%** ([[teachlm-post-training-llms-education]]).
+Quando hai dati di interazione autentici, il fine-tuning su quelli vince. TeachLM scommette che il [[prompt-engineering|prompt engineering]] sia un tampone e che l'ingrediente scarso sia l'interazione reale tra studente e tutor. Addestrato su **100.000 ore** di sessioni uno a uno con un anonimizzato rigoroso, raddoppia il tempo di parola degli studenti, migliora lo stile delle domande e aumenta i turni di dialogo del **50%** ([[teachlm-post-training-llms-education|Perczel, 2025]]).
 
-Una strada più economica è la distillazione. Pedagogy-R1, a 1,5B e 7B, è stato istruito con istruzioni su output filtrati pedagogicamente e distillati da un insegnante QwQ-32B, abbinati al prompting Chain-of-Pedagogy ([[lee-pedagogy-r1-pedagogical-large-reasoning-model-2025]]).
+Una strada più economica è la distillazione. Pedagogy-R1, a 1,5B e 7B, è stato istruito con istruzioni su output filtrati pedagogicamente e distillati da un insegnante QwQ-32B, abbinati al prompting Chain-of-Pedagogy ([[lee-pedagogy-r1-pedagogical-large-reasoning-model-2025|Lee, 2025]]).
 
 ## Addestra la decisione che lo studente incontra dopo
 
-Il post-addestramento non deve per forza plasmare solo ciò che il modello dice. TACT ha post-addestrato un tutor su una tassonomia di 13 strategie più una tassonomia delle mosse dello studente su due assi, guadagnando **20,30 punti** rispetto alla sua base Qwen3.5-4B, con un benchmark diagnostico che **nasconde le etichette dello stato dello studente** disponibili in addestramento, così il modello deve inferire lo stato dal dialogo ([[tact-pedagogically-adaptive-esl-tutoring]]).
+Il post-addestramento non deve per forza plasmare solo ciò che il modello dice. TACT ha post-addestrato un tutor su una tassonomia di 13 strategie più una tassonomia delle mosse dello studente su due assi, guadagnando **20,30 punti** rispetto alla sua base Qwen3.5-4B, con un benchmark diagnostico che **nasconde le etichette dello stato dello studente** disponibili in addestramento, così il modello deve inferire lo stato dal dialogo ([[tact-pedagogically-adaptive-esl-tutoring|Yang, 2026]]).
 
-La stessa logica attraversa l'allineamento per l'[[special-education|istruzione speciale]] ([[special-r1-rl-special-education]]) e il lavoro di RL euristico che allinea i modelli come [[socratic-method|guide socratiche]] invece che come risponditori ([[wang-socratic-guides-heuristic-reinforcement-learning-2026]]). Una piattaforma va oltre e addestra la politica invece della prosa: un agente di apprendimento per rinforzo sceglie il prossimo esercizio, quindi ciò che lo studente fa dopo è deciso dal modello addestrato ([[chung-personalized-ai-tutors-llm-reinforcement-learning-2026]]).
+La stessa logica attraversa l'allineamento per l'[[special-education|istruzione speciale]] ([[special-r1-rl-special-education|Lee, 2026]]) e il lavoro di RL euristico che allinea i modelli come [[socratic-method|guide socratiche]] invece che come risponditori ([[wang-socratic-guides-heuristic-reinforcement-learning-2026|Wang, 2026]]). Una piattaforma va oltre e addestra la politica invece della prosa: un agente di apprendimento per rinforzo sceglie il prossimo esercizio, quindi ciò che lo studente fa dopo è deciso dal modello addestrato ([[chung-personalized-ai-tutors-llm-reinforcement-learning-2026|Chung, 2026]]).
 
 Quest'ultimo caso è il test per capire se hai progettato un tutor o un generatore di testo. Se l'unico output del modello è prosa, la pedagogia vive nel tuo codice di orchestrazione. Se il modello sceglie il compito successivo, la pedagogia è nei pesi.
 
 ## Mettilo alla prova alla lunghezza di una conversazione
 
-L'addestramento non rende un modello sicuro su una conversazione lunga. SafeTutors mostra che anche i modelli pedagogici specializzati degradano nel dialogo prolungato e possono commettere danni da sovraesposizione della risposta ([[hazra-safetutors-pedagogical-safety-2026]]). La [[pedagogical-safety|sicurezza pedagogica]] va misurata alla lunghezza della conversazione, compresi i turni in cui lo studente sbaglia, insiste o spinge.
+L'addestramento non rende un modello sicuro su una conversazione lunga. SafeTutors mostra che anche i modelli pedagogici specializzati degradano nel dialogo prolungato e possono commettere danni da sovraesposizione della risposta ([[hazra-safetutors-pedagogical-safety-2026|Hazra, 2026]]). La [[pedagogical-safety|sicurezza pedagogica]] va misurata alla lunghezza della conversazione, compresi i turni in cui lo studente sbaglia, insiste o spinge.
 
 ## Cosa sbagliano i team di addestramento
 
@@ -160,4 +160,4 @@ Il checkpoint finale è il risultato. Il primo stadio di RL ha raggiunto il 94,1
 
 ## Dove andare adesso
 
-[[making-ai-better-at-supporting-learning|Come possiamo rendere l'IA migliore nel sostenere l'apprendimento nella nostra materia?]] chiede se l'addestramento sia davvero la leva giusta, e [[developing-ai-tutor]] copre la controparte di progettazione dell'interazione, che ottiene lo stesso comportamento di guida con impalcature e scale di indizi invece che con i gradienti. [[checking-whether-educational-ai-works]] copre la misurazione del fatto che il comportamento sia davvero cambiato, e [[llm-training-and-fine-tuning]] è la pagina concettuale che sta dietro a tutto questo.
+[[making-ai-better-at-supporting-learning|Come possiamo rendere l'IA migliore nel sostenere l'apprendimento nella nostra materia?]] chiede se l'addestramento sia davvero la leva giusta, e [[developing-ai-tutor|quali sono le migliori pratiche per sviluppare un tutor AI efficace?]] copre la controparte di progettazione dell'interazione, che ottiene lo stesso comportamento di guida con impalcature e scale di indizi invece che con i gradienti. [[checking-whether-educational-ai-works|Come sappiamo che un'IA educativa funziona correttamente]] copre la misurazione del fatto che il comportamento sia davvero cambiato, e [[llm-training-and-fine-tuning|addestramento]] è la pagina concettuale che sta dietro a tutto questo.

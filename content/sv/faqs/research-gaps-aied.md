@@ -29,7 +29,7 @@ ai_assist:
 
 En ansökningsdeadline är åtta dagar bort och bakgrundsavsnittet behöver en mening om vad det här fältet ännu inte vet. Eller så har en kollega sagt till en kommitté att AI-handledning höjer prestationerna, med hänvisning till ett tvåårigt experiment i 18 högstadieskolor, och du är personen som måste säga vad den studien kan bära. Eller så väljer du en avhandlingsfråga och varje version av den verkar redan vara gjord.
 
-De luckor som spelar roll handlar om styrka, specificitet och tillämplighet. AI kan utföra pedagogiska uppgifter; de öppna frågorna är om en viss design ger varaktig nytta, för vem, genom vilken mekanism och under vilka villkor. Den skillnaden avgör två saker på ditt skrivbord: vad du ska studera härnäst, och vad du ska sluta hävda under tiden. Katalogen finns i [[limitations-in-aied-research|Begränsningar i AIEd-forskning]]. Evidens om [[intelligent-tutoring|intelligenta handledningssystem]], prediktiv [[learning-analytics|analys]], [[generative-ai|generativ AI]] och autonoma agenter är inte heller utbytbara, och forskning om att använda AI för att stödja lärande skiljer sig från forskning om att lära människor om AI, vilket översikten [[ai-education|AI i utbildning]] förklarar.
+De luckor som spelar roll handlar om styrka, specificitet och tillämplighet. AI kan utföra pedagogiska uppgifter; de öppna frågorna är om en viss design ger varaktig nytta, för vem, genom vilken mekanism och under vilka villkor. Den skillnaden avgör två saker på ditt skrivbord: vad du ska studera härnäst, och vad du ska sluta hävda under tiden. Katalogen finns i [[limitations-in-aied-research|Begränsningar]]. Evidens om [[intelligent-tutoring|intelligenta handledningssystem]], prediktiv [[learning-analytics|analys]], [[generative-ai|generativ AI]] och autonoma agenter är inte heller utbytbara, och forskning om att använda AI för att stödja lärande skiljer sig från forskning om att lära människor om AI, vilket översikten [[ai-education|AI i utbildning]] förklarar.
 
 ## Kortversionen
 
@@ -105,7 +105,7 @@ Att avgöra detta kräver prestationsbaserad bedömning kombinerad med observati
 
 ## Redovisa vilka fyndet lämnar utanför
 
-Fynd från en kurs, ett lärosäte, ett språk eller en [[learners|elevpopulation]] ger sällan tillstånd att fatta beslut någon annanstans, ett problem som syntesen [[limitations-in-aied-research|Begränsningar i AIEd-forskning]] behandlar som återkommande. Hur effekter varierar över utvecklingsstadium, disciplin, förkunskaper, funktionsnedsättning, språk och resursvillkor är fortfarande till stor del omätt.
+Fynd från en kurs, ett lärosäte, ett språk eller en [[learners|elevpopulation]] ger sällan tillstånd att fatta beslut någon annanstans, ett problem som syntesen [[limitations-in-aied-research|Begränsningar]] behandlar som återkommande. Hur effekter varierar över utvecklingsstadium, disciplin, förkunskaper, funktionsnedsättning, språk och resursvillkor är fortfarande till stor del omätt.
 
 Rättviseforskning måste också skilja på tillgång, färdigheter och utfall. Syntesen om [[digital-divide|den digitala klyftan]] är tydlig med att enheter och verktygstillgång inte fastställer lika förmåga att dra nytta. [[school-ai-education-readiness-gaps-agency-2026|Minskar skolbaserad AI-undervisning beredskapsklyftor?]] följde 752 elever i Hongkongs högstadium: psykologiska beredskapsklyftor minskade medan skillnaderna på ett objektivt AI-kompetenstest bestod. Varje grupp förbättrades, och ojämlikheten slöts inte. Förkunskapliga profiler var inte slumpmässigt tilldelade, så deras kausala roll förblir okänd.
 
@@ -151,7 +151,7 @@ Det som saknas är evidens om vilka styrningsarrangemang som gör mätbar skilln
 
 ## Gör studien återuppbyggbar
 
-AIED har ett ovanligt svårt reproducerbarhetsproblem. Studier utelämnar promptar, modellversioner, inställningar, kod och instruktionsdetaljer, och proprietära system kan förändras under eller efter en intervention. [[limitations-in-aied-research|Begränsningar i AIEd-forskning]] dokumenterar mönstret.
+AIED har ett ovanligt svårt reproducerbarhetsproblem. Studier utelämnar promptar, modellversioner, inställningar, kod och instruktionsdetaljer, och proprietära system kan förändras under eller efter en intervention. [[limitations-in-aied-research|Begränsningar]] dokumenterar mönstret.
 
 Att bygga upp en studie igen innebär att beskriva det pedagogiska arrangemanget liksom modellen: lärandeuppgifter, innehållskällor, tillåtna handlingar, gränssnitt, lärarstöd, bedömningsvillkor och allt som förändrades under driftsättningen. Att reproducera en konfiguration och att testa om dess pedagogiska princip överförs till en annan är separata bedrifter, och rapporteringsvägledningen i [[research-methods-aied|Metoder för effektforskning]] tar upp båda.
 

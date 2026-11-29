@@ -69,7 +69,6 @@ Lukemisen ja kirjoittamisen osalta [[dyslexlens-dyslexic-learners-ai|Rezazadegan
 
 Perusopetuksen luokilla on nyt oma kartoittava katsauksensa. [[gibson-neuro-inclusive-edtech-scoping-2026|Gibson, Tervola ja Goodacre (2026)]] seuloi 3 340 tietuetta kuudesta tietokannasta ja otti mukaan 93 tutkimusta EdTechistä neuroinklusiivisilla perusopetuksen luokilla. Autismi oli tutkituin profiili (n = 37, 39,8 %); laajennettu todellisuus (n = 26), robotiikka (n = 14) ja tekoälyohjatut järjestelmät (n = 12) olivat suurimmat teknologiakategoriat, kun taas avustavat ja saavutettavuusteknologiat jäivät alle 5 %:n. Sosiaaliset, kommunikatiiviset ja vertaisvuorovaikutuksen tulokset jäivät vähälle. Suunnitteluprosesseista ei raportoitu 43,0 %:ssa tutkimuksista, tutkijajohtoinen suunnittelu oli 39,8 %:ssa ja yhteissuunnittelu 17,2 %:ssa, kun taas vain yksi tutkimus (1,1 %) teki lapsista suunnittelukumppaneita. Katsaus ei osoita, että mikään tuote toimii; se näyttää, missä perusopetuksen näyttö on ohutta ja kenen harkinta lasketaan arvoksi.
 
-
 ## Päätä, muutatko suunnittelua vai mukautusta
 
 Universaali suunnittelu poistaa tarpeen, että opiskelijan on ilmoittauduttava erityisjärjestelyjen tarvitsijaksi. Mukautus vaatii juuri sitä, ja leima on osa kustannusta. Kun este osoittautuu yhteiseksi, suunnittelun muutos on siksi parempi ostos: se tavoittaa ne opiskelijat, jotka eivät koskaan kerro.

@@ -82,7 +82,7 @@ Dai per scontato che la responsabilità resterà poco chiara se non la metti per
 
 [[family-school-autonomy-support-genai-2026|Fan, Li e Zhang (2026)]] formalizzano gli accordi come modelli additivo, sinergico e compensativo, e dichiarano apertamente che la versione sinergica non ha evidenze a supporto. Un accordo famiglia-scuola che funziona va costruito di proposito, il che significa dire ai genitori cosa fare a casa e non solo cosa non fare.
 
-La trasparenza è compito della scuola, non lavoro investigativo della famiglia. Metti per iscritto quali strumenti usa la scuola, quali dati conservano e come una famiglia può chiedere. [[privacy]], [[pedagogical-safety]] e [[ai-use-disclosure]] coprono la sostanza, e [[equity-ethics-pedagogical-safety-research|la sintesi su equità, etica, privacy e sicurezza]] copre quanto tutto questo sia esile nella pratica.
+La trasparenza è compito della scuola, non lavoro investigativo della famiglia. Metti per iscritto quali strumenti usa la scuola, quali dati conservano e come una famiglia può chiedere. [[privacy]], [[pedagogical-safety|sicurezza pedagogica]] e [[ai-use-disclosure|dichiarazioni sull'uso]] coprono la sostanza, e [[equity-ethics-pedagogical-safety-research|la sintesi su equità, etica, privacy e sicurezza]] copre quanto tutto questo sia esile nella pratica.
 
 ## Verifica lo strumento prima di adottarlo
 
@@ -176,4 +176,4 @@ Non esiste alcuno studio sui divieti basati sull'età in questa knowledge base. 
 
 ## Dove andare ora
 
-[[how-ai-impacts-students]] copre cosa fanno gli strumenti all'apprendimento, e [[incorporating-ai-literacy]] con l'[[ai-literacy|alfabetizzazione all'IA]] copre cosa insegnare. [[parents-and-families|Genitori e famiglie]] e [[early-childhood-elementary-ai-education|educazione della prima infanzia]] contengono la base di ricerca, e [[equity-ethics-pedagogical-safety-research]] è dove prosegue l'argomento su privacy e sicurezza. Se la tua domanda riguarda il lato della valutazione per studenti più grandi, [[should-we-use-ai-detectors]] e [[reduce-ai-cheating]] la portano più avanti.
+[[how-ai-impacts-students|Qual è l'impatto dell'IA sugli studenti?]] copre cosa fanno gli strumenti all'apprendimento, e [[incorporating-ai-literacy|come posso integrare l'alfabetizzazione sull'IA nel mio corso?]] con l'[[ai-literacy|alfabetizzazione all'IA]] copre cosa insegnare. [[parents-and-families|Genitori e famiglie]] e [[early-childhood-elementary-ai-education|educazione della prima infanzia]] contengono la base di ricerca, e [[equity-ethics-pedagogical-safety-research|come dovrebbe la ricerca sull'AI nell'educazione integrare equità, accessibilità, privacy, etica]] è dove prosegue l'argomento su privacy e sicurezza. Se la tua domanda riguarda il lato della valutazione per studenti più grandi, [[should-we-use-ai-detectors|dovremmo usare i rilevatori di IA?]] e [[reduce-ai-cheating|come posso ridurre gli imbrogli con l'IA nel mio corso?]] la portano più avanti.

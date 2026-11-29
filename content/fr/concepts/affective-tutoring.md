@@ -32,7 +32,7 @@ connected_articles: [ecnuclaw-k12-personalized-companion, epistemic-emotions-col
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
 
-> Intégrer la conscience émotionnelle aux systèmes de [[intelligent-tutoring|tutorat par IA]] peut produire des gains [[pedagogy|pédagogiques]] mesurables, mais la même sophistication [[affective-computing|affective]] risque d'amplifier les préjudices si l'autonomie de l'apprenant est érodée par une automatisation qui semble empathique.([[kar-mathbuddy-affective-math-tutoring-2025]])([[favero-critical-ai-tutors-empower-enslave-2025]])
+> Intégrer la conscience émotionnelle aux systèmes de [[intelligent-tutoring|tutorat par IA]] peut produire des gains [[pedagogy|pédagogiques]] mesurables, mais la même sophistication [[affective-computing|affective]] risque d'amplifier les préjudices si l'autonomie de l'apprenant est érodée par une automatisation qui semble empathique.([[kar-mathbuddy-affective-math-tutoring-2025|Kar, 2025]])([[favero-critical-ai-tutors-empower-enslave-2025|Favero, 2025]])
 
 ## Questions à examiner
 
@@ -45,7 +45,7 @@ connected_articles: [ecnuclaw-k12-personalized-companion, epistemic-emotions-col
 
 ## Introduction
 
-Le tutorat affectif constitue la moitié pédagogique de l'[[affective-computing|informatique affective]] : une fois qu'un système dispose d'une certaine lecture de l'état émotionnel d'un apprenant, que doit-il faire de cette lecture ? La question de conception n'est pas de savoir comment détecter la frustration, mais ce qu'il faut changer une fois que l'on croit l'avoir détectée — le rythme, le niveau des indices, le ton de la rétroaction, ou l'opportunité de s'arrêter pour traiter l'émotion elle-même. La couche décisionnelle est le sujet : les stratégies sur lesquelles les tuteurs projettent l'affect, les preuves de leur utilité et les raisons pour lesquelles elles peuvent se retourner. Elle ne porte pas sur l'empathie propre de l'apprenant, qui est un résultat différent reposant sur des preuves différentes ([[empathy]]), ni sur la manière dont l'affect est perçu ([[sensor-and-gaze-analytics|analyse des capteurs et du regard]]).
+Le tutorat affectif constitue la moitié pédagogique de l'[[affective-computing|informatique affective]] : une fois qu'un système dispose d'une certaine lecture de l'état émotionnel d'un apprenant, que doit-il faire de cette lecture ? La question de conception n'est pas de savoir comment détecter la frustration, mais ce qu'il faut changer une fois que l'on croit l'avoir détectée — le rythme, le niveau des indices, le ton de la rétroaction, ou l'opportunité de s'arrêter pour traiter l'émotion elle-même. La couche décisionnelle est le sujet : les stratégies sur lesquelles les tuteurs projettent l'affect, les preuves de leur utilité et les raisons pour lesquelles elles peuvent se retourner. Elle ne porte pas sur l'empathie propre de l'apprenant, qui est un résultat différent reposant sur des preuves différentes ([[empathy|empathie]]), ni sur la manière dont l'affect est perçu ([[sensor-and-gaze-analytics|analyse des capteurs et du regard]]).
 
 L'exemple le plus abouti est MathBuddy, qui modélise l'affect de l'étudiant à partir de deux modalités :
 
@@ -61,7 +61,7 @@ Les émotions sont agrégées à partir des deux modalités et rattachées à de
 
 Les auteurs lisent ce gain comme un soutien à une hypothèse de longue date en psychologie de l'éducation : l'état émotionnel façonne l'apprentissage, et en tenir compte améliore les résultats du tutorat.
 
-MathBuddy est un système parmi d'autres, et non la définition de l'approche ; les sections suivantes généralisent à partir de lui. Pour ce que les signaux sous-jacents peuvent et ne peuvent pas mesurer, voir [[sensor-and-gaze-analytics]].
+MathBuddy est un système parmi d'autres, et non la définition de l'approche ; les sections suivantes généralisent à partir de lui. Pour ce que les signaux sous-jacents peuvent et ne peuvent pas mesurer, voir [[sensor-and-gaze-analytics|analyse par capteurs]].
 
 ## Le risque : l'empathie comme piège
 
@@ -82,7 +82,7 @@ Les auteurs soutiennent que les risques émotionnels s'inscrivent dans une tenda
 
 1. **Les données affectives doivent informer, et non remplacer, l'autonomie de l'apprenant** — le tuteur adapte sa stratégie ; l'étudiant conserve le contrôle sur ce qu'il divulgue
 2. **Transparence sur la détection de l'affect** — les étudiants doivent savoir quand et comment leurs émotions sont inférées
-3. **L'affect comme un signal parmi d'autres** — le combiner à l'état cognitif (par exemple [[huang-interpretable-knowledge-tracing-2026]]) et à l'engagement comportemental
+3. **L'affect comme un signal parmi d'autres** — le combiner à l'état cognitif (par exemple [[huang-interpretable-knowledge-tracing-2026|Huang (2026)]]) et à l'engagement comportemental
 4. **Vie privée par défaut pour les capteurs [[multimodal|multimodaux]]** — les données faciales et vidéo exigent des protections plus fortes que l'inférence fondée sur le seul texte
 5. **Se déclencher sur des trajectoires, et non sur des estimations ponctuelles** — l'affect ordonné montre une persistance à courte portée et des transitions directionnelles, et les rapports saisis au moment de la sonde (boucles auto-entretenues autour de la curiosité et de la confusion) sont une mesure différente de ceux saisis spontanément (frustration, surprise, conflit) ; les interventions doivent donc s'appuyer sur la séquence plutôt que sur des fréquences résumées ([[epistemic-emotions-collaborative-problem-solving|Anindho et al. (2026)]]).
 
@@ -90,7 +90,7 @@ Une limite à l'inférence de l'affect à partir du dialogue : [[ecnuclaw-k12-pe
 
 ## Rapport avec la sécurité au sens large
 
-Le tutorat affectif recoupe les [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] dans la dimension des préjudices [[motivation|motivationnels]] et affectifs. Un tuteur affectif « trop bienveillant » peut supprimer la frustration qui alimente la lutte productive et l'[[self-regulated-learning|autorégulation]]. Voir aussi [[llm-fallacy-misattribution]] — les étudiants peuvent attribuer le soutien émotionnel à une véritable relation, ce qui renforce la dépendance.
+Le tutorat affectif recoupe les [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] dans la dimension des préjudices [[motivation|motivationnels]] et affectifs. Un tuteur affectif « trop bienveillant » peut supprimer la frustration qui alimente la lutte productive et l'[[self-regulated-learning|autorégulation]]. Voir aussi [[llm-fallacy-misattribution|Kim (2026)]] — les étudiants peuvent attribuer le soutien émotionnel à une véritable relation, ce qui renforce la dépendance.
 
 ## Mettre le tutorat affectif en pratique
 

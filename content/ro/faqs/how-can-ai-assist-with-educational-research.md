@@ -38,7 +38,7 @@ Răspunsul scurt pentru acea ședință: IA poate prelua căutarea, o primă run
 
 **2.** Pune automatizarea pe triere. Ține extragerea datelor, reconcilierea și sinteza la oameni.
 
-**3.** Stabilește cartea de coduri și grila înainte ca o rundă automată să atingă datele.
+**3.** Stabilește cartea de coduri și [[rubrics|grila]] înainte ca o rundă automată să atingă datele.
 
 **4.** Decide ce înseamnă verificare și cine o semnează. Acordul dintre un model și un codificator este o măsură de similaritate, nu un rezultat de calitate.
 
@@ -74,7 +74,7 @@ Deci pasul de verificare are nevoie de un standard de aur care nu este nici rezu
 
 ## Caută repede, apoi verifică singur fiecare sursă
 
-Căutarea generativă rezumă, recomandă, sintetizează și conversează, ceea ce destabilizează aranjamentul mai vechi în care sistemul localiza, iar cititorul interpreta ([[genai-academic-search-workshop]]). Trateaz-o ca pe un instrument de descoperire. Raportul atelierului aduce două avertismente: capacitatea este inegală, cu cercetători foarte citați reconstruiți la aproximativ dublul ratei colegilor mai puțin citați, iar o [[librarians|bibliotecară]] a descris un deficit de încredere în care studenții aveau prea multă încredere în căutarea generativă, iar cadrele didactice prea puțină.
+Căutarea generativă rezumă, recomandă, sintetizează și conversează, ceea ce destabilizează aranjamentul mai vechi în care sistemul localiza, iar cititorul interpreta ([[genai-academic-search-workshop|Liu, 2026]]). Trateaz-o ca pe un instrument de descoperire. Raportul atelierului aduce două avertismente: capacitatea este inegală, cu cercetători foarte citați reconstruiți la aproximativ dublul ratei colegilor mai puțin citați, iar o [[librarians|bibliotecară]] a descris un deficit de încredere în care studenții aveau prea multă încredere în căutarea generativă, iar cadrele didactice prea puțină.
 
 Verificarea referințelor este locul unde asta devine nenegociabil, iar eșecurile se adună în câmpul autorilor, cel care poartă creditul. [[citation-errors-hallucinations-computing-education-2026|Denny et al. (2026)]] au auditat 723.930 de publicații și 15.872.533 de referințe și au verificat 30 de referințe fabricate în 14 lucrări de educație în informatică, toate din 2025 și 2026. Șaptesprezece din cele 30 erau hibride: un titlu real atașat unor autori fabricați sau incorecți. Numărul verificat la un simpozion tehnic a crescut de la 3 în 2025 la 17 în 2026, în 2,3% din lucrările din proceedings-urile acelui an. Totalul lor este o limită inferioară deliberată, iar verificatoarele automate moștenesc defectele metadatelor pe care le tratează drept adevăr de referință. Verifică autorii primii.
 
@@ -82,7 +82,7 @@ Verificarea referințelor este locul unde asta devine nenegociabil, iar eșecuri
 
 Funcțiile automate de măsurare pot părea precise și predictive rămânând opace. [[ai-methodologies-science-education-research-2026|Martin et al.]] încadrează asta cu problema măsurării nomice a lui Chang: măsurarea unei mărimi cere o lege care o raportează la ceva observabil, iar legea aceea nu poate fi testată fără a cunoaște deja mărimea. Funcțiile de măsurare derivate din IA apar din datele de antrenament și din optimizare, nu din cercetător, așa că munca de [[explainable-ai|explicabilitate]] contează pentru a arăta dacă un model urmărește înțelegerea semantică sau doar cuvinte-cheie.
 
-Eșecul este concret. În [[zhang-platform-scores-miss-ai-teaching-agents-2026|o evaluare a opt agenți de predare cu IA]], agentul clasat pe locul al treilea de scorul propriu al platformei s-a clasat pe ultimul loc la o grilă validată de experți. Dezacordul om-mașină este sistematic, nu aleatoriu, iar operaționalizarea grilei contează adesea mai mult decât măiestria promptului ([[machines-misread-pedagogical-quality|Tseng et al., 2026]]). Înainte ca un scor automat să devină instrumentul tău, validează-l față de o măsură legată de capacitatea pe care intenționezi să o studiezi. Pentru măsurile în sine, vezi [[evaluating-ai-interventions-methods]].
+Eșecul este concret. În [[zhang-platform-scores-miss-ai-teaching-agents-2026|o evaluare a opt agenți de predare cu IA]], agentul clasat pe locul al treilea de scorul propriu al platformei s-a clasat pe ultimul loc la o grilă validată de experți. Dezacordul om-mașină este sistematic, nu aleatoriu, iar operaționalizarea grilei contează adesea mai mult decât măiestria promptului ([[machines-misread-pedagogical-quality|Tseng et al., 2026]]). Înainte ca un scor automat să devină instrumentul tău, validează-l față de o măsură legată de capacitatea pe care intenționezi să o studiezi. Pentru măsurile în sine, vezi [[evaluating-ai-interventions-methods|ce măsuri]].
 
 ## Scrie secțiunea de metodă astfel încât un outsider să o poată audita
 
@@ -106,7 +106,7 @@ Predefinește-ți criteriile și ține-le vizibile. Un studiu local mic nu se po
 
 Raportează rolul IA, verificarea pe care ai făcut-o și limitele unui design cu un singur curs și un singur investigator. O relatare de flux de lucru nu este un rezultat de eficacitate.
 
-Tratează simularea unei generații ca pe o opțiune avansată, nu ca pe o valoare implicită. Cursanții simulați tind să acopere cadranul cel mai ușor al comportamentului real al studenților și rareori sunt validați după utilizare ([[simulating-students]]). Citește [[making-simulated-students-behave-like-learners]] înainte să ai încredere în verdictul unui [[simulation|simulator]].
+Tratează simularea unei generații ca pe o opțiune avansată, nu ca pe o valoare implicită. Cursanții simulați tind să acopere cadranul cel mai ușor al comportamentului real al studenților și rareori sunt validați după utilizare ([[simulating-students]]). Citește [[making-simulated-students-behave-like-learners|cum facem ca un student simulat să se comporte ca un cursant real?]] înainte să ai încredere în verdictul unui [[simulation|simulator]].
 
 ## Ce greșesc cercetătorii aici
 
@@ -128,7 +128,7 @@ IA scoate muncă din proiect. Studiul de caz de 115 zile a constatat că scopul 
 
 **„Nu putem audita un model proprietar, deci nu este nimic de raportat.”** PRISMA-LLM cere divulgarea implementării ca nivel separat de adâncimea evaluării. Sistemul, versiunea, prompturile, ce au verificat oamenii și unde a eșuat sunt toate raportabile pentru un model închis.
 
-**„Comisia de etică nu va aproba niciodată asta.”** Accesul la model era proprietar în 84,1% dintre lucrările examinate, ceea ce înseamnă că textul studenților pleacă de obicei din instituția ta. Colectează doar ce cere scopul educațional, verifică dacă datele cursanților antrenează modelele furnizorului și preferă date locale sau sintetice acolo unde sensibilitatea este mare. [[equity-ethics-pedagogical-safety-research]] acoperă obligațiile în întregime.
+**„Comisia de etică nu va aproba niciodată asta.”** Accesul la model era proprietar în 84,1% dintre lucrările examinate, ceea ce înseamnă că textul studenților pleacă de obicei din instituția ta. Colectează doar ce cere scopul educațional, verifică dacă datele cursanților antrenează modelele furnizorului și preferă date locale sau sintetice acolo unde sensibilitatea este mare. [[equity-ethics-pedagogical-safety-research|Cum ar trebui cercetarea despre IA în educație să integreze echitatea, accesibilitatea, confidențialitatea, etica]] acoperă obligațiile în întregime.
 
 **„Asta va fi mai lent decât să o fac de mână.”** Pentru un proiect mic, adesea este. Argumentul pentru ea se sprijină pe scop la scară, iar argumentul împotriva supraevaluării ei se sprijină pe aceeași relatare de 115 zile.
 
@@ -146,4 +146,4 @@ IA scoate muncă din proiect. Studiul de caz de 115 zile a constatat că scopul 
 
 ## Încotro mai departe
 
-Întrebările însoțitoare sunt [[evaluating-ai-interventions-methods]] despre cum să măsori o intervenție, [[reporting-interpreting-aied-research]] despre raportarea sistemului și a propriei utilizări a IA și [[research-gaps-aied]] despre unde literatura este subțire. [[equity-ethics-pedagogical-safety-research]] acoperă datele studenților, iar [[ai-assisted-educational-research]] este pagina conceptuală completă din spatele acesteia.
+Întrebările însoțitoare sunt [[evaluating-ai-interventions-methods|ce măsuri]] despre cum să măsori o intervenție, [[reporting-interpreting-aied-research|care sunt bunele practici pentru raportarea]] despre raportarea sistemului și a propriei utilizări a IA și [[research-gaps-aied|care sunt lacunele notabile din literatura de cercetare despre IA în educație?]] despre unde literatura este subțire. [[equity-ethics-pedagogical-safety-research|Cum ar trebui cercetarea despre IA în educație să integreze echitatea, accesibilitatea, confidențialitatea, etica]] acoperă datele studenților, iar [[ai-assisted-educational-research]] este pagina conceptuală completă din spatele acesteia.

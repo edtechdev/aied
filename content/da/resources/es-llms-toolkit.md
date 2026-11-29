@@ -47,4 +47,4 @@ Værktøjssættet er en forskningsprototype, ikke en LMS-integration eller en ho
 
 ## Relaterede begreper
 
-[[intelligent-tutoring]], [[llm]], [[agentic-ai]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]
+[[intelligent-tutoring]], [[llm]], [[agentic-ai|agentbaseret AI]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]

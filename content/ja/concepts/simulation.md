@@ -79,7 +79,7 @@ connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernande
 
 シミュレーションは[[active-learning|アクティブラーニング]]、[[adaptive-learning|適応学習]]、[[pedagogical-agent|教育的エージェント]]と結びつきます。それは経験的・[[constructivist|構成主義]]的な学習のためのメカニズムであり、適応的で現実的な練習環境を生み出す AI の能力によって増幅されます。
 
-シミュレーションベースの学習は今や、合成の患者、学生、ロールプレイの相手を含み、[[ai-avatars-and-synthetic-instructors]]は、それらの同意、開示、人物としての忠実性の問題が、機器やシナリオの忠実性とは同じではないと論じています。
+シミュレーションベースの学習は今や、合成の患者、学生、ロールプレイの相手を含み、[[ai-avatars-and-synthetic-instructors|AIアバターと合成講師]]は、それらの同意、開示、人物としての忠実性の問題が、機器やシナリオの忠実性とは同じではないと論じています。
 
 ## 委譲できないもの
 

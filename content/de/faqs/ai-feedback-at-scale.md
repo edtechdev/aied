@@ -32,7 +32,7 @@ ai_assist:
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
-Es ist Woche sechs. Sie haben einen Stapel Entwürfe, ein Rubric, an das Sie glauben, und den wachsenden Verdacht, dass ein Drittel Ihrer Kommentare überflogen und vergessen wird. Eine Kollegin erwähnt, dass ein Werkzeug inzwischen jeden Entwurf innerhalb einer Stunde kommentiert. Die Fachbereichssitzung braucht eine Antwort: Ist das ein Fortschritt oder ein schnellerer Weg, Text zu produzieren, den niemand liest?
+Es ist Woche sechs. Sie haben einen Stapel Entwürfe, ein [[rubrics|Rubric]], an das Sie glauben, und den wachsenden Verdacht, dass ein Drittel Ihrer Kommentare überflogen und vergessen wird. Eine Kollegin erwähnt, dass ein Werkzeug inzwischen jeden Entwurf innerhalb einer Stunde kommentiert. Die Fachbereichssitzung braucht eine Antwort: Ist das ein Fortschritt oder ein schnellerer Weg, Text zu produzieren, den niemand liest?
 
 Die kurze Antwort, die Sie einer Kollegin geben können: KI-Feedback verdient seinen Platz bei Abdeckung, Rechtzeitigkeit und Konsistenz, innerhalb eines schmalen Bands. Sprachliche Arbeit im Korrekturlese-Maßstab und rubric-geleitete Kommentare zum ersten Durchgang sind es wert, automatisiert zu werden. Die Reichweite ist der billige Teil. In einem cluster-randomisierten Experiment mit 1.176 Erstsemesterstudierenden schlugen reflexive und hybride Designs die direkte KI-Kritik beim verzögerten, KI-freien [[transfer-of-learning|Transfer]]. In einem randomisierten Essay-Experiment mit 70 Studierenden erzeugte besser bewertetes KI-Feedback keine besseren Überarbeitungen als das einer erfahrenen [[teacher-role|Lehrkraft]]. Was eine Studierende mit einem Kommentar tut, entscheidet das Ergebnis, und [[feedback-literacy|Feedbackkompetenz]] trennt die Studierenden, die profitieren, von denen, die abschreiben.
 
@@ -150,6 +150,6 @@ Zufriedenheitswerte sagen Ihnen, dass die Kommentare genau sind. In der Deakin-P
 
 ## Wohin als Nächstes
 
-[[feedback]] ist das Dachkonzept für das ganze System: Bereitstellung, Kreislauf, Übernahme und Assessment-Kontext. [[ai-feedback-quality|KI-Feedback-Qualität]] behandelt, was generierte Kommentare genau, nützlich, rechtzeitig und pädagogisch tragfähig macht, und diese Seite ist die praktische Mitte: welche Kombinationen dieser Teile besseres Feedback im Maßstab erzeugen.
+[[feedback|Rückmeldung]] ist das Dachkonzept für das ganze System: Bereitstellung, Kreislauf, Übernahme und Assessment-Kontext. [[ai-feedback-quality|KI-Feedback-Qualität]] behandelt, was generierte Kommentare genau, nützlich, rechtzeitig und pädagogisch tragfähig macht, und diese Seite ist die praktische Mitte: welche Kombinationen dieser Teile besseres Feedback im Maßstab erzeugen.
 
 Fragen dazu, was eine Note bedeuten soll, sobald KI im Spiel ist – einschließlich Konstruktsubstitution, authentifizierter Prozessevidenz und Integritätsregeln –, gehören zu [[redesign-assessment-ai-era|Assessment im KI-Zeitalter neu gestalten]] und [[assessment-validity|Assessmentvalidität]] statt hierher. Für den Sonderfall Schreibdidaktik siehe [[writing-instruction-ai-best-practices|Best Practices für Schreibdidaktik im Kontext von KI]].

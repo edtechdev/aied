@@ -40,7 +40,7 @@ connected_articles: [ting-ai-learning-ownership-purpose-2026, guarded-adoption-g
 
 ## Introducere
 
-Identitatea învățăcelului privește cine înțelege un învățăcel că este și cine devine într-un domeniu — un construct motivațional și de dezvoltare distinct de convingerile despre abilitate precum [[self-efficacy|autoeficacitatea]], care răspund la întrebarea mai îngustă *pot să fac asta?* Identitatea se formează prin participare, recunoaștere și autorat: a te vedea reflectat într-un domeniu și a avea acea imagine de sine validată de ceilalți. IA remodelează toate cele trei condiții, pentru că schimbă cine face munca, ce contează ca contribuție proprie și dacă un învățăcel este recunoscut ca autor al propriei învățări ([[agency]], [[metacognition]]).
+Identitatea învățăcelului privește cine înțelege un învățăcel că este și cine devine într-un domeniu — un construct motivațional și de dezvoltare distinct de convingerile despre abilitate precum [[self-efficacy|autoeficacitatea]], care răspund la întrebarea mai îngustă *pot să fac asta?* Identitatea se formează prin participare, recunoaștere și autorat: a te vedea reflectat într-un domeniu și a avea acea imagine de sine validată de ceilalți. IA remodelează toate cele trei condiții, pentru că schimbă cine face munca, ce contează ca contribuție proprie și dacă un învățăcel este recunoscut ca autor al propriei învățări ([[agency|agentivitatea învățăcelului]], [[metacognition]]).
 
 Notele sunt o relație la fel de mult ca un simbol: studenții ajung să se vadă prin ele, astfel încât o reformă care le lasă neschimbate lasă neschimbată și acea relație ([[nieminen-grading-assessment-reform-2026|Nieminen et al. (2026)]]).
 

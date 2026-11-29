@@ -27,7 +27,7 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 
 *Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*
 
-> **Teorier og rammer** — det arbejdsinventar af forklarende og organiserende strukturer, som denne vidensbase faktisk bruger. Teorier forklarer, hvorfor læring finder sted ([[learning-theories]], [[self-determination-theory]], [[sociocultural-learning]], [[activity-theory-aied|aktivitetsteori]]); rammer organiserer beslutninger om design, undervisning og adoption ([[tpack]], [[samr-model|SAMR]], [[technology-acceptance-model|modeller for teknologiadoption]], [[icap-framework|ICAP]], [[universal-design-for-learning|universelt design for læring]]); modeller gør læringspåstande testbare og beregnelige ([[item-response-theory|item response-teori]], [[assessment-validity]], [[knowledge-tracing]]). Brug denne side til at finde den linse, en undersøgelse hviler på, eller til at vælge en til dit eget arbejde.
+> **Teorier og rammer** — det arbejdsinventar af forklarende og organiserende strukturer, som denne vidensbase faktisk bruger. Teorier forklarer, hvorfor læring finder sted ([[learning-theories]], [[self-determination-theory]], [[sociocultural-learning]], [[activity-theory-aied|aktivitetsteori]]); rammer organiserer beslutninger om design, undervisning og adoption ([[tpack|teknologisk pædagogisk indholdsviden]], [[samr-model|SAMR]], [[technology-acceptance-model|modeller for teknologiadoption]], [[icap-framework|ICAP]], [[universal-design-for-learning|universelt design for læring]]); modeller gør læringspåstande testbare og beregnelige ([[item-response-theory|item response-teori]], [[assessment-validity]], [[knowledge-tracing]]). Brug denne side til at finde den linse, en undersøgelse hviler på, eller til at vælge en til dit eget arbejde.
 
 ## Spørgsmål at overveje
 
@@ -116,7 +116,7 @@ To nabosider handler bevidst om noget andet. [[philosophy-of-ai-in-education|Fil
 ## At vælge en linse, når spørgsmålet er praktisk
 
 - **Undervisere**, der starter fra et problem, kan arbejde baglæns: hvis de lærende ikke engagerer sig, navngiver [[icap-framework|ICAP]] og [[self-determination-theory|SDT]] forskellige årsager og foreslår forskellige løsninger; hvis spørgsmålet er, om et værktøj overhovedet skal tages i brug, spørger [[technology-acceptance-model|adoptionsmodeller]] og [[samr-model|SAMR]] om forskellige ting.
-- **Læringsdesignere** får mest ud af designrammerne — [[universal-design-for-learning|UDL]], [[learning-design]] og [[scaffolding]] — parret med en teori, der forudsiger, hvad der sker, når stilladseringen fjernes.
+- **Læringsdesignere** får mest ud af designrammerne — [[universal-design-for-learning|UDL]], [[learning-design|læringsdesign]] og [[scaffolding]] — parret med en teori, der forudsiger, hvad der sker, når stilladseringen fjernes.
 - **Forskere** bør angive, hvilken node en undersøgelse hævder, og om designet faktisk kan teste den; målingsmodellerne ([[item-response-theory|IRT]], [[assessment-validity]], [[self-report-measures]]) afgør, om et rapporteret udfald understøtter den påstand.
 - **Administratorer** møder disse rammer som spørgsmål om adoption og forandring, hvor en stadiemodel ofte bruges som en modenhedsfortælling snarere end et instrument.
 

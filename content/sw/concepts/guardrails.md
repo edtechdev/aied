@@ -27,13 +27,13 @@ connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-f
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
 
-> **Vizuizi vya Usalama** ni mifumo ya muundo iliyo wazi, vizuizi, na sehemu za kuingilia kati zinazoweka mfumo wa [[ai-education|elimu ya AI]] katika tabia salama kwa kielimu — *jinsi* inayotekeleza *lengo* la [[pedagogical-safety]]. Ni tofauti kati ya [[conversational-ai|chatbot]] ya matumizi ya jumla na zana ya ufundishaji inayohifadhi kujifunza kwa uaminifu. Vizuizi vya usalama sio kipengele kimoja bali seti ya tabaka za vidhibiti zinazojumuisha kubuni ilani, kuweka maarifa kwenye msingi, kuunda thawabu, uhakiki wa utekelezaji, na ukaguzi unaoendelea.
+> **Vizuizi vya Usalama** ni mifumo ya muundo iliyo wazi, vizuizi, na sehemu za kuingilia kati zinazoweka mfumo wa [[ai-education|elimu ya AI]] katika tabia salama kwa kielimu — *jinsi* inayotekeleza *lengo* la [[pedagogical-safety|usalama wa kipatolojia]]. Ni tofauti kati ya [[conversational-ai|chatbot]] ya matumizi ya jumla na zana ya ufundishaji inayohifadhi kujifunza kwa uaminifu. Vizuizi vya usalama sio kipengele kimoja bali seti ya tabaka za vidhibiti zinazojumuisha kubuni ilani, kuweka maarifa kwenye msingi, kuunda thawabu, uhakiki wa utekelezaji, na ukaguzi unaoendelea.
 
 ## Maswali ya Kutafakari
 
 - Mfunzi ambaye hatoi majibu potofu bado anaweza kuumiza kujifunza kwa kimya. Ni aina gani za kushindwa kwa "kimya" ambazo zinaweza kuepuka ukaguzi wa uchafu lakini bado kudhoofisha kiasi wanafunzi wanachojifunza kweli?
 - Katika jaribio la uwanja, mfunzi wa AI asiye na vizuizi ([[intelligent-tutoring|mfunzi wa AI]]) aliongeza utendaji wa mazoezi lakini kupunguza alama za mtihani wa baadaye bila msaada, huku toleo la "kidokezo-si-jibu" likiondoa madhara. Kwa nini kuwafanya wanafunzi wafanye vyema wakati huo kunaweza kuwafanya wajifunze kidogo zaidi?
-- Ikiwa mfunzi wa AI amebuniwa kuwa "mzuri" — hakatai wala hatoi [[feedback]] ya kurekebisha — hilo linawezaje kuwa shida ya usalama badala ya sifa? Ni lini tabia ya kukubaliana ni ya madhara katika muktadha wa elimu?
+- Ikiwa mfunzi wa AI amebuniwa kuwa "mzuri" — hakatai wala hatoi [[feedback|maoni]] ya kurekebisha — hilo linawezaje kuwa shida ya usalama badala ya sifa? Ni lini tabia ya kukubaliana ni ya madhara katika muktadha wa elimu?
 - Vizuizi vya usalama vimeelezewa kama seti ya tabaka za vidhibiti, kuanzia kuomba ilani hadi kuweka maarifa kwenye msingi hadi mafunzo hadi ukaguzi. Chagua tabaka moja na tafakari: linawezaje kushindwa, na tabaka lingine lingegundua nini ambalo halikugundua?
 - Ukurasa huu unabainisha kuwa vizuizi vya usalama wenyewe vinaweza kuwa na upendeleo — kukataa na kufifisha majibu kunapangwa na [[learner-identity|utambulisho wa mwanafunzi]]. Ungekagua vipi kichujio cha usalama ili kuhakikisha hakirudisi udhaifu kwa kimya huku "ukilinda" wanafunzi?
 - Wanafunzi wadogo wameelezewa kuwa hawana uwezo mdogo zaidi wa kugundua tabia ya AI inayodanganya au inayopendelea. Hilo hubadilishaje maana ya "salama" kwa zana ya AI ya K-12 ikilinganishwa na ile ya chuo kikuu?
@@ -53,7 +53,7 @@ Onyesho la kiutafiti linalotajwa zaidi ni [[generative-ai-guardrails-harm-learni
 
 ### 1. Vizuizi vya kiwango cha ilani (mfumo wa "kidokezo-si-jibu")
 
-Muundo wa Mfunzi wa GPT wa [[generative-ai-guardrails-harm-learning|Bastani]] unaonyesha mfumo wa msingi: ilani inamwambia mfano **kutoa vidokezo, si majibu**, na imejazwa na **maarifa mahususi ya kazi yaliyoandikwa na [[teacher-role|mwalimu]]** (suluhisho sahihi, makosa ya kawaida, mwongozo wa maoni) ili vidokezo vyake viwe sahihi na viweze kukaguliwa. Husiana: mazungumzo ya [[socratic-method|Sokratic]] na mahitaji ya hatua kwa hatua ya [[scaffolding]] zinazolazimisha wanafunzi kutangaza kabla ya matokeo kufichuliwa. Hii ni mkakati wa [[prompt-engineering]] unaohifadhi [[desirable-difficulties|mapambano ya kuzalisha]].
+Muundo wa Mfunzi wa GPT wa [[generative-ai-guardrails-harm-learning|Bastani]] unaonyesha mfumo wa msingi: ilani inamwambia mfano **kutoa vidokezo, si majibu**, na imejazwa na **maarifa mahususi ya kazi yaliyoandikwa na [[teacher-role|mwalimu]]** (suluhisho sahihi, makosa ya kawaida, mwongozo wa maoni) ili vidokezo vyake viwe sahihi na viweze kukaguliwa. Husiana: mazungumzo ya [[socratic-method|Sokratic]] na mahitaji ya hatua kwa hatua ya [[scaffolding|ngazi za msaada]] zinazolazimisha wanafunzi kutangaza kabla ya matokeo kufichuliwa. Hii ni mkakati wa [[prompt-engineering|uhandisi wa ilani]] unaohifadhi [[desirable-difficulties|mapambano ya kuzalisha]].
 
 ### 2. Kuweka maarifa kwenye msingi (RAG)
 
@@ -62,7 +62,7 @@ Muundo wa Mfunzi wa GPT wa [[generative-ai-guardrails-harm-learning|Bastani]] un
 ### 3. Vidhibiti vya kiwango cha mfano na mafunzo
 
 - **Kuboresha / mafunzo ya baada:** [[singh-eduqwen-pedagogical-rl-2026|EduQwen]] inatumia RL kupanga kujifunza kwa mwongozo juu ya kutoa majibu; [[tact-pedagogically-adaptive-esl-tutoring|TACT]] inalinganisha mafunzo ya baada na taksonomia ya mkakati wa mfunzi kupitia GRPO ili mifano ijenge ngazi za msaada badala ya kujibu tu. Hii ni mbinu ya [[llm-training-and-fine-tuning|mafunzo ya kielimu ya LLM]] ya kujenga usalama kwenye tabia.
-- **Kuacha kujifunza:** [[llm-unlearning-math-privacy|kuacha kujifunza hesabu]] inatumia kuacha kujifunza kulingana na mtereko kuondoa taarifa za kibinafsi zinazotambulisha na maudhui ya madhara kutoka kwa mafunzi wa hesabu (PII chini hadi 0.1%, viwango vya uchafu hadi 0.0%) huku ikihifadhi ufanisi wa baadaye — vizuizi vya [[privacy]]-na-usalama katika kiwango cha mfano.
+- **Kuacha kujifunza:** [[llm-unlearning-math-privacy|kuacha kujifunza hesabu]] inatumia kuacha kujifunza kulingana na mtereko kuondoa taarifa za kibinafsi zinazotambulisha na maudhui ya madhara kutoka kwa mafunzi wa hesabu (PII chini hadi 0.1%, viwango vya uchafu hadi 0.0%) huku ikihifadhi ufanisi wa baadaye — vizuizi vya [[privacy|faragha]]-na-usalama katika kiwango cha mfano.
 - **Kuunda thawabu katika RL:** [[pedagogical-safety-rl|usalama wa kielimu katika RL]] unas formalisha jinsi thawabu zilizoainishwa vibaya zinavyokaribisha "kudanganya thawabu" (kupanda alama za mtihani, [[student-engagement|ushirikiano]] wa mchezo), unapendekeza mfano wa tabaka nne na ugunduzi kupitia ukaguzi wa kutokulingana na kubadilisha sera.
 
 ### 4. Vizuizi vya kiwango cha mwingiliano
@@ -79,11 +79,11 @@ Muundo wa Mfunzi wa GPT wa [[generative-ai-guardrails-harm-learning|Bastani]] un
 
 ### 5. Kukagua vizuizi kwa usawa
 
-Vizuizi vya usalama wenyewe si ya upande mmoja: ukaguzi wa [[paternalistic-filter-llm-history-education|Kichujio cha Kibaba]] unaonyesha kukataa na kufifisha majibu kunapangwa na utambulisho wa mwanafunzi na hisia za mada, na kurudisi udhaifu wa maarifa huku "ukilinda." Vizuizi salama vya usalama ni lazima vikaguliwe kwa matibabu tofauti — hali ya moja kwa moja kwa [[bias-mitigation]] na [[equity-in-ai-education]] katika [[governance]] na [[regulation]].
+Vizuizi vya usalama wenyewe si ya upande mmoja: ukaguzi wa [[paternalistic-filter-llm-history-education|Kichujio cha Kibaba]] unaonyesha kukataa na kufifisha majibu kunapangwa na utambulisho wa mwanafunzi na hisia za mada, na kurudisi udhaifu wa maarifa huku "ukilinda." Vizuizi salama vya usalama ni lazima vikaguliwe kwa matibabu tofauti — hali ya moja kwa moja kwa [[bias-mitigation|kupunguza upendeleo]] na [[equity-in-ai-education|usawa]] katika [[governance|utawala wa AI]] na [[regulation|udhibiti wa AI katika elimu]].
 
 ## Vizuizi vya Usalama dhidi ya Usalama wa Kieledu
 
-- **[[pedagogical-safety]]** ni *kanuni/lengo* — kwamba mifumo ya elimu ya AI inalinda wanafunzi kutoka madhara (maudhui, upendeleo, ushauri usio salama, udanganyifu).
+- **[[pedagogical-safety|usalama wa kipatolojia]]** ni *kanuni/lengo* — kwamba mifumo ya elimu ya AI inalinda wanafunzi kutoka madhara (maudhui, upendeleo, ushauri usio salama, udanganyifu).
 - **Vizuizi vya Usalama** ni *mifumo/mbinu* — vidhibiti halisi vya muundo (kuomba ilani, RAG, mafunzo, uhakiki, ukaguzi) vinavyotekeleza lengo hilo.
 
 Haya mawili yamefungwa kwa karibu: karibu kila mbinu ya kizuizi cha usalama ni njia ya kufikia [[pedagogy|usalama]] wa kielimu, na usalama wa kielimu hutolewa karibu kabili kupitia vizuizi vya usalama. Vizuizi vya usalama kwa hiyo yanaeleweka vyema kama **safu ya kubuni na uhandisi** chini ya kanuni ya usalama wa kielimu, na pia ni neno pana linalotumika kote katika usalama wa jumla wa AI (udhibiti wa maudhui, kupinga njia za kuvunja) kabla ya kubinafsishwa kwa elimu.
@@ -99,7 +99,7 @@ Haya mawili yamefungwa kwa karibu: karibu kila mbinu ya kizuizi cha usalama ni n
 4. **Pendelea kulingana badala ya kukataa.** Thawabu za mwongozo na ngazi za msaada katika mafunzo badala ya kutegemea kanuni za kukataa zilizovunjika.
 5. **Hitaji uangalizi wa kibinadamu.** Uhakiki wa mwalimu-anayehusika kabla ya utekelezaji na ukaguzi wa kuendelea kwa matibabu tofauti.
 
-- **Kuweka mafunzo ya taratibu kwenye kanuni zilizojengewa.** [[rule-integrated-llm-tutoring-primary-math-2026|Looi, Liu, na Sun (2026)]] wanatekeleza kanuni hizi kama seti halisi, inayoweza kukaguliwa ya vizuizi vya usalama kwa mfunzi wa [[llm]] wa hesabu: **lango la usahihi wa namba** na kizuizi cha kutokuwa na uhakika ili mfunzi asifanye kamwe ahadi ya maarifa isiyo na msingi, **vizuizi vya matokeo** vinavyolazimisha ufupi na maendeleo ya hatua ndogo kwa ajili ya usimamizi wa mzigo wa kiakili, **mpaka wa kupinga kufichua** ambao unadumisha kanuni ya kwanza-ya-hoja kwa kurejesha nafasi ya kihesabu kwa mwanafunzi, na **lango la kwaheri** unaoweka tofauti kati ya kukamilisha halisi na kumaliza mapema. Kanuni hizi zilikusanywa kama kanuni zinazoweza kurudiwa za usanifu wa ilani zilizothibitishwa katika jaribio la darasa la wanafunzi 40 — mfano wa kutafsiri kanuni za [[pedagogical-safety|usalama]] kuwa vizuizi vya usalama vinavyoweza kukaguliwa na kurudiwa.
+- **Kuweka mafunzo ya taratibu kwenye kanuni zilizojengewa.** [[rule-integrated-llm-tutoring-primary-math-2026|Looi, Liu, na Sun (2026)]] wanatekeleza kanuni hizi kama seti halisi, inayoweza kukaguliwa ya vizuizi vya usalama kwa mfunzi wa [[llm|mifano mikubwa ya lugha]] wa hesabu: **lango la usahihi wa namba** na kizuizi cha kutokuwa na uhakika ili mfunzi asifanye kamwe ahadi ya maarifa isiyo na msingi, **vizuizi vya matokeo** vinavyolazimisha ufupi na maendeleo ya hatua ndogo kwa ajili ya usimamizi wa mzigo wa kiakili, **mpaka wa kupinga kufichua** ambao unadumisha kanuni ya kwanza-ya-hoja kwa kurejesha nafasi ya kihesabu kwa mwanafunzi, na **lango la kwaheri** unaoweka tofauti kati ya kukamilisha halisi na kumaliza mapema. Kanuni hizi zilikusanywa kama kanuni zinazoweza kurudiwa za usanifu wa ilani zilizothibitishwa katika jaribio la darasa la wanafunzi 40 — mfano wa kutafsiri kanuni za [[pedagogical-safety|usalama]] kuwa vizuizi vya usalama vinavyoweza kukaguliwa na kurudiwa.
 
 ## Athari kwa mazoezi
 

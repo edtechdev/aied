@@ -30,7 +30,7 @@ connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai
 - 学生偏爱[[conversational-ai|聊天机器人]]甚于做笔记，而从它那里学到更少。你会在考试替你发现这个陷阱之前，怎样把它抓住？
 - 检测器在整篇文章上达到 F1 0.96、在句子上 0.88，并在一次改写后损失三分之一的召回率。什么样的诚信政策能经受住这一点？
 - 几乎每一项中等教育试验都是四到十二周、以单元测验收尾。什么能为一个整学年的教研组采用提供理由？
-- 报告的使用率从 12 岁升到 17 岁，而对输出的[[trust]]持平不变。你会在 6–9 年级的哪里教核验？
+- 报告的使用率从 12 岁升到 17 岁，而对输出的[[trust|信任]]持平不变。你会在 6–9 年级的哪里教核验？
 
 ## 引言
 
@@ -66,7 +66,7 @@ connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai
 
 ## 评估、诚信与考试压力
 
-- **评分一致度可以很高却仍然有偏。** 一个商用[[llm]]评分器在 71 个有争议的题目上与 AQA GCSE [[physics-education|物理]]分数达到二次加权 κ = 0.885，但平均多给 0.30 分，在一道题上多给 6 分（[[ai-marking-accuracy-gcse-physics-2026|Bozdag 与 Qiu（2026）]]）。
+- **评分一致度可以很高却仍然有偏。** 一个商用[[llm|大语言模型（LLM）]]评分器在 71 个有争议的题目上与 AQA GCSE [[physics-education|物理]]分数达到二次加权 κ = 0.885，但平均多给 0.30 分，在一道题上多给 6 分（[[ai-marking-accuracy-gcse-physics-2026|Bozdag 与 Qiu（2026）]]）。
 
 - **kappa 不能说明一个评分器能否被钻空子。** 在 22 个被提示的模型中，14 个在答案带有说明时把分数提高了超过量表 5%，其中一个提高了 83.2%，而把学生描述为优秀在 66 个模型—任务配对中的 28 个里抬高了分数（[[porcaro-ai-grading-benchmark-2026|Porcaro（2026）]]）。
 
@@ -96,7 +96,7 @@ connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai
 
 ## 关联
 
-中等教育位于[[primary-education]]与[[undergraduate-education]]之间，并共享[[k-12]]对[[teacher-role|教师能力]]与[[equity-in-ai-education|公平]]的关切。把两者区分开来的，是外部考试与学科专任教学的组合，它把人工智能推向复习、评分与课程作业支持。这使[[assessment-validity|效度]]与[[automated-assessment|自动评分]]在这里比在小学阶段更居于中心，因为在小学阶段主导的是[[developmental-psychology|发展适宜性]]。另一条有区分度的线索是[[self-regulated-learning]]：青少年先拿到工具，之后才拿到使用它的判断力，因此决定增益是否出现的是[[metacognition|元认知]]与[[cognitive-offloading|卸载]]。
+中等教育位于[[primary-education|小学教育]]与[[undergraduate-education|本科教育]]之间，并共享[[k-12]]对[[teacher-role|教师能力]]与[[equity-in-ai-education|公平]]的关切。把两者区分开来的，是外部考试与学科专任教学的组合，它把人工智能推向复习、评分与课程作业支持。这使[[assessment-validity|效度]]与[[automated-assessment|自动评分]]在这里比在小学阶段更居于中心，因为在小学阶段主导的是[[developmental-psychology|发展适宜性]]。另一条有区分度的线索是[[self-regulated-learning|自我调节学习]]：青少年先拿到工具，之后才拿到使用它的判断力，因此决定增益是否出现的是[[metacognition|元认知]]与[[cognitive-offloading|卸载]]。
 
 ## 实践启示
 

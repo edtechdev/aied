@@ -76,7 +76,7 @@ Wengine wanasisitiza kesi ya kiraia: kwamba mtindo unaojitawala wa matumizi unat
 
 Hatua ya pamoja ni kuchukua kupokea kama uamuzi wa kisiasa na wa kifalsafa badala ya uamuzi wa kiufundi. Lengo la pamoja ni elimu liweke ajenda yake. Mahali ukosoaji unapotenganisha ni kile kinachopaswa kuchukua nafasi ya mpangilio wa sasa: maelezo ya enaktivisti yanataka kushiriki kwenye mwili kurejeshwa, maelezo ya mbinu za kufundisha za ujuzi mahususi yanataka nguvu kuonekana, maelezo ya miundombinu yanataka uteuzi kuwa wa kupingika, na maelezo ya uendelevu yanataka thamani ya kujifunza ya kudumu kuwekwa mbele ya ufanisi ([[komodromos-generative-ai-pedagogical-sustainability-2026|Komodromos (2026)]]).
 
-Hoja hizi pia zina hali ya mvutano na ukosaji wa uwanja wenyewe. Matatizo ya mbinu yaliyorekodiwa katika [[limitations-in-aied-research]] — vipimo vya athari vya meta-analysis vilivyozidishwa, kutokuambatana kwa dhana, na kasi matokeo yanavyozea — yanahusu ubora wa ushahidi. Hoja hizi yanahusu malengo ushahidi unayohudumia. Utafiti makini wa swali lisilo sahihi haujibu maswali hayo.
+Hoja hizi pia zina hali ya mvutano na ukosaji wa uwanja wenyewe. Matatizo ya mbinu yaliyorekodiwa katika [[limitations-in-aied-research|vizingiti katika utafiti wa aIEd]] — vipimo vya athari vya meta-analysis vilivyozidishwa, kutokuambatana kwa dhana, na kasi matokeo yanavyozea — yanahusu ubora wa ushahidi. Hoja hizi yanahusu malengo ushahidi unayohudumia. Utafiti makini wa swali lisilo sahihi haujibu maswali hayo.
 
 ## Athari kwa mazoezi
 

@@ -2,15 +2,16 @@
 title: "Cum ar trebui să integrez alfabetizarea în IA în cursul meu?"
 created: "2026-08-24T09:50:00-04:00"
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
+connected_podcasts: [friction-is-your-friend]
 weight: 86
 foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
 level: [higher ed]
 audience: [instructors, instructional designers]
-updated: "2026-11-15T16:22:37-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 translation_of: faqs/incorporating-ai-literacy
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:39:42-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -64,7 +65,7 @@ Tiparul în jurul căruia merită construită o sarcină este un rezultat plauzi
 
 Tratează asta ca pe o competență pe care o predai, pentru că nu vine odată cu cunoașterea disciplinei. În sinteza despre educația în informatică, studenții au avut performanțe semnificativ *mai slabe* la corectarea codului generat de IA decât la sarcinile tradiționale de [[summative-assessment|examinare]] la programare. Aceasta este dovada directă că evaluarea și repararea rezultatului nu se transferă automat din abilitatea disciplinară generală și că, fără instruire, studenții vor retrimite lucrări incorecte fără să observe. Recenzia încadrează asta în cadrul ei VIE (Verificare, Implementare, Echitate) și susține că angajarea critică ar trebui să fie o componentă notată și observabilă a muncii studentului, numind-o „mecanismul comun care leagă fiecare intervenție eficace din corpus.”
 
-Versiunea practică: o linie de grilă pentru eroarea pe care te așteptai să o prindă, una pentru reparare, una pentru justificare. Dacă critica nu poartă puncte, primește trei propoziții pe ușă la ieșire.
+Versiunea practică: o linie de [[rubrics|grilă]] pentru eroarea pe care te așteptai să o prindă, una pentru reparare, una pentru justificare. Dacă critica nu poartă puncte, primește trei propoziții pe ușă la ieșire.
 
 ## Fă-o specifică domeniului tău și repet-o
 
@@ -156,4 +157,4 @@ Evaluarea critică se transferă din cunoașterea disciplinei. Nu se transferă,
 
 ## Încotro mai departe
 
-[[ai-literacy-evidence|Care sunt dovezile despre intervențiile de alfabetizare în IA în învățământul superior?]] este evaluarea cinstită a cât de solidă este această bază și unde se subțiază. [[how-ai-impacts-students|Cum afectează IA studenții]] acoperă partea de student, [[verify-ai-output]] acoperă obiceiul de verificare de care au nevoie studenții, iar [[ai-literacy-assessment-misalignment]] este locul unde să mergi dacă construiești măsura, nu lecția. [[cognitive-offloading]] explică mecanismul de dedesubtul regulii de angajare mai întâi.
+[[ai-literacy-evidence|Care sunt dovezile despre intervențiile de alfabetizare în IA în învățământul superior?]] este evaluarea cinstită a cât de solidă este această bază și unde se subțiază. [[how-ai-impacts-students|Cum afectează IA studenții]] acoperă partea de student, [[verify-ai-output|cum îi învăț pe studenți să verifice rezultatul IA?]] acoperă obiceiul de verificare de care au nevoie studenții, iar [[ai-literacy-assessment-misalignment|Zhang (2026)]] este locul unde să mergi dacă construiești măsura, nu lecția. [[cognitive-offloading|Descărcarea cognitivă]] explică mecanismul de dedesubtul regulii de angajare mai întâi.

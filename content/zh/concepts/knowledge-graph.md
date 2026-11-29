@@ -39,17 +39,17 @@ connected_articles: [incipit-axiom-grounded-scaffolding-literary-creation-2026, 
 
 ## 引言
 
-知识图谱为许多智能教育系统提供结构骨架。与扁平的技能或概念清单不同，知识图谱捕捉前置关系、相似性与层级组织——这对[[adaptive-learning]]、[[knowledge-tracing]]与[[student-modeling]]都必不可少。
+知识图谱为许多智能教育系统提供结构骨架。与扁平的技能或概念清单不同，知识图谱捕捉前置关系、相似性与层级组织——这对[[adaptive-learning|自适应学习]]、[[knowledge-tracing|知识追踪]]与[[student-modeling|学习者建模与自适应教学]]都必不可少。
 
 ## 知识图谱在AIED中如何被使用
 
 知识图谱是本知识库AIED [[research-methods-aied|研究]]中反复出现的结构机制，承担着若干各不相同的角色：
 
-- **[[knowledge-tracing]]模型**利用概念图在相关技能间传播学生掌握度估计，在数据稀疏时提升预测准确性。
-- **[[student-modeling]]系统**借助知识图谱以语义上有意义的方式表征学习者所知，实现细粒度诊断。
-- **[[adaptive-learning]]平台**利用前置图来排序内容并推荐[[personalized-learning|个性化学习]]路径。
+- **[[knowledge-tracing|知识追踪]]模型**利用概念图在相关技能间传播学生掌握度估计，在数据稀疏时提升预测准确性。
+- **[[student-modeling|学习者建模与自适应教学]]系统**借助知识图谱以语义上有意义的方式表征学习者所知，实现细粒度诊断。
+- **[[adaptive-learning|自适应学习]]平台**利用前置图来排序内容并推荐[[personalized-learning|个性化学习]]路径。
 - **图上的算法选择会改变结果。** 在G4L中，通过一个演化知识空间图以贝叶斯知识传播来传播掌握度，产生了 +24% 的测得知识（0.717 → 0.887），而知识空间理论为 +5%，加权距离依赖归纳为 +1%（[[graph-its-adaptive-algorithms-2026|Csépányi-Fürjes 与 Kovács，2026]]）。
-- **[[cognitive-diagnosis]]框架**如 [[xie-hillm-cd-2026|HiLLM-CD]] 用LLM从教育文本构建概念树，免除了人工标注。
+- **[[cognitive-diagnosis|认知诊断]]框架**如 [[xie-hillm-cd-2026|HiLLM-CD]] 用LLM从教育文本构建概念树，免除了人工标注。
 - **以知识图谱增强的辅导：** [[quantum-education-its|ITAS]] 使用一个量子概念知识图谱（带显式的前置关系）来驱动一个多智能体辅导系统，遍历图谱为反直觉材料选择下一个主题。
 - **课程与课程建模：** [[coursegraph-cs-course-comparison-2026|CourseGraph]] 用图表示比较跨院校的CS课程结构；[[learnity-graphs-lifelong-learning-framework-2026|Learnity图]]对[[lifelong-learning|终身学习]]路径进行建模。
 - **前置关系学习：** [[proprl-prerequisite-relation-learning|ProPrL]] 学习概念间的[[recommender-systems-and-learning-paths|前置关系]]，把知识图谱所编码的边形式化。
@@ -65,11 +65,11 @@ connected_articles: [incipit-axiom-grounded-scaffolding-literary-creation-2026, 
 
 ## 由LLM驱动的知识图谱构建
 
-近来的研究探索用[[llm|LLM]]从教育内容自动构建知识图谱。[[xie-hillm-cd-2026|HiLLM-CD]]框架使用多智能体LLM流水线生成练习—概念链接与层级概念树，减少对专家标注的依赖。这与[[generative-ai]]在课程设计与自动内容组织中的更广泛应用相连，也与[[rag]]（检索增强生成）相连，在那里图结构化的知识可以比扁平相似度检索改善检索质量。
+近来的研究探索用[[llm|LLM]]从教育内容自动构建知识图谱。[[xie-hillm-cd-2026|HiLLM-CD]]框架使用多智能体LLM流水线生成练习—概念链接与层级概念树，减少对专家标注的依赖。这与[[generative-ai|生成式人工智能]]在课程设计与自动内容组织中的更广泛应用相连，也与[[rag|RAG（检索增强生成）]]（检索增强生成）相连，在那里图结构化的知识可以比扁平相似度检索改善检索质量。
 
 ## 与其他概念的关系
 
-知识图谱与[[learning-design]]（定义教什么）、[[curriculum-design]]（如何排序）以及[[learning-analytics]]（从学生互动数据中提取洞见）相连。它们是[[intelligent-tutoring]]系统的基础，这类系统需要教育领域的结构化表示。随着AI智能体在教育中日益常见，知识图谱提供了[[agentic-ai|智能体系统]]据以推理的领域结构——这一模式见于[[quantum-education-its|ITAS]]与知识缺口检测教学助手。
+知识图谱与[[learning-design|学习设计]]（定义教什么）、[[curriculum-design|课程设计]]（如何排序）以及[[learning-analytics|学习分析]]（从学生互动数据中提取洞见）相连。它们是[[intelligent-tutoring|智能辅导]]系统的基础，这类系统需要教育领域的结构化表示。随着AI智能体在教育中日益常见，知识图谱提供了[[agentic-ai|智能体系统]]据以推理的领域结构——这一模式见于[[quantum-education-its|ITAS]]与知识缺口检测教学助手。
 
 ## 对实践的启示
 

@@ -1,7 +1,7 @@
 ---
 title: "Ako môže umelá inteligencia pomôcť alebo škodiť spoločnému učeniu v mojom kurze?"
 created: "2026-11-24T08:05:00-05:00"
-updated: "2026-11-24T11:52:29-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 connected_faqs: [group-work-ai, asynchronous-online-courses-ai]
 weight: 80
@@ -15,7 +15,7 @@ level: [higher ed, k 12]
 confidence: medium
 contributors: [editor]
 translation_of: faqs/ai-help-hurt-collaborative-learning
-source_updated: "2026-11-24T08:05:00-05:00"
+source_updated: "2026-11-26T04:20:00-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 ai_assist:
   - model: meituan/longcat-2.5:free
@@ -26,101 +26,95 @@ ai_assist:
 
 *Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom.*
 
-Dvaja študenti odovzdajú skupinovú správu, ktorú z nich nikto nedokáže vysvetliť. Tretia skupina produkuje plochý konsenz, s ktorým sa nikto nepoledil, pretože najrýchlejšia vierohodná odpoveď dorazila prvá a nástroj uľahčil prestať hľadať. Štvrtá vedie celé vyjednávanie v jednom zdieľanom okne čatu a nedá sa rozpoznať, či premýšľali spolu, alebo len frontovali prompty.
+Dvaja študenti odovzdajú skupinovú správu, ktorú ani jeden z nich nedokáže vysvetliť. Tretia skupina vyprodukuje plochý konsenz, s ktorým nikto nepolemizoval, pretože najrýchlejšia vierohodná odpoveď prišla prvá a nástroj uľahčil prestať hľadať. Štvrtá vedie celé svoje vyjednávanie v jednom zdieľanom okne četu a vy nedokážete rozoznať, či premýšľali spolu, alebo len radili prompt za promptom.
 
-Úprimná odpoveď znie: dôkazy podporujú prínosy umelej inteligencie pri spoločnom učení a väčšinu rizík zanechávajú na úrovni konceptu. Čo je dobre podložené, je, že umelá inteligencia dokáže urýchliť koordináciu, dodať nápady, poskytnúť spätnú väzbu a znížiť bariéru vstupu do diskusie. Čo je oveľa menej preukázané, je, že chráni interakciu, na ktorej tieto zisky visia, a najsilnejším signálom dizajnu v literatúre je, že zisk efektívnosti a strata interakcie môžu byť ten istý mechanizmus ([[wei-perkins-genai-student-collaboration-scoping-2026|Wei a Perkins, 2026]]). Užitočná otázka teda nezní, či umelú inteligenciu povoliť, ale kde v práci skupiny premýšľa a kde len presúva text.
+Úprimná odpoveď je, že dôkazy podporujú prínosy AI pri spoločnom učení a väčšinu rizík nechávajú na konceptuálnej úrovni. Dobre podložené je, že AI dokáže urýchliť koordináciu, dodať nápady, poskytnúť spätnú väzbu a znížiť bariéru vstupu do diskusie. Oveľa menej preukázané je, že chráni interakciu, na ktorej tieto zisky závisia, a najsilnejším dizajnovým signálom v literatúre je, že zisk efektívnosti a strata interakcie môžu byť ten istý mechanizmus ([[wei-perkins-genai-student-collaboration-scoping-2026|Wei a Perkins, 2026]]). Užitočná otázka teda nie je, či AI povoliť, ale kde v práci skupiny myslí a kde len presúva text.
+
+To, čo nasleduje, je otázka či a prečo: čo výskum ukazuje, aké silné je každé tvrdenie a ako zistiť, v ktorom vzore sa nachádza vaša skupina. [[group-work-ai]] odpovedá, čo s tým urobiť priamo v zadaní — formulácia briefu, vyhlásenie o používaní AI, postupnosť a rubrika.
 
 ## Stručná verzia
 
-**1.** Postavte nástroj tam, kde sa odohráva skupinová zdieľaná regulácia, nie tam, kde sa píšu jednotlivé časti.
+**1.** Prínosy sú merané, väčšina škôd je argumentovaná. Znalosť skupiny, generovanie nápadov, reflexívne myslenie, koordinácia a spätná väzba sú empiricky podložené. Obavy o súkromie, transparentnosť, zaujatosť a presnosť sa väčšinou diskutujú len konceptuálne.
 
-**2.** Urobte z promptu skupinový artefakt. Zdieľaný dokument alebo zdieľané rozhranie vám dáva niečo, čo môžete čítať, a skupine niečo, s čím môže polemizovať; súkromné promptovanie dáva každému členovi iného asistenta a žiadny spoločný záznam.
+**2.** Podpora funguje, keď je kognitívna, skupinová, krátka a riadená systémom alebo učiteľom. To je profil, ktorý priniesol efekty v 83 zlúčených štúdiách, a jeho opak je profil, ktorý ich nepriniesol.
 
-**3.** Priraďte umelej inteligencii explicitnú rolu, ktorá podporuje nezhodu, nie zhodu, napríklad argument námietkovníka, ktorý bráni rýchlemu konsensu v uzavretí.
+**3.** Zisk a strata zdieľajú mechanizmus. AI komprimuje vyjednávanie, ktoré produkuje zdieľané porozumenie, takže rýchlosť a strata interakcie prichádzajú spolu, ak sa vyjednávanie neobnoví ako povinná práca.
 
-**4.** Chráňte jednu fázu, v ktorej musí prehovoriť celý tím, a postarajte sa, aby táto fáza vyprodukovala niečo, čo zbierate.
+**4.** Nejasnosť je viac problém synchronity než problém nástroja. Synchrónne skupiny zdieľajúce jedno rozhranie vyjednávajú o nástroji otvorene; asynchrónne skupiny promptujú súkromne a výstup pred zdieľaním vyčistia.
 
-**5.** V online a asynchrónnej práci vyžadujte stopu rozhodovania: prompty, úpravy a to, kto ich vykonal, pretože to je jediná verzia procesu, ktorú kedykoľvek uvidíte.
+**5.** Homogenizácia je tiché riziko. Viac inovatívnych návrhov na jeden pokus nezvýšilo celkovú inovatívnosť účastníkov a nápady konvergovali k užšiemu súboru.
 
-**6.** Ponechajte jeden prvok, na ktorý každý člen odpovedá sám, aby skupinová známka zostala náhražkou pre porozumenie, nie pre toho, kto napísal najlepšie.
+**6.** Agent dokáže zmeniť, kto hovorí; zriedka zmení to, o čom sa skupina rozhodne. Promptovanie spustí monitorovanie a prácu nedokončí.
 
-## Kde je pomoc skutočná
+## Čo hovoria zlúčené dôkazy
 
-[[gao-adaptive-support-collaborative-learning-meta-2026|Gao a kol. (2026)]] zhrnuli 83 experimentálnych a kváziexperimentálnych štúdií adaptívnej podpory pri [[collaborative-learning|spoločnom učení]], ohlásených v 80 článkoch medzi rokmi 2004 a 2023, a našli stredný pozitívny efekt. Zisky boli nerovnomerné spôsobom, ktorý sa zhoduje s tým, čo inštruktori chcú naozaj: veľké pre individuálne vedomosti, stredné pre skupinové výstupy a skupinové procesy, malé pre afekt a nulové pre vnímanú kognitívnu záťaž. Podmienky oddeľujúce silné intervencie od slabých boli konzistentné: kognitívne spúšťače, ako predchádzajúce vedomosti a chybové vzorce, fungovali lepšie než sociálne alebo afektívne; zameranie na spoločnú aktivitu skupiny fungovalo lepšie než zameranie na jednotlivcov; kontrola systému alebo učiteľa víťazila nad žiackou a zdieľanou kontrolou a krátke epizódy víťazili nad jednotlivými sedeniami aj nad implementáciami trvajúcimi mesiac a dlhšie.
+[[gao-adaptive-support-collaborative-learning-meta-2026|Gao a kol. (2026)]] zlúčili 83 experimentálnych a kváziexperimentálnych štúdií adaptívnej podpory pri [[collaborative-learning|spoločnom učení]], publikovaných v 80 článkoch medzi rokmi 2004 a 2023, a našli stredne silný pozitívny efekt. Zisky boli nerovnomerné spôsobom, ktorý zodpovedá tomu, čo inštruktori skutočne chcú: veľké pre individuálne vedomosti, stredné pre skupinové produkty a skupinové procesy, malé pre afekt a nulové pre vnímanú kognitívnu záťaž.
 
-Prečítajte si to ako dizajnový brief, nie verdikt. Podpora zameraná na to, čo skupina robí spoločne, spúšťaná tým, čo jej členovia poznajú, prichádzajúca krátko a potom ustupujúca, je profil, ktorý produkoval efekty. Podpora, ktorá monitoruje pocity alebo beží celý semester, je profil, ktorý ich neprodukoval.
+Podmienky, ktoré oddeľovali silné intervencie od slabých, boli konzistentné:
 
-Tri mechanizmy sa objavujú opakovane. Generovanie nápadov a alternatívnych riešení je najčastejšie hláseným prínosom a [[llm-critical-thinking-teamwork-review|Martínez-Peláez a kol. (2025)]] pridávajú užitočnú inverziu: veľké jazykové modely často vracajú neúplné alebo nesprávne materiály, čo núti študentov, aby ich spochybňovali, overovali a zlepšovali, a neprijímali ich. Nižšie bariéry účasti majú význam pre tichšich členov. A [[genai-counter-learner-groupthink-2025|Wiss a kol. (2025)]] ukazujú rolu, ktorá nemá nič spoločné s písaním textu: ich agent CALIE sa pripojil k dvanástim interprofesijným tímom počas virtuálneho sedenia [[problem-based-learning|učenia založeného na problémoch]] a bol vyzvaný, aby vložil kontroverzné pohľady a odrazil groupthink. Medzi 158 respondentmi prieskumu zo siedmich magisterských programov v zdravotníctve študenti hlásili, že agent zlepšil dynamiku skupiny, stimuloval kritické myslenie a zapojenie a obmedzil potenciál groupthinku.
+- **Kognitívne spúšťače porážajú sociálne alebo afektívne.** Predchádzajúce vedomosti a chybové vzorce priniesli efekty; monitorovanie toho, ako sa študenti cítia, nie.
+- **Spoločná aktivita skupiny poráža jednotlivca.** Podpora zameraná na to, čo skupina robí spolu, prekonala podporu zameranú na jej členov.
+- **Kontrola systému alebo učiteľa poráža kontrolu študenta a zdieľanú kontrolu.** Keď o tom, kedy podpora príde, rozhoduje nástroj alebo učiteľ, funguje to lepšie než nechať to na študentoch.
+- **Krátke epizódy porážajú dlhé implementácie.** Krátka adaptívna podpora prekonala jednotlivé sedenia aj implementácie trvajúce mesiac alebo dlhšie.
 
-## Kde je škoda a aká pevná je
+Čítajte to ako dizajnový brief, nie ako verdikt. Podpora, ktorú spúšťa to, čo členovia vedia, ktorá mieri na ich spoločnú prácu, prichádza krátko a potom sa stiahne, je profil, ktorý priniesol efekty.
 
-Strana škody je ako dôkazná základňa tenšia a ako riziko hrubšia, a stojí za to ich oddeliť.
+## Prečo pomoc a škoda zdieľajú mechanizmus
 
-Strata interakcie je najlepšie podloženou obavou. Komunikácia sprostredkovaná umelou inteligenciou komprimuje vyjednávanie a kolektívnu výrobu zmyslu: skupina dosiahne koherentný výstup a zároveň minie menej z tej konverzácie, ktorá ho produkuje. Zisk efektívnosti a strata interakcie môžu byť ten istý mechanizmus, takže rýchlosť bez straty málokedy dostanete, ak prinútime vyjednávanie vrátiť sa ako povinnú prácu ([[wei-perkins-genai-student-collaboration-scoping-2026|Wei a Perkins, 2026]]).
+[[wei-perkins-genai-student-collaboration-scoping-2026|Wei a Perkins (2026)]] preskúmali 18 štúdií v angličtine publikovaných medzi januárom 2023 a marcom 2025. Stranu prínosov uvádzajú ako empiricky podloženú a stranu rizík ako prevažne konceptuálnu, pričom väčšina výskumu je krátkodobá a o dynamike skupín či kognitívnom vývoji existuje len málo longitudinálnych prác.
 
-Nejasnosť je druhá a je horšia online. [[xu-genai-collaborative-space-2026|Xu a kol. (2026)]] pozorovali a vypýtali 27 študentov vysšieho vzdelávania optikou distribuovanej kognície a kontrast prebieha podľa línie synchronie. V synchronných skupinách pracujúcich na jednom zdieľanom generatívnom rozhraní AI tímy udržiavali zdieľané povedomie, spoločne konštruovali prompty, považovali chat za zdieľanú externú pamäť a otvorene vyjednávali rolu nástroja. V asynchrónnej timovej práci študenti používali nástroj individuálne a pred zdieľaním prepisovali alebo odstraňovali značky z výstupov, takže vplyv umelej inteligencie na rozhodnutia sa stal nejasným a ťažko stopovateľným. Rovnakí študenti, rovnaký nástroj, iná viditeľnosť.
+Nosným zistením je kompromis, nie zoznam. Skupinová práca sa stala efektívnejšou, s nižšími nárokmi na komunikáciu, vyjednávanie a kolektívne vytváranie zmyslu. Zisk efektívnosti a strata interakcie môžu byť ten istý mechanizmus, čo znamená, že rýchlosť nemôžete vziať bez straty, ak vyjednávanie nevbudujete späť ako povinnú prácu.
 
-Tretím je homogenizácia a delegovanie. Randomizované dôkazy, na ktoré Wei a Perkins odkazujú, zistili, že umelá inteligencia produkovala inovatívnejší návrhy, bez toho, aby významne zvýšila celkovú inovativitu účastníkov, a súčasne homogenizovala nápady a vyzývala k [[cognitive-offloading|kognitívnemu delegovaniu]]. Skupina môže konvergovať rýchlejšie na užšiu množinu odpovedí, čo vyzerá ako dobrá koordinácia.
+Tá jediná veta rozhoduje o väčšine dizajnových otázok, ktoré nasledujú. Je aj dôvodom, prečo odpoveď neznie „viac AI“ alebo „menej AI“: to isté použitie môže skupine pomôcť vyprodukovať lepší materiál a vykuchať proces, ktorý z toho materiálu urobil ich vlastný.
 
-Napokon tu je pasca moderácie. Agent vyzvaný na reguláciu skupiny dokáže proces začať a napriek tomu nedokončiť. [[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts a kol. (2026)]] previedli štúdiu Wizard-of-Oz, v ktorej metakognitívny agent podával prompty 14 skupinám pedagogických praktikantov počas 60minútovej bádacej úlohy. Skupiny zahájili určitú reguláciu po 55 % promptov, no zdieľaná strategická zmena nastúpila iba v 9 z 58 prípadov, z toho 7 % čiastočných. Prompty o nedostatku zdieľaného pohľadu boli najmenej prijímané a vyvolávali otvorenú obranu. [[chen-genai-team-moderator-cscl-shared-regulation-2026|Chen a kol. (2026)]] otestovali podobný nápad pozitívnejšie: počas 16 týždňov so 64 študentmi bakalárskych štúdií adaptívny agent [[self-regulated-learning|sociálne zdieľanú reguláciu]] zvýšil rovnosť účasti oproti statickým pracovným listom, hoci nie intenzitu reči. Oba ukazujú rovnakým smerom, a je to úzke tvrdenie: agent dokáže rozdistribuovať, kto hovorí, a samotné promptovanie zriedka mení to, čo sa skupina rozhodne robiť.
+## Kde je škoda preukázaná a kde je len tvrdená
 
-## Navrhujte používanie AI skupinou, namiesto aby ste ju povolili alebo zakázali
+Strana škody je ako dôkaz tenšia a ako riziko hrubšia, a ten rozdiel je dôležitý, keď obhajujete dizajnové rozhodnutie pred kolegom.
 
-Začnite od fázy, nie od kurzu. Naznačte etapy otvorené pre umelú inteligenciu a etapy, ktoré majú byť vypracované bez nej, a povedzte prečo jednou vetou pre každú. Vzor Gao a kol. naznačuje, že fázami otvorenými pre umelú inteligenciu sú tie, ktoré produkujú alternatívy a dávajú spätnú väzbu, a chránenými fázami sú tie, v ktorých skupina rozhoduje, čo si myslí.
+**Preukázané: strata interakcie.** Komunikácia sprostredkovaná AI komprimuje vyjednávanie a kolektívne vytváranie zmyslu. Skupina dosiahne koherentný výstup, pričom minie menej z konverzácie, ktorá ho produkuje.
 
-Potom urobte vyjednávanie viditeľným. [[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya a Yildiz Durak (2026)]] klasifikovali 18 matematických modelovacích aktivít sprostredkovaných ChatGPT-4o voči štyrom črtám [[sociocultural-learning|sociálne zdieľanej regulácie]] a kolektívnym potrebám [[self-determination-theory|teórie sebaurčenia]] a hlásili, že nástroj dobre obsluhoval kompetencie a autonomiu, zatiaľ čo zlyhal v súvislosti. Je to konkrétny argument za to, aby ste vyžadovali, aby o nástroji skupina hovorila, nie len ho používala, pretože potrebou najviac ohrozovanou je tá, ktorú nikto nepojmenuje.
+**Preukázané: nejasnosť pri asynchrónnej práci.** [[xu-genai-collaborative-space-2026|Xu a kol. (2026)]] pozorovali a viedli rozhovory s 27 študentmi vysokoškolského vzdelávania optikou distribuovanej kognície a kontrast kopíruje líniu synchronity. V synchrónnych skupinách pracujúcich v jednom zdieľanom generatívnom rozhraní si tímy udržiavali zdieľané povedomie, spoločne konštruovali prompty, brali čet ako zdieľanú externú pamäť a otvorene vyjednávali o role nástroja. V asynchrónnej tímovej práci študenti používali nástroj individuálne a výstupy pred zdieľaním prepisovali alebo zbavovali označenia, takže vplyv AI na rozhodnutia sa stal nejasným a ťažko vystopovateľným. Rovnakí študenti, rovnaký nástroj, iná viditeľnosť.
 
-Priraďte nástroju rolu s popisom práce. Redakčný asistent, advokát diabla, zhrňovač vlastného textu skupiny alebo vysvetľovač návrhu člena — každá z týchto rolí vyvoláva iné správanie. Kontruktor Wiss a kol. je najjasnejší príklad role vybranej pre to, aby zhoda bola ťažšia, nie ľahšia.
+**Čiastočne preukázané: homogenizácia a delegovanie.** Randomizované dôkazy, z ktorých Wei a Perkins vychádzajú, zistili, že AI produkovala inovatívnejšie návrhy bez toho, aby významne zvýšila celkovú inovatívnosť účastníkov, a zároveň homogenizovala nápady a podnecovala [[cognitive-offloading|kognitívne delegovanie]]. Skupina môže rýchlejšie konvergovať k užšiemu súboru odpovedí, čo vyzerá ako dobrá koordinácia.
 
-Pre [[project-based-learning|projektové]] a [[problem-based-learning|problémové]] vyučovanie naneste nástroj na fázy, ktoré reguláciu nesú. [[ai-project-hybrid-learning-self-regulated-2026|Priyambudi a kol. (2026)]] zostavili hybridný model založený na projekte, ktorý mapuje predbežné uvažovanie, vykonávanie a sebarefleziu na syntax projektu, pričom umelá inteligencia pôsobí ako metakognitívny scaffolding a kognitívny rozhovorca, nie zdroj obsahu. Ich východiskový stav bol poučný: medzi 65 študentmi anglickej literatúry dosahovalo samoregulované učenie priemerne 2,21 na škále 4 bodov, iba 24,4 % si stanovilo učebné ciele a 17,8 % sa samoevaluovalo. Nástroj míril na fázy, ktoré študenti už preskakovali, a to je tá časť, ktorá sa zovšeobecňuje.
+**Tvrdené, nie preukázané: pasca moderovania.** Agent požiadaný, aby reguloval skupinu, dokáže proces začať a nedokončiť ho. [[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts a kol. (2026)]] promptovali 14 skupín budúcich učiteľov počas 60-minútovej bádacej úlohy: skupiny začali určitú reguláciu po 55 % promptov, no zdieľaná strategická zmena nasledovala len v 9 z 58 prípadov, so 7 % čiastočných. Prompty o chýbajúcej zdieľanej perspektíve boli prijímané najmenej a vyvolávali otvorenú obranu. [[chen-genai-team-moderator-cscl-shared-regulation-2026|Chen a kol. (2026)]] otestovali podobnú myšlienku pozitívnejšie: počas 16 týždňov so 64 bakalármi adaptívny agent [[self-regulated-learning|sociálne zdieľanej regulácie]] zvýšil rovnosť účasti oproti statickým pracovným listom, hoci nie intenzitu rozhovoru.
 
-## Online a asynchrónna skupinová práca
+## Ktoré roly menia interakciu
 
-Asynchrónny prípad si vyžaduje vlastný dizajn, pretože viditeľné zdieľané rozhranie je presne to, čo zmizne. Xu a kol. zistili, že študenti pracujúci asynchrónne používali umelú inteligenciu individuálne a pred zdieľaním očistili výstupy, takže skutočné uvažovanie skupiny nikdy nevstúpilo do zdieľaného priestoru.
+Roly sú dôležitejšie než povolenie, pretože rola určuje, čo nástroj robí s konverzáciou. Zdokumentované sú štyri.
 
-Praktické reakcie:
+**Generovanie nápadov a alternatív** je najčastejšie uvádzaným prínosom a [[llm-critical-thinking-teamwork-review|Martínez-Peláez a kol. (2025)]] pridávajú užitočnú inverziu: veľké jazykové modely často vracajú neúplný alebo nesprávny materiál, čo núti študentov spochybňovať, overovať a zlepšovať ho, namiesto toho, aby ho prijali. Prínos závisí od reakcie overovania, nie od výstupu.
 
-- Vyžadujte protokol promptov ako odovzdateľný výstup v zdieľanom súbore s časovými pečiatkami, aby sa používanie AI skupinou stalo čitateľným, nie odvodzovaným.
-- Dajte každému členu rotujúcu rolu na zdieľanom vlákne, napríklad spytovateľa, skeptika alebo zhrňovača, aby jedna osoba nebola jediným sprostredkovateľom skupiny pri nástroji.
-- Preveďte synchronný kontrolný bod, aj krátky, v ktorom skupina zosúladí to, čo nástroj vyprodukoval paralelne. Zosúladenie je tá interakcia, ktorú asynchrónny formát odoberá.
-- Na začiatku používajte malé, ohraničené úlohy, v súlade s zistením Gao a kol., že krátke adaptívne epizódy prekonávali jednotlivé sedenia aj implementácie trvajúce celý semestr.
+**Zámerná nezhoda** je najmenej intuitívna a najlepšie zdokumentovaná. [[genai-counter-learner-groupthink-2025|Wiss a kol. (2025)]] pripojili dvanásť interprofesijných tímov na virtuálne sedenie [[problem-based-learning|učenia založeného na problémoch]] s agentom, ktorý bol vyzvaný vkladať kontroverzné pohľady a odolávať skupinovému mysleniu. Medzi 158 respondentmi prieskumu zo siedmich magisterských programov v zdravotníckych profesiách študenti hlásili lepšiu dynamiku skupiny, podnietené kritické myslenie a zapojenie a obmedzené skupinové myslenie.
 
-Zdržanie znie: nič z toho nebolo testované ako balík. Xu a kol. je kvalitatívna štúdia 27 študentov a odporúčania dizajnu sú inferenciami z toho, čo asynchrónne skupiny nemohli vidieť.
+**Metakognitívne lešenie procesu** je miesto, kde sú dôkazy najviac podmienené. [[ai-project-hybrid-learning-self-regulated-2026|Priyambudi a kol. (2026)]] namapovali predbežné uvažovanie, výkon a sebareflexiu na fázy projektu, pričom AI pôsobila ako lešenie a kognitívny partner v rozhovore, nie ako zdroj obsahu. Užitočná je ich východisková línia: medzi 65 študentmi anglickej literatúry dosahovalo samoregulované učenie v priemere 2,21 na 4-bodovej škále, len 24,4 % si stanovilo učebné ciele a 17,8 % sa samohodnotilo. Nástroj namierili na fázy, ktoré študenti už aj tak preskakovali.
 
-## Čo sa učitelia v tomto mýlia
+**Prepojenosť je to, čo nástroj neposkytuje.** [[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya a Yildiz Durak (2026)]] klasifikovali 18 matematických modelovacích aktivít sprostredkovaných ChatGPT-4o voči [[sociocultural-learning|sociálne zdieľanej regulácii]] a [[self-determination-theory|teórii sebaurčenia]] a zistili, že nástroj slúžil kompetencii a autonómii, ale zaostával v prepojenosti. Potreba, ktorá s najväčšou pravdepodobnosťou zostane nenaplnená, je tá, ktorú nikto nepomenuje, čo je argument za to, aby skupina o nástroji hovorila, a nie ho len používala.
 
-Liberálne pravidlo kurzu rozhoduje o tom, čo skupiny robia. Rovnaké inštitucionálne pravidlo viedlo k opačným skupinovým záverom podľa úlohy a podľa toho, ako skupina čítala riziko, takže rozhodnutie žije v zadaní, či učiteľ to chce, alebo nie.
+## Ako zistiť, čo sa deje vo vašom kurze
 
-Viac umelej inteligencie znamená lepšiu spoluprácu. Dôkazy podporujú prínosy a rizikovú stranu zanechávajú z veľkej časti konceptuálne, ale konkrétne škody popísané vyššie dostatočne ospravedlňujú ochranu interakcie, nie maximalizáciu použitia.
+Nepotrebujete štúdiu, aby ste vzorec videli. Týchto päť signálov ukazuje na konkrétne mechanizmy a každý má malú reakciu, ktorá stojí jedno vyučovacie stretnutie.
 
-Promptovanie skupiny k regulácii to vyrieši. Roberts a kol. zmerali veľkú medzeru medzi prijatými prompty a zmenenými stratégiami. Promptovanie začína monitorovanie; nedokončuje prácu.
+**Rozhovor opakuje čet.** Členovia preformulujú výstup namiesto toho, aby sa s ním hádali, a rôzne skupiny prichádzajú k rovnakej formulácii. To je homogenizácia a reakciou je fáza nezhody s povinným artefaktom.
 
-Zdieľaný priečinok znamená zdieľaný proces. Záznamy, ktoré prežijú, sú tie, ktoré sa skupina rozhodla tam položiť. Vyžiadajte rozhodovací artefakt, nie archív.
+**Prvá vierohodná odpoveď ukončí diskusiu.** Nikto si nedrží menšinový názor dosť dlho na to, aby ho otestoval. To je riziko skupinového myslenia, proti ktorému Wiss a kol. navrhovali dizajn, a reakciou je pridelenie jedného člena, aby argumentoval opačnú stranu.
 
-Agent udrží skupinu na správnej ceste. Chen a kol. našli redistribúciu účasti, nie jej nárast, a Roberts a kol. našli, že prompty o zdieľanom pohľade vyvolali odpor. Pozíciovanie má väčší význam než prítomnosť.
+**Prompty sú prijaté a nič sa nemení.** Študenti súhlasia, že skupina je nekoncentrovaná, a potom pokračujú rovnakým spôsobom. Roberts a kol. namerali presne túto medzeru a reakciou je rozhodovací artefakt, nie ďalší prompt.
 
-## Námietky, ktoré počujete
+**Nikto nespomenie nástroj, keď hovorí o práci.** Skupina diskutuje obsah a nikdy rolu asistenta. Medzera v prepojenosti podľa Kaya a Yildiz Durak ukazuje sem a reakciou je päť minút o tom, na čo nástroj je.
 
-**„Skupinová práca je už nespravodlivá a umelá inteligencia to zhoršuje."** Problém spravodlivosti existuje skôr než nástroj a umelá inteligencia zlacňuje jednu jeho časť: jeden člen teraz môže sám vyprodukovať vierohodnú časť. Individuálne kontrolné body a viditeľný proces majú za sebou dizajnovú racionalitu a žiadny z nich sa neukázal znižovať tunelovanie.
+**Paralelné súkromné promptovanie, vyčistené pred zdieľaním.** To je asynchrónne zlyhanie, ktoré zdokumentovali Xu a kol., a vo finálnom produkte je neviditeľné. Reakciou je zdieľaný záznam promptov alebo synchronný kontrolný bod.
 
-**„Nemôžem hodnotiť proces pri tomto zápise."** Nemusíte hodnotiť celý. Hodnoťte artefakt, ktorý existuje iba vtedy, keď sa proces odohral: protokol promptov, vyjadrenie o vyjednávaní, krátke individuálne vysvetlenie. Všetky tri sú ohraničené.
+Pre verziu týchto reakcií na úrovni zadania — čo napísať do briefu, na čo sa pýta vyhlásenie, ako zoradiť fázy, čo dať do rubriky — pozrite [[group-work-ai]].
 
-**„Študenti budú súkromne promptovať, čokoľvek špecifikujem."** Niektorí budú. Navrhujte na viditeľný prípad a súkromný berte ako neznámy, nie ako porušenie, ktoré čaká na odhalenie.
+## Kde sú dôkazy tenké
 
-**„Nie je to otázka oddelenia?"** Oddelenie určuje predvolené pravidlá. Nemôže sekvencovať vaše zadanie, vybrať fázy ani rozhodnúť, kde žijú prompty.
-
-## Čo robiť tento týždeň
-
-**1.** Vyberte jednu nadchádzajúcu skupinovú úlohu a označte dve fázy bez AI, každú s jednovetovým dôvodom.
-
-**2.** Rozhodnite, kde budú prompty žiť, a zapíšte to do briefu ako požiadavku, nie preferenciu.
-
-**3.** Pridajte krok argumentu námietkovníka: päť minút, počas ktorých jeden člen argumentuje proti súčasnej vedúcej odpovedi skupiny, s AI alebo bez nej.
-
-**4.** Pre akúkoľvek online alebo asynchrónnu skupinovú prácu pridajte protokol promptov do kontrolného zoznamu odovzdania.
-
-**5.** Pridajte do rubriky jeden individuálny kontrolný bod, hodnotený na porozumení časti, ktorú študent neredigoval.
+- **Žiadne kontrolné porovnania.** Nič tu netestuje skupinu s povolenou AI proti skupine bez AI na výsledkoch spolupráce, takže odporúčania pre dizajn sú inferencie z mechanizmu, nie merané efekty.
+- **Strana rizík je prevažne konceptuálna.** Wei a Perkins výslovne uvádzajú, že obavy o súkromie, transparentnosť, zaujatosť a presnosť sa diskutujú viac, než demonštrujú.
+- **Vzorky sú malé a z jedného kurzu.** Dvadsaťsedem študentov, 14 skupín, 64 bakalárov, 158 respondentov prieskumu, 65 študentov: to sú vzorce na testovanie vo vašom kurze, nie distribúcie, ktoré treba očakávať.
+- **Krátke horizonty.** Väčšina štúdií trvá od jedného sedenia po jeden semester a žiadna nesleduje kohortu dosť dlho na to, aby ukázala, či sa návyky spolupráce prenášajú do práce bez nástroja.
+- **Štúdie agentov merajú vnímanie rovnako ako správanie.** Wiss a kol. uvádzajú, čo študenti povedali o dynamike skupiny; Roberts a kol. kódovali, čo skupiny robili. Čítajte ich ako rôzne druhy tvrdení.
 
 ## Kam ďalej
 
-[[group-work-ai]] sa zaoberá zaobchádzaním so skupinovými a kolaboratívnymi úlohami s AI, vrátane sekvencovania a hodnotenia. [[collaborative-learning|Spoločné učenie]] nesie základný výskum o tom, čo robí skupinovú prácu produktívnou, a [[metacognition|metakognícia]] a [[self-regulated-learning|samoregulované učenie]] pokrývajú individuálne schopnosti, na ktorých skupinový proces stavia. [[online-teaching-and-learning|Online výučba a učenie]] pokrýva vzdialený kontext, [[pedagogical-patterns|pedagogické vzory]] pokrývajú opakujúce sa dizajny, ktoré tieto zadania používajú, a [[asynchronous-online-courses-ai|asynchrónne online kurzy]] pokrývajú formát, v ktorom použitie AI najrýchlejšie zmizne z dohľadu.
+[[group-work-ai]] je sprievodná stránka: mení mechanizmus vyššie na formulácie briefu, odovzdané vyhlásenie o používaní AI, postupnosť, ktorá odoláva deleniu, a riadky rubriky. [[collaborative-learning|Spoločné učenie]] nesie základný výskum o tom, čo robí skupinovú prácu produktívnou, [[metacognition|metakognícia]] a [[self-regulated-learning|samoregulované učenie]] pokrývajú individuálne schopnosti, z ktorých skupina čerpá, a [[online-teaching-and-learning|Online výučba a učenie]] a [[asynchronous-online-courses-ai|asynchrónne online kurzy]] pokrývajú formát, v ktorom používanie AI najrýchlejšie mizne z dohľadu.

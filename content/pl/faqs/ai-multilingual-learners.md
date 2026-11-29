@@ -116,7 +116,7 @@ Zapewnij wykonalne alternatywy. Studenci potrzebują jasnej drogi do ludzkiego w
 
 **4.** Dodaj jedno sprawdzenie, które zapisuje własne znaczenie lub decyzję studenta, na przykład dwuzdaniową notatkę o zmianie, którą przyjął lub odrzucił.
 
-**5.** Jeśli twoja rubryka ocenia [[writing-education|jakość pisania]], oddziel to kryterium od pojęciowego i przeczytaj ponownie po dwie prace każdego rodzaju, mając ten podział w głowie.
+**5.** Jeśli twoja [[rubrics|rubryka]] ocenia [[writing-education|jakość pisania]], oddziel to kryterium od pojęciowego i przeczytaj ponownie po dwie prace każdego rodzaju, mając ten podział w głowie.
 
 ## Dokąd dalej
 

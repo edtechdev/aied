@@ -156,9 +156,9 @@ Każdy punkt powyżej podnosi zastępnik do rangi wyroku. Esej zastępuje autora
 
 ## Dokąd dalej
 
-- [[addressing-common-misconceptions-ai-education]]: przekonania stojące za tymi praktykami i sposoby ich korygowania bez protekcjonalności.
-- [[limitations-in-aied-research]]: czego baza dowodowa jeszcze nie potrafi uzasadnić.
-- [[reducing-ai-misuse]]: strukturalne dźwignie wobec niewłaściwego korzystania i dlaczego biją apele.
+- [[addressing-common-misconceptions-ai-education|Jak odpowiadać]]: przekonania stojące za tymi praktykami i sposoby ich korygowania bez protekcjonalności.
+- [[limitations-in-aied-research|Ograniczenia w badaniach AIED]]: czego baza dowodowa jeszcze nie potrafi uzasadnić.
+- [[reducing-ai-misuse|Redukcja niewłaściwego korzystania z SI]]: strukturalne dźwignie wobec niewłaściwego korzystania i dlaczego biją apele.
 - [[pedagogical-safety]]: co tutor może zrobić osobie uczącej się, przechodząc każdą kontrolę treści.
-- [[should-we-use-ai-detectors]]: pełny materiał dowodowy o detektorach.
-- [[checking-whether-educational-ai-works]]: jak ocenić twierdzenie, zanim je przyjmiesz.
+- [[should-we-use-ai-detectors|Czy powinniśmy używać detektorów SI?]]: pełny materiał dowodowy o detektorach.
+- [[checking-whether-educational-ai-works|Skąd wiadomo, że edukacyjna SI działa poprawnie, a nie tylko dobrze ocenia?]]: jak ocenić twierdzenie, zanim je przyjmiesz.

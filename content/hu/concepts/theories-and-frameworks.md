@@ -27,7 +27,7 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 
 *Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*
 
-> **Elméletek és keretrendszerek** — e tudásbázis magyarázó és szervező struktúráinak ténylegesen használt leltára. Az elméletek megmagyarázzák, miért történik meg a tanulás ([[learning-theories]], [[self-determination-theory]], [[sociocultural-learning]], [[activity-theory-aied|tevékenységelmélet]]); a keretrendszerek a tervezési, tanítási és elfogadási döntéseket szervezik ([[tpack]], [[samr-model|SAMR]], [[technology-acceptance-model|technológiaelfogadási modellek]], [[icap-framework|ICAP]], [[universal-design-for-learning|univerzális tervezés a tanuláshoz]]); a modellek tesztelhetővé és számíthatóvá teszik a tanulási állításokat ([[item-response-theory|tételválasz-elmélet]], [[assessment-validity]], [[knowledge-tracing]]). Ezt az oldalt arra használhatja, hogy megtalálja, melyik lencsén nyugszik egy tanulmány, vagy hogy válasszon egyet a saját munkájához.
+> **Elméletek és keretrendszerek** — e tudásbázis magyarázó és szervező struktúráinak ténylegesen használt leltára. Az elméletek megmagyarázzák, miért történik meg a tanulás ([[learning-theories]], [[self-determination-theory]], [[sociocultural-learning]], [[activity-theory-aied|tevékenységelmélet]]); a keretrendszerek a tervezési, tanítási és elfogadási döntéseket szervezik ([[tpack|technológiai pedagógiai tartalmi tudás]], [[samr-model|SAMR]], [[technology-acceptance-model|technológiaelfogadási modellek]], [[icap-framework|ICAP]], [[universal-design-for-learning|univerzális tervezés a tanuláshoz]]); a modellek tesztelhetővé és számíthatóvá teszik a tanulási állításokat ([[item-response-theory|tételválasz-elmélet]], [[assessment-validity]], [[knowledge-tracing]]). Ezt az oldalt arra használhatja, hogy megtalálja, melyik lencsén nyugszik egy tanulmány, vagy hogy válasszon egyet a saját munkájához.
 
 ## Megfontolandó kérdések
 
@@ -116,7 +116,7 @@ Két szomszédos oldal szándékosan valami másról szól. A [[philosophy-of-ai
 ## Lencseválasztás, amikor a kérdés gyakorlati
 
 - **Az oktatók** egy problémából kiindulva visszafelé dolgozhatnak: ha a tanulók nem köteleződnek el, az [[icap-framework|ICAP]] és az [[self-determination-theory|SDT]] különböző okokat nevez meg, és különböző megoldásokat sugall; ha az a kérdés, hogy egyáltalán átvegyenek-e egy eszközt, az [[technology-acceptance-model|elfogadási modellek]] és a [[samr-model|SAMR]] különböző dolgokat kérdeznek róla.
-- **A tanulástervezők** a legtöbbet a tervezési keretekből kapják — [[universal-design-for-learning|UDL]], [[learning-design]] és [[scaffolding|vázolás]] —, olyan elmélettel párosítva, amely megjósolja, mi történik, amikor a vázolást eltávolítják.
+- **A tanulástervezők** a legtöbbet a tervezési keretekből kapják — [[universal-design-for-learning|UDL]], [[learning-design|tanulástervezés]] és [[scaffolding|vázolás]] —, olyan elmélettel párosítva, amely megjósolja, mi történik, amikor a vázolást eltávolítják.
 - **A kutatóknak** meg kell mondaniuk, melyik csomópontot állítja egy tanulmány, és hogy a tervezés valóban tesztelheti-e azt; a mérési modellek ([[item-response-theory|IRT]], [[assessment-validity]], [[self-report-measures]]) döntik el, hogy egy jelentett eredmény alátámasztja-e azt az állítást.
 - **Az adminisztrátorok** ezekkel a keretrendszerekkel mint elfogadási és változási kérdésekkel találkoznak, ahol a szakaszmodellt gyakran érettségtörténetként, nem műszerként használják.
 

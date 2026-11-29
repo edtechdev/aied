@@ -76,7 +76,7 @@ Những người khác nhấn mạnh lập luận công dân: rằng khuôn mẫ
 
 Cú chuyển động chung là coi việc áp dụng là một quyết định chính trị và triết học chứ không phải một quyết định kỹ thuật. Yêu cầu chung là giáo dục phải tự đặt ra chương trình hành động của mình. Nơi các lời phê phán phân kỳ là điều gì nên thay thế cách sắp xếp hiện tại: các lập luận sinh thành muốn khôi phục sự tham gia hiện thân, các lập luận sư phạm phê phán muốn làm cho quyền lực trở nên nhìn thấy được, các lập luận về hạ tầng muốn làm cho sự lựa chọn trở nên có thể tranh cãi, và các lập luận về tính bền vững muốn đặt giá trị học tập bền vững trước hiệu quả ([[komodromos-generative-ai-pedagogical-sustainability-2026|Komodromos, 2026]]).
 
-Các lập luận này cũng nằm trong căng thẳng với chính sự tự phê phán của lĩnh vực. Các vấn đề phương pháp được ghi nhận trên [[limitations-in-aied-research]] — kích thước hiệu ứng phân tích tổng hợp bị thổi phồng, sự không mạch lạc về cấu trúc, tốc độ các phát hiện già đi — là về chất lượng của bằng chứng. Các lập luận này là về những mục đích mà bằng chứng phục vụ. Một nghiên cứu tỉ mỉ về câu hỏi sai không trả lời được chúng.
+Các lập luận này cũng nằm trong căng thẳng với chính sự tự phê phán của lĩnh vực. Các vấn đề phương pháp được ghi nhận trên [[limitations-in-aied-research|những hạn chế trong nghiên cứu aIEd]] — kích thước hiệu ứng phân tích tổng hợp bị thổi phồng, sự không mạch lạc về cấu trúc, tốc độ các phát hiện già đi — là về chất lượng của bằng chứng. Các lập luận này là về những mục đích mà bằng chứng phục vụ. Một nghiên cứu tỉ mỉ về câu hỏi sai không trả lời được chúng.
 
 ## Hàm ý cho thực hành
 

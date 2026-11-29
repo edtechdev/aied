@@ -21,7 +21,7 @@ connected_articles: [genai-over-reliance-learning-2026, t2i-competence-paradox-2
 
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*
 
-> **Penelitian metode campuran** — desain dan praktik menggabungkan secara sengaja jalur [[quantitative-research|kuantitatif]] dan [[qualitative-research|kualitatif]] dalam satu studi sehingga kekuatan keduanya saling melengkapi dan kelemahannya saling menutupi. Dalam [[ai-education|AI dalam pendidikan]], desain metode campuran digunakan secara luas karena efek AI sekaligus dapat diukur ([[learning-gains|keuntungan pembelajaran]], [[student-engagement|keterlibatan]]) dan sarat makna (kepercayaan, [[agency]], identitas) — dan baik survei maupun wawancara saja tidak menangkap keduanya.
+> **Penelitian metode campuran** — desain dan praktik menggabungkan secara sengaja jalur [[quantitative-research|kuantitatif]] dan [[qualitative-research|kualitatif]] dalam satu studi sehingga kekuatan keduanya saling melengkapi dan kelemahannya saling menutupi. Dalam [[ai-education|AI dalam pendidikan]], desain metode campuran digunakan secara luas karena efek AI sekaligus dapat diukur ([[learning-gains|keuntungan pembelajaran]], [[student-engagement|keterlibatan]]) dan sarat makna (kepercayaan, [[agency|agensi pembelajar]], identitas) — dan baik survei maupun wawancara saja tidak menangkap keduanya.
 
 ## Pertanyaan yang Perlu Dipertimbangkan
 
@@ -48,8 +48,8 @@ Di seluruh 394 studi [[generative-ai|GenAI]] pendidikan tinggi, metode campuran 
 
 ## Bagaimana metode campuran muncul dalam basis pengetahuan
 
-- **Menjelaskan mekanisme.** [[same-ai-different-pathways]] menggabungkan jalur untuk mengurai mekanisme pembelajaran yang dimediasi AI di seluruh konteks disiplin-institusi, di mana perbedaan kuantitatif saja akan buram.
-- **Melengkapi data hasil dengan pengalaman.** [[hazra-safetutors-pedagogical-safety-2026|Keamanan tutor AI]] memasangkan indikator kerugian kuantitatif dengan catatan kualitatif tentang kerugian [[pedagogy|pedagogis]]; [[t2i-competence-paradox-2026]] memasangkan hasil survei kuantitatif dengan catatan kualitatif negosiasi identitas.
+- **Menjelaskan mekanisme.** [[same-ai-different-pathways|Shen (2026)]] menggabungkan jalur untuk mengurai mekanisme pembelajaran yang dimediasi AI di seluruh konteks disiplin-institusi, di mana perbedaan kuantitatif saja akan buram.
+- **Melengkapi data hasil dengan pengalaman.** [[hazra-safetutors-pedagogical-safety-2026|Keamanan tutor AI]] memasangkan indikator kerugian kuantitatif dengan catatan kualitatif tentang kerugian [[pedagogy|pedagogis]]; [[t2i-competence-paradox-2026|Liu (2026)]] memasangkan hasil survei kuantitatif dengan catatan kualitatif negosiasi identitas.
 - **Integrasi tanpa penggabungan.** [[wang-reflective-ai-use-engagement-programming-2026|Wang dan Zhao (2026)]] mengoordinasikan survei (N = 131), pengodean manusia atas 66 teks Keterlibatan Kritis, dan log pemrograman (N = 1,423) yang berasal dari sampel berbeda dan tidak pernah digabung, memberikan cabang jejak bebas AI peran uji batas alih-alih peran konfirmatori — setiap jalur diberi tugas inferensial yang berbeda alih-alih dilaporkan berdampingan.
 - **Desain dan evaluasi.** [[genai-feedback-design-multisite-experiment|Eksperimen multisitus tentang desain umpan balik GenAI]] menggabungkan pengukuran hasil eksperimental dengan umpan balik kualitatif dari pembelajar, mengintegrasikan estimasi efek kuantitatif dengan panduan desain.
 - **Bukti proses di dalam uji coba besar.** [[mata-sustaining-ai-enabled-student-support-2026|Mata et al. (2026)]] memasangkan observasi sistem dan diskusi dengan administrator terhadap evaluasi teracak empat tahun atas 8,708 siswa di delapan semester, yang berdaya untuk mendeteksi efek 0.05 simpangan baku, sehingga studi yang sama menjelaskan kondisi organisasi yang mempertahankan program [[conversational-ai|chatbot]] dan melaporkan nol yang berbatas ketat pada IPK dan persistensi.
@@ -65,7 +65,7 @@ Di seluruh 394 studi [[generative-ai|GenAI]] pendidikan tinggi, metode campuran 
 
 ## Hubungan dengan lanskap metode yang lebih luas
 
-Metode campuran berada di antara tradisi [[quantitative-research|kuantitatif]] dan [[qualitative-research|kualitatif]], mengambil kekuatan masing-masing sekaligus menambahkan disiplin desain berupa integrasi yang disengaja. Ini adalah respons metodologis terhadap pengakuan bahwa fenomena AI dalam pendidikan sekaligus berefek dan sarat makna — dan bahwa bidang ini maju paling cepat ketika keluasan dan kedalaman digabungkan (lihat [[research-methods-aied]]). Ini terhubung ke [[educational-measurement]] (instrumen kuantitatif), [[theory-development-aied]] (pembangunan teori kualitatif), dan [[ai-ed-evaluation]] (mengintegrasikan bukti hasil dan pengalaman).
+Metode campuran berada di antara tradisi [[quantitative-research|kuantitatif]] dan [[qualitative-research|kualitatif]], mengambil kekuatan masing-masing sekaligus menambahkan disiplin desain berupa integrasi yang disengaja. Ini adalah respons metodologis terhadap pengakuan bahwa fenomena AI dalam pendidikan sekaligus berefek dan sarat makna — dan bahwa bidang ini maju paling cepat ketika keluasan dan kedalaman digabungkan (lihat [[research-methods-aied|metode penelitian dalam AIED]]). Ini terhubung ke [[educational-measurement|pengukuran pendidikan]] (instrumen kuantitatif), [[theory-development-aied|pengembangan teori dalam AI dalam pendidikan]] (pembangunan teori kualitatif), dan [[ai-ed-evaluation|evaluasi AI dalam pendidikan]] (mengintegrasikan bukti hasil dan pengalaman).
 
 ## Miskonsepsi Umum
 

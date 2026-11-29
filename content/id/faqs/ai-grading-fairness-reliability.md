@@ -110,6 +110,6 @@ Dua arah kegagalan perlu perhatian terpisah. Potongan nilai yang berlebihan adal
 
 ## Ke mana selanjutnya
 
-[[assessment-validity|Validitas penilaian]] adalah konsep yang memutuskan pertanyaan-pertanyaan ini: apakah buktinya menopang inferensi yang ingin Anda buat. [[automated-assessment|Penilaian otomatis]] mencakup teknologinya dan kinerjanya yang terukur di berbagai format, dan [[ai-feedback-at-scale]] menangani masalah yang berdekatan, yaitu komentar yang dihasilkan dan apakah siswa menindaklanjutinya.
+[[assessment-validity|Validitas penilaian]] adalah konsep yang memutuskan pertanyaan-pertanyaan ini: apakah buktinya menopang inferensi yang ingin Anda buat. [[automated-assessment|Penilaian otomatis]] mencakup teknologinya dan kinerjanya yang terukur di berbagai format, dan [[ai-feedback-at-scale|bagaimana AI dapat membantu saya memberikan umpan balik yang lebih baik dalam skala besar?]] menangani masalah yang berdekatan, yaitu komentar yang dihasilkan dan apakah siswa menindaklanjutinya.
 
 Untuk apa yang seharusnya diwakili sebuah nilai ketika siswa menggunakan AI, termasuk substitusi konstruk dan bukti proses yang terautentikasi, lihat [[redesign-assessment-ai-era|merancang ulang penilaian di era AI]]. Untuk apakah deteksi dapat menggantikan rancangan tugas yang dapat dipertahankan, lihat [[should-we-use-ai-detectors|apakah perlu menggunakan detektor AI]]. Untuk pertanyaan evaluasi yang mendasari semuanya, lihat [[checking-whether-educational-ai-works|memeriksa apakah AI pendidikan berfungsi]].

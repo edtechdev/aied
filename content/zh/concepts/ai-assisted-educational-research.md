@@ -33,7 +33,7 @@ connected_articles: [ai-methodologies-science-education-research-2026, scaffoldi
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **综述（Synthesis）：** AI 辅助的教育研究，是把 AI 用作本领域自身学术工作的工具——检索文献、为综述筛选记录、为质性数据编码、分析数据、撰写与修改稿件，并反思这些工具对所生产知识的影响。它与"关于[[ai-education|教育中 AI]]的研究"不同：研究 AI 是否有助于学习的设计属于 [[research-methods-aied]]，对 AI 系统的评估属于 [[ai-ed-evaluation]]，对单篇 AIED 研究的阅读属于 [[interpreting-and-applying-aied-research]]。本页涵盖研究者自身的工作流程与实践者-研究者的探究——教学学术（scholarship of teaching and learning）与课堂研究——以及自动化进入其中任何一者时的认识论利害。其证据稀薄且新近：一份框架提案、一个综述团队的反思性记述、一项小型焦点小组研究、两项文献计量研究、一份研讨会报告，以及单一研究者的案例研究。它描述的是一种行进方向，而非既定实践；而实践者-研究这一支是其中最薄弱的。
+> **综述（Synthesis）：** AI 辅助的教育研究，是把 AI 用作本领域自身学术工作的工具——检索文献、为综述筛选记录、为质性数据编码、分析数据、撰写与修改稿件，并反思这些工具对所生产知识的影响。它与"关于[[ai-education|教育中 AI]]的研究"不同：研究 AI 是否有助于学习的设计属于 [[research-methods-aied|教育人工智能的研究方法]]，对 AI 系统的评估属于 [[ai-ed-evaluation|人工智能教育评价]]，对单篇 AIED 研究的阅读属于 [[interpreting-and-applying-aied-research|解读与应用 aIEd 研究]]。本页涵盖研究者自身的工作流程与实践者-研究者的探究——教学学术（scholarship of teaching and learning）与课堂研究——以及自动化进入其中任何一者时的认识论利害。其证据稀薄且新近：一份框架提案、一个综述团队的反思性记述、一项小型焦点小组研究、两项文献计量研究、一份研讨会报告，以及单一研究者的案例研究。它描述的是一种行进方向，而非既定实践；而实践者-研究这一支是其中最薄弱的。
 
 ## 值得思考的问题
 
@@ -48,7 +48,7 @@ connected_articles: [ai-methodologies-science-education-research-2026, scaffoldi
 
 AI 辅助的教育研究，是这一领域把 AI 工具转向自身的工作。研究对象不是使用[[intelligent-tutoring|AI 导师]]的学习者，而是使用模型来搜索、筛选、提取、编码、分析或写作的研究者。变化的是研究者的工作流程，以及更隐蔽地，其产出算作证据的标准。
 
-本页刻意不讨论"关于教育中 AI 的研究"。AI 导师是否改善学习的问题由 [[research-methods-aied]] 处理，AI 系统的评估由 [[ai-ed-evaluation]] 处理，对单篇研究的谨慎解读由 [[interpreting-and-applying-aied-research]] 和 [[limitations-in-aied-research]] 处理。这两类文献常被混为一谈，后者的工具性主张常被借用来支持前者。
+本页刻意不讨论"关于教育中 AI 的研究"。AI 导师是否改善学习的问题由 [[research-methods-aied|教育人工智能的研究方法]] 处理，AI 系统的评估由 [[ai-ed-evaluation|人工智能教育评价]] 处理，对单篇研究的谨慎解读由 [[interpreting-and-applying-aied-research|解读与应用 aIEd 研究]] 和 [[limitations-in-aied-research|aIEd 研究的局限]] 处理。这两类文献常被混为一谈，后者的工具性主张常被借用来支持前者。
 
 范围从文献检索经筛选、编码、分析到写作，并包括追问自动化对领域所生产知识意味着什么的认识论反思。它也包括实践者研究：教学学术与课堂探究，即[[teacher-role|教师]]研究自己的实践。这是本页最薄弱的部分，下文各节如实指出这一点，而不加以粉饰。
 

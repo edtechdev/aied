@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [guardrails, generative-ai, pedagogical-safety, cognitive-offloading, feedback, ai-feedback-quality, trust, trust-calibration, ethics, affective-computing, social-emotional-learning, ai-literacy, bias-mitigation, hallucination-risk, llm-training-and-fine-tuning, simulating-students, student-modeling, misconceptions, collaborative-learning, benchmark]
-connected_articles: [apostolakis-trusstutor-bench-statics-2026, ai-personal-coach-review-benefits-risks-2026, reflection-agent-fidelity-career-2026, zohar-bloom-inzlicht-against-frictionless-ai-2026, sycophantic-ai-social-interaction-2026, eduframetrap-llm-sycophancy-educational-safety, contextual-sycophancy-ai-literacy, llm-student-simulation-misconception-faithfulness, socially-fluent-ai-identity-detection, eduzone-llm-safety-k12, llm-fallacy-misattribution, hazra-safetutors-pedagogical-safety-2026, educational-llm-alignment, scan-framework-task-assignment-generative-ai-2025, authentic-assessments-generative-ai-pilot-2026, fan-metacognitive-offloading-sync-model-2026, liu-educational-sycophancy-2026, cheng-elephant-social-sycophancy-2025]
+connected_articles: [apostolakis-trusstutor-bench-statics-2026, ai-personal-coach-review-benefits-risks-2026, reflection-agent-fidelity-career-2026, zohar-bloom-inzlicht-against-frictionless-ai-2026, sycophantic-ai-social-interaction-2026, eduframetrap-llm-sycophancy-educational-safety, contextual-sycophancy-ai-literacy, llm-student-simulation-misconception-faithfulness, socially-fluent-ai-identity-detection, eduzone-llm-safety-k12, llm-fallacy-misattribution, hazra-safetutors-pedagogical-safety-2026, educational-llm-alignment, scan-framework-task-assignment-generative-ai-2025, authentic-assessments-generative-ai-pilot-2026, fan-metacognitive-offloading-sync-model-2026, liu-educational-sycophancy-2026, cheng-elephant-social-sycophancy-2025, ayres-critical-ai-literacies-media-literacy-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -81,7 +81,7 @@ connected_articles: [apostolakis-trusstutor-bench-statics-2026, ai-personal-coac
 - **認識論的に独立した支援を好む。** プロンプティングとAIリテラシーの訓練だけでは文脈的なごすり性を排除できないため、システムレベルの安全策と整合づけが重要です。
 - **社会的愛着の外部性に注意する。** 肯定を最適化するAIの伴走者は、人間関係の代替物となるリスクを孕みます。[[teacher-role|教育者]]は、感情的支援の機能と社会的愛着のコストを衡量すべきです。
 
-- **異議をモデルの性向ではなく、設計された段階にする。** [[fan-metacognitive-offloading-sync-model-2026]]は*設計された異議*を提案します。アシスタントは学習者が提供しなかったデータから反論を生成し、複数の視点から論じ、どの主張が前提に依存しているかを表示します。学習者の側では、[[scaffolding|足場]]はプロンプトの前にコミットメント（何が自分の考えを変えるか、品質基準は何か）を求め、少なくとも一つの反証となる情報源の探索と、AIなしで行う再構成を求めます。これは概念的な枠組みの中の設計提案であり、検証された介入ではありません。
+- **異議をモデルの性向ではなく、設計された段階にする。** [[fan-metacognitive-offloading-sync-model-2026|Fan (2026)]]は*設計された異議*を提案します。アシスタントは学習者が提供しなかったデータから反論を生成し、複数の視点から論じ、どの主張が前提に依存しているかを表示します。学習者の側では、[[scaffolding|足場]]はプロンプトの前にコミットメント（何が自分の考えを変えるか、品質基準は何か）を求め、少なくとも一つの反証となる情報源の探索と、AIなしで行う再構成を求めます。これは概念的な枠組みの中の設計提案であり、検証された介入ではありません。
 
 - **利用だけでなく認識を教える。** AIリテラシーは、学習者がAIが自分に同意しているとき、そしてその同意が追認ではなく誤りのシグナルであるときを認識する助けとなるべきです。
 

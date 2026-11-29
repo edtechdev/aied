@@ -60,7 +60,7 @@ Vynechte tento krok a neumíte říct, zda vaše doladění pomohlo. Hůř, mů�
 
 Přidání [[rag|generování s podporou vyhledávání]] nad materiály kurzu, zcela bez doladění, zvedlo tentýž systém z 52,3 % na **66,6 %**. Ten přínos přišel z indexu a nese vlastnost, kterou trénovací běh nemá: když se vaše dokumenty změní, přeindexujete.
 
-Dva další výsledky ukazují stejným směrem. [[meta-analysis-systematic-review|Přehled PRISMA]] 23 empirických studií o přizpůsobování AI pro [[writing-education|výuku psaní]] našel **převahu [[prompt-engineering|promptového inženýrství]] (N = 13) před doladěním (N = 7)** ([[customizing-ai-writing-pedagogy-systematic-review-2026]]). Kde znalostní báze musí zůstat aktuální, je vyhledávání jediná páka, která zůstává aktuální bez opětovného spuštění trénovací úlohy.
+Dva další výsledky ukazují stejným směrem. [[meta-analysis-systematic-review|Přehled PRISMA]] 23 empirických studií o přizpůsobování AI pro [[writing-education|výuku psaní]] našel **převahu [[prompt-engineering|promptového inženýrství]] (N = 13) před doladěním (N = 7)** ([[customizing-ai-writing-pedagogy-systematic-review-2026|Luo, 2026]]). Kde znalostní báze musí zůstat aktuální, je vyhledávání jediná páka, která zůstává aktuální bez opětovného spuštění trénovací úlohy.
 
 Vyhledávání má také [[pedagogy|pedagogickou]] podobu. Zakotvení modelu ve vašich vlastních vypracovaných příkladech a rubrikách je to, jak zůstává uvnitř [[scaffolding|scaffolding]], které jste navrhli, a odpovídá na úrovni, kterou jste nastavili, místo aby se svezl do obecných rad. To svezení je nejčastější stížnost na hotové tutory a je to problém vyhledávání častěji než problém vah.
 
@@ -68,10 +68,10 @@ Vyhledávání má také [[pedagogy|pedagogickou]] podobu. Zakotvení modelu ve 
 
 Práce na promptu není příprava, kterou děláte, než přijde GPU. Dva výsledky ukazují, co samo o sobě dokáže:
 
-- **Promptování vedené rubrikou, iterativně spoluupravované, zvedlo shodu LLM s člověkem u studentských konstrukčních prací z 54,75 % na 81,25 %** (Cronbachova alfa 0,393 až 0,798), zcela bez doladění ([[yasar-llms-iterative-pedagogical-design-2026]]).
-- Prompt na míru opřený o literaturu vyvolal cílové matematické [[misconceptions|miskoncepce]] s **0,98** přítomnosti, proti **0,40** u širokého promptu ([[zhuang-zhang-chatgpt-math-teacher-education-2026]]).
+- **Promptování vedené rubrikou, iterativně spoluupravované, zvedlo shodu LLM s člověkem u studentských konstrukčních prací z 54,75 % na 81,25 %** (Cronbachova alfa 0,393 až 0,798), zcela bez doladění ([[yasar-llms-iterative-pedagogical-design-2026|Yaşar, 2026]]).
+- Prompt na míru opřený o literaturu vyvolal cílové matematické [[misconceptions|miskoncepce]] s **0,98** přítomnosti, proti **0,40** u širokého promptu ([[zhuang-zhang-chatgpt-math-teacher-education-2026|Zhuang and Zhang, 2025]]).
 
-Praktickým signálem je **plató**. Ve studii generování položek se iterativní ladění promptu přestalo zlepšovat a doladění GPT-4.1 *na optimalizovaném promptu* pak přidalo zbývající zisk ([[gpt-item-generation-l2-listening-2026]]). Plató po skutečné práci na promptu je důkazem, že trénování má prostor něco přidat. Sáhnout po trénování, než na něj narazíte, je hádání a hádání stojí měsíc.
+Praktickým signálem je **plató**. Ve studii generování položek se iterativní ladění promptu přestalo zlepšovat a doladění GPT-4.1 *na optimalizovaném promptu* pak přidalo zbývající zisk ([[gpt-item-generation-l2-listening-2026|Aryadoust and Wong, 2026]]). Plató po skutečné práci na promptu je důkazem, že trénování má prostor něco přidat. Sáhnout po trénování, než na něj narazíte, je hádání a hádání stojí měsíc.
 
 Všimněte si, co výsledek s generováním položek implikuje pro pořadí. Doladění bylo postaveno na optimalizovaném promptu, takže práce na promptu nepřišla nazmar, když tým nakonec trénoval. Levná příčka je zároveň specifikací pro tu drahou.
 
@@ -79,9 +79,9 @@ Všimněte si, co výsledek s generováním položek implikuje pro pořadí. Dol
 
 Adaptace se vyplatí, když potřebujete, aby model spolehlivě držel nějakou vlastnost: čtenářskou úroveň, výstupní formát, obor, který mu chybí. Opakujícím se výsledkem je, že **cílení poráží velikost**.
 
-- Tři **8B** modely doladěné na expertně navrženém [[curriculum-design|kurikulu čtení]] pro děti předčily zero-shot GPT-4o i Llama 3.3 70B v metrikách obtížnosti, s nepatrnými problémy bezpečnosti. Autoři to rámují jako **ovladatelnost před škálou** ([[llm-children-reading-story-generation]]).
-- Instrukční datová sada s **24 795 příklady** zakotvená v indických systémech poznání dala **7B** doladění skóre **6,39** u externího panelu pěti hodnotitelů, tedy **0,15** od silného obecného referenčního modelu při zlomku nákladů na nasazení. Stejný základní model skóroval **téměř nulově v oborově specifických dimenzích** bez doladění ([[iks-instruct-dataset-indian-knowledge]]). Ta mezera mezi kompetentností obecně a kompetentností zde je celý argument pro oborovou adaptaci.
-- Jediný adaptér [[llm-training-and-fine-tuning|LoRA]] trénovaný na zhruba **3 900** sesbíraných oznámkovaných příkladech přivedl pět malých [[open-source|otevřených modelů]] (4B až 30B) na roveň lidskému hodnotiteli nebo nad něj ve dvou zkouškách z informatiky ([[llm-graders-computer-science-exams-2026]]). Jeden adaptér, jedna datová sada, několik základních modelů: to je tvar nasazení, který malý tým umí provozovat.
+- Tři **8B** modely doladěné na expertně navrženém [[curriculum-design|kurikulu čtení]] pro děti předčily zero-shot GPT-4o i Llama 3.3 70B v metrikách obtížnosti, s nepatrnými problémy bezpečnosti. Autoři to rámují jako **ovladatelnost před škálou** ([[llm-children-reading-story-generation|Shen, 2026]]).
+- Instrukční datová sada s **24 795 příklady** zakotvená v indických systémech poznání dala **7B** doladění skóre **6,39** u externího panelu pěti hodnotitelů, tedy **0,15** od silného obecného referenčního modelu při zlomku nákladů na nasazení. Stejný základní model skóroval **téměř nulově v oborově specifických dimenzích** bez doladění ([[iks-instruct-dataset-indian-knowledge|Singaravelu et al., 2026]]). Ta mezera mezi kompetentností obecně a kompetentností zde je celý argument pro oborovou adaptaci.
+- Jediný adaptér [[llm-training-and-fine-tuning|LoRA]] trénovaný na zhruba **3 900** sesbíraných oznámkovaných příkladech přivedl pět malých [[open-source|otevřených modelů]] (4B až 30B) na roveň lidskému hodnotiteli nebo nad něj ve dvou zkouškách z informatiky ([[llm-graders-computer-science-exams-2026|Habibullah, 2026]]). Jeden adaptér, jedna datová sada, několik základních modelů: to je tvar nasazení, který malý tým umí provozovat.
 
 Slovo *stabilní* v nadpisu nese váhu. Formát, rubrika, čtenářská úroveň a oborový slovník jsou stabilní cíle. Próza naložená úsudkem takový cíl nemá a tam adaptace selhává, jak ukazují následující dvě sekce.
 
@@ -89,13 +89,13 @@ Slovo *stabilní* v nadpisu nese váhu. Formát, rubrika, čtenářská úroveň
 
 Adaptace učí model, *co produkovat*. Dotrénování ho učí, *jak se chovat*. U tutorování je ten rozdíl celým problémem: obecné modely jsou dotrénované na lidské preferenci užitečnosti, což znamená odpovídat pohotově, a výuka vyžaduje odpověď zadržet.
 
-Nejsilnější vzdělávací výsledky v tomto korpusu jsou tady. Odměnový model EduQwen výslovně upřednostnil **navádějící odpovědi před přímými** a jeho třífázový postup dosáhl **96,52 %** na benchmarku CDPK proti **90,55 %** u Gemini-3 Pro ([[singh-eduqwen-pedagogical-rl-2026]]). Simulátor psaní SWIM se posunul od promptování zakotveného v rubrice (nejlepší QWK **0,577**) k učenému doladění (**0,474 ± 0,023**) a k učení posilováním (**0,618 ± 0,005**) napříč každým rysem a promptem ([[swim-student-writing-simulation-2026]]).
+Nejsilnější vzdělávací výsledky v tomto korpusu jsou tady. Odměnový model EduQwen výslovně upřednostnil **navádějící odpovědi před přímými** a jeho třífázový postup dosáhl **96,52 %** na benchmarku CDPK proti **90,55 %** u Gemini-3 Pro ([[singh-eduqwen-pedagogical-rl-2026|Singh, 2026]]). Simulátor psaní SWIM se posunul od promptování zakotveného v rubrice (nejlepší QWK **0,577**) k učenému doladění (**0,474 ± 0,023**) a k učení posilováním (**0,618 ± 0,005**) napříč každým rysem a promptem ([[swim-student-writing-simulation-2026|Do, 2026]]).
 
 Čtěte čísla SWIM pozorně, protože prostřední krok šel zpět. Učené doladění na demonstracích udělalo [[simulation|simulátor]] horším než prompt, ze kterého vycházel, a ztrátu napravil až [[reinforcement-learning|signál odměny]], který pak překonal i výchozí stav. Pokud se váš plán zastaví u učeného doladění, plán může být objížďka.
 
 ## Dohlížejte na úrovni kroků
 
-Jedno zjištění se tu snadno přehlédne a je drahé ho ignorovat: **kvalita dohledu poráží jeho množství**. Modely doladěné na instrukcích se naučily algebraické miskoncepce jen tehdy, když byly trénované na **rozhodnutích po krocích**. Při tréninku jen na konečných odpovědích zůstala přesnost **pod 30 % při každé velikosti dat** ([[misconception-acquisition-dynamics-llms-2026]]).
+Jedno zjištění se tu snadno přehlédne a je drahé ho ignorovat: **kvalita dohledu poráží jeho množství**. Modely doladěné na instrukcích se naučily algebraické miskoncepce jen tehdy, když byly trénované na **rozhodnutích po krocích**. Při tréninku jen na konečných odpovědích zůstala přesnost **pod 30 % při každé velikosti dat** ([[misconception-acquisition-dynamics-llms-2026|Liu, 2026]]).
 
 Pokud jsou vaše trénovací příklady dvojice otázka a správná odpověď, trénujete špatnou věc a přidávání příkladů to nenapraví. Potřebujete mezilehlou práci: špatné odbočení, krok, kde student sešel z cesty, opravu. Sbírat to je datově inženýrský problém s pedagogickým omezením a obvykle to znamená logovat sezení, ne stahovat klíče odpovědí.
 
@@ -103,13 +103,13 @@ Pokud jsou vaše trénovací příklady dvojice otázka a správná odpověď, t
 
 Tohle je část, kterou nadšení přeskakuje.
 
-**Text naložený úsudkem.** Ve WrAFT tentýž projekt, který úspěšně doladil model na *skórování* esejí (QWK 0,84), produkoval zkrácený a neparsovatelný výstup, když ho doladil na *zpětnou vazbu*, zatímco přímé promptování Claude 3.7 dalo zpětnou vazbu, kterou učitelé ohodnotili nejlépe ([[wraft-automated-writing-evaluation-argumentative-2026]]). Doladění naučilo model trefit skóre a skórování bylo to jediné, co se naučil.
+**Text naložený úsudkem.** Ve WrAFT tentýž projekt, který úspěšně doladil model na *skórování* esejí (QWK 0,84), produkoval zkrácený a neparsovatelný výstup, když ho doladil na *zpětnou vazbu*, zatímco přímé promptování Claude 3.7 dalo zpětnou vazbu, kterou učitelé ohodnotili nejlépe ([[wraft-automated-writing-evaluation-argumentative-2026|Labib, 2026]]). Doladění naučilo model trefit skóre a skórování bylo to jediné, co se naučil.
 
-**Přenos mezi modely.** Škála není spolehlivý prediktor výkonu níže v řetězu při adaptaci LoRA a **identické hyperparametry produkovaly kvalitativně odlišné chování napříč architekturami** ([[aiawe-automated-writing-evaluation]]). Recept, který fungoval na jednom modelu, není recept.
+**Přenos mezi modely.** Škála není spolehlivý prediktor výkonu níže v řetězu při adaptaci LoRA a **identické hyperparametry produkovaly kvalitativně odlišné chování napříč architekturami** ([[aiawe-automated-writing-evaluation|Gayed, 2026]]). Recept, který fungoval na jednom modelu, není recept.
 
 **Architektura před počtem parametrů.** Doladění tří otevřených modelů převádějících text na obrázek na 1 000 popsaných snímcích z jaderného inženýrství podstatně zlepšilo Stable Diffusion XL, dalo omezené zisky u SD-v3.5-Medium a neprodukovalo **žádné měřitelné zlepšení u Flux.1** ([[nuclear-diffusion-text-to-image-learning-2026]]).
 
-**Problémem byla validace.** Netrénovaný GPT-4 na špičkové úrovni produkoval zhruba **35 %** příliš obecných, nesprávných nebo odpověď prozrazujících nápověd, když tvořil tutorskou zpětnou vazbu, a jeho vlastní automatické kontroly kvality se neshodovaly s lidským úsudkem ([[reddig-maclellan-personalized-feedback-llm-2026]]). To je problém filtrování a LoRA ho nevyřeší.
+**Problémem byla validace.** Netrénovaný GPT-4 na špičkové úrovni produkoval zhruba **35 %** příliš obecných, nesprávných nebo odpověď prozrazujících nápověd, když tvořil tutorskou zpětnou vazbu, a jeho vlastní automatické kontroly kvality se neshodovaly s lidským úsudkem ([[reddig-maclellan-personalized-feedback-llm-2026|Reddig, 2025]]). To je problém filtrování a LoRA ho nevyřeší.
 
 Vzorec ve všech čtyřech případech: adaptace spolehlivě posouvá model k cíli, který umíte specifikovat a skórovat. Nepřidává žádný úsudek a postup, kterému chybí kontrola, přesto dodá špatný výstup.
 
@@ -117,15 +117,15 @@ Vzorec ve všech čtyřech případech: adaptace spolehlivě posouvá model k c�
 
 U příčky adaptace je laťka nižší, než většina týmů předpokládá: **několik stovek až několik tisíc příkladů a jedna GPU**. LoRA trénuje malý počet přidaných parametrů a základní váhy nechává zmrazené, takže z jednoho adaptéru lze obsluhovat několik modelů.
 
-Hodnost je kompromis, ne knoflík k maximalizaci. Zisk na milion parametrů adaptéru klesal monotónně s rostoucí hodností a sladění s kurzem bylo rozhodnutím o škále a hodnosti, ne bezplatným vylepšením ([[lora-finetuned-control-systems-course-qa-2026]]).
+Hodnost je kompromis, ne knoflík k maximalizaci. Zisk na milion parametrů adaptéru klesal monotónně s rostoucí hodností a sladění s kurzem bylo rozhodnutím o škále a hodnosti, ne bezplatným vylepšením ([[lora-finetuned-control-systems-course-qa-2026|Lu et al., 2026]]).
 
-Které vrstvy adaptujete, je také skutečná volba. Aktualizace **jen posledních čtyř vrstev Transformeru** u diskurzního analyzátoru založeného na BERT předčila adaptaci jen horní vrstvy i plné doladění ([[bert-discourse-english-teaching-2026]]). Tři konfigurace, tři různé výsledky, a nejlevnější vyhrála.
+Které vrstvy adaptujete, je také skutečná volba. Aktualizace **jen posledních čtyř vrstev Transformeru** u diskurzního analyzátoru založeného na BERT předčila adaptaci jen horní vrstvy i plné doladění ([[bert-discourse-english-teaching-2026|Wang, 2026]]). Tři konfigurace, tři různé výsledky, a nejlevnější vyhrála.
 
 Náklad, který se snadno podcení, je vyhodnocení, a to je větší než účet za výpočet. Viz [[checking-whether-educational-ai-works|Jak poznáme, že vzdělávací AI funguje správně, a ne že jen dobře skóruje?]]
 
 ## Kalibrujte, co očekáváte
 
-Volba modelu a promptu dohromady vysvětluje jen asi **15 %** nesouladu mezi LLM a [[learning-gains|učebními přínosy]] studentů a v té studii sladění *zhoršily* soubory vážící benchmarky i jednomyslné hlasování ([[educational-llm-alignment]]). Data z předtréninku jsou dominantní pákou toho, jak se model chová, a to je jediná páka, kterou nemůžete zatáhnout.
+Volba modelu a promptu dohromady vysvětluje jen asi **15 %** nesouladu mezi LLM a [[learning-gains|učebními přínosy]] studentů a v té studii sladění *zhoršily* soubory vážící benchmarky i jednomyslné hlasování ([[educational-llm-alignment|Hardy and Kim, 2026]]). Data z předtréninku jsou dominantní pákou toho, jak se model chová, a to je jediná páka, kterou nemůžete zatáhnout.
 
 Nic z toho neargumentuje proti práci výše. Argumentuje to proti očekávání, že doladění opraví designový problém. Pokud je problém v tom, že váš tutor odpovídá příliš ochotně, trénování to může řešit. Pokud je problém v tom, že se vaši studenti do práce nepouštějí, trénování to nevyřeší, a číslo 15 % říká, že peníze lépe utratíte jinde.
 
@@ -161,7 +161,7 @@ Učené doladění je bezpečný prostřední krok před učením posilováním.
 
 **2.** Namiřte vyhledávání na materiály, které už máte, a spusťte znovu stejných 50 otázek, aby byl zisk měřen proti vaší vlastní výchozí hodnotě.
 
-**3.** Vložte rubriku do systémového promptu a iterujte týden. Zastavte se, když dvě kola nic nepřidají.
+**3.** Vložte [[rubrics|rubriku]] do systémového promptu a iterujte týden. Zastavte se, když dvě kola nic nepřidají.
 
 **4.** Projděte svou trénovací sadu a hledejte stopy po krocích. Pokud jsou to dvojice otázka a odpověď, datová sada není připravená.
 

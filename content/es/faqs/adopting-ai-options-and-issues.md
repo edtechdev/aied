@@ -63,7 +63,7 @@ Una plataforma que usted aloja mantiene los datos más cerca. [Amplify GenAI](/a
 
 Una pasarela sobre proveedores mixtos pone una sola puerta de entrada delante de varios. Aporta cuotas, SSO, registro y enrutamiento regional; Fontys gestionó una para 300 usuarios con un límite mensual de \$500 que nunca se superó, y [MindRouter](/aied/resources/mindrouter/) añade planificación ponderada por rol y medición de energía.
 
-La inferencia propia es la forma más cara y la más independiente. Los dos servicios de Purdue superaron los 1000 usuarios con 10+ modelos [[open-source]] por unos \$100,000 en hardware, antes de contar el personal. Responde a un regulador sin pedir permiso a un proveedor.
+La inferencia propia es la forma más cara y la más independiente. Los dos servicios de Purdue superaron los 1000 usuarios con 10+ modelos [[open-source|código abierto]] por unos \$100,000 en hardware, antes de contar el personal. Responde a un regulador sin pedir permiso a un proveedor.
 
 La última forma es la IA dentro de herramientas que ya utiliza: un tipo de pregunta de Moodle, el socio de IA de una plataforma de discusión, una herramienta de retroalimentación de ensayos. Poco esfuerzo y cambio curso a curso, con poco aprendizaje en el centro.
 

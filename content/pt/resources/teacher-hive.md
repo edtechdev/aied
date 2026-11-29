@@ -41,7 +41,7 @@ connected_concepts: [teacher-ai-competency, generative-ai, vibe-coding, ai-liter
 
 ## Para quem é
 
-Professores do K–12 que usaram [[generative-ai|IA generativa]] para construir uma pequena ferramenta e precisam de um lugar confiável para hospedá-la são o público principal; a plataforma é desenhada para [[vibe-coding]] e não para desenvolvedores. Designers instrucionais e formadores de professores podem usar as coleções como exemplos e como uma forma de baixo risco de construir [[teacher-ai-competency|competência em IA do professor]].
+Professores do K–12 que usaram [[generative-ai|IA generativa]] para construir uma pequena ferramenta e precisam de um lugar confiável para hospedá-la são o público principal; a plataforma é desenhada para [[vibe-coding|vibe coding]] e não para desenvolvedores. Designers instrucionais e formadores de professores podem usar as coleções como exemplos e como uma forma de baixo risco de construir [[teacher-ai-competency|competência em IA do professor]].
 
 ## Observações
 

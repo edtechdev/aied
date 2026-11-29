@@ -2,6 +2,8 @@
 title: "Bagaimana AI sebaiknya dirancang ke dalam pengalaman belajar?"
 created: "2026-08-25T09:20:00-04:00"
 connected_faqs: [designing-educational-ai-software, developing-ai-tutor]
+connected_videos: [ai-adapted-learning-designer]
+connected_podcasts: [friction-is-your-friend]
 weight: 72
 audience: [instructional designers, instructors]
 foundations: [learning-design, reducing-ai-misuse]
@@ -117,4 +119,4 @@ Efisiensi dianggap sebagai tujuan desain ulangnya. Menyusun capaian dan rubrik d
 
 ## Ke mana selanjutnya
 
-[[learning-design|Desain Pembelajaran]], [[active-learning|Pembelajaran Aktif]], dan [[scaffolding|perancah]] membawa kosakata desainnya. Untuk bawaan tingkat interaksi yang menentukan apakah aktivitas yang dirancang mempertahankan pembelajaran, lihat [[reduce-ai-cheating]] dan [[redesign-assessment-ai-era]]. [[designing-educational-ai-software]] membahas bagaimana prinsip yang sama membatasi perangkat lunaknya sendiri, dan [[developing-ai-tutor]] menerjemahkannya ke dalam arsitektur sebuah tutor.
+[[learning-design|Desain Pembelajaran]], [[active-learning|Pembelajaran Aktif]], dan [[scaffolding|perancah]] membawa kosakata desainnya. Untuk bawaan tingkat interaksi yang menentukan apakah aktivitas yang dirancang mempertahankan pembelajaran, lihat [[reduce-ai-cheating|bagaimana saya dapat mengurangi kecurangan AI di mata kuliah saya?]] dan [[redesign-assessment-ai-era|bagaimana saya mendesain ulang penilaian agar nilai masih memberi bukti yang dapat dipertahankan tentang apa yang diketahui atau dapat dilakukan siswa?]]. [[designing-educational-ai-software|Apa praktik terbaik]] membahas bagaimana prinsip yang sama membatasi perangkat lunaknya sendiri, dan [[developing-ai-tutor|apa praktik terbaik untuk mengembangkan tutor AI yang efektif?]] menerjemahkannya ke dalam arsitektur sebuah tutor.

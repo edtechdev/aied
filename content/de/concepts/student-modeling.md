@@ -89,7 +89,7 @@ Modelle, die den Zustand der Lernenden aus Gameplay erschließen, erreichten AUC
 
 Manche beabsichtigte Signale sind aus dem Dialog vielleicht überhaupt nicht zurückholbar: der Pilot des Learning-Context-Rahmenwerks holte Fehlvorstellungen zu 91.4% und [[anxiety-and-stress|Angst]] zu 100% zurück, aber Gewissenhaftigkeit nur zu 68.6% und Sprachkompetenz zu 60%, weshalb ein kontextbewusstes Modell langsam auftauchende Merkmale erfassen sollte, statt zu warten, dass der Dialog sie offenlegt ([[learning-context-framework-context-aware-ai-education-2026|Liu et al. (2026)]]).
 
-Physiologische und Blick-Signale erweitern die Modellierungsbasis: Eye-Tracking, EEG, elektrodermale Aktivität und Herzrate werden heute genutzt, um Engagement, Aufmerksamkeit und kognitive Last zu erschließen ([[sensor-and-gaze-analytics]]). Die Inferenz vom Signal zum mentalen Zustand ist das schwache Glied, denn ein Körper lässt sich aufzeichnen, ohne dass sein Zustand identifiziert wird.
+Physiologische und Blick-Signale erweitern die Modellierungsbasis: Eye-Tracking, EEG, elektrodermale Aktivität und Herzrate werden heute genutzt, um Engagement, Aufmerksamkeit und kognitive Last zu erschließen ([[sensor-and-gaze-analytics|Sensoren]]). Die Inferenz vom Signal zum mentalen Zustand ist das schwache Glied, denn ein Körper lässt sich aufzeichnen, ohne dass sein Zustand identifiziert wird.
 
 [[edumirror-educational-social-dynamics|Lin et al. (2026)]] legen eine Zirkularität offen darin, wie solche synthetischen Lernenden validiert werden: ihre EduMirror-Agenten verabreichen psychometrische [[self-report-measures|Fragebögen]] nachträglich und lesen Übereinstimmung mit der internen Werterepräsentation des Agenten als psychologische Validität, aber weil der Surveyor Dimensionen misst, die bereits in diesem Wertsystem kodiert sind, ist die Prüfung eine Konsistenzprüfung statt unabhängige Validierung.
 
@@ -112,7 +112,7 @@ Risikowerte können genau und dennoch ungestützt sein: [[at-risk-students-ml-pr
 
 Ein Lernendenmodell, das nur Risiko vorhersagt, genügt nicht für Entscheidungsunterstützung: das Koppeln eines kalibrierten Gefährdetenmodells mit ganzzahliger Programmierung von Rekurs über diskrete Handlungen — validiert gegen Timing-, Budget-, Unveränderlichkeits- und Verfügbarkeitsbeschränkungen — erzeugte kompakte Interventionspläne, wo Optimierung allein nicht vollziehbare akzeptierte ([[sc2r-counterfactual-recourse-educational-2026|Le, Abel & Laforge (2026)]]).
 
-Ein Black-Box-Schätzer kann auch in ein kleines selbst-erklärendes Modell destilliert werden: eine zweistufige Pipeline verwandelt einen angepassten Schätzer und seine Post-hoc-Interpretation in einen „Mentee“ mit 2B Parametern, der eine Schätzung zusammen mit einer Narration zurückgibt, auditiert auf Treue statt auf Flüssigkeit ([[distilling-self-explaining-lm-learning-analytics-2026]]).
+Ein Black-Box-Schätzer kann auch in ein kleines selbst-erklärendes Modell destilliert werden: eine zweistufige Pipeline verwandelt einen angepassten Schätzer und seine Post-hoc-Interpretation in einen „Mentee“ mit 2B Parametern, der eine Schätzung zusammen mit einer Narration zurückgibt, auditiert auf Treue statt auf Flüssigkeit ([[distilling-self-explaining-lm-learning-analytics-2026|Pan, 2026]]).
 
 ## Verbindungen zu anderen Konzepten
 

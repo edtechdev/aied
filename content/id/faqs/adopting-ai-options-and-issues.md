@@ -47,7 +47,7 @@ Seorang pengajar atau mahasiswa membuat keputusan data sebelum keputusan pengaja
 
 Ketahui apa yang dilakukan alat itu dengan baik. Teks yang dihasilkan paling kuat dalam menyusun draf, menyusun ulang, dan meringkas, serta paling lemah dalam aritmetika, sitasi, dan apa pun yang membutuhkan fakta terkini. Ketahui juga biayanya bagi Anda. Tingkat gratis itu gratis karena pemakaiannya adalah produknya atau karena tingkat itu akan berubah, dan keduanya adalah alasan untuk mengingat jalan keluar.
 
-Dua pertanyaan tersisa. Siapa lagi yang terdampak, karena alat yang membentuk ulang sebuah mata kuliah adalah keputusan bagi mahasiswa di dalamnya. Dan apakah hal itu diizinkan: baca kebijakannya sekali jika ada, dan jika tidak ada, bukti [[shadow-ai]] menunjukkan bahwa Anda sebenarnya sudah membuat kebijakan secara default.
+Dua pertanyaan tersisa. Siapa lagi yang terdampak, karena alat yang membentuk ulang sebuah mata kuliah adalah keputusan bagi mahasiswa di dalamnya. Dan apakah hal itu diizinkan: baca kebijakannya sekali jika ada, dan jika tidak ada, bukti [[shadow-ai|AI bayangan]] menunjukkan bahwa Anda sebenarnya sudah membuat kebijakan secara default.
 
 Heuristik blak-blakan: pakai alat yang disahkan ketika itu terjangkau, dan ketika tidak, tuliskan apa yang Anda lakukan dan mengapa. Catatan itulah yang melindungi Anda jika pertimbangan itu dipertanyakan kemudian.
 
@@ -63,7 +63,7 @@ Platform yang Anda kelola sendiri menjaga data tetap lebih dekat. [Amplify GenAI
 
 Gateway di atas penyedia campuran menempatkan satu pintu depan di hadapan beberapa penyedia. Ia membawa kuota, SSO, pencatatan log, dan perutean regional; Fontys menjalankan satu untuk 300 pengguna dengan batas bulanan \$500 yang tidak pernah terlampaui, dan [MindRouter](/aied/resources/mindrouter/) menambahkan penjadwalan berbobot peran serta pengukuran energi.
 
-Inferensi milik sendiri adalah bentuk termahal dan paling mandiri. Dua layanan Purdue mencapai lebih dari 1000 pengguna pada 10+ model [[open-source]] dengan perangkat keras sekitar \$100.000, sebelum biaya staf. Ia menjawab regulator tanpa meminta izin vendor.
+Inferensi milik sendiri adalah bentuk termahal dan paling mandiri. Dua layanan Purdue mencapai lebih dari 1000 pengguna pada 10+ model [[open-source|sumber terbuka]] dengan perangkat keras sekitar \$100.000, sebelum biaya staf. Ia menjawab regulator tanpa meminta izin vendor.
 
 Bentuk terakhir adalah AI di dalam alat yang sudah Anda jalankan: tipe soal Moodle, mitra AI platform diskusi, alat umpan balik esai. Beban angkatnya rendah dan perubahannya per mata kuliah, dengan sedikit yang dipelajari di pusat.
 

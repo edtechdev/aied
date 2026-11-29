@@ -19,12 +19,12 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, eportfolio, ai-feedback-quality, feedback, formative-assessment, self-regulated-learning, ai-literacy, peer-assessment, self-assessment, writing-education, metacognition, trust-calibration, cognitive-offloading, higher-ed, reflection]
-connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, genai-use-critical-thinking-moderation-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026]
+connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, genai-use-critical-thinking-moderation-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
-> **フィードバック・リテラシー** — 学生がフィードバックを理解し、評価し、学びを改善するために行動に移すために必要な能力と性向です。これはフィードバックの提供側に対する学習者側の対応物です。[[ai-feedback-quality]]と[[feedback|フィードバックのループ]]がフィードバックのシステムの品質と機構を扱うのに対し、フィードバック・リテラシーは、学習者がフィードバックを求め、それに意味を見出し、判断し、生産的に用いる能力を扱います。
+> **フィードバック・リテラシー** — 学生がフィードバックを理解し、評価し、学びを改善するために行動に移すために必要な能力と性向です。これはフィードバックの提供側に対する学習者側の対応物です。[[ai-feedback-quality|aIフィードバックの質]]と[[feedback|フィードバックのループ]]がフィードバックのシステムの品質と機構を扱うのに対し、フィードバック・リテラシーは、学習者がフィードバックを求め、それに意味を見出し、判断し、生産的に用いる能力を扱います。
 
 ## 検討すべき問い
 
@@ -47,12 +47,12 @@ connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feed
 - **判断を下すこと** — AIが生成したものを含め、フィードバックの正確さと有用性を評価すること。
 - **意味づくり** — フィードバックを課題の目標や基準との関係で解釈し、改善にとってそれが何を意味するかを理解すること。
 - **情動を管理すること** — フィードバックにがっかりしたり過度に舞い上がったりすることなく、生産的に関わること。
-- **フィードバックに行動すること** — フィードバックを具体的な改訂やアプローチの変化に翻訳すること（[[feedback|フィードバックのループ]]、[[self-regulated-learning]]）。
+- **フィードバックに行動すること** — フィードバックを具体的な改訂やアプローチの変化に翻訳すること（[[feedback|フィードバックのループ]]、[[self-regulated-learning|自己調整学習]]）。
 - **評価的権威を判断すること** — [[student-perspectives-ai-writing-grading-2026|AlGhamdi（2026）]]によって提案されたさらなる能力です。フィードバックを歓迎し、判断を下し、情動を管理し、行動を起こすことに加えて、AIが生成したフィードバックについて推論する学生は、フィードバックの品質を判断することとは別に、*どの出典が評価的権威を持つか*を判断する必要がありました。参加者にはChatGPTが評定とフィードバックの双方を生成したと伝えられていたため、彼らのフィードバック・リテラシーは内容だけではなく評価の出典と正統性において発揮され、受動的な受容ではなく教員による検証の要求を生み出しました。
 
 ## フィードバック・リテラシーは研究の中でどう現れるか
 
-- **AIフィードバックの価値の調整変数としてのフィードバック・リテラシー：** [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al.（2026）]]は、フィードバック・リテラシーがChatGPTの受容と[[self-regulated-learning]]の間のつながりを調整することを示しています。リテラシーの強い学生はAIフィードバックからより大きなSRLの便益を知覚し、リテラシーの弱い学生は最小限、あるいは負の（[[cognitive-offloading|過度の依存]]）効果を示しました。フィードバック・リテラシーは、学生がAIフィードバックを「意味づけられる」かどうかの境界条件です。
+- **AIフィードバックの価値の調整変数としてのフィードバック・リテラシー：** [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al.（2026）]]は、フィードバック・リテラシーがChatGPTの受容と[[self-regulated-learning|自己調整学習]]の間のつながりを調整することを示しています。リテラシーの強い学生はAIフィードバックからより大きなSRLの便益を知覚し、リテラシーの弱い学生は最小限、あるいは負の（[[cognitive-offloading|過度の依存]]）効果を示しました。フィードバック・リテラシーは、学生がAIフィードバックを「意味づけられる」かどうかの境界条件です。
 
 - **生成AIの利用から批判的思考への経路としてのフィードバック・リテラシー：** 421人の中国の学部生において、生成AIの利用と[[self-report-measures|自己報告された]]批判的思考の結びつきは、ほぼ完全に生成AIのフィードバック・リテラシーを通じて生じており（β=0.185、総効果の71.98%）、その経路は省察的思考が高まるにつれて強くなりました（緩和された媒介の指数 = 0.030）（[[genai-use-critical-thinking-moderation-2026|Yan et al.（2026）]]）。
 - **フィードバック・リテラシーはAIに支援された作文からの学習を予測する：** [[hawkins-feedback-literacy-ai-essay-writing|Hawkins et al.（2026）]]は、AIで増強されたエッセイ執筆の課題において、フィードバック・リテラシーがエッセイの成績の唯一の有意な正の予測変数であったことを見出し、[[liu-deris-ai-feedback-literacy-uptake|Liu & Deris（2025）]]はAIフィードバック・リテラシー（AIFL）尺度を開発・検証し、それがフィードバックの受け入れを予測することを示しました。
@@ -60,25 +60,25 @@ connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feed
 
 **対抗する性向：報酬への敏感性。** 成績に基づく報酬への敏感性は、[[chatgpt-feedback-credibility-perceived-learning|Pérez-López et al.（2026）]]における信憑性と知覚された学習の結びつきを弱めました（単純傾斜は敏感性が低・平均・高で0.733、0.607、0.483）。これは、学生の成績への道具的な志向を、フィードバック・リテラシー研究がフィードバックを使う涵養可能な性向として位置づける場所に置くものです。
 - **改訂の見返りを担ったのは、行動可能性ではなく理解だった。** それぞれ48人の二つの学級における三つの作文・フィードバック・改訂のサイクルを通じて、改訂の質と最も強く結びついた次元は理解でした（r = 0.501）。行動可能性（r = 0.480）と診断の正確さ（r = 0.445）を上回っています。診断の条件が加えたのは、独立した改訂の前に読む解釈シートでした（[[automated-scoring-learning-diagnosis-mechanism-2026|Yao & Fan（2026）]]）。
-- **[[generative-ai|生成AI]]で可能になったフィードバックへの[[student-engagement|関与]]のためのフレームワーク：** [[zhan-boud-dawson-genai-feedback-engagement|Zhan, Boud, Dawson & Yan（2025）]]（BoudとDawsonは第一級のフィードバック・リテラシーの研究者です）は、生成AIが学生のフィードバックへの関与を*可能にする*と論じ、循環的な自己[[regulation]]フィードバック・モデルを、求める・処理する・実行するという段階に重ね合わせました。
-- **AIフィードバックは[[teacher-role|教員]]の枠づけなしに届く：** [[brunnstrom-ai-interaction-literacy-srl-2026|BrunnströmとPalmqvist（2026）]]は、応答が対話的に、そして教員の即時の枠づけなしに生成されるため、生成AIがフィードバック・リテラシーを*より*要求するものにすると論じています。学生はそれらを解釈し、評価し、関わり、使わなければなりません — 応答が抽象的すぎるとき、粘るとき、そして従来の資料に戻るときを決めることも含めて。八往復の実演を通じて、単純化と使える構造は学習者の介入の後にしか現れず、フィードバックへの関与の求める・処理する・実行するという循環を、学生自身が駆動しなければならないものにしています（[[zhan-boud-dawson-genai-feedback-engagement|Zhan, Boud, Dawson & Yan]]はその循環を生成AIについて描きました。[[self-regulated-learning]]）。
+- **[[generative-ai|生成AI]]で可能になったフィードバックへの[[student-engagement|関与]]のためのフレームワーク：** [[zhan-boud-dawson-genai-feedback-engagement|Zhan, Boud, Dawson & Yan（2025）]]（BoudとDawsonは第一級のフィードバック・リテラシーの研究者です）は、生成AIが学生のフィードバックへの関与を*可能にする*と論じ、循環的な自己[[regulation|教育における AI 規制]]フィードバック・モデルを、求める・処理する・実行するという段階に重ね合わせました。
+- **AIフィードバックは[[teacher-role|教員]]の枠づけなしに届く：** [[brunnstrom-ai-interaction-literacy-srl-2026|BrunnströmとPalmqvist（2026）]]は、応答が対話的に、そして教員の即時の枠づけなしに生成されるため、生成AIがフィードバック・リテラシーを*より*要求するものにすると論じています。学生はそれらを解釈し、評価し、関わり、使わなければなりません — 応答が抽象的すぎるとき、粘るとき、そして従来の資料に戻るときを決めることも含めて。八往復の実演を通じて、単純化と使える構造は学習者の介入の後にしか現れず、フィードバックへの関与の求める・処理する・実行するという循環を、学生自身が駆動しなければならないものにしています（[[zhan-boud-dawson-genai-feedback-engagement|Zhan, Boud, Dawson & Yan]]はその循環を生成AIについて描きました。[[self-regulated-learning|自己調整学習]]）。
 - **AIに支援された作文とEAPにおけるフィードバック・リテラシー：** [[rethinking-ai-writing-feedback-literacy|フィードバック・リテラシーの台本]]と[[feedback-literacy-scripts-eap-writing|第二評定者の機構]]は、作文の改訂中に学生がAIのフィードバックに批判的に関わることを訓練し、改訂を表層的な修正から論証の水準の改善へと移します。
 - **リテラシー形成のための自動フィードバック道具：** [[tubino-adachi-ai-automated-feedback-literacy|Tubino & Adachi（2025）]]は、AIの自動フィードバック道具は、単により多くのフィードバックを提供するためではなく、学生のフィードバック・リテラシーを*育てる*道具として再位置づけられるべきだと論じています。
 - **ピアフィードバックとフィードバック・リテラシー：** [[irwin-muller-efl-peer-feedback-literacy|Irwin & Muller（2025）]]は、生成AIをEFLのピアフィードバックの中に位置づけ、話すクラスにおいてフィードバック・リテラシーを訓練し受け入れを可能にし、[[scaffolding-srl-feedback-genai-human-peers|足場づくりの研究]]は生成AIと人間のピアを、自己調整されたフィードバックを育てる点で比較します。
 - **フィードバックは、持続的で参照可能なデータとして蓄積される。** ChatGPTを[[eportfolio|電子ポートフォリオ]]と組み合わせると、話すことの成績とフィードバック・リテラシーが共に向上しました（後者については部分η² = 0.218）。学生が、教員・ピア・AIからの保存されたフィードバックを、一度限りの訂正ではなく、照合すべきデータとして扱ったためです（[[sutama-chatgpt-eportfolio-speaking-2026|Laksana et al.（2026）]]）。
-- **ラーニングアナリティクスと生成AIの[[visualization|ダッシュボード]]におけるフィードバック・リテラシー：** [[jin-genai-learning-analytics-feedback-literacy|Jin et al.（2025）]]は、学生が生成AIの力で動く[[learning-analytics]]フィードバックを、フィードバック・リテラシーの観点からどう知覚するかを調べます。
+- **ラーニングアナリティクスと生成AIの[[visualization|ダッシュボード]]におけるフィードバック・リテラシー：** [[jin-genai-learning-analytics-feedback-literacy|Jin et al.（2025）]]は、学生が生成AIの力で動く[[learning-analytics|ラーニングアナリティクス]]フィードバックを、フィードバック・リテラシーの観点からどう知覚するかを調べます。
 - **AIリテラシーと[[assessment|評価設計]]の目標としてのフィードバック・リテラシー：** [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond & Nicholls（2025）]]は、学生がChatGPTの産出をルーブリックに照らして批評するという、成果物よりもプロセスを重視する評価を用いて、フィードバック・心理学的・AIのリテラシーを共に育て、[[learner-centered-feedback-ai|学習者中心のAIフィードバック]]と[[care-full-feedback-genai|配慮のこもったフィードバック設計]]は、フィードバックの品質を学習者が関わる能力に結びつけます。
 - **フィードバック・リテラシーは教えられ、AIはその練習材料を供給できる。** ある概念的なガイドは、教員が基準をすべて満たすもの、一部満たすもの、まったく満たさないものという評定済みのスペクトルのAI成果物を生成し、モデル化された批評、導かれたクラス分析、独立した評価へと学生を導くことを提案しています（[[ai-feedback-literacy-assessment-as-learning-2026|Pennington and Hock（2026）]]）。
 
 ## フィードバック・リテラシーがなぜ教育におけるAIにとって重要なのか
 
-AIはフィードバックを二つの方向に変え、どちらもフィードバック・リテラシーの重大さを高めます。第一に、AIはフィードバックの*量と即時性*を劇的に増やし（[[ai-feedback-quality]]、[[feedback|フィードバックのループ]]）、学生は取捨選択し評価しなければならないフィードバックをはるかに多く抱えることになります。第二に、AIが生成するフィードバックは固有のリスク — 不正確さ、[[hallucination-risk|幻覚]]、そして「達したかの錯覚」 — を伴い、それは[[critical-thinking|批判的な評価]]のスキルと、過度の依存と[[llm-fallacy-misattribution|誤った帰属]]への警戒を要求します。したがってフィードバック・リテラシーは[[ai-literacy]]の中核的な構成要素となります。AIにフィードバックを促す方法を知っているだけでなく、そのフィードバックが行動に値するかどうかを判断し、それを課題の達成ではなく本物の学習に変える方法を知ることです。
+AIはフィードバックを二つの方向に変え、どちらもフィードバック・リテラシーの重大さを高めます。第一に、AIはフィードバックの*量と即時性*を劇的に増やし（[[ai-feedback-quality|aIフィードバックの質]]、[[feedback|フィードバックのループ]]）、学生は取捨選択し評価しなければならないフィードバックをはるかに多く抱えることになります。第二に、AIが生成するフィードバックは固有のリスク — 不正確さ、[[hallucination-risk|幻覚]]、そして「達したかの錯覚」 — を伴い、それは[[critical-thinking|批判的な評価]]のスキルと、過度の依存と[[llm-fallacy-misattribution|誤った帰属]]への警戒を要求します。したがってフィードバック・リテラシーは[[ai-literacy|aIリテラシー]]の中核的な構成要素となります。AIにフィードバックを促す方法を知っているだけでなく、そのフィードバックが行動に値するかどうかを判断し、それを課題の達成ではなく本物の学習に変える方法を知ることです。
 
 [[ai-feedback-ecosystem-higher-education-2026|Bearmanと同僚（2026）]]は、その要求のリストにさらなる項目を加えます。彼らのワークショップ研究において、学生は一つのフィードバックの出典ではなく一つのネットワークを管理していました。彼らは教育者のコメントをAIの産出、ルーブリック、コース資料、そしてピアと突き合わせ、人間のフィードバックが遅いときはつなぎの手立てとしてAIと働き続け、もしそれが誤った方向に導いたなら後から改訂しました。著者らは、学生が細かな課題からより広い軌跡までそれらの関係を管理することによって、自らを「人間がループである」状態にできると示唆します。これはそれ自体がフィードバック・リテラシーの能力です。彼らの警告は、学生を検証されていない出典へと追いやるのは、薄いあるいは遅い教育者のコメントだということです。
 
 ## 関連概念とのつながり
 
-フィードバック・リテラシーは、[[ai-feedback-quality]]と[[feedback|フィードバックのループ]]（それが補完する提供側）、[[formative-assessment]]（それが供給する評価の循環）、そして[[self-regulated-learning]]（それが支える[[self-assessment]]と適応）につながります。AIが生成したフィードバックに適用される場合には[[ai-literacy]]の一部分であり、協働的な文脈では[[peer-assessment]]と交差し、[[writing-education]]にとってとりわけ帰結を持つものです。また[[metacognition]]と[[trust-calibration]] — フィードバックが信頼できるかどうかを判断する能力 — にもつながります。
+フィードバック・リテラシーは、[[ai-feedback-quality|aIフィードバックの質]]と[[feedback|フィードバックのループ]]（それが補完する提供側）、[[formative-assessment|形成的評価]]（それが供給する評価の循環）、そして[[self-regulated-learning|自己調整学習]]（それが支える[[self-assessment|自己評価]]と適応）につながります。AIが生成したフィードバックに適用される場合には[[ai-literacy|aIリテラシー]]の一部分であり、協働的な文脈では[[peer-assessment|相互評価]]と交差し、[[writing-education|執筆教育（Writing）]]にとってとりわけ帰結を持つものです。また[[metacognition|メタ認知]]と[[trust-calibration|信頼の較正（Trust calibration）]] — フィードバックが信頼できるかどうかを判断する能力 — にもつながります。
 
 フィードバックに行動することは、成果物を改善することと同じではありません。22人の数学の教員養成課程の学生において、AIとピアのフィードバックの選択的な受け入れが常態でした（44エピソード中32件）が、設計した課題の品質を改善したのはわずか5人でした — これは受け入れではなく[[evaluative-judgment|評価的判断]]に起因する翻訳の隔たりです（[[ai-peer-feedback-stem-teacher-education-2026|Oh（2026）]]）。
 

@@ -48,14 +48,14 @@ connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivem
 ## 지식베이스에서 사용성 연구가 나타나는 방식
 
 - **AI 학습 도구 평가.** [[rhaimi-productivemath-2025|ProductiveMath]], [[supplynet-visual-exploratory-learning|SupplyNet]], [[anvil-ai-educational-animations|교육 애니메이션]]이 사용성과 UX를 위해 평가됩니다.
-- **인간–로봇 및 [[conversational-ai|대화형 AI]] 상호작용.** [[icub-humanoid-storytelling-llm-hri-2025|휴머노이드 이야기 연구]]는 [[llm]] 기반 상호작용에 대한 명시적인 사용성 연구입니다. [[conversational-ai-agents-umbrella-review-2026|대화형 AI 에이전트에 관한 엄브렐라 검토]]는 사용성과 상호작용의 질을 반복적으로 나타나는 주제로 지목합니다.
-- **설계와 개선.** 사용성 결과는 반복적 설계에 투입되어([[design-thinking]]과 [[learning-design]] 참고) 효과성 시험 이전에 또는 그것과 나란히 도구를 개선합니다.
+- **인간–로봇 및 [[conversational-ai|대화형 AI]] 상호작용.** [[icub-humanoid-storytelling-llm-hri-2025|휴머노이드 이야기 연구]]는 [[llm|대규모 언어 모델]] 기반 상호작용에 대한 명시적인 사용성 연구입니다. [[conversational-ai-agents-umbrella-review-2026|대화형 AI 에이전트에 관한 엄브렐라 검토]]는 사용성과 상호작용의 질을 반복적으로 나타나는 주제로 지목합니다.
+- **설계와 개선.** 사용성 결과는 반복적 설계에 투입되어([[design-thinking|디자인 씽킹]]과 [[learning-design|학습 설계]] 참고) 효과성 시험 이전에 또는 그것과 나란히 도구를 개선합니다.
 - **맥락을 아우르는 하나의 기기, 그리고 그것을 제한하는 상한.** [[mendonca-llm-feedback-perceived-usefulness-programming-2026|Mendonça et al. (2026)]]는 영역, 과업, 기기를 고정한 채 교육 수준만을 달리하여, 144명의 학생이 893개의 피드백 답변과 237개의 보고서에 남긴 평정이 학문을 넘어 맥락을 비교할 수 있게 했으며, 수준 간에 차이를 보인 것은 지각된 정확성뿐이었습니다. 이 연구는 또한 이런 종류의 사용자 평가의 한계를 지목합니다. 학생들의 72.2%에서 86.4%가 5점 중 최소 4점을 평균으로 남겼고, 저자들은 자신들의 비유의미한 차이가 사전에 여유폭이 설정되지 않았기 때문에 동등성을 확립하지 못한다고 밝힙니다.
 - **결과의 일부로서 보고된 평가자 설계.** [[bespoke-industry-personalized-lecture-videos-2026|Puech et al. (2026)]]는 25명의 영역 일치 전문가가 "표준 [[online-teaching-and-learning|MOOC]] 강의의 질"에 닻을 둔 루브릭에 대해 92개의 재생성 강의를 판단하게 하며, 각 영상을 단 한 명의 검토자(k = 1)에게 배정하여 반복 평정을 모으는 대신 패널을 말뭉치의 더 많은 부분에 퍼뜨렸습니다. 그 절충점은 숨겨지지 않고 모델링됩니다. 무작위 절편 모형은 잔차 분산의 약 35%를 검토자에게 귀속시키며(ICC = 0.35), 구간은 검토자 기준으로 묶입니다. 그것이 전문가 패널이 "87%가 기준 이상"을 정직한 범위와 함께 보고할 수 있는 방식입니다.
 
 ## 다른 연구 계열과의 관계
 
-사용성 연구는 [[qualitative-research|질적 연구]](면접, 관찰, 생각 말하기)와 자료 수집 방법을 공유하지만 *목적*에서 다릅니다. 질적 연구는 의미와 경험을 해석하여 이해와 이론을 구축하는 반면, 사용성 연구는 인공물을 사용성/UX 기준에 대해 평가합니다. 그것은 또한 [[ai-ed-evaluation]](시스템이 작동하는지를 평가하는 것)와 [[educational-measurement|측정]](사용성 구인을 정량화하는 것)과 중첩됩니다. 지식베이스는 사용성을 뚜렷하면서도 연결된 방법론적 흐름으로 다룹니다 — [[human-ai-collaboration]], [[student-experience]], 그리고 효과적인 AI 학습 도구의 설계와 관련됩니다. 더 넓은 방법론 지형에서 그것이 어떻게 자리하는지는 [[research-methods-aied]]를 참고하십시오.
+사용성 연구는 [[qualitative-research|질적 연구]](면접, 관찰, 생각 말하기)와 자료 수집 방법을 공유하지만 *목적*에서 다릅니다. 질적 연구는 의미와 경험을 해석하여 이해와 이론을 구축하는 반면, 사용성 연구는 인공물을 사용성/UX 기준에 대해 평가합니다. 그것은 또한 [[ai-ed-evaluation|교육 분야 AI 개입 평가]](시스템이 작동하는지를 평가하는 것)와 [[educational-measurement|측정]](사용성 구인을 정량화하는 것)과 중첩됩니다. 지식베이스는 사용성을 뚜렷하면서도 연결된 방법론적 흐름으로 다룹니다 — [[human-ai-collaboration|인간-AI 협업]], [[student-experience|학생 경험]], 그리고 효과적인 AI 학습 도구의 설계와 관련됩니다. 더 넓은 방법론 지형에서 그것이 어떻게 자리하는지는 [[research-methods-aied|AIED 연구 방법]]를 참고하십시오.
 
 ## 강점과 한계
 

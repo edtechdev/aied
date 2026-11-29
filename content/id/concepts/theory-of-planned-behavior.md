@@ -51,7 +51,7 @@ Urutannya tidak tetap. Sebuah survei atas 560 mahasiswa universitas Indonesia ya
 
 ## Ketika niat dan perilaku berpisah
 
-Sumbangan teori ini yang paling berguna bagi praktisi adalah kesenjangan niat–perilaku yang ia buat terlihat. [[zhang-ai-learning-tools-tpb-high-school-2026|Siswa-siswa Zhang]] yang cemas tetap berencana menggunakan AI, tetapi melaporkan lebih sedikit [[help-seeking]], lebih sedikit pemeriksaan jawaban dan lebih sedikit penggunaan aktual. [[anxiety-and-stress|Kecemasan]] membiarkan niatnya utuh dan menyusutkan perilakunya, yang merupakan kebalikan dari apa yang diprediksi kisah "siswa enggan".
+Sumbangan teori ini yang paling berguna bagi praktisi adalah kesenjangan niat–perilaku yang ia buat terlihat. [[zhang-ai-learning-tools-tpb-high-school-2026|Siswa-siswa Zhang]] yang cemas tetap berencana menggunakan AI, tetapi melaporkan lebih sedikit [[help-seeking|pencarian bantuan]], lebih sedikit pemeriksaan jawaban dan lebih sedikit penggunaan aktual. [[anxiety-and-stress|Kecemasan]] membiarkan niatnya utuh dan menyusutkan perilakunya, yang merupakan kebalikan dari apa yang diprediksi kisah "siswa enggan".
 
 Pemisahan yang sama muncul dalam penelitian pengungkapan, di mana perilakunya yang penting secara politis. [[gonsalves-student-non-compliance-ai-declarations-2025|Gonsalves dan kolega]] menemukan sebagian besar siswa gagal mendeklarasikan penggunaan AI pada lembar sampul wajib, dan membingkai kelalaian itu sebagai strategis. [[liu-genai-truthful-declaration-tpb-deterrence-2026|Uji deterensi Liu]] mempertajam poinnya: hukuman yang diharapkan lebih berat atas penyembunyian berjalan seiring sikap yang kurang menguntungkan dan keyakinan yang lebih rendah dalam mendeklarasikan, kebalikan dari apa yang diharapkan model deterensi.
 

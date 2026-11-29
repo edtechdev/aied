@@ -44,7 +44,7 @@ connected_articles: [ecnuclaw-k12-personalized-companion, epistemic-emotions-col
 - **대화 텍스트** — 좌절, 혼란, 자신감에 대한 의미론적 단서
 - **표정** — 감정 상태의 실시간 영상 포착
 
-두 양태에서 얻은 감정을 집계한 뒤 [[llm]] 튜터에 [[prompt-engineering|프롬프트를 주기]] 전에 관련 교수학적 전략에 매핑하여, 감정을 인식하는 응답을 생성합니다.
+두 양태에서 얻은 감정을 집계한 뒤 [[llm|대규모 언어 모델]] 튜터에 [[prompt-engineering|프롬프트를 주기]] 전에 관련 교수학적 전략에 매핑하여, 감정을 인식하는 응답을 생성합니다.
 
 **결과:**
 - 비감성 기준선 대비 **승률 23포인트** 향상
@@ -66,7 +66,7 @@ Favero 등(2025)은 AI 튜터에 대한 감정적 [[student-engagement|참여(en
 | 감성 보정(calibration)이 학습 속도를 개인화한다 | 깊은 [[personalized-learning|개인화]]가 비적응적 상황으로의 **전이를 감소**시킬 수 있다 |
 | 얼굴 모니터링이 주의 집중을 신호로 보여 준다 | 지속적인 영상 포착이 **프라이버시 우려**를 제기한다 |
 
-저자들은 이러한 감정적 위험이 AI 사용이 제약받지 않을 때 **[[self-efficacy]], [[agency]], [[well-being]]의 침식**이라는 더 넓은 양상의 일부라고 주장합니다.
+저자들은 이러한 감정적 위험이 AI 사용이 제약받지 않을 때 **[[self-efficacy|자기효능감]], [[agency|학습자 주체성]], [[well-being|웰빙]]의 침식**이라는 더 넓은 양상의 일부라고 주장합니다.
 
 **위험은 튜터를 한 번도 열지 않는 사람들에게도 미칩니다.** [[shastry-gray-empathy-offloading-2026|Shastry와 Gray (2026)]]는 시스템이 감정적 지지를 제공할 수 있다고 믿을수록 스스로 그 지지를 제공하려는 의지가 줄어든다는 것을 발견했고, 두 번째 실험에서 그 믿음은 인과적이었습니다. 공감적 AI에 관한 평범한 뉴스 보도를 읽는 것만으로도 전적으로 지각된 역량을 통해 전가(offloading)가 늘었습니다. 네 번째 연구는 개인 수준의 틀이 놓치는 사회적 비용을 더합니다. 한 학생이 지지를 받으러 [[conversational-ai|챗봇]]에 갔다는 말을 들은 참가자들은 그 학생이 친구에게 갔다면보다 덜 전가하겠다고 답했습니다. 그리고 그 학생에 대해 더 적은 공감 단어와 더 많은 무관심 단어를 썼으며, 그를 더 낯설고 더 절박한 사람으로 평가했습니다. 따라서 [[social-emotional-learning|사회정서적]] 지지는 그것을 쓰는 사람이 아무런 변화도 보고하지 않더라도 튜터 주변에서 얇아질 수 있습니다.
 
@@ -74,15 +74,15 @@ Favero 등(2025)은 AI 튜터에 대한 감정적 [[student-engagement|참여(en
 
 1. **감성 데이터는 학습자의 자율성을 대체하지 않고 뒷받침해야 한다** — 튜터는 전략을 조정하지만, 학생은 공개 범위에 대한 통제권을 유지합니다.
 2. **감정 감지에 대한 투명성** — 학생은 자신의 감정이 언제, 어떻게 추론되는지 알아야 합니다.
-3. **여러 신호 중 하나로서의 감정** — 인지 상태(예: [[huang-interpretable-knowledge-tracing-2026]]) 및 행동적 참여와 결합합니다.
-4. **[[multimodal]] 센서에 대한 프라이버시 기본(privacy-by-default)** — 얼굴/영상 데이터는 텍스트 기반 추론보다 더 강한 보호가 필요합니다.
+3. **여러 신호 중 하나로서의 감정** — 인지 상태(예: [[huang-interpretable-knowledge-tracing-2026|Huang (2026)]]) 및 행동적 참여와 결합합니다.
+4. **[[multimodal|멀티모달 AI]] 센서에 대한 프라이버시 기본(privacy-by-default)** — 얼굴/영상 데이터는 텍스트 기반 추론보다 더 강한 보호가 필요합니다.
 5. **시점(point estimates)이 아닌 궤적(trajectories)에 따라 개입할 것** — 순서화된 감정(affect)은 단기 지속성과 방향적 전이를 보이며, 탐침(probe)으로 포착된 보고(호기심과 혼란 주변의 자기 고리(self-loops))는 자기 포착된 보고(좌절, 놀람, 갈등)와 다른 측정입니다. 따라서 개입은 요약 빈도가 아니라 그 **순서**에 기반해야 합니다([[epistemic-emotions-collaborative-problem-solving|Anindho et al. (2026)]]).
 
 대화에서 감정 추론의 한계: [[ecnuclaw-k12-personalized-companion|Zhou, Li and Zhang (2026)]]는 매 턴마다 감정 차원을 포함한 5차원 학습자 프로필을 갱신하지만, 신호 추출에는 키워드 사전을 사용합니다. 그래서 미리 정의된 키워드 없이 좌절을 표현하는 학생은 프로필에 반영되지 않으며, 프로필 정확도도 전문가 판단과의 비교 검증을 거치지 않았습니다.
 
 ## 더 넓은 안전성과의 관계
 
-감성 튜터링은 [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]]의 [[motivation|동기(motivational)]]-감성적 위해 차원과 교차합니다. "지나치게 지지적인" 감성 튜터는 생산적 몰입과 [[self-regulated-learning|자기조절]]을 이끄는 좌절감을 억제할 수 있습니다. [[llm-fallacy-misattribution]]도 참조하세요 — 학생들은 감정적 지지를 진정한 관계로 귀속시켜 의존을 강화할 수 있습니다.
+감성 튜터링은 [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]]의 [[motivation|동기(motivational)]]-감성적 위해 차원과 교차합니다. "지나치게 지지적인" 감성 튜터는 생산적 몰입과 [[self-regulated-learning|자기조절]]을 이끄는 좌절감을 억제할 수 있습니다. [[llm-fallacy-misattribution|Kim (2026)]]도 참조하세요 — 학생들은 감정적 지지를 진정한 관계로 귀속시켜 의존을 강화할 수 있습니다.
 
 ## 감성 튜터링의 실천 적용
 

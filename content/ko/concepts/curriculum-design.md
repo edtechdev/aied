@@ -44,11 +44,11 @@ connected_articles: [ai-assisted-se-curriculum-syllabus-analysis-2026, ai-modeli
 
 ## 들어가며
 
-교육과정 설계는 과정 수준에서 '어떻게'를 다루는 [[learning-design]]과 짝을 이루며, 프로그램 수준에서 교육의 *무엇*을 다룹니다. 이 지식베이스의 글들은 AI가 여러 학문(소프트웨어 공학부터 건축, 녹색 교육에 이르기까지)의 교육과정을 어떻게 재편하는지, 그리고 교육자들이 학문적 기초를 희생하지 않으면서 AI 리터러시를 내장한 교육과정을 어떻게 설계하는지를 탐구합니다.
+교육과정 설계는 과정 수준에서 '어떻게'를 다루는 [[learning-design|학습 설계]]과 짝을 이루며, 프로그램 수준에서 교육의 *무엇*을 다룹니다. 이 지식베이스의 글들은 AI가 여러 학문(소프트웨어 공학부터 건축, 녹색 교육에 이르기까지)의 교육과정을 어떻게 재편하는지, 그리고 교육자들이 학문적 기초를 희생하지 않으면서 AI 리터러시를 내장한 교육과정을 어떻게 설계하는지를 탐구합니다.
 
 ## 주요 연구 주제
 
-**AI 시대를 위한 교육과정 재설계**가 핵심 과제입니다. **[[reshaping-cs-education-genai|Lee et al.]]**는 학부 [[cs-education|컴퓨터 과학 교육]]의 재편에 관한 국제 워크숍의 결과를 종합하며, 생성 AI가 구현 수준의 프로그래밍을 자동화함에 따라 교육과정이 시스템 설계, 추상화, 비판적 평가 쪽으로 옮겨가고 저수준 구현 세부사항은 덜 강조되어야 한다고 주장합니다. **[[ase-26-agentic-software-engineering-curriculum|Gorsky]]**는 에이전트형 소프트웨어 공학(Agentic Software Engineering)을, [[agentic-ai|AI 에이전트]]를 관리하는 데 필요한 "의도의 진화"와 실무자의 규율에 초점을 둔 21개 모듈 교육과정으로 독자적인 학문으로 체계화했습니다. 둘 다 [[ai-literacy]]와 [[scaffolding]]과 연결됩니다.
+**AI 시대를 위한 교육과정 재설계**가 핵심 과제입니다. **[[reshaping-cs-education-genai|Lee et al.]]**는 학부 [[cs-education|컴퓨터 과학 교육]]의 재편에 관한 국제 워크숍의 결과를 종합하며, 생성 AI가 구현 수준의 프로그래밍을 자동화함에 따라 교육과정이 시스템 설계, 추상화, 비판적 평가 쪽으로 옮겨가고 저수준 구현 세부사항은 덜 강조되어야 한다고 주장합니다. **[[ase-26-agentic-software-engineering-curriculum|Gorsky]]**는 에이전트형 소프트웨어 공학(Agentic Software Engineering)을, [[agentic-ai|AI 에이전트]]를 관리하는 데 필요한 "의도의 진화"와 실무자의 규율에 초점을 둔 21개 모듈 교육과정으로 독자적인 학문으로 체계화했습니다. 둘 다 [[ai-literacy|AI 리터러시]]와 [[scaffolding|스캐폴딩]]과 연결됩니다.
 
 변화를 가산적이지 않은 체계적 변화로 검토하며, [[rewriting-curriculum-genai-pedagogy-2026|Sabani et al. (2026)]]는 [[meta-analysis-systematic-review|범위 검토]], 209개 기록의 서지학적 매핑, 36개 논문, 10명의 학술 리더 인터뷰를 삼각검증하여 다섯 가지 전환을 도출합니다. 지식 전달이 역량 개발에 자리를 내주는 것과, 국지적 실험이 기관 거버넌스로 옮겨가는 것이 그중 하나입니다.
 
@@ -62,7 +62,7 @@ connected_articles: [ai-assisted-se-curriculum-syllabus-analysis-2026, ai-modeli
 
 **윤리 내용에는 인식만이 아니라 대처 프레임워크가 필요합니다.** AI 교육과정이 없는 학부생 584명에서, 역량은 윤리 인식을 높였고(β = 0.644), 그것은 불안을 높였습니다(β = 0.439). 문제가 어떻게 규제되는지 가르치지 않은 채 문제만 지목하면, 인식이 스트레스 요인이 됩니다([[mu-ai-competence-ethical-awareness-anxiety-2026|Mu 외(2026)]]).
 
-**AI 리터러시 통합**은 여러 학문에 걸쳐 AI 역량을 내장합니다. **[[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|SAIL]]**은 모든 연령과 교육 단계에 적용 가능한 단계적 AI 리터러시 프레임워크를 제공하며 2·3차 [[digital-divide|디지털 격차]]를 다룹니다. **[[tracing-genai-literacy-interaction-patterns]]**는 AI 리터러시가 상호작용 양식을 통해 어떻게 발달하는지를 검토합니다. **[[hingle-collaborative-ai-literacy-2025]]**는 AI 리터러시 교육과정 개발의 협력적 접근을 탐구하며 [[collaborative-learning]]과 연결됩니다.
+**AI 리터러시 통합**은 여러 학문에 걸쳐 AI 역량을 내장합니다. **[[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|SAIL]]**은 모든 연령과 교육 단계에 적용 가능한 단계적 AI 리터러시 프레임워크를 제공하며 2·3차 [[digital-divide|디지털 격차]]를 다룹니다. **[[tracing-genai-literacy-interaction-patterns|Chen and Jia (2026)]]**는 AI 리터러시가 상호작용 양식을 통해 어떻게 발달하는지를 검토합니다. **[[hingle-collaborative-ai-literacy-2025|Hingle and Johri (2025)]]**는 AI 리터러시 교육과정 개발의 협력적 접근을 탐구하며 [[collaborative-learning|협력 학습]]과 연결됩니다.
 
 LearnAI는 내장형이 어떤 모습인지를 보여 줍니다. 5개 학문의 기존 강좌 18개 안에 짧은 발표로 이루어진 폭넓은 노출 층위(학생 293명)를 두고, 훈련된 학부생 또래 튜터가 진행하는 자발적 참여 1:1 공동 창작 세션을 짝지어, 다양한 수준의 학습자가 자신의 수준에서 AI 과제를 만나도록 합니다([[learnai-just-in-time-ai-cocreation-university-2026|Qu et al. (2026)]]).
 
@@ -72,21 +72,21 @@ LearnAI는 내장형이 어떤 모습인지를 보여 줍니다. 5개 학문의 
 
 [[student-experience|학생의 목소리]]는 또 하나의 설계 투입물입니다. 경영학 4학년 학생 166명 중 84%가 과목에서 생성 AI를 가르치길 원했고 85%가 취업을 위해 필수적이라고 보았으나, 단 7%만이 대학에서 이에 관해 배웠다고 답했습니다([[rook-plumb-genai-curricula-student-insights-2026|Rook & Plumb (2026)]]).
 
-대학 입학 전 [[ai-education|AI 교육]]에 대한 42개 연구의 검토는 교육과정이 AI4K12와 AI의 다섯 가지 큰 아이디어 같은 프레임워크에 기반한 역량 중심 모델로 옮겨가고 있음을 발견하며, [[ai-literacy]]는 학제를 가로지르는 역량으로 다뤄지지만 이를 평가할 표준화된 도구는 여전히 부재합니다([[caruana-pre-university-ai-education-slr-2026|Caruana et al. (2026)]]).
+대학 입학 전 [[ai-education|AI 교육]]에 대한 42개 연구의 검토는 교육과정이 AI4K12와 AI의 다섯 가지 큰 아이디어 같은 프레임워크에 기반한 역량 중심 모델로 옮겨가고 있음을 발견하며, [[ai-literacy|AI 리터러시]]는 학제를 가로지르는 역량으로 다뤄지지만 이를 평가할 표준화된 도구는 여전히 부재합니다([[caruana-pre-university-ai-education-slr-2026|Caruana et al. (2026)]]).
 
 교수자와 고용주는 26가지 AI 기술 중 단 하나 — AI로 보조된 업무에 대해 현실적인 기대를 설정하는 것 — 의 중요성에만 동의했으며, 26가지 중 3가지만이 절반 이상의 교수자에 의해 가르쳐졌습니다. 이 보고서의 증거는 고등 교육과 고용주 사이의 AI 기술 격차를 보여 줍니다([[ithaka-sr-ai-skills-college-graduates-2026|Fried (2026)]]).
 
 K-12 [[machine-learning|머신러닝]] 활동 설계는 표면에 머물러 있습니다. ICE-T 프레임워크를 뒷받침하는 검토에서 보이지 않는 사용, 버튼 상호작용, 모델 배포가 부호화된 지도 학습 활동의 거의 60%를 차지했고, 개방적 창작은 단 두 번만 나타났으며, 기술적·사회적 관점이 함께 나타난 활동은 약 3%에 불과했습니다([[icet-ml-education-trust-2026|Haritz et al., 2026]]).
 
-**[[discipline-specific-aied|전공 분야별]] 교육과정 혁신**은 교육과정 설계를 특정 분야에 적용합니다. **[[genai-architecture-education]]**는 생성 AI가 건축 설계 [[pedagogy]]를 어떻게 재편하는지를 탐구합니다. **[[talebzadeh-ai-green-education-2026]]**는 녹색 교육 교육과정에서의 AI 통합을 검토합니다. **[[connected-ai-lesson-planning-vietnam]]**과 **[[llm-cultural-relevance-k12]]**는 [[culturally-relevant-pedagogy|문화적으로 반응적인 교육과정 설계]]를 다룹니다.
+**[[discipline-specific-aied|전공 분야별]] 교육과정 혁신**은 교육과정 설계를 특정 분야에 적용합니다. **[[genai-architecture-education|Kapsalis (2026)]]**는 생성 AI가 건축 설계 [[pedagogy|교수법과 교수 전략]]를 어떻게 재편하는지를 탐구합니다. **[[talebzadeh-ai-green-education-2026|Talebzadeh (2026)]]**는 녹색 교육 교육과정에서의 AI 통합을 검토합니다. **[[connected-ai-lesson-planning-vietnam|Viet et al. (2026)]]**과 **[[llm-cultural-relevance-k12|Wang (2025)]]**는 [[culturally-relevant-pedagogy|문화적으로 반응적인 교육과정 설계]]를 다룹니다.
 
 **AI를 학문 옆이 아니라 안에 내장하라.** 세 층위(입문, 적용, 심화) AI 교육과정이 기계공학 학생의 추가 부담을 피하고자 컴퓨터 과학 선택과목을 추가하는 대신 39.1시간 과정 전반에 걸쳐 기존 열공학 주제에 머신러닝을 접목시켰고, 강의계획서와 데이터, 코드를 공개했습니다([[mechanical-engineering-ai-curriculum-2026|Li et al. (2026)]]).
 
 저널리즘 사례는 가치 우선 변형을 보여 줍니다. 가치–과정–역량의 삼중 비계는 학생을 인간 단독 보도에서 AI 통합 업무로 이동시켰으나, 9명 중 8명(89%)이 윤리적 결정에 자신감을 보인 반면 저자와 편향에 관한 설문 문항은 피상적 이해만을 시사했습니다([[ying-genai-journalism-assessment-2026|Ngu and Weller (2026)]]).
 
-**[[governance|기관]] 차원의 프레임워크**는 교육과정 변경을 조직 규모에서 다룹니다. **[[finkelstein-principled-ai-education-2025]]**와 **[[finkelstein-principled-ai-education-2025]]**는 여러 교육 프로그램에 AI를 통합하기 위한 원칙을 제공합니다. **[[ai-adoption-training-public-sector]]**는 공공 부문 교육에서 AI 교육과정 도입의 장애를 검토합니다.
+**[[governance|기관]] 차원의 프레임워크**는 교육과정 변경을 조직 규모에서 다룹니다. **[[finkelstein-principled-ai-education-2025|Finkelstein (2025)]]**와 **[[finkelstein-principled-ai-education-2025|Finkelstein (2025)]]**는 여러 교육 프로그램에 AI를 통합하기 위한 원칙을 제공합니다. **[[ai-adoption-training-public-sector|Gomes (2026)]]**는 공공 부문 교육에서 AI 교육과정 도입의 장애를 검토합니다.
 
-**프로그램 전반에 AI를 배열하기.** [[refrain-amplify-genai-curriculum-2026|Torres-Sahli et al.]]는 "물렀다가 증폭하라(refrain, then amplify)" 프레임워크를 제안하며 생성 AI를 프로그램 수준에서 배열합니다. 어떤 역량이 형성되는 동안에는 생성 도구를 보류하고, 학생이 그것을 지휘하고 그 산출을 판단할 수 있게 된 뒤에야 그 역량을 증폭하기 위해 되돌려 줍니다. 형성-대-대리의 기준(어떤 작업 구간이 역량을 쌓는지, 아니면 도구를 통해 그냥 통과시키는지)에 따라 작동하며, 이 프레임워크는 교육과정 설계를 [[cognitive-offloading]], [[self-regulated-learning]], [[academic-integrity]]와 연결하고, 각 물림-증폭 전환점에 위조하기 어려운 검증 지점을 둡니다.
+**프로그램 전반에 AI를 배열하기.** [[refrain-amplify-genai-curriculum-2026|Torres-Sahli et al.]]는 "물렀다가 증폭하라(refrain, then amplify)" 프레임워크를 제안하며 생성 AI를 프로그램 수준에서 배열합니다. 어떤 역량이 형성되는 동안에는 생성 도구를 보류하고, 학생이 그것을 지휘하고 그 산출을 판단할 수 있게 된 뒤에야 그 역량을 증폭하기 위해 되돌려 줍니다. 형성-대-대리의 기준(어떤 작업 구간이 역량을 쌓는지, 아니면 도구를 통해 그냥 통과시키는지)에 따라 작동하며, 이 프레임워크는 교육과정 설계를 [[cognitive-offloading|인지 부하 외주화]], [[self-regulated-learning|자기조절 학습]], [[academic-integrity|학문적 진실성]]와 연결하고, 각 물림-증폭 전환점에 위조하기 어려운 검증 지점을 둡니다.
 
 가장 높은 단계로 가는 지렛대는 더 많은 수업이 아닙니다. 후원된 캡스톤 프로젝트 89개에서, [[career-development-and-readiness|Workforce Readiness]] Level 6에서 7로의 상승은 산업에 내장된 경험(인턴십과 Manufacturing Extension Partnership 프로젝트)에 의해 관문 지어졌으므로, 학위에는 또 하나의 기술 선택과목이 아니라 일과 통합된 학습이 필요합니다([[workforce-readiness-smart-manufacturing-wrl-2026|Smith et al. (2026)]]).
 
@@ -100,9 +100,9 @@ K-12 [[machine-learning|머신러닝]] 활동 설계는 표면에 머물러 있�
 
 **비판적 검토 아래 놓인 구성적 정렬 조언.** 위의 출처들이 실천에서의 정렬을 보고하는 곳에서, [[mcinnes-salvaging-constructive-alignment-genai-2026|McInnes et al. (2026)]]는 지침 자체를 하나의 담론으로 읽습니다. 2022년 11월부터 2025년 4월까지 발표된 회색 문헌 14편 — 대부분 기관 페이지와 중앙에 자리한 [[educational-development|학습·교수 부서]]의 장들 — 에 대한 [[qualitative-research|비판적 담론 분석]]은 구성적 정렬이 효율성 문제로 제시되는 것을 발견했습니다. 생성 AI는 [[rubrics|루브릭]]을 작성하는 "효과적이고 효율한 방법", 과정을 "간소화하는" 것으로 의인화되어 "교육 전문가이자 조수", "스파링 파트너", "교수 설계에서의 지능형 조수"로 묘사되는 한편, 교직원은 "교과 내용 전문성"만 제공하고 도구가 "학습 목표 개발, 강좌 내용 구성 ... 및 강좌 구성요소 정렬의 중노동"을 떠맡았습니다. 복사·붙여넣기 프롬프트 요령과 번호가 매겨진 템플릿은 구성적 정렬을 표준화 가능한 산물로 규정하며 세 가지 실패 양식을 낳았습니다. 수행성(정렬된 것처럼만 보이는 정렬), 상황적·비판적 맥락의 지움, 그리고 정렬과 구성적 차원을 혼동하는 피상적 구성적 정렬입니다. 이들의 처방은 교육과정 설계 작업 흐름을 재배열합니다 — 교육자는 구성적 정렬의 어떤 부분도 위임하기 전에 그것을 지휘하고, 평가하고, 거부할 만큼 잘 이해해야 하며 — 도구는 지역 정책, 루브릭, 졸업 역량에 기반한 기관 [[rag|검색 증강]] 에이전트로 한정하고, [[educational-development|개발자]] 관계를 대체하지 않고 확장하는 "경계적 튜터" 역할을 둡니다.
 
-**교육과정에 정렬된 모델링 과제 생성.** AI 기반 플랫폼은 설계 원칙과 [[rag|검색 증강]] 생성에 기반한 교육과정 정렬 문제와 교수법적 권고를 생성함으로써, 양질의 [[math-education|수학적 모델링]] 과제 설계에 필요한 교사의 시간과 자원 부족을 해결할 수 있습니다. 이 접근은 중등 학교 수학의 정비례 사례로 제시되었습니다([[ai-modeling-problem-generation-platform-2026]]). 강의 읽을거리 자체도 이제 생성 대상입니다. Sidorkin (2026)은 대학원 교육 리더십 강좌에서 상업 교과서를 매주 AI 생성 읽을거리로 대체했고, 학생들은 유용하다고 평가했으며 75%가 비교 가능한 다른 강좌보다 더 많이 배웠다고 동의했으나, 4,487쪽의 기록에서 APA 형식의 인용이 실린 쪽은 약 0.80%에 불과했고, 확인 가능한 출처 없이 단정적인 정책 주장을 캠퍼스나 시스템 이름과 짝지은 쪽은 약 1.03%였습니다. 교육과정 자료에 대한 교훈은 생성된 읽을거리를 교수 검토 아래의 초안 생산물로 다루고, 프롬프트 설계와 검증의 교수 노동을 예산에 반영하며, 출처 품질을 학생이 맥락에서 추론하도록 두지 않고 검증된 출처를 조수에게 큐레이팅하는 것입니다.
+**교육과정에 정렬된 모델링 과제 생성.** AI 기반 플랫폼은 설계 원칙과 [[rag|검색 증강]] 생성에 기반한 교육과정 정렬 문제와 교수법적 권고를 생성함으로써, 양질의 [[math-education|수학적 모델링]] 과제 설계에 필요한 교사의 시간과 자원 부족을 해결할 수 있습니다. 이 접근은 중등 학교 수학의 정비례 사례로 제시되었습니다([[ai-modeling-problem-generation-platform-2026|Lo, 2026]]). 강의 읽을거리 자체도 이제 생성 대상입니다. Sidorkin (2026)은 대학원 교육 리더십 강좌에서 상업 교과서를 매주 AI 생성 읽을거리로 대체했고, 학생들은 유용하다고 평가했으며 75%가 비교 가능한 다른 강좌보다 더 많이 배웠다고 동의했으나, 4,487쪽의 기록에서 APA 형식의 인용이 실린 쪽은 약 0.80%에 불과했고, 확인 가능한 출처 없이 단정적인 정책 주장을 캠퍼스나 시스템 이름과 짝지은 쪽은 약 1.03%였습니다. 교육과정 자료에 대한 교훈은 생성된 읽을거리를 교수 검토 아래의 초안 생산물로 다루고, 프롬프트 설계와 검증의 교수 노동을 예산에 반영하며, 출처 품질을 학생이 맥락에서 추론하도록 두지 않고 검증된 출처를 조수에게 큐레이팅하는 것입니다.
 
-**교육과정에서 교실로의 층위에서 AI 지원 수업 계획.** 교육과정이 가르쳐지는 수업이 되는 지점에서, [[luo-tahir-chatgpt-steam-lesson-planning-2026|Luo and Tahir (2025)]]는 아동 [[stem-education|STEAM]] [[arts-and-media-education|예술 교육]]에서 교사 생성 계획과 ChatGPT 보조 계획을 실험적으로 비교하여, AI 보조 계획이 여섯 명의 전문 교수에 의해 유의하게 높게 평가받음을(중앙값 20.5 대 17.6, p = .002, 큰 효과) 발견했습니다. 그 성과는 교사가 어떻게 위임하느냐에 달려 있습니다. 권장 방법은 전체 계획을 위임하는 대신 스스로 개요를 잡은 수업의 내용 공백을 채우는 것(교수 설계 [[agency|자율성]]을 보존)이며, 이들은 재현 가능하고 품질 관리된 생성을 위한 역할–지시–최종 목표 프롬프트 템플릿을 제시합니다. 이는 AI 수업 계획이 교사의 교육과정 결정을 대체하지 않고 그 안에 내장될 때 가장 강력하다는 증거입니다. 과학교육에서 전문가 검증은 플랫폼 설계에 대해 평행한 결론에 이릅니다. [[karaismailoglu-ai-lesson-plans-science-experts-2026|Karaismailoglu, Surmeli and Yildirim (2026)]]은 11명의 [[science-education]] 전문가에게 터키 개정 교육과정과 공학 [[design-based-research|설계 기반]] 학습 모델에 정렬된 6학년 계획에 대해 ChatGPT-4와 교육 특화 도구(Teacher's Buddy)를 평가하게 했습니다. 교육 특화 플랫폼은 피드백 집약적 단계와 교육과정 정렬을 포함한 여덟 가지 품질 기준 전반에서 더 높은 점수를 받았는데, 이는 교수법적 구조를 AI에 내장하는 것이 더 잘 정렬된 산출물을 낳는다는 증거입니다. 그러나 일부 전문가는 사회정서적 강조가 더 강한 범용 계획을 여전히 선호했고, 11명 중 7명은 계획을 직접 사용 가능하다기보다 "수정하여 적용 가능하다"고 판단했습니다. 생성된 계획이 교육과정 기준과 과정 모델에 얼마나 잘 정렬되는지는 AI 자체뿐 아니라 플랫폼의 선택과 프롬프트 틀에 의해 좌우됩니다.
+**교육과정에서 교실로의 층위에서 AI 지원 수업 계획.** 교육과정이 가르쳐지는 수업이 되는 지점에서, [[luo-tahir-chatgpt-steam-lesson-planning-2026|Luo and Tahir (2025)]]는 아동 [[stem-education|STEAM]] [[arts-and-media-education|예술 교육]]에서 교사 생성 계획과 ChatGPT 보조 계획을 실험적으로 비교하여, AI 보조 계획이 여섯 명의 전문 교수에 의해 유의하게 높게 평가받음을(중앙값 20.5 대 17.6, p = .002, 큰 효과) 발견했습니다. 그 성과는 교사가 어떻게 위임하느냐에 달려 있습니다. 권장 방법은 전체 계획을 위임하는 대신 스스로 개요를 잡은 수업의 내용 공백을 채우는 것(교수 설계 [[agency|자율성]]을 보존)이며, 이들은 재현 가능하고 품질 관리된 생성을 위한 역할–지시–최종 목표 프롬프트 템플릿을 제시합니다. 이는 AI 수업 계획이 교사의 교육과정 결정을 대체하지 않고 그 안에 내장될 때 가장 강력하다는 증거입니다. 과학교육에서 전문가 검증은 플랫폼 설계에 대해 평행한 결론에 이릅니다. [[karaismailoglu-ai-lesson-plans-science-experts-2026|Karaismailoglu, Surmeli and Yildirim (2026)]]은 11명의 [[science-education|과학 교육]] 전문가에게 터키 개정 교육과정과 공학 [[design-based-research|설계 기반]] 학습 모델에 정렬된 6학년 계획에 대해 ChatGPT-4와 교육 특화 도구(Teacher's Buddy)를 평가하게 했습니다. 교육 특화 플랫폼은 피드백 집약적 단계와 교육과정 정렬을 포함한 여덟 가지 품질 기준 전반에서 더 높은 점수를 받았는데, 이는 교수법적 구조를 AI에 내장하는 것이 더 잘 정렬된 산출물을 낳는다는 증거입니다. 그러나 일부 전문가는 사회정서적 강조가 더 강한 범용 계획을 여전히 선호했고, 11명 중 7명은 계획을 직접 사용 가능하다기보다 "수정하여 적용 가능하다"고 판단했습니다. 생성된 계획이 교육과정 기준과 과정 모델에 얼마나 잘 정렬되는지는 AI 자체뿐 아니라 플랫폼의 선택과 프롬프트 틀에 의해 좌우됩니다.
 
 구조가 — 프롬프트 문구가 아니라 — AI 초안 작성을 실제 운영에서 신뢰할 만하게 만드는 것입니다. [[curriculum-as-code-instructional-design-2026|Paiva (2026)]]의 Curriculum-as-Code 파이프라인은 맥락을 적극적으로 가지치기하고 28개 프로젝트 맥락에서 자료를 절차별로 생성하여, 교수의 준비 시간을 지시당 약 8시간에서 2시간으로 줄였고 [[human-in-the-loop-ai|사람이 검토해]] 잡아낼 개념적·수학적 [[hallucination-risk|환각]]을 남기지 않았습니다.
 
@@ -110,7 +110,7 @@ K-12 [[machine-learning|머신러닝]] 활동 설계는 표면에 머물러 있�
 
 ## 관련 개념과의 연결
 
-교육과정 설계는 [[learning-design]]과 직접 연결됩니다. 교육과정은 무엇을, 수업은 어떻게를 규정하기 때문입니다. AI 역량의 내장이 교육과정의 주요 과제이므로 [[ai-literacy]], 교육과정 변경이 교육자 준비를 요구하므로 [[teacher-role]]과 [[educational-development]], 잘 설계된 교육과정이 강좌와 여러 해에 걸쳐 기술 발달을 뒷받침하므로 [[scaffolding]]과 연결됩니다. [[higher-ed]]와 [[k-12]] 연결은 교육과정 설계가 여러 교육 수준에 걸쳐 관련됨을 반영합니다. 프로그램 수준에서 그것은 [[learning-environments-as-systems|학습 환경으로서의 시스템]]이 강좌, 기관, 정책과 상호작용하는 것으로 다루는 수준들 가운데 하나입니다.
+교육과정 설계는 [[learning-design|학습 설계]]과 직접 연결됩니다. 교육과정은 무엇을, 수업은 어떻게를 규정하기 때문입니다. AI 역량의 내장이 교육과정의 주요 과제이므로 [[ai-literacy|AI 리터러시]], 교육과정 변경이 교육자 준비를 요구하므로 [[teacher-role|교수]]과 [[educational-development|교육 개발]], 잘 설계된 교육과정이 강좌와 여러 해에 걸쳐 기술 발달을 뒷받침하므로 [[scaffolding|스캐폴딩]]과 연결됩니다. [[higher-ed|고등 교육]]와 [[k-12]] 연결은 교육과정 설계가 여러 교육 수준에 걸쳐 관련됨을 반영합니다. 프로그램 수준에서 그것은 [[learning-environments-as-systems|학습 환경으로서의 시스템]]이 강좌, 기관, 정책과 상호작용하는 것으로 다루는 수준들 가운데 하나입니다.
 
 **하나의 AI 리터러시 프레임워크를 고르는 것은 아무도 상호 대조하지 않은 어휘를 고르는 일입니다.** K-12 프레임워크 50개에 대한 범위 검토에서 [[kharbach-k12-ai-literacy-frameworks-scoping-review-2026|Kharbach 등(2026)]]은 역량 정의가 인지적, 정의적, 행동적, 윤리적, 사회적 차원으로 수렴하는 반면 라벨과 구성개념은 정렬되지 않았음을 발견했습니다. ABCE 프레임워크만이 홍콩, 상하이, 대만에서 검증된 공유 측정 전통에 가까웠고, 학년 간 진전은 반복해서 제안되었으나 어디에서도 시험되지 않았습니다.
 

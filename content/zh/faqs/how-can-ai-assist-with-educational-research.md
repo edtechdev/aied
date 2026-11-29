@@ -42,7 +42,7 @@ ai_assist:
 
 **2.** 把自动化放在筛选上。数据提取、核对与综合留给人。
 
-**3.** 在一次自动化流程接触数据之前，先把编码本和评分量表定下来。
+**3.** 在一次自动化流程接触数据之前，先把编码本和[[rubrics|评分量表]]定下来。
 
 **4.** 决定核查意味着什么、由谁签字。模型与编码者之间的一致是一个相似度指标，不是质量结果。
 
@@ -86,7 +86,7 @@ ai_assist:
 
 自动化测量函数可以看起来精确且有预测力，同时始终不透明。[[ai-methodologies-science-education-research-2026|Martin 等]]用 Chang 的法则性测量问题来框定这一点：测量一个量需要一条把它与某个可观察物联系起来的定律，而这条定律无法在不已知该量的情况下被检验。由 AI 导出的测量函数来自训练数据和优化，而不是来自研究者，所以[[explainable-ai|可解释性]]工作对于显示模型追踪的是语义理解还是只有关键词，十分重要。
 
-失败是具体的。在[[zhang-platform-scores-miss-ai-teaching-agents-2026|一项对八个 AI 教学智能体的评价]]中，按平台自己的分数排第三的智能体在专家验证的评分量表上排最后。人机分歧是系统性的而不是随机的，而评分量表的操作化往往比提示词技巧更重要（[[machines-misread-pedagogical-quality|Tseng 等，2026]]）。在一个自动化分数成为你的工具之前，用与你要研究的那个能力相联系的测量来验证它。测量本身见[[evaluating-ai-interventions-methods]]。
+失败是具体的。在[[zhang-platform-scores-miss-ai-teaching-agents-2026|一项对八个 AI 教学智能体的评价]]中，按平台自己的分数排第三的智能体在专家验证的评分量表上排最后。人机分歧是系统性的而不是随机的，而评分量表的操作化往往比提示词技巧更重要（[[machines-misread-pedagogical-quality|Tseng 等，2026]]）。在一个自动化分数成为你的工具之前，用与你要研究的那个能力相联系的测量来验证它。测量本身见[[evaluating-ai-interventions-methods|教师可以用哪些测量工具与研究方法去评价与人工智能相关的干预？]]。
 
 ## 把方法部分写到外人可以审计
 
@@ -110,7 +110,7 @@ ai_assist:
 
 报告 AI 的角色、你做过的核查，以及单课程、单研究者设计的局限。一份工作流程叙述不是效果结论。
 
-把模拟一个学习者群体当作进阶选项而不是默认做法。模拟学习者往往只覆盖真实学生行为中最容易的那个象限，而且很少在使用后被验证（[[simulating-students]]）。在你信任一个[[simulation|模拟器]]的裁决之前，先读[[making-simulated-students-behave-like-learners]]。
+把模拟一个学习者群体当作进阶选项而不是默认做法。模拟学习者往往只覆盖真实学生行为中最容易的那个象限，而且很少在使用后被验证（[[simulating-students|模拟学生]]）。在你信任一个[[simulation|模拟器]]的裁决之前，先读[[making-simulated-students-behave-like-learners|如何让模拟学生表现得像真实学习者？]]。
 
 ## 研究者对这件事的误解
 
@@ -132,7 +132,7 @@ AI 会减少项目里的工作。那项 115 天的案例研究发现，随着智
 
 **“我们审计不了专有模型，所以没什么可报告的。”** PRISMA-LLM 要求的实施披露是与评价深度分开的一个层级。系统、版本、提示词、人核查了什么、以及在哪里失败，对一个闭源模型来说都是可以报告的。
 
-**“伦理委员会绝不会批准这个。”** 在所考察的论文中，84.1% 的模型访问是专有的，这意味着学生的文本通常会离开你的机构。只收集教育目的所需的内容，核查学习者数据是否会用于训练供应商的模型，在敏感度高时优先使用本地或合成数据。[[equity-ethics-pedagogical-safety-research]]完整覆盖了这些义务。
+**“伦理委员会绝不会批准这个。”** 在所考察的论文中，84.1% 的模型访问是专有的，这意味着学生的文本通常会离开你的机构。只收集教育目的所需的内容，核查学习者数据是否会用于训练供应商的模型，在敏感度高时优先使用本地或合成数据。[[equity-ethics-pedagogical-safety-research|教育领域的人工智能研究应当如何纳入公平、无障碍、隐私、伦理与教学安全？]]完整覆盖了这些义务。
 
 **“这比手工做还慢。”** 对小项目来说常常如此。支持它的理由在于规模化之后的范围，而反对夸大它的理由也来自同一份 115 天的记录。
 
@@ -150,4 +150,4 @@ AI 会减少项目里的工作。那项 115 天的案例研究发现，随着智
 
 ## 接下来去哪里
 
-配套的问题是：如何测量一项干预，见[[evaluating-ai-interventions-methods]]；如何报告系统和你自己使用 AI 的情况，见[[reporting-interpreting-aied-research]]；文献在哪里稀薄，见[[research-gaps-aied]]。[[equity-ethics-pedagogical-safety-research]]涉及学生数据，而[[ai-assisted-educational-research]]是本页背后完整的概念页。
+配套的问题是：如何测量一项干预，见[[evaluating-ai-interventions-methods|教师可以用哪些测量工具与研究方法去评价与人工智能相关的干预？]]；如何报告系统和你自己使用 AI 的情况，见[[reporting-interpreting-aied-research|在人工智能教育研究中，报告与解读研究结果的最佳实践是什么？]]；文献在哪里稀薄，见[[research-gaps-aied|关于教育中人工智能的研究文献有哪些值得注意的空白？]]。[[equity-ethics-pedagogical-safety-research|教育领域的人工智能研究应当如何纳入公平、无障碍、隐私、伦理与教学安全？]]涉及学生数据，而[[ai-assisted-educational-research|AI 辅助的教育研究]]是本页背后完整的概念页。

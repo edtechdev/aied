@@ -2,15 +2,16 @@
 title: "Mitkä ovat parhaat käytännöt ja vinkit tehokkaan koulutuksellisen tekoälyohjelmiston suunnitteluun?"
 created: "2026-08-25T09:20:00-04:00"
 connected_faqs: [developing-ai-tutor, designing-ai-into-learning, making-ai-better-at-supporting-learning]
+connected_podcasts: [friction-is-your-friend]
 weight: 64
 audience: [educational technology developers, software developers, instructional designers]
 foundations: [learning-design]
 ethics: [accessibility, equity-in-ai-education, pedagogical-safety]
 technology: [edtech-platform]
-updated: "2026-11-08T04:01:00-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 type: faq
 translation_of: faqs/designing-educational-ai-software
-source_updated: "2026-11-04T09:40:00-05:00"
+source_updated: "2026-11-20T07:39:42-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -30,7 +31,7 @@ Vastaus on kapeampi kuin useimmat tuotemäärittelyt olettavat. Koulutuksellinen
 
 **1.** Kirjoita muistiin, mitä järjestelmä päättää ja mitä opettaja päättää. Tuosta rajasta tulee arkkitehtuuri.
 
-**2.** Arvioi monivuoroista, oppiaineen huomioivaa vuorovaikutusta oikeaa [[curriculum-design|opetussuunnitelmaa]] vastaan, älä yksittäisiä kehotteita yleistä turvallisuuskriteeristöä vastaan.
+**2.** Arvioi monivuoroista, oppiaineen huomioivaa vuorovaikutusta oikeaa [[curriculum-design|opetussuunnitelmaa]] vastaan, älä yksittäisiä kehotteita yleistä [[rubrics|turvallisuuskriteeristöä]] vastaan.
 
 **3.** Perusta vastaukset hyväksyttyyn sisältöön ja pidä varmistava komponentti erillään keskustelevasta.
 
@@ -99,7 +100,6 @@ Hyvä hakemisto tarkoittaa, että sisältö on hoidettu. EduGuard yhdistää hau
 Opettaja on varavaihtoehto. Kaikki kuusi suunnittelututkimuksen opettajaa pyysi lokitusta, hälytyksiä ja ohitusta ammatillisen vastuun ehtona. Tukipyyntö ei ole ohitus.
 
 Kyselyssä 405 suunnittelun jatko-opiskelijalle ([[chu-design-students-ai-agent-tam-ttf-2026|Chu ja Liu (2026)]]) tehtävä–teknologia-sopivuus kulki omaa polkuaan asenteeseen (β = 0,224) [[technology-acceptance-model|koetun hyödyllisyyden]] rinnalla, ja tehtävän ominaisuudet ohjasivat sopivuutta enemmän kuin työkalun ominaisuudet (β = 0,322 vastaan 0,266). Koettu nautinto nosti käytön helppoutta mutta ei vaikuttanut hyödyllisyyteen (β = −0,033, p = 0,483). Ilahduttavuus on rakentamisen arvoista, mutta se ei korvaa toimintojen sovittamista tehtävän vaiheisiin.
-
 
 Saavutettavuus on myöhempi tiketti. Se on määrittelyssä tai siitä tulee uudelleenkirjoitus, ja tuotetut vaihtoehtotekstit ja tekstitykset vaativat silti ihmisen tarkistuksen.
 

@@ -46,4 +46,4 @@ O repositório é licenciado sob MIT e livre para clonar, mas não é uma ferram
 
 ## Conceitos conectados
 
-[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design]], [[intelligent-tutoring]]
+[[adaptive-learning|Aprendizagem adaptativa]], [[knowledge-graph|grafo de conhecimento]], [[assessment|avaliação]], [[personalized-learning|aprendizagem personalizada]], [[learning-analytics|analítica de aprendizagem]], [[curriculum-design|desenho curricular]], [[intelligent-tutoring|tutoria inteligente]]

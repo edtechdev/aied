@@ -58,7 +58,7 @@ connected_articles: [ai-adult-learning-guidelines-dis2026, ai-guided-learning-au
 
 ## קשרים
 
-למידה לאורך כל החיים מתחברת ל[[adult-learning]] ול[[professional-training]] (ההקשרים העיקריים שלה), ל[[personalized-learning]] ול[[adaptive-learning]] (מנגנוני הבינה המלאכותית שתומכים בה), ל[[self-regulated-learning]] ול[[metacognition]] (תהליכי הלומד המעורבים), ול[[equity-in-ai-education]] (נגישות לאורך כל חיי האדם). היא מצטלבת גם עם [[educational-development]] כשהמחנכים עצמם הם הלומדים לאורך החיים.
+למידה לאורך כל החיים מתחברת ל[[adult-learning|בוגרים]] ול[[professional-training|למידה במקום העבודה]] (ההקשרים העיקריים שלה), ל[[personalized-learning|למידה מותאמת אישית]] ול[[adaptive-learning|למידה מסתגלת]] (מנגנוני הבינה המלאכותית שתומכים בה), ל[[self-regulated-learning|למידה עצמית מוסדרת]] ול[[metacognition|מטאקוגניציה]] (תהליכי הלומד המעורבים), ול[[equity-in-ai-education|שוויון]] (נגישות לאורך כל חיי האדם). היא מצטלבת גם עם [[educational-development|פיתוח חינוכי]] כשהמחנכים עצמם הם הלומדים לאורך החיים.
 
 ## השלכות לפרקטיקה
 

@@ -2,6 +2,8 @@
 title: "Come progettare lo sviluppo del corpo docente sull'IA che cambi davvero la pratica?"
 created: "2026-10-14T21:58:00-04:00"
 connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
+connected_videos: [educators-ai-evolution]
+connected_podcasts: [orchestrators-not-sages]
 weight: 65
 type: faq
 foundations: [educational-development, teacher-role, teacher-ai-competency]
@@ -65,7 +67,6 @@ Altri due risultati spiegano perché le dimostrazioni non viaggiano. In [[pishta
 Ciò che questi studi hanno in comune: l'apprendimento è venuto dalla critica e dalla revisione del materiale. Le persone migliorano la cosa che hanno davanti, e la migliorano più in fretta quando anche un collega la sta leggendo.
 
 La competenza di ricerca può essere l'obiettivo, non un effetto collaterale. In un programma di sei settimane supportato dall'IA con 105 insegnanti di chimica, ogni dimensione misurata è migliorata dal pre-test al post-test (dz di Cohen = 0,47-0,63), e il cambiamento più ampio è stato la competenza di ricerca, salita da 3,50 (DS = 0,88) a 4,16 (DS = 0,52; dz = 0,63) ([[ussenbay-chemistry-teachers-ai-professional-development-2026|Ussenbay et al. (2026)]]). Gli insegnanti sono passati dal descrivere l'IA come strumento di recupero e scrittura al descriverla come supporto per la pianificazione della ricerca e per decisioni informate dai dati. Il disegno era uno studio pre-post a gruppo singolo, quindi tratta il guadagno come evidenza di programma e non come effetto causale; ciò che aggiunge è un modo concreto per rendere il ruolo di Ricercatore parte dello stesso ciclo di sviluppo professionale.
-
 
 ## Smetti di trattare la competenza come il pezzo mancante
 
@@ -163,4 +164,4 @@ Un mandato istituzionale porterà il programma. Il coefficiente del Kazakistan �
 
 ## Dove andare dopo
 
-[[faculty-ai-competencies]] copre il target di competenza in sé, e [[teacher-ai-competency|Teacher AI Competency]] e [[educational-development|Faculty Development]] portano il materiale di quadro che vi sta dietro. Per strutturare l'IA in un corso invece che in un laboratorio, vedi [[designing-ai-into-learning]]; per il quadro istituzionale più ampio, [[top-10-findings-ai-education-instructors]] e [[institutional-ai-policy]].
+[[faculty-ai-competencies|Quali competenze servono al corpo docente in materia di IA?]] copre il target di competenza in sé, e [[teacher-ai-competency|Teacher AI Competency]] e [[educational-development|Faculty Development]] portano il materiale di quadro che vi sta dietro. Per strutturare l'IA in un corso invece che in un laboratorio, vedi [[designing-ai-into-learning|come dovrebbe essere progettata l'IA nell'esperienza di apprendimento?]]; per il quadro istituzionale più ampio, [[top-10-findings-ai-education-instructors|quali sono i 10 risultati principali della ricerca sull'IA in education che i docenti dovrebbero conoscere?]] e [[institutional-ai-policy|come si scrive]].

@@ -127,6 +127,6 @@ Ce qui aide, c'est l'investigation à l'échelle où un étudiant peut agir : qu
 
 ## Où aller ensuite
 
-[[career-development-and-readiness]] est la page de concept pour l'employabilité, l'adaptabilité et les preuves sur le marché du travail, et [[ai-literacy]] couvre ce que la littératie signifie au-delà de l'usage des outils. Pour l'intégrer à un cours précis, voir [[incorporating-ai-literacy|intégrer la littératie en IA]] et [[faculty-ai-competencies|quelles compétences les enseignants doivent avoir]].
+[[career-development-and-readiness|Développement de carrière]] est la page de concept pour l'employabilité, l'adaptabilité et les preuves sur le marché du travail, et [[ai-literacy|littératie en IA]] couvre ce que la littératie signifie au-delà de l'usage des outils. Pour l'intégrer à un cours précis, voir [[incorporating-ai-literacy|intégrer la littératie en IA]] et [[faculty-ai-competencies|quelles compétences les enseignants doivent avoir]].
 
 Pour la conception d'[[assessment|évaluation]] qui rend la performance soutenue et la performance indépendante distinguables, voir [[redesign-assessment-ai-era|repenser l'évaluation à l'ère de l'IA]] et [[ai-grading-fairness-reliability|la notation par IA]]. Pour éviter que le soutien ne devienne dépendance, voir [[reducing-over-reliance|réduire la sur-dépendance]].

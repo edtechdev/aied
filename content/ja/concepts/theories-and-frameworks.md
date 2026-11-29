@@ -27,7 +27,7 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
-> **理論と枠組み**——この知識ベースが実際に使用している、説明的・組織的な構造の実用的な目録です。理論は学習がなぜ起こるかを説明し（[[learning-theories]]、[[self-determination-theory]]、[[sociocultural-learning]]、[[activity-theory-aied|活動理論]]）、枠組みは設計・教授・受容の意思決定を組織化し（[[tpack]]、[[samr-model|SAMR]]、[[technology-acceptance-model|技術受容モデル]]、[[icap-framework|ICAP]]、[[universal-design-for-learning|ユニバーサルデザインによる学習]]）、モデルは学習に関する主張を検証可能で計算可能なものにします（[[item-response-theory|項目応答理論]]、[[assessment-validity]]、[[knowledge-tracing]]）。研究が依拠する視点を見つけるため、あるいは自分の仕事に視点を選ぶために、このページを使ってください。
+> **理論と枠組み**——この知識ベースが実際に使用している、説明的・組織的な構造の実用的な目録です。理論は学習がなぜ起こるかを説明し（[[learning-theories|学習理論]]、[[self-determination-theory|自己決定理論]]、[[sociocultural-learning|社会文化的学習]]、[[activity-theory-aied|活動理論]]）、枠組みは設計・教授・受容の意思決定を組織化し（[[tpack|技術的・教授法的・内容に関する知識（TPACK）]]、[[samr-model|SAMR]]、[[technology-acceptance-model|技術受容モデル]]、[[icap-framework|ICAP]]、[[universal-design-for-learning|ユニバーサルデザインによる学習]]）、モデルは学習に関する主張を検証可能で計算可能なものにします（[[item-response-theory|項目応答理論]]、[[assessment-validity|評価の妥当性]]、[[knowledge-tracing|知識追跡]]）。研究が依拠する視点を見つけるため、あるいは自分の仕事に視点を選ぶために、このページを使ってください。
 
 ## 検討すべき問い
 
@@ -116,8 +116,8 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 ## 問いが実践的なときの視点の選び方
 
 - **教育者**は問題から出発して逆にたどれます。学習者が関与していないなら、[[icap-framework|ICAP]]と[[self-determination-theory|SDT]]は異なる原因を名指し、異なる対処を提案します。ツールをそもそも採用すべきかという問いなら、[[technology-acceptance-model|受容モデル]]と[[samr-model|SAMR]]はそれについて異なることを問います。
-- **学習設計者**は設計の枠組み——[[universal-design-for-learning|UDL]]、[[learning-design]]、[[scaffolding]]——を、スキャフォールディングが取り除かれたときに何が起こるかを予測する理論と組み合わせることで最大の利益を得ます。
-- **研究者**は、研究がどのノードを主張しているか、そしてその設計が実際にそれを検証できるかを述べるべきです。測定モデル（[[item-response-theory|IRT]]、[[assessment-validity]]、[[self-report-measures]]）が、報告された成果がその主張を支えるかどうかを決めます。
+- **学習設計者**は設計の枠組み——[[universal-design-for-learning|UDL]]、[[learning-design|学習デザイン]]、[[scaffolding|足場かけ]]——を、スキャフォールディングが取り除かれたときに何が起こるかを予測する理論と組み合わせることで最大の利益を得ます。
+- **研究者**は、研究がどのノードを主張しているか、そしてその設計が実際にそれを検証できるかを述べるべきです。測定モデル（[[item-response-theory|IRT]]、[[assessment-validity|評価の妥当性]]、[[self-report-measures|自己報告尺度]]）が、報告された成果がその主張を支えるかどうかを決めます。
 - **管理者**は、これらの枠組みを受容と変革の問いとして接します。そこでは段階モデルが測定ツールではなく成熟の物語として使われることが多いのです。
 
 ## 枠組みにできないこと

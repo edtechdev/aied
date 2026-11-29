@@ -2,6 +2,7 @@
 title: "Làm sao để sinh viên không phụ thuộc quá mức vào AI?"
 created: "2026-09-16T15:58:20-04:00"
 connected_faqs: [study-with-ai, verify-ai-output, asynchronous-online-courses-ai, ai-disabled-neurodivergent-learners]
+connected_podcasts: [design-dont-detect]
 weight: 80
 type: faq
 foundations: [cognitive-offloading, reducing-ai-misuse]
@@ -11,9 +12,9 @@ ethics: [trust-calibration]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers]
 level: [higher ed, secondary, k 12]
-updated: "2026-11-15T16:03:21-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 translation_of: faqs/reducing-over-reliance
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-27T18:15:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -125,6 +126,16 @@ Phản hồi nhắm vào một niềm tin ổn định thì có tác dụng trư
 
 Cách diễn đạt câu hỏi ít quan trọng hơn vị trí của nó. Trước một bài học, hãy hỏi sinh viên nghĩ phần nào sẽ khó và vì sao. Trong khi học, hãy hỏi họ đang tắc ở bước nào và đã thử những gì. Một bài phản tư cuối dự án chủ yếu ghi lại điều đã xảy ra, đó là lý do nó thay đổi được quá ít. Hãy giữ phần dự đoán cùng trang với bài làm, để phép so sánh ở cuối không tốn công lưu trữ.
 
+## Sinh viên có thể học để nhận ra nó không?
+
+Có, kèm một lưu ý quan trọng cho việc lập kế hoạch. Sinh viên có thể học để nhận ra khi một công cụ đang suy nghĩ thay mình, nhưng kỹ năng đó đến từ việc luyện phán đoán đầu ra so với một tiêu chuẩn, chứ không đến từ việc dùng công cụ nhiều hơn. Một sinh viên chưa bao giờ được trao tiêu chí cho một câu trả lời tốt thì không có gì để đối chiếu câu trả lời của mô hình. [[yu-verification-without-criteria-2026|Yu và cộng sự (2026)]] gọi kết quả đó là kiểm chứng không có tiêu chí.
+
+Bài tổng quan của họ trên 65 nghiên cứu thấy việc giám sát và đánh giá có mặt trong gần như mọi nghiên cứu, và không có nghiên cứu nào dạy người học những tiêu chí để phán xét một đầu ra của AI. Các can thiệp tạo ra những khoảng dừng và lời giải thích, điều có thể tạo ra vẻ ngoài của sự phản tư mà không có tiêu chuẩn để phản tư dựa vào. Hàm ý thực tiễn là nêu các tiêu chí trước lần truy vấn đầu tiên, rồi yêu cầu sinh viên áp dụng chúng vào đầu ra.
+
+Bằng chứng về tập huấn thì hứa hẹn nhưng gián tiếp. [[ai-literacy-evidence|Các can thiệp về năng lực AI]] tạo ra mức tăng lớn hơn khi nằm bên trong một nhiệm vụ thuộc bộ môn và được chạy nhiều hơn một lần, và chuỗi liên tục năm giai đoạn mang tính thực hành hơn là đã được kiểm định. [[suazo-cognitive-offloading-critical-autonomy-review-2026|Suazo và cộng sự (2026)]] thấy rằng sư phạm và thiết kế đánh giá điều tiết kết cục nhiều hơn công nghệ. Không có nghiên cứu nào ở đây kiểm tra xem sinh viên có mang được khả năng nhận ra đó vào một nhiệm vụ không có hỗ trợ vài tuần sau đó hay không. Hãy coi nó như một thói quen có thể dạy được với một đặt cược đo lường được: một câu tiêu chí trước truy vấn, một bước kiểm tra sau đầu ra, và một phép so sánh không có hỗ trợ để xem khoảng cách có thu hẹp không.
+
+Phiên bản dành cho sinh viên của thói quen đó nằm ở [[study-with-ai]].
+
 ## Lường trước rằng rủi ro sẽ tập trung
 
 [[lodge-loble-cognitive-offloading-2026|Lodge và Loble (2026)]] đặt rủi ro ở nền kiến thức và khả năng tự điều chỉnh, và gọi tên một **khoảng cách [[equity-in-ai-education|công bằng]] về siêu nhận thức**: dùng AI giỏi đòi hỏi những nguồn lực mà người mới chưa có, nên những sinh viên cần luyện tập nhất lại là những người dễ ủy thác chính việc học nhất. Họ báo cáo rằng 80% học sinh Úc đã dùng AI và hai phần ba giáo viên trung học cơ sở cũng vậy (OECD 2025).
@@ -169,7 +180,7 @@ Không có gì trong tập bằng chứng này kiểm tra xem một can thiệp 
 
 **“Sinh viên yếu hơn chẳng phải sẽ trượt bước kiểm tra không hỗ trợ sao?”** Đôi khi họ sẽ trượt, và kết quả đó là thông tin chứ không phải một phán quyết. Một bài kiểm tra không có công cụ mà phần lớn lớp trượt cho thấy việc luyện tập đang gánh hiệu suất, và đó chính là điều bạn cần biết. Hãy cân nhắc nó như bằng chứng, dạy lại những gì nó phơi ra, và cho làm lại lần hai trên một bài song song. Không nghiên cứu nào ở đây kiểm tra xem việc dạy lại sau một bài kiểm tra không hỗ trợ bị trượt có phục hồi được việc học hay không, nên phần đó là phán đoán chuyên môn của bạn.
 
-**“Một số sinh viên của tôi dùng AI như giàn giáo trung thực. Tôi có phải ngăn họ không?”** Không. Một sinh viên đọc gợi ý, thử bước đó, rồi kiểm tra kết quả đang làm kiểu giảm tải sao chép, vốn vẫn sống khi công cụ bị lấy đi. Điều bạn muốn là một nhiệm vụ giữ cho cách dùng đó luôn sẵn có và làm cho phiên bản điều hành bớt được thưởng, và đó là chuyện nhiệm vụ thu lại gì và rubric trả tiền cho cái gì.
+**“Một số sinh viên của tôi dùng AI như giàn giáo trung thực. Tôi có phải ngăn họ không?”** Không. Một sinh viên đọc gợi ý, thử bước đó, rồi kiểm tra kết quả đang làm kiểu giảm tải sao chép, vốn vẫn sống khi công cụ bị lấy đi. Điều bạn muốn là một nhiệm vụ giữ cho cách dùng đó luôn sẵn có và làm cho phiên bản điều hành bớt được thưởng, và đó là chuyện nhiệm vụ thu lại gì và [[rubrics|rubric]] trả tiền cho cái gì.
 
 **“Bằng chứng mỏng, vậy đổi làm gì?”** Nó mỏng ở những chỗ cụ thể, mà các giới hạn ở trên đã nêu tên. Điều nhất quán giữa các nghiên cứu là hướng đi: vị trí đặt công cụ, kiểm tra hiển thị, và một phép đo không hỗ trợ. Một bài tập được đổi, với kết quả không hỗ trợ được giữ lại, là một canh bạc đủ nhỏ để chạy trên cơ sở đó.
 
@@ -187,4 +198,4 @@ Không có gì trong tập bằng chứng này kiểm tra xem một can thiệp 
 
 ## Đi tiếp từ đây
 
-Câu hỏi lân cận, liệu AI có tạo ra việc học hay không, được trình bày ở [[does-ai-help-students-learn]]. [[reduce-ai-cheating]] xử lý vấn đề liêm chính và giới hạn của việc phát hiện, còn [[redesign-assessment-ai-era]] trình bày kiến trúc đánh giá mà trang này giả định. Về các ý tưởng nền tảng, xem [[cognitive-offloading]], [[metacognition]] và [[desirable-difficulties]].
+Câu hỏi lân cận, liệu AI có tạo ra việc học hay không, được trình bày ở [[does-ai-help-students-learn|dùng AI có thực sự giúp sinh viên của tôi học tốt hơn không?]]. [[reduce-ai-cheating|Làm thế nào để giảm gian lận AI trong khóa học của tôi?]] xử lý vấn đề liêm chính và giới hạn của việc phát hiện, còn [[redesign-assessment-ai-era|làm sao thiết kế lại đánh giá để điểm số vẫn cho tôi biết điều gì đó bảo vệ được về những gì sinh viên biết hoặc có thể làm?]] trình bày kiến trúc đánh giá mà trang này giả định. Về các ý tưởng nền tảng, xem [[cognitive-offloading|giảm tải nhận thức]], [[metacognition]] và [[desirable-difficulties]].

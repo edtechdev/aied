@@ -2,15 +2,16 @@
 title: "Jak włączyć kompetencje w zakresie SI do kursu?"
 created: "2026-08-24T09:50:00-04:00"
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
+connected_podcasts: [friction-is-your-friend]
 weight: 86
 foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
 level: [higher ed]
 audience: [instructors, instructional designers]
-updated: "2026-11-15T15:51:21-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 translation_of: faqs/incorporating-ai-literacy
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:39:42-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -64,7 +65,7 @@ Wzorzec, wokół którego warto budować zadanie, to wynik wiarygodny, ale niedo
 
 Warto traktować to jako kompetencję, której się uczy, ponieważ nie przychodzi ona razem z wiedzą przedmiotową. W syntezie dotyczącej edukacji informatycznej studenci wypadli istotnie *gorzej* przy poprawianiu kodu wygenerowanego przez SI niż przy tradycyjnych zadaniach [[summative-assessment|egzaminacyjnych]] z programowania. To bezpośredni dowód, że ocena i naprawa wyniku nie przenoszą się automatycznie z ogólnej umiejętności dziedzinowej, i że bez nauczania studenci oddadzą błędną pracę, tego nie zauważając. Przegląd włącza to do swojej ramy VIE (Verification, Implementation, Equity) i argumentuje, że krytyczne zaangażowanie powinno być ocenianym, obserwowalnym składnikiem pracy studenta, nazywając je „wspólnym mechanizmem łączącym każdą skuteczną interwencję w korpusie”.
 
-Wersja praktyczna: jedna linia rubryki za błąd, który student miał wychwycić, jedna za naprawę, jedna za uzasadnienie. Jeśli krytyka nie niesie punktów, dostaje trzy zdania na pożegnanie.
+Wersja praktyczna: jedna linia [[rubrics|rubryki]] za błąd, który student miał wychwycić, jedna za naprawę, jedna za uzasadnienie. Jeśli krytyka nie niesie punktów, dostaje trzy zdania na pożegnanie.
 
 ## Uczynić to swojskim dla dziedziny i powtarzać
 

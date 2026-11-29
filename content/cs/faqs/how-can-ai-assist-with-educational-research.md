@@ -38,7 +38,7 @@ Krátká odpověď na tu schůzku: AI může převzít vyhledávání, první ko
 
 **2.** Automatizaci dejte na třídění. Extrakci dat, sladění a syntézu nechte lidem.
 
-**3.** Zafixujte kódovací knihu a rubriku dřív, než se automatizovaný průchod dotkne dat.
+**3.** Zafixujte kódovací knihu a [[rubrics|rubriku]] dřív, než se automatizovaný průchod dotkne dat.
 
 **4.** Rozhodněte, co ověření znamená a kdo ho podepisuje. Shoda mezi modelem a kódovačem je míra podobnosti, ne výsledek o kvalitě.
 
@@ -66,7 +66,6 @@ Delegování může být jemnější než všechno, nebo nic. [[agreement-not-qu
 
 Modelování témat tuto strukturu může rozšířit, aniž by převzalo interpretaci. [[ober-prompt-engineering-interview-transcripts-2026|Ober, Courey a Flor (2026)]] spojili zakotvené kódování, embeddingy SentenceBERT shlukované metodou Affinity Propagation a označování pomocí GPT-4 na šesti fokusních skupinách s 13 učiteli. Lidský přezkum odstranil 18 shluků týkajících se komunikace a 16 shluků týkajících se digitální gramotnosti, které byly konverzační výplní, a ponechal 14 a 16 smysluplných shluků; ChatGPT-4o a Copilot se shodly na 33,3 % a 43,8 % označení, s kosinovou podobností 0,835–0,880, a lidský přezkum nenašel žádné jasné halucinace. Studie je propracovaný postup, ne srovnání: nemá větev pouze s člověkem ani větev pouze s AI a 13 učitelů nemůže prokázat zobecnitelnost. Berte ji tak, abyste viděli dělbu práce, ne jako důkaz, že hybrid překonává alternativy.
 
-
 ## Rozhodněte, co ověření znamená a kdo ho podepisuje
 
 Vysoká shoda mezi modelem a lidským kódovačem se vykazuje, jako by prokazovala správnost. Neprokazuje. [[agreement-not-quality-llm-coding-verification|Liu et al. (2026)]] nechali nezávislého experta slepě k původu posoudit 855 párových sad kódů. Shoda člověk-[[llm|LLM]] (průměrný Jaccard 0,30) byla výrazně pod shodou člověk-člověk (0,52), přesto slepý ověřovatel preferoval lidské a strojové kódování v mírách, které nedokázal rozlišit (51,5 % proti 48,5 %, p = 0,537). V některých případech lidský konsenzus zakódoval sdílené zkreslení, které ověřovatel odmítl ve prospěch modelu.
@@ -75,7 +74,7 @@ Krok ověření tedy potřebuje zlatý standard, který není ani výstupem mode
 
 ## Hledejte rychle, pak si každý zdroj zkontrolujte sami
 
-Generativní vyhledávání shrnuje, doporučuje, syntetizuje a konverzuje, což rozvrací starší uspořádání, v němž systém lokalizuje a čtenář interpretuje ([[genai-academic-search-workshop]]). Berte ho jako nástroj objevování. Zpráva z workshopu nese dvě varování: schopnost je nerovnoměrná, vysoce citovaní badatelé jsou rekonstruováni zhruba dvakrát častěji než méně citovaní kolegové, a [[librarians|knihovník]] popsal mezeru v důvěře, v níž studenti generativnímu vyhledávání příliš důvěřovali, zatímco akademičtí pracovníci mu nedůvěřovali.
+Generativní vyhledávání shrnuje, doporučuje, syntetizuje a konverzuje, což rozvrací starší uspořádání, v němž systém lokalizuje a čtenář interpretuje ([[genai-academic-search-workshop|Liu, 2026]]). Berte ho jako nástroj objevování. Zpráva z workshopu nese dvě varování: schopnost je nerovnoměrná, vysoce citovaní badatelé jsou rekonstruováni zhruba dvakrát častěji než méně citovaní kolegové, a [[librarians|knihovník]] popsal mezeru v důvěře, v níž studenti generativnímu vyhledávání příliš důvěřovali, zatímco akademičtí pracovníci mu nedůvěřovali.
 
 Ověřování referencí je místo, kde se to stává nepřekročitelným, a selhání se kupí v poli autorů, tedy v tom, které nese kredit. [[citation-errors-hallucinations-computing-education-2026|Denny et al. (2026)]] auditovali 723 930 publikací a 15 872 533 referencí a ověřili 30 zfalšovaných referencí ve 14 článcích o informatické výuce, všechny z let 2025 a 2026. Sedmnáct z těch 30 byly hybridy: skutečný název připojený k vymyšleným nebo nesprávným autorům. Ověřený počet na jednom technickém sympoziu stoupl z 3 v roce 2025 na 17 v roce 2026, v 2,3 % tehdejších sborníkových článků. Jejich součet je záměrně dolní hranicí a automatizované kontroly dědí chyby metadat, která berou jako ground truth. Kontrolujte nejdřív autory.
 
@@ -83,7 +82,7 @@ Ověřování referencí je místo, kde se to stává nepřekročitelným, a sel
 
 Automatizované měřicí funkce mohou vypadat přesně a prediktivně, a přitom zůstat neprůhledné. [[ai-methodologies-science-education-research-2026|Martin et al.]] to rámují Changovým problémem nomického měření: měření veličiny vyžaduje zákon, který ji vztahuje k něčemu pozorovatelnému, a ten zákon nelze testovat, aniž bychom tu veličinu už znali. Měřicí funkce odvozené z AI vycházejí z trénovacích dat a optimalizace, ne z výzkumníka, takže práce na [[explainable-ai|vysvětlitelnosti]] má smysl pro to, aby se ukázalo, zda model sleduje sémantické porozumění, nebo jen klíčová slova.
 
-Selhání je konkrétní. V [[zhang-platform-scores-miss-ai-teaching-agents-2026|hodnocení osmi AI výukových agentů]] se agent, který byl podle skóre samotné platformy třetí, umístil poslední podle experty validované rubriky. Nesouhlas člověka a stroje je systematický, ne náhodný, a operacionalizace rubriky často rozhoduje víc než řemeslo promptu ([[machines-misread-pedagogical-quality|Tseng et al., 2026]]). Než se automatizované skóre stane vaším nástrojem, validujte ho proti měřítku navázanému na schopnost, kterou hodláte zkoumat. K měřením samotným viz [[evaluating-ai-interventions-methods]].
+Selhání je konkrétní. V [[zhang-platform-scores-miss-ai-teaching-agents-2026|hodnocení osmi AI výukových agentů]] se agent, který byl podle skóre samotné platformy třetí, umístil poslední podle experty validované rubriky. Nesouhlas člověka a stroje je systematický, ne náhodný, a operacionalizace rubriky často rozhoduje víc než řemeslo promptu ([[machines-misread-pedagogical-quality|Tseng et al., 2026]]). Než se automatizované skóre stane vaším nástrojem, validujte ho proti měřítku navázanému na schopnost, kterou hodláte zkoumat. K měřením samotným viz [[evaluating-ai-interventions-methods|jaké měřicí nástroje a výzkumné metody může pedagog použít k hodnocení intervencí souvisejících s AI?]].
 
 ## Napište metodologickou část tak, aby ji outsider mohl auditovat
 
@@ -107,7 +106,7 @@ Předdefinujte kritéria a držte je viditelná. Malá lokální studie se nemů
 
 Vykazujte roli AI, ověření, které jste provedli, a limity designu jednoho kurzu a jednoho výzkumníka. Zpráva o postupu není výsledek o účinnosti.
 
-Simulování kohorty berte jako pokročilou volbu, ne jako výchozí. Simulovaní studenti mají tendenci pokrývat nejsnazší kvadrant skutečného chování studentů a po použití bývají zřídka validováni ([[simulating-students]]). Přečtěte si [[making-simulated-students-behave-like-learners]], než uvěříte verdiktu [[simulation|simulátoru]].
+Simulování kohorty berte jako pokročilou volbu, ne jako výchozí. Simulovaní studenti mají tendenci pokrývat nejsnazší kvadrant skutečného chování studentů a po použití bývají zřídka validováni ([[simulating-students]]). Přečtěte si [[making-simulated-students-behave-like-learners|jak přimět simulovaného žáka, aby se choval jako skutečný žák?]], než uvěříte verdiktu [[simulation|simulátoru]].
 
 ## V čem se výzkumníci mýlí
 
@@ -129,7 +128,7 @@ AI bere z projektu práci. Případová studie za 115 dní našla rostoucí dele
 
 **„Nemůžeme auditovat proprietární model, takže není co vykazovat.“** PRISMA-LLM žádá zveřejnění implementace jako vrstvu oddělenou od hloubky hodnocení. Systém, verze, prompty, co zkontrolovali lidé a kde to selhalo, jsou vykazatelné i u uzavřeného modelu.
 
-**„Etická komise to nikdy neschválí.“** Přístup k modelům byl proprietární v 84,1 % zkoumaných článků, což znamená, že text studentů obvykle opouští vaši instituci. Sbírejte jen to, co vzdělávací účel potřebuje, ověřte, zda data studentů trénují modely dodavatele, a tam, kde je citlivost vysoká, dejte přednost lokálním nebo syntetickým datům. [[equity-ethics-pedagogical-safety-research]] pokrývá povinnosti v plné šíři.
+**„Etická komise to nikdy neschválí.“** Přístup k modelům byl proprietární v 84,1 % zkoumaných článků, což znamená, že text studentů obvykle opouští vaši instituci. Sbírejte jen to, co vzdělávací účel potřebuje, ověřte, zda data studentů trénují modely dodavatele, a tam, kde je citlivost vysoká, dejte přednost lokálním nebo syntetickým datům. [[equity-ethics-pedagogical-safety-research|Jak má výzkum AI]] pokrývá povinnosti v plné šíři.
 
 **„Bude to pomalejší než ruční práce.“** U malého projektu to tak často je. Argument pro to stojí na rozsahu ve velkém a argument proti přehánění stojí na stejné zprávě o 115 dnech.
 
@@ -147,4 +146,4 @@ AI bere z projektu práci. Případová studie za 115 dní našla rostoucí dele
 
 ## Kam dál
 
-Doprovodné otázky jsou [[evaluating-ai-interventions-methods]] o tom, jak měřit intervenci, [[reporting-interpreting-aied-research]] o vykazování systému a vlastního použití AI a [[research-gaps-aied]] o tom, kde je literatura tenká. [[equity-ethics-pedagogical-safety-research]] pokrývá data studentů a [[ai-assisted-educational-research]] je plná konceptuální stránka za touto otázkou.
+Doprovodné otázky jsou [[evaluating-ai-interventions-methods|jaké měřicí nástroje a výzkumné metody může pedagog použít k hodnocení intervencí souvisejících s AI?]] o tom, jak měřit intervenci, [[reporting-interpreting-aied-research|jaké jsou osvědčené postupy pro reportování a interpretaci výzkumu AI]] o vykazování systému a vlastního použití AI a [[research-gaps-aied|jaké jsou významné mezery]] o tom, kde je literatura tenká. [[equity-ethics-pedagogical-safety-research|Jak má výzkum AI]] pokrývá data studentů a [[ai-assisted-educational-research]] je plná konceptuální stránka za touto otázkou.

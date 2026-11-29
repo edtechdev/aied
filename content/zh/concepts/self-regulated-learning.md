@@ -29,12 +29,12 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [learners, metacognition, self-assessment, self-efficacy, scaffolding, feedback, feedback-literacy, help-seeking, motivation, cognitive-offloading, generative-ai, ai-literacy, self-directed-learning, agency, adaptive-learning, formative-assessment, learning-by-teaching, intelligent-tutoring, llm, retrieval-spacing-interleaving, cognitive-surrender, reflection, executive-function]
-connected_articles: [futterer-srl-genai-support-rct-2026, zhang-ai-self-regulated-learning-meta-analysis-2026, li-genai-dependency-effort-regulation-2026, fonteles-embodied-learning-human-in-the-loop-multimodal-2026, llm-math-homework-offloading-traces-2026, genai-curriculum-analytics-mapping-higher-ed-2026, aigc-affordance-student-self-regulation-2026, brunnstrom-ai-interaction-literacy-srl-2026, 5p-reflection-model-genai-2026, layer-sensitive-cognitive-offloading-writing-2026, reclaiming-epistemic-agency-co-agency-2026, de-barba-srl-genai-2026, rented-self-decoupling-performance-becoming-2026, song-genai-learning-partner-srl-over-time-2026, lim-bannert-student-regulation-genai-chatbot-2026, atif-dickson-deane-scaffold-shortcut-genai-srl-2026, viberg-efficiency-effectiveness-srl-llm-help-seeking-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, mejeh-fromm-srl-adaptive-learning-feedback-2026, banihashem-ai-srl-systematic-mapping-review-2025, yilmaz-genai-feedback-srl-online-higher-ed-2026, ai-anxiety-strategic-regulation-writing-2026, young-people-learning-generative-ai-rapid-review-2026, agentic-ai-pedagogical-best-practice-2026, decreasing-digital-distraction-college-online-learning-2026, mejia-domenzain-ml-findings-teachers-blended-2026, scan-framework-task-assignment-generative-ai-2025, learning-analytics-genai-secondary-writing-2026, alatoai-ai-learning-environments-self-regulation-2026, iqbal-human-genai-support-essay-revision-2026, melanou-genai-learning-dynamics-longitudinal-2026, genai-literacy-srl-special-education-2026, preservice-teachers-ai-support-innovative-competence-2026, genai-learning-procrastination-planned-behavior-2026, genai-srl-l2-writing-scale-2026, borchers-srl-language-generalization-2025, ai-project-hybrid-learning-self-regulated-2026, davis-ai-ta-forum-peer-co-regulation-2026, wang-genai-metacognitive-prompting-preconceptions-2026, gouroubera-genai-benin-2026, lasekan-chatbot-language-learning-partner-2026, wilder-adhd-ai-interview-eye-tracking-2025]
+connected_articles: [futterer-srl-genai-support-rct-2026, zhang-ai-self-regulated-learning-meta-analysis-2026, li-genai-dependency-effort-regulation-2026, fonteles-embodied-learning-human-in-the-loop-multimodal-2026, llm-math-homework-offloading-traces-2026, genai-curriculum-analytics-mapping-higher-ed-2026, aigc-affordance-student-self-regulation-2026, brunnstrom-ai-interaction-literacy-srl-2026, 5p-reflection-model-genai-2026, layer-sensitive-cognitive-offloading-writing-2026, reclaiming-epistemic-agency-co-agency-2026, de-barba-srl-genai-2026, rented-self-decoupling-performance-becoming-2026, song-genai-learning-partner-srl-over-time-2026, lim-bannert-student-regulation-genai-chatbot-2026, atif-dickson-deane-scaffold-shortcut-genai-srl-2026, viberg-efficiency-effectiveness-srl-llm-help-seeking-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, mejeh-fromm-srl-adaptive-learning-feedback-2026, banihashem-ai-srl-systematic-mapping-review-2025, yilmaz-genai-feedback-srl-online-higher-ed-2026, ai-anxiety-strategic-regulation-writing-2026, young-people-learning-generative-ai-rapid-review-2026, agentic-ai-pedagogical-best-practice-2026, decreasing-digital-distraction-college-online-learning-2026, mejia-domenzain-ml-findings-teachers-blended-2026, scan-framework-task-assignment-generative-ai-2025, learning-analytics-genai-secondary-writing-2026, alatoai-ai-learning-environments-self-regulation-2026, iqbal-human-genai-support-essay-revision-2026, melanou-genai-learning-dynamics-longitudinal-2026, genai-literacy-srl-special-education-2026, preservice-teachers-ai-support-innovative-competence-2026, genai-learning-procrastination-planned-behavior-2026, genai-srl-l2-writing-scale-2026, borchers-srl-language-generalization-2025, ai-project-hybrid-learning-self-regulated-2026, davis-ai-ta-forum-peer-co-regulation-2026, wang-genai-metacognitive-prompting-preconceptions-2026, gouroubera-genai-benin-2026, lasekan-chatbot-language-learning-partner-2026, wilder-adhd-ai-interview-eye-tracking-2025, mao-ai-practice-feedback-piano-self-regulated-2026, latha-gamification-srl-systematic-review-2026, liu-genai-srl-meta-analysis-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> 自我调节学习（self-regulated learning，SRL）把学习者描述为能以成功的方式塑造并发展自身认知与行为行动的主动参与者。人工智能工具既可以[[scaffolding|为]] SRL 的发展搭支架，也可能通过移除那些建构专长的调节要求，无意中把它短路。（[[scheu-mobile-chatbot-journaling-motivation-2026]]）（[[stanford-evidence-base-ai-k12-2026]]）纵向证据使这一区分更锐利：围绕人工智能工具进行反思性使用，能预测[[critical-thinking|批判性思维]]（β = 0.43），但不能预测知识增益，而单纯拥有工具访问权，两者都不改变。（[[melanou-genai-learning-dynamics-longitudinal-2026]]）
+> 自我调节学习（self-regulated learning，SRL）把学习者描述为能以成功的方式塑造并发展自身认知与行为行动的主动参与者。人工智能工具既可以[[scaffolding|为]] SRL 的发展搭支架，也可能通过移除那些建构专长的调节要求，无意中把它短路。（[[scheu-mobile-chatbot-journaling-motivation-2026|Scheu (2026)]]）（[[stanford-evidence-base-ai-k12-2026|Walker (2026)]]）纵向证据使这一区分更锐利：围绕人工智能工具进行反思性使用，能预测[[critical-thinking|批判性思维]]（β = 0.43），但不能预测知识增益，而单纯拥有工具访问权，两者都不改变。（[[melanou-genai-learning-dynamics-longitudinal-2026|Melanou et al. (2026)]]）
 
 ## 值得思考的问题
 
@@ -50,11 +50,11 @@ connected_articles: [futterer-srl-genai-support-rct-2026, zhang-ai-self-regulate
 
 SRL 是学习者通过三个相互关联的阶段主动管理自己学习的过程：
 
-1. **前思：**目标设定、策略规划、[[self-efficacy]]信念
+1. **前思：**目标设定、策略规划、[[self-efficacy|自我效能]]信念
 2. **表现：**策略部署、自我观察、[[cognitive-psychology|注意]]聚焦
-3. **自我反思：**[[self-assessment]]、因果归因、适应
+3. **自我反思：**[[self-assessment|自我评价]]、因果归因、适应
 
-熟练的自我调节学习者运用认知策略以提高成功率，并借助[[metacognition]]持续精修自己的学习过程。（[[scheu-mobile-chatbot-journaling-motivation-2026]]）
+熟练的自我调节学习者运用认知策略以提高成功率，并借助[[metacognition|元认知]]持续精修自己的学习过程。（[[scheu-mobile-chatbot-journaling-motivation-2026|Scheu (2026)]]）
 
 在一门技术中介课程中的实证工作确认了这些阶段的关联：在一项为期八周的自适应随机过程研究（194 名学生）中，行动前阶段的任务价值、自我效能、目标取向与积极情绪预测了行动阶段的调节行为，而消极情绪阻碍之；行动后阶段的满意度又前馈进下一个行动前阶段（[[mejeh-fromm-srl-adaptive-learning-feedback-2026|Mejeh 与 Fromm（2026）]]）。
 
@@ -66,7 +66,7 @@ SRL 是学习者通过三个相互关联的阶段主动管理自己学习的过�
 
 生成式人工智能在循环中的进入点决定其效应：把 Zimmerman 的前思、表现、反思阶段映射到人工智能中介的环境，一个"共同能动性"（co-agency）框架论证，进入点决定了工具是放大还是侵蚀学习者的控制感，而卸载只有在决定是刻意而非例行时才支持转化性学习（[[reclaiming-epistemic-agency-co-agency-2026|Poudyal（2026）]]）。
 
-一项针对 434 名[[special-education|特殊教育]]本科生的横断面调查测量了这样一条链：[[generative-ai|生成式人工智能]]素养与生成式人工智能辅助的自我调节学习行为正相关（总 B = 0.701），主要经由学习[[agency]]（B = 0.345）而非挑战性情绪（B = 0.061）传导（[[genai-literacy-srl-special-education-2026|Yang 等（2026）]]）。
+一项针对 434 名[[special-education|特殊教育]]本科生的横断面调查测量了这样一条链：[[generative-ai|生成式人工智能]]素养与生成式人工智能辅助的自我调节学习行为正相关（总 B = 0.701），主要经由学习[[agency|学习者自主性]]（B = 0.345）而非挑战性情绪（B = 0.061）传导（[[genai-literacy-srl-special-education-2026|Yang 等（2026）]]）。
 
 在[[shao-ai-vr-flipped-classroom-efl-2026|Shao、Tang 与 Ju（2026）]]的研究中，元认知自我调节是被测量的结果，而非假定：人工智能 VR 翻转课堂在提升成绩的同时也提升了它，且技术素养更高的学习者获益更多。
 
@@ -82,7 +82,7 @@ SRL 是学习者通过三个相互关联的阶段主动管理自己学习的过�
 
 ### 向教师传达 SRL 画像的仪表盘
 
-[[mejia-domenzain-ml-findings-teachers-blended-2026|Mejia-Domenzain 等（2026）]]把数字 SRL 支持延伸到教师一侧：他们的[[learning-analytics]]仪表盘（DashED）在混合课堂中向教师传达机器学习导出的自我调节学习画像，而教师如何依据这些画像行动依情境而定。在使用中，翻转课堂（大学）教师遵循顺序式探索，偏好课程层面的调整并在课上展示[[visualization|仪表盘]]；而职业院校教师反复回看汇总页，把该工具主要用于个别辅导。教师所提议的行动由被呈现的内容与他们的教学层级塑造，而非图表类型——大学教师偏好每周测验与课程调整，职业院校教师偏好直接的、个体化的辅导。这把这个仪表盘定位为教师调节其教学的支架，其设计需求因情境而异，而非存在单一最优界面。
+[[mejia-domenzain-ml-findings-teachers-blended-2026|Mejia-Domenzain 等（2026）]]把数字 SRL 支持延伸到教师一侧：他们的[[learning-analytics|学习分析]]仪表盘（DashED）在混合课堂中向教师传达机器学习导出的自我调节学习画像，而教师如何依据这些画像行动依情境而定。在使用中，翻转课堂（大学）教师遵循顺序式探索，偏好课程层面的调整并在课上展示[[visualization|仪表盘]]；而职业院校教师反复回看汇总页，把该工具主要用于个别辅导。教师所提议的行动由被呈现的内容与他们的教学层级塑造，而非图表类型——大学教师偏好每周测验与课程调整，职业院校教师偏好直接的、个体化的辅导。这把这个仪表盘定位为教师调节其教学的支架，其设计需求因情境而异，而非存在单一最优界面。
 
 面向学生的对应物则稀少得多：一块向 46 名中学生展示他们自己的生成式人工智能提示及其与模型回复文本重叠度的仪表盘，全班只有约三分之一的人打开过，使"自愿暴露"而非可视化本身成为约束性瓶颈（[[learning-analytics-genai-secondary-writing-2026|Fong 等（2026）]]）。
 
@@ -92,14 +92,14 @@ SRL 是学习者通过三个相互关联的阶段主动管理自己学习的过�
 
 | 原则 | 机制 | 对 SRL 的影响 | 对动机的影响 | 对投入的影响 |
 |---|---|---|---|---|
-| **基于范例的课程** | 为期 7 天的[[curriculum-design|课程]][[teacher-role]]反思日志，通过示范性回复来建模 | 提高感知胜任力与愉悦感 | **正向** | 持续正向 |
-| **[[llm]]日志助手** | [[llm|GPT]]-3.5 总结草稿、提出澄清问题、建议改写 | 未测量对 SRL 技能的直接效应 | **无效应** | 随时间上升（[[feedback|反馈回路]]） |
+| **基于范例的课程** | 为期 7 天的[[curriculum-design|课程]][[teacher-role|教师角色]]反思日志，通过示范性回复来建模 | 提高感知胜任力与愉悦感 | **正向** | 持续正向 |
+| **[[llm|大语言模型（LLM）]]日志助手** | [[llm|GPT]]-3.5 总结草稿、提出澄清问题、建议改写 | 未测量对 SRL 技能的直接效应 | **无效应** | 随时间上升（[[feedback|反馈回路]]） |
 
-**关键洞见：**该课程通过[[transfer-of-learning|技能迁移]]同时改善了 SRL 技能*与*内在动机，而助手只改善了投入，未影响动机。（[[scheu-mobile-chatbot-journaling-motivation-2026]]）
+**关键洞见：**该课程通过[[transfer-of-learning|技能迁移]]同时改善了 SRL 技能*与*内在动机，而助手只改善了投入，未影响动机。（[[scheu-mobile-chatbot-journaling-motivation-2026|Scheu (2026)]]）
 
 ## 人工智能工具与 SRL–动机互馈环路
 
-SRL 理论的一条基础原则是：自我[[regulation]]技能与[[motivation]]构成**互惠关系**：
+SRL 理论的一条基础原则是：自我[[regulation|教育中的人工智能监管]]技能与[[motivation|动机]]构成**互惠关系**：
 
 - 更好的 SRL → 更成功的学习 → 更高的自我效能 → 更强的动机
 - 更高的动机 → 更努力的投入 → 更好的 SRL 实践
@@ -111,25 +111,25 @@ SRL 理论的一条基础原则是：自我[[regulation]]技能与[[motivation]]
 
 ### 把对生成式人工智能的策略性调节当作 SRL
 
-[[ai-anxiety-strategic-regulation-writing-2026|Kim（2026）]]把[[writing-education|学术写作]]中有效的[[generative-ai|生成式人工智能]]使用重新框定为**策略性调节**——一种已付诸行动的 SRL 实践：验证、修订、选择性采纳或拒绝人工智能输出。在一项对 107 名学生的[[mixed-methods-research|混合方法]]研究中，更高的[[anxiety-and-stress|人工智能焦虑]]与验证和修订正相关（β=.24），而评价性能力预测主动修订与选择性整合（β=.46）。学生聚为四种调节类型——不加批判的依赖（18.7%）、选择性整合（34.6%）、评价性转化（31.8%）与策略性拒绝（14.9%）——这表明[[ai-literacy]]在[[higher-ed]]中起的作用与其说是"接受"，不如说是扎根于[[evaluative-judgment]]与[[ethics|伦理]]责任的调节胜任力。这把 SRL 定位为区分批判性与不加批判的人工智能使用的核心机制。
+[[ai-anxiety-strategic-regulation-writing-2026|Kim（2026）]]把[[writing-education|学术写作]]中有效的[[generative-ai|生成式人工智能]]使用重新框定为**策略性调节**——一种已付诸行动的 SRL 实践：验证、修订、选择性采纳或拒绝人工智能输出。在一项对 107 名学生的[[mixed-methods-research|混合方法]]研究中，更高的[[anxiety-and-stress|人工智能焦虑]]与验证和修订正相关（β=.24），而评价性能力预测主动修订与选择性整合（β=.46）。学生聚为四种调节类型——不加批判的依赖（18.7%）、选择性整合（34.6%）、评价性转化（31.8%）与策略性拒绝（14.9%）——这表明[[ai-literacy|AI 素养]]在[[higher-ed|高等教育]]中起的作用与其说是"接受"，不如说是扎根于[[evaluative-judgment|评价性判断力]]与[[ethics|伦理]]责任的调节胜任力。这把 SRL 定位为区分批判性与不加批判的人工智能使用的核心机制。
 
 对工具的治理本身是一个可测量的侧面：一项针对中国 EFL 学习者的两波验证（EFA N = 305；CFA N = 342）分离出六个调节维度，并把*环境调节*——核查生成输出的准确性、筛选被推荐的资源、设定依赖的边界——单独列为一个维度（[[genai-srl-l2-writing-scale-2026|Wang、Zhang 与 Zhang（2026）]]）。
 
 先分类，再委派：[[scan-framework-task-assignment-generative-ai-2025|Tsim 与 Gutoreva（2025）]]把自我调节变成一套逐任务的规程——把每个子任务标记为替代（Substitute）、补充（Complement）、辅助（Aid）或不可谈判（Non-negotiable），在一则简短的元认知说明中为其辩护，并保存提示、草稿与人工修订的审计轨迹——循环重复，使一项任务的分配为下一项提供信息。
 **每一条提示都是一道调节痕迹。**把来自 23 名学生的 429 条提示当作自我调节学习事件来读，结果显示结构组合随任务设计而变化，而 59 份提交中有 53 份与模型输出贴近，从而把调节定位在交互之中，而非产物之中（[[llm-math-homework-offloading-traces-2026|Kontorovich 与 Wallach（2026）]]）。
-**把互动本身当作调节的对象。**[[brunnstrom-ai-interaction-literacy-srl-2026|Brunnström 与 Palmqvist（2026）]]从另一个方向记录了同样的调节要求：在一项八轮的演示中，学生用聊天机器人准备一项[[summative-assessment|考试]]的带回家作答，人工智能的默认输出停留在 SOLO 分类法的*[[quantitative-research|量化]]*、多结构一端——打磨得可以交卷，教学上却很单薄——只有经过反复的元层级干预（"这信息量太大了，能压缩一下吗？"）之后，才抵达一个可用的三步学习循环。他们的结论是：有成效的使用要求"恰好是这项工具本应支持的那些自我调节技能"：学习者必须设定增量目标、请求难度调整，并在学科内容之上反思自己尚未理解之处。他们把这一能力命名为[[ai-literacy|人工智能互动素养]]，并把脱离工具视为一种正当的调节决定，而非坚持力上的失败（[[metacognition]]）。
+**把互动本身当作调节的对象。**[[brunnstrom-ai-interaction-literacy-srl-2026|Brunnström 与 Palmqvist（2026）]]从另一个方向记录了同样的调节要求：在一项八轮的演示中，学生用聊天机器人准备一项[[summative-assessment|考试]]的带回家作答，人工智能的默认输出停留在 SOLO 分类法的*[[quantitative-research|量化]]*、多结构一端——打磨得可以交卷，教学上却很单薄——只有经过反复的元层级干预（"这信息量太大了，能压缩一下吗？"）之后，才抵达一个可用的三步学习循环。他们的结论是：有成效的使用要求"恰好是这项工具本应支持的那些自我调节技能"：学习者必须设定增量目标、请求难度调整，并在学科内容之上反思自己尚未理解之处。他们把这一能力命名为[[ai-literacy|人工智能互动素养]]，并把脱离工具视为一种正当的调节决定，而非坚持力上的失败（[[metacognition|元认知]]）。
 
-- **满意不等于自我调节。**[[aigc-affordance-student-self-regulation-2026|Liang 等（2026）]]调查了 689 名产教融合项目的本科生，检验了一个序列中介模型：人工智能生成内容的感知可供性提高 AIGC[[self-efficacy]]（beta = 0.583），并经由它提高学习[[motivation]]（beta = 0.565）与自我调节学习（beta = 0.250），其中动机是 SRL 最重的单一预测因子（beta = 0.527）。承重的负面结果与这些路径并存：[[feedback|人工智能评估反馈]]的质量强烈预测了满意度（beta = 0.712），但不预测自我效能（beta = 0.131），而满意度对自我调节学习没有显著影响（beta = 0.032）。因此，一个讨人喜欢、运转良好的助手，并不能证明调节得到了改善——机制经由信心与动机运行，而不经由学习者对工具的体验。
+- **满意不等于自我调节。**[[aigc-affordance-student-self-regulation-2026|Liang 等（2026）]]调查了 689 名产教融合项目的本科生，检验了一个序列中介模型：人工智能生成内容的感知可供性提高 AIGC[[self-efficacy|自我效能]]（beta = 0.583），并经由它提高学习[[motivation|动机]]（beta = 0.565）与自我调节学习（beta = 0.250），其中动机是 SRL 最重的单一预测因子（beta = 0.527）。承重的负面结果与这些路径并存：[[feedback|人工智能评估反馈]]的质量强烈预测了满意度（beta = 0.712），但不预测自我效能（beta = 0.131），而满意度对自我调节学习没有显著影响（beta = 0.032）。因此，一个讨人喜欢、运转良好的助手，并不能证明调节得到了改善——机制经由信心与动机运行，而不经由学习者对工具的体验。
 
 **依赖经由努力调节起作用，而非使用量。** 在一项对 982 名本科生的调查中，[[cognitive-offloading|生成式 AI 依赖]]预测了更低的努力调节（β = −0.257），后者又预测了[[learning-gains|感知学习结果]]（β = 0.497），形成一条负向间接路径（β = −0.128），而使用频率的总关联不显著（[[li-genai-dependency-effort-regulation-2026|Li、Zhang 与 Yang（2026）]]）。
 
 ### 面向生成式人工智能的反思作为 SRL
 
-[[5p-reflection-model-genai-2026|5P 反思模型（Kadel 等，2026）]]把结构化反思重新置于生成式人工智能时代的中心，作为一种已付诸行动的 SRL 实践。SRL 只把反思当作其循环中的一个阶段；实践本身——提示、日志、[[eportfolio|档案袋]]与被评分的反思文本——由[[reflection|反思]]页面承载，该页也说明了它与[[metacognition|元认知]]和[[self-assessment|自我评估]]的区别。学习者日益与人工智能共同创造意义，传统反思模型难以验证学生究竟做了什么。5P 模型（目的 Purpose、过程 Process、产物 Product、陷阱 Pitfalls、计划 Plan）融合了由前思驱动的目标设定、行动中的反思（记录提示与迭代）、对行动的反思（对照外部来源验证概率性输出）、一个针对[[hallucination-risk|幻觉]]、[[academic-integrity|抄袭]]与[[cognitive-offloading|过度依赖]]的显式陷阱阶段，以及一个前瞻性的计划——并把情绪监控嵌入全程。其"过程重于产物"的哲学把对[[human-ai-collaboration|人机互动]]的结构化记录，当作保住真实性、[[agency]]与[[metacognition|元认知]]深度的调节要求，把面向生成式人工智能的反思定位为自我调节的支架，而非其替代品。
+[[5p-reflection-model-genai-2026|5P 反思模型（Kadel 等，2026）]]把结构化反思重新置于生成式人工智能时代的中心，作为一种已付诸行动的 SRL 实践。SRL 只把反思当作其循环中的一个阶段；实践本身——提示、日志、[[eportfolio|档案袋]]与被评分的反思文本——由[[reflection|反思]]页面承载，该页也说明了它与[[metacognition|元认知]]和[[self-assessment|自我评估]]的区别。学习者日益与人工智能共同创造意义，传统反思模型难以验证学生究竟做了什么。5P 模型（目的 Purpose、过程 Process、产物 Product、陷阱 Pitfalls、计划 Plan）融合了由前思驱动的目标设定、行动中的反思（记录提示与迭代）、对行动的反思（对照外部来源验证概率性输出）、一个针对[[hallucination-risk|幻觉]]、[[academic-integrity|抄袭]]与[[cognitive-offloading|过度依赖]]的显式陷阱阶段，以及一个前瞻性的计划——并把情绪监控嵌入全程。其"过程重于产物"的哲学把对[[human-ai-collaboration|人机互动]]的结构化记录，当作保住真实性、[[agency|学习者自主性]]与[[metacognition|元认知]]深度的调节要求，把面向生成式人工智能的反思定位为自我调节的支架，而非其替代品。
 
 ## 与辅导专门设计的关系
 
-[[stanford-evidence-base-ai-k12-2026|面向辅导的人工智能]]与 SRL 优先的设计一致：它提供保留[[agency]]并要求策略性自我调节的渐退式支架。通用人工智能往往把调节要求整个移除。（[[stanford-evidence-base-ai-k12-2026]]）
+[[stanford-evidence-base-ai-k12-2026|面向辅导的人工智能]]与 SRL 优先的设计一致：它提供保留[[agency|学习者自主性]]并要求策略性自我调节的渐退式支架。通用人工智能往往把调节要求整个移除。（[[stanford-evidence-base-ai-k12-2026|Walker (2026)]]）
 
 例如：
 - Bastani 等的辅导专用[[conversational-ai|聊天机器人]]保留了逐步推理（SRL 要求）
@@ -139,13 +139,13 @@ SRL 理论的一条基础原则是：自我[[regulation]]技能与[[motivation]]
 
 一项对 34 项研究（91 个效应量）的元分析估计，基于 AI 的干预把自我调节学习提高了 g = 0.76，其中资源管理（g = 0.93）大于元认知策略（0.73）或认知策略（0.48）。工具类型与教学角色调节了该效应；是否为生成式 AI、学科、干预时长与 SRL 测量方式则没有（[[zhang-ai-self-regulated-learning-meta-analysis-2026|Zhang 等，2026]]）。
 
-- **混杂的证据与校准缺口。**一项对 PreK-12 生成式人工智能研究的快速综述发现，受支持任务中获得的元认知增益，在支持撤除后往往不能持续，且生成式人工智能能在持久学习缺席的情况下提高[[self-report-measures|感知学习]]（即校准缺口——尽管保持率更弱，学生仍偏好生成式人工智能而非记笔记）。学生需要显式的、适合其发展阶段的训练，来决定什么该委派、何时独立努力才要紧。（[[young-people-learning-generative-ai-rapid-review-2026]]）
+- **混杂的证据与校准缺口。**一项对 PreK-12 生成式人工智能研究的快速综述发现，受支持任务中获得的元认知增益，在支持撤除后往往不能持续，且生成式人工智能能在持久学习缺席的情况下提高[[self-report-measures|感知学习]]（即校准缺口——尽管保持率更弱，学生仍偏好生成式人工智能而非记笔记）。学生需要显式的、适合其发展阶段的训练，来决定什么该委派、何时独立努力才要紧。（[[young-people-learning-generative-ai-rapid-review-2026|Arthars (2026)]]）
 - **SRL 很少成为主动的目标。**一项覆盖 394 项生成式人工智能高等教育研究的综述发现，自我调节学习与反思既属于最少被付诸行动的用途，也属于最少被作为目标的结局（[[mapping-genai-higher-ed-scoping-review|Lin 等（2026）]]）。
 - **[[agentic-ai|能动性]]主动性对自我调节的张力。**[[agentic-ai-pedagogical-best-practice-2026|Woollaston 等（2026）]]指出，代理自动完成任务的部分越多，学习者所做的自我调节认知工作就越少——因此设计应让学习者控制代理的启动（动态的、渐退的支架），以保住自我调节能力，而不是把它外包出去。
-- **自我调节塑造人工智能编程助手的使用。**[[computational-thinking-aica-2026|一项对人工智能编程助手的研究]]发现，高[[computational-thinking]]的学生表现出更强的自我调节连贯性（规划–执行–自我反思），并用 AICA 来理解代码；而低 CT 学生用它即时检索答案。
+- **自我调节塑造人工智能编程助手的使用。**[[computational-thinking-aica-2026|一项对人工智能编程助手的研究]]发现，高[[computational-thinking|计算思维]]的学生表现出更强的自我调节连贯性（规划–执行–自我反思），并用 AICA 来理解代码；而低 CT 学生用它即时检索答案。
 - **SRL 与[[online-teaching-and-learning|在线学习]]中更低的数字分心共现。**[[decreasing-digital-distraction-college-online-learning-2026|Shi 等（2026）]]用无监督数据挖掘考察了 530 名大学生，发现 SRL 策略——目标设定、环境结构化与时间管理——在[[online-teaching-and-learning|在线学习]]中与更低的数字分心最为一贯地共现，并与"学习者–讲师"和"学习者–内容"的投入一同出现。该发现把具体的 SRL 训练定位为一项高杠杆的专注在线学习干预。
 - **元认知意识，而非工具访问权，是自适应 STEM 表现最强的驱动因素。**[[alatoai-ai-learning-environments-self-regulation-2026|Alatoai 与 Alshahri（2026）]]在沙特阿拉伯编制并验证了 AI-STEM-MLCS（649 名中学生；CFI = 0.983，RMSEA = 0.019；McDonald's ω = 0.888 到 0.905），发现其四个维度解释了自我调节学习表现中 68% 的方差（R² = 0.68）。基于人工智能的元认知意识是最强的预测因子（β = 0.38，p < 0.001），其次是认知迁移与适应性（β = 0.29，p = 0.008）和人工智能增强的自我调节学习（β = 0.21，p = 0.040），而创造性与批判性人工智能–STEM 推理不预测该效标（β = 0.14，p = 0.135）。作者把这一模式解读为证据：[[adaptive-learning|自适应]]反馈主要是通过[[prompt-engineering|提示]]学习者检视错误、重新校准并复用策略来提高 STEM 表现的，因此该工具作为"定位元学习缺口"的诊断手段，比作为单一全局总分更好。它是一个仅在一个国家体系中验证过的[[self-report-measures|自陈]]量表，因此这些系数是暂定的。
-- **外部支持可以绕过学习者自己的元认知判断。**[[iqbal-human-genai-support-essay-revision-2026|Iqbal 等（2026）]]跟踪了 87 名 EFL 学生在[[generative-ai|生成式人工智能]]（ChatGPT 4.0）、人类专家或无支持条件下修订一篇论文。支持条件是学生所选修订策略最强的相关因素（Cramér's V = 0.668），远超来自前一项写作任务的延续（V = 0.333），而元认知判断准确度（p = 0.172）、写作技能（p = 0.261）与[[motivation]]（p = 0.683）都不相关。元认知判断只在没有支持可用时才与策略相关（置换检验 p = 0.0460）。有生成式人工智能支持的学生获益最多（在减少求助策略下平均约 4 分，而同一策略在人类专家支持下为 −0.5 分），然而没有任何修订策略与分数变化相关（H(3) = 3.895，p = 0.273），因此增益来自工具而非更好的自我调节。作者的取向是：生成式人工智能应促使学习者反思自己的修订策略，而不是直接提供帮助。
+- **外部支持可以绕过学习者自己的元认知判断。**[[iqbal-human-genai-support-essay-revision-2026|Iqbal 等（2026）]]跟踪了 87 名 EFL 学生在[[generative-ai|生成式人工智能]]（ChatGPT 4.0）、人类专家或无支持条件下修订一篇论文。支持条件是学生所选修订策略最强的相关因素（Cramér's V = 0.668），远超来自前一项写作任务的延续（V = 0.333），而元认知判断准确度（p = 0.172）、写作技能（p = 0.261）与[[motivation|动机]]（p = 0.683）都不相关。元认知判断只在没有支持可用时才与策略相关（置换检验 p = 0.0460）。有生成式人工智能支持的学生获益最多（在减少求助策略下平均约 4 分，而同一策略在人类专家支持下为 −0.5 分），然而没有任何修订策略与分数变化相关（H(3) = 3.895，p = 0.273），因此增益来自工具而非更好的自我调节。作者的取向是：生成式人工智能应促使学习者反思自己的修订策略，而不是直接提供帮助。
 - **反思性使用追踪批判性思维，而非知识增益。**[[melanou-genai-learning-dynamics-longitudinal-2026|Melanou 等（2026）]]在为期九周的课程中跟踪了三个平行的商业信息学班级（N = 87），每组的知识都在上升（F(1, 50) = 29.87，p < 0.001，η²p = 0.374），且没有人工智能优势、没有时间×组交互、没有马太效应（F(1, 48) = 2.46，p = 0.124；BF01 = 8.70）。反思性使用（在采纳人工智能输出前核查来源并加以验证）在人工智能条件下显著更高（3.72 对 2.82；F(1, 40) = 20.21，p < 0.001），并预测批判性思维（β = 0.43，p < 0.001）而非知识增益——后者由相关认知负荷预测（β = 0.51，p = 0.001）。实践解读是：人工智能访问权本身不是一种干预，其元认知回报在推理质量上先于在测验分数上显现。
 
 - **结构，而非人工智能本身，驱动 SRL 增益。** 把 Zimmerman 的阶段映射到以 AI 作为[[scaffolding|元认知脚手架]]的[[project-based-learning|项目式]]混合教学上，产生了 0.72 的 N-Gain，而常规教学为 0.28（t = 8.47，p < 0.001，[[ai-project-hybrid-learning-self-regulated-2026|Priyambudi 等（2026）]]），他们论证 AI 只有在任务结构之内才强化自我调节——无结构的使用有招致元认知懒惰的风险。
@@ -159,18 +159,18 @@ SRL 理论的一条基础原则是：自我[[regulation]]技能与[[motivation]]
 
 一组 Learning Letters 研究（2026）汇聚在一个核心张力上：[[generative-ai|生成式人工智能]]可以支撑、短路或与自我调节结成伙伴，取决于设计以及学习者如何调节它的使用。证据指向 SRL 本身——而非工具——才是决定性变量。
 
-- **[[viberg-efficiency-effectiveness-srl-llm-help-seeking-2026|Viberg 等]]**发现，大语言模型被编织进一个*分层的[[help-seeking]]生态*，而非取代人类支持：学生先独立尝试任务，然后把 ChatGPT 当作低门槛的第一步，找同伴协商概念，就高风险问题请教讲师。他们偏好**工具性求助**（提示、分步指导）胜过**执行性求助**（直接答案），行使有选择的[[trust]]并对照课程材料验证输出——这一四阶段过程（判断是否需要帮助、选择向谁求助、决定帮助的类型、评判所获帮助）可以被测量并教授。
-- **[[atif-dickson-deane-scaffold-shortcut-genai-srl-2026|Atif 与 Dickson-Deane]]**把生成式人工智能的使用框定为**[[cognitive-offloading]]**，它可以是*搭了支架的*（学习者批判并改编人工智能输出，保有[[agency]]与意义建构），也可以是*替代性的*（学习者几乎不加验证就接受输出，把控制权让给工具）。在一项对 267 名 IT 研究生的研究中，同一工具可以支撑也可以短路 SRL，取决于学习者策略——自信的用户在目标设定与监控中表现出能动性；较不自信的用户则把生成式人工智能看作捷径或不当行为。
+- **[[viberg-efficiency-effectiveness-srl-llm-help-seeking-2026|Viberg 等]]**发现，大语言模型被编织进一个*分层的[[help-seeking|求助行为（Help-Seeking）]]生态*，而非取代人类支持：学生先独立尝试任务，然后把 ChatGPT 当作低门槛的第一步，找同伴协商概念，就高风险问题请教讲师。他们偏好**工具性求助**（提示、分步指导）胜过**执行性求助**（直接答案），行使有选择的[[trust|信任]]并对照课程材料验证输出——这一四阶段过程（判断是否需要帮助、选择向谁求助、决定帮助的类型、评判所获帮助）可以被测量并教授。
+- **[[atif-dickson-deane-scaffold-shortcut-genai-srl-2026|Atif 与 Dickson-Deane]]**把生成式人工智能的使用框定为**[[cognitive-offloading|认知外包]]**，它可以是*搭了支架的*（学习者批判并改编人工智能输出，保有[[agency|学习者自主性]]与意义建构），也可以是*替代性的*（学习者几乎不加验证就接受输出，把控制权让给工具）。在一项对 267 名 IT 研究生的研究中，同一工具可以支撑也可以短路 SRL，取决于学习者策略——自信的用户在目标设定与监控中表现出能动性；较不自信的用户则把生成式人工智能看作捷径或不当行为。
 - **[[lim-bannert-student-regulation-genai-chatbot-2026|Lim 与 Bannert]]**具体展示了风险：学生自愿使用了一款生成式人工智能聊天机器人（73%）并在论文上得分更高，但他们把理解与综合卸载给了它（让聊天机器人"只提取主要意思"），几乎没有进行任何规划或监控——把关键的调节决策外包了出去。这反映了一种**产出赤字**：学生拥有 SRL 知识，却不能自发地部署它，因此生成式人工智能工具应在查询显示卸载时提示反思（一个监控支架）。
-- **[[song-genai-learning-partner-srl-over-time-2026|Song 等]]**论证，SRL 既是一种**稳定的性向**，也是一种**动态的状态**：个体基线前后一致，但元认知知识与[[well-being]]在一学期内系统性下降，由评估截止日期驱动。他们表明，当生成式人工智能获得个人的、时间性的与情境性的数据时，它可以充当依情境而知的**[[pedagogical-agent|学习伙伴]]**——支持学生而不取代他们的努力。这反驳了仅凭基线性向做"一次适用所有人"式[[personalized-learning|个性化]]。
+- **[[song-genai-learning-partner-srl-over-time-2026|Song 等]]**论证，SRL 既是一种**稳定的性向**，也是一种**动态的状态**：个体基线前后一致，但元认知知识与[[well-being|幸福感（Well-Being）]]在一学期内系统性下降，由评估截止日期驱动。他们表明，当生成式人工智能获得个人的、时间性的与情境性的数据时，它可以充当依情境而知的**[[pedagogical-agent|学习伙伴]]**——支持学生而不取代他们的努力。这反驳了仅凭基线性向做"一次适用所有人"式[[personalized-learning|个性化]]。
 - **[[de-barba-srl-genai-2026|de Barba]]**从理论上扩展 SRL，论证该领域已收窄到面向任务的调节，以及教育技术中可优化的行为代理。该文提出一个跨尺度的**学习者自主性**说明——调节（任务之内）、整合（跨时间与情境）、定位（批判性地相对于框定学习的条件）——作为算法中介环境的设计取向。
-- **自我调节缓冲但不能抵消卸载的伤害。**[[layer-sensitive-cognitive-offloading-writing-2026|Chen（2026）]]显示，在生成式人工智能辅助的写作中，自我调节式写作削弱——但不消除——深度[[cognitive-offloading]]与无人工智能的独立结果之间的负向关联：卸载×SRL 的交互为正（B = 0.22），把伤害的斜率从 −0.54（低 SRL）拉平到 −0.33（高 SRL），但没有抵消它。一项"有限支持"条件——把委派限度与强制性反思配对——产生了最强的独立表现，证据是：元认知调节部分保护了学习者，却无法完全补偿把认知工作本身委派出去。
+- **自我调节缓冲但不能抵消卸载的伤害。**[[layer-sensitive-cognitive-offloading-writing-2026|Chen（2026）]]显示，在生成式人工智能辅助的写作中，自我调节式写作削弱——但不消除——深度[[cognitive-offloading|认知外包]]与无人工智能的独立结果之间的负向关联：卸载×SRL 的交互为正（B = 0.22），把伤害的斜率从 −0.54（低 SRL）拉平到 −0.33（高 SRL），但没有抵消它。一项"有限支持"条件——把委派限度与强制性反思配对——产生了最强的独立表现，证据是：元认知调节部分保护了学习者，却无法完全补偿把认知工作本身委派出去。
 
 **"租用"在 Winne 模型中的位置。**[[rented-self-decoupling-performance-becoming-2026|de Barba（2026）]]把机制映射到 SRL 上，视之为系统替学习者执行的操作：注意、监控与评价性判断由工具行使，僵局靠搜索而非学习者自己的"若–则，否则"选择来消解，而学习者据此判断的标准是借来的而非自建的。学习者相信自己拥有、实则由工具持有的能力——*隐性租用*——会压制本应触发调节的错误信号；十条命题指明了该检验什么，包括领域适应中的更大代价，以及标准向模型自身参照点的漂移。
 
 总体教训：**SRL 是区分批判性与不加批判的人工智能使用的核心机制。**生成式人工智能究竟是支架、捷径还是伙伴，取决于学习者的调节能力，以及工具是否被设计成保留（而非移除）那些建构专长的调节要求。
 
-哪种支持在场，决定哪个中介承载这一关联：在 3,003 名中国职前教师中，感知到的人工智能工具支持主要通过人工智能[[self-efficacy]]（占该路径总效应的 60.88%）通向创新胜任力，而感知到的学校智慧环境支持主要通过自我调节学习（29.64% 对 18.60%）（[[preservice-teachers-ai-support-innovative-competence-2026|Liu 等（2026）]]）。
+哪种支持在场，决定哪个中介承载这一关联：在 3,003 名中国职前教师中，感知到的人工智能工具支持主要通过人工智能[[self-efficacy|自我效能]]（占该路径总效应的 60.88%）通向创新胜任力，而感知到的学校智慧环境支持主要通过自我调节学习（29.64% 对 18.60%）（[[preservice-teachers-ai-support-innovative-competence-2026|Liu 等（2026）]]）。
 
 学生在报告感知到的成绩提升的同时，也报告了更多拖延（β = 0.525）；这区分了因 AI 可用而推迟学习任务，与借助 AI 的帮助而推迟学习任务——这是单一的自我调节分数无法承载的区分（[[gouroubera-genai-benin-2026|Gouroubera 等，2026]]）。
 
@@ -184,12 +184,12 @@ SRL 理论的一条基础原则是：自我[[regulation]]技能与[[motivation]]
 
 ## 模拟游戏中的会话代理与 SRL
 
-- **游戏中支持自我调节学习的会话代理。**Wenzel、Geiger 与 Liening（2026）表明，一款商业[[simulation]]游戏中的人工智能会话代理（Lara）可以通过基于指标的形成性（[[formative-assessment|formative]]）反馈、按需指导与结构化反思来支持自我调节学习——这针对的是模拟游戏常见的局限：提供的形成性反馈与反思提示有限。面向师范生和 BSG 参与者的评估报告了该代理在认知与[[community-of-inquiry|社会]]存在感及其自我调节支持上的积极感知。
+- **游戏中支持自我调节学习的会话代理。**Wenzel、Geiger 与 Liening（2026）表明，一款商业[[simulation|模拟]]游戏中的人工智能会话代理（Lara）可以通过基于指标的形成性（[[formative-assessment|formative]]）反馈、按需指导与结构化反思来支持自我调节学习——这针对的是模拟游戏常见的局限：提供的形成性反馈与反思提示有限。面向师范生和 BSG 参与者的评估报告了该代理在认知与[[community-of-inquiry|社会]]存在感及其自我调节支持上的积极感知。
 
 ## 自动化的 SRL 检测：什么能迁移，什么不能
 
 - **基于嵌入的 SRL 分类器能在同一领域内跨语言迁移，但不能跨领域。**一项针对 26 名学生（[[chemistry-education|化学]]与形式逻辑；以 Winne-and-Hadwin 模型编码的出声思维协议）的研究发现，在英语上训练的嵌入模型（text-embedding-3-small）以约 0.8 的 AUC 对德语 SRL 进行分类，退化约 0.1，唯有 enacting 例外（约 0.7）。跨领域迁移失败：从化学到逻辑降至约 0.6，enacting 降至随机水平（约 0.5），起约束作用的是领域壁垒而非语言。
-- **三种失败模式解释了迁移在何处断裂。**（1）概念按日常含义而非领域含义消解——"cancel" 对化学中的 "kürzen"——破坏了 enact 分类。（2）拟人化——不熟悉重度脚手架导师的德语学生把它当作人来称呼，产生分布外语句；迁移在脚手架较轻的平台上更好。（3）读提示与制定计划的歧义——没有日志数据，模型分不清读取一条元认知提示与制定计划。认识到错误在所有条件下都是稳健的——注意到自己错了是与语境无关的。修法：领域术语用专家词典或[[llm-training-and-fine-tuning|微调]]；提示用日志数据。（[[borchers-srl-language-generalization-2025]]）
+- **三种失败模式解释了迁移在何处断裂。**（1）概念按日常含义而非领域含义消解——"cancel" 对化学中的 "kürzen"——破坏了 enact 分类。（2）拟人化——不熟悉重度脚手架导师的德语学生把它当作人来称呼，产生分布外语句；迁移在脚手架较轻的平台上更好。（3）读提示与制定计划的歧义——没有日志数据，模型分不清读取一条元认知提示与制定计划。认识到错误在所有条件下都是稳健的——注意到自己错了是与语境无关的。修法：领域术语用专家词典或[[llm-training-and-fine-tuning|微调]]；提示用日志数据。（[[borchers-srl-language-generalization-2025|Borchers (2025)]]）
 
 - **浅层线索在[[curriculum-design|课程]]映射中过度归因调节。**给定评估描述后，GPT-o3-mini 把对截止日期或排程的提及读作自我调节技能的证据；自我管理由此被过度识别，其与专家权重的吻合度从 0.53 到 −0.03 不等（[[genai-curriculum-analytics-mapping-higher-ed-2026|Jayalath 等，2026]]）。
 - **结构化的提问链把提示变成调节。**在一项 83 名本科生的准实验中，两种提问链条件都比自由提问产生了更多的学习策略与监控行为（χ² = 6.551，p = .038），并在元认知意识与成绩上得分更高（F = 3.406，p = .038；F = 3.807，p = .035），而链的形式之间没有差异（[[question-chain-prompting-srl-metacognition-2026|Lin 等，2026]]）。起作用的正是排序。

@@ -25,7 +25,7 @@ connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-educat
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **技术（Technologies）** — 为教育中 AI 系统提供动力的模型、架构与方法，以及知识库对技术层覆盖的总括概念。[[pedagogy]] 与 [[learning-theories]] 关乎*教与学如何发生*，[[ai-ed-evaluation]] 关乎*AI 是否有效*，而本页锚定的是*技术*这一脉：那些 AI 系统（[[llm|大语言模型]]、[[generative-ai|生成式 AI]]、[[multimodal|多模态模型]]、[[educational-robotics|机器人]]）以及用于构建、控制与部署它们的技术（[[prompt-engineering]]、[[rag|检索增强生成]]、[[reinforcement-learning]]、[[educational-nlp]]、[[knowledge-graph|知识图谱]]、[[agentic-ai|智能体编排]]）。
+> **技术（Technologies）** — 为教育中 AI 系统提供动力的模型、架构与方法，以及知识库对技术层覆盖的总括概念。[[pedagogy|教学法与教学策略]] 与 [[learning-theories|学习理论]] 关乎*教与学如何发生*，[[ai-ed-evaluation|人工智能教育评价]] 关乎*AI 是否有效*，而本页锚定的是*技术*这一脉：那些 AI 系统（[[llm|大语言模型]]、[[generative-ai|生成式 AI]]、[[multimodal|多模态模型]]、[[educational-robotics|机器人]]）以及用于构建、控制与部署它们的技术（[[prompt-engineering|提示工程]]、[[rag|检索增强生成]]、[[reinforcement-learning|强化学习]]、[[educational-nlp|教育NLP]]、[[knowledge-graph|知识图谱]]、[[agentic-ai|智能体编排]]）。
 
 ## 值得思考的问题
 
@@ -45,7 +45,7 @@ connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-educat
 ## 教育中的 AI 系统
 
 - **大语言模型（LLM）。** 多数现代 [[ai-education|AIED]] 的计算骨干——[[llm|LLM]] 生成类人文本，用于辅导、考核与内容生成，是知识库中被引用最多的技术。[[llm-training-and-fine-tuning|训练与微调]]把通用 LLM 适配为教育用途。
-- **生成式 AI。** 更广的一类系统，产出文本、代码、图像与其他内容——[[generative-ai|生成式 AI]]（主要由 LLM 驱动）是当前这波 [[ai-education|AIED]] 研究背后的技术。另见 [[multimodal|多模态模型]]（文本、图像、音频）与 [[simulation]]。
+- **生成式 AI。** 更广的一类系统，产出文本、代码、图像与其他内容——[[generative-ai|生成式 AI]]（主要由 LLM 驱动）是当前这波 [[ai-education|AIED]] 研究背后的技术。另见 [[multimodal|多模态模型]]（文本、图像、音频）与 [[simulation|模拟]]。
 - **机器人与[[embodied-learning|具身]]系统。** [[educational-robotics|教育中的机器人]]增添了具身的、常是[[community-of-inquiry|社会性]]的在场——用于[[computational-thinking|计算思维]]的可编程套件，以及用于辅导、[[storytelling-in-education|讲故事]]与角色扮演的人形/社交机器人。机器人是一条独特的技术脉络，与 [[agentic-ai|智能体式 AI]] 和 [[human-in-the-loop-ai|人在环]]设计交叠。
 - **基于知识的系统。** [[knowledge-graph|知识图谱]]与 [[educational-nlp|教育 NLP]]表征并处理领域知识，日益与 LLM 结合，用于有锚定、可解释的辅导。
 
@@ -65,16 +65,16 @@ connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-educat
 技术这一脉与知识库的其他主题不可分离：
 
 - **教学：**技术选择体现教学假设——一个建立在 [[socratic-method|苏格拉底式提示]]上的 [[intelligent-tutoring|导师]]与学习者一起推理，而一个答案生成模型可能默认直接给答案（见 [[pedagogy|教学法与教学策略]]）。
-- **考核与评估：** [[ai-ed-evaluation]] 与 [[benchmark|基准]]决定 AI 系统是否真的有效；[[assessment]] 与 [[automated-assessment]] 使用技术栈来评分与生成。
-- **负责任使用：**技术是 [[reducing-ai-misuse|减少 AI 滥用]]的核心——[[rag]] 锚定、[[guardrails|护栏]]、[[prompt-engineering]] [[scaffolding]] 与 [[human-in-the-loop-ai|人的监督]]塑造 AI 是支持还是破坏学习（[[cognitive-offloading]]、[[hallucination-risk]]）。
+- **考核与评估：** [[ai-ed-evaluation|人工智能教育评价]] 与 [[benchmark|基准]]决定 AI 系统是否真的有效；[[assessment|评估]] 与 [[automated-assessment|自动化评估]] 使用技术栈来评分与生成。
+- **负责任使用：**技术是 [[reducing-ai-misuse|减少 AI 滥用]]的核心——[[rag|RAG（检索增强生成）]] 锚定、[[guardrails|护栏]]、[[prompt-engineering|提示工程]] [[scaffolding|脚手架]] 与 [[human-in-the-loop-ai|人的监督]]塑造 AI 是支持还是破坏学习（[[cognitive-offloading|认知外包]]、[[hallucination-risk|幻觉风险]]）。
 
 **研究注意力集中在一个狭窄的工具生态切片上。** 把 85 款 AI 工具与 STEM 与工程文献对照映射，[[beyond-chatgpt-stem-ai-tool-mapping-2026|Terkowsky 等（2026）]]发现只有 36 款在研究里可见，而[[conversational-ai|对话式 AI]]/LLM 占 927 条论文—工具连接中的 73.7%，另有 23 篇出版物处于一个既有的实验室情境中。
 
 ## 对 AI 教育的含义
 
-- **技术素养支持批判性使用：**理解底层模型与技术，帮助教育者与学习者用好 AI 并批判地评估它（见 [[ai-literacy]]）。
+- **技术素养支持批判性使用：**理解底层模型与技术，帮助教育者与学习者用好 AI 并批判地评估它（见 [[ai-literacy|AI 素养]]）。
 - **按教学意图选择技术：** AI 系统与技术应跟随 [[pedagogy|教学策略]]，而非相反。
-- **评估技术层：** [[ai-ed-evaluation]] 与 [[benchmark]] 研究在可靠性、教学法与 [[equity-in-ai-education|公平]]上评估 AI 系统，而非只看头条准确率。
+- **评估技术层：** [[ai-ed-evaluation|人工智能教育评价]] 与 [[benchmark|基准]] 研究在可靠性、教学法与 [[equity-in-ai-education|公平]]上评估 AI 系统，而非只看头条准确率。
 - **机器人与智能体是栈的一部分：** [[educational-robotics|具身]]与 [[agentic-ai|智能体式]]系统把技术 repertoire 延伸到文本之外——并带来它们自己的设计与安全考量。
 
 ## 常见误解

@@ -4,6 +4,8 @@ created: "2026-10-14T21:55:00-04:00"
 updated: "2026-11-22T12:30:00-05:00"
 type: faq
 connected_faqs: [designing-educational-ai-software, developing-ai-tutor]
+connected_videos: [ai-adapted-learning-designer]
+connected_podcasts: [friction-is-your-friend]
 weight: 72
 foundations: [learning-design, reducing-ai-misuse]
 pedagogy: [active-learning, pedagogy, scaffolding]
@@ -86,7 +88,7 @@ Leggilo come uno spunto di progetto e non come un effetto dimostrato. L'articolo
 
 [[refrain-amplify-genai-curriculum-2026|il framework "trattenere, poi amplificare" di Torres-Sahli e colleghi]] porta questo al livello del programma. Trattieni uno strumento generativo mentre una capacità si sta formando, poi ripristinalo quando lo studente sa dirigerlo, giudicare ciò che restituisce e risponderne, con un checkpoint difficile da fingere a ogni snodo.
 
-I dispositivi sono governati da un criterio di formazione contro [[cognitive-offloading|scaricamento]]: ammessi dove sostengono un lavoro impegnato, esclusi dove drenano l'attenzione. Questo trasforma le decisioni di scaricamento in una questione di [[curriculum-design|curriculum]] e di [[governance]] che viene prima del progetto a livello di corso, non dopo.
+I dispositivi sono governati da un criterio di formazione contro [[cognitive-offloading|scaricamento]]: ammessi dove sostengono un lavoro impegnato, esclusi dove drenano l'attenzione. Questo trasforma le decisioni di scaricamento in una questione di [[curriculum-design|curriculum]] e di [[governance|governance dell'IA]] che viene prima del progetto a livello di corso, non dopo.
 
 ## Verifica che l'allineamento sia reale
 
@@ -124,4 +126,4 @@ L'efficienza è l'obiettivo della riprogettazione. Redigere esiti e rubriche con
 
 ## Dove andare adesso
 
-[[learning-design|Instructional Design]], [[active-learning|Active Learning]] e [[scaffolding]] portano il vocabolario di progetto. Per i default a livello di interazione che decidono se un'attività progettata preserva l'apprendimento, vedi [[reduce-ai-cheating]] e [[redesign-assessment-ai-era]]. [[designing-educational-ai-software]] copre come gli stessi principi vincolino il software stesso, e [[developing-ai-tutor]] li traduce nell'architettura di un tutor.
+[[learning-design|Instructional Design]], [[active-learning|Active Learning]] e [[scaffolding]] portano il vocabolario di progetto. Per i default a livello di interazione che decidono se un'attività progettata preserva l'apprendimento, vedi [[reduce-ai-cheating|come posso ridurre gli imbrogli con l'IA nel mio corso?]] e [[redesign-assessment-ai-era|come posso riprogettare la valutazione in modo che un voto mi dica ancora qualcosa di difendibile su ciò che lo studente sa o sa fare?]]. [[designing-educational-ai-software|Quali sono le migliori pratiche]] copre come gli stessi principi vincolino il software stesso, e [[developing-ai-tutor|quali sono le migliori pratiche per sviluppare un tutor AI efficace?]] li traduce nell'architettura di un tutor.

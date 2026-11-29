@@ -41,7 +41,7 @@ connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-prod
 
 ## Pendahuluan
 
-UDL bertumpu pada wawasan bahwa keragaman pembelajar adalah norma, bukan pengecualian. Alih-alih merancang satu jalur dan menambahkan dukungan bagi mereka yang kesulitan, UDL merancang banyak jalur sejak awal sehingga hambatan dihapus bagi semua orang. Ini adalah lensa inti bagi [[inclusive-learning]], [[equity-in-ai-education]], dan [[special-education]].
+UDL bertumpu pada wawasan bahwa keragaman pembelajar adalah norma, bukan pengecualian. Alih-alih merancang satu jalur dan menambahkan dukungan bagi mereka yang kesulitan, UDL merancang banyak jalur sejak awal sehingga hambatan dihapus bagi semua orang. Ini adalah lensa inti bagi [[inclusive-learning|pembelajaran inklusif]], [[equity-in-ai-education|keadilan]], dan [[special-education|pendidikan khusus]].
 
 ### Tiga prinsip
 
@@ -51,7 +51,7 @@ UDL bertumpu pada wawasan bahwa keragaman pembelajar adalah norma, bukan pengecu
 
 ### UDL di era AI
 
-[[generative-ai|AI generatif]] menciptakan peluang baru dan risiko baru bagi UDL. AI dapat mempersonalisasi representasi dan menyediakan jalur alternatif, mendukung [[personalized-learning]] dan aksesibilitas. Tetapi AI juga dapat menyandikan bias, mengasumsikan gaya komunikasi dominan, dan — jika mengurangi agensi pembelajar — melemahkan prinsip keterlibatan. [[research-methods-aied|Penelitian]] tentang [[ai-misuse-learning-harm]] dan keadilan menunjukkan bahwa alat AI harus dirancang dengan prinsip inklusif atau ia akan mengulang kembali celah [[equity-in-ai-education]]. UDL karena itu membimbing bagaimana AI diterapkan sekaligus bagaimana literasi AI dan penilaian dirancang agar adil di seluruh keragaman pembelajar.
+[[generative-ai|AI generatif]] menciptakan peluang baru dan risiko baru bagi UDL. AI dapat mempersonalisasi representasi dan menyediakan jalur alternatif, mendukung [[personalized-learning|pembelajaran yang dipersonalisasi]] dan aksesibilitas. Tetapi AI juga dapat menyandikan bias, mengasumsikan gaya komunikasi dominan, dan — jika mengurangi agensi pembelajar — melemahkan prinsip keterlibatan. [[research-methods-aied|Penelitian]] tentang [[ai-misuse-learning-harm|penyalahgunaan AI]] dan keadilan menunjukkan bahwa alat AI harus dirancang dengan prinsip inklusif atau ia akan mengulang kembali celah [[equity-in-ai-education|keadilan]]. UDL karena itu membimbing bagaimana AI diterapkan sekaligus bagaimana literasi AI dan penilaian dirancang agar adil di seluruh keragaman pembelajar.
 
 Keadilan sejak desain adalah satu cara konkret untuk mengoperasionalkan sikap ini. Wenzel, Geiger, dan Liening (2026) membumikan kerangka CAIS-GBL mereka untuk [[conversational-ai|agen percakapan]] AI dalam [[simulation|permainan simulasi]] bisnis pada pendekatan **keadilan sejak desain** yang eksplisit dan selaras dengan desain universal untuk pembelajaran, dengan menurunkan metakebutuhan yang mencakup keterlibatan kognitif, [[motivation|motivasional]], [[affective-computing|afektif]], dan [[sociocultural-learning|sosio-kultural]]. Prinsip dan fitur desain mereka bertujuan menangani perbedaan individual pembelajar dalam kekuatan, tantangan, dan minat — penerapan konkret prinsip UDL pada desain [[game-based-learning|pembelajaran berbasis permainan]] yang adaptif dan didukung AI.
 Sebuah alat dapat melayani ketiga prinsip UDL dan tetap menyempitkan apa yang diputuskan dosen. [[alenezi-ai-universal-design-learning-kuwait-2026|Alenezi (2026)]] berargumen bahwa memetakan alat ke prinsip UDL perlu tetapi tidak cukup karena alasan itu, dan mengusulkan audit deprofesionalisasi tahunan serta register ketergantungan vendor di antara pemeriksaannya.
@@ -60,7 +60,7 @@ AI juga muncul dalam literatur ini sebagai penghambat UDL, bukan instrumennya. D
 
 ### Koneksi
 
-UDL terhubung dengan [[inclusive-learning]], [[equity-in-ai-education]], [[special-education]], [[learning-design]], dan [[culturally-relevant-pedagogy]]. Dalam penilaian, ia bersinggungan dengan penekanan [[authentic-assessment]] pada [[bias-mitigation|keadilan]] representasional dan dengan [[reducing-ai-misuse]] sebagai pagar pengaman terhadap alat yang menghukum gaya komunikasi tertentu. Karena UDL adalah kerangka yang paling umum dirujuk dalam konteks disabilitas pendidikan tinggi (ketika "pendidikan khusus" adalah istilah [[k-12]]), halaman ini sering menjadi rujukan yang tepat untuk penelitian pembelajar disabel di perguruan tinggi dan universitas.
+UDL terhubung dengan [[inclusive-learning|pembelajaran inklusif]], [[equity-in-ai-education|keadilan]], [[special-education|pendidikan khusus]], [[learning-design|desain pembelajaran]], dan [[culturally-relevant-pedagogy|pedagogi relevan budaya]]. Dalam penilaian, ia bersinggungan dengan penekanan [[authentic-assessment|penilaian autentik]] pada [[bias-mitigation|keadilan]] representasional dan dengan [[reducing-ai-misuse|mengurangi penyalahgunaan AI]] sebagai pagar pengaman terhadap alat yang menghukum gaya komunikasi tertentu. Karena UDL adalah kerangka yang paling umum dirujuk dalam konteks disabilitas pendidikan tinggi (ketika "pendidikan khusus" adalah istilah [[k-12]]), halaman ini sering menjadi rujukan yang tepat untuk penelitian pembelajar disabel di perguruan tinggi dan universitas.
 
 ## Implikasi dan contoh bagi instruktur dan perancang instruksional
 
@@ -73,21 +73,21 @@ UDL mengubah "perbaiki pembelajar" menjadi "perbaiki desain". Bagi instruktur da
 
 **Representasi — sajikan informasi dalam berbagai format.**
 - Tawarkan konten yang sama sebagai teks, audio, video, dan interaktif — AI dapat menghasilkan takarir, transkrip, ringkasan, dan penjelasan alternatif pada tingkat baca berbeda secara otomatis.
-- *Contoh:* Seorang instruktur memakai asisten AI untuk menghasilkan ringkasan berbahasa sederhana dan versi audio dari bacaan padat, sehingga pembelajar dapat memilih titik masuknya. Pasangkan dengan [[accessibility]] (takarir, teks alt) agar setiap format dapat dipakai.
+- *Contoh:* Seorang instruktur memakai asisten AI untuk menghasilkan ringkasan berbahasa sederhana dan versi audio dari bacaan padat, sehingga pembelajar dapat memilih titik masuknya. Pasangkan dengan [[accessibility|aksesibilitas]] (takarir, teks alt) agar setiap format dapat dipakai.
 
 **Tindakan dan ekspresi — biarkan pembelajar menunjukkan pengetahuan mereka dengan cara yang bervariasi.**
 - Sediakan pilihan produk penilaian (esai, presentasi, video, diagram, kode) yang selaras dengan hasil belajar yang sama.
-- *Contoh:* Sebuah proyek memungkinkan penyerahan sebagai laporan tertulis, penjelas video berbantuan AI, atau demonstrasi langsung — dengan [[scaffolding|perancah]] AI mendukung setiap mode. Dalam desain [[assessment]], ini sejajar dengan keadilan representasional [[authentic-assessment]].
+- *Contoh:* Sebuah proyek memungkinkan penyerahan sebagai laporan tertulis, penjelas video berbantuan AI, atau demonstrasi langsung — dengan [[scaffolding|perancah]] AI mendukung setiap mode. Dalam desain [[assessment|penilaian]], ini sejajar dengan keadilan representasional [[authentic-assessment|penilaian autentik]].
 
 Pilihan hanya benar-benar memasukkan ketika semua opsi terlihat sama kredibelnya. Siswa dalam satu studi Fakultas Sains menyukai pilihan antara video dan esai tetapi melaporkan bahwa teman sebaya mereka takut esai akan dinilai lebih buruk, sehingga kriteria bersama dan logika penilaian yang dijelaskan itulah yang mengubah menu format menjadi inklusi alih-alih menebak secara strategis ([[mcdonald-inclusive-assessment-genai-2026|McDonald et al., 2026]]).
 
 **Rancang untuk literasi AI dan agensi.**
-- Ajari siswa bagaimana dan kapan memakai AI, dan bangun titik pemeriksaan yang menjaga pembelajar (bukan alat) tetap akuntabel — lihat [[ai-literacy]] dan [[reducing-ai-misuse]].
+- Ajari siswa bagaimana dan kapan memakai AI, dan bangun titik pemeriksaan yang menjaga pembelajar (bukan alat) tetap akuntabel — lihat [[ai-literacy|literasi AI]] dan [[reducing-ai-misuse|mengurangi penyalahgunaan AI]].
 - *Contoh:* Tugas selaras UDL memungkinkan siswa memakai AI untuk menyusun draf tetapi mewajibkan refleksi [[metacognition|metakognitif]] atas kontribusi mereka sendiri, sehingga prinsip keterlibatan dan agensi tetap terjaga.
 
 **Gunakan AI untuk menghapus hambatan, bukan menambahkannya.**
 - Terapkan AI untuk menutup celah kinerja (misalnya video bersegmen AI dengan jeda membantu pembelajar ADHD) dan untuk menurunkan biaya format aksesibel.
-- Waspadai AI yang mengasumsikan satu gaya komunikasi atau menghukum ekspresi neurodivergen — hubungkan dengan [[accessibility]], [[equity-in-ai-education]], dan [[neurodiversity]].
+- Waspadai AI yang mengasumsikan satu gaya komunikasi atau menghukum ekspresi neurodivergen — hubungkan dengan [[accessibility|aksesibilitas]], [[equity-in-ai-education|keadilan]], dan [[neurodiversity|neurodiversitas]].
 
 - **Sasar hambatan fungsional, bukan diagnosis.** [[assistive-tech-neurodivergent-higher-ed-review-2026|Rempel et al. (2026)]] menemukan korpus 40 studi tentang teknologi asistif bagi siswa neurodivergen tersusun di sekitar akomodasi dan alat yang dibatasi diagnosis, dan berargumen bahwa merancang untuk hambatan lintas sektor yang benar-benar dihadapi siswa itulah yang membuat sebuah alat masuk akal disebut universal.
 

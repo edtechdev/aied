@@ -2,15 +2,16 @@
 title: "Jakie są najlepsze praktyki i wskazówki dotyczące projektowania skutecznego oprogramowania edukacyjnego opartego na SI?"
 created: "2026-08-25T09:20:00-04:00"
 connected_faqs: [developing-ai-tutor, designing-ai-into-learning, making-ai-better-at-supporting-learning]
+connected_podcasts: [friction-is-your-friend]
 weight: 64
 audience: [educational technology developers, software developers, instructional designers]
 foundations: [learning-design]
 ethics: [accessibility, equity-in-ai-education, pedagogical-safety]
 technology: [edtech-platform]
-updated: "2026-11-08T04:14:23-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 translation_of: faqs/designing-educational-ai-software
-source_updated: "2026-11-04T09:40:00-05:00"
+source_updated: "2026-11-20T07:39:42-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -30,7 +31,7 @@ Odpowiedź jest węższa, niż zakłada większość specyfikacji produktu. SI w
 
 **1.** Zapisać, co decyduje system, a co decyduje nauczyciel. Ta granica staje się architekturą.
 
-**2.** Oceniać interakcję wieloturową i świadomą dyscypliny wobec realnego [[curriculum-design|programu]], a nie pojedyncze prompty wobec ogólnej rubryki bezpieczeństwa.
+**2.** Oceniać interakcję wieloturową i świadomą dyscypliny wobec realnego [[curriculum-design|programu]], a nie pojedyncze prompty wobec ogólnej [[rubrics|rubryki]] bezpieczeństwa.
 
 **3.** Ugruntować odpowiedzi w zatwierdzonej treści i utrzymać komponent weryfikujący osobno od konwersacyjnego.
 
@@ -72,7 +73,7 @@ Rubrykę i instrukcje trzeba trzymać poza oknem kontekstu kontrolowanym przez s
 
 ## Rusztować pracę, a nie ją wykonywać
 
-System, który odpowiada, kończy myślenie, po które został kupiony. Do zgłoszenia należą dwa elementy: bramka próby, tak aby żaden wynik nie pojawił się, zanim student czegoś nie zaproponuje, oraz [[human-in-the-loop-ai|ścieżka eskalacji do człowieka]] z nazwanym celem, którym w produkcie klasowym jest nauczyciel, w formie, na której nauczyciel może działać. [[scaffolding]] i wzorzec [[socratic-method|sokratejski]] to produktowe wersje tego, co konspekt lekcji robi ręcznie; [[developing-ai-tutor]] omawia diagnozę, drabinki podpowiedzi i informację zwrotną szczegółowo.
+System, który odpowiada, kończy myślenie, po które został kupiony. Do zgłoszenia należą dwa elementy: bramka próby, tak aby żaden wynik nie pojawił się, zanim student czegoś nie zaproponuje, oraz [[human-in-the-loop-ai|ścieżka eskalacji do człowieka]] z nazwanym celem, którym w produkcie klasowym jest nauczyciel, w formie, na której nauczyciel może działać. [[scaffolding]] i wzorzec [[socratic-method|sokratejski]] to produktowe wersje tego, co konspekt lekcji robi ręcznie; [[developing-ai-tutor|Jakie są najlepsze praktyki tworzenia skutecznego tutora SI?]] omawia diagnozę, drabinki podpowiedzi i informację zwrotną szczegółowo.
 
 ## Wpisać dostępność i równość do specyfikacji
 
@@ -100,7 +101,6 @@ Nauczyciel jest planem awaryjnym. Cała szóstka nauczycieli w badaniu projektow
 
 Radość z używania nie zastępuje dopasowania. W badaniu ankietowym 405 studentów studiów magisterskich z projektowania ([[chu-design-students-ai-agent-tam-ttf-2026|Chu i Liu (2026)]]) dopasowanie zadania do technologii niosło własną ścieżkę do postawy (β = 0,224) obok [[technology-acceptance-model|postrzeganej użyteczności]], a cechy zadania kształtowały dopasowanie silniej niż cechy narzędzia (β = 0,322 wobec 0,266). Postrzegana przyjemność podnosiła łatwość użycia i nie robiła nic dla użyteczności (β = −0,033, p = 0,483). Warto budować zachwyt, ale nie zastępuje on dopasowania funkcji do kroków zadania.
 
-
 Dostępność to późniejsze zgłoszenie. Siedzi w specyfikacji albo staje się przepisaniem od nowa, a generowane teksty alternatywne i napisy nadal wymagają ludzkiej kontroli.
 
 ## Co się na Tobie odbije
@@ -127,4 +127,4 @@ Dostępność to późniejsze zgłoszenie. Siedzi w specyfikacji albo staje się
 
 ## Dokąd dalej
 
-[[developing-ai-tutor]] obejmuje budowę, a [[designing-ai-into-learning]] obejmuje domyślne ustawienia pedagogiczne wokół niej. Czy to działa po wdrożeniu, opisuje [[checking-whether-educational-ai-works]]; pojęcia bezpieczeństwa stojące za planem testów są w [[pedagogical-safety]] i [[hallucination-risk]]; a kontekst zamówień publicznych w [[legal-issues-and-risks]].
+[[developing-ai-tutor|Jakie są najlepsze praktyki tworzenia skutecznego tutora SI?]] obejmuje budowę, a [[designing-ai-into-learning|jak zaprojektować SI jako część doświadczenia uczenia się?]] obejmuje domyślne ustawienia pedagogiczne wokół niej. Czy to działa po wdrożeniu, opisuje [[checking-whether-educational-ai-works|skąd wiadomo, że edukacyjna SI działa poprawnie, a nie tylko dobrze ocenia?]]; pojęcia bezpieczeństwa stojące za planem testów są w [[pedagogical-safety]] i [[hallucination-risk]]; a kontekst zamówień publicznych w [[legal-issues-and-risks]].

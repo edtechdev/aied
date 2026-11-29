@@ -40,7 +40,7 @@ Trenowanie jest realne i czasem konieczne. To trzecia lub czwarta rzecz do wypr�
 
 **2.** Postaw wyszukiwanie po własnych materiałach przed modelem. To największy pojedynczy przyrost raportowany tu w stosunku do kosztu, i jest odwracalny.
 
-**3.** Pracuj nad promptem pod rubrykę i iteruj, aż poprawa się zatrzyma. Plateau jest sygnałem, że trenowanie może coś dodać.
+**3.** Pracuj nad promptem pod [[rubrics|rubrykę]] i iteruj, aż poprawa się zatrzyma. Plateau jest sygnałem, że trenowanie może coś dodać.
 
 **4.** Dostosuj wagi za pomocą [[llm-training-and-fine-tuning|LoRA]], gdy cel jest stabilny i wąski: format, rubryka, poziom czytelności, słownik dziedzinowy.
 

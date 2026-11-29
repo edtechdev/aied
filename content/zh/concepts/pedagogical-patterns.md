@@ -30,7 +30,7 @@ connected_articles: [pairr-ai-peer-review-2025, gift-ai-pairr-business-writing-2
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **教学法模式** —— 本知识库的研究所检验过的、有**次序的活动序列**，关注 [[generative-ai|生成式 AI]] 在序列中的介入位置，以及哪里必须保留 [[human-in-the-loop-ai|人的判断]]。[[pedagogy]] 罗列各种教学取向（[[active-learning|主动学习]]、[[problem-based-learning|问题导向学习]]、[[collaborative-learning|协作学习]]），[[learning-design]] 描述一门课程如何被设计，而本页罗列的是学生和教师实际*做什么*、按什么顺序做，以及尝试之后发生了什么。PAIRR——起草、同伴互评、AI 评阅、反思、修改——是文献最充分的例子，其背后的模式在各学科反复出现：先付出努力，AI 其次，关键判断由人来做。
+> **教学法模式** —— 本知识库的研究所检验过的、有**次序的活动序列**，关注 [[generative-ai|生成式 AI]] 在序列中的介入位置，以及哪里必须保留 [[human-in-the-loop-ai|人的判断]]。[[pedagogy|教学法与教学策略]] 罗列各种教学取向（[[active-learning|主动学习]]、[[problem-based-learning|问题导向学习]]、[[collaborative-learning|协作学习]]），[[learning-design|学习设计]] 描述一门课程如何被设计，而本页罗列的是学生和教师实际*做什么*、按什么顺序做，以及尝试之后发生了什么。PAIRR——起草、同伴互评、AI 评阅、反思、修改——是文献最充分的例子，其背后的模式在各学科反复出现：先付出努力，AI 其次，关键判断由人来做。
 
 ## 值得思考的问题
 
@@ -69,11 +69,11 @@ connected_articles: [pairr-ai-peer-review-2025, gift-ai-pairr-business-writing-2
 
 **证据：混杂，且比它的名声更薄弱。** 学生尝试一个针对尚未教授的概念的问题，辅导系统扣留解答并引出多次尝试，只在严格必要时才提供帮助，随后以比较和直接指导进行巩固。
 
-唯一一项以被引导的辅导者检验完整序列的实地研究使用了新加坡的 17 名高中生：被引导条件取得了更高的生产性失败得分，在问题一致性上显著（p = .046），学生每次课平均产出 2.6 种表征（p = .05），但**没有测量任何学习结果**（[[puech-pedagogical-steering-llm-productive-failure-2025|Puech et al., 2025]]）。最强的支持是间接的，来自一项针对 26 名学生的随机被试内实验：即时答案式 [[scaffolding]] 在模型抽象上显著*差于*同伴、助教和辅导角色（β = −0.692, p = .015; β = −1.039, p < .001; β = −0.769, p = .005），尽管学生*偏好*指令式辅导者——偏好与能力背道而驰（[[preferred-scaffolding-ai-mathematical-modeling|Zhu et al., 2026]]）。
+唯一一项以被引导的辅导者检验完整序列的实地研究使用了新加坡的 17 名高中生：被引导条件取得了更高的生产性失败得分，在问题一致性上显著（p = .046），学生每次课平均产出 2.6 种表征（p = .05），但**没有测量任何学习结果**（[[puech-pedagogical-steering-llm-productive-failure-2025|Puech et al., 2025]]）。最强的支持是间接的，来自一项针对 26 名学生的随机被试内实验：即时答案式 [[scaffolding|脚手架]] 在模型抽象上显著*差于*同伴、助教和辅导角色（β = −0.692, p = .015; β = −1.039, p < .001; β = −0.769, p = .005），尽管学生*偏好*指令式辅导者——偏好与能力背道而驰（[[preferred-scaffolding-ai-mathematical-modeling|Zhu et al., 2026]]）。
 
 ### 错误分析与错误示例
 
-**证据：混杂。** 学生诊断一件作品中的错误——违反引用完整性的 AI 生成图表、丢掉连接的查询、一段 [[llm]] 代码片段——获得迫使他们推断修正方式而非直接被告知纠正的线索，修复它，并反思产出中哪些部分不可信。
+**证据：混杂。** 学生诊断一件作品中的错误——违反引用完整性的 AI 生成图表、丢掉连接的查询、一段 [[llm|大语言模型（LLM）]] 代码片段——获得迫使他们推断修正方式而非直接被告知纠正的线索，修复它，并反思产出中哪些部分不可信。
 
 一项针对 13 名学生的在线数据库课程前后测研究，使用基于刻意 AI 失败案例的每周"批判—精炼"循环，成绩从 7 分制中的 4.25 升到 6.83（t(12) ≈ 5.10, p < .001, d = 1.49），但由于没有对照组，增益无法与 [[curriculum-design|课程]]或教师分离（[[pedagogy-ai-mistakes|Hosseini, 2026]]）。一项对 72 项计算教育研究的 [[meta-analysis-systematic-review|系统综述]]报告，错误分析是一种*独立的胜任力*：学生在纠正 LLM 生成的代码上显著差于传统编程考试任务（[[kumar-genai-computing-education-systematic-review-2026|Kumar et al., 2026]]）。本知识库中没有文章报告对错误示例教学本身的受控检验。
 
@@ -81,7 +81,7 @@ connected_articles: [pairr-ai-peer-review-2025, gift-ai-pairr-business-writing-2
 
 **证据：混杂——两半结果背离。** 样例以缺失待补的理由或待找的错误呈现；学生补全或修复它，解释自己的推理，然后尝试下一题。
 
-在一项针对 113 名学生的课堂研究中，自适应分配引导式与含错样例优于随机分配题型（后测 M = 72.3 和 72.5 对对照组 65.7，A = .58, p = .005 和 p = .002），且 [[knowledge-tracing]] 变体把低 [[prior-knowledge]] 学生的成就差距缩小了 77.1%（β = 9.4, p = .001）（[[adaptive-scaffolding-cognitive-engagement-its|Dey Tithi et al., 2026]]）。但在一项针对 302 名参与者的预注册实验中，把自我解释步骤*加入*详尽 AI 反馈后，在每一项指标上都输了：反馈时间翻倍（4.1 对 2.1 分钟，p < .001），完成题数减少 40%（2.0 对 3.4，p < .001），每个片段没有增益（OR = 1.03, p = .486），会话结束时的掌握度降低（65% 对 79%，d = .41, p < .001）（[[structured-reflection-ai-explanatory-feedback-2026|Asher et al., 2025]]）。
+在一项针对 113 名学生的课堂研究中，自适应分配引导式与含错样例优于随机分配题型（后测 M = 72.3 和 72.5 对对照组 65.7，A = .58, p = .005 和 p = .002），且 [[knowledge-tracing|知识追踪]] 变体把低 [[prior-knowledge|先备知识]] 学生的成就差距缩小了 77.1%（β = 9.4, p = .001）（[[adaptive-scaffolding-cognitive-engagement-its|Dey Tithi et al., 2026]]）。但在一项针对 302 名参与者的预注册实验中，把自我解释步骤*加入*详尽 AI 反馈后，在每一项指标上都输了：反馈时间翻倍（4.1 对 2.1 分钟，p < .001），完成题数减少 40%（2.0 对 3.4，p < .001），每个片段没有增益（OR = 1.03, p = .486），会话结束时的掌握度降低（65% 对 79%，d = .41, p < .001）（[[structured-reflection-ai-explanatory-feedback-2026|Asher et al., 2025]]）。
 
 练习之前给多少样例本身就是依内容而定的，而本节"先样例后练习"的框架没有回答这一点。在一项有 95 名参与者、使用几何面积材料的 2×2 实验中，仅练习的训练对逐字事实产生更大增益，而样例与练习交替对可迁移技能产生更大增益（β = 0.41, p = .038, d = 0.38）（[[rachatasumrit-example-problem-ratio-2026|Rachatasumrit、Koedinger 与 Carvalho，2025]]）。一个序列不能抽象地被评判为"样例对练习"，因为正确的配比取决于目标是事实还是技能。
 
@@ -127,7 +127,7 @@ connected_articles: [pairr-ai-peer-review-2025, gift-ai-pairr-business-writing-2
 
 **证据：混杂——机制本身没有受控检验。** 课程作业以分阶段模块运行，每个模块以一个检查点结束，同时核验产出*和*方法——用硬编码得出的正确结果会被拒绝——并有一个进阶前检查，把学习者送回被跳过的步骤。
 
-一项针对 5 名研究生、自定进度量子信息课程的案例研究记录了 75 次互动，确认双重的产出加方法检查点按预期运作，但没有对照组（[[quantum-education-its|Elhaimeur & Chrisochoides, 2026]]）。一项 27 名参与者的试点使用"停—阻"检查点，报告在全部十个受评技能领域上 [[self-efficacy]] 有显著增益（p < 0.001），而这是被试内前后测设计，增益无法与练习效应分离（[[agentic-education-coding|Naboulsi, 2026]]）。一项为期三年、针对 248 名 [[engineering-education|生物医学工程]]学生的准实验发现，加入带里程碑和评分标准的四模块问题导向学习后，A 率更高（66.4% 对 39.1%，Δ = +27.3 分，p = 0.042），在剔除受疫情影响的一年后依然保持，但比较是历史性的、非随机的（[[pbl-biomedical-engineering-genai-2026|Nnamdi et al., 2026]]）。
+一项针对 5 名研究生、自定进度量子信息课程的案例研究记录了 75 次互动，确认双重的产出加方法检查点按预期运作，但没有对照组（[[quantum-education-its|Elhaimeur & Chrisochoides, 2026]]）。一项 27 名参与者的试点使用"停—阻"检查点，报告在全部十个受评技能领域上 [[self-efficacy|自我效能]] 有显著增益（p < 0.001），而这是被试内前后测设计，增益无法与练习效应分离（[[agentic-education-coding|Naboulsi, 2026]]）。一项为期三年、针对 248 名 [[engineering-education|生物医学工程]]学生的准实验发现，加入带里程碑和评分标准的四模块问题导向学习后，A 率更高（66.4% 对 39.1%，Δ = +27.3 分，p = 0.042），在剔除受疫情影响的一年后依然保持，但比较是历史性的、非随机的（[[pbl-biomedical-engineering-genai-2026|Nnamdi et al., 2026]]）。
 
 ## 让学习者成为教师的模式
 

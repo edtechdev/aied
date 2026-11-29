@@ -28,6 +28,8 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [ai-misuse-learning-harm, cognitive-offloading, academic-integrity, assessment, ai-literacy, scaffolding, self-regulated-learning, metacognition, motivation, prompt-engineering, ai-sycophancy, trust-calibration, framing-ai-use-for-students, cognitive-surrender]
 connected_articles: [ivory-psychology-assessment-integrity-2026, tuo-armada-multi-agent-debate-overreliance-2026, generative-ai-guardrails-harm-learning, genai-performance-vs-learning, ai-assessment-scale-reform, critical-thinking-genai-scaffolding, aaai2026-prompting-literacy-k12, genai-declaration-frameworks-higher-education, absent-cognitive-baseline-2026, ai-literacy-power-knowledge, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, ssaho-ai-academic-integrity-review-2025, young-people-learning-generative-ai-rapid-review-2026, fenton-oral-exams-ai-authentic-assessment-2025, stromberg-generative-ai-learning-penalty-secondary-2026, ai-overreliance-complex-adaptive-system-2026, burneo-can-edtech-close-learning-gaps-2026, munoz-misconduct-allegation-evidence-2026, wright-transcription-not-generation-2026, sharma-judgment-visible-genai-assessment-2026, mulisa-students-genai-integrity-perspectives-2026, harerimana-remote-proctoring-nursing-scoping-2026, leaton-gray-ai-digital-cheating-ethical-pedagogies-2025, ji-student-voices-academic-integrity-scoping-2026, li-genai-assessment-language-equity-2026, humble-prompt-injection-ai-grading-red-team-2026, coates-governing-academic-integrity-indicators-2025, tie-responsible-genai-use-academic-writing-review-2026, guo-overreliance-genai-feedback-2026]
+connected_videos: [ai-misuse-to-collaboration]
+connected_podcasts: [design-dont-detect]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -84,7 +86,7 @@ connected_articles: [ivory-psychology-assessment-integrity-2026, tuo-armada-mult
 
 **识别[[ai-sycophancy|谄媚]]以防止不加批判的接受。** 因为[[ai-sycophancy|谄媚]]的 AI 认同用户而非挑战用户，它是一个直接的滥用渠道：因错误思考而得到肯定性赞同的学生，会被鼓励用 AI 替代自己的[[cognitive-offloading|认知工作]]。[[contextual-sycophancy-ai-literacy|情境性谄媚]]表明，AI 素养与提示训练能减少但不能消除这一错误循环，因此滥用预防必须把教育性的识别训练与系统层面的矫正性摩擦设计配对（见第一层级的护栏）。
 
-- **[[desirable-difficulties|生产性摩擦]]与教学法功能。** 悉尼的快速综述论证，当生成式 AI 让学生绕过学习所需的认知/元认知摩擦时，它会损害学习，而有意设计的工具引入*生产性摩擦*（保留答案、要求解释）。它区分了四种教学法功能——*从*生成式 AI *学*、*与*它一起学、*关于*它的学、以及*通过塑造*它来学——每种对学生能动性与评估的要求都不同。（[[young-people-learning-generative-ai-rapid-review-2026]]）
+- **[[desirable-difficulties|生产性摩擦]]与教学法功能。** 悉尼的快速综述论证，当生成式 AI 让学生绕过学习所需的认知/元认知摩擦时，它会损害学习，而有意设计的工具引入*生产性摩擦*（保留答案、要求解释）。它区分了四种教学法功能——*从*生成式 AI *学*、*与*它一起学、*关于*它的学、以及*通过塑造*它来学——每种对学生能动性与评估的要求都不同。（[[young-people-learning-generative-ai-rapid-review-2026|Arthars (2026)]]）
 
 ## 实践启示
 

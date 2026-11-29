@@ -27,7 +27,7 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
-> **이론과 틀** — 이 지식베이스가 실제로 사용하는 설명적·조직적 구조의 실무 목록입니다. 이론은 학습이 왜 일어나는지를 설명하고([[learning-theories]], [[self-determination-theory]], [[sociocultural-learning]], [[activity-theory-aied|활동 이론]]), 틀은 설계·교수·도입의 결정을 조직하며([[tpack]], [[samr-model|SAMR]], [[technology-acceptance-model|기술 수용 모형]], [[icap-framework|ICAP]], [[universal-design-for-learning|보편적 학습 설계]]), 모형은 학습에 관한 주장을 검증 가능하고 계산 가능하게 만듭니다([[item-response-theory|문항 반응 이론]], [[assessment-validity]], [[knowledge-tracing]]). 이 페이지는 어떤 연구가 어떤 렌즈 위에 놓여 있는지를 찾거나, 자신의 작업을 위한 렌즈를 고르는 데 쓰십시오.
+> **이론과 틀** — 이 지식베이스가 실제로 사용하는 설명적·조직적 구조의 실무 목록입니다. 이론은 학습이 왜 일어나는지를 설명하고([[learning-theories|학습 이론]], [[self-determination-theory|자기결정이론]], [[sociocultural-learning|사회문화적 학습]], [[activity-theory-aied|활동 이론]]), 틀은 설계·교수·도입의 결정을 조직하며([[tpack|기술적 교수 내용 지식]], [[samr-model|SAMR]], [[technology-acceptance-model|기술 수용 모형]], [[icap-framework|ICAP]], [[universal-design-for-learning|보편적 학습 설계]]), 모형은 학습에 관한 주장을 검증 가능하고 계산 가능하게 만듭니다([[item-response-theory|문항 반응 이론]], [[assessment-validity|평가 타당도]], [[knowledge-tracing|지식 추적]]). 이 페이지는 어떤 연구가 어떤 렌즈 위에 놓여 있는지를 찾거나, 자신의 작업을 위한 렌즈를 고르는 데 쓰십시오.
 
 ## 생각해 볼 질문들
 
@@ -116,8 +116,8 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 ## 질문이 실천적일 때 렌즈를 고르기
 
 - **강사**들은 문제에서 출발해 거꾸로 작업할 수 있습니다. 학습자가 참여하지 않는다면, [[icap-framework|ICAP]]와 [[self-determination-theory|SDT]]는 다른 원인에 이름을 붙이고 다른 해결책을 제시합니다. 질문이 도구를 전혀 도입할 것인지라면, [[technology-acceptance-model|수용 모형]]과 [[samr-model|SAMR]]은 그것에 관해 다른 것을 묻습니다.
-- **학습 설계자**들은 설계 틀 — [[universal-design-for-learning|UDL]], [[learning-design]], [[scaffolding]] — 을 스캐폴딩이 제거될 때 무엇이 일어날지를 예측하는 이론과 짝지어 얻는 것이 가장 많습니다.
-- **연구자**들은 한 연구가 어떤 노드를 주장하는지, 그리고 그 설계가 실제로 그것을 검정할 수 있는지를 밝혀야 하며, 측정 모형([[item-response-theory|IRT]], [[assessment-validity]], [[self-report-measures]])이 보고된 결과가 그 주장을 떠받치는지를 결정합니다.
+- **학습 설계자**들은 설계 틀 — [[universal-design-for-learning|UDL]], [[learning-design|학습 설계]], [[scaffolding|스캐폴딩]] — 을 스캐폴딩이 제거될 때 무엇이 일어날지를 예측하는 이론과 짝지어 얻는 것이 가장 많습니다.
+- **연구자**들은 한 연구가 어떤 노드를 주장하는지, 그리고 그 설계가 실제로 그것을 검정할 수 있는지를 밝혀야 하며, 측정 모형([[item-response-theory|IRT]], [[assessment-validity|평가 타당도]], [[self-report-measures|자기보고식 측정]])이 보고된 결과가 그 주장을 떠받치는지를 결정합니다.
 - **행정가**들은 이 틀들을 도입과 변화의 질문으로 만나며, 거기서 단계 모형은 흔히 기구가 아니라 성숙 서사로 쓰입니다.
 
 ## 틀이 할 수 없는 것

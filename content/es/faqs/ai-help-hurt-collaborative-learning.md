@@ -30,7 +30,7 @@ Dos estudiantes entregan un informe grupal que ninguno de los dos puede explicar
 
 La respuesta honesta es que la evidencia respalda los beneficios de la IA en el aprendizaje colaborativo y deja la mayor parte de los riesgos en el terreno conceptual. Lo que está bien respaldado es que la IA puede acelerar la coordinación, aportar ideas, ofrecer retroalimentación y reducir la barrera para unirse a una discusión. Lo que está mucho menos establecido es que proteja la interacción de la que dependen esas ganancias, y la señal de diseño más fuerte de la literatura es que la eficiencia y la pérdida de interacción pueden ser el mismo mecanismo ([[wei-perkins-genai-student-collaboration-scoping-2026|Wei y Perkins, 2026]]). Así que la pregunta útil no es si permitir la IA, sino dónde, en el trabajo del grupo, hace el pensamiento y dónde solo mueve texto de un lugar a otro.
 
-Lo que sigue es el si y el porqué: qué muestra la investigación, cuán sólida es cada afirmación y cómo saber en qué patrón está su grupo. [[group-work-ai]] responde qué hacer al respecto en la propia asignación: la redacción del brief, la declaración de uso de IA, la secuencia y la rúbrica.
+Lo que sigue es el si y el porqué: qué muestra la investigación, cuán sólida es cada afirmación y cómo saber en qué patrón está su grupo. [[group-work-ai|¿Cómo debería manejar la IA en los trabajos grupales]] responde qué hacer al respecto en la propia asignación: la redacción del brief, la declaración de uso de IA, la secuencia y la rúbrica.
 
 ## La versión breve
 
@@ -105,7 +105,7 @@ No necesita un estudio para ver el patrón. Estas cinco señales apuntan a mecan
 
 **Prompts privados en paralelo, saneados antes de compartir.** Este es el fallo asíncrono que documentaron Xu et al., y es invisible en el producto final. La respuesta es un registro de prompts compartido o un punto de control sincrónico.
 
-Para la versión de estas respuestas a nivel de asignación —qué escribir en el brief, qué pide la declaración, cómo secuenciar las fases y qué poner en la rúbrica— véase [[group-work-ai]].
+Para la versión de estas respuestas a nivel de asignación —qué escribir en el brief, qué pide la declaración, cómo secuenciar las fases y qué poner en la rúbrica— véase [[group-work-ai|¿Cómo debería manejar la IA en los trabajos grupales]].
 
 ## Dónde la evidencia es escasa
 
@@ -117,4 +117,4 @@ Para la versión de estas respuestas a nivel de asignación —qué escribir en 
 
 ## Adónde ir después
 
-[[group-work-ai]] es la página compañera: convierte el mecanismo anterior en la redacción del brief, una declaración de uso de IA que se entrega, una secuencia que resiste la división y líneas de rúbrica. El [[collaborative-learning|aprendizaje colaborativo]] recoge la investigación subyacente sobre lo que hace productivo el trabajo grupal, la [[metacognition|metacognición]] y el [[self-regulated-learning|aprendizaje autorregulado]] cubren las capacidades individuales en las que se apoya el grupo, y la [[online-teaching-and-learning|enseñanza y aprendizaje en línea]] y los [[asynchronous-online-courses-ai|cursos en línea asíncronos]] cubren el formato donde el uso de la IA se vuelve invisible más rápido.
+[[group-work-ai|¿Cómo debería manejar la IA en los trabajos grupales]] es la página compañera: convierte el mecanismo anterior en la redacción del brief, una declaración de uso de IA que se entrega, una secuencia que resiste la división y líneas de rúbrica. El [[collaborative-learning|aprendizaje colaborativo]] recoge la investigación subyacente sobre lo que hace productivo el trabajo grupal, la [[metacognition|metacognición]] y el [[self-regulated-learning|aprendizaje autorregulado]] cubren las capacidades individuales en las que se apoya el grupo, y la [[online-teaching-and-learning|enseñanza y aprendizaje en línea]] y los [[asynchronous-online-courses-ai|cursos en línea asíncronos]] cubren el formato donde el uso de la IA se vuelve invisible más rápido.

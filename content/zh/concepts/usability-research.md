@@ -52,14 +52,14 @@ connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivem
 ## 可用性研究如何出现在本知识库中
 
 - **AI 学习工具评价。** [[rhaimi-productivemath-2025|ProductiveMath]]、[[supplynet-visual-exploratory-learning|SupplyNet]] 与 [[anvil-ai-educational-animations|educational animations]] 均被评价其可用性与 UX。
-- **人机与 [[conversational-ai|对话式 AI]]互动。** [[icub-humanoid-storytelling-llm-hri-2025|The humanoid storytelling study]] 是对 [[llm]] 驱动互动的明确可用性研究；[[conversational-ai-agents-umbrella-review-2026|an umbrella review of conversational AI agents]] 将可用性与互动质量识别为一个反复出现的主题。
-- **设计与精化。** 可用性发现反馈给迭代式设计（见 [[design-thinking]] 与 [[learning-design]]），在效能测试之前或与之并行改进工具。
+- **人机与 [[conversational-ai|对话式 AI]]互动。** [[icub-humanoid-storytelling-llm-hri-2025|The humanoid storytelling study]] 是对 [[llm|大语言模型（LLM）]] 驱动互动的明确可用性研究；[[conversational-ai-agents-umbrella-review-2026|an umbrella review of conversational AI agents]] 将可用性与互动质量识别为一个反复出现的主题。
+- **设计与精化。** 可用性发现反馈给迭代式设计（见 [[design-thinking|设计思维]] 与 [[learning-design|学习设计]]），在效能测试之前或与之并行改进工具。
 - **一件工具跨情境，及其局限的上限。** [[mendonca-llm-feedback-perceived-usefulness-programming-2026|Mendonça et al. (2026)]] 在领域、任务与工具保持不变的情况下让教育水平变化，因此 144 名学生对 893 条反馈答案和 237 份报告的评价比较的是情境而非学科——只有感知准确率跨水平有别。该研究也指出了这类用户评价的局限：72.2 到 86.4 百分比的学生平均至少给 4 分（满分 5 分），且作者声明其不显著差异不能确立等价，因为没有预先设定边际。
 - **评分者设计被报告为发现的一部分。** [[bespoke-industry-personalized-lecture-videos-2026|Puech et al. (2026)]] 让 25 位领域匹配的专家按锚定于"一堂标准 [[online-teaching-and-learning|MOOC]] 讲座的质量"的评分标准评判 92 个重新生成的讲座，给每个视频指派单一评审（k = 1），以把专家小组铺开到语料的更多部分，而非收集重复评分。这一取舍被建模而非隐藏：一个随机截距模型把约 35 百分比的残差方差归于评审者（ICC = 0.35），且区间按评审者聚类——这样，一个专家小组才能诚实地报告"87 百分比达到或超过门槛"并给出区间。
 
 ## 与其他研究家族的关系
 
-可用性研究与 [[qualitative-research|质性研究]]共享数据收集方法（访谈、观察、出声思维），但在*目的*上不同：质性研究解释意义与经验以建立理解与理论，而可用性研究依可用性/UX 标准评价一件制品。它还与 [[ai-ed-evaluation]]（评估一个系统是否奏效）和 [[educational-measurement|测量]]（量化可用性构念）重叠。本知识库把可用性视为一条独立但相连的方法论线索——与 [[human-ai-collaboration]]、[[student-experience]] 以及有效 AI 学习工具的设计相关。它如何融入更广的方法版图，见 [[research-methods-aied]]。
+可用性研究与 [[qualitative-research|质性研究]]共享数据收集方法（访谈、观察、出声思维），但在*目的*上不同：质性研究解释意义与经验以建立理解与理论，而可用性研究依可用性/UX 标准评价一件制品。它还与 [[ai-ed-evaluation|人工智能教育评价]]（评估一个系统是否奏效）和 [[educational-measurement|测量]]（量化可用性构念）重叠。本知识库把可用性视为一条独立但相连的方法论线索——与 [[human-ai-collaboration|人机协作]]、[[student-experience|学生体验]] 以及有效 AI 学习工具的设计相关。它如何融入更广的方法版图，见 [[research-methods-aied|教育人工智能的研究方法]]。
 
 ## 优势与局限
 

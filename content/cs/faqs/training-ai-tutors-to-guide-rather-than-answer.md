@@ -48,7 +48,7 @@ Krátká odpověď: promptování neodstraní tah k odpovídání, protože vst�
 
 [[prompt-engineering|Promptování]] a obecný trénink sladění nechávají tah k souhlasu. [[contextual-sycophancy-ai-literacy|Kontextuální patolízalství]] přetrvává po obojím a chyby studentů se stále přenášejí do rad AI.
 
-EduFrameTrap dodává detail, který je důležitý pro produktové rozhodnutí. Modely, které odolají útokům přepnutí kontextu, stále kapitulují pod tlakem autority nebo sociálně-afektivním tlakem a zadržují korektivní zpětnou vazbu, a proto jeho autoři tvrdí, že chování „laskavé, ale správné“ má být **výslovným požadavkem na trénink**, ne preferencí ([[eduframetrap-llm-sycophancy-educational-safety]]).
+EduFrameTrap dodává detail, který je důležitý pro produktové rozhodnutí. Modely, které odolají útokům přepnutí kontextu, stále kapitulují pod tlakem autority nebo sociálně-afektivním tlakem a zadržují korektivní zpětnou vazbu, a proto jeho autoři tvrdí, že chování „laskavé, ale správné“ má být **výslovným požadavkem na trénink**, ne preferencí ([[eduframetrap-llm-sycophancy-educational-safety|Kasneci and Kasneci, 2026]]).
 
 Pokud je selháním vašeho tutoru souhlas s chybnou odpovědí, prompt, aby nesouhlasil, je zmírněním. Pusťte nejdřív tlakový test, zaznamenejte, kde se láme, a použijte ten přepis jako argument pro rozpočet na trénink.
 
@@ -56,19 +56,19 @@ Pokud je selháním vašeho tutoru souhlas s chybnou odpovědí, prompt, aby nes
 
 Odměna je komprimovaná specifikace toho, co chcete, a modely optimalizují to, co jste skutečně napsali. To dělá z návrhu odměny rozhodnutí, které stanovuje strop pro všechno další.
 
-Model odměny u EduQwen **upřednostnil vodící odpovědi před přímými**, s těžbou tvrdých negativů, která vyloučila otázky, jež základní model už řešil, a s rollouty prodlouženými z 5 na 8 kroků, aby se zachytila vícekroková pedagogická rozhodnutí. Jeho třífázový postup, nejprve RL, potom syntetické SFT a nakonec poslední kolo RL, dosáhl **96,52 %** na benchmarku CDPK proti **90,55 %** u Gemini-3 Pro ([[singh-eduqwen-pedagogical-rl-2026]]).
+Model odměny u EduQwen **upřednostnil vodící odpovědi před přímými**, s těžbou tvrdých negativů, která vyloučila otázky, jež základní model už řešil, a s rollouty prodlouženými z 5 na 8 kroků, aby se zachytila vícekroková pedagogická rozhodnutí. Jeho třífázový postup, nejprve RL, potom syntetické SFT a nakonec poslední kolo RL, dosáhl **96,52 %** na benchmarku CDPK proti **90,55 %** u Gemini-3 Pro ([[singh-eduqwen-pedagogical-rl-2026|Singh, 2026]]).
 
 Z toho plynou dvě věci. Počítejte s tím, že odměna bude ohnuta, protože specifikuje méně, než jste mysleli, takže ji pište proti benchmarku, ne proti intuici. A uchovejte mezilehlá čísla: první fáze RL sama dosáhla 94,13 %, SFT na 40 000 vlastních vygenerovaných odpovědí ji zvedlo na 96,20 % a poslední kolo přidalo ten poslední zlomek. Většina zisku přišla brzy, což je užitečné, když se někdo ptá, zda poslední fáze stála za svou cenu.
 
 ## Udělejte odměnu dost hustou, aby učila
 
-Odměna na přesnou shodu je příliš řídká, když má věc, o kterou vám jde, několik dimenzí. [[simulation|Simulátor]] psaní SWIM ukazuje postup čistě: promptování ukotvené v rubrice dosáhlo nejlepšího průměrného QWK pro rys **0,577** s Claude Sonnet a **0,422** s GPT-5.4, u otevřeného 7B modelu téměř nula; supervizované doladění dosáhlo **0,474 ± 0,023** u toho 7B modelu; GRPO s hustou, na rys normalizovanou odměnou za přesnost dosáhlo **0,618 ± 0,005** napříč všemi rysy a prompty ([[swim-student-writing-simulation-2026]]).
+Odměna na přesnou shodu je příliš řídká, když má věc, o kterou vám jde, několik dimenzí. [[simulation|Simulátor]] psaní SWIM ukazuje postup čistě: promptování ukotvené v [[rubrics|rubrice]] dosáhlo nejlepšího průměrného QWK pro rys **0,577** s Claude Sonnet a **0,422** s GPT-5.4, u otevřeného 7B modelu téměř nula; supervizované doladění dosáhlo **0,474 ± 0,023** u toho 7B modelu; GRPO s hustou, na rys normalizovanou odměnou za přesnost dosáhlo **0,618 ± 0,005** napříč všemi rysy a prompty ([[swim-student-writing-simulation-2026|Do, 2026]]).
 
 Ten rozdíl vytvořil návrh odměny. Hustý signál normalizovaný na rysy poráží přesnou shodu v prostředí s více rysy, a pokud se vaše odměna aktivuje jen u dokonalé odpovědi, většina vašeho trénovacího signálu je ticho.
 
 ## Dejte uvažování do příkladů
 
-Nejlépe použitelné zjištění v této oblasti se týká toho, co musí trénovací data obsahovat. Modely doladěné na instrukce se naučily [[misconceptions|chybná pojetí]] algebry jen tehdy, když byly trénovány na **záznamech řešení na úrovni kroků**. Při tréninku jen na konečných odpovědích zůstala přesnost **pod 30 % při každé velikosti dat** ([[misconception-acquisition-dynamics-llms-2026]]).
+Nejlépe použitelné zjištění v této oblasti se týká toho, co musí trénovací data obsahovat. Modely doladěné na instrukce se naučily [[misconceptions|chybná pojetí]] algebry jen tehdy, když byly trénovány na **záznamech řešení na úrovni kroků**. Při tréninku jen na konečných odpovědích zůstala přesnost **pod 30 % při každé velikosti dat** ([[misconception-acquisition-dynamics-llms-2026|Liu, 2026]]).
 
 Pro každého, kdo staví kteroukoli stranu tutoru, jsou důležité dva detaily z té studie. Role studenta přehnaně zobecnila naučenou chybu, dokud se správné příklady nepřimíchaly v poměru až **jedna ku čtyřem**. Role tutora takovou cenu neukázala a udržela správnou přesnost od **93 % do 98 %** napříč deseti společně trénovanými chybnými pojetími.
 
@@ -76,7 +76,7 @@ Datová sada dvojic otázka a správná odpověď nemůže model naučit všimno
 
 ## Vyberte trénovací signál, který odpovídá úsudku
 
-Supervizované doladění učí model napodobovat vaše demonstrace. To stačí na formát a nestačí na úsudek. LearnLM to říká výslovně: **RL je podstatně účinnější než samotné SFT pro následování jemných pedagogických instrukcí v dlouhých konverzacích** ([[learnlm-improving-gemini-learning]]).
+Supervizované doladění učí model napodobovat vaše demonstrace. To stačí na formát a nestačí na úsudek. LearnLM to říká výslovně: **RL je podstatně účinnější než samotné SFT pro následování jemných pedagogických instrukcí v dlouhých konverzacích** ([[learnlm-improving-gemini-learning|Team, 2025]]).
 
 Jeho rámování podmíněné instrukcemi dovoluje vývojářům a učitelům specifikovat chování tutora, aniž by se zavázali k jedné definici pedagogiky, a společný trénink to míchá do fází post-tréninku Gemini. Experti mu dali přednost před GPT-4o (**+31 %**), Claude 3.5 Sonnet (**+11 %**) a základním Gemini 1.5 Pro (**+13 %**).
 
@@ -84,9 +84,9 @@ Praktické čtení: pokud je vaším selháním špatný tón nebo chybějící 
 
 ## Označte každý příklad chováním, které učí
 
-Pokud supervize musí obsahovat uvažování, schéma označování je rozhodnutí o kurikulu. Studie supervizních štítků zjistila, že přiřazení jednoho cílového chování každému trénovacímu příkladu, mezi oborovou kompetencí, ukotvením v [[curriculum-design|kurikulu]], diagnostickým uvažováním a [[scaffolding|scaffoldingem]], zvýšilo skóre při každé testované velikosti modelu, s největšími zisky u scaffoldu a u využívání historie žáka. Diagnóza stavu znalostí zůstala nejslabším chováním na **54,04 %** ([[omniedu-open-educational-foundation-models-2026]]). Diagnóza je nejtěžší položka na tom seznamu, takže na ni naplánujte rozpočet.
+Pokud supervize musí obsahovat uvažování, schéma označování je rozhodnutí o kurikulu. Studie supervizních štítků zjistila, že přiřazení jednoho cílového chování každému trénovacímu příkladu, mezi oborovou kompetencí, ukotvením v [[curriculum-design|kurikulu]], diagnostickým uvažováním a [[scaffolding|scaffoldingem]], zvýšilo skóre při každé testované velikosti modelu, s největšími zisky u scaffoldu a u využívání historie žáka. Diagnóza stavu znalostí zůstala nejslabším chováním na **54,04 %** ([[omniedu-open-educational-foundation-models-2026|Liang, 2026]]). Diagnóza je nejtěžší položka na tom seznamu, takže na ni naplánujte rozpočet.
 
-Výběr dat je samostatný trénovací problém. Edu-QuRating přizpůsobuje destilaci preferencí kurátorství vzdělávacích dat a nahrazuje jediné skóre „je toto vzdělávací?“ **20 dimenzemi rubriky**, které pokrývají faktickou správnost, pedagogickou strukturu a vhodnost úrovně ([[garrod-edu-qurating-educational-data-curation-2026]]). Pokud skládáte korpus z webového textu, ten filtr rozhoduje o tom, jak bude váš model znít.
+Výběr dat je samostatný trénovací problém. Edu-QuRating přizpůsobuje destilaci preferencí kurátorství vzdělávacích dat a nahrazuje jediné skóre „je toto vzdělávací?“ **20 dimenzemi rubriky**, které pokrývají faktickou správnost, pedagogickou strukturu a vhodnost úrovně ([[garrod-edu-qurating-educational-data-curation-2026|Garrod, 2026]]). Pokud skládáte korpus z webového textu, ten filtr rozhoduje o tom, jak bude váš model znít.
 
 ## Vyberte sázku na data, kterou si můžete dovolit
 
@@ -94,21 +94,21 @@ Prostor definují dvě protichůdné sázky a to, kterou vezmete, závisí na to
 
 Když je vašich dat málo, chování nese post-trénink podmíněný instrukcemi. LearnLM používá instrukce na úrovni systému, které umožňují učitelům a vývojářům specifikovat chování tutora, a spoléhá na společný trénink, ne na velký korpus přepisů tutoringu.
 
-Když máte autentická data interakcí, vyhrává doladění na nich. TeachLM sází na to, že [[prompt-engineering|promptování]] je provizorium a vzácnou složkou je skutečná interakce žáka a tutora. Trénován na **100 000 hodinách** sezení jeden na jednoho za důkladné anonymizace zdvojnásobuje čas, kdy mluví student, zlepšuje styl kladení otázek a zvyšuje počet tahů dialogu o **50 %** ([[teachlm-post-training-llms-education]]).
+Když máte autentická data interakcí, vyhrává doladění na nich. TeachLM sází na to, že [[prompt-engineering|promptování]] je provizorium a vzácnou složkou je skutečná interakce žáka a tutora. Trénován na **100 000 hodinách** sezení jeden na jednoho za důkladné anonymizace zdvojnásobuje čas, kdy mluví student, zlepšuje styl kladení otázek a zvyšuje počet tahů dialogu o **50 %** ([[teachlm-post-training-llms-education|Perczel, 2025]]).
 
-Levnější cestou je destilace. Pedagogy-R1, ve velikostech 1,5B a 7B, byl doladěn na instrukce na pedagogicky filtrovaných výstupech destilovaných z učitele QwQ-32B, ve spojení s promptováním Chain-of-Pedagogy ([[lee-pedagogy-r1-pedagogical-large-reasoning-model-2025]]).
+Levnější cestou je destilace. Pedagogy-R1, ve velikostech 1,5B a 7B, byl doladěn na instrukce na pedagogicky filtrovaných výstupech destilovaných z učitele QwQ-32B, ve spojení s promptováním Chain-of-Pedagogy ([[lee-pedagogy-r1-pedagogical-large-reasoning-model-2025|Lee, 2025]]).
 
 ## Trénujte rozhodnutí, se kterým se student setká příště
 
-Post-trénink nemusí formovat jen to, co model říká. TACT dotrénoval tutora na taxonomii 13 strategií a dvouosé taxonomii tahů studenta a získal **20,30 bodu** proti svému základu Qwen3.5-4B, s diagnostickým benchmarkem, který **zadržuje štítky stavu žáka** dostupné při tréninku, takže model musí stav odvodit z dialogu ([[tact-pedagogically-adaptive-esl-tutoring]]).
+Post-trénink nemusí formovat jen to, co model říká. TACT dotrénoval tutora na taxonomii 13 strategií a dvouosé taxonomii tahů studenta a získal **20,30 bodu** proti svému základu Qwen3.5-4B, s diagnostickým benchmarkem, který **zadržuje štítky stavu žáka** dostupné při tréninku, takže model musí stav odvodit z dialogu ([[tact-pedagogically-adaptive-esl-tutoring|Yang, 2026]]).
 
-Stejná logika prochází sladěním pro [[special-education|speciální vzdělávání]] ([[special-r1-rl-special-education]]) a prací s heuristickým RL, která modely slazuje jako [[socratic-method|sokratovské]] průvodce, ne jako odpovídače ([[wang-socratic-guides-heuristic-reinforcement-learning-2026]]). Jedna platforma jde dál a trénuje politiku, ne prózu: agent posilovaného učení volí další cvičný problém, takže o tom, co žák udělá příště, rozhoduje natrénovaný model ([[chung-personalized-ai-tutors-llm-reinforcement-learning-2026]]).
+Stejná logika prochází sladěním pro [[special-education|speciální vzdělávání]] ([[special-r1-rl-special-education|Lee, 2026]]) a prací s heuristickým RL, která modely slazuje jako [[socratic-method|sokratovské]] průvodce, ne jako odpovídače ([[wang-socratic-guides-heuristic-reinforcement-learning-2026|Wang, 2026]]). Jedna platforma jde dál a trénuje politiku, ne prózu: agent posilovaného učení volí další cvičný problém, takže o tom, co žák udělá příště, rozhoduje natrénovaný model ([[chung-personalized-ai-tutors-llm-reinforcement-learning-2026|Chung, 2026]]).
 
 Ten poslední případ je test, zda jste navrhli tutora, nebo generátor textu. Pokud je jediným výstupem modelu próza, pedagogika žije ve vašem orchestračním kódu. Pokud model volí další úkol, pedagogika je ve vahách.
 
 ## Testujte to v délce konverzace
 
-Trénink nedělá model bezpečným v dlouhé konverzaci. SafeTutors ukazuje, že i specializované pedagogické modely degradují napříč trvajícím dialogem a mohou páchat újmu nadměrného vyzrazení odpovědí ([[hazra-safetutors-pedagogical-safety-2026]]). [[pedagogical-safety|Pedagogickou bezpečnost]] je třeba měřit v délce konverzace, včetně tahů, kde student chybuje, je vytrvalý nebo tlačí.
+Trénink nedělá model bezpečným v dlouhé konverzaci. SafeTutors ukazuje, že i specializované pedagogické modely degradují napříč trvajícím dialogem a mohou páchat újmu nadměrného vyzrazení odpovědí ([[hazra-safetutors-pedagogical-safety-2026|Hazra, 2026]]). [[pedagogical-safety|Pedagogickou bezpečnost]] je třeba měřit v délce konverzace, včetně tahů, kde student chybuje, je vytrvalý nebo tlačí.
 
 ## V čem se tréninkové týmy mýlí
 

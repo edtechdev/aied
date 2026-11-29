@@ -27,7 +27,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [guardrails, generative-ai, pedagogical-safety, cognitive-offloading, feedback, ai-feedback-quality, trust, trust-calibration, ethics, affective-computing, social-emotional-learning, ai-literacy, bias-mitigation, hallucination-risk, llm-training-and-fine-tuning, simulating-students, student-modeling, misconceptions, collaborative-learning, benchmark]
-connected_articles: [apostolakis-trusstutor-bench-statics-2026, ai-personal-coach-review-benefits-risks-2026, reflection-agent-fidelity-career-2026, zohar-bloom-inzlicht-against-frictionless-ai-2026, sycophantic-ai-social-interaction-2026, eduframetrap-llm-sycophancy-educational-safety, contextual-sycophancy-ai-literacy, llm-student-simulation-misconception-faithfulness, socially-fluent-ai-identity-detection, eduzone-llm-safety-k12, llm-fallacy-misattribution, hazra-safetutors-pedagogical-safety-2026, educational-llm-alignment, scan-framework-task-assignment-generative-ai-2025, authentic-assessments-generative-ai-pilot-2026, fan-metacognitive-offloading-sync-model-2026, liu-educational-sycophancy-2026, cheng-elephant-social-sycophancy-2025]
+connected_articles: [apostolakis-trusstutor-bench-statics-2026, ai-personal-coach-review-benefits-risks-2026, reflection-agent-fidelity-career-2026, zohar-bloom-inzlicht-against-frictionless-ai-2026, sycophantic-ai-social-interaction-2026, eduframetrap-llm-sycophancy-educational-safety, contextual-sycophancy-ai-literacy, llm-student-simulation-misconception-faithfulness, socially-fluent-ai-identity-detection, eduzone-llm-safety-k12, llm-fallacy-misattribution, hazra-safetutors-pedagogical-safety-2026, educational-llm-alignment, scan-framework-task-assignment-generative-ai-2025, authentic-assessments-generative-ai-pilot-2026, fan-metacognitive-offloading-sync-model-2026, liu-educational-sycophancy-2026, cheng-elephant-social-sycophancy-2025, ayres-critical-ai-literacies-media-literacy-2026]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -154,7 +154,7 @@ connected_articles: [apostolakis-trusstutor-bench-statics-2026, ai-personal-coac
   בתמליל. ההתנהגות שקושרה לספקה הנוספת הייתה הדרישה להחליט: תבנית היומן הציבה
   כל החלטה פעם אחת, בעוד הסוכן הציב אותה מחדש בכל פעם שמשתתף היסס, והלחוצים
   ביותר הסתיימו כמספקים ביותר. מגבלות ההסכמה יש לבדוק באופן אוטומטי ולא
-  לסמוך עליהן, שכן כלל שלא ניתן לאימות אינו אכיף ([[guardrails]]).
+  לסמוך עליהן, שכן כלל שלא ניתן לאימות אינו אכיף ([[guardrails|מעקות בטיחות]]).
 
 - **כלי עיצוב חינוכי שמדחה.** בפילוט
   [[authentic-assessments-generative-ai-pilot-2026|של פולה ושות' (2026)]], שמונה
@@ -221,7 +221,7 @@ connected_articles: [apostolakis-trusstutor-bench-statics-2026, ai-personal-coac
   [[teacher-role|מחנכים]] צריכים לשקול תכונות תמיכה רגשית כנגד עלויות קשר
   חברתי.
 - **הפכו את המחלוקת לשלב מתוכנן, לא לתכונת מודל.**
-  [[fan-metacognitive-offloading-sync-model-2026]] מציעים *מחלוקת מהונדסת*:
+  [[fan-metacognitive-offloading-sync-model-2026|Fan (2026)]] מציעים *מחלוקת מהונדסת*:
   העוזר מייצר טיעוני-נגד מנתונים שהלומד לא סיפק, מציג את הטיעון ביותר
   מנקודת מבט אחת, ומסמן אילו טענות תלויות-הנחות. בצד הלומד,
   [[scaffolding|פיגומים]] דורשים התחייבות לפני ההנחיה (מה ישנה את דעתי,

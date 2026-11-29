@@ -24,11 +24,12 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [research-methods-aied, ai-ed-evaluation, interpreting-and-applying-aied-research, limitations-in-aied-research, meta-analysis-systematic-review, qualitative-research, quantitative-research, mixed-methods-research, benchmark, educational-measurement, assessment-validity, learning-gains, simulating-students, simulation, student-modeling, knowledge-tracing, generative-ai, llm, human-in-the-loop-ai, ai-literacy, academic-integrity, ai-use-disclosure, hallucination-risk, trust, higher-ed, educational-development]
 connected_articles: [ai-methodologies-science-education-research-2026, scaffolding-systematic-reviews-2026, dai-chan-responsible-genai-research-ai-literacy-2026, citation-errors-hallucinations-computing-education-2026, prisma-llm-ai-assisted-systematic-reviews-2026, genai-academic-search-workshop, persistent-ai-agents-academic-research, ai-assisted-writing-research-teams, educlaw-bench-pedagogical-llm-agents-2026, beagle-grounded-learner-emulation-2026, llm-student-simulation-misconception-faithfulness, llm-judged-helpfulness-pedagogy-signal]
+connected_resources: [learning-design-wiki]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
-> **総合:** 教育研究におけるAIの支援とは、AIをこの分野自身の学術的営みの道具として用いることを指します。つまり、文献の検索と取得、レビューにおける文献のスクリーニング、質的データのコーディング、データ分析、原稿の起草と編集、そしてそれらの道具が生み出される知識に何をもたらすのかを問う内省的営みのことです。これは、[[ai-education|教育におけるAI]]についての研究*そのもの*とは区別されます。AIが学習者の助けになるかどうかを研究するデザインは[[research-methods-aied]]に属し、AIシステムの評価は[[ai-ed-evaluation]]に、単一のAIED研究の読み解きは[[interpreting-and-applying-aied-research]]に属します。このページが扱うのは、研究者自身のワークフローと、実践者・研究者の問い(ティーチング・アンド・ラーニングの学術研究と、教室研究)と、そして自動化がどちらに入り込むときの認識論的な利害関心です。そのエビデンスは薄く、また新しいものです。つまり、枠組みの提案、あるレビューチームの内省的な記録、小規模なフォーカスグループ研究、書誌計量学的研究2件、ワークショップ報告、そして単独調査者による事例研究があります。このページは確立された実践ではなく、進むべき方向性を記述したものであり、実践者・研究の系譜はそのすべての中で最も薄いものです。
+> **総合:** 教育研究におけるAIの支援とは、AIをこの分野自身の学術的営みの道具として用いることを指します。つまり、文献の検索と取得、レビューにおける文献のスクリーニング、質的データのコーディング、データ分析、原稿の起草と編集、そしてそれらの道具が生み出される知識に何をもたらすのかを問う内省的営みのことです。これは、[[ai-education|教育におけるAI]]についての研究*そのもの*とは区別されます。AIが学習者の助けになるかどうかを研究するデザインは[[research-methods-aied|AIED における研究方法]]に属し、AIシステムの評価は[[ai-ed-evaluation|AI教育の評価（AI ed evaluation）]]に、単一のAIED研究の読み解きは[[interpreting-and-applying-aied-research|aIEd研究の解釈と応用]]に属します。このページが扱うのは、研究者自身のワークフローと、実践者・研究者の問い(ティーチング・アンド・ラーニングの学術研究と、教室研究)と、そして自動化がどちらに入り込むときの認識論的な利害関心です。そのエビデンスは薄く、また新しいものです。つまり、枠組みの提案、あるレビューチームの内省的な記録、小規模なフォーカスグループ研究、書誌計量学的研究2件、ワークショップ報告、そして単独調査者による事例研究があります。このページは確立された実践ではなく、進むべき方向性を記述したものであり、実践者・研究の系譜はそのすべての中で最も薄いものです。
 
 ## 考えるための問い
 
@@ -43,7 +44,7 @@ connected_articles: [ai-methodologies-science-education-research-2026, scaffoldi
 
 教育研究におけるAIの支援とは、この分野がAI道具を自分自身の営みに向けることを指します。研究の対象は、[[intelligent-tutoring|AIチューター]]を使う学習者ではなく、モデルを使って検索・スクリーニング・抽出・コーディング・分析・執筆を行う研究者です。変わるのは研究者のワークフローと、それよりもっと静かに、その成果がエビデンスとして認められる基準です。
 
-このページは、意図的に、教育におけるAIについての研究については扱いません。AIチューターが学習を改善するかどうかという問いは[[research-methods-aied]]が扱い、AIシステムの評価は[[ai-ed-evaluation]]が、単一の研究を慎重に読み解くことは[[interpreting-and-applying-aied-research]]と[[limitations-in-aied-research]]が扱います。この2つの文献はしばしば混同され、後者の道具化の主張が前者を支えるために頻繁に借り出されます。
+このページは、意図的に、教育におけるAIについての研究については扱いません。AIチューターが学習を改善するかどうかという問いは[[research-methods-aied|AIED における研究方法]]が扱い、AIシステムの評価は[[ai-ed-evaluation|AI教育の評価（AI ed evaluation）]]が、単一の研究を慎重に読み解くことは[[interpreting-and-applying-aied-research|aIEd研究の解釈と応用]]と[[limitations-in-aied-research|aIEd研究の限界]]が扱います。この2つの文献はしばしば混同され、後者の道具化の主張が前者を支えるために頻繁に借り出されます。
 
 その射程は、文献検索からスクリーニング、コーディング、分析、執筆へと続き、ある分野が生み出す知識に自動化が何をするのかを問う認識論的な内省を含みます。また、実践者による研究、すなわちティーチング・アンド・ラーニングの学術研究と、[[teacher-role|教師]]が自分の実践を研究する教室での探究も含みます。その系譜はこのページの最も弱い部分であり、以下の節はそれをなだめるのではなく、弱いものであると明示します。
 

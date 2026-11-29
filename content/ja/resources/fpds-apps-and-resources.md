@@ -41,11 +41,11 @@ connected_concepts: [academic-integrity, learning-design, generative-ai, accessi
 
 ## できること
 
-AI のセクションには、Playlab 上の 4 つの対話型コーチが入っています。学生の成功を妨げているものと実証に基づく方略を結びつける AI Teaching Coach、[[ai-literacy]] をコースに合わせて適応させる AI Literacy Design Coach、学生向けの Academic Habits Coach、そして AI-Era Assignment Design Coach です。最後のものは NotebookLM のノートブックと、AI を使わないワークシートとしても存在し、課題を AI 対策で固めることではなく、均衡の問題として扱います。このセクションにはさらに、すぐに使える AI リテラシー教材の Canvas コース、自分のペースで巡る AI Petting Zoo ツアー、オンラインモジュールを設計するための Gemini Gem、そしてこのナレッジベースも掲載されています。アクセシビリティのセクションを先導するのはこの部門自身の Canvas チェックリストで、いま何を扱っているかを尋ね、ページ、画像、文書、スライド、PDF、動画、リンクをたどってからコース全体の点検に進みます。その隣には、[[universal-design-for-learning|デジタル・アクセシビリティ]] に関するカレッジの Pressbooks の書籍と、代替テキストを書く Gemini Gem があります。教育のセクションには、[[online-teaching-and-learning|Canvas による教学]]のためのハンドブック・コース、自分のコースにコピーできるスターターキット、すぐに使える Canvas の項目を備えた実証に基づく方略のコース、そしてオンライン教育のチェックリストが集められています。
+AI のセクションには、Playlab 上の 4 つの対話型コーチが入っています。学生の成功を妨げているものと実証に基づく方略を結びつける AI Teaching Coach、[[ai-literacy|aIリテラシー]] をコースに合わせて適応させる AI Literacy Design Coach、学生向けの Academic Habits Coach、そして AI-Era Assignment Design Coach です。最後のものは NotebookLM のノートブックと、AI を使わないワークシートとしても存在し、課題を AI 対策で固めることではなく、均衡の問題として扱います。このセクションにはさらに、すぐに使える AI リテラシー教材の Canvas コース、自分のペースで巡る AI Petting Zoo ツアー、オンラインモジュールを設計するための Gemini Gem、そしてこのナレッジベースも掲載されています。アクセシビリティのセクションを先導するのはこの部門自身の Canvas チェックリストで、いま何を扱っているかを尋ね、ページ、画像、文書、スライド、PDF、動画、リンクをたどってからコース全体の点検に進みます。その隣には、[[universal-design-for-learning|デジタル・アクセシビリティ]] に関するカレッジの Pressbooks の書籍と、代替テキストを書く Gemini Gem があります。教育のセクションには、[[online-teaching-and-learning|Canvas による教学]]のためのハンドブック・コース、自分のコースにコピーできるスターターキット、すぐに使える Canvas の項目を備えた実証に基づく方略のコース、そしてオンライン教育のチェックリストが集められています。
 
 ## 対象となる人
 
-ヒルズボロ・カレッジの教員と [[educational-development]] のスタッフ、そしてコピーして作り直せる静的なページでできた、小規模な FD サイトの実例を探している他の教育機関の教員です。
+ヒルズボロ・カレッジの教員と [[educational-development|教育開発]] のスタッフ、そしてコピーして作り直せる静的なページでできた、小規模な FD サイトの実例を探している他の教育機関の教員です。
 
 ## 注記
 

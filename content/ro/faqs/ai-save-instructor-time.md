@@ -6,10 +6,10 @@ weight: 78
 foundations: [ai-literacy, educational-development, teacher-role]
 assessment: [ai-feedback-quality]
 audience: [instructors, faculty developers]
-updated: "2026-11-15T16:18:40-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 translation_of: faqs/ai-save-instructor-time
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-21T11:03:45-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ Este joi seara, în săptămâna a opta. Trei schițe de lecție sunt scadente l
 
 Amândoi descrieți același instrument. Economisește timp la redactarea materialului pe care oricum aveai de gând să îl editezi și consumă timp când îl îndrepți spre o judecată despre un anumit student. Dacă economisirea devine a ta depinde de o decizie pe care cei mai mulți instructori nu o iau niciodată: pentru ce sunt orele recuperate.
 
-Concluzia pentru ședință: predă prima schiță și păstrează judecata. Schițele de lecție, exemplele rezolvate, întrebările de discuție, itemii de quiz [[formative-assessment|formativi]], explicațiile alternative, formularea rubricilor și textul administrativ de rutină sunt muncă pe care o poți specifica, verifica și corecta. Obiectivele, notele finale și orice decizie despre un anumit cursant rămân la tine. Numește ce cumpără ora eliberată, pentru că dovezile despre economisirea de timp sunt dovezi despre unde se duce timpul.
+Concluzia pentru ședință: predă prima schiță și păstrează judecata. Schițele de lecție, exemplele rezolvate, întrebările de discuție, itemii de quiz [[formative-assessment|formativi]], explicațiile alternative, formularea [[rubrics|rubricilor]] și textul administrativ de rutină sunt muncă pe care o poți specifica, verifica și corecta. Obiectivele, notele finale și orice decizie despre un anumit cursant rămân la tine. Numește ce cumpără ora eliberată, pentru că dovezile despre economisirea de timp sunt dovezi despre unde se duce timpul.
 
 ## Pe scurt
 
@@ -47,6 +47,8 @@ Un al doilea set de date din aceeași lucrare, peste 104.000 de mesaje de la pes
 
 Asta este realocare, nu reducere: ce câștigi de la [[generative-ai|IA generativă]] este diferența dintre o pagină albă și o schiță suficient de specifică încât să poți discuta cu ea.
 
+Două trialuri teacher-choices pun aceeași constatare pe ceas. În 68 de școli secundare englezești, timpul de pregătire a lecțiilor pentru științele din anii 7 și 8 a scăzut de la 81,5 la 56,2 minute pe săptămână, o economie de 25,3 minute, fără nicio pierdere detectată de calitate ([[roy-chatgpt-lesson-preparation-nfer-2024|Roy et al., 2024]]). Doza a fost mică și s-a micșorat: instrumentul a acoperit 39% din lecțiile nominalizate în primele cinci săptămâni și 29% în următoarele. Un trial Aila în școlile primare a găsit un timp de planificare de 2,51 ore pe săptămână față de 3,32, cu o cincime mai puțin, pe un instrument care a ajuns la 7% din lecții și a scăzut de-a lungul semestrului ([[roy-aila-lesson-planning-teacher-choices-2026|Roy et al., 2026]]).
+
 ## Potrivește sarcina cu ce face bine instrumentul
 
 Calitatea este inegală într-un tipar suficient de stabil ca să planifici în jurul lui. Evaluatorii orbi au preferat versiunile IA ale concluziilor de lecție și ale biletelor de ieșire în 59,7% din cazuri față de materialele concepute de profesioniști și au preferat materialul IA pentru conținut de liceu în 59,2% din cazuri. Economisirea crește și acolo unde încrederea ta este cea mai mică: predarea în afara propriei discipline este cazul cu cea mai mare diferență între ce îți dă instrumentul și ce ai fi scris singur.
@@ -54,6 +56,8 @@ Calitatea este inegală într-un tipar suficient de stabil ca să planifici în 
 Două categorii merg în direcția opusă. La materialul de nivel elementar, oamenii au fost preferați în aproximativ 65% din cazuri pentru adecvarea la dezvoltare. [[scaffolding|Sprijinul de tip schelă]] țintit pentru [[learners|cursanții]] [[multilingual-learning|multilingvi]] și pentru elevii din [[special-education|educația specială]] s-a întors neutru, nu greșit, ceea ce este mai rău decât sună, pentru că o schelă neutră este una pe care o reconstruiești de la zero.
 
 Testul care prezice asta înainte să petreci o seară: poți enunța specificația suficient de precis ca să verifici rezultatul? Un bilet de ieșire pe un obiectiv, da. Dacă un paragraf i se potrivește unui copil de nouă ani care citește cu doi ani în urma clasei lui, nu.
+
+Formarea este cazul care separă curat cele două efecte. Într-un studiu cu trei brațe, accesul la ChatGPT a redus timpul de pregătire cu 34%, iar formarea prealabilă l-a redus cu încă 21%, în timp ce formarea suplimentară nu a produs niciun câștig suplimentar în evaluările oarbe de calitate ([[appel-genai-teacher-lesson-preparation-experiment-2026|Appel et al., 2026]]). Mai repede și mai bine s-au despărțit: strategia instruită a fost mai rapidă fără a fi mai bună.
 
 ## Dă o destinație orei recuperate
 
@@ -65,11 +69,11 @@ Rezerva este fraza de dus în ședință. Quartila de jos nu a arătat nicio îm
 
 ## Măsoară economisirea, nu o simți
 
-Economisirea de timp este afirmația pe care instructorii o greșesc cel mai constant despre ei înșiși. În trei studii preînregistrate cu 2.691 de participanți, oamenii au subestimat cât de des foloseau IA și au supraestimat timpul și efortul economisite, raportând sarcinile ca mai rapide și mai ușoare în timp ce măsurătorile obiective nu arătau nicio diferență. Folosirea instrumentului mai devreme într-o sesiune prezicea folosirea lui mai mult mai târziu, așa că eroarea se compune în interiorul unei singure după-amiezi ([[efficiency-gain-illusion-ai-overreliance]]).
+Economisirea de timp este afirmația pe care instructorii o greșesc cel mai constant despre ei înșiși. În trei studii preînregistrate cu 2.691 de participanți, oamenii au subestimat cât de des foloseau IA și au supraestimat timpul și efortul economisite, raportând sarcinile ca mai rapide și mai ușoare în timp ce măsurătorile obiective nu arătau nicio diferență. Folosirea instrumentului mai devreme într-o sesiune prezicea folosirea lui mai mult mai târziu, așa că eroarea se compune în interiorul unei singure după-amiezi ([[efficiency-gain-illusion-ai-overreliance|Yu, 2026]]).
 
 Ce ajută este calibrarea [[metacognition|metacognitivă]], iar versiunea ieftină este un jurnal. Timp de două săptămâni, notează orele de început și de sfârșit la trei sarcini recurente, una cu instrumentul și două fără. Așteaptă-te la o sarcină cu o economisire reală mare, la câteva fără niciuna și la una sau două unde instrumentul a adăugat un pas de revizuire care a mâncat câștigul.
 
-Efortul și capacitatea se despart și ele. Un studiu în interiorul subiecților cu 13 cadre didactice din învățământul superior a constatat că accesul la IA a redus efortul cognitiv perceput al [[learning-design|designului învățării]] de la o mediană de 6,33 la 3,33 (p = 0,004), în timp ce formarea în [[prompt-engineering|prompting]] adăugată peste asta nu a îmbunătățit calitatea proiectărilor ([[pishtari-teacher-ai-training-learning-design-2026]]). Mai puțină încordare într-o joi seara este un beneficiu real. Nu este o dovadă că proiectările s-au îmbunătățit.
+Efortul și capacitatea se despart și ele. Un studiu în interiorul subiecților cu 13 cadre didactice din învățământul superior a constatat că accesul la IA a redus efortul cognitiv perceput al [[learning-design|designului învățării]] de la o mediană de 6,33 la 3,33 (p = 0,004), în timp ce formarea în [[prompt-engineering|prompting]] adăugată peste asta nu a îmbunătățit calitatea proiectărilor ([[pishtari-teacher-ai-training-learning-design-2026|Pishtari, 2026]]). Mai puțină încordare într-o joi seara este un beneficiu real. Nu este o dovadă că proiectările s-au îmbunătățit.
 
 ## Ține obiectivele și notele finale de partea ta
 
@@ -113,4 +117,4 @@ Poți folosi [[automated-essay-scoring|notarea automată a eseurilor]] dacă o v
 
 ## Încotro mai departe
 
-[[ai-feedback-at-scale]] duce mai departe întrebarea feedbackului, iar [[faculty-ai-competencies]] împreună cu [[faculty-development-ai]] acoperă ce poate construi un departament ca asta să nu mai depindă de experimentarea individuală. [[redesign-assessment-ai-era]] și [[reduce-ai-cheating]] tratează consecințele asupra evaluării. [[ai-changing-teaching-workflows]] este articolul din spatele cifrelor despre pregătire, iar [[human-in-the-loop-ai|supravegherea umană]] este principiul pe care se întoarce această pagină.
+[[ai-feedback-at-scale|Cum mă poate ajuta IA să ofer feedback mai bun la scară largă?]] duce mai departe întrebarea feedbackului, iar [[faculty-ai-competencies|de ce competențe au nevoie cadrele didactice în privința IA?]] împreună cu [[faculty-development-ai|cum proiectez dezvoltarea profesională a cadrelor didactice pentru IA astfel încât să schimbe efectiv practica?]] acoperă ce poate construi un departament ca asta să nu mai depindă de experimentarea individuală. [[redesign-assessment-ai-era|Cum îmi regândesc evaluarea astfel încât o notă să îmi mai spună ceva defendabil despre ce știe sau ce poate face studentul?]] și [[reduce-ai-cheating|cum pot reduce trișatul cu IA la cursul meu?]] tratează consecințele asupra evaluării. [[ai-changing-teaching-workflows|Ler (2026)]] este articolul din spatele cifrelor despre pregătire, iar [[human-in-the-loop-ai|supravegherea umană]] este principiul pe care se întoarce această pagină.

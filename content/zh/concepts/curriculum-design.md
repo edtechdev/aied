@@ -48,11 +48,11 @@ connected_articles: [ai-assisted-se-curriculum-syllabus-analysis-2026, ai-modeli
 
 ## 引言
 
-课程设计处理的是项目层面教育的*内容*，与处理课程层面*方式*的 [[learning-design]] 互为补充。本知识库中的文章探讨了 AI 如何重塑各学科的课程——从软件工程到建筑再到绿色教育——以及教育者如何设计既内嵌 AI 素养、又不牺牲学科根基的课程。
+课程设计处理的是项目层面教育的*内容*，与处理课程层面*方式*的 [[learning-design|学习设计]] 互为补充。本知识库中的文章探讨了 AI 如何重塑各学科的课程——从软件工程到建筑再到绿色教育——以及教育者如何设计既内嵌 AI 素养、又不牺牲学科根基的课程。
 
 ## 关键研究主题
 
-**为 AI 时代重构课程**是核心挑战。**[[reshaping-cs-education-genai|Lee et al.]]** 综合了关于重塑本科 [[cs-education|计算机科学]]教育的国际工作坊的发现，论证说随着 GenAI 把实现层面的编程自动化，课程必须转向系统设计、抽象与批判性评估——同时弱化低层的实现细节。**[[ase-26-agentic-software-engineering-curriculum|Gorsky]]** 把智能体式软件工程形式化为一个独立学科，配以一套 21 模块的课程，聚焦于管理 [[agentic-ai|AI 智能体]]所需的"意图的演化"与从业者纪律。两者都与 [[ai-literacy]] 和 [[scaffolding]] 相关。
+**为 AI 时代重构课程**是核心挑战。**[[reshaping-cs-education-genai|Lee et al.]]** 综合了关于重塑本科 [[cs-education|计算机科学]]教育的国际工作坊的发现，论证说随着 GenAI 把实现层面的编程自动化，课程必须转向系统设计、抽象与批判性评估——同时弱化低层的实现细节。**[[ase-26-agentic-software-engineering-curriculum|Gorsky]]** 把智能体式软件工程形式化为一个独立学科，配以一套 21 模块的课程，聚焦于管理 [[agentic-ai|AI 智能体]]所需的"意图的演化"与从业者纪律。两者都与 [[ai-literacy|AI 素养]] 和 [[scaffolding|脚手架]] 相关。
 
 把这一变革视为系统性的而非附加式的，[[rewriting-curriculum-genai-pedagogy-2026|Sabani et al.（2026）]] 把一份[[meta-analysis-systematic-review|范围综述]]、对 209 条记录的文献计量映射、36 篇文章与十次学术领袖访谈三角互证，归纳出五项转变——包括知识传授让位于能力发展、局部试验让位于机构治理。
 
@@ -66,7 +66,7 @@ connected_articles: [ai-assisted-se-curriculum-syllabus-analysis-2026, ai-modeli
 
 **伦理内容需要应对框架，而不只是意识。** 在 584 名没有 AI 课程的本科生中，胜任力提升了伦理意识（β = 0.644），而这又提升了焦虑（β = 0.439）；只指出问题而不教它们如何被治理，会让意识本身成为压力源（[[mu-ai-competence-ethical-awareness-anxiety-2026|Mu 等（2026）]]）。
 
-**AI 素养整合**把 AI 胜任力嵌入各学科。**[[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|SAIL]]** 提供一个可适用于所有年龄与教育阶段的支架式 AI 素养框架，处理第二层与第三层的 [[digital-divide|数字鸿沟]]。**[[tracing-genai-literacy-interaction-patterns]]** 考察 AI 素养如何通过互动模式而发展。**[[hingle-collaborative-ai-literacy-2025]]** 探索协作式的 AI 素养课程开发路径，并与 [[collaborative-learning]] 相连。
+**AI 素养整合**把 AI 胜任力嵌入各学科。**[[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|SAIL]]** 提供一个可适用于所有年龄与教育阶段的支架式 AI 素养框架，处理第二层与第三层的 [[digital-divide|数字鸿沟]]。**[[tracing-genai-literacy-interaction-patterns|Chen and Jia (2026)]]** 考察 AI 素养如何通过互动模式而发展。**[[hingle-collaborative-ai-literacy-2025|Hingle and Johri (2025)]]** 探索协作式的 AI 素养课程开发路径，并与 [[collaborative-learning|协作学习]] 相连。
 
 LearnAI 展示了内嵌版本的样子：一层由简短报告构成的广泛接触层，嵌在横跨五个学科的 18 门既有课程中（293 名学生），并配有由受过培训的本科生同伴辅导者主持的、自愿报名的一对一共创时段，使能力各异的学习者能在自己的水平上遇到 AI 任务（[[learnai-just-in-time-ai-cocreation-university-2026|Qu et al.（2026）]]）。
 
@@ -76,21 +76,21 @@ LearnAI 展示了内嵌版本的样子：一层由简短报告构成的广泛接
 
 [[student-experience|学生的声音]]是另一个设计输入：166 名商科应届生中有 84% 希望在自己的单元中学到 GenAI，85% 认为它对就业能力必不可少，而只有 7% 的人从自己的大学学到过它（[[rook-plumb-genai-curricula-student-insights-2026|Rook 与 Plumb（2026）]]）。
 
-一项对 42 项大学前[[ai-education|AI 教育]]研究的综述发现，课程正从技术内容转向建立在 AI4K12 与"AI 五大观念"等框架之上的胜任力导向模型，[[ai-literacy]] 被当作跨课程的胜任力，而用于评估它的标准化工具仍然缺位（[[caruana-pre-university-ai-education-slr-2026|Caruana et al.（2026）]]）。
+一项对 42 项大学前[[ai-education|AI 教育]]研究的综述发现，课程正从技术内容转向建立在 AI4K12 与"AI 五大观念"等框架之上的胜任力导向模型，[[ai-literacy|AI 素养]] 被当作跨课程的胜任力，而用于评估它的标准化工具仍然缺位（[[caruana-pre-university-ai-education-slr-2026|Caruana et al.（2026）]]）。
 
 教师与雇主只在 26 项 AI 技能中的一项上达成共识——为 AI 增强的工作设定现实的期望——且 26 项中只有三项由半数或以上的教师教授，该报告把这当作高等教育与雇主之间 AI 技能缺口的证据（[[ithaka-sr-ai-skills-college-graduates-2026|Fried（2026）]]）。
 
 K-12 机器学习活动的设计停留在表层：一项 ICE-T 框架背后的综述发现，不可见的使用、按钮交互与模型部署占了被编码的有监督学习活动的近 60%，开放式创造只出现过两次，技术与社会的视角只在约 3% 的活动中同时出现（[[icet-ml-education-trust-2026|Haritz et al.，2026）]]）。
 
-**[[discipline-specific-aied|领域特异]]的课程创新**把课程设计应用于具体领域。**[[genai-architecture-education]]** 探讨生成式 AI 如何重塑建筑设计的 [[pedagogy]]。**[[talebzadeh-ai-green-education-2026]]** 考察 AI 在绿色教育课程中的整合。**[[connected-ai-lesson-planning-vietnam]]** 与 **[[llm-cultural-relevance-k12]]** 处理 [[culturally-relevant-pedagogy|文化响应式的课程设计]]。
+**[[discipline-specific-aied|领域特异]]的课程创新**把课程设计应用于具体领域。**[[genai-architecture-education|Kapsalis (2026)]]** 探讨生成式 AI 如何重塑建筑设计的 [[pedagogy|教学法与教学策略]]。**[[talebzadeh-ai-green-education-2026|Talebzadeh (2026)]]** 考察 AI 在绿色教育课程中的整合。**[[connected-ai-lesson-planning-vietnam|Viet et al. (2026)]]** 与 **[[llm-cultural-relevance-k12|Wang (2025)]]** 处理 [[culturally-relevant-pedagogy|文化响应式的课程设计]]。
 
 **把 AI 嵌进学科内部，而非放在旁边。** 一套三层（入门、应用、进阶）的 AI 课程把[[machine-learning|机器学习]]折进既有的热工程主题之中，覆盖一门 39.1 小时的课程，而不是增设计算机科学的选修课，从而避免给机械工程学生增加额外负担，并公开其教学大纲、数据与代码（[[mechanical-engineering-ai-curriculum-2026|Li et al.（2026）]]）。
 
 一个新闻学案例展示了"价值优先"的变体：一个"价值—过程—胜任力"三元支架把学生从纯人工报道带到 AI 整合的工作，然而 9 人中有 8 人（89%）报告对伦理决策有信心，而关于作者身份与偏差的调查条目却暗示理解仅停留在表层（[[ying-genai-journalism-assessment-2026|Ngu 与 Weller（2026）]]）。
 
-**[[governance|机构层面的]]框架**在规模上处理课程变革。**[[finkelstein-principled-ai-education-2025]]** 与 **[[finkelstein-principled-ai-education-2025]]** 为跨教育项目整合 AI 提供原则。**[[ai-adoption-training-public-sector]]** 考察公共部门教育中采用 AI 课程的障碍。
+**[[governance|机构层面的]]框架**在规模上处理课程变革。**[[finkelstein-principled-ai-education-2025|Finkelstein (2025)]]** 与 **[[finkelstein-principled-ai-education-2025|Finkelstein (2025)]]** 为跨教育项目整合 AI 提供原则。**[[ai-adoption-training-public-sector|Gomes (2026)]]** 考察公共部门教育中采用 AI 课程的障碍。
 
-**在整个项目中排序 AI。** [[refrain-amplify-genai-curriculum-2026|Torres-Sahli et al.]] 提出一个"先克制、后放大"的框架，在项目层面对生成式 AI 做排序：在一种能力正在形成时暂扣生成式工具，一旦学生能够指挥它并判断其回报，再把它恢复以放大该能力。受一个"形成与外包"判据的支配（一段工作是在建立能力，还是仅仅把它从工具中过一遍），该框架把课程设计与 [[cognitive-offloading]]、[[self-regulated-learning]] 与 [[academic-integrity]] 相连，并在每一个"克制到放大"的铰点上设置难以伪造的检查点。
+**在整个项目中排序 AI。** [[refrain-amplify-genai-curriculum-2026|Torres-Sahli et al.]] 提出一个"先克制、后放大"的框架，在项目层面对生成式 AI 做排序：在一种能力正在形成时暂扣生成式工具，一旦学生能够指挥它并判断其回报，再把它恢复以放大该能力。受一个"形成与外包"判据的支配（一段工作是在建立能力，还是仅仅把它从工具中过一遍），该框架把课程设计与 [[cognitive-offloading|认知外包]]、[[self-regulated-learning|自我调节学习]] 与 [[academic-integrity|学术诚信]] 相连，并在每一个"克制到放大"的铰点上设置难以伪造的检查点。
 
 最高阶阶段的杠杆不是更多的课程作业：在 89 个受资助的毕业设计项目中，从[[career-development-and-readiness|劳动力就绪]]等级 6 升到 7 受限于行业嵌入的经验——实习与制造业扩展伙伴关系项目——因此学位需要工作整合式学习，而非又一门技术选修课（[[workforce-readiness-smart-manufacturing-wrl-2026|Smith et al.（2026）]]）。
 
@@ -104,9 +104,9 @@ K-12 机器学习活动的设计停留在表层：一项 ICE-T 框架背后的�
 
 **批判审视下的建构式对齐建议。** 在上文来源报告实践中对齐之处，[[mcinnes-salvaging-constructive-alignment-genai-2026|McInnes et al.（2026）]] 把这份指引本身读作一种话语。他们对 2022 年 11 月至 2025 年 4 月间发表的 14 篇灰色文献做的 [[qualitative-research|批判话语分析]]——多为机构页面与处于中心位置的 [[educational-development|学习与教学单位]]的章节——发现建构式对齐被呈现为一个效率问题：生成式 AI 是"一种起草[[rubrics|评分标准]]的有效而高效的方式"，可以"简化流程"，被拟人化为"一位教育专家与助手"、"陪练伙伴"或"教学设计中的智能助手"，而学术人员只提供"学科内容专长"，由工具承担"制定学习目标、组织课程内容……并对齐课程各组成部分的重活"。复制粘贴式的提示配方与编号模板，把建构式对齐框定为一个可标准化的产品，产出三种失效模式：表演性（只是看起来对齐的对齐）、情境性与批判性语境的抹除，以及把对齐与建构维度混为一谈的浅层建构式对齐。他们的补救把课程设计的工作流重新排序——教育者必须把建构式对齐理解得足够好，才能指挥、评估并拒绝 AI 的输出，然后才把任何一部分委派出去——并把任何工具限定在一个以本地政策、评分标准与毕业生素质为依据的机构 [[rag|检索增强]]智能体上，配以"阈限辅导者"的角色，延伸而非取代 [[educational-development|开发者]]关系。
 
-**生成与课程对齐的建模任务。** AI 驱动的平台可以应对教师缺少时间与资源来设计高质量 [[math-education|数学建模]]任务的困境，生成与课程对齐的问题和扎根于设计原则与 [[rag|检索增强]]生成的教学建议——该方法以中学数学中的正比例关系为例做了说明（[[ai-modeling-problem-generation-platform-2026]]）。课程阅读材料本身如今也成了生成对象：Sidorkin（2026）在一门研究生教育领导力课程中用每周生成的 AI 阅读材料取代了商业教材，尽管学生把它们评为有用，且 75% 的人同意自己比在一门可比课程中学到更多，但 4,487 页的日志中只有约 0.80% 的页面带有 APA 风格的文内引用，且约 1.03% 的页面在把具名的校区或系统与断言式的政策主张配对时没有可验证的来源。课程材料的教训是，把生成的阅读材料当作在教师审阅下的草稿生产，为教师设计提示与验证的劳动做预算，并把经过审查的来源 curate 进助手，而不是把来源质量留给学生从语境中推断。
+**生成与课程对齐的建模任务。** AI 驱动的平台可以应对教师缺少时间与资源来设计高质量 [[math-education|数学建模]]任务的困境，生成与课程对齐的问题和扎根于设计原则与 [[rag|检索增强]]生成的教学建议——该方法以中学数学中的正比例关系为例做了说明（[[ai-modeling-problem-generation-platform-2026|Lo (2026)]]）。课程阅读材料本身如今也成了生成对象：Sidorkin（2026）在一门研究生教育领导力课程中用每周生成的 AI 阅读材料取代了商业教材，尽管学生把它们评为有用，且 75% 的人同意自己比在一门可比课程中学到更多，但 4,487 页的日志中只有约 0.80% 的页面带有 APA 风格的文内引用，且约 1.03% 的页面在把具名的校区或系统与断言式的政策主张配对时没有可验证的来源。课程材料的教训是，把生成的阅读材料当作在教师审阅下的草稿生产，为教师设计提示与验证的劳动做预算，并把经过审查的来源 curate 进助手，而不是把来源质量留给学生从语境中推断。
 
-**课程到课堂层面中 AI 辅助的备课。** 在一门课程变成一堂被教授的课的那个节点上，[[luo-tahir-chatgpt-steam-lesson-planning-2026|Luo 与 Tahir（2025）]] 在儿童 [[stem-education|STEAM]][[arts-and-media-education|艺术教育]]中实验比较了教师生成的教案与 ChatGPT 辅助的教案，发现 AI 辅助的教案在六位专家教授的评分中显著更高（中位数 20.5 对 17.6，p = .002，效应大）。他们表明，回报取决于教师如何委派：推荐的方法是在一份自行勾勒的教案中填补内容缺口（保留教师设计的 [[agency|自主性]]），而不是把整份教案都委派出去；他们还贡献了一个"角色—指令—最终目标"的提示模板，用于可复现、质量受控的生成——这说明 AI 备课嵌入教师的课程决策之中（而非取而代之）时最为有力。在科学教育中，专家验证对平台设计得出平行的结论：[[karaismailoglu-ai-lesson-plans-science-experts-2026|Karaismailoglu、Surmeli 与 Yildirim（2026）]] 请十一位 [[science-education]]专家就与土耳其修订课程及工程 [[design-based-research|设计型]]学习模型对齐的六年级教案，为 ChatGPT-4 与一个教育导向的工具（Teacher's Buddy）评分。教育导向的平台在全部八项质量标准上——包括反馈密集的阶段与课程对齐——得分更高，这说明把教学法结构嵌入 AI 能产出对齐更好的输出；然而仍有一些专家因通用方案更强的社会情感强调而偏好它，且 11 位中有 7 位认为这些教案"经修改后可用"，而非直接可用。平台的选择与提示的框定，而不只是 AI 本身，塑造了生成的教案与课程标准及过程模型对齐的程度。
+**课程到课堂层面中 AI 辅助的备课。** 在一门课程变成一堂被教授的课的那个节点上，[[luo-tahir-chatgpt-steam-lesson-planning-2026|Luo 与 Tahir（2025）]] 在儿童 [[stem-education|STEAM]][[arts-and-media-education|艺术教育]]中实验比较了教师生成的教案与 ChatGPT 辅助的教案，发现 AI 辅助的教案在六位专家教授的评分中显著更高（中位数 20.5 对 17.6，p = .002，效应大）。他们表明，回报取决于教师如何委派：推荐的方法是在一份自行勾勒的教案中填补内容缺口（保留教师设计的 [[agency|自主性]]），而不是把整份教案都委派出去；他们还贡献了一个"角色—指令—最终目标"的提示模板，用于可复现、质量受控的生成——这说明 AI 备课嵌入教师的课程决策之中（而非取而代之）时最为有力。在科学教育中，专家验证对平台设计得出平行的结论：[[karaismailoglu-ai-lesson-plans-science-experts-2026|Karaismailoglu、Surmeli 与 Yildirim（2026）]] 请十一位 [[science-education|科学教育]]专家就与土耳其修订课程及工程 [[design-based-research|设计型]]学习模型对齐的六年级教案，为 ChatGPT-4 与一个教育导向的工具（Teacher's Buddy）评分。教育导向的平台在全部八项质量标准上——包括反馈密集的阶段与课程对齐——得分更高，这说明把教学法结构嵌入 AI 能产出对齐更好的输出；然而仍有一些专家因通用方案更强的社会情感强调而偏好它，且 11 位中有 7 位认为这些教案"经修改后可用"，而非直接可用。平台的选择与提示的框定，而不只是 AI 本身，塑造了生成的教案与课程标准及过程模型对齐的程度。
 
 在生产中让 AI 起草变得可靠的是结构，而非提示措辞：[[curriculum-as-code-instructional-design-2026|Paiva（2026）]] 的 Curriculum-as-Code 管线激进地剪除上下文，并逐节地生成材料，横跨 28 个项目情境，把教师的备课时间从每份教案约八小时降到两小时，且没有留下概念或数学上的[[hallucination-risk|幻觉]]需要[[human-in-the-loop-ai|人工]]来捕捉。
 
@@ -114,7 +114,7 @@ K-12 机器学习活动的设计停留在表层：一项 ICE-T 框架背后的�
 
 ## 与相关概念的联系
 
-课程设计直接与 [[learning-design]] 相连——课程定义教什么，教学定义如何教。它与 [[ai-literacy]] 相连，因为内嵌 AI 胜任力是一个首要的课程挑战；与 [[teacher-role]] 和 [[educational-development]] 相连，因为课程变革需要教育者做好准备；与 [[scaffolding]] 相连，因为设计良好的课程会在课程与年份之间支架化技能的发展。与 [[higher-ed]] 和 [[k-12]] 的联系，反映了课程设计在各教育层级上的相关性。在项目层面，它是[[learning-environments-as-systems|作为系统的学习环境]]所处理的层次之一，与课程、机构与政策相互作用。
+课程设计直接与 [[learning-design|学习设计]] 相连——课程定义教什么，教学定义如何教。它与 [[ai-literacy|AI 素养]] 相连，因为内嵌 AI 胜任力是一个首要的课程挑战；与 [[teacher-role|教师角色]] 和 [[educational-development|教育发展]] 相连，因为课程变革需要教育者做好准备；与 [[scaffolding|脚手架]] 相连，因为设计良好的课程会在课程与年份之间支架化技能的发展。与 [[higher-ed|高等教育]] 和 [[k-12]] 的联系，反映了课程设计在各教育层级上的相关性。在项目层面，它是[[learning-environments-as-systems|作为系统的学习环境]]所处理的层次之一，与课程、机构与政策相互作用。
 
 **选择一种 AI 素养框架，也就选择了一套没有人做过对照的词汇。** 在一项对 50 个 K-12 框架的范围综述中，[[kharbach-k12-ai-literacy-frameworks-scoping-review-2026|Kharbach 等（2026）]]发现能力定义在认知、情感、行为、伦理与社会维度上趋于一致，而标签与构念并不对齐。只有 ABCE 框架接近一种共享的测量传统，并在香港、上海与台湾得到验证；而跨年级的进阶被反复提出，却无处被检验。
 

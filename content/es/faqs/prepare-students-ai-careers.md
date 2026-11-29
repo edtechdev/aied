@@ -131,6 +131,6 @@ Lo que ayuda es la investigación a la escala en que un estudiante puede actuar:
 
 ## Adónde ir después
 
-[[career-development-and-readiness]] es la página de concepto sobre empleabilidad, adaptabilidad y evidencia del mundo laboral, y [[ai-literacy]] cubre qué significa la alfabetización más allá del manejo de herramientas. Para incorporarla a un curso concreto, consulte [[incorporating-ai-literacy|incorporar la alfabetización en IA]] y [[faculty-ai-competencies|qué competencias necesita el profesorado]].
+[[career-development-and-readiness|Desarrollo]] es la página de concepto sobre empleabilidad, adaptabilidad y evidencia del mundo laboral, y [[ai-literacy|alfabetización en IA]] cubre qué significa la alfabetización más allá del manejo de herramientas. Para incorporarla a un curso concreto, consulte [[incorporating-ai-literacy|incorporar la alfabetización en IA]] y [[faculty-ai-competencies|qué competencias necesita el profesorado]].
 
 Para el [[assessment|diseño de evaluación]] que hace distinguibles el rendimiento apoyado y el independiente, consulte [[redesign-assessment-ai-era|rediseñar la evaluación en la era de la IA]] y [[ai-grading-fairness-reliability|la calificación con IA]]. Para cómo evitar que el apoyo se convierta en dependencia, consulte [[reducing-over-reliance|reducir la dependencia excesiva]].

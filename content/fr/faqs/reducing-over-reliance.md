@@ -1,7 +1,7 @@
 ---
 title: "Comment éviter que les étudiants ne dépendent excessivement de l'IA ?"
 created: "2026-09-22T19:14:32-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 weight: 80
 type: faq
 foundations: [cognitive-offloading, reducing-ai-misuse]
@@ -11,7 +11,7 @@ ethics: [trust-calibration]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers]
 level: [higher ed, secondary, k 12]
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-11-27T18:15:00-05:00"
 translation_of: faqs/reducing-over-reliance
 translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
 contributors: [editor]
@@ -33,6 +33,7 @@ ai_assist:
     date: "2026-10-09"
     agent: hermes-agent
 connected_faqs: [study-with-ai, verify-ai-output, asynchronous-online-courses-ai, ai-disabled-neurodivergent-learners]
+connected_podcasts: [design-dont-detect]
 ---
 
 *Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle.*
@@ -137,6 +138,16 @@ Une rétroaction qui vise une croyance stable fonctionne avant le début d'une t
 
 La formulation de l'invite compte moins que sa position. Avant une unité, demandez ce que l'étudiant s'attend à trouver difficile et pourquoi. Pendant, demandez sur quelle étape il bloque et ce qu'il a essayé. Une réflexion de fin de projet enregistre surtout ce qui s'est passé, et c'est pourquoi elle change si peu. Gardez la prédiction sur la même page que le travail, pour que la comparaison finale ne coûte aucun classement.
 
+## Les étudiants peuvent-ils apprendre à le reconnaître ?
+
+Oui, avec une réserve qui compte pour la planification. Les étudiants peuvent apprendre à remarquer quand un outil fait la pensée à leur place, mais la compétence vient de la pratique consistant à juger une production à l'aune d'un critère, non d'un usage plus fréquent de l'outil. Un étudiant à qui l'on n'a jamais donné de critères pour une bonne réponse n'a rien à quoi comparer la réponse du modèle. [[yu-verification-without-criteria-2026|Yu et al. (2026)]] appellent ce résultat une vérification sans critères.
+
+Leur revue de 65 études a trouvé le suivi et l'évaluation dans presque toutes les études, et aucune étude qui enseignait aux apprenants les critères selon lesquels une production de l'IA devrait être jugée. Les interventions suscitaient des pauses et des explications, ce qui peut produire l'apparence de la réflexion sans critère pour réfléchir. L'implication pratique est d'énoncer les critères avant la première requête, puis de demander à l'étudiant de les appliquer à la production.
+
+Les données probantes sur la formation sont prometteuses et indirectes. Les [[ai-literacy-evidence|interventions de littératie en IA]] produisent des gains plus importants lorsqu'elles s'inscrivent dans une tâche disciplinaire et se déroulent plus d'une fois, et le continuum en cinq étapes est fondé sur la pratique plutôt que validé. [[suazo-cognitive-offloading-critical-autonomy-review-2026|Suazo et al. (2026)]] ont constaté que la pédagogie et la conception de l'évaluation médient le résultat plus que la technologie. Aucune étude citée ici ne teste si les étudiants emportent cette reconnaissance dans une tâche non assistée des semaines plus tard. Traitez-la comme une routine enseignable avec un pari mesurable : une phrase de critères avant la requête, une vérification après la production, et une comparaison non assistée pour voir si l'écart se resserre.
+
+La version destinée aux étudiants de cette routine se trouve dans [[study-with-ai]].
+
 ## Attendre que le risque se concentre
 
 [[lodge-loble-cognitive-offloading-2026|Lodge et Loble (2026)]] situent le risque dans les connaissances préalables et l'autorégulation et nomment un **écart métacognitif d'[[equity-in-ai-education|équité]]** : bien utiliser l'IA exige des ressources dont les novices manquent, si bien que les étudiants qui ont le plus besoin de s'exercer sont les plus susceptibles de déléguer l'apprentissage lui-même. Ils rapportent que 80% des étudiants australiens utilisent déjà l'IA et que deux tiers des enseignants du début du secondaire aussi (OCDE 2025).
@@ -199,4 +210,4 @@ Il vous reste un pari raisonnable, fait à peu de frais. Changez un devoir, cons
 
 ## Où aller ensuite
 
-La question voisine, celle de savoir si l'IA produit un apprentissage, est traitée dans [[does-ai-help-students-learn]]. [[reduce-ai-cheating]] traite l'intégrité et les limites de la détection, et [[redesign-assessment-ai-era]] couvre l'architecture d'évaluation que cette approche suppose. Pour les idées sous-jacentes, voir [[cognitive-offloading]], [[metacognition]] et [[desirable-difficulties]].
+La question voisine, celle de savoir si l'IA produit un apprentissage, est traitée dans [[does-ai-help-students-learn|utiliser l'IA aide-t-il réellement mes étudiants à apprendre ?]]. [[reduce-ai-cheating|Comment puis-je réduire la triche par IA dans mon cours ?]] traite l'intégrité et les limites de la détection, et [[redesign-assessment-ai-era|comment repenser l'évaluation pour qu'une note me dise encore quelque chose de défendable sur ce que l'étudiant sait ou sait faire ?]] couvre l'architecture d'évaluation que cette approche suppose. Pour les idées sous-jacentes, voir [[cognitive-offloading|délestage cognitif]], [[metacognition|la métacognition]] et [[desirable-difficulties|les difficultés souhaitables]].

@@ -24,7 +24,7 @@ ai_assist:
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
 
-Bạn có một rubric mình tin vào, số bài nộp nhiều hơn số giờ, và một công cụ trả về một điểm số cùng vài đoạn văn đầy tự tin trong khoảng thời gian đọc xong một bài luận. Bạn thử nó trên những bài mình đã chấm. Một nửa số điểm có vẻ đúng. Một điểm rộng rãi lạ thường, một điểm khắt khe lạ thường, và bạn chưa thể nói đó là do công cụ hay do bài luận.
+Bạn có một [[rubrics|rubric]] mình tin vào, số bài nộp nhiều hơn số giờ, và một công cụ trả về một điểm số cùng vài đoạn văn đầy tự tin trong khoảng thời gian đọc xong một bài luận. Bạn thử nó trên những bài mình đã chấm. Một nửa số điểm có vẻ đúng. Một điểm rộng rãi lạ thường, một điểm khắt khe lạ thường, và bạn chưa thể nói đó là do công cụ hay do bài luận.
 
 Câu trả lời ngắn để nói với đồng nghiệp: chấm bài bằng AI có chỗ đứng như một trợ lý được giám sát hoặc một người đọc thứ hai, trên những nhiệm vụ mà bạn đã đối chiếu nó với bài bạn từng chấm. Sự đồng thuận không chuyển giao được giữa các loại hình đánh giá. Trong một kỳ thi dược có mười sáu sinh viên, [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat và cộng sự (2026)]] tìm thấy mức đồng thuận gần như hoàn hảo ở các dạng câu hỏi khách quan và mức đồng thuận không đáng tin ở các câu trả lời mở. Trên ba trường đại học Anh, [[opraise-automated-marking-ai-assessment-2026|dự án OpRaise]] tìm thấy người chấm AI và người chấm người đồng thuận về dải điểm bằng cấp trong khoảng 35% đến 65% số lần tùy trường, với điểm bị nén về giữa. Một lời biện luận trôi chảy không phải bằng chứng rằng tiêu chí của bạn đã được áp dụng. Việc kết quả có [[assessment-validity|hợp lệ cho quyết định của bạn]] hay không là một câu hỏi cục bộ bạn phải tự trả lời, và [[human-in-the-loop-ai|một con người vẫn chịu trách nhiệm]] cho bất cứ thứ gì trở thành điểm được ghi nhận.
 
@@ -110,6 +110,6 @@ Hai hướng thất bại cần được chú ý riêng. Trừ điểm quá mứ
 
 ## Đi tiếp từ đây
 
-[[assessment-validity|Tính hợp lệ của đánh giá]] là khái niệm quyết định những câu hỏi này: liệu bằng chứng có ủng hộ suy luận bạn muốn đưa ra hay không. [[automated-assessment|Đánh giá tự động]] bao quát công nghệ và hiệu suất đo được của nó qua các hình thức, còn [[ai-feedback-at-scale]] xử lý vấn đề lân cận là những nhận xét được tạo ra và việc sinh viên có hành động theo chúng hay không.
+[[assessment-validity|Tính hợp lệ của đánh giá]] là khái niệm quyết định những câu hỏi này: liệu bằng chứng có ủng hộ suy luận bạn muốn đưa ra hay không. [[automated-assessment|Đánh giá tự động]] bao quát công nghệ và hiệu suất đo được của nó qua các hình thức, còn [[ai-feedback-at-scale|làm thế nào AI có thể giúp tôi đưa ra phản hồi tốt hơn ở quy mô lớn?]] xử lý vấn đề lân cận là những nhận xét được tạo ra và việc sinh viên có hành động theo chúng hay không.
 
 Về việc một điểm số nên đại diện cho điều gì khi sinh viên đã dùng AI, gồm cả việc thay thế cấu trúc và bằng chứng quá trình đã được xác thực, xem [[redesign-assessment-ai-era|thiết kế lại đánh giá trong kỷ nguyên AI]]. Về việc phát hiện có thể thay thế cho một thiết kế nhiệm vụ có thể biện minh hay không, xem [[should-we-use-ai-detectors|việc có nên dùng công cụ phát hiện AI]]. Về câu hỏi đánh giá nằm bên dưới tất cả, xem [[checking-whether-educational-ai-works|kiểm tra xem một hệ thống AI giáo dục có hiệu quả không]].

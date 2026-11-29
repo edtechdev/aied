@@ -69,7 +69,6 @@ Bilden från [[higher-ed|högre utbildning]] är den svagaste delen av underlage
 
 Grundskolans klassrum har nu sin egen scoping-översikt. [[gibson-neuro-inclusive-edtech-scoping-2026|Gibson, Tervola och Goodacre (2026)]] sållade 3 340 poster i sex databaser och inkluderade 93 studier om edtech för neuroinkluderande grundskoleklassrum. Autism var den mest studerade profilen (n = 37, 39,8 %); förstärkt verklighet (n = 26), robotik (n = 14) och AI-drivna system (n = 12) ledde teknikkategorierna, medan assisterande och tillgänglighetsteknik låg under 5 %. Sociala, kommunikativa och kamratinteraktionsutfall var eftersatta; designprocesser redovisades inte i 43,0 % av studierna, forskarledd design i 39,8 % och samdesign i 17,2 %, medan bara en studie (1,1 %) gjorde barn till designpartner. Översikten fastställer inte att någon produkt fungerar; den visar var grundskoleunderlaget är tunt och vems omdöme som räknas som värde.
 
-
 ## Avgör om du ändrar designen eller anpassningen
 
 Universell design tar bort behovet för en student att identifiera sig som i behov av särskilda villkor. En anpassning kräver precis det, och stigmat är en del av kostnaden. Så när ett hinder visar sig vara delat är designändringen det bättre köpet: den når de studenter som aldrig avslöjar sig.

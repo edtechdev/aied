@@ -28,7 +28,7 @@ connected_articles: [yan-agentivism-learning-theory-ai-2026, deceptive-overgener
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **学习理论**——解释学习如何发生的框架家族，也是与理论相关之观念的总括概念。在[[ai-education|人工智能教育]]中，学习理论既塑造人工智能系统的设计方式（它们所体现的教学法），也塑造这个领域如何解读人工智能是否"起作用"：同一个工具，在[[constructivist]]建构主义假设下可以是支架，在[[behaviorism]]行为主义假设下可以是强化引擎，在认知负荷理论下可以是认知负荷隐患。
+> **学习理论**——解释学习如何发生的框架家族，也是与理论相关之观念的总括概念。在[[ai-education|人工智能教育]]中，学习理论既塑造人工智能系统的设计方式（它们所体现的教学法），也塑造这个领域如何解读人工智能是否"起作用"：同一个工具，在[[constructivist|建构主义]]建构主义假设下可以是支架，在[[behaviorism|行为主义]]行为主义假设下可以是强化引擎，在认知负荷理论下可以是认知负荷隐患。
 
 ## 值得思考的问题
 
@@ -47,11 +47,11 @@ connected_articles: [yan-agentivism-learning-theory-ai-2026, deceptive-overgener
 
 若干学习理论家族在人工智能教育研究中反复出现，各有其概念：
 
-- **经典学习理论。**[[behaviorism]]（学习即通过强化与操练练习产生的可观察行为改变）与[[constructivist|建构主义]]（学习即主动的知识建构）是在人工智能研究中出现最频繁的两个极点。该领域频繁呈现"名义上是建构主义、实践上是行为主义"的缺口：话语倡导建构，而人工智能实现默认了操练–反馈的机制。（[[ai-vocational-education-training-review|Deutscher 等，2026]]）[[cognitive-psychology|认知主义]]是第三个经典极点——学习即内部心理表征的改变——也是对人工智能教育（AIED）标志性贡献（[[knowledge-tracing]]、[[cognitive-diagnosis]]、[[student-modeling]]、[[intelligent-tutoring]]）负有最大责任的理论。
-- **社会文化与发展理论。**[[sociocultural-learning]]主张学习与发展经由社会参与产生，并由文化工具与更有知识的他人中介——横跨[[sociocultural-learning|最近发展区]]、[[scaffolding]]、学徒制、实践共同体与[[distributed-cognition|分布式认知]]。在人工智能时代，[[generative-ai|生成式人工智能]]日益被框定为一个*中介代理*（mediational agent），它既中介活动，又对互动生成依情境而变的贡献。（[[generative-ai-mediational-agent-sociocultural-2026|Warschauer 等，2026]]）
-- **认知与认知架构。**[[cognitive-psychology|认知心理学 / 认知主义]]是这一家族的总括：认知负荷理论（工作记忆的限度如何塑造教学）、双过程理论（快速直觉对缓慢审慎的加工）与[[metacognition]]（监控并调节自己的学习）解释了人工智能工具所启用或绕过的*内部*机制。
-- **动机与自主性。**[[self-determination-theory]]（自主、胜任、关联）、[[self-efficacy]]（对自己能力的信心）、[[self-regulated-learning]]（目标设定、监控与调整）与[[motivation]]解释了学习者为何以某种方式与人工智能投入。
-- **学习情境与活动。**[[experiential-learning]]、[[active-learning]]、[[project-based-learning]]、[[collaborative-learning]]、[[transfer-of-learning]]、[[desirable-difficulties]]与[[embodied-learning]]描述了产生持久学习的那类活动与情境。
+- **经典学习理论。**[[behaviorism|行为主义]]（学习即通过强化与操练练习产生的可观察行为改变）与[[constructivist|建构主义]]（学习即主动的知识建构）是在人工智能研究中出现最频繁的两个极点。该领域频繁呈现"名义上是建构主义、实践上是行为主义"的缺口：话语倡导建构，而人工智能实现默认了操练–反馈的机制。（[[ai-vocational-education-training-review|Deutscher 等，2026]]）[[cognitive-psychology|认知主义]]是第三个经典极点——学习即内部心理表征的改变——也是对人工智能教育（AIED）标志性贡献（[[knowledge-tracing|知识追踪]]、[[cognitive-diagnosis|认知诊断]]、[[student-modeling|学习者建模与自适应教学]]、[[intelligent-tutoring|智能辅导]]）负有最大责任的理论。
+- **社会文化与发展理论。**[[sociocultural-learning|社会文化学习]]主张学习与发展经由社会参与产生，并由文化工具与更有知识的他人中介——横跨[[sociocultural-learning|最近发展区]]、[[scaffolding|脚手架]]、学徒制、实践共同体与[[distributed-cognition|分布式认知]]。在人工智能时代，[[generative-ai|生成式人工智能]]日益被框定为一个*中介代理*（mediational agent），它既中介活动，又对互动生成依情境而变的贡献。（[[generative-ai-mediational-agent-sociocultural-2026|Warschauer 等，2026]]）
+- **认知与认知架构。**[[cognitive-psychology|认知心理学 / 认知主义]]是这一家族的总括：认知负荷理论（工作记忆的限度如何塑造教学）、双过程理论（快速直觉对缓慢审慎的加工）与[[metacognition|元认知]]（监控并调节自己的学习）解释了人工智能工具所启用或绕过的*内部*机制。
+- **动机与自主性。**[[self-determination-theory|自我决定理论]]（自主、胜任、关联）、[[self-efficacy|自我效能]]（对自己能力的信心）、[[self-regulated-learning|自我调节学习]]（目标设定、监控与调整）与[[motivation|动机]]解释了学习者为何以某种方式与人工智能投入。
+- **学习情境与活动。**[[experiential-learning|体验式学习]]、[[active-learning|主动学习]]、[[project-based-learning|基于项目的学习（Project-Based learning）]]、[[collaborative-learning|协作学习]]、[[transfer-of-learning|学习迁移]]、[[desirable-difficulties|可取的困难]]与[[embodied-learning|具身学习]]描述了产生持久学习的那类活动与情境。
 
 一项 2026 年对 163 项生成式人工智能研究的系统综述把文献映射到五种理论传统，发现建构主义与联结主义设计占主导，行为主义的强化设计则大体局限于小学阶段的自适应平台（[[saranya-pedagogical-practices-genai-learning-theories-2026|Saranya 与 Saravanan，2026]]）。其综述者是从研究所描述的做法中推断每一项研究的理论的，因为原始研究很少点明所用理论——这本身就是关于该领域如何报告理论的一项发现。
 
@@ -73,7 +73,7 @@ connected_articles: [yan-agentivism-learning-theory-ai-2026, deceptive-overgener
 
 近期的理论工作朝几个方向扩展了经典线索，每一个都把人–人工智能关系重新置于中心，而不是把人工智能当作中性工具：
 
-- **人–人工智能共同[[regulation]]。**一个发展性框架把人工智能定位为**认知伙伴**而非外部工具，它在整个一生中共同调节思维、学习与自我控制。（[[ai-cognitive-partner-co-regulation-learning]]）它借助执行功能、[[metacognition]]、分布式认知与社会文化发展，赋予人工智能四种角色——支架、元认知支持、外部记忆 / [[cognitive-offloading]]系统与决策伙伴——该框架从童年中期往后最为相关。
+- **人–人工智能共同[[regulation|教育中的人工智能监管]]。**一个发展性框架把人工智能定位为**认知伙伴**而非外部工具，它在整个一生中共同调节思维、学习与自我控制。（[[ai-cognitive-partner-co-regulation-learning|S (2026)]]）它借助执行功能、[[metacognition|元认知]]、分布式认知与社会文化发展，赋予人工智能四种角色——支架、元认知支持、外部记忆 / [[cognitive-offloading|认知外包]]系统与决策伙伴——该框架从童年中期往后最为相关。
 - **集合认知（Ensemble Cognition）。**一个[[philosophy-of-ai-in-education|哲学]]框架把思维重新概念化为从人与人工代理之间的动态互动中涌现，而非只居于个体心智之中。（[[ensemble-cognition-philosophy-ai-education|Jho 等，2026]]）它挑战"意识范式"（自主性、意识与稳定性的假设），并阐明五个特征——分布式能动性、动态中心性、认知编排、多表征整合与依情境切换——同时把人工智能的**功能能动性**与道德责任区分开来。
 - **[[self-directed-learning|自主]]成长 / A2PL。**[[self-directed-learning|自主学习]]的一个扩展，把生成式人工智能与[[learning-analytics|学习分析]]结合起来培养**自主成长**，并通过"学习者潜力模型"（Aspire to Potentials for Learners，A2PL）付诸操作。（[[self-directed-growth-generative-ai-learning-analytics|Mao，2025]]）它把学习者的抱负（人本主义）、复杂思维（建构主义）与[[self-assessment|自我评估]]（实用主义）重构成单一胜任力，把 GAI 定位为非规定性的协作支架，而非内容提供者。
 - **欺骗性过度泛化。**[[deceptive-overgeneralization-adaptive-learning-2026|An、McLaren 与 Stamper（2026）]]扩展了 ACT-R / 知识–学习–教学（Knowledge-Learning-Instruction）传统，理论化了"观察到的正确性掩盖不完全的条件性理解"发生在何时：学习者编译出一个过度泛化的产生式规则，遗漏了某条应用约束，却仍然表现正确——这种失败模式，自适应掌握系统、乃至传统教学，都可能错过，除非它们检验*何时应当克制*某个行动。
@@ -82,7 +82,7 @@ connected_articles: [yan-agentivism-learning-theory-ai-2026, deceptive-overgener
 
 ## 理论之间如何关联
 
-学习理论不被当作抽象哲学，而是每一个都扎根于使用它的"人工智能教育"研究之中。[[constructivist]]与[[behaviorism]]页面记录了人工智能设计如何体现（或背叛）每一种理论；认知负荷理论、[[self-regulated-learning]]、[[metacognition]]与[[transfer-of-learning]]把理论连接到具体的人工智能机制与结果。这镜像了其他总括领域（如[[feedback]]与[[assessment]]）的处理方式——一个由相互作用的概念构成的连贯系统，而非彼此孤立的页面。
+学习理论不被当作抽象哲学，而是每一个都扎根于使用它的"人工智能教育"研究之中。[[constructivist|建构主义]]与[[behaviorism|行为主义]]页面记录了人工智能设计如何体现（或背叛）每一种理论；认知负荷理论、[[self-regulated-learning|自我调节学习]]、[[metacognition|元认知]]与[[transfer-of-learning|学习迁移]]把理论连接到具体的人工智能机制与结果。这镜像了其他总括领域（如[[feedback|反馈]]与[[assessment|评估]]）的处理方式——一个由相互作用的概念构成的连贯系统，而非彼此孤立的页面。
 
 ## 学习理论与"关于人工智能的教育"
 

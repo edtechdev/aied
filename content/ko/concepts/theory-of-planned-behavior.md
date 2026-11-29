@@ -51,7 +51,7 @@ ai_assist:
 
 ## 의도와 행동이 갈라질 때
 
-이 이론이 실무자에게 주는 가장 유용한 기여는 그것이 가시화하는 의도–행동 격차입니다. [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang의]] 불안한 학생들은 여전히 AI를 쓸 계획이었지만, 더 적은 [[help-seeking]], 더 적은 답 확인, 더 적은 실제 사용을 보고했습니다. [[anxiety-and-stress|불안]]은 의도를 그대로 두고 행동을 줄였는데, 이는 "학생들이 꺼린다"는 이야기가 예측하는 것과 반대입니다.
+이 이론이 실무자에게 주는 가장 유용한 기여는 그것이 가시화하는 의도–행동 격차입니다. [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang의]] 불안한 학생들은 여전히 AI를 쓸 계획이었지만, 더 적은 [[help-seeking|도움 요청]], 더 적은 답 확인, 더 적은 실제 사용을 보고했습니다. [[anxiety-and-stress|불안]]은 의도를 그대로 두고 행동을 줄였는데, 이는 "학생들이 꺼린다"는 이야기가 예측하는 것과 반대입니다.
 
 같은 분리가 신고 연구에서도 나타나며, 거기서는 행동이 정치적으로 중요합니다. [[gonsalves-student-non-compliance-ai-declarations-2025|Gonsalves와 동료들]]은 대부분의 학생이 의무 표지에 AI 사용을 신고하지 않았음을 발견하고 그 누락을 전략적인 것으로 규정했습니다. [[liu-genai-truthful-declaration-tpb-deterrence-2026|Liu의]] 억제 검증은 그 점을 날카롭게 했습니다. 은폐에 대한 더 무거운 예상 처벌은 더 불리한 태도와 신고에 대한 더 낮은 자신감과 함께 나타났는데, 억제 모형이 기대하는 것과 반대입니다.
 

@@ -56,13 +56,13 @@ Zwei Familien von Zahlen dominieren diese Literatur. Beide messen, wie eng Ihre 
 
 **Übereinstimmungswerte** (QWK, quadratisch gewichtetes Kappa) messen, wie eng die Noten des Modells mit denen eines Menschen übereinstimmen. Ein Modell kann bei der Endnote mit dem Bewertenden übereinstimmen und dennoch falsch darin liegen, warum – und das Warum ist der Teil, aus dem eine Studierende lernt.
 
-Eine Studierende kann über einen falschen Weg zu einer falschen Antwort gelangen, der wie ein richtiger aussieht, und kein Ähnlichkeitswert bemerkt das. Wenn das Schlussfolgern das ist, was Ihnen wichtig ist, muss das Maß es lesen: ein Rubric, das eine Person anwendet, oder eine Prüfung, die für genau diesen Schritt geschrieben ist.
+Eine Studierende kann über einen falschen Weg zu einer falschen Antwort gelangen, der wie ein richtiger aussieht, und kein Ähnlichkeitswert bemerkt das. Wenn das Schlussfolgern das ist, was Ihnen wichtig ist, muss das Maß es lesen: ein [[rubrics|Rubric]], das eine Person anwendet, oder eine Prüfung, die für genau diesen Schritt geschrieben ist.
 
-Der Kursassistent für Lineare Regelungssysteme berichtet das auf die richtige Weise. Seine beste Konfiguration erreichte einen Ähnlichkeitswert von **0.4093** gegen Referenzantworten, wobei die Verbesserung verlässlich über null lag, und die Autorinnen und Autoren sagen offen, dass die Zahlen Formulierung und Format messen ([[lora-finetuned-control-systems-course-qa-2026]]). Der Wert ist unspektakulär und die Arbeit trotzdem nützlich, weil sie sagt, was der Wert abdeckt.
+Der Kursassistent für Lineare Regelungssysteme berichtet das auf die richtige Weise. Seine beste Konfiguration erreichte einen Ähnlichkeitswert von **0.4093** gegen Referenzantworten, wobei die Verbesserung verlässlich über null lag, und die Autorinnen und Autoren sagen offen, dass die Zahlen Formulierung und Format messen ([[lora-finetuned-control-systems-course-qa-2026|Lu et al., 2026]]). Der Wert ist unspektakulär und die Arbeit trotzdem nützlich, weil sie sagt, was der Wert abdeckt.
 
 ## Bewerten Sie jede Ausgabe einzeln
 
-Im Projekt WrAFT erreichte ein feinabgestimmtes Modell einen Übereinstimmungswert von **0.84** mit menschlichen Bewertenden über 360 zurückgehaltene TOEFL-Essays. Das ist ein starkes Ergebnis für das Bewerten. Das auf Feedback-Texterstellung trainierte Modell desselben Projekts produzierte Ausgabe, die abgeschnitten und nicht parsebar war, während das bloße [[prompt-engineering|Prompting]] eines anderen Modells Feedback erzeugte, das Lehrkräfte bevorzugten ([[wraft-automated-writing-evaluation-argumentative-2026]]).
+Im Projekt WrAFT erreichte ein feinabgestimmtes Modell einen Übereinstimmungswert von **0.84** mit menschlichen Bewertenden über 360 zurückgehaltene TOEFL-Essays. Das ist ein starkes Ergebnis für das Bewerten. Das auf Feedback-Texterstellung trainierte Modell desselben Projekts produzierte Ausgabe, die abgeschnitten und nicht parsebar war, während das bloße [[prompt-engineering|Prompting]] eines anderen Modells Feedback erzeugte, das Lehrkräfte bevorzugten ([[wraft-automated-writing-evaluation-argumentative-2026|Labib, 2026]]).
 
 Die Wissensbasis trägt denselben Fehler in einer zweiten Form: eine Bereitstellung, deren Bewertungsmodul gut abschnitt und deren Feedback mitten im Satz abgeschnitten und unlesbar ankam. Nichts in der Schlagzeilenzahl sagte das.
 
@@ -72,7 +72,7 @@ Listen Sie also die Ausgaben auf, die Ihr System produziert, und geben Sie jeder
 
 Eine Korrelation sagt Ihnen, dass das Modell meistens richtig liegt. Sie sagt Ihnen nicht, was in den Fällen zu tun ist, in denen es das nicht tut. Das Ergebnis zum Konfidenz-Routing ist die sauberste Vorlage in der Wissensbasis, und sie ist kurz genug zum Kopieren.
 
-Konfidenz erwies sich als verlässliches Warnsignal: Wenn das Modell unsicher war, lag es eher falsch (**β = -0.602, p < 0.001**). Das Team schickte die am wenigsten sicheren **20%** der Antworten an einen Menschen. Diese eine Regel hob die Übereinstimmung mit menschlichen Noten von **0.78 auf 0.82** und senkte die manuelle Bewertungsarbeit um rund **80%** ([[know-when-to-trust-ai-scoring-reliability-2026]]).
+Konfidenz erwies sich als verlässliches Warnsignal: Wenn das Modell unsicher war, lag es eher falsch (**β = -0.602, p < 0.001**). Das Team schickte die am wenigsten sicheren **20%** der Antworten an einen Menschen. Diese eine Regel hob die Übereinstimmung mit menschlichen Noten von **0.78 auf 0.82** und senkte die manuelle Bewertungsarbeit um rund **80%** ([[know-when-to-trust-ai-scoring-reliability-2026|Organisciak and Acar, 2026]]).
 
 Sehen Sie, was der Bericht enthält: eine Schwelle, eine Person und eine Einsparung. „Übereinstimmung 0.84" enthält nichts davon, weshalb es schwer ist, danach zu handeln, und leicht, darüber zu streiten.
 
@@ -80,27 +80,27 @@ Sehen Sie, was der Bericht enthält: eine Schwelle, eine Person und eine Einspar
 
 Viele Teams nutzen inzwischen ein zweites Modell, um das erste zu beurteilen. Die Anordnung ist vernünftig, und das zweite Modell hat nicht automatisch recht.
 
-Eine Studie, in der ein Frontier-Modell Hinweise für ein [[intelligent-tutoring|intelligentes Tutorsystem]] verfasste, fand, dass rund **35%** davon zu allgemein, falsch oder verräterisch waren und dass die automatischen Qualitätsprüfungen des Modells darin nicht mit dem menschlichen Urteil darüber übereinstimmten, welche schlecht waren ([[reddig-maclellan-personalized-feedback-llm-2026]]).
+Eine Studie, in der ein Frontier-Modell Hinweise für ein [[intelligent-tutoring|intelligentes Tutorsystem]] verfasste, fand, dass rund **35%** davon zu allgemein, falsch oder verräterisch waren und dass die automatischen Qualitätsprüfungen des Modells darin nicht mit dem menschlichen Urteil darüber übereinstimmten, welche schlecht waren ([[reddig-maclellan-personalized-feedback-llm-2026|Reddig, 2025]]).
 
 Die praktische Version: Nehmen Sie eine Stichprobe von etwa fünfzig Ausgaben, lassen Sie eine Person sie bewerten und vergleichen Sie das mit den Bewertungen Ihres Prüfers. Wo die beiden auseinandergehen, haben Sie etwas über den Prüfer gelernt. Behalten Sie die Stichprobe und die Nichtübereinstimmungstabelle, denn sie ist auch das Artefakt, mit dem Sie einer Gutachterin antworten, die fragt, woher Sie das wissen.
 
 ## Messen Sie die Größe selbst, wenn die Aufgabe es erlaubt
 
-Die sauberste Lösung ist, das Modell auf dieselbe Größe zu trainieren, die Sie messen wollen. Ein feinabgestimmtes Modell wurde darauf trainiert, die statistischen Eigenschaften von Testfragen zu reproduzieren: wie schwer jeder Item ist, wie gut er stärkere von schwächeren Studierenden trennt. Es lernte diese Muster, statt sie genannt zu bekommen ([[multimodal-item-parameter-estimation-2026]]). Weil das Ziel eine Eigenschaft des Assessments selbst war, konnte die Evaluation diese Eigenschaft betreffen statt die Formulierung.
+Die sauberste Lösung ist, das Modell auf dieselbe Größe zu trainieren, die Sie messen wollen. Ein feinabgestimmtes Modell wurde darauf trainiert, die statistischen Eigenschaften von Testfragen zu reproduzieren: wie schwer jeder Item ist, wie gut er stärkere von schwächeren Studierenden trennt. Es lernte diese Muster, statt sie genannt zu bekommen ([[multimodal-item-parameter-estimation-2026|Ormerod and Kim, 2026]]). Weil das Ziel eine Eigenschaft des Assessments selbst war, konnte die Evaluation diese Eigenschaft betreffen statt die Formulierung.
 
-Berichten Sie den Verlauf ebenso wie den Endpunkt. Der [[simulation|Schreibsimulator]] von SWIM veröffentlichte die Werte jeder Stufe nebeneinander: Rubric-basiertes Prompting **0.577**, Feinabstimmung **0.474 ± 0.023**, [[reinforcement-learning|Reinforcement Learning]] **0.618 ± 0.005** ([[swim-student-writing-simulation-2026]]). Eine Leserin kann aus dieser Tabelle ersehen, ob das Training etwas bewirkt hat. Eine einzelne Endzahl kann ihr das nicht sagen, und sie verbirgt eine Stufe, in der das feinabgestimmte Modell schlechter abschnitt als das Prompting.
+Berichten Sie den Verlauf ebenso wie den Endpunkt. Der [[simulation|Schreibsimulator]] von SWIM veröffentlichte die Werte jeder Stufe nebeneinander: Rubric-basiertes Prompting **0.577**, Feinabstimmung **0.474 ± 0.023**, [[reinforcement-learning|Reinforcement Learning]] **0.618 ± 0.005** ([[swim-student-writing-simulation-2026|Do, 2026]]). Eine Leserin kann aus dieser Tabelle ersehen, ob das Training etwas bewirkt hat. Eine einzelne Endzahl kann ihr das nicht sagen, und sie verbirgt eine Stufe, in der das feinabgestimmte Modell schlechter abschnitt als das Prompting.
 
 ## Vergleichen Sie gegen etwas außerhalb Ihres Projekts
 
 Holen Sie sich zuerst eine Baseline, auch eine billige. Das Modell des Kursassistenten ohne Grounding schnitt schlechter ab als eine einfache Stichwortsuche – die Art von Ergebnis, die die Roadmap verändert und einen Tag zu finden kostet.
 
-Ein externer Benchmark sagt Ihnen dann, ob Ihr Wert überhaupt etwas taugt. Im CDPK-[[pedagogy|Pädagogik]]-Benchmark erreichte EduQwen **96.52%** gegen **90.55%** von Gemini-3 Pro ([[singh-eduqwen-pedagogical-rl-2026]]). Der Pedagogy Benchmark, gebaut aus echten Prüfungen der [[teacher-role|Lehrkräfte]]fortbildung und **97 Modelle** abdeckend, fand Genauigkeiten von **28% bis 89%** ([[cdpk-pedagogy-benchmark-llms|Lelièvre et al., 2025]]).
+Ein externer Benchmark sagt Ihnen dann, ob Ihr Wert überhaupt etwas taugt. Im CDPK-[[pedagogy|Pädagogik]]-Benchmark erreichte EduQwen **96.52%** gegen **90.55%** von Gemini-3 Pro ([[singh-eduqwen-pedagogical-rl-2026|Singh, 2026]]). Der Pedagogy Benchmark, gebaut aus echten Prüfungen der [[teacher-role|Lehrkräfte]]fortbildung und **97 Modelle** abdeckend, fand Genauigkeiten von **28% bis 89%** ([[cdpk-pedagogy-benchmark-llms|Lelièvre et al., 2025]]).
 
 Bei einer Aufgabe über das Lehren reichten die Modelle also von schlecht bis gut, ein Benchmark-Ergebnis verortet Ihr System irgendwo in einer breiten Spanne.
 
 ## Testen Sie Sicherheit über ein ganzes Gespräch
 
-Die meisten Sicherheitstests prüfen einen einzelnen Austausch. Die Schäden, die beim Tutoring zählen, summieren sich. SafeTutors fand, dass selbst Modelle, die eigens für das Lehren gebaut wurden, über ein langes Gespräch hinweg abfallen und Antworten preisgeben können, die sie zurückhalten sollten ([[hazra-safetutors-pedagogical-safety-2026]]).
+Die meisten Sicherheitstests prüfen einen einzelnen Austausch. Die Schäden, die beim Tutoring zählen, summieren sich. SafeTutors fand, dass selbst Modelle, die eigens für das Lehren gebaut wurden, über ein langes Gespräch hinweg abfallen und Antworten preisgeben können, die sie zurückhalten sollten ([[hazra-safetutors-pedagogical-safety-2026|Hazra, 2026]]).
 
 Führen Sie die Prüfung über vollständige Gespräche durch, und schreiben Sie die Testzüge gezielt: die Studierende, die falsch liegt, die, die immer weiter drängt, die, die versucht, dem Modell seine Rolle auszureden. Ein Tutor, der zehn Züge durchhält und beim elften einknickt, fällt durch den Test, auf den es ankommt, und eine Suite pro Antwort würde ihn als sauber bewerten.
 
@@ -108,7 +108,7 @@ Führen Sie die Prüfung über vollständige Gespräche durch, und schreiben Sie
 
 [[simulating-students|Simulierte Studierende]] zu erzeugen, statt echte zu rekrutieren, macht Evaluation erheblich billiger. Eine simulierte Studierende ist aber auch ein Messinstrument, und sie kann auf die Weise falsch sein, in der Instrumente falsch sind: zu kooperativ, zu flüssig, zu schnell bereit, einen Hinweis anzunehmen.
 
-Der direkteste Test in der Wissensbasis verglich simulierte und gepromptete Studierende gegen **382 zurückgehaltene Dialoge** aus der größten öffentlichen Sammlung echter Mathematik-Dialoge zwischen Studierenden und Tutor, mit sieben Maßen zu Sprache, Verhalten und Denken ([[simulated-students-tutoring-dialogues-2026]]). Andere Arbeiten drängen aus unterschiedlichen Richtungen auf Realismus: [[inside-llm-student-simulator-reasoning-2026|INSIDE]] trainiert Modelle darauf, sowohl wie Studierende zu handeln als auch zu denken, und verlaufsbewusste Profile konditionieren die Simulation auf die Vergangenheit einer Studierenden statt auf eine feste Persona ([[history-aware-student-simulation]]).
+Der direkteste Test in der Wissensbasis verglich simulierte und gepromptete Studierende gegen **382 zurückgehaltene Dialoge** aus der größten öffentlichen Sammlung echter Mathematik-Dialoge zwischen Studierenden und Tutor, mit sieben Maßen zu Sprache, Verhalten und Denken ([[simulated-students-tutoring-dialogues-2026|Scarlatos, 2026]]). Andere Arbeiten drängen aus unterschiedlichen Richtungen auf Realismus: [[inside-llm-student-simulator-reasoning-2026|INSIDE]] trainiert Modelle darauf, sowohl wie Studierende zu handeln als auch zu denken, und verlaufsbewusste Profile konditionieren die Simulation auf die Vergangenheit einer Studierenden statt auf eine feste Persona ([[history-aware-student-simulation|Duan et al., 2026]]).
 
 Wenn Ihr Prüfstand eine simulierte Studierende ist, validieren Sie den Simulator gegen echte Transkripte, bevor Sie ihn Ihren Tutor benoten lassen.
 
@@ -150,4 +150,4 @@ Simulierte Studierende machen Evaluation kostenlos. Sie machen sie billig, und s
 
 ## Wohin als Nächstes
 
-[[making-ai-better-at-supporting-learning|Wie können wir KI besser darin machen, das Lernen im eigenen Fach zu unterstützen?]] behandelt die Designseite desselben Problems. [[training-ai-tutors-to-guide-rather-than-answer]] behandelt den Trainingsweg zu einem Tutoring-Verhalten, und [[evaluating-ai-interventions-methods]] ist die lehrkraftgerichtete Version dieser Frage, mit [[reporting-interpreting-aied-research]] als der forschungsgerichteten. Die Methoden liegen unter [[ai-ed-evaluation|Evaluation von KI in der Bildung]] und [[llm-training-and-fine-tuning|LLM-Training und Feinabstimmung]].
+[[making-ai-better-at-supporting-learning|Wie können wir KI besser darin machen, das Lernen im eigenen Fach zu unterstützen?]] behandelt die Designseite desselben Problems. [[training-ai-tutors-to-guide-rather-than-answer|Wie trainieren wir einen KI-Tutor, Studierende anzuleiten statt ihnen zu antworten?]] behandelt den Trainingsweg zu einem Tutoring-Verhalten, und [[evaluating-ai-interventions-methods|Welche Maße]] ist die lehrkraftgerichtete Version dieser Frage, mit [[reporting-interpreting-aied-research|Was sind Best Practices für das Berichten]] als der forschungsgerichteten. Die Methoden liegen unter [[ai-ed-evaluation|Evaluation von KI in der Bildung]] und [[llm-training-and-fine-tuning|LLM-Training und Feinabstimmung]].

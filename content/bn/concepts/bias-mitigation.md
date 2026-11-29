@@ -24,7 +24,8 @@ ai_assist:
     date: "2026-11-03"
     agent: hermes-agent
 connected_concepts: [differential-effects-across-learner-groups, automation-bias, explainable-ai, guardrails, equity-in-ai-education, ethics, ai-ed-evaluation, automated-assessment, automated-essay-scoring, educational-measurement, knowledge-tracing, llm, generative-ai, privacy, human-in-the-loop-ai, trust, cognitive-offloading, ai-literacy, student-experience, ai-education, recommender-systems-and-learning-paths]
-connected_articles: [face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, nspa-neuro-symbolic-pedagogical-alignment-2026, ai-scoring-language-bias-physics, gender-bias-transfer-llm-writing, paternalistic-filter-llm-history-education, fair-explainable-edu-recommendations, temporal-smoothness-debiased-kt, ground-truth-reliability-aied, data-annotations-pedagogical-hints, xai-education-framework, antiskillbench-persona-skills-privacy-2026, genai-minoritized-knowledges-disability, marked-pedagogies-linguistic-bias-writing-feedback, lopez-pernas-llm-appropriate-student-support-2026, bias-representation-text-to-image-education-2026, agarwal-ethical-values-norms-aied-2026, nlp-student-evaluation-teaching-scoping-review-2026, genai-social-bias-software-engineering-education-2026, fairness-theatre-early-warning-systems-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026]
+connected_articles: [face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, nspa-neuro-symbolic-pedagogical-alignment-2026, ai-scoring-language-bias-physics, gender-bias-transfer-llm-writing, paternalistic-filter-llm-history-education, fair-explainable-edu-recommendations, temporal-smoothness-debiased-kt, ground-truth-reliability-aied, data-annotations-pedagogical-hints, xai-education-framework, antiskillbench-persona-skills-privacy-2026, genai-minoritized-knowledges-disability, marked-pedagogies-linguistic-bias-writing-feedback, lopez-pernas-llm-appropriate-student-support-2026, bias-representation-text-to-image-education-2026, agarwal-ethical-values-norms-aied-2026, nlp-student-evaluation-teaching-scoping-review-2026, genai-social-bias-software-engineering-education-2026, fairness-theatre-early-warning-systems-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, villegas-ch-algorithmic-bias-reweighting-2026]
+connected_faqs: [ai-bias-fairness-education]
 ---
 
 *ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।*
@@ -42,7 +43,7 @@ connected_articles: [face-value-how-avatar-identity-shapes-epistemic-trust-in-ai
 
 ## ভূমিকা
 
-পক্ষপাত-প্রশমন গুরুত্বপূর্ণ কারণ [[ai-education|শিক্ষায় এআই]] নিরপেক্ষ নয়: প্রভাবশালী ভাষা ও সাংস্কৃতিক ডেটায় প্রশিক্ষিত ব্যবস্থা প্রান্তিক শিক্ষার্থীদের পদ্ধতিগতভাবে সুবিধাবঞ্চিত করতে পারে, এআই-ভিত্তিক স্কোরিং থেকে যা অ-মাতৃভাষী লেখকদের শাস্তি দেয়, [[llm|LLM]] টিউটর পর্যন্ত যা ভিন্ন গোষ্ঠীর জন্য ভিন্ন উত্তর দেয়। পক্ষপাত একটি সর্বক্ষেত্রীয় উদ্বেগ যা [[automated-assessment|স্বয়ংক্রিয় গ্রেডিং]], [[automated-essay-scoring]], [[knowledge-tracing]], সুপারিশ ব্যবস্থা এবং [[conversational-ai|কথোপকথনমূলক এআই]] টিউটরে দেখা দেয়।
+পক্ষপাত-প্রশমন গুরুত্বপূর্ণ কারণ [[ai-education|শিক্ষায় এআই]] নিরপেক্ষ নয়: প্রভাবশালী ভাষা ও সাংস্কৃতিক ডেটায় প্রশিক্ষিত ব্যবস্থা প্রান্তিক শিক্ষার্থীদের পদ্ধতিগতভাবে সুবিধাবঞ্চিত করতে পারে, এআই-ভিত্তিক স্কোরিং থেকে যা অ-মাতৃভাষী লেখকদের শাস্তি দেয়, [[llm|LLM]] টিউটর পর্যন্ত যা ভিন্ন গোষ্ঠীর জন্য ভিন্ন উত্তর দেয়। পক্ষপাত একটি সর্বক্ষেত্রীয় উদ্বেগ যা [[automated-assessment|স্বয়ংক্রিয় গ্রেডিং]], [[automated-essay-scoring|স্বয়ংক্রিয় রচনা স্কোরিং]], [[knowledge-tracing|জ্ঞান ট্রেসিং]], সুপারিশ ব্যবস্থা এবং [[conversational-ai|কথোপকথনমূলক এআই]] টিউটরে দেখা দেয়।
 
 [[solyst-youth-systematic-evaluation-genai-2026|Solyst প্রমুখ (2026)]] দেখান, পক্ষপাত-প্রশমন কেবল প্রকৌশল করা যায় না, শেখানোও যায়: একটি টেক্সট-টু-ইমেজ মডেলের ফলাফল জেরা করতে অনুরোধ করা কিশোররা প্রতিনিধিত্বের পদ্ধতিগত মূল্যায়ন তৈরি করে, এবং হস্তক্ষেপের আগে মানুষের ছবির জন্য তাদের অনুরোধ শ্বেতাঙ্গদের দিকে ঝুঁকে ছিল।
 
@@ -97,7 +98,7 @@ connected_articles: [face-value-how-avatar-identity-shapes-epistemic-trust-in-ai
 
 ## সম্পর্কিত ধারণার সঙ্গে সংযোগ
 
-পক্ষপাত-প্রশমন সেই কারিগরি প্রক্রিয়া যা দিয়ে [[equity-in-ai-education|ন্যায্যতা]] কার্যকর হয়, এবং [[ethics|নীতিশাস্ত্র]] ও দায়িত্বশীল এআই-নকশার মূল দাবি। এটি যুক্ত [[ai-ed-evaluation]] (মূল্যায়ন-মানদণ্ড হিসেবে পক্ষপাত), [[educational-measurement]] ও [[assessment-validity]] (স্কোরিংয়ে ন্যায্যতা), এবং [[privacy]] (সম্পর্কিত দায়িত্বশীল-এআই উদ্বেগ হিসেবে)-এর সঙ্গে। এটি [[cognitive-offloading|অতিরিক্ত-নির্ভরতা]]-র সঙ্গেও যুক্ত (কারণ পক্ষপাতদুষ্ট ব্যবস্থা অতিরিক্ত বিশ্বাস করা হলে বিশেষভাবে ক্ষতিকর) এবং [[ai-literacy]]-এর সঙ্গে (ব্যবহারকারীদের পক্ষপাতদুষ্ট এআই চিনতে ও প্রশ্ন করতে সাহায্য করা)।
+পক্ষপাত-প্রশমন সেই কারিগরি প্রক্রিয়া যা দিয়ে [[equity-in-ai-education|ন্যায্যতা]] কার্যকর হয়, এবং [[ethics|নীতিশাস্ত্র]] ও দায়িত্বশীল এআই-নকশার মূল দাবি। এটি যুক্ত [[ai-ed-evaluation|শিক্ষায় এআই মূল্যায়ন]] (মূল্যায়ন-মানদণ্ড হিসেবে পক্ষপাত), [[educational-measurement|শিক্ষামূলক পরিমাপ]] ও [[assessment-validity|মূল্যায়নের বৈধতা]] (স্কোরিংয়ে ন্যায্যতা), এবং [[privacy|গোপনীয়তা]] (সম্পর্কিত দায়িত্বশীল-এআই উদ্বেগ হিসেবে)-এর সঙ্গে। এটি [[cognitive-offloading|অতিরিক্ত-নির্ভরতা]]-র সঙ্গেও যুক্ত (কারণ পক্ষপাতদুষ্ট ব্যবস্থা অতিরিক্ত বিশ্বাস করা হলে বিশেষভাবে ক্ষতিকর) এবং [[ai-literacy|এআই সাক্ষরতা]]-এর সঙ্গে (ব্যবহারকারীদের পক্ষপাতদুষ্ট এআই চিনতে ও প্রশ্ন করতে সাহায্য করা)।
 
 ## শিক্ষায় এআই-এর জন্য তাৎপর্য
 
@@ -107,7 +108,7 @@ connected_articles: [face-value-how-avatar-identity-shapes-epistemic-trust-in-ai
 - **ব্যবস্থাকে ব্যাখ্যাযোগ্য করুন:** পক্ষপাত শনাক্ত ও সংশোধনের জন্য এআই-সিদ্ধান্তে স্বচ্ছতা অপরিহার্য।
 - **কারিগরি ও মানব প্রশমন একত্র করুন:** ডি-বায়াসিং অ্যালগরিদমের সঙ্গে মানব-ইন-দ্য-লুপ তদারকি জুড়ুন, বিশেষত উচ্চ-ঝুঁকির বা নিম্ন-আত্মবিশ্বাসের ক্ষেত্রে।
 
-এই পাতার সবকিছু ব্যবস্থার ভেতরের পক্ষপাত নিয়ে। [[automation-bias]] তার আউটপুট পড়া ব্যক্তির পক্ষপাত নিয়ে — এমন একটি সুপারিশ গ্রহণ করা যা কেউ একা পৌঁছালে প্রশ্ন করত — এবং মডেল নির্ভুল হলেও তা টিকে থাকে।
+এই পাতার সবকিছু ব্যবস্থার ভেতরের পক্ষপাত নিয়ে। [[automation-bias|স্বয়ংক্রিয়তা পক্ষপাত]] তার আউটপুট পড়া ব্যক্তির পক্ষপাত নিয়ে — এমন একটি সুপারিশ গ্রহণ করা যা কেউ একা পৌঁছালে প্রশ্ন করত — এবং মডেল নির্ভুল হলেও তা টিকে থাকে।
 
 ## সাধারণ ভুল ধারণা
 

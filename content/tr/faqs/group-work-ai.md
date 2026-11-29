@@ -1,7 +1,7 @@
 ---
 title: "Grup ve İşbirlikli Ödevlerde Yapay Zekâyla Nasıl Başa Çıkmalıyım?"
 created: "2026-10-14T22:45:00-04:00"
-connected_faqs: [course-ai-policy, asynchronous-online-courses-ai]
+connected_faqs: [ai-help-hurt-collaborative-learning, course-ai-policy, asynchronous-online-courses-ai]
 weight: 60
 type: faq
 foundations: [academic-integrity, agency]
@@ -12,8 +12,8 @@ research_method: [interviews]
 audience: [instructors, instructional designers, assessment designers]
 level: [higher ed, secondary]
 translation_of: faqs/group-work-ai
-source_updated: "2026-11-13T00:25:09-05:00"
-updated: "2026-11-15T16:08:48-05:00"
+source_updated: "2026-11-26T04:20:00-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:

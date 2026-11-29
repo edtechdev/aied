@@ -26,6 +26,7 @@ ai_assist:
 connected_resources: [teacher-dev]
 connected_concepts: [language-learning, writing-education, reading-education, multilingual-learning, higher-ed, k-12, generative-ai, llm, automated-assessment, ai-feedback-quality, feedback-literacy, equity-in-ai-education, bias-mitigation, academic-integrity, discipline-specific-aied]
 connected_articles: [alharbi-ethical-genai-eap-2026, feedback-literacy-scripts-eap-writing, genai-differentiated-eap-reading-materials-2026, tact-pedagogically-adaptive-esl-tutoring, sutama-chatgpt-eportfolio-speaking-2026, irwin-muller-efl-peer-feedback-literacy, ai-vs-human-assessment-efl-tpck-2026, acceptance-ai-english-tools-2026, ai-tools-arab-english-classrooms, self-referential-l2-writing-llm-assessment, ai-interlocutor-l2-spoken-dialogue, genai-linguistic-diversity-academic-writing, governing-unseen-ai-literacy-language-teachers-2026, structural-silence-underrepresented-language-ai-2026, liu-emerging-tech-tefl-review-2026, bird-multimodal-educational-literature-2026, li-language-educators-genai-review-2026, zhao-ji-appraisal-human-ai-revisions-2026, ai-limitations-efl-higher-education-review-2026]
+connected_faqs: [ai-support-reading-comprehension]
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
@@ -57,7 +58,7 @@ Dieses Konzept organisiert KI-[[research-methods-aied|Forschung]] im **Englischu
 
 [[language-learning|Sprachenlernen]] ist der weitere Schirm für den Erwerb einer beliebigen Zweit-/Fremdsprache — gesprochen, geschrieben und literat — über KI-Gesprächspartner, Aussprache-Werkzeuge und konversationelle Übung. Englischunterricht ist der **englischspezifische** Fall, und innerhalb seiner ist EAP ein **registerspezifischer** Fall:
 
-| Dimension | [[language-learning]] | **Englischunterricht (diese Seite)** |
+| Dimension | [[language-learning|Sprachenlernen]] | **Englischunterricht (diese Seite)** |
 |-----------|----------------------|-----------------------------------|
 | Zielsprache | Jede L2 (Französisch, Spanisch, Japanisch, …) | Englisch spezifisch |
 | Fokus | L2-Erwerb allgemein: [[speech-and-voice-technologies|gesprochener Dialog]], Aussprache, Literalität | Englisch als Zielsprache + das akademisch-englische Register |
@@ -70,7 +71,7 @@ Die beiden überlappen stark (die meiste Englisch-Lernarbeit ist auch L2-Erwerb)
 
 [[writing-education|Schreibunterricht]] betrifft Schreiben als allgemeine kognitive und rhetorische Fähigkeit — über alle Sprachen und Fächer, von der Komposition bis zur akademischen Integrität. Englischunterricht fokussiert spezifisch auf **Englisch** und, innerhalb von EAP, auf das **akademische Register**:
 
-| Dimension | [[writing-education]] | **Englischunterricht (diese Seite)** |
+| Dimension | [[writing-education|Schreiben]] | **Englischunterricht (diese Seite)** |
 |-----------|----------------------|-----------------------------------|
 | Umfang | Schreiben allgemein (jede Sprache, jedes Genre) | Englisch als Zielsprache + akademisches englisches Register |
 | Kennzeichnendes Anliegen | Komposition, Überarbeitung, [[agency|Handlungsfähigkeit]], Autorschaft | EAP-Genre, akademisches Register, L2/EFL-Schreiben, [[feedback-literacy|Feedback-Kompetenz]] im Englischen |

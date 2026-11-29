@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-11-08"
     agent: hermes-agent
 connected_concepts: [information-and-media-literacy, librarians, ai-literacy, digital-divide, governance, generative-ai, higher-ed]
-connected_articles: [ayinde-ai-academic-libraries-systematic-review-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026]
+connected_articles: [kolawole-ai-library-employment-competencies-review-2026, ogungbo-ai-library-services-integrative-review-2026, ayinde-ai-academic-libraries-systematic-review-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026]
 ---
 
 *Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa.*
@@ -41,7 +41,7 @@ connected_articles: [ayinde-ai-academic-libraries-systematic-review-2026, mirza-
 
 A biblioteca é a parte do sistema educacional que sempre esteve no negócio do acesso à informação, e é por isso que a IA chega ali menos como novidade do que como mudança na cadeia de suprimentos. Duas literaturas se encontram nesta página. Uma estuda as bibliotecas como adotantes: o que elas fazem com IA, o que as impede e como o trabalho se distribui entre serviços técnicos, referência, coleções, circulação, instrução e desenvolvimento de pessoal. A outra estuda as bibliotecas como infraestrutura: o lugar onde estudantes e público encontram a busca em primeiro lugar e, portanto, onde uma mudança da busca para a síntese é sentida primeiro.
 
-A página é deliberadamente distinta de [[librarians]], que trata das pessoas e de seu papel profissional, e de [[information-and-media-literacy]], que trata do construto que elas ensinam. Esta página é sobre a instituição: seus serviços, seus sistemas, seu modelo de pessoal e sua obrigação pública.
+A página é deliberadamente distinta de [[librarians|bibliotecários]], que trata das pessoas e de seu papel profissional, e de [[information-and-media-literacy|letramento informacional]], que trata do construto que elas ensinam. Esta página é sobre a instituição: seus serviços, seus sistemas, seu modelo de pessoal e sua obrigação pública.
 
 ## Como a IA entra nas operações da biblioteca
 

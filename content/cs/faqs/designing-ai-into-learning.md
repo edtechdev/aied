@@ -2,14 +2,16 @@
 title: "Jak má být AI začleněna do zážitku z učení?"
 created: "2026-08-25T09:20:00-04:00"
 connected_faqs: [designing-educational-ai-software, developing-ai-tutor]
+connected_videos: [ai-adapted-learning-designer]
+connected_podcasts: [friction-is-your-friend]
 weight: 72
 audience: [instructional designers, instructors]
 foundations: [learning-design, reducing-ai-misuse]
 pedagogy: [active-learning, pedagogy, scaffolding]
-updated: "2026-11-15T16:30:24-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 type: faq
 translation_of: faqs/designing-ai-into-learning
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:39:42-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
@@ -83,7 +85,7 @@ Zařízení se řídí kritériem formování versus [[cognitive-offloading|odkl
 
 ## Ověřte, že sladění je skutečné
 
-[[mcinnes-salvaging-constructive-alignment-genai-2026|Diskurzivní analýza od McInnese a kolegů]] provedená na 14 dokumentech s pokyny pro vysokoškolské vzdělávání varuje, že rady rámované efektivitou, jako je používání generativní AI k návrhu výstupů učení, hodnotících kritérií a osnov kurzů, vytvářejí [[assessment|sladění]], které vypadá sladěné, ale opomíjí konstruktivní polovinu. Výstupy, aktivity a hodnocení se generují jako samostatné položky, ne jako vzájemně závislé.
+[[mcinnes-salvaging-constructive-alignment-genai-2026|Diskurzivní analýza od McInnese a kolegů]] provedená na 14 dokumentech s pokyny pro vysokoškolské vzdělávání varuje, že rady rámované efektivitou, jako je používání generativní AI k návrhu výstupů učení, [[rubrics|hodnotících kritérií]] a osnov kurzů, vytvářejí [[assessment|sladění]], které vypadá sladěné, ale opomíjí konstruktivní polovinu. Výstupy, aktivity a hodnocení se generují jako samostatné položky, ne jako vzájemně závislé.
 
 Jejich lékem je přeřazení sledu. Pedagogové by měli rozumět konstruktivnímu sladění natolik, aby dokázali výstup AI vést, vyslýchat a odmítnout dřív, než mu jakoukoli část přenechají, protože přijetí věrohodného povrchu je stejné hodnotící selhání, před kterým vyučující varují studenty. Tam, kde se AI používá, argumentují pro institucionálně ohraničené, [[rag|vyhledáváním rozšířené]] systémy nastavené podle místní politiky a standardů kvality, ne pro obecné výchozí modely natrénované na internetu.
 

@@ -42,7 +42,7 @@ A resposta curta para essa reunião: a IA pode assumir a busca, uma primeira pas
 
 **2.** Coloque a automação na triagem. Mantenha a extração de dados, a reconciliação e a síntese com pessoas.
 
-**3.** Resolva o livro de códigos e a rubrica antes que uma passada automatizada toque nos dados.
+**3.** Resolva o livro de códigos e a [[rubrics|rubrica]] antes que uma passada automatizada toque nos dados.
 
 **4.** Decida o que verificação significa e quem a assina. A concordância entre um modelo e um codificador é uma medida de similaridade, não um resultado de qualidade.
 
@@ -86,7 +86,7 @@ A verificação de referências é onde isso se torna não negociável, e as fal
 
 Funções de medição automatizadas podem parecer precisas e preditivas permanecendo opacas. [[ai-methodologies-science-education-research-2026|Martin et al.]] enquadram isso com o problema da medição nômica de Chang: medir uma grandeza exige uma lei que a relacione a algo observável, e essa lei não pode ser testada sem já conhecer a grandeza. Funções de medição derivadas de IA emergem dos dados de treinamento e da otimização, não do pesquisador, então o trabalho de [[explainable-ai|explicabilidade]] importa para mostrar se um modelo acompanha a compreensão semântica ou apenas palavras-chave.
 
-A falha é concreta. Em [[zhang-platform-scores-miss-ai-teaching-agents-2026|uma avaliação de oito agentes de ensino com IA]], o agente classificado em terceiro pela própria pontuação da plataforma ficou em último em uma rubrica validada por especialistas. A discordância humano-máquina é sistemática, não aleatória, e a operacionalização da rubrica costuma importar mais do que o artesanato do prompt ([[machines-misread-pedagogical-quality|Tseng et al., 2026]]). Antes que uma pontuação automatizada se torne seu instrumento, valide-a contra uma medida ligada à capacidade que você pretende estudar. Para as medidas em si, veja [[evaluating-ai-interventions-methods]].
+A falha é concreta. Em [[zhang-platform-scores-miss-ai-teaching-agents-2026|uma avaliação de oito agentes de ensino com IA]], o agente classificado em terceiro pela própria pontuação da plataforma ficou em último em uma rubrica validada por especialistas. A discordância humano-máquina é sistemática, não aleatória, e a operacionalização da rubrica costuma importar mais do que o artesanato do prompt ([[machines-misread-pedagogical-quality|Tseng et al., 2026]]). Antes que uma pontuação automatizada se torne seu instrumento, valide-a contra uma medida ligada à capacidade que você pretende estudar. Para as medidas em si, veja [[evaluating-ai-interventions-methods|que medidas]].
 
 ## Escreva a seção de métodos para que um estranho possa auditá-la
 
@@ -110,7 +110,7 @@ Predefina seus critérios e mantenha-os visíveis. Um pequeno estudo local não 
 
 Relate o papel da IA, a verificação que você fez e os limites de um design de curso único e investigador único. Um relato de fluxo de trabalho não é um resultado de eficácia.
 
-Trate a simulação de uma coorte como opção avançada, não padrão. Aprendizes simulados tendem a cobrir o quadrante mais fácil do comportamento real de estudantes e raramente são validados após o uso ([[simulating-students|estudantes simulados]]). Leia [[making-simulated-students-behave-like-learners]] antes de confiar no veredito de um [[simulation|simulador]].
+Trate a simulação de uma coorte como opção avançada, não padrão. Aprendizes simulados tendem a cobrir o quadrante mais fácil do comportamento real de estudantes e raramente são validados após o uso ([[simulating-students|estudantes simulados]]). Leia [[making-simulated-students-behave-like-learners|como fazemos um estudante simulado se comportar como um aprendiz real?]] antes de confiar no veredito de um [[simulation|simulador]].
 
 ## O que pesquisadores erram sobre isso
 
@@ -132,7 +132,7 @@ A IA tira trabalho do projeto. O estudo de caso de 115 dias constatou escopo del
 
 **"Não podemos auditar um modelo proprietário, então não há nada a relatar."** O PRISMA-LLM pede a divulgação da implementação como uma camada separada da profundidade da avaliação. Sistema, versão, prompts, o que os humanos verificaram e onde falhou são todos relatáveis para um modelo fechado.
 
-**"O comitê de ética nunca vai aprovar isso."** O acesso ao modelo era proprietário em 84,1% dos artigos examinados, o que significa que o texto dos estudantes tipicamente sai da sua instituição. Colete apenas o que a finalidade educacional exige, verifique se os dados dos aprendizes treinam os modelos do fornecedor, e prefira dados locais ou sintéticos onde a sensibilidade é alta. [[equity-ethics-pedagogical-safety-research]] cobre as obrigações por inteiro.
+**"O comitê de ética nunca vai aprovar isso."** O acesso ao modelo era proprietário em 84,1% dos artigos examinados, o que significa que o texto dos estudantes tipicamente sai da sua instituição. Colete apenas o que a finalidade educacional exige, verifique se os dados dos aprendizes treinam os modelos do fornecedor, e prefira dados locais ou sintéticos onde a sensibilidade é alta. [[equity-ethics-pedagogical-safety-research|Como a pesquisa em IA]] cobre as obrigações por inteiro.
 
 **"Isso vai ser mais lento do que fazer à mão."** Para um projeto pequeno, muitas vezes é. O argumento a favor se apoia no escopo em escala, e o argumento contra exagerá-lo se apoia no mesmo relato de 115 dias.
 
@@ -150,4 +150,4 @@ A IA tira trabalho do projeto. O estudo de caso de 115 dias constatou escopo del
 
 ## Para onde ir em seguida
 
-As questões companheiras são [[evaluating-ai-interventions-methods]], sobre como medir uma intervenção, [[reporting-interpreting-aied-research]], sobre relatar o sistema e o seu próprio uso de IA, e [[research-gaps-aied]], sobre onde a literatura é fina. [[equity-ethics-pedagogical-safety-research]] cobre os dados dos estudantes, e [[ai-assisted-educational-research|Pesquisa Educacional Assistida por IA]] é a página conceitual completa por trás desta.
+As questões companheiras são [[evaluating-ai-interventions-methods|que medidas]], sobre como medir uma intervenção, [[reporting-interpreting-aied-research|quais são as melhores práticas para relatar]], sobre relatar o sistema e o seu próprio uso de IA, e [[research-gaps-aied|quais são as lacunas notáveis]], sobre onde a literatura é fina. [[equity-ethics-pedagogical-safety-research|Como a pesquisa em IA]] cobre os dados dos estudantes, e [[ai-assisted-educational-research|Pesquisa Educacional Assistida por IA]] é a página conceitual completa por trás desta.

@@ -32,7 +32,7 @@ connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-b
 
 ## はじめに
 
-GBLは[[motivation]]、[[student-engagement]]、そして[[active-learning]]の理論に基づいています。ゲームは内発的な動機づけ、即時のフィードバック、そして本物の問題の文脈を提供します。これは[[simulation]]、[[project-based-learning]]、そして[[educational-robotics]]と重なります。GBLはとりわけ[[educational-robotics]]、[[computational-thinking]]、そして[[cs-education]]に関連があります。そこではゲームが抽象的な技術的な概念を具体的で楽しいものにできるからです。
+GBLは[[motivation|動機づけ]]、[[student-engagement|学生の関与]]、そして[[active-learning|アクティブラーニング]]の理論に基づいています。ゲームは内発的な動機づけ、即時のフィードバック、そして本物の問題の文脈を提供します。これは[[simulation|シミュレーション]]、[[project-based-learning|プロジェクト基盤型学習]]、そして[[educational-robotics|教育におけるロボット]]と重なります。GBLはとりわけ[[educational-robotics|教育におけるロボット]]、[[computational-thinking|計算論的思考]]、そして[[cs-education|cS教育]]に関連があります。そこではゲームが抽象的な技術的な概念を具体的で楽しいものにできるからです。
 
 ## GBLは知識ベースの研究の中でどう現れるか
 
@@ -54,14 +54,14 @@ GBLは[[motivation]]、[[student-engagement]]、そして[[active-learning]]の�
 
 ## ゲーミフィケーション
 
-**ゲーミフィケーション**とは、利用者を動機づけ関与させるために、ゲーム設計の要素（ポイント、バッジ、レベル、リーダーボード、課題、進捗バー）を非ゲームの文脈に適用することです。学習がゲーム*を通じて*起こるゲームに基づく学習とは異なり、ゲーミフィケーションは既存の学習活動にゲームの機構を重ね、それを完全なゲームには変えません。それは教育において動機づけ、[[student-engagement]]、そして持続を高めるために用いられ、公式な教室の設定で広く適用されています。
+**ゲーミフィケーション**とは、利用者を動機づけ関与させるために、ゲーム設計の要素（ポイント、バッジ、レベル、リーダーボード、課題、進捗バー）を非ゲームの文脈に適用することです。学習がゲーム*を通じて*起こるゲームに基づく学習とは異なり、ゲーミフィケーションは既存の学習活動にゲームの機構を重ね、それを完全なゲームには変えません。それは教育において動機づけ、[[student-engagement|学生の関与]]、そして持続を高めるために用いられ、公式な教室の設定で広く適用されています。
 
-ゲーミフィケーションは動機づけの理論、とりわけ[[self-determination-theory]]（自律性、能力感、関係性を支えるもの）と行動変化のフレームワークに基づいています。それはロボット工学のような応用領域で[[project-based-learning]]と特に強い相乗効果を示しています。知識ベースの研究においては次の通りです。
+ゲーミフィケーションは動機づけの理論、とりわけ[[self-determination-theory|自己決定理論]]（自律性、能力感、関係性を支えるもの）と行動変化のフレームワークに基づいています。それはロボット工学のような応用領域で[[project-based-learning|プロジェクト基盤型学習]]と特に強い相乗効果を示しています。知識ベースの研究においては次の通りです。
 
 - **ロボット工学の教育：** 比較的なレビューは、ゲーミフィケーションがロボット工学の教育において公式な教室を支配したこと（p < .001）と、[[project-based-learning|プロジェクトに基づく学習]]を強く好んだこと（p = .009）を見出し、一方ゲームに基づく学習は非公式の場でより一般的でした。
 - **関与と動機づけ：** ゲーミフィケーションは知識ベース全体で、AI、[[cs-education|プログラミング]]、そして[[stem-education|STEM]]の学習の文脈における学習者の関与と動機づけを高めるために用いられています。[[genai-motivation-engagement-2026|生成AI、動機づけ、そして関与]]の研究は、ゲーム的な要素がAIとどう組み合わさって学習者の興味を持続させるかを調べます。2026年の二つの研究は、ゲーム化された条件とAIに支援された条件を従来の指導と比較することでこれを展開しています。[[nasa-tlx-workload-gamified-ai-2026|NASA-TLXの研究]]は、従来の、ゲーム化された、そしてAIに支援された学習の条件にわたって知覚された作業量を測定し、[[arcs-motivational-ergonomics-gamified-ai-2026|ARCSの研究]]は、ゲーム化されAIに支援された学習における動機づけの「人間工学」を、[[professional-training|職場での訓練]]への含意とともに検討しました。両者は合わせて、ゲーム的でAIに支援された設計の動機づけ上の便益は、ゲーミフィケーション単独ではなく、それらが[[motivation|知覚された努力]]、作業量、そして注意（例えばARCSの注意・関連性の次元）をどう形づくるかにかかっていることを明らかにします。
 
-GBLとゲーミフィケーションは合わせて、[[educational-robotics]]、[[student-engagement]]、[[motivation]]、[[self-determination-theory]]、[[active-learning]]、[[simulation]]、[[project-based-learning]]、そして[[computational-thinking]]につながります。
+GBLとゲーミフィケーションは合わせて、[[educational-robotics|教育におけるロボット]]、[[student-engagement|学生の関与]]、[[motivation|動機づけ]]、[[self-determination-theory|自己決定理論]]、[[active-learning|アクティブラーニング]]、[[simulation|シミュレーション]]、[[project-based-learning|プロジェクト基盤型学習]]、そして[[computational-thinking|計算論的思考]]につながります。
 
 ## よくある誤解
 

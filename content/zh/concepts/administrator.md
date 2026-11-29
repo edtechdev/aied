@@ -56,13 +56,13 @@ connected_articles: [sposato-ai-educational-leadership-taxonomy-2025, baroudi-an
 
 - **领导结构落后于战略意图。** [[baroudi-anticipatory-governance-ai-higher-ed-2026|Baroudi（2026）]]发现，尽管 49% 的机构将 AI 视为战略优先事项，但只有 7% 的机构设立了高级 AI 领导岗位；授权型与分权型领导风格与更高的教师参与度相关，而在政策与基础设施薄弱的机构，理论与实施的落差最大。
 
-- **身心健康与学生体验：** [[ai-campus-wellbeing-tools|AI 校园身心健康工具]]考察了机构如何部署 AI 以提供 [[student-support-and-success|学生支持]]，把管理者的选择与 [[student-experience]] 结果联系起来。
+- **身心健康与学生体验：** [[ai-campus-wellbeing-tools|AI 校园身心健康工具]]考察了机构如何部署 AI 以提供 [[student-support-and-success|学生支持]]，把管理者的选择与 [[student-experience|学生体验]] 结果联系起来。
 
-- **治理与监管：** 管理者的决定与 [[educational-policy-ai]]、[[governance]] 和 [[regulation]] 相互作用——机构将 AI 能力转化为可接受使用框架、评估规则和数据治理标准（见 [[genai-policies-higher-ed-computing|机构 GenAI 政策分析]]）。
+- **治理与监管：** 管理者的决定与 [[educational-policy-ai|教育人工智能政策]]、[[governance|AI 治理]] 和 [[regulation|教育中的人工智能监管]] 相互作用——机构将 AI 能力转化为可接受使用框架、评估规则和数据治理标准（见 [[genai-policies-higher-ed-computing|机构 GenAI 政策分析]]）。
 
 ## 关联
 
-管理者视角与 [[educational-policy-ai]]（政策形成）、[[governance]] 和 [[regulation]]（治理）、[[edtech-platform]]（采购与基础设施）、[[learning-analytics]]（机构数据）以及 [[higher-ed]] 相关联。管理者的决定，放大或限制了知识库其他部分所覆盖的 [[educational-development]]、[[teacher-role]] 和 [[ai-literacy]] 工作。
+管理者视角与 [[educational-policy-ai|教育人工智能政策]]（政策形成）、[[governance|AI 治理]] 和 [[regulation|教育中的人工智能监管]]（治理）、[[edtech-platform|教育技术平台]]（采购与基础设施）、[[learning-analytics|学习分析]]（机构数据）以及 [[higher-ed|高等教育]] 相关联。管理者的决定，放大或限制了知识库其他部分所覆盖的 [[educational-development|教育发展]]、[[teacher-role|教师角色]] 和 [[ai-literacy|AI 素养]] 工作。
 
 ## 实践意涵
 

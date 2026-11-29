@@ -27,6 +27,8 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [cognitive-offloading, ai-misuse-learning-harm, critical-thinking, agency, metacognition, self-regulated-learning, ai-literacy, trust-calibration, human-in-the-loop-ai, ai-sycophancy, reducing-ai-misuse, theory-development-aied, generative-ai]
 connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-study-time-math, young-people-learning-generative-ai-rapid-review-2026, du-yuan-epistemic-dependence-2026, ai-advice-suppresses-ikt-suspension-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, genai-thoughtless-use-self-directed-learning-2026, stamatoulis-genai-use-patterns-2026, cognitive-washout-ai-skill-decay-2026, ai-overreliance-complex-adaptive-system-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, family-school-autonomy-support-genai-2026, braun-cognitive-dormancy-ai-affordances-2026, jelson-students-chatgpt-essay-writing-2026]
+connected_videos: [cognitive-offloading-vs-surrender]
+connected_podcasts: [cognitive-offloading-and-surrender]
 ---
 
 *Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*
@@ -54,7 +56,7 @@ Niciuna dintre cele trei nu este același eșec ca [[deskilling|pierderea compet
 
 | Construct | Întrebarea centrală | Mecanismul tipic al prejudiciului | Unde este măsurat |
 | --- | --- | --- | --- |
-| [[cognitive-offloading]] | Cât efort mental este delegat și este această delegare calibrată? | Practică deplasată: învățăcelul sare peste [[desirable-difficulties|fricțiunea benefică]] care construiește o abilitate | Timp de reacție și acuratețe cu instrument versus fără instrument; panouri de timp de răspuns |
+| [[cognitive-offloading|descărcarea cognitivă]] | Cât efort mental este delegat și este această delegare calibrată? | Practică deplasată: învățăcelul sare peste [[desirable-difficulties|fricțiunea benefică]] care construiește o abilitate | Timp de reacție și acuratețe cu instrument versus fără instrument; panouri de timp de răspuns |
 | [[ai-misuse-learning-harm|Supra-dependență]] | Delegarea este cronică și necalibrată, în loc să fie strategică? | Eroziunea abilităților, pierderea motivației și a autoeficacității, datorie de alfabetizare | Scale de auto-raportare, date din jurnale, performanță la sarcini de transfer neasistate |
 | Capitularea cognitivă | Este propria [[evaluative-judgment|judecată evaluativă]] a învățăcelului angajată înainte de acceptarea răspunsului? | Acceptarea necontrolată a unui rezultat greșit, încredere umflată, pierderea autoriei | Încercări în care sfatul IA este corect versus defectuos; comportamentul de infirmare și de verificare |
 

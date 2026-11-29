@@ -1,15 +1,16 @@
 ---
 title: "Que competências o corpo docente precisa ter em relação à IA?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-11-15T15:37:46-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 type: faq
 connected_faqs: [faculty-development-ai, ai-save-instructor-time, top-10-findings-ai-education-instructors]
+connected_podcasts: [orchestrators-not-sages]
 weight: 70
 foundations: [ai-literacy, educational-development, teacher-role, teacher-ai-competency]
 audience: [faculty developers, instructors]
 level: [adult learning]
 translation_of: faqs/faculty-ai-competencies
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-28T19:00:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -64,7 +65,7 @@ Uma pesquisa pode até ser prevista bem demais. [[moreira-choez-explainable-ml-f
 
 A pesquisa sobre fluxos de trabalho [[agentic-ai|multiagente]] com professores acrescenta uma segunda razão para testar em vez de perguntar: pensamento sistêmico, crenças pedagógicas e [[self-efficacy|autoeficácia]] interagem na integração de IA, então a mesma sessão atinge de modo diferente dois docentes com a mesma formação de conteúdo. Isso argumenta a favor de programação diferenciada e contra a oficina de ferramenta única para todos que a maioria das instituições oferece.
 
-A versão barata da avaliação de desempenho é uma tarefa, não um instrumento. Peça a cada participante que traga uma tarefa avaliativa, revise-a com o modelo durante a sessão e depois defenda a revisão para um colega: o que mudou, o que ela agora avalia, o que o estudante deixou de poder ser avaliado por. Isso leva vinte minutos e diz mais do que qualquer escala de avaliação de fim de dia.
+A versão barata da avaliação de desempenho é uma tarefa, não um instrumento. Peça a cada participante que traga uma tarefa avaliativa, revise-a com o modelo durante a sessão e depois defenda a revisão para um colega: o que mudou, o que ela agora avalia, o que o estudante deixou de poder ser avaliado por. Isso leva vinte minutos e diz mais do que qualquer escala de avaliação de fim de dia. Uma variante comparativa testa a mesma coisa com um contraste mais nítido: peça aos participantes que planejem uma aula, faça o modelo redigir a mesma aula e depois peça que expliquem o que mantiveram, mudaram ou rejeitaram. [[yip-preservice-lesson-planning-genai-judgement-2026|Yip e colegas (2027)]] aplicaram essa sequência a 18 professores em formação inicial e encontraram três padrões estáveis — tradicionalistas centrados no professor, colaboradores seletivos e estrategistas emergentes — que acompanhavam a experiência prévia e as crenças sobre de quem é a responsabilidade de uma aula, e não a fluência em prompts. Dois limites importam se você adotar isso: a tarefa produz evidência de raciocínio avaliativo, mas nenhum padrão compartilhado para julgá-lo, e é um protocolo de entrevista de pesquisa, não um instrumento validado.
 
 ## Espere que o ponto fraco seja a integração
 
@@ -88,7 +89,7 @@ Ganhos de qualidade não provam que a prática foi internalizada. Treze professo
 
 ## Cubra as partes do papel além do ensino
 
-A competência também é uma questão institucional, e a maioria dos frameworks responde só a uma parte dela. [[crompton-faculty-technology-integration-standards-2026|Pesquisa baseada em design com 114 participantes em 28 instituições dos EUA e 11 países]] produziu seis padrões de tecnologia docente que abrangem o papel acadêmico completo: Instrutor, Coordenador, Líder, Pesquisador, Aprendiz e Colaborador. A razão dos autores para construí-los é a parte útil. Frameworks existentes ([[tpack]], [[samr-model|SAMR]]) e padrões para educadores (ISTE, UNESCO, DigCompEdu) tratam de professores da [[k-12|educação básica]] ou cobrem apenas a dimensão do ensino.
+A competência também é uma questão institucional, e a maioria dos frameworks responde só a uma parte dela. [[crompton-faculty-technology-integration-standards-2026|Pesquisa baseada em design com 114 participantes em 28 instituições dos EUA e 11 países]] produziu seis padrões de tecnologia docente que abrangem o papel acadêmico completo: Instrutor, Coordenador, Líder, Pesquisador, Aprendiz e Colaborador. A razão dos autores para construí-los é a parte útil. Frameworks existentes ([[tpack|conhecimento tecnológico, pedagógico]], [[samr-model|SAMR]]) e padrões para educadores (ISTE, UNESCO, DigCompEdu) tratam de professores da [[k-12|educação básica]] ou cobrem apenas a dimensão do ensino.
 
 Para quem desenvolve docentes, isso reenquadra o pedido. Um departamento que pede uma oficina de IA para seus instrutores está perguntando sobre um de seis papéis. Os coordenadores do mesmo departamento tomam decisões de nível de programa, seus pesquisadores escrevem com essas ferramentas e seus líderes aprovam compras. Uma sessão não consegue servir a todos eles, e fingir o contrário é como um programa termina com alta frequência e nenhuma mudança na prática.
 
@@ -136,4 +137,4 @@ Resistência é uma lacuna de conhecimento a ser preenchida. A aversão ao risco
 
 ## Para onde ir a seguir
 
-A contraparte voltada aos estudantes é [[incorporating-ai-literacy]], e [[ai-literacy-evidence]] cobre quão sólida é essa base de evidências sobre letramento. Para o resumo da pesquisa voltado a instrutores, veja [[top-10-findings-ai-education-instructors]]; [[teacher-ai-competency|Competência Docente em IA]] e [[educational-development|Desenvolvimento Docente]] trazem o material de framework, e [[course-ai-policy]] é o documento que a maior parte desse trabalho de desenvolvimento acaba produzindo.
+A contraparte voltada aos estudantes é [[incorporating-ai-literacy|como devo incorporar a alfabetização em IA no meu curso?]], e [[ai-literacy-evidence|quais são as evidências sobre intervenções de alfabetização em IA no ensino superior?]] cobre quão sólida é essa base de evidências sobre letramento. Para o resumo da pesquisa voltado a instrutores, veja [[top-10-findings-ai-education-instructors|quais são os 10 principais achados da pesquisa em IA]]; [[teacher-ai-competency|Competência Docente em IA]] e [[educational-development|Desenvolvimento Docente]] trazem o material de framework, e [[course-ai-policy|como escrevo uma política de IA para o curso]] é o documento que a maior parte desse trabalho de desenvolvimento acaba produzindo.

@@ -76,7 +76,7 @@ Mások a polgári ügyet nyomják: hogy a domináns használati minta feláldozz
 
 A közös lépés az, hogy az elfogadást technikai, nem politikai és filozófiai döntésként kezeljük. A közös követelés az, hogy az oktatás maga szabja meg napirendjét. Ahol a kritikák eltérnek, az az, mi legyen a jelenlegi szerkezet helyett: az enaktivista elképzelések a megtestesült részvétel helyreállítását, a kritikai pedagógiai elképzelések a hatalom láthatóvá tételét, az infrastruktúraelméletek a szelekció vitathatóvá tételét, a fenntarthatósági elképzelések pedig a tartós tanulási érték hatékonyság elé sorolását kívánják ([[komodromos-generative-ai-pedagogical-sustainability-2026|Komodromos (2026)]]).
 
-Ezek az érvek feszültségben állnak a terület önmagával szembeni bírálatával is. A [[limitations-in-aied-research]] oldalon dokumentált módszertani problémák — a puffult metaanalitikus hatásméretek, a konstruktum-inkoherencia, az eredmények gyors elavulása — a bizonyítékok minőségéről szólnak. Ezek az érvek arról szólnak, milyen célokat szolgálnak a bizonyítékok. Egy alapos tanulmány rossz kérdésre nem válaszol rájuk.
+Ezek az érvek feszültségben állnak a terület önmagával szembeni bírálatával is. A [[limitations-in-aied-research|az AIED-kutatás korlátai]] oldalon dokumentált módszertani problémák — a puffult metaanalitikus hatásméretek, a konstruktum-inkoherencia, az eredmények gyors elavulása — a bizonyítékok minőségéről szólnak. Ezek az érvek arról szólnak, milyen célokat szolgálnak a bizonyítékok. Egy alapos tanulmány rossz kérdésre nem válaszol rájuk.
 
 ## Következmények a gyakorlatra
 

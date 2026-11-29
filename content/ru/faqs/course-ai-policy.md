@@ -1,8 +1,9 @@
 ---
 title: "Как написать политику использования ИИ в курсе и донести её до студентов?"
 created: "2026-10-13T13:47:00-04:00"
-updated: "2026-11-15T15:52:51-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
+connected_podcasts: [design-dont-detect]
 weight: 70
 type: faq
 foundations: [academic-integrity, framing-ai-use-for-students, reducing-ai-misuse]
@@ -14,7 +15,7 @@ level: [higher ed, secondary]
 methods: [qualitative-research]
 institutions: [educational-policy-ai]
 translation_of: faqs/course-ai-policy
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:49:27-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -163,4 +164,4 @@ ai_assist:
 
 ## Куда идти дальше
 
-Управление, политика в отношении данных, закупки и циклы проверки относятся к [[institutional-ai-policy|How Do We Write and Implement an Institutional AI Policy?]]; предписанные институциональные и окружные правила находятся в [[educational-policy-ai]] и [[governance|управлении]]. Перестройка задания так, чтобы оценка по-прежнему поддерживала защитимо обоснованный вывод, — это [[redesign-assessment-ai-era]], аргумент о принуждении — в [[reduce-ai-cheating]], решение о детекторах — в [[should-we-use-ai-detectors]], а схема меток — в [[ai-assessment-scale-reform]].
+Управление, политика в отношении данных, закупки и циклы проверки относятся к [[institutional-ai-policy|How Do We Write and Implement an Institutional AI Policy?]]; предписанные институциональные и окружные правила находятся в [[educational-policy-ai|политика в области образовательного ИИ]] и [[governance|управлении]]. Перестройка задания так, чтобы оценка по-прежнему поддерживала защитимо обоснованный вывод, — это [[redesign-assessment-ai-era|как переработать оценивание так, чтобы оценка по-прежнему говорила мне нечто защитимое о том, что студент знает или умеет?]], аргумент о принуждении — в [[reduce-ai-cheating|как я могу снизить списывание с ИИ в своём курсе?]], решение о детекторах — в [[should-we-use-ai-detectors|стоит ли использовать детекторы ИИ?]], а схема меток — в [[ai-assessment-scale-reform|Perkins et al. (2026)]].

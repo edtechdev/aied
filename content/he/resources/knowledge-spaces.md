@@ -46,4 +46,4 @@ ai_assist:
 
 ## מושגים מחוברים
 
-[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design]], [[intelligent-tutoring]]
+[[adaptive-learning|למידה מסתגלת]], [[knowledge-graph|גרף ידע]], [[assessment|הערכה]], [[personalized-learning|למידה מותאמת אישית]], [[learning-analytics|אנליטיקת למידה]], [[curriculum-design|עיצוב תוכנית לימודים]], [[intelligent-tutoring|חונך אינטליגנטי]]

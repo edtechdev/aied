@@ -1,16 +1,17 @@
 ---
 title: "Wie soll ich KI-Kompetenz in meinen Kurs einbringen?"
 created: "2026-08-24T09:50:00-04:00"
-updated: "2026-11-15T15:44:25-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 type: faq
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
+connected_podcasts: [friction-is-your-friend]
 weight: 86
 foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
 level: [higher ed]
 audience: [instructors, instructional designers]
 translation_of: faqs/incorporating-ai-literacy
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:39:42-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -68,7 +69,7 @@ Das Muster, um das sich eine Aufgabe bauen lässt, ist plausibel, aber unvollkom
 
 Behandeln Sie das als eine Kompetenz, die Sie vermitteln, denn sie kommt nicht mit dem Fachwissen mit. In der Synthese zur Informatikbildung schnitten Studierende signifikant *schlechter* darin ab, KI-generierten Code zu korrigieren, als bei traditionellen [[summative-assessment|Prüfungs]]aufgaben zum Programmieren. Das ist ein direkter Beleg dafür, dass sich die Bewertung und Reparatur von Ausgaben nicht automatisch aus allgemeiner fachlicher Fähigkeit überträgt und dass Studierende ohne Anleitung fehlerhafte Arbeit erneut einreichen, ohne es zu merken. Die Übersichtsarbeit fügt das in ihr VIE-Rahmenwerk ein (Verification, Implementation, Equity) und argumentiert, dass kritische Auseinandersetzung ein bewerteter, beobachtbarer Bestandteil studentischer Arbeit sein sollte, und nennt sie „the common mechanism linking every effective intervention in the corpus."
 
-Die praktische Version: eine Rasterzeile für den Fehler, den Sie erwartet haben, dass sie ihn finden, eine für die Reparatur, eine für die Begründung. Wenn die Kritik keine Punkte trägt, bekommt sie drei Sätze auf dem Weg zur Tür.
+Die praktische Version: eine [[rubrics|Rasterzeile]] für den Fehler, den Sie erwartet haben, dass sie ihn finden, eine für die Reparatur, eine für die Begründung. Wenn die Kritik keine Punkte trägt, bekommt sie drei Sätze auf dem Weg zur Tür.
 
 ## Machen Sie es spezifisch für Ihr Fach, und wiederholen Sie es
 
@@ -160,4 +161,4 @@ Zuversicht ist ein brauchbarer Stellvertreter. Selbstauskunft und Leistung diver
 
 ## Wohin als Nächstes
 
-[[ai-literacy-evidence|What is the evidence on AI literacy interventions in higher education?]] ist die ehrliche Einschätzung, wie stark diese Basis ist und wo sie dünn wird. [[how-ai-impacts-students]] behandelt die studentische Seite, [[verify-ai-output]] behandelt die Prüfgewohnheit, die Studierende brauchen, und [[ai-literacy-assessment-misalignment]] ist der Ort, an den Sie gehen, wenn Sie das Maß bauen statt die Lektion. [[cognitive-offloading|Kognitive Auslagerung]] erklärt den Mechanismus unter der Regel des vorherigen Festlegens.
+[[ai-literacy-evidence|What is the evidence on AI literacy interventions in higher education?]] ist die ehrliche Einschätzung, wie stark diese Basis ist und wo sie dünn wird. [[how-ai-impacts-students|Wie beeinflusst KI Studierende?]] behandelt die studentische Seite, [[verify-ai-output|Wie lehre ich Studierende, KI-Ausgaben zu verifizieren?]] behandelt die Prüfgewohnheit, die Studierende brauchen, und [[ai-literacy-assessment-misalignment|Zhang (2026)]] ist der Ort, an den Sie gehen, wenn Sie das Maß bauen statt die Lektion. [[cognitive-offloading|Kognitive Auslagerung]] erklärt den Mechanismus unter der Regel des vorherigen Festlegens.

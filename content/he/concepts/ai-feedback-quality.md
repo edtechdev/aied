@@ -30,7 +30,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, formative-assessment, automated-assessment, feedback, ai-literacy, cognitive-offloading, bias-mitigation, automated-essay-scoring, assessment-validity, writing-education, higher-ed, teacher-role, feedback-literacy, ai-sycophancy, trust-calibration]
-connected_articles: [lu-ai-mediated-feedback-feedbackwriter-rct-2026, xin-auditable-automated-essay-scoring-2026, mihaylova-llm-feedback-live-programming-course-2026, wu-lam-genai-writing-assessment-professors-2026, genai-l2-written-feedback-scoping-review-2026, ai-feedback-violin-intonation-2026, wraft-automated-writing-evaluation-argumentative-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, luo-eaton-ai-student-feedback-ethics-2026, coach-not-crutch-ai-writing, zhao-learnlens-feedback-educators-loop, melo-llm-classroom-observation-teach-2026, learner-centered-feedback-ai, ai-generated-feedback-higher-ed, teaching-feedback-classification-benchmark, becerra-aicofe-feedback-2026, cong-confidence-asag-2026, choi-anchor-aes-prompting-2025, ai-assistance-discretionary-feedback, sequenced-ai-feedback-learning, eduframetrap-llm-sycophancy-educational-safety, contextual-sycophancy-ai-literacy, genai-educational-outcomes-meta-analysis, marked-pedagogies-linguistic-bias-writing-feedback, gpt4-feedback-student-activation-2026, reddig-maclellan-personalized-feedback-llm-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, teacher-ai-literacy-prompt-feedback-quality-2026, perceptions-teacher-vs-ai-feedback-bias-2026, peer-group-vs-ai-feedback-2026, ai-assisted-physics-lab-report-assessment-2026, llm-feedback-focus-adaptivity-student-writing-2026, risk-adaptive-genai-feedback-programming-2026, real-time-ai-feedback-technical-skills-2026, teacher-vs-ai-peer-feedback-l2-writing-2026, nazaretsky-feedback-source-bias-2025, intelligent-tutoring-mathematics-education-review-2026, agent-type-feedback-style-self-directed-learning-2026, when-students-prefer-ai-scoring-feedback-2026, lin-rag-lesson-generation-tutor-training-2026, evidence-grounded-framework-ai-generated-educational-feedback-2026, llm-feedback-handwritten-mathematics-exam-performance-2026, liu-educational-sycophancy-2026, kim-ai-simbot-nursing-communication-2026, al-washahi-ai-adaptive-feedback-meta-analysis-2026]
+connected_articles: [lu-ai-mediated-feedback-feedbackwriter-rct-2026, xin-auditable-automated-essay-scoring-2026, mihaylova-llm-feedback-live-programming-course-2026, wu-lam-genai-writing-assessment-professors-2026, genai-l2-written-feedback-scoping-review-2026, ai-feedback-violin-intonation-2026, wraft-automated-writing-evaluation-argumentative-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, luo-eaton-ai-student-feedback-ethics-2026, coach-not-crutch-ai-writing, zhao-learnlens-feedback-educators-loop, melo-llm-classroom-observation-teach-2026, learner-centered-feedback-ai, ai-generated-feedback-higher-ed, teaching-feedback-classification-benchmark, becerra-aicofe-feedback-2026, cong-confidence-asag-2026, choi-anchor-aes-prompting-2025, ai-assistance-discretionary-feedback, sequenced-ai-feedback-learning, eduframetrap-llm-sycophancy-educational-safety, contextual-sycophancy-ai-literacy, genai-educational-outcomes-meta-analysis, marked-pedagogies-linguistic-bias-writing-feedback, gpt4-feedback-student-activation-2026, reddig-maclellan-personalized-feedback-llm-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, teacher-ai-literacy-prompt-feedback-quality-2026, perceptions-teacher-vs-ai-feedback-bias-2026, peer-group-vs-ai-feedback-2026, ai-assisted-physics-lab-report-assessment-2026, llm-feedback-focus-adaptivity-student-writing-2026, risk-adaptive-genai-feedback-programming-2026, real-time-ai-feedback-technical-skills-2026, teacher-vs-ai-peer-feedback-l2-writing-2026, nazaretsky-feedback-source-bias-2025, intelligent-tutoring-mathematics-education-review-2026, agent-type-feedback-style-self-directed-learning-2026, when-students-prefer-ai-scoring-feedback-2026, lin-rag-lesson-generation-tutor-training-2026, evidence-grounded-framework-ai-generated-educational-feedback-2026, llm-feedback-handwritten-mathematics-exam-performance-2026, liu-educational-sycophancy-2026, kim-ai-simbot-nursing-communication-2026, al-washahi-ai-adaptive-feedback-meta-analysis-2026, sharmin-micro-level-ai-feedback-studychat-tutoring-2026, yap-liu-ai-hybrid-feedback-performance-2026]
 connected_resources: [my-essay-feedback]
 ---
 
@@ -78,12 +78,12 @@ connected_resources: [my-essay-feedback]
   [[ai-generated-feedback-higher-ed|מחקרים בהשכלה הגבוהה]] מוצאים שמשוב
   המיוצר-על-ידי-בינה-מלאכותית נחווה כקביל ותומך — דומה למשוב מורה. אך קבילות
   אינה מבטיחה יעילות למידה. [[meta-analysis-systematic-review|סקירה שיטתית]] מונחית-PRISMA של 42 מחקרים אמפיריים
-  (2023–2025) מוצאת גם שציון ומשוב [[llm]] תלויים-במשימה — מתאימים
+  (2023–2025) מוצאת גם שציון ומשוב [[llm|מודלי שפה גדולים]] תלויים-במשימה — מתאימים
   למדרגי-אדם בתשובות קצרות וממוסגרות היטב עם [[rubrics|רובריקות]] מפורטות אך נחלשים בעבודה
   מורכבת, פתוחה או [[multilingual-learning|רב-לשונית]], עם משוב שלפעמים גנרי
   מדי או שאינו מיושר עם הציון — ומזהים את איכות ההנחיה, פירוט הרובריקה, גרסת
   המודל ושפת ההערכה כגורמים הדומיננטיים של איכות הציון והמשוב
-  ([[jukiewicz-chatgpt-teacher-assessment-feedback-2026]]).
+  ([[jukiewicz-chatgpt-teacher-assessment-feedback-2026|Jukiewicz and Wyrwa, 2026]]).
 - **חומרי שיעור המיוצרים-על-ידי-מודל-שפה התאימו לאלה שנוצרו-על-ידי-אדם — כאשר
   היה משוב.**
   [[lin-rag-lesson-generation-tutor-training-2026|לין ושות' (2026)]] ייצרו שיעורי
@@ -138,7 +138,7 @@ connected_resources: [my-essay-feedback]
   למפלה ([[marked-pedagogies-linguistic-bias-writing-feedback|טאן, פאלן ודמסזקי
   (2026)]]).
 
-- **מחזור משוב דקדוקי ותיקון הזיז כתיבה, ביטחון ומודעות מטא-לשונית.** [[wordofa-genai-grammar-instruction-efl-2026|Wordofa and Abo (2026)]] מצאו שתנאי טיוטה–רפלקציה–תיקון בסיוע AI גבר על הוראה קונבנציונלית בכל חמשת ממדי הכתיבה לאחר כיוונון ציוני קדם (F(5, 77) = 20.885, אטא-בריבוע חלקי = 0.576), עם [[self-efficacy]] בכתיבה באטא-בריבוע חלקי = 0.254.
+- **מחזור משוב דקדוקי ותיקון הזיז כתיבה, ביטחון ומודעות מטא-לשונית.** [[wordofa-genai-grammar-instruction-efl-2026|Wordofa and Abo (2026)]] מצאו שתנאי טיוטה–רפלקציה–תיקון בסיוע AI גבר על הוראה קונבנציונלית בכל חמשת ממדי הכתיבה לאחר כיוונון ציוני קדם (F(5, 77) = 20.885, אטא-בריבוע חלקי = 0.576), עם [[self-efficacy|יעילות עצמית]] בכתיבה באטא-בריבוע חלקי = 0.254.
 
 - **משוב ציון אוטומטי:** מחקר
   [[automated-assessment|הציון האוטומטי]] ו[[formative-assessment|ההערכה העיצובית]]
@@ -326,7 +326,7 @@ connected_resources: [my-essay-feedback]
 איכות המשוב של בינה מלאכותית עושה ממדים מרובים הנכלסים במאגר הידע:
 
 - **דיוק:** האם המשוב מזהה נכון שגיאות וחוזקות?
-  ([[automated-assessment|הציון האוטומטי]], [[automated-essay-scoring]])
+  ([[automated-assessment|הציון האוטומטי]], [[automated-essay-scoring|ציון אוטומטי של חיבורים]])
 - **שחזוריות הראיות:** האם המערכת יכולה למעשה להגיע לראיות שהיא שופטת?
   [[ai-assisted-physics-lab-report-assessment-2026|אברו, סטארי ומרטי (2026)]] מפרידים
   ראיות הנוכחות-בהגשה מראיות הזמינות-לאחר-עיבוד — משוואה, גרף או יחידה עשויים
@@ -334,7 +334,7 @@ connected_resources: [my-essay-feedback]
   והופכים שחזור לממד איכות נבדל מדיוק או כיול. תגובתם היא לדרוש שכל ציון יצטט
   ראיה קונקרטית מהדוח, כדי שתצפית שלא ניתנת-מעקב-חזרה לטקסט תיראה כבלתי-נתמכת.
 - **תועלתיות:** האם המשוב מנחה שיפור? ([[feedback|לולאת משוב]],
-  [[becerra-aicofe-feedback-2026]])
+  [[becerra-aicofe-feedback-2026|Becerra (2026)]])
 - **עיתוייות:** האם המשוב נמסר כאשר הלומד יכול לפעול עליו?
   ([[formative-assessment|ההערכה העיצובית]])
 - **ניתנות-אימון:** האיכות מוגבלת על-ידי הנתונים המתויגים שעליהם אומנה המערכת, והסימון המומחי הוא המקום שבו התקציב הזה מושקע בפועל. [[xu-automated-feedback-tutor-training-2025|Xu, Lin, Wu, Aleven and Koedinger (2025)]] תקפו זאת באימון חונכים, שבו יש לזהות שבח מכוון-מאמץ, מכוון-תוצאה ומכוון-אדם בתשובות פתוחות. לאחר כיוון-עדין על 520 דוגמאות מורחבות-GPT-4o שצמחו מ‑13 סימונים אמיתיים, מודל קטן הרוויח F2 +20.5% בשבח מאמץ ו‑+17.3% בשבח תוצאה. המנגנון קרוב לזיקוק ידע מאשר להגברה קלאסית, והרווח הועבר לקטגוריית שבח שמעולם לא אומן עליה (F2 +16.5%), וזו הראיה שהוא מכליל.

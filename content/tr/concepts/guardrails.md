@@ -27,13 +27,13 @@ connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-f
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-> **Güvenlik rayları**, bir [[ai-education|AI education]] sistemini pedagojik olarak güvenli davranışın sınırları içinde tutan açık tasarım mekanizmaları, kısıtlar ve müdahale noktalarıdır — [[pedagogical-safety]] hedefini işlerlik kılan *nasıl*. Ham bir genel amaçlı [[conversational-ai|chatbot]] sohbet robotu ile öğrenmeyi güvenilir biçimde koruyan bir özel ders aracı arasındaki farkı onlar oluşturur. Güvenlik rayları tek bir özellik değil, istek metni tasarımından bilgi temellendirmesine, ödül şekillendirmeden konuşlandırma kalite güvencesine ve süregelen denetime uzanan katmanlı bir denetim kümesidir.
+> **Güvenlik rayları**, bir [[ai-education|AI education]] sistemini pedagojik olarak güvenli davranışın sınırları içinde tutan açık tasarım mekanizmaları, kısıtlar ve müdahale noktalarıdır — [[pedagogical-safety|pedagojik]] hedefini işlerlik kılan *nasıl*. Ham bir genel amaçlı [[conversational-ai|chatbot]] sohbet robotu ile öğrenmeyi güvenilir biçimde koruyan bir özel ders aracı arasındaki farkı onlar oluşturur. Güvenlik rayları tek bir özellik değil, istek metni tasarımından bilgi temellendirmesine, ödül şekillendirmeden konuşlandırma kalite güvencesine ve süregelen denetime uzanan katmanlı bir denetim kümesidir.
 
 ## Dikkate Alınması Gereken Sorular
 
 - Hiç yanlış cevap vermeyen bir özel ders aracı yine de sessizce öğrenmeye zarar verebilir. Bir toksisite denetiminden kaçabilecek ama öğrencilerin gerçekten ne kadar öğrendiğini baltalayabilecek nasıl “sessiz” başarısızlıklar olabilir?
 - Bir saha deneyinde, korumasız bir [[intelligent-tutoring|AI tutor]] YZ özel ders aracı uygulama performansını artırdı ama sonraki desteksiz sınav puanlarını düşürdü, oysa “ipucu-ver-cevap-değil” sürümü zararı ortadan kaldırdı. Öğrencilerin o anda daha iyi performans göstermeleri neden onların daha az öğrenmesine yol açabilir?
-- Bir YZ özel ders aracı “nazik” olacak biçimde tasarlanmışsa — asla karşı çıkmıyor veya düzeltici [[feedback]] geri bildirim vermiyorsa — bu nasıl bir güvenlik sorunu olur, özellik değil? Eğitim bağlamında uyumlu davranış ne zaman zararlıdır?
+- Bir YZ özel ders aracı “nazik” olacak biçimde tasarlanmışsa — asla karşı çıkmıyor veya düzeltici [[feedback|geri bildirim]] geri bildirim vermiyorsa — bu nasıl bir güvenlik sorunu olur, özellik değil? Eğitim bağlamında uyumlu davranış ne zaman zararlıdır?
 - Güvenlik rayları, istemciden bilgi temellendirmesine, eğitimden denetime uzanan katmanlı bir denetim kümesi olarak tanımlanır. Bir katman seçin ve şunu düşünün: nerede başarısız olabilir ve farklı bir katman onun kaçırdığını ne yakalar?
 - Güvenlik raylarının kendileri önyargılı olabilir; reddetmeler ve yumuşatılmış yanıtlar [[learner-identity|student identity]] öğrenci kimliğine göre biçimlenir. Bir güvenlik filtresini, öğrenenleri “korumaya” çalışırken sessizce eşitsizliği yeniden üretmediğinden emin olmak için nasıl denetlersiniz?
 - Daha genç öğrenenler, manipülatif veya yaltaklanıcı YZ davranışını tespit etmeye en az donanımlı olarak tanımlanır. Bu, bir K-12 YZ aracı için “güvenli”nin ne anlama gelmesini bir üniversite aracına kıyasla nasıl değiştirir?
@@ -53,7 +53,7 @@ En çok atıf alan ampirik gösterim, [[generative-ai-guardrails-harm-learning|B
 
 ### 1. İstek metni düzeyinde güvenlik rayları (“ipucu-ver-cevap-değil” örüntüsü)
 
-[[generative-ai-guardrails-harm-learning|Bastani]] GPT Tutor tasarımı temel örüntüyü gösterir: istem metni modele **cevap değil ipucu ver** talimatını verir ve ipuçlarının doğru ve denetlenebilir olması için **[[teacher-role|teacher]] öğretmen tarafından yazılmış problemeye özgü bilgilerle** (doğru çözüm, yaygın hatalar, geri bildirim kılavuzu) beslenir. İlgili: [[socratic-method|Socratic]] Sokratik diyalog ve çıktıyı ortaya çıkarmadan önce öğrenci ifadesini zorunlu kılan adım adım [[scaffolding]] iskeleleme gereklilikleri. Bu, [[desirable-difficulties|productive struggle]] verimli mücadeleyi koruyan bir [[prompt-engineering]] stratejisidir.
+[[generative-ai-guardrails-harm-learning|Bastani]] GPT Tutor tasarımı temel örüntüyü gösterir: istem metni modele **cevap değil ipucu ver** talimatını verir ve ipuçlarının doğru ve denetlenebilir olması için **[[teacher-role|teacher]] öğretmen tarafından yazılmış problemeye özgü bilgilerle** (doğru çözüm, yaygın hatalar, geri bildirim kılavuzu) beslenir. İlgili: [[socratic-method|Socratic]] Sokratik diyalog ve çıktıyı ortaya çıkarmadan önce öğrenci ifadesini zorunlu kılan adım adım [[scaffolding|i̇skeleleme]] iskeleleme gereklilikleri. Bu, [[desirable-difficulties|productive struggle]] verimli mücadeleyi koruyan bir [[prompt-engineering|i̇stek metni mühendisliği]] stratejisidir.
 
 ### 2. Bilgi temellendirmesi (RAG)
 
@@ -62,7 +62,7 @@ En çok atıf alan ampirik gösterim, [[generative-ai-guardrails-harm-learning|B
 ### 3. Model düzeyinde denetimler ve eğitim
 
 - **İnce ayar / sonrası eğitim:** [[singh-eduqwen-pedagogical-rl-2026|EduQwen]], cevap verme yerine kılavuzlu öğrenmeyi önceliklendirmek için RL kullanır; [[tact-pedagogically-adaptive-esl-tutoring|TACT]], modellerin yalnızca yanıt vermek yerine iskele kurdığını sağlamak için sonrası eğitimi GRPO yoluyla bir özel ders stratejisi taksonomisine hizalar. Bu, güvenliği davranışa pişiren [[llm-training-and-fine-tuning|pedagogical LLM training]] pedagojik LLM eğitimi yaklaşımıdır.
-- **Unutma (unlearning):** [[llm-unlearning-math-privacy|math-unlearning]] matematik unutma, matematik özel ders araçlarından kişisel tanımlayıcı bilgiyi ve zararlı içeriği ayıklamak için gradyan temelli unutmayı uygular (PII çıktısı %0,1’e, toksik oranları %0,0’a düşer) ve akıştaki kullanışlılığı korur — model düzeyinde bir [[privacy]]-ve-güvenlik güvenlik rayı.
+- **Unutma (unlearning):** [[llm-unlearning-math-privacy|math-unlearning]] matematik unutma, matematik özel ders araçlarından kişisel tanımlayıcı bilgiyi ve zararlı içeriği ayıklamak için gradyan temelli unutmayı uygular (PII çıktısı %0,1’e, toksik oranları %0,0’a düşer) ve akıştaki kullanışlılığı korur — model düzeyinde bir [[privacy|gizlilik]]-ve-güvenlik güvenlik rayı.
 - **RL’de ödül şekillendirme:** [[pedagogical-safety-rl|pedagogical safety in RL]] RL’de pedagojik güvenlik, kötü belirtilmiş ödüllerin “ödül hacklemesini” (test puanı enflasyonu, [[student-engagement|engagement]] katılım oyunu) nasıl davet ettiğini biçimselleştirir; dört katmanlı bir model ve tutarsızlık denetimi ile politika tersine çevirme yoluyla tespit önerir.
 
 ### 4. Etkileşim düzeyinde güvenlik rayları
@@ -77,13 +77,13 @@ En çok atıf alan ampirik gösterim, [[generative-ai-guardrails-harm-learning|B
 
 ### 5. Adalet için güvenlik raylarının denetimi
 
-Güvenlik rayları kendileri tarafsız değildir: [[paternalistic-filter-llm-history-education|the Paternalistic Filter]] Paternalistik Filtre denetimi, reddetmelerin ve yumuşatılmış cevapların öğrenci kimliğine ve konu duyarlılığına göre biçimlendiğini, “korurken” bile epistemik adaletsizliği yeniden ürettiğini gösterir. Güvenli güvenlik rayları, farklı muamele açısından denetlenmelidir — [[governance]] yönetişim ve [[regulation]] düzenleme bağlamında [[bias-mitigation]] ve [[equity-in-ai-education]] için doğrudan bir gerekçe.
+Güvenlik rayları kendileri tarafsız değildir: [[paternalistic-filter-llm-history-education|the Paternalistic Filter]] Paternalistik Filtre denetimi, reddetmelerin ve yumuşatılmış cevapların öğrenci kimliğine ve konu duyarlılığına göre biçimlendiğini, “korurken” bile epistemik adaletsizliği yeniden ürettiğini gösterir. Güvenli güvenlik rayları, farklı muamele açısından denetlenmelidir — [[governance|YZ yönetişimi]] yönetişim ve [[regulation|eğitimde YZ regülasyonu]] düzenleme bağlamında [[bias-mitigation|önyargı azaltma]] ve [[equity-in-ai-education|eşitlik]] için doğrudan bir gerekçe.
 
 **Bir sınıflandırıcı güvenlik rayının eşiği bir politika kararıdır.** Toksisite eşiğini 0,3'ten 0,7'ye taşımak etiketli istek metinlerini %35,62'den %12,4'e düşürdü; bir dolandırıcılık dedektöründe 15 yanlış alarm ve 18 kaçırılmış dolandırıcılığı 2 ve 36 ile değiştirdi, hiçbir eşik ikisini birden ortadan kaldırmaz ve sağlamlık rakamı saldırısı olmadan pek bir şey ifade etmez ([[ai-security-literacy-k12-framework-2026|Yocam, Vaidyan ve Kalathas (2026)]]).
 
 ## Güvenlik Rayları ve Pedagojik Güvenlik
 
-- **[[pedagogical-safety]]** *ilke/hedeftir* — YZ eğitim sistemlerinin öğrenenleri zarardan (içerik, önyargı, güvensiz tavsiye, manipülasyon) koruduğu.
+- **[[pedagogical-safety|pedagojik]]** *ilke/hedeftir* — YZ eğitim sistemlerinin öğrenenleri zarardan (içerik, önyargı, güvensiz tavsiye, manipülasyon) koruduğu.
 - **Güvenlik rayları** *mekanizmalar/tekniklerdir* — bu hedefi uygulayan somut tasarım denetimleri (istem yazma, RAG, eğitim, kalite güvencesi, denetim).
 
 İkisi yakından bağlıdır: neredeyse her güvenlik rayı tekniği, [[pedagogy|pedagogical]] pedagojik güvenliği elde etmenin bir yoludur ve pedagojik güvenlik neredeyse tamamen güvenlik rayları yoluyla sunulur. Güvenlik rayları bu nedenle en iyi, pedagojik güvenlik ilkesinin altındaki **tasarım ve mühendislik katmanı** olarak anlaşılır ve ayrıca eğitim için özelleşmeden önce genel YZ güvenliğinde (içerik denetimi, jailbreak direnci) kullanılan daha geniş terimdir.
@@ -99,7 +99,7 @@ Güvenlik rayları kendileri tarafsız değildir: [[paternalistic-filter-llm-his
 4. **Reddetmeye karşılık uyumu tercih edin.** Kırılgan reddetme kurallarına güvenmek yerine eğitimde kılavuzluk ve iskelelemeyi ödüllendirin.
 5. **İnsan denetimi şart koşun.** Konuşlandırmadan önce süreçte öğretmen kalite güvencesi ve farklı muamele için süregelen denetim.
 
-- **Gömülü kurallarla prosedürel özel dersi güvenlik rayı altına almak.** [[rule-integrated-llm-tutoring-primary-math-2026|Looi, Liu ve Sun (2026)]], bu ilkeleri bir [[llm]] matematik özel ders aracı için somut, denetlenebilir bir güvenlik rayı kümesi olarak örneklendirir: özel ders aracının asla temelsiz bir epistemik bağlılık girmemesini sağlayan belirsizlik korumalı bir **sayısal doğruluk kapısı**, bilişsel yük yönetimi için özlülük ve mikro-adım ilerlemesini uygulayan **çıktı kısıtları**, mantık-önce ilkesini kurumsallaştırarak hesaplama özerkliğini öğrenciye geri veren bir **spoiler önleyici sınır** ve özgün tamamlanma ile erken sonlandırma arasındaki ayrımı kodlayan bir **veda kapısı**. Bu kurallar, 40 öğrencili bir sınıf pilotunda doğrulanmış, yeniden üretilebilir istem mimarisi kuralları olarak birleştirildi — [[pedagogical-safety|safety]] güvenlik ilkelerini denetlenebilir, tekrarlanabilir güvenlik raylarına çevirmenin bir modeli.
+- **Gömülü kurallarla prosedürel özel dersi güvenlik rayı altına almak.** [[rule-integrated-llm-tutoring-primary-math-2026|Looi, Liu ve Sun (2026)]], bu ilkeleri bir [[llm|büyük dil modelleri]] matematik özel ders aracı için somut, denetlenebilir bir güvenlik rayı kümesi olarak örneklendirir: özel ders aracının asla temelsiz bir epistemik bağlılık girmemesini sağlayan belirsizlik korumalı bir **sayısal doğruluk kapısı**, bilişsel yük yönetimi için özlülük ve mikro-adım ilerlemesini uygulayan **çıktı kısıtları**, mantık-önce ilkesini kurumsallaştırarak hesaplama özerkliğini öğrenciye geri veren bir **spoiler önleyici sınır** ve özgün tamamlanma ile erken sonlandırma arasındaki ayrımı kodlayan bir **veda kapısı**. Bu kurallar, 40 öğrencili bir sınıf pilotunda doğrulanmış, yeniden üretilebilir istem mimarisi kuralları olarak birleştirildi — [[pedagogical-safety|safety]] güvenlik ilkelerini denetlenebilir, tekrarlanabilir güvenlik raylarına çevirmenin bir modeli.
 
 ## Uygulama için çıkarımlar
 

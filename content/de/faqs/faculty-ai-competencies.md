@@ -1,15 +1,16 @@
 ---
 title: "Welche Kompetenzen braucht die Fakultät in Bezug auf KI?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-11-15T15:46:13-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 type: faq
 connected_faqs: [faculty-development-ai, ai-save-instructor-time, top-10-findings-ai-education-instructors]
+connected_podcasts: [orchestrators-not-sages]
 weight: 70
 foundations: [ai-literacy, educational-development, teacher-role, teacher-ai-competency]
 audience: [faculty developers, instructors]
 level: [adult learning]
 translation_of: faqs/faculty-ai-competencies
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-28T19:00:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -64,7 +65,7 @@ Eine Umfrage lässt sich sogar zu gut vorhersagen. [[moreira-choez-explainable-m
 
 Die Forschung zu [[agentic-ai|Multiagenten]]-Workflows von Lehrkräften liefert einen zweiten Grund zu testen statt zu fragen: Systemdenken, pädagogische Überzeugungen und [[self-efficacy|Selbstwirksamkeit]] wirken bei der KI-Integration zusammen, sodass dieselbe Sitzung bei zwei Fakultätsangehörigen mit demselben fachlichen Hintergrund unterschiedlich ankommt. Das spricht für differenzierte Programme und gegen den Einheitsworkshop, den die meisten Institutionen anbieten.
 
-Die billige Version der Leistungsbewertung ist eine Aufgabe, kein Instrument. Bitten Sie jede Teilnehmerin und jeden Teilnehmer, eine Aufgabe mitzubringen, sie während der Sitzung mit dem Modell zu überarbeiten und die Überarbeitung dann einer Kollegin zu verteidigen: was sich geändert hat, was sie jetzt bewertet, wofür die studierende Person nicht mehr benotet werden kann. Das dauert zwanzig Minuten und sagt Ihnen mehr als jede Bewertungsskala am Tagesende.
+Die billige Version der Leistungsbewertung ist eine Aufgabe, kein Instrument. Bitten Sie jede Teilnehmerin und jeden Teilnehmer, eine Aufgabe mitzubringen, sie während der Sitzung mit dem Modell zu überarbeiten und die Überarbeitung dann einer Kollegin zu verteidigen: was sich geändert hat, was sie jetzt bewertet, wofür die studierende Person nicht mehr benotet werden kann. Das dauert zwanzig Minuten und sagt Ihnen mehr als jede Bewertungsskala am Tagesende. Eine Vergleichsvariante prüft dasselbe mit einem schärferen Kontrast: Bitten Sie die Teilnehmenden, eine Unterrichtsstunde zu planen, lassen Sie das Modell dieselbe Stunde entwerfen und dann Rechenschaft darüber ablegen, was sie beibehalten, geändert oder verworfen haben. [[yip-preservice-lesson-planning-genai-judgement-2026|Yip und Kolleginnen und Kollegen (2027)]] führten diese Abfolge mit 18 Lehramtsstudierenden durch und fanden drei stabile Muster — lehrkraftzentrierte Traditionalistinnen und Traditionalisten, selektive Kooperationswillige und aufstrebende Strateginnen und Strategen —, die mit Vorerfahrung und Überzeugungen dazu zusammenhingen, wessen Verantwortung eine Unterrichtsstunde ist, und nicht mit Prompt-Flüssigkeit. Zwei Einschränkungen zählen, wenn Sie sie übernehmen: Die Aufgabe liefert Belege für bewertendes Urteilen, aber keinen gemeinsamen Maßstab, an dem es zu messen wäre, und sie ist ein Forschungsinterviewprotokoll, kein validiertes Instrument.
 
 ## Erwarten Sie, dass die Schwachstelle die Integration ist
 
@@ -136,4 +137,4 @@ Widerstand ist eine Wissenslücke, die gefüllt werden muss. Risikoaversion sagt
 
 ## Wohin als Nächstes
 
-Das Gegenstück zur Studierendenperspektive ist [[incorporating-ai-literacy]], und [[ai-literacy-evidence]] behandelt, wie stark diese Evidenzbasis zur Kompetenz ist. Für die zusammenfassende Darstellung der Forschung für Lehrende siehe [[top-10-findings-ai-education-instructors]]; [[teacher-ai-competency|Teacher AI Competency]] und [[educational-development|Faculty Development]] enthalten das Framework-Material, und [[course-ai-policy]] ist das Dokument, das der größte Teil dieser Entwicklungsarbeit schließlich hervorbringt.
+Das Gegenstück zur Studierendenperspektive ist [[incorporating-ai-literacy|Wie soll ich KI-Kompetenz in meinen Kurs einbringen?]], und [[ai-literacy-evidence|Was belegen die Studien zu KI-Kompetenz-Interventionen in der Hochschulbildung?]] behandelt, wie stark diese Evidenzbasis zur Kompetenz ist. Für die zusammenfassende Darstellung der Forschung für Lehrende siehe [[top-10-findings-ai-education-instructors|Was sind die 10 wichtigsten Befunde aus der Forschung zu KI in der Bildung, die Lehrkräfte kennen sollten?]]; [[teacher-ai-competency|Teacher AI Competency]] und [[educational-development|Faculty Development]] enthalten das Framework-Material, und [[course-ai-policy|Wie schreibe ich eine Kurs-KI-Richtlinie]] ist das Dokument, das der größte Teil dieser Entwicklungsarbeit schließlich hervorbringt.

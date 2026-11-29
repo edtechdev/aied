@@ -41,7 +41,7 @@ membahas bagaimana inisiatif itu kemudian dibangun.
 Jalur empat langkah berjalan dari apakah pekerjaan itu layak dibangun, melalui jalur tinjauan yang
 dibutuhkannya, ke ekonomi build-buy-reuse, sampai enam pertanyaan yang memilih satu dari lima
 pendekatan beserta kontrol minimum pendekatan tersebut; ketika jawabannya tidak sejalan, yang paling
-ketat menang. Pendekatan-pendekatan itu membentuk spektrum dari [[vibe-coding]] sampai kerja multi-agen
+ketat menang. Pendekatan-pendekatan itu membentuk spektrum dari [[vibe-coding|vibe coding]] sampai kerja multi-agen
 di bawah gerbang manusia dan jejak audit, dibandingkan berdasarkan siapa yang membaca kodenya, apa
 yang dianggap verifikasi, data mana yang boleh disentuh pekerjaan itu, dan berapa biaya memilikinya.
 Bagian referensi menambahkan platform low-code dan enterprise, skenario pembangun, studi kasus, kasus
@@ -66,4 +66,4 @@ spesifikasi atau multi-agen, sehingga argumen untuk lebih banyak struktur bersan
 logika kepatuhan. Tidak ada lisensi penggunaan ulang yang dinyatakan. Situs saudara
 [campusdatagov.com](https://campusdatagov.com/) dan
 [campusairegistry.com](https://campusairegistry.com/) memuat bagian tata kelola data dan registri agen,
-jadi ini pintu masuk yang baik ke kerja [[educational-policy-ai]] tetapi bukan penggantinya.
+jadi ini pintu masuk yang baik ke kerja [[educational-policy-ai|kebijakan AI pendidikan]] tetapi bukan penggantinya.

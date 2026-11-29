@@ -44,7 +44,7 @@ connected_articles: [civic-education-ai-lesson-plans, nkalanga-digital-borders-c
 
 ## AI 如何在这个集群中显现
 
-- **在公民教育中，作为课程的生成者。** 一项对 310 份 AI 生成教案、对照 53 条公民课标准的分析发现，90% 指向低阶目标，94% 不含多元文化内容（[[civic-education-ai-lesson-plans]]）。失败之处不是事实错误，而是一种默认的教学法：模型复现了它所获得标准的最浅层读法。
+- **在公民教育中，作为课程的生成者。** 一项对 310 份 AI 生成教案、对照 53 条公民课标准的分析发现，90% 指向低阶目标，94% 不含多元文化内容（[[civic-education-ai-lesson-plans|Trust (2025)]]）。失败之处不是事实错误，而是一种默认的教学法：模型复现了它所获得标准的最浅层读法。
 - **在公民教育中，作为研究对象。** [[nkalanga-digital-borders-civic-literacy-2026|Nkalanga（2026）]]把南非的算法边界治理解读为一个公民素养问题，并由此推导出五项要求，说明公民需要理解自动化国家决策的什么。
 - **在管理中，作为一个课程问题。** [[csaszar-ai-management-education-2026|Csaszar 等（2026）]]通过基于价值的战略视角分析 AI 如何改变管理教育的目的，追问这项技术替代了哪些活动、补足了哪些活动。[[espino-ai-business-education-review-2026|Espino 与 Espino（2026）]]梳理了这一问题之前十年的工作，而 [[drummond-genai-business-schools-framework-2026|Drummond 与 Dale（2026）]]构建了一个由学生参与形成的框架，说明商学院应当如何应对。
 - **在管理中，作为一个评分问题。** [[mesny-innovative-assessment-grading-management-2026|Mesny（2026）]]把评估设计而非课程大纲视为变革发生之处。[[automated-scoring-marketing-posts-agreement-2026|对学生营销帖子的自动评分]]直接测量一致性与误差，这是该集群版本的[[assessment-validity|效度]]问题：一个与人类评分者一致的分数，未必是一个测量了预期学习的分数。
@@ -64,7 +64,7 @@ connected_articles: [civic-education-ai-lesson-plans, nkalanga-digital-borders-c
 
 另有两项研究检验心理学学生知道什么、如何判断。[[mental-health-literacy-students-llms-2026|Richter 及同事]]把 30 条心理健康陈述交给 150 名心理学学生，以及四个大语言模型各 80 次运行。[[reed-ai-literacy-ethical-judgment-scenarios-2026|Reed 及同事]]用六个情境小故事检验 AI 素养是否能预测 531 名本科生在应用情境下的伦理判断。
 
-其余研究关注的是普通意义上的学生。[[cognitive-psychology|认知心理学]]、[[developmental-psychology|发展心理学]]、[[motivation|动机]]与[[self-efficacy|自我效能]]是关于学习如何运作的页面，而不是关于心理学课如何被教授的页面。在一项模拟的 AI 辅助写作任务中，反馈素养是作文成绩唯一显著的预测因子（β = 0.46，p = 0.017；[[hawkins-feedback-literacy-ai-essay-writing]]）。
+其余研究关注的是普通意义上的学生。[[cognitive-psychology|认知心理学]]、[[developmental-psychology|发展心理学]]、[[motivation|动机]]与[[self-efficacy|自我效能]]是关于学习如何运作的页面，而不是关于心理学课如何被教授的页面。在一项模拟的 AI 辅助写作任务中，反馈素养是作文成绩唯一显著的预测因子（β = 0.46，p = 0.017；[[hawkins-feedback-literacy-ai-essay-writing|Hawkins (2026)]]）。
 
 [[critical-genai-use-predictors|批判性地使用生成式 AI]]由自我报告与客观测验两种方式测量的知识预测，同时还与认识论取向和智识价值有关。心理学也是受访者的来源。最近一项为期两年的重复研究中，人数最多的单一专业就是心理学，991 名学生中有 300 名，因此该学科为这类调查提供了样本，却不成为其研究对象。
 

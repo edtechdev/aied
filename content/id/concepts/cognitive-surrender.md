@@ -31,11 +31,13 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [cognitive-offloading, ai-misuse-learning-harm, critical-thinking, agency, metacognition, self-regulated-learning, ai-literacy, trust-calibration, human-in-the-loop-ai, ai-sycophancy, reducing-ai-misuse, theory-development-aied, generative-ai]
 connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-study-time-math, young-people-learning-generative-ai-rapid-review-2026, du-yuan-epistemic-dependence-2026, ai-advice-suppresses-ikt-suspension-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, genai-thoughtless-use-self-directed-learning-2026, stamatoulis-genai-use-patterns-2026, cognitive-washout-ai-skill-decay-2026, ai-overreliance-complex-adaptive-system-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, family-school-autonomy-support-genai-2026, braun-cognitive-dormancy-ai-affordances-2026, jelson-students-chatgpt-essay-writing-2026]
+connected_videos: [cognitive-offloading-vs-surrender]
+connected_podcasts: [cognitive-offloading-and-surrender]
 ---
 
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*
 
-> **Penyerahan kognitif**: mengadopsi keluaran sistem AI tanpa melakukan penalaran yang akan memungkinkan Anda mengevaluasinya. Jika [[cognitive-offloading]] menanyakan *berapa banyak* kerja mental yang didelegasikan seorang pembelajar dan apakah delegasi itu terkalibrasi, penyerahan menanyakan apakah pembelajar sama sekali mempertahankan peran evaluatif: jawaban datang, diterima, dan menjadi posisi orang itu sendiri tanpa pemeriksaan yang seharusnya membentuk [[critical-thinking|penilaian]]. Istilah ini berasal dari [[shaw-nave-cognitive-surrender-2026|Tri-System Theory Shaw dan Nave (2026)]], yang menempatkannya sebagai kegagalan yang berbeda baik dari offloading maupun dari [[ai-misuse-learning-harm|ketergantungan berlebih]].
+> **Penyerahan kognitif**: mengadopsi keluaran sistem AI tanpa melakukan penalaran yang akan memungkinkan Anda mengevaluasinya. Jika [[cognitive-offloading|offloading kognitif]] menanyakan *berapa banyak* kerja mental yang didelegasikan seorang pembelajar dan apakah delegasi itu terkalibrasi, penyerahan menanyakan apakah pembelajar sama sekali mempertahankan peran evaluatif: jawaban datang, diterima, dan menjadi posisi orang itu sendiri tanpa pemeriksaan yang seharusnya membentuk [[critical-thinking|penilaian]]. Istilah ini berasal dari [[shaw-nave-cognitive-surrender-2026|Tri-System Theory Shaw dan Nave (2026)]], yang menempatkannya sebagai kegagalan yang berbeda baik dari offloading maupun dari [[ai-misuse-learning-harm|ketergantungan berlebih]].
 
 ## Pertanyaan untuk Dipertimbangkan
 
@@ -48,7 +50,7 @@ connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-s
 
 ## Pendahuluan
 
-Penyerahan adalah disposisi di balik kegagalan paling umum dalam belajar berbantuan AI: bukan menggunakan alat terlalu banyak, melainkan menerima begitu saja perkataannya. Halaman [[cognitive-offloading]] memuat konstruk yang lebih lama beserta buktinya, dan [[ai-misuse-learning-harm|penyalahgunaan AI]] memuat inventaris kerugiannya. Halaman ini ada karena sekelompok karya yang berbeda kini menamai dan mengukur sesuatu yang tidak sepenuhnya ditangkap oleh keduanya.
+Penyerahan adalah disposisi di balik kegagalan paling umum dalam belajar berbantuan AI: bukan menggunakan alat terlalu banyak, melainkan menerima begitu saja perkataannya. Halaman [[cognitive-offloading|offloading kognitif]] memuat konstruk yang lebih lama beserta buktinya, dan [[ai-misuse-learning-harm|penyalahgunaan AI]] memuat inventaris kerugiannya. Halaman ini ada karena sekelompok karya yang berbeda kini menamai dan mengukur sesuatu yang tidak sepenuhnya ditangkap oleh keduanya.
 
 Tiga hal membedakan penyerahan. Ia menyangkut *penilaian*, bukan usaha: seorang siswa dapat menghabiskan banyak waktu untuk [[prompt-engineering|mem-prompt]], memformat ulang, dan menyempurnakan keluaran tanpa sekali pun menggunakan standarnya sendiri untuk menilai apakah keluaran itu baik. Ia sering *tak terlihat oleh pembelajar*: sinyal yang biasanya menyertai usaha, yaitu keraguan, ketidakpastian, rasa belum tahu, diputus pendek oleh teks yang lancar. Dan ia *tidak dapat diandalkan untuk diperbaiki hanya dengan latihan atau insentif*, dan di sinilah bukti menjadi tajam.
 
@@ -58,7 +60,7 @@ Tidak satu pun dari ketiganya merupakan kegagalan yang sama seperti [[deskilling
 
 | Konstruk | Pertanyaan inti | Mekanisme kerugian yang lazim | Di mana ia diukur |
 | --- | --- | --- | --- |
-| [[cognitive-offloading]] | Berapa banyak kerja mental yang didelegasikan, dan apakah delegasi itu terkalibrasi? | Praktik yang tergeser: pembelajar melewati [[desirable-difficulties|gesekan yang bermanfaat]] yang membangun keterampilan | Waktu reaksi dan akurasi pada kondisi alat tersedia versus alat tidak tersedia; panel waktu respons |
+| [[cognitive-offloading|offloading kognitif]] | Berapa banyak kerja mental yang didelegasikan, dan apakah delegasi itu terkalibrasi? | Praktik yang tergeser: pembelajar melewati [[desirable-difficulties|gesekan yang bermanfaat]] yang membangun keterampilan | Waktu reaksi dan akurasi pada kondisi alat tersedia versus alat tidak tersedia; panel waktu respons |
 | [[ai-misuse-learning-harm|Ketergantungan berlebih]] | Apakah delegasi bersifat kronis dan tidak terkalibrasi alih-alih strategis? | Erosi keterampilan, hilangnya motivasi dan efikasi diri, utang literasi | Skala laporan diri, data log, kinerja pada tugas transfer tanpa bantuan |
 | Penyerahan kognitif | Apakah [[evaluative-judgment|penilaian evaluatif]] pembelajar sendiri terlibat sebelum jawaban diterima? | Penerimaan keluaran yang salah tanpa pemeriksaan, kepercayaan diri yang menggelembung, hilangnya kepengarangan | Uji coba ketika saran AI benar versus keliru; perilaku penolakan dan verifikasi |
 

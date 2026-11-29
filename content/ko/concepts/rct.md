@@ -19,7 +19,7 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [research-methods-aied, ai-ed-evaluation, educational-measurement, generative-ai, higher-ed, ai-education, student-support-and-success]
-connected_articles: [roy-aila-lesson-planning-teacher-choices-2026, generative-ai-education-productivity-gaps, genai-can-harm-teaching-rct-2026, access-not-enough-ai-tutoring-2026, ai-tutoring-micro-rct-gcse-science-2026, studentbench-ai-human-tutoring-gre-2026, liu-course-integrated-ai-tutoring-rct-2026, barcaui-chatgpt-cognitive-crutch-knowledge-retention-2025]
+connected_articles: [roy-aila-lesson-planning-teacher-choices-2026, generative-ai-education-productivity-gaps, genai-can-harm-teaching-rct-2026, access-not-enough-ai-tutoring-2026, ai-tutoring-micro-rct-gcse-science-2026, studentbench-ai-human-tutoring-gre-2026, liu-course-integrated-ai-tutoring-rct-2026, barcaui-chatgpt-cognitive-crutch-knowledge-retention-2025, polanco-dewitte-curriculum-tailoring-premium-2025]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -53,14 +53,14 @@ connected_articles: [roy-aila-lesson-planning-teacher-choices-2026, generative-a
 - **귀무 평균이 상쇄되는 이질성을 가릴 수 있다.** 학교 학과 수준에서 터키 학교 24곳에 걸쳐 교사 538명을 무작위 배정한 사전 등록된 무작위 대조 시험은 중위값 이하 교사에게서 성취가 0.129 SD 떨어진 반면 중위값 이상 교사에게서는 0.054 올랐고, 동기는 0.111 SD 떨어졌음을 발견했습니다. 천장에 눌린 시험(대조 평균 89.2/100)이 검정력을 제한했습니다.([[genai-can-harm-teaching-rct-2026|Sungu, Lira & Duckworth(2026)]])
 - **질문과 탐지 가능한 효과를 고정하는 사전 등록.** [[chatbot-outreach-course-performance-2026|Meyer 외(2026)]]는 두 강좌 시험을 Registry of Efficacy and Effectiveness Studies에 등록하여, 의도-처치 추정과 약 0.157의 최소 탐지 가능 효과 크기에 사전에 약속하고, 동의한 학생들을 매 학기 무작위 배정하면서 늦게 등록하는 학생들이 기본 분석 표본이 아니라 설계 안에 들어오도록 수강 변경 기간에 두 번째 물결을 두었습니다. 두 강좌에 걸친 학생 2,483명을 종합하면, 효과는 A/B 문턱(4퍼센트 포인트)에 놓이며, 종합된 숫자 성적의 변화는 다중 비교 보정을 넘어서지 못합니다. 이는 등록된 주요 결과가 여러 상관된 결과 가운데 어느 것이 믿어질지를 규율한다는 상기입니다.
 - **온전한 분반 안에서, 그리고 처치 전 기준선을 두고 무작위 배정하기.** [[thoeni-ai-chatbots-higher-education-expectations-evidence-2026|Thoeni & Fryer(2026)]]는 수강 변경 뒤 마케팅 분반 세 개 안에서 학부생 454명을 무작위 배정하고, 어떤 학생도 [[conversational-ai|챗봇]]에 접근하기 전에 T1에서 네 결과를 모두 측정했습니다. 따라서 학기 전체의 비교는 가정된 것이 아니라 측정된 기준선 위에 놓입니다. 평평한 결과(어떤 집단 × 시점 상호작용도 유의미성에 이르지 못했고, 보고된 가장 큰 효과는 관심에 대한 d = 0.050)는 도입률 — 배정된 주 1회 대비 주당 로그인 0.89회 — 과 나란히 보고되어, 약하게 사용된 처치에 관한 귀무 결과가 도구에 관한 귀무 결과로 읽히지 않게 합니다.
-- **피험자 내 교차 설계, 그리고 최선의 실천에 맞춰 세워진 대조.** [[kestin-ai-tutoring-outperforms-active-learning-rct-2025|Kestin 외(2025)]]는 하버드 생명과학 학생 194명이 각각 물리 수업 두 개를 한 번은 수업 내 [[active-learning]] 세션으로, 한 번은 그 강좌 고유의 AI 튜터로 풀게 했습니다. 교차 균형 맞춘 순서로, 각각 주위에 사전·사후 검사를 두어 모든 학생이 자신의 대조가 되고 *전달 방식*의 비교가 누가 어느 쪽에 배정되었는가에 뒤섞이지 않게 했습니다. 설계의 두 번째 선택도 그만큼 중요합니다. 비교 대상이 강의가 아니라 연구에 기반한 능동적 학습이었으므로, 그 이점(사후 검사 중위수 4.5 대 3.5)은 현재의 최선 실천에 맞춰 측정되며 "AI가 교수를 이긴다"고 읽을 수 없습니다.
+- **피험자 내 교차 설계, 그리고 최선의 실천에 맞춰 세워진 대조.** [[kestin-ai-tutoring-outperforms-active-learning-rct-2025|Kestin 외(2025)]]는 하버드 생명과학 학생 194명이 각각 물리 수업 두 개를 한 번은 수업 내 [[active-learning|능동적 학습]] 세션으로, 한 번은 그 강좌 고유의 AI 튜터로 풀게 했습니다. 교차 균형 맞춘 순서로, 각각 주위에 사전·사후 검사를 두어 모든 학생이 자신의 대조가 되고 *전달 방식*의 비교가 누가 어느 쪽에 배정되었는가에 뒤섞이지 않게 했습니다. 설계의 두 번째 선택도 그만큼 중요합니다. 비교 대상이 강의가 아니라 연구에 기반한 능동적 학습이었으므로, 그 이점(사후 검사 중위수 4.5 대 3.5)은 현재의 최선 실천에 맞춰 측정되며 "AI가 교수를 이긴다"고 읽을 수 없습니다.
 
 ## 강점과 한계
 
 - **강점:** 가장 강한 인과 추론, 깔끔한 결과 측정, 효과 크기 추정을 뒷받침하며, 무작위 배정을 통해 교란 변수를 균형시킵니다.
 - **한계:** 비용이 많이 들고 느립니다. 인위적 맥락이 생태학적 타당성을 떨어뜨릴 수 있습니다. AI 도구는 시험이 운용되는 것보다 빠르게 변합니다. 작은 표본이 종종 유의미한 효과를 탐지하기에 검정력이 부족합니다. 잠재적으로 이로운 AI를 대조 집단에 주지 않는 일에 윤리적 제약이 따릅니다. 그 한계 가운데 둘은 배정이 클러스터로 이루어질 때 모습을 바꿉니다. 효과적 표본이 학생의 수가 아니라 *클러스터의 수*가 되므로, 시험은 인두수로는 크면서 그 기준으로는 박할 수 있습니다. Liu 외의 학생 2,379명은 34개의 교수자 수준 클러스터 위에 놓입니다. 그리고 도입이 자발적이고 낮을 때, 의도-처치 추정은 그것을 쓰는 것이 아니라 도구를 제공하는 것이 결과를 바꾸었는지에 답합니다.
 
-교육에서의 AI의 실험 설계에 대한 더 충분한 다룸 — 무작위 대조 시험이 준실험, 조사, 계산적 설계에 비해 언제 알맞은지를 포함하여 — 은 [[research-methods-aied]]를 참고하십시오.
+교육에서의 AI의 실험 설계에 대한 더 충분한 다룸 — 무작위 대조 시험이 준실험, 조사, 계산적 설계에 비해 언제 알맞은지를 포함하여 — 은 [[research-methods-aied|AIED 연구 방법]]를 참고하십시오.
 
 ## 흔한 오해
 

@@ -5,6 +5,7 @@ updated: "2026-11-15T15:44:17-05:00"
 type: faq
 weight: 82
 foundations: [ai-literacy, cognitive-offloading, learner-identity]
+connected_faqs: [does-ai-help-students-learn, study-with-ai, ai-anxiety-wellbeing, ai-guidance-children-under-13]
 pedagogy: [well-being]
 ethics: [equity-in-ai-education]
 audience: [learners]
@@ -53,7 +54,7 @@ AI 可以[[scaffolding|脚手架]]式地支撑理解——当它在你所处的�
 
 ## 把你要学的那一步留给自己
 
-AI 会招来[[cognitive-offloading|认知卸载]]，也就是把本该由你练习的推理交出去。最清楚的例子是一项现场[[rct|随机对照试验]]：一个不加约束的[[intelligent-tutoring|AI 导师]]提高了练习表现，却降低了之后的考试表现（[[ai-misuse-learning-harm]]）。你在被辅导的那项任务上变强了，在考试所测的那件事上一点没变强。过度使用还会磨损[[metacognition|元认知]]和[[self-regulated-learning|自我调节学习]]，于是你失去了判断自己到底会不会的能力。
+AI 会招来[[cognitive-offloading|认知卸载]]，也就是把本该由你练习的推理交出去。最清楚的例子是一项现场[[rct|随机对照试验]]：一个不加约束的[[intelligent-tutoring|AI 导师]]提高了练习表现，却降低了之后的考试表现（[[ai-misuse-learning-harm|AI 误用与学习损害]]）。你在被辅导的那项任务上变强了，在考试所测的那件事上一点没变强。过度使用还会磨损[[metacognition|元认知]]和[[self-regulated-learning|自我调节学习]]，于是你失去了判断自己到底会不会的能力。
 
 一项覆盖 72 项研究的 2026 年[[cs-education|计算机教育]]综述给出了数字。[[generative-ai|生成式 AI]] 在 36 项研究中稳定地提高了短期完成率、减少了任务用时。这些增益“并不迁移到独立表现”，这一结论覆盖 21 项研究。收益取决于[[prior-knowledge|先备知识]]：准备充分的学生把帮助转化成了持久的技能，准备不足的学生把它当成拐杖，抹掉了[[productive-failure|生产性失败]]，从而在同一个教室里拉大了能力差距（[[kumar-genai-computing-education-systematic-review-2026|Kumar 等，系统综述]]）。
 
@@ -87,7 +88,7 @@ Zhang、Shi 和 Lu 调查了 1,484 名本科生，发现 AI 焦虑与学业动�
 
 ## 学生对 AI 和自己学习容易搞错的地方
 
-**更好的提交意味着你学得更多。** 那项计算机教育综述发现，短期完成率在 36 项研究中上升，而增益在 21 项研究中未能迁移（[[kumar-genai-computing-education-systematic-review-2026|Kumar 等，系统综述]]）；现场[[rct|随机对照试验]]也发现练习在改善、之后的考试表现在下降（[[ai-misuse-learning-harm]]）。文档和学习是两种产出，而只有一种被打分。
+**更好的提交意味着你学得更多。** 那项计算机教育综述发现，短期完成率在 36 项研究中上升，而增益在 21 项研究中未能迁移（[[kumar-genai-computing-education-systematic-review-2026|Kumar 等，系统综述]]）；现场[[rct|随机对照试验]]也发现练习在改善、之后的考试表现在下降（[[ai-misuse-learning-harm|AI 误用与学习损害]]）。文档和学习是两种产出，而只有一种被打分。
 
 **多用它就能治好自己的焦虑。** 焦虑与更低的动机和更低的情绪调节相关，而每日使用时长几乎预测不了什么（r = 0.053），所以更多小时数不是那个杠杆（[[zhang-ai-anxiety-academic-motivation-emotion-2026|Zhang 等，AI 焦虑与学业动机]]）。那项研究里的杠杆是情绪调节和元认知支持。
 
@@ -97,13 +98,13 @@ Zhang、Shi 和 Lu 调查了 1,484 名本科生，发现 AI 焦虑与学业动�
 
 ## 你的朋友会说
 
-**“它就是个工具，跟计算器一样。”** 计算器拿掉的是你已经学会的算术。那项[[rct|随机对照试验]]和那篇综述描述的，是一个能拿掉你还没学会的推理的工具——这也是为什么同样的用法会让一个学生变强、另一个变弱（[[ai-misuse-learning-harm]]、[[kumar-genai-computing-education-systematic-review-2026|Kumar 等，系统综述]]）。
+**“它就是个工具，跟计算器一样。”** 计算器拿掉的是你已经学会的算术。那项[[rct|随机对照试验]]和那篇综述描述的，是一个能拿掉你还没学会的推理的工具——这也是为什么同样的用法会让一个学生变强、另一个变弱（[[ai-misuse-learning-harm|AI 误用与学习损害]]、[[kumar-genai-computing-education-systematic-review-2026|Kumar 等，系统综述]]）。
 
 **“我只用它编辑，所以不算。”** 在很多课程里编辑是正当的，而它同时也是最容易被标记出来的用法——这正是应当申报它的一个理由。什么算数由你的课程决定，所以去拿到书面答案。
 
 **“我一停就会落后。”** 短期增益是真的，迁移才是弱的那一环（[[kumar-genai-computing-education-systematic-review-2026|Kumar 等，系统综述]]）。落不落后，是按你在一个没有工具的房间里能做什么来衡量的，而考试、实习和面试都发生在那里。
 
-**“我成绩挺好，所以没问题。”** 成绩是一种表现测量，而表现—学习差距恰恰就是“成绩看着挺好”的那种情形（[[ai-misuse-learning-harm]]）。如果你想知道自己有没有学会什么，去问：没有工具时你能做什么。
+**“我成绩挺好，所以没问题。”** 成绩是一种表现测量，而表现—学习差距恰恰就是“成绩看着挺好”的那种情形（[[ai-misuse-learning-harm|AI 误用与学习损害]]）。如果你想知道自己有没有学会什么，去问：没有工具时你能做什么。
 
 ## 本周可以做什么
 
@@ -119,4 +120,4 @@ Zhang、Shi 和 Lu 调查了 1,484 名本科生，发现 AI 焦虑与学业动�
 
 ## 接下来可以去哪里
 
-[[does-ai-help-students-learn|使用 AI 真的有助于学生学习吗？]] 是本页背后的证据问题，[[study-with-ai]] 覆盖工作流程。[[ai-anxiety-wellbeing]] 把焦虑这一侧继续往下讲，[[guardrails]] 解释脚手架如何变成一个替代品。课程设计的视角见[[incorporating-ai-literacy|我应当如何把 AI 素养纳入我的课程？]]和[[ai-literacy-evidence|关于高等教育中 AI 素养干预，证据是什么？]]。
+[[does-ai-help-students-learn|使用 AI 真的有助于学生学习吗？]] 是本页背后的证据问题，[[study-with-ai|我应当如何用人工智能来有效地学习？]] 覆盖工作流程。[[ai-anxiety-wellbeing|人工智能如何影响学生的焦虑与幸福感，我们又能做什么？]] 把焦虑这一侧继续往下讲，[[guardrails|护栏]] 解释脚手架如何变成一个替代品。课程设计的视角见[[incorporating-ai-literacy|我应当如何把 AI 素养纳入我的课程？]]和[[ai-literacy-evidence|关于高等教育中 AI 素养干预，证据是什么？]]。

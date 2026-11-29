@@ -46,7 +46,7 @@ Menyesuaikan pengalaman pendidikan dengan profil pembelajar individual, termasuk
 
 ### Memori Longitudinal (PersonaVLM → Pendidikan)
 
-Nie et al. (2026) mengembangkan arsitektur memori jangka panjang [[multimodal]] (PersonaVLM) yang menjaga konsistensi persona lintas interaksi. Dipetakan ke pendidikan, hal ini memungkinkan sistem tutoring yang mengingat [[misconceptions|miskonsepsi]] pembelajar, penjelasan yang disukai, dan riwayat kemajuan lintas sesi, mengatasi defisit kritis pada tutor [[conversational-ai|chatbot]] yang tanpa status.
+Nie et al. (2026) mengembangkan arsitektur memori jangka panjang [[multimodal|AI multimodal]] (PersonaVLM) yang menjaga konsistensi persona lintas interaksi. Dipetakan ke pendidikan, hal ini memungkinkan sistem tutoring yang mengingat [[misconceptions|miskonsepsi]] pembelajar, penjelasan yang disukai, dan riwayat kemajuan lintas sesi, mengatasi defisit kritis pada tutor [[conversational-ai|chatbot]] yang tanpa status.
 
 ### Substrat Personalisasi Berbasis Agen (DeepTutor)
 

@@ -46,4 +46,4 @@ Repozitár má licenciu MIT a je voľne klonovateľný, ale nie je samostatným 
 
 ## Prepojené pojmy
 
-[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design]], [[intelligent-tutoring]]
+[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design|návrh kurikula]], [[intelligent-tutoring]]

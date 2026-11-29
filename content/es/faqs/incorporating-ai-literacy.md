@@ -4,6 +4,7 @@ created: "2026-09-22T18:57:28-04:00"
 updated: "2026-11-23T14:15:00-05:00"
 type: faq
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
+connected_podcasts: [friction-is-your-friend]
 weight: 86
 foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
@@ -164,4 +165,4 @@ La confianza es un indicador utilizable. La autoinformación y el desempeño div
 
 ## Adónde ir después
 
-[[ai-literacy-evidence|What is the evidence on AI literacy interventions in higher education?]] es la valoración honesta de la solidez de esta base y de dónde se adelgaza. [[how-ai-impacts-students]] cubre el lado del estudiante, [[verify-ai-output]] cubre el hábito de verificación que los estudiantes necesitan, y [[ai-literacy-assessment-misalignment]] es el lugar al que ir si está construyendo la medida en lugar de la lección. [[cognitive-offloading]] explica el mecanismo que subyace a la regla de compromiso previo.
+[[ai-literacy-evidence|What is the evidence on AI literacy interventions in higher education?]] es la valoración honesta de la solidez de esta base y de dónde se adelgaza. [[how-ai-impacts-students|¿Cómo está impactando la IA al estudiantado?]] cubre el lado del estudiante, [[verify-ai-output|¿Cómo enseño a los estudiantes a verificar los resultados de la IA?]] cubre el hábito de verificación que los estudiantes necesitan, y [[ai-literacy-assessment-misalignment|Zhang (2026)]] es el lugar al que ir si está construyendo la medida en lugar de la lección. [[cognitive-offloading|Descarga cognitiva]] explica el mecanismo que subyace a la regla de compromiso previo.

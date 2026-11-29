@@ -5,6 +5,7 @@ updated: "2026-11-15T15:44:17-05:00"
 weight: 74
 audience: [educational technology developers, software developers, instructional designers]
 type: faq
+connected_faqs: [training-ai-tutors-to-guide-rather-than-answer, making-ai-better-at-supporting-learning, checking-whether-educational-ai-works, designing-educational-ai-software]
 foundations: [learner-identity]
 pedagogy: [scaffolding]
 technology: [intelligent-tutoring]

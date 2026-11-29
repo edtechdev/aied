@@ -24,12 +24,13 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [differential-effects-across-learner-groups, automation-bias, explainable-ai, guardrails, equity-in-ai-education, ethics, ai-ed-evaluation, automated-assessment, automated-essay-scoring, educational-measurement, knowledge-tracing, llm, generative-ai, privacy, human-in-the-loop-ai, trust, cognitive-offloading, ai-literacy, student-experience, ai-education, recommender-systems-and-learning-paths]
-connected_articles: [face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, nspa-neuro-symbolic-pedagogical-alignment-2026, ai-scoring-language-bias-physics, gender-bias-transfer-llm-writing, paternalistic-filter-llm-history-education, fair-explainable-edu-recommendations, temporal-smoothness-debiased-kt, ground-truth-reliability-aied, data-annotations-pedagogical-hints, xai-education-framework, antiskillbench-persona-skills-privacy-2026, genai-minoritized-knowledges-disability, marked-pedagogies-linguistic-bias-writing-feedback, lopez-pernas-llm-appropriate-student-support-2026, bias-representation-text-to-image-education-2026, agarwal-ethical-values-norms-aied-2026, nlp-student-evaluation-teaching-scoping-review-2026, genai-social-bias-software-engineering-education-2026, fairness-theatre-early-warning-systems-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026]
+connected_articles: [face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, nspa-neuro-symbolic-pedagogical-alignment-2026, ai-scoring-language-bias-physics, gender-bias-transfer-llm-writing, paternalistic-filter-llm-history-education, fair-explainable-edu-recommendations, temporal-smoothness-debiased-kt, ground-truth-reliability-aied, data-annotations-pedagogical-hints, xai-education-framework, antiskillbench-persona-skills-privacy-2026, genai-minoritized-knowledges-disability, marked-pedagogies-linguistic-bias-writing-feedback, lopez-pernas-llm-appropriate-student-support-2026, bias-representation-text-to-image-education-2026, agarwal-ethical-values-norms-aied-2026, nlp-student-evaluation-teaching-scoping-review-2026, genai-social-bias-software-engineering-education-2026, fairness-theatre-early-warning-systems-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, villegas-ch-algorithmic-bias-reweighting-2026]
+connected_faqs: [ai-bias-fairness-education]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
-> **教育におけるAIのバイアス緩和** — [[intelligent-tutoring|AIチューター]]、採点者、推薦システム、教育システムにおける、不公平でアイデンティティに応じたパターンを持つ行動の特定・測定・削減を指します。バイアスはAIパイプラインのどの段階——学習データ、モデルの振る舞い、プロンプト、採点、配備——からも入り込み、言語、性別、人種、文化、その他のアイデンティティ特性に基づく学習者の差別的扱いとして現れます。緩和策は、データの選定、デバイアスアルゴリズム、[[prompt-engineering|プロンプト設計]]、公正な採点方法、[[explainable-ai|説明可能性]]、評価にわたります。これは[[equity-in-ai-education]]の技術的な対応物であり、教育におけるAIの[[ethics|倫理]]の中核的な関心事です。
+> **教育におけるAIのバイアス緩和** — [[intelligent-tutoring|AIチューター]]、採点者、推薦システム、教育システムにおける、不公平でアイデンティティに応じたパターンを持つ行動の特定・測定・削減を指します。バイアスはAIパイプラインのどの段階——学習データ、モデルの振る舞い、プロンプト、採点、配備——からも入り込み、言語、性別、人種、文化、その他のアイデンティティ特性に基づく学習者の差別的扱いとして現れます。緩和策は、データの選定、デバイアスアルゴリズム、[[prompt-engineering|プロンプト設計]]、公正な採点方法、[[explainable-ai|説明可能性]]、評価にわたります。これは[[equity-in-ai-education|公平性]]の技術的な対応物であり、教育におけるAIの[[ethics|倫理]]の中核的な関心事です。
 
 ## 考えるための問い
 
@@ -42,7 +43,7 @@ connected_articles: [face-value-how-avatar-identity-shapes-epistemic-trust-in-ai
 
 ## はじめに
 
-バイアスの緩和が重要なのは、[[ai-education|教育におけるAI]]が中立ではないからです。支配的な言語と文化のデータで学習したシステムは、非母語話者の書き手を罰するAI採点から、集団ごとに異なる答えをする[[llm|LLM]]チューターまで、周辺化された学習者を体系的に不利にしえます。バイアスは、[[automated-assessment|自動採点]]、[[automated-essay-scoring]]、[[knowledge-tracing|知識追跡]]、推薦システム、[[conversational-ai|対話型AI]]チューターに現れる、横断的な関心事です。
+バイアスの緩和が重要なのは、[[ai-education|教育におけるAI]]が中立ではないからです。支配的な言語と文化のデータで学習したシステムは、非母語話者の書き手を罰するAI採点から、集団ごとに異なる答えをする[[llm|LLM]]チューターまで、周辺化された学習者を体系的に不利にしえます。バイアスは、[[automated-assessment|自動採点]]、[[automated-essay-scoring|自動小論文採点]]、[[knowledge-tracing|知識追跡]]、推薦システム、[[conversational-ai|対話型AI]]チューターに現れる、横断的な関心事です。
 
 [[solyst-youth-systematic-evaluation-genai-2026|Solyst ら(2026年)]]は、バイアスの緩和は工学的に設計するだけでなく教えることもできると示しています。テキストから画像へのモデルの出力を吟味するよう促された若者は、表象について体系的な評価を行いました。そして介入の前には、人物の画像に対する彼らの要求は白人に偏っていました。
 
@@ -99,7 +100,7 @@ connected_articles: [face-value-how-avatar-identity-shapes-epistemic-trust-in-ai
 
 ## 関連する概念との関係
 
-バイアスの緩和は、[[equity-in-ai-education|公平性]]が具体化される技術的な機構であり、[[ethics|倫理]]と責任あるAI設計の中核的な要件です。これは[[ai-ed-evaluation]](評価基準としてのバイアス)、[[educational-measurement]]と[[assessment-validity]](採点における公平性)、[[privacy|プライバシー]](関連する責任あるAIの関心事として)につながります。また[[cognitive-offloading|過剰依存]](バイアスのあるシステムは、過度に信頼されるとき特に有害であるため)と[[ai-literacy]](利用者がバイアスのあるAIを認識し問うことを助けるため)にもつながります。
+バイアスの緩和は、[[equity-in-ai-education|公平性]]が具体化される技術的な機構であり、[[ethics|倫理]]と責任あるAI設計の中核的な要件です。これは[[ai-ed-evaluation|AI教育の評価（AI ed evaluation）]](評価基準としてのバイアス)、[[educational-measurement|教育測定]]と[[assessment-validity|評価の妥当性]](採点における公平性)、[[privacy|プライバシー]](関連する責任あるAIの関心事として)につながります。また[[cognitive-offloading|過剰依存]](バイアスのあるシステムは、過度に信頼されるとき特に有害であるため)と[[ai-literacy|aIリテラシー]](利用者がバイアスのあるAIを認識し問うことを助けるため)にもつながります。
 
 ## 教育におけるAIへの含意
 
@@ -109,7 +110,7 @@ connected_articles: [face-value-how-avatar-identity-shapes-epistemic-trust-in-ai
 - **システムを説明可能にする:** AIの決定についての透明性は、バイアスの検出と修正に不可欠です。
 - **技術的・人間的な緩和を組み合わせる:** デバイアスアルゴリズムとhuman-in-the-loopの監督を、特に高リスクまたは低信頼度の事例について対にしてください。
 
-このページのすべては、システムの内部のバイアスに関わります。[[automation-bias]]は、その出力を読む人の側のバイアス——単独で到達していたなら疑ったであろう推薦を受け入れること——に関わり、モデルが正確なときでさえ存続します。
+このページのすべては、システムの内部のバイアスに関わります。[[automation-bias|自動化バイアス]]は、その出力を読む人の側のバイアス——単独で到達していたなら疑ったであろう推薦を受け入れること——に関わり、モデルが正確なときでさえ存続します。
 
 ## よくある誤解
 

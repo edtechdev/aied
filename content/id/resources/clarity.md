@@ -38,7 +38,7 @@ belas aturan penulisan yang “mendapatkan pembacanya”. Skill ini dipasang ke 
 Claude Code dan Codex dengan `npx skills add addyosmani/clarity`, lalu bekerja dalam tiga mode: mode
 tinjau mengkritik draf dan membiarkan berkasnya tidak tersentuh, mode tulis ulang menyunting draf di
 tempat, dan mode wawancara mengajukan pertanyaan kepada penulis lebih dulu lalu menulis bersama dari
-jawabannya. [[feedback]] yang diterima penulis diarahkan pada substansi sebelum gaya. Aturannya
+jawabannya. [[feedback|Umpan balik]] yang diterima penulis diarahkan pada substansi sebelum gaya. Aturannya
 menanyakan untuk siapa tulisan itu dan apa yang sudah diketahui pembacanya, mendorong klaim alih-alih
 subjek dan hal spesifik alih-alih abstraksi, serta memperlakukan pengisi halaman sebagai masalah tidak
 tahu untuk apa tulisan itu, bukan masalah kosakata.

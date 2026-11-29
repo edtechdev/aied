@@ -4,6 +4,8 @@ created: "2026-09-22T12:00:00-04:00"
 updated: "2026-11-23T14:15:00-05:00"
 type: faq
 connected_faqs: [designing-educational-ai-software, developing-ai-tutor]
+connected_videos: [ai-adapted-learning-designer]
+connected_podcasts: [friction-is-your-friend]
 weight: 72
 audience: [instructional designers, instructors]
 foundations: [learning-design, reducing-ai-misuse]
@@ -129,4 +131,4 @@ La eficiencia es el objetivo del rediseño. Redactar resultados y rúbricas con 
 
 ## A dónde ir después
 
-[[learning-design|Diseño instruccional]], [[active-learning|Aprendizaje activo]] y [[scaffolding|andamiaje]] aportan el vocabulario de diseño. Para los valores por defecto a nivel de interacción que deciden si una actividad diseñada preserva el aprendizaje, vea [[reduce-ai-cheating]] y [[redesign-assessment-ai-era]]. [[designing-educational-ai-software]] aborda cómo los mismos principios condicionan el propio software, y [[developing-ai-tutor]] los traduce a la arquitectura de un tutor.
+[[learning-design|Diseño instruccional]], [[active-learning|Aprendizaje activo]] y [[scaffolding|andamiaje]] aportan el vocabulario de diseño. Para los valores por defecto a nivel de interacción que deciden si una actividad diseñada preserva el aprendizaje, vea [[reduce-ai-cheating|¿Cómo puedo reducir las trampas con IA en mi curso?]] y [[redesign-assessment-ai-era|¿Cómo puedo rediseñar la evaluación para que una calificación siga diciéndome algo defendible sobre lo que el estudiante sabe o puede hacer?]]. [[designing-educational-ai-software|¿Cuáles son las mejores prácticas]] aborda cómo los mismos principios condicionan el propio software, y [[developing-ai-tutor|¿Cuáles son las buenas prácticas para desarrollar un tutor de IA eficaz?]] los traduce a la arquitectura de un tutor.

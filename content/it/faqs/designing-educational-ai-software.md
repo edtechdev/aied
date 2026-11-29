@@ -4,6 +4,7 @@ created: "2026-10-14T21:55:00-04:00"
 updated: "2026-11-22T12:30:00-05:00"
 type: faq
 connected_faqs: [developing-ai-tutor, designing-ai-into-learning, making-ai-better-at-supporting-learning]
+connected_podcasts: [friction-is-your-friend]
 weight: 64
 foundations: [learning-design]
 ethics: [accessibility, equity-in-ai-education, pedagogical-safety]
@@ -79,13 +80,13 @@ Tieni la rubrica e le istruzioni fuori dalla finestra di contesto controllata da
 
 ## Costruisci l'impalcatura del lavoro invece di completarlo
 
-Un sistema che risponde chiude il pensiero che è stato comprato per sostenere. Due pezzi appartengono al ticket: un blocco dell'impegno, perché nessun output appaia prima che lo studente si sia impegnato su qualcosa, e un [[human-in-the-loop-ai|percorso di escalation umana]] con una destinazione nominata, che per un prodotto d'aula significa l'insegnante, in una forma su cui un insegnante può agire. Lo [[scaffolding]] e il pattern [[socratic-method|socratico]] sono le versioni di prodotto di ciò che un piano di lezione fa a mano; [[developing-ai-tutor]] copre in dettaglio diagnosi, scale di indizi e feedback.
+Un sistema che risponde chiude il pensiero che è stato comprato per sostenere. Due pezzi appartengono al ticket: un blocco dell'impegno, perché nessun output appaia prima che lo studente si sia impegnato su qualcosa, e un [[human-in-the-loop-ai|percorso di escalation umana]] con una destinazione nominata, che per un prodotto d'aula significa l'insegnante, in una forma su cui un insegnante può agire. Lo [[scaffolding]] e il pattern [[socratic-method|socratico]] sono le versioni di prodotto di ciò che un piano di lezione fa a mano; [[developing-ai-tutor|Quali sono le migliori pratiche per sviluppare un tutor AI efficace?]] copre in dettaglio diagnosi, scale di indizi e feedback.
 
 ## Metti accessibilità ed equità nelle specifiche
 
-I requisiti di accessibilità sono abbastanza concreti per uno sprint: operabilità da tastiera, compatibilità con gli screen reader, sottotitoli e trascrizioni, contrasto adeguato, alternative testuali utilizzabili e compatibilità con le [[ai-technologies|tecnologie]] assistive. Anche le funzioni di accessibilità generate dall'IA hanno bisogno di un controllo di qualità. Vedi [[accessibility]].
+I requisiti di accessibilità sono abbastanza concreti per uno sprint: operabilità da tastiera, compatibilità con gli screen reader, sottotitoli e trascrizioni, contrasto adeguato, alternative testuali utilizzabili e compatibilità con le [[ai-technologies|tecnologie]] assistive. Anche le funzioni di accessibilità generate dall'IA hanno bisogno di un controllo di qualità. Vedi [[accessibility|accessibilità]].
 
-I test di equità dovrebbero esaminare l'intera pipeline e disaggregare il comportamento per lingua, disabilità, cultura e altre caratteristiche rilevanti di chi apprende, invece di affidarsi all'accuratezza aggregata. Un sistema che va bene in media e male per un gruppo ha spedito il fallimento a quel gruppo. Vedi [[bias-mitigation]] e [[equity-in-ai-education|Equità]].
+I test di equità dovrebbero esaminare l'intera pipeline e disaggregare il comportamento per lingua, disabilità, cultura e altre caratteristiche rilevanti di chi apprende, invece di affidarsi all'accuratezza aggregata. Un sistema che va bene in media e male per un gruppo ha spedito il fallimento a quel gruppo. Vedi [[bias-mitigation|mitigazione del bias]] e [[equity-in-ai-education|Equità]].
 
 ## Progetta con le persone che lo useranno
 
@@ -106,7 +107,6 @@ Un buon indice di recupero significa che i contenuti sono gestiti. EduGuard abbi
 L'insegnante è il ripiego. Tutti e sei gli insegnanti dello studio di progettazione hanno chiesto registrazione, avvisi e override come condizione di responsabilità professionale. Un ticket di assistenza non è un override.
 
 Il piacere non sostituisce l'aderenza al compito. In un'indagine su 405 studenti di laurea magistrale in design ([[chu-design-students-ai-agent-tam-ttf-2026|Chu e Liu (2026)]]), l'aderenza compito-tecnologia portava un proprio percorso verso l'atteggiamento (β = 0,224) accanto all'[[technology-acceptance-model|utilità percepita]], e le caratteristiche del compito guidavano l'aderenza più delle caratteristiche dello strumento (β = 0,322 contro 0,266). Il piacere percepito alzava la facilità d'uso e non faceva nulla per l'utilità (β = −0,033, p = 0,483). Il piacere vale la pena di essere costruito, ma non sostituisce l'abbinamento delle funzioni ai passi del compito.
-
 
 L'accessibilità è un ticket successivo. O sta nelle specifiche o diventa una riscrittura, e i testi alternativi e i sottotitoli generati hanno comunque bisogno di un controllo umano.
 
@@ -134,4 +134,4 @@ L'accessibilità è un ticket successivo. O sta nelle specifiche o diventa una r
 
 ## Dove andare ora
 
-[[developing-ai-tutor]] copre la costruzione, e [[designing-ai-into-learning]] copre i comportamenti pedagogici predefiniti intorno ad essa. Per sapere se la cosa funziona una volta distribuita, vedi [[checking-whether-educational-ai-works]]; per i concetti di sicurezza dietro il piano di test, [[pedagogical-safety]] e [[hallucination-risk]]; per il contesto degli acquisti, [[legal-issues-and-risks]].
+[[developing-ai-tutor|Quali sono le migliori pratiche per sviluppare un tutor AI efficace?]] copre la costruzione, e [[designing-ai-into-learning|come dovrebbe essere progettata l'IA nell'esperienza di apprendimento?]] copre i comportamenti pedagogici predefiniti intorno ad essa. Per sapere se la cosa funziona una volta distribuita, vedi [[checking-whether-educational-ai-works|come sappiamo che un'IA educativa funziona correttamente]]; per i concetti di sicurezza dietro il piano di test, [[pedagogical-safety|sicurezza pedagogica]] e [[hallucination-risk|rischio di allucinazione]]; per il contesto degli acquisti, [[legal-issues-and-risks|questioni]].

@@ -1,14 +1,16 @@
 ---
 title: "设计有效的教育人工智能软件有哪些最佳实践与技巧？"
 created: "2026-09-22T19:51:12-04:00"
-updated: "2026-11-07T17:27:43-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 type: faq
 weight: 64
 audience: [educational technology developers, software developers, instructional designers]
+connected_podcasts: [friction-is-your-friend]
+connected_faqs: [developing-ai-tutor, designing-ai-into-learning, making-ai-better-at-supporting-learning]
 foundations: [learning-design]
 ethics: [accessibility, equity-in-ai-education, pedagogical-safety]
 technology: [edtech-platform]
-source_updated: "2026-11-04T09:40:00-05:00"
+source_updated: "2026-11-20T07:39:42-05:00"
 translation_of: faqs/designing-educational-ai-software
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
@@ -37,7 +39,7 @@ ai_assist:
 
 **1.** 写下系统决定什么、教师决定什么。这条边界就成为架构。
 
-**2.** 用真实[[curriculum-design|课程材料]]评价多轮的、有学科意识的交互，而不是用通用安全量表评价单个提示词。
+**2.** 用真实[[curriculum-design|课程材料]]评价多轮的、有学科意识的交互，而不是用通用安全[[rubrics|量表]]评价单个提示词。
 
 **3.** 让回答以已批准的内容为依据，并让核查组件与会话组件彼此分离。
 
@@ -51,7 +53,7 @@ ai_assist:
 
 [[reichert-human-centered-llm-chatbot-design-teachers-2026|Reichert 及其同事的参与式设计研究]]与六名中学教师合作，纠正了“教育 AI 应当是一个自主智能体”的假设。在纸上做课堂[[conversational-ai|聊天机器人]]原型时，每位教师描述的都是一个在两个维度上有边界的专家。权限边界让教师保持控制，因为对学生学习和安全的责任无法委托。专业边界反映的是 AI 缺少关于个别学生、课堂动态和机构规范的语境知识。
 
-他们勾画的架构有四个组件（内容范围界定、内容呈现、学生适配、[[teacher-role|教师]]监督），架在三层防护之上：限制范围的领域边界、使安全[[personalized-learning|个性化]]成为可能的内容过滤、以及针对模糊情形的教师覆写。委托是有选择的。映射到加涅的九个教学事件上，教师欢迎 AI 呈现内容、提供练习题、给出[[formative-assessment|形成性]] [[feedback]]，而拒绝让它设定目标或实施[[summative-assessment|终结性]] [[assessment]]。
+他们勾画的架构有四个组件（内容范围界定、内容呈现、学生适配、[[teacher-role|教师]]监督），架在三层防护之上：限制范围的领域边界、使安全[[personalized-learning|个性化]]成为可能的内容过滤、以及针对模糊情形的教师覆写。委托是有选择的。映射到加涅的九个教学事件上，教师欢迎 AI 呈现内容、提供练习题、给出[[formative-assessment|形成性]] [[feedback|反馈]]，而拒绝让它设定目标或实施[[summative-assessment|终结性]] [[assessment|评估]]。
 
 还有两个默认项属于同一份规格：让系统对齐到明确的学习目标；把它调向友善但正确的回答，而不是附和正在打字的任何人。一个奉承错误答案的辅导系统，已经教会了学生那个答案是对的。
 
@@ -79,11 +81,11 @@ ai_assist:
 
 ## 搭脚手架而不是替他们完成
 
-一个直接给答案的系统，终结了它本被买来支持的那种思考。工单里应当有两件东西：一个尝试门，让学生先交出点什么之前不出现任何输出；以及一条带具名去向的[[human-in-the-loop-ai|人工升级路径]]——对课堂产品来说就是教师，而且要采取教师能据以行动的形式。[[scaffolding|脚手架]]与[[socratic-method|苏格拉底式]]模式就是教案手工做法的产品版本；[[developing-ai-tutor]]详细覆盖诊断、提示阶梯和反馈。
+一个直接给答案的系统，终结了它本被买来支持的那种思考。工单里应当有两件东西：一个尝试门，让学生先交出点什么之前不出现任何输出；以及一条带具名去向的[[human-in-the-loop-ai|人工升级路径]]——对课堂产品来说就是教师，而且要采取教师能据以行动的形式。[[scaffolding|脚手架]]与[[socratic-method|苏格拉底式]]模式就是教案手工做法的产品版本；[[developing-ai-tutor|开发有效的人工智能导师有哪些最佳实践？]]详细覆盖诊断、提示阶梯和反馈。
 
 ## 把无障碍和公平写进规格
 
-无障碍要求具体到一个冲刺就能做：键盘可操作、屏幕阅读器兼容、字幕与转写、适当的对比度、可用的替代文本，以及与辅助[[ai-technologies|技术]]的兼容。AI 生成的无障碍功能仍需要质量核查。见[[accessibility]]。
+无障碍要求具体到一个冲刺就能做：键盘可操作、屏幕阅读器兼容、字幕与转写、适当的对比度、可用的替代文本，以及与辅助[[ai-technologies|技术]]的兼容。AI 生成的无障碍功能仍需要质量核查。见[[accessibility|可及性]]。
 
 公平测试应当检查整条流水线，并按语言、残障、文化和其他相关学习者特征分组考察行为，而不是依赖总体准确率。一个平均分很好、对某一群体表现很差的系统，已经把失败交付给了那个群体。见[[bias-mitigation|偏见缓解]]与[[equity-in-ai-education|公平]]。
 
@@ -133,4 +135,4 @@ ai_assist:
 
 ## 接下来去哪里
 
-[[developing-ai-tutor]]覆盖构建，[[designing-ai-into-learning]]覆盖它周围的教学法默认项。部署之后是否真的有效，见[[checking-whether-educational-ai-works]]；测试计划背后的安全概念，见[[pedagogical-safety]]与[[hallucination-risk]]；采购语境见[[legal-issues-and-risks]]。
+[[developing-ai-tutor|开发有效的人工智能导师有哪些最佳实践？]]覆盖构建，[[designing-ai-into-learning|应当如何把人工智能设计进学习体验之中？]]覆盖它周围的教学法默认项。部署之后是否真的有效，见[[checking-whether-educational-ai-works|如何判断一个教育 AI 是否真的有效，而不只是分数好看？]]；测试计划背后的安全概念，见[[pedagogical-safety|教学安全性与心理安全感]]与[[hallucination-risk|幻觉风险]]；采购语境见[[legal-issues-and-risks|法律问题与风险]]。

@@ -36,7 +36,7 @@ connected_articles: [ranieri-biagini-ai-higher-education-taxonomy-review-2026, y
 
 ## 值得思考的问题
 
-- 我们常说把某个理论"应用"于教育 AI，但本页要问的是：这个领域真的在发明新理论吗？在你继续阅读之前：当一个熟悉的框架（例如 [[behaviorism]] 或建构主义）被拉伸以覆盖生成式 AI 时，它可能说对了什么，又可能悄悄扭曲了什么？
+- 我们常说把某个理论"应用"于教育 AI，但本页要问的是：这个领域真的在发明新理论吗？在你继续阅读之前：当一个熟悉的框架（例如 [[behaviorism|行为主义]] 或建构主义）被拉伸以覆盖生成式 AI 时，它可能说对了什么，又可能悄悄扭曲了什么？
 - 回想一次你使用 AI 并感到理解有所增长的经历——或者相反的经历。"用工具学习"与"与机器共同建构知识"之间的区别是什么？你会把这条线画在哪里？说机器是一个共同行动者（co-agent）这件事本身有意义吗？
 - 许多 AI 教育研究因理论使用薄弱或完全不用理论而受到批评。如果你读到一项表明某 AI 工具"有效"的研究，它需要就它*为何*、*如何*有效告诉你什么，你才会称这一发现具有理论意义，而不只是一个效应量？
 - 有一种被提出的理论认为，AI 原生学生会高估自己的学习，因为 AI 抬高了他们的表现。你有没有注意到自己或他人在大量使用 AI 之后，感觉自己比实际离开 AI 所能展示出的水平更能干？证明这是一种真实现象而非单项研究假象的最强证据会是什么？
@@ -45,7 +45,7 @@ connected_articles: [ranieri-biagini-ai-higher-education-taxonomy-review-2026, y
 
 ## 引言
 
-教育人工智能中的理论发展，坐落在本领域所借用的应用性 [[learning-theories|学习理论]] 与 AI 时代正在产出的全新构念之间的边界上。[[learning-theories]] 编录了应用于 AI 的既有理论（行为主义、建构主义、认知负荷、自我决定论等），而本概念追踪的是*理论化本身的过程与产物*：哪些新[[theories-and-frameworks|理论与框架]]正在诞生，既有理论如何被推进，以及教育人工智能研究是否理论化得好的方法论问题。
+教育人工智能中的理论发展，坐落在本领域所借用的应用性 [[learning-theories|学习理论]] 与 AI 时代正在产出的全新构念之间的边界上。[[learning-theories|学习理论]] 编录了应用于 AI 的既有理论（行为主义、建构主义、认知负荷、自我决定论等），而本概念追踪的是*理论化本身的过程与产物*：哪些新[[theories-and-frameworks|理论与框架]]正在诞生，既有理论如何被推进，以及教育人工智能研究是否理论化得好的方法论问题。
 - **一个规定自身比较条件的框架。** Nakamura（2026）把认知劳动的分工当作解释单元，把各类操作放在由外围到构成的连续谱上，指明用于界定增强与侵蚀的比较条件，并推导出七项有条件的可检验命题（[[nakamura-augmentation-erosion-cognitive-offloading-stem-2026|Nakamura，2026]]）。由于这些命题预测的是不同配置之间的差异，只报告平均效应的研究无法证实或推翻它们。
 
 ## 与 AI 共同学习的新理论
@@ -70,7 +70,7 @@ connected_articles: [ranieri-biagini-ai-higher-education-taxonomy-review-2026, y
 
 - **认知公地（The cognitive commons）。** [[cognitive-commons-ai-expertise-regeneration|Cognitive commons and expertise regeneration]] 借由公共池塘资源理论与 [[distributed-cognition|分布式认知]]，解释理性的 AI 采纳决策如何耗尽各行业更新所依赖的共享专业能力池。
 
-- **表现对学习（Performance vs. learning）。** [[genai-performance-vs-learning|Performance-vs-learning]] 对 AI 抬高的任务表现与持久学习之间的尖锐分化进行理论化，这一区分在本知识库的 [[learning-gains]] 证据中反复出现。
+- **表现对学习（Performance vs. learning）。** [[genai-performance-vs-learning|Performance-vs-learning]] 对 AI 抬高的任务表现与持久学习之间的尖锐分化进行理论化，这一区分在本知识库的 [[learning-gains|学习收益]] 证据中反复出现。
 
 - **认知性 [[ai-literacy|AI 素养]]（EAIL）。** [[constructing-epistemic-ai-literacy-student-ai-co-programming|Epistemic AI Literacy]] 把 AI 素养重构为一种以过程为导向的认知能力，核心在于当学生与生成式 AI 共同编程时，知识如何被建构与证成。
 
@@ -78,11 +78,11 @@ connected_articles: [ranieri-biagini-ai-higher-education-taxonomy-review-2026, y
 
 - **认知管护（Cognitive stewardship）。** [[credential-cognitive-stewardship-ai-assessment|Credential and cognitive stewardship]] 对在 AI 无处不在的评估情境中保护知识与学习的 [[governance|机构]]责任进行理论化。
 
-- **共同[[regulation]]与认知主动性。** [[ai-cognitive-partner-co-regulation-learning|AI as a cognitive partner in co-regulation]] 把执行功能、[[metacognition]]、分布式认知与 [[sociocultural-learning|sociocultural]] 发展整合为一个发展模型；[[epistemic-proactivity-math|epistemic proactivity]] 则对学生在 [[math-education|mathematics]] 中对 AI 的能动立场进行理论化。
+- **共同[[regulation|教育中的人工智能监管]]与认知主动性。** [[ai-cognitive-partner-co-regulation-learning|AI as a cognitive partner in co-regulation]] 把执行功能、[[metacognition|元认知]]、分布式认知与 [[sociocultural-learning|sociocultural]] 发展整合为一个发展模型；[[epistemic-proactivity-math|epistemic proactivity]] 则对学生在 [[math-education|mathematics]] 中对 AI 的能动立场进行理论化。
 
 - **人类—GAI [[student-engagement|互动]]范式。** [[strydom-human-gai-paradigms-2026|Strydom（2026）]] 针对本领域的"理论赤字"，把七种已实施的人类—GAI 互动范式（防御型、可能性聚焦型、增强型、开拓型、共生型、价值导向型、[[equity-in-ai-education|equity]]）奠基于 Schommer 的个人认识论信念多维模型之上——这是一种认识论取向而非工具取向的理论，解释个体如何不同地将自身定位于 AI 的相对位置。
 
-- **生态共同行动性框架（The Ecological Co-Agency Framework）。** [[reclaiming-epistemic-agency-co-agency-2026|Poudyal（2026）]] 论证 [[generative-ai|生成式 AI]] 把认识论权威从教师重新分配给学生、再分配给机器，并引入一个通过三个相互依存的维度定义共同行动性的框架——关系维度、调节维度（映射到 [[self-regulated-learning|SRL cycle]]）与 [[pedagogy|pedagogical]] 维度（教师采纳连续体）——全部受一个不可让渡的条件约束：人的认识论责任（可争议性、来源可溯、道德/智识信用的不可委派）。它把 [[agency]] 定位为一个*认识论*设计问题，而非 [[usability-research|usability]] 问题，为机构提供了比"平衡"更精确的语言来治理 GenAI 整合。
+- **生态共同行动性框架（The Ecological Co-Agency Framework）。** [[reclaiming-epistemic-agency-co-agency-2026|Poudyal（2026）]] 论证 [[generative-ai|生成式 AI]] 把认识论权威从教师重新分配给学生、再分配给机器，并引入一个通过三个相互依存的维度定义共同行动性的框架——关系维度、调节维度（映射到 [[self-regulated-learning|SRL cycle]]）与 [[pedagogy|pedagogical]] 维度（教师采纳连续体）——全部受一个不可让渡的条件约束：人的认识论责任（可争议性、来源可溯、道德/智识信用的不可委派）。它把 [[agency|学习者自主性]] 定位为一个*认识论*设计问题，而非 [[usability-research|usability]] 问题，为机构提供了比"平衡"更精确的语言来治理 GenAI 整合。
 
 - **关系性认识论能动性与认识论依赖。** [[du-yuan-epistemic-dependence-2026|Du 与 Yuan（2026）]] 对 AI 中介的依赖何时保留判断、何时取代判断，给出一个批判—整合性论述。他们用六个诊断标准（可争议性、可恢复性、可迁移性、可溯性、责任分散、认识论多元性）操作化"生产性依赖/有害性依赖"的边界，并追踪四条社会技术路径（流畅权威、无摩擦委派、不透明综合、制度化依赖）。他们的规范性提议**关系性认识论能动性**，在扩展关系自主性与认识论共同行动性脉络的同时保留一种显性的不对称——AI 可以塑造推理而无需承担对等的责任或正当的权威——同时在机构层面整合责任与认识论正义。作为一种与 AI 共同学习的理论，它把本领域的问题从"AI 是有益还是有害"转移到"哪些认识行为被保留、被转化还是被取代"，并使*依赖的设计*而非单纯的使用，成为教学与机构干预的对象。
 
@@ -90,9 +90,9 @@ connected_articles: [ranieri-biagini-ai-higher-education-taxonomy-review-2026, y
 
 ## 推进既有理论
 
-另一些工作把现有理论延伸进 AI 情境，而非开创新的范式：[[critical-thinking-paradox-genai-learning-2026|critical-thinking-paradox]] 工作把 [[cognitive-offloading|cognitive-load theory]] 与减负教学整合为一个三层框架；[[dollinger-equitable-assessment-ai-2026|equitable assessment]] 在 GenAI 冲击下重新理论化 [[assessment]]。[[reconceptualizing-community-inquiry-generative-ai|Ba、Gašević、Lim 与 Anderson（2026）]] 重新概念化 [[community-of-inquiry|Community of Inquiry]] 框架本身：他们不再把 GenAI 框定为工具、对话伙伴或一个推测性的"第四存在"，而是把它重新定位为一种*认识论条件*，重新配置认知存在、社会存在与 [[teacher-role|teaching]] 存在如何被实施、被见证与被治理——把 CoI 诸存在重构为人—GenAI 装配体的社会技术成就，并提出一个基于配置的启发式方法，其中 GenAI 的参与与探究质量通过人的责任而条件性地关联。其中许多属于概念框架工作（[[drummond-genai-business-schools-framework-2026|business-school frameworks]]、[[valid-student-simulation-llm-2026|valid simulation]]），把理论操作化以服务于实践。
+另一些工作把现有理论延伸进 AI 情境，而非开创新的范式：[[critical-thinking-paradox-genai-learning-2026|critical-thinking-paradox]] 工作把 [[cognitive-offloading|cognitive-load theory]] 与减负教学整合为一个三层框架；[[dollinger-equitable-assessment-ai-2026|equitable assessment]] 在 GenAI 冲击下重新理论化 [[assessment|评估]]。[[reconceptualizing-community-inquiry-generative-ai|Ba、Gašević、Lim 与 Anderson（2026）]] 重新概念化 [[community-of-inquiry|Community of Inquiry]] 框架本身：他们不再把 GenAI 框定为工具、对话伙伴或一个推测性的"第四存在"，而是把它重新定位为一种*认识论条件*，重新配置认知存在、社会存在与 [[teacher-role|teaching]] 存在如何被实施、被见证与被治理——把 CoI 诸存在重构为人—GenAI 装配体的社会技术成就，并提出一个基于配置的启发式方法，其中 GenAI 的参与与探究质量通过人的责任而条件性地关联。其中许多属于概念框架工作（[[drummond-genai-business-schools-framework-2026|business-school frameworks]]、[[valid-student-simulation-llm-2026|valid simulation]]），把理论操作化以服务于实践。
 
-[[metacognitive-ownership-human-ai-regulation-2026|Lin 与 Chang（2026）]] 扩展 [[self-regulated-learning]] 与人机调节，命名学习者所治理的对象——标准、[[evaluative-judgment|评价性判断]]与控制授权——而不只是 AI 所做的。
+[[metacognitive-ownership-human-ai-regulation-2026|Lin 与 Chang（2026）]] 扩展 [[self-regulated-learning|自我调节学习]] 与人机调节，命名学习者所治理的对象——标准、[[evaluative-judgment|评价性判断]]与控制授权——而不只是 AI 所做的。
 
 [[corbin-recognition-feedback-2026|Corbin、Tai 与 Flenady（2026）]]把 Honneth 与 Brandom 的承认理论引入反馈理论，主张使一条评语成为行动理由的，是彼此给予地位的相互归属，而不是信息的质量。
 
@@ -106,15 +106,15 @@ connected_articles: [ranieri-biagini-ai-higher-education-taxonomy-review-2026, y
 
 另一项框架贡献是 [[rismanchian-ai-education-four-decades-aixed-2026|Rismanchian 与 Doroudi 的 AI×Ed 类型学]]，它沿两个轴扩展 Kahn（1977）原始的"三种交互"——AI 的角色（应用工具 vs. 对人类智能的类比）与终端用户（研究者到学习者）——以定位任何 AIED 项目。除了给本领域分类，它论证应当复兴"AI 作为对人类智能的类比"这一理论与研究脉络，使用学习的计算与基于智能体的模型（例如他们自己 [[icap-framework|ICAP framework]] 的计算模型）来连接当代 [[learning-theories|学习理论]] 与计算建模——这是本领域在转向应用性、数据驱动工作后基本放弃的一个方法论方向。
 
-**比较哲学作为通向理论多元的路径。** Xie（2026）为理论发展建模了一条不同的路径：他不是在单一传统内部为教育中的 AI 做理论化，而是让各传统之间展开比较性对话，其中每个传统都"使另一个传统所遮蔽的东西显现"，并明确拒绝把它们综合进单一框架——这是一种把理论多元当作方法论立场，而非未解决分歧的做法。他论证非西方传统所能做的不仅是使辩论多样化：它们能重塑 AIED 理论的概念基础，把道家"道性"、修道与"真人"重构为在 AI 中介条件下重新思考 [[agency]]、教育的认识论目标与 [[ethics|ethical]] 行动的资源。他也坦率说明了局限：该贡献是单人、非经验的，并警告这样的转译需要情境化，以避免浪漫化与东方主义。([[daoism-ai-education-philosophy-2026]])
+**比较哲学作为通向理论多元的路径。** Xie（2026）为理论发展建模了一条不同的路径：他不是在单一传统内部为教育中的 AI 做理论化，而是让各传统之间展开比较性对话，其中每个传统都"使另一个传统所遮蔽的东西显现"，并明确拒绝把它们综合进单一框架——这是一种把理论多元当作方法论立场，而非未解决分歧的做法。他论证非西方传统所能做的不仅是使辩论多样化：它们能重塑 AIED 理论的概念基础，把道家"道性"、修道与"真人"重构为在 AI 中介条件下重新思考 [[agency|学习者自主性]]、教育的认识论目标与 [[ethics|ethical]] 行动的资源。他也坦率说明了局限：该贡献是单人、非经验的，并警告这样的转译需要情境化，以避免浪漫化与东方主义。([[daoism-ai-education-philosophy-2026|Xie, 2026]])
 
 ## 教育人工智能中的理论使用问题
 
-本领域的理论化参差不齐。[[limitations-in-aied-research|Limitations in AIEd research]] 记录到，AIEd 研究经常薄弱地或不加批判地使用理论——这是与可复现性和测量缺口并列的反复出现的方法论弱点。综述发现许多 AIEd 论文浅层地使用理论或完全不用理论（例如 [[llm-critical-thinking-teamwork-review|literature reviews]] 指出少有研究把干预奠基于学习理论）。这使得理论*发展*——以及理论*使用*——既是一项学术产出，也是一个质量议题，并与 [[research-methods-aied|research methods]] 和 [[ai-ed-evaluation]] 相连。
+本领域的理论化参差不齐。[[limitations-in-aied-research|Limitations in AIEd research]] 记录到，AIEd 研究经常薄弱地或不加批判地使用理论——这是与可复现性和测量缺口并列的反复出现的方法论弱点。综述发现许多 AIEd 论文浅层地使用理论或完全不用理论（例如 [[llm-critical-thinking-teamwork-review|literature reviews]] 指出少有研究把干预奠基于学习理论）。这使得理论*发展*——以及理论*使用*——既是一项学术产出，也是一个质量议题，并与 [[research-methods-aied|research methods]] 和 [[ai-ed-evaluation|人工智能教育评价]] 相连。
 
 ## 与教育人工智能哲学的关系
 
-理论发展与 [[philosophy-of-ai-in-education|教育人工智能哲学]] 是本知识库基础性工作中互补但不同的两条脉络。**理论发展**生产并经验检验"与 AI 共同学习"的*机制*——如生成主义、认知共同行动性、缺失的认知基线这样解释并预测学习者与 AI 如何互动的具名理论与框架。**哲学**追问这些机制所依赖的*预设*：什么算知识，谁算认识者，学习者从根本上是什么。像 [[learning-with-machines-toward-a-theory-of-epistemic-co-agency|认知共同行动性]] 这样的理论提出一个机制，同时隐含地采纳了关于分布式认知与 [[agency]] 的哲学承诺；哲学使这些承诺显化并变得可争议。理论发展问的是某个框架是否很好地解释了学习，哲学问的是它是否抓住了学习与心智真正是什么——两条脉络在本领域最基础的文献中相遇，而那些文献往往同时做这两件事。该领域批评者对这些理论所开启或关闭的方向有何说法，是另一个问题，汇集于[[critiques-of-ai-in-education|对教育中 AI 的批判]]。
+理论发展与 [[philosophy-of-ai-in-education|教育人工智能哲学]] 是本知识库基础性工作中互补但不同的两条脉络。**理论发展**生产并经验检验"与 AI 共同学习"的*机制*——如生成主义、认知共同行动性、缺失的认知基线这样解释并预测学习者与 AI 如何互动的具名理论与框架。**哲学**追问这些机制所依赖的*预设*：什么算知识，谁算认识者，学习者从根本上是什么。像 [[learning-with-machines-toward-a-theory-of-epistemic-co-agency|认知共同行动性]] 这样的理论提出一个机制，同时隐含地采纳了关于分布式认知与 [[agency|学习者自主性]] 的哲学承诺；哲学使这些承诺显化并变得可争议。理论发展问的是某个框架是否很好地解释了学习，哲学问的是它是否抓住了学习与心智真正是什么——两条脉络在本领域最基础的文献中相遇，而那些文献往往同时做这两件事。该领域批评者对这些理论所开启或关闭的方向有何说法，是另一个问题，汇集于[[critiques-of-ai-in-education|对教育中 AI 的批判]]。
 
 ## 实践启示
 

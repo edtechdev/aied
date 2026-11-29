@@ -46,7 +46,7 @@ O toplantı için kısa yanıt: YZ aramayı, ilk tarama geçişini, kodlama triy
 
 **2.** Otomasyonu taramaya koyun. Veri çıkarımı, uzlaştırma ve sentezi insanlarda tutun.
 
-**3.** Otomatik bir geçiş veriye dokunmadan önce kod kitabını ve rubriği sabitleyin.
+**3.** Otomatik bir geçiş veriye dokunmadan önce kod kitabını ve [[rubrics|rubriği]] sabitleyin.
 
 **4.** Doğrulamanın ne anlama geldiğine ve kimin imzalayacağına karar verin. Bir model ile bir kodlayıcı arasındaki uyum bir benzerlik ölçüsüdür, kalite sonucu değil.
 
@@ -74,7 +74,6 @@ Devir, ya hep ya hiçten daha ince taneli olabilir. [[agreement-not-quality-llm-
 
 Konu modellemesi, yorumu devralmadan bu yapıyı genişletebilir. [[ober-prompt-engineering-interview-transcripts-2026|Ober, Courey ve Flor (2026)]], 13 öğretmenle altı odak grubunda temellendirilmiş kodlamayı, Affinity Propagation ile kümelenen SentenceBERT gömme vektörlerini ve GPT-4 etiketlemesini birleştirdi. İnsan incelemesi, sohbet dolgusu olan 18 iletişim kümesini ve 16 dijital okuryazarlık kümesini attı; geriye 14 ve 16 anlamlı küme kaldı; ChatGPT-4o ile Copilot etiketlerin %33,3'ünde ve %43,8'inde anlaştı, kosinüs benzerliği 0,835–0,880 arasındaydı ve insan incelemesi belirgin bir halüsinasyon bulmadı. Çalışma işlenmiş bir boru hattıdır, bir karşılaştırma değil: yalnızca insan ya da yalnızca YZ koluna sahip değil ve 13 öğretmen genellenebilirliği ortaya koyamaz. Onu işbölümünü görmek için kullanın, hibritin alternatifleri yendiğinin kanıtı olarak değil.
 
-
 ## Doğrulamanın ne anlama geldiğine ve kimin imzalayacağına karar verin
 
 Bir model ile bir insan kodlayıcı arasındaki yüksek uyum, doğruluğu kanıtlamış gibi raporlanır. Kanıtlamaz. [[agreement-not-quality-llm-coding-verification|Liu ve ark. (2026)]], bağımsız bir uzmandan kaynağa kör biçimde 855 ikili kod setini yargılamasını istedi. İnsan-[[llm|LLM]] uyumu (ortalama Jaccard 0,30) insan-insan uyumunun (0,52) belirgin biçimde altında kaldı, ama kör doğrulayıcı insan ve makine kodlamasını ayırt edemediği oranlarda tercih etti (%51,5'e karşı %48,5, p = 0,537). Bazı vakalarda insan uzlaşması, doğrulayıcının model lehine reddettiği ortak bir yanlılığı kodluyordu.
@@ -83,7 +82,7 @@ Yani doğrulama adımı ne modelin çıktısı ne de kodlayıcının onunla uyum
 
 ## Hızlı arayın, sonra her kaynağı kendiniz kontrol edin
 
-Üretken arama özetler, önerir, sentezler ve konuşur; bu da sistemin bulduğu, okuyucunun yorumladığı eski düzenlemeyi sarsar ([[genai-academic-search-workshop]]). Ona bir keşif aracı olarak davranın. Atölye raporu iki uyarı taşıyor: yetenek eşit dağılmıyor ve yüksek atıflı akademisyenler düşük atıflı akranlarına göre kabaca iki kat oranında yeniden kuruluyor; bir [[librarians|kütüphaneci]] ise öğrencilerin üretken aramaya aşırı güvendiği, öğretim elemanlarının ise ona güvenmediği bir güven boşluğu tanımladı.
+Üretken arama özetler, önerir, sentezler ve konuşur; bu da sistemin bulduğu, okuyucunun yorumladığı eski düzenlemeyi sarsar ([[genai-academic-search-workshop|Liu, 2026]]). Ona bir keşif aracı olarak davranın. Atölye raporu iki uyarı taşıyor: yetenek eşit dağılmıyor ve yüksek atıflı akademisyenler düşük atıflı akranlarına göre kabaca iki kat oranında yeniden kuruluyor; bir [[librarians|kütüphaneci]] ise öğrencilerin üretken aramaya aşırı güvendiği, öğretim elemanlarının ise ona güvenmediği bir güven boşluğu tanımladı.
 
 Kaynak doğrulama, bunun tartışmaya kapalı hale geldiği yerdir ve başarısızlıklar itibarı taşıyan alanda, yazar alanında kümelenir. [[citation-errors-hallucinations-computing-education-2026|Denny ve ark. (2026)]], 723.930 yayını ve 15.872.533 kaynağı denetledi ve 14 bilgisayar eğitimi makalesinde, hepsi 2025 ve 2026 tarihli, 30 uydurma kaynak doğruladı. 30'un 17'si melezdi: gerçek bir başlık, uydurma ya da yanlış yazarlara eklenmiş. Bir teknik sempozyumda doğrulanan sayı 2025'te 3 iken 2026'da 17'ye çıktı; o yılki bildiri makalelerinin %2,3'ünde. Toplamları kasten bir alt sınırdır ve otomatik denetleyiciler doğru kabul ettikleri üst verinin kusurlarını devralır. Önce yazarları kontrol edin.
 
@@ -91,7 +90,7 @@ Kaynak doğrulama, bunun tartışmaya kapalı hale geldiği yerdir ve başarıs�
 
 Otomatik ölçüm fonksiyonları, opak kalırken kesin ve öngörücü görünebilir. [[ai-methodologies-science-education-research-2026|Martin ve ark.]] bunu Chang'in nomik ölçüm problemiyle çerçeveliyor: bir niceliği ölçmek, onu gözlenebilir bir şeye bağlayan bir yasa gerektirir ve bu yasa, niceliği zaten bilmeden test edilemez. YZ'den türetilen ölçüm fonksiyonları araştırmacıdan değil eğitim verisinden ve optimizasyondan doğar; bu yüzden [[explainable-ai|açıklanabilirlik]] çalışması, bir modelin anlamsal kavrayışı mı yoksa yalnızca anahtar sözcükleri mi izlediğini göstermek için önemlidir.
 
-Başarısızlık somut. [[zhang-platform-scores-miss-ai-teaching-agents-2026|Sekiz YZ öğretim ajanının değerlendirmesinde]], platformun kendi puanına göre üçüncü sırada olan ajan, uzman doğrulamalı bir rubrikte sonuncu oldu. İnsan-makine anlaşmazlığı rastgele değil sistemlidir ve insan-makine uyumunda rubriğin işletimselleştirilmesi çoğu zaman istem ustalığından daha önemlidir ([[machines-misread-pedagogical-quality|Tseng ve ark., 2026]]). Otomatik bir puan sizin aracınız haline gelmeden önce onu incelemeyi amaçladığınız yeteneğe bağlı bir ölçüye karşı doğrulayın. Ölçülerin kendisi için [[evaluating-ai-interventions-methods]] sayfasına bakın.
+Başarısızlık somut. [[zhang-platform-scores-miss-ai-teaching-agents-2026|Sekiz YZ öğretim ajanının değerlendirmesinde]], platformun kendi puanına göre üçüncü sırada olan ajan, uzman doğrulamalı bir rubrikte sonuncu oldu. İnsan-makine anlaşmazlığı rastgele değil sistemlidir ve insan-makine uyumunda rubriğin işletimselleştirilmesi çoğu zaman istem ustalığından daha önemlidir ([[machines-misread-pedagogical-quality|Tseng ve ark., 2026]]). Otomatik bir puan sizin aracınız haline gelmeden önce onu incelemeyi amaçladığınız yeteneğe bağlı bir ölçüye karşı doğrulayın. Ölçülerin kendisi için [[evaluating-ai-interventions-methods|bir eğitmen YZ i̇le i̇lgili müdahaleleri değerlendirmek i̇çin hangi ölçütleri]] sayfasına bakın.
 
 ## Yöntem bölümünü bir dışarıdan kişi denetleyebilecek biçimde yazın
 
@@ -115,7 +114,7 @@ Yorumlayıcı hamleleri kendinizde tutun. Neyin tema sayıldığı, bir öğrenc
 
 YZ'nin rolünü, yaptığınız doğrulamayı ve tek ders, tek araştırmacı tasarımının sınırlarını raporlayın. Bir iş akışı anlatısı etkililik sonucu değildir.
 
-Bir kohort simüle etmeyi varsayılan değil ileri düzey bir seçenek olarak ele alın. Simüle edilmiş öğrenenler gerçek öğrenci davranışının en kolay çeyreğini kapsama eğilimindedir ve kullanımdan sonra nadiren doğrulanır ([[simulating-students]]). Bir [[simulation|simülatörün]] hükmüne güvenmeden önce [[making-simulated-students-behave-like-learners]] sayfasını okuyun.
+Bir kohort simüle etmeyi varsayılan değil ileri düzey bir seçenek olarak ele alın. Simüle edilmiş öğrenenler gerçek öğrenci davranışının en kolay çeyreğini kapsama eğilimindedir ve kullanımdan sonra nadiren doğrulanır ([[simulating-students|öğrenci simülasyonu]]). Bir [[simulation|simülatörün]] hükmüne güvenmeden önce [[making-simulated-students-behave-like-learners|bir simüle öğrenciyi gerçek bir öğrenen gibi davrandırmayı nasıl başarırız?]] sayfasını okuyun.
 
 ## Araştırmacıların bu konuda yanlış yaptıkları
 
@@ -137,7 +136,7 @@ YZ projeden iş çıkarır. 115 günlük vaka çalışması, ajanın belleği bi
 
 **"Tescilli bir modeli denetleyemeyiz, yani raporlanacak bir şey yok."** PRISMA-LLM uygulama açıklamasını değerlendirme derinliğinden ayrı bir kademe olarak istiyor. Sistem, sürüm, istemler, insanların neyi kontrol ettiği ve nerede başarısız olduğu kapalı bir model için de raporlanabilir.
 
-**"Etik kurul bunu asla onaylamaz."** İncelenen makalelerin %84,1'inde model erişimi tescilliydi; bu da öğrenci metninin tipik olarak kurumunuzdan çıktığı anlamına gelir. Yalnızca eğitim amacının gerektirdiğini toplayın, öğrenen verisinin satıcının modellerini eğitip eğitmediğini kontrol edin ve hassasiyetin yüksek olduğu yerlerde yerel ya da sentetik veriyi tercih edin. [[equity-ethics-pedagogical-safety-research]] yükümlülükleri tümüyle ele alır.
+**"Etik kurul bunu asla onaylamaz."** İncelenen makalelerin %84,1'inde model erişimi tescilliydi; bu da öğrenci metninin tipik olarak kurumunuzdan çıktığı anlamına gelir. Yalnızca eğitim amacının gerektirdiğini toplayın, öğrenen verisinin satıcının modellerini eğitip eğitmediğini kontrol edin ve hassasiyetin yüksek olduğu yerlerde yerel ya da sentetik veriyi tercih edin. [[equity-ethics-pedagogical-safety-research|Eğitimde yapay zeka araştırmaları eşitliği, erişilebilirliği, gizliliği, etiği]] yükümlülükleri tümüyle ele alır.
 
 **"Bu elle yapmaktan daha yavaş olacak."** Küçük bir proje için çoğu zaman öyledir. Lehine olan gerekçe ölçekte kapsama dayanır; abartmama gerekçesi de aynı 115 günlük anlatıya dayanır.
 
@@ -155,4 +154,4 @@ YZ projeden iş çıkarır. 115 günlük vaka çalışması, ajanın belleği bi
 
 ## Bundan sonra nereye
 
-Yol arkadaşı sorular: bir müdahalenin nasıl ölçüleceği üzerine [[evaluating-ai-interventions-methods]], sistemi ve kendi YZ kullanımınızı raporlama üzerine [[reporting-interpreting-aied-research]], literatürün nerede ince olduğu üzerine [[research-gaps-aied]]. [[equity-ethics-pedagogical-safety-research]] öğrenci verisini ele alır ve [[ai-assisted-educational-research]] bu sayfanın arkasındaki tam kavram sayfasıdır.
+Yol arkadaşı sorular: bir müdahalenin nasıl ölçüleceği üzerine [[evaluating-ai-interventions-methods|bir eğitmen YZ i̇le i̇lgili müdahaleleri değerlendirmek i̇çin hangi ölçütleri]], sistemi ve kendi YZ kullanımınızı raporlama üzerine [[reporting-interpreting-aied-research|eğitimde yapay zeka araştırmalarını bildirmenin]], literatürün nerede ince olduğu üzerine [[research-gaps-aied|eğitimde yapay zeka araştırma literatüründeki kayda değer boşluklar nelerdir?]]. [[equity-ethics-pedagogical-safety-research|Eğitimde yapay zeka araştırmaları eşitliği, erişilebilirliği, gizliliği, etiği]] öğrenci verisini ele alır ve [[ai-assisted-educational-research|YZ destekli eğitim araştırması]] bu sayfanın arkasındaki tam kavram sayfasıdır.

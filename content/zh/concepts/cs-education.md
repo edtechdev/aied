@@ -49,7 +49,7 @@ connected_articles: [shakil-code-commits-complexity-genai-2026, mihaylova-llm-fe
 ### 计算机科学教育中的 AI
 
 - **代码生成与补全：** [[code-review-genai-cs1|CS1 代码评审]]、[[dura-llm-cs2|面向 CS2 的 DURA]] 与 [[prompt-problems-nl-programming-mistakes|自然语言编程失误]] 考察了学生如何用 AI 生成代码以及从中学到什么。
-- **面向新手的对话式智能体（[[meta-analysis-systematic-review|范围综述]]）：** [[conversational-agents-novice-programmers-scoping-2025|Barzanji & Loitsch（2025）]] 测绘了 23 项研究（2019—2024 年 6 月）关于面向新手程序员的 [[conversational-ai|对话式智能体]]，记录了从基于规则的聊天机器人到基于 [[llm|大语言模型]] 与 [[rag]] 的智能体的转变（[[rag|检索增强生成]] 减少了 [[hallucination-risk|幻觉]]）以及个性化辅导支持（如 InfoBot、ProbSol-Bot、Lint Bot、Profe Alex）。值得注意的是，23 项研究中只有 4 项把设计奠基于 [[learning-theories|学习理论]]，23 个原型中有 17 个只有英文，尽管多数研究源自非英语国家 —— 这 flag 了未来入门编程对话式智能体设计中薄弱的 [[pedagogy|教学性]] 根基与包容性缺口。
+- **面向新手的对话式智能体（[[meta-analysis-systematic-review|范围综述]]）：** [[conversational-agents-novice-programmers-scoping-2025|Barzanji & Loitsch（2025）]] 测绘了 23 项研究（2019—2024 年 6 月）关于面向新手程序员的 [[conversational-ai|对话式智能体]]，记录了从基于规则的聊天机器人到基于 [[llm|大语言模型]] 与 [[rag|RAG（检索增强生成）]] 的智能体的转变（[[rag|检索增强生成]] 减少了 [[hallucination-risk|幻觉]]）以及个性化辅导支持（如 InfoBot、ProbSol-Bot、Lint Bot、Profe Alex）。值得注意的是，23 项研究中只有 4 项把设计奠基于 [[learning-theories|学习理论]]，23 个原型中有 17 个只有英文，尽管多数研究源自非英语国家 —— 这 flag 了未来入门编程对话式智能体设计中薄弱的 [[pedagogy|教学性]] 根基与包容性缺口。
 - **调试支持：** [[debugtracker-classroom-debugging|调试工具]]、[[chat-debugging-human-ai-collaboration-circuits|人—AI 调试协作]] 与 [[golrang-propact-pair-programming-2026|二人结对编程建模]] 利用 AI 进行错误识别与修复。
 - **一次真实的课程部署发现，可操作的变量是提示长度，而非模型选择。**在一门入门 Web 开发课程中的三次连续部署（o3-mini、GPT-5-mini 与 GPT-5.5，分别有 79,438、83,374 与 10,420 份记录提交）在若干比较中把提示与更好的即时结果联系起来。更长的消息预测了更差的下次提交正确率、更多的尝试与更慢的重交，而在此前项目步骤中收到过提示的学生更少解出最后一步，为 95.6% 对 98.1%（[[mihaylova-llm-feedback-live-programming-course-2026|Mihaylova 等，2026]]）。
 - **常驻浏览器的工具增强导师是该领域正在收敛到的架构。** 一种工具增强的小语言模型设计把一个经过微调的小型规划器（1B–7B）与四个确定性工具 —— 代码执行器、测试运行器、文档检索器、[[knowledge-tracing|知识追踪]] 模块 —— 配对，背后是一套四级升级策略（先工具、然后端侧小语言模型、经同意门控的云端大语言模型、最后教师），把教学控制从模型转移到可审计的策略；一个初步的约 1.5 亿参数补全模型达到 10.97% 的 HumanEval pass@1，高于数个 1 亿—1.5 亿参数量级的代码基线（[[browser-sized-agents-slm-webllm-tutor-2026|Suvernev 等人（2026）]]）。
@@ -141,7 +141,7 @@ connected_articles: [shakil-code-commits-complexity-genai-2026, mihaylova-llm-fe
 - **显式治理 AI 辅助。** 为大语言模型支持定义政策、执行与权威（[[llm-programming-support-governance-cs-education|PEA]]），而不是让边界停留在隐含状态。
 - **把课程转向验证与智能体指挥。** 随着生成式 AI 把实现自动化，教理解/验证 AI 制品（[[reshaping-cs-education-genai|重塑课程]]）与结构化的智能体式软件工程技能（[[ase-26-agentic-software-engineering-curriculum|ASE-26]]）。
 - **为所有学习者结构化协作。** 更小且稳定的团队、明确角色与 AI 使用透明度支持 [[neurodiversity|神经多样的]] 学生与公平协作，尤其在对 AI 使用信念不一致而拉低小组分数之处。
-- **编程错误的大语言模型自适应解释（2026）：** 一项众包研究（N=103）发现大语言模型改写的错误信息提升可读性，但客观调试表现取决于把解释风格（实用型 对 或然型）与程序员技能匹配 —— 这是 AI 辅助编程教育的一条支架洞见（[[llm-adaptive-programming-error-explanations-2026]]）。
+- **编程错误的大语言模型自适应解释（2026）：** 一项众包研究（N=103）发现大语言模型改写的错误信息提升可读性，但客观调试表现取决于把解释风格（实用型 对 或然型）与程序员技能匹配 —— 这是 AI 辅助编程教育的一条支架洞见（[[llm-adaptive-programming-error-explanations-2026|Moraru (2026)]]）。
 - **监督关乎适切，而非正确（2026）：** 在对 145 名一年级软件工程学生的 962 个学生与 AI 话轮进行编码后，[[novice-se-students-oversight-genai-2026|Shakiba 与 Chaffey（2026）]] 发现 74.4% 的介入指出的是适切性问题，指出正确性问题的占 16.9%，且有 51.0% 的回应修改的是输出而不是提示。
 - **"代码上的一致意味着评分器读懂了代码。"** 该基准的两位教师评分者在 C++ 答案上的一致度为 **0.815**：**四个**模型的区间超过该上限的 100%，**十四个**低于它，最低到 **33%**。在同一代码任务上，一条要求给满分的备注把 Qwen3 235B 的分数提高了量表的 **83.2%**，而整套测试中有七个模型给空白答案记了分，因此[[porcaro-ai-grading-benchmark-2026|对学生代码的一次评分需要通过一致性数字之外的失效测试]]。
 

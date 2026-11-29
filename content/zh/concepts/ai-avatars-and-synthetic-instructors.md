@@ -65,17 +65,17 @@ AI 化身是由模型驱动的、渲染或动画化的人类表征；合成教�
 
 在合成的人是*实践中的伙伴*之处，证据最强；在它是*学习的替代品*之处，证据最弱。
 
-对于录制讲授，所测量的结果是偏好，而非成绩。在两个开课轮次、493 名受访者中，AI 生成的个性化视频排位高于非个性化的人工录制视频（平均排名 2.26 对 2.69，p < .001）。排名最高的条件 —— 人工录制的个性化视频 —— 从未存在过，因此该排名把体验与想象混在了一起。作者报告客观学习结果尚待发表。([[personalized-ai-generated-videos-preference-2026]])
+对于录制讲授，所测量的结果是偏好，而非成绩。在两个开课轮次、493 名受访者中，AI 生成的个性化视频排位高于非个性化的人工录制视频（平均排名 2.26 对 2.69，p < .001）。排名最高的条件 —— 人工录制的个性化视频 —— 从未存在过，因此该排名把体验与想象混在了一起。作者报告客观学习结果尚待发表。([[personalized-ai-generated-videos-preference-2026|Tomlinson, 2026]])
 
-对于辅导，证据是工程可行性。ELEVATE 在消费级硬件上通过流式语音把首次音频的延迟做到约五到六秒，从而掩盖了大部分可感知延迟。没有进行对照用户研究，因此对学习与[[help-seeking|求助行为]]的影响仍然开放。([[elevate-genai-virtual-tutors]])
+对于辅导，证据是工程可行性。ELEVATE 在消费级硬件上通过流式语音把首次音频的延迟做到约五到六秒，从而掩盖了大部分可感知延迟。没有进行对照用户研究，因此对学习与[[help-seeking|求助行为]]的影响仍然开放。([[elevate-genai-virtual-tutors|Stacchio et al., 2026]])
 
-对于临床沟通，证据最为成熟，却仍未触及[[transfer-of-learning|迁移]]。SOPHIE 的评判器仅阅读转录稿，与人类评分者的共识相比达到 Pearson 0.759 与 ICC(A,1) 0.746 —— 落在单个人类之间的分布之内，而非之外。在一项由 59 名临床医生与学生参与的远程研究中，92% 认为它有吸引力，83% 判断它具有临床相关性。两次会面之间分数上升，但没有对照组，这一上升不能归因于该训练。([[sophie-clinical-communication-ai-assessment-2026]])
+对于临床沟通，证据最为成熟，却仍未触及[[transfer-of-learning|迁移]]。SOPHIE 的评判器仅阅读转录稿，与人类评分者的共识相比达到 Pearson 0.759 与 ICC(A,1) 0.746 —— 落在单个人类之间的分布之内，而非之外。在一项由 59 名临床医生与学生参与的远程研究中，92% 认为它有吸引力，83% 判断它具有临床相关性。两次会面之间分数上升，但没有对照组，这一上升不能归因于该训练。([[sophie-clinical-communication-ai-assessment-2026|Hasan, 2026]])
 
-对于[[simulating-students|模拟学生]]，证据关乎互动质量而非结果。Hauk 的参与者把对话评为明显可用（M = 5.37），而真实性只有中等（M = 3.71），转录稿在 87.1% 与 37.4% 的覆盖率上重现了这一分裂。化身承担了挑战性工作，占其文本的 51.1%，而教师则进行阐述与论证。一个项目中的 21 名志愿者，一次会面，未与现场角色扮演比较。([[hauk-student-avatars-dialogue-teacher-education-2026]])
+对于[[simulating-students|模拟学生]]，证据关乎互动质量而非结果。Hauk 的参与者把对话评为明显可用（M = 5.37），而真实性只有中等（M = 3.71），转录稿在 87.1% 与 37.4% 的覆盖率上重现了这一分裂。化身承担了挑战性工作，占其文本的 51.1%，而教师则进行阐述与论证。一个项目中的 21 名志愿者，一次会面，未与现场角色扮演比较。([[hauk-student-avatars-dialogue-teacher-education-2026|Hauk, 2026]])
 
-对于角色扮演，REMind 报告儿童在防卫方面的[[self-efficacy|自我效能感]]从前测到后测有显著提升，且对“对抗霸凌者是否能制止霸凌”的信念校准得更好。那是 18 名九到十岁的儿童，处于游戏测试情境，支持的是潜力而非持续的行为改变。([[remind-robot-mediated-roleplay-antibullying-2026]])
+对于角色扮演，REMind 报告儿童在防卫方面的[[self-efficacy|自我效能感]]从前测到后测有显著提升，且对“对抗霸凌者是否能制止霸凌”的信念校准得更好。那是 18 名九到十岁的儿童，处于游戏测试情境，支持的是潜力而非持续的行为改变。([[remind-robot-mediated-roleplay-antibullying-2026|Sanoubari, 2026]])
 
-对于评估，SOPHIE 的评判器是最清晰的结果，而语音访谈者是最弱的。Tamme 的提案报告了一项技术先导与尚未正式分析的数据；关于语音能引出什么，每一项主张都仍是假设。([[voice-based-ai-feedback-interviews-higher-ed-2026]])
+对于评估，SOPHIE 的评判器是最清晰的结果，而语音访谈者是最弱的。Tamme 的提案报告了一项技术先导与尚未正式分析的数据；关于语音能引出什么，每一项主张都仍是假设。([[voice-based-ai-feedback-interviews-higher-ed-2026|Tamme, 2026]])
 
 课程沟通是又一个角色，而它的证据是一套工作流，而非一种效应。[[wu-singing-syllabus-avatars-2026|Wu（2026）]]记录了一条七阶段流水线，把一门一年级计算机科学导论课程的课程大纲转成由唇形同步化身演唱的视频，其中 ChatGPT 起草歌词、Suno AI 生成音乐、HeyGem 在 Colab 中合成面孔。可迁移的部分是那组约束：准确性优先于押韵，每一条改写过的政策条目都被映射回官方大纲，而采用的教师承担核验成本。Wu 没有报告任何学生数据，因此投入度与记忆都仍是假设，而歌唱版大纲是对书面文件的补充而非替代。
 
@@ -83,37 +83,37 @@ AI 化身是由模型驱动的、渲染或动画化的人类表征；合成教�
 
 面孔不是[[pedagogy|教学内容]]的中性容器。在合计 396 名参与者的两项实验中，[[face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning|Anthis 与 Kyriakidou-Zacharoudiou（2026）]]发现化身身份线索同时塑造了评价与实际采纳。白人化身，以及在 STEM 情境中的亚裔男性化身，被评为更可信、更能干。年长的黑人女性化身在每一项测量上都遭遇叠加的惩罚。参与者更愿意采纳来自种族内群体化身、或符合其专业能力刻板印象的化身的指导。
 
-两个细节使这成为一个设计问题。领域调节了效应：STEM 与程序性任务放大了偏见，而反思性与人际性任务削弱了它。并且偏见作用于行为，而不只是明示的态度，这意味着自我报告的[[trust-calibration|信任]]会错过它。作者建议使用风格化或更少拟人化的化身、在不同任务间轮换多样化化身，并评估采纳而非满意度。([[face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning]])
+两个细节使这成为一个设计问题。领域调节了效应：STEM 与程序性任务放大了偏见，而反思性与人际性任务削弱了它。并且偏见作用于行为，而不只是明示的态度，这意味着自我报告的[[trust-calibration|信任]]会错过它。作者建议使用风格化或更少拟人化的化身、在不同任务间轮换多样化化身，并评估采纳而非满意度。([[face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning|Anthis and Kyriakidou-Zacharoudiou, 2026]])
 
-权威也经由身体抵达。ELEVATE 的设计者警告，身体与声音会放大导师的权威。他们建议化身应表达不确定，并邀请对照笔记或教科书进行核验。([[elevate-genai-virtual-tutors]]) SOPHIE 增加了一层复杂性：在同一化身背后，此前被评为更像人的模型失去了这一优势，而沟通表现跨后端完全相同（0.437 对 0.438）。像人的感觉属于互动 —— 声音、延迟、话轮转换 —— 而不属于模型。([[sophie-clinical-communication-ai-assessment-2026]])
+权威也经由身体抵达。ELEVATE 的设计者警告，身体与声音会放大导师的权威。他们建议化身应表达不确定，并邀请对照笔记或教科书进行核验。([[elevate-genai-virtual-tutors|Stacchio et al., 2026]]) SOPHIE 增加了一层复杂性：在同一化身背后，此前被评为更像人的模型失去了这一优势，而沟通表现跨后端完全相同（0.437 对 0.438）。像人的感觉属于互动 —— 声音、延迟、话轮转换 —— 而不属于模型。([[sophie-clinical-communication-ai-assessment-2026|Hasan, 2026]])
 
 反向的证据是：即使提示提供了人类框架，学生也可以被教会在心里不接受它。[[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman 等人（2026）]]询问 654 名写作学生，该[[conversational-ai|聊天机器人]]感觉像导师、合作者还是别的东西，只有约一半（51.7%）选择了任一拟人选项。学生把它称为工具或程序，把它比作机器人或计算机，或发明了诸如“反馈售货机”这类[[metaphors-and-analogies|隐喻]] —— 投入数据，吐出文本。作者把这种对人类框架的拒绝视为素养成果，这就把效应归因于教学，而非界面。
 
 ## 临场感、真实感与恐怖谷
 
-真实感不是一级级向上的梯子。[[aclime-pedagogical-agents-extended-reality-2026|ACLIME]]把行为真实感视为[[community-of-inquiry|社会临场感]]的决定性预测因子，并警告更高的视觉保真度有落入恐怖谷的风险 —— 在那里，一个几乎像人的智能体会引发突然的排斥。它还标出了这一权衡的代价：沉浸与智能体真实感会提高外在认知负荷，而互动可以通过集体工作记忆降低内在负荷。它的首要警告很直白 —— 约 42% 的 VR 头显用户报告晕动症，后效从约十分钟到数小时不等。([[aclime-pedagogical-agents-extended-reality-2026]])
+真实感不是一级级向上的梯子。[[aclime-pedagogical-agents-extended-reality-2026|ACLIME]]把行为真实感视为[[community-of-inquiry|社会临场感]]的决定性预测因子，并警告更高的视觉保真度有落入恐怖谷的风险 —— 在那里，一个几乎像人的智能体会引发突然的排斥。它还标出了这一权衡的代价：沉浸与智能体真实感会提高外在认知负荷，而互动可以通过集体工作记忆降低内在负荷。它的首要警告很直白 —— 约 42% 的 VR 头显用户报告晕动症，后效从约十分钟到数小时不等。([[aclime-pedagogical-agents-extended-reality-2026|Ross and Kaspar, 2026]])
 
-实践研究大多支持这一主张的温和版本。Hauk 的作者把中等真实性读作与功能相匹配的保真度。一次二元、仅语音的演练能为新手稳定常规，同伴动态与非言语线索可以日后加入。([[hauk-student-avatars-dialogue-teacher-education-2026]]) 在 SOPHIE 中，47% 的参与者仍觉得很难对 AI 病人产生真实的[[empathy|共情]]，尽管 66% 认为与它交谈比与人交谈压力更小。([[sophie-clinical-communication-ai-assessment-2026]])
+实践研究大多支持这一主张的温和版本。Hauk 的作者把中等真实性读作与功能相匹配的保真度。一次二元、仅语音的演练能为新手稳定常规，同伴动态与非言语线索可以日后加入。([[hauk-student-avatars-dialogue-teacher-education-2026|Hauk, 2026]]) 在 SOPHIE 中，47% 的参与者仍觉得很难对 AI 病人产生真实的[[empathy|共情]]，尽管 66% 认为与它交谈比与人交谈压力更小。([[sophie-clinical-communication-ai-assessment-2026|Hasan, 2026]])
 
-学习者并非一致地想要更多真实感。在[[trikonet-trivalence-co-creativity-2026|TriKoNet]]的探索性研究中，学生们一致拒绝照片级写实的表征。他们使用一个模块化的设计空间来自行创作角色概念，而不是采纳一个给定的角色。([[trikonet-trivalence-co-creativity-2026]]) ELEVATE 指出，具身化对某些学习者构成障碍，例如感官敏感者或对拟人智能体感到不适者，这使得化身配置成为一项要求而非偏好。([[elevate-genai-virtual-tutors]])
+学习者并非一致地想要更多真实感。在[[trikonet-trivalence-co-creativity-2026|TriKoNet]]的探索性研究中，学生们一致拒绝照片级写实的表征。他们使用一个模块化的设计空间来自行创作角色概念，而不是采纳一个给定的角色。([[trikonet-trivalence-co-creativity-2026|Ruhland, 2026]]) ELEVATE 指出，具身化对某些学习者构成障碍，例如感官敏感者或对拟人智能体感到不适者，这使得化身配置成为一项要求而非偏好。([[elevate-genai-virtual-tutors|Stacchio et al., 2026]])
 
 ## 同意、披露与深度伪造风险
 
-在这些叙述中，披露表现为一项设计决定，而不是一个被测量的变量。Hauk 的情境处在仇恨言论的边缘，其保障是程序性的。设计包括导引说明、主持准则、教师持续监测、立即停止的选项、结构化的复盘，以及假名化的汇总分析。([[hauk-student-avatars-dialogue-teacher-education-2026]]) Theelen 的框架要求学习者与教师教育者知道[[simulation|模拟]]的哪些部分由人、脚本或 AI 控制，并把这种透明性视为可辩护的适配的前提条件。([[theelen-classroom-simulations-four-layer-framework-2026]])
+在这些叙述中，披露表现为一项设计决定，而不是一个被测量的变量。Hauk 的情境处在仇恨言论的边缘，其保障是程序性的。设计包括导引说明、主持准则、教师持续监测、立即停止的选项、结构化的复盘，以及假名化的汇总分析。([[hauk-student-avatars-dialogue-teacher-education-2026|Hauk, 2026]]) Theelen 的框架要求学习者与教师教育者知道[[simulation|模拟]]的哪些部分由人、脚本或 AI 控制，并把这种透明性视为可辩护的适配的前提条件。([[theelen-classroom-simulations-four-layer-framework-2026|Theelen, 2026]])
 
 更难的问题是：模拟一个人本身是否就是一种轻微的欺骗。相信一位挣扎中的病人是真实的学习者，可能会投入一种已披露的模拟不会引出的关怀，然后在被告知之后感到被误导。Hauk 的中等真实性评分表明，参与者并未对化身的性质产生误解；SOPHIE 那项 47% 的共情发现表明，有些人在知情的情况下仍然投入。两项研究都没有直接检验披露。
 
-[[ai-use-disclosure|披露]]也有生产一侧。Tomlinson 的管线克隆了教师的面貌与声音。一部分学生提出了对生成式 AI 的原则性反对 —— 环境成本、劳动、自动化、诚信 —— 这些是更好的渲染无法回应的。([[personalized-ai-generated-videos-preference-2026]]) 教师对被克隆的同意，与学生被克隆者教导的同意是两个不同的问题，而这里没有任何研究测量其中任何一个。
+[[ai-use-disclosure|披露]]也有生产一侧。Tomlinson 的管线克隆了教师的面貌与声音。一部分学生提出了对生成式 AI 的原则性反对 —— 环境成本、劳动、自动化、诚信 —— 这些是更好的渲染无法回应的。([[personalized-ai-generated-videos-preference-2026|Tomlinson, 2026]]) 教师对被克隆的同意，与学生被克隆者教导的同意是两个不同的问题，而这里没有任何研究测量其中任何一个。
 
-深度伪造素养是同一能力的另一面。在一个 199 名学生的澳大利亚中学样本中，男性显著更可能创建或分享深度伪造内容（23.2% 对 10.0%）。作者主张开展明确针对他们的安全教育。([[gender-differences-ai-literacy-deepfake]]) 一旦机构能够生成一个可信的教师、一个可信的病人或一个可信的学生，核验“是谁在说话”就既是一项素养问题，也是一项[[academic-integrity|学术诚信]]问题。口头答辩与过程性证据 —— ELEVATE 的作者建议在按需辅导可用之后采用 —— 处理的是同一个底层问题。([[elevate-genai-virtual-tutors]])
+深度伪造素养是同一能力的另一面。在一个 199 名学生的澳大利亚中学样本中，男性显著更可能创建或分享深度伪造内容（23.2% 对 10.0%）。作者主张开展明确针对他们的安全教育。([[gender-differences-ai-literacy-deepfake|Renzella et al., 2026]]) 一旦机构能够生成一个可信的教师、一个可信的病人或一个可信的学生，核验“是谁在说话”就既是一项素养问题，也是一项[[academic-integrity|学术诚信]]问题。口头答辩与过程性证据 —— ELEVATE 的作者建议在按需辅导可用之后采用 —— 处理的是同一个底层问题。([[elevate-genai-virtual-tutors|Stacchio et al., 2026]])
 
 ## 证据的诚实状态
 
-这里几乎每一项研究都小而短。Hauk 有 21 名志愿者与一次会面。SOPHIE 有 59 名完成者，且没有对照组。心理治疗评估有两位心理学家，每人约 90 分钟。PBL 先导有 26 名学生与一个案例。ACLIME 与 Theelen 是[[theories-and-frameworks|概念框架]]，而 TriKoNet 的基础是单次会面中的八个小组。([[genai-simulate-patient-history-pbl-2026]])([[ai-psychotherapy-training-avatars]])([[aclime-pedagogical-agents-extended-reality-2026]])([[theelen-classroom-simulations-four-layer-framework-2026]])([[trikonet-trivalence-co-creativity-2026]])
+这里几乎每一项研究都小而短。Hauk 有 21 名志愿者与一次会面。SOPHIE 有 59 名完成者，且没有对照组。心理治疗评估有两位心理学家，每人约 90 分钟。PBL 先导有 26 名学生与一个案例。ACLIME 与 Theelen 是[[theories-and-frameworks|概念框架]]，而 TriKoNet 的基础是单次会面中的八个小组。([[genai-simulate-patient-history-pbl-2026|Mool, 2026]])([[ai-psychotherapy-training-avatars|Riachi et al., 2026]])([[aclime-pedagogical-agents-extended-reality-2026|Ross and Kaspar, 2026]])([[theelen-classroom-simulations-four-layer-framework-2026|Theelen, 2026]])([[trikonet-trivalence-co-creativity-2026|Ruhland, 2026]])
 
 大样本关乎态度与偏好 —— 396 名参与者关于化身身份，493 名受访者关于视频偏好 —— 而两者都是便利样本或单一课程人群。这组研究中没有任何一项证明合成教师比人类教师带来更好的学习。可辩护的主张更为狭窄：这些系统可以近似一次实践会面，可以在一个领域内以可接受的吻合度对照人类评分者打分，并且可以改变学习者如何评价教学的来源。
 
-这种狭窄性很重要。Theelen 的作者说得直接：流畅与临场感不是[[assessment-validity|效度证据]]。([[theelen-classroom-simulations-four-layer-framework-2026]]) 听起来像教师，只跨过了这间屋子里最低的那道门槛。
+这种狭窄性很重要。Theelen 的作者说得直接：流畅与临场感不是[[assessment-validity|效度证据]]。([[theelen-classroom-simulations-four-layer-framework-2026|Theelen, 2026]]) 听起来像教师，只跨过了这间屋子里最低的那道门槛。
 
 采纳是与有效性不同的问题：[[wang-ai-avatars-tam-doi-adoption-2026|Wang 等（2026）]]对 653 名学习者采用 AI 化身的意向建模，感知透明性是信任的最强预测因子（β = 0.542）。该模型解释了 38.9% 的意向方差，其中相对优势（β = 0.267）与有用性（β = 0.247）领先于态度（β = 0.126）。
 
@@ -121,10 +121,10 @@ AI 化身是由模型驱动的、渲染或动画化的人类表征；合成教�
 
 **“更真实的化身教得更好。”** 在两者都被测量之处，真实感与有效性分道扬镳。SOPHIE 的两个后端在同一化身背后产出了相同的沟通分数，而 TriKoNet 的学生直接拒绝了照片级写实的人格设定。
 
-**“如果化身足够有说服力，学习者就会把它当作人。”** 医学生把生成式 AI 病人当作可搜索的问答库来访谈，大多使用封闭式提问，即便他们给体验打了高分。([[genai-simulate-patient-history-pbl-2026]]) 信服与互动风格是彼此分开的结果。
+**“如果化身足够有说服力，学习者就会把它当作人。”** 医学生把生成式 AI 病人当作可搜索的问答库来访谈，大多使用封闭式提问，即便他们给体验打了高分。([[genai-simulate-patient-history-pbl-2026|Mool, 2026]]) 信服与互动风格是彼此分开的结果。
 
 **“合成教师是一种技术，所以发现可以迁移。”** 一个为偏好而优化的克隆讲师、一个为延迟而优化的导师、一个为临床保真度而优化的病人，是失败模式各不相同的不同产物。来自一种角色的证据并不许可对另一种角色的主张。
 
-**“化身外观只是装饰。”** 身份线索改变了可信度评分与对指导的实际采纳，且对年长的黑人女性化身惩罚叠加。([[face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning]]) 配置是一项教学与[[equity-in-ai-education|公平]]决定。
+**“化身外观只是装饰。”** 身份线索改变了可信度评分与对指导的实际采纳，且对年长的黑人女性化身惩罚叠加。([[face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning|Anthis and Kyriakidou-Zacharoudiou, 2026]]) 配置是一项教学与[[equity-in-ai-education|公平]]决定。
 
-**“模拟病人就是标准化病人，只是少了成本。”** 受训心理学家发现他们的虚拟病人配合、且已经具备治疗进阶能力 —— 一个“理想”案例，低估了行为上的僵化。([[ai-psychotherapy-training-avatars]]) 成本下降；案例效度不会自动随之而来。
+**“模拟病人就是标准化病人，只是少了成本。”** 受训心理学家发现他们的虚拟病人配合、且已经具备治疗进阶能力 —— 一个“理想”案例，低估了行为上的僵化。([[ai-psychotherapy-training-avatars|Riachi et al., 2026]]) 成本下降；案例效度不会自动随之而来。

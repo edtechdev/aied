@@ -52,7 +52,7 @@ AI 改变了这一构念所描述的困难格局。当一个模型能在第一�
 
 **它往往并不调节倡导者所期待的东西。** [[ai-literacy-graduate-employability-2026|一项关于 AI 素养与就业能力的研究]]假设成长型思维会强化从[[ai-literacy|AI 素养]]到[[career-development-and-readiness|职业适应力]]的路径，结果完全没有发现调节作用。[[kestin-ai-tutoring-outperforms-active-learning-rct-2025|一项将 AI 导师与主动学习相比较的随机对照]]发现，AI 条件下的参与与动机更高，而愉悦感与成长型思维在组间并无差异。一个工具可以提高学习与参与，而不触碰这一信念。
 
-**它更多作为设计的成分出现，而不是作为被测量的结果。** [[levonian-safe-relevant-generative-chats-math-its-2025|一个初中数学导师]]在练习开始前，以一段简短的、由系统发起的成长型思维对话开场，上限为八轮。[[ada-female-coded-chatbot-gender-stereotypes-2026|一项关于女性化编码聊天机器人的研究]]把成长型思维的语言编入系统提示，作为若干榜样机制之一，而[[suartama-cafe-ai-pedagogy-technology-ai-literacy-2026|CAFE-AI 框架]]把 AI 素养与成长型思维配成一项联合的项目目标。[[tran-preservice-genai-lesson-planning-mindset-2026|一项职前教师研究]]在两小时的[[educational-development|专业发展]]课程中，把成长型思维内容与[[pedagogy]]、[[ethics]]并列纳入。
+**它更多作为设计的成分出现，而不是作为被测量的结果。** [[levonian-safe-relevant-generative-chats-math-its-2025|一个初中数学导师]]在练习开始前，以一段简短的、由系统发起的成长型思维对话开场，上限为八轮。[[ada-female-coded-chatbot-gender-stereotypes-2026|一项关于女性化编码聊天机器人的研究]]把成长型思维的语言编入系统提示，作为若干榜样机制之一，而[[suartama-cafe-ai-pedagogy-technology-ai-literacy-2026|CAFE-AI 框架]]把 AI 素养与成长型思维配成一项联合的项目目标。[[tran-preservice-genai-lesson-planning-mindset-2026|一项职前教师研究]]在两小时的[[educational-development|专业发展]]课程中，把成长型思维内容与[[pedagogy|教学法与教学策略]]、[[ethics|伦理]]并列纳入。
 
 在这一构念确实与某种可教之物相关的地方，伙伴是策略而非努力。[[alatoai-ai-learning-environments-self-regulation-2026|一项关于 AI 学习环境与自我调节的研究]]发现，成长型思维的认同与元认知计划的相关最强。[[ai-literacy-determinants-university-students-2026|一项 AI 素养决定因素研究]]把“技术方面的成长型思维”当作若干预测因素之一，与创新性和技术[[anxiety-and-stress|焦虑]]并列。两者都是相关性的，也都指向同一个实践配对：关于可塑性的信念与计划同行，而不与表扬同行。
 

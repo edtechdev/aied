@@ -22,7 +22,7 @@ ai_assist:
     date: "2026-11-24"
     agent: hermes-agent
 connected_concepts: [llm, generative-ai, hallucination-risk, knowledge-graph, edtech-platform, intelligent-tutoring, llm-training-and-fine-tuning, pedagogical-safety, k-12, higher-ed, ai-technologies]
-connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedback-implementation-2026, roy-aila-lesson-planning-teacher-choices-2026, eduguard-safe-rag-llm-tutor, eduzone-llm-safety-k12, retrieval-augmented-tutoring-algorithm-kite, structrag-diagram-reasoning-ai-tutoring, book-level-synthetic-textbook-organization, veriforge-narrative-drafting-scaffolding-2026, pchl-he-framework-genai-content-creation-2026, algorag-rag-theoretical-cs-education-2026, course-specific-rag-help-seeking-higher-ed-2026, wiki-llm-indexing-ml-classes-2026, on-premises-rag-tutoring-business-education-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, ai-multifactorial-virology-lab-teaching-2026]
+connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedback-implementation-2026, roy-aila-lesson-planning-teacher-choices-2026, eduguard-safe-rag-llm-tutor, eduzone-llm-safety-k12, retrieval-augmented-tutoring-algorithm-kite, structrag-diagram-reasoning-ai-tutoring, book-level-synthetic-textbook-organization, veriforge-narrative-drafting-scaffolding-2026, pchl-he-framework-genai-content-creation-2026, algorag-rag-theoretical-cs-education-2026, course-specific-rag-help-seeking-higher-ed-2026, wiki-llm-indexing-ml-classes-2026, on-premises-rag-tutoring-business-education-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, ai-multifactorial-virology-lab-teaching-2026, henriksen-rucai-local-first-teaching-assistant-2026, yan-domain-grounded-heritage-chatbot-2026]
 ---
 
 *انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔*
@@ -61,7 +61,7 @@ connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedb
 
 ## RAG بمقابلہ فائن ٹیوننگ
 
-RAG [[llm]] کی فائن ٹیوننگ کا تکمیلی کردار ادا کرتا ہے — ریٹریول دوبارہ تربیت کے بغیر تازہ، شعبے کے مخصوص کھڑے ہونے کی سہولت دیتا ہے، جبکہ فائن ٹیوننگ [[pedagogy|تدریسی]] رویوں کو اندر پیوست کر دیتی ہے۔ علم کی بنیاد کی تحقیق دونوں طریقوں اور اُن کے امتزاج کو جانچتی ہے۔
+RAG [[llm|بڑے لینگویج ماڈلز]] کی فائن ٹیوننگ کا تکمیلی کردار ادا کرتا ہے — ریٹریول دوبارہ تربیت کے بغیر تازہ، شعبے کے مخصوص کھڑے ہونے کی سہولت دیتا ہے، جبکہ فائن ٹیوننگ [[pedagogy|تدریسی]] رویوں کو اندر پیوست کر دیتی ہے۔ علم کی بنیاد کی تحقیق دونوں طریقوں اور اُن کے امتزاج کو جانچتی ہے۔
 
 ## عام غلط فہمیاں
 

@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-11-04"
     agent: hermes-agent
 connected_concepts: [trust-calibration, bias-mitigation, cognitive-offloading, human-in-the-loop-ai, explainable-ai, learning-analytics, recommender-systems-and-learning-paths, automated-assessment, scaffolding, self-efficacy, ai-detection, remote-proctoring, ai-literacy]
-connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, human-in-the-loop-ai-scoring-national-assessment-2026, in-the-loop-educational-ai-learning-sciences-2026, factria-responsible-institutional-analytics-2026, ludia-udl-ai-thought-partner-2026, extended-minds-coupling-flexibility-2026, ground-truth-reliability-aied, polished-artifacts-fragile-engagement-2026, page-cognitive-partnership-cycle-human-ai-2026, eight-mode-ai-engagement-typology-2026, assessing-student-drive-framework-2025, sun-llm-nursing-education-professional-identity-2026, geoscience-field-learning-genai-2026, ahmadfard-interactive-oer-review-2026, alshahrani-health-sciences-ai-use-2026, ai-literacy-legal-translation-2026, morales-cevallos-ai-forensic-science-education-2026, rana-genai-design-thinking-2025, kim-overtrust-ai-literacy-2026, haiml-human-centered-ai-metacognitive-model-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, academic-erasure-complexity-ai-writing-2026, llm-fallacy-misattribution]
+connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, human-in-the-loop-ai-scoring-national-assessment-2026, in-the-loop-educational-ai-learning-sciences-2026, factria-responsible-institutional-analytics-2026, ludia-udl-ai-thought-partner-2026, extended-minds-coupling-flexibility-2026, ground-truth-reliability-aied, polished-artifacts-fragile-engagement-2026, page-cognitive-partnership-cycle-human-ai-2026, eight-mode-ai-engagement-typology-2026, assessing-student-drive-framework-2025, sun-llm-nursing-education-professional-identity-2026, geoscience-field-learning-genai-2026, ahmadfard-interactive-oer-review-2026, alshahrani-health-sciences-ai-use-2026, ai-literacy-legal-translation-2026, morales-cevallos-ai-forensic-science-education-2026, rana-genai-design-thinking-2025, kim-overtrust-ai-literacy-2026, haiml-human-centered-ai-metacognitive-model-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, academic-erasure-complexity-ai-writing-2026, llm-fallacy-misattribution, surdilovic-diagnostic-deference-ai-faculty-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -40,7 +40,7 @@ connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-di
 
 ## はじめに
 
-学生と[[teacher-role|教師]]はすでに、判断を生み出すシステムの傍らで働いています。小論文採点者、エンゲージメントの[[visualization|ダッシュボード]]、監督の検出器、ラベルを製造する注釈モデル、チュータリングのヒントです。それらの出力はそれぞれ、それを受け入れるかを決めなければならない人のもとに届き、自動化バイアスはその人がチェックしないという予測可能な失敗を名指しします。このページは問題の人間側を扱います。モデル内部のバイアス——偏った学習データ、集団間で不均一な誤り率——は[[bias-mitigation]]に記録されています。ここでの問いは、モデルが語った後に何が起こるかです。
+学生と[[teacher-role|教師]]はすでに、判断を生み出すシステムの傍らで働いています。小論文採点者、エンゲージメントの[[visualization|ダッシュボード]]、監督の検出器、ラベルを製造する注釈モデル、チュータリングのヒントです。それらの出力はそれぞれ、それを受け入れるかを決めなければならない人のもとに届き、自動化バイアスはその人がチェックしないという予測可能な失敗を名指しします。このページは問題の人間側を扱います。モデル内部のバイアス——偏った学習データ、集団間で不均一な誤り率——は[[bias-mitigation|バイアスの緩和]]に記録されています。ここでの問いは、モデルが語った後に何が起こるかです。
 
 この概念が教育にとって重要なのは、ループの中の人間が専門家であることはまれだからです。学生についてのアルゴリズムの推薦を信頼すべきかを決める教師は、教室に他に30人の学生を抱え、監査の記録も持たない領域の専門家です。小論文を判断する前に機械のスコアを見せられた評価者は、可視の履歴を持たない数値に異議を唱えるよう求められています。自動化バイアスはそうした立場を難しくし、「人間が出力をレビューする」という安全策が聞こえるよりも弱い理由なのです。
 

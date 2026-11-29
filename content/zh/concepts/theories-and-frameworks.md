@@ -31,7 +31,7 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **理论与框架** —— AI 教育研究实际使用的解释性与组织性结构的工作清单。理论解释学习为何发生（[[learning-theories]]、[[self-determination-theory]]、[[sociocultural-learning]]、[[activity-theory-aied|活动理论]]）；框架组织设计、教学与采纳决策（[[tpack]]、[[samr-model|SAMR]]、[[technology-acceptance-model|技术接受模型]]、[[icap-framework|ICAP]]、[[universal-design-for-learning|通用学习设计]]）；模型使关于学习的论断可检验、可计算（[[item-response-theory|项目反应理论]]、[[assessment-validity]]、[[knowledge-tracing]]）。用这份清单来找出一项研究所依赖的透镜，或为你自己的工作选一个。
+> **理论与框架** —— AI 教育研究实际使用的解释性与组织性结构的工作清单。理论解释学习为何发生（[[learning-theories|学习理论]]、[[self-determination-theory|自我决定理论]]、[[sociocultural-learning|社会文化学习]]、[[activity-theory-aied|活动理论]]）；框架组织设计、教学与采纳决策（[[tpack|技术教学内容知识（TPACK）]]、[[samr-model|SAMR]]、[[technology-acceptance-model|技术接受模型]]、[[icap-framework|ICAP]]、[[universal-design-for-learning|通用学习设计]]）；模型使关于学习的论断可检验、可计算（[[item-response-theory|项目反应理论]]、[[assessment-validity|评估效度]]、[[knowledge-tracing|知识追踪]]）。用这份清单来找出一项研究所依赖的透镜，或为你自己的工作选一个。
 
 ## 值得思考的问题
 
@@ -120,8 +120,8 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 ## 当问题很实际时如何选择透镜
 
 - **教师**从问题出发可以倒推：如果学习者不投入，[[icap-framework|ICAP]]与[[self-determination-theory|SDT]]点出不同的原因、建议不同的解法；如果问题是要不要采纳某个工具，[[technology-acceptance-model|采纳模型]]与[[samr-model|SAMR]]问的是不同的事。
-- **学习设计者**从设计框架中获益最多——[[universal-design-for-learning|UDL]]、[[learning-design]]与[[scaffolding]]——再配上一个预测"支架撤除时会发生什么"的理论。
-- **研究者**应当说明一项研究声称对应哪个节点，以及设计能否真正检验它；测量模型（[[item-response-theory|IRT]]、[[assessment-validity]]、[[self-report-measures]]）决定一个被报告的结果能否支撑该论断。
+- **学习设计者**从设计框架中获益最多——[[universal-design-for-learning|UDL]]、[[learning-design|学习设计]]与[[scaffolding|脚手架]]——再配上一个预测"支架撤除时会发生什么"的理论。
+- **研究者**应当说明一项研究声称对应哪个节点，以及设计能否真正检验它；测量模型（[[item-response-theory|IRT]]、[[assessment-validity|评估效度]]、[[self-report-measures|自我报告测量]]）决定一个被报告的结果能否支撑该论断。
 - **管理者**遇到这些框架时是采纳与变革问题，其中阶段模型常被当作成熟度故事而非工具来用。
 
 ## 框架做不到的事

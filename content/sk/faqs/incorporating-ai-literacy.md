@@ -2,15 +2,16 @@
 title: "Ako začleniť AI gramotnosť do svojho kurzu?"
 created: "2026-08-24T09:50:00-04:00"
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
+connected_podcasts: [friction-is-your-friend]
 weight: 86
 foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
 level: [higher ed]
 audience: [instructors, instructional designers]
-updated: "2026-11-15T16:27:26-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 translation_of: faqs/incorporating-ai-literacy
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:39:42-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
@@ -64,7 +65,7 @@ Vzorec, okolo ktorého sa oplatí postaviť úlohu, je vierohodný, ale nedokona
 
 Berte to ako kompetenciu, ktorú učíte, pretože neprichádza s vedomosťami odboru. V syntéze o informatickom vzdelávaní si študenti počínali významne *horšie* pri opravovaní kódu vygenerovaného AI než pri tradičných [[summative-assessment|skúškových]] programátorských úlohách. To je priamy dôkaz, že hodnotenie a oprava výstupu sa automaticky neprenáša zo všeobecnej odborovej zručnosti a že bez výučby študenti odovzdajú nesprávnu prácu bez toho, aby si to všimli. Prehľad to vkladá do svojho rámca VIE (Verification, Implementation, Equity) a argumentuje, že kritické zaobchádzanie má byť hodnotenou, pozorovateľnou zložkou študentskej práce, a nazýva ho „spoločným mechanizmom spájajúcim každú účinnú intervenciu v korpuse“.
 
-Praktická verzia: jeden riadok rubriky za chybu, ktorú ste očakávali, že zachytia, jeden za opravu, jeden za odôvodnenie. Ak kritika nenesie žiadne body, dostane tri vety cestou von z dverí.
+Praktická verzia: jeden riadok [[rubrics|rubriky]] za chybu, ktorú ste očakávali, že zachytia, jeden za opravu, jeden za odôvodnenie. Ak kritika nenesie žiadne body, dostane tri vety cestou von z dverí.
 
 ## Urobte ju špecifickou pre svoj odbor a opakujte ju
 
@@ -156,4 +157,4 @@ Sebadôvera je použiteľná náhrada. Sebahlásenie a výkon sa v tejto literat
 
 ## Kam ísť ďalej
 
-[[ai-literacy-evidence|Aké sú dôkazy o intervenciách na AI gramotnosť vo vysokoškolskom vzdelávaní?]] je čestné zhodnotenie toho, aká silná je táto základňa a kde redne. [[how-ai-impacts-students]] pokrýva stranu študenta, [[verify-ai-output]] pokrýva overovací návyk, ktorý študenti potrebujú, a [[ai-literacy-assessment-misalignment]] je miesto, kam ísť, ak budujete meranie a nie lekciu. [[cognitive-offloading]] vysvetľuje mechanizmus pod pravidlom záväzku.
+[[ai-literacy-evidence|Aké sú dôkazy o intervenciách na AI gramotnosť vo vysokoškolskom vzdelávaní?]] je čestné zhodnotenie toho, aká silná je táto základňa a kde redne. [[how-ai-impacts-students|Ako AI ovplyvňuje študentov?]] pokrýva stranu študenta, [[verify-ai-output|ako naučiť študentov overovať výstup AI?]] pokrýva overovací návyk, ktorý študenti potrebujú, a [[ai-literacy-assessment-misalignment|Zhang (2026)]] je miesto, kam ísť, ak budujete meranie a nie lekciu. [[cognitive-offloading|Kognitívne odľahčenie]] vysvetľuje mechanizmus pod pravidlom záväzku.

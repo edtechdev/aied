@@ -29,12 +29,12 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, scaffolding, intelligent-tutoring, learning-analytics, stem-education, student-modeling, student-experience, agentic-ai, metacognition, knowledge-tracing, adaptive-learning, generative-ai, cognitive-offloading, self-regulated-learning, formative-assessment, ai-literacy, agency, critical-thinking, pedagogy, productive-failure]
-connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-standardized-patient-scaffolding-medical-2026, hashmi-socratic-physics-chatbot-2025, ai-agents-constructive-conflict-design-education-2026, syal-multimodal-dialogue-stem-2026, retrieval-augmented-tutoring-algorithm-kite, genai-performance-vs-learning, embodied-inquiry-ai-facilitator-physics-2026, prober-ai-inquiry-writing, generative-ai-guardrails-harm-learning, stanford-evidence-base-ai-k12-2026, puech-pedagogical-steering-llm-productive-failure-2025, wang-safety-gap-productive-struggle-2026, rhaimi-productivemath-2025, lukesova-clue-before-correction-2026, socratic-nuclear-ai-learning, lftutor-logical-fallacy-education-2026, guardrails-ai-teaching-assistants-programming-2026, genai-socratic-tutor-biology-argumentation-2026, etq-ai-conversational-teacher-training-2026, socratic-probing-agent-physics-cave-detection-2026, jackson-ai-chatbots-learning-assistants-cs-2026]
+connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-standardized-patient-scaffolding-medical-2026, hashmi-socratic-physics-chatbot-2025, ai-agents-constructive-conflict-design-education-2026, syal-multimodal-dialogue-stem-2026, retrieval-augmented-tutoring-algorithm-kite, genai-performance-vs-learning, embodied-inquiry-ai-facilitator-physics-2026, prober-ai-inquiry-writing, generative-ai-guardrails-harm-learning, stanford-evidence-base-ai-k12-2026, puech-pedagogical-steering-llm-productive-failure-2025, wang-safety-gap-productive-struggle-2026, rhaimi-productivemath-2025, lukesova-clue-before-correction-2026, socratic-nuclear-ai-learning, lftutor-logical-fallacy-education-2026, guardrails-ai-teaching-assistants-programming-2026, genai-socratic-tutor-biology-argumentation-2026, etq-ai-conversational-teacher-training-2026, socratic-probing-agent-physics-cave-detection-2026, jackson-ai-chatbots-learning-assistants-cs-2026, mikaelyan-socratic-challenger-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **苏格拉底方法** — 一种[[pedagogy|教学法]]路径，根植于引导式提问与对话而非直接讲授，如今正被改造用于生成式AI导学系统。在[[ai-education|AI教育]]中，苏格拉底方法通过LLM来操作化：它们提出追问、为推理提供支架，并拒不给出直接答案——旨在促进更深的理解与[[desirable-difficulties|有效挣扎]]，而非答案的获取。（[[hashmi-socratic-physics-chatbot-2025]]）（[[favero-critical-ai-tutors-empower-enslave-2025]]）
+> **苏格拉底方法** — 一种[[pedagogy|教学法]]路径，根植于引导式提问与对话而非直接讲授，如今正被改造用于生成式AI导学系统。在[[ai-education|AI教育]]中，苏格拉底方法通过LLM来操作化：它们提出追问、为推理提供支架，并拒不给出直接答案——旨在促进更深的理解与[[desirable-difficulties|有效挣扎]]，而非答案的获取。（[[hashmi-socratic-physics-chatbot-2025|Hashmi (2025)]]）（[[favero-critical-ai-tutors-empower-enslave-2025|Favero (2025)]]）
 
 ## 值得思考的问题
 
@@ -46,7 +46,7 @@ connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-s
 
 ## 引言
 
-苏格拉底方法是最古老的教学技术之一——起源于古雅典的苏格拉底——它在[[generative-ai|生成式AI]]时代获得了新的相关性。在AI教育[[research-methods-aied|研究]]中，苏格拉底方法指那些通过引导式对话让学习者参与的AI系统，它们提出问题，引领学生自行发现答案，而不是直接给出答案。提出结构化问题而非提供答案，是深度学习最强的教学支架之一；当由AI自动化实现时，它能产生可测量的推理增益，但也需要细致的校准，以避免让学习者受挫或取代人类导师的作用。（[[hashmi-socratic-physics-chatbot-2025]]）（[[favero-critical-ai-tutors-empower-enslave-2025]]）
+苏格拉底方法是最古老的教学技术之一——起源于古雅典的苏格拉底——它在[[generative-ai|生成式AI]]时代获得了新的相关性。在AI教育[[research-methods-aied|研究]]中，苏格拉底方法指那些通过引导式对话让学习者参与的AI系统，它们提出问题，引领学生自行发现答案，而不是直接给出答案。提出结构化问题而非提供答案，是深度学习最强的教学支架之一；当由AI自动化实现时，它能产生可测量的推理增益，但也需要细致的校准，以避免让学习者受挫或取代人类导师的作用。（[[hashmi-socratic-physics-chatbot-2025|Hashmi (2025)]]）（[[favero-critical-ai-tutors-empower-enslave-2025|Favero (2025)]]）
 
 苏格拉底式反馈与指导性反馈改变的东西不同：苏格拉底式反馈提升了理解监控与任务取向，指导性反馈在"对关键特征的优先级排序"上得分更高，且只有指导性条件从一个定制智能体中获得增益（[[agent-type-feedback-style-self-directed-learning-2026|Han等人（2026）]]）。
 
@@ -101,9 +101,9 @@ connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-s
 
 ## 研究证据
 
-**[[hashmi-socratic-physics-chatbot-2025|苏格拉底物理聊天机器人]]**提供了经验证据，表明苏格拉底方法可以通过生成式AI大规模地操作化，同时充当[[teacher-role|教学]]工具与[[learning-analytics|学习分析]]的数据收集工具。与过去基于规则的苏格拉底系统不同，基于[[llm]]的方法能根据学生回应动态调整问题序列。
+**[[hashmi-socratic-physics-chatbot-2025|苏格拉底物理聊天机器人]]**提供了经验证据，表明苏格拉底方法可以通过生成式AI大规模地操作化，同时充当[[teacher-role|教学]]工具与[[learning-analytics|学习分析]]的数据收集工具。与过去基于规则的苏格拉底系统不同，基于[[llm|大语言模型（LLM）]]的方法能根据学生回应动态调整问题序列。
 
-**[[ai-agents-constructive-conflict-design-education-2026|对抗式AI智能体]]**实施建设性冲突——苏格拉底方法的一个变体——[[prompt-engineering|提示]]新手设计师重新审视自己的假设，从而带来更多设计迭代与评价更高的最终作品。这把苏格拉底式提问与[[design-thinking]]和[[critical-thinking]]联系起来。
+**[[ai-agents-constructive-conflict-design-education-2026|对抗式AI智能体]]**实施建设性冲突——苏格拉底方法的一个变体——[[prompt-engineering|提示]]新手设计师重新审视自己的假设，从而带来更多设计迭代与评价更高的最终作品。这把苏格拉底式提问与[[design-thinking|设计思维]]和[[critical-thinking|批判性思维]]联系起来。
 
 **[[syal-multimodal-dialogue-stem-2026|多模态对话系统]]**把苏格拉底式辅导延伸到视觉领域，采用一种无需重训的干预协议，要求模型描述、推理与自我纠错——一种[[multimodal|多模态]]的苏格拉底支架。
 
@@ -121,7 +121,7 @@ Favero等人（2025）提醒说，即便是苏格拉底式AI，如果学生变�
 
 ## 与其他概念的联系
 
-苏格拉底方法与[[scaffolding]]（提供恰如其分的支持）、有效挣扎（让学生与困难搏斗）以及[[intelligent-tutoring]]（自适应的问题排序）紧密相关。它与[[cognitive-offloading|过度依赖]]形成对比——收到直接答案的学生可能绕过学习，而苏格拉底式引导维持了认知参与。它通过使推理可见来支持[[self-regulated-learning]]与[[metacognition]]，并在用于实时探测理解时与[[formative-assessment]]相连。
+苏格拉底方法与[[scaffolding|脚手架]]（提供恰如其分的支持）、有效挣扎（让学生与困难搏斗）以及[[intelligent-tutoring|智能辅导]]（自适应的问题排序）紧密相关。它与[[cognitive-offloading|过度依赖]]形成对比——收到直接答案的学生可能绕过学习，而苏格拉底式引导维持了认知参与。它通过使推理可见来支持[[self-regulated-learning|自我调节学习]]与[[metacognition|元认知]]，并在用于实时探测理解时与[[formative-assessment|形式性评估]]相连。
 
 ## 未决问题
 

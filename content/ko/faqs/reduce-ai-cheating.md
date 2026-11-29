@@ -1,14 +1,16 @@
 ---
 title: "제 강좌에서 AI 부정행위를 줄이려면 어떻게 해야 합니까?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-11-15T15:45:28-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education, top-10-findings-ai-education-instructors]
+connected_videos: [ai-misuse-to-collaboration]
+connected_podcasts: [design-dont-detect]
 weight: 88
 foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
 assessment: [assessment]
 translation_of: faqs/reduce-ai-cheating
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:49:27-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -48,7 +50,7 @@ ai_assist:
 
 현장 증거도 같은 방향입니다. 은밀한 연구에서 심리학 모듈 다섯 개의 실시간 온라인 시험에 주입된 전적으로 AI가 생성한 제출물의 94%가 탐지되지 않았고, 그 AI 작업은 평균적으로 실제 학생보다 높은 점수를 받았습니다([[teichmann-detecting-undetectable-misconduct-2026|Teichmann, 2026]]). 밴더빌트 대학은 광고된 1% 위양성률을 검증하지 못한 뒤 자사의 라이선스 탐지기를 비활성화했는데, 그 비율은 연간 제출물 75,000건 가운데 약 750명의 학생이 잘못 분류된다는 것을 뜻합니다.
 
-그것들 중 어느 것도 탐지가 결코 작동하지 않는다는 것을 입증하지는 않습니다. 그것은 여러분이 함께 살아야 하는 오류 프로필을 입증합니다. 표시된 학생은 이의를 제기할 사람이며, 642편 초록 결과는 그 표시가 허용된 일을 한 학생에게 가장 세게 떨어진다고 말합니다. 이것이 성적이 뒷받침할 수 있는 것을 왜 바꾸는지에 대한 전체 논증은 [[redesign-assessment-ai-era]]에 있습니다.
+그것들 중 어느 것도 탐지가 결코 작동하지 않는다는 것을 입증하지는 않습니다. 그것은 여러분이 함께 살아야 하는 오류 프로필을 입증합니다. 표시된 학생은 이의를 제기할 사람이며, 642편 초록 결과는 그 표시가 허용된 일을 한 학생에게 가장 세게 떨어진다고 말합니다. 이것이 성적이 뒷받침할 수 있는 것을 왜 바꾸는지에 대한 전체 논증은 [[redesign-assessment-ai-era|평가를 어떻게 재설계하면 성적이 학생이 알고 있거나 할 수 있는 것에 대해 여전히 방어 가능한 무언가를 말해 줄 수 있습니까?]]에 있습니다.
 
 ## 과제가 쉽게 만드는 것을 바꾸십시오
 
@@ -59,7 +61,6 @@ ai_assist:
 그다음 산출물을 바꾸십시오. 생성형 AI에 관한 72개 연구를 대상으로 한 [[meta-analysis-systematic-review|체계적 문헌고찰]]은 [[cs-education|컴퓨팅 교육]] 분야에서 재설계를 실행 가능하면서 지렛대 효과가 가장 큰 것으로 평가하고, 한 가지 움직임을 따로 지목합니다. 강좌마다 비중 있는 평가 가운데 최소 하나에 구술 또는 과정이 드러나는 요소를 더하는 것입니다. 그것을 그 코퍼스에서 가장 효과적인 단일 개입이라고 부릅니다. 탐지는 그 검토가 다루는 가장 얇은 영역으로 연구가 3건뿐인데, 컴퓨팅 학생의 60-80%가 교과 작업에서 생성형 AI 사용을 보고하고 대개 교수자의 명시적 승인이 없으며, 한 전국 교수진 표본의 70%가 AI에 강한 평가 설계에 관한 훈련을 명시적으로 요청합니다([[kumar-genai-computing-education-systematic-review-2026|Kumar 등, 2026]]).
 
 3년에 걸친 컴퓨팅 강좌는 비계화된 공개 워크플로가 행동을 얼마나 멀리 움직일 수 있는지를 보여 줍니다. [[shakil-scaffolding-genai-ethical-essay-2026|Shakil 등(2026)]]은 네 항목 체크리스트가 딸린 독립 초안, AI로 다듬되 다시 쓰지 않는 단계, 공개 양식, 구조화된 성찰을 요구했고, 초안이나 양식이 없으면 0점을 주었습니다. 채택률은 자발적 정책 아래 약 3분의 2에서 비계화된 해에는 93%로 올랐습니다. AI 사용자의 81%와 84%는 제안을 거부하거나 수정했다고 보고했고, 채점자는 제출물의 77~81%에서 비판적 참여를 코딩했으며, 사전 작문 능력을 통제한 뒤 AI 사용은 에세이 품질을 독립적으로 예측하지 않았습니다. 이것은 통제된 시험이 아니라 단일 강좌 경험 보고이지만, 진실성 작업이 탐지에서 학생들이 공개하고 수정하는 조건으로 옮겨가는 것을 보여 줍니다.
-
 
 선택지 목록이며, 대략 큰 강의에서 각 선택지가 얼마나 잘 견디는지 순서입니다.
 
@@ -73,7 +74,7 @@ ai_assist:
 
 이것이 교수자들이 건너뛰는 부분이며, 인과적 증거가 가장 강한 곳입니다.
 
-현장 [[rct]]에서 보호 장치가 없는 ChatGPT식 튜터는 도움을 받는 연습 수행을 48% 높이고 도움 없는 시험 점수를 17% 낮췄습니다. 답을 주는 대신 힌트를 주고 [[teacher-role|교사]]가 작성한 문제 정보를 심어 둔 보호 장치 버전은 그 해를 완전히 없앴습니다([[generative-ai-guardrails-harm-learning|Bastani 등(2025)]]). 더 큰 규모에서 학생 26,811명을 대상으로 한 연구는 과제물 외주화가 과제물 점수를 18% 높이는 동안 6개월 안에 [[summative-assessment|폐쇄형 시험]] 점수를 20% 낮춘다는 것을 발견했습니다([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg 등(2026)]]).
+현장 [[rct|무작위 대조 시험]]에서 보호 장치가 없는 ChatGPT식 튜터는 도움을 받는 연습 수행을 48% 높이고 도움 없는 시험 점수를 17% 낮췄습니다. 답을 주는 대신 힌트를 주고 [[teacher-role|교사]]가 작성한 문제 정보를 심어 둔 보호 장치 버전은 그 해를 완전히 없앴습니다([[generative-ai-guardrails-harm-learning|Bastani 등(2025)]]). 더 큰 규모에서 학생 26,811명을 대상으로 한 연구는 과제물 외주화가 과제물 점수를 18% 높이는 동안 6개월 안에 [[summative-assessment|폐쇄형 시험]] 점수를 20% 낮춘다는 것을 발견했습니다([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg 등(2026)]]).
 
 두 결과의 형태에 주목하십시오. 이득과 손실이 서로 다른 측정치에 떨어지고, 여러분이 인증하는 것은 그중 하나뿐입니다. 단일 RCT가 여러분의 강좌에서의 효과 크기를 알려 줄 수는 없습니다. 그것은 방향을 알려 주며, 두 연구는 같은 방향을 가리킵니다.
 
@@ -129,7 +130,7 @@ AI 오용 줄이기 종합 문서는 [[ai-literacy|AI 리터러시]]와 [[prompt
 
 학생들이 실제로 믿는 것은 그 공황이 시사하는 것보다 덜 냉소적입니다. 사회학 학생 504명 가운데 65%가 교과 작업에 생성형 AI를 사용했지만, 과제 텍스트를 생성하는 데 사용한 사람은 3%, 완전한 초안을 생성하는 데 사용한 사람은 2%였습니다. 81%가 어떤 형태의 AI 지침을 받았고, 매우 명확하다고 느낀 사람은 46%뿐이었습니다([[student-genai-use-views-writing|Kuznetsov 등, 2026]]). 반항이 아니라 모호성이 실제 문제이며, 그래서 명확한 규칙에 가르친 순서를 더한 것이 경고보다 더 많은 행동을 바꿉니다. [[mulisa-students-genai-integrity-perspectives-2026|Mulisa and Mezgebu (2026)]]는 학생들이 생성형 AI가 부정행위를 돕는 도구인지 학습을 지원하는 파트너인지 묻는다고 서술하는데, 여러분의 기대는 바로 그 질문에 답해야 합니다.
 
-명시적으로 가르칠 가치가 있는 해는 [[ai-misuse-learning-harm|수행-학습 격차]]입니다. 수행은 지금 오르고 학습은 나중에 떨어지며, [[student-experience|학생]]은 첫 번째만 경험합니다. [[ai-tools-academic-work-cheating-2026|Padhy(2026)]]와 [[student-rationalization-ai-writing|Kim 등, 2026]]은 동료 규범과 합리화 쪽을 다루며, 명확한 규범이 깎아 내리는 "모두가 하고 있다"는 변명도 포함합니다. 이 기반이 얼마나 튼튼한지는 [[ai-literacy-evidence]]와 [[top-10-findings-ai-education-instructors]]를 보십시오.
+명시적으로 가르칠 가치가 있는 해는 [[ai-misuse-learning-harm|수행-학습 격차]]입니다. 수행은 지금 오르고 학습은 나중에 떨어지며, [[student-experience|학생]]은 첫 번째만 경험합니다. [[ai-tools-academic-work-cheating-2026|Padhy(2026)]]와 [[student-rationalization-ai-writing|Kim 등, 2026]]은 동료 규범과 합리화 쪽을 다루며, 명확한 규범이 깎아 내리는 "모두가 하고 있다"는 변명도 포함합니다. 이 기반이 얼마나 튼튼한지는 [[ai-literacy-evidence|고등교육에서 AI 리터러시 중재의 증거는 무엇인가?]]와 [[top-10-findings-ai-education-instructors|교수자가 알아야 할 AI 교육 연구의 핵심 발견 10가지는 무엇인가요?]]를 보십시오.
 
 ## 교수자들이 흔히 오해하는 것
 
@@ -147,7 +148,7 @@ AI를 허용하면 오용은 더 이상 내 문제가 아니라고 생각하기 
 
 ## 여러분에게 되돌아올 말
 
-**"이번 학기에 강좌를 재설계할 시간이 없습니다."** 강좌를 재설계하지 마십시오. 과제 하나를 재설계하십시오. 도움 없는 단계 하나, 점수가 붙은 루브릭 항목 하나입니다. 그것은 두 시간짜리 변경이고, 72개 연구 검토가 따로 지목한 변경입니다.
+**"이번 학기에 강좌를 재설계할 시간이 없습니다."** 강좌를 재설계하지 마십시오. 과제 하나를 재설계하십시오. 도움 없는 단계 하나, 점수가 붙은 [[rubrics|루브릭]] 항목 하나입니다. 그것은 두 시간짜리 변경이고, 72개 연구 검토가 따로 지목한 변경입니다.
 
 **"학생 300명에게 구술 변론은 불가능합니다."** 그렇다면 300건을 하지 마십시오. 폐쇄 도서 요소의 비중을 높이고, 과정 산출물을 요구하고, 이전 작업과 일관되지 않아 보이는 제출물에 구술 점검을 표본으로 적용하십시오. 300명의 학생에게 계산을 바꾸기 위해 300번의 대화가 필요한 것은 아닙니다.
 
@@ -173,4 +174,4 @@ AI를 허용하면 오용은 더 이상 내 문제가 아니라고 생각하기 
 
 ## 다음으로 갈 곳
 
-[[redesign-assessment-ai-era]]는 평가 설계 측의 동반 문서이며, 여러분의 질문이 성적이 무엇의 증거인가라면 시작할 곳입니다. [[should-we-use-ai-detectors]]는 탐지기 결정을 직접 다루고, [[course-ai-policy]]는 학생이 실제로 읽는 문구를 다루며, [[ai-assessment-scale-reform|Perkins 등, 2026]]은 표기 체계를 제공합니다. 가르치는 쪽에서는 [[ai-literacy-evidence]]와 [[ai-misuse-learning-harm|AI 오용]]이 리터러시 작업의 가치와 그 해가 왜 생기는지를 다룹니다.
+[[redesign-assessment-ai-era|평가를 어떻게 재설계하면 성적이 학생이 알고 있거나 할 수 있는 것에 대해 여전히 방어 가능한 무언가를 말해 줄 수 있습니까?]]는 평가 설계 측의 동반 문서이며, 여러분의 질문이 성적이 무엇의 증거인가라면 시작할 곳입니다. [[should-we-use-ai-detectors|AI 탐지기를 사용해야 할까요?]]는 탐지기 결정을 직접 다루고, [[course-ai-policy|강좌 AI 정책을 어떻게 작성하고 학생들에게 어떻게 전달합니까?]]는 학생이 실제로 읽는 문구를 다루며, [[ai-assessment-scale-reform|Perkins 등, 2026]]은 표기 체계를 제공합니다. 가르치는 쪽에서는 [[ai-literacy-evidence|고등교육에서 AI 리터러시 중재의 증거는 무엇인가?]]와 [[ai-misuse-learning-harm|AI 오용]]이 리터러시 작업의 가치와 그 해가 왜 생기는지를 다룹니다.

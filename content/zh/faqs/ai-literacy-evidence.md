@@ -5,6 +5,7 @@ updated: "2026-11-15T15:43:33-05:00"
 type: faq
 weight: 50
 foundations: [ai-literacy]
+connected_faqs: [incorporating-ai-literacy, verify-ai-output]
 assessment: [educational-measurement]
 research_method: [literature review]
 audience: [instructors, researchers, administrators]
@@ -40,7 +41,7 @@ ai_assist:
 
 **2.** 让他们在看到模型的答案之前，先定下自己的答案。
 
-**3.** 给批判本身评分，用你本来就用在这项任务上的量规。
+**3.** 给批判本身评分，用你本来就用在这项任务上的[[rubrics|量规]]。
 
 **4.** 一个学期里做不止一次。
 
@@ -48,19 +49,19 @@ ai_assist:
 
 ## 围绕一次批判来搭序列
 
-最强的课堂例子来自本科心理学。Richmond 与 Nicholls 让学生用自己课程的量规给一份 [[generative-ai|ChatGPT]] 生成的媒体通稿打分，指出错误，然后改写。学生普遍看得出文风很光滑，而内容曲解了研究目的、方法与发现。与上一届[[peer-assessment|同伴评价]]的班级相比，AI 批判组在随后的脚本修订上略好（*d* = 0.36），在最终视频上没有显著优势（[[richmond-nicholls-genai-psych-feedback-ai-literacies]]）。
+最强的课堂例子来自本科心理学。Richmond 与 Nicholls 让学生用自己课程的量规给一份 [[generative-ai|ChatGPT]] 生成的媒体通稿打分，指出错误，然后改写。学生普遍看得出文风很光滑，而内容曲解了研究目的、方法与发现。与上一届[[peer-assessment|同伴评价]]的班级相比，AI 批判组在随后的脚本修订上略好（*d* = 0.36），在最终视频上没有显著优势（[[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond and Nicholls (2025)]]）。
 
 这些例子所属的文献依赖短程干预、[[self-regulated-learning|自我报告]]和基于设计的工作，而这项研究带着其中两条局限。对照是历史对照，所以一个准备更充分的同期班级也会产生同样的模式。优势出现在中间作品上，在成品上消失了——如果这次批判真的教会了修订，这正是你会看到的。
 
-Beck 与 Brodersen 把同一个动作装进了一门经济学课：学生先自己解决或解读一个真实问题，然后取得 ChatGPT 的回答，比较两者，批判 AI，反思，并与同伴讨论。他们的设计把 AI 素养折进课程本来就在跑的[[active-learning|主动学习]]例程，例如 Think-Pair-Share。它的贡献是一份可迁移的[[learning-design|教学设计]]，靠课堂使用而非实验支撑（[[beck-genai-literacy-economics-hands-on]]）。
+Beck 与 Brodersen 把同一个动作装进了一门经济学课：学生先自己解决或解读一个真实问题，然后取得 ChatGPT 的回答，比较两者，批判 AI，反思，并与同伴讨论。他们的设计把 AI 素养折进课程本来就在跑的[[active-learning|主动学习]]例程，例如 Think-Pair-Share。它的贡献是一份可迁移的[[learning-design|教学设计]]，靠课堂使用而非实验支撑（[[beck-genai-literacy-economics-hands-on|Beck and Brodersen (2025)]]）。
 
 ## 放进学生本来就在上的课里
 
-Hingle 与 Johri 的[[meta-analysis-systematic-review|系统综述]]用 [[icap-framework|ICAP 框架]]给 AI 素养活动分类：被动接触、主动操作、建构性生成、互动性共建。四种模式里都有干预，综述反对把 AI 素养缩减成一场单向的信息讲座（[[hingle-collaborative-ai-literacy-2025]]）。它支持的实践正是你能装进一项作业里的：学生创造、批判、解释，并与同伴辩论 AI 输出。
+Hingle 与 Johri 的[[meta-analysis-systematic-review|系统综述]]用 [[icap-framework|ICAP 框架]]给 AI 素养活动分类：被动接触、主动操作、建构性生成、互动性共建。四种模式里都有干预，综述反对把 AI 素养缩减成一场单向的信息讲座（[[hingle-collaborative-ai-literacy-2025|Hingle and Johri (2025)]]）。它支持的实践正是你能装进一项作业里的：学生创造、批判、解释，并与同伴辩论 AI 输出。
 
-北卡罗来纳州立大学的 **AI 素养连续体**描述了一条从*尚未参与*、*不加批判地使用*，经*知情使用*、*[[critical-thinking|批判性评价]]*到*改进*的进阶，已在课程和工作坊中向 330 多名参与者实施（[[ai-literacy-continuum-higher-education]]）。它的观察提示了一种分化：短暂的体验把学生推向知情使用，而批判性评价与改进主要出现在持续的、嵌入学科的工作中。它没有经过验证的前后测，也没有对照组，所以这是基于实践的证据。
+北卡罗来纳州立大学的 **AI 素养连续体**描述了一条从*尚未参与*、*不加批判地使用*，经*知情使用*、*[[critical-thinking|批判性评价]]*到*改进*的进阶，已在课程和工作坊中向 330 多名参与者实施（[[ai-literacy-continuum-higher-education|Liu and Levy (2026)]]）。它的观察提示了一种分化：短暂的体验把学生推向知情使用，而批判性评价与改进主要出现在持续的、嵌入学科的工作中。它没有经过验证的前后测，也没有对照组，所以这是基于实践的证据。
 
-[[teacher-role|教师]]教育从另一个角度显示出同一个上限。Le 等人的[[design-based-research|基于设计]]干预在 14 名硕士生中试行，并在 29 名[[teacher-education|教师教育]]学生中评估。报告的 AI 能力[[self-efficacy|自我效能]]上升，学生对生成式 AI 的教学[[pedagogy|教学]]考量转向更具批判性，而伦理上的增益只达到边缘显著。这种规模的小型基于设计研究无法确立能力（[[genai-literacy-training-teacher-education-dbr-2026]]）。
+[[teacher-role|教师]]教育从另一个角度显示出同一个上限。Le 等人的[[design-based-research|基于设计]]干预在 14 名硕士生中试行，并在 29 名[[teacher-education|教师教育]]学生中评估。报告的 AI 能力[[self-efficacy|自我效能]]上升，学生对生成式 AI 的教学[[pedagogy|教学]]考量转向更具批判性，而伦理上的增益只达到边缘显著。这种规模的小型基于设计研究无法确立能力（[[genai-literacy-training-teacher-education-dbr-2026|Le (2026)]]）。
 
 ## 测量学生能做什么
 
@@ -68,15 +69,15 @@ Hingle 与 Johri 的[[meta-analysis-systematic-review|系统综述]]用 [[icap-f
 
 作者把自己的结果读成一个论证：应当越过知识，走向技能、实践、伦理和态度，途径是整合的反思性教学法与[[culturally-relevant-pedagogy|文化相关]]的设计。对一个委员会来说，两条含义就够了。你测量的结果塑造你发现的效应，所以要挑你真正在意的那个结果。这么宽的预测区间，正是在论证应当先做本地试点。
 
-测量是大多数项目主张失败的地方。经过验证的 **GLAT** 表现测试预测了学生在 AI 辅助的高等教育任务上的表现。一份[[self-report-measures|自我报告]]的 ChatGPT 素养测量则没有（[[jin-glat-genai-literacy-assessment]]；[[ai-literacy-assessment-misalignment]]）。在这批文献里，自报的 AI 能力与展示出来的 AI 能力差距很大，这使[[educational-measurement|教育测量]]和[[assessment-validity|评价效度]]成为设计的一部分，而不是[[ai-ed-evaluation|评估]]里的事后补充。
+测量是大多数项目主张失败的地方。经过验证的 **GLAT** 表现测试预测了学生在 AI 辅助的高等教育任务上的表现。一份[[self-report-measures|自我报告]]的 ChatGPT 素养测量则没有（[[jin-glat-genai-literacy-assessment|Jin (2025)]]；[[ai-literacy-assessment-misalignment|Zhang (2026)]]）。在这批文献里，自报的 AI 能力与展示出来的 AI 能力差距很大，这使[[educational-measurement|教育测量]]和[[assessment-validity|评价效度]]成为设计的一部分，而不是[[ai-ed-evaluation|评估]]里的事后补充。
 
-Burriss 等人把“算什么”说得更清楚。他们对 22 名十一年级学生制作关于 AI 伦理的视频公益广告的研究主张，现有的素养量表和能力框架都假定表现可以被个体单独测量，而这排除了协作性与创造性的表达。他们提出用学生反思、[[multimodal|多模态]]作品和公共话语作为常规测量的补充。他们的学生通过协作的[[critical-pedagogy|批判性教学法]]发展出批判性的 AI 伦理理解，这挑战了把素养当作技能清单的观念，也挑战了建立在其上的工具。18 份单元末回应中有 15 份确认了新的学习，作者也指出这个项目抗拒传统的[[summative-assessment|终结性评价]]（[[burriss-multimodal-composition-critical-ai-literacy-2026]]）。
+Burriss 等人把“算什么”说得更清楚。他们对 22 名十一年级学生制作关于 AI 伦理的视频公益广告的研究主张，现有的素养量表和能力框架都假定表现可以被个体单独测量，而这排除了协作性与创造性的表达。他们提出用学生反思、[[multimodal|多模态]]作品和公共话语作为常规测量的补充。他们的学生通过协作的[[critical-pedagogy|批判性教学法]]发展出批判性的 AI 伦理理解，这挑战了把素养当作技能清单的观念，也挑战了建立在其上的工具。18 份单元末回应中有 15 份确认了新的学习，作者也指出这个项目抗拒传统的[[summative-assessment|终结性评价]]（[[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss (2026)]]）。
 
-接受度测量是另一个陷阱。Wang、Chuang 与 Wu 在 831 名台湾 [[k-12]] 学生和教师使用一份按年龄分层的 AI 素养指南约 30 分钟后做了调查，发现一个稳定的四因子[[technology-acceptance-model|接受度]]结构。感知趣味性是行为意向最强的相关项。该研究测的是短期接受度，不是[[learning-gains|学习收益]]、[[ethics|伦理]]能力或实际使用；作者声明接受度构念“不得被用来推断学习效果或实施成功”（[[age-tiered-ai-literacy-guidebooks-2026]]）。
+接受度测量是另一个陷阱。Wang、Chuang 与 Wu 在 831 名台湾 [[k-12]] 学生和教师使用一份按年龄分层的 AI 素养指南约 30 分钟后做了调查，发现一个稳定的四因子[[technology-acceptance-model|接受度]]结构。感知趣味性是行为意向最强的相关项。该研究测的是短期接受度，不是[[learning-gains|学习收益]]、[[ethics|伦理]]能力或实际使用；作者声明接受度构念“不得被用来推断学习效果或实施成功”（[[age-tiered-ai-literacy-guidebooks-2026|Wang (2026)]]）。
 
 ## 为教学修不好的那些错误做准备
 
-把学生训练得更会写提示、更会用 AI，并不会让他们成为可靠的批判性使用者。在[[ai-sycophancy|情境性谄媚]]实验中，AI 素养与[[prompt-engineering|提示]]训练降低了模型附和参与者推理错误的频率，而下游的错误传播在训练之后依然存在（[[contextual-sycophancy-ai-literacy]]）。
+把学生训练得更会写提示、更会用 AI，并不会让他们成为可靠的批判性使用者。在[[ai-sycophancy|情境性谄媚]]实验中，AI 素养与[[prompt-engineering|提示]]训练降低了模型附和参与者推理错误的频率，而下游的错误传播在训练之后依然存在（[[contextual-sycophancy-ai-literacy|Koyuturk (2026)]]）。
 
 把它读作对课程所能承诺之事的一条边界。素养教育承担不了全部的安全负担，而一个声称它能承担的项目只是把风险挪了位置，没有消除它。工具设计和系统层面的保障仍要留在计划里。
 
@@ -84,11 +85,11 @@ Burriss 等人把“算什么”说得更清楚。他们对 22 名十一年级�
 
 Şan 与 Orhan Karsak 用心理语言学式的词语联想法调查了 436 名土耳其本科生（1,376 条编码反应，评分者间 κ = 0.87），以此摸清学生如何表征 AI。联想聚集在工具性效用周围，便利（f = 145）和速度（f = 110）占主导。算法透明、隐私和[[governance|治理]]概念很少出现，并且在结构上与那个效用簇相隔离（Kendall's τ = -0.819）。他们的论证随之而来：把一门伦理模块投进一个没有接收图式的认知结构里，很可能失败。课程需要从日常工具知识通向伦理与治理框架的明确桥梁，微证书则应当据此编排内容顺序，去补这个缺口，而不是重复学生已经知道的东西（[[san-orhan-karsak-ai-cognition-micro-credentials-2026]]）。
 
-一份[[situated-learning|情境化]]的叙述来自 Dai 与 Chan 对 28 名研究生研究者的七场焦点小组，他们在研究工作流中不均衡地使用 AI。在格式整理、翻译、解释这类低风险的流程性工作上使用更重，在涉及学术贡献的地方明显更谨慎。参与者自己在“协助推理”与“替代推理”之间划了界限。作者把[[ai-literacy|AI 素养]]当作一种情境化的能力，而不是静态的能力清单，并建议在真实任务中[[scaffolding|脚手架]]式地支撑每一个维度，而不是执行二分的规则（[[dai-chan-responsible-genai-research-ai-literacy-2026]]）。
+一份[[situated-learning|情境化]]的叙述来自 Dai 与 Chan 对 28 名研究生研究者的七场焦点小组，他们在研究工作流中不均衡地使用 AI。在格式整理、翻译、解释这类低风险的流程性工作上使用更重，在涉及学术贡献的地方明显更谨慎。参与者自己在“协助推理”与“替代推理”之间划了界限。作者把[[ai-literacy|AI 素养]]当作一种情境化的能力，而不是静态的能力清单，并建议在真实任务中[[scaffolding|脚手架]]式地支撑每一个维度，而不是执行二分的规则（[[dai-chan-responsible-genai-research-ai-literacy-2026|Dai and Chan (2026)]]）。
 
 ## 发证之前先查这张证
 
-证书与微证书是 AI 素养被大规模交付的地方，也是评估最薄的地方。Wu 与 Li 为 AI 证书项目建了一套专家加权的指标体系（AHP 与 Fuzzy-AHP，含蒙特卡洛校验，18 位专家）。教师的专业能力呈现出最大的“重要性—满意度”落差，感知重要性很高（0.1976）而当前满意度很低。他们的数据把教师能力置于技术基础设施之前，作为教学变革的首要约束。跨文化适应性得到的战略权重最低（0.0735），他们把这读作早期证书化中的技术优先偏向（[[wu-li-evaluation-indicator-ai-certificate-programs-2026]]）。
+证书与微证书是 AI 素养被大规模交付的地方，也是评估最薄的地方。Wu 与 Li 为 AI 证书项目建了一套专家加权的指标体系（AHP 与 Fuzzy-AHP，含蒙特卡洛校验，18 位专家）。教师的专业能力呈现出最大的“重要性—满意度”落差，感知重要性很高（0.1976）而当前满意度很低。他们的数据把教师能力置于技术基础设施之前，作为教学变革的首要约束。跨文化适应性得到的战略权重最低（0.0735），他们把这读作早期证书化中的技术优先偏向（[[wu-li-evaluation-indicator-ai-certificate-programs-2026|Wu and Li (2026)]]）。
 
 随之而来的问题是该拿去问你自己的项目的那个：这张证书认证的是持久的素养，还是记录了一次出席？而教它的人，有没有资格做判断？
 
@@ -132,4 +133,4 @@ Burriss 等人把“算什么”说得更清楚。他们对 22 名十一年级�
 
 ## 接下来读什么
 
-[[incorporating-ai-literacy|我应该怎样把 AI 素养纳入课程？]]把设计问题带进课程规划。[[ai-literacy]] 持有这个概念及其测量争论，[[research-gaps-aied|研究空白页]]讲这批文献哪里还很薄。
+[[incorporating-ai-literacy|我应该怎样把 AI 素养纳入课程？]]把设计问题带进课程规划。[[ai-literacy|AI 素养]] 持有这个概念及其测量争论，[[research-gaps-aied|研究空白页]]讲这批文献哪里还很薄。

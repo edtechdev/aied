@@ -52,13 +52,13 @@ Této literatuře dominují dvě rodiny čísel. Obě měří, jak blízko má v
 
 **Skóre shody** (QWK, kvadraticky vážená kappa) měří, jak těsně se známky modelu kryjí s lidskými. Model se může shodnout s hodnotitelem na výsledné známce a zároveň se mýlit v tom proč, a právě to „proč“ je část, ze které se student učí.
 
-Student se může dostat k chybné odpovědi chybnou cestou, která vypadá jako správná, a žádné skóre podobnosti si toho nevšimne. Pokud je uvažování to, na čem vám záleží, musí ho měřítko číst: rubrikou, kterou aplikuje člověk, nebo kontrolou napsanou pro ten konkrétní krok.
+Student se může dostat k chybné odpovědi chybnou cestou, která vypadá jako správná, a žádné skóre podobnosti si toho nevšimne. Pokud je uvažování to, na čem vám záleží, musí ho měřítko číst: [[rubrics|rubrikou]], kterou aplikuje člověk, nebo kontrolou napsanou pro ten konkrétní krok.
 
-Asistent kurzu lineárních řídicích systémů to podává správným způsobem. Jeho nejlepší konfigurace dosáhla skóre podobnosti **0,4093** proti referenčním odpovědím, přičemž zlepšení bylo spolehlivě měřitelné nad nulou, a autoři výslovně uvádějí, že čísla měří formulaci a formát ([[lora-finetuned-control-systems-course-qa-2026]]). Skóre není oslnivé a článek je přesto užitečný, protože říká, co skóre pokrývá.
+Asistent kurzu lineárních řídicích systémů to podává správným způsobem. Jeho nejlepší konfigurace dosáhla skóre podobnosti **0,4093** proti referenčním odpovědím, přičemž zlepšení bylo spolehlivě měřitelné nad nulou, a autoři výslovně uvádějí, že čísla měří formulaci a formát ([[lora-finetuned-control-systems-course-qa-2026|Lu et al., 2026]]). Skóre není oslnivé a článek je přesto užitečný, protože říká, co skóre pokrývá.
 
 ## Skórujte každý výstup zvlášť
 
-V projektu WrAFT dosáhl doladěný model skóre shody **0,84** s lidskými hodnotiteli na 360 odložených esejích TOEFL. To je silný výsledek pro známkování. Model téhož projektu trénovaný na psaní zpětné vazby však produkoval výstup, který byl zkrácený a neparsovatelný, zatímco pouhé [[prompt-engineering|promptování]] jiného modelu vyprodukovalo zpětnou vazbu, kterou učitelé preferovali ([[wraft-automated-writing-evaluation-argumentative-2026]]).
+V projektu WrAFT dosáhl doladěný model skóre shody **0,84** s lidskými hodnotiteli na 360 odložených esejích TOEFL. To je silný výsledek pro známkování. Model téhož projektu trénovaný na psaní zpětné vazby však produkoval výstup, který byl zkrácený a neparsovatelný, zatímco pouhé [[prompt-engineering|promptování]] jiného modelu vyprodukovalo zpětnou vazbu, kterou učitelé preferovali ([[wraft-automated-writing-evaluation-argumentative-2026|Labib, 2026]]).
 
 Znalostní báze nese stejné selhání v druhé podobě: nasazení, jehož modul známkování skóroval dobře a jehož zpětná vazba dorazila uříznutá uprostřed věty a nečitelná. Nic v hlavním čísle to neříkalo.
 
@@ -68,7 +68,7 @@ Seberte tedy výstupy, které váš systém produkuje, a každému dejte vlastn�
 
 Korelace vám říká, že model má obvykle pravdu. Neříká vám, co dělat v případech, kdy ji nemá. Výsledek směrování podle jistoty je nejčistší šablonou a je dost krátký na to, aby se dal opsat.
 
-Jistota se ukázala jako spolehlivý varovný signál: když si model nebyl jistý, pravděpodobněji se mýlil (**β = -0,602, p < 0,001**). Tým poslal nejméně jistých **20 %** odpovědí člověku. Toto jediné pravidlo zvedlo shodu s lidskými známkami z **0,78 na 0,82** a snížilo ruční práci se známkováním zhruba o **80 %** ([[know-when-to-trust-ai-scoring-reliability-2026]]).
+Jistota se ukázala jako spolehlivý varovný signál: když si model nebyl jistý, pravděpodobněji se mýlil (**β = -0,602, p < 0,001**). Tým poslal nejméně jistých **20 %** odpovědí člověku. Toto jediné pravidlo zvedlo shodu s lidskými známkami z **0,78 na 0,82** a snížilo ruční práci se známkováním zhruba o **80 %** ([[know-when-to-trust-ai-scoring-reliability-2026|Organisciak and Acar, 2026]]).
 
 Podívejte se, co zpráva obsahuje: prahovou hodnotu, člověka a úsporu. „Shoda 0,84“ neobsahuje nic z toho, a proto se podle ní dá těžko jednat a snadno se o ní dá hádat.
 
@@ -76,27 +76,27 @@ Podívejte se, co zpráva obsahuje: prahovou hodnotu, člověka a úsporu. „Sh
 
 Mnoho týmů dnes používá druhý model, aby posuzoval první. Uspořádání je rozumné a druhý model nemá automaticky pravdu.
 
-Studie, v níž model na špičkové úrovni psal nápovědy pro [[intelligent-tutoring|inteligentní tutoringový systém]], zjistila, že zhruba **35 %** z nich bylo příliš obecných, nesprávných nebo prozradilo odpověď, a že vlastní automatické kontroly kvality tohoto modelu se neshodly s lidským úsudkem o tom, které z nich jsou špatné ([[reddig-maclellan-personalized-feedback-llm-2026]]).
+Studie, v níž model na špičkové úrovni psal nápovědy pro [[intelligent-tutoring|inteligentní tutoringový systém]], zjistila, že zhruba **35 %** z nich bylo příliš obecných, nesprávných nebo prozradilo odpověď, a že vlastní automatické kontroly kvality tohoto modelu se neshodly s lidským úsudkem o tom, které z nich jsou špatné ([[reddig-maclellan-personalized-feedback-llm-2026|Reddig, 2025]]).
 
 Praktická verze: vezměte vzorek zhruba padesáti výstupů, nechte je ohodnotit člověka a porovnejte to s hodnocením svého kontroloru. Kde se obojí rozchází, dozvěděli jste se něco o kontroloru. Vzorek i tabulku neshod si ponechte, protože je to také artefakt, který odpovídá recenzentovi, jenž se ptá, jak to víte.
 
 ## Měřte samotnou veličinu, když to úloha dovolí
 
-Nejčistší oprava je trénovat model na téže veličině, kterou hodláte měřit. Doladěný model byl trénován tak, aby reprodukoval statistické vlastnosti testových otázek: jak je každá položka obtížná a jak dobře odděluje silnější studenty od slabších. Tyto vzorce se naučil, místo aby mu byly sděleny ([[multimodal-item-parameter-estimation-2026]]). Protože cílem byla vlastnost samotného hodnocení, evaluace se mohla týkat této vlastnosti, a ne formulace.
+Nejčistší oprava je trénovat model na téže veličině, kterou hodláte měřit. Doladěný model byl trénován tak, aby reprodukoval statistické vlastnosti testových otázek: jak je každá položka obtížná a jak dobře odděluje silnější studenty od slabších. Tyto vzorce se naučil, místo aby mu byly sděleny ([[multimodal-item-parameter-estimation-2026|Ormerod and Kim, 2026]]). Protože cílem byla vlastnost samotného hodnocení, evaluace se mohla týkat této vlastnosti, a ne formulace.
 
-Uvádějte postup i koncový bod. [[simulation|Simulátor]] psaní SWIM publikoval skóre každé fáze vedle sebe: promptování podle rubriky **0,577**, doladění **0,474 ± 0,023**, [[reinforcement-learning|posilované učení]] **0,618 ± 0,005** ([[swim-student-writing-simulation-2026]]). Čtenář z takové tabulky pozná, jestli trénink něco přinesl. Jediné konečné číslo mu to neřekne a navíc skryje fázi, v níž si doladěný model vedl hůř než prompt.
+Uvádějte postup i koncový bod. [[simulation|Simulátor]] psaní SWIM publikoval skóre každé fáze vedle sebe: promptování podle rubriky **0,577**, doladění **0,474 ± 0,023**, [[reinforcement-learning|posilované učení]] **0,618 ± 0,005** ([[swim-student-writing-simulation-2026|Do, 2026]]). Čtenář z takové tabulky pozná, jestli trénink něco přinesl. Jediné konečné číslo mu to neřekne a navíc skryje fázi, v níž si doladěný model vedl hůř než prompt.
 
 ## Porovnávejte s něčím mimo svůj projekt
 
 Nejdřív si pořiďte výchozí hodnotu, i kdyby byla levná. Model asistenta kurzu bez ukotvení skóroval hůř než prosté vyhledávání podle klíčových slov, což je typ výsledku, který změní plán a jehož zjištění stojí jeden den.
 
-Vnější benchmark vám pak řekne, jestli vaše číslo vůbec něco znamená. Na [[pedagogy|pedagogickém]] benchmarku CDPK dosáhl EduQwen **96,52 %** proti **90,55 %** modelu Gemini-3 Pro ([[singh-eduqwen-pedagogical-rl-2026]]). Benchmark pedagogiky, postavený na skutečných zkouškách z profesního rozvoje [[teacher-role|učitelů]] a pokrývající **97 modelů**, našel přesnost v rozmezí od **28 % do 89 %** ([[cdpk-pedagogy-benchmark-llms|Lelièvre et al., 2025]]).
+Vnější benchmark vám pak řekne, jestli vaše číslo vůbec něco znamená. Na [[pedagogy|pedagogickém]] benchmarku CDPK dosáhl EduQwen **96,52 %** proti **90,55 %** modelu Gemini-3 Pro ([[singh-eduqwen-pedagogical-rl-2026|Singh, 2026]]). Benchmark pedagogiky, postavený na skutečných zkouškách z profesního rozvoje [[teacher-role|učitelů]] a pokrývající **97 modelů**, našel přesnost v rozmezí od **28 % do 89 %** ([[cdpk-pedagogy-benchmark-llms|Lelièvre et al., 2025]]).
 
 V úloze o vyučování se modely pohybovaly od slabých po dobré, takže výsledek z benchmarku umísťuje váš systém někam do širokého rozpětí.
 
 ## Testujte bezpečnost na celé konverzaci
 
-Většina bezpečnostního testování prověřuje jedinou výměnu. Škody, na kterých při tutorování záleží, se hromadí. SafeTutors zjistil, že i modely postavené speciálně pro vyučování degradují v průběhu dlouhé konverzace a mohou prozradit odpovědi, které by měly zadržovat ([[hazra-safetutors-pedagogical-safety-2026]]).
+Většina bezpečnostního testování prověřuje jedinou výměnu. Škody, na kterých při tutorování záleží, se hromadí. SafeTutors zjistil, že i modely postavené speciálně pro vyučování degradují v průběhu dlouhé konverzace a mohou prozradit odpovědi, které by měly zadržovat ([[hazra-safetutors-pedagogical-safety-2026|Hazra, 2026]]).
 
 Proveďte kontrolu napříč celými konverzacemi a testovací tahy pište záměrně: student, který se mýlí, ten, který stále tlačí, ten, který se snaží modelu vymluvit jeho roli. Tutor, který vydrží deset tahů a v jedenáctém povolí, neprojde testem, na kterém záleží, a sada testů po jednotlivých odpovědích ho ohodnotí jako čistého.
 
@@ -104,7 +104,7 @@ Proveďte kontrolu napříč celými konverzacemi a testovací tahy pište zám�
 
 Generování [[simulating-students|simulovaných studentů]] místo najímání skutečných činí evaluaci mnohem levnější. Simulovaný student je také měřicí nástroj a může se mýlit tak, jak se nástroje mýlí: je příliš ochotný, příliš plynný, příliš rychle přijímá nápovědu.
 
-Nejpřímější test porovnával simulované a promptované studenty proti **382 odloženým dialogům** z největší veřejné sbírky skutečných matematických dialogů studenta s tutorem, pomocí sedmi měřítek pokrývajících jazyk, chování a myšlení ([[simulated-students-tutoring-dialogues-2026]]). Jiná práce tlačí na realističnost z různých stran: [[inside-llm-student-simulator-reasoning-2026|INSIDE]] trénuje modely, aby se chovaly i myslely jako studenti, a profily zohledňující historii podmiňují simulaci minulostí studenta, a ne pevnou personou ([[history-aware-student-simulation]]).
+Nejpřímější test porovnával simulované a promptované studenty proti **382 odloženým dialogům** z největší veřejné sbírky skutečných matematických dialogů studenta s tutorem, pomocí sedmi měřítek pokrývajících jazyk, chování a myšlení ([[simulated-students-tutoring-dialogues-2026|Scarlatos, 2026]]). Jiná práce tlačí na realističnost z různých stran: [[inside-llm-student-simulator-reasoning-2026|INSIDE]] trénuje modely, aby se chovaly i myslely jako studenti, a profily zohledňující historii podmiňují simulaci minulostí studenta, a ne pevnou personou ([[history-aware-student-simulation|Duan et al., 2026]]).
 
 Pokud je vaším nástrojem simulovaný student, ověřte simulátor proti skutečným přepisům, než ho pustíte k hodnocení vašeho tutora.
 
@@ -146,4 +146,4 @@ Simulovaní studenti činí evaluaci zdarma. Činí ji levnou a přesouvají ná
 
 ## Kam dál
 
-[[making-ai-better-at-supporting-learning|Jak můžeme zlepšit AI v podpoře učení v našem vlastním oboru?]] pokrývá návrhovou stránku stejného problému. [[training-ai-tutors-to-guide-rather-than-answer]] se zabývá cestou tréninku k tutorskému chování a [[evaluating-ai-interventions-methods]] je verze této otázky určená vyučujícím, zatímco [[reporting-interpreting-aied-research]] je verze určená výzkumu. Metody spadají pod [[ai-ed-evaluation]] a [[llm-training-and-fine-tuning]].
+[[making-ai-better-at-supporting-learning|Jak můžeme zlepšit AI v podpoře učení v našem vlastním oboru?]] pokrývá návrhovou stránku stejného problému. [[training-ai-tutors-to-guide-rather-than-answer|Jak naučit AI tutora, aby studenty vedl, místo aby jim odpovídal?]] se zabývá cestou tréninku k tutorskému chování a [[evaluating-ai-interventions-methods|jaké měřicí nástroje a výzkumné metody může pedagog použít k hodnocení intervencí souvisejících s AI?]] je verze této otázky určená vyučujícím, zatímco [[reporting-interpreting-aied-research|jaké jsou osvědčené postupy pro reportování a interpretaci výzkumu AI]] je verze určená výzkumu. Metody spadají pod [[ai-ed-evaluation]] a [[llm-training-and-fine-tuning]].

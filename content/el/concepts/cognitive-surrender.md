@@ -27,6 +27,8 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [cognitive-offloading, ai-misuse-learning-harm, critical-thinking, agency, metacognition, self-regulated-learning, ai-literacy, trust-calibration, human-in-the-loop-ai, ai-sycophancy, reducing-ai-misuse, theory-development-aied, generative-ai]
 connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-study-time-math, young-people-learning-generative-ai-rapid-review-2026, du-yuan-epistemic-dependence-2026, ai-advice-suppresses-ikt-suspension-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, genai-thoughtless-use-self-directed-learning-2026, stamatoulis-genai-use-patterns-2026, cognitive-washout-ai-skill-decay-2026, ai-overreliance-complex-adaptive-system-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, family-school-autonomy-support-genai-2026, braun-cognitive-dormancy-ai-affordances-2026, jelson-students-chatgpt-essay-writing-2026]
+connected_videos: [cognitive-offloading-vs-surrender]
+connected_podcasts: [cognitive-offloading-and-surrender]
 ---
 
 *Αυτόματη μηχανική μετάφραση αυτής της αγγλικής σελίδας, που δεν έχει ακόμη ελεγχθεί από φυσικό ομιλητή.*
@@ -54,7 +56,7 @@ connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-s
 
 | Κατασκευή | Κεντρικό ερώτημα | Τυπικός μηχανισμός βλάβης | Πού μετράται |
 | --- | --- | --- | --- |
-| [[cognitive-offloading]] | Πόση νοητική εργασία ανατίθεται, και είναι αυτή βαθμονομημένη; | Μετατοπισμένη εξάσκηση: ο μαθητής παραλείπει την [[desirable-difficulties|ωφέλιμη τριβή]] που οικοδομεί μια δεξιότητα | Χρόνος αντίδρασης και ακρίβεια σε συνθήκες με και χωρίς εργαλείο· πίνακες χρόνων απόκρισης |
+| [[cognitive-offloading|γνωστική εκφόρτωση]] | Πόση νοητική εργασία ανατίθεται, και είναι αυτή βαθμονομημένη; | Μετατοπισμένη εξάσκηση: ο μαθητής παραλείπει την [[desirable-difficulties|ωφέλιμη τριβή]] που οικοδομεί μια δεξιότητα | Χρόνος αντίδρασης και ακρίβεια σε συνθήκες με και χωρίς εργαλείο· πίνακες χρόνων απόκρισης |
 | [[ai-misuse-learning-harm|Υπερβολική εξάρτηση]] | Είναι η ανάθεση χρόνια και αβαθμονόμητη αντί στρατηγική; | Διάβρωση δεξιοτήτων, απώλεια κινήτρων και αυτοαποτελεσματικότητας, χρέος επάρκειας | Κλίμακες αυτοαναφοράς, δεδομένα καταγραφών, επίδοση σε έργα μεταφοράς χωρίς βοήθεια |
 | Γνωστική συνθηκολόγηση | Ενεργοποιείται η δική του [[evaluative-judgment|αξιολογική κρίση]] του μαθητή πριν γίνει αποδεκτή η απάντηση; | Ανέλεγκτη αποδοχή λανθασμένης εξόδου, φουσκωμένη αυτοπεποίθηση, απώλεια πατρότητας | Δοκιμές όπου η συμβουλή της ΤΝ είναι σωστή έναντι ελαττωματικής· συμπεριφορά υπερκέρασης και επαλήθευσης |
 

@@ -6,10 +6,10 @@ weight: 78
 foundations: [ai-literacy, educational-development, teacher-role]
 assessment: [ai-feedback-quality]
 audience: [instructors, faculty developers]
-updated: "2026-11-15T16:20:43-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 type: faq
 translation_of: faqs/ai-save-instructor-time
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-21T11:03:45-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ On kahdeksannen viikon torstai-ilta. Kolme tuntisuunnitelmaa on palautettava maa
 
 Molemmat puhutte samasta työkalusta. Se säästää aikaa sellaisen materiaalin luonnostelussa, jota olisit joka tapauksessa muokannut, ja se vie aikaa silloin, kun sillä tähtäät arvioon yksittäisestä opiskelijasta. Se, muuttuuko säästö sinun ajaksesi, riippuu päätöksestä, jota useimmat opettajat eivät koskaan tee: mihin säästyneet tunnit on tarkoitettu.
 
-Kokouksen ydinsanoma: luovuta ensimmäinen luonnos ja pidä arviointi itselläsi. Tuntisuunnitelmat, ratkaistut esimerkit, keskustelukysymykset, [[formative-assessment|formatiiviset]] visailutehtävät, vaihtoehtoiset selitykset, rubriikkien sanamuodot ja rutiininomainen hallintoteksti ovat työtä, jonka voit määritellä, tarkistaa ja korjata. Tavoitteet, loppuarvosanat ja kaikki yksittäistä oppijaa koskevat ratkaisut jäävät sinulle. Nimeä, mitä vapautunut tunti ostaa, sillä näyttö ajansäästöstä on näyttöä siitä, mihin aika menee.
+Kokouksen ydinsanoma: luovuta ensimmäinen luonnos ja pidä arviointi itselläsi. Tuntisuunnitelmat, ratkaistut esimerkit, keskustelukysymykset, [[formative-assessment|formatiiviset]] visailutehtävät, vaihtoehtoiset selitykset, [[rubrics|rubriikkien]] sanamuodot ja rutiininomainen hallintoteksti ovat työtä, jonka voit määritellä, tarkistaa ja korjata. Tavoitteet, loppuarvosanat ja kaikki yksittäistä oppijaa koskevat ratkaisut jäävät sinulle. Nimeä, mitä vapautunut tunti ostaa, sillä näyttö ajansäästöstä on näyttöä siitä, mihin aika menee.
 
 ## Lyhyesti
 
@@ -47,6 +47,8 @@ Toinen aineisto samassa työssä, yli 104 000 viestiä yli 15 000 kasvattajalta,
 
 Se on uudelleenkohdentamista, ei vähentämistä: se, mitä saat [[generative-ai|generatiivisesta tekoälystä]], on ero tyhjän sivun ja sellaisen luonnoksen välillä, joka on tarpeeksi täsmällinen, jotta siitä voi väitellä.
 
+Kaksi opettajavalintoja koskevaa koetta asettavat saman havainnon aikatauluun. 68 englantilaisessa yläkoulussa vuosiluokkien 7 ja 8 luonnontieteiden tuntisuunnitteluun käytetty aika laski 81,5 minuutista 56,2 minuuttiin viikossa, eli säästö oli 25,3 minuuttia, eikä laadussa havaittu heikkenemistä ([[roy-chatgpt-lesson-preparation-nfer-2024|Roy ym. (2024)]]). Annos oli pieni ja pieneni: työkalu kattoi 39 % nimetyistä tunneista ensimmäisten viiden viikon aikana ja 29 % toisten viiden viikon aikana. Aila-kokeilu alakouluissa havaitsi suunnitteluajaksi 2,51 tuntia viikossa 3,32:ta vastaan, eli viidenneksen vähemmän, työkalulla, joka tavoitti 7 % tunneista ja hiipui lukukauden aikana ([[roy-aila-lesson-planning-teacher-choices-2026|Roy ym. (2026)]]).
+
 ## Sovita tehtävä siihen, missä työkalu on hyvä
 
 Laatu on epätasaista tavalla, joka on tarpeeksi vakaa suunnittelun pohjaksi. Sokkoarvioijat pitivät tekoälyn versioita tuntien lopetuksista ja poistumislipukkeista parempina 59,7 %:ssa tapauksista kuin ammattilaisten suunnittelemia materiaaleja, ja pitivät tekoälyn materiaalia lukion sisällöstä parempana 59,2 %:ssa tapauksista. Säästö kasvaa myös siellä, missä itseluottamuksesi on matalin: oman oppiaineen ulkopuolella opettaminen on tapaus, jossa kuilu työkalun antaman ja itse kirjoittamasi välillä on laajin.
@@ -54,6 +56,8 @@ Laatu on epätasaista tavalla, joka on tarpeeksi vakaa suunnittelun pohjaksi. So
 Kaksi kategoriaa kulkee päinvastaiseen suuntaan. Alakoulutason materiaalissa ihmisiä suosittiin noin 65 %:ssa tapauksista kehityksellisen soveltuvuuden vuoksi. Kohdennettu [[scaffolding|tukeminen]] [[multilingual-learning|monikielisille]] [[learners|oppijoille]] ja [[special-education|erityisopetuksen]] opiskelijoille palasi neutraalina eikä vääränä, mikä on pahempaa kuin miltä kuulostaa, sillä neutraalin tukemisen joutuu rakentamaan alusta asti uudelleen.
 
 Testi, joka ennustaa tämän ennen kuin käytät iltaa siihen: pystytkö ilmaisemaan määrittelyn niin täsmällisesti, että voit tarkistaa tuotoksen? Poistumislipuke yhdestä tavoitteesta, kyllä. Sopiiko kappale tietylle yhdeksänvuotiaalle, joka lukee kaksi vuotta luokkaansa jäljessä, ei.
+
+Koulutus on tapaus, joka erottaa kaksi vaikutusta puhtaasti. Kolmihaaraisessa kokeessa ChatGPT:n käyttöoikeus leikkasi valmisteluaikaa 34 %, ja aiempi koulutus leikkasi sitä vielä 21 %, kun taas lisäkoulutus ei tuottanut lisävoittoa sokkona tehdyissä laatuarvioissa ([[appel-genai-teacher-lesson-preparation-experiment-2026|Appel ym. (2026)]]). Nopeampi ja parempi irtautuivat toisistaan: koulutettu strategia oli nopeampi olematta parempi.
 
 ## Anna vapautuneelle tunnille määränpää
 
@@ -65,11 +69,11 @@ Varauma on lause, joka kannattaa viedä kokoukseen. Alin neljännes ei parantunu
 
 ## Mittaa säästö sen sijaan että tuntisit sen
 
-Ajansäästö on väite, jonka opettajat saavat itsestään kaikkein luotettavimmin väärin. Kolmessa esirekisteröidyssä tutkimuksessa, joissa oli 2 691 osallistujaa, ihmiset aliarvioivat tekoälyn käyttönsä määrän ja yliarvioivat sen säästämän ajan ja vaivan, raportoiden tehtävät nopeampina ja helpompina, kun objektiiviset mittarit eivät näyttäneet eroa. Työkalun käyttäminen istunnon varhaisemmassa vaiheessa ennusti sen käyttöä enemmän myöhemmin, joten virhe kasautuu yhden iltapäivän sisällä ([[efficiency-gain-illusion-ai-overreliance]]).
+Ajansäästö on väite, jonka opettajat saavat itsestään kaikkein luotettavimmin väärin. Kolmessa esirekisteröidyssä tutkimuksessa, joissa oli 2 691 osallistujaa, ihmiset aliarvioivat tekoälyn käyttönsä määrän ja yliarvioivat sen säästämän ajan ja vaivan, raportoiden tehtävät nopeampina ja helpompina, kun objektiiviset mittarit eivät näyttäneet eroa. Työkalun käyttäminen istunnon varhaisemmassa vaiheessa ennusti sen käyttöä enemmän myöhemmin, joten virhe kasautuu yhden iltapäivän sisällä ([[efficiency-gain-illusion-ai-overreliance|Yu, 2026]]).
 
 Apua on [[metacognition|metakognitiivisesta]] kalibroinnista, ja halpa versio siitä on loki. Merkitse kahden viikon ajan kolmen toistuvan tehtävän alku- ja loppuajat, yksi työkalun kanssa ja kaksi ilman. Odota yhtä tehtävää, jossa on suuri todellinen säästö, useita, joissa sitä ei ole, ja paria, joissa työkalu lisäsi tarkistusvaiheen, joka söi hyödyn.
 
-Vaiva ja kyvykkyys myös eroavat toisistaan. Korkeakouluopettajia koskeneessa 13 henkilön sisäryhmätutkimuksessa tekoälyn saatavuus leikkasi [[learning-design|oppimissuunnittelun]] koettua kognitiivista vaivannäköä mediaanista 6,33 mediaaniin 3,33 (p = 0,004), kun taas päälle lisätty [[prompt-engineering|kehotteiden kirjoittamisen]] koulutus ei parantanut suunnitelmien laatua ([[pishtari-teacher-ai-training-learning-design-2026]]). Pienempi rasitus torstai-iltana on todellinen hyöty. Se ei ole näyttöä siitä, että suunnitelmat paranivat.
+Vaiva ja kyvykkyys myös eroavat toisistaan. Korkeakouluopettajia koskeneessa 13 henkilön sisäryhmätutkimuksessa tekoälyn saatavuus leikkasi [[learning-design|oppimissuunnittelun]] koettua kognitiivista vaivannäköä mediaanista 6,33 mediaaniin 3,33 (p = 0,004), kun taas päälle lisätty [[prompt-engineering|kehotteiden kirjoittamisen]] koulutus ei parantanut suunnitelmien laatua ([[pishtari-teacher-ai-training-learning-design-2026|Pishtari, 2026]]). Pienempi rasitus torstai-iltana on todellinen hyöty. Se ei ole näyttöä siitä, että suunnitelmat paranivat.
 
 ## Pidä tavoitteet ja loppuarvosanat omalla puolellasi
 
@@ -113,4 +117,4 @@ Voit käyttää [[automated-essay-scoring|automaattista essee-arvostelua]], jos 
 
 ## Minne seuraavaksi
 
-[[ai-feedback-at-scale]] vie palautekysymyksen pidemmälle, ja [[faculty-ai-competencies]] sekä [[faculty-development-ai]] käsittelevät sitä, mitä osasto voi rakentaa, jotta tämä lakkaa riippumasta yksittäisistä kokeiluista. [[redesign-assessment-ai-era]] ja [[reduce-ai-cheating]] käsittelevät arvioinnin seurauksia. [[ai-changing-teaching-workflows]] on artikkeli valmistelulukujen takana, ja [[human-in-the-loop-ai|ihmisen valvonta]] on ohjaava periaate.
+[[ai-feedback-at-scale|Miten tekoäly voi auttaa minua antamaan parempaa palautetta suuressa mittakaavassa?]] vie palautekysymyksen pidemmälle, ja [[faculty-ai-competencies|millaista osaamista opetushenkilöstö tarvitsee tekoälyn suhteen?]] sekä [[faculty-development-ai|miten suunnittelen tekoälyn henkilöstökoulutuksen, joka todella muuttaa käytäntöä?]] käsittelevät sitä, mitä osasto voi rakentaa, jotta tämä lakkaa riippumasta yksittäisistä kokeiluista. [[redesign-assessment-ai-era|Miten suunnittelen arvioinnin uudelleen niin, että arvosana kertoo yhä jotain puolustettavaa siitä, mitä opiskelija tietää tai osaa?]] ja [[reduce-ai-cheating|miten voin vähentää tekoälyhuijaamista kurssillani?]] käsittelevät arvioinnin seurauksia. [[ai-changing-teaching-workflows|Ler (2026)]] on artikkeli valmistelulukujen takana, ja [[human-in-the-loop-ai|ihmisen valvonta]] on ohjaava periaate.

@@ -39,7 +39,7 @@ connected_articles: [heron-meekins-phronesis-hermeneutic-business-ai-2026, ai-de
 
 ## 引言
 
-商科教育中的 AI 是[[ai-education|AI in education]]（教育中的人工智能）中一条不断成长的[[discipline-specific-aied|学科特定]]线索。商学院必须让学生为生成式 AI 无处不在的未来职场做好准备，这既需要 AI 素养，也需要领域内的具体应用（金融、营销、管理、经济、创业）。研究凸显了把 AI 用作教学法与专业工具，与管理[[academic-integrity|学术诚信]]、[[ethics|伦理]]使用及[[assessment]]重设计之间的张力。
+商科教育中的 AI 是[[ai-education|AI in education]]（教育中的人工智能）中一条不断成长的[[discipline-specific-aied|学科特定]]线索。商学院必须让学生为生成式 AI 无处不在的未来职场做好准备，这既需要 AI 素养，也需要领域内的具体应用（金融、营销、管理、经济、创业）。研究凸显了把 AI 用作教学法与专业工具，与管理[[academic-integrity|学术诚信]]、[[ethics|伦理]]使用及[[assessment|评估]]重设计之间的张力。
 
 ## 商科教育 AI 研究
 
@@ -51,9 +51,9 @@ connected_articles: [heron-meekins-phronesis-hermeneutic-business-ai-2026, ai-de
 - **从记忆到在模糊中判断。** [[shi-genai-experiential-learning-management-education-2026|Shi、Dai 与 Zhang（2026）]]为管理课程提出三种生成式 AI 机制——把经典理论对照真实文件拆解为假设与边界条件、在教科书版本之间追踪新兴案例，以及一个由 AI 角色生成颠覆性事件与级联后果的模拟。
 - **以实践智慧为组织目标。** [[heron-meekins-phronesis-hermeneutic-business-ai-2026|Heron 与 Meekins（2026）]]论证，AI 加剧了商科教育把产出信息当作理解证据的习惯，并提出 REVEAL——研究、检视、视角、投入、对齐、学习——作为一种诠释学启发式，把判断与问责留在学习者身上，同时把 AI 当作临时的对话者。
 - **机构采纳。** [[alrahmi-org-drivers-ai-adoption-he-2026|Al-Rahmi（2026）]]考察了[[higher-ed|高等教育]]中 AI 采纳的机构与技术驱动因素（使用 TOE + Diffusion of Innovations 框架，n=300 名教职工），与商学院及其所属机构如何采纳 AI 驱动的决策支持和智慧学习平台相关。
-- **商科[[simulation]]游戏中的对话智能体。** [[conversational-agents-business-simulation-gaming-2026|Wenzel、Geiger 与 Liening（2026）]]开发并评估了一个 AI 增强的[[conversational-ai|对话智能体]]（Lara），用于在商科模拟游戏中为体验式创业学习提供自适应教学支持。该 CAIS-GBL 框架立于[[equity-in-ai-education|公平]]优先的设计立场与[[universal-design-for-learning|通用学习设计]]之上，瞄准认知、[[motivation|动机]]、[[affective-computing|情感]]与[[sociocultural-learning|社会文化]]层面的[[student-engagement|参与]]，并在师范生与 BSG 参与者中的评估显示出对认知/[[community-of-inquiry|社会存在]]及[[self-regulated-learning]]支持的正面评价——这是在[[game-based-learning|模拟式]]商科教育中规模化[[formative-assessment|形成性]]反馈的一个样板。
-- **面向复杂应用任务的智能体式 GAI。** [[ilieva-agentic-genai-higher-education-2026|Ilieva 等人（2026）]]围绕一门**电子商务**课程开发了 AGAI-HE 框架，其学习任务要求比较商业模式、权衡市场与运营约束、为战略建议辩护——这类多步应用工作是"提示—回应"式聊天机器人支持得很差的。他们 130 名学生的感知研究发现，聊天机器人与智能体支持在学习提升、个性化、决策支持与工作流组织上都高于传统[[online-teaching-and-learning|在线学习]]，但智能体与聊天机器人之间无显著差异，而最强的认可落在三者结合上。对商科项目而言，其读法是：采纳是一个关于 AI 支持如何排序与治理的[[curriculum-design|教学设计]]问题，而不只是工具升级（[[agentic-ai]]）。
-- **一门课程自建的 [[rag|RAG]] 聊天机器人移动的是期望，而非结果。** 在一项为期一学期的[[rct|随机试验]]中，454 名市场营销原理课程的本科生参与，[[thoeni-ai-chatbots-higher-education-expectations-evidence-2026|Thoeni 与 Fryer（2026）]]发现在兴趣、[[self-efficacy]]、投入或测试表现上没有显著的组×时间效应，尽管学生平均每周登录 0.89 次、并把享受感评为 80.4。
+- **商科[[simulation|模拟]]游戏中的对话智能体。** [[conversational-agents-business-simulation-gaming-2026|Wenzel、Geiger 与 Liening（2026）]]开发并评估了一个 AI 增强的[[conversational-ai|对话智能体]]（Lara），用于在商科模拟游戏中为体验式创业学习提供自适应教学支持。该 CAIS-GBL 框架立于[[equity-in-ai-education|公平]]优先的设计立场与[[universal-design-for-learning|通用学习设计]]之上，瞄准认知、[[motivation|动机]]、[[affective-computing|情感]]与[[sociocultural-learning|社会文化]]层面的[[student-engagement|参与]]，并在师范生与 BSG 参与者中的评估显示出对认知/[[community-of-inquiry|社会存在]]及[[self-regulated-learning|自我调节学习]]支持的正面评价——这是在[[game-based-learning|模拟式]]商科教育中规模化[[formative-assessment|形成性]]反馈的一个样板。
+- **面向复杂应用任务的智能体式 GAI。** [[ilieva-agentic-genai-higher-education-2026|Ilieva 等人（2026）]]围绕一门**电子商务**课程开发了 AGAI-HE 框架，其学习任务要求比较商业模式、权衡市场与运营约束、为战略建议辩护——这类多步应用工作是"提示—回应"式聊天机器人支持得很差的。他们 130 名学生的感知研究发现，聊天机器人与智能体支持在学习提升、个性化、决策支持与工作流组织上都高于传统[[online-teaching-and-learning|在线学习]]，但智能体与聊天机器人之间无显著差异，而最强的认可落在三者结合上。对商科项目而言，其读法是：采纳是一个关于 AI 支持如何排序与治理的[[curriculum-design|教学设计]]问题，而不只是工具升级（[[agentic-ai|智能体式 AI]]）。
+- **一门课程自建的 [[rag|RAG]] 聊天机器人移动的是期望，而非结果。** 在一项为期一学期的[[rct|随机试验]]中，454 名市场营销原理课程的本科生参与，[[thoeni-ai-chatbots-higher-education-expectations-evidence-2026|Thoeni 与 Fryer（2026）]]发现在兴趣、[[self-efficacy|自我效能]]、投入或测试表现上没有显著的组×时间效应，尽管学生平均每周登录 0.89 次、并把享受感评为 80.4。
 - **评价与评分创新研究不足。** [[mesny-innovative-assessment-grading-management-2026|Mesny、Roberge-Maltais 与 Galy（2026）]]调查了四本领先管理教育期刊（AMLE、JME、Management Learning、IJME）20 年间的 58 篇与评价相关的论文——大约每年三篇，多集中在 2010 与 2014 年的专刊——发现相对于其塑造学习的核心地位，评价与评分研究不足。自评与[[peer-assessment|同伴评价]]主导了论述（几乎占整个语料库的一半，主要用于[[summative-assessment|总结性]]评价[[group-work|小组作业]]）；[[authentic-assessment|真实评价]]主要通过技术中介的[[simulation|模拟]]出现，且常与[[experiential-learning|体验式学习]]混为一谈；而再评价、基于标准的评分与不打分则几乎缺席。作者敦促管理教育者更主动、更互惠地参与这些创新，建议以增量实验（不打分作业、单项任务的再评价、基于标准的评分量规）为基础，辅以项目层面的协调与有据可查的 Scholarship of Teaching and Learning 证据。
 - **商科作业的[[automated-assessment|自动评分]]需要语料特定的验证。** 在 BrandSim 模拟中 60 篇学生营销帖上，[[automated-scoring-marketing-posts-agreement-2026|Li（2026）]]发现一个[[llm|LLM]]与人工均值的一致性仅达 ICC(2,1) = .435——确定性规则为 .091，等权混合为 .266——而加入研究者撰写的锚点后 LLM 升到 .846，且未改变任何学生分数。
 - **商科教育的一种替代方案给过程打分，而非给主题打分。** 在一年级商业分析学位学徒制中，评分要求有记录的迭代与同伴[[collaborative-learning|协作]]，而使用 GenAI 的学生质疑它的反面论证，而不是把它们提交上去（[[alam-process-oriented-collaborative-essays-2026|Alam & Jackson, 2026]]）。
@@ -61,13 +61,13 @@ connected_articles: [heron-meekins-phronesis-hermeneutic-business-ai-2026, ai-de
 
 ## 经济与管理教育
 
-商科教育中的 AI 横跨**经济学**与**管理学**两个核心学科。研究集中于教学法与课程维度（AI 如何在商科项目中教与被使用）以及职业就绪维度（让学生为 AI 整合的职场做准备）。关键主题包括[[ai-literacy|AI 素养]]、[[generative-ai|生成式 AI]]在商业职能中的应用、[[ethics|伦理]]与[[academic-integrity|诚信]]考量，以及[[curriculum-design|课程]]与[[assessment]]重设计，以反映 AI 整合的专业实践。
+商科教育中的 AI 横跨**经济学**与**管理学**两个核心学科。研究集中于教学法与课程维度（AI 如何在商科项目中教与被使用）以及职业就绪维度（让学生为 AI 整合的职场做准备）。关键主题包括[[ai-literacy|AI 素养]]、[[generative-ai|生成式 AI]]在商业职能中的应用、[[ethics|伦理]]与[[academic-integrity|诚信]]考量，以及[[curriculum-design|课程]]与[[assessment|评估]]重设计，以反映 AI 整合的专业实践。
 
 ## 为什么商科教育中的 AI 重要
 
-商学院与其毕业生所进入的劳动力市场距离很近，因此当生成式 AI 在企业中的采纳飞速推进时，项目设计必须对此作答。研究强调，有效的整合是**课程驱动且以学生为据的**——不只是加几个 AI 工具，而是重新设计项目，使 GenAI 素养、伦理判断与真实应用贯穿学位结构。这使商科教育与知识库关于[[ai-literacy|AI 素养]]、[[teacher-role|教师]]准备、[[assessment]]重设计与 AI 时代[[curriculum-design|课程]]改革的更广泛主题相连。
+商学院与其毕业生所进入的劳动力市场距离很近，因此当生成式 AI 在企业中的采纳飞速推进时，项目设计必须对此作答。研究强调，有效的整合是**课程驱动且以学生为据的**——不只是加几个 AI 工具，而是重新设计项目，使 GenAI 素养、伦理判断与真实应用贯穿学位结构。这使商科教育与知识库关于[[ai-literacy|AI 素养]]、[[teacher-role|教师]]准备、[[assessment|评估]]重设计与 AI 时代[[curriculum-design|课程]]改革的更广泛主题相连。
 
-案例与模拟是离这一文献最近的教学形式，但管理学证据并没有分离出一次案例本位干预；案例教学法及其限度见 [[case-based-learning]]。
+案例与模拟是离这一文献最近的教学形式，但管理学证据并没有分离出一次案例本位干预；案例教学法及其限度见 [[case-based-learning|案例式学习]]。
 
 ## 对商科教师的启示
 

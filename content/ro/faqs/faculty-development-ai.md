@@ -2,6 +2,8 @@
 title: "Cum proiectez dezvoltarea profesională a cadrelor didactice pentru IA astfel încât să schimbe efectiv practica?"
 created: "2026-09-16T15:58:20-04:00"
 connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
+connected_videos: [educators-ai-evolution]
+connected_podcasts: [orchestrators-not-sages]
 weight: 65
 type: faq
 foundations: [educational-development, teacher-role, teacher-ai-competency]
@@ -11,9 +13,9 @@ audience: [faculty developers, administrators]
 discipline: [teacher education]
 level: [higher ed, k 12]
 institutions: [change-management]
-updated: "2026-11-08T04:14:23-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 translation_of: faqs/faculty-development-ai
-source_updated: "2026-11-06T13:59:54-05:00"
+source_updated: "2026-11-20T08:06:12-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -38,7 +40,7 @@ Concluzia pentru ședință: standardizează un ciclu de sesiuni în care fiecar
 
 **2.** Pune verificarea, declararea și controlul riscului în șablonul de lucru, acolo unde sunt folosite, ca un participant neliniștit să aibă unde să pună îngrijorarea.
 
-**3.** Cheltuie orele pe evaluare și pe rubrici, zona cea mai slabă la momentul de pornire și cea cu cel mai mare câștig măsurat.
+**3.** Cheltuie orele pe evaluare și pe [[rubrics|rubrici]], zona cea mai slabă la momentul de pornire și cea cu cel mai mare câștig măsurat.
 
 **4.** Rulează cohorte [[discipline-specific-aied|specifice disciplinei]], apoi diferențiază în interiorul lor după experiență.
 
@@ -57,7 +59,6 @@ Brațul structurat a obținut scoruri mai mari pe toate cele șapte dimensiuni a
 Ce au în comun aceste studii: învățarea a venit din criticarea și revizuirea materialului. Oamenii îmbunătățesc lucrul care este în fața lor și îl îmbunătățesc mai repede când un coleg îl citește și el.
 
 Competența de cercetare poate fi ținta, nu un efect secundar. Într-un program de șase săptămâni sprijinit de IA, cu 105 profesori de chimie, fiecare dimensiune măsurată s-a îmbunătățit de la pre-test la post-test (dz Cohen = 0,47 până la 0,63), iar cea mai mare schimbare a fost competența de cercetare, care a crescut de la 3,50 (SD = 0,88) la 4,16 (SD = 0,52; dz = 0,63) ([[ussenbay-chemistry-teachers-ai-professional-development-2026|Ussenbay et al. (2026)]]). Profesorii au trecut de la a descrie IA ca instrument de recuperare și scriere la a o descrie ca sprijin pentru planificarea cercetării și decizii bazate pe date. Designul a fost un studiu pre-post cu un singur grup, așa că tratează câștigul ca dovadă de program, nu ca efect cauzal; ce adaugă este o modalitate concretă de a face rolul de Cercetător parte din același ciclu de dezvoltare profesională.
-
 
 ## Nu mai trata competența ca pe piesa lipsă
 
@@ -155,4 +156,4 @@ O evaluare defensabilă măsoară, prin urmare, materialele de curs pe care un p
 
 ## Încotro mai departe
 
-[[faculty-ai-competencies]] acoperă ținta de competență în sine, iar [[teacher-ai-competency|Competența instructorilor în IA]] și [[educational-development|Dezvoltarea educațională]] poartă materialul de cadru din spatele ei. Pentru structurarea IA într-un curs, nu într-un atelier, vezi [[designing-ai-into-learning]]; pentru imaginea instituțională mai largă, [[top-10-findings-ai-education-instructors]] și [[institutional-ai-policy]].
+[[faculty-ai-competencies|De ce competențe au nevoie cadrele didactice în privința IA?]] acoperă ținta de competență în sine, iar [[teacher-ai-competency|Competența instructorilor în IA]] și [[educational-development|Dezvoltarea educațională]] poartă materialul de cadru din spatele ei. Pentru structurarea IA într-un curs, nu într-un atelier, vezi [[designing-ai-into-learning|cum ar trebui să fie proiectată IA în experiența de învățare?]]; pentru imaginea instituțională mai largă, [[top-10-findings-ai-education-instructors|care sunt primele 10 constatări din cercetarea despre IA în educație pe care ar trebui să le știe cadrele didactice?]] și [[institutional-ai-policy|cum scriem]].

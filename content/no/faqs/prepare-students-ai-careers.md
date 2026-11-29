@@ -95,7 +95,6 @@ Støttesiden har sin egen risiko. [[shojaei-genai-dependence-critical-thinking-e
 
 Den samme logikken gjelder før studentene kommer inn på arbeidsmarkedet. [[diener-incentivizing-learning-ai-assisted-work-2026|Diener mfl. (2026)]] modellerer AI-støtte som en sekvens der ferdigheten vokser gjennom selvstendig øving og forvitrer når arbeidstakere godtar AI-svarene. I modellen deres kan nybegynnere bli sittende fast på lav ferdighet, og eksperter kan miste ferdighet selv mens nøyaktigheten i resultatet holder seg høy, og strategiske arbeidstakere kan løse oppgaven selvstendig selv når AI-en er mer nøyaktig, fordi framtidig ferdighet har verdi. Artikkelen er teoretisk, ikke en intervensjon, men den skjerper læreplanspørsmålet: planlegg og belønn selvstendig øving i stedet for å anta at AI-støttet resultat bygger evnen til å føre tilsyn med arbeidet.
 
-
 For programgjennomgang, skill målene. Emneprestasjon, demonstrert AI-kompetanse, vurdering fra praksisveileder, ansettelsesstatus og jobbkvalitet er ulike utfall med ulike tidshorisonter, og en enkelt intervensjon kan ikke etablere alle. [[ai-literacy-evidence|Siden om AI-kompetanseevidens]] er den ærlige oversikten over hva intervensjonsstudier faktisk støtter.
 
 ## Håndter karriereangst uten å love visshet

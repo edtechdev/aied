@@ -1,15 +1,16 @@
 ---
 title: "Akademisyenlerin YZ Konusunda Hangi Yetkinliklere İhtiyacı Var?"
 created: "2026-10-14T21:30:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 connected_faqs: [faculty-development-ai, ai-save-instructor-time, top-10-findings-ai-education-instructors]
+connected_podcasts: [orchestrators-not-sages]
 weight: 70
 foundations: [ai-literacy, educational-development, teacher-role, teacher-ai-competency]
 audience: [faculty developers, instructors]
 level: [adult learning]
 translation_of: faqs/faculty-ai-competencies
-source_updated: "2026-11-20T08:06:12-05:00"
+source_updated: "2026-11-28T19:00:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -68,7 +69,7 @@ Bir anket fazlasıyla iyi tahmin bile edilebilir. [[moreira-choez-explainable-ml
 
 Öğretmen [[agentic-ai|çok ajanlı]] iş akışı araştırmaları, sormak yerine test etmek için ikinci bir neden ekliyor: sistem düşüncesi, pedagojik inançlar ve [[self-efficacy|öz yeterlik]] YZ bütünleştirmesinde etkileşir, dolayısıyla aynı oturum aynı konu geçmişine sahip iki öğretim elemanında farklı sonuç verir. Bu, farklılaştırılmış programlamayı savunur ve çoğu kurumun yürüttüğü tek tip araç atölyesine karşı çıkar.
 
-Performans değerlendirmesinin ucuz versiyonu bir araç değil, bir görevdir. Her katılımcıdan bir ödev getirmesini, oturum sırasında onu modelle revize etmesini ve sonra revizyonu bir meslektaşına savunmasını isteyin: ne değişti, artık neyi değerlendiriyor, öğrenci artık neyden not alamaz. Bu yirmi dakika alır ve size herhangi bir gün sonu derecelendirme ölçeğinden daha fazlasını söyler.
+Performans değerlendirmesinin ucuz versiyonu bir araç değil, bir görevdir. Her katılımcıdan bir ödev getirmesini, oturum sırasında onu modelle revize etmesini ve sonra revizyonu bir meslektaşına savunmasını isteyin: ne değişti, artık neyi değerlendiriyor, öğrenci artık neyden not alamaz. Bu yirmi dakika alır ve size herhangi bir gün sonu derecelendirme ölçeğinden daha fazlasını söyler. Karşılaştırma varyantı aynı şeyi daha keskin bir karşıtlıkla sınar: katılımcılardan bir ders planlamalarını, modelden aynı dersi yazmasını istemelerini, sonra neyi koruduklarını, neyi değiştirdiklerini ya da neyi reddettiklerini hesabını vermelerini isteyin. [[yip-preservice-lesson-planning-genai-judgement-2026|Yip ve ark. (2027)]] bu diziyi 18 hizmet öncesi öğretmenle yürüttü ve üç istikrarlı örüntü buldu — öğretmen merkezli gelenekçiler, seçici iş birlikçiler ve yükselen stratejistler — bu örüntüler istem akıcılığından çok önceki deneyime ve dersin kimin sorumluluğu olduğuna dair inançlara bağlıydı. Bunu benimserseniz iki sınır önemli: görev, değerlendirme muhakemesinin kanıtını üretiyor ama onu yargılamak için ortak bir standart vermiyor; ve bu doğrulanmış bir araç değil, bir araştırma görüşme protokolüdür.
 
 ## Zayıf noktanın bütünleştirme olmasını bekleyin
 

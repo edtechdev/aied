@@ -127,6 +127,6 @@ Pomáha skúmanie v mierke, na ktorú študent môže konať: ktoré úlohy tát
 
 ## Kam ísť ďalej
 
-[[career-development-and-readiness]] je koncepčná stránka pre zamestnateľnosť, adaptability a dôkazy o pracovnej sile a [[ai-literacy]] pokrýva, čo gramotnosť znamená za hranicou obsluhy nástroja. O zabudovaní do konkrétneho kurzu pozri [[incorporating-ai-literacy|zabudovanie gramotnosti v AI]] a [[faculty-ai-competencies|aké kompetencie potrebujú vyučujúci]].
+[[career-development-and-readiness]] je koncepčná stránka pre zamestnateľnosť, adaptability a dôkazy o pracovnej sile a [[ai-literacy|AI gramotnosť]] pokrýva, čo gramotnosť znamená za hranicou obsluhy nástroja. O zabudovaní do konkrétneho kurzu pozri [[incorporating-ai-literacy|zabudovanie gramotnosti v AI]] a [[faculty-ai-competencies|aké kompetencie potrebujú vyučujúci]].
 
 O [[assessment|dizajne hodnotenia]], ktorý robí podporovaný a nezávislý výkon rozlíšiteľnými, pozri [[redesign-assessment-ai-era|preprojektovanie hodnotenia v ére AI]] a [[ai-grading-fairness-reliability|hodnotenie s AI]]. O tom, ako udržať podporu od toho, aby sa stala závislosťou, pozri [[reducing-over-reliance|znižovanie nadmernej závislosti]].

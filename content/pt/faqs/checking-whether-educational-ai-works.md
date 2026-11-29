@@ -56,7 +56,7 @@ Duas famílias de números dominam esta literatura. Ambas medem o quão proximam
 
 **Pontuações de concordância** (QWK, kappa quadrático ponderado) medem o quão proximamente as notas do modelo se alinham com as de um humano. Um modelo pode coincidir com o corretor na nota final estando errado sobre o porquê, e o porquê é a parte com que o estudante aprende.
 
-Um estudante pode chegar a uma resposta errada por um caminho errado que parece certo, e nenhuma pontuação de similaridade percebe. Se o raciocínio é o que você se importa, a medida tem de lê-lo: uma rubrica aplicada por uma pessoa, ou uma verificação escrita para aquela etapa específica.
+Um estudante pode chegar a uma resposta errada por um caminho errado que parece certo, e nenhuma pontuação de similaridade percebe. Se o raciocínio é o que você se importa, a medida tem de lê-lo: uma [[rubrics|rubrica]] aplicada por uma pessoa, ou uma verificação escrita para aquela etapa específica.
 
 O assistente do curso de Sistemas de Controle Linear relata isso da maneira correta. Sua melhor configuração alcançou uma pontuação de similaridade de **0,4093** contra respostas de referência, com a melhoria medida de forma confiável acima de zero, e os autores afirmam claramente que os números medem redação e formato ([[lora-finetuned-control-systems-course-qa-2026|Lu et al., 2026]]). A pontuação é modesta e o artigo continua útil, porque ele diz o que a pontuação cobre.
 
@@ -150,4 +150,4 @@ Estudantes simulados tornam a avaliação gratuita. Tornam-na barata, e transfer
 
 ## Para onde ir agora
 
-[[making-ai-better-at-supporting-learning|Como podemos fazer a IA apoiar melhor a aprendizagem na nossa própria disciplina?]] cobre o lado do desenho do mesmo problema. [[training-ai-tutors-to-guide-rather-than-answer]] trata do caminho de treinamento para um comportamento de tutoria, e [[evaluating-ai-interventions-methods]] é a versão desta pergunta voltada ao professor, com [[reporting-interpreting-aied-research]] como a versão voltada à pesquisa. Os métodos ficam sob [[ai-ed-evaluation|avaliação de IA na educação]] e [[llm-training-and-fine-tuning|ajuste fino]].
+[[making-ai-better-at-supporting-learning|Como podemos fazer a IA apoiar melhor a aprendizagem na nossa própria disciplina?]] cobre o lado do desenho do mesmo problema. [[training-ai-tutors-to-guide-rather-than-answer|Como treinamos um tutor de IA para orientar os estudantes em vez de lhes responder?]] trata do caminho de treinamento para um comportamento de tutoria, e [[evaluating-ai-interventions-methods|que medidas]] é a versão desta pergunta voltada ao professor, com [[reporting-interpreting-aied-research|quais são as melhores práticas para relatar]] como a versão voltada à pesquisa. Os métodos ficam sob [[ai-ed-evaluation|avaliação de IA na educação]] e [[llm-training-and-fine-tuning|ajuste fino]].

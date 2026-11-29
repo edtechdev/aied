@@ -30,6 +30,7 @@ translation_of: resources/campus-ai-framework
 source_updated: "2026-09-28T04:05:42-04:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 connected_concepts: [educational-policy-ai, change-management, ai-literacy, governance]
+connected_resources: [campus-ai-development]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*

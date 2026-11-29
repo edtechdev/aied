@@ -65,7 +65,7 @@ connected_articles: [mishra-control-vs-agency-history-2025, prezenski-human-cent
 
 **获取方程的逆转。** 历史上，个性化辅导稀缺而昂贵；GenAI 使自适应的一对一支持近乎免费且普遍——大幅降低了塑造早期 AIED 的可及性与成本壁垒。但它也引入了新的风险：[[bias-mitigation|算法偏置]]、[[hallucination-risk|幻觉]]、监控、数据收集与教育者的技能退化。
 
-**对 AI 素养与滥用的 renewed 关切。** 生成式 AI 时代使[[ai-literacy]]变得紧迫，并重塑了[[academic-integrity|学术诚信]]争论（检测对对话），同时复活了关于自动化、标准化与认识论依赖的长期关切。这些是该领域原始张力的现代表达。
+**对 AI 素养与滥用的 renewed 关切。** 生成式 AI 时代使[[ai-literacy|AI 素养]]变得紧迫，并重塑了[[academic-integrity|学术诚信]]争论（检测对对话），同时复活了关于自动化、标准化与认识论依赖的长期关切。这些是该领域原始张力的现代表达。
 
 **现时中心主义的风险。** 正如[[mishra-control-vs-agency-history-2025|Mishra 等]]所警告，围绕生成式 AI 的炒作常缺乏历史意识，让技术布道者主导了对话。理解今天的 GenAI 争论回响着 Anderson–Papert 的分野与 1955 年控制论的命名决定，有助于我们作出深思熟虑的选择，而不是把当下当作不可避免。真正的问题不是生成式 AI 工具*能*做什么，而是我们*想*让它们做什么——这个决定由我们曾走过何处所塑造。
 

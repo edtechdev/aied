@@ -47,4 +47,4 @@ ai_assist:
 
 ## 연결된 개념
 
-[[intelligent-tutoring]], [[llm]], [[agentic-ai]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]
+[[intelligent-tutoring|지능형 튜터링]], [[llm|대규모 언어 모델]], [[agentic-ai|에이전틱 AI]], [[knowledge-tracing|지식 추적]], [[assessment|평가]], [[explainable-ai|설명 가능한 AI]]

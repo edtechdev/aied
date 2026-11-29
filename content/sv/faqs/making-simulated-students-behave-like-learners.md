@@ -24,7 +24,6 @@ ai_assist:
     agent: hermes-agent
 ---
 
-
 *Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*
 
 Du har en demo på torsdag. Den simulerade studenten i den missar ett bråkproblem, får en enda ledtråd och producerar sedan rätt svar med rätt förklaring. Någon i rummet frågar varför en student som kämpar skulle göra så, och du har inget svar.

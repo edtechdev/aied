@@ -24,7 +24,7 @@ ai_assist:
 
 *Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*
 
-Imate rubriku u koju vjerujete, više predanih radova nego sati i alat koji vraća ocjenu i nekoliko samouvjerenih odlomaka u vremenu koje je potrebno da se pročita jedan esej. Isprobate ga na radovima koje ste već ocijenili. Polovica ocjena izgleda ispravno. Jedna je neobično darežljiva, jedna neobično stroga, a još ne možete reći je li to alat ili esej.
+Imate [[rubrics|rubriku]] u koju vjerujete, više predanih radova nego sati i alat koji vraća ocjenu i nekoliko samouvjerenih odlomaka u vremenu koje je potrebno da se pročita jedan esej. Isprobate ga na radovima koje ste već ocijenili. Polovica ocjena izgleda ispravno. Jedna je neobično darežljiva, jedna neobično stroga, a još ne možete reći je li to alat ili esej.
 
 Evo kratkog odgovora: AI ocjenjivanje zaslužuje mjesto kao nadzirani pomoćnik ili drugi čitatelj, na zadacima na kojima ste ga provjerili prema radovima koje ste već ocijenili. Sukladnost se ne prenosi između vrsta procjene. U ispitu iz farmacije sa šesnaest studenata [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat i sur. (2026)]] pronašli su gotovo savršenu sukladnost na objektivnim tipovima čestica i nepouzdanu sukladnost na otvorenim odgovorima. Na tri engleska sveučilišta [[opraise-automated-marking-ai-assessment-2026|projekt OpRaise]] pronašao je da se AI i ljudski ocjenjivači slažu o razini ocjene u između 35% i 65% slučajeva, ovisno o instituciji, uz ocjene sabijene prema sredini. Tečno obrazloženje nije dokaz da su vaši kriteriji primijenjeni. Je li rezultat [[assessment-validity|valjan za vašu odluku]] lokalno je pitanje na koje morate sami odgovoriti, a [[human-in-the-loop-ai|osoba ostaje odgovorna]] za sve što postaje zabilježena ocjena.
 
@@ -110,6 +110,6 @@ Dva smjera neuspjeha traže zasebnu pažnju. Pretjerani odbici ono je o čemu st
 
 ## Kamo dalje
 
-[[assessment-validity|Valjanost procjene]] pojam je koji odlučuje o ovim pitanjima: podupiru li dokazi zaključak koji želite izvesti. [[automated-assessment|Automatizirano ocjenjivanje]] pokriva tehnologiju i njezinu izmjerenu izvedbu po formatima, a [[ai-feedback-at-scale]] bavi se susjednim problemom generiranih komentara i toga djeluju li studenti na njih.
+[[assessment-validity|Valjanost procjene]] pojam je koji odlučuje o ovim pitanjima: podupiru li dokazi zaključak koji želite izvesti. [[automated-assessment|Automatizirano ocjenjivanje]] pokriva tehnologiju i njezinu izmjerenu izvedbu po formatima, a [[ai-feedback-at-scale|kako mi umjetna inteligencija može pomoći davati bolje povratne informacije u velikom opsegu?]] bavi se susjednim problemom generiranih komentara i toga djeluju li studenti na njih.
 
 Za ono što bi ocjena trebala predstavljati kada se studenti koriste AI-jem, uključujući zamjenu konstrukta i autentificirane dokaze o procesu, vidi [[redesign-assessment-ai-era|redizajn ocjenjivanja u eri AI-ja]]. Za pitanje može li detekcija zamijeniti obranjiv dizajn zadatka, vidi [[should-we-use-ai-detectors|treba li koristiti AI detektore]]. Za evaluacijsko pitanje ispod svega toga, vidi [[checking-whether-educational-ai-works|provjeru radi li obrazovni AI]].

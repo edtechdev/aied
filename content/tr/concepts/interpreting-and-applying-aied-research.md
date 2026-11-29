@@ -27,6 +27,8 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [limitations-in-aied-research, learning-design, ai-ed-evaluation, educational-measurement, assessment-validity, self-report-measures, learning-gains, differential-effects-across-learner-groups, research-methods-aied, ai-assisted-educational-research, meta-analysis-systematic-review, quantitative-research, benchmark, rct, intelligent-tutoring, cognitive-offloading, ai-use-disclosure, theory-development-aied]
 connected_articles: [oneill-presumed-effective-meta-analysis-2026, bartos-ai-learning-meta-meta-analysis-2026, weidlich-chatgpt-effect-search-cause-2025, ai-supported-instruction-stem-meta-analysis-2026, know-when-to-trust-ai-scoring-reliability-2026, verification-quality-reliance-calibration-genai-2026, citation-errors-hallucinations-computing-education-2026, stanford-evidence-base-ai-k12-2026, ai-tutoring-micro-rct-gcse-science-2026, chick-faculty-development-ethical-ai-2026, ai-tutoring-quality-k12-methodologies-2026, ai-assisted-assessment-instruction-higher-ed-2026, instruction-partners-ai-in-action-learning-tour-2026, ai-higher-ed-service-delivery-systematic-review-2026]
+connected_videos: [applying-aied-research]
+connected_podcasts: [performance-illusion]
 ---
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
@@ -44,7 +46,7 @@ connected_articles: [oneill-presumed-effective-meta-analysis-2026, bartos-ai-lea
 
 ## Giriş
 
-Rehberlik, bir şeye karar vermek zorunda olanlar içindir: bir ödevi değiştirip değiştirmeyeceğini düşünen bir öğretmen, bir pilot tartışan bir [[administrator]], bir kurs inşa eden bir öğrenme tasarımcısı, bir özelliğin ne yapması gerektiğine karar veren bir yazılım geliştiricisi ya da bir bulguyu bunlardan herhangi birine açıklayan bir araştırmacı.
+Rehberlik, bir şeye karar vermek zorunda olanlar içindir: bir ödevi değiştirip değiştirmeyeceğini düşünen bir öğretmen, bir pilot tartışan bir [[administrator|yöneticiler]], bir kurs inşa eden bir öğrenme tasarımcısı, bir özelliğin ne yapması gerektiğine karar veren bir yazılım geliştiricisi ya da bir bulguyu bunlardan herhangi birine açıklayan bir araştırmacı.
 
 İki alışkanlık farkı yaratır ve hiçbiri araştırma eğitimi gerektirmez.
 
@@ -60,7 +62,7 @@ Bunları bir şeye zaman, para veya bir dönem harcamadan önce sorun.
 
 **1. Ne ile karşılaştırıldı ve bu karşılaştırma adil miydi?** "YZ kullanan öğrenciler, kullanmayanlardan daha iyi yaptı" yalnızca diğer öğrenciler gerçek bir şey yapıyorsa size bir şey anlatır. Karşılaştırma her zamanki gibiydiyse — ya da hiç yoktuysa — bulgu aracı ek zaman, ek dikkat ve yenilikle bir arada paketler. Bakılacak şey: inandırıcı bir alternatif elde eden bir **kontrol grubu** ve iki koşula rasgele atama.
 
-**2. Tam olarak neyi ölçtüler?** Heyecan verici iddiaların çoğu burada sessizce başarısız olur. Test puanları, ödev kalitesi, [[motivation]], tutumlar ve [[student-engagement|etkileşim]] tek bir "başarı" sayısında havuzlanır, ya da aracın *yanında* performans ölçümü öğrenme olarak bildirilir. Aracın orada olmasına bağlı olan öğrenme, kalıcı olan öğrenmeyle aynı şey değildir. Bakılacak şey: ölçüm aletin neyi ölçtüğü, o topluluk için doğrulanıp doğrulanmadığı ve bir kazanımın odada YZ *olmadan* ölçülüp ölçülmediği.
+**2. Tam olarak neyi ölçtüler?** Heyecan verici iddiaların çoğu burada sessizce başarısız olur. Test puanları, ödev kalitesi, [[motivation|motivasyon]], tutumlar ve [[student-engagement|etkileşim]] tek bir "başarı" sayısında havuzlanır, ya da aracın *yanında* performans ölçümü öğrenme olarak bildirilir. Aracın orada olmasına bağlı olan öğrenme, kalıcı olan öğrenmeyle aynı şey değildir. Bakılacak şey: ölçüm aletin neyi ölçtüğü, o topluluk için doğrulanıp doğrulanmadığı ve bir kazanımın odada YZ *olmadan* ölçülüp ölçülmediği.
 
 **3. Kim incelendi, kaç kişi ve ne kadar süreyle?** Tek bir kurstaki otuz öğrenci bir sonuç değil, sinyaldir. Dört haftalık bir müdahale size bir yıl hakkında bir şey söyleyemez. Sizininkine benzemeyen öğrenciler üzerine yapılmış bir çalışma yine de yararlıdır — o bir tahmin değil, sizin ortamınız hakkında bir hipotezdir. Bakılacak şey: örneklem büyüklüğü, katılımcıların nasıl toplandığı, tek merkez olması, süre ve herhangi bir alt grubun analiz için yeterince büyük olup olmadığı.
 
@@ -122,7 +124,7 @@ Aynı kontroller tasarım gereksinimlerine döner ve değerlendirme literatürü
 - **Desteksiz koşulu ölçün.** Kazanımınız öğrenmeyse, araç olmadan tamamlanan bir görev dahil edin; yalnızca yardımlı performans sizi alıcılarınızı yanılttığı kadar yanıltacaktır.
 - **Otomatik yargılarınızın nasıl doğrulandığını bildirin** — altın standardı, kalibrasyon hedefi, anlaşmazlıkları kimin hakemliği — ve bunu kalite değil, güvenilirlik olarak bildirin.
 - **Herhangi bir etkililik iddiasında sürümü ve tarihi adlandırın**, çünkü bir sonraki sürümünüz onu geçersiz kılar.
-- **Karşı ağırlıkları gösterin:** öğrenci başına maliyet, [[accessibility]], veri işleme ve ücretsiz kademedeki öğrenenlere ne olduğu. Bkz. [[ai-use-disclosure|YZ Kullanımı Açıklaması]], [[privacy]] ve [[governance]].
+- **Karşı ağırlıkları gösterin:** öğrenci başına maliyet, [[accessibility|erişilebilirlik]], veri işleme ve ücretsiz kademedeki öğrenenlere ne olduğu. Bkz. [[ai-use-disclosure|YZ Kullanımı Açıklaması]], [[privacy|gizlilik]] ve [[governance|YZ yönetişimi]].
 
 ## Kanıtı isteyenler için
 
@@ -136,7 +138,7 @@ Yukarıdaki kontroller halk bilgeliği değil; bu literatürdeki belgelenmiş ba
 
 **Otomatik yargının [[assessment-validity|doğrulanması]] sonucun parçasıdır.** İnsan kodlayıcılarla anlaşma bir güvenilirlik ifadesidir ve yukarıdaki tavan onun kaliteyle aynı şey olmadığının nedenini gösterir ([[machines-misread-pedagogical-quality|makineler pedagojik kaliteyi yanlış okur]]).
 
-**Araç eskiliği birinci sınıf bir sınırlılıktır.** YZ destekli değerlendirme üzerine bir derleme, kendi bulgularının belirli zamanlarda belirli model sürümlerini yansıttığını ve alan hareketliliğinin model yeteneklerine dair herhangi bir hesabı aylar içinde potansiyel olarak eskitebileceğini not eder ([[ai-assisted-assessment-instruction-higher-ed-2026|Yükseköğretimde YZ Destekli Değerlendirme ve Öğretim]]). Kapsam iddialarını kendi kuşağına indirgeyin: "[[generative-ai|üretici YZ]] X’i iyileştirdi" taşınabilir değilken, "bu görevde, bu [[scaffolding]] ile GPT-4 dönemi araçları" öyledir.
+**Araç eskiliği birinci sınıf bir sınırlılıktır.** YZ destekli değerlendirme üzerine bir derleme, kendi bulgularının belirli zamanlarda belirli model sürümlerini yansıttığını ve alan hareketliliğinin model yeteneklerine dair herhangi bir hesabı aylar içinde potansiyel olarak eskitebileceğini not eder ([[ai-assisted-assessment-instruction-higher-ed-2026|Yükseköğretimde YZ Destekli Değerlendirme ve Öğretim]]). Kapsam iddialarını kendi kuşağına indirgeyin: "[[generative-ai|üretici YZ]] X’i iyileştirdi" taşınabilir değilken, "bu görevde, bu [[scaffolding|i̇skeleleme]] ile GPT-4 dönemi araçları" öyledir.
 
 **Kıyaslama hedefleri hareket eder**; böylece bir sistemin bugün doyurduğu veya başarısız olduğu bir sonuç bir sonraki sürümle tersine dönebilir; doyurma ve kontaminasyon kontrolleri herhangi bir kıyaslama temelli iddianın yanında yer almalıdır.
 

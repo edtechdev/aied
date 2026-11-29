@@ -2,6 +2,7 @@
 title: "Come si scrive una politica sull'IA per un corso e come la si comunica agli studenti?"
 created: "2026-10-14T21:55:00-04:00"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
+connected_podcasts: [design-dont-detect]
 weight: 70
 type: faq
 foundations: [academic-integrity, framing-ai-use-for-students, reducing-ai-misuse]
@@ -168,4 +169,4 @@ Scrivere la politica è la comunicazione. Kim et al. hanno trovato cinque sedi i
 
 ## Dove andare dopo
 
-Governance, politica sui dati, appalti e cicli di revisione appartengono a [[institutional-ai-policy|Come scriviamo e attuiamo una politica istituzionale sull'IA?]]; le regole obbligatorie istituzionali e distrettuali stanno con [[educational-policy-ai]] e [[governance]]. Ricostruire il compito perché un voto sostenga ancora un'inferenza difendibile spetta a [[redesign-assessment-ai-era]], l'argomentazione sull'applicazione è in [[reduce-ai-cheating]], la decisione sui rilevatori in [[should-we-use-ai-detectors]] e lo schema delle etichette in [[ai-assessment-scale-reform]].
+Governance, politica sui dati, appalti e cicli di revisione appartengono a [[institutional-ai-policy|Come scriviamo e attuiamo una politica istituzionale sull'IA?]]; le regole obbligatorie istituzionali e distrettuali stanno con [[educational-policy-ai|politica sull'IA nell'istruzione]] e [[governance|governance dell'IA]]. Ricostruire il compito perché un voto sostenga ancora un'inferenza difendibile spetta a [[redesign-assessment-ai-era|come posso riprogettare la valutazione in modo che un voto mi dica ancora qualcosa di difendibile su ciò che lo studente sa o sa fare?]], l'argomentazione sull'applicazione è in [[reduce-ai-cheating|come posso ridurre gli imbrogli con l'IA nel mio corso?]], la decisione sui rilevatori in [[should-we-use-ai-detectors|dovremmo usare i rilevatori di IA?]] e lo schema delle etichette in [[ai-assessment-scale-reform|Perkins et al. (2026)]].

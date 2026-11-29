@@ -55,7 +55,7 @@ Kararı öğrencilerin okuyabileceği bir yere yazın. Öğrenciler yönergeleri
 
 Kanıtların keskinleştiği ve risklerin yükseldiği yer değerlendirmedir. [[ai-scoring-language-bias-physics|Feser ve Tschisgale (2026)]], 116 ortaokul öğrencisinin fizik açıklamaları için on bir otomatik notlandırma yaklaşımını insan uzman puanlarıyla karşılaştırdı ve dilsel olarak daha zayıf açıklamalarda kavramsal anlayışın sistematik olarak hafife alındığını, her bir yaklaşımda ayrı ayrı buldu. Tasarım mekanizmayı yalıtıyor: aynı kavramsal içerik, daha zayıf bir düzyazıyla ifade edildiğinde daha düşük notlandı. Bu, herhangi bir ülkenin çok dilli öğrencileri hakkında bir iddia değildir ve genel notlandırma uzlaşmasını kötü bir tanı aracı yapan örüntü tam olarak budur. Bir notlandırıcı ortalama olarak insan notlandırıcılarla uzlaşabilirken, dili hâlâ gelişmekte olan öğrenciler için tutarlı bir yönde hata yapabilir.
 
-[[multilingual-learning]] sentezi, insan notlandırma yanlılıklarına benzeyen çok dilli tahmin yanlılığı örüntülerini gösteren yazma taraması araştırmalarını betimliyor. Üç bulguyu birlikte okuyun; işlemsel ders daralıyor: ne "YZ insan yanlılığını ortadan kaldırır" ne de "YZ dilsel yanlılık ekler" yararlı bir kuraldır. İhtiyacınız olan şey, bir puanın nota dönüştüğü noktada görev, nüfus ve dil üzerinde bir kontroldür.
+[[multilingual-learning|Çok dilli öğrenme]] sentezi, insan notlandırma yanlılıklarına benzeyen çok dilli tahmin yanlılığı örüntülerini gösteren yazma taraması araştırmalarını betimliyor. Üç bulguyu birlikte okuyun; işlemsel ders daralıyor: ne "YZ insan yanlılığını ortadan kaldırır" ne de "YZ dilsel yanlılık ekler" yararlı bir kuraldır. İhtiyacınız olan şey, bir puanın nota dönüştüğü noktada görev, nüfus ve dil üzerinde bir kontroldür.
 
 ## Araca belirli bir destekleyici rol verin
 
@@ -116,10 +116,10 @@ Açıklığa giden bir yol tutun. Kısa bir konuşma, açıklamalı bir diyagram
 
 **4.** Öğrencinin kendi anlamını ya da kararını kaydeden bir kontrol ekleyin; kabul ettiği ya da reddettiği bir değişiklik üzerine iki cümlelik bir not gibi.
 
-**5.** Ölçütünüz [[writing-education|yazma kalitesini]] puanlıyorsa, o ölçütü kavramsal olandan ayırın ve her birinden iki teslimi bu ayrımı gözeterek yeniden okuyun.
+**5.** [[rubrics|Ölçütünüz]] [[writing-education|yazma kalitesini]] puanlıyorsa, o ölçütü kavramsal olandan ayırın ve her birinden iki teslimi bu ayrımı gözeterek yeniden okuyun.
 
 ## Bundan sonra nereye gidilir
 
-[[multilingual-learning]], YZ aracılı öğretimde dil, diller arası geçiş ve değerlendirme için kavram sayfasıdır; [[assessment-validity|değerlendirme geçerliliği]] ise bir puanın yaptığınız çıkarımı destekleyip desteklemediğinin standardıdır. [[differential-effects-across-learner-groups]] alt grup örüntülerini varsaymak yerine nasıl arayacağınızı kapsar.
+[[multilingual-learning|Çok dilli öğrenme]], YZ aracılı öğretimde dil, diller arası geçiş ve değerlendirme için kavram sayfasıdır; [[assessment-validity|değerlendirme geçerliliği]] ise bir puanın yaptığınız çıkarımı destekleyip desteklemediğinin standardıdır. [[differential-effects-across-learner-groups|Öğrenen grupları arasındaki farklı etkiler]] alt grup örüntülerini varsaymak yerine nasıl arayacağınızı kapsar.
 
 Dilin yapının kendisi olduğu yazma öğretimi durumu için [[writing-instruction-ai-best-practices|yazma öğretimi için en iyi uygulamalar]] sayfasına bakın. Otomatik notlandırmaya ortamınızda hiç güvenilebilir mi sorusu için [[ai-grading-fairness-reliability|YZ notlandırma]] ve [[checking-whether-educational-ai-works|eğitsel bir YZ'nin işe yarayıp yaramadığını kontrol etme]] sayfalarına bakın.

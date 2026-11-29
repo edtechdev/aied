@@ -47,4 +47,4 @@ De toolkit is een onderzoeksprototype, geen LMS-integratie en geen gehoste tutor
 
 ## Gerelateerde concepten
 
-[[intelligent-tutoring]], [[llm]], [[agentic-ai]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]
+[[intelligent-tutoring]], [[llm]], [[agentic-ai|agentieke AI]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]

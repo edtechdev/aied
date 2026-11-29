@@ -47,7 +47,7 @@ ini tidak boleh dipakai untuk keputusan klinis, pendidikan atau perekrutan.
 
 ## Untuk siapa
 Siswa, dosen dan peneliti yang menginginkan pemicu privat untuk memeriksa kebiasaan AI mereka sendiri,
-serta mata kuliah yang menginginkan pemantik diskusi tentang [[cognitive-offloading]] tanpa mengumpulkan
+serta mata kuliah yang menginginkan pemantik diskusi tentang [[cognitive-offloading|offloading kognitif]] tanpa mengumpulkan
 data siapa pun. Karena tidak menyimpan apa pun, alat ini dapat dipakai di kelas tanpa perjanjian data
 institusional — kompensasinya adalah alat ini juga tidak dapat memberi tahu apa pun tentang siswa Anda
 sebagai kelompok.

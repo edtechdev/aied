@@ -2,15 +2,16 @@
 title: "Các thực hành tốt nhất và mẹo để thiết kế phần mềm AI giáo dục hiệu quả là gì?"
 created: "2026-08-25T09:20:00-04:00"
 connected_faqs: [developing-ai-tutor, designing-ai-into-learning, making-ai-better-at-supporting-learning]
+connected_podcasts: [friction-is-your-friend]
 weight: 64
 audience: [educational technology developers, software developers, instructional designers]
 foundations: [learning-design]
 ethics: [accessibility, equity-in-ai-education, pedagogical-safety]
 technology: [edtech-platform]
-updated: "2026-11-08T04:26:08-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 translation_of: faqs/designing-educational-ai-software
-source_updated: "2026-11-04T09:40:00-05:00"
+source_updated: "2026-11-20T07:39:42-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -30,7 +31,7 @@ Câu trả lời hẹp hơn hầu hết các đặc tả sản phẩm giả đ�
 
 **1.** Viết ra hệ thống quyết định gì và giáo viên quyết định gì. Ranh giới đó trở thành kiến trúc.
 
-**2.** Đánh giá tương tác nhiều lượt, nhận biết ngành học, trên [[curriculum-design|chương trình học]] thật, không phải đánh giá từng prompt đơn lẻ theo một rubric an toàn chung.
+**2.** Đánh giá tương tác nhiều lượt, nhận biết ngành học, trên [[curriculum-design|chương trình học]] thật, không phải đánh giá từng prompt đơn lẻ theo một [[rubrics|rubric]] an toàn chung.
 
 **3.** Neo câu trả lời vào nội dung được phê duyệt, và giữ thành phần thẩm định tách biệt khỏi thành phần hội thoại.
 
@@ -99,7 +100,6 @@ Một chỉ mục truy hồi tốt nghĩa là nội dung đã được xử lý.
 Giáo viên là phương án dự phòng. Cả sáu giáo viên trong nghiên cứu thiết kế đều yêu cầu ghi chép, cảnh báo và khả năng ghi đè như một điều kiện của trách nhiệm nghề nghiệp. Một phiếu hỗ trợ không phải là quyền ghi đè.
 
 Sự thích thú thay thế được cho sự phù hợp. Trong một khảo sát 405 sinh viên cao học thiết kế ([[chu-design-students-ai-agent-tam-ttf-2026|Chu & Liu (2026)]]), sự phù hợp giữa nhiệm vụ và công nghệ có đường dẫn riêng tới thái độ (β = 0.224) bên cạnh [[technology-acceptance-model|nhận thức hữu ích]], và đặc điểm của nhiệm vụ dẫn dắt sự phù hợp mạnh hơn đặc điểm của công cụ (β = 0.322 so với 0.266). Sự thích thú được nhận thức làm tăng mức dễ sử dụng và không tác động gì tới tính hữu ích (β = −0.033, p = 0.483). Niềm vui đáng được xây dựng, nhưng nó không thay thế cho việc khớp các chức năng với từng bước của bài tập.
-
 
 Khả năng tiếp cận là một phiếu làm sau. Nó nằm trong đặc tả hoặc nó trở thành một lần viết lại, và văn bản thay thế cùng phụ đề do AI tạo vẫn cần con người kiểm tra.
 

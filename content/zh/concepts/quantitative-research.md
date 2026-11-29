@@ -77,9 +77,9 @@ connected_articles: [access-not-enough-ai-tutoring-2026, genai-can-harm-teaching
 
 ## 量化研究在教育 AI 中的出现方式
 
-- **效力与因果主张。** 随机对照试验与准实验检验 AI 工具是否改善学习（[[access-not-enough-ai-tutoring-2026]]、[[genai-can-harm-teaching-rct-2026]]、[[adaptive-pretesting-retention]]）。
+- **效力与因果主张。** 随机对照试验与准实验检验 AI 工具是否改善学习（[[access-not-enough-ai-tutoring-2026|Robinson (2026)]]、[[genai-can-harm-teaching-rct-2026|Sungu et al. (2026)]]、[[adaptive-pretesting-retention|Akgun and Toker (2026)]]）。
 - **预注册与复制。** [[chatbot-outreach-course-performance-2026|Meyer 等人（2026）]] 在试验前陈述其假设与分析计划，并把随机对照比较汇集于两个学期与两门大规模异步课程之上，于是估计立于一个固定计划与一次复制之上，而非单个样本。
-- **机制建模。** SEM/PLS-SEM 检验 AI 采用与学习的中介与调节（[[tian-genai-learning-adoption-pathways-2026]]、[[acceptance-ai-english-tools-2026]]、[[teacher-education-ai-literacy-sdt-2026]]）。
+- **机制建模。** SEM/PLS-SEM 检验 AI 采用与学习的中介与调节（[[tian-genai-learning-adoption-pathways-2026|Tian (2026)]]、[[acceptance-ai-english-tools-2026|Wu (2026)]]、[[teacher-education-ai-literacy-sdt-2026|Chiu (2026)]]）。
 - **区分个体内与个体间效应的面板模型。** [[genai-reliance-human-agency-collaborative-learning-2026|Wu 与 Lu（2026）]] 在三波协作写作数据上估计随机截距交叉滞后面板模型，它把学生间稳定的差异与个体内的时间顺序分离开来 —— 正是这种区分让“依赖加深先于所感知能动性的下降”而非仅仅是与之相伴的读法得以成立。
 - **测量与量表开发。** 本知识库记录了量化工具的开发与验证（[[jin-glat-genai-literacy-assessment|GLAT]]、[[educational-measurement|教育测量]]）。
 - **表现对持久学习。** [[barcaui-chatgpt-cognitive-crutch-knowledge-retention-2025|Barcaui（2025）]] 把 120 名学生随机分入 AI 辅助或传统学习，并在干预 45 天后以一次意外的 20 题测验测量保持，于是结果是经历延迟后存活下来的东西，而非会话结束时出现的东西。

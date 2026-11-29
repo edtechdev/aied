@@ -21,7 +21,6 @@ ai_assist:
     agent: hermes-agent
 ---
 
-
 *Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*
 
 Utkastet har cirkulerat sedan i vår, och varje operativ mening säger ”får”. Eller: en leverantör vill ha en platslicens påskriven före kvartalets slut, och ingen på samtalet kan säga vad lärosätet har kommit överens om när det gäller studentdata. Eller: en detektorflagga har blivit ett överklagande, och policyn som skulle avgöra saken visar sig inte säga något om vilka bevis en anklagelse kan vila på.

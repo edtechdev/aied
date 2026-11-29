@@ -16,7 +16,7 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [learner-identity, learning-theories, constructivist, experiential-learning, embodied-learning, distributed-cognition, collaborative-learning, adaptive-learning, personalized-learning, teacher-role, learning-design, ai-education, virtual-and-augmented-reality]
-connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, vargas-situated-learning-ai-review-2024, genai-educational-outcomes-meta-analysis, li-ai-science-situated-learning-teachers-2025, raffaghelli-situated-ai-ethics-2026, vargas-ai-catalyst-situated-learning-2026, panciroli-ai-literacy-episodes-situated-learning, yasar-llms-iterative-pedagogical-design-2026]
+connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, vargas-situated-learning-ai-review-2024, genai-educational-outcomes-meta-analysis, li-ai-science-situated-learning-teachers-2025, raffaghelli-situated-ai-ethics-2026, vargas-ai-catalyst-situated-learning-2026, panciroli-ai-literacy-episodes-situated-learning, yasar-llms-iterative-pedagogical-design-2026, yan-domain-grounded-heritage-chatbot-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -42,12 +42,12 @@ connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, va
 
 ナレッジベースの研究は、状況学習を単なる抽象的な理論としてではなく、教育における AI のための具体的な設計および評価の枠組みとして扱っています。
 
-- **機会と障害。** 60 本の論文（30 年間）を対象とした PRISMA[[meta-analysis-systematic-review|系統的レビュー]]は、AI が——学生の進化するニーズに合わせた適応的なシステム、真正なシナリオに置かれた知的指導、管理的な業務の自動化、データに基づく教員の支援を通じて——状況学習を増強できることを見出しています。一方で、主な障害は、伝統的な学校の一方向的で受動的な学習、事前に定義された成果への過度の強調、そして教員の限られた文脈的な知識です。人間による導きは、倫理的な基盤として不可欠であり続けます。（[[vargas-situated-learning-ai-review-2024]]）
-- **教育と現実をつなぐ触媒としての AI。** AI は、教育を現実と真正な文脈につなげ、現実世界のシナリオに根ざした学習を可能にすることで、状況学習のための*触媒*として働くことができます。（[[vargas-ai-catalyst-situated-learning-2026]]）
-- **真正な探究における媒介的な人工物。** [[science-education|科学学習]]において、AI ツール（仮想実験室、シミュレーション、知的指導）は、デジタルな実践共同体と、学校、現実世界、学際的な文脈の間の境界横断を可能にすることで状況学習を拡張する「媒介的な人工物」として機能し——学生を「知識の学習者」から「科学の実践者」へと変容させます。（[[li-ai-science-situated-learning-teachers-2025]]）
-- **状況づけられた[[curriculum-design|カリキュラム]]の工夫。** [[ai-literacy|AI リテラシー]]は、*状況学習のエピソード*を通じて育むことができます——真正な現実世界の[[problem-solving|問題解決]]を通じて AI の能力を構築する、能動的な[[teacher-role|教授]]の道具（予期する、生み出す、省みる）です。（[[panciroli-ai-literacy-episodes-situated-learning]]）
+- **機会と障害。** 60 本の論文（30 年間）を対象とした PRISMA[[meta-analysis-systematic-review|系統的レビュー]]は、AI が——学生の進化するニーズに合わせた適応的なシステム、真正なシナリオに置かれた知的指導、管理的な業務の自動化、データに基づく教員の支援を通じて——状況学習を増強できることを見出しています。一方で、主な障害は、伝統的な学校の一方向的で受動的な学習、事前に定義された成果への過度の強調、そして教員の限られた文脈的な知識です。人間による導きは、倫理的な基盤として不可欠であり続けます。（[[vargas-situated-learning-ai-review-2024|Vargas (2024)]]）
+- **教育と現実をつなぐ触媒としての AI。** AI は、教育を現実と真正な文脈につなげ、現実世界のシナリオに根ざした学習を可能にすることで、状況学習のための*触媒*として働くことができます。（[[vargas-ai-catalyst-situated-learning-2026|Vargas and Chiappe (2026)]]）
+- **真正な探究における媒介的な人工物。** [[science-education|科学学習]]において、AI ツール（仮想実験室、シミュレーション、知的指導）は、デジタルな実践共同体と、学校、現実世界、学際的な文脈の間の境界横断を可能にすることで状況学習を拡張する「媒介的な人工物」として機能し——学生を「知識の学習者」から「科学の実践者」へと変容させます。（[[li-ai-science-situated-learning-teachers-2025|Li (2025)]]）
+- **状況づけられた[[curriculum-design|カリキュラム]]の工夫。** [[ai-literacy|AI リテラシー]]は、*状況学習のエピソード*を通じて育むことができます——真正な現実世界の[[problem-solving|問題解決]]を通じて AI の能力を構築する、能動的な[[teacher-role|教授]]の道具（予期する、生み出す、省みる）です。（[[panciroli-ai-literacy-episodes-situated-learning|Panciroli (2023)]]）
 - **[[design-based-research|デザインベースド]]学習における状況づけられた評価。** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar ら（2026年）]]は、自らの研究を状況学習理論と反復的な設計[[pedagogy|教育学]]に根づけ、教官、査読者、審査員という役割にわたって 80 点の学生のデザインポスターを評価しました。役割を意識した[[prompt-engineering|プロンプティング]]は、質的に異なる評価的なフィードバックを生み出しました——教官は励ましに満ちて過程志向、仲間は支持的で対話的、審査員は形式的で成果志向——この差異は、単に様式的なものではなく認識論的なものであり、デザイン実践の異なる側面を前景化しました。これは、状況づけられた役割固有の評価が、意味論的に精確なルーブリックによって足場かけされたとき、[[llm|LLM]]によって模倣されうることを示しており、またデザインベースド学習における評価が、それらから切り離されるのではなく、真正な課題とその役割から生じうることを示しています。
-- **状況づけられた AI 倫理。** AI に関する倫理的推論は、それ自体が最もよく*状況づけられた*ものとして扱われるべきです——抽象的な原理ではなく、文化史的な生態学的な文脈に根ざしたものとして。（[[raffaghelli-situated-ai-ethics-2026]]）
+- **状況づけられた AI 倫理。** AI に関する倫理的推論は、それ自体が最もよく*状況づけられた*ものとして扱われるべきです——抽象的な原理ではなく、文化史的な生態学的な文脈に根ざしたものとして。（[[raffaghelli-situated-ai-ethics-2026|Raffaghelli (2026)]]）
 
 状況学習は、[[embodied-learning|身体化された学習]]（いずれも認知の文脈と行為への根拠づけを強調します）、[[distributed-cognition|分散認知]]（人々、道具、文脈にわたって分散した学習）、[[experiential-learning|経験学習]]、そして[[constructivist|構成主義]]の理論と密接につながっています。教育における AI において、それは脱文脈化された身体のない学習の批判を根拠づけます。学習者を真正な実践に繋ぎ止める AI の設計は、永続的な学習が必要とする状況性を保つのです。
 

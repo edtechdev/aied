@@ -31,7 +31,7 @@ GradeBench mengajukan pertanyaan yang sempit tetapi berguna tentang [[automated-
 
 ## Apa yang dapat Anda lakukan dengannya
 
-Bacalah papan peringkat sebelum mempercayai klaim akurasi vendor penilaian mana pun, dan bacalah konstruksi tugasnya sebelum mempercayai papan peringkat itu. [[benchmark]] ini memuat 464 tugas yang diambil dari 125 pertanyaan pada 45 mata kuliah [[higher-ed|universitas]] di lebih dari sepuluh institusi, terbatas pada butir ujian dan kuis berjawaban bebas yang ditinjau baris demi baris oleh profesor atau TA, dan condong ke arah kredit parsial — tugas bernilai penuh dan bernilai nol masing-masing dibatasi maksimal 5% karena model menganggapnya mudah.
+Bacalah papan peringkat sebelum mempercayai klaim akurasi vendor penilaian mana pun, dan bacalah konstruksi tugasnya sebelum mempercayai papan peringkat itu. [[benchmark|Tolok ukur]] ini memuat 464 tugas yang diambil dari 125 pertanyaan pada 45 mata kuliah [[higher-ed|universitas]] di lebih dari sepuluh institusi, terbatas pada butir ujian dan kuis berjawaban bebas yang ditinjau baris demi baris oleh profesor atau TA, dan condong ke arah kredit parsial — tugas bernilai penuh dan bernilai nol masing-masing dibatasi maksimal 5% karena model menganggapnya mudah.
 
 Papan peringkat saat ini puncaknya masih jauh di bawah kesepakatan antarpenilai manusia: model terbaik mencapai 57.3% kecocokan rubrik persis, dan situs ini memplot akurasi terhadap biaya per 1,000 jawaban, di mana model yang tertinggal 0.8 poin biayanya sekitar seper tujuh kalinya. Sumbu biaya itulah bagian yang berguna secara praktis, karena penilaian adalah operasi bervolume besar.
 

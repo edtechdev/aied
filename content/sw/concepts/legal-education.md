@@ -76,7 +76,7 @@ Mapendekezo ni ya utaratibu: miongozo wazi na kamili bila kujali msimamo wa taas
 
 Vitu vitatu vinayafanya elimu ya sheria kuwa zaidi ya eneo moja la somo.
 
-Mbinu ya kesi ni mwanachama mmoja wa familia pana ya [[case-based-learning]]; ukurasa huo unatenganisha kesi zilizoandaliwa na majadiliano ya kesi kutoka uchunguzi wa msingi wa matatizo na uigaji.
+Mbinu ya kesi ni mwanachama mmoja wa familia pana ya [[case-based-learning|kujifunza kwa msingi wa kesi]]; ukurasa huo unatenganisha kesi zilizoandaliwa na majadiliano ya kesi kutoka uchunguzi wa msingi wa matatizo na uigaji.
 
 **Uhalali wa tathmini hauwezi kutengwa na uwezo wa kitaalamu.** [[cognitive-offloading|Kutegemea kupita kiasi]] wakati wa shule ya sheria kunaogopa kuwaachia wahitimu bila maandalizi ya kazi inayodai uchanganuzi wa kisheria wa kujitegemea na utetezi, na upimaji unaothamisha matokeo ya ufasaha hauwezi kutofautisha ufahamu wa mwanafunzi na wa mfano. Swali la [[assessment-validity|uhalali]] kwa hivyo si la kitaaluma.
 

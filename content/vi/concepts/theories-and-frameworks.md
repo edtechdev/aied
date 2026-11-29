@@ -27,7 +27,7 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
 
-> **Lý thuyết và khuôn khổ** — danh mục đang vận hành gồm những cấu trúc giải thích và tổ chức mà cơ sở kiến thức này thực sự dùng. Lý thuyết giải thích vì sao việc học diễn ra ([[learning-theories]], [[self-determination-theory]], [[sociocultural-learning]], [[activity-theory-aied|lý thuyết hoạt động]]); khuôn khổ tổ chức các quyết định về thiết kế, giảng dạy và chấp nhận ([[tpack]], [[samr-model|SAMR]], [[technology-acceptance-model|các mô hình chấp nhận công nghệ]], [[icap-framework|ICAP]], [[universal-design-for-learning|thiết kế phổ quát cho học tập]]); mô hình làm cho các khẳng định về học tập có thể kiểm chứng và tính toán được ([[item-response-theory|lý thuyết ứng đáp câu hỏi]], [[assessment-validity]], [[knowledge-tracing]]). Dùng trang này để tìm lăng kính mà một nghiên cứu dựa vào, hoặc để chọn một lăng kính cho công việc của chính bạn.
+> **Lý thuyết và khuôn khổ** — danh mục đang vận hành gồm những cấu trúc giải thích và tổ chức mà cơ sở kiến thức này thực sự dùng. Lý thuyết giải thích vì sao việc học diễn ra ([[learning-theories]], [[self-determination-theory]], [[sociocultural-learning]], [[activity-theory-aied|lý thuyết hoạt động]]); khuôn khổ tổ chức các quyết định về thiết kế, giảng dạy và chấp nhận ([[tpack|kiến thức nội dung sư phạm công nghệ]], [[samr-model|SAMR]], [[technology-acceptance-model|các mô hình chấp nhận công nghệ]], [[icap-framework|ICAP]], [[universal-design-for-learning|thiết kế phổ quát cho học tập]]); mô hình làm cho các khẳng định về học tập có thể kiểm chứng và tính toán được ([[item-response-theory|lý thuyết ứng đáp câu hỏi]], [[assessment-validity]], [[knowledge-tracing]]). Dùng trang này để tìm lăng kính mà một nghiên cứu dựa vào, hoặc để chọn một lăng kính cho công việc của chính bạn.
 
 ## Những câu hỏi cần cân nhắc
 
@@ -116,7 +116,7 @@ Hai trang lân cận được cố ý dành cho một vấn đề khác. [[philo
 ## Chọn một lăng kính khi câu hỏi mang tính thực tiễn
 
 - **Giảng viên** bắt đầu từ một vấn đề có thể làm ngược lại: nếu người học không tham gia, [[icap-framework|ICAP]] và [[self-determination-theory|SDT]] gọi tên những nguyên nhân khác nhau và gợi ý những cách khắc phục khác nhau; nếu câu hỏi là có nên chấp nhận một công cụ hay không, [[technology-acceptance-model|các mô hình chấp nhận]] và [[samr-model|SAMR]] hỏi những điều khác nhau về công cụ đó.
-- **Nhà thiết kế học tập** thu được nhiều nhất từ các khung thiết kế — [[universal-design-for-learning|UDL]], [[learning-design]] và [[scaffolding]] — ghép với một lý thuyết dự báo điều gì xảy ra khi giàn giáo bị dỡ bỏ.
+- **Nhà thiết kế học tập** thu được nhiều nhất từ các khung thiết kế — [[universal-design-for-learning|UDL]], [[learning-design|thiết kế học tập]] và [[scaffolding]] — ghép với một lý thuyết dự báo điều gì xảy ra khi giàn giáo bị dỡ bỏ.
 - **Nhà nghiên cứu** nên nêu rõ một nghiên cứu tuyên bố nút khái niệm nào và liệu thiết kế có thực sự kiểm chứng được nó không; các mô hình đo lường ([[item-response-theory|IRT]], [[assessment-validity]], [[self-report-measures]]) quyết định liệu một kết quả được báo cáo có nâng đỡ được khẳng định đó.
 - **Nhà quản lý** gặp các khuôn khổ này như những câu hỏi về chấp nhận và thay đổi, nơi một mô hình theo giai đoạn thường được dùng như một câu chuyện về độ chín hơn là một công cụ.
 

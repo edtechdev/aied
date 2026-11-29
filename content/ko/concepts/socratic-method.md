@@ -21,12 +21,12 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, scaffolding, intelligent-tutoring, learning-analytics, stem-education, student-modeling, student-experience, agentic-ai, metacognition, knowledge-tracing, adaptive-learning, generative-ai, cognitive-offloading, self-regulated-learning, formative-assessment, ai-literacy, agency, critical-thinking, pedagogy, productive-failure]
-connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-standardized-patient-scaffolding-medical-2026, hashmi-socratic-physics-chatbot-2025, ai-agents-constructive-conflict-design-education-2026, syal-multimodal-dialogue-stem-2026, retrieval-augmented-tutoring-algorithm-kite, genai-performance-vs-learning, embodied-inquiry-ai-facilitator-physics-2026, prober-ai-inquiry-writing, generative-ai-guardrails-harm-learning, stanford-evidence-base-ai-k12-2026, puech-pedagogical-steering-llm-productive-failure-2025, wang-safety-gap-productive-struggle-2026, rhaimi-productivemath-2025, lukesova-clue-before-correction-2026, socratic-nuclear-ai-learning, lftutor-logical-fallacy-education-2026, guardrails-ai-teaching-assistants-programming-2026, genai-socratic-tutor-biology-argumentation-2026, etq-ai-conversational-teacher-training-2026, socratic-probing-agent-physics-cave-detection-2026, jackson-ai-chatbots-learning-assistants-cs-2026]
+connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-standardized-patient-scaffolding-medical-2026, hashmi-socratic-physics-chatbot-2025, ai-agents-constructive-conflict-design-education-2026, syal-multimodal-dialogue-stem-2026, retrieval-augmented-tutoring-algorithm-kite, genai-performance-vs-learning, embodied-inquiry-ai-facilitator-physics-2026, prober-ai-inquiry-writing, generative-ai-guardrails-harm-learning, stanford-evidence-base-ai-k12-2026, puech-pedagogical-steering-llm-productive-failure-2025, wang-safety-gap-productive-struggle-2026, rhaimi-productivemath-2025, lukesova-clue-before-correction-2026, socratic-nuclear-ai-learning, lftutor-logical-fallacy-education-2026, guardrails-ai-teaching-assistants-programming-2026, genai-socratic-tutor-biology-argumentation-2026, etq-ai-conversational-teacher-training-2026, socratic-probing-agent-physics-cave-detection-2026, jackson-ai-chatbots-learning-assistants-cs-2026, mikaelyan-socratic-challenger-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
-> **소크라테스식 방법** — 직접 교수보다는 안내된 질문과 대화에 뿌리를 둔 [[pedagogy|교수법적]] 접근으로, 지금은 생성형 AI 튜터링 시스템에 맞게 응용되고 있습니다. [[ai-education|AI 교육]]에서 소크라테스식 방법은 추궁하는 질문을 던지고 추론을 비계로 세우며 직접 답을 삼키는 LLM을 통해 구현됩니다 — 답을 찾아내는 것이 아니라 더 깊은 이해와 [[desirable-difficulties|생산적 투쟁]]을 촉진하는 것을 목표로 합니다.([[hashmi-socratic-physics-chatbot-2025]])([[favero-critical-ai-tutors-empower-enslave-2025]])
+> **소크라테스식 방법** — 직접 교수보다는 안내된 질문과 대화에 뿌리를 둔 [[pedagogy|교수법적]] 접근으로, 지금은 생성형 AI 튜터링 시스템에 맞게 응용되고 있습니다. [[ai-education|AI 교육]]에서 소크라테스식 방법은 추궁하는 질문을 던지고 추론을 비계로 세우며 직접 답을 삼키는 LLM을 통해 구현됩니다 — 답을 찾아내는 것이 아니라 더 깊은 이해와 [[desirable-difficulties|생산적 투쟁]]을 촉진하는 것을 목표로 합니다.([[hashmi-socratic-physics-chatbot-2025|Hashmi, 2025]])([[favero-critical-ai-tutors-empower-enslave-2025|Favero, 2025]])
 
 ## 생각해 볼 질문들
 
@@ -38,7 +38,7 @@ connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-s
 
 ## 들어가며
 
-소크라테스식 방법은 가장 오래된 교수법 중 하나입니다 — 고대 아테네의 소크라테스에서 유래하여 — 그리고 [[generative-ai|생성형 AI]]의 시대에 새로운 관련성을 찾았습니다. AI 교육 [[research-methods-aied|연구]]에서 소크라테스식 방법은 학습자가 답을 직접 제공받기보다 발견하도록 이끄는 질문을 던지는 안내된 대화로 학습자를 참여시키는 AI 시스템을 의미합니다. 답을 제공하는 대신 구조화된 질문을 던지는 것은 깊은 학습을 위한 가장 강한 교수법적 비계 중 하나이며, AI로 자동화될 때 측정 가능한 추론 향상을 만들어내지만, 학습자를 좌절시키거나 인간 멘토링을 대체하는 것을 피하기 위해 신중한 보정을 요구합니다.([[hashmi-socratic-physics-chatbot-2025]])([[favero-critical-ai-tutors-empower-enslave-2025]])
+소크라테스식 방법은 가장 오래된 교수법 중 하나입니다 — 고대 아테네의 소크라테스에서 유래하여 — 그리고 [[generative-ai|생성형 AI]]의 시대에 새로운 관련성을 찾았습니다. AI 교육 [[research-methods-aied|연구]]에서 소크라테스식 방법은 학습자가 답을 직접 제공받기보다 발견하도록 이끄는 질문을 던지는 안내된 대화로 학습자를 참여시키는 AI 시스템을 의미합니다. 답을 제공하는 대신 구조화된 질문을 던지는 것은 깊은 학습을 위한 가장 강한 교수법적 비계 중 하나이며, AI로 자동화될 때 측정 가능한 추론 향상을 만들어내지만, 학습자를 좌절시키거나 인간 멘토링을 대체하는 것을 피하기 위해 신중한 보정을 요구합니다.([[hashmi-socratic-physics-chatbot-2025|Hashmi, 2025]])([[favero-critical-ai-tutors-empower-enslave-2025|Favero, 2025]])
 
 소크라테스적 피드백과 지시적 피드백은 서로 다른 것을 움직였습니다. 소크라테스적 피드백은 이해 모니터링과 과제 지향을 높였고, 지시적 피드백은 핵심 특징의 우선순위화에서 더 높은 점수를 받았으며, 맞춤화된 에이전트에서 얻은 것은 지시적 조건만이었습니다([[agent-type-feedback-style-self-directed-learning-2026|Han et al. (2026)]]).
 
@@ -49,10 +49,10 @@ connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-s
 직접 답을 주는 직접 교수형 AI 튜터와 달리, 소크라테스식 AI 튜터는 다음과 같은 질문 순서를 사용합니다:
 - **[[prior-knowledge|선행 지식]]을 이끌어내기** — 주제에 대해 학생이 이미 아는 것을 묻기
 - **추론을 추궁하기** — "왜 그렇게 생각하나요?" 또는 "상황이 달랐다면 어떻게 될까요?"
-- **[[misconceptions]]을 드러내기** — 신중하게 고른 반례를 통해
+- **[[misconceptions|aI에 대한 오개념]]을 드러내기** — 신중하게 고른 반례를 통해
 - **통찰로 이끌기** — 답을 드러내지 않고
 
-소크라테스식 접근은 [[llm-training-and-fine-tuning|EduQwen]]의 원리를 직접 구현합니다. **'답하기'보다 '안내하기'를 보상하는 것.** 그러나 실시간 소크라테스식 보정은 종이 벤치마크 교수법보다 어렵습니다. EduQwen은 객관식 [[benchmark]]에서 올바른 안내를 최적화하는 반면, 살아있는 소크라테스식 튜터는 실시간 학생 신호에 기반해 *언제* 안내하고, *언제* 힌트를 주고, *언제* 답할지를 결정해야 합니다. [[affective-tutoring|정서 상태]]는 결정적 조절 변수입니다. 좌절한 학생은 소크라테스 모드로 돌아가기 전에 짧은 직접 답이 필요할 수 있습니다. 더 엄격한 변형은 교수를 완전히 제거합니다. 오직 추궁만 하는 입문 물리 에이전트는 학생에게 하나의 변수를 바꾼 상태에서 올바른 예측을 변호하도록 요구하며(동굴 탐지), 정답 이후의 메시지를 오답 이후의 메시지와 구별할 수 없게 유지합니다([[socratic-probing-agent-physics-cave-detection-2026|Cho (2026)]]).
+소크라테스식 접근은 [[llm-training-and-fine-tuning|EduQwen]]의 원리를 직접 구현합니다. **'답하기'보다 '안내하기'를 보상하는 것.** 그러나 실시간 소크라테스식 보정은 종이 벤치마크 교수법보다 어렵습니다. EduQwen은 객관식 [[benchmark|벤치마크]]에서 올바른 안내를 최적화하는 반면, 살아있는 소크라테스식 튜터는 실시간 학생 신호에 기반해 *언제* 안내하고, *언제* 힌트를 주고, *언제* 답할지를 결정해야 합니다. [[affective-tutoring|정서 상태]]는 결정적 조절 변수입니다. 좌절한 학생은 소크라테스 모드로 돌아가기 전에 짧은 직접 답이 필요할 수 있습니다. 더 엄격한 변형은 교수를 완전히 제거합니다. 오직 추궁만 하는 입문 물리 에이전트는 학생에게 하나의 변수를 바꾼 상태에서 올바른 예측을 변호하도록 요구하며(동굴 탐지), 정답 이후의 메시지를 오답 이후의 메시지와 구별할 수 없게 유지합니다([[socratic-probing-agent-physics-cave-detection-2026|Cho (2026)]]).
 
 힌트 설계는 이 페이지가 달리 다루지 않는 영역에서 문서화된 형태를 지닙니다. CEFR A1–B1의 대학생 58명을 대상으로 한 제2언어 수정 과제에서, 설계는 안내된 단서를 주고 학습자가 교정을 받는 대신 추론하도록 요구했습니다([[lukesova-clue-before-correction-2026|Lukešová & Jennings, 2026]]). 인지 부하 감소와 개인화된 수정 경로는 주로 단서에 따라 행동할 만큼 충분한 선행 지식을 이미 지닌 학습자에게 보고되었고, 피드백 깊이는 학생이 얼마나 잘 프롬프트했는지에 따라 달라졌습니다. 따라서 교정을 보류하는 데는 숙련도 하한이 있으며, 이것이 연구가 측정할 수 있는 형태의 보정 문제입니다.
 
@@ -93,11 +93,11 @@ connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-s
 
 ## 문서고의 연구
 
-**[[hashmi-socratic-physics-chatbot-2025|소크라테스 물리 챗봇]]**은 소크라테스식 방법이 생성형 AI를 통해 대규모로 구현될 수 있다는 경험적 증거를 제공하며, [[teacher-role|교수]] 도구이자 [[learning-analytics]]를 위한 데이터 수집 수단으로 동시에 기능합니다. 과거의 규칙 기반 소크라테스식 시스템과 달리, [[llm]] 기반 접근은 학생 응답에 기반해 질문 순서를 동적으로 적응시킬 수 있습니다.
+**[[hashmi-socratic-physics-chatbot-2025|소크라테스 물리 챗봇]]**은 소크라테스식 방법이 생성형 AI를 통해 대규모로 구현될 수 있다는 경험적 증거를 제공하며, [[teacher-role|교수]] 도구이자 [[learning-analytics|학습 분석]]를 위한 데이터 수집 수단으로 동시에 기능합니다. 과거의 규칙 기반 소크라테스식 시스템과 달리, [[llm|대규모 언어 모델]] 기반 접근은 학생 응답에 기반해 질문 순서를 동적으로 적응시킬 수 있습니다.
 
-**[[ai-agents-constructive-conflict-design-education-2026|대립적 AI 에이전트]]**는 건설적 갈등 — 소크라테스식 변형 — 을 구현하여, 초보 설계자가 자신의 가정을 재고하도록 [[prompt-engineering|프롬프트를 주어]], 더 많은 설계 반복과 더 높게 평가된 최종 결과물로 이어집니다. 이것은 소크라테스식 질문을 [[design-thinking]]과 [[critical-thinking]]에 연결합니다.
+**[[ai-agents-constructive-conflict-design-education-2026|대립적 AI 에이전트]]**는 건설적 갈등 — 소크라테스식 변형 — 을 구현하여, 초보 설계자가 자신의 가정을 재고하도록 [[prompt-engineering|프롬프트를 주어]], 더 많은 설계 반복과 더 높게 평가된 최종 결과물로 이어집니다. 이것은 소크라테스식 질문을 [[design-thinking|디자인 씽킹]]과 [[critical-thinking|비판적 사고]]에 연결합니다.
 
-**[[syal-multimodal-dialogue-stem-2026|멀티모달 대화 시스템]]**은 소크라테스식 튜터링을 시각 영역으로 확장하여, 모델이 서술하고 추론하고 자체 수정하도록 요구하는 재훈련 불필요 개입 프로토콜을 사용합니다 — 하나의 [[multimodal]] 소크라테스식 비계입니다.
+**[[syal-multimodal-dialogue-stem-2026|멀티모달 대화 시스템]]**은 소크라테스식 튜터링을 시각 영역으로 확장하여, 모델이 서술하고 추론하고 자체 수정하도록 요구하는 재훈련 불필요 개입 프로토콜을 사용합니다 — 하나의 [[multimodal|멀티모달 AI]] 소크라테스식 비계입니다.
 
 **[[retrieval-augmented-tutoring-algorithm-kite|검색 증강 튜터링]]**은 검색을 통해 소크라테스식 원리를 구현하여, 모델의 파라메트릭 지식에만 의존하기보다 각 응답을 권위 있는 강좌 콘텐츠에 고정합니다 — 이것은 교수법적 품질만으로는 콘텐츠 충실성 없이는 불충분하다는 공백을 다룹니다.
 
@@ -109,11 +109,11 @@ connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-s
 
 ## 주체성과 비판적 사용
 
-Favero et al.(2025)은 학생들이 질문 구조에 의존하게 되어 그것을 내재화하지 않는다면 소크라테스식 AI조차 [[agency]]를 훼손할 수 있다고 경고합니다. 목표는 영구적인 소크라테스식 비계가 아니라 **비계에 의한 전이**입니다 — 학생들이 결국 스스로를 소크라테스화하는 것.
+Favero et al.(2025)은 학생들이 질문 구조에 의존하게 되어 그것을 내재화하지 않는다면 소크라테스식 AI조차 [[agency|학습자 주체성]]를 훼손할 수 있다고 경고합니다. 목표는 영구적인 소크라테스식 비계가 아니라 **비계에 의한 전이**입니다 — 학생들이 결국 스스로를 소크라테스화하는 것.
 
 ## 다른 개념과의 연결
 
-소크라테스식 방법은 [[scaffolding]](충분한 만큼의 지원 제공), 생산적 투쟁(학생들이 어려움과 씨름하게 두기), 그리고 [[intelligent-tutoring]](적응적 질문 순서화)과 밀접히 연결됩니다. 그것은 [[cognitive-offloading|과잉 의존]]과 대비됩니다 — 직접 답을 받는 학생들은 학습을 우회할 수 있는 반면, 소크라테스식 안내는 인지적 참여를 유지합니다. 그것은 추론을 가시적으로 만들어 [[self-regulated-learning]]과 [[metacognition]]을 뒷받침하며, 실시간으로 이해를 추궁하는 데 쓰일 때 [[formative-assessment]]와 연결됩니다.
+소크라테스식 방법은 [[scaffolding|스캐폴딩]](충분한 만큼의 지원 제공), 생산적 투쟁(학생들이 어려움과 씨름하게 두기), 그리고 [[intelligent-tutoring|지능형 튜터링]](적응적 질문 순서화)과 밀접히 연결됩니다. 그것은 [[cognitive-offloading|과잉 의존]]과 대비됩니다 — 직접 답을 받는 학생들은 학습을 우회할 수 있는 반면, 소크라테스식 안내는 인지적 참여를 유지합니다. 그것은 추론을 가시적으로 만들어 [[self-regulated-learning|자기조절 학습]]과 [[metacognition|메타인지]]을 뒷받침하며, 실시간으로 이해를 추궁하는 데 쓰일 때 [[formative-assessment|형성평가]]와 연결됩니다.
 
 ## 열린 질문
 

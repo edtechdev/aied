@@ -82,7 +82,7 @@ Chukulia kwamba wajibu hautakuwa wazi isipokuwa uuamue kwa maandishi. Katika mah
 
 [[family-school-autonomy-support-genai-2026|Fan, Li na Zhang (2026)]] wanarasimisha mipango kama mifano ya kuongeza, ya kuunganisha na ya kufidia, na wanasema wazi kwamba toleo la kuunganisha halina ushahidi unaoliunga mkono. Mpango wa kufanya kazi wa familia na shule unapaswa kujengwa kwa makusudi, ambayo inamaanisha kuwaambia wazazi wafanye nini nyumbani badala ya kile wasichofanye tu.
 
-Utangazaji ni kazi ya shule, si uchunguzi wa familia. Andika chini ni zana zipi shule inatumia, data zipi zinahifadhi, na jinsi familia inaweza kuuliza. [[privacy]], [[pedagogical-safety]] na [[ai-use-disclosure]] vinashughulikia kiini, na [[equity-ethics-pedagogical-safety-research|muunganiko wa usawa, maadili, faragha na usalama]] unashughulikia jinsi mambo mengi yalivyo membamba kivitendo.
+Utangazaji ni kazi ya shule, si uchunguzi wa familia. Andika chini ni zana zipi shule inatumia, data zipi zinahifadhi, na jinsi familia inaweza kuuliza. [[privacy|Faragha]], [[pedagogical-safety|usalama wa kipatolojia]] na [[ai-use-disclosure|taarifa za matumizi ya AI]] vinashughulikia kiini, na [[equity-ethics-pedagogical-safety-research|muunganiko wa usawa, maadili, faragha na usalama]] unashughulikia jinsi mambo mengi yalivyo membamba kivitendo.
 
 ## Hakiki chombo kabla ya kukiasili
 
@@ -176,4 +176,4 @@ Hakuna utafiti wa marufuku yanayotegemea umri. Hakuna chochote hapa kinachoweza 
 
 ## Wapi kwenda baadaye
 
-[[how-ai-impacts-students]] inashughulikia kile zana zinachofanya kwa kujifunza, na [[incorporating-ai-literacy]] pamoja na [[ai-literacy|ufahamu wa AI]] vinashughulikia kile cha kufundisha. [[parents-and-families]] na [[early-childhood-elementary-ai-education]] vinashikilia msingi wa utafiti, na [[equity-ethics-pedagogical-safety-research]] ni pale hoja ya faragha na usalama inaendelea. Ikiwa swali lako ni upande wa tathmini kwa wanafunzi wakubwa, [[should-we-use-ai-detectors]] na [[reduce-ai-cheating]] zinaendeleza zaidi.
+[[how-ai-impacts-students|AI inaathiri wanafunzi vipi?]] inashughulikia kile zana zinachofanya kwa kujifunza, na [[incorporating-ai-literacy|nitafanya jinsi gani ili kujumuisha ujuzi wa AI katika kozi yangu?]] pamoja na [[ai-literacy|ufahamu wa AI]] vinashughulikia kile cha kufundisha. [[parents-and-families|Wazazi]] na [[early-childhood-elementary-ai-education|elimu ya watoto wadogo]] vinashikilia msingi wa utafiti, na [[equity-ethics-pedagogical-safety-research|utafiti wa AI katika elimu unapaswa kujumuisha usawa, upatikanaji, faragha, maadili,]] ni pale hoja ya faragha na usalama inaendelea. Ikiwa swali lako ni upande wa tathmini kwa wanafunzi wakubwa, [[should-we-use-ai-detectors|je, tunapaswa kutumia vifaa vya kugundua AI?]] na [[reduce-ai-cheating|nitawezaje kupunguza udanganyifu wa AI katika kozi yangu?]] zinaendeleza zaidi.

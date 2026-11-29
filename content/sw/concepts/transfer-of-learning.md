@@ -35,11 +35,11 @@ connected_articles: [yan-agentivism-learning-theory-ai-2026, layer-sensitive-cog
 - Hisia ya kawaida ni kwamba "mazoezi ni mazoezi" — kwamba kufanya kazi kwa msaada hujenga ujuzi ule ule na kuifanya peke yako. Je, hisia hiyo inaweza kupotosha wapi, hasa wakati msaada ni AI inayokamilisha ufikiri badala ya kukuongoza kupitia huo?
 - Ukurasa unatoa tofauti kati ya "athari na" teknolojia na "athari za" teknolojia — kufanya vizuri zaidi wakati wa kutumia zana dhidi ya kuwa na uwezo zaidi bila yake. Ikiwa wewe ni mkufunzi, mbuni, au mwanafunzi, ni lipi kati ya hizi lengo lako halisi, na ungejua vipi umehalifu?
 - Ushahidi unaonyesha kuwa kiasi cha kazi ya kiakili unayoweka kwa wengine ni muhimu: kuweka kwa wengine kazi za uso kama sarufi kuliudhi uhamishaji kidogo kuliko kuweka kwa wengine ufikiri wa kina na muundo. Fikiria mara ya mwisho ulipotumia AI kwenye kazi. Ni "tabaka" gani uliweka kwa wengine, na chaguo lako linatabiri nini kuhusu kile ungehifadhi?
-- Ukurasa unapendekeza hali ambazo zinaweza kuunga mkono uhamishaji chanya — [[pedagogy|kieledu]] [[guardrails]], kupunguza msaada polepole, upatanishi na utayari wa mwanafunzi. Ikiwa ungekuwa unabuni (au ungekuwa mtumiaji wa) zana ya kujifunza ya AI, ungeishinizia nini ili faida za kuitumia ziwe uwezo wa kudumu bila yake?
+- Ukurasa unapendekeza hali ambazo zinaweza kuunga mkono uhamishaji chanya — [[pedagogy|kieledu]] [[guardrails|vizuizi vya usalama]], kupunguza msaada polepole, upatanishi na utayari wa mwanafunzi. Ikiwa ungekuwa unabuni (au ungekuwa mtumiaji wa) zana ya kujifunza ya AI, ungeishinizia nini ili faida za kuitumia ziwe uwezo wa kudumu bila yake?
 
 ## Utangulizi
 
-Uhamishaji wa kujifunza ni wasiwasi wa msingi katika elimu ya [[research-methods-aied|utafiti]], na zana za AI zimeifanya kuwa ya haraka. Muundo halisi wa kihalisia unaoandaliwa katika masudio ya AI katika elimu ni **paradoksi ya uhamishaji**: wanafunzi wanaotumia AI kwa kawaida wanaonyesha faida za papo hapo, zinazoweza kupimwa kwenye kazi ambapo AI inapatikana, lakini faida hizo mara nyingi hazidumu — au hata zinageuka — wakati AI inaondolewa na wanafunzi wanahitajika kuonyesha ufahamu peke yao. Muundo huu unahusisha [[cognitive-offloading|Kutegemea Kupita Kiasi]], Nadharia ya Mzigo wa Kiakili, na [[metacognition]] kama mbinu zinazofanya kazi, na inaungana moja kwa moja na mijadala kuhusu ubuni wa [[intelligent-tutoring|Mafunzo ya AI]].
+Uhamishaji wa kujifunza ni wasiwasi wa msingi katika elimu ya [[research-methods-aied|utafiti]], na zana za AI zimeifanya kuwa ya haraka. Muundo halisi wa kihalisia unaoandaliwa katika masudio ya AI katika elimu ni **paradoksi ya uhamishaji**: wanafunzi wanaotumia AI kwa kawaida wanaonyesha faida za papo hapo, zinazoweza kupimwa kwenye kazi ambapo AI inapatikana, lakini faida hizo mara nyingi hazidumu — au hata zinageuka — wakati AI inaondolewa na wanafunzi wanahitajika kuonyesha ufahamu peke yao. Muundo huu unahusisha [[cognitive-offloading|Kutegemea Kupita Kiasi]], Nadharia ya Mzigo wa Kiakili, na [[metacognition|metaji]] kama mbinu zinazofanya kazi, na inaungana moja kwa moja na mijadala kuhusu ubuni wa [[intelligent-tutoring|Mafunzo ya AI]].
 
 Utayari sio uhamishaji: mazoezi ya kuzungumza yanayosaidiwa na AI yalihusishwa na [[anxiety-and-stress|wasiwasi]] mdogo wa kuzungumza na nia ya juu ya kuwasiliana na binadamu, hata hivyo hakuna somo lililoona binadamu akizungumza, ikiruhusu njia kutoka mazoezi ya AI hadi uwezo wa mawasiliano ya binadamu kubaki pendekezo la kieledu ambalo halijajaribiwa ([[ai-speaking-practice-communicative-readiness-2026|Wang & Li (2026)]]).
 
@@ -56,7 +56,7 @@ Msingi wa ushahidi, uliounganishwa katika mapitio ya [[stanford-evidence-base-ai
 | Somo | Muktadha | Athari ya Papo Hapo | Athari ya Uhamishaji | Mbinu |
 |---|---|---|---|---|
 | Bastani et al. (2025) | Hisabati ya sekondari | Alama za juu za mazoezi | **~17% mbaya zaidi** katika mitihani ya mwisho ya kitabu kimoja | Chatbot ya matumizi ya jumla ilifanya kazi |
-| Chen et al. (2025) | Kazi za nyumbani za programu | Alama za juu za kazi za nyumbani | **Hakuna maboresho** katika mitihani bila msaada | [[llm]]-Tutor ilitatua matatizo kwa wanafunzi |
+| Chen et al. (2025) | Kazi za nyumbani za programu | Alama za juu za kazi za nyumbani | **Hakuna maboresho** katika mitihani bila msaada | [[llm|mifano mikubwa ya lugha]]-Tutor ilitatua matatizo kwa wanafunzi |
 | Lehmann et al. (2025) | Programu | Mada zaidi zilizojumuishwa | **Ilidhuru ufahamu**; ilipanua mapengo | AI ya jumla kwa wanafunzi wenye maarifa ya awali ya chini |
 | Stadler et al. (2024) | Utafiti wa kitaaluma | Ukamilishaji wa kazi wa haraka | **Ufikiri wa ubora wa chini** dhidi ya utafutaji | [[student-engagement|ushiriki]] wa kiakili uliopunguzwa |
 | Kosmyna et al. (2025) | Uandishi wa insha | Ubora wa juu wa insha | **83% walishindwa kukumbuka** nukuu zao wenyewe | Uandishi uliwekwa kwa wengine |
@@ -65,11 +65,11 @@ Masudio yote matano yanaonyesha muundo wa **uhamishaji hasi au batili** wakati A
 
 ### Mbinu zinazodhoofisha uhamishaji
 
-**Utoaji wa metaji.** AI inayokamilisha ufikiri inapunguza fursa kwa wanafunzi kufuatilia ufahamu wao wenyewe na kuteua mikakati. Wanafunzi waliotumia AI walikuwa wana uwezo mdogo wa kueleza majibu yao walipoulizwa. Hii inaungana na utafiti wa [[metacognition]] kuhusu kujifuatilia mwenyewe na [[vibe-compiler-metacognition-genai-agency-2026|ushahidi kwamba kozi zilizo na muundo zinaongeza uwezo wa metaji wakati wasaidizi wa LLM ghafi hawafanyi hivyo]].
+**Utoaji wa metaji.** AI inayokamilisha ufikiri inapunguza fursa kwa wanafunzi kufuatilia ufahamu wao wenyewe na kuteua mikakati. Wanafunzi waliotumia AI walikuwa wana uwezo mdogo wa kueleza majibu yao walipoulizwa. Hii inaungana na utafiti wa [[metacognition|metaji]] kuhusu kujifuatilia mwenyewe na [[vibe-compiler-metacognition-genai-agency-2026|ushahidi kwamba kozi zilizo na muundo zinaongeza uwezo wa metaji wakati wasaidizi wa LLM ghafi hawafanyi hivyo]].
 
 **Kuzuia mzigo wa faida (germane).** AI ya matumizi ya jumla inapunguza sio tu mzigo wa kiakili wa nje (usiosababisha msongamano) bali pia mzigo *wa faida* — juhudi za kiakili zinazozalisha zinazosimba maarifa ya kudumu. Mazoezi rahisi yanahisiwa vizuri lakini yanasimba alama dhaifu. Ona Nadharia ya Mzigo wa Kiakili na tofauti kati ya [[stanford-evidence-base-ai-k12-2026|mafunzo mahususi ya mafunzo dhidi ya AI ya jumla]].
 
-**Kutegemea kupita kiasi / ugeuzaji wa utaalam.** Wanaoanza waliopewa majibu hawajenga skimu. AI ya jumla hutoa majibu; mafunzo yenye ufanisi hutoa mwongozo ulio na muundo. Wanapopewa njia za mkato za kiwango cha wataalam, kujifunza kunavurugwa — kanuni ya [[desirable-difficulties]] kwa kinyume.
+**Kutegemea kupita kiasi / ugeuzaji wa utaalam.** Wanaoanza waliopewa majibu hawajenga skimu. AI ya jumla hutoa majibu; mafunzo yenye ufanisi hutoa mwongozo ulio na muundo. Wanapopewa njia za mkato za kiwango cha wataalam, kujifunza kunavurugwa — kanuni ya [[desirable-difficulties|changamoto zinazotamanika]] kwa kinyume.
 
 **Utendaji unaotegemea zana.** Wanafunzi wanaweza kuboresha kwa sifa maalum za zana ya AI ([[prompt-engineering|uhandisi wa ilani]], utegemezi kwa muundo wa kodi iliyozalishwa) badala ya kujenga ujumuishaji wa taaluma — aina ya [[cognitive-offloading-speedup-illusion|kuweka kiakili kwa wengine]] inayohisiwa kama yenye tija lakini inachukua nafasi ya kujifunza kudumu.
 
@@ -92,20 +92,20 @@ Ushahidi mdogo unaonyesha uhamishaji unawezekana wakati:
 - **Uhamishaji kama kigezo kinachotenganisha kujifunza kutoka msaada.** [[yan-agentivism-learning-theory-ai-2026|Yan na Gašević (2026)]] wanajenga nadharia yao ya kujifunza kwa binadamu-AI kuzunguka uhamishaji chini ya msaada uliopunguzwa: utendaji unaosaidiwa unahesabiwa kama kujifunza tu iwapo uwezo unadumu msaada unapoondolewa, ambayo hufanya uhamishaji kuwa jaribio badala ya matokeo mmoja kati ya kadhaa. Pendekezo lao ni la mwelekeo, kwamba kuhitaji ukaguzi wa chanzo au udhibitishaji wakati wa kazi inayosaidiwa na AI unapaswa kuboresha utendaji ulioahirishwa, wakati kuweka kwa wengine bila ujenzi kwa mara nyingi kwa urahisi kupunguza upatanishi wa wanafunzi wa uwezo wao wenyewe.
 - **Mwongozo unapatikana pamoja na kazi.** Dhidi ya muundo wa uhamishaji hasi katika jedwali hapo juu, kulinganisha kwa washiriki 36 kuligundua wanafunzi waliosaidiwa na roboti ya mezani walishikilia alama yao ya 7.0/10 msaada ulipoondolewa wakati wanafunzi waliosaidiwa na ChatGPT walipungua hadi 4.4/10, alama ya uhamishaji wa muda mfupi ya 60% ya juu ([[aifred-desk-robotic-ai-guidance-2026|Orlando et al. (2026)]]). Matokeo ni uhamishaji wa muda mfupi uliopimwa takribani dakika 35 baada ya kazi, bila jaribio la kuhifadhi lililoahirishwa, katika washiriki 36 katika chuo kimoja.
 
-Hii inalingana na utafiti wa [[intelligent-tutoring|Mafunzo ya AI]] unaoonyesha kwamba zana mahususi za mafunzo zenye vizuizi vya kieledu hushinda [[conversational-ai|chatbots]] za matumizi ya jumla, na kanuni za [[scaffolding]] kuhusu kupunguza msaada polepole uwezo unavyokua.
+Hii inalingana na utafiti wa [[intelligent-tutoring|Mafunzo ya AI]] unaoonyesha kwamba zana mahususi za mafunzo zenye vizuizi vya kieledu hushinda [[conversational-ai|chatbots]] za matumizi ya jumla, na kanuni za [[scaffolding|ngazi za msaada]] kuhusu kupunguza msaada polepole uwezo unavyokua.
 
 ### Maswali ambayo hayajajibiwa
 
 1. **Kiwango cha muda:** Je, uhamishaji unaboresha wiki/miezi ya matumizi, au utegemezi unazidi kuwa wa kina?
 2. **Tofauti za nyanja:** Je, uhamishaji ni bora zaidi katika nyanja zilizo na muundo mzuri (hisabati) dhidi ya zisizo na muundo (uandishi)?
-3. **Tofauti za kibinafsi:** Je, wanafunzi wenye [[prior-knowledge]] wanasumbuliwa kidogo na upotevu wa uhamishaji kuliko wanaoanza?
+3. **Tofauti za kibinafsi:** Je, wanafunzi wenye [[prior-knowledge|maarifa ya awali]] wanasumbuliwa kidogo na upotevu wa uhamishaji kuliko wanaoanza?
 4. **Urekebishaji wa ujuzi:** Je, vipindi vya mazoezi ya wazi ya "AI-imezimwa" vinaweza kubadilisha utegemezi wa zana?
 
 Swali la kipimo cha muda sasa lina usanifu rasmi. [[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]] analiita kipindi cha baada ya kuondolewa "cognitive washout" na kutoa matokeo manne yanayowezekana: urejeshaji wa elastic, uwanda wa sehemu, kiunzi fichu na urejeshaji kupita kiasi. Kurudishika, karatasi inadai, ndiko kunakoamua ukali, na inapendekeza itifaki ya majaribio ya mikono mitatu ya wiki ishirini na mbili inayoweza kusajiliwa mapema ili kuipima. Masudio yaliyo hapo juu yalijaribu uhamishaji saa chache baada ya msaada kuisha, hivyo wiki zilizofuata ni sehemu ya swali la kwanza lililo wazi la ukurasa huu ambalo bado halijapimwa kweli.
 
 ### Mahusiano na dhana zinazohusiana
 
-Uhamishaji wa kujifunza unaungana na [[metacognition]] (kujifuatilia mwenyewe ufahamu), Nadharia ya Mzigo wa Kiakili (mzigo wa faida dhidi ya wa nje), [[desirable-difficulties]] (mapambano yenye tija), [[scaffolding]] (kupunguza msaada polepole), [[cognitive-offloading|Kutegemea Kupita Kiasi]] (utegemezi wa zana), na [[sociocultural-learning]] (AI ya matumizi ya jumla hufanya kazi nje ya ZPD kwa kukamilisha kazi kwa wanafunzi). Ni daraja kati ya utendaji unaosaidiwa na kujifunza halisi — tofauti kati ya [[stanford-evidence-base-ai-k12-2026]] na swali kuu kwa ufanisi wa [[intelligent-tutoring|Mafunzo ya AI]].
+Uhamishaji wa kujifunza unaungana na [[metacognition|metaji]] (kujifuatilia mwenyewe ufahamu), Nadharia ya Mzigo wa Kiakili (mzigo wa faida dhidi ya wa nje), [[desirable-difficulties|changamoto zinazotamanika]] (mapambano yenye tija), [[scaffolding|ngazi za msaada]] (kupunguza msaada polepole), [[cognitive-offloading|Kutegemea Kupita Kiasi]] (utegemezi wa zana), na [[sociocultural-learning|kujifunza kwa mtazamo wa kitamaduni]] (AI ya matumizi ya jumla hufanya kazi nje ya ZPD kwa kukamilisha kazi kwa wanafunzi). Ni daraja kati ya utendaji unaosaidiwa na kujifunza halisi — tofauti kati ya [[stanford-evidence-base-ai-k12-2026|Walker (2026)]] na swali kuu kwa ufanisi wa [[intelligent-tutoring|Mafunzo ya AI]].
 
 ## Dhana Potofu za Kawaida
 

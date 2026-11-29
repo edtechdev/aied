@@ -37,7 +37,7 @@ Teslimler bir Gradescope dışa aktarımından, bir Canvas indirme zip dosyasın
 
 ## Kimler için
 
-Bir öğrencinin kendi kodunu açıklayabildiğine dair kanıt isteyen ve bütün öğrencilerle değil kısa bir listeyle konuşmayı tercih eden programlama dersi eğitmenleri; commit soruları bunu bir [[process-oriented-assessment]] biçimi haline getirir.
+Bir öğrencinin kendi kodunu açıklayabildiğine dair kanıt isteyen ve bütün öğrencilerle değil kısa bir listeyle konuşmayı tercih eden programlama dersi eğitmenleri; commit soruları bunu bir [[process-oriented-assessment|sürece yönelik değerlendirme]] biçimi haline getirir.
 
 ## Notlar ve uyarılar
 

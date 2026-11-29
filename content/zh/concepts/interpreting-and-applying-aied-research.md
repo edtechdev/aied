@@ -31,6 +31,8 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [limitations-in-aied-research, learning-design, ai-ed-evaluation, educational-measurement, assessment-validity, self-report-measures, learning-gains, differential-effects-across-learner-groups, research-methods-aied, ai-assisted-educational-research, meta-analysis-systematic-review, quantitative-research, benchmark, rct, intelligent-tutoring, cognitive-offloading, ai-use-disclosure, theory-development-aied]
 connected_articles: [oneill-presumed-effective-meta-analysis-2026, bartos-ai-learning-meta-meta-analysis-2026, weidlich-chatgpt-effect-search-cause-2025, ai-supported-instruction-stem-meta-analysis-2026, know-when-to-trust-ai-scoring-reliability-2026, verification-quality-reliance-calibration-genai-2026, citation-errors-hallucinations-computing-education-2026, stanford-evidence-base-ai-k12-2026, ai-tutoring-micro-rct-gcse-science-2026, chick-faculty-development-ethical-ai-2026, ai-tutoring-quality-k12-methodologies-2026, ai-assisted-assessment-instruction-higher-ed-2026, instruction-partners-ai-in-action-learning-tour-2026, ai-higher-ed-service-delivery-systematic-review-2026]
+connected_videos: [applying-aied-research]
+connected_podcasts: [performance-illusion]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -48,7 +50,7 @@ connected_articles: [oneill-presumed-effective-meta-analysis-2026, bartos-ai-lea
 
 ## 引言
 
-本页面向那些必须做出决定的人：一位犹豫是否要改作业的教师、一位权衡试点方案的[[administrator]]、一位搭建课程的学习设计师、一位决定某项功能该做什么的软件开发者，或一位需要向上述任何一类人解释研究结论的研究者。
+本页面向那些必须做出决定的人：一位犹豫是否要改作业的教师、一位权衡试点方案的[[administrator|管理者]]、一位搭建课程的学习设计师、一位决定某项功能该做什么的软件开发者，或一位需要向上述任何一类人解释研究结论的研究者。
 
 有两种习惯能带来改变，而两者都不需要研究训练。
 
@@ -64,7 +66,7 @@ connected_articles: [oneill-presumed-effective-meta-analysis-2026, bartos-ai-lea
 
 **1. 它拿什么作比较，这个比较公平吗？** "用了 AI 的学生比没用的学生表现更好"只有在另一组学生确实在做某种真实的事情时，才告诉你些什么。如果比较组是一切照旧 —— 或者什么都没有 —— 那么该结论就把工具和额外的时间、额外的关注以及新鲜感捆在了一起。要留意的：一个获得了可信替代方案的**对照组**，以及向两种条件随机分配被试。
 
-**2. 他们究竟测量了什么？** 这是多数激动人心的论断悄悄失败的地方。考试分数、作业质量、[[motivation]]、态度和[[student-engagement|参与度]]被汇集成单一的"成绩"数字，或者把*工具在场时*的表现测量报告为学习。依赖工具在场的学习，不等于持续存在的学习。要留意的：工具测量了什么、它是否针对该人群做过验证、以及是否有结果是在 AI **不在场**的情况下测量的。
+**2. 他们究竟测量了什么？** 这是多数激动人心的论断悄悄失败的地方。考试分数、作业质量、[[motivation|动机]]、态度和[[student-engagement|参与度]]被汇集成单一的"成绩"数字，或者把*工具在场时*的表现测量报告为学习。依赖工具在场的学习，不等于持续存在的学习。要留意的：工具测量了什么、它是否针对该人群做过验证、以及是否有结果是在 AI **不在场**的情况下测量的。
 
 **3. 研究了谁，多少人，持续多久？** 一门课里的 30 名学生是信号，不是结果。四周的干预无法告诉你一学年的情况。而一项针对与你不同学生的研究仍然有用 —— 它是关于你所在情境的一个假设，而不是一个预测。要留意的：样本量、被试如何招募、是否单点、持续时长、以及是否有任何子组大到足以分析。
 
@@ -78,7 +80,7 @@ connected_articles: [oneill-presumed-effective-meta-analysis-2026, bartos-ai-lea
 - **产品名不是教学方法。** 在审计一项著名元分析背后的比较时，[[weidlich-chatgpt-effect-search-cause-2025|Weidlich 等（2025）]]发现只有 **21%** 具有界定明确的处理、对照组和有效的学习测量 —— 而"使用 ChatGPT"报告出的优势甚至大于专门构建的[[intelligent-tutoring|智能导学系统]]（g = 0.7 对 0.66），这是一个警示信号，而不是一场胜利。
 - **有工具时的表现被例行公事地误当作学习。** 在一项[[k-12|K-12]]数学研究中，用通用[[conversational-ai|聊天机器人]]练习的学生练习成绩更好，随后在没有 AI 接入的闭卷期末考中比同龄人低了 **约 17%**（[[stanford-evidence-base-ai-k12-2026|斯坦福的 K-12 AI 证据基础]]）。
 - **该领域自己的综述也经不起审计。** [[oneill-presumed-effective-meta-analysis-2026|O'Neill（2026）]]对声称 AI 改善教育的 **14 项同行评审元分析**的审计发现，**没有一项**为其提出的论断提供了有效依据；而在随机选取的 46 项原始研究中，**61%** 存在效度问题。问题不在于某篇糟糕的论文，而在于一种报告文化。
-- **综述可以量化其自身语料中的报告偏斜。** 一项对 155 项高等教育研究的系统综述发现，117 项（75.5%）报告了成功的实施，124 项（80.0%）仅涵盖短期影响，只有 23 项（14.8%）报告了 [[ethics]]、公平或治理方面的失败——正是上述检查项所描述的那种失衡，在该综述自身的证据基础上得到测量（[[ai-higher-ed-service-delivery-systematic-review-2026|Nyamboga（2026）]]）。
+- **综述可以量化其自身语料中的报告偏斜。** 一项对 155 项高等教育研究的系统综述发现，117 项（75.5%）报告了成功的实施，124 项（80.0%）仅涵盖短期影响，只有 23 项（14.8%）报告了 [[ethics|伦理]]、公平或治理方面的失败——正是上述检查项所描述的那种失衡，在该综述自身的证据基础上得到测量（[[ai-higher-ed-service-delivery-systematic-review-2026|Nyamboga（2026）]]）。
 - **自我报告让每个人都显得更好。** 人们对自己[[ai-literacy|AI 技能]]的评价比表现测量显示的高出约 **40%**，这就是为什么满意度和信心调查是你能据以行动的最弱证据（[[self-report-measures|自我报告测量]]，[[educational-measurement|教育测量]]）。
 - **大多数已经在教室里的产品根本没有独立证据。** [[instruction-partners-ai-in-action-learning-tour-2026|Instruction Partners 的 2025–26 学习巡回考察]]为 20 款面向学生的 AI 产品建立了档案，发现在档案完整的 16 款中，只有七款有独立评审考察过美国各学生群体的[[learning-gains|学业成就]]；两款只在国外被研究过，四项研究正在进行中，三款仅依赖内部数据。作者主张，覆盖优先群体的独立因果研究应当成为所有面向学生产品的预期 —— 而它还不是学校已在使用的工具的常态。
 
@@ -125,7 +127,7 @@ connected_articles: [oneill-presumed-effective-meta-analysis-2026, bartos-ai-lea
 - **测量无辅助条件。** 如果你的结果是学习，就加入一项不用工具完成的任务；只有有辅助表现会像误导你的买家一样误导你。
 - **报告你的自动判断是如何被验证的** —— 金标准、校准目标、谁来裁决分歧 —— 并以信度而非质量来报告。
 - **在任何效果声明中指明版本和日期**，因为你的下一个版本会让它失效。
-- **展示反压项：** 每生成本、[[accessibility]]、数据处理，以及免费档学习者会遭遇什么。参见[[ai-use-disclosure|AI 使用披露]]、[[privacy]]与[[governance]]。
+- **展示反压项：** 每生成本、[[accessibility|可及性]]、数据处理，以及免费档学习者会遭遇什么。参见[[ai-use-disclosure|AI 使用披露]]、[[privacy|隐私]]与[[governance|AI 治理]]。
 
 ## 给想要证据的读者
 
@@ -139,7 +141,7 @@ connected_articles: [oneill-presumed-effective-meta-analysis-2026, bartos-ai-lea
 
 **[[assessment-validity|自动化判断的验证]]属于结果的一部分。** 与人工编码者的一致是信度陈述，而上面的上限说明了为什么它不同于质量（[[machines-misread-pedagogical-quality|机器误读教学质量]]）。
 
-**工具代际是一等公民级别的局限。** 一项对 AI 辅助评估的综述指出，其自身的发现反映了特定时间点的特定模型版本，而领域的变动使任何关于模型能力的叙述可能在数月内过时（[[ai-assisted-assessment-instruction-higher-ed-2026|AI 辅助的高等教育评估与教学]]）。把范围性论断限定到其代际："[[generative-ai|生成式 AI]]改善了 X"不可迁移，而"GPT-4 时代的工具，在这个任务中，用这套[[scaffolding]]"可以。
+**工具代际是一等公民级别的局限。** 一项对 AI 辅助评估的综述指出，其自身的发现反映了特定时间点的特定模型版本，而领域的变动使任何关于模型能力的叙述可能在数月内过时（[[ai-assisted-assessment-instruction-higher-ed-2026|AI 辅助的高等教育评估与教学]]）。把范围性论断限定到其代际："[[generative-ai|生成式 AI]]改善了 X"不可迁移，而"GPT-4 时代的工具，在这个任务中，用这套[[scaffolding|脚手架]]"可以。
 
 **基准目标会移动**，所以一个系统今天饱和或失败的结果，可能在下一个版本发生反转；饱和度和污染检查应当与任何基于基准的论断并列出现。
 

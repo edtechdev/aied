@@ -24,7 +24,7 @@ ai_assist:
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
 
-Bạn yêu cầu hai mươi câu hỏi từ ghi chú bài giảng của mình. Chúng trở về kèm đáp án, lời giải thích, nhãn độ khó và các hạng mục trong thang phân loại Bloom, trong một tài liệu được định dạng trông như đã hoàn thiện. Tên bạn sắp được ghi lên đó.
+Bạn yêu cầu hai mươi câu hỏi từ ghi chú bài giảng của mình. Chúng trở về kèm đáp án, lời giải thích, nhãn độ khó và các hạng mục trong [[bloom-taxonomy|thang phân loại Bloom]], trong một tài liệu được định dạng trông như đã hoàn thiện. Tên bạn sắp được ghi lên đó.
 
 Đây là câu trả lời ngắn: câu hỏi được tạo ra là ứng viên, không phải một bài đánh giá. Hãy tự giải từng câu, kiểm tra xem câu hỏi đòi hỏi sinh viên thực sự làm gì, và tìm hiểu cách sinh viên phản hồi với nó trước khi nó được tính điểm. Trong hai nghiên cứu lớn nhất, tín hiệu đáng chú ý không phải là việc tạo câu hỏi có hiệu quả, mà là chỗ nó thất bại. Việc tạo lặp đi lặp lại bên trong một quy trình chuyên biệt cho học phần đã tạo ra những đề trắc nghiệm dùng được trên 71 lớp đại học ([[assessing-quality-ai-generated-exams-field-2025|Isley và cộng sự, 2025]]). Trong một cuộc kiểm toán khoa học dữ liệu trên 311 câu hỏi đã đưa vào sử dụng, các nhãn độ khó của mô hình bám gần như hoàn hảo vào các mức Bloom mà nó đã tạo ra cùng lúc (Spearman ρ = 0.90) trong khi bám vào điểm số sinh viên thực sự đạt ở mức ρ = 0.06 ([[student-llm-use-ai-question-difficulty-data-science-2026|An và Wang, 2026]]). Nhãn đó là một mô tả về prompt, không phải một phép đo câu hỏi.
 
@@ -60,7 +60,7 @@ Tiếp theo kiểm tra sự ăn khớp: việc trả lời có cung cấp bằng
 
 Hãy đọc phần diễn đạt như một sinh viên sẽ đọc. Thông tin cần thiết có hiện diện không, và sự mơ hồ không liên quan đến cấu trúc bạn muốn đo đã được loại bỏ chưa?
 
-Xem các lựa chọn và quy tắc chấm điểm cùng nhau. Các phương án nhiễu có hợp lý và khác biệt với nhau và với đáp án không, và đáp án có công nhận những câu trả lời thay thế hợp lý mà rubric của bạn sẽ cho điểm không?
+Xem các lựa chọn và quy tắc chấm điểm cùng nhau. Các phương án nhiễu có hợp lý và khác biệt với nhau và với đáp án không, và đáp án có công nhận những câu trả lời thay thế hợp lý mà [[rubrics|rubric]] của bạn sẽ cho điểm không?
 
 Cuối cùng, hỏi xem câu hỏi loại trừ ai. Khối lượng đọc, bối cảnh văn hóa, hình ảnh và định dạng có thể áp những đòi hỏi không liên quan đến kết quả. Với một sinh viên đa ngôn ngữ hay khuyết tật, một câu hỏi thưởng cho việc đọc nhanh đang đo một thứ bạn không định đo, và [[differential-effects-across-learner-groups|hiệu suất theo nhóm]] là nơi điều đó hiện ra.
 
@@ -93,7 +93,6 @@ Trong một học phần nhập môn xã hội học, kết quả có thể là 
 Giảng viên kiểm tra rằng tình huống thực sự ủng hộ đáp án, rằng không có hai lựa chọn nào diễn đạt cùng một ý, và rằng việc trả lời không phụ thuộc vào thuật ngữ mà học phần chưa từng giới thiệu. Một câu hỏi tiếp nối một dòng, “chi tiết nào ủng hộ lựa chọn của bạn?”, làm hiện ra lập luận mà lựa chọn đã chọn che giấu. Cách điều chỉnh này chưa được kiểm nghiệm như một dạng câu hỏi, và giá trị của nó hẹp hơn: những câu hỏi xem xét ở trên có thể được trả lời trước khi một câu hỏi được đưa vào sử dụng, và một đáp án tồi có thể được sửa trước khi sinh viên nhìn thấy nó.
 
 Khi sinh viên bày tỏ sự không thích ở quy mô lớn, tín hiệu đó có cấu trúc. Trong một phân tích 5,214,211 phiên trên các câu hỏi luyện tập được trình bày bên trong một nền tảng sách giáo trình, lượt không thích đến với tỷ lệ 2.00 trên 1.000 phiên so với 3.31 lượt thích, và chỉ 22,844 trong số 809,848 câu hỏi từng nhận được một đánh giá ([[johnson-student-ratings-automatically-generated-questions-2025|Johnson và cộng sự, 2025]]). Mô thức trong các phiếu bầu không ngẫu nhiên: những câu hỏi đòi đáp án là trạng từ thu hút 5.23 lượt không thích trên 1.000 so với 1.76 ở đáp án là tính từ, và tầm quan trọng của câu (tỷ số chênh 2.38) cùng độ tương đồng của văn bản đáp án (1.64) cũng làm thay đổi đánh giá. Quy tắc ngón tay cái đã được tinh chỉnh của các tác giả là khoảng 1.62 lượt không thích trên 1.000 khi cả hai tín hiệu tầm quan trọng đều có mặt. Điểm thực hành là đánh giá của sinh viên là một kênh đo chậm nhưng thật: một nền tảng loại bỏ những câu hỏi bị không thích lặp lại sẽ khép kín vòng lặp, và một giảng viên đang thử vài câu hỏi nhận được tín hiệu tương tự nhanh hơn bằng cách hỏi sinh viên đã nghi ngờ chi tiết nào.
-
 
 Với sinh viên tự tạo câu hỏi luyện tập, quy tắc tương tự áp dụng ở mức của họ: thử làm câu hỏi, đối chiếu lời giải thích với nguồn của học phần, và mang những ca không thể giải quyết tới người biết môn học. [[study-with-ai|Việc luyện tập]] huấn luyện sinh viên chấp nhận đáp án được tạo ra mà không phê phán là dạy thói quen sai.
 

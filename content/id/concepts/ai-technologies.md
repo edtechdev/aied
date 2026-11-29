@@ -21,7 +21,7 @@ connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-educat
 
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*
 
-> **Teknologi** — model, arsitektur, dan metode yang menggerakkan sistem pendidikan AI, serta konsep payung bagi cakupan basis pengetahuan tentang lapisan teknis. Jika [[pedagogy]] dan [[learning-theories]] menyangkut *bagaimana pengajaran dan pembelajaran terjadi*, dan [[ai-ed-evaluation]] menyangkut *apakah AI berfungsi*, halaman ini menjadi jangkar alur *teknis*: sistem AI ([[llm|model bahasa besar]], [[generative-ai|AI generatif]], [[multimodal|model multimodal]], [[educational-robotics|robot]]) dan teknik yang digunakan untuk membangun, mengendalikan, dan menerapkannya ([[prompt-engineering]], [[rag|retrieval-augmented generation]], [[reinforcement-learning]], [[educational-nlp]], [[knowledge-graph|grafik pengetahuan]], [[agentic-ai|orkestrasi agentic]]).
+> **Teknologi** — model, arsitektur, dan metode yang menggerakkan sistem pendidikan AI, serta konsep payung bagi cakupan basis pengetahuan tentang lapisan teknis. Jika [[pedagogy|pedagogi]] dan [[learning-theories|teori belajar]] menyangkut *bagaimana pengajaran dan pembelajaran terjadi*, dan [[ai-ed-evaluation|evaluasi AI dalam pendidikan]] menyangkut *apakah AI berfungsi*, halaman ini menjadi jangkar alur *teknis*: sistem AI ([[llm|model bahasa besar]], [[generative-ai|AI generatif]], [[multimodal|model multimodal]], [[educational-robotics|robot]]) dan teknik yang digunakan untuk membangun, mengendalikan, dan menerapkannya ([[prompt-engineering|rekayasa prompt]], [[rag|retrieval-augmented generation]], [[reinforcement-learning|pembelajaran penguatan]], [[educational-nlp|NLP pendidikan]], [[knowledge-graph|grafik pengetahuan]], [[agentic-ai|orkestrasi agentic]]).
 
 ## Pertanyaan yang Perlu Dipertimbangkan
 
@@ -41,7 +41,7 @@ connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-educat
 ## Sistem AI dalam pendidikan
 
 - **Model bahasa besar (LLM).** Tulang punggung komputasional sebagian besar [[ai-education|AIED]] modern — [[llm|LLM]] menghasilkan teks menyerupai manusia untuk tutoring, penilaian, dan pembuatan konten, dan merupakan teknologi yang paling banyak dirujuk dalam basis pengetahuan. [[llm-training-and-fine-tuning|Pelatihan dan penyetelan halus]] mengadaptasi LLM umum untuk penggunaan pendidikan.
-- **AI generatif.** Kategori sistem yang lebih luas yang menghasilkan teks, kode, gambar, dan konten lain — [[generative-ai|AI generatif]] (terutama digerakkan oleh LLM) adalah teknologi di balik gelombang penelitian [[ai-education|AIED]] saat ini. Lihat juga [[multimodal|model multimodal]] (teks, gambar, audio) dan [[simulation]].
+- **AI generatif.** Kategori sistem yang lebih luas yang menghasilkan teks, kode, gambar, dan konten lain — [[generative-ai|AI generatif]] (terutama digerakkan oleh LLM) adalah teknologi di balik gelombang penelitian [[ai-education|AIED]] saat ini. Lihat juga [[multimodal|model multimodal]] (teks, gambar, audio) dan [[simulation|simulasi]].
 - **Robot dan sistem [[embodied-learning|terwujud]].** [[educational-robotics|Robot dalam pendidikan]] menambahkan kehadiran terwujud dan sering kali [[community-of-inquiry|sosial]] — kit yang dapat diprogram untuk [[computational-thinking|berpikir komputasional]] serta robot humanoid/sosial untuk tutoring, [[storytelling-in-education|bercerita]], dan bermain peran. Robotika adalah alur teknis tersendiri yang bersinggungan dengan [[agentic-ai|AI agentic]] dan desain [[human-in-the-loop-ai|human-in-the-loop]].
 - **Sistem berbasis pengetahuan.** [[knowledge-graph|Grafik pengetahuan]] dan [[educational-nlp|NLP pendidikan]] merepresentasikan serta memproses pengetahuan domain, yang semakin sering dikombinasikan dengan LLM untuk tutoring yang berdasar dan dapat dijelaskan.
 
@@ -61,16 +61,16 @@ Taksonomi berbasis fungsi melangkah lebih jauh ke pengembangan profesional guru 
 Alur teknis tidak terpisahkan dari tema-tema lain dalam basis pengetahuan:
 
 - **Pedagogi:** pilihan teknis mewujudkan asumsi pedagogis — [[intelligent-tutoring|tutor]] yang dibangun di atas [[socratic-method|prompting Sokratik]] bernalar bersama pembelajar, sementara model penghasil jawaban mungkin secara default langsung memberi jawaban (lihat [[pedagogy|pedagogi dan strategi pengajaran]]).
-- **Penilaian dan evaluasi:** [[ai-ed-evaluation]] dan [[benchmark|tolok ukur]] menentukan apakah sistem AI benar-benar berfungsi; [[assessment]] dan [[automated-assessment]] menggunakan tumpukan teknis untuk menilai dan menghasilkan.
-- **Penggunaan yang bertanggung jawab:** teknik teknis menjadi pusat [[reducing-ai-misuse|pengurangan penyalahgunaan AI]] — pendasaran [[rag]], [[guardrails|pagar pengaman]], [[prompt-engineering]] [[scaffolding]], dan [[human-in-the-loop-ai|pengawasan manusia]] menentukan apakah AI mendukung atau melemahkan pembelajaran ([[cognitive-offloading]], [[hallucination-risk]]).
+- **Penilaian dan evaluasi:** [[ai-ed-evaluation|evaluasi AI dalam pendidikan]] dan [[benchmark|tolok ukur]] menentukan apakah sistem AI benar-benar berfungsi; [[assessment|Penilaian]] dan [[automated-assessment|penilaian otomatis]] menggunakan tumpukan teknis untuk menilai dan menghasilkan.
+- **Penggunaan yang bertanggung jawab:** teknik teknis menjadi pusat [[reducing-ai-misuse|pengurangan penyalahgunaan AI]] — pendasaran [[rag]], [[guardrails|pagar pengaman]], [[prompt-engineering|rekayasa prompt]] [[scaffolding|perancah]], dan [[human-in-the-loop-ai|pengawasan manusia]] menentukan apakah AI mendukung atau melemahkan pembelajaran ([[cognitive-offloading|offloading kognitif]], [[hallucination-risk|risiko halusinasi]]).
 
 **Perhatian penelitian terkonsentrasi pada sebagian kecil ekosistem alat.** Dengan memetakan 85 alat AI terhadap literatur STEM dan teknik, [[beyond-chatgpt-stem-ai-tool-mapping-2026|Terkowsky et al. (2026)]] menemukan hanya 36 yang terlihat dalam penelitian sama sekali dan [[conversational-ai|AI percakapan]]/LLM menyumbang 73.7% dari 927 koneksi makalah–alat, dengan 23 publikasi dalam konteks laboratorium yang mapan.
 
 ## Implikasi bagi AI dalam pendidikan
 
-- **Literasi teknis mendukung penggunaan kritis:** memahami model dan teknik yang mendasarinya membantu pendidik dan pembelajar menggunakan AI dengan baik dan mengevaluasinya secara kritis (lihat [[ai-literacy]]).
+- **Literasi teknis mendukung penggunaan kritis:** memahami model dan teknik yang mendasarinya membantu pendidik dan pembelajar menggunakan AI dengan baik dan mengevaluasinya secara kritis (lihat [[ai-literacy|literasi AI]]).
 - **Pilih teknologi berdasarkan niat pedagogis:** sistem dan teknik AI harus mengikuti [[pedagogy|strategi pengajaran]], bukan sebaliknya.
-- **Evaluasi lapisan teknis:** penelitian [[ai-ed-evaluation]] dan [[benchmark]] menilai sistem AI berdasarkan keandalan, pedagogi, dan [[equity-in-ai-education|keadilan]], bukan hanya akurasi utama.
+- **Evaluasi lapisan teknis:** penelitian [[ai-ed-evaluation|evaluasi AI dalam pendidikan]] dan [[benchmark|tolok ukur]] menilai sistem AI berdasarkan keandalan, pedagogi, dan [[equity-in-ai-education|keadilan]], bukan hanya akurasi utama.
 - **Robot dan agen adalah bagian dari tumpukan:** sistem [[educational-robotics|terwujud]] dan [[agentic-ai|agentic]] memperluas repertoar teknis melampaui teks — dan membawa pertimbangan desain serta keamanannya sendiri.
 
 ## Miskonsepsi Umum

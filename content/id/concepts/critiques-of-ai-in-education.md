@@ -76,7 +76,7 @@ Yang lain menekankan kasus kewargaan: bahwa pola penggunaan yang dominan mengorb
 
 Langkah yang sama ialah memperlakukan adopsi sebagai keputusan politis dan filosofis, bukan teknis. Tuntutan yang sama ialah agar pendidikan menetapkan agenda sendiri. Di mana kritik-kritik itu berbeda ialah soal apa yang semestinya menggantikan susunan sekarang: pendapat enaktivis menginginkan partisipasi yang tertubuhkan dipulihkan, pendapat pedagogi kritis menginginkan kekuasaan menjadi terlihat, pendapat infrastruktur menginginkan seleksi menjadi dapat dipertentangkan, dan pendapat keberlanjutan menginginkan nilai pembelajaran yang bertahan lama diletakkan di depan efisiensi ([[komodromos-generative-ai-pedagogical-sustainability-2026|Komodromos, 2026]]).
 
-Argumen-argumen ini juga berada dalam ketegangan dengan kritik diri bidang itu sendiri. Masalah metodologis yang didokumentasikan pada [[limitations-in-aied-research]], ukuran efek meta-analitik yang menggelembung, inkoherensi konstruk, kecepatan temuan menjadi usang, adalah soal mutu bukti. Argumen-argumen ini adalah soal tujuan yang dilayani bukti. Studi yang cermat atas pertanyaan yang salah tidak menjawabnya.
+Argumen-argumen ini juga berada dalam ketegangan dengan kritik diri bidang itu sendiri. Masalah metodologis yang didokumentasikan pada [[limitations-in-aied-research|keterbatasan dalam penelitian aIEd]], ukuran efek meta-analitik yang menggelembung, inkoherensi konstruk, kecepatan temuan menjadi usang, adalah soal mutu bukti. Argumen-argumen ini adalah soal tujuan yang dilayani bukti. Studi yang cermat atas pertanyaan yang salah tidak menjawabnya.
 
 ## Implikasi bagi Praktik
 

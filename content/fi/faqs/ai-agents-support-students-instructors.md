@@ -24,7 +24,7 @@ ai_assist:
 
 Toimittajan demo kestää neljäkymmentä minuuttia. Agentti lukee opetussuunnitelman, luonnostelee ensi viikon tietovisan, merkitsee kolme opiskelijaa, jotka eivät ole avanneet luettavaa, ja tarjoutuu lähettämään heille sähköpostia. Vararehtorisi haluaa lisenssipäätöksen kuun loppuun mennessä.
 
-[[agentic-ai|Agentti]] suunnittelee, kutsuu työkaluja, pitää kontekstin, pilkkoo työn osatehtäviksi ja mukautuu vuorojen yli, mikä on enemmän kuin [[conversational-ai|chatbot]] tekee. Opiskelijan ja opettajan puolen roolit, jotka se avaa, ovat todellisia. Näyttö ei osoita, että suurempi autonomia tuottaisi enemmän oppimista: tämän sivun ainoassa vastakkainasettelututkimuksessa agentti ja chatbot päätyivät tasapeliin. Sijoita autonomia sinne, missä ihminen tarkistaa tuotoksen, pidä suunnittelu oppijalla ja pisteytä opetuksen laatu omaa kriteeristöäsi vasten.
+[[agentic-ai|Agentti]] suunnittelee, kutsuu työkaluja, pitää kontekstin, pilkkoo työn osatehtäviksi ja mukautuu vuorojen yli, mikä on enemmän kuin [[conversational-ai|chatbot]] tekee. Opiskelijan ja opettajan puolen roolit, jotka se avaa, ovat todellisia. Näyttö ei osoita, että suurempi autonomia tuottaisi enemmän oppimista: tämän sivun ainoassa vastakkainasettelututkimuksessa agentti ja chatbot päätyivät tasapeliin. Sijoita autonomia sinne, missä ihminen tarkistaa tuotoksen, pidä suunnittelu oppijalla ja pisteytä opetuksen laatu omaa [[rubrics|kriteeristöäsi]] vasten.
 
 ## Lyhyt versio
 
@@ -100,4 +100,4 @@ Pääsy sulkee yhdenvertaisuuskuilua. Epätasa-arvoinen pääsy kyvykkäisiin ag
 
 ## Minne seuraavaksi
 
-[[developing-ai-tutor]] kattaa opiskelijoille suunnatun rakenteen tavoitteesta apuportaaseen, ja [[evaluating-ai-interventions-methods]] kattaa sen, toimiko asia. [[intelligent-tutoring]] ja [[ai-literacy]] tarjoavat sen suunnittelusanaston, jota tämä sivu olettaa.
+[[developing-ai-tutor|Mitkä ovat tehokkaan tekoälyohjaajan kehittämisen parhaat käytännöt?]] kattaa opiskelijoille suunnatun rakenteen tavoitteesta apuportaaseen, ja [[evaluating-ai-interventions-methods|millä mittareilla ja tutkimusmenetelmillä opettaja voi arvioida tekoälyyn liittyviä interventioita?]] kattaa sen, toimiko asia. [[intelligent-tutoring]] ja [[ai-literacy|tekoälylukutaito]] tarjoavat sen suunnittelusanaston, jota tämä sivu olettaa.

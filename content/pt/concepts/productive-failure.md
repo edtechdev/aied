@@ -50,7 +50,7 @@ Os estudantes geram soluções sem apoio cognitivo, apoiando-se no conhecimento 
 - **Prepara os estudantes para aprender da instrução** — eles sabem o que não sabem e conseguem conectar o novo material às suas tentativas.
 - **Aprimora a transferência de conhecimento e as habilidades duráveis** ([[critical-thinking|pensamento crítico]], resiliência, comunicação), reduz o medo de cometer erros e promove atitudes positivas em relação à aprendizagem.
 
-O framework de FP foi estendido por desenhos relacionados, incluindo **falha vicária**, **diversidade de soluções** e **orientação adaptativa** (Braas et al., 2025; Brand et al., 2025). Casos podem fornecer o espaço de problema compartilhado para essa primeira tentativa, embora a base de evidências de aprendizagem baseada em casos ainda não tenha testado o emparelhamento diretamente ([[case-based-learning]]).
+O framework de FP foi estendido por desenhos relacionados, incluindo **falha vicária**, **diversidade de soluções** e **orientação adaptativa** (Braas et al., 2025; Brand et al., 2025). Casos podem fornecer o espaço de problema compartilhado para essa primeira tentativa, embora a base de evidências de aprendizagem baseada em casos ainda não tenha testado o emparelhamento diretamente ([[case-based-learning|aprendizagem baseada em casos]]).
 
 ## Aprender com enganos e aprender com erros
 

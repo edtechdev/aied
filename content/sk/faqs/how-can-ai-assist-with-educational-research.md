@@ -38,7 +38,7 @@ Krátka odpoveď na to stretnutie: AI môže prevziať vyhľadávanie, prvý skr
 
 **2.** Automatizáciu nasaďte na skríning. Extrakciu údajov, zjednocovanie a syntézu nechajte ľuďom.
 
-**3.** Ukotvite kódovací manuál a rubriku skôr, než sa automatizovaný priechod dotkne údajov.
+**3.** Ukotvite kódovací manuál a [[rubrics|rubriku]] skôr, než sa automatizovaný priechod dotkne údajov.
 
 **4.** Rozhodnite, čo znamená overenie a kto ho podpíše. Zhoda medzi modelom a kódujúcim je miera podobnosti, nie výsledok kvality.
 
@@ -74,7 +74,7 @@ Krok overenia teda potrebuje zlatý štandard, ktorým nie je ani výstup modelu
 
 ## Hľadajte rýchlo, potom si overte každý zdroj
 
-Generatívne vyhľadávanie zhrňuje, odporúča, syntetizuje a konverzuje, čo narúša staršie usporiadanie, v ktorom systém lokalizuje a čitateľ interpretuje ([[genai-academic-search-workshop]]). Berte ho ako nástroj objavovania. Správa z workshopu nesie dve upozornenia: schopnosť je nerovnomerná, pričom vysoko citovaní vedci sa rekonštruujú približne dvakrát častejšie než menej citovaní kolegovia, a [[librarians|knihovník]] opísal priepasť dôvery, v ktorej študenti generatívnemu vyhľadávaniu príliš dôverovali, kým fakulta mu nedôverovala.
+Generatívne vyhľadávanie zhrňuje, odporúča, syntetizuje a konverzuje, čo narúša staršie usporiadanie, v ktorom systém lokalizuje a čitateľ interpretuje ([[genai-academic-search-workshop|Liu, 2026]]). Berte ho ako nástroj objavovania. Správa z workshopu nesie dve upozornenia: schopnosť je nerovnomerná, pričom vysoko citovaní vedci sa rekonštruujú približne dvakrát častejšie než menej citovaní kolegovia, a [[librarians|knihovník]] opísal priepasť dôvery, v ktorej študenti generatívnemu vyhľadávaniu príliš dôverovali, kým fakulta mu nedôverovala.
 
 Overovanie odkazov je miesto, kde sa to stáva nevyhnutným, a zlyhania sa zhlukujú v poli autorov, teda v tom, ktoré nesie kredit. [[citation-errors-hallucinations-computing-education-2026|Denny a kol. (2026)]] preverili 723 930 publikácií a 15 872 533 odkazov a overili 30 vymyslených odkazov v 14 prácach o informatickom vzdelávaní, všetky z rokov 2025 a 2026. Sedemnásť z 30 boli hybridy: skutočný názov pripojený k vymysleným alebo nesprávnym autorom. Overený počet na jednom technickom sympóziu stúpol z 3 v roku 2025 na 17 v roku 2026, v 2,3 % príspevkov toho ročníka. Ich súčet je zámerne dolná hranica a automatizované kontrolory dedia chyby metadát, ktoré berú ako pravdu. Kontrolujte najprv autorov.
 
@@ -82,7 +82,7 @@ Overovanie odkazov je miesto, kde sa to stáva nevyhnutným, a zlyhania sa zhluk
 
 Automatizované meracie funkcie môžu vyzerať presne a prediktívne, pričom zostávajú nepriehľadné. [[ai-methodologies-science-education-research-2026|Martin a kol.]] to rámujú Changovým problémom nomického merania: meranie veličiny vyžaduje zákon, ktorý ju spája s niečím pozorovateľným, a ten zákon sa nedá testovať bez toho, aby ste veličinu už poznali. Meracie funkcie odvodené z AI vychádzajú z trénovacích údajov a optimalizácie, a nie z výskumníka, takže práca na [[explainable-ai|vysvetliteľnosti]] je dôležitá na ukázanie, či model sleduje sémantické porozumenie, alebo len kľúčové slová.
 
-Zlyhanie je konkrétne. V [[zhang-platform-scores-miss-ai-teaching-agents-2026|hodnotení ôsmich vyučovacích agentov AI]] sa agent, ktorý bol tretí podľa vlastného skóre platformy, umiestnil posledný podľa rubriky overenej expertmi. Nezhoda človeka a stroja je systematická, a nie náhodná, a operacionalizácia rubriky často záleží viac než remeselnosť promptu ([[machines-misread-pedagogical-quality|Tseng a kol., 2026]]). Skôr než sa automatizované skóre stane vaším nástrojom, overte ho voči meraniu naviazanému na schopnosť, ktorú chcete študovať. K meraniam samotným pozri [[evaluating-ai-interventions-methods]].
+Zlyhanie je konkrétne. V [[zhang-platform-scores-miss-ai-teaching-agents-2026|hodnotení ôsmich vyučovacích agentov AI]] sa agent, ktorý bol tretí podľa vlastného skóre platformy, umiestnil posledný podľa rubriky overenej expertmi. Nezhoda človeka a stroja je systematická, a nie náhodná, a operacionalizácia rubriky často záleží viac než remeselnosť promptu ([[machines-misread-pedagogical-quality|Tseng a kol., 2026]]). Skôr než sa automatizované skóre stane vaším nástrojom, overte ho voči meraniu naviazanému na schopnosť, ktorú chcete študovať. K meraniam samotným pozri [[evaluating-ai-interventions-methods|aké meradlá a výskumné metódy môže inštruktor použiť]].
 
 ## Napíšte metodologickú časť tak, aby ju outsider dokázal zrekonštruovať
 
@@ -106,7 +106,7 @@ Vopred definujte kritériá a udržujte ich viditeľné. Malá lokálna štúdia
 
 Vykážte rolu AI, overenie, ktoré ste urobili, a obmedzenia dizajnu s jedným kurzom a jedným výskumníkom. Opis pracovného postupu nie je výsledok účinnosti.
 
-Simulovanie kohorty berte ako pokročilú možnosť, nie ako predvolenú. Simulovaní študenti majú tendenciu pokrývať najľahší kvadrant správania skutočných študentov a po použití sa overujú len zriedka ([[simulating-students]]). Prečítajte si [[making-simulated-students-behave-like-learners]] skôr, než uveríte verdiktu [[simulation|simulátora]].
+Simulovanie kohorty berte ako pokročilú možnosť, nie ako predvolenú. Simulovaní študenti majú tendenciu pokrývať najľahší kvadrant správania skutočných študentov a po použití sa overujú len zriedka ([[simulating-students]]). Prečítajte si [[making-simulated-students-behave-like-learners|ako dosiahneme, aby sa simulovaný študent správal ako skutočný študent?]] skôr, než uveríte verdiktu [[simulation|simulátora]].
 
 ## V čom sa výskumníci mýlia
 
@@ -128,7 +128,7 @@ AI uberá prácu z projektu. Prípadová štúdia za 115 dní zistila, že deleg
 
 **„Proprietárny model nedokážeme auditovať, takže niet čo vykázať.“** PRISMA-LLM žiada zverejnenie implementácie ako úroveň oddelenú od hĺbky hodnotenia. Systém, verzia, prompty, čo ľudia skontrolovali a kde to zlyhalo, sú vykázateľné aj pri uzavretom modeli.
 
-**„Etická komisia to nikdy neschváli.“** Prístup k modelom bol proprietárny v 84,1 % skúmaných prác, čo znamená, že text študentov obvykle opúšťa vašu inštitúciu. Zbierajte len to, čo vzdelávací účel potrebuje, overte, či sa na údajoch študentov trénujú modely dodávateľa, a tam, kde je citlivosť vysoká, uprednostnite lokálne alebo syntetické údaje. [[equity-ethics-pedagogical-safety-research]] pokrýva záväzky v plnom rozsahu.
+**„Etická komisia to nikdy neschváli.“** Prístup k modelom bol proprietárny v 84,1 % skúmaných prác, čo znamená, že text študentov obvykle opúšťa vašu inštitúciu. Zbierajte len to, čo vzdelávací účel potrebuje, overte, či sa na údajoch študentov trénujú modely dodávateľa, a tam, kde je citlivosť vysoká, uprednostnite lokálne alebo syntetické údaje. [[equity-ethics-pedagogical-safety-research|Ako by mal výskum AI vo vzdelávaní zohľadňovať rovnosť, prístupnosť, súkromie, etiku a pedagogickú bezpečnosť?]] pokrýva záväzky v plnom rozsahu.
 
 **„Bude to pomalšie než ručne.“** Pri malom projekte to tak často je. Argument za to stojí na rozsahu pri veľkom objeme a argument proti preceňovaniu stojí na tej istej správe o 115 dňoch.
 
@@ -146,4 +146,4 @@ AI uberá prácu z projektu. Prípadová štúdia za 115 dní zistila, že deleg
 
 ## Kam ísť ďalej
 
-Sprievodné otázky sú [[evaluating-ai-interventions-methods]] o tom, ako merať intervenciu, [[reporting-interpreting-aied-research]] o vykazovaní systému a vlastného používania AI a [[research-gaps-aied]] o tom, kde je literatúra tenká. [[equity-ethics-pedagogical-safety-research]] pokrýva údaje študentov a [[ai-assisted-educational-research]] je úplná koncepčná stránka za touto.
+Sprievodné otázky sú [[evaluating-ai-interventions-methods|aké meradlá a výskumné metódy môže inštruktor použiť]] o tom, ako merať intervenciu, [[reporting-interpreting-aied-research|aké sú najlepšie postupy pri vykazovaní a interpretácii výskumu AI vo vzdelávaní?]] o vykazovaní systému a vlastného používania AI a [[research-gaps-aied|aké sú významné medzery vo výskumnej literatúre o AI vo vzdelávaní?]] o tom, kde je literatúra tenká. [[equity-ethics-pedagogical-safety-research|Ako by mal výskum AI vo vzdelávaní zohľadňovať rovnosť, prístupnosť, súkromie, etiku a pedagogickú bezpečnosť?]] pokrýva údaje študentov a [[ai-assisted-educational-research]] je úplná koncepčná stránka za touto.

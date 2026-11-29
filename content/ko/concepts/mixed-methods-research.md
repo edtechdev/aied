@@ -21,7 +21,7 @@ connected_articles: [genai-over-reliance-learning-2026, t2i-competence-paradox-2
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
-> **혼합 방법 연구** — 단일 연구 안에서 [[quantitative-research|양적]] 연구와 [[qualitative-research|질적]] 연구를 의도적으로 결합하여 그 강점은 상호 보완하고 약점은 상쇄하도록 하는 설계와 실행입니다. [[ai-education|AI in education]]에서 혼합 방법 설계는 널리 사용되는데, AI 효과가 동시에 측정 가능한([[learning-gains|학습 향상]], [[student-engagement|참여]]) 것과 의미가 깊은 것(신뢰, [[agency]], 정체성)이기 때문입니다 — 그리고 설문지나 인터뷰 어느 것만으로는 둘 다를 포착하지 못합니다.
+> **혼합 방법 연구** — 단일 연구 안에서 [[quantitative-research|양적]] 연구와 [[qualitative-research|질적]] 연구를 의도적으로 결합하여 그 강점은 상호 보완하고 약점은 상쇄하도록 하는 설계와 실행입니다. [[ai-education|AI in education]]에서 혼합 방법 설계는 널리 사용되는데, AI 효과가 동시에 측정 가능한([[learning-gains|학습 향상]], [[student-engagement|참여]]) 것과 의미가 깊은 것(신뢰, [[agency|학습자 주체성]], 정체성)이기 때문입니다 — 그리고 설문지나 인터뷰 어느 것만으로는 둘 다를 포착하지 못합니다.
 
 ## 생각해 볼 질문들
 
@@ -48,8 +48,8 @@ connected_articles: [genai-over-reliance-learning-2026, t2i-competence-paradox-2
 
 ## 혼합 방법이 지식 베이스에 나타나는 방식
 
-- **메커니즘 설명하기.** [[same-ai-different-pathways]]는 양적 차이만으로는 불투명할 학문-기관 맥락 전반에 걸쳐 AI 매개 학습의 메커니즘을 풀기 위해 연구선들을 결합합니다.
-- **결과 데이터를 경험과 보완하기.** [[hazra-safetutors-pedagogical-safety-2026|AI 튜터 안전성]]은 양적 위해 지표를 [[pedagogy|교수법적]] 위해의 질적 서술과 짝짓습니다; [[t2i-competence-paradox-2026]]은 양적 설문 결과를 정체성 협상의 질적 서술과 짝짓습니다.
+- **메커니즘 설명하기.** [[same-ai-different-pathways|Shen (2026)]]는 양적 차이만으로는 불투명할 학문-기관 맥락 전반에 걸쳐 AI 매개 학습의 메커니즘을 풀기 위해 연구선들을 결합합니다.
+- **결과 데이터를 경험과 보완하기.** [[hazra-safetutors-pedagogical-safety-2026|AI 튜터 안전성]]은 양적 위해 지표를 [[pedagogy|교수법적]] 위해의 질적 서술과 짝짓습니다; [[t2i-competence-paradox-2026|Liu (2026)]]은 양적 설문 결과를 정체성 협상의 질적 서술과 짝짓습니다.
 - **풀링 없는 통합.** [[wang-reflective-ai-use-engagement-programming-2026|Wang과 Zhao (2026)]]는 설문지(N = 131), 66개의 Critical Engagement 텍스트에 대한 인간 코딩, 그리고 서로 다른 표본에서 나와 결코 병합되지 않는 프로그래밍 로그(N = 1,423)를 조율하며, AI 없는 추적 분기에 확인적이 아닌 경계 검증 역할을 부여합니다 — 각 연구선에 나란히 보고되는 것이 아니라 구별된 추론적 임무가 주어집니다.
 - **설계와 평가.** [[genai-feedback-design-multisite-experiment|GenAI 피드백 설계에 관한 다기관 실험]]은 실험적 결과 측정을 학습자로부터의 질적 피드백과 결합하여, 양적 효과 추정을 설계 안내와 통합합니다.
 - **대규모 시험 내부의 과정 증거.** [[mata-sustaining-ai-enabled-student-support-2026|Mata et al. (2026)]]는 8개 학기에 걸친 8,708명 학생의 4년 무작위 평가에 대한 시스템 관찰과 행정진과의 논의를 짝지어, 0.05 표준편차의 효과를 탐지할 수 있도록 설계되어, 동일한 연구가 [[conversational-ai|챗봇]] 프로그램을 지속시킨 조직적 조건을 설명하면서 GPA와 지속성에 대해 단단히 경계 지어진 귀무 결과를 보고합니다.
@@ -65,7 +65,7 @@ connected_articles: [genai-over-reliance-learning-2026, t2i-competence-paradox-2
 
 ## 더 넓은 방법론 지형과의 관계
 
-혼합 방법은 [[quantitative-research|양적]] 전통과 [[qualitative-research|질적]] 전통 사이에 위치하며, 각각의 강점을 끌어오면서 의도적 통합의 설계 규율을 더합니다. 이것은 AI-in-education 현상이 효과적이면서 의미가 깊다는 인식에 대한 방법론적 응답입니다 — 그리고 분야가 폭과 깊이가 결합될 때 가장 빠르게 발전합니다([[research-methods-aied]] 참조). 이것은 [[educational-measurement]](양적 도구), [[theory-development-aied]](질적 이론 구축), 그리고 [[ai-ed-evaluation]](결과와 경험 증거의 통합)에 연결됩니다.
+혼합 방법은 [[quantitative-research|양적]] 전통과 [[qualitative-research|질적]] 전통 사이에 위치하며, 각각의 강점을 끌어오면서 의도적 통합의 설계 규율을 더합니다. 이것은 AI-in-education 현상이 효과적이면서 의미가 깊다는 인식에 대한 방법론적 응답입니다 — 그리고 분야가 폭과 깊이가 결합될 때 가장 빠르게 발전합니다([[research-methods-aied|AIED 연구 방법]] 참조). 이것은 [[educational-measurement|교육 측정]](양적 도구), [[theory-development-aied|교육에서의 인공지능의 이론 개발]](질적 이론 구축), 그리고 [[ai-ed-evaluation|교육 분야 AI 개입 평가]](결과와 경험 증거의 통합)에 연결됩니다.
 
 ## 흔한 오해
 

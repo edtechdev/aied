@@ -38,7 +38,7 @@ Het korte antwoord voor die vergadering: AI kan het zoeken, een eerste screening
 
 **2.** Zet de automatisering op screening. Houd data-extractie, reconciliatie en synthese bij mensen.
 
-**3.** Leg het codeboek en de rubriek vast voordat een geautomatiseerde ronde de data aanraakt.
+**3.** Leg het codeboek en de [[rubrics|rubriek]] vast voordat een geautomatiseerde ronde de data aanraakt.
 
 **4.** Bepaal wat verificatie betekent en wie ervoor tekent. Overeenstemming tussen een model en een codeur is een gelijkenismaat, geen kwaliteitsresultaat.
 
@@ -66,7 +66,6 @@ Delegatie kan fijnmaziger zijn dan alles-of-niets. [[agreement-not-quality-llm-c
 
 Topicmodellering kan die structuur uitbreiden zonder de interpretatie over te nemen. [[ober-prompt-engineering-interview-transcripts-2026|Ober, Courey en Flor (2026)]] combineerden gegronde codering, SentenceBERT-embeddings geclusterd met Affinity Propagation en GPT-4-labeling op zes focusgroepen met 13 docenten. Menselijke beoordeling verwijderde 18 communicatieclusters en 16 clusters voor digitale geletterdheid die als gespreksvulling golden, waardoor 14 en 16 betekenisvolle clusters overbleven; ChatGPT-4o en Copilot stemden overeen op 33,3% en 43,8% van de labels, met cosinusgelijkenis 0,835–0,880, en menselijke beoordeling vond geen duidelijke hallucinaties. De studie is een uitgewerkte pijplijn, geen vergelijking: ze heeft geen arm met alleen mensen of alleen AI, en 13 docenten kunnen geen generaliseerbaarheid vaststellen. Gebruik haar om de taakverdeling te zien, niet als bewijs dat de hybride aanpak alternatieven verslaat.
 
-
 ## Bepaal wat verificatie betekent en wie ervoor tekent
 
 Hoge overeenstemming tussen een model en een menselijke codeur wordt gerapporteerd alsof ze correctheid vaststelde. Dat doet ze niet. [[agreement-not-quality-llm-coding-verification|Liu et al. (2026)]] lieten een onafhankelijke deskundige 855 paarsgewijze codesets blind voor de bron beoordelen. Overeenstemming tussen mens en [[llm|LLM]] (gemiddelde Jaccard 0,30) lag ruim onder overeenstemming tussen mensen (0,52), toch gaf de blinde verificateur de voorkeur aan menselijke en machinale codering in percentages die hij niet kon onderscheiden (51,5% tegen 48,5%, p = 0,537). In sommige gevallen codeerde menselijke consensus een gedeelde bias die de verificateur verwierp ten gunste van het model.
@@ -75,7 +74,7 @@ De verificatiestap heeft dus een gouden standaard nodig die noch de output van h
 
 ## Zoek snel, en controleer daarna elke bron zelf
 
-Generatief zoeken vat samen, beveelt aan, synthetiseert en converseeert, wat de oudere ordening loswrikt waarin het systeem lokaliseert en de lezer interpreteert ([[genai-academic-search-workshop]]). Behandel het als een ontdekkingsinstrument. Het workshopverslag bevat twee waarschuwingen: de capaciteit is ongelijk, waarbij sterk geciteerde wetenschappers ongeveer twee keer zo betrouwbaar werden gereconstrueerd als minder geciteerde collega's, en een [[librarians|bibliothecaris]] beschreef een vertrouwenskloof waarin studenten generatief zoeken te veel vertrouwden terwijl docenten het wantrouwden.
+Generatief zoeken vat samen, beveelt aan, synthetiseert en converseeert, wat de oudere ordening loswrikt waarin het systeem lokaliseert en de lezer interpreteert ([[genai-academic-search-workshop|Liu, 2026]]). Behandel het als een ontdekkingsinstrument. Het workshopverslag bevat twee waarschuwingen: de capaciteit is ongelijk, waarbij sterk geciteerde wetenschappers ongeveer twee keer zo betrouwbaar werden gereconstrueerd als minder geciteerde collega's, en een [[librarians|bibliothecaris]] beschreef een vertrouwenskloof waarin studenten generatief zoeken te veel vertrouwden terwijl docenten het wantrouwden.
 
 Referentieverificatie is waar dit ononderhandelbaar wordt, en de fouten clusteren in het auteursveld, precies het veld dat eer draagt. [[citation-errors-hallucinations-computing-education-2026|Denny et al. (2026)]] auditeerden 723.930 publicaties en 15.872.533 referenties en verifieerden 30 verzonnen referenties in 14 papers over informaticaonderwijs, alle uit 2025 en 2026. Zeventien van de 30 waren hybrides: een echte titel gekoppeld aan verzonnen of onjuiste auteurs. Het geverifieerde aantal bij één technisch symposium steeg van 3 in 2025 naar 17 in 2026, in 2,3% van de proceedingspapers van dat jaar. Hun totaal is bewust een ondergrens, en geautomatiseerde checkers erven de gebreken van de metadata die ze als grondwaarheid behandelen. Controleer eerst de auteurs.
 
@@ -83,7 +82,7 @@ Referentieverificatie is waar dit ononderhandelbaar wordt, en de fouten clustere
 
 Geautomatiseerde meetfuncties kunnen precies en voorspellend lijken terwijl ze ondoorzichtig blijven. [[ai-methodologies-science-education-research-2026|Martin et al.]] kaderen dit met Chang's nomische meetprobleem: het meten van een grootheid vereist een wet die haar aan iets waarneembaars relateert, en die wet kan niet worden getoetst zonder de grootheid al te kennen. AI-afgeleide meetfuncties komen voort uit trainingsdata en optimalisatie in plaats van uit de onderzoeker, dus werk aan [[explainable-ai|uitlegbaarheid]] is van belang om te laten zien of een model semantisch begrip volgt of alleen trefwoorden.
 
-Het falen is concreet. In [[zhang-platform-scores-miss-ai-teaching-agents-2026|een evaluatie van acht AI-onderwijsagenten]] eindigde de agent die volgens de eigen score van het platform derde was, als laatste op een door deskundigen gevalideerde rubriek. Onenigheid tussen mens en machine is systematisch in plaats van willekeurig, en de operationalisering van de rubriek weegt vaak zwaarder dan het vakmanschap van de prompt ([[machines-misread-pedagogical-quality|Tseng et al., 2026]]). Voordat een geautomatiseerde score uw instrument wordt, valideert u die tegen een maat die gekoppeld is aan de bekwaamheid die u wilt bestuderen. Voor de maten zelf, zie [[evaluating-ai-interventions-methods]].
+Het falen is concreet. In [[zhang-platform-scores-miss-ai-teaching-agents-2026|een evaluatie van acht AI-onderwijsagenten]] eindigde de agent die volgens de eigen score van het platform derde was, als laatste op een door deskundigen gevalideerde rubriek. Onenigheid tussen mens en machine is systematisch in plaats van willekeurig, en de operationalisering van de rubriek weegt vaak zwaarder dan het vakmanschap van de prompt ([[machines-misread-pedagogical-quality|Tseng et al., 2026]]). Voordat een geautomatiseerde score uw instrument wordt, valideert u die tegen een maat die gekoppeld is aan de bekwaamheid die u wilt bestuderen. Voor de maten zelf, zie [[evaluating-ai-interventions-methods|welke meetinstrumenten en onderzoeksmethoden kan een docent gebruiken om AI-gerelateerde interventies te evalueren?]].
 
 ## Schrijf de methodesectie zodat een buitenstaander haar kan auditen
 
@@ -107,7 +106,7 @@ Bepaal uw criteria vooraf en houd ze zichtbaar. Een kleine lokale studie kan zic
 
 Rapporteer de rol van de AI, de verificatie die u deed en de beperkingen van een ontwerp met één cursus en één onderzoeker. Een workflowverslag is geen werkzaamheidsresultaat.
 
-Behandel het simuleren van een cohort als een gevorderde optie in plaats van een standaard. Gesimuleerde lerenden dekken doorgaans het gemakkelijkste kwadrant van echt studentgedrag en worden na gebruik zelden gevalideerd ([[simulating-students]]). Lees [[making-simulated-students-behave-like-learners]] voordat u het oordeel van een [[simulation|simulator]] vertrouwt.
+Behandel het simuleren van een cohort als een gevorderde optie in plaats van een standaard. Gesimuleerde lerenden dekken doorgaans het gemakkelijkste kwadrant van echt studentgedrag en worden na gebruik zelden gevalideerd ([[simulating-students]]). Lees [[making-simulated-students-behave-like-learners|hoe laten we een gesimuleerde student zich gedragen als een echte lerende?]] voordat u het oordeel van een [[simulation|simulator]] vertrouwt.
 
 ## Wat onderzoekers hier verkeerd doen
 
@@ -129,7 +128,7 @@ AI neemt werk uit het project. De casestudy van 115 dagen vond dat de gedelegeer
 
 **„We kunnen een model van een leverancier niet auditen, dus er valt niets te rapporteren.”** PRISMA-LLM vraagt om openbaarmaking van de implementatie als een niveau dat losstaat van de evaluatiediepte. Systeem, versie, prompts, wat mensen controleerden en waar het faalde, zijn allemaal rapporteerbaar voor een gesloten model.
 
-**„De ethische commissie keurt dit nooit goed.”** Modeltoegang was eigendom van een leverancier in 84,1% van de onderzochte papers, wat betekent dat studenttekst doorgaans uw instelling verlaat. Verzamel alleen wat het onderwijsdoel nodig heeft, controleer of lerendendata de modellen van de leverancier trainen, en geef lokaal gegenereerde of synthetische data de voorkeur waar de gevoeligheid hoog is. [[equity-ethics-pedagogical-safety-research]] behandelt de verplichtingen volledig.
+**„De ethische commissie keurt dit nooit goed.”** Modeltoegang was eigendom van een leverancier in 84,1% van de onderzochte papers, wat betekent dat studenttekst doorgaans uw instelling verlaat. Verzamel alleen wat het onderwijsdoel nodig heeft, controleer of lerendendata de modellen van de leverancier trainen, en geef lokaal gegenereerde of synthetische data de voorkeur waar de gevoeligheid hoog is. [[equity-ethics-pedagogical-safety-research|Hoe moet onderzoek naar AI in het onderwijs rechtvaardigheid, toegankelijkheid, privacy, ethiek en pedagogische veiligheid meenemen?]] behandelt de verplichtingen volledig.
 
 **„Dit zal langzamer gaan dan het met de hand doen.”** Voor een klein project is dat vaak zo. Het pleidooi ervoor berust op omvang bij schaal, en het pleidooi tegen overdrijving berust op hetzelfde verslag van 115 dagen.
 
@@ -147,4 +146,4 @@ AI neemt werk uit het project. De casestudy van 115 dagen vond dat de gedelegeer
 
 ## Waar u verder kunt gaan
 
-De begeleidende vragen zijn [[evaluating-ai-interventions-methods]] over hoe u een interventie meet, [[reporting-interpreting-aied-research]] over het rapporteren van het systeem en uw eigen AI-gebruik, en [[research-gaps-aied]] over waar de literatuur dun is. [[equity-ethics-pedagogical-safety-research]] behandelt studentdata, en [[ai-assisted-educational-research]] is de volledige conceptpagina achter deze.
+De begeleidende vragen zijn [[evaluating-ai-interventions-methods|welke meetinstrumenten en onderzoeksmethoden kan een docent gebruiken om AI-gerelateerde interventies te evalueren?]] over hoe u een interventie meet, [[reporting-interpreting-aied-research|wat zijn de beste praktijken voor het rapporteren en interpreteren van onderzoek naar AI in het onderwijs?]] over het rapporteren van het systeem en uw eigen AI-gebruik, en [[research-gaps-aied|wat zijn opvallende hiaten in de onderzoeksliteratuur over AI in het onderwijs?]] over waar de literatuur dun is. [[equity-ethics-pedagogical-safety-research|Hoe moet onderzoek naar AI in het onderwijs rechtvaardigheid, toegankelijkheid, privacy, ethiek en pedagogische veiligheid meenemen?]] behandelt studentdata, en [[ai-assisted-educational-research]] is de volledige conceptpagina achter deze.

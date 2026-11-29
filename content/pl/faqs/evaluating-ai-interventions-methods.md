@@ -54,7 +54,7 @@ Wzorzec porażki łatwo odtworzyć. [[generative-ai|Narzędzie ogólnego przezna
 
 Synteza [[ai-ed-evaluation|Ocena w edukacji z SI]] zaleca samodzielny przyrost uczenia się, odroczone zatrzymanie wiedzy, transfer na nowe zadanie, jakość rozumowania, [[misconceptions|błędne wyobrażenia]], wykorzystanie sprzężenia zwrotnego i wyniki podgrup. Zaangażowanie, satysfakcja, dzienniki użycia SI, [[self-efficacy|samoocena skuteczności]] i [[technology-acceptance-model|postrzegana użyteczność]] są rozsądnymi miarami wtórnymi i słabymi substytutami uczenia się. Obciążenie pracą i oszczędność czasu liczą się jako wyniki wdrożeniowe, czyli inne pytanie.
 
-Minimum w skali grupy to pomiar wyjściowy, interwencja, bezpośredni pomiar końcowy i późniejszy pomiar bez wsparcia. Gdzie można, dodać warunek porównawczy: dotychczasową praktykę, brak SI, nieograniczoną SI wobec SI z rusztowaniem albo dwa alternatywne projekty. Oceniać wykonanie wspierane i bez wsparcia na osobnych instrumentach, bo jedna rubryka je zmiesza.
+Minimum w skali grupy to pomiar wyjściowy, interwencja, bezpośredni pomiar końcowy i późniejszy pomiar bez wsparcia. Gdzie można, dodać warunek porównawczy: dotychczasową praktykę, brak SI, nieograniczoną SI wobec SI z rusztowaniem albo dwa alternatywne projekty. Oceniać wykonanie wspierane i bez wsparcia na osobnych instrumentach, bo jedna [[rubrics|rubryka]] je zmiesza.
 
 ## Czytać każdą liczbę jako hipotezę
 

@@ -37,19 +37,19 @@ connected_articles: [genai-student-experiences-uk-he-survey-2026, ai-uk-higher-e
 
 ## 이해관계자의 지형
 
-- **학습자(학생).** 가장 일차적인 집단으로, [[k-12]], [[higher-ed]], [[adult-learning]]에 속한 학생들입니다. 지식베이스는 학습자를 [[student-experience]], [[student-engagement]], [[misconceptions]], [[student-modeling]], [[well-being]], [[agency]]를 통해 다룹니다. 학습자의 AI [[ai-literacy]], 자기조절([[self-regulated-learning]]), 그리고 [[cognitive-offloading|과도한 의존]]의 위험이 핵심적인 관심사입니다.
-- **교수자와 교수진.** AI를 교수에 접목하는 교육자들입니다. [[teacher-role]], [[teacher-ai-competency]], [[teacher-education]], [[educational-development]], [[tpack]]에서 다룹니다. 교수자들은 자신의 교수에 AI를 사용하는 것과 학생들이 AI를 책임 있게 사용하도록 가르치는 것이라는 이중의 과제에 직면합니다([[pedagogy|교수법과 교수 전략]] 참고).
-- **수업 설계자와 학습 기술 전문가.** AI를 중심으로 강좌, 교육과정, 학습 경험을 설계하는 전문가들입니다. [[learning-design]](학문 분야)과 [[curriculum-design]]과 관련되지만, 수업 설계자라는 *사람/역할* 자체를 다루는 전담 페이지는 아직 없어 여기에 함께 묶어 다룹니다.
-- **관리자와 기관 리더.** 정책을 수립하고 자원을 배분하며 도입을 관리하는 교수부총장, 학장, CIO, 그리고 리더들입니다. [[administrator]]에서 다루며, [[educational-policy-ai]], [[governance]], [[regulation]]과 연결됩니다.
-- **정책 입안자와 규제 기관.** 법적·규제적 틀을 설정하는 정부와 기관의 기구입니다. [[educational-policy-ai]], [[regulation]], [[governance]]과 관련됩니다.
+- **학습자(학생).** 가장 일차적인 집단으로, [[k-12]], [[higher-ed|고등 교육]], [[adult-learning|성인 학습]]에 속한 학생들입니다. 지식베이스는 학습자를 [[student-experience|학생 경험]], [[student-engagement|학생 참여]], [[misconceptions|aI에 대한 오개념]], [[student-modeling|학습자 모델링과 적응형 수업]], [[well-being|웰빙]], [[agency|학습자 주체성]]를 통해 다룹니다. 학습자의 AI [[ai-literacy|AI 리터러시]], 자기조절([[self-regulated-learning|자기조절 학습]]), 그리고 [[cognitive-offloading|과도한 의존]]의 위험이 핵심적인 관심사입니다.
+- **교수자와 교수진.** AI를 교수에 접목하는 교육자들입니다. [[teacher-role|교수]], [[teacher-ai-competency|교수자의 AI 역량]], [[teacher-education|교사 교육]], [[educational-development|교육 개발]], [[tpack|기술적 교수 내용 지식]]에서 다룹니다. 교수자들은 자신의 교수에 AI를 사용하는 것과 학생들이 AI를 책임 있게 사용하도록 가르치는 것이라는 이중의 과제에 직면합니다([[pedagogy|교수법과 교수 전략]] 참고).
+- **수업 설계자와 학습 기술 전문가.** AI를 중심으로 강좌, 교육과정, 학습 경험을 설계하는 전문가들입니다. [[learning-design|학습 설계]](학문 분야)과 [[curriculum-design|교육과정 설계]]과 관련되지만, 수업 설계자라는 *사람/역할* 자체를 다루는 전담 페이지는 아직 없어 여기에 함께 묶어 다룹니다.
+- **관리자와 기관 리더.** 정책을 수립하고 자원을 배분하며 도입을 관리하는 교수부총장, 학장, CIO, 그리고 리더들입니다. [[administrator|관리자]]에서 다루며, [[educational-policy-ai|교육 AI 정책]], [[governance|AI 거버넌스]], [[regulation|교육에서의 AI 규제]]과 연결됩니다.
+- **정책 입안자와 규제 기관.** 법적·규제적 틀을 설정하는 정부와 기관의 기구입니다. [[educational-policy-ai|교육 AI 정책]], [[regulation|교육에서의 AI 규제]], [[governance|AI 거버넌스]]과 관련됩니다.
 - **[[parents-and-families|학부모와 가족]].** [[research-methods-aied|연구]](예: [[student-ai-interaction|학생의 AI 사용]] 모니터링, AI에 대한 태도)에 등장하며, 이제 전담 페이지에서도 다루어집니다. 이해관계자의 하나로 여기에 함께 묶어 다룹니다.
 
 ## 연구에서 이해관계자가 드러나는 방식
 
-- **역할별 역량 프레임워크.** [[teacher-ai-competency]]와 [[tpack]]는 교수자가 AI를 효과적으로 사용하기 위해 무엇을 갖추어야 하는지를 규정하며, [[ai-literacy]]는 모든 집단(특히 학생)이 무엇을 갖추어야 하는지를 규정합니다.
-- **역할에 따른 차별적 영향.** 연구는 AI가 서로 다른 집단에 어떻게 다르게 영향을 미치는지를 살핍니다. [[student-experience]]는 학습자 성과를, [[teacher-role]]는 교수법적 통합을, [[administrator]]는 기관 전략을, [[educational-development]]는 전문적 학습을 다룹니다.
-- **다중 이해관계자 거버넌스.** [[governance]]와 [[educational-policy-ai]] 연구는 국가, 기관, 교실 차원의 이해관계자를 정렬하는 것을 강조합니다. 정책 입안자가 기대를 설정하고, 관리자가 실행하며, 교수자가 조정하고, 학생이 결과를 경험합니다.
-- **집단 간 형평성.** [[equity-in-ai-education]]은 AI의 이득과 피해가 학습자와 기관에 걸쳐 어떻게 분배되는지를 살피며, 이해관계자를 [[bias-mitigation|공정성]]과 접근성에 연결합니다.
+- **역할별 역량 프레임워크.** [[teacher-ai-competency|교수자의 AI 역량]]와 [[tpack|기술적 교수 내용 지식]]는 교수자가 AI를 효과적으로 사용하기 위해 무엇을 갖추어야 하는지를 규정하며, [[ai-literacy|AI 리터러시]]는 모든 집단(특히 학생)이 무엇을 갖추어야 하는지를 규정합니다.
+- **역할에 따른 차별적 영향.** 연구는 AI가 서로 다른 집단에 어떻게 다르게 영향을 미치는지를 살핍니다. [[student-experience|학생 경험]]는 학습자 성과를, [[teacher-role|교수]]는 교수법적 통합을, [[administrator|관리자]]는 기관 전략을, [[educational-development|교육 개발]]는 전문적 학습을 다룹니다.
+- **다중 이해관계자 거버넌스.** [[governance|AI 거버넌스]]와 [[educational-policy-ai|교육 AI 정책]] 연구는 국가, 기관, 교실 차원의 이해관계자를 정렬하는 것을 강조합니다. 정책 입안자가 기대를 설정하고, 관리자가 실행하며, 교수자가 조정하고, 학생이 결과를 경험합니다.
+- **집단 간 형평성.** [[equity-in-ai-education|형평성]]은 AI의 이득과 피해가 학습자와 기관에 걸쳐 어떻게 분배되는지를 살피며, 이해관계자를 [[bias-mitigation|공정성]]과 접근성에 연결합니다.
 
 - **역할 차이는 주장하기는 쉬워도 관찰하기는 어렵다.** 고등교육 종사자 152명이 제출한 기여 167건에 대한 SWOT 분석에서 교수자, 연구자, 관리자가 강점과 위협 요인에 대해 수렴하는 견해를 보였으나, 완전한 익명 수집으로 역할을 식별할 수 없어 이들을 대조하려는 연구 계획을 검증할 수 없었습니다([[beyond-hype-stakeholder-perceptions-genai-2026|Humble & Mozelius, 2026]]).
 
@@ -57,16 +57,16 @@ connected_articles: [genai-student-experiences-uk-he-survey-2026, ai-uk-higher-e
 
 이러한 이해관계자에게 공통으로 얽혀 있는 실은 **정체성**, 즉 AI와 그 분야에 대해 자신이 누구이며 되어 가고 있는지에 대한 감각입니다. 지식베이스는 정체성을 어느 한 집단에 속하는 것이 아니라 집단들에 분산된 것으로 다룹니다.
 
-- **학습자 정체성** — 학생의 진화하는 학문적·직업적·창조적·학문적 정체성([[learner-identity]]). 이는 [[agency]]와 구분되지만 인과적으로 연결되어 있습니다. agency는 행동할 수 있는 [[situated-learning|상황적]] 역량인 반면, 정체성은 주체적 행위로부터 축적되는 지속적인 자아 감각이며, AI 아래에서 저자성 상실과 역능에 대한 의심에 의해 위협받습니다.
-- **교수자 정체성** — 교육자의 전문적 자기 이해([[teacher-role]])로, AI에 의해 기술의 문제가 아니라 목적과 역할의 문제로 다시 형성됩니다([[laidlaw-genai-identity-crisis-faculty-2026|GenAI를 정체성의 위기로 보기]] 참고).
+- **학습자 정체성** — 학생의 진화하는 학문적·직업적·창조적·학문적 정체성([[learner-identity|학습자 정체성]]). 이는 [[agency|학습자 주체성]]와 구분되지만 인과적으로 연결되어 있습니다. agency는 행동할 수 있는 [[situated-learning|상황적]] 역량인 반면, 정체성은 주체적 행위로부터 축적되는 지속적인 자아 감각이며, AI 아래에서 저자성 상실과 역능에 대한 의심에 의해 위협받습니다.
+- **교수자 정체성** — 교육자의 전문적 자기 이해([[teacher-role|교수]])로, AI에 의해 기술의 문제가 아니라 목적과 역할의 문제로 다시 형성됩니다([[laidlaw-genai-identity-crisis-faculty-2026|GenAI를 정체성의 위기로 보기]] 참고).
 - **설계자와 리더** — 전문적 정체성은 수업 설계자, [[administrator|관리자]], 정책 입안자가 AI에 맞서는 방향을 짓기도 하지만, 지식베이스의 명시적인 정체성 내용은 학습자와 교수자에 집중되어 있습니다.
 
-정체성은 이해관계자 지형의 인간적 닻입니다. 즉 각 집단에 대해 AI가 지탱해야 할(무너뜨려서는 안 될) 것이며, 서로 별개인 듯한 역할 페이지들을 연결하는 구성 개념입니다. 특히 [[learner-identity]], [[agency]], [[teacher-role]]가 그렇습니다. agency가 *통제*의 문제이고 정체성이 *자아*의 문제인 만큼, AI 설계는 둘 다를 보존해야 합니다. 곧 자신의 학습에 대한 통제와, 그 분야에서 자신이 누구인지에 대한 저자로서의 확고한 감각을 말입니다.
+정체성은 이해관계자 지형의 인간적 닻입니다. 즉 각 집단에 대해 AI가 지탱해야 할(무너뜨려서는 안 될) 것이며, 서로 별개인 듯한 역할 페이지들을 연결하는 구성 개념입니다. 특히 [[learner-identity|학습자 정체성]], [[agency|학습자 주체성]], [[teacher-role|교수]]가 그렇습니다. agency가 *통제*의 문제이고 정체성이 *자아*의 문제인 만큼, AI 설계는 둘 다를 보존해야 합니다. 곧 자신의 학습에 대한 통제와, 그 분야에서 자신이 누구인지에 대한 저자로서의 확고한 감각을 말입니다.
 
 ## 교육에서의 인공지능을 위한 함의
 
 - **전체 이해관계자 집합을 염두에 두고 설계하기:** 효과적인 [[ai-education|교육에서의 인공지능]]은 학습자를 섬기고, 교수자를 지원하며, 관리자에게 정보를 제공하고, 정책과 조화를 이루어야 합니다. 한 집단만 최적화해서는 안 됩니다.
-- **역할별 역량을 쌓기:** 교수자, 학생, 설계자, 리더는 각자에 맞춘 AI 리터러시와 지원이 필요합니다([[ai-literacy]], [[teacher-ai-competency]], [[educational-development]] 참고).
+- **역할별 역량을 쌓기:** 교수자, 학생, 설계자, 리더는 각자에 맞춘 AI 리터러시와 지원이 필요합니다([[ai-literacy|AI 리터러시]], [[teacher-ai-competency|교수자의 AI 역량]], [[educational-development|교육 개발]] 참고).
 - **수준 간 정렬하기:** 지식베이스의 거버넌스 연구에 따르면, 기관 리더십, 교수자의 실행, 학습자의 경험이 조화를 이룰 때 AI가 성공하며, 파편화될 때는 그렇지 않습니다.
 - **학부모와 더 넓은 공동체를 고려하기:** 가족은 AI 도입의 이해관계자이며, 그 역할과 우려는 명시적인 관심을 받을 자격이 있습니다.
 

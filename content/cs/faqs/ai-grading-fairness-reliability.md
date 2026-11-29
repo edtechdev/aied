@@ -24,7 +24,7 @@ ai_assist:
 
 *Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím.*
 
-Máte rubriku, které věříte, víc odevzdaných prací, než máte hodin, a nástroj, který vrátí skóre a několik sebevědomých odstavců za dobu, kterou potřebujete na přečtení jedné eseje. Vyzkoušíte ho na práci, kterou jste už oznámkovali. Polovina skóre vypadá správně. Jedno je podivně velkorysé, jedno podivně přísné a zatím nepoznáte, jestli je to nástrojem, nebo esejí.
+Máte [[rubrics|rubriku]], které věříte, víc odevzdaných prací, než máte hodin, a nástroj, který vrátí skóre a několik sebevědomých odstavců za dobu, kterou potřebujete na přečtení jedné eseje. Vyzkoušíte ho na práci, kterou jste už oznámkovali. Polovina skóre vypadá správně. Jedno je podivně velkorysé, jedno podivně přísné a zatím nepoznáte, jestli je to nástrojem, nebo esejí.
 
 Krátká odpověď pro kolegu: hodnocení od AI si své místo zaslouží jako supervizovaný asistent nebo druhý čtenář, a to u úloh, u nichž jste ho ověřili na práci, kterou jste už oznámkovali. Shoda se mezi typy hodnocení nepřenáší. Ve zkoušce z farmacie pro šestnáct studentů našli [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat a kol. (2026)]] téměř dokonalou shodu u objektivních typů položek a nespolehlivou shodu u otevřených odpovědí. Napříč třemi anglickými univerzitami našel [[opraise-automated-marking-ai-assessment-2026|projekt OpRaise]] shodu hodnotitelů z AI a lidí na stupni známky mezi 35 % a 65 % podle instituce, přičemž známky byly staženy ke středu. Plynulé zdůvodnění není důkazem, že byla použita vaše kritéria. Zda je výsledek [[assessment-validity|platný pro vaše rozhodnutí]], je místní otázka, kterou si musíte zodpovědět sami, a za cokoli, co se stane zapsanou známkou, zůstává [[human-in-the-loop-ai|odpovědný člověk]].
 
@@ -110,6 +110,6 @@ Dva směry selhání potřebují oddělenou pozornost. Nadměrné srážky jsou 
 
 ## Kam dál
 
-[[assessment-validity|Validita hodnocení]] je pojem, který tato rozhodnutí určuje: zda důkazy podporují inferenci, kterou chcete učinit. [[automated-assessment]] pokrývá technologii a její měřený výkon napříč formáty a [[ai-feedback-at-scale]] se zabývá sousedním problémem generovaných komentářů a tím, zda studenti podle nich jednají.
+[[assessment-validity|Validita hodnocení]] je pojem, který tato rozhodnutí určuje: zda důkazy podporují inferenci, kterou chcete učinit. [[automated-assessment]] pokrývá technologii a její měřený výkon napříč formáty a [[ai-feedback-at-scale|jak mi může AI pomoci dávat lepší zpětnou vazbu]] se zabývá sousedním problémem generovaných komentářů a tím, zda studenti podle nich jednají.
 
 Pro to, co má známka představovat, když studenti používají AI, včetně záměny konstruktu a autentizovaných dokladů o procesu, viz [[redesign-assessment-ai-era|přepracování hodnocení v éře AI]]. Pro to, zda detekce může nahradit obhajitelný design úlohy, viz [[should-we-use-ai-detectors|zda používat detektory AI]]. Pro otázku vyhodnocení, která je pod tím vším, viz [[checking-whether-educational-ai-works|ověřování, zda vzdělávací AI funguje]].

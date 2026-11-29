@@ -44,8 +44,8 @@ El modelado del estudiantado es la representación computacional de quien aprend
 Estos conceptos responden a «¿qué sabe, qué siente y qué necesita esta persona que aprende?»: el lado de la representación dentro de la familia.
 
 - **modelado del estudiantado** — la práctica amplia de representar en forma computacional las características de quien aprende (conocimiento, habilidades, estados [[affective-computing|afectivos]], [[student-engagement|implicación]], preferencias). Es el término paraguas dentro de esta capa y abarca todas las formas de representar a quien aprende.
-- **[[knowledge-tracing]]** — la práctica específica de modelar el conocimiento cognitivo *a lo largo del tiempo* rastreando el rendimiento en ejercicios y prediciendo el dominio futuro. Formaliza la dinámica temporal del aprendizaje: cuándo se adquiere y se deteriora el conocimiento y cómo se relacionan los conceptos.
-- **[[cognitive-diagnosis]]** — la [[assessment|evaluación]] de grano fino de qué habilidades o componentes de conocimiento concretos ha dominado quien aprende, que produce un perfil de dominio que apoya la remediación focalizada.
+- **[[knowledge-tracing|seguimiento del conocimiento]]** — la práctica específica de modelar el conocimiento cognitivo *a lo largo del tiempo* rastreando el rendimiento en ejercicios y prediciendo el dominio futuro. Formaliza la dinámica temporal del aprendizaje: cuándo se adquiere y se deteriora el conocimiento y cómo se relacionan los conceptos.
+- **[[cognitive-diagnosis|diagnóstico cognitivo]]** — la [[assessment|evaluación]] de grano fino de qué habilidades o componentes de conocimiento concretos ha dominado quien aprende, que produce un perfil de dominio que apoya la remediación focalizada.
 - **[[simulating-students|simulación del estudiantado]]** — generar estudiantes *sintéticos* a demanda, en lugar de representar a uno real, para que la [[pedagogy|pedagogía]] y los sistemas de IA puedan probarse o entrenarse fuera de línea.
 - **Un formalismo causal para los modelos del estudiantado.** [[causal-modeling-competency-assessment-2026|Mangili et al. (2026)]] sustituyen las redes bayesianas de puerta ruidosa por modelos causales estructurales elicitados de expertos, haciendo de las pistas variables endógenas explícitas para que el modelo pueda preguntar qué habría respondido un estudiante sin la ayuda que usó: algo menos predictivo, pero capaz de contrafactuales que los modelos asociativos no pueden expresar.
 
@@ -65,9 +65,9 @@ La dificultad percibida es otra dimensión del modelado del estudiantado, y pued
 
 Estos conceptos responden a «¿qué debería enseñarse después?»: el lado de la aplicación que consume los modelos del estudiantado.
 
-- **[[intelligent-tutoring]]** — sistemas que usan modelos del estudiantado y estimaciones de dominio para seleccionar problemas y ofrecer orientación paso a paso, la aplicación clásica del modelado del estudiantado.
-- **[[adaptive-learning]]** — sistemas que ajustan el contenido, el ritmo o la dificultad en respuesta al modelo del estudiantado.
-- **[[personalized-learning]]** — la adaptación más amplia de la instrucción, el contenido y las trayectorias a las características y preferencias de cada persona que aprende.
+- **[[intelligent-tutoring|tutoría inteligente]]** — sistemas que usan modelos del estudiantado y estimaciones de dominio para seleccionar problemas y ofrecer orientación paso a paso, la aplicación clásica del modelado del estudiantado.
+- **[[adaptive-learning|aprendizaje adaptativo]]** — sistemas que ajustan el contenido, el ritmo o la dificultad en respuesta al modelo del estudiantado.
+- **[[personalized-learning|aprendizaje personalizado]]** — la adaptación más amplia de la instrucción, el contenido y las trayectorias a las características y preferencias de cada persona que aprende.
 
 ## Cómo se relacionan sus miembros
 
@@ -89,7 +89,7 @@ Los modelos que infieren el estado del estudiantado a partir del juego alcanzaro
 
 Puede que algunas señales pretendidas no puedan recuperarse en absoluto del diálogo: el piloto del marco Learning Context recuperó concepciones erróneas al 91,4% y [[anxiety-and-stress|ansiedad]] al 100%, pero responsabilidad solo al 68,6% y competencia lingüística al 60%, así que un modelo consciente del contexto debería capturar rasgos que tardan en aflorar en lugar de esperar a que el diálogo los exponga ([[learning-context-framework-context-aware-ai-education-2026|Liu et al. (2026)]]).
 
-Las señales fisiológicas y de mirada amplían la base del modelado: el seguimiento ocular, el EEG, la actividad electrodérmica y la frecuencia cardíaca se usan ahora para inferir implicación, atención y carga cognitiva ([[sensor-and-gaze-analytics]]). La inferencia de la señal al estado mental es el eslabón débil, ya que un cuerpo puede registrarse sin que su estado se identifique.
+Las señales fisiológicas y de mirada amplían la base del modelado: el seguimiento ocular, el EEG, la actividad electrodérmica y la frecuencia cardíaca se usan ahora para inferir implicación, atención y carga cognitiva ([[sensor-and-gaze-analytics|analítica de sensores]]). La inferencia de la señal al estado mental es el eslabón débil, ya que un cuerpo puede registrarse sin que su estado se identifique.
 
 [[edumirror-educational-social-dynamics|Lin et al. (2026)]] exponen una circularidad en cómo se validan esos estudiantes sintéticos: sus agentes EduMirror administran [[self-report-measures|cuestionarios]] psicométricos a posteriori y leen la concordancia con la representación interna de valores del agente como validez psicológica, pero como el Surveyor mide dimensiones ya codificadas en ese sistema de valores, la comprobación es una comprobación de consistencia y no una validación independiente.
 
@@ -112,7 +112,7 @@ Las puntuaciones de riesgo pueden ser exactas pero no estar respaldadas: [[at-ri
 
 Un modelo del estudiantado que solo predice el riesgo no basta para el apoyo a la decisión: acoplar un modelo de riesgo calibrado con una recurrencia de programación entera sobre acciones discretas —validada frente a restricciones de tiempo, presupuesto, inmutabilidad y disponibilidad— produjo planes de intervención compactos allí donde la optimización por sí sola aceptaba otros inejecutables ([[sc2r-counterfactual-recourse-educational-2026|Le, Abel y Laforge (2026)]]).
 
-Un estimador de caja negra también puede destilarse en un modelo pequeño que se autoexplica: un flujo de dos etapas convierte un estimador ajustado y su interpretación a posteriori en un «aprendiz» de 2B parámetros que devuelve una estimación junto a una narración, auditada por su fidelidad y no por su fluidez ([[distilling-self-explaining-lm-learning-analytics-2026]]).
+Un estimador de caja negra también puede destilarse en un modelo pequeño que se autoexplica: un flujo de dos etapas convierte un estimador ajustado y su interpretación a posteriori en un «aprendiz» de 2B parámetros que devuelve una estimación junto a una narración, auditada por su fidelidad y no por su fluidez ([[distilling-self-explaining-lm-learning-analytics-2026|Pan, 2026]]).
 
 ## Conexiones con otros conceptos
 

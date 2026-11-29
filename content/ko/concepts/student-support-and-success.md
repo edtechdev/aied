@@ -33,7 +33,7 @@ connected_articles: [cefa-ai-learner-support-review-2026, mata-sustaining-ai-ena
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
-> **학생 지원과 성공** — 학생이 머물고, 발전하고, 졸업하도록 돕는 제도적 측면의 작업: **자문, 행정 지원, 외부 연락, 의뢰, 그리고 희소한 지원의 배분**. 이것은 강좌 *안에서* 일어나는 일이 아니라 제도가 학생들에게 *하는* 일을 위한 페이지입니다. [[higher-ed|Higher Education]]은 이 부문을 포괄하는 더 넓은 우산이고, [[student-experience]]은 AI가 학생 자신의 경험에 어떻게 닿는지를 다루며, [[learning-gains]]은 학습이 일어났는지를 측정합니다. 이 지식 베이스의 독특한 발견은 AI 지원이 신뢰할 수 있게 **과업 완수** — 학생이 통제하고 제도가 관찰할 수 있는, 날짜가 있고 이분법적인 행동 — 을 움직이면서, **지속성, 학점, 졸업**은 대체로 손대지 않는다는 것입니다. 이 결과들을 구분하는 것이 이 페이지의 요점입니다.
+> **학생 지원과 성공** — 학생이 머물고, 발전하고, 졸업하도록 돕는 제도적 측면의 작업: **자문, 행정 지원, 외부 연락, 의뢰, 그리고 희소한 지원의 배분**. 이것은 강좌 *안에서* 일어나는 일이 아니라 제도가 학생들에게 *하는* 일을 위한 페이지입니다. [[higher-ed|Higher Education]]은 이 부문을 포괄하는 더 넓은 우산이고, [[student-experience|학생 경험]]은 AI가 학생 자신의 경험에 어떻게 닿는지를 다루며, [[learning-gains|학습 성과]]은 학습이 일어났는지를 측정합니다. 이 지식 베이스의 독특한 발견은 AI 지원이 신뢰할 수 있게 **과업 완수** — 학생이 통제하고 제도가 관찰할 수 있는, 날짜가 있고 이분법적인 행동 — 을 움직이면서, **지속성, 학점, 졸업**은 대체로 손대지 않는다는 것입니다. 이 결과들을 구분하는 것이 이 페이지의 요점입니다.
 
 ## 생각해 볼 질문들
 
@@ -71,7 +71,7 @@ AI 지원 채널이 무엇을 대체하는지도 같은 회계를 받아야 합�
 
 ## 예측에서 지원으로
 
-위험 예측 — 조기 경보 시스템, 중퇴 모델, 위험군 분류기 — 은 이 지식 베이스에서 **[[learning-analytics]]** 영역이며, 이 페이지는 *예측 분석*을 같은 것으로 취급합니다. 모델링 작업은 상당합니다: 지도 분류기는 학업 성과, 인구통계, 등록 기록으로부터 중도 탈락 전 학생을 식별하며([[at-risk-students-ml-prediction|Gheisari & Salarian, 2026]]), 이중 계층 프레임워크는 Codeforces 행동 로그(n = 1,816)와 10개 대학의 심리통계 설문 데이터를 결합하여 경쟁 프로그래밍에서의 이탈을 예측하며([[predicting-attrition-competitive-programming|Alam et al., 2026]]), 연합 아키텍처는 원시 학생 데이터를 공유하지 않고 여러 제도에 걸쳐 성과와 중퇴를 예측하여 OULAD에서 AUC = 0.918(중앙집중식 0.925 대비)에 도달합니다([[villegas-ch-federated-explainable-learning-analytics-2026|Villegas-Ch et al., 2026]]). 정밀 교육 비전은 이 논리를 학생 디지털 트윈과 "예방적 학생 성공"으로 확장합니다([[precision-education-student-digital-twins-2026|Han et al., 2026]]).
+위험 예측 — 조기 경보 시스템, 중퇴 모델, 위험군 분류기 — 은 이 지식 베이스에서 **[[learning-analytics|학습 분석]]** 영역이며, 이 페이지는 *예측 분석*을 같은 것으로 취급합니다. 모델링 작업은 상당합니다: 지도 분류기는 학업 성과, 인구통계, 등록 기록으로부터 중도 탈락 전 학생을 식별하며([[at-risk-students-ml-prediction|Gheisari & Salarian, 2026]]), 이중 계층 프레임워크는 Codeforces 행동 로그(n = 1,816)와 10개 대학의 심리통계 설문 데이터를 결합하여 경쟁 프로그래밍에서의 이탈을 예측하며([[predicting-attrition-competitive-programming|Alam et al., 2026]]), 연합 아키텍처는 원시 학생 데이터를 공유하지 않고 여러 제도에 걸쳐 성과와 중퇴를 예측하여 OULAD에서 AUC = 0.918(중앙집중식 0.925 대비)에 도달합니다([[villegas-ch-federated-explainable-learning-analytics-2026|Villegas-Ch et al., 2026]]). 정밀 교육 비전은 이 논리를 학생 디지털 트윈과 "예방적 학생 성공"으로 확장합니다([[precision-education-student-digital-twins-2026|Han et al., 2026]]).
 
 여기 *속하는* 것은 점수 다음 단계입니다: **지원 배분**. 두 발견이 그 한계를 설정합니다. 첫째, 순위 대 보정 분열 — 연합 위험 모델은 분포 이동 하에서도 AUC를 유지했으나 보정은 현저히 저하되었으므로, 학생을 여전히 올바르게 순위 매기는 모델이 각자의 도움 필요 가능성에 대해서는 틀릴 수 있습니다. 둘째, 가능 요인 연구: 학습 분석에서 중재로의 연결에 관한 국제 델파이와 AHP/SNAP 분석은 일곱 가능 요인을 식별하고 **제도적 전략 지향**을 가장 높게(우선순위 0.2072) 그리고 다른 것들에 가장 영향력 있게(PageRank 0.2430) 순위 매겨, 병목을 모델이 아닌 제도 계획에 위치시켰습니다([[learning-analytics-to-educational-interventions-2026|Svetec, Divjak & Kadoić, 2026]]). 14,003개의 학생 기록을 여섯 프로필로 행동 군집화하여 권고 학습 객체에 매핑하는 것은 이것이 가리키는 권고 계층입니다([[najem-behavioral-clustering-adaptive-learning-recommendation-2026|Najem et al., 2026]]).
 
@@ -97,11 +97,11 @@ AI 지원 채널이 무엇을 대체하는지도 같은 회계를 받아야 합�
 
 ## 제도적 조건
 
-이 문헌에서 지속 가능성은 기술적이 아닌 조직적 속성입니다. CSUN 프로그램이 4년간 살아남은 이유는 채널이 중앙에서 소유되고 학부 연구처(Office of Undergraduate Studies)와 등록처(Office of the Registrar)가 공동으로 감독하며, 단일 소통 전문가가 일관된 목소리로 작성했기 때문입니다. 그것의 표적화가 쇠퇴한 것은 똑같이 조직적인 이유 때문입니다: 학생 데이터가 중앙집중되지 않아, 재정 지원 알림에는 한 부처가 미제출자를 식별하고 다른 부처가 하위 집합을 전달해야 했고, 그 마찰이 AY2018-19 전체 캠페인의 36%에서 AY2022-23에는 6%로 표적 캠페인이 감소할 만큼 부담스러웠습니다. 작업이 어디에 놓이는지, 누가 데이터를 소유하는지, 부서 간 조율이 지속 가능한지가 지원 시스템이 실제로 할 수 있는 것을 결정합니다. 이것이 이 페이지가 [[change-management]], [[governance]], [[educational-policy-ai]]를 배포를 IT 결정으로 취급하기보다 패싯으로 담는 이유입니다.
+이 문헌에서 지속 가능성은 기술적이 아닌 조직적 속성입니다. CSUN 프로그램이 4년간 살아남은 이유는 채널이 중앙에서 소유되고 학부 연구처(Office of Undergraduate Studies)와 등록처(Office of the Registrar)가 공동으로 감독하며, 단일 소통 전문가가 일관된 목소리로 작성했기 때문입니다. 그것의 표적화가 쇠퇴한 것은 똑같이 조직적인 이유 때문입니다: 학생 데이터가 중앙집중되지 않아, 재정 지원 알림에는 한 부처가 미제출자를 식별하고 다른 부처가 하위 집합을 전달해야 했고, 그 마찰이 AY2018-19 전체 캠페인의 36%에서 AY2022-23에는 6%로 표적 캠페인이 감소할 만큼 부담스러웠습니다. 작업이 어디에 놓이는지, 누가 데이터를 소유하는지, 부서 간 조율이 지속 가능한지가 지원 시스템이 실제로 할 수 있는 것을 결정합니다. 이것이 이 페이지가 [[change-management|변화 관리]], [[governance|AI 거버넌스]], [[educational-policy-ai|교육 AI 정책]]를 배포를 IT 결정으로 취급하기보다 패싯으로 담는 이유입니다.
 
 ## 관련 개념들과의 연결
 
-학생 지원은 [[student-experience]]에 학생 대면 대응물로서 연결됩니다. 같은 기술을 제도가 아닌 학생의 측면에서 본 것입니다. 그리고 지원이 필요한 학생들이 실제로 지원을 얻는 메커니즘인 [[help-seeking]]에 연결됩니다. 외부 연락과 강좌 특정 조수는 모두 묻는 비용을 낮추려는 시도입니다. [[learning-analytics]]는 배분에 공급되는 예측을 소유하고, [[student-modeling]]과 [[knowledge-tracing]]은 그 아래의 모델을, [[recommender-systems-and-learning-paths]]는 권고 계층을 소유합니다. 이것은 캠퍼스 정신 건강과 예방 시스템을 통해 [[well-being]]에, 완수 뒤에 오는 결과로서 [[career-development-and-readiness]]에, 점수에 따라 행동하는 위험을 통해 [[equity-in-ai-education]]와 [[privacy]]에, 그리고 그것이 지속되는지를 결정하는 역할과 과정으로서 [[administrator]], [[stakeholders]], [[change-management]]에 연결됩니다. [[learning-gains]]은 인접한 측정 노드입니다: 이 페이지의 결과는 수업이 아닌 행정적이며, 둘은 함께 움직이지 않습니다.
+학생 지원은 [[student-experience|학생 경험]]에 학생 대면 대응물로서 연결됩니다. 같은 기술을 제도가 아닌 학생의 측면에서 본 것입니다. 그리고 지원이 필요한 학생들이 실제로 지원을 얻는 메커니즘인 [[help-seeking|도움 요청]]에 연결됩니다. 외부 연락과 강좌 특정 조수는 모두 묻는 비용을 낮추려는 시도입니다. [[learning-analytics|학습 분석]]는 배분에 공급되는 예측을 소유하고, [[student-modeling|학습자 모델링과 적응형 수업]]과 [[knowledge-tracing|지식 추적]]은 그 아래의 모델을, [[recommender-systems-and-learning-paths|추천 체계와 학습 경로]]는 권고 계층을 소유합니다. 이것은 캠퍼스 정신 건강과 예방 시스템을 통해 [[well-being|웰빙]]에, 완수 뒤에 오는 결과로서 [[career-development-and-readiness|진로 개발과 준비도]]에, 점수에 따라 행동하는 위험을 통해 [[equity-in-ai-education|형평성]]와 [[privacy|프라이버시]]에, 그리고 그것이 지속되는지를 결정하는 역할과 과정으로서 [[administrator|관리자]], [[stakeholders|AI 교육의 이해관계자]], [[change-management|변화 관리]]에 연결됩니다. [[learning-gains|학습 성과]]은 인접한 측정 노드입니다: 이 페이지의 결과는 수업이 아닌 행정적이며, 둘은 함께 움직이지 않습니다.
 
 ## 흔한 오해
 

@@ -2,6 +2,8 @@
 title: "Πώς σχεδιάζω ανάπτυξη διδακτικού προσωπικού για την ΤΝ που αλλάζει πραγματικά την πρακτική;"
 created: "2026-09-16T15:58:20-04:00"
 connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
+connected_videos: [educators-ai-evolution]
+connected_podcasts: [orchestrators-not-sages]
 weight: 65
 type: faq
 foundations: [educational-development, teacher-role, teacher-ai-competency]
@@ -11,9 +13,9 @@ audience: [faculty developers, administrators]
 discipline: [teacher education]
 level: [higher ed, k 12]
 institutions: [change-management]
-updated: "2026-11-08T04:01:00-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 translation_of: faqs/faculty-development-ai
-source_updated: "2026-11-06T13:59:54-05:00"
+source_updated: "2026-11-20T08:06:12-05:00"
 translation_note: "Αυτόματη μηχανική μετάφραση αυτής της αγγλικής σελίδας, που δεν έχει ακόμη ελεγχθεί από φυσικό ομιλητή."
 contributors: [editor]
 ai_assist:
@@ -38,7 +40,7 @@ pedagogy: [tpack]
 
 **2.** Βάλτε την επαλήθευση, τη δήλωση χρήσης και τον έλεγχο κινδύνου στο πρότυπο εργασίας, εκεί όπου χρησιμοποιούνται, ώστε ένας ανήσυχος συμμετέχων να έχει πού να βάλει την ανησυχία του.
 
-**3.** Ξοδέψτε τις ώρες στην αξιολόγηση και στα κριτήρια βαθμολόγησης, την ασθενέστερη περιοχή στην αρχική μέτρηση και εκείνη με το μεγαλύτερο μετρημένο κέρδος.
+**3.** Ξοδέψτε τις ώρες στην αξιολόγηση και στα [[rubrics|κριτήρια βαθμολόγησης]], την ασθενέστερη περιοχή στην αρχική μέτρηση και εκείνη με το μεγαλύτερο μετρημένο κέρδος.
 
 **4.** Τρέξτε ομάδες ανά [[discipline-specific-aied|επιστημονικό πεδίο]] και μετά διαφοροποιήστε στο εσωτερικό τους με βάση την εμπειρία.
 

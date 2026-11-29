@@ -48,7 +48,7 @@ connected_articles: [ai-adult-learning-guidelines-dis2026, ai-guided-learning-au
 
 ## संबंध
 
-आजीवन सीख [[adult-learning]] और [[professional-training]] (उसके प्राथमिक संदर्भ), [[personalized-learning]] और [[adaptive-learning]] (उसका सहारा देने वाली AI प्रणालियाँ), [[self-regulated-learning]] और [[metacognition]] (इसमें शामिल शिक्षार्थी प्रक्रियाएँ), तथा [[equity-in-ai-education]] (जीवनभर पहुँच) से जुड़ती है। यह [[educational-development]] से भी मिलती है, जब शिक्षक स्वयं आजीवन शिक्षार्थी होते हैं।
+आजीवन सीख [[adult-learning|वयस्क शिक्षार्थी]] और [[professional-training|कार्यस्थल पर सीख]] (उसके प्राथमिक संदर्भ), [[personalized-learning|व्यक्तिगत शिक्षा]] और [[adaptive-learning|अनुकूली अधिगम]] (उसका सहारा देने वाली AI प्रणालियाँ), [[self-regulated-learning|स्व-नियंत्रित अधिगम]] और [[metacognition|मेटाकॉग्निशन]] (इसमें शामिल शिक्षार्थी प्रक्रियाएँ), तथा [[equity-in-ai-education|समानता]] (जीवनभर पहुँच) से जुड़ती है। यह [[educational-development|शैक्षिक विकास]] से भी मिलती है, जब शिक्षक स्वयं आजीवन शिक्षार्थी होते हैं।
 
 ## अभ्यास के लिए निहितार्थ
 

@@ -47,4 +47,4 @@ Il toolkit è un prototipo di ricerca, non un'integrazione con un LMS né un ser
 
 ## Concetti collegati
 
-[[intelligent-tutoring]], [[llm]], [[agentic-ai]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]
+[[intelligent-tutoring|Tutoraggio intelligente]], [[llm|grandi modelli di linguaggio]], [[agentic-ai|IA agentica]], [[knowledge-tracing|tracciamento delle conoscenze]], [[assessment|valutazione]], [[explainable-ai|IA spiegabile]]

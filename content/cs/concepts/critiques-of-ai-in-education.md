@@ -76,7 +76,7 @@ Jiní trvají na občanském argumentu: že dominantní způsob používání ob
 
 Společným tahem je pokládat přijetí za politické a filozofické rozhodnutí, nikoli technické. Společným požadavkem je, aby si vzdělávání stanovovalo vlastní agendu. Kritiky se rozcházejí v tom, čím by se mělo současné uspořádání nahradit: enaktivní pojetí chtějí obnovit ztělesněnou participaci, pojetí kritické pedagogiky chtějí učinit moc viditelnou, infrastrukturní pojetí chtějí učinit výběr zpochybnitelným a pojetí udržitelnosti chtějí postavit trvalou hodnotu učení před efektivitu ([[komodromos-generative-ai-pedagogical-sustainability-2026|Komodromos (2026)]]).
 
-Tyto argumenty jsou také v napětí s vlastní sebereflexí oboru. Metodické problémy zdokumentované na stránce [[limitations-in-aied-research]] — nafouknuté metaanalytické velikosti efektu, nekoherentnost konstruktů, rychlost, s jakou zjištění stárnou — se týkají kvality důkazů. Tyto argumenty se týkají účelů, kterým důkazy slouží. Důkladná studie špatné otázky na ně neodpovídá.
+Tyto argumenty jsou také v napětí s vlastní sebereflexí oboru. Metodické problémy zdokumentované na stránce [[limitations-in-aied-research|omezení]] — nafouknuté metaanalytické velikosti efektu, nekoherentnost konstruktů, rychlost, s jakou zjištění stárnou — se týkají kvality důkazů. Tyto argumenty se týkají účelů, kterým důkazy slouží. Důkladná studie špatné otázky na ně neodpovídá.
 
 ## Důsledky pro praxi
 

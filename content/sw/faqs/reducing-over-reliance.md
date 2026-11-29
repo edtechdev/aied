@@ -138,7 +138,7 @@ Mapitio yao ya tafiti 65 yaligundua ufuatiliaji na tathmini katika karibu kila u
 
 Ushahidi wa mafunzo unaahidi na ni usio wa moja kwa moja. [[ai-literacy-evidence|Uingiliaji wa ujuzi wa AI]] huzalisha faida kubwa zaidi unapokaa ndani ya kazi ya kitaaluma na kuendeshwa zaidi ya mara moja, na mfululizo wa hatua tano unategemea mazoezi badala ya uthibitisho. [[suazo-cognitive-offloading-critical-autonomy-review-2026|Suazo na wenzake (2026)]] waligundua kwamba ufundishaji na ubunifu wa tathmini hupatanisha tokeo zaidi kuliko teknolojia yenyewe. Hakuna utafiti hapa unaojaribu kama wanafunzi wanabeba utambuzi huo hadi kwenye kazi isiyosaidiwa wiki kadhaa baadaye. Ichukulie kama utaratibu unaoweza kufundishwa wenye dau linalopimika: sentensi moja ya vigezo kabla ya swali, ukaguzi mmoja baada ya matokeo, na ulinganisho usiosaidiwa kuona kama pengo linapungua.
 
-Toleo linalomkabili mwanafunzi la utaratibu huo liko katika [[study-with-ai]].
+Toleo linalomkabili mwanafunzi la utaratibu huo liko katika [[study-with-ai|nitumie AI vipi kusoma]].
 
 ## Tarajia hatari kujikita
 
@@ -202,4 +202,4 @@ Hiyo inakuacha na dau la busara, lililowekwa kwa bei nafuu. Badilisha kazi moja,
 
 ## Wapi kwenda baadaye
 
-Swali jirani, kama AI inazalisha kujifunza hata kidogo, linashughulikiwa katika [[does-ai-help-students-learn]]. [[reduce-ai-cheating]] inashughulikia uaminifu wa kitaaluma na mipaka ya kugundua, na [[redesign-assessment-ai-era]] inashughulikia usanifu wa tathmini ambao hoja hii inadhania. Kwa mawazo ya msingi, ona [[cognitive-offloading]], [[metacognition]], na [[desirable-difficulties]].
+Swali jirani, kama AI inazalisha kujifunza hata kidogo, linashughulikiwa katika [[does-ai-help-students-learn|je, kutumia AI kwa kweli husaidia wanafunzi wangu kujifunza?]]. [[reduce-ai-cheating|Nitawezaje kupunguza udanganyifu wa AI katika kozi yangu?]] inashughulikia uaminifu wa kitaaluma na mipaka ya kugundua, na [[redesign-assessment-ai-era|nitabuni upya tathmini vipi ili alama bado iniambie kitu kinachoweza kutetelewa kuhusu anachojua au anaweza kufanya mwanafunzi?]] inashughulikia usanifu wa tathmini ambao hoja hii inadhania. Kwa mawazo ya msingi, ona [[cognitive-offloading|kupunguza mzigo wa kiakili]], [[metacognition|metaji]], na [[desirable-difficulties|changamoto zinazotamanika]].

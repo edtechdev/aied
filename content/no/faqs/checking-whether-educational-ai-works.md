@@ -52,13 +52,13 @@ To familier av tall dominerer denne litteraturen. Begge måler hvor nær outpute
 
 **Samsvarsskårer** (QWK, kvadratisk vektet kappa) måler hvor nær modellens karakterer ligger et menneskes. En modell kan matche sensoren på den endelige karakteren og samtidig ta feil om hvorfor, og hvorfor-et er den delen en student lærer av.
 
-En student kan nå et galt svar via en gal vei som ser riktig ut, og ingen likhetsskår merker det. Hvis resonnementet er det du bryr deg om, må målet lese det: en vurderingsmatrise brukt av et menneske, eller en sjekk skrevet for nettopp det trinnet.
+En student kan nå et galt svar via en gal vei som ser riktig ut, og ingen likhetsskår merker det. Hvis resonnementet er det du bryr deg om, må målet lese det: en [[rubrics|vurderingsmatrise]] brukt av et menneske, eller en sjekk skrevet for nettopp det trinnet.
 
-Emneassistenten i Linear Control Systems rapporterer dette på riktig måte. Dens beste konfigurasjon nådde en likhetsskår på **0,4093** mot referansesvar, med forbedringen målt pålitelig over null, og forfatterne sier rett ut at tallene måler ordlyd og format ([[lora-finetuned-control-systems-course-qa-2026]]). Skåren er lite imponerende, og artikkelen er fortsatt nyttig, fordi den sier hva skåren dekker.
+Emneassistenten i Linear Control Systems rapporterer dette på riktig måte. Dens beste konfigurasjon nådde en likhetsskår på **0,4093** mot referansesvar, med forbedringen målt pålitelig over null, og forfatterne sier rett ut at tallene måler ordlyd og format ([[lora-finetuned-control-systems-course-qa-2026|Lu et al., 2026]]). Skåren er lite imponerende, og artikkelen er fortsatt nyttig, fordi den sier hva skåren dekker.
 
 ## Skår hver output for seg
 
-I WrAFT-prosjektet nådde en finjustert modell en samsvarsskår på **0,84** med menneskelige sensorer på tvers av 360 holdt-ute TOEFL-essayer. Det er et sterkt resultat for karaktersetting. Modellen fra samme prosjekt, trent til å skrive tilbakemelding, produserte output som var avkortet og ikke lot seg parse, mens det å bare [[prompt-engineering|prompte]] en annen modell ga tilbakemelding som lærere foretrakk ([[wraft-automated-writing-evaluation-argumentative-2026]]).
+I WrAFT-prosjektet nådde en finjustert modell en samsvarsskår på **0,84** med menneskelige sensorer på tvers av 360 holdt-ute TOEFL-essayer. Det er et sterkt resultat for karaktersetting. Modellen fra samme prosjekt, trent til å skrive tilbakemelding, produserte output som var avkortet og ikke lot seg parse, mens det å bare [[prompt-engineering|prompte]] en annen modell ga tilbakemelding som lærere foretrakk ([[wraft-automated-writing-evaluation-argumentative-2026|Labib, 2026]]).
 
 Den samme svikten dukker opp i en annen form: en utrulling der karaktersettingsmodulen skåret godt og tilbakemeldingen kom avkuttet midt i en setning og uleselig. Ingenting i hovedtallet sa det.
 
@@ -76,13 +76,13 @@ Se på hva rapporten inneholder: en terskel, et menneske og en innsparing. «Sam
 
 Mange team bruker nå en andre modell til å dømme den første. Ordningen er rimelig, og den andre modellen har ikke automatisk rett.
 
-En studie der en frontiermodell skrev hint for et [[intelligent-tutoring|intelligent veiledningssystem]], fant at rundt **35 %** av dem var for generelle, feil, eller ga svaret bort, og at modellens egne automatiske kvalitetssjekker var uenige med menneskelig vurdering om hvilke som var dårlige ([[reddig-maclellan-personalized-feedback-llm-2026]]).
+En studie der en frontiermodell skrev hint for et [[intelligent-tutoring|intelligent veiledningssystem]], fant at rundt **35 %** av dem var for generelle, feil, eller ga svaret bort, og at modellens egne automatiske kvalitetssjekker var uenige med menneskelig vurdering om hvilke som var dårlige ([[reddig-maclellan-personalized-feedback-llm-2026|Reddig, 2025]]).
 
 Praktisk versjon: ta et utvalg på rundt femti output, la et menneske vurdere dem, og sammenlign det med sjekkerens vurderinger. Der de to spriker, har du lært noe om sjekkeren. Ta vare på utvalget og uenighetstabellen, for det er også artefakten som svarer en fagfelle som spør hvordan du vet det.
 
 ## Mål selve størrelsen når oppgaven tillater det
 
-Den reneste rettelsen er å trene modellen på den samme størrelsen du har tenkt å måle. En finjustert modell ble trent til å gjenskape de statistiske egenskapene til testspørsmål: hvor vanskelig hvert ledd er, hvor godt det skiller sterkere fra svakere studenter. Den lærte mønstrene i stedet for å få dem fortalt ([[multimodal-item-parameter-estimation-2026]]). Fordi målet var en egenskap ved vurderingen selv, kunne evalueringen handle om den egenskapen i stedet for om ordlyd.
+Den reneste rettelsen er å trene modellen på den samme størrelsen du har tenkt å måle. En finjustert modell ble trent til å gjenskape de statistiske egenskapene til testspørsmål: hvor vanskelig hvert ledd er, hvor godt det skiller sterkere fra svakere studenter. Den lærte mønstrene i stedet for å få dem fortalt ([[multimodal-item-parameter-estimation-2026|Ormerod and Kim, 2026]]). Fordi målet var en egenskap ved vurderingen selv, kunne evalueringen handle om den egenskapen i stedet for om ordlyd.
 
 Rapporter progresjonen så vel som sluttpunktet. SWIMs skrive[[simulation|simulator]] publiserte hvert trinns skår side om side: vurderingsmatrisebasert prompting **0,577**, finjustering **0,474 ± 0,023**, [[reinforcement-learning|forsterkningslæring]] **0,618 ± 0,005** ([[swim-student-writing-simulation-2026|SWIMs skrivesimulator]]). En leser kan se fra den tabellen om treningen gjorde noe. Ett enkelt sluttall kan ikke fortelle dem det, og det skjuler et trinn der den finjusterte modellen gjorde det dårligere enn prompten.
 
@@ -90,7 +90,7 @@ Rapporter progresjonen så vel som sluttpunktet. SWIMs skrive[[simulation|simula
 
 Skaff en baseline først, også en billig en. Emneassistentens modell uten forankring skåret under et vanlig nøkkelordssøk, som er den sortens resultat som endrer veikartet og koster en dag å finne.
 
-En ekstern benchmark forteller deg så om tallet ditt er noe å ha i det hele tatt. På CDPK-[[pedagogy|pedagogikk]]benchmarken nådde EduQwen **96,52 %** mot Gemini-3 Pros **90,55 %** ([[singh-eduqwen-pedagogical-rl-2026]]). Pedagogy Benchmark, bygget på ekte eksamener i [[teacher-role|læreres]] profesjonsutvikling og med **97 modeller**, fant nøyaktighet fra **28 % til 89 %** ([[cdpk-pedagogy-benchmark-llms|Lelièvre et al., 2025]]).
+En ekstern benchmark forteller deg så om tallet ditt er noe å ha i det hele tatt. På CDPK-[[pedagogy|pedagogikk]]benchmarken nådde EduQwen **96,52 %** mot Gemini-3 Pros **90,55 %** ([[singh-eduqwen-pedagogical-rl-2026|Singh, 2026]]). Pedagogy Benchmark, bygget på ekte eksamener i [[teacher-role|læreres]] profesjonsutvikling og med **97 modeller**, fant nøyaktighet fra **28 % til 89 %** ([[cdpk-pedagogy-benchmark-llms|Lelièvre et al., 2025]]).
 
 På en oppgave om undervisning spente modellene fra dårlig til god, så et benchmarkresultat plasserer systemet ditt et sted innenfor et bredt spekter.
 
@@ -104,7 +104,7 @@ Kjør sjekken over komplette samtaler, og skriv testurene med vilje: studenten s
 
 Å generere [[simulating-students|simulerte studenter]] i stedet for å rekruttere ekte gjør evalueringen mye billigere. En simulert student er også et måleinstrument, og det kan ta feil på de måtene instrumenter tar feil: for samarbeidsvillig, for flytende, for rask til å akseptere et hint.
 
-Den mest direkte testen benchmarket simulerte og promptede studenter mot **382 holdt-ute dialoger** fra den største offentlige samlingen av ekte matematikkdialoger mellom student og veileder, med sju mål som dekker språk, atferd og tenkning ([[simulated-students-tutoring-dialogues-2026|Scarlatos et al., 2026]]). Annet arbeid presser på realismen fra andre vinkler: [[inside-llm-student-simulator-reasoning-2026|INSIDE]] trener modeller til både å handle og tenke som studenter, og historiebevisste profiler betinger simuleringen på studentens fortid i stedet for en fast persona ([[history-aware-student-simulation]]).
+Den mest direkte testen benchmarket simulerte og promptede studenter mot **382 holdt-ute dialoger** fra den største offentlige samlingen av ekte matematikkdialoger mellom student og veileder, med sju mål som dekker språk, atferd og tenkning ([[simulated-students-tutoring-dialogues-2026|Scarlatos et al., 2026]]). Annet arbeid presser på realismen fra andre vinkler: [[inside-llm-student-simulator-reasoning-2026|INSIDE]] trener modeller til både å handle og tenke som studenter, og historiebevisste profiler betinger simuleringen på studentens fortid i stedet for en fast persona ([[history-aware-student-simulation|Duan et al., 2026]]).
 
 Hvis testbenken din er en simulert student, valider simulatoren mot ekte transkripsjoner før du lar den vurdere veilederen din.
 
@@ -146,4 +146,4 @@ Simulerte studenter gjør evalueringen gratis. De gjør den billig, og de flytte
 
 ## Hvor du kan gå videre
 
-[[making-ai-better-at-supporting-learning|Hvordan kan vi gjøre AI bedre til å støtte læring i vårt eget fag?]] dekker designsiden av samme problem. [[training-ai-tutors-to-guide-rather-than-answer]] håndterer treningsveien til en veilederatferd, og [[evaluating-ai-interventions-methods]] er den underviservendte versjonen av dette spørsmålet, med [[reporting-interpreting-aied-research]] som den forskningsvendte. Metodene ligger under [[ai-ed-evaluation|evaluering av AI i utdanning]] og [[llm-training-and-fine-tuning|loRA]].
+[[making-ai-better-at-supporting-learning|Hvordan kan vi gjøre AI bedre til å støtte læring]] dekker designsiden av samme problem. [[training-ai-tutors-to-guide-rather-than-answer|Hvordan trener vi en AI-veileder til å veilede studentene]] håndterer treningsveien til en veilederatferd, og [[evaluating-ai-interventions-methods|hvilke mål og forskningsmetoder kan en underviser bruke for å evaluere AI-relaterte tiltak?]] er den underviservendte versjonen av dette spørsmålet, med [[reporting-interpreting-aied-research|hva er god praksis for å rapportere og tolke forskning på AI i utdanning?]] som den forskningsvendte. Metodene ligger under [[ai-ed-evaluation|evaluering av AI i utdanning]] og [[llm-training-and-fine-tuning|loRA]].

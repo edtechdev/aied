@@ -2,6 +2,8 @@
 title: "Jak mám navrhnout rozvoj vyučujících v AI, který skutečně změní praxi?"
 created: "2026-09-16T15:58:20-04:00"
 connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
+connected_videos: [educators-ai-evolution]
+connected_podcasts: [orchestrators-not-sages]
 weight: 65
 type: faq
 foundations: [educational-development, teacher-role, teacher-ai-competency]
@@ -11,9 +13,9 @@ audience: [faculty developers, administrators]
 discipline: [teacher education]
 level: [higher ed, k 12]
 institutions: [change-management]
-updated: "2026-11-08T04:01:00-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 translation_of: faqs/faculty-development-ai
-source_updated: "2026-11-06T13:59:54-05:00"
+source_updated: "2026-11-20T08:06:12-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
@@ -38,7 +40,7 @@ Podstatné pro poradu: standardizujte cyklus setkání, na který každý účas
 
 **2.** Zařaďte ověřování, přiznávání a řízení rizik do pracovní šablony, kde se používají, aby nervózní účastník měl kam svou obavu uložit.
 
-**3.** Hodiny věnujte hodnocení a rubrikám, tedy nejslabší oblasti na začátku a té s největším změřeným ziskem.
+**3.** Hodiny věnujte hodnocení a [[rubrics|rubrikám]], tedy nejslabší oblasti na začátku a té s největším změřeným ziskem.
 
 **4.** Veďte [[discipline-specific-aied|oborově specifické]] kohorty a uvnitř nich diferencujte podle zkušeností.
 
@@ -57,7 +59,6 @@ Další dva výsledky vysvětlují, proč se demonstrace nepřenášejí. V [[pi
 Co ty studie mají společné: učení přišlo z kritického posuzování a přepracovávání materiálu. Lidé zlepšují věc, kterou mají před sebou, a zlepšují ji rychleji, když ji čte i kolega.
 
 Výzkumná kompetence může být cílem, ne vedlejším efektem. V šestitýdenním programu s podporou AI se 105 učiteli chemie se každá měřená dimenze zlepšila z pretestu do posttestu (Cohenovo dz = 0,47 až 0,63) a největší změna byla ve výzkumné kompetenci, která vzrostla z 3,50 (SD = 0,88) na 4,16 (SD = 0,52; dz = 0,63) ([[ussenbay-chemistry-teachers-ai-professional-development-2026|Ussenbay a kol. (2026)]]). Učitelé se posunuli od popisu AI jako nástroje pro vyhledávání a psaní k popisu AI jako podpory pro plánování výzkumu a rozhodování založené na datech. Design byl jednoskupinová studie pre-post, takže zisk berte jako důkaz o programu, ne jako kauzální efekt; přidává konkrétní způsob, jak udělat roli výzkumníka součástí stejného cyklu profesního rozvoje.
-
 
 ## Přestaňte brát dovednost jako chybějící dílek
 

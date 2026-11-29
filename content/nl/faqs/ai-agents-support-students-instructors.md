@@ -24,7 +24,7 @@ ai_assist:
 
 Een demonstratie door een leverancier duurt veertig minuten. De agent leest de syllabus, stelt de quiz van volgende week op, markeert drie studenten die de literatuur niet hebben geopend, en biedt aan hen te mailen. Uw rector wil eind deze maand een beslissing over een licentie.
 
-Een [[agentic-ai|agent]] plant, roept hulpmiddelen aan, houdt context vast, splitst werk in deeltaken en past zich gaandeweg de beurten aan, wat meer is dan een [[conversational-ai|chatbot]] doet. De rollen aan studenten- en docentenzijde die dat opent, zijn reëel. Het bewijs laat niet zien dat meer autonomie meer leren oplevert: in de ene directe vergelijking hier eindigden een agent en een chatbot gelijk. Leg autonomie waar een mens de uitvoer controleert, houd het plannen bij de lerende, en scoor onderwijskwaliteit tegen uw eigen beoordelingsrubriek.
+Een [[agentic-ai|agent]] plant, roept hulpmiddelen aan, houdt context vast, splitst werk in deeltaken en past zich gaandeweg de beurten aan, wat meer is dan een [[conversational-ai|chatbot]] doet. De rollen aan studenten- en docentenzijde die dat opent, zijn reëel. Het bewijs laat niet zien dat meer autonomie meer leren oplevert: in de ene directe vergelijking hier eindigden een agent en een chatbot gelijk. Leg autonomie waar een mens de uitvoer controleert, houd het plannen bij de lerende, en scoor onderwijskwaliteit tegen uw eigen [[rubrics|beoordelingsrubriek]].
 
 ## De korte versie
 
@@ -100,4 +100,4 @@ Toegang dicht de rechtvaardigheidskloof. Ongelijke toegang tot krachtige agentis
 
 ## Waar u verder kunt gaan
 
-[[developing-ai-tutor]] behandelt de studentgerichte opbouw van doelstelling tot hulpladder, en [[evaluating-ai-interventions-methods]] behandelt of het ding werkte. [[intelligent-tutoring]] en [[ai-literacy]] leveren het ontwerpvocabulaire dat deze pagina veronderstelt.
+[[developing-ai-tutor|Wat zijn de beste praktijken voor het ontwikkelen van een effectieve AI-tutor?]] behandelt de studentgerichte opbouw van doelstelling tot hulpladder, en [[evaluating-ai-interventions-methods|welke meetinstrumenten en onderzoeksmethoden kan een docent gebruiken om AI-gerelateerde interventies te evalueren?]] behandelt of het ding werkte. [[intelligent-tutoring]] en [[ai-literacy|AI-geletterdheid]] leveren het ontwerpvocabulaire dat deze pagina veronderstelt.

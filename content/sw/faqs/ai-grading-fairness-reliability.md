@@ -110,6 +110,6 @@ Mielekeo miwili ya kushindwa inahitaji uangalifu tofauti. Makato kupita kiasi nd
 
 ## Wapi kwenda baadaye
 
-[[assessment-validity|Uhalali wa tathmini]] ni dhana inayoamua maswali haya: kama ushahidi unaunga mkono uelekezaji unaotaka kufanya. [[automated-assessment|Tathmini ya kiotomatiki]] inashughulikia teknolojia na utendaji wake uliopimwa katika miundo mbalimbali, na [[ai-feedback-at-scale]] inashughulikia tatizo la karibu la maoni yaliyozalishwa na kama wanafunzi wanayatekeleza.
+[[assessment-validity|Uhalali wa tathmini]] ni dhana inayoamua maswali haya: kama ushahidi unaunga mkono uelekezaji unaotaka kufanya. [[automated-assessment|Tathmini ya kiotomatiki]] inashughulikia teknolojia na utendaji wake uliopimwa katika miundo mbalimbali, na [[ai-feedback-at-scale|AI inaweza kunisaidia vipi kutoa maoni bora kwa kiwango kikubwa?]] inashughulikia tatizo la karibu la maoni yaliyozalishwa na kama wanafunzi wanayatekeleza.
 
 Kwa kile alama inapaswa kuwakilisha pindi wanafunzi wanatumia AI, ikiwemo ubadilishaji wa dhana na ushahidi wa mchakato uliothibitishwa, tazama [[redesign-assessment-ai-era|kubuni upya tathmini katika enzi ya AI]]. Kwa kama utambuzi unaweza kuchukua nafasi ya muundo wa kazi unaoweza kutetewa, tazama [[should-we-use-ai-detectors|kama tutumie vitambuzi vya AI]]. Kwa swali la tathmini lililo chini ya yote, tazama [[checking-whether-educational-ai-works|kukagua kama AI ya kielimu inafanya kazi]].

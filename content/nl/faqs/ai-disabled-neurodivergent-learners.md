@@ -69,7 +69,6 @@ Het beeld in het [[higher-ed|hoger onderwijs]] is het zwakste deel van het bewij
 
 Basisschoolklassen hebben nu hun eigen scoping review. [[gibson-neuro-inclusive-edtech-scoping-2026|Gibson, Tervola en Goodacre (2026)]] screenden 3.340 records in zes databanken en namen 93 studies op naar EdTech voor neuro-inclusieve basisschoolklassen. Autisme was het meest bestudeerde profiel (n = 37, 39,8%); extended reality (n = 26), robotica (n = 14) en AI-gedreven systemen (n = 12) leidden de technologiecategorieën, terwijl ondersteunende en toegankelijkheidstechnologieën onder 5% bleven. Sociale, communicatieve en peer-interactie-uitkomsten bleven verwaarloosd; ontwerpprocessen werden in 43,0% van de studies niet gerapporteerd, door onderzoekers geleid ontwerp in 39,8%, en co-design in 17,2%, terwijl slechts één studie (1,1%) kinderen als ontwerppartners had. De review stelt niet vast dat een product werkt; ze laat zien waar het bewijs voor het basisonderwijs dun is en wiens oordeel als waarde telt.
 
-
 ## Beslis of u het ontwerp of de voorziening verandert
 
 Universeel ontwerp haalt de noodzaak weg dat een student zichzelf moet identificeren als iemand die speciale voorzieningen nodig heeft. Een voorziening vereist precies dat, en de stigmatisering is deel van de prijs. Dus wanneer een drempel gedeeld blijkt, is de ontwerpwijziging de betere aankoop: die bereikt de studenten die zich nooit melden.

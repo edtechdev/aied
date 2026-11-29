@@ -1,7 +1,7 @@
 ---
 title: "Miten tekoäly voi auttaa tai vahingoittaa yhteistoiminnallista oppimista kurssini?"
 created: "2026-11-24T08:05:00-05:00"
-updated: "2026-11-24T12:17:17-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 type: faq
 connected_faqs: [group-work-ai, asynchronous-online-courses-ai]
 weight: 80
@@ -15,7 +15,7 @@ level: [higher ed, k 12]
 confidence: medium
 contributors: [editor]
 translation_of: faqs/ai-help-hurt-collaborative-learning
-source_updated: "2026-11-24T08:05:00-05:00"
+source_updated: "2026-11-26T04:20:00-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 ai_assist:
   - model: meituan/longcat-2.5:free
@@ -26,101 +26,95 @@ ai_assist:
 
 *Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja.*
 
-Kaksi opiskelijaa palauttaa ryhmäraportin, jonka kumpikaan ei osaa selittää. Kolmas ryhmä tuottaa latistavan konsensuksen, jota kukaan ei ole vastustanut, koska nopein uskottava vastaus ehti ensimmäisenä ja työkalu teki etsinnän lopettamisesta helppoa. Neljäs ryhmä käyttää koko neuvottelunsa yhdessä jaetussa chat-ikkunassa, etkä voi sanoa, pohtivatko he yhdessä vai syöttävätkö he vain kehitelmiä peräkkäin.
+Kaksi opiskelijaa palauttaa ryhmäraportin, jota kumpikaan ei osaa selittää. Kolmas ryhmä tuottaa tasaisen konsensuksen, jota kukaan ei vastustanut, koska nopein uskottava vastaus ehti paikalle ensimmäisenä ja työkalu teki etsimisen lopettamisesta helppoa. Neljäs ryhmä käy koko neuvottelunsa yhdessä jaetussa chat-ikkunassa, etkä pysty sanomaan, ajattelivatko he yhdessä vai syöttivätkö kehotteita jonossa.
 
-Rehellinen vastaus on, että näyttö tukee tekoälyn hyötyjä yhteistoiminnallisessa oppimisessa ja jättää suurimman osan riskeistä käsitteelliselle tasolle. Hyvin tuettua on, että tekoäly voi nopeuttaa koordinointia, tarjota ideoita, antaa palautetta ja alentaa keskusteluun liittymisen kynnystä. Paljon vähemmän vakiintunutta on se, että se suojaisi vuorovaikutusta, johon nuo hyödyt nojaavat, ja vahvin kirjallisuudessa näkyvä suunnittelusignaali on, että tehokkuuden lisääntyminen ja vuorovaikutuksen katoaminen voivat olla sama mekanismi ([[wei-perkins-genai-student-collaboration-scoping-2026|Wei and Perkins, 2026]]). Siksi hyödyllinen kysymys ei ole, sallitaanko tekoäly, vaan missä kohdassa ryhmän työtä se ajattelee ja missä se vain siirtää tekstiä paikasta toiseen.
+Rehellinen vastaus on, että näyttö tukee tekoälyn hyötyjä yhteistoiminnallisessa oppimisessa ja jättää suurimman osan riskeistä käsitteelliselle tasolle. Hyvin tuettua on, että tekoäly voi nopeuttaa koordinointia, tarjota ideoita, antaa palautetta ja alentaa keskusteluun liittymisen kynnystä. Paljon vähemmän vakiintunutta on, että se suojelisi vuorovaikutusta, johon nuo hyödyt nojaavat, ja kirjallisuuden vahvin suunnittelusignaali on, että tehokkuus ja vuorovaikutuksen menetys voivat olla sama mekanismi ([[wei-perkins-genai-student-collaboration-scoping-2026|Wei ja Perkins, 2026]]). Hyödyllinen kysymys ei siis ole, sallitaanko tekoäly, vaan missä kohdassa ryhmän työtä se ajattelee ja missä se vain siirtää tekstiä paikasta toiseen.
+
+Seuraava käsittelee sitä, onko ja miksi. Se kertoo, mitä tutkimus näyttää, kuinka vahva kukin väite on ja miten tunnistaa, missä kuviossa oma ryhmäsi on. [[group-work-ai]] vastaa, mitä asialle tehdään itse tehtävässä — toimeksiannon sanamuoto, tekoälyn käyttöilmoitus, vaiheistus ja arviointikriteerit.
 
 ## Lyhyesti
 
-**1.** Sijoita työkalu sinne, missä ryhmän yhteinen säätely tapahtuu, ei sinne, missä yksittäiset osat kirjoitetaan.
+**1.** Hyödyt on mitattu; suurin osa haitoista on argumentoitu. Ryhmän tietämys, ideointi, reflektiivinen ajattelu, koordinointi ja palaute ovat empiirisesti tuettuja. Yksityisyyttä, läpinäkyvyyttä, vinoumia ja tarkkuutta koskevat huolet ovat suurelta osin käsitteellisesti käsiteltyjä.
 
-**2.** Tee kehotteesta ryhmän yhteinen tuotos. Jaettu asiakirja tai jaettu käyttöliittymä tarjoaa sinulle luettavaa ja ryhmälle kiisteltävää; yksityinen kehotteen laatiminen antaa jokaiselle jäsenelle eri avustajan, eikä yhteistä kirjausta jää.
+**2.** Tuki toimii, kun se on kognitiivista, ryhmätasoista, lyhyttä ja järjestelmän tai opettajan ohjaamaa. Juuri tämä profiili tuotti vaikutuksia 83 yhdistetyssä tutkimuksessa, ja sen vastakohta oli se, joka ei tuottanut.
 
-**3.** Anna tekoäylle nimenomainen rooli, joka tukee erimielisyyttä ennemmin kuin yhteisymmärrystä, kuten vasta-argumentti, joka estää nopean konsensuksen sulkeutumisen.
+**3.** Hyöty ja menetys jakavat mekanismin. Tekoäly tiivistää neuvottelua, joka tuottaa yhteisen ymmärryksen, joten nopeus ja vuorovaikutuksen menetys saapuvat yhdessä, ellet rakenna neuvottelua uudelleen vaadittavaksi työksi.
 
-**4.** Suojaa yksi vaihe, jonka aikana koko tiimin on puhuttava, ja varmista, että sen tuotos kerätään.
+**4.** Läpinäkymättömyys on enemmän samanaikaisuuden kuin työkalun ongelma. Samanaikaiset ryhmät, jotka jakavat yhden käyttöliittymän, neuvottelevat työkalusta avoimesti; asynkroniset ryhmät kehottavat yksityisesti ja siivoavat tuotoksen ennen jakamista.
 
-**5.** Verkossa ja asynkronisesti tehtävässä työssä vaadi päätösten jälki: kehotteet, muokkaukset ja se, kuka on tehnyt mitäkin, koska se on ainoa versio prosessista, jonka koskaan näet.
+**5.** Yhdenmukaistuminen on hiljainen riski. Innovatiivisemmat ehdotukset pyyntöä kohden eivät nostaneet osallistujien kokonaisinnovatiivisuutta, ja ideat suppenivat kapeampaan joukkoon.
 
-**6.** Pidä yksi osatekijä, jonka jokainen jäsen vastaa yksin, jotta ryhmän arvosana pysyy ymmärryksen välillisenä mittarina ennemmin kuin parhaan kirjoittajan mittauksena.
+**6.** Agentti voi muuttaa sitä, kuka puhuu; se harvoin muuttaa sitä, mitä ryhmä päättää. Kehottaminen käynnistää seurannan eikä vie työtä loppuun.
 
-## Missä apu on todellista
+## Mitä yhdistetty näyttö sanoo
 
-[[gao-adaptive-support-collaborative-learning-meta-2026|Gao et al. (2026)]] yhdisti 83 kokeellista ja kvasikokeellista tutkimusta mukautuvasta tuesta [[collaborative-learning|yhteistoiminnallisessa oppimisessa]], jotka oli raportoitu 80 artikkelissa vuosina 2004–2023, ja löysi keskikokoisen positiivisen vaikutuksen. Hyödyt olivat epätasaisia siten, että ne kuvastavat sitä, mitä opettajat todella haluavat: suuria yksilön tiedolle, keskikokoisia ryhmän tuotoksille ja ryhmän prosesseille, pieniä tunteille ja näkymättömiä koetulle kognitiiviselle kuormalle. Olosuhteet, jotka erottivat vahvat interventiot heikoista, olivat johdonmukaisia: kognitiiviset laukaisimet, kuten aiempainen tietämys ja virhekuviot, toimivat paremmin kuin sosiaaliset tai affektiiviset; ryhmän yhteisen toiminnan kohdentaminen toimi paremmin kuin yksilöiden kohdentaminen; järjestelmän tai opettajan ohjaus voitti oppijan ohjauksen ja jaetun ohjauksen; ja lyhyet jaksot voittivat sekä yhden istunnon että kuukauden tai pidemmät toteutukset.
+[[gao-adaptive-support-collaborative-learning-meta-2026|Gao ym. (2026)]] yhdistivät 83 kokeellista ja kvasikokeellista tutkimusta mukautuvasta tuesta [[collaborative-learning|yhteistoiminnallisessa oppimisessa]], raportoituna 80 artikkelissa vuosina 2004–2023, ja löysivät keskisuuren positiivisen vaikutuksen. Hyödyt olivat epätasaisia tavalla, joka vastaa sitä, mitä opettajat todella haluavat: suuria yksilön tiedolle, keskisuuria ryhmän tuotoksille ja ryhmäprosesseille, pieniä tunteelle ja olemattomia koetulle kognitiiviselle kuormalle.
 
-Lue tämä suunnittelun ohjeistuksena, älä tuomiona. Tuki, joka kohdistuu siihen, mitä ryhmä tekee yhdessä, laukeaa siitä, mitä sen jäsenet tietävät, saapuu hetkeksi ja vetäytyy sitten, on se profiili, joka tuotti vaikutuksia. Tuki, joka valvoo tunteita tai on käynnissä koko lukukauden, on se profiili, joka ei tuottanut.
+Vahvat interventiot heikoista erottaneet ehdot olivat johdonmukaisia:
 
-Kolme mekanismia toistuu. Ideointi ja vaihtoehtoiset ratkaisut ovat yleisimmin raportoitu hyöty, ja [[llm-critical-thinking-teamwork-review|Martínez-Peláez et al. (2025)]] lisäävät kätevän käänteen: suuret kielimallit palauttavat usein puutteellista tai virheellistä aineistoa, mikä pakottaa opiskelijat kyseenalaistamaan sen, varmistamaan sen ja parantamaan sitä sen sijaan, että he hyväksyisivät sen. Alentunut osallistumiskynnys on tärkeä hiljaisemmille jäsenille. Ja [[genai-counter-learner-groupthink-2025|Wiss et al. (2025)]] näyttävät roolin, jolla ei ole mitään tekemistä luonnostamisen kanssa: heidän CALIE-agenttinsa osallistui kaksitoista moniammatillista tiimiä käsittelevään virtuaaliseen [[problem-based-learning|ongelmalähtöisen oppimisen]] tilaisuuteen ja sai kehotteen sisällyttää kiistanalaisia näkökantoja sekä vastustaa ryhmäajattelua. Seitsemästä terveysalan jatkotutkinto-ohjelmasta kyselyyn vastanneet 158 opiskelijaa raportoivat, että agentti paransi ryhmädynamiikkaa, herätti kriittistä ajattelua ja osallistumista sekä rajoitti ryhmäajatteluun johtavia mahdollisuuksia.
+- **Kognitiiviset laukaisimet voittavat sosiaaliset ja affektiiviset.** Aiempi tietämys ja virhekuviot tuottivat vaikutuksia; sen seuraaminen, miltä opiskelijoista tuntui, ei.
+- **Ryhmän yhteinen toiminta voittaa yksilön.** Siihen kohdistuva tuki, mitä ryhmä tekee yhdessä, päihitti jäseniinsä kohdistuvan tuen.
+- **Järjestelmän tai opettajan ohjaus voittaa oppijan ja jaetun ohjauksen.** Se, että työkalu tai opettaja päätti, milloin tuki saapuu, toimi paremmin kuin sen jättäminen opiskelijoille.
+- **Lyhyet jaksot voittavat pitkät toteutukset.** Lyhyt mukautuva tuki päihitti sekä yksittäiset istunnot että kuukauden tai pidempään kestävät toteutukset.
 
-## Missä vahingot ovat ja kuinka vahvaa näyttöä niistä on
+Lue tämä suunnitteluohjeeksi, älä tuomioksi. Tuki, joka laukeaa siitä, mitä jäsenet tietävät, kohdistuu heidän yhteiseen työhönsä, saapuu lyhyesti ja vetäytyy sitten, on se profiili, joka tuotti vaikutuksia.
 
-Vahinkopuoli on ohuempi näyttönä ja paksumpi riskinä, ja ne kannattaa erottaa toisistaan.
+## Miksi apu ja haitta jakavat mekanismin
 
-Vuorovaikutuksen katoaminen on parhaiten tuettu huolenaihe. Tekoälyn välittämä viestintä tiivistää neuvottelua ja yhteistä merkityksenantoa: ryhmä pääsee johdonmukaiseen lopputulokseen käyttämättä niin paljon tuon lopputuloksen synnyttävästä keskustelusta. Tehokkuuden lisääntyminen ja vuorovaikutuksen katoaminen voivat olla sama mekanismi, joten saat harvoin nopeuden ilman menetystä, ellet rakenna neuvottelua takaisin osaksi pakollista työtä ([[wei-perkins-genai-student-collaboration-scoping-2026|Wei and Perkins, 2026]]).
+[[wei-perkins-genai-student-collaboration-scoping-2026|Wei ja Perkins (2026)]] katsastivat 18 englanninkielistä tutkimusta, jotka julkaistiin tammikuun 2023 ja maaliskuun 2025 välillä. He raportoivat hyötypuolen empiirisesti tuettuna ja riskipuolen suurelta osin käsitteellisenä, kun suurin osa tutkimuksesta on lyhytaikaista ja pitkittäistutkimusta ryhmädynamiikasta tai kognitiivisesta kehityksestä on vähän.
 
-Epäselvyys on toinen ja verkossa pahempi. [[xu-genai-collaborative-space-2026|Xu et al. (2026)]] tarkkaili ja haastatteli 27 korkeakouluopiskelijaa hajautetun kognition näkökulmasta, ja vertailu kulkee synkronisyyden linjalla. Synkronisissa ryhmissä, jotka käyttävät yhtä jaettua generatiivisen tekoälyn käyttöliittymää, tiimit ylläpitivät yhteistä tietoisuutta, rakensivat kehotteita yhdessä, kohtelivat chattia yhteisenä ulkoisena muistina ja neuvottelivat avoimesti työkalun roolista. Asynkronisessa tiimityössä opiskelijat käyttivät työkalua yksilöllisesti ja kirjoittivat tulokset uudelleen tai poistivat niistä merkinnät ennen jakamista, joten tekoälyn vaikutus päätöksiin muuttui epäselväksi ja vaikeasti jäljitettäväksi. Samat opiskelijat, sama työkalu, eri näkyvyys.
+Kantava löydös on vaihtokauppa, ei luettelo. Ryhmätyöstä tuli tehokkaampaa, kun vaatimus viestinnälle, neuvottelulle ja kollektiiviselle merkityksenannolle väheni. Tehokkuuden voitto ja vuorovaikutuksen menetys voivat olla sama mekanismi, mikä tarkoittaa, että et voi ottaa nopeutta ilman menetystä, ellet rakenna neuvottelua takaisin vaadittavaksi työksi.
 
-Kolmas on yhdenmukaistuminen ja siirtokuormitus. Wei ja Perkins nojaavat satunnaistettuun näyttöön, jossa havaittiin, että tekoäly tuotti innovatiivisempia ehdotuksia ilman että osallistujien kokonaisinnovatiivisuus nousi merkitsevästi, samalla kun se yhdenmukaisti ajatuksia ja houkkasi [[cognitive-offloading|kognitiivista siirtokuormitusta]]. Ryhmä voi suppeutua nopeammin kapeampaan vastausjoukkoon, mikä näyttää hyvältä koordinoivilta.
+Tuo yksi lause ratkaisee suurimman osan seuraavista suunnittelukysymyksistä. Se on myös syy siihen, ettei vastaus ole ”enemmän tekoälyä” tai ”vähemmän tekoälyä”: sama käyttö voi auttaa ryhmää tuottamaan parempaa aineistoa ja samalla tehdä ontoksi prosessin, joka teki aineistosta heidän omansa.
 
-Viimeiseksi on säätelyn ansa. Agentti, jota pyydetään säätämään ryhmää, voi käynnistää prosessin ja silti jäädä tekemättä se loppuun. [[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts et al. (2026)]] tekivät Wizard-of-Oz-tutkimuksen, jossa metakognitiivinen agentti esitti kehotteita 14:lle opettajaksi opiskelevien ryhmälle 60 minuutin tutkimustehtävän aikana. Ryhmät aloittivat jonkinlaista säätelyä 55 %:n kehotteista, mutta jaettu strateginen muutos seurasi vain 58 tapauksesta 9:ssä, ja 7 % oli osittaista. Kehotteet, jotka koskivat jaetun näkemyksen puutetta, hyväksyttiin vähiten ja herättivät avointa puolustautumista. [[chen-genai-team-moderator-cscl-shared-regulation-2026|Chen et al. (2026)]] testasi samankaltaista ajatusta myönteisemmin: 16 viikon ajan 64 perustutkinto-opiskelijalla mukautuva [[self-regulated-learning|sosiaalisesti jaettua säätelyä]] tukeva agenti nosti osallistumisen tasa-arvoa verrattuna staattisiin työmonisteisiin, vaikka ei puheen intensiteettiä. Molemmat osoittavat samaan suuntaan, ja kyse on ahtaasta väittämästä: agentti voi uudelleenjakaa sen, kuka puhuu, mutta pelkkä kehotteiden esittäminen harvoin muuttaa sitä, mitä ryhmä päättää tehdä.
+## Missä haitta on osoitettu ja missä se on vain argumentoitu
 
-## Suunnittele ryhmän tekoälyn käyttö sen sijaan, että sallit tai kielsit sen
+Haittapuoli on näyttönä ohuempi ja riskinä paksumpi, ja erolla on väliä, kun puolustat suunnitteluratkaisua kollegalle.
 
-Aloita vaiheesta, älä kurssista. Nimitä vaiheet, jotka ovat tekoälylle avoimia, ja vaiheet, joiden on tarkoitus selvitä ilman sitä, ja kerro syy kumpaankin yhdellä lauseella. Gaon ym. kaava viittaa siihen, että tekoälylle avoimet vaiheet ovat ne, jotka tuottavat vaihtoehtoja ja antavat palautetta, ja suojellut vaiheet ovat ne, missä ryhmä päättää siitä, mitä se ajattelee.
+**Osoitettu: vuorovaikutuksen menetys.** Tekoälyn välittämä viestintä tiivistää neuvottelua ja kollektiivista merkityksenantoa. Ryhmä päätyy yhtenäiseen tuotokseen käyttäen vähemmän sitä keskustelua, joka sellaisen tuottaa.
 
-Sitten tee neuvottelu näkyväksi. [[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya and Yildiz Durak (2026)]] luokittelivat 18 ChatGPT-4o-välitteistä matemaattista mallinnustoimintaa [[sociocultural-learning|sosiaalisesti jaetun säätelyn]] neljään piirteeseen ja [[self-determination-theory|itsemääräämisteorian]] kollektiivisiin tarpeisiin verrattuna, ja raportoivat, että työkalu palveli kyvykkyyttä ja autonomiaa hyvin mutta jäi alleen yhteenkuuluvuudelta. Tämä on konkreettinen peruste vaatia, että ryhmä puhuu työkalusta sen sijaan, että vain käyttää sitä, koska tarve, joka todennäköisimmin jää tyydyttämättä, on se, jota kukaan ei nimeä.
+**Osoitettu: läpinäkymättömyys asynkronisessa työssä.** [[xu-genai-collaborative-space-2026|Xu ym. (2026)]] tarkkailivat ja haastattelivat 27 korkeakouluopiskelijaa hajautetun kognition näkökulmasta, ja ero kulkee samanaikaisuuden linjaa pitkin. Samanaikaisissa ryhmissä, jotka käyttivät yhtä jaettua generatiivisen tekoälyn käyttöliittymää, tiimit ylläpitivät yhteistä tietoisuutta, rakensivat kehotteita yhdessä, kohtelivat chatia yhteisenä ulkoisena muistina ja neuvottelivat avoimesti työkalun roolista. Asynkronisessa tiimityössä opiskelijat käyttivät työkalua yksittäin ja kirjoittivat tuotokset uudelleen tai poistivat niistä merkinnät ennen jakamista, joten tekoälyn vaikutus päätöksiin muuttui läpinäkymättömäksi ja vaikeasti jäljitettäväksi. Samat opiskelijat, sama työkalu, eri näkyvyys.
 
-Anna työkalulle rooli, jossa on tehtävänkuvaus. Luonnostaja, Paholaisen asianajaja, ryhmän oman tekstin tiivistäjä tai jäsenen luonnoksen selittäjä synnyttävät kaikki erilaista käyttäytymistä. Wissin ym. vastustajaoppija on selkein esimerkki roolista, joka valittiin tekemään yhteisymmärryksestä vaikeampaa ennemmin kuin helpompaa.
+**Osittain osoitettu: yhdenmukaistuminen ja siirtokuormitus.** Satunnaistettu näyttö, johon Wei ja Perkins nojaavat, havaitsi, että tekoäly tuotti innovatiivisempia ehdotuksia nostamatta merkittävästi osallistujien yleistä innovatiivisuutta, samalla kun se yhdenmukaisti ideoita ja houkutteli [[cognitive-offloading|kognitiiviseen siirtokuormitukseen]]. Ryhmä voi yhtyä nopeammin kapeampaan vastausjoukkoon, mikä näyttää hyvältä koordinoinnilta.
 
-[[project-based-learning|Projektioppimiseen]] ja [[problem-based-learning|ongelmalähtöiseen]] työhön määrittele työkalulle ne vaiheet, joissa säätely tapahtuu. [[ai-project-hybrid-learning-self-regulated-2026|Priyambudi et al. (2026)]] rakensivat projektipohjaisen hybridimallin, jossa ennakkoajattelu, suoritus ja itsereflektio kartoitetaan projektin rakenteeseen ja jossa tekoäly toimii metakognitiivisena tukena ja kognitiivisena keskustelukumppanina eikä sisältölähteenä. Heidän lähtötilanteensa oli opastava: 65 englannin kirjallisuuden opiskelijalla itsesäätelyoppiminen oli keskimäärin 2,21 nelipisteisellä asteikolla, vain 24,4 % asetti oppimistavoitteita ja 17,8 % arvioi itseään. Työkalu kohdistui vaiheisiin, joita opiskelijat jo ohittivat, ja juuri se osa yleistyy.
+**Argumentoitu, ei osoitettu: sääntelyn ansa.** Agentti, jota pyydetään säätelemään ryhmää, voi käynnistää prosessin eikä saata sitä loppuun. [[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts ym. (2026)]] kehottivat 14 opettajaopiskelijaryhmää 60 minuutin tutkimustehtävän aikana: ryhmät käynnistivät jonkinlaista sääntelyä 55 %:n kehotteista, mutta jaettu strateginen muutos seurasi vain 9:ssä 58 tapauksesta, 7 %:n jäädessä osittaiseksi. Kehotteet, jotka koskivat jaetun näkökulman puutetta, hyväksyttiin vähiten ja herättivät avointa puolustautumista. [[chen-genai-team-moderator-cscl-shared-regulation-2026|Chen ym. (2026)]] testasivat samankaltaista ajatusta myönteisemmin: 16 viikon ajan 64 perustutkinto-opiskelijan kanssa mukautuva [[self-regulated-learning|sosiaalisesti jaettua sääntelyä]] tukeva agentti nosti osallistumisen tasa-arvoa verrattuna staattisiin työmonisteisiin, joskaan ei puheen intensiteettiä.
 
-## Verkko- ja asynkroninen ryhmätyö
+## Mitkä roolit muuttavat vuorovaikutusta
 
-Asynkroninen tapaus tarvitsee oman suunnittelunsa, koska juuri näkyvä jaettu käyttöliittymä häviää. Xu et al. havaitsivat, että asynkronisesti työskentelevät opiskelijat käyttivät tekoälyä yksilöllisesti ja puhdistivat tuloksia ennen jakamista, joten ryhmän todellinen päättely ei koskaan päässyt jaettuun tilaan.
+Roolit merkitsevät enemmän kuin lupa, koska rooli määrää, mitä työkalu tekee keskustelulle. Neljä roolia on dokumentoitu.
 
-Käytännön vastauksia:
+**Ideointi ja vaihtoehdot** on yleisimmin raportoitu hyöty, ja [[llm-critical-thinking-teamwork-review|Martínez-Peláez ym. (2025)]] lisäävät hyödyllisen käänteen: suuret kielimallit palauttavat usein puutteellista tai virheellistä aineistoa, mikä pakottaa opiskelijat kyseenalaistamaan, varmistamaan ja parantamaan sitä sen sijaan, että he hyväksyisivät sen. Hyöty riippuu varmistavasta vastauksesta, ei tuotoksesta.
 
-- Vaadi kehiteloki toimitettavana tuotoksena jaettuun tiedostoon aikaleimoineen, jotta ryhmän tekoälyn käyttö on luettavissa eikä pelkkä päättely.
-- Anna jokaiselle jäsenelle kiertävä rooli jaetulla säikeellä, kuten kysyjä, skeptikko tai tiivistäjä, jotta yksi ihminen ei ole ryhmän ainoa välittäjä työkalun kanssa.
-- Järjestä synkroninen tarkistuspiste, vaikka lyhyt, jossa ryhmä sovittaa yhteen sen, mitä työkalu tuotti rinnakkain. Tuo sovintaminen on juuri se vuorovaikutus, jonka asynkroninen muoto poistaa.
-- Käytä aluksi pieniä, selvärajaisia tehtäviä, mukaillen Gao et al.:n havaintoa, jonka mukaan lyhyet mukautuvat jaksot olivat parempia kuin sekä yksittäiset istunnot että lukukauden mittaiset toteutukset.
+**Harkittu erimielisyys** on vähiten intuitiivinen ja parhaiten dokumentoitu. [[genai-counter-learner-groupthink-2025|Wiss ym. (2025)]] liittivät kaksitoista moniammatillista tiimiä virtuaaliseen [[problem-based-learning|ongelmalähtöisen oppimisen]] istuntoon agentin kanssa, joka sai kehotteen syöttää kiistanalaisia näkökantoja ja vastustaa ryhmäajattelua. Seitsemästä terveysalan jatkokoulutusohjelmasta kootut 158 kyselyvastaajaa raportoivat parantuneesta ryhmädynamiikasta, virinneestä kriittisestä ajattelusta ja sitoutumisesta sekä rajoittuneesta ryhmäajattelusta.
 
-Varoitus on, että mitään tästä ei ole testattu kokonaisuutena. Xu et al. on laadullinen tutkimus 27 opiskelijasta, ja suunnittelusuositukset ovat johtopäätöksiä siitä, mitä asynkroniset ryhmät eivät voineet nähdä.
+**Prosessin metakognitiivinen tukeminen** on se, missä näyttö on ehdollisinta. [[ai-project-hybrid-learning-self-regulated-2026|Priyambudi ym. (2026)]] kartoittivat ennakkoajattelun, suorituksen ja itsereflektion projektin vaiheisiin, tekoälyn toimiessa tukena ja kognitiivisena keskustelukumppanina eikä sisältölähteenä. Heidän lähtötasonsa on hyödyllinen osa: 65 englannin kirjallisuuden opiskelijan joukossa itsesäätelyoppiminen oli keskimäärin 2,21 nelipisteisellä asteikolla, vain 24,4 % asetti oppimistavoitteita ja 17,8 % arvioi itseään. He kohdistivat työkalun vaiheisiin, jotka opiskelijat jo ohittivat.
 
-## Missä opettajat menevät vikaan tässä asiassa
+**Yhteenkuuluvuus on se, mitä työkalu ei tarjoa.** [[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya ja Yildiz Durak (2026)]] luokittelivat 18 ChatGPT-4o-välitteistä matemaattisen mallintamisen toimintaa [[sociocultural-learning|sosiaalisesti jaettua sääntelyä]] ja [[self-determination-theory|itsemääräämisteoriaa]] vasten ja havaitsivat, että työkalu palveli kyvykkyyttä ja autonomiaa mutta jäi vajaaksi yhteenkuuluvuudessa. Tarve, joka todennäköisimmin jää tyydyttämättä, on se, jota kukaan ei nimeä, ja se on peruste saada ryhmä puhumaan työkalusta eikä vain käyttämään sitä.
 
-Lievä kurssikäytäntö määrittää sen, mitä ryhmät tekevät. Sama laitoskohtainen käytäntö tuotti vastakkaisia ryhmäjohtopäätöksiä riippuen tehtävästä ja ryhmän riskitulkinnasta, joten päätös asettuu tehtävään sitten, halusipa opettaja tai et.
+## Miten tunnistaa, mitä kurssillasi tapahtuu
 
-Enemmän tekoälyä tarkoittaa parempaa yhteistyötä. Näyttö tukee hyötyjä ja jättää riskipuolen suurelta osin käsitteelliseksi, mutta edellä mainitut konkreettiset vahingot riittävät perustelemaan, että vuorovaikutus tulee suojella ennemmin kuin käyttöä maksimoidaan.
+Et tarvitse tutkimusta nähdäksesi kuvion. Nämä viisi signaalia osoittavat tiettyihin mekanismeihin, ja jokaisella on pieni vastaus, joka maksaa yhden oppitunnin.
 
-Ryhmän kehottaminen säätämään korjaa asian. Roberts et al. mittasivat suuren kuilun hyväksytyn kehotteen ja muuttuneen strategian välillä. Kehottaminen aloittaa valvonnan; se ei tee työtä loppuun.
+**Puhe toistaa chatin.** Jäsenet toistavat tuotoksen sen sijaan että väittelisivät sen kanssa, ja erilliset ryhmät päätyvät samaan sanamuotoon. Se on yhdenmukaistumista, ja vastaus on erimielisyysvaihe, jossa on vaadittava artefakti.
 
-Jaettu kansio tarkoittaa jaettua prosessia. Tallentuneet asiakirjat ovat sellaisia, jotka ryhmä on valinnut laittaa sinne. Pyydä päätöksentekotuotosta, älä arkistoa.
+**Ensimmäinen uskottava vastaus lopettaa keskustelun.** Kukaan ei pidä vähemmistönäkökantaa tarpeeksi kauan testatakseen sitä. Se on se ryhmäajattelun riski, jota vastaan Wiss ym. suunnittelivat, ja vastaus on antaa yhden jäsenen argumentoida toista puolta.
 
-Agentti pitää ryhmän raiteilla. Chen et al. löysivät osallistumisen uudelleenjaon, ei sen lisääntymistä, ja Roberts et al. löysivät, että jaettua näkemystä koskevat kehotteet herättivät vastarintaa. Sijoittelu on tärkeämpää kuin läsnäolo.
+**Kehotteet hyväksytään eikä mikään muutu.** Opiskelijat myöntävät, että ryhmä on hajanainen, ja jatkavat sitten samalla tavalla. Roberts ym. mittasivat juuri tämän kuilun, ja vastaus on päätösartefakti, ei uusi kehote.
 
-## Mitä sinulle esitetään vastaan
+**Kukaan ei mainitse työkalua puhuessaan työstä.** Ryhmä keskustelee sisällöstä eikä koskaan avustajan roolista. Kayan ja Yildiz Durakin havaitsema yhteenkuuluvuuden vaje osoittaa tänne, ja vastaus on viisi minuuttia siitä, mihin työkalu on tarkoitettu.
 
-**"Ryhmätyö on jo nyt epäreilua, ja tekoäly pahentaa sitä."** Oikeudenmukaisuusongelma on ennen työkalua, ja tekoäly tekee siitä osan halvempaa: yksi jäsen voi nyt tuottaa uskottavan osion yksin. Yksilöllisillä tarkistuspisteillä ja näkyvällä prosessilla on suunnitteluperuste, eikä kummankaan ole osoitettu vähentävän free-ridingia.
+**Rinnakkainen yksityinen kehottaminen, siivottuna ennen jakamista.** Tämä on asynkroninen epäonnistuminen, jonka Xu ym. dokumentoivat, ja se on näkymätön lopputuotteessa. Vastaus on jaettu kehoteloki tai samanaikainen tarkistuspiste.
 
-**"En voi arvioida prosessia tällä ilmoittautumismäärällä."** Sinun ei tarvitse arvioida kaikkea. Arvioi sitä tuotosta, joka on olemassa vain, jos prosessia tapahtui: kehitelokia, neuvottelulausuntoa, lyhyttä yksilöselitystä. Kaikki kolme ovat rajallisia.
+Näiden vastausten tehtävätason versiosta — mitä toimeksiantoon kirjoitetaan, mitä ilmoitus kysyy, miten vaiheet järjestetään, mitä arviointikriteereihin laitetaan — katso [[group-work-ai]].
 
-**"Opiskelijat kehottavat yksityisesti, mitä tahansa määrään."** Jotkut tekevät niin. Suunnittele näkyvää tilannetta varten ja pidä yksityinen tilanne asiana, jota et voi tietää, äläkä epäasiallisena toimintana, jonka odotat joutuvansa kiinni.
+## Missä näyttö on ohutta
 
-**"Eikö tämä ole laitoksen käytäntökysymys?"** Laitos määrittää oletusarvon. Se ei voi järjestää tehtävääsi eteenpäin, valita vaiheita tai päättää, missä kehotteet ovat.
-
-## Mitä tehdä tällä viikolla
-
-**1.** Valitse yksi tuleva ryhmätehtävä ja merkitse kaksi tekoälyvapaata vaihetta, kumpaankin yksi lause syy.
-
-**2.** Päätä, missä kehotteet ovat, ja kirjoita se tehtävänantoon vaatimuksena, älä mieltymyksenä.
-
-**3.** Lisää vasta-argumenttivaihe: viisi minuuttia, jonka aikana yksi jäsen argumentoi ryhmän nykyistä johtavaa vastausta vastaan, tekoälyllä tai ilman.
-
-**4.** Lisää kaikkiin verkossa tai asynkronisesti tehtäviin ryhmätehtäviin kehiteloki palautuslistaan.
-
-**5.** Lisää rubriikkiin yksi yksilöllinen tarkistuspiste, jossa arvioidaan opiskelijan ymmärrystä osiosta, jota hän ei ole laatinut.
+- **Ei kontrollivertailuja.** Mikään tässä ei vertaa tekoälyn sallivaa ryhmää tekoälyttömään ryhmään yhteistyön tuloksissa, joten suunnittelusuositukset ovat mekanismista johdettuja päätelmiä, eivät mitattuja vaikutuksia.
+- **Riskipuoli on suurelta osin käsitteellinen.** Wei ja Perkins sanovat suoraan, että yksityisyyden, läpinäkyvyyden, vinoumien ja tarkkuuden huolet käsitellään useammin kuin osoitetaan.
+- **Otokset ovat pieniä ja yhden kurssin.** Kaksikymmentäseitsemän opiskelijaa, 14 ryhmää, 64 perustutkinto-opiskelijaa, 158 kyselyvastaajaa, 65 opiskelijaa: nämä ovat kuvioita, joita vasten testata omaa kurssiasi, eivät jakaumia, joita odottaa.
+- **Lyhyet aikajänteet.** Suurin osa tutkimuksista kestää yhdestä istunnosta yhteen lukukauteen, eikä mikään seuraa kohorttia tarpeeksi pitkälle näyttääkseen, siirtyvätkö yhteistyötottumukset työhön ilman työkalua.
+- **Agenttitutkimukset mittaavat yhtä paljon käsitystä kuin käyttäytymistä.** Wiss ym. raportoivat, mitä opiskelijat sanoivat ryhmädynamiikasta; Roberts ym. koodasivat, mitä ryhmät tekivät. Lue ne erilaisina väitteinä.
 
 ## Minne seuraavaksi
 
-[[group-work-ai]] kattaa AI:n käsittelyn ryhmä- ja yhteistyötehtävissä, mukaan lukien järjestäminen ja arviointi. [[collaborative-learning|Yhteistoiminnallinen oppiminen]] kantaa taustatutkimuksen siitä, mikä tekee ryhmätyöstä tuottavaa, ja [[metacognition|metakognitio]] sekä [[self-regulated-learning|itsesäätelyoppiminen]] kattavat yksilön kyvyt, joihin ryhmäprosessi nojaa. [[online-teaching-and-learning|Verkko-opetus ja -oppiminen]] kattaa etäkontekstin, [[pedagogical-patterns|pedagogiset kuviot]] toistuvat suunnittelumallit, joita nämä tehtävät käyttävät, ja [[asynchronous-online-courses-ai|asynkroniset verkkokurssit]] muodon, jossa tekoälyn käyttö katoaa nopeimmin näkyvistä.
+[[group-work-ai]] on kumppanisivu: se muuttaa yllä olevan mekanismin toimeksiannon sanamuodoksi, palautettavaksi tekoälyn käyttöilmoitukseksi, jakamista vastustavaksi vaiheistukseksi ja arviointikriteerien riveiksi. [[collaborative-learning|Yhteistoiminnallinen oppiminen]] kantaa taustatutkimuksen siitä, mikä tekee ryhmätyöstä tuottavaa, [[metacognition|metakognitio]] ja [[self-regulated-learning|itsesäätelyoppiminen]] kattavat ne yksilön kyvyt, joihin ryhmä nojaa, ja [[online-teaching-and-learning|Verkko-opetus ja -oppiminen]] sekä [[asynchronous-online-courses-ai|asynkroniset verkkokurssit]] kattavat muodon, jossa tekoälyn käyttö katoaa näkyvistä nopeimmin.

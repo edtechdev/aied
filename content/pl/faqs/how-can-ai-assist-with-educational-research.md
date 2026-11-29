@@ -38,7 +38,7 @@ Krótka odpowiedź na to spotkanie: SI może przejąć wyszukiwanie, pierwsze pr
 
 **2.** Automatyzację skierować na przesiewanie. Ekstrakcję danych, uzgadnianie i syntezę zostawić ludziom.
 
-**3.** Ustalić księgę kodową i rubrykę, zanim zautomatyzowane przejście dotknie danych.
+**3.** Ustalić księgę kodową i [[rubrics|rubrykę]], zanim zautomatyzowane przejście dotknie danych.
 
 **4.** Zdecydować, co znaczy weryfikacja i kto ją podpisuje. Zgodność między modelem a koderem jest miarą podobieństwa, a nie wynikiem jakości.
 
@@ -66,7 +66,6 @@ Delegowanie może być drobniejsze niż wszystko albo nic. [[agreement-not-quali
 
 Modelowanie tematyczne może rozszerzyć tę strukturę bez przejmowania interpretacji. [[ober-prompt-engineering-interview-transcripts-2026|Ober, Courey i Flor (2026)]] połączyli kodowanie ugruntowane, osadzenia SentenceBERT grupowane algorytmem Affinity Propagation i etykietowanie przez GPT-4 na sześciu grupach fokusowych z 13 nauczycielami. Ludzki przegląd odrzucił 18 klastrów komunikacyjnych i 16 klastrów kompetencji cyfrowych jako wypełniacz konwersacyjny, zostawiając 14 i 16 znaczących klastrów; ChatGPT-4o i Copilot zgadzały się co do 33,3% i 43,8% etykiet, przy podobieństwie kosinusowym 0,835-0,880, a ludzki przegląd nie znalazł wyraźnych halucynacji. To wypracowany potok, a nie porównanie: nie ma ramienia wyłącznie ludzkiego ani wyłącznie SI, a 13 nauczycieli nie ustala uogólnialności. Służy do zobaczenia podziału pracy, a nie jako dowód, że hybryda bije alternatywy.
 
-
 ## Zdecydować, co znaczy weryfikacja i kto ją podpisuje
 
 Wysoka zgodność między modelem a ludzkim koderem bywa raportowana tak, jakby ustalała poprawność. Nie ustala. [[agreement-not-quality-llm-coding-verification|Liu i in. (2026)]] zlecili niezależnemu ekspertowi ocenę 855 par zestawów kodów bez dostępu do źródła. Zgodność człowiek-[[llm|LLM]] (średni Jaccard 0,30) była wyraźnie niższa niż zgodność człowiek-człowiek (0,52), a mimo to weryfikator na ślepo preferował kodowanie ludzi i maszyn w stopniu nieodróżnialnym (51,5% wobec 48,5%, p = 0,537). W niektórych przypadkach ludzki konsensus kodował wspólną stronniczość, którą weryfikator odrzucił na rzecz modelu.
@@ -83,7 +82,7 @@ Weryfikacja referencji to miejsce, w którym staje się to niepodlegające negoc
 
 Automatyczne funkcje pomiarowe mogą wyglądać precyzyjnie i predykcyjnie, pozostając nieprzejrzyste. [[ai-methodologies-science-education-research-2026|Martin i in.]] ujmują to za pomocą problemu pomiaru nomicznego Changa: zmierzenie wielkości wymaga prawa wiążącego ją z czymś obserwowalnym, a tego prawa nie da się sprawdzić bez uprzedniego poznania tej wielkości. Funkcje pomiarowe wyprowadzone przez SI wyłaniają się z danych treningowych i optymalizacji, a nie z badacza, więc praca nad [[explainable-ai|wyjaśnialnością]] ma znaczenie dla pokazania, czy model śledzi rozumienie semantyczne, czy tylko słowa kluczowe.
 
-Porażka jest konkretna. W [[zhang-platform-scores-miss-ai-teaching-agents-2026|ocenie ośmiu agentów nauczających opartych na SI]] agent sklasyfikowany na trzecim miejscu przez własny wynik platformy zajął ostatnie miejsce na rubryce zwalidowanej przez ekspertów. Niezgodność człowiek-maszyna jest systematyczna, a nie losowa, a operacjonalizacja rubryki często waży więcej niż kunszt promptu ([[machines-misread-pedagogical-quality|Tseng i in., 2026]]). Zanim wynik automatyczny stanie się narzędziem pomiaru, trzeba go zwalidować wobec miary powiązanej ze zdolnością, którą zamierza się badać. Same miary są omówione w [[evaluating-ai-interventions-methods]].
+Porażka jest konkretna. W [[zhang-platform-scores-miss-ai-teaching-agents-2026|ocenie ośmiu agentów nauczających opartych na SI]] agent sklasyfikowany na trzecim miejscu przez własny wynik platformy zajął ostatnie miejsce na rubryce zwalidowanej przez ekspertów. Niezgodność człowiek-maszyna jest systematyczna, a nie losowa, a operacjonalizacja rubryki często waży więcej niż kunszt promptu ([[machines-misread-pedagogical-quality|Tseng i in., 2026]]). Zanim wynik automatyczny stanie się narzędziem pomiaru, trzeba go zwalidować wobec miary powiązanej ze zdolnością, którą zamierza się badać. Same miary są omówione w [[evaluating-ai-interventions-methods|jakich miar]].
 
 ## Napisać sekcję metod tak, by osoba z zewnątrz mogła ją przeaudytować
 
@@ -107,7 +106,7 @@ Zdefiniować kryteria z góry i trzymać je widoczne. Małe badanie lokalne nie 
 
 Raportować rolę SI, przeprowadzoną weryfikację i ograniczenia projektu z jednym kursem i jednym badaczem. Opis przebiegu pracy nie jest wynikiem o skuteczności.
 
-Traktować symulowanie kohorty jako opcję zaawansowaną, a nie domyślną. Symulowani uczący się pokrywają zwykle najłatwiejszy kwadrant rzeczywistych zachowań studentów i rzadko są walidowani po użyciu ([[simulating-students|symulowanych studentów]]). Warto przeczytać [[making-simulated-students-behave-like-learners]], zanim zaufa się werdyktowi [[simulation|symulatora]].
+Traktować symulowanie kohorty jako opcję zaawansowaną, a nie domyślną. Symulowani uczący się pokrywają zwykle najłatwiejszy kwadrant rzeczywistych zachowań studentów i rzadko są walidowani po użyciu ([[simulating-students|symulowanych studentów]]). Warto przeczytać [[making-simulated-students-behave-like-learners|jak sprawić, by symulowany student zachowywał się jak prawdziwy uczący się?]], zanim zaufa się werdyktowi [[simulation|symulatora]].
 
 ## Co badacze rozumieją tu błędnie
 
@@ -129,7 +128,7 @@ SI zdejmuje pracę z projektu. Studium przypadku z 115 dni wykazało, że delego
 
 **„Nie możemy przeaudytować modelu własnościowego, więc nie ma czego raportować.”** PRISMA-LLM prosi o ujawnienie implementacji jako poziom odrębny od głębokości ewaluacji. System, wersja, prompty, to, co sprawdzili ludzie, i miejsce porażki są raportowalne także dla modelu zamkniętego.
 
-**„Komisja etyczna nigdy tego nie zatwierdzi.”** Dostęp do modeli był własnościowy w 84,1% zbadanych prac, co znaczy, że teksty studentów zwykle opuszczają instytucję. Warto zbierać tylko to, czego wymaga cel edukacyjny, sprawdzić, czy dane uczących się trenują modele dostawcy, i preferować dane lokalne lub syntetyczne tam, gdzie wrażliwość jest wysoka. [[equity-ethics-pedagogical-safety-research]] omawia obowiązki w pełnym zakresie.
+**„Komisja etyczna nigdy tego nie zatwierdzi.”** Dostęp do modeli był własnościowy w 84,1% zbadanych prac, co znaczy, że teksty studentów zwykle opuszczają instytucję. Warto zbierać tylko to, czego wymaga cel edukacyjny, sprawdzić, czy dane uczących się trenują modele dostawcy, i preferować dane lokalne lub syntetyczne tam, gdzie wrażliwość jest wysoka. [[equity-ethics-pedagogical-safety-research|Jak badania nad SI w edukacji powinny uwzględniać równość, dostępność, prywatność, etykę]] omawia obowiązki w pełnym zakresie.
 
 **„To będzie wolniejsze niż zrobienie tego ręcznie.”** W małym projekcie często tak jest. Argument za tym rozwiązaniem opiera się na skali, a argument przeciw przecenianiu go opiera się na tej samej relacji z 115 dni.
 
@@ -147,4 +146,4 @@ SI zdejmuje pracę z projektu. Studium przypadku z 115 dni wykazało, że delego
 
 ## Dokąd dalej
 
-Pytania towarzyszące to [[evaluating-ai-interventions-methods]] o tym, jak mierzyć interwencję, [[reporting-interpreting-aied-research]] o raportowaniu systemu i własnego użycia SI oraz [[research-gaps-aied]] o tym, gdzie literatura jest cienka. [[equity-ethics-pedagogical-safety-research]] obejmuje dane studentów, a [[ai-assisted-educational-research|badania edukacyjne wspierane przez SI]] to pełna strona pojęcia, na której opiera się ta strona.
+Pytania towarzyszące to [[evaluating-ai-interventions-methods|jakich miar]] o tym, jak mierzyć interwencję, [[reporting-interpreting-aied-research|jakie są najlepsze praktyki raportowania i interpretowania badań nad SI w edukacji?]] o raportowaniu systemu i własnego użycia SI oraz [[research-gaps-aied|jakie są istotne luki w literaturze naukowej o SI w edukacji?]] o tym, gdzie literatura jest cienka. [[equity-ethics-pedagogical-safety-research|Jak badania nad SI w edukacji powinny uwzględniać równość, dostępność, prywatność, etykę]] obejmuje dane studentów, a [[ai-assisted-educational-research|badania edukacyjne wspierane przez SI]] to pełna strona pojęcia, na której opiera się ta strona.

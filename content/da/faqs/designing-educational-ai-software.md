@@ -2,15 +2,16 @@
 title: "Hvad er bedste praksis og tips til at designe effektiv pædagogisk AI-software?"
 created: "2026-08-25T09:20:00-04:00"
 connected_faqs: [developing-ai-tutor, designing-ai-into-learning, making-ai-better-at-supporting-learning]
+connected_podcasts: [friction-is-your-friend]
 weight: 64
 audience: [educational technology developers, software developers, instructional designers]
 foundations: [learning-design]
 ethics: [accessibility, equity-in-ai-education, pedagogical-safety]
 technology: [edtech-platform]
-updated: "2026-11-08T04:01:00-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 type: faq
 translation_of: faqs/designing-educational-ai-software
-source_updated: "2026-11-04T09:40:00-05:00"
+source_updated: "2026-11-20T07:39:42-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
@@ -30,7 +31,7 @@ Svaret er snævrere, end de fleste produktspecifikationer antager. Pædagogisk A
 
 **1.** Skriv ned, hvad systemet beslutter, og hvad en lærer beslutter. Den grænse bliver arkitekturen.
 
-**2.** Evaluer fagligt opmærksom interaktion over flere ture mod en rigtig [[curriculum-design|læseplan]], ikke enkelte prompter mod en generisk sikkerhedsrubrik.
+**2.** Evaluer fagligt opmærksom interaktion over flere ture mod en rigtig [[curriculum-design|læseplan]], ikke enkelte prompter mod en generisk [[rubrics|sikkerhedsrubrik]].
 
 **3.** Forankr svarene i godkendt indhold, og hold verifikationskomponenten adskilt fra den samtalende komponent.
 
@@ -99,7 +100,6 @@ Et godt søgeindeks betyder, at indholdet er håndteret. EduGuard parrer søgnin
 Læreren er reserveplanen. Alle seks lærere i designstudiet bad om logning, alarmer og overstyring som en betingelse for professionelt ansvar. En supportbillet er ikke en overstyring.
 
 Velbehag er en erstatning for pasform. I en spørgeskemaundersøgelse med 405 desigestuderende ([[chu-design-students-ai-agent-tam-ttf-2026|Chu og Liu (2026)]]) havde opgave-teknologi-pasform sin egen vej til holdning (β = 0,224) ved siden af [[technology-acceptance-model|oplevet anvendelighed]], og opgavens karakteristika drev pasformen mere end værktøjets karakteristika (β = 0,322 mod 0,266). Oplevet fornøjelse hævede brugervenligheden og gjorde intet for anvendeligheden (β = −0,033, p = 0,483). Glæde er værd at bygge, men den erstatter ikke at matche funktionerne til opgavens trin.
-
 
 Tilgængelighed er en senere opgave. Den står i specifikationen, eller den bliver en omskrivning, og genereret alt-tekst og undertekster skal stadig have et menneskeligt tjek.
 

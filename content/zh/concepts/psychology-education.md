@@ -21,6 +21,7 @@ source_updated: "2026-11-24T18:20:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 connected_concepts: [social-sciences-education, humanities-education, ai-literacy, assessment-validity, feedback, self-efficacy, student-ai-interaction]
 connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses]
+connected_resources: [integrating-generative-ai-in-psychology-courses]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -71,7 +72,7 @@ connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudi
 
 知识与判断：[[mental-health-literacy-students-llms-2026|Richter 及同事]]让 150 名心理学专业学生对 30 条心理健康陈述进行分类，并把结果与四个大语言模型各 80 次运行的结果相比较；[[reed-ai-literacy-ethical-judgment-scenarios-2026|Reed 及同事]]用六个情境检验[[ai-literacy|人工智能素养]]能否预测 531 名本科生应用层面的伦理判断。
 
-倾向：[[critical-genai-use-predictors|Hefter、Paaßen 与 Berthold]]发现批判性的 GenAI 使用由知识预测，而知识既通过[[self-report-measures|自我报告]]也通过客观测验来测量。认识取向与智识价值观承载了其余部分；[[hu-psychological-predictors-continued-chatgpt-use-2026|Hu]]发现持续使用由[[trust]]与学业[[self-efficacy|自我效能]]中介，而[[anxiety-and-stress|人工智能焦虑]]削弱了第一段路径；[[hawkins-feedback-literacy-ai-essay-writing|Hawkins 及同事]]在一项模拟的人工智能辅助写作任务中发现，反馈素养是论文成绩唯一的显著预测因子（β = 0.46）。
+倾向：[[critical-genai-use-predictors|Hefter、Paaßen 与 Berthold]]发现批判性的 GenAI 使用由知识预测，而知识既通过[[self-report-measures|自我报告]]也通过客观测验来测量。认识取向与智识价值观承载了其余部分；[[hu-psychological-predictors-continued-chatgpt-use-2026|Hu]]发现持续使用由[[trust|信任]]与学业[[self-efficacy|自我效能]]中介，而[[anxiety-and-stress|人工智能焦虑]]削弱了第一段路径；[[hawkins-feedback-literacy-ai-essay-writing|Hawkins 及同事]]在一项模拟的人工智能辅助写作任务中发现，反馈素养是论文成绩唯一的显著预测因子（β = 0.46）。
 
 使用：[[burke-ai-proliferation-college-students-replication-2026|Burke 及同事]]调查了五所大学的 991 名本科生，发现大学阶段的使用率为 81%，学习取代写作成为最常见的任务，而 30.2% 把人工智能使用称为作弊的学生仍然在使用它。
 
@@ -83,9 +84,9 @@ connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudi
 
 [[cognitive-offloading|认知卸载]]认为，移除努力的工具也把学习一并移除。[[productive-failure|有效失败]]认为，答案之前的挣扎才是教学发生之处。[[scaffolding|支架]]认为，帮助必须被安排并被撤除，而不只是被提供。一项研究可以引用这全部三者，却仍然设计出一个不满足其中任何一个的工具，这就是理论应当放在方法部分而非引言部分的原因。
 
-此处反复出现的框架是个体认知类的：[[self-regulated-learning|自我调节学习]]与[[metacognition|元认知]]、自我效能、用于动机的[[self-determination-theory|自我决定理论]]，以及经由其[[feedback-literacy|素养]]变体出现的[[feedback]]。上一节的研究是这一模式的典型：每一项都从这个家族取一个构念，把它作为机制来测量，并报告路径朝哪个方向走。Akkurt 是例外，也是更有意思的那一项：一个[[situated-learning|情境化]]设计，受训者在其中排练一项实践，而非习得一个命题。
+此处反复出现的框架是个体认知类的：[[self-regulated-learning|自我调节学习]]与[[metacognition|元认知]]、自我效能、用于动机的[[self-determination-theory|自我决定理论]]，以及经由其[[feedback-literacy|素养]]变体出现的[[feedback|反馈]]。上一节的研究是这一模式的典型：每一项都从这个家族取一个构念，把它作为机制来测量，并报告路径朝哪个方向走。Akkurt 是例外，也是更有意思的那一项：一个[[situated-learning|情境化]]设计，受训者在其中排练一项实践，而非习得一个命题。
 
-有两项局限值得说明。理论通常被作为框架输入，而很少被拿来与对手理论对质，这正是[[theory-development-aied|人工智能教育中的理论发展]]所记录的弱点。而个体的分析单元本身有争议：[[sociocultural-learning|社会文化]]与[[activity-theory-aied|活动理论]]的解释连同[[distributed-cognition|分布式认知]]，把学习定位在房间里而非头脑中，这改变了聊天机器人在做什么。[[learning-theories|学习理论]]持有这张地图，而[[cognitive-psychology]]持有这些研究大多预设的那套机制。
+有两项局限值得说明。理论通常被作为框架输入，而很少被拿来与对手理论对质，这正是[[theory-development-aied|人工智能教育中的理论发展]]所记录的弱点。而个体的分析单元本身有争议：[[sociocultural-learning|社会文化]]与[[activity-theory-aied|活动理论]]的解释连同[[distributed-cognition|分布式认知]]，把学习定位在房间里而非头脑中，这改变了聊天机器人在做什么。[[learning-theories|学习理论]]持有这张地图，而[[cognitive-psychology|认知心理学]]持有这些研究大多预设的那套机制。
 
 当一篇论文说"支架"或"批判性思维"时，问清它指的是哪个理论的版本：这个词在每一处所做的工作都不同。
 

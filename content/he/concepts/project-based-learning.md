@@ -26,6 +26,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [problem-based-learning, active-learning, experiential-learning, collaborative-learning, educational-robotics, game-based-learning, computational-thinking, higher-ed, pedagogy, arts-and-media-education]
 connected_articles: [chen-pbl-pjbl-genai-meta-analysis-2026, pbl-structural-conditions-ai-2026, genai-counter-learner-groupthink-2025, bots-blocks-project-based-robotics-education-2026, game-based-gamified-robotics-education-review-2026, genai-literacy-training-teacher-education-dbr-2026, roboblockly-conversational-block-robotics-ct-2026, white-wu-robotics-ai-education-2026, educational-robotics-pathways-2026, tsingidou-ct-robotics-kindergarten-2026, creative-project-approach-ai-early-childhood-2025, spec-driven-development-ai-agents-sdpbl-2026, ai-ive-pbl-vocational-design-creativity-2026]
+connected_faqs: [ai-help-hurt-collaborative-learning]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -59,7 +60,7 @@ PBL קשורה קשר הדוק ל[[active-learning|למידה פעילה]], ל[[
 - **PBL תוכנה נתמכת סוכני בינה מלאכותית:** [[spec-driven-development-ai-agents-sdpbl-2026|Tanaka et al. (2026)]] הטמיעו Spec-Driven Development עם [[agentic-ai|סוכני בינה מלאכותית]] בקורס PBL תוכנה קבוצתי לתואר ראשון, וחילקו את הפרויקטים לשלבי חקירה, תכנון, יישום ובחינה, בצימוד עם בדיקות הבנה בהנחיית המרצה.
 - **סטודיו VR סוחף עם סוכן הוראה מוטמע:** [[ai-ive-pbl-vocational-design-creativity-2026|Jin et al. (2026)]] מפרטים את מודל ה-**AI-IVE-PBL** ל[[design-education|חינוך עיצוב מקצועי]], ומצרפים ל-PBL סביבה וירטואלית סוחפת מבוססת בינה מלאכותית (משקפות [[virtual-and-augmented-reality|VR]] בתוספת עוזר הוראה המבוסס [[llm|מודל גדול]]). האילוצים המקובלים של PBL ללומדים מקצועיים — ציוד מוגבל, תרחישים שקשה לשכפל, [[scaffolding|פיגום]] מורה מעוכב — נספגים באמצעות הסוחפות וסוכן בזמן המפגש, והמודל מוצג כמעגל בעל חמישה שלבים (גילוי, חזון, מידול, תקשורת, עידון) עם שחקן וארטיפקט מוגדרים לכל שלב, מונע על ידי שיח מתמשך לפיתוח רעיונות. בניסוי quasi-ניסוי בן 12 שבועות (n = 63) העלתה התנאי את יכולת העיצוב ויכולת היצירתיות, והגביר את ה[[student-engagement|מעורבות]] הקוגניטיבית וההתנהגותית, תוך שהשאיר את חידוש הרעיונות (חשיבה חדשנית) ואת המעורבות הרגשית ללא שינוי — תזכורת שהחלקים העיצוביים-והרעיוניים בערכו של פרויקט אינם זזים יחד.
 
-PBL מתחברת ל[[active-learning]], ל[[experiential-learning]], ל[[collaborative-learning]], ל[[educational-robotics]], ל[[game-based-learning]], ל[[computational-thinking]], ולפדגוגיית [[higher-ed]]/[[k-12]].
+PBL מתחברת ל[[active-learning|למידה פעילה]], ל[[experiential-learning|למידה חווייתית]], ל[[collaborative-learning|למידה שיתופית]], ל[[educational-robotics|רובוטים בחינוך]], ל[[game-based-learning|למידה מבוססת משחק]], ל[[computational-thinking|חשיבה חישובית]], ולפדגוגיית [[higher-ed|השכלה גבוהה]]/[[k-12|חינוך גן ותיכון]].
 
 - **PBL תומכת בלמידת רובוטיקה מונעת בינה מלאכותית.** [[educational-robotics-pathways-2026|מחקר Pathways]] מראה שתכניות רובוטיקה+בינה מלאכותית מבוססות-פרויקטים מאפשרות לתלמידי תיכון ללמוד באמצעות עיסוק בפרקטיקה מעולמת-המציאות, בעיצוב ובביטוי יצירתי משחקי.
 

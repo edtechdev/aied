@@ -1,10 +1,12 @@
 ---
 title: "我如何撰写课程人工智能政策并向学生说明？"
 created: "2026-09-22T19:42:07-04:00"
-updated: "2026-11-15T15:44:17-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 weight: 70
 type: faq
 foundations: [academic-integrity, framing-ai-use-for-students, reducing-ai-misuse]
+connected_podcasts: [design-dont-detect]
+connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
 assessment: [assessment]
 ethics: [ai-use-disclosure]
 research_method: [literature review, survey]
@@ -12,7 +14,7 @@ audience: [instructors, curriculum designers]
 level: [higher ed, secondary]
 methods: [qualitative-research]
 institutions: [educational-policy-ai]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:49:27-05:00"
 translation_of: faqs/course-ai-policy
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
@@ -147,7 +149,7 @@ Chirikov 发现的学科与任务层面的巨大差异，支持这样一种框�
 
 **“学生反正会藏起来。”** 有些人会，而设计问题是你的规则在诱惑哪些学生。威慑通过的是检测器在隐瞒使用与正当工作之间的**区分度**，而不是它的原始查出率。当额外灵敏度带来的新假阳性多于新真阳性时，**更强的监控会让隐瞒变得相对更有吸引力**，因为诚实的学生比隐藏的用户更快被惩罚。许可和披露是两个不同的杠杆：许可移动可接受使用的边界，披露改变可见性。诊断你的任务在哪里把学生拉向隐瞒，并针对那个学生设计。
 
-**“我不想禁掉我检测不了的工具。”** 你不必禁。禁止是四种设计反应之一，另外三种是监控、带披露的允许使用，以及重新设计。重新设计改变任务奖励什么，而如果评分细则仍然主要给最终成品打分，它就只是装饰。[[teaching-intro-ai-course-redesign-bill-of-rights-2026|Pisan（2026）]]把层次讲得很明白：[[cs-education|入门编程]]课禁止 AI，因为把最初的循环外包出去，就移除了正在教的东西；数据结构课的项目鼓励使用（允许 Copilot），但笔试禁止；高年级系统课把 AI 当作学习与复习的辅助；而在 AI 课程本身，AI 是**必需的**，其中一个边界承担了大部分重量。模型可以写代码，反思必须用学生自己的声音。考试被完全取消，评价转移到模型无法悄悄代笔的工作上。
+**“我不想禁掉我检测不了的工具。”** 你不必禁。禁止是四种设计反应之一，另外三种是监控、带披露的允许使用，以及重新设计。重新设计改变任务奖励什么，而如果[[rubrics|评分细则]]仍然主要给最终成品打分，它就只是装饰。[[teaching-intro-ai-course-redesign-bill-of-rights-2026|Pisan（2026）]]把层次讲得很明白：[[cs-education|入门编程]]课禁止 AI，因为把最初的循环外包出去，就移除了正在教的东西；数据结构课的项目鼓励使用（允许 Copilot），但笔试禁止；高年级系统课把 AI 当作学习与复习的辅助；而在 AI 课程本身，AI 是**必需的**，其中一个边界承担了大部分重量。模型可以写代码，反思必须用学生自己的声音。考试被完全取消，评价转移到模型无法悄悄代笔的工作上。
 
 **“我机构的政策已经涵盖这些了。”** 比你想的少。落差是双向的：92% 的课程大纲给出明确指南，本地规则会偏离机构指南，而只有 47 所机构的两个层面都能被检出。采购、数据和审查周期属于[[institutional-ai-policy|《我们如何撰写并实施机构人工智能政策？》]]，但课堂层面的转译是你的。Nash 与 Burriss 的结论是，机构必须让教师既能采纳也能抵制，并配上那些让一位教师可以拒绝某种具体 AI 用法、而不被说成落伍的指导和[[educational-development|专业发展]]。他们参与者的技术决定论与他们自己的[[pedagogy|教学法]]承诺相矛盾。机构政策不是你为自己的判断找的挡箭牌。
 
@@ -167,4 +169,4 @@ Chirikov 发现的学科与任务层面的巨大差异，支持这样一种框�
 
 ## 接下来可以去哪里
 
-治理、数据政策、采购和审查周期属于[[institutional-ai-policy|《我们如何撰写并实施机构人工智能政策？》]]；机构与学区强制性的规则在[[educational-policy-ai]]和[[governance]]里。把任务重建到“成绩仍然支撑得住一个可辩护的推断”，在[[redesign-assessment-ai-era]]；执行一侧的论证在[[reduce-ai-cheating]]，检测器的决定在[[should-we-use-ai-detectors]]，标签方案在[[ai-assessment-scale-reform]]。
+治理、数据政策、采购和审查周期属于[[institutional-ai-policy|《我们如何撰写并实施机构人工智能政策？》]]；机构与学区强制性的规则在[[educational-policy-ai|教育人工智能政策]]和[[governance|AI 治理]]里。把任务重建到“成绩仍然支撑得住一个可辩护的推断”，在[[redesign-assessment-ai-era|我该如何重新设计评价，使成绩仍然能够可靠地说明学生知道什么、能做什么？]]；执行一侧的论证在[[reduce-ai-cheating|我怎样才能减少课程中的人工智能作弊？]]，检测器的决定在[[should-we-use-ai-detectors|我们应当使用人工智能检测工具吗？]]，标签方案在[[ai-assessment-scale-reform|Perkins et al. (2026)]]。

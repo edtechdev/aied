@@ -29,7 +29,7 @@ ai_assist:
 
 En ansøgningsfrist er otte dage væk, og baggrundsafsnittet mangler én sætning om, hvad dette felt endnu ikke ved. Eller en kollega har fortalt et udvalg, at AI-vejledning hæver præstationerne, med henvisning til et toårigt eksperiment på 18 mellemskoler, og du er den, der skal sige, hvad den undersøgelse kan bære. Eller du vælger emne til en afhandling, og hver version af spørgsmålet ser ud til at være undersøgt allerede.
 
-De huller, der betyder noget, handler om styrke, specificitet og anvendelighed. AI kan udføre pædagogiske opgaver; de åbne spørgsmål er, om et bestemt design giver en varig gevinst, for hvem, gennem hvilken mekanisme og under hvilke betingelser. Den skelnen afgør to ting på dit bord: hvad du skal undersøge næste gang, og hvad du skal holde op med at påstå i mellemtiden. [[limitations-in-aied-research|Begrænsninger i AIEd-forskning]] er kataloget bag denne side. Evidens om [[intelligent-tutoring|intelligente vejledningssystemer]], prædiktiv [[learning-analytics|læringsanalytik]], [[generative-ai|generativ AI]] og autonome agenter kan heller ikke udskiftes med hinanden, og forskning i at bruge AI til at understøtte læring er noget andet end forskning i at lære folk om AI, sådan som oversigten [[ai-education|AI i uddannelse]] forklarer.
+De huller, der betyder noget, handler om styrke, specificitet og anvendelighed. AI kan udføre pædagogiske opgaver; de åbne spørgsmål er, om et bestemt design giver en varig gevinst, for hvem, gennem hvilken mekanisme og under hvilke betingelser. Den skelnen afgør to ting på dit bord: hvad du skal undersøge næste gang, og hvad du skal holde op med at påstå i mellemtiden. [[limitations-in-aied-research|Begrænsninger]] er kataloget bag denne side. Evidens om [[intelligent-tutoring|intelligente vejledningssystemer]], prædiktiv [[learning-analytics|læringsanalytik]], [[generative-ai|generativ AI]] og autonome agenter kan heller ikke udskiftes med hinanden, og forskning i at bruge AI til at understøtte læring er noget andet end forskning i at lære folk om AI, sådan som oversigten [[ai-education|AI]] forklarer.
 
 ## Den korte version
 
@@ -71,7 +71,7 @@ Det resterende hul handler om kapabilitetsbaner, og en ekstra eftertest lukker d
 
 Stadig åbent: bidraget fra og tidspunktet for indledende uafhængige forsøg, selvforklaring, peer-input, korrigerende feedback, hints og gradvis fjernet støtte, og hvordan hver af dem samspiller med [[prior-knowledge|forudgående viden]] og opgavens sværhedsgrad.
 
-Teorihullet løber ved siden af. At navngive en [[learning-theories|læringsteori]] er ikke at teste en. En undersøgelse har brug for en teoretisk forudsigelse knyttet til en bestemt systemadfærd og en målbar læringsproces, og statistisk mediation informerer den forklaring uden at fastslå en kausal mekanisme. [[theory-development-aied|Teoriudvikling i AI i uddannelse]] og [[scaffolding]] bærer argumentet videre.
+Teorihullet løber ved siden af. At navngive en [[learning-theories|læringsteori]] er ikke at teste en. En undersøgelse har brug for en teoretisk forudsigelse knyttet til en bestemt systemadfærd og en målbar læringsproces, og statistisk mediation informerer den forklaring uden at fastslå en kausal mekanisme. [[theory-development-aied|Teoriudvikling]] og [[scaffolding]] bærer argumentet videre.
 
 ## Validér målet, før du fortolker det
 
@@ -105,7 +105,7 @@ At afgøre det kræver præstationsbaseret bedømmelse kombineret med observatio
 
 ## Rapportér, hvem resultatet udelader
 
-Resultater fra et fag, en institution, et sprog eller en bestemt [[learners|lærendepopulation]] giver sjældent tilladelse til beslutninger andre steder, et problem som syntesen [[limitations-in-aied-research|Begrænsninger i AIEd-forskning]] behandler som tilbagevendende. Hvordan effekter varierer med udviklingstrin, fag, forudgående viden, handicap, sprog og ressourcetilstande, er fortsat stort set umålt.
+Resultater fra et fag, en institution, et sprog eller en bestemt [[learners|lærendepopulation]] giver sjældent tilladelse til beslutninger andre steder, et problem som syntesen [[limitations-in-aied-research|Begrænsninger]] behandler som tilbagevendende. Hvordan effekter varierer med udviklingstrin, fag, forudgående viden, handicap, sprog og ressourcetilstande, er fortsat stort set umålt.
 
 Lighedsforskning skal også adskille adgang, færdigheder og udfald. Syntesen om det [[digital-divide|digitale skel]] er klar over, at enheder og værktøjsadgang ikke fastslår lige kapacitet til at få gavn af dem. [[school-ai-education-readiness-gaps-agency-2026|Does School-Based AI Education Narrow Readiness Gaps?]] fulgte 752 elever i det lavere gymnasium i Hongkong: huller i psykologisk parathed indsnævredes, mens forskelle i en objektiv AI-kompetencetest bestod. Alle grupper forbedredes, og uligheden blev ikke lukket. Profiler for forudgående læringsniveau var ikke tilfældigt tildelt, så deres kausale rolle er fortsat ukendt.
 
@@ -151,7 +151,7 @@ Det, der mangler, er evidens for, hvilke styringsarrangementer der gør en målb
 
 ## Gør undersøgelsen mulig at genopbygge
 
-AIED har et usædvanligt svært reproducerbarhedsproblem. Undersøgelser udelader prompts, modelversioner, indstillinger, kode og undervisningsdetaljer, og proprietære systemer kan ændre sig under eller efter en intervention. [[limitations-in-aied-research|Begrænsninger i AIEd-forskning]] dokumenterer mønstret.
+AIED har et usædvanligt svært reproducerbarhedsproblem. Undersøgelser udelader prompts, modelversioner, indstillinger, kode og undervisningsdetaljer, og proprietære systemer kan ændre sig under eller efter en intervention. [[limitations-in-aied-research|Begrænsninger]] dokumenterer mønstret.
 
 At genopbygge en undersøgelse betyder at beskrive undervisningsarrangementet så vel som modellen: læringsopgaver, indholdskilder, tilladte handlinger, grænseflade, underviserstøtte, bedømmelsesbetingelser og alt, der ændrede sig under udrulningen. At reproducere én konfiguration og teste, om dens pædagogiske princip overføres til en anden, er to separate præstationer, og rapporteringsvejledningen i [[research-methods-aied|Effektivitetsforskningsmetoder]] behandler begge.
 

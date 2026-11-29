@@ -1,13 +1,16 @@
 ---
 title: "应当如何把人工智能设计进学习体验之中？"
 created: "2026-09-22T12:00:00-04:00"
-updated: "2026-11-15T15:40:39-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 type: faq
 weight: 72
 audience: [instructional designers, instructors]
+connected_videos: [ai-adapted-learning-designer]
+connected_podcasts: [friction-is-your-friend]
+connected_faqs: [designing-educational-ai-software, developing-ai-tutor]
 foundations: [learning-design, reducing-ai-misuse]
 pedagogy: [active-learning, pedagogy, scaffolding]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:39:42-05:00"
 translation_of: faqs/designing-ai-into-learning
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
@@ -90,7 +93,7 @@ ai_assist:
 
 ## 检查对齐是否是真的
 
-[[mcinnes-salvaging-constructive-alignment-genai-2026|McInnes 及同事的话语分析]]考察了 14 份高等教育指引，警告说以效率为框架的建议——例如用生成式 AI 起草学习成果、量规和课程大纲——会产生看起来已经对齐、却忽略了建构那一半的[[assessment|对齐]]。学习成果、活动和评估被当作离散条目生成，而不是相互依存的条目。
+[[mcinnes-salvaging-constructive-alignment-genai-2026|McInnes 及同事的话语分析]]考察了 14 份高等教育指引，警告说以效率为框架的建议——例如用生成式 AI 起草学习成果、[[rubrics|量规]]和课程大纲——会产生看起来已经对齐、却忽略了建构那一半的[[assessment|对齐]]。学习成果、活动和评估被当作离散条目生成，而不是相互依存的条目。
 
 他们的补救办法是重排顺序。教育者应当足够理解建构性对齐，才能指导、质询和否决 AI 输出，然后再把其中任何一部分委派出去，因为接受一个看似合理的表面，正是教师告诫学生不要犯的那种评价失败。在使用 AI 的地方，他们主张采用受院校约束、[[rag|检索增强]]的系统，围绕本地政策与质量标准来配置，而不是用通用的、在互联网上训练出来的默认值。
 
@@ -124,4 +127,4 @@ ai_assist:
 
 ## 接下来去哪里
 
-[[learning-design|教学设计]]、[[active-learning|主动学习]]和[[scaffolding|脚手架]]承载了设计词汇。关于决定一项被设计好的活动是否能保住学习的互动层面默认设置，见[[reduce-ai-cheating]]和[[redesign-assessment-ai-era]]。[[designing-educational-ai-software]]讨论同样的原则如何约束软件本身，而[[developing-ai-tutor]]把它们转译成一个辅导系统的架构。
+[[learning-design|教学设计]]、[[active-learning|主动学习]]和[[scaffolding|脚手架]]承载了设计词汇。关于决定一项被设计好的活动是否能保住学习的互动层面默认设置，见[[reduce-ai-cheating|我怎样才能减少课程中的人工智能作弊？]]和[[redesign-assessment-ai-era|我该如何重新设计评价，使成绩仍然能够可靠地说明学生知道什么、能做什么？]]。[[designing-educational-ai-software|设计有效的教育人工智能软件有哪些最佳实践与技巧？]]讨论同样的原则如何约束软件本身，而[[developing-ai-tutor|开发有效的人工智能导师有哪些最佳实践？]]把它们转译成一个辅导系统的架构。

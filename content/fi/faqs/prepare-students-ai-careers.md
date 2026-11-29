@@ -95,7 +95,6 @@ Tukipuolella on oma riskinsä. [[shojaei-genai-dependence-critical-thinking-empl
 
 Sama logiikka pätee ennen kuin opiskelijat siirtyvät työmarkkinoille. [[diener-incentivizing-learning-ai-assisted-work-2026|Diener ym. (2026)]] mallintavat tekoälyapua sarjana, jossa taito kasvaa itsenäisen harjoittelun kautta ja heikkenee, kun työntekijät hyväksyvät tekoälyn vastaukset. Heidän mallissaan aloittelijat voivat juuttua matalalle taitotasolle ja asiantuntijat voivat menettää taitoa, vaikka tuotoksen tarkkuus pysyy korkeana, ja strategiset työntekijät voivat ratkaista itsenäisesti silloinkin, kun tekoäly on tarkempi, koska tulevalla taidolla on arvoa. Artikkeli on teoreettinen, ei interventio, mutta se terävöittää opetussuunnitelmakysymystä: aikatauluta ja palkitse itsenäistä harjoittelua sen sijaan, että olettaisit tekoälyavusteisen tuotoksen rakentavan kyvykkyyden valvoa työtä.
 
-
 Ohjelman arvioinnissa erota mittarit. Kurssisuoriutuminen, osoitettu tekoälylukutaito, harjoittelun ohjaajan arvio, työllisyystilanne ja työn laatu ovat eri tuloksia eri aikahorisonteilla, eikä yksi interventio voi osoittaa niitä kaikkia. [[ai-literacy-evidence|Tekoälylukutaidon näyttö]] -sivu on rehellinen luettelo siitä, mitä interventiotutkimukset todella tukevat.
 
 ## Käsittele urahuolta lupaamatta varmuutta

@@ -51,7 +51,7 @@ Les préjudices anticipés sont eux-mêmes documentés : dans des données suéd
 
 ## L'écart entre performance et apprentissage
 
-Le concept central, articulé dans [[genai-performance-vs-learning]], est que l'IA générative gonfle facilement la **performance** — efficacité immédiate et qualité de la production — tout en contournant souvent les traitements cognitifs et [[metacognition|métacognitifs]] profonds requis pour l'**apprentissage**. Un outil qui optimise la performance peut donc saper l'apprentissage. L'écart est désormais démontré de manière causale à l'échelle du terrain : un [[rct|essai contrôlé randomisé]] a constaté qu'une assistance par l'IA sans garde-fous élevait la performance à l'entraînement, mais réduisait les scores à un examen ultérieur sans assistance.
+Le concept central, articulé dans [[genai-performance-vs-learning|Yan (2025)]], est que l'IA générative gonfle facilement la **performance** — efficacité immédiate et qualité de la production — tout en contournant souvent les traitements cognitifs et [[metacognition|métacognitifs]] profonds requis pour l'**apprentissage**. Un outil qui optimise la performance peut donc saper l'apprentissage. L'écart est désormais démontré de manière causale à l'échelle du terrain : un [[rct|essai contrôlé randomisé]] a constaté qu'une assistance par l'IA sans garde-fous élevait la performance à l'entraînement, mais réduisait les scores à un examen ultérieur sans assistance.
 
 ## Les mécanismes du préjudice
 
@@ -89,7 +89,7 @@ La nuance pratique la plus importante est que le préjudice est **sélectif selo
 
 ## Implications et remèdes
 
-- **Les [[guardrails|garde-fous]] avant l'accès brut :** la [[prompt-engineering|rédaction d'invites]] du type « indice et non réponse » et l'[[scaffolding|étayage]] rédigé par les enseignants neutralisent l'effet de béquille (voir [[generative-ai-guardrails-harm-learning]]).
+- **Les [[guardrails|garde-fous]] avant l'accès brut :** la [[prompt-engineering|rédaction d'invites]] du type « indice et non réponse » et l'[[scaffolding|étayage]] rédigé par les enseignants neutralisent l'effet de béquille (voir [[generative-ai-guardrails-harm-learning|Bastani (2025)]]).
 - **[[assessment|La conception de l'évaluation]] :** des évaluations résistantes à l'IA et surveillées ou non assistées sont nécessaires pour révéler — et décourager — l'usage abusif.
 - **Littératie et métacognition :** l'[[ai-literacy|littératie en IA]] et la formation à l'[[self-regulated-learning|autorégulation]], qui aident les étudiants à reconnaître les régularités de recours et le coût du contournement de leur propre travail cognitif.
 

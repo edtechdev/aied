@@ -6,10 +6,10 @@ weight: 78
 foundations: [ai-literacy, educational-development, teacher-role]
 assessment: [ai-feedback-quality]
 audience: [instructors, faculty developers]
-updated: "2026-11-15T15:46:36-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 translation_of: faqs/ai-save-instructor-time
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-21T11:03:45-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ Het is donderdagavond in week acht. Drie lesplannen moeten maandag klaar zijn, d
 
 Jullie hebben het allebei over dezelfde tool. Die bespaart tijd bij het opstellen van materiaal dat u toch al van plan was te bewerken, en kost tijd zodra u hem richt op een oordeel over een bepaalde student. Of de besparing ook uw besparing wordt, hangt af van een beslissing die de meeste docenten nooit nemen: waarvoor de teruggewonnen uren bedoeld zijn.
 
-De kern voor de vergadering: besteed de eerste versie uit en houd het oordeel zelf. Lesplannen, uitgewerkte voorbeelden, discussievragen, [[formative-assessment|formatieve]] quizitems, alternatieve uitleg, de formulering van rubrics en routinematige administratieve tekst zijn werk dat u kunt specificeren, controleren en corrigeren. Leerdoelen, eindcijfers en elke beslissing over een specifieke lerende blijven bij u. Benoem wat het vrijgekomen uur oplevert, want het bewijs over tijdwinst is bewijs over waar de tijd naartoe gaat.
+De kern voor de vergadering: besteed de eerste versie uit en houd het oordeel zelf. Lesplannen, uitgewerkte voorbeelden, discussievragen, [[formative-assessment|formatieve]] quizitems, alternatieve uitleg, de formulering van [[rubrics|rubrics]] en routinematige administratieve tekst zijn werk dat u kunt specificeren, controleren en corrigeren. Leerdoelen, eindcijfers en elke beslissing over een specifieke lerende blijven bij u. Benoem wat het vrijgekomen uur oplevert, want het bewijs over tijdwinst is bewijs over waar de tijd naartoe gaat.
 
 ## De korte versie
 
@@ -47,6 +47,8 @@ Een tweede dataset in hetzelfde werk, meer dan 104.000 berichten van meer dan 15
 
 Dat is herverdeling en geen reductie: wat u van [[generative-ai|generatieve AI]] krijgt, is het verschil tussen een lege pagina en een concept dat specifiek genoeg is om tegenin te gaan.
 
+Twee trials met docentkeuzes zetten dezelfde bevinding op de klok. In 68 Engelse middelbare scholen daalde de voorbereidingstijd voor science in jaar 7 en 8 van 81,5 naar 56,2 minuten per week, een besparing van 25,3 minuten, zonder aantoonbaar kwaliteitsverlies ([[roy-chatgpt-lesson-preparation-nfer-2024|Roy et al., 2024]]). De dosis was klein en kromp: de tool dekte in de eerste vijf weken 39% van de aangemelde lessen en in de tweede 29%. Een Aila-trial in het basisonderwijs vond een planningstijd van 2,51 uur per week tegen 3,32, een vijfde minder, op een tool die 7% van de lessen bereikte en over het semester afnam ([[roy-aila-lesson-planning-teacher-choices-2026|Roy et al., 2026]]).
+
 ## Stem de taak af op wat de tool goed doet
 
 De kwaliteit is ongelijkmatig, maar volgens een patroon dat stabiel genoeg is om op te plannen. Blinde beoordelaars verkozen AI-versies van de afsluiting van lessen en van afsluitende opdrachten in 59,7% van de gevallen boven materiaal dat door professionals was ontworpen, en verkozen AI-materiaal voor inhoud van het voortgezet onderwijs in 59,2% van de gevallen. De besparing groeit bovendien waar uw vertrouwen het laagst is: lesgeven buiten uw eigen vak is het geval met de grootste kloof tussen wat de tool u geeft en wat u zelf zou hebben geschreven.
@@ -54,6 +56,8 @@ De kwaliteit is ongelijkmatig, maar volgens een patroon dat stabiel genoeg is om
 Twee categorieën gaan de andere kant op. Bij materiaal voor het basisonderwijs kregen mensen ongeveer 65% van de tijd de voorkeur als het om passendheid bij de ontwikkeling ging. Gerichte [[scaffolding|scaffolds]] voor [[multilingual-learning|meertalige]] [[learners|lerenden en leerlingen]] in het [[special-education|speciaal onderwijs]] kwamen neutraal terug in plaats van fout, wat erger is dan het klinkt, want een neutrale scaffold is er een die u vanaf het begin opnieuw opbouwt.
 
 De toets die dit voorspelt voordat u er een avond aan besteedt: kunt u de specificatie precies genoeg formuleren om de output te controleren? Een afsluitende opdracht over één leerdoel, ja. Of een alinea past bij een bepaald negenjarig kind dat twee jaar achterloopt op haar klas, nee.
+
+Training is het geval dat de twee effecten schoon scheidt. In een trial met drie armen verlaagde toegang tot ChatGPT de voorbereidingstijd met 34%, en eerdere training verlaagde die nog eens met 21%, terwijl de extra training geen extra winst opleverde in geblindeerde kwaliteitsoordelen ([[appel-genai-teacher-lesson-preparation-experiment-2026|Appel et al., 2026]]). Sneller en beter vielen uiteen: de getrainde strategie was sneller zonder beter te zijn.
 
 ## Geef het teruggewonnen uur een bestemming
 
@@ -65,11 +69,11 @@ De waarschuwing is de zin om mee naar de vergadering te nemen. Het laagste kwart
 
 ## Meet de besparing in plaats van haar te voelen
 
-Tijdwinst is het punt waarop docenten zich het betrouwbaarst in zichzelf vergissen. In drie vooraf geregistreerde studies met 2.691 deelnemers onderschatten mensen hoe vaak ze AI gebruikten en overschatten ze de tijd en inspanning die het bespaarde: ze rapporteerden taken als sneller en gemakkelijker, terwijl objectieve metingen geen verschil lieten zien. De tool eerder in een sessie gebruiken voorspelde dat men hem later meer zou gebruiken, dus de fout versterkt zichzelf binnen één middag ([[efficiency-gain-illusion-ai-overreliance]]).
+Tijdwinst is het punt waarop docenten zich het betrouwbaarst in zichzelf vergissen. In drie vooraf geregistreerde studies met 2.691 deelnemers onderschatten mensen hoe vaak ze AI gebruikten en overschatten ze de tijd en inspanning die het bespaarde: ze rapporteerden taken als sneller en gemakkelijker, terwijl objectieve metingen geen verschil lieten zien. De tool eerder in een sessie gebruiken voorspelde dat men hem later meer zou gebruiken, dus de fout versterkt zichzelf binnen één middag ([[efficiency-gain-illusion-ai-overreliance|Yu, 2026]]).
 
 Wat helpt is [[metacognition|metacognitieve]] kalibratie, en de goedkope versie daarvan is een logboek. Noteer twee weken lang begin- en eindtijden van drie terugkerende taken, één met de tool en twee zonder. Verwacht één taak met een grote echte besparing, verschillende zonder en een paar waarbij de tool een controlestap toevoegde die de winst opat.
 
-Inspanning en bekwaamheid vallen ook uiteen. Een within-subjects-studie onder 13 docenten uit het hoger onderwijs vond dat toegang tot AI de ervaren cognitieve inspanning van [[learning-design|leerontwerp]] verlaagde van een mediaan van 6,33 naar 3,33 (p = 0,004), terwijl [[prompt-engineering|prompting]]-training die daar bovenop kwam de kwaliteit van de ontwerpen niet verbeterde ([[pishtari-teacher-ai-training-learning-design-2026]]). Minder belasting op een donderdagavond is een echt voordeel. Het is geen bewijs dat de ontwerpen beter werden.
+Inspanning en bekwaamheid vallen ook uiteen. Een within-subjects-studie onder 13 docenten uit het hoger onderwijs vond dat toegang tot AI de ervaren cognitieve inspanning van [[learning-design|leerontwerp]] verlaagde van een mediaan van 6,33 naar 3,33 (p = 0,004), terwijl [[prompt-engineering|prompting]]-training die daar bovenop kwam de kwaliteit van de ontwerpen niet verbeterde ([[pishtari-teacher-ai-training-learning-design-2026|Pishtari, 2026]]). Minder belasting op een donderdagavond is een echt voordeel. Het is geen bewijs dat de ontwerpen beter werden.
 
 ## Houd leerdoelen en eindcijfers aan uw kant
 

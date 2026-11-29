@@ -44,7 +44,7 @@ Variasi internal klaster ini besar, dan literaturnya mengikutinya. Pendidikan ma
 
 ## Bagaimana AI muncul di seluruh klaster
 
-- **Dalam kewargaan, sebagai produsen kurikulum.** Sebuah analisis atas 310 rencana pelajaran yang dihasilkan AI dan ditulis melawan 53 standar kewargaan menemukan 90% menyasar objektif tingkat rendah dan 94% sama sekali tidak membawa konten multikultural ([[civic-education-ai-lesson-plans]]). Kegagalannya bukan kesalahan faktual, melainkan pedagogi bawaan: model itu mereproduksi pembacaan paling dangkal dari standar yang diberikan kepadanya.
+- **Dalam kewargaan, sebagai produsen kurikulum.** Sebuah analisis atas 310 rencana pelajaran yang dihasilkan AI dan ditulis melawan 53 standar kewargaan menemukan 90% menyasar objektif tingkat rendah dan 94% sama sekali tidak membawa konten multikultural ([[civic-education-ai-lesson-plans|Trust, 2025]]). Kegagalannya bukan kesalahan faktual, melainkan pedagogi bawaan: model itu mereproduksi pembacaan paling dangkal dari standar yang diberikan kepadanya.
 
 - **Dalam kewargaan, sebagai objek kajian.** [[nkalanga-digital-borders-civic-literacy-2026|Nkalanga (2026)]] membaca tata kelola perbatasan algoritmik di Afrika Selatan sebagai masalah literasi kewargaan, dan menurunkan lima tuntutan yang berlaku bagi apa yang perlu dipahami warga tentang keputusan negara terotomasi.
 
@@ -68,7 +68,7 @@ Bacaan jujurnya adalah klaster ini tahu lebih banyak tentang bagaimana AI dipaka
 
 Dua lainnya menguji apa yang diketahui mahasiswa psikologi dan bagaimana mereka menilai. [[mental-health-literacy-students-llms-2026|Richter dan rekan]] mengajukan 30 pernyataan kesehatan mental kepada 150 mahasiswa psikologi, dan kepada empat LLM melintasi 80 jalankan masing-masing. [[reed-ai-literacy-ethical-judgment-scenarios-2026|Reed dan rekan]] menguji apakah literasi AI memprediksi pertimbangan etis terapan melintasi 531 mahasiswa sarjana, memakai enam vignet.
 
-Sisanya adalah tentang siswa pada umumnya. [[cognitive-psychology|Psikologi kognitif]], [[developmental-psychology|psikologi perkembangan]], [[motivation|motivasi]], dan [[self-efficacy|efikasi diri]] adalah halaman tentang cara belajar bekerja, bukan tentang cara mata kuliah psikologi diajarkan. Dalam sebuah tugas esai ber-bantuan AI simulasi, literasi umpan balik adalah satu-satunya prediktor signifikan dari nilai esai (β = 0,46, p = 0,017; [[hawkins-feedback-literacy-ai-essay-writing]]).
+Sisanya adalah tentang siswa pada umumnya. [[cognitive-psychology|Psikologi kognitif]], [[developmental-psychology|psikologi perkembangan]], [[motivation|motivasi]], dan [[self-efficacy|efikasi diri]] adalah halaman tentang cara belajar bekerja, bukan tentang cara mata kuliah psikologi diajarkan. Dalam sebuah tugas esai ber-bantuan AI simulasi, literasi umpan balik adalah satu-satunya prediktor signifikan dari nilai esai (β = 0,46, p = 0,017; [[hawkins-feedback-literacy-ai-essay-writing|Hawkins (2026)]]).
 
 [[critical-genai-use-predictors|Penggunaan GenAI kritis]] diprediksi oleh pengetahuan yang diukur baik melalui laporan diri maupun tes objektif, bersama orientasi epistemik dan nilai intelektual. Psikologi juga menjadi sumber para responden. Jurusan tunggal terbesar dalam sebuah replikasi dua tahun terbaru adalah psikologi, sebanyak 300 dari 991 mahasiswa, sehingga disiplin itu menyuplai sampel bagi survei seperti itu tanpa menjadi subjeknya.
 

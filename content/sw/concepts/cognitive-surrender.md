@@ -46,7 +46,7 @@ connected_podcasts: [cognitive-offloading-and-surrender]
 
 ## Utangulizi
 
-Kujisalimisha ni mwelekeo unaosababisha kushindwa kwa kawaida zaidi katika masomo yanayosaidiwa na AI: si kutumia zana kupita kiasi, bali kulichukua neno lake kuwa kweli. Ukurasa wa [[cognitive-offloading]] unashikilia muundo wa zamani na ushahidi wake, na [[ai-misuse-learning-harm|matumizi-mabaya-ya-AI]] unashikilia orodha ya madhara. Ukurasa huu upo kwa sababu kundi tofauti la kazi sasa linajina na kupima kitu ambacho hivi viwili havikukamata kabisa.
+Kujisalimisha ni mwelekeo unaosababisha kushindwa kwa kawaida zaidi katika masomo yanayosaidiwa na AI: si kutumia zana kupita kiasi, bali kulichukua neno lake kuwa kweli. Ukurasa wa [[cognitive-offloading|kupunguza mzigo wa kiakili]] unashikilia muundo wa zamani na ushahidi wake, na [[ai-misuse-learning-harm|matumizi-mabaya-ya-AI]] unashikilia orodha ya madhara. Ukurasa huu upo kwa sababu kundi tofauti la kazi sasa linajina na kupima kitu ambacho hivi viwili havikukamata kabisa.
 
 Vitu vitatu vinatofautisha kujisalimisha. Ni kuhusu *hukumu*, si juhudi: mwanafunzi anaweza kutumia muda mwingi [[prompt-engineering|kutoa ilani]], kubadilisha umbo na kuboresha matokeo bila kuwaomba hata mara moja kigezo chake mwenyewe cha kama matokeo ni mazuri. Mara nyingi *haonekani kwa mwanafunzi*: ishara ambayo kwa kawaida inahudhuria juhudi — kusita, kutokuwa na uhakika, hisia ya kutokujua bado — inakatwa kwa njia fupi na maandishi yanayotiririka. Na *haitatuliwi kwa uaminifu na mazoezi peke yake*, ambayo ni mahali ambapo ushahidi unapata mwelekeo.
 
@@ -56,7 +56,7 @@ Hakuna kati ya haya matatu ni kushindwa kama [[deskilling|kupoteza ujuzi]], amba
 
 | Construct | Swali la msingi | Mbinu ya kawaida ya madhara | Mahali unapopimwa |
 | --- | --- | --- | --- |
-| [[cognitive-offloading]] | Ni kiasi gani cha kazi ya akili kimewekwa, na kimepimwa? | Mazoezi yaliyohamishwa: mwanafunzi anakwepa [[desirable-difficulties|msuguano wenye manufaa]] unaojenga ujuzi | RT na usahihi katika hali za kuwepo kwa zana dhidi ya kutokuwepo; paneli za muda wa majibu |
+| [[cognitive-offloading|kupunguza mzigo wa kiakili]] | Ni kiasi gani cha kazi ya akili kimewekwa, na kimepimwa? | Mazoezi yaliyohamishwa: mwanafunzi anakwepa [[desirable-difficulties|msuguano wenye manufaa]] unaojenga ujuzi | RT na usahihi katika hali za kuwepo kwa zana dhidi ya kutokuwepo; paneli za muda wa majibu |
 | [[ai-misuse-learning-harm|Kutegemea kupita kiasi]] | Je, uwekaji ni sugu na haujapimwa badala ya kimkakati? | Upungufu wa ujuzi, kupotea kwa motisha na uwezo binafsi, deni la ujuzi | Vipimo vya kujitangaza, data ya kumbukumbu, utendaji kwenye kazi za uhamisho bila msaada |
 | Kujisalimisha kwa kiakili | Je, [[evaluative-judgment|hukumu ya kutathmini]] ya mwanafunzi mwenyewe inashirikiwa kabla jibu kukubaliwa? | Kukubali bila ukaguzi matokeo yasiyosahihi, uaminifu uliopanda, kupotea kwa uandishi | Majaribio ambapo ushauri wa AI ni sahihi dhidi ya wenye makosa; tabia ya kupuuza na uhakiki |
 

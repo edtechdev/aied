@@ -45,7 +45,7 @@ connected_podcasts: [performance-illusion]
 
 ## Utangulizi
 
-Ukurasa huu ni kwa watu ambao lazima waamue kitu: mkufunzi anayeshangaa kama abadilishe kazi, [[administrator]] anayepima jaribio, mbunifu wa kujifunza anayejenga kozi, mtengenezaji wa programu anayeamua kipengele kinapaswa kufanya nini, au mtafiti anayeeleza matokeo kwa yeyote kati yao.
+Ukurasa huu ni kwa watu ambao lazima waamue kitu: mkufunzi anayeshangaa kama abadilishe kazi, [[administrator|wasimamizi]] anayepima jaribio, mbunifu wa kujifunza anayejenga kozi, mtengenezaji wa programu anayeamua kipengele kinapaswa kufanya nini, au mtafiti anayeeleza matokeo kwa yeyote kati yao.
 
 Tabia mbili zinafanya tofauti, na hakuna inayohitaji mafunzo ya utafiti.
 
@@ -61,7 +61,7 @@ Yaulize haya kabla ya kutumia muda, fedha, au muhula kwa kitu fulani.
 
 **1. Ililinganishwa na nini, na je, ulinganisho huo ulikuwa wa haki?** "Wanafunzi waliotumia AI walifanya vizuri zaidi ya wale ambao hawakutumia" yakuambia kitu tu ikiwa wanafunzi wengine walikuwa wanafanya kitu halisi. Kama ulinganisho ulikuwa biashara kama kawaida — au hakuna — basi matokeo yanachanganya zana pamoja na muda wa ziada, umakini wa ziada, na umaskini. Tafuta nini: **kikundi cha kudhibiti** kilichopata mbadala inayoaminika, na mgawanyo wa nasibu kwa hali mbili.
 
-**2. Walipima nini hasa?** Hapa ndipo madhai ya kusisimua mengi yanashindwa kwa utulivu. Alama za mtihani, ubora wa kazi za nyumbani, [[motivation]], mitazamo na [[student-engagement|mahusiano]] yanachanganywa katika namba moja ya "mafanikio", au kipimo cha utendaji *zana ikiwapo* kinaripotiwa kama kujifunza. Kujifunza unaotegemea zana kuwa hapo si sawa na kujifunza unaodumu. Tafuta nini: kipimo kilipima nini, kama kilithibitishwa kwa watu hao, na kama matokeo yalipimwa **bila** AI katika chumba.
+**2. Walipima nini hasa?** Hapa ndipo madhai ya kusisimua mengi yanashindwa kwa utulivu. Alama za mtihani, ubora wa kazi za nyumbani, [[motivation|motisha]], mitazamo na [[student-engagement|mahusiano]] yanachanganywa katika namba moja ya "mafanikio", au kipimo cha utendaji *zana ikiwapo* kinaripotiwa kama kujifunza. Kujifunza unaotegemea zana kuwa hapo si sawa na kujifunza unaodumu. Tafuta nini: kipimo kilipima nini, kama kilithibitishwa kwa watu hao, na kama matokeo yalipimwa **bila** AI katika chumba.
 
 **3. Nani waliichunguzwa, ni wangapi, na kwa muda gani?** Wanafunzi thelathini katika kozi moja ni ishara, si matokeo. Uingiliaji wa wiki nne hauwezi kukuambia kuhusu mwaka. Na utafiti wa wanafunzi wasio kama wako bado unafaa — ni dhana kuhusu mpangilio wako, si utabiri. Tafuta nini: ukubwa wa sampuli, jinsi washiriki walivyovutiwa, eneo moja, muda, na kama kikundi kidogo chochote kilikuwa kikubwa vya kutosha kuchanganuliwa.
 
@@ -122,7 +122,7 @@ Vipimo vileile vinageuka kuwa mahitaji ya ubuni, na kurasa za tathmini za hifadh
 - **Pima hali isiyosaidiwa.** Kama matokeo yako ni kujifunza, jumuisha kazi iliyokamilika bila zana; utendaji uliosaidiwa peke yako unakupotosha kadiri unavyowapotosha wanunuzi wako.
 - **Ripoti jinsi hukumu zako za otomatiki zilivyothibitishwa** — kiwango cha dhahabu, lengo la kusanidiwa, nani aliamua kutokubaliana — na uripoti kama uaminifu badala ya ubora.
 - **Taja toleo na tarehe** katika dai lolote la ufanisi, kwa sababu toleo lako linalofuata linalibadilisha.
-- **Onyesha vizuizi:** gharama kwa mwanafunzi, [[accessibility]], usimamizi wa data, na kinachotokea kwa wanafunzi katika kiwango cha bure. Ona [[ai-use-disclosure|Ufichuzi wa Matumizi ya AI]], [[privacy]] na [[governance]].
+- **Onyesha vizuizi:** gharama kwa mwanafunzi, [[accessibility|ufikivu]], usimamizi wa data, na kinachotokea kwa wanafunzi katika kiwango cha bure. Ona [[ai-use-disclosure|Ufichuzi wa Matumizi ya AI]], [[privacy|faragha]] na [[governance|utawala wa AI]].
 
 ## Kwa wasomaji wanaotaka ushahidi
 
@@ -136,7 +136,7 @@ Vipimo hapo juu si hekima ya watu; vinatokana na kushindwa kumerekodiwa katika f
 
 **[[assessment-validity|Uthibitisho]]** wa hukumu ya otomatiki ni sehemu ya matokeo. Makubaliano na wapimaji wa binadamu ni taarifa ya uaminifu, na kizingiti hapo juu kinaonyesha kwa nini si sawa na ubora ([[machines-misread-pedagogical-quality|mashine husoma vibaya ubora wa mbinu za kufundisha]]).
 
-**Umri wa zana ni kikomo cha daraja la kwanza.** Mapitio ya tathmini inayosaidiwa na AI yanaonyesha kuwa matokeo yake yenyewe yanaakisi toleo maalum za mifano kwa nyakati maalum, na kuwa mwendo wa uwanja unafanya akaunti yoyote ya uwezo wa mfano kuwa ya zamani inawezekana ndani ya miezi ([[ai-assisted-assessment-instruction-higher-ed-2026|Tathmini na Ufundishaji Unaosaidiwa na AI katika Elimu ya Juu]]). Zima madai kwa kizazi chao: "[[generative-ai|AI ya kizalishaji]] iliboresha X" si ya kubebeka, wakati "zana za enzi ya GPT-4, katika kazi hii, na [[scaffolding]] hii" ni.
+**Umri wa zana ni kikomo cha daraja la kwanza.** Mapitio ya tathmini inayosaidiwa na AI yanaonyesha kuwa matokeo yake yenyewe yanaakisi toleo maalum za mifano kwa nyakati maalum, na kuwa mwendo wa uwanja unafanya akaunti yoyote ya uwezo wa mfano kuwa ya zamani inawezekana ndani ya miezi ([[ai-assisted-assessment-instruction-higher-ed-2026|Tathmini na Ufundishaji Unaosaidiwa na AI katika Elimu ya Juu]]). Zima madai kwa kizazi chao: "[[generative-ai|AI ya kizalishaji]] iliboresha X" si ya kubebeka, wakati "zana za enzi ya GPT-4, katika kazi hii, na [[scaffolding|ngazi za msaada]] hii" ni.
 
 **Malengo ya benchmark husogea**, hivyo matokeo ambayo mfumo unakidhi au unashindwa leo yanaweza kupinduka na toleo linalofuata; vipimo vya kukidhi na vya kuchafua vinapaswa kuwa kando ya dai lolote linalotegemea benchmark.
 

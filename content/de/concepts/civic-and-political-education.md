@@ -33,7 +33,7 @@ connected_articles: [civic-education-ai-lesson-plans, nkalanga-digital-borders-c
 
 - Wenn eine lernende Person einen [[generative-ai|Chatbot]] fragt, ob eine politische Maßnahme verfassungskonform ist – was müsste sie wissen, um die Antwort beurteilen zu können?
 - Macht flüssige, quellenbelegt wirkende Prosa öffentliches Urteilen schwerer – oder nur schneller?
-- Wenn eine lernende Person KI nutzt, um eine Stellungnahme für eine kommunale Anhörung zu entwerfen, gehört die Urheberschaft dann zu [[academic-integrity]] oder zur politischen Bildung?
+- Wenn eine lernende Person KI nutzt, um eine Stellungnahme für eine kommunale Anhörung zu entwerfen, gehört die Urheberschaft dann zu [[academic-integrity|Akademische Integrität]] oder zur politischen Bildung?
 - Medienkompetenz lehrt Studierende, Botschaften zu analysieren. Was muss hinzukommen, bevor das für Bürgerschaft ausreicht?
 
 ## Einführung

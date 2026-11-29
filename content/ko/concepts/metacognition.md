@@ -22,12 +22,12 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, learners, self-regulated-learning, self-assessment, cognitive-offloading, scaffolding, agentic-ai, formative-assessment, ai-literacy, retrieval-spacing-interleaving, cognitive-surrender, reflection, executive-function]
-connected_articles: [clerc-ai-literacy-workshop-llm-regulation-2026, student-ai-interaction-consecutive-interpreting-2026, du-yuan-epistemic-dependence-2026, llm-interaction-depth-task-quality-recall-2026, layer-sensitive-cognitive-offloading-writing-2026, viberg-efficiency-effectiveness-srl-llm-help-seeking-2026, cui-motivation-roles-metacognitive-genai-2026, metacognitive-training-optimal-cognitive-offloading-2026, cognitive-offloading-metacognitive-review-2026, idea-framework-metacognitive-genai-2026, haiml-human-centered-ai-metacognitive-model-2026, metacognitively-discordant-completion-genai-2026, ai-metacognition-stem-review, ai-making-us-stupid, stanford-evidence-base-ai-k12-2026, ai-advice-suppresses-ikt-suspension-2026, agentic-ai-pedagogical-best-practice-2026, cognitive-offloading-speedup-illusion, lodge-loble-cognitive-offloading-2026, pedagogy-ai-mistakes, kim-ai-productive-failure-adult-2026, lukesova-clue-before-correction-2026, miles-prompt-literacy-human-centered-genai-framework-2026, ren-metacognitive-awareness-genai-reliance-2026, chen-automated-scoring-interpreting-self-regulated-learning-2026, davor-ai-supported-learning-higher-order-outcomes-2026, iqbal-human-genai-support-essay-revision-2026, wang-genai-novice-learner-learning-by-teaching-2026, melanou-genai-learning-dynamics-longitudinal-2026, alatoai-ai-learning-environments-self-regulation-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, skill-sustaining-reliance-reflective-ai-engagement-2026, dang-human-ai-collaboration-competency-2026, metacognitive-ownership-human-ai-regulation-2026, metacognitive-processes-genai-interaction-logs-2026, ai-cognitive-partner-reflective-thought-2026, karaki-think-aloud-ethical-genai-2026, metacognitive-training-ai-socratic-scaffolding-preservice-2026, braun-cognitive-dormancy-ai-affordances-2026, ai-metacognition-three-level-meta-analysis-2026, fan-metacognitive-offloading-sync-model-2026, guo-overreliance-genai-feedback-2026, xiao-metacognitive-disengagement-knowledge-innovation-2026, wilder-adhd-ai-interview-eye-tracking-2025, sidorkin-extended-executive-cognition-2025, huang-multi-agent-self-regulated-learning-cs-2026]
+connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-advice-suppresses-ikt-suspension-2026, ai-cognitive-partner-reflective-thought-2026, ai-making-us-stupid, ai-metacognition-stem-review, ai-metacognition-three-level-meta-analysis-2026, alatoai-ai-learning-environments-self-regulation-2026, braun-cognitive-dormancy-ai-affordances-2026, chen-automated-scoring-interpreting-self-regulated-learning-2026, clerc-ai-literacy-workshop-llm-regulation-2026, cognitive-offloading-metacognitive-review-2026, cognitive-offloading-speedup-illusion, cui-motivation-roles-metacognitive-genai-2026, dang-human-ai-collaboration-competency-2026, davor-ai-supported-learning-higher-order-outcomes-2026, du-yuan-epistemic-dependence-2026, fan-metacognitive-offloading-sync-model-2026, guo-overreliance-genai-feedback-2026, haiml-human-centered-ai-metacognitive-model-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, huang-multi-agent-self-regulated-learning-cs-2026, idea-framework-metacognitive-genai-2026, iqbal-human-genai-support-essay-revision-2026, karaki-think-aloud-ethical-genai-2026, kim-ai-productive-failure-adult-2026, layer-sensitive-cognitive-offloading-writing-2026, llm-interaction-depth-task-quality-recall-2026, lodge-loble-cognitive-offloading-2026, lukesova-clue-before-correction-2026, melanou-genai-learning-dynamics-longitudinal-2026, metacognitive-ownership-human-ai-regulation-2026, metacognitive-processes-genai-interaction-logs-2026, metacognitive-training-ai-socratic-scaffolding-preservice-2026, metacognitive-training-optimal-cognitive-offloading-2026, metacognitively-discordant-completion-genai-2026, miles-prompt-literacy-human-centered-genai-framework-2026, pedagogy-ai-mistakes, ren-metacognitive-awareness-genai-reliance-2026, roberts-triggers-regulation-agent-supported-collaborative-learning-2026, sidorkin-extended-executive-cognition-2025, skill-sustaining-reliance-reflective-ai-engagement-2026, stanford-evidence-base-ai-k12-2026, student-ai-interaction-consecutive-interpreting-2026, viberg-efficiency-effectiveness-srl-llm-help-seeking-2026, wang-genai-novice-learner-learning-by-teaching-2026, wilder-adhd-ai-interview-eye-tracking-2025, xiao-metacognitive-disengagement-knowledge-innovation-2026, yu-verification-without-criteria-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
-> 메타인지 — 자신의 생각에 대해 생각하는 것 — 는 [[ai-education|AI 교육]] [[research-methods-aied|연구]]의 목표이자(AI 도구가 학생들의 메타인지 능력을 기를 수 있는가?) 동시에 위험 요인입니다(AI가 과제를 대신 수행하면 메타인지 실천이 억제될 수 있습니다).([[stanford-evidence-base-ai-k12-2026]])([[scheu-mobile-chatbot-journaling-motivation-2026]])
+> 메타인지 — 자신의 생각에 대해 생각하는 것 — 는 [[ai-education|AI 교육]] [[research-methods-aied|연구]]의 목표이자(AI 도구가 학생들의 메타인지 능력을 기를 수 있는가?) 동시에 위험 요인입니다(AI가 과제를 대신 수행하면 메타인지 실천이 억제될 수 있습니다).([[stanford-evidence-base-ai-k12-2026|Walker, 2026]])([[scheu-mobile-chatbot-journaling-motivation-2026|Scheu, 2026]])
 
 ## 생각해 볼 질문들
 
@@ -39,14 +39,14 @@ connected_articles: [clerc-ai-literacy-workshop-llm-regulation-2026, student-ai-
 
 ## 들어가며
 
-교육에서의 메타인지는 학습자가 자신의 인지 과정을 자각하고, 점검하고, [[regulation]]하는 것을 뜻합니다.
+교육에서의 메타인지는 학습자가 자신의 인지 과정을 자각하고, 점검하고, [[regulation|교육에서의 AI 규제]]하는 것을 뜻합니다.
 
 - **메타인지 지식:** 자신이 무엇을 아는지, 어떤 전략을 쓸 수 있는지, 언제 그것을 써야 하는지에 대한 이해
 - **메타인지 조절:** 자신의 학습을 실시간으로 계획하고, 점검하고, 평가하는 것
 
-[[self-regulated-learning]] 틀 안에서 메타인지는 학습자가 전략을 적응하고, 혼란을 알아차리고, 적절하게 도움을 요청할 수 있게 하는 중심 메커니즘입니다.([[scheu-mobile-chatbot-journaling-motivation-2026]])
+[[self-regulated-learning|자기조절 학습]] 틀 안에서 메타인지는 학습자가 전략을 적응하고, 혼란을 알아차리고, 적절하게 도움을 요청할 수 있게 하는 중심 메커니즘입니다.([[scheu-mobile-chatbot-journaling-motivation-2026|Scheu, 2026]])
 
-메타인지는 [[reflection]]과 같은 구성개념이 아니며, 둘은 자주 혼동됩니다. 점검은 학습자가 자신의 상태에 대해 내리는 판단이며, 아무 기록 없이도 일어날 수 있습니다. 성찰은 완료된 시도를 의도적이고 문서화된 방식으로 검토하는 것이며, 그것이 산출하는 것은 검토되거나 평가될 수 있는 텍스트입니다. 둘을 분리해 두는 일은 AI가 관여할 때 가장 중요합니다. 점검 판단은 넘겨주기 어렵지만, 성찰 산출물은 모델이 만들어 낼 수 있기 때문입니다.
+메타인지는 [[reflection|성찰]]과 같은 구성개념이 아니며, 둘은 자주 혼동됩니다. 점검은 학습자가 자신의 상태에 대해 내리는 판단이며, 아무 기록 없이도 일어날 수 있습니다. 성찰은 완료된 시도를 의도적이고 문서화된 방식으로 검토하는 것이며, 그것이 산출하는 것은 검토되거나 평가될 수 있는 텍스트입니다. 둘을 분리해 두는 일은 AI가 관여할 때 가장 중요합니다. 점검 판단은 넘겨주기 어렵지만, 성찰 산출물은 모델이 만들어 낼 수 있기 때문입니다.
 
 학습자가 AI를 둘러싸고 실제로 메타인지를 어떻게 전개하는지는 도구 그 자체를 넘어선 것들에 의해 형성됩니다. [[cui-motivation-roles-metacognitive-genai-2026|Cui 등]]은 학생의 동기와 그가 취하는 상호작용 역할이 [[generative-ai|GenAI]]와의 메타인지적 [[student-engagement|참여]]를 형성한다고 밝혔습니다. 즉, AI 사용이 메타인지적으로 풍부한지는 학습자의 태도에 기술만큼이나 달려 있다는 뜻입니다. [[miles-prompt-literacy-human-centered-genai-framework-2026|Miles, Haber-Curran과 Arar(2026)]]는 그 성찰의 대상으로 [[student-ai-interaction|AI 상호작용]] 자체를 더합니다. 그들의 [[prompt-engineering|프롬프트 리터러시]] 주기의 마지막 단계는 학습자에게 이 과정이 프롬프트가 어떻게 작동하는지, 그리고 응답을 형성한 가정이 무엇이었는지에 대해 무엇을 드러내 주었는지 살피도록 요구하며, 저자됨과 비판적 판단이 발달하는 국면으로 성찰과 수정을 둡니다.
 
@@ -56,7 +56,7 @@ connected_articles: [clerc-ai-literacy-workshop-llm-regulation-2026, student-ai-
 
 ### 억제의 위험(Stanford SCALE, 2026)
 
-AI가 학생을 대신해 추론 과제 — 수학 문제 풀기, 에세이 쓰기, 코드 생성 — 를 수행하면, 학생은 자신의 이해를 점검하고 전략을 선택하는 연습을 잃습니다.([[stanford-evidence-base-ai-k12-2026]])
+AI가 학생을 대신해 추론 과제 — 수학 문제 풀기, 에세이 쓰기, 코드 생성 — 를 수행하면, 학생은 자신의 이해를 점검하고 전략을 선택하는 연습을 잃습니다.([[stanford-evidence-base-ai-k12-2026|Walker, 2026]])
 
 의존이 곧 실패는 아닙니다. [[du-yuan-epistemic-dependence-2026|Du와 Yuan(2026)]]은 AI 매개 학습을 여섯 진단 기준 — 이의 제기 가능성, 회복 가능성, 전이, 추적 가능성, 분산된 책임, 인식론적 다원성 — 으로 판단하며, 산출물 생성을 돕는 도구적 도움과 산출물의 판단 기준을 제공하는 판단을 담은 도움을 구분합니다.
 **거버넌스 문제의 명명.** [[metacognitive-ownership-human-ai-regulation-2026|Lin과 Chang(2026)]]은 **메타인지 소유권** — 학습자가 AI가 기여하는 기준, [[evaluative-judgment|평가적 판단]], 행위를 지배하는 것 — 을 제안하며, 기준의 전유, 점검-판단 거버넌스, 통제 권한 부여를 나누고, 다르게 행동할 수 있는 현실적 기회를 요구합니다.
@@ -64,7 +64,7 @@ AI가 학생을 대신해 추론 과제 — 수학 문제 풀기, 에세이 쓰�
 핵심 발견:
 - **Kosmyna 등(2025):** AI 에세이 작성 도움을 받은 학생들은 자신의 에세이의 인용 문장을 떠올리지 못하는 비율이 **83%**로, AI를 쓰지 않은 학생의 11%에 비해 훨씬 높았습니다. 이는 작성 과정에서 내용에 관여하지 않았음을 보여 줍니다.
 - **Stadler 등(2024):** 범용 AI는 인지 부하를 줄였지만 전통적 검색에 비해 **낮은 품질의 추론**을 낳았는데, 이는 메타인지적 참여가 대체되었음을 시사합니다.
-- **Lehmann 등(2025):** 범용 AI는 [[cs-education|프로그래밍]]에서 [[prior-knowledge]]이 적은 학생의 이해를 해쳤습니다. 메타인지적 스캐폴딩이 가장 필요한 학생들이 답을 받았기 때문입니다.
+- **Lehmann 등(2025):** 범용 AI는 [[cs-education|프로그래밍]]에서 [[prior-knowledge|사전 지식]]이 적은 학생의 이해를 해쳤습니다. 메타인지적 스캐폴딩이 가장 필요한 학생들이 답을 받았기 때문입니다.
 - **메타인지적 나태.** 이 분야는 학습자가 자신의 메타인지적 책임을 도구에 내맡기는 별도의 실패 양상을 지목하며, 그 결과로 생기는 역량의 환상을 *메타인지적 나태*(metacognitive laziness)라 부릅니다. 또한 그 인지적 위험이 초보자와 자기조절 능력이 약한 학습자에게 가장 크게 떨어진다고 경고합니다([[lodge-loble-cognitive-offloading-2026|Lodge & Loble(2026)]]).
 
 유창성이 이 손실이 눈에 띄지 않는 이유입니다. 학습자는 학습을 판단할 때 부분적으로 자료가 얼마나 쉽게 처리되는지에 의존하고, Bjork 등(2013)은 유창성 단서가 내용이 쉽게 느껴질 때 사람들이 자신의 이해를 과대평가하게 만든다는 것을 보여 줍니다. 유창한 AI 생성 텍스트는 이해가 뒤따랐는지와 무관하게 그런 느낌을 공급하여, 역량의 환상이 인위적으로 만들어지는 조건을 만듭니다. [[generativism-learning-theory|생성주의]]는 이것이 적응적 메타인지를 당연시할 수 없는 이유라고 봅니다. 학습자는 읽기의 쉬움이 이해를 반영하는지 스스로 물어야 하며, 그 쉬움을 답 그 자체로 읽어서는 안 됩니다.
@@ -90,8 +90,8 @@ AI가 성찰을 대신하는 대신 성찰을 지원하도록 설계될 때 메�
 
 **종합 규모에서도 양상은 유지되며, 측정이 정교해질수록 얇아집니다.** 54개 (준)실험 연구(효과 크기 121개, 학습자 7,431명)에 대한 3수준 메타분석은 AI가 메타인지에 미치는 효과를 g = 0.624(95% CI [0.431, 0.817])로 추정했고, 121개 효과 중 107개가 정적이었으며, 노출이 늘수록 이득이 커져 1주 미만에서 g = 0.381, 15~20주에서 g = 1.638이었습니다([[ai-metacognition-three-level-meta-analysis-2026|Li 등(2026)]]). 측정 출처가 결정적 조절 변인이었습니다. 자기보고 g = 0.776, 행동 관찰 g = 0.514, 그리고 판단과 실제 수행의 격차인 정확도 평정은 g = 0.035으로 유의하지 않았습니다. 이득은 주장하기 가장 쉬운 곳에서 가장 크고, 점검이 수행에 대조해 채점되는 곳에서는 거의 영에 가까우며, 이것이 위의 연구들이 계속 마주치는 자기보고 문제입니다.
 
-- Scheu 등의 [[conversational-ai|챗봇]] 사례 기반 강좌는 [[llm]] 도우미만으로는 달성하지 못한 상태에서 **지각된 역량**(메타인지적 [[self-assessment]])을 높였습니다.
-- **시스템 자체를 고리 안에 넣는 새로운 틀.** STEM 교실 연구 135편(핵심 연구 24편)에 대한 서지측정-[[meta-analysis-systematic-review|체계적 검토]]는 AI를 학습의 공동 조절자로 놓는 포스트휴머니스트 틀이 부상하고 있어, 분석 단위가 개인의 성찰에서 시스템 차원의 [[regulation]]과 [[distributed-cognition|분산 인지]]로 옮겨 가고 있다는 것을 발견했습니다([[ai-metacognition-stem-review|Tsakeni 등(2025)]]).
+- Scheu 등의 [[conversational-ai|챗봇]] 사례 기반 강좌는 [[llm|대규모 언어 모델]] 도우미만으로는 달성하지 못한 상태에서 **지각된 역량**(메타인지적 [[self-assessment|자기평가]])을 높였습니다.
+- **시스템 자체를 고리 안에 넣는 새로운 틀.** STEM 교실 연구 135편(핵심 연구 24편)에 대한 서지측정-[[meta-analysis-systematic-review|체계적 검토]]는 AI를 학습의 공동 조절자로 놓는 포스트휴머니스트 틀이 부상하고 있어, 분석 단위가 개인의 성찰에서 시스템 차원의 [[regulation|교육에서의 AI 규제]]과 [[distributed-cognition|분산 인지]]로 옮겨 가고 있다는 것을 발견했습니다([[ai-metacognition-stem-review|Tsakeni 등(2025)]]).
 
 난이도가 그 요구의 천장을 정합니다. 대학원 어셈블리어 강좌의 도움 요청 시도 109건에서, 메타인지 프롬프팅은 저난이도 문항에서는 드물고 중간 난이도에 집중되었으며, 그곳에서 프롬프트된 시도는 정답 오즈가 3.79배였습니다([[huang-multi-agent-self-regulated-learning-cs-2026|Huang et al., 2026]]). 전체적으로 프롬프트된 시도는 정답일 가능성이 더 낮았는데(OR = 0.35), 저자들은 이를 의존이 아니라 지식이 바닥난 곳에서 힌트가 쓰인 것으로 읽습니다. 회상 수준에 맞춰진 문항 은행은 비계가 겨냥하는 성찰적 대화를 만들어 내지 못할 것입니다.
 
@@ -99,9 +99,9 @@ AI가 성찰을 대신하는 대신 성찰을 지원하도록 설계될 때 메�
 
 - **학습자가 볼 수 없는 상호작용 패턴을 드러내기.** [[student-ai-interaction-consecutive-interpreting-2026|Kuang, Li와 Weng(2026)]]은 음성 인식 및 기계 번역 시스템과 함께 작업하는 통역 연수생 22명의 시선 이동, 필기, 발화를 추적하여, 학생들이 AI 산출물과 자신의 메모 사이에 [[cognitive-psychology|주의]]를 나누는 방식이 그들에게는 보이지 않는다는 것을 발견했습니다. 58.3%가 과제 단계 사이에 프로필을 바꿨고, AI 산출물을 가장 많이 읽은 사람들이 전달 유창성과 목표 언어 품질에서 가장 낮은 점수를 받았습니다. 교수법적 귀결은 성찰이 외부 증거에 의해 스캐폴딩되어야 한다는 것입니다. 학습자의 전략은 내성(introspection)으로 드러나지 않기 때문이며, 저자들은 학생에게 각 단계에서 왜 그런 방식으로 작업했는지 서술하고 평가하도록 안내할 것을 주장합니다.
 - **과정 증거는 채널에 따라 다르다.** [[generative-ai|생성 AI]]와 함께 작업하는 학부생 79명을 대상으로, 더 깊은 수준의 점검과 계획은 소리 내어 생각하기 발화에서 더 자주 나타난 반면, 더 깊은 수준의 조절은 상호작용 로그에서 더 자주 나타나, 기록 하나만으로는 어떤 과정이 과소평가됩니다([[metacognitive-processes-genai-interaction-logs-2026|Li와 Liu(2026)]]).
-- **성찰적 실천은 일상적인 교과 사용에서도 드러날 수 있다.** 덴마크의 고등학교 8곳에서 학생들이 [[generative-ai]]를 인지적 동반자로 삼아 발전시킨 설명, 창작, 영감, 개선이라는 네 실천(열한 개의 과정으로 전개됨) 속에서 성찰은 학문적 양식과 과정적 양식 모두에 나타났지만, 각 실천은 똑같이 대체로 쓰일 수도 있었습니다([[ai-cognitive-partner-reflective-thought-2026|Dalsgaard & Prilop, 2026]]).
+- **성찰적 실천은 일상적인 교과 사용에서도 드러날 수 있다.** 덴마크의 고등학교 8곳에서 학생들이 [[generative-ai|생성형 AI]]를 인지적 동반자로 삼아 발전시킨 설명, 창작, 영감, 개선이라는 네 실천(열한 개의 과정으로 전개됨) 속에서 성찰은 학문적 양식과 과정적 양식 모두에 나타났지만, 각 실천은 똑같이 대체로 쓰일 수도 있었습니다([[ai-cognitive-partner-reflective-thought-2026|Dalsgaard & Prilop, 2026]]).
 - **성찰 스캐폴드는 습관화되어 자신이 지키려던 자기 점검을 대체할 수 있다.** [[skill-sustaining-reliance-reflective-ai-engagement-2026|de Jong(2026)]]은 반복되는 성찰 요구가 습관화를 통해 효과가 닳을 수 있다고 경고합니다. 반복되는 경고가 자동으로 무시되듯이, 시스템이 요구할 때만 성찰하는 전문가는 결국 도구도 자기 점검 습관도 모두 잃게 될 수 있다는 것입니다. 이 논문은 성찰 프롬프트를 점차 거두어 가는 기술 함양 개입으로 다루고, 사용자가 프롬프트 없이도 성찰하는지를 검증해야 한다고 주장합니다.
-- **선택적 획득: 계획과 점검 없는 메타인지 지식.** [[wang-genai-novice-learner-learning-by-teaching-2026|Wang 등(2026)]]은 [[teacher-education|예비교사]] 68명을 생성형 AI 초보 학습자에게 플립 교실을 설명하는 집단(n=33)과 생성형 AI 교사에게 질문하는 집단(n=35)으로 나누었습니다. 초보 학습자 집단은 메타인지 지식과 학습 전략에서 더 높은 점수를 받았지만(p < 0.001, Cohen's *d* = 0.41), 계획과 점검에서는 그렇지 않았습니다(M = 4.01 대 3.78, p = 0.062). 같은 집단의 설명과 적용 점수는 올랐음에도(r = 0.474, r = 0.642) 사실 회상은 두 집단을 구분하지 못했습니다(p = 0.416). 이 분리는 서론의 두 구성요소를 따릅니다. 되묻는 누군가에게 설명하는 것은 자신이 아는 바에 대한 서술적 자각을 쌓지만, 설계상 학습자가 경로를 정하거나 진척을 점검하게 하는 장치는 없었으며, 저자들은 이를 역할 자체가 아니라 과제 설계와 인지 부하에 돌립니다. 따라서 AI를 통한 [[learning-by-teaching]]는 메타인지 지식의 지렛대이며, 자동적으로 [[self-regulated-learning|조절]]의 지렛대는 아닙니다. 저자들은 명시적 계획 프롬프트와 진척 피드백을 더할 것을 권합니다.
+- **선택적 획득: 계획과 점검 없는 메타인지 지식.** [[wang-genai-novice-learner-learning-by-teaching-2026|Wang 등(2026)]]은 [[teacher-education|예비교사]] 68명을 생성형 AI 초보 학습자에게 플립 교실을 설명하는 집단(n=33)과 생성형 AI 교사에게 질문하는 집단(n=35)으로 나누었습니다. 초보 학습자 집단은 메타인지 지식과 학습 전략에서 더 높은 점수를 받았지만(p < 0.001, Cohen's *d* = 0.41), 계획과 점검에서는 그렇지 않았습니다(M = 4.01 대 3.78, p = 0.062). 같은 집단의 설명과 적용 점수는 올랐음에도(r = 0.474, r = 0.642) 사실 회상은 두 집단을 구분하지 못했습니다(p = 0.416). 이 분리는 서론의 두 구성요소를 따릅니다. 되묻는 누군가에게 설명하는 것은 자신이 아는 바에 대한 서술적 자각을 쌓지만, 설계상 학습자가 경로를 정하거나 진척을 점검하게 하는 장치는 없었으며, 저자들은 이를 역할 자체가 아니라 과제 설계와 인지 부하에 돌립니다. 따라서 AI를 통한 [[learning-by-teaching|가르치며 배우기]]는 메타인지 지식의 지렛대이며, 자동적으로 [[self-regulated-learning|조절]]의 지렛대는 아닙니다. 저자들은 명시적 계획 프롬프트와 진척 피드백을 더할 것을 권합니다.
 - **소리 내어 생각하기(Think Aloud)는 초기 인식은 지원하되 깊은 평가는 지원하지 못한다.** [[karaki-think-aloud-ethical-genai-2026|Karaki and Baroudi (2026)]]는 기업가정신 1학년 학생 44명을 대상으로 AI 지원 강의 중 소리 내어 생각하기 방법을 사용한 [[mixed-methods-research|혼합 방법]] 행동 연구를 수행했습니다. Think Aloud는 학생들의 프롬프트 구성, 검증 실천, 윤리적 의사결정을 더 가시적으로 만들었지만, AI 산출물에 대한 [[critical-thinking|비판적 평가]]는 "종종 표층적 수준에 머물렀고, 특히 추가 지원이 필요한 학생들에게서 그러했습니다" — 학생들은 일반적이거나 정렬되지 않은 응답을 알아차렸으면서도 그것에 계속 크게 의존했습니다. 자기보고된 메타인지 자각은 조사된 세 가지 구성개념 가운데 가장 높았지만(M = 3.79), 단일 사후 중재 설문은 지각과 변화를 분리할 수 없습니다. 저자들의 결론 — Think Aloud는 단독 해법이 아니며 AI 리터러시, 프롬프트 구성, 검증 전략에 관한 명시적 지시와 결합되어야 한다 — 은 과정 증거 논증을 *기록이 포착하는 것*에서 *발성만이 바꾸는 것*으로 확장합니다.
 - **사전 초인지 훈련이 AI 성찰 동반자의 이점을 관건으로 한다.** 예비 교사 60명을 대상으로 한 2 × 2 실험에서, [[metacognitive-training-ai-socratic-scaffolding-preservice-2026|Zhang et al. (2026)]]는 유의미한 초인지 × 도구 상호작용을 발견했습니다. AI [[socratic-method|소크라테스]] 동반자가 전통적 디지털 도구를 0.56점 앞선 것은 훈련 이후에만 나타났고, 훈련이 없을 때는 이점이 없었습니다(ΔM = −0.03).
 
@@ -124,7 +124,7 @@ Scheu 등(2026)은 중요한 분리를 발견했습니다.
 | **내재적 동기**(참여 의향) | **효과 없음** | **긍정적** |
 | **행동적 참여**(작성량) | **시간이 지나 증가**([[feedback|피드백 루프]]) | **지속적 긍정적** |
 
-이는 **메타인지 지원과 [[motivation]]이 동일하지 않다**는 것을 시사합니다. LLM 도우미가 학습 일기 항목에 제공한 [[scaffolding]]은 학생들이 쓰는 분량(행동적 참여)을 늘렸지만, 더 쓰고 싶게(내재적 동기) 만들지는 않았습니다.([[scheu-mobile-chatbot-journaling-motivation-2026]])
+이는 **메타인지 지원과 [[motivation|동기]]이 동일하지 않다**는 것을 시사합니다. LLM 도우미가 학습 일기 항목에 제공한 [[scaffolding|스캐폴딩]]은 학생들이 쓰는 분량(행동적 참여)을 늘렸지만, 더 쓰고 싶게(내재적 동기) 만들지는 않았습니다.([[scheu-mobile-chatbot-journaling-motivation-2026|Scheu, 2026]])
 
 ## 믿음 대 경험 구분
 
@@ -151,13 +151,13 @@ Scheu 등(2026)은 중요한 분리를 발견했습니다.
 1. **생각의 "마찰"을 보존하기:** AI가 성찰을 써 준다면 학생은 메타인지 기술을 쌓지 못합니다. 학습 일기 도우미는 대신 써 주는 것이 아니라 스캐폴딩해야 합니다.
 2. **메타인지적 언어를 모델링하기:** 사례 기반 강좌가 효과가 있었던 이유는 부분적으로 학생들이 능숙한 모범의 메타인지적 자기 대화에 노출되었기 때문입니다.
 3. **동기 지원과 기술 지원을 분리하기:** 메타인지 기술 발달(강좌 구조화)과 생산성 향상(AI 지원)은 서로 다른 설계 전략을 요할 수 있습니다.
-4. **목표를 온로딩으로 명명하고 도움을 배급하기.** [[fan-metacognitive-offloading-sync-model-2026]]은 메타인지 통제 아래 남는 인지적 오프로딩과, 계획, 점검, 평가, 판단 보정이 넘겨지는 *메타인지적* 오프로딩을 구분합니다. 그들의 설계 목표는 메타인지적 온로딩입니다. AI가 아니라 학습자가 목표를 세우고, 난이도를 예상하고, 전략을 판단하게 만드는 비계를 프롬프트 안에, 과제 전반에 걸쳐, 시간이 지나며 걷히도록 배치하는 것입니다. 도움 규칙은 최소 필요입니다. 먼저 힌트나 진단 질문을 주고, 학습자가 묻거나 점검하거나 방향을 선택한 뒤에만 더 깊은 지원을 엽니다. 이 논문은 개념적이며, 저자들은 두 구성개념 모두에 대해 검증된 측정이 아직 없다고 밝힙니다.
+4. **목표를 온로딩으로 명명하고 도움을 배급하기.** [[fan-metacognitive-offloading-sync-model-2026|Fan (2026)]]은 메타인지 통제 아래 남는 인지적 오프로딩과, 계획, 점검, 평가, 판단 보정이 넘겨지는 *메타인지적* 오프로딩을 구분합니다. 그들의 설계 목표는 메타인지적 온로딩입니다. AI가 아니라 학습자가 목표를 세우고, 난이도를 예상하고, 전략을 판단하게 만드는 비계를 프롬프트 안에, 과제 전반에 걸쳐, 시간이 지나며 걷히도록 배치하는 것입니다. 도움 규칙은 최소 필요입니다. 먼저 힌트나 진단 질문을 주고, 학습자가 묻거나 점검하거나 방향을 선택한 뒤에만 더 깊은 지원을 엽니다. 이 논문은 개념적이며, 저자들은 두 구성개념 모두에 대해 검증된 측정이 아직 없다고 밝힙니다.
 
 AI는 자신이 답할 만큼 안다고 판단하는 **메타인지적 문턱**을 바꿀 수 있습니다. [[ai-advice-suppresses-ikt-suspension-2026|Marcoccia 등(2026)]]은 AI 조언에 접근할 수 있다는 사실만으로도, 조언이 틀리고 정확성에 대한 인센티브가 있음에도 사람들이 불확실한 상황에서 판단을 유보하려는 의지가 억제된다는 것을 발견했습니다. 이 효과는 요청하지 않은 AI 산출물과 금전적 이해관계가 걸린 상황에서도 살아남았습니다.
 
 능동적인 [[agentic-ai|에이전트형 AI]]는 학습자 자신의 메타인지 고리를 대체할 수 있습니다. [[agentic-ai-pedagogical-best-practice-2026|Woollaston 등(2026)]]은 에이전트가 미리 가져오고, 시작하고, 스스로 교정할 때, 에이전트의 계획·점검·평가가 학습자의 그것을 대체하여, [[desirable-difficulties|바람직한 어려움]]과 메타인지 훈련이 의존하는 [[retrieval-spacing-interleaving|인출 연습]]과 자기 점검을 제거한다고 주장합니다.
 
-- **메타인지 훈련으로서의 실수 기반 [[pedagogy]]:** [[pedagogy-ai-mistakes|Hosseini(2026)]]은 데이터베이스 설계 강좌에서 학생들에게 의도적으로 AI가 만들어 낸 오류를 노출하는 것이 메타인지적 점검을 활성화한다는 것을 보여 주었습니다. 학생들은 산출물을 검사하고, 오류를 찾아내고, 설계를 수정하며, AI 산출물을 액면 그대로 받아들이지 않았습니다. [[self-report-measures|자기보고]] [[ai-literacy|AI 리터러시]]는 객관적 역량과 약하고 부정적으로 상관했으며(*r* = −0.39), 이 보정 격차를 좁히도록 설계된 것이 비판-개선 주기입니다.
+- **메타인지 훈련으로서의 실수 기반 [[pedagogy|교수법과 교수 전략]]:** [[pedagogy-ai-mistakes|Hosseini(2026)]]은 데이터베이스 설계 강좌에서 학생들에게 의도적으로 AI가 만들어 낸 오류를 노출하는 것이 메타인지적 점검을 활성화한다는 것을 보여 주었습니다. 학생들은 산출물을 검사하고, 오류를 찾아내고, 설계를 수정하며, AI 산출물을 액면 그대로 받아들이지 않았습니다. [[self-report-measures|자기보고]] [[ai-literacy|AI 리터러시]]는 객관적 역량과 약하고 부정적으로 상관했으며(*r* = −0.39), 이 보정 격차를 좁히도록 설계된 것이 비판-개선 주기입니다.
 - **[[productive-failure|생산적 실패]]가 메타인지적 점검을 끌어낸다.** [[kim-ai-productive-failure-adult-2026|Kim 등(2026)]]은 생산적 실패 기반 학습이 자신의 시도에 대한 성찰을 활성화한다는 것을 보여 주었습니다. [[lukesova-clue-before-correction-2026|정답 전 단서]] 과제는 학습자에게 자신의 오류를 진단하고 교정하도록 요구합니다. AI가 답이 아니라 단서를 주는 메타인지적 활동입니다.
 - **자기조절은 오프로딩의 해를 완충하지만 없앨 수는 없다.** [[layer-sensitive-cognitive-offloading-writing-2026|Chen(2026)]]은 메타인지 조절(자기조절 작문)이 GenAI 지원 작문에서 깊은 [[cognitive-offloading|인지적 오프로딩]]과 AI 없는 독립적 성과 사이의 부정적 연관을 약화시키지만(상호작용 B = 0.22), 제거하지는 않는다는 것을 보여 주었습니다. 위임 제한과 AI 제안을 어떻게 수용·거부했는지에 대한 강제적 성찰을 짝지은 제한적 지원 조건이 가장 강한 독립적 성과를 냈습니다.
 - **설명 추구의 깊이는 회상이 아니라 과제 품질을 예측한다.** [[llm-interaction-depth-task-quality-recall-2026|Tsiligkiris(2026)]]은 LLM 상호작용에서 설명 추구(깊이) 프롬프트가 즉각적 회상은 아닌 과제 품질을 예측하며, 이를 정교화(이해)와 인출 연습(공고화)의 분리로 해석합니다. 그리고 설명 추구가 메타인지적 점검과 상관한다고 보면서도, 지속적 기억을 위해서는 인출 요구가 더해져야 한다고 제안합니다.

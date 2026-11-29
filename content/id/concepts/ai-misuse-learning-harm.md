@@ -41,17 +41,17 @@ connected_articles: [gillette-partnership-ethics-genai-higher-education-2026, rh
 
 ## Pendahuluan
 
-Penyalahgunaan AI berbeda dari penggunaan AI. Penggunaan menggambarkan pemakaian AI sebagai pelengkap belajar — [[feedback]], curah gagasan, atau bantuan revisi yang menjaga kerja kognitif pembelajar tetap dalam lingkar. Penyalahgunaan menggambarkan substitusi: mendelegasikan kepada AI justru proses mental (menyusun draf, mengingat, menganalisis, merevisi) yang membangun pemahaman bertahan. Yang didokumentasikan basis bukti bukanlah bahwa penyalahgunaan gagal menolong, melainkan bahwa ia aktif menurunkan capaian tanpa bantuan di kemudian hari.
+Penyalahgunaan AI berbeda dari penggunaan AI. Penggunaan menggambarkan pemakaian AI sebagai pelengkap belajar — [[feedback|umpan balik]], curah gagasan, atau bantuan revisi yang menjaga kerja kognitif pembelajar tetap dalam lingkar. Penyalahgunaan menggambarkan substitusi: mendelegasikan kepada AI justru proses mental (menyusun draf, mengingat, menganalisis, merevisi) yang membangun pemahaman bertahan. Yang didokumentasikan basis bukti bukanlah bahwa penyalahgunaan gagal menolong, melainkan bahwa ia aktif menurunkan capaian tanpa bantuan di kemudian hari.
 
 Kerugian yang diantisipasi pun terdokumentasi: dalam data survei dan kelompok fokus Swedia, [[gillette-partnership-ethics-genai-higher-education-2026|Gillette et al. (2026)]] menemukan 51% peserta (n = 106) khawatir penggunaan genAI dapat menghambat perkembangan individu, dengan menyebut kerugian pada [[critical-thinking|berpikir kritis]], [[creativity|kreativitas]], dan otonomi alih-alih pelanggaran aturan.
 
 ## Celah kinerja–pembelajaran
 
-Konsep intinya, diuraikan dalam [[genai-performance-vs-learning]], adalah bahwa AI generatif mudah menaikkan **kinerja** — efisiensi langsung dan mutu keluaran — sementara sering melewati pemrosesan kognitif dan [[metacognition|metakognitif]] mendalam yang dibutuhkan untuk **belajar**. Alat yang mengoptimalkan kinerja karena itu dapat melemahkan belajar. Celah itu kini ditunjukkan secara kausal pada skala lapangan: sebuah [[rct|uji acak terkendali]] menemukan bahwa bantuan AI tanpa pagar pengaman menaikkan kinerja latihan tetapi menurunkan skor ujian tanpa bantuan di kemudian hari.
+Konsep intinya, diuraikan dalam [[genai-performance-vs-learning|Yan (2025)]], adalah bahwa AI generatif mudah menaikkan **kinerja** — efisiensi langsung dan mutu keluaran — sementara sering melewati pemrosesan kognitif dan [[metacognition|metakognitif]] mendalam yang dibutuhkan untuk **belajar**. Alat yang mengoptimalkan kinerja karena itu dapat melemahkan belajar. Celah itu kini ditunjukkan secara kausal pada skala lapangan: sebuah [[rct|uji acak terkendali]] menemukan bahwa bantuan AI tanpa pagar pengaman menaikkan kinerja latihan tetapi menurunkan skor ujian tanpa bantuan di kemudian hari.
 
 ## Mekanisme kerugian
 
-- **[[cognitive-surrender]]** — istilah yang dipakai para peneliti untuk siswa yang mengalihkan berpikir ke AI sebagai dependensi pasif dan tanpa renungan, berbeda dari bentuk [[cognitive-offloading]] yang sengaja dan strategis. Ia menghasilkan penurunan pengetahuan bertahan yang terukur pada tingkat populasi.
+- **[[cognitive-surrender|penyerahan kognitif]]** — istilah yang dipakai para peneliti untuk siswa yang mengalihkan berpikir ke AI sebagai dependensi pasif dan tanpa renungan, berbeda dari bentuk [[cognitive-offloading|offloading kognitif]] yang sengaja dan strategis. Ia menghasilkan penurunan pengetahuan bertahan yang terukur pada tingkat populasi.
 - **Menyalin jawaban sebagai tongkat penopang** — penyalahgunaan lebih didorong oleh siswa yang menyalin jawaban alih-alih belajar daripada oleh kesalahan AI yang menyesatkan siswa. Ketika analisis [[student-engagement|keterlibatan]] menunjukkan siswa sebagian besar "meminta jawabannya", kerugian pembelajaran menyusul.
 - **Erosi motivasi** — persepsi tersedianya jalan pintas AI yang tanpa usaha mengurangi motivasi otonom dan ketekunan, menurut [[self-determination-theory|teori determinasi diri]]. Karena ketekunan itulah yang menghasilkan pembelajaran mendalam, erosinya memperbesar kerugian langsung.
 - **Pergeseran pembelajaran** — substitusi keluaran AI atas proses yang menuntut usaha (elaborasi, pengingatan, penjelasan diri) yang mengonsolidasikan pengetahuan, konsisten dengan [[cognitive-offloading|Ketergantungan Berlebih]].
@@ -85,9 +85,9 @@ Nuansa praktis terpenting: kerugiannya **selektif menurut jenis penilaian**. Ia 
 
 ## Implikasi dan remedi
 
-- **[[guardrails]] alih-alih akses mentah:** [[prompt-engineering|prompt]] yang memberi petunjuk, bukan jawaban, dan [[scaffolding]] yang disusun guru menetralkan efek tongkat penopang (lihat [[generative-ai-guardrails-harm-learning]]).
+- **[[guardrails|pagar pengaman]] alih-alih akses mentah:** [[prompt-engineering|prompt]] yang memberi petunjuk, bukan jawaban, dan [[scaffolding|perancah]] yang disusun guru menetralkan efek tongkat penopang (lihat [[generative-ai-guardrails-harm-learning|Bastani (2025)]]).
 - **[[assessment|Desain penilaian]]:** penilaian yang tahan AI serta terawasi/tanpa bantuan dibutuhkan untuk menyingkap — dan mencegah — penyalahgunaan.
-- **Literasi dan metakognisi:** pelatihan [[ai-literacy]] dan [[self-regulated-learning]] yang membantu siswa mengenali pola ketergantungan dan biaya melewati kerja kognitif mereka sendiri.
+- **Literasi dan metakognisi:** pelatihan [[ai-literacy|literasi AI]] dan [[self-regulated-learning|regulasi diri dalam belajar]] yang membantu siswa mengenali pola ketergantungan dan biaya melewati kerja kognitif mereka sendiri.
 
 ## Ketidakterlibatan percakapan di era LLM
 

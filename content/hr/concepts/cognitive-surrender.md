@@ -27,6 +27,8 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [cognitive-offloading, ai-misuse-learning-harm, critical-thinking, agency, metacognition, self-regulated-learning, ai-literacy, trust-calibration, human-in-the-loop-ai, ai-sycophancy, reducing-ai-misuse, theory-development-aied, generative-ai]
 connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-study-time-math, young-people-learning-generative-ai-rapid-review-2026, du-yuan-epistemic-dependence-2026, ai-advice-suppresses-ikt-suspension-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, genai-thoughtless-use-self-directed-learning-2026, stamatoulis-genai-use-patterns-2026, cognitive-washout-ai-skill-decay-2026, ai-overreliance-complex-adaptive-system-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, family-school-autonomy-support-genai-2026, braun-cognitive-dormancy-ai-affordances-2026, jelson-students-chatgpt-essay-writing-2026]
+connected_videos: [cognitive-offloading-vs-surrender]
+connected_podcasts: [cognitive-offloading-and-surrender]
 ---
 
 *Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*
@@ -54,7 +56,7 @@ Nijedna od tih triju stvari nije isti neuspjeh kao [[deskilling|gubitak vještin
 
 | Konstrukt | Središnje pitanje | Tipični mehanizam štete | Gdje se mjeri |
 | --- | --- | --- | --- |
-| [[cognitive-offloading]] | Koliko se mentalnog rada prenosi i je li to kalibrirano? | Premještena praksa: učenik preskače [[desirable-difficulties|korisno trenje]] koje gradi vještinu | Vrijeme odziva i točnost u uvjetima s alatom i bez alata; paneli vremena odziva |
+| [[cognitive-offloading|kognitivno rasterećenje]] | Koliko se mentalnog rada prenosi i je li to kalibrirano? | Premještena praksa: učenik preskače [[desirable-difficulties|korisno trenje]] koje gradi vještinu | Vrijeme odziva i točnost u uvjetima s alatom i bez alata; paneli vremena odziva |
 | [[ai-misuse-learning-harm|Pretjerano oslanjanje]] | Je li prijenos kroničan i nekalibriran, a ne strateški? | Erozija vještina, gubitak motivacije i samoučinkovitosti, dug pismenosti | Skale samoprocjene, podaci iz zapisa, izvedba na zadatcima prijenosa bez pomoći |
 | Kognitivna predaja | Je li učenikova vlastita [[evaluative-judgment|procjenivačka prosudba]] uključena prije prihvaćanja odgovora? | Nekontrolirano prihvaćanje netočnih rezultata, napuhano samopouzdanje, gubitak autorstva | Pokusi u kojima je savjet umjetne inteligencije točan ili pogrešan; ponašanje nadglasavanja i provjere |
 

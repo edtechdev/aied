@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [research-methods-aied, ai-ed-evaluation, educational-measurement, generative-ai, higher-ed, ai-education, student-support-and-success]
-connected_articles: [roy-aila-lesson-planning-teacher-choices-2026, generative-ai-education-productivity-gaps, genai-can-harm-teaching-rct-2026, access-not-enough-ai-tutoring-2026, ai-tutoring-micro-rct-gcse-science-2026, studentbench-ai-human-tutoring-gre-2026, liu-course-integrated-ai-tutoring-rct-2026, barcaui-chatgpt-cognitive-crutch-knowledge-retention-2025]
+connected_articles: [roy-aila-lesson-planning-teacher-choices-2026, generative-ai-education-productivity-gaps, genai-can-harm-teaching-rct-2026, access-not-enough-ai-tutoring-2026, ai-tutoring-micro-rct-gcse-science-2026, studentbench-ai-human-tutoring-gre-2026, liu-course-integrated-ai-tutoring-rct-2026, barcaui-chatgpt-cognitive-crutch-knowledge-retention-2025, polanco-dewitte-curriculum-tailoring-premium-2025]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -64,7 +64,7 @@ connected_articles: [roy-aila-lesson-planning-teacher-choices-2026, generative-a
 - **优势：** 最强的因果推断；干净的结果测量；支持效应量估计；通过随机化平衡混杂因素。
 - **局限：** 昂贵且缓慢；人工的设置会削弱生态效度；AI 工具变化快于试验能跑的速度；小样本常功效不足，无法检出有意义的效应；不向对照组提供潜在有益的 AI 存在伦理约束。其中两项局限在分配为聚类时会改变形状：有效样本变成*簇* 的数量而非学生的数量，因此一个试验可以按人头很大而按此度量很薄——Liu 等人的 2,379 名学生只靠 34 个教师层面的簇——而当采纳是自愿且低的时，意图处理估计回答的是提供工具是否改变了结果，而不是使用它是否改变了结果。
 
-关于教育中 AI 的实验设计的更完整处理——包括 RCT 何时相对准实验、调查或计算设计是恰当的——见 [[research-methods-aied]]。
+关于教育中 AI 的实验设计的更完整处理——包括 RCT 何时相对准实验、调查或计算设计是恰当的——见 [[research-methods-aied|教育人工智能的研究方法]]。
 
 ## 常见误解
 

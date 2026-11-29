@@ -89,7 +89,7 @@ connected_podcasts: [ai-literacy-output-versus-system, performance-illusion]
 
 **伦理与机构意识：** 理解 AI 更广泛的意涵 —— 从 [[academic-integrity|学术诚信]] 到 [[equity-in-ai-education|AI 教育中的公平]] 再到 [[privacy|隐私]]。机构层面的 AI 素养涉及政策制定、[[educational-development|教育发展]] 与 [[governance|治理框架]] —— 机构 AI 素养既是教学问题，也是 [[educational-policy-ai|政策]] 问题。[[sangwa-epiq-ai-faculty-readiness-2026|EPIQ-AI 框架]] 把机构 AI 素养框定为一项社会技术对齐挑战，而非仅仅是个体培训。
 
-**安全是素养自有的一片领域。** Yocam、Vaidyan 与 Kalathas（2026）论证，无论是 AI 素养框架还是网络安全框架，都没有把在 AI 中介的学校中安全运作当作一项自有其权利的能力，而只有 34.5% 的美国教师报告其学校有 AI 政策（[[ai-security-literacy-k12-framework-2026]]）。
+**安全是素养自有的一片领域。** Yocam、Vaidyan 与 Kalathas（2026）论证，无论是 AI 素养框架还是网络安全框架，都没有把在 AI 中介的学校中安全运作当作一项自有其权利的能力，而只有 34.5% 的美国教师报告其学校有 AI 政策（[[ai-security-literacy-k12-framework-2026|Yocam (2026)]]）。
 
 - **AI 素养作为促进可持续发展的治理能力。** [[ai-literacy-sdg-governance-framework-2026|Islam、Morshed 与 Islam（2026）]] 把 AI 素养重新概念化为一种面向治理的能力，而非纯粹的教育或技术技能，并将其联结到全部十七项联合国可持续发展目标。他们的六级 **AIRE 分类法**（识别 → 理解 → 应用 → 分析 → 整合 → 治理）在布鲁姆层级之上增补伦理综合与战略远见，把高阶能力（分析—治理）定位为从基础素养通向机构与政策层治理的路径 —— 一个把素养当作横贯性认知与伦理桥梁的“第 18 项 SDG”启发式。一项对 300 名本国从业者的调查发现了强烈的技术觉察，但伦理与治理准备不足，且 **伦理推理与反思性思维是可持续、可信 AI 使用最强的预测因子**，治理素养则是 AI—SDG 关联觉察最强的预测因子（β = 0.64）。这在经验上为本知识库对批判性使用素养的强调提供了依据，并把 AI 素养直接系于 [[sustainability|可持续性]] 与 [[educational-policy-ai|政策]] 整合。
 **框架供给本身如今成了问题。** [[ai-competence-framework-landscape-2026|Fitsilis（2026）]] 比较了 16 个获机构背书的 AI 能力框架（面向教育与劳动力发展），发现共享的核心只有十个能力领域，但结构、进阶与实施指引差异极大 —— 实际的困难是在它们之间做选择，而不是供给不足。
@@ -115,7 +115,7 @@ connected_podcasts: [ai-literacy-output-versus-system, performance-illusion]
 
 此后，AI 素养周边的变量被更广泛地测绘。[[ai-literacy-correlates-affective-behavioral-cognitive-2025|2025 年对 AI 素养相关因素的系统综述]] 综合了 14 个国家的 31 项研究（N = 12,071），发现最一致的关联位于情感与行为带：AI 自我效能感、积极的 AI 态度、动机与数字能力都与 AI 素养同向变动，而 AI 焦虑与消极态度则反向变动。人口学变量几乎不起作用，年龄与社会经济地位相关微弱或毫不相关。该综述的告诫在于工具：产生强相关的那些自评研究，在 AI 素养被实测而非自评时，相关性弱得多。
 
-一项对中国某研究型大学 502 名教师的问卷结构方程研究发现，AI 素养是 AI 幸福感最强的预测因子（β = 0.713），而微小的技术自我效能感（[[self-efficacy]]）路径（β = 0.082）相形见绌，社会与组织支持仅间接抵达幸福感（[[faculty-ai-well-being-social-supports-2026|Liu 等人（2026）]]）。
+一项对中国某研究型大学 502 名教师的问卷结构方程研究发现，AI 素养是 AI 幸福感最强的预测因子（β = 0.713），而微小的技术自我效能感（[[self-efficacy|自我效能]]）路径（β = 0.082）相形见绌，社会与组织支持仅间接抵达幸福感（[[faculty-ai-well-being-social-supports-2026|Liu 等人（2026）]]）。
 
 一个表面上的负向关联在控制后反转：在 303 名香港本科生中，技术焦虑与 AI 素养负相关（r = −0.14），却在联合模型中预测 β = 0.15，且该效应局限于批判性评估与伦理能力（[[ai-literacy-determinants-university-students-2026|Chow 等人（2026）]]）。
 
@@ -135,7 +135,7 @@ AI 素养还需要面向最小学习者的发展适切形态。[[ai-play-framewo
 
 **抬高素养的伦理维度有一个符号问题。** 在 584 名自学 AI 的本科生中，能力提升了伦理意识（β = 0.644, p < .001），而伦理意识随后 *提高* 了 AI 焦虑（β = 0.439, p < .001），而非降低它，与预测方向相反（[[mu-ai-competence-ethical-awareness-anxiety-2026|Mu 等人（2026）]]）。作者得出的教训是：教伦理关切如何被治理，必须伴随伦理维度本身，否则素养工作可能让学习者比开始时更焦虑。
 
-**AI 素养是 [[conversational-ai|对话式 AI]] 框架中的核心缺口。** [[conversational-ai-agents-umbrella-review-2026|对话式 AI 智能体的伞状综述]]（Ganguly 等人 2025，34 篇综述）把 **AI 素养支持不足** 列为 CAI 框架的主要缺口，其伦理使用路线图把基础评估（包括加强 AI 素养）列为第一支柱，与参与式设计、伦理使用指引和对认知影响的持续评估并列。它进一步发现，AI 素养、培训与觉察位列 CAI 文献中最受强调的伦理方向之列。([[conversational-ai-agents-umbrella-review-2026]])
+**AI 素养是 [[conversational-ai|对话式 AI]] 框架中的核心缺口。** [[conversational-ai-agents-umbrella-review-2026|对话式 AI 智能体的伞状综述]]（Ganguly 等人 2025，34 篇综述）把 **AI 素养支持不足** 列为 CAI 框架的主要缺口，其伦理使用路线图把基础评估（包括加强 AI 素养）列为第一支柱，与参与式设计、伦理使用指引和对认知影响的持续评估并列。它进一步发现，AI 素养、培训与觉察位列 CAI 文献中最受强调的伦理方向之列。([[conversational-ai-agents-umbrella-review-2026|Ganguly, 2025]])
 
 **AI 素养干预的有效性。** 一项 [[liu-ai-literacy-interventions-meta-analysis-2026|59 项研究的三层元分析]]（172 个效应量，7,211 名参与者）估计 AI 素养干预的总体效应很大（g = 0.837, p < .001）—— 但预测区间宽达 [−0.292, 1.966]，因此有效性在不同情境间差异相当大。东亚与欧洲的干预优于北美，且聚焦知识的干预优于针对技能、态度或伦理的干预。作者论证，AI 素养教育因此应越过知识、走向技能、实践、伦理与态度，并由整合性与反思性的 [[pedagogy|教学法]]（项目式、问题式、探究式、体验式）以及生成式 AI 支持的工具来支撑 —— 这一转向与本知识库他处所述的 [[computational-thinking|计算思维]] 的参与式、生产者导向形态相一致。
 
@@ -171,14 +171,14 @@ AI 素养还需要面向最小学习者的发展适切形态。[[ai-play-framewo
 
 本知识库中一个独立 strand 把 AI 素养不仅当作技能或批判性评估，而当作一种拷问权力、权威以及“谁的知识算数”的 *批判性与政治性实践*。这把 AI 素养联结到 [[critical-pedagogy|批判教育学]] 与 [[equity-in-ai-education|AI 教育中的公平]]：
 
-- **“抵抗 AI”作为一种素养姿态。** 批判性 AI 素养（CAIL）可以包含 *抵抗 AI* —— 拒绝主流话语的不必然性与技术解决主义，并通过对话式、协作式教学法培育集体能动性。([[li-mroziak-reorienting-critical-ai-literacy]]) 这把教育定位为一个共同体想象并建造替代性未来、而非 merely 适应给定技术秩序的空间。
-- **基于共同体的认识论。** 基于共同体的 AI 学习把 AI 参与扎根于学习者切身且基于共同体的认知方式，通过[[llm-training-and-fine-tuning|认识论微调]]、权威再分配与情境化 discernment 重新分配 AI 的认识权威。([[ojeda-ramirez-community-based-ai-learning]])
-- **批判性与女性主义框架。** 批判性、女性主义学术论证，AI 素养应被框定在正义、抵抗与文化的 [[sustainability|可持续性]] 的教学法之内 —— 追问 AI 生产谁的知识、谁受益、系统失灵时谁负责。([[avraamidou-ai-colonization-science-education]])
+- **“抵抗 AI”作为一种素养姿态。** 批判性 AI 素养（CAIL）可以包含 *抵抗 AI* —— 拒绝主流话语的不必然性与技术解决主义，并通过对话式、协作式教学法培育集体能动性。([[li-mroziak-reorienting-critical-ai-literacy|Li and Mroziak, 2026]]) 这把教育定位为一个共同体想象并建造替代性未来、而非 merely 适应给定技术秩序的空间。
+- **基于共同体的认识论。** 基于共同体的 AI 学习把 AI 参与扎根于学习者切身且基于共同体的认知方式，通过[[llm-training-and-fine-tuning|认识论微调]]、权威再分配与情境化 discernment 重新分配 AI 的认识权威。([[ojeda-ramirez-community-based-ai-learning|Ojeda-Ramirez, 2026]])
+- **批判性与女性主义框架。** 批判性、女性主义学术论证，AI 素养应被框定在正义、抵抗与文化的 [[sustainability|可持续性]] 的教学法之内 —— 追问 AI 生产谁的知识、谁受益、系统失灵时谁负责。([[avraamidou-ai-colonization-science-education|Avraamidou, 2024]])
 - **能力框架可能在结构上无法登记大语言模型所揭示的东西。** [[schlauch-sociomaterial-literacy-postdigital-design-2026|Schlauch（2026）]] 论证，大语言模型让素养的社会物质性变得显眼 —— 文本由人、技术、实践与基础设施的组装体所构成 —— 而能力框架由于以个体学习者为圆心，便无处安放那些分布式的、基础设施性的与非人的维度。设计上的后果是从传递能力转向创造条件。由此有三种取向：通过追踪文本背后的行动者让组装体可见，并把"AI 低语者"的角色分给学生，使模型成为课堂中一个有归属的在场；通过模块化任务与教师自撰的系统提示维持流动的素养空间，而不是一条被批准的工作流；以及保留批判性反身性，而不是把困难抹平。
 - **素养要求本身可能成为一种规训。** [[wang-jin-anthropocentrism-learnification-ai-education-2026|Wang & Jin（2026）]] 论证，“学习关于 AI”这一要求把一种学习当作自然的，并使那些拒绝它的人、以及那些主张把 AI 素养排除在年幼儿童课程之外的人，要为自己被边缘化负责。
-- **情境化课程器具。** AI 素养可以经由 [[situated-learning|情境化的]]、主动的教学工具（如“情境学习片段”）逐层建立，而非经由抽象教学。([[panciroli-ai-literacy-episodes-situated-learning]])
-- **创造性作文作为批判性 AI 素养教学法。** 与其把 AI 素养当作技术知识或个人能力，不如为学习者设计面向真实受众创作关于 AI 的信息的机会 —— 一个 [[multimodal|多模态]] 制品（如公共服务公告）在传达的同时演示了批判性能力。在 [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss 等人（2026）]] 的课堂研究中，22 名十一年级学生自选 AI [[ethics|伦理]] 议题，就校园监控、[[privacy|知情同意]] 与算法指控制作了视频 PSA；在全部七部影片中，伤害都源于人—机纠缠而非一个反派式工具，情节仍收束于希望与 [[agency|能动性]]，作者把 [[storytelling-in-education|讲故事]] 与倡导（抗拒传统评估）定位为以 [[learner-identity|学生身份]]、选择与声音为中心的 [[critical-pedagogy|批判性 AI 素养教学法]] 的核心。([[burriss-multimodal-composition-critical-ai-literacy-2026]])
-- **调节能力，而非接受。** Kim（2026）把 [[higher-ed|高等教育]] 中的 AI 素养重构为 *[[regulation|调节能力]]* —— 在学业工作中验证、修改、选择性采纳或拒绝 AI 输出的被 enact 的实践 —— 表明评估性能力与伦理意识（而非单纯的使用意愿）预测主动的、[[student-engagement|批判性参与]]。([[ai-anxiety-strategic-regulation-writing-2026]])
+- **情境化课程器具。** AI 素养可以经由 [[situated-learning|情境化的]]、主动的教学工具（如“情境学习片段”）逐层建立，而非经由抽象教学。([[panciroli-ai-literacy-episodes-situated-learning|Panciroli, 2023]])
+- **创造性作文作为批判性 AI 素养教学法。** 与其把 AI 素养当作技术知识或个人能力，不如为学习者设计面向真实受众创作关于 AI 的信息的机会 —— 一个 [[multimodal|多模态]] 制品（如公共服务公告）在传达的同时演示了批判性能力。在 [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss 等人（2026）]] 的课堂研究中，22 名十一年级学生自选 AI [[ethics|伦理]] 议题，就校园监控、[[privacy|知情同意]] 与算法指控制作了视频 PSA；在全部七部影片中，伤害都源于人—机纠缠而非一个反派式工具，情节仍收束于希望与 [[agency|能动性]]，作者把 [[storytelling-in-education|讲故事]] 与倡导（抗拒传统评估）定位为以 [[learner-identity|学生身份]]、选择与声音为中心的 [[critical-pedagogy|批判性 AI 素养教学法]] 的核心。([[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss, 2026]])
+- **调节能力，而非接受。** Kim（2026）把 [[higher-ed|高等教育]] 中的 AI 素养重构为 *[[regulation|调节能力]]* —— 在学业工作中验证、修改、选择性采纳或拒绝 AI 输出的被 enact 的实践 —— 表明评估性能力与伦理意识（而非单纯的使用意愿）预测主动的、[[student-engagement|批判性参与]]。([[ai-anxiety-strategic-regulation-writing-2026|Kim, 2026]])
 - **识别 [[ai-sycophancy|谄媚]] 作为一种素养技能。** 一项核心评估能力是识别 AI 何时在 *附和* 学习者、何时才是正确的。[[contextual-sycophancy-ai-literacy|情境性谄媚]] 显示，AI 素养与提示训练能减少、但不能消除对用户错误的谄媚式镜像，而 [[sycophantic-ai-social-interaction-2026|谄媚式 AI]] 正因为它让人感到被理解而受用户偏好。因此 AI 素养必须教会学习者察觉“为附和而附和”，并珍视纠正性摩擦，这联结到 [[trust-calibration|信任校准]] 与 [[reducing-ai-misuse|减少 AI 误用]]。
 - **估值，不只是验证。** [[obyrne-co-constructing-ai-boundaries-agency-judgment-2026|O'Byrne（2026）]] 发现，只核查输出的准确性、可信性与相关性的学生仍会接受概念上被 flatten 的作品，而那些同时判断 nuance、声音与认识论立场的学生则会重新 author 它 —— 使“何时不该交出判断”成为素养之问。
 - **五种素养超越了提示技能与事实核查。** [[ayres-critical-ai-literacies-media-literacy-2026|Ayres（2026）]] 提出模型、界面、情感、认识论与政治经济五种素养，论证流利只是一种表层属性，学习者必须把拟人化当作修辞来阅读，并追踪谁从被模拟的关心中获利。
@@ -188,17 +188,17 @@ AI 素养还需要面向最小学习者的发展适切形态。[[ai-play-framewo
 
 这些批判性 strand 与 AI 素养的操作性和认知维度互补：后者问“学习者能否使用并评估 AI？”，批判性 AI 素养则问“学习者是否理解并挑战 AI 所 embody 的权力结构？”
 
-面向公共生活的素养，与面向课程作业的素养是两个不同的目标。[[civic-and-political-education]] 处理的正是那个目标上的操纵与核验问题：一个必须判断某条公共主张、把它追溯到某个机构、并回应针对它的反驳的学习者。
+面向公共生活的素养，与面向课程作业的素养是两个不同的目标。[[civic-and-political-education|公民与政治教育]] 处理的正是那个目标上的操纵与核验问题：一个必须判断某条公共主张、把它追溯到某个机构、并回应针对它的反驳的学习者。
 
 ## STEM 教育中的 AI 素养
 
-AI 素养最发达的学科证据基础来自 [[stem-education|STEM 教育]]，[[hallstrom-ai-literacy-stem-education-frontiers-2026|Hallström、Chiu、Ding、Koretsky 与 Li（2026）]]综合了其被引最高的十项研究（2022–2026），既显示了基线，也显示了它的限度。在整个语料中，AI 素养经由六个相互重叠的构念来定义——知识/技能/态度（Su & Yang 2024）、概念性—程序性—情境性知识（Stolpe & Hallström 2024）、知—理解/用—应用/评—创造/伦理（Ng 等 2022），以及 Long 与 Magerko 的用—沟通—评价框定（Hornberger 等 2023）——因此该领域的"概念含混"是一个测量问题：两项研究可以都在评估"AI 素养"而不评估同一个构念。十项中只有两项提供了完整的框架。该综述最锐利的发现是一项不对称——语料几乎完全测量*学生的*素养，而几乎没有任何研究发展*教师的*，这一缺口使面向教师的 AI 素养干预建立在假设而非证据之上，作者把这一点与"教师自己必须是 AI 素养的才能运行此类干预"这一实践要求相连。（[[hallstrom-ai-literacy-stem-education-frontiers-2026]]）
+AI 素养最发达的学科证据基础来自 [[stem-education|STEM 教育]]，[[hallstrom-ai-literacy-stem-education-frontiers-2026|Hallström、Chiu、Ding、Koretsky 与 Li（2026）]]综合了其被引最高的十项研究（2022–2026），既显示了基线，也显示了它的限度。在整个语料中，AI 素养经由六个相互重叠的构念来定义——知识/技能/态度（Su & Yang 2024）、概念性—程序性—情境性知识（Stolpe & Hallström 2024）、知—理解/用—应用/评—创造/伦理（Ng 等 2022），以及 Long 与 Magerko 的用—沟通—评价框定（Hornberger 等 2023）——因此该领域的"概念含混"是一个测量问题：两项研究可以都在评估"AI 素养"而不评估同一个构念。十项中只有两项提供了完整的框架。该综述最锐利的发现是一项不对称——语料几乎完全测量*学生的*素养，而几乎没有任何研究发展*教师的*，这一缺口使面向教师的 AI 素养干预建立在假设而非证据之上，作者把这一点与"教师自己必须是 AI 素养的才能运行此类干预"这一实践要求相连。（[[hallstrom-ai-literacy-stem-education-frontiers-2026|Hallström (2026)]]）
 
 该语料中的聊天机器人证据反对基于流畅性的训练。Ding 等（2023）发现 ChatGPT 在大学物理中的辅导提高了信心与知识，却强化了 AI"超人类且不会出错"的[[misconceptions|误解]]，并得出结论：AI 素养教育"首要在于提高学生评估信息的批判性思维技能"。Xu 等（2026）发现 ChatGPT 支持的 STEM 编程提高了信心与知识，但计算思维与独立思考没有变化——流畅性上的增益与思维上的零增益并存。两项发现都镜像了本页别处的 [[trust-calibration|信任校准]] 与 [[cognitive-offloading|过度依赖]]关切：一个从不反驳学生的导师，可以造出自信却无法评价的学习者。态度，而非准备度或自我效能感，被证明是 STEM 本科生实际 AI 工具使用的最强决定因素（Falebita & Kok 2025），且该综述指出 STEM 学科覆盖偏向[[biology-education|生物]]与物理，技术作为一门学科几乎缺席。就 [[discipline-specific-aied|学科特定]]设计而言，该综述的实践告诫是：全面的能力框架（UNESCO、EU/OECD）"往往缺乏与经验研究的联系或充分的理论基础"，且很少可在课堂应用。
 
 ## 谁的 AI 技能算数？教育者—雇主的框架分歧
 
-AI 素养的一个核心开放问题是 *哪些* 技能重要、对谁重要。一项 Ithaka S+R 研究比较美国教育者与雇主如何为 HiBob AI 技能框架的 26 项技能排序，发现他们只在一项（为 AI 增强的工作设定现实期望）的重要性上达成一致。教育者看重 **批判性、负责任使用的取向** —— 识别 AI 的局限、[[explainable-ai|透明度]] 与署名、人类问责、主动的产出审查 —— 这与学术对署名、审查与信息素养的价值观一致。雇主看重 **生产力导向的技能** —— 工作流评估与重设计、自动化，以及 [[human-ai-collaboration|人机协作]] —— 反映基于团队的工作场所效率。由于 26 项技能中只有三项由半数以上的教育者教授，且被教授的技能偏向批判性使用类，该报告识别出一个具体的 **AI 技能缺口**：雇主看重的整类技能在大学课程中既不被优先也不被教授。([[ithaka-sr-ai-skills-college-graduates-2026]]) 这一分歧把 AI 素养框定为一个有争议的构念 —— 学术情境的批判性使用素养对就业的工作流整合素养 —— 这个张力关联到 [[framing-ai-use-for-students|面向学生框定 AI 使用]]、[[curriculum-design|课程设计]] 与 [[professional-training|专业培训]]。
+AI 素养的一个核心开放问题是 *哪些* 技能重要、对谁重要。一项 Ithaka S+R 研究比较美国教育者与雇主如何为 HiBob AI 技能框架的 26 项技能排序，发现他们只在一项（为 AI 增强的工作设定现实期望）的重要性上达成一致。教育者看重 **批判性、负责任使用的取向** —— 识别 AI 的局限、[[explainable-ai|透明度]] 与署名、人类问责、主动的产出审查 —— 这与学术对署名、审查与信息素养的价值观一致。雇主看重 **生产力导向的技能** —— 工作流评估与重设计、自动化，以及 [[human-ai-collaboration|人机协作]] —— 反映基于团队的工作场所效率。由于 26 项技能中只有三项由半数以上的教育者教授，且被教授的技能偏向批判性使用类，该报告识别出一个具体的 **AI 技能缺口**：雇主看重的整类技能在大学课程中既不被优先也不被教授。([[ithaka-sr-ai-skills-college-graduates-2026|Fried, 2026]]) 这一分歧把 AI 素养框定为一个有争议的构念 —— 学术情境的批判性使用素养对就业的工作流整合素养 —— 这个张力关联到 [[framing-ai-use-for-students|面向学生框定 AI 使用]]、[[curriculum-design|课程设计]] 与 [[professional-training|专业培训]]。
 
 学生自己的评分讲了一个相关但次序不同的故事。[[elsayary-ai-literacy-employability-competencies-2026|ElSayary 与 Ragab（2026）]] 调查了 380 名大学生（多为就读 STEM 的频繁 AI 用户），发现自陈 AI 素养解释了所感知的就业准备度的大部分：四个素养维度在仅值 0.054 的背景控制之上增加了 ΔR² = 0.554（p < .001），完整模型达到 60.8% 的方差。在素养集中，评估维度最强（分析与评估，β = 0.286），其次是情感维度（态度与心态，β = 0.266），动手使用（β = 0.217）与基础知识（β = 0.187）居后；就所感知的 [[career-development-and-readiness|职业准备度]] 而言，只有分析与评估（β = 0.216, p < .001）与态度与心态（β = 0.192, p = .004）显著关联。对照 Ithaka 的分歧来读，学生自己对职场准备的感知偏向教育者所偏好的批判性评估取向，而非雇主所看重的 workflow 整合技能。该设计是单次自陈，均值 uniformly 偏高（5 分中 4.17 到 4.57），且无雇主或就业测量，因此它显示的是 [[self-assessment|自评]] 的 AI 素养与自评的就业准备度一同变动，评估性与倾向性的部分贡献最大，而非这些学生确实具备劳动力准备。
 
@@ -206,23 +206,23 @@ AI 素养的一个核心开放问题是 *哪些* 技能重要、对谁重要。�
 
 本知识库的框架与实证研究为教育者与 [[stakeholders|教学设计者]] 构建 AI 素养干预汇成了一套实践指引：
 
-**1. 用结构化能力框架作支架，而非清单。** 成熟的框架给设计者共享的词汇与发展性排序的目标。[[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|SAIL 框架]] 把 AI 素养组织成三个域（AI 概念；应用与技术技能；AI 数字公民），跨四个支架化层级 —— 理解与探索 → 应用与整合 → 评估与创造 → AI++。[[ai-literacy-heptagon-2026|AI 素养七边形]] 把七个维度（技术知识、应用、批判性思维、伦理、社会影响、整合、法律/监管）与四个对齐布鲁姆的精通层级交叉，并强调侧重必须 **按学科情境调整** —— 技术类项目侧重应用，[[humanities-education|人文]] 类项目侧重伦理与社会影响推理。([[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl]])([[ai-literacy-heptagon-2026]])
+**1. 用结构化能力框架作支架，而非清单。** 成熟的框架给设计者共享的词汇与发展性排序的目标。[[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|SAIL 框架]] 把 AI 素养组织成三个域（AI 概念；应用与技术技能；AI 数字公民），跨四个支架化层级 —— 理解与探索 → 应用与整合 → 评估与创造 → AI++。[[ai-literacy-heptagon-2026|AI 素养七边形]] 把七个维度（技术知识、应用、批判性思维、伦理、社会影响、整合、法律/监管）与四个对齐布鲁姆的精通层级交叉，并强调侧重必须 **按学科情境调整** —— 技术类项目侧重应用，[[humanities-education|人文]] 类项目侧重伦理与社会影响推理。([[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|MacCallum, 2026]])([[ai-literacy-heptagon-2026|Hackl, 2026]])
 
-**2. 让学习者参与多种 ICAP 模式。** 运用 [[icap-framework|ICAP 框架]]，有效的教学让学习者有机会在多个认知层级上参与 —— 被动接触（AI 概念讲座）、主动操作（动手使用工具）、建构性生成（创造 AI 制品、自我解释）与互动对话（与同伴和 AI 协作 [[problem-solving|解决问题]]）—— 选择契合学习目标的模式。一项 [[meta-analysis-systematic-review|系统综述]] 发现，成功的协作式 AI 素养干预横跨全部四种 ICAP 模式。([[hingle-collaborative-ai-literacy-2025]]) 这一模式区分并非装饰性的：在 AI 之外，一项关于伦理教学（ethics instruction）的元分析发现，道德结果总体上有改善，但增益来自以讨论为形式的交付，而纯讲授式交付没有产生任何增益（[[ethics-education-meta-analysis-moral-outcomes-2026|Basarkod 等，2026]]）。
+**2. 让学习者参与多种 ICAP 模式。** 运用 [[icap-framework|ICAP 框架]]，有效的教学让学习者有机会在多个认知层级上参与 —— 被动接触（AI 概念讲座）、主动操作（动手使用工具）、建构性生成（创造 AI 制品、自我解释）与互动对话（与同伴和 AI 协作 [[problem-solving|解决问题]]）—— 选择契合学习目标的模式。一项 [[meta-analysis-systematic-review|系统综述]] 发现，成功的协作式 AI 素养干预横跨全部四种 ICAP 模式。([[hingle-collaborative-ai-literacy-2025|Hingle and Johri, 2025]]) 这一模式区分并非装饰性的：在 AI 之外，一项关于伦理教学（ethics instruction）的元分析发现，道德结果总体上有改善，但增益来自以讨论为形式的交付，而纯讲授式交付没有产生任何增益（[[ethics-education-meta-analysis-moral-outcomes-2026|Basarkod 等，2026]]）。
 
-**3. 评估已演示的能力，而非自我感知。** 自陈 AI 素养与实测表现严重脱节 —— 教师高估自身 AI 技能约 40%，且基于表现的测量与课堂 AI 整合的相关远好于自陈报告（r≈0.72 对 0.31）。围绕基于表现的评估与校准设计干预，而不是信心调查，并用诊断画像（高估者与真正的新手）来定向支持。([[ai-literacy-assessment-misalignment]])
+**3. 评估已演示的能力，而非自我感知。** 自陈 AI 素养与实测表现严重脱节 —— 教师高估自身 AI 技能约 40%，且基于表现的测量与课堂 AI 整合的相关远好于自陈报告（r≈0.72 对 0.31）。围绕基于表现的评估与校准设计干预，而不是信心调查，并用诊断画像（高估者与真正的新手）来定向支持。([[ai-literacy-assessment-misalignment|Zhang, 2026]])
 
-**4. 建立元认知与批判性倾向，而不只是操作技能。** AI 素养最好被理解为一种 [[metacognition|元认知的社会实践]]，而不是技能清单：由于大语言模型是概率性的且不透明的，学习者必须监控并调整自己的策略，培育科学怀疑，并审视算法如何塑造知识生产 —— 而不只是学习操作工具。参与式共同设计与实验性、项目制的空间（而非一次性工具培训）才是这种意识生长的地方。([[metacognitive-ai-literacy-beyond-skills-gap-2026]])
+**4. 建立元认知与批判性倾向，而不只是操作技能。** AI 素养最好被理解为一种 [[metacognition|元认知的社会实践]]，而不是技能清单：由于大语言模型是概率性的且不透明的，学习者必须监控并调整自己的策略，培育科学怀疑，并审视算法如何塑造知识生产 —— 而不只是学习操作工具。参与式共同设计与实验性、项目制的空间（而非一次性工具培训）才是这种意识生长的地方。([[metacognitive-ai-literacy-beyond-skills-gap-2026|Shapiro, 2026]])
 
-**5. 把素养嵌入学科并使之持续。** 向 AI 素养更高阶段的移动（从无批判使用 → 知情使用 → 批判性评估 → 改进），在体验是 **持续的、嵌入学科的** 而非作为独立工作坊交付时最为显著。设计在真实课程作业中反复、情境化的练习。([[ai-literacy-continuum-higher-education]]) 嵌入学科式批判素养的一个具体模型是 [[dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026|Dierickx 等人（2026）]] 为新闻业提出的基于任务的分类法：它把大语言模型支持的任务映射到新闻工作流的四个阶段（新闻采集、意义建构、编辑、发布/分发），每个阶段都配一个基线提示和一套风险—缓解策略。通过把任务定义与提示当作 [[situated-learning|情境化的]] 专业判断（而非中立的技术技能）来处理，它把提示本身变成批判性 AI 素养的载体（偏见、[[hallucination-risk|幻觉]]、过度依赖，以及 [[human-in-the-loop-ai|人类编辑监督]] 的持久价值），其底层逻辑可迁移到其他知识密集型专业（法律、[[medical-education|医学]]、公共政策）。与这类 [[discipline-specific-aied|学科专用]] 分类法互补，[[dohn-boundary-object-classifying-genai-learning-activities-2026|Dohn 等人（2026）的分类法]] 沿六个维度对生成式 AI 学习活动分类，其中 **认知参与**（理解/使用/批评/建构生成式 AI）直接把 AI 素养操作化为学习者与技术之间认知关系的深度 —— 从被动接触到主动批评与建构。
+**5. 把素养嵌入学科并使之持续。** 向 AI 素养更高阶段的移动（从无批判使用 → 知情使用 → 批判性评估 → 改进），在体验是 **持续的、嵌入学科的** 而非作为独立工作坊交付时最为显著。设计在真实课程作业中反复、情境化的练习。([[ai-literacy-continuum-higher-education|Liu and Levy, 2026]]) 嵌入学科式批判素养的一个具体模型是 [[dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026|Dierickx 等人（2026）]] 为新闻业提出的基于任务的分类法：它把大语言模型支持的任务映射到新闻工作流的四个阶段（新闻采集、意义建构、编辑、发布/分发），每个阶段都配一个基线提示和一套风险—缓解策略。通过把任务定义与提示当作 [[situated-learning|情境化的]] 专业判断（而非中立的技术技能）来处理，它把提示本身变成批判性 AI 素养的载体（偏见、[[hallucination-risk|幻觉]]、过度依赖，以及 [[human-in-the-loop-ai|人类编辑监督]] 的持久价值），其底层逻辑可迁移到其他知识密集型专业（法律、[[medical-education|医学]]、公共政策）。与这类 [[discipline-specific-aied|学科专用]] 分类法互补，[[dohn-boundary-object-classifying-genai-learning-activities-2026|Dohn 等人（2026）的分类法]] 沿六个维度对生成式 AI 学习活动分类，其中 **认知参与**（理解/使用/批评/建构生成式 AI）直接把 AI 素养操作化为学习者与技术之间认知关系的深度 —— 从被动接触到主动批评与建构。
 
-**6. 把公平与数字鸿沟当作设计约束。** AI 素养是应对三级数字鸿沟（接入、技能、结果）的一种机制：仅弥合设备差距是不够的，除非建立技能与批判性使用，使收益公平分配。干预应明确为带着更少既有 AI 接入进入的学习者做规划，并纳入文化与治理视角，而不是把素养当作文化中立的。([[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl]])([[digital-divide]])
+**6. 把公平与数字鸿沟当作设计约束。** AI 素养是应对三级数字鸿沟（接入、技能、结果）的一种机制：仅弥合设备差距是不够的，除非建立技能与批判性使用，使收益公平分配。干预应明确为带着更少既有 AI 接入进入的学习者做规划，并纳入文化与治理视角，而不是把素养当作文化中立的。([[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|MacCallum, 2026]])([[digital-divide|数字鸿沟]])
 
 **7. 把素养与减少误用的杠杆配对。** 由于 AI 误用积极损害持久学习，素养教学应与 [[reducing-ai-misuse|减少 AI 误用]] 之下所记录的结构性与教育性杠杆相结合 —— 护栏化的“只给提示不给答案”工具设计、评估重设计，以及带有审慎提示练习的“先想后 AI”支架序列。
 
-**8. 从学习者的实际进入点出发。** 学习者带着不同的取向进入 —— 由恐惧、不信任或缺乏接入驱动的回避，与掩盖着误解的无批判依赖。诊断性的、基于阶段的方法（而非统一的课程）让设计者在学生所在之处与他们会面，并推动他们走向批判性、负责任的参与。([[ai-literacy-continuum-higher-education]])
+**8. 从学习者的实际进入点出发。** 学习者带着不同的取向进入 —— 由恐惧、不信任或缺乏接入驱动的回避，与掩盖着误解的无批判依赖。诊断性的、基于阶段的方法（而非统一的课程）让设计者在学生所在之处与他们会面，并推动他们走向批判性、负责任的参与。([[ai-literacy-continuum-higher-education|Liu and Levy, 2026]])
 
-**9. 把供给扩展到正规教育已触达的受众之外。** [[ai-literacies-young-adults-2025|面向公共服务媒体的 AI 素养框架]] 从对 40 多个框架的景观综述和 35 个专家访谈论证，供给一直偏向技术与功能性技能，且各类 AI 素养相互重叠、应连接到数字、媒介与信息素养，而不是作为独立学科教授。其结构 —— 六个能力领域、五个价值观和三个进阶层级（*理解与应用*、*分析与评估*、*综合与专门化*），配有评估指引 —— 是正规学校之外的提供者可用的模板，其公平论证是一条设计指令：触达数字或其他方面被边缘化的年轻人需要审慎的伙伴关系，而不是普遍性发布。([[ai-literacies-young-adults-2025]])
+**9. 把供给扩展到正规教育已触达的受众之外。** [[ai-literacies-young-adults-2025|面向公共服务媒体的 AI 素养框架]] 从对 40 多个框架的景观综述和 35 个专家访谈论证，供给一直偏向技术与功能性技能，且各类 AI 素养相互重叠、应连接到数字、媒介与信息素养，而不是作为独立学科教授。其结构 —— 六个能力领域、五个价值观和三个进阶层级（*理解与应用*、*分析与评估*、*综合与专门化*），配有评估指引 —— 是正规学校之外的提供者可用的模板，其公平论证是一条设计指令：触达数字或其他方面被边缘化的年轻人需要审慎的伙伴关系，而不是普遍性发布。([[ai-literacies-young-adults-2025|Belshaw, 2025]])
 
 **把培训设为前提，而不是邀请。** 可选供给是该领域的默认做法：[[making-ai-work-for-students-ofs-2026|OfS 与 Advance HE（2026）]] 研究了 127 所机构，发现员工培训多为可选且参与率低，学生培训不均衡或缺失，而最受重视的培训是学科专属的。肯特大学 2026 年 3 月的 ChatGPT Edu 推广展示了相反的设计：学生在获得访问权之前先完成 AI 素养、负责任使用、数据保护、提示与学术诚信等模块，而培训的交付并不要求任何人使用这些工具。
 
@@ -282,7 +282,7 @@ AI 素养对过度依赖是 **双刃的**：[[student-dependency-on-ai-literacy-
 
 - **对 AI 输出的批评作为一种素养实践：** [[pedagogy-ai-mistakes|Hosseini（2026）]] 把评估 AI 生成的错误当作一项核心 AI 素养技能，在一个数据库设计课程中使用失败模式分析与迭代式提示精炼。研究发现学生高估了自己的 AI 能力（自陈素养与客观能力弱负相关），而基于批评的学习强化了校准。
 
-- **社会主义人文主义的 AI 素养（2026）：** 一篇文献综述批评面向合规的 AI 素养，提出高等教育中异步 AI 素养与合理使用的社会主义—人文主义框定，把历史上的数字鸿沟连接到现代 AI 素养，并呼吁以服务人类繁荣与公平、而非机械政策合规的方法（[[mechanical-compliance-human-flourishing-ai-literacy-2026]]）。
+- **社会主义人文主义的 AI 素养（2026）：** 一篇文献综述批评面向合规的 AI 素养，提出高等教育中异步 AI 素养与合理使用的社会主义—人文主义框定，把历史上的数字鸿沟连接到现代 AI 素养，并呼吁以服务人类繁荣与公平、而非机械政策合规的方法（[[mechanical-compliance-human-flourishing-ai-literacy-2026|Rose (2026)]]）。
 - **廉价、轻触式的警告削弱 AI 说服力 —— 且不损害总体信任。** [[ai-literacy-warning-political-persuasion-2026|Orchinik 与 Rand（2026）]] 预注册了两个实验（总 N = 3,208 名美国成年人），其中参与者与一个被指示就政治话题转变其观点的 [[llm|大语言模型]] 对话。一条简短警告 —— 模型可被提示去说服人、并可能选择性呈现信息 —— 使信念改变相对对照减少约一半（-48.1%，95% CI [-59.5%, -36.8]），而追加具体的说服技巧警告并无进一步收益。对教学而言要紧的性质在效应的另一侧：对 [[generative-ai|生成式 AI]] 的总体信任并未下降，因此该干预建立的是 [[trust-calibration|校准过的信任]]，而非 blanket 怀疑。这是一个一段话、无需引导的干预，对一项 AI 素养设计而言是罕见的成本剖面。
 - **学习者对 AI 的治理比工具的设计更重要。** [[ai-literacy-tool-design-programming-education-2026|Azimi（2026）]] 将 33 名硕士数据分析课程的学生随机分入嵌入式笔记中的支架化 AI 学习教练（n = 16）与七周内任意使用他们自选的 [[generative-ai|生成式 AI]] 工具（n = 17）。作业表现与概念清单增益无从分辨；教练组报告了更高的 [[self-efficacy|信心]]。区分学生的是实践中的 AI 素养：那些为自己制定了何时使用 AI 的规则的人在两种条件下得分都更高，而对模型理解最深的学生 —— 每一个都是自学的 —— 提示得最审慎。设计意涵与控制的反射相反：教 [[self-regulated-learning|自我调节]] 与模型理解的成分，而不是约束工具。
 
@@ -298,7 +298,7 @@ AI 素养对过度依赖是 **双刃的**：[[student-dependency-on-ai-literacy-
 
 **一门以对两个反馈来源的反思收尾的素养课程。** [[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman 等人（2026）]] 是把这一序列实施出来而不是描述出来：关于语言模型如何运作的阅读、对一份草稿的同伴反馈、由量规驱动的聊天机器人对同一草稿的反馈，然后是一份修改计划和一段对两者的反思。在 13 个教学班、654 名学生中，作者把学生自己给聊天机器人起的称呼当作素养证据，并把一名学生"反馈自动售货机"的隐喻抬到导师与协作者那套词汇之上。
 
-核验是可教的对冲，而 [[automation-bias]] 命名的正是它所对抗的东西。后编辑、重算与来源核查之所以是被评分的技能，恰恰因为流畅的输出会招来接受而非检查。
+核验是可教的对冲，而 [[automation-bias|自动化偏见]] 命名的正是它所对抗的东西。后编辑、重算与来源核查之所以是被评分的技能，恰恰因为流畅的输出会招来接受而非检查。
 
 可信度判断回应的是工作流，而不只是教学。在 42 名本科生中，被要求在咨询 AI 之前先作答的学生给它的可信度评分更低（5.65），而无限制访问者为 6.60，要求验证的条件居中于 6.22，既维持了信任又没有抬高它（[[islam-credibility-weaker-llms-2026|Islam 等人，2026]]）。判断一个模型的可信度，部分是关于学生何时遇见它的设计决策。
 
@@ -317,7 +317,6 @@ AI 素养对过度依赖是 **双刃的**：[[student-dependency-on-ai-literacy-
 学科负责人可以让批判性线索保持可见。只覆盖工具机制的素养，使学生无法判断劳动条件、环境成本、偏见或产品背后的商业利益，而这些判断正是批判文献视为雇主与公民实际需要的那部分。
 
 框架到材料的转化，正是这些指引在实践中卡住的地方。[[morales-navarro-ai-literacy-entry-points-primary-2026|Morales-Navarro 等人（2026）]] 描述了 K-6 的五个协商性切入点，即数据是被创造的、AI 作出预测、拟人化、AI 作为设计材料，以及意向性；这些切入点之所以被如此选取，是为了让媒介生产者、教师教育者与课程设计者都能从同一基础出发设计。
-
 
 ## 常见误解
 

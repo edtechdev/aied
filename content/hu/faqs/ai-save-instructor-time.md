@@ -6,10 +6,10 @@ weight: 78
 foundations: [ai-literacy, educational-development, teacher-role]
 assessment: [ai-feedback-quality]
 audience: [instructors, faculty developers]
-updated: "2026-11-15T16:21:23-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 translation_of: faqs/ai-save-instructor-time
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-21T11:03:45-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ Csütörtök este van, a nyolcadik héten. Három óravázlat esedékes hétfőr
 
 Mindketten ugyanazt az eszközt írják le. Időt takarít meg olyan anyag piszkozatán, amelyet amúgy is átírt volna, és időt visz el, amikor egy konkrét hallgatóról szóló ítéletre irányítja. Hogy a megtakarítás az Öné lesz-e, egy döntéstől függ, amelyet a legtöbb oktató soha nem hoz meg: mire valók a visszanyert órák.
 
-A megbeszélés lényege: adja át az első piszkozatot, és tartsa meg az ítéletet. Az óravázlatok, a kidolgozott példák, a vitakérdések, a [[formative-assessment|formáló]] kvízkérdések, az alternatív magyarázatok, a rubrikák megfogalmazása és a rutin adminisztratív szöveg olyan munka, amelyet meg tud határozni, ellenőrizni és javítani. A célok, a záró jegyek és bármilyen döntés egy konkrét tanulóról Önnél marad. Nevezze meg, mit vásárol az időnyereség, mert az időmegtakarításról szóló bizonyíték arról szól, hová megy az idő.
+A megbeszélés lényege: adja át az első piszkozatot, és tartsa meg az ítéletet. Az óravázlatok, a kidolgozott példák, a vitakérdések, a [[formative-assessment|formáló]] kvízkérdések, az alternatív magyarázatok, a [[rubrics|rubrikák]] megfogalmazása és a rutin adminisztratív szöveg olyan munka, amelyet meg tud határozni, ellenőrizni és javítani. A célok, a záró jegyek és bármilyen döntés egy konkrét tanulóról Önnél marad. Nevezze meg, mit vásárol az időnyereség, mert az időmegtakarításról szóló bizonyíték arról szól, hová megy az idő.
 
 ## A rövid változat
 
@@ -47,6 +47,8 @@ Ugyanabban a munkában egy második adathalmaz, több mint 104 000 üzenet több
 
 Ez újraosztás, nem csökkentés: amit a [[generative-ai|generatív MI]]-től kap, az az üres oldal és egy elég konkrét piszkozat közötti különbség ahhoz, hogy vitatkozni lehessen vele.
 
+Két kísérlet a Teacher Choices programból ugyanezt a megállapítást teszi órára. 68 angol középiskolában a 7. és 8. évfolyam természettudományos óráinak előkészítési ideje heti 81,5 percről 56,2 percre esett, ami 25,3 perces megtakarítás, észlelhető minőségvesztés nélkül ([[roy-chatgpt-lesson-preparation-nfer-2024|Roy et al., 2024]]). Az adag kicsi volt, és zsugorodott: az eszköz az első öt hétben a kijelölt órák 39%-át fedte le, a másodikban 29%-át. Egy általános iskolai Aila-kísérlet heti 2,51 óra tervezési időt talált 3,32-vel szemben, ötöddel kevesebbet, egy olyan eszközön, amely az órák 7%-át érte el, és a félév során csökkent ([[roy-aila-lesson-planning-teacher-choices-2026|Roy et al., 2026]]).
+
 ## A feladatot ahhoz illessze, amihez az eszköz jól ért
 
 A minőség egyenetlen, de olyan mintázatban, amely elég stabil a tervezéshez. A vak bírálók a szakemberek által tervezett anyagokkal szemben az órazáró következtetések és a kilépőjegyek MI-változatait 59,7%-ban részesítették előnyben, a középiskolai tartalomhoz készült MI-anyagot pedig 59,2%-ban. A megtakarítás ott is nő, ahol a magabiztossága a legalacsonyabb: a saját tárgyán kívüli tanítás az az eset, ahol a legszélesebb a rés aközött, amit az eszköz ad Önnek, és amit egyedül írt volna.
@@ -54,6 +56,8 @@ A minőség egyenetlen, de olyan mintázatban, amely elég stabil a tervezéshez
 Két kategória ellenkező irányba fut. Az általános iskolai szintű anyagnál az embereket részesítették előnyben az esetek nagyjából 65%-ában a fejlődési megfelelőség miatt. A célzott [[scaffolding|állványok]] [[multilingual-learning|többnyelvű]] [[learners|tanulókhoz]] és a [[special-education|gyógypedagógiai]] ellátásban részesülő hallgatókhoz semlegesnek jöttek vissza, nem tévesnek, ami rosszabb, mint amilyennek hangzik, mert egy semleges állványt az elejétől újra kell építeni.
 
 A teszt, amely ezt előre jelzi, mielőtt egy estét ráköltene: meg tudja-e fogalmazni a specifikációt elég pontosan ahhoz, hogy ellenőrizni tudja a kimenetet? Egy kilépőjegy egy célról: igen. Hogy egy bekezdés megfelel-e egy konkrét kilencévesnek, aki két évvel az osztálya szintje alatt olvas: nem.
+
+A képzés az az eset, amely tisztán elválasztja a két hatást. Egy háromkaros kísérletben a ChatGPT-hozzáférés 34%-kal csökkentette az előkészítési időt, az előzetes képzés további 21%-kal csökkentette, miközben a plusz képzés nem hozott további nyereséget a vak minőségértékelésben ([[appel-genai-teacher-lesson-preparation-experiment-2026|Appel et al., 2026]]). A gyorsabb és a jobb szétvált: a képzett stratégia gyorsabb volt anélkül, hogy jobb lett volna.
 
 ## Adjon a visszanyert órának úti célt
 
@@ -65,11 +69,11 @@ A fenntartás az a mondat, amelyet érdemes a megbeszélésre vinni. A legalacso
 
 ## Mérje a megtakarítást, ne érezze
 
-Az időmegtakarítás az az állítás, amelyet az oktatók a legmegbízhatóbban tévesen ítélnek meg magukról. Három előre regisztrált vizsgálatban, 2 691 résztvevővel, az emberek alábecsülték, milyen gyakran használták az MI-t, és túlbecsülték a megtakarított időt és erőfeszítést: a feladatokat gyorsabbnak és könnyebbnek jelentették, miközben az objektív mérések nem mutattak különbséget. Ha valaki egy munkamenetben korábban használja az eszközt, az előre jelezte a későbbi gyakoribb használatot, így a hiba egyetlen délutánon belül halmozódik ([[efficiency-gain-illusion-ai-overreliance]]).
+Az időmegtakarítás az az állítás, amelyet az oktatók a legmegbízhatóbban tévesen ítélnek meg magukról. Három előre regisztrált vizsgálatban, 2 691 résztvevővel, az emberek alábecsülték, milyen gyakran használták az MI-t, és túlbecsülték a megtakarított időt és erőfeszítést: a feladatokat gyorsabbnak és könnyebbnek jelentették, miközben az objektív mérések nem mutattak különbséget. Ha valaki egy munkamenetben korábban használja az eszközt, az előre jelezte a későbbi gyakoribb használatot, így a hiba egyetlen délutánon belül halmozódik ([[efficiency-gain-illusion-ai-overreliance|Yu, 2026]]).
 
 Ami segít, az a [[metacognition|metakognitív]] kalibrálás, és ennek olcsó változata a napló. Két hétig jegyezze fel három visszatérő feladat kezdő és záró időpontját, egyet az eszközzel és kettőt anélkül. Számítson egy feladatra nagy, valódi megtakarítással, többre semmilyennel, és egy-kettőre, ahol az eszköz hozzátett egy ellenőrző lépést, amely megette a nyereséget.
 
-Az erőfeszítés és a képesség szintén szétválik. Egy 13 felsőoktatási tanárral folytatott, résztvevőn belüli vizsgálat azt találta, hogy az MI-hozzáférés a [[learning-design|tanulástervezés]] észlelt kognitív erőfeszítését 6,33-as mediántól 3,33-ra csökkentette (p = 0,004), míg a rá épített [[prompt-engineering|promptolási]] képzés nem javította a tervek minőségét ([[pishtari-teacher-ai-training-learning-design-2026]]). Kevesebb feszültség egy csütörtök estén valódi előny. Ez nem bizonyíték arra, hogy a tervek javultak.
+Az erőfeszítés és a képesség szintén szétválik. Egy 13 felsőoktatási tanárral folytatott, résztvevőn belüli vizsgálat azt találta, hogy az MI-hozzáférés a [[learning-design|tanulástervezés]] észlelt kognitív erőfeszítését 6,33-as mediántól 3,33-ra csökkentette (p = 0,004), míg a rá épített [[prompt-engineering|promptolási]] képzés nem javította a tervek minőségét ([[pishtari-teacher-ai-training-learning-design-2026|Pishtari, 2026]]). Kevesebb feszültség egy csütörtök estén valódi előny. Ez nem bizonyíték arra, hogy a tervek javultak.
 
 ## Tartsa a célokat és a záró jegyeket a saját oldalán
 

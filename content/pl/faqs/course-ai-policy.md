@@ -2,6 +2,7 @@
 title: "Jak napisać politykę dotyczącą SI na kursie i zakomunikować ją studentom?"
 created: "2026-09-16T15:58:20-04:00"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
+connected_podcasts: [design-dont-detect]
 weight: 70
 type: faq
 foundations: [academic-integrity, framing-ai-use-for-students, reducing-ai-misuse]
@@ -12,9 +13,9 @@ audience: [instructors, curriculum designers]
 level: [higher ed, secondary]
 methods: [qualitative-research]
 institutions: [educational-policy-ai]
-updated: "2026-11-15T15:44:00-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 translation_of: faqs/course-ai-policy
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:49:27-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -140,9 +141,9 @@ Wskazują problem redakcyjny wart skopiowania do własnej rewizji. Zasady ograni
 
 **„Studenci po prostu to ukryją”.** Część ukryje, a pytanie projektowe brzmi, których studentów dana zasada kusi. Odstraszanie działa przez **rozróżnialność** detektora między użyciem ukrytym i pracą zgodną, a nie przez jego surowy wskaźnik wykrycia. Gdy dodatkowa czułość daje więcej nowych wyników fałszywie dodatnich niż nowych prawdziwie dodatnich, **silniejszy nadzór może uczynić ukrywanie relatywnie bardziej atrakcyjnym**, bo uczciwi studenci są karani szybciej, niż identyfikuje się ukrywających. Zezwolenie i ujawnienie to odrębne zasoby: zezwolenie przesuwa granicę dopuszczalnego użycia, ujawnienie zmienia widoczność. Trzeba zdiagnozować, gdzie zadanie przyciąga studenta najbardziej skłonnego do ukrywania, i projektować dla tego studenta.
 
-**„Nie chcę zakazywać narzędzi, których nie potrafię wykryć”.** Nie trzeba. Zakaz to jedna z czterech reakcji projektowych, obok monitorowania, dozwolonego użycia z ujawnieniem i przeprojektowania. Przeprojektowanie zmienia to, co zadanie nagradza, i pozostaje kosmetyczne, jeśli rubryka nadal ocenia głównie produkt końcowy. [[teaching-intro-ai-course-redesign-bill-of-rights-2026|Pisan (2026)]] pokazuje poziomy wypowiedziane wprost: SI jest wykluczona na [[cs-education|wstępnym kursie programowania]], bo outsourcowanie pierwszych pętli usuwa to, czego się uczy; zachęcana w projektach ze struktur danych (Copilot dozwolony) i wykluczona z egzaminów pisanych ręcznie; pomoc w nauce i powtórce na wyższym kursie systemów; i **wymagana** na samym kursie o SI, gdzie jedna granica niosła większość ciężaru. Model może pisać kod, a refleksje muszą być własnym głosem studenta. Egzaminy usunięto całkowicie, a ocenianie przeniesiono na pracę, której model nie napisze po cichu za studenta.
+**„Nie chcę zakazywać narzędzi, których nie potrafię wykryć”.** Nie trzeba. Zakaz to jedna z czterech reakcji projektowych, obok monitorowania, dozwolonego użycia z ujawnieniem i przeprojektowania. Przeprojektowanie zmienia to, co zadanie nagradza, i pozostaje kosmetyczne, jeśli [[rubrics|rubryka]] nadal ocenia głównie produkt końcowy. [[teaching-intro-ai-course-redesign-bill-of-rights-2026|Pisan (2026)]] pokazuje poziomy wypowiedziane wprost: SI jest wykluczona na [[cs-education|wstępnym kursie programowania]], bo outsourcowanie pierwszych pętli usuwa to, czego się uczy; zachęcana w projektach ze struktur danych (Copilot dozwolony) i wykluczona z egzaminów pisanych ręcznie; pomoc w nauce i powtórce na wyższym kursie systemów; i **wymagana** na samym kursie o SI, gdzie jedna granica niosła większość ciężaru. Model może pisać kod, a refleksje muszą być własnym głosem studenta. Egzaminy usunięto całkowicie, a ocenianie przeniesiono na pracę, której model nie napisze po cichu za studenta.
 
-**„Polityka mojej instytucji już to obejmuje”.** Mniej, niż się wydaje. Luka biegnie w obie strony: 92% sylabusów podaje wyraźne wytyczne, zasady lokalne odchodzą od wytycznych instytucji, a tylko w 47 instytucjach oba poziomy były wykrywalne. Zamówienia, dane i cykle przeglądu należą do [[institutional-ai-policy|Jak napisać i wdrożyć instytucjonalną politykę dotyczącą SI?]], ale przełożenie na salę należy do nauczyciela. Nash i Burriss konkludują, że instytucje muszą wyposażyć nauczycieli zarówno w zdolność przyjmowania, jak i odmawiania, wraz z wytycznymi i [[educational-development|rozwojem zawodowym]], które pozwalają nauczycielowi odrzucić konkretne użycie SI bez bycia ukazanym jako zacofany. Technodeterminizm ich uczestników przeczył ich własnym zobowiązaniom [[pedagogy|pedagogicznym]]. Polityka instytucjonalna nie jest osłoną dla własnego osądu.
+**„Polityka mojej instytucji już to obejmuje”.** Mniej, niż się wydaje. Luka biegnie w obie strony: 92% sylabusów podaje wyraźne wytyczne, zasady lokalne odchodzą od wytycznych instytucji, a tylko w 47 instytucjach oba poziomy były wykrywalne. Zamówienia, dane i cykle przeglądu należą do [[institutional-ai-policy|Jak napisać]], ale przełożenie na salę należy do nauczyciela. Nash i Burriss konkludują, że instytucje muszą wyposażyć nauczycieli zarówno w zdolność przyjmowania, jak i odmawiania, wraz z wytycznymi i [[educational-development|rozwojem zawodowym]], które pozwalają nauczycielowi odrzucić konkretne użycie SI bez bycia ukazanym jako zacofany. Technodeterminizm ich uczestników przeczył ich własnym zobowiązaniom [[pedagogy|pedagogicznym]]. Polityka instytucjonalna nie jest osłoną dla własnego osądu.
 
 **„Nie ma czasu przepisać sylabusa w tym miesiącu”.** Wystarczy przeprowadzić inwentaryzację raz, na zadaniu, które niepokoi, i zabrać wynik prosto do karty zadania. Zdanie w sylabusie może poczekać do następnego cyklu rewizji. Studenci i tak działają na podstawie karty zadania.
 
@@ -160,4 +161,4 @@ Wskazują problem redakcyjny wart skopiowania do własnej rewizji. Zasady ograni
 
 ## Dokąd dalej
 
-Zarządzanie, polityka danych, zamówienia i cykle przeglądu należą do [[institutional-ai-policy|Jak napisać i wdrożyć instytucjonalną politykę dotyczącą SI?]]; nakazane zasady instytucjonalne i okręgowe leżą przy [[educational-policy-ai|polityce edukacyjnej dotyczącej SI]] i [[governance|zarządzaniu]]. Przebudowa zadania tak, by ocena nadal wspierała obronny wniosek, leży przy [[redesign-assessment-ai-era|przeprojektowaniu oceniania w erze SI]], argument o egzekwowaniu jest w [[reduce-ai-cheating|ograniczaniu oszukiwania z użyciem SI]], decyzja o detektorze w [[should-we-use-ai-detectors|kwestii używania detektorów SI]], a schemat etykiet w [[ai-assessment-scale-reform|reformie skali oceniania z SI]].
+Zarządzanie, polityka danych, zamówienia i cykle przeglądu należą do [[institutional-ai-policy|Jak napisać]]; nakazane zasady instytucjonalne i okręgowe leżą przy [[educational-policy-ai|polityce edukacyjnej dotyczącej SI]] i [[governance|zarządzaniu]]. Przebudowa zadania tak, by ocena nadal wspierała obronny wniosek, leży przy [[redesign-assessment-ai-era|przeprojektowaniu oceniania w erze SI]], argument o egzekwowaniu jest w [[reduce-ai-cheating|ograniczaniu oszukiwania z użyciem SI]], decyzja o detektorze w [[should-we-use-ai-detectors|kwestii używania detektorów SI]], a schemat etykiet w [[ai-assessment-scale-reform|reformie skali oceniania z SI]].

@@ -30,6 +30,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_faqs: [developing-ai-tutor, designing-ai-into-learning, making-ai-better-at-supporting-learning]
+connected_podcasts: [friction-is-your-friend]
 ---
 
 *Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle.*
@@ -84,13 +85,13 @@ Gardez la grille et les instructions en dehors de la fenêtre de contexte contr�
 
 ## Étayez le travail au lieu de l'accomplir
 
-Un système qui répond met fin à la réflexion pour laquelle il a été acheté. Deux pièces ont leur place dans le ticket : une barrière d'essai, pour qu'aucune production n'apparaisse avant que l'étudiant se soit engagé sur quelque chose, et un [[human-in-the-loop-ai|chemin d'escalade humaine]] avec une destination nommée, ce qui, pour un produit de classe, signifie l'enseignant, sous une forme que l'enseignant peut traiter. Le [[scaffolding|étayage]] et le schéma [[socratic-method|socratique]] sont les versions produit de ce qu'un plan de leçon fait à la main ; [[developing-ai-tutor]] couvre le diagnostic, les échelles d'indices et la rétroaction en détail.
+Un système qui répond met fin à la réflexion pour laquelle il a été acheté. Deux pièces ont leur place dans le ticket : une barrière d'essai, pour qu'aucune production n'apparaisse avant que l'étudiant se soit engagé sur quelque chose, et un [[human-in-the-loop-ai|chemin d'escalade humaine]] avec une destination nommée, ce qui, pour un produit de classe, signifie l'enseignant, sous une forme que l'enseignant peut traiter. Le [[scaffolding|étayage]] et le schéma [[socratic-method|socratique]] sont les versions produit de ce qu'un plan de leçon fait à la main ; [[developing-ai-tutor|Quelles sont les bonnes pratiques pour développer un tuteur d'IA efficace ?]] couvre le diagnostic, les échelles d'indices et la rétroaction en détail.
 
 ## Mettez l'accessibilité et l'équité dans la spécification
 
-Les exigences d'accessibilité sont assez concrètes pour un sprint : utilisation au clavier, compatibilité avec les lecteurs d'écran, sous-titres et transcriptions, contraste approprié, alternatives textuelles utilisables et compatibilité avec les [[ai-technologies|technologies d'assistance]]. Les fonctionnalités d'accessibilité générées par l'IA ont encore besoin d'un contrôle de qualité. Voir [[accessibility]].
+Les exigences d'accessibilité sont assez concrètes pour un sprint : utilisation au clavier, compatibilité avec les lecteurs d'écran, sous-titres et transcriptions, contraste approprié, alternatives textuelles utilisables et compatibilité avec les [[ai-technologies|technologies d'assistance]]. Les fonctionnalités d'accessibilité générées par l'IA ont encore besoin d'un contrôle de qualité. Voir [[accessibility|accessibilité]].
 
-Les tests d'équité devraient examiner l'ensemble de la chaîne et désagréger le comportement selon la langue, le handicap, la culture et d'autres caractéristiques pertinentes des apprenants, plutôt que de s'appuyer sur une exactitude agrégée. Un système qui obtient un bon score en moyenne et un mauvais score pour un groupe a livré l'échec à ce groupe. Voir [[bias-mitigation]] et [[equity-in-ai-education|Equity]].
+Les tests d'équité devraient examiner l'ensemble de la chaîne et désagréger le comportement selon la langue, le handicap, la culture et d'autres caractéristiques pertinentes des apprenants, plutôt que de s'appuyer sur une exactitude agrégée. Un système qui obtient un bon score en moyenne et un mauvais score pour un groupe a livré l'échec à ce groupe. Voir [[bias-mitigation|réduction des biais]] et [[equity-in-ai-education|Equity]].
 
 ## Concevez avec les personnes qui l'utiliseront
 
@@ -138,4 +139,4 @@ L'accessibilité est un ticket pour plus tard. Elle figure dans la spécificatio
 
 ## Où aller ensuite
 
-[[developing-ai-tutor]] couvre la construction, et [[designing-ai-into-learning]] couvre les réglages pédagogiques par défaut qui l'entourent. Pour savoir si la chose fonctionne une fois déployée, voir [[checking-whether-educational-ai-works]] ; pour les concepts de sécurité derrière le plan de test, [[pedagogical-safety]] et [[hallucination-risk]] ; pour le contexte des achats, [[legal-issues-and-risks]].
+[[developing-ai-tutor|Quelles sont les bonnes pratiques pour développer un tuteur d'IA efficace ?]] couvre la construction, et [[designing-ai-into-learning|comment l'IA doit-elle être conçue dans l'expérience d'apprentissage ?]] couvre les réglages pédagogiques par défaut qui l'entourent. Pour savoir si la chose fonctionne une fois déployée, voir [[checking-whether-educational-ai-works|comment savoir si une IA éducative fonctionne correctement,]] ; pour les concepts de sécurité derrière le plan de test, [[pedagogical-safety|sécurité pédagogique]] et [[hallucination-risk|risque d'hallucination]] ; pour le contexte des achats, [[legal-issues-and-risks|questions juridiques]].

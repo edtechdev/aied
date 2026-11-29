@@ -5,6 +5,7 @@ updated: "2026-11-15T15:40:39-05:00"
 type: faq
 weight: 90
 audience: [instructors]
+connected_faqs: [evaluating-ai-interventions-methods, how-ai-impacts-students, top-10-findings-ai-education-instructors]
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [active-learning]
 assessment: [assessment, self-report-measures]
@@ -85,7 +86,7 @@ ai_assist:
 
 **4.** 在撤去支持的情况下检查一个可比的问题或另一种情境。
 
-这是一个教学上的起点，而不是一套已验证的序列；支持的合适分量与时机取决于学生和任务。它反映的是[[scaffolding]]与[[active-learning|主动学习]]两篇综合所强调的东西：好的支持帮助学习者理解、练习、评价，并最终能在支持更少的情况下自己完成。
+这是一个教学上的起点，而不是一套已验证的序列；支持的合适分量与时机取决于学生和任务。它反映的是[[scaffolding|脚手架]]与[[active-learning|主动学习]]两篇综合所强调的东西：好的支持帮助学习者理解、练习、评价，并最终能在支持更少的情况下自己完成。
 
 把这条原则用在目标上，而不是机械地用在每个功能上。“给脚手架，不要替代”是一条好规则，里面有陷阱。一个完整的示范解答可以是学生从中学习的东西，而一串提示同样可以变成他们不假思索点过去的东西。真正重要的是学习者拿这份帮助做了什么，这就是为什么[[cognitive-offloading|认知卸载]]与[[help-seeking|求助]]会落在同一个工具所能产生的两个相反端。
 
@@ -95,9 +96,9 @@ ai_assist:
 
 学生怎么用这个工具，比他们有没有这个工具更重要。在[[yan-cognitive-outsourcing-genai-assessments-2026|一项针对 38 名本科生的质性研究]]中，学生在无人监督的论文评估里，投入方式从[[cognitive-offloading|认知外包]]一直到认知再分配，也就是把努力从低层检索转向[[critical-thinking|批判性评价]]。多数学生，38 人中的 31 人，打算把生成式 AI 当作学习助手。而实际上 76.32% 依赖单轮对话——提问、拿到答案、结束；78.94% 在起草之前或之后使用工具，而不是贯穿任务全程。只有 8 名学生以持续、迭代的对话方式与工具结成认知伙伴。这条从外包到再分配的光谱，正是[[student-ai-interaction|学生与 AI 的互动]]所描述的东西。一位参与者把这种效应描述为“你忘掉它的速度也非常快”。
 
-[[pedagogy|教学法]]上的教训是：一律允许和一律禁止都会让学生靠猜。按那项研究的说法，改变了行为的是针对具体任务的指导——说明哪些认知工作必须由学生自己保留、哪种帮助是合适的；这是[[reduce-ai-cheating]]与[[reducing-ai-misuse]]中展开的设计方向。
+[[pedagogy|教学法]]上的教训是：一律允许和一律禁止都会让学生靠猜。按那项研究的说法，改变了行为的是针对具体任务的指导——说明哪些认知工作必须由学生自己保留、哪种帮助是合适的；这是[[reduce-ai-cheating|我怎样才能减少课程中的人工智能作弊？]]与[[reducing-ai-misuse|减少 AI 滥用]]中展开的设计方向。
 
-所以，把留存下来的思考做成你能评分的作品。在数学里，要求在求助之前先给出尝试过的解法，然后让学生使用这样的提示——“指出我应当重新考虑的第一步，给我一个有价值的提示，然后让我再试一次”——并要求给出新的解法加一段解释，而不是复述 AI 的答案。在写作里，让学生在请求批评之前先按量规评估自己的草稿，然后说明他们接受了哪些建议、修改了哪些、拒绝了哪些。如果目标是论证建构，AI 的文字不能替代“学生能建构论证”这一证据。如果目标是评价不同的修改方案，比较完整的范例就是合适的。[[writing-education|写作教育]]与[[feedback-literacy|反馈素养]]两页承载了细节。
+所以，把留存下来的思考做成你能评分的作品。在数学里，要求在求助之前先给出尝试过的解法，然后让学生使用这样的提示——“指出我应当重新考虑的第一步，给我一个有价值的提示，然后让我再试一次”——并要求给出新的解法加一段解释，而不是复述 AI 的答案。在写作里，让学生在请求批评之前先按[[rubrics|量规]]评估自己的草稿，然后说明他们接受了哪些建议、修改了哪些、拒绝了哪些。如果目标是论证建构，AI 的文字不能替代“学生能建构论证”这一证据。如果目标是评价不同的修改方案，比较完整的范例就是合适的。[[writing-education|写作教育]]与[[feedback-literacy|反馈素养]]两页承载了细节。
 
 综述对设计的要求在课程层面是同一个动作：把核查——也就是阅读、测试、修改、解释和批评 AI 的输出——做成一个被评分、可观察的组成部分，而不是留给学生自觉的一种期望。而且并不是每一种正当的结果都必须在没有 AI 的情况下展示。一门课程可以刻意教有效的 AI 辅助工作，这时你评估的是学生选择、核查、修改并为自己使用工具作辩护的能力，以及学科要求的那些独立基础。[[human-capability-test-learning-outcomes-ai-2026|A Human Capability Test for Learning Outcomes in the AI Era]]提出把独立能力、AI 增强的表现与核查责任这三者区分开来。它是一个概念框架，不是已验证的测量工具。
 
@@ -115,7 +116,7 @@ ai_assist:
 
 平台指标是最容易被带进采购决定的证据，也最容易被过度解读。在[[zhang-platform-scores-miss-ai-teaching-agents-2026|对八个 AI 教学智能体的评估]]中，[[medical-education|医学教育]]领域按平台自评分得出的排名，与经过专家验证的教学质量量规并不一致。按平台排名第三的智能体在量规质量上排最后，因为平台分数追踪的是互动期间的学生表现，而不是智能体的教学行为。内置指标是一个有待验证的假设。
 
-同样的怀疑也适用于你自己生成的证据。满意度问卷测量的是满意度，而感知到的学习是一种[[self-report-measures|自我报告]]，它与实测学习之间可以偏出很远。作业分数测量的是那份作业。两者都不能告诉你，三周之后工具关掉时学生能做什么，而[[evaluating-ai-interventions-methods]]给出了能让你更接近答案的对照设计。
+同样的怀疑也适用于你自己生成的证据。满意度问卷测量的是满意度，而感知到的学习是一种[[self-report-measures|自我报告]]，它与实测学习之间可以偏出很远。作业分数测量的是那份作业。两者都不能告诉你，三周之后工具关掉时学生能做什么，而[[evaluating-ai-interventions-methods|教师可以用哪些测量工具与研究方法去评价与人工智能相关的干预？]]给出了能让你更接近答案的对照设计。
 
 ## 教师容易搞错的地方
 
@@ -159,4 +160,4 @@ ai_assist:
 
 ## 接下来可以去哪里
 
-[[evaluating-ai-interventions-methods]]涵盖上面这些检查背后的测量与对照设计，[[ai-ed-evaluation|AI 教育评估]]是实操层面的评估指南。[[how-ai-impacts-students|AI 如何影响学生]]讲[[student-experience|学生体验]]那一侧，[[top-10-findings-ai-education-instructors|给教师的十大发现]]把同样的证据压缩成教师决策，[[limitations-in-aied-research|AIEd 研究中的局限]]则诚实交代这批文献目前还告诉不了你什么。如果你的问题已经变成一个评估问题，[[reduce-ai-cheating|减少 AI 作弊]]是下一页。
+[[evaluating-ai-interventions-methods|教师可以用哪些测量工具与研究方法去评价与人工智能相关的干预？]]涵盖上面这些检查背后的测量与对照设计，[[ai-ed-evaluation|AI 教育评估]]是实操层面的评估指南。[[how-ai-impacts-students|AI 如何影响学生]]讲[[student-experience|学生体验]]那一侧，[[top-10-findings-ai-education-instructors|给教师的十大发现]]把同样的证据压缩成教师决策，[[limitations-in-aied-research|AIEd 研究中的局限]]则诚实交代这批文献目前还告诉不了你什么。如果你的问题已经变成一个评估问题，[[reduce-ai-cheating|减少 AI 作弊]]是下一页。

@@ -51,11 +51,11 @@ Antizipierter Schaden ist selbst dokumentiert: In schwedischen Befragungs- und F
 
 ## Die Leistungs-Lern-Lücke
 
-Das Kernkonzept, in [[genai-performance-vs-learning]] artikuliert, ist, dass generative KI mühelos **Leistung** steigert — unmittelbare Effizienz und Ausgabequalität —, während sie dabei oft jene tiefe kognitive und [[metacognition|metakognitive]] Verarbeitung umgeht, die für **Lernen** nötig ist. Ein Werkzeug, das auf Leistung optimiert, kann Lernen daher untergraben. Die Lücke ist inzwischen kausal im Feldmaßstab demonstriert: eine [[rct|randomisierte kontrollierte Studie]] fand, dass unbewachte KI-Assistenz die Übungsleistung hob, aber spätere ungestützte Prüfungsergebnisse senkte.
+Das Kernkonzept, in [[genai-performance-vs-learning|Yan (2025)]] artikuliert, ist, dass generative KI mühelos **Leistung** steigert — unmittelbare Effizienz und Ausgabequalität —, während sie dabei oft jene tiefe kognitive und [[metacognition|metakognitive]] Verarbeitung umgeht, die für **Lernen** nötig ist. Ein Werkzeug, das auf Leistung optimiert, kann Lernen daher untergraben. Die Lücke ist inzwischen kausal im Feldmaßstab demonstriert: eine [[rct|randomisierte kontrollierte Studie]] fand, dass unbewachte KI-Assistenz die Übungsleistung hob, aber spätere ungestützte Prüfungsergebnisse senkte.
 
 ## Mechanismen des Schadens
 
-- **[[cognitive-surrender]]** — der Begriff, den Forschende dafür verwenden, dass Lernende das Denken an KI auslagern, als passive, unreflektierte Abhängigkeit, im Unterschied zur absichtlichen, strategischen Form des [[cognitive-offloading|kognitiven Auslagerns]]. Sie erzeugt einen messbaren Rückgang dauerhaften Wissens auf Bevölkerungsebene.
+- **[[cognitive-surrender|Kognitive Kapitulation]]** — der Begriff, den Forschende dafür verwenden, dass Lernende das Denken an KI auslagern, als passive, unreflektierte Abhängigkeit, im Unterschied zur absichtlichen, strategischen Form des [[cognitive-offloading|kognitiven Auslagerns]]. Sie erzeugt einen messbaren Rückgang dauerhaften Wissens auf Bevölkerungsebene.
 - **Antworten kopieren als Krücke** — Missbrauch wird weniger dadurch angetrieben, dass KI-Fehler Lernende in die Irre führen, als dadurch, dass Lernende Antworten kopieren statt zu lernen. Wenn Analysen des [[student-engagement|Engagements]] zeigen, dass Lernende überwiegend „nach der Antwort fragen“, folgt Lernschaden.
 - **Erosion der Motivation** — die wahrgenommene Verfügbarkeit einer mühelosen KI-Abkürzung reduziert autonome Motivation und Persistenz, gemäß [[self-determination-theory|Selbstbestimmungstheorie]]. Weil Persistenz das ist, was tiefes Lernen hervorbringt, verstärkt ihre Erosion den direkten Schaden.
 - **Lernverdrängung** — die Substitution von KI-Ausgabe für jene anstrengungsvollen Prozesse (Elaboration, Abruf, Selbsterklärung), die Wissen konsolidieren, im Einklang mit [[cognitive-offloading|Over-Reliance]].
@@ -89,7 +89,7 @@ Die wichtigste praktische Differenzierung ist, dass der Schaden **selektiv nach 
 
 ## Implikationen und Abhilfen
 
-- **[[guardrails|Leitplanken]] statt rohem Zugang:** [[prompt-engineering|Prompting]] nach dem Muster „Hinweis statt Antwort“ und von Lehrenden verfasstes [[scaffolding|Scaffolding]] neutralisieren den Krückeneffekt (siehe [[generative-ai-guardrails-harm-learning]]).
+- **[[guardrails|Leitplanken]] statt rohem Zugang:** [[prompt-engineering|Prompting]] nach dem Muster „Hinweis statt Antwort“ und von Lehrenden verfasstes [[scaffolding|Scaffolding]] neutralisieren den Krückeneffekt (siehe [[generative-ai-guardrails-harm-learning|Bastani (2025)]]).
 - **[[assessment|Assessment-Design]]:** KI-resistente und beaufsichtigte/ungestützte Assessments sind nötig, um Missbrauch sichtbar zu machen — und zu entmutigen.
 - **Kompetenz und Metakognition:** Training in [[ai-literacy|KI-Kompetenz]] und [[self-regulated-learning|Selbstregulation]], das Studierenden hilft, Vertrauensmuster und die Kosten der Umgehung der eigenen kognitiven Arbeit zu erkennen.
 

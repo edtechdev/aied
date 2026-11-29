@@ -159,4 +159,4 @@ Amri ya kitaasisi itabeba programu. Mgawo wa Kazakhstan ulianguka kwa takriban n
 
 ## Wapi kwenda baadaye
 
-[[faculty-ai-competencies]] inashughulikia lengo la umahiri lenyewe, na [[teacher-ai-competency|Umahiri wa Walimu katika AI]] na [[educational-development|Maendeleo ya Walimu]] vinabeba nyenzo za mfumo zilizo nyuma yake. Kwa kupanga AI ndani ya kozi badala ya ndani ya warsha, ona [[designing-ai-into-learning]]; kwa picha pana ya kitaasisi, [[top-10-findings-ai-education-instructors]] na [[institutional-ai-policy]].
+[[faculty-ai-competencies|Uwezo gani wanaohitaji waelimishaji kuhusu AI?]] inashughulikia lengo la umahiri lenyewe, na [[teacher-ai-competency|Umahiri wa Walimu katika AI]] na [[educational-development|Maendeleo ya Walimu]] vinabeba nyenzo za mfumo zilizo nyuma yake. Kwa kupanga AI ndani ya kozi badala ya ndani ya warsha, ona [[designing-ai-into-learning|AI inapaswa kubuniwa je katika uzoefu wa kujifunza?]]; kwa picha pana ya kitaasisi, [[top-10-findings-ai-education-instructors|ni matokeo gani 10 muhimu zaidi ya utafiti wa AI katika elimu ambayo walimu wanapaswa kuyajua?]] na [[institutional-ai-policy|tunaandika]].

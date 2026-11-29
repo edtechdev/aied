@@ -30,7 +30,7 @@ connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai
 - Schülerinnen und Schüler zogen den [[conversational-ai|Chatbot]] dem Notizenmachen vor und lernten dabei weniger. Wie würden Sie diese Falle erkennen, bevor der Test es tut?
 - Detektoren erreichen F1 0,96 bei ganzen Aufsätzen, 0,88 bei Sätzen und verlieren nach einer einzigen Überarbeitung ein Drittel ihres Recall. Welche Integritätsrichtlinie hält dem stand?
 - Nahezu jede Studie in der Sekundarstufe läuft vier bis zwölf Wochen und nutzt einen Test zu einer Unterrichtseinheit. Was würde eine einjährige Einführung auf Fachbereichsebene rechtfertigen?
-- Die berichtete Nutzung steigt von 12 auf 17, während [[trust]] in die Ausgaben unverändert bleibt. Wo in den Klassen 6–9 würden Sie das Überprüfen unterrichten?
+- Die berichtete Nutzung steigt von 12 auf 17, während [[trust|Vertrauen]] in die Ausgaben unverändert bleibt. Wo in den Klassen 6–9 würden Sie das Überprüfen unterrichten?
 
 ## Einführung
 
@@ -54,7 +54,7 @@ Dieselben Schülerinnen und Schüler adaptieren am schnellsten. In der Schweiz b
 
 - **Eine Person im Raum verändert das Erleben von Schwierigkeit.** Unter 149 Schülerinnen und Schülern der Sixth Form, die über dem Lehrplanniveau arbeiteten, berichteten 32,0% derjenigen, die im offenen Web suchten, Stress, 19,2% der Nutzerinnen und Nutzer eines GenAI-Tutors und 5,8% derjenigen mit einem menschlichen Tutor. Es wurde kein Lernergebnis gemessen ([[ennion-human-tutoring-genai-tutoring-search-2026|Ennion and McLellan, 2026]]).
 
-- **Affektsensitive Unterstützung kann die [[anxiety-and-stress|Angst]] verstärken, die sie adressiert.** In zwei [[chemistry-education|Chemie]]-Klassen der Jahrgangsstufe 9, die dieselbe 16-wöchige Laborsequenz durchliefen, stieg die Angst mit emotionalem KI-[[feedback]] (F = 4,60, p = 0,035) und blieb unter der Lehrkraft allein unverändert. Die Schülerinnen und Schüler konnten nicht erkennen, ob die beruhigenden Ratschläge des Systems oder das Vorgehen der Lehrkraft maßgeblich waren ([[liu-chemistry-lab-emotional-feedback-2026|Liu, Li, and Zhang, 2026]]).
+- **Affektsensitive Unterstützung kann die [[anxiety-and-stress|Angst]] verstärken, die sie adressiert.** In zwei [[chemistry-education|Chemie]]-Klassen der Jahrgangsstufe 9, die dieselbe 16-wöchige Laborsequenz durchliefen, stieg die Angst mit emotionalem KI-[[feedback|Rückmeldung]] (F = 4,60, p = 0,035) und blieb unter der Lehrkraft allein unverändert. Die Schülerinnen und Schüler konnten nicht erkennen, ob die beruhigenden Ratschläge des Systems oder das Vorgehen der Lehrkraft maßgeblich waren ([[liu-chemistry-lab-emotional-feedback-2026|Liu, Li, and Zhang, 2026]]).
 
 ## Schreiben, Lesen und Autorschaft
 
@@ -66,7 +66,7 @@ Dieselben Schülerinnen und Schüler adaptieren am schnellsten. In der Schweiz b
 
 ## Bewertung, Integrität und Prüfungsdruck
 
-- **Bewertungsübereinstimmung kann hoch und dennoch verzerrt sein.** Ein kommerzielles [[llm]]-Bewertungssystem erreichte gegenüber den AQA-GCSE-Punkten in [[physics-education|Physik]] ein quadratisch gewichtetes κ = 0,885 über 71 strittige Aufgaben, bewertete aber im Mittel um 0,30 Punkte und bei einer Frage um 6 Punkte zu hoch ([[ai-marking-accuracy-gcse-physics-2026|Bozdag and Qiu, 2026]]).
+- **Bewertungsübereinstimmung kann hoch und dennoch verzerrt sein.** Ein kommerzielles [[llm|Große Sprachmodelle]]-Bewertungssystem erreichte gegenüber den AQA-GCSE-Punkten in [[physics-education|Physik]] ein quadratisch gewichtetes κ = 0,885 über 71 strittige Aufgaben, bewertete aber im Mittel um 0,30 Punkte und bei einer Frage um 6 Punkte zu hoch ([[ai-marking-accuracy-gcse-physics-2026|Bozdag and Qiu, 2026]]).
 
 - **Ein Kappa zeigt nicht, ob ein Bewertungssystem manipulierbar ist.** Bei 22 geprompteten Modellen hoben 14 die Note um mehr als 5% der Skala an, wenn die Antwort eine Notiz enthielt, eines um 83,2%, und die Beschreibung der Schülerin bzw. des Schülers als leistungsstark erhöhte die Punktzahl in 28 von 66 Modell-Aufgaben-Paaren ([[porcaro-ai-grading-benchmark-2026|Porcaro, 2026]]).
 
@@ -96,7 +96,7 @@ Deshalb wird die Bewertungsfrage zu der Frage, was ein fertiges Produkt noch bes
 
 ## Verbindungen
 
-Die Sekundarstufe liegt zwischen [[primary-education]] und [[undergraduate-education]] und teilt die [[k-12]]-Fragen nach [[teacher-role|Kapazität der Lehrkräfte]] und [[equity-in-ai-education|Gerechtigkeit]]. Was sie unterscheidet, ist die Kombination aus externen Prüfungen und fachspezifischem Unterricht, die KI in Richtung Prüfungsvorbereitung, Bewertung und Unterstützung bei Kursarbeiten verschiebt. Dadurch werden [[assessment-validity|Validität]] und [[automated-assessment|automatisierte Punktevergabe]] hier zentraler als in den Primarjahren, in denen [[developmental-psychology|Entwicklungsangemessenheit]] dominiert. Der andere unterscheidende Strang ist [[self-regulated-learning]]: Jugendliche erhalten das Werkzeug, bevor sie das Urteilsvermögen zu seinem Einsatz haben, sodass [[metacognition]] und [[cognitive-offloading|Offloading]] entscheiden, ob ein Zuwachs entsteht.
+Die Sekundarstufe liegt zwischen [[primary-education|Primarstufe]] und [[undergraduate-education|Grundständiges Studium]] und teilt die [[k-12]]-Fragen nach [[teacher-role|Kapazität der Lehrkräfte]] und [[equity-in-ai-education|Gerechtigkeit]]. Was sie unterscheidet, ist die Kombination aus externen Prüfungen und fachspezifischem Unterricht, die KI in Richtung Prüfungsvorbereitung, Bewertung und Unterstützung bei Kursarbeiten verschiebt. Dadurch werden [[assessment-validity|Validität]] und [[automated-assessment|automatisierte Punktevergabe]] hier zentraler als in den Primarjahren, in denen [[developmental-psychology|Entwicklungsangemessenheit]] dominiert. Der andere unterscheidende Strang ist [[self-regulated-learning|Selbstreguliertes Lernen]]: Jugendliche erhalten das Werkzeug, bevor sie das Urteilsvermögen zu seinem Einsatz haben, sodass [[metacognition|Metakognition]] und [[cognitive-offloading|Offloading]] entscheiden, ob ein Zuwachs entsteht.
 
 ## Implikationen für die Praxis
 

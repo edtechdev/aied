@@ -52,7 +52,7 @@ W tej literaturze dominują dwie rodziny liczb. Obie mierzą, jak blisko wynik j
 
 **Wyniki zgodności** (QWK, kwadratowa kappa ważona) mierzą, jak blisko oceny modelu układają się względem ocen człowieka. Model może zgadzać się z oceniającym co do końcowej oceny, myląc się co do przyczyny, a przyczyna jest tym, z czego student się uczy.
 
-Student może dojść do błędnej odpowiedzi drogą błędną, która wygląda na poprawną, i żaden wynik podobieństwa tego nie zauważy. Jeśli rozumowanie jest tym, co ma znaczenie, miara musi je odczytywać: rubryka stosowana przez osobę albo sprawdzenie napisane dla tego konkretnego kroku.
+Student może dojść do błędnej odpowiedzi drogą błędną, która wygląda na poprawną, i żaden wynik podobieństwa tego nie zauważy. Jeśli rozumowanie jest tym, co ma znaczenie, miara musi je odczytywać: [[rubrics|rubryka]] stosowana przez osobę albo sprawdzenie napisane dla tego konkretnego kroku.
 
 Asystent kursu Linear Control Systems raportuje to we właściwy sposób. Jego najlepsza konfiguracja osiągnęła wynik podobieństwa **0,4093** wobec odpowiedzi referencyjnych, przy poprawie mierzonej rzetelnie powyżej zera, a autorzy mówią wprost, że liczby mierzą brzmienie i format ([[lora-finetuned-control-systems-course-qa-2026|asystent kursu Linear Control Systems]]). Wynik nie robi wrażenia, a artykuł i tak jest użyteczny, bo mówi, co ten wynik obejmuje.
 

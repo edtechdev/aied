@@ -48,4 +48,4 @@ ai_assist:
 
 ## Пов’язані поняття
 
-[[intelligent-tutoring]], [[llm]], [[agentic-ai]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]
+[[intelligent-tutoring|Інтелектуальний тьюторінг]], [[llm|великі мовні моделі]], [[agentic-ai|агентний ШІ]], [[knowledge-tracing|відстеження знань]], [[assessment|оцінювання]], [[explainable-ai|пояснюваний ШІ]]

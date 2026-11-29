@@ -41,9 +41,9 @@ AI에 관한 생물 교육 연구는 하나의 긴장 주변에 모입니다. AI
 
 **생물 실험실에서의 AI.** **[[chatgpt-virtual-lab-teaching-assistant-biology-2026|Doğru & Faulconer]]**는 학부 생물 실험실에서 ChatGPT를 **가상 교수 보조**로 시험하며, 인간 조교가 더 정확하고 더 효과적이라는 것을 발견했지만, 학생들은 40%의 경우 AI 응답을 선호했고 AI 출력을 45%의 경우에만 알아차렸습니다. 이는 부담을 덜어주는 잠재력과 함께, 잘못된 실험실 정보에 대비하는 "안전망"의 필요성을 함께 부각합니다. 이것은 화학 계열의 [[ai-supported-experimental-design-chemistry-2026|AI 지원 실험 설계]]와 [[philosophy-experimentation-ai-chemistry-2026|실험의 철학]]과 나란히 놓이며, 직접 수행하는 과학 실험실에서 AI에 대한 공통된 관심사를 공유합니다.
 
-**생물 교과 과정에 내장된 AI 리터러시.** **[[zha-ai-literacy-biology-case-study|Zha et al.]]**는 기계 학습과 신경망 개념을 고등학교 우수 생물 과정에 통합하고, AI 지식의 유의미한 향상과 생물이라는 맥락이 AI 학습을 뒷받침한다는 것을 발견했습니다. 이것은 [[stem-education]]에 AI 리터러시를 내장해야 한다는 근거이며, 이를 방과 활동으로 밀어내서는 안 된다는 근거입니다. **[[chatgpt-math-biology-challenge-based-learning-2025|Elizondo-García et al.]]**는 생물과 수학 수업에서 **챌린지 기반 학습** 안에 ChatGPT를 사용하며, 학생들이 즉시성을 중시하지만 진실성, [[teacher-role|교사]] 대체, 그리고 기술의 침식을 우려한다는 것을 발견했습니다. 이 연구는 개정된 학문적 진실성 규범과 AI 사용 윤리를 요구합니다.
+**생물 교과 과정에 내장된 AI 리터러시.** **[[zha-ai-literacy-biology-case-study|Zha et al.]]**는 기계 학습과 신경망 개념을 고등학교 우수 생물 과정에 통합하고, AI 지식의 유의미한 향상과 생물이라는 맥락이 AI 학습을 뒷받침한다는 것을 발견했습니다. 이것은 [[stem-education|STEM 교육]]에 AI 리터러시를 내장해야 한다는 근거이며, 이를 방과 활동으로 밀어내서는 안 된다는 근거입니다. **[[chatgpt-math-biology-challenge-based-learning-2025|Elizondo-García et al.]]**는 생물과 수학 수업에서 **챌린지 기반 학습** 안에 ChatGPT를 사용하며, 학생들이 즉시성을 중시하지만 진실성, [[teacher-role|교사]] 대체, 그리고 기술의 침식을 우려한다는 것을 발견했습니다. 이 연구는 개정된 학문적 진실성 규범과 AI 사용 윤리를 요구합니다.
 
-**AI 시대의 비판적 사고.** **[[critical-thinking-biological-sciences-ai-2025|Papaneophytou & Nicolaou]]**는 AI가 생물 연구를 형성함에 따라 **비판적 사고** — 회의주의, 맥락적 이해, 윤리적 추론 — 가 의도적으로 길러져야 하며, AI 출력을 검증하고 [[equity-in-ai-education|편향]]을 막는 데 [[human-in-the-loop-ai|인간의 감독]]이 여전히 필수불가결하다고 주장합니다. 이것은 지식 기반 전반의 [[reducing-ai-misuse]]와 [[cognitive-offloading]] 우려와 연결됩니다.
+**AI 시대의 비판적 사고.** **[[critical-thinking-biological-sciences-ai-2025|Papaneophytou & Nicolaou]]**는 AI가 생물 연구를 형성함에 따라 **비판적 사고** — 회의주의, 맥락적 이해, 윤리적 추론 — 가 의도적으로 길러져야 하며, AI 출력을 검증하고 [[equity-in-ai-education|편향]]을 막는 데 [[human-in-the-loop-ai|인간의 감독]]이 여전히 필수불가결하다고 주장합니다. 이것은 지식 기반 전반의 [[reducing-ai-misuse|AI 오용의 감소]]와 [[cognitive-offloading|인지 부하 외주화]] 우려와 연결됩니다.
 
 **교사 양성에서의 소크라테스식 AI 논증 연습.** 예비 생물 교사 124명을 대상으로 한 준실험에서, 사회과학적 쟁업에 대해 ChatGPT-4의 [[socratic-method|소크라테스식 튜터]]가 오프라인 동료 토론에 비해 논증의 질을 높였고(보정 3.91 대 3.21, F(1,121) = 14.23, p < .001), 반론과 반증거 기술에서 가장 큰 이득이 나타났습니다([[genai-socratic-tutor-biology-argumentation-2026|Ergasheva et al., 2026]]).
 
@@ -55,7 +55,7 @@ AI에 관한 생물 교육 연구는 하나의 긴장 주변에 모입니다. AI
 
 ### 관련 개념과의 연결
 
-생물 교육은 더 넓은 [[stem-education]] 영역 안에 놓이며, [[chemistry-education]]와 [[physics-education]]의 실험실 실습과 전문 용어에 관한 관심사를 공유합니다. 독특한 연결은 다음과 같습니다. AI 시대의 회의주의와 감독에 대한 강조를 통해 [[critical-thinking]]과 연결되고, 생물 수업에 AI 개념을 내장함을 통해 [[ai-literacy]]와 연결되며, 가상 실험실 보조와 챌린지 기반 학습을 통해 [[human-ai-collaboration]]과 연결되고, 생성 [[ai-misuse-learning-harm|AI 오용]]과 정책을 통해 [[academic-integrity]]와 [[ethics]]와 연결되며, AI 매개 평가를 통해 [[assessment]]과 연결됩니다. [[higher-ed]]와 [[k-12]] 개념은 생물 AI 연구가 이루어지는 수준을 포착하며, [[intelligent-tutoring]]과 [[simulation]]은 AI 지원 실험실과 교수 지원과 연결됩니다.
+생물 교육은 더 넓은 [[stem-education|STEM 교육]] 영역 안에 놓이며, [[chemistry-education|화학 교육]]와 [[physics-education|물리 교육]]의 실험실 실습과 전문 용어에 관한 관심사를 공유합니다. 독특한 연결은 다음과 같습니다. AI 시대의 회의주의와 감독에 대한 강조를 통해 [[critical-thinking|비판적 사고]]과 연결되고, 생물 수업에 AI 개념을 내장함을 통해 [[ai-literacy|AI 리터러시]]와 연결되며, 가상 실험실 보조와 챌린지 기반 학습을 통해 [[human-ai-collaboration|인간-AI 협업]]과 연결되고, 생성 [[ai-misuse-learning-harm|AI 오용]]과 정책을 통해 [[academic-integrity|학문적 진실성]]와 [[ethics|윤리]]와 연결되며, AI 매개 평가를 통해 [[assessment|평가]]과 연결됩니다. [[higher-ed|고등 교육]]와 [[k-12]] 개념은 생물 AI 연구가 이루어지는 수준을 포착하며, [[intelligent-tutoring|지능형 튜터링]]과 [[simulation|모의]]은 AI 지원 실험실과 교수 지원과 연결됩니다.
 
 ## 생물 교수자를 위한 시사점
 

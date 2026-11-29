@@ -58,7 +58,7 @@ L'apprendimento permanente si riferisce all'educazione continua lungo tutto l'ar
 
 ## Connessioni
 
-L'apprendimento permanente si collega all'[[adult-learning]] e alla [[professional-training]] (i suoi contesti primari), al [[personalized-learning]] e all'[[adaptive-learning]] (i meccanismi di IA che lo supportano), al [[self-regulated-learning]] e alla [[metacognition]] (i processi di chi apprende coinvolti), e all'[[equity-in-ai-education]] (l'accesso lungo l'arco della vita). Si interseca inoltre con l'[[educational-development]] quando gli educatori stessi sono chi apprende per tutta la vita.
+L'apprendimento permanente si collega all'[[adult-learning|adulti che apprendono]] e alla [[professional-training|apprendimento sul posto di lavoro]] (i suoi contesti primari), al [[personalized-learning|apprendimento personalizzato]] e all'[[adaptive-learning|apprendimento adattivo]] (i meccanismi di IA che lo supportano), al [[self-regulated-learning|apprendimento autoregolato]] e alla [[metacognition|metacognizione]] (i processi di chi apprende coinvolti), e all'[[equity-in-ai-education|equità]] (l'accesso lungo l'arco della vita). Si interseca inoltre con l'[[educational-development|sviluppo educativo professionale]] quando gli educatori stessi sono chi apprende per tutta la vita.
 
 ## Implicazioni per la pratica
 

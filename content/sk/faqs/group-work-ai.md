@@ -1,7 +1,7 @@
 ---
 title: "Ako mám postupovať pri AI v skupinových a spolupracujúcich zadaniach?"
 created: "2026-09-16T15:58:20-04:00"
-connected_faqs: [course-ai-policy, asynchronous-online-courses-ai]
+connected_faqs: [ai-help-hurt-collaborative-learning, course-ai-policy, asynchronous-online-courses-ai]
 weight: 60
 type: faq
 foundations: [academic-integrity, agency]
@@ -11,9 +11,9 @@ methods: [meta-analysis-systematic-review, mixed-methods-research]
 research_method: [interviews]
 audience: [instructors, instructional designers, assessment designers]
 level: [higher ed, secondary]
-updated: "2026-11-15T16:27:26-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 translation_of: faqs/group-work-ai
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-26T04:20:00-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:

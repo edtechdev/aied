@@ -83,7 +83,7 @@ Wo immersive Praxis für interpersonale und prozedurale Fähigkeit genutzt wird,
 
 Dieselbe Logik erklärt, warum Präsenz nicht automatisch gut ist. Bewegungskrankheit, Inkonsistenz der Nutzerschnittstelle, Hardwarekosten und ungleicher Gerätezugang entscheiden, wer eine immersive Umgebung überhaupt nutzen kann, weshalb sich die [[equity-in-ai-education|Gerechtigkeits]]fragen der Modalität mit [[accessibility|Barrierefreiheit]] und [[inclusive-learning|inklusivem Lernen]] verbinden statt abseits davon zu sitzen.
 
-Avatare und digitale Menschen sind das menschliche Gesicht dieser Schicht, und [[ai-avatars-and-synthetic-instructors]] sammelt die Fälle, in denen Realismus die Wirksamkeit nicht vorhersagte: SOPHIE bewertete Kommunikation identisch hinter demselben Avatar über Backends hinweg, und die Studierenden von TriKoNet lehnten fotorealistische Personas rundweg ab.
+Avatare und digitale Menschen sind das menschliche Gesicht dieser Schicht, und [[ai-avatars-and-synthetic-instructors|KI-Avatare]] sammelt die Fälle, in denen Realismus die Wirksamkeit nicht vorhersagte: SOPHIE bewertete Kommunikation identisch hinter demselben Avatar über Backends hinweg, und die Studierenden von TriKoNet lehnten fotorealistische Personas rundweg ab.
 
 ## Verbreitete Fehlvorstellungen
 

@@ -1,8 +1,10 @@
 ---
 title: "Wie designe ich Fakultätsentwicklung für KI, die die Praxis tatsächlich verändert?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-11-07T20:05:54-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
+connected_videos: [educators-ai-evolution]
+connected_podcasts: [orchestrators-not-sages]
 weight: 65
 type: faq
 foundations: [educational-development, teacher-role, teacher-ai-competency]
@@ -13,7 +15,7 @@ discipline: [teacher education]
 level: [higher ed, k 12]
 institutions: [change-management]
 translation_of: faqs/faculty-development-ai
-source_updated: "2026-11-06T13:59:54-05:00"
+source_updated: "2026-11-20T08:06:12-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -42,7 +44,7 @@ Die Kernaussage für die Besprechung: Standardisieren Sie einen Sitzungszyklus, 
 
 **2.** Legen Sie Verifikation, Offenlegung und Risikokontrolle in die Arbeitsvorlage, wo sie tatsächlich genutzt werden, damit eine nervöse teilnehmende Person einen Ort für ihre Sorge hat.
 
-**3.** Verwenden Sie die Stunden auf Assessment und Rubriken – den schwächsten Bereich zur Ausgangsmessung und den mit dem größten gemessenen Zugewinn.
+**3.** Verwenden Sie die Stunden auf Assessment und [[rubrics|Rubriken]] – den schwächsten Bereich zur Ausgangsmessung und den mit dem größten gemessenen Zugewinn.
 
 **4.** Führen Sie [[discipline-specific-aied|disziplinspezifische]] Kohorten durch und differenzieren Sie darin nach Erfahrung.
 
@@ -56,7 +58,7 @@ Der sauberste Vergleich hier ist [[faculty-development-centers-genai-training-op
 
 Der strukturierte Arm erzielte auf allen sieben Bereitschaftsdimensionen höhere Werte. Sein größter Vorsprung lag im Promptdesign bei etwa zwei Standardabweichungen, und er war der einzige Arm, dessen Zugewinn im Promptdesign den verzögerten Test überstand; der kleinere Zugewinn des konventionellen Arms war zum Follow-up unter das Ausgangsniveau zurückgefallen.
 
-Zwei weitere Ergebnisse erklären, warum Demonstrationen nicht übertragen. In [[pishtari-teacher-ai-training-learning-design-2026|einer Within-Subjects-Studie mit 13 Hochschullehrkräften]] erhöhte Chatbot-Zugang den Anteil der Aktivitäten, die zwei oder mehr höherstufige Bloom-Aufgaben erreichten, von 41.7% auf 91.7% (p = .01) und senkte den wahrgenommenen kognitiven Aufwand von einem Median von 6.33 auf 3.33 (p = .004). Das darübergelegte pädagogische [[prompt-engineering|Prompting]]-Training verbesserte die Designqualität nicht weiter und erhöhte den Aufwand leicht. In [[teachers-collaborative-evaluation-ai-content-2026|einem Workshop mit 60 Mittelstufen-Lehrkräften im Fach Naturwissenschaften]] wiederum war das produktive Element die gemeinsame Prüfung von ChatGPT-generierten Bewertungsfragen, wodurch Probleme der begrifflichen Präzision und das Risiko der Verstärkung von [[misconceptions]] sichtbar wurden.
+Zwei weitere Ergebnisse erklären, warum Demonstrationen nicht übertragen. In [[pishtari-teacher-ai-training-learning-design-2026|einer Within-Subjects-Studie mit 13 Hochschullehrkräften]] erhöhte Chatbot-Zugang den Anteil der Aktivitäten, die zwei oder mehr höherstufige Bloom-Aufgaben erreichten, von 41.7% auf 91.7% (p = .01) und senkte den wahrgenommenen kognitiven Aufwand von einem Median von 6.33 auf 3.33 (p = .004). Das darübergelegte pädagogische [[prompt-engineering|Prompting]]-Training verbesserte die Designqualität nicht weiter und erhöhte den Aufwand leicht. In [[teachers-collaborative-evaluation-ai-content-2026|einem Workshop mit 60 Mittelstufen-Lehrkräften im Fach Naturwissenschaften]] wiederum war das produktive Element die gemeinsame Prüfung von ChatGPT-generierten Bewertungsfragen, wodurch Probleme der begrifflichen Präzision und das Risiko der Verstärkung von [[misconceptions|Missverständnisse über KI]] sichtbar wurden.
 
 Was diese Studien teilen: Das Lernen entstand aus dem Kritisieren und Überarbeiten von Material. Menschen verbessern das, was vor ihnen liegt, und sie verbessern es schneller, wenn eine Kollegin oder ein Kollege mitliest.
 
@@ -64,7 +66,7 @@ Forschungskompetenz kann das Ziel sein, nicht ein Nebeneffekt. In einem sechswö
 
 ## Hören Sie auf, fehlende Fähigkeit als das fehlende Teil zu behandeln
 
-Die naheliegende Diagnose ist eine Kompetenzlücke, die sich durch bessere Instruktion schließen lässt. [[ai-teaching-innovation-ai-tpack-2026|Bai und Hsieh (2026)]] befragten 898 Universitätslehrkräfte mit [[tpack|AI-TPACK]]-Skalen und fanden, dass Lehrkräfte, die verstanden, wie generative Werkzeuge funktionieren, oder sie kompetent bedienen konnten, nicht häufiger berichteten, neue [[pedagogy|Unterrichtspraktiken]] zu erfinden und umzusetzen, als jene, die es nicht konnten. Das integrierte AI-TPACK-Konstrukt hatte überhaupt keinen direkten Pfad zu innovativem Verhalten. Sein Einfluss verlief vollständig über [[ai-literacy]], die Lehr-[[self-efficacy]] und die professionelle Identität.
+Die naheliegende Diagnose ist eine Kompetenzlücke, die sich durch bessere Instruktion schließen lässt. [[ai-teaching-innovation-ai-tpack-2026|Bai und Hsieh (2026)]] befragten 898 Universitätslehrkräfte mit [[tpack|AI-TPACK]]-Skalen und fanden, dass Lehrkräfte, die verstanden, wie generative Werkzeuge funktionieren, oder sie kompetent bedienen konnten, nicht häufiger berichteten, neue [[pedagogy|Unterrichtspraktiken]] zu erfinden und umzusetzen, als jene, die es nicht konnten. Das integrierte AI-TPACK-Konstrukt hatte überhaupt keinen direkten Pfad zu innovativem Verhalten. Sein Einfluss verlief vollständig über [[ai-literacy|KI-Kompetenz]], die Lehr-[[self-efficacy|Selbstwirksamkeit]] und die professionelle Identität.
 
 Das verändert, wofür eine Sitzung da ist. Ein Werkzeugrundgang adressiert keines dieser drei. Eine Sitzung, in der eine Lehrkraft ihre eigene Aufgabe umschreibt, die Änderung begründet und von einer Kollegin hört, dass es besser ist, adressiert alle drei gleichzeitig – deshalb übertrifft der Artefaktzyklus die Demo, selbst wenn der Inhalt dünner ist.
 
@@ -72,7 +74,7 @@ Die Designkonsequenz ist unbequem für alle mit einer Foliensammlung: Sie könne
 
 ## Packen Sie die schwierigen Teile in die Vorlage, die sie nutzen
 
-[[designing-ai-professional-development-itpack-2026|Dogans (2026) i-TPACK-Framework]] stammt aus einem [[meta-analysis-systematic-review|PRISMA]]-Review zur KI-Professionalentwicklung plus einer Suche, die 17 weitere Studien zutage förderte. Es verbindet fünf Wissensdomänen (intelligentes technologisches Wissen, technologisches Inhaltswissen, technologisches pädagogisches Wissen, integriertes i-TPACK und [[ethics|KI-Ethik]]) mit vier evidenzbasierten Wegen: [[active-learning]], Modelle und Beispiele, Coaching und Expertenunterstützung sowie [[feedback]] und Reflexion, gesteuert von fünf Prinzipien von Collective Synergy Over Silos bis Flexibility within Structure.
+[[designing-ai-professional-development-itpack-2026|Dogans (2026) i-TPACK-Framework]] stammt aus einem [[meta-analysis-systematic-review|PRISMA]]-Review zur KI-Professionalentwicklung plus einer Suche, die 17 weitere Studien zutage förderte. Es verbindet fünf Wissensdomänen (intelligentes technologisches Wissen, technologisches Inhaltswissen, technologisches pädagogisches Wissen, integriertes i-TPACK und [[ethics|KI-Ethik]]) mit vier evidenzbasierten Wegen: [[active-learning|Aktives Lernen]], Modelle und Beispiele, Coaching und Expertenunterstützung sowie [[feedback|Rückmeldung]] und Reflexion, gesteuert von fünf Prinzipien von Collective Synergy Over Silos bis Flexibility within Structure.
 
 Die schärfste Kritik des Frameworks am Feld ist, dass Ethik in vielen bestehenden Programmen oberflächlich oder gar nicht behandelt wird, und die Lösung liegt in der Platzierung. Verifikation, Offenlegung und Risikokontrolle gehören in das Dokument, das Teilnehmende die ganze Woche nutzen, nicht in die letzten 20 Minuten der letzten Sitzung. Eine Vorlage mit einer Spalte für Risikokontrolle wird ausgefüllt; ein Abschlusssegment über verantwortungsvolle Nutzung wird nickend zur Kenntnis genommen.
 
@@ -158,4 +160,4 @@ Ein institutionelles Mandat wird das Programm tragen. Der Kasachstan-Koeffizient
 
 ## Wo es weitergeht
 
-[[faculty-ai-competencies]] behandelt das Kompetenzziel selbst, und [[teacher-ai-competency|KI-Kompetenz von Lehrkräften]] sowie [[educational-development|Personalentwicklung]] enthalten das Framework-Material dahinter. Wie Sie KI in einen Kurs statt in einen Workshop strukturieren, finden Sie unter [[designing-ai-into-learning]]; für das weitere institutionelle Bild siehe [[top-10-findings-ai-education-instructors]] und [[institutional-ai-policy]].
+[[faculty-ai-competencies|Welche Kompetenzen braucht die Fakultät in Bezug auf KI?]] behandelt das Kompetenzziel selbst, und [[teacher-ai-competency|KI-Kompetenz von Lehrkräften]] sowie [[educational-development|Personalentwicklung]] enthalten das Framework-Material dahinter. Wie Sie KI in einen Kurs statt in einen Workshop strukturieren, finden Sie unter [[designing-ai-into-learning|Wie sollte KI in die Lernerfahrung designed werden?]]; für das weitere institutionelle Bild siehe [[top-10-findings-ai-education-instructors|Was sind die 10 wichtigsten Befunde aus der Forschung zu KI in der Bildung, die Lehrkräfte kennen sollten?]] und [[institutional-ai-policy|Wie schreiben]].

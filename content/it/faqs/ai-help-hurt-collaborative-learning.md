@@ -1,7 +1,7 @@
 ---
 title: "Come può l'IA aiutare o danneggiare l'apprendimento collaborativo nel mio corso?"
 created: "2026-11-24T08:05:00-05:00"
-updated: "2026-11-24T11:53:18-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 connected_faqs: [group-work-ai, asynchronous-online-courses-ai]
 weight: 80
@@ -15,7 +15,7 @@ level: [higher ed, k 12]
 confidence: medium
 contributors: [editor]
 translation_of: faqs/ai-help-hurt-collaborative-learning
-source_updated: "2026-11-24T08:05:00-05:00"
+source_updated: "2026-11-26T04:20:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 ai_assist:
   - model: meituan/longcat-2.5:free
@@ -26,101 +26,95 @@ ai_assist:
 
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
 
-Due studenti consegnano una relazione di gruppo che nessuno dei due sa spiegare. Un terzo gruppo produce un consenso piatto che nessuno ha contestato, perché la risposta plausibile più rapida è arrivata per prima e lo strumento ha reso facile smettere di cercare. Un quarto conduce tutta la propria negoziazione dentro un'unica finestra di chat condivisa, e non è possibile capire se hanno pensato insieme o se si sono limitati a concatenare prompt.
+Due studenti consegnano una relazione di gruppo che nessuno dei due sa spiegare. Un terzo gruppo produce un consenso piatto che nessuno ha contestato, perché la risposta plausibile più rapida è arrivata per prima e lo strumento ha reso facile smettere di cercare. Un quarto conduce tutta la propria negoziazione dentro un'unica finestra di chat condivisa, e non è possibile capire se hanno pensato insieme o si sono limitati ad accodare prompt.
 
 La risposta onesta è che le evidenze sostengono i benefici dell'IA nell'apprendimento collaborativo e lasciano la maggior parte dei rischi sul piano concettuale. Ciò che è ben supportato è che l'IA può accelerare il coordinamento, fornire idee, dare feedback e abbassare la barriera per partecipare a una discussione. Ciò che è molto meno consolidato è che protegga l'interazione da cui dipendono questi vantaggi, e il segnale progettuale più forte della letteratura è che efficienza e perdita di interazione possono essere lo stesso meccanismo ([[wei-perkins-genai-student-collaboration-scoping-2026|Wei e Perkins, 2026]]). Quindi la domanda utile non è se consentire l'IA, ma dove, nel lavoro del gruppo, essa faccia il pensiero e dove si limiti a spostare testo.
 
+Quello che segue è il se e il perché: cosa mostra la ricerca, quanto è solida ogni affermazione e come capire in quale schema si trova il vostro gruppo. [[group-work-ai]] risponde a cosa fare nella consegna stessa: la formulazione del brief, la dichiarazione d'uso dell'IA, la sequenza e la rubrica.
+
 ## La versione breve
 
-**1.** Posizionate lo strumento dove avviene la regolazione condivisa del gruppo, non dove vengono scritti i singoli elaborati.
+**1.** I benefici sono misurati; la maggior parte dei danni è argomentata. Conoscenza di gruppo, generazione di idee, pensiero riflessivo, coordinamento e feedback sono sostenuti empiricamente. Le preoccupazioni su privacy, trasparenza, bias e accuratezza sono in gran parte discusse a livello concettuale.
 
-**2.** Rende il prompt un artefatto del gruppo. Un documento condiviso o un'interfaccia condivisa vi dà qualcosa da leggere e al gruppo qualcosa con cui confrontarsi; i prompt privati danno a ciascun membro un assistente diverso e nessuna registrazione comune.
+**2.** Il supporto funziona quando è cognitivo, a livello di gruppo, breve e controllato dal sistema o dall'insegnante. È il profilo che ha prodotto effetti in 83 studi aggregati, e il suo opposto è il profilo che non li ha prodotti.
 
-**3.** Assegnate all'IA un ruolo esplicito che sostenga il disaccordo anziché l'accordo, come il controargomento che impedisce a un consenso rapido di chiudersi.
+**3.** Il guadagno e la perdita condividono un meccanismo. L'IA comprime la negoziazione che produce la comprensione condivisa, quindi velocità e perdita di interazione arrivano insieme a meno che la negoziazione non venga ricostruita come lavoro obbligatorio.
 
-**4.** Proteggete una fase in cui tutto il team deve parlare e fate in modo che quella fase produca qualcosa che raccogliete.
+**4.** L'opacità è un problema di sincronia più che di strumento. I gruppi sincroni che condividono un'unica interfaccia negoziano apertamente lo strumento; i gruppi asincroni fanno prompt in privato e ripuliscono l'output prima di condividerlo.
 
-**5.** Nel lavoro online e asincrono, richiedete la traccia decisionale: prompt, modifiche e chi le ha apportate, perché quella è l'unica versione del processo che vedrete mai.
+**5.** L'omologazione è il rischio silenzioso. Suggerimenti più innovativi per richiesta non hanno aumentato l'innovatività complessiva dei partecipanti, e le idee sono confluite in un insieme più ristretto.
 
-**6.** Mantenete una componente a cui ogni membro risponde da solo, affinché un voto di gruppo resti un proxy della comprensione e non di chi ha scritto meglio.
+**6.** Un agente può cambiare chi parla; raramente cambia ciò che il gruppo decide. Fare prompt avvia il monitoraggio e non completa il lavoro.
 
-## Dove l'aiuto è reale
+## Cosa dicono le prove aggregate
 
-[[gao-adaptive-support-collaborative-learning-meta-2026|Gao et al. (2026)]] hanno riunito 83 studi sperimentali e quasi sperimentali di supporto adattivo nell'[[collaborative-learning|apprendimento collaborativo]], riportati in 80 articoli tra il 2004 e il 2023, e hanno trovato un effetto positivo medio. I guadagni sono stati diseguali in un modo che corrisponde a ciò che gli insegnanti vogliono davvero: grandi per la conoscenza individuale, medi per i prodotti e i processi di gruppo, piccoli per l'affetto e assenti per il carico cognitivo percepito. Le condizioni che distingono gli interventi forti da quelli deboli sono risultate coerenti: i trigger cognitivi come la conoscenza precedente e gli schemi di errore funzionavano meglio di quelli sociali o affettivi; puntare sull'attività congiunta del gruppo funzionava meglio che puntare sui singoli; il controllo del sistema o dell'insegnante batteva il controllo dell'allievo e quello condiviso; e gli episodi brevi battevano sia le sessioni singole sia le implementazioni di un mese o più.
+[[gao-adaptive-support-collaborative-learning-meta-2026|Gao et al. (2026)]] hanno aggregato 83 studi sperimentali e quasi sperimentali sul supporto adattivo nell'[[collaborative-learning|apprendimento collaborativo]], riportati in 80 articoli tra il 2004 e il 2023, e hanno trovato un effetto positivo medio. I guadagni erano diseguali in un modo che corrisponde a ciò che gli insegnanti vogliono davvero: grandi per la conoscenza individuale, medi per i prodotti e i processi di gruppo, piccoli per l'affetto e assenti per il carico cognitivo percepito.
 
-Leggete questo come una breve di progettazione e non come un verdetto. Il supporto mirato a ciò che il gruppo fa insieme, innescato da ciò che i suoi membri sanno, che arriva brevemente e poi si ritrae, è il profilo che ha prodotto effetti. Il supporto che monitora i sentimenti o che funziona per tutto il semestre è il profilo che non li ha prodotti.
+Le condizioni che separavano gli interventi forti da quelli deboli erano coerenti:
 
-Tre meccanismi ricorrono ripetutamente. La generazione di idee e le soluzioni alternative sono il beneficio più spesso riportato, e [[llm-critical-thinking-teamwork-review|Martínez-Peláez et al. (2025)]] aggiungono un'inversione utile: i grandi modelli linguistici restituiscono spesso materiale incompleto o errato, il che costringe gli studenti a metterlo in discussione, verificarlo e migliorarlo invece di accettarlo. Barriere alla partecipazione più basse contano per i membri più discreti. E [[genai-counter-learner-groupthink-2025|Wiss et al. (2025)]] mostrano un ruolo che non ha nulla a che vedere con la stesura: il loro agente CALIE si è unito a dodici team interprofessionali in una sessione virtuale di [[problem-based-learning|apprendimento basato sui problemi]] ed è stato sollecitato a introdurre punti di vista controversi e a contrastare il pensiero di gruppo. Tra 158 rispondenti di sette programmi di laurea magistrale delle professioni sanitarie, gli studenti hanno riferito che l'agente migliorava la dinamica di gruppo, stimolava il pensiero critico e l'impegno, e limitava il potenziale del pensiero di gruppo.
+- **I trigger cognitivi battono quelli sociali o affettivi.** La conoscenza pregressa e gli schemi di errore producevano effetti; monitorare come si sentivano gli studenti no.
+- **L'attività congiunta del gruppo batte l'individuo.** Il supporto mirato a ciò che il gruppo fa insieme superava quello mirato ai suoi membri.
+- **Il controllo del sistema o dell'insegnante batte il controllo del discente e quello condiviso.** Lo strumento o l'insegnante che decide quando arriva il supporto funzionava meglio del lasciarlo agli studenti.
+- **Gli episodi brevi battono le implementazioni lunghe.** Un supporto adattivo breve superava sia le sessioni singole sia le implementazioni di un mese o più.
 
-## Dove sono i danni e quanto sono solidi
+Leggetelo come un brief di progettazione, non come un verdetto. Il supporto innescato da ciò che i membri sanno, mirato al loro lavoro congiunto, che arriva brevemente e poi si ritira è il profilo che ha prodotto effetti.
 
-Il lato del danno è più sottile come evidenza e più spesso come rischio, e vale la pena separarli.
+## Perché l'aiuto e il danno condividono un meccanismo
 
-La perdita di interazione è la preoccupazione meglio supportata. La comunicazione mediata dall'IA comprime la negoziazione e la costruzione collettiva di senso: il gruppo raggiunge un risultato coerente spendendo meno della conversazione che lo produce. Il guadagno di efficienza e la perdita di interazione possono essere lo stesso meccanismo, quindi raramente ottenete la rapidità senza la perdita, a meno che non ricostruiate la negoziazione come lavoro obbligatorio ([[wei-perkins-genai-student-collaboration-scoping-2026|Wei e Perkins, 2026]]).
+[[wei-perkins-genai-student-collaboration-scoping-2026|Wei e Perkins (2026)]] hanno rivisto 18 studi in lingua inglese pubblicati tra gennaio 2023 e marzo 2025. Riportano il lato dei benefici come sostenuto empiricamente e il lato dei rischi come in gran parte concettuale, con la maggior parte della ricerca a breve termine e poca ricerca longitudinale sulle dinamiche di gruppo o sullo sviluppo cognitivo.
 
-L'opacità è la seconda, ed è peggiore online. [[xu-genai-collaborative-space-2026|Xu et al. (2026)]] hanno osservato e intervistato 27 studenti dell'istruzione superiore attraverso la lente della cognizione distribuita, e il contrasto corre lungo la linea della sincronicità. Nei gruppi sincroni che lavoravano su un'unica interfaccia condivisa di IA generativa, i team mantenevano una consapevolezza condivisa, co-costruivano i prompt, trattavano la chat come memoria esterna condivisa e negoziavano apertamente il ruolo dello strumento. Nel lavoro di squadra asincrono, gli studenti usavano lo strumento individualmente e riscrivevano o toglievano le etichette ai risultati prima di condividerli, quindi l'influenza dell'IA sulle decisioni diventava opaca e difficile da rintracciare. Stessi studenti, stesso strumento, visibilità diversa.
+Il risultato portante è uno scambio, non un elenco. Il lavoro di gruppo è diventato più efficiente, con una riduzione della domanda di comunicazione, negoziazione e costruzione collettiva di senso. Guadagno di efficienza e perdita di interazione possono essere lo stesso meccanismo, il che significa che non potete prendere la velocità senza la perdita a meno che non ricostruiate la negoziazione come lavoro obbligatorio.
 
-Il terzo è l'omologazione e lo scarico. Le evidenze randomizzate cui si basano Wei e Perkins hanno mostrato che l'IA produceva suggerimenti più innovativi senza aumentare significativamente l'innovatività complessiva dei partecipanti, omologando le idee e invitando allo [[cognitive-offloading|scarico cognitivo]]. Un gruppo può convergere più velocemente su un insieme più ristretto di risposte, il che sembra una buona coordinazione.
+Quella singola frase decide la maggior parte delle questioni progettuali che seguono. È anche il motivo per cui la risposta non è "più IA" o "meno IA": lo stesso uso può aiutare un gruppo a produrre materiale migliore e svuotare il processo che rendeva quel materiale suo.
 
-Infine c'è la trappola della moderazione. Un agente incaricato di regolare il gruppo può avviare il processo e non ries comunque a completarlo. [[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts et al. (2026)]] hanno condotto uno studio Wizard-of-Oz in cui un agente metacognitivo ha lanciato prompt a 14 gruppi di futuri insegnanti durante un compito d'indagine della durata di 60 minuti. I gruppi hanno avviato una certa regolazione dopo il 55% dei prompt, ma un cambiamento strategico condiviso è seguito solo in 9 casi su 58, con il 7% parziale. I prompt relativi alla mancanza di una prospettiva condivisa sono stati i meno accettati e hanno suscitato difensività aperta. [[chen-genai-team-moderator-cscl-shared-regulation-2026|Chen et al. (2026)]] hanno testato un'idea simile in modo più positivo: nell'arco di 16 settimane con 64 laureandi, un agente adattivo di [[self-regulated-learning|regolazione socialmente condivisa]] ha aumentato l'uguaglianza di partecipazione rispetto a schede di lavoro statiche, anche se non l'intensità del discorso. Entrambi indicano la stessa direzione, ed è un'affermazione stretta: un agente può ridistribuire chi parla, e i prompt da soli raramente cambiano ciò che il gruppo decide di fare.
+## Dove il danno è stabilito e dove è solo argomentato
 
-## Progettate l'uso che il gruppo fa dell'IA anziché permetterlo o proibirlo
+Il lato del danno è più sottile come evidenza e più denso come rischio, e la differenza conta quando dovete difendere una scelta progettuale davanti a un collega.
 
-Partite dalla fase, non dal corso. Nominate le fasi aperte all'IA e quelle destinate a essere svolte senza, e dite perché in una frase ciascuna. Lo schema di Gao et al. suggerisce che le fasi aperte all'IA sono quelle che producono alternative e danno feedback, e le fasi protette sono quelle in cui il gruppo decide cosa pensa.
+**Stabilito: perdita di interazione.** La comunicazione mediata dall'IA comprime la negoziazione e la costruzione collettiva di senso. Il gruppo raggiunge un output coerente spendendo meno della conversazione che lo produce.
 
-Quindi rendete visibile la negoziazione. [[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya e Yildiz Durak (2026)]] hanno classificato 18 attività di modellizzazione matematica mediate da ChatGPT-4o secondo le quattro caratteristiche della [[sociocultural-learning|regolazione socialmente condivisa]] e i bisogni collettivi della [[self-determination-theory|teoria dell'autodeterminazione]], e hanno riferito che lo strumento serviva bene competenza e autonomia, ma era carente sul piano della relazione. Questo è un argomento concreto per richiedere che il gruppo parli dello strumento anziché limitarsi a usarlo, perché il bisogno più probabile di rimanere insoddisfatto è quello che nessuno nomina.
+**Stabilito: opacità nel lavoro asincrono.** [[xu-genai-collaborative-space-2026|Xu et al. (2026)]] hanno osservato e intervistato 27 studenti dell'istruzione superiore con la lente della cognizione distribuita, e il contrasto corre lungo la linea della sincronia. Nei gruppi sincroni che lavoravano su un'unica interfaccia condivisa di IA generativa, i team mantenevano una consapevolezza condivisa, co-costruivano i prompt, trattavano la chat come memoria esterna condivisa e negoziavano apertamente il ruolo dello strumento. Nel lavoro asincrono, gli studenti usavano lo strumento individualmente e riscrivevano o toglievano le etichette agli output prima di condividerli, così l'influenza dell'IA sulle decisioni diventava opaca e difficile da rintracciare. Stessi studenti, stesso strumento, visibilità diversa.
 
-Assegnate allo strumento un ruolo con una descrizione delle mansioni. Assistente di stesura, avvocato del diavolo, sintetizzatore del testo stesso del gruppo o colui che spiega la bozza di un membro producono comportamenti diversi. Il contro-apprendista di Wiss et al. è l'esempio più chiaro di un ruolo scelto per rendere l'accordo più difficile e non più facile.
+**In parte stabilito: omologazione e scaricamento.** Le prove randomizzate su cui si basano Wei e Perkins hanno trovato che l'IA produceva suggerimenti più innovativi senza aumentare significativamente l'innovatività complessiva dei partecipanti, omologando le idee e invitando allo [[cognitive-offloading|scaricamento cognitivo]]. Un gruppo può convergere più in fretta su un insieme più ristretto di risposte, e questo sembra un buon coordinamento.
 
-Per il lavoro [[project-based-learning|basato su progetti]] e [[problem-based-learning|basato su problemi]], mappate lo strumento sulle fasi che portano la regolazione. [[ai-project-hybrid-learning-self-regulated-2026|Priyambudi et al. (2026)]] hanno costruito un modello ibrido basato su progetti che mappa previsione, prestazione e autoriflessione sulla sintassi del progetto, con l'IA che fa da scaffolding metacognitivo e interlocutore cognitivo anziché da fonte di contenuti. La loro baseline era istruttiva: tra 65 studenti di Letterature Inglesi, l'apprendimento autoregolato aveva una media di 2,21 su una scala di 4 punti, solo il 24,4% si fissava obiettivi di apprendimento e il 17,8% si autovalutava. Lo strumento era mirato alle fasi che gli studenti già saltavano, e questa è la parte che generalizza.
+**Argomentato, non dimostrato: la trappola della moderazione.** Un agente incaricato di regolare il gruppo può avviare il processo e non riuscire a completarlo. [[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts et al. (2026)]] hanno sollecitato 14 gruppi di insegnanti in formazione durante un compito di indagine di 60 minuti: i gruppi hanno avviato una qualche regolazione dopo il 55% dei prompt, ma un cambiamento strategico condiviso è seguito solo in 9 casi su 58, con il 7% parziale. I prompt sulla mancanza di una prospettiva condivisa erano i meno accettati e suscitavano difensività aperta. [[chen-genai-team-moderator-cscl-shared-regulation-2026|Chen et al. (2026)]] hanno testato un'idea simile in modo più positivo: in 16 settimane con 64 studenti universitari, un agente adattivo di [[self-regulated-learning|regolazione socialmente condivisa]] ha aumentato l'uguaglianza di partecipazione rispetto a schede di lavoro statiche, anche se non l'intensità del discorso.
 
-## Lavoro di gruppo online e asincrono
+## Quali ruoli cambiano l'interazione
 
-Il caso asincrono richiede una progettazione propria, perché l'interfaccia condivisa visibile è esattamente ciò che sparisce. Xu et al. hanno riscontrato che gli studenti che lavoravano in modo asincrono usavano l'IA individualmente e ripulivano i risultati prima di condividerli, quindi il ragionamento reale del gruppo non entrava mai nello spazio condiviso.
+I ruoli contano più del permesso, perché un ruolo determina cosa lo strumento fa alla conversazione. Ne sono documentati quattro.
 
-Risposte pratiche:
+**La generazione di idee e alternative** è il beneficio più spesso riportato, e [[llm-critical-thinking-teamwork-review|Martínez-Peláez et al. (2025)]] aggiungono un'inversione utile: i modelli linguistici di grandi dimensioni restituiscono spesso materiale incompleto o errato, il che costringe gli studenti a metterlo in discussione, verificarlo e migliorarlo invece di accettarlo. Il beneficio dipende dalla risposta di verifica, non dall'output.
 
-- Richiedete il registro dei prompt come deliverable, in un file condiviso con timestamp, affinché l'uso dell'IA da parte del gruppo diventi leggibile anziché inferito.
-- Date a ciascun membro un ruolo rotante sul thread condiviso, come interrogatore, scettico o sintetizzatore, perché una persona non sia l'unico intermediario del gruppo con lo strumento.
-- Svolgete un checkpoint sincrono, anche breve, in cui il gruppo riconcilia ciò che lo strumento ha prodotto in parallelo. La riconciliazione è l'interazione che il formato asincrono rimuove.
-- Usate all'inizio compiti piccoli e delimitati, in linea con il risultato di Gao et al. secondo cui brevi episodi adattivi hanno superato sia le implementazioni a sessione singola sia quelle per tutto il semestre.
+**Il disaccordo deliberato** è il meno intuitivo e il meglio documentato. [[genai-counter-learner-groupthink-2025|Wiss et al. (2025)]] hanno riunito dodici team interprofessionali in una sessione virtuale di [[problem-based-learning|apprendimento basato sui problemi]] con un agente sollecitato a iniettare punti di vista controversi e a contrastare il pensiero di gruppo. Su 158 rispondenti di sette programmi post-laurea delle professioni sanitarie, gli studenti hanno riferito dinamiche di gruppo migliorate, pensiero critico e coinvolgimento stimolati, e pensiero di gruppo limitato.
 
-L'avvertenza è che nulla di tutto ciò è stato testato come insieme. Xu et al. è uno studio qualitativo con 27 studenti, e le raccomandazioni progettuali sono inferenze derivate da ciò che i gruppi asincroni non riuscivano a vedere.
+**Lo scaffolding metacognitivo del processo** è dove le prove sono più condizionate. [[ai-project-hybrid-learning-self-regulated-2026|Priyambudi et al. (2026)]] hanno mappato previsione, prestazione e autoriflessione sulle fasi del progetto, con l'IA che agisce come scaffolding e interlocutore cognitivo anziché come fonte di contenuti. La loro baseline è la parte utile: tra 65 studenti di Letteratura inglese, l'apprendimento autoregolato era in media 2,21 su una scala di 4 punti, solo il 24,4% fissava obiettivi di apprendimento e il 17,8% si autovalutava. Hanno mirato lo strumento alle fasi che gli studenti già saltavano.
 
-## Cosa gli insegnanti sbagliano su questo
+**La relazionalità è ciò che lo strumento non fornisce.** [[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya e Yildiz Durak (2026)]] hanno classificato 18 attività di modellizzazione matematica mediate da ChatGPT-4o rispetto alla [[sociocultural-learning|regolazione socialmente condivisa]] e alla [[self-determination-theory|teoria dell'autodeterminazione]], e hanno trovato che lo strumento serviva competenza e autonomia ma restava carente sulla relazionalità. Il bisogno più probabile che resti insoddisfatto è quello che nessuno nomina, il che è un argomento perché il gruppo parli dello strumento invece di limitarsi a usarlo.
 
-Una politica di corso permissiva risolve ciò che i gruppi fanno. La stessa politica istituzionale ha prodotto conclusioni di gruppo opposte a seconda del compito e della lettura del rischio da parte del gruppo, quindi la decisione vive nella consegna che si assegna, che l'insegnante lo voglia o no.
+## Come capire cosa sta succedendo nel vostro corso
 
-Più IA significa migliore collaborazione. Le evidenze sostengono i benefici e lasciano il lato del rischio in gran parte concettuale, ma i danni specifici sopra descritti bastano a giustificare la protezione dell'interazione anziché la massimizzazione dell'uso.
+Non serve uno studio per vedere lo schema. Questi cinque segnali puntano a meccanismi specifici, e ciascuno ha una piccola risposta che costa una lezione.
 
-Chiedere al gruppo di regolarsi risolve. Roberts et al. hanno misurato un ampio divario tra prompt accettati e strategie cambiate. Chiedere avvia il monitoraggio; non completa il lavoro.
+**Il discorso ripete la chat.** I membri ripetono l'output invece di discuterne, e gruppi separati arrivano alla stessa formulazione. È omologazione, e la risposta è una fase di disaccordo con un artefatto richiesto.
 
-Una cartella condivisa significa un processo condiviso. Le registrazioni che sopravvivono sono quelle che il gruppo ha scelto di metterci. Chiedete l'artefatto decisionale, non l'archivio.
+**La prima risposta plausibile chiude la discussione.** Nessuno mantiene una posizione minoritaria abbastanza a lungo da metterla alla prova. È il rischio di pensiero di gruppo contro cui Wiss et al. hanno progettato, e la risposta è assegnare a un membro il compito di sostenere l'altra tesi.
 
-Un agente terrà il gruppo in pista. Chen et al. hanno trovato una redistribuzione della partecipazione, non un aumento, e Roberts et al. hanno trovato che i prompt di prospettiva condivisa provocavano resistenza. Il posizionamento conta più della presenza.
+**I prompt vengono accettati e nulla cambia.** Gli studenti convengono che il gruppo è disperso, poi continuano a lavorare allo stesso modo. Roberts et al. hanno misurato esattamente questo divario, e la risposta è un artefatto decisionale, non un altro prompt.
 
-## Le obiezioni che sentirai
+**Nessuno menziona lo strumento quando parla del lavoro.** Il gruppo discute i contenuti e mai il ruolo dell'assistente. Il divario di relazionalità di Kaya e Yildiz Durak punta qui, e la risposta è cinque minuti su a cosa serve lo strumento.
 
-**"Il lavoro di gruppo è già ingiusto, e l'IA lo peggiora."** Il problema dell'equità precede lo strumento, e l'IA ha reso più economica una parte: ora un membro può produrre da solo una sezione plausibile. I checkpoint individuali e un processo visibile hanno una razionale progettuale, e nessuno dei due ha dimostrato di ridurre il comportamento opportunista.
+**Prompt privati in parallelo, ripuliti prima di condividerli.** È il fallimento asincrono documentato da Xu et al., ed è invisibile nel prodotto finale. La risposta è un registro condiviso dei prompt o un checkpoint sincrono.
 
-**"Non riesco a valutare il processo con questo numero di iscritti."** Non dovete valutare tutto. Valutate l'artefatto che esiste solo se il processo è avvenuto: il registro dei prompt, la dichiarazione di negoziazione, la breve spiegazione individuale. Tutti e tre sono delimitati.
+Per la versione di queste risposte a livello di consegna — cosa scrivere nel brief, cosa chiede la dichiarazione, come sequenziare le fasi, cosa mettere nella rubrica — vedi [[group-work-ai]].
 
-**"Gli studenti faranno prompt in privato qualunque cosa specifichi."** Alcuni lo faranno. Progettate per il caso visibile e trattate il caso privato come inconoscibile anziché come una condotta scorretta in attesa di essere scoperta.
+## Dove le prove sono sottili
 
-**"Non è una questione di politica dipartimentale?"** Il dipartimento stabilisce il default. Non può sequenziare la vostra consegna, scegliere le fasi né decidere dove vivono i prompt.
-
-## Cosa fare questa settimana
-
-**1.** Scegliete un prossimo compito di gruppo e contrassegnate due fasi senza IA, con una motivazione di una frase per ciascuna.
-
-**2.** Decidete dove vivranno i prompt e scrivetelo nel brief come un requisito e non come una preferenza.
-
-**3.** Aggiungete una fase di controargomento: cinque minuti in cui un membro argumenta contro la risposta attualmente prevalente del gruppo, con o senza IA.
-
-**4.** Per qualsiasi lavoro di gruppo online o asincrono, aggiungete il registro dei prompt alla checklist di consegna.
-
-**5.** Aggiungete un checkpoint individuale alla rubrica, valutato sulla comprensione di una sezione che lo studente non ha redatto.
+- **Nessun confronto con un controllo.** Niente qui mette a confronto un gruppo con IA consentita con uno senza IA sugli esiti della collaborazione, quindi le raccomandazioni progettuali sono inferenze dal meccanismo, non effetti misurati.
+- **Il lato del rischio è in gran parte concettuale.** Wei e Perkins sono espliciti: privacy, trasparenza, bias e accuratezza sono più discussi che dimostrati.
+- **I campioni sono piccoli e di un solo corso.** Ventisette studenti, 14 gruppi, 64 studenti universitari, 158 rispondenti, 65 studenti: sono schemi da verificare sul vostro corso, non distribuzioni da attendersi.
+- **Orizzonti brevi.** La maggior parte degli studi va da una sessione a un semestre, e nessuno segue una coorte abbastanza a lungo da mostrare se le abitudini collaborative si trasferiscono al lavoro senza strumento.
+- **Gli studi sugli agenti misurano la percezione quanto il comportamento.** Wiss et al. riportano ciò che gli studenti hanno detto delle dinamiche di gruppo; Roberts et al. hanno codificato ciò che i gruppi hanno fatto. Leggeteli come tipi diversi di affermazione.
 
 ## Dove andare dopo
 
-[[group-work-ai]] copre la gestione dell'IA nei compiti di gruppo e collaborativi, inclusi sequenziamento e valutazione. L'[[collaborative-learning|apprendimento collaborativo]] contiene la ricerca sottostante su ciò che rende produttivo il lavoro di gruppo, e la [[metacognition|metacognizione]] e l'[[self-regulated-learning|apprendimento autoregolato]] coprono le capacità individuali su cui si regge il processo in gruppo. [[online-teaching-and-learning|Insegnamento e apprendimento online]] copre il contesto a distanza, [[pedagogical-patterns|schemi pedagogici]] copre i disegni ricorrenti usati da questi compiti, e [[asynchronous-online-courses-ai|corsi online asincroni]] copre il formato in cui l'uso dell'IA diventa invisibile più in fretta.
+[[group-work-ai]] è la pagina complementare: trasforma il meccanismo qui sopra in formulazione del brief, una dichiarazione d'uso dell'IA da consegnare, una sequenza che resiste alla divisione e righe di rubrica. L'[[collaborative-learning|apprendimento collaborativo]] porta la ricerca di base su cosa rende produttivo il lavoro di gruppo, [[metacognition|metacognizione]] e [[self-regulated-learning|apprendimento autoregolato]] coprono le capacità individuali su cui il gruppo si appoggia, e [[online-teaching-and-learning|insegnamento e apprendimento online]] e [[asynchronous-online-courses-ai|corsi online asincroni]] coprono il formato in cui l'uso dell'IA diventa invisibile più in fretta.

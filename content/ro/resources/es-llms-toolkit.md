@@ -47,4 +47,4 @@ Trusa este un prototip de cercetare, nu o integrare cu LMS sau un serviciu de tu
 
 ## Concepte conexe
 
-[[intelligent-tutoring]], [[llm]], [[agentic-ai]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]
+[[intelligent-tutoring]], [[llm]], [[agentic-ai|IA agentică]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]

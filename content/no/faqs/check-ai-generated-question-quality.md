@@ -24,7 +24,7 @@ ai_assist:
 
 *Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare.*
 
-Du ber om tjue spørsmål fra forelesningsnotatene dine. De kommer tilbake med fasit, forklaringer, vanskelighetsetiketter og Bloom-taksonomikategorier, i et formatert dokument som ser ferdig ut. Navnet ditt er i ferd med å havne på det.
+Du ber om tjue spørsmål fra forelesningsnotatene dine. De kommer tilbake med fasit, forklaringer, vanskelighetsetiketter og [[bloom-taxonomy|Bloom-taksonomikategorier]], i et formatert dokument som ser ferdig ut. Navnet ditt er i ferd med å havne på det.
 
 Kort svar å gi en kollega: genererte spørsmål er kandidater, ikke en vurdering. Løs hvert enkelt selv, undersøk hva oppgaven faktisk krever at en student gjør, og finn ut hvordan studentene responderer på den før den teller. I de to største studiene er det interessante signalet ikke at generering virker, men hvor den svikter. Iterativ generering inne i en emnesspesifikk arbeidsflyt ga brukbare flervalgseksamener i 71 collegeklasser ([[assessing-quality-ai-generated-exams-field-2025|Isley mfl., 2025]]). I en datavitenskapsrevisjon av 311 spørsmål som var tatt i bruk, fulgte modellens vanskelighetsetiketter de Bloom-nivåene den selv hadde generert ved siden av, nærmest perfekt (Spearman ρ = 0,90), mens de fulgte det studentene faktisk skåret, med ρ = 0,06 ([[student-llm-use-ai-question-difficulty-data-science-2026|An og Wang, 2026]]). Etiketten var en beskrivelse av prompten, ikke en måling av oppgaven.
 
@@ -60,7 +60,7 @@ Kontroller deretter samsvaret: gir det å svare evidens for det tiltenkte utbytt
 
 Les ordlyden slik en student ville gjort. Er informasjonen som trengs til stede, og er tvetydighet som ikke har med konstruktet ditt å gjøre, fjernet?
 
-Se på alternativene og poengreglene sammen. Er distraktorene plausible og tydelig forskjellige fra hverandre og fra fasiten, og anerkjenner fasiten legitime alternative svar som rubrikken din ville gitt uttelling for?
+Se på alternativene og poengreglene sammen. Er distraktorene plausible og tydelig forskjellige fra hverandre og fra fasiten, og anerkjenner fasiten legitime alternative svar som [[rubrics|rubrikken]] din ville gitt uttelling for?
 
 Til slutt: spør hvem oppgaven utelukker. Lesemengde, kulturell kontekst, visuelle elementer og formatering kan stille krav som ikke har med utbyttet å gjøre. For en flerspråklig eller funksjonshemmet student måler en oppgave som belønner rask lesing noe du ikke hadde til hensikt, og [[differential-effects-across-learner-groups|undergruppeprestasjon]] er der det viser seg.
 
@@ -93,7 +93,6 @@ I et innføringsemne i sosiologi kan utbyttet være å skille en strukturell for
 Faglæreren kontrollerer at scenariet faktisk støtter fasiten, at ingen to alternativer uttrykker samme idé, og at svaret ikke avhenger av terminologi emnet aldri har innført. Et oppfølgingsspørsmål på én linje, «hvilken detalj støtter valget ditt?», får fram resonnementet som det valgte alternativet skjuler. Tilpasningen er ikke testet som oppgaveformat, og verdien er smalere: gjennomgangsspørsmålene over kan besvares før en oppgave administreres, og en dårlig fasit kan repareres før studentene ser den.
 
 Når studenter signaliserer misnøye i stor skala, har signalet struktur. I en analyse av 5 214 211 økter med øvingsspørsmål presentert i en lærebokplattform kom tommel ned på 2,00 per 1 000 økter mot 3,31 tommel opp, og bare 22 844 av 809 848 spørsmål fikk noen gang en vurdering ([[johnson-student-ratings-automatically-generated-questions-2025|Johnson mfl., 2025]]). Mønsteret i stemmene var ikke tilfeldig: spørsmål som krevde adverb som svar, fikk 5,23 tommel ned per 1 000 mot 1,76 for adjektivsvar, og setningsviktighet (oddsforhold 2,38) og likhet i svartekst (1,64) påvirket også vurderingen. Forfatternes justerte tommelfingerregel var omtrent 1,62 misliker per 1 000 når begge viktighetssignalene var til stede. Det praktiske poenget er at studentvurderinger er en treg, men reell målekanal: en plattform som fjerner spørsmål som gjentatte ganger mislikes, lukker løkken, og en faglærer som prøvekjører noen få oppgaver, får samme signal raskere ved å spørre hvilken detalj studenten var i tvil om.
-
 
 For studenter som genererer egne øvingsspørsmål, gjelder samme regel på deres nivå: forsøk oppgaven, kontroller forklaringen mot emnets kilder, og ta de uløselige tilfellene med til noen som kan faget. [[study-with-ai|Øvingspraksis]] som trener studenter til å godta genererte fasiter ukritisk, lærer dem den gale vanen.
 

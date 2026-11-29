@@ -26,7 +26,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [differential-effects-across-learner-groups, remote-proctoring, equity-in-ai-education, ai-literacy, ethics, bias-mitigation, ai-education, higher-ed, student-experience, parents-and-families]
-connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-nigerian-higher-education-2026, ai-divide-ses-personality-primary-education-2026, ai-science-chemistry-education-systematic-review-2025, amol-ai-egovernance-digital-inclusion-2026, arc-hubs-k12-ai-robotics-rural-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, bilingual-llm-lecture-companion-srl-2026, caee-digital-twins-stem-education-systematic-review-2026, llmersion-local-first-language-learning-2026, lodge-loble-cognitive-offloading-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, multilingual-adaptive-learning-nigeria-2026, oecd-digital-education-outlook-2026, prompt-privilege-equitable-ai-access-2026, raut-ai-rural-education-india-2026, rodrigues-aied-unplugged-numeracy-2026, school-ai-education-readiness-gaps-agency-2026, sec-ai-literacy-narrative-review-2026, structural-silence-underrepresented-language-ai-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, unesco-ai-guidelines-chemical-education-2026, watanabe-genai-education-gap-europe-2026]
+connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-nigerian-higher-education-2026, ai-divide-ses-personality-primary-education-2026, ai-science-chemistry-education-systematic-review-2025, amol-ai-egovernance-digital-inclusion-2026, arc-hubs-k12-ai-robotics-rural-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, bilingual-llm-lecture-companion-srl-2026, caee-digital-twins-stem-education-systematic-review-2026, llmersion-local-first-language-learning-2026, lodge-loble-cognitive-offloading-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, multilingual-adaptive-learning-nigeria-2026, oecd-digital-education-outlook-2026, prompt-privilege-equitable-ai-access-2026, raut-ai-rural-education-india-2026, rodrigues-aied-unplugged-numeracy-2026, school-ai-education-readiness-gaps-agency-2026, sec-ai-literacy-narrative-review-2026, structural-silence-underrepresented-language-ai-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, unesco-ai-guidelines-chemical-education-2026, watanabe-genai-education-gap-europe-2026, ma-ai-medical-education-lmic-2026, kreutz-media-repertoires-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -37,7 +37,7 @@ connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-
 
 - 数字鸿沟常被描述为三个层次：获取、技能，以及谁真正受益。当人们说"弥合数字鸿沟"时，你认为大多数人想的是哪个层次——为什么这可能是不完整的？
 - 给每个学生设备与网络接入，并不自动意味着他们能有效或批判性地使用 AI。是什么把"拥有获取"与"能够受益"区分开来？
-- AI 为不平等增添了新层面：算法偏见可能对边缘化的[[learners]]造成不成比例的伤害，而 AI 素养本身决定了这项技术会扩大还是缩小差距。这与早期技术造成的鸿沟有何不同？
+- AI 为不平等增添了新层面：算法偏见可能对边缘化的[[learners|学习者]]造成不成比例的伤害，而 AI 素养本身决定了这项技术会扩大还是缩小差距。这与早期技术造成的鸿沟有何不同？
 - 鸿沟也延伸到 AI 系统所代表并服务的*是哪些*社群、语言与视角。代表性本身如何成为一种获取形式——或排斥形式？
 - 如果弥合鸿沟是"一个正义与参与的问题"，那么责任由谁承担：平台、学校、政府，还是全部——以及 AI 收益的公平分配实际上会是什么样子？
 
@@ -56,7 +56,7 @@ connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-
 - **措辞技能本身就是一条第二层鸿沟。** 在 MedQA 上，准确率随提示的精细程度上升（低素养措辞 82.4%，专家措辞 83.4%），而一个 Prompt Equity Transformer 把请求改写成等价且更清晰的表述，弥合了这一差距——把有效提示的负担从学习者转移到系统（[[prompt-privilege-equitable-ai-access-2026|Jin 等（2026）]]）。
 
 - **代表性与结构性沉默：** [[structural-silence-underrepresented-language-ai-2026|关于代表性不足语言的研究]]揭示了数字鸿沟如何延伸到 AI 系统所代表并服务的*是哪些*社群、语言与视角——一种不平等在文化与认识论层面的维度。
-- **语码转换本身就是一种排斥。** 大多数 [[llm]] 讲座工具假设单一语言的英语音频与可靠的网络，从而排除了混用英语与家庭语言的课堂；印度的 UDISE+ 数据显示学校网络接入接近 54%，城乡差距 24 个百分点，而一个双语伴随应用以设备端转录与本地优先存储作答（[[bilingual-llm-lecture-companion-srl-2026|Malhotra，2026]]）。
+- **语码转换本身就是一种排斥。** 大多数 [[llm|大语言模型（LLM）]] 讲座工具假设单一语言的英语音频与可靠的网络，从而排除了混用英语与家庭语言的课堂；印度的 UDISE+ 数据显示学校网络接入接近 54%，城乡差距 24 个百分点，而一个双语伴随应用以设备端转录与本地优先存储作答（[[bilingual-llm-lecture-companion-srl-2026|Malhotra，2026]]）。
 
 - **公共数字服务复现了鸿沟。** 肯尼亚的 eCitizen 电子政务平台以英语为主、斯瓦希里语有限，且为纯文本界面，这排除了低读写能力者、视障者与农村青年；访谈加上横跨四个生计平台（Ajira Digital、KRA iTax、HELB、YEDF）的十一人圆桌，指向语言技术与参照 WCAG 2.1 的设计是包容的杠杆（[[amol-ai-egovernance-digital-inclusion-2026|Amol & Wanzare（2026）]]）。
 
@@ -92,7 +92,7 @@ AI 为技术的公平意涵增添了新的层面。算法偏见可能对来自�
 
 ## 与相关概念的联系
 
-数字鸿沟是[[equity-in-ai-education]]研究的核心关切，与[[ai-literacy]]（被定位为应对结构性壁垒的核心机制）以及[[ethics]]和[[bias-mitigation]]（因为算法偏见对边缘化群体影响不成比例）紧密相关。它连接到[[ai-education]]和[[higher-ed]]——获取与能力差距显现的场所——并与[[student-experience]]相关，因为它塑造了谁能切实参与被 AI 塑造的学习。
+数字鸿沟是[[equity-in-ai-education|公平性]]研究的核心关切，与[[ai-literacy|AI 素养]]（被定位为应对结构性壁垒的核心机制）以及[[ethics|伦理]]和[[bias-mitigation|偏见缓解]]（因为算法偏见对边缘化群体影响不成比例）紧密相关。它连接到[[ai-education|AI 教育]]和[[higher-ed|高等教育]]——获取与能力差距显现的场所——并与[[student-experience|学生体验]]相关，因为它塑造了谁能切实参与被 AI 塑造的学习。
 
 ## 这对实践意味着什么
 

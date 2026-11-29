@@ -26,7 +26,7 @@ connected_articles: [access-not-enough-ai-tutoring-2026, genai-can-harm-teaching
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-> **Niceliksel araştırma** — örüntüleri betimlemek, ilişkileri sınamak ve nedensel etkileri tahmin etmek için *sayısal* veri toplayıp analiz eden ampirik yöntem ailesidir. [[ai-education|Eğitimde YZ]] bağlamında niceliksel yöntemler, YZ araçlarının [[learning-gains|öğrenme çıktılarına]], [[student-engagement|bağlılığa]], [[motivation]] ve [[self-efficacy]] etkisini, etkilerinin var olup olmadığını ve nasıl olduğunu nicelleştirir ve YZ kullanımının psikolojik ile davranışsal mekanizmalarını modeller. [[qualitative-research|Nitel yöntemlerin]] derinlik ve bağlam karşılığında vazgeçtiği kapsam genişliği, kesinlik ve nedensel çıkarım gücünü sağlarlar.
+> **Niceliksel araştırma** — örüntüleri betimlemek, ilişkileri sınamak ve nedensel etkileri tahmin etmek için *sayısal* veri toplayıp analiz eden ampirik yöntem ailesidir. [[ai-education|Eğitimde YZ]] bağlamında niceliksel yöntemler, YZ araçlarının [[learning-gains|öğrenme çıktılarına]], [[student-engagement|bağlılığa]], [[motivation|motivasyon]] ve [[self-efficacy|öz yeterlilik]] etkisini, etkilerinin var olup olmadığını ve nasıl olduğunu nicelleştirir ve YZ kullanımının psikolojik ile davranışsal mekanizmalarını modeller. [[qualitative-research|Nitel yöntemlerin]] derinlik ve bağlam karşılığında vazgeçtiği kapsam genişliği, kesinlik ve nedensel çıkarım gücünü sağlarlar.
 
 ## Dikkate Alınması Gereken Sorular
 
@@ -39,7 +39,7 @@ connected_articles: [access-not-enough-ai-tutoring-2026, genai-can-harm-teaching
 
 ## Giriş
 
-Niceliksel araştırma betimleyici tasarımları (yaygınlık ve örüntüleri ölçme), korelasyonel/gözlemsel tasarımları (değişkenler arasındaki ilişkileri sınama) ve deneysel ile yarı deneysel tasarımları (nedensel etkileri tahmin etme) kapsar. Onları birleştiren, gözlemlerin istatistikle analiz edilen sayılara sistematik biçimde indirgenmesi ve **güvenilirlik, geçerlilik ve genellenebilirlik** — [[educational-measurement]] çalışmalarının temel kaygıları — üzerine konulan önceliktir.
+Niceliksel araştırma betimleyici tasarımları (yaygınlık ve örüntüleri ölçme), korelasyonel/gözlemsel tasarımları (değişkenler arasındaki ilişkileri sınama) ve deneysel ile yarı deneysel tasarımları (nedensel etkileri tahmin etme) kapsar. Onları birleştiren, gözlemlerin istatistikle analiz edilen sayılara sistematik biçimde indirgenmesi ve **güvenilirlik, geçerlilik ve genellenebilirlik** — [[educational-measurement|eğitimde ölçme]] çalışmalarının temel kaygıları — üzerine konulan önceliktir.
 
 ## Temel niceliksel yaklaşımlar
 
@@ -48,10 +48,10 @@ Niceliksel araştırma betimleyici tasarımları (yaygınlık ve örüntüleri �
 Aynı öğrenenlerin tekrarlanan ölçümü, bir korelasyonu bir yörüngeye dönüştürür: panel modelleri kararlı bir özelliği oluş-aşamasına özgü değişimden ayırır ve büyüme modelleri dalgalar genelindeki değişimin biçimini ve oranını tahmin eder. Tasarım aileleri, YZ çalışmalarında ısırık yapan tehditler (kayıp, araç sürüklenmesi, yardımlı performans) ve daha güçlü örnekler [[longitudinal-research|boylamsal araştırma]] sayfasında işlenir.
 
 ### Anket ve korelasyonel araştırma
-Yatay kesitli anketler, kendi bildirilen tutumları, algıları, motivasyonu, [[self-efficacy]] ve teknoloji kabulünü ölçer; bunlar sıklıkla varsayılan ilişkileri ve aracıları sınamak için regresyon ya da yapısal eşitlik modellemesi (SEM/PLS-SEM) ile modellenir. Bunlar bilgi tabanının derlemine hâkimdir, özellikle kabul, motivasyon ve psikolojik mekanizma sorularında. [[acceptance-ai-english-tools-2026|YZ destekli İngilizce araçlarının kabulü]] [[technology-acceptance-model|TAM]] üzerine SEM ile inşa eder; [[tian-genai-learning-adoption-pathways-2026|Üretici YZ benimseme yolları]] PLS-SEM, fsQCA ve önem–performans eşlemeyi kullanır; [[teacher-education-ai-literacy-sdt-2026|öğretmen YZ okuryazarlığı]] [[self-determination-theory]] temelli faktör doğrulamalı anketler kullanır.
+Yatay kesitli anketler, kendi bildirilen tutumları, algıları, motivasyonu, [[self-efficacy|öz yeterlilik]] ve teknoloji kabulünü ölçer; bunlar sıklıkla varsayılan ilişkileri ve aracıları sınamak için regresyon ya da yapısal eşitlik modellemesi (SEM/PLS-SEM) ile modellenir. Bunlar bilgi tabanının derlemine hâkimdir, özellikle kabul, motivasyon ve psikolojik mekanizma sorularında. [[acceptance-ai-english-tools-2026|YZ destekli İngilizce araçlarının kabulü]] [[technology-acceptance-model|TAM]] üzerine SEM ile inşa eder; [[tian-genai-learning-adoption-pathways-2026|Üretici YZ benimseme yolları]] PLS-SEM, fsQCA ve önem–performans eşlemeyi kullanır; [[teacher-education-ai-literacy-sdt-2026|öğretmen YZ okuryazarlığı]] [[self-determination-theory|öz belirleme kuramı]] temelli faktör doğrulamalı anketler kullanır.
 
 - **Güçlü yönler:** büyük örneklemler; geniş, düşük maliyetli kapsama; karmaşık aracılık modellerini sınama; gözlemlenmesi zor tutumlar için uygulanabilir.
-- **Sınırlılıklar:** yatay kesitli veriler nedensellik kuramaz; kendi bildirim yanlılığı; kolaylık örneklemesi genellenebilirliği sınırlar; aracılar kovaryanstan çıkarılır, manipülasyondan değil. Bu sınırların araç tarafındaki işlenişi için [[self-report-measures]] sayfasına bakın.
+- **Sınırlılıklar:** yatay kesitli veriler nedensellik kuramaz; kendi bildirim yanlılığı; kolaylık örneklemesi genellenebilirliği sınırlar; aracılar kovaryanstan çıkarılır, manipülasyondan değil. Bu sınırların araç tarafındaki işlenişi için [[self-report-measures|öz bildirim ölçütleri]] sayfasına bakın.
 
 - **Doymuş bir aracılık modeli kendi sıralamasını sınayamaz.** 1.020 hemşirelik öğrencisiyle yapılan tek dalgalı bir anket, 1,36’lık toplam etkiyi 0,92 doğrudan ve [[self-regulated-learning|öz-düzenlemeli öğrenme]] üzerinden 0,44 dolaylı olarak ayırmıştır; dolaylı kısım toplamın %32,35’idir ve model, gözlenen kovaryanslar kadar serbest parametreye sahip olduğu için veriyi inşa gereği yeniden üretir ([[li-nursing-genai-interaction-self-regulated-learning-2026|Li ve ark. (2026)]]).
 - **“Kısmi” etiketi neredeyse sıfıra ulaşan bir aralığa dayanabilir.** 438 Çinli üniversite öğrencisi arasında, doğrudan YZ kullanımından performansa giden yol β = 0,18, %95 GA (0,02; 0,34) olarak bulunmuştur ([[yuan-ai-assisted-learning-engagement-performance-2026|Yuan ve ark. (2026)]]).
@@ -72,30 +72,30 @@ Boylamsal tasarımlar aynı öğrenenleri zaman içinde izler; tek zaman noktal�
 Veri setleri arası karşılaştırmalar sabit bir çalışma noktası gerektirir: sentetik eğitim verisine yönelik yapısal bir kontrol, her veri setini kendi eşiğinde analiz etmenin paylaşılan bir noktada ayakta duran bir karşıtlığı tersine çevirdiğini ve taklit (surrogate) karşılaştırmasının yalnızca sentetik veriyi ve onun kendi permütasyonlarını gerektirdiğini — mutlak bir eşik yerine permütasyon tabanlı bir sıfır hipotezi — buldu ([[synthetic-educational-data-structural-fidelity-2026|Inoue & Yasutake (2026)]]).
 
 ### Hesaplamalı ve psikometrik nicelleştirme
-Niceliksel yöntemler ayrıca yapıların araçlarla doğrudan ölçülmesini de kapsar — [[educational-measurement]] ve [[item-response-theory]] alanıdır. Bilgi tabanının [[jin-glat-genai-literacy-assessment|GLAT]] aracı IRT ile doğrulanmış 20 maddelik bir niceliksel araçtır; [[ai-literacy|YZ okuryazarlığı]], kabul ve öz-yeterlilik alanlarındaki [[educational-measurement|ölçüm araçları]], anket ve deneysel araştırmaların bağımlı olduğu doğrulanmış ölçekleri sağlar.
+Niceliksel yöntemler ayrıca yapıların araçlarla doğrudan ölçülmesini de kapsar — [[educational-measurement|eğitimde ölçme]] ve [[item-response-theory|madde tepki kuramı]] alanıdır. Bilgi tabanının [[jin-glat-genai-literacy-assessment|GLAT]] aracı IRT ile doğrulanmış 20 maddelik bir niceliksel araçtır; [[ai-literacy|YZ okuryazarlığı]], kabul ve öz-yeterlilik alanlarındaki [[educational-measurement|ölçüm araçları]], anket ve deneysel araştırmaların bağımlı olduğu doğrulanmış ölçekleri sağlar.
 
 Bibliyometrik analiz bir başka niceliksel ailedir: [[sriram-ethical-ai-medical-education-bibliometric-2026|Sriram ve ark. (2026)]], 1.403 [[medical-education|tıp eğitimi]] yayınını ülke, kurum ve anahtar sözcük eşdizim ağları üzerinden haritalayarak bir literatürün biçimini okur, çalışmalarını değerlendirmez; bu da ulaştıkları sonucu, yani [[governance|yönetişim]] araştırmalarının yetenek sınamasının gerisinde kaldığını, öğrenmeye değil alana ilişkin bir iddia kılan şeydir.
 
 ## Niceliksel araştırma bilgi tabanında nasıl görünür
 
-- **Etkililik ve nedensel iddialar.** RCT’ler ve yarı deneyler, YZ araçlarının öğrenmeyi iyileştirip iyileştirmediğini sınar ([[access-not-enough-ai-tutoring-2026]], [[genai-can-harm-teaching-rct-2026]], [[adaptive-pretesting-retention]]).
+- **Etkililik ve nedensel iddialar.** RCT’ler ve yarı deneyler, YZ araçlarının öğrenmeyi iyileştirip iyileştirmediğini sınar ([[access-not-enough-ai-tutoring-2026|Robinson, 2026]], [[genai-can-harm-teaching-rct-2026|Sungu et al. (2026)]], [[adaptive-pretesting-retention|Akgun and Toker (2026)]]).
 
 - **Ön kayıt ve replikasyon.** [[chatbot-outreach-course-performance-2026|Meyer ve ark. (2026)]], denemeden önce hipotezlerini ve analiz planlarını belirtir ve randomize karşılaştırmayı iki dönem ve iki büyük eşzamansız kurs boyunca birleştirir, böylece tahmin sabit bir plana ve tek bir örneklem yerine bir replikasyona dayanır.
-- **Mekanizma modellemesi.** SEM/PLS-SEM, YZ benimsemesinin ve öğrenmenin aracılarını ve düzenleyicilerini sınar ([[tian-genai-learning-adoption-pathways-2026]], [[acceptance-ai-english-tools-2026]], [[teacher-education-ai-literacy-sdt-2026]]).
+- **Mekanizma modellemesi.** SEM/PLS-SEM, YZ benimsemesinin ve öğrenmenin aracılarını ve düzenleyicilerini sınar ([[tian-genai-learning-adoption-pathways-2026|Tian, 2026]], [[acceptance-ai-english-tools-2026|Wu (2026)]], [[teacher-education-ai-literacy-sdt-2026|Chiu (2026)]]).
 
 - **Kişi içi ile kişiler arası etkileri ayıran panel modelleri.** [[genai-reliance-human-agency-collaborative-learning-2026|Wu ve Lu (2026)]], işbirlikçi yazma verisinin üç dalgası üzerinde rastgele kesişimli çapraz gecikmeli bir panel modeli tahmin eder; bu model, öğrenciler arasındaki kararlı farkları kişi içi zamansal sıradan ayırır — artan bağımlılığı, algılanan özerklikteki düşüşü yalnızca eşlik etmek yerine onu takip eden olarak okumayı olanaklı kılan ayrımdır.
-- **Ölçüm ve ölçek geliştirme.** Bilgi tabanı, niceliksel araç geliştirme ve doğrulamayı belgeler ([[jin-glat-genai-literacy-assessment|GLAT]], [[educational-measurement]]).
+- **Ölçüm ve ölçek geliştirme.** Bilgi tabanı, niceliksel araç geliştirme ve doğrulamayı belgeler ([[jin-glat-genai-literacy-assessment|GLAT]], [[educational-measurement|eğitimde ölçme]]).
 
 - **Performansa karşı kalıcı öğrenme.** [[barcaui-chatgpt-cognitive-crutch-knowledge-retention-2025|Barcaui (2025)]], 120 öğrenciyi YZ destekli ya da geleneksel çalışmaya randomize eder ve kalıcılığı, müdahaleden 45 gün sonra sürpriz 20 soruluk bir testle ölçer, böylece çıktı oturumun sonunda görünen şey değil, gecikmeyi atlatan şeydir.
 
 ## Güçlü yönler ve sınırlılıklar
 
 - **Güçlü yönler:** kesinlik ve istatistiksel güç; tanımlı kitlelere genellenebilirlik; nedensel çıkarım (deneysel tasarımlarla); verimli büyük örneklem kapsaması; birikimsel ve çalışmalar arasında karşılaştırılabilir.
-- **Sınırlılıklar:** ölçülebilir olanı yakalar, sıklıkla süreci, anlamı ve bağlamı kaçırır (bkz. [[qualitative-research]]); kendi bildirim yanlılığı; araçlar yanlış yapıyı ölçebilir (bkz. [[educational-measurement|ölçüm sorunları]]); nedensellik olmadan korelasyon; YZ değişimine göre yapay ve yavaş olabilir.
+- **Sınırlılıklar:** ölçülebilir olanı yakalar, sıklıkla süreci, anlamı ve bağlamı kaçırır (bkz. [[qualitative-research|Nitel araştırma]]); kendi bildirim yanlılığı; araçlar yanlış yapıyı ölçebilir (bkz. [[educational-measurement|ölçüm sorunları]]); nedensellik olmadan korelasyon; YZ değişimine göre yapay ve yavaş olabilir.
 - 
 **Birleştirme, derleme ölçeğinde başarısız olabilir.** Yükseköğretimde GenAI üzerine 103 çalışmalık bir PRISMA derlemesi, tasarımlar, karşılaştırmalılar ve ölçütler çok heterojen olduğu için meta-analiz yürütmemiş; bunun yerine sonuç tipolojisi uyumunu κ = 0,781 olarak bildirmiştir ([[generative-ai-higher-education-systematic-review-2026|Hawi & Samaha (2026)]]).
 
-Niceliksel ve [[qualitative-research|nitel]] yöntemler birbirini tamamlayıcıdır — niceliksel çalışma kapsam genişliği ve nedensel güç sağlar, nitel çalışma derinlik ve anlam sağlar. [[mixed-methods-research|Karma yöntemli tasarımlar]] bunları birleştirir. Deneysel, anket, nitel ve diğer tasarımlar arasındaki karşıtlıklarla birlikte tam yöntem karşılaştırması için [[research-methods-aied]] sayfasına bakın.
+Niceliksel ve [[qualitative-research|nitel]] yöntemler birbirini tamamlayıcıdır — niceliksel çalışma kapsam genişliği ve nedensel güç sağlar, nitel çalışma derinlik ve anlam sağlar. [[mixed-methods-research|Karma yöntemli tasarımlar]] bunları birleştirir. Deneysel, anket, nitel ve diğer tasarımlar arasındaki karşıtlıklarla birlikte tam yöntem karşılaştırması için [[research-methods-aied|AIED’de araştırma yöntemleri]] sayfasına bakın.
 
 ## Yaygın yanlış anlamalar
 

@@ -20,7 +20,6 @@ ai_assist:
     agent: hermes-agent
 ---
 
-
 *Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*
 
 En leverantörsdemo pågår i fyrtio minuter. Agenten läser kursplanen, skriver utkast till nästa veckas quiz, flaggar tre studenter som inte har öppnat läsningen och erbjuder sig att mejla dem. Din prorektor vill ha ett licensbeslut innan månaden är slut.

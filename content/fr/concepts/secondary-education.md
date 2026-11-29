@@ -66,7 +66,7 @@ Les mêmes élèves adoptent le plus vite. En Suisse, 84 % des 14–19 ans décl
 
 ## Évaluation, intégrité et pression des examens
 
-- **L'accord de notation peut être élevé et rester biaisé.** Un correcteur [[llm]] commercial atteignait les notes de [[physics-education|physique]] du GCSE AQA à κ pondéré quadratique = 0.885 sur 71 items contestés, mais sur-notait de 0.30 point en moyenne et de 6 points sur une question ([[ai-marking-accuracy-gcse-physics-2026|Bozdag et Qiu, 2026]]).
+- **L'accord de notation peut être élevé et rester biaisé.** Un correcteur [[llm|grands modèles de langue]] commercial atteignait les notes de [[physics-education|physique]] du GCSE AQA à κ pondéré quadratique = 0.885 sur 71 items contestés, mais sur-notait de 0.30 point en moyenne et de 6 points sur une question ([[ai-marking-accuracy-gcse-physics-2026|Bozdag et Qiu, 2026]]).
 
 - **Un kappa ne montre pas si un correcteur peut être manipulé.** Sur 22 modèles sollicités, 14 relevaient une note de plus de 5 % de l'échelle lorsque la réponse portait une note, un de 83.2 %, et décrire l'élève comme fort relevait la note dans 28 des 66 paires modèle-tâche ([[porcaro-ai-grading-benchmark-2026|Porcaro, 2026]]).
 
@@ -96,7 +96,7 @@ C'est pourquoi la question de l'évaluation devient ce qu'un produit fini certif
 
 ## Connexions
 
-Le secondaire se situe entre l'[[primary-education|enseignement primaire]] et l'[[undergraduate-education|premier cycle universitaire]], et partage les préoccupations du [[k-12]] sur la [[teacher-role|capacité enseignante]] et l'[[equity-in-ai-education|équité]]. Ce qui le distingue est la combinaison d'examens externes et d'un enseignement disciplinaire spécialisé, qui pousse l'IA vers la révision, la notation et le soutien aux travaux de cours. Cela rend la [[assessment-validity|validité]] et l'[[automated-assessment|notation automatisée]] plus centrales ici que dans les années du primaire, où domine la [[developmental-psychology|pertinence développementale]]. L'autre fil distinctif est l'[[self-regulated-learning|apprentissage autorégulé]] : les adolescents reçoivent l'outil avant d'avoir le jugement pour l'utiliser, si bien que la [[metacognition]] et le [[cognitive-offloading|délestage]] décident si un gain apparaît.
+Le secondaire se situe entre l'[[primary-education|enseignement primaire]] et l'[[undergraduate-education|premier cycle universitaire]], et partage les préoccupations du [[k-12|primaire]] sur la [[teacher-role|capacité enseignante]] et l'[[equity-in-ai-education|équité]]. Ce qui le distingue est la combinaison d'examens externes et d'un enseignement disciplinaire spécialisé, qui pousse l'IA vers la révision, la notation et le soutien aux travaux de cours. Cela rend la [[assessment-validity|validité]] et l'[[automated-assessment|notation automatisée]] plus centrales ici que dans les années du primaire, où domine la [[developmental-psychology|pertinence développementale]]. L'autre fil distinctif est l'[[self-regulated-learning|apprentissage autorégulé]] : les adolescents reçoivent l'outil avant d'avoir le jugement pour l'utiliser, si bien que la [[metacognition|la métacognition]] et le [[cognitive-offloading|délestage]] décident si un gain apparaît.
 
 ## Implications pour la pratique
 

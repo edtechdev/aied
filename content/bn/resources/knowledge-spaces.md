@@ -46,4 +46,4 @@ ai_assist:
 
 ## সংযুক্ত ধারণা
 
-[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design]], [[intelligent-tutoring]]
+[[adaptive-learning|অ্যাডাপটিভ লার্নিং]], [[knowledge-graph|জ্ঞান-গ্রাফ]], [[assessment|মূল্যায়ন]], [[personalized-learning|ব্যক্তিগতকৃত শিখন]], [[learning-analytics|শিক্ষণ বিশ্লেষণ]], [[curriculum-design|পাঠ্যক্রম নকশা]], [[intelligent-tutoring|এআই টিউটরিং / ইন্টেলিজেন্ট টিউটরিং]]

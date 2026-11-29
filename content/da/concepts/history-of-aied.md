@@ -26,7 +26,7 @@ connected_articles: [mishra-control-vs-agency-history-2025, prezenski-human-cent
 
 *Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*
 
-> **Historien om [[ai-education|AI i uddannelse]]** — studiet af, hvordan kunstig intelligens og uddannelse har udviklet sig sammen siden midten af det 20. århundrede, og hvordan tidligere konceptuelle, terminologiske og designmæssige valg fortsat former dagens debatter om AI i læring. I stedet for at behandle generativ AI som en pludselig, uhørt kraft afdækker en historisk linse tilbagevendende spændinger — kontrol vs. handlingsrum, standardisering vs. [[creativity|kreativitet]], automatisering vs. forstærkning — som har struktureret AI i uddannelse siden dens oprindelse.
+> **Historien om [[ai-education|AI]]** — studiet af, hvordan kunstig intelligens og uddannelse har udviklet sig sammen siden midten af det 20. århundrede, og hvordan tidligere konceptuelle, terminologiske og designmæssige valg fortsat former dagens debatter om AI i læring. I stedet for at behandle generativ AI som en pludselig, uhørt kraft afdækker en historisk linse tilbagevendende spændinger — kontrol vs. handlingsrum, standardisering vs. [[creativity|kreativitet]], automatisering vs. forstærkning — som har struktureret AI i uddannelse siden dens oprindelse.
 
 ## Spørgsmål at overveje
 

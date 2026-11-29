@@ -37,7 +37,7 @@ Einreichungen kommen aus einem Gradescope-Export, einem Canvas-Download-Zip, ein
 
 ## Für wen es gedacht ist
 
-Lehrkräfte von Programmierkursen, die Belege dafür wollen, dass eine Person den eigenen Code erklären kann, und die lieber mit einer kurzen Liste von Studierenden sprechen als mit allen; die Fragen zu Commits machen es zu einer Form von [[process-oriented-assessment]].
+Lehrkräfte von Programmierkursen, die Belege dafür wollen, dass eine Person den eigenen Code erklären kann, und die lieber mit einer kurzen Liste von Studierenden sprechen als mit allen; die Fragen zu Commits machen es zu einer Form von [[process-oriented-assessment|Prozessorientiertes Assessment]].
 
 ## Anmerkungen und Vorbehalte
 

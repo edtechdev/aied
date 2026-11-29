@@ -37,7 +37,7 @@ connected_faqs: [ai-support-reading-comprehension]
 
 ## Utangulizi
 
-Kiingereza ni mojawapo ya mwelekeo wa taaluma unaoathiriwa zaidi na AI kwa sababu [[llm|LLM]] ni za Kiingereza-kuu: ni zenye nguvu zaidi katika kuzalisha, kuboresha, na kutathmini maandishi ya Kiingereza, ambayo ni hasa kile mafunzo ya EAP na EFL/ESL yanazingatia. Faida ya Kiingereza inaunda upande mbili wa kipekee — ngazi za msaada zenye nguvu za [[scaffolding]] kwa Kiingereza cha kitaaluma upande mmoja, na upendeleo uliowekwa thabiti kuelekea Kiingereza cha kawaida cha kitaaluma unaoweza kuwatenga wanafunzi wa lugha nyingi upande mwingine.
+Kiingereza ni mojawapo ya mwelekeo wa taaluma unaoathiriwa zaidi na AI kwa sababu [[llm|LLM]] ni za Kiingereza-kuu: ni zenye nguvu zaidi katika kuzalisha, kuboresha, na kutathmini maandishi ya Kiingereza, ambayo ni hasa kile mafunzo ya EAP na EFL/ESL yanazingatia. Faida ya Kiingereza inaunda upande mbili wa kipekee — ngazi za msaada zenye nguvu za [[scaffolding|ngazi za msaada]] kwa Kiingereza cha kitaaluma upande mmoja, na upendeleo uliowekwa thabiti kuelekea Kiingereza cha kawaida cha kitaaluma unaoweza kuwatenga wanafunzi wa lugha nyingi upande mwingine.
 
 ## Wigo na lengo
 
@@ -53,7 +53,7 @@ Dhana hii inaandaa [[research-methods-aied|utafiti]] wa AI katika **elimu ya Kii
 
 [[language-learning|Kujifunza lugha]] ni paa pana la kupata lugha yoyote ya pili/ya kigeni — inayozungumzwa, inayoandikwa, na inayosomeka — kupitia wazungumzaji wa AI, zana za matamshi, na mazoezi ya mazungumzo. Elimu ya Kiingereza ni hali ya **mahususi ya Kiingereza**, na ndani yake, EAP ni hali ya **mahususi ya mtiririko**:
 
-| Kipimo | [[language-learning]] | **Elimu ya Kiingereza** |
+| Kipimo | [[language-learning|kujifunza lugha]] | **Elimu ya Kiingereza** |
 |-----------|----------------------|-----------------------------------|
 | Lugha lengwa | L2 yoyote (Kifaransa, Kihispania, Kijapani, …) | Kiingereza mahususi |
 | Lengo | Upata L2 kwa ujumla: [[speech-and-voice-technologies|mazungumzo yanayozungumzwa]], matamshi, usomaji | Kiingereza kama lugha lengwa + mtiririko wa Kiingereza cha kitaaluma |
@@ -66,7 +66,7 @@ Hivi mbili vinajirudia sana (kujifunza Kiingereza kungekuwa pia kupata L2), laki
 
 [[writing-education|Elimu ya uandishi]] inahusu uandishi kama ujuzi wa jumla wa kiakili na wa mahubiri — katika lugha zote na taaluma zote, kutoka insha hadi uadilifu wa kitaaluma. Elimu ya Kiingereza inazingatia hasa **Kiingereza** na, ndani ya EAP, **mtiririko wa kitaaluma**:
 
-| Kipimo | [[writing-education]] | **Elimu ya Kiingereza** |
+| Kipimo | [[writing-education|kuandika]] | **Elimu ya Kiingereza** |
 |-----------|----------------------|-----------------------------------|
 | Wigo | Uandishi kwa ujumla (lugha yoyote, aina yoyote) | Kiingreza kama lugha lengwa + mtiririko wa Kiingereza cha kitaaluma |
 | Wasiwasi wa kipekee | Insha, kuboresha, [[agency|wakala]], uandishi | Aina ya EAP, mtiririko wa kitaaluma, uandishi wa L2/EFL, [[feedback-literacy|ujuzi wa maoni]] kwa Kiingereza |

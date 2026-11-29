@@ -58,7 +58,7 @@ AI를 [[environmental-education|지속가능성 교육]]과 성과를 *위한* �
 
 - **지속가능성 의식을 기르는 AI 통합 교육과정.** [[liu-ai-sustainable-engineering-education-2026|Liu et al. (2026)]]은 AI-SEE 프레임워크(intelligence-driven, green-empowered, responsibility-leading, practice-integrated)를 제안하는데, 이는 AI를 [[curriculum-design|교육과정]] 전반에 걸쳐 인지적 [[scaffolding|비계]]이자 시스템 수준의 지속가능성 분석을 위한 자원으로 통합합니다. 144명의 공학 사례에서, 이것은 지속가능성 의식을 높이고 개인적·학업적·직업적·사회적 수준에 걸친 행동적 [[student-engagement|참여]]를 산출했으며, 교실을 넘어선 사회적 확산이 나타났습니다.
 - **녹색 및 지속가능 교육에서의 AI.** [[talebzadeh-ai-green-education-2026|Talebzadeh (2026)]]은 Sustainable Development Pedagogy의 제약 아래 AI가 지원하는 [[learning-design|교수 설계]]가 교사의 워크플로와 [[pedagogy|교수법적]] 설계를 개선했음을 발견했습니다. [[riandi-teacher-ai-green-energy-education-2026|Riandi et al. (2026)]]은 교사들의 과학/녹색 에너지에서의 AI 실천적 사용과 ESD에 정렬된 자료 개발에의 참여가 — 추상적인 AI 지식이나 태도보다 — 그들이 AI를 [[k-12|녹색 에너지 교육]]에 통합할 역량을 예측했음을 발견했습니다.
-- **가치 기반 프로젝트로서의 지속가능성.** [[alsuhaymi-sustainable-education-ai-digitalization-2026|Alsuhami & Atallah (2026)]]은 AI의 지속가능한 교육에 대한 기여가 조건적이고 거버넌스에 의해 매개된다고 주장합니다. 즉, 도입이 기술화와 상품화가 아닌 명시적인 교육적 가치와 인간 중심의 목적에 종속될 때에만 지속가능성을 뒷받침한다는 것입니다. 이것은 지속가능성을 [[ethics]]와 [[critical-pedagogy]]에 연결합니다.
+- **가치 기반 프로젝트로서의 지속가능성.** [[alsuhaymi-sustainable-education-ai-digitalization-2026|Alsuhami & Atallah (2026)]]은 AI의 지속가능한 교육에 대한 기여가 조건적이고 거버넌스에 의해 매개된다고 주장합니다. 즉, 도입이 기술화와 상품화가 아닌 명시적인 교육적 가치와 인간 중심의 목적에 종속될 때에만 지속가능성을 뒷받침한다는 것입니다. 이것은 지속가능성을 [[ethics|윤리]]와 [[critical-pedagogy|비판적 교수법]]에 연결합니다.
 
 ## AI 그 자체를 지속가능하게 만들기
 
@@ -66,17 +66,17 @@ AI를 [[environmental-education|지속가능성 교육]]과 성과를 *위한* �
 
 - **대규모 모형의 환경적 영향.** [[llm-environmental-impact-student-usage-2026|LLM 사용에 관한 연구들]]은 대규모 언어 모형의 탄소와 물 발자국을 기록하는데, 이는 대학생들 사이의 높은 도입률을 고려할 때 상당한 것입니다. 이것이 지속가능한 AI의 직접적인 환경적 차원입니다.
 - **에너지 효율적이며 기관 내에서의 운용.** [[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen et al. (2026)]]은 AI 지식 베이스 조수가 [[open-education|개방형 교육 자원]]으로 소비자급 하드웨어에서 운용될 수 있어 교육에서 AI의 환경적·비용 발자국을 줄일 수 있음을 보여줍니다 — 이것은 구체적인 지속가능한 AI 설계 패턴입니다.
-- **윤리적·거버넌스 프레임워크.** 지속가능한 AI는 환경적일 뿐만 아니라, 투명성과 책임성, [[human-in-the-loop-ai|인간의 감독]], 그리고 [[equity-in-ai-education|공정한]] 접근을 보장하는 [[governance]]와 [[ethics]] 프레임워크를 요구합니다. [[daniel-ai-sustainability-scoping-review-2026|Daniel et al. (2026)]]이 지적하듯, 이는 현재의 대학 응용에서 흔히 결여되어 있습니다.
+- **윤리적·거버넌스 프레임워크.** 지속가능한 AI는 환경적일 뿐만 아니라, 투명성과 책임성, [[human-in-the-loop-ai|인간의 감독]], 그리고 [[equity-in-ai-education|공정한]] 접근을 보장하는 [[governance|AI 거버넌스]]와 [[ethics|윤리]] 프레임워크를 요구합니다. [[daniel-ai-sustainability-scoping-review-2026|Daniel et al. (2026)]]이 지적하듯, 이는 현재의 대학 응용에서 흔히 결여되어 있습니다.
 
 ## 교수법적 목표로서의 지속가능한 학습
 
-관련된 한 흐름은 지속가능성을 환경적·제도적 관심사일 뿐 아니라 학습 그 자체의 속성으로 규정합니다. 이 재규정이 특정한 이해관계를 뒤받침한다는 더 넓은 주장은 [[critiques-of-ai-in-education|Critiques of AI in Education]]에 모아져 있습니다. [[zhu-e3-hot-embodied-intelligence-sustainable-learning|Zhu et al. (2026)]]은 AI가 지원하는 학습이 인지적 외주화와 실제 맥락으로부터의 분리를 초래할 위험이 있다고 주장하며, **지속가능한 학습**을 위한 프레임워크(E3-HOT)를 제안합니다 — 즉, [[cognitive-offloading]]에 의해 단축되지 않고 지속되며 전이되고 실제 문제에 연결된 상태를 유지하는 학습입니다. 이것은 지속가능성을 [[agency]]와 [[critical-thinking]]에 연결합니다.
+관련된 한 흐름은 지속가능성을 환경적·제도적 관심사일 뿐 아니라 학습 그 자체의 속성으로 규정합니다. 이 재규정이 특정한 이해관계를 뒤받침한다는 더 넓은 주장은 [[critiques-of-ai-in-education|Critiques of AI in Education]]에 모아져 있습니다. [[zhu-e3-hot-embodied-intelligence-sustainable-learning|Zhu et al. (2026)]]은 AI가 지원하는 학습이 인지적 외주화와 실제 맥락으로부터의 분리를 초래할 위험이 있다고 주장하며, **지속가능한 학습**을 위한 프레임워크(E3-HOT)를 제안합니다 — 즉, [[cognitive-offloading|인지 부하 외주화]]에 의해 단축되지 않고 지속되며 전이되고 실제 문제에 연결된 상태를 유지하는 학습입니다. 이것은 지속가능성을 [[agency|학습자 주체성]]와 [[critical-thinking|비판적 사고]]에 연결합니다.
 
 - **관문으로서의 설명.** [[komodromos-generative-ai-pedagogical-sustainability-2026|Komodromos (2026)]]는 교수법적 지속가능성을 유지될 수 있는 경제적, 사회적, 환경적, 제도적 조건 아래에서 생산되는 지속적인 학습 가치로 정의하고, 다섯 기둥 가운데 하나가 아니라 이를 보상할 수 없는 관문으로 세웁니다.
 
 ## 다른 개념들과의 연결
 
-지속가능성과 교육에서의 AI는 [[ethics]], [[governance]], [[ai-education]], 그리고 환경·에너지 과학이 교차하는 지점에 놓여 있습니다. 이것은 역량 구축을 위해 [[teacher-education]]과 [[teacher-role]]에, 교수법을 위해 [[learning-design]]에 의지하며, "지속가능한 학습"이라는 렌즈를 통해 이 지식 베이스의 [[cognitive-offloading]]과 [[critical-thinking]]에 관한 다룸에 연결됩니다. 두 경로가 모두 가로질러 작용하므로, 지속가능성은 [[higher-ed|고등교육]], K-12, 직업적 맥락 전반에 나타나는 기초적인 주제입니다.
+지속가능성과 교육에서의 AI는 [[ethics|윤리]], [[governance|AI 거버넌스]], [[ai-education|교육에서의 인공지능]], 그리고 환경·에너지 과학이 교차하는 지점에 놓여 있습니다. 이것은 역량 구축을 위해 [[teacher-education|교사 교육]]과 [[teacher-role|교수]]에, 교수법을 위해 [[learning-design|학습 설계]]에 의지하며, "지속가능한 학습"이라는 렌즈를 통해 이 지식 베이스의 [[cognitive-offloading|인지 부하 외주화]]과 [[critical-thinking|비판적 사고]]에 관한 다룸에 연결됩니다. 두 경로가 모두 가로질러 작용하므로, 지속가능성은 [[higher-ed|고등교육]], K-12, 직업적 맥락 전반에 나타나는 기초적인 주제입니다.
 
 ## 흔한 오해
 

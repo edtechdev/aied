@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-11-20"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, scaffolding, intelligent-tutoring, learning-analytics, stem-education, student-modeling, student-experience, agentic-ai, metacognition, knowledge-tracing, adaptive-learning, generative-ai, cognitive-offloading, self-regulated-learning, formative-assessment, ai-literacy, agency, critical-thinking, pedagogy, productive-failure]
-connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-standardized-patient-scaffolding-medical-2026, hashmi-socratic-physics-chatbot-2025, ai-agents-constructive-conflict-design-education-2026, syal-multimodal-dialogue-stem-2026, retrieval-augmented-tutoring-algorithm-kite, genai-performance-vs-learning, embodied-inquiry-ai-facilitator-physics-2026, prober-ai-inquiry-writing, generative-ai-guardrails-harm-learning, stanford-evidence-base-ai-k12-2026, puech-pedagogical-steering-llm-productive-failure-2025, wang-safety-gap-productive-struggle-2026, rhaimi-productivemath-2025, lukesova-clue-before-correction-2026, socratic-nuclear-ai-learning, lftutor-logical-fallacy-education-2026, guardrails-ai-teaching-assistants-programming-2026, genai-socratic-tutor-biology-argumentation-2026, etq-ai-conversational-teacher-training-2026, socratic-probing-agent-physics-cave-detection-2026, jackson-ai-chatbots-learning-assistants-cs-2026]
+connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-standardized-patient-scaffolding-medical-2026, hashmi-socratic-physics-chatbot-2025, ai-agents-constructive-conflict-design-education-2026, syal-multimodal-dialogue-stem-2026, retrieval-augmented-tutoring-algorithm-kite, genai-performance-vs-learning, embodied-inquiry-ai-facilitator-physics-2026, prober-ai-inquiry-writing, generative-ai-guardrails-harm-learning, stanford-evidence-base-ai-k12-2026, puech-pedagogical-steering-llm-productive-failure-2025, wang-safety-gap-productive-struggle-2026, rhaimi-productivemath-2025, lukesova-clue-before-correction-2026, socratic-nuclear-ai-learning, lftutor-logical-fallacy-education-2026, guardrails-ai-teaching-assistants-programming-2026, genai-socratic-tutor-biology-argumentation-2026, etq-ai-conversational-teacher-training-2026, socratic-probing-agent-physics-cave-detection-2026, jackson-ai-chatbots-learning-assistants-cs-2026, mikaelyan-socratic-challenger-2026]
 ---
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
@@ -97,11 +97,11 @@ connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-s
 
 ## शोध प्रमाण
 
-**[[hashmi-socratic-physics-chatbot-2025|सकरात फिजिक्स चैटबॉट]]** अनुभवजन्य प्रमाण प्रदान करता है कि सकरात पद्धति को जनरेटिव AI के माध्यम से बड़े पैमाने पर संचालित किया जा सकता है, जो एक साथ [[teacher-role|शिक्षण]] उपकरण और [[learning-analytics]] के लिए आँकड़ा-सङ्ग्रह उपकरण के रूप में कार्य करता है। पिछले नियम-आधारित सकरात सिस्टमों के विपरीत, [[llm]]-आधारित दृष्टिकोण छात्र प्रतिक्रियाओं के आधार पर प्रश्न-क्रमों को गतिशील रूप से अनुकूलित कर सकते हैं।
+**[[hashmi-socratic-physics-chatbot-2025|सकरात फिजिक्स चैटबॉट]]** अनुभवजन्य प्रमाण प्रदान करता है कि सकरात पद्धति को जनरेटिव AI के माध्यम से बड़े पैमाने पर संचालित किया जा सकता है, जो एक साथ [[teacher-role|शिक्षण]] उपकरण और [[learning-analytics|लर्निंग एनालिटिक्स]] के लिए आँकड़ा-सङ्ग्रह उपकरण के रूप में कार्य करता है। पिछले नियम-आधारित सकरात सिस्टमों के विपरीत, [[llm|बड़े भाषा मॉडल]]-आधारित दृष्टिकोण छात्र प्रतिक्रियाओं के आधार पर प्रश्न-क्रमों को गतिशील रूप से अनुकूलित कर सकते हैं।
 
-**[[ai-agents-constructive-conflict-design-education-2026|विरोधी AI एजेंट]]** रचनात्मक संघर्ष का अनुशीलन करते हैं — एक सकरात प्रकार — [[prompt-engineering|प्रॉम्प्ट]] करके नौसिखिए डिज़ाइनरों को अपनी धारणाओं पर पुनर्विचार करने के लिए, जिससे अधिक डिज़ाइन पुनरावृत्तियाँ और उच्चतम-रेटेड अंतिम कार्य बनते हैं। यह सकरात प्रश्नपूछक को [[design-thinking]] और [[critical-thinking]] से जोड़ता है।
+**[[ai-agents-constructive-conflict-design-education-2026|विरोधी AI एजेंट]]** रचनात्मक संघर्ष का अनुशीलन करते हैं — एक सकरात प्रकार — [[prompt-engineering|प्रॉम्प्ट]] करके नौसिखिए डिज़ाइनरों को अपनी धारणाओं पर पुनर्विचार करने के लिए, जिससे अधिक डिज़ाइन पुनरावृत्तियाँ और उच्चतम-रेटेड अंतिम कार्य बनते हैं। यह सकरात प्रश्नपूछक को [[design-thinking|डिज़ाइन सोच]] और [[critical-thinking|आलोचनात्मक सोच]] से जोड़ता है।
 
-**[[syal-multimodal-dialogue-stem-2026|मल्टीमॉडल संवाद सिस्टम]]** सकरात ट्यूटरिंग को दृश्य डोमेनों तक विस्तारित करते हैं, एक शून्य-पुनःप्रशिक्षण हस्तक्षेप प्रोटोकॉल का उपयोग करते हुए जो मॉडलों से वर्णन, तर्क, और स्व-संशोधन करवाता है — एक [[multimodal]] सकरात स्कैफोल्ड।
+**[[syal-multimodal-dialogue-stem-2026|मल्टीमॉडल संवाद सिस्टम]]** सकरात ट्यूटरिंग को दृश्य डोमेनों तक विस्तारित करते हैं, एक शून्य-पुनःप्रशिक्षण हस्तक्षेप प्रोटोकॉल का उपयोग करते हुए जो मॉडलों से वर्णन, तर्क, और स्व-संशोधन करवाता है — एक [[multimodal|बहुमाध्यमी AI]] सकरात स्कैफोल्ड।
 
 **[[retrieval-augmented-tutoring-algorithm-kite|रिट्रीवल-संवर्धित ट्यूटरिंग]]** रिट्रीवल के माध्यम से सकरात सिद्धांतों का संचालन करती है, प्रत्येक प्रतिक्रिया को प्रामाणिक पाठ्यक्रम सामग्री में स्थिर करती है, केवल मॉडल के पैरामीट्रिक ज्ञान पर निर्भर रहने के बजाय — इस अंतराल को संबोधित करती है कि सामग्री निष्ठा के बिना केवल शैक्षणिक गुणवत्ता अपर्याप्त है।
 
@@ -113,11 +113,11 @@ connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-s
 
 ## एजेंसी और महत्वपूर्ण उपयोग
 
-Favero et al. (2025) चेतावनी देते हैं कि सकरात AI भी [[agency]] को कमजोर कर सकता है यदि छात्र प्रश्नपूछक संरचना पर निर्भर हो जाएँ बजाय उसे आंतरिक करने के। लक्ष्य स्थायी सकरात स्कैफोल्डिंग नहीं बल्कि **स्कैफोल्डेड ट्रांसफर** है — छात्र अंततः स्वयं सकरातीकृत होते हैं।
+Favero et al. (2025) चेतावनी देते हैं कि सकरात AI भी [[agency|शिक्षार्थी सक्रियता]] को कमजोर कर सकता है यदि छात्र प्रश्नपूछक संरचना पर निर्भर हो जाएँ बजाय उसे आंतरिक करने के। लक्ष्य स्थायी सकरात स्कैफोल्डिंग नहीं बल्कि **स्कैफोल्डेड ट्रांसफर** है — छात्र अंततः स्वयं सकरातीकृत होते हैं।
 
 ## अन्य अवधारणाओं से संबंध
 
-सकरात पद्धति [[scaffolding]] (ठीक पर्याप्त समर्थन प्रदान करना), उत्पादक-संघर्ष (छात्रों को कठिनाई से जूझने देना), और [[intelligent-tutoring]] (अनुकूली प्रश्न-क्रमण) से घनिष्ठ रूप से जुड़ी है। यह [[cognitive-offloading|अति-निर्भरता]] से भिन्न है — जिन छात्रों को सीधे उत्तर मिलते हैं वे सीखने को बायपास कर सकते हैं, जबकि सकरात मार्गदर्शन संज्ञानात्मक संलग्नता बनाए रखता है। यह तर्क को दृश्य बनाकर [[self-regulated-learning]] और [[metacognition]] का समर्थन करती है, और वास्तविक समय में समझ की जाँच के लिए उपयोग होने पर [[formative-assessment]] से जुड़ती है।
+सकरात पद्धति [[scaffolding|मड्गद]] (ठीक पर्याप्त समर्थन प्रदान करना), उत्पादक-संघर्ष (छात्रों को कठिनाई से जूझने देना), और [[intelligent-tutoring|इंटेलिजेंट ट्यूटरिंग]] (अनुकूली प्रश्न-क्रमण) से घनिष्ठ रूप से जुड़ी है। यह [[cognitive-offloading|अति-निर्भरता]] से भिन्न है — जिन छात्रों को सीधे उत्तर मिलते हैं वे सीखने को बायपास कर सकते हैं, जबकि सकरात मार्गदर्शन संज्ञानात्मक संलग्नता बनाए रखता है। यह तर्क को दृश्य बनाकर [[self-regulated-learning|स्व-नियंत्रित अधिगम]] और [[metacognition|मेटाकॉग्निशन]] का समर्थन करती है, और वास्तविक समय में समझ की जाँच के लिए उपयोग होने पर [[formative-assessment|निर्माणकारक मूल्यांकन]] से जुड़ती है।
 
 ## खुले प्रश्न
 

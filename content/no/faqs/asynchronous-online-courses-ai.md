@@ -36,7 +36,7 @@ Her er svaret: i et asynkront kurs må alt et klasserom gir gratis, bygges med v
 
 **2.** Behold én uassistert måling på enhver vurdering som sertifiserer kompetanse. Retensjonsgapet i befolkningsdataene nedenfor lukker seg når eksamensovervåking er på plass.
 
-**3.** Bruk [[asynchronous-oral-assessment-2026|asynkron muntlig vurdering]] der innsatsen forsvarer produksjonsarbeidet: spørsmål som leveres akkurat i tide, korte opptak studenten ikke kan revidere, rubrikker innebygd, transkripsjoner generert automatisk.
+**3.** Bruk [[asynchronous-oral-assessment-2026|asynkron muntlig vurdering]] der innsatsen forsvarer produksjonsarbeidet: spørsmål som leveres akkurat i tide, korte opptak studenten ikke kan revidere, [[rubrics|rubrikker]] innebygd, transkripsjoner generert automatisk.
 
 **4.** Konfigurer all AI du tilbyr til å gi hint i stedet for svar, og bygg den inn i kurset i stedet for å lenke ut til noe generisk.
 
@@ -142,7 +142,7 @@ Hvis den andre blanken inneholder lite tenkning, trenger aktiviteten å redesign
 
 ## Be dem vurdere et svar de ikke skrev
 
-[[ai-literacy]] dekker [[critical-thinking|kritisk evaluering]], [[metacognition|metakognitiv]] vurdering og det å vite når man skal hoppe over verktøyet. Selvrapportert selvtillit er en dårlig stedfortreder for demonstrert kompetanse.
+[[ai-literacy|AI-kompetanse]] dekker [[critical-thinking|kritisk evaluering]], [[metacognition|metakognitiv]] vurdering og det å vite når man skal hoppe over verktøyet. Selvrapportert selvtillit er en dårlig stedfortreder for demonstrert kompetanse.
 
 Én endring ethvert asynkront kurs kan ta i bruk umiddelbart: **noen ganger gi studentene AI-resultatet selv.** Overlever to konkurrerende svar og spør hvilket som er sterkere og hvorfor. Be om den svakeste påstanden, den manglende antakelsen, den uverifiserbare kilden, den plausible forklaringen som likevel er feil. Spør hvilken evidens som ville endre deres syn.
 
@@ -164,7 +164,7 @@ Prosessevidens betyr å dokumentere alt. Å samle inn hver prompt og hvert taste
 
 **«Dette er voksne som valgte et asynkront kurs. Hvis de lar AI skrive det, er det deres beslutning.»** Valgargumentet ville holde hvis kurset ikke sertifiserte noe. Det gjør det. ALEKS-evidensen viser en snarvei som produserer en tilsynelatende kompetanse som ikke overlever en overvåket kontroll, og kostnaden lander senere, i neste kurs, lisenseksamenen eller jobben. Det er en [[equity-in-ai-education|rettferdighetskant]]: de lærende som mest sannsynlig avlaster, er ofte de med minst tid, gruppen et asynkront kurs finnes for å betjene.
 
-**«Deteksjon er svaret.»** Deteksjon er omstridt, og overvåkingsresultatet viser hvorfor design slår kontroll: skaden forsvant når betingelsene endret seg. Deteksjon har også kostnader ved falske positive og gjør undervisning til et våpenkappløp. Redesign oppgaven og behold én uassistert måling. Se [[reduce-ai-cheating]] og [[redesign-assessment-ai-era]].
+**«Deteksjon er svaret.»** Deteksjon er omstridt, og overvåkingsresultatet viser hvorfor design slår kontroll: skaden forsvant når betingelsene endret seg. Deteksjon har også kostnader ved falske positive og gjør undervisning til et våpenkappløp. Redesign oppgaven og behold én uassistert måling. Se [[reduce-ai-cheating|hvordan kan jeg redusere AI-juks i emnet mitt?]] og [[redesign-assessment-ai-era|hvordan redesigner jeg vurderingen slik at karakteren fortsatt sier noe forsvarlig om hva studenten kan?]].
 
 **«Undervisningsnærvær er umulig på avstand, så asynkront er iboende dårligere.»** Nærvær i et asynkront kurs er designet. CoI-rekonseptualiseringen over sier at indikatorene er sosiostekniske prestasjoner i GenAI-æraen, og AIDA-forsøket doblet tiden på oppgaven i et kurs uten synkrone møter i det hele tatt.
 
@@ -188,4 +188,4 @@ Prosessevidens betyr å dokumentere alt. Å samle inn hver prompt og hvert taste
 
 **5.** Kjør tre spørsmål over den svakeste oppgaven din. Kunne et AI-system fullføre denne aktiviteten uten at studenten forstår materialet? Hvilken kognitiv aktivitet skal produsere læringen her? Hvilken evidens vil vise at studenten faktisk utførte den aktiviteten? Hvis det første svaret er ja og de to andre er vanskelige å svare på, sitter problemet i [[learning-design|læringsdesignet]], og ingen formulering av policyen vil fikse det.
 
-**Hvor du går videre:** reglene på kursnivå hører hjemme i [[course-ai-policy]]; ombyggingen av vurderingen dekkes i [[redesign-assessment-ai-era]]; avhengighetsproblemet under den i [[reducing-over-reliance]]; instruktørens arbeidsmengde og hva AI realistisk fjerner i [[ai-save-instructor-time]]; og designperspektivet på å bygge AI inn i en læringsopplevelse i [[designing-ai-into-learning]].
+**Hvor du går videre:** reglene på kursnivå hører hjemme i [[course-ai-policy|hvordan skriver jeg en AI-policy for emnet og kommuniserer den til elevene?]]; ombyggingen av vurderingen dekkes i [[redesign-assessment-ai-era|hvordan redesigner jeg vurderingen slik at karakteren fortsatt sier noe forsvarlig om hva studenten kan?]]; avhengighetsproblemet under den i [[reducing-over-reliance|hvordan hindrer jeg at studentene blir overavhengige av AI?]]; instruktørens arbeidsmengde og hva AI realistisk fjerner i [[ai-save-instructor-time|hvordan kan AI spare meg tid som underviser?]]; og designperspektivet på å bygge AI inn i en læringsopplevelse i [[designing-ai-into-learning|hvordan bør AI designes inn i læringsopplevelsen?]].

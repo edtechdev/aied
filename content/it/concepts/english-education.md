@@ -25,6 +25,8 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [language-learning, writing-education, reading-education, multilingual-learning, higher-ed, k-12, generative-ai, llm, automated-assessment, ai-feedback-quality, feedback-literacy, equity-in-ai-education, bias-mitigation, academic-integrity, discipline-specific-aied]
 connected_articles: [alharbi-ethical-genai-eap-2026, feedback-literacy-scripts-eap-writing, genai-differentiated-eap-reading-materials-2026, tact-pedagogically-adaptive-esl-tutoring, sutama-chatgpt-eportfolio-speaking-2026, irwin-muller-efl-peer-feedback-literacy, ai-vs-human-assessment-efl-tpck-2026, acceptance-ai-english-tools-2026, ai-tools-arab-english-classrooms, self-referential-l2-writing-llm-assessment, ai-interlocutor-l2-spoken-dialogue, genai-linguistic-diversity-academic-writing, governing-unseen-ai-literacy-language-teachers-2026, structural-silence-underrepresented-language-ai-2026, liu-emerging-tech-tefl-review-2026, bird-multimodal-educational-literature-2026, li-language-educators-genai-review-2026, zhao-ji-appraisal-human-ai-revisions-2026, ai-limitations-efl-higher-education-review-2026]
+connected_resources: [teacher-dev]
+connected_faqs: [ai-support-reading-comprehension]
 ---
 
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
@@ -56,7 +58,7 @@ Questo concetto organizza la [[research-methods-aied|ricerca]] sull'IA nell'**ed
 
 [[language-learning|L'apprendimento linguistico]] è l'ombrello più ampio per acquisire qualsiasi seconda lingua o lingua straniera — parlata, scritta e alfabetizzata — tramite interlocutori basati sull'IA, strumenti di pronuncia e pratica conversazionale. L'educazione all'inglese è il caso **specifico dell'inglese**, e al suo interno l'EAP è un caso **specifico del registro**:
 
-| Dimensione | [[language-learning]] | **Educazione all'inglese (questa pagina)** |
+| Dimensione | [[language-learning|apprendimento delle lingue]] | **Educazione all'inglese (questa pagina)** |
 |-----------|----------------------|-----------------------------------|
 | Lingua bersaglio | Qualsiasi L2 (francese, spagnolo, giapponese, …) | L'inglese specificamente |
 | Focus | Acquisizione L2 in generale: [[speech-and-voice-technologies|dialogo parlato]], pronuncia, alfabetizzazione | L'inglese come lingua bersaglio + il registro dell'inglese accademico |
@@ -69,7 +71,7 @@ Le due si sovrappongono ampiamente (la maggior parte dell'apprendimento dell'ing
 
 [[writing-education|L'educazione alla scrittura]] riguarda la scrittura come abilità cognitiva e retorica generale — attraverso tutte le lingue e discipline, dalla composizione all'integrità accademica. L'educazione all'inglese si focalizza specificamente sull'**inglese** e, all'interno dell'EAP, sul **registro accademico**:
 
-| Dimensione | [[writing-education]] | **Educazione all'inglese (questa pagina)** |
+| Dimensione | [[writing-education|scrittura]] | **Educazione all'inglese (questa pagina)** |
 |-----------|----------------------|-----------------------------------|
 | Ambito | La scrittura in generale (qualsiasi lingua, qualsiasi genere) | L'inglese come lingua bersaglio + il registro dell'inglese accademico |
 | Preoccupazione distintiva | Composizione, revisione, [[agency|agentività]], paternità | Genere EAP, registro accademico, scrittura L2/EFL, [[feedback-literacy|alfabetizzazione al feedback]] in inglese |

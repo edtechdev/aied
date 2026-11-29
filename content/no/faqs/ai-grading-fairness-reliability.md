@@ -24,7 +24,7 @@ ai_assist:
 
 *Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare.*
 
-Du har en rubrikk du tror på, flere innleveringer enn timer, og et verktøy som returnerer en poengsum pluss flere selvsikre avsnitt på den tiden det tar å lese ett essay. Du prøver det på arbeid du allerede har vurdert. Halvparten av poengsummene ser riktige ut. Én er merkelig sjenerøs, én merkelig streng, og du kan ennå ikke avgjøre om det er verktøyet eller essayet.
+Du har en [[rubrics|rubrikk]] du tror på, flere innleveringer enn timer, og et verktøy som returnerer en poengsum pluss flere selvsikre avsnitt på den tiden det tar å lese ett essay. Du prøver det på arbeid du allerede har vurdert. Halvparten av poengsummene ser riktige ut. Én er merkelig sjenerøs, én merkelig streng, og du kan ennå ikke avgjøre om det er verktøyet eller essayet.
 
 Kort svar å gi en kollega: AI-vurdering gjør seg fortjent til en plass som overvåket assistent eller andrevurderer, på oppgaver der du har kontrollert den mot arbeid du allerede har sensurert. Samstemthet overføres ikke mellom vurderingstyper. I en farmasieksamen med seksten studenter fant [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat mfl. (2026)]] nærmest perfekt samstemthet på objektive oppgavetyper og upålitelig samstemthet på åpne svar. På tvers av tre engelske universiteter fant [[opraise-automated-marking-ai-assessment-2026|OpRaise-prosjektet]] at AI og menneskelige sensorer var enige om gradsbåndet mellom 35 % og 65 % av gangene, avhengig av institusjon, med karakterene komprimert mot midten. En flytende begrunnelse er ikke bevis for at kriteriene dine ble anvendt. Om resultatet er [[assessment-validity|gyldig for beslutningen din]] er et lokalt spørsmål du må svare på selv, og [[human-in-the-loop-ai|et menneske står ansvarlig]] for alt som blir en registrert karakter.
 
@@ -110,6 +110,6 @@ To feilretninger trenger hver sin oppmerksomhet. Overdrevne trekk er det student
 
 ## Hvor du kan gå videre
 
-[[assessment-validity|Vurderingsvaliditet]] er begrepet som avgjør disse spørsmålene: om evidensen støtter slutningen du vil trekke. [[automated-assessment|Automatisert vurdering]] dekker teknologien og dens målte ytelse på tvers av formater, og [[ai-feedback-at-scale]] håndterer det tilgrensende problemet med genererte kommentarer og hvorvidt studenter handler på dem.
+[[assessment-validity|Vurderingsvaliditet]] er begrepet som avgjør disse spørsmålene: om evidensen støtter slutningen du vil trekke. [[automated-assessment|Automatisert vurdering]] dekker teknologien og dens målte ytelse på tvers av formater, og [[ai-feedback-at-scale|hvordan kan AI hjelpe meg med å gi bedre tilbakemeldinger i stor skala?]] håndterer det tilgrensende problemet med genererte kommentarer og hvorvidt studenter handler på dem.
 
 For hva en karakter skal representere når studentene bruker AI, inkludert konstruktsubstitusjon og autentisert prosessevidens, se [[redesign-assessment-ai-era|ny utforming av vurdering i AI-tiden]]. For om deteksjon kan erstatte en forsvarlig oppgavedesign, se [[should-we-use-ai-detectors|om vi bør bruke AI-detektorer]]. For evalueringsspørsmålet som ligger under alt dette, se [[checking-whether-educational-ai-works|om en pedagogisk AI faktisk virker]].

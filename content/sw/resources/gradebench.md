@@ -31,7 +31,7 @@ GradeBench inauliza swali finyu na lenye manufaa kuhusu [[automated-assessment|u
 
 ## Unachoweza kufanya nacho
 
-Soma ubao wa alama kabla ya kuamini dai lolote la usahihi la muuzaji wa zana ya kupanga alama, na soma ujenzi wa kazi kabla ya kuamini ubao wa alama. [[benchmark]] hii ina kazi 464 zilizochukuliwa kutoka maswali 125 katika kozi 45 za [[higher-ed|chuo]] katika zaidi ya taasisi kumi, zikiwekewa kikomo kwenye vipengele vya mitihani na majaribio vyenye majibu huru ambavyo profesa au TA alivipitia mstari kwa mstari, na kuegemea kwenye alama za sehemu — kazi za alama kamili na alama sifuri zina kikomo cha 5% kila moja kwa sababu modeli huziona kuwa rahisi.
+Soma ubao wa alama kabla ya kuamini dai lolote la usahihi la muuzaji wa zana ya kupanga alama, na soma ujenzi wa kazi kabla ya kuamini ubao wa alama. [[benchmark|Kigezo cha kupima]] hii ina kazi 464 zilizochukuliwa kutoka maswali 125 katika kozi 45 za [[higher-ed|chuo]] katika zaidi ya taasisi kumi, zikiwekewa kikomo kwenye vipengele vya mitihani na majaribio vyenye majibu huru ambavyo profesa au TA alivipitia mstari kwa mstari, na kuegemea kwenye alama za sehemu — kazi za alama kamili na alama sifuri zina kikomo cha 5% kila moja kwa sababu modeli huziona kuwa rahisi.
 
 Ubao wa alama wa sasa unafikia kilele chini sana ya makubaliano ya binadamu: modeli bora zaidi inafikia 57.3% ya ulinganifu kamili wa rubriki, na tovuti huchora usahihi dhidi ya gharama kwa majibu 1,000, ambapo modeli iliyo nyuma kwa pointi 0.8 inagharimu takriban sehemu ya saba ya gharama hiyo. Mhimili huo wa gharama ndio sehemu yenye manufaa kiutendaji, kwa sababu upangaji wa alama ni kazi inayofanywa kwa wingi.
 

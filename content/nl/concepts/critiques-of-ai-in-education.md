@@ -76,7 +76,7 @@ Anderen dringen op het burgereval: dat het dominante gebruikspatroon afstand doe
 
 De gedeelde zet is om adoptie als een politieke en filosofische beslissing te behandelen in plaats van een technische. De gedeelde eis is dat het onderwijs zijn eigen agenda stelt. Waar de kritieken uiteenlopen, is wat de huidige ordening moet vervangen: enactivistische benaderingen willen belichaamde participatie hersteld, kritisch-pedagogische benaderingen willen macht zichtbaar gemaakt, infrastructurele benaderingen willen selectie betwistbaar gemaakt, en duurzaamheidsbenaderingen willen blijvende leerwaarde boven efficiëntie gesteld ([[komodromos-generative-ai-pedagogical-sustainability-2026|Komodromos, 2026]]).
 
-Deze argumenten staan ook in spanning met de zelfkritiek van het veld. De methodologische problemen die op [[limitations-in-aied-research]] zijn gedocumenteerd — opgeblazen meta-analytische effectgroottes, incoherentie van constructen, de snelheid waarmee bevindingen verouderen — gaan over de kwaliteit van het bewijs. Deze argumenten gaan over de doeleinden waar het bewijs dient. Een nauwkeurige studie van de verkeerde vraag beantwoordt ze niet.
+Deze argumenten staan ook in spanning met de zelfkritiek van het veld. De methodologische problemen die op [[limitations-in-aied-research|beperkingen in AIED-onderzoek]] zijn gedocumenteerd — opgeblazen meta-analytische effectgroottes, incoherentie van constructen, de snelheid waarmee bevindingen verouderen — gaan over de kwaliteit van het bewijs. Deze argumenten gaan over de doeleinden waar het bewijs dient. Een nauwkeurige studie van de verkeerde vraag beantwoordt ze niet.
 
 ## Implicaties voor de praktijk
 

@@ -2,6 +2,8 @@
 title: "Làm thế nào để thiết kế phát triển giảng viên về AI thực sự thay đổi thực hành?"
 created: "2026-09-16T15:58:20-04:00"
 connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
+connected_videos: [educators-ai-evolution]
+connected_podcasts: [orchestrators-not-sages]
 weight: 65
 type: faq
 foundations: [educational-development, teacher-role, teacher-ai-competency]
@@ -11,9 +13,9 @@ audience: [faculty developers, administrators]
 discipline: [teacher education]
 level: [higher ed, k 12]
 institutions: [change-management]
-updated: "2026-11-08T04:26:08-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 translation_of: faqs/faculty-development-ai
-source_updated: "2026-11-06T13:59:54-05:00"
+source_updated: "2026-11-20T08:06:12-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -38,7 +40,7 @@ Cả ba tình huống đến từ cùng một lỗi thiết kế. Một buổi t
 
 **2.** Đặt việc xác minh, khai báo và kiểm soát rủi ro vào mẫu làm việc, nơi chúng được dùng thật, để một người tham gia đang lo lắng có chỗ để đặt nỗi lo của mình.
 
-**3.** Dành thời gian cho đánh giá và rubric, lĩnh vực yếu nhất ở mức nền và là lĩnh vực có mức tăng đo được lớn nhất.
+**3.** Dành thời gian cho đánh giá và [[rubrics|rubric]], lĩnh vực yếu nhất ở mức nền và là lĩnh vực có mức tăng đo được lớn nhất.
 
 **4.** Chạy các nhóm [[discipline-specific-aied|theo từng lĩnh vực]], rồi phân hóa bên trong các nhóm đó theo kinh nghiệm.
 
@@ -57,7 +59,6 @@ Hai kết quả nữa giải thích vì sao các buổi trình diễn không lan
 Điểm chung của các nghiên cứu đó: việc học đến từ việc phê phán và sửa tài liệu. Người ta cải thiện thứ đang ở trước mặt, và họ cải thiện nó nhanh hơn khi có một đồng nghiệp cũng đang đọc nó.
 
 Năng lực nghiên cứu có thể là mục tiêu chứ không chỉ là hệ quả phụ. Trong một chương trình có AI hỗ trợ kéo dài sáu tuần với 105 giáo viên hóa học, mọi chiều được đo đều cải thiện từ trước đến sau can thiệp (Cohen's dz = 0.47 đến 0.63), và thay đổi lớn nhất là năng lực nghiên cứu, tăng từ 3.50 (SD = 0.88) lên 4.16 (SD = 0.52; dz = 0.63) ([[ussenbay-chemistry-teachers-ai-professional-development-2026|Ussenbay và cộng sự (2026)]]). Giáo viên chuyển từ việc mô tả AI như một công cụ truy xuất và viết sang mô tả nó như hỗ trợ cho việc lập kế hoạch nghiên cứu và các quyết định dựa trên dữ liệu. Thiết kế là nghiên cứu một nhóm, đo trước và sau, nên hãy coi mức tăng là bằng chứng về chương trình chứ không phải hiệu ứng nhân quả; điều nó bổ sung là một cách cụ thể để đưa vai trò Nhà nghiên cứu vào cùng chu trình phát triển chuyên môn.
-
 
 ## Đừng coi kỹ năng là mảnh ghép còn thiếu
 

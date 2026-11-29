@@ -46,4 +46,4 @@ ai_assist:
 
 ## 关联概念
 
-[[adaptive-learning]]、[[knowledge-graph]]、[[assessment]]、[[personalized-learning]]、[[learning-analytics]]、[[curriculum-design]]、[[intelligent-tutoring]]
+[[adaptive-learning|自适应学习]]、[[knowledge-graph|知识图谱]]、[[assessment|评估]]、[[personalized-learning|个性化学习]]、[[learning-analytics|学习分析]]、[[curriculum-design|课程设计]]、[[intelligent-tutoring|智能辅导]]

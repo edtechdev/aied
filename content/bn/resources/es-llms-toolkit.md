@@ -47,4 +47,4 @@ ai_assist:
 
 ## সংযুক্ত ধারণা
 
-[[intelligent-tutoring]], [[llm]], [[agentic-ai]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]
+[[intelligent-tutoring|এআই টিউটরিং / ইন্টেলিজেন্ট টিউটরিং]], [[llm|বৃহৎ ভাষা মডেল]], [[agentic-ai|শিক্ষায় এজেন্টিক এআই]], [[knowledge-tracing|জ্ঞান ট্রেসিং]], [[assessment|মূল্যায়ন]], [[explainable-ai|ব্যাখ্যাযোগ্য এআই]]

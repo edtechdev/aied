@@ -51,7 +51,7 @@ Sıralama sabit değildir. [[generative-ai|Üretken YZ]]yi hâlihazırda kullana
 
 ## Niyet ile davranış ayrıştığında
 
-Teorinin uygulayıcılar için en yararlı katkısı görünür kıldığı niyet–davranış boşluğudur. [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang'ın]] kaygılı öğrencileri YZ kullanmayı hâlâ planlıyordu; buna karşın daha az [[help-seeking]], daha az yanıt denetimi ve daha az fiilî kullanım bildirdi. [[anxiety-and-stress|Kaygı]] niyeti bozulmadan bıraktı ve davranışı küçülttü; bu, “öğrenciler isteksizdir” anlatısının öngördüğünün tersidir.
+Teorinin uygulayıcılar için en yararlı katkısı görünür kıldığı niyet–davranış boşluğudur. [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang'ın]] kaygılı öğrencileri YZ kullanmayı hâlâ planlıyordu; buna karşın daha az [[help-seeking|yardım arama]], daha az yanıt denetimi ve daha az fiilî kullanım bildirdi. [[anxiety-and-stress|Kaygı]] niyeti bozulmadan bıraktı ve davranışı küçülttü; bu, “öğrenciler isteksizdir” anlatısının öngördüğünün tersidir.
 
 Aynı ayrışma bildirim araştırmalarında da görünür; orada siyaseten önemli olan davranıştır. [[gonsalves-student-non-compliance-ai-declarations-2025|Gonsalves ve arkadaşları]], öğrencilerin çoğunun zorunlu bir kapak sayfasında YZ kullanımını bildirmediğini buldu ve bu atlamayı stratejik olarak çerçeveledi. [[liu-genai-truthful-declaration-tpb-deterrence-2026|Liu'nun]] caydırıcılık testi noktayı keskinleştirdi: gizleme için beklenen daha ağır cezalar daha olumsuz tutumlar ve bildirimde daha az güvenle birlikte gitti; bu bir caydırıcılık modelinin beklediğinin tersidir.
 

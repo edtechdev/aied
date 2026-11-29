@@ -19,6 +19,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [developmental-psychology, k-12, ai-literacy, computational-thinking, educational-robotics, pedagogical-agent, game-based-learning, experiential-learning, ai-education, math-education, writing-education, well-being, agency, pedagogical-safety, trust-calibration, equity-in-ai-education, digital-divide, parents-and-families]
 connected_articles: [early-childhood-ai-holistic-competencies-review-2026, preservice-early-childhood-genai-magnetism-2026, clara-developmental-appropriateness-children-stories-2026, preschool-teachers-ai-behavioral-intention-2026, ai-play-framework-early-childhood-2026, ai-toys-child-development-2026, tsingidou-ct-robotics-kindergarten-2026, ai-powered-personalized-learning-elementary-fractions-2026, elementary-writing-genai-systematic-review-2026, awareness-technological-isomorphism, icub-humanoid-storytelling-llm-hri-2025, human-ai-complementarity-social-emotional-learning-2026, play-ai-pre-k-kindergarten-ai-literacy-2026, demir-akar-ai-media-literacy-children-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, vahedian-children-attitudes-ai-chatbot-2026, creative-project-approach-ai-early-childhood-2025, horowitz-kraus-children-chatgpt-cognitive-control-2026, ai-rated-classroom-observation-scores-2026, ai-literacy-ecec-curricula-four-country-2026, li-zhou-ai-tools-primary-english-scoping-review-2026, early-childhood-teacher-digital-media-literacy-bibliometric-2026, yim-ai-literacy-primary-schools-review-2025, barokah-ai-elementary-science-review-2026]
+connected_resources: [ai-guidance-by-age]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -30,7 +31,7 @@ connected_articles: [early-childhood-ai-holistic-competencies-review-2026, prese
 - 幼い子どもは今、おもちゃ、[[conversational-ai|チャットボット]]、教室のロボットを通じて AI に出会います。5歳児の AI との関係が大人のそれと根本的に異なるのは何でしょうか——そしてリスクについての私たちの考え方の何を変えるべきでしょうか。
 - 幼児向けの AI リテラシーの一部は、コンピュータを一切使わない「アンプラグド」な遊びを通じて教えられています。抽象的な AI の概念は、スクリーンではなく[[embodied-learning|身体化された]]具体的な活動を通じてどう学べるでしょうか。
 - 「技術的同型性」と呼ばれる懸念は、若い学生が理解しないまま AI の出力を模倣することを記述しています。真に学んだ子どもと、洗練された答えを単に鸚鵡返しにしている子どもを、どう区別するでしょうか。
-- 幼い学習者はより脆弱で自己調整ができないため、大人による[[scaffolding]]が中心となります。これは、子どもがいつどのように AI を使うべきかを決める親や教師にとって何を意味するでしょうか。
+- 幼い学習者はより脆弱で自己調整ができないため、大人による[[scaffolding|足場かけ]]が中心となります。これは、子どもがいつどのように AI を使うべきかを決める親や教師にとって何を意味するでしょうか。
 - AI が豊富な早期学習——あるいは保護的な大人の指導——へのアクセスが不均等なら、公平性は幼児期に、年長の学生の場合とどう違う形で現れるでしょうか。
 - ここでの証拠基盤は主に探索的・設計指向であり、因果的なものではありません。AI おもちゃやアプリが子どもの学習を改善するという主張を信じる前に、何を知りたいでしょうか。
 

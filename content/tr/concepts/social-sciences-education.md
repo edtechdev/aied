@@ -44,7 +44,7 @@ Kümenin iç varyasyonu büyüktür ve literatür bunu izler. Yönetim ve işlet
 
 ## YZ'nin kümedeki görünüşü
 
-- **Medeniyette, müfredatın üreticisi olarak.** 53 medeniyet standardına karşı yazılmış 310 YZ üretimli ders planının analizinde, %90'ı alt düzey hedeflere yönelmiş ve %94'ü hiç çok kültürlü içerik taşımamıştır ([[civic-education-ai-lesson-plans]]). Başarısızlık gerçek hatada değil, varsayılan bir pedagojide: model, verilen standartların en yüzeysel okumasını üretmiştir.
+- **Medeniyette, müfredatın üreticisi olarak.** 53 medeniyet standardına karşı yazılmış 310 YZ üretimli ders planının analizinde, %90'ı alt düzey hedeflere yönelmiş ve %94'ü hiç çok kültürlü içerik taşımamıştır ([[civic-education-ai-lesson-plans|Trust, 2025]]). Başarısızlık gerçek hatada değil, varsayılan bir pedagojide: model, verilen standartların en yüzeysel okumasını üretmiştir.
 
 - **Medeniyette, inceleme nesnesi olarak.** [[nkalanga-digital-borders-civic-literacy-2026|Nkalanga (2026)]], Güney Afrika'daki algoritmik sınır yönetimini bir medeniyet okuryazarlığı sorunu olarak okur ve otomatik devlet kararları hakkında vatandaşların anlaması gereken şeylerden doğan beş talepte sonuçlandırır.
 
@@ -68,7 +68,7 @@ Dürüst okuma şudur: bu küme, sınıflarında YZ'nin nasıl kullanıldığın
 
 İki tane daha, psikoloji öğrencilerinin ne bildiğini ve nasıl yargıladığını sınar. [[mental-health-literacy-students-llms-2026|Richter ve arkadaşları]], 30 ruh sağlığı beyanını 150 psikoloji öğrencisine ve her biri 80 koşu üzerinden dört LLM'ye sunmuştur. [[reed-ai-literacy-ethical-judgment-scenarios-2026|Reed ve arkadaşları]], 531 lisans öğrencisi arasında YZ okuryazarlığının uygulanan etik yargıyı yordayıp yordamadığını altı vaka oluğuyla sınamıştır.
 
-Geri kalanı genel olarak öğrencilerle ilgilidir. [[cognitive-psychology|Bilişsel psikoloji]], [[developmental-psychology|gelişim psikolojisi]], [[motivation|motivasyon]] ve [[self-efficacy|öz yeterlilik]], bir psikoloji dersinin nasıl öğretildiğiyle değil, öğrenmenin nasıl işlediğiyle ilgilidir. Simüle edilmiş bir YZ destekli deneme görevinde, geri bildirim okuryazarlığı deneme notunun tek anlamlı yordayıcısı olmuştur (β = 0,46, p = 0,017; [[hawkins-feedback-literacy-ai-essay-writing]]).
+Geri kalanı genel olarak öğrencilerle ilgilidir. [[cognitive-psychology|Bilişsel psikoloji]], [[developmental-psychology|gelişim psikolojisi]], [[motivation|motivasyon]] ve [[self-efficacy|öz yeterlilik]], bir psikoloji dersinin nasıl öğretildiğiyle değil, öğrenmenin nasıl işlediğiyle ilgilidir. Simüle edilmiş bir YZ destekli deneme görevinde, geri bildirim okuryazarlığı deneme notunun tek anlamlı yordayıcısı olmuştur (β = 0,46, p = 0,017; [[hawkins-feedback-literacy-ai-essay-writing|Hawkins (2026)]]).
 
 [[critical-genai-use-predictors|Eleştirel GenAI kullanımı]], hem öz bildirimle hem nesnel sınavla ölçülen bilgiyle, epistemik yönelim ve entelektüel değerlerin yanında yordanmaktadır. Psikoloji aynı zamanda katılımcıların geldiği yerdir. Yakın zamandaki iki yıllık bir yenide en büyük tek branş psikolojidir; 991 öğrenciden 300'ü oluşturur, bu yüzden disiplin, anketlerin örneklerini sağlar ancak bu anketlerin konusu olmaz.
 

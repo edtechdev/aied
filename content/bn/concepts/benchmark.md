@@ -11,7 +11,7 @@ confidence: high
 methods: [ai-ed-evaluation, benchmark]
 connected_resources: [gradebench, raid-benchmark-leaderboard, fab-ai-benchmark-leaderboard]
 connected_concepts: [ai-ed-evaluation, bias-mitigation, human-in-the-loop-ai, formative-assessment, knowledge-tracing, generative-ai, automated-essay-scoring]
-connected_articles: [tutor-case-bench-challenging-behaviors-2026, standardized-assessment-llm-english-proficiency-2026, omniphys-multimodal-physics-benchmark-2026, assessment-latent-structure-human-llm-2026, cdpk-pedagogy-benchmark-llms, jeon-isd-agent-bench-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, authentic-products-authenticated-processes-2026, llm-cognitive-diagnosis-handwritten-math, educlaw-bench-pedagogical-llm-agents-2026, responsible-assessment-ai-era-stanford-2026, anvil-ai-educational-animations, icle-plus-plus-essay-scoring, teaching-monster-pck-benchmark-2026, cfes-p24-multimodal-slide-auditing-2026, diagramir-educational-math-diagram-evaluation, eeg-familiarity-automated-assessment-2026, algorag-rag-theoretical-cs-education-2026, muse-vlm-artistic-image-benchmark-2026, studentbench-ai-human-tutoring-gre-2026, bloom-classifier-ai-assisted-questions-2026, llm-benchmark-secondary-science-topics-2026, llm-tutor-pedagogical-metric-degradation-2026, nkrumah-ai-skill-extraction-engineering-2026, yu-cc-eval-tcsol-benchmark-2026]
+connected_articles: [tutor-case-bench-challenging-behaviors-2026, standardized-assessment-llm-english-proficiency-2026, omniphys-multimodal-physics-benchmark-2026, assessment-latent-structure-human-llm-2026, cdpk-pedagogy-benchmark-llms, jeon-isd-agent-bench-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, authentic-products-authenticated-processes-2026, llm-cognitive-diagnosis-handwritten-math, educlaw-bench-pedagogical-llm-agents-2026, responsible-assessment-ai-era-stanford-2026, anvil-ai-educational-animations, icle-plus-plus-essay-scoring, teaching-monster-pck-benchmark-2026, cfes-p24-multimodal-slide-auditing-2026, diagramir-educational-math-diagram-evaluation, eeg-familiarity-automated-assessment-2026, algorag-rag-theoretical-cs-education-2026, muse-vlm-artistic-image-benchmark-2026, studentbench-ai-human-tutoring-gre-2026, bloom-classifier-ai-assisted-questions-2026, llm-benchmark-secondary-science-topics-2026, llm-tutor-pedagogical-metric-degradation-2026, nkrumah-ai-skill-extraction-engineering-2026, yu-cc-eval-tcsol-benchmark-2026, chowdhury-geodial-multimodal-tutoring-dataset-2026]
 translation_of: concepts/benchmark
 source_updated: "2026-11-25T09:35:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
@@ -98,7 +98,6 @@ ai_assist:
 পার্থক্যটি ধরে রাখা মূল্যবান। একটি লিডারবোর্ড স্কোর একটি নির্দিষ্ট আইটেম-সেট সম্পর্কে দাবি, কখনও শ্রেণিকক্ষ সম্পর্কে নয়, এবং এই তিনটি যন্ত্র শিক্ষা পরিমাপ কীসের জন্য তা নিয়ে অমত পোষণ করে।
 
 কাজের গঠন সেই অংশ যা একটি লিডারবোর্ড লুকাতে পারে। [[yu-cc-eval-tcsol-benchmark-2026|ইউ-এর সিসি-মূল্যায়ন]] ছয়টি সমান-ওজনের শিক্ষণ কাজে এগারোটি মুক্ত বা হালকা-স্তরের মডেল স্কোর করে এবং দেখে কাজ জুড়ে মডেল-অভ্যন্তরীণ বিস্তার মডেল-মধ্যবর্তী বিস্তারের চেয়ে বড়: সংস্কৃতি ও প্রয়োগবিধি 70.5 থেকে 94.9 পর্যন্ত চলেছে, অথচ সেরা মডেল একটি অনুচ্ছেদ যে পাঠ্যবইয়ের মানদণ্ড লঙ্ঘন করে তা চিহ্নিত করতে 8.9%-এ পৌঁছেছে।
-
 
 ## সাধারণ ভুল ধারণা
 

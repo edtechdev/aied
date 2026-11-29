@@ -17,6 +17,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [adaptive-learning, knowledge-tracing, intelligent-tutoring, cognitive-diagnosis, student-modeling, learning-analytics, curriculum-design, learning-design, generative-ai, llm, rag, agentic-ai, ai-technologies, recommender-systems-and-learning-paths]
 connected_articles: [incipit-axiom-grounded-scaffolding-literary-creation-2026, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, learnity-graphs-lifelong-learning-framework-2026, veriforge-narrative-drafting-scaffolding-2026, quantum-education-its, multimodal-knowledge-graph-educational-reasoning, coursegraph-cs-course-comparison-2026, proprl-prerequisite-relation-learning, knowledge-gap-detection-ai-tas, visual-query-tracer-declarative-logic-learning, fair-explainable-edu-recommendations, hybrid-cf-kg-recommendation-multimodal-teaching-2026, xie-hillm-cd-2026, graph-its-adaptive-algorithms-2026, cogevol-learning-environment-generation-2026, ai-multifactorial-virology-lab-teaching-2026]
+connected_resources: [context-aideatext]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -40,11 +41,11 @@ connected_articles: [incipit-axiom-grounded-scaffolding-literary-creation-2026, 
 
 知識グラフは、このナレッジベースの AIED の[[research-methods-aied|研究]]にわたって繰り返し現れる構造的な機構であり、いくつかの異なる役割を担っています。
 
-- **[[knowledge-tracing]]のモデル**は、概念グラフを用いて、学生の習熟度の推定を関連する技能にわたって伝播させ、データが疎であるときに予測の正確さを改善します。
-- **[[student-modeling]]のシステム**は、知識グラフを活用して、学習者が何を知っているかを意味的に有意な仕方で表現し、精細な診断を可能にします。
-- **[[adaptive-learning]]のプラットフォーム**は、前提条件のグラフを用いて内容を順序づけ、[[personalized-learning|パーソナライズされた学習]]の経路を推薦します。
+- **[[knowledge-tracing|知識追跡]]のモデル**は、概念グラフを用いて、学生の習熟度の推定を関連する技能にわたって伝播させ、データが疎であるときに予測の正確さを改善します。
+- **[[student-modeling|学習者モデル化と適応的教授]]のシステム**は、知識グラフを活用して、学習者が何を知っているかを意味的に有意な仕方で表現し、精細な診断を可能にします。
+- **[[adaptive-learning|適応学習]]のプラットフォーム**は、前提条件のグラフを用いて内容を順序づけ、[[personalized-learning|パーソナライズされた学習]]の経路を推薦します。
 - **グラフ上のアルゴリズムの選択が結果を変える。** G4L では、進化する知識空間グラフを通じてベイジアン知識伝播によって習熟度を伝播させると、測定された知識が +24%（0.717 → 0.887）となり、知識空間理論では +5%、重み付き距離依存帰納法では +1% となりました（[[graph-its-adaptive-algorithms-2026|Csépányi-Fürjes & Kovács, 2026]]）。
-- **[[cognitive-diagnosis]]の枠組み**は、[[xie-hillm-cd-2026|HiLLM-CD]]のように、LLM を用いて教育テキストから概念の木を構成し、手作業の注釈付けを不要にします。
+- **[[cognitive-diagnosis|認知的診断]]の枠組み**は、[[xie-hillm-cd-2026|HiLLM-CD]]のように、LLM を用いて教育テキストから概念の木を構成し、手作業の注釈付けを不要にします。
 - **知識グラフで強化された個別指導：** [[quantum-education-its|ITAS]]は、量子の概念の知識グラフ（明示的な前提条件の関係を含む）を用いてマルチエージェントの個別指導システムを動かし、直観に反する内容のために次に扱う話題を選ぶためにグラフを辿ります。
 - **カリキュラムとコースのモデル化：** [[coursegraph-cs-course-comparison-2026|CourseGraph]]は、グラフ表現を用いて複数の機関にわたる計算機科学（CS）のコース構造を比較します。[[learnity-graphs-lifelong-learning-framework-2026|Learnity グラフ]]は、[[lifelong-learning|生涯学習]]の経路をモデル化します。
 - **前提条件の関係の学習：** [[proprl-prerequisite-relation-learning|ProPrL]]は、概念間の[[recommender-systems-and-learning-paths|前提条件の関係]]を学び、知識グラフが符号化する辺を定式化します。

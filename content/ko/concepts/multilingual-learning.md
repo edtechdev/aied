@@ -39,7 +39,7 @@ connected_articles: [ai-scoring-language-bias-physics, bilingual-llm-lecture-com
 
 ## 들어가며
 
-다중언어 학습은 지배적인 언어가 아닌 언어로 공부하거나 생각하는 학습자들을 위한 교육을 다루며, AI 교육의 핵심 형평성 차원입니다: [[generative-ai|생성형 AI]]는 압도적으로 고자원 언어로 훈련되고 조정되어, 다른 모든 사람들을 체계적으로 불리하게 할 수 있습니다. 이 주제는 기술 작업(모델을 저자원 언어와 방언 코퍼스에 적응하기, 비지배 언어에서의 [[rag|검색]]), 교수법적 관심사([[culturally-relevant-pedagogy|지역에 기반한 교수]]), 구조적 형평성(누가 유용한 교육 AI에 전혀 접근할 수 있는지) — 을 아우르며, 이것은 [[digital-divide]]와 [[equity-in-ai-education]]과 분리될 수 없게 만듭니다.
+다중언어 학습은 지배적인 언어가 아닌 언어로 공부하거나 생각하는 학습자들을 위한 교육을 다루며, AI 교육의 핵심 형평성 차원입니다: [[generative-ai|생성형 AI]]는 압도적으로 고자원 언어로 훈련되고 조정되어, 다른 모든 사람들을 체계적으로 불리하게 할 수 있습니다. 이 주제는 기술 작업(모델을 저자원 언어와 방언 코퍼스에 적응하기, 비지배 언어에서의 [[rag|검색]]), 교수법적 관심사([[culturally-relevant-pedagogy|지역에 기반한 교수]]), 구조적 형평성(누가 유용한 교육 AI에 전혀 접근할 수 있는지) — 을 아우르며, 이것은 [[digital-divide|디지털 격차]]와 [[equity-in-ai-education|형평성]]과 분리될 수 없게 만듭니다.
 
 ## 개요
 
@@ -47,13 +47,13 @@ connected_articles: [ai-scoring-language-bias-physics, bilingual-llm-lecture-com
 
 ## 기술적 접근
 
-- **저자원 언어를 위한 파인튜닝:** Nwogo et al. (2026)은 [[adaptive-learning]] 플랫폼 안에서 큐레이트된 나이지리아 피진(Nigerian Pidgin) 코퍼스로 지도 조정된 LLM을 [[multilingual-adaptive-learning-nigeria-2026|파인튜닝했고]], 양자화(4/5/8비트)가 의미 충실성과 계산 효율성 사이에서 갖는 절충을 체계적으로 분석하며, 저자원 언어가 실제 하드웨어 제약으로 서비스될 수 있음을 보여주었습니다. [[self-regulated-learning|자기조절 학습]]을 위한 [[bilingual-llm-lecture-companion-srl-2026|이중언어 LLM 강의 동반자]]도 참고하십시오.
+- **저자원 언어를 위한 파인튜닝:** Nwogo et al. (2026)은 [[adaptive-learning|적응 학습]] 플랫폼 안에서 큐레이트된 나이지리아 피진(Nigerian Pidgin) 코퍼스로 지도 조정된 LLM을 [[multilingual-adaptive-learning-nigeria-2026|파인튜닝했고]], 양자화(4/5/8비트)가 의미 충실성과 계산 효율성 사이에서 갖는 절충을 체계적으로 분석하며, 저자원 언어가 실제 하드웨어 제약으로 서비스될 수 있음을 보여주었습니다. [[self-regulated-learning|자기조절 학습]]을 위한 [[bilingual-llm-lecture-companion-srl-2026|이중언어 LLM 강의 동반자]]도 참고하십시오.
 - **코퍼스와 데이터 형평성:** 큐레이트된 코퍼스(예: 나이지리아 피진, [[iks-instruct-dataset-indian-knowledge|IKS-Instruct]]를 통한 인도 지식 체계)를 만드는 것은 학습자 자신의 언어로 모델 출력을 가능하게 하는 데 되풀이되는 전략입니다.
 - **[[speech-and-voice-technologies|음성 우선]] 및 구술 맥락:** [[kutti-ai-voice-first-learning-companion|음성 우선 동반자]]와 [[structural-silence-underrepresented-language-ai-2026|구조적 침묵 분석]]은 텍스트 기반 AI가 저소외 언어 화자들에게 실패하는 맥락을 다룹니다.
 
 ## 형평성과 교수법
 
-다중언어 AI는 번역을 넘어 [[culturally-relevant-pedagogy|문화적으로 관련된 교수법]] — 언어적으로 그리고 맥락적으로 적절한 콘텐츠를 생성하는 것 — 을 반영해야 합니다. [[llm-cultural-relevance-k12|K-12에서의 LLM 문화적 관련성]]과 [[scaffolding-critical-engagement-genai-minority-students|소수 학생들의 생성형 AI에 대한 비판적 참여]]에 대한 연구는 언어적, 문화적 정렬이 학생들이 실제로 혜택을 받는지를 규제한다는 것을 보여줍니다. 미해결된 채로 두면, AI의 단일언어 편향은 [[digital-divide]]를 심화하고 [[global-south|남반구]] 전반에 걸쳐 [[equity-in-ai-education|형평성]]을 훼손합니다.
+다중언어 AI는 번역을 넘어 [[culturally-relevant-pedagogy|문화적으로 관련된 교수법]] — 언어적으로 그리고 맥락적으로 적절한 콘텐츠를 생성하는 것 — 을 반영해야 합니다. [[llm-cultural-relevance-k12|K-12에서의 LLM 문화적 관련성]]과 [[scaffolding-critical-engagement-genai-minority-students|소수 학생들의 생성형 AI에 대한 비판적 참여]]에 대한 연구는 언어적, 문화적 정렬이 학생들이 실제로 혜택을 받는지를 규제한다는 것을 보여줍니다. 미해결된 채로 두면, AI의 단일언어 편향은 [[digital-divide|디지털 격차]]를 심화하고 [[global-south|남반구]] 전반에 걸쳐 [[equity-in-ai-education|형평성]]을 훼손합니다.
 
 언어 간 넘나듦(translanguaging)은 생성형 [[conversational-ai|챗봇]]이 더한 편의성으로, 이전의 언어 도구에는 없던 것입니다. 24편 연구의 [[meta-analysis-systematic-review|체계적 검토]]에서 학습자들은 목표 언어로 건너가기 위한 다리로서 자기 언어로 맥락화된 표현과 설명을 요청했고, 검토자들은 이 사용을 재포장된 것이 아니라 새로운 하위 편의성으로 분류합니다([[genai-chatbots-language-learning-affordances-review-2026|Lopez와 Arabadzhy(2026)]]).
 
@@ -63,17 +63,17 @@ connected_articles: [ai-scoring-language-bias-physics, bilingual-llm-lecture-com
 
 ## 평가 편향
 
-다중언어 문제는 [[automated-assessment|자동화된 평가]]에도 영향을 미칩니다: [[ai-scoring-language-bias-physics|AI 채점은 언어 편향]]을 보일 수 있어(예: [[physics-education|물리]]에서), 비원어민 화자에게 불리하게 작용합니다. 평가 도구가 여러 언어에 걸쳐 공정한지를 보장하는 것은 [[assessment-validity]]의 일부입니다.
+다중언어 문제는 [[automated-assessment|자동화된 평가]]에도 영향을 미칩니다: [[ai-scoring-language-bias-physics|AI 채점은 언어 편향]]을 보일 수 있어(예: [[physics-education|물리]]에서), 비원어민 화자에게 불리하게 작용합니다. 평가 도구가 여러 언어에 걸쳐 공정한지를 보장하는 것은 [[assessment-validity|평가 타당도]]의 일부입니다.
 
 LLM 기반 비교 판단은 편향이 모델이 아니라 인간 기준선을 따랐던 사례입니다: 3~6학년 정보성 글쓰기 점수는 연구자 [[rubrics|루브릭]]과 수렴했고(r = .59~.73), 인간 채점과 유사한 다중언어 학습자에 대한 예측 편향 패턴을 보였으며, 더 큰 모델 역량이나 비용이 타당성을 개선했다는 증거는 없었습니다 ([[llm-comparative-judgment-writing-screening-2026|Mercer & Reed (2026)]]).
 
 ## 다중언어 맥락의 교수자를 위한 함의
 
 - **영어뿐 아니라 학습자 자신의 언어로 AI를 확장하십시오.** 영어 전용 도구를 강요하기보다 저자원 및 비지배 언어에 모델을 파인튜닝하거나 구성하십시오([[multilingual-adaptive-learning-nigeria-2026|나이지리아 피진 플랫폼]]); 가능하면 AI를 [[rag|RAG]]와 지역 코퍼스와 결합하십시오.
-- **평가를 언어 편향으로부터 보호하십시오.** [[ai-scoring-language-bias-physics|AI 채점]]은 비원어민 화자에게 불리하게 작용할 수 있습니다 — [[assessment-validity]]와 [[equity-in-ai-education|공정성]]을 보호하기 위해 언어를 인식하거나 인간이 중재하는 평가를 사용하십시오.
+- **평가를 언어 편향으로부터 보호하십시오.** [[ai-scoring-language-bias-physics|AI 채점]]은 비원어민 화자에게 불리하게 작용할 수 있습니다 — [[assessment-validity|평가 타당도]]와 [[equity-in-ai-education|공정성]]을 보호하기 위해 언어를 인식하거나 인간이 중재하는 평가를 사용하십시오.
 - **번역뿐 아니라 문화와 맥락을 반영하십시오.** 다중언어 AI는 번역을 넘어 [[culturally-relevant-pedagogy|문화적으로 관련된 교수법]]에 이르러야 합니다 — 언어적으로 그리고 맥락적으로 적절한 콘텐츠를 생성하십시오([[llm-cultural-relevance-k12|K-12 문화적 관련성]]).
 - **AI를 다중언어 지원 구조와 결합하십시오.** 텍스트 기반 AI가 실패하는 곳에서 음성 우선 및 구술 방식을([[kutti-ai-voice-first-learning-companion|음성 우선 동반자]]) 사용하고, 이중언어 맥락에서 [[self-regulated-learning|자기조절]]을 지원하십시오([[bilingual-llm-lecture-companion-srl-2026|이중언어 강의 동반자]]).
-- **디지털 격차를 주시하십시오.** AI의 단일언어 편향은 [[digital-divide]]를 심화하고 [[global-south]] 전반에 걸친 접근을 훼손합니다 — 도구 선택과 나란히 형평성 있는 인프라와 접근을 계획하십시오.
+- **디지털 격차를 주시하십시오.** AI의 단일언어 편향은 [[digital-divide|디지털 격차]]를 심화하고 [[global-south|글로벌 사우스]] 전반에 걸친 접근을 훼손합니다 — 도구 선택과 나란히 형평성 있는 인프라와 접근을 계획하십시오.
 - **적응 노동은 교사에게 떠넘겨진다.** [[wang-lote-teachers-generative-ai-engagement-2026|Wang, Ding & Liu (2026)]]는 영어 외의 언어를 가르치는 대학 교수들이 프롬프트를 조정하고, 모델의 언어를 교정하고, 내용을 문화적으로 재맥락화하고, 도구를 수시로 바꾸어 쓰는 것이 일상적임을 밝혔습니다. 그런 작업은 디지털 역량이 부족해서가 아니라 언어 위계에 의해 부과되는 것이며, 도구를 사용했는지만 헤아리는 도입 통계에서는 보이지 않습니다.
 
 ## 흔한 오해

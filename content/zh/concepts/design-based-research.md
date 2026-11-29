@@ -37,7 +37,7 @@ connected_articles: [ai-assisted-collaborative-learning-model-dbr, genai-literac
 
 ## 引言
 
-DBR 是一种*设计*传统，而非数据传统：它并不整洁地落入[[quantitative-research|量化]]/[[qualitative-research|质性]]/实验的对照中。它刻意组合三者的元素——跨迭代周期同时收集结果与过程数据——以回答*"我们如何设计这个 AI 学习环境使其在实践中奏效？"*而非*"X 是否导致 Y？"*。它与[[learning-design]]（规定[[design-thinking|设计过程]]）和[[usability-research|可用性评估]]（为改进提供输入）密切相关，但区别在于其持续的、理论驱动的、多周期的特征，以及改善实践*并*生成理论的双重目标。
+DBR 是一种*设计*传统，而非数据传统：它并不整洁地落入[[quantitative-research|量化]]/[[qualitative-research|质性]]/实验的对照中。它刻意组合三者的元素——跨迭代周期同时收集结果与过程数据——以回答*"我们如何设计这个 AI 学习环境使其在实践中奏效？"*而非*"X 是否导致 Y？"*。它与[[learning-design|学习设计]]（规定[[design-thinking|设计过程]]）和[[usability-research|可用性评估]]（为改进提供输入）密切相关，但区别在于其持续的、理论驱动的、多周期的特征，以及改善实践*并*生成理论的双重目标。
 
 ## DBR 周期
 
@@ -49,15 +49,15 @@ DBR 不是单一设计，而是一个迭代循环，通常包括：
 4. **改进** — 分析数据、修订设计并迭代（常跨多个周期）。
 5. **理论与制品产出** — 既产出一个可用的干预，也产出可泛化的设计原则或经过验证的模型。
 
-AIEd 的典范例子是[[ai-assisted-collaborative-learning-model-dbr|AI 辅助协作学习（AACL）模型研究]]，它运行了四阶段的 DBR 周期——需求分析、模型设计、与印尼本科生为期八周的课堂实施、模型改进——迭代一个四阶段学习循环（问题识别 → AI 辅助的[[collaborative-learning|协作]]探究 → 协作[[problem-solving]] → 反思与展示）。
+AIEd 的典范例子是[[ai-assisted-collaborative-learning-model-dbr|AI 辅助协作学习（AACL）模型研究]]，它运行了四阶段的 DBR 周期——需求分析、模型设计、与印尼本科生为期八周的课堂实施、模型改进——迭代一个四阶段学习循环（问题识别 → AI 辅助的[[collaborative-learning|协作]]探究 → 协作[[problem-solving|问题解决]] → 反思与展示）。
 
 ## DBR 在知识库中如何出现
 
 - **开发学习模型。** [[ai-assisted-collaborative-learning-model-dbr|AACL 模型研究]]用 DBR 开发并评估了一个面向[[critical-thinking|批判性思维]]和[[higher-ed|高等教育]]中问题解决的 AI 辅助协作学习模型。
-- **建构 AI 素养教师培训。** [[genai-literacy-training-teacher-education-dbr-2026|Le 等]]为[[teacher-education]]学生开发并评估了一个 DBR 的[[generative-ai|GenAI]]素养培训干预；[[human-centered-ai-teacher-educators-2026|Baran 等]]在 2023–2025 年间用 DBR 为扎根于以人为本 AI 原则的批判[[ai-literacy|AI 素养]]设计专业学习。
+- **建构 AI 素养教师培训。** [[genai-literacy-training-teacher-education-dbr-2026|Le 等]]为[[teacher-education|教师教育]]学生开发并评估了一个 DBR 的[[generative-ai|GenAI]]素养培训干预；[[human-centered-ai-teacher-educators-2026|Baran 等]]在 2023–2025 年间用 DBR 为扎根于以人为本 AI 原则的批判[[ai-literacy|AI 素养]]设计专业学习。
 - **设计[[governance|机构]]标准。** [[crompton-faculty-technology-integration-standards-2026|Crompton 等]]用 DBR 跨两个迭代宏观周期和 114 名参与者开发了六项教师技术整合标准。
 - **迭代式系统实施。** [[new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of|Rienties 等]]描述了六项迭代 DBR 研究（18 个月、498 名参与者），用嵌入式系统方法实施开放大学的 AIDA AI 助手。
-- **[[scaffolding]]与干预设计。** [[critical-thinking-genai-scaffolding|GenAI 批判性思维脚手架]]及其他干预开发研究用 DBR 设计并改进基于 AI 的脚手架。
+- **[[scaffolding|脚手架]]与干预设计。** [[critical-thinking-genai-scaffolding|GenAI 批判性思维脚手架]]及其他干预开发研究用 DBR 设计并改进基于 AI 的脚手架。
 - **青年与专家引导的[[curriculum-design|课程设计]]。** [[science-integrated-ai-literacy-curriculum-dbr-2026|Moore 等（2026）]]与一个青年和 AI 专家咨询委员会一起用为期两年的 DBR 过程，为高中设计了一个融入科学的[[ai-literacy|AI 素养]]/ML 课程，跨队列改进设计并测量 ML 知识增益——这是把青年声音整合进设计周期的、作为参与式协同设计的 DBR 一例。
 - **作为 DBR 的迭代量规共同改进。** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar 等（2026）]]把 DBR 的迭代改进特征范例性地应用于评估工具本身：他们把量规当作可修订的设计制品，与一个[[llm|LLM]]循环进行共同改进——澄清表现描述符并明确接纳学习的隐含指标——把 LLM—人在 80 份学生设计海报上的一致性从 54.75% 提高到 81.25%（Cronbach's Alpha 0.393 → 0.798）。该研究把量规定位为人类教学法意图与机器推断之间的中介界面，其角色感知的[[prompt-engineering|提示]]（讲师、同行评审、基金评审）展示了设计选择如何塑造评估输出——这是一个 DBR 式的示范：评估工具、而不只是干预，才是设计对象。
 - **早期童年 AI 素养的协同设计。** [[play-ai-pre-k-kindergarten-ai-literacy-2026|Lee（2026）]]用 DBR 与两名学前和两名[[early-childhood-elementary-ai-education|幼儿园]]教师跨迭代周期协同设计、试点并改进 Play With AI（PL-AI）课程，借助教师问卷、32 小时课堂视频、田野笔记和设计会议记录。该研究记录了 DBR 如何支持发展适切的 AI 素养活动的迭代改进，并产出可迁移的设计原则（[[embodied-learning|具身]]游戏、有形编码、引导式对话、教师协同设计）。
@@ -73,7 +73,7 @@ DBR 以生态真实性和迭代改进换取[[rct|实验]]的因果控制：其�
 
 ## 与其他方法的关系
 
-DBR 是[[learning-sciences|学习科学]]的标志性方法——学习科学是跨学科领域，研究学习以及学习环境的设计，把建构干预和研究干预当作单一活动而非两件事。它与其他研究方法互补而非竞争（完整图景见[[research-methods-aied]]）。在[[rct|实验]]确立因果、[[quantitative-research|问卷]]确立广度之处，DBR 确立*可行性与设计知识*——一个干预能否被建构以在真实实践中奏效，以及哪些设计原则支持它。它常与[[usability-research|可用性评估]]（以改进界面）和[[qualitative-research|质性方法]]（以理解学习者如何体验干预）配对。成熟的 DBR 项目通常以一项[[rct|效力试验]]或[[educational-measurement|测量]]研究收尾，在规模上检验所开发干预的因果效应。
+DBR 是[[learning-sciences|学习科学]]的标志性方法——学习科学是跨学科领域，研究学习以及学习环境的设计，把建构干预和研究干预当作单一活动而非两件事。它与其他研究方法互补而非竞争（完整图景见[[research-methods-aied|教育人工智能的研究方法]]）。在[[rct|实验]]确立因果、[[quantitative-research|问卷]]确立广度之处，DBR 确立*可行性与设计知识*——一个干预能否被建构以在真实实践中奏效，以及哪些设计原则支持它。它常与[[usability-research|可用性评估]]（以改进界面）和[[qualitative-research|质性方法]]（以理解学习者如何体验干预）配对。成熟的 DBR 项目通常以一项[[rct|效力试验]]或[[educational-measurement|测量]]研究收尾，在规模上检验所开发干预的因果效应。
 
 ## 常见误解
 

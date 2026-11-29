@@ -36,11 +36,11 @@ connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teac
 
 ## 들어가며
 
-가르치며 배우기는, 보통 protégé effect에 기원을 두는 발견으로서, 가르칠 준비를 하고 실제로 다른 사람이나 teachable agent에게 설명하는 것이 혼자 공부하는 것보다 더 깊은 처리를 낳는다는 것입니다. 가르치기의 요구 — 아이디어를 명료하게 말하고, [[misconceptions|오해]]를 예상하고, 질문에 답하는 것 — 는 학습자로 하여금 지식을 조직하고, 자신의 이해의 빈틈을 식별하며 [[metacognition]]을 강화하는 설명을 생성하게 합니다. AI는 이 생각의 양쪽 방향에서 들어옵니다. [[intelligent-tutoring|tutoring systems]]과 teachable agents는 학생 역할을 할 수 있고, 한편 기계가 학습자가 아니라 설명을 공급할 때 학습에 무슨 일이 일어나는지를 묻는 문헌이 자라나고 있습니다([[generative-ai]], [[cs-education]]).
+가르치며 배우기는, 보통 protégé effect에 기원을 두는 발견으로서, 가르칠 준비를 하고 실제로 다른 사람이나 teachable agent에게 설명하는 것이 혼자 공부하는 것보다 더 깊은 처리를 낳는다는 것입니다. 가르치기의 요구 — 아이디어를 명료하게 말하고, [[misconceptions|오해]]를 예상하고, 질문에 답하는 것 — 는 학습자로 하여금 지식을 조직하고, 자신의 이해의 빈틈을 식별하며 [[metacognition|메타인지]]을 강화하는 설명을 생성하게 합니다. AI는 이 생각의 양쪽 방향에서 들어옵니다. [[intelligent-tutoring|tutoring systems]]과 teachable agents는 학생 역할을 할 수 있고, 한편 기계가 학습자가 아니라 설명을 공급할 때 학습에 무슨 일이 일어나는지를 묻는 문헌이 자라나고 있습니다([[generative-ai|생성형 AI]], [[cs-education|컴퓨터 과학 교육]]).
 
 ## 프로테제 효과
 
-가르치며 배우기는 가르칠 준비를 하고 실제로 다른 사람에게 설명하는 것이 혼자 공부하는 것보다 더 깊은 처리를 낳는다는 발견에 놓여 있습니다. 가르치기의 요구 — 아이디어를 명료하게 말하고, 오해를 예상하고, 질문에 답하는 것 — 는 학습자로 하여금 지식을 조직하고, 자신의 이해의 빈틈을 식별하고, 보유와 전이를 뒷받침하는 설명을 생성하게 합니다. 이점은 [[collaborative-learning]] 맥락과 teachable agents를 뒷받침하는 잘 구조화된 분야(예: Betty's Brain)에서 가장 뚜렷합니다. protégé effect는 그 메커니즘에 이름을 붙입니다. 학생들은 무언가를 가르치는 데 책임을 느낄 때 더 많은 노력을 기울이고 더 깊이 성찰하므로, 설명과 [[metacognition]]을 통해 [[misconceptions]]을 명료화하고 빈틈을 메웁니다.
+가르치며 배우기는 가르칠 준비를 하고 실제로 다른 사람에게 설명하는 것이 혼자 공부하는 것보다 더 깊은 처리를 낳는다는 발견에 놓여 있습니다. 가르치기의 요구 — 아이디어를 명료하게 말하고, 오해를 예상하고, 질문에 답하는 것 — 는 학습자로 하여금 지식을 조직하고, 자신의 이해의 빈틈을 식별하고, 보유와 전이를 뒷받침하는 설명을 생성하게 합니다. 이점은 [[collaborative-learning|협력 학습]] 맥락과 teachable agents를 뒷받침하는 잘 구조화된 분야(예: Betty's Brain)에서 가장 뚜렷합니다. protégé effect는 그 메커니즘에 이름을 붙입니다. 학생들은 무언가를 가르치는 데 책임을 느낄 때 더 많은 노력을 기울이고 더 깊이 성찰하므로, 설명과 [[metacognition|메타인지]]을 통해 [[misconceptions|aI에 대한 오개념]]을 명료화하고 빈틈을 메웁니다.
 
 ## Teachable Agents: 규칙 기반에서 대화형으로
 
@@ -70,12 +70,12 @@ LLM 기반 teachable agents의 중심 설계 과제는, LLM이 기본적으로 �
 
 - **질문은 지식 격차를 식별합니다.** LbT 시스템은 학습자가 생성한 질문을 사용하여 격차를 드러내고 이해를 강화하며, [[teaching-ai-vocabulary-lbt-llms-2026|LLM 생성 질문]]은 경직된 템플릿 기반 생성기를 대체합니다.
 - **teach-back은 명확화가 놓치는 것을 표면화합니다.** 22명 참가자의 강의 후 복습 시스템에서, Peer 에이전트의 성찰적 teach-back은 학습자가 이해했다고 믿는 것과 그들이 명료하게 말할 수 있는 것 사이의 격차를 일관되게 드러냈는데, 강의에 기반한 명확화만으로는 드러나지 않았던 것입니다([[knowloop-confusion-to-consolidation-2026|Fang & Reidsma (2026)]]).
-- **LbT [[scaffolding|스캐폴딩]]은 자기-[[regulation]]을 조성합니다.** [[conversational-ai|대화형 에이전트]]를 가르치는 것은 [[self-efficacy]]과 자기조절 학습 전략의 실행을 북돋우고, LbT를 [[desirable-difficulties]]에 연결합니다. 설명하고 바로잡는 노력의 행위 자체가 AI의 마찰 제거가 지워버릴 생산적인 투쟁입니다.
+- **LbT [[scaffolding|스캐폴딩]]은 자기-[[regulation|교육에서의 AI 규제]]을 조성합니다.** [[conversational-ai|대화형 에이전트]]를 가르치는 것은 [[self-efficacy|자기효능감]]과 자기조절 학습 전략의 실행을 북돋우고, LbT를 [[desirable-difficulties|바람직한 어려움]]에 연결합니다. 설명하고 바로잡는 노력의 행위 자체가 AI의 마찰 제거가 지워버릴 생산적인 투쟁입니다.
 - **학습자 학습을 예측하는 것은 [[prior-knowledge|사전 지식]]이 아니라 지식 구성입니다.** 중학교 학습자 23명에 걸쳐, 지식을 재진술하는 대신 지식을 구성하는 응답의 비율이 개념 후 검사 점수를 예측했으나(β = .138, p < 0.05), 사전 검사 점수는 누가 그것을 산출하는지를 예측하지 못했고, 지식을 구성한 저사전 학습자들은 고사전 또래와 같은 수준으로 마쳤습니다([[knowledge-building-tutor-learning-2026|Ameen et al., 2026]]).
 
 ## AI 교육에서 이것이 중요한 이유
 
-가르치며 배우기는 지배적인 LLM-튜터 패턴에 대한 구성주의적 [[active-learning]] 대응물입니다. 학습자에게 답을 주는 곳에서는([[cognitive-offloading|과의존]]의 위험이 있음), LbT 구성은 학생을 교사로 만들어 설명, 격차 탐지, 지식 구성을 강제합니다. 이것은 LbT를 [[generative-ai|생성형 AI]]를 지팡이에서 더 깊은 학습을 위한 도구로 바꾸는 핵심 전략으로 위치시키며, [[desirable-difficulties]], [[active-learning]], 그리고 [[constructivist]] [[pedagogy]]과 연결됩니다.
+가르치며 배우기는 지배적인 LLM-튜터 패턴에 대한 구성주의적 [[active-learning|능동적 학습]] 대응물입니다. 학습자에게 답을 주는 곳에서는([[cognitive-offloading|과의존]]의 위험이 있음), LbT 구성은 학생을 교사로 만들어 설명, 격차 탐지, 지식 구성을 강제합니다. 이것은 LbT를 [[generative-ai|생성형 AI]]를 지팡이에서 더 깊은 학습을 위한 도구로 바꾸는 핵심 전략으로 위치시키며, [[desirable-difficulties|바람직한 어려움]], [[active-learning|능동적 학습]], 그리고 [[constructivist|구성주의]] [[pedagogy|교수법과 교수 전략]]과 연결됩니다.
 
 ## 가르치며 배우기를 실천에 옮기기
 
@@ -98,7 +98,7 @@ LLM 기반 teachable agents의 중심 설계 과제는, LLM이 기본적으로 �
 
 ### 개발자를 위한 팁
 
-- **인물(persona)만이 아니라 단단한 제약을 우선하십시오.** "불확실성"이나 "학생 인물"을 위한 프롬프트는 신뢰할 수 없습니다. 오류와 명확화의 순환을 명시적으로 강제하십시오.([[prompting-teachability-novice-personas-lbt-2026]] 참조)
+- **인물(persona)만이 아니라 단단한 제약을 우선하십시오.** "불확실성"이나 "학생 인물"을 위한 프롬프트는 신뢰할 수 없습니다. 오류와 명확화의 순환을 명시적으로 강제하십시오.([[prompting-teachability-novice-personas-lbt-2026|Miller and Bosch, 2026]] 참조)
 - **완료 기준을 만드십시오.** *학생이 충분히 설명했을 때*를 정의하십시오(Explique는 개념의 학습 목표에 연결된 LLM 도구 함수를 사용했습니다). 그래서 상호작용이 시간 제한이나 고정된 턴 수가 아니라 이해 위에서 끝나게 하십시오.
 - **대화를 기록하고 코딩하십시오.** Explique는 분당 단어 수 탐지와 LLM 의미 코딩을 사용하여 상호작용을 상세함/최소/외부 콘텐츠 사용으로 분류했습니다. 그 신호가 우회와 저하되는 참여를 문제가 되기 전에 탐지하는 방법입니다.
 - **교사에게 대시보드를 주십시오.** 가르치기 상호작용의 완료율과 [[qualitative-research|질적]] 패턴은 노력이 떨어질 때 사람이 개입할 수 있게 합니다(Explique의 교사들은 정확히 이것을 감시했습니다).

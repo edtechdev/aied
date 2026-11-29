@@ -1,7 +1,7 @@
 ---
 title: "Bagaimana AI Bisa Membantu atau Merusak Pembelajaran Kolaboratif di Mata Kuliah Saya?"
 created: "2026-11-24T08:05:00-05:00"
-updated: "2026-11-24T12:32:19-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 connected_faqs: [group-work-ai, asynchronous-online-courses-ai]
 weight: 80
@@ -15,7 +15,7 @@ level: [higher ed, k 12]
 confidence: medium
 contributors: [editor]
 translation_of: faqs/ai-help-hurt-collaborative-learning
-source_updated: "2026-11-24T08:05:00-05:00"
+source_updated: "2026-11-26T04:20:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 ai_assist:
   - model: meituan/longcat-2.5:free
@@ -28,99 +28,93 @@ ai_assist:
 
 Dua mahasiswa menyerahkan laporan kelompok yang tak satu pun dari mereka bisa jelaskan. Kelompok ketiga menghasilkan konsensus datar yang tidak diperdebatkan siapa pun, karena jawaban masuk akal tercepat sampai lebih dulu dan alat itu memudahkan mereka berhenti mencari. Kelompok keempat menjalankan seluruh negosiasinya di dalam satu jendela obrolan bersama, dan Anda tidak dapat membedakan apakah mereka berpikir bersama atau hanya mengantrekan prompt.
 
-Jawaban jujurnya adalah bukti mendukung manfaat AI dalam pembelajaran kolaboratif dan membiarkan sebagian besar risikonya tetap konseptual. Yang cukup mapan adalah AI dapat mempercepat koordinasi, menyediakan gagasan, memberi umpan balik, dan menurunkan hambatan untuk ikut serta dalam diskusi. Yang jauh kurang mapan adalah bahwa AI melindungi interaksi yang menjadi tumpuan manfaat-manfaat itu, dan sinyal desain terkuat dalam literatur adalah efisiensi dan hilangnya interaksi bisa jadi mekanisme yang sama ([[wei-perkins-genai-student-collaboration-scoping-2026|Wei dan Perkins, 2026]]). Jadi pertanyaan yang berguna bukan apakah mengizinkan AI, melainkan di mana dalam kerja kelompok ia berpikir dan di mana ia hanya memindahkan teks.
+Jawaban jujurnya adalah bahwa bukti mendukung manfaat AI dalam pembelajaran kolaboratif dan membiarkan sebagian besar risikonya tetap konseptual. Yang cukup mapan adalah bahwa AI dapat mempercepat koordinasi, menyediakan gagasan, memberi umpan balik, dan menurunkan hambatan untuk ikut serta dalam diskusi. Yang jauh kurang mapan adalah bahwa AI melindungi interaksi yang menjadi tumpuan manfaat-manfaat itu, dan sinyal desain terkuat dalam literatur adalah bahwa efisiensi dan hilangnya interaksi bisa jadi mekanisme yang sama ([[wei-perkins-genai-student-collaboration-scoping-2026|Wei dan Perkins, 2026]]). Jadi pertanyaan yang berguna bukan apakah mengizinkan AI, melainkan di mana dalam kerja kelompok ia melakukan pemikiran dan di mana ia hanya memindahkan teks.
+
+Yang berikut ini adalah apakah dan mengapa: apa yang ditunjukkan penelitian, seberapa kuat setiap klaim, dan bagaimana mengetahui pola mana yang sedang dialami kelompok Anda. [[group-work-ai|Bagaimana menangani AI dalam tugas kelompok]] menjawab apa yang harus dilakukan dalam penugasannya sendiri — susunan brief, pernyataan penggunaan AI, urutan, dan rubrik.
 
 ## Versi singkat
 
-**1.** Letakkan alat di tempat regulasi bersama kelompok terjadi, bukan di tempat bagian-bagian individu ditulis.
+**1.** Manfaatnya terukur; sebagian besar bahayanya masih berupa argumen. Pengetahuan kelompok, penghasilan gagasan, pemikiran reflektif, koordinasi, dan umpan balik didukung secara empiris. Kekhawatiran soal privasi, transparansi, bias, dan akurasi sebagian besar masih dibahas secara konseptual.
 
-**2.** Jadikan prompt sebuah artefak kelompok. Dokumen bersama atau antarmuka bersama memberi Anda sesuatu untuk dibaca dan kelompok sesuatu untuk diperdebatkan; prompting pribadi memberi setiap anggota asisten yang berbeda dan tidak ada catatan bersama.
+**2.** Dukungan berhasil bila bersifat kognitif, berada di tingkat kelompok, singkat, dan dikendalikan oleh sistem atau guru. Itulah profil yang menghasilkan efek pada 83 studi gabungan, dan kebalikannya adalah profil yang tidak menghasilkan efek.
 
-**3.** Beri AI peran eksplisit yang mendukung ketidaksepakatan, bukan kesepakatan, seperti argumen balik yang menahan konsensus cepat agar tidak tertutup.
+**3.** Keuntungan dan kerugiannya berbagi satu mekanisme. AI memampatkan negosiasi yang menghasilkan pemahaman bersama, sehingga kecepatan dan hilangnya interaksi datang bersamaan kecuali negosiasi itu dibangun kembali sebagai pekerjaan wajib.
 
-**4.** Lindungi satu tahap di mana seluruh tim harus berbicara, dan pastikan tahap itu menghasilkan sesuatu yang Anda kumpulkan.
+**4.** Keburaman lebih merupakan masalah sinkroni daripada masalah alat. Kelompok sinkron yang berbagi satu antarmuka menegosiasikan alat itu secara terbuka; kelompok asinkron memberi prompt secara privat dan memoles keluarannya sebelum dibagikan.
 
-**5.** Dalam pekerjaan daring dan asinkron, mintalah jejak keputusan: prompt, suntingan, dan siapa yang menyumbangkannya, karena itulah satu-satunya versi proses yang akan pernah Anda lihat.
+**5.** Homogeneisasi adalah risiko yang senyap. Saran yang lebih inovatif per permintaan tidak menaikkan inovativitas peserta secara keseluruhan, dan gagasan justru konvergen pada himpunan yang lebih sempit.
 
-**6.** Pertahankan satu komponen yang dijawab setiap anggota sendirian, agar nilai kelompok tetap menjadi proksi pemahaman, bukan siapa yang menulis paling baik.
+**6.** Agen dapat mengubah siapa yang berbicara; ia jarang mengubah apa yang diputuskan kelompok. Prompt memulai pemantauan dan tidak menyelesaikan pekerjaannya.
 
-## Di mana manfaatnya nyata
+## Apa yang dikatakan bukti gabungan
 
-[[gao-adaptive-support-collaborative-learning-meta-2026|Gao dkk. (2026)]] mengumpulkan 83 studi eksperimental dan kuasi-eksperimental tentang dukungan adaptif dalam [[collaborative-learning|pembelajaran kolaboratif]], yang dilaporkan dalam 80 artikel antara 2004 dan 2023, dan menemukan efek positif sedang. Keuntungannya tidak merata dengan pola yang cocok dengan apa yang sebenarnya diinginkan instruktur: besar untuk pengetahuan individu, sedang untuk produk kelompok dan proses kelompok, kecil untuk afeksi, dan tidak ada untuk beban kognitif yang dirasakan. Syarat yang membedakan intervensi kuat dan lemah konsisten: pemicu kognitif seperti pengetahuan awal dan pola kesalahan bekerja lebih baik daripada pemicu sosial atau afektif; menargetkan aktivitas gabungan kelompok lebih baik daripada menargetkan individu; kontrol sistem atau guru mengungguli kontrol pembelajar dan kontrol gabungan; dan episode singkat mengungguli baik sesi tunggal maupun implementasi sebulan atau lebih.
+[[gao-adaptive-support-collaborative-learning-meta-2026|Gao dkk. (2026)]] menggabungkan 83 studi eksperimental dan kuasi-eksperimental tentang dukungan adaptif dalam [[collaborative-learning|pembelajaran kolaboratif]], yang dilaporkan dalam 80 artikel antara 2004 dan 2023, dan menemukan efek positif sedang. Keuntungannya tidak merata dengan cara yang cocok dengan apa yang sebenarnya diinginkan instruktur: besar untuk pengetahuan individu, sedang untuk produk kelompok dan proses kelompok, kecil untuk afeksi, dan tidak ada untuk beban kognitif yang dirasakan.
 
-Baca itu sebagai ringkasan desain, bukan vonis. Dukungan yang diarahkan pada apa yang dilakukan kelompok bersama, dipicu oleh apa yang diketahui anggotanya, datang sebentar lalu mundur, adalah profil yang menghasilkan efek. Dukungan yang memantau perasaan atau berjalan sepanjang semester adalah profil yang tidak.
+Syarat yang membedakan intervensi kuat dari yang lemah konsisten:
 
-Tiga mekanisme muncul berulang kali. Penghasilan gagasan dan solusi alternatif adalah manfaat yang paling sering dilaporkan, dan [[llm-critical-thinking-teamwork-review|Martínez-Peláez dkk. (2025)]] menambahkan sebuah pembalikan yang berguna: model bahasa besar sering mengembalikan materi yang tidak lengkap atau salah, yang memaksa mahasiswa mempertanyakannya, memverifikasinya, dan memperbaikinya, bukan menerimanya. Hambatan partisipasi yang lebih rendah penting bagi anggota yang lebih pendiam. Dan [[genai-counter-learner-groupthink-2025|Wiss dkk. (2025)]] menunjukkan sebuah peran yang tidak ada hubungannya dengan penyusunan: agen CALIE mereka bergabung dengan dua belas tim interprofesi dalam sesi [[problem-based-learning|pembelajaran berbasis masalah]] virtual dan diprompt untuk menyuntikkan sudut pandang kontroversial serta menangkal pemikiran kelompok. Di antara 158 responden survei dari tujuh program pascasarjana profesi kesehatan, mahasiswa melaporkan agen itu meningkatkan dinamika kelompok, menstimulasi pemikiran kritis dan keterlibatan, serta membatasi potensi pemikiran kelompok.
+- **Pemicu kognitif mengalahkan pemicu sosial atau afektif.** Pengetahuan awal dan pola kesalahan menghasilkan efek; memantau bagaimana perasaan mahasiswa tidak.
+- **Aktivitas gabungan kelompok mengalahkan individu.** Dukungan yang diarahkan pada apa yang dikerjakan kelompok bersama mengungguli dukungan yang diarahkan pada anggotanya.
+- **Kendali sistem atau guru mengalahkan kendali pembelajar dan kendali bersama.** Alat atau guru yang memutuskan kapan dukungan datang bekerja lebih baik daripada menyerahkannya kepada mahasiswa.
+- **Episode singkat mengalahkan implementasi panjang.** Dukungan adaptif yang singkat mengungguli baik sesi tunggal maupun implementasi yang berlangsung sebulan atau lebih.
 
-## Di mana bahayanya, dan seberapa kokoh
+Bacalah itu sebagai ringkasan desain, bukan vonis. Dukungan yang dipicu oleh apa yang diketahui anggotanya, diarahkan pada kerja bersama mereka, datang sebentar lalu mundur, adalah profil yang menghasilkan efek.
 
-Sisi bahaya lebih tipis sebagai bukti dan lebih tebal sebagai risiko, dan keduanya layak dipisahkan.
+## Mengapa bantuan dan bahayanya berbagi mekanisme
 
-Hilangnya interaksi adalah kekhawatiran yang paling didukung bukti. Komunikasi yang dimediasi AI memampatkan negosiasi dan pembuatan makna kolektif: kelompok mencapai keluaran yang koheren sambil menghabiskan lebih sedikit dari percakapan yang menghasilkannya. Keuntungan efisiensi dan hilangnya interaksi bisa jadi mekanisme yang sama, jadi Anda jarang mendapatkan kecepatan itu tanpa kerugian kecuali Anda menanamkan kembali negosiasi sebagai pekerjaan wajib ([[wei-perkins-genai-student-collaboration-scoping-2026|Wei dan Perkins, 2026]]).
+[[wei-perkins-genai-student-collaboration-scoping-2026|Wei dan Perkins (2026)]] meninjau 18 studi berbahasa Inggris yang terbit antara Januari 2023 dan Maret 2025. Mereka melaporkan sisi manfaat sebagai didukung secara empiris dan sisi risiko sebagai sebagian besar konseptual, dengan sebagian besar penelitian berjangka pendek dan sedikit kerja longitudinal tentang dinamika kelompok atau perkembangan kognitif.
 
-Keburaman adalah yang kedua, dan lebih buruk lagi secara daring. [[xu-genai-collaborative-space-2026|Xu dkk. (2026)]] mengamati dan mewawancarai 27 mahasiswa pendidikan tinggi melalui lensa kognisi terdistribusi, dan kontrasnya berjalan sepanjang garis sinkroni. Dalam kelompok sinkron yang bekerja pada satu antarmuka AI generatif bersama, tim menjaga kesadaran bersama, menyusun prompt bersama, memperlakukan obrolan sebagai memori eksternal bersama, dan terbuka bernegosiasi peran alat itu. Dalam kerja tim asinkron, mahasiswa menggunakan alat itu secara individu dan menulis ulang atau menghapus label keluaran sebelum membagikannya, sehingga pengaruh AI pada keputusan menjadi buram dan sulit ditelusuri. Mahasiswa yang sama, alat yang sama, visibilitas berbeda.
+Temuan yang menanggung beban adalah sebuah pertukaran, bukan daftar. Kerja kelompok menjadi lebih efisien, dengan berkurangnya tuntutan komunikasi, negosiasi, dan pemaknaan kolektif. Keuntungan efisiensi dan hilangnya interaksi bisa jadi mekanisme yang sama, yang berarti Anda tidak bisa mengambil kecepatannya tanpa kerugiannya kecuali Anda membangun kembali negosiasi itu sebagai pekerjaan wajib.
 
-Yang ketiga adalah homogeneisasi dan offloading. Bukti acak yang dipakai Wei dan Perkins menemukan AI menghasilkan saran yang lebih inovatif tanpa menaikkan secara signifikan inovativitas keseluruhan peserta, sambil menyeragamkan gagasan dan mengundang [[cognitive-offloading|offloading kognitif]]. Sebuah kelompok bisa lebih cepat konvergen pada himpunan jawaban yang lebih sempit, yang tampak seperti koordinasi yang baik.
+Kalimat tunggal itu menentukan sebagian besar pertanyaan desain berikutnya. Ia juga alasan jawabannya bukan "lebih banyak AI" atau "lebih sedikit AI": penggunaan yang sama dapat membantu kelompok menghasilkan materi yang lebih baik sekaligus mengeroposkan proses yang membuat materi itu menjadi milik mereka.
 
-Akhirnya ada jebakan moderasi. Agen yang diminta mengatur kelompok bisa memulai proses dan tetap gagal menyelesaikannya. [[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts dkk. (2026)]] menjalankan studi Wizard-of-Oz di mana agen metakognitif mengirim prompt kepada 14 kelompok guru pra-praktik selama tugas inkuiri 60 menit. Kelompok memulai sejumlah regulasi setelah 55% prompt, namun perubahan strategis bersama hanya menyusul pada 9 dari 58 kasus, dengan 7% parsial. Prompt soal kurangnya perspektif bersama paling tidak diterima dan memunculkan defensivitas terbuka. [[chen-genai-team-moderator-cscl-shared-regulation-2026|Chen dkk. (2026)]] menguji gagasan serupa dengan lebih positif: selama 16 minggu dengan 64 mahasiswa sarjana, agen [[self-regulated-learning|regulasi bersama secara sosial]] adaptif meningkatkan kesetaraan partisipasi relatif terhadap lembar kerja statis, meskipun bukan intensitas bicara. Keduanya menunjuk arah yang sama, dan ini klaim yang sempit: agen dapat mendistribusikan ulang siapa yang berbicara, dan prompt saja jarang mengubah apa yang diputuskan kelompok untuk dilakukan.
+## Di mana bahayanya mapan, dan di mana ia hanya diperdebatkan
 
-## Rancang penggunaan AI kelompok, bukan mengizinkan atau melarang
+Sisi bahaya lebih tipis sebagai bukti dan lebih tebal sebagai risiko, dan perbedaan itu penting ketika Anda mempertahankan pilihan desain di hadapan kolega.
 
-Mulailah dari fase, bukan mata kuliah. Sebutkan tahap yang terbuka untuk AI dan tahap yang dimaksudkan untuk dikerjakan tanpanya, dan katakan alasannya masing-masing dalam satu kalimat. Pola Gao dkk. menunjukkan fase terbuka AI adalah yang menghasilkan alternatif dan memberi umpan balik, dan fase terlindungi adalah yang memutuskan apa yang dipikirkan kelompok.
+**Mapan: hilangnya interaksi.** Komunikasi yang dimediasi AI memampatkan negosiasi dan pemaknaan kolektif. Kelompok mencapai keluaran yang koheren sambil menghabiskan lebih sedikit percakapan yang menghasilkannya.
 
-Lalu buat negosiasi itu terlihat. [[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya dan Yildiz Durak (2026)]] mengklasifikasikan 18 aktivitas pemodelan matematis bermediasi ChatGPT-4o menurut empat ciri [[sociocultural-learning|regulasi bersama secara sosial]] dan kebutuhan kolektif [[self-determination-theory|teori determinasi diri]], dan melaporkan alat itu memenuhi kompetensi dan otonomi dengan baik namun gagal pada keterhubungan. Itu argumen konkret untuk mengharuskan kelompok membicarakan alat itu, bukan sekadar menggunakannya, karena kebutuhan yang paling mungkin tidak terpenuhi adalah yang tidak pernah disebut siapa pun.
+**Mapan: keburaman dalam kerja asinkron.** [[xu-genai-collaborative-space-2026|Xu dkk. (2026)]] mengamati dan mewawancarai 27 mahasiswa pendidikan tinggi melalui lensa kognisi terdistribusi, dan kontrasnya berjalan sepanjang garis sinkroni. Dalam kelompok sinkron yang bekerja pada satu antarmuka AI generatif bersama, tim menjaga kesadaran bersama, menyusun prompt bersama, memperlakukan obrolan sebagai memori eksternal bersama, dan terbuka menegosiasikan peran alat itu. Dalam kerja tim asinkron, mahasiswa menggunakan alat itu secara individu dan menulis ulang atau menghapus label keluaran sebelum membagikannya, sehingga pengaruh AI pada keputusan menjadi buram dan sulit ditelusuri. Mahasiswa yang sama, alat yang sama, visibilitas berbeda.
 
-Berikan alat peran dengan deskripsi pekerjaan. Asisten penyusunan, advokat iblis, perangkum teks kelompok sendiri, atau penjelas draf seorang anggota semuanya menghasilkan perilaku berbeda. Kontra-pembelajar Wiss dkk. adalah contoh paling jelas sebuah peran yang dipilih untuk memperberat, bukan mempermudah, kesepakatan.
+**Sebagian mapan: homogeneisasi dan offloading.** Bukti acak yang dipakai Wei dan Perkins menemukan bahwa AI menghasilkan saran yang lebih inovatif tanpa menaikkan secara signifikan inovativitas keseluruhan peserta, sambil menyeragamkan gagasan dan mengundang [[cognitive-offloading|offloading kognitif]]. Sebuah kelompok bisa lebih cepat konvergen pada himpunan jawaban yang lebih sempit, yang tampak seperti koordinasi yang baik.
 
-Untuk pekerjaan [[project-based-learning|berbasis proyek]] dan [[problem-based-learning|berbasis masalah]], petakan alat pada fase yang membawa regulasi. [[ai-project-hybrid-learning-self-regulated-2026|Priyambudi dkk. (2026)]] membangun model hibrida berbasis proyek yang memetakan perencanaan awal, pelaksanaan, dan refleksi diri ke sintaksis proyek, dengan AI bertindak sebagai perancah metakognitif dan interlocutor kognitif, bukan sumber konten. Garis dasar mereka memberi pelajaran: di antara 65 mahasiswa Sastra Inggris, pembelajaran regulasi diri rata-rata 2,21 pada skala 4 poin, hanya 24,4% menetapkan tujuan belajar dan 17,8% mengevaluasi diri. Alat itu diarahkan pada fase yang memang sudah dilewati begitu saja, dan itu bagian yang dapat digeneralisasi.
+**Diperdebatkan, belum ditunjukkan: jebakan moderasi.** Agen yang diminta mengatur kelompok dapat memulai prosesnya dan gagal menyelesaikannya. [[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts dkk. (2026)]] memberi prompt kepada 14 kelompok guru pra-jabatan selama tugas inkuiri 60 menit: kelompok memulai sejumlah regulasi setelah 55% prompt, namun perubahan strategis bersama hanya menyusul pada 9 dari 58 kasus, dengan 7% parsial. Prompt tentang kurangnya perspektif bersama paling sedikit diterima dan memancing sikap defensif yang terbuka. [[chen-genai-team-moderator-cscl-shared-regulation-2026|Chen dkk. (2026)]] menguji gagasan serupa dengan hasil yang lebih positif: selama 16 minggu dengan 64 mahasiswa sarjana, agen [[self-regulated-learning|regulasi bersama secara sosial]] adaptif meningkatkan kesetaraan partisipasi relatif terhadap lembar kerja statis, meskipun bukan intensitas bicara.
 
-## Kerja kelompok daring dan asinkron
+## Peran mana yang mengubah interaksi
 
-Kasus asinkron membutuhkan rancangannya sendiri, karena antarmuka bersama yang terlihat itulah yang hilang. Xu dkk. menemukan mahasiswa yang bekerja asinkron menggunakan AI secara individu dan mensterilkan keluaran sebelum dibagikan, sehingga penalaran sebenarnya dari kelompok tidak pernah masuk ruang bersama.
+Peran lebih penting daripada izin, karena peran menentukan apa yang dilakukan alat itu terhadap percakapan. Ada empat yang terdokumentasi.
 
-Respons praktis:
+**Penghasilan gagasan dan alternatif** adalah manfaat yang paling sering dilaporkan, dan [[llm-critical-thinking-teamwork-review|Martínez-Peláez dkk. (2025)]] menambahkan pembalikan yang berguna: model bahasa besar sering mengembalikan materi yang tidak lengkap atau salah, yang memaksa mahasiswa mempertanyakan, memverifikasi, dan memperbaikinya alih-alih menerimanya. Manfaatnya bergantung pada respons verifikasi, bukan pada keluarannya.
 
-- Minta log prompt sebagai hasil kerja, dalam berkas bersama dengan stempel waktu, agar penggunaan AI kelompok menjadi terbaca, bukan disimpulkan.
-- Berikan tiap anggota peran bergilir pada utas bersama, seperti penanya, skeptis, atau perangkum, agar satu orang bukan satu-satunya perantara kelompok dengan alat itu.
-- Adakan pos pemeriksaan sinkron, walau singkat, tempat kelompok menyesuaikan kembali apa yang dihasilkan alat secara paralel. Penyesuaian itulah interaksi yang dihilangkan format asinkron.
-- Gunakan tugas kecil dan terbatas lebih awal, sesuai temuan Gao dkk. bahwa episode adaptif singkat mengungguli implementasi sesi tunggal maupun sepanjang semester.
+**Ketidaksepakatan yang disengaja** adalah yang paling tidak intuitif dan paling terdokumentasi dengan baik. [[genai-counter-learner-groupthink-2025|Wiss dkk. (2025)]] menggabungkan dua belas tim interprofesi dalam sesi [[problem-based-learning|pembelajaran berbasis masalah]] virtual dengan agen yang diprompt untuk menyuntikkan sudut pandang kontroversial dan menangkal pemikiran kelompok. Di antara 158 responden survei dari tujuh program pascasarjana profesi kesehatan, mahasiswa melaporkan dinamika kelompok yang membaik, pemikiran kritis dan keterlibatan yang terstimulasi, serta potensi pemikiran kelompok yang terbatas.
 
-Perhatiannya adalah tak satu pun dari ini diuji sebagai sebuah paket. Xu dkk. adalah studi kualitatif atas 27 mahasiswa, dan rekomendasi desain adalah inferensi dari apa yang tidak dapat dilihat kelompok asinkron.
+**Perancah metakognitif atas prosesnya** adalah tempat buktinya paling bersyarat. [[ai-project-hybrid-learning-self-regulated-2026|Priyambudi dkk. (2026)]] memetakan perencanaan awal, pelaksanaan, dan refleksi diri ke fase-fase proyek, dengan AI bertindak sebagai perancah dan lawan bicara kognitif alih-alih sumber konten. Garis dasar mereka adalah bagian yang berguna: di antara 65 mahasiswa Sastra Inggris, pembelajaran regulasi diri rata-rata 2,21 pada skala 4 poin, hanya 24,4% menetapkan tujuan belajar dan 17,8% mengevaluasi diri. Mereka mengarahkan alat itu pada fase yang memang sudah dilewati mahasiswa.
 
-## Yang sering keliru dipahami instruktur
+**Keterhubungan adalah hal yang tidak disediakan alat itu.** [[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya dan Yildiz Durak (2026)]] mengklasifikasikan 18 aktivitas pemodelan matematis bermediasi ChatGPT-4o menurut [[sociocultural-learning|regulasi bersama secara sosial]] dan [[self-determination-theory|teori determinasi diri]], dan menemukan alat itu memenuhi kompetensi dan otonomi namun gagal pada keterhubungan. Kebutuhan yang paling mungkin tidak terpenuhi adalah yang tidak pernah disebut siapa pun, dan itu argumen untuk membuat kelompok membicarakan alat itu, bukan sekadar menggunakannya.
 
-Kebijakan mata kuliah yang permisif menentukan apa yang dilakukan kelompok. Kebijakan institusional yang sama menghasilkan kesimpulan kelompok yang berlawanan tergantung tugas dan cara kelompok membaca risiko, jadi keputusan itu ada pada penugasan, mau instruktur atau tidak.
+## Cara mengetahui mana yang terjadi di mata kuliah Anda
 
-Lebih banyak AI berarti kolaborasi lebih baik. Bukti mendukung manfaat dan membiarkan sisi risiko sebagian besar konseptual, tetapi bahaya spesifik di atas cukup untuk menjustifikasi melindungi interaksi, bukan memaksimalkan penggunaan.
+Anda tidak perlu sebuah studi untuk melihat polanya. Kelima sinyal ini menunjuk pada mekanisme tertentu, dan masing-masing punya respons kecil yang hanya memakan satu sesi kelas.
 
-Meminta kelompok mengatur diri memperbaikinya. Roberts dkk. mengukur jurang besar antara prompt yang diterima dan strategi yang berubah. Prompt memulai pemantauan; itu tidak menyelesaikan pekerjaan.
+**Percakapannya mengulang isi obrolan.** Anggota mengulang keluaran alih-alih berdebat dengannya, dan kelompok yang berbeda tiba pada susunan kata yang sama. Itu homogeneisasi, dan responsnya adalah tahap berdebat dengan artefak yang wajib dikumpulkan.
 
-Folder bersama berarti proses bersama. Rekaman yang bertahan adalah yang kelompok pilih untuk ditempatkan di sana. Mintalah artefak keputusan, bukan arsip.
+**Jawaban masuk akal pertama mengakhiri diskusi.** Tidak ada yang mempertahankan pandangan minoritas cukup lama untuk mengujinya. Itu risiko pemikiran kelompok yang dirancang untuk dilawan Wiss dkk., dan responsnya adalah menugaskan satu anggota untuk berargumen di sisi lain.
 
-Agen akan menjaga kelompok tetap pada jalur. Chen dkk. menemukan redistribusi partisipasi, bukan peningkatan partisipasi, dan Roberts dkk. menemukan prompt perspektif bersama memancing resistensi. Posisi lebih penting daripada kehadiran.
+**Prompt diterima dan tidak ada yang berubah.** Mahasiswa setuju bahwa kelompoknya tidak fokus, lalu tetap bekerja dengan cara yang sama. Roberts dkk. mengukur jurang persis seperti ini, dan responsnya adalah artefak keputusan, bukan prompt lain.
 
-## Objeksi yang akan Anda dengar
+**Tidak ada yang menyebut alat itu saat membicarakan pekerjaannya.** Kelompok membahas konten dan tidak pernah membahas peran asistennya. Kesenjangan keterhubungan Kaya dan Yildiz Durak mengarah ke sini, dan responsnya adalah lima menit tentang untuk apa alat itu.
 
-**"Kerja kelompok sudah tidak adil, dan AI memperburuknya."** Masalah keadilan sudah ada sebelum alat itu, dan AI membuat satu bagiannya lebih murah: sekarang satu anggota bisa menghasilkan bagian yang masuk akal sendirian. Pos pemeriksaan individu dan proses yang terlihat punya rasional desain di baliknya, dan tak satu pun terbukti mengurangi tindakan menumpang.
+**Prompt privat paralel, dibersihkan sebelum dibagikan.** Ini kegagalan asinkron yang didokumentasikan Xu dkk., dan ia tak terlihat pada produk akhir. Responsnya adalah log prompt bersama atau pos pemeriksaan sinkron.
 
-**"Saya tidak bisa menilai proses pada jumlah peserta ini."** Anda tidak harus menilai semuanya. Nilai artefak yang hanya ada jika proses terjadi: log prompt, pernyataan negosiasi, penjelasan individu singkat. Ketiganya terbatas.
+Untuk versi respons-respons ini di tingkat penugasan — apa yang ditulis dalam brief, apa yang ditanyakan pernyataannya, bagaimana mengurutkan fasenya, apa yang dimasukkan ke rubrik — lihat [[group-work-ai|Bagaimana menangani AI dalam tugas kelompok]].
 
-**"Mahasiswa akan berprompt privat apa pun yang saya tentukan."** Sebagian akan. Rancanglah untuk kasus yang terlihat, dan perlakukan kasus privat sebagai tak terketahui, bukan pelanggaran yang menunggu tertangkap.
+## Di mana buktinya tipis
 
-**"Bukankah ini soal kebijakan departemen?"** Departemen menetapkan bawaan. Departemen tidak dapat menyusun urutan penugasan Anda, memilih fase, atau memutuskan di mana prompt itu berada.
-
-## Yang dilakukan minggu ini
-
-**1.** Pilih satu tugas kelompok mendatang dan tandai dua fase bebas AI, dengan satu alasan satu kalimat untuk masing-masing.
-
-**2.** Putuskan di mana prompt akan berada, dan tuliskan ke dalam brief sebagai persyaratan, bukan preferensi.
-
-**3.** Tambahkan langkah sanggahan: lima menit saat satu anggota berargumen melawan jawaban utama terkini kelompok, dengan atau tanpa AI.
-
-**4.** Untuk pekerjaan kelompok daring atau asinkron apa pun, tambahkan log prompt ke daftar periksa penyerahan.
-
-**5.** Tambahkan satu pos pemeriksaan individu ke rubrik, dinilai dari pemahaman atas bagian yang tidak disusun siswa itu.
+- **Tidak ada perbandingan kontrol.** Tidak ada di sini yang menguji kelompok yang diizinkan memakai AI terhadap kelompok tanpa AI pada hasil kolaborasi, jadi rekomendasi desain adalah inferensi dari mekanisme, bukan efek yang terukur.
+- **Sisi risiko sebagian besar konseptual.** Wei dan Perkins menegaskan bahwa kekhawatiran soal privasi, transparansi, bias, dan akurasi lebih banyak dibahas daripada ditunjukkan.
+- **Sampelnya kecil dan dari satu mata kuliah.** Dua puluh tujuh mahasiswa, 14 kelompok, 64 mahasiswa sarjana, 158 responden survei, 65 mahasiswa: ini pola untuk diuji pada mata kuliah Anda sendiri, bukan distribusi yang bisa Anda harapkan.
+- **Horisonnya pendek.** Sebagian besar studi berlangsung dari satu sesi sampai satu semester, dan tidak ada yang mengikuti satu angkatan cukup jauh untuk menunjukkan apakah kebiasaan berkolaborasi terbawa ke pekerjaan tanpa alat itu.
+- **Studi agen mengukur persepsi sebanyak perilaku.** Wiss dkk. melaporkan apa yang dikatakan mahasiswa tentang dinamika kelompok; Roberts dkk. mengodekan apa yang dilakukan kelompok. Bacalah keduanya sebagai jenis klaim yang berbeda.
 
 ## Ke mana selanjutnya
 
-[[group-work-ai]] mencakup cara menangani AI dalam penugasan kelompok dan kolaboratif, termasuk penyusunan urutan dan penilaian. [[collaborative-learning|Pembelajaran kolaboratif]] membawa riset dasar tentang apa yang membuat kerja kelompok produktif, dan [[metacognition|metakognisi]] serta [[self-regulated-learning|pembelajaran regulasi diri]] mencakup kapasitas individu yang dipakai proses kelompok. [[online-teaching-and-learning|Pengajaran dan pembelajaran daring]] mencakup konteks jarak jauh, [[pedagogical-patterns|pola pedagogis]] mencakup rancangan berulang yang dipakai penugasan ini, dan [[asynchronous-online-courses-ai|kursus online asinkron]] mencakup format di mana penggunaan AI paling cepat tak terlihat.
+[[group-work-ai|Bagaimana menangani AI dalam tugas kelompok]] adalah halaman pendampingnya: ia mengubah mekanisme di atas menjadi susunan brief, pernyataan penggunaan AI yang dikumpulkan, urutan yang menolak pembagian, dan baris rubrik. [[collaborative-learning|Pembelajaran kolaboratif]] memuat riset dasar tentang apa yang membuat kerja kelompok produktif, [[metacognition|metakognisi]] dan [[self-regulated-learning|pembelajaran regulasi diri]] mencakup kapasitas individu yang dipakai kelompok, dan [[online-teaching-and-learning|Pengajaran dan pembelajaran daring]] serta [[asynchronous-online-courses-ai|kursus online asinkron]] mencakup format di mana penggunaan AI paling cepat tak terlihat.

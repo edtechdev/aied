@@ -23,7 +23,7 @@ ai_assist:
 
 Du holder sannsynligvis i en oppgave som fungerte i årevis og nå leverer arbeid du ikke kan forsvare. Karakteren sier A; arbeidet kan i stor grad være verktøyets. Eller en student bestrider en lav karakter på grunnlag du ikke kan sjekke, eller programmet ditt skriver om vurderingspolicyen sin og spør deg hva som bør endres i emnet ditt innen neste termin.
 
-Det korte svaret: bestem hva karakteren skal være evidens **for**, legg inn minst ett trinn i oppgaven som studenten fullfører uten verktøyet, og la vurderingsmatrisen betale for resonnementet i stedet for bare produktet. Et redesign som hopper over det andre og tredje trinnet, endrer hvordan arbeid produseres uten å endre hva karakteren kan underbygge.
+Det korte svaret: bestem hva karakteren skal være evidens **for**, legg inn minst ett trinn i oppgaven som studenten fullfører uten verktøyet, og la [[rubrics|vurderingsmatrisen]] betale for resonnementet i stedet for bare produktet. Et redesign som hopper over det andre og tredje trinnet, endrer hvordan arbeid produseres uten å endre hva karakteren kan underbygge.
 
 ## Kortversjonen
 
@@ -39,7 +39,7 @@ Det korte svaret: bestem hva karakteren skal være evidens **for**, legg inn min
 
 ## Bestem hva karakteren er evidens for
 
-Begynn med å si eksplisitt hvilken kompetanse karakteren skal representere. Vurderer du hva en student kan gjøre uavhengig, hva de kan oppnå hensiktsmessig med AI, evnen deres til å evaluere og styre AI, eller en kombinasjon av disse? [[assessment-validity|Vurderingsvaliditet]] behandler dette som et validitetsproblem: et polert arbeid er ikke lenger tilstrekkelig evidens for at studenten har kompetansen arbeidet tilsynelatende viser. Dette er vurderingssiden av samme argument; håndhevingssiden står i [[reduce-ai-cheating]], og den generelle validitetsinnrammingen går gjennom [[evaluating-ai-interventions-methods]].
+Begynn med å si eksplisitt hvilken kompetanse karakteren skal representere. Vurderer du hva en student kan gjøre uavhengig, hva de kan oppnå hensiktsmessig med AI, evnen deres til å evaluere og styre AI, eller en kombinasjon av disse? [[assessment-validity|Vurderingsvaliditet]] behandler dette som et validitetsproblem: et polert arbeid er ikke lenger tilstrekkelig evidens for at studenten har kompetansen arbeidet tilsynelatende viser. Dette er vurderingssiden av samme argument; håndhevingssiden står i [[reduce-ai-cheating|hvordan kan jeg redusere AI-juks i emnet mitt?]], og den generelle validitetsinnrammingen går gjennom [[evaluating-ai-interventions-methods|hvilke mål og forskningsmetoder kan en underviser bruke for å evaluere AI-relaterte tiltak?]].
 
 Si svaret i emnebeskrivelsen, i oppgavearket og i vurderingsmatrisen. Studenter leser tre dokumenter og følger det som er mest spesifikt. «AI-bruk er tillatt med anerkjennelse» er ikke en erklæring om hva du måler, og det gir en student ingen måte å vite om den tillatte bruken undergraver det du vurderer.
 
@@ -61,7 +61,7 @@ Begrepet [[authentic-assessment|autentisk vurdering]] vektlegger også realistis
 
 ## Gå oppgaven trinn for trinn og sett grensen der
 
-Metoden på oppgavenivå som gjør dette håndterbart, er den [[mccorkle-aligned-genai-course-policy-2025|McCorkle]] dokumenterer: kartlegg hvert trinn en student utfører, spør ved hvert trinn «hva, spesifikt, vurderer jeg?», og utled AI-grensen fra svaret, som også er hvordan forventningene bak [[reduce-ai-cheating]] blir eksplisitte og håndhevbare.
+Metoden på oppgavenivå som gjør dette håndterbart, er den [[mccorkle-aligned-genai-course-policy-2025|McCorkle]] dokumenterer: kartlegg hvert trinn en student utfører, spør ved hvert trinn «hva, spesifikt, vurderer jeg?», og utled AI-grensen fra svaret, som også er hvordan forventningene bak [[reduce-ai-cheating|hvordan kan jeg redusere AI-juks i emnet mitt?]] blir eksplisitte og håndhevbare.
 
 Kjør den én gang på din mest omstridte oppgave og skriv resultatet inn i oppgavearket. Et typisk resultat skiller seg rent: de tidlige trinnene med kildeinnhenting og utkastskriving er der konstruktet bor og der verktøyet gjør skaden, mens formatering, referansesjekk og språkvask er trinn der verktøybruk er usynlig for konstruktet ditt og sannsynligvis bør tillates helt. Generelle tillatelser og generelle forbud feiler begge fordi svaret virkelig er ulikt fra trinn til trinn.
 
@@ -83,7 +83,7 @@ For en beslutning på emnenivå betyr det én test før du forplikter deg: gener
 
 I en [[qualitative-research|kvalitativ]] studie av 12 akademikere og 17 studenter ved et stort australsk universitet fant [[nicola-richmond-programwide-assessment-genai-2025|Nicola-Richmond et al.]] at begge grupper var enige om at vurdering må endres, men vektla systemisk friksjon: lange ledetider, akkrediteringsbegrensninger ved store kull, arbeidsbelastning og kostnad. De konkluderte med at redesign *krever en hel landsby*, altså et team på programnivå som kombinerer kompetanse på vurderingsdesign, [[generative-ai|generativ AI]], fag, bransje og evidens, med GenAI-kompetanse og punkter for kvalitetssikring av læringsutbytte plassert strategisk gjennom en studieplan. Hvis du er én underviser med ett emne, er funnet en advarsel om hva som vil bremse deg, og en grunn til å ta programlederen inn i den første samtalen i stedet for den siste.
 
-Formålet betyr like mye som mekanikken. [[ai-agents-joyful-assessment-third-space-2026|El Khoury og Ma]] argumenterer for at reform som bare er organisert rundt å forhindre uredelighet, er for defensiv, og foreslår **gledesfull vurdering**, trygg, emosjonelt responsiv, bemyndigende og støttende for studentens [[agency]], der integritet er en *konsekvens* av godt design snarere enn utgangspunktet. Deres gjennomarbeidede eksempel bruker en underviserbygget [[agentic-ai|AI-agent]] for å øve studentene før vurdering og produsere en rapport om evidens i tråd med vurderingsmatrisen, men arbeidsdelingen sies rett ut: AI-en organiserer evidensen, underviseren tolker den.
+Formålet betyr like mye som mekanikken. [[ai-agents-joyful-assessment-third-space-2026|El Khoury og Ma]] argumenterer for at reform som bare er organisert rundt å forhindre uredelighet, er for defensiv, og foreslår **gledesfull vurdering**, trygg, emosjonelt responsiv, bemyndigende og støttende for studentens [[agency|elevhandlekraft]], der integritet er en *konsekvens* av godt design snarere enn utgangspunktet. Deres gjennomarbeidede eksempel bruker en underviserbygget [[agentic-ai|AI-agent]] for å øve studentene før vurdering og produsere en rapport om evidens i tråd med vurderingsmatrisen, men arbeidsdelingen sies rett ut: AI-en organiserer evidensen, underviseren tolker den.
 
 ## Hva som kommer tilbake på deg
 
@@ -93,7 +93,7 @@ Formålet betyr like mye som mekanikken. [[ai-agents-joyful-assessment-third-spa
 
 **«Dette straffer engstelige studenter og [[inclusive-learning|studenter med funksjonsnedsettelser]].»** Det kan det. Muntlige komponenter krever tilrettelegging planlagt på forhånd, et valg av format der konstruktet tillater det, og oppmerksomhet mot språkforskjeller og sensorforutinntatthet. Verifiser kompetansen, ikke prestasjonsbetingelsene.
 
-**«Vi bør bare kjøpe en detektor.»** Diskrimineringsresultatet taler imot det som designets ryggrad: hvis falske positive stiger raskere enn sanne positive, gjør sterkere overvåking skjuling relativt mer attraktivt. Deteksjon kan ha en plass i en respons som også redesigner oppgaven, og [[should-we-use-ai-detectors]] dekker det argumentet.
+**«Vi bør bare kjøpe en detektor.»** Diskrimineringsresultatet taler imot det som designets ryggrad: hvis falske positive stiger raskere enn sanne positive, gjør sterkere overvåking skjuling relativt mer attraktivt. Deteksjon kan ha en plass i en respons som også redesigner oppgaven, og [[should-we-use-ai-detectors|bør vi bruke AI-detektorer?]] dekker det argumentet.
 
 **«Studenter vil bruke AI uansett.»** Det vil de, og designspørsmålet er hvilken respons oppgaven din gjør lettest. Hvis opplysning ikke koster studenten noe og vurderingsmatrisen betaler for prosessen, tar de fleste den; hvis opplysning vekker mistanke, blir skjuling det rasjonelle valget.
 
@@ -111,4 +111,4 @@ Formålet betyr like mye som mekanikken. [[ai-agents-joyful-assessment-third-spa
 
 ## Hvor du kan gå videre
 
-Validitetsargumentet bak hele siden står i [[assessment-validity|vurderingsvaliditet]]; følgesiden på håndhevingssiden er [[reduce-ai-cheating]], med [[course-ai-policy]] ved siden av. [[writing-instruction-ai-best-practices]] dekker ordlyden studentene faktisk følger, og [[evaluating-ai-interventions-methods]] dekker om verktøyet du designer rundt, virker i det hele tatt.
+Validitetsargumentet bak hele siden står i [[assessment-validity|vurderingsvaliditet]]; følgesiden på håndhevingssiden er [[reduce-ai-cheating|hvordan kan jeg redusere AI-juks i emnet mitt?]], med [[course-ai-policy|hvordan skriver jeg en AI-policy for emnet og kommuniserer den til elevene?]] ved siden av. [[writing-instruction-ai-best-practices|Hva er beste praksis for skriveundervisning]] dekker ordlyden studentene faktisk følger, og [[evaluating-ai-interventions-methods|hvilke mål og forskningsmetoder kan en underviser bruke for å evaluere AI-relaterte tiltak?]] dekker om verktøyet du designer rundt, virker i det hele tatt.

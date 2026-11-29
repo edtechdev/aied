@@ -52,7 +52,7 @@ L'apprentissage tout au long de la vie désigne l'éducation continue tout au lo
 
 ## Connexions
 
-L'apprentissage tout au long de la vie se rattache à l'[[adult-learning]] et à la [[professional-training]] (ses contextes primordiaux), à l'[[personalized-learning]] et à l'[[adaptive-learning]] (les mécanismes d'IA qui le soutiennent), à l'[[self-regulated-learning|apprentissage autorégulé]] et à la [[metacognition]] (les processus de l'apprenant concernés), et à l'[[equity-in-ai-education]] (l'accès sur l'ensemble de la vie). Il croise également l'[[educational-development]] lorsque les éducateurs sont eux-mêmes des apprenants tout au long de la vie.
+L'apprentissage tout au long de la vie se rattache à l'[[adult-learning|apprenants adultes]] et à la [[professional-training|apprentissage en milieu professionnel]] (ses contextes primordiaux), à l'[[personalized-learning|apprentissage personnalisé]] et à l'[[adaptive-learning|apprentissage adaptatif]] (les mécanismes d'IA qui le soutiennent), à l'[[self-regulated-learning|apprentissage autorégulé]] et à la [[metacognition|la métacognition]] (les processus de l'apprenant concernés), et à l'[[equity-in-ai-education|l'équité]] (l'accès sur l'ensemble de la vie). Il croise également l'[[educational-development|le développement éducatif]] lorsque les éducateurs sont eux-mêmes des apprenants tout au long de la vie.
 
 ## Implications pour la pratique
 

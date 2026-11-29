@@ -27,7 +27,7 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 
 *Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker.*
 
-> **Theorieën en kaders** — de werkende inventaris van verklarende en organisatorische structuren die deze kennisbank werkelijk gebruikt. Theorieën verklaren waarom leren gebeurt ([[learning-theories]], [[self-determination-theory]], [[sociocultural-learning]], [[activity-theory-aied|activiteitstheorie]]); kaders ordenen ontwerp-, onderwijs- en adoptiebeslissingen ([[tpack]], [[samr-model|SAMR]], [[technology-acceptance-model|modellen voor technologieadoptie]], [[icap-framework|ICAP]], [[universal-design-for-learning|universal design for learning]]); modellen maken leerclaims toetsbaar en berekenbaar ([[item-response-theory|itemresponstheorie]], [[assessment-validity]], [[knowledge-tracing]]). Gebruik deze pagina om de lens te vinden waarop een studie rust, of om er een te kiezen voor uw eigen werk.
+> **Theorieën en kaders** — de werkende inventaris van verklarende en organisatorische structuren die deze kennisbank werkelijk gebruikt. Theorieën verklaren waarom leren gebeurt ([[learning-theories]], [[self-determination-theory]], [[sociocultural-learning]], [[activity-theory-aied|activiteitstheorie]]); kaders ordenen ontwerp-, onderwijs- en adoptiebeslissingen ([[tpack|technological pedagogical content knowledge]], [[samr-model|SAMR]], [[technology-acceptance-model|modellen voor technologieadoptie]], [[icap-framework|ICAP]], [[universal-design-for-learning|universal design for learning]]); modellen maken leerclaims toetsbaar en berekenbaar ([[item-response-theory|itemresponstheorie]], [[assessment-validity]], [[knowledge-tracing]]). Gebruik deze pagina om de lens te vinden waarop een studie rust, of om er een te kiezen voor uw eigen werk.
 
 ## Vragen om over na te denken
 
@@ -116,7 +116,7 @@ Twee naburige pagina's gaan bewust over iets anders. [[philosophy-of-ai-in-educa
 ## Een lens kiezen wanneer de vraag praktisch is
 
 - **Onderwijsgevenden** die bij een probleem beginnen kunnen terugwerken: als leerlingen niet betrokken zijn, benoemen [[icap-framework|ICAP]] en [[self-determination-theory|SDT]] verschillende oorzaken en suggereren ze verschillende oplossingen; als de vraag is of een tool überhaupt moet worden aangenomen, vragen [[technology-acceptance-model|adoptiemodellen]] en [[samr-model|SAMR]] verschillende dingen over die tool.
-- **Learning designers** halen het meeste uit de ontwerpkaders — [[universal-design-for-learning|UDL]], [[learning-design]] en [[scaffolding]] — in combinatie met een theorie die voorspelt wat er gebeurt wanneer de scaffolding wordt weggenomen.
+- **Learning designers** halen het meeste uit de ontwerpkaders — [[universal-design-for-learning|UDL]], [[learning-design|learning design]] en [[scaffolding]] — in combinatie met een theorie die voorspelt wat er gebeurt wanneer de scaffolding wordt weggenomen.
 - **Onderzoekers** moeten aangeven welke knoop een studie claimt en of het ontwerp die werkelijk kan toetsen; de meetmodellen ([[item-response-theory|IRT]], [[assessment-validity]], [[self-report-measures]]) beslissen of een gerapporteerde uitkomst die claim ondersteunt.
 - **Beheerders** treffen deze kaders als adoptie- en veranderingsvragen, waarbij een fasemodel vaak als volwassenheidsverhaal wordt gebruikt in plaats van als instrument.
 

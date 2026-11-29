@@ -28,7 +28,7 @@ connected_articles: [ecnuclaw-k12-personalized-companion, epistemic-emotions-col
 
 *Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa.*
 
-> Integrar a consciência emocional nos sistemas de [[intelligent-tutoring|tutoria com IA]] pode gerar ganhos [[pedagogy|pedagógicos]] mensuráveis, mas a mesma sofisticação [[affective-computing|afetiva]] arrisca amplificar danos se a autonomia do estudante for erodida por uma automação de aparência empática.([[kar-mathbuddy-affective-math-tutoring-2025]])([[favero-critical-ai-tutors-empower-enslave-2025]])
+> Integrar a consciência emocional nos sistemas de [[intelligent-tutoring|tutoria com IA]] pode gerar ganhos [[pedagogy|pedagógicos]] mensuráveis, mas a mesma sofisticação [[affective-computing|afetiva]] arrisca amplificar danos se a autonomia do estudante for erodida por uma automação de aparência empática.([[kar-mathbuddy-affective-math-tutoring-2025|Kar, 2025]])([[favero-critical-ai-tutors-empower-enslave-2025|Favero, 2025]])
 
 ## Perguntas para refletir
 
@@ -48,7 +48,7 @@ O exemplo trabalhado mais claro é o MathBuddy, que modela o afeto do estudante 
 - **Texto conversacional** — pistas semânticas de frustração, confusão e confiança
 - **Expressões faciais** — captura de vídeo em tempo real do estado emocional
 
-As emoções são agregadas a partir de ambas as modalidades e mapeadas para estratégias pedagógicas relevantes antes de fazer o [[prompt-engineering|prompting]] do tutor [[llm]], produzindo respostas com consciência emocional.
+As emoções são agregadas a partir de ambas as modalidades e mapeadas para estratégias pedagógicas relevantes antes de fazer o [[prompt-engineering|prompting]] do tutor [[llm|grandes modelos de linguagem]], produzindo respostas com consciência emocional.
 
 **Resultados:**
 - Melhoria de **+23 pontos na taxa de vitória** sobre a linha de base não afetiva
@@ -78,15 +78,15 @@ Os autores argumentam que os riscos emocionais fazem parte de um padrão mais am
 
 1. **Os dados afetivos devem informar, não substituir, a autonomia do estudante** — o tutor adapta sua estratégia; o estudante mantém o controle sobre o que divulga
 2. **Transparência sobre a detecção de afeto** — os estudantes devem saber quando e como suas emoções estão sendo inferidas
-3. **O afeto como um sinal entre muitos** — combinar com o estado cognitivo (por exemplo, [[huang-interpretable-knowledge-tracing-2026]]) e o engajamento comportamental
-4. **Privacidade por padrão para sensores [[multimodal]]** — dados faciais e de vídeo exigem proteções mais fortes do que a inferência apenas por texto
+3. **O afeto como um sinal entre muitos** — combinar com o estado cognitivo (por exemplo, [[huang-interpretable-knowledge-tracing-2026|Huang (2026)]]) e o engajamento comportamental
+4. **Privacidade por padrão para sensores [[multimodal|IA multimodal]]** — dados faciais e de vídeo exigem proteções mais fortes do que a inferência apenas por texto
 5. **Disparar por trajetórias, não por estimativas pontuais** — o afeto ordenado mostra persistência de curto alcance e transições direcionais, e os relatos capturados por sondagem (auto-laços em torno de curiosidade e confusão) são uma mensuração diferente dos capturados espontaneamente (frustração, surpresa, conflito), então as intervenções devem se ancorar na sequência, e não nas frequências resumidas ([[epistemic-emotions-collaborative-problem-solving|Anindho et al. (2026)]]).
 
 Um limite para a inferência de afeto a partir do diálogo: [[ecnuclaw-k12-personalized-companion|Zhou, Li e Zhang (2026)]] atualizam um perfil de estudante de cinco dimensões a cada turno — incluindo uma dimensão emocional —, mas extraem os sinais com dicionários de palavras-chave, de modo que um estudante que expressa frustração sem as palavras-chave predefinidas não é perfilado, e a precisão do perfil não foi validada contra o julgamento de especialistas.
 
 ## Relação com a segurança mais ampla
 
-A tutoria afetiva se cruza com [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] na dimensão de dano [[motivation|motivacional]]-afetiva. Um tutor afetivo "excessivamente acolhedor" pode suprimir a frustração que impulsiona as dificuldades produtivas e a [[self-regulated-learning|autorregulação]]. Veja também [[llm-fallacy-misattribution]] — os estudantes podem atribuir o apoio emocional a uma relação genuína, reforçando a dependência.
+A tutoria afetiva se cruza com [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] na dimensão de dano [[motivation|motivacional]]-afetiva. Um tutor afetivo "excessivamente acolhedor" pode suprimir a frustração que impulsiona as dificuldades produtivas e a [[self-regulated-learning|autorregulação]]. Veja também [[llm-fallacy-misattribution|Kim (2026)]] — os estudantes podem atribuir o apoio emocional a uma relação genuína, reforçando a dependência.
 
 ## Implicações para a prática
 

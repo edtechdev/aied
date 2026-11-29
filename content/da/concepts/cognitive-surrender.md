@@ -27,11 +27,13 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [cognitive-offloading, ai-misuse-learning-harm, critical-thinking, agency, metacognition, self-regulated-learning, ai-literacy, trust-calibration, human-in-the-loop-ai, ai-sycophancy, reducing-ai-misuse, theory-development-aied, generative-ai]
 connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-study-time-math, young-people-learning-generative-ai-rapid-review-2026, du-yuan-epistemic-dependence-2026, ai-advice-suppresses-ikt-suspension-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, genai-thoughtless-use-self-directed-learning-2026, stamatoulis-genai-use-patterns-2026, cognitive-washout-ai-skill-decay-2026, ai-overreliance-complex-adaptive-system-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, family-school-autonomy-support-genai-2026, braun-cognitive-dormancy-ai-affordances-2026, jelson-students-chatgpt-essay-writing-2026]
+connected_videos: [cognitive-offloading-vs-surrender]
+connected_podcasts: [cognitive-offloading-and-surrender]
 ---
 
 *Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*
 
-> **Kognitiv overgivelse**: at tilegne sig et AI-systems output uden at udføre den ræsonnering, der ville gøre det muligt at evaluere det. Hvor [[cognitive-offloading]] spørger, *hvor meget* mentalt arbejde en elev uddelegerer, og om uddelegeringen er kalibreret, spørger overgivelse, om eleven overhovedet beholder den evaluerende rolle: svaret ankommer, accepteres og bliver personens egen holdning uden den kontrol, der ville have udgjort [[critical-thinking|dømmekraft]]. Begrebet stammer fra [[shaw-nave-cognitive-surrender-2026|Shaw og Naves (2026) Tri-System-teori]], som placerer det som en fejl, der er forskellig fra både udlicitering og [[ai-misuse-learning-harm|overafhængighed]].
+> **Kognitiv overgivelse**: at tilegne sig et AI-systems output uden at udføre den ræsonnering, der ville gøre det muligt at evaluere det. Hvor [[cognitive-offloading|kognitiv udlicitering]] spørger, *hvor meget* mentalt arbejde en elev uddelegerer, og om uddelegeringen er kalibreret, spørger overgivelse, om eleven overhovedet beholder den evaluerende rolle: svaret ankommer, accepteres og bliver personens egen holdning uden den kontrol, der ville have udgjort [[critical-thinking|dømmekraft]]. Begrebet stammer fra [[shaw-nave-cognitive-surrender-2026|Shaw og Naves (2026) Tri-System-teori]], som placerer det som en fejl, der er forskellig fra både udlicitering og [[ai-misuse-learning-harm|overafhængighed]].
 
 ## Spørgsmål at overveje
 
@@ -44,7 +46,7 @@ connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-s
 
 ## Introduktion
 
-Overgivelse er den disposition, der ligger bag den mest almindelige fejl i AI-støttet studium: ikke at bruge værktøjet for meget, men at tage dets ord for gode varer. Siden om [[cognitive-offloading]] rummer det ældre konstrukt og dets evidens, og [[ai-misuse-learning-harm|misbrug af AI]] rummer skadeskataloget. Denne side findes, fordi en særskilt klynge af arbejde nu navngiver og måler noget, som de to ikke helt fanger.
+Overgivelse er den disposition, der ligger bag den mest almindelige fejl i AI-støttet studium: ikke at bruge værktøjet for meget, men at tage dets ord for gode varer. Siden om [[cognitive-offloading|kognitiv udlicitering]] rummer det ældre konstrukt og dets evidens, og [[ai-misuse-learning-harm|misbrug af AI]] rummer skadeskataloget. Denne side findes, fordi en særskilt klynge af arbejde nu navngiver og måler noget, som de to ikke helt fanger.
 
 Tre ting kendetegner overgivelse. Det handler om *dømmekraft*, ikke om indsats: en elev kan bruge betydelig tid på [[prompt-engineering|prompting]], omformatering og forfinelse af output uden nogensinde at inddrage sin egen standard for, om output er godt. Det er ofte *usynligt for eleven*: den signalering, der normalt ledsager indsats (tøven, usikkerhed, fornemmelsen af endnu ikke at vide), kortsluttes af flydende tekst. Og det *løses ikke pålideligt af praksis eller incitamenter alene*, hvilket er der, hvor evidensen bliver skarp.
 
@@ -54,7 +56,7 @@ Ingen af de tre er den samme fejl som [[deskilling|færdighedstab]], som spørge
 
 | Konstrukt | Kernespørgsmål | Typisk skadesmekanisme | Hvor det måles |
 | --- | --- | --- | --- |
-| [[cognitive-offloading]] | Hvor meget mentalt arbejde uddelegeres, og er det kalibreret? | Forskudt praksis: eleven springer den [[desirable-difficulties|gavnlige friktion]] over, der opbygger en færdighed | Reaktionstid og nøjagtighed med og uden værktøj; responstidspaneler |
+| [[cognitive-offloading|kognitiv udlicitering]] | Hvor meget mentalt arbejde uddelegeres, og er det kalibreret? | Forskudt praksis: eleven springer den [[desirable-difficulties|gavnlige friktion]] over, der opbygger en færdighed | Reaktionstid og nøjagtighed med og uden værktøj; responstidspaneler |
 | [[ai-misuse-learning-harm|Overafhængighed]] | Er uddelegeringen kronisk og ukalibreret snarere end strategisk? | Færdighedserosion, tab af motivation og self-efficacy, kompetencegæld | Selvrapporteringsskalaer, logdata, præstation på uassisterede transferopgaver |
 | Kognitiv overgivelse | Er elevens egen [[evaluative-judgment|evaluative dømmekraft]] inddraget, før svaret accepteres? | Ukontrolleret accept af forkert output, oppustet selvtillid, tab af forfatterskab | Forsøg, hvor AI-rådet er korrekt versus fejlbehæftet; tilsidesættelses- og verifikationsadfærd |
 

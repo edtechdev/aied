@@ -2,14 +2,16 @@
 title: "Hvordan bør AI designes inn i læringsopplevelsen?"
 created: "2026-08-25T09:20:00-04:00"
 connected_faqs: [designing-educational-ai-software, developing-ai-tutor]
+connected_videos: [ai-adapted-learning-designer]
+connected_podcasts: [friction-is-your-friend]
 weight: 72
 audience: [instructional designers, instructors]
 foundations: [learning-design, reducing-ai-misuse]
 pedagogy: [active-learning, pedagogy, scaffolding]
-updated: "2026-11-15T16:18:27-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 translation_of: faqs/designing-ai-into-learning
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:39:42-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
 ai_assist:
@@ -83,7 +85,7 @@ Enheter styres av et kriterium om danning versus [[cognitive-offloading|avlastin
 
 ## Sjekk at sammenhengen er reell
 
-[[mcinnes-salvaging-constructive-alignment-genai-2026|McInnes og kollegenes diskursanalyse]] av 14 veiledningsdokumenter for høyere utdanning advarer om at effektivitetsrammet rådgivning, som å bruke generativ AI til å lage utkast til læringsutbytter, vurderingsmatriser og emneoversikter, gir [[assessment|sammenheng]] som ser sammenhengende ut mens den forsømmer den konstruktive halvdelen. Læringsutbytter, aktiviteter og vurderinger genereres som atskilte elementer snarere enn innbyrdes avhengige.
+[[mcinnes-salvaging-constructive-alignment-genai-2026|McInnes og kollegenes diskursanalyse]] av 14 veiledningsdokumenter for høyere utdanning advarer om at effektivitetsrammet rådgivning, som å bruke generativ AI til å lage utkast til læringsutbytter, [[rubrics|vurderingsmatriser]] og emneoversikter, gir [[assessment|sammenheng]] som ser sammenhengende ut mens den forsømmer den konstruktive halvdelen. Læringsutbytter, aktiviteter og vurderinger genereres som atskilte elementer snarere enn innbyrdes avhengige.
 
 Botemidlet deres er ny sekvensering. Lærere bør forstå konstruktiv sammenheng godt nok til å styre, forhøre seg om og avvise AI-output før de delegerer noen del av den, fordi det å godta en plausibel overflate er den samme evalueringsfeilen lærere advarer studentene mot. Der AI brukes, argumenterer de for institusjonelt avgrensede, [[rag|hentingsforsterkede]] systemer konfigurert rundt lokal policy og kvalitetsstandarder snarere enn generiske internettrente standarder.
 
@@ -117,4 +119,4 @@ Effektivitet er målet med nyutformingen. Å lage læringsutbytter og vurderings
 
 ## Hvor du kan gå videre
 
-[[learning-design|Instruksjonsdesign]], [[active-learning|Aktiv læring]] og [[scaffolding|stillasbygging]] har designvokabularet. For standardene på interaksjonsnivå som avgjør om en designet aktivitet bevarer læringen, se [[reduce-ai-cheating]] og [[redesign-assessment-ai-era]]. [[designing-educational-ai-software]] dekker hvordan de samme prinsippene begrenser programvaren selv, og [[developing-ai-tutor]] oversetter dem til en veileders arkitektur.
+[[learning-design|Instruksjonsdesign]], [[active-learning|Aktiv læring]] og [[scaffolding|stillasbygging]] har designvokabularet. For standardene på interaksjonsnivå som avgjør om en designet aktivitet bevarer læringen, se [[reduce-ai-cheating|hvordan kan jeg redusere AI-juks i emnet mitt?]] og [[redesign-assessment-ai-era|hvordan redesigner jeg vurderingen slik at karakteren fortsatt sier noe forsvarlig om hva studenten kan?]]. [[designing-educational-ai-software|Hva er beste praksis og tips for å designe effektiv pedagogisk AI-programvare?]] dekker hvordan de samme prinsippene begrenser programvaren selv, og [[developing-ai-tutor|hva er beste praksis for å utvikle en effektiv AI-tutor?]] oversetter dem til en veileders arkitektur.

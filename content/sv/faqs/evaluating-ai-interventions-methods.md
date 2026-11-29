@@ -20,7 +20,6 @@ ai_assist:
     agent: hermes-agent
 ---
 
-
 *Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*
 
 Du körde piloten i två grupper, samlade in en enkätsutvärdering i slutet av momentet, och har ett lärarmöte om tre veckor där någon kommer att fråga om det fungerade. Eller så har en granskare frågat vad din jämförelsebetingelse var, och den andra gruppen gjorde något annat. Hur som helst: vad skulle räknas som underlag här?

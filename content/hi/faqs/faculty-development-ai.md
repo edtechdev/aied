@@ -3,6 +3,8 @@ title: "AI के लिए फैकल्टी डेवलपमेंट �
 created: "2026-09-16T15:58:20-04:00"
 updated: "2026-11-20T18:49:23-05:00"
 connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
+connected_videos: [educators-ai-evolution]
+connected_podcasts: [orchestrators-not-sages]
 weight: 65
 type: faq
 foundations: [educational-development, teacher-role, teacher-ai-competency]
@@ -46,7 +48,7 @@ pedagogy: [tpack]
 
 **2.** सत्यापन, प्रकटीकरण और जोखिम-नियंत्रण को कार्यशील टेम्पलेट में रखें, जहाँ उनका उपयोग होता है, ताकि घबराए हुए प्रतिभागी के पास अपनी चिंता रखने की जगह हो।
 
-**3.** घंटे मूल्यांकन और रूब्रिक पर खर्च करें — आधार-रेखा पर यही सबसे कमजोर क्षेत्र है और यहीं मापा गया सबसे बड़ा लाभ मिलता है।
+**3.** घंटे मूल्यांकन और [[rubrics|रूब्रिक]] पर खर्च करें — आधार-रेखा पर यही सबसे कमजोर क्षेत्र है और यहीं मापा गया सबसे बड़ा लाभ मिलता है।
 
 **4.** [[discipline-specific-aied|अनुशासन-विशिष्ट]] समूह चलाएँ, फिर उनके भीतर अनुभव के आधार पर विभेदन करें।
 
@@ -162,4 +164,4 @@ pedagogy: [tpack]
 
 ## आगे कहाँ जाएँ
 
-[[faculty-ai-competencies]] स्वयं क्षमता-लक्ष्य को संभालता है, और [[teacher-ai-competency|Teacher AI Competency]] तथा [[educational-development|Faculty Development]] उसके पीछे का ढाँचा-साहित्य रखते हैं। AI को कार्यशाला के बजाय कोर्स में संरचित करने के लिए [[designing-ai-into-learning]] देखें; व्यापक संस्थागत चित्र के लिए [[top-10-findings-ai-education-instructors]] और [[institutional-ai-policy]]।
+[[faculty-ai-competencies|शिक्षकों को एआई के संबंध में कौन सी दक्षताएँ चाहिए?]] स्वयं क्षमता-लक्ष्य को संभालता है, और [[teacher-ai-competency|Teacher AI Competency]] तथा [[educational-development|Faculty Development]] उसके पीछे का ढाँचा-साहित्य रखते हैं। AI को कार्यशाला के बजाय कोर्स में संरचित करने के लिए [[designing-ai-into-learning|एआई को सीखने के अनुभव में कैसे डिज़ाइन किया जाना चाहिए?]] देखें; व्यापक संस्थागत चित्र के लिए [[top-10-findings-ai-education-instructors|AI शिक्षा शोध से शिक्षकों के लिए जानने योग्य शीर्ष 10 निष्कर्ष क्या हैं?]] और [[institutional-ai-policy|हम संस्थागत AI नीति कैसे लिखें और लागू करें?]]।

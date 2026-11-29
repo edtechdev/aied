@@ -134,7 +134,7 @@ connected_articles: [multimodal-assessment-literacy-l2-teachers-genai-2026, ai-a
   סגורות ובתשובות-קצרות אך אינם יכולים להחליף לחלוטין שיפוט אנושי בעבודה
   מורכבת, פתוחה או סובייקטיבית, ולא נבעה הטיית-ציון אחידה — המודלים היו לפעמים
   יותר מקלים, לפעמים יותר מחמירים, ולעתים קרובות נמנעו מציונים קיצוניים
-  ([[jukiewicz-chatgpt-teacher-assessment-feedback-2026]]). חידוד רובריקה איטרטיבי
+  ([[jukiewicz-chatgpt-teacher-assessment-feedback-2026|Jukiewicz and Wyrwa, 2026]]). חידוד רובריקה איטרטיבי
   יכול לדחוף ציון מודל-שפה של שאלות פתוחות לאמינות כמעט-אנושית בסביבות
   [[medical-education|רפואיות]] בסיכון-גבוה:
   [[olvet-genai-scoring-open-ended-medical-2026|אולב ושות' (2026)]] מצאו שברגע
@@ -153,7 +153,7 @@ connected_articles: [multimodal-assessment-literacy-l2-teachers-genai-2026, ai-a
   המשרת עד 12 לומדים בו-זמנית עם Mistral 7B ו-faster-whisper, מחקה הקלטות לאחר
   90 ימים, והשאירה שיפוטי-הציון עם המעריכים — מופע
   של [[human-in-the-loop-ai|עיצוב הערכה אדם-בתוך-הלולאה]] להסמכות פניות-מקום-עבודה.
-  ([[ai-supported-oral-assessment-tvet-2026]])
+  ([[ai-supported-oral-assessment-tvet-2026|Adams, 2026]])
 
 ## אתגרי תקפות ומדידה
 
@@ -252,7 +252,7 @@ connected_articles: [multimodal-assessment-literacy-l2-teachers-genai-2026, ai-a
   ל[[authentic-products-authenticated-processes-2026|תוצרים אותנטיים ותהליכים
   מאומתים]], ול[[tool-invariant-framework-agentic-ai|הערכה תהליך בלתי-תלוית-כלי]].
 - **עיצוב הערכה אחראי** המבוסס על ראיית תקפות
-  ([[responsible-assessment-ai-era-stanford-2026]])
+  ([[responsible-assessment-ai-era-stanford-2026|ASSESSMENT, 2026]])
 - **הרשאות בינה מלאכותית ברמת-המשימה הנגזרות ממטרות ההערכה:**
   [[mccorkle-aligned-genai-course-policy-2025|מק'קורקל (2025)]] מראה את עבודת
   עיצוב-ההערכה שקדמה ל[[educational-policy-ai|מדיניות בינה מלאכותית]] — ספירת כל
@@ -273,7 +273,7 @@ connected_articles: [multimodal-assessment-literacy-l2-teachers-genai-2026, ai-a
 - **שותפות-כותבים והכרזה** כחלק מחוזה ההערכה
 - **קריטריוני רובריקה מבוססי-תהליך שמדרגים את האינטראקציה, לא את הארטיפקט.** [[rubrics-genai-process-based-assessment-2026|Oviedo ו‑Díaz (2026)]] קוראים את מודל ה‑3P של Biggs כשלושה ממדי דירוג קריטיים — סוכנות אנושית ופיקוח ביקורתי, פיגום דיאלוגי הקשור ל[[prompt-engineering|הנדסת הנחיה]], וריבונות קוגניטיבית המעוגנת ב[[academic-integrity|יושרה]] ובשקיפות — וטוענים שקובץ מוגמר אינו נושא עוד מידע על מי שהנמקתו יצרה אותו.
 - **יצור ככושר** — הערכת יכולת הלומדים לנתב כלים ולייצר עבודה ברמה מקצועית
-  ([[competency-based-education-genai-production-2026]])
+  ([[competency-based-education-genai-production-2026|Hughes, 2026]])
 - **הערכת תהליך האינטראקציה, לא רק התוצר** — מסגרת
   [[assessing-student-drive-framework-2025|DRIVE]] (Directive Reasoning Interaction +
   Visible Expertise) מתייחסת לאיכות *המעורבות של תלמיד עם בינה מלאכותית יוצרת*

@@ -112,4 +112,4 @@ L'accès comble l'écart d'équité. Un accès inégal à des systèmes agentiqu
 
 ## Où aller ensuite
 
-[[developing-ai-tutor]] couvre la construction côté étudiant, de l'objectif à l'échelle d'aide, et [[evaluating-ai-interventions-methods]] traite de la question de savoir si le dispositif a fonctionné. [[intelligent-tutoring]] et [[ai-literacy]] fournissent le vocabulaire de conception que cette page présuppose.
+[[developing-ai-tutor|Quelles sont les bonnes pratiques pour développer un tuteur d'IA efficace ?]] couvre la construction côté étudiant, de l'objectif à l'échelle d'aide, et [[evaluating-ai-interventions-methods|quelles mesures]] traite de la question de savoir si le dispositif a fonctionné. [[intelligent-tutoring|Tutorat intelligent]] et [[ai-literacy|littératie en IA]] fournissent le vocabulaire de conception que cette page présuppose.

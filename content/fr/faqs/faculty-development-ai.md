@@ -34,6 +34,8 @@ ai_assist:
     agent: hermes-agent
 pedagogy: [tpack]
 connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
+connected_videos: [educators-ai-evolution]
+connected_podcasts: [orchestrators-not-sages]
 ---
 
 *Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle.*
@@ -166,4 +168,4 @@ Un mandat institutionnel portera le programme. Le coefficient du Kazakhstan s'es
 
 ## Où aller ensuite
 
-[[faculty-ai-competencies]] couvre la cible de compétences elle-même, et [[teacher-ai-competency|Teacher AI Competency]] et [[educational-development|Faculty Development]] portent le matériau de cadre qui la sous-tend. Pour structurer l'IA dans un cours plutôt que dans un atelier, voir [[designing-ai-into-learning]] ; pour le tableau institutionnel plus large, [[top-10-findings-ai-education-instructors]] et [[institutional-ai-policy]].
+[[faculty-ai-competencies|Quelles compétences les enseignants doivent-ils posséder à l'égard de l'IA ?]] couvre la cible de compétences elle-même, et [[teacher-ai-competency|Teacher AI Competency]] et [[educational-development|Faculty Development]] portent le matériau de cadre qui la sous-tend. Pour structurer l'IA dans un cours plutôt que dans un atelier, voir [[designing-ai-into-learning|comment l'IA doit-elle être conçue dans l'expérience d'apprentissage ?]] ; pour le tableau institutionnel plus large, [[top-10-findings-ai-education-instructors|quels sont les 10 principaux résultats de la recherche sur l'IA en éducation que les enseignants devraient connaître ?]] et [[institutional-ai-policy|comment rédiger]].

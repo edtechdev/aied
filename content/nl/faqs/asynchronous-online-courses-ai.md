@@ -36,7 +36,7 @@ Het antwoord dat u een collega geeft: in een asynchrone cursus moet alles wat ee
 
 **2.** Houd één onondersteunde meting bij elke toetsing die bekwaamheid certificeert. Het retentieverschil in de populatiegegevens hieronder verdwijnt zodra er toezicht is.
 
-**3.** Gebruik [[asynchronous-oral-assessment-2026|asynchrone mondelinge toetsing]] waar de belangen de productie-inspanning rechtvaardigen: prompts op het juiste moment, korte opnamen die de student niet kan herzien, ingebedde rubrieken, automatisch gegenereerde transcripten.
+**3.** Gebruik [[asynchronous-oral-assessment-2026|asynchrone mondelinge toetsing]] waar de belangen de productie-inspanning rechtvaardigen: prompts op het juiste moment, korte opnamen die de student niet kan herzien, ingebedde [[rubrics|rubrieken]], automatisch gegenereerde transcripten.
 
 **4.** Stel alle AI die u aanbiedt zo in dat ze hints geeft in plaats van antwoorden, en bed die in de cursus in in plaats van naar iets generieks te linken.
 
@@ -142,7 +142,7 @@ Als de tweede leemte weinig denken bevat, moet de activiteit opnieuw worden ontw
 
 ## Vraag hen een antwoord te beoordelen dat ze niet schreven
 
-[[ai-literacy]] omvat [[critical-thinking|kritische evaluatie]], [[metacognition|metacognitief]] oordeel en weten wanneer u de tool moet overslaan. Zelfgerapporteerd vertrouwen is een slechte proxy voor gedemonstreerde bekwaamheid.
+[[ai-literacy|AI-geletterdheid]] omvat [[critical-thinking|kritische evaluatie]], [[metacognition|metacognitief]] oordeel en weten wanneer u de tool moet overslaan. Zelfgerapporteerd vertrouwen is een slechte proxy voor gedemonstreerde bekwaamheid.
 
 Eén verandering die elke asynchrone cursus onmiddellijk kan doorvoeren: **geef studenten soms zelf de AI-output.** Overhandig twee concurrerende antwoorden en vraag welk sterker is en waarom. Vraag naar de zwakste bewering, de ontbrekende aanname, de onverifieerbare bron, de plausibele verklaring die toch onjuist is. Vraag welk bewijs hun mening zou veranderen.
 
@@ -164,7 +164,7 @@ Procesbewijs betekent alles documenteren. Elke prompt en elke toetsaanslag verza
 
 **„Dit zijn volwassenen die zelf voor een asynchrone cursus kozen. Als zij AI laten schrijven, is dat hun beslissing.”** Het keuzeargument zou standhouden als de cursus niets certificeerde. Dat doet ze wel. Het ALEKS-bewijs laat een sluipweg zien die een schijn van bekwaamheid oplevert die een toets onder toezicht niet overleeft, en de kosten landen later, in de volgende cursus, het licentietentamen of de baan. Er zit een [[equity-in-ai-education|rechtvaardigheidsrand]] aan: de lerenden die het meest geneigd zijn te offloaden, zijn vaak degenen met de minste tijd, precies de groep waarvoor een asynchrone cursus bestaat.
 
-**„Detectie is het antwoord.”** Detectie is omstreden, en het toezichtresultaat laat zien waarom ontwerp het wint van handhaving: de schade verdween toen de voorwaarden veranderden. Detectie brengt ook kosten van valse positieven met zich mee en maakt van onderwijs een wapenwedloop. Herontwerp de taak en houd één onondersteunde meting. Zie [[reduce-ai-cheating]] en [[redesign-assessment-ai-era]].
+**„Detectie is het antwoord.”** Detectie is omstreden, en het toezichtresultaat laat zien waarom ontwerp het wint van handhaving: de schade verdween toen de voorwaarden veranderden. Detectie brengt ook kosten van valse positieven met zich mee en maakt van onderwijs een wapenwedloop. Herontwerp de taak en houd één onondersteunde meting. Zie [[reduce-ai-cheating|hoe kan ik AI-fraude in mijn cursus verminderen?]] en [[redesign-assessment-ai-era|hoe herontwerp ik toetsing zodat een cijfer nog iets verdedigbaars zegt over wat de student weet of kan?]].
 
 **„Onderwijspresentie is onmogelijk op afstand, dus asynchroon is inherent inferieur.”** Presentie in een asynchrone cursus is ontworpen. De CoI-herkadering hierboven zegt dat haar indicatoren in het GenAI-tijdperk sociotechnische verwezenlijkingen zijn, en de AIDA-trial verdubbelde de tijd aan de taak in een cursus zonder enige synchrone bijeenkomst.
 
@@ -188,4 +188,4 @@ De [[ai-distance-education-systematic-review-2026|systematische review van AI in
 
 **5.** Stel drie vragen over uw zwakste opdracht. Zou een AI-systeem deze activiteit kunnen voltooien zonder dat de student de stof begrijpt? Welke cognitieve activiteit zou hier het leren moeten opleveren? Welk bewijs zal laten zien dat de student die activiteit werkelijk heeft uitgevoerd? Als het eerste antwoord ja is en de andere twee moeilijk te beantwoorden zijn, zit het probleem in het [[learning-design|leerontwerp]], en geen enkele formulering van het beleid lost dat op.
 
-**Waar u verder kunt gaan:** de regels op cursusniveau horen in [[course-ai-policy]]; de herbouw van de toetsing staat in [[redesign-assessment-ai-era]]; het afhankelijkheidsprobleem eronder in [[reducing-over-reliance]]; de werklast van docenten en wat AI daar realistisch van wegneemt in [[ai-save-instructor-time]]; en de ontwerpersblik op het inbedden van AI in een leerervaring in [[designing-ai-into-learning]].
+**Waar u verder kunt gaan:** de regels op cursusniveau horen in [[course-ai-policy|hoe schrijf ik een AI-beleid voor mijn cursus en communiceer ik dat naar studenten?]]; de herbouw van de toetsing staat in [[redesign-assessment-ai-era|hoe herontwerp ik toetsing zodat een cijfer nog iets verdedigbaars zegt over wat de student weet of kan?]]; het afhankelijkheidsprobleem eronder in [[reducing-over-reliance|hoe voorkom ik dat studenten overmatig afhankelijk worden van AI?]]; de werklast van docenten en wat AI daar realistisch van wegneemt in [[ai-save-instructor-time|hoe kan AI mij als docent tijd besparen?]]; en de ontwerpersblik op het inbedden van AI in een leerervaring in [[designing-ai-into-learning|hoe moet AI worden ingebed in de leerervaring?]].

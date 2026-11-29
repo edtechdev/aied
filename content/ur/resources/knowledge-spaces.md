@@ -46,4 +46,4 @@ ai_assist:
 
 ## منسلک تصورات
 
-[[adaptive-learning]]، [[knowledge-graph]]، [[assessment]]، [[personalized-learning]]، [[learning-analytics]]، [[curriculum-design]]، [[intelligent-tutoring]]
+[[adaptive-learning|انطباقی سیکھنا]]، [[knowledge-graph|نالج گراف]]، [[assessment|جانچ]]، [[personalized-learning|ذاتی نوعیت کی سیکھنا]]، [[learning-analytics|لرننگ اینالیٹکس]]، [[curriculum-design|نصاب کی تشکیل]]، [[intelligent-tutoring|ذہین ٹیوٹرنگ]]

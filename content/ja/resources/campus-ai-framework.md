@@ -26,6 +26,7 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [educational-policy-ai, change-management, ai-literacy, governance]
+connected_resources: [campus-ai-development]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*

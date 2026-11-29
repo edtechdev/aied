@@ -23,7 +23,7 @@ ai_assist:
 
 Du sidder sandsynligvis med en opgave, der virkede i årevis og nu returnerer arbejde, du ikke kan forsvare. Karakteren siger 12; produktet er måske mest værktøjets. Eller en studerende anfægter en lav karakter på et grundlag, du ikke kan tjekke, eller dit uddannelsesprogram skriver sin bedømmelsespolitik om og spørger dig, hvad der skal ændres i dit kursus inden næste semester.
 
-Det korte svar: beslut, hvad karakteren skal være evidens **for**, læg mindst ét trin ind i opgaven, som den studerende gennemfører uden værktøjet, og lad rubrikken betale for ræsonneringen snarere end kun for produktet. Et redesign, der springer andet og tredje trin over, ændrer, hvordan arbejdet produceres, uden at ændre, hvad karakteren kan understøtte.
+Det korte svar: beslut, hvad karakteren skal være evidens **for**, læg mindst ét trin ind i opgaven, som den studerende gennemfører uden værktøjet, og lad [[rubrics|rubrikken]] betale for ræsonneringen snarere end kun for produktet. Et redesign, der springer andet og tredje trin over, ændrer, hvordan arbejdet produceres, uden at ændre, hvad karakteren kan understøtte.
 
 ## Den korte version
 
@@ -39,7 +39,7 @@ Det korte svar: beslut, hvad karakteren skal være evidens **for**, læg mindst 
 
 ## Beslut hvad karakteren er evidens for
 
-Begynd med at angive eksplicit, hvilken kompetence karakteren skal repræsentere. Bedømmer du, hvad en studerende kan gøre uafhængigt, hvad de kan opnå hensigtsmæssigt med AI, deres evne til at evaluere og styre AI, eller en kombination af disse? [[assessment-validity|Bedømmelsesgyldighed]] behandler dette som et gyldighedsproblem: et poleret produkt er ikke længere tilstrækkelig evidens for, at den studerende besidder den kompetence, produktet tilsyneladende udviser. Dette er bedømmelsessidens halvdel af samme argument; håndhævelsessidens halvdel står i [[reduce-ai-cheating]], og den generelle gyldighedsramme løber gennem [[evaluating-ai-interventions-methods]].
+Begynd med at angive eksplicit, hvilken kompetence karakteren skal repræsentere. Bedømmer du, hvad en studerende kan gøre uafhængigt, hvad de kan opnå hensigtsmæssigt med AI, deres evne til at evaluere og styre AI, eller en kombination af disse? [[assessment-validity|Bedømmelsesgyldighed]] behandler dette som et gyldighedsproblem: et poleret produkt er ikke længere tilstrækkelig evidens for, at den studerende besidder den kompetence, produktet tilsyneladende udviser. Dette er bedømmelsessidens halvdel af samme argument; håndhævelsessidens halvdel står i [[reduce-ai-cheating|hvordan kan jeg reducere AI-snyd i mit kursus?]], og den generelle gyldighedsramme løber gennem [[evaluating-ai-interventions-methods|hvilke mål og forskningsmetoder kan en underviser bruge til at evaluere AI-relaterede interventioner?]].
 
 Sig svaret i studieordningen, i opgavebeskrivelsen og i rubrikken. Studerende læser tre dokumenter og retter sig efter det, der er mest specifikt. »AI-brug er tilladt med angivelse« er ikke en udtalelse om, hvad du måler, og det giver ikke den studerende nogen måde at vide, om den tilladte brug underminerer det, du bedømmer.
 
@@ -61,7 +61,7 @@ Begrebet [[authentic-assessment|autentisk bedømmelse]] understreger også reali
 
 ## Gå opgaven igennem trin for trin, og sæt grænsen der
 
-Den opgaveniveau-metode, der gør dette håndterbart, er den [[mccorkle-aligned-genai-course-policy-2025|McCorkle]] dokumenterer: kortlæg hvert trin, en studerende udfører, spørg ved hvert trin »hvad bedømmer jeg specifikt?«, og udled AI-grænsen af svaret, hvilket også er måden, forventningerne bag [[reduce-ai-cheating]] bliver eksplicitte og håndhævelige.
+Den opgaveniveau-metode, der gør dette håndterbart, er den [[mccorkle-aligned-genai-course-policy-2025|McCorkle]] dokumenterer: kortlæg hvert trin, en studerende udfører, spørg ved hvert trin »hvad bedømmer jeg specifikt?«, og udled AI-grænsen af svaret, hvilket også er måden, forventningerne bag [[reduce-ai-cheating|hvordan kan jeg reducere AI-snyd i mit kursus?]] bliver eksplicitte og håndhævelige.
 
 Kør den én gang på din mest omstridte opgave, og skriv resultatet ind i opgavebeskrivelsen. Et typisk resultat skiller rent: de tidlige trin med at hente og udkaste er der, hvor konstruktet bor, og hvor værktøjet gør skaden, mens formatering, referencekontrol og sproglig redigering er trin, hvor værktøjsbrug er usynligt for dit konstrukt og sandsynligvis bør tillades helt. Generelle tilladelser og generelle forbud fejler begge, fordi svaret virkelig er forskelligt fra trin til trin.
 
@@ -93,7 +93,7 @@ Formålet betyder lige så meget som mekanikken. [[ai-agents-joyful-assessment-t
 
 **»Det her straffer ængstelige studerende og [[inclusive-learning|studerende med handicap]].«** Det kan det. Mundtlige komponenter live kræver tilpasninger planlagt på forhånd, et valg af format hvor konstruktet tillader det, og opmærksomhed på sproglig forskel og bedømmerbias. Verificér kompetencen, ikke præstationsbetingelserne.
 
-**»Vi skal bare købe en detektor.«** Resultatet om diskriminationsevne taler imod det som designerens rygrad: hvis falske positiver stiger hurtigere end sande positiver, gør stærkere overvågning skjul relativt mere attraktivt. Detektion kan have en plads i et svar, der også redesignede opgaven, og [[should-we-use-ai-detectors]] dækker det argument.
+**»Vi skal bare købe en detektor.«** Resultatet om diskriminationsevne taler imod det som designerens rygrad: hvis falske positiver stiger hurtigere end sande positiver, gør stærkere overvågning skjul relativt mere attraktivt. Detektion kan have en plads i et svar, der også redesignede opgaven, og [[should-we-use-ai-detectors|skal vi bruge AI-detektorer?]] dækker det argument.
 
 **»De studerende bruger AI alligevel.«** Det gør de, og designspørgsmålet er, hvilket svar din opgave gør lettest. Hvis oplysning ikke koster den studerende noget, og rubrikken betaler for proces, tager de fleste den; hvis oplysning indbyder til mistanke, bliver skjul det rationelle valg.
 
@@ -111,4 +111,4 @@ Formålet betyder lige så meget som mekanikken. [[ai-agents-joyful-assessment-t
 
 ## Hvor du kan gå videre
 
-Gyldighedsargumentet bag hele siden står i [[assessment-validity]]; håndhævelsessidens følgesvend er [[reduce-ai-cheating]], med [[course-ai-policy]] ved siden af. [[writing-instruction-ai-best-practices]] dækker den ordlyd, de studerende faktisk følger, og [[evaluating-ai-interventions-methods]] dækker, om det værktøj du designer omkring overhovedet virker.
+Gyldighedsargumentet bag hele siden står i [[assessment-validity]]; håndhævelsessidens følgesvend er [[reduce-ai-cheating|hvordan kan jeg reducere AI-snyd i mit kursus?]], med [[course-ai-policy|hvordan skriver jeg en AI-politik for]] ved siden af. [[writing-instruction-ai-best-practices|Hvad er bedste praksis for skriveundervisning]] dækker den ordlyd, de studerende faktisk følger, og [[evaluating-ai-interventions-methods|hvilke mål og forskningsmetoder kan en underviser bruge til at evaluere AI-relaterede interventioner?]] dækker, om det værktøj du designer omkring overhovedet virker.

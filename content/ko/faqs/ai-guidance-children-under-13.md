@@ -82,7 +82,7 @@ ai_assist:
 
 [[family-school-autonomy-support-genai-2026|Fan, Li and Zhang (2026)]]는 이런 배치를 가산 모형, 시너지 모형, 보상 모형으로 형식화하고, 시너지 모형에는 이를 뒷받침하는 증거가 없다고 분명히 밝힙니다. 작동하는 가정-학교 배치는 의도적으로 만들어야 하며, 이는 부모에게 하지 말아야 할 것만이 아니라 집에서 해야 할 것을 알려 주어야 한다는 뜻입니다.
 
-공개는 학교의 일이지 가정의 탐정질이 아닙니다. 학교가 어떤 도구를 쓰는지, 어떤 데이터를 보관하는지, 가정이 어떻게 문의할 수 있는지를 문서로 남기십시오. [[privacy]], [[pedagogical-safety|교수법적 안전]], [[ai-use-disclosure|AI 사용 공개]]가 실질 내용을 다루고, [[equity-ethics-pedagogical-safety-research|형평성·윤리·프라이버시·안전 종합]]은 그것이 실제로 얼마나 빈약한지를 다룹니다.
+공개는 학교의 일이지 가정의 탐정질이 아닙니다. 학교가 어떤 도구를 쓰는지, 어떤 데이터를 보관하는지, 가정이 어떻게 문의할 수 있는지를 문서로 남기십시오. [[privacy|프라이버시]], [[pedagogical-safety|교수법적 안전]], [[ai-use-disclosure|AI 사용 공개]]가 실질 내용을 다루고, [[equity-ethics-pedagogical-safety-research|형평성·윤리·프라이버시·안전 종합]]은 그것이 실제로 얼마나 빈약한지를 다룹니다.
 
 ## 도입 전에 도구를 검증하십시오
 
@@ -176,4 +176,4 @@ ai_assist:
 
 ## 다음으로 갈 곳
 
-[[how-ai-impacts-students]]는 도구가 학습에 무엇을 하는지 다루고, [[incorporating-ai-literacy]]와 [[ai-literacy|AI 리터러시]]는 무엇을 가르칠지 다룹니다. [[parents-and-families|학부모와 가족]]와 [[early-childhood-elementary-ai-education|유아·초등 AI 교육]]이 연구 기반을 담고 있으며, [[equity-ethics-pedagogical-safety-research]]에서 프라이버시와 안전 논의가 이어집니다. 나이가 더 많은 학생의 평가 측면이 궁금하다면 [[should-we-use-ai-detectors]]와 [[reduce-ai-cheating]]이 더 나아갑니다.
+[[how-ai-impacts-students|AI가 학생들에게 어떤 영향을 미치고 있습니까?]]는 도구가 학습에 무엇을 하는지 다루고, [[incorporating-ai-literacy|제 강의에 AI 리터러시를 어떻게 통합해야 할까요?]]와 [[ai-literacy|AI 리터러시]]는 무엇을 가르칠지 다룹니다. [[parents-and-families|학부모와 가족]]와 [[early-childhood-elementary-ai-education|유아·초등 AI 교육]]이 연구 기반을 담고 있으며, [[equity-ethics-pedagogical-safety-research|교육에서의 AI 연구는 형평성, 접근성, 프라이버시, 윤리, 교수법적 안전을 어떻게 통합해야 하는가?]]에서 프라이버시와 안전 논의가 이어집니다. 나이가 더 많은 학생의 평가 측면이 궁금하다면 [[should-we-use-ai-detectors|AI 탐지기를 사용해야 할까요?]]와 [[reduce-ai-cheating|제 강좌에서 AI 부정행위를 줄이려면 어떻게 해야 합니까?]]이 더 나아갑니다.

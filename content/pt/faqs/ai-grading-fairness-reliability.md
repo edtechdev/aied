@@ -24,7 +24,7 @@ ai_assist:
 
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
 
-Você tem uma rubrica em que acredita, mais entregas do que horas e uma ferramenta que devolve uma nota e vários parágrafos cheios de confiança no tempo de ler uma redação. Você a testa em trabalhos que já corrigiu. Metade das notas parece certa. Uma é estranhamente generosa, outra estranhamente dura, e você ainda não consegue dizer se a culpa é da ferramenta ou da redação.
+Você tem uma [[rubrics|rubrica]] em que acredita, mais entregas do que horas e uma ferramenta que devolve uma nota e vários parágrafos cheios de confiança no tempo de ler uma redação. Você a testa em trabalhos que já corrigiu. Metade das notas parece certa. Uma é estranhamente generosa, outra estranhamente dura, e você ainda não consegue dizer se a culpa é da ferramenta ou da redação.
 
 Aqui está a resposta curta: a correção por IA conquista seu lugar como assistente supervisionado ou segundo leitor, em tarefas em que você a testou contra trabalhos que já corrigiu. A concordância não se transfere entre tipos de avaliação. Em um exame de farmácia com 16 estudantes, [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat et al. (2026)]] encontraram concordância quase perfeita nos tipos de item objetivos e uma concordância não confiável nas respostas abertas. Em três universidades inglesas, [[opraise-automated-marking-ai-assessment-2026|o projeto OpRaise]] encontrou avaliadores de IA e humanos concordando sobre a faixa de nota entre 35% e 65% do tempo, dependendo da instituição, com notas comprimidas para o meio. Uma justificativa fluente não é evidência de que seus critérios foram aplicados. Se o resultado é [[assessment-validity|válido para a sua decisão]] é uma questão local que você mesmo precisa responder, e [[human-in-the-loop-ai|uma pessoa continua responsável]] por qualquer coisa que se torne nota registrada.
 
@@ -110,6 +110,6 @@ Duas direções de falha precisam de atenção separada. Deduções excessivas s
 
 ## Para onde ir a seguir
 
-[[assessment-validity|Validade da avaliação]] é o conceito que decide estas questões: se a evidência sustenta a inferência que você quer fazer. [[automated-assessment|avaliação automatizada]] cobre a tecnologia e seu desempenho medido entre formatos, e [[ai-feedback-at-scale]] trata do problema adjacente dos comentários gerados e de se os estudantes agem sobre eles.
+[[assessment-validity|Validade da avaliação]] é o conceito que decide estas questões: se a evidência sustenta a inferência que você quer fazer. [[automated-assessment|avaliação automatizada]] cobre a tecnologia e seu desempenho medido entre formatos, e [[ai-feedback-at-scale|como a IA pode me ajudar a dar um feedback melhor em escala?]] trata do problema adjacente dos comentários gerados e de se os estudantes agem sobre eles.
 
 Para o que uma nota deve representar quando os estudantes usam IA, incluindo substituição de construto e evidência autenticada de processo, veja [[redesign-assessment-ai-era|redesenhar a avaliação na era da IA]]. Para saber se a detecção pode substituir um desenho de tarefa defensável, veja [[should-we-use-ai-detectors|se devemos usar detectores de IA]]. Para a questão de avaliação que está por baixo de tudo, veja [[checking-whether-educational-ai-works|verificar se uma IA educacional funciona]].

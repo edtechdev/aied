@@ -37,9 +37,9 @@ connected_articles: [kestin-ai-tutoring-outperforms-active-learning-rct-2025, ai
 
 ## はじめに
 
-アクティブラーニングは、学習者を知識の能動的な構成者として位置づける[[constructivist|構成主義]]の理論に根ざした、教育研究における基礎的な原理です。教育における AI の文脈では、この概念は二重の意義を帯びます。AI ツールは（[[intelligent-tutoring|対話的な個別指導]]、[[simulation|シミュレーション]]、[[adaptive-learning|適応的なフィードバック]]を通じて）アクティブラーニングを大規模に可能にできますが、設計の悪い AI ツールは[[cognitive-offloading|認知的作業を学生の代わりに行う]]ことで、それを損なうこともできます。AI による支援と活発な認知的関与との間の緊張——[[lak2026-hint-button-unproductive-use]] のような記事で論じられる早すぎるヒント利用や、[[cognitive-offloading|過度の依存]]に関する [[efficiency-gain-illusion-ai-overreliance]]——は、中心的な関心事です。
+アクティブラーニングは、学習者を知識の能動的な構成者として位置づける[[constructivist|構成主義]]の理論に根ざした、教育研究における基礎的な原理です。教育における AI の文脈では、この概念は二重の意義を帯びます。AI ツールは（[[intelligent-tutoring|対話的な個別指導]]、[[simulation|シミュレーション]]、[[adaptive-learning|適応的なフィードバック]]を通じて）アクティブラーニングを大規模に可能にできますが、設計の悪い AI ツールは[[cognitive-offloading|認知的作業を学生の代わりに行う]]ことで、それを損なうこともできます。AI による支援と活発な認知的関与との間の緊張——[[lak2026-hint-button-unproductive-use|An (2026)]] のような記事で論じられる早すぎるヒント利用や、[[cognitive-offloading|過度の依存]]に関する [[efficiency-gain-illusion-ai-overreliance|Yu (2026)]]——は、中心的な関心事です。
 
-このナレッジベースにおいて、AI が可能にするアクティブラーニングは複数の形で現れます。答えを与えるのではなく問題解決に従事させる[[intelligent-tutoring|知的個別指導システム]]、AI を代替物ではなく思考の道具として学生に使わせる [[genai-mindtool-generative-learning]] 的アプローチ、学生が [[student-ai-interaction|AI とのやり取り]]を主導する [[test-driven-ai-assisted-learning]]、そして [[curiobot-llm-tutoring-exploratory-learning]] の探索的学習環境です。[[scaffolding|足場かけ]]の概念とは密接に結びついています——効果的なアクティブラーニングには、力量の成長に応じて減らされる調整された支援が必要であり、それを AI の個別指導が提供できるよう学ばなければならないためです。
+このナレッジベースにおいて、AI が可能にするアクティブラーニングは複数の形で現れます。答えを与えるのではなく問題解決に従事させる[[intelligent-tutoring|知的個別指導システム]]、AI を代替物ではなく思考の道具として学生に使わせる [[genai-mindtool-generative-learning|Dabbagh and Fake (2026)]] 的アプローチ、学生が [[student-ai-interaction|AI とのやり取り]]を主導する [[test-driven-ai-assisted-learning|Liu et al. (2026)]]、そして [[curiobot-llm-tutoring-exploratory-learning|Ganganath et al. (2026)]] の探索的学習環境です。[[scaffolding|足場かけ]]の概念とは密接に結びついています——効果的なアクティブラーニングには、力量の成長に応じて減らされる調整された支援が必要であり、それを AI の個別指導が提供できるよう学ばなければならないためです。
 
 ## ナレッジベースの研究におけるアクティブラーニングの現れ方
 
@@ -62,7 +62,7 @@ connected_articles: [kestin-ai-tutoring-outperforms-active-learning-rct-2025, ai
 
 ### 統合的なレンズとしての ICAP 枠組み
 
-アクティブラーニングは、[[icap-framework|ICAP 枠組み]]（Interactive–Constructive–Active–Passive）によって精確に操作化されます。ICAP は、認知的関与と知識変化の様態によって学習者の行動を分類します。ICAP の下では、口語的に「アクティブラーニング」と呼ばれているものは、実際には三つの異なる順序づけられた関与のレベルにわたります。*active*（教材に対して行為すること。例：ノートを取る、問いに答える）、*constructive*（与えられたものを超えた新しい出力を生み出すこと。例：自己説明する、描く）、*interactive*（対話を通じて意味を共に構成すること）です。これは教育における AI にとって重要です。なぜなら、AI ツールは学習者を最も浅い様態に置いたまま「アクティブ」に見せかけることができ、ダッシュボードをクリックして回ることはせいぜい active であって、constructive でも interactive でもないためです。ICAP はこうして、アクティブラーニングの中心的な設計目標——**学習者を active から constructive および interactive の関与へと押し上げる**——を鋭くし、学習者を*代わりに答える*ことで受動的に保つ AI システムに警告します（[[icap-cognitive-engagement-llm-agents]]）（[[hingle-collaborative-ai-literacy-2025]]）これは、アクティブラーニングを[[icap-framework]]、[[student-engagement|学習者の関与]]、そして最も高い ICAP の様態がインタラクティブな対話である[[collaborative-learning|協働学習]]に直接結びつけます。
+アクティブラーニングは、[[icap-framework|ICAP 枠組み]]（Interactive–Constructive–Active–Passive）によって精確に操作化されます。ICAP は、認知的関与と知識変化の様態によって学習者の行動を分類します。ICAP の下では、口語的に「アクティブラーニング」と呼ばれているものは、実際には三つの異なる順序づけられた関与のレベルにわたります。*active*（教材に対して行為すること。例：ノートを取る、問いに答える）、*constructive*（与えられたものを超えた新しい出力を生み出すこと。例：自己説明する、描く）、*interactive*（対話を通じて意味を共に構成すること）です。これは教育における AI にとって重要です。なぜなら、AI ツールは学習者を最も浅い様態に置いたまま「アクティブ」に見せかけることができ、ダッシュボードをクリックして回ることはせいぜい active であって、constructive でも interactive でもないためです。ICAP はこうして、アクティブラーニングの中心的な設計目標——**学習者を active から constructive および interactive の関与へと押し上げる**——を鋭くし、学習者を*代わりに答える*ことで受動的に保つ AI システムに警告します（[[icap-cognitive-engagement-llm-agents|Do (2026)]]）（[[hingle-collaborative-ai-literacy-2025|Hingle and Johri (2025)]]）これは、アクティブラーニングを[[icap-framework|iCAPフレームワーク]]、[[student-engagement|学習者の関与]]、そして最も高い ICAP の様態がインタラクティブな対話である[[collaborative-learning|協働学習]]に直接結びつけます。
 
 ## 実践的な指針
 

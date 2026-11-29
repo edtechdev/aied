@@ -150,6 +150,6 @@ Ukadiriaji wa kuridhika unakuambia maoni ni sahihi. Katika jaribio la awali la D
 
 ## Wapi kwenda baadaye
 
-[[feedback]] ni dhana mwavuli ya mfumo wote: utoaji, mzunguko, upokeaji na mazingira ya tathmini. [[ai-feedback-quality|Ubora wa maoni ya AI]] unashughulikia kinachofanya maoni yaliyozalishwa kuwa sahihi, yenye manufaa, ya wakati na yenye msingi wa kielimu, na swali ni mchanganyiko upi wa sehemu hizo unazalisha maoni bora kwa kiwango kikubwa.
+[[feedback|Maoni]] ni dhana mwavuli ya mfumo wote: utoaji, mzunguko, upokeaji na mazingira ya tathmini. [[ai-feedback-quality|Ubora wa maoni ya AI]] unashughulikia kinachofanya maoni yaliyozalishwa kuwa sahihi, yenye manufaa, ya wakati na yenye msingi wa kielimu, na swali ni mchanganyiko upi wa sehemu hizo unazalisha maoni bora kwa kiwango kikubwa.
 
 Maswali kuhusu alama inapaswa kumaanisha nini pindi AI inapohusika, ikiwemo ubadilishaji wa dhana, ushahidi wa mchakato uliothibitishwa na kanuni za uadilifu, ni ya [[redesign-assessment-ai-era|kubuni upya tathmini katika enzi ya AI]] na [[assessment-validity|uhalali wa tathmini]] badala ya hapa. Kwa hali maalum ya kufundisha uandishi, tazama [[writing-instruction-ai-best-practices|mbinu bora za kufundisha uandishi katika muktadha wa AI]].

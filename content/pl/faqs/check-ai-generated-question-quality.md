@@ -24,7 +24,7 @@ ai_assist:
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
 
-Prosisz o dwadzieścia pytań ze swoich notatek z wykładu. Wracają z kluczami odpowiedzi, wyjaśnieniami, etykietami trudności i kategoriami taksonomii Blooma, w sformatowanym dokumencie, który wygląda na gotowy. Twoje nazwisko zaraz się na nim znajdzie.
+Prosisz o dwadzieścia pytań ze swoich notatek z wykładu. Wracają z kluczami odpowiedzi, wyjaśnieniami, etykietami trudności i kategoriami [[bloom-taxonomy|taksonomii Blooma]], w sformatowanym dokumencie, który wygląda na gotowy. Twoje nazwisko zaraz się na nim znajdzie.
 
 Krótka odpowiedź do przekazania współpracownikowi: wygenerowane pytania są kandydatami, a nie ocenianiem. Rozwiąż każde sam, sprawdź, czego zadanie naprawdę wymaga od studenta, i dowiedz się, jak studenci na nie odpowiadają, zanim zacznie się liczyć. W dwóch największych badaniach w tej bazie wiedzy interesujący sygnał nie dotyczy tego, że generowanie działa, ale tego, gdzie zawodzi. Iteracyjne generowanie w przebiegu pracy specyficznym dla kursu dało użyteczne egzaminy wielokrotnego wyboru w 71 klasach akademickich ([[assessing-quality-ai-generated-exams-field-2025|Isley i wsp., 2025]]). W audycie pytań do nauki danych obejmującym 311 wdrożonych pytań etykiety trudności modelu szły niemal doskonale za poziomami Blooma, które wygenerował razem z nimi (ρ = 0,90), a za tym, co studenci faktycznie uzyskali, na poziomie ρ = 0,06 ([[student-llm-use-ai-question-difficulty-data-science-2026|An i Wang, 2026]]). Etykieta była opisem promptu, a nie pomiarem zadania.
 
@@ -60,7 +60,7 @@ Następnie sprawdź zgodność: czy odpowiadanie dostarcza dowodu na zamierzony 
 
 Przeczytaj sformułowanie jak student. Czy potrzebna informacja jest obecna i czy usunięto niejednoznaczność niezwiązaną z twoim konstruktem?
 
-Popatrz na opcje i zasady punktowania razem. Czy dystraktory są prawdopodobne i różne od siebie oraz od klucza, i czy klucz uznaje uzasadnione alternatywne odpowiedzi, które twoja rubryka by zaliczyła?
+Popatrz na opcje i zasady punktowania razem. Czy dystraktory są prawdopodobne i różne od siebie oraz od klucza, i czy klucz uznaje uzasadnione alternatywne odpowiedzi, które twoja [[rubrics|rubryka]] by zaliczyła?
 
 Na koniec zapytaj, kogo zadanie wyklucza. Obciążenie czytaniem, kontekst kulturowy, grafika i formatowanie mogą narzucać wymagania niezwiązane z efektem. Dla studenta wielojęzycznego lub z niepełnosprawnością zadanie nagradzające szybkie czytanie mierzy coś, czego nie zamierzałeś, a [[differential-effects-across-learner-groups|wyniki podgrup]] to miejsce, gdzie to wychodzi.
 
@@ -93,7 +93,6 @@ Na wstępnym kursie socjologii efektem może być odróżnienie wyjaśnienia str
 Wykładowca sprawdza, czy scenariusz rzeczywiście wspiera klucz, czy żadne dwie opcje nie wyrażają tej samej idei i czy odpowiedź nie zależy od terminologii, której kurs nigdy nie wprowadził. Jednolinijkowe pytanie uzupełniające „który szczegół wspiera twój wybór?” wydobywa rozumowanie, które wybrana opcja ukrywa. Adaptacja jest nieprzetestowana jako format zadania, a jej wartość jest węższa: na powyższe pytania przeglądu można odpowiedzieć przed podaniem zadania, a zły klucz da się naprawić, zanim studenci go zobaczą.
 
 Gdy studenci sygnalizują niechęć w skali, ten sygnał ma strukturę. W analizie 5 214 211 sesji z pytaniami ćwiczeniowymi prezentowanymi w platformie podręcznikowej kciuki w dół pojawiały się 2,00 razy na 1000 sesji wobec 3,31 kciuków w górę, a ocenę kiedykolwiek otrzymało tylko 22 844 z 809 848 pytań ([[johnson-student-ratings-automatically-generated-questions-2025|Johnson i in., 2025]]). Wzorzec w głosach nie był przypadkowy: pytania wymagające odpowiedzi przysłówkowej zbierały 5,23 kciuka w dół na 1000 wobec 1,76 dla odpowiedzi przymiotnikowej, a ważność zdania (iloraz szans 2,38) i podobieństwo tekstu odpowiedzi (1,64) także przesuwały ocenę. Dostrojona reguła autorów mówiła o około 1,62 niechęci na 1000, gdy obecne były oba sygnały ważności. Wniosek praktyczny jest taki, że oceny studentów są wolnym, ale rzeczywistym kanałem pomiaru: platforma, która usuwa wielokrotnie niechętnie oceniane pytania, zamyka pętlę, a wykładowca testujący kilka pozycji dostaje ten sam sygnał szybciej, pytając, który szczegół wzbudził wątpliwość studenta.
-
 
 Dla studentów generujących własne pytania ćwiczeniowe obowiązuje ta sama zasada na ich poziomie: spróbuj rozwiązać zadanie, sprawdź wyjaśnienie wobec źródeł kursu i przynieś nierozstrzygalne przypadki komuś, kto zna przedmiot. [[study-with-ai|Praktyka uczenia się]], która uczy studentów bezkrytycznego przyjmowania generowanych kluczy, uczy złego nawyku.
 

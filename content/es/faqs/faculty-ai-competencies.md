@@ -1,14 +1,15 @@
 ---
 title: "¿Qué competencias necesita el profesorado en relación con la IA?"
 created: "2026-09-22T18:29:06-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 connected_faqs: [faculty-development-ai, ai-save-instructor-time, top-10-findings-ai-education-instructors]
+connected_podcasts: [orchestrators-not-sages]
 weight: 70
 foundations: [ai-literacy, educational-development, teacher-role, teacher-ai-competency]
 audience: [faculty developers, instructors]
 level: [adult learning]
-source_updated: "2026-11-20T08:06:12-05:00"
+source_updated: "2026-11-28T19:00:00-05:00"
 translation_of: faqs/faculty-ai-competencies
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
@@ -68,11 +69,11 @@ Una encuesta incluso puede predecirse demasiado bien. [[moreira-choez-explainabl
 
 La investigación sobre flujos de trabajo docentes con [[agentic-ai|múltiples agentes]] añade una segunda razón para evaluar en lugar de preguntar: el pensamiento sistémico, las creencias pedagógicas y la [[self-efficacy|autoeficacia]] interactúan en la integración de la IA, así que la misma sesión aterriza de forma distinta en dos docentes con la misma formación disciplinar. Eso aboga por una programación diferenciada y en contra del taller de una sola herramienta para todos, que es lo que ofrecen la mayoría de las instituciones.
 
-La versión barata de la evaluación del desempeño es una tarea, no un instrumento. Pida a cada participante que traiga una tarea, la revise con el modelo durante la sesión y después defienda la revisión ante un colega: qué cambió, qué evalúa ahora, qué ya no se le puede calificar al estudiante. Eso lleva veinte minutos y le dice más que cualquier escala de valoración de final de jornada.
+La versión barata de la evaluación del desempeño es una tarea, no un instrumento. Pida a cada participante que traiga una tarea, la revise con el modelo durante la sesión y después defienda la revisión ante un colega: qué cambió, qué evalúa ahora, qué ya no se le puede calificar al estudiante. Eso lleva veinte minutos y le dice más que cualquier escala de valoración de final de jornada. Una variante de comparación pone a prueba lo mismo con un contraste más marcado: pida a los participantes que planifiquen una lección, haga que el modelo redacte la misma lección y luego pídales que expliquen qué conservaron, cambiaron o rechazaron. [[yip-preservice-lesson-planning-genai-judgement-2026|Yip et al. (2027)]] aplicaron esa secuencia con 18 docentes en formación y encontraron tres patrones estables —tradicionalistas centrados en el docente, colaboradores selectivos y estrategas emergentes— que seguían la experiencia previa y las creencias sobre de quién es la responsabilidad de una lección, no la fluidez con las instrucciones. Dos límites importan si la adopta: la tarea produce evidencia de razonamiento evaluativo pero ningún criterio compartido para juzgarlo, y es un protocolo de entrevista de investigación, no un instrumento validado.
 
 ## Espere que el punto débil sea la integración
 
-La investigación reciente en educación superior pone cifras a dónde es fuerte la competencia del profesorado y dónde se rompe. [[sutedjo-faculty-genai-tpack-21-2026|Una encuesta a 127 docentes de una gran universidad de investigación estadounidense]] con el instrumento [[tpack]]-21 encontró alto el conocimiento [[pedagogy|pedagógico]] del contenido autopercibido (M = 4,70) y el [[tpack|conocimiento del contenido]] cerca del techo (M = 5,15). Los dominios integrados con tecnología eran notablemente más bajos: conocimiento pedagógico tecnológico (M = 2,62), conocimiento tecnológico del contenido (M = 2,75) y TPACK holístico (M = 2,55, el más bajo de siete).
+La investigación reciente en educación superior pone cifras a dónde es fuerte la competencia del profesorado y dónde se rompe. [[sutedjo-faculty-genai-tpack-21-2026|Una encuesta a 127 docentes de una gran universidad de investigación estadounidense]] con el instrumento [[tpack|conocimiento tecnológico, pedagógico]]-21 encontró alto el conocimiento [[pedagogy|pedagógico]] del contenido autopercibido (M = 4,70) y el [[tpack|conocimiento del contenido]] cerca del techo (M = 5,15). Los dominios integrados con tecnología eran notablemente más bajos: conocimiento pedagógico tecnológico (M = 2,62), conocimiento tecnológico del contenido (M = 2,75) y TPACK holístico (M = 2,55, el más bajo de siete).
 
 Lea la brecha correctamente. Son personas que conocen su materia y saben enseñarla, y que no saben cómo hacer que un modelo forme parte de ninguna de las dos cosas. La experiencia en el contenido no predijo el conocimiento de integración de IA generativa (correlaciones de CK r = 0,11 a 0,15, todas no significativas), así que un programa no puede dar por supuesto que el dominio de la materia se transfiere. Tiene que construir la competencia mediante un trabajo deliberado y [[discipline-specific-aied|específico de cada disciplina]].
 
@@ -93,7 +94,7 @@ Las ganancias de calidad no prueban que la práctica se haya interiorizado. Trec
 ## Cubra las partes del rol más allá de la enseñanza
 
 La competencia es también una cuestión institucional, y la mayoría de los marcos responden solo a una parte. [[crompton-faculty-technology-integration-standards-2026|Una investigación basada en el diseño con 114 participantes de 28 instituciones estadounidenses y 11 países]] produjo seis estándares de tecnología para el profesorado que abarcan el rol académico completo: docente, coordinador, líder, investigador, aprendiz y contribuidor.
-La razón por la que sus autores los construyeron es la parte útil. Los marcos existentes ([[tpack]], [[samr-model|SAMR]]) y los estándares para educadores (ISTE, UNESCO, DigCompEdu) se dirigen al profesorado de [[k-12|educación preuniversitaria]] o cubren solo la dimensión de la enseñanza.
+La razón por la que sus autores los construyeron es la parte útil. Los marcos existentes ([[tpack|conocimiento tecnológico, pedagógico]], [[samr-model|SAMR]]) y los estándares para educadores (ISTE, UNESCO, DigCompEdu) se dirigen al profesorado de [[k-12|educación preuniversitaria]] o cubren solo la dimensión de la enseñanza.
 
 Para quien desarrolla al profesorado, eso replantea la petición. Un departamento que pide un taller de IA para su profesorado está preguntando por uno de seis roles. Los coordinadores del mismo departamento toman decisiones a nivel de programa, sus investigadores escriben con estas herramientas y sus líderes aprueban compras. Una sola sesión no puede servir a todos ellos, y fingir lo contrario es la manera en que un programa acaba con alta asistencia y ningún cambio en la práctica.
 
@@ -141,4 +142,4 @@ La resistencia es una carencia de conocimiento que hay que llenar. La aversión 
 
 ## Adónde ir después
 
-El equivalente orientado al estudiantado es [[incorporating-ai-literacy]], y [[ai-literacy-evidence]] cubre la solidez de esa base de evidencia sobre alfabetización. Para el resumen de la investigación orientado al profesorado, véase [[top-10-findings-ai-education-instructors]]; [[teacher-ai-competency|Competencia docente en IA]] y [[educational-development|Desarrollo del profesorado]] contienen el material del marco, y [[course-ai-policy]] es el documento que la mayor parte de este trabajo de desarrollo acaba produciendo.
+El equivalente orientado al estudiantado es [[incorporating-ai-literacy|¿Cómo debería incorporar la alfabetización en IA a mi curso?]], y [[ai-literacy-evidence|¿Qué evidencia existe sobre las intervenciones de alfabetización en IA en la educación superior?]] cubre la solidez de esa base de evidencia sobre alfabetización. Para el resumen de la investigación orientado al profesorado, véase [[top-10-findings-ai-education-instructors|¿Cuáles son los 10 hallazgos principales de la investigación sobre IA en educación que el profesorado debería conocer?]]; [[teacher-ai-competency|Competencia docente en IA]] y [[educational-development|Desarrollo del profesorado]] contienen el material del marco, y [[course-ai-policy|¿Cómo redacto una política de IA para un curso]] es el documento que la mayor parte de este trabajo de desarrollo acaba produciendo.

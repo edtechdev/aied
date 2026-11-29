@@ -95,7 +95,6 @@ Stödsidan har sin egen risk. [[shojaei-genai-dependence-critical-thinking-emplo
 
 Samma logik gäller innan studenterna kommer ut på arbetsmarknaden. [[diener-incentivizing-learning-ai-assisted-work-2026|Diener m.fl. (2026)]] modellerar AI-assistans som en sekvens där färdighet växer genom självständig övning och förfaller när arbetstagare accepterar AI-svar. I deras modell kan nybörjare fastna på låg färdighet och experter förlora färdighet även när utdatans träffsäkerhet förblir hög, och strategiska arbetstagare kan lösa uppgifter självständigt även när AI:n är mer träffsäker, eftersom framtida färdighet har ett värde. Artikeln är teoretisk, inte en intervention, men den skärper kursplanefrågan: schemalägg och belöna självständig övning i stället för att anta att AI-assisterad output bygger förmågan att övervaka arbetet.
 
-
 För programgranskning, skilj på måtten. Kursprestation, påvisad AI-literacy, praktikhandledarens bedömning, anställningsstatus och jobbkvalitet är olika utfall med olika tidshorisonter, och en enda intervention kan inte etablera dem alla. [[ai-literacy-evidence|Sidan om evidensen för AI-literacy]] är den ärliga inventeringen av vad interventionsstudier faktiskt stöder.
 
 ## Möt karriärsoro utan att lova visshet
@@ -128,6 +127,6 @@ Det som hjälper är undersökning i den skala en student kan agera på: vilka u
 
 ## Vart du går härnäst
 
-[[career-development-and-readiness]] är begreppssidan för anställningsbarhet, anpassningsförmåga och arbetsmarknadsevidens, och [[ai-literacy]] täcker vad literacy betyder bortom verktygsoperationer. För att bygga in det i en specifik kurs, se [[incorporating-ai-literacy|att integrera AI-literacy]] och [[faculty-ai-competencies|vilka kompetenser lärare behöver]].
+[[career-development-and-readiness]] är begreppssidan för anställningsbarhet, anpassningsförmåga och arbetsmarknadsevidens, och [[ai-literacy|AI-kompetens]] täcker vad literacy betyder bortom verktygsoperationer. För att bygga in det i en specifik kurs, se [[incorporating-ai-literacy|att integrera AI-literacy]] och [[faculty-ai-competencies|vilka kompetenser lärare behöver]].
 
 För den [[assessment|bedömningsdesign]] som gör stödd och självständig prestation åtskiljbara, se [[redesign-assessment-ai-era|att designa om bedömning i AI-eran]] och [[ai-grading-fairness-reliability|AI-bedömning]]. För hur du hindrar stöd från att bli beroende, se [[reducing-over-reliance|att minska överberoende]].

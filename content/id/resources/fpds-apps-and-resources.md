@@ -44,7 +44,7 @@ judul, AI, aksesibilitas dan pengajaran, dan masing-masing membuka alatnya sendi
 
 Bagian AI memuat empat pelatih percakapan di Playlab: AI Teaching Coach yang memadankan apa yang
 menghambat keberhasilan siswa dengan strategi berbasis bukti, AI Literacy Design Coach yang menyesuaikan
-[[ai-literacy]] pada sebuah mata kuliah, Academic Habits Coach untuk siswa, dan AI-Era Assignment Design
+[[ai-literacy|Literasi AI]] pada sebuah mata kuliah, Academic Habits Coach untuk siswa, dan AI-Era Assignment Design
 Coach, yang juga tersedia sebagai notebook NotebookLM dan lembar kerja non-AI serta memperlakukan tugas
 sebagai soal keseimbangan alih-alih soal dibuat kebal AI. Bagian ini juga memuat mata kuliah Canvas
 berisi materi literasi AI siap pakai, tur AI Petting Zoo mandiri, Gemini Gem untuk merancang modul
@@ -59,7 +59,7 @@ pengajaran daring.
 
 ## Untuk siapa
 
-Dosen dan staf [[educational-development]] di Hillsborough College, serta dosen di tempat lain yang
+Dosen dan staf [[educational-development|pengembangan pendidikan]] di Hillsborough College, serta dosen di tempat lain yang
 mencari contoh kerja situs pengembangan fakultas kecil yang dibangun dari halaman statis sehingga dapat
 disalin alih-alih dibangun ulang.
 

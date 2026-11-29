@@ -5,6 +5,7 @@ updated: "2026-11-07T17:27:43-05:00"
 type: faq
 weight: 60
 audience: [researchers, instructors, instructional designers]
+connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied]
 
 ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
 methods: [research-methods-aied]
@@ -47,7 +48,7 @@ ai_assist:
 
 ## 问一问谁得到好处
 
-[[digital-divide|数字鸿沟]]这个概念把接入、技能和结果三种鸿沟分开，这意味着用一个[[conversational-ai|聊天机器人]]拆掉接入障碍，并不会自动产生[[equity-in-ai-education|公平]]的收益。要为第三种鸿沟做设计。报告子组结果，并检验差异化效果，而不是依赖总体平均值（[[differential-effects-across-learner-groups]]）。
+[[digital-divide|数字鸿沟]]这个概念把接入、技能和结果三种鸿沟分开，这意味着用一个[[conversational-ai|聊天机器人]]拆掉接入障碍，并不会自动产生[[equity-in-ai-education|公平]]的收益。要为第三种鸿沟做设计。报告子组结果，并检验差异化效果，而不是依赖总体平均值（[[differential-effects-across-learner-groups|不同学习者群体间的差异效应]]）。
 
 一项[[adeniranye-ai-integration-nigerian-higher-education-2026|对 45 所尼日利亚大学的比较研究]]（15 所联邦、15 所州立、15 所私立）显示了这些鸿沟如何叠加。总体[[ai-education|AI]]整合程度为中等，M = 4.79（10 分制），范围 1.83-7.83。[[governance|治理]]类型不能预测它（F(2,42) = 1.01, p = 0.372）。机构年龄（β = 0.43, p = 0.016）和位于西南部（β = 0.31, p = 0.029）能。内部能力彼此强化（r = 0.79-0.80），国际合作与产业伙伴关系相互叠加（r = 0.74），作者把这概括为“连接带来连接”。政策框架最弱（M = 4.09；只有 27% 的机构得分在 6 或以上），在正式战略与可操作的[[curriculum-design|课程]]活动之间留下一个缺口。
 
@@ -57,7 +58,7 @@ ai_assist:
 
 把[[inclusive-learning|残障学习者]]纳入设计与评估，对照可及性要求测试真实界面，并提供等效的参与路径和展示学习的路径。技术合规与[[inclusive-learning|包容性教学]]是两场不同的检验，[[accessibility|可及性]]两个都覆盖。
 
-一项与社区学院学生、教师和开发者共同进行的[[ko-hughes-vsd-student-centered-its-2026|价值敏感设计研究]]展示了这在实践中是什么样。它产出了 16 项价值对齐的功能，分布在[[explainable-ai|可解释性]]（E1-E5）、[[human-in-the-loop-ai|人在回路]]控制（H1-H9）和[[privacy]]（P1-P4）之上，并且浮现出的是张力而不是干净的答案：透明与可解释、隐私与教学洞察、学习者[[agency|能动性]]与系统引导的[[scaffolding|脚手架]]。要预期自己得去裁定这些张力，并记下你选了哪一边。
+一项与社区学院学生、教师和开发者共同进行的[[ko-hughes-vsd-student-centered-its-2026|价值敏感设计研究]]展示了这在实践中是什么样。它产出了 16 项价值对齐的功能，分布在[[explainable-ai|可解释性]]（E1-E5）、[[human-in-the-loop-ai|人在回路]]控制（H1-H9）和[[privacy|隐私]]（P1-P4）之上，并且浮现出的是张力而不是干净的答案：透明与可解释、隐私与教学洞察、学习者[[agency|能动性]]与系统引导的[[scaffolding|脚手架]]。要预期自己得去裁定这些张力，并记下你选了哪一边。
 
 ## 决定隐私取舍，并指名谁做决定
 

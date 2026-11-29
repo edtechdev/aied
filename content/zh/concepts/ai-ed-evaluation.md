@@ -30,7 +30,7 @@ connected_articles: [tutor-case-bench-challenging-behaviors-2026, vira-bench-ped
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **人工智能教育评价** — 用来评估[[ai-education|人工智能教育]]工具（基于[[llm]]的导师、[[automated-assessment|自动评分器]]、反馈系统、代理）是否真正起作用的方法、基准与标准之总体 — 不只是看头条准确率，而是看可靠性、[[pedagogy|教学]]质量、效度与真实的学习影响。贯穿知识库研究的一个反复出现的主题是：评价必须是领域特定的、顾及可靠性的，并锚定于人类判断与教育结果，而非单一的聚合准确率数字。
+> **人工智能教育评价** — 用来评估[[ai-education|人工智能教育]]工具（基于[[llm|大语言模型（LLM）]]的导师、[[automated-assessment|自动评分器]]、反馈系统、代理）是否真正起作用的方法、基准与标准之总体 — 不只是看头条准确率，而是看可靠性、[[pedagogy|教学]]质量、效度与真实的学习影响。贯穿知识库研究的一个反复出现的主题是：评价必须是领域特定的、顾及可靠性的，并锚定于人类判断与教育结果，而非单一的聚合准确率数字。
 
 ## 值得思考的问题
 
@@ -39,7 +39,7 @@ connected_articles: [tutor-case-bench-challenging-behaviors-2026, vira-bench-ped
 - 评价必须是领域特定的 — 对一个学科有效的基准可能对另一个学科产生误导。当你看到一个人工智能工具亮眼的基准结果时，你会想核查情境中的什么？
 - 被评判所依据的“基准真值”系统往往是有争议的 — 什么算正确答案或正确分数，随专家与学科而异。这种不确定性如何使信任任何评价变得复杂？
 - 研究表明，基于文本的大语言模型评价者偏袒被明确言语化的行为、低估隐含情境 — 一种“显性线索偏差”。什么样的好教学可能被机器系统性地错过，因为它只寻找显而易见的？
-- 现代评价还权衡环境与基础设施成本 — 能源、硬件 — 而不只是输出质量。[[sustainability]]是否应纳入你对一个人工智能工具价值的判断？
+- 现代评价还权衡环境与基础设施成本 — 能源、硬件 — 而不只是输出质量。[[sustainability|可持续性]]是否应纳入你对一个人工智能工具价值的判断？
 
 ## 引言
 
@@ -63,7 +63,7 @@ connected_articles: [tutor-case-bench-challenging-behaviors-2026, vira-bench-ped
 
 ## 为何评价在人工智能教育中很难
 
-人工智能教育评价之所以困难有若干原因。第一，**可靠性是不够的** — 一个系统可以与评分规则一致却误判教学，正如[[machines-misread-pedagogical-quality|人—机对齐研究]]所示。第二，**基准真值是有争议的** — 什么算“正确”答案、分数或教学动作，本身就是一个随学科与专家而异的判断，见[[ground-truth-reliability-aied|基准真值现代化]]。第三，**教育效度是多维的** — [[assessment-validity]]、[[formative-assessment]]与[[authentic-assessment]]各施加单一准确率指标无法捕捉的标准。最后，**目标一直在移动** — 代理式人工智能与[[multimodal]]模型要求评价框架（[[agentic-ai]]、[[tool-invariant-framework-agentic-ai|工具无关的评估]]），而非复用文本模型基准。评价发现也受同样影响所有 AIED 研究的横贯性限制 — 它们随人工智能改进而过时、依赖可复现性与 FAIR 实践、可能建立在专有系统之上 — 因此评价结果应带着[[limitations-in-aied-research]]中的告诫来读。还有一个新兴维度是**资源可持续性**：本地部署越来越多地报告能耗与硬件需求（例如 VRAM、每次查询的 mWh）与准确率并列 — 见[[shen-sustainable-ai-knowledge-base-cs-education-2026|可持续的本地知识库助手]] — 因此完整的评价要权衡环境与基础设施成本，而不只是输出质量。
+人工智能教育评价之所以困难有若干原因。第一，**可靠性是不够的** — 一个系统可以与评分规则一致却误判教学，正如[[machines-misread-pedagogical-quality|人—机对齐研究]]所示。第二，**基准真值是有争议的** — 什么算“正确”答案、分数或教学动作，本身就是一个随学科与专家而异的判断，见[[ground-truth-reliability-aied|基准真值现代化]]。第三，**教育效度是多维的** — [[assessment-validity|评估效度]]、[[formative-assessment|形式性评估]]与[[authentic-assessment|真实性评估]]各施加单一准确率指标无法捕捉的标准。最后，**目标一直在移动** — 代理式人工智能与[[multimodal|多模态人工智能]]模型要求评价框架（[[agentic-ai|智能体式 AI]]、[[tool-invariant-framework-agentic-ai|工具无关的评估]]），而非复用文本模型基准。评价发现也受同样影响所有 AIED 研究的横贯性限制 — 它们随人工智能改进而过时、依赖可复现性与 FAIR 实践、可能建立在专有系统之上 — 因此评价结果应带着[[limitations-in-aied-research|aIEd 研究的局限]]中的告诫来读。还有一个新兴维度是**资源可持续性**：本地部署越来越多地报告能耗与硬件需求（例如 VRAM、每次查询的 mWh）与准确率并列 — 见[[shen-sustainable-ai-knowledge-base-cs-education-2026|可持续的本地知识库助手]] — 因此完整的评价要权衡环境与基础设施成本，而不只是输出质量。
 
 **可靠性不保证效度。** [[melo-llm-classroom-observation-teach-2026|基于大语言模型的课堂观察的验证]]表明，一个模型在重复评价中可以高度稳定，却仍与专家判断失配，反之与专家对齐良好的模型往往更易变 — 可靠性与准确性解耦，因此单次通过的准确率数字会高估可依赖性。同一研究记录了一种**显性线索偏差**：基于文本的大语言模型评价者偏袒被明确言语化的行为、低估隐含或情境证据（例如，在评分规则允许以宽容缺失的标准给高分时，持续的学生[[self-regulated-learning|自我调节]]），产生系统性而非随机的分歧。这强调测量可靠性是 — 而非替代 — 有效解释的前提，且评价必须包含重复测量稳定性检查以及锚定于专家的准确性。
 
@@ -80,7 +80,7 @@ connected_articles: [tutor-case-bench-challenging-behaviors-2026, vira-bench-ped
 - **复用人类工具来评价大语言模型需要一次潜在结构检查。** [[assessment-latent-structure-human-llm-2026|Strugatski 等人（2026）]]分别为人类与六个多模态大语言模型拟合探索性因子分析：在两个工具上，大语言模型—人类一致性都低于人类—人类基线，且平行分析保留了不同的因子个数（人类五个对大语言模型四个）。
 - **联合评价浮现出单一分数隐藏的权衡。** [[elbench-education-llm-benchmark-2026|Jiang 等人（2026）]]在同一协议下为九个面向教育的模型在能力、安全、基础教育与高阶培养上评分：前六名总体上统计不可区分，却在安全上相差 19.5 分，且安全与基础教育强烈负相关（r = −0.83）。
 - **班级偏斜可使评价指标误导。** [[reflection-level-classification-hungarian-essays-2026|Csibi 及其同事（2026）]]在 1,954 篇匈牙利[[teacher-education|教师教育]]论文中分类反思层级，其中 68% 落在单一层级：一个浅层配置仅在 0.5162 的准确率上就达到 ROC-AUC 0.7131，而班级平衡使每一项指标都下降（不平衡时 0.6672 准确率对平衡时 0.6408）。浅层模型给出最好的聚合分数而变换器更好地处理少数层级，因此所报告的数字应跟随决策实际依赖的表现。
-- **基准与评分者的错误被误当作模型失效。** 对六个广泛使用的[[physics-education|物理]]基准的专家重新评分审计了 250 个被拒绝的题目，把 143 个（57.20%）归因于基准缺陷、95 个（38.00%）归因于评分者错误，只留下 12 个（4.80%）是真正的模型错误，因此所测差距的 95.20% 不能归因于模型。修复题目使 HLE-Physics mean@4 从 47.28% 移到 78.66%，CritPt mean@5 从 32.29% 移到修正后的 87.50%，把一个表面的前沿模型弱点转为接近饱和。该审计论证，一个报告的分数是模型、题库与评分者的联合属性，且专家裁定应先于从基准得出的任何能力主张。（[[frontier-models-physics-benchmark-audit-2026]]）
+- **基准与评分者的错误被误当作模型失效。** 对六个广泛使用的[[physics-education|物理]]基准的专家重新评分审计了 250 个被拒绝的题目，把 143 个（57.20%）归因于基准缺陷、95 个（38.00%）归因于评分者错误，只留下 12 个（4.80%）是真正的模型错误，因此所测差距的 95.20% 不能归因于模型。修复题目使 HLE-Physics mean@4 从 47.28% 移到 78.66%，CritPt mean@5 从 32.29% 移到修正后的 87.50%，把一个表面的前沿模型弱点转为接近饱和。该审计论证，一个报告的分数是模型、题库与评分者的联合属性，且专家裁定应先于从基准得出的任何能力主张。（[[frontier-models-physics-benchmark-audit-2026|Ansari (2026)]]）
 
 被评价系统的速度是进一步的约束。[[ai-tutoring-micro-rct-gcse-science-2026|Harrison 等人（2026）]]直接描述了时间问题：到一项大规模试验设计完成、交付、分析并发表之时，被研究的技术可能已发生实质变化，这恰恰在需要更强证据的时刻把实践推向微弱的观察或使用数据。他们的答案不是接受更弱的设计，而是缩短循环 — 由实践者主导的微随机试验，保留因果对比并在平台演进时重复。
 
@@ -90,19 +90,19 @@ connected_articles: [tutor-case-bench-challenging-behaviors-2026, vira-bench-ped
 
 ## 与相关概念的关联
 
-人工智能教育评价位于知识库的方法与风险之中心。它在[[assessment]]与[[automated-assessment]]之内把[[assessment-validity]]、[[educational-measurement]]与[[benchmark]]操作化。它对人类监督的呼吁连接到[[human-in-the-loop-ai]]与[[teacher-role]]，而它对可靠性的关注连接到[[hallucination-risk]]、[[automated-assessment|置信度感知的人工智能评估]]与[[trust-calibration]]。评价表现与评价学习之间的区分连接到[[genai-performance-vs-learning|表现与学习]]以及[[student-modeling]]；而对教学代理的评价连接到[[intelligent-tutoring]]、[[llm-training-and-fine-tuning]]与[[pedagogical-safety]]。
+人工智能教育评价位于知识库的方法与风险之中心。它在[[assessment|评估]]与[[automated-assessment|自动化评估]]之内把[[assessment-validity|评估效度]]、[[educational-measurement|教育测量]]与[[benchmark|基准]]操作化。它对人类监督的呼吁连接到[[human-in-the-loop-ai|人在回路]]与[[teacher-role|教师角色]]，而它对可靠性的关注连接到[[hallucination-risk|幻觉风险]]、[[automated-assessment|置信度感知的人工智能评估]]与[[trust-calibration|信任校准]]。评价表现与评价学习之间的区分连接到[[genai-performance-vs-learning|表现与学习]]以及[[student-modeling|学习者建模与自适应教学]]；而对教学代理的评价连接到[[intelligent-tutoring|智能辅导]]、[[llm-training-and-fine-tuning|LLM 训练与微调]]与[[pedagogical-safety|教学安全性与心理安全感]]。
 
 ## 评价学习增益
 
-人工智能教育评价的一个中心对象是**学习增益** — 一个人工智能工具所产生的知识或技能的可测量改善（见[[learning-gains]]）。严谨地评价增益要求选择正确的结局测量，因为[[genai-performance-vs-learning|表现与学习相分离]]：人工智能可以抬高即时的、有人工智能协助的任务表现，却让持久的、无辅助的学习不变甚至下降（见[[generative-ai-reduced-study-time-math]]、[[stromberg-generative-ai-learning-penalty-secondary-2026]]）。因此有效的增益评价：
+人工智能教育评价的一个中心对象是**学习增益** — 一个人工智能工具所产生的知识或技能的可测量改善（见[[learning-gains|学习收益]]）。严谨地评价增益要求选择正确的结局测量，因为[[genai-performance-vs-learning|表现与学习相分离]]：人工智能可以抬高即时的、有人工智能协助的任务表现，却让持久的、无辅助的学习不变甚至下降（见[[generative-ai-reduced-study-time-math|Rismanchian (2026)]]、[[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg (2026)]]）。因此有效的增益评价：
 
 - **使用无辅助的、抗人工智能的结局测量。** [[generative-ai-guardrails-harm-learning|护栏证据]]与[[summative-assessment|总结性评估研究]]表明，揭示真实[[learning-gains|学习增益]]的是监考的、闭卷的、无辅助的测量 — 而非有人工智能协助的作业或带回家的作业。
 - **区分有协助的表现与持久的学习。** [[genai-meta-analysis-programming-learning|元分析]]表明，人工智能可以带来巨大的生产力增益而学习增益并不显著（g ≈ 0），因此评价必须两者都报告。
 - **技术世代可能无关紧要，而成本数据缺失。** [[burneo-can-edtech-close-learning-gaps-2026|Burneo 等人（2026）]]把 14 项随机试验汇总到平均 0.125 sd 的学习增益，[[generative-ai|生成式人工智能]]并不优于早先的自适应软件（0.022 sd，SE 0.075），而只有两三篇研究报告了可比的每生成本。
-- **把前测/后测测量与效度检查配对。** [[assessment-validity]]与[[educational-measurement]]为增益测量奠基；[[genai-educational-outcomes-meta-analysis|元分析综述]]跨研究汇总效应量，以确立该领域的增益证据。
-- **按学习者与情境拆分。** 因为[[learning-gains]]随人群、领域与人工智能配置而变，评价应为不同学生子群报告增益（例如按先前能力，如[[drawedumath-vlm-struggling-students-2026|VLM 评价]]就错误状态所揭示的）而非单一聚合值，并应把增益发现连接到[[meta-analysis-systematic-review]]，以把它们置于更广的证据基础中。
+- **把前测/后测测量与效度检查配对。** [[assessment-validity|评估效度]]与[[educational-measurement|教育测量]]为增益测量奠基；[[genai-educational-outcomes-meta-analysis|元分析综述]]跨研究汇总效应量，以确立该领域的增益证据。
+- **按学习者与情境拆分。** 因为[[learning-gains|学习收益]]随人群、领域与人工智能配置而变，评价应为不同学生子群报告增益（例如按先前能力，如[[drawedumath-vlm-struggling-students-2026|VLM 评价]]就错误状态所揭示的）而非单一聚合值，并应把增益发现连接到[[meta-analysis-systematic-review|元分析与系统综述]]，以把它们置于更广的证据基础中。
 
-需要情境条件化的基准：[[zhang-tutormoments-2026|Zhang 等人（2026）]]论证，先前的辅导基准（MathTutorBench、MRBench、LearnLM）奖励协助困境的一侧，或给出欠规范的指导。TutorMoments 改为重放由教师识别的教学决策点，评价导师的帮助对特定学习时刻是否恰当 — [[scaffolding]]对严谨性。
+需要情境条件化的基准：[[zhang-tutormoments-2026|Zhang 等人（2026）]]论证，先前的辅导基准（MathTutorBench、MRBench、LearnLM）奖励协助困境的一侧，或给出欠规范的指导。TutorMoments 改为重放由教师识别的教学决策点，评价导师的帮助对特定学习时刻是否恰当 — [[scaffolding|脚手架]]对严谨性。
 
 - **你选择的指标可能逆转你的结论。** [[zhang-platform-scores-miss-ai-teaching-agents-2026|Zhang 等人（2026）]]在[[medical-education|医学教育]]中评价人工智能教学代理时发现，一个[[edtech-platform|教育平台]]未公开的聚合分数把代理的排序几乎与一个透明的、经专家验证的八维教学质量评分规则（医学知识准确性、教学指导、知识覆盖、角色扮演质量、适应性难度、医学安全、参与度、反馈）相反。平台分数索引学生表现；评分规则索引代理的教学行为 — 选错指标决定了哪些代理被采纳或精炼。他们还发现“以大语言模型为评价者”的宽松度随模型而异（有些过于宽松而无法区分），因此自动评分需要人类校准，且在认知过程维度上最可信。
 - **错误率可能掩盖它意在捕捉的失效。** [[ai-mediated-input-medical-english-asr-2026|Stanchev（2026）]]把一段医学英语段落的语音录音发给四个[[speech-and-voice-technologies|ASR]]服务：两个免费服务返回了参照的 87.96% 与 88.34%，而两个付费服务返回 32.76% 与 55.35% 的预览，因而词错误率为 73.21% 与 48.77%。高错误率来自从未返回的词元而非被听错的词元，因此仅按错误率排名把一项导出限制当成了转写失败。只要自动指标替代学习者所见之物，覆盖率就应与错误率并列出现。

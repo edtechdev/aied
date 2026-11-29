@@ -27,6 +27,8 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [cognitive-offloading, ai-misuse-learning-harm, critical-thinking, agency, metacognition, self-regulated-learning, ai-literacy, trust-calibration, human-in-the-loop-ai, ai-sycophancy, reducing-ai-misuse, theory-development-aied, generative-ai]
 connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-study-time-math, young-people-learning-generative-ai-rapid-review-2026, du-yuan-epistemic-dependence-2026, ai-advice-suppresses-ikt-suspension-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, genai-thoughtless-use-self-directed-learning-2026, stamatoulis-genai-use-patterns-2026, cognitive-washout-ai-skill-decay-2026, ai-overreliance-complex-adaptive-system-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, family-school-autonomy-support-genai-2026, braun-cognitive-dormancy-ai-affordances-2026, jelson-students-chatgpt-essay-writing-2026]
+connected_videos: [cognitive-offloading-vs-surrender]
+connected_podcasts: [cognitive-offloading-and-surrender]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -54,7 +56,7 @@ Aucun des trois n'est la même défaillance que la [[deskilling|déqualification
 
 | Construit | Question centrale | Mécanisme de préjudice typique | Où il est mesuré |
 | --- | --- | --- | --- |
-| [[cognitive-offloading]] | Combien de travail mental est délégué, et cette délégation est-elle calibrée ? | Pratique déplacée : l'apprenant saute la [[desirable-difficulties|friction bénéfique]] qui construit une compétence | Temps de réponse et exactitude en conditions avec outil contre sans outil ; panels de temps de réponse |
+| [[cognitive-offloading|délestage cognitif]] | Combien de travail mental est délégué, et cette délégation est-elle calibrée ? | Pratique déplacée : l'apprenant saute la [[desirable-difficulties|friction bénéfique]] qui construit une compétence | Temps de réponse et exactitude en conditions avec outil contre sans outil ; panels de temps de réponse |
 | [[ai-misuse-learning-harm|Dépendance excessive]] | La délégation est-elle chronique et non calibrée plutôt que stratégique ? | Érosion des compétences, perte de motivation et de sentiment d'efficacité personnelle, dette de littératie | Échelles auto-déclarées, données de journal, performance aux tâches de transfert sans aide |
 | Capitulation cognitive | Le [[evaluative-judgment|jugement évaluatif]] propre à l'apprenant est-il engagé avant que la réponse ne soit acceptée ? | Acceptation non vérifiée de productions fausses, confiance gonflée, perte de la qualité d'auteur | Essais où le conseil de l'IA est correct contre fautif ; comportement de correction et de vérification |
 

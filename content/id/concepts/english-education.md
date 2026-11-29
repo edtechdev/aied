@@ -27,7 +27,7 @@ connected_faqs: [ai-support-reading-comprehension]
 
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*
 
-> **Pendidikan bahasa Inggris** — penerapan AI pada [[teacher-role|pengajaran]] dan pembelajaran bahasa Inggris, khususnya **English for Academic Purposes (EAP)** dan pengajaran bahasa Inggris secara lebih luas (EFL/ESL/L2). Ini untaian [[discipline-specific-aied|khas disiplin]] dalam [[ai-education|AIEd]], berbeda dari [[language-learning]] umum (akuisisi bahasa kedua/asing apa pun) maupun [[writing-education]] (menulis sebagai keterampilan umum): fokusnya bahasa Inggris sebagai bahasa target dan register akademik, dengan pedagogi khasnya — kompetensi komunikatif, penulisan akademik berbasis genre, umpan balik korektif, serta membaca/menulis dalam register akademik — yang membentuk bagaimana AI dirancang, dipakai, dan dievaluasi.
+> **Pendidikan bahasa Inggris** — penerapan AI pada [[teacher-role|pengajaran]] dan pembelajaran bahasa Inggris, khususnya **English for Academic Purposes (EAP)** dan pengajaran bahasa Inggris secara lebih luas (EFL/ESL/L2). Ini untaian [[discipline-specific-aied|khas disiplin]] dalam [[ai-education|AIEd]], berbeda dari [[language-learning|pembelajaran bahasa]] umum (akuisisi bahasa kedua/asing apa pun) maupun [[writing-education|menulis]] (menulis sebagai keterampilan umum): fokusnya bahasa Inggris sebagai bahasa target dan register akademik, dengan pedagogi khasnya — kompetensi komunikatif, penulisan akademik berbasis genre, umpan balik korektif, serta membaca/menulis dalam register akademik — yang membentuk bagaimana AI dirancang, dipakai, dan dievaluasi.
 
 ## Pertanyaan yang Perlu Dipertimbangkan
 
@@ -38,23 +38,23 @@ connected_faqs: [ai-support-reading-comprehension]
 
 ## Pendahuluan
 
-Bahasa Inggris termasuk untaian disiplin paling terdampak AI karena [[llm|LLM]] didominasi bahasa Inggris: model paling kuat dalam menghasilkan, merevisi, dan mengevaluasi teks bahasa Inggris, yang justru menjadi pusat pengajaran EAP dan EFL/ESL. Keunggulan itu menciptakan pedang bermata dua yang khas — [[scaffolding]] kuat untuk bahasa Inggris akademik di satu sisi, dan bias mengakar ke arah bahasa Inggris akademik standar yang dapat meminggirkan pembelajar multibahasa di sisi lain.
+Bahasa Inggris termasuk untaian disiplin paling terdampak AI karena [[llm|LLM]] didominasi bahasa Inggris: model paling kuat dalam menghasilkan, merevisi, dan mengevaluasi teks bahasa Inggris, yang justru menjadi pusat pengajaran EAP dan EFL/ESL. Keunggulan itu menciptakan pedang bermata dua yang khas — [[scaffolding|perancah]] kuat untuk bahasa Inggris akademik di satu sisi, dan bias mengakar ke arah bahasa Inggris akademik standar yang dapat meminggirkan pembelajar multibahasa di sisi lain.
 
 ## Cakupan dan fokus
 
 Konsep ini mengorganisasi [[research-methods-aied|penelitian]] AI dalam **pendidikan bahasa Inggris** — subset pembelajaran bahasa yang bahasa targetnya Inggris (termasuk konteks EFL/ESL/L2) dan registernya akademik (EAP). Tema inti:
 
 - **Bahasa Inggris akademik (EAP):** dukungan AI untuk bahasa Inggris berbasis genre dan khas disiplin dalam penulisan, membaca, dan umpan balik di pendidikan tinggi — berbeda dari pengajaran menulis umum.
-- **Pengajaran bahasa Inggris (EFL/ESL/L2):** [[intelligent-tutoring|tutor AI]], interlokutor, dan alat [[feedback]] bagi pembelajar yang menguasai bahasa Inggris.
-- **[[assessment]] khas bahasa Inggris:** evaluasi dan umpan balik otomatis atas tulisan dan tuturan Inggris, termasuk revisi penulisan EAP dan penilaian penulisan L2.
+- **Pengajaran bahasa Inggris (EFL/ESL/L2):** [[intelligent-tutoring|tutor AI]], interlokutor, dan alat [[feedback|umpan balik]] bagi pembelajar yang menguasai bahasa Inggris.
+- **[[assessment|penilaian]] khas bahasa Inggris:** evaluasi dan umpan balik otomatis atas tulisan dan tuturan Inggris, termasuk revisi penulisan EAP dan penilaian penulisan L2.
 - **[[reading-education|Keterbacaan]] bacaan dan sastra:** [[bird-multimodal-educational-literature-2026|Bird (2026)]] memadukan klasifikasi teks transformer dengan fitur linguistik komputasional untuk mengklasifikasikan sastra Inggris menurut UK Key Stage, dengan F1 0.996 — pelengkap terukur dan berbasis data bagi dukungan membaca EAP berbasis genre dan keselarasan tingkat baca.
 - **Keadilan linguistik:** ketegangan antara dominasi bahasa Inggris dalam AI dan kebutuhan penulis multibahasa serta World Englishes.
 
 ## Bagaimana pendidikan bahasa Inggris berbeda dari Pembelajaran Bahasa
 
-[[language-learning]] adalah payung lebih luas untuk menguasai bahasa kedua/asing apa pun — lisan, tulisan, dan literate — melalui interlokutor AI, alat pelafalan, dan latihan percakapan. Pendidikan bahasa Inggris adalah kasus **khas bahasa Inggris**, dan di dalamnya EAP adalah kasus **khas register**:
+[[language-learning|Pembelajaran bahasa]] adalah payung lebih luas untuk menguasai bahasa kedua/asing apa pun — lisan, tulisan, dan literate — melalui interlokutor AI, alat pelafalan, dan latihan percakapan. Pendidikan bahasa Inggris adalah kasus **khas bahasa Inggris**, dan di dalamnya EAP adalah kasus **khas register**:
 
-| Dimensi | [[language-learning]] | **Pendidikan bahasa Inggris (halaman ini)** |
+| Dimensi | [[language-learning|pembelajaran bahasa]] | **Pendidikan bahasa Inggris (halaman ini)** |
 |-----------|----------------------|-----------------------------------|
 | Bahasa target | L2 apa pun (Prancis, Spanyol, Jepang, …) | Bahasa Inggris khususnya |
 | Fokus | Akuisisi L2 umum: [[speech-and-voice-technologies|dialog lisan]], pelafalan, literasi | Bahasa Inggris sebagai target + register akademik |
@@ -65,12 +65,12 @@ Keduanya banyak tumpang tindih (kebanyakan pembelajaran bahasa Inggris juga akui
 
 ## Bagaimana pendidikan bahasa Inggris berbeda dari Pendidikan Menulis
 
-[[writing-education]] menyangkut menulis sebagai keterampilan kognitif dan retoris umum — di semua bahasa dan disiplin, dari komposisi sampai integritas akademik. Pendidikan bahasa Inggris berfokus khusus pada **bahasa Inggris** dan, di dalam EAP, pada **register akademik**:
+[[writing-education|Menulis]] menyangkut menulis sebagai keterampilan kognitif dan retoris umum — di semua bahasa dan disiplin, dari komposisi sampai integritas akademik. Pendidikan bahasa Inggris berfokus khusus pada **bahasa Inggris** dan, di dalam EAP, pada **register akademik**:
 
-| Dimensi | [[writing-education]] | **Pendidikan bahasa Inggris (halaman ini)** |
+| Dimensi | [[writing-education|menulis]] | **Pendidikan bahasa Inggris (halaman ini)** |
 |-----------|----------------------|-----------------------------------|
 | Cakupan | Menulis umum (bahasa apa pun, genre apa pun) | Bahasa Inggris sebagai target + register akademik |
-| Perhatian khas | Komposisi, revisi, [[agency]], kepengarangan | Genre EAP, register akademik, penulisan L2/EFL, [[feedback-literacy|literasi umpan balik]] dalam bahasa Inggris |
+| Perhatian khas | Komposisi, revisi, [[agency|agensi pembelajar]], kepengarangan | Genre EAP, register akademik, penulisan L2/EFL, [[feedback-literacy|literasi umpan balik]] dalam bahasa Inggris |
 | Sudut penilaian | [[automated-essay-scoring|Penilaian esai otomatis]], umpan balik menulis luas | Penilaian khas Inggris (penulisan EAP, [[peer-assessment|umpan balik sejawat]] EFL, evaluasi penulisan L2) |
 | Sudut keadilan | Bias dalam umpan balik menulis | Bias + ketegangan dominasi Inggris/multibahasa (World Englishes) |
 
@@ -94,7 +94,7 @@ Sintesis Scopus atas 54 studi EFL menempatkan [[limitations-in-aied-research|ket
 - **Manfaatkan kekuatan AI untuk bahasa Inggris akademik secara sengaja.** Karena model paling kuat dalam bahasa Inggris dan bahasa Inggris akademik standar, instruktur EAP dapat memakai AI untuk penulisan berbasis genre, diferensiasi materi bacaan ([[genai-differentiated-eap-reading-materials-2026|materi EAP]]), dan umpan balik revisi — tetapi bingkai AI sebagai mitra penyusunan draf/umpan balik, bukan mesin jawaban.
 - **Lindungi register bahasa Inggris akademik dan [[feedback-literacy|literasi umpan balik]].** [[feedback-literacy-scripts-eap-writing|Revisi penulisan EAP]] menunjukkan umpan balik hanya seproduktif literasi umpan balik pembelajar — ajari siswa menafsirkan, menilai, dan bertindak atas umpan balik AI, serta pakai mekanisme penilai kedua untuk memeriksa kualitas AI.
 - **Amati ketegangan keadilan akibat dominasi bahasa Inggris.** Model memprioritaskan bahasa Inggris akademik standar, meminggirkan World Englishes dan penulis multibahasa ([[genai-linguistic-diversity-academic-writing|World Englishes]], [[marked-pedagogies-linguistic-bias-writing-feedback|Marked Pedagogies]]) — audit umpan balik untuk bias monolingual dan ekspektasi yang diturunkan.
-- **Integrasikan AI secara etis ke dalam EAP.** [[alharbi-ethical-genai-eap-2026|GenAI etis dalam EAP]] menyerukan penggunaan transparan dan bertanggung jawab dalam pengajaran bahasa Inggris di [[higher-ed]] yang menjaga integritas akademik.
+- **Integrasikan AI secara etis ke dalam EAP.** [[alharbi-ethical-genai-eap-2026|GenAI etis dalam EAP]] menyerukan penggunaan transparan dan bertanggung jawab dalam pengajaran bahasa Inggris di [[higher-ed|pendidikan tinggi]] yang menjaga integritas akademik.
 - **Harapkan adopsi yang hati-hati dan mengutamakan persiapan.** [[li-language-educators-genai-review-2026|Tinjauan sistematis atas 23 studi]] (Li et al. 2026) menemukan pendidik bahasa paling menghargai [[generative-ai|GenAI]] untuk persiapan di balik layar — perencanaan pelajaran, pembuatan materi, dukungan/umpan balik penulisan — sementara ragu memakainya langsung di kelas, dengan kekhawatiran utama pada [[academic-integrity|integritas akademik]] (plagiarisme dan [[assessment-validity|validitas penilaian]]). Adopsi dibentuk faktor identitas profesional, [[pedagogy|pedagogis]], teknis, [[governance|institusional]], dan integritas; celah kompetensi memetakan ke episteme (kapabilitas/batas AI), techne ([[prompt-engineering|rekayasa prompt]], desain tugas/penilaian ber-AI, deteksi teks buatan AI), dan phronesis (pertimbangan [[ethics|etis]], bias/privasi) — jadi instruktur EAP/EFL perlu membangunnya secara sengaja dan merencanakan penerapan "layanan pendukung dahulu, kelas kemudian".
 - **Diferensiasikan menurut kemahiran dan kebutuhan.** [[ai-vs-human-assessment-efl-tpck-2026|Penilaian EFL]] dan penelitian tutoring adaptif mendukung penyesuaian dukungan dan evaluasi AI dengan tingkat pembelajar alih-alih satu ukuran untuk semua.
 

@@ -33,7 +33,7 @@ connected_articles: [cefa-ai-learner-support-review-2026, mata-sustaining-ai-ena
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **学生支持与成功（Student Support and Success）** — 机构层面帮助学生留校、进步并完成学业的工作：**学业指导（advising）、行政协助、外展触达、转介分流，以及稀缺支持资源的配置**。本页关注的是机构对学生*做了什么*，而不是一门课程内部发生了什么。[[higher-ed|高等教育]] 是本页所处行业的上位概念，[[student-experience]] 涵盖 AI 如何落在学生自身的体验上，而 [[learning-gains]] 衡量学习是否真正发生。本知识库最具辨识度的发现是：AI 支持能可靠地推动**任务完成**——一种有明确时间、二元、由学生掌控且机构可观察的行为——而对**坚持就读、学分与毕业**几乎毫无影响。区分这两类结果正是本页的主旨。
+> **学生支持与成功（Student Support and Success）** — 机构层面帮助学生留校、进步并完成学业的工作：**学业指导（advising）、行政协助、外展触达、转介分流，以及稀缺支持资源的配置**。本页关注的是机构对学生*做了什么*，而不是一门课程内部发生了什么。[[higher-ed|高等教育]] 是本页所处行业的上位概念，[[student-experience|学生体验]] 涵盖 AI 如何落在学生自身的体验上，而 [[learning-gains|学习收益]] 衡量学习是否真正发生。本知识库最具辨识度的发现是：AI 支持能可靠地推动**任务完成**——一种有明确时间、二元、由学生掌控且机构可观察的行为——而对**坚持就读、学分与毕业**几乎毫无影响。区分这两类结果正是本页的主旨。
 
 ## 值得思考的问题
 
@@ -71,7 +71,7 @@ AI 支持渠道所取代的东西，值得同样的核算。在四项研究中�
 
 ## 从预测到支持
 
-风险预测——早期预警系统、流失模型、高风险分类器——在本知识库中属于 **[[learning-analytics]]** 范畴，本页把 *predictive analytics*（预测性分析）视作同一件事。建模工作相当可观：有监督分类器从学业表现、人口统计与注册记录中识别出在退学之前的学生（[[at-risk-students-ml-prediction|Gheisari 与 Salarian（2026）]]）；一个双层框架把 Codeforces 行为日志（n = 1,816）与来自十所大学的心理画像问卷数据结合，预测竞赛编程中的流失（[[predicting-attrition-competitive-programming|Alam 等（2026）]]）；一个联邦架构在不共享原始学生数据的前提下跨机构预测表现与流失，在 OULAD 上达到 AUC = 0.918，而集中式为 0.925（[[villegas-ch-federated-explainable-learning-analytics-2026|Villegas-Ch 等（2026）]]）。一个精准教育愿景把这一逻辑延伸到学生数字孪生与"预防性学生成功"（[[precision-education-student-digital-twins-2026|Han 等（2026）]]）。
+风险预测——早期预警系统、流失模型、高风险分类器——在本知识库中属于 **[[learning-analytics|学习分析]]** 范畴，本页把 *predictive analytics*（预测性分析）视作同一件事。建模工作相当可观：有监督分类器从学业表现、人口统计与注册记录中识别出在退学之前的学生（[[at-risk-students-ml-prediction|Gheisari 与 Salarian（2026）]]）；一个双层框架把 Codeforces 行为日志（n = 1,816）与来自十所大学的心理画像问卷数据结合，预测竞赛编程中的流失（[[predicting-attrition-competitive-programming|Alam 等（2026）]]）；一个联邦架构在不共享原始学生数据的前提下跨机构预测表现与流失，在 OULAD 上达到 AUC = 0.918，而集中式为 0.925（[[villegas-ch-federated-explainable-learning-analytics-2026|Villegas-Ch 等（2026）]]）。一个精准教育愿景把这一逻辑延伸到学生数字孪生与"预防性学生成功"（[[precision-education-student-digital-twins-2026|Han 等（2026）]]）。
 
 属于*此处*的是评分之后的那一步：**支持分配**。两项发现为它划定了边界。第一，排序与校准的分裂——联邦风险模型在分布偏移下保持了 AUC，校准却显著退化，因此一个仍能正确排序学生的模型，可能对每个学生需要帮助的可能性判断错误。第二，使能因素研究：一项针对学习分析到干预环节的国际德尔菲法与 AHP/SNAP 分析识别出七个使能因素，并将**机构战略取向**排为最高（优先级 0.2072），且对其他因素影响最大（PageRank 0.2430），把瓶颈定位在机构规划而非模型上（[[learning-analytics-to-educational-interventions-2026|Svetec、Divjak 与 Kadoić（2026）]]）。把 14,003 条学生记录行为聚类为六种画像并映射到推荐学习对象，正是这一发现所指向的推荐层（[[najem-behavioral-clustering-adaptive-learning-recommendation-2026|Najem 等（2026）]]）。
 
@@ -97,11 +97,11 @@ AI 支持渠道所取代的东西，值得同样的核算。在四项研究中�
 
 ## 机构条件
 
-在本文献中，可持续性是一种组织属性，而非技术属性。CSUN 项目之所以存续四年，是因为渠道由机构集中拥有，由本科生研究办公室与注册主任办公室共同监督，并由一位专职沟通专家撰写以保持一致的语态。它的定向能力退化同样出于组织原因：由于学生数据未集中化，一条助学金提醒需要由一个办公室识别未申报者、再由另一个办公室传递子集，这种摩擦的负担大到使定向活动从 AY2018-19 占全部活动的 36% 下降到 AY2022-23 的 6%。工作放在哪里、数据归谁所有、跨单位协调能否持续，决定了一个支持系统实际能做什么——这正是本页把 [[change-management]]、[[governance]] 与 [[educational-policy-ai]] 作为维度，而非把部署当作 IT 决策的原因。
+在本文献中，可持续性是一种组织属性，而非技术属性。CSUN 项目之所以存续四年，是因为渠道由机构集中拥有，由本科生研究办公室与注册主任办公室共同监督，并由一位专职沟通专家撰写以保持一致的语态。它的定向能力退化同样出于组织原因：由于学生数据未集中化，一条助学金提醒需要由一个办公室识别未申报者、再由另一个办公室传递子集，这种摩擦的负担大到使定向活动从 AY2018-19 占全部活动的 36% 下降到 AY2022-23 的 6%。工作放在哪里、数据归谁所有、跨单位协调能否持续，决定了一个支持系统实际能做什么——这正是本页把 [[change-management|变革管理]]、[[governance|AI 治理]] 与 [[educational-policy-ai|教育人工智能政策]] 作为维度，而非把部署当作 IT 决策的原因。
 
 ## 关联概念之间的连接
 
-学生支持与 [[student-experience]] 相连，后者是面向学生的那一面——同样的技术，从学生视角而非机构视角看到；并与 [[help-seeking]] 相连，即真正需要支持的学生实际获得支持的机制；外展与课程专属助手都是在降低开口求助的成本。[[learning-analytics]] 拥有支撑分配工作的预测，[[student-modeling]] 与 [[knowledge-tracing]] 是其下的模型，[[recommender-systems-and-learning-paths]] 是推荐层。它通过校园心理健康与预防系统与 [[well-being]] 相连，通过完成之后的结果与 [[career-development-and-readiness]] 相连，通过依据评分行动的风险与 [[equity-in-ai-education]] 和 [[privacy]] 相连，并通过决定这一切能否持续的角色与流程与 [[administrator]]、[[stakeholders]] 和 [[change-management]] 相连。[[learning-gains]] 是相邻的度量节点：本页的结果是行政性的而非教学性的，二者并不同步移动。
+学生支持与 [[student-experience|学生体验]] 相连，后者是面向学生的那一面——同样的技术，从学生视角而非机构视角看到；并与 [[help-seeking|求助行为（Help-Seeking）]] 相连，即真正需要支持的学生实际获得支持的机制；外展与课程专属助手都是在降低开口求助的成本。[[learning-analytics|学习分析]] 拥有支撑分配工作的预测，[[student-modeling|学习者建模与自适应教学]] 与 [[knowledge-tracing|知识追踪]] 是其下的模型，[[recommender-systems-and-learning-paths|推荐系统与学习路径]] 是推荐层。它通过校园心理健康与预防系统与 [[well-being|幸福感（Well-Being）]] 相连，通过完成之后的结果与 [[career-development-and-readiness|职业发展与就绪度]] 相连，通过依据评分行动的风险与 [[equity-in-ai-education|公平性]] 和 [[privacy|隐私]] 相连，并通过决定这一切能否持续的角色与流程与 [[administrator|管理者]]、[[stakeholders|利益相关者]] 和 [[change-management|变革管理]] 相连。[[learning-gains|学习收益]] 是相邻的度量节点：本页的结果是行政性的而非教学性的，二者并不同步移动。
 
 ## 常见误解
 

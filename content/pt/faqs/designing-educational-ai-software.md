@@ -1,15 +1,16 @@
 ---
 title: "Quais são as melhores práticas e dicas para desenhar software de IA educacional eficaz?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-11-08T04:14:23-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 type: faq
 connected_faqs: [developing-ai-tutor, designing-ai-into-learning, making-ai-better-at-supporting-learning]
+connected_podcasts: [friction-is-your-friend]
 weight: 64
 foundations: [learning-design]
 ethics: [accessibility, equity-in-ai-education, pedagogical-safety]
 technology: [edtech-platform]
 translation_of: faqs/designing-educational-ai-software
-source_updated: "2026-11-04T09:40:00-05:00"
+source_updated: "2026-11-20T07:39:42-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -33,7 +34,7 @@ A resposta é mais estreita do que a maioria das especificações de produto pre
 
 **1.** Anote o que o sistema decide e o que um professor decide. Essa fronteira se torna a arquitetura.
 
-**2.** Avalie a interação de múltiplos turnos e sensível à disciplina contra o [[curriculum-design|currículo]] real, não prompts únicos contra uma rubrica genérica de segurança.
+**2.** Avalie a interação de múltiplos turnos e sensível à disciplina contra o [[curriculum-design|currículo]] real, não prompts únicos contra uma [[rubrics|rubrica]] genérica de segurança.
 
 **3.** Ancora as respostas em conteúdo aprovado, e mantenha o componente de verificação separado do conversacional.
 
@@ -47,7 +48,7 @@ A resposta é mais estreita do que a maioria das especificações de produto pre
 
 [[reichert-human-centered-llm-chatbot-design-teachers-2026|O estudo de design participativo de Reichert e colegas]] com seis professores do ensino médio corrige a suposição de que a IA educacional deve ser um agente autônomo. Convidados a prototipar [[conversational-ai|chatbots]] de sala de aula em papel, todos os professores descreveram um especialista delimitado ao longo de duas dimensões. Fronteiras de autoridade mantinham os professores no controle, porque a responsabilidade pela aprendizagem e pela segurança dos estudantes não pode ser delegada. Fronteiras de expertise refletiam a falta de conhecimento contextual da IA sobre estudantes individuais, a dinâmica da sala de aula e as normas institucionais.
 
-A arquitetura que eles esboçaram tinha quatro componentes (escopo do conteúdo, apresentação do conteúdo, adaptação ao estudante, supervisão do [[teacher-role|professor]]) sobre três camadas protetoras: fronteiras de domínio que restringem o escopo, filtragem de conteúdo que viabiliza [[personalized-learning|personalização]] segura, e substituição pelo professor para casos ambíguos. A delegação era seletiva. Mapeada nos nove eventos de instrução de Gagné, os professores acolheram a IA para apresentar conteúdo, fornecer problemas de prática e oferecer [[formative-assessment|avaliação]] formativa e [[feedback]], e recusaram-na para definir objetivos ou conduzir [[summative-assessment|avaliação]] somativa, isto é, a [[assessment|avaliação]] de resultados.
+A arquitetura que eles esboçaram tinha quatro componentes (escopo do conteúdo, apresentação do conteúdo, adaptação ao estudante, supervisão do [[teacher-role|professor]]) sobre três camadas protetoras: fronteiras de domínio que restringem o escopo, filtragem de conteúdo que viabiliza [[personalized-learning|personalização]] segura, e substituição pelo professor para casos ambíguos. A delegação era seletiva. Mapeada nos nove eventos de instrução de Gagné, os professores acolheram a IA para apresentar conteúdo, fornecer problemas de prática e oferecer [[formative-assessment|avaliação]] formativa e [[feedback|retroalimentação]], e recusaram-na para definir objetivos ou conduzir [[summative-assessment|avaliação]] somativa, isto é, a [[assessment|avaliação]] de resultados.
 
 Dois padrões pertencem à mesma especificação: alinhe o sistema a objetivos de aprendizagem explícitos, e ajuste-o para respostas gentis mas corretas em vez de concordância com quem está digitando. Um tutor que lisonjeia uma resposta errada ensinou ao estudante que a resposta estava certa.
 
@@ -57,7 +58,7 @@ Um detalhe é barato agora e caro depois: esses professores queriam transparênc
 
 A síntese de [[pedagogical-safety|Segurança Pedagógica]] argumenta que o teste de segurança convencional é insuficiente para a educação. Um sistema pode evitar conteúdo tóxico e ainda causar dano ao revelar respostas em excesso, reforçar [[misconceptions|concepções errôneas]], suprimir a reflexão, promover a dependência ou se desviar dos objetivos instrucionais.
 
-O [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] [[benchmark]] coloca números nisso. Em todos os modelos testados, de modelos abertos de 3.8B ao GPT-5-mini, o dano [[pedagogy|pedagógico]] foi universal, a escala não melhorou a segurança de forma confiável, e as taxas de falha escalaram de 17,7% em interações de turno único para 77,8% em conversas de múltiplos turnos. Os padrões de violação variavam por matéria. Sua taxonomia de 11 dimensões e 48 sub-riscos cobre categorias cognitivas, epistêmicas, [[metacognition|metacognitivas]], [[motivation|motivacional]]-afetivas, de desenvolvimento e de equidade, e de alinhamento instrucional, e funciona tanto como lista de verificação de design quanto como suíte de testes.
+O [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] [[benchmark|ponto de referência]] coloca números nisso. Em todos os modelos testados, de modelos abertos de 3.8B ao GPT-5-mini, o dano [[pedagogy|pedagógico]] foi universal, a escala não melhorou a segurança de forma confiável, e as taxas de falha escalaram de 17,7% em interações de turno único para 77,8% em conversas de múltiplos turnos. Os padrões de violação variavam por matéria. Sua taxonomia de 11 dimensões e 48 sub-riscos cobre categorias cognitivas, epistêmicas, [[metacognition|metacognitivas]], [[motivation|motivacional]]-afetivas, de desenvolvimento e de equidade, e de alinhamento instrucional, e funciona tanto como lista de verificação de design quanto como suíte de testes.
 
 Leia o número do escalonamento como uma afirmação sobre o seu plano de testes. Um tutor que passa mil sondagens de turno único pode falhar quatro conversas em cinco quando um estudante contesta ou pergunta uma terceira vez. Construa o arranjo de múltiplos turnos antes da demonstração.
 
@@ -75,17 +76,17 @@ Mantenha a rubrica e as instruções fora da janela de contexto controlada pelo 
 
 ## Faça scaffolding do trabalho em vez de completá-lo
 
-Um sistema que responde encerra o pensamento que foi comprado para apoiar. Duas peças pertencem ao chamado: um portão de tentativa, para que nenhuma produção apareça antes de o estudante se comprometer com algo, e um [[human-in-the-loop-ai|caminho de escalonamento humano]] com destino nomeado, que para um produto de sala de aula significa o professor, em um formato sobre o qual um professor possa agir. O [[scaffolding]] e o padrão [[socratic-method|socrático]] são as versões de produto do que um plano de aula faz à mão; [[developing-ai-tutor]] cobre diagnóstico, escadas de dicas e feedback em detalhe.
+Um sistema que responde encerra o pensamento que foi comprado para apoiar. Duas peças pertencem ao chamado: um portão de tentativa, para que nenhuma produção apareça antes de o estudante se comprometer com algo, e um [[human-in-the-loop-ai|caminho de escalonamento humano]] com destino nomeado, que para um produto de sala de aula significa o professor, em um formato sobre o qual um professor possa agir. O [[scaffolding|andaime]] e o padrão [[socratic-method|socrático]] são as versões de produto do que um plano de aula faz à mão; [[developing-ai-tutor|Quais são as melhores práticas para desenvolver um tutor de IA eficaz?]] cobre diagnóstico, escadas de dicas e feedback em detalhe.
 
 ## Coloque acessibilidade e equidade na especificação
 
-Os requisitos de acessibilidade são concretos o suficiente para um sprint: operabilidade por teclado, compatibilidade com leitores de tela, legendas e transcrições, contraste adequado, alternativas textuais utilizáveis e compatibilidade com [[ai-technologies|tecnologias]] assistivas. Recursos de acessibilidade gerados por IA ainda precisam de verificação de qualidade. Veja [[accessibility]].
+Os requisitos de acessibilidade são concretos o suficiente para um sprint: operabilidade por teclado, compatibilidade com leitores de tela, legendas e transcrições, contraste adequado, alternativas textuais utilizáveis e compatibilidade com [[ai-technologies|tecnologias]] assistivas. Recursos de acessibilidade gerados por IA ainda precisam de verificação de qualidade. Veja [[accessibility|acessibilidade]].
 
-Os testes de equidade devem examinar todo o pipeline e desagregar o comportamento por idioma, deficiência, cultura e outras características relevantes dos aprendizes, em vez de confiar na acurácia agregada. Um sistema que pontua bem na média e mal para um grupo enviou a falha para esse grupo. Veja [[bias-mitigation]] e [[equity-in-ai-education|Equidade]].
+Os testes de equidade devem examinar todo o pipeline e desagregar o comportamento por idioma, deficiência, cultura e outras características relevantes dos aprendizes, em vez de confiar na acurácia agregada. Um sistema que pontua bem na média e mal para um grupo enviou a falha para esse grupo. Veja [[bias-mitigation|mitigação de viés]] e [[equity-in-ai-education|Equidade]].
 
 ## Projete com as pessoas que vão usá-lo
 
-[[ko-hughes-vsd-student-centered-its-2026|Ko e Hughes]] aplicaram design sensível a valores a um [[intelligent-tutoring|sistema de tutoria inteligente]] com estudantes e instrutores de faculdades comunitárias, um grupo historicamente deixado de fora do design de plataformas de aprendizagem. Eles encontraram tensões de valor a administrar em vez de resolver: transparência versus interpretabilidade, [[privacy|privacidade]] versus insight instrucional, e [[agency|autonomia do estudante]] versus [[scaffolding]] guiado pelo sistema. Os estudantes preferiam explicações colaborativas e humanizadas à transparência crua do modelo, e o protótipo codificou 16 recursos alinhados a valores em controles de [[explainable-ai|IA explicável]], humano no circuito e privacidade.
+[[ko-hughes-vsd-student-centered-its-2026|Ko e Hughes]] aplicaram design sensível a valores a um [[intelligent-tutoring|sistema de tutoria inteligente]] com estudantes e instrutores de faculdades comunitárias, um grupo historicamente deixado de fora do design de plataformas de aprendizagem. Eles encontraram tensões de valor a administrar em vez de resolver: transparência versus interpretabilidade, [[privacy|privacidade]] versus insight instrucional, e [[agency|autonomia do estudante]] versus [[scaffolding|andaime]] guiado pelo sistema. Os estudantes preferiam explicações colaborativas e humanizadas à transparência crua do modelo, e o protótipo codificou 16 recursos alinhados a valores em controles de [[explainable-ai|IA explicável]], humano no circuito e privacidade.
 
 [[wang-teacher-ai-co-design-review-2026|A revisão de Wang, Liu e Islam]] de 28 estudos empíricos acrescenta um vocabulário para escolher ferramentas. A [[generative-ai|IA generativa]] é usada principalmente para planejamento de aulas, geração de prompts e ideação criativa, com a IA atuando como assistente ou geradora de conteúdo muito mais frequentemente do que como codesenhista, e quatro affordances — eficiência, responsividade, [[creativity|criatividade]] e [[equity-in-ai-education|equidade]] — que os professores podem usar para julgar qual ferramenta se encaixa em qual problema de design.
 
@@ -129,4 +130,4 @@ Acessibilidade é um ticket posterior. Ela fica na especificação ou se torna u
 
 ## Para onde ir em seguida
 
-[[developing-ai-tutor]] cobre a construção, e [[designing-ai-into-learning]] cobre os padrões pedagógicos em torno dela. Para saber se a coisa funciona depois de implantada, veja [[checking-whether-educational-ai-works]]; para os conceitos de segurança por trás do plano de testes, [[pedagogical-safety]] e [[hallucination-risk]]; para o contexto de compras, [[legal-issues-and-risks]].
+[[developing-ai-tutor|Quais são as melhores práticas para desenvolver um tutor de IA eficaz?]] cobre a construção, e [[designing-ai-into-learning|como a IA deve ser incorporada ao desenho da experiência de aprendizagem?]] cobre os padrões pedagógicos em torno dela. Para saber se a coisa funciona depois de implantada, veja [[checking-whether-educational-ai-works|como sabemos que uma IA educacional está funcionando corretamente,]]; para os conceitos de segurança por trás do plano de testes, [[pedagogical-safety|segurança pedagógica]] e [[hallucination-risk|risco de alucinação]]; para o contexto de compras, [[legal-issues-and-risks|questões]].

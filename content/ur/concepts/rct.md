@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-11-24"
     agent: hermes-agent
 connected_concepts: [research-methods-aied, ai-ed-evaluation, educational-measurement, generative-ai, higher-ed, ai-education, student-support-and-success]
-connected_articles: [roy-aila-lesson-planning-teacher-choices-2026, generative-ai-education-productivity-gaps, genai-can-harm-teaching-rct-2026, access-not-enough-ai-tutoring-2026, ai-tutoring-micro-rct-gcse-science-2026, studentbench-ai-human-tutoring-gre-2026, liu-course-integrated-ai-tutoring-rct-2026, barcaui-chatgpt-cognitive-crutch-knowledge-retention-2025]
+connected_articles: [roy-aila-lesson-planning-teacher-choices-2026, generative-ai-education-productivity-gaps, genai-can-harm-teaching-rct-2026, access-not-enough-ai-tutoring-2026, ai-tutoring-micro-rct-gcse-science-2026, studentbench-ai-human-tutoring-gre-2026, liu-course-integrated-ai-tutoring-rct-2026, barcaui-chatgpt-cognitive-crutch-knowledge-retention-2025, polanco-dewitte-curriculum-tailoring-premium-2025]
 ---
 
 *انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔*
@@ -65,7 +65,7 @@ connected_articles: [roy-aila-lesson-planning-teacher-choices-2026, generative-a
 - **طاقتیں:** مضبوط ترین سببی استنباط؛ صاف نتیجے کی پیمائش؛ اثر کے حجم کے اندازے کی حمایت؛ بے ترتیب تفویض کے ذریعے خلل ڈالنے والے عوامل کا توازن۔
 - **حدود:** مہنگا اور سست؛ مصنوعی ماحول ماحولیاتی اعتبار کم کر سکتا ہے؛ AI اوزار آزمائشوں کے چلنے سے تیز بدلتے ہیں؛ چھوٹے نمونے اکثر معنوی اثرات کی تشخیص کے لیے کم طاقت رکھتے ہیں؛ کنٹرول گروہ سے ممکنہ طور پر فائدہ مند AI روکنے پر اخلاقی پابندیاں۔ ان میں سے دو حدیں شکل بدل لیتی ہیں جب تفویض کلسٹر شدہ ہو: مؤثر نمونہ طلبہ کی تعداد کے بجائے *کلسٹروں* کی تعداد بن جاتا ہے، چنانچہ آزمائش سرشماری سے بڑی اور اس پیمانے سے پتلی ہو سکتی ہے — Liu et al. کے 2,379 طلبہ 34 استاد-سطح کلسٹروں پر ٹکے ہیں — اور جب قبولیت رضاکارانہ اور کم ہو تو intent-to-treat اندازہ اس بات کا جواب دیتا ہے کہ اوزار پیش کرنے نے نتائج بدلے یا نہیں، نہ کہ استعمال کرنے نے بدلے یا نہیں۔
 
-تعلیم میں AI میں تجرباتی ڈیزائن کی مزید مکمل بحث کے لیے — بشمول یہ کہ RCT کب موزوں ہے اور کب نیم-تجرباتی، سروے یا کمپیوٹیشنل ڈیزائن — [[research-methods-aied]] دیکھیں۔
+تعلیم میں AI میں تجرباتی ڈیزائن کی مزید مکمل بحث کے لیے — بشمول یہ کہ RCT کب موزوں ہے اور کب نیم-تجرباتی، سروے یا کمپیوٹیشنل ڈیزائن — [[research-methods-aied|AIED میں تحقیقی طریقے]] دیکھیں۔
 
 ## عام غلط فہمیاں
 

@@ -33,7 +33,7 @@ connected_articles: [civic-education-ai-lesson-plans, nkalanga-digital-borders-c
 
 - Ketika seorang siswa bertanya kepada [[generative-ai|chatbot]] apakah sebuah kebijakan konstitusional, apa yang perlu mereka ketahui untuk menilai jawabannya?
 - Apakah prosa yang lancar dan tampak bersumber membuat penalaran publik lebih sulit, atau hanya lebih cepat?
-- Jika seorang pembelajar menggunakan AI untuk menyusun draf kesaksian bagi sidang lokal, apakah kepengarangannya termasuk [[academic-integrity]] atau termasuk pendidikan kewargaan?
+- Jika seorang pembelajar menggunakan AI untuk menyusun draf kesaksian bagi sidang lokal, apakah kepengarangannya termasuk [[academic-integrity|integritas akademik]] atau termasuk pendidikan kewargaan?
 - Literasi media mengajarkan siswa menganalisis pesan. Apa yang harus ditambahkan sebelum itu cukup bagi kewargaan?
 
 ## Pendahuluan

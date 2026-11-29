@@ -18,7 +18,7 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [llm, generative-ai, hallucination-risk, knowledge-graph, edtech-platform, intelligent-tutoring, llm-training-and-fine-tuning, pedagogical-safety, k-12, higher-ed, ai-technologies]
-connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedback-implementation-2026, roy-aila-lesson-planning-teacher-choices-2026, eduguard-safe-rag-llm-tutor, eduzone-llm-safety-k12, retrieval-augmented-tutoring-algorithm-kite, structrag-diagram-reasoning-ai-tutoring, book-level-synthetic-textbook-organization, veriforge-narrative-drafting-scaffolding-2026, pchl-he-framework-genai-content-creation-2026, algorag-rag-theoretical-cs-education-2026, course-specific-rag-help-seeking-higher-ed-2026, wiki-llm-indexing-ml-classes-2026, on-premises-rag-tutoring-business-education-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, ai-multifactorial-virology-lab-teaching-2026]
+connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedback-implementation-2026, roy-aila-lesson-planning-teacher-choices-2026, eduguard-safe-rag-llm-tutor, eduzone-llm-safety-k12, retrieval-augmented-tutoring-algorithm-kite, structrag-diagram-reasoning-ai-tutoring, book-level-synthetic-textbook-organization, veriforge-narrative-drafting-scaffolding-2026, pchl-he-framework-genai-content-creation-2026, algorag-rag-theoretical-cs-education-2026, course-specific-rag-help-seeking-higher-ed-2026, wiki-llm-indexing-ml-classes-2026, on-premises-rag-tutoring-business-education-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, ai-multifactorial-virology-lab-teaching-2026, henriksen-rucai-local-first-teaching-assistant-2026, yan-domain-grounded-heritage-chatbot-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -40,7 +40,7 @@ connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedb
 ## 교육에서 RAG가 쓰이는 방식
 
 - **표기 인식을 갖춘 도메인 특정 검색:** [[algorag-rag-theoretical-cs-education-2026|AlgoRAG]]는 이론적 [[cs-education|컴퓨터 과학]] 강좌를 위해 교과서, 강의 슬라이드 847장, 풀이된 연습문제 312개, 풀이된 증명 템플릿 156개, 복잡도 워크시트 89개를 색인화하고, 수학적 개체 인식과 표기 인식 재순위화를 더했습니다. 240초 시간 제한 안에 교수자가 작성한 시험문제 179문을 모두 답했으며(평균 38.0초), BLEU-4 = 0.0000과 0.7620의 루브릭 점수를 산출했는데, 이는 이 아키텍처의 가치와 그것을 판단하는 데 쓰이는 지표의 한계를 모두 보여 줍니다.
-- **환각 감소:** [[eduguard-safe-rag-llm-tutor|EduGuard]]와 [[eduzone-llm-safety-k12|EduZone]]은 RAG를 사용하여 AI 튜터 응답을 검증된 교육 콘텐츠에 근거 짓게 하여 [[hallucination-risk]]를 줄입니다.
+- **환각 감소:** [[eduguard-safe-rag-llm-tutor|EduGuard]]와 [[eduzone-llm-safety-k12|EduZone]]은 RAG를 사용하여 AI 튜터 응답을 검증된 교육 콘텐츠에 근거 짓게 하여 [[hallucination-risk|환각 위험]]를 줄입니다.
 
 - **안내는 다이얼이고, 근거성은 선호를 얻지 못합니다.** [[levonian-safe-relevant-generative-chats-math-its-2025|Levonian 등(2025)]]은 교육자와 설계자 9명에게 RAG로 답한 수학 질문을 세 가지 프롬프트 안내 수준에 걸쳐 순위 매기게 했습니다. 낮은 안내 응답은 높은 안내보다 쌍대 선호에서 63.8%로 더 선호되었는데, 높은 안내가 가장 근거 있다고 인식되었음에도(0-2 척도에서 평균 0.90) 그랬습니다. 검색 문서 관련성은 인지된 근거성과 상관했지만(r = 0.56, p < 0.001) 선호와는 유의한 관계가 없었습니다. 근거 짓기는 튜터가 말하는 것을 형성하지, 학생이 그것을 선호하는지를 형성하지 않습니다.
 
@@ -60,7 +60,7 @@ connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedb
 
 ## RAG 대 파인튜닝
 
-RAG는 [[llm]] 파인튜닝과 보완적 역할을 합니다. 검색은 재훈련 없이 최신의 도메인 특정 근거를 제공하는 반면, 파인튜닝은 [[pedagogy|교수법적]] 행동을 내장합니다. 이 지식베이스의 연구는 두 접근과 그 결합을 모두 탐구합니다.
+RAG는 [[llm|대규모 언어 모델]] 파인튜닝과 보완적 역할을 합니다. 검색은 재훈련 없이 최신의 도메인 특정 근거를 제공하는 반면, 파인튜닝은 [[pedagogy|교수법적]] 행동을 내장합니다. 이 지식베이스의 연구는 두 접근과 그 결합을 모두 탐구합니다.
 
 ## 흔한 오해
 

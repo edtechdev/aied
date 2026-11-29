@@ -35,7 +35,7 @@ connected_articles: [motibo-digital-storytelling-robots-motivation-2026, robobud
 
 ## 들어가며
 
-스토리텔링은 [[motivation]], [[student-engagement]], 그리고 학습의 [[constructivist]] [[learning-theories|이론]]에 뿌리를 둡니다. 그것은 [[language-learning]], [[creativity]], [[social-emotional-learning]], 그리고 이해력을 지원합니다. AI 시대에 [[llm|LLM 기반]] 및 로봇 매개 스토리텔링은 학습자와 [[agentic-ai|AI 에이전트]]가 함께 이야기를 만드는 공동 창작과, 학습자에게 반응하는 상호작용 서사를 가능하게 합니다.
+스토리텔링은 [[motivation|동기]], [[student-engagement|학생 참여]], 그리고 학습의 [[constructivist|구성주의]] [[learning-theories|이론]]에 뿌리를 둡니다. 그것은 [[language-learning|언어 학습]], [[creativity|창의성]], [[social-emotional-learning|사회정서학습]], 그리고 이해력을 지원합니다. AI 시대에 [[llm|LLM 기반]] 및 로봇 매개 스토리텔링은 학습자와 [[agentic-ai|AI 에이전트]]가 함께 이야기를 만드는 공동 창작과, 학습자에게 반응하는 상호작용 서사를 가능하게 합니다.
 
 ## 스토리텔링이 지식 기반의 연구에 나타나는 방식
 
@@ -44,14 +44,14 @@ connected_articles: [motibo-digital-storytelling-robots-motivation-2026, robobud
 - **참여 이득에는 크기가 있고, 동기는 따라오지 않았습니다.** MotiBo는 행동적·인지적 참여에서 종이와 파워포인트보다 27.06%와 30.00% 앞섰고(둘 다 p < .05), 내재적 동기는 20.21% 올랐지만 유의성에 이르지 못했습니다(p = .07). 참여는 움직였고 동기는 역치를 넘지 못했으며, 5일 준실험은 학습 결과를 측정하지 않았습니다([[motibo-digital-storytelling-robots-motivation-2026|Fung & Lui, 2026]]).
 
 - **공동 창의적 서사 HRI:** [[icub-humanoid-storytelling-llm-hri-2025|iCub 서사 연구]]는 맥락에 적합한 상호작용을 위한 생성 모델을 통합하여, 인간-로봇 간 이야기의 공동 창작을 탐구합니다.
-- **서사와 창의성:** 스토리텔링은 [[creativity]]와 [[language-learning|언어]] 발달을 지원하며, [[k-12]] 환경에서 동기와 참여를 높이는 데 사용됩니다.
-- **AI에 대한 균형추로서의 디지털 스토리텔링:** [[generative-ai|생성형 AI]]가 부상하면서, 디지털 스토리텔링은 AI가 결여한 정서적·문화적·서사적 역량을 위한 수단으로 새롭게 조명됩니다. 예술·[[design-education|디자인 교육]]의 [[project-based-learning|프로젝트 기반 학습]] 모델에서, 학생들은 지역 문화유산을 92점의 디지털 스토리텔링 작품에 걸친 [[multimodal]] 서사로 번역하여, 스토리텔링이 AI 시대에 인간의 창의성을 어떻게 유지하는지를 보여주었습니다.
+- **서사와 창의성:** 스토리텔링은 [[creativity|창의성]]와 [[language-learning|언어]] 발달을 지원하며, [[k-12]] 환경에서 동기와 참여를 높이는 데 사용됩니다.
+- **AI에 대한 균형추로서의 디지털 스토리텔링:** [[generative-ai|생성형 AI]]가 부상하면서, 디지털 스토리텔링은 AI가 결여한 정서적·문화적·서사적 역량을 위한 수단으로 새롭게 조명됩니다. 예술·[[design-education|디자인 교육]]의 [[project-based-learning|프로젝트 기반 학습]] 모델에서, 학생들은 지역 문화유산을 92점의 디지털 스토리텔링 작품에 걸친 [[multimodal|멀티모달 AI]] 서사로 번역하여, 스토리텔링이 AI 시대에 인간의 창의성을 어떻게 유지하는지를 보여주었습니다.
 
-- **생성된 서사는 만들기 쉽고 일관성을 유지하기 어렵습니다.** STEM 학생 22명을 대상으로 AI 생성 상호작용 픽션은 서사 명료성(M = 4.11)과 길이(M = 4.14)에서 좋은 평가를 받았지만, 참여는 중립적 중간점(M = 3.08)에 머물렀고 이야기 내용의 일관성이 가장 약했습니다(M = 2.92)([[ai-generated-interactive-fiction-education-2026]]). 공동 창작은 이야기가 제 역할을 해야 하는 층위에서 그 약점을 물려받습니다.
+- **생성된 서사는 만들기 쉽고 일관성을 유지하기 어렵습니다.** STEM 학생 22명을 대상으로 AI 생성 상호작용 픽션은 서사 명료성(M = 4.11)과 길이(M = 4.14)에서 좋은 평가를 받았지만, 참여는 중립적 중간점(M = 3.08)에 머물렀고 이야기 내용의 일관성이 가장 약했습니다(M = 2.92)([[ai-generated-interactive-fiction-education-2026|Rogosch and Schrader, 2026]]). 공동 창작은 이야기가 제 역할을 해야 하는 층위에서 그 약점을 물려받습니다.
 
 - **이야기는 평가의 틀이지, 단지 산출물의 목적지가 아닙니다.** 터키의 한 유치원에서 22명의 어린이가 모든 이미지 프롬프트를 작성하는 교사와 함께 그림책을 만들었습니다. 생성된 이미지에 대한 그들의 판단은 이야기 적합성에 관한 것이었습니다. 네 후보 중 어느 것을 반이 남길지, "조종사 같은" 추가 사물이 어울리는지, 요청한 꽃이 빠져서 그 이미지가 못생겼는지 — 그리고 "안경을 쓴 나비는 있을 수 없어" 같은 개연성 판단과 나란히 놓였습니다([[konca-preschool-genai-storytelling-ai-literacy-2026|Konca & Yigit-Gencten, 2026]]). 스토리텔링은 반이 산출물을 특징별로 점검할 이유를 주었으며, 그것이 도구에 대한 그들의 추론을 비로소 가시화한 것입니다.
 
-스토리텔링은 [[student-engagement]], [[motivation]], [[creativity]], [[educational-robotics]], [[language-learning]], [[social-emotional-learning]], 그리고 [[educational-robotics]]와 연결됩니다.
+스토리텔링은 [[student-engagement|학생 참여]], [[motivation|동기]], [[creativity|창의성]], [[educational-robotics|교육에서의 로봇]], [[language-learning|언어 학습]], [[social-emotional-learning|사회정서학습]], 그리고 [[educational-robotics|교육에서의 로봇]]와 연결됩니다.
 
 ## 흔한 오해
 

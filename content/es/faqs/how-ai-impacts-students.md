@@ -50,7 +50,7 @@ El apoyo personalizado, inmediato y de bajo riesgo puede elevar la [[motivation|
 
 ## Quédese con el paso que intenta aprender
 
-La IA invita a la [[cognitive-offloading|descarga cognitiva]], que significa entregar el razonamiento que se suponía que usted debía practicar. El caso más claro es un [[rct|ensayo aleatorizado]] de campo en el que un [[intelligent-tutoring|tutor de IA]] sin restricciones mejoró el rendimiento en la práctica y redujo el rendimiento posterior en el examen ([[ai-misuse-learning-harm]]). Usted mejora en la tarea tutelada y no mejora en lo que mide el examen. El uso excesivo también puede desgastar la [[metacognition|metacognición]] y el [[self-regulated-learning|aprendizaje autorregulado]], así que pierde la capacidad de saber si sabe algo.
+La IA invita a la [[cognitive-offloading|descarga cognitiva]], que significa entregar el razonamiento que se suponía que usted debía practicar. El caso más claro es un [[rct|ensayo aleatorizado]] de campo en el que un [[intelligent-tutoring|tutor de IA]] sin restricciones mejoró el rendimiento en la práctica y redujo el rendimiento posterior en el examen ([[ai-misuse-learning-harm|mal uso de la IA]]). Usted mejora en la tarea tutelada y no mejora en lo que mide el examen. El uso excesivo también puede desgastar la [[metacognition|metacognición]] y el [[self-regulated-learning|aprendizaje autorregulado]], así que pierde la capacidad de saber si sabe algo.
 
 Una síntesis de 2026 de 72 estudios en [[cs-education|educación en informática]] le pone cifras. La [[generative-ai|IA generativa]] elevó de forma consistente la finalización a corto plazo y redujo el tiempo en la tarea en 36 estudios. Las ganancias "no se transfieren al rendimiento independiente" en 21. El beneficio dependía del [[prior-knowledge|conocimiento previo]]: los estudiantes bien preparados convirtieron la ayuda en habilidad duradera, y los estudiantes mal preparados la usaron como muleta que eliminaba el [[productive-failure|fracaso productivo]], lo que amplió las brechas de competencia dentro de una misma aula ([[kumar-genai-computing-education-systematic-review-2026|Kumar et al., revisión sistemática]]).
 
@@ -84,7 +84,7 @@ El lado emocional también puede ser bueno. En un estudio [[qualitative-research
 
 ## En qué se equivocan los estudiantes sobre la IA y su propio aprendizaje
 
-**Una entrega mejor significa que aprendió más.** La síntesis sobre educación en informática encontró que la finalización a corto plazo subía en 36 estudios mientras las ganancias no se transferían en 21 ([[kumar-genai-computing-education-systematic-review-2026|Kumar et al., revisión sistemática]]), y el [[rct|ensayo aleatorizado]] de campo encontró que la práctica mejoraba mientras el rendimiento posterior en el examen caía ([[ai-misuse-learning-harm]]). El documento y el aprendizaje son dos productos, y solo uno se califica.
+**Una entrega mejor significa que aprendió más.** La síntesis sobre educación en informática encontró que la finalización a corto plazo subía en 36 estudios mientras las ganancias no se transferían en 21 ([[kumar-genai-computing-education-systematic-review-2026|Kumar et al., revisión sistemática]]), y el [[rct|ensayo aleatorizado]] de campo encontró que la práctica mejoraba mientras el rendimiento posterior en el examen caía ([[ai-misuse-learning-harm|mal uso de la IA]]). El documento y el aprendizaje son dos productos, y solo uno se califica.
 
 **Usarla más arreglará su ansiedad ante ella.** La ansiedad correlacionaba con menor motivación y menor regulación emocional, mientras que la duración del uso diario no predecía casi nada (r = 0,053), así que más horas no son la palanca ([[zhang-ai-anxiety-academic-motivation-emotion-2026|Zhang et al., ansiedad ante la IA y motivación académica]]). La palanca en ese estudio es la regulación emocional y el apoyo metacognitivo.
 
@@ -94,13 +94,13 @@ El lado emocional también puede ser bueno. En un estudio [[qualitative-research
 
 ## Lo que le van a decir sus amigos
 
-**"Es solo una herramienta, como una calculadora."** Una calculadora elimina aritmética que usted ya aprendió. El [[rct|ensayo aleatorizado]] y la síntesis describen una herramienta que puede eliminar razonamiento que usted todavía no ha aprendido, y por eso el mismo uso deja a un estudiante más fuerte y a otro más débil ([[ai-misuse-learning-harm]], [[kumar-genai-computing-education-systematic-review-2026|Kumar et al., revisión sistemática]]).
+**"Es solo una herramienta, como una calculadora."** Una calculadora elimina aritmética que usted ya aprendió. El [[rct|ensayo aleatorizado]] y la síntesis describen una herramienta que puede eliminar razonamiento que usted todavía no ha aprendido, y por eso el mismo uso deja a un estudiante más fuerte y a otro más débil ([[ai-misuse-learning-harm|mal uso de la IA]], [[kumar-genai-computing-education-systematic-review-2026|Kumar et al., revisión sistemática]]).
 
 **"Solo la uso para editar, así que no cuenta."** Editar es legítimo en muchos cursos, y también es el uso que más fácilmente se detecta, lo cual es un argumento para declararlo. Lo que cuenta lo fija su curso, así que consiga la respuesta por escrito.
 
 **"Si lo dejo, me quedaré atrás."** Las ganancias a corto plazo son reales y la transferencia es la parte débil ([[kumar-genai-computing-education-systematic-review-2026|Kumar et al., revisión sistemática]]). Quedarse atrás se mide por lo que usted puede hacer en una sala sin la herramienta, que es donde ocurren el examen, la práctica y la entrevista.
 
-**"Mis notas están bien, así que no pasa nada."** Las notas son una medida de rendimiento, y la brecha entre rendimiento y aprendizaje es exactamente el caso en el que parecen estar bien ([[ai-misuse-learning-harm]]). Si quiere saber si aprendió algo, pregúntese qué podría hacer sin la herramienta.
+**"Mis notas están bien, así que no pasa nada."** Las notas son una medida de rendimiento, y la brecha entre rendimiento y aprendizaje es exactamente el caso en el que parecen estar bien ([[ai-misuse-learning-harm|mal uso de la IA]]). Si quiere saber si aprendió algo, pregúntese qué podría hacer sin la herramienta.
 
 ## Qué hacer esta semana
 

@@ -46,4 +46,4 @@ Il repository è con licenza MIT e liberamente clonabile, ma non è uno strument
 
 ## Concetti collegati
 
-[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design]], [[intelligent-tutoring]]
+[[adaptive-learning|Apprendimento adattivo]], [[knowledge-graph|grafo della conoscenza]], [[assessment|valutazione]], [[personalized-learning|apprendimento personalizzato]], [[learning-analytics|analitiche dell'apprendimento]], [[curriculum-design|progettazione curricolare]], [[intelligent-tutoring|tutoraggio intelligente]]

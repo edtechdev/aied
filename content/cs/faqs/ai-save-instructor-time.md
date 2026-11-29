@@ -6,10 +6,10 @@ weight: 78
 foundations: [ai-literacy, educational-development, teacher-role]
 assessment: [ai-feedback-quality]
 audience: [instructors, faculty developers]
-updated: "2026-11-15T16:24:30-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 type: faq
 translation_of: faqs/ai-save-instructor-time
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-21T11:03:45-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ Je čtvrtek večer osmého týdne. Tři přípravy na hodinu mají být hotové 
 
 Oba dva popisujete stejný nástroj. Šetří čas při tvorbě materiálu, který jste stejně chtěli upravovat, a bere čas, když ho namíříte na úsudek o konkrétním studentovi. Zda se úspora stane vaší, závisí na rozhodnutí, které většina vyučujících nikdy neudělá: k čemu uvolněné hodiny jsou.
 
-Podstatné pro poradu: předejte první návrh a ponechte si úsudek. Přípravy na hodiny, řešené příklady, diskusní otázky, položky [[formative-assessment|formativního]] kvízu, alternativní vysvětlení, znění rubrik a rutinní administrativní text je práce, kterou umíte specifikovat, zkontrolovat a opravit. Cíle, konečné známky a jakékoli rozhodnutí o konkrétním studentovi zůstávají u vás. Pojmenujte, co uvolněná hodina kupuje, protože důkazy o úspoře času jsou důkazy o tom, kam čas jde.
+Podstatné pro poradu: předejte první návrh a ponechte si úsudek. Přípravy na hodiny, řešené příklady, diskusní otázky, položky [[formative-assessment|formativního]] kvízu, alternativní vysvětlení, znění [[rubrics|rubrik]] a rutinní administrativní text je práce, kterou umíte specifikovat, zkontrolovat a opravit. Cíle, konečné známky a jakékoli rozhodnutí o konkrétním studentovi zůstávají u vás. Pojmenujte, co uvolněná hodina kupuje, protože důkazy o úspoře času jsou důkazy o tom, kam čas jde.
 
 ## Stručně
 
@@ -47,6 +47,8 @@ Druhý datový soubor v téže práci, více než 104 000 zpráv od více než 1
 
 To je přerozdělení, ne snížení: co získáte od [[generative-ai|generativní AI]], je rozdíl mezi prázdnou stránkou a návrhem natolik konkrétním, že se s ním dá hádat.
 
+Dva pokusy, v nichž učitelé volili, zda nástroj použijí, převádějí stejné zjištění na minuty. Napříč 68 anglickými středními školami klesl čas přípravy na hodinu pro přírodovědu v ročnících 7 a 8 z 81,5 na 56,2 minuty týdně, tedy úspora 25,3 minuty, bez zjištěné ztráty kvality ([[roy-chatgpt-lesson-preparation-nfer-2024|Roy et al., 2024]]). Dávka byla malá a zmenšovala se: nástroj pokryl 39 % vybraných hodin v prvních pěti týdnech a 29 % v druhém pětitýdenním bloku. Pokus s nástrojem Aila na základních školách našel čas plánování 2,51 hodiny týdně proti 3,32, tedy o pětinu méně, u nástroje, který dosáhl 7 % hodin a během semestru klesal ([[roy-aila-lesson-planning-teacher-choices-2026|Roy et al., 2026]]).
+
 ## Přiřaďte úkol tomu, co nástroj umí dobře
 
 Kvalita je nerovnoměrná ve vzorci dost stabilním na to, aby se s ním dalo plánovat. Slepí posuzovatelé preferovali AI verze závěrů hodin a výstupních lístků v 59,7 % případů před materiály navrženými odborníky a AI materiál pro obsah střední školy v 59,2 % případů. Úspora také roste tam, kde je vaše jistota nejnižší: výuka mimo vlastní obor je případ s nejširší mezerou mezi tím, co vám nástroj podá, a tím, co byste napsali sami.
@@ -54,6 +56,8 @@ Kvalita je nerovnoměrná ve vzorci dost stabilním na to, aby se s ním dalo pl
 Dvě kategorie jdou opačně. U materiálu pro první stupeň byli lidé preferováni v asi 65 % případů kvůli přiměřenosti vývojové úrovni. Cílené [[scaffolding|scaffolding]] pro [[multilingual-learning|vícejazyčné]] [[learners|studenty]] a studenty ve [[special-education|speciálním vzdělávání]] přišlo neutrální, ne špatné, což je horší, než to zní, protože neutrální scaffolding je takové, které stavíte od začátku.
 
 Test, který to předpoví, než na to strávíte večer: umíte specifikaci vyslovit natolik přesně, abyste výstup zkontrolovali? Výstupní lístek k jednomu cíli ano. Zda odstavec sedí konkrétní devítileté dívce, která čte o dva roky za svou třídou, ne.
+
+Školení je případ, který oba efekty čistě odděluje. V pokusu se třemi rameny snížil přístup k ChatGPT čas přípravy o 34 % a předchozí školení ho snížilo o dalších 21 %, zatímco dodatečné školení nepřineslo žádný další zisk ve slepých hodnoceních kvality ([[appel-genai-teacher-lesson-preparation-experiment-2026|Appel et al., 2026]]). Rychlejší a lepší se rozešly: vyškolená strategie byla rychlejší, aniž by byla lepší.
 
 ## Dejte uvolněné hodině cíl
 
@@ -65,11 +69,11 @@ Výhrada je ta věta, kterou si nesete na poradu. Spodní kvartil nevykázal ž�
 
 ## Měřte úsporu, neciťte ji
 
-Úspora času je tvrzení, ve kterém se vyučující nejspolehlivěji mýlí sami o sobě. Ve třech předregistrovaných studiích s 2 691 účastníky lidé podceňovali, jak často AI používají, a přeceňovali čas a úsilí, které jim ušetřila; úkoly označovali za rychlejší a snazší, zatímco objektivní měření neukázala rozdíl. Použití nástroje dřív v sezení předpovídalo jeho větší použití později, takže se chyba sčítá uvnitř jednoho odpoledne ([[efficiency-gain-illusion-ai-overreliance]]).
+Úspora času je tvrzení, ve kterém se vyučující nejspolehlivěji mýlí sami o sobě. Ve třech předregistrovaných studiích s 2 691 účastníky lidé podceňovali, jak často AI používají, a přeceňovali čas a úsilí, které jim ušetřila; úkoly označovali za rychlejší a snazší, zatímco objektivní měření neukázala rozdíl. Použití nástroje dřív v sezení předpovídalo jeho větší použití později, takže se chyba sčítá uvnitř jednoho odpoledne ([[efficiency-gain-illusion-ai-overreliance|Yu, 2026]]).
 
 Pomáhá [[metacognition|metakognitivní]] kalibrace a její levná verze je záznam. Dva týdny si u tří opakujících se úkolů poznamenávejte časy začátku a konce, u jednoho s nástrojem a u dvou bez něj. Čekejte jeden úkol s velkou skutečnou úsporou, několik s žádnou a pár takových, kde nástroj přidal krok kontroly, který zisk snědl.
 
-Úsilí a schopnost se také rozcházejí. Studie s opakovaným měřením u 13 vysokoškolských učitelů zjistila, že přístup k AI snížil vnímanou kognitivní náročnost [[learning-design|návrhu výuky]] z mediánu 6,33 na 3,33 (p = 0,004), zatímco trénink [[prompt-engineering|promptování]] navrstvený navrch kvalitu návrhů nezlepšil ([[pishtari-teacher-ai-training-learning-design-2026]]). Méně vypětí ve čtvrtek večer je skutečný přínos. Není to důkaz, že se návrhy zlepšily.
+Úsilí a schopnost se také rozcházejí. Studie s opakovaným měřením u 13 vysokoškolských učitelů zjistila, že přístup k AI snížil vnímanou kognitivní náročnost [[learning-design|návrhu výuky]] z mediánu 6,33 na 3,33 (p = 0,004), zatímco trénink [[prompt-engineering|promptování]] navrstvený navrch kvalitu návrhů nezlepšil ([[pishtari-teacher-ai-training-learning-design-2026|Pishtari, 2026]]). Méně vypětí ve čtvrtek večer je skutečný přínos. Není to důkaz, že se návrhy zlepšily.
 
 ## Nechte si cíle a konečné známky
 

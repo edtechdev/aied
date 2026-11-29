@@ -1,8 +1,9 @@
 ---
 title: "강좌 AI 정책을 어떻게 작성하고 학생들에게 어떻게 전달합니까?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-11-15T15:45:28-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
+connected_podcasts: [design-dont-detect]
 weight: 70
 type: faq
 foundations: [academic-integrity, framing-ai-use-for-students, reducing-ai-misuse]
@@ -14,7 +15,7 @@ level: [higher ed, secondary]
 methods: [qualitative-research]
 institutions: [educational-policy-ai]
 translation_of: faqs/course-ai-policy
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:49:27-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -144,7 +145,7 @@ Chirikov가 발견한 상당한 학문 분야별·과제별 차이는 모든 사
 
 **"학생들은 그냥 숨길 것입니다."** 어떤 학생은 그럴 것이고, 설계 질문은 여러분의 규칙이 어떤 학생을 유혹하는가입니다. 억제는 탐지기의 원시 적발률이 아니라 숨긴 사용과 정당한 작업 사이의 **식별력**을 통해 작동합니다. 민감도를 높였을 때 새로운 위양성이 새로운 진양성보다 많이 생기면, **더 강한 감시가 은폐를 상대적으로 더 매력적으로 만들 수 있습니다**. 정직한 학생이 숨긴 사용자보다 더 빨리 불이익을 받기 때문입니다. 허용과 공개는 별개의 지렛대입니다. 허용은 수용 가능한 사용의 경계를 옮기고, 공개는 가시성을 바꿉니다. 여러분의 과제가 은폐하고 싶은 유혹이 가장 큰 학생을 어디로 끌어당기는지 진단하고, 그 학생을 위해 설계하십시오.
 
-**"탐지할 수 없는 도구를 금지하고 싶지는 않습니다."** 그러실 필요가 없습니다. 금지는 감시, 공개를 조건으로 한 허용, 재설계와 함께 네 가지 설계 대응 가운데 하나입니다. 재설계는 과제가 보상하는 것을 바꾸며, 루브릭이 여전히 주로 최종 산출물을 채점한다면 겉모습만 바꾸는 일이 됩니다. [[teaching-intro-ai-course-redesign-bill-of-rights-2026|Pisan (2026)]]은 그 수준들을 명시적으로 보여 줍니다. [[cs-education|입문 프로그래밍]] 강좌에서는 AI가 배제됩니다. 첫 반복문을 외주화하면 가르치는 대상이 사라지기 때문입니다. 자료구조 과목의 프로젝트에서는 장려되고(Copilot 허용), 필기 시험에서는 배제됩니다. 고학년 시스템 과목에서는 학습과 복습 보조로 쓰이며, AI 강좌 자체에서는 **필수**이고, 그곳에서는 하나의 경계가 무게의 대부분을 지고 있었습니다. 모델이 코드를 써도 되고, 성찰은 학생 자신의 목소리로 써야 합니다. 시험은 전면 폐지되었고, 평가는 모델이 조용히 대신 써 줄 수 없는 작업으로 옮겨졌습니다.
+**"탐지할 수 없는 도구를 금지하고 싶지는 않습니다."** 그러실 필요가 없습니다. 금지는 감시, 공개를 조건으로 한 허용, 재설계와 함께 네 가지 설계 대응 가운데 하나입니다. 재설계는 과제가 보상하는 것을 바꾸며, [[rubrics|루브릭]]이 여전히 주로 최종 산출물을 채점한다면 겉모습만 바꾸는 일이 됩니다. [[teaching-intro-ai-course-redesign-bill-of-rights-2026|Pisan (2026)]]은 그 수준들을 명시적으로 보여 줍니다. [[cs-education|입문 프로그래밍]] 강좌에서는 AI가 배제됩니다. 첫 반복문을 외주화하면 가르치는 대상이 사라지기 때문입니다. 자료구조 과목의 프로젝트에서는 장려되고(Copilot 허용), 필기 시험에서는 배제됩니다. 고학년 시스템 과목에서는 학습과 복습 보조로 쓰이며, AI 강좌 자체에서는 **필수**이고, 그곳에서는 하나의 경계가 무게의 대부분을 지고 있었습니다. 모델이 코드를 써도 되고, 성찰은 학생 자신의 목소리로 써야 합니다. 시험은 전면 폐지되었고, 평가는 모델이 조용히 대신 써 줄 수 없는 작업으로 옮겨졌습니다.
 
 **"우리 기관 정책이 이미 이것을 다룹니다."** 생각보다 적습니다. 간극은 양방향으로 나타납니다. 강의계획서의 92%가 명시적 지침을 제시하고, 현장 규칙은 기관 지침에서 벗어나며, 두 수준을 모두 확인할 수 있었던 기관은 47곳뿐이었습니다. 조달, 데이터, 검토 주기는 [[institutional-ai-policy|기관 AI 정책을 어떻게 쓰고 시행합니까?]]의 몫이지만, 교실 수준의 번역은 여러분의 몫입니다. Nash and Burriss는 기관이 교사가 수용할 뿐 아니라 저항할 수 있는 역량을 갖추게 해야 한다고 결론짓습니다. 교수자가 뒤처진 사람으로 규정되지 않고 특정 AI 사용을 거절할 수 있게 하는 지침과 [[educational-development|전문성 개발]]이 필요합니다. 그들의 참가자들이 지닌 기술 결정론은 그들 자신의 [[pedagogy|교수법]]적 신념과 모순되었습니다. 기관 정책은 여러분의 판단을 덮어 주는 것이 아닙니다.
 
@@ -164,4 +165,4 @@ Chirikov가 발견한 상당한 학문 분야별·과제별 차이는 모든 사
 
 ## 다음으로 갈 곳
 
-거버넌스, 데이터 정책, 조달, 검토 주기는 [[institutional-ai-policy|기관 AI 정책을 어떻게 쓰고 시행합니까?]]의 몫이고, 기관과 교육구가 명령하는 규칙은 [[educational-policy-ai|교육 AI 정책]]와 [[governance|거버넌스]]에 있습니다. 성적이 여전히 방어 가능한 추론을 뒷받침하도록 과제를 다시 세우는 일은 [[redesign-assessment-ai-era]]에, 시행 논증은 [[reduce-ai-cheating]]에, 탐지기 결정은 [[should-we-use-ai-detectors]]에, 표기 체계는 [[ai-assessment-scale-reform]]에 있습니다.
+거버넌스, 데이터 정책, 조달, 검토 주기는 [[institutional-ai-policy|기관 AI 정책을 어떻게 쓰고 시행합니까?]]의 몫이고, 기관과 교육구가 명령하는 규칙은 [[educational-policy-ai|교육 AI 정책]]와 [[governance|거버넌스]]에 있습니다. 성적이 여전히 방어 가능한 추론을 뒷받침하도록 과제를 다시 세우는 일은 [[redesign-assessment-ai-era|평가를 어떻게 재설계하면 성적이 학생이 알고 있거나 할 수 있는 것에 대해 여전히 방어 가능한 무언가를 말해 줄 수 있습니까?]]에, 시행 논증은 [[reduce-ai-cheating|제 강좌에서 AI 부정행위를 줄이려면 어떻게 해야 합니까?]]에, 탐지기 결정은 [[should-we-use-ai-detectors|AI 탐지기를 사용해야 할까요?]]에, 표기 체계는 [[ai-assessment-scale-reform|Perkins et al. (2026)]]에 있습니다.

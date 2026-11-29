@@ -27,7 +27,7 @@ ai_assist:
 
 Muhtemelen elinizde yıllardır işleyen ve artık savunamayacağınız işler getiren bir ödev var. Not A diyor; ürünün büyük kısmı aracın olabilir. Ya da bir öğrenci, kontrol edemeyeceğiniz gerekçelerle düşük bir nota itiraz ediyor, ya da programınız değerlendirme politikasını yeniden yazıyor ve gelecek dönem dersinizde neyin değişmesi gerektiğini size soruyor.
 
-Kısa yanıt: notun neyin kanıtı olması gerektiğine karar verin, ödevde öğrencinin araç olmadan tamamladığı en az bir adım bulundurun ve rubriğin yalnızca ürünün değil akıl yürütmenin de karşılığını ödemesini sağlayın. İkinci ve üçüncü adımı atlayan bir yeniden tasarım, işin nasıl üretildiğini değiştirir ama notun neyi destekleyebileceğini değiştirmez.
+Kısa yanıt: notun neyin kanıtı olması gerektiğine karar verin, ödevde öğrencinin araç olmadan tamamladığı en az bir adım bulundurun ve [[rubrics|rubriğin]] yalnızca ürünün değil akıl yürütmenin de karşılığını ödemesini sağlayın. İkinci ve üçüncü adımı atlayan bir yeniden tasarım, işin nasıl üretildiğini değiştirir ama notun neyi destekleyebileceğini değiştirmez.
 
 ## Kısa özet
 
@@ -43,7 +43,7 @@ Kısa yanıt: notun neyin kanıtı olması gerektiğine karar verin, ödevde ö�
 
 ## Notun neyin kanıtı olduğuna karar verin
 
-Notun hangi yetkinliği temsil etmesi gerektiğini açıkça belirterek başlayın. Bir öğrencinin bağımsız olarak ne yapabildiğini mi, YZ ile uygun biçimde neyi başarabildiğini mi, YZ’yi değerlendirme ve yönlendirme yeteneğini mi, yoksa bunların bir bileşimini mi değerlendiriyorsunuz? [[assessment-validity|Değerlendirme geçerliliği]] bunu bir geçerlilik sorunu olarak ele alır: cilalanmış bir ürün artık öğrencinin, o ürünün görünürde sergilediği yetkinliğe sahip olduğunun yeterli kanıtı değildir. Bu, aynı argümanın değerlendirme tarafındaki yarısıdır; yaptırım tarafındaki yarısı [[reduce-ai-cheating]] sayfasındadır ve genel geçerlilik çerçevesi [[evaluating-ai-interventions-methods]] boyunca uzanır.
+Notun hangi yetkinliği temsil etmesi gerektiğini açıkça belirterek başlayın. Bir öğrencinin bağımsız olarak ne yapabildiğini mi, YZ ile uygun biçimde neyi başarabildiğini mi, YZ’yi değerlendirme ve yönlendirme yeteneğini mi, yoksa bunların bir bileşimini mi değerlendiriyorsunuz? [[assessment-validity|Değerlendirme geçerliliği]] bunu bir geçerlilik sorunu olarak ele alır: cilalanmış bir ürün artık öğrencinin, o ürünün görünürde sergilediği yetkinliğe sahip olduğunun yeterli kanıtı değildir. Bu, aynı argümanın değerlendirme tarafındaki yarısıdır; yaptırım tarafındaki yarısı [[reduce-ai-cheating|kursumda YZ ile aldatmayı nasıl azaltabilirim?]] sayfasındadır ve genel geçerlilik çerçevesi [[evaluating-ai-interventions-methods|bir eğitmen YZ i̇le i̇lgili müdahaleleri değerlendirmek i̇çin hangi ölçütleri]] boyunca uzanır.
 
 Yanıtı izlencede, ödev kâğıdında ve rubrikte söyleyin. Öğrenciler üç belge okur ve en belirgin olana uyar. “YZ kullanımına atıfla izin verilir” neyi ölçtüğünüzün bir ifadesi değildir ve öğrenciye izin verilen kullanımın notlandırdığınız şeyi zayıflatıp zayıflatmadığını anlamanın hiçbir yolunu vermez.
 
@@ -65,7 +65,7 @@ Pratikte güçlü bir değerlendirme mimarisi çoğu zaman **YZ destekli gerçek
 
 ## Ödevi adım adım gezin ve sınırı orada çizin
 
-Bunu yönetilebilir kılan görev düzeyi yöntem, [[mccorkle-aligned-genai-course-policy-2025|McCorkle]]’ın belgelediği yöntemdir: öğrencinin yaptığı her adımı envanterleyin, her adım için “burada özellikle neyi değerlendiriyorum?” diye sorun ve YZ sınırını yanıttan türetin; [[reduce-ai-cheating]] arkasındaki beklentilerin açık ve uygulanabilir hâle gelmesi de böyle olur.
+Bunu yönetilebilir kılan görev düzeyi yöntem, [[mccorkle-aligned-genai-course-policy-2025|McCorkle]]’ın belgelediği yöntemdir: öğrencinin yaptığı her adımı envanterleyin, her adım için “burada özellikle neyi değerlendiriyorum?” diye sorun ve YZ sınırını yanıttan türetin; [[reduce-ai-cheating|Kursumda YZ ile aldatmayı nasıl azaltabilirim?]] arkasındaki beklentilerin açık ve uygulanabilir hâle gelmesi de böyle olur.
 
 Bunu en tartışmalı ödeviniz üzerinde bir kez çalıştırıp çıktısını ödev kâğıdına yazın. Tipik bir sonuç temiz biçimde ayrışır: erken kaynak bulma ve taslak yazma adımları yapının yaşadığı ve aracın zarar verdiği yerlerdir; biçimlendirme, referans denetimi ve dil düzenlemesi ise araç kullanımının yapınıza görünmez olduğu ve muhtemelen tamamen serbest bırakılması gereken adımlardır. Topyekûn izinler de topyekûn yasaklar da başarısız olur, çünkü yanıt gerçekten adıma göre değişir.
 
@@ -79,7 +79,7 @@ Bir gerekçe paragrafı, bir revizyon günlüğü ya da reddedilen bir YZ öneri
 
 ## Öğrenci başına görev çeşitlemesi yetkinliğe bağlıdır, bedava değildir
 
-Gözetimsiz popüler mimarilerden biri **öğrenci başına görev çeşitlemesidir**; her sınava giren, yanıtların işe yarar biçimde paylaşılamaması için aynı görevin yüzeysel olarak farklı ama yapıca eşdeğer bir sürümünü alır. [[varia-construct-equivalent-assessment-variant-generation-2026|VARIA]], 60 koşul hücresinde üretilmiş 600 varyantı kapsayan bir [[benchmark]], öncü modellerin ortak bir bütünlük puanında sıkıca kümelendiğini (0,81-0,88) ve öncü olmayan referansların 0,50-0,55’e çöktüğünü, ayrıca hiçbir tek [[prompt-engineering|istem]] stratejisinin yüzeysel çeşitliliği ve yapı eşdeğerliğini aynı anda en iyilemediğini buldu. Ölçekte çeşitleme yalnızca istemlemeden varsayılamaz; bu yüzden bir kurum, garantiyi gerçek saymadan önce kendi model ve istem çiftini doğrulamalıdır.
+Gözetimsiz popüler mimarilerden biri **öğrenci başına görev çeşitlemesidir**; her sınava giren, yanıtların işe yarar biçimde paylaşılamaması için aynı görevin yüzeysel olarak farklı ama yapıca eşdeğer bir sürümünü alır. [[varia-construct-equivalent-assessment-variant-generation-2026|VARIA]], 60 koşul hücresinde üretilmiş 600 varyantı kapsayan bir [[benchmark|karşılaştırma testi]], öncü modellerin ortak bir bütünlük puanında sıkıca kümelendiğini (0,81-0,88) ve öncü olmayan referansların 0,50-0,55’e çöktüğünü, ayrıca hiçbir tek [[prompt-engineering|istem]] stratejisinin yüzeysel çeşitliliği ve yapı eşdeğerliğini aynı anda en iyilemediğini buldu. Ölçekte çeşitleme yalnızca istemlemeden varsayılamaz; bu yüzden bir kurum, garantiyi gerçek saymadan önce kendi model ve istem çiftini doğrulamalıdır.
 
 Ders düzeyinde bir karar için bu, bağlanmadan önce tek bir test demektir: kendi görevlerinizden birinden bir varyant seti üretin, bir meslektaşınıza ikisini aynı yetkinlik için notlattırın ve karşılaştırın. Notlar varyantlarda ayrışıyorsa eşdeğerlik iddiası göreviniz için tutmuyor demektir ve paylaşılan yanıt korumasının bedeli adaletsizlikle ödeniyordur.
 
@@ -97,7 +97,7 @@ Amaç, mekanik kadar önemlidir. [[ai-agents-joyful-assessment-third-space-2026|
 
 **“Bu, kaygılı öğrencileri ve [[inclusive-learning|engelli öğrencileri]] cezalandırıyor.”** Cezalandırabilir. Canlı sözlü bileşenler önceden planlanmış uyarlamalar, yapının izin verdiği yerde biçim seçeneği ve dilsel farka ve değerlendirici yanlılığına dikkat gerektirir. Yetkinliği doğrulayın, performans koşullarını değil.
 
-**“Sadece bir dedektör satın almalıyız.”** Ayırt edicilik sonucu, tasarımın omurgası olarak buna karşı çıkıyor: yanlış pozitifler doğru pozitiflerden hızlı artarsa daha güçlü izleme gizlemeyi görece daha çekici kılar. Tespitin, görevi de yeniden tasarlayan bir yanıt içinde yeri olabilir ve [[should-we-use-ai-detectors]] o argümanı kapsar.
+**“Sadece bir dedektör satın almalıyız.”** Ayırt edicilik sonucu, tasarımın omurgası olarak buna karşı çıkıyor: yanlış pozitifler doğru pozitiflerden hızlı artarsa daha güçlü izleme gizlemeyi görece daha çekici kılar. Tespitin, görevi de yeniden tasarlayan bir yanıt içinde yeri olabilir ve [[should-we-use-ai-detectors|YZ dedektörleri kullanmalı mıyız?]] o argümanı kapsar.
 
 **“Öğrenciler yine de YZ kullanacak.”** Kullanacaklar ve tasarım sorusu, ödevinizin hangi yanıtı en kolay kıldığıdır. Açıklama öğrenciye hiçbir şeye mal olmuyorsa ve rubrik sürecin karşılığını ödüyorsa çoğu onu seçer; açıklama şüphe davet ediyorsa gizleme rasyonel seçim hâline gelir.
 
@@ -115,4 +115,4 @@ Amaç, mekanik kadar önemlidir. [[ai-agents-joyful-assessment-third-space-2026|
 
 ## Sonraki adımlar
 
-Tüm sayfanın arkasındaki geçerlilik argümanı [[assessment-validity|değerlendirme geçerliliği]] sayfasındadır; yaptırım tarafındaki eşi [[reduce-ai-cheating]], yanında da [[course-ai-policy]] var. [[writing-instruction-ai-best-practices]] öğrencilerin gerçekte izlediği ifadeyi kapsar ve [[evaluating-ai-interventions-methods]] çevresinde tasarım yaptığınız aracın hiç işleyip işlemediğini ele alır.
+Tüm sayfanın arkasındaki geçerlilik argümanı [[assessment-validity|değerlendirme geçerliliği]] sayfasındadır; yaptırım tarafındaki eşi [[reduce-ai-cheating|kursumda YZ ile aldatmayı nasıl azaltabilirim?]], yanında da [[course-ai-policy|bir kurs YZ politikası nasıl yazılır]] var. [[writing-instruction-ai-best-practices|YZ bağlamında yazma öğretiminin en i̇yi uygulamaları nelerdir?]] öğrencilerin gerçekte izlediği ifadeyi kapsar ve [[evaluating-ai-interventions-methods|bir eğitmen YZ i̇le i̇lgili müdahaleleri değerlendirmek i̇çin hangi ölçütleri]] çevresinde tasarım yaptığınız aracın hiç işleyip işlemediğini ele alır.

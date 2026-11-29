@@ -80,7 +80,7 @@ Altri insistono sull'aspetto civico: che il modello dominante di uso sacrifichi 
 
 La mossa comune è trattare l'adozione come una decisione politica e filosofica piuttosto che tecnica. La richiesta comune è che l'educazione stabilisca la propria agenda. Dove le critiche divergono è su ciò che dovrebbe sostituire l'attuale assetto: le letture enattive vogliono ripristinare la partecipazione incarnata, le letture della pedagogia critica vogliono rendere visibile il potere, le letture dell'infrastruttura vogliono rendere contestabile la selezione, e le letture della sostenibilità vogliono anteporre il valore duraturo dell'apprendimento all'efficienza ([[komodromos-generative-ai-pedagogical-sustainability-2026|Komodromos (2026)]]).
 
-Questi argomenti sono anche in tensione con l'autocritica del campo. I problemi metodologici documentati nella pagina [[limitations-in-aied-research]] — dimensioni dell'effetto meta-analitiche gonflate, incoerenza dei costrutti, la velocità con cui i risultati invecchiano — riguardano la qualità dell'evidenza. Questi argomenti riguardano gli scopi a cui l'evidenza serve. Uno studio rigoroso sulla domanda sbagliata non vi risponde.
+Questi argomenti sono anche in tensione con l'autocritica del campo. I problemi metodologici documentati nella pagina [[limitations-in-aied-research|limiti nella ricerca aIEd]] — dimensioni dell'effetto meta-analitiche gonflate, incoerenza dei costrutti, la velocità con cui i risultati invecchiano — riguardano la qualità dell'evidenza. Questi argomenti riguardano gli scopi a cui l'evidenza serve. Uno studio rigoroso sulla domanda sbagliata non vi risponde.
 
 ## Implicazioni per la pratica
 

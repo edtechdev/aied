@@ -26,7 +26,7 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [equity-in-ai-education, inclusive-learning, digital-divide, neurodiversity, accessibility, special-education, multilingual-learning, language-learning, bias-mitigation, culturally-relevant-pedagogy, universal-design-for-learning, assistive-technology, global-south, personalized-learning, learners, learner-identity, interpreting-and-applying-aied-research]
-connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-video-segmentation-computing-education, ai-divide-ses-personality-primary-education-2026, ai-tutoring-micro-rct-gcse-science-2026, all-girls-genai-makerspace-gender-equity-2026, arc-hubs-k12-ai-robotics-rural-2026, assistive-tech-neurodivergent-higher-ed-review-2026, bjet-genai-engagement-minority-ethnic-students-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, demographic-signals-llm-student-assessment-2026, edufair-bench-pedagogical-fairness-llm-tutors-2026, fairness-theatre-early-warning-systems-2026, genai-minoritized-knowledges-disability, gender-bias-transfer-llm-writing, hadra-ai-detector-accuracy-efl-2026, international-students-conversational-ai-adaptation, liu-course-integrated-ai-tutoring-rct-2026, marked-pedagogies-linguistic-bias-writing-feedback, nagy-ai-use-domestic-international-students-2026, neurodivergent-computing-students, petricini-ai-literacy-communication-equity-2026, porcaro-ai-grader-reliability-2026, porcaro-ai-grading-benchmark-2026, robot-assisted-language-learning-meta-analysis-2026, structural-silence-underrepresented-language-ai-2026, student-ai-inquiry-types-cs2-2026, student-attention-estimation-fairness-2026, wang-genai-metacognitive-prompting-preconceptions-2026, zhang-ai-students-disabilities-meta-analysis-2024]
+connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-video-segmentation-computing-education, ai-divide-ses-personality-primary-education-2026, ai-tutoring-micro-rct-gcse-science-2026, all-girls-genai-makerspace-gender-equity-2026, arc-hubs-k12-ai-robotics-rural-2026, assistive-tech-neurodivergent-higher-ed-review-2026, bjet-genai-engagement-minority-ethnic-students-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, demographic-signals-llm-student-assessment-2026, edufair-bench-pedagogical-fairness-llm-tutors-2026, fairness-theatre-early-warning-systems-2026, genai-minoritized-knowledges-disability, gender-bias-transfer-llm-writing, hadra-ai-detector-accuracy-efl-2026, international-students-conversational-ai-adaptation, liu-course-integrated-ai-tutoring-rct-2026, marked-pedagogies-linguistic-bias-writing-feedback, nagy-ai-use-domestic-international-students-2026, neurodivergent-computing-students, petricini-ai-literacy-communication-equity-2026, porcaro-ai-grader-reliability-2026, porcaro-ai-grading-benchmark-2026, robot-assisted-language-learning-meta-analysis-2026, structural-silence-underrepresented-language-ai-2026, student-ai-inquiry-types-cs2-2026, student-attention-estimation-fairness-2026, wang-genai-metacognitive-prompting-preconceptions-2026, zhang-ai-students-disabilities-meta-analysis-2024, li-visual-ai-equity-tension-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -46,7 +46,7 @@ connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-vide
 
 "AI가 *이런 종류의* 학생에게 효과가 있나?"라는 질문 안에는 두 개의 질문이 숨어 있습니다. 첫째는 효과에 관한 것입니다: 도구가 다른 집단에 다른 결과를 낳는지. 둘째는 사용에 관한 것입니다: 다른 집단이 같은 도구를 다르게 채택하거나, 접근하거나, 상호작용하는지. 이는 차등적 효과가 전혀 없이도 결과를 형성할 수 있습니다. 이 페이지는 둘 다를 집단별로 다루며, 문헌이 멈추는 곳을 분명히 밝힙니다.
 
-이것은 의도적으로 이웃들의 중복이 아닙니다. [[equity-in-ai-education|교육에서의 AI 형평성]]은 규범적·구조적 틀 — 접근, 표현, 결과 형평성, 그리고 교육에서의 AI가 *해야 할* 일에 대한 논증 — 을 담습니다. [[inclusive-learning|포용적 학습]]은 [[universal-design-for-learning|보편적 학습 설계]]를 포함한 설계 틀을 담습니다. [[digital-divide|디지털 격차]]는 접근과 기술 계층을 다룹니다. [[neurodiversity]], [[special-education|특수교육]], [[accessibility]], [[multilingual-learning|다중언어 학습]]은 단일 집단을 깊이 다룹니다. 이 페이지에 남은 것은 집단 간 증거 지도와 평가 질문입니다: 이 효과들이 어떻게 추정되는지, 어떤 집단이 애초에 연구되는지, 그리고 집단 수준 발견이 여러분에게 무엇을 허용하는지.
+이것은 의도적으로 이웃들의 중복이 아닙니다. [[equity-in-ai-education|교육에서의 AI 형평성]]은 규범적·구조적 틀 — 접근, 표현, 결과 형평성, 그리고 교육에서의 AI가 *해야 할* 일에 대한 논증 — 을 담습니다. [[inclusive-learning|포용적 학습]]은 [[universal-design-for-learning|보편적 학습 설계]]를 포함한 설계 틀을 담습니다. [[digital-divide|디지털 격차]]는 접근과 기술 계층을 다룹니다. [[neurodiversity|신경다양성]], [[special-education|특수교육]], [[accessibility|접근성]], [[multilingual-learning|다중언어 학습]]은 단일 집단을 깊이 다룹니다. 이 페이지에 남은 것은 집단 간 증거 지도와 평가 질문입니다: 이 효과들이 어떻게 추정되는지, 어떤 집단이 애초에 연구되는지, 그리고 집단 수준 발견이 여러분에게 무엇을 허용하는지.
 
 ## 집단 차이가 보고되는 방식, 그리고 왜 대부분은 그럴 수 없는가
 
@@ -78,7 +78,7 @@ connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-vide
 
 문서 수로 보면 이것이 가장 큰 계열이며, 도구 효과와 도구 해악으로 깔끔하게 나뉩니다.
 
-- **도구 효과는 유망하고 시끄럽다.** [[robot-assisted-language-learning-meta-analysis-2026|Wang, Zhang and Zou (2026)]]는 로봇 지원 [[language-learning|언어 학습]]에 대한 11개 연구(17개 효과 크기, N = 595)를 메타분석하여 높은 이질성(I² = 84.4%)과 함께 전반적 긍정적 효과(g = 0.83, 95% CI [0.46, 1.21])를 발견했습니다. 검증한 여섯 개의 조절 변인 중 로봇-학습자 상호작용 유형만이 유의했습니다. 이 크기의 증거 기반은 조달 결정이 아니라 잠정적 [[benchmark]]를 뒷받침합니다.
+- **도구 효과는 유망하고 시끄럽다.** [[robot-assisted-language-learning-meta-analysis-2026|Wang, Zhang and Zou (2026)]]는 로봇 지원 [[language-learning|언어 학습]]에 대한 11개 연구(17개 효과 크기, N = 595)를 메타분석하여 높은 이질성(I² = 84.4%)과 함께 전반적 긍정적 효과(g = 0.83, 95% CI [0.46, 1.21])를 발견했습니다. 검증한 여섯 개의 조절 변인 중 로봇-학습자 상호작용 유형만이 유의했습니다. 이 크기의 증거 기반은 조달 결정이 아니라 잠정적 [[benchmark|벤치마크]]를 뒷받침합니다.
 - **인프라 자체가 어떤 도구가 사용되기 전부터 고르지 않다.** [[structural-silence-underrepresented-language-ai-2026|Roy and Roy (2026)]]는 벵골어를 사례로 코퍼스 격차를 기록합니다: 영어의 약 49.5%에 비해 전 세계 웹 콘텐츠의 0.5% 미만임에도, 벵골어 사용자는 세계 인구의 거의 4%입니다.
 - **수업 언어가 294명의 고등교육 학생에 걸쳐 결과를 변화시킨다.** 같은 검토는 외국어 콘텐츠가 모국어 수업보다 낮은 결과를 낳았으며, 이중언어 [[cs-education|프로그래밍]] 수업이 영어 전용 수업을 능가했다고 보고합니다.
 - **탐지기가 제2언어 작가를 불리하게 대한다.** [[hadra-ai-detector-accuracy-efl-2026|Hadra, Cambridge and Mesbah (2026)]]는 Turnitin과 Originality를 192개의 텍스트에 대해 검증했습니다: 한 탐지기는 전문가가 저술한 텍스트 48개를 모두 정확히 분류했으나 EFL 학생 텍스트 48개 중 4개를 오분류했습니다(91.6%). 비대칭성이 요점입니다 — 오차는 글쓰기가 이미 면밀히 검토되는 집단에 떨어집니다.
@@ -88,7 +88,7 @@ connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-vide
 여기서 성별 연구는 도구가 학습자를 다르게 대하는지, 그리고 학습자가 고정관념이 담긴 도구에 노출되는지로 나뉩니다.
 
 - **의도적으로 성별 중립적인 설계는 성별 차이를 보이지 않았다.** [[ada-female-coded-chatbot-gender-stereotypes-2026|195명의 9학년 학생에 대한 준실험 연구]]는 Ada Lovelace에 기반한 여성으로 코딩된 [[conversational-ai|챗봇]] ADA를 검증했습니다: 상황적 흥미는 두 성별 모두에서 높아졌고, 정서 반응, 인지 부하, 학업 성과에서 성별 차이는 없었습니다. 역할 모델 페르소나는 고정관념 위협을 촉발하지 않고 구축될 수 있습니다.
-- **그러나 프롬프트 내용은 편향을 학생의 작업으로 전이시킨다.** [[gender-bias-transfer-llm-writing|123명의 참가자를 대상으로 한 통제 연구]]는 학생들이 성별만 다른 짝지어진 프로파일에 대해 진로 계획 에세이를 쓰게 했으며, AI 없음, 중립 AI, 성별 편향 AI 조건 하에서, 편향 조건은 성별로 차별화된 언어를 학생 글쓰기로 전이시키고 여성의 [[agency]]를 비대칭적으로 억압했습니다. 연구자들은 먼저 1,600개의 생성된 에세이에서 그 효과를 확인했습니다.
+- **그러나 프롬프트 내용은 편향을 학생의 작업으로 전이시킨다.** [[gender-bias-transfer-llm-writing|123명의 참가자를 대상으로 한 통제 연구]]는 학생들이 성별만 다른 짝지어진 프로파일에 대해 진로 계획 에세이를 쓰게 했으며, AI 없음, 중립 AI, 성별 편향 AI 조건 하에서, 편향 조건은 성별로 차별화된 언어를 학생 글쓰기로 전이시키고 여성의 [[agency|학습자 주체성]]를 비대칭적으로 억압했습니다. 연구자들은 먼저 1,600개의 생성된 에세이에서 그 효과를 확인했습니다.
 - **공간과 프레이밍이 도구만큼 중요하다.** [[all-girls-genai-makerspace-gender-equity-2026|여학생 전용 생성형 AI 메이커스페이스 사례 연구]]는 여학생들이 단성별 환경을 더 안전하고 편안하다고 평가했음을 발견하고, 권력 관계를 손대지 않는 표면적 적응인 "소녀화(girlification)"에 반대한다고 경고합니다.
 - **모델 민감성은 모델 속성이지 상수가 아니다.** [[edufair-bench-pedagogical-fairness-llm-tutors-2026|EduFair-Bench]]에서 7B부터 70B까지의 다섯 튜터가 아홉 개의 인구통계 수준에 걸쳐 감사되었습니다: Qwen2.5-7B는 12개 영역×차원 셀 중 7개에서 |r| ≥ 0.10 편향 기준을 넘었고, LLaMA-3.1-8B는 한 번 넘었습니다. 교육학 특정 훈련은 어떤 편향은 줄이고 다른 편향은 늘렸습니다.
 - **단일 축 수정은 집단을 더 나쁘게 남길 수 있다:** "Unknown Gender" 범주로 축소된 성별 다양성 학생들은 모든 공정성 방법 하에서 가장 낮은 진양성률을 보였고, 어떤 단일 축 방법도 그들의 처리를 개선하지 못했습니다. 이는 위의 집단 라벨 변동이며, 튜터가 아닌 예측 조기 경보 모델 안에서입니다([[fairness-theatre-early-warning-systems-2026|McConvey et al. (2026)]]).
@@ -99,7 +99,7 @@ connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-vide
 
 이 계열은 문서 수에서는 작고 메커니즘에서는 강합니다. 왜냐하면 증거가 AI가 인구통계 속성을 *얻은 뒤* 그것으로 무엇을 *하는지*에 관한 것이기 때문입니다.
 
-- **[[personalized-learning|개인화]]는 편향 벡터다.** [[marked-pedagogies-linguistic-bias-writing-feedback|Marked Pedagogies]]는 학생의 인종, 언어, 장애, 성취, [[motivation|동기]]로 피드백이 개인화될 때 [[llm]] 글쓰기 피드백 도구가 고정관념에 정렬된 칭찬과 보류된 비평 쪽으로 이동함을 보여줍니다. 동일한 에세이에서.
+- **[[personalized-learning|개인화]]는 편향 벡터다.** [[marked-pedagogies-linguistic-bias-writing-feedback|Marked Pedagogies]]는 학생의 인종, 언어, 장애, 성취, [[motivation|동기]]로 피드백이 개인화될 때 [[llm|대규모 언어 모델]] 글쓰기 피드백 도구가 고정관념에 정렬된 칭찬과 보류된 비평 쪽으로 이동함을 보여줍니다. 동일한 에세이에서.
 - **인구통계 단서는 암묵적일 수 있다.** 위의 반사실 감사는 대화 이력이 명시적 페르소나만큼이나 채점과 피드백 행동을 움직였음을 발견했습니다. 같은 [[demographic-signals-llm-student-assessment-2026|192,480회 추론 호출]] 결과이며, *선언된* 인구통계에 관한 공개 규칙이 불충분한 이유입니다.
 - **이주와 언어 격차가 지배할 수 있다.** EduFair-Bench에서 70B 모델은 가장 큰 언어와 이민 격차를 가장 작은 교육학 격차와 짝지어, 교육적으로 강해 보이는 튜터가 학생이 누구로 보이는지에 가장 민감할 수 있음을 보였습니다.
 - **인식론적 배제이지 단순한 오류가 아니다:** 위의 [[genai-minoritized-knowledges-disability|소수화된 지식의 주변화]]를 보십시오.
@@ -121,11 +121,11 @@ connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-vide
 
 이 조사의 정직한 발견은 어떤 집단들이 얼마나 빈약한가입니다. 이들 각각은 증거 기반의 실제 공백이며, 이 페이지의 공백이 아닙니다.
 
-- **첫 세대 학생들:** 한 연구가 효과가 아닌 사용 차이를 보고합니다. [[student-ai-inquiry-types-cs2-2026|한 CS2 탐구 연구]]에서, 계속 세대 학생들은 AI를 능동적인 [[problem-solving]] 파트너로 대한 반면, 첫 세대 학생들은 확인적이고 검증 지향적인 역할을 취하고 전반적으로 더 적은 질문을 했습니다.
+- **첫 세대 학생들:** 한 연구가 효과가 아닌 사용 차이를 보고합니다. [[student-ai-inquiry-types-cs2-2026|한 CS2 탐구 연구]]에서, 계속 세대 학생들은 AI를 능동적인 [[problem-solving|문제 해결]] 파트너로 대한 반면, 첫 세대 학생들은 확인적이고 검증 지향적인 역할을 취하고 전반적으로 더 적은 질문을 했습니다.
 - **첫 세대 학생들: 첫 효과 추정치이며, 그것은 잘못된 방향으로 향한다.** [[liu-course-integrated-ai-tutoring-rct-2026|Liu et al. (2026)]]의 강좌 통합 [[intelligent-tutoring|AI 튜터]]의 [[rct|무작위 시험]]은 위 항목이 결여한 것을 제공합니다. 즉 사용 패턴이 아닌 측정된 차등. 전체 표본에서 튜터 접근의 기말 성적에 대한 효과는 첫 세대 학생에게 2.87점(0.28 SD) 더 부정적이었으며, 그들에게 −5.10점(−0.50 SD)을 암시하고 또래에게는 −2.23점(−0.22 SD)을 암시합니다. 차등은 정확 일치 표본에서 더 컸으며(−3.89점, −0.35 SD), 첫 세대 학생들은 또한 더 많은 숙제 점수와 플랫폼 페이지 조회를 잃었습니다. 이 연구는 메커니즘을 보고하지 않으며 정밀도는 결과에 따라 다르지만, 방향은 격차 축소 이야기의 반대입니다: [[student-support-and-success|학업 지원]]에 대한 사전 접근이 가장 적었던 학생들이 측정된 가장 큰 비용을 짊어졌습니다.
 - **국제 학생들:** [[international-students-conversational-ai-adaptation|문화 간 적응 지원]]에 관한 한 개의 [[mixed-methods-research|혼합 방법]] 연구(설문 n = 60, 인터뷰 n = 14).
 - **국제 학생들: 측정된 참여 패턴이며, 효과 추정치가 아니다.**
-- **같은 기관의 국제 학생과 국내 학생.** [[nagy-ai-use-domestic-international-students-2026|Nagy, Lukács & Torkos(2026)]]는 헝가리의 한 대학에서 767명의 학생을 설문하고, 국내 학생과 국제 학생 사이의 원래 빈도 차이는 연령과 성별을 보정한 뒤 사라졌지만 적용 폭의 차이는 남았다는 것을 발견했습니다. 군집 분석은 이어서 양 집단에 걸쳐 분포하는 네 가지 사용자 프로파일을 복원했으므로, 집단 라벨은 사용의 양이 아니라 폭을 예측했습니다. 영국 일곱 개 [[business-education|경영대학]]의 270명의 소수 민족 국제 학생에 걸쳐, 보고된 [[generative-ai]] 사용은 네 가지 [[student-engagement|참여]] 계열 모두와 긍정적으로 연관되었으며, 주체적 참여(agentic engagement)에서 가장 강하게(β = 0.429), 사용 의도의 가장 강한 예측 변인은 촉진 조건(β = 0.369)이었습니다([[bjet-genai-engagement-minority-ethnic-students-2026|Adekoya et al. (2026)]]).
+- **같은 기관의 국제 학생과 국내 학생.** [[nagy-ai-use-domestic-international-students-2026|Nagy, Lukács & Torkos(2026)]]는 헝가리의 한 대학에서 767명의 학생을 설문하고, 국내 학생과 국제 학생 사이의 원래 빈도 차이는 연령과 성별을 보정한 뒤 사라졌지만 적용 폭의 차이는 남았다는 것을 발견했습니다. 군집 분석은 이어서 양 집단에 걸쳐 분포하는 네 가지 사용자 프로파일을 복원했으므로, 집단 라벨은 사용의 양이 아니라 폭을 예측했습니다. 영국 일곱 개 [[business-education|경영대학]]의 270명의 소수 민족 국제 학생에 걸쳐, 보고된 [[generative-ai|생성형 AI]] 사용은 네 가지 [[student-engagement|참여]] 계열 모두와 긍정적으로 연관되었으며, 주체적 참여(agentic engagement)에서 가장 강하게(β = 0.429), 사용 의도의 가장 강한 예측 변인은 촉진 조건(β = 0.369)이었습니다([[bjet-genai-engagement-minority-ethnic-students-2026|Adekoya et al. (2026)]]).
 - **영재 및 고성취 학생들:** 이 코퍼스에서 집단으로서 사실상 연구되지 않았습니다.
 - **난민, 이주, 실향 학습자들:** 연구 없음.
 - **성별은 여전히 대부분의 위 작업에서 이분법적으로 분석되며**, 장애 범주는 연구마다 다르므로, "같은" 집단의 연구 간 비교에는 한계가 있습니다.

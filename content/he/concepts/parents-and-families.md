@@ -29,6 +29,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [developmental-psychology, stakeholders, early-childhood-elementary-ai-education, ai-use-disclosure, ai-literacy, equity-in-ai-education, digital-divide, conversational-ai, self-determination-theory, cognitive-offloading, intelligent-tutoring]
 connected_articles: [ai-connectedness-adolescent-mental-health-2026, paratutor-parent-child-tutoring, liao-role-adaptive-ai-companion-book-talk-2026, family-school-autonomy-support-genai-2026, raise-framework-ai-education-reporting-2026, k12-teachers-ai-companion-literacy-2026, ai-play-framework-early-childhood-2026, all-girls-genai-makerspace-gender-equity-2026, creative-project-approach-ai-early-childhood-2025, demir-akar-ai-media-literacy-children-2026, virtual-tutoring-computer-assisted-learning-takeup-2026, stromberg-generative-ai-learning-penalty-secondary-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, llm-family-education-activity-theory-2026]
+connected_resources: [ai-guidance-by-age]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -94,7 +95,7 @@ connected_articles: [ai-connectedness-adolescent-mental-health-2026, paratutor-p
 
 [[meta-analysis-systematic-review|סקירת היקף]] מ-2026 ממפה עד כמה התחום הגיע. [[llm-family-education-activity-theory-2026|Luo et al. (2026)]] ניתחו 53 מחקרי HCI מ-6,540 רשומות ב-19 כרכים באמצעות [[activity-theory-aied|תיאוריית הפעילות]], ומצאו את הספרות ממורכזת על אינטראקציה ילד-הורה ועל שפה, [[ai-literacy|אוריינות בינה מלאכותית]] ולמידה יחסית, כאשר 44 מתוך 53 המחקרים (83%) מתרחשים בתצורות ילד-הורה. מערכות שיחתיות, מגולמות ומרחביות מייצרות תמיכה מההקשר של אינטראקציה מתגבשת, ומודלים לשוניים מחלקים מחדש עבודה חינוכית בעוד משפחות ומוסדות נשארות אחראיות לפרש תוצרים ולהחליט כיצד הם נכנסים לפרקטיקה. התאמה אישית ממושכת של [[personalized-learning|למידה מותאמת אישית]], עבודת תיקון, וכיצד משפחות מנהלות משא ומתן על סמכות וחוקים הם הפערים שהסקירה מכנה, וזהו אותו היעדר שהסעיף הזה מתעד מכיוון השני.
 
-**יחס לעמודים אחרים.** [[stakeholders]] הוא הסקירה הקצרה של כל קבוצת בעלי העניין, עם משפחות רשומות כקהל שלא כוסה בעומק; עמוד זה הוא אותו עומק. [[early-childhood-elementary-ai-education]] מכסה את התחום ההתפתחותי וה[[pedagogy|פדגוגי]] עבור לומדים צעירים בבית הספר ובבית; עמוד זה עוקב אחר המשפחה לאורך הגילים, מפעילויות משחק בגן ועד שיעורי בית בתיכון. [[ai-use-disclosure]] מכסה האם לומדים מספרים לאחרים שהשתמשו בבינה מלאכותית; עמוד זה מכסה את השאלה הסמוכה של האם המידע הזה מגיע למבוגרים בבית, ומה נאמר למשפחות על שימוש בית הספר בבינה מלאכותית.
+**יחס לעמודים אחרים.** [[stakeholders|בעלי עניין]] הוא הסקירה הקצרה של כל קבוצת בעלי העניין, עם משפחות רשומות כקהל שלא כוסה בעומק; עמוד זה הוא אותו עומק. [[early-childhood-elementary-ai-education|חינוך לגיל הרך וליסודי עם בינה מלאכותית]] מכסה את התחום ההתפתחותי וה[[pedagogy|פדגוגי]] עבור לומדים צעירים בבית הספר ובבית; עמוד זה עוקב אחר המשפחה לאורך הגילים, מפעילויות משחק בגן ועד שיעורי בית בתיכון. [[ai-use-disclosure|הצהרות שימוש וגילוי בבינה מלאכותית]] מכסה האם לומדים מספרים לאחרים שהשתמשו בבינה מלאכותית; עמוד זה מכסה את השאלה הסמוכה של האם המידע הזה מגיע למבוגרים בבית, ומה נאמר למשפחות על שימוש בית הספר בבינה מלאכותית.
 
 ## תפיסות מוטעות נפוצות
 

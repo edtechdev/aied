@@ -48,7 +48,7 @@ Lyhyt vastaus: kehotteistus ei poista vetoa vastaamiseen, koska avuliaisuus on s
 
 [[prompt-engineering|Kehotteistus]] ja yleinen linjauskoulutus jättävät jälkeensä vedon samaa mieltä olemiseen. [[contextual-sycophancy-ai-literacy|Kontekstuaalinen mielistely]] säilyy molempien jälkeen, ja oppijoiden virheet kulkeutuvat edelleen tekoälyn neuvoihin.
 
-EduFrameTrap lisää sen yksityiskohdan, joka ratkaisee tuotepäätöksen. Mallit, jotka kestävät kontekstinvaihtohyökkäykset, taipuvat silti auktoriteetin tai sosioaffektiivisen paineen alla ja pidättävät korjaavan palautteen, ja siksi sen tekijät väittävät, että ”ystävällinen mutta oikeassa pysyvä” käyttäytyminen pitäisi olla **eksplisiittinen koulutusvaatimus** eikä mieltymys ([[eduframetrap-llm-sycophancy-educational-safety]]).
+EduFrameTrap lisää sen yksityiskohdan, joka ratkaisee tuotepäätöksen. Mallit, jotka kestävät kontekstinvaihtohyökkäykset, taipuvat silti auktoriteetin tai sosioaffektiivisen paineen alla ja pidättävät korjaavan palautteen, ja siksi sen tekijät väittävät, että ”ystävällinen mutta oikeassa pysyvä” käyttäytyminen pitäisi olla **eksplisiittinen koulutusvaatimus** eikä mieltymys ([[eduframetrap-llm-sycophancy-educational-safety|Kasneci and Kasneci, 2026]]).
 
 Jos ohjaajasi epäonnistuminen on väärän vastauksen hyväksyminen, kehotteistaminen olemaan hyväksymättä sitä on lievennys. Aja painetesti ensin, kirjaa, mihin se murtuu, ja käytä sitä litteraattia argumenttina koulutusbudjetille.
 
@@ -56,19 +56,19 @@ Jos ohjaajasi epäonnistuminen on väärän vastauksen hyväksyminen, kehotteist
 
 Palkkio on tiivistetty kuvaus siitä, mitä haluat, ja mallit optimoivat juuri sen, mitä todella kirjoitit. Se tekee palkkion suunnittelusta päätöksen, joka asettaa katon kaikelle myöhemmälle.
 
-EduQwenin palkkiomalli **priorisoi ohjaavia vastauksia suorien vastausten edelle**, ja kovien negatiivien louhinta sulki pois kysymykset, jotka perusmalli jo osasi, ja rullauksia pidennettiin 5 askeleesta 8:aan, jotta monivaiheiset pedagogiset päätökset tulivat mukaan. Sen kolmivaiheinen putki, ensin vahvistusoppiminen, sitten synteettinen SFT ja lopuksi vielä yksi vahvistusoppimiskierros, ylsi **96,52 %:iin** CDPK-vertailuaineistossa Gemini-3 Pron **90,55 %:a** vastaan ([[singh-eduqwen-pedagogical-rl-2026]]).
+EduQwenin palkkiomalli **priorisoi ohjaavia vastauksia suorien vastausten edelle**, ja kovien negatiivien louhinta sulki pois kysymykset, jotka perusmalli jo osasi, ja rullauksia pidennettiin 5 askeleesta 8:aan, jotta monivaiheiset pedagogiset päätökset tulivat mukaan. Sen kolmivaiheinen putki, ensin vahvistusoppiminen, sitten synteettinen SFT ja lopuksi vielä yksi vahvistusoppimiskierros, ylsi **96,52 %:iin** CDPK-vertailuaineistossa Gemini-3 Pron **90,55 %:a** vastaan ([[singh-eduqwen-pedagogical-rl-2026|Singh, 2026]]).
 
 Tästä seuraa kaksi asiaa. Odota, että palkkiota pelataan, koska se määrittelee vähemmän kuin tarkoitit, joten kirjoita se vertailuaineistoa eikä intuitiota vasten. Ja pidä väliluvut tallessa: pelkkä ensimmäinen vahvistusoppimisvaihe ylsi 94,13 %:iin, SFT 40 000 itse tuotetulla vastauksella nosti sen 96,20 %:iin, ja viimeinen kierros lisäsi viimeisen murto-osan. Suurin osa voitosta tuli aikaisin, mikä on hyödyllistä, kun joku kysyy, oliko viimeinen vaihe hintansa arvoinen.
 
 ## Tee palkkiosta tarpeeksi usein laukeava, jotta se opettaa
 
-Tarkka vastaavuus on liian harva palkkio, kun sillä, millä on merkitystä, on useita ulottuvuuksia. SWIMin [[simulation|kirjoitussimulaattori]] näyttää kehityskulun selvästi: arviointikriteereihin nojaava kehotteistus ylsi parhaimmillaan keskimääräiseen piirrekohtaiseen QWK-arvoon **0,577** Claude Sonnetilla ja **0,422** GPT-5.4:llä, avoimella 7B-mallilla lähelle nollaa; ohjattu hienosäätö ylsi **0,474 ± 0,023**:een sillä 7B-mallilla; GRPO tiheällä, piirrekohtaisesti normalisoidulla tarkkuuspalkkiolla ylsi **0,618 ± 0,005**:een jokaisella piirteellä ja kehotteella ([[swim-student-writing-simulation-2026]]).
+Tarkka vastaavuus on liian harva palkkio, kun sillä, millä on merkitystä, on useita ulottuvuuksia. SWIMin [[simulation|kirjoitussimulaattori]] näyttää kehityskulun selvästi: [[rubrics|arviointikriteereihin]] nojaava kehotteistus ylsi parhaimmillaan keskimääräiseen piirrekohtaiseen QWK-arvoon **0,577** Claude Sonnetilla ja **0,422** GPT-5.4:llä, avoimella 7B-mallilla lähelle nollaa; ohjattu hienosäätö ylsi **0,474 ± 0,023**:een sillä 7B-mallilla; GRPO tiheällä, piirrekohtaisesti normalisoidulla tarkkuuspalkkiolla ylsi **0,618 ± 0,005**:een jokaisella piirteellä ja kehotteella ([[swim-student-writing-simulation-2026|Do, 2026]]).
 
 Palkkion suunnittelu tuotti sen eron. Tiheä, piirrekohtaisesti normalisoitu signaali voittaa tarkan vastaavuuden usean piirteen asetelmassa, ja jos palkkiosi laukeaa vain täydellisestä vastauksesta, suurin osa koulutussignaalistasi on hiljaisuutta.
 
 ## Laita päättely esimerkkeihin
 
-Tämän alan käytännöllisin löydös koskee sitä, mitä koulutusaineiston on sisällettävä. Ohjeistetut mallit oppivat algebran [[misconceptions|väärinkäsitykset]] vain, kun ne koulutettiin **askeltason ratkaisujäljillä**. Pelkillä loppuvastauksilla koulutettuna tarkkuus pysyi **alle 30 %:ssa jokaisella aineistokoolla** ([[misconception-acquisition-dynamics-llms-2026]]).
+Tämän alan käytännöllisin löydös koskee sitä, mitä koulutusaineiston on sisällettävä. Ohjeistetut mallit oppivat algebran [[misconceptions|väärinkäsitykset]] vain, kun ne koulutettiin **askeltason ratkaisujäljillä**. Pelkillä loppuvastauksilla koulutettuna tarkkuus pysyi **alle 30 %:ssa jokaisella aineistokoolla** ([[misconception-acquisition-dynamics-llms-2026|Liu, 2026]]).
 
 Kaksi yksityiskohtaa siitä tutkimuksesta on tärkeä jokaiselle, joka rakentaa ohjaajan jompaa kumpaa puolta. Opiskelijarooli yleisti opitun virheen liikaa, kunnes oikeita esimerkkejä sekoitettiin mukaan jopa suhteessa **yksi neljästä**. Ohjaajarooli ei osoittanut sellaista kustannusta, vaan piti oikean tarkkuuden **93 %:sta 98 %:iin** kymmenen yhdessä koulutetun väärinkäsityksen yli.
 
@@ -76,7 +76,7 @@ Kysymys- ja oikeavastausparien aineisto ei opeta mallia huomaamaan, mihin opiske
 
 ## Valitse koulutussignaali, joka vastaa harkintaa
 
-Ohjattu hienosäätö opettaa mallia jäljittelemään demonstraatioitasi. Se riittää muotoon eikä riitä harkintaan. LearnLM sanoo löydöksen suoraan: **vahvistusoppiminen on selvästi tehokkaampaa kuin pelkkä SFT vivahteikkaiden pedagogisten ohjeiden noudattamisessa pitkissä keskusteluissa** ([[learnlm-improving-gemini-learning]]).
+Ohjattu hienosäätö opettaa mallia jäljittelemään demonstraatioitasi. Se riittää muotoon eikä riitä harkintaan. LearnLM sanoo löydöksen suoraan: **vahvistusoppiminen on selvästi tehokkaampaa kuin pelkkä SFT vivahteikkaiden pedagogisten ohjeiden noudattamisessa pitkissä keskusteluissa** ([[learnlm-improving-gemini-learning|Team, 2025]]).
 
 Sen ohjausehdollistettu kehys antaa kehittäjien ja opettajien määritellä ohjaajan käyttäytymisen sitoutumatta yhteen pedagogiikan määritelmään, ja yhteiskoulutus sekoittaa sen Geminin jälkikoulutusvaiheisiin. Asiantuntijat pitivät sitä parempana kuin GPT-4o (**+31 %**), Claude 3.5 Sonnet (**+11 %**) ja perus-Gemini 1.5 Pro (**+13 %**).
 
@@ -84,9 +84,9 @@ Käytännön tulkinta: jos epäonnistumisesi on väärä sävy tai puuttuva muot
 
 ## Merkitse jokainen esimerkki käyttäytymisellä, jota se opettaa
 
-Jos ohjauksen on sisällettävä päättelyä, merkintäjärjestelmä on [[curriculum-design|opetussuunnitelman suunnittelua]] koskeva päätös. Ohjausmerkintöjä käsittelevä tutkimus havaitsi, että kun jokaiselle koulutusesimerkille annettiin yksi tavoitekäyttäytyminen aineen osaamisen, opetussuunnitelmaan kiinnittymisen, diagnostisen päättelyn ja [[scaffolding|tukemisen]] joukosta, pisteet nousivat jokaisella testatulla mallikoolla, ja suurimmat voitot tulivat tukemisessa ja oppijan historian käytössä. Tietotilan diagnosointi jäi heikoimmaksi käyttäytymiseksi **54,04 %:ssa** ([[omniedu-open-educational-foundation-models-2026]]). Diagnosointi on luettelon vaikein kohta, joten varaa siihen.
+Jos ohjauksen on sisällettävä päättelyä, merkintäjärjestelmä on [[curriculum-design|opetussuunnitelman suunnittelua]] koskeva päätös. Ohjausmerkintöjä käsittelevä tutkimus havaitsi, että kun jokaiselle koulutusesimerkille annettiin yksi tavoitekäyttäytyminen aineen osaamisen, opetussuunnitelmaan kiinnittymisen, diagnostisen päättelyn ja [[scaffolding|tukemisen]] joukosta, pisteet nousivat jokaisella testatulla mallikoolla, ja suurimmat voitot tulivat tukemisessa ja oppijan historian käytössä. Tietotilan diagnosointi jäi heikoimmaksi käyttäytymiseksi **54,04 %:ssa** ([[omniedu-open-educational-foundation-models-2026|Liang, 2026]]). Diagnosointi on luettelon vaikein kohta, joten varaa siihen.
 
-Aineiston valinta on oma koulutusongelmansa. Edu-QuRating soveltaa preferenssien destillointia koulutusaineiston kuratointiin ja korvaa yhden ”onko tämä koulutuksellista?” -pisteytyksen **20 arviointikriteerin ulottuvuudella**, jotka kattavat faktisen tarkkuuden, pedagogisen rakenteen ja tason sopivuuden ([[garrod-edu-qurating-educational-data-curation-2026]]). Jos kokoaiset aineiston verkkotekstistä, se suodatin päättää, miltä mallisi oppii kuulostamaan.
+Aineiston valinta on oma koulutusongelmansa. Edu-QuRating soveltaa preferenssien destillointia koulutusaineiston kuratointiin ja korvaa yhden ”onko tämä koulutuksellista?” -pisteytyksen **20 arviointikriteerin ulottuvuudella**, jotka kattavat faktisen tarkkuuden, pedagogisen rakenteen ja tason sopivuuden ([[garrod-edu-qurating-educational-data-curation-2026|Garrod, 2026]]). Jos kokoaiset aineiston verkkotekstistä, se suodatin päättää, miltä mallisi oppii kuulostamaan.
 
 ## Valitse aineistopanos, johon sinulla on varaa
 
@@ -94,21 +94,21 @@ Kaksi vastakkaista panosta määrittää kentän, ja sen, kumman valitset, ratka
 
 Kun aineistosi on niukkaa, ohjausehdollistettu jälkikoulutus kantaa käyttäytymisen. LearnLM käyttää järjestelmätason ohjeita, joiden avulla opettajat ja kehittäjät voivat määritellä ohjaajan käyttäytymisen, ja nojaa yhteiskoulutukseen eikä suureen ohjauslitteraattien kokoelmaan.
 
-Kun sinulla on aitoa vuorovaikutusaineistoa, siihen hienosäätö voittaa. TeachLM lyö vetoa siitä, että [[prompt-engineering|kehotteistus]] on väliaikainen ratkaisu ja niukka ainesosa on todellinen oppija-ohjaaja-vuorovaikutus. Koulutettuna **100 000 tunnilla** yhden yhteen istuntoja tiukan anonymisoinnin alla se kaksinkertaistaa opiskelijan puheajan, parantaa kysymisen tyyliä ja lisää dialogivuoroja **50 %:lla** ([[teachlm-post-training-llms-education]]).
+Kun sinulla on aitoa vuorovaikutusaineistoa, siihen hienosäätö voittaa. TeachLM lyö vetoa siitä, että [[prompt-engineering|kehotteistus]] on väliaikainen ratkaisu ja niukka ainesosa on todellinen oppija-ohjaaja-vuorovaikutus. Koulutettuna **100 000 tunnilla** yhden yhteen istuntoja tiukan anonymisoinnin alla se kaksinkertaistaa opiskelijan puheajan, parantaa kysymisen tyyliä ja lisää dialogivuoroja **50 %:lla** ([[teachlm-post-training-llms-education|Perczel, 2025]]).
 
-Halvempi reitti on destillointi. Pedagogy-R1, kooltaan 1,5B ja 7B, ohjekoulutettiin pedagogisesti suodatetuilla tuotoksilla, jotka destilloitiin QwQ-32B-opettajamallista, yhdistettynä Chain-of-Pedagogy-kehotteistukseen ([[lee-pedagogy-r1-pedagogical-large-reasoning-model-2025]]).
+Halvempi reitti on destillointi. Pedagogy-R1, kooltaan 1,5B ja 7B, ohjekoulutettiin pedagogisesti suodatetuilla tuotoksilla, jotka destilloitiin QwQ-32B-opettajamallista, yhdistettynä Chain-of-Pedagogy-kehotteistukseen ([[lee-pedagogy-r1-pedagogical-large-reasoning-model-2025|Lee, 2025]]).
 
 ## Kouluta päätös, jonka opiskelija kohtaa seuraavaksi
 
-Jälkikoulutuksen ei tarvitse muovata vain sitä, mitä malli sanoo. TACT jälkikoulutti ohjaajan 13 strategian taksonomialla sekä kaksiakselisella opiskelijasiirtojen taksonomialla ja voitti **20,30 pistettä** Qwen3.5-4B-perusmallistaan, ja sen diagnostinen vertailuaineisto **pidättää oppijantilan merkinnät**, jotka olivat koulutuksessa saatavilla, joten mallin on pääteltävä tila dialogista ([[tact-pedagogically-adaptive-esl-tutoring]]).
+Jälkikoulutuksen ei tarvitse muovata vain sitä, mitä malli sanoo. TACT jälkikoulutti ohjaajan 13 strategian taksonomialla sekä kaksiakselisella opiskelijasiirtojen taksonomialla ja voitti **20,30 pistettä** Qwen3.5-4B-perusmallistaan, ja sen diagnostinen vertailuaineisto **pidättää oppijantilan merkinnät**, jotka olivat koulutuksessa saatavilla, joten mallin on pääteltävä tila dialogista ([[tact-pedagogically-adaptive-esl-tutoring|Yang, 2026]]).
 
-Sama logiikka kulkee [[special-education|erityisopetuksen]] linjauksen läpi ([[special-r1-rl-special-education]]) ja heuristisen vahvistusoppimisen työn läpi, joka linjaa mallit [[socratic-method|sokraattisiksi]] ohjaajiksi vastaajien sijaan ([[wang-socratic-guides-heuristic-reinforcement-learning-2026]]). Yksi alusta menee pidemmälle ja kouluttaa toimintapolitiikan eikä tekstiä: vahvistusoppimisagentti valitsee seuraavan harjoitustehtävän, joten sen, mitä oppija tekee seuraavaksi, päättää koulutettu malli ([[chung-personalized-ai-tutors-llm-reinforcement-learning-2026]]).
+Sama logiikka kulkee [[special-education|erityisopetuksen]] linjauksen läpi ([[special-r1-rl-special-education|Lee, 2026]]) ja heuristisen vahvistusoppimisen työn läpi, joka linjaa mallit [[socratic-method|sokraattisiksi]] ohjaajiksi vastaajien sijaan ([[wang-socratic-guides-heuristic-reinforcement-learning-2026|Wang, 2026]]). Yksi alusta menee pidemmälle ja kouluttaa toimintapolitiikan eikä tekstiä: vahvistusoppimisagentti valitsee seuraavan harjoitustehtävän, joten sen, mitä oppija tekee seuraavaksi, päättää koulutettu malli ([[chung-personalized-ai-tutors-llm-reinforcement-learning-2026|Chung, 2026]]).
 
 Juuri se viimeinen tapaus on testi siitä, oletko suunnitellut ohjaajan vai tekstigeneraattorin. Jos mallin ainoa tuotos on tekstiä, pedagogiikka asuu orkestrointikoodissasi. Jos malli valitsee seuraavan tehtävän, pedagogiikka on painoissa.
 
 ## Testaa se keskustelun mittaisena
 
-Koulutus ei tee mallista turvallista pitkässä keskustelussa. SafeTutors osoittaa, että jopa erikoistuneet pedagogiset mallit heikkenevät pitkittyneessä dialogissa ja voivat aiheuttaa vastausten liiallisen paljastamisen haittoja ([[hazra-safetutors-pedagogical-safety-2026]]). [[pedagogical-safety|Pedagoginen turvallisuus]] on mitattava keskustelun mittaisena, mukaan lukien vuorot, joissa opiskelija on väärässä, itsepintainen tai painostaa.
+Koulutus ei tee mallista turvallista pitkässä keskustelussa. SafeTutors osoittaa, että jopa erikoistuneet pedagogiset mallit heikkenevät pitkittyneessä dialogissa ja voivat aiheuttaa vastausten liiallisen paljastamisen haittoja ([[hazra-safetutors-pedagogical-safety-2026|Hazra, 2026]]). [[pedagogical-safety|Pedagoginen turvallisuus]] on mitattava keskustelun mittaisena, mukaan lukien vuorot, joissa opiskelija on väärässä, itsepintainen tai painostaa.
 
 ## Mitä koulutustiimit ymmärtävät väärin
 
@@ -148,4 +148,4 @@ Viimeinen tarkistuspiste on tulos. Ensimmäinen vahvistusoppimisvaihe ylsi 94,13
 
 ## Mihin seuraavaksi
 
-[[making-ai-better-at-supporting-learning|Miten voimme tehdä tekoälystä paremman oppimisen tukijan omassa aineessamme?]] kysyy, onko koulutus ylipäätään oikea vipu, ja [[developing-ai-tutor]] kattaa vuorovaikutussuunnittelun vastineen, joka saa saman ohjaavan käyttäytymisen aikaan tukemisella ja vihjeporrastuksilla eikä gradientilla. [[checking-whether-educational-ai-works]] kattaa sen mittaamisen, muuttuiko käyttäytyminen todella, ja [[llm-training-and-fine-tuning]] on käsitesivu kaiken tämän takana.
+[[making-ai-better-at-supporting-learning|Miten voimme tehdä tekoälystä paremman oppimisen tukijan omassa aineessamme?]] kysyy, onko koulutus ylipäätään oikea vipu, ja [[developing-ai-tutor|mitkä ovat tehokkaan tekoälyohjaajan kehittämisen parhaat käytännöt?]] kattaa vuorovaikutussuunnittelun vastineen, joka saa saman ohjaavan käyttäytymisen aikaan tukemisella ja vihjeporrastuksilla eikä gradientilla. [[checking-whether-educational-ai-works|Mistä tiedämme, että koulutustekoäly toimii oikein eikä vain saa hyviä pisteitä?]] kattaa sen mittaamisen, muuttuiko käyttäytyminen todella, ja [[llm-training-and-fine-tuning]] on käsitesivu kaiken tämän takana.

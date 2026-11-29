@@ -28,7 +28,7 @@ connected_articles: [ecnuclaw-k12-personalized-companion, epistemic-emotions-col
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-> [[intelligent-tutoring|YZ öğretmenliği]] sistemlerine duygusal farkındalık entegre etmek ölçülebilir [[pedagogy|pedagojik]] kazanımlar sağlayabilir, ancak aynı [[affective-computing|duygusal]] incelik, öğrenenin etkenliği empatik görünen otomasyonla aşındırıldığında zararları büyütme riski taşır. ([[kar-mathbuddy-affective-math-tutoring-2025]]) ([[favero-critical-ai-tutors-empower-enslave-2025]])
+> [[intelligent-tutoring|YZ öğretmenliği]] sistemlerine duygusal farkındalık entegre etmek ölçülebilir [[pedagogy|pedagojik]] kazanımlar sağlayabilir, ancak aynı [[affective-computing|duygusal]] incelik, öğrenenin etkenliği empatik görünen otomasyonla aşındırıldığında zararları büyütme riski taşır. ([[kar-mathbuddy-affective-math-tutoring-2025|Kar, 2025]]) ([[favero-critical-ai-tutors-empower-enslave-2025|Favero, 2025]])
 
 ## Dikkate Alınması Gereken Sorular
 
@@ -48,7 +48,7 @@ MathBuddy, iki modalite kullanarak öğrenci duygusunu dinamik olarak modelle:
 - **Konuşma metni** — hayal kırıklığı, kafanın karışıklığı ve güven için anlamsal ipuçları
 - **Yüz ifadeleri** — duygusal durumun gerçek zamanlı video yakalanması
 
-Duygular her iki modaliteden toplulaştırılır ve [[llm]] öğretmene [[prompt-engineering|istek metni iletmeden]] önce ilgili pedagojik stratejilerle eşlenerek duygusal olarak farkında yanıtlar üretir.
+Duygular her iki modaliteden toplulaştırılır ve [[llm|büyük dil modelleri]] öğretmene [[prompt-engineering|istek metni iletmeden]] önce ilgili pedagojik stratejilerle eşlenerek duygusal olarak farkında yanıtlar üretir.
 
 **Sonuçlar:**
 - Duygusal olmayan temele göre **+23 puanlık kazanma oranı** iyileştirmesi
@@ -70,7 +70,7 @@ Favero ve ark. (2025), YZ öğretmenleriyle duygusal [[student-engagement|katıl
 | Duygusal kalibrasyon, hızı kişiselleştirir | Derin [[personalized-learning|kişiselleştirme]] uyarlanabilir olmayan bağlamlara **aktarımı azaltabilir** |
 | Yüz izleme dikkati işaret eder | Sürekli video yakalama **gizlilik endişeleri** doğurur |
 
-Yazarlar, duygusal risklerin YZ kullanımı denetlenmediğinde [[self-efficacy]], [[agency]] ve [[well-being]] **aşınmasının** daha geniş bir örüntüsünün parçası olduğunu savunur.
+Yazarlar, duygusal risklerin YZ kullanımı denetlenmediğinde [[self-efficacy|öz yeterlilik]], [[agency|öğrenen etkenliği]] ve [[well-being|i̇yi olma hali]] **aşınmasının** daha geniş bir örüntüsünün parçası olduğunu savunur.
 
 **Risk, öğretmeni hiç açmayan kişilere de düşer.** [[shastry-gray-empathy-offloading-2026|Shastry ve Gray (2026)]], bir sistemin duygusal destek sağlayabileceğine inanıldıkça kişinin kendi duygusal desteğini sağlama isteğinin azaldığını bulmuş ve bu inanç ikinci deneylerinde nedensel çıkmıştır: empatik YZ hakkında sıradan bir haber metni okumak, tamamen algılanan kapasite üzerinden, destek yükünü devretmeyi artırmaya yetmiştir. Dördüncü çalışmaları, birey düzeyindeki çerçevenin gözden kaçırdığı bir toplumsal maliyet ekler. Bir öğrencinin destek için bir [[conversational-ai|sohbet robotuna]] gittiği söylenen katılımcılar, öğrenci bir arkadaşına gitmiş olsaydı yükü daha az devredeceklerini söylemiştir. Ardından o öğrenci hakkında daha az empati, daha çok kayıtsızlık sözcüğü yazmış ve öğrenciyi daha yabancı ve daha çaresiz olarak derecelendirmiştir. Dolayısıyla [[social-emotional-learning|sosyal-duygusal]] desteğin sağlanması, onu kullanan hiç kimse bir değişiklik bildirmese bile öğretmenin çevresinde seyrelebilir.
 
@@ -78,15 +78,15 @@ Yazarlar, duygusal risklerin YZ kullanımı denetlenmediğinde [[self-efficacy]]
 
 1. **Duygusal veri, öğrenen özerkliğini beslemeli, yerine koymamalı** — Öğretmen stratejisini uyarlar; öğrenci ifşa üzerinde kontrolü elinde tutar
 2. **Duygu tespiti konusunda şeffaflık** — Öğrenciler duygularının ne zaman ve nasıl çıkarıldığını bilmelidir
-3. **Çok sayıda sinyal arasında biri olarak duygu** — Bilişsel durum (örn. [[huang-interpretable-knowledge-tracing-2026]]) ve davranışsal katılımla birleştirin
-4. **[[multimodal]] sensörler için varsayılan olarak gizlilik** — Yüz/video verileri, yalnızca metne dayalı çıkarımdan daha güçlü korumalar gerektirir
+3. **Çok sayıda sinyal arasında biri olarak duygu** — Bilişsel durum (örn. [[huang-interpretable-knowledge-tracing-2026|Huang (2026)]]) ve davranışsal katılımla birleştirin
+4. **[[multimodal|çok kipli YZ]] sensörler için varsayılan olarak gizlilik** — Yüz/video verileri, yalnızca metne dayalı çıkarımdan daha güçlü korumalar gerektirir
 5. **Yörüngelerde tetikleyin, nokta tahminlerinde değil** — Sıralı duygu kısa menzilli kalıcılık ve yönelimli geçişler gösterir ve prob yakalanan raporlar (merak ve kafa karışıklığı çevresindeki öz döngüler), kendisi yakalananlardan (hayal kırıklığı, şaşkınlık, çatışma) farklı bir ölçümdür, bu nedenle müdahaleler özet frekanslardan çok diziyi hedeflemelidir ([[epistemic-emotions-collaborative-problem-solving|Anindho ve ark. (2026)]]).
 
 Diyaloglardan duygu çıkarımına bir sınır: [[ecnuclaw-k12-personalized-companion|Zhou, Li ve Zhang (2026)]], her turda — duygusal bir boyut dahil — beş boyutlu öğrenen profilini güncelleştirir ancak sinyalleri anahtar kelime sözlükleriyle çıkarır, bu nedenle önceden tanımlanmış anahtar kelimeler olmadan hayal kırıklığı ifade eden bir öğrenci profillenmez ve profil doğruluğu uzman yargısına karşı doğrulanmamıştır.
 
 ## Daha Geniş Güvenlikle İlişki
 
-Duygusal öğretmenlik, [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] ile [[motivation|motivasyonel]]-duygusal zarar boyutunda kesişir. "Fazla destekleyici" olan bir duygusal öğretmen, verimli mücadeleyi ve [[self-regulated-learning|öz düzenlemeyi]] yönlendiren hayal kırıklığını bastırabilir. Ayrıca bkz. [[llm-fallacy-misattribution]] — öğrenciler duygusal desteği gerçek ilişkiye bağlayabilir ve bağımlılığı güçlendirebilir.
+Duygusal öğretmenlik, [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] ile [[motivation|motivasyonel]]-duygusal zarar boyutunda kesişir. "Fazla destekleyici" olan bir duygusal öğretmen, verimli mücadeleyi ve [[self-regulated-learning|öz düzenlemeyi]] yönlendiren hayal kırıklığını bastırabilir. Ayrıca bkz. [[llm-fallacy-misattribution|Kim (2026)]] — öğrenciler duygusal desteği gerçek ilişkiye bağlayabilir ve bağımlılığı güçlendirebilir.
 
 ## Duygusal öğretmenliği uygulamaya geçirmek
 
@@ -110,7 +110,7 @@ Duygusal öğretmenlik, [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] 
 
 ## Yaygın yanlış anlamalar
 
-**“+23 puanlık kazanma oranı, duygusal öğretmenlerin daha iyi öğrettiğini gösterir.”** Daha dar bir şeyi gösterir. Karşılaştırma, tek bir sistem olan MathBuddy için duygusal olmayan bir temele karşı elde edilen kazanma oranıdır ve sekiz pedagojik boyut ile kullanıcı çalışmaları üzerinden puanlanmıştır; kazanma oranı bir tercih sonucudur, gerçek bir derste kalıcı öğrenmenin ölçüsü değildir. Dürüst iddia, duygudan haberdar strateji seçiminin yargılanan yanıt niteliğinde duygudan bağımsız strateji seçimini geçtiğidir; bu, etkileşim hakkında güçlü, [[learning-gains]] hakkında zayıf bir sonuçtur.
+**“+23 puanlık kazanma oranı, duygusal öğretmenlerin daha iyi öğrettiğini gösterir.”** Daha dar bir şeyi gösterir. Karşılaştırma, tek bir sistem olan MathBuddy için duygusal olmayan bir temele karşı elde edilen kazanma oranıdır ve sekiz pedagojik boyut ile kullanıcı çalışmaları üzerinden puanlanmıştır; kazanma oranı bir tercih sonucudur, gerçek bir derste kalıcı öğrenmenin ölçüsü değildir. Dürüst iddia, duygudan haberdar strateji seçiminin yargılanan yanıt niteliğinde duygudan bağımsız strateji seçimini geçtiğidir; bu, etkileşim hakkında güçlü, [[learning-gains|öğrenme kazanımları]] hakkında zayıf bir sonuçtur.
 
 **“Öğretmen empatik hissettiriyorsa öğrenciye yardım ediliyordur.”** Anlaşıldığını hissetmek ile öğretilmek birbirinden ayrılabilir ve zarar tam bu ikisinin arasındaki boşlukta yer alır. [[favero-critical-ai-tutors-empower-enslave-2025|Favero ve ark.]] parasosyal bağımlılığı tipik başarısızlık olarak tanımlar: öğrenci, kendini önemseyen bir sistemle ilişki kurabilirken [[metacognition|üstbilişsel]] angajmanı sessizce düşebilir ve empatinin kendisi bu kopuşun fark edilmesini zorlaştırır. [[llm-fallacy-misattribution|Yanlış atıf]] literatürü aynı bıçağın diğer yüzüdür; öğrenciler sisteme gerçek bir ilişki atfeder.
 

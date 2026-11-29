@@ -42,15 +42,15 @@ connected_articles: [gillette-partnership-ethics-genai-higher-education-2026, rh
 
 Matarajio ya madhara yenyewe yanaandikwa: katika data ya dodoso na vikundi lengwa vya Uswidi, [[gillette-partnership-ethics-genai-higher-education-2026|Gillette et al. (2026)]] wanaripoti hofu hiyo hiyo: asilimia 51 ya washiriki (n = 106) walidhani matumizi ya genAI yanaweza kudhoofisha maendeleo ya mtu binafsi, wakielekeza kwenye mmomonyoko wa [[critical-thinking|ufikiri wa kina]], [[creativity|ubunifu]] na uhuru badala ya kuvunja kanuni.
 
-Matumizi mabaya ya AI ni tofauti na matumizi ya AI. Matumizi yanaelezea kutumia AI kama nyongeza ya kujifunza — [[feedback]], kuzalisha mawazo, au msaada wa marekebisho unaoendelea kumuweka mwanafunzi katika kazi ya kiakili. Matumizi mabaya yanaelezea kubadilisha: kuhamisha kwa AI michakato hiyo hiyo ya kiakili (kuandika, kukumbuka, kuchanganua, marekebisho) ambayo hujenga ufahamu unaodumu. Madhara yaliyorekodiwa katika msingi wa ushahidi wa hifadhi ya maarifa si kuwa matumizi mabaya yanashindwa kusaidia; ni kwamba matumizi mabaya yanaharibu kwa njia inayotenda mafanikio ya baadaye yasiyosaidiwa.
+Matumizi mabaya ya AI ni tofauti na matumizi ya AI. Matumizi yanaelezea kutumia AI kama nyongeza ya kujifunza — [[feedback|maoni]], kuzalisha mawazo, au msaada wa marekebisho unaoendelea kumuweka mwanafunzi katika kazi ya kiakili. Matumizi mabaya yanaelezea kubadilisha: kuhamisha kwa AI michakato hiyo hiyo ya kiakili (kuandika, kukumbuka, kuchanganua, marekebisho) ambayo hujenga ufahamu unaodumu. Madhara yaliyorekodiwa katika msingi wa ushahidi wa hifadhi ya maarifa si kuwa matumizi mabaya yanashindwa kusaidia; ni kwamba matumizi mabaya yanaharibu kwa njia inayotenda mafanikio ya baadaye yasiyosaidiwa.
 
 ## Pengo la utendaji–kujifunza
 
-Dhana ya msingi, iliyoelezewa katika [[genai-performance-vs-learning]], ni kwamba generative AI ina urahisi kupanda **utendaji** — ufanisi wa papo hapo na ubora wa matokeo — huku mara nyingi ikipuuza uchakataji wa kina wa kiakili na wa [[metacognition|metaji]] unaohitajika kwa **kujifunza**. Zana inayoboresha utendaji kwa hivyo inaweza kudhoofisha kujifunza. Pengo sasa linaonyeshwa kwa sababu na athari katika kiwango cha uwanja: [[rct|jaribio la kubahatisha linalodhibitiwa]] lilipata kuwa msaada wa AI usio na vizuizi ulipanda utendaji wa mazoezi lakini ulipunguza alama za mitihani ya baadaye yasiyosaidiwa.
+Dhana ya msingi, iliyoelezewa katika [[genai-performance-vs-learning|Yan (2025)]], ni kwamba generative AI ina urahisi kupanda **utendaji** — ufanisi wa papo hapo na ubora wa matokeo — huku mara nyingi ikipuuza uchakataji wa kina wa kiakili na wa [[metacognition|metaji]] unaohitajika kwa **kujifunza**. Zana inayoboresha utendaji kwa hivyo inaweza kudhoofisha kujifunza. Pengo sasa linaonyeshwa kwa sababu na athari katika kiwango cha uwanja: [[rct|jaribio la kubahatisha linalodhibitiwa]] lilipata kuwa msaada wa AI usio na vizuizi ulipanda utendaji wa mazoezi lakini ulipunguza alama za mitihani ya baadaye yasiyosaidiwa.
 
 ## Mikakati ya madhara
 
-- **[[cognitive-surrender]]** — neno ambalo watafiti hutumia kwa wanafunzi kuhamisha kufikiri kwa AI kama utegemezi wa kupitisha, usio na tafakari, tofauti na aina ya kimakusudi na ya kimkakati ya [[cognitive-offloading]]. Huzalisha kupungua kwa kiwango cha kujua kudumu kwa watu wengi.
+- **[[cognitive-surrender|kujisalimisha kwa kiakili]]** — neno ambalo watafiti hutumia kwa wanafunzi kuhamisha kufikiri kwa AI kama utegemezi wa kupitisha, usio na tafakari, tofauti na aina ya kimakusudi na ya kimkakati ya [[cognitive-offloading|kupunguza mzigo wa kiakili]]. Huzalisha kupungua kwa kiwango cha kujua kudumu kwa watu wengi.
 - **Kunakili majibu kama tegemeo** — matumizi mabaya yanahamasishwa kidogo na makosa ya AI kuwapotosha wanafunzi kuliko na wanafunzi kunakili majibu badala ya kujifunza. Pale uchanganuzi wa [[student-engagement|mahususi]] unaonyesha wanafunzi wengi "wanaomba jibu," madhara ya kujifunza yanafuatia.
 - **Kudhoofika kwa motisha** — kupatika inayohisika kwa njia ya mkato ya AI isiyo na juhudi hupunguza motisha ya kujitegemea na uvumilivu, kwa [[self-determination-theory|nadharia ya kujitambua]]. Kwa sababu uvumilivu ndio unazalisha kujifunza kwa kina, udhoofu wake huongeza madhara ya moja kwa moja.
 - **Kupokonywa kwa kujifunza** — kubadilishwa kwa matokeo ya AI kwa michakato inayohitaji juhudi (kueleza kwa kina, kukumbuka, kujieleza mwenyewe) ambayo inaimarisha maarifa, kulingana na [[cognitive-offloading|Kutegemea Kupita Kiasi]].
@@ -74,9 +74,9 @@ Ufafanuzi wa vitendo muhimu zaidi ni kwamba madhara **yanateua kwa aina ya tathm
 
 ## Athari na dawa
 
-- **[[guardrails]] badala ya ufikiaji wa kawaida:** kuweka ilani kwa [[prompt-engineering|dokezo-si-jibu]] na [[scaffolding]] iliyoandikwa na mwalimu huzima athari ya tegemeo (ona [[generative-ai-guardrails-harm-learning]]).
+- **[[guardrails|vizuizi vya usalama]] badala ya ufikiaji wa kawaida:** kuweka ilani kwa [[prompt-engineering|dokezo-si-jibu]] na [[scaffolding|ngazi za msaada]] iliyoandikwa na mwalimu huzima athari ya tegemeo (ona [[generative-ai-guardrails-harm-learning|Bastani (2025)]]).
 - **[[assessment|Kubuni tathmini]]:** tathmini zinazopinga AI na zilizo na usimamizi/zisizosaidiwa zinahitajika kufichua — na kuvunja — matumizi mabaya.
-- **Ujuzi na metaji:** mafunzo ya [[ai-literacy]] na [[self-regulated-learning]] yanayosaidia wanafunzi kutambua mifumo ya tegemeo na gharama ya kupuuza kazi yao ya kiakili.
+- **Ujuzi na metaji:** mafunzo ya [[ai-literacy|ujuzi wa AI]] na [[self-regulated-learning|kujifunza kwa kujidhibiti]] yanayosaidia wanafunzi kutambua mifumo ya tegemeo na gharama ya kupuuza kazi yao ya kiakili.
 
 ## Kutokuwa na mahusiano ya mazungumzo katika zama za LLM
 

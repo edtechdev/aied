@@ -25,7 +25,7 @@ connected_articles: [chain-behind-claim-warrantability-2026, liu-tool-tutor-crut
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **质性研究（qualitative research）** — 研究人们如何*体验、解释并赋予现象意义*的一族实证方法，通常通过语言、观察与制品而非数字进行。在 [[ai-education|AI 教育]]中，质性方法揭示学生与教师实际如何体验 [[generative-ai|AI 工具]]——那些标准化测量所错过的意义、张力、伤害与机制。因为教育中的 AI 变化迅速，且其效应常由情境、感知以及 [[trust]] 与 [[agency]] 这类有争议的构念中介，质性工作与 [[quantitative-research|定量]]设计并置不可或缺（见 [[research-methods-aied]]）。
+> **质性研究（qualitative research）** — 研究人们如何*体验、解释并赋予现象意义*的一族实证方法，通常通过语言、观察与制品而非数字进行。在 [[ai-education|AI 教育]]中，质性方法揭示学生与教师实际如何体验 [[generative-ai|AI 工具]]——那些标准化测量所错过的意义、张力、伤害与机制。因为教育中的 AI 变化迅速，且其效应常由情境、感知以及 [[trust|信任]] 与 [[agency|学习者自主性]] 这类有争议的构念中介，质性工作与 [[quantitative-research|定量]]设计并置不可或缺（见 [[research-methods-aied|教育人工智能的研究方法]]）。
 
 ## 值得思考的问题
 
@@ -50,18 +50,18 @@ connected_articles: [chain-behind-claim-warrantability-2026, liu-tool-tutor-crut
 [[ober-prompt-engineering-interview-transcripts-2026|Ober 等人（2026）]]展示了一种混合变体：主题建模为主题分析搭脚手架，LLM 生成的标签又反过来喂养编码簿的精炼。在六场、共 13 名教师的焦点小组中，这条由人驱动的流水线从一份包含六个初步扎根理论主题的版本 1 编码簿，推进到精炼后的版本 2——新增了一个"教学"类别，把整体技能与子技能的优先级分开，并使社会与情境维度显性化。ChatGPT-4o 与 Copilot 两种 GPT-4 实现为数据衍生的主题打标签，差异很小——在沟通类 H 簇上有 33.3%（21 个中的 7 个）标签相同，在数字素养类上有 43.8%（16 个中的 7 个）相同——人工复核未发现幻觉。
 
 ### 扎根理论
-扎根理论*从数据*建构理论，而非检验一个先验框架，用迭代编码（开放 → 主轴 → 选择性）直到理论饱和。它非常适合为涌现中的教育–AI 现象建构新理论。[[liu-tool-tutor-crutch-programming-2026|Liu et al.]]发展了*工具、导师还是拐杖*的扎根理论——学生在 [[cs-education|编程教育]]中如何对 AI 做认知 [[scaffolding|脚手架]]或卸载的三模式类型学——直接对 [[cognitive-offloading]] 做理论化。[[favero-critical-ai-tutors-empower-enslave-2025|一项关于批判性 AI 导师的扎根理论研究]]考察这类导师是赋权还是奴役学习者。[[genai-feedback-design-multisite-experiment|以人为本的 GenAI 反馈设计]]在一项多地点研究中使用扎根分析。关于这类扎根理论如何喂养本领域的理论建构，另见 [[theory-development-aied]]。
+扎根理论*从数据*建构理论，而非检验一个先验框架，用迭代编码（开放 → 主轴 → 选择性）直到理论饱和。它非常适合为涌现中的教育–AI 现象建构新理论。[[liu-tool-tutor-crutch-programming-2026|Liu et al.]]发展了*工具、导师还是拐杖*的扎根理论——学生在 [[cs-education|编程教育]]中如何对 AI 做认知 [[scaffolding|脚手架]]或卸载的三模式类型学——直接对 [[cognitive-offloading|认知外包]] 做理论化。[[favero-critical-ai-tutors-empower-enslave-2025|一项关于批判性 AI 导师的扎根理论研究]]考察这类导师是赋权还是奴役学习者。[[genai-feedback-design-multisite-experiment|以人为本的 GenAI 反馈设计]]在一项多地点研究中使用扎根分析。关于这类扎根理论如何喂养本领域的理论建构，另见 [[theory-development-aied|教育人工智能中的理论发展]]。
 
 ### 现象学与现象图析
 现象学路径研究一个现象的*活生生的经验*——与 AI 一起学习是什么感觉——而现象图析研究人们体验与理解一个现象的*质性上不同的方式*（产出"描述范畴"）。[[absent-cognitive-baseline-2026|《缺失的认知基线》]]借助学生在 AI 下[[self-assessment|自我评估]]的活生生经验，理论化一个结构性缺口；[[metacognitively-discordant-completion-genai-2026|一项现象学研究]]捕捉那种在明知不理解的情况下与 AI 一起完成工作的体验；[[genai-runaway-object-math-higher-ed|一项社会文化的、解释性的研究]]分析 GenAI 如何在 [[math-education|数学]]学术实践中变成一匹"失控的野马"。
 
 ### 话语分析
-话语分析考察语言使用如何建构意义、身份与权力——分析课堂话语、书面文本或互动序列。[[nspa-neuro-symbolic-pedagogical-alignment-2026|NSPA]]开展长视野的课堂*话语分析*（此处由计算辅助），以缓解理解课堂互动中的方言偏见；[[scaffolding-critical-engagement-genai-minority-students|一项关于少数族裔预科学生的研究]]分析 [[prompt-engineering]] 任务中的协作*话语*。话语分析与 [[educational-nlp]] 结合时，在质性解释与计算方法之间架起桥梁。
+话语分析考察语言使用如何建构意义、身份与权力——分析课堂话语、书面文本或互动序列。[[nspa-neuro-symbolic-pedagogical-alignment-2026|NSPA]]开展长视野的课堂*话语分析*（此处由计算辅助），以缓解理解课堂互动中的方言偏见；[[scaffolding-critical-engagement-genai-minority-students|一项关于少数族裔预科学生的研究]]分析 [[prompt-engineering|提示工程]] 任务中的协作*话语*。话语分析与 [[educational-nlp|教育NLP]] 结合时，在质性解释与计算方法之间架起桥梁。
 
 [[genai-higher-ed-agency-responsibility-discourse-2026|Poudyal（2026）]]展示了话语编码如何被渲染为可数规则从而可审计：在 366 篇摘要与 91,405 个 token 上，一处关联只有当某个行为者位于某个谓词之前、中间隔着不超过六个词时才算成立，名词邻近被排除，于是"[[governance|AI governance]]"永远不作为"AI 在治理"的证据——这是一种基于规则的近似，而非依存句法分析，其局限由设计本身声明。
 
 ### 观察与民族志
-观察研究在情境中观看行为；民族志把这一点延伸为对一个场景持续、沉浸式的研究，研究者常以参与式观察者身份在场。[[trio-ethnography-llm-programming-education|一项三人民族志]]追踪 LLM 支持的编程教育中学生的解释如何演化；[[zha-ai-literacy-biology-case-study|一项课堂案例研究]]观察 [[ai-literacy]] 在 [[biology-education|生物]]中的整合。观察方法捕捉*实际*行为（学习者拿 AI 做什么），而非被报告的行为——补充了那些主导态度的 [[educational-measurement|定量测量]]的自我报告调查。
+观察研究在情境中观看行为；民族志把这一点延伸为对一个场景持续、沉浸式的研究，研究者常以参与式观察者身份在场。[[trio-ethnography-llm-programming-education|一项三人民族志]]追踪 LLM 支持的编程教育中学生的解释如何演化；[[zha-ai-literacy-biology-case-study|一项课堂案例研究]]观察 [[ai-literacy|AI 素养]] 在 [[biology-education|生物]]中的整合。观察方法捕捉*实际*行为（学习者拿 AI 做什么），而非被报告的行为——补充了那些主导态度的 [[educational-measurement|定量测量]]的自我报告调查。
 
 ### 案例研究
 案例研究是对一个有界个案（一门课、一所机构、单个学习者）用多种数据源所做的深入调查。[[drummond-genai-business-schools-framework-2026|一项商学院案例研究]]生成一个由学生知情的 GenAI 教与学框架；[[zha-ai-literacy-biology-case-study|一项生物案例研究]]记录 AI 素养的整合。案例研究以深度换广度，强于理论生成与可迁移洞见，而非推广。[[khlaif-assistive-genai-visually-impaired-2026|Khlaif et al.（2026）]]提供了对三所巴勒斯坦大学 21 名视障本科生的质性案例研究，用半结构化访谈的主题分析展示 GenAI 如何充当 [[assistive-technology|辅助技术]]以支持 [[inclusive-learning|融合学习]]——这是案例研究浮现出定量测量所错过之机制（个性化适配、教师增强、教育平权）的一个例子。
@@ -75,20 +75,20 @@ connected_articles: [chain-behind-claim-warrantability-2026, liu-tool-tutor-crut
 
 ## 质性研究在 AI 教育中如何出现
 
-- **机制与过程。**质性工作揭示 AI *为何*帮助或伤害。[[same-ai-different-pathways]] 用质性脉络拆解跨情境的 AI-[[sociocultural-learning|中介学习]]机制
-- **信任、能动性与身份。**有争议的、主观的构念往往最好做质性研究。[[t2i-competence-paradox-2026]] 浮现出艺术与设计学生如何协商轻松、风险与创作身份；[[genai-runaway-object-math-higher-ed]] 捕捉 AI 在重塑学术身份与实践中的角色。
-- **公平与代表性不足的声音。**质性工作把大规模调查常排除的视角置于中心——[[scaffolding-critical-engagement-genai-minority-students|少数族裔学生]]、[[becker-chatgpt-typology-physics-2026|持怀疑的非使用者]]。这连接到 [[equity-in-ai-education]]。
+- **机制与过程。**质性工作揭示 AI *为何*帮助或伤害。[[same-ai-different-pathways|Shen (2026)]] 用质性脉络拆解跨情境的 AI-[[sociocultural-learning|中介学习]]机制
+- **信任、能动性与身份。**有争议的、主观的构念往往最好做质性研究。[[t2i-competence-paradox-2026|Liu (2026)]] 浮现出艺术与设计学生如何协商轻松、风险与创作身份；[[genai-runaway-object-math-higher-ed|Bakogianni (2026)]] 捕捉 AI 在重塑学术身份与实践中的角色。
+- **公平与代表性不足的声音。**质性工作把大规模调查常排除的视角置于中心——[[scaffolding-critical-engagement-genai-minority-students|少数族裔学生]]、[[becker-chatgpt-typology-physics-2026|持怀疑的非使用者]]。这连接到 [[equity-in-ai-education|公平性]]。
 - **类型学与分类学建构。** [[becker-chatgpt-typology-physics-2026|一份 ChatGPT 采纳的质性类型学]]区分实用型使用者与怀疑型非使用者——这些类别为后续调查工具的设计提供信息。
 - **跨文件的可比编码。** [[genai-governance-australian-higher-ed-2026|Poudyal（2026）]]把 15 个固定情境应用于 20 所大学的公开政策，得出 300 项可比分类，并报告一位独立的第二位编码者只匹配了其中 57.3%（κ = 0.395）——使编码方案的脆弱性可见，而非让一致性保持未言明。
 
 ## AI 与质性分析
 
-近期一个独特的发展是用 [[llm|LLM]] 协助质性编码。证据是告诫性的：[[human-vs-llm-ordered-coding|Misiejuk 等人（2026）]]显示 LLM 与人的编码分歧，误差在时间分析中级联放大；[[agreement-not-quality-llm-coding-verification|Agreement Is Not Quality]] 显示，当人的共识不是真值时，人–LLM 编码的*一致性*不等于编码的*质量*。LLM 辅助编码可以规模化并加速质性分析，但其产出需要对照 [[human-in-the-loop-ai|人的判断]]来验证——这是质性研究与 [[educational-nlp]] 和 [[ai-ed-evaluation]] 的一个重要交点。
+近期一个独特的发展是用 [[llm|LLM]] 协助质性编码。证据是告诫性的：[[human-vs-llm-ordered-coding|Misiejuk 等人（2026）]]显示 LLM 与人的编码分歧，误差在时间分析中级联放大；[[agreement-not-quality-llm-coding-verification|Agreement Is Not Quality]] 显示，当人的共识不是真值时，人–LLM 编码的*一致性*不等于编码的*质量*。LLM 辅助编码可以规模化并加速质性分析，但其产出需要对照 [[human-in-the-loop-ai|人的判断]]来验证——这是质性研究与 [[educational-nlp|教育NLP]] 和 [[ai-ed-evaluation|人工智能教育评价]] 的一个重要交点。
 
 [[keith-llm-prompting-human-coding-theory-concepts-essays-2026|Keith 等人（2026）]]报告了首批正面的、量化的单一 LLM 编码结果：在四个模型、五个零样本提示与 8,040 行数据上，人与模型在"列举"判断上的相关为 r = .75。当模型判断某个定义是否正确时，一致性降至 r = .56，估计的每构念误差从 .11 升至 .27，偏差则从"列举"的 0.027 升到"正确定义"的 0.254。驱动与人类编码者对应关系的是模型身份，而非提示的精细化——在这个界定良好的二元任务中，只要模型选得好，零样本提示就能达到高一致性。
 
 **流畅产出问题与可辩护性（warrantability）。** [[chain-behind-claim-warrantability-2026|Holster（2026）]]锐化了为何准确与披露对 AI 辅助的质性工作是不充分的标准。因为 LLM 能在几分钟内把大型文档集重组成流畅的主题、引语与流行度主张，它们可以隐藏产出它们的分析路径——而人们倾向于把易于处理、流畅的产出评为更真实。Holster 提议把**可辩护性**作为准确与披露的补充：一项 AI 辅助的解释，当"从源数据到主张"的路径保持*可检视、可争议、可修订*时，就是可辩护的。其建设性机制是**语义透镜**（对一个文档集跨抽象层级的有记录的重组）以及一套相对主张的**可辩护性制品**库——源链接的主题表、透镜栈与证据之流——被设计进工具中，使流畅的分析也产出一条可回溯的路径记录。这把本领域的审计轨迹传统延伸到生成式时代，并给审阅者一些具体的、除最终解释之外可以争议的东西。
-- **在 [[agentic-ai|多智能体]] LLM 编码中，可靠性不是准确率。**一个文献驱动的流水线，由两个 AI 编码者独立编码、辩论并调和分歧，在每个数据集与每个标签上都产出高于 Cohen's kappa 0.85 的编码者间一致性，而判据 F1 从 0.31 到 0.89（均值 0.68，SD 0.16）——两者都错的智能体之间高度一致。更长的编码册（t = -11.702）与更相似的片段（t = -9.249）降低了初始准确率，而讨论轮数与准确率正相关（t = 7.997），被正确解决的冲突与协作模式则与准确率负相关（t = -9.720 与 -8.420），所以收敛是正确性的弱代理。其实际含义是：AI 辅助编码需要对照人类参考做清单层面的裁定，而非以智能体间一致性作为质量信号。([[llm-qualitative-coding-consensus-2026]])
+- **在 [[agentic-ai|多智能体]] LLM 编码中，可靠性不是准确率。**一个文献驱动的流水线，由两个 AI 编码者独立编码、辩论并调和分歧，在每个数据集与每个标签上都产出高于 Cohen's kappa 0.85 的编码者间一致性，而判据 F1 从 0.31 到 0.89（均值 0.68，SD 0.16）——两者都错的智能体之间高度一致。更长的编码册（t = -11.702）与更相似的片段（t = -9.249）降低了初始准确率，而讨论轮数与准确率正相关（t = 7.997），被正确解决的冲突与协作模式则与准确率负相关（t = -9.720 与 -8.420），所以收敛是正确性的弱代理。其实际含义是：AI 辅助编码需要对照人类参考做清单层面的裁定，而非以智能体间一致性作为质量信号。([[llm-qualitative-coding-consensus-2026|Kim and Mitchell, 2026]])
 
 一个微调过的 BERT 分类器成为首个达到人类编码者间信度的自动编码者：[[ye-fine-tuned-bert-coding-comparison-gpt4-2026|Ye 等人（2026）]]在样本外双编码数据集（N = 134）上报告与人类编码者的 Cohen's Kappa 为 0.85，而两位人类编码者之间为 0.83。BERT 还达到准确率 0.93、精确率 0.92、召回率 0.98 与 F1 0.95，并泛化到另一个研究团队的论文，Kappa 为 0.86（n = 150）。作者把这一结果与一套"训练–验证–应用–再训练"的工作流配对，保留一个双编码的人工样本作为常设的信度检查。
 
@@ -96,10 +96,10 @@ connected_articles: [chain-behind-claim-warrantability-2026, liu-tool-tutor-crut
 
 ## 优势与局限
 
-- **优势：**深刻的生态与概念洞见；浮现意料之外的现象、风险与机制；对理论建构至关重要（见 [[theory-development-aied]]）；捕捉意义、情境与有争议的构念；把代表性不足的视角置于中心；强于研究标准化测量尚未跟上的快变现象。
+- **优势：**深刻的生态与概念洞见；浮现意料之外的现象、风险与机制；对理论建构至关重要（见 [[theory-development-aied|教育人工智能中的理论发展]]）；捕捉意义、情境与有争议的构念；把代表性不足的视角置于中心；强于研究标准化测量尚未跟上的快变现象。
 - **局限：**统计推广性有限；解释性且依赖研究者（可靠性关切）；样本小；对因果主张的支撑较弱；发现难以跨研究综合；耗时费力。
 
-定性与定量方法是互补而非对手——见 [[research-methods-aied]] 了解它们如何对比与三角互证，以及 [[mixed-methods-research|混合方法]] 了解把两者结合起来的设计。
+定性与定量方法是互补而非对手——见 [[research-methods-aied|教育人工智能的研究方法]] 了解它们如何对比与三角互证，以及 [[mixed-methods-research|混合方法]] 了解把两者结合起来的设计。
 
 ## 常见误解
 

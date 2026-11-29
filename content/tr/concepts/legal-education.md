@@ -33,7 +33,7 @@ updated: "2026-11-21T17:00:00-05:00"
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-> **Hukuk Eğitimi** — avukatların mesleki hazırlanmasını ve [[generative-ai|üreten YZ]]’nin her programın yüzleştiği sorunun en keskin biçimini ortaya koyduğu disiplini tanımlar: hukuk fakültesi görevlerinde yardımla gerçekleştirilen performans, lisansın dayandığı analizin kanıtı mıdır? Yapısı olağandışıdır. Amerika Birleşik Devletleri’nde [[curriculum-design|müfredanın]] [[governance]] yönetişimi bir bakanlık müfredatı yerine ABA akreditasyonu ve ruhsat veren bir [[summative-assessment|sınav]] üzerinden işler; öğretim, öğrencilerin hazırlık okumasını kendilerinin yapmış olarak gelmelerine dayanan dava usulü (case method) ve [[socratic-method|Sokratik]] diyaloğa yaslanır; klinikler ve hukukî yazım dersleri [[experiential-learning|deneyimsel]] yükü taşır; ve öğrencilerin bağlanacağı meslekî davranış kuralları, öğretilmekte oldukları araçlara şimdiden uygulanmaktadır. YZ, hukukî araştırma platformları, dilekçe taslağı hazırlama desteği, hipotetik senaryo üretimi ve bar (avukatlık sınavı) hazırlığı yoluyla girer; ayırt edici başarısızlığı yanlış bir not değil, uydurma bir atıftır.
+> **Hukuk Eğitimi** — avukatların mesleki hazırlanmasını ve [[generative-ai|üreten YZ]]’nin her programın yüzleştiği sorunun en keskin biçimini ortaya koyduğu disiplini tanımlar: hukuk fakültesi görevlerinde yardımla gerçekleştirilen performans, lisansın dayandığı analizin kanıtı mıdır? Yapısı olağandışıdır. Amerika Birleşik Devletleri’nde [[curriculum-design|müfredanın]] [[governance|YZ yönetişimi]] yönetişimi bir bakanlık müfredatı yerine ABA akreditasyonu ve ruhsat veren bir [[summative-assessment|sınav]] üzerinden işler; öğretim, öğrencilerin hazırlık okumasını kendilerinin yapmış olarak gelmelerine dayanan dava usulü (case method) ve [[socratic-method|Sokratik]] diyaloğa yaslanır; klinikler ve hukukî yazım dersleri [[experiential-learning|deneyimsel]] yükü taşır; ve öğrencilerin bağlanacağı meslekî davranış kuralları, öğretilmekte oldukları araçlara şimdiden uygulanmaktadır. YZ, hukukî araştırma platformları, dilekçe taslağı hazırlama desteği, hipotetik senaryo üretimi ve bar (avukatlık sınavı) hazırlığı yoluyla girer; ayırt edici başarısızlığı yanlış bir not değil, uydurma bir atıftır.
 
 ## Dikkate Alınması Gereken Sorular
 
@@ -43,7 +43,7 @@ updated: "2026-11-21T17:00:00-05:00"
 
 ## Giriş
 
-Hukuk eğitimi, kendi davranış kurallarına, kendi akreditasyon kurumuna ve kendi eleme sınavına sahip lisanslı bir mesleğe hazırlar; bu da onu, bilgi tabanında [[educational-policy-ai|eğitim politikası]], mesleki [[regulation]] ve değerlendirme geçerliliğinin en sıkı biçimde kesiştiği disiplin yapar. [[medical-education|Tıp ve Sağlık Meslekleri Eğitimi]] ile [[nursing-education|Hemşirelik Eğitimi]] ile birlikte okul dersi değil bir [[professional-training]] disiplini olarak yer alır, ancak ayırt edici özelliği usule dayanır: hukuk fakültelerinin karar vermesi gereken şeylerin çoğu YZ ile *nasıl* öğretileceği değil, onunla uygulama yapacak bir mezunun *meslekî etik kurallarının ne gerektirdiğidir*.
+Hukuk eğitimi, kendi davranış kurallarına, kendi akreditasyon kurumuna ve kendi eleme sınavına sahip lisanslı bir mesleğe hazırlar; bu da onu, bilgi tabanında [[educational-policy-ai|eğitim politikası]], mesleki [[regulation|eğitimde YZ regülasyonu]] ve değerlendirme geçerliliğinin en sıkı biçimde kesiştiği disiplin yapar. [[medical-education|Tıp ve Sağlık Meslekleri Eğitimi]] ile [[nursing-education|Hemşirelik Eğitimi]] ile birlikte okul dersi değil bir [[professional-training|i̇ş yeri öğrenmesi]] disiplini olarak yer alır, ancak ayırt edici özelliği usule dayanır: hukuk fakültelerinin karar vermesi gereken şeylerin çoğu YZ ile *nasıl* öğretileceği değil, onunla uygulama yapacak bir mezunun *meslekî etik kurallarının ne gerektirdiğidir*.
 
 Kanıt tabanı şu anda ince ve politika ağırlıklıdır. Sayfayı belirleyen önemli bir makale vardır: [[gutowski-hurley-genai-policy-legal-education-2025|Gutowski ve Hurley (2025)]], ABA onaylı ABD hukuk fakültelerindeki kurumsal üreten YZ politikalarını incelemiş, karşılaştırmış ve bir yönetişim çerçevesi önermiştir. Bu dengesizliğin kendisi bir bulgudur ve sayfa bunu görmezden gelmek yerine açıkça belirtir.
 
@@ -76,7 +76,7 @@ Ayrıca sektörün kanıt tabanının ne kadar ince olduğunu belgeler. ABA’n�
 
 Üç şey, hukuk eğitimini bir konu alanından fazlası yapar.
 
-Vaka yöntemi, daha geniş [[case-based-learning]] ailesinin bir üyesidir; o sayfa hazırlanmış vakaları ve vaka tartışmasını probleme dayalı sorgulamadan ve benzetimden ayırır.
+Vaka yöntemi, daha geniş [[case-based-learning|vaka temelli öğrenme]] ailesinin bir üyesidir; o sayfa hazırlanmış vakaları ve vaka tartışmasını probleme dayalı sorgulamadan ve benzetimden ayırır.
 
 **Değerlendirme geçerliliği mesleki yeterlilikten ayrılamaz.** Hukuk fakültesi döneminde [[cognitive-offloading|aşırı dış kaynak kullanımının]] mezunları bağımsız hukukî analiz ve savunma gerektiren işe hazırlıksız bırakmasından korkulmaktadır; akıcı çıktıyı ödüllendiren notlandırma, bir öğrencinin kavrayışını bir modelinkinden ayırt edemez. [[assessment-validity|Geçerlilik]] sorunu bu nedenle akademik değildir.
 

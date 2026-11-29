@@ -1,8 +1,9 @@
 ---
 title: "Como evito que os estudantes dependam excessivamente da IA?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-11-15T15:37:46-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 connected_faqs: [study-with-ai, verify-ai-output, asynchronous-online-courses-ai, ai-disabled-neurodivergent-learners]
+connected_podcasts: [design-dont-detect]
 weight: 80
 type: faq
 foundations: [cognitive-offloading, reducing-ai-misuse]
@@ -13,7 +14,7 @@ research_method: [literature review, experiment]
 audience: [instructors, instructional designers]
 level: [higher ed, secondary, k 12]
 translation_of: faqs/reducing-over-reliance
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-27T18:15:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -129,6 +130,16 @@ O feedback que mira uma crença estável funciona antes de a tarefa começar. O 
 
 A redação do prompt importa menos que a sua posição. Antes de uma unidade, pergunte o que o estudante espera que seja difícil e por quê. Durante ela, pergunte em que passo ele está travado e o que já tentou. Uma reflexão de fim de projeto registra sobretudo o que aconteceu, e é por isso que muda tão pouco. Mantenha a previsão na mesma página do trabalho, para que a comparação no final não custe arquivamento.
 
+## Os estudantes podem aprender a reconhecê-la?
+
+Sim, com uma ressalva que importa para o planejamento. Os estudantes podem aprender a notar quando uma ferramenta está pensando por eles, mas a habilidade vem da prática de julgar a saída contra um padrão, não de usar mais a ferramenta. Um estudante que nunca recebeu critérios para uma boa resposta não tem contra o que comparar a resposta do modelo. [[yu-verification-without-criteria-2026|Yu e colegas (2026)]] chamam o resultado de verificação sem critérios.
+
+A revisão deles de 65 estudos encontrou monitoramento e avaliação em quase todos os estudos, e nenhum estudo que ensinasse aos aprendizes os critérios pelos quais uma saída de IA deveria ser julgada. As intervenções provocavam pausas e explicações, o que pode produzir a aparência de reflexão sem um padrão contra o qual refletir. A implicação prática é declarar os critérios antes da primeira consulta e então pedir que o estudante os aplique à saída.
+
+A evidência sobre treinamento é promissora e indireta. [[ai-literacy-evidence|Intervenções de letramento em IA]] produzem ganhos maiores quando ficam dentro de uma tarefa disciplinar e acontecem mais de uma vez, e o continuum de cinco estágios é baseado na prática, não validado. [[suazo-cognitive-offloading-critical-autonomy-review-2026|Suazo e colegas (2026)]] descobriram que a pedagogia e o desenho da avaliação medeiam o resultado mais do que a tecnologia. Nenhum estudo aqui testa se os estudantes levam o reconhecimento para uma tarefa sem assistência semanas depois. Trate isso como uma rotina ensinável com uma aposta mensurável: uma frase de critérios antes da consulta, uma conferência depois da saída e uma comparação sem assistência para ver se a lacuna diminui.
+
+A versão voltada ao estudante dessa rotina está em [[study-with-ai]].
+
 ## Espere que o risco se concentre
 
 [[lodge-loble-cognitive-offloading-2026|Lodge and Loble (2026)]] localizam o risco no conhecimento prévio e na autorregulação e nomeiam uma **lacuna metacognitiva de [[equity-in-ai-education|equidade]]**: usar bem a IA exige recursos que os novatos não têm, então os estudantes que mais precisam da prática são os mais propensos a delegar a própria aprendizagem. Eles relatam que 80% dos estudantes australianos já usam IA e que dois terços dos professores do início do ensino secundário também usam (OECD 2025).
@@ -173,7 +184,7 @@ Isso lhe deixa uma aposta razoável, feita a baixo custo. Mude uma atividade, ma
 
 **"Os estudantes mais fracos não vão simplesmente fracassar na conferência sem assistência?"** Às vezes vão, e esse resultado é informação, não um veredito. Uma conferência sem ferramenta em que boa parte da turma fracassa diz que a prática estava carregando o desempenho, o que era justamente o que você precisava saber. Pese isso como evidência, reensine o que ela expõe e ofereça uma segunda tentativa em uma tarefa paralela. Nenhum estudo aqui testa se reensinar após uma conferência sem assistência malsucedida recupera a aprendizagem, então essa parte é o seu julgamento profissional.
 
-**"Alguns dos meus estudantes usam IA como scaffolding honesto. Devo impedi-los?"** Não. Um estudante que lê uma dica, tenta o passo e confere o resultado está fazendo o descarregamento duplicativo que sobrevive à retirada da ferramenta. O que você quer é uma tarefa que mantenha esse uso disponível e torne a versão executiva menos recompensadora, o que é uma questão do que a tarefa coleta e do que a rubrica paga.
+**"Alguns dos meus estudantes usam IA como scaffolding honesto. Devo impedi-los?"** Não. Um estudante que lê uma dica, tenta o passo e confere o resultado está fazendo o descarregamento duplicativo que sobrevive à retirada da ferramenta. O que você quer é uma tarefa que mantenha esse uso disponível e torne a versão executiva menos recompensadora, o que é uma questão do que a tarefa coleta e do que a [[rubrics|rubrica]] paga.
 
 **"A evidência é frágil, então por que mudar qualquer coisa?"** Ela é frágil em pontos específicos, que os limites acima nomeiam. O que é consistente entre os estudos é a direção: posicionamento, conferência visível e uma medida sem assistência. Uma atividade alterada, com o resultado sem assistência preservado, é uma aposta pequena o bastante para correr com base nisso.
 
@@ -191,4 +202,4 @@ Isso lhe deixa uma aposta razoável, feita a baixo custo. Mude uma atividade, ma
 
 ## Para onde ir agora
 
-A questão vizinha, se a IA produz aprendizagem afinal, está coberta em [[does-ai-help-students-learn]]. [[reduce-ai-cheating]] trata da integridade e dos limites da detecção, e [[redesign-assessment-ai-era]] cobre a arquitetura de avaliação que esta página pressupõe. Para as ideias de base, veja [[cognitive-offloading|dependência excessiva]], [[metacognition|metacognição]] e [[desirable-difficulties|dificuldades desejáveis]].
+A questão vizinha, se a IA produz aprendizagem afinal, está coberta em [[does-ai-help-students-learn|usar IA realmente ajuda meus estudantes a aprender?]]. [[reduce-ai-cheating|Como posso reduzir a cola com IA no meu curso?]] trata da integridade e dos limites da detecção, e [[redesign-assessment-ai-era|como redesenho a avaliação para que uma nota ainda me diga algo defensável sobre o que o estudante sabe ou consegue fazer?]] cobre a arquitetura de avaliação que esta página pressupõe. Para as ideias de base, veja [[cognitive-offloading|dependência excessiva]], [[metacognition|metacognição]] e [[desirable-difficulties|dificuldades desejáveis]].

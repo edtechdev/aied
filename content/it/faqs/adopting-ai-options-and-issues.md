@@ -47,7 +47,7 @@ Un docente o uno studente prende una decisione sui dati prima che una decisione 
 
 Sappi cosa fa bene lo strumento. Il testo generato è più forte nella stesura, nella ristrutturazione e nella sintesi, e più debole nell'aritmetica, nelle citazioni e in tutto ciò che richiede fatti aggiornati. Sappi anche quanto ti costa. Un livello gratuito è gratuito perché l'uso è il prodotto o perché il livello cambierà, e entrambe le cose sono una ragione per tenere a mente una via d'uscita.
 
-Restano due domande. Chi altro è coinvolto, dato che uno strumento che rimodella un corso è una decisione per gli studenti che vi partecipano. E se è consentito: leggi la policy una volta se esiste, e se non esiste, le prove su [[shadow-ai]] suggeriscono che stai già facendo politica per impostazione predefinita.
+Restano due domande. Chi altro è coinvolto, dato che uno strumento che rimodella un corso è una decisione per gli studenti che vi partecipano. E se è consentito: leggi la policy una volta se esiste, e se non esiste, le prove su [[shadow-ai|IA ombra]] suggeriscono che stai già facendo politica per impostazione predefinita.
 
 L'euristica brutale: usa lo strumento autorizzato quando è a portata di mano, e quando non lo è, scrivi cosa hai fatto e perché. Quel registro è ciò che ti protegge se il giudizio viene contestato in seguito.
 
@@ -63,7 +63,7 @@ Una piattaforma che ospiti tu tiene i dati più vicini. [Amplify GenAI](/aied/re
 
 Un gateway su fornitori misti mette una sola porta d'ingresso davanti a diversi. Porta quote, SSO, logging e instradamento regionale; Fontys ne ha gestito uno per 300 utenti con un tetto mensile di \$500 mai superato, e [MindRouter](/aied/resources/mindrouter/) aggiunge pianificazione ponderata per ruolo e misurazione dell'energia.
 
-L'inferenza propria è la forma più costosa e la più indipendente. I due servizi di Purdue hanno raggiunto oltre 1000 utenti su 10+ modelli [[open-source]] per circa \$100.000 di hardware, prima del personale. Risponde a un regolatore senza chiedere permesso a un fornitore.
+L'inferenza propria è la forma più costosa e la più indipendente. I due servizi di Purdue hanno raggiunto oltre 1000 utenti su 10+ modelli [[open-source|open source]] per circa \$100.000 di hardware, prima del personale. Risponde a un regolatore senza chiedere permesso a un fornitore.
 
 L'ultima forma è l'IA dentro strumenti che già gestisci: un tipo di domanda Moodle, il partner IA di una piattaforma di discussione, uno strumento di feedback sui saggi. Sforzo basso e cambiamento corso per corso, con poco appreso al centro.
 

@@ -47,4 +47,4 @@ Az eszközkészlet kutatási prototípus, nem LMS-integráció és nem hosztolt 
 
 ## Kapcsolódó fogalmak
 
-[[intelligent-tutoring]], [[llm]], [[agentic-ai]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]
+[[intelligent-tutoring]], [[llm]], [[agentic-ai|ügynöki MI]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]

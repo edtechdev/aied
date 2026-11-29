@@ -1,13 +1,15 @@
 ---
 title: "在人工智能方面，教师需要具备哪些能力？"
 created: "2026-09-22T19:41:47-04:00"
-updated: "2026-11-15T15:43:55-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 type: faq
 weight: 70
 foundations: [ai-literacy, educational-development, teacher-role, teacher-ai-competency]
+connected_podcasts: [orchestrators-not-sages]
+connected_faqs: [faculty-development-ai, ai-save-instructor-time, top-10-findings-ai-education-instructors]
 audience: [faculty developers, instructors]
 level: [adult learning]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-28T19:00:00-05:00"
 translation_of: faqs/faculty-ai-competencies
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
@@ -67,7 +69,7 @@ ai_assist:
 
 关于教师[[agentic-ai|多智能体]]工作流的研究给出了要测而不是要问的第二个理由：系统思维、教学信念与[[self-efficacy|自我效能]]在 AI 整合中相互作用，所以同一场次落在两位学科背景相同的教师身上会有不同效果。这支持差异化设计，反对多数机构在做的那个一刀切的工具工作坊。
 
-表现评估的便宜版本是一个任务，而不是一份量表。请每位参与者带一份作业来，在场上用模型修改它，然后向一位同事为这次修改辩护：改了什么、它现在评价的是什么、学生现在不能再被评的是什么。这花二十分钟，比任何当日结束时的评定量表告诉你的都多。
+表现评估的便宜版本是一个任务，而不是一份量表。请每位参与者带一份作业来，在场上用模型修改它，然后向一位同事为这次修改辩护：改了什么、它现在评价的是什么、学生现在不能再被评的是什么。这花二十分钟，比任何当日结束时的评定量表告诉你的都多。一种对照变体用更鲜明的对比检验同一件事：请参与者先自己计划一节课，让模型起草同一节课，然后说明他们保留、改动或否定了什么。[[yip-preservice-lesson-planning-genai-judgement-2026|Yip 等（2027）]]用 18 名职前教师跑了这个序列，发现三种稳定的模式——以教师为中心的传统型、有选择性的协作者，以及正在成形的策略型——它们跟随的是先前经验与“一节课该由谁负责”的信念，而不是提示词的熟练度。如果你采用它，有两点限制要紧：这个任务产出的是评价性推理的证据，却没有判断它的共同标准；它是一份研究访谈提纲，不是经过验证的工具。
 
 ## 预期薄弱点是整合
 

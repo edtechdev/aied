@@ -54,7 +54,7 @@ connected_articles: [ai-adult-learning-guidelines-dis2026, ai-guided-learning-au
 
 ## الروابط
 
-يرتبط التعلّم مدى الحياة بـ [[adult-learning]] و[[professional-training]] (سياقاه الأوّليان)، و[[personalized-learning]] و[[adaptive-learning]] (آليات الذكاء الاصطناعي التي تدعمه)، و[[self-regulated-learning]] و[[metacognition]] (عمليات المتعلّم المنخرطة)، و[[equity-in-ai-education]] (الوصول على امتداد العمر). ويتقاطع أيضاً مع [[educational-development]] عندما يكون المربّون أنفسهم هم متعلّمي مدى الحياة.
+يرتبط التعلّم مدى الحياة بـ [[adult-learning|متعلّمو الكبار]] و[[professional-training|تعلّم مكان العمل]] (سياقاه الأوّليان)، و[[personalized-learning|التعلّم المخصّص]] و[[adaptive-learning|التعلّم التكيفي]] (آليات الذكاء الاصطناعي التي تدعمه)، و[[self-regulated-learning|التعلّم موجّه الذات]] و[[metacognition|ما وراء المعرفة]] (عمليات المتعلّم المنخرطة)، و[[equity-in-ai-education|الإنصاف]] (الوصول على امتداد العمر). ويتقاطع أيضاً مع [[educational-development|التطوير التربوي]] عندما يكون المربّون أنفسهم هم متعلّمي مدى الحياة.
 
 ## إرشادات عملية
 

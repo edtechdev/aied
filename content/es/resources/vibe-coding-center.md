@@ -43,7 +43,7 @@ La página complementaria de [ejemplos de EduSynth Hub](https://mguhlin.github.i
 
 ## Para quién es
 
-Docentes y [[learning-design|diseñadores instruccionales]] de K-12 y educación superior que saben describir la herramienta que quieren y están dispuestos a comprobar lo que produjo el asistente. También encaja en un departamento que quiere una lista de verificación compartida antes de que alguien publique una herramienta dirigida al estudiantado, y en el profesorado que enseña [[ai-literacy]] construyendo en lugar de criticando.
+Docentes y [[learning-design|diseñadores instruccionales]] de K-12 y educación superior que saben describir la herramienta que quieren y están dispuestos a comprobar lo que produjo el asistente. También encaja en un departamento que quiere una lista de verificación compartida antes de que alguien publique una herramienta dirigida al estudiantado, y en el profesorado que enseña [[ai-literacy|alfabetización en IA]] construyendo en lugar de criticando.
 
 ## Notas y advertencias
 

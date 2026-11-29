@@ -124,6 +124,6 @@ Offrez des alternatives praticables. Les étudiants ont besoin d'un chemin clair
 
 ## Où aller ensuite
 
-[[multilingual-learning]] est la page de concept pour la langue, le translanguaging et l'évaluation dans un enseignement médié par l'IA, et [[assessment-validity|la validité de l'évaluation]] est le standard pour savoir si une note soutient l'inférence que vous faites. [[differential-effects-across-learner-groups]] couvre la façon de chercher des schémas par sous-groupe plutôt que de les supposer.
+[[multilingual-learning|Apprentissage multilingue]] est la page de concept pour la langue, le translanguaging et l'évaluation dans un enseignement médié par l'IA, et [[assessment-validity|la validité de l'évaluation]] est le standard pour savoir si une note soutient l'inférence que vous faites. [[differential-effects-across-learner-groups|Effets différentiels selon les groupes d'apprenants]] couvre la façon de chercher des schémas par sous-groupe plutôt que de les supposer.
 
 Pour le cas de l'enseignement de l'écriture où la langue est le construit, voir [[writing-instruction-ai-best-practices|les bonnes pratiques pour l'enseignement de l'écriture]]. Pour savoir si la notation automatisée peut être fiable dans votre contexte, voir [[ai-grading-fairness-reliability|la notation par IA]] et [[checking-whether-educational-ai-works|vérifier si une IA éducative fonctionne]].

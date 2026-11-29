@@ -54,7 +54,7 @@ connected_articles: [ai-adult-learning-guidelines-dis2026, ai-guided-learning-au
 
 ## Зв’язки
 
-Навчання протягом життя пов’язується зі [[adult-learning]] та [[professional-training]] (його первинними контекстами), [[personalized-learning]] та [[adaptive-learning]] (механізмами ШІ, які його підтримують), [[self-regulated-learning]] та [[metacognition]] (процесами здобувача, які задіяні), і [[equity-in-ai-education]] (доступом протягом усього життя). Воно також перетинається з [[educational-development]], коли сами освітяни є тими, хто навчається протягом життя.
+Навчання протягом життя пов’язується зі [[adult-learning|дорослі здобувачі]] та [[professional-training|навчання на робочому місці]] (його первинними контекстами), [[personalized-learning|персоналізоване навчання]] та [[adaptive-learning|адаптивне навчання]] (механізмами ШІ, які його підтримують), [[self-regulated-learning|саморегульоване навчання]] та [[metacognition|метакогніція]] (процесами здобувача, які задіяні), і [[equity-in-ai-education|справедливість]] (доступом протягом усього життя). Воно також перетинається з [[educational-development|освітній розвиток]], коли сами освітяни є тими, хто навчається протягом життя.
 
 ## Наслідки для практики
 

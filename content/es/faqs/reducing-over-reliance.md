@@ -3,6 +3,7 @@ title: "¿Cómo evito que el estudiantado dependa en exceso de la IA?"
 created: "2026-09-22T18:57:28-04:00"
 updated: "2026-11-28T10:30:00-05:00"
 connected_faqs: [study-with-ai, verify-ai-output, asynchronous-online-courses-ai, ai-disabled-neurodivergent-learners]
+connected_podcasts: [design-dont-detect]
 weight: 80
 type: faq
 foundations: [cognitive-offloading, reducing-ai-misuse]
@@ -141,7 +142,7 @@ Su revisión de 65 estudios encontró monitorización y evaluación en casi todo
 
 La evidencia sobre la formación es prometedora e indirecta. [[ai-literacy-evidence|Las intervenciones de alfabetización en IA]] producen ganancias mayores cuando se sitúan dentro de una tarea disciplinar y se repiten más de una vez, y el continuo de cinco etapas es práctico y no está validado. [[suazo-cognitive-offloading-critical-autonomy-review-2026|Suazo y sus colegas (2026)]] encontraron que el diseño de la pedagogía y de la evaluación media el resultado más que la tecnología. Ningún estudio de este conjunto comprueba si el estudiantado traslada ese reconocimiento a una tarea sin ayuda semanas después. Trátelo como una rutina enseñable con una apuesta medible: una frase de criterios antes de la consulta, una comprobación después de la salida y una comparación sin ayuda para ver si la brecha se estrecha.
 
-La versión de esa rutina dirigida al estudiantado está en [[study-with-ai]].
+La versión de esa rutina dirigida al estudiantado está en [[study-with-ai|¿Cómo debería usar la IA para estudiar]].
 
 ## Espere que el riesgo se concentre
 
@@ -205,4 +206,4 @@ Eso le deja una apuesta razonable, hecha a bajo costo. Cambie una tarea, conserv
 
 ## Adónde ir después
 
-La pregunta vecina, si la IA produce aprendizaje en absoluto, se trata en [[does-ai-help-students-learn]]. [[reduce-ai-cheating]] aborda la integridad y los límites de la detección, y [[redesign-assessment-ai-era]] cubre la arquitectura de evaluación que el enfoque da por supuesta. Para las ideas de fondo, véanse [[cognitive-offloading]], [[metacognition]] y [[desirable-difficulties]].
+La pregunta vecina, si la IA produce aprendizaje en absoluto, se trata en [[does-ai-help-students-learn|¿Usar IA ayuda de verdad a que mi estudiantado aprenda?]]. [[reduce-ai-cheating|¿Cómo puedo reducir las trampas con IA en mi curso?]] aborda la integridad y los límites de la detección, y [[redesign-assessment-ai-era|¿Cómo puedo rediseñar la evaluación para que una calificación siga diciéndome algo defendible sobre lo que el estudiante sabe o puede hacer?]] cubre la arquitectura de evaluación que el enfoque da por supuesta. Para las ideas de fondo, véanse [[cognitive-offloading|descarga cognitiva]], [[metacognition|metacognición]] y [[desirable-difficulties|dificultades deseables]].

@@ -76,7 +76,7 @@ Andre presseser det borgerlige argument: at det dominerende brugsmønster ofrer 
 
 Det fælles træk er at behandle adoption som en politisk og filosofisk beslutning snarere end en teknisk. Det fælles krav er, at uddannelsen sætter sin egen dagsorden. Hvor kritikkene afviger, er spørgsmålet om, hvad der skal erstatte den nuværende ordning: enaktivistiske redegørelser vil have genskabt legemliggjort deltagelse, kritisk-pædagogiske redegørelser vil gøre magt synlig, infrastruktur-redegørelser vil gøre udvælgelsen omstridelig, og bæredygtighedsredegørelser vil placere varig læringsværdi foran effektivitet ([[komodromos-generative-ai-pedagogical-sustainability-2026|Komodromos, 2026]]).
 
-Disse argumenter står også i spænding til feltets egen selvkritik. De metodeproblemer, der er dokumenteret på [[limitations-in-aied-research]] — oppumpede metaanalytiske effektstørrelser, konstruktinkoherens, hastigheden hvormed fund ældes — handler om evidensens kvalitet. Disse argumenter handler om de formål, som evidensen tjener. En grundig undersøgelse af det forkerte spørgsmål besvarer dem ikke.
+Disse argumenter står også i spænding til feltets egen selvkritik. De metodeproblemer, der er dokumenteret på [[limitations-in-aied-research|begrænsninger i aIEd-forskning]] — oppumpede metaanalytiske effektstørrelser, konstruktinkoherens, hastigheden hvormed fund ældes — handler om evidensens kvalitet. Disse argumenter handler om de formål, som evidensen tjener. En grundig undersøgelse af det forkerte spørgsmål besvarer dem ikke.
 
 ## Implikationer for praksis
 

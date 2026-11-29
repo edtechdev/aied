@@ -53,7 +53,7 @@ Yaşam boyu öğrenme, yaşam boyu süregelen eğitimi — beceri yükseltme, be
 
 ## Bağlantılar
 
-Yaşam boyu öğrenme, [[adult-learning]] ve [[professional-training]] (temel bağlamları), [[personalized-learning]] ve [[adaptive-learning]] (onu destekleyen YZ mekanizmaları), [[self-regulated-learning]] ve [[metacognition]] (söz konusu öğrenen süreçleri) ve [[equity-in-ai-education]] (yaşam boyu erişim) ile bağlantılıdır. Eğiticilerin kendileri yaşam boyu öğrenen olduğu durumlarda [[educational-development]] ile de kesişir.
+Yaşam boyu öğrenme, [[adult-learning|yetişkin öğrenenler]] ve [[professional-training|i̇ş yeri öğrenmesi]] (temel bağlamları), [[personalized-learning|kişiselleştirilmiş öğrenme]] ve [[adaptive-learning|uyarlanabilir öğrenme]] (onu destekleyen YZ mekanizmaları), [[self-regulated-learning|öz düzenlemeli öğrenme]] ve [[metacognition|metabiliş]] (söz konusu öğrenen süreçleri) ve [[equity-in-ai-education|eşitlik]] (yaşam boyu erişim) ile bağlantılıdır. Eğiticilerin kendileri yaşam boyu öğrenen olduğu durumlarda [[educational-development|eğitsel gelişim]] ile de kesişir.
 
 ## Uygulama için çıkarımlar
 

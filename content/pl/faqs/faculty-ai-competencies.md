@@ -2,14 +2,15 @@
 title: "Jakie kompetencje w zakresie SI są potrzebne nauczycielom akademickim?"
 created: "2026-08-25T09:20:00-04:00"
 connected_faqs: [faculty-development-ai, ai-save-instructor-time, top-10-findings-ai-education-instructors]
+connected_podcasts: [orchestrators-not-sages]
 weight: 70
 foundations: [ai-literacy, educational-development, teacher-role, teacher-ai-competency]
 audience: [faculty developers, instructors]
 level: [adult learning]
-updated: "2026-11-15T15:44:42-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 translation_of: faqs/faculty-ai-competencies
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-28T19:00:00-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -60,7 +61,7 @@ Ankietę można nawet przewidzieć zbyt dobrze. [[moreira-choez-explainable-ml-f
 
 Badania nad [[agentic-ai|wieloagentowymi]] przepływami pracy nauczycieli dodają drugi powód, by testować, a nie pytać: myślenie systemowe, przekonania dydaktyczne i [[self-efficacy|poczucie własnej skuteczności]] współdziałają w integracji SI, więc ta sama sesja trafia inaczej u dwóch osób z tym samym zapleczem przedmiotowym. To przemawia za zróżnicowanym programem i przeciw uniwersalnemu warsztatowi narzędziowemu, który prowadzi większość instytucji.
 
-Tania wersja oceny wynikowej to zadanie, nie instrument. Każdy uczestnik może przynieść jedno zadanie, poprawić je z modelem w trakcie sesji, a potem obronić poprawkę przed kolegą: co się zmieniło, co zadanie teraz ocenia, z czego studenta nie da się już ocenić. To zajmuje dwadzieścia minut i mówi więcej niż jakakolwiek skala ocen na koniec dnia.
+Tania wersja oceny wynikowej to zadanie, nie instrument. Każdy uczestnik może przynieść jedno zadanie, poprawić je z modelem w trakcie sesji, a potem obronić poprawkę przed kolegą: co się zmieniło, co zadanie teraz ocenia, z czego studenta nie da się już ocenić. To zajmuje dwadzieścia minut i mówi więcej niż jakakolwiek skala ocen na koniec dnia. Wariant porównawczy sprawdza to samo z ostrzejszym kontrastem: poproś uczestników, by zaplanowali lekcję, pozwól modelowi napisać tę samą lekcję, a potem poproś ich o uzasadnienie, co zachowali, zmienili lub odrzucili. [[yip-preservice-lesson-planning-genai-judgement-2026|Yip i in. (2027)]] przeprowadzili tę sekwencję z 18 przyszłymi nauczycielami i znaleźli trzy stabilne wzorce — tradycjonalistów zorientowanych na nauczyciela, selektywnych współpracowników i wyłaniających się strategów — które szły za wcześniejszym doświadczeniem i przekonaniami o tym, czyja to odpowiedzialność — lekcja, a nie za swobodą w promptowaniu. Dwa ograniczenia mają znaczenie, jeśli się go przyjmie: zadanie daje dowody rozumowania oceniającego, ale nie wspólny standard jego oceny, i jest to protokół wywiadu badawczego, a nie zwalidowany instrument.
 
 ## Oczekiwać, że słabym punktem będzie integracja
 

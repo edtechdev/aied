@@ -137,4 +137,4 @@ ai_assist:
 
 ## 다음으로 갈 곳
 
-[[reducing-over-reliance]]는 도구가 여러분의 판단을 대체하지 못하게 하는 습관을 다루고, [[verify-ai-output]]은 점검 측면을 더 자세히 다루며, [[how-ai-impacts-students]]는 학생과 이 도구들에 대해 더 넓은 증거가 말하는 바를 제시합니다. 여러분이 가르치기도 한다면 [[does-ai-help-students-learn|AI가 학생 학습에 도움이 되는가]]이 지속적 학습에 관한 증거이고, [[ai-anxiety-wellbeing]]은 이 변화의 속도가 따라가려는 학생들에게 무엇을 하는지 다룹니다.
+[[reducing-over-reliance|학생들이 aI에 과잉 의존하지 않게 하려면 어떻게 해야 합니까?]]는 도구가 여러분의 판단을 대체하지 못하게 하는 습관을 다루고, [[verify-ai-output|학생에게 AI 출력을 검증하도록 어떻게 가르칠까요?]]은 점검 측면을 더 자세히 다루며, [[how-ai-impacts-students|aI가 학생들에게 어떤 영향을 미치고 있습니까?]]는 학생과 이 도구들에 대해 더 넓은 증거가 말하는 바를 제시합니다. 여러분이 가르치기도 한다면 [[does-ai-help-students-learn|AI가 학생 학습에 도움이 되는가]]이 지속적 학습에 관한 증거이고, [[ai-anxiety-wellbeing|aI가 학생의 불안과 웰빙에 어떤 영향을 미치며 우리는 무엇을 할 수 있습니까?]]은 이 변화의 속도가 따라가려는 학생들에게 무엇을 하는지 다룹니다.

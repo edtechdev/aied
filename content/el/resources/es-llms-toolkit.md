@@ -47,4 +47,4 @@ ai_assist:
 
 ## Συνδεδεμένες έννοιες
 
-[[intelligent-tutoring]], [[llm]], [[agentic-ai]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]
+[[intelligent-tutoring]], [[llm]], [[agentic-ai|αυτόνομη ΤΝ]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]

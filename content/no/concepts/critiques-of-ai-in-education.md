@@ -76,7 +76,7 @@ Andre fremmer det samfunnsborgerlige argument: at det dominerende bruksmønstere
 
 Det fellestrekket er å behandle adopsjon som en politisk og filosofisk avgjørelse snarere enn en teknisk. Det felleskravet er at utdanningen setter sin egen agenda. Kritikkene divergerer når det gjelder hva som skal erstatte dagens ordning: enaktivistiske redegjørelser ønsker legemliggjort deltakelse gjenopprettet, kritisk-pedagogiske redegjørelser vil ha makt gjort synlig, infrastrukturredegjørelser vil gjøre utvalget omstridbart, og bærekraftsredegjørelser vil ha varig læringsverdi satt foran effektivitet ([[komodromos-generative-ai-pedagogical-sustainability-2026|Komodromos (2026)]]).
 
-Disse argumentene står også i spenning til feltets egen selvkritikk. De metodologiske problemene som er dokumentert på [[limitations-in-aied-research]] — oppblåste metaanalytiske effektstørrelser, konstruktinkoherens, hvor raskt funnene aldres — handler om bevisenes kvalitet. Disse argumentene handler om de formålene bevisene tjener. En grundig studie av feil spørsmål besvarer dem ikke.
+Disse argumentene står også i spenning til feltets egen selvkritikk. De metodologiske problemene som er dokumentert på [[limitations-in-aied-research|begrensninger i forskning på AI i utdanning]] — oppblåste metaanalytiske effektstørrelser, konstruktinkoherens, hvor raskt funnene aldres — handler om bevisenes kvalitet. Disse argumentene handler om de formålene bevisene tjener. En grundig studie av feil spørsmål besvarer dem ikke.
 
 ## Implikasjoner for praksis
 

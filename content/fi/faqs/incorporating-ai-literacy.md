@@ -2,15 +2,16 @@
 title: "Miten sisällytän tekoälylukutaidon kurssiini?"
 created: "2026-08-24T09:50:00-04:00"
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
+connected_podcasts: [friction-is-your-friend]
 weight: 86
 foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
 level: [higher ed]
 audience: [instructors, instructional designers]
-updated: "2026-11-15T16:22:16-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 type: faq
 translation_of: faqs/incorporating-ai-literacy
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:39:42-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -64,7 +65,7 @@ Kuvio, jonka ympärille tehtävä kannattaa rakentaa, on uskottava mutta epätä
 
 Kohtele sitä osaamisena, jota opetat, koska se ei tule ainetiedon mukana. Tietojenkäsittelyopetuksen synteesissä opiskelijat suoriutuivat merkittävästi *huonommin* tekoälyn tuottaman koodin korjaamisessa kuin perinteisissä ohjelmoinnin [[summative-assessment|koetehtävissä]]. Se on suoraa näyttöä siitä, että tuotoksen arviointi ja korjaaminen ei siirry automaattisesti yleisestä alakohtaisesta taidosta, ja että ilman opetusta opiskelijat palauttavat virheellistä työtä huomaamatta sitä. Katsaus nivoo tämän VIE-kehykseensä (Verification, Implementation, Equity) ja esittää, että kriittisen käsittelyn pitäisi olla arvosteltava, havaittava osa opiskelijatyötä, ja kutsuu sitä ”yhdeksi yhteiseksi mekanismiksi, joka yhdistää jokaisen korpuksen tehokkaan intervention”.
 
-Käytännön versio: yksi kriteeririvi virheelle, jonka odotit heidän löytävän, yksi korjaukselle, yksi perustelulle. Jos kritiikki ei kanna pisteitä, se saa kolme lausetta matkalla ulos ovesta.
+Käytännön versio: yksi [[rubrics|kriteeririvi]] virheelle, jonka odotit heidän löytävän, yksi korjaukselle, yksi perustelulle. Jos kritiikki ei kanna pisteitä, se saa kolme lausetta matkalla ulos ovesta.
 
 ## Tee siitä alakohtaista ja toista se
 

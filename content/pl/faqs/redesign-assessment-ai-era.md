@@ -23,7 +23,7 @@ ai_assist:
 
 Prawdopodobnie w rękach jest zadanie, które działało latami, a teraz wraca praca, której nie da się obronić. Ocena mówi A, a artefakt może być w większości dziełem narzędzia. Albo student kwestionuje niską ocenę na podstawach, których nie da się sprawdzić, albo program przepisuje politykę oceniania i pyta, co ma się zmienić w kursie do następnego semestru.
 
-Krótka odpowiedź: zdecydować, **czego** ocena ma być dowodem, umieścić w zadaniu co najmniej jeden krok, który student wykonuje bez narzędzia, i sprawić, żeby rubryka płaciła za rozumowanie, a nie tylko za produkt. Przeprojektowanie, które pomija drugi i trzeci krok, zmienia sposób powstawania pracy, nie zmieniając tego, co ocena może uzasadnić.
+Krótka odpowiedź: zdecydować, **czego** ocena ma być dowodem, umieścić w zadaniu co najmniej jeden krok, który student wykonuje bez narzędzia, i sprawić, żeby [[rubrics|rubryka]] płaciła za rozumowanie, a nie tylko za produkt. Przeprojektowanie, które pomija drugi i trzeci krok, zmienia sposób powstawania pracy, nie zmieniając tego, co ocena może uzasadnić.
 
 ## W skrócie
 

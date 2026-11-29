@@ -22,12 +22,12 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, learners, self-regulated-learning, self-assessment, cognitive-offloading, scaffolding, agentic-ai, formative-assessment, ai-literacy, retrieval-spacing-interleaving, cognitive-surrender, reflection, executive-function]
-connected_articles: [clerc-ai-literacy-workshop-llm-regulation-2026, student-ai-interaction-consecutive-interpreting-2026, du-yuan-epistemic-dependence-2026, llm-interaction-depth-task-quality-recall-2026, layer-sensitive-cognitive-offloading-writing-2026, viberg-efficiency-effectiveness-srl-llm-help-seeking-2026, cui-motivation-roles-metacognitive-genai-2026, metacognitive-training-optimal-cognitive-offloading-2026, cognitive-offloading-metacognitive-review-2026, idea-framework-metacognitive-genai-2026, haiml-human-centered-ai-metacognitive-model-2026, metacognitively-discordant-completion-genai-2026, ai-metacognition-stem-review, ai-making-us-stupid, stanford-evidence-base-ai-k12-2026, ai-advice-suppresses-ikt-suspension-2026, agentic-ai-pedagogical-best-practice-2026, cognitive-offloading-speedup-illusion, lodge-loble-cognitive-offloading-2026, pedagogy-ai-mistakes, kim-ai-productive-failure-adult-2026, lukesova-clue-before-correction-2026, miles-prompt-literacy-human-centered-genai-framework-2026, ren-metacognitive-awareness-genai-reliance-2026, chen-automated-scoring-interpreting-self-regulated-learning-2026, davor-ai-supported-learning-higher-order-outcomes-2026, iqbal-human-genai-support-essay-revision-2026, wang-genai-novice-learner-learning-by-teaching-2026, melanou-genai-learning-dynamics-longitudinal-2026, alatoai-ai-learning-environments-self-regulation-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, skill-sustaining-reliance-reflective-ai-engagement-2026, dang-human-ai-collaboration-competency-2026, metacognitive-ownership-human-ai-regulation-2026, metacognitive-processes-genai-interaction-logs-2026, ai-cognitive-partner-reflective-thought-2026, karaki-think-aloud-ethical-genai-2026, metacognitive-training-ai-socratic-scaffolding-preservice-2026, braun-cognitive-dormancy-ai-affordances-2026, ai-metacognition-three-level-meta-analysis-2026, fan-metacognitive-offloading-sync-model-2026, guo-overreliance-genai-feedback-2026, xiao-metacognitive-disengagement-knowledge-innovation-2026, wilder-adhd-ai-interview-eye-tracking-2025, sidorkin-extended-executive-cognition-2025, huang-multi-agent-self-regulated-learning-cs-2026]
+connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-advice-suppresses-ikt-suspension-2026, ai-cognitive-partner-reflective-thought-2026, ai-making-us-stupid, ai-metacognition-stem-review, ai-metacognition-three-level-meta-analysis-2026, alatoai-ai-learning-environments-self-regulation-2026, braun-cognitive-dormancy-ai-affordances-2026, chen-automated-scoring-interpreting-self-regulated-learning-2026, clerc-ai-literacy-workshop-llm-regulation-2026, cognitive-offloading-metacognitive-review-2026, cognitive-offloading-speedup-illusion, cui-motivation-roles-metacognitive-genai-2026, dang-human-ai-collaboration-competency-2026, davor-ai-supported-learning-higher-order-outcomes-2026, du-yuan-epistemic-dependence-2026, fan-metacognitive-offloading-sync-model-2026, guo-overreliance-genai-feedback-2026, haiml-human-centered-ai-metacognitive-model-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, huang-multi-agent-self-regulated-learning-cs-2026, idea-framework-metacognitive-genai-2026, iqbal-human-genai-support-essay-revision-2026, karaki-think-aloud-ethical-genai-2026, kim-ai-productive-failure-adult-2026, layer-sensitive-cognitive-offloading-writing-2026, llm-interaction-depth-task-quality-recall-2026, lodge-loble-cognitive-offloading-2026, lukesova-clue-before-correction-2026, melanou-genai-learning-dynamics-longitudinal-2026, metacognitive-ownership-human-ai-regulation-2026, metacognitive-processes-genai-interaction-logs-2026, metacognitive-training-ai-socratic-scaffolding-preservice-2026, metacognitive-training-optimal-cognitive-offloading-2026, metacognitively-discordant-completion-genai-2026, miles-prompt-literacy-human-centered-genai-framework-2026, pedagogy-ai-mistakes, ren-metacognitive-awareness-genai-reliance-2026, roberts-triggers-regulation-agent-supported-collaborative-learning-2026, sidorkin-extended-executive-cognition-2025, skill-sustaining-reliance-reflective-ai-engagement-2026, stanford-evidence-base-ai-k12-2026, student-ai-interaction-consecutive-interpreting-2026, viberg-efficiency-effectiveness-srl-llm-help-seeking-2026, wang-genai-novice-learner-learning-by-teaching-2026, wilder-adhd-ai-interview-eye-tracking-2025, xiao-metacognitive-disengagement-knowledge-innovation-2026, yu-verification-without-criteria-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
-> メタ認知 — 自分の思考について考えること — は、[[ai-education|教育におけるAI]][[research-methods-aied|研究]]の対象（AIツールは学生のメタ認知的スキルを発達させることができるか）であると同時に、リスク要因（AIがタスクを完了させることはメタ認知的な営みを抑制しうる）でもあります。([[stanford-evidence-base-ai-k12-2026]])([[scheu-mobile-chatbot-journaling-motivation-2026]])
+> メタ認知 — 自分の思考について考えること — は、[[ai-education|教育におけるAI]][[research-methods-aied|研究]]の対象（AIツールは学生のメタ認知的スキルを発達させることができるか）であると同時に、リスク要因（AIがタスクを完了させることはメタ認知的な営みを抑制しうる）でもあります。([[stanford-evidence-base-ai-k12-2026|Walker, 2026]])([[scheu-mobile-chatbot-journaling-motivation-2026|Scheu, 2026]])
 
 ## 検討すべき問い
 
@@ -39,12 +39,12 @@ connected_articles: [clerc-ai-literacy-workshop-llm-regulation-2026, student-ai-
 
 ## はじめに
 
-教育におけるメタ認知とは、学習者が自らの認知過程を自覚し、監視し、[[regulation]]することを指します。
+教育におけるメタ認知とは、学習者が自らの認知過程を自覚し、監視し、[[regulation|教育における AI 規制]]することを指します。
 
 - **メタ認知的知識：** 自分が何を知っているか、どのような方略が利用可能か、いつそれを使うべきかを理解すること
 - **メタ認知的調整：** リアルタイムで自らの学習を計画し、監視し、評価すること
 
-[[self-regulated-learning]]の枠組みの中で、メタ認知は、学習者が方略を適応させ、混乱を認識し、適切に助けを求めることを可能にする中心的なメカニズムです。([[scheu-mobile-chatbot-journaling-motivation-2026]])
+[[self-regulated-learning|自己調整学習]]の枠組みの中で、メタ認知は、学習者が方略を適応させ、混乱を認識し、適切に助けを求めることを可能にする中心的なメカニズムです。([[scheu-mobile-chatbot-journaling-motivation-2026|Scheu, 2026]])
 
 メタ認知は[[reflection|内省]]とは同じ構成概念ではなく、両者はしばしば混同されます。監視は、学習者が自分の状態について下す判断であり、記録がまったく残らなくても起こりえます。内省は、完了した試みを意図的に、記録を残しながら吟味することであり、それが生み出すのは、レビューや評価が可能なテキストです。両者を区別することが最も重要になるのは、AIが関わるときです。監視の判断は引き渡すのが難しいのに対し、内省の成果物はモデルが生成できます。
 
@@ -56,7 +56,7 @@ connected_articles: [clerc-ai-literacy-workshop-llm-regulation-2026, student-ai-
 
 ### 抑制のリスク（Stanford SCALE、2026年）
 
-AIが数学の問題を解く、エッセイを書く、コードを生成するといった推論タスクを学生のために完了させるとき、学生は自分の理解を監視し方略を選択する練習を失います。([[stanford-evidence-base-ai-k12-2026]])
+AIが数学の問題を解く、エッセイを書く、コードを生成するといった推論タスクを学生のために完了させるとき、学生は自分の理解を監視し方略を選択する練習を失います。([[stanford-evidence-base-ai-k12-2026|Walker, 2026]])
 
 依存は失敗ではありません。[[du-yuan-epistemic-dependence-2026|DuとYuan（2026年）]]は、AIを介した学習を6つの診断基準 — 論争可能性、回復可能性、転移、追跡可能性、分散された責任、認識論的な多元性 — によって判断し、成果物の生成を助ける道具的支援と、成果物が判断される基準を供給する判断を伴う支援とを区別しています。
 **ガバナンスの問題に名をつけること。** [[metacognitive-ownership-human-ai-regulation-2026|LinとChang（2026年）]]は、**メタ認知的所有性** — AIが貢献する基準、[[evaluative-judgment|評価的判断]]、行為に対する学習者の統治 — を提唱し、基準の取得、監視・判断の統治、統制の権限付与を区別し、現実に異なる行動をとる機会の存在を要件としています。
@@ -85,7 +85,7 @@ AIが内省を置き換えるのではなく支えるようにデザインされ
 - **構造化されたプロンプト**は、自己説明、方略の評価、知識ギャップの同定を学生に求めることで、メタ認知的な要求を保ちます。CoMeT（Houら、2026年）はその語に定義と実証的な裏付けを与えています。それはメタ認知的な要求を、[[cognitive-offloading|認知的負荷]]とは異なる量として扱います。すなわち、助けが差し控えられたときに残るものではなく、助けが到着する前に学習者が決定し、述べ、判断しなければならないものです。そしてそれを、設計上当てられた答えを差し控えた家庭教師と統計的に同等であると保ちました（p_TOST = .004）。一方で、その支援は段階的にエスカレートし、一段ずつフェードしました。フェードは、学習者の発話が支援対象となっている判断に向けられていたときに成立しました。他のものに向けられた発話は28.8%（向けられた発話）に対し40.3%の確率で後に譲歩を引き出しました。11.5ポイントの差です。したがって、家庭教師が読み取るべきなのは、その発話がどれだけの努力を示しているかではなく、学習者の注意がどこにあるかなのです。
 
 - **タスクごとにAI使用の水準を割り当てる。** HAIMLは3つの層を4つのAI使用水準と対にしています。すなわち、AI不使用から、ブレインストーミング、AIとの協働、出力評価を伴うAI統合的創造へと至るものです。これにより、教員はタスクに水準を設定し、あらゆる水準でメタ認知的な内省を中心に保つことができます（[[haiml-human-centered-ai-metacognitive-model-2026|Reardon、2026年]]）。
-- Scheuらの[[conversational-ai|チャットボット]]における**事例ベースのコース**は、[[llm]]アシスタント単独では生じなかったにもかかわらず、**知覚された有能感**（メタ認知的な[[self-assessment]]）を高めました。
+- Scheuらの[[conversational-ai|チャットボット]]における**事例ベースのコース**は、[[llm|大規模言語モデル（LLM）]]アシスタント単独では生じなかったにもかかわらず、**知覚された有能感**（メタ認知的な[[self-assessment|自己評価]]）を高めました。
 - **新たに現れている枠組みは、システムを、個人だけでなく循環の中に置きます。** STEM教室の135研究（コア研究24件）の書誌計量的・[[meta-analysis-systematic-review|系統的レビュー]]は、AIを学習の共同調整者として位置づけるポストヒューマニスト的な枠組みが現れつつあることを見出しています。すなわち、分析の単位を個人の内省から、システム水準の[[regulation|調整]]と[[distributed-cognition|分散された認知]]へと移すものです（[[ai-metacognition-stem-review|Tsakeniら（2025年）]]）。
 
 難易度が、その要求の上限を決める。大学院のアセンブリ言語コースにおける109回の援助要請試行では、メタ認知的プロンプティングは低難易度の項目ではまれで、中程度の難易度に集中しており、その中難度の項目ではプロンプトを受けた試行の正答オッズが3.79倍であった([[huang-multi-agent-self-regulated-learning-cs-2026|Huang et al., 2026]])。全体として見るとプロンプトを受けた試行は正答しにくかった(OR = 0.35)が、著者らはこれを依存の兆候ではなく、知識が尽きたところでヒントが費やされた結果と読んでいる。想起水準に設定された問題バンクでは、スキャフォールドが本来目指している内省的な対話は生まれない。
@@ -124,7 +124,7 @@ Scheuら（2026年）は決定的な分裂を見出しました。
 | **内発的動機づけ**（関与しようとする意思） | **効果なし** | **正** |
 | **行動的エンゲージメント**（書かれた量） | **時間とともに増加**（[[feedback|フィードバックループ]]） | **一貫して正** |
 
-これは、**メタ認知的支援と[[motivation]]は同一ではない**ことを示唆しています。LLMアシスタントのジャーナル記述への[[scaffolding|足場づけ]]は、学生が書く量を増やしました（行動的エンゲージメント）が、もっと書きたいと思わせたわけではありませんでした（内発的動機づけ）。([[scheu-mobile-chatbot-journaling-motivation-2026]])
+これは、**メタ認知的支援と[[motivation|動機づけ]]は同一ではない**ことを示唆しています。LLMアシスタントのジャーナル記述への[[scaffolding|足場づけ]]は、学生が書く量を増やしました（行動的エンゲージメント）が、もっと書きたいと思わせたわけではありませんでした（内発的動機づけ）。([[scheu-mobile-chatbot-journaling-motivation-2026|Scheu, 2026]])
 
 ## 信念対経験の区別
 
@@ -152,7 +152,7 @@ Scheuら（2026年）は決定的な分裂を見出しました。
 1. **思考の「摩擦」を保つこと：** AIが内省を書くならば、学生はメタ認知的スキルを構築しません。ジャーナリングのアシスタントは、書くのではなく足場づけをすべきです。
 2. **メタ認知的な言語をモデル化すること：** 事例ベースのコースが機能したのは、部分的には、学生を熟達者のメタ認知的な自己語りに触れさせたためです。
 3. **動機づけとスキルの支援を分けること：** メタ認知的スキルの発達（コース構造化型）と生産性の向上（AI支援型）は、異なるデザイン方略を必要としうる。
-4. **目標をオフローディングの反転として名づけ、助けを配分すること：** [[fan-metacognitive-offloading-sync-model-2026]]は、メタ認知的な統制の下にとどまる認知的オフローディングと、計画、監視、評価、判断の較正が引き渡される*メタ認知的*オフローディングとを区別しています。彼らのデザイン上の目標は、メタ認知的なオフローディングの逆に当たるもので、学習者自身が目標を設定し、困難を予期し、方略を判断するような足場づけであり、プロンプトの中に、タスクをまたいで配置され、時間とともにフェードします。助けの規則は必要最小限です。まずヒントか診断的な問いを与え、より深い支援は、学習者が尋ねるか、監視するか、方向を選んだ後にのみ解錠されます。この論文は概念的であり、著者らはどちらの構成概念についても検証済みの測定がまだ存在しないと述べています。
+4. **目標をオフローディングの反転として名づけ、助けを配分すること：** [[fan-metacognitive-offloading-sync-model-2026|Fan (2026)]]は、メタ認知的な統制の下にとどまる認知的オフローディングと、計画、監視、評価、判断の較正が引き渡される*メタ認知的*オフローディングとを区別しています。彼らのデザイン上の目標は、メタ認知的なオフローディングの逆に当たるもので、学習者自身が目標を設定し、困難を予期し、方略を判断するような足場づけであり、プロンプトの中に、タスクをまたいで配置され、時間とともにフェードします。助けの規則は必要最小限です。まずヒントか診断的な問いを与え、より深い支援は、学習者が尋ねるか、監視するか、方向を選んだ後にのみ解錠されます。この論文は概念的であり、著者らはどちらの構成概念についても検証済みの測定がまだ存在しないと述べています。
 
 AIは、答えを知るに十分だと判断するための**メタ認知的な閾値**を変えうる。[[ai-advice-suppresses-ikt-suspension-2026|Marcocciaら（2026年）]]は、AIの助言に単にアクセスできるだけで、誤った助言や正確性へのインセンティブがある場合でも、人々が不確実性の下で判断を保留する意思を抑制することを見出しました。この効果は、求められていないAIの出力や金銭的な利害を伴っても生き延びました。
 

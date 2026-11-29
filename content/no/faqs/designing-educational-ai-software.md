@@ -2,15 +2,16 @@
 title: "Hva er beste praksis og tips for å designe effektiv pedagogisk AI-programvare?"
 created: "2026-08-25T09:20:00-04:00"
 connected_faqs: [developing-ai-tutor, designing-ai-into-learning, making-ai-better-at-supporting-learning]
+connected_podcasts: [friction-is-your-friend]
 weight: 64
 audience: [educational technology developers, software developers, instructional designers]
 foundations: [learning-design]
 ethics: [accessibility, equity-in-ai-education, pedagogical-safety]
 technology: [edtech-platform]
-updated: "2026-11-08T04:14:23-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 translation_of: faqs/designing-educational-ai-software
-source_updated: "2026-11-04T09:40:00-05:00"
+source_updated: "2026-11-20T07:39:42-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
 ai_assist:
@@ -30,7 +31,7 @@ Svaret er snevrere enn de fleste produktspesifikasjoner antar. Pedagogisk AI fun
 
 **1.** Skriv ned hva systemet bestemmer og hva en lærer bestemmer. Den grensen blir arkitekturen.
 
-**2.** Evaluer interaksjon over flere runder, fagbevisst, mot reelt [[curriculum-design|pensum]], ikke enkeltprompter mot en generell sikkerhetsrubrikk.
+**2.** Evaluer interaksjon over flere runder, fagbevisst, mot reelt [[curriculum-design|pensum]], ikke enkeltprompter mot en generell [[rubrics|sikkerhetsrubrikk]].
 
 **3.** Forankre svarene i godkjent innhold, og hold verifiseringskomponenten atskilt fra den samtalende.
 
@@ -72,7 +73,7 @@ Hold rubrikken og instruksjonene utenfor det studentkontrollerte kontekstvinduet
 
 ## Støtt arbeidet i stedet for å fullføre det
 
-Et system som svarer, avslutter tenkningen det ble kjøpt for å støtte. To ting hører hjemme i saken: en forsøksport, slik at ingen output vises før studenten har forpliktet seg til noe, og en [[human-in-the-loop-ai|menneskelig eskaleringsvei]] med en navngitt mottaker, som for et klasseromsprodukt betyr læreren, i en form en lærer kan handle på. [[scaffolding|Støtte]] og det [[socratic-method|sokratiske]] mønsteret er produktversjonene av det en undervisningsplan gjør for hånd; [[developing-ai-tutor]] dekker diagnostikk, hintstiger og tilbakemelding i detalj.
+Et system som svarer, avslutter tenkningen det ble kjøpt for å støtte. To ting hører hjemme i saken: en forsøksport, slik at ingen output vises før studenten har forpliktet seg til noe, og en [[human-in-the-loop-ai|menneskelig eskaleringsvei]] med en navngitt mottaker, som for et klasseromsprodukt betyr læreren, i en form en lærer kan handle på. [[scaffolding|Støtte]] og det [[socratic-method|sokratiske]] mønsteret er produktversjonene av det en undervisningsplan gjør for hånd; [[developing-ai-tutor|Hva er beste praksis for å utvikle en effektiv AI-tutor?]] dekker diagnostikk, hintstiger og tilbakemelding i detalj.
 
 ## Sett tilgjengelighet og rettferdighet i spesifikasjonen
 
@@ -100,7 +101,6 @@ Læreren er reserveløsningen. Alle seks lærerne i designstudien ba om logging,
 
 Glede er en erstatning for tilpasning. I en undersøkelse med 405 designstudenter ([[chu-design-students-ai-agent-tam-ttf-2026|Chu og Liu (2026)]]) hadde oppgave–teknologi-tilpasning sin egen vei inn i holdning (β = 0,224) ved siden av [[technology-acceptance-model|opplevd nytteverdi]], og oppgavens egenskaper styrte tilpasningen mer enn verktøyets egenskaper (β = 0,322 mot 0,266). Opplevd glede økte brukervennligheten og gjorde ingenting for nytteverdien (β = −0,033, p = 0,483). Det er verdt å bygge inn glede, men den står ikke i stedet for å matche funksjonene mot trinnene i oppgaven.
 
-
 Tilgjengelighet er en senere sak. Den ligger i spesifikasjonen, eller den blir en omskriving, og generert alt-tekst og undertekster trenger fortsatt en menneskelig sjekk.
 
 ## Hva som kommer tilbake på deg
@@ -127,4 +127,4 @@ Tilgjengelighet er en senere sak. Den ligger i spesifikasjonen, eller den blir e
 
 ## Hvor du kan gå videre
 
-[[developing-ai-tutor]] dekker byggingen, og [[designing-ai-into-learning]] dekker de pedagogiske standardvalgene rundt den. For om ting virker etter at det er tatt i bruk, se [[checking-whether-educational-ai-works]]; for sikkerhetsbegrepene bak testplanen, [[pedagogical-safety]] og [[hallucination-risk]]; for innkjøpskonteksten, [[legal-issues-and-risks]].
+[[developing-ai-tutor|Hva er beste praksis for å utvikle en effektiv AI-tutor?]] dekker byggingen, og [[designing-ai-into-learning|hvordan bør AI designes inn i læringsopplevelsen?]] dekker de pedagogiske standardvalgene rundt den. For om ting virker etter at det er tatt i bruk, se [[checking-whether-educational-ai-works|hvordan vet vi at en pedagogisk AI virker riktig, og ikke bare skårer godt?]]; for sikkerhetsbegrepene bak testplanen, [[pedagogical-safety]] og [[hallucination-risk]]; for innkjøpskonteksten, [[legal-issues-and-risks]].

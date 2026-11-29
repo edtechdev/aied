@@ -47,4 +47,4 @@ Verktøysettet er en forskningsprototype, ikke en LMS-integrasjon eller en drift
 
 ## Tilknyttede begreper
 
-[[intelligent-tutoring]], [[llm]], [[agentic-ai]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]
+[[intelligent-tutoring]], [[llm]], [[agentic-ai|agentisk AI]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]

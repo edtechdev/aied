@@ -46,7 +46,7 @@ La risposta breve: decidi **di cosa** il voto deve essere prova, inserisci nel c
 
 ## Decidi di cosa il voto è prova
 
-Comincia dichiarando esplicitamente quale capacità il voto dovrebbe rappresentare. Stai valutando cosa sa fare uno studente in modo indipendente, cosa riesce a fare in modo appropriato con l'IA, la sua capacità di valutare e dirigere l'IA, o una combinazione di queste? La [[assessment-validity|validità della valutazione]] tratta questo come un problema di validità: un elaborato rifinito non è più un'evidenza sufficiente che lo studente possieda la capacità apparentemente dimostrata da quell'elaborato. Questa è la metà del lato valutativo dello stesso argomento; la metà del lato applicativo è in [[reduce-ai-cheating]], e l'inquadramento generale della validità attraversa [[evaluating-ai-interventions-methods]].
+Comincia dichiarando esplicitamente quale capacità il voto dovrebbe rappresentare. Stai valutando cosa sa fare uno studente in modo indipendente, cosa riesce a fare in modo appropriato con l'IA, la sua capacità di valutare e dirigere l'IA, o una combinazione di queste? La [[assessment-validity|validità della valutazione]] tratta questo come un problema di validità: un elaborato rifinito non è più un'evidenza sufficiente che lo studente possieda la capacità apparentemente dimostrata da quell'elaborato. Questa è la metà del lato valutativo dello stesso argomento; la metà del lato applicativo è in [[reduce-ai-cheating|come posso ridurre gli imbrogli con l'IA nel mio corso?]], e l'inquadramento generale della validità attraversa [[evaluating-ai-interventions-methods|quali misure]].
 
 Di' la risposta nel programma, nel foglio del compito e nella rubrica. Gli studenti leggono tre documenti e si adeguano a quello che è più specifico. «L'uso dell'IA è permesso con dichiarazione» non è una dichiarazione di cosa stai misurando, e non dà a uno studente alcun modo di sapere se l'uso permesso intacca la cosa che stai valutando.
 
@@ -68,7 +68,7 @@ Il concetto di [[authentic-assessment|valutazione autentica]] sottolinea anche i
 
 ## Percorri il compito passo per passo e fissa lì il confine
 
-Il metodo a livello di compito che rende la cosa trattabile è quello documentato da [[mccorkle-aligned-genai-course-policy-2025|McCorkle]]: inventaria ogni passaggio che uno studente compie, chiedi di ciascuno «cosa, specificamente, sto valutando?», e deriva il confine dell'IA dalla risposta, che è anche il modo in cui le aspettative dietro [[reduce-ai-cheating]] diventano esplicite e applicabili.
+Il metodo a livello di compito che rende la cosa trattabile è quello documentato da [[mccorkle-aligned-genai-course-policy-2025|McCorkle]]: inventaria ogni passaggio che uno studente compie, chiedi di ciascuno «cosa, specificamente, sto valutando?», e deriva il confine dell'IA dalla risposta, che è anche il modo in cui le aspettative dietro [[reduce-ai-cheating|come posso ridurre gli imbrogli con l'IA nel mio corso?]] diventano esplicite e applicabili.
 
 Fallo una volta sul tuo compito più contestato e scrivi il risultato nel foglio del compito. Un esito tipico separa in modo netto: i primi passaggi di recupero e stesura sono dove vive il costrutto e dove lo strumento fa il danno, mentre formattazione, controllo dei riferimenti e revisione linguistica sono passaggi in cui l'uso dello strumento è invisibile al tuo costrutto e probabilmente va permesso senz'altro. I permessi generali e i divieti generali falliscono entrambi perché la risposta differisce davvero da passaggio a passaggio.
 
@@ -100,7 +100,7 @@ Lo scopo conta quanto la meccanica. [[ai-agents-joyful-assessment-third-space-20
 
 **«Questo penalizza gli studenti ansiosi e gli [[inclusive-learning|studenti con disabilità]].»** Può succedere. Le componenti orali dal vivo richiedono adattamenti pianificati in anticipo, una scelta del formato dove il costrutto lo permette, e attenzione alla differenza linguistica e al bias del valutatore. Verifica la capacità, non le condizioni di prestazione.
 
-**«Dovremmo solo comprare un rilevatore.»** Il risultato sulla discriminazione argomenta contro di esso come spina dorsale del progetto: se i falsi positivi crescono più rapidamente dei veri positivi, un monitoraggio più forte rende il nascondere relativamente più attraente. Il rilevamento può avere un posto in una risposta che riprogetta anche il compito, e [[should-we-use-ai-detectors]] copre quell'argomento.
+**«Dovremmo solo comprare un rilevatore.»** Il risultato sulla discriminazione argomenta contro di esso come spina dorsale del progetto: se i falsi positivi crescono più rapidamente dei veri positivi, un monitoraggio più forte rende il nascondere relativamente più attraente. Il rilevamento può avere un posto in una risposta che riprogetta anche il compito, e [[should-we-use-ai-detectors|dovremmo usare i rilevatori di IA?]] copre quell'argomento.
 
 **«Gli studenti useranno l'IA comunque.»** Lo faranno, e la domanda di progettazione è quale risposta il tuo compito rende più facile. Se dichiarare non costa nulla allo studente e la rubrica paga per il processo, la maggior parte di loro lo fa; se dichiarare invita il sospetto, nascondere diventa la scelta razionale.
 
@@ -118,4 +118,4 @@ Lo scopo conta quanto la meccanica. [[ai-agents-joyful-assessment-third-space-20
 
 ## Dove andare dopo
 
-L'argomento di validità dietro tutta la pagina è nella [[assessment-validity|validità della valutazione]]; il compagno dal lato applicativo è [[reduce-ai-cheating]], con [[course-ai-policy]] accanto. [[writing-instruction-ai-best-practices]] copre la formulazione che gli studenti seguono davvero, e [[evaluating-ai-interventions-methods]] copre se lo strumento intorno a cui stai progettando funziona affatto.
+L'argomento di validità dietro tutta la pagina è nella [[assessment-validity|validità della valutazione]]; il compagno dal lato applicativo è [[reduce-ai-cheating|come posso ridurre gli imbrogli con l'IA nel mio corso?]], con [[course-ai-policy|come si scrive una politica sull'IA per un corso]] accanto. [[writing-instruction-ai-best-practices|Quali sono le migliori pratiche per l'insegnamento della scrittura nel contesto dell'IA?]] copre la formulazione che gli studenti seguono davvero, e [[evaluating-ai-interventions-methods|quali misure]] copre se lo strumento intorno a cui stai progettando funziona affatto.

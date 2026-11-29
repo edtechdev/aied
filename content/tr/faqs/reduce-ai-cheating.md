@@ -4,6 +4,8 @@ created: "2026-10-14T10:36:01-04:00"
 updated: "2026-11-21T17:00:00-05:00"
 type: faq
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education, top-10-findings-ai-education-instructors]
+connected_videos: [ai-misuse-to-collaboration]
+connected_podcasts: [design-dont-detect]
 weight: 88
 audience: [instructors, assessment designers]
 foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
@@ -25,7 +27,6 @@ ai_assist:
     role: translation
     date: "2026-11-21"
     agent: hermes-agent
-
 ---
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
@@ -38,7 +39,7 @@ Bir meslektaşa verilecek yanıt: işi kimin yazdığını kanıtlamaya çalış
 
 **1.** Saptamayı kritik yolun dışına çıkarın. Aşağıdaki kanıtlar, izin verilen düzenlemelerde yanlış alarm verdiğini ve kasıtlı kaçınmayı kaçırdığını gösteriyor.
 
-**2.** Yüksek riskli her [[assessment]] içine gözlenebilir tek bir yardımsız adım koyun ve ona gerçek bir ağırlık verin.
+**2.** Yüksek riskli her [[assessment|değerlendirme]] içine gözlenebilir tek bir yardımsız adım koyun ve ona gerçek bir ağırlık verin.
 
 **3.** YZ sınırını ders başına değil görev adımı başına belirleyin; böylece notlandırdığınız şeyi izler.
 
@@ -54,7 +55,7 @@ Bir meslektaşa verilecek yanıt: işi kimin yazdığını kanıtlamaya çalış
 
 Saha kanıtı da aynı yöne gidiyor. Gizli bir çalışmada, beş psikoloji modülünde canlı çevrimiçi sınavlara sokulan tamamen YZ üretimi teslimlerin %94'ü saptanmadı ve YZ işi ortalama olarak gerçek öğrencilerden daha yüksek puan aldı ([[teichmann-detecting-undetectable-misconduct-2026|Teichmann, 2026]]). Vanderbilt Üniversitesi, duyurulan %1 yanlış pozitif oranını doğrulayamadığı için lisanslı dedektörünü devre dışı bıraktı; bu oran, yıllık 75.000 teslimde kabaca 750 yanlış etiketlenmiş öğrenci anlamına gelirdi.
 
-Bunların hiçbiri saptamanın hiç işlemediğini kanıtlamaz. Birlikte yaşamak zorunda olduğunuz hata profilini ortaya koyar. İşaretlenen öğrenci, itiraz hakkı olan bir insandır ve 642 özetli sonuç, işaretin en ağır biçimde izin verilen şeyi yapan öğrencilere düştüğünü söylüyor. Bunun bir notun neyi destekleyebileceğini neden değiştirdiğine dair tam tartışma [[redesign-assessment-ai-era]] sayfasındadır.
+Bunların hiçbiri saptamanın hiç işlemediğini kanıtlamaz. Birlikte yaşamak zorunda olduğunuz hata profilini ortaya koyar. İşaretlenen öğrenci, itiraz hakkı olan bir insandır ve 642 özetli sonuç, işaretin en ağır biçimde izin verilen şeyi yapan öğrencilere düştüğünü söylüyor. Bunun bir notun neyi destekleyebileceğini neden değiştirdiğine dair tam tartışma [[redesign-assessment-ai-era|notanın öğrencinin ne bildiği ya da ne yapabildiği konusunda hâlâ savunulabilir bir şey söylemesi i̇çin değerlendirmeyi nasıl yeniden tasarlarım?]] sayfasındadır.
 
 ## Ödevin kolaylaştırdığı şeyi değiştirin
 
@@ -65,7 +66,6 @@ Bir etiketle başlayın. [[ai-assessment-scale-reform|YZ Değerlendirme Ölçeğ
 Sonra ürünü değiştirin. Üretici YZ üzerine 72 çalışmalık bir [[meta-analysis-systematic-review|sistematik derleme]], [[cs-education|bilgisayar bilimi eğitiminde]] yeniden tasarımı hem uygulanabilir hem de en yüksek kaldıraçlı olarak değerlendiriyor ve tek bir hamleyi öne çıkarıyor: her derste en az bir yüksek riskli değerlendirmeye sözlü ya da süreci görünür kılan bir öge eklemek. Derleme bunu, derlemedeki tek en etkili müdahale olarak adlandırıyor. Saptama, derlemenin kapsadığı en ince alan: yalnızca 3 çalışma; buna karşılık bilgisayar bilimi öğrencilerinin %60-80'i ders çalışmalarında üretici YZ kullandığını bildiriyor, çoğunlukla açık eğitmen onayı olmadan ve bir ulusal öğretim üyesi örnekleminin %70'i YZ'ye dirençli değerlendirme tasarımı konusunda eğitim istiyor ([[kumar-genai-computing-education-systematic-review-2026|Kumar ve ark., 2026]]).
 
 Üç yıllık bir bilgisayar bilimi dersi, iskeleli bir beyan iş akışının davranışı ne kadar değiştirebildiğini gösteriyor. [[shakil-scaffolding-genai-ethical-essay-2026|Shakil ve ark. (2026)]], dört maddelik bir kontrol listesiyle bağımsız bir taslak, YZ'nin yeniden yazmak yerine iyileştirdiği bir adım, bir beyan formu ve yapılandırılmış bir yansıtma istedi; taslağı ya da formu eksik olan sıfır puan aldı. Benimseme, gönüllü politika altında öğrencilerin kabaca üçte ikisinden iskeleli yılda %93'e yükseldi; YZ kullanıcılarının %81'i ve %84'ü önerileri reddettiklerini ya da değiştirdiklerini bildirdi, değerlendiriciler teslimlerin %77–81'ini eleştirel katılım için kodladı ve önceki yazma becerisi kontrol edildikten sonra YZ kullanımı deneme kalitesini bağımsız olarak yordamadı. Bu, kontrollü bir deneme değil tek derslik bir deneyim raporudur, ama dürüstlük işinin tespitten, öğrencilerin beyan ettiği ve revize ettiği koşullara kaydığını gösteriyor.
-
 
 Menü, kabaca her seçeneğin büyük bir sınıfta ne kadar iyi ayakta kaldığı sırasıyla.
 
@@ -135,7 +135,7 @@ YZ Kötüye Kullanımını Azaltma derlemesi [[ai-literacy|YZ okuryazarlığı]]
 
 Öğrencilerin gerçekte neye inandığı, paniğin ima ettiğinden daha az alaycı. 504 sosyoloji öğrencisi arasında %65'i ders çalışmalarında üretici YZ kullanmıştı, ama yalnızca %3'ü ödev metni üretmek ve %2'si tam bir taslak üretmek için. %81'i bir miktar YZ rehberliği almıştı ve yalnızca %46'sı bunu çok açık buldu ([[student-genai-use-views-writing|Kuznetsov ve ark., 2026]]). Pratik sorun karşı gelme değil muğlaklık; açık bir kural artı öğretilmiş bir dizinin bir uyarıdan daha çok davranış değiştirmesi de bu yüzden. [[mulisa-students-genai-integrity-perspectives-2026|Mulisa ve Mezgebu (2026)]], öğrencilerin üretici YZ'nin kopya çekmeyi kolaylaştıran bir araç mı yoksa öğrenmeyi destekleyen bir ortak mı olduğunu sorduğunu anlatıyor; beklentilerinizin yanıtlaması gereken soru da bu.
 
-Açıkça öğretilmeye değer zarar, [[ai-misuse-learning-harm|performans-öğrenme uçurumudur]]: performans şimdi yükselir, öğrenme sonra düşer ve [[student-experience|öğrenci]] yalnızca birincisini deneyimler. [[ai-tools-academic-work-cheating-2026|Padhy (2026)]] ve [[student-rationalization-ai-writing|Kim ve ark., 2026]], akran normu ve gerekçelendirme tarafını, açık bir normun söndürdüğü "herkes yapıyor" savunması dahil ele alıyor. Bu temelin ne kadar güçlü olduğu için [[ai-literacy-evidence]] ve [[top-10-findings-ai-education-instructors]] sayfalarına bakın.
+Açıkça öğretilmeye değer zarar, [[ai-misuse-learning-harm|performans-öğrenme uçurumudur]]: performans şimdi yükselir, öğrenme sonra düşer ve [[student-experience|öğrenci]] yalnızca birincisini deneyimler. [[ai-tools-academic-work-cheating-2026|Padhy (2026)]] ve [[student-rationalization-ai-writing|Kim ve ark., 2026]], akran normu ve gerekçelendirme tarafını, açık bir normun söndürdüğü "herkes yapıyor" savunması dahil ele alıyor. Bu temelin ne kadar güçlü olduğu için [[ai-literacy-evidence|yükseköğretimde YZ okuryazarlığı müdahalelerine i̇lişkin kanıtlar nedir?]] ve [[top-10-findings-ai-education-instructors|öğretim elemanlarının bilmesi gereken eğitimde yapay zeka araştırmasından en önemli 10 bulgu nedir?]] sayfalarına bakın.
 
 ## Eğitmenlerin bu konuda yanlış yaptığı şeyler
 
@@ -153,7 +153,7 @@ Bir onay kutusu bir beyandır. Bir onay kutusu öğrencinin tıkladığını kay
 
 ## Size geri dönecek itirazlar
 
-**"Bu dönem bir dersi yeniden tasarlayacak zamanım yok."** Dersi yeniden tasarlamayın. Bir ödevi yeniden tasarlayın: bir yardımsız adım, puanlı bir rubrik satırı. Bu iki saatlik bir değişiklik ve 72 çalışmalık derlemenin öne çıkardığı değişiklik de bu.
+**"Bu dönem bir dersi yeniden tasarlayacak zamanım yok."** Dersi yeniden tasarlamayın. Bir ödevi yeniden tasarlayın: bir yardımsız adım, puanlı bir [[rubrics|rubrik]] satırı. Bu iki saatlik bir değişiklik ve 72 çalışmalık derlemenin öne çıkardığı değişiklik de bu.
 
 **"300 öğrenciyle sözlü savunma imkânsız."** Öyleyse 300 tane yapmayın. Kapalı kitap bileşenine ağırlık verin, süreç ürünlerini şart koşun ve önceki işle tutarsız görünen teslimlerde örnekleme yoluyla sözlü kontrol yapın. Hesaplamayı değiştirmek için 300 öğrencinin 300 konuşmaya ihtiyacı yok.
 
@@ -179,4 +179,4 @@ Bir onay kutusu bir beyandır. Bir onay kutusu öğrencinin tıkladığını kay
 
 ## Bundan sonra nereye gidilir
 
-[[redesign-assessment-ai-era]] değerlendirme tasarımı yoldaşıdır ve sorunuz notun neyin kanıtı olduğuysa başlanacak yerdir. [[should-we-use-ai-detectors]] dedektör kararını doğrudan ele alır, [[course-ai-policy]] öğrencilerin gerçekte okuduğu ifadeyi kapsar ve [[ai-assessment-scale-reform|YZ Değerlendirme Ölçeği (AIAS)]] etiket şemasını sağlar. Öğretim tarafında [[ai-literacy-evidence]] ve [[ai-misuse-learning-harm|YZ kötüye kullanımı]], okuryazarlık çalışmasının neye değdiğini ve zararın neden oluştuğunu ele alır.
+[[redesign-assessment-ai-era|Notanın öğrencinin ne bildiği ya da ne yapabildiği konusunda hâlâ savunulabilir bir şey söylemesi i̇çin değerlendirmeyi nasıl yeniden tasarlarım?]] değerlendirme tasarımı yoldaşıdır ve sorunuz notun neyin kanıtı olduğuysa başlanacak yerdir. [[should-we-use-ai-detectors|YZ dedektörleri kullanmalı mıyız?]] dedektör kararını doğrudan ele alır, [[course-ai-policy|bir kurs YZ politikası nasıl yazılır]] öğrencilerin gerçekte okuduğu ifadeyi kapsar ve [[ai-assessment-scale-reform|YZ Değerlendirme Ölçeği (AIAS)]] etiket şemasını sağlar. Öğretim tarafında [[ai-literacy-evidence|yükseköğretimde YZ okuryazarlığı müdahalelerine i̇lişkin kanıtlar nedir?]] ve [[ai-misuse-learning-harm|YZ kötüye kullanımı]], okuryazarlık çalışmasının neye değdiğini ve zararın neden oluştuğunu ele alır.

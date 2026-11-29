@@ -26,7 +26,6 @@ ai_assist:
     agent: hermes-agent
 ---
 
-
 *Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*
 
 En leverantörs utvärderingsrapport landar med en enda siffra högst upp: överensstämmelse med mänskliga bedömare, 0,84. Eller din pilot avslutas på fredag och evidensen består av en nöjdhetsenkät plus en benchmarkrad kopierad från modellens versionsanteckningar. I mötet frågar någon om systemet fungerar, och du har en siffra som låter som ett svar.

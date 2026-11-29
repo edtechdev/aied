@@ -2,6 +2,8 @@
 title: "AI کے لیے اساتذہ کی ترقی کیسے ڈیزائن کروں کہ مشق واقعی بدلے؟"
 created: "2026-09-16T15:58:20-04:00"
 connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
+connected_videos: [educators-ai-evolution]
+connected_podcasts: [orchestrators-not-sages]
 weight: 65
 type: faq
 foundations: [educational-development, teacher-role, teacher-ai-competency]
@@ -157,4 +159,4 @@ pedagogy: [tpack]
 
 ## آگے کہاں جائیں
 
-[[faculty-ai-competencies]] خود قابلیت کا ہدف بیان کرتا ہے، اور [[teacher-ai-competency|اساتذہ کی AI قابلیت]] اور [[educational-development|اساتذہ کی ترقی]] اس کے پیچھے موجود فریم ورک کا مواد رکھتے ہیں۔ AI کو ورکشاپ کے بجائے کورس میں ڈھالنے کے لیے [[designing-ai-into-learning]] دیکھیں؛ وسیع تر اداراتی تصویر کے لیے [[top-10-findings-ai-education-instructors]] اور [[institutional-ai-policy]]۔
+[[faculty-ai-competencies|اساتذہ کو AI کے حوالے سے کون سی قابلیتیں درکار ہیں؟]] خود قابلیت کا ہدف بیان کرتا ہے، اور [[teacher-ai-competency|اساتذہ کی AI قابلیت]] اور [[educational-development|اساتذہ کی ترقی]] اس کے پیچھے موجود فریم ورک کا مواد رکھتے ہیں۔ AI کو ورکشاپ کے بجائے کورس میں ڈھالنے کے لیے [[designing-ai-into-learning|AI کو سیکھنے کے تجربے میں کیسے شامل کیا جانا چاہیے؟]] دیکھیں؛ وسیع تر اداراتی تصویر کے لیے [[top-10-findings-ai-education-instructors|تعلیم میں مصنوعی ذہانت کی تحقیق کے وہ 10 اہم ترین نتائج جو اساتذہ کو جاننے چاہئیں؟]] اور [[institutional-ai-policy|ہم اداراتی AI پالیسی کیسے لکھیں اور نافذ کریں؟]]۔

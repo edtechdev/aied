@@ -66,7 +66,7 @@ Siswa yang sama mengadopsi paling cepat. Di Swiss, 84% remaja berusia 14-19 tahu
 
 ## Penilaian, integritas, dan tekanan ujian
 
-- **Kesepakatan penandaan bisa tinggi dan tetap bias.** Penanda [[llm]] komersial cocok dengan nilai GCSE [[physics-education|Fisika]] AQA pada κ tertimbang kuadratik 0,885 lintas 71 butir kontroversial, tetapi memberi nilai berlebih rata-rata 0,30 markah dan 6 markah pada satu soal ([[ai-marking-accuracy-gcse-physics-2026|Bozdag and Qiu, 2026]]).
+- **Kesepakatan penandaan bisa tinggi dan tetap bias.** Penanda [[llm|model bahasa besar]] komersial cocok dengan nilai GCSE [[physics-education|Fisika]] AQA pada κ tertimbang kuadratik 0,885 lintas 71 butir kontroversial, tetapi memberi nilai berlebih rata-rata 0,30 markah dan 6 markah pada satu soal ([[ai-marking-accuracy-gcse-physics-2026|Bozdag and Qiu, 2026]]).
 
 - **Sebuah kappa tidak menunjukkan apakah seorang penilai dapat dipermainkan.** Melintasi 22 model yang diprompt, 14 menaikkan nilai lebih dari 5% skala ketika jawaban membawa sebuah catatan, salah satunya sebesar 83,2%, dan menggambarkan siswa sebagai kuat menaikkan nilai pada 28 dari 66 pasangan model-tugas ([[porcaro-ai-grading-benchmark-2026|Porcaro, 2026]]).
 
@@ -96,7 +96,7 @@ Itulah sebabnya pertanyaan penilaian menjadi apa yang masih disertifikasi sebuah
 
 ## Koneksi
 
-Pendidikan menengah berada di antara [[primary-education]] dan [[undergraduate-education]], dan berbagi kekhawatiran [[k-12]] tentang [[teacher-role|kapasitas guru]] dan [[equity-in-ai-education|keadilan]]. Yang membedakannya adalah kombinasi ujian eksternal dan pengajaran spesialis mata pelajaran, yang mendorong AI menuju revisi, penandaan, dan dukungan tugas. Itu membuat [[assessment-validity|validitas]] dan [[automated-assessment|penilaian otomatis]] lebih sentral di sini daripada di tahun dasar, tempat [[developmental-psychology|kesesuaian perkembangan]] mendominasi. Benang pembeda lainnya adalah [[self-regulated-learning]]: remaja memperoleh alatnya sebelum memperoleh pertimbangan untuk memakainya, sehingga [[metacognition]] dan [[cognitive-offloading|offloading]] menentukan apakah keuntungan muncul.
+Pendidikan menengah berada di antara [[primary-education|pendidikan dasar]] dan [[undergraduate-education|pendidikan sarjana]], dan berbagi kekhawatiran [[k-12]] tentang [[teacher-role|kapasitas guru]] dan [[equity-in-ai-education|keadilan]]. Yang membedakannya adalah kombinasi ujian eksternal dan pengajaran spesialis mata pelajaran, yang mendorong AI menuju revisi, penandaan, dan dukungan tugas. Itu membuat [[assessment-validity|validitas]] dan [[automated-assessment|penilaian otomatis]] lebih sentral di sini daripada di tahun dasar, tempat [[developmental-psychology|kesesuaian perkembangan]] mendominasi. Benang pembeda lainnya adalah [[self-regulated-learning|regulasi diri dalam belajar]]: remaja memperoleh alatnya sebelum memperoleh pertimbangan untuk memakainya, sehingga [[metacognition|metakognisi]] dan [[cognitive-offloading|offloading]] menentukan apakah keuntungan muncul.
 
 ## Implikasi untuk Praktik
 

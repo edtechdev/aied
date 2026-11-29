@@ -27,11 +27,11 @@ connected_concepts: [automated-assessment, assessment-validity, benchmark]
 
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
 
-O GradeBench faz uma pergunta restrita e útil sobre [[automated-assessment|avaliação automatizada]]: dada a resposta manuscrita de um estudante, a rubrica do professor, uma solução de referência e os itens da rubrica que o professor de fato selecionou, um modelo de fronteira seleciona os mesmos itens? Os rótulos de ouro são seleções reais de itens de rubrica feitas por professores e assistentes de ensino em provas e quizzes, e não saídas de modelos reavaliadas.
+O GradeBench faz uma pergunta restrita e útil sobre [[automated-assessment|avaliação automatizada]]: dada a resposta manuscrita de um estudante, a [[rubrics|rubrica]] do professor, uma solução de referência e os itens da rubrica que o professor de fato selecionou, um modelo de fronteira seleciona os mesmos itens? Os rótulos de ouro são seleções reais de itens de rubrica feitas por professores e assistentes de ensino em provas e quizzes, e não saídas de modelos reavaliadas.
 
 ## O que você pode fazer com ele
 
-Leia o leaderboard antes de confiar na alegação de precisão de qualquer fornecedor de ferramentas de avaliação, e leia a construção das tarefas antes de confiar no leaderboard. O [[benchmark]] reúne 464 tarefas extraídas de 125 questões em 45 cursos [[higher-ed|universitários]] de mais de dez instituições, restritas a itens de resposta aberta de provas e quizzes que um professor ou assistente de ensino revisou linha por linha, e inclinadas para crédito parcial — tarefas de nota máxima e nota zero são limitadas a 5% cada, porque os modelos as consideram fáceis.
+Leia o leaderboard antes de confiar na alegação de precisão de qualquer fornecedor de ferramentas de avaliação, e leia a construção das tarefas antes de confiar no leaderboard. O [[benchmark|ponto de referência]] reúne 464 tarefas extraídas de 125 questões em 45 cursos [[higher-ed|universitários]] de mais de dez instituições, restritas a itens de resposta aberta de provas e quizzes que um professor ou assistente de ensino revisou linha por linha, e inclinadas para crédito parcial — tarefas de nota máxima e nota zero são limitadas a 5% cada, porque os modelos as consideram fáceis.
 
 O leaderboard atual fica bem abaixo da concordância entre humanos: o melhor modelo alcança 57.3% de correspondência exata com a rubrica, e o site traça a precisão contra o custo por 1,000 respostas, em que um modelo 0.8 ponto atrás custa cerca de um sétimo disso. Esse eixo de custo é a parte praticamente útil, já que avaliar é uma operação de volume.
 

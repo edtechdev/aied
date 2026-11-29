@@ -30,7 +30,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [equity-in-ai-education, inclusive-learning, digital-divide, neurodiversity, accessibility, special-education, multilingual-learning, language-learning, bias-mitigation, culturally-relevant-pedagogy, universal-design-for-learning, assistive-technology, global-south, personalized-learning, learners, learner-identity, interpreting-and-applying-aied-research]
-connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-video-segmentation-computing-education, ai-divide-ses-personality-primary-education-2026, ai-tutoring-micro-rct-gcse-science-2026, all-girls-genai-makerspace-gender-equity-2026, arc-hubs-k12-ai-robotics-rural-2026, assistive-tech-neurodivergent-higher-ed-review-2026, bjet-genai-engagement-minority-ethnic-students-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, demographic-signals-llm-student-assessment-2026, edufair-bench-pedagogical-fairness-llm-tutors-2026, fairness-theatre-early-warning-systems-2026, genai-minoritized-knowledges-disability, gender-bias-transfer-llm-writing, hadra-ai-detector-accuracy-efl-2026, international-students-conversational-ai-adaptation, liu-course-integrated-ai-tutoring-rct-2026, marked-pedagogies-linguistic-bias-writing-feedback, nagy-ai-use-domestic-international-students-2026, neurodivergent-computing-students, petricini-ai-literacy-communication-equity-2026, porcaro-ai-grader-reliability-2026, porcaro-ai-grading-benchmark-2026, robot-assisted-language-learning-meta-analysis-2026, structural-silence-underrepresented-language-ai-2026, student-ai-inquiry-types-cs2-2026, student-attention-estimation-fairness-2026, wang-genai-metacognitive-prompting-preconceptions-2026, zhang-ai-students-disabilities-meta-analysis-2024]
+connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-video-segmentation-computing-education, ai-divide-ses-personality-primary-education-2026, ai-tutoring-micro-rct-gcse-science-2026, all-girls-genai-makerspace-gender-equity-2026, arc-hubs-k12-ai-robotics-rural-2026, assistive-tech-neurodivergent-higher-ed-review-2026, bjet-genai-engagement-minority-ethnic-students-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, demographic-signals-llm-student-assessment-2026, edufair-bench-pedagogical-fairness-llm-tutors-2026, fairness-theatre-early-warning-systems-2026, genai-minoritized-knowledges-disability, gender-bias-transfer-llm-writing, hadra-ai-detector-accuracy-efl-2026, international-students-conversational-ai-adaptation, liu-course-integrated-ai-tutoring-rct-2026, marked-pedagogies-linguistic-bias-writing-feedback, nagy-ai-use-domestic-international-students-2026, neurodivergent-computing-students, petricini-ai-literacy-communication-equity-2026, porcaro-ai-grader-reliability-2026, porcaro-ai-grading-benchmark-2026, robot-assisted-language-learning-meta-analysis-2026, structural-silence-underrepresented-language-ai-2026, student-ai-inquiry-types-cs2-2026, student-attention-estimation-fairness-2026, wang-genai-metacognitive-prompting-preconceptions-2026, zhang-ai-students-disabilities-meta-analysis-2024, li-visual-ai-equity-tension-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -50,7 +50,7 @@ connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-vide
 
 "AI 对*这类*学生有效吗？"这个问题内部藏着两个问题。第一个是关于效应的：工具是否对不同群体产生不同结果。第二个是关于使用的：不同群体是否以不同方式采纳、获取或与同一工具互动，即使没有任何差异效应，这也会塑造结果。本页逐一覆盖这两个方面，并坦率说明文献止步之处。
 
-它刻意不与相邻页面重复。[[equity-in-ai-education|AI 教育中的公平]]承载规范性与结构性框架——获取、代表性与结果公平，以及 AI 教育*应当*做什么的论证。[[inclusive-learning|全纳学习]]承载设计框架，包括[[universal-design-for-learning|通用学习设计]]。[[digital-divide|数字鸿沟]]覆盖获取与技能层面。[[neurodiversity]]、[[special-education|特殊教育]]、[[accessibility]]与[[multilingual-learning|多语言学习]]深入单一群体。留给本页的是跨群体证据地图与评判问题：这些效应如何被估计、哪些群体真正被研究过，以及一个群体层面的发现能赋予你什么。
+它刻意不与相邻页面重复。[[equity-in-ai-education|AI 教育中的公平]]承载规范性与结构性框架——获取、代表性与结果公平，以及 AI 教育*应当*做什么的论证。[[inclusive-learning|全纳学习]]承载设计框架，包括[[universal-design-for-learning|通用学习设计]]。[[digital-divide|数字鸿沟]]覆盖获取与技能层面。[[neurodiversity|神经多样性]]、[[special-education|特殊教育]]、[[accessibility|可及性]]与[[multilingual-learning|多语言学习]]深入单一群体。留给本页的是跨群体证据地图与评判问题：这些效应如何被估计、哪些群体真正被研究过，以及一个群体层面的发现能赋予你什么。
 
 ## 群体差异如何被报告，以及为何其中大部分无法说明问题
 
@@ -82,7 +82,7 @@ connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-vide
 
 按文章数量这是最大的线索，它清晰地分为工具效应与工具危害两类。
 
-- **工具效应有前景但噪声大。** [[robot-assisted-language-learning-meta-analysis-2026|Wang、Zhang 与 Zou（2026）]]元分析了 11 项关于机器人辅助[[language-learning|语言学习]]的研究（17 个效应量，N = 595），发现总体为正效应（g = 0.83，95% CI [0.46, 1.21]）且异质性高（I² = 84.4%）；在六个被检验的调节变量中，只有"机器人—学习者互动类型"显著。这一规模的证据基础支持一个暂定的[[benchmark]]，而非采购决策。
+- **工具效应有前景但噪声大。** [[robot-assisted-language-learning-meta-analysis-2026|Wang、Zhang 与 Zou（2026）]]元分析了 11 项关于机器人辅助[[language-learning|语言学习]]的研究（17 个效应量，N = 595），发现总体为正效应（g = 0.83，95% CI [0.46, 1.21]）且异质性高（I² = 84.4%）；在六个被检验的调节变量中，只有"机器人—学习者互动类型"显著。这一规模的证据基础支持一个暂定的[[benchmark|基准]]，而非采购决策。
 - **在任何工具被使用之前，基础设施本身就是不均衡的。** [[structural-silence-underrepresented-language-ai-2026|Roy 与 Roy（2026）]]以孟加拉语为案例记录语料缺口：占全球网络内容不到 0.5%，而英语约为 49.5%，尽管孟加拉语使用者接近世界人口的 4%。
 - **教学语言会改变结果，覆盖 294 名高等教育学生。** 同一综述报告，外语内容产生的结果低于母语教学，且双语[[cs-education|编程]]教学优于纯英语教学。
 - **检测器惩罚第二语言写作者。** [[hadra-ai-detector-accuracy-efl-2026|Hadra、Cambridge 与 Mesbah（2026）]]在 192 篇文本上测试了 Turnitin 与 Originality：其中一个检测器将 48 篇专业作者文本全部正确分类，却把 48 篇 EFL 学生文本中的 4 篇误分类（91.6%）。不对称正是要点——错误落在了其写作本已受到审视的那个群体上。
@@ -92,7 +92,7 @@ connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-vide
 此处的性别研究分为两类：工具是否区别对待学习者，以及学习者是否接触到充满刻板印象的工具。
 
 - **一个刻意性别中立的设计未显示性别差异。** [[ada-female-coded-chatbot-gender-stereotypes-2026|一项对 195 名九年级学生的准实验研究]]测试了 ADA——一个植根于 Ada Lovelace 的女性化编码[[conversational-ai|聊天机器人]]：情境兴趣在两个性别上都上升，而在情绪反应、认知负荷或学业表现上没有性别差异。可以构建榜样型人设而不触发刻板印象威胁。
-- **但提示词内容会把偏见转移到学生作业中。** [[gender-bias-transfer-llm-writing|一项有 123 名参与者的对照研究]]让学生在无 AI、中性 AI 与性别偏见 AI 三种条件下，为仅性别不同的配对人设撰写职业规划作文；偏见条件将性别分化的语言转移进学生写作，并不对称地抑制了女性[[agency]]。研究者先在 1,600 篇生成作文上确认了这一效应。
+- **但提示词内容会把偏见转移到学生作业中。** [[gender-bias-transfer-llm-writing|一项有 123 名参与者的对照研究]]让学生在无 AI、中性 AI 与性别偏见 AI 三种条件下，为仅性别不同的配对人设撰写职业规划作文；偏见条件将性别分化的语言转移进学生写作，并不对称地抑制了女性[[agency|学习者自主性]]。研究者先在 1,600 篇生成作文上确认了这一效应。
 - **空间与框架与工具本身同样重要。** [[all-girls-genai-makerspace-gender-equity-2026|一项全女生生成式 AI 创客空间案例研究]]发现女孩重视单一性别环境带来的更安全、更放松的感受，并警告"女孩化"——那种不动权力关系的表面适配。
 - **模型敏感性是模型属性，不是常数。** 在[[edufair-bench-pedagogical-fairness-llm-tutors-2026|EduFair-Bench]]中，五个从 7B 到 70B 的辅导模型在九个人口统计层级上被审计：Qwen2.5-7B 在 12 个"领域 × 维度"单元中的 7 个超过了 |r| ≥ 0.10 的偏见阈值，而 LLaMA-3.1-8B 只超过了一次。教学导向的训练减少了某些偏见，也增加了另一些。
 - **单轴修正可能让某个群体处境更糟：** 被归入"未知性别"类别的性别多样学生在每一种公平方法下的真正例率都最低，且没有任何单轴方法改善了他们的待遇——即上述群体标签变异，只是出现在预测性早期预警模型中而非辅导模型中（[[fairness-theatre-early-warning-systems-2026|McConvey 等（2026）]]）。
@@ -103,7 +103,7 @@ connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-vide
 
 这条线索按文章数量很少，但在机制上很强，因为证据涉及的是 AI 在获得人口统计属性*之后*对它做了什么。
 
-- **[[personalized-learning|个性化]]是一条偏见通道。** [[marked-pedagogies-linguistic-bias-writing-feedback|Marked Pedagogies]]显示[[llm]]写作反馈工具在用学生的种族、语言、残障、成绩或[[motivation|动机]]进行个性化时，转向与刻板印象一致的赞扬并保留批评意见——针对的是完全相同的作文。
+- **[[personalized-learning|个性化]]是一条偏见通道。** [[marked-pedagogies-linguistic-bias-writing-feedback|Marked Pedagogies]]显示[[llm|大语言模型（LLM）]]写作反馈工具在用学生的种族、语言、残障、成绩或[[motivation|动机]]进行个性化时，转向与刻板印象一致的赞扬并保留批评意见——针对的是完全相同的作文。
 - **人口统计线索可能是隐性的。** 上述反事实审计发现，不仅是显式人设，对话历史也会改变评分与反馈行为——即同一个[[demographic-signals-llm-student-assessment-2026|192,480 次推理调用]]结果，也是"只针对*声明*人口统计信息的披露规则并不充分"的理由。
 - **迁移与语言差距可能占主导。** 在 EduFair-Bench 中，70B 模型将最大的语言与移民差距与最小的教学差距配对在一起，因此一个看起来教学很强的辅导模型，可能恰恰是对"学生看起来是谁"最敏感的那个。
 - **认识论排斥，而不仅是错误：** 见上文[[genai-minoritized-knowledges-disability|对少数群体知识的边缘化]]。
@@ -125,12 +125,12 @@ connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-vide
 
 本综述的诚实结论是某些群体有多么单薄。以下每一条都是证据库的真实缺口，而非本页的缺口。
 
-- **第一代大学生：** 一项研究报告的是使用差异而非效应。在[[student-ai-inquiry-types-cs2-2026|一项 CS2 探究研究]]中，续代学生把 AI 当作积极的[[problem-solving]]伙伴，而第一代学生采取确认式的、以验证为导向的角色，总体提问更少。
+- **第一代大学生：** 一项研究报告的是使用差异而非效应。在[[student-ai-inquiry-types-cs2-2026|一项 CS2 探究研究]]中，续代学生把 AI 当作积极的[[problem-solving|问题解决]]伙伴，而第一代学生采取确认式的、以验证为导向的角色，总体提问更少。
 - **第一代大学生：首个效应估计，而它指向错误的方向。** [[liu-course-integrated-ai-tutoring-rct-2026|Liu 等（2026）]]对一门课程整合式[[intelligent-tutoring|AI 辅导系统]]的[[rct|随机试验]]补上了前述条目所缺的——一个被测量的差异而非使用模式。在全体样本中，辅导访问权对期末成绩的效应对第一代大学生多 2.87 分（0.28 个标准差）的负面效应，即他们为 −5.10 分（−0.50 个标准差），同伴为 −2.23 分（−0.22 个标准差）；该差异在精确匹配样本中更大（−3.89 分，−0.35 个标准差），第一代学生也损失了更多作业分与平台页面浏览量。该研究未报告机制，且其精度随结果而异，但方向与"缩小差距"的叙事相反：那些先前最缺乏[[student-support-and-success|学业支持]]的学生承担了最大的被测成本。
 - **国际学生：** 一项[[mixed-methods-research|混合方法]]研究（问卷 n = 60，访谈 n = 14），关于[[international-students-conversational-ai-adaptation|跨文化适应支持]]。
 - **国际学生：一个被测量的参与模式，而非效应估计。**
 
-- **同一机构中的国际学生与本地学生。** [[nagy-ai-use-domestic-international-students-2026|Nagy、Lukács 与 Torkos（2026）]]调查了一所匈牙利大学的 767 名学生，发现本地学生与国际学生之间原始的使用频率差距在调整年龄与性别后消失，而应用广度上的差距依然存在。聚类分析随后恢复出分布于两个群体的四种使用者画像，因此群体标签预测的是使用广度，而非数量。在七所英国[[business-education|商学院]]的 270 名少数族裔国际学生中，自报[[generative-ai]]使用与全部四条[[student-engagement|参与]]线索正相关——其中能动性参与最强（β = 0.429）——而促进条件（β = 0.369）是使用意愿最强的预测因子（[[bjet-genai-engagement-minority-ethnic-students-2026|Adekoya 等（2026）]]）。
+- **同一机构中的国际学生与本地学生。** [[nagy-ai-use-domestic-international-students-2026|Nagy、Lukács 与 Torkos（2026）]]调查了一所匈牙利大学的 767 名学生，发现本地学生与国际学生之间原始的使用频率差距在调整年龄与性别后消失，而应用广度上的差距依然存在。聚类分析随后恢复出分布于两个群体的四种使用者画像，因此群体标签预测的是使用广度，而非数量。在七所英国[[business-education|商学院]]的 270 名少数族裔国际学生中，自报[[generative-ai|生成式人工智能]]使用与全部四条[[student-engagement|参与]]线索正相关——其中能动性参与最强（β = 0.429）——而促进条件（β = 0.369）是使用意愿最强的预测因子（[[bjet-genai-engagement-minority-ethnic-students-2026|Adekoya 等（2026）]]）。
 - **资优与高成就学生：** 在本语料库中实际上未作为群体被研究过。
 - **难民、移民与流离失所的学习者：** 没有研究。
 - **性别在大多数上述研究中仍被当作二元变量分析，** 且残障类别因研究而异，因此"同一"群体的跨研究比较存在局限。

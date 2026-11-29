@@ -27,7 +27,7 @@ connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-ste
 
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
 
-> **Il fallimento produttivo (Productive Failure, PF)** — un approccio didattico, fondato sulla [[constructivist|teoria costruttivista]] e sviluppato da Manu Kapur, che coinvolge gli studenti con problemi mirati a concetti che **non hanno ancora appreso**, chiedendo loro di impegnarsi a generare soluzioni *prima* di ricevere un'istruzione diretta (Kapur, 2008; Kapur & Bielaczyc, 2012). Anziché trattare l'errore come qualcosa da evitare, il fallimento produttivo tratta la lotta iniziale e l'errore come un potente catalizzatore: gli studenti attivano e differenziano le [[prior-knowledge|conoscenze pregresse]], portano alla luce i [[misconceptions]], e si preparano a imparare meglio dall'istruzione successiva — con una comprensione più profonda, una ritenzione migliore e un [[transfer-of-learning|trasferimento delle conoscenze]] potenziato.
+> **Il fallimento produttivo (Productive Failure, PF)** — un approccio didattico, fondato sulla [[constructivist|teoria costruttivista]] e sviluppato da Manu Kapur, che coinvolge gli studenti con problemi mirati a concetti che **non hanno ancora appreso**, chiedendo loro di impegnarsi a generare soluzioni *prima* di ricevere un'istruzione diretta (Kapur, 2008; Kapur & Bielaczyc, 2012). Anziché trattare l'errore come qualcosa da evitare, il fallimento produttivo tratta la lotta iniziale e l'errore come un potente catalizzatore: gli studenti attivano e differenziano le [[prior-knowledge|conoscenze pregresse]], portano alla luce i [[misconceptions|fraintendimenti sull'IA]], e si preparano a imparare meglio dall'istruzione successiva — con una comprensione più profonda, una ritenzione migliore e un [[transfer-of-learning|trasferimento delle conoscenze]] potenziato.
 
 ## Domande da considerare
 
@@ -50,7 +50,7 @@ Gli studenti generano soluzioni senza supporto cognitivo, facendo affidamento su
 - **Prepara gli studenti a imparare dall'istruzione** — sanno ciò che non sanno e possono collegare il nuovo materiale ai loro tentativi.
 - **Potenzia il trasferimento delle conoscenze e le competenze durevoli** (il [[critical-thinking|pensiero critico]], la resilienza, la comunicazione), riduce la paura di sbagliare e promuove atteggiamenti positivi verso l'apprendimento.
 
-Il framework del fallimento produttivo è stato esteso attraverso progetti correlati, tra cui il **fallimento vicario**, la **diversificazione delle soluzioni** e la **guida adattiva** (Braas et al., 2025; Brand et al., 2025). I casi possono fornire lo spazio problematico condiviso per quel primo tentativo, sebbene la base di evidenze sui casi non abbia ancora testato direttamente l'abbinamento ([[case-based-learning]]).
+Il framework del fallimento produttivo è stato esteso attraverso progetti correlati, tra cui il **fallimento vicario**, la **diversificazione delle soluzioni** e la **guida adattiva** (Braas et al., 2025; Brand et al., 2025). I casi possono fornire lo spazio problematico condiviso per quel primo tentativo, sebbene la base di evidenze sui casi non abbia ancora testato direttamente l'abbinamento ([[case-based-learning|apprendimento basato sui casi]]).
 
 ## Apprendere dagli sbagli e apprendere dagli errori
 

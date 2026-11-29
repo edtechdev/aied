@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [career-development-and-readiness, well-being, remote-proctoring, social-emotional-learning, affective-computing, affective-tutoring, academic-integrity, privacy, student-experience, motivation, self-regulated-learning, ai-literacy, equity-in-ai-education, ethics, teacher-role, assessment, social-norms-ai-use]
-connected_articles: [chatbots-oral-proficiency-efl-systematic-review, mu-ai-competence-ethical-awareness-anxiety-2026, ai-anxiety-strategic-regulation-writing-2026, aivaluate-anxiety-assessment-2026, ai-campus-wellbeing-tools, affective-text-wearable-student-health, academic-dishonesty-automated-proctoring-ai-2026, automated-online-exam-proctoring-decade-review-2026, moral-panic-genai-classroom, acceptance-ai-english-tools-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, qu-wang-disclose-or-not-genai-2026, kim-ai-anxiety-comprehensive-analysis, wang-career-adapt-abilities-ai-anxiety-english-2026, duan-ai-anxiety-career-decisions-college-2026, ustun-ai-anxiety-job-finding-anxiety-2026, dag-ai-perceptions-career-anxiety-health-2026, farazouli-navigating-uncertainty-teachers-genai-2026, culturally-aware-student-stress-chatbot-2026, school-support-ai-learning-anxiety-control-value-2026, vassallo-ai-guilt-complex-faculty-2026, watson-rainie-ai-challenge-faculty-survey-2026, chick-faculty-development-ethical-ai-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, parlant-emotional-micro-interventions-2026, ai-employment-threat-career-anxiety-2026, ai-enabled-course-development-first-year-adjustment-2026, ai-attitude-latent-profiles-career-development-2026, ai-speaking-practice-communicative-readiness-2026, perceived-ai-intelligence-medical-students-mental-health-2026, petricini-ai-literacy-communication-equity-2026, tischkau-ai-simulated-patient-formats-2026]
+connected_articles: [academic-dishonesty-automated-proctoring-ai-2026, acceptance-ai-english-tools-2026, affective-text-wearable-student-health, ai-anxiety-strategic-regulation-writing-2026, ai-attitude-latent-profiles-career-development-2026, ai-campus-wellbeing-tools, ai-employment-threat-career-anxiety-2026, ai-enabled-course-development-first-year-adjustment-2026, ai-speaking-practice-communicative-readiness-2026, aivaluate-anxiety-assessment-2026, automated-online-exam-proctoring-decade-review-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, chatbots-oral-proficiency-efl-systematic-review, chick-faculty-development-ethical-ai-2026, culturally-aware-student-stress-chatbot-2026, dag-ai-perceptions-career-anxiety-health-2026, duan-ai-anxiety-career-decisions-college-2026, farazouli-navigating-uncertainty-teachers-genai-2026, kim-ai-anxiety-comprehensive-analysis, moral-panic-genai-classroom, mu-ai-competence-ethical-awareness-anxiety-2026, parlant-emotional-micro-interventions-2026, perceived-ai-intelligence-medical-students-mental-health-2026, petricini-ai-literacy-communication-equity-2026, qu-wang-disclose-or-not-genai-2026, school-support-ai-learning-anxiety-control-value-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, teacher-education-ai-literacy-sdt-2026, tischkau-ai-simulated-patient-formats-2026, ustun-ai-anxiety-job-finding-anxiety-2026, vassallo-ai-guilt-complex-faculty-2026, wang-career-adapt-abilities-ai-anxiety-english-2026, watson-rainie-ai-challenge-faculty-survey-2026, zhao-genai-stress-scale-k12-teachers-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -43,16 +43,16 @@ connected_articles: [chatbots-oral-proficiency-efl-systematic-review, mu-ai-comp
 
 ## 引言
 
-AI 焦虑不是单一的东西。它至少涵盖四个不同的方向，各自都有独立的证据基础：（1）**AI 监考与诚信监控带来的压力**，（2）**作为学习者情绪的 AI 焦虑**——它既可能是障碍，也可能是有生产性的信号，（3）**与职业相关的 AI 焦虑**——担心 AI 会取代自己的工作或让自己的专业前景贬值，以及（4）**AI 作为识别和缓解压力与焦虑的工具**。把这些方向全部辨认出来——包括那个挑战纯粹负面框架的"生产性焦虑"结论——正是这一概念区别于宽泛的[[well-being]]总类之处。
+AI 焦虑不是单一的东西。它至少涵盖四个不同的方向，各自都有独立的证据基础：（1）**AI 监考与诚信监控带来的压力**，（2）**作为学习者情绪的 AI 焦虑**——它既可能是障碍，也可能是有生产性的信号，（3）**与职业相关的 AI 焦虑**——担心 AI 会取代自己的工作或让自己的专业前景贬值，以及（4）**AI 作为识别和缓解压力与焦虑的工具**。把这些方向全部辨认出来——包括那个挑战纯粹负面框架的"生产性焦虑"结论——正是这一概念区别于宽泛的[[well-being|幸福感（Well-Being）]]总类之处。
 
 ## 远程监考、错误指控与监控压力
 
-AI 引发的压力中证据最充分、研究最透彻的来源是[[remote-proctoring]]。持续的监视、对被误判的恐惧、以及被盯着看的压力会推高考试焦虑并损害表现。关键证据：
+AI 引发的压力中证据最充分、研究最透彻的来源是[[remote-proctoring|远程监考]]。持续的监视、对被误判的恐惧、以及被盯着看的压力会推高考试焦虑并损害表现。关键证据：
 - [[academic-dishonesty-automated-proctoring-ai-2026|自动监考综述]]记录了**应试者的焦虑**（尤其对不熟练使用在线工具的人）以及**监考者与应试者之间的熟练度差距导致的舞弊错误指控**——被 AI 误判作弊的急性压力。
-- [[remote-proctoring]]概念页详细说明了**持续监视与对被误判的恐惧**如何推高考试焦虑、以及焦虑的学生为何表现更差——这是一个公平与[[ethics|公正]]问题，而不只是舒适度问题。
+- [[remote-proctoring|远程监考]]概念页详细说明了**持续监视与对被误判的恐惧**如何推高考试焦虑、以及焦虑的学生为何表现更差——这是一个公平与[[ethics|公正]]问题，而不只是舒适度问题。
 - 采用远程监考的机构必须把 AI 监控与**可及的替代方案、清晰的沟通、对考试焦虑的支持**配套使用，并把它与能减少监控的[[authentic-assessment|真实性评价]]方案加以权衡。
 
-这一簇问题把 AI 焦虑连接到[[privacy]]、[[academic-integrity]]和[[equity-in-ai-education]]：压力最沉重地落在不熟悉工具的学生和本就脆弱的学生身上。
+这一簇问题把 AI 焦虑连接到[[privacy|隐私]]、[[academic-integrity|学术诚信]]和[[equity-in-ai-education|公平性]]：压力最沉重地落在不熟悉工具的学生和本就脆弱的学生身上。
 
 **压力来自持续的评价，而不仅来自监控。** 一篇 2026 年的概念性文稿重访了 Mulvenon 的多利益相关者考试焦虑框架（[[mulvenon-test-anxiety-ai-accountability-2026|Mulvenon 2026]]），主张压力源本身已经改变了形态：随着评价从偶发性的[[summative-assessment|高风险测试]]转移到[[adaptive-learning|自适应]]与[[learning-analytics|学习分析]]介导环境中持续的、数据丰富的互动，急性考试焦虑可能下降，而一种弥散的、持续的表现警觉——论文称之为"隐形焦虑"——会取而代之上升。它把"算法问责"（由即时性、可见性与数据永久性承载）指认为重新分配压力而非消除压力的机制，并提出了一个 AI 中介的多利益相关者焦虑模型，但该模型没有测量其中任何构念，因此这一再分配主张是从文献论证而来，而非实证证明。
 
@@ -93,25 +93,25 @@ AI 也可以通过推进学习目标——而非通过安慰——来缓解学�
 
 ## 与职业相关的 AI 焦虑
 
-一个独立且日益受到研究的维度是**职业焦虑**——担心 AI 取代工作、削弱就业能力，或让自己的专业前景贬值。监考焦虑是情境性的，学习者情绪焦虑关乎任务中的能力，而职业焦虑是面向未来的、身份层面的，且与[[career-development-and-readiness]]紧密相连。[[kim-ai-anxiety-comprehensive-analysis|AI Anxiety 综合分析]]把**被 AI 取代的恐惧**列为 AI 焦虑的首要贡献因素，其后是失控的 AI 增长、隐私、错误信息与偏见。一个不断增长的实证文献正在量化这种恐惧如何影响学生：
+一个独立且日益受到研究的维度是**职业焦虑**——担心 AI 取代工作、削弱就业能力，或让自己的专业前景贬值。监考焦虑是情境性的，学习者情绪焦虑关乎任务中的能力，而职业焦虑是面向未来的、身份层面的，且与[[career-development-and-readiness|职业发展与就绪度]]紧密相连。[[kim-ai-anxiety-comprehensive-analysis|AI Anxiety 综合分析]]把**被 AI 取代的恐惧**列为 AI 焦虑的首要贡献因素，其后是失控的 AI 增长、隐私、错误信息与偏见。一个不断增长的实证文献正在量化这种恐惧如何影响学生：
 
 - **职业适应性是一个保护性因素。**[[wang-career-adapt-abilities-ai-anxiety-english-2026|Wang（2026）]]表明，职业适应能力显著且负向地预测英语专业学生的 AI 焦虑，其中核心自我评价起部分中介作用；低适应性组的 AI 焦虑最高。
 
 - **威胁与有利评价在同一剖面中共现。**[[ai-attitude-latent-profiles-career-development-2026|Song 等人（2026）]]发现一个组在全部六项指标上同时高于样本均值——AI 使用焦虑 1.521、STARA 觉察 0.951，同时感知质量 1.753——因此高焦虑并未意味着对技术的负面评价。
-- **AI 焦虑损害职业决策。**[[duan-ai-anxiety-career-decisions-college-2026|Duan 等人]]用结构方程模型表明，AI 焦虑直接且负向地预测职业决策，且很大程度上是通过削弱**职业适应性**实现的（占总效应的 63.35%）；[[self-efficacy]]只能提供有限的缓冲。
+- **AI 焦虑损害职业决策。**[[duan-ai-anxiety-career-decisions-college-2026|Duan 等人]]用结构方程模型表明，AI 焦虑直接且负向地预测职业决策，且很大程度上是通过削弱**职业适应性**实现的（占总效应的 63.35%）；[[self-efficacy|自我效能]]只能提供有限的缓冲。
 
 - **成长型思维限制了威胁到就业能力的路径。** 在 526 名中国本科生中，AI 就业威胁感知部分通过降低感知就业能力来预测更高的职业决策焦虑，而威胁到就业能力的联系只在低成长型思维时成立（b = −0.229），在高成长型思维时不成立（b = −0.013）（[[ai-employment-threat-career-anxiety-2026|Chen（2026）]]）。
 - **AI 焦虑在大规模上预测求职焦虑。**[[ustun-ai-anxiety-job-finding-anxiety-2026|Üstün & Danacıoğlu]]（1,057 名学生）与[[dag-ai-perceptions-career-anxiety-health-2026|Dağ 等人]]（821 名健康科学学生）发现，AI 焦虑与负面的 AI 态度预测求职焦虑，其中女性、社会科学专业学生和低收入学生受影响最大。
 
-**实践含义：**建设[[career-development-and-readiness|职业准备度]]——适应性、核心自我评价，以及雇主看重的 AI 技能——是降低职业相关 AI 焦虑的一条经验证的干预手段，比单纯的泛化自我效能更有效。机构应当把[[ai-literacy]]和职业规划支持普遍化，并应对职业焦虑的[[equity-in-ai-education|公平]]分布格局。
+**实践含义：**建设[[career-development-and-readiness|职业准备度]]——适应性、核心自我评价，以及雇主看重的 AI 技能——是降低职业相关 AI 焦虑的一条经验证的干预手段，比单纯的泛化自我效能更有效。机构应当把[[ai-literacy|AI 素养]]和职业规划支持普遍化，并应对职业焦虑的[[equity-in-ai-education|公平]]分布格局。
 
 ## AI 用于识别和缓解压力与焦虑
 
 积极的一面：AI 系统正日益识别并帮助缓解压力与焦虑。
 - [[ai-campus-wellbeing-tools|AI 校园幸福工具]]横跨预防（改进反馈收集）与干预（推进心理健康识别）。
 - [[affective-text-wearable-student-health|情感文本 + 可穿戴感知]]（一项为期一年、458 名学生佩戴 Oura 戒指的研究）表明，超简短的自然情境文本可以补充可穿戴生理感知，用于纵向的学生健康监测——一条具体的 AI 赋能压力识别路径。
-- 这与[[affective-computing]]和[[affective-tutoring]]相关，在那里 AI 读取并回应情绪状态。
-- **模型看重哪些压力源——以及语境为何重要。**[[culturally-aware-student-stress-chatbot-2026|Bashir 与 Afzal（2026）]]提供了一个[[machine-learning]]窗口，观察在[[global-south|非西方语境]]中究竟是哪些压力源真正驱动学生的痛苦。对 1,100 份调查回答的特征重要性分析把血压排在首位（15.6%）、**师生关系第二（10.0%）**——高于睡眠质量（9.3%）、抑郁（8.3%）和社会支持（7.6%）——而焦虑水平排在第九位（4.8%），作者把这读作学生压力是多维的、而非由单一心理指标驱动的证据。他们把师生关系的突出性归因于巴基斯坦相对等级化的教育环境，并把它作为本地采集数据的一个假设呈现，强调压力模型及其特征权重依赖语境，不能被假定可以跨学生群体迁移。
+- 这与[[affective-computing|情感计算]]和[[affective-tutoring|情感辅导]]相关，在那里 AI 读取并回应情绪状态。
+- **模型看重哪些压力源——以及语境为何重要。**[[culturally-aware-student-stress-chatbot-2026|Bashir 与 Afzal（2026）]]提供了一个[[machine-learning|机器学习]]窗口，观察在[[global-south|非西方语境]]中究竟是哪些压力源真正驱动学生的痛苦。对 1,100 份调查回答的特征重要性分析把血压排在首位（15.6%）、**师生关系第二（10.0%）**——高于睡眠质量（9.3%）、抑郁（8.3%）和社会支持（7.6%）——而焦虑水平排在第九位（4.8%），作者把这读作学生压力是多维的、而非由单一心理指标驱动的证据。他们把师生关系的突出性归因于巴基斯坦相对等级化的教育环境，并把它作为本地采集数据的一个假设呈现，强调压力模型及其特征权重依赖语境，不能被假定可以跨学生群体迁移。
 - **教师侧的实时干预。**[[parlant-emotional-micro-interventions-2026|Parlant 的实践指南]]为这些 AI 工具补上了一个人类对应物：*情绪微干预*——简短、刻意的口头或手势行动，它们肯定学生正在涌现的情绪、重构情绪背后的评价、并把挣扎重新连接到专业身份（肯定、重构、连接）。该方法以认知评价理论为基础，在学生即将因痛苦而退出参与的时刻，针对初级评价（"这是威胁吗？"）和次级评价（"我应对得了吗？"），把沮丧、孤立和冒名顶替感等瓶颈与目标状态配对。其作者坦率地指出，该框架并不需要 AI；[[generative-ai|生成式 AI]]只是教师筛选候选措辞时一种可选的起草方式。
 - **为缓解焦虑而建的系统可能加剧焦虑。**在九年级化学实验室中，一个学期的 AI 情感反馈与实验室焦虑的上升同时出现（F = 4.60, p = 0.035），而教师主导的班级保持平稳（[[liu-chemistry-lab-emotional-feedback-2026|Liu 等（2026）]]）。
 - **三条支持路径，三种压力率。**在一项 149 名预科（sixth-form）学生的三臂随机试验中，由人类导师支持的学生有 5.8% 报告压力，Khanmigo Lite 组为 19.2%，无引导互联网搜索组为 32.0%，因此排序他们焦虑的，是学生卡住时所求助的对象，而不只是 AI 暴露（[[ennion-human-tutoring-genai-tutoring-search-2026|Ennion 与 McLellan，2026]]）。
@@ -119,11 +119,11 @@ AI 也可以通过推进学习目标——而非通过安慰——来缓解学�
 
 ## 为何这有别于幸福感
 
-[[well-being]]是 AI 可以支持或损害的那种宽泛的正面状态（情绪、心理、社会健康）。**AI 焦虑与压力**是这一空间内具体的、可测量的情绪构念——它指认离散的负面情绪及其生产性用途，并拥有自己专属的证据基础（监考压力、生产性 AI 焦虑、AI 驱动的压力识别）。本页并不与幸福感争锋，而是把焦虑/压力维度展开深化，并与[[well-being]]、[[social-emotional-learning]]、[[affective-computing]]和[[remote-proctoring]]大量交叉链接。
+[[well-being|幸福感（Well-Being）]]是 AI 可以支持或损害的那种宽泛的正面状态（情绪、心理、社会健康）。**AI 焦虑与压力**是这一空间内具体的、可测量的情绪构念——它指认离散的负面情绪及其生产性用途，并拥有自己专属的证据基础（监考压力、生产性 AI 焦虑、AI 驱动的压力识别）。本页并不与幸福感争锋，而是把焦虑/压力维度展开深化，并与[[well-being|幸福感（Well-Being）]]、[[social-emotional-learning|社会情感学习]]、[[affective-computing|情感计算]]和[[remote-proctoring|远程监考]]大量交叉链接。
 
 ## 实践指引
 - **为焦虑而设计，而不只为诚信设计。** 监考与 AI 监控系统应把错误指控和监控压力降到最低，尤其对新手和脆弱的学生；监控应与可及的替代方案和清晰的沟通配套。
-- **利用生产性焦虑。** 除了降低 AI 焦虑，还应支持那些焦虑但投入的学生已经展现出的核查、修改与自我[[regulation]]行为。
+- **利用生产性焦虑。** 除了降低 AI 焦虑，还应支持那些焦虑但投入的学生已经展现出的核查、修改与自我[[regulation|教育中的人工智能监管]]行为。
 - **用 AI 识别和缓解压力**——经由情感计算、可穿戴设备和校园幸福工具——同时守住隐私。
 - **在 AI 的采用与政策中考虑教育者焦虑**，而不只考虑学生体验。
 

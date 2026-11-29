@@ -18,6 +18,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [problem-based-learning, active-learning, experiential-learning, collaborative-learning, educational-robotics, game-based-learning, computational-thinking, higher-ed, pedagogy, arts-and-media-education]
 connected_articles: [chen-pbl-pjbl-genai-meta-analysis-2026, pbl-structural-conditions-ai-2026, genai-counter-learner-groupthink-2025, bots-blocks-project-based-robotics-education-2026, game-based-gamified-robotics-education-review-2026, genai-literacy-training-teacher-education-dbr-2026, roboblockly-conversational-block-robotics-ct-2026, white-wu-robotics-ai-education-2026, educational-robotics-pathways-2026, tsingidou-ct-robotics-kindergarten-2026, creative-project-approach-ai-early-childhood-2025, spec-driven-development-ai-agents-sdpbl-2026, ai-ive-pbl-vocational-design-creativity-2026]
+connected_faqs: [ai-help-hurt-collaborative-learning]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -35,7 +36,7 @@ connected_articles: [chen-pbl-pjbl-genai-meta-analysis-2026, pbl-structural-cond
 
 ## はじめに
 
-PBLは、[[active-learning]]、[[experiential-learning]]、[[collaborative-learning]]、そして[[constructivist]]の教授法と密接に関連しています。それは、AIとロボティクスの教育にとって特に価値があります。なぜなら、これらの分野は本質的に応用的であり、学習者はロボット、アルゴリズム、そしてシステムを、プロジェクトの文脈で組み立て検証することによって最もよく理解するからです。PBLはまた、[[computational-thinking]]、問題解決、そして[[self-regulated-learning|自己方向づけ]]を涵養します。
+PBLは、[[active-learning|アクティブラーニング]]、[[experiential-learning|体験学習]]、[[collaborative-learning|協働学習]]、そして[[constructivist|構成主義]]の教授法と密接に関連しています。それは、AIとロボティクスの教育にとって特に価値があります。なぜなら、これらの分野は本質的に応用的であり、学習者はロボット、アルゴリズム、そしてシステムを、プロジェクトの文脈で組み立て検証することによって最もよく理解するからです。PBLはまた、[[computational-thinking|計算論的思考]]、問題解決、そして[[self-regulated-learning|自己方向づけ]]を涵養します。
 
 プロジェクト基盤型学習は、[[problem-based-learning|問題基盤型学習]]と密接に関連しつつ、それとは区別されます。両者は学習者中心で文脈駆動ですが、問題基盤型学習は、その解決が探究と知識構築を要求する非構造的な*問題*を中心に据えます。一方、プロジェクト基盤型学習は、目に見える*プロジェクト*あるいは成果物を生み出すことを中心に据えます。両者はしばしば混同され、多くのAI教育の枠組みが両方に依拠しています(AI時代の扱いについては[[problem-based-learning|問題基盤型学習]]のページを参照)。
 
@@ -46,12 +47,12 @@ PBLは、[[active-learning]]、[[experiential-learning]]、[[collaborative-learn
 - **ゲーミフィケーションとの結びつき:** [[game-based-gamified-robotics-education-review-2026|系統的レビュー]]は、ロボティクス教育における[[game-based-learning|ゲーミフィケーション]]が、プロジェクト基盤型学習を強く支持したことを見出しました(p = .009)。
 
 この結びつきに関する唯一の3レベルの[[meta-analysis-systematic-review|メタ分析]]は、22の統制研究(66の効果サイズ、2023年1月から2026年4月)をまとめ、GenAI支援のPBL/PjBLに対して大きな効果を推定しています。g = 0.819, 95% CI [0.655, 0.983]。ただし、著者らのPET-PEESE感度分析は推定をg = 0.378にまで下げるため、見出しの数字は、潜在的に水増しされているものとして読むべきです([[chen-pbl-pjbl-genai-meta-analysis-2026|Chen et al. 2026)]])。道具の種類は効果を有意に調整しました(QM = 14.301, p < .001)。直接使われた一般的なチャットボットは、コースのプラットフォーム、バーチャル患者、あるいはエージェントに組み込まれたシステム(g = 0.455)よりも高い値に集約されました(g = 0.970)。これは、どのモデルが選ばれるかよりも、道具がどう埋め込まれるかが重要であることを示唆しています。
-- **AIリテラシーと共同設計:** PBLは、学習者がAIの道具や資源を共に作り出す、多くの[[ai-literacy|AIリテラシー]]と[[teacher-education]]の介入の基盤になっています。
+- **AIリテラシーと共同設計:** PBLは、学習者がAIの道具や資源を共に作り出す、多くの[[ai-literacy|AIリテラシー]]と[[teacher-education|教師教育]]の介入の基盤になっています。
 - **AIエージェントが支援するソフトウェアのPBL:** [[spec-driven-development-ai-agents-sdpbl-2026|Tanaka et al. (2026)]]は、仕様駆動開発(SDD)を[[agentic-ai|AIエージェント]]とともに、チーム基盤の学部レベルのソフトウェアPBLコースに埋め込み、プロジェクトを、調査、計画、実装、評価の段階に構造化し、教授者が運営する理解度チェックと組み合わせました。
-- **教育エージェントを埋め込んだ没入型のVRスタジオ:** [[ai-ive-pbl-vocational-design-creativity-2026|Jin et al. (2026)]]は、職業[[design-education|デザイン教育]]のために**AI-IVE-PBL**モデルを特定し、PBLをAIを活用した没入的なバーチャル環境([[virtual-and-augmented-reality|VR]]ヘッドセットと[[llm]]に裏打ちされた教育アシスタント)と組み合わせています。職業学習者のためのPBLの慣習的な制約——限られた機材、再現しにくいシナリオ、遅れがちな教師の[[scaffolding|足場]]——は、没入とセッション内のエージェントによって吸収され、モデルは(発見、構想、モデル化、コミュニケーション、精緻化)の5段階のループとして述べられ、各段階に名指しの行為者と成果物を持ち、持続的なアイデア発展的な言説によって駆動されます。12週間の準実験(n = 63)では、その条件はデザイン能力と創造的能力を高め、認知的・行動的な[[student-engagement|関与]]を高めましたが、観念的な新規性(革新的な思考)と感情的関与は変えないままでした——これは、プロジェクトの価値のデザイン特有の部分と観念的な部分が、共に動かないことを示す教訓です。
+- **教育エージェントを埋め込んだ没入型のVRスタジオ:** [[ai-ive-pbl-vocational-design-creativity-2026|Jin et al. (2026)]]は、職業[[design-education|デザイン教育]]のために**AI-IVE-PBL**モデルを特定し、PBLをAIを活用した没入的なバーチャル環境([[virtual-and-augmented-reality|VR]]ヘッドセットと[[llm|大規模言語モデル（LLM）]]に裏打ちされた教育アシスタント)と組み合わせています。職業学習者のためのPBLの慣習的な制約——限られた機材、再現しにくいシナリオ、遅れがちな教師の[[scaffolding|足場]]——は、没入とセッション内のエージェントによって吸収され、モデルは(発見、構想、モデル化、コミュニケーション、精緻化)の5段階のループとして述べられ、各段階に名指しの行為者と成果物を持ち、持続的なアイデア発展的な言説によって駆動されます。12週間の準実験(n = 63)では、その条件はデザイン能力と創造的能力を高め、認知的・行動的な[[student-engagement|関与]]を高めましたが、観念的な新規性(革新的な思考)と感情的関与は変えないままでした——これは、プロジェクトの価値のデザイン特有の部分と観念的な部分が、共に動かないことを示す教訓です。
 - **エージェントの設計者としての学生を規模をもって:** [[zangari-student-created-ai-agents-codesigned-instruction-2026|Zangari et al. (2026)]]は、700人の学生が履修するソフトウェア設計コースの345人の学部生に、三つのデザインパターンをピアに説明する[[conversational-ai|会話型エージェント]]をそれぞれ構築させました——Part Aは足場かけされたDialogflow CXのチュートリアル、Part Bは自由形式の設計課題です。自由形式であることが最も多い肯定的テーマ(22.3%)となり、不明確な指示が否定的な項目の頂点(23.7%)となり、知覚された学習は小問のスコアとわずかにしか相関しませんでした(r = 0.161–0.315)。PBLにとっての設計上の教訓は、学生が作った成果物は、AIの道具の文脈にまで自己反転型教室の所有感の利点を運びうる一方、探索的で統制群のないエビデンスは、因果的な優位性ではなく関与に関する主張を支えるものだということです。
 
-PBLは、[[active-learning]]、[[experiential-learning]]、[[collaborative-learning]]、[[educational-robotics]]、[[game-based-learning]]、[[computational-thinking]]、そして[[higher-ed]]/[[k-12]]の教授法につながっています。
+PBLは、[[active-learning|アクティブラーニング]]、[[experiential-learning|体験学習]]、[[collaborative-learning|協働学習]]、[[educational-robotics|教育におけるロボット]]、[[game-based-learning|ゲームに基づく学習]]、[[computational-thinking|計算論的思考]]、そして[[higher-ed|高等教育]]/[[k-12]]の教授法につながっています。
 
 - **PBLはAIを活用したロボティクス学習を支える。** [[educational-robotics-pathways-2026|パスウェイの研究]]は、プロジェクト基盤のロボティクス+AIのカリキュラムが、高校生が、現実世界の実践、設計、そして遊び心のある創造的な表現への従事を通じて学ぶことを可能にすることを示しています。
 

@@ -31,7 +31,7 @@ connected_articles: [alharbi-ethical-genai-eap-2026, feedback-literacy-scripts-e
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-> **İngilizce eğitimi** — YZ'nin İngilizcenin [[teacher-role|teaching]] ve öğrenimine uygulanması; özellikle **Akademik Amaçlı İngilizce (EAP)** ve daha geniş anlamıyla İngilizce dil öğretimi (EFL/ESL/L2). Bu, [[discipline-specific-aied|discipline-specific]] bir [[ai-education|AIEd]] akımıdır ve hem genel [[language-learning]] (herhangi bir ikinci/yabancı dilin edinimi) hem de [[writing-education]] (genel bir beceri olarak yazma) farklıdır: İngilizceyi bir hedef dil ve akademik yazı dili olarak merkeze alır ve YZ'nin nasıl tasarlandığını, kullanıldığını ve değerlendirildiğini şekillendiren kendine özgü imza pedagojileri vardır — iletişimsel yeterlilik, türe dayalı akademik yazma, düzeltici geri bildirim ve akademik yazı dilinde okuma/yazma.
+> **İngilizce eğitimi** — YZ'nin İngilizcenin [[teacher-role|teaching]] ve öğrenimine uygulanması; özellikle **Akademik Amaçlı İngilizce (EAP)** ve daha geniş anlamıyla İngilizce dil öğretimi (EFL/ESL/L2). Bu, [[discipline-specific-aied|discipline-specific]] bir [[ai-education|AIEd]] akımıdır ve hem genel [[language-learning|dil öğrenimi]] (herhangi bir ikinci/yabancı dilin edinimi) hem de [[writing-education|yazma]] (genel bir beceri olarak yazma) farklıdır: İngilizceyi bir hedef dil ve akademik yazı dili olarak merkeze alır ve YZ'nin nasıl tasarlandığını, kullanıldığını ve değerlendirildiğini şekillendiren kendine özgü imza pedagojileri vardır — iletişimsel yeterlilik, türe dayalı akademik yazma, düzeltici geri bildirim ve akademik yazı dilinde okuma/yazma.
 
 ## Dikkate Alınması Gereken Sorular
 
@@ -42,23 +42,23 @@ connected_articles: [alharbi-ethical-genai-eap-2026, feedback-literacy-scripts-e
 
 ## Giriş
 
-İngilizce, YZ'nin en çok etkilediği disiplin akımlarından biridir, çünkü [[llm|LLMs]] İngilizce ağırlıklıdır: İngilizce metni üretme, düzenleme ve değerlendirmede en güçlülerdir; bu da tam olarak EAP ile EFL/ESL öğretiminin merkezinde yer alan şeydir. Bu İngilizce üstünlüğü kendine özgü bir çifte keskinlik yaratır — bir yanda akademik İngilizce için güçlü [[scaffolding]], diğer yanda çok dilli öğrenenleri dışlayabilen standart akademik İngilizceye yönelik kökleşmiş bir yanlılık.
+İngilizce, YZ'nin en çok etkilediği disiplin akımlarından biridir, çünkü [[llm|LLMs]] İngilizce ağırlıklıdır: İngilizce metni üretme, düzenleme ve değerlendirmede en güçlülerdir; bu da tam olarak EAP ile EFL/ESL öğretiminin merkezinde yer alan şeydir. Bu İngilizce üstünlüğü kendine özgü bir çifte keskinlik yaratır — bir yanda akademik İngilizce için güçlü [[scaffolding|i̇skeleleme]], diğer yanda çok dilli öğrenenleri dışlayabilen standart akademik İngilizceye yönelik kökleşmiş bir yanlılık.
 
 ## Kapsam ve odak
 
 Bu kavram, **İngilizce eğitimindeki** YZ [[research-methods-aied|research]] düzenler — hedef dilin İngilizce olduğu (EFL/ESL/L2 bağlamları dâhil) ve akademik İngilizce yazı dilinin (EAP) kullanıldığı dil öğrenimi alt kümesi. Temel temalar:
 
 - **Akademik İngilizce (EAP):** Yükseköğretimde yazma, okuma ve geri bildirimde kullanılan türe dayalı, disipline özgü İngilizce için YZ desteği — genel yazma öğretiminden farklı.
-- **İngilizce dil öğretimi (EFL/ESL/L2):** İngilizce edinen öğrenenler için [[intelligent-tutoring|AI tutors]], konuşma ortakları ve [[feedback]] araçları.
-- **İngilizceye özgü [[assessment]]:** EAP yazma düzenleme ve L2 yazma değerlendirmesi dâhil olmak üzere İngilizce yazma ve konuşmada otomatik değerlendirme ve geri bildirim.
+- **İngilizce dil öğretimi (EFL/ESL/L2):** İngilizce edinen öğrenenler için [[intelligent-tutoring|AI tutors]], konuşma ortakları ve [[feedback|geri bildirim]] araçları.
+- **İngilizceye özgü [[assessment|değerlendirme]]:** EAP yazma düzenleme ve L2 yazma değerlendirmesi dâhil olmak üzere İngilizce yazma ve konuşmada otomatik değerlendirme ve geri bildirim.
 - **Okuma ve edebiyatın [[reading-education|okunabilirliği]]:** [[bird-multimodal-educational-literature-2026|Bird (2026)]], İngiliz edebiyatını Birleşik Krallık Key Stage'e göre sınıflandırmak üzere dönüştürücü metin sınıflandırmasını hesaplamalı dilbilim özellikleriyle birleştirerek 0,996 F1 değerine ulaşmaktadır — türe dayalı EAP okuma desteği ve okuma düzeyi uyumuna ölçeklenebilir, veri kaynaklı bir tamamlayıcı.
 - **Dilsel eşitlik:** YZ'nin İngilizce üstünlüğü ile çok dilli ve Dünya İngilizcesi yazarlarının ihtiyaçları arasındaki gerilim.
 
 ## İngilizce eğitimi dil öğreniminden nasıl farklıdır
 
-[[language-learning]], herhangi bir ikinci/yabancı dilin — sözlü, yazılı ve okuryazarlık boyutlarıyla — YZ konuşma ortakları, telaffuz araçları ve konuşma pratiği yoluyla edinilmesini kapsayan daha geniş şemsiyedir. İngilizce eğitimi **İngilizceye özgü** durumdur ve bunun içinde EAP, **yazı diline özgü** durumdur:
+[[language-learning|Dil öğrenimi]], herhangi bir ikinci/yabancı dilin — sözlü, yazılı ve okuryazarlık boyutlarıyla — YZ konuşma ortakları, telaffuz araçları ve konuşma pratiği yoluyla edinilmesini kapsayan daha geniş şemsiyedir. İngilizce eğitimi **İngilizceye özgü** durumdur ve bunun içinde EAP, **yazı diline özgü** durumdur:
 
-| Boyut | [[language-learning]] | **İngilizce eğitimi** |
+| Boyut | [[language-learning|dil öğrenimi]] | **İngilizce eğitimi** |
 |-----------|----------------------|-----------------------------------|
 | Hedef dil | Herhangi bir L2 (Fransızca, İspanyolca, Japonca, …) | Özel olarak İngilizce |
 | Odak | Genel olarak L2 edinimi: [[speech-and-voice-technologies|sözlü diyalog]], telaffuz, okuryazarlık | Hedef dil olarak İngilizce + akademik İngilizce yazı dili |
@@ -69,12 +69,12 @@ Bu kavram, **İngilizce eğitimindeki** YZ [[research-methods-aied|research]] d�
 
 ## İngilizce eğitimi yazma eğitiminden nasıl farklıdır
 
-[[writing-education]], tüm diller ve disiplinler boyunca kompozisyondan akademik dürüstlüğe kadar uzanan genel bir bilişsel ve retorik beceri olarak yazmayla ilgilenir. İngilizce eğitimi özellikle **İngilizceye** ve EAP içinde **akademik yazı diline** odaklanır:
+[[writing-education|Yazma]], tüm diller ve disiplinler boyunca kompozisyondan akademik dürüstlüğe kadar uzanan genel bir bilişsel ve retorik beceri olarak yazmayla ilgilenir. İngilizce eğitimi özellikle **İngilizceye** ve EAP içinde **akademik yazı diline** odaklanır:
 
-| Boyut | [[writing-education]] | **İngilizce eğitimi** |
+| Boyut | [[writing-education|yazma]] | **İngilizce eğitimi** |
 |-----------|----------------------|-----------------------------------|
 | Kapsam | Genel yazma (her dil, her tür) | Hedef dil olarak İngilizce + akademik İngilizce yazı dili |
-| İmza kaygısı | Kompozisyon, düzenleme, [[agency]], yazarlık | EAP türü, akademik yazı dili, L2/EFL yazma, İngilizcede [[feedback-literacy|feedback literacy]] |
+| İmza kaygısı | Kompozisyon, düzenleme, [[agency|öğrenen etkenliği]], yazarlık | EAP türü, akademik yazı dili, L2/EFL yazma, İngilizcede [[feedback-literacy|feedback literacy]] |
 | Değerlendirme boyutu | [[automated-essay-scoring|Automated essay scoring]], genel yazma geri bildirimi | İngilizceye özgü değerlendirme (EAP yazma, EFL [[peer-assessment|peer feedback]], L2 yazma değerlendirmesi) |
 | Eşitlik boyutu | Yazma geri bildiriminde yanlılık | Yanlılık + İngilizce üstünlüğü/çok dillilik gerilimi (Dünya İngilizcesi) |
 
@@ -98,8 +98,8 @@ Scopus tabanlı 54 EFL çalışması sentezi, alanın en sık bildirilen [[limit
 - **YZ'nin akademik İngilizce üstünlüğünü bilinçli biçimde yararlanın.** Modeller İngilizcede ve standart akademik İngilizcede en güçlü olduğundan, EAP öğretim görevlileri YZ'yi türe dayalı yazma, okuma materyali farklılaştırma ([[genai-differentiated-eap-reading-materials-2026|EAP materials]]) ve düzenleme geri bildirimi için kullanabilir — ancak YZ'yi bir taslak/geri bildirim ortağı olarak çerçevelemeli, bir cevap motoru olarak değil.
 - **Akademik İngilizce yazı dilini ve [[feedback-literacy|geri bildirim okuryazarlığını]] koruyun.** [[feedback-literacy-scripts-eap-writing|EAP writing revision]], geri bildirimin yalnızca öğrenenin geri bildirim okuryazarlığı kadar üretken olduğunu göstermektedir — öğrencilere YZ geri bildirimini yorumlamayı, değerlendirmeyi ve buna göre hareket etmeyi öğretin ve YZ kalitesini denetlemek için ikinci değerlendirici mekanizmalarını kullanın.
 - **İngilizce üstünlüğü eşitlik gerilimini izleyin.** Modeller standart akademik İngilizceyi ayrıcalıklı kılarak Dünya İngilizcesi ve çok dilli yazarları dışlar ([[genai-linguistic-diversity-academic-writing|World Englishes]], [[marked-pedagogies-linguistic-bias-writing-feedback|Marked Pedagogies]]) — geri bildirimi tek dilci yanlılık ve düşürülmüş beklentiler açısından denetleyin.
-- **YZ'yi EAP'a etik biçimde bütünleştirin.** [[alharbi-ethical-genai-eap-2026|Ethical GenAI in EAP]], akademik dürüstlüğü koruyan [[higher-ed]] İngilizce öğretiminde şeffaf ve sorumlu kullanım çağrısında bulunmaktadır.
-- **Temkinli, hazırlık öncelikli benimseme bekleyin.** [[li-language-educators-genai-review-2026|systematic review of 23 studies]] (Li ve ark. 2026), dil eğitimcilerinin [[generative-ai|GenAI]]'yi en çok sahne arkası hazırlık için — ders planlama, materyal üretimi ve yazma desteği/geri bildirimi — değerli bulduğunu, doğrudan sınıf içi kullanımda ise çekindiğini bulmaktadır; temel kaygılar [[academic-integrity|academic integrity]] (intihal ve [[assessment-validity|assessment validity]]) üzerinde yoğunlaşmaktadır. Benimseme; mesleki kimlik, [[pedagogy|pedagogical]], teknik, [[governance|institutional]] ve dürüstlük etkenleri tarafından şekillenir ve yetkinlik boşlukları episteme (YZ'nin yeteneklerini/sınırlarını anlama), techne ([[prompt-engineering]], YZ destekli görev/değerlendirme tasarımı, YZ üretimi metni tespiti) ve phronesis ([[ethics|ethical]] muhakeme, yanlılık/gizlilik yönetimi) biçiminde eşlenir — bu nedenle EAP/EFL öğretim görevlileri bu yetkinlikleri bilinçli biçimde geliştirmeli ve “önce arka uç, sonra sınıf” düzeninde bir uygulamayı planlamalıdır.
+- **YZ'yi EAP'a etik biçimde bütünleştirin.** [[alharbi-ethical-genai-eap-2026|Ethical GenAI in EAP]], akademik dürüstlüğü koruyan [[higher-ed|yükseköğretim]] İngilizce öğretiminde şeffaf ve sorumlu kullanım çağrısında bulunmaktadır.
+- **Temkinli, hazırlık öncelikli benimseme bekleyin.** [[li-language-educators-genai-review-2026|systematic review of 23 studies]] (Li ve ark. 2026), dil eğitimcilerinin [[generative-ai|GenAI]]'yi en çok sahne arkası hazırlık için — ders planlama, materyal üretimi ve yazma desteği/geri bildirimi — değerli bulduğunu, doğrudan sınıf içi kullanımda ise çekindiğini bulmaktadır; temel kaygılar [[academic-integrity|academic integrity]] (intihal ve [[assessment-validity|assessment validity]]) üzerinde yoğunlaşmaktadır. Benimseme; mesleki kimlik, [[pedagogy|pedagogical]], teknik, [[governance|institutional]] ve dürüstlük etkenleri tarafından şekillenir ve yetkinlik boşlukları episteme (YZ'nin yeteneklerini/sınırlarını anlama), techne ([[prompt-engineering|i̇stek metni mühendisliği]], YZ destekli görev/değerlendirme tasarımı, YZ üretimi metni tespiti) ve phronesis ([[ethics|ethical]] muhakeme, yanlılık/gizlilik yönetimi) biçiminde eşlenir — bu nedenle EAP/EFL öğretim görevlileri bu yetkinlikleri bilinçli biçimde geliştirmeli ve “önce arka uç, sonra sınıf” düzeninde bir uygulamayı planlamalıdır.
 - **Yeterliliğe ve ihtiyaca göre farklılaştırın.** [[ai-vs-human-assessment-efl-tpck-2026|EFL assessment]] ve uyarlanabilir özel ders araştırmaları, YZ desteği ve değerlendirmesini öğrenenlerin düzeyine göre uyarlamayı, hepsine tek ölçü yaklaşım yerine desteklemektedir.
 
 - **Teknolojiyi üretime doğru ağırlıklandırın.** 33 TEFL çalışması genelinde havuzlanmış tahmin küçük-orta düzeydeydi (g = 0,38; trim-and-fill ile 0,28'e düşmüştür); bu etki eğitim düzeyiyle artmakta ve alıcı beceriler yerine üretken becerileri — konuşma ve yazma — öne çıkarmaktadır ([[liu-emerging-tech-tefl-review-2026|Liu, Hashim & Sulaiman (2026)]]).

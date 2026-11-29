@@ -26,11 +26,12 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [automated-essay-scoring, ai-feedback-quality, academic-integrity, cognitive-offloading, ai-literacy, language-learning, higher-ed, metacognition, llm, generative-ai, formative-assessment, peer-assessment, self-regulated-learning, student-experience, feedback-literacy, feedback, discipline-specific-aied, english-education, assessment, agency, reflection]
 connected_articles: [powell-chatbot-enhanced-oer-composition-2026, gunay-ozden-process-genre-ai-writing-2026, wu-lam-genai-writing-assessment-professors-2026, genai-l2-written-feedback-scoping-review-2026, nash-preservice-teachers-classroom-ai-policies-2026, human-in-the-loop-ai-scoring-national-assessment-2026, llm-comparative-judgment-writing-screening-2026, layer-sensitive-cognitive-offloading-writing-2026, coach-not-crutch-ai-writing, llms-do-not-grade-essays-like-humans-2026, pairr-ai-peer-review-2025, posthumanist-ai-literacy-2025, choi-anchor-aes-prompting-2025, aiawe-automated-writing-evaluation, agency-gap-ai-writing, ai-writing-support-stage-ownership-2026, genai-teacher-feedback-comparison, student-rationalization-ai-writing, care-full-feedback-genai, self-referential-l2-writing-llm-assessment, becerra-aicofe-feedback-2026, repeated-ai-writing-feedback-semester, ai-feedback-critical-thinking-writing-2026, marked-pedagogies-linguistic-bias-writing-feedback, bassett-ai-detectors-education-2026, academic-erasure-complexity-ai-writing-2026, lu-ai-multimodal-writing-critical-thinking-2026, student-genai-use-views-writing, genai-writing-program-primary-l2-motivation-engagement, automated-scoring-marketing-posts-agreement-2026, empowerment-ai-assisted-deep-revision-efl-writing-2026, llm-feedback-focus-adaptivity-student-writing-2026, teacher-vs-ai-peer-feedback-l2-writing-2026, genai-writing-performance-meta-analysis-2026, customizing-ai-writing-pedagogy-systematic-review-2026, human-ai-collaboration-academic-writing-2026, zhao-ji-appraisal-human-ai-revisions-2026, engage-to-unlock-productive-friction-genai-2026, genai-srl-l2-writing-scale-2026, ai-peer-feedback-l2-writing-engagement-2026, when-students-prefer-ai-scoring-feedback-2026, biology-undergraduates-ai-enabled-feedback-scientific-writing-2026, tie-responsible-genai-use-academic-writing-review-2026, porcaro-ai-grading-benchmark-2026, porcaro-ai-grader-reliability-2026, jelson-students-chatgpt-essay-writing-2026, al-nafjan-genai-eap-writing-engagement-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, alam-process-oriented-collaborative-essays-2026, webb-davies-voice-first-written-assessment-2026, black-box-assessment-winstone-2026, dumin-ai-research-projects-first-year-writing-2026, malik-chatgpt-cognitive-tool-sociology-writing-2025, lewin-appreciation-struggle-academic-writing-2026]
+connected_videos: [does-ai-make-you-a-better-writer]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **写作** —— 在写作教学中使用人工智能工具、[[assessment]]、[[feedback]]，以及研究 [[generative-ai|生成式人工智能]] 如何重塑写作过程本身。写作教育是受人工智能影响最深的领域之一，因为大模型恰恰擅长写作教学所围绕的那些活动 —— 文本生成、修改与评估。这一领域的 [[research-methods-aied|研究]] 涵盖 [[automated-assessment|自动评分]]、人工智能反馈质量、写作过程支持、第二语言写作、学术诚信，以及一个更深的问题：人工智能如何改变写作与成为写作者意味着什么。
+> **写作** —— 在写作教学中使用人工智能工具、[[assessment|评估]]、[[feedback|反馈]]，以及研究 [[generative-ai|生成式人工智能]] 如何重塑写作过程本身。写作教育是受人工智能影响最深的领域之一，因为大模型恰恰擅长写作教学所围绕的那些活动 —— 文本生成、修改与评估。这一领域的 [[research-methods-aied|研究]] 涵盖 [[automated-assessment|自动评分]]、人工智能反馈质量、写作过程支持、第二语言写作、学术诚信，以及一个更深的问题：人工智能如何改变写作与成为写作者意味着什么。
 
 ## 值得思考的问题
 
@@ -47,23 +48,23 @@ connected_articles: [powell-chatbot-enhanced-oer-composition-2026, gunay-ozden-p
 
 ### 人工智能在写作教育研究中的体现
 
-- **自动作文评分：** [[automated-essay-scoring]] 系统，如 [[choi-anchor-aes-prompting-2025|基于锚点的人工智能辅助评分]] 与 [[aiawe-automated-writing-evaluation|AIAWE]]，大规模评估学生写作，提出关于 [[assessment-validity|构念效度]] 与把写作还原为可测量特征的问题。对于西班牙语的简短议论文写作（约 150–200 词），人工智能评分的一致性随量规维度急剧变化（[[human-in-the-loop-ai-scoring-national-assessment-2026|Curi et al., 2026]]）：结构与语域取向的条目 —— 引言、结论、语域、名词一致性、主谓一致 —— 在 2025 版中达到了与人类评分者的中等机会校正一致性，而微观语言条目（词汇、句法、标点、连接词、论证）停留在轻微到一般的区间。这提示大模型协助对宏观话语特征最有辩护力，而低层语言规范应保留确定性工具或 [[human-in-the-loop-ai|人工复核]]。
+- **自动作文评分：** [[automated-essay-scoring|自动作文评分]] 系统，如 [[choi-anchor-aes-prompting-2025|基于锚点的人工智能辅助评分]] 与 [[aiawe-automated-writing-evaluation|AIAWE]]，大规模评估学生写作，提出关于 [[assessment-validity|构念效度]] 与把写作还原为可测量特征的问题。对于西班牙语的简短议论文写作（约 150–200 词），人工智能评分的一致性随量规维度急剧变化（[[human-in-the-loop-ai-scoring-national-assessment-2026|Curi et al., 2026]]）：结构与语域取向的条目 —— 引言、结论、语域、名词一致性、主谓一致 —— 在 2025 版中达到了与人类评分者的中等机会校正一致性，而微观语言条目（词汇、句法、标点、连接词、论证）停留在轻微到一般的区间。这提示大模型协助对宏观话语特征最有辩护力，而低层语言规范应保留确定性工具或 [[human-in-the-loop-ai|人工复核]]。
 - **一种取决于质量的倾斜。**开箱即用的 GPT 与 Llama 评分者与人类评分者的一致性较弱（QWK 0.17–0.28，而两个人类之间为 0.72），给短而不成熟的作文过高评分，又因微小的表层错误给更长、更强的作文过低评分（[[llms-do-not-grade-essays-like-humans-2026|Mathew 等（2026）]]）。
 - **评更多样本，而非更大的模型。** 在一项 3–6 年级的普遍筛查研究中，大模型比较判断分数与研究者量规收敛（r = .59–.73），把三轮筛查波平均提高了效标效度（ELA 量表 β = .68–.74，熟练度 AUC = .82–.86），而更强的模型能力或更高的成本增益甚微（[[llm-comparative-judgment-writing-screening-2026|Mercer & Reed (2026)]]）。
 
 一致性是语料的属性，而非评分者的属性：[[automated-scoring-marketing-posts-agreement-2026|Li (2026)]] 用确定性规则、[[llm|大模型]] 与等权混合方法给 60 篇学生营销帖子评分 —— 大模型以 ICC(2,1) = .435 领先，而混合方法的 .266 保留了规则的负向偏误 —— 加入 15 个低质量锚定点把大模型抬到 .846。
 
-- **写作反馈：** [[ai-feedback-quality|人工智能反馈质量]] 研究（[[genai-teacher-feedback-comparison|生成式人工智能与教师反馈]]、[[care-full-feedback-genai|care-full 反馈]]、[[repeated-ai-writing-feedback-semester|反复的人工智能反馈]]）考察人工智能反馈是否改善写作，以及它与人类反馈相比如何。PAIRR 模型（[[pairr-ai-peer-review-2025|同伴与人工智能评审加反思]]）把人工智能与 [[peer-assessment]] 结合，发现人工智能反馈在以人为中心的过程中最有用。一项针对 61 名中文二语写作者、为期 8 周的准实验（[[teacher-vs-ai-peer-feedback-l2-writing-2026|Tang et al., 2026]]）给了这一以人为中心的论断一个具体形状：教师反馈给出的条目远多（第一个任务 316 对 185），并重新优先指向组织与论证，但它在修改后的优势从 4.06 降至 2.73，一旦第二个任务要求结构性改变；而 [[peer-assessment|人工智能辅助的同伴反馈]] 保持更窄、更稳的焦点并略占上风（3.89 分，任务 2 的修改均值为 89.82 对对照组的 88.35 —— 一个未达显著的微小差异）。两种模式都没有改变句法复杂度，因此作者主张一种混合的“人工智能—同伴—教师”劳动分工：人工智能负责标注错误与内容指引，同伴负责协商修改，教师负责复杂句法与论证。
+- **写作反馈：** [[ai-feedback-quality|人工智能反馈质量]] 研究（[[genai-teacher-feedback-comparison|生成式人工智能与教师反馈]]、[[care-full-feedback-genai|care-full 反馈]]、[[repeated-ai-writing-feedback-semester|反复的人工智能反馈]]）考察人工智能反馈是否改善写作，以及它与人类反馈相比如何。PAIRR 模型（[[pairr-ai-peer-review-2025|同伴与人工智能评审加反思]]）把人工智能与 [[peer-assessment|同伴互评]] 结合，发现人工智能反馈在以人为中心的过程中最有用。一项针对 61 名中文二语写作者、为期 8 周的准实验（[[teacher-vs-ai-peer-feedback-l2-writing-2026|Tang et al., 2026]]）给了这一以人为中心的论断一个具体形状：教师反馈给出的条目远多（第一个任务 316 对 185），并重新优先指向组织与论证，但它在修改后的优势从 4.06 降至 2.73，一旦第二个任务要求结构性改变；而 [[peer-assessment|人工智能辅助的同伴反馈]] 保持更窄、更稳的焦点并略占上风（3.89 分，任务 2 的修改均值为 89.82 对对照组的 88.35 —— 一个未达显著的微小差异）。两种模式都没有改变句法复杂度，因此作者主张一种混合的“人工智能—同伴—教师”劳动分工：人工智能负责标注错误与内容指引，同伴负责协商修改，教师负责复杂句法与论证。
 - **把人工智能与同伴反馈配对会提升投入与写作分数。**在一门为期 10 周的中国 EFL 课程中，在同伴评审之前加入 ChatGPT 反馈提升了行为、情感与认知投入（partial η2 为 0.28 到 0.32），并改善了全部四项雅思写作维度，在任务 [[learning-gains|成绩]]（d = 1.41）与词汇资源（d = 1.28）上提升最大（[[ai-peer-feedback-l2-writing-engagement-2026|Liu（2026）]]）。
 - **人工智能反馈不像教师那样适应写作阶段。** [[llm-feedback-focus-adaptivity-student-writing-2026|Almousa et al. (2026)]] 发现，教师在草稿阶段之间显著改变了五种反馈焦点类型 —— 表扬从初稿的 26.9% 升到终稿的 84.9% —— 而最接近的模型只在三种类型上变动，最小的则一种都没有，且没有模型复现教师对高、低表现学生的区分。
 - **修改与对话性定位：** 在多数写作反馈研究问一项修改是否改善了文本之处，[[zhao-ji-appraisal-human-ai-revisions-2026|Zhao and Ji (2026)]] 问的是被修改的文本采取了什么立场。用评价理论对 168 篇 EFL 议论文编码 —— 初稿、[[peer-assessment|同伴反馈]] 后的修改、以及同一批初稿的 ChatGPT-4 修改 —— 他们发现三种条件在使用多少 Engagement 语言上统计上无法区分，但配置不同：同伴反馈的修改变得更收缩（更多 Counter 与 Endorse，更少 Entertain），而人工智能的修改保持了更平衡的 Contract/Expand 混合，把更强的反主张与持续的 hedging 结合起来。他们的解读是：人工智能的修改作为学生对照自己修改的比较文本最有用，而不是作为范本答案；且对论证的 [[ai-feedback-quality|人工智能反馈]] 可以在改善行文的同时悄悄关闭写作者的对话空间 —— 这是现有量规都不捕捉的一个维度。
-- **写作过程支持与能动性：** [[agency-gap-ai-writing|能动性差距研究]] 与 [[ai-writing-support-stage-ownership-2026|阶段归属研究]] 探索人工智能如何改变从规划到修改的写作过程，以及当人工智能在不同阶段参与时学生的 [[agency]] 如何受影响。
+- **写作过程支持与能动性：** [[agency-gap-ai-writing|能动性差距研究]] 与 [[ai-writing-support-stage-ownership-2026|阶段归属研究]] 探索人工智能如何改变从规划到修改的写作过程，以及当人工智能在不同阶段参与时学生的 [[agency|学习者自主性]] 如何受影响。
 
 - **推理必须连接到修改。** Maike 是一个苏格拉底式聊天机器人，它诊断论证并针对问题提问，而不生成作文文本，产出的观念层面对话占比高于对照聊天机器人（56% 对 44% 的话轮）（[[favero-thinking-not-writing-chatbot-2026|Favero 等（2026）]]）。从讨论过的观念转向实际编辑，与分数提升正相关，65 名中学生中约有 40% 改善了自己的作文。
 
-- **后人类主义视角：** [[posthumanist-ai-literacy-2025|一种后人类主义的人工智能素养路径]] 把写作重新框定为 [[agency]] 分布的人机纠缠，既挑战对人工智能不加批判的拟人化，也挑战把它当作纯粹工具的贬斥 —— 一种关系的而非交易的人工智能素养观。
+- **后人类主义视角：** [[posthumanist-ai-literacy-2025|一种后人类主义的人工智能素养路径]] 把写作重新框定为 [[agency|学习者自主性]] 分布的人机纠缠，既挑战对人工智能不加批判的拟人化，也挑战把它当作纯粹工具的贬斥 —— 一种关系的而非交易的人工智能素养观。
 - **二语／[[multilingual-learning|多语]] 写作：** [[self-referential-l2-writing-llm-assessment|二语写作评估]]、[[genai-linguistic-diversity-academic-writing|语言多样性研究]] 与 [[ai-writing-support-stage-ownership-2026|阶段归属研究]] 处理人工智能如何支持（或约束）二语与多语写作者，包括强化标准学术英语规范的风险。本知识库最年幼的二语样本来自华东地区一项为期九周、301 名 5 年级和 6 年级学生的生成式人工智能支持的观点写作项目（[[genai-writing-program-primary-l2-motivation-engagement|Lu et al., 2026]]），它提升了理想的二语写作自我与学业韧性，并改善了按量规评分的语言使用，但组织与总分未变 —— 人工智能支持移动的是写作的特定维度，而非写作能力整体。
-- **个性化反馈中的偏误（Marked Pedagogies）：** [[marked-pedagogies-linguistic-bias-writing-feedback|Tan et al. (2026)]] 表明，[[llm]] 写作反馈工具不是语言中立的：用学生的种族、族裔、ELL 身份、学习障碍、成绩或动机来个性化反馈，会系统性地使反馈朝符合刻板印象的方向偏移 —— 包括正向反馈偏误与扣留反馈偏误（过度使用表扬、更少的实质性批评、假定能力有限），适用于被种族、语言或残障标记的学生，即便作文完全相同。这使“[[personalized-learning|个性化]]”本身成为一个偏误向量，写作反馈工具必须审计并控制它。
+- **个性化反馈中的偏误（Marked Pedagogies）：** [[marked-pedagogies-linguistic-bias-writing-feedback|Tan et al. (2026)]] 表明，[[llm|大语言模型（LLM）]] 写作反馈工具不是语言中立的：用学生的种族、族裔、ELL 身份、学习障碍、成绩或动机来个性化反馈，会系统性地使反馈朝符合刻板印象的方向偏移 —— 包括正向反馈偏误与扣留反馈偏误（过度使用表扬、更少的实质性批评、假定能力有限），适用于被种族、语言或残障标记的学生，即便作文完全相同。这使“[[personalized-learning|个性化]]”本身成为一个偏误向量，写作反馈工具必须审计并控制它。
 - **学术诚信：** 调查证据直接使管控框架复杂化：在 504 名社会学学生中（[[student-genai-use-views-writing|Kuznetsov et al., 2026]]），65% 曾为课程作业使用生成式人工智能，但只有 3% 用于生成作业文本，2% 用于产出完整草稿，而害怕学术违规是第二常见的关切（28%），约四分之一报告完全没有指引（19%）或认为指引不清楚。据此证据，写作教育的问题是允许使用上的模糊，而非广泛的文本生成。[[nash-preservice-teachers-classroom-ai-policies-2026|Nash and Burriss (2026)]] 展示了这种模糊如何在课堂层面被生产出来。对 27 名 [[teacher-education|职前]] 英语语言艺术教师自己的课堂 [[educational-policy-ai|人工智能政策]] 编码，他们发现 27 人中有 26 人允许某些 [[generative-ai|生成式人工智能]] 使用，但压倒性地在教师规定的条件下，27 人中有 22 人允许人工智能用于构思与头脑风暴，而不允许人工智能组句、成段或成文。限制很少被操作化 —— 一位参与者允许人工智能“帮你开始思考”，并宣称“界线应该划在这里”却没有说划在哪里 —— 而许多政策同时禁止提交人工智能文本，又让学生为他们提交的人工智能文本负责，这是一个使学生无法合规的矛盾。27 份政策中有 22 份对阅读完全沉默，把人工智能支持的阅读理解工作交给完全没有指引。
 - **边界随作业而移动，而不随工具移动。** 在 192 份实践记录中，编辑在 22 份里有 21 份被归为"负责任"，而起草在 11 份中为"负责任"、9 份为"有争议"、13 份为"有问题"，因此设定类别的是被评估的能力，而不是工具（[[tie-responsible-genai-use-academic-writing-review-2026|Tie、Gil Ortega 与 Zhao（2026）]]）。只有四项研究界定了一条边界、围绕它设计干预，并检验决策是否对齐。
 - **政策在五个场域上分化。** 访谈 20 名本科生，Kim 与同事们定位出五个人工智能政策场域 —— 教师意图、正式政策、学生解读、自我政策与实践 —— 并编目了 23 条合理化，多为临时与事后，解释为何一个场域上的规则很少塑造另一个场域上的行为（[[student-rationalization-ai-writing|Kim et al. (2026)]]）。
@@ -74,7 +75,7 @@ connected_articles: [powell-chatbot-enhanced-oer-composition-2026, gunay-ozden-p
 
 ### 写作即思考
 
-因为写作是认知过程，写作中的人工智能研究连接到 [[cognitive-offloading]]（人工智能写作支持是否绕过思考？）、[[metacognition]]（人工智能反馈是否改善 [[self-assessment]]？）、[[self-regulated-learning]]（学生是否调节自己对人工智能反馈的使用？）与 [[ai-literacy]]（学生能否批判性地评估人工智能生成的写作？）。[[critical-thinking-genai-scaffolding|批判性思维支架]] 与 [[ai-feedback-critical-thinking-writing-2026|人工智能反馈以促进批判性思维]] 的研究表明，人工智能在写作中的 [[pedagogy|教学]] 价值取决于它是否提示反思与判断，而非替代答案。
+因为写作是认知过程，写作中的人工智能研究连接到 [[cognitive-offloading|认知外包]]（人工智能写作支持是否绕过思考？）、[[metacognition|元认知]]（人工智能反馈是否改善 [[self-assessment|自我评价]]？）、[[self-regulated-learning|自我调节学习]]（学生是否调节自己对人工智能反馈的使用？）与 [[ai-literacy|AI 素养]]（学生能否批判性地评估人工智能生成的写作？）。[[critical-thinking-genai-scaffolding|批判性思维支架]] 与 [[ai-feedback-critical-thinking-writing-2026|人工智能反馈以促进批判性思维]] 的研究表明，人工智能在写作中的 [[pedagogy|教学]] 价值取决于它是否提示反思与判断，而非替代答案。
 
 一项对中文 EFL 学习者的两波验证（EFA N = 305；CFA N = 342）分离出六个调节维度，并加入了*环境调节* —— 检查生成的内容、筛选被建议的资源、限制依赖 —— 这是既有二语写作量表未承载的一个侧面（[[genai-srl-l2-writing-scale-2026|Wang, Zhang and Zhang (2026)]]）。
 
@@ -110,11 +111,11 @@ connected_articles: [powell-chatbot-enhanced-oer-composition-2026, gunay-ozden-p
 
 ### 关联
 
-写作教育连接到 [[automated-essay-scoring]]、[[ai-feedback-quality]]、[[academic-integrity]]、[[cognitive-offloading]]、[[ai-literacy]]、[[language-learning]]、[[formative-assessment]]、[[peer-assessment]]、[[metacognition]]、[[self-regulated-learning]] 与 [[higher-ed]]。这是一个人工智能的能力与风险都高度可见的领域，使它成为研究人工智能如何转变教学法、[[assessment]] 以及作者身份与 [[agency]] 之本质的富饶场域。
+写作教育连接到 [[automated-essay-scoring|自动作文评分]]、[[ai-feedback-quality|AI 反馈质量]]、[[academic-integrity|学术诚信]]、[[cognitive-offloading|认知外包]]、[[ai-literacy|AI 素养]]、[[language-learning|语言学习]]、[[formative-assessment|形式性评估]]、[[peer-assessment|同伴互评]]、[[metacognition|元认知]]、[[self-regulated-learning|自我调节学习]] 与 [[higher-ed|高等教育]]。这是一个人工智能的能力与风险都高度可见的领域，使它成为研究人工智能如何转变教学法、[[assessment|评估]] 以及作者身份与 [[agency|学习者自主性]] 之本质的富饶场域。
 
 ## 生成式 AI 对任务提出了什么要求
 
-Al Nafjan（2026）提出严谨—投入对齐框架（RCAF），它把投入定位在写作任务及其周围的教学中，而不是工具里（[[al-nafjan-genai-eap-writing-engagement-2026]]）。学术严谨是任务对持续认知努力与学科推理提出的要求，该框架把它拆成认知要求、认识论真实性以及表现问责。教师投入被狭义地界定为对学生学习的投入，通过教学回应性、关系性支持与[[scaffolding|批判性支架]]来施行，而不是教师拥有或不拥有的一种特质。作者明确说 RCAF 是命题性的，尚未经过实证验证，因此它是写作项目的设计词汇，而不是已被检验的效应。
+Al Nafjan（2026）提出严谨—投入对齐框架（RCAF），它把投入定位在写作任务及其周围的教学中，而不是工具里（[[al-nafjan-genai-eap-writing-engagement-2026|Nafjan (2026)]]）。学术严谨是任务对持续认知努力与学科推理提出的要求，该框架把它拆成认知要求、认识论真实性以及表现问责。教师投入被狭义地界定为对学生学习的投入，通过教学回应性、关系性支持与[[scaffolding|批判性支架]]来施行，而不是教师拥有或不拥有的一种特质。作者明确说 RCAF 是命题性的，尚未经过实证验证，因此它是写作项目的设计词汇，而不是已被检验的效应。
 
 就任务设计而言，这一主张是严谨与投入相互作用，而不是相加。高要求配薄支持被预测会把学生推向隐瞒与检测博弈，而只有温暖没有要求则让流畅的产出冒充学习。只有高要求、高支持的配置才被预测会产生深度投入，其中[[evaluative-judgment|评价性判断]]承担判断产出何时有用、不足或误导的工作。因为 GenAI 能产出可接受的学术行文，该框架给写作评估一项具体义务：要求可见的起草与修改，使表现始终系于它本应代表的那种思考。
 
@@ -135,8 +136,8 @@ Al Nafjan（2026）提出严谨—投入对齐框架（RCAF），它把投入定
   效应。其实践翻译是：要求深度修改并不会产生它 —— 强制性的要求也许是
   使修改发生所必需的，但深度来自培养学生的提示能力，以及随之而来的内在
   动机与心理安全。
-- **建设性地处理学术诚信。** 从管控人工智能使用转向建立 [[ai-literacy]] 与合乎伦理的使用框架，让学生使用人工智能而不造成无意的违规。
-- **检测不是写作的诚信策略。** [[bassett-ai-detectors-education-2026|Bassett et al. (2026)]] 论证，检测器分数无法满足诚信案件所需的“可能性平衡”标准，而“人或人工智能”的二分误读了*借助*而非*由*人工智能创作的作品，建议机构把预算从检测与监控转向 [[assessment|评估设计]] 与 [[ai-literacy]]。
+- **建设性地处理学术诚信。** 从管控人工智能使用转向建立 [[ai-literacy|AI 素养]] 与合乎伦理的使用框架，让学生使用人工智能而不造成无意的违规。
+- **检测不是写作的诚信策略。** [[bassett-ai-detectors-education-2026|Bassett et al. (2026)]] 论证，检测器分数无法满足诚信案件所需的“可能性平衡”标准，而“人或人工智能”的二分误读了*借助*而非*由*人工智能创作的作品，建议机构把预算从检测与监控转向 [[assessment|评估设计]] 与 [[ai-literacy|AI 素养]]。
 - **检测器追踪的是打磨程度，而不是作者身份。** 在 135,389 对手稿修改中，同一段人类文本随检测器与编辑强度的不同而朝“人工智能”靠近或远离，因此经过专业编辑的非母语写作会被系统性地标记（[[park-style-confound-ai-detection-non-native-writing-2026|Park 等（2026）]]）。
 
 - **“反馈与分数是彼此独立的输出。”** 它们不是，而且顺序很重要：被告知一个与作品相矛盾的分数时，**全部 22 个**基准模型写出的反馈在语气上都跟随被告知的分数，而对其中**八个**模型，每一点的偏移至少与作品质量带来的偏移一样大。该测量是一条在辅导回复上验证过的词语规则，因此它读的是语气而非实质。[[porcaro-ai-grading-benchmark-2026|先产出或核查分数，再写反馈]]。

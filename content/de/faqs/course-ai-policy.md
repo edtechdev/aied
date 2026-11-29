@@ -1,8 +1,9 @@
 ---
 title: "Wie schreibe ich eine Kurs-KI-Richtlinie und kommuniziere sie an Studierende?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-11-15T15:44:25-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
+connected_podcasts: [design-dont-detect]
 weight: 70
 type: faq
 foundations: [academic-integrity, framing-ai-use-for-students, reducing-ai-misuse]
@@ -14,7 +15,7 @@ level: [higher ed, secondary]
 methods: [qualitative-research]
 institutions: [educational-policy-ai]
 translation_of: faqs/course-ai-policy
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:49:27-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -144,7 +145,7 @@ Die Richtlinie zu schreiben ist die Kommunikation. Kim et al. fanden fünf Orte,
 
 **„Studierende werden es einfach verstecken.“** Manche werden es tun, und die Designfrage ist, welche Studierenden Ihre Regel in Versuchung führt. Abschreckung läuft über die **Trennschärfe** eines Detektors zwischen verheimlichter Nutzung und legitimer Arbeit, nicht über seine rohe Trefferquote. Wenn zusätzliche Sensitivität mehr neue falsch Positive als neue richtig Positive erzeugt, **kann stärkere Überwachung das Verheimlichen relativ attraktiver machen**, weil ehrliche Studierende schneller bestraft werden, als verheimlichende Nutzer identifiziert werden. Erlaubnis und Offenlegung sind getrennte Hebel: Die Erlaubnis verschiebt die Grenze des Zulässigen, die Offenlegung verändert die Sichtbarkeit. Diagnostizieren Sie, wo Ihre Aufgabe die studierende Person am stärksten zum Verheimlichen zieht, und gestalten Sie für diese Person.
 
-**„Ich will keine Tools verbieten, die ich nicht erkennen kann.“** Das müssen Sie auch nicht. Ein Verbot ist eine von vier Designantworten, neben Überwachung, erlaubter Nutzung mit Offenlegung und Neugestaltung. Neugestaltung verändert, was die Aufgabe belohnt, und bleibt kosmetisch, wenn die Bewertungsraster weiterhin vor allem das Endprodukt benoten. [[teaching-intro-ai-course-redesign-bill-of-rights-2026|Pisan (2026)]] zeigt die Stufen ausdrücklich: KI ist im [[cs-education|Einführungskurs Programmieren]] ausgeschlossen, weil das Auslagern der ersten Schleifen genau das entfernt, was gelehrt wird; auf Projekten in Datenstrukturen ermutigt (Copilot erlaubt) und von Papier-und-Stift-Prüfungen ausgeschlossen; ein Lern- und Wiederholungshelfer im Systemkurs des Hauptstudiums; und **vorgeschrieben** im KI-Kurs selbst, wo eine einzige Grenze das meiste Gewicht trug. Das Modell darf Code schreiben, und die Reflexionen müssen in der eigenen Stimme der studierenden Person sein. Prüfungen wurden ganz gestrichen, und die Bewertung verlagerte sich auf Arbeit, die ein Modell nicht still im Hintergrund schreiben kann.
+**„Ich will keine Tools verbieten, die ich nicht erkennen kann.“** Das müssen Sie auch nicht. Ein Verbot ist eine von vier Designantworten, neben Überwachung, erlaubter Nutzung mit Offenlegung und Neugestaltung. Neugestaltung verändert, was die Aufgabe belohnt, und bleibt kosmetisch, wenn die [[rubrics|Bewertungsraster]] weiterhin vor allem das Endprodukt benoten. [[teaching-intro-ai-course-redesign-bill-of-rights-2026|Pisan (2026)]] zeigt die Stufen ausdrücklich: KI ist im [[cs-education|Einführungskurs Programmieren]] ausgeschlossen, weil das Auslagern der ersten Schleifen genau das entfernt, was gelehrt wird; auf Projekten in Datenstrukturen ermutigt (Copilot erlaubt) und von Papier-und-Stift-Prüfungen ausgeschlossen; ein Lern- und Wiederholungshelfer im Systemkurs des Hauptstudiums; und **vorgeschrieben** im KI-Kurs selbst, wo eine einzige Grenze das meiste Gewicht trug. Das Modell darf Code schreiben, und die Reflexionen müssen in der eigenen Stimme der studierenden Person sein. Prüfungen wurden ganz gestrichen, und die Bewertung verlagerte sich auf Arbeit, die ein Modell nicht still im Hintergrund schreiben kann.
 
 **„Die Richtlinie meiner Institution deckt das bereits ab.“** Weniger, als Sie denken. Die Lücke läuft in beide Richtungen: 92% der Syllabi geben ausdrückliche Leitlinien, die lokalen Regeln weichen von der institutionellen Vorgabe ab, und nur bei 47 Institutionen waren beide Ebenen erkennbar. Beschaffung, Daten und Überprüfungszyklen gehören zu [[institutional-ai-policy|Wie schreiben und implementieren wir eine institutionelle KI-Richtlinie?]], aber die Übersetzung in den Kurs ist Ihre. Nash und Burriss schließen, dass Institutionen Lehrkräfte befähigen müssen, sich ebenso zu widersetzen wie zu übernehmen, mit der Begleitung und [[educational-development|professionellen Weiterbildung]], die es einer Lehrperson erlauben, eine bestimmte KI-Nutzung abzulehnen, ohne als rückständig dargestellt zu werden. Der Technodeterminismus ihrer Teilnehmenden widersprach deren eigenen [[pedagogy|pädagogischen]] Überzeugungen. Eine institutionelle Richtlinie ist keine Deckung für Ihr eigenes Urteil.
 

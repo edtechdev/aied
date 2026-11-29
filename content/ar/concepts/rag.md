@@ -26,7 +26,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [llm, generative-ai, hallucination-risk, knowledge-graph, edtech-platform, intelligent-tutoring, llm-training-and-fine-tuning, pedagogical-safety, k-12, higher-ed, ai-technologies]
-connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedback-implementation-2026, roy-aila-lesson-planning-teacher-choices-2026, eduguard-safe-rag-llm-tutor, eduzone-llm-safety-k12, retrieval-augmented-tutoring-algorithm-kite, structrag-diagram-reasoning-ai-tutoring, book-level-synthetic-textbook-organization, veriforge-narrative-drafting-scaffolding-2026, pchl-he-framework-genai-content-creation-2026, algorag-rag-theoretical-cs-education-2026, course-specific-rag-help-seeking-higher-ed-2026, wiki-llm-indexing-ml-classes-2026, on-premises-rag-tutoring-business-education-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, ai-multifactorial-virology-lab-teaching-2026]
+connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedback-implementation-2026, roy-aila-lesson-planning-teacher-choices-2026, eduguard-safe-rag-llm-tutor, eduzone-llm-safety-k12, retrieval-augmented-tutoring-algorithm-kite, structrag-diagram-reasoning-ai-tutoring, book-level-synthetic-textbook-organization, veriforge-narrative-drafting-scaffolding-2026, pchl-he-framework-genai-content-creation-2026, algorag-rag-theoretical-cs-education-2026, course-specific-rag-help-seeking-higher-ed-2026, wiki-llm-indexing-ml-classes-2026, on-premises-rag-tutoring-business-education-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, ai-multifactorial-virology-lab-teaching-2026, henriksen-rucai-local-first-teaching-assistant-2026, yan-domain-grounded-heritage-chatbot-2026]
 ---
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
@@ -46,9 +46,9 @@ connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedb
 ثُمَّتَُسَجَّلُ نسخة محلية من النمط لتعليم الفيزياء. يُشغّل [[beznosko-local-ai-rag-physics-oer-2026|Beznosko et al. (2026)]] نموذجًا عبر Ollama على جهاز المدرّس ذاته، ويسترجع من ملاحظات المحاضرات والكتب الدراسية ومجموعات المسائل، ويولّد اختبارات وملخّصات وأدلّة دراسة من ذلك السياق. والحجّة تقدمًا للخصوصية أولًا — لا يغادر شيء الجهاز — وللملاءمة التخصصية ثانيًا، إذ إن مجمّع الاسترجاع هو المقرر ذاته. والتكلفة المقرَّة هي حجم النموذج: فما يسعه نحو 8 GB من ذاكرة الفيديو ليس أقدر النماذج المتاحة.
 ## كيف تُستخدم RAG في التعليم
 
-- **استرجاع خاص بمجال دراسي واعٍ بالرموز:** تُفهرس [[algorag-rag-theoretical-cs-education-2026|AlgoRAG]] كتبًا دراسية و847 شريحة محاضرات و312 مشكلة تدريب محلولة و156 قالب برهان مُنجَز و89 ورقة عمل للتعقيد في مقررات [[cs-education|علوم الحاسب]] النظرية، مُضافةً تمييزًا للكيانات الرياضية وإعادة ترتيب واعية بالرموز؛ وأجابت عن جميع أسئلة الامتحان الـ179 التي كتبها المدرّسون داخل مهلة 240 ثانية (بمتوسط 38.0 ثانية) لكنها أنتجت BLEU-4 = 0.0000 ودرجة [[rubrics]] 0.7620، وهو ما يبيّن قيمة البنية وحدود المقاييس المستخدمة للحكم عليها معًا.
+- **استرجاع خاص بمجال دراسي واعٍ بالرموز:** تُفهرس [[algorag-rag-theoretical-cs-education-2026|AlgoRAG]] كتبًا دراسية و847 شريحة محاضرات و312 مشكلة تدريب محلولة و156 قالب برهان مُنجَز و89 ورقة عمل للتعقيد في مقررات [[cs-education|علوم الحاسب]] النظرية، مُضافةً تمييزًا للكيانات الرياضية وإعادة ترتيب واعية بالرموز؛ وأجابت عن جميع أسئلة الامتحان الـ179 التي كتبها المدرّسون داخل مهلة 240 ثانية (بمتوسط 38.0 ثانية) لكنها أنتجت BLEU-4 = 0.0000 ودرجة [[rubrics|سلّم التقدير]] 0.7620، وهو ما يبيّن قيمة البنية وحدود المقاييس المستخدمة للحكم عليها معًا.
 - **تحسين التأسيس غيّر حُكم التغذية الراجعة لا ما فعله الطلاب بها.** لقد رفع إضافة الاسترجاع إلى أداة مراجعة بالذكاء الاصطناعي الجودة المُدرَكة (d = 0.45) والنفعية (d = 0.67) عبر مجموعتين من طلاب الكتابة في الدراسات العليا، بينما لم يتحرك الإفادة المُدرَكة (d = −0.06) ([[hughes-rag-ai-feedback-implementation-2026|Hughes et al. (2026)]]).
-- **تقليل الهلوسة:** تستخدم [[eduguard-safe-rag-llm-tutor|EduGuard]] و[[eduzone-llm-safety-k12|EduZone]] RAG للحفاظ على تأسيس ردود المعلم الافتراضي بالذكاء الاصطناعي على محتوى تعليمي متحقَّق منه، مُقلِّلةً [[hallucination-risk]].
+- **تقليل الهلوسة:** تستخدم [[eduguard-safe-rag-llm-tutor|EduGuard]] و[[eduzone-llm-safety-k12|EduZone]] RAG للحفاظ على تأسيس ردود المعلم الافتراضي بالذكاء الاصطناعي على محتوى تعليمي متحقَّق منه، مُقلِّلةً [[hallucination-risk|خطر الهلوسة]].
 
 - **الإرشاد قرص قابل للضبط، والتأسيس لا يكسب التفضيل.** طلب [[levonian-safe-relevant-generative-chats-math-its-2025|Levonian وآخرون (2025)]] من تسعة تربويين ومصمّمين ترتيب أسئلة رياضيات أجابت عنها RAG عبر ثلاثة مستويات من إرشاد التوجيه: فُضّلت الردود منخفضة الإرشاد على عالية الإرشاد في المقارنات الزوجية بنسبة 63.8% من الحالات، رغم أن الإرشاد العالي أُدرك كالأكثر تأسيسًا (متوسط 0.90 على مقياس من 0 إلى 2). وارتبطت صلة المستندات المسترجعة بالتأسيس المُدرَك (r = 0.56، p < 0.001) لكنها لم تُظهر علاقة معتبرة بالتفضيل — فالتأسيس يشكّل ما يقوله المدرّب لا ما إذا كان الطلاب يفضّلونه.
 
@@ -66,7 +66,7 @@ connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedb
 
 ## RAG مقابل الضبط الدقيق
 
-تلعب RAG دورًا مكمّلًا لضبط [[llm]] الدقيق — إذ يوفّر الاسترجاع تأسيسًا محدَّثًا وخاصًا بمجال دراسي دون إعادة تدريب، بينما يدمج الضبط الدقيق السلوكيات [[pedagogy|البيداغوجية]]. ويستكشف بحث قاعدة المعارف المنهجين وتوليفهما.
+تلعب RAG دورًا مكمّلًا لضبط [[llm|النماذج اللغوية الكبيرة]] الدقيق — إذ يوفّر الاسترجاع تأسيسًا محدَّثًا وخاصًا بمجال دراسي دون إعادة تدريب، بينما يدمج الضبط الدقيق السلوكيات [[pedagogy|البيداغوجية]]. ويستكشف بحث قاعدة المعارف المنهجين وتوليفهما.
 
 ## المفاهيم الخاطئة الشائعة
 

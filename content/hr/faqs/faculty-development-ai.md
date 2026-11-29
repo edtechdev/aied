@@ -2,6 +2,8 @@
 title: "Kako osmisliti razvoj nastavnika za umjetnu inteligenciju koji stvarno mijenja praksu?"
 created: "2026-09-16T15:58:20-04:00"
 connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
+connected_videos: [educators-ai-evolution]
+connected_podcasts: [orchestrators-not-sages]
 weight: 65
 type: faq
 foundations: [educational-development, teacher-role, teacher-ai-competency]
@@ -11,9 +13,9 @@ audience: [faculty developers, administrators]
 discipline: [teacher education]
 level: [higher ed, k 12]
 institutions: [change-management]
-updated: "2026-11-08T04:01:00-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 translation_of: faqs/faculty-development-ai
-source_updated: "2026-11-06T13:59:54-05:00"
+source_updated: "2026-11-20T08:06:12-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
@@ -38,7 +40,7 @@ Osnovni zaključak za sastanak: standardizirajte ciklus radionica u kojem svaki 
 
 **2.** Stavite provjeru, otkrivanje i kontrolu rizika u radni predložak, gdje se doista rabe, tako da zabrinuti sudionik ima kamo staviti svoju brigu.
 
-**3.** Potrošite sate na procjenu i rubrike, najslabije područje na početku i ono s najvećim izmjerenim napretkom.
+**3.** Potrošite sate na procjenu i [[rubrics|rubrike]], najslabije područje na početku i ono s najvećim izmjerenim napretkom.
 
 **4.** Vodite [[discipline-specific-aied|kohorte vezane uz disciplinu]], a zatim ih iznutra razlikujte prema iskustvu.
 
@@ -57,7 +59,6 @@ Još dva rezultata objašnjavaju zašto se demonstracije ne prenose. U [[pishtar
 Ono što je tim studijama zajedničko: učenje je došlo iz kritike i prerade materijala. Ljudi poboljšavaju stvar koja je pred njima, i to brže kada je čita i kolega.
 
 Istraživačka kompetencija može biti cilj, a ne nuspojava. U šestotjednom programu potpomognutom umjetnom inteligencijom sa 105 nastavnika kemije svaka mjerena dimenzija poboljšala se od predtesta do posttesta (Cohenov dz = 0,47 do 0,63), a najveća je promjena bila u istraživačkoj kompetenciji, koja je porasla s 3,50 (SD = 0,88) na 4,16 (SD = 0,52; dz = 0,63) ([[ussenbay-chemistry-teachers-ai-professional-development-2026|Ussenbay i sur. (2026)]]). Nastavnici su od opisa umjetne inteligencije kao alata za dohvat i pisanje prešli na opis kao potpore planiranju istraživanja i odlukama utemeljenima na podacima. Dizajn je bila jednogrupna studija s predtestom i posttestom, pa dobitak tretirajte kao dokaz o programu, a ne kao uzročni učinak; dodaje konkretan način da uloga istraživača postane dio istog ciklusa profesionalnog razvoja.
-
 
 ## Prestanite tretirati vještinu kao dio koji nedostaje
 

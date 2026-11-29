@@ -114,6 +114,6 @@ Deux directions de défaillance demandent une attention séparée. Les déductio
 
 ## Où aller ensuite
 
-[[assessment-validity|La validité de l'évaluation]] est le concept qui tranche ces questions : les preuves soutiennent-elles l'inférence que vous voulez faire. [[automated-assessment]] couvre la technologie et ses performances mesurées selon les formats, et [[ai-feedback-at-scale]] traite le problème voisin des commentaires générés et de la question de savoir si les étudiants les utilisent.
+[[assessment-validity|La validité de l'évaluation]] est le concept qui tranche ces questions : les preuves soutiennent-elles l'inférence que vous voulez faire. [[automated-assessment|Évaluation automatisée]] couvre la technologie et ses performances mesurées selon les formats, et [[ai-feedback-at-scale|comment l'IA peut-elle m'aider à donner de meilleures rétroactions à grande échelle ?]] traite le problème voisin des commentaires générés et de la question de savoir si les étudiants les utilisent.
 
 Pour ce qu'une note devrait représenter une fois que les étudiants utilisent l'IA, y compris la substitution de construit et les preuves de processus authentifiées, voir [[redesign-assessment-ai-era|repenser l'évaluation à l'ère de l'IA]]. Pour savoir si la détection peut remplacer une conception de tâche défendable, voir [[should-we-use-ai-detectors|faut-il utiliser des détecteurs d'IA]]. Pour la question d'évaluation qui se trouve sous tout cela, voir [[checking-whether-educational-ai-works|vérifier si une IA éducative fonctionne]].

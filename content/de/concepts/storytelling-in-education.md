@@ -39,7 +39,7 @@ connected_articles: [motibo-digital-storytelling-robots-motivation-2026, robobud
 
 ## Einführung
 
-Storytelling gründet in [[motivation]], [[student-engagement]] und [[constructivist|konstruktivistischen]] [[learning-theories|Lerntheorien]]. Es stützt [[language-learning]], [[creativity]], [[social-emotional-learning]] und Textverstehen. Im KI-Zeitalter ermöglichen [[llm|LLM-gestütztes]] und robotervermitteltes Storytelling Mitgestaltung, bei der Lernende und [[agentic-ai|KI-Agenten]] gemeinsam Geschichten bauen, sowie interaktive Erzählung, die auf die lernende Person reagiert.
+Storytelling gründet in [[motivation|Lernmotivation]], [[student-engagement|Studierendenengagement]] und [[constructivist|konstruktivistischen]] [[learning-theories|Lerntheorien]]. Es stützt [[language-learning|Sprachenlernen]], [[creativity|Kreativität]], [[social-emotional-learning|Sozial-emotionales Lernen]] und Textverstehen. Im KI-Zeitalter ermöglichen [[llm|LLM-gestütztes]] und robotervermitteltes Storytelling Mitgestaltung, bei der Lernende und [[agentic-ai|KI-Agenten]] gemeinsam Geschichten bauen, sowie interaktive Erzählung, die auf die lernende Person reagiert.
 
 ## Wie Storytelling in der Forschung der Wissensbasis auftritt
 

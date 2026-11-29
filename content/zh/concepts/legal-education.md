@@ -33,7 +33,7 @@ connected_articles: [lorteau-sarro-ai-legal-education-2025, gutowski-hurley-gena
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **法律教育** —— 律师的职业准备，也是[[generative-ai|生成式 AI]]对每个项目都面临的那个问题提出最强版本的学科：法学院任务上的辅助表现，能否作为执业执照所依赖的那种分析的证据。它的结构不寻常。在美国，[[governance]]对[[curriculum-design|课程]]的治理经由 ABA 认证与执照[[summative-assessment|考试]]，而非某部部颁教学大纲；教学倚重案例法与[[socratic-method|苏格拉底式]]对话，而这要求学生自己完成预习阅读；诊所与法律写作课承担了[[experiential-learning|体验式]]的分量；而学生将来受其约束的职业行为规则，已经适用于他们正被教会使用的工具。AI 通过法律研究平台、起草支持、假设情境生成与律师资格考试备考进入；它标志性的失败不是打错分数，而是伪造的引注。
+> **法律教育** —— 律师的职业准备，也是[[generative-ai|生成式 AI]]对每个项目都面临的那个问题提出最强版本的学科：法学院任务上的辅助表现，能否作为执业执照所依赖的那种分析的证据。它的结构不寻常。在美国，[[governance|AI 治理]]对[[curriculum-design|课程]]的治理经由 ABA 认证与执照[[summative-assessment|考试]]，而非某部部颁教学大纲；教学倚重案例法与[[socratic-method|苏格拉底式]]对话，而这要求学生自己完成预习阅读；诊所与法律写作课承担了[[experiential-learning|体验式]]的分量；而学生将来受其约束的职业行为规则，已经适用于他们正被教会使用的工具。AI 通过法律研究平台、起草支持、假设情境生成与律师资格考试备考进入；它标志性的失败不是打错分数，而是伪造的引注。
 
 ## 值得思考的问题
 
@@ -43,7 +43,7 @@ connected_articles: [lorteau-sarro-ai-legal-education-2025, gutowski-hurley-gena
 
 ## 引言
 
-法律教育为一项持证职业培养学生，该职业有自己的行为规则、自己的认证机构与自己的准入考试，这使它成为知识库中[[educational-policy-ai|教育政策]]、专业[[regulation]]与评价效度交汇得最紧的学科。它与[[medical-education|医学与健康专业教育]]、[[nursing-education|护理教育]]并列，同为[[professional-training]]这一学科门类而非学校科目，但它的区别性特征是程序性的：法学院必须决定的很多东西，不是*如何*用 AI 教学，而是*专业伦理规则对一个将用 AI 执业的毕业生要求了什么*。
+法律教育为一项持证职业培养学生，该职业有自己的行为规则、自己的认证机构与自己的准入考试，这使它成为知识库中[[educational-policy-ai|教育政策]]、专业[[regulation|教育中的人工智能监管]]与评价效度交汇得最紧的学科。它与[[medical-education|医学与健康专业教育]]、[[nursing-education|护理教育]]并列，同为[[professional-training|职场学习]]这一学科门类而非学校科目，但它的区别性特征是程序性的：法学院必须决定的很多东西，不是*如何*用 AI 教学，而是*专业伦理规则对一个将用 AI 执业的毕业生要求了什么*。
 
 证据基础目前薄弱且以政策为主。有一篇实质性的文章支撑本页：[[gutowski-hurley-genai-policy-legal-education-2025|Gutowski 与 Hurley（2025）]]调查并比较了 ABA 认可的美国法学院的机构性生成式 AI 政策，并提出了一个治理框架。这种不平衡本身就是一个发现，本页如实指出它，而不是粉饰。
 

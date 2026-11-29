@@ -48,7 +48,7 @@ connected_articles: [ai-tutors-vs-tenacious-myths-personalized-dialogue-2026, ak
 - **AI를 교정자로.** [[conversational-ai|대화형 AI]] 튜터는 *개인화된* 반박을 전달할 수 있습니다. 즉, 학습자의 특정 오개념에 맞춰 반박을 그 자리에서 조정할 수 있는데, 이는 미리 작성된 텍스트가 할 수 없는 일입니다. 이것은 정적인 반박보다 더 강한 즉각적인 신념 변화와 더 높은 참여 및 확신을 만들어냅니다([[ai-tutors-vs-tenacious-myths-personalized-dialogue-2026|Corbett & Tangen 2026]]). 다만 효과가 지속되려면 간격을 둔 강화가 필요할 수 있습니다.
 - **반박 콘텐츠의 생성자로서의 AI.** [[generative-ai|생성형 AI]]는 전문가가 쓴 것과 맞먹는 품질의 효과적인 개념 변화 텍스트를 생산할 수 있고([[akdogan-heat-temperature-conceptual-change-thesis-2025|Akdoğan 2025]]), 맥락 특정적인 오개념 텍스트를 대량으로 값싸게 생성할 수 있습니다. 이는 오개념 기반 학습의 규모를 키우며, 그렇지 않으면 교육자의 경험에 의존했을 것입니다([[llms-misconception-collaborative-learning-healthcare-2026|Cheah et al. 2026]]).
 - **학습 자원으로서의 AI 생성 오개념.** AI가 생성한 오개념을 해로운 것으로 보기보다, 그것에 대한 구조화된 동료 토론 — 협력적 반박의 한 형태 — 은 개념 변화와 [[critical-thinking|비판적 사고]]를 촉진할 수 있습니다([[llms-misconception-collaborative-learning-healthcare-2026|Cheah et al. 2026]]).
-- **오개념 교육의 보완.** 반박 텍스트는 학생들이 AI 그 자체에 대해 품고 있는 잘못된 신념의 밑바탕이 되는 개념적 오개념을 교정하기 위해 권장되는 전략입니다([[misconceptions]]와 [[critical-genai-use-predictors]] 참조).
+- **오개념 교육의 보완.** 반박 텍스트는 학생들이 AI 그 자체에 대해 품고 있는 잘못된 신념의 밑바탕이 되는 개념적 오개념을 교정하기 위해 권장되는 전략입니다([[misconceptions|aI에 대한 오개념]]와 [[critical-genai-use-predictors|Hefter (2026)]] 참조).
 
 ## 반박 텍스트 대 관련 기법들
 

@@ -2,14 +2,15 @@
 title: "Kompetensi Apa yang Dibutuhkan Dosen dalam Kaitannya dengan AI?"
 created: "2026-08-25T09:20:00-04:00"
 connected_faqs: [faculty-development-ai, ai-save-instructor-time, top-10-findings-ai-education-instructors]
+connected_podcasts: [orchestrators-not-sages]
 weight: 70
 foundations: [ai-literacy, educational-development, teacher-role, teacher-ai-competency]
 audience: [faculty developers, instructors]
 level: [adult learning]
-updated: "2026-11-24T17:30:28-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 translation_of: faqs/faculty-ai-competencies
-source_updated: "2026-11-20T08:06:12-05:00"
+source_updated: "2026-11-28T19:00:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -64,11 +65,11 @@ Sebuah survei bahkan dapat diprediksi terlalu baik. [[moreira-choez-explainable-
 
 Penelitian alur kerja [[agentic-ai|multi-agen]] guru menambahkan alasan kedua untuk menguji alih-alih bertanya: cara berpikir sistem, keyakinan pedagogis dan [[self-efficacy|efikasi diri]] saling berinteraksi dalam integrasi AI, sehingga sesi yang sama mendarat secara berbeda pada dua dosen dengan latar bidang yang sama. Itu berargumen untuk program yang terdiferensiasi, dan menentang lokakarya alat yang seragam yang dijalankan sebagian besar institusi.
 
-Versi murah dari penilaian kinerja adalah sebuah tugas, bukan instrumen. Minta setiap peserta membawa satu tugas, merevisinya dengan model selama sesi, lalu mempertahankan revisinya di hadapan kolega: apa yang berubah, apa yang sekarang dinilai, apa yang tidak lagi dapat dinilai pada mahasiswa. Itu memakan waktu dua puluh menit dan memberi tahu Anda lebih banyak daripada skala penilaian akhir hari mana pun.
+Versi murah dari penilaian kinerja adalah sebuah tugas, bukan instrumen. Minta setiap peserta membawa satu tugas, merevisinya dengan model selama sesi, lalu mempertahankan revisinya di hadapan kolega: apa yang berubah, apa yang sekarang dinilai, apa yang tidak lagi dapat dinilai pada mahasiswa. Itu memakan waktu dua puluh menit dan memberi tahu Anda lebih banyak daripada skala penilaian akhir hari mana pun. Varian perbandingan menguji hal yang sama dengan kontras yang lebih tajam: minta peserta merencanakan pelajaran, minta model menyusun pelajaran yang sama, lalu minta mereka mempertanggungjawabkan apa yang mereka pertahankan, ubah, atau tolak. [[yip-preservice-lesson-planning-genai-judgement-2026|Yip dkk. (2027)]] menjalankan urutan itu bersama 18 calon guru dan menemukan tiga pola stabil — tradisionalis yang berpusat pada guru, kolaborator selektif, dan strateg yang baru muncul — yang melacak pengalaman sebelumnya dan keyakinan tentang siapa yang bertanggung jawab atas suatu pelajaran, bukan kelancaran prompt. Dua batasan penting jika Anda mengadopsinya: tugas itu menghasilkan bukti penalaran evaluatif tetapi tidak ada standar bersama untuk menilainya, dan itu adalah protokol wawancara penelitian, bukan instrumen yang tervalidasi.
 
 ## Perkirakan titik lemahnya adalah integrasi
 
-Penelitian pendidikan tinggi terbaru memberi angka tentang di mana kompetensi dosen kuat dan di mana ia patah. [[sutedjo-faculty-genai-tpack-21-2026|Survei terhadap 127 dosen di sebuah universitas riset besar di Amerika Serikat]] memakai instrumen [[tpack]]-21 dan menemukan pengetahuan konten [[pedagogy|pedagogis]] yang dipersepsikan sendiri tinggi (M = 4,70) dan [[tpack|pengetahuan konten]] mendekati batas (M = 5,15). Domain terintegrasi teknologi jauh lebih rendah: pengetahuan pedagogis teknologis (M = 2,62), pengetahuan konten teknologis (M = 2,75), dan TPACK holistik (M = 2,55, terendah dari tujuh).
+Penelitian pendidikan tinggi terbaru memberi angka tentang di mana kompetensi dosen kuat dan di mana ia patah. [[sutedjo-faculty-genai-tpack-21-2026|Survei terhadap 127 dosen di sebuah universitas riset besar di Amerika Serikat]] memakai instrumen [[tpack|pengetahuan teknologis, pedagogis,]]-21 dan menemukan pengetahuan konten [[pedagogy|pedagogis]] yang dipersepsikan sendiri tinggi (M = 4,70) dan [[tpack|pengetahuan konten]] mendekati batas (M = 5,15). Domain terintegrasi teknologi jauh lebih rendah: pengetahuan pedagogis teknologis (M = 2,62), pengetahuan konten teknologis (M = 2,75), dan TPACK holistik (M = 2,55, terendah dari tujuh).
 
 Bacalah kesenjangannya dengan benar. Ini orang-orang yang mengetahui bidangnya dan tahu cara mengajarkannya, dan yang tidak tahu cara menjadikan model bagian dari keduanya. Keahlian konten tidak memprediksi pengetahuan integrasi GenAI (korelasi CK r = 0,11 hingga 0,15, semuanya tidak signifikan), jadi sebuah program tidak dapat mengasumsikan penguasaan bidang berpindah. Ia harus membangun kompetensi melalui kerja yang sengaja dan [[discipline-specific-aied|spesifik disiplin]].
 
@@ -88,7 +89,7 @@ Keuntungan kualitas tidak membuktikan praktiknya telah terinternalisasi. Tiga be
 
 ## Cakup bagian peran di luar pengajaran
 
-Kompetensi juga pertanyaan kelembagaan, dan sebagian besar kerangka hanya menjawab sebagiannya. [[crompton-faculty-technology-integration-standards-2026|Penelitian berbasis desain dengan 114 peserta di 28 institusi Amerika Serikat dan 11 negara]] menghasilkan enam standar teknologi dosen yang merentang seluruh peran akademik: Pengajar, Koordinator, Pemimpin, Peneliti, Pembelajar dan Kontributor. Alasan penulis membangunnya adalah bagian yang berguna. Kerangka yang ada ([[tpack]], [[samr-model|SAMR]]) dan standar pendidik (ISTE, UNESCO, DigCompEdu) membahas guru [[k-12]] atau hanya mencakup dimensi pengajaran.
+Kompetensi juga pertanyaan kelembagaan, dan sebagian besar kerangka hanya menjawab sebagiannya. [[crompton-faculty-technology-integration-standards-2026|Penelitian berbasis desain dengan 114 peserta di 28 institusi Amerika Serikat dan 11 negara]] menghasilkan enam standar teknologi dosen yang merentang seluruh peran akademik: Pengajar, Koordinator, Pemimpin, Peneliti, Pembelajar dan Kontributor. Alasan penulis membangunnya adalah bagian yang berguna. Kerangka yang ada ([[tpack|pengetahuan teknologis, pedagogis,]], [[samr-model|SAMR]]) dan standar pendidik (ISTE, UNESCO, DigCompEdu) membahas guru [[k-12]] atau hanya mencakup dimensi pengajaran.
 
 Bagi seorang pengembang dosen, itu membingkai ulang permintaannya. Departemen yang meminta lokakarya AI untuk para pengajarnya sedang bertanya tentang satu dari enam peran. Koordinator departemen yang sama membuat keputusan tingkat program, para penelitinya menulis dengan alat-alat ini, dan para pemimpinnya menyetujui pembelian. Satu sesi tidak dapat melayani semuanya, dan berpura-pura sebaliknya adalah cara sebuah program berakhir dengan kehadiran tinggi dan tanpa perubahan dalam praktik.
 
@@ -136,4 +137,4 @@ Penolakan adalah kesenjangan pengetahuan yang harus diisi. Penghindaran risiko m
 
 ## Ke mana selanjutnya
 
-Padanan yang berorientasi mahasiswa adalah [[incorporating-ai-literacy]], dan [[ai-literacy-evidence]] membahas seberapa kuat basis bukti literasi itu. Untuk ringkasan penelitian yang berorientasi pengajar, lihat [[top-10-findings-ai-education-instructors]]; [[teacher-ai-competency|Kompetensi AI Guru]] dan [[educational-development|Pengembangan Pendidikan]] memuat materi kerangkanya, dan [[course-ai-policy]] adalah dokumen yang akhirnya dihasilkan sebagian besar kerja pengembangan ini.
+Padanan yang berorientasi mahasiswa adalah [[incorporating-ai-literacy|bagaimana cara memasukkan literasi AI ke dalam kursus saya?]], dan [[ai-literacy-evidence|apa buktinya tentang intervensi literasi AI di pendidikan tinggi?]] membahas seberapa kuat basis bukti literasi itu. Untuk ringkasan penelitian yang berorientasi pengajar, lihat [[top-10-findings-ai-education-instructors|apa saja 10 temuan utama dari penelitian AI dalam pendidikan yang perlu diketahui pengajar?]]; [[teacher-ai-competency|Kompetensi AI Guru]] dan [[educational-development|Pengembangan Pendidikan]] memuat materi kerangkanya, dan [[course-ai-policy|bagaimana saya menulis kebijakan AI mata kuliah]] adalah dokumen yang akhirnya dihasilkan sebagian besar kerja pengembangan ini.

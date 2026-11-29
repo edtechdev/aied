@@ -2,15 +2,16 @@
 title: "Hvordan bør jeg integrere AI-kompetanse i kurset mitt?"
 created: "2026-08-24T09:50:00-04:00"
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
+connected_podcasts: [friction-is-your-friend]
 weight: 86
 foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
 level: [higher ed]
 audience: [instructors, instructional designers]
-updated: "2026-11-15T16:28:17-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 translation_of: faqs/incorporating-ai-literacy
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:39:42-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
 ai_assist:
@@ -64,7 +65,7 @@ Mønsteret det er verdt å bygge en oppgave rundt, er et plausibelt, men ufullko
 
 Behandle det som en kompetanse du underviser i, fordi den ikke kommer med fagkunnskapen. I syntesen for informatikkutdanning presterte studentene signifikant *dårligere* på å rette AI-generert kode enn på tradisjonelle [[summative-assessment|eksamensoppgaver]] i programmering. Det er direkte evidens for at evaluering og reparasjon av resultat ikke overføres automatisk fra generell faglig ferdighet, og at studenter uten undervisning vil levere feil arbeid på nytt uten å merke det. Gjennomgangen fletter dette inn i sitt VIE-rammeverk (Verification, Implementation, Equity) og argumenterer for at kritisk engasjement bør være en vurdert, observerbar komponent i studentarbeidet, og kaller det «den felles mekanismen som knytter sammen hvert effektivt tiltak i denne litteraturen».
 
-Praktisk versjon: én rubrikklinje for feilen du forventet at de skulle fange, én for reparasjonen, én for begrunnelsen. Hvis kritikken ikke gir poeng, får den tre setninger på vei ut døren.
+Praktisk versjon: én [[rubrics|rubrikklinje]] for feilen du forventet at de skulle fange, én for reparasjonen, én for begrunnelsen. Hvis kritikken ikke gir poeng, får den tre setninger på vei ut døren.
 
 ## Gjør det fagspesifikt, og gjenta det
 
@@ -156,4 +157,4 @@ Selvtillit er en brukbar tilnærming. Selvrapport og prestasjon spriker i denne 
 
 ## Hvor du kan gå videre
 
-[[ai-literacy-evidence|Hva er evidensen for AI-kompetansetiltak i høyere utdanning?]] er den ærlige vurderingen av hvor sterkt dette grunnlaget er og hvor det tynnes ut. [[how-ai-impacts-students]] dekker studentsiden, [[verify-ai-output]] dekker verifiseringsvanen studentene trenger, og [[ai-literacy-assessment-misalignment]] er stedet å gå til hvis du bygger målet snarere enn leksjonen. [[cognitive-offloading|kognitiv avlasting]] forklarer mekanismen under regelen om å forplikte seg først.
+[[ai-literacy-evidence|Hva er evidensen for AI-kompetansetiltak i høyere utdanning?]] er den ærlige vurderingen av hvor sterkt dette grunnlaget er og hvor det tynnes ut. [[how-ai-impacts-students|Hvordan påvirker AI studentene?]] dekker studentsiden, [[verify-ai-output|hvordan lærer jeg studenter å verifisere AI-resultat?]] dekker verifiseringsvanen studentene trenger, og [[ai-literacy-assessment-misalignment|Zhang (2026)]] er stedet å gå til hvis du bygger målet snarere enn leksjonen. [[cognitive-offloading|kognitiv avlasting]] forklarer mekanismen under regelen om å forplikte seg først.

@@ -5,6 +5,7 @@ updated: "2026-11-15T15:43:55-05:00"
 weight: 65
 type: faq
 ethics: [equity-in-ai-education, ethics, privacy]
+connected_faqs: [course-ai-policy, equity-ethics-pedagogical-safety-research, adopting-ai-options-and-issues]
 research_method: [policy analysis, literature review, delphi]
 audience: [administrators, policymakers, institutions]
 level: [higher ed]
@@ -64,7 +65,7 @@ ai_assist:
 
 题材范围比数量所暗示的要窄。[[academic-integrity|学术诚信]]是出现最多的关键词（n = 139），排在引用（59）、[[assessment|评估]]（50）和剽窃（38）之前。[[ai-use-disclosure|AI 使用的披露]]和代写作弊各出现一次。HIPAA 出现五次，FERPA 十一次，电子健康记录一次也没有。公平类词汇几乎缺席：包容（n = 9）、可及性（n = 9）、公平获取（n = 2）。
 
-这是有注意力而没有约束性承诺，也是最便宜的缺陷。数一数你的情态动词，在本意要有后果的地方写出后果。用一年级学生能套用的说法界定剽窃和被禁止的用法。然后拿结果去对照[[gutowski-hurley-genai-policy-legal-education-2025|Gutowski and Hurley (2025)]]构建的那套工具评分：五个维度、配明确量规，涵盖禁止性、许可性、教学整合、透明度与问责、以及深度。他们所在领域的多数机构采取总体禁止的立场，同时把裁量权留给个别教师。没有任何一种做法被普遍接受，而清晰本身被视为可辩护执行的前提。他们的建议是程序性的：无论立场如何都要有全面指南、起草时纳入利益相关方、主动培训、设计成能灵活调整的治理，以及复审周期。
+这是有注意力而没有约束性承诺，也是最便宜的缺陷。数一数你的情态动词，在本意要有后果的地方写出后果。用一年级学生能套用的说法界定剽窃和被禁止的用法。然后拿结果去对照[[gutowski-hurley-genai-policy-legal-education-2025|Gutowski and Hurley (2025)]]构建的那套工具评分：五个维度、配明确[[rubrics|量规]]，涵盖禁止性、许可性、教学整合、透明度与问责、以及深度。他们所在领域的多数机构采取总体禁止的立场，同时把裁量权留给个别教师。没有任何一种做法被普遍接受，而清晰本身被视为可辩护执行的前提。他们的建议是程序性的：无论立场如何都要有全面指南、起草时纳入利益相关方、主动培训、设计成能灵活调整的治理，以及复审周期。
 
 ## 决定谁拥有它、谁进委员会
 
@@ -74,7 +75,7 @@ ai_assist:
 
 把框架当作覆盖清单读，把机制当作运营模型读。专家组自己的权重就是警告。合乎伦理且负责任的使用被三分之二的专家提到，隐私被半数以上提到，而公平获取只得到三分之一。共识过程天生会先给[[equity-in-ai-education|公平]]低权重，你的委员会也会朝同一个方向漂移，除非有人把这一项按住。
 
-有两项成员构成的决定值得有意识地做出。[[guided-inquiry-genai-course-policy-2026|Hingle and Johri (2026)]]让学生通过引导式探究共同设计一份 GenAI 课程政策。浮现出来的优先项是：为学生和教师提供培训、标准化的披露程序、更强的机构支持而不是依赖个别教师，以及在自己学习的规则制定中拥有一个角色。这支持让学生成为委员，而不是只做一轮咨询。Baroudi 发现赋权型和分布式领导风格与更高的教师投入和对变革的开放度相关，并记录了[[change-management]]机制（Valente 的传染模型、Rieber 和 Williver 的五阶段框架）作为采纳的支撑。
+有两项成员构成的决定值得有意识地做出。[[guided-inquiry-genai-course-policy-2026|Hingle and Johri (2026)]]让学生通过引导式探究共同设计一份 GenAI 课程政策。浮现出来的优先项是：为学生和教师提供培训、标准化的披露程序、更强的机构支持而不是依赖个别教师，以及在自己学习的规则制定中拥有一个角色。这支持让学生成为委员，而不是只做一轮咨询。Baroudi 发现赋权型和分布式领导风格与更高的教师投入和对变革的开放度相关，并记录了[[change-management|变革管理]]机制（Valente 的传染模型、Rieber 和 Williver 的五阶段框架）作为采纳的支撑。
 
 [[tan-aigem-ai-educational-management-2026|Tan et al. (2026)]]提出一个六维组织框架，其命题被作者明确留待未来实证检验。可以用它来组织文件覆盖的内容，但要把它挡在你宣称某事有效的那个句子之外。
 
@@ -106,7 +107,7 @@ ai_assist:
 
 检测器输出承担不了这个重量。[[hadra-ai-detector-accuracy-efl-2026|Hadra et al. (2026)]]测得两个广泛使用的商业工具准确率为 0.69 和 0.61，两者在人类-AI 混合文本上都失败，且都对 EFL 学生写作带有临界误判风险。[[bassett-ai-detectors-education-2026|Bassett et al.]]表明没有任何阈值能解决“标记诚实作品”与“漏掉隐藏使用”之间的取舍。一项建立在没人能质询的分数之上的认定，正是会产生申诉、投诉、偶尔还有索赔的那个案子。
 
-有三句话属于文件本身：一项认定可以建立在什么证据之上；单独的检测分数不是那种证据；以及由谁决定案件是否继续推进。把程序放在[[legal-issues-and-risks]]里收集的义务旁边。
+有三句话属于文件本身：一项认定可以建立在什么证据之上；单独的检测分数不是那种证据；以及由谁决定案件是否继续推进。把程序放在[[legal-issues-and-risks|法律问题与风险]]里收集的义务旁边。
 
 ## 公布之前先说清你要测量什么
 
@@ -154,4 +155,4 @@ ai_assist:
 
 ## 接下来可以去哪里
 
-[[course-ai-policy]]是课堂那一端的对应物，文件在那里变成一份作业说明和一句说出口的话。研究基础在[[institutional-governance-ai-universities|院校治理研究]]、[[crompton-governing-genai-higher-ed-delphi-2026|全球德尔菲框架]]和[[institutional-ai-policy-health-informatics-2026|项目层面的政策审计]]里。[[administrator]]和[[change-management]]覆盖领导与实施维度，[[educational-policy-ai]]收集全领域的文献，[[governance]]讲权威与问责如何分配。在执行这一侧，[[legal-issues-and-risks]]承载一项检测认定必须满足的那些义务。
+[[course-ai-policy|我如何撰写课程人工智能政策并向学生说明？]]是课堂那一端的对应物，文件在那里变成一份作业说明和一句说出口的话。研究基础在[[institutional-governance-ai-universities|院校治理研究]]、[[crompton-governing-genai-higher-ed-delphi-2026|全球德尔菲框架]]和[[institutional-ai-policy-health-informatics-2026|项目层面的政策审计]]里。[[administrator|管理者]]和[[change-management|变革管理]]覆盖领导与实施维度，[[educational-policy-ai|教育人工智能政策]]收集全领域的文献，[[governance|AI 治理]]讲权威与问责如何分配。在执行这一侧，[[legal-issues-and-risks|法律问题与风险]]承载一项检测认定必须满足的那些义务。

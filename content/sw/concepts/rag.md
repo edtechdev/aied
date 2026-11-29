@@ -72,7 +72,7 @@ Upatikanaji pia huhudumia nyanja ambako jibu hujadiliwa kwa hatua badala ya kunu
 
 ## RAG dhidi ya kurekebisha-mzana
 
-RAG inahudumu jukumu la kukamiliana na kurekebisha-mzana kwa [[llm]] — upatikanaji hutoa kuzibua kwa kikoa mahususi, kwa kisasa, bila kufundisha upya, wakati kurekebisha-mzana huelekeza tabia za [[pedagogy|kipaza sauti]] za kufundisha. Hifadhi ya maarifa inachunguza mbinu zote mbili na mchanganyiko wao.
+RAG inahudumu jukumu la kukamiliana na kurekebisha-mzana kwa [[llm|mifano mikubwa ya lugha]] — upatikanaji hutoa kuzibua kwa kikoa mahususi, kwa kisasa, bila kufundisha upya, wakati kurekebisha-mzana huelekeza tabia za [[pedagogy|kipaza sauti]] za kufundisha. Hifadhi ya maarifa inachunguza mbinu zote mbili na mchanganyiko wao.
 
 ## Dhana Potofu za Kawaida
 

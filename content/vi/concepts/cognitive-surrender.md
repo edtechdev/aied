@@ -27,6 +27,8 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [cognitive-offloading, ai-misuse-learning-harm, critical-thinking, agency, metacognition, self-regulated-learning, ai-literacy, trust-calibration, human-in-the-loop-ai, ai-sycophancy, reducing-ai-misuse, theory-development-aied, generative-ai]
 connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-study-time-math, young-people-learning-generative-ai-rapid-review-2026, du-yuan-epistemic-dependence-2026, ai-advice-suppresses-ikt-suspension-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, genai-thoughtless-use-self-directed-learning-2026, stamatoulis-genai-use-patterns-2026, cognitive-washout-ai-skill-decay-2026, ai-overreliance-complex-adaptive-system-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, family-school-autonomy-support-genai-2026, braun-cognitive-dormancy-ai-affordances-2026, jelson-students-chatgpt-essay-writing-2026]
+connected_videos: [cognitive-offloading-vs-surrender]
+connected_podcasts: [cognitive-offloading-and-surrender]
 ---
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
@@ -54,7 +56,7 @@ Không điều nào trong ba điều đó là cùng một thất bại như [[de
 
 | Khái niệm | Câu hỏi cốt lõi | Cơ chế tổn hại điển hình | Nơi đo lường |
 | --- | --- | --- | --- |
-| [[cognitive-offloading]] | Bao nhiêu công việc trí tuệ được ủy thác, và việc đó có được hiệu chỉnh đúng không? | Luyện tập bị dịch chuyển: người học bỏ qua [[desirable-difficulties|ma sát có lợi]] vốn xây dựng một kỹ năng | Thời gian phản hồi và độ chính xác trong điều kiện có công cụ so với không có công cụ; các bảng thời gian phản hồi |
+| [[cognitive-offloading|giảm tải nhận thức]] | Bao nhiêu công việc trí tuệ được ủy thác, và việc đó có được hiệu chỉnh đúng không? | Luyện tập bị dịch chuyển: người học bỏ qua [[desirable-difficulties|ma sát có lợi]] vốn xây dựng một kỹ năng | Thời gian phản hồi và độ chính xác trong điều kiện có công cụ so với không có công cụ; các bảng thời gian phản hồi |
 | [[ai-misuse-learning-harm|Phụ thuộc quá mức]] | Việc ủy thác có kinh niên và không được hiệu chỉnh thay vì có chiến lược không? | Mai một kỹ năng, mất động lực và tự hiệu quả, món nợ năng lực | Thang tự báo cáo, dữ liệu nhật ký, hiệu suất trên các nhiệm vụ chuyển giao không có trợ giúp |
 | Đầu hàng nhận thức | [[evaluative-judgment|Phán đoán đánh giá]] của chính người học có được huy động trước khi câu trả lời được chấp nhận không? | Chấp nhận không kiểm tra đầu ra sai, độ tin cậy bị thổi phồng, mất quyền tác giả | Các thử nghiệm trong đó lời khuyên AI đúng so với sai; hành vi bác bỏ và kiểm chứng |
 

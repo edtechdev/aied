@@ -24,7 +24,7 @@ ai_assist:
 
 *Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*
 
-Du har en bedömningsmatris du tror på, fler inlämningar än timmar och ett verktyg som returnerar en poäng plus flera självsäkra stycken på den tid det tar att läsa en uppsats. Du testar det på arbeten du redan har betygsatt. Hälften av poängerna ser rimliga ut. En är märkligt generös, en är märkligt sträng, och du kan ännu inte avgöra om det beror på verktyget eller på uppsatsen.
+Du har en [[rubrics|bedömningsmatris]] du tror på, fler inlämningar än timmar och ett verktyg som returnerar en poäng plus flera självsäkra stycken på den tid det tar att läsa en uppsats. Du testar det på arbeten du redan har betygsatt. Hälften av poängerna ser rimliga ut. En är märkligt generös, en är märkligt sträng, och du kan ännu inte avgöra om det beror på verktyget eller på uppsatsen.
 
 Här är det korta svaret: AI-bedömning förtjänar en plats som granskande assistent eller andre läsare, på uppgifter där du har kontrollerat den mot arbete du redan har rättat. Samstämmighet överförs inte mellan bedömningstyper. I en farmaceutisk tentamen med sexton studenter fann [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat m.fl. (2026)]] närmast perfekt samstämmighet för objektiva uppgiftstyper och opålitlig samstämmighet för öppna svar. Vid tre engelska universitet fann [[opraise-automated-marking-ai-assessment-2026|OpRaise-projektet]] att AI-bedömare och mänskliga bedömare kom överens om betygsbandet mellan 35 % och 65 % av fallen beroende på lärosäte, med poäng som pressades mot mitten. En ledig motivering är inte evidens för att dina kriterier har tillämpats. Huruvida resultatet är [[assessment-validity|giltigt för ditt beslut]] är en lokal fråga som du själv måste besvara, och [[human-in-the-loop-ai|en människa står kvar som ansvarig]] för allt som blir ett registrerat betyg.
 
@@ -110,6 +110,6 @@ Två felriktningar behöver separat uppmärksamhet. Överdrivna avdrag är de so
 
 ## Vart du går härnäst
 
-[[assessment-validity|Bedömningsvaliditet]] är begreppet som avgör de här frågorna: huruvida evidensen stöder den slutledning du vill göra. [[automated-assessment]] täcker tekniken och dess uppmätta prestanda över format, och [[ai-feedback-at-scale]] hanterar det angränsande problemet med genererade kommentarer och huruvida studenter agerar på dem.
+[[assessment-validity|Bedömningsvaliditet]] är begreppet som avgör de här frågorna: huruvida evidensen stöder den slutledning du vill göra. [[automated-assessment]] täcker tekniken och dess uppmätta prestanda över format, och [[ai-feedback-at-scale|hur kan AI hjälpa mig att ge bättre återkoppling i skala?]] hanterar det angränsande problemet med genererade kommentarer och huruvida studenter agerar på dem.
 
 För vad ett betyg bör representera när studenter använder AI, inklusive konstruktsubstitution och autentiserad processevidens, se [[redesign-assessment-ai-era|att designa om bedömning i AI-eran]]. För huruvida detektion kan ersätta en försvarbar uppgiftsdesign, se [[should-we-use-ai-detectors|om AI-detektorer bör användas]]. För utvärderingsfrågan under allt detta, se [[checking-whether-educational-ai-works|att kontrollera om en pedagogisk AI fungerar]].

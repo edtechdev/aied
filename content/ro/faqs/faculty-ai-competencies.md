@@ -2,14 +2,15 @@
 title: "De ce competențe au nevoie cadrele didactice în privința IA?"
 created: "2026-08-25T09:20:00-04:00"
 connected_faqs: [faculty-development-ai, ai-save-instructor-time, top-10-findings-ai-education-instructors]
+connected_podcasts: [orchestrators-not-sages]
 weight: 70
 foundations: [ai-literacy, educational-development, teacher-role, teacher-ai-competency]
 audience: [faculty developers, instructors]
 level: [adult learning]
-updated: "2026-11-15T16:19:04-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 translation_of: faqs/faculty-ai-competencies
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-28T19:00:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -60,11 +61,11 @@ Un chestionar poate fi chiar prezis prea bine. [[moreira-choez-explainable-ml-fa
 
 Cercetarea despre fluxurile de lucru [[agentic-ai|multi-agent]] ale profesorilor adaugă un al doilea motiv să testezi în loc să întrebi: gândirea sistemică, convingerile pedagogice și [[self-efficacy|autoeficacitatea]] interacționează în integrarea IA, așa că aceeași sesiune se așază diferit pe doi membri ai corpului didactic cu același background de materie. Asta pledează pentru programare diferențiată și împotriva atelierului cu un singur instrument pentru toți, pe care îl rulează majoritatea instituțiilor.
 
-Versiunea ieftină a evaluării prin performanță este o sarcină, nu un instrument. Cere fiecărui participant să aducă o sarcină de evaluare, să o revizuiască împreună cu modelul în timpul sesiunii și apoi să apere revizuirea în fața unui coleg: ce s-a schimbat, ce evaluează acum, la ce nu mai poate fi notat studentul. Durează douăzeci de minute și îți spune mai mult decât orice scală de evaluare de la finalul zilei.
+Versiunea ieftină a evaluării prin performanță este o sarcină, nu un instrument. Cere fiecărui participant să aducă o sarcină de evaluare, să o revizuiască împreună cu modelul în timpul sesiunii și apoi să apere revizuirea în fața unui coleg: ce s-a schimbat, ce evaluează acum, la ce nu mai poate fi notat studentul. Durează douăzeci de minute și îți spune mai mult decât orice scală de evaluare de la finalul zilei. O variantă de comparație testează același lucru cu un contrast mai clar: cere participanților să planifice o lecție, pune modelul să redacteze aceeași lecție, apoi cere socoteală pentru ce au păstrat, schimbat sau respins. [[yip-preservice-lesson-planning-genai-judgement-2026|Yip și colegii (2027)]] au rulat această secvență cu 18 profesori în formare inițială și au găsit trei tipare stabile — tradiționaliști centrați pe profesor, colaboratori selectivi și strategi emergenți — care urmăreau experiența anterioară și convingerile despre a cui este responsabilitatea unei lecții, nu fluența în prompturi. Două limite contează dacă o adopți: sarcina produce dovezi ale raționamentului evaluativ, dar niciun standard comun pentru a-l judeca, și este un protocol de interviu de cercetare, nu un instrument validat.
 
 ## Așteaptă-te ca punctul slab să fie integrarea
 
-Cercetarea recentă din învățământul superior pune numere pe unde competența cadrelor didactice este puternică și unde se rupe. [[sutedjo-faculty-genai-tpack-21-2026|Un chestionar cu 127 de cadre didactice la o universitate americană de cercetare mare]], care a folosit instrumentul [[tpack]]-21, a constatat cunoașterea de conținut [[pedagogy|pedagogic]] auto-percepută ridicată (M = 4,70) și [[tpack|cunoașterea de conținut]] aproape de plafon (M = 5,15). Domeniile integrate tehnologic au fost vizibil mai mici: cunoașterea tehnologic-pedagogică (M = 2,62), cunoașterea tehnologică de conținut (M = 2,75) și TPACK holistic (M = 2,55, cea mai mică dintre șapte).
+Cercetarea recentă din învățământul superior pune numere pe unde competența cadrelor didactice este puternică și unde se rupe. [[sutedjo-faculty-genai-tpack-21-2026|Un chestionar cu 127 de cadre didactice la o universitate americană de cercetare mare]], care a folosit instrumentul [[tpack|cunoașterea tehnologic-pedagogică de conținut]]-21, a constatat cunoașterea de conținut [[pedagogy|pedagogic]] auto-percepută ridicată (M = 4,70) și [[tpack|cunoașterea de conținut]] aproape de plafon (M = 5,15). Domeniile integrate tehnologic au fost vizibil mai mici: cunoașterea tehnologic-pedagogică (M = 2,62), cunoașterea tehnologică de conținut (M = 2,75) și TPACK holistic (M = 2,55, cea mai mică dintre șapte).
 
 Citește decalajul corect. Acestea sunt persoane care își știu materia și știu să o predea și care nu știu să facă un model parte din niciuna dintre ele. Expertiza de conținut nu a prezis cunoașterea integrării IA generative (corelații CK r = 0,11 până la 0,15, toate nesemnificative), așa că un program nu poate presupune că stăpânirea materiei se transferă. Trebuie să construiască competența prin muncă deliberată, [[discipline-specific-aied|specifică disciplinei]].
 
@@ -84,7 +85,7 @@ Câștigurile de calitate nu dovedesc că practica a fost internalizată. Treisp
 
 ## Acoperă părțile rolului care depășesc predarea
 
-Competența este și o întrebare instituțională, iar majoritatea cadrelor răspund doar parțial la ea. [[crompton-faculty-technology-integration-standards-2026|Cercetare bazată pe design cu 114 participanți din 28 de instituții din SUA și 11 țări]] a produs șase standarde de tehnologie pentru cadrele didactice care acoperă întregul rol academic: instructor, coordonator, lider, cercetător, învățăcel și contributor. Motivul autorilor pentru a le construi este partea utilă. Cadrele existente ([[tpack]], [[samr-model|SAMR]]) și standardele pentru educatori (ISTE, UNESCO, DigCompEdu) vizează profesorii din [[k-12|învățământul preuniversitar]] sau acoperă doar dimensiunea de predare.
+Competența este și o întrebare instituțională, iar majoritatea cadrelor răspund doar parțial la ea. [[crompton-faculty-technology-integration-standards-2026|Cercetare bazată pe design cu 114 participanți din 28 de instituții din SUA și 11 țări]] a produs șase standarde de tehnologie pentru cadrele didactice care acoperă întregul rol academic: instructor, coordonator, lider, cercetător, învățăcel și contributor. Motivul autorilor pentru a le construi este partea utilă. Cadrele existente ([[tpack|cunoașterea tehnologic-pedagogică de conținut]], [[samr-model|SAMR]]) și standardele pentru educatori (ISTE, UNESCO, DigCompEdu) vizează profesorii din [[k-12|învățământul preuniversitar]] sau acoperă doar dimensiunea de predare.
 
 Pentru un specialist în dezvoltarea cadrelor didactice, asta reformulează cererea. Un departament care cere un atelier despre IA pentru instructorii săi cere despre unul dintre șase roluri. Coordonatorii aceluiași departament iau decizii la nivel de program, cercetătorii lui scriu cu aceste instrumente, iar liderii lui aprobă achiziții. O singură sesiune nu le poate servi pe toate, iar prefăcându-te altfel ajungi la un program cu prezență mare și fără nicio schimbare în practică.
 

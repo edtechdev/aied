@@ -21,6 +21,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [social-sciences-education, humanities-education, ai-literacy, assessment-validity, feedback, self-efficacy, student-ai-interaction]
 connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses]
+connected_resources: [integrating-generative-ai-in-psychology-courses]
 ---
 
 *これは英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -71,7 +72,7 @@ connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudi
 
 知識と判断: [[mental-health-literacy-students-llms-2026|Richterら]]は150人の心理学学生に30のメンタルヘルスに関する記述を分類させ、4つのLLMによる各80回の実行結果と比較した。[[reed-ai-literacy-ethical-judgment-scenarios-2026|Reedら]]は531人の学部生に6つのヴィネットを用いて、[[ai-literacy|AIリテラシー]]が応用的な倫理的判断を予測するかを検証した。
 
-傾向: [[critical-genai-use-predictors|Hefter、Paaßen、Berthold]]は、批判的な生成AI使用が、[[self-report-measures|自己報告]]と客観テストの両方で測定された知識によって予測されることを見出した。残りは認識論的志向と知的価値観が担っていた。[[hu-psychological-predictors-continued-chatgpt-use-2026|Hu]]は、継続使用が[[trust]]と学業[[self-efficacy|自己効力感]]によって媒介され、[[anxiety-and-stress|AI不安]]がその最初の経路を弱めることを見出した。[[hawkins-feedback-literacy-ai-essay-writing|Hawkinsら]]は、AI支援ライティングの模擬課題において、フィードバック・リテラシーがエッセイ成績の唯一有意な予測因子(β = 0.46)であることを見出した。
+傾向: [[critical-genai-use-predictors|Hefter、Paaßen、Berthold]]は、批判的な生成AI使用が、[[self-report-measures|自己報告]]と客観テストの両方で測定された知識によって予測されることを見出した。残りは認識論的志向と知的価値観が担っていた。[[hu-psychological-predictors-continued-chatgpt-use-2026|Hu]]は、継続使用が[[trust|信頼（Trust）]]と学業[[self-efficacy|自己効力感]]によって媒介され、[[anxiety-and-stress|AI不安]]がその最初の経路を弱めることを見出した。[[hawkins-feedback-literacy-ai-essay-writing|Hawkinsら]]は、AI支援ライティングの模擬課題において、フィードバック・リテラシーがエッセイ成績の唯一有意な予測因子(β = 0.46)であることを見出した。
 
 使用: [[burke-ai-proliferation-college-students-replication-2026|Burkeら]]は5大学の学部生991人を調査し、大学生の使用率が81%であること、最も一般的な用途としてライティングに代わって学習が挙がることを見出した。一方で、AI使用を不正行為とみなす学生の30.2%がそれでも使用していた。
 
@@ -83,9 +84,9 @@ connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudi
 
 [[cognitive-offloading|認知的オフローディング]]は、努力を取り除くツールは学習もともに取り除くと言う。[[productive-failure|生産的失敗]]は、答えの前の苦労こそが指導の生じる場であると言う。[[scaffolding|スキャフォールディング]]は、支援は単に与えるのではなく、計画して与え、引き揚げなければならないと言う。ある研究はこれら3つすべてを引用しながら、そのどれをも満たさないツールを設計することができる。だからこそ理論は序論ではなく方法の節に属するのである。
 
-ここで最も頻出する枠組みは個人認知系のものである:[[self-regulated-learning|自己調整学習]]と[[metacognition]]、自己効力感、動機づけについては[[self-determination-theory|自己決定理論]]、そして[[feedback]]はその[[feedback-literacy|リテラシー]]という変種を通じて。前節の研究はこのパターンの典型である:それぞれがこの系列から構成概念を1つ取り出し、それをメカニズムとして測定し、経路がどちら向きに走っているかを報告する。Akkurtは例外であり、より興味深い例である:訓練生が命題を習得するのではなく実践をリハーサルする、[[situated-learning|状況的]]なデザインである。
+ここで最も頻出する枠組みは個人認知系のものである:[[self-regulated-learning|自己調整学習]]と[[metacognition|メタ認知]]、自己効力感、動機づけについては[[self-determination-theory|自己決定理論]]、そして[[feedback|フィードバック]]はその[[feedback-literacy|リテラシー]]という変種を通じて。前節の研究はこのパターンの典型である:それぞれがこの系列から構成概念を1つ取り出し、それをメカニズムとして測定し、経路がどちら向きに走っているかを報告する。Akkurtは例外であり、より興味深い例である:訓練生が命題を習得するのではなく実践をリハーサルする、[[situated-learning|状況的]]なデザインである。
 
-2つの限界を述べておく価値がある。理論は通常、枠組みとして輸入され、競合する理論と対照して検証されることは稀である。これは[[theory-development-aied|AI教育における理論開発]]が記録している弱みである。そして個人を分析単位とすることは争われている:[[sociocultural-learning|社会文化的]]な説明や[[activity-theory-aied|活動理論]]の説明は、[[distributed-cognition|分散認知]]とともに、学習を頭の中ではなくその場に位置づける。それはチャットボットが何をしているのかを変える。[[learning-theories|学習理論]]にはその地図が、[[cognitive-psychology]]にはこれらの研究の大半が前提とする仕組みがある。
+2つの限界を述べておく価値がある。理論は通常、枠組みとして輸入され、競合する理論と対照して検証されることは稀である。これは[[theory-development-aied|AI教育における理論開発]]が記録している弱みである。そして個人を分析単位とすることは争われている:[[sociocultural-learning|社会文化的]]な説明や[[activity-theory-aied|活動理論]]の説明は、[[distributed-cognition|分散認知]]とともに、学習を頭の中ではなくその場に位置づける。それはチャットボットが何をしているのかを変える。[[learning-theories|学習理論]]にはその地図が、[[cognitive-psychology|認知心理学]]にはこれらの研究の大半が前提とする仕組みがある。
 
 論文が「スキャフォールディング」や「批判的思考」と言うとき、どの理論の版を意味しているのかを問うこと。その語は理論ごとに異なる仕事をしている。
 

@@ -78,7 +78,7 @@ Die Empfehlungen sind prozedural: klare und umfassende Leitlinien unabhängig vo
 
 Drei Dinge machen rechtswissenschaftliche Bildung zu mehr als nur einem weiteren Fachbereich.
 
-Die Fallmethode ist ein Mitglied der breiteren Familie [[case-based-learning]]; jene Seite unterscheidet vorbereitete Fälle und Falldiskussion von problembasierter Erkundung und Simulation.
+Die Fallmethode ist ein Mitglied der breiteren Familie [[case-based-learning|Fallbasiertes Lernen]]; jene Seite unterscheidet vorbereitete Fälle und Falldiskussion von problembasierter Erkundung und Simulation.
 
 **Assessmentvalidität ist von professioneller Kompetenz untrennbar.** [[cognitive-offloading|Überabhängigkeit]] während der Law School wird befürchtet, Absolventinnen und Absolventen unvorbereitet für Arbeit zu hinterlassen, die unabhängige Rechtsanalyse und Advocacy verlangt, und Benoten, das flüssige Ausgabe belohnt, kann das Verständnis einer lernenden Person nicht von dem eines Modells unterscheiden. Die [[assessment-validity|Validitäts]]frage ist daher nicht akademisch.
 

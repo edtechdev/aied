@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [business-education, generative-ai, ai-literacy, student-experience, higher-ed, critical-thinking, ethics, trust, cognitive-offloading, self-determination-theory, research-methods-aied, student-modeling, framing-ai-use-for-students]
-connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, high-school-genai-acceptance-tam-physics-2026, dai-genai-frenemy-teaching-autonomy-2026, akbaba-nursing-ai-experiences-tam-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, tian-genai-learning-adoption-pathways-2026, lee-wu-gender-motivation-genai-achievement-2026, alrahmi-org-drivers-ai-adoption-he-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ai-anxiety-strategic-regulation-writing-2026, genai-reliance-types-scale, llm-reliance-types-undergrad, acceptance-ai-english-tools-2026, genai-chatgpt-adoption-ethics-students-2026, mathematics-teachers-chatbot-motivation-2026, pre-service-science-teachers-ai-perceptions-2026, chen-preservice-teachers-chatgpt-lpa-2026, teo-ai-adoption-tertiary-meta-analysis-2026, determinants-chatgpt-use-higher-education-2026, jacome-vasconez-chatgpt-adoption-xai-2026, xai-teachers-trust-edtech-recommendations-2026, age-tiered-ai-literacy-guidebooks-2026, risk-perception-genai-perceived-benefits-2026, capability-decision-model-teacher-readiness-2026, teachers-ai-belief-profiles-talis-2024-2026, genai-learning-procrastination-planned-behavior-2026, kim-overtrust-ai-literacy-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, zhang-ai-enhanced-systems-adoption-ann-nca-2026, pinedo-genai-adoption-marketing-students-2026, stalboerger-faculty-perceptions-2026, reding-discussion-boards-tam-ai-analytics-2026, ai-conversational-interfaces-information-seeking-2026]
+connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, high-school-genai-acceptance-tam-physics-2026, dai-genai-frenemy-teaching-autonomy-2026, akbaba-nursing-ai-experiences-tam-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, tian-genai-learning-adoption-pathways-2026, lee-wu-gender-motivation-genai-achievement-2026, alrahmi-org-drivers-ai-adoption-he-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ai-anxiety-strategic-regulation-writing-2026, genai-reliance-types-scale, llm-reliance-types-undergrad, acceptance-ai-english-tools-2026, genai-chatgpt-adoption-ethics-students-2026, mathematics-teachers-chatbot-motivation-2026, pre-service-science-teachers-ai-perceptions-2026, chen-preservice-teachers-chatgpt-lpa-2026, teo-ai-adoption-tertiary-meta-analysis-2026, determinants-chatgpt-use-higher-education-2026, jacome-vasconez-chatgpt-adoption-xai-2026, xai-teachers-trust-edtech-recommendations-2026, age-tiered-ai-literacy-guidebooks-2026, risk-perception-genai-perceived-benefits-2026, capability-decision-model-teacher-readiness-2026, teachers-ai-belief-profiles-talis-2024-2026, genai-learning-procrastination-planned-behavior-2026, kim-overtrust-ai-literacy-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, zhang-ai-enhanced-systems-adoption-ann-nca-2026, pinedo-genai-adoption-marketing-students-2026, stalboerger-faculty-perceptions-2026, reding-discussion-boards-tam-ai-analytics-2026, ai-conversational-interfaces-information-seeking-2026, emadeldeen-ai-intention-business-tam-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -48,7 +48,7 @@ connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, high-school-genai-ac
 ## 模型家族
 
 ### 技术接受模型（TAM）
-Davis（1989）提出的 TAM 通过两个核心信念解释采纳——**感知有用性（PU）**和**感知易用性（PEOU）**——它们塑造用户的**态度（ATT）**，再影响**行为意向（BI）**，最终影响实际使用。植根于信息系统理论（改编自理性行为理论），TAM 已成为教育中[[generative-ai|GenAI]]采纳的主导框架。在教育 GenAI 研究中，它常与[[ai-literacy]]、[[trust]]、社会影响、[[self-determination-theory|自我决定]]和**批判性使用**结合扩展，以捕捉超出简单采用的采纳复杂性。
+Davis（1989）提出的 TAM 通过两个核心信念解释采纳——**感知有用性（PU）**和**感知易用性（PEOU）**——它们塑造用户的**态度（ATT）**，再影响**行为意向（BI）**，最终影响实际使用。植根于信息系统理论（改编自理性行为理论），TAM 已成为教育中[[generative-ai|GenAI]]采纳的主导框架。在教育 GenAI 研究中，它常与[[ai-literacy|AI 素养]]、[[trust|信任]]、社会影响、[[self-determination-theory|自我决定]]和**批判性使用**结合扩展，以捕捉超出简单采用的采纳复杂性。
 
 ### UTAUT / UTAUT2 / UTAUT3
 **技术接受与使用统一理论**把 TAM 与八种先前的模型整合为四个核心决定因素——绩效期望、努力期望、社会影响和便利条件（UTAUT2 增加了享乐动机、价格价值和习惯；UTAUT3 增加了个人创新性）。UTAUT 被应用于教师和学生群体：[[mathematics-teachers-chatbot-motivation-2026|奥地利中学数学教师]]（448 位教师，UTAUT）、[[pre-service-science-teachers-ai-perceptions-2026|加纳的职前科学教师]]（UTAUT + TPB）以及[[tian-genai-learning-adoption-pathways-2026|莱索托的学生]]（UTAUT3 + ARCS，使用 PLS-SEM 与 fsQCA）。[[jacome-vasconez-chatgpt-adoption-xai-2026|Jácome-Vásconez 等人]]为 522 名大学生扩展了 UTAUT2，加入可解释 AI（Random Forest、SHAP、NCA、IPMA、K-Means），发现**习惯**是 ChatGPT 使用意图的最强预测因子，并表明**努力期望是必要条件而非线性驱动因素**——这一结果只有在 XAI 补充回归分析时才可见。
@@ -68,7 +68,7 @@ Rogers 的 DOI 理论把采纳解释为一个社会过程，创新随时间在�
 在学生层面，[[gocyla-genai-adoption-diffusion-2026|Gocyła 与 Strzelecki（2026）]]发现相对优势、兼容性、简单性与可观察性预测使用 GenAI 的意向，解释了 48.7% 的方差，而可试用性则不预测（f² = 0.001）：免费获取或许使试用成为一种基线预期，而非差异化因素。
 
 ### 技术—组织—环境（TOE）
-TOE 把采纳框定为受技术、组织和环境情境塑造——作为个体层面 TAM/UTAUT 的补充，用于研究机构采纳（见[[alrahmi-org-drivers-ai-adoption-he-2026]]）。
+TOE 把采纳框定为受技术、组织和环境情境塑造——作为个体层面 TAM/UTAUT 的补充，用于研究机构采纳（见[[alrahmi-org-drivers-ai-adoption-he-2026|Al-Rahmi (2026)]]）。
 
 ## 应用
 
@@ -79,14 +79,14 @@ TOE 把采纳框定为受技术、组织和环境情境塑造——作为个体�
 - **以人为中心的画像：**不同于以变量为中心的模型，[[saihi-ahmed-genai-adoption-personas-higher-ed-2026|Saihi & Ahmed]]对 GenAI 采纳画像进行聚类，而[[chen-preservice-teachers-chatgpt-lpa-2026|Chen 等人]]用[[latent-profile-analysis|潜在剖面分析]]在师范生中识别出四种 ChatGPT 接纳画像——显示出该领域已超越单一模型、线性解释的做法。
 - **跨文化验证：**[[motivation-shape-future-education-ai-switzerland-china|Martínez-Moreno 等人]]在瑞士与中国之间跨文化验证了与采纳相关的动机构念。
 
-- **期望中介之外的知识中介：** [[isbulan-ai-self-efficacy-acceptance-literacy-2026]] 在土耳其 622 名本科生中把[[ai-literacy|AI 素养]]置于[[self-efficacy|AI 自我效能]]与接纳之间。间接路径显著（B = 0.15，95% CI [0.12, 0.19]），并保留了完整的直接路径（B = 0.43，R² = 0.29）；接纳与[[anxiety-and-stress|AI 焦虑]]也呈弱负相关（B = -0.34，R² = 0.05）。下文的[[trust-calibration|过度信任]]研究把信心经由绩效期望传递，而这项研究把它经由学生对该技术的了解传递。
+- **期望中介之外的知识中介：** [[isbulan-ai-self-efficacy-acceptance-literacy-2026|Uysal and Ergene (2026)]] 在土耳其 622 名本科生中把[[ai-literacy|AI 素养]]置于[[self-efficacy|AI 自我效能]]与接纳之间。间接路径显著（B = 0.15，95% CI [0.12, 0.19]），并保留了完整的直接路径（B = 0.43，R² = 0.29）；接纳与[[anxiety-and-stress|AI 焦虑]]也呈弱负相关（B = -0.34，R² = 0.05）。下文的[[trust-calibration|过度信任]]研究把信心经由绩效期望传递，而这项研究把它经由学生对该技术的了解传递。
 
-- **心理相关因素：**[[acceptance-ai-english-tools-2026|Wu 等人]]基于 TAM，把动机、[[self-efficacy]]、焦虑和风险感知与对 AI 辅助英语学习的接纳联系起来。
-- **[[regulation|调节]]能力批评：**[[ai-anxiety-strategic-regulation-writing-2026|Kim]]主张，以采纳为中心的 TAM 模型把使用视为稳定决定，而有效的 AI 使用是持续的判断、修改与选择性吸收过程——把[[ai-literacy]]重新框定为调节能力和[[critical-thinking]]，而非接纳。
+- **心理相关因素：**[[acceptance-ai-english-tools-2026|Wu 等人]]基于 TAM，把动机、[[self-efficacy|自我效能]]、焦虑和风险感知与对 AI 辅助英语学习的接纳联系起来。
+- **[[regulation|调节]]能力批评：**[[ai-anxiety-strategic-regulation-writing-2026|Kim]]主张，以采纳为中心的 TAM 模型把使用视为稳定决定，而有效的 AI 使用是持续的判断、修改与选择性吸收过程——把[[ai-literacy|AI 素养]]重新框定为调节能力和[[critical-thinking|批判性思维]]，而非接纳。
 
 把[[tpack|TPACK]]家族的能力与计划行为理论等信念框架并列为平行预测因子，会招致构念重叠，并使能力、态度和控制之间的因果顺序悬而未决；能力—决策模型则把 AI-TPACK 能力置于态度与感知行为控制的上游（[[capability-decision-model-teacher-readiness-2026|Mnguni（2026）]]）。
 
-- **ChatGPT 采纳的机器学习决定因素：**一项探索性机器学习方法考察了学生的感知与人口学特征如何关联到其学术性 ChatGPT 使用意向，用 SHAP 分析识别关键的学习相关构念——以教育意义优先于算法性能最大化（[[determinants-chatgpt-use-higher-education-2026]]）。
+- **ChatGPT 采纳的机器学习决定因素：**一项探索性机器学习方法考察了学生的感知与人口学特征如何关联到其学术性 ChatGPT 使用意向，用 SHAP 分析识别关键的学习相关构念——以教育意义优先于算法性能最大化（[[determinants-chatgpt-use-higher-education-2026|Verma and Kumar (2026)]]）。
 
 - **[[explainable-ai|可解释性]]与领域相关性作为教师接纳的杠杆：**把自动化信任理论改造用于教师对 AI 推荐的接纳，[[xai-teachers-trust-edtech-recommendations-2026|Feldman-Maggor 等人（2025）]]发现，可理解性（由可解释 AI 提升）与对一个 AI 分组工具的信任和接纳都正相关，且[[curriculum-design|课程]]语言中的领域驱动解释在所有三项指标上都胜过数据驱动的特征重要性解释。接纳还受到[[pedagogy|教学]]契合度与减负潜力的驱动——这些情境因素超出了标准 TAM/UTAUT 构念很少捕捉的范围，强化了用语境和可解释性扩展采纳模型的理由。
 - **在教学材料层面测量的接纳（2026）。**[[age-tiered-ai-literacy-guidebooks-2026|Wang, Chuang and Wu（2026）]]为两套面向不同年龄段的 AI 素养指南书操作化了绩效期望、努力期望、感知趣味性和行为意向，被试为 794 名[[k-12]]学生和 37 位教师，用分样本 EFA 与 CFA 验证了四因子结构，并支持跨 9-12 岁和 13-18 岁版本的测量等价性。年轻学习者在全部四个构念上报告更高水平，而趣味性在两个群体中都是意向最强的相关因素——在年轻组中，标准化的趣味性到意向系数超过 1.00，两个构念之间的 HTMT 为 .950。作者把这解读为构念重叠与可能的抑制，而非巨大效应，并提醒：把接纳量表施加于材料时，可能产出经验上纠缠在一起的因子，使结构解释复杂化。
@@ -95,7 +95,7 @@ TOE 把采纳框定为受技术、组织和环境情境塑造——作为个体�
 
 ## 局限与扩展
 
-TAM 的认知取向也未能充分捕捉 AI 使用中的情绪与关系维度。一项针对护生和护理教师的[[akbaba-nursing-ai-experiences-tam-2026|质性研究]]发现，除了四种经典 TAM 构念之外，参与者——主要是学生——把 AI 描述为心理社会支持的来源：压力中的情绪慰藉，以及一个供反思的保密空间。这把感知有用性扩展到高压力[[professional-training|专业训练]]中的[[well-being]]，提示采纳模型应当关注情感与社会心理因素，而不只是工具性效用。
+TAM 的认知取向也未能充分捕捉 AI 使用中的情绪与关系维度。一项针对护生和护理教师的[[akbaba-nursing-ai-experiences-tam-2026|质性研究]]发现，除了四种经典 TAM 构念之外，参与者——主要是学生——把 AI 描述为心理社会支持的来源：压力中的情绪慰藉，以及一个供反思的保密空间。这把感知有用性扩展到高压力[[professional-training|专业训练]]中的[[well-being|幸福感（Well-Being）]]，提示采纳模型应当关注情感与社会心理因素，而不只是工具性效用。
 
 **[[agency|自主性]]感知与风险规避作为工具特定的扩展。** 一项对 27 个国家和地区 287 位有 GenAI 经验的教师的[[mixed-methods-research|混合方法]]调查（[[dai-genai-frenemy-teaching-autonomy-2026|Dai 等人（2026）]]）朝模型家族几乎未曾触及的方向扩展 TAM：工具自身的被感知*自主性*。在经典构念之外加入被感知的人工自主性（教师相信 GenAI 能多独立地执行一项被指派的指令性任务）和风险规避之后，他们精炼后的结构模型解释了行为意向 79.8% 的方差（χ²(97) = 202.597, CFI =.963, TLI =.954, RMSEA =.062, SRMR =.041），其中感知有用性再次占主导（PU → BI β =.832, p <.001）、易用性滋养有用性（PEU → PU β =.479）。有启发性的结果是那些迂回之处。人工自主性并不直接作用于意向（β =.026, ns），而是经由有用性起作用（AA → PU β =.188, p <.001；间接 AA → PU → BI =.156, 95% CI [.082,.240]）——把 GenAI 看得更有能力的教师，觉得它更有用，而不是更值得立即采用。风险规避降低了意向（RA → BI β = −.163, p <.001）却没有降低感知有用性（RA → PU ns），因为教师的关切集中在*学生的*使用上——作弊与[[academic-integrity|诚信]]、被削弱的基础知识和高阶思维、[[hallucination-risk|幻觉]]、人际互动减少，以及伦理、法律和[[equity-in-ai-education|公平]]风险——而不是他们自己的使用。易用性总体不显著（PEU → BI β =.068），但在 225 位真正在教学里用过 AI 的教师中显著（β =.138, p <.05），这是"努力只有在真实遭遇之后才被登记"的熟悉模式；态度因与意向的相关（r =.929）突破了区分效度而不得不剔除。教师们把 GenAI 置于半自主水平（130 人在 Level 2"教师协助"；94 人在 Level 3"部分……"；另有 Level 6），并坚持采纳决定要逐一按个案作出。TAM 依然很好地预测意向，但面向教师的 AI 中，真正起作用的构念是工具特定的：工具显得多自主，风险又附着在谁的使用上。作者的"亦敌亦友（frenemy）"标签——作为支持工具受重视，作为自主代理被怀疑——正是上面编目的学生侧扩展的教师侧对应物。
 

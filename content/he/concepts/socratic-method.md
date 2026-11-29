@@ -29,12 +29,12 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, scaffolding, intelligent-tutoring, learning-analytics, stem-education, student-modeling, student-experience, agentic-ai, metacognition, knowledge-tracing, adaptive-learning, generative-ai, cognitive-offloading, self-regulated-learning, formative-assessment, ai-literacy, agency, critical-thinking, pedagogy, productive-failure]
-connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-standardized-patient-scaffolding-medical-2026, hashmi-socratic-physics-chatbot-2025, ai-agents-constructive-conflict-design-education-2026, syal-multimodal-dialogue-stem-2026, retrieval-augmented-tutoring-algorithm-kite, genai-performance-vs-learning, embodied-inquiry-ai-facilitator-physics-2026, prober-ai-inquiry-writing, generative-ai-guardrails-harm-learning, stanford-evidence-base-ai-k12-2026, puech-pedagogical-steering-llm-productive-failure-2025, wang-safety-gap-productive-struggle-2026, rhaimi-productivemath-2025, lukesova-clue-before-correction-2026, socratic-nuclear-ai-learning, lftutor-logical-fallacy-education-2026, guardrails-ai-teaching-assistants-programming-2026, genai-socratic-tutor-biology-argumentation-2026, etq-ai-conversational-teacher-training-2026, socratic-probing-agent-physics-cave-detection-2026, jackson-ai-chatbots-learning-assistants-cs-2026]
+connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-standardized-patient-scaffolding-medical-2026, hashmi-socratic-physics-chatbot-2025, ai-agents-constructive-conflict-design-education-2026, syal-multimodal-dialogue-stem-2026, retrieval-augmented-tutoring-algorithm-kite, genai-performance-vs-learning, embodied-inquiry-ai-facilitator-physics-2026, prober-ai-inquiry-writing, generative-ai-guardrails-harm-learning, stanford-evidence-base-ai-k12-2026, puech-pedagogical-steering-llm-productive-failure-2025, wang-safety-gap-productive-struggle-2026, rhaimi-productivemath-2025, lukesova-clue-before-correction-2026, socratic-nuclear-ai-learning, lftutor-logical-fallacy-education-2026, guardrails-ai-teaching-assistants-programming-2026, genai-socratic-tutor-biology-argumentation-2026, etq-ai-conversational-teacher-training-2026, socratic-probing-agent-physics-cave-detection-2026, jackson-ai-chatbots-learning-assistants-cs-2026, mikaelyan-socratic-challenger-2026]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
 
-> **השיטה הסוקרטית** — גישה [[pedagogy|פדגוגית]] המשורשרת בשאלה מונחית ובדו-שיח ולא בהוראה ישירה, שנמצאת כיום בתהליך של הסבה למערכות חונכות מבוססות בינה מלאכותית יוצרת. ב[[ai-education|בינה מלאכותית בחינוך]], השיטה הסוקרטית מופעלת באמצעות מודלים לשוניים גדולים ששואלים שאלות חוקרות, בפיגום להיגיון, ומנעים תשובות ישירות — במטרה לקדם הבנה עמוקה יותר ו[[desirable-difficulties|מאבק פרודוקטיבי]] במקום חיפוש תשובות.([[hashmi-socratic-physics-chatbot-2025]])([[favero-critical-ai-tutors-empower-enslave-2025]])
+> **השיטה הסוקרטית** — גישה [[pedagogy|פדגוגית]] המשורשרת בשאלה מונחית ובדו-שיח ולא בהוראה ישירה, שנמצאת כיום בתהליך של הסבה למערכות חונכות מבוססות בינה מלאכותית יוצרת. ב[[ai-education|בינה מלאכותית בחינוך]], השיטה הסוקרטית מופעלת באמצעות מודלים לשוניים גדולים ששואלים שאלות חוקרות, בפיגום להיגיון, ומנעים תשובות ישירות — במטרה לקדם הבנה עמוקה יותר ו[[desirable-difficulties|מאבק פרודוקטיבי]] במקום חיפוש תשובות.([[hashmi-socratic-physics-chatbot-2025|Hashmi, 2025]])([[favero-critical-ai-tutors-empower-enslave-2025|Favero, 2025]])
 
 ## שאלות למחשבה
 
@@ -46,7 +46,7 @@ connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-s
 
 ## מבוא
 
-השיטה הסוקרטית היא אחת הטכניקות הפדגוגיות העתיקות ביותר — שמקורה בסוקרטס באתונה העתיקה — והיא מצאה רלוונטיות חדשה בעידן של [[generative-ai|בינה מלאכותית יוצרת]]. ב[[research-methods-aied|מחקר]] חינוכי בתחום הבינה המלאכותית, השיטה הסוקרטית מתייחסת למערכות בינה מלאכותית שמייחסות ללומדים דרך דו-שיח מונחה, ומציבות שאלות שמובילות את התלמידים לגלות תשובות במקום לספק אותן ישירות. שאילת שאלות מובנות במקום מתן תשובות היא אחד הפיגומים הפדגוגיים החזקים ביותר ללמידה עמוקה; כאשר היא מתבצעת באופן אוטומטי באמצעות בינה מלאכותית, היא מייצרת תגמולי חשיבה הניתנים למדידה אך מחייבת גם כיול קפדני כדי להימנע מתסכול של לומדים או מפניית חונכות אנושית.([[hashmi-socratic-physics-chatbot-2025]])([[favero-critical-ai-tutors-empower-enslave-2025]])
+השיטה הסוקרטית היא אחת הטכניקות הפדגוגיות העתיקות ביותר — שמקורה בסוקרטס באתונה העתיקה — והיא מצאה רלוונטיות חדשה בעידן של [[generative-ai|בינה מלאכותית יוצרת]]. ב[[research-methods-aied|מחקר]] חינוכי בתחום הבינה המלאכותית, השיטה הסוקרטית מתייחסת למערכות בינה מלאכותית שמייחסות ללומדים דרך דו-שיח מונחה, ומציבות שאלות שמובילות את התלמידים לגלות תשובות במקום לספק אותן ישירות. שאילת שאלות מובנות במקום מתן תשובות היא אחד הפיגומים הפדגוגיים החזקים ביותר ללמידה עמוקה; כאשר היא מתבצעת באופן אוטומטי באמצעות בינה מלאכותית, היא מייצרת תגמולי חשיבה הניתנים למדידה אך מחייבת גם כיול קפדני כדי להימנע מתסכול של לומדים או מפניית חונכות אנושית.([[hashmi-socratic-physics-chatbot-2025|Hashmi, 2025]])([[favero-critical-ai-tutors-empower-enslave-2025|Favero, 2025]])
 
 משוב סוקרטי ומשוב מנחה הניעו דברים שונים: משוב סוקרטי העלה את ניטור ההבנה ואת ההתמצאות במשימה, משוב מנחה קיבל ציונים גבוהים יותר בעדיפות נתינת תכונות חיוניות, ורק תנאי המנחה הרוויח מסוכן מותאם-אישית ([[agent-type-feedback-style-self-directed-learning-2026|Han et al. (2026)]]).
 
@@ -101,11 +101,11 @@ connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-s
 
 ## מחקר במאגר הידע
 
-**[[hashmi-socratic-physics-chatbot-2025|צ'אטבוט הפיזיקה הסוקרטי]]** מספק ראיה אמפירית לכך שהשיטה הסוקרטית ניתנת להפעלה באמצעות בינה מלאכותית יוצרת בקנה מידה, ומשמש בו-זמנית ככלי [[teacher-role|הוראה]] וכמכשיר איסוף נתונים עבור [[learning-analytics]]. בשונה ממערכות סוקרטיות מבוססות-כללים של העבר, גישות מבוססות [[llm]] מסוגלות להתאים רצפי שאלות באופן דינמי על סמך תשובות התלמיד.
+**[[hashmi-socratic-physics-chatbot-2025|צ'אטבוט הפיזיקה הסוקרטי]]** מספק ראיה אמפירית לכך שהשיטה הסוקרטית ניתנת להפעלה באמצעות בינה מלאכותית יוצרת בקנה מידה, ומשמש בו-זמנית ככלי [[teacher-role|הוראה]] וכמכשיר איסוף נתונים עבור [[learning-analytics|אנליטיקת למידה]]. בשונה ממערכות סוקרטיות מבוססות-כללים של העבר, גישות מבוססות [[llm|מודלי שפה גדולים]] מסוגלות להתאים רצפי שאלות באופן דינמי על סמך תשובות התלמיד.
 
-**[[ai-agents-constructive-conflict-design-education-2026|סוכני בינה מלאכותית אדברסריאליים]]** מפעילים קונפליקט קונסטרוקטיבי — וריאנט סוקרטי — [[prompt-engineering|בווית]] מעצבים מתחילים לבחון מחדש את ההנחות שלהם, דבר שמוביל ליותר איטרציות עיצוב ולעבודה סופית מדורגת גבוה יותר. הדבר מקשר שאלה סוקרטית ל[[design-thinking]] ול[[critical-thinking]].
+**[[ai-agents-constructive-conflict-design-education-2026|סוכני בינה מלאכותית אדברסריאליים]]** מפעילים קונפליקט קונסטרוקטיבי — וריאנט סוקרטי — [[prompt-engineering|בווית]] מעצבים מתחילים לבחון מחדש את ההנחות שלהם, דבר שמוביל ליותר איטרציות עיצוב ולעבודה סופית מדורגת גבוה יותר. הדבר מקשר שאלה סוקרטית ל[[design-thinking|חשיבה עיצובית]] ול[[critical-thinking|חשיבה ביקורתית]].
 
-**[[syal-multimodal-dialogue-stem-2026|מערכות דו-שיח רב-מודאליות]]** מרחיבות חונכות סוקרטית לתחומים חזותיים, באמצעות פרוטוקול התערבות ללא אימון מחדש שמבקש מהמודלים לתאר, להסיק ולתקן את עצמם — [[multimodal]] פיגום סוקרטי.
+**[[syal-multimodal-dialogue-stem-2026|מערכות דו-שיח רב-מודאליות]]** מרחיבות חונכות סוקרטית לתחומים חזותיים, באמצעות פרוטוקול התערבות ללא אימון מחדש שמבקש מהמודלים לתאר, להסיק ולתקן את עצמם — [[multimodal|בינה מלאכותית רב-מודאלית]] פיגום סוקרטי.
 
 **[[retrieval-augmented-tutoring-algorithm-kite|חונכות מוגברת-אחזור]]** מפעילה עקרונות סוקרטיים באמצעות אחזור, ומעגנת כל תשובה בתוכן קורס סמכותי במקום להסתמך רק על הידע הפרמטרי של המודל — ומטפלת בפער שאיכות פדגוגית בלבד אינה מספיקה בלי נאמנות תוכן.
 
@@ -117,11 +117,11 @@ connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-s
 
 ## סוכנות ושימוש ביקורתי
 
-Favero et al. (2025) מזהירים שאפילו בינה מלאכותית סוקרטית יכולה לפגוע ב[[agency]] אם תלמידים הופכים תלויים במבנה השאלה במקום להפנים אותו. המטרה אינה פיגום סוקרטי קבוע אלא **העברה בפיגום** — בסופו של דבר התלמידים הופכים סוקרטיים בעצמם.
+Favero et al. (2025) מזהירים שאפילו בינה מלאכותית סוקרטית יכולה לפגוע ב[[agency|סוכנות הלומד]] אם תלמידים הופכים תלויים במבנה השאלה במקום להפנים אותו. המטרה אינה פיגום סוקרטי קבוע אלא **העברה בפיגום** — בסופו של דבר התלמידים הופכים סוקרטיים בעצמם.
 
 ## קשרים למושגים אחרים
 
-השיטה הסוקרטית קשורה באופן הדוק ל[[scaffolding]] (מתן בדיוק מספיק תמיכה), למאבק-פרודוקטיבי (מתן לתלמידים להתמודד עם קושי), ול[[intelligent-tutoring]] (מיון שאלות אדפטיבי). היא מתנגדת ל[[cognitive-offloading|הסתמכות מופרזת]] — תלמידים שמקבלים תשובות ישירות עשויים לעקוף את הלמידה, בעוד הנחיה סוקרטית שומרת על מעורבות קוגניטיבית. היא תומכת ב[[self-regulated-learning]] וב[[metacognition|מטאקוגניציה]] על ידי הפיכת ההיגיון לנראה, ומתחברת ל[[formative-assessment]] כאשר היא משמשת לחקירת הבנה בזמן אמת.
+השיטה הסוקרטית קשורה באופן הדוק ל[[scaffolding|פיגום]] (מתן בדיוק מספיק תמיכה), למאבק-פרודוקטיבי (מתן לתלמידים להתמודד עם קושי), ול[[intelligent-tutoring|חונך אינטליגנטי]] (מיון שאלות אדפטיבי). היא מתנגדת ל[[cognitive-offloading|הסתמכות מופרזת]] — תלמידים שמקבלים תשובות ישירות עשויים לעקוף את הלמידה, בעוד הנחיה סוקרטית שומרת על מעורבות קוגניטיבית. היא תומכת ב[[self-regulated-learning|למידה עצמית מוסדרת]] וב[[metacognition|מטאקוגניציה]] על ידי הפיכת ההיגיון לנראה, ומתחברת ל[[formative-assessment|הערכה עיצובית]] כאשר היא משמשת לחקירת הבנה בזמן אמת.
 
 ## שאלות פתוחות
 

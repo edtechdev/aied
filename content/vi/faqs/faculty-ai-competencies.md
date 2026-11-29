@@ -2,14 +2,15 @@
 title: "Giảng viên cần những năng lực gì về AI?"
 created: "2026-08-25T09:20:00-04:00"
 connected_faqs: [faculty-development-ai, ai-save-instructor-time, top-10-findings-ai-education-instructors]
+connected_podcasts: [orchestrators-not-sages]
 weight: 70
 foundations: [ai-literacy, educational-development, teacher-role, teacher-ai-competency]
 audience: [faculty developers, instructors]
 level: [adult learning]
-updated: "2026-11-15T16:01:50-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 translation_of: faqs/faculty-ai-competencies
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-28T19:00:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -60,11 +61,11 @@ Một khảo sát thậm chí có thể bị dự đoán quá tốt. [[moreira-c
 
 Nghiên cứu về quy trình [[agentic-ai|đa tác tử]] của giáo viên thêm một lý do thứ hai để kiểm tra thay vì hỏi: tư duy hệ thống, niềm tin sư phạm và [[self-efficacy|sự tự tin]] tương tác với nhau trong việc tích hợp AI, nên cùng một phiên đáp xuống hai giảng viên có cùng nền môn học theo hai cách khác nhau. Điều đó lập luận cho việc lập trình khác biệt hóa, và chống lại buổi tập huấn công cụ một cỡ cho tất cả mà phần lớn các cơ sở đang chạy.
 
-Phiên bản rẻ của việc đánh giá năng lực thực hiện là một nhiệm vụ, không phải một công cụ đo. Hãy yêu cầu mỗi người tham gia mang tới một bài tập, sửa nó với mô hình trong phiên, rồi bảo vệ bản sửa đó trước một đồng nghiệp: cái gì đã thay đổi, giờ nó đánh giá cái gì, sinh viên không còn được chấm điểm về cái gì nữa. Việc đó mất hai mươi phút và nói với bạn nhiều hơn bất kỳ thang đánh giá cuối ngày nào.
+Phiên bản rẻ của việc đánh giá năng lực thực hiện là một nhiệm vụ, không phải một công cụ đo. Hãy yêu cầu mỗi người tham gia mang tới một bài tập, sửa nó với mô hình trong phiên, rồi bảo vệ bản sửa đó trước một đồng nghiệp: cái gì đã thay đổi, giờ nó đánh giá cái gì, sinh viên không còn được chấm điểm về cái gì nữa. Việc đó mất hai mươi phút và nói với bạn nhiều hơn bất kỳ thang đánh giá cuối ngày nào. Một biến thể so sánh kiểm tra cùng điều đó bằng một tương phản sắc nét hơn: yêu cầu người tham gia lập kế hoạch một bài học, cho mô hình soạn cùng bài học đó, rồi giải trình những gì họ giữ, thay đổi hay loại bỏ. [[yip-preservice-lesson-planning-genai-judgement-2026|Yip và các cộng sự (2027)]] đã chạy trình tự đó với 18 giáo viên dự bị và tìm thấy ba kiểu mẫu ổn định — những người truyền thống lấy giáo viên làm trung tâm, những người cộng tác có chọn lọc và những chiến lược gia đang hình thành — gắn với kinh nghiệm trước đó và niềm tin về việc bài học là trách nhiệm của ai, chứ không gắn với sự trôi chảy trong viết prompt. Hai giới hạn cần lưu ý nếu bạn áp dụng nó: nhiệm vụ tạo ra bằng chứng về lập luận đánh giá nhưng không có tiêu chuẩn chung để phán xét nó, và nó là một quy trình phỏng vấn nghiên cứu, không phải một công cụ đo đã được kiểm định.
 
 ## Kỳ vọng điểm yếu là việc tích hợp
 
-Nghiên cứu gần đây về giáo dục đại học đưa ra con số về chỗ năng lực giảng viên mạnh và chỗ nó đứt gãy. [[sutedjo-faculty-genai-tpack-21-2026|Một khảo sát 127 giảng viên tại một đại học nghiên cứu lớn của Hoa Kỳ]] dùng công cụ [[tpack]]-21 phát hiện kiến thức nội dung [[pedagogy|sư phạm]] tự nhận cao (M = 4.70) và [[tpack|kiến thức nội dung]] gần trần (M = 5.15). Các miền tích hợp công nghệ thấp hơn rõ rệt: kiến thức sư phạm công nghệ (M = 2.62), kiến thức nội dung công nghệ (M = 2.75), và TPACK tổng thể (M = 2.55, thấp nhất trong bảy miền).
+Nghiên cứu gần đây về giáo dục đại học đưa ra con số về chỗ năng lực giảng viên mạnh và chỗ nó đứt gãy. [[sutedjo-faculty-genai-tpack-21-2026|Một khảo sát 127 giảng viên tại một đại học nghiên cứu lớn của Hoa Kỳ]] dùng công cụ [[tpack|kiến thức nội dung sư phạm công nghệ]]-21 phát hiện kiến thức nội dung [[pedagogy|sư phạm]] tự nhận cao (M = 4.70) và [[tpack|kiến thức nội dung]] gần trần (M = 5.15). Các miền tích hợp công nghệ thấp hơn rõ rệt: kiến thức sư phạm công nghệ (M = 2.62), kiến thức nội dung công nghệ (M = 2.75), và TPACK tổng thể (M = 2.55, thấp nhất trong bảy miền).
 
 Hãy đọc khoảng cách đó cho đúng. Đây là những người biết môn học của mình và biết cách dạy nó, và không biết cách biến một mô hình thành một phần của cả hai. Chuyên môn nội dung không dự đoán được kiến thức tích hợp GenAI (tương quan CK r = .11 tới .15, tất cả đều không có ý nghĩa thống kê), nên một chương trình không thể giả định rằng sự thành thạo môn học tự chuyển sang. Nó phải xây năng lực qua công việc có chủ đích và [[discipline-specific-aied|chuyên biệt theo ngành]].
 
@@ -84,7 +85,7 @@ Lợi ích về chất lượng không chứng minh rằng thực hành đã đ�
 
 ## Bao phủ những phần của vai trò ngoài việc giảng dạy
 
-Năng lực cũng là một câu hỏi thể chế, và phần lớn các khung chỉ trả lời một phần của nó. [[crompton-faculty-technology-integration-standards-2026|Nghiên cứu thiết kế với 114 người tham gia tại 28 cơ sở ở Hoa Kỳ và 11 quốc gia]] tạo ra sáu tiêu chuẩn công nghệ cho giảng viên bao trùm toàn bộ vai trò học thuật: Giảng viên, Điều phối viên, Người lãnh đạo, Nhà nghiên cứu, Người học và Người đóng góp. Lý do các tác giả xây chúng mới là phần hữu ích. Các khung hiện có ([[tpack]], [[samr-model|SAMR]]) và các tiêu chuẩn nhà giáo dục (ISTE, UNESCO, DigCompEdu) nói về giáo viên [[k-12]] hoặc chỉ bao phủ chiều giảng dạy.
+Năng lực cũng là một câu hỏi thể chế, và phần lớn các khung chỉ trả lời một phần của nó. [[crompton-faculty-technology-integration-standards-2026|Nghiên cứu thiết kế với 114 người tham gia tại 28 cơ sở ở Hoa Kỳ và 11 quốc gia]] tạo ra sáu tiêu chuẩn công nghệ cho giảng viên bao trùm toàn bộ vai trò học thuật: Giảng viên, Điều phối viên, Người lãnh đạo, Nhà nghiên cứu, Người học và Người đóng góp. Lý do các tác giả xây chúng mới là phần hữu ích. Các khung hiện có ([[tpack|kiến thức nội dung sư phạm công nghệ]], [[samr-model|SAMR]]) và các tiêu chuẩn nhà giáo dục (ISTE, UNESCO, DigCompEdu) nói về giáo viên [[k-12]] hoặc chỉ bao phủ chiều giảng dạy.
 
 Với một người làm phát triển giảng viên, điều đó định khung lại yêu cầu. Một khoa xin một buổi tập huấn AI cho giảng viên của họ là đang hỏi về một trong sáu vai trò. Những điều phối viên của cùng khoa đó đang ra các quyết định ở cấp chương trình, những nhà nghiên cứu của họ đang viết với những công cụ này, và những người lãnh đạo của họ đang phê duyệt các hợp đồng mua. Một phiên không thể phục vụ tất cả, và giả vờ rằng có thể là cách một chương trình kết thúc với tỷ lệ tham dự cao và không có thay đổi nào trong thực hành.
 
@@ -132,4 +133,4 @@ Sự kháng cự là một lỗ hổng kiến thức cần được lấp. Sự 
 
 ## Đi tiếp từ đây
 
-Bản đối ứng hướng tới sinh viên là [[incorporating-ai-literacy]], và [[ai-literacy-evidence]] trình bày nền bằng chứng về hiểu biết đó mạnh đến đâu. Với bản tóm tắt nghiên cứu hướng tới giảng viên, xem [[top-10-findings-ai-education-instructors]]; [[teacher-ai-competency|Năng lực AI của giáo viên]] và [[educational-development|Phát triển giảng viên]] mang phần tài liệu khung, và [[course-ai-policy]] là văn bản mà phần lớn công việc phát triển này cuối cùng tạo ra.
+Bản đối ứng hướng tới sinh viên là [[incorporating-ai-literacy|tôi nên đưa năng lực AI vào khóa học của mình như thế nào?]], và [[ai-literacy-evidence|bằng chứng về các biện pháp can thiệp năng lực AI trong giáo dục đại học là gì?]] trình bày nền bằng chứng về hiểu biết đó mạnh đến đâu. Với bản tóm tắt nghiên cứu hướng tới giảng viên, xem [[top-10-findings-ai-education-instructors|10 phát hiện hàng đầu từ nghiên cứu AI trong giáo dục mà giảng viên nên biết là gì?]]; [[teacher-ai-competency|Năng lực AI của giáo viên]] và [[educational-development|Phát triển giảng viên]] mang phần tài liệu khung, và [[course-ai-policy|làm thế nào để tôi viết chính sách AI cho khóa học và truyền đạt nó tới sinh viên?]] là văn bản mà phần lớn công việc phát triển này cuối cùng tạo ra.

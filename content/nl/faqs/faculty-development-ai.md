@@ -2,6 +2,8 @@
 title: "Hoe ontwerp ik docentprofessionalisering rond AI die de praktijk werkelijk verandert?"
 created: "2026-09-16T15:58:20-04:00"
 connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
+connected_videos: [educators-ai-evolution]
+connected_podcasts: [orchestrators-not-sages]
 weight: 65
 type: faq
 foundations: [educational-development, teacher-role, teacher-ai-competency]
@@ -11,9 +13,9 @@ audience: [faculty developers, administrators]
 discipline: [teacher education]
 level: [higher ed, k 12]
 institutions: [change-management]
-updated: "2026-11-08T04:14:23-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 translation_of: faqs/faculty-development-ai
-source_updated: "2026-11-06T13:59:54-05:00"
+source_updated: "2026-11-20T08:06:12-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -38,7 +40,7 @@ De kern voor de vergadering: standaardiseer een sessiecyclus waarin elke deelnem
 
 **2.** Zet verificatie, openbaarmaking en risicobeheersing in het werksjabloon, waar ze gebruikt worden, zodat een nerveuze deelnemer ergens heen kan met de zorg.
 
-**3.** Besteed de uren aan beoordeling en rubrics, het zwakste gebied bij de nulmeting en het gebied met de grootste gemeten winst.
+**3.** Besteed de uren aan beoordeling en [[rubrics|rubrics]], het zwakste gebied bij de nulmeting en het gebied met de grootste gemeten winst.
 
 **4.** Werk met [[discipline-specific-aied|vakdiscipline-specifieke]] cohorten en differentieer daarbinnen naar ervaring.
 
@@ -57,7 +59,6 @@ Twee andere resultaten verklaren waarom demonstraties niet meereizen. In [[pisht
 Wat die studies delen: het leren kwam uit het bekritiseren en herzien van materiaal. Mensen verbeteren het ding dat voor hen ligt, en ze verbeteren het sneller wanneer een collega meeleest.
 
 Onderzoeksbekwaamheid kan het doel zijn, geen neveneffect. In een zesweekse AI-ondersteunde opleiding met 105 scheikundedocenten verbeterde elke gemeten dimensie van voortest naar natest (Cohen's dz = 0,47 tot 0,63), en de grootste verandering was onderzoeksbekwaamheid, die steeg van 3,50 (SD = 0,88) naar 4,16 (SD = 0,52; dz = 0,63) ([[ussenbay-chemistry-teachers-ai-professional-development-2026|Ussenbay et al. (2026)]]). Docenten verschoven van AI beschrijven als een retrieval- en schrijftool naar AI beschrijven als ondersteuning voor onderzoeksplanning en datagedreven beslissingen. Het ontwerp was een eenmalige voor- en nameting in één groep, dus behandel de winst als programmaevidentie in plaats van een causaal effect; wat het toevoegt, is een concrete manier om de rol Onderzoeker deel te maken van dezelfde professionaliseringscyclus.
-
 
 ## Behandel vaardigheid niet langer als het ontbrekende stuk
 

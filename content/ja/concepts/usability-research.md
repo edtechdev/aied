@@ -49,7 +49,7 @@ connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivem
 ## ナレッジベースにおけるユーザビリティ調査の現れ
 
 - **AI学習ツールの評価。** [[rhaimi-productivemath-2025|ProductiveMath]]、[[supplynet-visual-exploratory-learning|SupplyNet]]、[[anvil-ai-educational-animations|教育アニメーション]]は、ユーザビリティとUXについて評価されています。
-- **ヒューマン–ロボットおよび[[conversational-ai|会話型AI]]の相互作用。** [[icub-humanoid-storytelling-llm-hri-2025|人型ストーリーテリング研究]]は[[llm]]を動力とする相互作用の明示的なユーザビリティ調査であり、[[conversational-ai-agents-umbrella-review-2026|会話型AIエージェントのアンブレラレビュー]]は、ユーザビリティと相互作用の質を繰り返し現れるテーマとして特定しています。
+- **ヒューマン–ロボットおよび[[conversational-ai|会話型AI]]の相互作用。** [[icub-humanoid-storytelling-llm-hri-2025|人型ストーリーテリング研究]]は[[llm|大規模言語モデル（LLM）]]を動力とする相互作用の明示的なユーザビリティ調査であり、[[conversational-ai-agents-umbrella-review-2026|会話型AIエージェントのアンブレラレビュー]]は、ユーザビリティと相互作用の質を繰り返し現れるテーマとして特定しています。
 - **デザインと洗練。** ユーザビリティの知見は反復的デザインに還流します（[[design-thinking|デザイン思考]]と[[learning-design|学習デザイン]]を参照）。効果検証と並行して、あるいはそれに先立ってツールを改善します。
 - **文脈を横断する単一の測定器具、そしてそれを制限する上限。** [[mendonca-llm-feedback-perceived-usefulness-programming-2026|Mendonçaら（2026）]]は、領域・課題・測定器具を一定に保ちながら教育水準を変化させたため、144名の学生による893件のフィードバック回答と237件の報告の評価は、分野ではなく文脈を比較できます——そして水準間で異なったのは知覚された正確さのみでした。この研究はまた、この種のユーザー評価の限界も名指ししています。学生の72.2%から86.4%が平均して5点中4点以上をつけており、著者らは事前に許容幅が設定されていないため、有意差がないことは同等性を立証するものではないと述べています。
 - **結果の一部として報告される評価者デザイン。** [[bespoke-industry-personalized-lecture-videos-2026|Puechら（2026）]]は、25名の領域適合の専門家に「標準的な[[online-teaching-and-learning|MOOC]]講義の質」にアンカーしたルーブリックで92本の再生成講義を評価させ、各動画を単一の評価者に割り当て（k = 1）て、反復評価を集める代わりにパネルをコーパスのより広い範囲に分散させました。トレードオフは隠されるのではなくモデル化されています。ランダム切片モデルは残差分散の約35%を評価者に帰属させ（ICC = 0.35）、区間は評価者ごとにクラスタ化されています。専門家パネルが「87%が基準以上」を正直な幅とともに報告できるのは、このためです。

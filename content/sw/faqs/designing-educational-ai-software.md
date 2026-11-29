@@ -75,13 +75,13 @@ Weka vigezo na maagizo nje ya dirisha la muktadha linalodhibitiwa na mwanafunzi,
 
 ## Saidia kazi kwa hatua badala ya kuikamilisha
 
-Mfumo unaojibu hukomesha fikra ambazo ulinunuliwa kuzisaidia. Vipande viwili vinapaswa kuwa kwenye tiketi: lango la kujaribu, ili hakuna matokeo yanayotokea kabla mwanafunzi hajajitolea kitu, na [[human-in-the-loop-ai|njia ya kupandisha kwa mtu]] yenye mwisho uliotajwa, ambao kwa bidhaa ya darasa unamaanisha mwalimu, kwa namna ambayo mwalimu anaweza kuifanyia kazi. [[scaffolding]] na mtindo wa [[socratic-method|Kisokrasi]] ni matoleo ya bidhaa ya kile ambacho mpango wa somo hufanya kwa mkono; [[developing-ai-tutor]] inashughulikia utambuzi, ngazi za vidokezo na maoni kwa kina.
+Mfumo unaojibu hukomesha fikra ambazo ulinunuliwa kuzisaidia. Vipande viwili vinapaswa kuwa kwenye tiketi: lango la kujaribu, ili hakuna matokeo yanayotokea kabla mwanafunzi hajajitolea kitu, na [[human-in-the-loop-ai|njia ya kupandisha kwa mtu]] yenye mwisho uliotajwa, ambao kwa bidhaa ya darasa unamaanisha mwalimu, kwa namna ambayo mwalimu anaweza kuifanyia kazi. [[scaffolding|Ngazi za msaada]] na mtindo wa [[socratic-method|Kisokrasi]] ni matoleo ya bidhaa ya kile ambacho mpango wa somo hufanya kwa mkono; [[developing-ai-tutor|Mbinu bora za kukuza mwalimu wa AI mwenye ufanisi ni zipi?]] inashughulikia utambuzi, ngazi za vidokezo na maoni kwa kina.
 
 ## Weka ufikivu na usawa kwenye vipimo
 
-Mahitaji ya ufikivu ni dhahiri vya kutosha kwa mzunguko wa kazi: uwezo wa kutumika kwa kibodi, upatanifu wa kisomaji cha skrini, manukuu na nakala, utofautishaji unaofaa wa rangi, matoleo mbadala ya maandishi yanayoweza kutumika, na upatanifu na [[ai-technologies|teknolojia]] saidizi. Vipengele vya ufikivu vilivyozalishwa na AI bado vinahitaji ukaguzi wa ubora. Tazama [[accessibility]].
+Mahitaji ya ufikivu ni dhahiri vya kutosha kwa mzunguko wa kazi: uwezo wa kutumika kwa kibodi, upatanifu wa kisomaji cha skrini, manukuu na nakala, utofautishaji unaofaa wa rangi, matoleo mbadala ya maandishi yanayoweza kutumika, na upatanifu na [[ai-technologies|teknolojia]] saidizi. Vipengele vya ufikivu vilivyozalishwa na AI bado vinahitaji ukaguzi wa ubora. Tazama [[accessibility|ufikivu]].
 
-Upimaji wa usawa unapaswa kuchunguza mtiririko wote wa kazi na kugawanya tabia kwa lugha, ulemavu, utamaduni na sifa nyingine muhimu za mwanafunzi badala ya kutegemea usahihi wa jumla. Mfumo unaopata alama nzuri kwa wastani na mbaya kwa kundi moja umesafirisha kushindwa kwa kundi hilo. Tazama [[bias-mitigation]] na [[equity-in-ai-education|Usawa]].
+Upimaji wa usawa unapaswa kuchunguza mtiririko wote wa kazi na kugawanya tabia kwa lugha, ulemavu, utamaduni na sifa nyingine muhimu za mwanafunzi badala ya kutegemea usahihi wa jumla. Mfumo unaopata alama nzuri kwa wastani na mbaya kwa kundi moja umesafirisha kushindwa kwa kundi hilo. Tazama [[bias-mitigation|kupunguza upendeleo]] na [[equity-in-ai-education|Usawa]].
 
 ## Buni pamoja na watu watakaotumia
 
@@ -129,4 +129,4 @@ Ufikivu ni tiketi ya baadaye. Unakaa kwenye vipimo au unakuwa kuandika upya, na 
 
 ## Wapi pa kwenda baadaye
 
-[[developing-ai-tutor]] inashughulikia ujenzi, na [[designing-ai-into-learning]] inashughulikia chaguo-msingi za kifundisho kuzunguka. Kwa kama kitu kinafanya kazi baada ya kupelekwa, tazama [[checking-whether-educational-ai-works]]; kwa dhana za usalama zilizo nyuma ya mpango wa majaribio, [[pedagogical-safety]] na [[hallucination-risk]]; kwa muktadha wa ununuzi, [[legal-issues-and-risks]].
+[[developing-ai-tutor|Mbinu bora za kukuza mwalimu wa AI mwenye ufanisi ni zipi?]] inashughulikia ujenzi, na [[designing-ai-into-learning|AI inapaswa kubuniwa je katika uzoefu wa kujifunza?]] inashughulikia chaguo-msingi za kifundisho kuzunguka. Kwa kama kitu kinafanya kazi baada ya kupelekwa, tazama [[checking-whether-educational-ai-works|tunajuaje kuwa AI ya kielimu inafanya kazi kwa usahihi, si kupata alama nzuri tu?]]; kwa dhana za usalama zilizo nyuma ya mpango wa majaribio, [[pedagogical-safety|usalama wa kipatolojia]] na [[hallucination-risk|hatari ya kutunga vitu visivyokuwepo]]; kwa muktadha wa ununuzi, [[legal-issues-and-risks|masuala ya kisheria]].

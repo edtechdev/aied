@@ -50,7 +50,7 @@ tujuan yang dinyatakan penyuntingnya adalah menjaga guru menulis dan siswanya di
 membuat buku ini dapat dipakai ke dua arah: sebagai sumber prompt untuk diadaptasi bagi sebuah mata kuliah,
 dan sebagai bacaan yang memodelkan bagaimana [[ai-literacy|literasi AI]] disipliner diargumenkan alih-alih
 diklaim. Beberapa bab melampaui komposisi tahun pertama ke penyuntingan teknis, proposal bisnis,
-[[feedback]] atas karya multimoda, dan penulisan beasiswa pascasarjana.
+[[feedback|Umpan balik]] atas karya multimoda, dan penulisan beasiswa pascasarjana.
 
 ## Yang perlu diketahui sebelum memakainya
 

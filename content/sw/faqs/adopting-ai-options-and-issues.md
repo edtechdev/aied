@@ -47,7 +47,7 @@ Mwakufunzi au mwanafunzi hufanya uamuzi wa data kabla ya uamuzi wa ufundishaji. 
 
 Jua zana inafanya nini vizuri. Maandishi yanayozalishwa ni bora zaidi katika kuandika rasimu, kupanga upya na kufupisha, na dhaifu zaidi katika hesabu, nukuu na kitu chochote kinachohitaji ukweli wa sasa. Jua pia inakugharimu nini. Daraja la bure ni bure kwa sababu matumizi ndiyo bidhaa au kwa sababu daraja litabadilika, na yote mawili ni sababu ya kufikiria njia ya kutoka.
 
-Maswali mawili yanabaki. Ni nani mwingine anayeathirika, kwa sababu zana inayounda upya kozi ni uamuzi kwa wanafunzi walio ndani yake. Na kama inaruhusiwa: soma sera mara moja ikiwa ipo, na kama haipo, ushahidi wa [[shadow-ai]] unaonyesha kwamba tayari unaunda sera kwa chaguo-msingi.
+Maswali mawili yanabaki. Ni nani mwingine anayeathirika, kwa sababu zana inayounda upya kozi ni uamuzi kwa wanafunzi walio ndani yake. Na kama inaruhusiwa: soma sera mara moja ikiwa ipo, na kama haipo, ushahidi wa [[shadow-ai|AI ya kivuli]] unaonyesha kwamba tayari unaunda sera kwa chaguo-msingi.
 
 Kanuni ya moja kwa moja: tumia zana iliyoidhinishwa inapofikika, na isipofikika, andika ulichofanya na kwa nini. Rekodi hiyo ndiyo inayokulinda ikiwa uamuzi utahojiwa baadaye.
 
@@ -63,7 +63,7 @@ Jukwaa unalohifadhi mwenyewe huweka data karibu zaidi. [Amplify GenAI](/aied/res
 
 Gateway juu ya watoa huduma mchanganyiko huweka mlango mmoja mbele ya kadhaa. Hubeba kwota, SSO, uwekaji kumbukumbu na uelekezaji wa kikanda; Fontys iliendesha moja kwa watumiaji 300 chini ya kikomo cha mwezi cha \$500 ambacho hakikiukwa kamwe, na [MindRouter](/aied/resources/mindrouter/) huongeza upangaji wenye uzito wa jukumu na upimaji wa nishati.
 
-Kuendesha modeli mwenyewe ni umbo ghali zaidi na huru zaidi. Huduma mbili za Purdue zilifikia watumiaji zaidi ya 1000 kwenye modeli 10+ za [[open-source]] kwa takriban \$100,000 za vifaa, kabla ya wafanyakazi. Hujibu kwa mdhibiti bila kuomba idhini ya muuzaji.
+Kuendesha modeli mwenyewe ni umbo ghali zaidi na huru zaidi. Huduma mbili za Purdue zilifikia watumiaji zaidi ya 1000 kwenye modeli 10+ za [[open-source|chanzo huria]] kwa takriban \$100,000 za vifaa, kabla ya wafanyakazi. Hujibu kwa mdhibiti bila kuomba idhini ya muuzaji.
 
 Umbo la mwisho ni AI ndani ya zana unazoendesha tayari: aina ya swali la Moodle, mshirika wa AI wa jukwaa la majadiliano, zana ya maoni ya insha. Mzigo mdogo na mabadiliko ya kozi kwa kozi, huku kidogo kikijifunzwa katikati.
 

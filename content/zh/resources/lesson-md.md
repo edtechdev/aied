@@ -35,7 +35,7 @@ connected_concepts: [learning-design, open-source, online-teaching-and-learning,
 
 ## 你能用它做什么
 
-在任何文本编辑器里写好一课，再导入任何支持该格式的工具，无需复制粘贴和重新排版。交互元素——带尝试次数限制和按答案反馈的多选知识检测——以简单的属性来表达，而不需要图形界面。放在课程包根目录的配套文件 `ASSESSMENT.md` 即成为该课程的计分 [[assessment]]。项目还提供了一个 `lesson-md` skill，用来教会 Claude、Codex 或其他 [[agentic-ai|agent]]这种格式，因此用自然语言描述一门课程，就能得到课程、测验和完整的课程包。
+在任何文本编辑器里写好一课，再导入任何支持该格式的工具，无需复制粘贴和重新排版。交互元素——带尝试次数限制和按答案反馈的多选知识检测——以简单的属性来表达，而不需要图形界面。放在课程包根目录的配套文件 `ASSESSMENT.md` 即成为该课程的计分 [[assessment|评估]]。项目还提供了一个 `lesson-md` skill，用来教会 Claude、Codex 或其他 [[agentic-ai|agent]]这种格式，因此用自然语言描述一门课程，就能得到课程、测验和完整的课程包。
 
 ## 适用对象
 

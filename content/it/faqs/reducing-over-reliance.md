@@ -4,6 +4,7 @@ created: "2026-10-14T21:55:00-04:00"
 weight: 80
 type: faq
 connected_faqs: [study-with-ai, verify-ai-output, asynchronous-online-courses-ai, ai-disabled-neurodivergent-learners]
+connected_podcasts: [design-dont-detect]
 foundations: [cognitive-offloading, reducing-ai-misuse]
 pedagogy: [desirable-difficulties, help-seeking, metacognition, self-regulated-learning]
 methods: [mixed-methods-research]
@@ -25,9 +26,9 @@ ai_assist:
     role: translation
     date: "2026-11-22"
     agent: hermes-agent
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 translation_of: faqs/reducing-over-reliance
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-11-27T18:15:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 ---
 
@@ -133,6 +134,16 @@ Il feedback che punta a una convinzione stabile funziona prima che un compito in
 
 La formulazione del prompt conta meno della sua posizione. Prima di un'unità, chiedi cosa lo studente si aspetta che sia difficile e perché. Durante, chiedi su quale passo è bloccato e cosa ha provato. Una riflessione a fine progetto registra soprattutto quello che è successo, ed è per questo che cambia così poco. Tieni la previsione sulla stessa pagina del lavoro, così il confronto alla fine non costa archiviazione.
 
+## Gli studenti possono imparare a riconoscerlo?
+
+Sì, con un'avvertenza che conta per la progettazione. Gli studenti possono imparare a notare quando uno strumento fa il pensiero al posto loro, ma l'abilità nasce dalla pratica di giudicare l'output rispetto a uno standard, non dall'usare di più lo strumento. Uno studente a cui non sono mai stati dati criteri per una buona risposta non ha nulla con cui confrontare la risposta del modello. [[yu-verification-without-criteria-2026|Yu and colleagues (2026)]] chiamano il risultato verifica senza criteri.
+
+La loro rassegna di 65 studi ha trovato monitoraggio e valutazione in quasi tutti gli studi, e nessuno studio che insegnasse ai discenti i criteri con cui giudicare un output dell'IA. Gli interventi sollecitavano pause e spiegazioni, che possono produrre l'apparenza della riflessione senza uno standard rispetto a cui riflettere. L'implicazione pratica è enunciare i criteri prima della prima interrogazione, poi chiedere allo studente di applicarli all'output.
+
+Le prove sulla formazione sono promettenti e indirette. [[ai-literacy-evidence|Gli interventi di alfabetizzazione all'IA]] producono guadagni maggiori quando si collocano dentro un compito disciplinare e si svolgono più di una volta, e il continuum in cinque fasi è basato sulla pratica, non validato. [[suazo-cognitive-offloading-critical-autonomy-review-2026|Suazo and colleagues (2026)]] hanno trovato che la pedagogia e la progettazione della valutazione mediano l'esito più della tecnologia. Nessuno studio qui verifica se gli studenti portino il riconoscimento in un compito senza ausilio settimane dopo. Trattatelo come una routine insegnabile con una scommessa misurabile: una frase di criteri prima dell'interrogazione, un controllo dopo l'output e un confronto senza ausilio per vedere se il divario si restringe.
+
+La versione per gli studenti di quella routine è in [[study-with-ai]].
+
 ## Aspettati che il rischio si concentri
 
 [[lodge-loble-cognitive-offloading-2026|Lodge e Loble (2026)]] collocano il rischio nella conoscenza pregressa e nell'autoregolazione e nominano un **divario di [[equity-in-ai-education|equità]] metacognitiva**: usare bene l'IA richiede risorse che i principianti non hanno, quindi gli studenti che hanno più bisogno della pratica sono i più propensi a delegare l'apprendimento stesso. Riportano che l'80% degli studenti australiani usa già l'IA e che lo fa due terzi dei docenti del primo ciclo della secondaria (OECD 2025).
@@ -195,4 +206,4 @@ Ti resta una scommessa ragionevole, fatta a basso costo. Cambia una consegna, ti
 
 ## Dove andare adesso
 
-La domanda vicina, se l'IA produca apprendimento, è trattata in [[does-ai-help-students-learn]]. [[reduce-ai-cheating]] tratta l'integrità e i limiti del rilevamento, e [[redesign-assessment-ai-era]] copre l'architettura della valutazione che questa pagina dà per scontata. Per le idee di fondo, vedi [[cognitive-offloading]], [[metacognition]] e [[desirable-difficulties]].
+La domanda vicina, se l'IA produca apprendimento, è trattata in [[does-ai-help-students-learn|l'uso dell'AI aiuta davvero i miei studenti a imparare?]]. [[reduce-ai-cheating|Come posso ridurre gli imbrogli con l'IA nel mio corso?]] tratta l'integrità e i limiti del rilevamento, e [[redesign-assessment-ai-era|come posso riprogettare la valutazione in modo che un voto mi dica ancora qualcosa di difendibile su ciò che lo studente sa o sa fare?]] copre l'architettura della valutazione che questa pagina dà per scontata. Per le idee di fondo, vedi [[cognitive-offloading|offloading cognitivo]], [[metacognition|metacognizione]] e [[desirable-difficulties|difficoltà desiderabili]].

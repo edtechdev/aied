@@ -31,6 +31,8 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [limitations-in-aied-research, learning-design, ai-ed-evaluation, educational-measurement, assessment-validity, self-report-measures, learning-gains, differential-effects-across-learner-groups, research-methods-aied, ai-assisted-educational-research, meta-analysis-systematic-review, quantitative-research, benchmark, rct, intelligent-tutoring, cognitive-offloading, ai-use-disclosure, theory-development-aied]
 connected_articles: [oneill-presumed-effective-meta-analysis-2026, bartos-ai-learning-meta-meta-analysis-2026, weidlich-chatgpt-effect-search-cause-2025, ai-supported-instruction-stem-meta-analysis-2026, know-when-to-trust-ai-scoring-reliability-2026, verification-quality-reliance-calibration-genai-2026, citation-errors-hallucinations-computing-education-2026, stanford-evidence-base-ai-k12-2026, ai-tutoring-micro-rct-gcse-science-2026, chick-faculty-development-ethical-ai-2026, ai-tutoring-quality-k12-methodologies-2026, ai-assisted-assessment-instruction-higher-ed-2026, instruction-partners-ai-in-action-learning-tour-2026, ai-higher-ed-service-delivery-systematic-review-2026]
+connected_videos: [applying-aied-research]
+connected_podcasts: [performance-illusion]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -48,7 +50,7 @@ connected_articles: [oneill-presumed-effective-meta-analysis-2026, bartos-ai-lea
 
 ## מבוא
 
-העמוד הזה מיועד לאנשים שצריכים להחליט משהו: מדריך שמהסס אם לשנות מטלה, [[administrator]] ששוקל פיילוט, מעצב למידה שבונה קורס, מפתח תוכנה שמחליט מה על פיצ'ר לעשות, או חוקר שמסביר ממצא לאחד מהם.
+העמוד הזה מיועד לאנשים שצריכים להחליט משהו: מדריך שמהסס אם לשנות מטלה, [[administrator|מנהלים]] ששוקל פיילוט, מעצב למידה שבונה קורס, מפתח תוכנה שמחליט מה על פיצ'ר לעשות, או חוקר שמסביר ממצא לאחד מהם.
 
 שתי הרגלים עושים את ההבדל, ואף אחד מהם אינו דורש הכשרת מחקר.
 
@@ -64,7 +66,7 @@ connected_articles: [oneill-presumed-effective-meta-analysis-2026, bartos-ai-lea
 
 **1. מול מה זה הושווה, והאם ההשוואה הייתה הוגנת?** "תלמידים שהשתמשו בבינה המלאכותית הצליחו יותר מתלמידים שלא" מספר לכם משהו רק אם התלמידים האחרים עשו משהו אמיתי. אם ההשוואה הייתה עסקים כרגיל — או כלום — אז הממצא אורז את הכלי יחד עם זמן נוסף, תשומת לב נוספת וחדשנות. מה לחפש: **קבוצת ביקורת** שקיבלה אלטרנטיבה אמינה, והקצאה רנדומלית לשתי התנאים.
 
-**2. מה בדיוק הם מדדו?** כאן רוב הטענות המרגשות נכשלות בשקט. ציידי בחינות, איכות שיעורי בית, [[motivation]], גישות ו[[student-engagement|engagement]] נאספים למספר "הישג" בודד, או מדד של ביצועים *בנוכחות הכלי* מדווח כלומדה. למידה שתלויה בקיום הכלי אינה זהה ללמידה שנשארת. מה לחפש: מה המדד מדד, האם הוא אומת עבור האוכלוסייה הזו, והאם תוצאה נמדדה **ללא** הבינה המלאכותית בחדר.
+**2. מה בדיוק הם מדדו?** כאן רוב הטענות המרגשות נכשלות בשקט. ציידי בחינות, איכות שיעורי בית, [[motivation|מוטיבציה]], גישות ו[[student-engagement|engagement]] נאספים למספר "הישג" בודד, או מדד של ביצועים *בנוכחות הכלי* מדווח כלומדה. למידה שתלויה בקיום הכלי אינה זהה ללמידה שנשארת. מה לחפש: מה המדד מדד, האם הוא אומת עבור האוכלוסייה הזו, והאם תוצאה נמדדה **ללא** הבינה המלאכותית בחדר.
 
 **3. מי נחקר, כמה, ולכמה זמן?** שלושים תלמידים בקורס אחד הם אות, לא תוצאה. התערבות בת ארבעה שבועות אינה יכולה לספר לכם על שנה. ומחקר של תלמידים שאינם דומים לשלכם הוא עדיין שימושי — הוא השערה לגבי ההגדרה שלכם, לא תחזית. מה לחפש: גודל המדגם, כיצד משתתפים נגויסו, אתר בודד, משך הזמן, והאם תת-קבוצה כלשהי הייתה גדולה מספיק לניתוח.
 
@@ -125,7 +127,7 @@ connected_articles: [oneill-presumed-effective-meta-analysis-2026, bartos-ai-lea
 - **מדדו את התנאי הלא-נתמך.** אם התוצאה שלכם היא למידה, כללו משימה שהושלמה ללא הכלי; ביצועים בסיוע בלבד יטעו אתכם במידה שהם מטעים את הקונים שלכם.
 - **דווחו כיצד שיפוטיכם הממוחשבים אומתו** — סטנדרט הזהב, מטרת הכיול, מי פסק מחלוקות — ודווחו על כך כאמינות ולא כאיכות.
 - **קראו לגרסה ולתאריך בשמם** בכל טענת יעילות, מכיוון שהמהדורה הבאה שלכם תפסול אותה.
-- **הציגו את המשקולות הנגד:** עלות לתלמיד, [[accessibility]], טיפול בנתונים, ומה קורה ללומדים בשכבה החינמית. ראו [[ai-use-disclosure|AI Use Disclosure]], [[privacy]] ו[[governance]].
+- **הציגו את המשקולות הנגד:** עלות לתלמיד, [[accessibility|נגישות]], טיפול בנתונים, ומה קורה ללומדים בשכבה החינמית. ראו [[ai-use-disclosure|AI Use Disclosure]], [[privacy|פרטיות]] ו[[governance|ממשל בינה מלאכותית]].
 
 ## לקוראים שרוצים את העדות
 
@@ -139,7 +141,7 @@ connected_articles: [oneill-presumed-effective-meta-analysis-2026, bartos-ai-lea
 
 **[[assessment-validity|Validation]] של שיפוט ממוחשב הוא חלק מהתוצאה.** הסכם עם מקודדים אנושיים הוא הצהרת אמינות, והתקרה שלמעלה מראה מדוע היא אינה זהה לאיכות ([[machines-misread-pedagogical-quality|machines misread pedagogical quality]]).
 
-**ותק הכלי היא מגבלה ממחלקה ראשונה.** סקירה של הערכה בסיוע בינה מלאכותית מציינת שהממצאים שלה משקפים גרסאות מודל ספציפיות בזמנים ספציפיים, ושתנועת התחום הופכת כל תיאור של יכולות מודל למיושן פוטנציאלית בתוך חודשים ([[ai-assisted-assessment-instruction-higher-ed-2026|AI-Assisted Assessment and Instruction in Higher Education]]). הגבילו טענות היקף לדור שלהם: "[[generative-ai|generative AI]] שיפרה X" אינה ניידת, בעוד ש"כלים מעידן GPT-4, במשימה הזו, עם ה[[scaffolding]] הזה" כן.
+**ותק הכלי היא מגבלה ממחלקה ראשונה.** סקירה של הערכה בסיוע בינה מלאכותית מציינת שהממצאים שלה משקפים גרסאות מודל ספציפיות בזמנים ספציפיים, ושתנועת התחום הופכת כל תיאור של יכולות מודל למיושן פוטנציאלית בתוך חודשים ([[ai-assisted-assessment-instruction-higher-ed-2026|AI-Assisted Assessment and Instruction in Higher Education]]). הגבילו טענות היקף לדור שלהם: "[[generative-ai|generative AI]] שיפרה X" אינה ניידת, בעוד ש"כלים מעידן GPT-4, במשימה הזו, עם ה[[scaffolding|פיגום]] הזה" כן.
 
 **מטרות בנצ'מרק נעות**, כך שתוצאה שמערכת מתשת או נכשלת בה היום עלולה להתהפך עם המהדורה הבאה; בדיקות שובע וזיהום שייכות לצד כל טענה מבוססת-בנצ'מרק.
 

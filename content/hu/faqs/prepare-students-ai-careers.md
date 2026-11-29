@@ -127,6 +127,6 @@ Ami segít, az a vizsgálat olyan léptékben, amelyen a diák cselekedhet: mely
 
 ## Hová tovább
 
-A [[career-development-and-readiness]] a foglalkoztathatóság, az adaptabilitás és a munkaerőpiaci bizonyítékok fogalmi oldala, az [[ai-literacy]] pedig azt fedi, mit jelent az írástudás az eszközkezelésen túl. Egy konkrét kurzusba való beépítéshez lásd [[incorporating-ai-literacy|az MI-írástudás beépítését]] és [[faculty-ai-competencies|milyen kompetenciákra van szüksége az oktatóknak]].
+A [[career-development-and-readiness]] a foglalkoztathatóság, az adaptabilitás és a munkaerőpiaci bizonyítékok fogalmi oldala, az [[ai-literacy|MI-írástudás]] pedig azt fedi, mit jelent az írástudás az eszközkezelésen túl. Egy konkrét kurzusba való beépítéshez lásd [[incorporating-ai-literacy|az MI-írástudás beépítését]] és [[faculty-ai-competencies|milyen kompetenciákra van szüksége az oktatóknak]].
 
 Ahhoz az [[assessment|értékeléstervezéshez]], amely megkülönböztethetővé teszi a támogatott és az önálló teljesítményt, lásd [[redesign-assessment-ai-era|az értékelés újratervezése a MI korszakában]] és [[ai-grading-fairness-reliability|az MI-osztályozást]]. Arról, hogyan tartsa a támogatást attól, hogy függőséggé váljon, lásd [[reducing-over-reliance|a túlzott ráhagyatkozás csökkentését]].

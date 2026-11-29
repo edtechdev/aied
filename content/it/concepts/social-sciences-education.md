@@ -44,7 +44,7 @@ La variazione interna del cluster è ampia, e la letteratura la segue. L'educazi
 
 ## Come l'IA compare nel cluster
 
-- **In educazione civica, come produttore di curricolo.** Un'analisi di 310 piani di lezione generati dall'IA scritti contro 53 standard di educazione civica ha trovato il 90% mirato a obiettivi di ordine inferiore e il 94% privo di contenuti multiculturali ([[civic-education-ai-lesson-plans]]). Il fallimento non è l'errore fattuale ma una pedagogia predefinita: il modello ha riprodotto la lettura più superficiale degli standard che gli erano stati dati.
+- **In educazione civica, come produttore di curricolo.** Un'analisi di 310 piani di lezione generati dall'IA scritti contro 53 standard di educazione civica ha trovato il 90% mirato a obiettivi di ordine inferiore e il 94% privo di contenuti multiculturali ([[civic-education-ai-lesson-plans|Trust, 2025]]). Il fallimento non è l'errore fattuale ma una pedagogia predefinita: il modello ha riprodotto la lettura più superficiale degli standard che gli erano stati dati.
 
 - **In educazione civica, come oggetto di studio.** [[nkalanga-digital-borders-civic-literacy-2026|Nkalanga (2026)]] legge la governance algoritmica dei confini in Sudafrica come un problema di alfabetizzazione civica, e deriva cinque richieste che ne seguono per ciò che i cittadini devono capire delle decisioni automatizzate dello Stato.
 
@@ -68,7 +68,7 @@ La lettura onesta è che il cluster sa più di come l'IA viene usata nelle sue c
 
 Due altri testano cosa sanno gli studenti di psicologia e come giudicano. [[mental-health-literacy-students-llms-2026|Richter e colleghi]] hanno sottoposto 30 affermazioni sulla salute mentale a 150 studenti di psicologia e a quattro LLM su 80 esecuzioni ciascuno. [[reed-ai-literacy-ethical-judgment-scenarios-2026|Reed e colleghi]] hanno verificato se l'alfabetizzazione sull'IA predice il giudizio etico applicato in 531 laureandi, usando sei vignette.
 
-Il resto riguarda gli studenti in generale. La [[cognitive-psychology|psicologia cognitiva]], la [[developmental-psychology|psicologia dello sviluppo]], la [[motivation|motivazione]] e l'[[self-efficacy|autoefficacia]] sono pagine su come funziona l'apprendimento, non su come si insegna un corso di psicologia. In un compito simulato di saggio con supporto dell'IA, l'alfabetizzazione sul feedback era l'unico predittore significativo del voto del saggio (β = 0,46, p = 0,017; [[hawkins-feedback-literacy-ai-essay-writing]]).
+Il resto riguarda gli studenti in generale. La [[cognitive-psychology|psicologia cognitiva]], la [[developmental-psychology|psicologia dello sviluppo]], la [[motivation|motivazione]] e l'[[self-efficacy|autoefficacia]] sono pagine su come funziona l'apprendimento, non su come si insegna un corso di psicologia. In un compito simulato di saggio con supporto dell'IA, l'alfabetizzazione sul feedback era l'unico predittore significativo del voto del saggio (β = 0,46, p = 0,017; [[hawkins-feedback-literacy-ai-essay-writing|Hawkins (2026)]]).
 
 [[critical-genai-use-predictors|L'uso critico della GenAI]] è predetto dalla conoscenza misurata sia tramite autovalutazione sia tramite test obiettivo, insieme all'orientamento epistemico e ai valori intellettuali. La psicologia è anche il luogo da cui provengono i rispondenti. La singola laurea più grande in una recente replicazione biennale è la psicologia, con 300 dei 991 studenti, quindi la disciplina fornisce i campioni per questionari come quello senza esserne l'oggetto.
 

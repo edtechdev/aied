@@ -24,7 +24,7 @@ ai_assist:
 
 *Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*
 
-Zatražite dvadeset pitanja iz svojih bilježaka s predavanja. Vraćaju se s ključem odgovora, objašnjenjima, oznakama težine i kategorijama Bloomove taksonomije, u oblikovanom dokumentu koji izgleda dovršeno. Vaše ime uskoro ide na njega.
+Zatražite dvadeset pitanja iz svojih bilježaka s predavanja. Vraćaju se s ključem odgovora, objašnjenjima, oznakama težine i kategorijama [[bloom-taxonomy|Bloomove taksonomije]], u oblikovanom dokumentu koji izgleda dovršeno. Vaše ime uskoro ide na njega.
 
 Evo kratkog odgovora: generirana pitanja su kandidati, a ne procjena. Riješite svako sami, provjerite što čestica traži da student doista učini i saznajte kako studenti na nju odgovaraju prije nego što se počne brojati. U dvije najveće studije zanimljiv signal nije to da generiranje funkcionira, nego gdje ne uspijeva. Iterativno generiranje unutar tijeka rada specifičnog za kolegij proizvelo je upotrebljive ispite s višestrukim izborom u 71 sveučilišnom razredu ([[assessing-quality-ai-generated-exams-field-2025|Isley i sur., 2025]]). U reviziji 311 pitanja u uporabi na području znanosti o podacima oznake težine koje je dao model gotovo su se savršeno poklapale s razinama Bloomove taksonomije koje je generirao uz njih (Spearman ρ = 0,90), dok su se s onim što su studenti doista postizali poklapale s ρ = 0,06 ([[student-llm-use-ai-question-difficulty-data-science-2026|An i Wang, 2026]]). Oznaka je bila opis poticaja, a ne mjerenje čestice.
 
@@ -60,7 +60,7 @@ Sljedeće provjerite usklađenost: pruža li odgovaranje dokaze za namjeravani i
 
 Pročitajte formulaciju kao student. Je li potrebna informacija prisutna i je li uklonjena dvosmislenost koja nije povezana s vašim konstruktom?
 
-Pogledajte zajedno opcije i pravila bodovanja. Jesu li ometači uvjerljivi i razlikuju li se međusobno i od ključa, i prepoznaje li ključ legitimne alternativne odgovore koje bi vaša rubrika bodovala?
+Pogledajte zajedno opcije i pravila bodovanja. Jesu li ometači uvjerljivi i razlikuju li se međusobno i od ključa, i prepoznaje li ključ legitimne alternativne odgovore koje bi vaša [[rubrics|rubrika]] bodovala?
 
 Naposljetku, pitajte koga čestica isključuje. Opterećenje čitanjem, kulturni kontekst, vizualni elementi i oblikovanje mogu nametnuti zahtjeve nepovezane s ishodom. Za višejezičnog studenta ili studenta s invaliditetom čestica koja nagrađuje brzo čitanje mjeri nešto što niste namjeravali, a [[differential-effects-across-learner-groups|izvedba podskupina]] mjesto je na kojem se to pokazuje.
 
@@ -93,7 +93,6 @@ U uvodnom kolegiju sociologije ishod bi mogao biti razlikovanje strukturnog obja
 Nastavnik provjerava da scenarij doista podupire ključ, da nijedna dva izbora ne izražavaju istu ideju i da odgovor ne ovisi o terminologiji koju kolegij nikad nije uveo. Nastavak u jednom retku, „koji detalj podupire vaš izbor?“, iznosi na vidjelo zaključivanje koje odabrani izbor skriva. Prilagodba nije testirana kao format čestice, a njezina je vrijednost uža: na pitanja za pregled gore može se odgovoriti prije primjene čestice, a loš se ključ može popraviti prije nego što ga studenti vide.
 
 Kad studenti nezadovoljstvo izražavaju u velikom broju, taj signal ima strukturu. U analizi 5.214.211 sesija pitanja za vježbu prikazanih unutar platforme udžbenika negativnih je ocjena bilo 2,00 na 1.000 sesija, nasuprot 3,31 pozitivnih, a samo je 22.844 od 809.848 pitanja ikad dobilo ocjenu ([[johnson-student-ratings-automatically-generated-questions-2025|Johnson i sur., 2025]]). Raspored glasova nije bio slučajan: pitanja koja su tražila odgovore s prilogom dobivala su 5,23 negativne ocjene na 1.000, nasuprot 1,76 za odgovore s pridjevom, a važnost rečenice (omjer izgleda 2,38) i sličnost teksta odgovora (1,64) također su utjecali na ocjenu. Autorsko ugodeno pravilo palca iznosilo je oko 1,62 negativne ocjene na 1.000 kad su bila prisutna oba signala važnosti. Praktična je poanta da su studentske ocjene spor, ali stvaran mjerni kanal: platforma koja uklanja pitanja koja su opetovano dobivala negativne ocjene zatvara petlju, a nastavnik koji pilotira nekolicinu čestica dobiva isti signal brže tako da pita koji je detalj studentu bio sumnjiv.
-
 
 Za studente koji generiraju vlastita pitanja za vježbu isto pravilo vrijedi na njihovoj razini: pokušajte riješiti česticu, provjerite objašnjenje prema izvorima kolegija i nerješive slučajeve donesite nekome tko poznaje predmet. [[study-with-ai|Vježba učenja]] koja uči studente da nekritički prihvaćaju generirane ključeve uči pogrešnu naviku.
 

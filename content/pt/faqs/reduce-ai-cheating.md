@@ -1,14 +1,16 @@
 ---
 title: "Como posso reduzir a cola com IA no meu curso?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-11-15T15:37:46-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 type: faq
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education, top-10-findings-ai-education-instructors]
+connected_videos: [ai-misuse-to-collaboration]
+connected_podcasts: [design-dont-detect]
 weight: 88
 foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
 assessment: [assessment]
 translation_of: faqs/reduce-ai-cheating
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:49:27-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -128,7 +130,7 @@ O exemplo medido é um módulo de [[k-12|educação básica]] que usa prática d
 
 O que os estudantes de fato acreditam é menos cínico do que o pânico sugere. Entre 504 estudantes de sociologia, 65% haviam usado IA generativa para trabalhos de curso, mas apenas 3% para gerar texto de tarefas e 2% para gerar um rascunho completo. 81% haviam recebido alguma orientação sobre IA e apenas 46% a acharam muito clara ([[student-genai-use-views-writing|Kuznetsov et al., 2026]]). A ambiguidade, e não o desafio, é o problema prático, e é por isso que uma regra clara mais uma sequência ensinada mudam mais comportamento do que um aviso. [[mulisa-students-genai-integrity-perspectives-2026|Mulisa e Mezgebu (2026)]] descrevem estudantes perguntando se a IA generativa é uma ferramenta que facilita a trapaça ou uma parceira que apoia a aprendizagem, e é essa pergunta que as suas expectativas devem responder.
 
-O dano que vale ensinar explicitamente é a [[ai-misuse-learning-harm|lacuna entre desempenho e aprendizagem]]: o desempenho sobe agora, a aprendizagem cai depois, e o [[student-experience|estudante]] experiencia apenas o primeiro. [[ai-tools-academic-work-cheating-2026|Padhy (2026)]] e [[student-rationalization-ai-writing|Kim et al., 2026]] cobrem o lado das normas de pares e da racionalização, incluindo a defesa do "todo mundo faz", que uma norma clara esvazia. Sobre a solidez dessa base, veja [[ai-literacy-evidence]] e [[top-10-findings-ai-education-instructors]].
+O dano que vale ensinar explicitamente é a [[ai-misuse-learning-harm|lacuna entre desempenho e aprendizagem]]: o desempenho sobe agora, a aprendizagem cai depois, e o [[student-experience|estudante]] experiencia apenas o primeiro. [[ai-tools-academic-work-cheating-2026|Padhy (2026)]] e [[student-rationalization-ai-writing|Kim et al., 2026]] cobrem o lado das normas de pares e da racionalização, incluindo a defesa do "todo mundo faz", que uma norma clara esvazia. Sobre a solidez dessa base, veja [[ai-literacy-evidence|quais são as evidências sobre intervenções de alfabetização em IA no ensino superior?]] e [[top-10-findings-ai-education-instructors|quais são os 10 principais achados da pesquisa em IA]].
 
 ## O que os professores entendem mal sobre isso
 
@@ -146,7 +148,7 @@ Uma caixa de seleção é uma declaração. Uma caixa registra que um estudante 
 
 ## O que vai voltar contra você
 
-**"Não tenho tempo de redesenhar um curso neste semestre."** Não redesenhe o curso. Redesenhe uma tarefa: uma etapa sem assistência, uma linha de rubrica com pontos. É uma mudança de duas horas, e é a mudança que a revisão de 72 estudos destaca.
+**"Não tenho tempo de redesenhar um curso neste semestre."** Não redesenhe o curso. Redesenhe uma tarefa: uma etapa sem assistência, uma linha de [[rubrics|rubrica]] com pontos. É uma mudança de duas horas, e é a mudança que a revisão de 72 estudos destaca.
 
 **"Defesas orais são impossíveis com 300 estudantes."** Então não faça 300. Dê peso ao componente sem consulta, exija artefatos de processo e faça verificações orais por amostragem nas entregas que parecem inconsistentes com o trabalho anterior. Trezentos estudantes não precisam de 300 conversas para mudar o cálculo.
 
@@ -172,4 +174,4 @@ Uma caixa de seleção é uma declaração. Uma caixa registra que um estudante 
 
 ## Para onde ir agora
 
-[[redesign-assessment-ai-era]] é o companheiro de design de avaliação, e o lugar por onde começar se a sua pergunta é de que a nota é evidência. [[should-we-use-ai-detectors]] trata diretamente da decisão sobre detectores, [[course-ai-policy]] cobre a redação que os estudantes de fato leem, e [[ai-assessment-scale-reform|escalas de avaliação]] fornece o esquema de rótulos. Do lado do ensino, [[ai-literacy-evidence]] e [[ai-misuse-learning-harm|dano à aprendizagem por uso indevido de IA]] cobrem quanto vale o trabalho de letramento e por que o dano acontece.
+[[redesign-assessment-ai-era|Como redesenho a avaliação para que uma nota ainda me diga algo defensável sobre o que o estudante sabe ou consegue fazer?]] é o companheiro de design de avaliação, e o lugar por onde começar se a sua pergunta é de que a nota é evidência. [[should-we-use-ai-detectors|Devemos usar detectores de IA?]] trata diretamente da decisão sobre detectores, [[course-ai-policy|como escrevo uma política de IA para o curso]] cobre a redação que os estudantes de fato leem, e [[ai-assessment-scale-reform|escalas de avaliação]] fornece o esquema de rótulos. Do lado do ensino, [[ai-literacy-evidence|quais são as evidências sobre intervenções de alfabetização em IA no ensino superior?]] e [[ai-misuse-learning-harm|dano à aprendizagem por uso indevido de IA]] cobrem quanto vale o trabalho de letramento e por que o dano acontece.

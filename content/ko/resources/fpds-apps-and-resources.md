@@ -49,7 +49,7 @@ AI 섹션에는 Playlab의 대화형 코치 네 가지가 있습니다. 학생 �
 
 ## 누구를 위한 것인가
 
-Hillsborough College의 교수와 [[educational-development]] 교수진, 그리고 복사해서 쓸 수 있는 정적 페이지로 만든 작은 교수개발 사이트의 작업 사례를 찾는 다른 곳의 교수입니다.
+Hillsborough College의 교수와 [[educational-development|교육 개발]] 교수진, 그리고 복사해서 쓸 수 있는 정적 페이지로 만든 작은 교수개발 사이트의 작업 사례를 찾는 다른 곳의 교수입니다.
 
 ## 참고 사항과 주의점
 

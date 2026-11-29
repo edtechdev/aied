@@ -5,6 +5,7 @@ updated: "2026-11-15T15:45:12-05:00"
 type: faq
 weight: 55
 audience: [instructors, researchers, faculty developers]
+connected_faqs: [does-ai-help-students-learn, checking-whether-educational-ai-works, research-gaps-aied]
 assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, research-methods-aied]
@@ -59,13 +60,13 @@ AI 辅助的质性分析也应当列进这份清单，但要附一个条件。�
 
 ## 测量你真正在意的结果
 
-[[ai-ed-evaluation|AI 教育评估]]这一综合梳理建议测量：无辅助的学习增益、延迟保持、向新任务的迁移、推理质量、[[misconceptions]]、对反馈的采纳，以及各分组的表现。参与度、满意度、AI 使用日志、[[self-efficacy]]和[[technology-acceptance-model|感知有用性]]是合理的次要测量，却是学习的不良替代品。工作量和节省下来的时间算作实施结果，那是另一个问题。
+[[ai-ed-evaluation|AI 教育评估]]这一综合梳理建议测量：无辅助的学习增益、延迟保持、向新任务的迁移、推理质量、[[misconceptions|关于 AI 的误解]]、对反馈的采纳，以及各分组的表现。参与度、满意度、AI 使用日志、[[self-efficacy|自我效能]]和[[technology-acceptance-model|感知有用性]]是合理的次要测量，却是学习的不良替代品。工作量和节省下来的时间算作实施结果，那是另一个问题。
 
-课堂规模上的最低配置是：一个基线、干预、一次即时后测，以及一次较晚的无辅助测量。能做到的地方再加一个对照条件：现有做法、不使用 AI、无限制的 AI 对比有脚手架的 AI，或者两种替代设计。用不同的工具分别给有辅助和无辅助的表现评分，因为同一份评分细则会把两者混在一起。
+课堂规模上的最低配置是：一个基线、干预、一次即时后测，以及一次较晚的无辅助测量。能做到的地方再加一个对照条件：现有做法、不使用 AI、无限制的 AI 对比有脚手架的 AI，或者两种替代设计。用不同的工具分别给有辅助和无辅助的表现评分，因为同一份[[rubrics|评分细则]]会把两者混在一起。
 
 ## 把任何数字都当作假设来读
 
-来自文献的平均效应对某一个具体课堂只是很弱的指引。[[oneill-presumed-effective-meta-analysis-2026|O'Neill（2026）的审查]]考察了 14 项高影响力[[meta-analysis-systematic-review|元分析]]，发现没有一项为其结论提供了有效的基础。合并的[[learning-gains|“学业成绩”]]把考试分数、动机、[[self-efficacy]]和态度混进了同一个估计。异质性极高：在报告了 I² 的 13 项分析中，I² 从 77.2% 到 94.4%，其中 12 项高于 80%。14 项全都以无效的方式评估了[[limitations-in-aied-research|发表偏倚]]，被随机抽查的原始研究中有 61% 存在效度问题。四项分析报告了研究间方差，两项报告了预测区间，而这两个区间都包含零。
+来自文献的平均效应对某一个具体课堂只是很弱的指引。[[oneill-presumed-effective-meta-analysis-2026|O'Neill（2026）的审查]]考察了 14 项高影响力[[meta-analysis-systematic-review|元分析]]，发现没有一项为其结论提供了有效的基础。合并的[[learning-gains|“学业成绩”]]把考试分数、动机、[[self-efficacy|自我效能]]和态度混进了同一个估计。异质性极高：在报告了 I² 的 13 项分析中，I² 从 77.2% 到 94.4%，其中 12 项高于 80%。14 项全都以无效的方式评估了[[limitations-in-aied-research|发表偏倚]]，被随机抽查的原始研究中有 61% 存在效度问题。四项分析报告了研究间方差，两项报告了预测区间，而这两个区间都包含零。
 
 一个方便拿到的分数，可能测的是错误的构念。在[[zhang-platform-scores-miss-ai-teaching-agents-2026|对八个 AI 教学智能体的评估]]中，在平台自有评分上排第三的那个智能体，在专家验证过的评分细则上排最后，因为平台分数所指的是学生在交互过程中的表现。把仪表盘上的指标当作一条假设。
 

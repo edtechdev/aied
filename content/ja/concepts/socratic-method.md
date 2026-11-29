@@ -21,12 +21,12 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, scaffolding, intelligent-tutoring, learning-analytics, stem-education, student-modeling, student-experience, agentic-ai, metacognition, knowledge-tracing, adaptive-learning, generative-ai, cognitive-offloading, self-regulated-learning, formative-assessment, ai-literacy, agency, critical-thinking, pedagogy, productive-failure]
-connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-standardized-patient-scaffolding-medical-2026, hashmi-socratic-physics-chatbot-2025, ai-agents-constructive-conflict-design-education-2026, syal-multimodal-dialogue-stem-2026, retrieval-augmented-tutoring-algorithm-kite, genai-performance-vs-learning, embodied-inquiry-ai-facilitator-physics-2026, prober-ai-inquiry-writing, generative-ai-guardrails-harm-learning, stanford-evidence-base-ai-k12-2026, puech-pedagogical-steering-llm-productive-failure-2025, wang-safety-gap-productive-struggle-2026, rhaimi-productivemath-2025, lukesova-clue-before-correction-2026, socratic-nuclear-ai-learning, lftutor-logical-fallacy-education-2026, guardrails-ai-teaching-assistants-programming-2026, genai-socratic-tutor-biology-argumentation-2026, etq-ai-conversational-teacher-training-2026, socratic-probing-agent-physics-cave-detection-2026, jackson-ai-chatbots-learning-assistants-cs-2026]
+connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-standardized-patient-scaffolding-medical-2026, hashmi-socratic-physics-chatbot-2025, ai-agents-constructive-conflict-design-education-2026, syal-multimodal-dialogue-stem-2026, retrieval-augmented-tutoring-algorithm-kite, genai-performance-vs-learning, embodied-inquiry-ai-facilitator-physics-2026, prober-ai-inquiry-writing, generative-ai-guardrails-harm-learning, stanford-evidence-base-ai-k12-2026, puech-pedagogical-steering-llm-productive-failure-2025, wang-safety-gap-productive-struggle-2026, rhaimi-productivemath-2025, lukesova-clue-before-correction-2026, socratic-nuclear-ai-learning, lftutor-logical-fallacy-education-2026, guardrails-ai-teaching-assistants-programming-2026, genai-socratic-tutor-biology-argumentation-2026, etq-ai-conversational-teacher-training-2026, socratic-probing-agent-physics-cave-detection-2026, jackson-ai-chatbots-learning-assistants-cs-2026, mikaelyan-socratic-challenger-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
-> **ソクラテス式問答法**——直接的な教授ではなく、導かれた問いかけと対話に根ざした[[pedagogy|教育学的]]なアプローチであり、今や生成AIの個別指導システムのために適合されています。[[ai-education|教育における AI]]において、ソクラテス式問答法は、探究的な問いを投げかけ、推論に足場をかけ、直接的な答えを差し控える LLM を通じて具体化されます——より深い理解と答えの取得ではなく[[desirable-difficulties|生産的な苦闘]]を促進することを目指しています。（[[hashmi-socratic-physics-chatbot-2025]]）（[[favero-critical-ai-tutors-empower-enslave-2025]]）
+> **ソクラテス式問答法**——直接的な教授ではなく、導かれた問いかけと対話に根ざした[[pedagogy|教育学的]]なアプローチであり、今や生成AIの個別指導システムのために適合されています。[[ai-education|教育における AI]]において、ソクラテス式問答法は、探究的な問いを投げかけ、推論に足場をかけ、直接的な答えを差し控える LLM を通じて具体化されます——より深い理解と答えの取得ではなく[[desirable-difficulties|生産的な苦闘]]を促進することを目指しています。（[[hashmi-socratic-physics-chatbot-2025|Hashmi (2025)]]）（[[favero-critical-ai-tutors-empower-enslave-2025|Favero (2025)]]）
 
 ## 検討すべき問い
 
@@ -38,7 +38,7 @@ connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-s
 
 ## はじめに
 
-ソクラテス式問答法は最古の教育学的な技法の一つです——古代アテネのソクラテスに起源を持ち、[[generative-ai|生成AI]]の時代に新たな関連性を見出しています。AI 教育の[[research-methods-aied|研究]]において、ソクラテス式問答法は、答えをそのまま提供するのではなく、学生が答えを発見するよう導く問いを投げかけて学習者を対話に巻き込む AI システムを指します。答えを提供するのではなく構造化された問いを尋ねることは、深い学習のための最強の教育学的な足場の一つです。AI によって自動化されるとき、それは測定可能な推論の伸びを生み出しますが、学習者を苛立たせたり人間の導きを置き換えたりすることを避けるために慎重な較正も必要とします。（[[hashmi-socratic-physics-chatbot-2025]]）（[[favero-critical-ai-tutors-empower-enslave-2025]]）
+ソクラテス式問答法は最古の教育学的な技法の一つです——古代アテネのソクラテスに起源を持ち、[[generative-ai|生成AI]]の時代に新たな関連性を見出しています。AI 教育の[[research-methods-aied|研究]]において、ソクラテス式問答法は、答えをそのまま提供するのではなく、学生が答えを発見するよう導く問いを投げかけて学習者を対話に巻き込む AI システムを指します。答えを提供するのではなく構造化された問いを尋ねることは、深い学習のための最強の教育学的な足場の一つです。AI によって自動化されるとき、それは測定可能な推論の伸びを生み出しますが、学習者を苛立たせたり人間の導きを置き換えたりすることを避けるために慎重な較正も必要とします。（[[hashmi-socratic-physics-chatbot-2025|Hashmi (2025)]]）（[[favero-critical-ai-tutors-empower-enslave-2025|Favero (2025)]]）
 
 ソクラテス的なフィードバックと指示的なフィードバックは異なるものを動かしました。ソクラテス的なフィードバックは理解の監視と課題への方向性を高め、指示的なフィードバックは本質的な特徴の優先順位づけでより高いスコアを得て、カスタマイズされたエージェントから利益を得たのは指示的な条件だけでした（[[agent-type-feedback-style-self-directed-learning-2026|Han ら（2026年）]]）。
 

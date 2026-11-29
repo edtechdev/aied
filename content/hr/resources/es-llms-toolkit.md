@@ -47,4 +47,4 @@ Alatni je paket istraživački prototip, a ne integracija s LMS-om ni ugošćena
 
 ## Povezani pojmovi
 
-[[intelligent-tutoring]], [[llm]], [[agentic-ai]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]
+[[intelligent-tutoring]], [[llm]], [[agentic-ai|agentska umjetna inteligencija]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]

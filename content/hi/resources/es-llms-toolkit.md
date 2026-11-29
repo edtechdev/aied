@@ -47,4 +47,4 @@ ai_assist:
 
 ## संबंधित अवधारणाएँ
 
-[[intelligent-tutoring]], [[llm]], [[agentic-ai]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]
+[[intelligent-tutoring|इंटेलिजेंट ट्यूटरिंग]], [[llm|बड़े भाषा मॉडल]], [[agentic-ai|एजेंटिक AI]], [[knowledge-tracing|ज्ञान अनुरेखण]], [[assessment|मूल्यांकन]], [[explainable-ai|व्याख्यायोग्य कृत्रिम बुद्धिमत्ता]]

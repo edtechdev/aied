@@ -41,17 +41,17 @@ connected_articles: [gillette-partnership-ethics-genai-higher-education-2026, rh
 
 ## Giriş
 
-YZ yanlış kullanımı, YZ kullanımından farklıdır. Kullanım, YZ’yi öğrenmenin bir tamamlayıcısı olarak kullanmayı — öğrenenin bilişsel işinin döngüde kaldığı [[feedback]], beyin fırtınası veya revizyon yardımı — tanımlar. Yanlış kullanım ise ikameyi tanımlar: kalıcı anlayışı inşa eden zihinsel süreçlerin (taslak hazırlama, hatırlama, analiz, revizyon) YZ’ye devredilmesi. Belgelenen zarar, yanlış kullanımın yardım etmemesi değil; yanlış kullanımın sonraki, desteksiz başarıyı etkin biçimde düşürmesidir.
+YZ yanlış kullanımı, YZ kullanımından farklıdır. Kullanım, YZ’yi öğrenmenin bir tamamlayıcısı olarak kullanmayı — öğrenenin bilişsel işinin döngüde kaldığı [[feedback|geri bildirim]], beyin fırtınası veya revizyon yardımı — tanımlar. Yanlış kullanım ise ikameyi tanımlar: kalıcı anlayışı inşa eden zihinsel süreçlerin (taslak hazırlama, hatırlama, analiz, revizyon) YZ’ye devredilmesi. Belgelenen zarar, yanlış kullanımın yardım etmemesi değil; yanlış kullanımın sonraki, desteksiz başarıyı etkin biçimde düşürmesidir.
 
 Öngörülen zararın kendisi de belgelenmiştir: İsveç anket ve odak grubu verilerinde [[gillette-partnership-ethics-genai-higher-education-2026|Gillette ve ark. (2026)]], katılımcıların %51’inin (n = 106) genAI kullanımının bireysel gelişimi engelleyebileceğinden kaygı duyduğunu ve kural ihlali yerine [[critical-thinking|eleştirel düşünme]], [[creativity|yaratıcılık]] ve özerklik kayıplarını adlandırdığını bulmuştur.
 
 ## Performans–öğrenme uçurumu
 
-[[genai-performance-vs-learning]] sayfasında ifade edilen çekirdek kavram, üretken YZ’nin kolayca **performansı** — anlık verimlilik ve çıktı kalitesini — artırması, oysa sıklıkla **öğrenme** için gerekli derin bilişsel ve [[metacognition|üstbilişsel]] işlemeyi atlamasıdır. Performans için optimize edilmiş bir araç bu nedenle öğrenmeyi baltalayabilir. Uçurum artık alan ölçeğinde nedensel olarak gösterilmiştir: bir [[rct|rastgele kontrollü deney]], korumasız YZ yardımının alıştırma performansını yükseltip sonraki desteksiz sınav puanlarını düşürdüğünü bulmuştur.
+[[genai-performance-vs-learning|Yan (2025)]] sayfasında ifade edilen çekirdek kavram, üretken YZ’nin kolayca **performansı** — anlık verimlilik ve çıktı kalitesini — artırması, oysa sıklıkla **öğrenme** için gerekli derin bilişsel ve [[metacognition|üstbilişsel]] işlemeyi atlamasıdır. Performans için optimize edilmiş bir araç bu nedenle öğrenmeyi baltalayabilir. Uçurum artık alan ölçeğinde nedensel olarak gösterilmiştir: bir [[rct|rastgele kontrollü deney]], korumasız YZ yardımının alıştırma performansını yükseltip sonraki desteksiz sınav puanlarını düşürdüğünü bulmuştur.
 
 ## Zararın mekanizmaları
 
-- **[[cognitive-surrender]]** — araştırmacıların, öğrencilerin düşünmeyi YZ’ye pasif ve düşünülmemiş bir bağımlılık olarak devretmesi için kullandığı terim; kasten, stratejik biçimdeki [[cognitive-offloading]]’in aksine. Kalıcı bilgide ölçülebilir bir nüfus düzeyinde düşüş üretir.
+- **[[cognitive-surrender|bilişsel teslimiyet]]** — araştırmacıların, öğrencilerin düşünmeyi YZ’ye pasif ve düşünülmemiş bir bağımlılık olarak devretmesi için kullandığı terim; kasten, stratejik biçimdeki [[cognitive-offloading|bilişsel yükü dışarı aktarma]]’in aksine. Kalıcı bilgide ölçülebilir bir nüfus düzeyinde düşüş üretir.
 - **Koltuk değneği olarak cevap kopyalama** — yanlış kullanım, YZ hatalarının öğrencileri yanıltmasından çok, öğrencilerin öğrenmek yerine cevap kopyalamasından kaynaklanır. [[student-engagement|Etkileşim]] analizi öğrencilerin çoğunlukla “cevabı istediğini” gösterdiğinde, öğrenmeye zarar gelir.
 - **Motivasyon erozyonu** — çabasız bir YZ kısayolunun algılanan varlığı, özerk motivasyonu ve ısrarı azaltır; buna [[self-determination-theory|özbelirlenim kuramı]] dayanak olur. Derin öğrenmeyi üreten şey ısrar olduğundan, erozyonu doğrudan zararı derinleştirir.
 - **Öğrenmenin yer değiştirmesi** — bilgiyi pekiştiren zahmetli süreçlerin (ayrıntılandırma, hatırlama, kendi kendine açıklama) YZ çıktısıyla ikamesi; bu, [[cognitive-offloading|Aşırı Bağımlılık]] ile tutarlıdır.
@@ -75,9 +75,9 @@ En önemli pratik incelik, zararın **değerlendirme türüne göre seçici** ol
 
 ## Çıkarımlar ve çareler
 
-- **Ham erişim yerine [[guardrails]]:** ipucu veren-cevap vermeyen [[prompt-engineering|istek metni]] yazımı ve öğretmenlerin yazdığı [[scaffolding]], koltuk değneği etkisini etkisizleştirir (bkz. [[generative-ai-guardrails-harm-learning]]).
+- **Ham erişim yerine [[guardrails|güvenlik rayları]]:** ipucu veren-cevap vermeyen [[prompt-engineering|istek metni]] yazımı ve öğretmenlerin yazdığı [[scaffolding|i̇skeleleme]], koltuk değneği etkisini etkisizleştirir (bkz. [[generative-ai-guardrails-harm-learning|Bastani (2025)]]).
 - **[[assessment|Değerlendirme tasarımı]]:** yanlış kullanımı ortaya çıkarmak — ve caydırmak — için YZ’ye dirençli ve gözetimli/desteksiz değerlendirmeler gerekir.
-- **Okuryazarlık ve üstbiliş:** öğrencilerin bağımlılık kalıplarını ve kendi bilişsel işlerini atlamanın bedelini tanımasına yardımcı olan [[ai-literacy]] ve [[self-regulated-learning]] eğitimi.
+- **Okuryazarlık ve üstbiliş:** öğrencilerin bağımlılık kalıplarını ve kendi bilişsel işlerini atlamanın bedelini tanımasına yardımcı olan [[ai-literacy|YZ okuryazarlığı]] ve [[self-regulated-learning|öz düzenlemeli öğrenme]] eğitimi.
 
 ## LLM çağında konuşmaysal kopuş
 

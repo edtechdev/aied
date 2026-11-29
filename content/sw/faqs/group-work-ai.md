@@ -37,7 +37,7 @@ Unaandika maelekezo ya kazi ya kikundi yenye thamani ya theluthi moja ya alama, 
 
 Jibu ni kuamua nafasi ya AI kwa kila awamu ya kazi badala ya kwa kozi, kufanya majadiliano ya kikundi kuhusu AI kuwa kitu wanachowasilisha na wewe unaweka alama, kupanga kazi kwa mfuatano ili isiweze kugawanywa katika vipindi sambamba vya chatbot, na kuhifadhi angalau kipengele kimoja ambacho kila mwanachama anajibu peke yake. Yote ni ubunifu wa kazi, na hakuna hata moja iliyojaribiwa dhidi ya udhibiti usio na AI, kwa hiyo unatoa hoja ya ubunifu badala ya kutumia suluhisho lililothibitishwa.
 
-Kinachofuata ni jinsi: maelekezo, taarifa, mfuatano, rubriki, na maneno unayoweza kunakili. [[ai-help-hurt-collaborative-learning]] ni kwa nini: kile utafiti unaunga mkono, jinsi kila dai lilivyo imara, na mwelekeo upi kikundi chako kiko.
+Kinachofuata ni jinsi: maelekezo, taarifa, mfuatano, rubriki, na maneno unayoweza kunakili. [[ai-help-hurt-collaborative-learning|Je, AI inaweza kusaidia au kudhuru kujifunza kwa ushirikiano katika kozi yangu?]] ni kwa nini: kile utafiti unaunga mkono, jinsi kila dai lilivyo imara, na mwelekeo upi kikundi chako kiko.
 
 ## Toleo fupi
 
@@ -165,4 +165,4 @@ Hati ya pamoja inamaanisha mchakato wa pamoja. Korchak, Costley na Fanguy waligu
 
 ## Wapi kwenda baadaye
 
-[[ai-help-hurt-collaborative-learning]] ni mwenza wa ushahidi: kile tafiti zilizojumuishwa zinaonyesha, kwa nini ufanisi na upotevu wa mwingiliano hushiriki utaratibu mmoja, na hatari zipi zimethibitishwa badala ya kujadiliwa. [[group-work|Kazi ya kikundi]] na [[collaborative-learning|kujifunza kwa kushirikiana]] hubeba utafiti wa msingi, [[course-ai-policy]] inashughulikia maneno ya ngazi ya kozi ambayo wanafunzi wanasoma kweli, [[redesign-assessment-ai-era]] inashughulikia ubunifu upya wa tathmini ambao hili liko ndani yake, na [[academic-integrity|uadilifu wa kitaaluma]] ndipo upande wa maovu unashughulikiwa.
+[[ai-help-hurt-collaborative-learning|Je, AI inaweza kusaidia au kudhuru kujifunza kwa ushirikiano katika kozi yangu?]] ni mwenza wa ushahidi: kile tafiti zilizojumuishwa zinaonyesha, kwa nini ufanisi na upotevu wa mwingiliano hushiriki utaratibu mmoja, na hatari zipi zimethibitishwa badala ya kujadiliwa. [[group-work|Kazi ya kikundi]] na [[collaborative-learning|kujifunza kwa kushirikiana]] hubeba utafiti wa msingi, [[course-ai-policy|nitafanya nini kuandika sera ya AI ya kozi]] inashughulikia maneno ya ngazi ya kozi ambayo wanafunzi wanasoma kweli, [[redesign-assessment-ai-era|nitabuni upya tathmini vipi ili alama bado iniambie kitu kinachoweza kutetelewa kuhusu anachojua au anaweza kufanya mwanafunzi?]] inashughulikia ubunifu upya wa tathmini ambao hili liko ndani yake, na [[academic-integrity|uadilifu wa kitaaluma]] ndipo upande wa maovu unashughulikiwa.

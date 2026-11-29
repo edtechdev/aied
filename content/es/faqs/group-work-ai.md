@@ -45,7 +45,7 @@ Está redactando el enunciado de un trabajo en grupo que vale un tercio de la no
 
 La respuesta es decidir el lugar de la IA fase por fase de la tarea y no curso por curso, hacer que la negociación del grupo sobre la IA sea algo que el grupo entrega y usted califica, secuenciar el trabajo de modo que no pueda dividirse en sesiones paralelas de chatbot, y mantener al menos un componente que cada miembro responda solo. Todo esto es diseño de tareas, y nada de ello se ha probado contra un control sin IA, así que usted está haciendo un argumento de diseño y no aplicando una solución probada.
 
-Lo que sigue es el cómo: el enunciado, la declaración, la secuencia, la rúbrica y la redacción que puede pegar. [[ai-help-hurt-collaborative-learning]] es el porqué: qué respalda la investigación, cuán sólida es cada afirmación y en qué patrón se encuentra su grupo.
+Lo que sigue es el cómo: el enunciado, la declaración, la secuencia, la rúbrica y la redacción que puede pegar. [[ai-help-hurt-collaborative-learning|¿Cómo puede la IA ayudar o perjudicar el aprendizaje colaborativo en mi curso?]] es el porqué: qué respalda la investigación, cuán sólida es cada afirmación y en qué patrón se encuentra su grupo.
 
 ## La versión breve
 
@@ -173,4 +173,4 @@ Un documento compartido significa un proceso compartido. Korchak, Costley y Fang
 
 ## Adónde ir después
 
-[[ai-help-hurt-collaborative-learning]] es la página de evidencia que la acompaña: qué muestran los estudios agrupados, por qué la eficiencia y la pérdida de interacción comparten un mecanismo, y qué daños están establecidos en lugar de argumentados. [[group-work|El trabajo en grupo]] y el [[collaborative-learning|aprendizaje colaborativo]] reúnen la investigación de fondo, [[course-ai-policy]] cubre la redacción a nivel de curso que el estudiantado lee de verdad, [[redesign-assessment-ai-era]] cubre el rediseño de la evaluación en el que esto se inserta, y la [[academic-integrity|integridad académica]] es donde se trata el lado de la mala conducta.
+[[ai-help-hurt-collaborative-learning|¿Cómo puede la IA ayudar o perjudicar el aprendizaje colaborativo en mi curso?]] es la página de evidencia que la acompaña: qué muestran los estudios agrupados, por qué la eficiencia y la pérdida de interacción comparten un mecanismo, y qué daños están establecidos en lugar de argumentados. [[group-work|El trabajo en grupo]] y el [[collaborative-learning|aprendizaje colaborativo]] reúnen la investigación de fondo, [[course-ai-policy|¿Cómo redacto una política de IA para un curso]] cubre la redacción a nivel de curso que el estudiantado lee de verdad, [[redesign-assessment-ai-era|¿Cómo puedo rediseñar la evaluación para que una calificación siga diciéndome algo defendible sobre lo que el estudiante sabe o puede hacer?]] cubre el rediseño de la evaluación en el que esto se inserta, y la [[academic-integrity|integridad académica]] es donde se trata el lado de la mala conducta.

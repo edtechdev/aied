@@ -54,7 +54,7 @@ Esses mesmos estudantes adotam mais rápido. Na Suíça, 84% dos jovens de 14 a 
 
 - **Uma pessoa na sala muda a experiência da dificuldade.** Entre 149 alunos do sixth form trabalhando acima do nível curricular, o estresse foi relatado por 32,0% dos que buscavam na web aberta, 19,2% dos usuários de tutor GenAI e 5,8% dos que tinham um tutor humano. Nenhum resultado de aprendizagem foi medido ([[ennion-human-tutoring-genai-tutoring-search-2026|Ennion e McLellan, 2026]]).
 
-- **O apoio sensível ao afeto pode elevar a [[anxiety-and-stress|ansiedade]] que visa.** Em duas turmas de [[chemistry-education|química]] do 9º ano seguindo a mesma sequência de laboratório de 16 semanas, a ansiedade subiu com o [[feedback]] emocional de IA (F = 4,60, p = 0,035) e permaneceu estável apenas com o professor. Os estudantes não conseguiam dizer se prevaleciam os conselhos calmantes do sistema ou o procedimento do professor ([[liu-chemistry-lab-emotional-feedback-2026|Liu, Li e Zhang, 2026]]).
+- **O apoio sensível ao afeto pode elevar a [[anxiety-and-stress|ansiedade]] que visa.** Em duas turmas de [[chemistry-education|química]] do 9º ano seguindo a mesma sequência de laboratório de 16 semanas, a ansiedade subiu com o [[feedback|retroalimentação]] emocional de IA (F = 4,60, p = 0,035) e permaneceu estável apenas com o professor. Os estudantes não conseguiam dizer se prevaleciam os conselhos calmantes do sistema ou o procedimento do professor ([[liu-chemistry-lab-emotional-feedback-2026|Liu, Li e Zhang, 2026]]).
 
 ## Escrita, leitura e autoria
 
@@ -66,7 +66,7 @@ Esses mesmos estudantes adotam mais rápido. Na Suíça, 84% dos jovens de 14 a 
 
 ## Avaliação, integridade e pressão de exames
 
-- **A concordância de correção pode ser alta e ainda assim enviesada.** Um corretor comercial de [[llm]] igualou as notas de [[physics-education|Física]] do GCSE da AQA com κ ponderado quadraticamente de 0,885 em 71 itens controversos, mas atribuiu notas 0,30 ponto acima, em média, e 6 pontos acima em uma questão ([[ai-marking-accuracy-gcse-physics-2026|Bozdag e Qiu, 2026]]).
+- **A concordância de correção pode ser alta e ainda assim enviesada.** Um corretor comercial de [[llm|grandes modelos de linguagem]] igualou as notas de [[physics-education|Física]] do GCSE da AQA com κ ponderado quadraticamente de 0,885 em 71 itens controversos, mas atribuiu notas 0,30 ponto acima, em média, e 6 pontos acima em uma questão ([[ai-marking-accuracy-gcse-physics-2026|Bozdag e Qiu, 2026]]).
 
 - **Um kappa não mostra se um corretor pode ser burlado.** Entre 22 modelos com prompts, 14 elevaram uma nota em mais de 5% da escala quando a resposta carregava um bilhete, um deles em 83,2%, e descrever o estudante como forte elevou a nota em 28 de 66 pares modelo-tarefa ([[porcaro-ai-grading-benchmark-2026|Porcaro, 2026]]).
 

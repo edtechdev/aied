@@ -46,4 +46,4 @@ ai_assist:
 
 ## Συνδεδεμένες έννοιες
 
-[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design]], [[intelligent-tutoring]]
+[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design|σχεδιασμός προγράμματος σπουδών]], [[intelligent-tutoring]]

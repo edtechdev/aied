@@ -5,6 +5,7 @@ updated: "2026-11-15T15:43:33-05:00"
 weight: 45
 type: faq
 foundations: [limitations-in-aied-research]
+connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research]
 technology: [learning-analytics]
 assessment: [learning-gains]
 ethics: [equity-in-ai-education, differential-effects-across-learner-groups]
@@ -78,7 +79,7 @@ ai_assist:
 
 仍然开放的是：初始独立尝试、自我解释、同伴输入、纠正性反馈、提示与逐渐撤除的辅助各自的贡献与时序，以及它们各自如何与[[prior-knowledge|先备知识]]和任务难度相互作用。
 
-理论上的空白与之并行。给一项[[learning-theories|学习理论]]命名并不等于检验它。一项研究需要一个与特定系统行为绑定的理论预测，以及一个可测量的学习过程；统计中介能支持这种解释，却无法确立因果机制。[[theory-development-aied|AI 教育中的理论发展]]与[[scaffolding]]把论证推得更远。
+理论上的空白与之并行。给一项[[learning-theories|学习理论]]命名并不等于检验它。一项研究需要一个与特定系统行为绑定的理论预测，以及一个可测量的学习过程；统计中介能支持这种解释，却无法确立因果机制。[[theory-development-aied|AI 教育中的理论发展]]与[[scaffolding|脚手架]]把论证推得更远。
 
 ## 先验证测量工具，再解释测量结果
 
@@ -120,7 +121,7 @@ AI 素养干预研究已经足够多，可以做综合了。[[liu-ai-literacy-in
 
 能力在一个国家体系内部也有差异。[[adeniranye-ai-integration-nigerian-higher-education-2026|Adeniranye 等人（2026）]]给 45 所尼日利亚高校的 AI 整合程度打分，发现总体采用处于中等水平（M = 4.79，10 分制上范围 1.83-7.83），在控制校龄与地理之后，机构类型并不能预测整合程度（校龄 β = 0.43；位于西南部 β = 0.31）。各项内部能力之间相关为 r = 0.79-0.80，国际合作与产业合作之间为 r = 0.74，因此联系紧密的机构会累积起叠加的优势。哪些能力建设设计能改变较新、联系较少的机构的结果，尚未被检验。
 
-研究上的优先事项是找出那些能缩小已展示能力、参与度与[[agency|能动性]]上差异的设计，并在报告平均收益的同时报告分组结果与负担。无障碍本身带着一个未解的问题：一项设计是在移除参与的障碍，还是在替代学习者本应发展的能力。见[[equity-in-ai-education|AI 教育中的公平]]与[[accessibility]]。
+研究上的优先事项是找出那些能缩小已展示能力、参与度与[[agency|能动性]]上差异的设计，并在报告平均收益的同时报告分组结果与负担。无障碍本身带着一个未解的问题：一项设计是在移除参与的障碍，还是在替代学习者本应发展的能力。见[[equity-in-ai-education|AI 教育中的公平]]与[[accessibility|可及性]]。
 
 ## 说清控制权在谁手里，以及它何时转移
 
@@ -154,7 +155,7 @@ AI 素养干预研究已经足够多，可以做综合了。[[liu-ai-literacy-in
 
 [[agarwal-ethical-values-norms-aied-2026|Agarwal 等人]]评述了 25 篇文章，发现伦理文献中的最终用户基本是被动的，学生的声音几乎缺席，同时还存在价值之间的张力与利益相关者之间的权力不对称。这描述的是被评述的那批文献，而不是在断言学生从不参与 AIED 的设计。
 
-缺的是关于哪些治理安排带来了可测量差异的证据。学生与教师的参与是否改变了采购、工具设计、评估规则，或出错之后的补救？人工复核程序能否抓住后果严重的错误？被要求使用 AI 的人，是否真的有不使用它的替代选项？隐私研究有平行的空白：额外数据收集的教育价值通常被假定，而数据最小化的设计很少在学习与学习者自主两方面同时与更具侵入性的设计作过比较。见[[governance|AI 治理]]与[[privacy]]。
+缺的是关于哪些治理安排带来了可测量差异的证据。学生与教师的参与是否改变了采购、工具设计、评估规则，或出错之后的补救？人工复核程序能否抓住后果严重的错误？被要求使用 AI 的人，是否真的有不使用它的替代选项？隐私研究有平行的空白：额外数据收集的教育价值通常被假定，而数据最小化的设计很少在学习与学习者自主两方面同时与更具侵入性的设计作过比较。见[[governance|AI 治理]]与[[privacy|隐私]]。
 
 ## 让这项研究可以被重建
 
@@ -166,7 +167,7 @@ AIED 有一个异常困难的可复现问题。研究省略了提示词、模型
 
 综合文献本身也是一个空白。[[oneill-presumed-effective-meta-analysis-2026|O'Neill（2026）的取证式审计]]审查了 14 项高影响力[[meta-analysis-systematic-review|元分析]]，发现没有一项为其主张提供了有效基础。没有一贯的构念：一个工具被当作一种干预，多维的结果被合并。14 项全部在发表偏倚上作了无效的评估。在报告了 I² 的每一项分析中，I² 从 77.2% 到 94.4%，13 项中有 12 项高于 80%。随机抽查的原始研究中有 61% 存在效度方面的隐忧。这 14 项分析在大约 16 个月内累计获得 2,000 多次引用，而一项已被撤稿的元分析，在撤稿后的引用文献中仍有 60% 把它当作权威引用而未加说明。在引用另一项受审计元分析的 14 篇论文中——那项元分析的摘要把“AI 教育”宣传为一个大效应，而它实际测量的是教学生了解 AI——只有 2 篇引用得当，8 篇把它读成“整合 AI 能改善学习”的证据，4 篇在别的方面出错。这项审计要求期刊对元分析实施完整的数据透明（检索方案、编码的研究特征、提取的统计数据、分析代码），要求编辑不要把发表记录当作审稿能力的证明，并要求撤稿信息在文章被发现、导出或被引用的任何地方都可见。可复现性覆盖的是综合链条，而不只是单项研究。
 
-想把这些问题落到课堂层面的教师，可以接着读[[evaluating-ai-interventions-methods]]。
+想把这些问题落到课堂层面的教师，可以接着读[[evaluating-ai-interventions-methods|教师可以用哪些测量工具与研究方法去评价与人工智能相关的干预？]]。
 
 ## 研究人员和教师容易搞错的地方
 
@@ -206,4 +207,4 @@ AIED 有一个异常困难的可复现问题。研究省略了提示词、模型
 
 ## 接下来可以去哪里
 
-[[reporting-interpreting-aied-research]]是本页在报告方面的对应页，[[research-methods-aied|AI 教育中的研究方法]]涵盖每个空白背后的设计选择。[[evaluating-ai-interventions-methods]]处理测量与对照设计，[[checking-whether-educational-ai-works]]是效力问题的短版本，[[does-ai-help-students-learn]]汇集了关于持久学习已知的东西。[[theory-development-aied]]与[[equity-ethics-pedagogical-safety-research]]把理论与公平两条线推得更远。
+[[reporting-interpreting-aied-research|在人工智能教育研究中，报告与解读研究结果的最佳实践是什么？]]是本页在报告方面的对应页，[[research-methods-aied|AI 教育中的研究方法]]涵盖每个空白背后的设计选择。[[evaluating-ai-interventions-methods|教师可以用哪些测量工具与研究方法去评价与人工智能相关的干预？]]处理测量与对照设计，[[checking-whether-educational-ai-works|如何判断一个教育 AI 是否真的有效，而不只是分数好看？]]是效力问题的短版本，[[does-ai-help-students-learn|使用人工智能真的能帮助我的学生学习吗？]]汇集了关于持久学习已知的东西。[[theory-development-aied|教育人工智能中的理论发展]]与[[equity-ethics-pedagogical-safety-research|教育领域的人工智能研究应当如何纳入公平、无障碍、隐私、伦理与教学安全？]]把理论与公平两条线推得更远。

@@ -27,7 +27,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [information-and-media-literacy, librarians, ai-literacy, digital-divide, governance, generative-ai, higher-ed]
-connected_articles: [ayinde-ai-academic-libraries-systematic-review-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026]
+connected_articles: [kolawole-ai-library-employment-competencies-review-2026, ogungbo-ai-library-services-integrative-review-2026, ayinde-ai-academic-libraries-systematic-review-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -45,7 +45,7 @@ connected_articles: [ayinde-ai-academic-libraries-systematic-review-2026, mirza-
 
 图书馆是教育系统中一直以信息获取为业的那一部分，这也是为什么 AI 进入那里时，与其说是新奇事物，不如说是供应链的一次变化。关于图书馆的研究中有两条文献相遇。一条把图书馆当作采用者来研究：它们用 AI 做什么、什么阻止了它们，以及工作如何在技术服务、参考、馆藏、流通、教学与员工发展之间分布。另一条把图书馆当作基础设施来研究：学生与公众正是在这里与搜索相遇，因此从搜索到综合的转变也最先在这里被感受到。
 
-本主题刻意区别于 [[librarians]]（讲的是人及其专业角色）与 [[information-and-media-literacy]]（讲的是他们所教的构念）。焦点是机构：它的服务、系统、人员模型与公共义务。
+本主题刻意区别于 [[librarians|图书馆员]]（讲的是人及其专业角色）与 [[information-and-media-literacy|信息与媒介素养]]（讲的是他们所教的构念）。焦点是机构：它的服务、系统、人员模型与公共义务。
 
 ## AI 如何进入图书馆运营
 

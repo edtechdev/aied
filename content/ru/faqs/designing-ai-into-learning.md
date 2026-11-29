@@ -1,14 +1,16 @@
 ---
 title: "Как следует встраивать ИИ в учебный опыт?"
 created: "2026-10-13T20:15:00-04:00"
-updated: "2026-11-15T15:52:51-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 connected_faqs: [designing-educational-ai-software, developing-ai-tutor]
+connected_videos: [ai-adapted-learning-designer]
+connected_podcasts: [friction-is-your-friend]
 weight: 72
 foundations: [learning-design, reducing-ai-misuse]
 pedagogy: [active-learning, pedagogy, scaffolding]
 translation_of: faqs/designing-ai-into-learning
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:39:42-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -119,4 +121,4 @@ ai_assist:
 
 ## Куда двигаться дальше
 
-[[learning-design|«Проектирование обучения»]], [[active-learning|«Активное обучение»]] и [[scaffolding|поддержка]] содержат словарь дизайна. О значениях по умолчанию на уровне взаимодействия, которые решают, сохраняет ли спроектированная активность обучение, см. [[reduce-ai-cheating]] и [[redesign-assessment-ai-era]]. [[designing-educational-ai-software]] охватывает, как те же принципы ограничивают само программное обеспечение, а [[developing-ai-tutor]] переводит их в архитектуру репетитора.
+[[learning-design|«Проектирование обучения»]], [[active-learning|«Активное обучение»]] и [[scaffolding|поддержка]] содержат словарь дизайна. О значениях по умолчанию на уровне взаимодействия, которые решают, сохраняет ли спроектированная активность обучение, см. [[reduce-ai-cheating|Как я могу снизить списывание с ИИ в своём курсе?]] и [[redesign-assessment-ai-era|как переработать оценивание так, чтобы оценка по-прежнему говорила мне нечто защитимое о том, что студент знает или умеет?]]. [[designing-educational-ai-software|Каковы лучшие практики]] охватывает, как те же принципы ограничивают само программное обеспечение, а [[developing-ai-tutor|каковы лучшие практики разработки эффективного иИ-тьютора?]] переводит их в архитектуру репетитора.

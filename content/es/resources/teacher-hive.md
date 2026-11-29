@@ -37,7 +37,7 @@ connected_concepts: [teacher-ai-competency, generative-ai, vibe-coding, ai-liter
 
 ## Para quién es
 
-El público principal es el profesorado de K–12 que ha usado la [[generative-ai|IA generativa]] para construir una pequeña herramienta y necesita un lugar fiable donde alojarla; la plataforma está diseñada para el [[vibe-coding]] y no para desarrolladores. Los diseñadores instruccionales y los formadores de profesorado pueden usar las colecciones como ejemplos y como una forma de bajo riesgo de construir [[teacher-ai-competency|competencia del profesorado en IA]].
+El público principal es el profesorado de K–12 que ha usado la [[generative-ai|IA generativa]] para construir una pequeña herramienta y necesita un lugar fiable donde alojarla; la plataforma está diseñada para el [[vibe-coding|vibe coding]] y no para desarrolladores. Los diseñadores instruccionales y los formadores de profesorado pueden usar las colecciones como ejemplos y como una forma de bajo riesgo de construir [[teacher-ai-competency|competencia del profesorado en IA]].
 
 ## Notas y advertencias
 

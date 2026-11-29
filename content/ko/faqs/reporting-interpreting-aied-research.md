@@ -85,13 +85,13 @@ O'Neill의 46편 무작위 선정 일차 연구 증거 감사에서 28편(61%)�
 
 ## 자동화된 판단을 검증하십시오
 
-[[ai-ed-evaluation|AIED 평가]]는 점점 더 채점을 모델에 위임하고 있고, 그래서 검증 절차는 부록이 아니라 결과의 일부가 됩니다. Khan Academy는 자사의 [[intelligent-tutoring|AI 튜터]] 지표에 관해, 인지적 참여가 인간 교수법 전문가에 대해 F1 0.83으로 보정된 [[llm|LLM]] 판정자에 의해 채점된다는 것과, 그 지표의 변동이 오프라인 평가가 아니라 다섯 달 동안의 40건이 넘는 실시간 실험에서 나왔다는 것을 보고합니다([[ai-tutoring-quality-k12-methodologies-2026|Udeshi 등 2026]]). [[machines-misread-pedagogical-quality|Tseng 등 (2026)]]은 [[formative-assessment|사전 문항]] 품질에 관한 인간-기계 불일치가 무작위가 아니라 체계적이라는 것, 그리고 루브릭의 조작적 정의가 근거 우선 [[prompt-engineering|프롬프팅]]보다 중요하다는 것을 보여 줍니다.
+[[ai-ed-evaluation|AIED 평가]]는 점점 더 채점을 모델에 위임하고 있고, 그래서 검증 절차는 부록이 아니라 결과의 일부가 됩니다. Khan Academy는 자사의 [[intelligent-tutoring|AI 튜터]] 지표에 관해, 인지적 참여가 인간 교수법 전문가에 대해 F1 0.83으로 보정된 [[llm|LLM]] 판정자에 의해 채점된다는 것과, 그 지표의 변동이 오프라인 평가가 아니라 다섯 달 동안의 40건이 넘는 실시간 실험에서 나왔다는 것을 보고합니다([[ai-tutoring-quality-k12-methodologies-2026|Udeshi 등 2026]]). [[machines-misread-pedagogical-quality|Tseng 등 (2026)]]은 [[formative-assessment|사전 문항]] 품질에 관한 인간-기계 불일치가 무작위가 아니라 체계적이라는 것, 그리고 [[rubrics|루브릭]]의 조작적 정의가 근거 우선 [[prompt-engineering|프롬프팅]]보다 중요하다는 것을 보여 줍니다.
 
 인간 코더와의 일치는 품질과 별개의 것이고, 일치를 품질인 것처럼 보고하는 것은 심사자의 표적입니다. [[agreement-not-quality-llm-coding-verification|Liu 등 (2026)]]은 독립적 전문가가 출처를 모르는 상태에서 855쌍의 코드 집합을 판정하게 했습니다. 인간-LLM 일치는 평균 자카드 0.30이었고 인간-인간 일치는 0.52였으며, 맹검 검증자는 인간 코딩과 기계 코딩을 구별할 수 없는 비율로 선호했습니다(51.5% 대 48.5%, p = 0.537). 보정 목표, 기준 표준, 그리고 불일치를 판정한 사람을 보고하십시오. 그 세 항목이 독자로 하여금 자동화된 점수가 얼마나 무게를 실을 수 있는지 판단하게 합니다.
 
 ## 비용과 자신의 사용을 공개하십시오
 
-AIED 2025 학회 논문 전수를 검토한 연구는 공개 없는 LLM 도입의 패턴을 발견했습니다. 대부분의 프로젝트가 LLM을 사용했지만, 자원 소비나 탄소 발자국을 보고한 곳은 손에 꼽을 정도였습니다. 그 논문은 로컬 및 클라우드 하드웨어를 위한 측정 도구를 갖춘 [[open-source|오픈소스]] 방법과, 파라미터 수가 공개되지 않은 프런티어 모델의 계산 비용을 추정하는 공식을 제공합니다. 그 논증은 이런 비용을 보고하지 않는 것 자체가 윤리적 문제라는 것입니다. 데이터 거버넌스, 동의, 접근성, 문화적 적합성은 같은 단락에 속합니다(RAISE 항목, [[universal-design-for-learning|보편적 학습 설계]], [[accessibility|접근성]]). 더 완전한 논의는 [[equity-ethics-pedagogical-safety-research]]에 있습니다.
+AIED 2025 학회 논문 전수를 검토한 연구는 공개 없는 LLM 도입의 패턴을 발견했습니다. 대부분의 프로젝트가 LLM을 사용했지만, 자원 소비나 탄소 발자국을 보고한 곳은 손에 꼽을 정도였습니다. 그 논문은 로컬 및 클라우드 하드웨어를 위한 측정 도구를 갖춘 [[open-source|오픈소스]] 방법과, 파라미터 수가 공개되지 않은 프런티어 모델의 계산 비용을 추정하는 공식을 제공합니다. 그 논증은 이런 비용을 보고하지 않는 것 자체가 윤리적 문제라는 것입니다. 데이터 거버넌스, 동의, 접근성, 문화적 적합성은 같은 단락에 속합니다(RAISE 항목, [[universal-design-for-learning|보편적 학습 설계]], [[accessibility|접근성]]). 더 완전한 논의는 [[equity-ethics-pedagogical-safety-research|교육에서의 AI 연구는 형평성, 접근성, 프라이버시, 윤리, 교수법적 안전을 어떻게 통합해야 하는가?]]에 있습니다.
 
 연구 과정에서 여러분 자신의 AI 사용도 같은 공개를 필요로 합니다. [[prisma-llm-ai-assisted-systematic-reviews-2026|Zabaleta와 Lin의 PRISMA-LLM 분석]]은 고찰 자동화 논문 888편을 통해 이 보고가 얼마나 고르지 않은지 보여 줍니다. 2023년 이후 소프트웨어 및 제품 논문의 38.0%는 평가를 전혀 보고하지 않았고, LLM 논문은 9.3%였습니다. 평균 보고 충실도는 LLM 논문 6.3, 소프트웨어 및 제품 논문 3.3이었습니다. LLM 사용의 84.1%가 독점 또는 호스팅 시스템에 의존했고, 공개 가중치는 4.9%뿐이었습니다. 그들의 프레임워크는 구현 공개와 결과 민감 평가를 다섯 개의 공개 등급에 걸쳐 분리하며, 이는 고찰 안에서 도구가 무엇을 했는지 서술하는 데 쓸 만한 템플릿입니다.
 
@@ -143,4 +143,4 @@ AIED 2025 학회 논문 전수를 검토한 연구는 공개 없는 LLM 도입�
 
 ## 다음으로 갈 곳
 
-[[research-methods-aied|AI 교육의 연구 방법]]은 이런 보고 결정 아래에 있는 설계 선택을 다루고, [[limitations-in-aied-research|AIEd 연구의 한계]]는 숫자가 붙은 실패 양식의 목록입니다. [[interpreting-and-applying-aied-research|AIEd 연구의 해석과 적용]]은 같은 문제의 독자 쪽이고, [[does-ai-help-students-learn|지속적 학습에 관한 증거]]는 이 측정치들이 대개 도달하려는 대상이며, [[evaluating-ai-interventions-methods]]는 측정치와 비교 설계를 다루고, [[checking-whether-educational-ai-works]]는 같은 질문의 더 짧은 판본입니다. 이 문헌이 채우지 못한 공백은 [[research-gaps-aied|AIEd 연구 격차]]를 보십시오.
+[[research-methods-aied|AI 교육의 연구 방법]]은 이런 보고 결정 아래에 있는 설계 선택을 다루고, [[limitations-in-aied-research|AIEd 연구의 한계]]는 숫자가 붙은 실패 양식의 목록입니다. [[interpreting-and-applying-aied-research|AIEd 연구의 해석과 적용]]은 같은 문제의 독자 쪽이고, [[does-ai-help-students-learn|지속적 학습에 관한 증거]]는 이 측정치들이 대개 도달하려는 대상이며, [[evaluating-ai-interventions-methods|교수자가 AI 관련 개입을 평가하는 데 사용할 수 있는 측정과 연구 방법은 무엇입니까?]]는 측정치와 비교 설계를 다루고, [[checking-whether-educational-ai-works|교육 aI가 올바르게 작동하고 있는지를, 점수만 잘 받는 것이 아니라, 어떻게 알 수 있을까요?]]는 같은 질문의 더 짧은 판본입니다. 이 문헌이 채우지 못한 공백은 [[research-gaps-aied|AIEd 연구 격차]]를 보십시오.

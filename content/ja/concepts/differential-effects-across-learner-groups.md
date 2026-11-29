@@ -26,7 +26,7 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [equity-in-ai-education, inclusive-learning, digital-divide, neurodiversity, accessibility, special-education, multilingual-learning, language-learning, bias-mitigation, culturally-relevant-pedagogy, universal-design-for-learning, assistive-technology, global-south, personalized-learning, learners, learner-identity, interpreting-and-applying-aied-research]
-connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-video-segmentation-computing-education, ai-divide-ses-personality-primary-education-2026, ai-tutoring-micro-rct-gcse-science-2026, all-girls-genai-makerspace-gender-equity-2026, arc-hubs-k12-ai-robotics-rural-2026, assistive-tech-neurodivergent-higher-ed-review-2026, bjet-genai-engagement-minority-ethnic-students-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, demographic-signals-llm-student-assessment-2026, edufair-bench-pedagogical-fairness-llm-tutors-2026, fairness-theatre-early-warning-systems-2026, genai-minoritized-knowledges-disability, gender-bias-transfer-llm-writing, hadra-ai-detector-accuracy-efl-2026, international-students-conversational-ai-adaptation, liu-course-integrated-ai-tutoring-rct-2026, marked-pedagogies-linguistic-bias-writing-feedback, nagy-ai-use-domestic-international-students-2026, neurodivergent-computing-students, petricini-ai-literacy-communication-equity-2026, porcaro-ai-grader-reliability-2026, porcaro-ai-grading-benchmark-2026, robot-assisted-language-learning-meta-analysis-2026, structural-silence-underrepresented-language-ai-2026, student-ai-inquiry-types-cs2-2026, student-attention-estimation-fairness-2026, wang-genai-metacognitive-prompting-preconceptions-2026, zhang-ai-students-disabilities-meta-analysis-2024]
+connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-video-segmentation-computing-education, ai-divide-ses-personality-primary-education-2026, ai-tutoring-micro-rct-gcse-science-2026, all-girls-genai-makerspace-gender-equity-2026, arc-hubs-k12-ai-robotics-rural-2026, assistive-tech-neurodivergent-higher-ed-review-2026, bjet-genai-engagement-minority-ethnic-students-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, demographic-signals-llm-student-assessment-2026, edufair-bench-pedagogical-fairness-llm-tutors-2026, fairness-theatre-early-warning-systems-2026, genai-minoritized-knowledges-disability, gender-bias-transfer-llm-writing, hadra-ai-detector-accuracy-efl-2026, international-students-conversational-ai-adaptation, liu-course-integrated-ai-tutoring-rct-2026, marked-pedagogies-linguistic-bias-writing-feedback, nagy-ai-use-domestic-international-students-2026, neurodivergent-computing-students, petricini-ai-literacy-communication-equity-2026, porcaro-ai-grader-reliability-2026, porcaro-ai-grading-benchmark-2026, robot-assisted-language-learning-meta-analysis-2026, structural-silence-underrepresented-language-ai-2026, student-ai-inquiry-types-cs2-2026, student-attention-estimation-fairness-2026, wang-genai-metacognitive-prompting-preconceptions-2026, zhang-ai-students-disabilities-meta-analysis-2024, li-visual-ai-equity-tension-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -46,7 +46,7 @@ connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-vide
 
 「この種類の学生に AI は機能する*か*」という問いの中には、二つの問いが隠れています。第一は効果についての問いです。ツールが異なる集団に対して異なる成果を生むかどうか。第二は利用についての問いです。異なる集団が同じツールを異なる形で採用・アクセス・相互作用するかどうか。それは、差別的な効果がまったくなくても成果を形づくることができます。このページはその両方を、集団ごとに扱い、文献が途切れるところを率直に述べます。
 
-これは隣接するページの単なる重複ではありません。[[equity-in-ai-education|教育における AI の公正性]]は規範的・構造的な枠組み——アクセス、代表性、成果の公正性、そして教育における AI が*どうあるべきか*という議論——を担います。[[inclusive-learning|包摂的な学習]]は設計の枠組みを担います。[[universal-design-for-learning|学びのユニバーサルデザイン]]を含みます。[[digital-divide|デジタルディバイド]]はアクセスとスキルの層を扱います。[[neurodiversity]]、[[special-education|特別教育]]、[[accessibility]]、[[multilingual-learning|多言語学習]]は単一の集団を深く扱います。このページに残されているのは、集団横断的な証拠の地図と評価の問いです。これらの効果がどう推定されるか、どの集団がそもそも研究されるか、そして集団水準の発見があなたに何をすることを許すか。
+これは隣接するページの単なる重複ではありません。[[equity-in-ai-education|教育における AI の公正性]]は規範的・構造的な枠組み——アクセス、代表性、成果の公正性、そして教育における AI が*どうあるべきか*という議論——を担います。[[inclusive-learning|包摂的な学習]]は設計の枠組みを担います。[[universal-design-for-learning|学びのユニバーサルデザイン]]を含みます。[[digital-divide|デジタルディバイド]]はアクセスとスキルの層を扱います。[[neurodiversity|ニューロダイバーシティ]]、[[special-education|特別教育]]、[[accessibility|アクセシビリティ]]、[[multilingual-learning|多言語学習]]は単一の集団を深く扱います。このページに残されているのは、集団横断的な証拠の地図と評価の問いです。これらの効果がどう推定されるか、どの集団がそもそも研究されるか、そして集団水準の発見があなたに何をすることを許すか。
 
 ## 集団差がどう報告されるか、そしてなぜそのほとんどができないのか
 
@@ -78,7 +78,7 @@ connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-vide
 
 論文数ではこれが最大の流れであり、ツールの効果とツールの害にきれいに分かれます。
 
-- **ツールの効果は有望で、ノイズが多いです。** [[robot-assisted-language-learning-meta-analysis-2026|Wang, Zhang and Zou（2026）]]は、ロボット支援の[[language-learning|言語学習]]に関する 11 件の研究（17 個の効果量、N = 595）をメタ分析し、全体的な正の効果（g = 0.83, 95% CI [0.46, 1.21]）を高い異質性とともに見出しました（I² = 84.4%）。検討された 6 つの調節変数のうち、ロボットと学習者の相互作用の種類だけが有意でした。この規模の証拠基盤は、調達決定ではなく暫定的な[[benchmark]]を支えます。
+- **ツールの効果は有望で、ノイズが多いです。** [[robot-assisted-language-learning-meta-analysis-2026|Wang, Zhang and Zou（2026）]]は、ロボット支援の[[language-learning|言語学習]]に関する 11 件の研究（17 個の効果量、N = 595）をメタ分析し、全体的な正の効果（g = 0.83, 95% CI [0.46, 1.21]）を高い異質性とともに見出しました（I² = 84.4%）。検討された 6 つの調節変数のうち、ロボットと学習者の相互作用の種類だけが有意でした。この規模の証拠基盤は、調達決定ではなく暫定的な[[benchmark|ベンチマーク]]を支えます。
 - **インフラ自体が、どんなツールが使われるよりも前に一様ではありません。** [[structural-silence-underrepresented-language-ai-2026|Roy and Roy（2026）]]はベンガル語を事例としてコーパスの隔たりを記録しています。英語のおよそ 49.5% に対して、グローバルなウェブコンテンツの 0.5% 未満であり、ベンガル語話者は世界人口のほぼ 4% を占めるにもかかわらず。
 - **教授言語が 294 名の高等教育の学生の成果を変えます。** 同じレビューは、外国語の内容が母語の教授よりも低い成果をもたらし、二言語の[[cs-education|プログラミング]]教授が英語のみの教授を上回ったと報告しています。
 - **検出器は第二言語の書き手を罰します。** [[hadra-ai-detector-accuracy-efl-2026|Hadra, Cambridge and Mesbah（2026）]]は Turnitin と Originality を 192 件のテキストに対してテストしました。ある検出器は専門家が書いた 48 件中 48 件を正しく分類しましたが、EFL 学生のテキスト 48 件中 4 件を誤分類しました（91.6%）。非対称性が要点です——誤りは、すでに書かれたものを精査されている集団に降りかかるのです。
@@ -99,7 +99,7 @@ connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-vide
 
 この流れは論文数では小さく、機構については強いものです。なぜなら証拠は、AI が人口統計的属性を一つ得たときにそれで*何をするか*に関するものだからです。
 
-- **[[personalized-learning|個別化]]はバイアスのベクトルです。** [[marked-pedagogies-linguistic-bias-writing-feedback|Marked Pedagogies]]は、学生の人種、言語、障害、達成度、または[[motivation|動機づけ]]でフィードバックが個別化されるとき、[[llm]]執筆フィードバックツールがステレオタイプに沿った称賛へと傾き、批判を差し控えることを示します——同一のエッセイに対して。
+- **[[personalized-learning|個別化]]はバイアスのベクトルです。** [[marked-pedagogies-linguistic-bias-writing-feedback|Marked Pedagogies]]は、学生の人種、言語、障害、達成度、または[[motivation|動機づけ]]でフィードバックが個別化されるとき、[[llm|大規模言語モデル（LLM）]]執筆フィードバックツールがステレオタイプに沿った称賛へと傾き、批判を差し控えることを示します——同一のエッセイに対して。
 - **人口統計の手がかりは暗黙でありえます。** 上の反事実的監査は、明示的なペルソナだけでなく会話履歴が採点とフィードバックの行動を動かしたことを見出しました——同じ[[demographic-signals-llm-student-assessment-2026|192,480 回の推論呼び出し]]の結果であり、*申告された*人口統計に関する開示規則が不十分である理由です。
 - **移動と言語の隔たりが支配しえます。** EduFair-Bench では、70B モデルは最大の言語と移民の隔まりを最小の教授法の隔まりと対にし、教授法的に強く見える家庭教師が、学生が誰に見えるかに最も敏感なものでありえます。
 - **認識論的な排除であり、単なる誤りではありません：** 上の[[genai-minoritized-knowledges-disability|少数化された知識の周縁化]]を参照。
@@ -121,7 +121,7 @@ connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-vide
 
 この調査の正直な発見は、いくつかの集団がどれほど薄いかということです。これらはそれぞれ、このページの隔たりではなく証拠基盤における本物の隔たりです。
 
-- **第一世代の学生：** 一つの研究が効果ではなく利用の差を報告しています。[[student-ai-inquiry-types-cs2-2026|CS2 の探究研究]]では、継続世代の学生は AI を積極的な[[problem-solving]]の協働者として扱い、第一世代の学生は確認的で検証志向の役割を担い、全体的により少ない問いを立てました。
+- **第一世代の学生：** 一つの研究が効果ではなく利用の差を報告しています。[[student-ai-inquiry-types-cs2-2026|CS2 の探究研究]]では、継続世代の学生は AI を積極的な[[problem-solving|問題解決]]の協働者として扱い、第一世代の学生は確認的で検証志向の役割を担い、全体的により少ない問いを立てました。
 - **第一世代の学生：最初の効果推定値であり、それは望ましくない方向に走ります。** [[liu-course-integrated-ai-tutoring-rct-2026|Liu ら（2026）]]のコース統合型[[intelligent-tutoring|AI 家庭教師]]の[[rct|無作為化試験]]は、上の項目が欠いているものを供給します——利用のパターンではなく測られた差別的な効果です。全標本で、最終成績に対する家庭教師アクセスの効果は、第一世代の学生にとって 2.87 点（0.28 SDs）より負の方向で、彼らにとって −5.10 点（−0.50 SDs）を、仲間にとって −2.23 点（−0.22 SDs）を含意します。差別的な効果は完全一致の標本でより大きかった（−3.89 点、−0.35 SDs）し、第一世代の学生は宿題の点とプラットフォームのページ閲覧数もより多く失いました。研究は機構を報告せず、その精度は成果によって変わりますが、方向は隔たりを縮める物語とは反対です。[[student-support-and-success|学術的な支援]]への事前アクセスが最も少なかった学生が、測られた最大の代償を負ったのです。
 - **留学生：** [[international-students-conversational-ai-adaptation|異文化適応の支援]]に関する一つの[[mixed-methods-research|混合手法]]研究（調査 n = 60、インタビュー n = 14）。
 - **留学生：測定された関与のパターンであり、効果の推定値ではありません。**

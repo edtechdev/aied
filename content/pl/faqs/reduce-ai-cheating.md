@@ -2,14 +2,16 @@
 title: "Jak ograniczyć oszukiwanie z użyciem SI na kursie?"
 created: "2026-08-25T09:20:00-04:00"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education, top-10-findings-ai-education-instructors]
+connected_videos: [ai-misuse-to-collaboration]
+connected_podcasts: [design-dont-detect]
 weight: 88
 audience: [instructors, assessment designers]
 foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
 assessment: [assessment]
-updated: "2026-11-15T15:47:44-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 translation_of: faqs/reduce-ai-cheating
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:49:27-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -56,7 +58,6 @@ Zacząć od etykiety. [[ai-assessment-scale-reform|Skala oceniania z SI (AIAS)]]
 Potem zmienić artefakt. [[meta-analysis-systematic-review|Przegląd systematyczny]] 72 badań nad generatywną SI w [[cs-education|edukacji informatycznej]] ocenia przeprojektowanie jako wykonalne i o największym wpływie, i wyróżnia jeden ruch: dodać element ustny lub inaczej ujawniający proces do co najmniej jednego oceniania o wysokiej stawce na kursie. Nazywa to jedyną najskuteczniejszą interwencją w korpusie. Detekcja to najcieńszy obszar, który przegląd obejmuje, zaledwie 3 badania, wobec 60-80% studentów informatyki deklarujących korzystanie z generatywnej SI w pracach kursowych, zwykle bez wyraźnej zgody nauczyciela, i 70% jednej krajowej próby kadry akademickiej wprost proszącej o szkolenie w projektowaniu oceniania odpornego na SI ([[kumar-genai-computing-education-systematic-review-2026|Kumar i in., 2026]]).
 
 Trzyletni kurs informatyczny pokazuje, jak daleko potrafi przesunąć zachowanie rusztowany proces ujawniania. [[shakil-scaffolding-genai-ethical-essay-2026|Shakil i in. (2026)]] wymagali samodzielnego szkicu z czteropunktową listą kontrolną, etapu udoskonalania przez SI bez przepisywania, formularza ujawnienia i ustrukturyzowanej refleksji, przy czym brakujący szkic lub formularz dawał zero. Przyjęcie wzrosło z około dwóch trzecich studentów w warunkach polityki dobrowolnej do 93% w roku z rusztowaniem; 81% i 84% użytkowników SI zgłaszało odrzucanie lub modyfikowanie sugestii, oceniający zakodowali 77-81% prac pod kątem krytycznego zaangażowania, a użycie SI nie przewidywało niezależnie jakości eseju po kontroli wcześniejszych umiejętności pisania. To raport z jednego kursu, a nie badanie kontrolowane, ale pokazuje, jak praca nad rzetelnością przesuwa się od wykrywania do warunków, w których studenci ujawniają i poprawiają.
-
 
 Menu, z grubsza w kolejności od tego, jak dobrze każda opcja przetrwa dużą grupę.
 
@@ -144,7 +145,7 @@ Szkodą wartą wyraźnego nauczania jest [[ai-misuse-learning-harm|luka między 
 
 ## Co się na Tobie odbije
 
-**„Nie mam czasu przeprojektować kursu w tym semestrze”.** Nie trzeba przeprojektowywać kursu. Wystarczy przeprojektować jedno zadanie: jeden samodzielny krok, jedna linijka rubryki z punktami. To zmiana na dwie godziny i właśnie ją wyróżnia przegląd 72 badań.
+**„Nie mam czasu przeprojektować kursu w tym semestrze”.** Nie trzeba przeprojektowywać kursu. Wystarczy przeprojektować jedno zadanie: jeden samodzielny krok, jedna linijka [[rubrics|rubryki]] z punktami. To zmiana na dwie godziny i właśnie ją wyróżnia przegląd 72 badań.
 
 **„Obrony ustne są niemożliwe przy 300 studentach”.** Więc nie prowadzić ich 300. Zwiększyć wagę części zamkniętej, wymagać artefaktów procesu i pobierać próbkę kontroli ustnych przy pracach, które wyglądają niespójnie z wcześniejszą pracą. Trzystu studentów nie potrzebuje 300 rozmów, żeby zmienić rachunek.
 

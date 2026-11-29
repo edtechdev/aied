@@ -93,7 +93,6 @@ Tepatlah tentang klaimnya. PAIRR mengukur pengalaman dan evaluasi siswa atas ump
 
 Alatnya sendiri dapat dirancang untuk melindungi langkah penalaran. [[favero-thinking-not-writing-chatbot-2026|Favero dkk. (2026)]] membangun MAIKE, chatbot [[socratic-method|Sokratik]] yang mendiagnosis argumen dan mengajukan pertanyaan bertarget tanpa menghasilkan teks esai. Dalam studi kelas bersama 65 siswa sekolah menengah, pengguna MAIKE menghabiskan lebih banyak giliran pada dialog tingkat gagasan daripada pengguna kontrol (56% vs 44%) dan berpindah antara diskusi dan penyuntingan; sekitar 40% siswa meningkatkan skor esai mereka. Studi itu tidak menunjukkan keunggulan nilai keseluruhan dibandingkan kontrol, jadi perlakukan sebagai demonstrasi desain tentang menghubungkan percakapan dengan revisi, bukan sebagai bukti bahwa chatbot menaikkan kualitas tulisan.
 
-
 ## Nilai apa yang dilakukan siswa dengan umpan balik itu
 
 [[feedback-literacy|Literasi umpan balik]] adalah kapasitas untuk mencari umpan balik, menilai kualitasnya, mengelola reaksi terhadapnya, dan mengubahnya menjadi revisi. Siswa yang lebih memilikinya memperoleh manfaat jauh lebih besar dari umpan balik AI. Siswa yang menganggap keluarannya otoritatif memperoleh lebih sedikit ([[ai-feedback-quality|Kualitas Umpan Balik AI]]).

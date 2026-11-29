@@ -95,7 +95,6 @@ Il lato del supporto ha un rischio proprio. [[shojaei-genai-dependence-critical-
 
 La stessa logica vale prima che gli studenti entrino nel mercato del lavoro. [[diener-incentivizing-learning-ai-assisted-work-2026|Diener et al. (2026)]] modellano l'assistenza dell'IA come una sequenza in cui la competenza cresce con la pratica indipendente e decade quando i lavoratori accettano le risposte dell'IA. Nel loro modello, i novizi possono restare intrappolati a bassa competenza e gli esperti possono perdere competenza anche mentre l'accuratezza dell'output resta alta, e i lavoratori strategici possono risolvere da soli anche quando l'IA è più accurata perché la competenza futura ha valore. L'articolo è teorico, non un intervento, ma affila la domanda curricolare: programma e premia la pratica indipendente invece di dare per scontato che l'output assistito dall'IA costruisca la capacità di sovrintendere al lavoro.
 
-
 Per la revisione del programma, separa le misure. La prestazione nel corso, l'alfabetizzazione all'IA dimostrata, la valutazione del supervisore di tirocinio, lo stato occupazionale e la qualità del lavoro sono esiti diversi con orizzonti temporali diversi, e un singolo intervento non può stabilirli tutti. La pagina sulle [[ai-literacy-evidence|evidenze sull'alfabetizzazione all'IA]] è l'inventario onesto di ciò che gli studi sugli interventi sostengono davvero.
 
 ## Affronta l'ansia per la carriera senza promettere certezze

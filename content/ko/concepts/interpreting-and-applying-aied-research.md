@@ -27,6 +27,8 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [limitations-in-aied-research, learning-design, ai-ed-evaluation, educational-measurement, assessment-validity, self-report-measures, learning-gains, differential-effects-across-learner-groups, research-methods-aied, ai-assisted-educational-research, meta-analysis-systematic-review, quantitative-research, benchmark, rct, intelligent-tutoring, cognitive-offloading, ai-use-disclosure, theory-development-aied]
 connected_articles: [oneill-presumed-effective-meta-analysis-2026, bartos-ai-learning-meta-meta-analysis-2026, weidlich-chatgpt-effect-search-cause-2025, ai-supported-instruction-stem-meta-analysis-2026, know-when-to-trust-ai-scoring-reliability-2026, verification-quality-reliance-calibration-genai-2026, citation-errors-hallucinations-computing-education-2026, stanford-evidence-base-ai-k12-2026, ai-tutoring-micro-rct-gcse-science-2026, chick-faculty-development-ethical-ai-2026, ai-tutoring-quality-k12-methodologies-2026, ai-assisted-assessment-instruction-higher-ed-2026, instruction-partners-ai-in-action-learning-tour-2026, ai-higher-ed-service-delivery-systematic-review-2026]
+connected_videos: [applying-aied-research]
+connected_podcasts: [performance-illusion]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -44,7 +46,7 @@ connected_articles: [oneill-presumed-effective-meta-analysis-2026, bartos-ai-lea
 
 ## 들어가며
 
-이 페이지는 무언가를 결정해야 하는 사람들을 위한 것입니다. 즉 과제를 바꿀지 궁금해하는 강사, 파일럿을 저울질하는 [[administrator]], 강의를 만드는 학습 설계자, 어떤 기능이 무엇을 해야 할지를 결정하는 소프트웨어 개발자, 또는 이들 가운데 누군가에게 발견을 설명하는 연구자입니다.
+이 페이지는 무언가를 결정해야 하는 사람들을 위한 것입니다. 즉 과제를 바꿀지 궁금해하는 강사, 파일럿을 저울질하는 [[administrator|관리자]], 강의를 만드는 학습 설계자, 어떤 기능이 무엇을 해야 할지를 결정하는 소프트웨어 개발자, 또는 이들 가운데 누군가에게 발견을 설명하는 연구자입니다.
 
 두 습관이 차이를 만들며, 둘 다 연구 훈련을 필요로 하지 않습니다.
 
@@ -60,7 +62,7 @@ connected_articles: [oneill-presumed-effective-meta-analysis-2026, bartos-ai-lea
 
 **1. 그것은 무엇에 비교되었으며, 그 비교는 공정했는가?** "AI를 쓴 학생들이 쓰지 않은 학생들보다 더 잘했다"는 말은 다른 학생들이 실제로 무언가를 하고 있었을 때만 여러분에게 무언가를 말해 줍니다. 비교가 평소와 같았다면 — 또는 아무것도 아니었다면 — 그 발견은 도구를 추가된 시간, 추가된 주의, 새로움과 묶습니다. 살펴볼 것: 그럴듯한 대안을 받은 **대조군**, 그리고 두 조건에의 무작위 배정.
 
-**2. 정확히 무엇을 측정했는가?** 이것이 흥미로운 주장들이 조용히 실패하는 곳입니다. 시험 점수, 숙제의 질, [[motivation]], 태도, [[student-engagement|참여]]가 하나의 "성취" 숫자로 통합되거나, *도구가 있는 자리에서의* 수행 측정이 학습으로 보고됩니다. 도구가 거기에 있다는 것에 의존하는 학습은 지속되는 학습과 같지 않습니다. 살펴볼 것: 기구가 무엇을 측정했는지, 그것이 그 집단에 대해 검증되었는지, 그리고 어떤 결과가 AI가 없는 자리에서 측정되었는지.
+**2. 정확히 무엇을 측정했는가?** 이것이 흥미로운 주장들이 조용히 실패하는 곳입니다. 시험 점수, 숙제의 질, [[motivation|동기]], 태도, [[student-engagement|참여]]가 하나의 "성취" 숫자로 통합되거나, *도구가 있는 자리에서의* 수행 측정이 학습으로 보고됩니다. 도구가 거기에 있다는 것에 의존하는 학습은 지속되는 학습과 같지 않습니다. 살펴볼 것: 기구가 무엇을 측정했는지, 그것이 그 집단에 대해 검증되었는지, 그리고 어떤 결과가 AI가 없는 자리에서 측정되었는지.
 
 **3. 누가, 몇 명이, 얼마나 오래 연구되었는가?** 한 강의의 학생 30명은 결과가 아니라 신호입니다. 4주 개입이 한 해에 관해 말해 줄 수 없습니다. 그리고 여러분과 다른 학생들에 관한 연구는 여전히 쓸모 있습니다. 그것은 여러분의 환경에 관한 가설이지 예측은 아닙니다. 살펴볼 것: 표본 크기, 참여자가 어떻게 모집되었는지, 단일 장소, 기간, 그리고 어떤 하위집단이 분석할 만큼 컸는지.
 
@@ -122,7 +124,7 @@ connected_articles: [oneill-presumed-effective-meta-analysis-2026, bartos-ai-lea
 - **지원 없는 조건을 측정하기.** 여러분의 결과가 학습이라면, 도구 없이 완수되는 과제를 포함하십시오. 지원된 수행만은 여러분의 구매자들을 오도하는 만큼 여러분을 오도할 것입니다.
 - **여러분의 자동화된 판단이 어떻게 검증되었는지를 보고하기** — 황금 표준, 보정 표적, 불일치를 누가 판정했는지 — 그리고 그것을 질이 아니라 신뢰성으로 보고하십시오.
 - **어떤 효과 주장에서든 버전과 날짜에 이름 붙이기.** 왜냐하면 여러분의 다음 릴리스가 그것을 무효로 하기 때문입니다.
-- **균형추들을 보이기:** 학생당 비용, [[accessibility]], 자료 처리, 그리고 무료 등급에 있는 학습자들에게 무슨 일이 일어나는지. [[ai-use-disclosure|AI 사용 공개]], [[privacy]], [[governance]]를 참고하십시오.
+- **균형추들을 보이기:** 학생당 비용, [[accessibility|접근성]], 자료 처리, 그리고 무료 등급에 있는 학습자들에게 무슨 일이 일어나는지. [[ai-use-disclosure|AI 사용 공개]], [[privacy|프라이버시]], [[governance|AI 거버넌스]]를 참고하십시오.
 
 ## 증거를 원하는 독자들을 위해
 
@@ -136,7 +138,7 @@ connected_articles: [oneill-presumed-effective-meta-analysis-2026, bartos-ai-lea
 
 **자동화된 판단의 [[assessment-validity|검증]]은 결과의 일부다.** 인간 코더와의 합의는 신뢰성 진술이며, 위의 상한이 그것이 질과 같지 않은 이유를 보여 줍니다([[machines-misread-pedagogical-quality|기계가 교수법적 질을 오독한다]]).
 
-**도구의 연식은 일급 한계다.** AI 지원 평가에 관한 한 고찰은 자신의 발견들이 특정 시점의 특정 모형 버전들을 반영하며, 분야의 움직임이 모형 능력에 관한 어떤 서술도 몇 달 안에 잠재적으로 낡게 만든다는 점을 지적합니다([[ai-assisted-assessment-instruction-higher-ed-2026|AI-Assisted Assessment and Instruction in Higher Education]]). 범위 주장을 그것의 세대에 한정하십시오. 즉 "[[generative-ai|생성형 AI]]가 X를 향상시켰다"는 이전되지 않는 반면, "GPT-4 시대의 도구가, 이 과제에서, 이 [[scaffolding]]과 함께"는 그렇습니다.
+**도구의 연식은 일급 한계다.** AI 지원 평가에 관한 한 고찰은 자신의 발견들이 특정 시점의 특정 모형 버전들을 반영하며, 분야의 움직임이 모형 능력에 관한 어떤 서술도 몇 달 안에 잠재적으로 낡게 만든다는 점을 지적합니다([[ai-assisted-assessment-instruction-higher-ed-2026|AI-Assisted Assessment and Instruction in Higher Education]]). 범위 주장을 그것의 세대에 한정하십시오. 즉 "[[generative-ai|생성형 AI]]가 X를 향상시켰다"는 이전되지 않는 반면, "GPT-4 시대의 도구가, 이 과제에서, 이 [[scaffolding|스캐폴딩]]과 함께"는 그렇습니다.
 
 **벤치마크 표적은 움직이므로**, 어떤 시스템이 오늘 포화하거나 실패하는 결과는 다음 릴리스로 뒤집힐 수 있으며, 포화와 오염 점검은 어떤 벤치마크 기반 주장과 나란히 놓여야 합니다.
 

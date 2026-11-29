@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-11-01"
     agent: hermes-agent
 connected_concepts: [research-methods-aied, ai-ed-evaluation, educational-measurement, generative-ai, higher-ed, ai-education, student-support-and-success]
-connected_articles: [roy-aila-lesson-planning-teacher-choices-2026, generative-ai-education-productivity-gaps, genai-can-harm-teaching-rct-2026, access-not-enough-ai-tutoring-2026, ai-tutoring-micro-rct-gcse-science-2026, studentbench-ai-human-tutoring-gre-2026, liu-course-integrated-ai-tutoring-rct-2026, barcaui-chatgpt-cognitive-crutch-knowledge-retention-2025]
+connected_articles: [roy-aila-lesson-planning-teacher-choices-2026, generative-ai-education-productivity-gaps, genai-can-harm-teaching-rct-2026, access-not-enough-ai-tutoring-2026, ai-tutoring-micro-rct-gcse-science-2026, studentbench-ai-human-tutoring-gre-2026, liu-course-integrated-ai-tutoring-rct-2026, barcaui-chatgpt-cognitive-crutch-knowledge-retention-2025, polanco-dewitte-curriculum-tailoring-premium-2025]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -65,7 +65,7 @@ La randomisation est ce qui distingue un ECR des autres dispositifs : en répart
 - **Forces :** l'inférence causale la plus solide ; une mesure nette des résultats ; le soutien à l'estimation des tailles d'effet ; l'équilibrage des facteurs de confusion par la randomisation.
 - **Limites :** coûteux et lent ; des cadres artificiels peuvent réduire la validité écologique ; les outils d'IA évoluent plus vite que les essais ne peuvent être menés ; de petits échantillons sous-dimensionnent souvent la détection d'effets significatifs ; des contraintes éthiques pèsent sur le fait de priver un groupe témoin d'une IA potentiellement bénéfique. Deux de ces limites changent de forme lorsque l'affectation est en grappes : l'échantillon effectif devient le nombre de *grappes* plutôt que le nombre d'étudiants, de sorte qu'un essai peut être grand en effectif et mince selon cette mesure — les 2 379 étudiants de Liu et coll. reposent sur 34 grappes au niveau de l'enseignant — et lorsque l'adoption est volontaire et faible, une estimation en intention de traiter répond à la question de savoir si l'offre de l'outil a changé les résultats, et non à celle de savoir si son usage l'a fait.
 
-Pour un traitement plus complet du dispositif expérimental dans l'IA éducative — y compris sur les cas où un ECR convient plutôt qu'un dispositif quasi expérimental, par enquête ou computationnel — voir [[research-methods-aied]].
+Pour un traitement plus complet du dispositif expérimental dans l'IA éducative — y compris sur les cas où un ECR convient plutôt qu'un dispositif quasi expérimental, par enquête ou computationnel — voir [[research-methods-aied|les méthodes de recherche en AIED]].
 
 ## Idées fausses courantes
 

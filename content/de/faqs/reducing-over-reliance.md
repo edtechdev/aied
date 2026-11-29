@@ -1,8 +1,9 @@
 ---
 title: "Wie halte ich Studierende davon ab, übermäßig von KI abhängig zu werden?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-11-15T15:46:39-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 connected_faqs: [study-with-ai, verify-ai-output, asynchronous-online-courses-ai, ai-disabled-neurodivergent-learners]
+connected_podcasts: [design-dont-detect]
 weight: 80
 type: faq
 foundations: [cognitive-offloading, reducing-ai-misuse]
@@ -13,7 +14,7 @@ research_method: [literature review, experiment]
 audience: [instructors, instructional designers]
 level: [higher ed, secondary, k 12]
 translation_of: faqs/reducing-over-reliance
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-27T18:15:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -129,6 +130,16 @@ Feedback, das auf eine stabile Überzeugung zielt, wirkt vor dem Beginn einer Au
 
 Die Formulierung des Prompts zählt weniger als seine Position. Fragen Sie vor einer Einheit, was die Studierende für schwierig hält und warum. Fragen Sie während der Einheit, an welchem Schritt sie hängt und was sie versucht hat. Eine Reflexion am Projektende hält überwiegend fest, was geschehen ist – weshalb sie so wenig verändert. Halten Sie die Vorhersage auf derselben Seite wie die Arbeit, damit der Vergleich am Ende keine Ablage braucht.
 
+## Können Studierende lernen, es zu erkennen?
+
+Ja, mit einem Vorbehalt, der für die Planung zählt. Studierende können lernen zu bemerken, wann ein Werkzeug für sie denkt, aber die Fähigkeit entsteht aus der Übung, Ausgaben an einem Maßstab zu beurteilen, nicht aus mehr Nutzung des Werkzeugs. Eine studierende Person, die nie Kriterien für eine gute Antwort bekommen hat, hat nichts, woran sie die Antwort des Modells messen könnte. [[yu-verification-without-criteria-2026|Yu und Kolleginnen und Kollegen (2026)]] nennen das Ergebnis Verifikation ohne Kriterien.
+
+Ihre Übersicht über 65 Studien fand Überwachung und Bewertung in fast jeder Studie und keine Studie, die den Lernenden die Kriterien vermittelte, an denen eine KI-Ausgabe zu beurteilen wäre. Die Interventionen forderten Pausen und Erklärungen an, was den Anschein von Reflexion erzeugen kann, ohne einen Maßstab, gegen den reflektiert würde. Die praktische Konsequenz ist, die Kriterien vor der ersten Anfrage zu benennen und die studierende Person dann zu bitten, sie auf die Ausgabe anzuwenden.
+
+Die Trainingsbefunde sind vielversprechend und indirekt. [[ai-literacy-evidence|KI-Kompetenz-Interventionen]] erzielen größere Gewinne, wenn sie in eine fachliche Aufgabe eingebettet sind und mehr als einmal stattfinden, und das Fünf-Stufen-Kontinuum ist praxisbasiert statt validiert. [[suazo-cognitive-offloading-critical-autonomy-review-2026|Suazo und Kolleginnen und Kollegen (2026)]] fanden, dass Pädagogik und Assessment-Design das Ergebnis stärker vermitteln als die Technologie. Keine Studie hier prüft, ob Studierende die Erkennung Wochen später in eine Aufgabe ohne Werkzeug mitnehmen. Behandeln Sie es als erlernbare Routine mit einer messbaren Wette: ein Kriteriensatz vor der Anfrage, eine Prüfung nach der Ausgabe und ein Vergleich ohne Werkzeug, um zu sehen, ob die Lücke kleiner wird.
+
+Die an Studierende gerichtete Version dieser Routine steht in [[study-with-ai]].
+
 ## Rechnen Sie damit, dass sich das Risiko ballt
 
 [[lodge-loble-cognitive-offloading-2026|Lodge und Loble (2026)]] verorten das Risiko in Vorwissen und Selbstregulation und benennen eine **metakognitive [[equity-in-ai-education|Gerechtigkeitslücke]]**: KI gut zu nutzen verlangt Ressourcen, die Novizen fehlen, also sind die Studierenden, die die Übung am meisten brauchen, die wahrscheinlichsten, das Lernen selbst zu delegieren. Sie berichten, dass 80% der australischen Studierenden KI bereits nutzen und dass zwei Drittel der Lehrkräfte in der frühen Sekundarstufe es tun (OECD 2025).
@@ -173,7 +184,7 @@ Damit bleibt Ihnen eine vernünftige Wette, günstig gemacht. Ändern Sie eine A
 
 **„Werden die schwächeren Studierenden die unbegleitete Prüfung nicht einfach verfehlen?"** Manchmal ja, und dieses Ergebnis ist Information statt Urteil. Eine werkzeugfreie Prüfung, die ein großer Teil einer Klasse nicht besteht, sagt, dass die Übung die Leistung getragen hat, und das war, was Sie wissen mussten. Gewichten Sie sie als Beleg, unterrichten Sie nach, was sie offenlegt, und bieten Sie einen zweiten Versuch auf einer parallelen Aufgabe an. Keine Studie hier prüft, ob Nachunterrichten nach einer verfehlten unbegleiteten Prüfung das Lernen wiederherstellt, also ist dieser Teil Ihr professionelles Urteil.
 
-**„Manche meiner Studierenden nutzen KI als ehrliches Gerüst. Soll ich sie daran hindern?"** Nein. Eine Studierende, die einen Hinweis liest, den Schritt versucht und das Ergebnis prüft, betreibt die duplikative Auslagerung, die das Entfernen des Werkzeugs übersteht. Was Sie wollen, ist eine Aufgabe, die diese Nutzung verfügbar hält und die exekutive Version weniger belohnt – eine Frage dessen, was die Aufgabe einsammelt und wofür die Rubrik Punkte gibt.
+**„Manche meiner Studierenden nutzen KI als ehrliches Gerüst. Soll ich sie daran hindern?"** Nein. Eine Studierende, die einen Hinweis liest, den Schritt versucht und das Ergebnis prüft, betreibt die duplikative Auslagerung, die das Entfernen des Werkzeugs übersteht. Was Sie wollen, ist eine Aufgabe, die diese Nutzung verfügbar hält und die exekutive Version weniger belohnt – eine Frage dessen, was die Aufgabe einsammelt und wofür die [[rubrics|Rubrik]] Punkte gibt.
 
 **„Die Belege sind dünn, warum also überhaupt etwas ändern?"** Sie sind an bestimmten Stellen dünn, die die genannten Grenzen benennen. Was über die Studien hinweg konsistent ist, ist die Richtung: Platzierung, sichtbares Prüfen und ein unbegleitetes Maß. Eine geänderte Aufgabe mit festgehaltenem unbegleitetem Ergebnis ist eine kleine genug Wette, um sie auf dieser Basis einzugehen.
 
@@ -191,4 +202,4 @@ Damit bleibt Ihnen eine vernünftige Wette, günstig gemacht. Ändern Sie eine A
 
 ## Wie es weitergeht
 
-Die benachbarte Frage, ob KI überhaupt Lernen erzeugt, behandelt [[does-ai-help-students-learn]]. [[reduce-ai-cheating]] behandelt Integrität und die Grenzen der Detektion, und [[redesign-assessment-ai-era]] behandelt die Assessment-Architektur, die diese Seite voraussetzt. Zu den zugrundeliegenden Ideen siehe [[cognitive-offloading|Kognitive Auslagerung]], [[metacognition|Metakognition]] und [[desirable-difficulties|Wünschenswerte Schwierigkeiten]].
+Die benachbarte Frage, ob KI überhaupt Lernen erzeugt, behandelt [[does-ai-help-students-learn|Hilft KI-Nutzung meinen Studierenden tatsächlich beim Lernen?]]. [[reduce-ai-cheating|Wie kann ich KI-Betrug in meinem Kurs reduzieren?]] behandelt Integrität und die Grenzen der Detektion, und [[redesign-assessment-ai-era|Wie gestalte ich Assessment neu, damit eine Note weiterhin etwas Vertretbares darüber sagt, was die Person weiß oder kann?]] behandelt die Assessment-Architektur, die diese Seite voraussetzt. Zu den zugrundeliegenden Ideen siehe [[cognitive-offloading|Kognitive Auslagerung]], [[metacognition|Metakognition]] und [[desirable-difficulties|Wünschenswerte Schwierigkeiten]].

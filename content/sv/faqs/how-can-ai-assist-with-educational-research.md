@@ -38,7 +38,7 @@ Det korta svaret för det mötet: AI kan ta sökning, en första sållningsomgå
 
 **2.** Lägg automatiseringen på sållningen. Behåll dataextrahering, avstämning och syntes hos människor.
 
-**3.** Fastställ kodningsschemat och rubriken innan en automatiserad omgång rör vid data.
+**3.** Fastställ kodningsschemat och [[rubrics|rubriken]] innan en automatiserad omgång rör vid data.
 
 **4.** Bestäm vad verifiering betyder och vem som signerar den. Överensstämmelse mellan en modell och en kodare är ett likhetsmått, inte ett kvalitetsresultat.
 
@@ -65,7 +65,6 @@ Merparten av vinsten kommer från två designbeslut. Skriv beslutsregler för gr
 Delegeringen kan vara finmaskigare än allt-eller-inget. [[agreement-not-quality-llm-coding-verification|En blind verifieringsstudie]] klassificerade 15 av 72 poster i kodningsschemat som påvisbart krävande mänsklig expertis, 12 som bättre lämpade för en modell och 16 som lämpade för förtroendebaserad triage. Sortera dina egna poster så, och arbetsbesparingen landar där den är säker.
 
 Ämnesmodellering kan utvidga den strukturen utan att ta över tolkningen. [[ober-prompt-engineering-interview-transcripts-2026|Ober, Courey och Flor (2026)]] kombinerade grundad kodning, SentenceBERT-inbäddningar klustrade med Affinity Propagation och GPT-4-märkning på sex fokusgrupper med 13 lärare. Mänsklig granskning tog bort 18 kommunikationskluster och 16 kluster för digital kompetens som var samtalsutfyllnad, vilket lämnade 14 respektive 16 meningsfulla kluster; ChatGPT-4o och Copilot kom överens om 33,3 % respektive 43,8 % av märkningarna, med cosinuslikhet 0,835–0,880, och den mänskliga granskningen fann inga tydliga hallucinationer. Studien är en genomarbetad pipeline, inte en jämförelse: den har ingen arm med bara människor eller bara AI, och 13 lärare kan inte etablera generaliserbarhet. Använd den för att se arbetsfördelningen, inte som bevis för att hybriden slår alternativen.
-
 
 ## Bestäm vad verifiering betyder och vem som signerar den
 

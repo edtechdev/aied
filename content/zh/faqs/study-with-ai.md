@@ -11,6 +11,7 @@ research_method: [experiment, literature review, survey]
 audience: [learners, instructors]
 level: [higher ed, secondary]
 connected_resources: [gemini-notebook]
+connected_faqs: [reducing-over-reliance, verify-ai-output, how-ai-impacts-students, ai-anxiety-wellbeing]
 source_updated: "2026-11-13T00:25:09-05:00"
 translation_of: faqs/study-with-ai
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"

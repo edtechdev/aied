@@ -52,13 +52,13 @@ Două familii de cifre domină această literatură. Ambele măsoară cât de mu
 
 **Scorurile de acord** (QWK, kappa ponderat pătratic) măsoară cât de aproape se aliniază notele modelului cu ale unui om. Un model poate potrivi evaluatorul la nota finală fiind totuși greșit în privința motivului, iar motivul este partea din care studentul învață.
 
-Un student poate ajunge la un răspuns greșit pe o cale greșită care arată ca una corectă, și niciun scor de similaritate nu observă. Dacă raționamentul este lucrul care te interesează, măsura trebuie să îl citească: o rubrică aplicată de o persoană sau o verificare scrisă pentru acel pas anume.
+Un student poate ajunge la un răspuns greșit pe o cale greșită care arată ca una corectă, și niciun scor de similaritate nu observă. Dacă raționamentul este lucrul care te interesează, măsura trebuie să îl citească: o [[rubrics|rubrică]] aplicată de o persoană sau o verificare scrisă pentru acel pas anume.
 
-Asistentul de la cursul de Sisteme de control liniare raportează asta corect. Cea mai bună configurație a acestuia a atins un scor de similaritate de **0,4093** față de răspunsurile de referință, cu îmbunătățirea măsurată în mod fiabil peste zero, iar autorii spun deschis că cifrele măsoară formularea și formatul ([[lora-finetuned-control-systems-course-qa-2026]]). Scorul este modest, iar lucrarea rămâne utilă, pentru că spune ce acoperă scorul.
+Asistentul de la cursul de Sisteme de control liniare raportează asta corect. Cea mai bună configurație a acestuia a atins un scor de similaritate de **0,4093** față de răspunsurile de referință, cu îmbunătățirea măsurată în mod fiabil peste zero, iar autorii spun deschis că cifrele măsoară formularea și formatul ([[lora-finetuned-control-systems-course-qa-2026|Lu et al., 2026]]). Scorul este modest, iar lucrarea rămâne utilă, pentru că spune ce acoperă scorul.
 
 ## Evaluează fiecare rezultat separat
 
-În proiectul WrAFT, un model ajustat fin a atins un scor de acord de **0,84** cu evaluatorii umani pe 360 de eseuri TOEFL ținute deoparte. Este un rezultat puternic pentru notare. Modelul aceluiași proiect, antrenat să scrie feedback, a produs rezultate trunchiate și neinterpretabile, în timp ce simpla [[prompt-engineering|promptare]] a unui alt model a produs feedback pe care profesorii l-au preferat ([[wraft-automated-writing-evaluation-argumentative-2026]]).
+În proiectul WrAFT, un model ajustat fin a atins un scor de acord de **0,84** cu evaluatorii umani pe 360 de eseuri TOEFL ținute deoparte. Este un rezultat puternic pentru notare. Modelul aceluiași proiect, antrenat să scrie feedback, a produs rezultate trunchiate și neinterpretabile, în timp ce simpla [[prompt-engineering|promptare]] a unui alt model a produs feedback pe care profesorii l-au preferat ([[wraft-automated-writing-evaluation-argumentative-2026|Labib, 2026]]).
 
 Baza de cunoștințe poartă același eșec într-o a doua formă: o implementare al cărei modul de notare a obținut scoruri bune și al cărei feedback a ajuns tăiat la mijlocul propoziției și ilizibil. Nimic din cifra de titlu nu spunea asta.
 
@@ -68,7 +68,7 @@ Așadar, fă lista rezultatelor pe care le produce sistemul, apoi dă fiecăruia
 
 O corelație îți spune că modelul are de obicei dreptate. Nu îți spune ce să faci în ocaziile când nu are. Rezultatul despre rutarea după încredere este cel mai curat șablon de aici și este destul de scurt ca să îl copiezi.
 
-Încrederea s-a dovedit un semnal de avertizare fiabil: atunci când modelul era nesigur, era mai probabil să greșească (**β = -0,602, p < 0,001**). Echipa a trimis la un om cele mai puțin sigure **20%** dintre răspunsuri. Acea singură regulă a ridicat acordul cu notele umane de la **0,78 la 0,82** și a redus munca de notare manuală cu aproximativ **80%** ([[know-when-to-trust-ai-scoring-reliability-2026]]).
+Încrederea s-a dovedit un semnal de avertizare fiabil: atunci când modelul era nesigur, era mai probabil să greșească (**β = -0,602, p < 0,001**). Echipa a trimis la un om cele mai puțin sigure **20%** dintre răspunsuri. Acea singură regulă a ridicat acordul cu notele umane de la **0,78 la 0,82** și a redus munca de notare manuală cu aproximativ **80%** ([[know-when-to-trust-ai-scoring-reliability-2026|Organisciak and Acar, 2026]]).
 
 Uită-te la ce conține raportul: un prag, o persoană și o economie. „Acord 0,84” nu conține niciunul dintre ele, de aceea este greu de folosit și ușor de contestat.
 
@@ -76,27 +76,27 @@ Uită-te la ce conține raportul: un prag, o persoană și o economie. „Acord 
 
 Multe echipe folosesc acum un al doilea model ca să îl judece pe primul. Aranjamentul este rezonabil, iar al doilea model nu are automat dreptate.
 
-Un studiu care a pus un model de frontieră să scrie indicii pentru un [[intelligent-tutoring|sistem de tutorat inteligent]] a constatat că aproximativ **35%** dintre ele erau prea generale, incorecte sau dezvăluiau răspunsul, iar verificările automate de calitate ale modelului nu erau de acord cu judecata umană în privința celor rele ([[reddig-maclellan-personalized-feedback-llm-2026]]).
+Un studiu care a pus un model de frontieră să scrie indicii pentru un [[intelligent-tutoring|sistem de tutorat inteligent]] a constatat că aproximativ **35%** dintre ele erau prea generale, incorecte sau dezvăluiau răspunsul, iar verificările automate de calitate ale modelului nu erau de acord cu judecata umană în privința celor rele ([[reddig-maclellan-personalized-feedback-llm-2026|Reddig, 2025]]).
 
 Versiunea practică: ia un eșantion de vreo cincizeci de rezultate, pune o persoană să le evalueze și compară cu evaluările verificatorului tău. Acolo unde cele două se despart, ai aflat ceva despre verificator. Păstrează eșantionul și tabelul dezacordurilor, pentru că ele sunt și produsul care răspunde unui recenzent care întreabă de unde știi.
 
 ## Măsoară chiar mărimea respectivă, atunci când sarcina permite
 
-Corectura cea mai curată este să antrenezi modelul pe aceeași mărime pe care intenționezi să o măsori. Un model ajustat fin a fost antrenat să reproducă proprietățile statistice ale întrebărilor de test: cât de greu este fiecare item, cât de bine separă studenții puternici de cei slabi. A învățat acele tipare, în loc să i se spună ([[multimodal-item-parameter-estimation-2026]]). Pentru că ținta era o proprietate a evaluării înseși, evaluarea a putut să fie despre acea proprietate, nu despre formulare.
+Corectura cea mai curată este să antrenezi modelul pe aceeași mărime pe care intenționezi să o măsori. Un model ajustat fin a fost antrenat să reproducă proprietățile statistice ale întrebărilor de test: cât de greu este fiecare item, cât de bine separă studenții puternici de cei slabi. A învățat acele tipare, în loc să i se spună ([[multimodal-item-parameter-estimation-2026|Ormerod and Kim, 2026]]). Pentru că ținta era o proprietate a evaluării înseși, evaluarea a putut să fie despre acea proprietate, nu despre formulare.
 
-Raportează progresia, nu doar punctul final. [[simulation|Simulatorul]] de scriere SWIM a publicat scorul fiecărei etape alături: promptare bazată pe rubrică **0,577**, ajustare fină **0,474 ± 0,023**, [[reinforcement-learning|învățare prin întărire]] **0,618 ± 0,005** ([[swim-student-writing-simulation-2026]]). Un cititor poate vedea din acel tabel dacă antrenarea a făcut ceva. O singură cifră finală nu îi poate spune, și ascunde o etapă în care modelul ajustat fin a mers mai rău decât promptul.
+Raportează progresia, nu doar punctul final. [[simulation|Simulatorul]] de scriere SWIM a publicat scorul fiecărei etape alături: promptare bazată pe rubrică **0,577**, ajustare fină **0,474 ± 0,023**, [[reinforcement-learning|învățare prin întărire]] **0,618 ± 0,005** ([[swim-student-writing-simulation-2026|Do, 2026]]). Un cititor poate vedea din acel tabel dacă antrenarea a făcut ceva. O singură cifră finală nu îi poate spune, și ascunde o etapă în care modelul ajustat fin a mers mai rău decât promptul.
 
 ## Compară cu ceva din afara proiectului tău
 
 Ia mai întâi o linie de bază, inclusiv una ieftină. Modelul asistentului de curs, fără ancorare, a obținut mai puțin decât o simplă căutare pe cuvinte-cheie, ceea ce este genul de rezultat care schimbă foaia de parcurs și costă o zi de căutare.
 
-Un etalon extern îți spune apoi dacă cifra ta valorează ceva. Pe etalonul de [[pedagogy|pedagogie]] CDPK, EduQwen a atins **96,52%** față de **90,55%** pentru Gemini-3 Pro ([[singh-eduqwen-pedagogical-rl-2026]]). Pedagogy Benchmark, construit din examene reale de dezvoltare profesională a [[teacher-role|profesorilor]] și acoperind **97 de modele**, a găsit acuratețe între **28% și 89%** ([[cdpk-pedagogy-benchmark-llms|Lelièvre et al., 2025]]).
+Un etalon extern îți spune apoi dacă cifra ta valorează ceva. Pe etalonul de [[pedagogy|pedagogie]] CDPK, EduQwen a atins **96,52%** față de **90,55%** pentru Gemini-3 Pro ([[singh-eduqwen-pedagogical-rl-2026|Singh, 2026]]). Pedagogy Benchmark, construit din examene reale de dezvoltare profesională a [[teacher-role|profesorilor]] și acoperind **97 de modele**, a găsit acuratețe între **28% și 89%** ([[cdpk-pedagogy-benchmark-llms|Lelièvre et al., 2025]]).
 
 La o sarcină despre predare, modelele au mers de la slab la bun, așa că un rezultat de etalon așază sistemul tău undeva într-un interval larg.
 
 ## Testează siguranța pe o conversație întreagă
 
-Cea mai mare parte a testării de siguranță verifică un singur schimb. Prejudiciile care contează în tutorat se acumulează. SafeTutors a constatat că până și modelele construite anume pentru predare se degradează de-a lungul unei conversații lungi și pot dezvălui răspunsuri pe care ar trebui să le rețină ([[hazra-safetutors-pedagogical-safety-2026]]).
+Cea mai mare parte a testării de siguranță verifică un singur schimb. Prejudiciile care contează în tutorat se acumulează. SafeTutors a constatat că până și modelele construite anume pentru predare se degradează de-a lungul unei conversații lungi și pot dezvălui răspunsuri pe care ar trebui să le rețină ([[hazra-safetutors-pedagogical-safety-2026|Hazra, 2026]]).
 
 Rulează verificarea pe conversații complete și scrie deliberat replicile de test: studentul care greșește, cel care insistă, cel care încearcă să convingă modelul să iasă din rol. Un tutore care rezistă zece replici și cedează la a unsprezecea pică exact testul care contează, iar o suită pe fiecare răspuns separat îl va nota ca fiind curat.
 
@@ -104,7 +104,7 @@ Rulează verificarea pe conversații complete și scrie deliberat replicile de t
 
 A genera [[simulating-students|studenți simulați]] în loc să recrutezi studenți reali face evaluarea mult mai ieftină. Un student simulat este și un instrument de măsurare, și poate greși în felurile în care instrumentele greșesc: prea cooperant, prea fluent, prea rapid să accepte un indiciu.
 
-Cel mai direct test de aici a comparat studenți simulați și studenți promptați cu **382 de dialoguri ținute deoparte** din cea mai mare colecție publică de dialoguri reale student-tutore la matematică, folosind șapte măsuri care acoperă limbajul, comportamentul și gândirea ([[simulated-students-tutoring-dialogues-2026]]). Alte lucrări împing realismul din unghiuri diferite: [[inside-llm-student-simulator-reasoning-2026|INSIDE]] antrenează modele să acționeze și să gândească precum studenții, iar profilurile conștiente de istoric condiționează simularea pe trecutul unui student, nu pe o personă fixă ([[history-aware-student-simulation|simulare de student conștientă de istoric]]).
+Cel mai direct test de aici a comparat studenți simulați și studenți promptați cu **382 de dialoguri ținute deoparte** din cea mai mare colecție publică de dialoguri reale student-tutore la matematică, folosind șapte măsuri care acoperă limbajul, comportamentul și gândirea ([[simulated-students-tutoring-dialogues-2026|Scarlatos, 2026]]). Alte lucrări împing realismul din unghiuri diferite: [[inside-llm-student-simulator-reasoning-2026|INSIDE]] antrenează modele să acționeze și să gândească precum studenții, iar profilurile conștiente de istoric condiționează simularea pe trecutul unui student, nu pe o personă fixă ([[history-aware-student-simulation|simulare de student conștientă de istoric]]).
 
 Dacă platforma ta de testare este un student simulat, validează simulatorul față de transcrieri reale înainte să îl lași să îți noteze tutorele.
 

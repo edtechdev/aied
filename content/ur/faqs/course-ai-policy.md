@@ -2,6 +2,7 @@
 title: "میں کورس کی AI پالیسی کیسے لکھوں اور اسے طلبہ تک کیسے پہنچاؤں؟"
 created: "2026-09-16T15:58:20-04:00"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
+connected_podcasts: [design-dont-detect]
 weight: 70
 type: faq
 foundations: [academic-integrity, framing-ai-use-for-students, reducing-ai-misuse]

@@ -30,7 +30,7 @@ ai_assist:
 
 - 当你在黑板上演示一个解法时，学生在那段时间里应该在做什么？如果你说不出这项活动是什么，他们学到的是什么？
 - 解题示例帮助新手，却可能伤害已有先备知识的学生。在你做出选择之前，你如何知道某个学生属于哪一组？
-- 一个解题示例移除了让[[problem-solving]]变得费力的那种搜寻。这种移除何时有帮助，何时又拿走了学习？
+- 一个解题示例移除了让[[problem-solving|问题解决]]变得费力的那种搜寻。这种移除何时有帮助，何时又拿走了学习？
 - 学生常常更喜欢静态示例而非交互版本。这一偏好告诉你，他们把它用来做什么？
 - 如果[[intelligent-tutoring|AI 导师]]能按需生成示例，是什么阻止它成为对每一次挣扎的默认回答？
 
@@ -56,7 +56,7 @@ ai_assist:
 
 **示例可能挤走产生理解的努力。** 解题示例与[[desirable-difficulties|可取的困难]]同属一族，但指向相反：它刻意移除一种困难。[[zhang-perceptual-scaffolding-desirable-difficulties-math-2026|关于数学中知觉脚手架的研究]]在实践中显示了这一张力：让题目变得可读的支持，也可能让它太容易思考。问题不在于是否搭脚手架，而在于脚手架把哪一种加工留给了学生。
 
-**自适应安排优于固定配给。** [[adaptive-scaffolding-cognitive-engagement-its|一项比较自适应策略的智能辅导研究]]发现两种自适应策略都优于非[[adaptive-learning|自适应]]教学，而[[reinforcement-learning]]策略在其大多数分配中选择引导式示例，却仍然优于固定序列。[[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]]从[[help-seeking]]一侧得出同样的结论：只在笼统问题上触发的自适应时机，避免了变成专长反转问题。[[oatutor-open-source-adaptive-tutor-2023|OATutor]]在一个[[open-source]]导师中显示了同样的原则：示例引导的练习是被排序的，而不是随处提供。
+**自适应安排优于固定配给。** [[adaptive-scaffolding-cognitive-engagement-its|一项比较自适应策略的智能辅导研究]]发现两种自适应策略都优于非[[adaptive-learning|自适应]]教学，而[[reinforcement-learning|强化学习]]策略在其大多数分配中选择引导式示例，却仍然优于固定序列。[[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]]从[[help-seeking|求助行为（Help-Seeking）]]一侧得出同样的结论：只在笼统问题上触发的自适应时机，避免了变成专长反转问题。[[oatutor-open-source-adaptive-tutor-2023|OATutor]]在一个[[open-source|开源]]导师中显示了同样的原则：示例引导的练习是被排序的，而不是随处提供。
 
 **解题示例不能替代对学习者自己尝试的反馈。** 示例文献关乎最初的获得。一旦学生在产出作品，问题就转向[[feedback|反馈]]对他们这次尝试说了什么，而一个正确解法的示例回答的是另一个问题。
 

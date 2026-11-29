@@ -36,7 +36,7 @@ Răspunsul pe care să îl dai unui coleg: într-un curs asincron, tot ce oferă
 
 **2.** Păstrează o măsurătoare fără ajutor în orice evaluare care certifică competența. Deficitul de retenție din datele de populație de mai jos dispare odată ce proctorarea este pusă în practică.
 
-**3.** Folosește [[asynchronous-oral-assessment-2026|evaluarea orală asincronă]] acolo unde mizele justifică efortul de producție: solicitări la momentul potrivit, înregistrări scurte pe care studentul nu le poate revizui, grile integrate, transcrieri generate automat.
+**3.** Folosește [[asynchronous-oral-assessment-2026|evaluarea orală asincronă]] acolo unde mizele justifică efortul de producție: solicitări la momentul potrivit, înregistrări scurte pe care studentul nu le poate revizui, [[rubrics|grile]] integrate, transcrieri generate automat.
 
 **4.** Configurează orice IA pe care o oferi să dea indicii în loc de răspunsuri și integreaz-o în curs, în loc să trimiți printr-un link către ceva generic.
 
@@ -142,7 +142,7 @@ Dacă al doilea spațiu conține puțină gândire, activitatea trebuie reproiec
 
 ## Cere-le să judece un răspuns pe care nu l-au scris
 
-[[ai-literacy]] acoperă [[critical-thinking|evaluarea critică]], judecata [[metacognition|metacognitivă]] și știința de a sări peste instrument când trebuie. Încrederea autodeclarată este un proxy slab pentru competența demonstrată.
+[[ai-literacy|Alfabetizare în IA]] acoperă [[critical-thinking|evaluarea critică]], judecata [[metacognition|metacognitivă]] și știința de a sări peste instrument când trebuie. Încrederea autodeclarată este un proxy slab pentru competența demonstrată.
 
 O schimbare pe care orice curs asincron o poate adopta imediat: **uneori dă-le studenților chiar tu rezultatul IA.** Dă-le două răspunsuri concurente și întreabă care este mai solid și de ce. Cere afirmația cea mai slabă, presupunerea lipsă, sursa neverificabilă, explicația plauzibilă care este totuși greșită. Întreabă ce dovezi le-ar schimba părerea.
 
@@ -164,7 +164,7 @@ Dovezile de proces înseamnă documentarea a tot. Colectarea fiecărui prompt ș
 
 **„Sunt adulți care au ales un curs asincron. Dacă lasă IA să îl scrie, este decizia lor.”** Argumentul alegerii ar sta în picioare dacă cursul nu ar certifica nimic. Certifică. Dovada ALEKS arată o scurtătură care produce o aparență de competență ce nu supraviețuiește unei verificări cu proctorare, iar costul cade mai târziu, în cursul următor, la examenul de licență sau la locul de muncă. Există și o muchie de [[equity-in-ai-education|echitate]]: cursanții cei mai predispuși să descarce cognitiv sunt adesea cei cu cel mai puțin timp, exact grupul pe care un curs asincron există ca să îl servească.
 
-**„Detecția este răspunsul.”** Detecția este contestată, iar rezultatul proctorării arată de ce proiectarea bate poliția: prejudiciul a dispărut când s-au schimbat condițiile. Detecția are și costuri de fals-pozitiv și transformă predarea într-o cursă a înarmării. Reproiectează tema și păstrează o măsurătoare fără ajutor. Vezi [[reduce-ai-cheating]] și [[redesign-assessment-ai-era]].
+**„Detecția este răspunsul.”** Detecția este contestată, iar rezultatul proctorării arată de ce proiectarea bate poliția: prejudiciul a dispărut când s-au schimbat condițiile. Detecția are și costuri de fals-pozitiv și transformă predarea într-o cursă a înarmării. Reproiectează tema și păstrează o măsurătoare fără ajutor. Vezi [[reduce-ai-cheating|cum pot reduce trișatul cu IA la cursul meu?]] și [[redesign-assessment-ai-era|cum îmi regândesc evaluarea astfel încât o notă să îmi mai spună ceva defendabil despre ce știe sau ce poate face studentul?]].
 
 **„Prezența didactică este imposibilă la distanță, deci asincronul este prin natura lui inferior.”** Prezența într-un curs asincron este proiectată. Reconceptualizarea CoI de mai sus spune că indicatorii ei sunt realizări sociotehnice în era IA generativă, iar studiul AIDA a dublat timpul pe sarcină într-un curs fără nicio întâlnire sincronă.
 
@@ -188,4 +188,4 @@ Dovezile de proces înseamnă documentarea a tot. Colectarea fiecărui prompt ș
 
 **5.** Rulează trei întrebări pe cea mai slabă temă a ta. Ar putea un sistem de IA să finalizeze această activitate fără ca studentul să înțeleagă materialul? Ce activitate cognitivă ar trebui să producă învățarea aici? Ce dovezi vor arăta că studentul a efectuat efectiv acea activitate? Dacă răspunsul la prima este da, iar celelalte două sunt greu de dat, problema stă în [[learning-design|proiectarea învățării]] și nicio formulare a politicii nu o va rezolva.
 
-**Încotro mai departe:** regulile la nivel de curs își au locul în [[course-ai-policy|politica de IA a cursului]]; reconstrucția evaluării este acoperită în [[redesign-assessment-ai-era]]; problema dependenței de dedesubt, în [[reducing-over-reliance]]; volumul de muncă al instructorilor și ce elimină realist IA, în [[ai-save-instructor-time]]; iar viziunea la nivel de proiectare despre integrarea IA într-o experiență de învățare, în [[designing-ai-into-learning]].
+**Încotro mai departe:** regulile la nivel de curs își au locul în [[course-ai-policy|politica de IA a cursului]]; reconstrucția evaluării este acoperită în [[redesign-assessment-ai-era|cum îmi regândesc evaluarea astfel încât o notă să îmi mai spună ceva defendabil despre ce știe sau ce poate face studentul?]]; problema dependenței de dedesubt, în [[reducing-over-reliance|cum îi împiedic pe studenți să se bazeze prea mult pe IA?]]; volumul de muncă al instructorilor și ce elimină realist IA, în [[ai-save-instructor-time|cum îmi poate economisi timp IA ca instructor?]]; iar viziunea la nivel de proiectare despre integrarea IA într-o experiență de învățare, în [[designing-ai-into-learning|cum ar trebui să fie proiectată IA în experiența de învățare?]].

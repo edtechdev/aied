@@ -2,14 +2,15 @@
 title: "Quali competenze servono al corpo docente in materia di IA?"
 created: "2026-10-14T21:55:00-04:00"
 connected_faqs: [faculty-development-ai, ai-save-instructor-time, top-10-findings-ai-education-instructors]
+connected_podcasts: [orchestrators-not-sages]
 weight: 70
 foundations: [ai-literacy, educational-development, teacher-role, teacher-ai-competency]
 audience: [faculty developers, instructors]
 level: [adult learning]
-updated: "2026-11-15T15:43:50-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 translation_of: faqs/faculty-ai-competencies
-source_updated: "2026-11-20T08:06:12-05:00"
+source_updated: "2026-11-28T19:00:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -64,11 +65,11 @@ Un questionario può persino essere previsto fin troppo bene. [[moreira-choez-ex
 
 La ricerca sui flussi di lavoro [[agentic-ai|multi-agente]] per l'insegnamento aggiunge una seconda ragione per verificare invece di chiedere: il pensiero sistemico, le convinzioni pedagogiche e l'[[self-efficacy|autoefficacia]] interagiscono nell'integrazione dell'IA, quindi la stessa sessione atterra in modo diverso su due docenti con lo stesso retroterra disciplinare. Questo sostiene una programmazione differenziata e va contro il workshop unico per tutti che la maggior parte delle istituzioni organizza.
 
-La versione economica della valutazione della prestazione è un compito, non uno strumento. Chiedi a ogni partecipante di portare un compito, di rivederlo con il modello durante la sessione e poi di difendere la revisione davanti a un collega: cosa è cambiato, cosa valuta adesso, su cosa lo studente non può più essere valutato. Richiede venti minuti e ti dice più di qualsiasi scala di valutazione di fine giornata.
+La versione economica della valutazione della prestazione è un compito, non uno strumento. Chiedi a ogni partecipante di portare un compito, di rivederlo con il modello durante la sessione e poi di difendere la revisione davanti a un collega: cosa è cambiato, cosa valuta adesso, su cosa lo studente non può più essere valutato. Richiede venti minuti e ti dice più di qualsiasi scala di valutazione di fine giornata. Una variante comparativa verifica la stessa cosa con un contrasto più netto: chiedi ai partecipanti di progettare una lezione, fai redigere al modello la stessa lezione, poi chiedi loro di rendere conto di ciò che hanno mantenuto, cambiato o rifiutato. [[yip-preservice-lesson-planning-genai-judgement-2026|Yip and colleagues (2027)]] hanno eseguito quella sequenza con 18 insegnanti in formazione e hanno trovato tre schemi stabili — tradizionalisti centrati sull'insegnante, collaboratori selettivi e strateghi emergenti — che seguivano l'esperienza pregressa e le convinzioni su di chi sia la responsabilità di una lezione, non la fluidità nel prompting. Due limiti contano se la adotti: il compito produce prove di ragionamento valutativo ma nessuno standard condiviso per giudicarlo, ed è un protocollo di intervista di ricerca, non uno strumento validato.
 
 ## Aspettati che il punto debole sia l'integrazione
 
-La ricerca recente sull'istruzione superiore quantifica dove la competenza della docenza è solida e dove cede. [[sutedjo-faculty-genai-tpack-21-2026|Un'indagine su 127 docenti di una grande università di ricerca statunitense]] con lo strumento [[tpack]]-21 ha trovato una conoscenza [[pedagogy|pedagogica]] dei contenuti percepita come alta (M = 4,70) e la [[tpack|conoscenza dei contenuti]] vicina al tetto (M = 5,15). I domini integrati con la tecnologia erano nettamente più bassi: conoscenza pedagogica tecnologica (M = 2,62), conoscenza tecnologica dei contenuti (M = 2,75) e TPACK olistico (M = 2,55, il più basso dei sette).
+La ricerca recente sull'istruzione superiore quantifica dove la competenza della docenza è solida e dove cede. [[sutedjo-faculty-genai-tpack-21-2026|Un'indagine su 127 docenti di una grande università di ricerca statunitense]] con lo strumento [[tpack|conoscenza tecnologica pedagogica dei contenuti]]-21 ha trovato una conoscenza [[pedagogy|pedagogica]] dei contenuti percepita come alta (M = 4,70) e la [[tpack|conoscenza dei contenuti]] vicina al tetto (M = 5,15). I domini integrati con la tecnologia erano nettamente più bassi: conoscenza pedagogica tecnologica (M = 2,62), conoscenza tecnologica dei contenuti (M = 2,75) e TPACK olistico (M = 2,55, il più basso dei sette).
 
 Leggi il divario nel modo giusto. Sono persone che conoscono la propria materia e sanno insegnarla, e che non sanno come rendere un modello parte dell'una o dell'altra. L'esperienza di contenuto non prediceva la conoscenza dell'integrazione di GenAI (correlazioni con CK da r = 0,11 a 0,15, tutte non significative), quindi un programma non può dare per scontato che la padronanza della materia si trasferisca. Deve costruire competenza attraverso un lavoro deliberato e [[discipline-specific-aied|specifico della disciplina]].
 
@@ -88,7 +89,7 @@ I guadagni di qualità non provano che la pratica sia stata interiorizzata. Tred
 
 ## Copri le parti del ruolo oltre l'insegnamento
 
-La competenza è anche una questione istituzionale, e la maggior parte dei quadri risponde solo in parte. [[crompton-faculty-technology-integration-standards-2026|Una ricerca basata sulla progettazione con 114 partecipanti in 28 istituzioni statunitensi e 11 paesi]] ha prodotto sei standard tecnologici per la docenza che coprono l'intero ruolo accademico: Instructor, Coordinator, Leader, Researcher, Learner e Contributor. La ragione con cui gli autori li hanno costruiti è la parte utile. I quadri esistenti ([[tpack]], [[samr-model|SAMR]]) e gli standard per educatori (ISTE, UNESCO, DigCompEdu) si rivolgono agli insegnanti [[k-12|della scuola]] o coprono solo la dimensione didattica.
+La competenza è anche una questione istituzionale, e la maggior parte dei quadri risponde solo in parte. [[crompton-faculty-technology-integration-standards-2026|Una ricerca basata sulla progettazione con 114 partecipanti in 28 istituzioni statunitensi e 11 paesi]] ha prodotto sei standard tecnologici per la docenza che coprono l'intero ruolo accademico: Instructor, Coordinator, Leader, Researcher, Learner e Contributor. La ragione con cui gli autori li hanno costruiti è la parte utile. I quadri esistenti ([[tpack|conoscenza tecnologica pedagogica dei contenuti]], [[samr-model|SAMR]]) e gli standard per educatori (ISTE, UNESCO, DigCompEdu) si rivolgono agli insegnanti [[k-12|della scuola]] o coprono solo la dimensione didattica.
 
 Per chi sviluppa la docenza, questo riformula la richiesta. Un dipartimento che chiede un workshop sull'IA per i suoi docenti sta chiedendo di uno dei sei ruoli. I coordinatori dello stesso dipartimento prendono decisioni a livello di programma, i suoi ricercatori scrivono con questi strumenti e i suoi dirigenti approvano acquisti. Una sessione non può servire tutti, e fingere il contrario è il modo in cui un programma finisce con un'alta partecipazione e nessun cambiamento nella pratica.
 
@@ -136,4 +137,4 @@ La resistenza è una lacuna di conoscenza da colmare. L'avversione al rischio pr
 
 ## Dove andare dopo
 
-La controparte rivolta agli studenti è [[incorporating-ai-literacy]], e [[ai-literacy-evidence]] copre quanto è solida quella base di evidenza sull'alfabetizzazione. Per la sintesi della ricerca rivolta a chi insegna, vedi [[top-10-findings-ai-education-instructors]]; [[teacher-ai-competency|Teacher AI Competency]] e [[educational-development|Faculty Development]] contengono il materiale sui quadri, e [[course-ai-policy]] è il documento che la maggior parte di questo lavoro di sviluppo produce alla fine.
+La controparte rivolta agli studenti è [[incorporating-ai-literacy|come posso integrare l'alfabetizzazione sull'IA nel mio corso?]], e [[ai-literacy-evidence|quali sono le evidenze sugli interventi di alfabetizzazione all'IA nell'istruzione superiore?]] copre quanto è solida quella base di evidenza sull'alfabetizzazione. Per la sintesi della ricerca rivolta a chi insegna, vedi [[top-10-findings-ai-education-instructors|quali sono i 10 risultati principali della ricerca sull'IA in education che i docenti dovrebbero conoscere?]]; [[teacher-ai-competency|Teacher AI Competency]] e [[educational-development|Faculty Development]] contengono il materiale sui quadri, e [[course-ai-policy|come si scrive una politica sull'IA per un corso]] è il documento che la maggior parte di questo lavoro di sviluppo produce alla fine.

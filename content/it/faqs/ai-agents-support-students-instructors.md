@@ -107,4 +107,4 @@ L'accesso chiude il divario di equità. Un accesso diseguale a sistemi agentici 
 
 ## Dove andare dopo
 
-[[developing-ai-tutor]] copre la costruzione lato studente, dall'obiettivo alla scala dell'aiuto, e [[evaluating-ai-interventions-methods]] copre se la cosa ha funzionato. [[intelligent-tutoring]] e [[ai-literacy]] forniscono il vocabolario di progettazione che questa pagina dà per scontato.
+[[developing-ai-tutor|Quali sono le migliori pratiche per sviluppare un tutor AI efficace?]] copre la costruzione lato studente, dall'obiettivo alla scala dell'aiuto, e [[evaluating-ai-interventions-methods|quali misure]] copre se la cosa ha funzionato. [[intelligent-tutoring|Tutoraggio intelligente]] e [[ai-literacy|alfabetizzazione sull'IA]] forniscono il vocabolario di progettazione che questa pagina dà per scontato.

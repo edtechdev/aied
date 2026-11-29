@@ -28,7 +28,7 @@ connected_articles: [ni-lam-multiliteracies-ai-portfolio-2026, sutama-chatgpt-ep
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-> **E-Portfolyo (e-portfolyo)** — bir öğrenenin çalışmalarının, yansıtmalarının ve başarı kanıtlarının dijital bir araya getirilmesi olup; [[assessment]], öğrenme ve değerlendirme amacıyla kullanılır. YZ çağında e-portfolyolar, nispiden **YZ’ye dayanıklı ve YZ destekli** bir değerlendirme biçimi olarak öne çıkmıştır: yalnızca nihai ürün yerine öğrenmenin *sürecini* (akıl yürütme, taslak hazırlama, yansıtma) kayda geçirdikleri için ürünün gösterge olarak çökmesi karşısında değerli olmakta ve [[generative-ai|üretici YZ]], bunların oluşturulmasını, [[feedback]]ini ve değerlendirilmesini destekleyebilmektedir.
+> **E-Portfolyo (e-portfolyo)** — bir öğrenenin çalışmalarının, yansıtmalarının ve başarı kanıtlarının dijital bir araya getirilmesi olup; [[assessment|Değerlendirme]], öğrenme ve değerlendirme amacıyla kullanılır. YZ çağında e-portfolyolar, nispiden **YZ’ye dayanıklı ve YZ destekli** bir değerlendirme biçimi olarak öne çıkmıştır: yalnızca nihai ürün yerine öğrenmenin *sürecini* (akıl yürütme, taslak hazırlama, yansıtma) kayda geçirdikleri için ürünün gösterge olarak çökmesi karşısında değerli olmakta ve [[generative-ai|üretici YZ]], bunların oluşturulmasını, [[feedback|geri bildirim]]ini ve değerlendirilmesini destekleyebilmektedir.
 
 ## Dikkate Alınması Gereken Sorular
 
@@ -81,6 +81,6 @@ E-portfolyolar, tek bir nihai ürünün önüne **süreci, yansıtmayı ve göst
 
 **“YZ, e-portfolyoları denemeler kadar kolay sahtelemeye açar.”** Başarısızlık kipi farklıdır ve kanıt, biçimin ters yönde hareket ettiğini gösterir. ChatGPT’yi e-portfolyo değerlendirmesiyle (bir CEA modeli) birleştirmek, EFL konuşmada konuşma performansında (**F(1) = 48,554, p < 0,001**) ve [[feedback-literacy|geri bildirim okuryazarlığında]] (**F(1) = 16,135, p < 0,001**) anlamlı kazanımlar üretti; e-portfolyolar yansıtıcı katmanı destekledi. Kursa YZ eklendiğinde portfolyo zayıf halka haline gelmedi; değerlendirmeyi o taşıdı.
 
-**“Anlamlı bir çok değişkenli sonuç, portfolyonun etkin bileşen olduğunu kanıtlar.”** Paketin sonuçları hareket ettirdiğini kanıtlar. Çalışma bir YZ aracını, bir portfolyo yapısını ve konuşma görevlerini birleştirdi ve bu biçimdeki bir tasarım hangi bileşenin kazanımı ürettiğini yalıtamaz. Savunulabilir iddia kombinasyona ilişkindir ve [[learning-gains]] uyarısı geçerlidir: bildirilen kazanımların yeniden kullanılabilmesi için önce bir bileşene izlenmesi gerekir.
+**“Anlamlı bir çok değişkenli sonuç, portfolyonun etkin bileşen olduğunu kanıtlar.”** Paketin sonuçları hareket ettirdiğini kanıtlar. Çalışma bir YZ aracını, bir portfolyo yapısını ve konuşma görevlerini birleştirdi ve bu biçimdeki bir tasarım hangi bileşenin kazanımı ürettiğini yalıtamaz. Savunulabilir iddia kombinasyona ilişkindir ve [[learning-gains|öğrenme kazanımları]] uyarısı geçerlidir: bildirilen kazanımların yeniden kullanılabilmesi için önce bir bileşene izlenmesi gerekir.
 
 **“E-portfolyolar desteksiz değerlendirme ihtiyacının yerini alır.”** Onu tamamlar. Bir portfolyo süreci ve zaman içindeki gelişimi kanıtlar; bir öğrenenin destek olmadan ne yapabildiğini kanıtlamaz ve ikisini karıştırmak, biçimin çözmek için benimsendiği ürün-vekil sorununu yeniden getirir.

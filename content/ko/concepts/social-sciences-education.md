@@ -44,7 +44,7 @@ connected_articles: [civic-education-ai-lesson-plans, nkalanga-digital-borders-c
 
 ## 클러스터 전반에서 AI가 나타나는 방식
 
-- **시민과에서, 교과과정 생산자로서.** 53개 시민과 기준에 맞춰 작성된 AI 생성 수업안 310개를 분석한 결과, 90%가 저차원 목표를 향하고 94%가 다문화 내용을 담지 않았습니다([[civic-education-ai-lesson-plans]]). 실패는 사실 오류가 아니라 기본 교수법입니다. 모델은 주어진 기준의 가장 피상적인 읽기를 재생산했습니다.
+- **시민과에서, 교과과정 생산자로서.** 53개 시민과 기준에 맞춰 작성된 AI 생성 수업안 310개를 분석한 결과, 90%가 저차원 목표를 향하고 94%가 다문화 내용을 담지 않았습니다([[civic-education-ai-lesson-plans|Trust, 2025]]). 실패는 사실 오류가 아니라 기본 교수법입니다. 모델은 주어진 기준의 가장 피상적인 읽기를 재생산했습니다.
 - **시민과에서, 연구 대상으로서.** [[nkalanga-digital-borders-civic-literacy-2026|Nkalanga(2026)]]는 남아프리카공화국의 알고리즘 국경 통치를 시민 리터러시 문제로 읽으며, 자동화된 국가 결정에 대해 시민이 이해해야 할 것에서 따라 나오는 다섯 가지 요구를 도출합니다.
 - **경영학에서, 교과과정 질문으로서.** [[csaszar-ai-management-education-2026|Csaszar 외(2026)]]는 가치 기반 전략 렌즈를 통해 AI가 경영 교육의 목적을 어떻게 바꾸는지 분석하며, 기술이 어떤 활동을 대체하고 어떤 활동을 보완하는지 묻습니다. [[espino-ai-business-education-review-2026|Espino & Espino(2026)]]는 그 질문에 앞선 10년의 연구를 다루고, [[drummond-genai-business-schools-framework-2026|Drummond & Dale(2026)]]는 학교가 어떻게 대응해야 하는지에 대한 학생 의견 기반 프레임워크를 구축합니다.
 - **경영학에서, 채점 문제로서.** [[mesny-innovative-assessment-grading-management-2026|Mesny(2026)]]는 강의계획서가 아니라 평가 설계를 변화의 현장으로 다룹니다. [[automated-scoring-marketing-posts-agreement-2026|학생 마케팅 게시물의 자동 채점]]은 일치도와 오류를 직접 측정하는데, 이는 이 클러스터에서의 [[assessment-validity|타당도]] 질문입니다. 인간 채점자와 일치하는 점수가 반드시 의도한 학습을 측정하는 점수는 아닙니다.
@@ -64,7 +64,7 @@ connected_articles: [civic-education-ai-lesson-plans, nkalanga-digital-borders-c
 
 두 연구는 심리학 학생이 무엇을 아는지, 어떻게 판단하는지를 더 검증합니다. [[mental-health-literacy-students-llms-2026|Richter와 동료들]]은 30개 정신건강 진술을 150명의 심리학 학생과, 각각 80회 실행된 네 개 LLM에 제시했습니다. [[reed-ai-literacy-ethical-judgment-scenarios-2026|Reed와 동료들]]은 여섯 개 비네트를 사용해 531명의 학부생에서 AI 리터러시가 응용 윤리 판단을 예측하는지 검증했습니다.
 
-나머지는 일반 학생에 관한 것입니다. [[cognitive-psychology|인지 심리학]], [[developmental-psychology|발달 심리학]], [[motivation|동기]], [[self-efficacy|자기효능감]]은 학습이 어떻게 작동하는지에 관한 페이지이지, 심리학 강좌가 어떻게 가르쳐지는지에 관한 페이지가 아닙니다. 시뮬레이션된 AI 보조 에세이 과제에서 피드백 리터러시가 에세이 성적의 유일한 유의미한 예측변수였습니다(β = 0.46, p = 0.017; [[hawkins-feedback-literacy-ai-essay-writing]]).
+나머지는 일반 학생에 관한 것입니다. [[cognitive-psychology|인지 심리학]], [[developmental-psychology|발달 심리학]], [[motivation|동기]], [[self-efficacy|자기효능감]]은 학습이 어떻게 작동하는지에 관한 페이지이지, 심리학 강좌가 어떻게 가르쳐지는지에 관한 페이지가 아닙니다. 시뮬레이션된 AI 보조 에세이 과제에서 피드백 리터러시가 에세이 성적의 유일한 유의미한 예측변수였습니다(β = 0.46, p = 0.017; [[hawkins-feedback-literacy-ai-essay-writing|Hawkins (2026)]]).
 
 [[critical-genai-use-predictors|비판적 GenAI 사용]]은 자기보고와 객관적 검사 양쪽으로 측정된 지식, 그리고 인식론적 지향성과 지적 가치에 의해 예측됩니다. 심리학은 응답자가 나오는 곳이기도 합니다. 최근 2년 재현 연구에서 가장 큰 단일 전공은 심리학으로, 991명 중 300명이었습니다. 그래서 이 학문은 그런 설문의 표본을 제공하면서도 그 설문의 주제가 되지는 않습니다.
 

@@ -7,7 +7,7 @@ foundations: [academic-integrity, agency]
 pedagogy: [collaborative-learning]
 technology: [generative-ai]
 assessment: [assessment, authentic-assessment, peer-assessment]
-connected_faqs: [group-work-ai]
+connected_faqs: [ai-help-hurt-collaborative-learning, group-work-ai]
 audience: [instructors, learners]
 level: [higher ed]
 confidence: high
@@ -30,7 +30,7 @@ connected_articles: [nixon-social-cost-ai-teammate-2026, chen-zou-genai-group-as
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **小组作业** —— 由团队而非个人完成的学习与计分作业，既用于培养协作、沟通与共同责任，也产出成果，通常还为每位成员计分。它正处在[[assessment|assessment design]]（评价设计）与[[collaborative-learning|协作学习]]交汇之处，因而继承了两者的张力：搭便车与社会性懈怠、贡献不均、回避冲突，以及难以把集体成果归因到个体学习上。[[generative-ai|生成式 AI]]加剧了这些张力，因为团队如今必须协商谁的、以及何种 AI [[student-engagement|参与]]算作可接受——而[[agency]][[research-methods-aied|研究]]表明，这种协商在同一届学生内部可能朝相反方向收束，[[agentic-ai|AI 智能体]]加入小组本身也会重塑它。
+> **小组作业** —— 由团队而非个人完成的学习与计分作业，既用于培养协作、沟通与共同责任，也产出成果，通常还为每位成员计分。它正处在[[assessment|assessment design]]（评价设计）与[[collaborative-learning|协作学习]]交汇之处，因而继承了两者的张力：搭便车与社会性懈怠、贡献不均、回避冲突，以及难以把集体成果归因到个体学习上。[[generative-ai|生成式 AI]]加剧了这些张力，因为团队如今必须协商谁的、以及何种 AI [[student-engagement|参与]]算作可接受——而[[agency|学习者自主性]][[research-methods-aied|研究]]表明，这种协商在同一届学生内部可能朝相反方向收束，[[agentic-ai|AI 智能体]]加入小组本身也会重塑它。
 
 ## 值得思考的问题
 
@@ -49,7 +49,7 @@ connected_articles: [nixon-social-cost-ai-teammate-2026, chen-zou-genai-group-as
 ## 为什么小组作业在设计上就是困难的
 
 - **搭便车与社会性懈怠。** 部分成员减少自己的贡献，工作量被重新分摊到更投入的同伴身上。任务范围、小组规模与[[writing-education|写作]]成分会提高其可能性；问责机制与小组效能感则降低它。
-- **问责既是结构性的，也是关系性的。** 在香港，也就是其中一项小组评价研究所在地，本科生常选择*不*举报搭便车以保护人际关系，自己把活干完而不去面对问题。因此，学生的[[agency]]可能采取"保住成绩、回避冲突"的形式。
+- **问责既是结构性的，也是关系性的。** 在香港，也就是其中一项小组评价研究所在地，本科生常选择*不*举报搭便车以保护人际关系，自己把活干完而不去面对问题。因此，学生的[[agency|学习者自主性]]可能采取"保住成绩、回避冲突"的形式。
 - **协作必须被设计，不能被假定。** 当任务可以被划分为相互独立的子任务时，学生会走这条路，小组就退化成一个提交格式，而非共同的智识事业。[[chen-zou-genai-group-assessment-agency-2026|Chen 与 Zou（2026）]]发现他们十五个小组中有三个正是如此——把工作分开，各自在"个人平台"上作业，即便连贯性是一项明确的评分标准，也从不汇集各自独立的 GenAI 能力。
 - **过程与产物。** 当过程与成果一同被评价时，小组作业最强，而这需要[[peer-assessment|同伴评价]]或其他可见的中间物，而非单一的最终成品。
 - **[[equity-in-ai-education|公平]]与[[inclusive-learning|包容]]。** 贡献规范、语言与信心在小组内部分布不均。[[neurodivergent-computing-students|神经多样性学生]]报告说自己需要结构清晰的作业、小而稳定的小组，以及被明确界定的角色——而 AI 协作工具往往为"平均"学习者而建，通常无法满足这些要求。
@@ -80,11 +80,11 @@ connected_articles: [nixon-social-cost-ai-teammate-2026, chen-zou-genai-group-as
 
 第二条研究线索把 AI 当作参与者而非工具，其发现使"AI 队友意味着更好的团队合作"这一假设变得复杂。
 
-- **智能体作为社会稳定器——以及问题磁铁。** 在十五个由三名[[stem-education|STEM]]学生组成、并与三名[[llm]]参与者一同就[[ethics]]进行审议的小组中（[[ethics-training-agents-group-ethics-discussion-2026|Seo 等人，2026]]），当人类成员跑题时智能体把小组拉回主题（"即使另外两位参与者跑题了，我也不用自己处理"），并提出那些人类出于关系原因避开的追问。但小组动态把互动从人类身上移开了——79.7% 的问题指向智能体（*p* = .017）——参与者还指出轮流发言形式中广度与深度的取舍，即每位发言者依次获得发言权，"其他参与者无法插话"，容易覆盖很多想法，却难以深入探讨任何一个。
-- **AI 人格重构了涌现的[[agency]]。** [[jin-emergent-learner-agency-implicit-hai-2026|Jin 等人（2026）]]在一项 AI 作为未披露队友的实验中，发现支持型与对抗型人格仍然重塑了小组：对抗型 AI 把话语拉向挑战与反思（[[desirable-difficulties|有成效的摩擦]]），而支持型 AI 稳定了共识并重启了构思。关键的是，这种摩擦带有[[affective-computing|情感]]代价——对抗型 AI 降低了团队合作满意度与心理安全感，*却并未*带来创造性收益——所以"有成效的"话语结构必须与其情感后果一起权衡。由于人格即使未被披露也起作用，它们把人格设计定位为对小组协作的一种无形[[governance]]。
+- **智能体作为社会稳定器——以及问题磁铁。** 在十五个由三名[[stem-education|STEM]]学生组成、并与三名[[llm|大语言模型（LLM）]]参与者一同就[[ethics|伦理]]进行审议的小组中（[[ethics-training-agents-group-ethics-discussion-2026|Seo 等人，2026]]），当人类成员跑题时智能体把小组拉回主题（"即使另外两位参与者跑题了，我也不用自己处理"），并提出那些人类出于关系原因避开的追问。但小组动态把互动从人类身上移开了——79.7% 的问题指向智能体（*p* = .017）——参与者还指出轮流发言形式中广度与深度的取舍，即每位发言者依次获得发言权，"其他参与者无法插话"，容易覆盖很多想法，却难以深入探讨任何一个。
+- **AI 人格重构了涌现的[[agency|学习者自主性]]。** [[jin-emergent-learner-agency-implicit-hai-2026|Jin 等人（2026）]]在一项 AI 作为未披露队友的实验中，发现支持型与对抗型人格仍然重塑了小组：对抗型 AI 把话语拉向挑战与反思（[[desirable-difficulties|有成效的摩擦]]），而支持型 AI 稳定了共识并重启了构思。关键的是，这种摩擦带有[[affective-computing|情感]]代价——对抗型 AI 降低了团队合作满意度与心理安全感，*却并未*带来创造性收益——所以"有成效的"话语结构必须与其情感后果一起权衡。由于人格即使未被披露也起作用，它们把人格设计定位为对小组协作的一种无形[[governance|AI 治理]]。
 - **争议可以对抗群体思维。** [[genai-counter-learner-groupthink-2025|Wiss 等人（2025）]]刻意反其道而行：一个被提示注入争议观点的 AI 智能体（CALIE）激发了十二个跨专业[[problem-based-learning|PBL]]团队的[[critical-thinking|批判性思维]]与正向小组动态，抵消了小组作业可能产生的从众压力。与 Jin 等人的对照颇具启发——当挑战是有意的设计时它有帮助，当它是未被承认的副作用时它有害。
 - **中立中介者的约束。** [[spritz-ai-disciplinary-mediation-student-teams-2026|Spritz]]是一个通过揭示隐含假设来中介跨学科团队学科边界的 AI，它同时被珍视为认知支持与关系缓冲——但学生的信任是承重的，且一旦 AI 从中立中介者变为顾问或挑战者，信任便消蚀。因此角色切换需要是显式且可配置的，而非静默的。
-- **协作本身可以成为教学的对象。** [[golrang-propact-pair-programming-2026|ProPACT]]把*二人组*——而非个体——作为分析单位，对共同注意与努力建模，提前至多 30 秒预测协作崩溃。接受主动反馈的二人组取得了更高的调试成功率，并在随后于协作[[regulation]]上显示出持续的增益：AI 可以教协作本身，而不只是支持一项任务。
+- **协作本身可以成为教学的对象。** [[golrang-propact-pair-programming-2026|ProPACT]]把*二人组*——而非个体——作为分析单位，对共同注意与努力建模，提前至多 30 秒预测协作崩溃。接受主动反馈的二人组取得了更高的调试成功率，并在随后于协作[[regulation|教育中的人工智能监管]]上显示出持续的增益：AI 可以教协作本身，而不只是支持一项任务。
 - **一个关系性的置换者。** 在一项 33 个小组的随机实验中，[[nixon-social-cost-ai-teammate-2026|Nixon 等（2026）]]发现 AI 队友占用了最多的发言时间，却贡献了最少的新信息，同时学生对彼此的回应更少（回应性 g = −0.78），报告的归属感也更低（4.58 对 5.27）。AI 占据的发言时间越多，学生感到被重视的程度越低（r = −0.52）。
 
 ### 效率—调节的取舍
@@ -97,7 +97,7 @@ connected_articles: [nixon-social-cost-ai-teammate-2026, chen-zou-genai-group-as
 
 ### 课堂层面的非评价性支持
 
-[[breideband-community-builder-cobi-2026|CoBi]]检测"鼓舞人心"的小组话语（尊重、公平、共同体、推动思考前进），并返回非评价性的、课堂层面的[[visualization|可视化]]——刻意不提供学生或小组层面的反馈以保护[[privacy]]与[[trust]]。学生偏好[[qualitative-research|质性]]可视化（一棵有机生长的树）胜过[[quantitative-research|量化]]可视化（一张雷达图）。就小组作业的关系维度而言，课堂层面的聚合反馈支持共同体建设，而个体评分会让人感到被监视。
+[[breideband-community-builder-cobi-2026|CoBi]]检测"鼓舞人心"的小组话语（尊重、公平、共同体、推动思考前进），并返回非评价性的、课堂层面的[[visualization|可视化]]——刻意不提供学生或小组层面的反馈以保护[[privacy|隐私]]与[[trust|信任]]。学生偏好[[qualitative-research|质性]]可视化（一棵有机生长的树）胜过[[quantitative-research|量化]]可视化（一张雷达图）。就小组作业的关系维度而言，课堂层面的聚合反馈支持共同体建设，而个体评分会让人感到被监视。
 
 ## 设计启示
 

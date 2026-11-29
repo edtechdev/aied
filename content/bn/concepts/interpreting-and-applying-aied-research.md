@@ -27,6 +27,8 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [limitations-in-aied-research, learning-design, ai-ed-evaluation, educational-measurement, assessment-validity, self-report-measures, learning-gains, differential-effects-across-learner-groups, research-methods-aied, ai-assisted-educational-research, meta-analysis-systematic-review, quantitative-research, benchmark, rct, intelligent-tutoring, cognitive-offloading, ai-use-disclosure, theory-development-aied]
 connected_articles: [oneill-presumed-effective-meta-analysis-2026, bartos-ai-learning-meta-meta-analysis-2026, weidlich-chatgpt-effect-search-cause-2025, ai-supported-instruction-stem-meta-analysis-2026, know-when-to-trust-ai-scoring-reliability-2026, verification-quality-reliance-calibration-genai-2026, citation-errors-hallucinations-computing-education-2026, stanford-evidence-base-ai-k12-2026, ai-tutoring-micro-rct-gcse-science-2026, chick-faculty-development-ethical-ai-2026, ai-tutoring-quality-k12-methodologies-2026, ai-assisted-assessment-instruction-higher-ed-2026, instruction-partners-ai-in-action-learning-tour-2026, ai-higher-ed-service-delivery-systematic-review-2026]
+connected_videos: [applying-aied-research]
+connected_podcasts: [performance-illusion]
 ---
 
 *ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।*
@@ -44,7 +46,7 @@ connected_articles: [oneill-presumed-effective-meta-analysis-2026, bartos-ai-lea
 
 ## ভূমিকা
 
-এই পাতাটি তাদের জন্য যাদের কিছু সিদ্ধান্ত নিতে হয়: একজন প্রশিক্ষক যিনি ভাবছেন অ্যাসাইনমেন্ট বদলাবেন কি না, একজন [[administrator]] যিনি পাইলট বিবেচনা করছেন, একজন শিখন-নকশাকারী যিনি কোর্স বানাচ্ছেন, একজন সফটওয়্যার ডেভেলপার যিনি ঠিক করছেন একটি বৈশিষ্ট্য কী করবে, বা একজন গবেষক যিনি এদের যে-কাউকে একটি ফলাফল বোঝাচ্ছেন।
+এই পাতাটি তাদের জন্য যাদের কিছু সিদ্ধান্ত নিতে হয়: একজন প্রশিক্ষক যিনি ভাবছেন অ্যাসাইনমেন্ট বদলাবেন কি না, একজন [[administrator|প্রশাসক]] যিনি পাইলট বিবেচনা করছেন, একজন শিখন-নকশাকারী যিনি কোর্স বানাচ্ছেন, একজন সফটওয়্যার ডেভেলপার যিনি ঠিক করছেন একটি বৈশিষ্ট্য কী করবে, বা একজন গবেষক যিনি এদের যে-কাউকে একটি ফলাফল বোঝাচ্ছেন।
 
 দুটি অভ্যাস পার্থক্য গড়ে, এবং কোনোটিতেই গবেষণা-প্রশিক্ষণ লাগে না।
 
@@ -121,7 +123,7 @@ connected_articles: [oneill-presumed-effective-meta-analysis-2026, bartos-ai-lea
 - **অ-সমর্থিত শর্ত মাপুন।** আপনার ফলাফল যদি শিখন হয়, তবে সরঞ্জাম ছাড়া সম্পন্ন একটি কাজ অন্তর্ভুক্ত করুন; কেবল সহায়তাপ্রাপ্ত কর্মদক্ষতা আপনাকে ততটাই বিভ্রান্ত করবে যতটা আপনার ক্রেতাদের করে।
 - **আপনার স্বয়ংক্রিয় বিচার কীভাবে যাচাই হয়েছে তা রিপোর্ট করুন** — স্বর্ণমান, ক্রমাঙ্কন-লক্ষ্য, অসঙ্গতি কে মীমাংসা করেছে — এবং তা মান নয়, নির্ভরযোগ্যতা হিসেবে রিপোর্ট করুন।
 - **যেকোনো কার্যকারিতা-দাবিতে সংস্করণ ও তারিখের নাম দিন**, কারণ আপনার পরবর্তী প্রকাশ তা অকার্যকর করে দেয়।
-- **প্রতিভারগুলো দেখান:** প্রতি শিক্ষার্থীর খরচ, [[accessibility|প্রবেশগম্যতা]], ডেটা-ব্যবস্থাপনা, এবং বিনামূল্যের টিয়ারে শিক্ষার্থীদের কী হয়। দেখুন [[ai-use-disclosure|এআই-ব্যবহার প্রকাশ]], [[privacy]] ও [[governance]]।
+- **প্রতিভারগুলো দেখান:** প্রতি শিক্ষার্থীর খরচ, [[accessibility|প্রবেশগম্যতা]], ডেটা-ব্যবস্থাপনা, এবং বিনামূল্যের টিয়ারে শিক্ষার্থীদের কী হয়। দেখুন [[ai-use-disclosure|এআই-ব্যবহার প্রকাশ]], [[privacy|গোপনীয়তা]] ও [[governance|শিক্ষায় এআই শাসন]]।
 
 ## যেসব পাঠক প্রমাণ চান
 

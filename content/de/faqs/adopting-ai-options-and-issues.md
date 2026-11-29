@@ -47,7 +47,7 @@ Eine Lehrkraft oder ein Studierender trifft eine Datenentscheidung vor einer Leh
 
 Wissen Sie, was das Werkzeug gut kann. Generierter Text ist am stärksten beim Entwerfen, Umstrukturieren und Zusammenfassen und am schwächsten bei Arithmetik, Zitaten und allem, was aktuelle Fakten braucht. Wissen Sie auch, was es Sie kostet. Eine kostenlose Stufe ist kostenlos, weil die Nutzung das Produkt ist oder weil die Stufe sich ändern wird, und beides ist ein Grund, einen Ausstieg im Blick zu behalten.
 
-Zwei Fragen bleiben. Wer sonst ist betroffen, denn ein Werkzeug, das einen Kurs umgestaltet, ist eine Entscheidung für die Studierenden darin. Und ob es erlaubt ist: Lesen Sie die Richtlinie einmal, wenn es eine gibt, und wenn es keine gibt, legen die Befunde zu [[shadow-ai]] nahe, dass Sie bereits per Vorgabe Politik machen.
+Zwei Fragen bleiben. Wer sonst ist betroffen, denn ein Werkzeug, das einen Kurs umgestaltet, ist eine Entscheidung für die Studierenden darin. Und ob es erlaubt ist: Lesen Sie die Richtlinie einmal, wenn es eine gibt, und wenn es keine gibt, legen die Befunde zu [[shadow-ai|Shadow AI]] nahe, dass Sie bereits per Vorgabe Politik machen.
 
 Die grobe Heuristik: Nutzen Sie das genehmigte Werkzeug, wenn es erreichbar ist, und wenn nicht, schreiben Sie auf, was Sie getan haben und warum. Dieser Nachweis schützt Sie, wenn das Urteil später infrage gestellt wird.
 
@@ -63,7 +63,7 @@ Eine selbst gehostete Plattform hält die Daten näher. [Amplify GenAI](/aied/re
 
 Ein Gateway über gemischte Anbieter stellt einen einzigen Zugang vor mehrere Dienste. Es trägt Quoten, SSO, Protokollierung und regionales Routing; Fontys betrieb eines für 300 Nutzer unter einer monatlichen Obergrenze von \$500, die nie überschritten wurde, und [MindRouter](/aied/resources/mindrouter/) ergänzt rollengewichtete Planung und Energiemessung.
 
-Eigene Inferenz ist die teuerste und unabhängigste Form. Purdues zwei Dienste erreichten über 1000 Nutzer auf 10+ [[open-source]]-Modellen für rund \$100,000 an Hardware, vor Personalkosten. Sie antwortet einer Aufsichtsbehörde, ohne einen Anbieter um Erlaubnis zu bitten.
+Eigene Inferenz ist die teuerste und unabhängigste Form. Purdues zwei Dienste erreichten über 1000 Nutzer auf 10+ [[open-source|Quelloffene Software]]-Modellen für rund \$100,000 an Hardware, vor Personalkosten. Sie antwortet einer Aufsichtsbehörde, ohne einen Anbieter um Erlaubnis zu bitten.
 
 Die letzte Form ist KI in Werkzeugen, die Sie bereits betreiben: ein Moodle-Fragentyp, der KI-Partner einer Diskussionsplattform, ein Werkzeug für Aufsatzfeedback. Geringer Aufwand und Veränderung Kurs für Kurs, mit wenig Erkenntnisgewinn in der Zentrale.
 

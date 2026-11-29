@@ -27,6 +27,8 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [cognitive-offloading, ai-misuse-learning-harm, critical-thinking, agency, metacognition, self-regulated-learning, ai-literacy, trust-calibration, human-in-the-loop-ai, ai-sycophancy, reducing-ai-misuse, theory-development-aied, generative-ai]
 connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-study-time-math, young-people-learning-generative-ai-rapid-review-2026, du-yuan-epistemic-dependence-2026, ai-advice-suppresses-ikt-suspension-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, genai-thoughtless-use-self-directed-learning-2026, stamatoulis-genai-use-patterns-2026, cognitive-washout-ai-skill-decay-2026, ai-overreliance-complex-adaptive-system-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, family-school-autonomy-support-genai-2026, braun-cognitive-dormancy-ai-affordances-2026, jelson-students-chatgpt-essay-writing-2026]
+connected_videos: [cognitive-offloading-vs-surrender]
+connected_podcasts: [cognitive-offloading-and-surrender]
 ---
 
 *Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom.*
@@ -54,7 +56,7 @@ Kapituláciu odlišujú tri veci. Ide o *úsudok*, nie o námahu: študent môž
 
 | Konštrukt | Základná otázka | Typický mechanizmus škody | Kde sa meria |
 | --- | --- | --- | --- |
-| [[cognitive-offloading]] | Koľko duševnej práce sa deleguje a je táto delegácia kalibrovaná? | Presunutá prax: študent vynecháva [[desirable-difficulties|prospešné trenie]], ktoré buduje zručnosť | Reakčný čas a presnosť v podmienkach s nástrojom a bez neho; panely reakčných časov |
+| [[cognitive-offloading|kognitívne odľahčenie]] | Koľko duševnej práce sa deleguje a je táto delegácia kalibrovaná? | Presunutá prax: študent vynecháva [[desirable-difficulties|prospešné trenie]], ktoré buduje zručnosť | Reakčný čas a presnosť v podmienkach s nástrojom a bez neho; panely reakčných časov |
 | [[ai-misuse-learning-harm|Nadmerná závislosť]] | Je delegácia chronická a nekalibrovaná, a nie strategická? | Erózia zručností, strata motivácie a sebadôvery, dlh v gramotnosti | Sebaposudzovacie škály, logové dáta, výkon v prenosových úlohách bez pomoci |
 | Kognitívna kapitulácia | Je vlastný [[evaluative-judgment|hodnotiaci úsudok]] študenta zapojený predtým, než je odpoveď prijatá? | Nekontrolované prijatie nesprávneho výstupu, nafúknutá sebadôvera, strata autorstva | Pokusy, v ktorých je rada AI správna alebo chybná; správanie pri prepisovaní a overovaní |
 

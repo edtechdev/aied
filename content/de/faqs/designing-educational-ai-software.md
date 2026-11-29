@@ -1,16 +1,17 @@
 ---
 title: "Was sind Best Practices und Tipps für das Design wirksamer Bildungs-KI-Software?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-11-07T20:05:54-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 type: faq
 connected_faqs: [developing-ai-tutor, designing-ai-into-learning, making-ai-better-at-supporting-learning]
+connected_podcasts: [friction-is-your-friend]
 weight: 64
 audience: [educational technology developers, software developers, instructional designers]
 foundations: [learning-design]
 ethics: [accessibility, equity-in-ai-education, pedagogical-safety]
 technology: [edtech-platform]
 translation_of: faqs/designing-educational-ai-software
-source_updated: "2026-11-04T09:40:00-05:00"
+source_updated: "2026-11-20T07:39:42-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -34,7 +35,7 @@ Die Antwort ist enger, als die meisten Produktspezifikationen annehmen. Bildungs
 
 **1.** Schreiben Sie auf, was das System entscheidet und was eine Lehrkraft entscheidet. Diese Grenze wird zur Architektur.
 
-**2.** Bewerten Sie Mehrzug-Interaktion mit Fachbezug gegen echten [[curriculum-design|Lehrplan]], nicht einzelne Prompts gegen ein allgemeines Sicherheitsraster.
+**2.** Bewerten Sie Mehrzug-Interaktion mit Fachbezug gegen echten [[curriculum-design|Lehrplan]], nicht einzelne Prompts gegen ein allgemeines [[rubrics|Sicherheitsraster]].
 
 **3.** Verankern Sie Antworten in freigegebenen Inhalten und halten Sie die prüfende Komponente von der konversationellen getrennt.
 
@@ -76,13 +77,13 @@ Halten Sie Raster und Anweisungen außerhalb des von Studierenden kontrollierten
 
 ## Scaffolden Sie die Arbeit, statt sie zu erledigen
 
-Ein System, das antwortet, beendet das Denken, für das es gekauft wurde. Zwei Teile gehören ins Ticket: ein Versuchstor, damit keine Ausgabe erscheint, bevor die studierende Person etwas festgelegt hat, und ein [[human-in-the-loop-ai|menschlicher Eskalationspfad]] mit benanntem Ziel, was für ein Klassenraumprodukt die Lehrkraft bedeutet, in einer Form, auf die eine Lehrkraft reagieren kann. [[scaffolding|Scaffolding]] und das [[socratic-method|sokratische]] Muster sind die Produktversion dessen, was ein Unterrichtsplan von Hand tut; [[developing-ai-tutor]] behandelt Diagnose, Hinweisleitern und Feedback im Detail.
+Ein System, das antwortet, beendet das Denken, für das es gekauft wurde. Zwei Teile gehören ins Ticket: ein Versuchstor, damit keine Ausgabe erscheint, bevor die studierende Person etwas festgelegt hat, und ein [[human-in-the-loop-ai|menschlicher Eskalationspfad]] mit benanntem Ziel, was für ein Klassenraumprodukt die Lehrkraft bedeutet, in einer Form, auf die eine Lehrkraft reagieren kann. [[scaffolding|Scaffolding]] und das [[socratic-method|sokratische]] Muster sind die Produktversion dessen, was ein Unterrichtsplan von Hand tut; [[developing-ai-tutor|Was sind Best Practices für die Entwicklung eines wirksamen KI-Tutors?]] behandelt Diagnose, Hinweisleitern und Feedback im Detail.
 
 ## Setzen Sie Barrierefreiheit und Chancengerechtigkeit in die Spezifikation
 
-Anforderungen an Barrierefreiheit sind konkret genug für einen Sprint: Bedienbarkeit per Tastatur, Screenreader-Kompatibilität, Untertitel und Transkripte, angemessener Kontrast, nutzbare Textalternativen und Kompatibilität mit assistiven [[ai-technologies|Technologien]]. KI-generierte Barrierefreiheitsfunktionen brauchen weiterhin eine Qualitätsprüfung. Siehe [[accessibility]].
+Anforderungen an Barrierefreiheit sind konkret genug für einen Sprint: Bedienbarkeit per Tastatur, Screenreader-Kompatibilität, Untertitel und Transkripte, angemessener Kontrast, nutzbare Textalternativen und Kompatibilität mit assistiven [[ai-technologies|Technologien]]. KI-generierte Barrierefreiheitsfunktionen brauchen weiterhin eine Qualitätsprüfung. Siehe [[accessibility|Barrierefreiheit]].
 
-Chancengerechtigkeits-Testing sollte die gesamte Pipeline untersuchen und das Verhalten nach Sprache, Behinderung, Kultur und anderen relevanten Merkmalen von Lernenden disaggregieren, statt sich auf aggregierte Genauigkeit zu verlassen. Ein System, das im Durchschnitt gut und für eine Gruppe schlecht abschneidet, hat den Fehler an diese Gruppe ausgeliefert. Siehe [[bias-mitigation]] und [[equity-in-ai-education|Chancengerechtigkeit]].
+Chancengerechtigkeits-Testing sollte die gesamte Pipeline untersuchen und das Verhalten nach Sprache, Behinderung, Kultur und anderen relevanten Merkmalen von Lernenden disaggregieren, statt sich auf aggregierte Genauigkeit zu verlassen. Ein System, das im Durchschnitt gut und für eine Gruppe schlecht abschneidet, hat den Fehler an diese Gruppe ausgeliefert. Siehe [[bias-mitigation|Minderung von Bias]] und [[equity-in-ai-education|Chancengerechtigkeit]].
 
 ## Designen Sie mit den Menschen, die es nutzen werden
 
@@ -130,4 +131,4 @@ Barrierefreiheit ist ein späteres Ticket. Sie steht in der Spezifikation oder w
 
 ## Wohin als Nächstes
 
-[[developing-ai-tutor]] behandelt den Bau, und [[designing-ai-into-learning]] behandelt die pädagogischen Voreinstellungen darum herum. Ob das Ding nach dem Deployment funktioniert, steht in [[checking-whether-educational-ai-works]]; die Sicherheitskonzepte hinter dem Testplan in [[pedagogical-safety]] und [[hallucination-risk]]; für den Beschaffungskontext [[legal-issues-and-risks]].
+[[developing-ai-tutor|Was sind Best Practices für die Entwicklung eines wirksamen KI-Tutors?]] behandelt den Bau, und [[designing-ai-into-learning|Wie sollte KI in die Lernerfahrung designed werden?]] behandelt die pädagogischen Voreinstellungen darum herum. Ob das Ding nach dem Deployment funktioniert, steht in [[checking-whether-educational-ai-works|Woran erkennen wir, dass eine Bildungs-KI richtig funktioniert]]; die Sicherheitskonzepte hinter dem Testplan in [[pedagogical-safety|Pädagogische]] und [[hallucination-risk|Halluzinationsrisiko]]; für den Beschaffungskontext [[legal-issues-and-risks|Rechtliche Fragen]].

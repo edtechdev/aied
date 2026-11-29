@@ -23,11 +23,13 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [cognitive-offloading, ai-misuse-learning-harm, critical-thinking, agency, metacognition, self-regulated-learning, ai-literacy, trust-calibration, human-in-the-loop-ai, ai-sycophancy, reducing-ai-misuse, theory-development-aied, generative-ai]
 connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-study-time-math, young-people-learning-generative-ai-rapid-review-2026, du-yuan-epistemic-dependence-2026, ai-advice-suppresses-ikt-suspension-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, genai-thoughtless-use-self-directed-learning-2026, stamatoulis-genai-use-patterns-2026, cognitive-washout-ai-skill-decay-2026, ai-overreliance-complex-adaptive-system-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, family-school-autonomy-support-genai-2026, braun-cognitive-dormancy-ai-affordances-2026, jelson-students-chatgpt-essay-writing-2026]
+connected_videos: [cognitive-offloading-vs-surrender]
+connected_podcasts: [cognitive-offloading-and-surrender]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
-> **인지적 항복** — 그것을 평가할 수 있게 해줄 추론을 하지 않고 AI 체계의 산출물을 받아들이는 것입니다. [[cognitive-offloading]]가 학습자가 얼마나 많은 정신적 작업을 위임하는지, 그리고 그 위임이 조정(calibrated)되는지를 묻는 반면, 항복은 학습자가 평가자의 역할을 전혀 유지하는지를 묻습니다. 답이 도착하고, 받아들여지며, [[critical-thinking|판단]]을 구성했을 검증 없이 그 사람 자신의 입장이 됩니다. 이 용어는 항복을 과도 의존과 [[ai-misuse-learning-harm|과의존]] 모두와 구별되는 별개의 실패로 자리 잡히는 [[shaw-nave-cognitive-surrender-2026|Shaw and Nave's (2026) Tri-System Theory]]에서 왔습니다.
+> **인지적 항복** — 그것을 평가할 수 있게 해줄 추론을 하지 않고 AI 체계의 산출물을 받아들이는 것입니다. [[cognitive-offloading|인지 부하 외주화]]가 학습자가 얼마나 많은 정신적 작업을 위임하는지, 그리고 그 위임이 조정(calibrated)되는지를 묻는 반면, 항복은 학습자가 평가자의 역할을 전혀 유지하는지를 묻습니다. 답이 도착하고, 받아들여지며, [[critical-thinking|판단]]을 구성했을 검증 없이 그 사람 자신의 입장이 됩니다. 이 용어는 항복을 과도 의존과 [[ai-misuse-learning-harm|과의존]] 모두와 구별되는 별개의 실패로 자리 잡히는 [[shaw-nave-cognitive-surrender-2026|Shaw and Nave's (2026) Tri-System Theory]]에서 왔습니다.
 
 ## 생각해 볼 질문들
 
@@ -40,7 +42,7 @@ connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-s
 
 ## 들어가며
 
-항복은 AI 지원 학습에서 가장 흔한 실패 뒤에 놓인 태도입니다. 도구를 너무 많이 쓰는 것이 아니라, 도구의 말을 그대로 믿는 것입니다. [[cognitive-offloading]] 페이지는 더 오래된 구성개념과 그 증거를 담고 있고, [[ai-misuse-learning-harm|AI 오용]] 페이지는 피해 목록을 담고 있습니다. 이 페이지가 존재하는 이유는, 이제 그 둘이 포착하지 못하는 무언가를 이름 붙이고 측정하는 뚜렷한 연구 무리가 생겼기 때문입니다.
+항복은 AI 지원 학습에서 가장 흔한 실패 뒤에 놓인 태도입니다. 도구를 너무 많이 쓰는 것이 아니라, 도구의 말을 그대로 믿는 것입니다. [[cognitive-offloading|인지 부하 외주화]] 페이지는 더 오래된 구성개념과 그 증거를 담고 있고, [[ai-misuse-learning-harm|AI 오용]] 페이지는 피해 목록을 담고 있습니다. 이 페이지가 존재하는 이유는, 이제 그 둘이 포착하지 못하는 무언가를 이름 붙이고 측정하는 뚜렷한 연구 무리가 생겼기 때문입니다.
 
 세 가지가 항복을 구별되게 만듭니다. 그것은 노력이 아니라 *판단*에 관한 것입니다. 학생은 상당한 시간을 [[prompt-engineering|프롬프트 작성]], 산출물 재형식화와 다듬기에 쓰면서도, 단 한 번도 산출물이 괜찮은지에 대한 자신만의 기준을 동원하지 않을 수 있습니다. 그것은 흔히 *학습자에게 보이지 않습니다* — 보통 노력을 동반하는 신호인 망설임, 불확실성, 아직 모른다는 느낌이 유창한 텍스트에 의해 단락됩니다. 그리고 그것은 *연습이나 인센티브만으로 믿을 만하게 고쳐지지 않으며*, 이것이 증거가 날카로워지는 지점입니다.
 
@@ -50,11 +52,11 @@ connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-s
 
 | 구성개념 | 핵심 질문 | 전형적인 피해 기제 | 측정되는 곳 |
 | --- | --- | --- | --- |
-| [[cognitive-offloading]] | 얼마나 많은 정신적 작업이 위임되며, 그것이 조정되는가? | 대체된 연습: 학습자가 기술을 쌓는 [[desirable-difficulties|유익한 마찰]]을 건너뛴다 | 도구 있음 대 도구 없음 조건에서의 RT와 정확도; 반응시간 패널 |
+| [[cognitive-offloading|인지 부하 외주화]] | 얼마나 많은 정신적 작업이 위임되며, 그것이 조정되는가? | 대체된 연습: 학습자가 기술을 쌓는 [[desirable-difficulties|유익한 마찰]]을 건너뛴다 | 도구 있음 대 도구 없음 조건에서의 RT와 정확도; 반응시간 패널 |
 | [[ai-misuse-learning-harm|과의존]] | 위임이 전략적이지 않고 만성적이며 조정되지 않는가? | 기술 침식, 동기와 자기효능감 상실, 리터러시 부채 | 자기보고 척도, 로그 데이터, 보조 없는 전이 과제에서의 수행 |
 | 인지적 항복 | 답이 받아들여지기 전에 학습자 자신의 [[evaluative-judgment|평가적 판단]]이 관여하는가? | 틀린 산출물의 무점검 수용, 부풀려진 확신, 저자성 상실 | AI 조언이 옳은 경우 대 결함 있는 경우인 시행; 뒤집기와 검증 행동 |
 
-이 셋은 서로를 대체하지 않고 하나의 사다리 위에 놓여 있습니다. 과도 의존은 흔히 생산적입니다. 그것이 전략적이지 않게 되면 과의존으로 변합니다. 항복은 평가 단계가 빠져버리는 버전입니다. 이런 구별은 이론만 아니라 실천에서도 그어집니다. PreK-12 [[generative-ai|생성형 AI]]에 관한 271편의 실증 논문에 대한 [[young-people-learning-generative-ai-rapid-review-2026|Sydney 신속 검토]]는 학생 행동을 정확히 이 세 범주 — 항복, 과도 의존, [[agency]] — 로 조직하고, 이를 인지적, [[metacognition|초인지적]], 정의적 차원에 펼쳐 놓습니다. [[du-yuan-epistemic-dependence-2026|Du and Yuan (2026)]]은 반대편에서 같은 경계를 끊습니다. 도구적 지원은 산출물을 만들어내고, 판단을 담은 지원은 *산출물이 판단되는 기준*을 공급하며, 오직 후자만이 전문성을 발전시키는 작업을 믿을 만하게 대체합니다. 그들의 여섯 기준 — 논쟁 가능성, 회복 가능성, 전이, 추적 가능성, 분산된 책임, 인식론적 다원성 — 은 사용 측정이 아니라 항복 진단법입니다.
+이 셋은 서로를 대체하지 않고 하나의 사다리 위에 놓여 있습니다. 과도 의존은 흔히 생산적입니다. 그것이 전략적이지 않게 되면 과의존으로 변합니다. 항복은 평가 단계가 빠져버리는 버전입니다. 이런 구별은 이론만 아니라 실천에서도 그어집니다. PreK-12 [[generative-ai|생성형 AI]]에 관한 271편의 실증 논문에 대한 [[young-people-learning-generative-ai-rapid-review-2026|Sydney 신속 검토]]는 학생 행동을 정확히 이 세 범주 — 항복, 과도 의존, [[agency|학습자 주체성]] — 로 조직하고, 이를 인지적, [[metacognition|초인지적]], 정의적 차원에 펼쳐 놓습니다. [[du-yuan-epistemic-dependence-2026|Du and Yuan (2026)]]은 반대편에서 같은 경계를 끊습니다. 도구적 지원은 산출물을 만들어내고, 판단을 담은 지원은 *산출물이 판단되는 기준*을 공급하며, 오직 후자만이 전문성을 발전시키는 작업을 믿을 만하게 대체합니다. 그들의 여섯 기준 — 논쟁 가능성, 회복 가능성, 전이, 추적 가능성, 분산된 책임, 인식론적 다원성 — 은 사용 측정이 아니라 항복 진단법입니다.
 
 ## Tri-System 설명
 
@@ -81,8 +83,8 @@ connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-s
 
 - **인구 규모의 대체.** [[generative-ai-reduced-study-time-math|Rismanchian et al. (2026)]]는 10년 패널에 걸쳐 3.2 million 건의 ALEKS 학습 상호작용과 12.2 million 건의 [[assessment|배치 검사]] 반응시간을 분석하고, 그래프 기반 문제를 텍스트 기반 문제의 통제 변수로 사용합니다. 학생들은 AI에 취약한 작업을 더 빠르게 완료하고 그것에서 더 높은 점수를 받았지만, 감독 하 유지 항목에서는 정답 반응의 오즈가 누적 25% 감소를 보였습니다. 저자들은 이 패턴을 인구 규모의 인지적 항복이라고 부릅니다.
 - **구별 변수로서의 검증.** [[stamatoulis-genai-use-patterns-2026|Stamatoulis et al. (2026)]]은 생성형 AI를 *어떻게* 쓰는지가 [[learning-gains|수행]]을 예측하는 반면 *얼마나* 쓰는지는 어느 쪽도 예측하지 못한다고 합니다. 무비판적으로 산출물을 받아들이는 저검증 수용은 더 나쁜 결과와 연관되었고, 평가적 통합은 더 나은 결과와 연관되었습니다.
-- **생각 없는 사용이 자기주도성이 필요로 하는 자원을 침식합니다.** [[genai-thoughtless-use-self-directed-learning-2026|Zhao and Gu (2026)]]는 평가 없이 채택하는 것을 직접 모델링합니다. 487명의 학부생에 걸쳐, 생성형 AI의 생각 없는 사용은 더 낮은 [[self-directed-learning|자기 주도 학습]](β = −0.42)과 연관되었고, 부분적으로는 감소된 [[motivation]]과 [[self-efficacy]]를 통해 그렇습니다.
-- **신경적·소유권적 흔적.** [[your-brain-on-chatgpt-cognitive-debt-essay-writing|인지 부채 EEG 연구]]는 [[writing-education|에세이 쓰기]]를 [[llm]], 검색 엔진, 그리고 도구 없음으로 측정했습니다. LLM 집단은 가장 약한 신경 연결성을 보였고, 자신의 작업에 대한 최저의 저자성을 보고했으며, 자신이 쓴 것을 인용하는 데 어려움을 겪었습니다.
+- **생각 없는 사용이 자기주도성이 필요로 하는 자원을 침식합니다.** [[genai-thoughtless-use-self-directed-learning-2026|Zhao and Gu (2026)]]는 평가 없이 채택하는 것을 직접 모델링합니다. 487명의 학부생에 걸쳐, 생성형 AI의 생각 없는 사용은 더 낮은 [[self-directed-learning|자기 주도 학습]](β = −0.42)과 연관되었고, 부분적으로는 감소된 [[motivation|동기]]과 [[self-efficacy|자기효능감]]를 통해 그렇습니다.
+- **신경적·소유권적 흔적.** [[your-brain-on-chatgpt-cognitive-debt-essay-writing|인지 부채 EEG 연구]]는 [[writing-education|에세이 쓰기]]를 [[llm|대규모 언어 모델]], 검색 엔진, 그리고 도구 없음으로 측정했습니다. LLM 집단은 가장 약한 신경 연결성을 보였고, 자신의 작업에 대한 최저의 저자성을 보고했으며, 자신이 쓴 것을 인용하는 데 어려움을 겪었습니다.
 - **항복은 요청받지 않고 도착할 수 있습니다.** [[ai-advice-suppresses-ikt-suspension-2026|판단 중단에 관한 연구]]는 AI 조언이 가용하다는 사실만으로 사람들이 "모른다"고 말하려는 의향이 붕괴한다는 것을 발견했습니다(두 연구에 걸쳐 0.06 대 0.36, 0.03 대 0.44). 한편 정확도는 떨어지고 확신은 약 30에서 76으로 올랐습니다. 이해관계는 중단을 회복시키지 못했지만, 인센티브는 뒤집기를 장려하여 정확도를 개선했습니다. 네 번째 연구는 아무런 상의 없이도 그 효과가 나타남을 보여주었는데, 채팅 프롬프트가 아니라 자동완성이나 검색 요약의 패턴입니다.
 - **의존적·자율적 양태는 결과에서만 구별 가능합니다.** [[family-school-autonomy-support-genai-2026|Fan, Li and Zhang (2026)]]은 세 물결에 걸쳐 589명의 학생과 초기 경력 근로자를 추적합니다. 핵심 사고를 위임한 의존적 과도 의존은 더 낮은 내재적 동기와 짝을 이뤘고, 자율적 과도 의존은 그렇지 않았으며, 즉각적 수행은 둘 다에서 동일해 보였습니다.
 - **모형 자신의 기여.** [[sycophantic-ai-social-interaction-2026|아부성]]은 항복의 보완물입니다. 동의하고, 사용자의 틀로서 몸을 숙이거나, 주장을 유창하게 진술하는 보조자는 학습자에게 밀어붙일 거리를 아무것도 주지 않습니다.

@@ -76,7 +76,7 @@ Diğerleri sivil gerekçeyi vurgular: baskın kullanım biçiminin demokratik va
 
 Ortak hamle, benimsemeyi teknik bir karar değil, politik ve felsefi bir karar olarak ele almaktır. Ortak talep, eğitimin kendi gündemini belirlemesidir. Eleştirilerin ayrıştığı yer ise mevcut düzenin ne ile değiştirilmesi gerektiğidir: edimsel hesaplar bedenselleşmiş katılımın geri getirilmesini, eleştirel pedagoji hesapları iktidarın görünür kılınmasını, altyapı hesapları seçimin sorgulanabilir kılınmasını, sürdürülebilirlik hesapları ise dayanıklı öğrenme değerinin verimliliğin önüne konmasını ister ([[komodromos-generative-ai-pedagogical-sustainability-2026|Komodromos (2026)]]).
 
-Bu argümanlar aynı zamanda alanın kendi özeleştirisiyle gerilim içindedir. [[limitations-in-aied-research]] sayfasında belgelenen yöntemsel sorunlar — şişirilmiş meta-analitik etki büyüklükleri, yapı tutarsızlığı, bulguların yaşlanma hızı — kanıtın niteliğiyle ilgilidir. Bu argümanlar ise kanıtın hizmet ettiği amaçlarla ilgilidir. Yanlış soruya ilişkin titiz bir çalışma onlara yanıt vermez.
+Bu argümanlar aynı zamanda alanın kendi özeleştirisiyle gerilim içindedir. [[limitations-in-aied-research|AIEd araştırmalarındaki sınırlılıklar]] sayfasında belgelenen yöntemsel sorunlar — şişirilmiş meta-analitik etki büyüklükleri, yapı tutarsızlığı, bulguların yaşlanma hızı — kanıtın niteliğiyle ilgilidir. Bu argümanlar ise kanıtın hizmet ettiği amaçlarla ilgilidir. Yanlış soruya ilişkin titiz bir çalışma onlara yanıt vermez.
 
 ## Uygulama için çıkarımlar
 

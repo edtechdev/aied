@@ -38,7 +38,7 @@ Lyhyt vastaus tuota kokousta varten: tekoäly voi hoitaa haun, ensimmäisen seul
 
 **2.** Laita automaatio seulontaan. Pidä tietojen poiminta, yhteensovittaminen ja synteesi ihmisillä.
 
-**3.** Vakiinnuta koodikirja ja arviointikriteeristö ennen kuin automatisoitu kierros koskee dataan.
+**3.** Vakiinnuta koodikirja ja [[rubrics|arviointikriteeristö]] ennen kuin automatisoitu kierros koskee dataan.
 
 **4.** Päätä, mitä varmistaminen tarkoittaa ja kuka sen allekirjoittaa. Mallin ja koodaajan välinen yhteensopivuus on samankaltaisuuden mitta, ei laatutulos.
 
@@ -65,7 +65,6 @@ Suurin osa hyödystä tulee kahdesta suunnittelupäätöksestä. Kirjoita päät
 Delegointi voi olla hienojakoisempaa kuin kaikki tai ei mitään. [[agreement-not-quality-llm-coding-verification|Yksi sokkoutettu varmistustutkimus]] luokitteli 15 koodikirjan 72 kohdasta sellaisiksi, jotka osoitetusti vaativat ihmisasiantuntemusta, 12 sellaisiksi, joita malli palveli paremmin, ja 16 sellaisiksi, jotka sopivat luottamukseen perustuvaan lajitteluun. Lajittele omat kohteesi samalla tavalla, niin työn säästö osuu sinne, missä se on turvallista.
 
 Aihemallinnus voi laajentaa tuota rakennetta ottamatta tulkintaa haltuunsa. [[ober-prompt-engineering-interview-transcripts-2026|Ober, Courey ja Flor (2026)]] yhdistivät ankkuroidun koodauksen, Affinity Propagationilla klusteroidut SentenceBERT-upotukset ja GPT-4-merkinnät kuudessa fokusryhmässä, joissa oli 13 opettajaa. Ihmistarkastus poisti 18 viestintäklusteria ja 16 digitaalisen lukutaidon klusteria keskustelun täytteenä, jolloin jäljelle jäi 14 ja 16 merkityksellistä klusteria; ChatGPT-4o ja Copilot olivat samaa mieltä 33,3 %:ssa ja 43,8 %:ssa merkinnöistä, kosinin samankaltaisuus oli 0,835–0,880, eikä ihmistarkastus löytänyt selkeitä hallusinaatioita. Tutkimus on läpikäyty työnkulku, ei vertailu: siinä ei ole pelkästään ihmisen eikä pelkästään tekoälyn haaraa, eikä 13 opettajaa voi osoittaa yleistettävyyttä. Käytä sitä työnjaon näkemiseen, ei näyttönä siitä, että hybridi päihittää vaihtoehdot.
-
 
 ## Päätä, mitä varmistaminen tarkoittaa ja kuka sen allekirjoittaa
 

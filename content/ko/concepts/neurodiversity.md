@@ -40,7 +40,7 @@ connected_articles: [adhd-video-segmentation-computing-education, ai-learning-to
 
 ## 들어가며
 
-신경다양성 패러다임은 [[special-education]]과 [[accessibility]] 작업의 목표를 "학습자를 고친다"에서 "환경을 적응시킨다"로 옮깁니다. 이는 [[universal-design-for-learning]]와 [[inclusive-learning]]과 겹치지만, 보상으로서의 수용 조치보다 정체성을 긍정하고 강점에 기댄 설계를 강조합니다.
+신경다양성 패러다임은 [[special-education|특수 교육]]과 [[accessibility|접근성]] 작업의 목표를 "학습자를 고친다"에서 "환경을 적응시킨다"로 옮깁니다. 이는 [[universal-design-for-learning|보편적 학습 설계]]와 [[inclusive-learning|포용적 학습]]과 겹치지만, 보상으로서의 수용 조치보다 정체성을 긍정하고 강점에 기댄 설계를 강조합니다.
 
 AI 시대에 이 규정은 슬로건이 아니라 하나의 설계 시험이 됩니다. [[generative-ai|생성형 AI]]는 신경다양 학습자에게 실제 약속을 제공합니다. 참여, 표상, 표현의 대안적 수단, 실행기능에 대한 지원, 외재적 부하의 감소가 그것입니다. 동시에 실제 위험도 있습니다. 지배적인 의사소통 방식을 전제하거나, 지원을 공식 진단 뒤에 가두거나, 의존을 부추기는 도구는 자신이 섬기겠다고 하는 바로 그 학습자들을 불리하게 할 수 있습니다. 이 페이지는 증거가 실제로 보여 주는 것을 범주별로, 그리고 그것이 끊어지는 지점을 지도화합니다.
 
@@ -51,7 +51,7 @@ AI 시대에 이 규정은 슬로건이 아니라 하나의 설계 시험이 됩
 [[assistive-tech-neurodivergent-higher-ed-review-2026|PRISMA-ScR 범위 고찰(Rempel et al., 2026)]]은 다섯 데이터베이스와 10년 치 출판물(2015-2025)을 뒤져, 766건의 기록을 걸러 [[higher-ed|고등 교육]]의 신경다양 학생들을 위한 디지털 보조 기술에 관한 실증 연구 40편을 얻었습니다. 이 분야는 [[generative-ai|생성형 AI]]를 중심으로 재편되었으며, 40편 중 15편이 이에 해당하고 몰입형 형식이 11편으로 그 뒤를 잇습니다. 이 고찰의 중심 비판은 설계에 대한 비판입니다. 공식 진단을 중심으로 조직된 개별 수용 조치와 신경 유형 특정 도구는 신경 유형을 가로질러 나타나는 기능적 차이를 다룰 수 없으므로, 보편적 설계와 참여적 개발을 권고합니다. 또한 가장 몰입적인 도구가 확장성은 가장 낮다고 지적합니다.
 - **초등 교실은 같은 집중을 보여 줍니다.** 신경포용적 초등 교실을 위한 에듀테크 범위 검토(기록 3,340건 선별, 연구 93편)는 증거가 자폐 학습자와 개별화된 학업·인지 지원에 집중되어 있고, 사회적, 의사소통적, 또래 상호작용 결과는 소외되었으며, 교육적 가치는 주로 교실 사용자가 아니라 연구자에 의해 검증되었음을 발견했습니다([[gibson-neuro-inclusive-edtech-scoping-2026|Gibson, Tervola & Goodacre(2026)]]).
 
-[[dabaghi-ai-dyslexia-education-review-2026|난독증을 위한 AI의 학제간 고찰(Dabaghi, D'Urso and Sciarrone, 2026)]]은 2018-2024년 연구 72편을 대상으로, AI가 탐지, 보조 지원, [[personalized-learning|개인화]]에 쓰이고 있으며 이 갈래들이 통합되지 않고 나란히 진화하고 있고, 이 분야가 통합된 교육 이론보다는 기술적 기회에 더 많이 이끌린다는 것을 발견합니다. 탐지 연구([[sensor-and-gaze-analytics|EEG]], 시선 추적, [[machine-learning]] 모델)는 조기 개입을 위한 진단적 가능성을 보여 주지만, 흔히 특수 장비와 통제된 조건을 필요로 하여 보통 교실에서의 쓰임을 제한합니다. 이것이 이 흐름 전체가 계속 통과하지 못하는 실천적 시험입니다. 지원은 학생이 실제로 수강하고 있는 강좌에 안착해야 합니다.
+[[dabaghi-ai-dyslexia-education-review-2026|난독증을 위한 AI의 학제간 고찰(Dabaghi, D'Urso and Sciarrone, 2026)]]은 2018-2024년 연구 72편을 대상으로, AI가 탐지, 보조 지원, [[personalized-learning|개인화]]에 쓰이고 있으며 이 갈래들이 통합되지 않고 나란히 진화하고 있고, 이 분야가 통합된 교육 이론보다는 기술적 기회에 더 많이 이끌린다는 것을 발견합니다. 탐지 연구([[sensor-and-gaze-analytics|EEG]], 시선 추적, [[machine-learning|머신러닝]] 모델)는 조기 개입을 위한 진단적 가능성을 보여 주지만, 흔히 특수 장비와 통제된 조건을 필요로 하여 보통 교실에서의 쓰임을 제한합니다. 이것이 이 흐름 전체가 계속 통과하지 못하는 실천적 시험입니다. 지원은 학생이 실제로 수강하고 있는 강좌에 안착해야 합니다.
 
 ## 교실에서의 자폐와 ADHD
 
@@ -73,7 +73,7 @@ AI 시대에 이 규정은 슬로건이 아니라 하나의 설계 시험이 됩
 
 - **진단을 관문으로 세우는 지원은 자신이 이름 내지 않은 학습자를 배제합니다.** [[meta-analysis-systematic-review|범위 고찰]]의 비판은 AI 기능이 배치되는 방식에 그대로 적용됩니다. 어떤 기능이 수용 조치 증명서로 열린다면, 기능적 차이는 있지만 진단은 없는 학습자들은 그것을 결코 보지 못합니다.
 - **도구는 잘못되어서가 아니라 인식론적으로 배제할 수 있습니다.** [[genai-minoritized-knowledges-disability|Tali-Otmani (2026)]]은 영어권이고 서구 중심인 훈련 데이터가 비패권적 존재 방식들을 소외한다고 주장하며, 그 비판의 중심에 장애 학습자들의 상황을 놓습니다. 이는 "포용적인" AI가 여전히 누구의 지식이 인정되는지를 부호화할 수 있다는 경고입니다.
-- **행동 신호는 학습자를 모르는 시스템에 의해 읽힙니다.** [[learning-analytics]]과 [[student-modeling]]에서 [[student-engagement|참여]], 어려움, 주의의 해석은 규범적인 반응 패턴을 전제합니다. 그 가정에 대한 공정성 증거는 [[differential-effects-across-learner-groups|Differential Effects Across Learner Groups]]를 보십시오.
+- **행동 신호는 학습자를 모르는 시스템에 의해 읽힙니다.** [[learning-analytics|학습 분석]]과 [[student-modeling|학습자 모델링과 적응형 수업]]에서 [[student-engagement|참여]], 어려움, 주의의 해석은 규범적인 반응 패턴을 전제합니다. 그 가정에 대한 공정성 증거는 [[differential-effects-across-learner-groups|Differential Effects Across Learner Groups]]를 보십시오.
 - **의존은 학습자의 실패가 아니라 설계의 산출물입니다.** 위의 의존 경로를 감안하면, 어떤 AI 기능에 대해 던져야 할 질문은 그것이 그 과제가 이루어지게 하려는 바로 그 고차원 과정을 대체하는지 여부입니다. 이것이 Seung and Basham이 학습장애에 대해 짚는 요점입니다.
 - **탐지기 기반 절차는 정당한 수용 조치 사용을 억제할 수 있습니다.** 언어 기술이 신경다양성 학습자에게 효과적인 수용 조치로 기능하는 곳에서, 전면적 금지나 정당한 사용을 억제하는 탐지기 기반 절차는 평등 고려를 제기합니다. [[ai-detection|탐지]] 문헌이 기록한 무효화된 위법 사례는 자폐 스펙트럼 지원 프로그램의 학생과 관련되어 있었습니다([[angelier-ai-detection-pitfalls-inclusive-assessment-2026|Angelier (2026)]]).
 
@@ -87,7 +87,7 @@ AI 시대에 이 규정은 슬로건이 아니라 하나의 설계 시험이 됩
 
 ## 연결
 
-신경다양성은 [[special-education]], [[inclusive-learning]], [[universal-design-for-learning]], [[equity-in-ai-education]]와 연결됩니다. 이는 AI가 [[student-experience]]을 위해 어떻게 배치되는지와 평가와 리터러시 프로그램이 인지적 변이에 걸쳐 공정하도록 어떻게 설계되는지 양쪽에 정보를 줍니다. 이 발견들이 다른 학습자 집단, 즉 언어, 성별, 사회경제적 지위, 지리와 나란히 어떻게 놓이는지는 [[differential-effects-across-learner-groups|Differential Effects Across Learner Groups]]를 보십시오.
+신경다양성은 [[special-education|특수 교육]], [[inclusive-learning|포용적 학습]], [[universal-design-for-learning|보편적 학습 설계]], [[equity-in-ai-education|형평성]]와 연결됩니다. 이는 AI가 [[student-experience|학생 경험]]을 위해 어떻게 배치되는지와 평가와 리터러시 프로그램이 인지적 변이에 걸쳐 공정하도록 어떻게 설계되는지 양쪽에 정보를 줍니다. 이 발견들이 다른 학습자 집단, 즉 언어, 성별, 사회경제적 지위, 지리와 나란히 어떻게 놓이는지는 [[differential-effects-across-learner-groups|Differential Effects Across Learner Groups]]를 보십시오.
 
 ADHD 대학생을 위한 AI에 관한 연구 28편에 대한 [[deep-adhd-ai-cognitive-emotional-ethical-2026|Deep, Ghosh, Natoli의]] 고찰은 증거를 지원, 예측, 윤리로 분류합니다. 예측은 가장 얇은 부분입니다. 동공 측정 모델은 AUROC 0.856에 도달한 반면, SVM 분류기는 66.1~68.8퍼센트의 정확도에 그쳐 임상적 유용성에 미치지 못했습니다. 실행기능 절충이 윤리적 핵심입니다. 요구를 보상해 주는 도구는 그 능력을 길러 주었을 연습까지 흡수할 수 있습니다([[executive-function|실행기능]]).
 

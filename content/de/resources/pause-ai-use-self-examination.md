@@ -40,7 +40,7 @@ Jeder Punkt ist in einer veröffentlichten Arbeit fundiert, und Sie können die 
 
 ## Für wen es gedacht ist
 
-Studierende, Lehrkräfte und Forschende, die eine private Aufforderung wollen, ihre eigenen KI-Gewohnheiten zu untersuchen, und Kurse, die einen Diskussionseinstieg zu [[cognitive-offloading]] wollen, ohne über jemanden Daten zu erheben. Weil es nichts speichert, kann es in einer Klasse ohne institutionelle Datenvereinbarung genutzt werden – der Kompromiss ist, dass es Ihnen auch nichts über Ihre Studierenden als Gruppe sagen kann.
+Studierende, Lehrkräfte und Forschende, die eine private Aufforderung wollen, ihre eigenen KI-Gewohnheiten zu untersuchen, und Kurse, die einen Diskussionseinstieg zu [[cognitive-offloading|Kognitive Auslagerung]] wollen, ohne über jemanden Daten zu erheben. Weil es nichts speichert, kann es in einer Klasse ohne institutionelle Datenvereinbarung genutzt werden – der Kompromiss ist, dass es Ihnen auch nichts über Ihre Studierenden als Gruppe sagen kann.
 
 ## Anmerkungen
 

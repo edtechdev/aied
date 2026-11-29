@@ -47,4 +47,4 @@ ai_assist:
 
 ## Связанные концепции
 
-[[intelligent-tutoring]], [[llm]], [[agentic-ai]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]
+[[intelligent-tutoring|Интеллектуальное тьюторство]], [[llm|большие языковые модели]], [[agentic-ai|агентный ИИ]], [[knowledge-tracing|трассирование знаний]], [[assessment|оценивание]], [[explainable-ai|интерпретируемый ИИ]]

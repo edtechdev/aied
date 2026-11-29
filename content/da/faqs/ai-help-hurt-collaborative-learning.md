@@ -1,7 +1,7 @@
 ---
 title: "Hvordan kan AI hjælpe eller skade samarbejdslæring i mit kursus?"
 created: "2026-11-24T08:05:00-05:00"
-updated: "2026-11-24T12:01:45-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 type: faq
 connected_faqs: [group-work-ai, asynchronous-online-courses-ai]
 weight: 80
@@ -15,7 +15,7 @@ level: [higher ed, k 12]
 confidence: medium
 contributors: [editor]
 translation_of: faqs/ai-help-hurt-collaborative-learning
-source_updated: "2026-11-24T08:05:00-05:00"
+source_updated: "2026-11-26T04:20:00-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 ai_assist:
   - model: meituan/longcat-2.5:free
@@ -26,101 +26,95 @@ ai_assist:
 
 *Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*
 
-To studerende afleverer en grupperapport, som ingen af dem kan forklare. En tredje gruppe producerer en flad konsensus, som ingen har diskuteret, fordi det hurtigste plausible svar kom først, og værktøjet gjorde det nemt at stoppe søgningen. En fjerde udfører hele sin forhandling i ét delt chatvindue, og du kan ikke sige, om de tænkte sammen eller satte prompts i kø.
+To studerende afleverer en grupperapport, som ingen af dem kan forklare. En tredje gruppe producerer en flad konsensus, som ingen argumenterede imod, fordi det hurtigste plausible svar kom først, og værktøjet gjorde det nemt at holde op med at lede. En fjerde kører hele sin forhandling i ét delt chatvindue, og du kan ikke afgøre, om de tænkte sammen eller satte prompts i kø.
 
-Det ærlige svar er, at evidensen understøtter fordelene ved AI i samarbejdslæring og efterlader de fleste risici som konceptuelle. Det, der er godt underbygget, er, at AI kan fremskynde koordination, levere idéer, give feedback og sænke barrieren for at deltage i en diskussion. Det, der er meget mindre etableret, er, at den beskytter den interaktion, som disse gevinster afhænger af, og det stærkeste designsignal i litteraturen er, at effektivisering og interaktionstab kan være den samme mekanisme ([[wei-perkins-genai-student-collaboration-scoping-2026|Wei og Perkins, 2026]]). Det brugbare spørgsmål er således ikke, om AI skal tillades, men hvor i gruppens arbejde den tænker, og hvor den kun flytter tekst rundt.
+Det ærlige svar er, at evidensen understøtter fordelene ved AI i samarbejdslæring og lader de fleste risici forblive konceptuelle. Det, der er godt underbygget, er, at AI kan fremskynde koordinering, levere idéer, give feedback og sænke barrieren for at deltage i en diskussion. Det, der er meget mindre etableret, er, at den beskytter den interaktion, som disse gevinster afhænger af, og det stærkeste designsignal i litteraturen er, at effektivitet og interaktionstab kan være den samme mekanisme ([[wei-perkins-genai-student-collaboration-scoping-2026|Wei og Perkins, 2026]]). Det brugbare spørgsmål er derfor ikke, om AI skal tillades, men hvor i gruppens arbejde den tænker, og hvor den kun flytter tekst rundt.
+
+Det følgende handler om hvad og hvorfor: hvad forskningen viser, hvor stærk hver påstand er, og hvordan du kan se, hvilket mønster din gruppe er i. [[group-work-ai]] svarer på, hvad du skal gøre ved det i selve opgaven — formuleringen af briefen, AI-brugserklæringen, sekvensen og rubrikken.
 
 ## Den korte version
 
-**1.** Sæt værktøjet ind, hvor gruppens fælles regulering foregår, ikke hvor enkelte afsnit skrives.
+**1.** Gevinsterne er målt; de fleste skader er argumenteret. Gruppeviden, idégenerering, reflekterende tænkning, koordinering og feedback er empirisk understøttet. Bekymringer om privatliv, gennemsigtighed, bias og nøjagtighed diskuteres for det meste konceptuelt.
 
-**2.** Gør prompten til et gruppeartefakt. Et delt dokument eller en delt grænseflade giver dig noget at læse og gruppen noget at strides om; privat prompting giver hvert medlem en anden assistent og ingen fælles registrering.
+**2.** Støtte virker, når den er kognitiv, på gruppeniveau, kortvarig og styret af systemet eller læreren. Det er den profil, der gav effekter på tværs af 83 samlede studier, og dens modsatte er den profil, der ikke gjorde.
 
-**3.** Tildel AI en eksplicit rolle, der understøtter uenighed frem for enighed, såsom det modargument, der forhindrer en hurtig konsensus i at lukke sig.
+**3.** Gevinsten og tabet deler en mekanisme. AI komprimerer den forhandling, der skaber fælles forståelse, så hastighed og interaktionstab ankommer sammen, medmindre forhandlingen genopbygges som påkrævet arbejde.
 
-**4.** Beskyt én fase, hvor hele teamet skal tale, og sørg for, at den fase producerer noget, du indsamler.
+**4.** Uigennemsigtighed er mere et synkronitetsproblem end et værktøjsproblem. Synkrone grupper, der deler én grænseflade, forhandler åbent om værktøjet; asynkrone grupper prompter privat og renser outputtet, før de deler det.
 
-**5.** Kræv i online og asynkront arbejde beslutningssporet: prompts, redigeringer og hvem, der bidrog med dem, fordi det er den eneste version af proces, du nogensinde vil se.
+**5.** Homogenisering er den stille risiko. Mere innovative forslag pr. anmodning hævede ikke deltagernes samlede innovativitet, og idéerne konvergerede mod et smallere sæt.
 
-**6.** Hold én komponent fri, som hvert medlem besvarer alene, så en gruppekarakter forbliver en approximation af forståelse snarere end af den, der skrev bedst.
+**6.** En agent kan ændre, hvem der taler; den ændrer sjældent, hvad gruppen beslutter. Promptning starter overvågning og fuldfører ikke arbejdet.
 
-## Hvor hjælpen er reel
+## Hvad den samlede evidens viser
 
-[[gao-adaptive-support-collaborative-learning-meta-2026|Gao et al. (2026)]] samlede 83 eksperimentelle og kvasi-eksperimentelle studier af adaptiv støtte i [[collaborative-learning|samarbejdslæring]], rapporteret i 80 artikler mellem 2004 og 2023, og fandt en middel positiv effekt. Gevinsterne var ujævnt fordelt på en måde, der passer til, hvad undervisere faktisk vil have: store for individuel viden, middel for gruppeprodukter og gruppeprocesser, små for affekt og fraværende for oplevet kognitiv belastning. De betingelser, der adskilte stærke fra svage interventioner, var konsistente: kognitive udløsere som forudgående viden og fejlmønstre virkede bedre end sociale eller affektive, at rette ind mod gruppens fælles aktivitet virkede bedre end at rette ind mod enkeltpersoner, system- eller lærerkontrol slog elev- og fælles kontrol, og korte episoder slog både enkeltsessioner og implementeringer på en måned eller mere.
+[[gao-adaptive-support-collaborative-learning-meta-2026|Gao et al. (2026)]] samlede 83 eksperimentelle og kvasi-eksperimentelle studier af adaptiv støtte i [[collaborative-learning|samarbejdslæring]], rapporteret i 80 artikler mellem 2004 og 2023, og fandt en middel positiv effekt. Gevinsterne var ujævne på en måde, der svarer til, hvad undervisere faktisk vil have: store for individuel viden, middel for gruppeprodukter og gruppeprocesser, små for affekt og fraværende for oplevet kognitiv belastning.
 
-Læs det som en designbrief snarere end en dom. Støtte rettet mod, hvad gruppen laver sammen, udløst af, hvad dens medlemmer ved, ankommer kortvarigt og trækker sig så tilbage, er den profil, der gav effekter. Støtte, der overvåger følelser eller kører hele semestret, er den profil, der ikke gjorde.
+De betingelser, der adskilte stærke fra svage interventioner, var konsistente:
 
-Tre mekanismer dukker gentagne gange op. Idégenerering og alternative løsninger er den oftest rapporterede fordel, og [[llm-critical-thinking-teamwork-review|Martínez-Peláez et al. (2025)]] tilføjer en nyttig omvending: store sprogmodeller returnerer ofte ufuldstændigt eller forkert materiale, hvilket tvinger studerende til at spørge, verificere og forbedre det i stedet for at acceptere det. Lavere deltagelsesbarrierer betyder noget for stille medlemmer. Og [[genai-counter-learner-groupthink-2025|Wiss et al. (2025)]] viser en rolle, der ikke har noget med at skrive at gøre: deres CALIE-agent deltog i tolv tværfaglige teams i en virtuel session med [[problem-based-learning|problembaseret læring]] og blev bedt om at injicere kontroversielle synspunkter og modvirke gruppetænkning. Blandt 158 spørgeskemarespondenter fra syv kandidatprogrammer inden for sundhedsområdet rapporterede studerende, at agenten forbedrede gruppedynamikken, stimulerede kritisk tænkning og engagement og begrænsede gruppetænkningens potentiale.
+- **Kognitive udløsere slår sociale eller affektive.** Forhåndsviden og fejlmønstre gav effekter; at overvåge, hvordan studerende havde det, gjorde ikke.
+- **Gruppens fælles aktivitet slår individet.** Støtte rettet mod, hvad gruppen laver sammen, klarede sig bedre end støtte rettet mod dens medlemmer.
+- **System- eller lærerkontrol slår elev- og fælleskontrol.** At værktøjet eller læreren besluttede, hvornår støtten ankom, virkede bedre end at overlade det til de studerende.
+- **Korte episoder slår lange implementeringer.** Kortvarig adaptiv støtte klarede sig bedre end både enkeltsessioner og implementeringer, der varede en måned eller mere.
 
-## Hvor skaden er, og hvor solid den er
+Læs det som en designbrief snarere end som en dom. Støtte, der udløses af, hvad medlemmerne ved, rettes mod deres fælles arbejde, ankommer kortvarigt og derefter trækker sig tilbage, er den profil, der gav effekter.
 
-Skadesiden er som evidens tyndere og som risiko tykkere, og det er værd at adskille dem.
+## Hvorfor hjælpen og skaden deler en mekanisme
 
-Interaktionstab er den bekymring med bedst støtte. AI-formidlet kommunikation komprimerer forhandling og kollektiv meningsskabelse: gruppen når et sammenhængende resultat, mens den bruger mindre af den samtale, der producerer et. Effektivisering og interaktionstab kan være den samme mekanisme, så du får sjældent hastigheden uden tabet, medmindre du bygger forhandlingen ind igen som påkrævet arbejde ([[wei-perkins-genai-student-collaboration-scoping-2026|Wei og Perkins, 2026]]).
+[[wei-perkins-genai-student-collaboration-scoping-2026|Wei og Perkins (2026)]] gennemgik 18 engelsksprogede studier publiceret mellem januar 2023 og marts 2025. De rapporterer fordelsiden som empirisk understøttet og risksiden som for det meste konceptuel, med mest forskning på kort sigt og lidt longitudinelt arbejde om gruppedynamik eller kognitiv udvikling.
 
-Uigennemsigtighed er den anden, og den er værre online. [[xu-genai-collaborative-space-2026|Xu et al. (2026)]] observerede og interviewede 27 videregående studerende gennem linsen i distribueret kognition, og kontrasten løber langs synkronitetslinjen. I synkrone grupper, der arbejdede i én delt generativ AI-grænseflade, opretholdt teams fælles bevidsthed, konstruerede prompts sammen, behandlede chatten som fælles eksternt hukommelse og forhandlede åbent om værktøjets rolle. I asynkront teamarbejde brugte studerende værktøjet individuelt og omskrev eller afmærkede output, før de delte dem, så AI's indflydelse på beslutninger blev uigennemsigtig og svær at spore. Samme studerende, samme værktøj, anden synlighed.
+Det bærende fund er en afvejning, ikke en liste. Gruppearbejde blev mere effektivt med reduceret behov for kommunikation, forhandling og kollektiv meningsskabelse. Effektivitetsgevinst og interaktionstab kan være den samme mekanisme, hvilket betyder, at du ikke kan tage hastigheden uden tabet, medmindre du bygger forhandlingen ind igen som påkrævet arbejde.
 
-Den tredje er homogenisering og udlicitering. Det randomiserede bevis, Wei og Perkins støtter sig på, viste, at AI producerede mere innovative forslag uden signifikant at øge deltagernes samlede innovativitet, samtidig med at det homogeniserede idéer og inviterede til [[cognitive-offloading|kognitiv udlicitering]]. En gruppe kan konvergere hurtigere mod et smallere sæt svar, hvilket ser ud som god koordinering.
+Den ene sætning afgør de fleste af de designspørgsmål, der følger. Det er også grunden til, at svaret ikke er »mere AI« eller »mindre AI«: den samme brug kan hjælpe en gruppe med at producere bedre materiale og samtidig udhule den proces, der gjorde materialet til deres.
 
-Endelig er der moderationsfælden. En agent, der bedes om at regulere gruppen, kan starte processen og stadig mislykkes i at fuldende den. [[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts et al. (2026)]] gennemførte en Wizard-of-Oz-studie, hvor en metakognitiv agent gav 14 grupper af lærerstuderende prompts under en 60 minutters undersøgelsesopgave. Grupper indledte en del regulering efter 55% af prompts, men en fælles strategisk ændring fulgte kun i 9 ud af 58 tilfælde, med 7% delvist. Prompts om at mangle et fælles perspektiv var mindst accepterede og vakte åben forsvarsning. [[chen-genai-team-moderator-cscl-shared-regulation-2026|Chen et al., 2026]] testede en lignende idé mere positivt: over 16 uger med 64 bachelorstuderende hævede en adaptiv agent for [[self-regulated-learning|socialt delt regulering]] ligheden i deltagelsen i forhold til statiske ark, men ikke samtalens intensitet. Begge peger den samme vej, og det er en snæver påstand: en agent kan omfordele, hvem der taler, og prompting alene ændrer sjældent, hvad gruppen beslutter sig for at gøre.
+## Hvor skaden er etableret, og hvor den kun argumenteres
 
-## Design gruppens brug af AI i stedet for at tillade eller forbyde den
+Skadesiden er tyndere som evidens og tykkere som risiko, og forskellen betyder noget, når du skal forsvare et designvalg over for en kollega.
 
-Start fra fasen, ikke kurset. Navngiv de faser, der er AI-åbne, og de faser, der skal udformes uden AI, og sig hvorfor i én sætning for hver. Gao et al.s mønster antyder, at de AI-åbne faser er dem, der producerer alternativer og giver feedback, og de beskyttede faser dem, hvor gruppen beslutter, hvad den mener.
+**Etableret: interaktionstab.** AI-formidlet kommunikation komprimerer forhandling og kollektiv meningsskabelse. Gruppen når et sammenhængende output, mens den bruger mindre af den samtale, der skaber et.
 
-Gør så forhandlingen synlig. [[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya og Yildiz Durak (2026)]] klassificerede 18 ChatGPT-4o-formidlede matematiske modelaktiviteter op mod de fire træk ved [[sociocultural-learning|socialt delt regulering]] og de kollektive behov i [[self-determination-theory|selvbestemmelsesteorien]] og rapporterede, at værktøjet betjente kompetence og autonomi godt, men kom til kort i tilhørigheden. Det er et konkret argument for at kræve, at gruppen taler om værktøjet i stedet for kun at bruge det, for det behov, der mest sandsynligt forbliver udækket, er det, ingen navngiver.
+**Etableret: uigennemsigtighed i asynkront arbejde.** [[xu-genai-collaborative-space-2026|Xu et al. (2026)]] observerede og interviewede 27 videregående studerende gennem en linse af distribueret kognition, og kontrasten løber langs synkronitetslinjen. I synkrone grupper, der arbejdede i én delt generativ AI-grænseflade, opretholdt teams fælles bevidsthed, konstruerede prompts sammen, behandlede chatten som fælles ekstern hukommelse og forhandlede åbent om værktøjets rolle. I asynkront teamarbejde brugte studerende værktøjet individuelt og omskrev eller fjernede mærkningen af output, før de delte det, så AI'ens indflydelse på beslutninger blev uigennemsigtig og svær at spore. Samme studerende, samme værktøj, forskellig synlighed.
 
-Tildel værktøjet en rolle med en stillingsbeskrivelse. Kladdeassistent, djævlens advokat, opsummering af gruppens egen tekst eller forklaring af et medlems kladde producerer alle forskellig adfærd. Wiss et al.s modpart er det tydeligste eksempel på en rolle, der er valgt for at gøre enigheden sværere i stedet for lettere.
+**Delvist etableret: homogenisering og udlicitering.** Den randomiserede evidens, Wei og Perkins trækker på, viste, at AI producerede mere innovative forslag uden signifikant at hæve deltagernes samlede innovativitet, samtidig med at den homogeniserede idéer og indbød til [[cognitive-offloading|kognitiv udlicitering]]. En gruppe kan konvergere hurtigere mod et smallere sæt svar, hvilket ser ud som god koordinering.
 
-For [[project-based-learning|projektbaseret]] og [[problem-based-learning|problembaseret]] arbejde kan du billede værktøjet ind på de faser, der bærer reguleringen. [[ai-project-hybrid-learning-self-regulated-2026|Priyambudi et al. (2026)]] byggede en projektbaseret hybridmodel, der billeder forudseelse, udførelse og selvreflektion ind på projektsyntaks, hvor AI optræder som metakognitiv scaffolding og en kognitiv samtalepartner i stedet for en indholdskilde. Deres udgangspunkt var lærerigt: blandt 65 studerende i engelsk litteratur lå selvreguleret læring i gennemsnit på 2.21 på en 4-point-skala, kun 24.4% satte læringsmål, og 17.8% evaluerede sig selv. Værktøjet rettede sig mod de faser, som studerende allerede sprang over, og det er den del, der generaliseres.
+**Argumenteret, ikke vist: moderationsfælden.** En agent, der bedes om at regulere gruppen, kan starte processen og mislykkes med at fuldføre den. [[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts et al. (2026)]] gav 14 grupper af lærerstuderende prompts under en 60-minutters undersøgelsesopgave: grupperne indledte en vis regulering efter 55 % af prompterne, men en fælles strategisk ændring fulgte kun i 9 ud af 58 tilfælde, med 7 % delvist. Prompter om at mangle et fælles perspektiv blev mindst accepteret og vakte åben forsvarsadfærd. [[chen-genai-team-moderator-cscl-shared-regulation-2026|Chen et al. (2026)]] testede en lignende idé mere positivt: over 16 uger med 64 bachelorstuderende hævede en adaptiv agent for [[self-regulated-learning|socialt delt regulering]] ligheden i deltagelse i forhold til statiske arbejdsark, men ikke samtalens intensitet.
 
-## Online og asynkront gruppearbejde
+## Hvilke roller ændrer interaktionen
 
-Det asynkrone tilfælde behøver sit eget design, fordi den synlige delte grænseflade er præcis det, der forsvinder. Xu et al. fandt, at studerende, der arbejdede asynkront, brugte AI individuelt og sanerede output, før de delte det, så gruppens egentlige ræsonnement aldrig nåede det delte rum.
+Roller betyder mere end tilladelse, fordi en rolle afgør, hvad værktøjet gør ved samtalen. Fire er dokumenterede.
 
-Praktiske svar:
+**Idégenerering og alternativer** er den oftest rapporterede fordel, og [[llm-critical-thinking-teamwork-review|Martínez-Peláez et al. (2025)]] tilføjer en nyttig omvending: store sprogmodeller returnerer ofte ufuldstændigt eller forkert materiale, hvilket tvinger studerende til at betvivle, verificere og forbedre det i stedet for at acceptere det. Fordelen afhænger af verifikationssvaret, ikke af outputtet.
 
-- Kræv promptloggen som en leverance, i en delt fil med tidsstempler, så gruppens AI-brug bliver læselig i stedet for at blive gættet.
-- Giv hvert medlem en roterende rolle på den delte tråd, såsom spørgsmålstiller, skeptiker eller opsummerer, så én person ikke er gruppens eneste mellemmand med værktøjet.
-- Afhold et synkront kontrolpunkt, selv et kort, hvor gruppen afstemmer, hvad værktøjet har produceret parallelt. Afstemningen er den interaktion, som det asynkrone format fjerner.
-- Brug små, afgrænsede opgaver tidligt, i tråd med Gao et al.s fund om, at korte adaptive episoder overgik både enkeltsessioner og semestrale implementeringer.
+**Tilsigtet uenighed** er det mindst intuitive og det bedst dokumenterede. [[genai-counter-learner-groupthink-2025|Wiss et al. (2025)]] satte tolv tværfaglige teams sammen i en virtuel [[problem-based-learning|problembaseret læring]]-session med en agent, der var promptet til at injicere kontroversielle synspunkter og modvirke gruppetænkning. På tværs af 158 respondenter fra syv kandidatprogrammer inden for sundhedsfagene rapporterede studerende forbedret gruppedynamik, stimuleret kritisk tænkning og engagement samt begrænset gruppetænkning.
 
-Advarslen er, at intet af dette er blevet testet som en pakke. Xu et al. er en kvalitativ studie med 27 studerende, og designanbefalingerne er slutninger fra det, de asynkrone grupper ikke kunne se.
+**Metakognitiv stilladsering af processen** er der, hvor evidensen er mest betinget. [[ai-project-hybrid-learning-self-regulated-2026|Priyambudi et al. (2026)]] kortlagde forudseenhed, udførelse og selvrefleksion på projektfaser, med AI som stilladsering og kognitiv samtalepartner snarere end indholdskilde. Deres udgangspunkt er det brugbare: blandt 65 studerende i engelsk litteratur lå selvreguleret læring i gennemsnit på 2,21 på en 4-punkts-skala, kun 24,4 % satte læringsmål, og 17,8 % evaluerede sig selv. De rettede værktøjet mod faser, som studerende allerede sprang over.
 
-## Hvad undervisere gør galt her
+**Tilhørighed er det, værktøjet ikke leverer.** [[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya og Yildiz Durak (2026)]] klassificerede 18 ChatGPT-4o-formidlede matematiske modelaktiviteter mod [[sociocultural-learning|socialt delt regulering]] og [[self-determination-theory|selvbestemmelsesteori]] og fandt, at værktøjet tjente kompetence og autonomi, men kom til kort i tilhørighed. Det behov, der mest sandsynligt forbliver udækket, er det, ingen navngiver, hvilket er et argument for at få gruppen til at tale om værktøjet i stedet for blot at bruge det.
 
-En tilladende kursuspolitik afgør, hvad grupper gør. Samme institutionelle politik produceede modstridende gruppslutninger afhængigt af opgaven og gruppens risikovurdering, så beslutningen lever i opgaven, om underviseren vil have den der eller ej.
+## Hvordan du ser, hvilket der sker i dit kursus
 
-Mere AI betyder bedre samarbejde. Evidensen understøtter fordele og efterlader risicosiden stort set konceptuel, men de konkrete skader ovenfor er nok til at retfærdiggøre at beskytte interaktion frem for at maksimere brugen.
+Du behøver ikke et studie for at se mønsteret. Disse fem signaler peger på bestemte mekanismer, og hvert har et lille svar, der koster én lektion.
 
-At bede gruppen om at regulere løser det. Roberts et al. målte en stor afstand mellem accepterede prompts og ændrede strategier. Promptning starter overvågning; den fuldender ikke arbejdet.
+**Samtalen gentager chatten.** Medlemmer gentager output i stedet for at argumentere imod det, og forskellige grupper når frem til den samme formulering. Det er homogenisering, og svaret er en uenighedsfase med en påkrævet artefakt.
 
-En delt mappe betyder en delt proces. De registreringer, der overlever, er dem, gruppen valgte at lægge der. Bed om beslutningsartefakten, ikke arkivet.
+**Det første plausible svar afslutter diskussionen.** Ingen holder et mindretalssynspunkt længe nok til at teste det. Det er den gruppetænkningsrisiko, Wiss et al. designede imod, og svaret er at udpege ét medlem til at argumentere for den anden side.
 
-En agent holder gruppen på sporet. Chen et al. fandt omfordeling af deltagelse, ikke mere af det, og Roberts et al. fandt, at prompts om fælles perspektiv vakte modstand. Positionering betyder mere end tilstedeværelse.
+**Prompter accepteres, og intet ændrer sig.** De studerende er enige om, at gruppen er ufokuseret, og fortsætter så på samme måde. Roberts et al. målte præcis dette gab, og svaret er en beslutningsartefakt snarere end endnu en prompt.
 
-## De indvendinger, du kommer til at høre
+**Ingen nævner værktøjet, når de taler om arbejdet.** Gruppen diskuterer indhold og aldrig assistentens rolle. Kaya og Yildiz Duraks tilhørighedsgab peger her, og svaret er fem minutter om, hvad værktøjet er til.
 
-**"Gruppearbejde er allerede uretfærdigt, og AI gør det værre."** Retfærdighedsproblemet er ældre end værktøjet, og AI gør en del af det billigere: ét medlem kan nu producere et plausibelt afsnit alene. Individuelle kontrolpunkter og en synlig proces har en designbegrundelse, og ingen af dem er blevet vist at reducere free-riding.
+**Parallel privat promptning, renset før deling.** Det er den asynkrone fejl, Xu et al. dokumenterede, og den er usynlig i slutproduktet. Svaret er en delt promptlog eller et synkront kontrolpunkt.
 
-**"Jeg kan ikke bedømme proces ved denne tilmeldingsstørrelse."** Du behøver ikke bedømme alt. Bedøm artefaktet, der kun eksisterer, hvis processen fandt sted: promptloggen, forhandlingserklæringen, den korte individuelle forklaring. Alle tre er afgrænsede.
+For opgaveniveau-versionen af disse svar — hvad der skal stå i briefen, hvad erklæringen spørger om, hvordan faserne sekventeres, og hvad der skal i rubrikken — se [[group-work-ai]].
 
-**"Studerende vil prompte privat, lige meget hvad jeg foreskriver."** Nogle vil. Design for den synlige sag, og behandl den private sag som ukendt i stedet for som misbrug, der venter på at blive opdaget.
+## Hvor evidensen er tynd
 
-**"Er det ikke et spørgsmål om institutpolitik?"** Institutet sætter standarden. Det kan ikke sekventiere din opgave, vælge faserne eller beslutte, hvor promptsne skal ligge.
+- **Ingen kontrolsammenligninger.** Intet her tester en AI-tilladt gruppe mod en AI-fri gruppe på samarbejdsudfald, så designanbefalingerne er slutninger fra mekanisme, ikke målte effekter.
+- **Risksiden er for det meste konceptuel.** Wei og Perkins er eksplicitte om, at bekymringer om privatliv, gennemsigtighed, bias og nøjagtighed diskuteres mere, end de demonstreres.
+- **Stikprøverne er små og fra enkeltkurser.** 27 studerende, 14 grupper, 64 bachelorstuderende, 158 spørgeskemarespondenter, 65 studerende: det er mønstre, du kan teste mod dit eget kursus, ikke fordelinger, du kan forvente.
+- **Korte horisonter.** De fleste studier løber fra én session til ét semester, og ingen følger en årgang længe nok til at vise, om samarbejdsvaner overføres til arbejde uden værktøjet.
+- **Agentstudier måler oplevelse lige så meget som adfærd.** Wiss et al. rapporterer, hvad studerende sagde om gruppedynamikken; Roberts et al. kodede, hvad grupperne gjorde. Læs dem som forskellige slags påstande.
 
-## Hvad du kan gøre i denne uge
+## Hvor du kan gå videre
 
-**1.** Vælg en kommende gruppeopgave og markér to faser som AI-frie, med en begrundelse på én sætning til hver.
-
-**2.** Beslut, hvor promptsne skal ligge, og skriv det ind i briefingen som et krav i stedet for en præference.
-
-**3.** Tilføj et modargumentstrin: fem minutter, hvor et medlem argumenterer imod gruppens nuværende ledende svar, med eller uden AI.
-
-**4.** Tilføj promptloggen til afleveringstjeklisten for alt online eller asynkront gruppearbejde.
-
-**5.** Tilføj et individuelt kontrolpunkt til rubrikken, bedømt ud fra forståelse af et afsnit, som den studerende ikke har udarbejdet.
-
-## Hvor du skal hen som det næste
-
-[[group-work-ai]] dækker håndtering af AI i gruppe- og samarbejdsopgaver, herunder sekventering og bedømmelse. [[collaborative-learning|Samarbejdslæring]] bærer den underliggende forskning i, hvad der gør gruppearbejde produktivt, og [[metacognition|metakognition]] og [[self-regulated-learning|selvreguleret læring]] dækker de individuelle kapaciteter, som gruppeprocessen bygger på. [[online-teaching-and-learning|Online undervisning og læring]] dækker fjernkonteksten, [[pedagogical-patterns|pædagogiske mønstre]] dækker de tilbagevendende designs, disse opgaver bruger, og [[asynchronous-online-courses-ai|asynkrone onlinekurser]] dækker det format, hvor AI-brug bliver usynlig hurtigst.
+[[group-work-ai]] er den ledsagende side: den omsætter mekanismen ovenfor til brief-formulering, en afleveret AI-brugserklæring, en sekvens der modstår opdeling, og rubriklinjer. [[collaborative-learning|Samarbejdslæring]] bærer den underliggende forskning i, hvad der gør gruppearbejde produktivt, [[metacognition|metakognition]] og [[self-regulated-learning|selvreguleret læring]] dækker de individuelle kapaciteter, gruppen trækker på, og [[online-teaching-and-learning|online undervisning og læring]] og [[asynchronous-online-courses-ai|asynkrone onlinekurser]] dækker det format, hvor AI-brug bliver usynlig hurtigst.

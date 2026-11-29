@@ -46,4 +46,4 @@ ai_assist:
 
 ## Свързани понятия
 
-[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design]], [[intelligent-tutoring]]
+[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design|дизайн на учебната програма]], [[intelligent-tutoring]]

@@ -4,6 +4,8 @@ created: "2026-10-12T19:30:00-04:00"
 updated: "2026-11-23T14:30:00-05:00"
 type: faq
 connected_faqs: [designing-educational-ai-software, developing-ai-tutor]
+connected_videos: [ai-adapted-learning-designer]
+connected_podcasts: [friction-is-your-friend]
 weight: 72
 foundations: [learning-design, reducing-ai-misuse]
 pedagogy: [active-learning, pedagogy, scaffolding]
@@ -124,4 +126,4 @@ ai_assist:
 
 ## לאן ללכת הלאה
 
-[[learning-design|תכנון למידה]], [[active-learning|למידה פעילה]] ו[[scaffolding|פיגום]] נושאים את אוצר המילים של העיצוב. כברירות המחדל ברמת האינטראקציה שקובעות אם פעילות מעוצבת משמרת את הלמידה, ראו [[reduce-ai-cheating]] ו[[redesign-assessment-ai-era]]. [[designing-educational-ai-software]] מכסה כיצד אותם עקרונות מגבילים את התוכנה עצמה, ו[[developing-ai-tutor]] מתרגם אותם לארכיטקטורה של חונך.
+[[learning-design|תכנון למידה]], [[active-learning|למידה פעילה]] ו[[scaffolding|פיגום]] נושאים את אוצר המילים של העיצוב. כברירות המחדל ברמת האינטראקציה שקובעות אם פעילות מעוצבת משמרת את הלמידה, ראו [[reduce-ai-cheating|כיצד אוכל לצמצם רמאות בבינה מלאכותית בקורס שלי?]] ו[[redesign-assessment-ai-era|כיצד אתכנן מחדש הערכה כך שציון עדיין יגיד לי משהו הגני על מה שהסטודנט יודע או יכול לעשות?]]. [[designing-educational-ai-software|מהן השיטות הטובות ביותר והטיפים לעיצוב תוכנה חינוכית יעילה מבוססת בינה מלאכותית?]] מכסה כיצד אותם עקרונות מגבילים את התוכנה עצמה, ו[[developing-ai-tutor|מהן שיטות העבודה המומלצות לפיתוח חונך בינה מלאכותית אפקטיבי?]] מתרגם אותם לארכיטקטורה של חונך.

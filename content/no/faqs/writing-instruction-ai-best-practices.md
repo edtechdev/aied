@@ -87,12 +87,11 @@ Elleve rader er mer enn de fleste oppgaver trenger. Skjær tabellen ned til trin
 
 ## Hold menneskelig tilbakemelding i sløyfen
 
-Den største klasseromsstudien her er [[pairr-ai-peer-review-2025|PAIRR]]: 654 studenter på tvers av ti skriveemner og tre skriveintensive [[stem-education|STEM]]-emner. De skrev utkast, gjennomførte [[peer-assessment|medstudentvurdering]], hentet rubrikkbasert AI-tilbakemelding, sammenlignet og vurderte begge kildene, skrev revideringsplaner, reviderte og reflekterte. 58 % foretrakk kombinert medstudent- og AI-tilbakemelding. 6 % foretrakk AI-tilbakemelding alene. Studentene fant AI nyttig for brede, rubrikkorienterte revideringsråd, og medstudentene leverte kontekstuell kunnskap og en autentisk publikumsrespons.
+Den største klasseromsstudien her er [[pairr-ai-peer-review-2025|PAIRR]]: 654 studenter på tvers av ti skriveemner og tre skriveintensive [[stem-education|STEM]]-emner. De skrev utkast, gjennomførte [[peer-assessment|medstudentvurdering]], hentet [[rubrics|rubrikk]]basert AI-tilbakemelding, sammenlignet og vurderte begge kildene, skrev revideringsplaner, reviderte og reflekterte. 58 % foretrakk kombinert medstudent- og AI-tilbakemelding. 6 % foretrakk AI-tilbakemelding alene. Studentene fant AI nyttig for brede, rubrikkorienterte revideringsråd, og medstudentene leverte kontekstuell kunnskap og en autentisk publikumsrespons.
 
 Vær presis om påstanden. PAIRR målte studentenes opplevelse og vurdering av tilbakemelding, ikke langsiktige [[learning-gains|læringsgevinster]], så det er sterkt belegg for et tilbakemeldingsdesign og svakere belegg for at skrivingen blir bedre måneder senere. Behold medstudenttrinnet selv når AI-trinnet er raskere. Mye av [[feedback|tilbakemeldingsarbeidet]] skjer i sammenligningen mellom de to kildene, og å droppe det fjerner den delen studentene sa de verdsatte.
 
 Verktøyet selv kan utformes for å beskytte resonneringstrinnet. [[favero-thinking-not-writing-chatbot-2026|Favero mfl. (2026)]] bygde MAIKE, en [[socratic-method|sokratisk]] chatbot som diagnostiserer argumenter og stiller målrettede spørsmål uten å generere essaytekst. I en klasseromsstudie med 65 videregåendestudenter brukte MAIKE-brukerne flere runder på dialog på idénivå enn kontrollbrukerne (56 % mot 44 %) og beveget seg mellom diskusjon og redigering; omtrent 40 % av studentene forbedret essaypoengsummene sine. Studien viste ingen samlet karakterfordel over kontrollgruppen, så behandle den som en designdemonstrasjon om å koble samtale til revisjon, ikke som bevis for at chatboten hever skrivekvaliteten.
-
 
 ## Vurder det studenten gjorde med tilbakemeldingen
 

@@ -38,7 +38,7 @@ Kratak odgovor za taj sastanak: umjetna inteligencija može preuzeti pretraživa
 
 **2.** Stavite automatizaciju na probir. Ekstrakciju podataka, usklađivanje i sintezu zadržite kod ljudi.
 
-**3.** Utvrdite šifrarnik i rubriku prije nego što automatizirani prolaz dotakne podatke.
+**3.** Utvrdite šifrarnik i [[rubrics|rubriku]] prije nego što automatizirani prolaz dotakne podatke.
 
 **4.** Odlučite što provjera znači i tko je potpisuje. Slaganje između modela i kodera mjera je sličnosti, a ne rezultat o kvaliteti.
 
@@ -65,7 +65,6 @@ Većina koristi dolazi iz dvije dizajnerske odluke. Napišite pravila odlučivan
 Delegiranje može biti finije od sve-ili-ništa. [[agreement-not-quality-llm-coding-verification|Jedna studija slijepe provjere]] klasificirala je 15 od 72 stavke šifrarnika kao dokazivo zahtjevne za ljudsku ekspertizu, 12 kao bolje pokrivene modelom i 16 kao prikladne za trijažu utemeljenu na pouzdanosti. Razvrstajte vlastite stavke na taj način i ušteda rada pada tamo gdje je sigurna.
 
 Modeliranje tema može proširiti tu strukturu, a da ne preuzme interpretaciju. [[ober-prompt-engineering-interview-transcripts-2026|Ober, Courey i Flor (2026)]] spojili su utemeljeno kodiranje, SentenceBERT ugrađivanja klasterirana algoritmom Affinity Propagation i označavanje GPT-4 na šest fokusnih grupa s 13 nastavnika. Ljudski pregled odbacio je 18 komunikacijskih klastera i 16 klastera digitalne pismenosti koji su bili razgovorni sadržaj bez značenja, ostavljajući 14 i 16 smislenih klastera; ChatGPT-4o i Copilot složili su se oko 33,3% i 43,8% oznaka, uz kosinusnu sličnost 0,835–0,880, a ljudski pregled nije našao jasne halucinacije. Studija je razrađen tijek rada, a ne usporedba: nema ogranak samo s ljudima ni samo s umjetnom inteligencijom, a 13 nastavnika ne može uspostaviti generalizaciju. Rabite je da vidite podjelu rada, a ne kao dokaz da hibridni pristup nadmašuje alternative.
-
 
 ## Odlučite što provjera znači i tko je potpisuje
 

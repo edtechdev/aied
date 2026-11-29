@@ -19,19 +19,19 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [self-regulated-learning, agency, self-efficacy, motivation, metacognition, cognitive-offloading, ai-misuse-learning-harm, ai-literacy, adult-learning, lifelong-learning, higher-ed]
-connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026]
+connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
-> **자기주도 학습(SDL)** — 학습자가 자신의 학습 필요를 진단하고, 목표를 세우고, 자원을 파악하고, 전략을 선택하여 실행하고, 결과를 평가하는 일을 주도적으로 떠맡는 과정으로, 흔히 제한된 외적 구조 속에서 이루어집니다. AI 시대에 SDL은 핵심 산출물이면서(AI의 사용이 학습자가 자신의 학습을 스스로 이끌어 갈 역량을 뒷받침합니까, 아니면 그것을 잠식합니까?) 동시에 취약점입니다(생성형 AI의 편의가 SDL이 요구하는 자율성과 [[self-efficacy]] 자체를 약화시킬 수 있습니다).
+> **자기주도 학습(SDL)** — 학습자가 자신의 학습 필요를 진단하고, 목표를 세우고, 자원을 파악하고, 전략을 선택하여 실행하고, 결과를 평가하는 일을 주도적으로 떠맡는 과정으로, 흔히 제한된 외적 구조 속에서 이루어집니다. AI 시대에 SDL은 핵심 산출물이면서(AI의 사용이 학습자가 자신의 학습을 스스로 이끌어 갈 역량을 뒷받침합니까, 아니면 그것을 잠식합니까?) 동시에 취약점입니다(생성형 AI의 편의가 SDL이 요구하는 자율성과 [[self-efficacy|자기효능감]] 자체를 약화시킬 수 있습니다).
 
 ## 생각해 볼 질문들
 
 - 자기주도 학습은 제한된 외적 구조 속에서 자신의 필요를 진단하고, 목표를 세우며, 결과를 평가하는 것을 뜻합니다. 읽기 전에, 당신은 실제로 자신의 학습을 이끄는 데 얼마나 편안합니까 — 그리고 AI 도구가 당신이 알아차리지 못하는 사이에 그것을 덜 할 수 있게 만든 적이 있습니까?
 - 이 페이지는 SDL을 바라는 산출물이자 취약점으로 규정합니다. 생성형 AI의 편의가 SDL이 요구하는 자율성과 자기효능감을 잠식할 수 있다는 것입니다. 즉각적인 답을 주는 도구가 왜 나중에 자신의 학습을 이끄는 것을 더 *어렵게* 만들겠습니까?
 - [[critical-thinking|비판적 평가]] 없이 GenAI를 쓰는 것 — 산출물을 평가 없이 받아들이는 것 — 은 SDL에 직접적으로, 그리고 자기효능감과 동기의 잠식을 통해서도 해를 끼치는 것으로 발견되었습니다. AI의 답을 평가 없이 받아들인 적을 떠올릴 수 있습니까? 그것이 있었다면, 무엇을 잃었습니까?
-- SDL과 자기조절 학습(SRL)은 긴밀하게 관련되면서도 뚜렷합니다. SRL은 학습의 *순간순간의* [[regulation]]에 관한 것이고, SDL은 시간에 걸친 전반적인 책임에 관한 것입니다. 당신의 실제 경험에서 '이 과업을 관리하는 것'과 '나의 학습을 이끄는 것' 사이의 경계를 어디에서 봅니까?
+- SDL과 자기조절 학습(SRL)은 긴밀하게 관련되면서도 뚜렷합니다. SRL은 학습의 *순간순간의* [[regulation|교육에서의 AI 규제]]에 관한 것이고, SDL은 시간에 걸친 전반적인 책임에 관한 것입니다. 당신의 실제 경험에서 '이 과업을 관리하는 것'과 '나의 학습을 이끄는 것' 사이의 경계를 어디에서 봅니까?
 - 무분별한 AI 사용으로 인한 해는 어떤 학생에게는 동기를, 다른 학생에게는 자기효능감을 더 세게 타격했습니다. 이런 심리적 자원의 잠식이 학습자마다 고르지 않다면, AI의 편의로 인해 가장 많은 것을 잃는 사람에 대해 어떤 [[equity-in-ai-education|형평성]] 문제가 제기됩니까?
 - 읽기 전에 목표를 세우십시오. 현재 대부분 혼자서 추구하고 있는 학습 목표 하나를 말해 보고, AI 도구가 그것을 돕는 한 가지 방식과 그것이 조용히 당신으로부터 주도권을 가져가는 한 가지 방식을 말해 보십시오.
 
@@ -48,7 +48,7 @@ connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoug
 
 - **목표 선택을 위임하는 것은 그것을 지원하는 것과 다릅니다.** 이 페이지는 목표를 세우는 일을 학습자의 핵심 행위로 다루며, 벤치마크 근거는 모형이 그것을 다르게 한다고 말합니다. 인간 175명과 비교해 GPT-5, Claude Sonnet 4.5, Qwen3 32B는 이전 목표를 시행의 0.93, 0.93, 0.94에서 다시 선택했으며, 사람은 0.54 ± 0.18이었습니다. 목표 엔트로피는 0.12에서 0.20인 반면 사람은 1.67 ± 0.14였고, 사고 연쇄와 페르소나 프롬프트는 격차를 좁히지 못했습니다. 다음에 무엇을 배울지 제안하는 시스템은 그것이 대신하는 학습자보다 더 좁은 탐색을 재현합니다([[llm-goal-selection-self-directed-learning-2026|Molinaro 등, 2026]]).
 
-- **무분별한 사용은 SDL을 약화시킵니다.** [[genai-thoughtless-use-self-directed-learning-2026|Zhao & Gu (2026)]]는 **GenAI의 무분별한 사용** — AI 산출물을 비판적 평가 없이 받아들이는 것 — 이 학부생의 SDL에 직접적으로, 그리고 [[self-efficacy]]과 [[motivation]]의 잠식을 통해서도 유의미한 해를 끼친다는 것을 보여 줍니다(모형이 SDL 분산의 75.3%를 설명했습니다. TUGA β = −0.42). 동기에 대한 부정적 효과는 남학생에게서, 자기효능감에 대한 부정적 효과는 여학생에게서 더 강했습니다. 이것은 지식베이스에 기록된 더 넓은 [[cognitive-offloading|과의존]] 위험과 연결됩니다.
+- **무분별한 사용은 SDL을 약화시킵니다.** [[genai-thoughtless-use-self-directed-learning-2026|Zhao & Gu (2026)]]는 **GenAI의 무분별한 사용** — AI 산출물을 비판적 평가 없이 받아들이는 것 — 이 학부생의 SDL에 직접적으로, 그리고 [[self-efficacy|자기효능감]]과 [[motivation|동기]]의 잠식을 통해서도 유의미한 해를 끼친다는 것을 보여 줍니다(모형이 SDL 분산의 75.3%를 설명했습니다. TUGA β = −0.42). 동기에 대한 부정적 효과는 남학생에게서, 자기효능감에 대한 부정적 효과는 여학생에게서 더 강했습니다. 이것은 지식베이스에 기록된 더 넓은 [[cognitive-offloading|과의존]] 위험과 연결됩니다.
 
 - **대규모에서의 무지도 사용.** 독일 중등학교 136곳의 학생 4,062명을 대상으로 한 연구에서 과제 완수형과 학습 지향형 GenAI 사용은 한 학년 동안 모두 늘었고(d = 0.35와 0.33), 도구를 전혀 쓰지 않은 학생은 5%뿐이었습니다. 낮은 사전 성취는 여섯 교과 모두에서 이후의 더 많은 사용을 예측했지만, 어느 형태의 사용도 이후 성취를 예측하지 못했습니다([[scherer-self-directed-genai-use-secondary-2026|Scherer 등(2026)]]).
 
@@ -56,7 +56,7 @@ connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoug
 
 ## 실제에서의 SDL–SRL 구분
 
-SDL이 학습자가 주도하는 방향을 강조하기 때문에, 그것을 보호하려는 개입은 순간순간의 행동을 조절하는 것에 그치지 않고 [[agency]]과 자기효능감을 보존하는 데 초점을 맞춥니다. 무분별한 AI 사용이 SDL이 의존하는 심리적 자원인 동기와 자기효능감을 잠식한다는 근거는, [[ai-literacy|책임 있는 AI 사용]]을 촉진하는 것이 단순한 진실성의 문제가 아니라 발달의 문제라는 것을 시사합니다. 학생들이 자신의 학습을 이끌어 갈 역량을 보호하는 일입니다.
+SDL이 학습자가 주도하는 방향을 강조하기 때문에, 그것을 보호하려는 개입은 순간순간의 행동을 조절하는 것에 그치지 않고 [[agency|학습자 주체성]]과 자기효능감을 보존하는 데 초점을 맞춥니다. 무분별한 AI 사용이 SDL이 의존하는 심리적 자원인 동기와 자기효능감을 잠식한다는 근거는, [[ai-literacy|책임 있는 AI 사용]]을 촉진하는 것이 단순한 진실성의 문제가 아니라 발달의 문제라는 것을 시사합니다. 학생들이 자신의 학습을 이끌어 갈 역량을 보호하는 일입니다.
 
 ## 연구 기반 학습을 위한 AI 추출 비계
 
@@ -85,6 +85,6 @@ SDL이 학습자가 주도하는 방향을 강조하기 때문에, 그것을 보
 
 **"AI는 구조를 제공하므로 자기주도 학습을 더 쉽게 만든다."** 그것은 그 기술의 연습 자체를 없앨 수 있습니다. [[genai-thoughtless-use-self-directed-learning-2026|Zhao와 Gu (2026)]]는 **생성형 AI의 사고 없는 사용, 즉 비판적 평가 없이 산출물을 받아들이는 것이 SDL을 유의하게 훼손한다**는 것을 보여줍니다. 자신의 학습을 이끄는 일은 이제 생성형 AI가 대신 내려 줄 수 있는 결정들을 스스로 내리면서 연습되는데, 늘 방향을 제공하는 조력자는 그 역량 대신 방향을 제공하는 셈입니다.
 
-**"AI를 쓰지 않는 것은 접근성의 부족을 뜻한다."** AI를 사용하지 않는 학생들이 밝히는 이유는 흔히 접근 장벽이 아니라 스스로 그 일을 해 보고자 하는 긍정적인 교육적 선택입니다. 미사용을 결핍으로 읽는 것은 [[student-experience]] 근거에서 이성적인 입장을 잘못 기술하는 일입니다.
+**"AI를 쓰지 않는 것은 접근성의 부족을 뜻한다."** AI를 사용하지 않는 학생들이 밝히는 이유는 흔히 접근 장벽이 아니라 스스로 그 일을 해 보고자 하는 긍정적인 교육적 선택입니다. 미사용을 결핍으로 읽는 것은 [[student-experience|학생 경험]] 근거에서 이성적인 입장을 잘못 기술하는 일입니다.
 
 **"자기주도란 혼자 일하는 것이다."** 그것은 방향을 소유하는 일이며, 매우 지원이 많은 환경에서도 발휘될 수 있습니다. 구별되는 특징은 도움이 있는지 여부가 아니라 누가 목표를 정하고 조정하는가입니다.

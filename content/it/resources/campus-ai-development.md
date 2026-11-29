@@ -43,10 +43,10 @@ che decide se un'iniziativa procede, e copre come quell'iniziativa viene poi cos
 Un percorso in quattro passi va dalla domanda se vale la pena costruire il lavoro, alla via di revisione
 che richiede, all'economia build-buy-reuse, a sei domande che scelgono uno dei cinque approcci e i controlli
 minimi di quell'approccio; dove le risposte non concordano, vince la più stretta. Gli approcci formano uno
-spettro dal [[vibe-coding]] al lavoro multi-agente sotto gate umani e tracce di audit, confrontati su chi
+spettro dal [[vibe-coding|vibe coding]] al lavoro multi-agente sotto gate umani e tracce di audit, confrontati su chi
 legge il codice, cosa conta come verifica, quali dati il lavoro può toccare e quanto costa possederlo. Una
 sezione di riferimento aggiunge piattaforme low-code ed enterprise, scenari di chi costruisce, casi di
-studio, casi di discussione ipotetici e una checklist di tredici domande su [[governance]].
+studio, casi di discussione ipotetici e una checklist di tredici domande su [[governance|governance dell'IA]].
 
 ## A chi è rivolto
 
@@ -68,4 +68,4 @@ multi-agente, quindi l'argomento a favore di più struttura si regge sulla prati
 conformità. Non è dichiarata alcuna licenza di riuso. I siti fratelli
 [campusdatagov.com](https://campusdatagov.com/) e [campusairegistry.com](https://campusairegistry.com/)
 portano le parti sulla governance dei dati e sul registro degli agenti, quindi è un buon ingresso al lavoro
-su [[educational-policy-ai]] ma non un suo sostituto.
+su [[educational-policy-ai|politica sull'IA nell'istruzione]] ma non un suo sostituto.

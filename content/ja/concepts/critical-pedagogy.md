@@ -17,8 +17,8 @@ ai_assist:
     role: translation
     date: "2026-10-10"
     agent: hermes-agent
-connected_concepts: [critical-thinking, ai-literacy, equity-in-ai-education, culturally-relevant-pedagogy, reducing-ai-misuse, agency, ethics, teacher-role, social-emotional-learning, ai-education, pedagogy]
-connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multimodal-composition-critical-ai-literacy-2026, mcinnes-salvaging-constructive-alignment-genai-2026, benali-genai-academic-writing-2026, avraamidou-ai-colonization-science-education, li-mroziak-reorienting-critical-ai-literacy, ojeda-ramirez-community-based-ai-learning, raffaghelli-situated-ai-ethics-2026, voicu-ai-interpretive-cognition-ssh-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, emancipatory-ai-learner-flourishing-2026, miles-prompt-literacy-human-centered-genai-framework-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026]
+connected_concepts: [critical-thinking, ai-literacy, equity-in-ai-education, culturally-relevant-pedagogy, reducing-ai-misuse, agency, ethics, teacher-role, social-emotional-learning, ai-education, pedagogy, critiques-of-ai-in-education]
+connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multimodal-composition-critical-ai-literacy-2026, mcinnes-salvaging-constructive-alignment-genai-2026, benali-genai-academic-writing-2026, avraamidou-ai-colonization-science-education, li-mroziak-reorienting-critical-ai-literacy, ojeda-ramirez-community-based-ai-learning, raffaghelli-situated-ai-ethics-2026, voicu-ai-interpretive-cognition-ssh-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, emancipatory-ai-learner-flourishing-2026, miles-prompt-literacy-human-centered-genai-framework-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, ayres-critical-ai-literacies-media-literacy-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -42,23 +42,23 @@ connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multim
 
 [[ai-education|AI教育]]は批判的教育学に鋭い問いを提起し、ナレッジベースはいくつかの系譜を記録しています。
 
-- **教育の「AI植民地化」への批判。** 批判的・フェミニストの学者は、[[generative-ai|生成的AI]]が、データ、労働、天然資源の植民地的な搾取と抽出のパターンを繰り返す仕方で教育を作り替えており、強力な者を富ませる一方で周縁化された共同体を犠牲にすると論じています。（[[avraamidou-ai-colonization-science-education]]）この枠づけは、AIを中立の銀の弾丸として提示する「テクノ・ユートピア」の物語を拒否します。
+- **教育の「AI植民地化」への批判。** 批判的・フェミニストの学者は、[[generative-ai|生成的AI]]が、データ、労働、天然資源の植民地的な搾取と抽出のパターンを繰り返す仕方で教育を作り替えており、強力な者を富ませる一方で周縁化された共同体を犠牲にすると論じています。（[[avraamidou-ai-colonization-science-education|Avraamidou (2024)]]）この枠づけは、AIを中立の銀の弾丸として提示する「テクノ・ユートピア」の物語を拒否します。
 
 - **遵奉から人間の繁栄へ。** 社会主義・ヒューマニズムのレビューは、AIリテラシーを遵奉ではなく変革として捉え直し、「AI覇権」 — 企業的な権力の非対称性を強化するAI — と、見えない人間のラベ付け労働の「ゴースト・ワーク」を名指し、所有の「持つ」様態よりも能動的関与の「ある」様態を促しています（[[mechanical-compliance-human-flourishing-ai-literacy-2026|Rose（2026年）]]）。
 
-- **フェミニスト的で正義中心のAI。** AIへのフェミニスト的なアプローチは、利益よりも正義を優先し、知識の性質と所有、[[differential-effects-across-learner-groups|誰がAIから利益を得るか]]、そしてシステムが失敗したときに誰が責任を負うかについて批判的な問いを立てます。フェミニスト的な[[pedagogy|教授学]]の内に位置づけられた批判的なAIリテラシーを求めています。（[[avraamidou-ai-colonization-science-education]]）
+- **フェミニスト的で正義中心のAI。** AIへのフェミニスト的なアプローチは、利益よりも正義を優先し、知識の性質と所有、[[differential-effects-across-learner-groups|誰がAIから利益を得るか]]、そしてシステムが失敗したときに誰が責任を負うかについて批判的な問いを立てます。フェミニスト的な[[pedagogy|教授学]]の内に位置づけられた批判的なAIリテラシーを求めています。（[[avraamidou-ai-colonization-science-education|Avraamidou (2024)]]）
 
-- **批判的なリテラシーの実践としてのAIへの抵抗。** 批判的AIリテラシー（CAIL）は「AIに抵抗すること」を含みうます。支配的な言説の不可避性と技術解決主義を拒み、代替的な未来を想像する対話的で[[collaborative-learning|協働的]]な教授学を通じて集合的な[[agency|エージェンシー]]を涵養する立場です。（[[li-mroziak-reorienting-critical-ai-literacy]]）
+- **批判的なリテラシーの実践としてのAIへの抵抗。** 批判的AIリテラシー（CAIL）は「AIに抵抗すること」を含みうます。支配的な言説の不可避性と技術解決主義を拒み、代替的な未来を想像する対話的で[[collaborative-learning|協働的]]な教授学を通じて集合的な[[agency|エージェンシー]]を涵養する立場です。（[[li-mroziak-reorienting-critical-ai-literacy|Li and Mroziak (2026)]]）
 
 - **批判的なAIリテラシー教授学としての[[multimodal|マルチモーダル]]な[[writing-education|作文]]。** [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss et al.（2026年）]]は、22名の11年生が自ら選んだAIの[[ethics|倫理]]の問題についてビデオの公共サービス告知を作成した教室の単元を記録しています。監視、[[privacy|データの同意]]、そしてアルゴリズムによる告発を、音、映像、テキスト、そして自分たち自身の身体から作られた90秒から3分の映像に翻訳したのです。批判的ポストヒューマニズム・リテラシーによって枠づけられたこの仕事は、実践における政治的な立場を示しています。七つの映像すべてにおいて、害は悪漢的な道具ではなくもつれた人間–機械の責任から生じ、生徒はそれでも[[agency|エージェンシー]]で締めくくりました — 「解決策は私たちの手の届くところにある」 — 一人の参加者が若者は「あらゆる種類の信用を完全に欠いている」と異を唱えたとしても。著者らは、創造的で[[collaborative-learning|協働的]]な作文はそれ自体が批判的なAIリテラシーの一形態であり、個別に測定可能な成績を想定する既存のAIリテラシー尺度と能力枠組みは、それを組織的に排除していると論じています。
 
-- **認識論的な権威の再分配。** 共同体に基づくAI学習は、AIの[[student-engagement|関与]]を学習者の生きられた共同体の認識論に根ざづけ、AIシステムを権威ある知識源として位置づけることに挑戦します。（[[ojeda-ramirez-community-based-ai-learning]]）これには、認識論的な[[llm-training-and-fine-tuning|微調整]]、権威の再分配、そして[[situated-learning|状況づけられた]]見極めが含まれます。
+- **認識論的な権威の再分配。** 共同体に基づくAI学習は、AIの[[student-engagement|関与]]を学習者の生きられた共同体の認識論に根ざづけ、AIシステムを権威ある知識源として位置づけることに挑戦します。（[[ojeda-ramirez-community-based-ai-learning|Ojeda-Ramirez (2026)]]）これには、認識論的な[[llm-training-and-fine-tuning|微調整]]、権威の再分配、そして[[situated-learning|状況づけられた]]見極めが含まれます。
 
 - **批判的な関与は例外であり規範ではない。** ルーマニアの前期中等教育の研究における42の教室のエピソードにわたって、15（35.71%）はAI依存的で、16（38.10%）はAI増強的で、11（26.19%）だけがAI批判的でした — これは解釈的な自律のための[[voicu-ai-interpretive-cognition-ssh-2026|Voicuの（2026年）]]六地点の発達的–批判的モデルを動機づけるものです。
 
 - **資源の制約下での批判的な実践としてのデジタルな媒介。** [[beyond-the-algorithm-academic-developers-digital-mediators-2026|Sithole（2026年）]]は、南アフリカの歴史的に不利な立場にある制度における[[educational-development|学術的な発達]]に、批判的デジタル教育学を南の脱植民地的な認識論とともに適用し、開発者が制度的なAIのレトリックを「貧しい学校から来る私たちの生徒にとってそれが何を意味するか」という問いを通して濾過することを示しています。彼らの媒介は促進ではなく介入です — 道具を採用するのではなく問い、何が得られ誰の労働が消えるかを尋ね、文脈を設計上の選好ではなく認識論的な原則として扱うのです。著者の分析的な貢献は、[[digital-divide|デジタルな不平等]]を**アルゴリズム的な植民地性**から切り離し、Adamsに従って、AIを脱植民地化する呼びかけが比喩的ではなく物質的であり続けることを主張することにあります。
 
-- **状況づけられた文化的・歴史的な倫理。** 批判的なアプローチはまた、教育におけるAI倫理は*状況づけられた*ものでなければならない — 抽象的な原則ではなく文化的・歴史的で生態学的な文脈に根ざしたもの — と論じています。（[[raffaghelli-situated-ai-ethics-2026]]）
+- **状況づけられた文化的・歴史的な倫理。** 批判的なアプローチはまた、教育におけるAI倫理は*状況づけられた*ものでなければならない — 抽象的な原則ではなく文化的・歴史的で生態学的な文脈に根ざしたもの — と論じています。（[[raffaghelli-situated-ai-ethics-2026|Raffaghelli (2026)]]）
 
 - **価値に基づく事業としての持続可能性。** AIの教育的持続可能性への影響は条件づけられ統治に媒介されたものであり、内在的なものではありません。価値批判的な分析は、AIは採用が明示的な教育的価値に従属するときにのみ持続可能な教育を支え、技術化と商品化がそれらを侵食するときにそれを損なうと主張しています（[[alsuhaymi-sustainable-education-ai-digitalization-2026|Alsuhami & Atallah（2026年）]]）。
 

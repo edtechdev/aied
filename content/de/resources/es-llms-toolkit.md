@@ -47,4 +47,4 @@ Das Toolkit ist ein Forschungsprototyp, keine LMS-Integration und kein gehostete
 
 ## Verbundene Konzepte
 
-[[intelligent-tutoring]], [[llm]], [[agentic-ai]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]
+[[intelligent-tutoring|Intelligentes Tutoring]], [[llm|Große Sprachmodelle]], [[agentic-ai|Agentische KI]], [[knowledge-tracing|Wissensstandsverfolgung]], [[assessment|Leistungsbeurteilung]], [[explainable-ai|Erklärbare KI]]

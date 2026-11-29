@@ -47,4 +47,4 @@ Sada nástrojov je výskumný prototyp, nie integrácia s LMS ani hostovaná dou
 
 ## Prepojené pojmy
 
-[[intelligent-tutoring]], [[llm]], [[agentic-ai]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]
+[[intelligent-tutoring]], [[llm]], [[agentic-ai|agentická AI]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]

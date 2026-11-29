@@ -34,7 +34,7 @@ connected_articles: [yip-preservice-lesson-planning-genai-judgement-2026, feng-a
 ---
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
 
-> **Năng lực AI của giáo viên** - kiến thức, kỹ năng và khuynh hướng mà giáo viên cần để tích hợp AI vào việc dạy và học một cách hiệu quả, có đạo đức và công bằng. Nó vượt ra ngoài việc sử dụng công cụ kỹ thuật để bao gồm tích hợp [[pedagogy|sư phạm]], [[assessment|năng lực đánh giá]], phán đoán đạo đức, và sự tự tin để [[ai-literacy|sử dụng AI tốt]]. Năng lực AI của giáo viên là đối tác phía giáo viên của [[ai-literacy]], và được phát triển qua [[educational-development|phát triển chuyên môn]]. Nó là trung tâm của cách [[teacher-role|vai trò của giáo viên]] đang biến đổi trong các lớp học được AI tăng cường.
+> **Năng lực AI của giáo viên** - kiến thức, kỹ năng và khuynh hướng mà giáo viên cần để tích hợp AI vào việc dạy và học một cách hiệu quả, có đạo đức và công bằng. Nó vượt ra ngoài việc sử dụng công cụ kỹ thuật để bao gồm tích hợp [[pedagogy|sư phạm]], [[assessment|năng lực đánh giá]], phán đoán đạo đức, và sự tự tin để [[ai-literacy|sử dụng AI tốt]]. Năng lực AI của giáo viên là đối tác phía giáo viên của [[ai-literacy|năng lực AI]], và được phát triển qua [[educational-development|phát triển chuyên môn]]. Nó là trung tâm của cách [[teacher-role|vai trò của giáo viên]] đang biến đổi trong các lớp học được AI tăng cường.
 
 ## Những câu hỏi cần cân nhắc
 
@@ -168,7 +168,7 @@ Một nhiệm vụ so sánh có thể làm phán đoán đó hiện ra mà khôn
 
 ## Năng lực AI của giáo viên và vai trò giáo viên đang biến đổi
 
-Khi AI đảm nhận các nhiệm vụ giảng dạy và đánh giá thường ngày, đóng góp đặc thù của giáo viên dịch chuyển về phía điều phối, phán đoán và quan hệ: quyết định khi nào và bằng cách nào dùng AI, làm giàn giáo cho [[agency|quyền chủ động của sinh viên]] và việc sử dụng phản biện, bảo đảm công bằng, và cung cấp sự hỗ trợ xã hội và cảm xúc mà AI không thể. Điều này định khung lại năng lực giáo viên quanh sự giám sát [[human-in-the-loop-ai|con người trong vòng lặp]], [[ethics|phán đoán đạo đức]], và [[self-regulated-learning|hỗ trợ việc học tự điều chỉnh]] - kết nối với [[teacher-role]] và [[cognitive-offloading|phòng chống phụ thuộc quá mức]].
+Khi AI đảm nhận các nhiệm vụ giảng dạy và đánh giá thường ngày, đóng góp đặc thù của giáo viên dịch chuyển về phía điều phối, phán đoán và quan hệ: quyết định khi nào và bằng cách nào dùng AI, làm giàn giáo cho [[agency|quyền chủ động của sinh viên]] và việc sử dụng phản biện, bảo đảm công bằng, và cung cấp sự hỗ trợ xã hội và cảm xúc mà AI không thể. Điều này định khung lại năng lực giáo viên quanh sự giám sát [[human-in-the-loop-ai|con người trong vòng lặp]], [[ethics|phán đoán đạo đức]], và [[self-regulated-learning|hỗ trợ việc học tự điều chỉnh]] - kết nối với [[teacher-role|giảng dạy]] và [[cognitive-offloading|phòng chống phụ thuộc quá mức]].
 
 ## Hàm ý cho thực tiễn
 

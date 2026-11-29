@@ -46,4 +46,4 @@ De repository heeft een MIT-licentie en is vrij te klonen, maar het is geen op z
 
 ## Gerelateerde concepten
 
-[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design]], [[intelligent-tutoring]]
+[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design|curriculumontwerp]], [[intelligent-tutoring]]

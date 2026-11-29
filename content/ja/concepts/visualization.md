@@ -49,7 +49,7 @@ connected_articles: [interactive-learning-dashboards-engagement, mllm-scientific
 
 第二の主要な流れは、AIが可視化を直接生成することに関わる。[[nuclear-diffusion-text-to-image-learning-2026|Radaideh et al., 2026]] は、ドメイン適応されたtext-to-imageモデルが専門的なSTEM概念の正確な図解を生成できることを示しており、原子力ドメインの画像でStable Diffusionをファインチューニングしたところ、ドメイン精度が12%から78%へと向上し、教育者が必要に応じて正しい原子炉構成要素や安全系の可視化を作成できるようになった。この生成能力は強力であるが、一様ではない。[[mllm-scientific-visualization-literacy|Phuoc et al., 2026]] は、科学的可視化リテラシーについて6つのマルチモーダル大規模言語モデルを485名の人間の参加者と比較する[[benchmark|ベンチマーク]]を行い、均一な能力は存在しないことを見いだした。すなわち、クローズドソースのGeminiは複数のサブセットで人間の平均を上回った一方、すべての[[open-source|オープンソース]]モデルはそれを下回り、とくに細粒度の[[quantitative-research|定量]]推定や、テクスチャベースまたは統合ベースの可視化において弱点が顕著であった。したがってAIは、人間の可視化リテラシーを代替するのではなく、これを支援すべきであり、この知見は[[ai-literacy|AIリテラシー]]および[[formative-assessment|形成的評価]]に直接的な示唆を与える。
 
-プロンプトからチャートへの生成は、AIが有能な可視化を生み出せるかどうかとは別の問いを立てます。学習者が、その成果物を教育的にする分析的な作業と符号化の作業を、なお自ら行っているかどうかです。2026年の枠組みはこれを過程–産出の分岐と呼び、[[scaffolding]]と代替との間の主体性の線として、透明性、招待、フェイディングを提案します([[genai-visualization-education-framework-2026|Purohit et al., 2026]])。
+プロンプトからチャートへの生成は、AIが有能な可視化を生み出せるかどうかとは別の問いを立てます。学習者が、その成果物を教育的にする分析的な作業と符号化の作業を、なお自ら行っているかどうかです。2026年の枠組みはこれを過程–産出の分岐と呼び、[[scaffolding|足場かけ]]と代替との間の主体性の線として、透明性、招待、フェイディングを提案します([[genai-visualization-education-framework-2026|Purohit et al., 2026]])。
 
 頻度は重要性ではなく、その乖離こそが指導の対象となる。著者自身のペロブスカイト論文原稿から作成したワードクラウドは、「PSC」「stability」「PCE」を大きく表示する一方で、「space applications」「manufacturing」「device modeling」の重みは過小にとどまり、「can」や「one」といった非技術的な語も含まれていた([[maitra-next-gen-literature-reviews-ai-guide-2026|Maitra and Gong, 2026]])。同じ草稿から作成したマインドマップは実用に足る程度に当該分野を整理できていたため、著者は学生に、図を要約として読むのではなく、各図が何を省いているかを述べさせている。
 

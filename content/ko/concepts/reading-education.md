@@ -56,9 +56,9 @@ connected_articles: [air-scale-motivations-ai-reading-2026, almirabi-ai-reading-
 
 ## 읽기 평가하기
 
-읽기 평가는 AI가 가장 자주 노동 절약 장치로 등장하는 지점입니다. Almirabi의 실무자 사례 연구는 아랍어를 모국어로 하는 EFL 학부생 53명을 대상으로 6개의 다지선다 퀴즈로 AI-Mediated Motivational Reading Assessment를 구축했으며, 교과서 지문에서 AI 생성 지문으로, 비감독 온라인 전달에서 감독 하의 종이 시험으로 이동했습니다([[almirabi-ai-reading-assessment-motivation-2026|Almirabi, 2026]]). 점수는 교과서 퀴즈의 69.4%에서 주기 평균 76.5%로 올랐고, 비감독 퀴즈를 제외하면 AI 통합 점수가 교과서 퀴즈보다 4.2점 높았습니다. 저자는 지문 출처, 전달 방식, 감독, 순서가 분리되지 않았고 [[motivation]]은 측정된 적이 없다고 명시하므로, 그 자료는 동기적 이득과 일관되지만 그것의 증거는 아닙니다.
+읽기 평가는 AI가 가장 자주 노동 절약 장치로 등장하는 지점입니다. Almirabi의 실무자 사례 연구는 아랍어를 모국어로 하는 EFL 학부생 53명을 대상으로 6개의 다지선다 퀴즈로 AI-Mediated Motivational Reading Assessment를 구축했으며, 교과서 지문에서 AI 생성 지문으로, 비감독 온라인 전달에서 감독 하의 종이 시험으로 이동했습니다([[almirabi-ai-reading-assessment-motivation-2026|Almirabi, 2026]]). 점수는 교과서 퀴즈의 69.4%에서 주기 평균 76.5%로 올랐고, 비감독 퀴즈를 제외하면 AI 통합 점수가 교과서 퀴즈보다 4.2점 높았습니다. 저자는 지문 출처, 전달 방식, 감독, 순서가 분리되지 않았고 [[motivation|동기]]은 측정된 적이 없다고 명시하므로, 그 자료는 동기적 이득과 일관되지만 그것의 증거는 아닙니다.
 
-두 번째 연구는 다른 방향으로 나아가, AI 피드백을 채점 편의가 아니라 학생 중심 과정으로 다룹니다. 선전의 7학년 학생 200명을 대상으로 한 두 달간의 준실험에서, 중국어 읽기에 대한 ChatGPT 지원 [[feedback]]은 피드백 측정에서 30.40점, 피드백 지향에서 17.95점의 향상을 낳았고, 전통적 피드백 학급에서는 하락이 나타났습니다([[chatgpt-feedback-orientation-chinese-reading-2026|Chen et al., 2026]]). 주장된 기제는 이해가 아니라 [[feedback-literacy|피드백 리터러시]]이며, 점수가 조건 간에 같은 것을 의미하는지라는 [[assessment|평가]] 질문은 열린 채로 남습니다.
+두 번째 연구는 다른 방향으로 나아가, AI 피드백을 채점 편의가 아니라 학생 중심 과정으로 다룹니다. 선전의 7학년 학생 200명을 대상으로 한 두 달간의 준실험에서, 중국어 읽기에 대한 ChatGPT 지원 [[feedback|피드백]]은 피드백 측정에서 30.40점, 피드백 지향에서 17.95점의 향상을 낳았고, 전통적 피드백 학급에서는 하락이 나타났습니다([[chatgpt-feedback-orientation-chinese-reading-2026|Chen et al., 2026]]). 주장된 기제는 이해가 아니라 [[feedback-literacy|피드백 리터러시]]이며, 점수가 조건 간에 같은 것을 의미하는지라는 [[assessment|평가]] 질문은 열린 채로 남습니다.
 
 ## 이독성: 무엇이 텍스트를 어렵게 만드는가
 
@@ -84,7 +84,7 @@ connected_articles: [air-scale-motivations-ai-reading-2026, almirabi-ai-reading-
 
 읽기는 접근의 문제이기도 합니다. AIRRI는 스크린샷에서 [[llm|LLM]]으로 이어지는 파이프라인을 막기 위해 과제 자료를 교란된 이미지로 렌더링하며, 저자들은 이독성 비용을 정직하게 보고합니다. 줄무늬 오버레이는 인터뷰한 디자인·타이포그래피 전문가 네 명 모두가 읽을 수 있다고 판정했지만, 추출 오류율은 100%에 달했습니다([[airri-machine-resistant-reading-interface-2026|Airri et al., 2026]]). 기계 가독성과 인간 가독성 사이의 맞교환은 접근성 비용을 수반하는 설계 결정입니다.
 
-난독증 학습자의 경우, 2018년부터 2024년까지의 72개 연구를 대상으로 한 [[meta-analysis-systematic-review|PRISMA 기반 고찰]]은 AI가 탐지, [[assistive-technology|보조 지원]], [[personalized-learning|개인화 학습]]에 사용되지만 증거 기반이 파편화되어 있고 실험적 검증이 거의 없으며, 생성형 AI는 최소한으로 나타난다고 밝힙니다([[dabaghi-ai-dyslexia-education-review-2026|Dabaghi et al., 2026]]). 읽기 난이도는 [[neurodiversity]]와 [[accessibility]]가 일반적 읽기 의제와 만나는 지점이며, 이 페이지는 그것들을 별도의 주제로 다루지 않습니다.
+난독증 학습자의 경우, 2018년부터 2024년까지의 72개 연구를 대상으로 한 [[meta-analysis-systematic-review|PRISMA 기반 고찰]]은 AI가 탐지, [[assistive-technology|보조 지원]], [[personalized-learning|개인화 학습]]에 사용되지만 증거 기반이 파편화되어 있고 실험적 검증이 거의 없으며, 생성형 AI는 최소한으로 나타난다고 밝힙니다([[dabaghi-ai-dyslexia-education-review-2026|Dabaghi et al., 2026]]). 읽기 난이도는 [[neurodiversity|신경다양성]]와 [[accessibility|접근성]]가 일반적 읽기 의제와 만나는 지점이며, 이 페이지는 그것들을 별도의 주제로 다루지 않습니다.
 
 ## 증거가 보여 주는 것과 보여 주지 않는 것
 

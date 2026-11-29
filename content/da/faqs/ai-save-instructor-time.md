@@ -6,10 +6,10 @@ weight: 78
 foundations: [ai-literacy, educational-development, teacher-role]
 assessment: [ai-feedback-quality]
 audience: [instructors, faculty developers]
-updated: "2026-11-15T16:01:30-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 type: faq
 translation_of: faqs/ai-save-instructor-time
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-21T11:03:45-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ Det er torsdag aften i uge otte. Tre lektionsplaner skal afleveres mandag, labor
 
 I beskriver begge det samme værktøj. Det sparer tid på at udarbejde materiale, du alligevel ville redigere, og det koster tid, når du retter det mod en vurdering af en bestemt studerende. Om besparelsen bliver din, afhænger af en beslutning, de fleste undervisere aldrig træffer: hvad de genvundne timer skal bruges til.
 
-Bundlinjen til mødet: aflevér førsteudkastet og behold vurderingen. Lektionsplaner, gennemarbejdede eksempler, diskussionsspørgsmål, [[formative-assessment|formative]] quizemner, alternative forklaringer, rubrikformuleringer og rutinemæssig administrativ tekst er arbejde, du kan specificere, tjekke og rette. Mål, endelige karakterer og enhver afgørelse om en bestemt studerende bliver hos dig. Navngiv, hvad den frigjorte time køber, fordi evidensen om tidsbesparelse er evidens om, hvor tiden går.
+Bundlinjen til mødet: aflevér førsteudkastet og behold vurderingen. Lektionsplaner, gennemarbejdede eksempler, diskussionsspørgsmål, [[formative-assessment|formative]] quizemner, alternative forklaringer, [[rubrics|rubrikformuleringer]] og rutinemæssig administrativ tekst er arbejde, du kan specificere, tjekke og rette. Mål, endelige karakterer og enhver afgørelse om en bestemt studerende bliver hos dig. Navngiv, hvad den frigjorte time køber, fordi evidensen om tidsbesparelse er evidens om, hvor tiden går.
 
 ## Den korte version
 
@@ -47,6 +47,8 @@ Et andet datasæt i samme arbejde, mere end 104.000 beskeder fra over 15.000 und
 
 Det er omfordeling snarere end reduktion: det, du vinder ved [[generative-ai|generativ AI]], er forskellen mellem en tom side og et udkast, der er så specifikt, at man kan argumentere med det.
 
+To forsøg med lærervalg sætter det samme fund på et ur. På tværs af 68 engelske skoler faldt lektionsforberedelsestiden for naturfag i 7. og 8. klasse fra 81,5 til 56,2 minutter om ugen, en besparelse på 25,3 minutter, uden påvist kvalitetstab ([[roy-chatgpt-lesson-preparation-nfer-2024|Roy et al., 2024]]). Dosen var lille og skrumpede: værktøjet dækkede 39 % af de udpegede lektioner i de første fem uger og 29 % i de næste. Et Aila-forsøg i grundskolen fandt en planlægningstid på 2,51 timer om ugen mod 3,32, en femtedel mindre, på et værktøj, der nåede 7 % af lektionerne og faldt hen over semesteret ([[roy-aila-lesson-planning-teacher-choices-2026|Roy et al., 2026]]).
+
 ## Match opgaven til det, værktøjet gør godt
 
 Kvaliteten er ujævn i et mønster, der er stabilt nok til at planlægge efter. Blinde bedømmere foretrak AI-versioner af lektionsafslutninger og exit tickets i 59,7 % af tilfældene frem for materiale designet af fagfolk og foretrak AI-materiale til gymnasieindhold i 59,2 % af tilfældene. Besparelsen vokser også, hvor din sikkerhed er lavest: at undervise uden for sit eget fag er det tilfælde med det største gab mellem det, værktøjet giver dig, og det, du selv ville have skrevet.
@@ -54,6 +56,8 @@ Kvaliteten er ujævn i et mønster, der er stabilt nok til at planlægge efter. 
 To kategorier går den anden vej. På materiale til indskolingsniveau blev mennesker foretrukket omkring 65 % af tiden for udviklingsmæssig hensigtsmæssighed. Målrettet [[scaffolding|støttestrukturer]] til [[multilingual-learning|flersprogede]] [[learners|elever og studerende]] i [[special-education|specialundervisning]] kom tilbage neutralt snarere end forkert, hvilket er værre, end det lyder, fordi en neutral stilladsning er en, du genopbygger fra bunden.
 
 Testen, der forudsiger dette, før du bruger en aften på det: kan du formulere specifikationen præcist nok til at tjekke outputtet? Et exit ticket om ét mål, ja. Om et afsnit passer til en bestemt niårig, der læser to år under sin klasse, nej.
+
+Træning er det tilfælde, der skiller de to effekter rent. I et forsøg med tre arme skar adgang til ChatGPT forberedelsestiden med 34 %, og forudgående træning skar den yderligere 21 %, mens den ekstra træning ikke gav nogen yderligere gevinst i blinde kvalitetsvurderinger ([[appel-genai-teacher-lesson-preparation-experiment-2026|Appel et al., 2026]]). Hurtigere og bedre faldt fra hinanden: den trænede strategi var hurtigere uden at være bedre.
 
 ## Giv den genvundne time en destination
 
@@ -65,11 +69,11 @@ Forbeholdet er den sætning, du skal bære ind i mødet. Den nederste kvartil vi
 
 ## Mål besparelsen i stedet for at føle den
 
-Tidsbesparelse er den påstand, undervisere mest pålideligt tager fejl af om sig selv. På tværs af tre præregistrerede studier med 2.691 deltagere undervurderede folk, hvor ofte de brugte AI, og overvurderede den tid og indsats, det sparede, og rapporterede opgaver som hurtigere og lettere, mens objektive mål ikke viste forskel. At bruge værktøjet tidligt i en session forudsagde at bruge det mere senere, så fejlen forstærker sig inden for en enkelt eftermiddag ([[efficiency-gain-illusion-ai-overreliance]]).
+Tidsbesparelse er den påstand, undervisere mest pålideligt tager fejl af om sig selv. På tværs af tre præregistrerede studier med 2.691 deltagere undervurderede folk, hvor ofte de brugte AI, og overvurderede den tid og indsats, det sparede, og rapporterede opgaver som hurtigere og lettere, mens objektive mål ikke viste forskel. At bruge værktøjet tidligt i en session forudsagde at bruge det mere senere, så fejlen forstærker sig inden for en enkelt eftermiddag ([[efficiency-gain-illusion-ai-overreliance|Yu, 2026]]).
 
 Det, der hjælper, er [[metacognition|metakognitiv]] kalibrering, og den billige version er en logbog. Notér start- og sluttid på tre tilbagevendende opgaver i to uger, én med værktøjet og to uden. Forvent én opgave med en stor, reel besparelse, flere uden nogen, og et par stykker, hvor værktøjet tilføjede et gennemgangstrin, der spiste gevinsten.
 
-Indsats og kapacitet falder også fra hinanden. Et within-subjects-studie med 13 undervisere i videregående uddannelse fandt, at AI-adgang sænkede den oplevede kognitive anstrengelse ved [[learning-design|læringsdesign]] fra en median på 6,33 til 3,33 (p = 0,004), mens [[prompt-engineering|prompttræning]] lagt ovenpå ikke forbedrede kvaliteten af designerne ([[pishtari-teacher-ai-training-learning-design-2026]]). Mindre belastning en torsdag aften er en reel fordel. Det er ikke evidens for, at designerne blev bedre.
+Indsats og kapacitet falder også fra hinanden. Et within-subjects-studie med 13 undervisere i videregående uddannelse fandt, at AI-adgang sænkede den oplevede kognitive anstrengelse ved [[learning-design|læringsdesign]] fra en median på 6,33 til 3,33 (p = 0,004), mens [[prompt-engineering|prompttræning]] lagt ovenpå ikke forbedrede kvaliteten af designerne ([[pishtari-teacher-ai-training-learning-design-2026|Pishtari, 2026]]). Mindre belastning en torsdag aften er en reel fordel. Det er ikke evidens for, at designerne blev bedre.
 
 ## Hold mål og endelige karakterer på din side
 

@@ -28,7 +28,7 @@ connected_articles: [ting-ai-learning-ownership-purpose-2026, guarded-adoption-g
 
 *Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*
 
-> **Elevidentitet** — den udviklende fornemmelse af, hvem man er (og hvem man er ved at blive) som lærende, omfattende faglige, professionelle, kreative og akademiske identiteter. I [[ai-education|AI i uddannelse]] presser [[generative-ai|generativ AI]] elevidentiteten i to retninger på én gang: den kan *understøtte* identitetsdannelse ([[scaffolding|stilladsere]] fagligt tilhørsforhold og selvtillid), mens den også kan *true* den (undergrave oplevet forfatterskab, kompetence og autentisk læring). At forstå elevidentitet er centralt for at designe AI, der bekræfter snarere end eroderer de lærendes selvforståelse.
+> **Elevidentitet** — den udviklende fornemmelse af, hvem man er (og hvem man er ved at blive) som lærende, omfattende faglige, professionelle, kreative og akademiske identiteter. I [[ai-education|AI]] presser [[generative-ai|generativ AI]] elevidentiteten i to retninger på én gang: den kan *understøtte* identitetsdannelse ([[scaffolding|stilladsere]] fagligt tilhørsforhold og selvtillid), mens den også kan *true* den (undergrave oplevet forfatterskab, kompetence og autentisk læring). At forstå elevidentitet er centralt for at designe AI, der bekræfter snarere end eroderer de lærendes selvforståelse.
 
 ## Spørgsmål at overveje
 

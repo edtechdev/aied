@@ -128,6 +128,6 @@ Para los estudiantes que generan sus propias preguntas de práctica, la misma re
 
 ## Adónde ir después
 
-[[automated-question-generation]] es la página de concepto para los métodos de generación y su calidad medida, y [[educational-measurement]] cubre el análisis de ítems, la fiabilidad y la psicometría que un pilotaje solo apunta. Ambas quedan bajo [[assessment-validity|la validez de la evaluación]], que es el estándar al que sirve todo el ciclo.
+[[automated-question-generation|Generación automática de preguntas]] es la página de concepto para los métodos de generación y su calidad medida, y [[educational-measurement|medición educativa]] cubre el análisis de ítems, la fiabilidad y la psicometría que un pilotaje solo apunta. Ambas quedan bajo [[assessment-validity|la validez de la evaluación]], que es el estándar al que sirve todo el ciclo.
 
 El lado del juicio del mismo problema corresponde a [[ai-grading-fairness-reliability|la calificación con IA]], ya que un buen ítem calificado mal no es mejor que un ítem malo calificado bien. Para la pregunta más amplia de qué debería representar una nota cuando los estudiantes pueden usar IA, consulte [[redesign-assessment-ai-era|rediseñar la evaluación en la era de la IA]].

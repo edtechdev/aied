@@ -36,7 +36,7 @@ Tu je odpoveď: v asynchrónnom kurze sa všetko, čo trieda poskytuje zadarmo, 
 
 **2.** Ponechajte jedno meranie bez pomoci pri každom hodnotení, ktoré certifikuje kompetenciu. Medzera v zapamätaní v populačných údajoch nižšie sa uzavrie, keď je zavedený dohľad.
 
-**3.** Použite [[asynchronous-oral-assessment-2026|asynchrónne ústne hodnotenie]] tam, kde stávky odôvodňujú produkčnú prácu: podnety práve včas, krátke nahrávky, ktoré študent nemôže prepracovať, vložené rubriky, automaticky generované prepisy.
+**3.** Použite [[asynchronous-oral-assessment-2026|asynchrónne ústne hodnotenie]] tam, kde stávky odôvodňujú produkčnú prácu: podnety práve včas, krátke nahrávky, ktoré študent nemôže prepracovať, vložené [[rubrics|rubriky]], automaticky generované prepisy.
 
 **4.** Nakonfigurujte akúkoľvek AI, ktorú poskytnete, aby napovedala, a nie odpovedala, a vložte ju do kurzu namiesto odkazovania na niečo všeobecné.
 
@@ -164,7 +164,7 @@ Dôkaz procesu znamená dokumentovať všetko. Zbieranie každého promptu a ka�
 
 **„To sú dospelí, ktorí si vybrali asynchrónny kurz. Ak nechajú AI, aby to napísala, je to ich rozhodnutie."** Argument voľby by obstál, keby kurz nič necertifikoval. Certifikuje. Dôkaz z ALEKS ukazuje skratku, ktorá vytvára zdanie kompetencie, ktoré neprežije kontrolu pod dohľadom, a cena prichádza neskôr, v ďalšom kurze, na licenčnej skúške alebo v práci. Je tu aj rozmer [[equity-in-ai-education|rovnosti]]: študenti, ktorí najpravdepodobnejšie odľahčia, sú často tí s najmenej časom, teda skupina, pre ktorú asynchrónny kurz existuje.
 
-**„Riešením je detekcia."** Detekcia je sporná a výsledok s dohľadom ukazuje, prečo dizajn prekonáva policajný prístup: škoda zmizla, keď sa zmenili podmienky. Detekcia tiež nesie náklady falošných pozitív a mení výučbu na preteky v zbrojení. Prepracujte úlohu a ponechajte jedno meranie bez pomoci. Pozri [[reduce-ai-cheating]] a [[redesign-assessment-ai-era]].
+**„Riešením je detekcia."** Detekcia je sporná a výsledok s dohľadom ukazuje, prečo dizajn prekonáva policajný prístup: škoda zmizla, keď sa zmenili podmienky. Detekcia tiež nesie náklady falošných pozitív a mení výučbu na preteky v zbrojení. Prepracujte úlohu a ponechajte jedno meranie bez pomoci. Pozri [[reduce-ai-cheating|ako môžem vo svojom predmete znížiť podvádzanie s AI?]] a [[redesign-assessment-ai-era|ako mám prestavať hodnotenie, aby známka stále hovorila niečo obhájiteľné o tom, čo študent vie alebo dokáže?]].
 
 **„Vyučovacia prítomnosť je na diaľku nemožná, takže asynchrónne je inherentne horšie."** Prítomnosť v asynchrónnom kurze je navrhnutá. Prekonceptualizácia CoI vyššie hovorí, že jej indikátory sú v ére GenAI sociotechnické úspechy, a pokus s AIDA zdvojnásobil čas na úlohe v kurze bez jediného synchrónneho stretnutia.
 
@@ -188,4 +188,4 @@ Dôkaz procesu znamená dokumentovať všetko. Zbieranie každého promptu a ka�
 
 **5.** Položte si nad svojím najslabším zadaním tri otázky. Dokázal by systém AI dokončiť túto aktivitu bez toho, aby študent rozumel materiálu? Ktorá kognitívna aktivita má tu vyprodukovať učenie? Aký dôkaz ukáže, že študent túto aktivitu naozaj vykonal? Ak je odpoveď na prvú otázku áno a na ďalšie dve sa ťažko odpovedá, problém sedí v [[learning-design|dizajne učenia]] a žiadne znenie politiky ho neopraví.
 
-**Kam ísť ďalej:** pravidlá na úrovni kurzu patria do [[course-ai-policy]]; prestavba hodnotenia je pokrytá v [[redesign-assessment-ai-era]]; problém závislosti pod tým v [[reducing-over-reliance]]; pracovná záťaž vyučujúcich a to, čo AI realisticky odoberie, v [[ai-save-instructor-time]]; a dizajnový pohľad na vkladanie AI do učebnej skúsenosti v [[designing-ai-into-learning]].
+**Kam ísť ďalej:** pravidlá na úrovni kurzu patria do [[course-ai-policy|ako napísať politiku používania AI v predmete a komunikovať ju študentom?]]; prestavba hodnotenia je pokrytá v [[redesign-assessment-ai-era|ako mám prestavať hodnotenie, aby známka stále hovorila niečo obhájiteľné o tom, čo študent vie alebo dokáže?]]; problém závislosti pod tým v [[reducing-over-reliance|ako zabrániť nadmernej závislosti študentov]]; pracovná záťaž vyučujúcich a to, čo AI realisticky odoberie, v [[ai-save-instructor-time|ako mi AI môže ušetriť čas ako učiteľovi?]]; a dizajnový pohľad na vkladanie AI do učebnej skúsenosti v [[designing-ai-into-learning|ako má byť AI začlenená do učebnej skúsenosti?]].

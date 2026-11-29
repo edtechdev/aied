@@ -48,7 +48,7 @@ connected_articles: [ai-tutors-vs-tenacious-myths-personalized-dialogue-2026, ak
 - **修正者としての AI。** [[conversational-ai|対話型の AI]]チューターは、*個別化された*反論——あらかじめ書かれたテキストにはできないことである、学習者の特定の誤概念に応じてその場で反論を適応させること——を提供できます。これは、静的な反論よりも強い即時の信念の変化とより高い関与・自信を生みます（[[ai-tutors-vs-tenacious-myths-personalized-dialogue-2026|Corbett & Tangen 2026]]）、ただし、効果が持続するには間隔を空けた強化が必要かもしれません。
 - **反論内容の生成者としての AI。** [[generative-ai|生成 AI]]は、専門家が書いたものと同等の質に達する効果的な概念変容のテキストを作り出すことができ（[[akdogan-heat-temperature-conceptual-change-thesis-2025|Akdoğan 2025]]）、また、文脈に即した誤概念のテキストを大量に安価に生成できます——それは、さもなければ教育者の経験に依存するであろう、誤概念に基づく学習を拡大するものです（[[llms-misconception-collaborative-learning-healthcare-2026|Cheah ら 2026]]）。
 - **学習資源としての AI が生成した誤概念。** AI が生成した誤概念を有害なものとして見るのではなく、それについての構造化された仲間同士の討論——協働的な反論の一形態——は、概念変容と[[critical-thinking|批判的思考]]を促進できます（[[llms-misconception-collaborative-learning-healthcare-2026|Cheah ら 2026]]）。
-- **誤概念教育の補完。** 反論テキストは、学生の AI 自体についての誤った信念を支える概念的な誤概念を修正するための推奨される方策です（[[misconceptions]]と[[critical-genai-use-predictors]]を参照）。
+- **誤概念教育の補完。** 反論テキストは、学生の AI 自体についての誤った信念を支える概念的な誤概念を修正するための推奨される方策です（[[misconceptions|AIに関する誤概念]]と[[critical-genai-use-predictors|Hefter (2026)]]を参照）。
 
 ## 反論テキストと関連する技法との比較
 

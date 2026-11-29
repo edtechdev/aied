@@ -21,7 +21,7 @@ connected_articles: [genai-over-reliance-learning-2026, t2i-competence-paradox-2
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
-> **混合研究法** — 単一の研究の中で[[quantitative-research|定量的]]な方法と[[qualitative-research|定性的]]な方法を意図的に組み合わせるデザインと実践であり、それらの強みを補完し合い、弱みを相殺し合わせるものです。[[ai-education|教育におけるAI]]では、混合研究法のデザインが広く用いられています。AIの効果は、同時に測定可能（[[learning-gains|学習の伸び]]、[[student-engagement|エンゲージメント]]）であり、意味を帯びている（信頼、[[agency]]、アイデンティティ）からです。そして、調査だけでもインタビューだけでも、その両方を捉えることはできません。
+> **混合研究法** — 単一の研究の中で[[quantitative-research|定量的]]な方法と[[qualitative-research|定性的]]な方法を意図的に組み合わせるデザインと実践であり、それらの強みを補完し合い、弱みを相殺し合わせるものです。[[ai-education|教育におけるAI]]では、混合研究法のデザインが広く用いられています。AIの効果は、同時に測定可能（[[learning-gains|学習の伸び]]、[[student-engagement|エンゲージメント]]）であり、意味を帯びている（信頼、[[agency|学習者の主体性]]、アイデンティティ）からです。そして、調査だけでもインタビューだけでも、その両方を捉えることはできません。
 
 ## 検討すべき問い
 
@@ -48,8 +48,8 @@ connected_articles: [genai-over-reliance-learning-2026, t2i-competence-paradox-2
 
 ## 混合研究法がナレッジベースにどう現れるか
 
-- **メカニズムの説明。** [[same-ai-different-pathways]]は、方法を組み合わせて、学科・機関の文脈にわたるAI媒介学習のメカニズムを解きほぐします。そこでは、定量的な差だけでは不透明なままです。
-- **成果データを経験で補完すること。** [[hazra-safetutors-pedagogical-safety-2026|AI家庭教師の安全性]]は、定量的な害の指標を、[[pedagogy|教授上]]の害についての定性的な語りと対にさせます。[[t2i-competence-paradox-2026]]は、定量的な調査結果を、アイデンティティの交渉についての定性的な語りと対にさせます。
+- **メカニズムの説明。** [[same-ai-different-pathways|Shen (2026)]]は、方法を組み合わせて、学科・機関の文脈にわたるAI媒介学習のメカニズムを解きほぐします。そこでは、定量的な差だけでは不透明なままです。
+- **成果データを経験で補完すること。** [[hazra-safetutors-pedagogical-safety-2026|AI家庭教師の安全性]]は、定量的な害の指標を、[[pedagogy|教授上]]の害についての定性的な語りと対にさせます。[[t2i-competence-paradox-2026|Liu (2026)]]は、定量的な調査結果を、アイデンティティの交渉についての定性的な語りと対にさせます。
 - **プールを伴わない統合。** [[wang-reflective-ai-use-engagement-programming-2026|WangとZhao（2026年）]]は、調査（N = 131）、66のCritical Engagementテキストの人間によるコーディング、そしてプログラミングログ（N = 1,423）を調整します。それらは異なる標本から来ており、決して統合されることはありません。AIを含まない追跡の枝には、確証的なものではなく境界検定の役割が割り当てられています。すなわち、各方法に、並べて報告されるのではなく、異なる推論上の仕事が与えられているのです。
 - **デザインと評価。** [[genai-feedback-design-multisite-experiment|生成AIフィードバックデザインに関する多地点実験]]は、実験的な成果測定を、学習者からの定性的なフィードバックと組み合わせ、定量的な効果推定とデザインの指針を統合します。
 - **大規模試験の中の過程の証拠。** [[mata-sustaining-ai-enabled-student-support-2026|Mataら（2026年）]]は、システムの観察と管理者との討議を、8学期にわたる8,708人の学生の4年間のランダム化評価と対にさせました。この評価は0.05標準偏差の効果を検出する検出力を持ち、同じ研究が、[[conversational-ai|チャットボット]]プログラムを維持した組織的な条件を説明し、GPAと継続について密接に限定されたヌルを報告しています。
@@ -64,7 +64,7 @@ connected_articles: [genai-over-reliance-learning-2026, t2i-competence-paradox-2
 
 ## より広い方法論の景観との関係
 
-混合研究法は、[[quantitative-research|定量的]]な伝統と[[qualitative-research|定性的]]な伝統の間に位置し、それぞれの強みを引き出しながら、意図的な統合というデザイン上の規律を加えます。それは、教育におけるAIの現象が効果的であると同時に意味を帯びているという認識への方法論的な応答です。そして、広がりと深さが組み合わされるとき、分野は最も速く前進します（[[research-methods-aied]]を参照）。それは、[[educational-measurement]]（定量的な測定道具）、[[theory-development-aied]]（定性的な理論構築）、[[ai-ed-evaluation]]（成果と経験の証拠の統合）につながります。
+混合研究法は、[[quantitative-research|定量的]]な伝統と[[qualitative-research|定性的]]な伝統の間に位置し、それぞれの強みを引き出しながら、意図的な統合というデザイン上の規律を加えます。それは、教育におけるAIの現象が効果的であると同時に意味を帯びているという認識への方法論的な応答です。そして、広がりと深さが組み合わされるとき、分野は最も速く前進します（[[research-methods-aied|AIED における研究方法]]を参照）。それは、[[educational-measurement|教育測定]]（定量的な測定道具）、[[theory-development-aied|教育分野におけるAIの理論発展]]（定性的な理論構築）、[[ai-ed-evaluation|AI教育の評価（AI ed evaluation）]]（成果と経験の証拠の統合）につながります。
 
 ## よくある誤解
 

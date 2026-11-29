@@ -29,7 +29,6 @@ connected_concepts: [bloom-taxonomy, item-response-theory, learning-sciences, le
 connected_articles: [genai-chatbots-language-learning-affordances-review-2026, ai-game-based-learning-systematic-review-2026, rismanchian-ai-education-four-decades-aixed-2026, educating-minds-generative-ai-2026, activity-theory-teacher-pd-ai-agent-design-2026, activity-theory-teachers-adoption-ai-sem-2026, generativism-learning-theory, learning-with-machines-toward-a-theory-of-epistemic-co-agency, absent-cognitive-baseline-2026, yan-agentivism-learning-theory-ai-2026, ai-literacy-instrument-development-systematic-review-2026, mishra-control-vs-agency-history-2025, wells-genai-research-assistant-sociology-2026]
 ---
 
-
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
 
 > **תיאוריות ומסגרות** — מלאי העבודה של המבנים ההסבריים והארגוניים שמאגר הידע הזה משתמש בהם בפועל. תיאוריות מסבירות מדוע למידה מתרחשת ([[learning-theories|תיאוריות למידה]], [[self-determination-theory|תיאוריית ההגדרה העצמית]], [[sociocultural-learning|סוציו-תרבותיות]], [[activity-theory-aied|תיאוריית הפעילות]]); מסגרות מארגנות החלטות עיצוב, הוראה ואימוץ ([[tpack|TPACK]], [[samr-model|SAMR]], [[technology-acceptance-model|מודלים לאימוץ טכנולוגיה]], [[icap-framework|ICAP]], [[universal-design-for-learning|עיצוב אוניברסלי ללמידה]]); מודלים הופכים טענות למידה לברי-בדיקה ולחישוביות ([[item-response-theory|תיאוריית תגובת הפריט]], [[assessment-validity|תוקף ההערכה]], [[knowledge-tracing|מעקב אחר ידע]]). השתמשו בעמוד הזה כדי למצוא את העדשה שעליה מחקר נשען, או לבחור אחת לעבודתכם.

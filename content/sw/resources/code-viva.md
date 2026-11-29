@@ -41,7 +41,7 @@ Mawasilisho yanatoka kwenye hamisho la Gradescope, pakua za Canvas, folda kwa ki
 
 ## Ni kwa ajili ya nani
 
-Waalimu wa kozi za programu wanaotaka ushahidi kuwa mwanafunzi anaweza kueleza msimbo wake mwenyewe, na wangependa kuzungumza na wanafunzi wachache kuliko wote; maswali ya commits yanafanya kuwa aina ya [[process-oriented-assessment]].
+Waalimu wa kozi za programu wanaotaka ushahidi kuwa mwanafunzi anaweza kueleza msimbo wake mwenyewe, na wangependa kuzungumza na wanafunzi wachache kuliko wote; maswali ya commits yanafanya kuwa aina ya [[process-oriented-assessment|tathmini inayozingatia mchakato]].
 
 ## Vidokezo na tahadhari
 

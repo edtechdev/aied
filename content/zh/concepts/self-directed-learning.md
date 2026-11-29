@@ -23,19 +23,19 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [self-regulated-learning, agency, self-efficacy, motivation, metacognition, cognitive-offloading, ai-misuse-learning-harm, ai-literacy, adult-learning, lifelong-learning, higher-ed]
-connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026]
+connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **自我导向学习（SDL）** — 学习者主动担起责任，诊断自身学习需求、设定目标、识别资源、选择并实施策略、评估结果的过程，往往在有限的外部结构下进行。在 AI 时代，SDL 既是一个关键结果（AI 使用是支持还是侵蚀学习者主导自身学习的能力？），也是一种脆弱性（生成式 AI 的便利会损害 SDL 所依赖的自主性和[[self-efficacy]]）。
+> **自我导向学习（SDL）** — 学习者主动担起责任，诊断自身学习需求、设定目标、识别资源、选择并实施策略、评估结果的过程，往往在有限的外部结构下进行。在 AI 时代，SDL 既是一个关键结果（AI 使用是支持还是侵蚀学习者主导自身学习的能力？），也是一种脆弱性（生成式 AI 的便利会损害 SDL 所依赖的自主性和[[self-efficacy|自我效能]]）。
 
 ## 值得思考的问题
 
 - 自我导向学习意味着在有限的外部结构下诊断自身需求、设定目标和评估结果。在阅读之前，你在主导自身学习上实际有多自如——有没有一个 AI 工具曾让你*更不*能做到，而你没注意到？
 - SDL 既是一个期望的结果，也是一种脆弱性：生成式 AI 的便利会侵蚀 SDL 所需的自主性和自我效能。为什么一个给你即时答案的工具会让你*更难*在日后主导自己的学习？
 - 研究发现，不加思考地使用 GenAI——不加[[critical-thinking|批判性评估]]就采纳输出——既直接损害 SDL，也通过侵蚀自我效能和动机损害它。你能回想起一次未经评估就接受了 AI 答案吗？如果有，那让你付出了什么代价？
-- SDL 与自我调节学习（SRL）密切相关但有别：SRL 关注学习当下的[[regulation]]调节，而 SDL 关注跨时间的总体责任。在你自己的实践中，"管理这个任务"与"主导我自己的学习"之间的界线在哪里？
+- SDL 与自我调节学习（SRL）密切相关但有别：SRL 关注学习当下的[[regulation|教育中的人工智能监管]]调节，而 SDL 关注跨时间的总体责任。在你自己的实践中，"管理这个任务"与"主导我自己的学习"之间的界线在哪里？
 - 不加思考的 AI 使用带来的伤害对一些学生的动机打击更大，对另一些人的自我效能打击更大。如果这些心理资源的侵蚀在学习者间不均衡，AI 便利会让谁损失最大，这提出了什么[[equity-in-ai-education|公平]]关切？
 - 在阅读之前设定一个目标：说出一个你目前基本靠自己追求的学习目标，以及 AI 工具帮助你朝它前进的一种方式和悄悄把主导权从你这里拿走的一种方式。
 
@@ -52,7 +52,7 @@ connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoug
 
 - **委托目标选择与支持目标选择不是一回事。** 本页把设定目标视为学习者的核心行动，而基准证据表明模型的做法不同。面对 175 名人类，GPT-5、Claude Sonnet 4.5 与 Qwen3 32B 在 0.93、0.93 与 0.94 的试验中重新选择了先前的目标，而人类为 0.54 ± 0.18。目标熵为 0.12 到 0.20，人类为 1.67 ± 0.14，思维链与人格提示都没有缩小这一差距。一个提议下一步学什么的系统，复现的是比它所代表的学习者更窄的搜索（[[llm-goal-selection-self-directed-learning-2026|Molinaro 等，2026]]）。
 
-- **不加思考的使用损害 SDL。** [[genai-thoughtless-use-self-directed-learning-2026|Zhao 与 Gu（2026）]]表明，**不加思考地使用 GenAI**——不加批判性评估就采纳 AI 输出——直接并经由[[self-efficacy]]和[[motivation]]的侵蚀显著损害本科生的 SDL（模型解释了 75.3% 的 SDL 方差；TUGA β = −0.42）。对动机的负面影响对男生更强，对自我效能的负面影响对女生更强。这连接到知识库记录的更广泛[[cognitive-offloading|过度依赖]]风险。
+- **不加思考的使用损害 SDL。** [[genai-thoughtless-use-self-directed-learning-2026|Zhao 与 Gu（2026）]]表明，**不加思考地使用 GenAI**——不加批判性评估就采纳 AI 输出——直接并经由[[self-efficacy|自我效能]]和[[motivation|动机]]的侵蚀显著损害本科生的 SDL（模型解释了 75.3% 的 SDL 方差；TUGA β = −0.42）。对动机的负面影响对男生更强，对自我效能的负面影响对女生更强。这连接到知识库记录的更广泛[[cognitive-offloading|过度依赖]]风险。
 
 - **大规模的无引导使用。** 在 136 所德国中学的 4,062 名学生中，任务完成型与学习导向型的 GenAI 使用在一个学年内都有上升（d = 0.35 与 0.33），只有 5% 的学生从未使用这些工具；较低的先前成绩预测了六个学科中更多的后续使用，但两种使用形式都没有预测后来的成绩（[[scherer-self-directed-genai-use-secondary-2026|Scherer 等（2026）]]）。
 
@@ -60,7 +60,7 @@ connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoug
 
 ## 实践中的 SDL—SRL 区分
 
-因为 SDL 强调学习者发起的方向，保护它的干预聚焦于保全[[agency]]和自我效能，而非仅仅调节逐刻行为。"不加思考的 AI 使用侵蚀动机和自我效能"这一证据——即 SDL 所依赖的心理资源——提示，促进[[ai-literacy|负责任的 AI 使用]]不只是诚信问题，而是一个发展问题：保护学生主导自身学习的能力。
+因为 SDL 强调学习者发起的方向，保护它的干预聚焦于保全[[agency|学习者自主性]]和自我效能，而非仅仅调节逐刻行为。"不加思考的 AI 使用侵蚀动机和自我效能"这一证据——即 SDL 所依赖的心理资源——提示，促进[[ai-literacy|负责任的 AI 使用]]不只是诚信问题，而是一个发展问题：保护学生主导自身学习的能力。
 
 ## AI 提取支架支持研究性学习的研究
 

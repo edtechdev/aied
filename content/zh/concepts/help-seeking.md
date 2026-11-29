@@ -29,7 +29,7 @@ connected_articles: [leite-its-k12-meta-analysis-2025, taufer-human-ai-interacti
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **求助行为（Help-Seeking）** — 学习者意识到需要帮助并策略性地提出求助的过程，以及这一过程在 AI 支持的学习环境中如何展开。在[[ai-education|AI 教育]]中，求助行为是决定 AI 工具支持还是损害学习的关键：求助的*质量*（学习者何时、以何种方式、索取什么）强烈影响学习结果，而 AI 导师、提示与[[pedagogy|教学法]]代理正是为了引出建设性的求助行为、而非"直接要答案"而设计的。([[lak2026-hint-button-unproductive-use]])([[ai-fallibility-warning-help-seeking]])
+> **求助行为（Help-Seeking）** — 学习者意识到需要帮助并策略性地提出求助的过程，以及这一过程在 AI 支持的学习环境中如何展开。在[[ai-education|AI 教育]]中，求助行为是决定 AI 工具支持还是损害学习的关键：求助的*质量*（学习者何时、以何种方式、索取什么）强烈影响学习结果，而 AI 导师、提示与[[pedagogy|教学法]]代理正是为了引出建设性的求助行为、而非"直接要答案"而设计的。([[lak2026-hint-button-unproductive-use|An, 2026]])([[ai-fallibility-warning-help-seeking|Nagashima, 2026]])
 
 ## 值得思考的问题
 
@@ -42,7 +42,7 @@ connected_articles: [leite-its-k12-meta-analysis-2025, taufer-human-ai-interacti
 
 ## 引言
 
-求助行为是学习研究中一个成熟构念，与[[self-regulated-learning]]和[[metacognition]]密切相关：它要求学习者监控自己的理解、识别差距、判断需要帮助，并提出有效的请求。随着[[generative-ai|生成式 AI]]导师的兴起，求助行为变得前所未有地重要——也出现了新的失败模式。学习者常常*打算*用 AI 学习，却默认直接索取答案；本知识库的研究在多个领域和年龄段都记录了这一差距。经典模型假设请求是为了获取提问者所缺乏的知识。运维支持类需求使这一假设复杂化：在 4,093 条查询中，至少 20.4% 是在询问待提交作业的状态而非索取知识，而受限于检索的助手只满足了这类需求的 1.3% [[student-query-demand-hybrid-ai-support-2026|Gupta 等（2026）]]。([[regulating-ai-tutor-adolescent-srl]])([[guided-llm-scaffolding-independent-learning]])
+求助行为是学习研究中一个成熟构念，与[[self-regulated-learning|自我调节学习]]和[[metacognition|元认知]]密切相关：它要求学习者监控自己的理解、识别差距、判断需要帮助，并提出有效的请求。随着[[generative-ai|生成式 AI]]导师的兴起，求助行为变得前所未有地重要——也出现了新的失败模式。学习者常常*打算*用 AI 学习，却默认直接索取答案；本知识库的研究在多个领域和年龄段都记录了这一差距。经典模型假设请求是为了获取提问者所缺乏的知识。运维支持类需求使这一假设复杂化：在 4,093 条查询中，至少 20.4% 是在询问待提交作业的状态而非索取知识，而受限于检索的助手只满足了这类需求的 1.3% [[student-query-demand-hybrid-ai-support-2026|Gupta 等（2026）]]。([[regulating-ai-tutor-adolescent-srl|Abdelghani, 2026]])([[guided-llm-scaffolding-independent-learning|Amanlou, 2026]])
 
 ## 建设性与非建设性求助行为
 
@@ -52,26 +52,26 @@ connected_articles: [leite-its-k12-meta-analysis-2025, taufer-human-ai-interacti
 
 本知识库的研究识别出非建设性求助的具体、可观察模式，尤其在[[intelligent-tutoring|智能导学系统]]中：
 
-- **过早请求提示** — 在做出任何解题尝试之前就请求帮助。即使是不确定的学生，先尝试也能学到更多。([[lak2026-hint-button-unproductive-use]])
-- **浅层阅读提示** — 过快翻过提示（以约 4 词/秒为标志），往往直接跳到透露答案的最终提示。([[lak2026-hint-button-unproductive-use]])
-- **索要答案胜过寻求学习** — 要求 AI 产出答案，而不是解释或引导。在一项对 98 名九年级学生使用 GenAI 导师的研究中，互动以工具性请求为主，几乎不存在对自身学习的监控或评估——尽管学生事先选择了支架式支持。这种**意图—行为落差**与*更低的*后测成绩和更高的额外认知负荷相关。([[regulating-ai-tutor-adolescent-srl]])
+- **过早请求提示** — 在做出任何解题尝试之前就请求帮助。即使是不确定的学生，先尝试也能学到更多。([[lak2026-hint-button-unproductive-use|An, 2026]])
+- **浅层阅读提示** — 过快翻过提示（以约 4 词/秒为标志），往往直接跳到透露答案的最终提示。([[lak2026-hint-button-unproductive-use|An, 2026]])
+- **索要答案胜过寻求学习** — 要求 AI 产出答案，而不是解释或引导。在一项对 98 名九年级学生使用 GenAI 导师的研究中，互动以工具性请求为主，几乎不存在对自身学习的监控或评估——尽管学生事先选择了支架式支持。这种**意图—行为落差**与*更低的*后测成绩和更高的额外认知负荷相关。([[regulating-ai-tutor-adolescent-srl|Abdelghani, 2026]])
 - **在任何独立尝试或人类来源之前就咨询 AI。** [[uneven-impact-generative-ai-student-learning-2026|Manikonda 等（2026）]] 将这一顺序直接测量为**早期依赖** — 在独立思考、传统搜索或询问教师之前就咨询 GenAI——并发现在 118 名 AI 相关课程的学生中，它与更大的负面影响（β = .402，p = .004）和学业收益（β = .301，p < .001）同时相关。在[[ai-literacy|评估素养]]低时这种危害关联消失，而在评估素养高时最强（+1 SD 处 b = .688，p < .001），即最有能力判断 AI 输出的学生报告了最先咨询 AI 带来的最大代价：*先问谁*的选择带有评估答案的熟练度所无法抵消的弊端。研究还表明，用 AI 来组织、评估和拆解问题——即**认知性**而非早期依赖的使用——才是与积极影响相关的模式，因此这种求助失败模式在于顺序，而不在于求助本身。
 - **持续求助而无恢复** — 求助一开始是建设性的，但不会永远如此：求助请求是最可恢复的僵局类型（初始时为 47.0%），一旦援助失败就下降得最多（深度六级及以上为 12.5%），因此值得追踪的信号是坚持，而非请求本身 [[guided-ai-tutor-impasse-resolution-2026|Ahtisham 等（2026）]]。
 - **遇到困难的学生最不可能主动求助** — 这是求助行为的参与面。在[[one-click-away-khanmigo-two-year-school-experiment-2026|为期两年的 Khanmigo 随机对照试验（Oreopoulos & Low 2026）]]中，即使免费使用且强制练习时间，遇到困难的学生也只在约 17% 的错误环节向 AI 导师发消息，且大多只是裸答案或点击——这与教育经济学发现一致：依赖主动性的干预措施覆盖到的最少，恰是受益最多的那批学生。[[virtual-tutoring-computer-assisted-learning-takeup-2026|TWiK（Oreopoulos 等 2026）]]表明降低摩擦能大幅提高参与率（简化注册后首次参与率从 45% 上升到 83%），但入门 ≠ 持续参与（出席仍是间歇性的）。
 
 ### 非建设性求助为何损害学习
 
-**可供性视角**解释了一个关键机制：当界面让帮助持续且醒目地可得（例如常驻的"提示按钮"），它就向学习者发出"帮助永远存在"的信号，形成一种非预期可供性，可能把任务坍缩为抄写练习。快速获取最终提示绕过了学习所必需的主动图式建构。([[lak2026-hint-button-unproductive-use]])
+**可供性视角**解释了一个关键机制：当界面让帮助持续且醒目地可得（例如常驻的"提示按钮"），它就向学习者发出"帮助永远存在"的信号，形成一种非预期可供性，可能把任务坍缩为抄写练习。快速获取最终提示绕过了学习所必需的主动图式建构。([[lak2026-hint-button-unproductive-use|An, 2026]])
 
 ### 求助质量是可测量的
 
-两个简单、可解释的指标——过早请求提示和浅层阅读提示——可以从标准的导学日志中计算出来，并且跨学期一致地与[[learning-gains|学习增益]]的下降相关，即使在控制[[prior-knowledge|先验知识]]之后。这使得它们适用于[[learning-analytics]][[visualization|仪表盘]]和实时干预，而不像复杂的机器学习"游戏系统"检测器。([[lak2026-hint-button-unproductive-use]])
+两个简单、可解释的指标——过早请求提示和浅层阅读提示——可以从标准的导学日志中计算出来，并且跨学期一致地与[[learning-gains|学习增益]]的下降相关，即使在控制[[prior-knowledge|先验知识]]之后。这使得它们适用于[[learning-analytics|学习分析]][[visualization|仪表盘]]和实时干预，而不像复杂的机器学习"游戏系统"检测器。([[lak2026-hint-button-unproductive-use|An, 2026]])
 
 ## 设计 AI 系统以促进建设性求助
 
 ### 为学生提问的方式搭脚手架
 
-在**以推理为中心的求助**方面的显式训练——请求分步提示和验证而非最终答案——比不加批判的依赖产生更好的结果。在一项本科统计学的准实验中，受引导的 LLM 使用（配合面向推理的求助训练）带来了更强的独立表现和更好的[[self-assessment|自我评估]]校准，优于无限制的 LLM 使用。教训是：**仅提供 LLM 访问是一项不完整的干预**；设计挑战在于为*学生如何使用 AI* 搭建脚手架，使其充当推理伙伴而非答案获取工具。([[guided-llm-scaffolding-independent-learning]])
+在**以推理为中心的求助**方面的显式训练——请求分步提示和验证而非最终答案——比不加批判的依赖产生更好的结果。在一项本科统计学的准实验中，受引导的 LLM 使用（配合面向推理的求助训练）带来了更强的独立表现和更好的[[self-assessment|自我评估]]校准，优于无限制的 LLM 使用。教训是：**仅提供 LLM 访问是一项不完整的干预**；设计挑战在于为*学生如何使用 AI* 搭建脚手架，使其充当推理伙伴而非答案获取工具。([[guided-llm-scaffolding-independent-learning|Amanlou, 2026]])
 
 交互成本是同一问题的另一面。[[penquiry-pen-based-llm-qa-2026|Rhee 等（2026）]]识别出阻止手写学习者向[[llm|LLM]]提问的**指称障碍**和**表达障碍**：指向图表区域或公式中的某一项无法用打字文字表达，而组织语言的努力恰恰落在问题最脆弱的时刻。他们的 Penquiry 系统通过将墨迹吸附到文档元素来解决指称，并通过自动补全把稀疏的墨迹关键词扩展为完整查询；两项各 16 名参与者的迭代研究发现，提问的认知与身体开销显著下降。降低提问成本是产生*更好*的求助还是仅仅*更多*的求助仍悬而未决，作者提出时序自适应自动补全——会话早期进行基础验证、后期给出更高层提示——作为从降低摩擦走向[[scaffolding|支持渐退]]而非永久拐杖的一条路径。
 
@@ -81,31 +81,31 @@ connected_articles: [leite-its-k12-meta-analysis-2025, taufer-human-ai-interacti
 
 ### 通过透明度校准信任
 
-一项 252 名学生的课堂实验发现，**警告学生 AI 可能出错会增加求助行为**。对潜在系统错误的透明改善了学习者与系统的互动——将求助行为与[[trust-calibration]]和[[hallucination-risk]]联系起来。([[ai-fallibility-warning-help-seeking]])
+一项 252 名学生的课堂实验发现，**警告学生 AI 可能出错会增加求助行为**。对潜在系统错误的透明改善了学习者与系统的互动——将求助行为与[[trust-calibration|信任校准]]和[[hallucination-risk|幻觉风险]]联系起来。([[ai-fallibility-warning-help-seeking|Nagashima, 2026]])
 
 ### 重新思考提示与脚手架的交付
 
 研究并不建议移除帮助，而是建议重新设计帮助的交付方式：
 
-- **延迟提示可用性** — 要求先满足最低投入时间或解题尝试次数，提示（尤其是最终提示）才可访问。([[lak2026-hint-button-unproductive-use]])
+- **延迟提示可用性** — 要求先满足最低投入时间或解题尝试次数，提示（尤其是最终提示）才可访问。([[lak2026-hint-button-unproductive-use|An, 2026]])
 
 - **梯子越往上，爬上去的人越少。**在 CoMeT 中，导师每遇到一个未被回应的决策就上升一级，并在学习者接住时退回；在 515 段被编码的渐退片段中，只有 282 段发生在作答之后：首次提问后的接受率为 37.0%，第三次之后为 21.8%（[[adaptive-scaffolding-contingency-comet-tutor-2026|Hou 等人（2026）]]）。因此延迟帮助取决于一个持续回应提示的学习者，而测得的行为衰减意味着脚手架的后面几级只能到达少数仍然卡住的学生。
 
-- **从*是否*转向*如何*** — 关键的设计问题是如何组织与建设性挫折原则相一致的提示交付，而非是否提供提示。([[lak2026-hint-button-unproductive-use]])
+- **从*是否*转向*如何*** — 关键的设计问题是如何组织与建设性挫折原则相一致的提示交付，而非是否提供提示。([[lak2026-hint-button-unproductive-use|An, 2026]])
 - **元分析支持由学生控制的交付方式。** 汇总 18 项美国 K-12 实验，示例解答（g = 0.324）与按需提示（g = 0.316）显著，而自动触发的即时提示不显著——不过作者警告，自我调节较弱者可能钻按需功能的空子（[[leite-its-k12-meta-analysis-2025|Leite 等，2025]]）。
 - **信息长度是交付研究真正测量过的杠杆。** 在一门真实的编程课程中，在 14,809 个学生练习对上（标准差 204.9 字符），更长的 LLM 提示预示着更差的下次提交正确率、更多剩余尝试与更慢的重交（[[mihaylova-llm-feedback-live-programming-course-2026|Mihaylova 等，2026]]）。可读性几乎没有改变任何结果，因此数量比难度更重要。
 - **同一课程部分上的先前提示与整合步骤上更低的成功率相关。** 在项目较早步骤中获得反馈的学生有 95.6% 解决了最终步骤，而没有获得反馈者为 98.1%，对数几率系数为 −1.096（[[mihaylova-llm-feedback-live-programming-course-2026|Mihaylova 等，2026]]）。作者并不把这解读为损害，因为寻求提示的学生很可能本来就是会在那里挣扎的人，而这正是本页提出的[[self-regulated-learning|监控]]问题。
 
 ### LLM 导师的采用问题
 
-现实中的学生经常**绕过[[conversational-ai|聊天机器人]]的[[scaffolding]]**——未必有害，但往往是因为聊天机器人的教学框架与学生自身的学习目标不匹配。因此评估流程必须测量的不只是导师是否提供脚手架，还包括学生是否*接受*了这些脚手架，而不能假定他们会接受。([[rethinking-scaffolding-llm-tutors]])
+现实中的学生经常**绕过[[conversational-ai|聊天机器人]]的[[scaffolding|脚手架]]**——未必有害，但往往是因为聊天机器人的教学框架与学生自身的学习目标不匹配。因此评估流程必须测量的不只是导师是否提供脚手架，还包括学生是否*接受*了这些脚手架，而不能假定他们会接受。([[rethinking-scaffolding-llm-tutors|Neagu et al., 2026]])
 
 - **可选的帮助按钮无人点击。** 在三个五年级课堂中，学生很少召唤一个设计者刻意留作可选以保护能动性的助手代理，而是转而呼叫[[teacher-role|教师]]，而该代理本为消除的困惑依旧存在（[[humburg-scistory-ai-supported-inquiry-science-learning-games-2025|Humburg 等，2025]]）。
 - 在一场为期三周的五年级角色扮演游戏中，GenAI 条件下的全部 42 名学生都向游戏内的教师提问，61.9% 的人把有机会提问列为自己所看重的东西；有几位说他们问的是不敢向真实教师提出的问题（[[zhou-genai-contextual-games-computational-thinking-2026|Zhou 等，2026]]）。
 
 ## 求助行为与自我调节学习
 
-求助行为是[[self-regulated-learning]]的有机组成部分：建设性求助要求学习者监控理解、判断何时需要帮助、选择恰当来源。在 GenAI 情境中，这更加苛求，因为学生还须对 AI 行使[[agency]]，保持认知警觉而非听命于它。本知识库的研究支持需要[[scaffolding|脚手架]]来促进更具[[agentic-ai|能动性]]和认知主动性的 AI 使用，并强调求助退化为无条件索要答案时[[cognitive-offloading|过度依赖]]与[[cognitive-offloading]]的风险。([[regulating-ai-tutor-adolescent-srl]])([[guided-llm-scaffolding-independent-learning]])
+求助行为是[[self-regulated-learning|自我调节学习]]的有机组成部分：建设性求助要求学习者监控理解、判断何时需要帮助、选择恰当来源。在 GenAI 情境中，这更加苛求，因为学生还须对 AI 行使[[agency|学习者自主性]]，保持认知警觉而非听命于它。本知识库的研究支持需要[[scaffolding|脚手架]]来促进更具[[agentic-ai|能动性]]和认知主动性的 AI 使用，并强调求助退化为无条件索要答案时[[cognitive-offloading|过度依赖]]与[[cognitive-offloading|认知外包]]的风险。([[regulating-ai-tutor-adolescent-srl|Abdelghani, 2026]])([[guided-llm-scaffolding-independent-learning|Amanlou, 2026]])
 
 大规模证据使替代叙事变得复杂：在中国四个地区的 12,191 名 PISA 2025 学生中，为课业更频繁地使用 GenAI 伴随着更多的学业求助（β = 0.169），而不是更少（[[wu-genai-scientific-literacy-china-2026|Wu 等（2026）]]）。
 
@@ -113,13 +113,13 @@ connected_articles: [leite-its-k12-meta-analysis-2025, taufer-human-ai-interacti
 
 ### LLM 中介的求助作为四阶段过程
 
-[[viberg-efficiency-effectiveness-srl-llm-help-seeking-2026|Viberg 等（2026）]]表明，在日常 STEM 学习中，LLM 求助不是单一动作，而是分层、依赖情境的四阶段过程：（1）*判断是否需要帮助* — 学生先独立尝试以保全学习价值；（2）*选择问谁* — 先用 ChatGPT 作为低门槛的第一步，再找同学进行概念协商，最后找教师处理复杂或高风险问题；（3）*确定帮助类型* — 从提示和解释到为[[problem-solving]]搭脚手架、精简常规工作、拓展学习；（4）*判断所得帮助* — 行使选择性信任，对照课程材料或与真人核实 AI 输出。关键在于，学生更偏好**工具性求助**（增进理解）而非**执行性求助**（获得解答），作者提议将这一区分改编为面向 LLM 的新 SRL 测量条目。
+[[viberg-efficiency-effectiveness-srl-llm-help-seeking-2026|Viberg 等（2026）]]表明，在日常 STEM 学习中，LLM 求助不是单一动作，而是分层、依赖情境的四阶段过程：（1）*判断是否需要帮助* — 学生先独立尝试以保全学习价值；（2）*选择问谁* — 先用 ChatGPT 作为低门槛的第一步，再找同学进行概念协商，最后找教师处理复杂或高风险问题；（3）*确定帮助类型* — 从提示和解释到为[[problem-solving|问题解决]]搭脚手架、精简常规工作、拓展学习；（4）*判断所得帮助* — 行使选择性信任，对照课程材料或与真人核实 AI 输出。关键在于，学生更偏好**工具性求助**（增进理解）而非**执行性求助**（获得解答），作者提议将这一区分改编为面向 LLM 的新 SRL 测量条目。
 
-在全线上的[[english-education|写作]]中，工具的可得性并不是瓶颈。[[reed-resource-literacy-genai-composition-2026|Reed（2026）]]观察到，遇到困难的学生不是没有支持的人，而是意识不到何时需要帮助、哪种资源适合任务、或反馈到来后如何评判的人——而流畅的[[generative-ai]]输出容易被误当作权威支持。她的应对是让求助*结构化*，而非仅仅可得：设定必需的接触点，解码任务要求、带理由地映射资源、比较反馈来源、以反思闭环。
+在全线上的[[english-education|写作]]中，工具的可得性并不是瓶颈。[[reed-resource-literacy-genai-composition-2026|Reed（2026）]]观察到，遇到困难的学生不是没有支持的人，而是意识不到何时需要帮助、哪种资源适合任务、或反馈到来后如何评判的人——而流畅的[[generative-ai|生成式人工智能]]输出容易被误当作权威支持。她的应对是让求助*结构化*，而非仅仅可得：设定必需的接触点，解码任务要求、带理由地映射资源、比较反馈来源、以反思闭环。
 
 ### 让行为情境可见：TutorTrace
 
-[[tutortrace-learner-behavioral-states-2026|Barron 等（2026）]]处理的是[[cs-education|AI 辅助编程教育]]中求助行为的行为前因：人类导师会适应学习者可观察的行为，而不仅是明确请求，AI 导师却缺少这种情境。**TutorTrace** 是一个数据集与流水线，可从底层 IDE 遥测实时计算学习者行为情境（四次部署，N=480；约 180K 事件、13,633 个行为片段、27 个指标），推导出第一次 AI 查询*之前*、连续查询*之间*以及*整个*会话中学习者活动的分类法。这使系统能判断一个查询反映的是**受引导**求助（之前有独立工作）还是**依赖**求助（无独立工作）——在留出预测上 AUROC=.717——并预测即将到来的查询（AUROC=.726）。一项初步课堂评估发现，行为感知提示把无独立工作的查询间隔占比从 50.0% 降到 20.7%。这将[[learning-analytics]]遥测连接到[[intelligent-tutoring|自适应辅导]]，表明行为情境可以大规模操作化，以支撑*学生如何求助*，而不仅是回应其明确提问。
+[[tutortrace-learner-behavioral-states-2026|Barron 等（2026）]]处理的是[[cs-education|AI 辅助编程教育]]中求助行为的行为前因：人类导师会适应学习者可观察的行为，而不仅是明确请求，AI 导师却缺少这种情境。**TutorTrace** 是一个数据集与流水线，可从底层 IDE 遥测实时计算学习者行为情境（四次部署，N=480；约 180K 事件、13,633 个行为片段、27 个指标），推导出第一次 AI 查询*之前*、连续查询*之间*以及*整个*会话中学习者活动的分类法。这使系统能判断一个查询反映的是**受引导**求助（之前有独立工作）还是**依赖**求助（无独立工作）——在留出预测上 AUROC=.717——并预测即将到来的查询（AUROC=.726）。一项初步课堂评估发现，行为感知提示把无独立工作的查询间隔占比从 50.0% 降到 20.7%。这将[[learning-analytics|学习分析]]遥测连接到[[intelligent-tutoring|自适应辅导]]，表明行为情境可以大规模操作化，以支撑*学生如何求助*，而不仅是回应其明确提问。
 
 **求助的轨迹而不只是其水平预测迁移。**[[abdelghani-student-llm-epistemic-proactivity-math-2026|Abdelghani 等人（2026）]]编码了 112 名中学生与 LLM 一起建模数学问题的 880 个轮次，发现静态构成没有信息量：81.5% 的轮次是请求，只有 2.2% 是显式评价，而请求中 54% 面向理解、46% 面向索要答案。在没有 AI 的情况下进行的后测表现，由会话内的斜率而非其水平预测。面向理解的求助在整个对话中下降（M = −0.20），而这一轨迹为一个已包含前测分数的模型增加了 ΔR2 = .110（β = .34, p < .001）。静态互动特征只增加 ΔR2 = .023（p = .684）。因此求助质量必须被读作一条曲线：一场以概念性问题开场、随后落入答案索求的会话，标志着更弱的无辅助表现，而自我调节的轻微上升（M = +0.103）并未抵消它。
 
@@ -129,11 +129,11 @@ connected_articles: [leite-its-k12-meta-analysis-2025, taufer-human-ai-interacti
 
 ## 对设计与研究的启示
 
-1. **刻意设计求助可供性。** 常驻、醒目的帮助按钮会催生绕过策略；延迟访问并结构化交付以支持[[desirable-difficulties|建设性挫折]]。([[lak2026-hint-button-unproductive-use]])
-2. **为求助本身搭脚手架。** 训练学习者进行面向推理的请求（分步提示、验证），而不是假定访问等于善用。([[guided-llm-scaffolding-independent-learning]])
-3. **用透明度校准信任。** 警告 AI 可能出错可以增加恰当的求助行为和参与度。([[ai-fallibility-warning-help-seeking]])
-4. **测量采用，而非仅测量脚手架。** 评估学生是否真正参与教学框架，而不只是导师是否提供。([[rethinking-scaffolding-llm-tutors]])
-5. **支持监控与能动性。** 求助脚手架应强化[[metacognition]]与[[self-regulated-learning]]，防范[[cognitive-offloading|过度依赖]]。
+1. **刻意设计求助可供性。** 常驻、醒目的帮助按钮会催生绕过策略；延迟访问并结构化交付以支持[[desirable-difficulties|建设性挫折]]。([[lak2026-hint-button-unproductive-use|An, 2026]])
+2. **为求助本身搭脚手架。** 训练学习者进行面向推理的请求（分步提示、验证），而不是假定访问等于善用。([[guided-llm-scaffolding-independent-learning|Amanlou, 2026]])
+3. **用透明度校准信任。** 警告 AI 可能出错可以增加恰当的求助行为和参与度。([[ai-fallibility-warning-help-seeking|Nagashima, 2026]])
+4. **测量采用，而非仅测量脚手架。** 评估学生是否真正参与教学框架，而不只是导师是否提供。([[rethinking-scaffolding-llm-tutors|Neagu et al., 2026]])
+5. **支持监控与能动性。** 求助脚手架应强化[[metacognition|元认知]]与[[self-regulated-learning|自我调节学习]]，防范[[cognitive-offloading|过度依赖]]。
 6. **触达不开口的学生。** 外联可以在完全不改变学习材料的情况下提高求助行为：一项在大规模本科生课程中开展的预注册实验通过学业聊天机器人向学生发送消息，提高了辅导与补充教学的参与度，中介分析把 17.8% 的成绩效应归因于求助行为的增加（p = .041）（[[chatbot-outreach-course-performance-2026|Meyer 等，2026]]）。
 
 ## 常见误解

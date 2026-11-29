@@ -47,4 +47,4 @@ ai_assist:
 
 ## منسلک تصورات
 
-[[intelligent-tutoring]]، [[llm]]، [[agentic-ai]]، [[knowledge-tracing]]، [[assessment]]، [[explainable-ai]]
+[[intelligent-tutoring|ذہین ٹیوٹرنگ]]، [[llm|بڑے لینگویج ماڈلز]]، [[agentic-ai|ایجنٹک AI]]، [[knowledge-tracing|نالج ٹریسنگ]]، [[assessment|جانچ]]، [[explainable-ai|قابلِ وضاحت AI]]

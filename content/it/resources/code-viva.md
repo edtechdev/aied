@@ -52,7 +52,7 @@ esportano in CSV, e undici corsi demo permettono a un lettore di provare l'inter
 
 Ai docenti di corsi di programmazione che vogliono prove che uno studente sappia spiegare il proprio codice,
 e che preferirebbero parlare con una lista breve di studenti anziché con tutti; le domande sui commit ne
-fanno una forma di [[process-oriented-assessment]].
+fanno una forma di [[process-oriented-assessment|valutazione orientata al processo]].
 
 ## Note e avvertenze
 

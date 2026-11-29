@@ -31,7 +31,7 @@ connected_concepts: [simulation, open-source, agentic-ai, learning-design, scaff
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
 
-Primer ni [[open-source|mfumo wa chanzo huria]] wa kujenga [[simulation]] ya kielimu kwa kueleza somo kwa AI badala ya kuliprogramu. Hukumu ya mwalimu huamua simulering inafundisha nini: mahojiano huchota kile mwalimu anachojua kuhusu somo na wanafunzi, hati ya muundo hufanya ujuzi huo ukaguliwe, na hakuna kinachojengwa hadi mwalimu aidhinishe.
+Primer ni [[open-source|mfumo wa chanzo huria]] wa kujenga [[simulation|uigaji]] ya kielimu kwa kueleza somo kwa AI badala ya kuliprogramu. Hukumu ya mwalimu huamua simulering inafundisha nini: mahojiano huchota kile mwalimu anachojua kuhusu somo na wanafunzi, hati ya muundo hufanya ujuzi huo ukaguliwe, na hakuna kinachojengwa hadi mwalimu aidhinishe.
 
 ## Unachoweza kufanya nacho
 

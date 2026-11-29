@@ -54,7 +54,7 @@ connected_articles: [jiang-genai-activity-theory-disciplines-2026, genai-runaway
 
 一个定义性特征是**矛盾**：活动系统内含历史累积的结构性张力（在某个元素内部、元素之间、或在一个旧元素/工具与一个新引入的元素/工具之间）。矛盾不是要被消除的 bug，而是*发展的驱动力* —— 当它们加剧时，会促使参与者质疑并偏离既定规范，为扩展性转变开辟道路（Engeström，2001）。
 
-工具这一格正是生成式 AI 使其紧绷之处。一篇 2026 年的社会文化论文主张，[[llm]] 既中介活动，又产生重塑活动轨迹的偶发贡献，因此把它称作工具低估了它的影响，而把它称作合作者则赋予了它并不具备的意向性、问责性与共同体成员身份（[[generative-ai-mediational-agent-sociocultural-2026|Warschauer、Tate 与 Ritchie，2026]]）。他们的*中介能动者*居于工具位置，却不持有共同体中的位置，这意味着劳动分工必须围绕贡献来分析，而不只是围绕仪器。
+工具这一格正是生成式 AI 使其紧绷之处。一篇 2026 年的社会文化论文主张，[[llm|大语言模型（LLM）]] 既中介活动，又产生重塑活动轨迹的偶发贡献，因此把它称作工具低估了它的影响，而把它称作合作者则赋予了它并不具备的意向性、问责性与共同体成员身份（[[generative-ai-mediational-agent-sociocultural-2026|Warschauer、Tate 与 Ritchie，2026]]）。他们的*中介能动者*居于工具位置，却不持有共同体中的位置，这意味着劳动分工必须围绕贡献来分析，而不只是围绕仪器。
 
 ## 为什么活动理论对教育中的 AI 重要
 
@@ -65,7 +65,7 @@ AI 把新的**工具/中介制品**引入既有的教育活动系统，这同时
 - **劳动分工的重新分配快于规则的改变。** 一项对家庭教育中 53 项 LLM 人机交互研究的[[meta-analysis-systematic-review|范围综述]]发现，系统在生成材料、组织对话、解读情境并把家庭连接到外部知识，而[[parents-and-families|家长]]保留着审查、调整与决定的工作；核验与修补工作则未被记录（[[llm-family-education-activity-theory-2026|Luo 等，2026]]）。治理参与的规则大多是预期而非实际施行的，这正是该框架所预测的新工具与未变规则集之间的错配。
 
 - **分析教师采纳与[[educational-development|专业发展]]。** 活动理论把教师对 AI 的接受重构为整个活动系统的属性（共同体规范、规则、劳动分工、[[governance|机构]]期望），而非仅是个体态度。[[quantitative-research|定量]]工作[[activity-theory-teachers-adoption-ai-sem-2026|把六个 AT 成分建模为可测量的构念]]，预测教师采纳 AI 的意向；[[qualitative-research|质性]]工作[[lee-anson-k12-teachers-ai-activity-theory|记录教师的六重情感]]（不适配、非个人化、不完美、不确定、有辅助、不可避免）；干预工作[[activity-theory-teacher-pd-ai-agent-design-2026|用 CHAT 诊断并重新设计]]教师专业发展，把脱离参与视为对抑制需求的系统的理性回应。
-- **规范变迁与系统性扰动。** 因为 AI 把一个新工具引入活动系统，它与既有规则和规范产生矛盾。对学生 GenAI 使用的研究[[ai-disruption-engineering-education-chat-2026|展示了新的隐性规则如何随学生适应而涌现]] —— 转变关于自我导向、学习目标、教师角色与[[ethics]]的规范。
+- **规范变迁与系统性扰动。** 因为 AI 把一个新工具引入活动系统，它与既有规则和规范产生矛盾。对学生 GenAI 使用的研究[[ai-disruption-engineering-education-chat-2026|展示了新的隐性规则如何随学生适应而涌现]] —— 转变关于自我导向、学习目标、教师角色与[[ethics|伦理]]的规范。
 - **为[[learning-analytics|学习分析]]与测量锚定。** 活动理论可以通过把测量侧面映射到活动系统元素，来为学习分析的*设计*奠基。一条以 CHAT 锚定的分析流水线[[chat-anchored-learning-analytics-ai-literacy-2026|把时间性参与、话语质量与概念精深度映射到 CHAT 元素]]，以在小型讨论型课堂中及早发现参与风险。
 - **学科性与跨情境变异。** 因为活动系统在历史与文化上各有其情境，活动理论解释了为什么同一个 AI 工具在不同学科与情境中产生不同结果 —— 每个学科作为一个活动系统运作，有其自身的规则、共同体与劳动分工[[jiang-genai-activity-theory-disciplines-2026|（如本科生在不同学术领域中的 GenAI 使用与披露差异）]]。
 - **一个工具，两个活动系统，渗透不均。** 在经 CHAT 分析的十位数学学者中，GenAI 在研究活动系统中仍是外围工具，同时在教学中把教师角色重塑为[[critical-thinking|批判推理]]的中介者，其采纳经由学生使用与同侪网络扩散，而非经由[[governance|机构]]政策（[[genai-runaway-object-math-higher-ed|Bakogianni 等，2026]]）。

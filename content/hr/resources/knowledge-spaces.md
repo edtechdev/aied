@@ -46,4 +46,4 @@ Repozitorij je pod licencom MIT i besplatan za kloniranje, ali nije samostalan a
 
 ## Povezani pojmovi
 
-[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design]], [[intelligent-tutoring]]
+[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design|oblikovanje kurikuluma]], [[intelligent-tutoring]]

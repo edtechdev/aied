@@ -57,7 +57,7 @@ Sıradan kümeleme ([[machine-learning|k-ortalamalar]] ve hiyerarşik) aynı ki�
 - **Toplu değerin gizlediği alt grupları geri kazanmak.** Acquah ve arkadaşları Kapsamlı Çok Yüksek’ten (%26,1) Düşük Etik Farkındalık’a (%4,5, iyilikseverlik 2,06) kadar beş etik farkındalık profili elde tuttu; örneklemin dörtte birinden yirmincidenden azına uzanan bir yayılım. Chen ve arkadaşları, Dirençli Şüpheciler’in yüksek algılanan kullanım kolaylığı ama çok düşük davranışsal niyet bildirdiğini buldu — kullanım kolaylığı/niyet paradoksunun ortalama düzeyli bir modele görünmez olduğuna dair derlemin en açık gösterimi.
 - **Düzey yerine kalibrasyonu profillemek.** Öğretmen YZ okuryazarlığı çalışması, LPA’yı [[self-report-measures|özbildirim]] ile nesnel ölçümler arasındaki uzlaşmaya uyguladı ve altı profil elde etti: aşırı tahmin, düşük tahmin, hizalama ve önceden [[ai-literacy|YZ okuryazarlığı]] deneyimi olmayan öğretmenler arasında yoğunlaşan bir düşük/düşük grup. Burada profiller bir puan bandı değil, araçlar arasında bir örüntüyü tanımlar.
 
-Profiller daha sonra bağımsız bir değişken olarak hizmet eder: disiplin hizmet öncesi öğretmenler arasında üyeliği şekillendirdi (Cramér’in V’si = 0,532, STEM öğrencileri Teknoloji Öncüleri’nde yoğunlaştı) ve üyelik derlemin başka yerlerinde sonraki [[self-efficacy]], tükenmişliği ve [[anxiety-and-stress|YZ kaygısını]] öngördü.
+Profiller daha sonra bağımsız bir değişken olarak hizmet eder: disiplin hizmet öncesi öğretmenler arasında üyeliği şekillendirdi (Cramér’in V’si = 0,532, STEM öğrencileri Teknoloji Öncüleri’nde yoğunlaştı) ve üyelik derlemin başka yerlerinde sonraki [[self-efficacy|öz yeterlilik]], tükenmişliği ve [[anxiety-and-stress|YZ kaygısını]] öngördü.
 
 ## Profil sayısını seçmek
 

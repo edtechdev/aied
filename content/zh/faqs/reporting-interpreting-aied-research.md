@@ -5,6 +5,7 @@ updated: "2026-11-15T15:45:12-05:00"
 weight: 65
 type: faq
 foundations: [limitations-in-aied-research, interpreting-and-applying-aied-research]
+connected_faqs: [checking-whether-educational-ai-works, research-gaps-aied, evaluating-ai-interventions-methods]
 assessment: [assessment-validity]
 ethics: [ai-use-disclosure]
 research_method: [literature review]
@@ -88,13 +89,13 @@ RAISE 从教育合理性一路排到 API 层面的规格、[[student-ai-interact
 
 ## 验证那些自动化判断
 
-[[ai-ed-evaluation|AIED 评估]]越来越多地把评分交给模型，这就使验证程序成为结果的一部分，而不是附录。Khan Academy 对其[[intelligent-tutoring|AI 导师]]指标的说明报告说，认知参与度由一个以人类教学专家为标定基准的[[llm|大语言模型]]评审者打分，F1 为 0.83，而那些指标的变动来自五个月内 40 多项在线实验，而不是离线评估（[[ai-tutoring-quality-k12-methodologies-2026|Udeshi et al. 2026]]）。[[machines-misread-pedagogical-quality|Tseng et al. (2026)]]表明，人机之间关于[[formative-assessment|前测题]]质量的分歧是系统性的而非随机的，而评分细则的可操作化比“先讲理由”的[[prompt-engineering|提示方式]]更重要。
+[[ai-ed-evaluation|AIED 评估]]越来越多地把评分交给模型，这就使验证程序成为结果的一部分，而不是附录。Khan Academy 对其[[intelligent-tutoring|AI 导师]]指标的说明报告说，认知参与度由一个以人类教学专家为标定基准的[[llm|大语言模型]]评审者打分，F1 为 0.83，而那些指标的变动来自五个月内 40 多项在线实验，而不是离线评估（[[ai-tutoring-quality-k12-methodologies-2026|Udeshi et al. 2026]]）。[[machines-misread-pedagogical-quality|Tseng et al. (2026)]]表明，人机之间关于[[formative-assessment|前测题]]质量的分歧是系统性的而非随机的，而[[rubrics|评分细则]]的可操作化比“先讲理由”的[[prompt-engineering|提示方式]]更重要。
 
 与人工编码者的一致是另一回事，与质量无关，把它当作质量来报告是审稿人会盯上的问题。[[agreement-not-quality-llm-coding-verification|Liu et al. (2026)]]让一位独立专家在不知道来源的情况下评判 855 组配对编码。人与大语言模型的一致平均 Jaccard 为 0.30，而人与人的一致为 0.52，同时盲法核查者偏好人工编码与机器编码的比率无法区分（51.5% 对 48.5%，p = 0.537）。报告标定目标、金标准，以及谁裁定了分歧。这三项才让读者能判断这个自动化分数能承载多少分量。
 
 ## 披露成本和你自己的使用
 
-一项对所有 AIED 2025 会议论文的审查发现了一种采用大语言模型而不加披露的模式：多数项目使用了大语言模型，而报告资源消耗或碳足迹的不到寥寥几个。那篇论文提供了一套[[open-source|开源]]方法，配有针对本地与云端硬件的测量工具，以及一个估算参数规模未公开的前沿模型算力开销的公式。它的论点是：不报告这些成本本身就是一种伦理问题。数据治理、知情同意、可及性与文化契合属于同一段（RAISE 条目；[[universal-design-for-learning|通用学习设计]]、[[accessibility|可及性]]）。[[equity-ethics-pedagogical-safety-research]]有更完整的处理。
+一项对所有 AIED 2025 会议论文的审查发现了一种采用大语言模型而不加披露的模式：多数项目使用了大语言模型，而报告资源消耗或碳足迹的不到寥寥几个。那篇论文提供了一套[[open-source|开源]]方法，配有针对本地与云端硬件的测量工具，以及一个估算参数规模未公开的前沿模型算力开销的公式。它的论点是：不报告这些成本本身就是一种伦理问题。数据治理、知情同意、可及性与文化契合属于同一段（RAISE 条目；[[universal-design-for-learning|通用学习设计]]、[[accessibility|可及性]]）。[[equity-ethics-pedagogical-safety-research|教育领域的人工智能研究应当如何纳入公平、无障碍、隐私、伦理与教学安全？]]有更完整的处理。
 
 你自己在研究过程中使用 AI 也需要同样的披露。[[prisma-llm-ai-assisted-systematic-reviews-2026|Zabaleta 与 Lin 的 PRISMA-LLM 分析]]考察了 888 篇综述自动化论文，显示这种报告有多不均衡。自 2023 年以来，38.0% 的软件与产品类论文完全没有报告评估，而大语言模型类论文为 9.3%。报告丰富度的均值为大语言模型论文 6.3、软件与产品类论文 3.3。84.1% 的大语言模型使用依赖专有或托管系统，只有 4.9% 是开放权重。他们的框架把实施披露与后果敏感型评估分开，分五个披露层级，这是描述一个工具在综述里做了什么时可行的模板。
 
@@ -146,4 +147,4 @@ RAISE 从教育合理性一路排到 API 层面的规格、[[student-ai-interact
 
 ## 接下来可以去哪里
 
-[[research-methods-aied|AI 教育研究方法]]讲的是这些报告决定底下的设计选择，[[limitations-in-aied-research|AIEd 研究中的局限]]是带有数字的失效模式目录。[[interpreting-and-applying-aied-research|解读与应用 AIEd 研究]]是同一个问题的读者一侧，[[does-ai-help-students-learn|关于持久学习的证据]]是这些测量大多想抵达的东西，[[evaluating-ai-interventions-methods]]覆盖测量与对照设计，而[[checking-whether-educational-ai-works]]是这个问题更短的版本。关于这批文献尚未填补的空白，见[[research-gaps-aied]]。
+[[research-methods-aied|AI 教育研究方法]]讲的是这些报告决定底下的设计选择，[[limitations-in-aied-research|AIEd 研究中的局限]]是带有数字的失效模式目录。[[interpreting-and-applying-aied-research|解读与应用 AIEd 研究]]是同一个问题的读者一侧，[[does-ai-help-students-learn|关于持久学习的证据]]是这些测量大多想抵达的东西，[[evaluating-ai-interventions-methods|教师可以用哪些测量工具与研究方法去评价与人工智能相关的干预？]]覆盖测量与对照设计，而[[checking-whether-educational-ai-works|如何判断一个教育 AI 是否真的有效，而不只是分数好看？]]是这个问题更短的版本。关于这批文献尚未填补的空白，见[[research-gaps-aied|关于教育中人工智能的研究文献有哪些值得注意的空白？]]。

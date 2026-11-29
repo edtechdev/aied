@@ -27,6 +27,8 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [limitations-in-aied-research, learning-design, ai-ed-evaluation, educational-measurement, assessment-validity, self-report-measures, learning-gains, differential-effects-across-learner-groups, research-methods-aied, ai-assisted-educational-research, meta-analysis-systematic-review, quantitative-research, benchmark, rct, intelligent-tutoring, cognitive-offloading, ai-use-disclosure, theory-development-aied]
 connected_articles: [oneill-presumed-effective-meta-analysis-2026, bartos-ai-learning-meta-meta-analysis-2026, weidlich-chatgpt-effect-search-cause-2025, ai-supported-instruction-stem-meta-analysis-2026, know-when-to-trust-ai-scoring-reliability-2026, verification-quality-reliance-calibration-genai-2026, citation-errors-hallucinations-computing-education-2026, stanford-evidence-base-ai-k12-2026, ai-tutoring-micro-rct-gcse-science-2026, chick-faculty-development-ethical-ai-2026, ai-tutoring-quality-k12-methodologies-2026, ai-assisted-assessment-instruction-higher-ed-2026, instruction-partners-ai-in-action-learning-tour-2026, ai-higher-ed-service-delivery-systematic-review-2026]
+connected_videos: [applying-aied-research]
+connected_podcasts: [performance-illusion]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -44,7 +46,7 @@ connected_articles: [oneill-presumed-effective-meta-analysis-2026, bartos-ai-lea
 
 ## はじめに
 
-このページは、何かを決めなければならない人のためのものです。課題を変えるべきか思い悩む教育者、パイロット事業を評価する[[administrator]]、講座を構築する学習デザイナー、機能が何をすべきかを決めるソフトウェア開発者、あるいは彼らの中の誰かに知見を説明する研究者です。
+このページは、何かを決めなければならない人のためのものです。課題を変えるべきか思い悩む教育者、パイロット事業を評価する[[administrator|教育委員会・管理者]]、講座を構築する学習デザイナー、機能が何をすべきかを決めるソフトウェア開発者、あるいは彼らの中の誰かに知見を説明する研究者です。
 
 二つの習慣が違いを生みます。どちらも研究の訓練を必要としません。
 
@@ -60,7 +62,7 @@ connected_articles: [oneill-presumed-effective-meta-analysis-2026, bartos-ai-lea
 
 **1. それは何と比較され、その比較は公正だったか。** 「AIを使った学生は使わなかった学生よりもよかった」というのは、他の学生が何か実のあることをしていた場合にのみ何かを教えてくれます。もし比較が「いつも通りの指導」——あるいは無——だったなら、その知見はツールと余分な時間、余分な注意、新奇性を一つに束ねています。探すべきもの: 信頼できる代替を行った**対照群**と、二つの条件への無作為割り当てです。
 
-**2. 彼らは正確には何を測定したか。** ここで、わくわくする主張の大半が静かに失敗します。テストの得点、宿題の質、[[motivation]]、態度、[[student-engagement|関与]]が単一の「達成」の数値にまとめられたり、*ツールが目の前にあるとき*の成績の測定が学習として報告されたりします。ツールがあることに依存する学習は、続く学習と同じではありません。探すべきもの: 測定用具が何を測定したか、それがその集団に対して検証されていたか、そしてある成果がAIのいない教室で測定されたかどうかです。
+**2. 彼らは正確には何を測定したか。** ここで、わくわくする主張の大半が静かに失敗します。テストの得点、宿題の質、[[motivation|動機づけ]]、態度、[[student-engagement|関与]]が単一の「達成」の数値にまとめられたり、*ツールが目の前にあるとき*の成績の測定が学習として報告されたりします。ツールがあることに依存する学習は、続く学習と同じではありません。探すべきもの: 測定用具が何を測定したか、それがその集団に対して検証されていたか、そしてある成果がAIのいない教室で測定されたかどうかです。
 
 **3. 誰が、何人で、どれだけの期間、研究されたか。** 一つの講座の30人の学生は、結果ではなく信号です。4週間の介入からは、1年間のことは分かりません。そしてあなたとは似ていない学生の研究も有用です——それはあなたの場面についての予測ではなく仮説です。探すべきもの: 標本の大きさ、参加者がどう募集されたか、単一場点かどうか、期間、そして分析可能な大きさの部分群があったかどうかです。
 
@@ -121,7 +123,7 @@ connected_articles: [oneill-presumed-effective-meta-analysis-2026, bartos-ai-lea
 - **支援なしの条件を測定する。** もしあなたの成果が学習なら、ツールなしで完遂された課題を含めましょう。支援された成績だけでは、あなたを誤らせるように買い手をも誤らせます。
 - **自動化された判定がどう検証されたかを報告する**——黄金基準、較正の目標、不一致を誰が裁定したか——そしてそれを質ではなく信頼性として報告しましょう。
 - **いかなる効果の主張にも版と日付を名指しする。** あなたの次のリリースがそれを無効にするからです。
-- **反対の重りを示す。** 学生一人当たりのコスト、[[accessibility]]、データの扱い、そして無料の階層の学習者に何が起きるか。[[ai-use-disclosure|AI利用の開示]]、[[privacy]]および[[governance]]を見てください。
+- **反対の重りを示す。** 学生一人当たりのコスト、[[accessibility|アクセシビリティ]]、データの扱い、そして無料の階層の学習者に何が起きるか。[[ai-use-disclosure|AI利用の開示]]、[[privacy|プライバシー]]および[[governance|aIガバナンス]]を見てください。
 
 ## 証拠を欲しい読者のために
 

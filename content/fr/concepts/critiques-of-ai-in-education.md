@@ -80,7 +80,7 @@ D'autres insistent sur l'argument civique : la forme dominante d'usage céderait
 
 Le geste commun est de traiter l'adoption comme une décision politique et philosophique plutôt que comme une décision technique. La demande commune est que l'éducation fixe son propre agenda. Là où les critiques divergent, c'est sur ce qui devrait remplacer l'arrangement présent : les comptes rendus énactivistes veulent restaurer la participation incarnée, les comptes rendus de la pédagogie critique veulent rendre le pouvoir visible, les comptes rendus de l'infrastructure veulent rendre la sélection contestable, et les comptes rendus de la durabilité veulent placer la valeur durable de l'apprentissage avant l'efficacité ([[komodromos-generative-ai-pedagogical-sustainability-2026|Komodromos, 2026]]).
 
-Ces arguments sont aussi en tension avec l'autocritique du champ. Les problèmes méthodologiques documentés sur [[limitations-in-aied-research]] — tailles d'effet méta-analytiques gonflées, incohérence de construit, vitesse à laquelle les résultats vieillissent — portent sur la qualité des preuves. Ces arguments portent sur les finalités que servent les preuves. Une étude rigoureuse de la mauvaise question ne leur répond pas.
+Ces arguments sont aussi en tension avec l'autocritique du champ. Les problèmes méthodologiques documentés sur [[limitations-in-aied-research|limites de la recherche en AIED]] — tailles d'effet méta-analytiques gonflées, incohérence de construit, vitesse à laquelle les résultats vieillissent — portent sur la qualité des preuves. Ces arguments portent sur les finalités que servent les preuves. Une étude rigoureuse de la mauvaise question ne leur répond pas.
 
 ## Implications pour la pratique
 

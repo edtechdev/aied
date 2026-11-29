@@ -2,6 +2,8 @@
 title: "Hvordan designer jeg kompetenceudvikling i AI for undervisere, der faktisk ændrer praksis?"
 created: "2026-09-16T15:58:20-04:00"
 connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
+connected_videos: [educators-ai-evolution]
+connected_podcasts: [orchestrators-not-sages]
 weight: 65
 type: faq
 foundations: [educational-development, teacher-role, teacher-ai-competency]
@@ -11,9 +13,9 @@ audience: [faculty developers, administrators]
 discipline: [teacher education]
 level: [higher ed, k 12]
 institutions: [change-management]
-updated: "2026-11-08T04:01:00-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 translation_of: faqs/faculty-development-ai
-source_updated: "2026-11-06T13:59:54-05:00"
+source_updated: "2026-11-20T08:06:12-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
@@ -38,7 +40,7 @@ Bundlinjen til mødet: standardisér en sessioncyklus, hvor hver deltager medbri
 
 **2.** Læg verifikation, åbenhed og risikostyring i arbejdsskabelonen, hvor de bliver brugt, så en nervøs deltager har et sted at lægge bekymringen.
 
-**3.** Brug timerne på bedømmelse og rubrikker, det svageste område ved baseline og det med den største målte gevinst.
+**3.** Brug timerne på bedømmelse og [[rubrics|rubrikker]], det svageste område ved baseline og det med den største målte gevinst.
 
 **4.** Kør [[discipline-specific-aied|fagspecifikke]] kohorter, og differentiér derefter indeni dem efter erfaring.
 
@@ -49,7 +51,6 @@ Bundlinjen til mødet: standardisér en sessioncyklus, hvor hver deltager medbri
 ## Kør hver session på deltagerens eget kursus
 
 Forskningskompetence kan være målet, ikke en bivirkning. I et seks uger langt AI-understøttet program med 105 kemilærere forbedredes hver målt dimension fra præ- til posttest (Cohens dz = 0,47 til 0,63), og den største ændring var forskningskompetence, som steg fra 3,50 (SD = 0,88) til 4,16 (SD = 0,52; dz = 0,63) ([[ussenbay-chemistry-teachers-ai-professional-development-2026|Ussenbay et al. (2026)]]). Underviserne skiftede fra at beskrive AI som et søge- og skriveværktøj til at beskrive det som støtte til forskningsplanlægning og datainformerede beslutninger. Designet var et enkeltgruppe-præ-post-studie, så behandl gevinsten som programevidens frem for en kausal effekt; det, den tilføjer, er en konkret måde at gøre forskerrollen til en del af samme kompetenceudviklingscyklus.
-
 
 Den reneste sammenligning her er [[faculty-development-centers-genai-training-optimization-2026|Bi m.fl. (2026)]], som spurgte 568 undervisere på fem universiteter og kørte et kvasi-eksperiment med 160 af dem. Begge arme fik fire workshops af 90 minutter over på hinanden følgende uger, med identisk kontakttid, platform og facilitatorstøtte. Indholdet var forskelligt. Den ene arm fik konventionel GenAI-kompetenceudvikling, den anden en struktureret cyklus af promptformulering, gennemgang af output, revision af kursusmateriale og skriftlig refleksion mod en skabelon med syv komponenter, der dækkede mål, opgavebegrænsninger, bedømmelseskriterier, verifikation, åbenhed og risikostyring.
 

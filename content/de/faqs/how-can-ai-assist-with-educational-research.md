@@ -42,7 +42,7 @@ Die kurze Antwort für dieses Treffen: KI kann die Suche, einen ersten Screening
 
 **2.** Setzen Sie die Automatisierung beim Screening ein. Lassen Sie Datenextraktion, Abgleich und Synthese bei Menschen.
 
-**3.** Legen Sie Codebuch und Raster fest, bevor ein automatisierter Durchgang die Daten berührt.
+**3.** Legen Sie Codebuch und [[rubrics|Raster]] fest, bevor ein automatisierter Durchgang die Daten berührt.
 
 **4.** Entscheiden Sie, was Prüfung bedeutet und wer sie unterschreibt. Übereinstimmung zwischen einem Modell und einer kodierenden Person ist ein Ähnlichkeitsmaß, kein Qualitätsergebnis.
 
@@ -78,7 +78,7 @@ Der Prüfschritt braucht also einen Goldstandard, der weder die Ausgabe des Mode
 
 ## Suchen Sie schnell, prüfen Sie dann jede Quelle selbst
 
-Generative Suche fasst zusammen, empfiehlt, synthetisiert und dialogisiert, was die ältere Anordnung verunsichert, in der das System findet und die Leserin interpretiert ([[genai-academic-search-workshop]]). Behandeln Sie sie als Entdeckungswerkzeug. Der Workshop-Bericht enthält zwei Warnungen: Die Fähigkeit ist ungleich, wobei viel zitierte Forschende mit etwa doppelter Rate rekonstruiert wurden wie weniger zitierte Peers, und eine [[librarians|Bibliothekarin]] beschrieb eine Vertrauenslücke, in der Studierende generativer Suche zu sehr vertrauten, während Lehrende ihr misstrauten.
+Generative Suche fasst zusammen, empfiehlt, synthetisiert und dialogisiert, was die ältere Anordnung verunsichert, in der das System findet und die Leserin interpretiert ([[genai-academic-search-workshop|Liu, 2026]]). Behandeln Sie sie als Entdeckungswerkzeug. Der Workshop-Bericht enthält zwei Warnungen: Die Fähigkeit ist ungleich, wobei viel zitierte Forschende mit etwa doppelter Rate rekonstruiert wurden wie weniger zitierte Peers, und eine [[librarians|Bibliothekarin]] beschrieb eine Vertrauenslücke, in der Studierende generativer Suche zu sehr vertrauten, während Lehrende ihr misstrauten.
 
 Die Referenzprüfung ist der Punkt, an dem das nicht verhandelbar wird, und die Fehler ballen sich im Autorenfeld, dem Feld, das die Anerkennung trägt. [[citation-errors-hallucinations-computing-education-2026|Denny et al. (2026)]] prüften 723.930 Publikationen und 15.872.533 Referenzen und verifizierten 30 erfundene Referenzen in 14 informatischen Bildungsarbeiten, alle aus 2025 und 2026. 17 der 30 waren Hybride: ein echter Titel, verbunden mit erfundenen oder falschen Autorinnen und Autoren. Die verifizierte Zahl bei einem technischen Symposium stieg von 3 im Jahr 2025 auf 17 im Jahr 2026, in 2.3% der Verfahrensbeiträge dieses Jahres. Ihre Summe ist eine bewusste Untergrenze, und automatisierte Prüfer erben die Fehler der Metadaten, die sie als Wahrheit behandeln. Prüfen Sie zuerst die Autorinnen und Autoren.
 
@@ -86,7 +86,7 @@ Die Referenzprüfung ist der Punkt, an dem das nicht verhandelbar wird, und die 
 
 Automatisierte Messfunktionen können präzise und prädiktiv wirken und dabei undurchsichtig bleiben. [[ai-methodologies-science-education-research-2026|Martin et al.]] rahmen das mit Changs nomischem Messproblem: Eine Größe zu messen verlangt ein Gesetz, das sie auf etwas Beobachtbares bezieht, und dieses Gesetz lässt sich nicht prüfen, ohne die Größe bereits zu kennen. KI-abgeleitete Messfunktionen entstehen aus Trainingsdaten und Optimierung und nicht aus der Forscherin, deshalb ist Arbeit an [[explainable-ai|Erklärbarkeit]] wichtig, um zu zeigen, ob ein Modell semantisches Verstehen verfolgt oder nur Schlüsselwörter.
 
-Der Fehler ist konkret. In [[zhang-platform-scores-miss-ai-teaching-agents-2026|einer Evaluation von acht KI-Lehragenten]] landete der Agent, der nach dem eigenen Score der Plattform Dritter war, auf einem expertenvalidierten Raster auf dem letzten Platz. Mensch-Maschine-Uneinigkeit ist systematisch und nicht zufällig, und die Operationalisierung des Rasters ist oft wichtiger als die Kunstfertigkeit des Prompts ([[machines-misread-pedagogical-quality|Tseng et al., 2026]]). Bevor ein automatisierter Score Ihr Instrument wird, validieren Sie ihn gegen ein Maß, das an die Fähigkeit gebunden ist, die Sie untersuchen wollen. Zu den Maßen selbst siehe [[evaluating-ai-interventions-methods]].
+Der Fehler ist konkret. In [[zhang-platform-scores-miss-ai-teaching-agents-2026|einer Evaluation von acht KI-Lehragenten]] landete der Agent, der nach dem eigenen Score der Plattform Dritter war, auf einem expertenvalidierten Raster auf dem letzten Platz. Mensch-Maschine-Uneinigkeit ist systematisch und nicht zufällig, und die Operationalisierung des Rasters ist oft wichtiger als die Kunstfertigkeit des Prompts ([[machines-misread-pedagogical-quality|Tseng et al., 2026]]). Bevor ein automatisierter Score Ihr Instrument wird, validieren Sie ihn gegen ein Maß, das an die Fähigkeit gebunden ist, die Sie untersuchen wollen. Zu den Maßen selbst siehe [[evaluating-ai-interventions-methods|Welche Maße]].
 
 ## Schreiben Sie den Methodenteil so, dass eine außenstehende Person ihn prüfen kann
 
@@ -110,7 +110,7 @@ Legen Sie Ihre Kriterien vorab fest und halten Sie sie sichtbar. Eine kleine lok
 
 Berichten Sie die Rolle der KI, die Prüfung, die Sie vorgenommen haben, und die Grenzen eines Designs mit einem einzigen Kurs und einer einzigen Forscherin. Ein Bericht über einen Arbeitsablauf ist kein Wirksamkeitsergebnis.
 
-Behandeln Sie die Simulation einer Kohorte als fortgeschrittene Option und nicht als Standard. Simulierte Lernende decken tendenziell den einfachsten Quadranten realen Studierendenverhaltens ab und werden nach der Nutzung selten validiert ([[simulating-students|simulierende Studierende]]). Lesen Sie [[making-simulated-students-behave-like-learners]], bevor Sie dem Urteil eines [[simulation|Simulators]] vertrauen.
+Behandeln Sie die Simulation einer Kohorte als fortgeschrittene Option und nicht als Standard. Simulierte Lernende decken tendenziell den einfachsten Quadranten realen Studierendenverhaltens ab und werden nach der Nutzung selten validiert ([[simulating-students|simulierende Studierende]]). Lesen Sie [[making-simulated-students-behave-like-learners|Wie bringen wir einen simulierten Studenten dazu, sich wie ein echter Lernender zu verhalten?]], bevor Sie dem Urteil eines [[simulation|Simulators]] vertrauen.
 
 ## Was Forschende hier falsch machen
 
@@ -132,7 +132,7 @@ KI nimmt Arbeit aus dem Projekt. Die 115-tägige Fallstudie fand einen wachsende
 
 **„Wir können ein proprietäres Modell nicht prüfen, also gibt es nichts zu berichten."** PRISMA-LLM verlangt die Offenlegung der Implementierung als eine von der Evaluationstiefe getrennte Stufe. System, Version, Prompts, was Menschen geprüft haben und wo es versagt hat — all das ist auch für ein geschlossenes Modell berichtbar.
 
-**„Die Ethikkommission wird das nie genehmigen."** Der Modellzugang war in 84.1% der untersuchten Arbeiten proprietär, was heißt, dass studentische Texte in der Regel Ihre Institution verlassen. Erheben Sie nur, was der Bildungszweck braucht, prüfen Sie, ob Lernendendaten die Modelle des Anbieters trainieren, und bevorzugen Sie lokale oder synthetische Daten, wo die Sensibilität hoch ist. [[equity-ethics-pedagogical-safety-research]] behandelt die Pflichten vollständig.
+**„Die Ethikkommission wird das nie genehmigen."** Der Modellzugang war in 84.1% der untersuchten Arbeiten proprietär, was heißt, dass studentische Texte in der Regel Ihre Institution verlassen. Erheben Sie nur, was der Bildungszweck braucht, prüfen Sie, ob Lernendendaten die Modelle des Anbieters trainieren, und bevorzugen Sie lokale oder synthetische Daten, wo die Sensibilität hoch ist. [[equity-ethics-pedagogical-safety-research|Wie sollte Forschung zu KI in der Bildung Gerechtigkeit, Barrierefreiheit, Datenschutz, Ethik]] behandelt die Pflichten vollständig.
 
 **„Das wird langsamer sein als es von Hand zu machen."** Bei einem kleinen Projekt ist es das oft. Das Argument dafür ruht auf dem Umfang bei Skalierung, und das Argument gegen Übertreibung ruht auf demselben 115-Tage-Bericht.
 
@@ -150,4 +150,4 @@ KI nimmt Arbeit aus dem Projekt. Die 115-tägige Fallstudie fand einen wachsende
 
 ## Wohin als Nächstes
 
-Die begleitenden Fragen sind [[evaluating-ai-interventions-methods]] dazu, wie man eine Intervention misst, [[reporting-interpreting-aied-research]] zum Berichten des Systems und der eigenen KI-Nutzung und [[research-gaps-aied]] dazu, wo die Literatur dünn ist. [[equity-ethics-pedagogical-safety-research]] behandelt studentische Daten, und [[ai-assisted-educational-research|KI-gestützte Bildungsforschung]] ist die vollständige Konzeptseite hinter dieser.
+Die begleitenden Fragen sind [[evaluating-ai-interventions-methods|Welche Maße]] dazu, wie man eine Intervention misst, [[reporting-interpreting-aied-research|Was sind Best Practices für das Berichten]] zum Berichten des Systems und der eigenen KI-Nutzung und [[research-gaps-aied|Was sind bemerkenswerte Lücken in der Forschungsliteratur zu KI in der Bildung?]] dazu, wo die Literatur dünn ist. [[equity-ethics-pedagogical-safety-research|Wie sollte Forschung zu KI in der Bildung Gerechtigkeit, Barrierefreiheit, Datenschutz, Ethik]] behandelt studentische Daten, und [[ai-assisted-educational-research|KI-gestützte Bildungsforschung]] ist die vollständige Konzeptseite hinter dieser.

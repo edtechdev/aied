@@ -24,7 +24,7 @@ ai_assist:
 
 En leverandørdemo varer fyrre minutter. Agenten læser pensum, skriver kladde til næste uges quiz, markerer tre studerende, der ikke har åbnet læsestoffet, og tilbyder at sende dem en mail. Din prorektor vil have en beslutning om licens inden månedens udgang.
 
-En [[agentic-ai|agent]] planlægger, kalder værktøjer, holder kontekst, deler arbejdet i delopgaver og tilpasser sig hen over flere ture, og det er mere, end en [[conversational-ai|chatbot]] gør. De roller på studentsiden og på undervisersiden, som det åbner for, er reelle. Evidensen viser ikke, at mere autonomi giver mere læring: i den ene direkte sammenligning her stod en agent og en chatbot lige. Læg autonomien der, hvor et menneske kontrollerer outputtet, behold planlægningen hos den lærende, og mål undervisningskvaliteten op imod jeres egen rubric.
+En [[agentic-ai|agent]] planlægger, kalder værktøjer, holder kontekst, deler arbejdet i delopgaver og tilpasser sig hen over flere ture, og det er mere, end en [[conversational-ai|chatbot]] gør. De roller på studentsiden og på undervisersiden, som det åbner for, er reelle. Evidensen viser ikke, at mere autonomi giver mere læring: i den ene direkte sammenligning her stod en agent og en chatbot lige. Læg autonomien der, hvor et menneske kontrollerer outputtet, behold planlægningen hos den lærende, og mål undervisningskvaliteten op imod jeres egen [[rubrics|rubric]].
 
 ## Den korte version
 
@@ -100,4 +100,4 @@ Adgang lukker ligestillingsgabet. Ulige adgang til kapable agentiske systemer ka
 
 ## Hvor du kan gå videre
 
-[[developing-ai-tutor]] dækker opbygningen på studentsiden fra mål til hjælpetrappe, og [[evaluating-ai-interventions-methods]] dækker, om det virkede. [[intelligent-tutoring]] og [[ai-literacy]] leverer det designvokabular, denne side forudsætter.
+[[developing-ai-tutor|Hvad er god praksis for at udvikle en effektiv AI-vejleder?]] dækker opbygningen på studentsiden fra mål til hjælpetrappe, og [[evaluating-ai-interventions-methods|hvilke mål og forskningsmetoder kan en underviser bruge til at evaluere AI-relaterede interventioner?]] dækker, om det virkede. [[intelligent-tutoring]] og [[ai-literacy|AI-kompetence]] leverer det designvokabular, denne side forudsætter.

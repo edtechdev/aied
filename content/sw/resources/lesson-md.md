@@ -34,7 +34,7 @@ connected_concepts: [learning-design, open-source, online-teaching-and-learning,
 
 ## Unaweza kufanya nini nayo
 
-Andika somo katika kihariri chochote cha maandishi na kuingiza katika zana yoyote inayounga mkono muundo huo, bila kunakili na kubandika na kuweka umbizo upya. Vipengele vya mwingiliano — vihakiki vya maarifa vya chaguo nyingi vyenye vikomo vya majaribio na maoni ya kiwango cha jibu — huelezewa kama sifa rahisi badala ya GUI. Faili ya ASSESSMENT.md inayoshirikiana katika mzizi wa kifurushi inakuwa [[assessment]] ya kozi iliyopimwa. Mradi huu pia hutuma ujuzi wa `lesson-md` unaomfundisha Claude, Codex au [[agentic-ai|wakala]] mwingine muundo huo, hivyo kuelezea kozi kwa lugha ya kawaida kunarudisha masomo, tathmini na kifurushi kamili.
+Andika somo katika kihariri chochote cha maandishi na kuingiza katika zana yoyote inayounga mkono muundo huo, bila kunakili na kubandika na kuweka umbizo upya. Vipengele vya mwingiliano — vihakiki vya maarifa vya chaguo nyingi vyenye vikomo vya majaribio na maoni ya kiwango cha jibu — huelezewa kama sifa rahisi badala ya GUI. Faili ya ASSESSMENT.md inayoshirikiana katika mzizi wa kifurushi inakuwa [[assessment|tathmini]] ya kozi iliyopimwa. Mradi huu pia hutuma ujuzi wa `lesson-md` unaomfundisha Claude, Codex au [[agentic-ai|wakala]] mwingine muundo huo, hivyo kuelezea kozi kwa lugha ya kawaida kunarudisha masomo, tathmini na kifurushi kamili.
 
 ## Ni kwa nani
 

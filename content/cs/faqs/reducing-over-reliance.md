@@ -2,6 +2,7 @@
 title: "Jak zabránit tomu, aby studenti nadměrně spoléhali na AI?"
 created: "2026-09-16T15:58:20-04:00"
 connected_faqs: [study-with-ai, verify-ai-output, asynchronous-online-courses-ai, ai-disabled-neurodivergent-learners]
+connected_podcasts: [design-dont-detect]
 weight: 80
 type: faq
 foundations: [cognitive-offloading, reducing-ai-misuse]
@@ -11,9 +12,9 @@ ethics: [trust-calibration]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers]
 level: [higher ed, secondary, k 12]
-updated: "2026-11-15T16:29:40-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 translation_of: faqs/reducing-over-reliance
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-27T18:15:00-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
@@ -125,6 +126,16 @@ Zpětná vazba, která míří na stabilní přesvědčení, funguje před zač�
 
 Formulace podnětu je méně důležitá než jeho pozice. Před celkem se ptejte, co student očekává jako těžké a proč. Během něj se ptejte, na kterém kroku uvízl a co už zkusil. Reflexe na konci projektu většinou zaznamenává, co se stalo, a proto mění tak málo. Uchovejte předpověď na stejné stránce jako práci, aby srovnání na konci nic nestálo na zakládání.
 
+## Dokážou se studenti naučit ji rozpoznat?
+
+Ano, s výhradou, která je důležitá pro plánování. Studenti se mohou naučit všímat si, kdy za ně nástroj myslí, ale dovednost přichází z praxe v posuzování výstupu proti standardu, ne z častějšího používání nástroje. Student, kterému nikdy nebyla dána kritéria dobré odpovědi, nemá s čím odpověď modelu srovnat. [[yu-verification-without-criteria-2026|Yu a kolegové (2026)]] nazývají výsledek ověřováním bez kritérií.
+
+Jejich přehled 65 studií našel monitorování a hodnocení téměř v každé studii a žádnou studii, která by studenty učila kritéria, podle nichž se má výstup AI posuzovat. Intervence vyvolávaly pauzy a vysvětlování, což může vytvořit zdání reflexe bez standardu, proti němuž by se dalo reflektovat. Praktickým důsledkem je stanovit kritéria před prvním dotazem a potom požádat studenta, aby je na výstup použil.
+
+Důkazy o školení jsou slibné a nepřímé. [[ai-literacy-evidence|Intervence v gramotnosti v oblasti AI]] přinášejí větší zisky, když sedí uvnitř oborové úlohy a běží víckrát, a pětistupňové kontinuum je založené na praxi, ne validované. [[suazo-cognitive-offloading-critical-autonomy-review-2026|Suazo a kolegové (2026)]] zjistili, že pedagogika a návrh hodnocení zprostředkovávají výsledek víc než technologie. Žádná studie zde netestuje, zda si studenti rozpoznání přenesou do úlohy bez pomoci o týdny později. Berte to jako naučitelnou rutinu s měřitelnou sázkou: jedna věta s kritérii před dotazem, jedna kontrola po výstupu a srovnání bez pomoci, které ukáže, zda se mezera zužuje.
+
+Studentská verze té rutiny je v [[study-with-ai|studiu s AI]].
+
 ## Počítejte s tím, že riziko se shlukuje
 
 [[lodge-loble-cognitive-offloading-2026|Lodge a Loble (2026)]] lokalizují riziko v předchozích znalostech a seberegulaci a mluví o **metakognitivní [[equity-in-ai-education|mezeře v rovnosti]]**: dobré používání AI vyžaduje zdroje, které nováčkům chybí, takže studenti, kteří praxi potřebují nejvíc, nejpravděpodobněji delegují samotné učení. Uvádějí, že 80 % australských studentů už AI používá a že to dělají dvě třetiny učitelů na začátku sekundárního vzdělávání (OECD 2025).
@@ -169,7 +180,7 @@ Zůstává vám rozumná sázka, uzavřená levně. Změňte jedno zadání, uch
 
 **„Neobstojí slabší studenti v kontrole bez pomoci?“** Někdy neobstojí a ten výsledek je informace, ne rozsudek. Kontrola bez nástroje, kterou velká část třídy nezvládne, říká, že výkon nesla praxe, což jste potřebovali vědět. Važte ji jako důkaz, doučte, co odhalí, a nabídněte druhý pokus na paralelním úkolu. Žádná studie zde netestuje, zda doučení po nezvládnuté kontrole bez pomoci učení obnoví, takže ta část je váš odborný úsudek.
 
-**„Někteří moji studenti používají AI jako poctivý scaffolding. Mám jim v tom bránit?“** Ne. Student, který si přečte nápovědu, zkusí krok a zkontroluje výsledek, dělá duplikativní odklánění, které přežije odebrání nástroje. Chcete úkol, který toto použití udrží dostupné a exekutivní verzi udělá méně odměňující, což je věc toho, co úkol sbírá a co rubrika odměňuje.
+**„Někteří moji studenti používají AI jako poctivý scaffolding. Mám jim v tom bránit?“** Ne. Student, který si přečte nápovědu, zkusí krok a zkontroluje výsledek, dělá duplikativní odklánění, které přežije odebrání nástroje. Chcete úkol, který toto použití udrží dostupné a exekutivní verzi udělá méně odměňující, což je věc toho, co úkol sbírá a co [[rubrics|rubrika]] odměňuje.
 
 **„Důkazy jsou slabé, tak proč něco měnit?“** Slabé jsou na konkrétních místech, která výše uvedené meze pojmenovávají. Co je napříč studiemi konzistentní, je směr: umístění, viditelná kontrola a měření bez pomoci. Jedno změněné zadání s uchovaným výsledkem bez asistence je dost malá sázka na to, aby se na tom základě dala uzavřít.
 

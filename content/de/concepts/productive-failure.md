@@ -50,7 +50,7 @@ Lernende erzeugen Lösungen ohne kognitive Unterstützung, stützen sich auf Vor
 - **Bereitet Lernende darauf vor, aus Anweisung zu lernen** — sie wissen, was sie nicht wissen, und können neues Material mit ihren Versuchen verbinden.
 - **Verbessert Wissenstransfer und dauerhafte Fertigkeiten** ([[critical-thinking|kritisches Denken]], Resilienz, Kommunikation), verringert die Angst vor Fehlern, und fördert positive Einstellungen zum Lernen.
 
-Das PF-Rahmenwerk ist durch verwandte Designs erweitert worden, darunter **stellvertretendes Scheitern**, **Lösungsvielfalt** und **adaptive Anleitung** (Braas et al., 2025; Brand et al., 2025). Fälle können den gemeinsamen Problemraum für diesen ersten Versuch liefern, obwohl die fallbasierte Evidenzbasis diese Kombination noch nicht direkt getestet hat ([[case-based-learning]]).
+Das PF-Rahmenwerk ist durch verwandte Designs erweitert worden, darunter **stellvertretendes Scheitern**, **Lösungsvielfalt** und **adaptive Anleitung** (Braas et al., 2025; Brand et al., 2025). Fälle können den gemeinsamen Problemraum für diesen ersten Versuch liefern, obwohl die fallbasierte Evidenzbasis diese Kombination noch nicht direkt getestet hat ([[case-based-learning|Fallbasiertes Lernen]]).
 
 ## Aus Fehlern lernen und aus Irrtümern lernen
 

@@ -33,7 +33,7 @@ connected_articles: [ai-elementary-language-education-review-2026, guo-ai-litera
 
 ## Introdução
 
-A educação primária abrange aproximadamente dos cinco aos onze anos, quando as crianças aprendem a decodificar texto, raciocinar com números e trabalhar em uma sala com um único adulto. A IA chega a essa faixa por meio de softwares de prática que se ajustam às respostas da criança, ferramentas voltadas ao professor que redigem planos e [[feedback]], e [[conversational-ai|agentes conversacionais]] a quem as crianças se dirigem diretamente. O terceiro tem a evidência mais fraca e a exposição mais direta.
+A educação primária abrange aproximadamente dos cinco aos onze anos, quando as crianças aprendem a decodificar texto, raciocinar com números e trabalhar em uma sala com um único adulto. A IA chega a essa faixa por meio de softwares de prática que se ajustam às respostas da criança, ferramentas voltadas ao professor que redigem planos e [[feedback|retroalimentação]], e [[conversational-ai|agentes conversacionais]] a quem as crianças se dirigem diretamente. O terceiro tem a evidência mais fraca e a exposição mais direta.
 
 As crianças têm habilidades limitadas de teclado, [[metacognition|metacognição]] em desenvolvimento e uma forte tendência a tratar um sistema fluente como uma pessoa que sabe. As salas de aula têm menos dispositivos que crianças, de modo que a unidade realista é uma estação, uma tela compartilhada ou um fluxo de trabalho mediado pelo professor, e não um tutor por aluno. Os adultos também carregam uma responsabilidade legal e desenvolvimental que nenhum contrato com fornecedor transfere.
 
@@ -65,7 +65,7 @@ O sistema nunca é o tratamento inteiro. Um professor decide quem o usa, por qua
 
 - **O feedback adaptativo superou orientações genéricas bem-feitas.** Em um experimento pré-registrado intra-sujeitos, 155 alunos alemães do 5º e 6º anos revisaram seis planos curtos, três com feedback de LLM sobre o próprio texto e três com orientações escritas por especialistas, pareadas em estrutura, tom e extensão. A mediana da qualidade dos planos subiu de 2 para 3 com a orientação genérica e de 2 para 5 com o feedback adaptativo ([[ai-feedback-adaptivity-children-plans-2026|Sukjaitham et al., 2026]]).
 
-- **Um programa de escrita com [[generative-ai|GenAI]] de nove semanas moveu o afeto, não a profundidade.** Com 301 estudantes do 5º e 6º anos do leste da China designados por turma, o programa elevou o self ideal de escrita em segunda língua e a buoyancy acadêmica e melhorou o uso da língua. Não moveu a mentalidade de crescimento, o engajamento cognitivo ou metacognitivo, nem a organização, e os efeitos foram pequenos: η² parcial de 0,030 para [[motivation]] e 0,014 para o uso da língua ([[genai-writing-program-primary-l2-motivation-engagement|Lu et al., 2026]]).
+- **Um programa de escrita com [[generative-ai|GenAI]] de nove semanas moveu o afeto, não a profundidade.** Com 301 estudantes do 5º e 6º anos do leste da China designados por turma, o programa elevou o self ideal de escrita em segunda língua e a buoyancy acadêmica e melhorou o uso da língua. Não moveu a mentalidade de crescimento, o engajamento cognitivo ou metacognitivo, nem a organização, e os efeitos foram pequenos: η² parcial de 0,030 para [[motivation|motivação]] e 0,014 para o uso da língua ([[genai-writing-program-primary-l2-motivation-engagement|Lu et al., 2026]]).
 
 O feedback contingente sobre a tentativa da própria criança faz um trabalho que a orientação genérica não consegue, e o ganho cresce quando um adulto retoma o que o feedback levantou.
 
@@ -109,7 +109,7 @@ Um mapa sistemático da pesquisa em ciências nos anos iniciais chega ao mesmo p
 
 ## Conexões
 
-A educação primária está dentro do [[k-12]] e herda seus problemas de [[educational-policy-ai|política]] e de capacidade docente, mas as restrições desenvolvimentais são próprias. A literatura adjacente de [[early-childhood-elementary-ai-education|educação infantil]] cobre a pré-escola e os primeiros anos escolares, onde o brincar e o [[scaffolding]] do adulto dominam. A [[secondary-education|educação secundária]] começa por volta dos onze anos, onde departamentos por disciplina e [[summative-assessment|exames]] substituem a sala de aula de professor único.
+A educação primária está dentro do [[k-12]] e herda seus problemas de [[educational-policy-ai|política]] e de capacidade docente, mas as restrições desenvolvimentais são próprias. A literatura adjacente de [[early-childhood-elementary-ai-education|educação infantil]] cobre a pré-escola e os primeiros anos escolares, onde o brincar e o [[scaffolding|andaime]] do adulto dominam. A [[secondary-education|educação secundária]] começa por volta dos onze anos, onde departamentos por disciplina e [[summative-assessment|exames]] substituem a sala de aula de professor único.
 
 ## Implicações para a prática
 

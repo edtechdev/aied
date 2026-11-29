@@ -42,17 +42,17 @@ connected_articles: [genai-medical-education-transformation-review-2026, packard
 
 一件打磨光洁的成品，过去是作者理解了这项工作的合理证据。[[generative-ai|生成式 AI]] 打破了这一推断，因此回应之道是重新设计那些让推理变得可见的情境，而不是去监管成品本身。
 
-- **研究会议可以被设计成暴露推理的场域。** Prunuske 与 Adams-Phillips 为实验室会议提出三个窗口：[[metacognition|元认知]]校准、概念解释与协作意义建构，每个窗口都配有诊断性问题。他们的示例案例是一份从未见过培养箱日志的 AI 摘要，以及一位保持沉默的技术员。这是一篇没有任何数据的观点文章（[[prunuske-cognitive-windows-research-meetings-2026]]）。
+- **研究会议可以被设计成暴露推理的场域。** Prunuske 与 Adams-Phillips 为实验室会议提出三个窗口：[[metacognition|元认知]]校准、概念解释与协作意义建构，每个窗口都配有诊断性问题。他们的示例案例是一份从未见过培养箱日志的 AI 摘要，以及一位保持沉默的技术员。这是一篇没有任何数据的观点文章（[[prunuske-cognitive-windows-research-meetings-2026|Prunuske and Adams-Phillips (2026)]]）。
 
-- **披露记录的是使用，并不确立担保。** Mirończuk 把例行委托与[[cognitive-offloading|认知委托]]区分开来：后者的产出会决定哪些主张或方法算数。约 70% 被分析的期刊设有 [[educational-policy-ai|AI 政策]]，然而自 2023 年以来，明确披露只出现在约 0.1% 的出版物中（[[authorial-warrant-ai-supported-scholarship-2026]]）。
+- **披露记录的是使用，并不确立担保。** Mirończuk 把例行委托与[[cognitive-offloading|认知委托]]区分开来：后者的产出会决定哪些主张或方法算数。约 70% 被分析的期刊设有 [[educational-policy-ai|AI 政策]]，然而自 2023 年以来，明确披露只出现在约 0.1% 的出版物中（[[authorial-warrant-ai-supported-scholarship-2026|Mirończuk (2026)]]）。
 
-- **所有权可以与产品质量分开评估。** Rothwell 把产品质量、来源、已展示的能力，以及作为变化的学习区分开来，随后以八项指标界定认知所有权。他的相互评价做法是：学生先评，[[teacher-role|教师]]独立评，分歧本身成为探究的对象（[[assessing-learning-when-ai-produces-product-2026]]）。
+- **所有权可以与产品质量分开评估。** Rothwell 把产品质量、来源、已展示的能力，以及作为变化的学习区分开来，随后以八项指标界定认知所有权。他的相互评价做法是：学生先评，[[teacher-role|教师]]独立评，分歧本身成为探究的对象（[[assessing-learning-when-ai-produces-product-2026|Rothwell (2026)]]）。
 
-- **过程证据的规模化在采集环节，而不在解释环节。** 一个为期 13 周的研究生[[engineering-education|工程]]单元在 17 个团队、87 名学生中运行了六条证据渠道。采集基本自动化；渠道之间的关联仍靠人工，而在八分钟演示后提一个两分钟的问题，产生的是团队层面的解释而非个人层面的解释（[[shakiba-ai-engineering-competence-assessment-2026]]）。
+- **过程证据的规模化在采集环节，而不在解释环节。** 一个为期 13 周的研究生[[engineering-education|工程]]单元在 17 个团队、87 名学生中运行了六条证据渠道。采集基本自动化；渠道之间的关联仍靠人工，而在八分钟演示后提一个两分钟的问题，产生的是团队层面的解释而非个人层面的解释（[[shakiba-ai-engineering-competence-assessment-2026|Shakiba (2026)]]）。
 
-- **轨迹能把“谁构思了文本”与“谁输入了文本”分开。** DraftTrace 比较了 81 名研究生 NLP 学生与 81 次 [[llm]] 生成、11 次复制键入的会话。课堂文本的 Flesch 易读性得分为 52.8，对照为 38.4；键入速度为每分钟 27.5 词，对照为 49 词；每 100 个字符有 12.5 次修改，对照为 2.7 次。只有在两种视图一起阅读时，复制键入才会暴露（[[drafttrace-ai-writing-analytics-2026]]）。
+- **轨迹能把“谁构思了文本”与“谁输入了文本”分开。** DraftTrace 比较了 81 名研究生 NLP 学生与 81 次 [[llm|大语言模型（LLM）]] 生成、11 次复制键入的会话。课堂文本的 Flesch 易读性得分为 52.8，对照为 38.4；键入速度为每分钟 27.5 词，对照为 49 词；每 100 个字符有 12.5 次修改，对照为 2.7 次。只有在两种视图一起阅读时，复制键入才会暴露（[[drafttrace-ai-writing-analytics-2026|Chandarana (2026)]]）。
 
-- **招聘信号已经在减弱。** Pal 与 Park 建模了申请者选择学得多深、招聘者选择要求何种证据的情形。当没有人深入学习时，一次通过的面试不携带任何信息，因而被忽略，于是看重理解并不创造获取理解的激励。他们给出的回应示例是：加重[[oral-assessment|口头答辩]]的权重、粉笔演讲，以及限制预印本（[[academic-effort-hiring-game-theory-ai-2026]]）。
+- **招聘信号已经在减弱。** Pal 与 Park 建模了申请者选择学得多深、招聘者选择要求何种证据的情形。当没有人深入学习时，一次通过的面试不携带任何信息，因而被忽略，于是看重理解并不创造获取理解的激励。他们给出的回应示例是：加重[[oral-assessment|口头答辩]]的权重、粉笔演讲，以及限制预印本（[[academic-effort-hiring-game-theory-ai-2026|Pal and Park (2026)]]）。
 
 ## 导师指导关系承载着什么
 
@@ -68,13 +68,13 @@ connected_articles: [genai-medical-education-transformation-review-2026, packard
 
 专业学位承载了研究生层次的大部分证据，且按学科组织。AI 在有边界、可核查的任务上表现良好，在认证所关心的那种推理上则较差。
 
-- **决策支持对经验最少的判读者帮助最大。** 15 名病理科住院医师先无辅助阅读 186 张前列腺活检切片，随后在 AI 标注辅助下阅读。准确性对经验较少的住院医师从 62.3% 升至 75.1%，对经验丰富者从 77.9% 升至 83.0%。AI 纠正了 39% 的无辅助错误，并颠覆了 3.9% 的正确诊断；该研究测量的是辅助表现，而非学习（[[zhu-ai-digital-pathology-residents-2026]]）。
+- **决策支持对经验最少的判读者帮助最大。** 15 名病理科住院医师先无辅助阅读 186 张前列腺活检切片，随后在 AI 标注辅助下阅读。准确性对经验较少的住院医师从 62.3% 升至 75.1%，对经验丰富者从 77.9% 升至 83.0%。AI 纠正了 39% 的无辅助错误，并颠覆了 3.9% 的正确诊断；该研究测量的是辅助表现，而非学习（[[zhu-ai-digital-pathology-residents-2026|Zhu (2026)]]）。
 
-- **模拟病人扩展的是可及性，而非已被证明的技能。** SOPHIE 2.0 通过浏览器中的虚拟形象与 LLM 评判者提供 24 个临床情景。该评判者相对人类共识的 Pearson 相关为 0.759、ICC 为 0.746，59 名参与者中 92% 觉得它有吸引力；由于没有对照条件，分数上升不能归因于训练（[[sophie-clinical-communication-ai-assessment-2026]]）。
+- **模拟病人扩展的是可及性，而非已被证明的技能。** SOPHIE 2.0 通过浏览器中的虚拟形象与 LLM 评判者提供 24 个临床情景。该评判者相对人类共识的 Pearson 相关为 0.759、ICC 为 0.746，59 名参与者中 92% 觉得它有吸引力；由于没有对照条件，分数上升不能归因于训练（[[sophie-clinical-communication-ai-assessment-2026|Hasan (2026)]]）。
 
-- **取代引导者能保住分数，却以过程为代价。** 在一门为期四周的药理学课程中，136 名二年级医学生在引导者主导与 AI 主导的[[problem-based-learning|问题导向学习]]中，多项选择题成绩提升相同（p = 0.474）。引导者主导的小组在批判性思维上得分更高，14.75 对 13.09（p < 0.001），在小组评分量表上也更高，26.51 对 24.74（p = 0.035）（[[facilitator-vs-ai-mediated-pbl-pharmacology-2026]]）。
+- **取代引导者能保住分数，却以过程为代价。** 在一门为期四周的药理学课程中，136 名二年级医学生在引导者主导与 AI 主导的[[problem-based-learning|问题导向学习]]中，多项选择题成绩提升相同（p = 0.474）。引导者主导的小组在批判性思维上得分更高，14.75 对 13.09（p < 0.001），在小组评分量表上也更高，26.51 对 24.74（p = 0.035）（[[facilitator-vs-ai-mediated-pbl-pharmacology-2026|Shetty and Rao (2026)]]）。
 
-- **临床训练研究尚未触及胜任力。** 一项关于咨询师教育的[[meta-analysis-systematic-review|范围综述]]找到 14 份文献，全部在 2023 年之后，且以模拟来访者为主。没有一项测量胜任力，没有一项测试危机情景，且除非提示中指定文化，默认人格设定在文化上是中性的（[[van-patten-freeman-rath-ai-counselor-education-scoping-2026]]）。
+- **临床训练研究尚未触及胜任力。** 一项关于咨询师教育的[[meta-analysis-systematic-review|范围综述]]找到 14 份文献，全部在 2023 年之后，且以模拟来访者为主。没有一项测量胜任力，没有一项测试危机情景，且除非提示中指定文化，默认人格设定在文化上是中性的（[[van-patten-freeman-rath-ai-counselor-education-scoping-2026|Rath (2026)]]）。
 
 相邻领域也显现同样的稀薄：[[medical-education|医学教育]]增加了 153 份报告，其中 13 份带有后续信号；法医学有 21 项研究，三项带教育证据，且没有一项以法医学生为对象。
 
@@ -82,7 +82,7 @@ connected_articles: [genai-medical-education-transformation-review-2026, packard
 
 ## 招生与评估诚信
 
-招生文书是 AI [[writing-education|写作]]遇上带数字的决定的地方。在六个招生周期中，一所美国公共政策硕士项目收到 7,462 份申请，提交至少一篇被判定为主要由 AI 撰写的文书的申请者比例，从 2023 年的 21.8% 升至 2024 年的 45.1%、2025 年的 56.1%，其中国际申请者达到 69.3%，而本国申请者为 38.6%。每篇被标记的文书与低 1.5 个百分点的录取概率相关联，一旦把文书质量固定住，这一差距升至 2.6 个百分点。该项目并未做任何筛查；五名招生官以 AUC 0.70 识别出 AI 写作，并对他们认为是 AI 生成的内容评分更低，因此惩罚经由判断而非经由执法产生（[[ai-written-admissions-essays-penalized-2026]]）。
+招生文书是 AI [[writing-education|写作]]遇上带数字的决定的地方。在六个招生周期中，一所美国公共政策硕士项目收到 7,462 份申请，提交至少一篇被判定为主要由 AI 撰写的文书的申请者比例，从 2023 年的 21.8% 升至 2024 年的 45.1%、2025 年的 56.1%，其中国际申请者达到 69.3%，而本国申请者为 38.6%。每篇被标记的文书与低 1.5 个百分点的录取概率相关联，一旦把文书质量固定住，这一差距升至 2.6 个百分点。该项目并未做任何筛查；五名招生官以 AUC 0.70 识别出 AI 写作，并对他们认为是 AI 生成的内容评分更低，因此惩罚经由判断而非经由执法产生（[[ai-written-admissions-essays-penalized-2026|Isley (2026)]]）。
 
 在项目内部，更有产出的回应是让过程可观察。一个研究生商科单元的五学期团队协作框架使用了与每个团队 30 分钟的会议、每人一份反思表，以及第九周的一场对话，让每位学生解释自己的贡献。它的分数增益是被测量的；它关于不端行为减少的主张只是断言，没有计数。一门面向在职教师的研究生研究方法课程以有记录的[[socratic-method|苏格拉底式对话]]取代禁令，在六个学期、约 440 名学生中达到 96% 的检查点完成率。
 
@@ -90,9 +90,9 @@ connected_articles: [genai-medical-education-transformation-review-2026, packard
 
 ## 就业能力与未来导师的 AI 素养
 
-就业能力文献大体上是一种承诺。一项对 46 份出版物的综合，通过认知投入、[[self-efficacy]]与[[career-development-and-readiness|职业适应力]]来组织从 AI 支持的学习到就业的路径，随后发现几乎一切被测量的东西都位于近端：投入、信心、感知到的就业能力。很少有研究真正测量就业（[[kong-ai-employability-cognitive-engagement-2026]]）。
+就业能力文献大体上是一种承诺。一项对 46 份出版物的综合，通过认知投入、[[self-efficacy|自我效能]]与[[career-development-and-readiness|职业适应力]]来组织从 AI 支持的学习到就业的路径，随后发现几乎一切被测量的东西都位于近端：投入、信心、感知到的就业能力。很少有研究真正测量就业（[[kong-ai-employability-cognitive-engagement-2026|Kong and Zhang (2026)]]）。
 
-素养构念的界定好于它的测量。Zhi、Yang 与 Huang 访谈了 14 位指导硕士与博士生的教授，推导出五个维度：从认知基础与操作技能，到[[critical-thinking|高阶思维]]、元认知反思与伦理责任。他们的 15 题量表对 308 名研究生做了拟合，但每个指标都只是单一的自陈条目（[[zhi-modeling-measuring-graduate-genai-literacy-2026]]）。
+素养构念的界定好于它的测量。Zhi、Yang 与 Huang 访谈了 14 位指导硕士与博士生的教授，推导出五个维度：从认知基础与操作技能，到[[critical-thinking|高阶思维]]、元认知反思与伦理责任。他们的 15 题量表对 308 名研究生做了拟合，但每个指标都只是单一的自陈条目（[[zhi-modeling-measuring-graduate-genai-literacy-2026|Zhi (2026)]]）。
 
 两项[[curriculum-design|课程]]发现对导师很重要。在 36 个美国健康 AI 项目中，按作者设定的标准，80.6% 教授[[ethics|伦理]]、22.2% 教授数据来源，且 76.1% 的具名授课者来自计算学科，来自社会科学或[[humanities-education|人文学科]]的仅占 3.3%。在中国 1,157 名研究生中，功能性 GenAI 依赖与更高的[[self-report-measures|自陈]]研究[[creativity|创造力]]相关（β = 0.457），远强于存在性依赖（β = 0.147），其中批判性思维承载了功能性路径约 85% 的效应。
 

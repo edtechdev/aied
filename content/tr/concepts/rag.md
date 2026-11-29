@@ -22,7 +22,7 @@ ai_assist:
     date: "2026-11-21"
     agent: hermes-agent
 connected_concepts: [llm, generative-ai, hallucination-risk, knowledge-graph, edtech-platform, intelligent-tutoring, llm-training-and-fine-tuning, pedagogical-safety, k-12, higher-ed, ai-technologies]
-connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedback-implementation-2026, roy-aila-lesson-planning-teacher-choices-2026, eduguard-safe-rag-llm-tutor, eduzone-llm-safety-k12, retrieval-augmented-tutoring-algorithm-kite, structrag-diagram-reasoning-ai-tutoring, book-level-synthetic-textbook-organization, veriforge-narrative-drafting-scaffolding-2026, pchl-he-framework-genai-content-creation-2026, algorag-rag-theoretical-cs-education-2026, course-specific-rag-help-seeking-higher-ed-2026, wiki-llm-indexing-ml-classes-2026, on-premises-rag-tutoring-business-education-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, ai-multifactorial-virology-lab-teaching-2026]
+connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedback-implementation-2026, roy-aila-lesson-planning-teacher-choices-2026, eduguard-safe-rag-llm-tutor, eduzone-llm-safety-k12, retrieval-augmented-tutoring-algorithm-kite, structrag-diagram-reasoning-ai-tutoring, book-level-synthetic-textbook-organization, veriforge-narrative-drafting-scaffolding-2026, pchl-he-framework-genai-content-creation-2026, algorag-rag-theoretical-cs-education-2026, course-specific-rag-help-seeking-higher-ed-2026, wiki-llm-indexing-ml-classes-2026, on-premises-rag-tutoring-business-education-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, ai-multifactorial-virology-lab-teaching-2026, henriksen-rucai-local-first-teaching-assistant-2026, yan-domain-grounded-heritage-chatbot-2026]
 ---
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
@@ -44,7 +44,7 @@ Bu örüntünün yerel bir çeşidi fizik öğretimi için belgelenmiştir. [[be
 ## RAG eğitimde nasıl kullanılır
 
 - **Notasyon farkındalıklı alana özgü alım:** [[algorag-rag-theoretical-cs-education-2026|AlgoRAG]], kuramsal [[cs-education|bilgisayar bilimi]] kursları için ders kitaplarını, 847 ders slaydını, 312 çözümlü alıştırma problemini, 156 işlenmiş kanıt şablonunu ve 89 karmaşıklık çalışma kağıdını indeksler; matematiksel varlık tanıma ve notasyon farkında yeniden sıralama ekler; 179 öğretmen yazımı sınav sorusunun tamamını 240 saniyelik bir zaman aşımı içinde (ortalama 38,0 saniye) yanıtladı, ancak BLEU-4 = 0,0000 ve 0,7620 rubrik puanı üretti; bu, hem mimarinin değerini hem onu değerlendirmek için kullanılan metriklerin sınırlarını gösterir.
-- **Sanrı azaltma:** [[eduguard-safe-rag-llm-tutor|EduGuard]] ve [[eduzone-llm-safety-k12|EduZone]], YZ özel ders asistanı yanıtlarını doğrulanmış eğitim içeriğine dayandırarak [[hallucination-risk]] riskini azaltmak için RAG kullanır.
+- **Sanrı azaltma:** [[eduguard-safe-rag-llm-tutor|EduGuard]] ve [[eduzone-llm-safety-k12|EduZone]], YZ özel ders asistanı yanıtlarını doğrulanmış eğitim içeriğine dayandırarak [[hallucination-risk|halüsinasyon riski]] riskini azaltmak için RAG kullanır.
 
 - **Yönlendirme bir kadran gibidir ve dayanaklılık tercihi kazanmaz.** [[levonian-safe-relevant-generative-chats-math-its-2025|Levonian ve ark. (2025)]], dokuz eğitimci ve tasarımcıya RAG ile yanıtlanan matematik sorularını üç istek yönlendirme düzeyinde sıralattı: düşük yönlendirmeli yanıtlar, yüksek yönlendirme en dayanaklı olarak algılansa da (0-2 ölçeğinde ortalama 0,90) ikili karşılaştırmalarda yüksek yönlendirmeye %63,8 oranında tercih edildi. Alınan belge alaka düzeyi algılanan dayanaklılıkla ilişkiliydi (r = 0,56, p < 0,001), ancak tercihle anlamlı bir ilişki göstermedi — dayanak, öğretmenin ne söylediğini şekillendirir, öğrencilerin onu tercih edip etmediğini değil.
 - **Dayanak, kaynak incelemesi kadar iyidir:** 12 katılımcıdan yalnızca 1'i kasten uyuşmayan bir kaynak kartını fark etti; dolayısıyla bir köken (provenance) etiketi, alınan materyali doğrulamaya bir davet yerine bir otorite mührü gibi davranabilir ([[veriforge-narrative-drafting-scaffolding-2026|Sun ve ark. (2026)]]).
@@ -62,7 +62,7 @@ Bu örüntünün yerel bir çeşidi fizik öğretimi için belgelenmiştir. [[be
 
 ## RAG’ın ince ayardan farkı
 
-RAG, [[llm]] ince ayarına tamamlayıcı bir rol oynar — alım, yeniden eğitim olmadan güncel, alana özgü dayanak sağlar; ince ayar ise [[pedagogy|pedagojik]] davranışları modele gömer. Bilgi tabanının araştırması her iki yaklaşımı ve bunların birleşimini inceler.
+RAG, [[llm|büyük dil modelleri]] ince ayarına tamamlayıcı bir rol oynar — alım, yeniden eğitim olmadan güncel, alana özgü dayanak sağlar; ince ayar ise [[pedagogy|pedagojik]] davranışları modele gömer. Bilgi tabanının araştırması her iki yaklaşımı ve bunların birleşimini inceler.
 
 ## Yaygın yanlış anlamalar
 

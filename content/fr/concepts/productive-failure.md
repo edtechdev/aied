@@ -54,7 +54,7 @@ Les apprenants génèrent des solutions sans soutien cognitif, en s'appuyant sur
 - **Prépare les apprenants à apprendre de l'enseignement** — ils savent ce qu'ils ne savent pas et peuvent relier le nouveau matériau à leurs tentatives.
 - **Améliore le transfert de connaissances et les compétences durables** ([[critical-thinking|pensée critique]], résilience, communication), réduit la crainte de faire des erreurs et favorise des attitudes positives envers l'apprentissage.
 
-Le cadre du PF a été étendu par des dispositifs apparentés, notamment la **vicarious failure**, la **solution diversity** et l'**adaptive guidance** (Braas et coll., 2025 ; Brand et coll., 2025). Les cas peuvent fournir l'espace de problème partagé pour cette première tentative, bien que la base de preuves sur l'apprentissage par cas n'ait pas encore testé directement cet appariement ([[case-based-learning]]).
+Le cadre du PF a été étendu par des dispositifs apparentés, notamment la **vicarious failure**, la **solution diversity** et l'**adaptive guidance** (Braas et coll., 2025 ; Brand et coll., 2025). Les cas peuvent fournir l'espace de problème partagé pour cette première tentative, bien que la base de preuves sur l'apprentissage par cas n'ait pas encore testé directement cet appariement ([[case-based-learning|apprentissage par cas]]).
 
 ## Apprendre de ses bévues et apprendre de ses erreurs
 

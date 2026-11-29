@@ -2,14 +2,15 @@
 title: "Vilka kompetenser behöver universitetslärare när det gäller AI?"
 created: "2026-08-25T09:20:00-04:00"
 connected_faqs: [faculty-development-ai, ai-save-instructor-time, top-10-findings-ai-education-instructors]
+connected_podcasts: [orchestrators-not-sages]
 weight: 70
 foundations: [ai-literacy, educational-development, teacher-role, teacher-ai-competency]
 audience: [faculty developers, instructors]
 level: [adult learning]
-updated: "2026-11-15T16:03:31-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 type: faq
 translation_of: faqs/faculty-ai-competencies
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-28T19:00:00-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
@@ -18,7 +19,6 @@ ai_assist:
     date: "2026-10-29"
     agent: hermes-agent
 ---
-
 
 *Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*
 
@@ -61,7 +61,7 @@ En enkät kan till och med förutsägas alltför väl. [[moreira-choez-explainab
 
 Forskning om lärares [[agentic-ai|multiagent]]arbetsflöden ger ett andra skäl att testa i stället för att fråga: systemtänkande, pedagogiska övertygelser och [[self-efficacy|självtillit]] samverkar i AI-integreringen, så samma session landar olika hos två lärare med samma ämnesbakgrund. Det talar för differentierat program och emot den enda standardiserade verktygsworkshop som de flesta institutioner kör.
 
-Den billiga versionen av prestationsbedömning är en uppgift, inte ett instrument. Be varje deltagare ta med en uppgift, revidera den med modellen under sessionen och sedan försvara revideringen för en kollega: vad ändrades, vad bedömer den nu, vad kan studenten inte längre betygsättas på. Det tar tjugo minuter och säger dig mer än någon skattningsskala i slutet av dagen.
+Den billiga versionen av prestationsbedömning är en uppgift, inte ett instrument. Be varje deltagare ta med en uppgift, revidera den med modellen under sessionen och sedan försvara revideringen för en kollega: vad ändrades, vad bedömer den nu, vad kan studenten inte längre betygsättas på. Det tar tjugo minuter och säger dig mer än någon skattningsskala i slutet av dagen. En jämförelsevariant prövar samma sak med skarpare kontrast: be deltagarna planera en lektion, låt modellen skriva utkastet till samma lektion och låt dem sedan redogöra för vad de behöll, ändrade eller förkastade. [[yip-preservice-lesson-planning-genai-judgement-2026|Yip m.fl. (2027)]] körde den sekvensen med 18 lärarstudenter och fann tre stabila mönster – lärarcentrerade traditionalister, selektiva samarbetspartners och framväxande strateger – som följde tidigare erfarenhet och föreställningar om vems ansvar en lektion är snarare än promptflyt. Två begränsningar spelar roll om du använder den: uppgiften ger evidens för utvärderande resonemang men ingen gemensam standard för att bedöma det, och den är ett forskningsintervjuprotokoll, inte ett validerat instrument.
 
 ## Räkna med att svagheten är integreringen
 

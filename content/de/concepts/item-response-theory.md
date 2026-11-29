@@ -25,7 +25,7 @@ connected_articles: [unified-irt-framework-question-tutoring-dialogue-2026, expl
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
-> **Item-Response-Theorie (IRT)** – eine Familie psychometrischer Modelle, die latente Fähigkeit aus Itemantworten schätzen, indem sie die Beziehung zwischen der Fähigkeit eines Lernenden und der Wahrscheinlichkeit modellieren, jedes Item korrekt zu beantworten. IRT modelliert Itemschwierigkeit und Trennschärfe und ermöglicht Messpräzision und adaptives Testen. Im KI-Zeitalter trifft IRT auf [[llm|LLMs]] in [[llm-item-difficulty-prediction]] und [[llm-psychometric-calibration-cdp]]: KI sagt Itemschwierigkeit vorher und kalibriert sie, was die Messpräzision potenziell verbessert und [[adaptive-learning|adaptives Lernen]] speist.
+> **Item-Response-Theorie (IRT)** – eine Familie psychometrischer Modelle, die latente Fähigkeit aus Itemantworten schätzen, indem sie die Beziehung zwischen der Fähigkeit eines Lernenden und der Wahrscheinlichkeit modellieren, jedes Item korrekt zu beantworten. IRT modelliert Itemschwierigkeit und Trennschärfe und ermöglicht Messpräzision und adaptives Testen. Im KI-Zeitalter trifft IRT auf [[llm|LLMs]] in [[llm-item-difficulty-prediction|Wang et al. (2026)]] und [[llm-psychometric-calibration-cdp|Zhou et al. (2026)]]: KI sagt Itemschwierigkeit vorher und kalibriert sie, was die Messpräzision potenziell verbessert und [[adaptive-learning|adaptives Lernen]] speist.
 
 ## Fragen zum Nachdenken
 

@@ -52,7 +52,7 @@ YZ bölümü Playlab üzerinde dört konuşma tabanlı koç barındırır: öğr
 
 ## Kimler için
 
-Hillsborough College'daki öğretmenler ve [[educational-development]] personeli ile başka yerlerde, yeniden inşa edilmek yerine kopyalanabilecek statik sayfalardan kurulmuş küçük bir öğretim gelişimi sitesinin işlenmiş bir örneğini arayan öğretmenler.
+Hillsborough College'daki öğretmenler ve [[educational-development|eğitsel gelişim]] personeli ile başka yerlerde, yeniden inşa edilmek yerine kopyalanabilecek statik sayfalardan kurulmuş küçük bir öğretim gelişimi sitesinin işlenmiş bir örneğini arayan öğretmenler.
 
 ## Notlar ve uyarılar
 

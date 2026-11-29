@@ -76,7 +76,7 @@ Andere vertreten das bürgerschaftliche Anliegen: dass das dominante Nutzungsmus
 
 Der gemeinsame Schritt besteht darin, Adoption als politische und philosophische Entscheidung und nicht als technische zu behandeln. Die gemeinsame Forderung ist, dass die Bildung ihre eigene Agenda setzt. Wo die Kritiken auseinandergehen, ist die Frage, was die gegenwärtige Ordnung ersetzen soll: enaktivistische Positionen wollen die verkörperte Teilhabe zurückgewinnen, kritisch-pädagogische Positionen wollen Macht sichtbar machen, Infrastrukturpositionen wollen Auswahl anfechtbar machen und Nachhaltigkeitspositionen wollen dauerhaften Lernwert vor Effizienz stellen ([[komodromos-generative-ai-pedagogical-sustainability-2026|Komodromos, 2026]]).
 
-Diese Argumente stehen auch in Spannung zur Selbstkritik des Feldes selbst. Die auf [[limitations-in-aied-research]] dokumentierten methodischen Probleme — aufgeblähte metaanalytische Effektstärken, Konstruktinkohärenz, die Geschwindigkeit, mit der Befunde altern — betreffen die Qualität der Evidenz. Diese Argumente betreffen die Zwecke, denen die Evidenz dient. Eine sorgfältige Studie zur falschen Frage beantwortet sie nicht.
+Diese Argumente stehen auch in Spannung zur Selbstkritik des Feldes selbst. Die auf [[limitations-in-aied-research|Grenzen der AIED-Forschung]] dokumentierten methodischen Probleme — aufgeblähte metaanalytische Effektstärken, Konstruktinkohärenz, die Geschwindigkeit, mit der Befunde altern — betreffen die Qualität der Evidenz. Diese Argumente betreffen die Zwecke, denen die Evidenz dient. Eine sorgfältige Studie zur falschen Frage beantwortet sie nicht.
 
 ## Implikationen für die Praxis
 

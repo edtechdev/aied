@@ -69,7 +69,6 @@ Obraz [[higher-ed|szkolnictwa wyższego]] to najsłabsza część dowodów i ta 
 
 Klasy podstawowe mają teraz własny przegląd zakresu. [[gibson-neuro-inclusive-edtech-scoping-2026|Gibson, Tervola i Goodacre (2026)]] przeselekcjonowali 3 340 rekordów z sześciu baz i włączyli 93 badania technologii edukacyjnych dla neuroróżnorodnych klas podstawowych. Autyzm był najczęściej badanym profilem (n = 37, 39,8%); rzeczywistość rozszerzona (n = 26), robotyka (n = 14) i systemy oparte na SI (n = 12) prowadziły w kategoriach technologii, a technologie wspomagające i dostępnościowe spadły poniżej 5%. Wyniki społeczne, komunikacyjne i dotyczące interakcji rówieśniczych były zaniedbane; procesy projektowe nie były raportowane w 43,0% badań, projektowanie prowadzone przez badaczy w 39,8%, a współprojektowanie w 17,2%, przy czym tylko jedno badanie (1,1%) uczyniło dzieci partnerami w projektowaniu. Przegląd nie ustala, że jakikolwiek produkt działa; pokazuje, gdzie dowody z klas podstawowych są cienkie i czyj osąd liczy się jako wartość.
 
-
 ## Rozstrzygnąć, czy zmienia się projekt, czy dostosowanie
 
 Uniwersalne projektowanie usuwa potrzebę, by student sam wskazywał, że potrzebuje szczególnych rozwiązań. Dostosowanie wymaga dokładnie tego, a stygmatyzacja jest częścią kosztu. Gdy więc bariera okazuje się wspólna, zmiana projektu jest lepszym zakupem: dociera do studentów, którzy nigdy się nie ujawnią.

@@ -46,4 +46,4 @@ Hifadhi ina leseni ya MIT na ni bure kunakili, lakini si zana inayojitegemea: in
 
 ## Dhana Zilizounganishwa
 
-[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design]], [[intelligent-tutoring]]
+[[adaptive-learning|Kujifunza kufaa]], [[knowledge-graph|grafu ya maarifa]], [[assessment|tathmini]], [[personalized-learning|kujifunza kwa ubinifu binafsi]], [[learning-analytics|takwimu za kujifunza]], [[curriculum-design|kubuni mtaala]], [[intelligent-tutoring|ufafanuzi wa akili bandia]]

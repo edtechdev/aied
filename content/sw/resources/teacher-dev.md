@@ -44,7 +44,7 @@ Uwembamba ni hoja. Mchezo wa [[game-based-learning|mapitio]] ambapo mwanafunzi m
 
 ## Unaweza kufanya nini nayo
 
-Chuja ghala kwa somo au kwa aina ya programu, ya mwanafunzi au ya mwalimu, kisha itumie moja kwa moja kwenye kivinjari. Hakuna hapa jukwaa la kuasili: kila programu inashughulikia wakati mmoja unaorudia darasani, hivyo mwalimu huchukua inayomfaa, na kazi ya [[accessibility]] inaonekana kama taswira tulivu, malengo makubwa na matokeo yanayochapishika badala ya paneli ya mipangilio.
+Chuja ghala kwa somo au kwa aina ya programu, ya mwanafunzi au ya mwalimu, kisha itumie moja kwa moja kwenye kivinjari. Hakuna hapa jukwaa la kuasili: kila programu inashughulikia wakati mmoja unaorudia darasani, hivyo mwalimu huchukua inayomfaa, na kazi ya [[accessibility|ufikivu]] inaonekana kama taswira tulivu, malengo makubwa na matokeo yanayochapishika badala ya paneli ya mipangilio.
 
 ## Ni kwa ajili ya nani
 

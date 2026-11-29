@@ -38,7 +38,7 @@ Det korte svaret til det møtet: AI kan ta søk, en første sorteringsrunde, kod
 
 **2.** Legg automatiseringen på sortering. Hold datauttrekk, avstemming og syntese hos mennesker.
 
-**3.** Fastsett kodeboken og rubrikken før en automatisert runde rører dataene.
+**3.** Fastsett kodeboken og [[rubrics|rubrikken]] før en automatisert runde rører dataene.
 
 **4.** Bestem hva verifisering betyr og hvem som signerer den. Enighet mellom en modell og en koder er et likhetsmål, ikke et kvalitetsresultat.
 
@@ -66,7 +66,6 @@ Delegasjon kan være finere enn alt-eller-ingenting. [[agreement-not-quality-llm
 
 Emnemodellering kan utvide den strukturen uten å overta tolkningen. [[ober-prompt-engineering-interview-transcripts-2026|Ober, Courey og Flor (2026)]] kombinerte forankret koding, SentenceBERT-innbygging klynget med Affinity Propagation og GPT-4-merking på seks fokusgrupper med 13 lærere. Menneskelig gjennomgang fjernet 18 kommunikasjonsklynger og 16 digitalkompetanseklynger som var samtalefyll, og etterlot 14 og 16 meningsfulle klynger; ChatGPT-4o og Copilot var enige om 33,3 % og 43,8 % av etikettene, med cosinuslikhet 0,835–0,880, og menneskelig gjennomgang fant ingen klare hallusinasjoner. Studien er en gjennomarbeidet pipeline, ikke en sammenligning: den har ingen arm med bare mennesker eller bare AI, og 13 lærere kan ikke etablere generaliserbarhet. Bruk den til å se arbeidsdelingen, ikke som bevis for at hybriden slår alternativene.
 
-
 ## Bestem hva verifisering betyr og hvem som signerer den
 
 Høy enighet mellom en modell og en menneskelig koder blir rapportert som om det fastslo korrekthet. Det gjør det ikke. [[agreement-not-quality-llm-coding-verification|Liu m.fl. (2026)]] lot en uavhengig ekspert bedømme 855 parvise kodesett blindt for kilde. Enighet mellom menneske og [[llm|LLM]] (gjennomsnittlig Jaccard 0,30) lå godt under enighet mellom mennesker (0,52), men den blinde verifisereren foretrakk menneskelig og maskinell koding i rater den ikke kunne skille (51,5 % mot 48,5 %, p = 0,537). I noen tilfeller kodet menneskelig konsensus en felles skjevhet som verifisereren forkastet til fordel for modellen.
@@ -83,7 +82,7 @@ Referanseverifisering er der dette blir ufravikelig, og feilene klynger seg i fo
 
 Automatiserte målefunksjoner kan se presise og prediktive ut mens de forblir ugjennomsiktige. [[ai-methodologies-science-education-research-2026|Martin m.fl.]] rammer dette inn med Changs nomiske måleproblem: å måle en størrelse krever en lov som knytter den til noe observerbart, og den loven kan ikke testes uten å kjenne størrelsen allerede. AI-avledede målefunksjoner oppstår fra treningsdata og optimalisering snarere enn fra forskeren, så [[explainable-ai|forklarbarhetsarbeid]] betyr noe for å vise om en modell sporer semantisk forståelse eller bare nøkkelord.
 
-Svakheten er konkret. I [[zhang-platform-scores-miss-ai-teaching-agents-2026|en evaluering av åtte AI-undervisningsagenter]] rangerte agenten som var tredje etter plattformens egen poengsum, sist på en ekspertvalidert rubrikk. Uenighet mellom menneske og maskin er systematisk snarere enn tilfeldig, og operasjonalisering av rubrikken betyr ofte mer enn prompt-håndverk ([[machines-misread-pedagogical-quality|Tseng m.fl., 2026]]). Før en automatisert poengsum blir instrumentet ditt, valider den mot et mål knyttet til kompetansen du har tenkt å studere. For målene selv, se [[evaluating-ai-interventions-methods]].
+Svakheten er konkret. I [[zhang-platform-scores-miss-ai-teaching-agents-2026|en evaluering av åtte AI-undervisningsagenter]] rangerte agenten som var tredje etter plattformens egen poengsum, sist på en ekspertvalidert rubrikk. Uenighet mellom menneske og maskin er systematisk snarere enn tilfeldig, og operasjonalisering av rubrikken betyr ofte mer enn prompt-håndverk ([[machines-misread-pedagogical-quality|Tseng m.fl., 2026]]). Før en automatisert poengsum blir instrumentet ditt, valider den mot et mål knyttet til kompetansen du har tenkt å studere. For målene selv, se [[evaluating-ai-interventions-methods|hvilke mål og forskningsmetoder kan en underviser bruke for å evaluere AI-relaterte tiltak?]].
 
 ## Skriv metodedelen slik at en utenforstående kan revidere den
 
@@ -107,7 +106,7 @@ Definer kriteriene på forhånd og hold dem synlige. En liten lokal studie kan i
 
 Rapporter AI-ens rolle, verifiseringen du gjorde, og grensene ved et design med ett kurs og én forsker. En arbeidsflytberetning er ikke et effektresultat.
 
-Behandle simulering av et kull som et avansert alternativ, ikke en standard. Simulerte lærende har en tendens til å dekke den enkleste kvadranten av ekte studentatferd og valideres sjelden etter bruk ([[simulating-students|simulering av studenter]]). Les [[making-simulated-students-behave-like-learners]] før du stoler på en [[simulation|simulators]] dom.
+Behandle simulering av et kull som et avansert alternativ, ikke en standard. Simulerte lærende har en tendens til å dekke den enkleste kvadranten av ekte studentatferd og valideres sjelden etter bruk ([[simulating-students|simulering av studenter]]). Les [[making-simulated-students-behave-like-learners|hvordan får vi en simulert elev til å oppføre seg som en ekte lærende?]] før du stoler på en [[simulation|simulators]] dom.
 
 ## Hva forskere tar feil om her
 
@@ -129,7 +128,7 @@ AI tar arbeid ut av prosjektet. Casestudien over 115 dager fant at delegert omfa
 
 **«Vi kan ikke revidere en proprietær modell, så det er ingenting å rapportere.»** PRISMA-LLM ber om avsløring av implementasjon som et nivå atskilt fra evalueringsdybde. System, versjon, prompter, hva mennesker sjekket, og hvor det sviktet, er alt rapporterbart for en lukket modell.
 
-**«Etikkomiteen vil aldri godkjenne dette.»** Modelltilgangen var proprietær i 84,1 % av artiklene som ble undersøkt, noe som betyr at studenttekst vanligvis forlater institusjonen din. Samle bare det formålet krever, sjekk om lærendes data trener leverandørens modeller, og foretrekk lokale eller syntetiske data der sensitiviteten er høy. [[equity-ethics-pedagogical-safety-research]] dekker forpliktelsene fullt ut.
+**«Etikkomiteen vil aldri godkjenne dette.»** Modelltilgangen var proprietær i 84,1 % av artiklene som ble undersøkt, noe som betyr at studenttekst vanligvis forlater institusjonen din. Samle bare det formålet krever, sjekk om lærendes data trener leverandørens modeller, og foretrekk lokale eller syntetiske data der sensitiviteten er høy. [[equity-ethics-pedagogical-safety-research|Hvordan bør forskning på AI]] dekker forpliktelsene fullt ut.
 
 **«Dette blir langsommere enn å gjøre det for hånd.»** For et lite prosjekt er det ofte det. Argumentet for hviler på omfang i skala, og argumentet mot å overdrive hviler på samme 115-dagers beretning.
 
@@ -147,4 +146,4 @@ AI tar arbeid ut av prosjektet. Casestudien over 115 dager fant at delegert omfa
 
 ## Hvor du kan gå videre
 
-Følgespørsmålene er [[evaluating-ai-interventions-methods]] om hvordan man måler et tiltak, [[reporting-interpreting-aied-research]] om å rapportere systemet og egen AI-bruk, og [[research-gaps-aied]] om hvor litteraturen er tynn. [[equity-ethics-pedagogical-safety-research]] dekker studentdata, og [[ai-assisted-educational-research|AI-assistert utdanningsforskning]] er den fulle konseptsiden bak denne.
+Følgespørsmålene er [[evaluating-ai-interventions-methods|hvilke mål og forskningsmetoder kan en underviser bruke for å evaluere AI-relaterte tiltak?]] om hvordan man måler et tiltak, [[reporting-interpreting-aied-research|hva er god praksis for å rapportere og tolke forskning på AI i utdanning?]] om å rapportere systemet og egen AI-bruk, og [[research-gaps-aied|hvilke viktige hull finnes]] om hvor litteraturen er tynn. [[equity-ethics-pedagogical-safety-research|Hvordan bør forskning på AI]] dekker studentdata, og [[ai-assisted-educational-research|AI-assistert utdanningsforskning]] er den fulle konseptsiden bak denne.

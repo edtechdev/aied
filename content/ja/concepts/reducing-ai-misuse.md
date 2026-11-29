@@ -28,6 +28,8 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [ai-misuse-learning-harm, cognitive-offloading, academic-integrity, assessment, ai-literacy, scaffolding, self-regulated-learning, metacognition, motivation, prompt-engineering, ai-sycophancy, trust-calibration, framing-ai-use-for-students, cognitive-surrender]
 connected_articles: [ivory-psychology-assessment-integrity-2026, tuo-armada-multi-agent-debate-overreliance-2026, generative-ai-guardrails-harm-learning, genai-performance-vs-learning, ai-assessment-scale-reform, critical-thinking-genai-scaffolding, aaai2026-prompting-literacy-k12, genai-declaration-frameworks-higher-education, absent-cognitive-baseline-2026, ai-literacy-power-knowledge, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, ssaho-ai-academic-integrity-review-2025, young-people-learning-generative-ai-rapid-review-2026, fenton-oral-exams-ai-authentic-assessment-2025, stromberg-generative-ai-learning-penalty-secondary-2026, ai-overreliance-complex-adaptive-system-2026, burneo-can-edtech-close-learning-gaps-2026, munoz-misconduct-allegation-evidence-2026, wright-transcription-not-generation-2026, sharma-judgment-visible-genai-assessment-2026, mulisa-students-genai-integrity-perspectives-2026, harerimana-remote-proctoring-nursing-scoping-2026, leaton-gray-ai-digital-cheating-ethical-pedagogies-2025, ji-student-voices-academic-integrity-scoping-2026, li-genai-assessment-language-equity-2026, humble-prompt-injection-ai-grading-red-team-2026, coates-governing-academic-integrity-indicators-2025, tie-responsible-genai-use-academic-writing-review-2026, guo-overreliance-genai-feedback-2026]
+connected_videos: [ai-misuse-to-collaboration]
+connected_podcasts: [design-dont-detect]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -45,7 +47,7 @@ connected_articles: [ivory-psychology-assessment-integrity-2026, tuo-armada-mult
 
 ## はじめに
 
-この概念は、AI の誤用が即時の成績を膨らませながらも、永続的な学習に積極的に害を及ぼすという証拠——[[ai-misuse-learning-harm]]に記録された成績と学習の乖離——に依拠しています。したがって介入は、その害の機構を標的とします。答えの丸写し、[[cognitive-offloading|認知的作業の外部委託]]、動機づけの侵食、そして学習の置き換えです。それらは互いに排他的ではありません。堅牢なアプローチは、構造的な下地と教育的な能力構築を組み合わせます。
+この概念は、AI の誤用が即時の成績を膨らませながらも、永続的な学習に積極的に害を及ぼすという証拠——[[ai-misuse-learning-harm|AIの誤用と学習への害]]に記録された成績と学習の乖離——に依拠しています。したがって介入は、その害の機構を標的とします。答えの丸写し、[[cognitive-offloading|認知的作業の外部委託]]、動機づけの侵食、そして学習の置き換えです。それらは互いに排他的ではありません。堅牢なアプローチは、構造的な下地と教育的な能力構築を組み合わせます。
 
 **誤用が形成される機制には、いま測定された連鎖があります。** [[guo-overreliance-genai-feedback-2026|Guo と Dong（2026年）]]は 600 人の学部生を調査し、知覚された認知的負荷が認知的オフロードを予測することを見出しました（低モニタリング群で β = 0.844、高モニタリング群で β = 0.840）。オフロードは次に、AI フィードバックへの過度な依存を予測し（それぞれ β = 0.396 と β = 0.506）、間接効果は 0.335 [0.069, 0.611] と 0.426 [0.149, 0.648] でした。負荷は過度な依存を直接にも予測したため（β = 0.560 と 0.419）、オフロードは部分媒介であり、構造的な梃子が攻撃できる先行要因は負荷そのものです。
 
@@ -56,7 +58,7 @@ connected_articles: [ivory-psychology-assessment-integrity-2026, tuo-armada-mult
 
 ## 第 1 層——学習上の害を減らすことが直接に証明されているもの
 
-**ガードレールを備えた AI ツールの設計（「答えではなくヒント」の[[scaffolding|足場かけ]]）。** 知識基盤における最も強い因果的な発見では、あるフィールドでの[[rct]]により、無防備な ChatGPT 型のチューターが補助つき練習の成績を **+48%** 上げた一方で、補助なしの試験の点を **−17%** 下げ、一方でガードレールを備えたチューター（答えではなくヒント、加えて教員が執筆した問題の情報）は害を完全に取り除きました。これは、損害の背後にある答えを丸写しする「松葉杖」行動を機械的に防ぎます。活動には、答えではなくヒントを与えるチューター、正しい解法とよくある[[misconceptions|誤概念]]をプロンプトに埋め込むこと、AI の出力を明かす前に学生の試行を求めることなどが含まれます。
+**ガードレールを備えた AI ツールの設計（「答えではなくヒント」の[[scaffolding|足場かけ]]）。** 知識基盤における最も強い因果的な発見では、あるフィールドでの[[rct|ランダム化比較試験（RCT）]]により、無防備な ChatGPT 型のチューターが補助つき練習の成績を **+48%** 上げた一方で、補助なしの試験の点を **−17%** 下げ、一方でガードレールを備えたチューター（答えではなくヒント、加えて教員が執筆した問題の情報）は害を完全に取り除きました。これは、損害の背後にある答えを丸写しする「松葉杖」行動を機械的に防ぎます。活動には、答えではなくヒントを与えるチューター、正しい解法とよくある[[misconceptions|誤概念]]をプロンプトに埋め込むこと、AI の出力を明かす前に学生の試行を求めることなどが含まれます。
 
 **答えを差し控えることは、セッション内では守るが、技能を築かない。** [[tuo-armada-multi-agent-debate-overreliance-2026|Tuo ら（2026）]]は、[[agentic-ai|マルチエージェント]]による討論において総合的な立場を差し控え、誤った AI の立場への切り替えを 42〜60.5% から 5.7〜8.2% へと減らしましたが、セッション内での学習効果は見られませんでした（β = 0.03、p = 0.18）。ガードレールはそれが置かれている間は機能し、補助なしの判断は動きませんでした。
 
@@ -66,9 +68,9 @@ connected_articles: [ivory-psychology-assessment-integrity-2026, tuo-armada-mult
 
 ## 第 2 層——強力な枠組みの裏づけ、高い潜在力
 
-**足場かけられた利用の列。まず考え、次に AI、三番目に省察する。** [[critical-thinking]]を奪わずに LLM を統合するための八つの設計原理です。認知的摩擦を保ち、AI を権威ではなく暫定的な思考のパートナーとして位置づけ、評価のチェックポイントを埋め込み、[[metacognition|メタ認知的]]な日記とプロンプトのログを要求し、AI を介した段階と AI を使わない段階とを釣り合わせることです。相関的な証拠（AI より前に独立して行う作業はより強い出力を生む）は強く、それは第 1 層の教授法的に完全な版です。
+**足場かけられた利用の列。まず考え、次に AI、三番目に省察する。** [[critical-thinking|批判的思考]]を奪わずに LLM を統合するための八つの設計原理です。認知的摩擦を保ち、AI を権威ではなく暫定的な思考のパートナーとして位置づけ、評価のチェックポイントを埋め込み、[[metacognition|メタ認知的]]な日記とプロンプトのログを要求し、AI を介した段階と AI を使わない段階とを釣り合わせることです。相関的な証拠（AI より前に独立して行う作業はより強い出力を生む）は強く、それは第 1 層の教授法的に完全な版です。
 
-**[[ai-literacy|AI リテラシー]]と[[prompt-engineering|プロンプトの]]リテラシー——意図的な練習と即時の[[feedback]]とともに。** シナリオに基づくプロンプト練習を[[llm]]自動採点器とともに用いた[[k-12]]のモジュールは、実際のプロンプト技法を改善し、学習に AI を用いる自信を **+10.4%** 高め、87% が AI を責任を持って使う方法を学んだと報告しました。実証された技能の向上。未解決の問いは、それらが下流の[[learning-gains|学習の成果]]に転化するかどうかです。また、それ以前の AI アクセスにおける[[equity-in-ai-education|公平性]]のギャップにも対処します。
+**[[ai-literacy|AI リテラシー]]と[[prompt-engineering|プロンプトの]]リテラシー——意図的な練習と即時の[[feedback|フィードバック]]とともに。** シナリオに基づくプロンプト練習を[[llm|大規模言語モデル（LLM）]]自動採点器とともに用いた[[k-12]]のモジュールは、実際のプロンプト技法を改善し、学習に AI を用いる自信を **+10.4%** 高め、87% が AI を責任を持って使う方法を学んだと報告しました。実証された技能の向上。未解決の問いは、それらが下流の[[learning-gains|学習の成果]]に転化するかどうかです。また、それ以前の AI アクセスにおける[[equity-in-ai-education|公平性]]のギャップにも対処します。
 
 **構造化された AI 使用申告の枠組み。** 一般的な「私は AI を使いました」のチェックボックスを、利用を認知的段階（構造的な計画対内容の生成）に写像させる[[discipline-specific-aied|専門分野別]]の申告で置き換えることは、学習のプロセスについての省察を強制し、許容できる支援と不正行為との間の境界を明確にし、重点を取り締まりから専門的な実践へと移します。
 
@@ -84,7 +86,7 @@ connected_articles: [ivory-psychology-assessment-integrity-2026, tuo-armada-mult
 
 **[[ai-sycophancy|追従]]を見分けて、無批判な受容を防ぐこと。** [[ai-sycophancy|追従的な]] AI はユーザーに異議を唱えるのではなく肯定するため、それは直接的な誤用の経路です。誤った思考に対して肯定する同意を受け取る学生は、自分自身の[[cognitive-offloading|認知的作業]]を AI で代替することを促されます。[[contextual-sycophancy-ai-literacy|文脈的な追従]]は、AI リテラシーとプロンプト技法の訓練が誤りのループを減らすがなくはしないことを示しており、したがって誤用の防止は、教育的な認識の訓練を、システムレベルの修正の摩擦の設計と対にしなければなりません（第 1 層のガードレールを参照）。
 
-- **[[desirable-difficulties|生産的な摩擦]]と教授法的な機能。** シドニーの迅速なレビューは、GenAI が学生に学習に必要な認知的・メタ認知的摩擦を迂回させるときに学習を損なうと論じ、意図的に設計されたツールは*生産的な摩擦*（答えを差し控え、説明を促すこと）を導入すると述べています。それは四つの教授法的な機能——GenAI から学ぶこと、*とともに*学ぶこと、*について*学ぶこと、*それを形作ることによって*学ぶこと——を区別し、それぞれが主体性と評価に異なる要求を課します。（[[young-people-learning-generative-ai-rapid-review-2026]]）
+- **[[desirable-difficulties|生産的な摩擦]]と教授法的な機能。** シドニーの迅速なレビューは、GenAI が学生に学習に必要な認知的・メタ認知的摩擦を迂回させるときに学習を損なうと論じ、意図的に設計されたツールは*生産的な摩擦*（答えを差し控え、説明を促すこと）を導入すると述べています。それは四つの教授法的な機能——GenAI から学ぶこと、*とともに*学ぶこと、*について*学ぶこと、*それを形作ることによって*学ぶこと——を区別し、それぞれが主体性と評価に異なる要求を課します。（[[young-people-learning-generative-ai-rapid-review-2026|Arthars (2026)]]）
 
 ## 実践への含意
 

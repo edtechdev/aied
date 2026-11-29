@@ -34,7 +34,7 @@ Jibu fupi, kwa namna unayoweza kuirudia kwa rafiki: AI ni yenye manufaa pale una
 
 **1.** Amua kabla ya kufungua zana ni sehemu gani za kazi utazifanya mwenyewe.
 
-**2.** Itumie kujifungua kutoka mahali umekwama, kupata [[feedback]], na kuona mfano uliofanyiwa kazi. Fanya hoja mwenyewe.
+**2.** Itumie kujifungua kutoka mahali umekwama, kupata [[feedback|maoni]], na kuona mfano uliofanyiwa kazi. Fanya hoja mwenyewe.
 
 **3.** Kabla ya kuwasilisha, funga kichupo na eleza hoja yako kwa sauti bila mtu yeyote.
 
@@ -46,17 +46,17 @@ Jibu fupi, kwa namna unayoweza kuirudia kwa rafiki: AI ni yenye manufaa pale una
 
 AI inaweza [[scaffolding|kutoa ngazi za msaada]] wa ufahamu inapoeleza, kudokeza na kukupa mazoezi kwenye ngazi unayofanyia kazi, na inapokufanya uendelee kufanya sehemu muhimu ya kiakili. Toleo hilo pia linasaidia [[help-seeking|kutafuta msaada]], kwa sababu unaweza kuuliza swali ambalo usingeliuliza mbele ya chumba ([[does-ai-help-students-learn|Je, kutumia AI kunasaidia wanafunzi kujifunza kwa kweli?]]).
 
-Msaada wa kibinafsi, wa papo hapo na wa hatari ndogo unaweza kuinua [[motivation|motisha]] na [[student-engagement|ushirikiano]], na [[self-determination-theory|nadharia ya kujiamulia]] inaelezea kwa nini toleo lenye manufaa hufanya kazi: hulisha uhuru, uwezo na uhusiano. Toleo lisilo na manufaa hufanya kazi na kuacha vyote vitatu bila kuguswa. Likitumika vizuri, linaweza pia kujenga [[ai-literacy]], [[distributed-cognition]] na [[metacognition]] ambayo watu humaanisha wanapozungumza kuhusu utayari wa mahali pa kazi palipounganishwa na AI (ona [[lodge-adaptive-capabilities-genai-future-2026|uwezo wa kubadilika]]). Hakuna kati ya hivyo kinachotokana na kutumia zana. Kinatokana na kile unachofanya wakati unaitumia. Wanafunzi wengi hupata athari nzuri na mbaya katika wiki moja, na hiyo ndio hoja kwenye [[student-experience|Uzoefu wa Mwanafunzi]].
+Msaada wa kibinafsi, wa papo hapo na wa hatari ndogo unaweza kuinua [[motivation|motisha]] na [[student-engagement|ushirikiano]], na [[self-determination-theory|nadharia ya kujiamulia]] inaelezea kwa nini toleo lenye manufaa hufanya kazi: hulisha uhuru, uwezo na uhusiano. Toleo lisilo na manufaa hufanya kazi na kuacha vyote vitatu bila kuguswa. Likitumika vizuri, linaweza pia kujenga [[ai-literacy|ujuzi wa AI]], [[distributed-cognition|utambuzi uliosambaa]] na [[metacognition|metaji]] ambayo watu humaanisha wanapozungumza kuhusu utayari wa mahali pa kazi palipounganishwa na AI (ona [[lodge-adaptive-capabilities-genai-future-2026|uwezo wa kubadilika]]). Hakuna kati ya hivyo kinachotokana na kutumia zana. Kinatokana na kile unachofanya wakati unaitumia. Wanafunzi wengi hupata athari nzuri na mbaya katika wiki moja, na hiyo ndio hoja kwenye [[student-experience|Uzoefu wa Mwanafunzi]].
 
 ## Hifadhi hatua unayojaribu kujifunza
 
-AI inakaribisha [[cognitive-offloading|uhamishaji wa kiakili]], unamaanisha kukabidhi hoja uliyopaswa kuifanyia mazoezi. Kesi iliyo wazi zaidi ni [[rct]] ya nyanjani ambapo [[intelligent-tutoring|mkufunzi wa AI]] asiye na ulinzi aliboresha utendaji wa mazoezi na kupunguza utendaji wa mtihani baadaye ([[ai-misuse-learning-harm]]). Unakuwa bora kwenye kazi iliyofunzwa na hauwi bora kwenye kitu ambacho mtihani hupima. Matumizi kupita kiasi yanaweza pia kudhoofisha [[metacognition]] na [[self-regulated-learning]], kwa hivyo unapoteza uwezo wa kujua kama unajua kitu.
+AI inakaribisha [[cognitive-offloading|uhamishaji wa kiakili]], unamaanisha kukabidhi hoja uliyopaswa kuifanyia mazoezi. Kesi iliyo wazi zaidi ni [[rct|jaribio la nasibu lililodhibitiwa]] ya nyanjani ambapo [[intelligent-tutoring|mkufunzi wa AI]] asiye na ulinzi aliboresha utendaji wa mazoezi na kupunguza utendaji wa mtihani baadaye ([[ai-misuse-learning-harm|matumizi mabaya ya AI]]). Unakuwa bora kwenye kazi iliyofunzwa na hauwi bora kwenye kitu ambacho mtihani hupima. Matumizi kupita kiasi yanaweza pia kudhoofisha [[metacognition|metaji]] na [[self-regulated-learning|kujifunza kwa kujidhibiti]], kwa hivyo unapoteza uwezo wa kujua kama unajua kitu.
 
 Muhtasari wa 2026 wa tafiti 72 katika [[cs-education|elimu ya kompyuta]] unaweka nambari. [[generative-ai|AI ya kizalishaji]] iliongeza kwa kuaminika ukamilishaji wa muda mfupi na kupunguza muda wa kufanya kazi katika tafiti 36. Faida "hazihamishi kwenye utendaji wa kujitegemea" katika tafiti 21. Faida ilitegemea [[prior-knowledge|maarifa ya awali]]: wanafunzi waliotayarishwa vizuri waligeuza msaada kuwa ujuzi endelevu, na wanafunzi wasiotayarishwa vizuri walitumia kama fimbo ya kuegemea iliyoondoa [[productive-failure|kushindwa kwa tija]], jambo lililopanua mapengo ya uwezo ndani ya darasa moja ([[kumar-genai-computing-education-systematic-review-2026|Kumar et al., muhtasari wa kimfumo]]).
 
 Chukulia hilo kibinafsi ikiwa uko nyuma katika somo. Ikiwa bado huwezi kutofautisha maelezo mazuri na yenye kujiamini, zana si msaada wa upande wowote.
 
-Kujua iko pia hubadilisha kile unachokubali kuhangaika nacho. [[ai-availability-student-motivation|Upatikanaji wa AI na motisha]] unaandika kupungua kwa nia ya kukaa katika [[productive-failure|kushindwa kwa tija]], na kukubali matokeo bila kuchunguza kunaweza kudhoofisha [[agency]] na hisia ya kuwa umefanya kazi hiyo (ona [[wang-safety-gap-productive-struggle-2026|pengo la usalama]]).
+Kujua iko pia hubadilisha kile unachokubali kuhangaika nacho. [[ai-availability-student-motivation|Upatikanaji wa AI na motisha]] unaandika kupungua kwa nia ya kukaa katika [[productive-failure|kushindwa kwa tija]], na kukubali matokeo bila kuchunguza kunaweza kudhoofisha [[agency|wakala wa mwanafunzi]] na hisia ya kuwa umefanya kazi hiyo (ona [[wang-safety-gap-productive-struggle-2026|pengo la usalama]]).
 
 ## Jipime bila zana
 
@@ -80,11 +80,11 @@ Zhang, Shi na Lu walidodosa wanafunzi 1,484 wa shahada ya kwanza na wakagundua w
 
 Tahadhari moja kabla ya kujitambua. Muhtasari makini wa rekodi 51 kuhusu [[conversational-ai|AI ya mazungumzo]] unagundua kuwa uaminifu, kutegemea, kutegemea kupita kiasi, kushikamana na utegemezi huchanganywa mara kwa mara, na kwamba uhusiano wa wakati mmoja na upweke, wasiwasi, uchovu, kuchelewesha na [[critical-thinking|fikra makini]] dhaifu zaidi hautathibitishi sababu. Matumizi ya mara kwa mara si utegemezi bila udhibiti uliodhoofika au madhara ya kiutendaji, kwa hivyo wiki nzito si ugonjwa ([[yan-conversational-ai-engagement-dependence-synthesis-2026|Yan, muhtasari wa ushirikiano na utegemezi wa AI ya mazungumzo]]).
 
-Upande wa kihisia pia unaweza kuwa mzuri. Katika utafiti wa [[qualitative-research|kiubora]] wa wanafunzi 28 wa uuguzi na walimu, kadhaa walielezea AI kama "msindikizaji" aliyetoa faraja na nafasi isiyo ya kuhukumu wakati wa msisongo wa [[medical-education|kliniki]] ([[akbaba-nursing-ai-experiences-tam-2026|Akbaba na Calik Kus, elimu ya uuguzi]]). Faraja ni halisi na inaweza kugeuka kuwa utegemezi, kwa hivyo swali la [[well-being]] na swali la kujifunza linahitaji kujibiwa pamoja. Kuzungumza na mtu kuhusu msisongo ni sehemu ambayo chatbot haiwezi kufanya, na msaada wa [[social-emotional-learning|kujifunza kwa kijamii na kihisia]] ni desturi ya kibinadamu kwanza.
+Upande wa kihisia pia unaweza kuwa mzuri. Katika utafiti wa [[qualitative-research|kiubora]] wa wanafunzi 28 wa uuguzi na walimu, kadhaa walielezea AI kama "msindikizaji" aliyetoa faraja na nafasi isiyo ya kuhukumu wakati wa msisongo wa [[medical-education|kliniki]] ([[akbaba-nursing-ai-experiences-tam-2026|Akbaba na Calik Kus, elimu ya uuguzi]]). Faraja ni halisi na inaweza kugeuka kuwa utegemezi, kwa hivyo swali la [[well-being|ustawi]] na swali la kujifunza linahitaji kujibiwa pamoja. Kuzungumza na mtu kuhusu msisongo ni sehemu ambayo chatbot haiwezi kufanya, na msaada wa [[social-emotional-learning|kujifunza kwa kijamii na kihisia]] ni desturi ya kibinadamu kwanza.
 
 ## Wanachokosea wanafunzi kuhusu AI na kujifunza kwao wenyewe
 
-**Kazi bora ya kuwasilisha inamaanisha ulijifunza zaidi.** Muhtasari wa elimu ya kompyuta uligundua ukamilishaji wa muda mfupi ukiongezeka katika tafiti 36 huku faida zikishindwa kuhamishwa katika tafiti 21 ([[kumar-genai-computing-education-systematic-review-2026|Kumar et al., muhtasari wa kimfumo]]), na [[rct]] ya nyanjani iligundua mazoezi yakiboresha huku utendaji wa mtihani baadaye ukishuka ([[ai-misuse-learning-harm]]). Hati na kujifunza ni matokeo mawili, na moja tu ndilo linalopimwa.
+**Kazi bora ya kuwasilisha inamaanisha ulijifunza zaidi.** Muhtasari wa elimu ya kompyuta uligundua ukamilishaji wa muda mfupi ukiongezeka katika tafiti 36 huku faida zikishindwa kuhamishwa katika tafiti 21 ([[kumar-genai-computing-education-systematic-review-2026|Kumar et al., muhtasari wa kimfumo]]), na [[rct|jaribio la nasibu lililodhibitiwa]] ya nyanjani iligundua mazoezi yakiboresha huku utendaji wa mtihani baadaye ukishuka ([[ai-misuse-learning-harm|matumizi mabaya ya AI]]). Hati na kujifunza ni matokeo mawili, na moja tu ndilo linalopimwa.
 
 **Kuitumia zaidi kutarekebisha wasiwasi wako kuhusu hiyo.** Wasiwasi ulihusiana na motisha ndogo zaidi na udhibiti mdogo wa hisia, na muda wa matumizi ya kila siku haukutabiri karibu chochote (r = 0.053), kwa hivyo saa zaidi si kianzio ([[zhang-ai-anxiety-academic-motivation-emotion-2026|Zhang et al., wasiwasi wa AI na motisha ya kitaaluma]]). Kianzio katika utafiti huo ni udhibiti wa hisia na msaada wa metaji.
 
@@ -94,13 +94,13 @@ Upande wa kihisia pia unaweza kuwa mzuri. Katika utafiti wa [[qualitative-resear
 
 ## Rafiki zako watasema nini
 
-**"Ni zana tu, kama kikokotoo."** Kikokotoo huondoa hesabu uliyokwisha kujifunza. [[rct]] na muhtasari vinaelezea zana inayoweza kuondoa hoja ambayo bado hujajifunza, ndiyo sababu matumizi yale yale yanamuacha mwanafunzi mmoja akiwa imara na mwingine dhaifu ([[ai-misuse-learning-harm]], [[kumar-genai-computing-education-systematic-review-2026|Kumar et al., muhtasari wa kimfumo]]).
+**"Ni zana tu, kama kikokotoo."** Kikokotoo huondoa hesabu uliyokwisha kujifunza. [[rct|Jaribio la nasibu lililodhibitiwa]] na muhtasari vinaelezea zana inayoweza kuondoa hoja ambayo bado hujajifunza, ndiyo sababu matumizi yale yale yanamuacha mwanafunzi mmoja akiwa imara na mwingine dhaifu ([[ai-misuse-learning-harm|matumizi mabaya ya AI]], [[kumar-genai-computing-education-systematic-review-2026|Kumar et al., muhtasari wa kimfumo]]).
 
 **"Naitumia kwa kuhariri tu, kwa hivyo haihesabiwi."** Kuhariri ni halali katika kozi nyingi, na pia ni matumizi yanayogunduliwa kwa urahisi zaidi, jambo ambalo ni hoja ya kuyafichua. Kinachohesabiwa huwekwa na kozi yako, kwa hivyo pata jibu kwa maandishi.
 
 **"Nikiacha, nitabaki nyuma."** Faida za muda mfupi ni halisi na uhamisho ndio sehemu dhaifu ([[kumar-genai-computing-education-systematic-review-2026|Kumar et al., muhtasari wa kimfumo]]). Kubaki nyuma hupimwa kwa kile unachoweza kufanya kwenye chumba bila zana, ambapo mtihani, nafasi ya kazi na mahojiano hufanyika.
 
-**"Alama zangu ni nzuri, kwa hivyo hakuna tatizo."** Alama ni kipimo cha utendaji, na pengo la utendaji na kujifunza ndilo hasa kesi ambapo zinaonekana nzuri ([[ai-misuse-learning-harm]]). Ikiwa unataka kujua kama ulijifunza kitu, uliza unachoweza kufanya bila zana.
+**"Alama zangu ni nzuri, kwa hivyo hakuna tatizo."** Alama ni kipimo cha utendaji, na pengo la utendaji na kujifunza ndilo hasa kesi ambapo zinaonekana nzuri ([[ai-misuse-learning-harm|matumizi mabaya ya AI]]). Ikiwa unataka kujua kama ulijifunza kitu, uliza unachoweza kufanya bila zana.
 
 ## Fanya hivi wiki hii
 
@@ -116,4 +116,4 @@ Upande wa kihisia pia unaweza kuwa mzuri. Katika utafiti wa [[qualitative-resear
 
 ## Wapi kwenda baadaye
 
-[[does-ai-help-students-learn|Je, kutumia AI kunasaidia wanafunzi kujifunza kwa kweli?]] ni swali la ushahidi nyuma ya majibu haya, na [[study-with-ai]] inashughulikia taratibu za kufanya kazi. [[ai-anxiety-wellbeing]] inaendeleza upande wa wasiwasi, na [[guardrails]] inaelezea jinsi msaada unavyogeuka kuwa mbadala. Mtazamo wa usanifu wa kozi uko katika [[incorporating-ai-literacy|Ninawezaje kuingiza ujuzi wa AI katika kozi yangu?]] na [[ai-literacy-evidence|Ushahidi kuhusu uingiliaji wa ujuzi wa AI katika elimu ya juu ni upi?]].
+[[does-ai-help-students-learn|Je, kutumia AI kunasaidia wanafunzi kujifunza kwa kweli?]] ni swali la ushahidi nyuma ya majibu haya, na [[study-with-ai|nitumie AI vipi kusoma]] inashughulikia taratibu za kufanya kazi. [[ai-anxiety-wellbeing|AI inaathirije wasiwasi]] inaendeleza upande wa wasiwasi, na [[guardrails|vizuizi vya usalama]] inaelezea jinsi msaada unavyogeuka kuwa mbadala. Mtazamo wa usanifu wa kozi uko katika [[incorporating-ai-literacy|Ninawezaje kuingiza ujuzi wa AI katika kozi yangu?]] na [[ai-literacy-evidence|Ushahidi kuhusu uingiliaji wa ujuzi wa AI katika elimu ya juu ni upi?]].

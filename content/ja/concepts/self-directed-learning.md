@@ -19,12 +19,12 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [self-regulated-learning, agency, self-efficacy, motivation, metacognition, cognitive-offloading, ai-misuse-learning-harm, ai-literacy, adult-learning, lifelong-learning, higher-ed]
-connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026]
+connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
-> **自己主導学習(SDL)** — 学習者が、自分自身の学習の欲求を診断し、目標を設定し、資源を特定し、方略を選んで実施し、成果を評価するために主導権と責任を取る過程であり、しばしば限られた外的構造のなかで行われます。AI時代において、SDLは、主要な成果(AIの使用は学習者が自分自身の学習を方向づける能力を支えるのか、それとも侵食するのか)であると同時に、弱点です。生成AIの便利さが、SDLが必要とする自律性と[[self-efficacy]]そのものを損ないうるのです。
+> **自己主導学習(SDL)** — 学習者が、自分自身の学習の欲求を診断し、目標を設定し、資源を特定し、方略を選んで実施し、成果を評価するために主導権と責任を取る過程であり、しばしば限られた外的構造のなかで行われます。AI時代において、SDLは、主要な成果(AIの使用は学習者が自分自身の学習を方向づける能力を支えるのか、それとも侵食するのか)であると同時に、弱点です。生成AIの便利さが、SDLが必要とする自律性と[[self-efficacy|自己効力感]]そのものを損ないうるのです。
 
 ## 考えるための問い
 
@@ -55,7 +55,7 @@ connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoug
 
 ## 実践におけるSDLとSRLの区別
 
-SDLが学習者によって開始される方向づけを強調するため、それを守るための介入は、瞬間ごとの行動を調整するだけではなく、[[agency]]と自己効力感を保つことに焦点を当てます。考えなきAI使用がSDLが依存する心理的な資源である動機づけと自己効力感を侵食するという証拠は、[[ai-literacy|責任あるAIの使用]]を促すことが、単なる誠実性の問題ではなく発達的な問題であることを示唆しています。すなわち、学生が自分自身の学習を方向づける能力を守ることです。
+SDLが学習者によって開始される方向づけを強調するため、それを守るための介入は、瞬間ごとの行動を調整するだけではなく、[[agency|学習者の主体性]]と自己効力感を保つことに焦点を当てます。考えなきAI使用がSDLが依存する心理的な資源である動機づけと自己効力感を侵食するという証拠は、[[ai-literacy|責任あるAIの使用]]を促すことが、単なる誠実性の問題ではなく発達的な問題であることを示唆しています。すなわち、学生が自分自身の学習を方向づける能力を守ることです。
 
 ## 研究に基づく学習のためのAI抽出の足場かけ
 

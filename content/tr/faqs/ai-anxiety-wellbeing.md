@@ -65,7 +65,7 @@ Bu yazında kimse o paketi bir kontrol grubuna karşı sınamadı. Öneri değer
 
 Kaygı ile katılım birlikte hareket edebilir; bu da neyi başarmaya çalıştığınızı değiştirir. 107 öğrenciyle yapılan bir ankette [[ai-anxiety-strategic-regulation-writing-2026|Kim (2026)]] daha yüksek YZ kaygısının doğrulama ve revizyon davranışıyla pozitif ilişkili olduğunu (β = 0,24, p < 0,01) ve değerlendirme kapasitesinin etkin katılımı yordadığını (β = 0,46, p < 0,001) buldu. Öğrenciler dört düzenleme tipine ayrıldı: eleştirisiz güvenme (%18,7), seçici bütünleştirme (%34,6), değerlendirici dönüştürme (%31,8), stratejik reddetme (%14,9).
 
-Kaygı daha dikkatli davranışa eşlik edebiliyorsa, duyguyu azaltmak yanlış hedeftir. Eleştirel bakışı ve [[evaluative-judgment|değerlendirici yargıyı]] öğretmek, kaygılı bir öğrenciyi kaçınan biri olmaktan çıkarıp [[generative-ai|üretken YZ]]'nin bilinçli bir kullanıcısı yapar. Bu alışkanlık [[verify-ai-output|öğrencilere YZ çıktısını doğrulamayı öğretmenin]] konusudur ve [[ai-literacy]] onun içinde durduğu daha geniş çerçevedir.
+Kaygı daha dikkatli davranışa eşlik edebiliyorsa, duyguyu azaltmak yanlış hedeftir. Eleştirel bakışı ve [[evaluative-judgment|değerlendirici yargıyı]] öğretmek, kaygılı bir öğrenciyi kaçınan biri olmaktan çıkarıp [[generative-ai|üretken YZ]]'nin bilinçli bir kullanıcısı yapar. Bu alışkanlık [[verify-ai-output|öğrencilere YZ çıktısını doğrulamayı öğretmenin]] konusudur ve [[ai-literacy|YZ okuryazarlığı]] onun içinde durduğu daha geniş çerçevedir.
 
 ## Kariyer sorusunu odanın içine koyun
 
@@ -139,4 +139,4 @@ Bu bir [[student-support-and-success|öğrenci hizmetleri]] sorunudur. Bu sayfad
 
 ## Bundan sonra nereye
 
-[[anxiety-and-stress]] duygunun kavramsal işlenişidir; gözetim stresi, kaygının üretici yanı ve eğitimci kaygısı dahil. [[well-being]] olumlu durum çerçevelemesini duygusal, psikolojik ve sosyal boyutlar boyunca ele alır. Çevredeki resim için [[how-ai-impacts-students]] YZ'nin öğrenciler üzerindeki genel etkisini, [[redesign-assessment-ai-era]] ise kurumsal bir yanıtın değerlendirme tarafını kapsar. [[career-development-and-readiness]] kariyer tartışmasının sürdüğü yerdir.
+[[anxiety-and-stress|Kaygı]] duygunun kavramsal işlenişidir; gözetim stresi, kaygının üretici yanı ve eğitimci kaygısı dahil. [[well-being|İyi olma hali]] olumlu durum çerçevelemesini duygusal, psikolojik ve sosyal boyutlar boyunca ele alır. Çevredeki resim için [[how-ai-impacts-students|YZ öğrencileri nasıl etkiliyor?]] YZ'nin öğrenciler üzerindeki genel etkisini, [[redesign-assessment-ai-era|notanın öğrencinin ne bildiği ya da ne yapabildiği konusunda hâlâ savunulabilir bir şey söylemesi i̇çin değerlendirmeyi nasıl yeniden tasarlarım?]] ise kurumsal bir yanıtın değerlendirme tarafını kapsar. [[career-development-and-readiness|Kariyer gelişimi]] kariyer tartışmasının sürdüğü yerdir.

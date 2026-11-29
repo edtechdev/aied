@@ -28,7 +28,7 @@ connected_articles: [design-thinking-aigc-fashion-film-2026, genai-architecture-
 
 *Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*
 
-> **Designtænkning** — et centralt begreb i [[ai-education|AI i uddannelse]]-forskningen: en menneskecentreret, iterativ [[problem-solving|problemløsningsproces]] (typisk Indlevelse → Definering → Idéudvikling → Prototyping → Test), der flytter de lærende fra at forstå et problem til at producere og forfine en løsning. Belyst på tværs af 8 artikler i denne vidensbase.
+> **Designtænkning** — et centralt begreb i [[ai-education|AI]]-forskningen: en menneskecentreret, iterativ [[problem-solving|problemløsningsproces]] (typisk Indlevelse → Definering → Idéudvikling → Prototyping → Test), der flytter de lærende fra at forstå et problem til at producere og forfine en løsning. Belyst på tværs af 8 artikler i denne vidensbase.
 
 ## Spørgsmål at overveje
 

@@ -3,6 +3,7 @@ title: "كيف أكتب سياسة ذكاء اصطناعي للمقرّر وأب
 created: "2026-10-12T16:38:00-04:00"
 updated: "2026-11-22T16:05:00-05:00"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
+connected_podcasts: [design-dont-detect]
 weight: 70
 type: faq
 foundations: [academic-integrity, framing-ai-use-for-students, reducing-ai-misuse]
@@ -168,4 +169,4 @@ ai_assist:
 
 ## إلى أين تذهب بعد ذلك
 
-الحوكمة وسياسة البيانات والمشتريات ودورات المراجعة تعود إلى [[institutional-ai-policy|كيف نكتب سياسة مؤسسية للذكاء الاصطناعي وننفّذها؟]]؛ والقواعد المؤسسية والمنطقة المفروضة تقع عند [[educational-policy-ai]] و[[governance]]. وإعادة بناء المهمة حتى تظل الدرجة تدعم استدلالًا قابلًا للدفاع تقع عند [[redesign-assessment-ai-era]]، وحجة الإنفاذ في [[reduce-ai-cheating]]، وقرار المُكتشِف في [[should-we-use-ai-detectors]]، ومخطط التسميات في [[ai-assessment-scale-reform]].
+الحوكمة وسياسة البيانات والمشتريات ودورات المراجعة تعود إلى [[institutional-ai-policy|كيف نكتب سياسة مؤسسية للذكاء الاصطناعي وننفّذها؟]]؛ والقواعد المؤسسية والمنطقة المفروضة تقع عند [[educational-policy-ai|سياسة الذكاء الاصطناعي في التعليم]] و[[governance|حوكمة الذكاء الاصطناعي]]. وإعادة بناء المهمة حتى تظل الدرجة تدعم استدلالًا قابلًا للدفاع تقع عند [[redesign-assessment-ai-era|كيف أعيد تصميم التقويم حتى تخبرني الدرجة بشيء يمكن الدفاع عنه عمّا يعرفه الطالب أو يستطيع فعله؟]]، وحجة الإنفاذ في [[reduce-ai-cheating|كيف أُقلّل الغشّ بالذكاء الاصطناعي في مقرري الدراسي؟]]، وقرار المُكتشِف في [[should-we-use-ai-detectors|هل يجب أن نستخدم كواشف الذكاء الاصطناعي؟]]، ومخطط التسميات في [[ai-assessment-scale-reform|Perkins et al. (2026)]].

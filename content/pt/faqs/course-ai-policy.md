@@ -1,8 +1,9 @@
 ---
 title: "Como escrevo uma política de IA para o curso e a comunico aos estudantes?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-11-15T15:37:46-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
+connected_podcasts: [design-dont-detect]
 weight: 70
 type: faq
 foundations: [academic-integrity, framing-ai-use-for-students, reducing-ai-misuse]
@@ -14,7 +15,7 @@ level: [higher ed, secondary]
 methods: [qualitative-research]
 institutions: [educational-policy-ai]
 translation_of: faqs/course-ai-policy
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:49:27-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -144,7 +145,7 @@ Escrever a política é a comunicação. Kim et al. encontraram cinco locais ond
 
 **"Os estudantes vão simplesmente esconder."** Alguns vão, e a questão de design é a quais estudantes a sua regra tenta. A dissuasão passa pela **discriminação** de um detector entre uso oculto e trabalho legítimo, e não pela sua taxa bruta de acerto. Quando sensibilidade extra produz mais falsos positivos novos do que verdadeiros positivos novos, **um monitoramento mais forte pode tornar a ocultação relativamente mais atraente**, porque estudantes honestos são penalizados mais rápido do que usuários ocultos são identificados. Permissão e declaração são alavancas separadas: a permissão move a fronteira do uso aceitável, a declaração muda a visibilidade. Diagnostique onde a sua tarefa puxa o estudante mais tentado a ocultar, e desenhe para esse estudante.
 
-**"Não quero proibir ferramentas que não consigo detectar."** Você não precisa. A proibição é uma de quatro respostas de design, ao lado do monitoramento, do uso permitido com declaração e do redesenho. O redesenho muda o que a tarefa recompensa, e permanece cosmético se a rubrica ainda avalia principalmente o produto final. [[teaching-intro-ai-course-redesign-bill-of-rights-2026|Pisan (2026)]] mostra os níveis explicitados: a IA é barrada no [[cs-education|curso introdutório de programação]], porque terceirizar os primeiros laços remove aquilo que se está ensinando; incentivada em projetos de estruturas de dados (Copilot permitido) e barrada em provas de papel e caneta; um auxílio de estudo e revisão no curso avançado de sistemas; e **exigida** no próprio curso de IA, onde uma fronteira carregou a maior parte do peso. O modelo pode escrever código, e as reflexões devem estar na voz do próprio estudante. As provas foram removidas por completo, e a avaliação passou para trabalho que um modelo não consegue escrever silenciosamente no lugar de outro.
+**"Não quero proibir ferramentas que não consigo detectar."** Você não precisa. A proibição é uma de quatro respostas de design, ao lado do monitoramento, do uso permitido com declaração e do redesenho. O redesenho muda o que a tarefa recompensa, e permanece cosmético se a [[rubrics|rubrica]] ainda avalia principalmente o produto final. [[teaching-intro-ai-course-redesign-bill-of-rights-2026|Pisan (2026)]] mostra os níveis explicitados: a IA é barrada no [[cs-education|curso introdutório de programação]], porque terceirizar os primeiros laços remove aquilo que se está ensinando; incentivada em projetos de estruturas de dados (Copilot permitido) e barrada em provas de papel e caneta; um auxílio de estudo e revisão no curso avançado de sistemas; e **exigida** no próprio curso de IA, onde uma fronteira carregou a maior parte do peso. O modelo pode escrever código, e as reflexões devem estar na voz do próprio estudante. As provas foram removidas por completo, e a avaliação passou para trabalho que um modelo não consegue escrever silenciosamente no lugar de outro.
 
 **"A política da minha instituição já cobre isso."** Menos do que você pensa. A lacuna corre nos dois sentidos: 92% dos planos de ensino dão diretrizes explícitas, as regras locais se afastam da orientação institucional, e apenas 47 instituições tinham os dois níveis detectáveis. Compras, dados e ciclos de revisão pertencem a [[institutional-ai-policy|Como Escrevemos e Implementamos uma Política Institucional de IA?]], mas a tradução para a sala de aula é sua. Nash e Burriss concluem que as instituições precisam equipar os professores para resistir além de adotar, com a orientação e o [[educational-development|desenvolvimento profissional]] que permitem a um professor recusar um uso específico de IA sem ser enquadrado como atrasado. O tecnodeterminismo dos participantes deles contradizia os próprios compromissos [[pedagogy|pedagógicos]]. Uma política institucional não é cobertura para o seu julgamento.
 

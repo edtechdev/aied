@@ -28,13 +28,14 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [bias-mitigation, equity-in-ai-education, automated-assessment, language-learning, educational-measurement, k-12, prompt-engineering, writing-education, ai-literacy, assessment-validity]
 connected_articles: [xu-explainable-ai-essay-scoring-cot-2026, xin-auditable-automated-essay-scoring-2026, reflection-level-classification-hungarian-essays-2026, wraft-automated-writing-evaluation-argumentative-2026, automated-essay-scoring-critical-thinking-physics-2026, opraise-automated-marking-ai-assessment-2026, human-in-the-loop-ai-scoring-national-assessment-2026, zhang-races-consistent-essay-scoring-llms-2026, ai-scoring-language-bias-physics, choi-anchor-aes-prompting-2025, icle-plus-plus-essay-scoring, llms-do-not-grade-essays-like-humans-2026, psyscore-essay-scoring-zpd-feedback, self-referential-l2-writing-llm-assessment, aiawe-automated-writing-evaluation, automated-scoring-learning-diagnosis-mechanism-2026, llm-essay-scoring-feature-weighting-2026, llm-essay-assessment-framework-reliability-2026, falahat-chatgpt-grading-pharmacy-exams-2026, know-when-to-trust-ai-scoring-reliability-2026, swim-student-writing-simulation-2026, porcaro-ai-grading-benchmark-2026, ribeiro-teachers-writing-analytics-adoption-2026, llm-automated-essay-scoring-prompt-engineering-2026]
+connected_resources: [moodle-qtype-aitext]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
 
 > **ציון אוטומטי של חיבורים (AES)** — השימוש בבינה מלאכותית להערכה וציון של
 > חיבורים בכתב, כולל גישות סטטיסטיות מסורתיות, מודלי שפה שעברו דיוק עדין, ואסטרטגיות
-> הנחיה מבוססות-[[llm]] נגישות יותר ויותר. מחקר AES [[research-methods-aied|במאגר
+> הנחיה מבוססות-[[llm|מודלי שפה גדולים]] נגישות יותר ויותר. מחקר AES [[research-methods-aied|במאגר
 > הידע]] מכסה דיוק ציון, הוגנות והטיה, תקפות פסיכומטרית ו[[accessibility|נגישות]]
 > מעשית עבור מחנכים.
 
@@ -251,12 +252,12 @@ AES יושב בצומת של [[automated-assessment|הערכה אוטומטית]
   מודל השפה גבר הן על כללים דטרמיניסטיים והן על היברידי שווי-משקל בהסכמה מוחלטת עם
   מדרגי-אדם (ICC(2,1) .435 לעומת .266 ו- .091), עם ההיברידי נחות באופן מובהק ממודל
   השפה לבד, בעוד פיזור הציונים ותגובה בודדת כמעט-ריקה הראו כמה מההערכות תלויות
-  מאוד בקומפוזיציית הקורפוס ([[automated-scoring-marketing-posts-agreement-2026]]).
+  מאוד בקומפוזיציית הקורפוס ([[automated-scoring-marketing-posts-agreement-2026|Li, 2026]]).
 
 מערכות פתוחות הן חלק מהתמונה גם כן: AiAWE מציינת חיבורי טיעון עם Gemma-3-27B-it
 מותאם-LoRA, ומגיע ל-QWK 0.828 ולהסכמה בטווח ±0.5 מהציון האנושי ב-90.56% מ-360
 חיבורי הערכה — ומדווח שקנה-המידה של המודל לא חזה ביצועים המשכיים באופן אמין תחת
-התאמת LoRA ([[aiawe-automated-writing-evaluation]]).
+התאמת LoRA ([[aiawe-automated-writing-evaluation|Gayed, 2026]]).
 - **"המודל המונחה שמסכים ביותר הוא מדרג החיבורים החזק ביותר."** ב-ASAP 2.0 ההסכמה המפורסמת בין שני מדרגי המומחים היא **κ 0.745**, ואף מודל מונחה לא הגיע לאומדן הנקודתי שלה: ה-22 נעו בין **0.155** ל-**0.727**, ועבור **18** כל הרווח כולו היה מתחת. מדרג DeBERTa מכוונן הגיע ל-**0.809** וכלל שסופר רק אורך חיבורים הגיע ל-**0.636**, מעל **16 מתוך 22** מודלים, אף שכל מודל שמר על הסכמה מעבר לאורך. [[porcaro-ai-grading-benchmark-2026|קו-הייחוס שיש לנצח הוא המדרג המאומן, לא המודל שבהמשך הדרך]].
 
 ## תפיסות מוטעות נפוצות

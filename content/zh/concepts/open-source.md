@@ -67,25 +67,25 @@ OmniEdu 发布的是整条流水线而非仅权重：在 69,999 例混合样本�
 
 ## 开放内容与开放代码的交汇之处
 
-开放教育资源有自己的页面 [[open-education]]，因为那里的论证是教学法与许可导向的，而非基础设施导向的。属于本页的是两种开放性相遇的那道接缝，而它比看上去要窄。
+开放教育资源有自己的页面 [[open-education|开放教育]]，因为那里的论证是教学法与许可导向的，而非基础设施导向的。属于本页的是两种开放性相遇的那道接缝，而它比看上去要窄。
 
 这道接缝是一个许可兼容性的约束。[[oatutor-open-source-adaptive-tutor-2023|OATutor]]把一个 MIT 许可的代码库，与一个来自 OpenStax 代数教材的 CC BY 内容库配对，这意味着代码的条款与内容的条款必须靠设计保持兼容，而一方上的宽松许可并不提供另一方。当一份开放许可的语料正是一个本地系统得以合法运行的前提时，这道接缝也会出现：[[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen 等（2026）]]把 82 份 OER 文档索引进一个跑在 12 GB 消费级 GPU 上的知识库助手，而整个故事是一个关于量化、[[hallucination-risk|幻觉]]与来源的开源故事，而不是一个关于教材的论证。
 
-本页不做的是为这种资源辩护。一部机器写成的教材是否默认开放、一份许可能否在一次生成的改写中存活、开放教学法是否教出了任何可测量的东西，这些都是 [[open-education]] 的问题，也正是本领域当前文献实际在问的问题。
+本页不做的是为这种资源辩护。一部机器写成的教材是否默认开放、一份许可能否在一次生成的改写中存活、开放教学法是否教出了任何可测量的东西，这些都是 [[open-education|开放教育]] 的问题，也正是本领域当前文献实际在问的问题。
 
 ## 收益与负担
 
-- **收益。** 数据主权与合规（[[privacy]]、[[regulation]]）经由本地托管；成本控制，因为本地推理没有按查询计费、开放模型以远低的价格接近专有质量（[[singh-eduqwen-pedagogical-rl-2026]]）；可复现性，因为框架、提示、内容与数据可以随论文一并交付（[[oatutor-open-source-adaptive-tutor-2023]]、[[astra-multi-agent-tutoring-benchmark-2026]]）；在[[governance|机构治理]]下的可审计性与安全审查；以及为特定[[pedagogy|教学法]]或特定社群的知识库做微调的能力（[[iks-instruct-dataset-indian-knowledge]]）。
-- **负担。** 本地托管需要许多机构并不具备的硬件与专业知识；质量与[[pedagogical-safety|安全]]并非开箱即保——开放模型可能在特定素养上落后于人类基线（[[mllm-scientific-visualization-literacy]]），量化会抬高幻觉率除非加以缓解（[[shen-sustainable-ai-knowledge-base-cs-education-2026]]）；发布之后必须有人维护这个系统（[[programming-its]]记录了一个小型的博士生团队、进行中的安全暴露与沉重的合规负担）；而开放许可是一种许可，不是一个能用的产品——让已发布的系统保持可用的维护，落到当初构建它的[[educational-technology-developers]]身上，而他们的资金与激励决定了当资助结束时，机构继承的是一个可分叉的仓库、一个维护中的产品，还是两者皆无。
+- **收益。** 数据主权与合规（[[privacy|隐私]]、[[regulation|教育中的人工智能监管]]）经由本地托管；成本控制，因为本地推理没有按查询计费、开放模型以远低的价格接近专有质量（[[singh-eduqwen-pedagogical-rl-2026|Singh (2026)]]）；可复现性，因为框架、提示、内容与数据可以随论文一并交付（[[oatutor-open-source-adaptive-tutor-2023|Pardos (2023)]]、[[astra-multi-agent-tutoring-benchmark-2026|Oyelere (2026)]]）；在[[governance|机构治理]]下的可审计性与安全审查；以及为特定[[pedagogy|教学法]]或特定社群的知识库做微调的能力（[[iks-instruct-dataset-indian-knowledge|Singaravelu et al. (2026)]]）。
+- **负担。** 本地托管需要许多机构并不具备的硬件与专业知识；质量与[[pedagogical-safety|安全]]并非开箱即保——开放模型可能在特定素养上落后于人类基线（[[mllm-scientific-visualization-literacy|Do et al. (2026)]]），量化会抬高幻觉率除非加以缓解（[[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen (2026)]]）；发布之后必须有人维护这个系统（[[programming-its|Deriyeva (2026)]]记录了一个小型的博士生团队、进行中的安全暴露与沉重的合规负担）；而开放许可是一种许可，不是一个能用的产品——让已发布的系统保持可用的维护，落到当初构建它的[[educational-technology-developers|教育技术开发者]]身上，而他们的资金与激励决定了当资助结束时，机构继承的是一个可分叉的仓库、一个维护中的产品，还是两者皆无。
 
 ## 把开放落到实处
 
-- **对教师与机构：** 采用一个系统之前，检查*内容*的许可如同检查代码——MIT 代码搭 CC BY 教材是可复用的，但宽松的许可并不保证辅导路径、题库或翻译存在。当学生数据依法不能离开校园时优先选开放模型（[[lata-ferpa-compliant-local-llm-autograder]]、[[programming-its]]），但要在*你的*任务上基准化该模型，而非信任通用排行榜（[[cdpk-pedagogy-benchmark-llms]]）。为试点之后有人运行与评价这个系统做预算。
-- **对开发者与研究者：** 交付整个东西——OATutor 的端到端发布（代码、内容、实验框架）是本文献不断奖励的可复现性标准。把提示与抽取模式与权重一起发布（[[programming-its]]、[[kar-mathbuddy-affective-math-tutoring-2025]]）。报告算力与碳排放（[[aied-carbon-footprint-reporting]]）。把助手锚定在开放许可的语料上，使来源可核查、适配合法（[[shen-sustainable-ai-knowledge-base-cs-education-2026]]）。如果准确率与能耗都重要，用量化感知微调而非单纯量化，并保持代码与内容许可兼容。
+- **对教师与机构：** 采用一个系统之前，检查*内容*的许可如同检查代码——MIT 代码搭 CC BY 教材是可复用的，但宽松的许可并不保证辅导路径、题库或翻译存在。当学生数据依法不能离开校园时优先选开放模型（[[lata-ferpa-compliant-local-llm-autograder|Rodríguez (2026)]]、[[programming-its|Deriyeva (2026)]]），但要在*你的*任务上基准化该模型，而非信任通用排行榜（[[cdpk-pedagogy-benchmark-llms|Lelièvre (2025)]]）。为试点之后有人运行与评价这个系统做预算。
+- **对开发者与研究者：** 交付整个东西——OATutor 的端到端发布（代码、内容、实验框架）是本文献不断奖励的可复现性标准。把提示与抽取模式与权重一起发布（[[programming-its|Deriyeva (2026)]]、[[kar-mathbuddy-affective-math-tutoring-2025|Kar (2025)]]）。报告算力与碳排放（[[aied-carbon-footprint-reporting|Eimler (2026)]]）。把助手锚定在开放许可的语料上，使来源可核查、适配合法（[[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen (2026)]]）。如果准确率与能耗都重要，用量化感知微调而非单纯量化，并保持代码与内容许可兼容。
 
 ## 常见误解
 
-**"开放权重、开源、开放内容与开放教学法是同一种开放。"** 它们是四件不同的事，并且各自独立地失败。资源与实践层面的论证在 [[open-education]]；本页覆盖的是构建者交付并授权的人工制品。开放*权重*允许本地部署；开放*源代码*允许修改；开放*内容*允许复用与改编；开放*教学法*关乎由谁决定教什么。一个拥有开放权重与专有训练流水线、又被一个封闭界面的工具与一个保留所有权利的内容库包起来的模型，在四种意义中的一种上是"开放"的，在另外三种上是封闭的。
+**"开放权重、开源、开放内容与开放教学法是同一种开放。"** 它们是四件不同的事，并且各自独立地失败。资源与实践层面的论证在 [[open-education|开放教育]]；本页覆盖的是构建者交付并授权的人工制品。开放*权重*允许本地部署；开放*源代码*允许修改；开放*内容*允许复用与改编；开放*教学法*关乎由谁决定教什么。一个拥有开放权重与专有训练流水线、又被一个封闭界面的工具与一个保留所有权利的内容库包起来的模型，在四种意义中的一种上是"开放"的，在另外三种上是封闭的。
 
 这个词本身在上游就有争议。[[deimann-rethinking-openness-ai-2026|Deimann 与 Lukács（2026）]]观察到，关于开放性的辩论是经由开源社群进入 AI 的，第一份 Open Source AI Definition 于 2024 年发布，而他们论证开放性在那里起作用的是一种想象而非一种属性：一种机构在语言上采纳、而周边体制保持不变的愿望。这对本页是一个有用的检验，因为许可是属性，运动不是。
 

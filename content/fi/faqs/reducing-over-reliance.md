@@ -2,6 +2,7 @@
 title: "Miten estän opiskelijoita nojautumasta liikaa tekoälyyn"
 created: "2026-09-16T15:58:20-04:00"
 connected_faqs: [study-with-ai, verify-ai-output, asynchronous-online-courses-ai, ai-disabled-neurodivergent-learners]
+connected_podcasts: [design-dont-detect]
 weight: 80
 type: faq
 foundations: [cognitive-offloading, reducing-ai-misuse]
@@ -11,9 +12,9 @@ ethics: [trust-calibration]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers]
 level: [higher ed, secondary, k 12]
-updated: "2026-11-15T16:29:25-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 translation_of: faqs/reducing-over-reliance
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-27T18:15:00-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -125,6 +126,16 @@ Palaute, joka kohdistuu vakaaseen uskomukseen, toimii ennen tehtävän alkua. Pa
 
 Kehotuksen sanamuoto merkitsee vähemmän kuin sen sijainti. Ennen jaksoa kysy, mitä opiskelija odottaa olevan vaikeaa ja miksi. Sen aikana kysy, mihin askeleeseen hän on juuttunut ja mitä hän on yrittänyt. Projektin lopun pohdinta lähinnä kirjaa, mitä tapahtui, ja siksi se muuttaa niin vähän. Pidä ennuste samalla sivulla kuin työ, niin lopun vertailu ei vaadi arkistointia.
 
+## Voivatko opiskelijat oppia tunnistamaan sen?
+
+Kyllä, mutta varauksella, joka on suunnittelun kannalta olennainen. Opiskelijat voivat oppia huomaamaan, milloin työkalu ajattelee heidän puolestaan, mutta taito syntyy harjoituksesta, jossa tuotosta arvioidaan standardia vasten, ei työkalun lisääntyvästä käytöstä. Opiskelijalla, jolle ei ole koskaan annettu hyvän vastauksen kriteerejä, ei ole mitään, mihin mallin vastausta verrata. [[yu-verification-without-criteria-2026|Yu ym. (2026)]] kutsuvat tulosta varmistamiseksi ilman kriteerejä.
+
+Heidän 65 tutkimuksen katsauksensa löysi seurannan ja arvioinnin lähes jokaisesta tutkimuksesta, mutta ei yhtään tutkimusta, joka olisi opettanut oppijoille kriteerit, joilla tekoälyn tuotosta pitäisi arvioida. Interventiot kehottivat pysähtymään ja selittämään, mikä voi tuottaa pohdinnan vaikutelman ilman standardia, jota vasten pohtia. Käytännön johtopäätös on esittää kriteerit ennen ensimmäistä kyselyä ja pyytää sitten opiskelijaa soveltamaan niitä tuotokseen.
+
+Koulutusnäyttö on lupaavaa mutta epäsuoraa. [[ai-literacy-evidence|Tekoälylukutaitointerventiot]] tuottavat suurempia voittoja, kun ne istuvat oppiaineen tehtävän sisällä ja toistuvat useammin kuin kerran, ja viisivaiheinen jatkumo on käytäntöön perustuva eikä validoitu. [[suazo-cognitive-offloading-critical-autonomy-review-2026|Suazo ym. (2026)]] havaitsivat, että pedagogiikka ja arviointisuunnittelu välittävät lopputulosta enemmän kuin teknologia. Mikään tutkimus ei kuitenkaan testaa, siirtävätkö opiskelijat tunnistamisen avustamattomaan tehtävään viikkoja myöhemmin. Kohtele sitä opetettavana rutiinina, jossa on mitattava panos: yksi kriteerilause ennen kyselyä, yksi tarkistus tuotoksen jälkeen ja avustamaton vertailu, josta näkee, kapeneeko ero.
+
+Opiskelijalle suunnattu versio tästä rutiinista on sivulla [[study-with-ai]].
+
 ## Odota riskin kasautuvan
 
 [[lodge-loble-cognitive-offloading-2026|Lodge ja Loble (2026)]] sijoittavat riskin aiempaan tietoon ja itsesäätelyyn ja nimeävät **metakognitiivisen [[equity-in-ai-education|tasa-arvokuilun]]**: tekoälyn hyvä käyttö vaatii resursseja, joita aloittelijoilta puuttuu, joten opiskelijat, jotka tarvitsisivat harjoitusta eniten, todennäköisimmin delegoivat itse oppimisen. He raportoivat, että 80 % australialaisista opiskelijoista käyttää jo tekoälyä ja että kaksi kolmasosaa yläkoulun alkuvaiheen opettajista tekee samoin (OECD 2025).
@@ -169,7 +180,7 @@ Jäljelle jää kohtuullinen veto, halvalla tehtynä. Muuta yksi tehtävä, pid�
 
 **”Eivätkö heikommat opiskelijat vain reputa avustamattomassa tarkistuksessa?”** Joskus reputtavat, ja se tulos on tietoa eikä tuomio. Työkaluton tarkistus, jonka suuri osa luokasta reputtaa, kertoo, että harjoitus kantoi suoriutumista, ja se oli se, mitä sinun piti tietää. Punnitse sitä näyttönä, opeta uudelleen se, minkä se paljastaa, ja tarjoa toinen yritys rinnakkaisella tehtävällä. Mikään tutkimus tässä ei testaa, palautuuko oppiminen, kun reputetun avustamattoman tarkistuksen jälkeen opetetaan uudelleen, joten se osa on ammatillista harkintaasi.
 
-**”Osa opiskelijoistani käyttää tekoälyä rehellisenä tukena. Pitääkö minun estää se?”** Ei. Opiskelija, joka lukee vihjeen, yrittää askeleen ja tarkistaa tuloksen, tekee sitä toistavaa siirtokuormitusta, joka kestää työkalun poistamisen. Haluat tehtävän, joka pitää sen käytön mahdollisena ja tekee eksekutiivisesta versiosta vähemmän palkitsevaa, ja se on kysymys siitä, mitä tehtävä kerää ja mistä arvosteluperuste maksaa.
+**”Osa opiskelijoistani käyttää tekoälyä rehellisenä tukena. Pitääkö minun estää se?”** Ei. Opiskelija, joka lukee vihjeen, yrittää askeleen ja tarkistaa tuloksen, tekee sitä toistavaa siirtokuormitusta, joka kestää työkalun poistamisen. Haluat tehtävän, joka pitää sen käytön mahdollisena ja tekee eksekutiivisesta versiosta vähemmän palkitsevaa, ja se on kysymys siitä, mitä tehtävä kerää ja mistä [[rubrics|arvosteluperuste]] maksaa.
 
 **”Näyttö on ohutta, joten miksi muuttaa mitään?”** Se on ohutta tietyissä kohdissa, jotka rajat yllä nimeävät. Johdonmukaista tutkimusten välillä on suunta: sijoittelu, näkyvä tarkistaminen ja avustamaton mittari. Yksi muutettu tehtävä, avustamaton tulos tallessa, on tarpeeksi pieni kokeilu tehtäväksi sillä perusteella.
 
@@ -187,4 +198,4 @@ Jäljelle jää kohtuullinen veto, halvalla tehtynä. Muuta yksi tehtävä, pid�
 
 ## Mihin seuraavaksi
 
-Naapurikysymystä, tuottaako tekoäly ylipäätään oppimista, käsitellään sivulla [[does-ai-help-students-learn]]. [[reduce-ai-cheating]] käsittelee rehellisyyttä ja havaitsemisen rajoja, ja [[redesign-assessment-ai-era]] käsittelee sitä arviointiarkkitehtuuria, jonka tämä sivu olettaa. Taustalla olevista ideoista katso [[cognitive-offloading]], [[metacognition]] ja [[desirable-difficulties]].
+Naapurikysymystä, tuottaako tekoäly ylipäätään oppimista, käsitellään sivulla [[does-ai-help-students-learn|auttaako tekoälyn käyttö todella opiskelijoitani oppimaan?]]. [[reduce-ai-cheating|Miten voin vähentää tekoälyhuijaamista kurssillani?]] käsittelee rehellisyyttä ja havaitsemisen rajoja, ja [[redesign-assessment-ai-era|miten suunnittelen arvioinnin uudelleen niin, että arvosana kertoo yhä jotain puolustettavaa siitä, mitä opiskelija tietää tai osaa?]] käsittelee sitä arviointiarkkitehtuuria, jonka tämä sivu olettaa. Taustalla olevista ideoista katso [[cognitive-offloading|kognitiivinen siirtokuormitus]], [[metacognition]] ja [[desirable-difficulties]].

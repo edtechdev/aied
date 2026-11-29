@@ -50,7 +50,7 @@ Un supporto personalizzato, immediato e a basso rischio può alzare la [[motivat
 
 ## Tieni il passaggio che stai cercando di imparare
 
-L'IA invita allo [[cognitive-offloading|scaricamento cognitivo]], cioè a consegnare il ragionamento che avresti dovuto esercitare. Il caso più chiaro è uno [[rct|RCT]] sul campo in cui un [[intelligent-tutoring|tutor IA]] senza protezioni ha migliorato la prestazione nella pratica e ridotto quella all'esame successivo ([[ai-misuse-learning-harm]]). Diventi più bravo nel compito assistito e non più bravo in ciò che l'esame misura. L'uso eccessivo può anche logorare la [[metacognition|metacognizione]] e l'[[self-regulated-learning|apprendimento autoregolato]], così perdi la capacità di capire se sai qualcosa.
+L'IA invita allo [[cognitive-offloading|scaricamento cognitivo]], cioè a consegnare il ragionamento che avresti dovuto esercitare. Il caso più chiaro è uno [[rct|RCT]] sul campo in cui un [[intelligent-tutoring|tutor IA]] senza protezioni ha migliorato la prestazione nella pratica e ridotto quella all'esame successivo ([[ai-misuse-learning-harm|uso improprio dell'IA]]). Diventi più bravo nel compito assistito e non più bravo in ciò che l'esame misura. L'uso eccessivo può anche logorare la [[metacognition|metacognizione]] e l'[[self-regulated-learning|apprendimento autoregolato]], così perdi la capacità di capire se sai qualcosa.
 
 Una sintesi del 2026 su 72 studi in [[cs-education|didattica dell'informatica]] ci mette i numeri. L'[[generative-ai|IA generativa]] ha alzato in modo affidabile il completamento a breve termine e ridotto il tempo sul compito in 36 studi. I guadagni «non si trasferiscono alla prestazione indipendente» in 21 studi. Il beneficio dipendeva dalla [[prior-knowledge|conoscenza pregressa]]: gli studenti ben preparati convertivano l'aiuto in competenza duratura, quelli meno preparati lo usavano come stampella che eliminava il [[productive-failure|fallimento produttivo]], e così si allargavano i divari di competenza dentro una stessa classe ([[kumar-genai-computing-education-systematic-review-2026|Kumar et al., revisione sistematica]]).
 
@@ -84,7 +84,7 @@ Anche il lato emotivo può essere buono. In uno studio [[qualitative-research|qu
 
 ## Cosa sbagliano gli studenti sull'IA e sul proprio apprendimento
 
-**Una consegna migliore significa che hai imparato di più.** La sintesi sulla didattica dell'informatica ha trovato il completamento a breve termine in crescita in 36 studi mentre i guadagni non si trasferivano in 21 ([[kumar-genai-computing-education-systematic-review-2026|Kumar et al., revisione sistematica]]), e l'[[rct|RCT]] sul campo ha trovato la pratica che migliorava mentre la prestazione all'esame successivo calava ([[ai-misuse-learning-harm]]). Il documento e l'apprendimento sono due output, e solo uno dei due viene valutato.
+**Una consegna migliore significa che hai imparato di più.** La sintesi sulla didattica dell'informatica ha trovato il completamento a breve termine in crescita in 36 studi mentre i guadagni non si trasferivano in 21 ([[kumar-genai-computing-education-systematic-review-2026|Kumar et al., revisione sistematica]]), e l'[[rct|RCT]] sul campo ha trovato la pratica che migliorava mentre la prestazione all'esame successivo calava ([[ai-misuse-learning-harm|uso improprio dell'IA]]). Il documento e l'apprendimento sono due output, e solo uno dei due viene valutato.
 
 **Usarla di più risolverà l'ansia che provi.** L'ansia correlava con motivazione più bassa e regolazione emotiva più bassa, mentre la durata dell'uso quotidiano non prediceva quasi nulla (r = 0,053), quindi più ore non sono la leva ([[zhang-ai-anxiety-academic-motivation-emotion-2026|Zhang et al., ansia da IA e motivazione accademica]]). La leva in quello studio sono la regolazione emotiva e il sostegno metacognitivo.
 
@@ -94,13 +94,13 @@ Anche il lato emotivo può essere buono. In uno studio [[qualitative-research|qu
 
 ## Cosa ti diranno i tuoi amici
 
-**«È solo uno strumento, come la calcolatrice.»** La calcolatrice toglie l'aritmetica che hai già imparato. L'[[rct|RCT]] e la sintesi descrivono uno strumento che può togliere il ragionamento che non hai ancora imparato, ed è per questo che lo stesso uso lascia uno studente più forte e un altro più debole ([[ai-misuse-learning-harm]], [[kumar-genai-computing-education-systematic-review-2026|Kumar et al., revisione sistematica]]).
+**«È solo uno strumento, come la calcolatrice.»** La calcolatrice toglie l'aritmetica che hai già imparato. L'[[rct|RCT]] e la sintesi descrivono uno strumento che può togliere il ragionamento che non hai ancora imparato, ed è per questo che lo stesso uso lascia uno studente più forte e un altro più debole ([[ai-misuse-learning-harm|uso improprio dell'IA]], [[kumar-genai-computing-education-systematic-review-2026|Kumar et al., revisione sistematica]]).
 
 **«La uso solo per rileggere, quindi non conta.»** La revisione è legittima in molti corsi, ed è anche l'uso che viene segnalato più facilmente, il che è un argomento a favore del dichiararlo. Cosa conta lo stabilisce il tuo corso, quindi fatti dare la risposta per iscritto.
 
 **«Se smetto, resto indietro.»** I guadagni a breve termine sono reali e il trasferimento è la parte debole ([[kumar-genai-computing-education-systematic-review-2026|Kumar et al., revisione sistematica]]). Restare indietro si misura su quello che sai fare in una stanza senza lo strumento, ed è lì che accadono l'esame, il tirocinio e il colloquio.
 
-**«I miei voti vanno bene, quindi non c'è niente che non va.»** I voti sono una misura della prestazione, e il divario tra prestazione e apprendimento è esattamente il caso in cui sembrano andare bene ([[ai-misuse-learning-harm]]). Se vuoi sapere se hai imparato qualcosa, chiediti cosa sapresti fare senza lo strumento.
+**«I miei voti vanno bene, quindi non c'è niente che non va.»** I voti sono una misura della prestazione, e il divario tra prestazione e apprendimento è esattamente il caso in cui sembrano andare bene ([[ai-misuse-learning-harm|uso improprio dell'IA]]). Se vuoi sapere se hai imparato qualcosa, chiediti cosa sapresti fare senza lo strumento.
 
 ## Cosa fare questa settimana
 
@@ -116,4 +116,4 @@ Anche il lato emotivo può essere buono. In uno studio [[qualitative-research|qu
 
 ## Dove andare adesso
 
-[[does-ai-help-students-learn|Usare l'IA aiuta davvero gli studenti ad apprendere?]] è la domanda sulle prove che sta dietro a questa pagina, e [[study-with-ai]] copre le routine di lavoro. [[ai-anxiety-wellbeing]] porta più avanti il lato dell'ansia, e [[guardrails]] spiega come un'impalcatura diventa un sostituto. La prospettiva sulla progettazione dei corsi è in [[incorporating-ai-literacy|Come posso integrare l'alfabetizzazione all'IA nel mio corso?]] e in [[ai-literacy-evidence|Quali prove esistono sugli interventi di alfabetizzazione all'IA nell'istruzione superiore?]].
+[[does-ai-help-students-learn|Usare l'IA aiuta davvero gli studenti ad apprendere?]] è la domanda sulle prove che sta dietro a questa pagina, e [[study-with-ai|come dovrei usare l'IA per studiare]] copre le routine di lavoro. [[ai-anxiety-wellbeing|Come influisce l'IA sull'ansia]] porta più avanti il lato dell'ansia, e [[guardrails|salvaguardie]] spiega come un'impalcatura diventa un sostituto. La prospettiva sulla progettazione dei corsi è in [[incorporating-ai-literacy|Come posso integrare l'alfabetizzazione all'IA nel mio corso?]] e in [[ai-literacy-evidence|Quali prove esistono sugli interventi di alfabetizzazione all'IA nell'istruzione superiore?]].

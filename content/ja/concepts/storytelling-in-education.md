@@ -35,7 +35,7 @@ connected_articles: [motibo-digital-storytelling-robots-motivation-2026, robobud
 
 ## はじめに
 
-ストーリーテリングは、[[motivation]]、[[student-engagement]]、そして[[constructivist|構成主義]]の[[learning-theories|学習理論]]に根ざしています。それは[[language-learning]]、[[creativity]]、[[social-emotional-learning]]、そして理解を支えます。AI 時代には、[[llm|LLM 駆動の]]およびロボットを介したストーリーテリングが、学習者と[[agentic-ai|AI エージェント]]が共に物語を組み立てる共創と、学習者に応答する相互的な物語を可能にします。
+ストーリーテリングは、[[motivation|動機づけ]]、[[student-engagement|学生の関与]]、そして[[constructivist|構成主義]]の[[learning-theories|学習理論]]に根ざしています。それは[[language-learning|言語学習]]、[[creativity|創造性]]、[[social-emotional-learning|社会情緒的学習]]、そして理解を支えます。AI 時代には、[[llm|LLM 駆動の]]およびロボットを介したストーリーテリングが、学習者と[[agentic-ai|AI エージェント]]が共に物語を組み立てる共創と、学習者に応答する相互的な物語を可能にします。
 
 ## 知識ベースの研究に現れるストーリーテリング
 
@@ -48,7 +48,7 @@ connected_articles: [motibo-digital-storytelling-robots-motivation-2026, robobud
 
 - **物語は評価の枠組みであり、単なる出力の行き先ではない。** トルコの就学前教育の現場では、22人の子どもたちが、教師がすべての画像プロンプトを書く形で絵本を制作した。生成された画像に対する彼らの判断は物語との適合性に関するもの——4つの候補のうちどれをクラスとして残すか、「パイロットのような」追加のオブジェクトが場にふさわしいか、頼んだ花が描かれていないせいでその画像が醜いのか——であり、それが「眼鏡をかけた蝶なんてありえない」といった妥当性の判断と並べて置かれていた([[konca-preschool-genai-storytelling-ai-literacy-2026|Konca & Yigit-Gencten, 2026]])。物語作りは、クラスが出力を特徴ごとに吟味する理由を与え、まさにそれによって、ツールについての彼らの推論がそもそも見えるものになったのである。
 
-ストーリーテリングは、[[student-engagement]]、[[motivation]]、[[creativity]]、[[educational-robotics]]、[[language-learning]]、[[social-emotional-learning]]、そして[[educational-robotics]]につながります。
+ストーリーテリングは、[[student-engagement|学生の関与]]、[[motivation|動機づけ]]、[[creativity|創造性]]、[[educational-robotics|教育におけるロボット]]、[[language-learning|言語学習]]、[[social-emotional-learning|社会情緒的学習]]、そして[[educational-robotics|教育におけるロボット]]につながります。
 
 ## よくある誤解
 

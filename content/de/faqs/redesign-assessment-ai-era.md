@@ -27,7 +27,7 @@ ai_assist:
 
 Sie halten wahrscheinlich eine Aufgabe in der Hand, die jahrelang funktioniert hat und nun Arbeiten zurückgibt, die Sie nicht verteidigen können. Die Note sagt A; das Artefakt stammt womöglich überwiegend vom Werkzeug. Oder eine studierende Person ficht eine schlechte Note aus Gründen an, die Sie nicht prüfen können, oder Ihr Studiengang schreibt seine Prüfungsordnung um und fragt Sie, was sich in Ihrem Kurs bis zum nächsten Semester ändern soll.
 
-Die kurze Antwort: Entscheiden Sie, wovon die Note Beleg sein **soll**, bauen Sie mindestens einen Schritt in die Aufgabe ein, den die studierende Person ohne das Werkzeug absolviert, und lassen Sie die Rubrik die Begründung bezahlen und nicht nur das Produkt. Eine Neugestaltung, die den zweiten und dritten Schritt auslässt, ändert, wie Arbeiten entstehen, ohne zu ändern, was die Note stützen kann.
+Die kurze Antwort: Entscheiden Sie, wovon die Note Beleg sein **soll**, bauen Sie mindestens einen Schritt in die Aufgabe ein, den die studierende Person ohne das Werkzeug absolviert, und lassen Sie die [[rubrics|Rubrik]] die Begründung bezahlen und nicht nur das Produkt. Eine Neugestaltung, die den zweiten und dritten Schritt auslässt, ändert, wie Arbeiten entstehen, ohne zu ändern, was die Note stützen kann.
 
 ## Die kurze Version
 
@@ -43,7 +43,7 @@ Die kurze Antwort: Entscheiden Sie, wovon die Note Beleg sein **soll**, bauen Si
 
 ## Entscheiden Sie, wovon die Note Beleg ist
 
-Beginnen Sie damit, ausdrücklich zu benennen, welche Fähigkeit die Note repräsentieren soll. Bewerten Sie, was eine studierende Person selbstständig kann, was sie mit KI angemessen erreichen kann, ihre Fähigkeit, KI zu beurteilen und anzuleiten, oder eine Kombination davon? [[assessment-validity|Assessmentvalidität]] behandelt das als Validitätsproblem: Ein poliertes Artefakt ist kein ausreichender Beleg mehr dafür, dass die studierende Person über die Fähigkeit verfügt, die das Artefakt offenbar zeigt. Das ist die prüfungsseitige Hälfte desselben Arguments; die durchsetzungsseitige Hälfte steht in [[reduce-ai-cheating]], und die allgemeine Validitätsrahmung zieht sich durch [[evaluating-ai-interventions-methods]].
+Beginnen Sie damit, ausdrücklich zu benennen, welche Fähigkeit die Note repräsentieren soll. Bewerten Sie, was eine studierende Person selbstständig kann, was sie mit KI angemessen erreichen kann, ihre Fähigkeit, KI zu beurteilen und anzuleiten, oder eine Kombination davon? [[assessment-validity|Assessmentvalidität]] behandelt das als Validitätsproblem: Ein poliertes Artefakt ist kein ausreichender Beleg mehr dafür, dass die studierende Person über die Fähigkeit verfügt, die das Artefakt offenbar zeigt. Das ist die prüfungsseitige Hälfte desselben Arguments; die durchsetzungsseitige Hälfte steht in [[reduce-ai-cheating|Wie kann ich KI-Betrug in meinem Kurs reduzieren?]], und die allgemeine Validitätsrahmung zieht sich durch [[evaluating-ai-interventions-methods|Welche Maße]].
 
 Sagen Sie die Antwort im Syllabus, im Aufgabenzettel und in der Rubrik. Studierende lesen drei Dokumente und befolgen das, das am konkretesten ist. „KI-Nutzung ist mit Quellenangabe erlaubt" ist keine Aussage darüber, was Sie messen, und gibt einer studierenden Person keine Möglichkeit zu wissen, ob die erlaubte Nutzung das untergräbt, was Sie benoten.
 
@@ -65,7 +65,7 @@ Das Konzept [[authentic-assessment|Authentische Prüfung]] betont zudem realisti
 
 ## Gehen Sie die Aufgabe Schritt für Schritt durch und setzen Sie die Grenze dort
 
-Die aufgabenbezogene Methode, die das handhabbar macht, ist die, die [[mccorkle-aligned-genai-course-policy-2025|McCorkle]] dokumentiert: Erfassen Sie jeden Schritt, den eine studierende Person ausführt, fragen Sie bei jedem Schritt „was genau bewerte ich hier?", und leiten Sie die KI-Grenze aus der Antwort ab; so werden auch die Erwartungen hinter [[reduce-ai-cheating]] ausdrücklich und durchsetzbar.
+Die aufgabenbezogene Methode, die das handhabbar macht, ist die, die [[mccorkle-aligned-genai-course-policy-2025|McCorkle]] dokumentiert: Erfassen Sie jeden Schritt, den eine studierende Person ausführt, fragen Sie bei jedem Schritt „was genau bewerte ich hier?", und leiten Sie die KI-Grenze aus der Antwort ab; so werden auch die Erwartungen hinter [[reduce-ai-cheating|Wie kann ich KI-Betrug in meinem Kurs reduzieren?]] ausdrücklich und durchsetzbar.
 
 Führen Sie das einmal an Ihrer umstrittensten Aufgabe durch und schreiben Sie das Ergebnis in den Aufgabenzettel. Ein typisches Ergebnis trennt sauber: Die frühen Schritte der Materialsammlung und des Entwurfs sind die, in denen das Konstrukt lebt und in denen das Werkzeug den Schaden anrichtet, während Formatierung, Quellenprüfung und Sprachredaktion Schritte sind, in denen die Werkzeugnutzung für Ihr Konstrukt unsichtbar ist und wahrscheinlich ohne Einschränkung erlaubt sein sollte. Pauschale Erlaubnisse und pauschale Verbote scheitern beide, weil die Antwort sich tatsächlich nach Schritt unterscheidet.
 
@@ -97,7 +97,7 @@ Der Zweck zählt so viel wie die Mechanik. [[ai-agents-joyful-assessment-third-s
 
 **„Das benachteiligt ängstliche Studierende und [[inclusive-learning|Studierende mit Behinderungen]]."** Das kann es. Mündliche Live-Komponenten brauchen vorab geplante Nachteilsausgleiche, eine Formatwahl, wo das Konstrukt es zulässt, und Aufmerksamkeit für sprachliche Unterschiede und Beurteilungsbias. Prüfen Sie die Fähigkeit, nicht die Aufführungsbedingungen.
 
-**„Wir sollten einfach einen Detektor kaufen."** Das Trennschärfe-Ergebnis spricht dagegen, ihn zum Rückgrat des Designs zu machen: Wenn falsch positive Befunde schneller steigen als richtig positive, macht stärkere Überwachung das Verbergen relativ attraktiver. Erkennung kann in einer Antwort einen Platz haben, die auch die Aufgabe neu gestaltet, und [[should-we-use-ai-detectors]] behandelt dieses Argument.
+**„Wir sollten einfach einen Detektor kaufen."** Das Trennschärfe-Ergebnis spricht dagegen, ihn zum Rückgrat des Designs zu machen: Wenn falsch positive Befunde schneller steigen als richtig positive, macht stärkere Überwachung das Verbergen relativ attraktiver. Erkennung kann in einer Antwort einen Platz haben, die auch die Aufgabe neu gestaltet, und [[should-we-use-ai-detectors|Sollten wir KI-Detektoren nutzen?]] behandelt dieses Argument.
 
 **„Studierende werden KI sowieso nutzen."** Das werden sie, und die Designfrage ist, welche Antwort Ihre Aufgabe am einfachsten macht. Wenn Offenlegung die studierende Person nichts kostet und die Rubrik den Prozess bezahlt, nehmen die meisten sie; wenn Offenlegung Verdacht einlädt, wird Verbergen zur rationalen Wahl.
 
@@ -115,4 +115,4 @@ Der Zweck zählt so viel wie die Mechanik. [[ai-agents-joyful-assessment-third-s
 
 ## Wohin als Nächstes
 
-Das Validitätsargument hinter der ganzen Seite steht in [[assessment-validity|Assessmentvalidität]]; das durchsetzungsseitige Gegenstück ist [[reduce-ai-cheating]], mit [[course-ai-policy]] daneben. [[writing-instruction-ai-best-practices]] behandelt die Formulierungen, die Studierende tatsächlich befolgen, und [[evaluating-ai-interventions-methods]] behandelt, ob das Werkzeug, um das Sie herum gestalten, überhaupt funktioniert.
+Das Validitätsargument hinter der ganzen Seite steht in [[assessment-validity|Assessmentvalidität]]; das durchsetzungsseitige Gegenstück ist [[reduce-ai-cheating|Wie kann ich KI-Betrug in meinem Kurs reduzieren?]], mit [[course-ai-policy|Wie schreibe ich eine Kurs-KI-Richtlinie]] daneben. [[writing-instruction-ai-best-practices|Was sind Best Practices für Schreibunterweisung im Kontext von KI?]] behandelt die Formulierungen, die Studierende tatsächlich befolgen, und [[evaluating-ai-interventions-methods|Welche Maße]] behandelt, ob das Werkzeug, um das Sie herum gestalten, überhaupt funktioniert.

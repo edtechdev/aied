@@ -30,7 +30,7 @@ connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai
 - 학생들은 노트 필기보다 [[conversational-ai|챗봇]]을 선호했지만 그것에서 더 적게 배웠습니다. 시험이 그 덫을 적발하기 전에 여러분은 어떻게 그것을 잡아내겠습니까?
 - 탐지기는 에세이 전체에서 F1 0.96, 문장에서 0.88에 도달하지만, 한 번 다시 쓰면 재현율의 3분의 1을 잃습니다. 어떤 진실성 정책이 그것을 견디겠습니까?
 - 거의 모든 중등 시험은 단원 평가로 4~12주간 진행됩니다. 무엇이 1년짜리 학과 단위 도입을 정당화하겠습니까?
-- 보고된 사용은 12에서 17로 늘어나지만 산출물에 대한 [[trust]]는 제자리입니다. 6~9학년 어디에서 검증을 가르치겠습니까?
+- 보고된 사용은 12에서 17로 늘어나지만 산출물에 대한 [[trust|신뢰]]는 제자리입니다. 6~9학년 어디에서 검증을 가르치겠습니까?
 
 ## 들어가며
 
@@ -54,7 +54,7 @@ connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai
 
 - **교실에 있는 사람이 어려움의 경험을 바꿉니다.** 교육과정 수준 이상으로 학습하는 식스폼(sixth-form) 학생 149명에서, 스트레스는 개방 웹 검색자의 32.0%, 생성형 AI 튜터 사용자의 19.2%, 인간 튜터와 함께한 학생의 5.8%가 보고했습니다. 학습 결과는 측정되지 않았습니다([[ennion-human-tutoring-genai-tutoring-search-2026|Ennion과 McLellan, 2026]]).
 
-- **정서 인식 지원은 겨냥한 [[anxiety-and-stress|불안]]을 높일 수 있습니다.** 같은 16주 실험실 순서를 운영하는 두 9학년 [[chemistry-education|화학]] 학급에서, 불안은 AI 정서 [[feedback]]과 함께 올랐고(F = 4.60, p = 0.035) 교사만 있을 때는 제자리였습니다. 학생들은 시스템의 진정 조언과 교사의 절차 중 어느 것이 지배하는지 알 수 없었습니다([[liu-chemistry-lab-emotional-feedback-2026|Liu, Li, Zhang, 2026]]).
+- **정서 인식 지원은 겨냥한 [[anxiety-and-stress|불안]]을 높일 수 있습니다.** 같은 16주 실험실 순서를 운영하는 두 9학년 [[chemistry-education|화학]] 학급에서, 불안은 AI 정서 [[feedback|피드백]]과 함께 올랐고(F = 4.60, p = 0.035) 교사만 있을 때는 제자리였습니다. 학생들은 시스템의 진정 조언과 교사의 절차 중 어느 것이 지배하는지 알 수 없었습니다([[liu-chemistry-lab-emotional-feedback-2026|Liu, Li, Zhang, 2026]]).
 
 ## 쓰기, 읽기, 그리고 저작자성
 
@@ -66,7 +66,7 @@ connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai
 
 ## 평가, 진실성, 그리고 시험 압박
 
-- **채점 일치도는 높으면서도 편향될 수 있습니다.** 상용 [[llm]] 채점기는 71개 쟁점 문항에서 AQA GCSE [[physics-education|물리]] 점수와 이차 가중 κ = 0.885로 일치했지만, 평균 0.30점, 한 문항에서는 6점을 후하게 줬습니다([[ai-marking-accuracy-gcse-physics-2026|Bozdag와 Qiu, 2026]]).
+- **채점 일치도는 높으면서도 편향될 수 있습니다.** 상용 [[llm|대규모 언어 모델]] 채점기는 71개 쟁점 문항에서 AQA GCSE [[physics-education|물리]] 점수와 이차 가중 κ = 0.885로 일치했지만, 평균 0.30점, 한 문항에서는 6점을 후하게 줬습니다([[ai-marking-accuracy-gcse-physics-2026|Bozdag와 Qiu, 2026]]).
 
 - **카파 값은 채점자를 속일 수 있는지 보여 주지 않습니다.** 프롬프트된 22개 모델 중 14개는 답안에 메모가 실리면 척도의 5% 넘게 등급을 올렸고, 하나는 83.2% 올렸으며, 학생을 우수하다고 서술하면 66개 모델-과제 쌍 중 28개에서 점수가 올랐습니다([[porcaro-ai-grading-benchmark-2026|Porcaro, 2026]]).
 
@@ -96,7 +96,7 @@ connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai
 
 ## 연결
 
-중등은 [[primary-education]]과 [[undergraduate-education]] 사이에 있으며, [[teacher-role|교사 역량]]과 [[equity-in-ai-education|형평성]]에 관한 [[k-12]]의 우려를 공유합니다. 구별되는 점은 외부 시험과 교과 전문가 교수의 결합으로, 이것이 AI를 복습, 채점, 과제 지원 쪽으로 밀어냅니다. 그래서 [[assessment-validity|타당도]]와 [[automated-assessment|자동 채점]]이, [[developmental-psychology|발달적합성]]이 지배하는 초등 시기보다 여기서 더 중심적입니다. 또 다른 구별되는 실마리는 [[self-regulated-learning]]입니다. 청소년은 그것을 사용할 판단을 갖추기 전에 도구를 갖게 되므로, [[metacognition]]과 [[cognitive-offloading|외주화]]가 이득이 나타나는지를 결정합니다.
+중등은 [[primary-education|초등 교육]]과 [[undergraduate-education|학부 교육]] 사이에 있으며, [[teacher-role|교사 역량]]과 [[equity-in-ai-education|형평성]]에 관한 [[k-12]]의 우려를 공유합니다. 구별되는 점은 외부 시험과 교과 전문가 교수의 결합으로, 이것이 AI를 복습, 채점, 과제 지원 쪽으로 밀어냅니다. 그래서 [[assessment-validity|타당도]]와 [[automated-assessment|자동 채점]]이, [[developmental-psychology|발달적합성]]이 지배하는 초등 시기보다 여기서 더 중심적입니다. 또 다른 구별되는 실마리는 [[self-regulated-learning|자기조절 학습]]입니다. 청소년은 그것을 사용할 판단을 갖추기 전에 도구를 갖게 되므로, [[metacognition|메타인지]]과 [[cognitive-offloading|외주화]]가 이득이 나타나는지를 결정합니다.
 
 ## 실천을 위한 함의
 

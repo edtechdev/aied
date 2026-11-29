@@ -6,10 +6,10 @@ weight: 78
 foundations: [ai-literacy, educational-development, teacher-role]
 assessment: [ai-feedback-quality]
 audience: [instructors, faculty developers]
-updated: "2026-11-15T15:43:08-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 translation_of: faqs/ai-save-instructor-time
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-21T11:03:45-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ Jest czwartkowy wieczór ósmego tygodnia. Trzy konspekty lekcji są potrzebne d
 
 Obie relacje opisują to samo narzędzie. Oszczędza czas przy tworzeniu materiału, który i tak trzeba by redagować, a kosztuje czas, gdy się je kieruje na osąd o konkretnym studencie. To, czy oszczędność staje się czyjaś, zależy od decyzji, której większość prowadzących nigdy nie podejmuje: na co są odzyskane godziny.
 
-Wniosek na zebranie: oddać pierwszy szkic i zachować osąd. Konspekty lekcji, rozwiązane przykłady, pytania do dyskusji, pozycje quizów [[formative-assessment|kształtujących]], alternatywne wyjaśnienia, brzmienie rubryk i rutynowy tekst administracyjny to praca, którą można wyspecyfikować, sprawdzić i poprawić. Cele, oceny końcowe i każda decyzja o konkretnej osobie uczącej się zostają przy prowadzącym. Warto nazwać, co kupuje uwolniona godzina, bo dowody na oszczędzanie czasu są dowodami o tym, gdzie ten czas idzie.
+Wniosek na zebranie: oddać pierwszy szkic i zachować osąd. Konspekty lekcji, rozwiązane przykłady, pytania do dyskusji, pozycje quizów [[formative-assessment|kształtujących]], alternatywne wyjaśnienia, brzmienie [[rubrics|rubryk]] i rutynowy tekst administracyjny to praca, którą można wyspecyfikować, sprawdzić i poprawić. Cele, oceny końcowe i każda decyzja o konkretnej osobie uczącej się zostają przy prowadzącym. Warto nazwać, co kupuje uwolniona godzina, bo dowody na oszczędzanie czasu są dowodami o tym, gdzie ten czas idzie.
 
 ## W skrócie
 
@@ -47,6 +47,8 @@ Drugi zbiór danych w tej samej pracy, ponad 104 000 wiadomości od ponad 15 000
 
 To przesunięcie, a nie redukcja: z [[generative-ai|generatywnego SI]] dostaje się różnicę między pustą stroną a szkicem dość konkretnym, by się z nim spierać.
 
+Dwa badania Teacher Choices kładą to samo ustalenie na zegar. W 68 angielskich szkołach średnich czas przygotowania lekcji z przedmiotów przyrodniczych dla klas 7 i 8 spadł z 81,5 do 56,2 minuty tygodniowo, co daje oszczędność 25,3 minuty, bez wykrytej utraty jakości ([[roy-chatgpt-lesson-preparation-nfer-2024|Roy i in., 2024]]). Dawka była mała i malała: narzędzie objęło 39% wskazanych lekcji w pierwszych pięciu tygodniach i 29% w drugich. Badanie Aila w szkołach podstawowych wykazało czas planowania 2,51 godziny tygodniowo wobec 3,32, czyli o jedną piątą mniej, na narzędziu, które dotarło do 7% lekcji i traciło zasięg w ciągu semestru ([[roy-aila-lesson-planning-teacher-choices-2026|Roy i in., 2026]]).
+
 ## Dopasować zadanie do tego, co narzędzie robi dobrze
 
 Jakość jest nierówna w schemacie dość stałym, by planować wokół niego. Zaślepieni recenzenci woleli wersje SI podsumowań lekcji i biletów wyjściowych w 59,7% przypadków od materiałów zaprojektowanych przez profesjonalistów, a materiał SI do treści licealnych woleli w 59,2% przypadków. Oszczędność rośnie też tam, gdzie pewność siebie jest najniższa: nauczanie poza własnym przedmiotem to przypadek o najszerszej luce między tym, co daje narzędzie, a tym, co napisałoby się samemu.
@@ -54,6 +56,8 @@ Jakość jest nierówna w schemacie dość stałym, by planować wokół niego. 
 Dwie kategorie idą w drugą stronę. Na materiale na poziomie szkoły podstawowej ludzie byli preferowani w około 65% przypadków pod względem trafności rozwojowej. Celowe [[scaffolding|rusztowania]] dla [[multilingual-learning|wielojęzycznych]] [[learners|uczących się]] i uczniów w [[special-education|kształceniu specjalnym]] wracały neutralne, a nie błędne, co jest gorsze, niż brzmi, bo neutralne rusztowanie to takie, które odbudowuje się od zera.
 
 Test, który to przewiduje, zanim poświęci się na to cały wieczór: czy da się podać specyfikację dość precyzyjnie, by sprawdzić wynik? Bilet wyjściowy z jednego celu, tak. Czy akapit pasuje do konkretnego dziewięcioletniego ucznia czytającego dwa lata poniżej poziomu klasy, nie.
+
+Szkolenie to przypadek, który czysto rozdziela oba efekty. W badaniu z trzema ramionami dostęp do ChatGPT skrócił czas przygotowania o 34%, a wcześniejsze szkolenie skróciło go o dalsze 21%, podczas gdy dodatkowe szkolenie nie dało żadnego dodatkowego zysku w zaślepionych ocenach jakości ([[appel-genai-teacher-lesson-preparation-experiment-2026|Appel i in., 2026]]). Szybciej i lepiej rozeszły się: wytrenowana strategia była szybsza, nie będąc lepszą.
 
 ## Dać odzyskanej godzinie miejsce docelowe
 

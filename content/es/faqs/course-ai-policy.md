@@ -3,6 +3,7 @@ title: "¿Cómo redacto una política de IA para un curso y la comunico al estud
 created: "2026-09-22T18:29:10-04:00"
 updated: "2026-11-23T14:15:00-05:00"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
+connected_podcasts: [design-dont-detect]
 weight: 70
 type: faq
 foundations: [academic-integrity, framing-ai-use-for-students, reducing-ai-misuse]
@@ -168,4 +169,4 @@ Escribir la política es la comunicación. Kim et al. encontraron cinco sitios d
 
 ## Adónde ir después
 
-La gobernanza, la política de datos, la contratación y los ciclos de revisión corresponden a [[institutional-ai-policy|¿Cómo escribimos e implementamos una política institucional de IA?]]; las reglas institucionales y de distrito obligatorias están en [[educational-policy-ai]] y [[governance]]. Reconstruir la tarea para que una nota siga sustentando una inferencia defendible corresponde a [[redesign-assessment-ai-era|¿Cómo debería rediseñarse la evaluación para la era de la IA?]], el argumento sobre la aplicación de las reglas está en [[reduce-ai-cheating|¿Cómo puedo reducir las trampas con IA en mi curso?]], la decisión sobre los detectores en [[should-we-use-ai-detectors|¿Deberíamos usar detectores de IA?]] y el esquema de etiquetas en [[ai-assessment-scale-reform]].
+La gobernanza, la política de datos, la contratación y los ciclos de revisión corresponden a [[institutional-ai-policy|¿Cómo escribimos e implementamos una política institucional de IA?]]; las reglas institucionales y de distrito obligatorias están en [[educational-policy-ai|política educativa sobre IA]] y [[governance|gobernanza de la IA]]. Reconstruir la tarea para que una nota siga sustentando una inferencia defendible corresponde a [[redesign-assessment-ai-era|¿Cómo debería rediseñarse la evaluación para la era de la IA?]], el argumento sobre la aplicación de las reglas está en [[reduce-ai-cheating|¿Cómo puedo reducir las trampas con IA en mi curso?]], la decisión sobre los detectores en [[should-we-use-ai-detectors|¿Deberíamos usar detectores de IA?]] y el esquema de etiquetas en [[ai-assessment-scale-reform|Perkins et al. (2026)]].

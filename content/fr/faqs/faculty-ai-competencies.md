@@ -1,13 +1,13 @@
 ---
 title: "Quelles compétences les enseignants doivent-ils posséder à l'égard de l'IA ?"
 created: "2026-09-22T19:10:56-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 weight: 70
 foundations: [ai-literacy, educational-development, teacher-role, teacher-ai-competency]
 audience: [faculty developers, instructors]
 level: [adult learning]
-source_updated: "2026-11-20T08:06:12-05:00"
+source_updated: "2026-11-28T19:00:00-05:00"
 translation_of: faqs/faculty-ai-competencies
 translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
 contributors: [editor]
@@ -29,6 +29,7 @@ ai_assist:
     date: "2026-10-09"
     agent: hermes-agent
 connected_faqs: [faculty-development-ai, ai-save-instructor-time, top-10-findings-ai-education-instructors]
+connected_podcasts: [orchestrators-not-sages]
 ---
 
 *Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle.*
@@ -72,7 +73,7 @@ Un questionnaire peut même être trop bien prédit. [[moreira-choez-explainable
 
 La recherche sur les flux de travail enseignants à [[agentic-ai|agents multiples]] ajoute une seconde raison de tester plutôt que de demander : la pensée systémique, les convictions pédagogiques et l'[[self-efficacy|efficacité personnelle]] interagissent dans l'intégration de l'IA, si bien qu'une même séance produit des effets différents sur deux enseignants de même formation disciplinaire. Cela plaide pour une programmation différenciée, et contre l'atelier outil unique pour tous que la plupart des établissements proposent.
 
-La version peu coûteuse de l'évaluation par la performance est une tâche, non un instrument. Demandez à chaque participant d'apporter un devoir, de le réviser avec le modèle pendant la séance, puis de défendre la révision devant un collègue : qu'est-ce qui a changé, qu'évalue-t-elle maintenant, sur quoi l'étudiant ne peut-il plus être noté. Cela prend vingt minutes et vous apprend plus que n'importe quelle échelle d'appréciation de fin de journée.
+La version peu coûteuse de l'évaluation par la performance est une tâche, non un instrument. Demandez à chaque participant d'apporter un devoir, de le réviser avec le modèle pendant la séance, puis de défendre la révision devant un collègue : qu'est-ce qui a changé, qu'évalue-t-elle maintenant, sur quoi l'étudiant ne peut-il plus être noté. Cela prend vingt minutes et vous apprend plus que n'importe quelle échelle d'appréciation de fin de journée. Une variante de comparaison teste la même chose avec un contraste plus net : demandez aux participants de planifier une leçon, faites rédiger la même leçon par le modèle, puis demandez-leur de rendre compte de ce qu'ils ont gardé, changé ou rejeté. [[yip-preservice-lesson-planning-genai-judgement-2026|Yip et al. (2027)]] ont conduit cette séquence avec 18 enseignants en formation initiale et ont trouvé trois schémas stables — traditionalistes centrés sur l'enseignant, collaborateurs sélectifs et stratèges émergents — qui suivaient l'expérience préalable et les convictions sur la responsabilité d'une leçon plutôt que l'aisance avec les invites. Deux limites comptent si vous l'adoptez : la tâche produit des preuves de raisonnement évaluatif mais aucun critère partagé pour le juger, et c'est un protocole d'entretien de recherche, non un instrument validé.
 
 ## Attendez-vous à ce que le point faible soit l'intégration
 
@@ -144,4 +145,4 @@ La résistance est un manque de connaissances à combler. L'aversion au risque p
 
 ## Où aller ensuite
 
-Le pendant côté étudiant est [[incorporating-ai-literacy]], et [[ai-literacy-evidence]] traite de la solidité de ce corpus de preuves sur la littératie. Pour la synthèse de la recherche destinée aux enseignants, voir [[top-10-findings-ai-education-instructors]] ; [[teacher-ai-competency|Teacher AI Competency]] et [[educational-development|Faculty Development]] portent la matière des référentiels, et [[course-ai-policy]] est le document que la plupart de ce travail de développement finit par produire.
+Le pendant côté étudiant est [[incorporating-ai-literacy|comment intégrer la littératie en IA dans mon cours ?]], et [[ai-literacy-evidence|que disent les données probantes sur les interventions de littératie en IA dans l'enseignement supérieur ?]] traite de la solidité de ce corpus de preuves sur la littératie. Pour la synthèse de la recherche destinée aux enseignants, voir [[top-10-findings-ai-education-instructors|quels sont les 10 principaux résultats de la recherche sur l'IA en éducation que les enseignants devraient connaître ?]] ; [[teacher-ai-competency|Teacher AI Competency]] et [[educational-development|Faculty Development]] portent la matière des référentiels, et [[course-ai-policy|comment rédiger une politique d'usage de l'IA pour un cours]] est le document que la plupart de ce travail de développement finit par produire.

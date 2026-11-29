@@ -24,7 +24,7 @@ ai_assist:
 
 *Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker.*
 
-U vraagt twintig vragen op basis van uw hoorcollegeaantekeningen. Ze komen terug met antwoordsleutels, uitleg, moeilijkheidslabels en categorieën uit de taxonomie van Bloom, in een opgemaakt document dat af lijkt. Uw naam komt er straks op te staan.
+U vraagt twintig vragen op basis van uw hoorcollegeaantekeningen. Ze komen terug met antwoordsleutels, uitleg, moeilijkheidslabels en categorieën uit [[bloom-taxonomy|de taxonomie van Bloom]], in een opgemaakt document dat af lijkt. Uw naam komt er straks op te staan.
 
 Hier is het korte antwoord: gegenereerde vragen zijn kandidaten, geen beoordeling. Los elke vraag zelf op, controleer wat het item van een student werkelijk vraagt, en zoek uit hoe studenten erop reageren voordat het meetelt. In de twee grootste studies in deze kennisbank is het interessante signaal niet dat generatie werkt, maar waar ze faalt. Iteratieve generatie binnen een vakspecifieke workflow leverde bruikbare multiplechoice-examens op in 71 collegeklassen ([[assessing-quality-ai-generated-exams-field-2025|Isley et al., 2025]]). In een data-science-audit van 311 ingezette vragen volgden de moeilijkheidslabels van het model bijna perfect de Blooms-niveaus die het er zelf bij had gegenereerd (Spearman ρ = 0,90), terwijl ze met wat studenten werkelijk scoorden op ρ = 0,06 zaten ([[student-llm-use-ai-question-difficulty-data-science-2026|An en Wang, 2026]]). Het label was een beschrijving van de prompt, geen meting van het item.
 
@@ -60,7 +60,7 @@ Controleer vervolgens de afstemming: levert het antwoorden bewijs voor de beoogd
 
 Lees de formulering zoals een student dat zou doen. Is de benodigde informatie aanwezig, en is ambiguïteit die niets met uw construct te maken heeft verwijderd?
 
-Bekijk de opties en de scoringsregels samen. Zijn de afleiders plausibel en onderscheiden van elkaar en van de sleutel, en erkent de sleutel legitieme alternatieve antwoorden die uw rubric zou honoreren?
+Bekijk de opties en de scoringsregels samen. Zijn de afleiders plausibel en onderscheiden van elkaar en van de sleutel, en erkent de sleutel legitieme alternatieve antwoorden die uw [[rubrics|rubric]] zou honoreren?
 
 Vraag ten slotte wie het item uitsluit. Leeslast, culturele context, beeldmateriaal en opmaak kunnen eisen stellen die niets met de uitkomst te maken hebben. Voor een meertalige of gehandicapte student meet een item dat snel lezen beloont iets wat u niet bedoelde, en [[differential-effects-across-learner-groups|prestaties per subgroep]] is waar dat zichtbaar wordt.
 
@@ -93,7 +93,6 @@ In een inleidend sociologievak kan de uitkomst zijn: een structurele verklaring 
 De docent controleert of het scenario de sleutel werkelijk ondersteunt, of geen twee opties hetzelfde idee uitdrukken, en of het antwoorden niet afhangt van terminologie die het vak nooit heeft ingevoerd. Een vervolgvraag van één regel, „welk detail ondersteunt uw keuze?”, brengt de redenering naar boven die de gekozen optie verbergt. De aanpassing is als itemptype ongetest, en haar waarde is smaller: de reviewvragen hierboven kunnen worden beantwoord voordat een item wordt afgenomen, en een slechte sleutel kan worden hersteld voordat studenten hem zien.
 
 Wanneer studenten op schaal onvrede melden, heeft dat signaal structuur. In een analyse van 5.214.211 sessies met oefenvragen in een tekstboekplatform kwamen duimpjes omlaag op 2,00 per 1.000 sessies tegen 3,31 duimpjes omhoog, en slechts 22.844 van de 809.848 vragen kreeg ooit een beoordeling ([[johnson-student-ratings-automatically-generated-questions-2025|Johnson et al., 2025]]). Het patroon in de stemmen was niet willekeurig: vragen die om een bijwoord als antwoord vroegen, kregen 5,23 duimpjes omlaag per 1.000 tegen 1,76 voor vragen met een bijvoeglijk naamwoord, en ook het belang van de zin (oddsratio 2,38) en de gelijkenis van de antwoordtekst (1,64) bewogen de beoordeling. De afgestelde vuistregel van de auteurs was ongeveer 1,62 afkeuringen per 1.000 wanneer beide belangssignalen aanwezig waren. Het praktische punt is dat beoordelingen door studenten een traag maar echt meetkanaal zijn: een platform dat herhaaldelijk afgekeurde vragen verwijdert, sluit de lus, en een docent die een paar items test, krijgt hetzelfde signaal sneller door te vragen welk detail de student betwijfelde.
-
 
 Voor studenten die hun eigen oefenvragen genereren, geldt dezelfde regel op hun niveau: probeer het item, controleer de uitleg tegen cursusbronnen, en breng de onoplosbare gevallen naar iemand die het vak kent. [[study-with-ai|Oefenpraktijk]] die studenten leert gegenereerde sleutels onkritisch te accepteren, leert de verkeerde gewoonte aan.
 

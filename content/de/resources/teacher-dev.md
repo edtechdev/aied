@@ -40,7 +40,7 @@ Die Enge ist der Wert. Ein [[game-based-learning|Wiederholungsspiel]], bei dem e
 
 ## Was man damit tun kann
 
-Man filtert die Galerie nach Fach oder danach, ob eine App sich an Lernende richtet oder ein Werkzeug für Lehrkräfte ist, und nutzt sie dann direkt im Browser. Nichts hier ist eine Plattform, die man einführt: Jede App adressiert einen wiederkehrenden Moment im Unterricht, sodass eine Lehrkraft die passende nimmt, und die Arbeit an der [[accessibility]] zeigt sich in ruhiger Gestaltung, großen Zielen und druckbaren Ausgaben statt in einem Einstellungsfenster.
+Man filtert die Galerie nach Fach oder danach, ob eine App sich an Lernende richtet oder ein Werkzeug für Lehrkräfte ist, und nutzt sie dann direkt im Browser. Nichts hier ist eine Plattform, die man einführt: Jede App adressiert einen wiederkehrenden Moment im Unterricht, sodass eine Lehrkraft die passende nimmt, und die Arbeit an der [[accessibility|Barrierefreiheit]] zeigt sich in ruhiger Gestaltung, großen Zielen und druckbaren Ausgaben statt in einem Einstellungsfenster.
 
 ## Für wen es gedacht ist
 

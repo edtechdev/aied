@@ -2,6 +2,8 @@
 title: "Miten suunnittelen tekoälyn henkilöstökoulutuksen, joka todella muuttaa käytäntöä?"
 created: "2026-09-16T15:58:20-04:00"
 connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
+connected_videos: [educators-ai-evolution]
+connected_podcasts: [orchestrators-not-sages]
 weight: 65
 type: faq
 foundations: [educational-development, teacher-role, teacher-ai-competency]
@@ -11,9 +13,9 @@ audience: [faculty developers, administrators]
 discipline: [teacher education]
 level: [higher ed, k 12]
 institutions: [change-management]
-updated: "2026-11-08T04:01:00-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 translation_of: faqs/faculty-development-ai
-source_updated: "2026-11-06T13:59:54-05:00"
+source_updated: "2026-11-20T08:06:12-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -38,7 +40,7 @@ Kokouksen ydinsanoma: standardoi istuntosykli, jossa jokainen osallistuja tuo to
 
 **2.** Laita verifiointi, ilmoittaminen ja riskienhallinta työmalliin, jossa niitä käytetään, jotta hermostuneella osallistujalla on paikka, johon huolensa laskea.
 
-**3.** Käytä tunnit arviointiin ja rubriikkeihin, jotka olivat lähtötilanteessa heikoin alue ja joissa mitattu hyöty oli suurin.
+**3.** Käytä tunnit arviointiin ja [[rubrics|rubriikkeihin]], jotka olivat lähtötilanteessa heikoin alue ja joissa mitattu hyöty oli suurin.
 
 **4.** Järjestä [[discipline-specific-aied|oppiainekohtaiset]] kohortit ja eriytä sitten niiden sisällä kokemuksen mukaan.
 
@@ -57,7 +59,6 @@ Kaksi muuta tulosta selittää, miksi esittelyt eivät kulje mukana. [[pishtari-
 Yhteistä näille tutkimuksille: oppiminen tuli materiaalin arvostelusta ja korjaamisesta. Ihmiset parantavat sitä, mikä on heidän edessään, ja he parantavat sitä nopeammin, kun kollega lukee sitä myös.
 
 Tutkimusosaaminen voi olla tavoite eikä sivutuote. Kuuden viikon tekoälytuetussa ohjelmassa, johon osallistui 105 kemian opettajaa, jokainen mitattu ulottuvuus parani esi- ja jälkitestin välillä (Cohenin dz = 0,47–0,63), ja suurin muutos oli tutkimusosaamisessa, joka nousi arvosta 3,50 (keskihajonta = 0,88) arvoon 4,16 (keskihajonta = 0,52; dz = 0,63) ([[ussenbay-chemistry-teachers-ai-professional-development-2026|Ussenbay ym. (2026)]]). Opettajien kuvaus tekoälystä siirtyi tiedonhaun ja kirjoittamisen työkalusta kohti tutkimuksen suunnittelun ja datapohjaisten päätösten tukea. Asetelma oli yksiryhmäinen esi- ja jälkitutkimus, joten pidä hyötyä ohjelmanäyttönä eikä kausaalivaikutuksena; sen lisäanti on konkreettinen tapa tehdä tutkijan roolista osa samaa täydennyskoulutussykliä.
-
 
 ## Lakkaa pitämästä taitoa puuttuvana palasena
 
@@ -155,4 +156,4 @@ Institutionaalinen mandaatti kantaa ohjelman. Kazakstanin kerroin romahti noin n
 
 ## Minne seuraavaksi
 
-[[faculty-ai-competencies]] käsittelee itse osaamistavoitetta, ja [[teacher-ai-competency|Opettajan tekoälyosaaminen]] sekä [[educational-development|Henkilöstön kehittäminen]] kantavat sen taustalla olevan kehikkomateriaalin. Tekoälyn rakentamisesta kurssiin työpajan sijaan ks. [[designing-ai-into-learning]]; laajemmasta institutionaalisesta kuvasta [[top-10-findings-ai-education-instructors]] ja [[institutional-ai-policy]].
+[[faculty-ai-competencies|Millaista osaamista opetushenkilöstö tarvitsee tekoälyn suhteen?]] käsittelee itse osaamistavoitetta, ja [[teacher-ai-competency|Opettajan tekoälyosaaminen]] sekä [[educational-development|Henkilöstön kehittäminen]] kantavat sen taustalla olevan kehikkomateriaalin. Tekoälyn rakentamisesta kurssiin työpajan sijaan ks. [[designing-ai-into-learning|Miten tekoäly pitäisi suunnitella osaksi oppimiskokemusta?]]; laajemmasta institutionaalisesta kuvasta [[top-10-findings-ai-education-instructors|mitkä ovat 10 keskeistä löydöstä tekoälyn koulutustutkimuksesta, jotka opettajan pitäisi tietää?]] ja [[institutional-ai-policy|miten oppilaitoksen tekoälyperiaate kirjoitetaan ja otetaan käyttöön?]].

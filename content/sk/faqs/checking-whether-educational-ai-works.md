@@ -52,7 +52,7 @@ Tejto literatúre dominujú dve rodiny čísel. Obe merajú, ako veľmi sa váš
 
 **Skóre zhody** (QWK, kvadraticky vážená kappa) merajú, ako tesne sa známky modelu zhodujú s známkami človeka. Model môže pri konečnej známke sedieť s hodnotiteľom a zároveň sa mýliť v tom prečo, a práve to prečo je časť, z ktorej sa študent učí.
 
-Študent sa môže dostať k nesprávnej odpovedi nesprávnou cestou, ktorá vyzerá ako správna, a žiadne skóre podobnosti si to nevšimne. Ak je uvažovanie to, na čom vám záleží, miera ho musí čítať: rubrika aplikovaná človekom alebo kontrola napísaná pre ten konkrétny krok.
+Študent sa môže dostať k nesprávnej odpovedi nesprávnou cestou, ktorá vyzerá ako správna, a žiadne skóre podobnosti si to nevšimne. Ak je uvažovanie to, na čom vám záleží, miera ho musí čítať: [[rubrics|rubrika]] aplikovaná človekom alebo kontrola napísaná pre ten konkrétny krok.
 
 Asistent kurzu Lineárne riadiace systémy to vykazuje správne. Jeho najlepšia konfigurácia dosiahla skóre podobnosti **0,4093** voči referenčným odpovediam, pričom zlepšenie bolo spoľahlivo merateľné nad nulou, a autori priamo uvádzajú, že tie čísla merajú formulácie a formát ([[lora-finetuned-control-systems-course-qa-2026|Lu et al., 2026]]). Skóre je nepresvedčivé a článok je napriek tomu užitočný, pretože hovorí, čo skóre pokrýva.
 
@@ -146,4 +146,4 @@ Simulovaní študenti robia hodnotenie bezplatným. Robia ho lacným a presúvaj
 
 ## Kam ďalej
 
-[[making-ai-better-at-supporting-learning|Ako dokážeme zlepšiť AI v podpore učenia v našom vlastnom predmete?]] pokrýva dizajnovú stranu toho istého problému. [[training-ai-tutors-to-guide-rather-than-answer]] sa zaoberá tréningovou cestou k doučovaciemu správaniu a [[evaluating-ai-interventions-methods]] je verzia tejto otázky pre vyučujúcich, kým [[reporting-interpreting-aied-research]] je verzia pre výskumníkov. Metódy sídlia pod [[ai-ed-evaluation]] a [[llm-training-and-fine-tuning]].
+[[making-ai-better-at-supporting-learning|Ako dokážeme zlepšiť AI v podpore učenia v našom vlastnom predmete?]] pokrýva dizajnovú stranu toho istého problému. [[training-ai-tutors-to-guide-rather-than-answer|Ako naučiť AI tútora viesť študentov namiesto odpovedania?]] sa zaoberá tréningovou cestou k doučovaciemu správaniu a [[evaluating-ai-interventions-methods|aké meradlá a výskumné metódy môže inštruktor použiť]] je verzia tejto otázky pre vyučujúcich, kým [[reporting-interpreting-aied-research|aké sú najlepšie postupy pri vykazovaní a interpretácii výskumu AI vo vzdelávaní?]] je verzia pre výskumníkov. Metódy sídlia pod [[ai-ed-evaluation]] a [[llm-training-and-fine-tuning]].

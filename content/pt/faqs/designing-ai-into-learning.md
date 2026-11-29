@@ -1,14 +1,16 @@
 ---
 title: "Como a IA deve ser incorporada ao desenho da experiência de aprendizagem?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-11-15T15:37:46-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 type: faq
 connected_faqs: [designing-educational-ai-software, developing-ai-tutor]
+connected_videos: [ai-adapted-learning-designer]
+connected_podcasts: [friction-is-your-friend]
 weight: 72
 foundations: [learning-design, reducing-ai-misuse]
 pedagogy: [active-learning, pedagogy, scaffolding]
 translation_of: faqs/designing-ai-into-learning
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:39:42-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -56,7 +58,7 @@ Aplique por tarefa, e não uma vez por ferramenta. Em quatro casos voltados a pr
 
 O padrão básico que sobrevive ao contato com uma turma real: **o estudante tenta, a IA apoia, o estudante avalia ou revisa, o estudante demonstra compreensão.**
 
-Na prática, isso significa pedir uma previsão ou solução inicial antes de qualquer assistência aparecer, e preferir perguntas, dicas, exemplos, contra-argumentos e [[feedback]] à conclusão imediata. Preserve a [[productive-failure|falha produtiva]] onde ela serve à aprendizagem. Exija verificação de afirmações consequentes, embuta explicação e [[learning-by-teaching|ensino de volta]], e retire o apoio à medida que a competência cresce. Mantenha algum trabalho sem IA para que os estudantes calibrem o que conseguem fazer sozinhos.
+Na prática, isso significa pedir uma previsão ou solução inicial antes de qualquer assistência aparecer, e preferir perguntas, dicas, exemplos, contra-argumentos e [[feedback|retroalimentação]] à conclusão imediata. Preserve a [[productive-failure|falha produtiva]] onde ela serve à aprendizagem. Exija verificação de afirmações consequentes, embuta explicação e [[learning-by-teaching|ensino de volta]], e retire o apoio à medida que a competência cresce. Mantenha algum trabalho sem IA para que os estudantes calibrem o que conseguem fazer sozinhos.
 
 A síntese [[reducing-ai-misuse|Reduzir o Uso Indevido de IA]] recomenda a mesma forma como sequência de pensar primeiro, IA depois, refletir, com pontos de verificação deliberados de avaliação.
 
@@ -86,7 +88,7 @@ Os dispositivos são governados por um critério de formação versus [[cognitiv
 
 ## Verifique se o alinhamento é real
 
-[[mcinnes-salvaging-constructive-alignment-genai-2026|a análise de discurso de McInnes e colegas]] de 14 documentos de orientação para o ensino superior adverte que conselhos enquadrados em eficiência, como usar IA generativa para redigir resultados de aprendizagem, rubricas e planos de curso, produzem [[assessment|alinhamento]] que parece alinhado enquanto negligenciam a metade construtiva. Resultados, atividades e avaliações são gerados como itens discretos, e não interdependentes.
+[[mcinnes-salvaging-constructive-alignment-genai-2026|a análise de discurso de McInnes e colegas]] de 14 documentos de orientação para o ensino superior adverte que conselhos enquadrados em eficiência, como usar IA generativa para redigir resultados de aprendizagem, [[rubrics|rubricas]] e planos de curso, produzem [[assessment|alinhamento]] que parece alinhado enquanto negligenciam a metade construtiva. Resultados, atividades e avaliações são gerados como itens discretos, e não interdependentes.
 
 O remédio deles é reordenar. Educadores deveriam entender o alinhamento construtivo bem o bastante para dirigir, interrogar e rejeitar a saída da IA antes de delegar qualquer parte dela, porque aceitar uma superfície plausível é a mesma falha avaliativa contra a qual os instrutores advertem os estudantes. Onde a IA é usada, eles defendem sistemas institucionalmente delimitados e [[rag|aumentados por recuperação]], configurados em torno de políticas e padrões de qualidade locais, e não de padrões genéricos treinados na internet.
 
@@ -120,4 +122,4 @@ A eficiência é o objetivo do redesenho. Redigir resultados e rubricas com um m
 
 ## Para onde ir em seguida
 
-[[learning-design|Desenho Instrucional]], [[active-learning|Aprendizagem Ativa]] e [[scaffolding|andaimento]] trazem o vocabulário de desenho. Para os padrões no nível da interação que decidem se uma atividade desenhada preserva a aprendizagem, veja [[reduce-ai-cheating]] e [[redesign-assessment-ai-era]]. [[designing-educational-ai-software]] cobre como os mesmos princípios restringem o próprio software, e [[developing-ai-tutor]] os traduz na arquitetura de um tutor.
+[[learning-design|Desenho Instrucional]], [[active-learning|Aprendizagem Ativa]] e [[scaffolding|andaimento]] trazem o vocabulário de desenho. Para os padrões no nível da interação que decidem se uma atividade desenhada preserva a aprendizagem, veja [[reduce-ai-cheating|como posso reduzir a cola com IA no meu curso?]] e [[redesign-assessment-ai-era|como redesenho a avaliação para que uma nota ainda me diga algo defensável sobre o que o estudante sabe ou consegue fazer?]]. [[designing-educational-ai-software|Quais são as melhores práticas]] cobre como os mesmos princípios restringem o próprio software, e [[developing-ai-tutor|quais são as melhores práticas para desenvolver um tutor de IA eficaz?]] os traduz na arquitetura de um tutor.

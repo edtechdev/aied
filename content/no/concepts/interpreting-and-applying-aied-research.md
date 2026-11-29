@@ -27,6 +27,8 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [limitations-in-aied-research, learning-design, ai-ed-evaluation, educational-measurement, assessment-validity, self-report-measures, learning-gains, differential-effects-across-learner-groups, research-methods-aied, ai-assisted-educational-research, meta-analysis-systematic-review, quantitative-research, benchmark, rct, intelligent-tutoring, cognitive-offloading, ai-use-disclosure, theory-development-aied]
 connected_articles: [oneill-presumed-effective-meta-analysis-2026, bartos-ai-learning-meta-meta-analysis-2026, weidlich-chatgpt-effect-search-cause-2025, ai-supported-instruction-stem-meta-analysis-2026, know-when-to-trust-ai-scoring-reliability-2026, verification-quality-reliance-calibration-genai-2026, citation-errors-hallucinations-computing-education-2026, stanford-evidence-base-ai-k12-2026, ai-tutoring-micro-rct-gcse-science-2026, chick-faculty-development-ethical-ai-2026, ai-tutoring-quality-k12-methodologies-2026, ai-assisted-assessment-instruction-higher-ed-2026, instruction-partners-ai-in-action-learning-tour-2026, ai-higher-ed-service-delivery-systematic-review-2026]
+connected_videos: [applying-aied-research]
+connected_podcasts: [performance-illusion]
 ---
 
 *Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare.*
@@ -52,7 +54,7 @@ To vaner gjør forskjellen, og ingen av dem krever forskningsutdanning.
 
 **Vurder påstanden, ikke hvor selvsikkert den fremsettes.** Påstander om [[ai-education|AI i utdanning]] er vanligvis korrekte om *noe* og misvisende om det du bryr deg om, fordi en studie og klasserommet ditt skiller seg på fire måter: hva den ble sammenlignet med, hva den målte, hvem som deltok, og hvilken versjon av verktøyet som ble brukt. Resten av denne siden gir deg kontrollene i klarspråk, og deretter belegget bak hver av dem for lesere som ønsker det.
 
-Det som følger, er heller ikke en erstatning for naboene. [[research-methods-aied|Forskningsmetoder i AI i utdanning]] dekker hvordan design bygges, [[limitations-in-aied-research|Begrensninger i forskning på AI i utdanning]] katalogiserer litteraturens tilbakevendende svakheter, [[ai-ed-evaluation|AIEd-evaluering]] dekker hvordan systemer og resultater evalueres, og [[differential-effects-across-learner-groups|Differensielle effekter på tvers av elevgrupper]] dekker hvem et funn inkluderer og ikke inkluderer.
+Det som følger, er heller ikke en erstatning for naboene. [[research-methods-aied|Forskningsmetoder i AI i utdanning]] dekker hvordan design bygges, [[limitations-in-aied-research|Begrensninger]] katalogiserer litteraturens tilbakevendende svakheter, [[ai-ed-evaluation|AIEd-evaluering]] dekker hvordan systemer og resultater evalueres, og [[differential-effects-across-learner-groups|Differensielle effekter på tvers av elevgrupper]] dekker hvem et funn inkluderer og ikke inkluderer.
 
 ## Fire spørsmål som avgjør de fleste påstander
 
@@ -139,7 +141,7 @@ Kontrollene ovenfor er ikke folkevisdom; de kommer fra dokumenterte svikter i de
 
 **Benchmark-mål beveger seg**, så et resultat som et system metter eller feiler i dag, kan snu med neste utgivelse; metnings- og kontaminasjonssjekker hører hjemme ved siden av enhver benchmark-basert påstand.
 
-**Å lese denne litteraturen sammen med dens egne kritikere er normal praksis her.** Sjekklistene for rapportering for forfattere og vurderere finnes i [[reporting-interpreting-aied-research|FAQ-en om rapportering og tolking av AI-forskning]], og vurderingsvanene på denne siden passer sammen med [[theory-development-aied|Teoriutvikling i AI i utdanning]] når en påstand er teoretisk snarere enn empirisk.
+**Å lese denne litteraturen sammen med dens egne kritikere er normal praksis her.** Sjekklistene for rapportering for forfattere og vurderere finnes i [[reporting-interpreting-aied-research|FAQ-en om rapportering og tolking av AI-forskning]], og vurderingsvanene på denne siden passer sammen med [[theory-development-aied|Teoriutvikling]] når en påstand er teoretisk snarere enn empirisk.
 
 ## En kort sjekkliste
 

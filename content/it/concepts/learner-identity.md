@@ -88,7 +88,7 @@ In sintesi: **favorite l'agenzia per permettere agli studenti di agire; sostenet
 
 ## Rapporto con l'identità del docente
 
-L'identità dello studente è la controparte **verso lo studente** dell'identità del docente. L'identità del docente — l'autocomprensione professionale in evoluzione degli educatori — è documentata nella pagina [[teacher-role]], dove [[laidlaw-genai-identity-crisis-faculty-2026|Laidlaw (2026)]] inquadra la GenAI come una *crisi di identità* per il corpo docente anziché come una mera carenza di competenze, e la [[teaching-the-teachers-genai-tpk-review-2026|formazione dei docenti basata sul TPK]] tratta l'identità come parte della preparazione professionale. Le due sono reciproche: docenti che vivono una disruzione dell'identità sono meno in grado di sostenere lo sviluppo dell'identità dei propri studenti, quindi un sistema sano integrato con l'IA deve prendersi cura di entrambe.
+L'identità dello studente è la controparte **verso lo studente** dell'identità del docente. L'identità del docente — l'autocomprensione professionale in evoluzione degli educatori — è documentata nella pagina [[teacher-role|insegnamento]], dove [[laidlaw-genai-identity-crisis-faculty-2026|Laidlaw (2026)]] inquadra la GenAI come una *crisi di identità* per il corpo docente anziché come una mera carenza di competenze, e la [[teaching-the-teachers-genai-tpk-review-2026|formazione dei docenti basata sul TPK]] tratta l'identità come parte della preparazione professionale. Le due sono reciproche: docenti che vivono una disruzione dell'identità sono meno in grado di sostenere lo sviluppo dell'identità dei propri studenti, quindi un sistema sano integrato con l'IA deve prendersi cura di entrambe.
 
 ## Connessioni
 

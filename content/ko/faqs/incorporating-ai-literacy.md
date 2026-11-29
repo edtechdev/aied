@@ -1,15 +1,16 @@
 ---
 title: "제 강의에 AI 리터러시를 어떻게 통합해야 할까요?"
 created: "2026-08-24T09:50:00-04:00"
-updated: "2026-11-15T15:46:45-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
+connected_podcasts: [friction-is-your-friend]
 weight: 86
 foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
 level: [higher ed]
 translation_of: faqs/incorporating-ai-literacy
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:39:42-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -49,11 +50,11 @@ ai_assist:
 
 기존 작업 위에 쌓아야 하는 또 하나의 이유는 업무량입니다. [[generative-ai|생성형 AI]]를 다룬 [[cs-education|컴퓨팅 교육]]의 실증 연구 72편을 종합한 2026년 연구는, 이 코퍼스에서 가장 강하고 가장 많이 반복된 결과가 AI가 단기 완수율을 확실히 높이고 과제 소요 시간을 줄인다는 것이며 그것이 36편의 연구에 걸쳐 나타난다고 밝힙니다. 21편의 연구에 따르면 그 이득은 "독립적 수행으로 전이되지 않습니다." 산출물에 대한 비판적 관여가 구조적으로 요구되지 않는 한, 학생들은 더 많이 완수하면서 더 적게 이해합니다 ([[kumar-genai-computing-education-systematic-review-2026|Generative AI in computing education: a systematic review and a framework for responsible integration]]).
 
-이득은 [[prior-knowledge|사전 지식]]에도 달려 있습니다. 잘 준비된 학생은 AI 도움을 지속적인 기술로 전환합니다. 준비가 덜 된 학생은 그것을 [[productive-failure|생산적 실패]]를 없애는 목발로 쓸 위험이 있습니다. 이 검토의 기본 권고는 단계적 접근입니다. 먼저 AI 없는 기초, 그다음 설명 과제가 의무인 안내된 사용, 그다음 성찰적 비판입니다. 그 순서는 새 단원보다 기존 강좌에 훨씬 쉽게 맞습니다. 단계 설정을 설계할 곳은 [[learning-design]]이고, 같은 문제의 프로그램 수준 판본은 [[curriculum-design]]입니다.
+이득은 [[prior-knowledge|사전 지식]]에도 달려 있습니다. 잘 준비된 학생은 AI 도움을 지속적인 기술로 전환합니다. 준비가 덜 된 학생은 그것을 [[productive-failure|생산적 실패]]를 없애는 목발로 쓸 위험이 있습니다. 이 검토의 기본 권고는 단계적 접근입니다. 먼저 AI 없는 기초, 그다음 설명 과제가 의무인 안내된 사용, 그다음 성찰적 비판입니다. 그 순서는 새 단원보다 기존 강좌에 훨씬 쉽게 맞습니다. 단계 설정을 설계할 곳은 [[learning-design|학습 설계]]이고, 같은 문제의 프로그램 수준 판본은 [[curriculum-design|교육과정 설계]]입니다.
 
 ## 도구가 답하기 전에 학생이 먼저 확정하게 하십시오
 
-먼저 생각하고, AI는 그다음입니다. 학생에게 무엇을 참조하기 전에 초기 해석, 해법, 논증, 예측 또는 초안을 형성하게 하십시오. 그다음 자기 사고를 출력과 비교하고, 일치점과 불일치점을 명명하고, 주장을 검증하고, 무엇을 받아들일지 결정합니다. 그래야 도구가 그 과제가 발달시키려는 인지 작업을 대체하지 못합니다. [[cognitive-offloading|인지적 오프로딩]]와 [[ai-misuse-learning-harm]] 뒤에 있는 우려가 바로 그것입니다. 즉각적 수행은 좋아지는데 독립적 학습은 나빠질 수 있습니다.
+먼저 생각하고, AI는 그다음입니다. 학생에게 무엇을 참조하기 전에 초기 해석, 해법, 논증, 예측 또는 초안을 형성하게 하십시오. 그다음 자기 사고를 출력과 비교하고, 일치점과 불일치점을 명명하고, 주장을 검증하고, 무엇을 받아들일지 결정합니다. 그래야 도구가 그 과제가 발달시키려는 인지 작업을 대체하지 못합니다. [[cognitive-offloading|인지적 오프로딩]]와 [[ai-misuse-learning-harm|aI의 오용과 학습에 대한 해]] 뒤에 있는 우려가 바로 그것입니다. 즉각적 수행은 좋아지는데 독립적 학습은 나빠질 수 있습니다.
 
 그 구조가 없을 때 벌어지는 일은 잘 문서화되어 있습니다. 학부생 38명을 대상으로 한 Yan 등의 presage-process-product 연구는 76.32%가 질문 한 번, 답 받기, 중단의 단일 턴 패턴에 의존했고, 78.94%가 생성형 AI를 착수 전이나 초안 작성 후에만 통합했다는 것을 발견했습니다. 숙달 지향 학생들조차 표면적 과정으로 흘렀습니다. 저자들은 이 결과를 효율성 역설이라고 부릅니다. 속도를 얻는 대가로 도식을 만드는 인지 작업을 잃는 것이고, 한 학생의 말을 인용합니다. "잊어버리는 속도도 아주 빠릅니다." 이들은 원인을 제도적 공백에서 찾습니다. 교수자들이 베끼기를 금지하면서 생산적 사용은 거의 가르치지 않는 상태입니다 ([[yan-cognitive-outsourcing-genai-assessments-2026|From cognitive outsourcing to reallocation]]).
 
@@ -67,7 +68,7 @@ ai_assist:
 
 이것을 여러분이 가르치는 역량으로 다루십시오. 교과 지식과 함께 도착하지 않기 때문입니다. 컴퓨팅 교육 종합에서 학생들은 AI 생성 코드를 교정하는 과제에서 전통적 프로그래밍 [[summative-assessment|시험]] 과제보다 유의하게 *더 나쁜* 수행을 보였습니다. 출력을 평가하고 수리하는 능력이 일반적 학문 기술에서 자동으로 전이되지 않으며, 교육이 없으면 학생들은 틀린 작업을 알아채지 못한 채 다시 제출한다는 직접적 증거입니다. 이 검토는 이를 VIE 프레임워크(Verification, Implementation, Equity)에 접어 넣고, 비판적 관여가 채점되고 관찰 가능한 학생 작업의 구성 요소가 되어야 한다고 주장하며, 그것을 "코퍼스의 모든 효과적 중재를 잇는 공통 기제"라고 부릅니다.
 
-실무적 판본은 이렇습니다. 학생이 잡아내길 기대한 오류에 루브릭 한 줄, 수리에 한 줄, 정당화에 한 줄입니다. 비판에 점수가 없으면 문을 나서는 길에 세 문장으로 끝납니다.
+실무적 판본은 이렇습니다. 학생이 잡아내길 기대한 오류에 [[rubrics|루브릭]] 한 줄, 수리에 한 줄, 정당화에 한 줄입니다. 비판에 점수가 없으면 문을 나서는 길에 세 문장으로 끝납니다.
 
 ## 자기 분야에 맞게 구체화하고, 반복하십시오
 
@@ -159,4 +160,4 @@ AI 리터러시란 프롬프트를 가르치는 것이다. 프롬프트는 눈�
 
 ## 다음에 볼 곳
 
-[[ai-literacy-evidence|고등교육에서 AI 리터러시 중재에 관한 증거는 무엇입니까?]]는 이 근거 기반이 얼마나 강하고 어디서 얇아지는지에 대한 정직한 평가입니다. [[how-ai-impacts-students]]는 학생 쪽을, [[verify-ai-output]]은 학생에게 필요한 검증 습관을 다루고, 수업이 아니라 측정 도구를 만들고 있다면 [[ai-literacy-assessment-misalignment]]로 가십시오. [[cognitive-offloading|인지적 오프로딩]]는 먼저 확정하기 규칙 아래의 기제를 설명합니다.
+[[ai-literacy-evidence|고등교육에서 AI 리터러시 중재에 관한 증거는 무엇입니까?]]는 이 근거 기반이 얼마나 강하고 어디서 얇아지는지에 대한 정직한 평가입니다. [[how-ai-impacts-students|AI가 학생들에게 어떤 영향을 미치고 있습니까?]]는 학생 쪽을, [[verify-ai-output|학생에게 AI 출력을 검증하도록 어떻게 가르칠까요?]]은 학생에게 필요한 검증 습관을 다루고, 수업이 아니라 측정 도구를 만들고 있다면 [[ai-literacy-assessment-misalignment|Zhang (2026)]]로 가십시오. [[cognitive-offloading|인지적 오프로딩]]는 먼저 확정하기 규칙 아래의 기제를 설명합니다.

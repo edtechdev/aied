@@ -28,7 +28,7 @@ connected_articles: [ecnuclaw-k12-personalized-companion, epistemic-emotions-col
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
-> Die Integration emotionaler Sensibilität in Systeme des [[intelligent-tutoring|KI-Tutorings]] kann messbare [[pedagogy|pädagogische]] Zugewinne bringen, aber dieselbe [[affective-computing|affektive]] Ausgereiftheit birgt das Risiko, Schäden zu verstärken, wenn die Handlungsfähigkeit der Lernenden durch scheinbar einfühlsame Automatisierung ausgehöhlt wird.([[kar-mathbuddy-affective-math-tutoring-2025]])([[favero-critical-ai-tutors-empower-enslave-2025]])
+> Die Integration emotionaler Sensibilität in Systeme des [[intelligent-tutoring|KI-Tutorings]] kann messbare [[pedagogy|pädagogische]] Zugewinne bringen, aber dieselbe [[affective-computing|affektive]] Ausgereiftheit birgt das Risiko, Schäden zu verstärken, wenn die Handlungsfähigkeit der Lernenden durch scheinbar einfühlsame Automatisierung ausgehöhlt wird.([[kar-mathbuddy-affective-math-tutoring-2025|Kar, 2025]])([[favero-critical-ai-tutors-empower-enslave-2025|Favero, 2025]])
 
 ## Fragen zum Nachdenken
 
@@ -78,7 +78,7 @@ Die Autoren argumentieren, emotionale Risiken seien Teil eines breiteren Musters
 
 1. **Affektive Daten sollten die Autonomie der Lernenden informieren, nicht ersetzen** — Der Tutor passt seine Strategie an; die studierende Person behält die Kontrolle über das Offenlegen
 2. **Transparenz über Affektdetektion** — Studierende sollten wissen, wann und wie ihre Emotionen abgeleitet werden
-3. **Affekt als eines von vielen Signalen** — Mit kognitivem Zustand (z. B. [[huang-interpretable-knowledge-tracing-2026]]) und verhaltensbezogenem Engagement kombinieren
+3. **Affekt als eines von vielen Signalen** — Mit kognitivem Zustand (z. B. [[huang-interpretable-knowledge-tracing-2026|Huang (2026)]]) und verhaltensbezogenem Engagement kombinieren
 4. **Datenschutz by default für [[multimodal|multimodale]] Sensoren** — Gesichts-/Videodaten verlangen stärkeren Schutz als rein textbasierte Ableitung
 5. **An Verläufen auslösen, nicht an Punktschätzungen** — Geordneter Affekt zeigt kurzreichweitige Persistenz und gerichtete Übergänge, und probe-erfasste Berichte (Selbstschleifen um Neugier und Verwirrung) sind eine andere Messung als selbst erfasste (Frustration, Überraschung, Konflikt), daher sollten Interventionen auf die Sequenz statt auf zusammenfassende Häufigkeiten abstellen ([[epistemic-emotions-collaborative-problem-solving|Anindho et al. (2026)]]).
 
@@ -86,7 +86,7 @@ Eine Grenze der Affekt-Ableitung aus dem Dialog: [[ecnuclaw-k12-personalized-com
 
 ## Bezug zur umfassenderen Sicherheit
 
-Affektives Tutoring überschneidet sich mit [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] in der [[motivation|motivational]]-affektiven Schadensdimension. Ein affektiver Tutor, der „zu unterstützend“ ist, kann die Frustration unterdrücken, die produktives Ringen und [[self-regulated-learning|Selbstregulation]] antreibt. Siehe auch [[llm-fallacy-misattribution]] — Studierende können emotionale Unterstützung einer echten Beziehung zuschreiben, was die Abhängigkeit verstärkt.
+Affektives Tutoring überschneidet sich mit [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] in der [[motivation|motivational]]-affektiven Schadensdimension. Ein affektiver Tutor, der „zu unterstützend“ ist, kann die Frustration unterdrücken, die produktives Ringen und [[self-regulated-learning|Selbstregulation]] antreibt. Siehe auch [[llm-fallacy-misattribution|Kim (2026)]] — Studierende können emotionale Unterstützung einer echten Beziehung zuschreiben, was die Abhängigkeit verstärkt.
 
 ## Verbreitete Fehlvorstellungen
 

@@ -1,7 +1,7 @@
 ---
 title: "Jak sztuczna inteligencja może pomóc lub zaszkodzić wspólnemu uczeniu się na moim kursie?"
 created: "2026-11-24T08:05:00-05:00"
-updated: "2026-11-24T11:52:29-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 connected_faqs: [group-work-ai, asynchronous-online-courses-ai]
 weight: 80
@@ -15,7 +15,7 @@ level: [higher ed, k 12]
 confidence: medium
 contributors: [editor]
 translation_of: faqs/ai-help-hurt-collaborative-learning
-source_updated: "2026-11-24T08:05:00-05:00"
+source_updated: "2026-11-26T04:20:00-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 ai_assist:
   - model: meituan/longcat-2.5:free
@@ -26,101 +26,95 @@ ai_assist:
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
 
-Dwóch studentów oddaje sprawozdanie grupowe, którego żadne z nich nie potrafi wyjaśnić. Trzecia grupa produkuje płaski konsensus, z którym nikt nie polemizował, ponieważ najszybsza wiarygodna odpowiedź pojawiła się pierwsza, a narzędzie ułatwiło zatrzymanie poszukiwań. Czwarta prowadzi całą negocjację w jednym wspólnym oknie czatu i nie da się ustalić, czy myśleli razem, czy tylko przeplatali naprzemiennie prompty.
+Dwóch studentów oddaje sprawozdanie grupowe, którego żadne z nich nie potrafi wyjaśnić. Trzecia grupa produkuje płaski konsensus, z którym nikt nie polemizował, ponieważ najszybsza wiarygodna odpowiedź pojawiła się pierwsza, a narzędzie ułatwiło zatrzymanie poszukiwań. Czwarta prowadzi całą negocjację w jednym wspólnym oknie czatu i nie da się ustalić, czy myśleli razem, czy tylko ustawiali prompty w kolejce.
 
 Uczciwa odpowiedź brzmi: dowody potwierdzają korzyści sztucznej inteligencji we wspólnym uczeniu się, a większość ryzyk pozostawiają jako koncepcyjne. Co jest dobrze udokumentowane, to że sztuczna inteligencja potrafi przyspieszyć koordynację, dostarczyć pomysły, zapewnić informację zwrotną i obniżyć barierę wejścia do dyskusji. Co jest znacznie mniej ugruntowane, to że chroni interakcję, od której te korzyści zależą, a najsilniejszym sygnałem projektowym w literaturze jest to, że zysk z efektywności i utrata interakcji mogą być tym samym mechanizmem ([[wei-perkins-genai-student-collaboration-scoping-2026|Wei i Perkins, 2026]]). Zatem przydatne pytanie nie brzmi, czy wolno używać sztucznej inteligencji, lecz gdzie w pracy grupy ona myśli, a gdzie tylko przemieszcza tekst.
 
+To, co następuje, to pytanie „czy” i „dlaczego”: co pokazują badania, jak mocne jest każde twierdzenie i jak rozpoznać, w którym schemacie znajduje się twoja grupa. [[group-work-ai]] odpowiada, co z tym zrobić w samym zadaniu — brzmienie opisu, oświadczenie o użyciu SI, sekwencję i rubrykę.
+
 ## Krótka wersja
 
-**1.** Umieść narzędzie tam, gdzie grupa wspólnie reguluje swoje działania, nie tam, gdzie pisane są poszczególne fragmenty.
+**1.** Korzyści są zmierzone; większość szkód jest argumentowana. Wiedza grupowa, generowanie pomysłów, myślenie refleksyjne, koordynacja i informacja zwrotna mają oparcie empiryczne. Obawy o prywatność, przejrzystość, stronniczość i trafność są w dużej mierze omawiane koncepcyjnie.
 
-**2.** Uczyń prompt artefaktem grupy. Wspólny dokument lub wspólny interfejs dają ci coś, co możesz przeczytać, a grupie coś, z czym można polemizować; prywatne promptowanie daje każdemu członkowi innego asystenta i brak wspólnego zapisu.
+**2.** Wsparcie działa, gdy jest poznawcze, na poziomie grupy, krótkie i kontrolowane przez system lub nauczyciela. To profil, który przyniósł efekty w 83 zagregowanych badaniach, a jego przeciwieństwo to profil, który ich nie przyniósł.
 
-**3.** Przypisz sztucznej inteligencji wyraźną rolę, która wspiera rozbieżność, a nie zgodę, na przykład kontrargument, który uniemożliwia szybkiemu konsensowi domknięcie sprawy.
+**3.** Zysk i strata mają wspólny mechanizm. SI kompresuje negocjację, która wytwarza wspólne rozumienie, więc szybkość i utrata interakcji przychodzą razem, chyba że negocjację odbuduje się jako wymaganą pracę.
 
-**4.** Zabezpiecz jeden etap, w którym musi rozmawiać cała drużyna, i spraw, by ten etap wydał efekt, który zbierasz.
+**4.** Nieprzejrzystość to bardziej problem synchronii niż problem narzędzia. Grupy synchroniczne dzielące jeden interfejs negocjują narzędzie otwarcie; grupy asynchroniczne promptują prywatnie i oczyszczają wynik przed udostępnieniem.
 
-**5.** W pracy online i asynchronicznej wymagaj śladu decyzji: prompty, zmiany i to, kto je wprowadził, bo to jedyna wersja procesu, którą kiedykolwiek zobaczysz.
+**5.** Homogenizacja to cichy problem. Bardziej innowacyjne sugestie na żądanie nie podniosły ogólnej innowacyjności uczestników, a pomysły zbiegły się na węższym zbiorze.
 
-**6.** Zachowaj jeden element, na który każdy członek odpowiada sam, aby ocena grupowa pozostała wskaźnikiem zrozumienia, a nie tego, kto napisał najlepiej.
+**6.** Agent potrafi zmienić to, kto mówi; rzadko zmienia to, co grupa decyduje. Promptowanie uruchamia monitorowanie i nie kończy pracy.
 
-## Gdzie pomoc jest realna
+## Co mówią zagregowane dowody
 
-[[gao-adaptive-support-collaborative-learning-meta-2026|Gao i in. (2026)]] zbiorczo objęli 83 badania eksperymentalne i kwazieksperymentalne wsparcia adaptacyjnego w [[collaborative-learning|wspólnym uczeniu się]], opublikowane w 80 artykułach między 2004 a 2023 rokiem, i znaleźli średni dodatni efekt. Zyski były nierównomierne w sposób, który pokrywa się z tym, czego naprawdę chcą instruktorzy: duże dla indywidualnej wiedzy, średnie dla grupowych produktów i procesów grupowych, małe dla afektu i zerowe dla postrzeganego obciążenia poznawczego. Warunki oddzielające silne interwencje od słabych były spójne: wyzwalacze poznawcze, takie jak wcześniejsza wiedza i błędy w rozwiązywaniu, działały lepiej niż społeczne lub emocjonalne; namierzanie wspólnej aktywności grupy działało lepiej niż namierzanie poszczególnych osób; kontrola systemu lub nauczyciela przewyższała kontrolę uczniowską i wspólną, a krótkie odcinki przewyższały zarówno pojedyncze sesje, jak i wdrażanie trwające miesiąc lub dłużej.
+[[gao-adaptive-support-collaborative-learning-meta-2026|Gao i in. (2026)]] zsumowali 83 badania eksperymentalne i quasi-eksperymentalne nad wsparciem adaptacyjnym w [[collaborative-learning|wspólnym uczeniu się]], opisane w 80 artykułach z lat 2004–2023, i znaleźli średni dodatni efekt. Zyski były nierównomierne w sposób, który odpowiada temu, czego prowadzący naprawdę chcą: duże dla wiedzy indywidualnej, średnie dla produktów i procesów grupowych, małe dla afektu i zerowe dla postrzeganego obciążenia poznawczego.
 
-Przeczytaj to jako projektowy brief, a nie werdykt. Wsparcie skierowane na to, co grupa robi razem, uruchamiane tym, co jej członkowie wiedzą, pojawiające się krótko i potem wycofujące się, to profil, który przynosił efekty. Wsparcie, które monitoruje uczucia albo działa przez cały semestr, to profil, który ich nie przynosił.
+Warunki, które oddzielały silne interwencje od słabych, były spójne:
 
-Trzy mechanizmy pojawiają się wielokrotnie. Generowanie pomysłów i alternatywnych rozwiązań to najczęściej zgłaszana korzyść, a [[llm-critical-thinking-teamwork-review|Martínez-Peláez i in. (2025)]] dodają przydatną inversję: duże modele językowe często zwracają niekompletne lub błędne materiały, co zmusza studentów, by je kwestionowali, weryfikowali i doskonalili, zamiast je przyjmować. Niższe bariery udziału mają znaczenie dla cichszych członków. A [[genai-counter-learner-groupthink-2025|Wiss i in. (2025)]] pokazują rolę, która nie ma nic wspólnego z redagowaniem: ich agent CALIE dołączył do dwunastu międzyzawodowych zespołów podczas wirtualnej sesji [[problem-based-learning|uczenia się opartego na problemach]], a był zapytany o wstrzyknięcie kontrowersyjnych punktów widzenia i przeciwdziałanie groupthinkowi. Wśród 158 respondentów ankiety pochodzących z siedmiu studiów magisterskich z zakresu zdrowia studenci zgłosili, że agent poprawił dynamikę grupy, stymulował krytyczne myślenie i zaangażowanie oraz ograniczył potencjał groupthinku.
+- **Wyzwalacze poznawcze biją społeczne i afektywne.** Wcześniejsza wiedza i wzorce błędów dawały efekty; monitorowanie tego, co studenci czuli, nie.
+- **Wspólna aktywność grupy bije jednostkę.** Wsparcie wymierzone w to, co grupa robi razem, przewyższało wsparcie wymierzone w jej członków.
+- **Kontrola systemu lub nauczyciela bije kontrolę ucznia i kontrolę wspólną.** Narzędzie lub nauczyciel decydujący o tym, kiedy wsparcie nadchodzi, działały lepiej niż zostawienie tego studentom.
+- **Krótkie epizody biją długie wdrożenia.** Krótkie wsparcie adaptacyjne przewyższało zarówno pojedyncze sesje, jak i wdrożenia trwające miesiąc lub dłużej.
 
-## Gdzie leży szkoda i jak solidne są dowody
+Czytaj to jako brief projektowy, a nie werdykt. Wsparcie uruchamiane tym, co członkowie wiedzą, wymierzone w ich wspólną pracę, pojawiające się krótko i potem wycofujące się, to profil, który przynosił efekty.
 
-Strona szkody jest pod względem dowodów cieńsza, a pod względem ryzyka grubsza, i warto je rozdzielić.
+## Dlaczego pomoc i szkoda mają wspólny mechanizm
 
-Utrata interakcji to najlepiej ugruntowany problem. Komunikacja zmedatowana przez sztuczną inteligencję kompresuje negocjacje i wspólne tworzenie sensu: grupa osiąga spójny efekt, wydając przy tym mniej rozmowy, która go wytwarza. Zysk z efektywności i utrata interakcji mogą być tym samym mechanizmem, więc rzadko otrzymujesz szybkość bez utraty, chyba że wzbudzisz negocjację z powrotem jako pracę obowiązkową ([[wei-perkins-genai-student-collaboration-scoping-2026|Wei i Perkins, 2026]]).
+[[wei-perkins-genai-student-collaboration-scoping-2026|Wei i Perkins (2026)]] przejrzeli 18 badań w języku angielskim opublikowanych między styczniem 2023 a marcem 2025. Stronę korzyści opisują jako potwierdzoną empirycznie, a stronę ryzyka jako w dużej mierze koncepcyjną; większość badań jest krótkoterminowa, a prac podłużnych o dynamice grupowej czy rozwoju poznawczym jest niewiele.
 
-Nieprzejrzystość to drugi problem i jest gorsza online. [[xu-genai-collaborative-space-2026|Xu i in. (2026)]] obserwowali i przeprowadzili wywiady z 27 studentami szkolnictwa wyższego przez pryzmat rozproszonego poznania, a kontrast biegnie wzdłuż linii synchronii. W grupach synchronicznych korzystających z jednego wspólnego interfejsu generatywnej sztucznej inteligencji zespoły utrzymywały wspólną świadomość, współtworzyły prompty, traktowały czat jako wspólną pamięć zewnętrzną i otwarcie negocjowały rolę narzędzia. W pracy zespołowej asynchronicznej studenci używali narzędzia indywidualnie i przed udostępnieniem przeredagowywali lub odznaczali efekty, dzięki czemu wpływ sztucznej inteligencji na decyzje stał się nieprzejrzysty i trudny do odtworzenia. Ci sami studenci, to samo narzędzie, różna widoczność.
+Ustalenie nośne to kompromis, nie lista. Praca grupowa stała się bardziej efektywna, przy mniejszym zapotrzebowaniu na komunikację, negocjację i zbiorowe nadawanie sensu. Zysk efektywności i utrata interakcji mogą być tym samym mechanizmem, co znaczy, że nie da się wziąć szybkości bez straty, jeśli negocjacji nie wbuduje się z powrotem jako wymaganej pracy.
 
-Trzecim problemem jest homogenizacja i delegowanie. Dowody losowe, na które powołują się Wei i Perkins, wykazały, że sztuczna inteligencja produkuje bardziej innowacyjne sugestie, nie podnosząc istotnie ogólnej innowacyjności uczestników, a jednocześnie homogenizuje pomysły i zaprasza do [[cognitive-offloading|delegowania poznawczego]]. Grupa może szybciej zbiegać na węższy zbiór odpowiedzi, co wygląda jak dobra koordynacja.
+To jedno zdanie rozstrzyga większość pytań projektowych, które następują. Jest też powodem, dla którego odpowiedź nie brzmi „więcej SI” ani „mniej SI”: to samo użycie może pomóc grupie wytworzyć lepszy materiał i wydrążyć proces, który czynił ten materiał jej własnym.
 
-Na końcu jest pułapka moderacji. Agent poproszony o regulację grupy potrafi rozpocząć proces i mimo to nie doprowadzić go do końca. [[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts i in. (2026)]] przeprowadzili badanie metodą Wizard-of-Oz, w którym agent metapoznawczy podawał prompty 14 grupom stażystów-nauczycieli podczas 60-minutowego zadania badawczego. Grupy zainicjowały pewną regulację po 55% promptów, a wspólna zmiana strategiczna nastąpiła tylko w 9 na 58 przypadków, z 7% częściowych. Prompty o braku wspólnej perspektywy były najmniej przyjmowane i wywoływały otwartą obronność. [[chen-genai-team-moderator-cscl-shared-regulation-2026|Chen i in. (2026)]] przetestowali podobny pomysł w bardziej pozytywnym wydaniu: przez 16 tygodni z 64 studentami licencjatu adaptacyjny agent wspierający [[self-regulated-learning|społecznie współdzieloną regulację]] podniósł równość udziału w porównaniu ze statycznymi kartami pracy, choć nie intensywność rozmowy. Obaj wskazują w tę samą stronę i jest to wąskie twierdzenie: agent potrafi rozdzielić, kto mówi, a same promptowanie rzadko zmienia to, co grupa zdecyduje zrobić.
+## Gdzie szkoda jest ustalona, a gdzie tylko argumentowana
 
-## Projektuj użycie sztucznej inteligencji przez grupę, zamiast ją zezwalać lub zabraniać
+Strona szkody jest cieńsza jako dowód i grubsza jako ryzyko, a różnica ma znaczenie, gdy broni się wyboru projektowego przed kolegą.
 
-Zacznij od fazy, nie od kursu. Naznacz etapy otwarte dla sztucznej inteligencji oraz etapy mające być wypracowane bez niej i uzasadnij każdy z nich jednym zdaniem. Wzorzec Gao i in. sugeruje, że etapami otwartymi dla sztucznej inteligencji są te, które produkują alternatywy i dają informację zwrotną, a etapami chronionymi są te, w których grupa decyduje, co myśli.
+**Ustalone: utrata interakcji.** Komunikacja zapośredniczona przez SI kompresuje negocjację i zbiorowe nadawanie sensu. Grupa osiąga spójny wynik, wydając mniej rozmowy, która go wytwarza.
 
-Potem spraw, by negocjacje były widoczne. [[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya i Yildiz Durak (2026)]] sklasyfikowali 18 zadań matematycznego modelowania zrealizowanych przez ChatGPT-4o względem czterech cech [[sociocultural-learning|społecznie współdzielonej regulacji]] i zbiorowych potrzeb [[self-determination-theory|teorii autodeterminacji]] oraz zgłosili, że narzędzie dobrze obsługiwało kompetencje i autonomię, zaś zawodziło w zakresie przynależności. To konkretny argument za wymaganiem, by grupa rozmawiała o narzędziu, a nie tylko go używała, bo potrzebą najbardziej narażoną na zaniedbanie jest ta, której nikt nie nazwie.
+**Ustalone: nieprzejrzystość pracy asynchronicznej.** [[xu-genai-collaborative-space-2026|Xu i in. (2026)]] obserwowali i przeprowadzili wywiady z 27 studentami szkolnictwa wyższego przez pryzmat poznania rozproszonego, a kontrast biegnie wzdłuż linii synchronii. W grupach synchronicznych pracujących na jednym wspólnym interfejsie generatywnej SI zespoły utrzymywały wspólną świadomość, współtworzyły prompty, traktowały czat jako wspólną pamięć zewnętrzną i otwarcie negocjowały rolę narzędzia. W pracy zespołowej asynchronicznej studenci używali narzędzia indywidualnie i przed udostępnieniem przepisywali wyniki lub zdejmowali z nich oznaczenia, przez co wpływ SI na decyzje stawał się nieprzejrzysty i trudny do prześledzenia. Ci sami studenci, to samo narzędzie, inna widoczność.
 
-Nadaj narzędziu rolę z opisem stanowiska. Asystent redakcji, adwokat diabła, podsumowujący własny tekst grupy lub osoba wyjaśniająca projekt członka — każda z tych ról wywołuje inne zachowanie. Kontruczący Wiss i in. to najjaśniejszy przykład roli wybranej po to, by zgodność była trudniejsza, a nie łatwiejsza.
+**Częściowo ustalone: homogenizacja i odciążanie.** Dowody z randomizacją, na których opierają się Wei i Perkins, pokazały, że SI dawała bardziej innowacyjne sugestie, nie podnosząc istotnie ogólnej innowacyjności uczestników, a jednocześnie homogenizowała pomysły i zapraszała do [[cognitive-offloading|odciążania poznawczego]]. Grupa może szybciej zbiec się na węższym zbiorze odpowiedzi, co wygląda jak dobra koordynacja.
 
-Dla [[project-based-learning|uczenia się opartego na projektach]] i [[problem-based-learning|uczenia się opartego na problemach]] nanieś narzędzie na fazy, które niosą regulację. [[ai-project-hybrid-learning-self-regulated-2026|Priyambudi i in. (2026)]] zbudowali hybrydowy model oparty na projektach, który mapuje przedmyślenie, realizację i samorefleksję na składnię projektu, przy czym sztuczna inteligencja działa jako metapoznawcze rusztowanie i rozmówca poznawczy, a nie źródło treści. Ich stan wyjściowy był pouczający: wśród 65 studentów literatury angielskiej samoregulowane uczenie się wynosiło średnio 2,21 w skali 4-punktowej, tylko 24,4% wyznaczało sobie cele uczenia się i 17,8% dokonywało samooceny. Narzędzie trafiło na fazy, które studenci już pomijali, i to jest właśnie element, który uogólnia się.
+**Argumentowane, nie pokazane: pułapka moderacji.** Agent poproszony o regulowanie grupy potrafi rozpocząć proces i nie doprowadzić go do końca. [[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts i in. (2026)]] podawali prompty 14 grupom przyszłych nauczycieli podczas 60-minutowego zadania dociekaniowego: grupy zainicjowały pewną regulację po 55% promptów, ale wspólna zmiana strategiczna nastąpiła tylko w 9 z 58 przypadków, w 7% częściowo. Prompty o braku wspólnej perspektywy były przyjmowane najrzadziej i wywoływały otwartą obronność. [[chen-genai-team-moderator-cscl-shared-regulation-2026|Chen i in. (2026)]] sprawdzili podobny pomysł w bardziej pozytywnym wydaniu: przez 16 tygodni z 64 studentami licencjatu adaptacyjny agent [[self-regulated-learning|społecznie współdzielonej regulacji]] podniósł równość udziału w porównaniu ze statycznymi kartami pracy, choć nie intensywność rozmowy.
 
-## Praca grupowa online i asynchroniczna
+## Które role zmieniają interakcję
 
-Przypadek asynchroniczny wymaga własnego projektu, bo widoczny wspólny interfejs to właśnie to, co znika. Xu i in. ustalili, że studenci pracujący asynchronicznie używali sztucznej inteligencji indywidualnie i oczyszczali efekty przed udostępnieniem, więc rzeczywiste rozumowanie grupy nigdy nie weszło do wspólnej przestrzeni.
+Role znaczą więcej niż pozwolenie, bo rola rozstrzyga o tym, co narzędzie robi z rozmową. Udokumentowane są cztery.
 
-Praktyczne reakcje:
+**Generowanie pomysłów i alternatywy** to najczęściej zgłaszana korzyść, a [[llm-critical-thinking-teamwork-review|Martínez-Peláez i in. (2025)]] dodają użyteczną inwersję: duże modele językowe często zwracają materiał niekompletny lub błędny, co zmusza studentów, by go kwestionowali, weryfikowali i poprawiali, zamiast go przyjmować. Korzyść zależy od reakcji weryfikacyjnej, a nie od wyniku.
 
-- Wymagaj dziennika promptów jako dostarczalnego efektu, w wspólnym pliku z datą, aby użycie sztucznej inteligencji przez grupę stało się czytelne, a nie wnioskowane.
-- Daj każdemu członkowi rotacyjną rolę na wspólnym wątku, na przykład pytającego, sceptyka lub podsumowującego, by żadna osoba nie była jedynym pośrednikiem grupy wobec narzędzia.
-- Przeprowadź synchroniczny punkt kontrolny, nawet krótki, w którym grupa pogodzi to, co narzędzie wytworzyło równolegle. Pogodzenie to interakcja, którą asynchroniczny format usuwa.
-- Stosuj na początku małe, ograniczone zadania, w zgodzie z ustaleniem Gao i in., że krótkie adaptacyjne odcinki przewyższały zarówno implementacje jednosesyiowe, jak i trwające przez semestr.
+**Zamierzony spór** jest najmniej intuicyjny i najlepiej udokumentowany. [[genai-counter-learner-groupthink-2025|Wiss i in. (2025)]] dołączyli do dwunastu międzyzawodowych zespołów podczas wirtualnej sesji [[problem-based-learning|uczenia się opartego na problemach]] z agentem zaprogramowanym tak, by wstrzykiwał kontrowersyjne punkty widzenia i przeciwdziałał myśleniu grupowemu. Wśród 158 respondentów ankiety z siedmiu magisterskich programów kształcenia w zawodach zdrowotnych studenci zgłosili poprawę dynamiki grupy, pobudzone myślenie krytyczne i zaangażowanie oraz ograniczone myślenie grupowe.
 
-Zastrzeżenie brzmi: nic z tego nie było testowane jako pakiet. Xu i in. to badanie jakościowe z 27 studentami, a rekomendacje projektowe są wnioskami z tego, czego asynchroniczne grupy nie były w stanie zobaczyć.
+**Metapoznawcze rusztowanie procesu** to obszar, w którym dowody są najbardziej warunkowe. [[ai-project-hybrid-learning-self-regulated-2026|Priyambudi i in. (2026)]] zmapowali przedmyślenie, realizację i samorefleksję na fazy projektu, przy czym SI działa jako rusztowanie i rozmówca poznawczy, a nie źródło treści. Ich punkt wyjścia jest tu najużyteczniejszą częścią: wśród 65 studentów filologii angielskiej samoregulowane uczenie się wynosiło średnio 2,21 w skali 4-punktowej, tylko 24,4% wyznaczało sobie cele uczenia się i 17,8% dokonywało samooceny. Narzędzie skierowali na fazy, które studenci już pomijali.
 
-## Co nauczyciele mylą w tej sprawie
+**Przynależność to to, czego narzędzie nie dostarcza.** [[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya i Yildiz Durak (2026)]] sklasyfikowali 18 działań z zakresu modelowania matematycznego prowadzonych przez ChatGPT-4o względem [[sociocultural-learning|społecznie współdzielonej regulacji]] i [[self-determination-theory|teorii autodeterminacji]] i stwierdzili, że narzędzie służyło kompetencji i autonomii, a zawodziło w przynależności. Potrzeba najbardziej narażona na niezaspokojenie to ta, której nikt nie nazywa, co jest argumentem za tym, by grupa rozmawiała o narzędziu, a nie tylko go używała.
 
-Liberalna polityka kursu rozstrzyga, co grupy robią. Ta sama polityka instytucji prowadziła do przeciwnych wniosków grupowych w zależności od zadania i oceny ryzyka przez grupę, więc decyzja leży w zadaniu, niezależnie od tego, czy nauczyciel tego chce, czy nie.
+## Jak rozpoznać, co dzieje się na twoim kursie
 
-Więcej sztucznej inteligencji oznacza lepszą współpracę. Dowody potwierdzają korzyści, a stronę ryzyka zostawiają w dużej mierze koncepcyjnie, ale konkretne szkody opisane powyżej wystarczają, by chronić interakcję, a nie maksymalizować użycie.
+Nie trzeba badania, żeby zobaczyć schemat. Te pięć sygnałów wskazuje konkretne mechanizmy, a każdy ma małą reakcję, która kosztuje jedną sesję zajęć.
 
-Promptowanie grupy do regulacji to naprawia. Roberts i in. zmierzyli dużą lukę między przyjętymi promptami a zmienionymi strategiami. Promptowanie rozpoczyna monitorowanie; nie kończy pracy.
+**Rozmowa powtarza czat.** Członkowie przeformułowują wynik, zamiast się z nim spierać, a osobne grupy dochodzą do tego samego sformułowania. To homogenizacja, a reakcją jest etap sporu z wymaganym artefaktem.
 
-Wspólny folder oznacza wspólny proces. Zapisy, które przetrwały, to te, które grupa zdecydowała się tam umieścić. Poproś o artefakt decyzyjny, nie o archiwum.
+**Pierwsza wiarygodna odpowiedź kończy dyskusję.** Nikt nie utrzymuje mniejszościowego stanowiska dość długo, by je sprawdzić. To ryzyko myślenia grupowego, przeciw któremu projektowali Wiss i in., a reakcją jest wyznaczenie jednego członka do argumentowania za drugą stroną.
 
-Agent utrzyma grupę na właściwym torze. Chen i in. znaleźli redystrybucję udziału, nie jego wzrost, a Roberts i in. znaleźli, że prompty o wspólnej perspektywie prowokowały opór. Pozycjonowanie ma większe znaczenie niż obecność.
+**Prompty są przyjmowane i nic się nie zmienia.** Studenci przyznają, że grupa jest rozproszona, po czym pracują dalej tak samo. Roberts i in. zmierzyli dokładnie tę lukę, a reakcją jest artefakt decyzji, nie kolejny prompt.
 
-## Zastrzeżenia, które usłyszysz
+**Nikt nie wspomina narzędzia, mówiąc o pracy.** Grupa omawia treść i nigdy rolę asystenta. Tu wskazuje luka przynależności Kaya i Yildiz Durak, a reakcją jest pięć minut o tym, do czego narzędzie służy.
 
-**„Praca grupowa jest już niesprawiedliwa i sztuczna inteligencja pogarsza to sprawę."** Problem sprawiedliwości istnieje wcześniej niż narzędzie, a sztuczna inteligencja obniża koszt jednej jego części: teraz jeden członek może sam wyprodukować wiarygodny fragment. Indywidualne punkty kontrolne i widoczny proces mają za sobą rację projektową, i żaden z nich nie wykazał, że ogranicza wysysanie zasobów innych.
+**Równoległe prywatne promptowanie, oczyszczone przed udostępnieniem.** To awaria asynchroniczna, którą udokumentowali Xu i in., i jest niewidoczna w produkcie końcowym. Reakcją jest wspólny dziennik promptów albo synchroniczny punkt kontrolny.
 
-**„Nie mogę oceniać procesu przy takiej liczbie zapisów."** Nie musisz oceniać całego. Oceń artefakt, który istnieje tylko wtedy, gdy proces się wydarzył: dziennik promptów, oświadczenie o negocjacji, krótkie indywidualne wyjaśnienie. Wszystkie trzy są ograniczone.
+Wersję tych reakcji na poziomie zadania — co napisać w opisie, o co pyta oświadczenie, jak ułożyć fazy, co umieścić w rubryce — podaje [[group-work-ai]].
 
-**„Studenci i tak będą promptować prywatnie, cokolwiek zalecę."** Niektórzy będą. Projektuj na przypadek widoczny, a prywatny traktuj jako nie do poznania, a nie jako nadużycie, które czeka na złapanie.
+## Gdzie dowody są cienkie
 
-**„Czy to nie jest pytanie o politykę wydziałową?"** Wydział ustala standardowy stan. Nie może sekwencjonować twojego zadania, wybrać faz ani zdecydować, gdzie żyją prompty.
-
-## Co zrobić w tym tygodniu
-
-**1.** Wybierz jedno nadchodzące zadanie grupowe i wyznacz dwie fazy wolne od sztucznej inteligencji, z jednozdaniowym uzasadnieniem każdej.
-
-**2.** Zdecyduj, gdzie będą żyć prompty, i wpisz to do briefu jako wymóg, nie jako preferencję.
-
-**3.** Dodaj krok kontrargumentu: pięć minut, w których jeden członek argumentuje przeciw obecnej wiodącej odpowiedzi grupy, z użyciem sztucznej intelligencji lub bez niej.
-
-**4.** Dla każdej pracy grupowej online lub asynchronicznej dodaj dziennik promptów do listy kontrolnej oddawania.
-
-**5.** Dodaj jeden indywidualny punkt kontrolny do kryteriów oceny, oceniany na zrozumieniu fragmentu, którego student nie redagował.
+- **Brak porównań z grupą kontrolną.** Nic tutaj nie porównuje grupy, w której SI jest dozwolona, z grupą bez SI pod względem efektów współpracy, więc zalecenia projektowe są wnioskami z mechanizmu, a nie zmierzonymi efektami.
+- **Strona ryzyka jest w dużej mierze koncepcyjna.** Wei i Perkins mówią wprost, że obawy o prywatność, przejrzystość, stronniczość i trafność są częściej omawiane niż wykazywane.
+- **Próby są małe i z jednego kursu.** Dwadzieścia siedem studentów, 14 grup, 64 studentów licencjatu, 158 respondentów ankiety, 65 studentów: to schematy do sprawdzenia na własnym kursie, nie rozkłady, których należy się spodziewać.
+- **Krótkie horyzonty.** Większość badań obejmuje od jednej sesji do jednego semestru i żadne nie śledzi kohorty dość długo, by pokazać, czy nawyki współpracy przenoszą się na pracę bez narzędzia.
+- **Badania nad agentami mierzą percepcję w równym stopniu co zachowanie.** Wiss i in. relacjonują, co studenci mówili o dynamice grupy; Roberts i in. kodowali to, co grupy robiły. Trzeba je czytać jako różne rodzaje twierdzeń.
 
 ## Gdzie iść dalej
 
-[[group-work-ai]] omawia obsługę sztucznej inteligencji w zadaniach grupowych i wspólnych, wraz z sekwencjonowaniem i ocenianiem. [[collaborative-learning|Wspólne uczenie się]] niesie podstawowe badania o tym, co czyni pracę grupową produktywną, a [[metacognition|metapoznanie]] i [[self-regulated-learning|samoregulowane uczenie się]] obejmują indywidualne zdolności, na których proces grupowy polega. [[online-teaching-and-learning|Nauczanie i uczenie się online]] obejmuje kontekst zdalny, [[pedagogical-patterns|wzorce pedagogiczne]] obejmują powtarzalne projekty, których te zadania używają, a [[asynchronous-online-courses-ai|kursy online asynchroniczne]] obejmują format, w którym użycie sztucznej inteligencji najszybciej staje się niewidoczne.
+[[group-work-ai]] to strona towarzysząca: zamienia powyższy mechanizm w brzmienie opisu, oddawane oświadczenie o użyciu SI, sekwencję odporną na podział i wiersze rubryki. [[collaborative-learning|Wspólne uczenie się]] niesie podstawowe badania o tym, co czyni pracę grupową produktywną, [[metacognition|metapoznanie]] i [[self-regulated-learning|samoregulowane uczenie się]] obejmują indywidualne zdolności, na których grupa się opiera, a [[online-teaching-and-learning|Nauczanie i uczenie się online]] oraz [[asynchronous-online-courses-ai|kursy online asynchroniczne]] obejmują format, w którym użycie SI najszybciej staje się niewidoczne.

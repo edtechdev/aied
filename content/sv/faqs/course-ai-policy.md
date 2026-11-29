@@ -2,6 +2,7 @@
 title: "Hur skriver jag en AI-policy för kursen och kommunicerar den till studenterna?"
 created: "2026-09-16T15:58:20-04:00"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
+connected_podcasts: [design-dont-detect]
 weight: 70
 type: faq
 foundations: [academic-integrity, framing-ai-use-for-students, reducing-ai-misuse]
@@ -12,9 +13,9 @@ audience: [instructors, curriculum designers]
 level: [higher ed, secondary]
 methods: [qualitative-research]
 institutions: [educational-policy-ai]
-updated: "2026-11-15T16:03:31-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 translation_of: faqs/course-ai-policy
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:49:27-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
@@ -23,7 +24,6 @@ ai_assist:
     date: "2026-10-29"
     agent: hermes-agent
 ---
-
 
 *Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*
 
@@ -141,7 +141,7 @@ Att skriva policyn är kommunikationen. Kim m.fl. fann fem platser där den verk
 
 **”Studenterna kommer bara att dölja det.”** Några kommer att göra det, och designfrågan är vilka studenter din regel frestar. Avskräckning går via en detektors **diskriminationsförmåga** mellan dold användning och legitimt arbete, snarare än dess råa träffsäkerhet. När extra känslighet ger fler nya falska positiva än nya sanna positiva kan **starkare övervakning göra döljandet relativt mer attraktivt**, eftersom ärliga studenter straffas snabbare än dolda användare identifieras. Tillåtelse och deklaration är separata hävstänger: tillåtelse flyttar gränsen för acceptabel användning, deklaration ändrar synligheten. Diagnostisera var din uppgift drar den student som är mest frestad att dölja, och designa för den studenten.
 
-**”Jag vill inte förbjuda verktyg jag inte kan upptäcka.”** Det behöver du inte. Förbud är ett av fyra designsvar, vid sidan av övervakning, tillåten användning med deklaration och omdesign. Omdesign ändrar vad uppgiften belönar, och förblir kosmetisk om bedömningsmatrisen fortfarande betygssätter mest slutprodukten. [[teaching-intro-ai-course-redesign-bill-of-rights-2026|Pisan (2026)]] visar nivåerna uttryckligen: AI är uteslutet i den inledande programmeringskursen, eftersom att lägga ut de första looparna tar bort det som undervisas; uppmuntras i projekt i datastrukturer (Copilot tillåtet) och är uteslutet i skriftliga tentor; ett studie- och repetitionsstöd i systemkursen på högre nivå; och **obligatoriskt** i själva AI-kursen, där en gräns bar det mesta av vikten. Modellen får skriva kod, och reflektionerna måste vara i studentens egen röst. Tentamina togs bort helt, och bedömningen flyttades till arbete som en modell inte tyst kan spökskriva.
+**”Jag vill inte förbjuda verktyg jag inte kan upptäcka.”** Det behöver du inte. Förbud är ett av fyra designsvar, vid sidan av övervakning, tillåten användning med deklaration och omdesign. Omdesign ändrar vad uppgiften belönar, och förblir kosmetisk om [[rubrics|bedömningsmatrisen]] fortfarande betygssätter mest slutprodukten. [[teaching-intro-ai-course-redesign-bill-of-rights-2026|Pisan (2026)]] visar nivåerna uttryckligen: AI är uteslutet i den inledande programmeringskursen, eftersom att lägga ut de första looparna tar bort det som undervisas; uppmuntras i projekt i datastrukturer (Copilot tillåtet) och är uteslutet i skriftliga tentor; ett studie- och repetitionsstöd i systemkursen på högre nivå; och **obligatoriskt** i själva AI-kursen, där en gräns bar det mesta av vikten. Modellen får skriva kod, och reflektionerna måste vara i studentens egen röst. Tentamina togs bort helt, och bedömningen flyttades till arbete som en modell inte tyst kan spökskriva.
 
 **”Min institutions policy täcker redan det här.”** Mindre än du tror. Gapet går åt båda håll: 92 % av kursplanerna ger uttryckliga riktlinjer, lokala regler driver iväg från institutionens vägledning, och bara 47 institutioner hade båda nivåerna identifierbara. Upphandling, data och granskningscykler hör till [[institutional-ai-policy|Hur skriver och inför vi en institutionell AI-policy?]], men översättningen till klassrummet är din. Nash och Burriss drar slutsatsen att institutioner måste rusta lärare att både motstå och införa, med den vägledning och [[educational-development|kompetensutveckling]] som låter en lärare avstå från en specifik AI-användning utan att framställas som efter sin tid. Deltagarnas teknodeterminism motsade deras egna [[pedagogy|pedagogiska]] övertygelser. En institutionell policy är inget skydd för din egen bedömning.
 

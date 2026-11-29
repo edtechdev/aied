@@ -49,12 +49,12 @@ connected_articles: [sposato-ai-educational-leadership-taxonomy-2025, baroudi-an
 - **정책과 기관의 의사결정:** [[ai-uk-higher-education-policy-2026|영국 고등교육 AI 정책 연구]]는 AI 통합은 가속화되고 있으나 파편화되어 있으며, 상위 수준의 정책 의욕과 기관의 실행 사이에 격차가 있다고 밝힙니다. 이는 명확한 실행 지침 없이 전략을 짚어가야 하는 관리자에게 되풀이되는 주제입니다.
 - **전체 구조를 정리하는 10개 영역의 분류.** [[sposato-ai-educational-leadership-taxonomy-2025|Sposato (2025)]]는 314편의 출판물을 행정 효율성에서 거버넌스와 DEI에 이르는 10개 영역으로 종합하여, 리더가 제시된 기관의 문제를 그것을 다루는 영역에 짝지을 공통 어휘를 제공합니다.
 - **리더십 구조는 전략적 의도에 뒤처진다.** [[baroudi-anticipatory-governance-ai-higher-ed-2026|Baroudi (2026)]]는 AI를 전략적 우선순위로 다루는 기관이 49%였음에도 고위 AI 리더십 직위를 마련한 기관은 7%에 불과했음을 발견했으며, 권한 위임형과 분산형 리더십 유형은 교수자의 참여도가 높은 것과 관련이 있고, 정책과 인프라가 취약한 곳에서 이론-실행 격차가 가장 크다고 보고합니다.
-- **웰빙과 학습자 경험:** [[ai-campus-wellbeing-tools|AI 캠퍼스 웰빙 도구]]는 기관이 [[student-support-and-success|학생 지원]]을 위해 AI를 배치하는 방식을 살피며, 관리자의 선택을 [[student-experience]] 결과에 연결합니다.
-- **거버넌스와 규제:** 관리자의 결정은 [[educational-policy-ai]], [[governance]], [[regulation]]과 맞물립니다. 기관은 AI의 역량을 이용 규범, 평가 규칙, 데이터 거버넌스 기준으로 번역합니다([[genai-policies-higher-ed-computing|기관의 GenAI 정책 분석]] 참고).
+- **웰빙과 학습자 경험:** [[ai-campus-wellbeing-tools|AI 캠퍼스 웰빙 도구]]는 기관이 [[student-support-and-success|학생 지원]]을 위해 AI를 배치하는 방식을 살피며, 관리자의 선택을 [[student-experience|학생 경험]] 결과에 연결합니다.
+- **거버넌스와 규제:** 관리자의 결정은 [[educational-policy-ai|교육 AI 정책]], [[governance|AI 거버넌스]], [[regulation|교육에서의 AI 규제]]과 맞물립니다. 기관은 AI의 역량을 이용 규범, 평가 규칙, 데이터 거버넌스 기준으로 번역합니다([[genai-policies-higher-ed-computing|기관의 GenAI 정책 분석]] 참고).
 
 ## 연결
 
-관리자의 관점은 [[educational-policy-ai]](정책 형성), [[governance]]과 [[regulation]](거버넌스), [[edtech-platform]](조달과 인프라), [[learning-analytics]](기관 데이터), [[higher-ed]]과 연결됩니다. 관리자의 결정은 지식베이스의 다른 부분에서 다루는 [[educational-development]], [[teacher-role]], [[ai-literacy]]의 과제를 가능하게도 제약하기도 합니다.
+관리자의 관점은 [[educational-policy-ai|교육 AI 정책]](정책 형성), [[governance|AI 거버넌스]]과 [[regulation|교육에서의 AI 규제]](거버넌스), [[edtech-platform|교육공학 플랫폼]](조달과 인프라), [[learning-analytics|학습 분석]](기관 데이터), [[higher-ed|고등 교육]]과 연결됩니다. 관리자의 결정은 지식베이스의 다른 부분에서 다루는 [[educational-development|교육 개발]], [[teacher-role|교수]], [[ai-literacy|AI 리터러시]]의 과제를 가능하게도 제약하기도 합니다.
 
 ## 실천을 위한 함의
 

@@ -29,7 +29,7 @@ connected_articles: [xu-explainable-ai-essay-scoring-cot-2026, xin-auditable-aut
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **自动作文评分（Automated Essay Scoring, AES）** —— 用 AI 评估并给作文打分，涵盖传统的统计方法、微调过的语言模型，以及日益易得的基于[[llm]]的提示策略。本知识库中的 AES[[research-methods-aied|研究]]涵盖评分准确性、公平性与偏倚、心理测量效度，以及对教育工作者的实际[[accessibility]]可用性。
+> **自动作文评分（Automated Essay Scoring, AES）** —— 用 AI 评估并给作文打分，涵盖传统的统计方法、微调过的语言模型，以及日益易得的基于[[llm|大语言模型（LLM）]]的提示策略。本知识库中的 AES[[research-methods-aied|研究]]涵盖评分准确性、公平性与偏倚、心理测量效度，以及对教育工作者的实际[[accessibility|可及性]]可用性。
 
 ## 值得思考的问题
 
@@ -51,7 +51,7 @@ connected_articles: [xu-explainable-ai-essay-scoring-cot-2026, xin-auditable-aut
 
 ## 关键研究主题
 
-**基于提示的 AES** 已成为最可及的方法。**[[choi-anchor-aes-prompting-2025|Choi 等的范文研究]]**表明，在提示中纳入范文可使 LLM 与人的一致性接近人与人之间的信度，其中 GPT-4o mini 以更低的成本取得了与 GPT-4o 可相比的结果。这与更广泛的[[prompt-engineering]]研究相连，并使 AES 对[[teacher-role|教师]]使用变得可行。
+**基于提示的 AES** 已成为最可及的方法。**[[choi-anchor-aes-prompting-2025|Choi 等的范文研究]]**表明，在提示中纳入范文可使 LLM 与人的一致性接近人与人之间的信度，其中 GPT-4o mini 以更低的成本取得了与 GPT-4o 可相比的结果。这与更广泛的[[prompt-engineering|提示工程]]研究相连，并使 AES 对[[teacher-role|教师]]使用变得可行。
 
 **心理测量与特质层面评分**超越了整体分数。**[[psyscore-essay-scoring-zpd-feedback|PsyScore]]**提供了一个心理测量感知的框架，用于基于[[sociocultural-learning|ZPD]]反馈的特质自适应评分。**[[icle-plus-plus-essay-scoring|ICLE++]]**为整体作文评分建模细粒度特质，推进了自动化评估的精度。
 
@@ -61,7 +61,7 @@ connected_articles: [xu-explainable-ai-essay-scoring-cot-2026, xin-auditable-aut
 
 - **维度层面的特质评分受每个维度背后数据的限制。** [[automated-essay-scoring-critical-thinking-physics-2026|Firdausi 等（2026）]]在 106 篇印度尼西亚十一年级物理作文（83 篇训练、23 篇测试，三位教师评分者在每个维度上以 kappa 0.78–0.84 达成一致）上，为 Ennis 的 FRISCO [[critical-thinking|批判性思维]]框架的每个维度训练了一个分类器。一致性集中在表达而非推理上：Clarity 的二次加权 kappa 达到 0.763，Situation 为 0.728，而 Focus 只有 0.374、Reason 0.332、Inference 0.227。等级信号是被制造出来的而非观察到的——合成的一级作文（模板生成、压缩至原长度的 20–40%、关键词移除）加上 LLM 改写把 Focus 从 0.028 的基线拉高了 +0.346 kappa——而一种配置达到了 0.652 的准确率，kappa 却接近零甚至为负，因此准确率在序数 AES 中不是可用的选择标准。
 
-**偏倚与公平**是一个关键关切。**[[ai-scoring-language-bias-physics|Feser 与 Tschisgale]]**发现 AI 评分系统性地低估来自语言多元背景的学生，凸显了在 AES 部署中[[bias-mitigation]]与[[equity-in-ai-education]]考量的必要性。
+**偏倚与公平**是一个关键关切。**[[ai-scoring-language-bias-physics|Feser 与 Tschisgale]]**发现 AI 评分系统性地低估来自语言多元背景的学生，凸显了在 AES 部署中[[bias-mitigation|偏见缓解]]与[[equity-in-ai-education|公平性]]考量的必要性。
 
 **教师希望分数以可复核的形式呈现，而非最终判决。** 九位经验丰富的巴西高中写作教师评价了一款[[ai-education|AIED]]-Unplugged 作文评分应用，并给出很高的评分——SUS 中位数 92.5，TAM 在有用性、易用性、相关性与使用意愿上的中位数为 7，结果质量为 6。他们主动提出，报告应当在屏幕上带有警告，说明它并非完全可靠，且必须在学生看到之前经过复核；一位教师把这项义务读作一项正面特性（[[ribeiro-teachers-writing-analytics-adoption-2026|Ribeiro 等（2026）]]）。他们要的是更多细节而不是更少：分能力诊断、一份总体摘要、一个写自己评语的字段，以及如何改进的具体示例。效度研究争论的是一致率，而这些使用者要求界面把系统与教师之间的判断分工编码进去。
 
@@ -69,7 +69,7 @@ connected_articles: [xu-explainable-ai-essay-scoring-cot-2026, xin-auditable-aut
 
 **L2 与自参照评估**探索非母语写作情境。**[[self-referential-l2-writing-llm-assessment|基于档案的 L2 评估]]**采用一种自参照方法，把学生作文与其自身先前作品比较，而非与母语者常模比较。
 
-**[[explainable-ai|可解释性]]与特征加权**打开了 LLM 实际如何打分的黑箱。**[[llm-essay-scoring-feature-weighting-2026|Wang 等（2026）]]**在非母语英语作文上比较了三个 LLM（Qwen、GPT、Gemini）与人类评分者在十六个文本特征上的表现，发现整体上高度对齐但加权各有侧重：LLM 强调语法准确性、词汇复杂性与句法复杂度，而人类评分者优先考虑内容完整性与视觉呈现。关键的是，LLM 的权重会随熟练水平而偏移——对低熟练学生更重语言错误，对高熟练学生越来越奖励语言复杂性——而人类评分者维持着更稳定的框架。**[[llm-essay-assessment-framework-reliability-2026|Liu、Ye 与 Yan（2026）]]**用五模型评估框架（GPT-4.1、Llama 4 Maverick、Gemini 2.5 Flash、Claude Sonnet 4、DeepSeek R1）在 60 篇长作文上扩展了这一点，并用因果发现揭示出不同的评价启发法：多数模型优先考虑词汇精度与流畅性，另一些强调句法复杂度或跨领域整合，还有一些表现出不一致、分数压缩或系统性低估。这些研究共同确立了：AES 效度不仅取决于总体一致性，还取决于模型*如何*加权特征、以及该加权在不同学习者子组间是否稳定——这直接关系到[[assessment-validity]]与[[bias-mitigation]]的审计。
+**[[explainable-ai|可解释性]]与特征加权**打开了 LLM 实际如何打分的黑箱。**[[llm-essay-scoring-feature-weighting-2026|Wang 等（2026）]]**在非母语英语作文上比较了三个 LLM（Qwen、GPT、Gemini）与人类评分者在十六个文本特征上的表现，发现整体上高度对齐但加权各有侧重：LLM 强调语法准确性、词汇复杂性与句法复杂度，而人类评分者优先考虑内容完整性与视觉呈现。关键的是，LLM 的权重会随熟练水平而偏移——对低熟练学生更重语言错误，对高熟练学生越来越奖励语言复杂性——而人类评分者维持着更稳定的框架。**[[llm-essay-assessment-framework-reliability-2026|Liu、Ye 与 Yan（2026）]]**用五模型评估框架（GPT-4.1、Llama 4 Maverick、Gemini 2.5 Flash、Claude Sonnet 4、DeepSeek R1）在 60 篇长作文上扩展了这一点，并用因果发现揭示出不同的评价启发法：多数模型优先考虑词汇精度与流畅性，另一些强调句法复杂度或跨领域整合，还有一些表现出不一致、分数压缩或系统性低估。这些研究共同确立了：AES 效度不仅取决于总体一致性，还取决于模型*如何*加权特征、以及该加权在不同学习者子组间是否稳定——这直接关系到[[assessment-validity|评估效度]]与[[bias-mitigation|偏见缓解]]的审计。
 
 **题型边界与作文评分的限度。** 在一次混合形式的大学考试中，[[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat、Das、Bhaumik 与 Thambi（2026）]]发现 ChatGPT-5 在客观题上与教师的一致性为显著到近乎完美（CCC 0.935–1.000），但在开放式回答上急剧下降——简答题接近零甚至为负，问答题也只有 0.341–0.854——而且结构化评分量表并未稳定地改善作文一致性。这界定了 AES 效度的边界：模型的流畅性在界定良好的题目上有帮助，却不会延续到整体作文评分上，在那里对部分得分回答的情境化解读仍然偏向[[human-in-the-loop-ai|人类判断]]。
 
@@ -80,7 +80,7 @@ connected_articles: [xu-explainable-ai-essay-scoring-cot-2026, xin-auditable-aut
 
 词元级置信度、概率加权评分与集成各自都改善了发散思维评分上的一致性——叠加的技术达到 r = 0.846（RMSE = 0.4848），而只把最不自信的 20% 回答路由给人工复核，使人工工作量减少了约 80%（[[know-when-to-trust-ai-scoring-reliability-2026|Organisciak 与 Acar（2026）]]）。
 
-**人类的[[benchmark]]，以及它能与不能授权什么。** [[opraise-automated-marking-ai-assessment-2026|OpRaise 研究]]是本知识库对"LLM 评分是否已可常规使用"这一问题的最强检验，而它的答案取决于基准而非模型。它比较了三个前沿系统（Claude Opus 4.6、GPT-5.4、Gemini 3 Flash），各自在 27 种跨越量表特异性、校准与评分策略的提示配置下，对照三所英国[[higher-ed|大学]]125 名学生 761 篇真实心理学作文的经协调评分。人类评分被采纳为真值，因为学术判断是社会公认的标准，而作者指出人类评分者彼此只中度一致——这界定了可以合理地要求 AI 与人的一致性达到多强。以该基准衡量，在英国学位等级上的一致性按机构从 **35% 到 65%** 不等（剑桥 63%，诺丁汉 53%，曼彻斯特都会大学 35%），且无法在机构之间迁移，因此该报告的核心建议是在机构自己的[[assessment]]材料上做本地验证。有两点发现超越了此语料。第一，信度与一致性彼此分离：每个模型重新评分几乎完全相同（ICC 1.00、1.00、0.97），模型之间的一致性比它们与人类的一致性更紧密（三模型 ICC 0.91），然而三者仅在 **56%** 的提交上就学位等级达成一致——自我一致并非效度。第二，AI 评分向量表中部压缩（压缩分数为 0.47–0.82，AI 与人类平均一致的交点位于 50 多分到 60 分出头的区间），使 AI 恰恰在区分一等与二等一级、及格与不及格的分数边界处最不准确。词汇范围、连接词、句子复杂度与文本长度以小而显著的效应预测 AI 评分，而它们与人评分的关系大体上可忽略——这直接证明了 [[ai-scoring-language-bias-physics|语言偏见]] 的担忧，而且所测试的任何提示策略都没有消除它
+**人类的[[benchmark|基准]]，以及它能与不能授权什么。** [[opraise-automated-marking-ai-assessment-2026|OpRaise 研究]]是本知识库对"LLM 评分是否已可常规使用"这一问题的最强检验，而它的答案取决于基准而非模型。它比较了三个前沿系统（Claude Opus 4.6、GPT-5.4、Gemini 3 Flash），各自在 27 种跨越量表特异性、校准与评分策略的提示配置下，对照三所英国[[higher-ed|大学]]125 名学生 761 篇真实心理学作文的经协调评分。人类评分被采纳为真值，因为学术判断是社会公认的标准，而作者指出人类评分者彼此只中度一致——这界定了可以合理地要求 AI 与人的一致性达到多强。以该基准衡量，在英国学位等级上的一致性按机构从 **35% 到 65%** 不等（剑桥 63%，诺丁汉 53%，曼彻斯特都会大学 35%），且无法在机构之间迁移，因此该报告的核心建议是在机构自己的[[assessment|评估]]材料上做本地验证。有两点发现超越了此语料。第一，信度与一致性彼此分离：每个模型重新评分几乎完全相同（ICC 1.00、1.00、0.97），模型之间的一致性比它们与人类的一致性更紧密（三模型 ICC 0.91），然而三者仅在 **56%** 的提交上就学位等级达成一致——自我一致并非效度。第二，AI 评分向量表中部压缩（压缩分数为 0.47–0.82，AI 与人类平均一致的交点位于 50 多分到 60 分出头的区间），使 AI 恰恰在区分一等与二等一级、及格与不及格的分数边界处最不准确。词汇范围、连接词、句子复杂度与文本长度以小而显著的效应预测 AI 评分，而它们与人评分的关系大体上可忽略——这直接证明了 [[ai-scoring-language-bias-physics|语言偏见]] 的担忧，而且所测试的任何提示策略都没有消除它
 
 **作为训练信号而非裁判的 AES。** 评分模型通常被当作评估者来研究，而 SWIM 把一个评分模型当作奖励函数使用：[[swim-student-writing-simulation-2026|Do、Kontak 与 Sachan（2026）]]冻结一个多特质 AES 验证器，用它为生成的学生作文打分，把预测出的特质画像转化为逐篇作文的稠密奖励（画像与目标画像之间的平均特质归一化距离）供 GRPO 使用，而刻意不用二次加权 Kappa 指标本身，因为 QWK 定义在一批目标—预测对之上、并非逐样本信号，而精确匹配奖励在多特质情境下又过于稀疏。增益针对一个 DeBERTa 评分器与一个策略从未训练过的、仅用于评估的验证器做了复核（0.598 对 SFT 的 0.479，以及 0.647 对 0.501），正是这一复核把真实的能力控制与对[[reinforcement-learning|奖励模型]]的适应区分开来。对 AES 研究而言，这是第二项效度要求：被用作训练目标的评分器会被拿来优化，因此它自身的特质权重与语言偏倚会传播到生成器学到的一切之中——本页他处记载的那些相同的特征加权不对称（模型比人类评分者更重语法准确性、词汇复杂性与句法复杂度），如今塑造的是训练而不仅是评分。
 **评分与反馈需要不同的方法，因此系统应当把它们分开。** [[wraft-automated-writing-evaluation-argumentative-2026|Labib 等（2026）]]把一个 TOEFL 论辩作文系统建为三个模块——评分、针对语法与写作规范的表层反馈、针对组织结构、连贯性与论证的深层反馈——而非一个模型做三份工作，并发现在一个模块上胜出的方法在另一个模块上失利：在专有的 480 篇基准评分作文集中对其中的 120 篇对 GPT-4o 做监督[[llm-training-and-fine-tuning|微调]]、在余下的 360 篇上测试，在 0-5 量表上达到了 0.84 的二次加权 kappa 与 0.44 的 RMSE，优于 Wang 与 Gayed（2024）的基线（QWK 0.78，RMSE 0.57），然而同样的微调对反馈模块产出了不可用的输出，在那里生成教师认可的评语靠的是对 Claude 3.7 的直接提示。
@@ -88,10 +88,10 @@ connected_articles: [xu-explainable-ai-essay-scoring-cot-2026, xin-auditable-aut
 
 ### 关联概念
 
-AES 处于[[automated-assessment]]、[[writing-education]]与[[generative-ai]]的交叉点。当它用于反馈而非评分时，它与[[formative-assessment]]相连；当它被整合进迭代式写作过程时，它与[[feedback|反馈循环]]相连；当教育者理解并校准 AES 工具时，它与[[ai-literacy]]相连。[[assessment-validity]]与[[educational-measurement]]这两个概念对确保 AES 分数有意义且公平至关重要。
-- **一致性、误差，以及混合评分器增添了甚么。** 在一个小型的开放式营销写作语料上，LLM 在与人类评分者的绝对一致性上胜过了确定性规则与等权混合方法（ICC(2,1) 为 .435 对 .266 与 .091），混合方法显著劣于单独的 LLM，而分数离散度与一篇近乎空的回答显示出这类估计在多大程度上依赖于语料构成（[[automated-scoring-marketing-posts-agreement-2026]]）。
+AES 处于[[automated-assessment|自动化评估]]、[[writing-education|写作]]与[[generative-ai|生成式人工智能]]的交叉点。当它用于反馈而非评分时，它与[[formative-assessment|形式性评估]]相连；当它被整合进迭代式写作过程时，它与[[feedback|反馈循环]]相连；当教育者理解并校准 AES 工具时，它与[[ai-literacy|AI 素养]]相连。[[assessment-validity|评估效度]]与[[educational-measurement|教育测量]]这两个概念对确保 AES 分数有意义且公平至关重要。
+- **一致性、误差，以及混合评分器增添了甚么。** 在一个小型的开放式营销写作语料上，LLM 在与人类评分者的绝对一致性上胜过了确定性规则与等权混合方法（ICC(2,1) 为 .435 对 .266 与 .091），混合方法显著劣于单独的 LLM，而分数离散度与一篇近乎空的回答显示出这类估计在多大程度上依赖于语料构成（[[automated-scoring-marketing-posts-agreement-2026|Li (2026)]]）。
 
-开放系统也是这幅图景的一部分：AiAWE 用 LoRA 适配的 Gemma-3-27B-it 为论辩作文评分，达到 QWK 0.828，在 360 篇评估作文中有 90.56% 与人类分数的差距在 ±0.5 以内——并报告模型规模在 LoRA 适配下并不能可靠地预测下游表现（[[aiawe-automated-writing-evaluation]]）。
+开放系统也是这幅图景的一部分：AiAWE 用 LoRA 适配的 Gemma-3-27B-it 为论辩作文评分，达到 QWK 0.828，在 360 篇评估作文中有 90.56% 与人类分数的差距在 ±0.5 以内——并报告模型规模在 LoRA 适配下并不能可靠地预测下游表现（[[aiawe-automated-writing-evaluation|Gayed (2026)]]）。
 
 - **"一致性最好的提示模型就是最强的作文评分者。"** 在 ASAP 2.0 上，两位专家评分者已发表的一致性为 **κ 0.745**，而没有哪个提示模型的点估计达到它：22 个模型从 **0.155** 到 **0.727**，其中 **18** 个的整个区间都在其下。一个微调的 DeBERTa 评分器达到 **0.809**，而一条只统计作文长度的规则达到 **0.636**，高于 **22 个模型中的 16 个**，尽管每个模型在长度之外仍保有一致性。[[porcaro-ai-grading-benchmark-2026|要超越的基线是被训练过的评分器，而不是随便一个模型]]。
 

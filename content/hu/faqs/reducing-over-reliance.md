@@ -2,6 +2,7 @@
 title: "Hogyan akadályozhatom meg, hogy a diákok túlzottan támaszkodjanak a MI-re?"
 created: "2026-09-16T15:58:20-04:00"
 connected_faqs: [study-with-ai, verify-ai-output, asynchronous-online-courses-ai, ai-disabled-neurodivergent-learners]
+connected_podcasts: [design-dont-detect]
 weight: 80
 type: faq
 foundations: [cognitive-offloading, reducing-ai-misuse]
@@ -11,9 +12,9 @@ ethics: [trust-calibration]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers]
 level: [higher ed, secondary, k 12]
-updated: "2026-11-15T16:22:38-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 translation_of: faqs/reducing-over-reliance
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-27T18:15:00-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
@@ -125,6 +126,16 @@ Az a visszajelzés, amely stabil meggyőződésre irányul, a feladat előtt mű
 
 A kérdés szövege kevésbé számít, mint a helyzete. Egy egység előtt kérdezze meg, mit vár nehéznek a diák és miért. Közben kérdezze meg, melyik lépésnél akadt el, és mit próbált már. A projekt végén adott reflexió többnyire azt rögzíti, ami történt, ezért változtat olyan keveset. Tartsa a jóslatot ugyanazon az oldalon, mint a munkát, hogy a végi összevetés ne igényeljen iratrendezést.
 
+## A diákok megtanulhatják felismerni?
+
+Igen, egy fenntartással, amely a tervezés szempontjából számít. A diákok megtanulhatják észrevenni, amikor egy eszköz gondolkodik helyettük, de a készség abból a gyakorlatból jön, hogy a kimenetet egy mércéhez mérik, nem abból, hogy többet használják az eszközt. A diáknak, aki soha nem kapott szempontokat arra, mi a jó válasz, nincs mihez hasonlítania a modell válaszát. [[yu-verification-without-criteria-2026|Yu és mtsai (2026)]] ezt kritériumok nélküli ellenőrzésnek nevezik.
+
+A 65 tanulmányt áttekintő vizsgálatuk szinte minden tanulmányban talált monitorozást és értékelést, és egyetlen olyat sem, amely megtanította volna a tanulóknak azokat a kritériumokat, amelyek szerint egy MI-kimenetet meg kell ítélni. A beavatkozások szüneteket és magyarázatokat kértek, ami a reflexió látszatát keltheti anélkül, hogy lenne mérce, amihez viszonyítani. A gyakorlati következmény: az első kérés előtt mondja ki a kritériumokat, majd kérje meg a diákot, hogy alkalmazza őket a kimenetre.
+
+A képzési bizonyíték ígéretes és közvetett. Az [[ai-literacy-evidence|MI-írástudás beavatkozások]] nagyobb nyereséget adnak, ha egy tudományterületi feladaton belül helyezkednek el és többször futnak, az ötfokozatú kontinuum pedig gyakorlat-alapú, nem validált. [[suazo-cognitive-offloading-critical-autonomy-review-2026|Suazo és mtsai (2026)]] azt találták, hogy a pedagógia és az értékelési tervezés jobban közvetíti az eredményt, mint a technológia. Itt egyetlen tanulmány sem teszteli, hogy a diákok hetekkel később átviszik-e a felismerést egy segítség nélküli feladatra. Kezelje tanítható rutinként, mérhető fogadással: egy kritériummondat a kérés előtt, egy ellenőrzés a kimenet után, és egy segítség nélküli összevetés, hogy lássa, szűkül-e a rés.
+
+Ennek a rutinnak a hallgatói változata a [[study-with-ai]] oldalon van.
+
 ## Számítson arra, hogy a kockázat csoportosul
 
 [[lodge-loble-cognitive-offloading-2026|Lodge és Loble (2026)]] a kockázatot az előzetes tudásban és az önszabályozásban helyezi el, és **metakognitív [[equity-in-ai-education|esélyegyenlőségi]] szakadékot** nevez meg: a MI jó használata olyan erőforrásokat kíván, amelyekkel a kezdők nem rendelkeznek, így a legvalószínűbben azok adják át magát a tanulást, akiknek a legnagyobb szükségük lenne a gyakorlásra. Beszámolójuk szerint az ausztrál diákok 80%-a már használ MI-t, és a fiatalabb középiskolai tanárok kétharmada is használ (OECD 2025).
@@ -169,7 +180,7 @@ Ez egy ésszerű fogadást hagy Önnek, olcsón megkötve. Változtasson meg egy
 
 **„A gyengébb diákok nem fognak egyszerűen megbukni a segítség nélküli ellenőrzésen?”** Néha meg fogják tenni, és az az eredmény információ, nem ítélet. Egy eszköz nélküli ellenőrzés, amelyen a csoport nagy része megbukik, azt mondja, hogy a gyakorlás hordozta a teljesítményt, és ez az, amit tudnia kellett. Súlyozza bizonyítékként, tanítsa újra, amit felfed, és adjon második próbálkozást egy párhuzamos feladaton. Itt egyetlen tanulmány sem teszteli, hogy egy elbukott, segítség nélküli ellenőrzés utáni újratanítás visszahozza-e a tanulást, így az a rész az Ön szakmai megítélése.
 
-**„Néhány diákom őszinte állványként használja a MI-t. Le kellene állítanom őket?”** Nem. Az a diák, aki elolvas egy súgást, megpróbálja a lépést és ellenőrzi az eredményt, azt a duplikatív tehermentesítést végzi, amely túléli az eszköz eltávolítását. Amit Ön szeretne, az olyan feladat, amely ezt a használatot elérhetővé teszi, és az exekutív változatot kevésbé jutalmazóvá, ami azon múlik, mit gyűjt be a feladat és miért fizet a rubrika.
+**„Néhány diákom őszinte állványként használja a MI-t. Le kellene állítanom őket?”** Nem. Az a diák, aki elolvas egy súgást, megpróbálja a lépést és ellenőrzi az eredményt, azt a duplikatív tehermentesítést végzi, amely túléli az eszköz eltávolítását. Amit Ön szeretne, az olyan feladat, amely ezt a használatot elérhetővé teszi, és az exekutív változatot kevésbé jutalmazóvá, ami azon múlik, mit gyűjt be a feladat és miért fizet a [[rubrics|rubrika]].
 
 **„A bizonyíték vékony, akkor miért változtatnék bármit?”** Bizonyos helyeken vékony, amelyeket a fenti korlátok megneveznek. Ami a tanulmányok között konzisztens, az az irány: elhelyezés, látható ellenőrzés és segítség nélküli mérés. Egy megváltoztatott feladat, a támogatás nélküli eredmény megtartásával, elég kicsi fogadás ahhoz, hogy ezen az alapon megpróbálja.
 

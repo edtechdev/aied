@@ -2,14 +2,15 @@
 title: "Hvilke kompetencer har undervisere brug for i forhold til AI?"
 created: "2026-08-25T09:20:00-04:00"
 connected_faqs: [faculty-development-ai, ai-save-instructor-time, top-10-findings-ai-education-instructors]
+connected_podcasts: [orchestrators-not-sages]
 weight: 70
 foundations: [ai-literacy, educational-development, teacher-role, teacher-ai-competency]
 audience: [faculty developers, instructors]
 level: [adult learning]
-updated: "2026-11-15T16:01:30-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 type: faq
 translation_of: faqs/faculty-ai-competencies
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-28T19:00:00-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
@@ -60,11 +61,11 @@ En undersøgelse kan endda forudsiges for godt. [[moreira-choez-explainable-ml-f
 
 Forskningen i læreres [[agentic-ai|multiagent]]-arbejdsgange giver en anden grund til at teste frem for at spørge: systemtænkning, pædagogiske overbevisninger og [[self-efficacy]] spiller sammen i AI-integration, så den samme session lander forskelligt hos to undervisere med samme faglige baggrund. Det taler for differentierede programmer og imod den standardworkshop, som de fleste institutioner kører.
 
-Den billige version af præstationsvurdering er en opgave, ikke et instrument. Bed hver deltager medbringe en opgave, revidere den med modellen i løbet af sessionen og derefter forsvare revisionen over for en kollega: hvad ændrede sig, hvad vurderer opgaven nu, hvad kan den studerende ikke længere bedømmes på. Det tager tyve minutter og fortæller dig mere end nogen vurderingsskala ved dagens slutning.
+Den billige version af præstationsvurdering er en opgave, ikke et instrument. Bed hver deltager medbringe en opgave, revidere den med modellen i løbet af sessionen og derefter forsvare revisionen over for en kollega: hvad ændrede sig, hvad vurderer opgaven nu, hvad kan den studerende ikke længere bedømmes på. Det tager tyve minutter og fortæller dig mere end nogen vurderingsskala ved dagens slutning. En sammenligningsvariant tester det samme med en skarpere kontrast: bed deltagerne planlægge en lektion, lad modellen udkaste den samme lektion, og bed dem derefter redegøre for, hvad de beholdt, ændrede eller afviste. [[yip-preservice-lesson-planning-genai-judgement-2026|Yip og kolleger (2027)]] kørte den sekvens med 18 lærerstuderende og fandt tre stabile mønstre — lærerdrevne traditionalister, selektive samarbejdspartnere og spirende strateger — som fulgte tidligere erfaring og overbevisninger om, hvis ansvar en lektion er, snarere end promptflydende. To grænser betyder noget, hvis du tager den i brug: opgaven producerer evidens for vurderingsmæssig ræsonnering, men ingen fælles standard at bedømme den efter, og den er en forskningsinterviewprotokol, ikke et valideret instrument.
 
 ## Forvent, at det svage punkt er integrationen
 
-Ny forskning i videregående uddannelse sætter tal på, hvor underviseres kompetence er stærk, og hvor den bryder sammen. [[sutedjo-faculty-genai-tpack-21-2026|En undersøgelse af 127 undervisere på et stort amerikansk forskningsuniversitet]], der brugte [[tpack]]-21-instrumentet, fandt selvoplevet [[pedagogy|pædagogisk]] indholdsviden høj (M = 4,70) og [[tpack|indholdsviden]] tæt på loftet (M = 5,15). De teknologisk integrerede domæner lå markant lavere: teknologisk pædagogisk viden (M = 2,62), teknologisk indholdsviden (M = 2,75) og holistisk TPACK (M = 2,55, det laveste af syv).
+Ny forskning i videregående uddannelse sætter tal på, hvor underviseres kompetence er stærk, og hvor den bryder sammen. [[sutedjo-faculty-genai-tpack-21-2026|En undersøgelse af 127 undervisere på et stort amerikansk forskningsuniversitet]], der brugte [[tpack|teknologisk pædagogisk indholdsviden]]-21-instrumentet, fandt selvoplevet [[pedagogy|pædagogisk]] indholdsviden høj (M = 4,70) og [[tpack|indholdsviden]] tæt på loftet (M = 5,15). De teknologisk integrerede domæner lå markant lavere: teknologisk pædagogisk viden (M = 2,62), teknologisk indholdsviden (M = 2,75) og holistisk TPACK (M = 2,55, det laveste af syv).
 
 Læs gabet rigtigt. Det er mennesker, der kender deres fag og ved, hvordan man underviser i det, og som ikke ved, hvordan man gør en model til en del af hverken det ene eller det andet. Indholdsekspertise forudsagde ikke viden om GenAI-integration (CK-korrelationer r = 0,11 til 0,15, alle ikke-signifikante), så et program kan ikke gå ud fra, at faglig mestring overføres. Det må opbygge kompetence gennem målrettet, [[discipline-specific-aied|fagspecifikt]] arbejde.
 
@@ -84,7 +85,7 @@ Kvalitetsgevinster beviser ikke, at praksissen er internaliseret. Tretten underv
 
 ## Dæk de dele af rollen, der ligger ud over undervisning
 
-Kompetence er også et institutionelt spørgsmål, og de fleste rammeværker besvarer kun en del af det. [[crompton-faculty-technology-integration-standards-2026|Designbaseret forskning med 114 deltagere på tværs af 28 amerikanske institutioner og 11 lande]] resulterede i seks teknologistandarder for undervisere, der spænder over hele den akademiske rolle: underviser, koordinator, leder, forsker, lærende og bidragyder. Forfatternes begrundelse for at bygge dem er det brugbare. Eksisterende rammeværker ([[tpack]], [[samr-model|SAMR]]) og underviserstandarder (ISTE, UNESCO, DigCompEdu) henvender sig til [[k-12]]-lærere eller dækker kun undervisningsdimensionen.
+Kompetence er også et institutionelt spørgsmål, og de fleste rammeværker besvarer kun en del af det. [[crompton-faculty-technology-integration-standards-2026|Designbaseret forskning med 114 deltagere på tværs af 28 amerikanske institutioner og 11 lande]] resulterede i seks teknologistandarder for undervisere, der spænder over hele den akademiske rolle: underviser, koordinator, leder, forsker, lærende og bidragyder. Forfatternes begrundelse for at bygge dem er det brugbare. Eksisterende rammeværker ([[tpack|teknologisk pædagogisk indholdsviden]], [[samr-model|SAMR]]) og underviserstandarder (ISTE, UNESCO, DigCompEdu) henvender sig til [[k-12]]-lærere eller dækker kun undervisningsdimensionen.
 
 For en underviserudvikler omformulerer det ønsket. Et institut, der beder om en AI-workshop til sine undervisere, spørger om én af seks roller. Det samme instituts koordinatorer træffer beslutninger på programniveau, dets forskere skriver med værktøjerne, og dets ledere godkender indkøb. Én session kan ikke tjene dem alle, og ved at lade som andet ender et program med høj deltagelse og ingen ændring i praksis.
 
@@ -132,4 +133,4 @@ Modstand er et videnshul, der skal fyldes. Risikoaversion forudsagde intentionen
 
 ## Hvor du kan gå videre
 
-Modstykket på studentsiden er [[incorporating-ai-literacy]], og [[ai-literacy-evidence]] dækker, hvor stærkt grundlaget for den kompetence er. For den underviserrettede opsummering af forskningen, se [[top-10-findings-ai-education-instructors]]; [[teacher-ai-competency|Læreres AI-kompetence]] og [[educational-development|Underviserudvikling]] bærer rammematerialet, og [[course-ai-policy]] er det dokument, som det meste af dette udviklingsarbejde ender med at producere.
+Modstykket på studentsiden er [[incorporating-ai-literacy|hvordan bør jeg integrere AI-kompetence i mit kursus?]], og [[ai-literacy-evidence|hvilken evidens findes der for AI-kompetenceindsatser]] dækker, hvor stærkt grundlaget for den kompetence er. For den underviserrettede opsummering af forskningen, se [[top-10-findings-ai-education-instructors|hvilke 10 væsentlige fund fra forskningen i AI i uddannelse bør undervisere kende til?]]; [[teacher-ai-competency|Læreres AI-kompetence]] og [[educational-development|Underviserudvikling]] bærer rammematerialet, og [[course-ai-policy|hvordan skriver jeg en AI-politik for]] er det dokument, som det meste af dette udviklingsarbejde ender med at producere.

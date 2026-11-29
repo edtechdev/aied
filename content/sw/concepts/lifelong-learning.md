@@ -55,7 +55,7 @@ Kama watu wazima wanahifadhi kile wanachojifunza ni swali la [[deskilling|kupote
 
 ## Mahusiano
 
-Kujifunza maisha yote kinaungana na [[adult-learning]] na [[professional-training]] (miktadha yake kuu), [[personalized-learning]] na [[adaptive-learning]] (mifumo ya AI inayokitegemea), [[self-regulated-learning]] na [[metacognition]] (mchakato wa mwanafunzi unaohusika), na [[equity-in-ai-education]] (upatikanaji katika maisha yote). Pia kinapatana na [[educational-development]] wakati waelimishaji wenyewe ni wanafunzi wa maisha yote.
+Kujifunza maisha yote kinaungana na [[adult-learning|wanafunzi wazima]] na [[professional-training|kujifunza kazini]] (miktadha yake kuu), [[personalized-learning|kujifunza kwa ubinifu binafsi]] na [[adaptive-learning|kujifunza kufaa]] (mifumo ya AI inayokitegemea), [[self-regulated-learning|kujifunza kwa kujidhibiti]] na [[metacognition|metaji]] (mchakato wa mwanafunzi unaohusika), na [[equity-in-ai-education|usawa]] (upatikanaji katika maisha yote). Pia kinapatana na [[educational-development|maendeleo ya kielimu]] wakati waelimishaji wenyewe ni wanafunzi wa maisha yote.
 
 ## Athari kwa mazoezi
 

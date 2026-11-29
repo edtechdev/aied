@@ -2,6 +2,8 @@
 title: "Hvordan designer jeg utdanningsutvikling for AI som faktisk endrer praksis?"
 created: "2026-09-16T15:58:20-04:00"
 connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
+connected_videos: [educators-ai-evolution]
+connected_podcasts: [orchestrators-not-sages]
 weight: 65
 type: faq
 foundations: [educational-development, teacher-role, teacher-ai-competency]
@@ -11,9 +13,9 @@ audience: [faculty developers, administrators]
 discipline: [teacher education]
 level: [higher ed, k 12]
 institutions: [change-management]
-updated: "2026-11-08T04:14:23-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 translation_of: faqs/faculty-development-ai
-source_updated: "2026-11-06T13:59:54-05:00"
+source_updated: "2026-11-20T08:06:12-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
 ai_assist:
@@ -38,7 +40,7 @@ Bunnlinjen for møtet: standardiser en øktsykel der hver deltaker tar med en ek
 
 **2.** Legg verifisering, åpenhet og risikokontroll i arbeidsmalen, der de blir brukt, slik at en engstelig deltaker har et sted å legge bekymringen.
 
-**3.** Bruk timene på vurdering og vurderingskriterier, det svakeste området ved målingene og det med størst målt gevinst.
+**3.** Bruk timene på vurdering og [[rubrics|vurderingskriterier]], det svakeste området ved målingene og det med størst målt gevinst.
 
 **4.** Kjør [[discipline-specific-aied|fagspesifikke]] kohorter, og differensier deretter innad etter erfaring.
 
@@ -57,7 +59,6 @@ To resultater til forklarer hvorfor demonstrasjoner ikke reiser. I [[pishtari-te
 Det disse studiene har felles: læringen kom fra å kritisere og revidere materiale. Folk forbedrer det som ligger foran dem, og de forbedrer det raskere når en kollega leser det samtidig.
 
 Forskningskompetanse kan være målet, ikke en bivirkning. I et seksukers AI-støttet program med 105 kjemilærere forbedret hver målte dimensjon seg fra før- til ettertest (Cohens dz = 0,47 til 0,63), og den største endringen var forskningskompetanse, som steg fra 3,50 (SD = 0,88) til 4,16 (SD = 0,52; dz = 0,63) ([[ussenbay-chemistry-teachers-ai-professional-development-2026|Ussenbay mfl. (2026)]]). Lærerne gikk fra å beskrive AI som et søke- og skriveverktøy til å beskrive det som støtte for forskningsplanlegging og databaserte beslutninger. Designet var en enkeltgruppestudie med før- og ettertest, så behandle gevinstene som programbevis snarere enn en kausal effekt; det den tilfører, er en konkret måte å gjøre forskerrollen til en del av samme kompetanseutviklingssyklus.
-
 
 ## Slutt å behandle ferdighet som den manglende brikken
 
@@ -155,4 +156,4 @@ En forsvarlig evaluering måler derfor emnemateriellet en deltaker reviderte, vu
 
 ## Hvor du kan gå videre
 
-[[faculty-ai-competencies]] dekker selve kompetansemålet, og [[teacher-ai-competency|Læreres AI-kompetanse]] og [[educational-development|Utdanningsutvikling]] bærer rammeverksmaterialet bak det. For å strukturere AI inn i et emne snarere enn inn i et verksted, se [[designing-ai-into-learning]]; for det bredere institusjonelle bildet, [[top-10-findings-ai-education-instructors]] og [[institutional-ai-policy]].
+[[faculty-ai-competencies|Hvilke kompetanser trenger undervisere når det gjelder AI?]] dekker selve kompetansemålet, og [[teacher-ai-competency|Læreres AI-kompetanse]] og [[educational-development|Utdanningsutvikling]] bærer rammeverksmaterialet bak det. For å strukturere AI inn i et emne snarere enn inn i et verksted, se [[designing-ai-into-learning|hvordan bør AI designes inn i læringsopplevelsen?]]; for det bredere institusjonelle bildet, [[top-10-findings-ai-education-instructors|hvilke 10 hovedfunn fra forskningen på AI]] og [[institutional-ai-policy|hvordan skriver og implementerer vi en institusjonell AI-policy?]].

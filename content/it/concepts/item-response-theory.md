@@ -29,7 +29,7 @@ connected_articles: [unified-irt-framework-question-tutoring-dialogue-2026, expl
 
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
 
-> **Teoria della risposta agli item (IRT)** — una famiglia di modelli psicometrici che stimano l'abilità latente a partire dalle risposte agli item, modellando la relazione tra l'abilità di chi apprende e la probabilità di rispondere correttamente a ciascun item. I modelli IRT modellano la difficoltà e la discriminazione degli item, consentendo precisione di misurazione e testing adattivo. Nell'era dell'IA, l'IRT incontra gli [[llm|LLM]] in [[llm-item-difficulty-prediction]] e [[llm-psychometric-calibration-cdp]]: l'IA predice e calibra la difficoltà degli item, migliorando potenzialmente la precisione di misurazione e alimentando l'[[adaptive-learning|apprendimento adattivo]].
+> **Teoria della risposta agli item (IRT)** — una famiglia di modelli psicometrici che stimano l'abilità latente a partire dalle risposte agli item, modellando la relazione tra l'abilità di chi apprende e la probabilità di rispondere correttamente a ciascun item. I modelli IRT modellano la difficoltà e la discriminazione degli item, consentendo precisione di misurazione e testing adattivo. Nell'era dell'IA, l'IRT incontra gli [[llm|LLM]] in [[llm-item-difficulty-prediction|Wang et al. (2026)]] e [[llm-psychometric-calibration-cdp|Zhou et al. (2026)]]: l'IA predice e calibra la difficoltà degli item, migliorando potenzialmente la precisione di misurazione e alimentando l'[[adaptive-learning|apprendimento adattivo]].
 
 ## Domande da considerare
 

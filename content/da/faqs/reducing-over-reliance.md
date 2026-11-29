@@ -2,6 +2,7 @@
 title: "Hvordan forhindrer jeg, at studerende bliver overafhængige af AI?"
 created: "2026-09-16T15:58:20-04:00"
 connected_faqs: [study-with-ai, verify-ai-output, asynchronous-online-courses-ai, ai-disabled-neurodivergent-learners]
+connected_podcasts: [design-dont-detect]
 weight: 80
 type: faq
 foundations: [cognitive-offloading, reducing-ai-misuse]
@@ -11,9 +12,9 @@ ethics: [trust-calibration]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers]
 level: [higher ed, secondary, k 12]
-updated: "2026-11-15T16:01:30-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 translation_of: faqs/reducing-over-reliance
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-27T18:15:00-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
@@ -125,6 +126,16 @@ Feedback, der sigter mod en stabil overbevisning, virker før en opgave begynder
 
 Formuleringen af prompten betyder mindre end dens placering. Før et forløb: spørg, hvad den studerende forventer bliver svært, og hvorfor. Under det: spørg, hvilket trin de sidder fast på, og hvad de har prøvet. En refleksion ved projektets afslutning registrerer mest, hvad der skete, og derfor ændrer den så lidt. Hold forudsigelsen på samme side som arbejdet, så sammenligningen til sidst ikke kræver arkivering.
 
+## Kan studerende lære at genkende det?
+
+Ja, med et forbehold, der betyder noget for planlægningen. Studerende kan lære at bemærke, når et værktøj tænker for dem, men færdigheden kommer fra øvelse i at bedømme output mod en standard, ikke fra at bruge værktøjet mere. En studerende, der aldrig har fået kriterier for et godt svar, har intet at sammenligne modellens svar med. [[yu-verification-without-criteria-2026|Yu og kolleger (2026)]] kalder resultatet verifikation uden kriterier.
+
+Deres gennemgang af 65 studier fandt overvågning og evaluering i næsten hvert eneste studie og intet studie, der lærte de lærende de kriterier, som et AI-output bør bedømmes efter. Interventionerne indlagde pauser og forklaringer, hvilket kan frembringe indtrykket af refleksion uden en standard at reflektere mod. Den praktiske konsekvens er at erklære kriterierne før den første forespørgsel og derefter bede den studerende anvende dem på outputtet.
+
+Træningsevidensen er lovende og indirekte. [[ai-literacy-evidence|AI-kompetenceinterventioner]] giver større gevinster, når de ligger inde i en faglig opgave og kører mere end én gang, og kontinuummet i fem stadier er praksisbaseret snarere end valideret. [[suazo-cognitive-offloading-critical-autonomy-review-2026|Suazo og kolleger (2026)]] fandt, at pædagogik og bedømmelsesdesign formidler udfaldet mere end teknologien gør. Intet studie her tester, om studerende tager genkendelsen med ind i en uassisteret opgave uger senere. Behandl det som en underviselig rutine med et målbart væddemål: én kriteriumssætning før forespørgslen, ét tjek efter outputtet og en uassisteret sammenligning for at se, om gabet indsnævres.
+
+Elevversionen af den rutine står i [[study-with-ai]].
+
 ## Forvent at risikoen klumper sig sammen
 
 [[lodge-loble-cognitive-offloading-2026|Lodge og Loble (2026)]] placerer risikoen i forhåndsviden og selvregulering og navngiver et **metakognitivt [[equity-in-ai-education|lighedsgab]]**: at bruge AI godt kræver ressourcer, som novicer mangler, så de studerende, der har mest brug for øvelsen, er de sandsynligste til at uddelegere selve læringen. De rapporterer, at 80 % af australske studerende allerede bruger AI, og at to tredjedele af underviserne i den tidlige sekundære del gør det (OECD 2025).
@@ -169,7 +180,7 @@ Det efterlader dig med et rimeligt væddemål, sat billigt. Ændr én opgave, be
 
 **»Vil de svagere studerende så ikke bare dumpe den uassisterede kontrol?«** Nogle gange vil de, og det resultat er information snarere end en dom. En værktøjsfri kontrol, som en stor del af et hold dumper, siger, at øvelsen bar præstationen, og det var det, du havde brug for at vide. Vægt det som evidens, genundervis det, den afdækker, og tilbyd et andet forsøg på en parallel opgave. Intet studie her tester, om genundervisning efter en dumpet uassisteret kontrol genvinder læringen, så den del er din faglige vurdering.
 
-**»Nogle af mine studerende bruger AI som en ærlig stillads. Skal jeg stoppe dem?«** Nej. En studerende, der læser et hint, prøver trinnet og tjekker resultatet, laver den duplikative udlicitering, der overlever, at værktøjet fjernes. Det, du vil have, er en opgave, der holder den brug tilgængelig og gør den eksekutive version mindre belønnet, og det handler om, hvad opgaven indsamler, og hvad rubrikken betaler for.
+**»Nogle af mine studerende bruger AI som en ærlig stillads. Skal jeg stoppe dem?«** Nej. En studerende, der læser et hint, prøver trinnet og tjekker resultatet, laver den duplikative udlicitering, der overlever, at værktøjet fjernes. Det, du vil have, er en opgave, der holder den brug tilgængelig og gør den eksekutive version mindre belønnet, og det handler om, hvad opgaven indsamler, og hvad [[rubrics|rubrikken]] betaler for.
 
 **»Evidensen er tynd, så hvorfor ændre noget?«** Den er tynd på bestemte steder, som grænserne ovenfor navngiver. Det, der er konsistent på tværs af studierne, er retningen: placering, synlig kontrol og en uassisteret måling. Én ændret opgave, med det uassisterede resultat gemt, er et lille nok væddemål til at køre på det grundlag.
 

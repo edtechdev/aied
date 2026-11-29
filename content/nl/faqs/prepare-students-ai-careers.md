@@ -95,7 +95,6 @@ De ondersteuningskant heeft haar eigen risico. [[shojaei-genai-dependence-critic
 
 Dezelfde logica geldt voordat studenten de arbeidsmarkt betreden. [[diener-incentivizing-learning-ai-assisted-work-2026|Diener et al. (2026)]] modelleren AI-ondersteuning als een reeks waarin vaardigheid groeit door zelfstandige oefening en wegkwijnt wanneer werknemers AI-antwoorden accepteren. In hun model kunnen beginners gevangen raken op een laag vaardigheidsniveau en kunnen experts vaardigheid verliezen terwijl de nauwkeurigheid van de output hoog blijft, en strategische werknemers kunnen zelfstandig oplossen zelfs wanneer de AI nauwkeuriger is, omdat toekomstige vaardigheid waarde heeft. Het artikel is theoretisch, geen interventie, maar het scherpt de curriculumvraag aan: plan zelfstandige oefening in en beloon haar, in plaats van aan te nemen dat AI-ondersteunde output de bekwaamheid opbouwt om het werk te overzien.
 
-
 Voor de opleidingsevaluatie scheidt u de maten. Prestatie in het vak, aangetoonde AI-geletterdheid, beoordeling door de stagebegeleider, arbeidsstatus en baankwaliteit zijn verschillende uitkomsten met verschillende tijdshorizonten, en één interventie kan ze niet allemaal vaststellen. [[ai-literacy-evidence|Het bewijs over AI-geletterdheid]] is de eerlijke inventaris van wat interventiestudies werkelijk ondersteunen.
 
 ## Pak loopbaanangst aan zonder zekerheid te beloven
@@ -128,6 +127,6 @@ Wat helpt, is onderzoek op de schaal waarop een student kan handelen: welke take
 
 ## Waar u verder kunt gaan
 
-[[career-development-and-readiness]] is de conceptpagina voor inzetbaarheid, adaptabiliteit en arbeidsmarktbewijs, en [[ai-literacy]] behandelt wat geletterdheid betekent voorbij de bediening van hulpmiddelen. Voor het inbouwen in een specifiek vak, zie [[incorporating-ai-literacy|AI-geletterdheid inbouwen]] en [[faculty-ai-competencies|welke competenties docenten nodig hebben]].
+[[career-development-and-readiness]] is de conceptpagina voor inzetbaarheid, adaptabiliteit en arbeidsmarktbewijs, en [[ai-literacy|AI-geletterdheid]] behandelt wat geletterdheid betekent voorbij de bediening van hulpmiddelen. Voor het inbouwen in een specifiek vak, zie [[incorporating-ai-literacy|AI-geletterdheid inbouwen]] en [[faculty-ai-competencies|welke competenties docenten nodig hebben]].
 
 Voor het [[assessment|beoordelingsontwerp]] dat ondersteunde en zelfstandige prestatie onderscheidbaar maakt, zie [[redesign-assessment-ai-era|het herontwerpen van beoordeling in het AI-tijdperk]] en [[ai-grading-fairness-reliability|AI-beoordeling]]. Voor hoe u voorkomt dat ondersteuning afhankelijkheid wordt, zie [[reducing-over-reliance|overmatige afhankelijkheid verminderen]].

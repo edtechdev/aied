@@ -44,7 +44,7 @@ A estreiteza é o valor. Um [[game-based-learning|jogo de revisão]] em que um e
 
 ## O que você pode fazer com ele
 
-Filtre a galeria por disciplina ou por o aplicativo ser voltado ao estudante ou ser uma ferramenta de professor, e use-o direto do navegador. Nada aqui é uma plataforma a adotar: cada aplicativo responde a um momento recorrente de sala de aula, então o professor pega o que serve, e o trabalho de [[accessibility]] aparece como visuais calmos, alvos grandes e saídas imprimíveis, em vez de um painel de configurações.
+Filtre a galeria por disciplina ou por o aplicativo ser voltado ao estudante ou ser uma ferramenta de professor, e use-o direto do navegador. Nada aqui é uma plataforma a adotar: cada aplicativo responde a um momento recorrente de sala de aula, então o professor pega o que serve, e o trabalho de [[accessibility|acessibilidade]] aparece como visuais calmos, alvos grandes e saídas imprimíveis, em vez de um painel de configurações.
 
 ## Para quem é
 

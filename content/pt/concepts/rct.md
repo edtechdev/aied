@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [research-methods-aied, ai-ed-evaluation, educational-measurement, generative-ai, higher-ed, ai-education, student-support-and-success]
-connected_articles: [roy-aila-lesson-planning-teacher-choices-2026, generative-ai-education-productivity-gaps, genai-can-harm-teaching-rct-2026, access-not-enough-ai-tutoring-2026, ai-tutoring-micro-rct-gcse-science-2026, studentbench-ai-human-tutoring-gre-2026, liu-course-integrated-ai-tutoring-rct-2026, barcaui-chatgpt-cognitive-crutch-knowledge-retention-2025]
+connected_articles: [roy-aila-lesson-planning-teacher-choices-2026, generative-ai-education-productivity-gaps, genai-can-harm-teaching-rct-2026, access-not-enough-ai-tutoring-2026, ai-tutoring-micro-rct-gcse-science-2026, studentbench-ai-human-tutoring-gre-2026, liu-course-integrated-ai-tutoring-rct-2026, barcaui-chatgpt-cognitive-crutch-knowledge-retention-2025, polanco-dewitte-curriculum-tailoring-premium-2025]
 ---
 
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
@@ -63,7 +63,7 @@ A randomização é o que distingue um RCT de outros designs: ao atribuir aleato
 - **Forças:** inferência causal mais forte; medição limpa dos resultados; apoia a estimação de tamanho de efeito; equilibra confundidores por meio da randomização.
 - **Limitações:** custoso e lento; cenários artificiais podem reduzir a validade ecológica; as ferramentas de IA mudam mais rápido do que os ensaios conseguem rodar; amostras pequenas frequentemente subpotentes para detectar efeitos significativos; restrições éticas para reter IA potencialmente benéfica de um grupo de controle. Duas dessas limitações mudam de forma quando a atribuição é por clusters: a amostra efetiva passa a ser o número de *clusters* em vez do número de estudantes, de modo que um ensaio pode ser grande por contagem de cabeças e fino por essa medida — os 2.379 estudantes de Liu et al. repousam sobre 34 clusters em nível de instrutor —, e quando a adoção é voluntária e baixa, uma estimativa por intenção-de-tratar responde se oferecer a ferramenta mudou os resultados, não se usá-la mudou.
 
-Para o tratamento mais completo do design experimental na IA na educação — incluindo quando um RCT é apropriado versus quase-experimental, de survey ou computacional — veja [[research-methods-aied]].
+Para o tratamento mais completo do design experimental na IA na educação — incluindo quando um RCT é apropriado versus quase-experimental, de survey ou computacional — veja [[research-methods-aied|métodos de pesquisa em AIED]].
 
 ## Ideias equivocadas comuns
 

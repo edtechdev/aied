@@ -55,12 +55,12 @@ Perbedaannya terletak pada apa yang ditinggalkan masing-masing dan bukti apa yan
 
 | Konsep | Pertanyaan intinya | Apa yang ditinggalkannya | Bagaimana refleksi berhubungan |
 |---|---|---|---|
-| [[metacognition]] | Apakah saya memahami ini, dan seberapa yakin saya? | sebuah penilaian, sering dibuat pada saat itu juga | Pemantauan dapat terjadi tanpa catatan sama sekali; refleksi adalah pemeriksaan yang disengaja yang menjadi masukan bagi pemantauan |
-| [[self-assessment]] | Seberapa baik karya saya terhadap kriteria ini? | sebuah peringkat, sebuah skor, kadang sebuah justifikasi | Satu *isi* refleksi yang umum; penilaian diri tidak memerlukan refleksi tertulis, dan refleksi dapat tentang pengalaman alih-alih kinerja |
-| [[self-regulated-learning]] | Apa tujuan saya, strategi apa yang saya gunakan, dan apa yang saya ubah? | siklus perencanaan-pemantauan-penyesuaian | Refleksi adalah satu fase di dalam siklus, bukan siklus itu sendiri |
-| [[eportfolio]] | Di mana karya itu berada, dan bagaimana dikurasi? | kumpulan artefak yang tersusun dengan komentar | Wadahnya; kurasi baru menjadi refleksi ketika seseorang meminta pembelajar menjelaskan pilihan-pilihannya |
-| [[experiential-learning]] | Pengalaman apa yang saya manfaatkan? | siklus tindakan dan abstraksi | Menyediakan materi yang diolah oleh refleksi |
-| [[feedback]] | Apa yang saya lakukan dengan informasi ini? | sebuah penerimaan, sebuah revisi | Objek refleksi yang paling umum |
+| [[metacognition|metakognisi]] | Apakah saya memahami ini, dan seberapa yakin saya? | sebuah penilaian, sering dibuat pada saat itu juga | Pemantauan dapat terjadi tanpa catatan sama sekali; refleksi adalah pemeriksaan yang disengaja yang menjadi masukan bagi pemantauan |
+| [[self-assessment|penilaian diri]] | Seberapa baik karya saya terhadap kriteria ini? | sebuah peringkat, sebuah skor, kadang sebuah justifikasi | Satu *isi* refleksi yang umum; penilaian diri tidak memerlukan refleksi tertulis, dan refleksi dapat tentang pengalaman alih-alih kinerja |
+| [[self-regulated-learning|regulasi diri dalam belajar]] | Apa tujuan saya, strategi apa yang saya gunakan, dan apa yang saya ubah? | siklus perencanaan-pemantauan-penyesuaian | Refleksi adalah satu fase di dalam siklus, bukan siklus itu sendiri |
+| [[eportfolio|E-Portofolio]] | Di mana karya itu berada, dan bagaimana dikurasi? | kumpulan artefak yang tersusun dengan komentar | Wadahnya; kurasi baru menjadi refleksi ketika seseorang meminta pembelajar menjelaskan pilihan-pilihannya |
+| [[experiential-learning|pembelajaran eksperiensial]] | Pengalaman apa yang saya manfaatkan? | siklus tindakan dan abstraksi | Menyediakan materi yang diolah oleh refleksi |
+| [[feedback|umpan balik]] | Apa yang saya lakukan dengan informasi ini? | sebuah penerimaan, sebuah revisi | Objek refleksi yang paling umum |
 
 Konsekuensi praktis dari memisahkan keduanya adalah bahwa masing-masing menyebut hal yang berbeda untuk dinilai. Penilaian metakognitif benar atau tidak terkalibrasi. Penilaian diri akurat atau menggelembung. Refleksi spesifik atau generik, berbukti atau tidak didukung, dan itu adalah sifat teks alih-alih keadaan pembelajar.
 
@@ -102,7 +102,7 @@ Perancah dasbor yang sama menaikkan kedalaman analitis dan evaluatif dalam tulis
 
 Konstruk ini biasanya disampaikan melalui tiga kendaraan, dan masing-masing memiliki mode kegagalannya sendiri.
 
-**Penulisan jurnal rutin** gagal karena peluruhan motivasi. [[scheu-mobile-chatbot-journaling-motivation-2026|Scheu et al. (2026)]] menjalankan eksperimen lapangan acak 2×2 dengan 179 mahasiswa Jerman selama 22 hari dengan tindak lanjut 12 minggu, menguji kursus tujuh hari berbasis contoh dan asisten penulisan jurnal [[llm]] yang merangkum draf, mengajukan pertanyaan klarifikasi, dan menawarkan formulasi alternatif. Mempertahankan rutinitas, bukan merancang prompt, adalah masalah yang sulit.
+**Penulisan jurnal rutin** gagal karena peluruhan motivasi. [[scheu-mobile-chatbot-journaling-motivation-2026|Scheu et al. (2026)]] menjalankan eksperimen lapangan acak 2×2 dengan 179 mahasiswa Jerman selama 22 hari dengan tindak lanjut 12 minggu, menguji kursus tujuh hari berbasis contoh dan asisten penulisan jurnal [[llm|model bahasa besar]] yang merangkum draf, mengajukan pertanyaan klarifikasi, dan menawarkan formulasi alternatif. Mempertahankan rutinitas, bukan merancang prompt, adalah masalah yang sulit.
 
 **[[eportfolio|Portofolio]]** gagal ketika wadahnya menggantikan tindakannya. [[ni-lam-multiliteracies-ai-portfolio-2026|Ni dan Lam (2026)]] mengikuti 50 mahasiswa Manajemen Pariwisata tahun pertama selama 16 minggu e-portofolio WordPress dengan GenAI sebagai penyedia umpan balik dan penyintesis komentar sejawat serta [[teacher-role|guru]], menelusuri perkembangan multiliterasi melalui tiga tahap. [[sutama-chatgpt-eportfolio-speaking-2026|Sutama (2026)]] menguji ChatGPT yang selaras dengan penilaian e-portofolio terhadap kelompok kontrol pada 60 siswa EFL vokasi dan menemukan efek simultan yang besar (Wilks' λ = 0.476, p < .001, partial η² = 0.524), dengan berbicara pada 82.733 berbanding 78.833 dan [[feedback-literacy|literasi umpan balik]] pada 79.666 berbanding 71.762.
 

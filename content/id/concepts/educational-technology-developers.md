@@ -29,7 +29,7 @@ ai_assist:
 
 ## Pertanyaan untuk Dipertimbangkan
 
-- Jika meta-analisis yang mengklaim "AI meningkatkan pembelajaran" bertumpu pada metodologi yang tidak valid, seperti ditemukan audit dalam [[oneill-presumed-effective-meta-analysis-2026]], bukti apa yang sebenarnya boleh menjadi landasan peta jalan produk?
+- Jika meta-analisis yang mengklaim "AI meningkatkan pembelajaran" bertumpu pada metodologi yang tidak valid, seperti ditemukan audit dalam [[oneill-presumed-effective-meta-analysis-2026|O'Neill (2026)]], bukti apa yang sebenarnya boleh menjadi landasan peta jalan produk?
 - Haruskah penjelasan algoritma ditulis dalam bahasa kurikulum guru bahkan ketika itu menuntut upaya desain lebih besar daripada sekadar menampilkan feature importance — dan siapa yang membayar upaya tersebut?
 - Ketika sebuah alat dirancang bersama siswa, putusan siapa yang menentukan: [[learning-gains|perolehan belajar]] yang terukur, atau 96% yang mengatakan mereka ingin alat itu dipertahankan?
 - Apakah penerapan on-premise dengan lisensi terbuka merupakan pilihan teknis atau pilihan tata kelola — dan haruskah persyaratan transparansi menjadi syarat pembelian?
@@ -55,7 +55,7 @@ Peran ini juga berbeda dari tetangganya. [[learning-design|Desain pembelajaran]]
 
 ## Apa yang dapat menjadi landasan klaim desain
 
-**Basis buktinya lebih lemah daripada penampakannya.** [[oneill-presumed-effective-meta-analysis-2026]] mengaudit 14 meta-analisis yang mengklaim AI meningkatkan pendidikan dan menemukan tidak satu pun membenarkan klaimnya: semua kecuali dua mendefinisikan perlakuan sebagai alat alih-alih intervensi pedagogis, 61% dari 59 studi primer yang diperiksa memiliki masalah validitas, heterogenitasnya tinggi di mana pun dilaporkan, analisis moderator kurang berdaya, dan bias publikasi tidak pernah dinilai secara valid. Sebuah [[meta-analysis-systematic-review|meta-analisis]] yang telah ditarik masih membawa otoritas bagi 60% makalah berikutnya yang disampel. Bagi seorang pengembang, "AI meningkatkan pembelajaran" adalah klaim kategori produk, bukan masukan desain.
+**Basis buktinya lebih lemah daripada penampakannya.** [[oneill-presumed-effective-meta-analysis-2026|O'Neill (2026)]] mengaudit 14 meta-analisis yang mengklaim AI meningkatkan pendidikan dan menemukan tidak satu pun membenarkan klaimnya: semua kecuali dua mendefinisikan perlakuan sebagai alat alih-alih intervensi pedagogis, 61% dari 59 studi primer yang diperiksa memiliki masalah validitas, heterogenitasnya tinggi di mana pun dilaporkan, analisis moderator kurang berdaya, dan bias publikasi tidak pernah dinilai secara valid. Sebuah [[meta-analysis-systematic-review|meta-analisis]] yang telah ditarik masih membawa otoritas bagi 60% makalah berikutnya yang disampel. Bagi seorang pengembang, "AI meningkatkan pembelajaran" adalah klaim kategori produk, bukan masukan desain.
 
 **Laporkan ketidakpastian dan biaya penuh, bukan hanya akurasi.** Untuk [[stanbkt-bayesian-knowledge-tracing|StanBKT]], inferensi Bayesian tidak memberi apa pun dalam prediksi dan memberi segalanya dalam kemampuan menyatakan efek mana yang kredibel. [[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen et al. (2026)]] melaporkan ablasi pengambilan, [[llm-training-and-fine-tuning|penyetelan halus]] sadar kuantisasi, VRAM, energi per kueri, dan [[hallucination-risk|halusinasi]] yang diukur terhadap sumber daya terbuka yang diambil — dengan catatan penulis sendiri bahwa sistem itu bukan tutor yang tervalidasi. Itulah disiplin [[ai-ed-evaluation|evaluasi]] yang membuat klaim penerapan dapat diperiksa.
 

@@ -23,7 +23,7 @@ ai_assist:
 
 Bạn có lẽ đang cầm một bài tập đã hiệu quả nhiều năm và nay trả về những bài làm bạn không bảo vệ được. Điểm ghi A; sản phẩm có thể phần lớn là của công cụ. Hoặc một sinh viên đang phản đối một điểm thấp với lý do bạn không kiểm tra được, hoặc chương trình của bạn đang viết lại chính sách đánh giá và hỏi bạn điều gì nên thay đổi trong môn học trước học kỳ sau.
 
-Câu trả lời ngắn: quyết định điểm số là bằng chứng **của** điều gì, đưa ít nhất một bước vào bài tập mà sinh viên hoàn thành không có công cụ, và làm cho rubric trả giá cho lập luận chứ không chỉ cho sản phẩm. Việc thiết kế lại mà bỏ qua bước thứ hai và thứ ba thay đổi cách công việc được tạo ra mà không thay đổi điều điểm số có thể chống đỡ.
+Câu trả lời ngắn: quyết định điểm số là bằng chứng **của** điều gì, đưa ít nhất một bước vào bài tập mà sinh viên hoàn thành không có công cụ, và làm cho [[rubrics|rubric]] trả giá cho lập luận chứ không chỉ cho sản phẩm. Việc thiết kế lại mà bỏ qua bước thứ hai và thứ ba thay đổi cách công việc được tạo ra mà không thay đổi điều điểm số có thể chống đỡ.
 
 ## Tóm tắt
 
@@ -39,7 +39,7 @@ Câu trả lời ngắn: quyết định điểm số là bằng chứng **của
 
 ## Quyết định điểm số là bằng chứng của điều gì
 
-Bắt đầu bằng việc nêu rõ điểm số được cho là đại diện cho năng lực nào. Bạn đang đánh giá điều sinh viên làm được độc lập, điều họ làm được một cách phù hợp với AI, khả năng đánh giá và dẫn dắt AI của họ, hay một tổ hợp nào đó? [[assessment-validity|Hiệu lực đánh giá]] coi đây là vấn đề hiệu lực: một sản phẩm trau chuốt không còn là bằng chứng đủ rằng sinh viên có năng lực mà sản phẩm đó dường như thể hiện. Đây là nửa phía đánh giá của cùng lập luận; nửa phía cưỡng chế nằm ở [[reduce-ai-cheating]], và khung hiệu lực chung chạy qua [[evaluating-ai-interventions-methods]].
+Bắt đầu bằng việc nêu rõ điểm số được cho là đại diện cho năng lực nào. Bạn đang đánh giá điều sinh viên làm được độc lập, điều họ làm được một cách phù hợp với AI, khả năng đánh giá và dẫn dắt AI của họ, hay một tổ hợp nào đó? [[assessment-validity|Hiệu lực đánh giá]] coi đây là vấn đề hiệu lực: một sản phẩm trau chuốt không còn là bằng chứng đủ rằng sinh viên có năng lực mà sản phẩm đó dường như thể hiện. Đây là nửa phía đánh giá của cùng lập luận; nửa phía cưỡng chế nằm ở [[reduce-ai-cheating|làm thế nào để giảm gian lận AI trong khóa học của tôi?]], và khung hiệu lực chung chạy qua [[evaluating-ai-interventions-methods|giảng viên có thể dùng những thước đo và phương pháp nghiên cứu nào để đánh giá các can thiệp liên quan đến AI?]].
 
 Hãy nói câu trả lời trong đề cương, trong đề bài, và trong rubric. Sinh viên đọc ba tài liệu và tuân theo tài liệu cụ thể nhất. “Được phép dùng AI nếu ghi rõ nguồn” không phải một tuyên bố về điều bạn đang đo, và nó không cho sinh viên cách nào để biết liệu việc dùng được phép có làm suy yếu thứ bạn đang chấm hay không.
 
@@ -61,7 +61,7 @@ Khái niệm [[authentic-assessment|Đánh giá chân thực]] cũng nhấn mạ
 
 ## Đi qua bài tập từng bước và đặt ranh giới ở đó
 
-Phương pháp cấp nhiệm vụ làm cho việc này khả thi là phương pháp [[mccorkle-aligned-genai-course-policy-2025|McCorkle]] ghi lại: kiểm kê mọi bước sinh viên thực hiện, hỏi mỗi bước “cụ thể là tôi đang đánh giá gì?”, và suy ra ranh giới AI từ câu trả lời, cũng là cách những kỳ vọng đằng sau [[reduce-ai-cheating]] trở nên rõ ràng và có thể thực thi.
+Phương pháp cấp nhiệm vụ làm cho việc này khả thi là phương pháp [[mccorkle-aligned-genai-course-policy-2025|McCorkle]] ghi lại: kiểm kê mọi bước sinh viên thực hiện, hỏi mỗi bước “cụ thể là tôi đang đánh giá gì?”, và suy ra ranh giới AI từ câu trả lời, cũng là cách những kỳ vọng đằng sau [[reduce-ai-cheating|làm thế nào để giảm gian lận AI trong khóa học của tôi?]] trở nên rõ ràng và có thể thực thi.
 
 Chạy nó một lần trên bài tập gây tranh cãi nhất và viết kết quả vào đề bài. Một kết quả điển hình tách gọn: các bước truy hồi và soạn thảo đầu tiên là nơi cấu trúc sống và nơi công cụ gây thiệt hại, trong khi định dạng, kiểm tra tài liệu tham khảo, và biên tập ngôn ngữ là những bước mà việc dùng công cụ không hiện ra trong cấu trúc của bạn và có lẽ nên cho phép thẳng. Cả sự cho phép bao trùm lẫn lệnh cấm bao trùm đều thất bại vì câu trả lời thực sự khác nhau theo từng bước.
 
@@ -93,7 +93,7 @@ Mục đích quan trọng ngang cơ chế. [[ai-agents-joyful-assessment-third-s
 
 **“Việc này phạt sinh viên lo âu và [[inclusive-learning|sinh viên khuyết tật]].”** Có thể. Các thành phần vấn đáp trực tiếp cần điều chỉnh hỗ trợ được lên kế hoạch trước, một lựa chọn hình thức khi cấu trúc cho phép, và sự chú ý đến khác biệt ngôn ngữ và thiên lệch của người chấm. Hãy kiểm chứng năng lực, không phải điều kiện trình diễn.
 
-**“Chúng ta chỉ nên mua một công cụ phát hiện.”** Kết quả về khả năng phân biệt chống lại việc biến nó thành xương sống của thiết kế: nếu dương tính giả tăng nhanh hơn dương tính thật, giám sát mạnh hơn làm việc che giấu trở nên hấp dẫn hơn một cách tương đối. Phát hiện có thể có chỗ trong một phản ứng đồng thời thiết kế lại nhiệm vụ, và [[should-we-use-ai-detectors]] bao phủ lập luận đó.
+**“Chúng ta chỉ nên mua một công cụ phát hiện.”** Kết quả về khả năng phân biệt chống lại việc biến nó thành xương sống của thiết kế: nếu dương tính giả tăng nhanh hơn dương tính thật, giám sát mạnh hơn làm việc che giấu trở nên hấp dẫn hơn một cách tương đối. Phát hiện có thể có chỗ trong một phản ứng đồng thời thiết kế lại nhiệm vụ, và [[should-we-use-ai-detectors|chúng ta có nên dùng công cụ phát hiện AI?]] bao phủ lập luận đó.
 
 **“Sinh viên nào cũng sẽ dùng AI.”** Họ sẽ dùng, và câu hỏi thiết kế là bài tập của bạn làm cho phản ứng nào dễ nhất. Nếu việc công bố không tốn gì cho sinh viên và rubric trả giá cho quá trình, phần lớn họ chọn công bố; nếu công bố mời gọi sự nghi ngờ, che giấu trở thành lựa chọn hợp lý.
 
@@ -111,4 +111,4 @@ Mục đích quan trọng ngang cơ chế. [[ai-agents-joyful-assessment-third-s
 
 ## Đi tiếp từ đây
 
-Lập luận về hiệu lực đằng sau cả trang này nằm ở [[assessment-validity|tính hợp lệ của đánh giá]]; trang đồng hành phía cưỡng chế là [[reduce-ai-cheating]], với [[course-ai-policy]] bên cạnh. [[writing-instruction-ai-best-practices]] bao phủ cách diễn đạt mà sinh viên thực sự tuân theo, và [[evaluating-ai-interventions-methods]] bao phủ liệu công cụ bạn đang thiết kế quanh nó có hoạt động không.
+Lập luận về hiệu lực đằng sau cả trang này nằm ở [[assessment-validity|tính hợp lệ của đánh giá]]; trang đồng hành phía cưỡng chế là [[reduce-ai-cheating|làm thế nào để giảm gian lận AI trong khóa học của tôi?]], với [[course-ai-policy|làm thế nào để tôi viết chính sách AI cho khóa học và truyền đạt nó tới sinh viên?]] bên cạnh. [[writing-instruction-ai-best-practices|Thực hành tốt nhất khi dạy viết trong bối cảnh AI là gì?]] bao phủ cách diễn đạt mà sinh viên thực sự tuân theo, và [[evaluating-ai-interventions-methods|giảng viên có thể dùng những thước đo và phương pháp nghiên cứu nào để đánh giá các can thiệp liên quan đến AI?]] bao phủ liệu công cụ bạn đang thiết kế quanh nó có hoạt động không.

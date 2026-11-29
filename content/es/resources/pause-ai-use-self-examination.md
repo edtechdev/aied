@@ -38,7 +38,7 @@ connected_concepts: [cognitive-offloading, critical-thinking, ai-literacy, self-
 Cada ítem se fundamenta en un artículo publicado, y puede desplegar la cita de cualquier pregunta, antes o después de responder, para leer la frase exacta que lo motivó. Deja claro de forma deliberada que es una herramienta de reflexión, **no un instrumento psicológico validado**, y que no debe usarse para decisiones clínicas, educativas ni de contratación.
 
 ## Para quién es
-Estudiantado, profesorado e investigadores que quieren un estímulo privado para examinar sus propios hábitos con la IA, y cursos que buscan un punto de partida para el debate sobre la [[cognitive-offloading]] sin recoger datos de nadie. Como no almacena nada, puede usarse en una clase sin un acuerdo institucional sobre datos; la contrapartida es que tampoco puede decirle nada sobre sus estudiantes como grupo.
+Estudiantado, profesorado e investigadores que quieren un estímulo privado para examinar sus propios hábitos con la IA, y cursos que buscan un punto de partida para el debate sobre la [[cognitive-offloading|descarga cognitiva]] sin recoger datos de nadie. Como no almacena nada, puede usarse en una clase sin un acuerdo institucional sobre datos; la contrapartida es que tampoco puede decirle nada sobre sus estudiantes como grupo.
 
 ## Notas
 Escrita por Mahbub Ul Alam (SciLifeLab Data Centre, Universidad de Uppsala); el fundamento de diseño y los límites de validación se documentan en un preprint acompañante, y el código fuente es público.

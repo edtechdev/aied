@@ -48,7 +48,7 @@ Toplantı için özet şu: her katılımcının gerçek bir ders materyali getir
 
 **2.** Doğrulama, açıklama ve risk kontrolünü kullanıldıkları yere, çalışma şablonuna koyun; böylece tedirgin bir katılımcının endişesini koyacak bir yeri olur.
 
-**3.** Saatleri değerlendirmeye ve değerlendirme ölçütlerine ayırın; başlangıçta en zayıf alan ve ölçülen kazanımın en büyük olduğu alan burasıdır.
+**3.** Saatleri değerlendirmeye ve [[rubrics|değerlendirme ölçütlerine]] ayırın; başlangıçta en zayıf alan ve ölçülen kazanımın en büyük olduğu alan burasıdır.
 
 **4.** [[discipline-specific-aied|Disipline özgü]] kohortlar yürütün, sonra bunların içinde deneyime göre farklılaştırın.
 
@@ -68,10 +68,9 @@ Bu çalışmaların ortak noktası şu: öğrenme, materyali eleştirmek ve göz
 
 Araştırma yeterliliği bir yan etki değil, hedefin kendisi olabilir. 105 kimya öğretmeniyle yapılan altı haftalık YZ destekli bir programda, ölçülen her boyut ön testten son teste iyileşti (Cohen dz = 0,47 ile 0,63 arası) ve en büyük değişim, 3,50'den (SS = 0,88) 4,16'ya (SS = 0,52; dz = 0,63) yükselen araştırma yeterliliğiydi ([[ussenbay-chemistry-teachers-ai-professional-development-2026|Ussenbay ve ark. (2026)]]). Öğretmenler YZ'yi bir erişim ve yazma aracı olarak tanımlamaktan, araştırma planlaması ve veriye dayalı kararlar için bir destek olarak tanımlamaya geçti. Tasarım tek gruplu ön test-son test çalışmasıydı; bu yüzden kazanımı nedensel bir etki değil program kanıtı olarak ele alın; eklediği şey, Araştırmacı rolünü aynı mesleki gelişim döngüsünün parçası yapmanın somut bir yoludur.
 
-
 ## Beceriyi eksik parça saymayı bırakın
 
-Cezbedici tanı, daha iyi eğitimle kapatılacak bir yetenek açığıdır. [[ai-teaching-innovation-ai-tpack-2026|Bai ve Hsieh (2026)]] 898 üniversite öğretmenini [[tpack|AI-TPACK]] ölçekleriyle anketledi ve üretken araçların nasıl çalıştığını anlayan ya da onları yetkin biçimde kullanabilen öğretmenlerin, kullanamayanlara kıyasla yeni [[pedagogy|öğretim uygulamaları]] icat edip uyguladıklarını bildirme olasılığının daha yüksek olmadığını buldu. Bütünleşik AI-TPACK yapısının yenilikçi davranışa doğrudan hiçbir yolu yoktu. Etkisi tamamen [[ai-literacy]], öğretim [[self-efficacy|öz yeterliği]] ve mesleki kimlik üzerinden işliyordu.
+Cezbedici tanı, daha iyi eğitimle kapatılacak bir yetenek açığıdır. [[ai-teaching-innovation-ai-tpack-2026|Bai ve Hsieh (2026)]] 898 üniversite öğretmenini [[tpack|AI-TPACK]] ölçekleriyle anketledi ve üretken araçların nasıl çalıştığını anlayan ya da onları yetkin biçimde kullanabilen öğretmenlerin, kullanamayanlara kıyasla yeni [[pedagogy|öğretim uygulamaları]] icat edip uyguladıklarını bildirme olasılığının daha yüksek olmadığını buldu. Bütünleşik AI-TPACK yapısının yenilikçi davranışa doğrudan hiçbir yolu yoktu. Etkisi tamamen [[ai-literacy|YZ okuryazarlığı]], öğretim [[self-efficacy|öz yeterliği]] ve mesleki kimlik üzerinden işliyordu.
 
 Bu, bir oturumun ne için olduğunu değiştirir. Bir araç tanıtımı bu üçünün hiçbirine dokunmaz. Bir öğretmenin kendi ödevini yeniden yazdığı, değişikliği savunduğu ve bir meslektaşının bunun daha iyi olduğunu onayladığını duyduğu bir oturum üçüne birden dokunur; materyal döngüsünün, içerik daha zayıf olsa bile gösterimi geçmesinin nedeni budur.
 
@@ -165,4 +164,4 @@ Dolayısıyla savunulabilir bir değerlendirme, katılımcının gözden geçird
 
 ## Nereye gidilecek
 
-[[faculty-ai-competencies]] yeterlik hedefinin kendisini ele alıyor; [[teacher-ai-competency|Öğretmen YZ Yeterliği]] ve [[educational-development|Öğretim Üyesi Gelişimi]] ise arkasındaki çerçeve malzemesini taşıyor. YZ'yi bir atölyeye değil bir derse yapılandırmak için [[designing-ai-into-learning]] sayfasına, daha geniş kurumsal tablo için [[top-10-findings-ai-education-instructors]] ve [[institutional-ai-policy]] sayfalarına bakın.
+[[faculty-ai-competencies|Akademisyenlerin YZ konusunda hangi yetkinliklere i̇htiyacı var?]] yeterlik hedefinin kendisini ele alıyor; [[teacher-ai-competency|Öğretmen YZ Yeterliği]] ve [[educational-development|Öğretim Üyesi Gelişimi]] ise arkasındaki çerçeve malzemesini taşıyor. YZ'yi bir atölyeye değil bir derse yapılandırmak için [[designing-ai-into-learning|YZ öğrenme deneyiminin i̇çine nasıl tasarınmalıdır?]] sayfasına, daha geniş kurumsal tablo için [[top-10-findings-ai-education-instructors|öğretim elemanlarının bilmesi gereken eğitimde yapay zeka araştırmasından en önemli 10 bulgu nedir?]] ve [[institutional-ai-policy|kurumsal bir YZ politikasını nasıl yazıp uygularız?]] sayfalarına bakın.

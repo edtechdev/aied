@@ -19,12 +19,12 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, ai-education, assessment-validity, feedback, feedback-literacy, formative-assessment, self-assessment, authentic-assessment, academic-integrity, self-regulated-learning, metacognition, critical-thinking, assessment, ai-detection, agency, higher-ed]
-connected_articles: [elkington-human-centred-assessment-value-2026, wu-lam-genai-writing-assessment-professors-2026, chatgpt-peer-feedback-evaluative-judgement-2025, ai-internal-feedback-evaluative-judgments, genai-feedback-design-multisite-experiment, pairr-ai-peer-review-2025, zhan-boud-dawson-genai-feedback-engagement, zhan-boud-du-authentic-assessment-scoping-review-2025, teichmann-detecting-undetectable-misconduct-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, learner-centered-feedback-ai, beyond-detection-authentic-assessment-ai-2025, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, du-yuan-epistemic-dependence-2026, rethinking-ai-writing-feedback-literacy, student-perspectives-ai-writing-grading-2026, sharma-judgment-visible-genai-assessment-2026, munoz-misconduct-allegation-evidence-2026, hadra-ai-detector-accuracy-efl-2026, wright-transcription-not-generation-2026, austin-ai-agents-assignment-redesign-2026, ai-written-admissions-essays-penalized-2026, authentic-assessments-generative-ai-pilot-2026, obyrne-co-constructing-ai-boundaries-agency-judgment-2026, judgment-centred-software-engineering-education-2026, fang-human-ai-collaboration-patterns-instructional-design-2026, valiassist-programming-feedback-validation-by-demonstration-2026, ahman-thoren-processes-of-patterning-ai-literacy-2026, yan-accountable-judgement-language-assessment-2026]
+connected_articles: [ahman-thoren-processes-of-patterning-ai-literacy-2026, ai-internal-feedback-evaluative-judgments, ai-written-admissions-essays-penalized-2026, austin-ai-agents-assignment-redesign-2026, authentic-assessments-generative-ai-pilot-2026, beyond-detection-authentic-assessment-ai-2025, chatgpt-peer-feedback-evaluative-judgement-2025, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, du-yuan-epistemic-dependence-2026, elkington-human-centred-assessment-value-2026, fang-human-ai-collaboration-patterns-instructional-design-2026, genai-feedback-design-multisite-experiment, hadra-ai-detector-accuracy-efl-2026, judgment-centred-software-engineering-education-2026, learner-centered-feedback-ai, mohamed-temimi-assessment-imperfect-information-disclosure-2026, munoz-misconduct-allegation-evidence-2026, obyrne-co-constructing-ai-boundaries-agency-judgment-2026, pairr-ai-peer-review-2025, rethinking-ai-writing-feedback-literacy, sharma-judgment-visible-genai-assessment-2026, student-perspectives-ai-writing-grading-2026, teichmann-detecting-undetectable-misconduct-2026, valiassist-programming-feedback-validation-by-demonstration-2026, wright-transcription-not-generation-2026, wu-lam-genai-writing-assessment-professors-2026, yan-accountable-judgement-language-assessment-2026, yu-verification-without-criteria-2026, zhan-boud-dawson-genai-feedback-engagement, zhan-boud-du-authentic-assessment-scoping-review-2025, zhang-teachers-judge-creativity-genai-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
-> **평가적 판단** — 자신의 작업과 타인의 작업의 품질에 대해 암기하는 것이 아니라 추론할 수 있는 기준에 비추어 건전한 판단을 내리는 역량을 말합니다. [[generative-ai|생성형 AI]] 시대에 이것은 바람직한 대학원 속성에서 하중을 떠받치는 역량으로 옮겨갔습니다. 도구가 그럴듯한 완성된 작업을 만들어 낼 수 있을 때, 유능한 학습자를 구분하는 역량은 그 산출물을 감정하는 능력입니다. 무엇이 좋은지, 무엇이 틀렸는지, 무엇을 받아들일지, 무엇을 거부할지, 그리고 왜 그런지를 판단하는 능력입니다. 이로써 평가적 판단은 그 자체로 [[assessment]]의 정당한 대상이 되며, 기관을 [[ai-detection|탐지]]에서 [[assessment-validity|타당성 중심]]이고 [[authentic-assessment|실제적]]인 평가 설계로 옮기는 실천적 전환점이 됩니다.
+> **평가적 판단** — 자신의 작업과 타인의 작업의 품질에 대해 암기하는 것이 아니라 추론할 수 있는 기준에 비추어 건전한 판단을 내리는 역량을 말합니다. [[generative-ai|생성형 AI]] 시대에 이것은 바람직한 대학원 속성에서 하중을 떠받치는 역량으로 옮겨갔습니다. 도구가 그럴듯한 완성된 작업을 만들어 낼 수 있을 때, 유능한 학습자를 구분하는 역량은 그 산출물을 감정하는 능력입니다. 무엇이 좋은지, 무엇이 틀렸는지, 무엇을 받아들일지, 무엇을 거부할지, 그리고 왜 그런지를 판단하는 능력입니다. 이로써 평가적 판단은 그 자체로 [[assessment|평가]]의 정당한 대상이 되며, 기관을 [[ai-detection|탐지]]에서 [[assessment-validity|타당성 중심]]이고 [[authentic-assessment|실제적]]인 평가 설계로 옮기는 실천적 전환점이 됩니다.
 
 ## 생각해 볼 질문들
 
@@ -37,7 +37,7 @@ connected_articles: [elkington-human-centred-assessment-value-2026, wu-lam-genai
 
 ## 들어가며
 
-학생에게 작업의 산출을 요구하는 평가는 그들이 타인의 작업에서 그리고 결국 자신의 작업에서 좋은 작업을 나쁜 작업과 구별할 수 있다고 전제합니다. 그 전제는 더 이상 믿을 만하지 않습니다. [[generative-ai|생성형 AI]]가 요청에 따라 유능한 산문, 코드, 분석을 만들어 낼 수 있을 때, 산출물을 *만드는* 능력은 학습의 약한 신호인 반면 산출물을 *판단하는* 능력은 강한 신호입니다. 평가적 판단은 그 능력을 이름 짓는 것이며, 이 지식베이스의 평가 연구는 무엇이 평가 가능하고 평가할 만한지 물을 때 줄곧 그에 도달합니다. 이 능력은 [[feedback]], [[formative-assessment]], [[self-regulated-learning]]이 만나는 지점에 있습니다. 판단은 작업을 기준과 비교하고 차이에 행동함으로써 발달하며, AI 산출물과의 진정으로 [[critical-thinking|비판적]]인 [[student-engagement|관여]]를 열망이 아니라 가능하게 만드는 것이기 때문입니다.
+학생에게 작업의 산출을 요구하는 평가는 그들이 타인의 작업에서 그리고 결국 자신의 작업에서 좋은 작업을 나쁜 작업과 구별할 수 있다고 전제합니다. 그 전제는 더 이상 믿을 만하지 않습니다. [[generative-ai|생성형 AI]]가 요청에 따라 유능한 산문, 코드, 분석을 만들어 낼 수 있을 때, 산출물을 *만드는* 능력은 학습의 약한 신호인 반면 산출물을 *판단하는* 능력은 강한 신호입니다. 평가적 판단은 그 능력을 이름 짓는 것이며, 이 지식베이스의 평가 연구는 무엇이 평가 가능하고 평가할 만한지 물을 때 줄곧 그에 도달합니다. 이 능력은 [[feedback|피드백]], [[formative-assessment|형성평가]], [[self-regulated-learning|자기조절 학습]]이 만나는 지점에 있습니다. 판단은 작업을 기준과 비교하고 차이에 행동함으로써 발달하며, AI 산출물과의 진정으로 [[critical-thinking|비판적]]인 [[student-engagement|관여]]를 열망이 아니라 가능하게 만드는 것이기 때문입니다.
 
 [[xu-recentering-humans-ai-assisted-writing-scoring-2026|Xu, Lu and Abdi (2026)]]는 12개 연구의 범위 검토에 근거하여 AI 작문 점수가 좁은 구인을 재현한다고 주장합니다. 점수는 검사 가능한 표면적 특징을 추적하고 조직, 일관성, 논증의 비중을 낮추는데, [[writing-education|작문 품질]]에 대한 판단이 바로 그 차원들에 달려 있습니다.
 
@@ -49,7 +49,7 @@ connected_articles: [elkington-human-centred-assessment-value-2026, wu-lam-genai
 - **이는 전달되는 것이 아니라 발달한다.** 판단은 반복되는 비교 행위를 통해 자랍니다. 모범작, 명시적 기준, 동료의 다른 접근법에 대한 비교를 통해 자라며, 이것이 모범작, 보정 연습, [[peer-assessment|동료 평가]]가 그 자연스러운 교수법인 이유입니다.
 - **이는 영역 [[situated-learning|속에 놓인다]].** 이는 한 학문의 증거와 논증 기준 안에서 행사되므로, [[transfer-of-learning|전이]]를 가정할 수 없는 것과 마찬가지로 일반적으로 평가될 수 없습니다.
 
-이는 평가의 진정성과 밀접하지만 더 좁습니다. [[authentic-assessment|실제적 평가]]가 과제가 가치 있는 실제 작업을 닮았는지를 묻는다면, 평가적 판단은 학습자가 좋은 작업을 나쁜 작업과 구별할 수 있는지를 묻습니다. [[self-assessment]]는 학습자 자신의 작업, 역량, 또는 진전을 기준에 비추어 감정하는 반면, 평가적 판단은 그 감정을 동료의 작업과 AI 시스템의 산출물에도 확장합니다.
+이는 평가의 진정성과 밀접하지만 더 좁습니다. [[authentic-assessment|실제적 평가]]가 과제가 가치 있는 실제 작업을 닮았는지를 묻는다면, 평가적 판단은 학습자가 좋은 작업을 나쁜 작업과 구별할 수 있는지를 묻습니다. [[self-assessment|자기평가]]는 학습자 자신의 작업, 역량, 또는 진전을 기준에 비추어 감정하는 반면, 평가적 판단은 그 감정을 동료의 작업과 AI 시스템의 산출물에도 확장합니다.
 
 ## 생성형 AI가 그것을 중추로 만든 이유
 
@@ -63,7 +63,7 @@ connected_articles: [elkington-human-centred-assessment-value-2026, wu-lam-genai
 
 판단의 *출처*가 내용만이 아니라 별개의 층위를 이룹니다. [[student-perspectives-ai-writing-grading-2026|AlGhamdi (2026)]]는 그 층위에 더 예리한 어휘를 부여합니다. 그의 13명의 사우디 컴퓨팅 학생들은 하나의 평가 사건 안에서 두 개의 독립적 판단을 내렸습니다. 피드백이 유용했는지, 그리고 그 출처가 채점할 권위를 지녔는지. 그들은 모두 ChatGPT의 루브릭 기반 피드백을 명확하고 구체적이라고 받아들이면서도 채점은 압도적으로 교수자에게 유보했습니다("동의합니다, 단 하나의 조건으로, 박사님께서 그 피드백을 확인하신다면"). 이는 AI가 매개하는 평가에서 평가적 판단이 이제 받은 피드백의 품질에 관한 것만이 아니라 평가 권위 자체에 관한 추론을 포함해야 함을 시사합니다.
 
-[[sharma-judgment-visible-genai-assessment-2026|Sharma (2026)]]는 이 구인에 정직성 문헌에서 가장 강한 위치를 부여합니다. Eaton의 (2023) 포스트표절 틀을 [[ethics|윤리]]적 지향에서 평가 설계로 확장하며, 그는 [[academic-integrity|정직성]]의 탐지 및 검증 기반 모델이 인간 판단과 기계 생성이 뒤엉킨 작업과 어긋나 있다고 주장하고, 정직성을 평가적 판단을 통해 실천되는 교수법적 실행으로 재규정합니다. 학습자가 선택을 저울질하고, 학문적 선택을 정당화하며, 인식론적 불확실성 아래 책임을 지는 역량입니다. 그의 네 실행(주석이 달린 결정의 흔적, 검증과 책임 귀속, [[oral-assessment|구두 변론]]과 대화적 책임 귀속, 버전 기록이 있는 초안 차이)은 그 판단을 결과물에서 추론하는 것이 아니라 증거로 가시화하며, 그는 판단을 그것이 흔히 혼동되는 구인들과 분리합니다. [[reflection|성찰적 실행]]은 자신의 사고를 사후에 고려하는 것이고, [[metacognition]]은 인지 과정의 인식과 조절인 반면, 판단은 선택을 기준에 대해 평가하고 불확실성 아래 결과를 받아들입니다. 그는 또한 이 페이지가 추적하는 실패 양상에도 이름을 붙입니다. 문서화된 추론을 요구하는 것은 "하나의 순응 체제를 다른 것으로 대체하는" 위험을 지니며, 증거로서의 판단은 "기계적으로 검증 가능한 것이 아니라 관계적이고 상황에 놓인 채로 남는다"는 것입니다.
+[[sharma-judgment-visible-genai-assessment-2026|Sharma (2026)]]는 이 구인에 정직성 문헌에서 가장 강한 위치를 부여합니다. Eaton의 (2023) 포스트표절 틀을 [[ethics|윤리]]적 지향에서 평가 설계로 확장하며, 그는 [[academic-integrity|정직성]]의 탐지 및 검증 기반 모델이 인간 판단과 기계 생성이 뒤엉킨 작업과 어긋나 있다고 주장하고, 정직성을 평가적 판단을 통해 실천되는 교수법적 실행으로 재규정합니다. 학습자가 선택을 저울질하고, 학문적 선택을 정당화하며, 인식론적 불확실성 아래 책임을 지는 역량입니다. 그의 네 실행(주석이 달린 결정의 흔적, 검증과 책임 귀속, [[oral-assessment|구두 변론]]과 대화적 책임 귀속, 버전 기록이 있는 초안 차이)은 그 판단을 결과물에서 추론하는 것이 아니라 증거로 가시화하며, 그는 판단을 그것이 흔히 혼동되는 구인들과 분리합니다. [[reflection|성찰적 실행]]은 자신의 사고를 사후에 고려하는 것이고, [[metacognition|메타인지]]은 인지 과정의 인식과 조절인 반면, 판단은 선택을 기준에 대해 평가하고 불확실성 아래 결과를 받아들입니다. 그는 또한 이 페이지가 추적하는 실패 양상에도 이름을 붙입니다. 문서화된 추론을 요구하는 것은 "하나의 순응 체제를 다른 것으로 대체하는" 위험을 지니며, 증거로서의 판단은 "기계적으로 검증 가능한 것이 아니라 관계적이고 상황에 놓인 채로 남는다"는 것입니다.
 - **책임 있는 판단은 이 구인에 문화적 매개를 더합니다.** Yan(2026)은 AI가 매개하는 언어 및 번역 평가를 위해 평가적 판단을 확장합니다. 유창한 목표 텍스트가 해결되지 않은 사용역(register)과 문화적 문제를 감출 수 있으므로, 학습자는 언어적, 의사소통적, 문화적 매개, 윤리적 결정을 정당화해야 합니다([[yan-accountable-judgement-language-assessment-2026|Yan, 2026]]).
 
 ## 증거: 판단이 어떻게 발달하고, AI가 그것에 무엇을 하는가
@@ -104,7 +104,7 @@ connected_articles: [elkington-human-centred-assessment-value-2026, wu-lam-genai
 - **산출물만이 아니라 결정을 평가하십시오.** 무엇을 유지하고, 바꾸고, 거부했는지 학생에게 정당화하게 하십시오. 이것은 사고를 증거로 전환하고 감시 없이 대체를 가시화합니다.
 - **판단의 일과에 이름을 붙이십시오.** O'Byrne의 Agency Check — Credible, Relevant, Acceptable, Nuanced — 는 산출물이 정확하고, 적합하며, 사용 가능하며, 태도와 목소리를 지녔는지를 묻습니다. 한 학기에 걸친 연구에서 가장 판단력 있고 가장 판단력 없는 학생들의 최종 산출물은 속이도록 비슷해 보였습니다([[obyrne-co-constructing-ai-boundaries-agency-judgment-2026|O'Byrne, 2026]]).
 - **모범작과 보정을 의도적으로 사용하십시오.** 강하고, 보통이고, 약한 모범작에 대한 비교적 판단은 증거가 뒷받침하는 메커니즘이며, AI는 그러한 모범작을 만드는 것을 값싸게 합니다. 이것이 AI의 가장 명료한 [[pedagogy|pedagogical]] 용도 가운데 하나입니다.
-- **직접 산출물보다 혼합과 성찰적 피드백을 우선하십시오.** AI 비평에 앞선 자기 평가, 또는 자기 + 동료 + AI는 직접 AI 피드백이 잠식하는 [[agency]]를 보존합니다. 도구를 더하는 것이 아니라 피드백 환경을 설계하십시오.
+- **직접 산출물보다 혼합과 성찰적 피드백을 우선하십시오.** AI 비평에 앞선 자기 평가, 또는 자기 + 동료 + AI는 직접 AI 피드백이 잠식하는 [[agency|학습자 주체성]]를 보존합니다. 도구를 더하는 것이 아니라 피드백 환경을 설계하십시오.
 - **순간적인 수정이 아니라 지속 가능한 판단을 향해 기르십시오.** 다음 과제로 전이될 수 없는 피드백은 지속 가능한 것을 아무것도 훈련하지 않습니다.
 - **그것을 과정과 구두와 짝지으십시오.** 과정 산출물과 짧은 구두 설명은 최종 산출물이 할 수 없는 곳에서 판단을 행동 속에서 보여주며, 이것이 AI 시대의 평가 재설계가 그것에 의존하는 핵심 이유입니다.
 

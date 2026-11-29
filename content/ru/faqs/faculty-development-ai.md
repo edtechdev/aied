@@ -2,6 +2,8 @@
 title: "Как спроектировать развитие преподавательского состава в области ИИ, которое действительно меняет практику?"
 created: "2026-10-13T21:34:00-04:00"
 connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
+connected_videos: [educators-ai-evolution]
+connected_podcasts: [orchestrators-not-sages]
 weight: 65
 type: faq
 foundations: [educational-development, teacher-role, teacher-ai-competency]
@@ -12,7 +14,7 @@ discipline: [teacher education]
 level: [higher ed, k 12]
 institutions: [change-management]
 translation_of: faqs/faculty-development-ai
-source_updated: "2026-11-06T13:59:54-05:00"
+source_updated: "2026-11-20T08:06:12-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -58,9 +60,7 @@ pedagogy: [tpack]
 
 Что общего у этих исследований: обучение шло из критики и переработки материала. Люди улучшают то, что перед ними, и делают это быстрее, когда коллега тоже это читает.
 
-
 Исследовательская компетентность может быть целью, а не побочным эффектом. В шестинедельной программе с поддержкой ИИ для 105 учителей химии каждое измеренное измерение улучшилось от претеста к посттесту (dz Коэна = 0.47–0.63), а наибольшее изменение дала исследовательская компетентность, которая выросла с 3.50 (SD = 0.88) до 4.16 (SD = 0.52; dz = 0.63) ([[ussenbay-chemistry-teachers-ai-professional-development-2026|Ussenbay et al. (2026)]]). Учителя перешли от описания ИИ как инструмента поиска и письма к описанию его как поддержки планирования исследований и решений на основе данных. Дизайн был одногрупповым пре-пост-исследованием, поэтому относитесь к приросту как к свидетельству программы, а не причинному эффекту; что он добавляет — конкретный способ сделать роль исследователя частью того же цикла профессионального развития.
-
 
 ## Перестаньте считать навык недостающей частью
 
@@ -158,4 +158,4 @@ pedagogy: [tpack]
 
 ## Куда двигаться дальше
 
-[[faculty-ai-competencies]] охватывает саму цель по компетентности, а [[teacher-ai-competency|Teacher AI Competency]] и [[educational-development|Faculty Development]] несут материал рамок за ней. О том, как встроить ИИ в курс, а не в воркшоп, см. [[designing-ai-into-learning]]; о более широкой институциональной картине — [[top-10-findings-ai-education-instructors]] и [[institutional-ai-policy]].
+[[faculty-ai-competencies|Какие компетенции необходимы преподавательскому составу в отношении ИИ?]] охватывает саму цель по компетентности, а [[teacher-ai-competency|Teacher AI Competency]] и [[educational-development|Faculty Development]] несут материал рамок за ней. О том, как встроить ИИ в курс, а не в воркшоп, см. [[designing-ai-into-learning|Как следует встраивать ИИ в учебный опыт?]]; о более широкой институциональной картине — [[top-10-findings-ai-education-instructors|какие 10 главных выводов из исследований ИИ в образовании должны знать преподаватели?]] и [[institutional-ai-policy|как написать]].

@@ -46,4 +46,4 @@ Depo MIT lisanslı ve klonlaması ücretsiz, ama tek başına bir araç değil: 
 
 ## Bağlı kavramlar
 
-[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design]], [[intelligent-tutoring]]
+[[adaptive-learning|Uyarlanabilir öğrenme]], [[knowledge-graph|bilgi grafiği]], [[assessment|değerlendirme]], [[personalized-learning|kişiselleştirilmiş öğrenme]], [[learning-analytics|öğrenme analitiği]], [[curriculum-design|müfredat tasarımı]], [[intelligent-tutoring|akıllı özel öğretim]]

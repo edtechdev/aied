@@ -52,13 +52,13 @@ Két számcsalád uralja ezt a szakirodalmat. Mindkettő azt méri, mennyire has
 
 **Egyetértési pontszámok** (QWK, négyzetesen súlyozott kappa) azt mérik, mennyire illeszkednek a modell jegyzei egy ember jegyzeihez. Egy modell a végső jegyben egyezhet az értékelővel úgy, hogy közben téved abban, miért, és a miért az a rész, amiből a diák tanul.
 
-Egy diák eljuthat helytelen válaszra olyan hibás úton, amely helyesnek látszik, és ezt egyetlen hasonlósági pontszám sem veszi észre. Ha az érvelés az, ami Önnek számít, a mérőszámnak azt kell olvasnia: ember által alkalmazott rubrika, vagy kifejezetten arra a lépésre írt ellenőrzés.
+Egy diák eljuthat helytelen válaszra olyan hibás úton, amely helyesnek látszik, és ezt egyetlen hasonlósági pontszám sem veszi észre. Ha az érvelés az, ami Önnek számít, a mérőszámnak azt kell olvasnia: ember által alkalmazott [[rubrics|rubrika]], vagy kifejezetten arra a lépésre írt ellenőrzés.
 
-A Lineáris szabályozástechnika kurzus asszisztense ezt helyesen jelenti. Legjobb konfigurációja **0,4093** hasonlósági pontszámot ért el a referencjaválaszokkal szemben, a javulást pedig megbízhatóan nullán felül mérték, és a szerzők nyíltan kimondják, hogy a számok a megfogalmazást és a formátumot mérik ([[lora-finetuned-control-systems-course-qa-2026]]). A pontszám nem lenyűgöző, és a cikk mégis hasznos, mert megmondja, mire terjed ki a pontszám.
+A Lineáris szabályozástechnika kurzus asszisztense ezt helyesen jelenti. Legjobb konfigurációja **0,4093** hasonlósági pontszámot ért el a referencjaválaszokkal szemben, a javulást pedig megbízhatóan nullán felül mérték, és a szerzők nyíltan kimondják, hogy a számok a megfogalmazást és a formátumot mérik ([[lora-finetuned-control-systems-course-qa-2026|Lu et al., 2026]]). A pontszám nem lenyűgöző, és a cikk mégis hasznos, mert megmondja, mire terjed ki a pontszám.
 
 ## Minden kimenetet külön pontozzon
 
-A WrAFT projektben egy finomhangolt modell **0,84** egyetértési pontszámot ért el az emberi értékelőkkel 360 visszatartott TOEFL-esszén. Ez erős eredmény az osztályozásban. Ugyanennek a projektnek a visszajelzés írására tanított modellje csonkolt és értelmezhetetlen kimenetet adott, miközben egy másik modell egyszerű [[prompt-engineering|promptolása]] olyan visszajelzést adott, amelyet a tanárok előnyben részesítettek ([[wraft-automated-writing-evaluation-argumentative-2026]]).
+A WrAFT projektben egy finomhangolt modell **0,84** egyetértési pontszámot ért el az emberi értékelőkkel 360 visszatartott TOEFL-esszén. Ez erős eredmény az osztályozásban. Ugyanennek a projektnek a visszajelzés írására tanított modellje csonkolt és értelmezhetetlen kimenetet adott, miközben egy másik modell egyszerű [[prompt-engineering|promptolása]] olyan visszajelzést adott, amelyet a tanárok előnyben részesítettek ([[wraft-automated-writing-evaluation-argumentative-2026|Labib, 2026]]).
 
 Ugyanez a kudarc második formában is megjelenik: egy olyan bevezetés, amelynek osztályozási modulja jól pontozott, a visszajelzése pedig félbevágva, olvashatatlanul érkezett. A főszámban semmi nem jelezte ezt.
 
@@ -68,7 +68,7 @@ Sorolja tehát fel, milyen kimeneteket állít elő a rendszere, majd adjon mind
 
 Egy korreláció megmondja, hogy a modell általában helyes. Nem mondja meg, mit kell tenni azokban az esetekben, amikor nem az. A konfidenciaalapú továbbítás eredménye a legtisztább sablon a bizonyítékok között, és elég rövid ahhoz, hogy lemásolja.
 
-A bizonyosság megbízható figyelmeztető jelnek bizonyult: amikor a modell bizonytalan volt, nagyobb valószínűséggel tévedett (**β = -0,602, p < 0,001**). A csapat a legkevésbé bizonyos válaszok **20%-át** küldte emberhez. Ez az egyetlen szabály **0,78-ról 0,82-re** emelte az emberi jegyekkel való egyetértést, és nagyjából **80%-kal** csökkentette a kézi osztályozási munkát ([[know-when-to-trust-ai-scoring-reliability-2026]]).
+A bizonyosság megbízható figyelmeztető jelnek bizonyult: amikor a modell bizonytalan volt, nagyobb valószínűséggel tévedett (**β = -0,602, p < 0,001**). A csapat a legkevésbé bizonyos válaszok **20%-át** küldte emberhez. Ez az egyetlen szabály **0,78-ról 0,82-re** emelte az emberi jegyekkel való egyetértést, és nagyjából **80%-kal** csökkentette a kézi osztályozási munkát ([[know-when-to-trust-ai-scoring-reliability-2026|Organisciak and Acar, 2026]]).
 
 Nézze meg, mit tartalmaz a jelentés: egy küszöböt, egy embert és egy megtakarítást. Az „egyezés 0,84” ezek közül egyiket sem tartalmazza, ezért nehéz rá cselekedni és könnyű vitatkozni róla.
 
@@ -76,27 +76,27 @@ Nézze meg, mit tartalmaz a jelentés: egy küszöböt, egy embert és egy megta
 
 Sok csapat ma egy második modellt használ az első megítélésére. Az elrendezés ésszerű, és a második modell nem automatikusan helyes.
 
-Egy kutatás, amelyben egy élvonalbeli modell tippeket írt egy [[intelligent-tutoring|intelligens oktatórendszerhez]], azt találta, hogy ezek nagyjából **35%-a** túl általános volt, hibás volt, vagy odaadta a választ, és a modell saját automatizált minőségellenőrzései nem értettek egyet az emberi ítélettel abban, melyek a rosszak ([[reddig-maclellan-personalized-feedback-llm-2026]]).
+Egy kutatás, amelyben egy élvonalbeli modell tippeket írt egy [[intelligent-tutoring|intelligens oktatórendszerhez]], azt találta, hogy ezek nagyjából **35%-a** túl általános volt, hibás volt, vagy odaadta a választ, és a modell saját automatizált minőségellenőrzései nem értettek egyet az emberi ítélettel abban, melyek a rosszak ([[reddig-maclellan-personalized-feedback-llm-2026|Reddig, 2025]]).
 
 Gyakorlati változat: vegyen körülbelül ötven kimenetből álló mintát, értékeltesse emberrel, és hasonlítsa össze az ellenőr értékeléseivel. Ahol a kettő eltér, ott valamit megtudott az ellenőrről. Őrizze meg a mintát és az egyet nem értés táblázatát, mert ez az a dokumentum, amely válaszol a bírálónak, aki azt kérdezi, honnan tudja.
 
 ## Mérje a mennyiséget magát, amikor a feladat engedi
 
-A legtisztább megoldás az, hogy a modellt ugyanarra a mennyiségre tanítsa, amelyet mérni szándékozik. Egy finomhangolt modellt a tesztkérdések statisztikai tulajdonságainak reprodukálására tanítottak: mennyire nehéz az egyes tétel, mennyire választja szét az erősebb és a gyengébb diákokat. Ezeket a mintázatokat megtanulta, nem elmondták neki ([[multimodal-item-parameter-estimation-2026]]). Mivel a cél az értékelés egyik tulajdonsága volt, az értékelés erről a tulajdonságról szólhatott a megfogalmazás helyett.
+A legtisztább megoldás az, hogy a modellt ugyanarra a mennyiségre tanítsa, amelyet mérni szándékozik. Egy finomhangolt modellt a tesztkérdések statisztikai tulajdonságainak reprodukálására tanítottak: mennyire nehéz az egyes tétel, mennyire választja szét az erősebb és a gyengébb diákokat. Ezeket a mintázatokat megtanulta, nem elmondták neki ([[multimodal-item-parameter-estimation-2026|Ormerod and Kim, 2026]]). Mivel a cél az értékelés egyik tulajdonsága volt, az értékelés erről a tulajdonságról szólhatott a megfogalmazás helyett.
 
-A végpont mellett a haladást is jelentse. A SWIM [[simulation|írásszimulátora]] szakaszonként egymás mellé tette a pontszámokat: rubrikaalapú promptolás **0,577**, finomhangolás **0,474 ± 0,023**, [[reinforcement-learning|megerősítéses tanulás]] **0,618 ± 0,005** ([[swim-student-writing-simulation-2026]]). Egy olvasó ebből a táblázatból látja, tett-e valamit a tanítás. Egyetlen végső szám ezt nem mondja meg, és elrejt egy szakaszt, ahol a finomhangolt modell rosszabbul teljesített a promptnál.
+A végpont mellett a haladást is jelentse. A SWIM [[simulation|írásszimulátora]] szakaszonként egymás mellé tette a pontszámokat: rubrikaalapú promptolás **0,577**, finomhangolás **0,474 ± 0,023**, [[reinforcement-learning|megerősítéses tanulás]] **0,618 ± 0,005** ([[swim-student-writing-simulation-2026|Do, 2026]]). Egy olvasó ebből a táblázatból látja, tett-e valamit a tanítás. Egyetlen végső szám ezt nem mondja meg, és elrejt egy szakaszt, ahol a finomhangolt modell rosszabbul teljesített a promptnál.
 
 ## Hasonlítson össze valamivel a projektjén kívülről
 
 Először szerezzen alapvonalat, akár egy olcsót. A kurzus asszisztensének modellje megalapozás nélkül egy egyszerű kulcsszókeresés alatt pontozott, ami olyan eredmény, amely megváltoztatja az ütemtervet, és egy napba kerül megtalálni.
 
-Egy külső benchmark aztán megmondja, egyáltalán jó-e a száma. A CDPK [[pedagogy|pedagógiai]] benchmarkon az EduQwen **96,52%-ot** ért el a Gemini-3 Pro **90,55%-ával** szemben ([[singh-eduqwen-pedagogical-rl-2026]]). A Pedagogy Benchmark, amely valódi [[teacher-role|tanári]] továbbképzési vizsgákból épült, és **97 modellt** fed le, **28% és 89%** közötti pontosságot talált ([[cdpk-pedagogy-benchmark-llms|Lelièvre és munkatársai, 2025]]).
+Egy külső benchmark aztán megmondja, egyáltalán jó-e a száma. A CDPK [[pedagogy|pedagógiai]] benchmarkon az EduQwen **96,52%-ot** ért el a Gemini-3 Pro **90,55%-ával** szemben ([[singh-eduqwen-pedagogical-rl-2026|Singh, 2026]]). A Pedagogy Benchmark, amely valódi [[teacher-role|tanári]] továbbképzési vizsgákból épült, és **97 modellt** fed le, **28% és 89%** közötti pontosságot talált ([[cdpk-pedagogy-benchmark-llms|Lelièvre és munkatársai, 2025]]).
 
 Egy tanításról szóló feladaton a modellek a gyengétől a jóig terjedtek, tehát egy benchmarkeredmény valahová egy széles sávba helyezi a rendszerét.
 
 ## Teljes beszélgetésen át tesztelje a biztonságot
 
-A legtöbb biztonsági teszt egyetlen fordulót vizsgál. A tutorálásban számító károk felhalmozódnak. A SafeTutors azt találta, hogy még a kifejezetten tanításra épített modellek is leépülnek egy hosszú beszélgetés során, és kiadhatnak olyan válaszokat, amelyeket vissza kellene tartaniuk ([[hazra-safetutors-pedagogical-safety-2026]]).
+A legtöbb biztonsági teszt egyetlen fordulót vizsgál. A tutorálásban számító károk felhalmozódnak. A SafeTutors azt találta, hogy még a kifejezetten tanításra épített modellek is leépülnek egy hosszú beszélgetés során, és kiadhatnak olyan válaszokat, amelyeket vissza kellene tartaniuk ([[hazra-safetutors-pedagogical-safety-2026|Hazra, 2026]]).
 
 Futtassa az ellenőrzést teljes beszélgetéseken, és írja meg szándékosan a tesztfordulókat: a diák, aki téved, az, aki folyton erőlteti, az, aki megpróbálja kizökkenteni a modellt a szerepéből. Egy tutor, amely tíz fordulón át tartja magát és a tizenegyediken meghajlik, elbukik azon a teszten, amely számít, és egy válaszonkénti tesztcsomag tisztának pontozza.
 
@@ -104,7 +104,7 @@ Futtassa az ellenőrzést teljes beszélgetéseken, és írja meg szándékosan 
 
 A [[simulating-students|szimulált diákok]] generálása valódi diákok toborzása helyett sokkal olcsóbbá teszi az értékelést. A szimulált diák azonban maga is mérőeszköz, és tévedhet azokon a módokon, ahogyan az eszközök tévednek: túl együttműködő, túl folyékony, túl gyorsan elfogad egy tippet.
 
-A legközvetlenebb teszt a szimulált és promptolt diákokat a valódi diák és tutor közötti matematikai párbeszédek legnagyobb nyilvános gyűjteményéből származó **382 visszatartott párbeszédhez** mérte, hét mérőszámmal, amelyek a nyelvet, a viselkedést és a gondolkodást fedik le ([[simulated-students-tutoring-dialogues-2026]]). Más munkák különböző irányból feszegetik a valószerűséget: az [[inside-llm-student-simulator-reasoning-2026|INSIDE]] a modelleket arra tanítja, hogy diák módjára cselekedjenek és gondolkodjanak, a történetet ismerő profilok pedig a szimulációt a diák múltjára kondicionálják fix személyiség helyett ([[history-aware-student-simulation]]).
+A legközvetlenebb teszt a szimulált és promptolt diákokat a valódi diák és tutor közötti matematikai párbeszédek legnagyobb nyilvános gyűjteményéből származó **382 visszatartott párbeszédhez** mérte, hét mérőszámmal, amelyek a nyelvet, a viselkedést és a gondolkodást fedik le ([[simulated-students-tutoring-dialogues-2026|Scarlatos, 2026]]). Más munkák különböző irányból feszegetik a valószerűséget: az [[inside-llm-student-simulator-reasoning-2026|INSIDE]] a modelleket arra tanítja, hogy diák módjára cselekedjenek és gondolkodjanak, a történetet ismerő profilok pedig a szimulációt a diák múltjára kondicionálják fix személyiség helyett ([[history-aware-student-simulation|Duan et al., 2026]]).
 
 Ha a tesztkörnyezete szimulált diák, érvényesítse a szimulátort valódi átiratokhoz képest, mielőtt engedné, hogy a tutorát osztályozza.
 

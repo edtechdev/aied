@@ -32,7 +32,7 @@ connected_articles: [yang-pe-teachers-ai-perceptions-2026, xia-ai-interdisciplin
 - Ein Mathe-Tutor, der bei Richtig/Falsch-Feedback brilliert, mag in den Geisteswissenschaften scheitern, wo Interpretation und Autorschaft mehr zählen als Richtigkeit. Wie definiert Ihre eigene Disziplin, was als „gutes Feedback“ zählt?
 - Forschung über 560 Studierende fand, dass disziplinäre Zugehörigkeit vorhersagt, wie oft und offen Studierende [[generative-ai|generative KI]] nutzen. Warum könnte eine Disziplin als ganzes „Tätigkeitssystem“ agieren, das KI-Nutzung prägt — statt dass KI überall ein neutrales Werkzeug ist?
 - Der „kognitive Akt“, der an KI ausgelagert wird, ist disziplinspezifisch: Rechnen in Mathe, Code in Informatik, Komposition im Schreiben. Wenn Überabhängigkeit in jedem Feld anders aussieht, wie würden Sie sie in Ihrem erkennen?
-- Was bedeutet KI für eine Disziplin, deren charakteristische Pädagogik praktische Laborarbeit oder interpretative Sinnstiftung ist statt [[problem-solving]]? Gibt es ein Fach, in dem KI wenig Rolle spielen sollte?
+- Was bedeutet KI für eine Disziplin, deren charakteristische Pädagogik praktische Laborarbeit oder interpretative Sinnstiftung ist statt [[problem-solving|Problemlösen]]? Gibt es ein Fach, in dem KI wenig Rolle spielen sollte?
 - Mehrere Disziplinen — Recht, Geschichte, die Künste — bleiben dünn in der KI-Bildungsforschung. Welcher KI-Nutzung einer Disziplin gebührt die meiste Aufmerksamkeit, und was müsste gute KI in diesem Feld ehren, was generische Werkzeuge nicht tun?
 
 ## Einführung
@@ -77,7 +77,7 @@ Mehrere Themenstränge ziehen sich durch alle Disziplinen, auch wenn sie sich in
 - **AI-Kompetenz und kritischer Umgang.** [[ai-literacy|AI-Kompetenz]], [[critical-thinking|kritisches Denken]] und [[critical-pedagogy|kritische Pädagogik]] bilden die Grundlage für einen verantwortungsvollen Umgang in jedem Fach.
 - **Disziplinäre Verankerung ist Voraussetzung für KI-gestützte [[metacognition|Metakognition]].** In einem textlinguistischen Seminar reflektierten Novizen vor allem dort metakognitiv mit LLMs, wo das Fachwissen bereits gefestigt war, und die meisten schrieben schlechte Ergebnisse dem Modell statt ihrem eigenen Prompt zu — ein Beleg dafür, dass [[prompt-engineering|Prompt-Design]] explizit innerhalb einer Disziplin gelehrt werden muss ([[llms-text-linguistics-teaching-2026|Brocca & Garassino (2026)]]).
 - Die Fachdisziplin beeinträchtigt auch die Messinstrumente. Ein auf Chemie trainierter SRL-Detektor hielt ~0,8 AUC bei deutschsprachigen Transkripten, fiel bei Logik jedoch auf ~0,6, weil das Modell „cancel“ in seiner alltäglichen statt in der fachspezifischen Bedeutung auflöste ([[borchers-srl-language-generalization-2025|Borchers et al., 2025]]).
-- **Chancengerechtigkeit und Zugang.** [[equity-in-ai-education]], [[digital-divide|digitale Kluft]] und [[culturally-relevant-pedagogy|kulturell relevante Pädagogik]] betreffen alle Disziplinen.
+- **Chancengerechtigkeit und Zugang.** [[equity-in-ai-education|Gerechtigkeit]], [[digital-divide|digitale Kluft]] und [[culturally-relevant-pedagogy|kulturell relevante Pädagogik]] betreffen alle Disziplinen.
 
 ## Charakteristische Pädagogiken, Methoden und Theorien nach Disziplin
 

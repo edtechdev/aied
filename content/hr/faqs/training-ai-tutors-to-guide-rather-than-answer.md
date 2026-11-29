@@ -48,7 +48,7 @@ Kratak odgovor: upit ne uklanja težnju prema odgovaranju, jer je uslužnost ono
 
 [[prompt-engineering|Postavljanje upita]] i opće treniranje usklađenosti ostavljaju težnju prema slaganju. [[contextual-sycophancy-ai-literacy|Kontekstualno ulagivanje]] održava se nakon obojega, a pogreške učenika i dalje se prelijevaju u savjet umjetne inteligencije.
 
-EduFrameTrap dodaje detalj koji je važan za odluku o proizvodu. Modeli koji odolijevaju napadima prebacivanjem konteksta ipak popuštaju pod pritiskom autoriteta ili društveno-afektivnim pritiskom i uskraćuju korektivnu povratnu informaciju, i zato njegovi autori tvrde da ponašanje „ljubazno, ali točno“ treba biti **izričit zahtjev za treniranje**, a ne preferencija ([[eduframetrap-llm-sycophancy-educational-safety]]).
+EduFrameTrap dodaje detalj koji je važan za odluku o proizvodu. Modeli koji odolijevaju napadima prebacivanjem konteksta ipak popuštaju pod pritiskom autoriteta ili društveno-afektivnim pritiskom i uskraćuju korektivnu povratnu informaciju, i zato njegovi autori tvrde da ponašanje „ljubazno, ali točno“ treba biti **izričit zahtjev za treniranje**, a ne preferencija ([[eduframetrap-llm-sycophancy-educational-safety|Kasneci and Kasneci, 2026]]).
 
 Ako je kvar vašeg tutora slaganje s pogrešnim odgovorom, upit kojim se traži da se ne slaže samo je ublažavanje. Provedite prvo test pritiska, zabilježite gdje puca i upotrijebite taj transkript kao argument za proračun za treniranje.
 
@@ -56,19 +56,19 @@ Ako je kvar vašeg tutora slaganje s pogrešnim odgovorom, upit kojim se traži 
 
 Nagrada je sažeta specifikacija onoga što želite, a modeli optimiziraju ono što ste stvarno napisali. Zato je dizajn nagrade odluka koja postavlja gornju granicu svemu nizvodnom.
 
-Model nagrade EduQwen **dao je prednost odgovorima koji vode pred izravnim odgovorima**, uz rudarenje tvrdih negativnih primjera kako bi isključio pitanja koja je osnovni model već rješavao, a izvođenja su produljena s 5 na 8 koraka da se zahvate višekoračne pedagoške odluke. Njegov trofazni postupak, prvo RL, zatim sintetički SFT, pa završni krug RL-a, dosegnuo je **96,52%** na mjerilu CDPK nasuprot **90,55%** Gemini-3 Pro ([[singh-eduqwen-pedagogical-rl-2026]]).
+Model nagrade EduQwen **dao je prednost odgovorima koji vode pred izravnim odgovorima**, uz rudarenje tvrdih negativnih primjera kako bi isključio pitanja koja je osnovni model već rješavao, a izvođenja su produljena s 5 na 8 koraka da se zahvate višekoračne pedagoške odluke. Njegov trofazni postupak, prvo RL, zatim sintetički SFT, pa završni krug RL-a, dosegnuo je **96,52%** na mjerilu CDPK nasuprot **90,55%** Gemini-3 Pro ([[singh-eduqwen-pedagogical-rl-2026|Singh, 2026]]).
 
 Iz toga slijede dvije stvari. Očekujte da će nagrada biti izigrana, jer specificira manje nego što ste mislili, pa je pišite prema mjerilu, a ne prema intuiciji. I čuvajte međurezultate: samo je prva faza RL-a dosegnula 94,13%, SFT na 40.000 samogeneriranih odgovora podigao ju je na 96,20%, a završni je krug dodao posljednji djelić. Većina je dobitka stigla rano, što je korisno kad vas netko pita je li posljednja faza bila vrijedna svoje cijene.
 
 ## Učinite nagradu dovoljno čestom da poučava
 
-Nagrada točnog podudaranja previše je rijetka kad stvar koja vas zanima ima nekoliko dimenzija. [[simulation|Simulator]] pisanja SWIM čisto pokazuje napredak: upiti utemeljeni na rubrikama dosegnuli su najbolji prosječni QWK značajke od **0,577** s Claudeom Sonnetom i **0,422** s GPT-5.4, blizu nule za otvoreni model od 7B; nadzirano fino podešavanje dosegnulo je **0,474 ± 0,023** za taj model od 7B; GRPO s gustom nagradom za točnost normaliziranom po značajkama dosegnuo je **0,618 ± 0,005** na svakoj značajki i svakom upitu ([[swim-student-writing-simulation-2026]]).
+Nagrada točnog podudaranja previše je rijetka kad stvar koja vas zanima ima nekoliko dimenzija. [[simulation|Simulator]] pisanja SWIM čisto pokazuje napredak: upiti utemeljeni na [[rubrics|rubrikama]] dosegnuli su najbolji prosječni QWK značajke od **0,577** s Claudeom Sonnetom i **0,422** s GPT-5.4, blizu nule za otvoreni model od 7B; nadzirano fino podešavanje dosegnulo je **0,474 ± 0,023** za taj model od 7B; GRPO s gustom nagradom za točnost normaliziranom po značajkama dosegnuo je **0,618 ± 0,005** na svakoj značajki i svakom upitu ([[swim-student-writing-simulation-2026|Do, 2026]]).
 
 Taj jaz proizveo je dizajn nagrade. Gusti signal normaliziran po značajkama pobjeđuje točno podudaranje u okruženju s više značajki, a ako se vaša nagrada aktivira samo na savršenom odgovoru, većina vašeg signala za treniranje jest tišina.
 
 ## Stavite rasuđivanje u primjere
 
-Najprimjenjiviji nalaz u ovom području tiče se onoga što podatci za treniranje moraju sadržavati. Modeli podešeni uputama naučili su [[misconceptions|zablude]] iz algebre samo kad su trenirani na **zapisima rješenja na razini koraka**. Trenirani samo na konačnim odgovorima, točnost je ostala **ispod 30% pri svakoj veličini podataka** ([[misconception-acquisition-dynamics-llms-2026]]).
+Najprimjenjiviji nalaz u ovom području tiče se onoga što podatci za treniranje moraju sadržavati. Modeli podešeni uputama naučili su [[misconceptions|zablude]] iz algebre samo kad su trenirani na **zapisima rješenja na razini koraka**. Trenirani samo na konačnim odgovorima, točnost je ostala **ispod 30% pri svakoj veličini podataka** ([[misconception-acquisition-dynamics-llms-2026|Liu, 2026]]).
 
 Za svakoga tko gradi bilo koju stranu tutora važna su dva detalja iz te studije. Uloga učenika previše je generalizirala naučenu pogrešku dok se točni primjeri nisu umiješali u omjeru od samo **jedan prema četiri**. Uloga tutora nije pokazala takav trošak, držeći točnost od **93% do 98%** kroz deset zajednički treniranih zabluda.
 
@@ -76,7 +76,7 @@ Skup podataka od parova pitanja i točnih odgovora ne može naučiti model da pr
 
 ## Odaberite signal za treniranje koji odgovara prosudbi
 
-Nadzirano fino podešavanje uči model da oponaša vaše demonstracije. To je dovoljno za format, a nedovoljno za prosudbu. LearnLM taj nalaz iznosi izričito: **RL je znatno djelotvorniji od samog SFT-a za slijeđenje nijansiranih pedagoških uputa u dugim razgovorima** ([[learnlm-improving-gemini-learning]]).
+Nadzirano fino podešavanje uči model da oponaša vaše demonstracije. To je dovoljno za format, a nedovoljno za prosudbu. LearnLM taj nalaz iznosi izričito: **RL je znatno djelotvorniji od samog SFT-a za slijeđenje nijansiranih pedagoških uputa u dugim razgovorima** ([[learnlm-improving-gemini-learning|Team, 2025]]).
 
 Njegovo uokvirivanje uvjetovano uputama omogućuje razvijateljima i nastavnicima da specificiraju ponašanje tutora bez obvezivanja na jednu definiciju pedagogije, a suptreniranje ga upliće u Geminiyeve faze naknadnog treniranja. Stručnjaci su ga preferirali pred GPT-4o (**+31%**), Claudeom 3.5 Sonnet (**+11%**) i osnovnim Gemini 1.5 Pro (**+13%**).
 
@@ -84,9 +84,9 @@ Praktično čitanje: ako je vaš kvar pogrešan ton ili format koji nedostaje, S
 
 ## Označite svaki primjer ponašanjem koje poučava
 
-Ako nadzor mora sadržavati rasuđivanje, shema označavanja je odluka o [[curriculum-design|kurikulu]]. Studija oznaka nadzora našla je da je dodjela jednog ciljanog ponašanja svakom primjeru za treniranje, među predmetnom kompetencijom, utemeljenošću u kurikulu, dijagnostičkim rasuđivanjem i [[scaffolding|postupnom potporom]], podigla rezultate pri svakoj ispitanoj veličini modela, s najvećim dobitcima u postupnoj potpori i u korištenju učeničke povijesti. Dijagnoza stanja znanja ostala je najslabije ponašanje na **54,04%** ([[omniedu-open-educational-foundation-models-2026]]). Dijagnoza je najteža stavka na tom popisu, pa planirajte sredstva za nju.
+Ako nadzor mora sadržavati rasuđivanje, shema označavanja je odluka o [[curriculum-design|kurikulu]]. Studija oznaka nadzora našla je da je dodjela jednog ciljanog ponašanja svakom primjeru za treniranje, među predmetnom kompetencijom, utemeljenošću u kurikulu, dijagnostičkim rasuđivanjem i [[scaffolding|postupnom potporom]], podigla rezultate pri svakoj ispitanoj veličini modela, s najvećim dobitcima u postupnoj potpori i u korištenju učeničke povijesti. Dijagnoza stanja znanja ostala je najslabije ponašanje na **54,04%** ([[omniedu-open-educational-foundation-models-2026|Liang, 2026]]). Dijagnoza je najteža stavka na tom popisu, pa planirajte sredstva za nju.
 
-Odabir podataka zaseban je problem treniranja. Edu-QuRating prilagođuje destilaciju preferencija na uređivanje obrazovnih podataka, zamjenjujući jednu ocjenu „je li ovo obrazovno?“ s **20 dimenzija rubrike** koje pokrivaju činjeničnu točnost, pedagošku strukturu i primjerenost razini ([[garrod-edu-qurating-educational-data-curation-2026]]). Ako sastavljate korpus iz web-teksta, taj filtar odlučuje kako će vaš model zvučati.
+Odabir podataka zaseban je problem treniranja. Edu-QuRating prilagođuje destilaciju preferencija na uređivanje obrazovnih podataka, zamjenjujući jednu ocjenu „je li ovo obrazovno?“ s **20 dimenzija rubrike** koje pokrivaju činjeničnu točnost, pedagošku strukturu i primjerenost razini ([[garrod-edu-qurating-educational-data-curation-2026|Garrod, 2026]]). Ako sastavljate korpus iz web-teksta, taj filtar odlučuje kako će vaš model zvučati.
 
 ## Odaberite podatkovnu okladu koju možete priuštiti
 
@@ -94,21 +94,21 @@ Dvije suprotne oklade definiraju prostor, a koju ćete uzeti ovisi o onome što 
 
 Kad su vam podatci oskudni, ponašanje nosi naknadno treniranje uvjetovano uputama. LearnLM rabi upute na razini sustava koje nastavnicima i razvijateljima omogućuju da specificiraju ponašanje tutora i oslanja se na suptreniranje, a ne na velik korpus transkripata podučavanja.
 
-Kad imate autentične podatke o interakciji, fino podešavanje na njima pobjeđuje. TeachLM se kladi da je [[prompt-engineering|postavljanje upita]] privremeno rješenje, a oskudni sastojak stvarna interakcija učenika i tutora. Treniran na **100.000 sati** individualnih sesija uz strogu anonimizaciju, udvostručuje vrijeme u kojem govori učenik, poboljšava stil postavljanja pitanja i povećava broj koraka razgovora za **50%** ([[teachlm-post-training-llms-education]]).
+Kad imate autentične podatke o interakciji, fino podešavanje na njima pobjeđuje. TeachLM se kladi da je [[prompt-engineering|postavljanje upita]] privremeno rješenje, a oskudni sastojak stvarna interakcija učenika i tutora. Treniran na **100.000 sati** individualnih sesija uz strogu anonimizaciju, udvostručuje vrijeme u kojem govori učenik, poboljšava stil postavljanja pitanja i povećava broj koraka razgovora za **50%** ([[teachlm-post-training-llms-education|Perczel, 2025]]).
 
-Jeftiniji je put destilacija. Pedagogy-R1, u veličinama 1,5B i 7B, podešen je uputama na pedagoški filtriranim izlazima destiliranima iz učitelja QwQ-32B, uz upite Chain-of-Pedagogy ([[lee-pedagogy-r1-pedagogical-large-reasoning-model-2025]]).
+Jeftiniji je put destilacija. Pedagogy-R1, u veličinama 1,5B i 7B, podešen je uputama na pedagoški filtriranim izlazima destiliranima iz učitelja QwQ-32B, uz upite Chain-of-Pedagogy ([[lee-pedagogy-r1-pedagogical-large-reasoning-model-2025|Lee, 2025]]).
 
 ## Trenirajte odluku s kojom se učenik susreće sljedećom
 
-Naknadno treniranje ne mora oblikovati samo ono što model kaže. TACT je naknadno trenirao tutora na taksonomiji od 13 strategija i taksonomiji učeničkih poteza s dvije osi i dobio **20,30 bodova** više od svoje osnove Qwen3.5-4B, uz dijagnostičko mjerilo koje **uskraćuje oznake stanja učenika** dostupne tijekom treniranja, pa model mora zaključiti stanje iz dijaloga ([[tact-pedagogically-adaptive-esl-tutoring]]).
+Naknadno treniranje ne mora oblikovati samo ono što model kaže. TACT je naknadno trenirao tutora na taksonomiji od 13 strategija i taksonomiji učeničkih poteza s dvije osi i dobio **20,30 bodova** više od svoje osnove Qwen3.5-4B, uz dijagnostičko mjerilo koje **uskraćuje oznake stanja učenika** dostupne tijekom treniranja, pa model mora zaključiti stanje iz dijaloga ([[tact-pedagogically-adaptive-esl-tutoring|Yang, 2026]]).
 
-Ista logika prolazi kroz usklađivanje za [[special-education|posebno obrazovanje]] ([[special-r1-rl-special-education]]) i kroz rad na heurističkom RL-u koji modele usklađuje kao [[socratic-method|sokratske]] vodiče, a ne kao davatelje odgovora ([[wang-socratic-guides-heuristic-reinforcement-learning-2026]]). Jedna platforma ide dalje i trenira politiku, a ne prozu: agent koji uči s potkrepljenjem bira sljedeći zadatak za vježbu, pa o tome što učenik radi sljedeće odlučuje trenirani model ([[chung-personalized-ai-tutors-llm-reinforcement-learning-2026]]).
+Ista logika prolazi kroz usklađivanje za [[special-education|posebno obrazovanje]] ([[special-r1-rl-special-education|Lee, 2026]]) i kroz rad na heurističkom RL-u koji modele usklađuje kao [[socratic-method|sokratske]] vodiče, a ne kao davatelje odgovora ([[wang-socratic-guides-heuristic-reinforcement-learning-2026|Wang, 2026]]). Jedna platforma ide dalje i trenira politiku, a ne prozu: agent koji uči s potkrepljenjem bira sljedeći zadatak za vježbu, pa o tome što učenik radi sljedeće odlučuje trenirani model ([[chung-personalized-ai-tutors-llm-reinforcement-learning-2026|Chung, 2026]]).
 
 Taj je posljednji slučaj test toga jeste li osmislili tutora ili generator teksta. Ako je jedini izlaz modela proza, pedagogija živi u vašem kodu za orkestraciju. Ako model bira sljedeći zadatak, pedagogija je u težinama.
 
 ## Testirajte na duljini razgovora
 
-Treniranje ne čini model sigurnim kroz dug razgovor. SafeTutors pokazuje da čak i specijalizirani pedagoški modeli degradiraju kroz trajni dijalog i mogu počiniti štetu prekomjernog odavanja odgovora ([[hazra-safetutors-pedagogical-safety-2026]]). [[pedagogical-safety|Pedagoška sigurnost]] mora se mjeriti na duljini razgovora, uključujući korake u kojima je učenik u krivu, ustrajan ili pritišće.
+Treniranje ne čini model sigurnim kroz dug razgovor. SafeTutors pokazuje da čak i specijalizirani pedagoški modeli degradiraju kroz trajni dijalog i mogu počiniti štetu prekomjernog odavanja odgovora ([[hazra-safetutors-pedagogical-safety-2026|Hazra, 2026]]). [[pedagogical-safety|Pedagoška sigurnost]] mora se mjeriti na duljini razgovora, uključujući korake u kojima je učenik u krivu, ustrajan ili pritišće.
 
 ## Što timovi za treniranje pogrešno shvaćaju
 

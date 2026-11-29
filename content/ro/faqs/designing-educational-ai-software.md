@@ -2,15 +2,16 @@
 title: "Care sunt cele mai bune practici și sfaturi pentru proiectarea unui software educațional IA eficace?"
 created: "2026-08-25T09:20:00-04:00"
 connected_faqs: [developing-ai-tutor, designing-ai-into-learning, making-ai-better-at-supporting-learning]
+connected_podcasts: [friction-is-your-friend]
 weight: 64
 audience: [educational technology developers, software developers, instructional designers]
 foundations: [learning-design]
 ethics: [accessibility, equity-in-ai-education, pedagogical-safety]
 technology: [edtech-platform]
-updated: "2026-11-08T04:14:23-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 translation_of: faqs/designing-educational-ai-software
-source_updated: "2026-11-04T09:40:00-05:00"
+source_updated: "2026-11-20T07:39:42-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -30,7 +31,7 @@ Răspunsul este mai îngust decât presupun majoritatea specificațiilor de prod
 
 **1.** Notează ce decide sistemul și ce decide un profesor. Granița aceea devine arhitectura.
 
-**2.** Evaluează interacțiunea cu mai multe ture, conștientă de disciplină, pe [[curriculum-design|curriculum]] real, nu prompturi singulare pe o grilă generică de siguranță.
+**2.** Evaluează interacțiunea cu mai multe ture, conștientă de disciplină, pe [[curriculum-design|curriculum]] real, nu prompturi singulare pe o [[rubrics|grilă]] generică de siguranță.
 
 **3.** Fundamentează răspunsurile în conținut aprobat și ține componenta de verificare separată de cea conversațională.
 
@@ -72,7 +73,7 @@ Modelul de amenințare pe care îl omit majoritatea sfaturilor de proiectare st�
 
 ## Oferă sprijin pentru muncă în loc să o închei
 
-Un sistem care răspunde pune capăt gândirii pentru care a fost cumpărat. Două lucruri își au locul în tichet: o poartă de încercare, ca să nu apară niciun rezultat înainte ca studentul să se angajeze la ceva, și o [[human-in-the-loop-ai|cale de escaladare umană]] cu o destinație numită, care pentru un produs de clasă înseamnă profesorul, într-o formă pe care profesorul poate acționa. [[scaffolding|Sprijinul de tip schelă]] și tiparul [[socratic-method|socratic]] sunt versiunile de produs ale ce face un plan de lecție de mână; [[developing-ai-tutor]] acoperă diagnosticul, scara de indicii și feedbackul în detaliu.
+Un sistem care răspunde pune capăt gândirii pentru care a fost cumpărat. Două lucruri își au locul în tichet: o poartă de încercare, ca să nu apară niciun rezultat înainte ca studentul să se angajeze la ceva, și o [[human-in-the-loop-ai|cale de escaladare umană]] cu o destinație numită, care pentru un produs de clasă înseamnă profesorul, într-o formă pe care profesorul poate acționa. [[scaffolding|Sprijinul de tip schelă]] și tiparul [[socratic-method|socratic]] sunt versiunile de produs ale ce face un plan de lecție de mână; [[developing-ai-tutor|Care sunt bunele practici pentru dezvoltarea unui tutore de IA eficace?]] acoperă diagnosticul, scara de indicii și feedbackul în detaliu.
 
 ## Pune accesibilitatea și echitatea în specificație
 
@@ -100,7 +101,6 @@ Profesorul este plasa de siguranță. Toți cei șase profesori din studiul de p
 
 Plăcerea este un substitut pentru potrivire. Într-un sondaj pe 405 studenți la design ([[chu-design-students-ai-agent-tam-ttf-2026|Chu și Liu (2026)]]), potrivirea sarcină–tehnologie a avut propria cale spre atitudine (β = 0,224) alături de [[technology-acceptance-model|utilitatea percepută]], iar caracteristicile sarcinii au condus potrivirea mai mult decât caracteristicile instrumentului (β = 0,322 față de 0,266). Plăcerea percepută a ridicat ușurința utilizării și nu a făcut nimic pentru utilitate (β = −0,033, p = 0,483). Deliciul merită construit, dar nu ține locul potrivirii funcțiilor cu pașii temei.
 
-
 Accesibilitatea este un tichet ulterior. Stă în specificație sau devine o rescriere, iar textele alternative și subtitrările generate au nevoie în continuare de o verificare umană.
 
 ## Ce se va întoarce împotriva ta
@@ -127,4 +127,4 @@ Accesibilitatea este un tichet ulterior. Stă în specificație sau devine o res
 
 ## Încotro mai departe
 
-[[developing-ai-tutor]] acoperă construcția, iar [[designing-ai-into-learning]] acoperă valorile pedagogice implicite din jurul ei. Pentru a afla dacă lucrul funcționează odată desfășurat, vezi [[checking-whether-educational-ai-works]]; pentru conceptele de siguranță din spatele planului de testare, [[pedagogical-safety]] și [[hallucination-risk]]; pentru contextul de achiziții, [[legal-issues-and-risks]].
+[[developing-ai-tutor|Care sunt bunele practici pentru dezvoltarea unui tutore de IA eficace?]] acoperă construcția, iar [[designing-ai-into-learning|cum ar trebui să fie proiectată IA în experiența de învățare?]] acoperă valorile pedagogice implicite din jurul ei. Pentru a afla dacă lucrul funcționează odată desfășurat, vezi [[checking-whether-educational-ai-works|cum știm că o IA educațională funcționează corect, nu doar că obține scoruri bune?]]; pentru conceptele de siguranță din spatele planului de testare, [[pedagogical-safety]] și [[hallucination-risk]]; pentru contextul de achiziții, [[legal-issues-and-risks]].

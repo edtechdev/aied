@@ -47,4 +47,4 @@ O kit é um protótipo de pesquisa, não uma integração com LMS nem um serviç
 
 ## Conceitos conectados
 
-[[intelligent-tutoring]], [[llm]], [[agentic-ai]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]
+[[intelligent-tutoring|Tutoria inteligente]], [[llm|grandes modelos de linguagem]], [[agentic-ai|IA agêntica]], [[knowledge-tracing|rastreamento de conhecimento]], [[assessment|avaliação]], [[explainable-ai|IA explicável]]

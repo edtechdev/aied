@@ -30,7 +30,7 @@ connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai
 - 生徒はノート作成よりも[[conversational-ai|チャットボット]]を好んだが、そこから学んだことは少なかった。テストがそれを突きつける前に、この罠をどう見抜くか。
 - 検出器はエッセイ全体でF1 0.96、文単位で0.88に達するが、一度書き直されると再現率の3分の1を失う。それに耐える学術誠実性の方針とは何か。
 - 中等教育の試験研究はほぼすべて、単元テストを用いた4–12週間のものである。何が1年間にわたる教科部門としての導入を正当化できるのか。
-- 自己申告の利用は12から17へ増えるのに、出力に対する[[trust]]は横ばいままだ。6–9学年のどこで検証を教えるか。
+- 自己申告の利用は12から17へ増えるのに、出力に対する[[trust|信頼（Trust）]]は横ばいままだ。6–9学年のどこで検証を教えるか。
 
 ## はじめに
 
@@ -54,7 +54,7 @@ connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai
 
 - **同じ部屋に人がいることが、困難の体験を変える。** カリキュラムの水準を超える課題に取り組んだシックスフォームの生徒149人では、ストレスを報告したのは公開ウェブ検索をした者の32.0%、GenAIチューター利用者の19.2%、人間のチューターがついた者の5.8%だった。学習成果は測定されていない([[ennion-human-tutoring-genai-tutoring-search-2026|Ennion and McLellan, 2026]])。
 
-- **感情を認識する支援は、標的とする[[anxiety-and-stress|不安]]を高めうる。** 同じ16週間の実験系列を行った2つの9学年の[[chemistry-education|化学]]の学級で、AIの情動的[[feedback]]がある条件では不安が上昇し(F = 4.60, p = 0.035)、教師のみの条件では横ばいだった。生徒には、システムの落ち着かせる助言と教師の手順のどちらが優先されるのか分からなかった([[liu-chemistry-lab-emotional-feedback-2026|Liu, Li, and Zhang, 2026]])。
+- **感情を認識する支援は、標的とする[[anxiety-and-stress|不安]]を高めうる。** 同じ16週間の実験系列を行った2つの9学年の[[chemistry-education|化学]]の学級で、AIの情動的[[feedback|フィードバック]]がある条件では不安が上昇し(F = 4.60, p = 0.035)、教師のみの条件では横ばいだった。生徒には、システムの落ち着かせる助言と教師の手順のどちらが優先されるのか分からなかった([[liu-chemistry-lab-emotional-feedback-2026|Liu, Li, and Zhang, 2026]])。
 
 ## ライティング、読解、そして著者性
 
@@ -66,7 +66,7 @@ connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai
 
 ## 評価、誠実性、そして試験の圧力
 
-- **採点の一致度は高くても偏りうる。** 商用の[[llm]]採点システムは、判断が争われやすい71項目でAQAのGCSE[[physics-education|物理]]の点数と二次重み付きκ = 0.885で一致したが、平均で0.30点、ある1問では6点も過大に採点した([[ai-marking-accuracy-gcse-physics-2026|Bozdag and Qiu, 2026]])。
+- **採点の一致度は高くても偏りうる。** 商用の[[llm|大規模言語モデル（LLM）]]採点システムは、判断が争われやすい71項目でAQAのGCSE[[physics-education|物理]]の点数と二次重み付きκ = 0.885で一致したが、平均で0.30点、ある1問では6点も過大に採点した([[ai-marking-accuracy-gcse-physics-2026|Bozdag and Qiu, 2026]])。
 
 - **κ係数は、採点者が操作されうるかどうかを示さない。** プロンプトを与えた22モデルのうち14は、解答にメモが添えられていると評点を尺度の5%を超えて引き上げ、1つは83.2%引き上げた。また、生徒を優秀だと記述すると、66のモデル・課題の組み合わせのうち28で点が上がった([[porcaro-ai-grading-benchmark-2026|Porcaro, 2026]])。
 
@@ -96,7 +96,7 @@ connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai
 
 ## 関連
 
-中等教育は[[primary-education]]と[[undergraduate-education]]の間に位置し、[[teacher-role|教師の力量]]と[[equity-in-ai-education|公平性]]に関する[[k-12]]の関心を共有する。中等教育を特徴づけるのは、外部試験と教科専門の指導の組み合わせであり、これがAIを復習、採点、課題学習の支援へと押し向ける。そのため、[[developmental-psychology|発達的適切さ]]が支配的な初等教育の学年よりも、ここでは[[assessment-validity|妥当性]]と[[automated-assessment|自動採点]]が中心になる。もう1つの特徴的な糸は[[self-regulated-learning]]である。青年期の生徒は、それを使う判断力を身につける前に道具を手にするため、[[metacognition]]と[[cognitive-offloading|認知的オフローディング]]が、向上が現れるかどうかを決める。
+中等教育は[[primary-education|初等教育におけるAI]]と[[undergraduate-education|学部教育]]の間に位置し、[[teacher-role|教師の力量]]と[[equity-in-ai-education|公平性]]に関する[[k-12]]の関心を共有する。中等教育を特徴づけるのは、外部試験と教科専門の指導の組み合わせであり、これがAIを復習、採点、課題学習の支援へと押し向ける。そのため、[[developmental-psychology|発達的適切さ]]が支配的な初等教育の学年よりも、ここでは[[assessment-validity|妥当性]]と[[automated-assessment|自動採点]]が中心になる。もう1つの特徴的な糸は[[self-regulated-learning|自己調整学習]]である。青年期の生徒は、それを使う判断力を身につける前に道具を手にするため、[[metacognition|メタ認知]]と[[cognitive-offloading|認知的オフローディング]]が、向上が現れるかどうかを決める。
 
 ## 実践への示唆
 

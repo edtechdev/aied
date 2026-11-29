@@ -27,7 +27,7 @@ connected_articles: [ni-lam-multiliteracies-ai-portfolio-2026, sutama-chatgpt-ep
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
 
-> **Kasha la Kielektroniki (e-portfolio)** — mkusanyiko wa kidijitali wa kazi za mwanafunzi, tafakari zake, na ushahidi wa mafanikao, unaotumika kwa [[assessment]], kujifunza, na tathmini. Katika zama za AI, kasha za kielektroniki zimeibuka kuwa aina ya tathmini inayostahimili AI na inayosaidiwa na AI: zinarekodi *mchakato* wa kujifunza (kufikiri, kuandaa rasimu, kutafakari) badala ya bidhaa ya mwisho pekee, hivyo kupata thamani dhidi ya kuanguka kwa bidhaa-kama-kiashiria, na [[generative-ai|AI ya kizalishaji]] inaweza kusaidia kuunda zao, [[feedback]], na tathmini yao.
+> **Kasha la Kielektroniki (e-portfolio)** — mkusanyiko wa kidijitali wa kazi za mwanafunzi, tafakari zake, na ushahidi wa mafanikao, unaotumika kwa [[assessment|tathmini]], kujifunza, na tathmini. Katika zama za AI, kasha za kielektroniki zimeibuka kuwa aina ya tathmini inayostahimili AI na inayosaidiwa na AI: zinarekodi *mchakato* wa kujifunza (kufikiri, kuandaa rasimu, kutafakari) badala ya bidhaa ya mwisho pekee, hivyo kupata thamani dhidi ya kuanguka kwa bidhaa-kama-kiashiria, na [[generative-ai|AI ya kizalishaji]] inaweza kusaidia kuunda zao, [[feedback|maoni]], na tathmini yao.
 
 ## Maswali ya Kutafakari
 

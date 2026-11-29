@@ -34,7 +34,7 @@ Wanafunzi wawili huwasilisha ripoti ya kikundi ambayo hakuna hata mmoja wao anay
 
 Jibu la uaminifu ni kwamba ushahidi unaunga mkono faida za AI katika kujifunza kwa kushirikiana na huacha hatari nyingi zikiwa za dhana. Kinachoungwa mkono vizuri ni kwamba AI inaweza kuharakisha uratibu, kutoa mawazo, kutoa maoni na kupunguza kizingiti cha kujiunga na majadiliano. Kinachothibitishwa kidogo zaidi ni kwamba inalinda mwingiliano ambao faida hizo zinategemea, na ishara imara zaidi ya ubunifu katika fasihi ni kwamba ufanisi na upotevu wa mwingiliano vinaweza kuwa utaratibu mmoja ([[wei-perkins-genai-student-collaboration-scoping-2026|Wei na Perkins, 2026]]). Kwa hiyo swali lenye manufaa si kama kuruhusu AI, bali ni wapi katika kazi ya kikundi inafanya kufikiri na wapi inahamisha maandishi pekee.
 
-Kinachofuata ni kama na kwa nini: kile utafiti unaonyesha, jinsi kila dai lilivyo imara, na jinsi ya kujua kikundi chako kiko katika mwelekeo upi. [[group-work-ai]] hujibu cha kufanya kuhusu hilo katika kazi yenyewe — maneno ya wasilisho, taarifa ya matumizi ya AI, mfuatano na rubriki.
+Kinachofuata ni kama na kwa nini: kile utafiti unaonyesha, jinsi kila dai lilivyo imara, na jinsi ya kujua kikundi chako kiko katika mwelekeo upi. [[group-work-ai|Nitashughulikiaje AI katika kazi za kikundi]] hujibu cha kufanya kuhusu hilo katika kazi yenyewe — maneno ya wasilisho, taarifa ya matumizi ya AI, mfuatano na rubriki.
 
 ## Toleo fupi
 
@@ -109,7 +109,7 @@ Huhitaji utafiti kuona mwelekeo. Ishara hizi tano zinaelekeza kwenye taratibu ma
 
 **Kutoa ilani kwa faragha sambamba, kusafishwa kabla ya kushiriki.** Hili ni kushindwa kwa kazi zisizo za wakati mmoja ambako Xu na wenzake waliandika, na hakionekani katika zao la mwisho. Mwitikio ni kumbukumbu ya pamoja ya ilani au kituo cha ukaguzi cha wakati mmoja.
 
-Kwa toleo la ngazi ya kazi la mwitikio huu — cha kuandika katika wasilisho, taarifa inauliza nini, jinsi ya kupanga awamu, cha kuweka kwenye rubriki — tazama [[group-work-ai]].
+Kwa toleo la ngazi ya kazi la mwitikio huu — cha kuandika katika wasilisho, taarifa inauliza nini, jinsi ya kupanga awamu, cha kuweka kwenye rubriki — tazama [[group-work-ai|nitashughulikiaje AI katika kazi za kikundi]].
 
 ## Mahali ambapo ushahidi ni mwembamba
 
@@ -121,4 +121,4 @@ Kwa toleo la ngazi ya kazi la mwitikio huu — cha kuandika katika wasilisho, ta
 
 ## Wapi pa kwenda baadaye
 
-[[group-work-ai]] ni ukurasa mwenza: unageuza utaratibu ulio juu kuwa maneno ya wasilisho, taarifa ya matumizi ya AI inayowasilishwa, mfuatano unaopinga mgawanyiko, na mistari ya rubriki. [[collaborative-learning|Kujifunza kwa kushirikiana]] hubeba utafiti wa msingi kuhusu kile kinachofanya kazi ya kikundi kuwa na tija, [[metacognition|utambuzi]] na [[self-regulated-learning|kujifunza kwa kujidhibiti]] hushughulikia uwezo wa mtu binafsi ambao kikundi hutumia, na [[online-teaching-and-learning|kufundisha na kujifunza mtandaoni]] na [[asynchronous-online-courses-ai|kozi za mtandaoni zisizo za wakati mmoja]] hushughulikia muundo ambao matumizi ya AI hupotea kwa haraka zaidi.
+[[group-work-ai|Nitashughulikiaje AI katika kazi za kikundi]] ni ukurasa mwenza: unageuza utaratibu ulio juu kuwa maneno ya wasilisho, taarifa ya matumizi ya AI inayowasilishwa, mfuatano unaopinga mgawanyiko, na mistari ya rubriki. [[collaborative-learning|Kujifunza kwa kushirikiana]] hubeba utafiti wa msingi kuhusu kile kinachofanya kazi ya kikundi kuwa na tija, [[metacognition|utambuzi]] na [[self-regulated-learning|kujifunza kwa kujidhibiti]] hushughulikia uwezo wa mtu binafsi ambao kikundi hutumia, na [[online-teaching-and-learning|kufundisha na kujifunza mtandaoni]] na [[asynchronous-online-courses-ai|kozi za mtandaoni zisizo za wakati mmoja]] hushughulikia muundo ambao matumizi ya AI hupotea kwa haraka zaidi.

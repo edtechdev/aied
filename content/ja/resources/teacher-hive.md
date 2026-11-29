@@ -41,7 +41,7 @@ connected_concepts: [teacher-ai-competency, generative-ai, vibe-coding, ai-liter
 
 ## 対象となる人
 
-小さなツールを作るために[[generative-ai|生成AI]]を使い、それを確実にホストできる場所を必要とするK–12の教員が主な読者です。このプラットフォームは開発者ではなく[[vibe-coding]]のために設計されています。教育設計者と教員教育者は、コレクションを例として、また[[teacher-ai-competency|教員のAIコンピテンシー]]を築くリスクの低い方法として使えます。
+小さなツールを作るために[[generative-ai|生成AI]]を使い、それを確実にホストできる場所を必要とするK–12の教員が主な読者です。このプラットフォームは開発者ではなく[[vibe-coding|vibe coding（バイブコーディング）]]のために設計されています。教育設計者と教員教育者は、コレクションを例として、また[[teacher-ai-competency|教員のAIコンピテンシー]]を築くリスクの低い方法として使えます。
 
 ## 注記と注意点
 

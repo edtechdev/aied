@@ -46,4 +46,4 @@ Repositoriet har MIT-licens og er gratis at klone, men det er ikke et selvstænd
 
 ## Relaterede begreper
 
-[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design]], [[intelligent-tutoring]]
+[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design|læseplansdesign]], [[intelligent-tutoring]]

@@ -51,7 +51,7 @@ A ordenação não é fixa. Uma pesquisa com 560 estudantes universitários indo
 
 ## Quando intenção e comportamento se separam
 
-A contribuição mais útil da teoria para profissionais é a lacuna entre intenção e comportamento que ela torna visível. Os estudantes ansiosos de [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang]] ainda planejavam usar IA, mas relataram menos [[help-seeking]], menos verificação de respostas e menos uso efetivo. A [[anxiety-and-stress|ansiedade]] deixou a intenção intacta e encolheu o comportamento, o oposto do que uma narrativa de "estudantes relutantes" prevê.
+A contribuição mais útil da teoria para profissionais é a lacuna entre intenção e comportamento que ela torna visível. Os estudantes ansiosos de [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang]] ainda planejavam usar IA, mas relataram menos [[help-seeking|busca de ajuda]], menos verificação de respostas e menos uso efetivo. A [[anxiety-and-stress|ansiedade]] deixou a intenção intacta e encolheu o comportamento, o oposto do que uma narrativa de "estudantes relutantes" prevê.
 
 A mesma separação aparece na pesquisa sobre declaração, em que o comportamento é o que importa politicamente. [[gonsalves-student-non-compliance-ai-declarations-2025|Gonsalves e colegas]] encontraram a maioria dos estudantes deixando de declarar uso de IA em uma folha de rosto obrigatória, e enquadraram a omissão como estratégica. O teste de dissuasão de [[liu-genai-truthful-declaration-tpb-deterrence-2026|Liu]] aguçou o ponto: penalidades esperadas mais pesadas para a ocultação acompanharam atitudes menos favoráveis e menos confiança em declarar, o inverso do que um modelo de dissuasão espera.
 

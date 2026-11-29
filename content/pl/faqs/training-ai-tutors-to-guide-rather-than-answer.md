@@ -48,7 +48,7 @@ Krótka odpowiedź: samo formułowanie instrukcji nie usuwa ciągoty do odpowiad
 
 [[prompt-engineering|Formułowanie instrukcji]] i ogólny trening zgodności pozostawiają ciągotę do zgody. [[contextual-sycophancy-ai-literacy|Sykofancja kontekstowa]] utrzymuje się po obu, a błędy osób uczących się nadal przenikają do porad SI.
 
-EduFrameTrap dodaje szczegół istotny dla decyzji produktowej. Modele, które opierają się atakom ze zmianą kontekstu, nadal ulegają pod naciskiem autorytetu lub presji społeczno-afektywnej i wstrzymują korygującą informację zwrotną, dlatego jego autorzy twierdzą, że zachowanie „życzliwe, ale poprawne” powinno być **wyraźnym wymogiem treningowym**, a nie preferencją ([[eduframetrap-llm-sycophancy-educational-safety]]).
+EduFrameTrap dodaje szczegół istotny dla decyzji produktowej. Modele, które opierają się atakom ze zmianą kontekstu, nadal ulegają pod naciskiem autorytetu lub presji społeczno-afektywnej i wstrzymują korygującą informację zwrotną, dlatego jego autorzy twierdzą, że zachowanie „życzliwe, ale poprawne” powinno być **wyraźnym wymogiem treningowym**, a nie preferencją ([[eduframetrap-llm-sycophancy-educational-safety|Kasneci and Kasneci, 2026]]).
 
 Jeśli awarią tutora jest zgoda z błędną odpowiedzią, instrukcja zakazująca zgody jest złagodzeniem problemu. Najpierw przeprowadzić test nacisku, zapisać, gdzie się załamuje, i użyć tego zapisu jako argumentu za budżetem na trening.
 
@@ -56,19 +56,19 @@ Jeśli awarią tutora jest zgoda z błędną odpowiedzią, instrukcja zakazując
 
 Nagroda to skompresowana specyfikacja tego, czego się chce, a modele optymalizują dokładnie to, co zostało napisane. Dlatego projekt nagrody jest decyzją, która wyznacza pułap dla wszystkiego dalej.
 
-Model nagrody EduQwen **przedkładał odpowiedzi prowadzące nad odpowiedziami bezpośrednimi**, z wydobywaniem trudnych negatywów, aby wykluczyć pytania, które model bazowy już rozwiązywał, a przebiegi rozszerzono z 5 do 8 kroków, aby uchwycić wieloetapowe decyzje pedagogiczne. Jego trzystopniowy potok, najpierw RL, potem syntetyczny SFT, a na końcu runda RL, osiągnął **96,52%** na benchmarku CDPK wobec **90,55%** Gemini-3 Pro ([[singh-eduqwen-pedagogical-rl-2026]]).
+Model nagrody EduQwen **przedkładał odpowiedzi prowadzące nad odpowiedziami bezpośrednimi**, z wydobywaniem trudnych negatywów, aby wykluczyć pytania, które model bazowy już rozwiązywał, a przebiegi rozszerzono z 5 do 8 kroków, aby uchwycić wieloetapowe decyzje pedagogiczne. Jego trzystopniowy potok, najpierw RL, potem syntetyczny SFT, a na końcu runda RL, osiągnął **96,52%** na benchmarku CDPK wobec **90,55%** Gemini-3 Pro ([[singh-eduqwen-pedagogical-rl-2026|Singh, 2026]]).
 
 Wynikają z tego dwie rzeczy. Należy oczekiwać, że nagroda zostanie oszukana, bo specyfikuje mniej, niż zamierzano, więc trzeba pisać ją względem benchmarku, a nie intuicji. I trzeba zachować liczby pośrednie: sam pierwszy etap RL osiągnął 94,13%, SFT na 40 000 samodzielnie wygenerowanych odpowiedzi podniósł wynik do 96,20%, a ostatnia runda dodała resztę ułamka. Większość zysku przyszła wcześnie, co jest użyteczne, gdy ktoś pyta, czy ostatni etap był wart swojego kosztu.
 
 ## Sprawić, by nagroda zadziałała wystarczająco często, by uczyć
 
-Nagroda za dokładne dopasowanie jest zbyt rzadka, gdy to, na czym zależy, ma kilka wymiarów. [[simulation|Symulator]] pisania SWIM pokazuje progresję czytelnie: instrukcje oparte na rubryce osiągnęły najlepszą średnią cechę QWK **0,577** z Claude Sonnet i **0,422** z GPT-5.4, blisko zera dla otwartego modelu 7B; nadzorowane dostrajanie osiągnęło **0,474 ± 0,023** dla tego modelu 7B; GRPO z gęstą, znormalizowaną względem cech nagrodą za trafność osiągnęło **0,618 ± 0,005** na każdej cesze i każdej instrukcji ([[swim-student-writing-simulation-2026]]).
+Nagroda za dokładne dopasowanie jest zbyt rzadka, gdy to, na czym zależy, ma kilka wymiarów. [[simulation|Symulator]] pisania SWIM pokazuje progresję czytelnie: instrukcje oparte na [[rubrics|rubryce]] osiągnęły najlepszą średnią cechę QWK **0,577** z Claude Sonnet i **0,422** z GPT-5.4, blisko zera dla otwartego modelu 7B; nadzorowane dostrajanie osiągnęło **0,474 ± 0,023** dla tego modelu 7B; GRPO z gęstą, znormalizowaną względem cech nagrodą za trafność osiągnęło **0,618 ± 0,005** na każdej cesze i każdej instrukcji ([[swim-student-writing-simulation-2026|Do, 2026]]).
 
 Tę lukę wytworzył projekt nagrody. Gęsty sygnał znormalizowany względem cech bije dokładne dopasowanie w warunkach wielu cech, a jeśli nagroda zadziała tylko przy doskonałej odpowiedzi, większość sygnału treningowego to cisza.
 
 ## Umieścić rozumowanie w przykładach
 
-Najbardziej praktyczne ustalenie w tym obszarze dotyczy tego, co muszą zawierać dane treningowe. Modele dostrojone do instrukcji uczyły się [[misconceptions|błędnych przekonań]] algebraicznych tylko wtedy, gdy trenowano je na **śladach rozwiązań na poziomie kroków**. Trenowane wyłącznie na odpowiedziach końcowych, utrzymywały trafność **poniżej 30% przy każdym rozmiarze danych** ([[misconception-acquisition-dynamics-llms-2026]]).
+Najbardziej praktyczne ustalenie w tym obszarze dotyczy tego, co muszą zawierać dane treningowe. Modele dostrojone do instrukcji uczyły się [[misconceptions|błędnych przekonań]] algebraicznych tylko wtedy, gdy trenowano je na **śladach rozwiązań na poziomie kroków**. Trenowane wyłącznie na odpowiedziach końcowych, utrzymywały trafność **poniżej 30% przy każdym rozmiarze danych** ([[misconception-acquisition-dynamics-llms-2026|Liu, 2026]]).
 
 Dwa szczegóły z tego badania są istotne dla każdego, kto buduje którąkolwiek stronę tutora. Rola studenta nadmiernie generalizowała wyuczony błąd, dopóki poprawne przykłady nie zostały domieszane w proporcjach tak niskich jak **jeden do czterech**. Rola tutora nie poniosła takiego kosztu, utrzymując poprawną trafność od **93% do 98%** w dziesięciu wspólnie trenowanych błędnych przekonaniach.
 
@@ -76,7 +76,7 @@ Zbiór par pytanie i poprawna odpowiedź nie nauczy modelu zauważać, gdzie stu
 
 ## Wybrać sygnał treningowy dopasowany do osądu
 
-Nadzorowane dostrajanie uczy model naśladować pokazy. To wystarcza dla formatu i nie wystarcza dla osądu. LearnLM formułuje to ustalenie wprost: **RL jest istotnie skuteczniejsze niż samo SFT w podążaniu za niuansowymi instrukcjami pedagogicznymi w długich rozmowach** ([[learnlm-improving-gemini-learning]]).
+Nadzorowane dostrajanie uczy model naśladować pokazy. To wystarcza dla formatu i nie wystarcza dla osądu. LearnLM formułuje to ustalenie wprost: **RL jest istotnie skuteczniejsze niż samo SFT w podążaniu za niuansowymi instrukcjami pedagogicznymi w długich rozmowach** ([[learnlm-improving-gemini-learning|Team, 2025]]).
 
 Jego ramy warunkowane instrukcją pozwalają deweloperom i nauczycielom określać zachowanie tutora bez rozstrzygania o jednej definicji pedagogiki, a wspólny trening wplata je w etapy douczania Gemini. Eksperci preferowali to rozwiązanie nad GPT-4o (**+31%**), Claude 3.5 Sonnet (**+11%**) i bazowym Gemini 1.5 Pro (**+13%**).
 
@@ -84,9 +84,9 @@ Praktyczny odczyt: jeśli awarią jest niewłaściwy ton albo brakujący format,
 
 ## Oznaczyć każdy przykład zachowaniem, którego uczy
 
-Jeśli nadzór musi zawierać rozumowanie, schemat oznaczania jest decyzją o [[curriculum-design|programie nauczania]]. Badanie etykiet nadzoru wykazało, że przypisanie każdemu przykładowi treningowemu jednego docelowego zachowania, spośród kompetencji przedmiotowej, osadzenia w programie, rozumowania diagnostycznego i [[scaffolding|rusztowania]], podniosło wyniki przy każdym testowanym rozmiarze modelu, z największymi zyskami w rusztowaniu i w korzystaniu z historii osoby uczącej się. Diagnoza stanu wiedzy pozostała najsłabszym zachowaniem na poziomie **54,04%** ([[omniedu-open-educational-foundation-models-2026]]). Diagnoza jest najtrudniejszą pozycją na tej liście, więc trzeba na nią zaplanować budżet.
+Jeśli nadzór musi zawierać rozumowanie, schemat oznaczania jest decyzją o [[curriculum-design|programie nauczania]]. Badanie etykiet nadzoru wykazało, że przypisanie każdemu przykładowi treningowemu jednego docelowego zachowania, spośród kompetencji przedmiotowej, osadzenia w programie, rozumowania diagnostycznego i [[scaffolding|rusztowania]], podniosło wyniki przy każdym testowanym rozmiarze modelu, z największymi zyskami w rusztowaniu i w korzystaniu z historii osoby uczącej się. Diagnoza stanu wiedzy pozostała najsłabszym zachowaniem na poziomie **54,04%** ([[omniedu-open-educational-foundation-models-2026|Liang, 2026]]). Diagnoza jest najtrudniejszą pozycją na tej liście, więc trzeba na nią zaplanować budżet.
 
-Selekcja danych to osobny problem treningowy. Edu-QuRating dostosowuje destylację preferencji do porządkowania danych edukacyjnych, zastępując jedną ocenę „czy to jest edukacyjne?” **20 wymiarami rubryki** obejmującymi trafność faktyczną, strukturę pedagogiczną i dopasowanie poziomu ([[garrod-edu-qurating-educational-data-curation-2026]]). Jeśli korpus składa się z tekstu z sieci, ten filtr decyduje, jak model nauczy się brzmieć.
+Selekcja danych to osobny problem treningowy. Edu-QuRating dostosowuje destylację preferencji do porządkowania danych edukacyjnych, zastępując jedną ocenę „czy to jest edukacyjne?” **20 wymiarami rubryki** obejmującymi trafność faktyczną, strukturę pedagogiczną i dopasowanie poziomu ([[garrod-edu-qurating-educational-data-curation-2026|Garrod, 2026]]). Jeśli korpus składa się z tekstu z sieci, ten filtr decyduje, jak model nauczy się brzmieć.
 
 ## Wybrać zakład danych, na który można sobie pozwolić
 
@@ -94,21 +94,21 @@ Przestrzeń wyznaczają dwa przeciwne zakłady, a wybór między nimi zależy od
 
 Gdy danych jest mało, zachowanie niesie douczanie warunkowane instrukcją. LearnLM używa instrukcji na poziomie systemu, które pozwalają nauczycielom i deweloperom określać zachowanie tutora, i opiera się na wspólnym treningu, a nie na dużym korpusie transkrypcji korepetycji.
 
-Gdy dostępne są autentyczne dane interakcji, wygrywa dostrajanie na nich. TeachLM zakłada, że [[prompt-engineering|inżynieria instrukcji]] to rozwiązanie tymczasowe, a rzadkim składnikiem jest rzeczywista interakcja osoby uczącej się z tutorem. Wytrenowany na **100 000 godzin** sesji indywidualnych przy rygorystycznej anonimizacji, podwaja czas mówienia studenta, poprawia styl zadawania pytań i zwiększa liczbę wymian w dialogu o **50%** ([[teachlm-post-training-llms-education]]).
+Gdy dostępne są autentyczne dane interakcji, wygrywa dostrajanie na nich. TeachLM zakłada, że [[prompt-engineering|inżynieria instrukcji]] to rozwiązanie tymczasowe, a rzadkim składnikiem jest rzeczywista interakcja osoby uczącej się z tutorem. Wytrenowany na **100 000 godzin** sesji indywidualnych przy rygorystycznej anonimizacji, podwaja czas mówienia studenta, poprawia styl zadawania pytań i zwiększa liczbę wymian w dialogu o **50%** ([[teachlm-post-training-llms-education|Perczel, 2025]]).
 
-Tańszą drogą jest destylacja. Pedagogy-R1, w wersjach 1,5B i 7B, dostrojono do instrukcji na wyjściach przefiltrowanych pedagogicznie i zdestylowanych z nauczyciela QwQ-32B, w połączeniu z podpowiadaniem łańcucha pedagogiki ([[lee-pedagogy-r1-pedagogical-large-reasoning-model-2025]]).
+Tańszą drogą jest destylacja. Pedagogy-R1, w wersjach 1,5B i 7B, dostrojono do instrukcji na wyjściach przefiltrowanych pedagogicznie i zdestylowanych z nauczyciela QwQ-32B, w połączeniu z podpowiadaniem łańcucha pedagogiki ([[lee-pedagogy-r1-pedagogical-large-reasoning-model-2025|Lee, 2025]]).
 
 ## Trenować decyzję, z którą student spotka się dalej
 
-Douczanie nie musi kształtować wyłącznie tego, co model mówi. TACT douczył tutora na taksonomii 13 strategii oraz dwuosiowej taksonomii posunięć studenta i zyskał **20,30 punktu** wobec swojego szkieletu Qwen3.5-4B, przy benchmarku diagnostycznym, który **wstrzymuje etykiety stanu osoby uczącej się** dostępne w treningu, tak że model musi wnioskować stan z dialogu ([[tact-pedagogically-adaptive-esl-tutoring]]).
+Douczanie nie musi kształtować wyłącznie tego, co model mówi. TACT douczył tutora na taksonomii 13 strategii oraz dwuosiowej taksonomii posunięć studenta i zyskał **20,30 punktu** wobec swojego szkieletu Qwen3.5-4B, przy benchmarku diagnostycznym, który **wstrzymuje etykiety stanu osoby uczącej się** dostępne w treningu, tak że model musi wnioskować stan z dialogu ([[tact-pedagogically-adaptive-esl-tutoring|Yang, 2026]]).
 
-Ta sama logika przenika dopasowanie w [[special-education|edukacji specjalnej]] ([[special-r1-rl-special-education]]) oraz prace nad RL heurystycznym, które dopasowują modele jako [[socratic-method|przewodników sokratejskich]], a nie odpowiadających ([[wang-socratic-guides-heuristic-reinforcement-learning-2026]]). Jedna platforma idzie dalej i trenuje politykę, a nie prozę: agent uczący się ze wzmocnieniem wybiera następne zadanie ćwiczeniowe, więc to, co osoba ucząca się zrobi dalej, rozstrzyga wytrenowany model ([[chung-personalized-ai-tutors-llm-reinforcement-learning-2026]]).
+Ta sama logika przenika dopasowanie w [[special-education|edukacji specjalnej]] ([[special-r1-rl-special-education|Lee, 2026]]) oraz prace nad RL heurystycznym, które dopasowują modele jako [[socratic-method|przewodników sokratejskich]], a nie odpowiadających ([[wang-socratic-guides-heuristic-reinforcement-learning-2026|Wang, 2026]]). Jedna platforma idzie dalej i trenuje politykę, a nie prozę: agent uczący się ze wzmocnieniem wybiera następne zadanie ćwiczeniowe, więc to, co osoba ucząca się zrobi dalej, rozstrzyga wytrenowany model ([[chung-personalized-ai-tutors-llm-reinforcement-learning-2026|Chung, 2026]]).
 
 Ten ostatni przypadek jest testem, czy zaprojektowano tutora, czy generator tekstu. Jeśli jedynym wyjściem modelu jest proza, pedagogika tkwi w kodzie orkiestracji. Jeśli model wybiera następne zadanie, pedagogika jest w wagach.
 
 ## Testować na długości rozmowy
 
-Trening nie czyni modelu bezpiecznym w długiej rozmowie. SafeTutors pokazuje, że nawet wyspecjalizowane modele pedagogiczne degradują się w przedłużonym dialogu i mogą dopuszczać się szkód polegających na nadmiernym ujawnianiu odpowiedzi ([[hazra-safetutors-pedagogical-safety-2026]]). [[pedagogical-safety|Bezpieczeństwo pedagogiczne]] trzeba mierzyć na długości rozmowy, obejmując wymiany, w których student się myli, nalega lub wywiera nacisk.
+Trening nie czyni modelu bezpiecznym w długiej rozmowie. SafeTutors pokazuje, że nawet wyspecjalizowane modele pedagogiczne degradują się w przedłużonym dialogu i mogą dopuszczać się szkód polegających na nadmiernym ujawnianiu odpowiedzi ([[hazra-safetutors-pedagogical-safety-2026|Hazra, 2026]]). [[pedagogical-safety|Bezpieczeństwo pedagogiczne]] trzeba mierzyć na długości rozmowy, obejmując wymiany, w których student się myli, nalega lub wywiera nacisk.
 
 ## Co zespoły trenujące rozumieją błędnie
 

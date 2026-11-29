@@ -52,7 +52,7 @@ Matumizi yanayojirudia ni matatu.
 - **Kupata vikundi vidogo ambavyo mkusanyiko unaficha.** Acquah na wenzake walibaki na wasifu watano wa ufahamu wa maadili kutoka Kamili Juu Sana (asilimia 26.1) hadi Ufahamu wa Chini wa Maadili (asilimia 4.5, ukarimu 2.06), utandazaji unaotoka kidogo zaidi ya robo ya sampuli hadi chini ya ishirini. Chen na wenzake waligundua kuwa Wakosofu Wenye Kupinga waliripoti urahisi wa juu wa matumizi unaoonekana lakini nia ya chini sana ya tabia — onyesho wazi zaidi la mkusanyiko kuwa paradoksi ya urahisi/nia haiwezi kuonekana na mfano wa kiwango cha wastani.
 - **Kupanga wasifu wa kalibresho badala ya kiwango.** Utafiti wa ujuzi wa AI wa mwalimu ulitumia LPA kwenye makubaliano kati ya [[self-report-measures|kujitangaza]] na vipimo vya lengo, ukizalisha wasifu sita: kukadiria kupita, kukadiria kupungua, ulinganifu, na kikundi cha chini/chini kilichokusanyika miongoni mwa wataalamu bila uzoefu wa awali wa [[ai-literacy|ujuzi wa AI]]. Hapa wasifu yanaeleza mtindo katika vyombo, si bendi ya alama.
 
-Wasifu kisha hutumika kama kigezo huru: taaluma ilibaini uanachama miongoni mwa wataalamu wanaojiandaa (Cramér's V = 0.532, wanafunzi wa STEM wakikusanyika katika Mapionia wa Teknolojia), na uanachama ulitabiri [[self-efficacy]], kuchoka, na [[anxiety-and-stress|wasiwasi wa AI]] mahali pengine katika fasihi.
+Wasifu kisha hutumika kama kigezo huru: taaluma ilibaini uanachama miongoni mwa wataalamu wanaojiandaa (Cramér's V = 0.532, wanafunzi wa STEM wakikusanyika katika Mapionia wa Teknolojia), na uanachama ulitabiri [[self-efficacy|uwezo binafsi]], kuchoka, na [[anxiety-and-stress|wasiwasi wa AI]] mahali pengine katika fasihi.
 
 ## Kuchagua idadi ya wasifu
 

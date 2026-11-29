@@ -36,7 +36,7 @@ connected_articles: [munoz-misconduct-allegation-evidence-2026, hadra-ai-detecto
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **法律问题与风险** — 教育机构、教职员和学生因[[generative-ai|生成式 AI]]治理不善而承担的风险：一个学生仅凭检测器的分数就被错误地指控作弊，一个监控系统所观察和记录的内容超出考评所需，一条惩罚辅助工具的过度宽泛规则，或一份含糊到无法一致执行的政策。风险不是单一的法律问题，而是几个同时到来的问题——证据性的（指控究竟能否被举证）、合同与程序性的（机构是否遵守了自己的规则并给了学生公平的申辩）、平等方面的（规则是否给残障学生或非母语者学生造成负担），以及数据保护方面的（监控收集了什么、存放在哪里）。它与[[academic-integrity]]不同，后者是被执行的行为框架：本页讲的是这种执行受到质疑时会发生什么。
+> **法律问题与风险** — 教育机构、教职员和学生因[[generative-ai|生成式 AI]]治理不善而承担的风险：一个学生仅凭检测器的分数就被错误地指控作弊，一个监控系统所观察和记录的内容超出考评所需，一条惩罚辅助工具的过度宽泛规则，或一份含糊到无法一致执行的政策。风险不是单一的法律问题，而是几个同时到来的问题——证据性的（指控究竟能否被举证）、合同与程序性的（机构是否遵守了自己的规则并给了学生公平的申辩）、平等方面的（规则是否给残障学生或非母语者学生造成负担），以及数据保护方面的（监控收集了什么、存放在哪里）。它与[[academic-integrity|学术诚信]]不同，后者是被执行的行为框架：本页讲的是这种执行受到质疑时会发生什么。
 
 ## 值得思考的问题
 
@@ -60,11 +60,11 @@ connected_articles: [munoz-misconduct-allegation-evidence-2026, hadra-ai-detecto
 
 ### 隐私与监控
 
-[[harerimana-remote-proctoring-nursing-scoping-2026|Harerimana 等人（2026）]]梳理了护理考评中的[[remote-proctoring|远程监考]]，把隐私与监控列为其主要关切之一，与之并列的是对学生的影响和[[equity-in-ai-education|公平]]效应。[[automated-online-exam-proctoring-decade-review-2026]]和[[academic-dishonesty-automated-proctoring-ai-2026]]在更长的时间窗内记录了同样的[[ai-technologies|技术]]，它们提出的数据保护问题是普通问题，但带有法律后果：捕获了什么（视频、音频、击键、视线、房间扫描），保留多久，存放在哪里，谁能访问，供应商是否会继续处理，以及学生是否以完成考评为条件同意这些。在受监管的数据环境中运行的机构，在任何诉讼出现之前就承担着法定义务，而本知识库关于本地与供应商托管 AI 系统的 FERPA 与 GDPR 意识研究，展示了同样的问题如何适用于教学工具，而不仅仅是监考。
+[[harerimana-remote-proctoring-nursing-scoping-2026|Harerimana 等人（2026）]]梳理了护理考评中的[[remote-proctoring|远程监考]]，把隐私与监控列为其主要关切之一，与之并列的是对学生的影响和[[equity-in-ai-education|公平]]效应。[[automated-online-exam-proctoring-decade-review-2026|Malhotra and Chhabra (2026)]]和[[academic-dishonesty-automated-proctoring-ai-2026|Malhotra and Chhabra (2026)]]在更长的时间窗内记录了同样的[[ai-technologies|技术]]，它们提出的数据保护问题是普通问题，但带有法律后果：捕获了什么（视频、音频、击键、视线、房间扫描），保留多久，存放在哪里，谁能访问，供应商是否会继续处理，以及学生是否以完成考评为条件同意这些。在受监管的数据环境中运行的机构，在任何诉讼出现之前就承担着法定义务，而本知识库关于本地与供应商托管 AI 系统的 FERPA 与 GDPR 意识研究，展示了同样的问题如何适用于教学工具，而不仅仅是监考。
 
 ### 无障碍与残障
 
-[[wright-transcription-not-generation-2026|Wright（2026）]]论证，笼统的"使用 AI"禁令是过度包含的，因为它不区分语音转文字转录、OCR 与生成式起草，而且影响精细运动控制、字迹可辨性或打字准确性的学生历来依赖的正是这些工具——包括 Dragon NaturallySpeaking 这类独立语音转文字产品，其中一些已被停产或功能退化，由 AI 驱动的转录填补功能空缺。Wright 指出，残障、辅助技术与 AI 违规政策的交叉领域研究不足，且这种替代的规模尚未被实证测量。风险暴露的形状是直白的：一条剥夺了学生产出可辨文本之主要手段的规则，可能正需要一套便利措施程序才能存续。[[shin-ai-policies-sld-2026]]从政策一侧为特定学习障碍学生记录了同样的空缺，而本知识库关于[[assistive-technology]]和[[neurodiversity]]的工作提供了周边的术语。
+[[wright-transcription-not-generation-2026|Wright（2026）]]论证，笼统的"使用 AI"禁令是过度包含的，因为它不区分语音转文字转录、OCR 与生成式起草，而且影响精细运动控制、字迹可辨性或打字准确性的学生历来依赖的正是这些工具——包括 Dragon NaturallySpeaking 这类独立语音转文字产品，其中一些已被停产或功能退化，由 AI 驱动的转录填补功能空缺。Wright 指出，残障、辅助技术与 AI 违规政策的交叉领域研究不足，且这种替代的规模尚未被实证测量。风险暴露的形状是直白的：一条剥夺了学生产出可辨文本之主要手段的规则，可能正需要一套便利措施程序才能存续。[[shin-ai-policies-sld-2026|Shin (2026)]]从政策一侧为特定学习障碍学生记录了同样的空缺，而本知识库关于[[assistive-technology|辅助技术]]和[[neurodiversity|神经多样性]]的工作提供了周边的术语。
 
 ### 语言公平与支持—替代边界
 
@@ -72,9 +72,9 @@ connected_articles: [munoz-misconduct-allegation-evidence-2026, hadra-ai-detecto
 
 ### 规则不清、执法不一
 
-[[gutowski-hurley-genai-policy-legal-education-2025|Gutowski 和 Hurley（2025）]]把清晰视为可辩护执法的前提而非礼节，并报告说法学院的政策从全面的[[governance]]到没有任何明文政策不一而足，多数留给个别教师去解释和适用规则。[[qian-governing-genai-higher-ed-policy-2026|Qian（2026）]]在美国各大学发现同样的差异，支持生态系统的差异也同样大，[[crompton-governing-genai-higher-ed-delphi-2026]]报告了专家关于治理碎片化的共识。一个学生因无人能精确陈述的规则而受处分，这首先是一场关于程序与公平的争议，其次才是一场关于 AI 的争议，[[sharma-judgment-visible-genai-assessment-2026|Sharma（2026）]]论证补救办法是让判断与责任变得可见的[[assessment|考评设计]]，而不是推断它们的监控。[[watson-rainie-ai-challenge-faculty-survey-2026|Watson 和 Rainie（2026）]]对 1,057 名美国教师的调查从另一个方向显示了同样的不一致：87% 的受访者自己撰写作业层面的规则，而只有 48% 的人说所在机构有成文指南、35% 的人说所在院系有，因此同一机构内的学生面对的是由个人撰写的政策拼凑物。这些文件背后的结构性回应很薄弱——55% 的案例中有任务组或监督小组，但只有 13% 把[[ai-literacy|AI 素养]]采纳为通识教育成果——这在法律上要紧，因为执行一条机构从未采纳的规则是难以辩护的。
+[[gutowski-hurley-genai-policy-legal-education-2025|Gutowski 和 Hurley（2025）]]把清晰视为可辩护执法的前提而非礼节，并报告说法学院的政策从全面的[[governance|AI 治理]]到没有任何明文政策不一而足，多数留给个别教师去解释和适用规则。[[qian-governing-genai-higher-ed-policy-2026|Qian（2026）]]在美国各大学发现同样的差异，支持生态系统的差异也同样大，[[crompton-governing-genai-higher-ed-delphi-2026|Crompton (2026)]]报告了专家关于治理碎片化的共识。一个学生因无人能精确陈述的规则而受处分，这首先是一场关于程序与公平的争议，其次才是一场关于 AI 的争议，[[sharma-judgment-visible-genai-assessment-2026|Sharma（2026）]]论证补救办法是让判断与责任变得可见的[[assessment|考评设计]]，而不是推断它们的监控。[[watson-rainie-ai-challenge-faculty-survey-2026|Watson 和 Rainie（2026）]]对 1,057 名美国教师的调查从另一个方向显示了同样的不一致：87% 的受访者自己撰写作业层面的规则，而只有 48% 的人说所在机构有成文指南、35% 的人说所在院系有，因此同一机构内的学生面对的是由个人撰写的政策拼凑物。这些文件背后的结构性回应很薄弱——55% 的案例中有任务组或监督小组，但只有 13% 把[[ai-literacy|AI 素养]]采纳为通识教育成果——这在法律上要紧，因为执行一条机构从未采纳的规则是难以辩护的。
 
-[[coates-governing-academic-integrity-indicators-2025|Coates、Croucher 和 Calderon（2025）]]把弱点定位得更靠上游，在治理之中，而不在学生行为或工具质量之中。他们的学术诚信指标框架——8 个维度下的 130 个条目，从设计与开发到分析、报告、评估与改进——是写给理事会和委员会的治理问题：机构的最高理事会是否收到关于考评过程与结果的更新，关键绩效指标是否覆盖考评质量，入职与新生教育是否包含学术诚信，以及是否存在转介合同代写案件的简单渠道。他们的改革计划针对治理架构、担任治理角色的人，以及支持考评的技术和资源，并论证这种发展若无来自[[regulation]]、[[benchmark|基准]]和跨机构竞争的外部推动则不太可能兑现。对法律风险的含义是：可辩护的立场建立在对自身实践的知悉与记录之上——这正是机构在裁定受到质疑时所需要的同样信息。
+[[coates-governing-academic-integrity-indicators-2025|Coates、Croucher 和 Calderon（2025）]]把弱点定位得更靠上游，在治理之中，而不在学生行为或工具质量之中。他们的学术诚信指标框架——8 个维度下的 130 个条目，从设计与开发到分析、报告、评估与改进——是写给理事会和委员会的治理问题：机构的最高理事会是否收到关于考评过程与结果的更新，关键绩效指标是否覆盖考评质量，入职与新生教育是否包含学术诚信，以及是否存在转介合同代写案件的简单渠道。他们的改革计划针对治理架构、担任治理角色的人，以及支持考评的技术和资源，并论证这种发展若无来自[[regulation|教育中的人工智能监管]]、[[benchmark|基准]]和跨机构竞争的外部推动则不太可能兑现。对法律风险的含义是：可辩护的立场建立在对自身实践的知悉与记录之上——这正是机构在裁定受到质疑时所需要的同样信息。
 
 ### 攻击自动化评分器
 

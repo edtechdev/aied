@@ -48,7 +48,7 @@ connected_articles: [ai-adult-learning-guidelines-dis2026, ai-guided-learning-au
 
 ## روابط
 
-زندگی بھر سیکھنا [[adult-learning]] اور [[professional-training]] (اِس کے بنیادی سیاق)، [[personalized-learning]] اور [[adaptive-learning]] (وہ AI میکانیات جو اِسے سہارا دیتی ہیں)، [[self-regulated-learning]] اور [[metacognition]] (شامل سیکھنے والے کے عمل)، اور [[equity-in-ai-education]] (پوری زندگی میں رسائی) سے جڑتا ہے۔ یہ [[educational-development]] سے بھی ملتا ہے جب معلمین خود زندگی بھر سیکھنے والے ہوں۔
+زندگی بھر سیکھنا [[adult-learning|بالغ طلبہ]] اور [[professional-training|کام کی جگہ پر سیکھنا]] (اِس کے بنیادی سیاق)، [[personalized-learning|ذاتی نوعیت کی سیکھنا]] اور [[adaptive-learning|انطباقی سیکھنا]] (وہ AI میکانیات جو اِسے سہارا دیتی ہیں)، [[self-regulated-learning|خود ضابطگی والی سیکھنا]] اور [[metacognition|میٹا کوگنیشن]] (شامل سیکھنے والے کے عمل)، اور [[equity-in-ai-education|مساوات]] (پوری زندگی میں رسائی) سے جڑتا ہے۔ یہ [[educational-development|تعلیمی ترقی]] سے بھی ملتا ہے جب معلمین خود زندگی بھر سیکھنے والے ہوں۔
 
 ## عمل کے لیے مضمرات
 

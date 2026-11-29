@@ -27,6 +27,8 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [limitations-in-aied-research, learning-design, ai-ed-evaluation, educational-measurement, assessment-validity, self-report-measures, learning-gains, differential-effects-across-learner-groups, research-methods-aied, ai-assisted-educational-research, meta-analysis-systematic-review, quantitative-research, benchmark, rct, intelligent-tutoring, cognitive-offloading, ai-use-disclosure, theory-development-aied]
 connected_articles: [oneill-presumed-effective-meta-analysis-2026, bartos-ai-learning-meta-meta-analysis-2026, weidlich-chatgpt-effect-search-cause-2025, ai-supported-instruction-stem-meta-analysis-2026, know-when-to-trust-ai-scoring-reliability-2026, verification-quality-reliance-calibration-genai-2026, citation-errors-hallucinations-computing-education-2026, stanford-evidence-base-ai-k12-2026, ai-tutoring-micro-rct-gcse-science-2026, chick-faculty-development-ethical-ai-2026, ai-tutoring-quality-k12-methodologies-2026, ai-assisted-assessment-instruction-higher-ed-2026, instruction-partners-ai-in-action-learning-tour-2026, ai-higher-ed-service-delivery-systematic-review-2026]
+connected_videos: [applying-aied-research]
+connected_podcasts: [performance-illusion]
 ---
 
 *Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*
@@ -50,9 +52,9 @@ To vaner gør forskellen, og ingen af dem kræver forskningsuddannelse.
 
 **Læs de to afsnit, der er skrevet til dig, først.** Hver artikelside her har nu et afsnit **Hvad dette betyder for praksis** — som regel tre til fem konkrete handlinger udledt af det pågældende studium — og de fleste har et afsnit **Begrænsninger**, der angiver, hvad studiet ikke kan understøtte. Læs dem før studiets fund, ikke efter. Praksisafsnittet fortæller, hvad studiet er godt for; begrænsningsafsnittet fortæller, hvor det stopper. Hvis praksisafsnittet mangler eller er vagt, skal du behandle siden som ufærdig snarere end som evidens.
 
-**Vurdér påstanden, ikke påstandens sikkerhed.** Påstande om [[ai-education|AI i uddannelse]] er som regel præcise om *noget* og misvisende om det, du bekymrer dig om, fordi et studium og dit klasserum adskiller sig på fire punkter: hvad der blev sammenlignet med, hvad der blev målt, hvem der deltog, og hvilken version af værktøjet der blev brugt. Resten af denne side giver dig kontrollerne i klart sprog og derefter evidensen bag hver af dem til læsere, der ønsker den.
+**Vurdér påstanden, ikke påstandens sikkerhed.** Påstande om [[ai-education|AI]] er som regel præcise om *noget* og misvisende om det, du bekymrer dig om, fordi et studium og dit klasserum adskiller sig på fire punkter: hvad der blev sammenlignet med, hvad der blev målt, hvem der deltog, og hvilken version af værktøjet der blev brugt. Resten af denne side giver dig kontrollerne i klart sprog og derefter evidensen bag hver af dem til læsere, der ønsker den.
 
-Det følgende er heller ikke en erstatning for naboerne. [[research-methods-aied|Forskningsmetoder i AI i uddannelse]] dækker, hvordan designs bygges, [[limitations-in-aied-research|Begrænsninger i AIEd-forskning]] katalogiserer litteraturens tilbagevendende svagheder, [[ai-ed-evaluation|AIEd-evaluering]] dækker, hvordan systemer og output evalueres, og [[differential-effects-across-learner-groups|Forskelle i effekter på tværs af elevgrupper]] dækker, hvem et fund omfatter og ikke omfatter.
+Det følgende er heller ikke en erstatning for naboerne. [[research-methods-aied|Forskningsmetoder i AI i uddannelse]] dækker, hvordan designs bygges, [[limitations-in-aied-research|Begrænsninger]] katalogiserer litteraturens tilbagevendende svagheder, [[ai-ed-evaluation|AIEd-evaluering]] dækker, hvordan systemer og output evalueres, og [[differential-effects-across-learner-groups|Forskelle i effekter på tværs af elevgrupper]] dækker, hvem et fund omfatter og ikke omfatter.
 
 ## Fire spørgsmål, der afgør de fleste påstande
 
@@ -139,7 +141,7 @@ Kontrollerne ovenfor er ikke folkevisdom; de kommer fra dokumenterede svigt i de
 
 **Benchmark-mål flytter sig**, så et resultat, som et system mætter eller fejler i dag, kan vende med næste udgivelse; mætnings- og kontaminationskontroller hører ved siden af enhver benchmark-baseret påstand.
 
-**At læse denne litteratur sammen med dens egne kritikere er normal praksis her.** Rapporteringschecklisterne for forfattere og bedømmere findes i [[reporting-interpreting-aied-research|FAQ'en om rapportering og fortolkning af AI-forskning]], og vurderingsvanerne på denne side parrer sig med [[theory-development-aied|Teoriudvikling i AI i uddannelse]], når en påstand er teoretisk snarere end empirisk.
+**At læse denne litteratur sammen med dens egne kritikere er normal praksis her.** Rapporteringschecklisterne for forfattere og bedømmere findes i [[reporting-interpreting-aied-research|FAQ'en om rapportering og fortolkning af AI-forskning]], og vurderingsvanerne på denne side parrer sig med [[theory-development-aied|Teoriudvikling]], når en påstand er teoretisk snarere end empirisk.
 
 ## En kort checkliste
 

@@ -162,7 +162,7 @@ AIED는 유난히 어려운 재현성 문제를 안고 있습니다. 연구들�
 
 종합 문헌 자체가 하나의 격차입니다. [[oneill-presumed-effective-meta-analysis-2026|O'Neill(2026)의 포렌식 감사]]는 영향력이 큰 [[meta-analysis-systematic-review|메타분석]] 14편을 검토해 어느 것도 자기 주장의 타당한 근거를 제공하지 못했음을 발견했습니다. 일관된 구성개념이 없었습니다. 도구를 하나의 중재로 취급하고 다차원 성과를 통합했습니다. 출판 편향은 14편 모두에서 타당하지 않게 평가되었습니다. 보고된 I²는 이를 보고한 모든 분석에서 77.2%에서 94.4%에 이르렀고, 13편 중 12편이 80%를 넘었습니다. 무작위로 검증된 일차 연구의 61%가 타당도 우려를 안고 있었습니다. 그 14개 분석은 약 16개월 동안 2,000건이 넘는 인용을 모았고, 철회된 메타분석 하나는 철회 이후 인용 논문의 60%에서 그 사실을 밝히지 않은 채 권위 있는 것으로 인용되었습니다. "AI 교육"의 큰 효과를 내세웠지만 실제로는 학생들에게 AI에 대해 가르친 것을 측정한 또 다른 감사 대상 메타분석을 인용한 14편 가운데, 적절하게 인용한 것은 2편뿐이었고, 8편은 AI 통합이 학습을 개선한다는 증거로 읽었으며, 4편은 다른 방식으로 틀렸습니다. 이 감사는 학술지에 메타분석의 완전한 데이터 투명성(검색 프로토콜, 코딩된 연구 특성, 추출된 통계, 분석 코드)을 요구하고, 편집자에게 출판 실적을 검토 역량의 증거로 취급하지 말 것을 요구하며, 철회가 논문이 발견되거나 내보내지거나 인용되는 모든 곳에서 보이도록 요구합니다. 재현성은 개별 연구만이 아니라 종합 사슬 전체를 포괄합니다.
 
-교실 수준의 버전을 원하는 교수자는 [[evaluating-ai-interventions-methods]]를 따를 수 있습니다.
+교실 수준의 버전을 원하는 교수자는 [[evaluating-ai-interventions-methods|교수자가 AI 관련 개입을 평가하는 데 사용할 수 있는 측정과 연구 방법은 무엇입니까?]]를 따를 수 있습니다.
 
 ## 연구자와 교수자가 이것에 대해 잘못 아는 것
 
@@ -202,4 +202,4 @@ AIED는 유난히 어려운 재현성 문제를 안고 있습니다. 연구들�
 
 ## 다음으로 갈 곳
 
-[[reporting-interpreting-aied-research]]는 이 페이지의 보고 대응편이고, [[research-methods-aied|AI 교육의 연구 방법]]은 각 격차 뒤에 있는 설계 선택을 다룹니다. [[evaluating-ai-interventions-methods]]는 측정과 비교 설계를 다루고, [[checking-whether-educational-ai-works]]는 효과 질문의 짧은 버전이며, [[does-ai-help-students-learn|AI가 학생 학습에 도움이 되는가]]은 지속적 학습에 관해 알려진 것을 모읍니다. [[theory-development-aied]]와 [[equity-ethics-pedagogical-safety-research]]는 이론과 형평성의 줄기를 더 밀고 나갑니다.
+[[reporting-interpreting-aied-research|교육에서 AI 연구를 보고하고 해석하는 모범 사례는 무엇입니까?]]는 이 페이지의 보고 대응편이고, [[research-methods-aied|AI 교육의 연구 방법]]은 각 격차 뒤에 있는 설계 선택을 다룹니다. [[evaluating-ai-interventions-methods|교수자가 AI 관련 개입을 평가하는 데 사용할 수 있는 측정과 연구 방법은 무엇입니까?]]는 측정과 비교 설계를 다루고, [[checking-whether-educational-ai-works|교육 aI가 올바르게 작동하고 있는지를, 점수만 잘 받는 것이 아니라, 어떻게 알 수 있을까요?]]는 효과 질문의 짧은 버전이며, [[does-ai-help-students-learn|AI가 학생 학습에 도움이 되는가]]은 지속적 학습에 관해 알려진 것을 모읍니다. [[theory-development-aied|교육에서의 인공지능의 이론 개발]]와 [[equity-ethics-pedagogical-safety-research|교육에서의 AI 연구는 형평성, 접근성, 프라이버시, 윤리, 교수법적 안전을 어떻게 통합해야 하는가?]]는 이론과 형평성의 줄기를 더 밀고 나갑니다.

@@ -2,14 +2,16 @@
 title: "Hoe kan ik AI-fraude in mijn cursus verminderen?"
 created: "2026-08-25T09:20:00-04:00"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education, top-10-findings-ai-education-instructors]
+connected_videos: [ai-misuse-to-collaboration]
+connected_podcasts: [design-dont-detect]
 weight: 88
 audience: [instructors, assessment designers]
 foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
 assessment: [assessment]
-updated: "2026-11-15T15:46:36-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 translation_of: faqs/reduce-ai-cheating
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:49:27-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -56,7 +58,6 @@ Begin met een label. De [[ai-assessment-scale-reform|AI Assessment Scale (AIAS)]
 Verander daarna het artefact. Een [[meta-analysis-systematic-review|systematische review]] van 72 studies naar generatieve AI in [[cs-education|informaticaonderwijs]] beoordeelt herontwerp als zowel haalbaar als met de grootste hefboomwerking, en noemt één beweging afzonderlijk: voeg een mondeling of anderszins proceszichtbaar element toe aan ten minste één toets met hoge inzet per cursus. Die beweging noemt de review de meest effectieve interventie in het corpus. Detectie is het dunste gebied dat de review bestrijkt, met slechts 3 studies, tegenover 60-80% van de informaticastudenten die generatief AI-gebruik in hun studie melden, doorgaans zonder expliciete toestemming van de docent, en 70% van één landelijk docentensample dat expliciet om training in AI-bestendig toetsontwerp vraagt ([[kumar-genai-computing-education-systematic-review-2026|Kumar et al., 2026]]).
 
 Een computerwetenschapscursus van drie jaar laat zien hoe ver een afgebakende openbaarmakingsworkflow het gedrag kan bewegen. [[shakil-scaffolding-genai-ethical-essay-2026|Shakil et al. (2026)]] vereisten een zelfstandige kladversie met een checklist van vier items, een AI-stap voor verfijnen in plaats van herschrijven, een openbaarmakingsformulier en een gestructureerde reflectie, waarbij een ontbrekende kladversie of formulier nul opleverde. De adoptie steeg van ongeveer twee derde van de studenten onder een vrijwillig beleid naar 93% in het jaar met de afgebakende workflow; 81% en 84% van de AI-gebruikers meldde suggesties te verwerpen of aan te passen, beoordelaars codeerden 77–81% van de inzendingen voor kritische betrokkenheid, en AI-gebruik voorspelde de essaykwaliteit niet onafhankelijk nadat eerdere schrijfvaardigheid was gecontroleerd. Dit is een ervaringsverslag over één cursus, geen gecontroleerd experiment, maar het laat zien dat het integriteitswerk verschuift van detectie naar de voorwaarden waaronder studenten openbaar maken en herzien.
-
 
 Het menu, ruwweg in de volgorde waarin elke optie een grote klas overleeft.
 
@@ -144,7 +145,7 @@ Een aankruisvakje is een verklaring. Een aankruisvakje legt vast dat een student
 
 ## Wat er op u afkomt
 
-**“Ik heb geen tijd om deze periode een cursus opnieuw te ontwerpen.”** Ontwerp de cursus niet opnieuw. Ontwerp één opdracht opnieuw: één stap zonder hulp, één rubriekregel met punten. Dat is een wijziging van twee uur, en het is de wijziging die de review van 72 studies afzonderlijk noemt.
+**“Ik heb geen tijd om deze periode een cursus opnieuw te ontwerpen.”** Ontwerp de cursus niet opnieuw. Ontwerp één opdracht opnieuw: één stap zonder hulp, één [[rubrics|rubriekregel]] met punten. Dat is een wijziging van twee uur, en het is de wijziging die de review van 72 studies afzonderlijk noemt.
 
 **“Mondelinge verdedigingen zijn onmogelijk met 300 studenten.”** Voer er dan geen 300 uit. Geef het onderdeel met gesloten boek meer gewicht, eis procesartefacten, en neem steekproefsgewijs mondelinge controles af bij de inzendingen die niet passen bij eerder werk. Driehonderd studenten hebben geen 300 gesprekken nodig om de afweging te veranderen.
 

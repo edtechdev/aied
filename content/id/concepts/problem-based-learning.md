@@ -31,7 +31,7 @@ connected_faqs: [ai-help-hurt-collaborative-learning]
 
 - Dalam pembelajaran berbasis masalah, *masalah* adalah penggerak [[curriculum-design|kurikulum]]—bukan ilustrasi dari konten yang diajarkan di tempat lain. Dapatkah Anda mengingat suatu saat ketika Anda mempelajari sesuatu secara mendalam karena Anda lebih dulu memecahkan masalah nyata?
 - Halaman ini berargumen bahwa ciri-ciri PBL (inkuiri yang digerakkan masalah, kolaborasi, fasilitasi, refleksi) justru merupakan kondisi di mana AI menjadi mitra yang produktif alih-alih jalan pintas. Mengapa demikian?
-- AI memutus kaitan antara artefak yang dikumpulkan dan usaha yang menghasilkannya—masalah 'artefak-sebagai-proksi'. Bagaimana menilai proses alih-alih hanya produk dapat membantu, dan apa yang membuat penilaian proses [[assessment]] sulit?
+- AI memutus kaitan antara artefak yang dikumpulkan dan usaha yang menghasilkannya—masalah 'artefak-sebagai-proksi'. Bagaimana menilai proses alih-alih hanya produk dapat membantu, dan apa yang membuat penilaian proses [[assessment|penilaian]] sulit?
 - PBL berawal dari pendidikan kedokteran sebagian karena kompetensi profesional menuntut pertimbangan adaptif, bukan eksekusi rutin. Apa perbedaan keduanya, dan bagaimana AI mengubah yang mana yang kita latih?
 - Jika AI kini dapat membuat 'masalah jahat' dan kasus dunia nyata yang kompleks dapat diakses oleh lebih banyak siswa, apa yang mungkin hilang ketika tantangan menjadi lebih mudah dijangkau?
 - Di mana AI dalam lingkungan PBL harus menarik garis antara memberikan masalah, petunjuk, atau jawaban? Apa yang menentukan mana yang merupakan langkah tepat pada setiap saat?

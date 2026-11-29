@@ -29,7 +29,7 @@ connected_articles: [history-aware-student-simulation, q-learning-lab-rl-teachin
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
 
-> **تعلّم التعزيز** يُدرّب مُعلّمي الذكاء الاصطناعي والعوامل عبر إشارات المكافأة: فـ[[special-r1-rl-special-education]] و[[singh-eduqwen-pedagogical-rl-2026]] و[[pedagogical-safety-rl]] و[[ai-coaching-rl-skill-development]] توائم تعلّم التعزيز مع الأهداف [[pedagogy|التربوية]]، بما في ذلك السلامة ونقل المهارة ([[intelligent-tutoring|التعليم الذكي]]، [[agentic-ai|الذكاء الاصطناعي العاملية]]).
+> **تعلّم التعزيز** يُدرّب مُعلّمي الذكاء الاصطناعي والعوامل عبر إشارات المكافأة: فـ[[special-r1-rl-special-education|Lee (2026)]] و[[singh-eduqwen-pedagogical-rl-2026|Singh (2026)]] و[[pedagogical-safety-rl|Olukolaa and Rahimi (2026)]] و[[ai-coaching-rl-skill-development|Wang (2026)]] توائم تعلّم التعزيز مع الأهداف [[pedagogy|التربوية]]، بما في ذلك السلامة ونقل المهارة ([[intelligent-tutoring|التعليم الذكي]]، [[agentic-ai|الذكاء الاصطناعي العاملية]]).
 
 ## أسئلة للتأمل
 
@@ -47,11 +47,11 @@ connected_articles: [history-aware-student-simulation, q-learning-lab-rl-teachin
 
 ## التطبيقات الموثّقة في قاعدة المعارف
 
-- **تعلّم تعزيز متوائم تربويًا.** يستخدم [[singh-eduqwen-pedagogical-rl-2026|EduQwen]] خط أنابيب RL-SFT-RL لتدريب نموذج *يُوجّه* لا يُجيب، موائمًا المكافأة مع الأهداف التربوية؛ ويطبّق [[special-r1-rl-special-education]] تعلّم التعزيز على تصميم المُعلّمين من أجل [[special-education|تعليم ذوي الاحتياجات الخاصة]].
+- **تعلّم تعزيز متوائم تربويًا.** يستخدم [[singh-eduqwen-pedagogical-rl-2026|EduQwen]] خط أنابيب RL-SFT-RL لتدريب نموذج *يُوجّه* لا يُجيب، موائمًا المكافأة مع الأهداف التربوية؛ ويطبّق [[special-r1-rl-special-education|Lee (2026)]] تعلّم التعزيز على تصميم المُعلّمين من أجل [[special-education|تعليم ذوي الاحتياجات الخاصة]].
 - **تعلّم التعزيز يتفوق على الضبط الدقيق المُشرف على اتباع التعليم التربوي.** وجد تدريب LearnLM أن تعلّم التعزيز القائم على التفضيل كان أكثره فعاليةً بأهمية إحصائية من الضبط الدقيق المُشرف وحده، لأن أحكام التفضيل تلتقط التمييزات المعتمدة على السياق عبر المحادثات الطويلة التي تتعامل بيانات التدريب المُعلَّمة بالتعليم معها جزئيًا فقط ([[learnlm-improving-gemini-learning|LearnLM Team (2025)]]).
-- **السلامة ونقل المهارة.** يُدمج [[pedagogical-safety-rl]] قيود السلامة في التعليم القائم على تعلّم التعزيز بحيث لا تأتي تعظيم المكافأة على حساب رفاهة المتعلّم؛ ويُظهر [[ai-coaching-rl-skill-development]] إرشادًا مدفوعًا بتعلّم التعزيز يدعم تطوير المهارة الحقيقي ونقلها.
+- **السلامة ونقل المهارة.** يُدمج [[pedagogical-safety-rl|Olukolaa and Rahimi (2026)]] قيود السلامة في التعليم القائم على تعلّم التعزيز بحيث لا تأتي تعظيم المكافأة على حساب رفاهة المتعلّم؛ ويُظهر [[ai-coaching-rl-skill-development|Wang (2026)]] إرشادًا مدفوعًا بتعلّم التعزيز يدعم تطوير المهارة الحقيقي ونقلها.
 - **ما تُغفله مكافأة يُشكّل من يستفيد.** وجد [[adaptive-scaffolding-cognitive-engagement-its|Tithi et al. (2026)]] أن مُعلّمًا قائمًا على تعلّم التعزيز العميق مُكافئًا على درجة الاختبار وكفاءة الزمن طابق استدلال BKT في الاختبار البعدي (A = .58 لكل منهما، مقابل 65.7) لكنه أسند 4% فقط من مسائل التدريب إلى إصلاح الأمثلة الخاطئة البنّاءة وفضّل الطلاب ذوي [[prior-knowledge|المعرفة السابقة]] العالية.
-- **المحاكاة والممارسة.** يستخدم [[history-aware-student-simulation]] و[[q-learning-lab-rl-teaching]] تعلّم التعزيز و[[simulating-students|المتعلمين المحاكيين]] لتدريب وتقييم [[pedagogical-agent|العوامل التربوية]]، رابطين تعلّم التعزيز بـ[[student-modeling|نمذجة الطالب]] و[[learning-analytics|تحليلات التعلّم]].
+- **المحاكاة والممارسة.** يستخدم [[history-aware-student-simulation|Duan et al. (2026)]] و[[q-learning-lab-rl-teaching|Jueng (2026)]] تعلّم التعزيز و[[simulating-students|المتعلمين المحاكيين]] لتدريب وتقييم [[pedagogical-agent|العوامل التربوية]]، رابطين تعلّم التعزيز بـ[[student-modeling|نمذجة الطالب]] و[[learning-analytics|تحليلات التعلّم]].
 - **تعلّم تعزيز طويل الأفق ومُرجَّح بالسلامة.** يُحسّن [[residencyrl-clinical-rl-training-2026|ResidencyRL (Liévin et al., 2026)]] لقاءات سريرية كاملة من 60 دورًا — وهو أبعد بكثير من آفاق ≤12 دورة لـ[[conversational-ai|أنظمة الحوار]] المتزامنة — ورفع التدريب ضد مرضى محاكيين خصوميين بمكافأة موائمة للسلامة دقة التشخيص 7.0% وخفض معدلات تفويت العلامات التحذيرية بنحو الثلث.
 
 ## الدليل عبر المجال

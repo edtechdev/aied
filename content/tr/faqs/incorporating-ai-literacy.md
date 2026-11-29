@@ -4,6 +4,7 @@ created: "2026-10-14T23:00:00-04:00"
 updated: "2026-11-21T17:00:00-05:00"
 type: faq
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
+connected_podcasts: [friction-is-your-friend]
 weight: 86
 audience: [instructors, instructional designers]
 foundations: [ai-literacy, cognitive-offloading, learning-design]
@@ -72,7 +73,7 @@ Bir görev inşa etmeye değer örüntü, akla yatkın ama kusurlu çıktı ile 
 
 Bunu öğrettiğiniz bir yetkinlik olarak ele alın, çünkü konu bilgisiyle birlikte gelmez. Bilgisayar eğitimi sentezinde öğrenciler, YZ tarafından üretilen kodu düzeltmede geleneksel programlama [[summative-assessment|sınavı]] görevlerine kıyasla anlamlı biçimde *daha kötü* performans gösterdi. Bu, çıktıyı değerlendirme ve onarmanın genel disipliner beceriden otomatik olarak aktarılmadığının ve eğitim olmadan öğrencilerin yanlış işi fark etmeden yeniden teslim edeceğinin doğrudan kanıtıdır. Derleme bunu VIE çerçevesine (Doğrulama, Uygulama, Hakkaniyet) katıyor ve eleştirel etkileşimin öğrenci işinin notlandırılan, gözlenebilir bir bileşeni olması gerektiğini savunuyor; ona "derlemdeki her etkili müdahaleyi birbirine bağlayan ortak mekanizma" diyor.
 
-Pratik hali: yakalamalarını beklediğiniz hata için bir rubrik satırı, onarım için bir, gerekçe için bir. Eleştiri puan taşımıyorsa kapıdan çıkarken üç cümleye indirgenir.
+Pratik hali: yakalamalarını beklediğiniz hata için bir [[rubrics|rubrik]] satırı, onarım için bir, gerekçe için bir. Eleştiri puan taşımıyorsa kapıdan çıkarken üç cümleye indirgenir.
 
 ## Alanınıza özgü kılın ve tekrarlayın
 
@@ -164,4 +165,4 @@ Güven, kullanılabilir bir vekildir. Bu literatürde öz bildirim ile performan
 
 ## Bundan sonra nereye
 
-[[ai-literacy-evidence|Yükseköğretimde YZ okuryazarlığı müdahalelerine ilişkin kanıt ne diyor?]] bu temelin ne kadar güçlü olduğunun ve nerede inceldiğinin dürüst değerlendirmesidir. [[how-ai-impacts-students]] öğrenci tarafını, [[verify-ai-output]] öğrencilerin ihtiyaç duyduğu doğrulama alışkanlığını ele alır; dersi değil ölçümü kuruyorsanız gideceğiniz yer [[ai-literacy-assessment-misalignment]] sayfasıdır. [[cognitive-offloading]], önce-taahhüt kuralının altındaki mekanizmayı açıklar.
+[[ai-literacy-evidence|Yükseköğretimde YZ okuryazarlığı müdahalelerine ilişkin kanıt ne diyor?]] bu temelin ne kadar güçlü olduğunun ve nerede inceldiğinin dürüst değerlendirmesidir. [[how-ai-impacts-students|YZ öğrencileri nasıl etkiliyor?]] öğrenci tarafını, [[verify-ai-output|öğrencilere YZ çıktısını nasıl doğrulamayı öğretebilirim?]] öğrencilerin ihtiyaç duyduğu doğrulama alışkanlığını ele alır; dersi değil ölçümü kuruyorsanız gideceğiniz yer [[ai-literacy-assessment-misalignment|Zhang (2026)]] sayfasıdır. [[cognitive-offloading|Bilişsel yükü dışarı aktarma]], önce-taahhüt kuralının altındaki mekanizmayı açıklar.

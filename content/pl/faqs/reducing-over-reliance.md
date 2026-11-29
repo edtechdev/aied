@@ -2,6 +2,7 @@
 title: "Jak powstrzymać studentów przed nadmiernym poleganiem na SI"
 created: "2026-09-16T15:58:20-04:00"
 connected_faqs: [study-with-ai, verify-ai-output, asynchronous-online-courses-ai, ai-disabled-neurodivergent-learners]
+connected_podcasts: [design-dont-detect]
 weight: 80
 type: faq
 foundations: [cognitive-offloading, reducing-ai-misuse]
@@ -11,9 +12,9 @@ ethics: [trust-calibration]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers]
 level: [higher ed, secondary, k 12]
-updated: "2026-11-15T15:48:37-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 translation_of: faqs/reducing-over-reliance
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-27T18:15:00-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -125,6 +126,16 @@ Informacja zwrotna dotycząca utrwalonego przekonania działa przed rozpoczęcie
 
 Brzmienie pytania liczy się mniej niż jego miejsce. Przed blokiem warto zapytać, co według studenta będzie trudne i dlaczego. W trakcie zapytać, na którym kroku utknął i czego już próbował. Refleksja na koniec projektu w większości zapisuje to, co się stało, i dlatego zmienia tak niewiele. Warto trzymać prognozę na tej samej stronie co pracę, aby porównanie na końcu nie wymagało szukania w dokumentacji.
 
+## Czy studenci potrafią to rozpoznać?
+
+Tak, z zastrzeżeniem, które ma znaczenie dla planowania. Studenci potrafią nauczyć się zauważać, kiedy narzędzie myśli za nich, ale ta umiejętność bierze się z praktyki oceniania wyniku wobec standardu, a nie z częstszego używania narzędzia. Student, któremu nigdy nie dano kryteriów dobrej odpowiedzi, nie ma z czym porównać odpowiedzi modelu. [[yu-verification-without-criteria-2026|Yu i in. (2026)]] nazywają ten wynik weryfikacją bez kryteriów.
+
+Ich przegląd 65 badań znalazł monitorowanie i ocenianie w niemal każdym badaniu i ani jednego, które uczyłoby uczących się kryteriów, według których należy oceniać wynik SI. Interwencje skłaniały do pauz i wyjaśnień, co może wytworzyć pozór refleksji bez standardu, wobec którego można ją prowadzić. Praktyczny wniosek jest taki, by podać kryteria przed pierwszym zapytaniem, a potem poprosić studenta o zastosowanie ich do wyniku.
+
+Dowody na skuteczność szkolenia są obiecujące i pośrednie. [[ai-literacy-evidence|Interwencje w zakresie kompetencji cyfrowych wobec SI]] dają większe zyski, gdy są osadzone w zadaniu dziedzinowym i przeprowadzane więcej niż raz, a kontinuum pięciu etapów opiera się na praktyce, a nie na walidacji. [[suazo-cognitive-offloading-critical-autonomy-review-2026|Suazo i in. (2026)]] stwierdzili, że dydaktyka i projekt oceniania pośredniczą w wyniku bardziej niż technologia. Żadne z przywołanych badań nie sprawdza, czy studenci przenoszą to rozpoznanie w zadanie bez wsparcia kilka tygodni później. Traktuj to jako nauczalną rutynę z mierzalnym zakładem: jedno zdanie kryteriów przed zapytaniem, jedno sprawdzenie po wyniku i jedno porównanie bez wsparcia, żeby zobaczyć, czy luka się zmniejsza.
+
+Wersja tej rutyny dla studentów jest w [[study-with-ai]].
+
 ## Spodziewać się, że ryzyko się skupia
 
 [[lodge-loble-cognitive-offloading-2026|Lodge i Loble (2026)]] lokują ryzyko w wiedzy uprzedniej i samoregulacji, nazywając to **metapoznawczą [[equity-in-ai-education|luką równościową]]**: dobre korzystanie z SI wymaga zasobów, których początkujący nie mają, więc studenci najbardziej potrzebujący ćwiczenia najczęściej delegują samo uczenie się. Podają, że 80% australijskich uczniów już korzysta z SI i że robi to dwie trzecie nauczycieli wczesnych klas szkoły średniej (OECD 2025).
@@ -169,7 +180,7 @@ Zostaje rozsądny zakład, zawarty tanio. Zmienić jedno zadanie, zachować pomi
 
 **„Czy słabsi studenci nie obleją sprawdzianu bez pomocy?”** Czasem obleją, a ten wynik jest informacją, nie wyrokiem. Sprawdzian bez narzędzia, który oblewa znaczna część grupy, mówi, że wykonanie trzymało się na ćwiczeniu, i to jest właśnie rzecz, którą trzeba było wiedzieć. Potraktować go jako dowód, douczyć to, co ujawnił, i zaproponować drugą próbę na równoległym zadaniu. Żadne badanie w tym korpusie nie sprawdza, czy douczenie po nieudanym sprawdzianie bez pomocy odzyskuje uczenie się, więc ta część należy do osądu zawodowego.
 
-**„Część moich studentów używa SI jako uczciwego rusztowania. Czy trzeba im tego zabronić?”** Nie. Student, który czyta podpowiedź, próbuje kroku i sprawdza wynik, wykonuje odciążanie duplikujące, które przetrwa odebranie narzędzia. Potrzebne jest zadanie, które utrzymuje takie użycie dostępnym, a wersję wykonawczą czyni mniej opłacalną; zależy to od tego, co zadanie zbiera i za co płaci rubryka.
+**„Część moich studentów używa SI jako uczciwego rusztowania. Czy trzeba im tego zabronić?”** Nie. Student, który czyta podpowiedź, próbuje kroku i sprawdza wynik, wykonuje odciążanie duplikujące, które przetrwa odebranie narzędzia. Potrzebne jest zadanie, które utrzymuje takie użycie dostępnym, a wersję wykonawczą czyni mniej opłacalną; zależy to od tego, co zadanie zbiera i za co płaci [[rubrics|rubryka]].
 
 **„Dowody są cienkie, więc po co cokolwiek zmieniać?”** Są cienkie w konkretnych miejscach, które wskazują powyższe ograniczenia. Spójny w tych badaniach jest kierunek: umiejscowienie, widoczne sprawdzanie i pomiar bez wsparcia. Jedno zmienione zadanie z zachowanym wynikiem bez pomocy to zakład wystarczająco mały, by go podjąć na tej podstawie.
 

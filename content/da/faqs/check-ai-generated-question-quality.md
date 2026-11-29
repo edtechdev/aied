@@ -24,7 +24,7 @@ ai_assist:
 
 *Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*
 
-Du beder om tyve spørgsmål ud fra dine forelæsningsnoter. De kommer tilbage med facitlister, forklaringer, sværhedsgrader og Bloom-taksonomiske kategorier i et formateret dokument, der ser færdigt ud. Dit navn er ved at komme på det.
+Du beder om tyve spørgsmål ud fra dine forelæsningsnoter. De kommer tilbage med facitlister, forklaringer, sværhedsgrader og [[bloom-taxonomy|Bloom-taksonomiske]] kategorier i et formateret dokument, der ser færdigt ud. Dit navn er ved at komme på det.
 
 Her er det korte svar: genererede spørgsmål er kandidater, ikke en bedømmelse. Løs hvert enkelt selv, tjek hvad opgaven faktisk kræver, at en studerende gør, og find ud af, hvordan studerende reagerer på den, før den tæller. I de to største undersøgelser er det interessante signal ikke, at generering virker, men hvor den svigter. Iterativ generering inde i en kursusspecifik arbejdsgang producerede brugbare multiple-choice-eksamener på tværs af 71 universitetsklasser ([[assessing-quality-ai-generated-exams-field-2025|Isley et al., 2025]]). I en datavidenskabelig revision af 311 udrullede spørgsmål fulgte modellens sværhedsgrader næsten perfekt de Bloom-niveauer, den selv havde genereret samtidig med dem (Spearman ρ = 0,90), mens de fulgte det, studerende faktisk scorede, med ρ = 0,06 ([[student-llm-use-ai-question-difficulty-data-science-2026|An og Wang, 2026]]). Etiketten var en beskrivelse af prompten, ikke en måling af opgaven.
 
@@ -60,7 +60,7 @@ Tjek derefter alignment: giver besvarelsen evidens for det tilsigtede læringsm�
 
 Læs formuleringen, som en studerende ville. Er den nødvendige information til stede, og er tvetydighed uden forbindelse til dit konstrukt fjernet?
 
-Se på svarmulighederne og scoringsreglerne sammen. Er distraktorerne plausible og forskellige fra hinanden og fra facit, og anerkender facit legitime alternative svar, som din rubrik ville give credit for?
+Se på svarmulighederne og scoringsreglerne sammen. Er distraktorerne plausible og forskellige fra hinanden og fra facit, og anerkender facit legitime alternative svar, som [[rubrics|din rubrik]] ville give credit for?
 
 Spørg til sidst, hvem opgaven udelukker. Læsebyrde, kulturel kontekst, visuelle elementer og formatering kan pålægge krav uden forbindelse til læringsmålet. For en flersproget studerende eller en studerende med handicap måler en opgave, der belønner hurtig læsning, noget, du ikke havde til hensigt, og [[differential-effects-across-learner-groups|undergruppepræstation]] er der, hvor det viser sig.
 
@@ -93,7 +93,6 @@ I et introduktionskursus i sociologi kan læringsmålet være at skelne en struk
 Underviseren tjekker, at scenariet reelt understøtter facit, at ingen to svarmuligheder udtrykker den samme idé, og at besvarelsen ikke afhænger af terminologi, som kurset aldrig har introduceret. Et opfølgningsspørgsmål på én linje, »hvilken detalje understøtter dit valg?«, frembringer den ræsonneren, som den valgte mulighed skjuler. Tilpasningen er utestet som opgaveformat, og dens værdi er snævrere: gennemgangsspørgsmålene ovenfor kan besvares, før en opgave administreres, og et dårligt facit kan repareres, før de studerende ser det.
 
 Når studerende signalerer utilfredshed i stor skala, har signalet struktur. I en analyse af 5.214.211 sessioner med øvespørgsmål præsenteret i en lærebogsplatform kom tommel ned på 2,00 pr. 1.000 sessioner mod 3,31 tommel op, og kun 22.844 af 809.848 spørgsmål fik nogensinde en vurdering ([[johnson-student-ratings-automatically-generated-questions-2025|Johnson et al., 2025]]). Mønstret i stemmerne var ikke tilfældigt: spørgsmål, der krævede adverbielle svar, fik 5,23 tommel ned pr. 1.000 mod 1,76 for adjektiviske svar, og sætningsvigtighed (odds ratio 2,38) og lighed mellem svartekster (1,64) flyttede også vurderingen. Forfatternes kalibrerede tommelfingerregel var omkring 1,62 dislikes pr. 1.000, når begge vigtighedssignaler var til stede. Den praktiske pointe er, at studerendes vurderinger er en langsom, men reel målekanal: en platform, der fjerner gentagne gange udislikede spørgsmål, lukker loopet, og en underviser, der piloterer nogle få opgaver, får det samme signal hurtigere ved at spørge, hvilken detalje den studerende var i tvivl om.
-
 
 For studerende, der genererer deres egne øvespørgsmål, gælder den samme regel på deres niveau: forsøg opgaven, tjek forklaringen mod kursuskilder, og bring de uafklarlige tilfælde til nogen, der kender faget. [[study-with-ai|Øvelse med AI]] der træner studerende i at acceptere genererede facit ukritisk, lærer den forkerte vane.
 

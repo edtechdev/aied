@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-11-08"
     agent: hermes-agent
 connected_concepts: [information-and-media-literacy, librarians, ai-literacy, digital-divide, governance, generative-ai, higher-ed]
-connected_articles: [ayinde-ai-academic-libraries-systematic-review-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026]
+connected_articles: [kolawole-ai-library-employment-competencies-review-2026, ogungbo-ai-library-services-integrative-review-2026, ayinde-ai-academic-libraries-systematic-review-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026]
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
@@ -41,7 +41,7 @@ connected_articles: [ayinde-ai-academic-libraries-systematic-review-2026, mirza-
 
 Бібліотека — це частина освітньої системи, яка завжди займалася доступом до інформації, і саме тому ШІ приходить туди не стільки як новинка, скільки як зміна в ланцюгу постачання. У вивченні бібліотек зустрічаються дві літератури. Одна вивчає бібліотеки як впроваджувачів: що вони роблять із ШІ, що їм заважає і як робота розподілена між технічними службами, довідковою роботою, фондами, книгообігом, навчанням і розвитком персоналу. Інша вивчає бібліотеки як інфраструктуру: місце, де студенти й публіка взагалі зустрічаються з пошуком, а отже, де зсув від пошуку до синтезу відчувається першим.
 
-Предмет навмисно відрізняється від [[librarians]], яка охоплює людей та їхню професійну роль, і від [[information-and-media-literacy]], яка охоплює конструкт, якого вони навчають. У центрі уваги — інституція: її послуги, її системи, її модель персоналу та її публічне зобов’язання.
+Предмет навмисно відрізняється від [[librarians|бібліотекарі]], яка охоплює людей та їхню професійну роль, і від [[information-and-media-literacy|інформаційна]], яка охоплює конструкт, якого вони навчають. У центрі уваги — інституція: її послуги, її системи, її модель персоналу та її публічне зобов’язання.
 
 ## Як ШІ входить в операції бібліотеки
 

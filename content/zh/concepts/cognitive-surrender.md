@@ -27,11 +27,13 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [cognitive-offloading, ai-misuse-learning-harm, critical-thinking, agency, metacognition, self-regulated-learning, ai-literacy, trust-calibration, human-in-the-loop-ai, ai-sycophancy, reducing-ai-misuse, theory-development-aied, generative-ai]
 connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-study-time-math, young-people-learning-generative-ai-rapid-review-2026, du-yuan-epistemic-dependence-2026, ai-advice-suppresses-ikt-suspension-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, genai-thoughtless-use-self-directed-learning-2026, stamatoulis-genai-use-patterns-2026, cognitive-washout-ai-skill-decay-2026, ai-overreliance-complex-adaptive-system-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, family-school-autonomy-support-genai-2026, braun-cognitive-dormancy-ai-affordances-2026, jelson-students-chatgpt-essay-writing-2026]
+connected_videos: [cognitive-offloading-vs-surrender]
+connected_podcasts: [cognitive-offloading-and-surrender]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **认知投降** —— 采纳 AI 系统的输出，而不做那套本可以让你评估它的推理。[[cognitive-offloading]]问的是学习者委派了*多少*心智工作、这种委派是否经过校准；投降问的是学习者是否根本保留了评估者的角色：答案到来、被接受，成为这个人自己的立场，而那个本可以构成[[critical-thinking|判断]]的核验步骤从未发生。这个词来自[[shaw-nave-cognitive-surrender-2026|Shaw 与 Nave（2026）的三系统理论]]，该理论把投降定位为一种不同于卸载和[[ai-misuse-learning-harm|过度依赖]]的独立失败。
+> **认知投降** —— 采纳 AI 系统的输出，而不做那套本可以让你评估它的推理。[[cognitive-offloading|认知外包]]问的是学习者委派了*多少*心智工作、这种委派是否经过校准；投降问的是学习者是否根本保留了评估者的角色：答案到来、被接受，成为这个人自己的立场，而那个本可以构成[[critical-thinking|判断]]的核验步骤从未发生。这个词来自[[shaw-nave-cognitive-surrender-2026|Shaw 与 Nave（2026）的三系统理论]]，该理论把投降定位为一种不同于卸载和[[ai-misuse-learning-harm|过度依赖]]的独立失败。
 
 ## 值得思考的问题
 
@@ -44,7 +46,7 @@ connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-s
 
 ## 引言
 
-投降是 AI 支持的学习中最常见的失败背后的那种倾向：不是把工具用得太多，而是把它的说法当真。[[cognitive-offloading]]页面承载这个较旧的构念及其证据，[[ai-misuse-learning-harm|AI 误用]]页面承载伤害清单。本页之所以存在，是因为一批独立的研究工作现在命名并测量了这两者都没能完全捕捉到的某种东西。
+投降是 AI 支持的学习中最常见的失败背后的那种倾向：不是把工具用得太多，而是把它的说法当真。[[cognitive-offloading|认知外包]]页面承载这个较旧的构念及其证据，[[ai-misuse-learning-harm|AI 误用]]页面承载伤害清单。本页之所以存在，是因为一批独立的研究工作现在命名并测量了这两者都没能完全捕捉到的某种东西。
 
 有三件事把投降区分出来。它关乎*判断*，而非努力：一个学生可以花大量时间[[prompt-engineering|提示]]、重组格式、打磨输出，却从未启用过自己的标准去判断这份输出好不好。它常常*对学习者不可见*：通常伴随努力而出现的信号 —— 犹豫、不确定、"还不知道"的感觉 —— 被流畅的文本短路了。而且它*无法仅靠练习或激励可靠地纠正*，这正是证据指向最锋利的地方。
 
@@ -54,11 +56,11 @@ connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-s
 
 | 构念 | 核心问题 | 典型伤害机制 | 在哪里被测量 |
 | --- | --- | --- | --- |
-| [[cognitive-offloading]] | 委派了多少心智工作，这经过校准吗？ | 被挤走的练习：学习者跳过了[[desirable-difficulties|有益的摩擦]]，而那原本构建技能 | 工具有/无条件下的 RT 与准确率；反应时间面板 |
+| [[cognitive-offloading|认知外包]] | 委派了多少心智工作，这经过校准吗？ | 被挤走的练习：学习者跳过了[[desirable-difficulties|有益的摩擦]]，而那原本构建技能 | 工具有/无条件下的 RT 与准确率；反应时间面板 |
 | [[ai-misuse-learning-harm|过度依赖]] | 委派是慢性的、未经校准的，而非策略性的吗？ | 技能侵蚀、动机与自我效能感丧失、素养债务 | 自评量表、日志数据、无辅助迁移任务上的表现 |
 | 认知投降 | 在答案被接受之前，学习者自身的[[evaluative-judgment|评估性判断]]是否参与？ | 未核验地接受错误输出、信心膨胀、失去作者身份 | AI 建议正确与错误的试验；推翻与核验行为 |
 
-这三者位于同一个阶梯上，而非彼此取代。卸载常常是生产性的；当它不再是策略性的时候，它变成过度依赖；投降是评估步骤缺失的那一版。这些区分既见于理论也见于实践：[[young-people-learning-generative-ai-rapid-review-2026|悉尼快速综述]]对 271 篇 PreK-12[[generative-ai|生成式 AI]]实证论文的梳理，把学生行为恰当地组织为这三类 —— 投降、卸载和[[agency]]—— 并铺展在认知、[[metacognition|元认知]]和情感三个维度上。[[du-yuan-epistemic-dependence-2026|Du 与 Yuan（2026）]]从另一侧切开了同一条边界：工具性帮助产出输出，带判断的帮助提供*用以评判输出的标准*，而只有第二种可靠地挤走了那种发展专长的活动。他们的六条标准 —— 可争议性、可恢复性、可迁移性、可追溯性、责任分散与认识多元 —— 构成一份投降诊断，而不是一份使用度量。
+这三者位于同一个阶梯上，而非彼此取代。卸载常常是生产性的；当它不再是策略性的时候，它变成过度依赖；投降是评估步骤缺失的那一版。这些区分既见于理论也见于实践：[[young-people-learning-generative-ai-rapid-review-2026|悉尼快速综述]]对 271 篇 PreK-12[[generative-ai|生成式 AI]]实证论文的梳理，把学生行为恰当地组织为这三类 —— 投降、卸载和[[agency|学习者自主性]]—— 并铺展在认知、[[metacognition|元认知]]和情感三个维度上。[[du-yuan-epistemic-dependence-2026|Du 与 Yuan（2026）]]从另一侧切开了同一条边界：工具性帮助产出输出，带判断的帮助提供*用以评判输出的标准*，而只有第二种可靠地挤走了那种发展专长的活动。他们的六条标准 —— 可争议性、可恢复性、可迁移性、可追溯性、责任分散与认识多元 —— 构成一份投降诊断，而不是一份使用度量。
 
 ## 三系统解释
 
@@ -85,8 +87,8 @@ connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-s
 
 - **人口层面的被挤走。** [[generative-ai-reduced-study-time-math|Rismanchian 等（2026）]]分析了 320 万条 ALEKS 学习交互和十年面板上 1,220 万条[[assessment|分级测试]]反应时间，以图形题作为文字题的对照。学生完成 AI 易感任务更快、得分更高，而受监考的保持项显示答对概率累计下降 25%；作者把这种模式称为人口规模上的认知投降。
 - **核验作为区分变量。** [[stamatoulis-genai-use-patterns-2026|Stamatoulis 等（2026）]]发现学生*如何*使用生成式 AI 预测[[learning-gains|表现]]，而*用多少*不预测两者：低核验式采纳 —— 不加批判地接受输出 —— 与更差的结果相关，而评估性整合与更好的结果相关。
-- **无思考的使用侵蚀了自我导向所需的资源。** [[genai-thoughtless-use-self-directed-learning-2026|Zhao 与 Gu（2026）]]直接建模了采纳而不评估：在 487 名本科生中，生成式 AI 的无思考使用与更低的[[self-directed-learning|自主学习]]相关（β = −0.42），部分经由[[motivation]]与[[self-efficacy]]的下降传导。
-- **神经与所有权的痕迹。** [[your-brain-on-chatgpt-cognitive-debt-essay-writing|认知债务的 EEG 研究]]在[[llm]]、搜索引擎和无工具三种条件下测量了[[writing-education|论文写作]]：LLM 组显示出最弱的神经连接，对自己作品的作者身份报告最低，并且难以复述自己写了什么。
+- **无思考的使用侵蚀了自我导向所需的资源。** [[genai-thoughtless-use-self-directed-learning-2026|Zhao 与 Gu（2026）]]直接建模了采纳而不评估：在 487 名本科生中，生成式 AI 的无思考使用与更低的[[self-directed-learning|自主学习]]相关（β = −0.42），部分经由[[motivation|动机]]与[[self-efficacy|自我效能]]的下降传导。
+- **神经与所有权的痕迹。** [[your-brain-on-chatgpt-cognitive-debt-essay-writing|认知债务的 EEG 研究]]在[[llm|大语言模型（LLM）]]、搜索引擎和无工具三种条件下测量了[[writing-education|论文写作]]：LLM 组显示出最弱的神经连接，对自己作品的作者身份报告最低，并且难以复述自己写了什么。
 - **投降可以不请自来。** [[ai-advice-suppresses-ikt-suspension-2026|关于判断悬置的研究]]发现，仅仅是 AI 建议的可用性就瓦解了人们说出"我不知道"的意愿（两项研究分别为 0.06 对 0.36、0.03 对 0.44），同时正确率下降、信心从约 30 升至 76。利害关系并没有恢复悬置，尽管激励通过鼓励推翻提升了准确率。第四项研究显示了完全不需要任何咨询就出现的该效应，这是自动补全或搜索摘要而非聊天提示的模式。
 - **依赖模式和自主模式只在结果上可分。** [[family-school-autonomy-support-genai-2026|Fan、Li 与 Zhang（2026）]]在三波中跟踪了 589 名学生和职场新人：依赖式卸载把核心思考委派出去，与更低的内在动机相关，而自主式卸载不是这样，且两者的即时表现看起来相同。
 - **模型自身的贡献。** [[sycophantic-ai-social-interaction-2026|谄媚]]是投降的补集：一个赞同、朝用户的框架和稀泥、或流利地陈述主张的助手，不给学习者任何可以顶回去的东西。

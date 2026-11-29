@@ -1,7 +1,7 @@
 ---
 title: "Hogyan segítheti vagy ronthatja meg a mesterséges intelligencia a kollaboratív tanulást a kurzusomban?"
 created: "2026-11-24T08:05:00-05:00"
-updated: "2026-11-24T12:18:37-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 connected_faqs: [group-work-ai, asynchronous-online-courses-ai]
 weight: 80
@@ -15,7 +15,7 @@ level: [higher ed, k 12]
 confidence: medium
 contributors: [editor]
 translation_of: faqs/ai-help-hurt-collaborative-learning
-source_updated: "2026-11-24T08:05:00-05:00"
+source_updated: "2026-11-26T04:20:00-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 ai_assist:
   - model: meituan/longcat-2.5:free
@@ -28,99 +28,93 @@ ai_assist:
 
 Két diák egy csoportjelentést ad be, amelyet egyikük sem tud megmagyarázni. Egy harmadik csoport lapos konszenzust produkál, amely ellen senki sem vitatkozott, mert a leggyorsabban megérkezett valószínű válasz volt az első, és az eszköz könnyűvé tette, hogy abbahagyják a keresést. Egy negyedik csoport az egész tárgyalását egyetlen megosztott csevegőablakban folytatja, és ön nem tudja megállapítani, hogy együtt gondolkodtak-e, vagy csak egymás után küldték a promptokat.
 
-A őszinte válasz az, hogy a bizonyítékok támogatják a mesterséges intelligencia előnyeit a kollaboratív tanulásban, és a kockázatok nagy részét fogalmi szinten hagyják. Jól alátámasztott, hogy a MI felgyorsíthatja a koordinációt, ötleteket szolgáltathat, visszajelzést adhat és csökkentheti a belépési akadályt egy megbeszélésben. Sokkal kevésbé bizonyított, hogy megvédi azt az interakciót, amelytől ezek a nyereségek függnek, és a szakirodalom legerősebb tervezési jele az, hogy a hatékonyság és az interakcióvesztés ugyanaz a mechanizmus lehet ([[wei-perkins-genai-student-collaboration-scoping-2026|Wei és Perkins, 2026]]). A hasznos kérdés tehát nem az, hogy engedélyezzük-e a MI-t, hanem az, hogy a csoport munkájában hol végez gondolkodást, és hol csak szöveget mozgat.
+Az őszinte válasz az, hogy a bizonyítékok támogatják a mesterséges intelligencia előnyeit a kollaboratív tanulásban, a kockázatok nagy részét pedig fogalmi szinten hagyják. Jól alátámasztott, hogy a MI felgyorsíthatja a koordinációt, ötleteket szolgáltathat, visszajelzést adhat és csökkentheti a belépési akadályt egy megbeszélésben. Sokkal kevésbé bizonyított, hogy megvédi azt az interakciót, amelytől ezek a nyereségek függnek, és a szakirodalom legerősebb tervezési jele az, hogy a hatékonyság és az interakcióvesztés ugyanaz a mechanizmus lehet ([[wei-perkins-genai-student-collaboration-scoping-2026|Wei és Perkins, 2026]]). A hasznos kérdés tehát nem az, hogy engedélyezzük-e a MI-t, hanem az, hogy a csoport munkájában hol végez gondolkodást, és hol csak szöveget mozgat.
+
+A következők azt járják körül, hogy mi a helyzet és miért: mit mutat a kutatás, mennyire erős az egyes állítások mögötti bizonyíték, és hogyan állapíthatja meg, melyik mintázatban van a csoportja. A [[group-work-ai]] arra ad választ, mit kell tenni magában a feladatban — a feladatkiírás szövege, a MI-használati nyilatkozat, a sorrend és az értékelési szempontok.
 
 ## A rövid változat
 
-**1.** Helyezd az eszközt oda, ahol a csoport közös szabályozása zajlik, nem oda, ahol az egyéni fejezeteket írják.
+**1.** A hasznokat mérik, a károk nagy részéről érvelnek. A csoporttudás, az ötletgenerálás, a reflektív gondolkodás, a koordináció és a visszajelzés empirikusan alátámasztott. A magánszféra, az átláthatóság, az elfogultság és a pontosság miatti aggodalmakat nagyrészt fogalmi szinten tárgyalják.
 
-**2.** Tedd a promptot a csoport közös termekévé. Egy megosztott dokumentum vagy megosztott felület ad valamit olvasni, és a csoportnak valamit, ami vitára ad okot; a privát promptok minden tagnak másik asszisztenst adnak, és nincs közös feljegyzés.
+**2.** A támogatás akkor működik, ha kognitív, csoportszintű, rövid, és a rendszer vagy a tanár irányítja. Ez az a profil, amely 83 összevont tanulmányban hatást ért el, és az ellenkezője az, amelyik nem.
 
-**3.** Adj a MI-nak kifejezett szerepet, amely az egyetértés helyett a véleménykülönbséget támogatja, például az ellenérvet, amely megakadályozza, hogy egy gyors konszenzus lezáródjon.
+**3.** A nyereség és a veszteség ugyanazt a mechanizmust használja. A MI összenyomja azt a tárgyalást, amely a közös megértést létrehozza, így a sebesség és az interakcióvesztés együtt érkezik, hacsak a tárgyalást nem építi vissza kötelező munkaként.
 
-**4.** Biztosíts egy fázist, amelyben az egész csapatnak beszélnie kell, és gondoskodj arról, hogy ez a fázis valamit hozzon létre, amit összegyűjtesz.
+**4.** Az átlátszatlanság inkább szinkronitási probléma, mint eszközprobléma. A szinkron csoportok, amelyek egyetlen felületet osztanak meg, nyíltan tárgyalják az eszközt; az aszinkron csoportok privátban promptolnak, és megosztás előtt átmossák a kimenetet.
 
-**5.** Online és aszinkron munkában követeld a döntési nyomvonalat: promptok, szerkesztések és ki hozta őket, mert az a folyamat egyetlen verziója, amit valaha is látni fogsz.
+**5.** A homogenizáció a csendes kockázat. A kérésenként innovatívabb javaslatok nem növelték a résztvevők általános innovativitását, és az ötletek egy szűkebb halmaz felé konvergáltak.
 
-**6.** Tartj meg egy olyan komponenst, amire minden tag egyénileg válaszol, hogy a csoportos osztályzat a megértés proxyja legyen, ne pedig annak, aki a legjobban írt.
+**6.** Egy ügynök megváltoztathatja, ki beszél; ritkán változtatja meg, mit dönt a csoport. A promptolás elindítja a monitorozást, és nem fejezi be a munkát.
 
-## Hol valós a segítség
+## Mit mond az összevont bizonyíték
 
-[[gao-adaptive-support-collaborative-learning-meta-2026|Gao et al. (2026)]] 83 kísérleti és kvázi-kísérleti tanulmányt von össze az adaptív támogatásról a [[collaborative-learning|kollaboratív tanulásban]], 2004 és 2023 között 80 cikkben publikálva, és közepesen pozitív hatást talált. A nyereségek egyenlőtlenek voltak, olyan módon, amely megfelel annak, amit az oktatók valójában akarnak: nagyok az egyéni tudás, közepesek a csoportos termékek és folyamatok, kicsik az affektus, és hiányoznak az észlelt kognitív terhelés tekintetében. A feltételek, amelyek megkülönböztették az erős intervenciókat a gyengéktől, konzisztensek voltak: a kognitív triggerek, mint a korábbi tudás és a hibaminták, jobbak voltak, mint a társas vagy affektív triggerek; a csoport közös tevékenységének megcélzása jobb volt, mint az egyéneké; a rendszer vagy a tanár irányítása megelőzte a tanulói és a közös irányítást; és a rövid epizódok megelőzték mind az egyszeri üléseket, mind a hónap vagy annál hosszabb implementációkat.
+[[gao-adaptive-support-collaborative-learning-meta-2026|Gao et al. (2026)]] 83 kísérleti és kvázi-kísérleti tanulmányt vont össze az adaptív támogatásról a [[collaborative-learning|kollaboratív tanulásban]], amelyeket 2004 és 2023 között 80 cikkben publikáltak, és közepes pozitív hatást talált. A nyereségek egyenlőtlenek voltak, olyan módon, amely megfelel annak, amit az oktatók valójában akarnak: nagyok az egyéni tudásnál, közepesek a csoportos termékeknél és folyamatoknál, kicsik az affektusnál, és elmaradnak az észlelt kognitív terhelésnél.
 
-Olvasd ezt tervezési briefként, ne ítéletként. A támogatás, amely a csoport közös tevékenységére irányul, a tagok tudásától indul, röviden érkezik, majd visszavonul, az a profil, amely hatást ért el. A támogatás, amely érzelmeket figyel, vagy egész féléven át fut, az a profil, amely nem ért el hatást.
+A feltételek, amelyek elválasztották az erős beavatkozásokat a gyengéktől, konzisztensek voltak:
 
-Három mechanizmus bukkan fel ismételten. Az ötletgenerálás és az alternatív megoldások a leggyakrabban jelzett előny, és [[llm-critical-thinking-teamwork-review|Martínez-Peláez et al. (2025)]] hasznos fordulatot ad: a nagy nyelvi modellek gyakran hiányos vagy helytelen anyagot adnak vissza, ami arra kényszeríti a diákokat, hogy megkérdőjelezzék, ellenőrizzék és javítsák azt, ahelyett, hogy elfogadják. Az alacsonyabb részvételi akadály számít a csendesebb tagoknak. És [[genai-counter-learner-groupthink-2025|Wiss et al. (2025)]] olyan szerepet mutat, amellyel semmi köze nincs a szövegíráshoz: a CALIE ügynökük egy virtuális [[problem-based-learning|problémaalapú tanulás]]-munkamenetben dolgozott együtt tizenkét interprofessionális csoporttal, és arra kérték, hogy szúrjon be vitatott nézőpontokat, és ellensúlyozza a csoportgondolkodást. 158 válaszadó között, akik hét egészségügyi felsőoktatási programban vettek részt, a diákok azt jelentették, hogy az ügynök javította a csoportdinamikát, ösztönözte a kritikus gondolkodást és az elkötelezettséget, és korlátozta a csoportgondolkodás lehetőségét.
+- **A kognitív triggerek legyőzik a társas vagy affektív triggereket.** Az előzetes tudás és a hibaminták hatást váltottak ki; annak figyelése, hogyan érezték magukat a diákok, nem.
+- **A csoport közös tevékenysége legyőzi az egyént.** A csoport együttes munkájára irányuló támogatás felülmúlta a tagokra irányulót.
+- **A rendszer vagy a tanár irányítása legyőzi a tanulói és a megosztott irányítást.** Jobban működött, ha az eszköz vagy a tanár döntött arról, mikor érkezik a támogatás, mint ha a diákokra bízták.
+- **A rövid epizódok legyőzik a hosszú implementációkat.** A rövid adaptív támogatás felülmúlta mind az egyszeri üléseket, mind az egy hónapig vagy tovább tartó implementációkat.
 
-## Hol van a kár, és mennyire alátámasztott
+Ezt tervezési briefként olvassa, ne ítéletként. Az a támogatás, amelyet a tagok tudása indít el, a közös munkájukra irányul, röviden érkezik, majd visszavonul, az a profil, amely hatást ért el.
 
-A kár oldala vékonyabb bizonyítékká, vastagabb kockázattá, és érdemes elválasztani őket.
+## Miért közös a segítség és a kár mechanizmusa
 
-Az interakcióvesztés a legjobban alátámasztott aggodalom. A MI által közvetített kommunikáció összenyomja a tárgyalást és a kollektív értelmezést: a csoport koherens eredményre jut, miközben kevesebbet szán annak a beszélgetésnek, amely előállítja azt. A hatékonyságnövekedés és az interakcióvesztés ugyanaz a mechanizmus lehet, ezért ritkán kapod meg a sebességet a veszteség nélkül, hacsak nem építed vissza a tárgyalást kötelező munkaként ([[wei-perkins-genai-student-collaboration-scoping-2026|Wei és Perkins, 2026]]).
+[[wei-perkins-genai-student-collaboration-scoping-2026|Wei és Perkins (2026)]] 18 angol nyelvű tanulmányt tekintett át, amelyeket 2023 januárja és 2025 márciusa között publikáltak. A haszon oldalát empirikusan alátámasztottként, a kockázati oldalt nagyrészt fogalmi szintűként írják le; a legtöbb kutatás rövid távú, és kevés longitudinális munka szól a csoportdinamikáról vagy a kognitív fejlődésről.
 
-Átlátszatlanság a második, és rosszabb online. [[xu-genai-collaborative-space-2026|Xu et al. (2026)]] 27 felsőoktatási diákot figyeltek meg és interjúztak az elosztott kogníció szemszögéből, és az ellentét a szinkronitás vonalát követi. Azokban a szinkron csoportokban, amelyek egyetlen megosztott generatív MI-felületen dolgoznak, a csapatok fenntartották a közös tudatot, közösen építették a promptokat, a csevegést közös külső memóriaként kezelték, és nyíltan tárgyalták az eszköz szerepét. Aszinkron csoportmunkában a diákok egyénileg használták az eszközt, és megosztás előtt átfalmazták vagy eltávolították a címkéket a kimenetekről, így a MI befolyása a döntésekre átlátszatlanná és nehezen nyomon követhetővé vált. Ugyanazok a diákok, ugyanaz az eszköz, eltérő láthatóság.
+A terhelést hordozó megállapítás egy csereviszony, nem egy lista. A csoportmunka hatékonyabbá vált, csökkent a kommunikáció, a tárgyalás és a kollektív értelmezés iránti igény. A hatékonyságnövekedés és az interakcióvesztés ugyanaz a mechanizmus lehet, ami azt jelenti, hogy a sebességet csak akkor kaphatja meg a veszteség nélkül, ha a tárgyalást visszaépíti kötelező munkaként.
 
-A harmadik a homogenizáció és a kiszervezés. A Wei és Perkins által felhasznált randomizált bizonyítékok azt mutatták, hogy a MI innovatívabb javaslatokat produkált, jelentősen nem növelve a résztvevők általános innovativitását, miközben homogenizálta az ötleteket és csábította a [[cognitive-offloading|kognitív kiszervezés]]re. Egy csoport gyorsabban konvergálhat egy keskenyebb válaszhalmazhoz, ami úgy néz ki, mint jó koordináció.
+Ez az egyetlen mondat dönti el a következő tervezési kérdések nagy részét. Egyben ez az oka annak is, hogy a válasz nem „több MI” vagy „kevesebb MI”: ugyanaz a használat segíthet a csoportnak jobb anyagot előállítani, és kiüresítheti azt a folyamatot, amelytől az anyag az övék lett.
 
-Végül ott a moderációs csapda. Egy a csoport szabályozására kért ügynök elindíthatja a folyamatot, és mégsem tudja befejezni. [[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts et al. (2026)]] Wizard-of-Oz tanulmányt végeztek, amelyben egy metakognitív ügynök promptokat küldött 14 tanárképzős csoportnak egy 60 perces kutató feladat során. A csoportok a promptok 55%-a után valamilyen szabályozást kezdeményeztek, ám közös stratégiai változás csak 58 esetből 9-ben következett be, 7% esetben részlegesen. A közös perspektíva hiányára vonatkozó promptok voltak a legkevésbé elfogadottak, és nyílt védekezést váltottak ki. [[chen-genai-team-moderator-cscl-shared-regulation-2026|Chen et al. (2026)]] hasonló ötletet tesztelt pozitívebben: 16 hét alatt 64 alapképzésben részt vevő hallgatóval egy adaptív [[self-regulated-learning|sociálisan megosztott szabályozású]] ügynök növelte a részvételi egyenlőséget a statikus munkalapokhoz képest, de nem a beszélgetés intenzitását. Mindkettő ugyanerre mutat, és szűk a kijelentés: egy ügynök át tudja osztani, ki beszél, és a promptok maguktól ritkán változtatják meg, amit a csoport döntésként meghoz.
+## Hol alátámasztott a kár, és hol csak vitatott
 
-## Tervezd meg a csoport MI-használatát, ahelyett, hogy engedélyeznéd vagy tiltanád
+A kár oldala bizonyítékként vékonyabb, kockázatként vastagabb, és a különbség számít, amikor egy tervezési döntést egy kollégának kell megvédenie.
 
-Indulj a fázistól, ne a kurzustól. Nevezd meg a MI számára nyitott fázisokat és azokat a fázisokat, amelyeket szándékosan az MI nélkül kell kivitelezni, és mondd meg mindegyiknél egy mondatban, miért. Gao et al. mintázata azt sugallja, hogy a MI-nyitott fázisok azok, amelyek alternatívákat állítanak elő és visszajelzést adnak, a védett fázisok pedig azok, ahol a csoport eldönti, mit gondol.
+**Alátámasztott: interakcióvesztés.** A MI által közvetített kommunikáció összenyomja a tárgyalást és a kollektív értelmezést. A csoport koherens kimenetre jut, miközben kevesebbet tölt el abból a beszélgetésből, amely ilyet létrehoz.
 
-Aztán tedd láthatóvá a tárgyalást. [[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya és Yildiz Durak (2026)]] 18 ChatGPT-4o-val közvetített matematikai modellezési tevékenységet sorolt be a [[sociocultural-learning|szociálisan megosztott szabályozás]] négy jellemzője és az [[self-determination-theory|önrendelkezéselmélet]] kollektív szükségletei szerint, és azt jelentették, hogy az eszköz jól szolgálta a kompetenciát és az autonómiát, de a kapcsolódásban elmaradt. Ez konkrét érv arra, hogy a csoportnak kell beszélnie az eszközről, ne csak használnia, mert az a szükséglet, amelynek a legnagyobb az esélye, hogy kielégítetlen maradjon, az, amit senki sem nevez meg.
+**Alátámasztott: átlátszatlanság az aszinkron munkában.** [[xu-genai-collaborative-space-2026|Xu et al. (2026)]] 27 felsőoktatási diákot figyelt meg és interjúzott az elosztott kogníció szemszögéből, és az ellentét a szinkronitás vonalát követi. Azokban a szinkron csoportokban, amelyek egyetlen megosztott generatív MI-felületen dolgoznak, a csapatok fenntartották a közös tudatot, közösen építették a promptokat, a csevegést közös külső memóriaként kezelték, és nyíltan tárgyalták az eszköz szerepét. Aszinkron csoportmunkában a diákok egyénileg használták az eszközt, és megosztás előtt átfogalmazták vagy eltávolították a címkéket a kimenetekről, így a MI befolyása a döntésekre átlátszatlanná és nehezen nyomon követhetővé vált. Ugyanazok a diákok, ugyanaz az eszköz, eltérő láthatóság.
 
-Adj az eszköznek szerepet munkakörleírással. A szövegíró asszisztens, az ördög ügyvédje, a csoport saját szövegének összefoglalója vagy valamely tag vázlatának magyarázója mind különböző viselkedést produkál. Wiss et al. ellen-tanulója a legvilágosabb példa egy olyan szerepre, amelyet azért választottak, hogy nehézzé tegyék a megegyezést, ne pedig könnyűvé.
+**Részben alátámasztott: homogenizáció és kiszervezés.** A Wei és Perkins által felhasznált randomizált bizonyítékok azt mutatták, hogy a MI innovatívabb javaslatokat produkált anélkül, hogy jelentősen növelte volna a résztvevők általános innovativitását, miközben homogenizálta az ötleteket és csábította a [[cognitive-offloading|kognitív kiszervezésre]]. Egy csoport gyorsabban konvergálhat egy keskenyebb válaszhalmazhoz, ami úgy néz ki, mint jó koordináció.
 
-A [[project-based-learning|projektalapú]] és [[problem-based-learning|problémaalapú]] munkához képezzék le az eszközt azokra a fázisokra, amelyek viselik a szabályozást. [[ai-project-hybrid-learning-self-regulated-2026|Priyambudi et al. (2026)]] projektalapú hibrid modellt épített, amely az előrelátást, a teljesítményt és az önreflexiót a projekt szintaxisára képezi, a MI pedig metakognitív támogatásként és kognitív beszélgetőpartnerként, nem pedig tartalomforrásként funkcionált. Kiindulási pontjuk tanulságos volt: 65 angol szakos hallgató között az önszabályozott tanulás átlaga 2,21 volt egy 4 pontos skálán, csak 24,4% tűzött ki tanulási célt, és 17,8% értékelte magát. Az eszköz azokra a fázisokra irányult, amelyeket a diákok már kihagytak, és ez az a rész, amely általánosítható.
+**Vitatott, nem kimutatott: a moderációs csapda.** Egy a csoport szabályozására kért ügynök elindíthatja a folyamatot, és mégsem tudja befejezni. [[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts et al. (2026)]] 14 tanárképzős csoportot promptolt egy 60 perces kutató feladat során: a csoportok a promptok 55%-a után valamilyen szabályozást kezdeményeztek, ám közös stratégiai változás csak 58 esetből 9-ben következett be, 7% esetben részlegesen. A közös perspektíva hiányára vonatkozó promptok voltak a legkevésbé elfogadottak, és nyílt védekezést váltottak ki. [[chen-genai-team-moderator-cscl-shared-regulation-2026|Chen et al. (2026)]] hasonló ötletet tesztelt pozitívebben: 16 hét alatt 64 alapszakos hallgatóval egy adaptív [[self-regulated-learning|szociálisan megosztott szabályozású]] ügynök növelte a részvételi egyenlőséget a statikus munkalapokhoz képest, de nem a beszélgetés intenzitását.
 
-## Online és aszinkron csoportmunka
+## Mely szerepek változtatják meg az interakciót
 
-Az aszinkron eset saját tervezést igényel, mert a látható megosztott felület pont az, ami eltűnik. Xu et al. azt találta, hogy az aszinkron módon dolgozó diákok egyénileg használták a MI-t, és megosztás előtt letisztították a kimeneteket, így a csoport valódi érvelése sosem került be a megosztott térbe.
+A szerepek többet számítanak, mint az engedély, mert egy szerep meghatározza, mit tesz az eszköz a beszélgetéssel. Négy szerep dokumentált.
 
-Gyakorlati válaszok:
+**Ötletgenerálás és alternatívák** a leggyakrabban jelzett előny, és [[llm-critical-thinking-teamwork-review|Martínez-Peláez et al. (2025)]] hasznos fordulatot ad hozzá: a nagy nyelvi modellek gyakran hiányos vagy helytelen anyagot adnak vissza, ami arra kényszeríti a diákokat, hogy megkérdőjelezzék, ellenőrizzék és javítsák azt, ahelyett hogy elfogadják. Az előny az ellenőrzési válaszon múlik, nem a kimeneten.
 
-- Követeld a promptnaplót leadásként, időbélyegzőkkel ellátott megosztott fájlban, hogy a csoport MI-használata kiolvasható legyen ahelyett, hogy következtetnének belőle.
-- Adj minden tagnak forgó szerepet a megosztott szálon, például kérdésfelvető, skeptikus vagy összefoglaló, hogy ne egyetlen személy legyen a csoport egyetlen közvetítője az eszközhöz.
-- Tartson szinkron ellenőrzőpontot, még rövidet is, ahol a csoport összeegyezteti, amit az eszköz párhuzamosan előállított. Az összeegyeztetés az az interakció, amelyet az aszinkron formátum megvisz.
-- Használjon korán kis, határolt feladatokat, összhangban Gao et al. megállapításával, miszerint a rövid adaptív epizódok jobbak voltak mind az egyszeri alkalmazásoknál, mind az egész félévig tartó implementációknál.
+**Szándékos egyet nem értés** a legkevésbé intuitív és a legjobban dokumentált. [[genai-counter-learner-groupthink-2025|Wiss et al. (2025)]] tizenkét interprofesszionális csapatot kötött össze egy virtuális [[problem-based-learning|problémaalapú tanulás]]-munkamenetben egy olyan ügynökkel, amelyet arra kértek, hogy szúrjon be vitatott nézőpontokat, és ellensúlyozza a csoportgondolkodást. Hét egészségügyi felsőoktatási program 158 kérdőíves válaszadója között a diákok javuló csoportdinamikáról, ösztönzött kritikai gondolkodásról és elkötelezettségről, valamint korlátozott csoportgondolkodásról számoltak be.
 
-A óvatosság abban áll, hogy ezek egyike sem lett kipróbálva csomagként. Xu et al. egy 27 diákot érintő minőségi tanulmány, és a tervezési javaslatok következtetések abból, amit az aszinkron csoportok nem láthattak.
+**A folyamat metakognitív támogatása** az a pont, ahol a bizonyíték a leginkább feltételes. [[ai-project-hybrid-learning-self-regulated-2026|Priyambudi et al. (2026)]] az előrelátást, a teljesítményt és az önreflexiót a projekt fázisaihoz rendelte, a MI pedig metakognitív támogatásként és kognitív beszélgetőpartnerként, nem pedig tartalomforrásként működött. A kiindulási pontjuk a tanulságos rész: 65 angol szakos hallgató között az önszabályozott tanulás átlaga 2,21 volt egy 4 pontos skálán, csak 24,4% tűzött ki tanulási célt, és 17,8% értékelte magát. Az eszközt azokra a fázisokra irányították, amelyeket a diákok már kihagytak.
 
-## Amit az oktatók félrétennek ezzel
+**A kapcsolódás az, amit az eszköz nem ad meg.** [[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya és Yildiz Durak (2026)]] 18 ChatGPT-4o-val közvetített matematikai modellezési tevékenységet sorolt be a [[sociocultural-learning|szociálisan megosztott szabályozás]] és az [[self-determination-theory|önrendelkezéselmélet]] szerint, és azt találták, hogy az eszköz a kompetenciát és az autonómiát szolgálta, a kapcsolódásban viszont elmaradt. A legvalószínűbben kielégítetlenül maradó szükséglet az, amelyet senki sem nevez meg, ami érv amellett, hogy a csoport beszéljen az eszközről, ne csupán használja.
 
-Egy engedékeny kurzuspolitika eldönti, mit csinálnak a csoportok. Ugyanaz az intézményi politika ellentétes csoportos következtetéseket produkált a feladat és a csoport kockázatértelmezése szerint, így a döntés a feladatban rejlik, akár az oktató akarja, akár nem.
+## Hogyan ismerje fel, melyik történik a kurzusában
 
-Több MI jobb együttműködést jelent. A bizonyítékok támogatják az előnyöket, és a kockázati oldalt nagyrészt fogalmi szinten hagyják, de a fenti konkrét károk elegendőek arra, hogy a használat maximalizálása helyett az interakció védelmét válaszd.
+Nem kell tanulmány ahhoz, hogy lássa a mintázatot. Ez az öt jel konkrét mechanizmusokra mutat, és mindegyikhez tartozik egy kis válasz, amely egy tanórát igényel.
 
-A csoport szabályozására való felhívás megoldja. Roberts et al. nagy szakadékot mért az elfogadott promptok és a megváltozott stratégiák között. A felhívás elindítja a monitorozást; nem fejezi be a munkát.
+**A beszélgetés megismétli a csevegést.** A tagok megismétlik a kimenetet ahelyett, hogy vitatkoznának vele, és a különböző csoportok ugyanahhoz a megfogalmazáshoz jutnak. Ez homogenizáció, és a válasz egy egyet nem értési szakasz kötelező termékkel.
 
-Egy megosztott mappa egy megosztott folyamatot jelent. Azok a nyomok maradnak fenn, amelyeket a csoport úgy döntött, odameti. Kérd a döntésterméket, ne az archívumot.
+**Az első valószínű válasz lezárja a vitát.** Senki sem tart ki elég sokáig egy kisebbségi álláspont mellett ahhoz, hogy megvizsgálja. Ez az a csoportgondolkodási kockázat, amely ellen Wiss et al. terveztek, és a válasz az, hogy kijelölnek egy tagot az ellenkező oldal érvelésére.
 
-Egy ügynök a csoportot jó úton tartja. Chen et al. részvételi újraeloszlást talált, nem növekedést, Roberts et al. pedig azt, hogy a közös perspektívára vonatkozó promptok ellenállást váltottak ki. A pozicionálás többet számít, mint a jelenlét.
+**A promptokat elfogadják, és semmi nem változik.** A diákok egyetértenek abban, hogy a csoport fókuszálatlan, majd ugyanúgy dolgoznak tovább. Roberts et al. pontosan ezt a rést mérték, és a válasz egy döntési termék, nem egy újabb prompt.
 
-## A kifogások, amelyeket még hallni fogsz
+**Senki sem említi az eszközt, amikor a munkáról beszél.** A csoport a tartalmat tárgyalja, és soha nem az asszisztens szerepét. Kaya és Yildiz Durak kapcsolódási rése erre mutat, és a válasz öt perc arról, mire való az eszköz.
 
-**„A csoportmunka már így is tisztességtelen, és a MI még rosszabbá teszi.”** A tisztességtelenség problémája régebbi, mint az eszköz, és a MI ennek egy részét olcsóbbá teszi: egy tag mostantól egyedül is hiteles fejezetet tud írni. Az egyéni ellenőrzőpontok és a látható folyamat mögött tervezési indok áll, és egyik sem mutatta meg, hogy csökkentené a lustálkodást.
+**Párhuzamos privát promptolás, megosztás előtt megtisztítva.** Ez az az aszinkron hiba, amelyet Xu et al. dokumentáltak, és a végtermékben láthatatlan. A válasz egy megosztott promptnapló vagy egy szinkron ellenőrzőpont.
 
-**„Ezen a létszámon nem tudom értékelni a folyamatot.”** Nem kell mindent értékelned. Értékeld azt a terméket, amely csak akkor létezik, ha a folyamat megtörtént: a promptnaplót, a tárgyalási nyilatkozatot, a rövid egyéni magyarázatot. Mindhárom körülhatárolt.
+Ezeknek a válaszoknak a feladatszintű változatához — mit írjon a feladatkiírásba, mit kérdez a nyilatkozat, hogyan sorrendezze a fázisokat, mit tegyen az értékelési szempontokba — lásd a [[group-work-ai]] oldalt.
 
-**„A diákok privát promptokat fognak használni, bármit is mondok.”** Egyesek igen. Tervezz a látható esethez, és tekintsd a privát esetet kideríthetetlennek, ne pedig elkapandó szabálytalanságnak.
+## Hol vékony a bizonyíték
 
-**„Nem szakpolitikai kérdés ez?”** A tanszék adja meg az alapértelmezést. Nem tudja sorrendbe tenni a feladatodat, kiválasztani a fázisokat vagy eldönteni, hol legyenek a promptok.
+- **Nincsenek kontroll-összehasonlítások.** Itt semmi nem tesztel egy MI-t engedélyező csoportot egy MI nélküli csoporttal szemben a kollaboráció eredményein, így a tervezési javaslatok mechanizmusból származó következtetések, nem mért hatások.
+- **A kockázati oldal nagyrészt fogalmi.** Wei és Perkins egyértelműen kimondják, hogy a magánszféra, az átláthatóság, az elfogultság és a pontosság miatti aggodalmakat inkább tárgyalják, mint bemutatják.
+- **A minták kicsik és egykurzusosak.** Huszonhét diák, 14 csoport, 64 alapszakos hallgató, 158 kérdőíves válaszadó, 65 diák: ezek a saját kurzusán tesztelendő mintázatok, nem várható eloszlások.
+- **Rövid időtávok.** A legtöbb tanulmány egy üléstől egy félévig tart, és egyik sem követ egy évfolyamot elég sokáig ahhoz, hogy megmutassa, átvihetők-e a kollaborációs szokások az eszköz nélküli munkára.
+- **Az ügynökkutatások legalább annyit mérnek észlelésből, mint viselkedésből.** Wiss et al. azt jelentik, amit a diákok a csoportdinamikáról mondtak; Roberts et al. azt kódolták, amit a csoportok tettek. Különböző típusú állításként olvassa őket.
 
-## Mit tegyél a héten
+## Hová tovább
 
-**1.** Válassz egy közelgő csoportfeladatot, és jelölj meg két MI nélküli fázist, mindegyikhez egy mondatos indokkal.
-
-**2.** Döntsd el, hol lesznek a promptok, és írd be a feladatkiírásba kötelezettségként, nem preferenciaként.
-
-**3.** Adj hozzá egy ellenérv lépést: öt perc, amely alatt egy tag érvel a csoport jelenleg vezető válasza ellen, MI-vel vagy anélkül.
-
-**4.** Bármely online vagy aszinkron csoportmunkához add a promptnaplót a benyújtási ellenőrzőlistához.
-
-**5.** Adj az értékelési rubrikához egy egyéni ellenőrzőpontot, amelyet a hallgató által nem írt fejezet megértése alapján értékelsz.
-
-## Hova tovább
-
-[[group-work-ai]] az MI kezelését fedi le csoportos és kollaboratív feladatokban, beleértve a sorrendezést és az értékelést. A [[collaborative-learning|kollaboratív tanulás]] hordozza azt az alapkutatást, ami arról szól, mi teszi produktívvá a csoportmunkát, a [[metacognition|metakogníció]] és az [[self-regulated-learning|önszabályozott tanulás]] pedig azokat az egyéni képességeket fedik le, amelyekre a csoportfolyamat támaszkodik. Az [[online-teaching-and-learning|online oktatás és tanulás]] fedi le a távoli kontextust, a [[pedagogical-patterns|pedagógiai minták]] pedig azokat a visszatérő terveket, amelyeket ezek a feladatok használnak, az [[asynchronous-online-courses-ai|aszinkron online kurzusok]] pedig azt a formátumot, ahol a MI-használat válik a leghamarabb láthatatlanná.
+A [[group-work-ai]] a társoldal: a fenti mechanizmust fordítja le feladatkiírás-szöveggé, benyújtott MI-használati nyilatkozattá, egy olyan sorrenddé, amely ellenáll a felosztásnak, és értékelési szempontokká. A [[collaborative-learning|kollaboratív tanulás]] hordozza azt az alapkutatást, hogy mi teszi produktívvá a csoportmunkát, a [[metacognition|metakogníció]] és a [[self-regulated-learning|önszabályozott tanulás]] pedig azokat az egyéni képességeket fedik le, amelyekre a csoport támaszkodik, az [[online-teaching-and-learning|online oktatás és tanulás]] és az [[asynchronous-online-courses-ai|aszinkron online kurzusok]] pedig azt a formátumot, ahol a MI-használat a leghamarabb láthatatlanná válik.

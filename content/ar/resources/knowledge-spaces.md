@@ -46,4 +46,4 @@ ai_assist:
 
 ## المفاهيم المرتبطة
 
-[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design]], [[intelligent-tutoring]]
+[[adaptive-learning|التعلّم التكيفي]], [[knowledge-graph|المخطّط المعرفي]], [[assessment|التقويم]], [[personalized-learning|التعلّم المخصّص]], [[learning-analytics|تحليلات التعلّم]], [[curriculum-design|تصميم المنهج الدراسي]], [[intelligent-tutoring|التدريس الذكي]]

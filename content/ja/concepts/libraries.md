@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-11-07"
     agent: hermes-agent
 connected_concepts: [information-and-media-literacy, librarians, ai-literacy, digital-divide, governance, generative-ai, higher-ed]
-connected_articles: [ayinde-ai-academic-libraries-systematic-review-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026]
+connected_articles: [kolawole-ai-library-employment-competencies-review-2026, ogungbo-ai-library-services-integrative-review-2026, ayinde-ai-academic-libraries-systematic-review-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -41,7 +41,7 @@ connected_articles: [ayinde-ai-academic-libraries-systematic-review-2026, mirza-
 
 図書館は、教育システムの中で常に情報アクセスの事業に関わってきた部分です。だからこそ AI は、目新しさとしてよりも、サプライチェーンの変化としてそこに到来します。このページでは二つの文献が出会います。一つは図書館を導入する側として研究します。図書館が AI で何をしているか、何がそれを妨げているか、そしてその仕事が技術サービス、レファレンス、コレクション、貸出、指導、職員開発にどう分配されているかです。もう一つは図書館をインフラとして研究します。学生と公共がそもそも検索に出会う場所であり、したがって検索から統合への移行が最初に感じられる場所です。
 
-このページは、人々とその専門的役割を扱う[[librarians]]や、彼らが教える構成概念を扱う[[information-and-media-literacy]]とは意図的に区別されています。このページは制度についてのものです。そのサービス、システム、人員モデル、そして公共的な義務です。
+このページは、人々とその専門的役割を扱う[[librarians|司書]]や、彼らが教える構成概念を扱う[[information-and-media-literacy|情報リテラシーとメディアリテラシー]]とは意図的に区別されています。このページは制度についてのものです。そのサービス、システム、人員モデル、そして公共的な義務です。
 
 ## AI は図書館業務にどう入るか
 

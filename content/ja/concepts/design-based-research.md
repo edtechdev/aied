@@ -33,7 +33,7 @@ connected_articles: [ai-assisted-collaborative-learning-model-dbr, genai-literac
 
 ## はじめに
 
-DBR はデータの伝統ではなく*デザイン*の伝統であり、[[quantitative-research|量的]]／[[qualitative-research|質的]]／実験的という対比にはきれいに収まりません。DBR は意図的に 3 つの要素をすべて組み合わせ、反復的なサイクルを通じて結果データと過程データの両方を収集することで、*「X は Y を引き起こすか」*ではなく、*「この AI 学習環境を実際に機能するようどう設計するか」*に答えます。DBR は [[learning-design]]（[[design-thinking|設計の過程]]を定めるもの）や [[usability-research|ユーザビリティ評価]]（洗練に資するもの）とも密接に関係していますが、持続的で理論駆動型の多サイクル的な性格と、実践の改善*と*理論の生成という二重の目標によって区別されます。
+DBR はデータの伝統ではなく*デザイン*の伝統であり、[[quantitative-research|量的]]／[[qualitative-research|質的]]／実験的という対比にはきれいに収まりません。DBR は意図的に 3 つの要素をすべて組み合わせ、反復的なサイクルを通じて結果データと過程データの両方を収集することで、*「X は Y を引き起こすか」*ではなく、*「この AI 学習環境を実際に機能するようどう設計するか」*に答えます。DBR は [[learning-design|学習デザイン]]（[[design-thinking|設計の過程]]を定めるもの）や [[usability-research|ユーザビリティ評価]]（洗練に資するもの）とも密接に関係していますが、持続的で理論駆動型の多サイクル的な性格と、実践の改善*と*理論の生成という二重の目標によって区別されます。
 
 ## DBR のサイクル
 
@@ -50,7 +50,7 @@ AIEd の正典的な例は、[[ai-assisted-collaborative-learning-model-dbr|AI �
 ## 知識ベースにおける DBR の現れ方
 
 - **学習モデルの開発。**[[ai-assisted-collaborative-learning-model-dbr|AACL モデル研究]]は、[[higher-ed|高等教育]]における[[critical-thinking|批判的思考]]と問題解決を対象とした AI 支援型協調学習モデルを開発・評価するために DBR を用いています。
-- **AI リテラシーを担う教師研修の構築。**[[genai-literacy-training-teacher-education-dbr-2026|Le ら]]は、[[teacher-education]]の学生向けに DBR を用いた[[generative-ai|生成 AI]]リテラシー研修の介入を開発・評価しています。[[human-centered-ai-teacher-educators-2026|Baran ら]]は、2023 年から 2025 年にかけて DBR を用いて、人間中心 AI の原則に根ざした批判的[[ai-literacy|AI リテラシー]]の専門的学びを設計しています。
+- **AI リテラシーを担う教師研修の構築。**[[genai-literacy-training-teacher-education-dbr-2026|Le ら]]は、[[teacher-education|教師教育]]の学生向けに DBR を用いた[[generative-ai|生成 AI]]リテラシー研修の介入を開発・評価しています。[[human-centered-ai-teacher-educators-2026|Baran ら]]は、2023 年から 2025 年にかけて DBR を用いて、人間中心 AI の原則に根ざした批判的[[ai-literacy|AI リテラシー]]の専門的学びを設計しています。
 - **[[governance|制度的]]標準の設計。**[[crompton-faculty-technology-integration-standards-2026|Crompton ら]]は、2 つの反復的なマクロサイクルと 114 名の参加者を用いて、教員の技術統合標準 6 項目を開発するために DBR を用いています。
 - **反復的なシステムの実装。**[[new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of|Rienties ら]]は、組込みシステム的アプローチを用いて放送大学の AI アシスタント AIDA を実装した 6 件の反復的な DBR 研究（18 か月、498 名の参加者）を記述しています。
 - **[[scaffolding|スキャフォールディング]]と介入の設計。**[[critical-thinking-genai-scaffolding|生成 AI による批判的思考のスキャフォールディング]]やその他の介入開発研究は、AI ベースのスキャフォールディングを設計・洗練するために DBR を用いています。
@@ -69,7 +69,7 @@ DBR は、[[rct|実験]]の因果統制を生態学的な真正性と反復的�
 
 ## 他の方法との関係
 
-DBR は[[learning-sciences|学習科学]]——学習と学習環境のデザインを研究する学際分野であり、介入を構築することとそれを研究することを 2 つの活動ではなく 1 つの活動として扱う分野——の代表的な方法です。DBR は他の研究方法の競争相手ではなく補完物です（全体像については[[research-methods-aied]]を参照）。[[rct|実験]]が因果性を、[[quantitative-research|調査]]が広がりを確立するのに対し、DBR は*実現可能性とデザイン上の知*——介入が真正な実践の中で機能するよう構築できるか、そしてそれを支えるデザイン原理は何か——を確立します。DBR はしばしば [[usability-research|ユーザビリティ評価]]（インターフェースを洗練させるため）や[[qualitative-research|質的方法]]（学習者が介入をどう経験するかを理解するため）と組み合わせられます。成熟した DBR プログラムは、典型的には、開発した介入の因果効果を大規模に検証する[[rct|有効性試験]]または[[educational-measurement|測定]]研究へと行き着きます。
+DBR は[[learning-sciences|学習科学]]——学習と学習環境のデザインを研究する学際分野であり、介入を構築することとそれを研究することを 2 つの活動ではなく 1 つの活動として扱う分野——の代表的な方法です。DBR は他の研究方法の競争相手ではなく補完物です（全体像については[[research-methods-aied|AIED における研究方法]]を参照）。[[rct|実験]]が因果性を、[[quantitative-research|調査]]が広がりを確立するのに対し、DBR は*実現可能性とデザイン上の知*——介入が真正な実践の中で機能するよう構築できるか、そしてそれを支えるデザイン原理は何か——を確立します。DBR はしばしば [[usability-research|ユーザビリティ評価]]（インターフェースを洗練させるため）や[[qualitative-research|質的方法]]（学習者が介入をどう経験するかを理解するため）と組み合わせられます。成熟した DBR プログラムは、典型的には、開発した介入の因果効果を大規模に検証する[[rct|有効性試験]]または[[educational-measurement|測定]]研究へと行き着きます。
 
 ## よくある誤解
 

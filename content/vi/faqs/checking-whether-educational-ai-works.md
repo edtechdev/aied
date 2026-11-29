@@ -52,13 +52,13 @@ Hai họ con số chi phối tài liệu này. Cả hai đo đầu ra của bạ
 
 **Điểm khớp** (QWK, kappa trọng số bậc hai) đo điểm của mô hình khớp với điểm của người đến đâu. Một mô hình có thể khớp với người chấm về điểm cuối cùng trong khi sai về lý do, và lý do là phần sinh viên học được.
 
-Sinh viên có thể đến một đáp án sai bằng con đường sai trông như đúng, và không điểm tương đồng nào nhận ra. Nếu lập luận là thứ bạn quan tâm, thước đo phải đọc được nó: một rubric do người áp dụng, hoặc một phép kiểm viết riêng cho bước đó.
+Sinh viên có thể đến một đáp án sai bằng con đường sai trông như đúng, và không điểm tương đồng nào nhận ra. Nếu lập luận là thứ bạn quan tâm, thước đo phải đọc được nó: một [[rubrics|rubric]] do người áp dụng, hoặc một phép kiểm viết riêng cho bước đó.
 
-Trợ lý môn Hệ thống điều khiển tuyến tính báo cáo điều này đúng cách. Cấu hình tốt nhất của nó đạt điểm tương đồng **0.4093** so với câu trả lời tham chiếu, với mức cải thiện được đo là khác không một cách đáng tin cậy, và các tác giả nói rõ rằng những con số đó đo cách diễn đạt và định dạng ([[lora-finetuned-control-systems-course-qa-2026]]). Điểm số không ấn tượng và bài báo vẫn hữu ích, vì nó nói rõ điểm số đó bao phủ điều gì.
+Trợ lý môn Hệ thống điều khiển tuyến tính báo cáo điều này đúng cách. Cấu hình tốt nhất của nó đạt điểm tương đồng **0.4093** so với câu trả lời tham chiếu, với mức cải thiện được đo là khác không một cách đáng tin cậy, và các tác giả nói rõ rằng những con số đó đo cách diễn đạt và định dạng ([[lora-finetuned-control-systems-course-qa-2026|Lu et al., 2026]]). Điểm số không ấn tượng và bài báo vẫn hữu ích, vì nó nói rõ điểm số đó bao phủ điều gì.
 
 ## Chấm điểm từng đầu ra riêng biệt
 
-Trong dự án WrAFT, một mô hình được tinh chỉnh đạt điểm khớp **0.84** với người chấm trên 360 bài luận TOEFL để riêng. Đó là kết quả mạnh cho việc chấm điểm. Mô hình của cùng dự án được huấn luyện để viết phản hồi lại tạo ra đầu ra bị cắt cụt và không phân tích được, trong khi chỉ cần dùng [[prompt-engineering|prompt]] cho một mô hình khác thì tạo ra phản hồi được giáo viên ưa hơn ([[wraft-automated-writing-evaluation-argumentative-2026]]).
+Trong dự án WrAFT, một mô hình được tinh chỉnh đạt điểm khớp **0.84** với người chấm trên 360 bài luận TOEFL để riêng. Đó là kết quả mạnh cho việc chấm điểm. Mô hình của cùng dự án được huấn luyện để viết phản hồi lại tạo ra đầu ra bị cắt cụt và không phân tích được, trong khi chỉ cần dùng [[prompt-engineering|prompt]] cho một mô hình khác thì tạo ra phản hồi được giáo viên ưa hơn ([[wraft-automated-writing-evaluation-argumentative-2026|Labib, 2026]]).
 
 Cơ sở kiến thức ghi lại cùng thất bại ở dạng thứ hai: một triển khai có mô-đun chấm điểm đạt điểm tốt và phần phản hồi đến bị cắt giữa câu, không đọc được. Không gì trong con số nổi bật nói lên điều đó.
 
@@ -68,7 +68,7 @@ Vậy hãy liệt kê các đầu ra hệ thống của bạn tạo ra, rồi ch
 
 Một tương quan cho bạn biết mô hình thường đúng. Nó không cho bạn biết phải làm gì trong những lần nó không đúng. Kết quả định tuyến theo độ tin cậy là mẫu gọn nhất trong cơ sở kiến thức, và đủ ngắn để chép.
 
-Độ tin cậy hóa ra là dấu hiệu cảnh báo đáng tin: khi mô hình không chắc chắn, nó dễ sai hơn (**β = -0.602, p < .001**). Nhóm nghiên cứu gửi **20%** phản hồi kém tự tin nhất cho một người. Chỉ quy tắc đó nâng mức khớp với điểm của người từ **0.78 lên 0.82** và cắt khoảng **80%** việc chấm thủ công ([[know-when-to-trust-ai-scoring-reliability-2026]]).
+Độ tin cậy hóa ra là dấu hiệu cảnh báo đáng tin: khi mô hình không chắc chắn, nó dễ sai hơn (**β = -0.602, p < .001**). Nhóm nghiên cứu gửi **20%** phản hồi kém tự tin nhất cho một người. Chỉ quy tắc đó nâng mức khớp với điểm của người từ **0.78 lên 0.82** và cắt khoảng **80%** việc chấm thủ công ([[know-when-to-trust-ai-scoring-reliability-2026|Organisciak and Acar, 2026]]).
 
 Hãy nhìn báo cáo chứa gì: một ngưỡng, một người, và một khoản tiết kiệm. “Mức khớp 0.84” không chứa gì trong số đó, nên khó hành động theo và dễ tranh cãi.
 
@@ -76,27 +76,27 @@ Hãy nhìn báo cáo chứa gì: một ngưỡng, một người, và một kho�
 
 Nhiều nhóm nay dùng một mô hình thứ hai để đánh giá mô hình thứ nhất. Cách sắp xếp này hợp lý và mô hình thứ hai không tự động đúng.
 
-Một nghiên cứu cho một mô hình tiên tiến viết gợi ý cho một [[intelligent-tutoring|hệ gia sư thông minh]] phát hiện khoảng **35%** trong số đó quá chung chung, sai, hoặc làm lộ đáp án, và các phép kiểm chất lượng tự động của chính mô hình bất đồng với phán đoán của con người về việc gợi ý nào tệ ([[reddig-maclellan-personalized-feedback-llm-2026]]).
+Một nghiên cứu cho một mô hình tiên tiến viết gợi ý cho một [[intelligent-tutoring|hệ gia sư thông minh]] phát hiện khoảng **35%** trong số đó quá chung chung, sai, hoặc làm lộ đáp án, và các phép kiểm chất lượng tự động của chính mô hình bất đồng với phán đoán của con người về việc gợi ý nào tệ ([[reddig-maclellan-personalized-feedback-llm-2026|Reddig, 2025]]).
 
 Phiên bản thực dụng: lấy một mẫu khoảng năm mươi đầu ra, cho một người chấm, và so sánh với đánh giá của bộ kiểm tra. Ở chỗ hai bên lệch nhau, bạn đã học được điều gì đó về bộ kiểm tra. Giữ mẫu và bảng bất đồng, vì nó cũng là thứ trả lời một người bình duyệt hỏi bạn biết bằng cách nào.
 
 ## Đo chính đại lượng đó khi nhiệm vụ cho phép
 
-Cách sửa gọn nhất là huấn luyện mô hình trên đúng đại lượng bạn định đo. Một mô hình được tinh chỉnh được huấn luyện để tái tạo các thuộc tính thống kê của câu hỏi kiểm tra: mỗi câu khó đến đâu, nó phân tách sinh viên mạnh với sinh viên yếu tốt đến đâu. Nó học những mô thức đó thay vì được nói cho biết ([[multimodal-item-parameter-estimation-2026]]). Vì mục tiêu là một thuộc tính của chính bài đánh giá, việc đánh giá có thể nói về thuộc tính đó thay vì về cách diễn đạt.
+Cách sửa gọn nhất là huấn luyện mô hình trên đúng đại lượng bạn định đo. Một mô hình được tinh chỉnh được huấn luyện để tái tạo các thuộc tính thống kê của câu hỏi kiểm tra: mỗi câu khó đến đâu, nó phân tách sinh viên mạnh với sinh viên yếu tốt đến đâu. Nó học những mô thức đó thay vì được nói cho biết ([[multimodal-item-parameter-estimation-2026|Ormerod and Kim, 2026]]). Vì mục tiêu là một thuộc tính của chính bài đánh giá, việc đánh giá có thể nói về thuộc tính đó thay vì về cách diễn đạt.
 
-Báo cáo cả quá trình tiến triển lẫn điểm cuối. [[simulation|Trình mô phỏng]] viết của SWIM công bố điểm của từng giai đoạn cạnh nhau: prompt dựa trên rubric **0.577**, tinh chỉnh **0.474 ± 0.023**, [[reinforcement-learning|học tăng cường]] **0.618 ± 0.005** ([[swim-student-writing-simulation-2026]]). Người đọc có thể thấy từ bảng đó liệu việc huấn luyện có làm được gì. Một con số cuối cùng duy nhất không cho họ biết, và nó che giấu một giai đoạn nơi mô hình tinh chỉnh làm kém hơn prompt.
+Báo cáo cả quá trình tiến triển lẫn điểm cuối. [[simulation|Trình mô phỏng]] viết của SWIM công bố điểm của từng giai đoạn cạnh nhau: prompt dựa trên rubric **0.577**, tinh chỉnh **0.474 ± 0.023**, [[reinforcement-learning|học tăng cường]] **0.618 ± 0.005** ([[swim-student-writing-simulation-2026|Do, 2026]]). Người đọc có thể thấy từ bảng đó liệu việc huấn luyện có làm được gì. Một con số cuối cùng duy nhất không cho họ biết, và nó che giấu một giai đoạn nơi mô hình tinh chỉnh làm kém hơn prompt.
 
 ## So sánh với một thứ bên ngoài dự án của bạn
 
 Trước tiên hãy lấy một đường cơ sở, kể cả một đường rẻ. Mô hình của trợ lý môn học không có neo ngữ cảnh đạt điểm dưới một tìm kiếm từ khóa đơn giản, đúng kiểu kết quả làm thay đổi lộ trình và chỉ tốn một ngày để tìm ra.
 
-Một điểm chuẩn bên ngoài sau đó cho bạn biết con số của mình có tốt chút nào không. Trên [[pedagogy|điểm chuẩn sư phạm]] CDPK, EduQwen đạt **96.52%** so với **90.55%** của Gemini-3 Pro ([[singh-eduqwen-pedagogical-rl-2026]]). Pedagogy Benchmark, xây từ các kỳ thi phát triển chuyên môn thật của [[teacher-role|giáo viên]] và bao phủ **97 mô hình**, tìm thấy độ chính xác trải từ **28% đến 89%** ([[cdpk-pedagogy-benchmark-llms|Lelièvre và cộng sự, 2025]]).
+Một điểm chuẩn bên ngoài sau đó cho bạn biết con số của mình có tốt chút nào không. Trên [[pedagogy|điểm chuẩn sư phạm]] CDPK, EduQwen đạt **96.52%** so với **90.55%** của Gemini-3 Pro ([[singh-eduqwen-pedagogical-rl-2026|Singh, 2026]]). Pedagogy Benchmark, xây từ các kỳ thi phát triển chuyên môn thật của [[teacher-role|giáo viên]] và bao phủ **97 mô hình**, tìm thấy độ chính xác trải từ **28% đến 89%** ([[cdpk-pedagogy-benchmark-llms|Lelièvre và cộng sự, 2025]]).
 
 Trong một nhiệm vụ về dạy học, các mô hình trải từ kém đến tốt, nên một kết quả điểm chuẩn đặt hệ thống của bạn vào đâu đó trong một dải rộng.
 
 ## Kiểm tra an toàn trên cả một cuộc trò chuyện
 
-Phần lớn việc kiểm tra an toàn chỉ kiểm một lượt trao đổi. Những tác hại quan trọng trong gia sư tích lũy dần. SafeTutors phát hiện ngay cả những mô hình được xây riêng để dạy cũng suy giảm qua một cuộc trò chuyện dài và có thể tiết lộ đáp án lẽ ra phải giữ lại ([[hazra-safetutors-pedagogical-safety-2026]]).
+Phần lớn việc kiểm tra an toàn chỉ kiểm một lượt trao đổi. Những tác hại quan trọng trong gia sư tích lũy dần. SafeTutors phát hiện ngay cả những mô hình được xây riêng để dạy cũng suy giảm qua một cuộc trò chuyện dài và có thể tiết lộ đáp án lẽ ra phải giữ lại ([[hazra-safetutors-pedagogical-safety-2026|Hazra, 2026]]).
 
 Chạy phép kiểm trên những cuộc trò chuyện trọn vẹn, và viết các lượt kiểm một cách có chủ ý: sinh viên sai, người cứ đẩy tới, người cố nói cho mô hình ra khỏi vai trò của nó. Một gia sư giữ được mười lượt và gục ở lượt thứ mười một là trượt phép kiểm quan trọng, và một bộ kiểm theo từng phản hồi sẽ chấm nó là sạch.
 
@@ -104,7 +104,7 @@ Chạy phép kiểm trên những cuộc trò chuyện trọn vẹn, và viết 
 
 Tạo [[simulating-students|sinh viên mô phỏng]] thay vì tuyển sinh viên thật làm cho việc đánh giá rẻ hơn nhiều. Sinh viên mô phỏng cũng là một dụng cụ đo, và nó có thể sai theo những cách dụng cụ sai: quá hợp tác, quá trôi chảy, quá nhanh chấp nhận một gợi ý.
 
-Phép kiểm trực tiếp nhất trong tài liệu này đối chiếu sinh viên mô phỏng và sinh viên được prompt với **382 cuộc đối thoại để riêng** từ bộ sưu tập công khai lớn nhất các cuộc đối thoại toán học thật giữa sinh viên và gia sư, dùng bảy thước đo bao phủ ngôn ngữ, hành vi và tư duy ([[simulated-students-tutoring-dialogues-2026]]). Công trình khác đẩy tính chân thực từ các hướng khác: [[inside-llm-student-simulator-reasoning-2026|INSIDE]] huấn luyện mô hình vừa hành động vừa suy nghĩ như sinh viên, và hồ sơ có nhận biết lịch sử đặt điều kiện mô phỏng trên quá khứ của một sinh viên thay vì một nhân dạng cố định ([[history-aware-student-simulation]]).
+Phép kiểm trực tiếp nhất trong tài liệu này đối chiếu sinh viên mô phỏng và sinh viên được prompt với **382 cuộc đối thoại để riêng** từ bộ sưu tập công khai lớn nhất các cuộc đối thoại toán học thật giữa sinh viên và gia sư, dùng bảy thước đo bao phủ ngôn ngữ, hành vi và tư duy ([[simulated-students-tutoring-dialogues-2026|Scarlatos, 2026]]). Công trình khác đẩy tính chân thực từ các hướng khác: [[inside-llm-student-simulator-reasoning-2026|INSIDE]] huấn luyện mô hình vừa hành động vừa suy nghĩ như sinh viên, và hồ sơ có nhận biết lịch sử đặt điều kiện mô phỏng trên quá khứ của một sinh viên thay vì một nhân dạng cố định ([[history-aware-student-simulation|Duan et al., 2026]]).
 
 Nếu bộ khung của bạn là một sinh viên mô phỏng, hãy kiểm định trình mô phỏng với bản ghi thật trước khi để nó chấm gia sư của bạn.
 
@@ -146,4 +146,4 @@ Sinh viên mô phỏng làm cho việc đánh giá miễn phí. Chúng làm nó 
 
 ## Đi tiếp từ đây
 
-[[making-ai-better-at-supporting-learning|Làm thế nào để chúng ta làm cho AI hỗ trợ việc học tốt hơn trong chính môn học của mình?]] bao phủ phía thiết kế của cùng vấn đề. [[training-ai-tutors-to-guide-rather-than-answer]] xử lý con đường huấn luyện để có hành vi gia sư, và [[evaluating-ai-interventions-methods]] là phiên bản hướng tới giảng viên của câu hỏi này, với [[reporting-interpreting-aied-research]] là phiên bản hướng tới nghiên cứu. Các phương pháp nằm dưới [[ai-ed-evaluation]] và [[llm-training-and-fine-tuning]].
+[[making-ai-better-at-supporting-learning|Làm thế nào để chúng ta làm cho AI hỗ trợ việc học tốt hơn trong chính môn học của mình?]] bao phủ phía thiết kế của cùng vấn đề. [[training-ai-tutors-to-guide-rather-than-answer|Làm sao huấn luyện một gia sư AI để hướng dẫn sinh viên thay vì trả lời họ?]] xử lý con đường huấn luyện để có hành vi gia sư, và [[evaluating-ai-interventions-methods|giảng viên có thể dùng những thước đo và phương pháp nghiên cứu nào để đánh giá các can thiệp liên quan đến AI?]] là phiên bản hướng tới giảng viên của câu hỏi này, với [[reporting-interpreting-aied-research|thực hành tốt nhất để báo cáo và diễn giải nghiên cứu về AI trong giáo dục là gì?]] là phiên bản hướng tới nghiên cứu. Các phương pháp nằm dưới [[ai-ed-evaluation]] và [[llm-training-and-fine-tuning]].

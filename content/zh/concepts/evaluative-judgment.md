@@ -23,12 +23,12 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, ai-education, assessment-validity, feedback, feedback-literacy, formative-assessment, self-assessment, authentic-assessment, academic-integrity, self-regulated-learning, metacognition, critical-thinking, assessment, ai-detection, agency, higher-ed]
-connected_articles: [elkington-human-centred-assessment-value-2026, wu-lam-genai-writing-assessment-professors-2026, chatgpt-peer-feedback-evaluative-judgement-2025, ai-internal-feedback-evaluative-judgments, genai-feedback-design-multisite-experiment, pairr-ai-peer-review-2025, zhan-boud-dawson-genai-feedback-engagement, zhan-boud-du-authentic-assessment-scoping-review-2025, teichmann-detecting-undetectable-misconduct-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, learner-centered-feedback-ai, beyond-detection-authentic-assessment-ai-2025, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, du-yuan-epistemic-dependence-2026, rethinking-ai-writing-feedback-literacy, student-perspectives-ai-writing-grading-2026, sharma-judgment-visible-genai-assessment-2026, munoz-misconduct-allegation-evidence-2026, hadra-ai-detector-accuracy-efl-2026, wright-transcription-not-generation-2026, austin-ai-agents-assignment-redesign-2026, ai-written-admissions-essays-penalized-2026, authentic-assessments-generative-ai-pilot-2026, obyrne-co-constructing-ai-boundaries-agency-judgment-2026, judgment-centred-software-engineering-education-2026, fang-human-ai-collaboration-patterns-instructional-design-2026, valiassist-programming-feedback-validation-by-demonstration-2026, ahman-thoren-processes-of-patterning-ai-literacy-2026, yan-accountable-judgement-language-assessment-2026]
+connected_articles: [ahman-thoren-processes-of-patterning-ai-literacy-2026, ai-internal-feedback-evaluative-judgments, ai-written-admissions-essays-penalized-2026, austin-ai-agents-assignment-redesign-2026, authentic-assessments-generative-ai-pilot-2026, beyond-detection-authentic-assessment-ai-2025, chatgpt-peer-feedback-evaluative-judgement-2025, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, du-yuan-epistemic-dependence-2026, elkington-human-centred-assessment-value-2026, fang-human-ai-collaboration-patterns-instructional-design-2026, genai-feedback-design-multisite-experiment, hadra-ai-detector-accuracy-efl-2026, judgment-centred-software-engineering-education-2026, learner-centered-feedback-ai, mohamed-temimi-assessment-imperfect-information-disclosure-2026, munoz-misconduct-allegation-evidence-2026, obyrne-co-constructing-ai-boundaries-agency-judgment-2026, pairr-ai-peer-review-2025, rethinking-ai-writing-feedback-literacy, sharma-judgment-visible-genai-assessment-2026, student-perspectives-ai-writing-grading-2026, teichmann-detecting-undetectable-misconduct-2026, valiassist-programming-feedback-validation-by-demonstration-2026, wright-transcription-not-generation-2026, wu-lam-genai-writing-assessment-professors-2026, yan-accountable-judgement-language-assessment-2026, yu-verification-without-criteria-2026, zhan-boud-dawson-genai-feedback-engagement, zhan-boud-du-authentic-assessment-scoping-review-2025, zhang-teachers-judge-creativity-genai-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **评价性判断力（evaluative judgment）** — 依据自己能够说清理由（而非仅仅复述）的标准，对自己和他人的工作质量作出可靠判断的能力。在[[generative-ai|生成式 AI]]时代，它已从一种理想的毕业生素质转变为一种承重的能力：当工具可以产出看似合理的成品时，区分学习者是否胜任的能力，就是评价那份产出的能力——判断什么是好的、什么是错的、该接受什么、该拒绝什么，以及为什么。这使评价性判断力成为[[assessment]]的正当对象，也是把机构从[[ai-detection|检测]]推向[[assessment-validity|以效度为中心]]和[[authentic-assessment|真实性]]评价设计的实际枢纽。
+> **评价性判断力（evaluative judgment）** — 依据自己能够说清理由（而非仅仅复述）的标准，对自己和他人的工作质量作出可靠判断的能力。在[[generative-ai|生成式 AI]]时代，它已从一种理想的毕业生素质转变为一种承重的能力：当工具可以产出看似合理的成品时，区分学习者是否胜任的能力，就是评价那份产出的能力——判断什么是好的、什么是错的、该接受什么、该拒绝什么，以及为什么。这使评价性判断力成为[[assessment|评估]]的正当对象，也是把机构从[[ai-detection|检测]]推向[[assessment-validity|以效度为中心]]和[[authentic-assessment|真实性]]评价设计的实际枢纽。
 
 ## 值得思考的问题
 
@@ -41,7 +41,7 @@ connected_articles: [elkington-human-centred-assessment-value-2026, wu-lam-genai
 
 ## 引言
 
-要求学生产出作品的评估，其前提假定是学生能够分辨作品的好坏——先是在他人作品中，最终是在自己作品中。这一假定已不再可靠：当[[generative-ai|生成式 AI]]可以按需生成合格的文字、代码和分析时，*产出*产品的能力只是学习的弱信号，而*判断*产品的能力才是强信号。评价性判断力命名了这种能力；本知识库的评价研究在追问还剩什么可评估、什么值得评估时，总会抵达它。它处在[[feedback]]、[[formative-assessment]]和[[self-regulated-learning]]的交汇处，因为判断力是通过把作品与标准对照、并针对差距采取行动而发展起来的，也正是它使对 AI 输出真正[[critical-thinking|批判性]]的[[student-engagement|参与]]从愿望变为可能。
+要求学生产出作品的评估，其前提假定是学生能够分辨作品的好坏——先是在他人作品中，最终是在自己作品中。这一假定已不再可靠：当[[generative-ai|生成式 AI]]可以按需生成合格的文字、代码和分析时，*产出*产品的能力只是学习的弱信号，而*判断*产品的能力才是强信号。评价性判断力命名了这种能力；本知识库的评价研究在追问还剩什么可评估、什么值得评估时，总会抵达它。它处在[[feedback|反馈]]、[[formative-assessment|形式性评估]]和[[self-regulated-learning|自我调节学习]]的交汇处，因为判断力是通过把作品与标准对照、并针对差距采取行动而发展起来的，也正是它使对 AI 输出真正[[critical-thinking|批判性]]的[[student-engagement|参与]]从愿望变为可能。
 
 [[xu-recentering-humans-ai-assisted-writing-scoring-2026|Xu、Lu 与 Abdi（2026）]]依据一项十二项研究的范围综述论证，AI 写作分数复现的是一个狭窄的构念：它们追踪可核查的表面特征，而低估组织、连贯性与论证，而这些恰是判断[[writing-education|写作质量]]所依赖的维度。
 
@@ -53,7 +53,7 @@ connected_articles: [elkington-human-centred-assessment-value-2026, wu-lam-genai
 - **它是发展出来的，不是传递的。** 判断力通过反复的比较行为成长——对照范例、明确的标准、同伴不同的做法——这正是范例、校准练习和[[peer-assessment|同伴互评]]成为其自然教学法的原因。
 - **它是领域[[situated-learning|情境性]]的。** 它在一个学科的论证与证据标准之内被行使，因此它无法脱离情境地被评估，正如[[transfer-of-learning|迁移]]不能被想当然。
 
-它与评价的真实性密切相关，但比真实性更窄：[[authentic-assessment|真实性评价]]问的是任务是否像有价值的真实世界工作；评价性判断力问的是学习者能否分辨好作品与差作品。[[self-assessment]]自我评价对照标准评价学习者自己的作品、能力或进步，而评价性判断力把这种评价延伸到同伴的作品以及 AI 系统的输出。
+它与评价的真实性密切相关，但比真实性更窄：[[authentic-assessment|真实性评价]]问的是任务是否像有价值的真实世界工作；评价性判断力问的是学习者能否分辨好作品与差作品。[[self-assessment|自我评价]]自我评价对照标准评价学习者自己的作品、能力或进步，而评价性判断力把这种评价延伸到同伴的作品以及 AI 系统的输出。
 
 ## 生成式 AI 为何使其居于中心
 
@@ -67,7 +67,7 @@ connected_articles: [elkington-human-centred-assessment-value-2026, wu-lam-genai
 
 还有一层关乎判断的*来源*，而非仅其内容。[[student-perspectives-ai-writing-grading-2026|AlGhamdi（2026）]]为这层提供了更精确的语汇：他让 13 名沙特计算机专业学生在单次评价事件中作出两个独立判断——反馈是否有用，以及反馈来源是否拥有评分的权威。他们都接受 ChatGPT 基于量规的反馈为清晰而具体，却几乎一致地把评分权保留给教师（"我同意它，但有一个条件，就是老师要检查这个反馈"），这表明 AI 中介的评价中的评价性判断力，现在还必须包含对评价权威本身的推理，而不只是对所收到反馈质量的推理。
 
-[[sharma-judgment-visible-genai-assessment-2026|Sharma（2026）]]给了这一构念在诚信文献中最有力的定位。他把 Eaton（2023）的后抄袭框架从[[ethics|伦理]]取向延伸进评价设计，论证以检测和核验为模型的[[academic-integrity|诚信]]模式与人类判断和机器生成纠缠在一起的工作不相匹配，并把诚信重构为一种通过评价性判断力来实施的教学实践——学习者在认识论不确定性下权衡选项、为学术选择辩护并承担责任的能力。他的四项实践（注释化的决策轨迹、核验与问责、[[oral-assessment|口头答辩]]与对话式问责、带版本历史的草稿差异）使这种判断成为可见的证据，而不是从成品中推断；他并把判断与常被混为一谈的构念分开：[[reflection|反思性实践]]是事后回看自己的思考，[[metacognition]]元认知是对认知过程的觉察与调节，而判断则是在不确定性下依据标准评价选项并承担后果。他也命名了本页追踪的失效模式——要求记录推理有"用一套合规体制替换另一套"的风险，因为作为证据的判断"始终是关系性的和情境化的，而非机械可核验的"。
+[[sharma-judgment-visible-genai-assessment-2026|Sharma（2026）]]给了这一构念在诚信文献中最有力的定位。他把 Eaton（2023）的后抄袭框架从[[ethics|伦理]]取向延伸进评价设计，论证以检测和核验为模型的[[academic-integrity|诚信]]模式与人类判断和机器生成纠缠在一起的工作不相匹配，并把诚信重构为一种通过评价性判断力来实施的教学实践——学习者在认识论不确定性下权衡选项、为学术选择辩护并承担责任的能力。他的四项实践（注释化的决策轨迹、核验与问责、[[oral-assessment|口头答辩]]与对话式问责、带版本历史的草稿差异）使这种判断成为可见的证据，而不是从成品中推断；他并把判断与常被混为一谈的构念分开：[[reflection|反思性实践]]是事后回看自己的思考，[[metacognition|元认知]]元认知是对认知过程的觉察与调节，而判断则是在不确定性下依据标准评价选项并承担后果。他也命名了本页追踪的失效模式——要求记录推理有"用一套合规体制替换另一套"的风险，因为作为证据的判断"始终是关系性的和情境化的，而非机械可核验的"。
 
 ## 证据：判断力如何发展，AI 对它做了什么
 
@@ -107,7 +107,7 @@ connected_articles: [elkington-human-centred-assessment-value-2026, wu-lam-genai
 - **评估决策，而不只是成品。** 让学生论证他们保留、修改或拒绝了什么；这使思考成为证据，并使偷换替代在无需监控的情况下变得可见。
 - **命名这套判断例行程序。** O'Byrne 的主体性检查——可信、相关、可接受、细致——追问输出是否准确、合宜、可用，并带有立场与声音；在一项学期长的研究中，最具判断力和最缺判断力的学生的最终成品看上去骗人地相似（[[obyrne-co-constructing-ai-boundaries-agency-judgment-2026|O'Byrne，2026）]]。
 - **刻意使用范例与校准。** 对照强、中、弱范例的比较判断，是证据所支持的机制，而 AI 让生成这些范例变得便宜——这是它最清晰的[[pedagogy|教学]]用途之一。
-- **优先采用混合式与反思式反馈，而非直接输出。** AI 批评之前先自评，或自评 + 同伴 + AI，保全了直接 AI 反馈会侵蚀的[[agency]]主体性；设计的是反馈环境，而不只是加一个工具。
+- **优先采用混合式与反思式反馈，而非直接输出。** AI 批评之前先自评，或自评 + 同伴 + AI，保全了直接 AI 反馈会侵蚀的[[agency|学习者自主性]]主体性；设计的是反馈环境，而不只是加一个工具。
 - **着眼于可持续的判断，而非一时的修补。** 无法迁移到下一个任务的反馈，训练不出任何持久的东西。
 - **与过程材料和口试配合。** 过程制品和简短的口头解释在最终成品无法展示的地方呈现判断的实际运作，这也是 AI 时代评价重设计依赖它们的一个核心原因。
 - **用"理解债探针"使保留下来的判断可见。** [[judgment-centred-software-engineering-education-2026|Mahmoud（2026）]]定义了四项横贯性义务——解释、核验、修改和担责——它们使保留下来的能力在每一层 AI 整合上都可见，并提出延迟变更请求、代码走查、独立设计的测试、缺陷定位和实时调试等探针，用以对照"当时产出了什么"与"后来能演示出什么"。在[[agentic-ai|智能体]]能力之下，评价目标转向监督——任务契约、权限边界、沙箱、评估装置、差异审查、回滚和人的问责——把评价从可见的作者身份转向可见的判断。

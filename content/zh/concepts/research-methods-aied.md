@@ -65,7 +65,7 @@ connected_articles: [ai-methodologies-science-education-research-2026, access-no
 
 - **长处：**因果推断最强；结果测量干净；支持效应量估计与效果主张。
 - **局限：**成本高、耗时长；人为条件会削弱生态效度；快速变化的人工智能工具使长实验很快过时；小样本常常对有意义效应的检出功效不足；在扣留可能有帮助的工具方面存在[[ethics|伦理]]约束。
-- **范例：**[[access-not-enough-ai-tutoring-2026]]、[[genai-can-harm-teaching-rct-2026]]、[[adaptive-pretesting-retention]]、[[agent-voice-accents-k12-group-learning]]、[[ai-use-critical-thinking-medical-students-2026]]。
+- **范例：**[[access-not-enough-ai-tutoring-2026|Robinson (2026)]]、[[genai-can-harm-teaching-rct-2026|Sungu et al. (2026)]]、[[adaptive-pretesting-retention|Akgun and Toker (2026)]]、[[agent-voice-accents-k12-group-learning|Ravi (2026)]]、[[ai-use-critical-thinking-medical-students-2026|Arshad (2026)]]。
 - **预注册同样适用于二次分析，而不只适用于试验。**[[crediting-assisted-work-inflates-mastery-2026|Srivastava（2026）]]在完全相同的 ASSISTments 日志（12,716 名学生、985,813 个计分事件）上运行了四种[[knowledge-tracing|知识追踪]]更新规则，它们只在如何为带提示的行计分上有所区别；他把验证性的一半封存，直到一个包含注册链接的文件存在，并报告四项预注册预测全部成立。把任何完成都计入，预测后续无辅助表现仅略高于一个“技能—难度”常数（合并 AUC 0.604 对 0.595），而按严格规则只把 72.8% 的学生—技能对判为掌握时，这一规则下却有 93.9%。当一份日志可以支撑多个结论时，事先固定分析才使比较可信。
 
 - **明确写出AI排除。** 只有在限制被记录、且合规性经过检查时，一次无AI后测才算是经过验证的排除；仅有监督式或纸笔测试并不够（[[wei-assisted-performance-unaided-retention-2026|Wei（2026）]]）。
@@ -79,7 +79,7 @@ connected_articles: [ai-methodologies-science-education-research-2026, access-no
 
 工具本身值得单独审视。一份问卷、访谈或日记能确立什么、不能确立什么——以及人们所说与他们所做之间已有记录的差距——汇集在[[self-report-measures|自我报告测量]]页上。
 
-- **范例：**[[acceptance-ai-english-tools-2026]]、[[genai-motivation-engagement-2026]]、[[ai-autonomous-learning-accomplishment-2026]]、[[genai-over-reliance-learning-2026]]、[[ai-use-critical-thinking-medical-students-2026]]。
+- **范例：**[[acceptance-ai-english-tools-2026|Wu (2026)]]、[[genai-motivation-engagement-2026|Ahmed and Sultan (2026)]]、[[ai-autonomous-learning-accomplishment-2026|Wang and Zhang (2026)]]、[[genai-over-reliance-learning-2026|Gao (2026)]]、[[ai-use-critical-thinking-medical-students-2026|Arshad (2026)]]。
 
 ### 质性方法
 
@@ -87,7 +87,7 @@ connected_articles: [ai-methodologies-science-education-research-2026, access-no
 
 - **长处：**深刻的生态与概念洞察；浮现出意料之外的现象、风险与机制；对理论建构与研究信任、[[agency|自主性]]与作者身份等有争议的构念必不可少。
 - **局限：**可推广性有限；具解释性且依赖研究者；样本小；对因果主张的支持较弱；结论难以跨研究综合。
-- **范例：**[[hazra-safetutors-pedagogical-safety-2026]]、[[ai-changing-teaching-workflows]]、[[scaffolding-critical-engagement-genai-minority-students]]。
+- **范例：**[[hazra-safetutors-pedagogical-safety-2026|Hazra (2026)]]、[[ai-changing-teaching-workflows|Ler (2026)]]、[[scaffolding-critical-engagement-genai-minority-students|Wang and Bian (2026)]]。
 
 ### 混合方法设计
 
@@ -95,15 +95,15 @@ connected_articles: [ai-methodologies-science-education-research-2026, access-no
 
 - **长处：**三角互证提高信心；量化的广度加质性的深度；能解释意外结果并在机制与量级之间搭桥。
 - **局限：**复杂、资源密集、方法论要求高；若设计不慎，整合会很浅薄；仍继承每条线索的弱点（如自我报告）。
-- **范例：**[[genai-over-reliance-learning-2026]]、[[t2i-competence-paradox-2026]]、[[same-ai-different-pathways]]、[[fouad-bentley-trust-utility-gap-physics-2026]]。
+- **范例：**[[genai-over-reliance-learning-2026|Gao (2026)]]、[[t2i-competence-paradox-2026|Liu (2026)]]、[[same-ai-different-pathways|Shen (2026)]]、[[fouad-bentley-trust-utility-gap-physics-2026|Fouad and Bentley (2026)]]。
 
 ### 基于设计的研究（DBR）
 
-DBR 在真实情境中迭代地设计、实施并精炼一项教育干预，在理论、设计与真实实践之间循环。它在本知识库中因开发人工智能学习环境与[[pedagogy|教学法]]模型而突出。见专门的[[design-based-research|基于设计的研究]]概念页，其中有完整的 DBR 循环、范例及其长处／局限。一个典范的人工智能教育范例是人工智能辅助的[[collaborative-learning|协作学习]]模型研究（[[ai-assisted-collaborative-learning-model-dbr|Putra 等]]），它运行了一个四阶段 DBR 循环——需求分析、模型设计、八周课堂实施与模型精炼——并对一个四阶段学习循环做迭代（问题识别 → 人工智能辅助协作探究 → 协作[[problem-solving|问题解决]] → 反思与呈现）。其他范例发展了[[ai-literacy|人工智能素养]][[teacher-education|教师培训]]（[[genai-literacy-training-teacher-education-dbr-2026]]），以及面向[[critical-thinking|批判性思维]]的[[generative-ai|生成式人工智能]][[scaffolding|脚手架]]（[[critical-thinking-genai-scaffolding]]）。
+DBR 在真实情境中迭代地设计、实施并精炼一项教育干预，在理论、设计与真实实践之间循环。它在本知识库中因开发人工智能学习环境与[[pedagogy|教学法]]模型而突出。见专门的[[design-based-research|基于设计的研究]]概念页，其中有完整的 DBR 循环、范例及其长处／局限。一个典范的人工智能教育范例是人工智能辅助的[[collaborative-learning|协作学习]]模型研究（[[ai-assisted-collaborative-learning-model-dbr|Putra 等]]），它运行了一个四阶段 DBR 循环——需求分析、模型设计、八周课堂实施与模型精炼——并对一个四阶段学习循环做迭代（问题识别 → 人工智能辅助协作探究 → 协作[[problem-solving|问题解决]] → 反思与呈现）。其他范例发展了[[ai-literacy|人工智能素养]][[teacher-education|教师培训]]（[[genai-literacy-training-teacher-education-dbr-2026|Le (2026)]]），以及面向[[critical-thinking|批判性思维]]的[[generative-ai|生成式人工智能]][[scaffolding|脚手架]]（[[critical-thinking-genai-scaffolding|Vendrell and Johnston (2026)]]）。
 
 - **长处：**高生态效度与现实相关性；既产出可用的制品也产出理论；对真实课堂与演进中的人工智能工具的复杂性有响应性；很适合开发一个模型并依据真实的实施证据加以精炼。
 - **局限：**内部效度弱（很少／没有对照组）；结论受情境约束、难以推广；时间线长；难以隔离造成某个结果的设计要素——DBR 展示的是可行性与改进，却无法把学习增益归因于某个具体机制。
-- **范例：**[[ai-assisted-collaborative-learning-model-dbr]]、[[genai-literacy-training-teacher-education-dbr-2026]]、[[critical-thinking-genai-scaffolding]]、[[human-centered-ai-teacher-educators-2026]]。
+- **范例：**[[ai-assisted-collaborative-learning-model-dbr|Putra (2026)]]、[[genai-literacy-training-teacher-education-dbr-2026|Le (2026)]]、[[critical-thinking-genai-scaffolding|Vendrell and Johnston (2026)]]、[[human-centered-ai-teacher-educators-2026|Baran (2026)]]。
 
 DBR 用[[rct|实验]]的因果控制换取生态真实性与迭代精炼：它是回答“我们如何设计这个人工智能学习环境使其在实践中奏效？”这类问题的正确工具，其证据作为概念验证与设计指导最有说服力，而非作为因果效果。解读 DBR 的学习增益需要与其他设计同样的[[limitations-in-aied-research|谨慎]]——缺少无辅助的、受控的结果测量，增益可能反映[[learning-gains|学习增益]]条目下所记录的同一类“人工智能抬高性能”混淆。
 
@@ -113,8 +113,8 @@ DBR 用[[rct|实验]]的因果控制换取生态真实性与迭代精炼：它�
 
 - **长处：**高效综合庞大而零散的文献；元分析给出合并效应估计并检测调节变量；对循证实践与识别缺口必不可少。
 - **局限：**取决于所纳入研究的质量（垃圾进垃圾出）；发表偏差；异质的方法与结果测量使综合困难；鉴于人工智能变化之速而很快过时。
-- **元研究告诫（2026）：**对人工智能教育综合基础的批评表明，许多早期元分析被构念不连贯、未解决的异质性、效应量之间未被处理的依赖性，以及无效的发表偏差评估所削弱——抬高了人工智能效应的头条数字（见[[bartos-ai-learning-meta-meta-analysis-2026]]、[[oneill-presumed-effective-meta-analysis-2026]]与[[weidlich-chatgpt-effect-search-cause-2025]]）。把合并的人工智能教育效应量视为上界。
-- **范例：**[[zerkouk-comprehensive-review-its-2025]]、[[genai-higher-education-systematic-review-2026]]、[[chatgpt-critical-creative-thinking-review]]、[[zerkouk-comprehensive-review-its-2025]]、[[agentic-ai-education-scoping-review]]。
+- **元研究告诫（2026）：**对人工智能教育综合基础的批评表明，许多早期元分析被构念不连贯、未解决的异质性、效应量之间未被处理的依赖性，以及无效的发表偏差评估所削弱——抬高了人工智能效应的头条数字（见[[bartos-ai-learning-meta-meta-analysis-2026|Bartoš (2026)]]、[[oneill-presumed-effective-meta-analysis-2026|O'Neill (2026)]]与[[weidlich-chatgpt-effect-search-cause-2025|Weidlich (2025)]]）。把合并的人工智能教育效应量视为上界。
+- **范例：**[[zerkouk-comprehensive-review-its-2025|Zerkouk (2025)]]、[[genai-higher-education-systematic-review-2026|Rathnayake (2026)]]、[[chatgpt-critical-creative-thinking-review|Li (2026)]]、[[zerkouk-comprehensive-review-its-2025|Zerkouk (2025)]]、[[agentic-ai-education-scoping-review|Wang (2026)]]。
 
 - Google Scholar 的相关性排序是动态的，因此只凭查询式无法完整复现一次包含它的 PRISMA 检索（[[ai-mathematics-education-prisma-review-2026|Omirzakova 与 Tileubay（2026）]]）。
 
@@ -122,13 +122,13 @@ DBR 用[[rct|实验]]的因果控制换取生态真实性与迭代精炼：它�
 
 ### 计算与基准评价
 
-计算评价直接评估[[ai-technologies|人工智能系统]]——对照基准、真值标签或人类判断——而非研究人类学习者。这包括[[benchmark|基准]]和 [[llm]]-as-judge 方法。这是与[[ai-ed-evaluation|人工智能教育评价]]最接近的方法（见下文的区别）。
+计算评价直接评估[[ai-technologies|人工智能系统]]——对照基准、真值标签或人类判断——而非研究人类学习者。这包括[[benchmark|基准]]和 [[llm|大语言模型（LLM）]]-as-judge 方法。这是与[[ai-ed-evaluation|人工智能教育评价]]最接近的方法（见下文的区别）。
 
 - **长处：**快速、可扩展、可复现；支持模型与系统版本的正面比较；对系统开发与质量保证必不可少。
 - **局限：**测量的是系统输出，而非学习——高基准准确率并不意味着教育有效性；真值与量表的质量本身有争议；可能漏掉人类感知到的教学质量。[[rismanchian-ai-education-four-decades-aixed-2026|Rismanchian 与 Doroudi]]主张，LLM 的自然语言灵活性使纯技术指标不足，需要受人类启发的评价方法——[[simulating-students|模拟学生]]、人工智能[[teacher-role|教师]]测试，以及此前只用于人类被试的行为科学分析——来判断与学习相关的质量，并主张谨慎研究 LLM 可以生成对人类学习的洞察。
 - **不相交的参与者，而非随机划分，才能防止检测器评价中的泄漏。**[[detecting-gpt-assisted-writing-stylometric-2026|Kumar 等（2026）]]用 90 位作者每人一篇未辅助和一篇改写样本构建了一个文体统计学的[[ai-detection|检测器]]，把每位参与者的所有窗口保持在同一个折中，使作者风格无法跨划分泄漏，并完全留出 18 人。随机森林达到 ROC-AUC 0.870、F1 0.842，但把 18 篇独立撰写的文档中的 4 篇标记为 GPT 辅助（22.2%）；作者把这个假阳性率视为与部署相关的结果，并把该模型定位为决策支持，而非自动化的学术不端筛查。
-- **范例：**[[teachbench-llm-teaching-evaluation]]、[[jeon-isd-agent-bench-2026]]、[[ground-truth-reliability-aied]]、[[cong-confidence-asag-2026]]、[[drawedumath-vlm-struggling-students-2026]]。
-- **自动化流水线的报告标准，与经过审计的基准。**两篇 2026 年论文把方法论责任延伸到研究之外。PRISMA-LLM 映射了 888 篇综述自动化论文和 14,726 条标注，发现 38.0% 的软件或产品论文没有报告任何评价，而 LLM 论文为 9.3%，且 52% 的仅正面 LLM 评价使一个高门槛关切未被满足；论文提出一种报告方式，指明自动化在综述工作流的何处发挥作用（[[prisma-llm-ai-assisted-systematic-reviews-2026]]）。对六个[[physics-education|物理]]基准的专家重评分审计在工具层面显示出同样的问题：250 个被审计的驳回中只有 12 个（4.80%）是真正的模型错误，而 143 个是题目缺陷、95 个是评分错误（[[frontier-models-physics-benchmark-audit-2026]]）。二者都主张，计算评价需要一份经过审计的误差预算，其结果才能被当作关于学习者或模型的发现来读。
+- **范例：**[[teachbench-llm-teaching-evaluation|Li (2026)]]、[[jeon-isd-agent-bench-2026|Jeon (2026)]]、[[ground-truth-reliability-aied|Thomas (2026)]]、[[cong-confidence-asag-2026|Cong (2026)]]、[[drawedumath-vlm-struggling-students-2026|Lucy (2026)]]。
+- **自动化流水线的报告标准，与经过审计的基准。**两篇 2026 年论文把方法论责任延伸到研究之外。PRISMA-LLM 映射了 888 篇综述自动化论文和 14,726 条标注，发现 38.0% 的软件或产品论文没有报告任何评价，而 LLM 论文为 9.3%，且 52% 的仅正面 LLM 评价使一个高门槛关切未被满足；论文提出一种报告方式，指明自动化在综述工作流的何处发挥作用（[[prisma-llm-ai-assisted-systematic-reviews-2026|Zabaleta and Lin (2026)]]）。对六个[[physics-education|物理]]基准的专家重评分审计在工具层面显示出同样的问题：250 个被审计的驳回中只有 12 个（4.80%）是真正的模型错误，而 143 个是题目缺陷、95 个是评分错误（[[frontier-models-physics-benchmark-audit-2026|Ansari (2026)]]）。二者都主张，计算评价需要一份经过审计的误差预算，其结果才能被当作关于学习者或模型的发现来读。
 - **把与人类一致性的核查内置到检测器开发中，而不是事后补。**[[baker-taylorizable-process-textual-detector-development-2026|Baker 及其同事（2026）]]为认知构念的文本检测器提出了一个七步流程——数据集选择、构念定义、编码手册起草、人类评分者间核查、类别精炼、检测器构建与应用——使在人工编码标签上的可靠性先于任何[[llm|LLM]]-as-judge 部署。它要求使用机会校正的一致性指标（Cohen's 或 Fleiss's κ、Krippendorff's α）、学生层面的交叉验证与亚组误差分析作为最低标准，并主张一旦此类[[educational-nlp|检测器]]进入部署平台，误测就会成为伤害的来源。
 
 ### 其他设计：纵向、案例与模拟研究

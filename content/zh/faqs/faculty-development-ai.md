@@ -1,17 +1,20 @@
 ---
 title: "应当如何为人工智能设计真正改变教学实践的教师发展项目？"
 created: "2026-09-22T19:49:53-04:00"
-updated: "2026-11-07T17:17:38-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 weight: 65
 type: faq
 foundations: [educational-development, teacher-role, teacher-ai-competency]
+connected_videos: [educators-ai-evolution]
+connected_podcasts: [orchestrators-not-sages]
+connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
 methods: [mixed-methods-research]
 research_method: [survey, case study]
 audience: [faculty developers, administrators]
 discipline: [teacher education]
 level: [higher ed, k 12]
 institutions: [change-management]
-source_updated: "2026-11-06T13:59:54-05:00"
+source_updated: "2026-11-20T08:06:12-05:00"
 translation_of: faqs/faculty-development-ai
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
@@ -45,7 +48,7 @@ pedagogy: [tpack]
 
 **2.** 把核验、披露与风险控制放进工作模板——那里才会被用到——这样心慌的参与者有个地方安放担忧。
 
-**3.** 把时数花在评价与量规上：基线时最弱，也是测得增益最大的那部分。
+**3.** 把时数花在评价与[[rubrics|量规]]上：基线时最弱，也是测得增益最大的那部分。
 
 **4.** 按[[discipline-specific-aied|学科专属]]分组，再在组内按经验分层。
 
@@ -67,7 +70,7 @@ pedagogy: [tpack]
 
 ## 别再把技能不足当成缺的那一块
 
-诱人的诊断是能力缺口，靠更好的讲授补上。[[ai-teaching-innovation-ai-tpack-2026|Bai 与 Hsieh（2026）]]用 [[tpack|AI-TPACK]] 量表调查了 898 名大学教师，发现那些理解生成式工具如何工作、或能熟练操作它们的教师，报告发明并实施新[[pedagogy|教学实践]]的可能性并不高于做不到的人。整合的 AI-TPACK 构念根本没有通向创新行为的直接路径。它的影响全部经由 [[ai-literacy]]、教学 [[self-efficacy|自我效能]]和职业身份起作用。
+诱人的诊断是能力缺口，靠更好的讲授补上。[[ai-teaching-innovation-ai-tpack-2026|Bai 与 Hsieh（2026）]]用 [[tpack|AI-TPACK]] 量表调查了 898 名大学教师，发现那些理解生成式工具如何工作、或能熟练操作它们的教师，报告发明并实施新[[pedagogy|教学实践]]的可能性并不高于做不到的人。整合的 AI-TPACK 构念根本没有通向创新行为的直接路径。它的影响全部经由 [[ai-literacy|AI 素养]]、教学 [[self-efficacy|自我效能]]和职业身份起作用。
 
 这改变了场次的目的。工具巡览对这三者一个都不触及。而一场让教师改写自己的作业、为改动辩护、并听到同事认同它更好的课，同时触及三者——这就是为什么作品循环即使内容更薄也胜过演示。
 
@@ -161,4 +164,4 @@ pedagogy: [tpack]
 
 ## 接下来读什么
 
-[[faculty-ai-competencies]] 讲能力目标本身，[[teacher-ai-competency|教师 AI 能力]]和[[educational-development|教师发展]]承载其背后的框架材料。要把 AI 结构化进一门课程而不是一场工作坊，见 [[designing-ai-into-learning]]；更大的制度图景见 [[top-10-findings-ai-education-instructors]] 和 [[institutional-ai-policy]]。
+[[faculty-ai-competencies|在人工智能方面，教师需要具备哪些能力？]] 讲能力目标本身，[[teacher-ai-competency|教师 AI 能力]]和[[educational-development|教师发展]]承载其背后的框架材料。要把 AI 结构化进一门课程而不是一场工作坊，见 [[designing-ai-into-learning|应当如何把人工智能设计进学习体验之中？]]；更大的制度图景见 [[top-10-findings-ai-education-instructors|在人工智能教育研究中，教师最应该了解的 10 项主要发现是什么？]] 和 [[institutional-ai-policy|我们如何撰写并落实一项机构层面的人工智能政策？]]。

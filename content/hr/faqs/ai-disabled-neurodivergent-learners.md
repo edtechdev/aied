@@ -69,7 +69,6 @@ Slika za [[higher-ed|visoko obrazovanje]] najslabiji je dio dokaza i dio najbli�
 
 Osnovnoškolske učionice sada imaju vlastiti pregled opsega. [[gibson-neuro-inclusive-edtech-scoping-2026|Gibson, Tervola i Goodacre (2026)]] prosijali su 3.340 zapisa iz šest baza i uključili 93 studije obrazovne tehnologije za neuroinkluzivne osnovnoškolske učionice. Autizam je bio najistraženiji profil (n = 37, 39,8%); proširena stvarnost (n = 26), robotika (n = 14) i sustavi vođeni umjetnom inteligencijom (n = 12) predvodili su tehnološke kategorije, dok su asistivne i pristupačne tehnologije pale ispod 5%. Društveni, komunikacijski i ishodi vršnjačke interakcije bili su zanemareni; procesi dizajna nisu bili izviješteni u 43,0% studija, dizajn koji vode istraživači u 39,8%, a sudizajn u 17,2%, dok je samo jedna studija (1,1%) učinila djecu partnerima u dizajnu. Pregled ne utvrđuje da ijedan proizvod djeluje; pokazuje gdje su primarni dokazi tanki i čija se prosudba računa kao vrijednost.
 
-
 ## Odlučite mijenjate li dizajn ili prilagodbu
 
 Univerzalni dizajn uklanja potrebu da se student izjasni kao onaj kome je potrebna posebna prilagodba. Prilagodba zahtijeva upravo to, a stigma je dio cijene. Stoga, kad se pokaže da je prepreka zajednička, promjena dizajna je bolja kupnja: doseže studente koji se nikada ne izjasne.

@@ -47,7 +47,7 @@ Bir öğretim elemanı ya da öğrenci, öğretme kararından önce bir veri kar
 
 Aracın neyi iyi yaptığını bilin. Üretilen metin taslak yazma, yeniden yapılandırma ve özetlemede en güçlü, aritmetik, atıflar ve güncel olgular gerektiren her şeyde en zayıftır. Size neye mal olduğunu da bilin. Ücretsiz bir katman ücretsizdir çünkü kullanım üründür ya da katman değişecektir ve ikisi de bir çıkışı akılda tutmak için nedendir.
 
-İki soru kalıyor. Başka kim etkileniyor, çünkü bir dersi yeniden biçimlendiren bir araç, içindeki öğrenciler için bir karardır. Ve izin verilip verilmediği: varsa politikayı bir kez okuyun ve yoksa [[shadow-ai]] kanıtı, zaten varsayılan olarak politika yaptığınızı gösteriyor.
+İki soru kalıyor. Başka kim etkileniyor, çünkü bir dersi yeniden biçimlendiren bir araç, içindeki öğrenciler için bir karardır. Ve izin verilip verilmediği: varsa politikayı bir kez okuyun ve yoksa [[shadow-ai|gölge YZ]] kanıtı, zaten varsayılan olarak politika yaptığınızı gösteriyor.
 
 Kaba kural: onaylanmış araç erişilebilir olduğunda onu kullanın, olmadığında ne yaptığınızı ve nedenini yazın. Bu kayıt, yargı daha sonra sorgulandığında sizi koruyan şeydir.
 
@@ -63,7 +63,7 @@ Kendi barındırdığınız bir platform veriyi daha yakın tutar. [Amplify GenA
 
 Aracı sağlayıcılar üzerinde bir ağ geçidi, birkaç hizmetin önüne tek bir giriş kapısı koyar. Kotalar, SSO, günlükleme ve bölgesel yönlendirme taşır; Fontys 300 kullanıcı için aylık \$500 tavanının altında bir tane çalıştırdı ve bu tavan hiç aşılmadı, [MindRouter](/aied/resources/mindrouter/) ise role göre ağırlıklı zamanlama ve enerji ölçümü ekler.
 
-Kendi çıkarımınız en pahalı ve en bağımsız biçimdir. Purdue'nun iki hizmeti, personel hariç yaklaşık \$100.000 donanımla, 10'dan fazla [[open-source]] model üzerinde 1000'den fazla kullanıcıya ulaştı. Bir düzenleyiciye satıcının iznini istemeden yanıt verir.
+Kendi çıkarımınız en pahalı ve en bağımsız biçimdir. Purdue'nun iki hizmeti, personel hariç yaklaşık \$100.000 donanımla, 10'dan fazla [[open-source|açık kaynak]] model üzerinde 1000'den fazla kullanıcıya ulaştı. Bir düzenleyiciye satıcının iznini istemeden yanıt verir.
 
 Son biçim, hâlihazırda çalıştırdığınız araçların içindeki YZ'dir: bir Moodle soru türü, bir tartışma platformunun YZ ortağı, bir makale geri bildirim aracı. Düşük yük ve ders ders değişim, merkezde az şey öğrenilerek.
 

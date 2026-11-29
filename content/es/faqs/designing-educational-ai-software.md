@@ -4,6 +4,7 @@ created: "2026-09-22T18:29:07-04:00"
 updated: "2026-11-23T14:15:00-05:00"
 type: faq
 connected_faqs: [developing-ai-tutor, designing-ai-into-learning, making-ai-better-at-supporting-learning]
+connected_podcasts: [friction-is-your-friend]
 weight: 64
 audience: [educational technology developers, software developers, instructional designers]
 foundations: [learning-design]
@@ -62,7 +63,7 @@ Un detalle es barato ahora y caro después: estos docentes querían transparenci
 
 La síntesis sobre [[pedagogical-safety|seguridad pedagógica]] sostiene que las pruebas de seguridad convencionales son insuficientes para la educación. Un sistema puede evitar el contenido tóxico y aun así causar daño al revelar en exceso las respuestas, reforzar [[misconceptions|concepciones erróneas]], suprimir la reflexión, fomentar la dependencia o desviarse de los objetivos instruccionales.
 
-El [[benchmark]] de [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] lo pone en cifras. En todos los modelos evaluados, desde los modelos abiertos de 3,8B hasta GPT-5-mini, el daño [[pedagogy|pedagógico]] fue universal, la escala no mejoró la seguridad de forma fiable y las tasas de fallo escalaron del 17,7% en interacciones de un solo turno al 77,8% en conversaciones de varios turnos. Los patrones de infracción variaron según la materia. Su taxonomía de 11 dimensiones y 48 subriesgos cubre categorías cognitivas, epistémicas, [[metacognition|metacognitivas]], [[motivation|motivacionales]] y afectivas, del desarrollo, de equidad y de alineación instruccional, y funciona como lista de verificación de diseño además de como batería de pruebas.
+El [[benchmark|punto de referencia]] de [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] lo pone en cifras. En todos los modelos evaluados, desde los modelos abiertos de 3,8B hasta GPT-5-mini, el daño [[pedagogy|pedagógico]] fue universal, la escala no mejoró la seguridad de forma fiable y las tasas de fallo escalaron del 17,7% en interacciones de un solo turno al 77,8% en conversaciones de varios turnos. Los patrones de infracción variaron según la materia. Su taxonomía de 11 dimensiones y 48 subriesgos cubre categorías cognitivas, epistémicas, [[metacognition|metacognitivas]], [[motivation|motivacionales]] y afectivas, del desarrollo, de equidad y de alineación instruccional, y funciona como lista de verificación de diseño además de como batería de pruebas.
 
 Lea la cifra de escalada como una afirmación sobre su plan de pruebas. Un tutor que supera mil sondas de un solo turno puede fallar cuatro conversaciones de cada cinco en cuanto un estudiante lo cuestiona o pregunta por tercera vez. Construya el arnés de varios turnos antes de la demostración.
 
@@ -80,13 +81,13 @@ Mantenga la rúbrica y las instrucciones fuera de la ventana de contexto que con
 
 ## Ofrezca andamiaje al trabajo en lugar de completarlo
 
-Un sistema que responde termina con el pensamiento que se compró para apoyar. Dos piezas pertenecen al ticket: una puerta de intento, para que no aparezca ninguna salida antes de que el estudiante comprometa algo, y una [[human-in-the-loop-ai|vía de escalamiento humano]] con un destino nombrado, que en un producto de aula significa el docente, en una forma sobre la que un docente pueda actuar. El [[scaffolding|andamiaje]] y el patrón [[socratic-method|socrático]] son las versiones de producto de lo que un plan de clase hace a mano; [[developing-ai-tutor]] cubre el diagnóstico, las escaleras de pistas y la retroalimentación en detalle.
+Un sistema que responde termina con el pensamiento que se compró para apoyar. Dos piezas pertenecen al ticket: una puerta de intento, para que no aparezca ninguna salida antes de que el estudiante comprometa algo, y una [[human-in-the-loop-ai|vía de escalamiento humano]] con un destino nombrado, que en un producto de aula significa el docente, en una forma sobre la que un docente pueda actuar. El [[scaffolding|andamiaje]] y el patrón [[socratic-method|socrático]] son las versiones de producto de lo que un plan de clase hace a mano; [[developing-ai-tutor|¿Cuáles son las buenas prácticas para desarrollar un tutor de IA eficaz?]] cubre el diagnóstico, las escaleras de pistas y la retroalimentación en detalle.
 
 ## Ponga la accesibilidad y la equidad en la especificación
 
-Los requisitos de accesibilidad son lo bastante concretos para un sprint: operabilidad con teclado, compatibilidad con lectores de pantalla, subtítulos y transcripciones, contraste adecuado, alternativas textuales utilizables y compatibilidad con [[ai-technologies|tecnologías]] de asistencia. Las funciones de accesibilidad generadas por IA también necesitan control de calidad. Véase [[accessibility]].
+Los requisitos de accesibilidad son lo bastante concretos para un sprint: operabilidad con teclado, compatibilidad con lectores de pantalla, subtítulos y transcripciones, contraste adecuado, alternativas textuales utilizables y compatibilidad con [[ai-technologies|tecnologías]] de asistencia. Las funciones de accesibilidad generadas por IA también necesitan control de calidad. Véase [[accessibility|accesibilidad]].
 
-Las pruebas de equidad deberían examinar toda la cadena y desagregar el comportamiento por lengua, discapacidad, cultura y otras características relevantes del estudiante, en lugar de confiar en la exactitud agregada. Un sistema que obtiene buenos resultados en promedio y malos para un grupo ha enviado el fallo a ese grupo. Véase [[bias-mitigation]] y [[equity-in-ai-education|equidad]].
+Las pruebas de equidad deberían examinar toda la cadena y desagregar el comportamiento por lengua, discapacidad, cultura y otras características relevantes del estudiante, en lugar de confiar en la exactitud agregada. Un sistema que obtiene buenos resultados en promedio y malos para un grupo ha enviado el fallo a ese grupo. Véase [[bias-mitigation|mitigación de sesgos]] y [[equity-in-ai-education|equidad]].
 
 ## Diseñe con las personas que lo van a usar
 
@@ -134,4 +135,4 @@ La accesibilidad es un ticket para más adelante. O está en la especificación 
 
 ## Adónde ir después
 
-[[developing-ai-tutor]] cubre la construcción, y [[designing-ai-into-learning]] cubre los valores pedagógicos por defecto que la rodean. Para saber si la herramienta funciona una vez desplegada, véase [[checking-whether-educational-ai-works]]; para los conceptos de seguridad que hay detrás del plan de pruebas, [[pedagogical-safety]] y [[hallucination-risk]]; para el contexto de compras, [[legal-issues-and-risks]].
+[[developing-ai-tutor|¿Cuáles son las buenas prácticas para desarrollar un tutor de IA eficaz?]] cubre la construcción, y [[designing-ai-into-learning|¿Cómo se debería diseñar la IA dentro de la experiencia de aprendizaje?]] cubre los valores pedagógicos por defecto que la rodean. Para saber si la herramienta funciona una vez desplegada, véase [[checking-whether-educational-ai-works|¿Cómo sabemos que una IA educativa funciona correctamente]]; para los conceptos de seguridad que hay detrás del plan de pruebas, [[pedagogical-safety|seguridad pedagógica]] y [[hallucination-risk|riesgo de alucinación]]; para el contexto de compras, [[legal-issues-and-risks|cuestiones]].

@@ -2,15 +2,16 @@
 title: "Aké sú osvedčené postupy a tipy pri navrhovaní efektívneho vzdelávacieho softvéru s AI?"
 created: "2026-08-25T09:20:00-04:00"
 connected_faqs: [developing-ai-tutor, designing-ai-into-learning, making-ai-better-at-supporting-learning]
+connected_podcasts: [friction-is-your-friend]
 weight: 64
 audience: [educational technology developers, software developers, instructional designers]
 foundations: [learning-design]
 ethics: [accessibility, equity-in-ai-education, pedagogical-safety]
 technology: [edtech-platform]
-updated: "2026-11-08T04:14:23-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 translation_of: faqs/designing-educational-ai-software
-source_updated: "2026-11-04T09:40:00-05:00"
+source_updated: "2026-11-20T07:39:42-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
@@ -30,7 +31,7 @@ Odpoveď je užšia, než predpokladá väčšina špecifikácií produktu. Vzde
 
 **1.** Zapíšte, o čom rozhoduje systém a o čom rozhoduje učiteľ. Táto hranica sa stane architektúrou.
 
-**2.** Hodnoťte interakciu v mnohých kolách a s vedomím odboru na reálnom [[curriculum-design|kurikule]], nie jednotlivé prompty voči všeobecnej bezpečnostnej rubrike.
+**2.** Hodnoťte interakciu v mnohých kolách a s vedomím odboru na reálnom [[curriculum-design|kurikule]], nie jednotlivé prompty voči všeobecnej bezpečnostnej [[rubrics|rubrike]].
 
 **3.** Ukotvite odpovede v schválenom obsahu a overovací komponent držte oddelene od konverzačného.
 
@@ -72,7 +73,7 @@ Držte rubriku a pokyny mimo kontextového okna, ktoré študent ovláda, odstra
 
 ## Podopierajte prácu lešením, nedokončujte ju
 
-Systém, ktorý odpovedá, ukončuje myslenie, kvôli ktorému bol kúpený. Do tiketu patria dve veci: brána pokusu, aby sa neobjavil žiadny výstup skôr, než študent niečo zaviaže, a [[human-in-the-loop-ai|cesta ľudskej eskalácie]] s menovaným cieľom, čo pri produkte pre triedu znamená učiteľa, vo forme, s ktorou učiteľ dokáže pracovať. [[scaffolding|Lešenie]] a [[socratic-method|sokratovský]] vzorec sú produktovými verziami toho, čo plán hodiny robí ručne; [[developing-ai-tutor]] pokrýva diagnostiku, rebríky nápovedí a spätnú väzbu podrobne.
+Systém, ktorý odpovedá, ukončuje myslenie, kvôli ktorému bol kúpený. Do tiketu patria dve veci: brána pokusu, aby sa neobjavil žiadny výstup skôr, než študent niečo zaviaže, a [[human-in-the-loop-ai|cesta ľudskej eskalácie]] s menovaným cieľom, čo pri produkte pre triedu znamená učiteľa, vo forme, s ktorou učiteľ dokáže pracovať. [[scaffolding|Lešenie]] a [[socratic-method|sokratovský]] vzorec sú produktovými verziami toho, čo plán hodiny robí ručne; [[developing-ai-tutor|Aké sú osvedčené postupy pri vývoji účinného AI tútora?]] pokrýva diagnostiku, rebríky nápovedí a spätnú väzbu podrobne.
 
 ## Dajte prístupnosť a rovnosť do špecifikácie
 
@@ -126,4 +127,4 @@ Prístupnosť je neskorší tiket. Buď sedí v špecifikácii, alebo sa stane p
 
 ## Kam ísť ďalej
 
-[[developing-ai-tutor]] pokrýva stavbu a [[designing-ai-into-learning]] pokrýva pedagogické predvolené nastavenia okolo nej. Či vec funguje po nasadení, pozri [[checking-whether-educational-ai-works]]; bezpečnostné koncepty za testovacím plánom [[pedagogical-safety]] a [[hallucination-risk]]; kontext obstarávania [[legal-issues-and-risks]].
+[[developing-ai-tutor|Aké sú osvedčené postupy pri vývoji účinného AI tútora?]] pokrýva stavbu a [[designing-ai-into-learning|ako má byť AI začlenená do učebnej skúsenosti?]] pokrýva pedagogické predvolené nastavenia okolo nej. Či vec funguje po nasadení, pozri [[checking-whether-educational-ai-works|ako vieme, že vzdelávacia AI funguje správne, a nielen dobre skóruje?]]; bezpečnostné koncepty za testovacím plánom [[pedagogical-safety]] a [[hallucination-risk]]; kontext obstarávania [[legal-issues-and-risks]].

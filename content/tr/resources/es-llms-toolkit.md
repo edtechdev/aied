@@ -47,4 +47,4 @@ Araç seti bir araştırma prototipi, bir LMS entegrasyonu ya da barındırılan
 
 ## Bağlı kavramlar
 
-[[intelligent-tutoring]], [[llm]], [[agentic-ai]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]
+[[intelligent-tutoring|Akıllı özel öğretim]], [[llm|büyük dil modelleri]], [[agentic-ai|etkenik YZ]], [[knowledge-tracing|bilgi i̇zleme]], [[assessment|değerlendirme]], [[explainable-ai|açıklanabilir YZ]]

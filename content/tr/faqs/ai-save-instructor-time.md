@@ -33,7 +33,7 @@ Sekizinci haftanın perşembe gecesi. Pazartesiye üç ders taslağı yetişecek
 
 İkiniz de aynı aracı anlatıyorsunuz. Araç, zaten düzenleyeceğiniz materyalin ilk taslağını yazarken zaman kazandırır ve belirli bir öğrenci hakkında bir yargıya yönelttiğinizde zaman kaybettirir. Kazanımın size ait olup olmadığı ise çoğu öğretim üyesinin hiç vermediği bir karara bağlı: geri kazanılan saatler ne için.
 
-Toplantı için özet şu: ilk taslağı devredin, yargıyı kendinizde tutun. Ders taslakları, çözümlü örnekler, tartışma soruları, [[formative-assessment|biçimlendirici]] kısa sınav maddeleri, alternatif açıklamalar, ölçüt metinleri ve rutin idari yazışmalar tanımlayabileceğiniz, denetleyebileceğiniz ve düzeltebileceğiniz işlerdir. Amaçlar, final notları ve belirli bir öğrenciye dair her türlü karar sizde kalır. Serbest kalan saatin ne satın aldığını adlandırın, çünkü zaman tasarrufuna dair kanıt, zamanın nereye gittiğine dair kanıttır.
+Toplantı için özet şu: ilk taslağı devredin, yargıyı kendinizde tutun. Ders taslakları, çözümlü örnekler, tartışma soruları, [[formative-assessment|biçimlendirici]] kısa sınav maddeleri, alternatif açıklamalar, [[rubrics|ölçüt]] metinleri ve rutin idari yazışmalar tanımlayabileceğiniz, denetleyebileceğiniz ve düzeltebileceğiniz işlerdir. Amaçlar, final notları ve belirli bir öğrenciye dair her türlü karar sizde kalır. Serbest kalan saatin ne satın aldığını adlandırın, çünkü zaman tasarrufuna dair kanıt, zamanın nereye gittiğine dair kanıttır.
 
 ## Kısa özet
 
@@ -77,11 +77,11 @@ Uyarı, toplantıya taşınacak cümledir. En alt çeyrek hiçbir iyileşme gös
 
 ## Tasarrufu hissedin değil, ölçün
 
-Zaman tasarrufu, öğretim üyelerinin kendileri hakkında en güvenilir biçimde yanıldığı iddiadır. 2.691 katılımcıyla yapılan üç ön kayıtlı çalışmada insanlar YZ'yi ne sıklıkla kullandıklarını küçümsedi ve tasarruf ettiği zaman ve çabayı abarttı; görevleri daha hızlı ve daha kolay bildirirken nesnel ölçümler hiçbir fark göstermedi. Aracı bir oturumda daha erken kullanmak sonradan daha çok kullanmayı yordadı, yani hata tek bir öğleden sonra içinde bileşik hâle geliyor ([[efficiency-gain-illusion-ai-overreliance]]).
+Zaman tasarrufu, öğretim üyelerinin kendileri hakkında en güvenilir biçimde yanıldığı iddiadır. 2.691 katılımcıyla yapılan üç ön kayıtlı çalışmada insanlar YZ'yi ne sıklıkla kullandıklarını küçümsedi ve tasarruf ettiği zaman ve çabayı abarttı; görevleri daha hızlı ve daha kolay bildirirken nesnel ölçümler hiçbir fark göstermedi. Aracı bir oturumda daha erken kullanmak sonradan daha çok kullanmayı yordadı, yani hata tek bir öğleden sonra içinde bileşik hâle geliyor ([[efficiency-gain-illusion-ai-overreliance|Yu, 2026]]).
 
 İşe yarayan şey [[metacognition|üstbilişsel]] kalibrasyondur ve ucuz sürümü bir kayıttır. İki hafta boyunca yinelenen üç görevde başlangıç ve bitiş saatlerini not edin; biri araçla, ikisi araçsız. Bir görevde büyük ve gerçek bir tasarruf, birkaçında hiç tasarruf olmamasını ve bir ikisinde aracın kazancı yiyen bir inceleme adımı eklemesini bekleyin.
 
-Çaba ile yetenek de ayrışır. 13 yükseköğretim öğretmeniyle yapılan bir denek-içi çalışma, YZ erişiminin [[learning-design|öğrenme tasarımının]] algılanan bilişsel çabasını ortanca 6,33'ten 3,33'e düşürdüğünü (p = 0,004), üzerine eklenen [[prompt-engineering|istem]] eğitiminin ise tasarımların kalitesini iyileştirmediğini buldu ([[pishtari-teacher-ai-training-learning-design-2026]]). Perşembe gecesi daha az zorlanmak gerçek bir yarardır. Tasarımların iyileştiğinin kanıtı değildir.
+Çaba ile yetenek de ayrışır. 13 yükseköğretim öğretmeniyle yapılan bir denek-içi çalışma, YZ erişiminin [[learning-design|öğrenme tasarımının]] algılanan bilişsel çabasını ortanca 6,33'ten 3,33'e düşürdüğünü (p = 0,004), üzerine eklenen [[prompt-engineering|istem]] eğitiminin ise tasarımların kalitesini iyileştirmediğini buldu ([[pishtari-teacher-ai-training-learning-design-2026|Pishtari, 2026]]). Perşembe gecesi daha az zorlanmak gerçek bir yarardır. Tasarımların iyileştiğinin kanıtı değildir.
 
 ## Amaçları ve final notlarını kendi tarafınızda tutun
 
@@ -101,7 +101,7 @@ Puanlama, görünen getirisi en büyük ve taşınabilirliği en zayıf görevdi
 
 ## Size geri dönecek olanlar
 
-**"Denedim ve çıktı geneldi."** Araştırmadaki öğretmenlerin çoğu ilk sonucu alıp takip istemleriyle yinelemek yerine elle düzenledi. Sınıf düzeyinizi, okumanızı, son üç kısa sınav maddenizi ve iyi bir örneğin nasıl göründüğünü veren ikinci ve üçüncü tur, çıktıyı araç değiştirmekten daha çok değiştirir. [[ai-literacy]] ucuz yatırımdır ve [[prompt-engineering|istem iyileştirme]] onun karşılığını verdiği yerdir.
+**"Denedim ve çıktı geneldi."** Araştırmadaki öğretmenlerin çoğu ilk sonucu alıp takip istemleriyle yinelemek yerine elle düzenledi. Sınıf düzeyinizi, okumanızı, son üç kısa sınav maddenizi ve iyi bir örneğin nasıl göründüğünü veren ikinci ve üçüncü tur, çıktıyı araç değiştirmekten daha çok değiştirir. [[ai-literacy|YZ okuryazarlığı]] ucuz yatırımdır ve [[prompt-engineering|istem iyileştirme]] onun karşılığını verdiği yerdir.
 
 **"Hızlanırsam zaman toplantılarla doldurulur."** Muhtemelen ve bir tasarrufun yok olmasının en yaygın yolu bu. Varış noktasını, boşluk dolmadan önce, bölüm başkanınızın görebileceği biçimde yazıya geçirin.
 
@@ -125,4 +125,4 @@ Puanlama, görünen getirisi en büyük ve taşınabilirliği en zayıf görevdi
 
 ## Nereye gidilecek
 
-[[ai-feedback-at-scale]] geri bildirim sorusunu daha ileri taşıyor; [[faculty-ai-competencies]] ve [[faculty-development-ai]] ise bunun bireysel denemelere bağlı kalmaması için bir bölümün neler kurabileceğini ele alıyor. [[redesign-assessment-ai-era]] ve [[reduce-ai-cheating]] değerlendirmeyle ilgili sonuçları işliyor. [[ai-changing-teaching-workflows]] hazırlık rakamlarının arkasındaki makale ve [[human-in-the-loop-ai|insan gözetimi]] bu sayfanın etrafında döndüğü ilke.
+[[ai-feedback-at-scale|YZ ölçekte daha i̇yi geri bildirim vermeme nasıl yardım edebilir?]] geri bildirim sorusunu daha ileri taşıyor; [[faculty-ai-competencies|Akademisyenlerin YZ konusunda hangi yetkinliklere i̇htiyacı var?]] ve [[faculty-development-ai|uygulamada gerçekten değişim yaratacak akademik personel gelişimini nasıl tasarlarım?]] ise bunun bireysel denemelere bağlı kalmaması için bir bölümün neler kurabileceğini ele alıyor. [[redesign-assessment-ai-era|Notanın öğrencinin ne bildiği ya da ne yapabildiği konusunda hâlâ savunulabilir bir şey söylemesi i̇çin değerlendirmeyi nasıl yeniden tasarlarım?]] ve [[reduce-ai-cheating|kursumda YZ ile aldatmayı nasıl azaltabilirim?]] değerlendirmeyle ilgili sonuçları işliyor. [[ai-changing-teaching-workflows|Ler (2026)]] hazırlık rakamlarının arkasındaki makale ve [[human-in-the-loop-ai|insan gözetimi]] bu sayfanın etrafında döndüğü ilke.

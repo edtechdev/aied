@@ -2,15 +2,16 @@
 title: "Hvordan bør jeg integrere AI-kompetence i mit kursus?"
 created: "2026-08-24T09:50:00-04:00"
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
+connected_podcasts: [friction-is-your-friend]
 weight: 86
 foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
 level: [higher ed]
 audience: [instructors, instructional designers]
-updated: "2026-11-15T16:01:30-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 type: faq
 translation_of: faqs/incorporating-ai-literacy
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:39:42-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
@@ -64,7 +65,7 @@ Det mønster, der er værd at bygge en opgave omkring, er plausibelt, men ufuldk
 
 Behandl det som en kompetence, du underviser i, fordi den ikke kommer med fagviden. I syntesen om datalogiuddannelse klarede studerende sig signifikant *dårligere* på at rette AI-genereret kode end på traditionelle [[summative-assessment|eksamensopgaver]] i programmering. Det er direkte evidens for, at evaluering og reparation af output ikke overføres automatisk fra generel faglig færdighed, og at studerende uden undervisning vil aflevere forkert arbejde igen uden at bemærke det. Gennemgangen folder det ind i sin VIE-ramme (Verifikation, Implementering, Ligestilling) og argumenterer for, at kritisk engagement bør være en bedømt, observerbar komponent af studerendes arbejde, og kalder det »den fælles mekanisme, der forbinder hver effektiv intervention i korpus«.
 
-Praktisk version: én rubriklinje for den fejl, du forventede, de ville fange, én for reparationen, én for begrundelsen. Hvis kritikken ikke bærer point, får den tre sætninger på vej ud ad døren.
+Praktisk version: én [[rubrics|rubriklinje]] for den fejl, du forventede, de ville fange, én for reparationen, én for begrundelsen. Hvis kritikken ikke bærer point, får den tre sætninger på vej ud ad døren.
 
 ## Gør det specifikt for dit fag, og gentag det
 

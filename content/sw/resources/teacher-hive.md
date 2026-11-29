@@ -41,7 +41,7 @@ connected_concepts: [teacher-ai-competency, generative-ai, vibe-coding, ai-liter
 
 ## Ni kwa nani
 
-Walimu wa K–12 ambao wametumia [[generative-ai|AI zalishi]] kujenga zana ndogo na wanahitaji mahali pazuri pa kuipangisha ndio hadhira kuu; jukwaa limebuniwa kwa [[vibe-coding]] badala ya watengenezaji. Wabuni wa mafunzo na waelimishaji wa walimu wanaweza kutumia mikusanyiko kama mifano na kama njia isiyo na hatari kubwa ya kujenga [[teacher-ai-competency|uwezo wa AI wa mwalimu]].
+Walimu wa K–12 ambao wametumia [[generative-ai|AI zalishi]] kujenga zana ndogo na wanahitaji mahali pazuri pa kuipangisha ndio hadhira kuu; jukwaa limebuniwa kwa [[vibe-coding|kuandika kwa hisia]] badala ya watengenezaji. Wabuni wa mafunzo na waelimishaji wa walimu wanaweza kutumia mikusanyiko kama mifano na kama njia isiyo na hatari kubwa ya kujenga [[teacher-ai-competency|uwezo wa AI wa mwalimu]].
 
 ## Vidokezo na tahadhari
 

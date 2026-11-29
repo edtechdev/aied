@@ -46,4 +46,4 @@ Repozytorium jest objęte licencją MIT i można je swobodnie klonować, ale nie
 
 ## Powiązane pojęcia
 
-[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design]], [[intelligent-tutoring]]
+[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design|projektowanie programu nauczania]], [[intelligent-tutoring]]

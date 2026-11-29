@@ -51,7 +51,7 @@ connected_podcasts: [ai-literacy-output-versus-system, performance-illusion]
 
 ## Introduktion
 
-AI-kompetens har snabbt etablerats som en kärnkompetens för elever, pedagoger och institutioner i takt med att [[generative-ai|generativ AI]] integreras i utbildningen. Till skillnad från allmän digital kompetens kräver AI-kompetens förståelse för probabilistiska system som kan hallucinera, uppvisa [[bias-mitigation|bias]] och flytta [[agency|handlingsutrymme]] från människa till maskin — vilket gör [[critical-thinking|kritiskt tänkande]] och [[cognitive-offloading|överberoende]] centrala för begreppet. Huruvida den kompetensramen är tillräcklig, eller om den framtvingar en konsumentorientering mot AI, är en levande kritik som utvecklas under [[critiques-of-ai-in-education|Kritik av AI i utbildningen]].
+AI-kompetens har snabbt etablerats som en kärnkompetens för elever, pedagoger och institutioner i takt med att [[generative-ai|generativ AI]] integreras i utbildningen. Till skillnad från allmän digital kompetens kräver AI-kompetens förståelse för probabilistiska system som kan hallucinera, uppvisa [[bias-mitigation|bias]] och flytta [[agency|handlingsutrymme]] från människa till maskin — vilket gör [[critical-thinking|kritiskt tänkande]] och [[cognitive-offloading|överberoende]] centrala för begreppet. Huruvida den kompetensramen är tillräcklig, eller om den framtvingar en konsumentorientering mot AI, är en levande kritik som utvecklas under [[critiques-of-ai-in-education|Kritik av AI]].
 
 ## Den vokabulär en lärare möter
 
@@ -270,7 +270,7 @@ En annan väg till kriterieproblemet är att poängsätta beteende i stället f�
 
 ## Kopplingar mellan begrepp
 
-AI-kompetens skär in i [[intelligent-tutoring|AI-handledning]] (att förstå när och hur AI-handledare är effektiva), [[teacher-ai-competency|lärares AI-kompetens]] (pedagogers beredskap), [[academic-integrity|akademisk integritet]] (att veta vad som utgör lämplig AI-användning) och [[ai-education|AI i utbildningen]] i bred bemärkelse. Den är både en förutsättning för effektiv AI-användning och ett utfall av välutformad AI-integrering — elever lär sig AI-kompetens GENOM att använda AI kritiskt, inte bara genom att lära sig OM AI.
+AI-kompetens skär in i [[intelligent-tutoring|AI-handledning]] (att förstå när och hur AI-handledare är effektiva), [[teacher-ai-competency|lärares AI-kompetens]] (pedagogers beredskap), [[academic-integrity|akademisk integritet]] (att veta vad som utgör lämplig AI-användning) och [[ai-education|AI]] i bred bemärkelse. Den är både en förutsättning för effektiv AI-användning och ett utfall av välutformad AI-integrering — elever lär sig AI-kompetens GENOM att använda AI kritiskt, inte bara genom att lära sig OM AI.
 
 AI-kompetens är **tveeggad** för överberoende: [[student-dependency-on-ai-literacy-self-efficacy-2026|Maizel m.fl. (2026)]] fann att de färdighetsbaserade dimensionerna av AI-kompetens (att använda/förstå, att upptäcka) var *positivt* associerade med rapporterat AI-beroende, medan AI-[[self-efficacy|självtillit]] och akademisk tillit var negativt associerade — så tekniska AI-kompetensträningar, utan stöd för självtillit och [[self-regulated-learning|självreglerat lärande]], kan öka beroendet. AI-kompetens blir här en möjliggörande förmåga vars *riktning* beror på kompletterande motivationsresurser.
 

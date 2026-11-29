@@ -38,7 +38,7 @@ siswa yang menghasilkan penalaran, dan modelnya yang menanggapi, kebalikan dari
 ## Apa yang dapat Anda lakukan dengannya
 
 Siswa merekam penjelasan suara sambil menggambar di papan tulis. Umpan balik kembali dalam hitungan detik
-atas respons [[multimodal]] itu. Guru membuat aktivitasnya sendiri atau memakai pustaka aktivitas selaras
+atas respons [[multimodal|AI multimodal]] itu. Guru membuat aktivitasnya sendiri atau memakai pustaka aktivitas selaras
 standar, sehingga kriteria umpan baliknya mengikuti kurikulum alih-alih mengikuti vendor: FAQ-nya menyebut
 alat ini mendukung semua mata pelajaran dan usia K-12, dan mencantumkan 64 bahasa untuk umpan balik, baik
 dalam bahasa lisan siswa maupun bahasa yang dipilih guru. Dasbor guru menampilkan pola tingkat kelas

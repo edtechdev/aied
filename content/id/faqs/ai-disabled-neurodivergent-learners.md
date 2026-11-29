@@ -69,7 +69,6 @@ Gambaran [[higher-ed|pendidikan tinggi]] adalah bagian bukti yang paling lemah s
 
 Ruang kelas sekolah dasar kini memiliki tinjauan cakupan sendiri. [[gibson-neuro-inclusive-edtech-scoping-2026|Gibson, Tervola dan Goodacre (2026)]] menyaring 3.340 catatan di enam basis data dan menyertakan 93 studi tentang EdTech untuk ruang kelas sekolah dasar yang neuro-inklusif. Autisme adalah profil yang paling banyak diteliti (n = 37, 39,8%); realitas diperluas (n = 26), robotika (n = 14), dan sistem yang digerakkan AI (n = 12) memimpin kategori teknologi, sementara teknologi bantu dan aksesibilitas berada di bawah 5%. Hasil sosial, komunikatif, dan interaksi sebaya terabaikan; proses desain tidak dilaporkan pada 43,0% studi, desain yang dipimpin peneliti pada 39,8%, dan desain bersama pada 17,2%, sementara hanya satu studi (1,1%) menjadikan anak sebagai mitra desain. Tinjauan itu tidak menetapkan bahwa ada produk yang berhasil; ia menunjukkan di mana bukti primer tipis dan penilaian siapa yang dihitung sebagai nilai.
 
-
 ## Putuskan apakah Anda mengubah desain atau akomodasinya
 
 Desain universal menghapus kebutuhan mahasiswa untuk menyatakan diri sebagai pihak yang memerlukan ketentuan khusus. Akomodasi justru menuntut hal itu, dan stigma adalah bagian dari biayanya. Jadi ketika sebuah hambatan ternyata bersifat bersama, perubahan desain adalah pilihan yang lebih baik: ia menjangkau mahasiswa yang tidak pernah mengungkapkan keadaannya.

@@ -76,7 +76,7 @@ Andra trycker på det medborgerliga argumentet: att det dominerande användnings
 
 Den gemensamma rörelsen är att behandla införandet som ett politiskt och filosofiskt beslut snarare än ett tekniskt. Den gemensamma krävan är att utbildningen sätter sin egen agenda. Var kritiken skiljer sig är vad som bör ersätta den nuvarande ordningen: enaktivistiska redogörelser vill återställa förkroppsligad delaktighet, kritisk-pedagogiska redogörelser vill göra makt synlig, infrastrukturella redogörelser vill göra urvalet omstrittbart, och hållbarhetsredogörelser vill placera varaktigt lärovärde före effektivitet ([[komodromos-generative-ai-pedagogical-sustainability-2026|Komodromos, 2026]]).
 
-Dessa argument står också i spänning med fältets egen självkritik. De metodologiska problem som dokumenteras på [[limitations-in-aied-research]] — uppblåsta metaanalytiska effektstorlekar, begreppsmessig inkonsekvens, hastigheten med vilken fynd åldras — handlar om evidensens kvalitet. Dessa argument handlar om de syften evidensen tjänar. En rigorös studie av fel fråga besvarar dem inte.
+Dessa argument står också i spänning med fältets egen självkritik. De metodologiska problem som dokumenteras på [[limitations-in-aied-research|begränsningar i aIEd-forskning]] — uppblåsta metaanalytiska effektstorlekar, begreppsmessig inkonsekvens, hastigheten med vilken fynd åldras — handlar om evidensens kvalitet. Dessa argument handlar om de syften evidensen tjänar. En rigorös studie av fel fråga besvarar dem inte.
 
 ## Implikationer för praktiken
 

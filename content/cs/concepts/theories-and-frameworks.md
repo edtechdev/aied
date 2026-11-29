@@ -27,7 +27,7 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 
 *Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím.*
 
-> **Teorie a rámce** — pracovní soupis vysvětlujících a organizačních struktur, které tato znalostní báze skutečně používá. Teorie vysvětlují, proč k učení dochází ([[learning-theories]], [[self-determination-theory]], [[sociocultural-learning]], [[activity-theory-aied|teorie aktivity]]); rámce organizují rozhodnutí o návrhu, výuce a přijetí ([[tpack]], [[samr-model|SAMR]], [[technology-acceptance-model|modely přijetí technologií]], [[icap-framework|ICAP]], [[universal-design-for-learning|univerzální design učení]]); modely činí tvrzení o učení testovatelnými a vypočitatelnými ([[item-response-theory|teorie odpovědi na položku]], [[assessment-validity]], [[knowledge-tracing]]). Tuto stránku použijte k nalezení optiky, o kterou se studie opírá, nebo k výběru optiky pro vlastní práci.
+> **Teorie a rámce** — pracovní soupis vysvětlujících a organizačních struktur, které tato znalostní báze skutečně používá. Teorie vysvětlují, proč k učení dochází ([[learning-theories]], [[self-determination-theory]], [[sociocultural-learning]], [[activity-theory-aied|teorie aktivity]]); rámce organizují rozhodnutí o návrhu, výuce a přijetí ([[tpack|technologické pedagogické obsahové znalosti]], [[samr-model|SAMR]], [[technology-acceptance-model|modely přijetí technologií]], [[icap-framework|ICAP]], [[universal-design-for-learning|univerzální design učení]]); modely činí tvrzení o učení testovatelnými a vypočitatelnými ([[item-response-theory|teorie odpovědi na položku]], [[assessment-validity]], [[knowledge-tracing]]). Tuto stránku použijte k nalezení optiky, o kterou se studie opírá, nebo k výběru optiky pro vlastní práci.
 
 ## Otázky k zamyšlení
 
@@ -116,7 +116,7 @@ Dvě sousední stránky jsou záměrně o něčem jiném. [[philosophy-of-ai-in-
 ## Jak zvolit optiku, když je otázka praktická
 
 - **Vyučující** vycházející z problému mohou jít zpětně: pokud se studující nezapojují, [[icap-framework|ICAP]] a [[self-determination-theory|SDT]] pojmenovávají různé příčiny a naznačují různá řešení; pokud jde o to, zda nástroj vůbec přijmout, [[technology-acceptance-model|modely přijetí]] a [[samr-model|SAMR]] se na něj ptají na různé věci.
-- **Návrháři výuky** vytěží nejvíce z designových rámců — [[universal-design-for-learning|UDL]], [[learning-design]] a [[scaffolding]] — ve spojení s teorií, která predikuje, co se stane, když se scaffolding odstraní.
+- **Návrháři výuky** vytěží nejvíce z designových rámců — [[universal-design-for-learning|UDL]], [[learning-design|návrh výuky]] a [[scaffolding]] — ve spojení s teorií, která predikuje, co se stane, když se scaffolding odstraní.
 - **Výzkumníci** by měli uvést, který uzel studie tvrdí, a zda jej design skutečně dokáže otestovat; o tom, zda hlášený výsledek toto tvrzení podporuje, rozhodují měřicí modely ([[item-response-theory|IRT]], [[assessment-validity]], [[self-report-measures]]).
 - **Administrátoři** se s těmito rámci setkávají jako s otázkami přijetí a změny, kde se stupňový model často používá jako příběh zralosti, nikoli jako nástroj.
 

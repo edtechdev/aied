@@ -158,6 +158,6 @@ Les notes de satisfaction vous disent que les commentaires sont exacts. Dans le 
 
 ## Où aller ensuite
 
-[[feedback]] est le concept chapeau de tout le système : la fourniture, la boucle, la reprise et le contexte d'évaluation. [[ai-feedback-quality|La qualité de la rétroaction par IA]] couvre ce qui rend les commentaires générés exacts, utiles, opportuns et pédagogiquement solides, et la question pratique est de savoir quelles combinaisons de ces éléments produisent une meilleure rétroaction à l'échelle.
+[[feedback|La rétroaction]] est le concept chapeau de tout le système : la fourniture, la boucle, la reprise et le contexte d'évaluation. [[ai-feedback-quality|La qualité de la rétroaction par IA]] couvre ce qui rend les commentaires générés exacts, utiles, opportuns et pédagogiquement solides, et la question pratique est de savoir quelles combinaisons de ces éléments produisent une meilleure rétroaction à l'échelle.
 
 Les questions sur ce qu'une note devrait signifier une fois l'IA impliquée, y compris la substitution de construit, les preuves de processus authentifiées et les règles d'intégrité, relèvent de [[redesign-assessment-ai-era|repenser l'évaluation à l'ère de l'IA]] et de [[assessment-validity|la validité de l'évaluation]] plutôt que d'ici. Pour le cas particulier de l'enseignement de l'écriture, voir [[writing-instruction-ai-best-practices|les bonnes pratiques pour l'enseignement de l'écriture dans le contexte de l'IA]].

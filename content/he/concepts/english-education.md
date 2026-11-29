@@ -29,6 +29,8 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [language-learning, writing-education, reading-education, multilingual-learning, higher-ed, k-12, generative-ai, llm, automated-assessment, ai-feedback-quality, feedback-literacy, equity-in-ai-education, bias-mitigation, academic-integrity, discipline-specific-aied]
 connected_articles: [alharbi-ethical-genai-eap-2026, feedback-literacy-scripts-eap-writing, genai-differentiated-eap-reading-materials-2026, tact-pedagogically-adaptive-esl-tutoring, sutama-chatgpt-eportfolio-speaking-2026, irwin-muller-efl-peer-feedback-literacy, ai-vs-human-assessment-efl-tpck-2026, acceptance-ai-english-tools-2026, ai-tools-arab-english-classrooms, self-referential-l2-writing-llm-assessment, ai-interlocutor-l2-spoken-dialogue, genai-linguistic-diversity-academic-writing, governing-unseen-ai-literacy-language-teachers-2026, structural-silence-underrepresented-language-ai-2026, liu-emerging-tech-tefl-review-2026, bird-multimodal-educational-literature-2026, li-language-educators-genai-review-2026, zhao-ji-appraisal-human-ai-revisions-2026, ai-limitations-efl-higher-education-review-2026]
+connected_resources: [teacher-dev]
+connected_faqs: [ai-support-reading-comprehension]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -57,9 +59,9 @@ connected_articles: [alharbi-ethical-genai-eap-2026, feedback-literacy-scripts-e
 
 ## כיצד חינוך לאנגלית נבדל מלימוד שפות
 
-[[language-learning]] היא המטרייה הרחבה לרכישת כל שפה שנייה/זרה — מדוברת, כתובה ואוריינת — דרך שותפי שיחה של בינה מלאכותית, כלי הגייה, ותרגול שיחה. חינוך לאנגלית הוא המקרה ה**ייחודי-לאנגלית**, ובתוכו, EAP הוא מקרה **ייחודי-ליישוב**:
+[[language-learning|לימוד שפות]] היא המטרייה הרחבה לרכישת כל שפה שנייה/זרה — מדוברת, כתובה ואוריינת — דרך שותפי שיחה של בינה מלאכותית, כלי הגייה, ותרגול שיחה. חינוך לאנגלית הוא המקרה ה**ייחודי-לאנגלית**, ובתוכו, EAP הוא מקרה **ייחודי-ליישוב**:
 
-| ממד | [[language-learning]] | **חינוך לאנגלית (עמוד זה)** |
+| ממד | [[language-learning|לימוד שפות]] | **חינוך לאנגלית (עמוד זה)** |
 |-----------|----------------------|-----------------------------------|
 | שפת יעד | כל L2 (צרפתית, ספרדית, יפנית, …) | אנגלית ספציפית |
 | מיקוד | רכישת L2 באופן כללי: [[speech-and-voice-technologies|דיאלוג מדובר]], הגייה, אוריינות | אנגלית כיעד + היישוב האנגלי-אקדמי |
@@ -70,9 +72,9 @@ connected_articles: [alharbi-ethical-genai-eap-2026, feedback-literacy-scripts-e
 
 ## כיצד חינוך לאנגלית נבדל מחינוך כתיבה
 
-[[writing-education]] מתייחס לכתיבה ככישור קוגניטיבי ורטורי כללי — לאורך כל השפות ותחומי הדעת, מקומפוזיציה ליושר אקדמי. חינוך לאנגלית מתמקד ספציפית ב**אנגלית** ובתוך EAP, ב**יישוב האקדמי**:
+[[writing-education|כתיבה]] מתייחס לכתיבה ככישור קוגניטיבי ורטורי כללי — לאורך כל השפות ותחומי הדעת, מקומפוזיציה ליושר אקדמי. חינוך לאנגלית מתמקד ספציפית ב**אנגלית** ובתוך EAP, ב**יישוב האקדמי**:
 
-| ממד | [[writing-education]] | **חינוך לאנגלית (עמוד זה)** |
+| ממד | [[writing-education|כתיבה]] | **חינוך לאנגלית (עמוד זה)** |
 |-----------|----------------------|-----------------------------------|
 | היקף | כתיבה באופן כללי (כל שפה, כל ז'אנר) | אנגלית כשפת יעד + יישוב אנגלי אקדמי |
 | דאגה חתימתית | קומפוזיציה, עריכה, [[agency|סוכנות]], בעלות | ז'אנר EAP, יישוב אקדמי, כתיבת L2/EFL, [[feedback-literacy|אוריינות משוב]] באנגלית |

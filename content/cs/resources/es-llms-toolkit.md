@@ -47,4 +47,4 @@ Sada je výzkumný prototyp, ne integrace s LMS ani hostovaná služba doučová
 
 ## Související pojmy
 
-[[intelligent-tutoring]], [[llm]], [[agentic-ai]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]
+[[intelligent-tutoring]], [[llm]], [[agentic-ai|agentní AI]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]

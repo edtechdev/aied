@@ -46,4 +46,4 @@ Repositori ini berlisensi MIT dan gratis untuk dikloning, tetapi bukan alat mand
 
 ## Konsep terkait
 
-[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design]], [[intelligent-tutoring]]
+[[adaptive-learning|Pembelajaran adaptif]], [[knowledge-graph|graf pengetahuan]], [[assessment|penilaian]], [[personalized-learning|pembelajaran yang dipersonalisasi]], [[learning-analytics|analitik pembelajaran]], [[curriculum-design|desain kurikulum]], [[intelligent-tutoring|tutoring cerdas]]

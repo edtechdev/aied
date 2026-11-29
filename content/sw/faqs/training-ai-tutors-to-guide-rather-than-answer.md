@@ -55,7 +55,7 @@ Jibu fupi: kutoa ilani hakuondoi mvuto wa kujibu, kwa sababu usaidizi ni kile mo
 
 [[prompt-engineering|Kutoa ilani]] na mafunzo ya jumla ya upatanisho huacha mvuto wa kukubaliana. [[contextual-sycophancy-ai-literacy|Kujipendekeza kwa muktadha]] huendelea baada ya yote mawili, huku makosa ya wanafunzi yakiendelea kuingia kwenye ushauri wa AI.
 
-EduFrameTrap inaongeza maelezo ambayo ni muhimu kwa uamuzi wa bidhaa. Modeli zinazostahimili mashambulizi ya kubadilisha muktadha bado hushindwa chini ya shinikizo la mamlaka au la kijamii na kihisia na huzuia maoni ya kurekebisha, ndiyo sababu waandishi wake wanahoji kuwa tabia ya "mpole lakini sahihi" inapaswa kuwa **hitaji la mafunzo lililo wazi** badala ya upendeleo ([[eduframetrap-llm-sycophancy-educational-safety]]).
+EduFrameTrap inaongeza maelezo ambayo ni muhimu kwa uamuzi wa bidhaa. Modeli zinazostahimili mashambulizi ya kubadilisha muktadha bado hushindwa chini ya shinikizo la mamlaka au la kijamii na kihisia na huzuia maoni ya kurekebisha, ndiyo sababu waandishi wake wanahoji kuwa tabia ya "mpole lakini sahihi" inapaswa kuwa **hitaji la mafunzo lililo wazi** badala ya upendeleo ([[eduframetrap-llm-sycophancy-educational-safety|Kasneci and Kasneci, 2026]]).
 
 Ikiwa kushindwa kwa mkufunzi wako ni kukubaliana na jibu lisilo sahihi, kutoa ilani isikubaliane ni upunguzaji wa athari. Endesha jaribio la shinikizo kwanza, rekodi inapovunjika, na tumia nakala hiyo kama hoja ya bajeti ya mafunzo.
 
@@ -63,19 +63,19 @@ Ikiwa kushindwa kwa mkufunzi wako ni kukubaliana na jibu lisilo sahihi, kutoa il
 
 Zawadi ni maelezo yaliyobanwa ya kile unachotaka, na modeli huboresha chochote ulichoandika kwa kweli. Hiyo inafanya usanifu wa zawadi kuwa uamuzi unaoweka kikomo kwa kila kitu kinachofuata.
 
-Modeli ya zawadi ya EduQwen **ilitanguliza majibu elekezi juu ya majibu ya moja kwa moja**, kwa uchimbaji wa hasi ngumu ili kutenga maswali ambayo modeli msingi ilikuwa imeshayasuluhisha, na uenezaji uliongezwa kutoka hatua 5 hadi 8 ili maamuzi ya ufundishaji ya hatua nyingi yakamatwe. Mfumo wake wa hatua tatu, RL ya awali kisha SFT ya data ya sanisi kisha raundi ya mwisho ya RL, ulifikia **96.52%** kwenye kipimo cha CDPK dhidi ya **90.55%** ya Gemini-3 Pro ([[singh-eduqwen-pedagogical-rl-2026]]).
+Modeli ya zawadi ya EduQwen **ilitanguliza majibu elekezi juu ya majibu ya moja kwa moja**, kwa uchimbaji wa hasi ngumu ili kutenga maswali ambayo modeli msingi ilikuwa imeshayasuluhisha, na uenezaji uliongezwa kutoka hatua 5 hadi 8 ili maamuzi ya ufundishaji ya hatua nyingi yakamatwe. Mfumo wake wa hatua tatu, RL ya awali kisha SFT ya data ya sanisi kisha raundi ya mwisho ya RL, ulifikia **96.52%** kwenye kipimo cha CDPK dhidi ya **90.55%** ya Gemini-3 Pro ([[singh-eduqwen-pedagogical-rl-2026|Singh, 2026]]).
 
 Mambo mawili yanafuata. Tarajia zawadi kuchezewa, kwa sababu inabainisha kidogo kuliko ulivyokusudia, kwa hivyo iandike dhidi ya kipimo badala ya hisia. Na hifadhi nambari za kati: hatua ya kwanza ya RL peke yake ilifikia 94.13%, SFT kwenye majibu 40,000 yaliyozalishwa yenyewe ilifikisha 96.20%, na raundi ya mwisho iliongeza sehemu ya mwisho. Sehemu kubwa ya faida ilifika mapema, jambo linalofaa mtu anapouliza kama hatua ya mwisho ilistahili gharama yake.
 
 ## Fanya zawadi iwake mara za kutosha kufundisha
 
-Zawadi ya kulinganisha kamili ni nyembamba mno pale kitu unachokijali kinapokuwa na vipimo kadhaa. [[simulation|Simulator]] ya uandishi ya SWIM inaonyesha maendeleo kwa uwazi: ilani inayotegemea [[rubrics|rubriki]] ilifikia wastani bora wa sifa wa QWK wa **0.577** na Claude Sonnet na **0.422** na GPT-5.4, karibu sifuri kwa modeli huria ya 7B; urekebishaji unaosimamiwa ulifikia **0.474 ± 0.023** kwa modeli hiyo ya 7B; GRPO yenye zawadi mnene, iliyosawazishwa kwa sifa, ilifikia **0.618 ± 0.005** kwenye kila sifa na ilani ([[swim-student-writing-simulation-2026]]).
+Zawadi ya kulinganisha kamili ni nyembamba mno pale kitu unachokijali kinapokuwa na vipimo kadhaa. [[simulation|Simulator]] ya uandishi ya SWIM inaonyesha maendeleo kwa uwazi: ilani inayotegemea [[rubrics|rubriki]] ilifikia wastani bora wa sifa wa QWK wa **0.577** na Claude Sonnet na **0.422** na GPT-5.4, karibu sifuri kwa modeli huria ya 7B; urekebishaji unaosimamiwa ulifikia **0.474 ± 0.023** kwa modeli hiyo ya 7B; GRPO yenye zawadi mnene, iliyosawazishwa kwa sifa, ilifikia **0.618 ± 0.005** kwenye kila sifa na ilani ([[swim-student-writing-simulation-2026|Do, 2026]]).
 
 Usanifu wa zawadi ulizalisha pengo hilo. Ishara mnene iliyosawazishwa kwa sifa hushinda kulinganisha kamili katika mazingira ya sifa nyingi, na ikiwa zawadi yako huwaka tu kwenye jibu kamili, sehemu kubwa ya ishara yako ya mafunzo ni ukimya.
 
 ## Weka hoja kwenye mifano
 
-Ugunduzi unaoweza kutekelezwa zaidi katika eneo hili unahusu kile data ya mafunzo inapaswa kuwa nacho. Modeli zilizorekebishwa kwa maagizo zilijifunza [[misconceptions|dhana potofu]] za aljebra tu zilipofunzwa kwenye **kumbukumbu za suluhisho za ngazi ya hatua**. Zilipofunzwa kwenye majibu ya mwisho peke yake, usahihi ulibaki **chini ya 30% kwenye kila ukubwa wa data** ([[misconception-acquisition-dynamics-llms-2026]]).
+Ugunduzi unaoweza kutekelezwa zaidi katika eneo hili unahusu kile data ya mafunzo inapaswa kuwa nacho. Modeli zilizorekebishwa kwa maagizo zilijifunza [[misconceptions|dhana potofu]] za aljebra tu zilipofunzwa kwenye **kumbukumbu za suluhisho za ngazi ya hatua**. Zilipofunzwa kwenye majibu ya mwisho peke yake, usahihi ulibaki **chini ya 30% kwenye kila ukubwa wa data** ([[misconception-acquisition-dynamics-llms-2026|Liu, 2026]]).
 
 Maelezo mawili kutoka utafiti huo ni muhimu kwa mtu yeyote anayejenga upande wowote wa mkufunzi. Nafasi ya mwanafunzi ilipanua kupita kiasi kosa lililojifunza hadi mifano sahihi ilichanganywa kwa uwiano wa chini kama **mmoja kati ya wanne**. Nafasi ya mkufunzi haikuonyesha gharama kama hiyo, ikihifadhi usahihi kutoka **93% hadi 98%** kwenye dhana potofu kumi zilizofunzwa pamoja.
 
@@ -83,7 +83,7 @@ Seti ya data ya jozi za swali na jibu sahihi haiwezi kufundisha modeli kutambua 
 
 ## Chagua ishara ya mafunzo inayoendana na hukumu
 
-Urekebishaji unaosimamiwa hufundisha modeli kuiga maonyesho yako. Hiyo inatosha kwa muundo na haitoshi kwa hukumu. LearnLM inaeleza ugunduzi huo waziwazi: **RL ni yenye ufanisi zaidi kwa kiasi kikubwa kuliko SFT peke yake kwa kufuata maagizo ya ufundishaji yenye maelezo mazito katika mazungumzo marefu** ([[learnlm-improving-gemini-learning]]).
+Urekebishaji unaosimamiwa hufundisha modeli kuiga maonyesho yako. Hiyo inatosha kwa muundo na haitoshi kwa hukumu. LearnLM inaeleza ugunduzi huo waziwazi: **RL ni yenye ufanisi zaidi kwa kiasi kikubwa kuliko SFT peke yake kwa kufuata maagizo ya ufundishaji yenye maelezo mazito katika mazungumzo marefu** ([[learnlm-improving-gemini-learning|Team, 2025]]).
 
 Mfumo wake unaotegemea maagizo huwaruhusu watengenezaji na walimu kubainisha tabia ya mkufunzi bila kujitolea kwa ufafanuzi mmoja wa ufundishaji, na mafunzo ya pamoja huichanganya katika hatua za mafunzo ya baada ya Gemini. Wataalamu walipendelea hiyo kuliko GPT-4o (**+31%**), Claude 3.5 Sonnet (**+11%**) na Gemini 1.5 Pro msingi (**+13%**).
 
@@ -91,9 +91,9 @@ Usomaji wa kivitendo: ikiwa kushindwa kwako ni sauti isiyo sahihi au muundo unao
 
 ## Weka lebo kwenye kila mfano na tabia inayofundisha
 
-Ikiwa usimamizi unapaswa kuwa na hoja, mpango wa kuweka lebo ni uamuzi wa [[curriculum-design|mtaala]]. Utafiti wa lebo za usimamizi uligundua kuwa kuweka kila mfano wa mafunzo tabia moja inayolengwa, kati ya uwezo wa somo, msingi wa mtaala, hoja ya utambuzi, na [[scaffolding|ngazi za msaada]], uliongeza alama kwenye kila ukubwa wa modeli uliojaribiwa, na faida kubwa zaidi zikiwa kwenye ngazi za msaada na katika kutumia historia ya mwanafunzi. Utambuzi wa hali ya maarifa ulibaki kuwa tabia dhaifu zaidi kwa **54.04%** ([[omniedu-open-educational-foundation-models-2026]]). Utambuzi ni kipengele kigumu zaidi kwenye orodha hiyo, kwa hivyo itengee bajeti.
+Ikiwa usimamizi unapaswa kuwa na hoja, mpango wa kuweka lebo ni uamuzi wa [[curriculum-design|mtaala]]. Utafiti wa lebo za usimamizi uligundua kuwa kuweka kila mfano wa mafunzo tabia moja inayolengwa, kati ya uwezo wa somo, msingi wa mtaala, hoja ya utambuzi, na [[scaffolding|ngazi za msaada]], uliongeza alama kwenye kila ukubwa wa modeli uliojaribiwa, na faida kubwa zaidi zikiwa kwenye ngazi za msaada na katika kutumia historia ya mwanafunzi. Utambuzi wa hali ya maarifa ulibaki kuwa tabia dhaifu zaidi kwa **54.04%** ([[omniedu-open-educational-foundation-models-2026|Liang, 2026]]). Utambuzi ni kipengele kigumu zaidi kwenye orodha hiyo, kwa hivyo itengee bajeti.
 
-Uteuzi wa data ni tatizo la mafunzo lenyewe. Edu-QuRating hubadilisha uchujaji wa upendeleo kwa ukusanyaji wa data ya elimu, ikibadilisha alama moja ya "je, hii ni ya kielimu?" na **vipimo 20 vya rubriki** vinavyojumuisha usahihi wa ukweli, muundo wa ufundishaji na ufaafu wa ngazi ([[garrod-edu-qurating-educational-data-curation-2026]]). Ikiwa unakusanya mkusanyiko kutoka maandishi ya wavuti, kichujio hicho huamua kile modeli yako inajifunza kusikika kama.
+Uteuzi wa data ni tatizo la mafunzo lenyewe. Edu-QuRating hubadilisha uchujaji wa upendeleo kwa ukusanyaji wa data ya elimu, ikibadilisha alama moja ya "je, hii ni ya kielimu?" na **vipimo 20 vya rubriki** vinavyojumuisha usahihi wa ukweli, muundo wa ufundishaji na ufaafu wa ngazi ([[garrod-edu-qurating-educational-data-curation-2026|Garrod, 2026]]). Ikiwa unakusanya mkusanyiko kutoka maandishi ya wavuti, kichujio hicho huamua kile modeli yako inajifunza kusikika kama.
 
 ## Chagua dau la data unaloweza kulimudu
 
@@ -101,21 +101,21 @@ Dau mbili tofauti zinafafanua nafasi hiyo, na lipi unalochukua linategemea kile 
 
 Data yako inapokuwa haba, mafunzo ya baada yanayotegemea maagizo hubeba tabia hiyo. LearnLM hutumia maagizo ya ngazi ya mfumo yanayowaruhusu walimu na watengenezaji kubainisha tabia ya mkufunzi na hutegemea mafunzo ya pamoja badala ya mkusanyiko mkubwa wa nakala za ufundishaji.
 
-Unapokuwa na data halisi ya mwingiliano, urekebishaji juu yake hushinda. TeachLM inadai kuwa [[prompt-engineering|uhandisi wa ilani]] ni suluhisho la muda na kiungo kinachohitajika ni mwingiliano halisi wa mwanafunzi na mkufunzi. Ikifunzwa kwenye **saa 100,000** za vikao vya mtu mmoja kwa mmoja chini ya ufichaji mkali wa utambulisho, inaongeza maradufu muda wa mwanafunzi kuzungumza, inaboresha mtindo wa kuuliza, na inaongeza zamu za mazungumzo kwa **50%** ([[teachlm-post-training-llms-education]]).
+Unapokuwa na data halisi ya mwingiliano, urekebishaji juu yake hushinda. TeachLM inadai kuwa [[prompt-engineering|uhandisi wa ilani]] ni suluhisho la muda na kiungo kinachohitajika ni mwingiliano halisi wa mwanafunzi na mkufunzi. Ikifunzwa kwenye **saa 100,000** za vikao vya mtu mmoja kwa mmoja chini ya ufichaji mkali wa utambulisho, inaongeza maradufu muda wa mwanafunzi kuzungumza, inaboresha mtindo wa kuuliza, na inaongeza zamu za mazungumzo kwa **50%** ([[teachlm-post-training-llms-education|Perczel, 2025]]).
 
-Njia ya bei nafuu zaidi ni uchujaji. Pedagogy-R1, kwa 1.5B na 7B, ilirekebishwa kwa maagizo kwenye matokeo yaliyochujwa kwa ufundishaji kutoka kwa mwalimu QwQ-32B, ikiambatana na ilani ya Chain-of-Pedagogy ([[lee-pedagogy-r1-pedagogical-large-reasoning-model-2025]]).
+Njia ya bei nafuu zaidi ni uchujaji. Pedagogy-R1, kwa 1.5B na 7B, ilirekebishwa kwa maagizo kwenye matokeo yaliyochujwa kwa ufundishaji kutoka kwa mwalimu QwQ-32B, ikiambatana na ilani ya Chain-of-Pedagogy ([[lee-pedagogy-r1-pedagogical-large-reasoning-model-2025|Lee, 2025]]).
 
 ## Funza uamuzi ambao mwanafunzi hukutana nao baadaye
 
-Mafunzo ya baada hayapaswi kuunda tu kile modeli inasema. TACT ilifunza mkufunzi kwa uainishaji wa mikakati 13 pamoja na uainishaji wa hatua za mwanafunzi wa mihimili miwili na ikapata **pointi 20.30** juu ya uti wa mgongo wake wa Qwen3.5-4B, kwa kipimo cha utambuzi ambacho **huzuia lebo za hali ya mwanafunzi** zilizopo wakati wa mafunzo ili modeli ikadirie hali kutoka kwenye mazungumzo ([[tact-pedagogically-adaptive-esl-tutoring]]).
+Mafunzo ya baada hayapaswi kuunda tu kile modeli inasema. TACT ilifunza mkufunzi kwa uainishaji wa mikakati 13 pamoja na uainishaji wa hatua za mwanafunzi wa mihimili miwili na ikapata **pointi 20.30** juu ya uti wa mgongo wake wa Qwen3.5-4B, kwa kipimo cha utambuzi ambacho **huzuia lebo za hali ya mwanafunzi** zilizopo wakati wa mafunzo ili modeli ikadirie hali kutoka kwenye mazungumzo ([[tact-pedagogically-adaptive-esl-tutoring|Yang, 2026]]).
 
-Mantiki huo huo unaendelea kupitia upatanisho wa [[special-education|elimu maalum]] ([[special-r1-rl-special-education]]) na kupitia kazi ya RL ya kiheuristiki inayopatanisha modeli kama waongoza wa [[socratic-method|Sokratesi]] badala ya watoa majibu ([[wang-socratic-guides-heuristic-reinforcement-learning-2026]]). Jukwaa moja linaenda mbali zaidi na kufunza sera badala ya maandishi: wakala wa kujifunza kwa kuimarisha huchagua tatizo la mazoezi linalofuata, kwa hivyo kile mwanafunzi anachofanya baadaye huamuliwa na modeli iliyofunzwa ([[chung-personalized-ai-tutors-llm-reinforcement-learning-2026]]).
+Mantiki huo huo unaendelea kupitia upatanisho wa [[special-education|elimu maalum]] ([[special-r1-rl-special-education|Lee, 2026]]) na kupitia kazi ya RL ya kiheuristiki inayopatanisha modeli kama waongoza wa [[socratic-method|Sokratesi]] badala ya watoa majibu ([[wang-socratic-guides-heuristic-reinforcement-learning-2026|Wang, 2026]]). Jukwaa moja linaenda mbali zaidi na kufunza sera badala ya maandishi: wakala wa kujifunza kwa kuimarisha huchagua tatizo la mazoezi linalofuata, kwa hivyo kile mwanafunzi anachofanya baadaye huamuliwa na modeli iliyofunzwa ([[chung-personalized-ai-tutors-llm-reinforcement-learning-2026|Chung, 2026]]).
 
 Kesi hiyo ya mwisho ni kipimo cha kama umebuni mkufunzi au kizalisha maandishi. Ikiwa matokeo pekee ya modeli ni maandishi, ufundishaji unaishi kwenye msimbo wako wa uandaaji. Ikiwa modeli huchagua kazi inayofuata, ufundishaji uko kwenye uzito.
 
 ## Ijaribu kwa urefu wa mazungumzo
 
-Mafunzo hayafanyi modeli kuwa salama kwenye mazungumzo marefu. SafeTutors inaonyesha kuwa hata modeli maalum za ufundishaji hupungua kwenye mazungumzo endelevu na zinaweza kufanya madhara ya kufichua jibu kupita kiasi ([[hazra-safetutors-pedagogical-safety-2026]]). [[pedagogical-safety|Usalama wa kielimu]] unapaswa kupimwa kwa urefu wa mazungumzo, ikiwa ni pamoja na zamu ambapo mwanafunzi anakosea, anaendelea, au anasukuma.
+Mafunzo hayafanyi modeli kuwa salama kwenye mazungumzo marefu. SafeTutors inaonyesha kuwa hata modeli maalum za ufundishaji hupungua kwenye mazungumzo endelevu na zinaweza kufanya madhara ya kufichua jibu kupita kiasi ([[hazra-safetutors-pedagogical-safety-2026|Hazra, 2026]]). [[pedagogical-safety|Usalama wa kielimu]] unapaswa kupimwa kwa urefu wa mazungumzo, ikiwa ni pamoja na zamu ambapo mwanafunzi anakosea, anaendelea, au anasukuma.
 
 ## Wanachokosea timu za mafunzo
 
@@ -155,4 +155,4 @@ Kituo cha mwisho cha ukaguzi ndio matokeo. Hatua ya kwanza ya RL ilifikia 94.13%
 
 ## Wapi kwenda baadaye
 
-[[making-ai-better-at-supporting-learning|Tunawezaje kufanya AI iwe bora katika kusaidia kujifunza katika somo letu wenyewe?]] inauliza kama mafunzo ni kianzio sahihi hata kidogo, na [[developing-ai-tutor]] inashughulikia mwenzake wa usanifu wa mwingiliano, ambao hupata tabia hiyo hiyo ya kuongoza kutoka kwa ngazi za msaada na ngazi za vidokezo badala ya gradienti. [[checking-whether-educational-ai-works]] inashughulikia kupima kama tabia ilibadilika kwa kweli, na [[llm-training-and-fine-tuning]] ni ukurasa wa dhana ulio nyuma ya yote.
+[[making-ai-better-at-supporting-learning|Tunawezaje kufanya AI iwe bora katika kusaidia kujifunza katika somo letu wenyewe?]] inauliza kama mafunzo ni kianzio sahihi hata kidogo, na [[developing-ai-tutor|mbinu bora za kukuza mwalimu wa AI mwenye ufanisi ni zipi?]] inashughulikia mwenzake wa usanifu wa mwingiliano, ambao hupata tabia hiyo hiyo ya kuongoza kutoka kwa ngazi za msaada na ngazi za vidokezo badala ya gradienti. [[checking-whether-educational-ai-works|Tunajuaje kuwa AI ya kielimu inafanya kazi kwa usahihi, si kupata alama nzuri tu?]] inashughulikia kupima kama tabia ilibadilika kwa kweli, na [[llm-training-and-fine-tuning|mafunzo ya LLM]] ni ukurasa wa dhana ulio nyuma ya yote.

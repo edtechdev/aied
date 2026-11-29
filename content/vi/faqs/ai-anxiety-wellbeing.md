@@ -61,7 +61,7 @@ Không ai trong tài liệu này kiểm tra gói đó với một nhóm đối c
 
 Lo âu và mức tham gia có thể cùng dịch chuyển, điều này thay đổi mục tiêu bạn đang theo đuổi. Trong một khảo sát 107 sinh viên, [[ai-anxiety-strategic-regulation-writing-2026|Kim (2026)]] thấy lo âu AI cao hơn tương quan dương với hành vi kiểm chứng và sửa bài (β = .24, p < .01), và năng lực đánh giá dự báo mức tham gia chủ động (β = .46, p < .001). Sinh viên được chia thành bốn kiểu điều chỉnh: phụ thuộc không phê phán (18.7%), tích hợp có chọn lọc (34.6%), chuyển hóa có đánh giá (31.8%), từ chối có chiến lược (14.9%).
 
-Nếu lo âu có thể đi kèm hành vi cẩn thận hơn, thì việc giảm cảm giác đó là mục tiêu sai. Dạy việc soi xét và [[evaluative-judgment|phán đoán có đánh giá]] biến một sinh viên lo âu thành một người dùng [[generative-ai|AI sinh tạo]] có chủ đích thay vì một người né tránh. Thói quen đó là chủ đề của [[verify-ai-output|dạy sinh viên kiểm chứng đầu ra của AI]], và [[ai-literacy]] là khung rộng hơn mà nó nằm trong đó.
+Nếu lo âu có thể đi kèm hành vi cẩn thận hơn, thì việc giảm cảm giác đó là mục tiêu sai. Dạy việc soi xét và [[evaluative-judgment|phán đoán có đánh giá]] biến một sinh viên lo âu thành một người dùng [[generative-ai|AI sinh tạo]] có chủ đích thay vì một người né tránh. Thói quen đó là chủ đề của [[verify-ai-output|dạy sinh viên kiểm chứng đầu ra của AI]], và [[ai-literacy|năng lực AI]] là khung rộng hơn mà nó nằm trong đó.
 
 ## Đưa câu hỏi nghề nghiệp vào trong phòng học
 
@@ -135,4 +135,4 @@ Một chatbot chăm sóc tinh thần là câu trả lời có thể mở rộng 
 
 ## Đi tiếp từ đây
 
-[[anxiety-and-stress|Lo âu và căng thẳng]] là phần trình bày khái niệm về chính cảm xúc này, gồm căng thẳng do giám sát thi, mặt có ích của lo âu và lo âu của nhà giáo dục. [[well-being|sức khỏe tinh thần]] bao quát cách đóng khung trạng thái tích cực trên các chiều cảm xúc, tâm lý và xã hội. Về bức tranh xung quanh, [[how-ai-impacts-students]] xử lý tác động chung của AI lên sinh viên, còn [[redesign-assessment-ai-era]] trình bày phía đánh giá trong một phản ứng ở cấp cơ sở. [[career-development-and-readiness]] là nơi lập luận về nghề nghiệp tiếp tục.
+[[anxiety-and-stress|Lo âu và căng thẳng]] là phần trình bày khái niệm về chính cảm xúc này, gồm căng thẳng do giám sát thi, mặt có ích của lo âu và lo âu của nhà giáo dục. [[well-being|sức khỏe tinh thần]] bao quát cách đóng khung trạng thái tích cực trên các chiều cảm xúc, tâm lý và xã hội. Về bức tranh xung quanh, [[how-ai-impacts-students|AI đang tác động đến sinh viên như thế nào?]] xử lý tác động chung của AI lên sinh viên, còn [[redesign-assessment-ai-era|làm sao thiết kế lại đánh giá để điểm số vẫn cho tôi biết điều gì đó bảo vệ được về những gì sinh viên biết hoặc có thể làm?]] trình bày phía đánh giá trong một phản ứng ở cấp cơ sở. [[career-development-and-readiness]] là nơi lập luận về nghề nghiệp tiếp tục.

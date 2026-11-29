@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-11-07"
     agent: hermes-agent
 connected_concepts: [information-and-media-literacy, librarians, ai-literacy, digital-divide, governance, generative-ai, higher-ed]
-connected_articles: [ayinde-ai-academic-libraries-systematic-review-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026]
+connected_articles: [kolawole-ai-library-employment-competencies-review-2026, ogungbo-ai-library-services-integrative-review-2026, ayinde-ai-academic-libraries-systematic-review-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026]
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
@@ -41,7 +41,7 @@ connected_articles: [ayinde-ai-academic-libraries-systematic-review-2026, mirza-
 
 Die Bibliothek ist der Teil des Bildungssystems, der schon immer im Geschäft des Informationszugangs war, weshalb KI dort weniger als Neuheit ankommt denn als Veränderung der Lieferkette. Zwei Literaturen treffen sich auf dieser Seite. Die eine untersucht Bibliotheken als Einführende: was sie mit KI tun, was sie daran hindert und wie die Arbeit über technische Dienste, Auskunft, Sammlungen, Ausleihe, Unterweisung und Personalentwicklung verteilt ist. Die andere untersucht Bibliotheken als Infrastruktur: den Ort, an dem Studierende und die Öffentlichkeit überhaupt auf Suche treffen und an dem daher ein Wandel von der Suche zur Synthese zuerst spürbar wird.
 
-Die Seite unterscheidet sich bewusst von [[librarians]], das die Menschen und ihre berufliche Rolle behandelt, und von [[information-and-media-literacy]], das das Konstrukt behandelt, das sie lehren. Diese Seite handelt von der Institution: ihren Diensten, ihren Systemen, ihrem Personalmodell und ihrer öffentlichen Verpflichtung.
+Die Seite unterscheidet sich bewusst von [[librarians|Bibliothekarinnen]], das die Menschen und ihre berufliche Rolle behandelt, und von [[information-and-media-literacy|Informations-]], das das Konstrukt behandelt, das sie lehren. Diese Seite handelt von der Institution: ihren Diensten, ihren Systemen, ihrem Personalmodell und ihrer öffentlichen Verpflichtung.
 
 ## Wie KI in den Bibliotheksbetrieb eintritt
 

@@ -95,7 +95,6 @@ Strona wsparcia ma własne ryzyko. [[shojaei-genai-dependence-critical-thinking-
 
 Ta sama logika obowiązuje, zanim studenci wejdą na rynek pracy. [[diener-incentivizing-learning-ai-assisted-work-2026|Diener i in. (2026)]] modelują pomoc SI jako sekwencję, w której umiejętność rośnie przez samodzielną praktykę i zanika, gdy pracownicy przyjmują odpowiedzi SI. W ich modelu nowicjusze mogą utknąć na niskim poziomie umiejętności, a eksperci mogą ją tracić nawet przy wysokiej trafności wyników, a strategiczni pracownicy mogą rozwiązywać zadania samodzielnie nawet wtedy, gdy SI jest trafniejsza, bo przyszła umiejętność ma wartość. Praca jest teoretyczna, a nie interwencyjna, ale zaostrza pytanie o program: planować i nagradzać samodzielną praktykę, zamiast zakładać, że wynik wspierany przez SI buduje zdolność nadzorowania pracy.
 
-
 Do przeglądu programu oddziel miary. Wyniki kursu, wykazane kompetencje w zakresie AI, ocena opiekuna praktyki, status zatrudnienia i jakość pracy to różne wyniki o różnych horyzontach czasowych, a jedna interwencja nie może ustalić ich wszystkich. Strona [[ai-literacy-evidence|dowodów o kompetencjach w zakresie AI]] to uczciwy inwentarz tego, co badania interwencyjne naprawdę wspierają.
 
 ## Zajmij się lękiem o karierę, nie obiecując pewności

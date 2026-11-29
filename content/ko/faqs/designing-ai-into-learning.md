@@ -1,14 +1,16 @@
 ---
 title: "AI를 학습 경험에 어떻게 설계해야 합니까?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-11-15T15:43:03-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 connected_faqs: [designing-educational-ai-software, developing-ai-tutor]
+connected_videos: [ai-adapted-learning-designer]
+connected_podcasts: [friction-is-your-friend]
 weight: 72
 foundations: [learning-design, reducing-ai-misuse]
 pedagogy: [active-learning, pedagogy, scaffolding]
 translation_of: faqs/designing-ai-into-learning
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:39:42-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -76,7 +78,7 @@ AI 설계에 두 가지 교훈이 따라옵니다. 순서가 어떤 활동 유�
 
 [[englmeier-ai-scaffolding-self-paced-learning-2025|Englmeier (2025)]]는 시간을 학생의 특성이 아니라 설계된 비계로 다룹니다. 자기 주도 과정에는 주당 약 100분의 배정과 하루 20분 안팎의 목표, 시간을 인식하는 알림, 진도 대시보드, 그리고 3~12문항의 짧은 소단원 말 점검이 갖추어져 있습니다. 이 설계가 응답하는 기준선은 참혹합니다. 600명이 넘는 학습자 중 거의 25퍼센트가 마지막 주에야 시작했고, 그 집단의 95퍼센트가 실패했습니다.
 
-이것은 입증된 효과가 아니라 설계를 위한 물음으로 읽으십시오. 이 논문은 [[rct|통제된 실험]]을 하지 않고 뒤의 과정을 앞의 과정과 비교하므로, 개선을 집단과 과목의 변화에서 분리할 수 없습니다. 또한 학습 시점을 움직일 만큼 강한 알림은 교수요목 안에서 답해야 할 [[privacy]] 문제이기도 합니다.
+이것은 입증된 효과가 아니라 설계를 위한 물음으로 읽으십시오. 이 논문은 [[rct|통제된 실험]]을 하지 않고 뒤의 과정을 앞의 과정과 비교하므로, 개선을 집단과 과목의 변화에서 분리할 수 없습니다. 또한 학습 시점을 움직일 만큼 강한 알림은 교수요목 안에서 답해야 할 [[privacy|프라이버시]] 문제이기도 합니다.
 
 ## 무엇을 보류하고 언제 복원할지 정하십시오
 
@@ -86,7 +88,7 @@ AI 설계에 두 가지 교훈이 따라옵니다. 순서가 어떤 활동 유�
 
 ## 정합이 실제인지 확인하십시오
 
-[[mcinnes-salvaging-constructive-alignment-genai-2026|McInnes와 동료들의 담론 분석]]은 고등교육 지침 14편을 분석하며, 생성형 AI로 성과, 루브릭, 강좌 개요의 초안을 쓰는 것과 같은 효율 중심 조언이 정합해 보이지만 구성적 절반을 소홀히 하는 [[assessment|정합]]을 만들어 낸다고 경고합니다. 성과, 활동, 평가가 상호의존적 항목이 아니라 개별 항목으로 생성됩니다.
+[[mcinnes-salvaging-constructive-alignment-genai-2026|McInnes와 동료들의 담론 분석]]은 고등교육 지침 14편을 분석하며, 생성형 AI로 성과, [[rubrics|루브릭]], 강좌 개요의 초안을 쓰는 것과 같은 효율 중심 조언이 정합해 보이지만 구성적 절반을 소홀히 하는 [[assessment|정합]]을 만들어 낸다고 경고합니다. 성과, 활동, 평가가 상호의존적 항목이 아니라 개별 항목으로 생성됩니다.
 
 그들의 처방은 순서 재구성입니다. 교육자는 어떤 부분이든 위임하기 전에 구성적 정합을 충분히 이해하여 AI 출력을 지휘하고, 심문하고, 거부할 수 있어야 합니다. 그럴듯한 표면을 받아들이는 것이야말로 교수자가 학생에게 경고하는 바로 그 평가적 실패이기 때문입니다. AI를 쓰는 곳에서는 일반적인 인터넷 훈련 기본값이 아니라 지역 정책과 품질 기준에 맞추어 구성된, 기관이 경계를 정한 [[rag|검색 증강]] 시스템을 주장합니다.
 
@@ -120,4 +122,4 @@ AI를 더하는 것이 개입으로 셈해집니다. 학습을 바꾸는 것은 
 
 ## 다음으로 갈 곳
 
-[[learning-design|교수 설계]], [[active-learning|능동 학습]], [[scaffolding|비계]]가 설계 어휘를 제공합니다. 설계된 활동이 학습을 보존하는지를 결정하는 상호작용 수준의 기본값은 [[reduce-ai-cheating]]와 [[redesign-assessment-ai-era]]를 보십시오. [[designing-educational-ai-software]]는 같은 원칙이 소프트웨어 자체를 어떻게 제약하는지를 다루고, [[developing-ai-tutor]]는 그것을 튜터의 구조로 옮깁니다.
+[[learning-design|교수 설계]], [[active-learning|능동 학습]], [[scaffolding|비계]]가 설계 어휘를 제공합니다. 설계된 활동이 학습을 보존하는지를 결정하는 상호작용 수준의 기본값은 [[reduce-ai-cheating|제 강좌에서 AI 부정행위를 줄이려면 어떻게 해야 합니까?]]와 [[redesign-assessment-ai-era|평가를 어떻게 재설계하면 성적이 학생이 알고 있거나 할 수 있는 것에 대해 여전히 방어 가능한 무언가를 말해 줄 수 있습니까?]]를 보십시오. [[designing-educational-ai-software|효과적인 교육용 AI 소프트웨어를 설계하기 위한 모범 사례와 팁은 무엇인가?]]는 같은 원칙이 소프트웨어 자체를 어떻게 제약하는지를 다루고, [[developing-ai-tutor|효과적인 AI 튜터를 개발하는 모범 사례는 무엇입니까?]]는 그것을 튜터의 구조로 옮깁니다.

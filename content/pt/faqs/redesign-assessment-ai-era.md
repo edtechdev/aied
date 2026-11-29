@@ -26,7 +26,7 @@ ai_assist:
 
 Você provavelmente está segurando uma tarefa que funcionou por anos e que agora devolve trabalhos que você não consegue defender. A nota diz A; o artefato pode ser, em grande parte, da ferramenta. Ou um estudante está contestando uma nota baixa por motivos que você não consegue verificar, ou seu programa está reescrevendo sua política de avaliação e perguntando o que deve mudar no seu curso até o próximo semestre.
 
-A resposta curta: decida do que a nota deve ser evidência, coloque pelo menos uma etapa na tarefa que o estudante cumpra sem a ferramenta, e faça a rubrica pagar pelo raciocínio e não apenas pelo produto. A reformulação que pula a segunda e a terceira etapas muda como o trabalho é produzido sem mudar o que a nota pode sustentar.
+A resposta curta: decida do que a nota deve ser evidência, coloque pelo menos uma etapa na tarefa que o estudante cumpra sem a ferramenta, e faça a [[rubrics|rubrica]] pagar pelo raciocínio e não apenas pelo produto. A reformulação que pula a segunda e a terceira etapas muda como o trabalho é produzido sem mudar o que a nota pode sustentar.
 
 ## A versão resumida
 
@@ -42,7 +42,7 @@ A resposta curta: decida do que a nota deve ser evidência, coloque pelo menos u
 
 ## Decida do que a nota é evidência
 
-Comece declarando explicitamente qual capacidade a nota deve representar. Você está avaliando o que um estudante consegue fazer de forma independente, o que ele consegue realizar de modo apropriado com IA, a capacidade dele de avaliar e dirigir a IA, ou alguma combinação disso? [[assessment-validity|Validade da avaliação]] trata isso como um problema de validade: um artefato polido não é mais evidência suficiente de que o estudante possui a capacidade aparentemente demonstrada por esse artefato. Esta é a metade da avaliação do mesmo argumento; a metade da fiscalização está em [[reduce-ai-cheating]], e o enquadramento geral de validade percorre [[evaluating-ai-interventions-methods]].
+Comece declarando explicitamente qual capacidade a nota deve representar. Você está avaliando o que um estudante consegue fazer de forma independente, o que ele consegue realizar de modo apropriado com IA, a capacidade dele de avaliar e dirigir a IA, ou alguma combinação disso? [[assessment-validity|Validade da avaliação]] trata isso como um problema de validade: um artefato polido não é mais evidência suficiente de que o estudante possui a capacidade aparentemente demonstrada por esse artefato. Esta é a metade da avaliação do mesmo argumento; a metade da fiscalização está em [[reduce-ai-cheating|como posso reduzir a cola com IA no meu curso?]], e o enquadramento geral de validade percorre [[evaluating-ai-interventions-methods|que medidas]].
 
 Diga a resposta no plano de ensino, na folha da tarefa e na rubrica. Os estudantes leem três documentos e cumprem aquele que é mais específico. "O uso de IA é permitido com reconhecimento" não é uma declaração do que você está medindo, e não dá ao estudante nenhum modo de saber se o uso permitido enfraquece justamente o que você avalia.
 
@@ -64,7 +64,7 @@ O conceito de [[authentic-assessment|Avaliação Autêntica]] também enfatiza t
 
 ## Percorra a tarefa etapa por etapa e defina a fronteira ali
 
-O método no nível da tarefa que torna isso tratável é o que [[mccorkle-aligned-genai-course-policy-2025|McCorkle]] documenta: faça um inventário de cada etapa que o estudante executa, pergunte de cada etapa "o que, especificamente, estou avaliando?", e derive a fronteira de IA da resposta, que é também como as expectativas por trás de [[reduce-ai-cheating]] se tornam explícitas e aplicáveis.
+O método no nível da tarefa que torna isso tratável é o que [[mccorkle-aligned-genai-course-policy-2025|McCorkle]] documenta: faça um inventário de cada etapa que o estudante executa, pergunte de cada etapa "o que, especificamente, estou avaliando?", e derive a fronteira de IA da resposta, que é também como as expectativas por trás de [[reduce-ai-cheating|como posso reduzir a cola com IA no meu curso?]] se tornam explícitas e aplicáveis.
 
 Rode isso uma vez na sua tarefa mais contestada e escreva o resultado na folha da tarefa. Um resultado típico se separa com nitidez: as etapas iniciais de busca e redação são onde mora o construto e onde a ferramenta causa o dano, enquanto formatação, conferência de referências e edição de linguagem são etapas em que o uso da ferramenta é invisível para o seu construto e provavelmente deveria ser permitido sem restrições. Permissões genéricas e proibições genéricas falham ambas porque a resposta genuinamente difere por etapa.
 
@@ -78,7 +78,7 @@ Se um parágrafo de memorial, um registro de revisões ou uma reflexão sobre um
 
 ## Variação de tarefa por estudante depende da capacidade, não é gratuita
 
-Uma arquitetura popular sem vigilância é a **variação de tarefa por estudante**, em que cada examinando recebe uma versão superficialmente distinta, mas equivalente em construto, da mesma tarefa, de modo que as respostas não possam ser compartilhadas de forma útil. O [[varia-construct-equivalent-assessment-variant-generation-2026|VARIA]], um [[benchmark]] de 600 variantes geradas em 60 células de condição, constatou que os modelos de fronteira se agrupam firmemente em uma pontuação conjunta de integridade (0,81-0,88), enquanto as referências não de fronteira caem para 0,50-0,55, e que nenhuma estratégia única de [[prompt-engineering|prompting]] otimiza ao mesmo tempo a diversidade superficial e a equivalência de construto. A variação em escala não pode ser presumida a partir do prompting sozinho, então uma instituição deve validar o seu próprio par de modelo e prompt antes de tratar a garantia como real.
+Uma arquitetura popular sem vigilância é a **variação de tarefa por estudante**, em que cada examinando recebe uma versão superficialmente distinta, mas equivalente em construto, da mesma tarefa, de modo que as respostas não possam ser compartilhadas de forma útil. O [[varia-construct-equivalent-assessment-variant-generation-2026|VARIA]], um [[benchmark|ponto de referência]] de 600 variantes geradas em 60 células de condição, constatou que os modelos de fronteira se agrupam firmemente em uma pontuação conjunta de integridade (0,81-0,88), enquanto as referências não de fronteira caem para 0,50-0,55, e que nenhuma estratégia única de [[prompt-engineering|prompting]] otimiza ao mesmo tempo a diversidade superficial e a equivalência de construto. A variação em escala não pode ser presumida a partir do prompting sozinho, então uma instituição deve validar o seu próprio par de modelo e prompt antes de tratar a garantia como real.
 
 Para uma decisão no nível do curso, isso significa um teste antes de se comprometer: gere um conjunto de variantes a partir de uma das suas próprias tarefas, peça a um colega que corrija duas delas para a mesma capacidade, e compare. Se as notas divergirem entre as variantes, a alegação de equivalência não se sustenta para a sua tarefa e a proteção contra respostas compartilhadas está sendo paga com injustiça.
 
@@ -96,7 +96,7 @@ O propósito importa tanto quanto a mecânica. [[ai-agents-joyful-assessment-thi
 
 **"Isso penaliza estudantes ansiosos e [[inclusive-learning|estudantes com deficiência]]."** Pode penalizar. Componentes orais ao vivo exigem adaptações planejadas com antecedência, uma escolha de formato onde o construto permitir, e atenção à diferença linguística e ao viés do avaliador. Verifique a capacidade, não as condições de desempenho.
 
-**"Deveríamos simplesmente comprar um detector."** O resultado sobre discriminação argumenta contra isso como espinha dorsal do desenho: se os falsos positivos crescem mais rápido que os verdadeiros, um monitoramento mais forte torna o encobrimento relativamente mais atraente. A detecção pode ter um lugar em uma resposta que também reformula a tarefa, e [[should-we-use-ai-detectors]] cobre esse argumento.
+**"Deveríamos simplesmente comprar um detector."** O resultado sobre discriminação argumenta contra isso como espinha dorsal do desenho: se os falsos positivos crescem mais rápido que os verdadeiros, um monitoramento mais forte torna o encobrimento relativamente mais atraente. A detecção pode ter um lugar em uma resposta que também reformula a tarefa, e [[should-we-use-ai-detectors|devemos usar detectores de IA?]] cobre esse argumento.
 
 **"Os estudantes vão usar IA de qualquer modo."** Vão, e a questão de desenho é qual resposta a sua tarefa torna mais fácil. Se a divulgação não custa nada ao estudante e a rubrica paga pelo processo, a maioria deles a adota; se a divulgação convida à suspeita, o encobrimento se torna a escolha racional.
 
@@ -114,4 +114,4 @@ O propósito importa tanto quanto a mecânica. [[ai-agents-joyful-assessment-thi
 
 ## Para onde ir agora
 
-O argumento de validade por trás da página inteira está em [[assessment-validity|validade da avaliação]]; a companheira do lado da fiscalização é [[reduce-ai-cheating]], com [[course-ai-policy]] ao lado dela. [[writing-instruction-ai-best-practices]] cobre a redação que os estudantes de fato seguem, e [[evaluating-ai-interventions-methods]] cobre se a ferramenta em torno da qual você está desenhando funciona afinal.
+O argumento de validade por trás da página inteira está em [[assessment-validity|validade da avaliação]]; a companheira do lado da fiscalização é [[reduce-ai-cheating|como posso reduzir a cola com IA no meu curso?]], com [[course-ai-policy|como escrevo uma política de IA para o curso]] ao lado dela. [[writing-instruction-ai-best-practices|Quais são as melhores práticas para o ensino de escrita no contexto da IA?]] cobre a redação que os estudantes de fato seguem, e [[evaluating-ai-interventions-methods|que medidas]] cobre se a ferramenta em torno da qual você está desenhando funciona afinal.

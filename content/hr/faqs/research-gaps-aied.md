@@ -121,7 +121,7 @@ Kako sustavi planiraju, pokreću radnje, drže pamćenje i koordiniraju alate, o
 
 [[agentic-ai-education-scoping-review|Agentna umjetna inteligencija u obrazovanju: pregled područja]] mapira 474 studije i nalazi ograničenu longitudinalnu validaciju, koncentraciju u [[higher-ed|visokom obrazovanju]] i STEM-u te slabu integraciju obrazovne teorije: samo 29% pregledanih studija eksplicitno se oslanjalo na obrazovnu teoriju, što je nalaz o tom korpusu, a ne o cijelom istraživanju umjetne inteligencije u obrazovanju.
 
-Otvorena pitanja slijede. Proizvodi li pomoć koju pokreće učenik drukčije ishode od pomoći koju pokreće agent? Može li se podrška povući kako se kompetencija razvija, bez gubitka? Zadržavaju li učenici sposobnost osporiti sustav? Sinteze [[agentic-ai|Agentna umjetna inteligencija]] i [[human-ai-collaboration|Suradnja čovjeka i umjetne inteligencije]] dodaju intervenciju i odgovornost [[teacher-role|nastavnika]] u okruženjima s više agenata, gdje nitko nije utvrdio tko odgovara za odluku agenta. Veća autonomija pedagoški je izbor čiju bazu dokaza tek treba izgraditi.
+Otvorena pitanja slijede. Proizvodi li pomoć koju pokreće učenik drukčije ishode od pomoći koju pokreće agent? Može li se podrška povući kako se kompetencija razvija, bez gubitka? Zadržavaju li učenici sposobnost osporiti sustav? Sinteze [[agentic-ai|Agentna umjetna inteligencija]] i [[human-ai-collaboration|Suradnja čovjeka]] dodaju intervenciju i odgovornost [[teacher-role|nastavnika]] u okruženjima s više agenata, gdje nitko nije utvrdio tko odgovara za odluku agenta. Veća autonomija pedagoški je izbor čiju bazu dokaza tek treba izgraditi.
 
 ## Testirajte sigurnosne neuspjehe na stvarnim učenicima
 

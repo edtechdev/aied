@@ -122,6 +122,6 @@ Mesurez la performance sans aide, la rétention ou le transfert quand vous le po
 
 ## Où aller ensuite
 
-[[personalized-learning]] est la page de concept pour les définitions, le vocabulaire marketing et la base de preuves, et [[adaptive-learning]] couvre le mécanisme et sa mesure. [[intelligent-tutoring]] est l'endroit où le modèle d'apprenant rencontre la conception du tuteur.
+[[personalized-learning|Apprentissage personnalisé]] est la page de concept pour les définitions, le vocabulaire marketing et la base de preuves, et [[adaptive-learning|apprentissage adaptatif]] couvre le mécanisme et sa mesure. [[intelligent-tutoring|Tutorat intelligent]] est l'endroit où le modèle d'apprenant rencontre la conception du tuteur.
 
 Pour concevoir une activité où la personnalisation est une décision parmi plusieurs, voir [[designing-ai-into-learning|intégrer l'IA dans l'expérience d'apprentissage]]. Pour savoir comment déterminer si le système fonctionne avant de le déployer à grande échelle, voir [[checking-whether-educational-ai-works|vérifier si une IA éducative fonctionne]].

@@ -110,7 +110,7 @@ Os dois estão intimamente acoplados: quase toda técnica de salvaguarda é uma 
 
 - Julgue um tutor pelo que quem aprende consegue fazer sem apoio, e não pelo desempenho durante a sessão. No [[rct|ECR]] de campo, um tutor GPT-4 deixou a precisão na prática **+48%** maior, mas custou aos estudantes **17%** no exame não supervisionado posterior, e a versão "dica, não resposta" eliminou essa perda. Todo sinal de sala de aula gerado com a ferramenta presente é o sinal inflado.
 - Quando você não pode mudar a ferramenta, mude o que é avaliado sem ela. A medida sem assistência é o que torna a questão das salvaguardas visível.
-- Trate a "gentileza" como um parâmetro de desenho com um modo de falha: um tutor que nunca contrapõe nem corrige pode satisfazer os estudantes enquanto remove o [[feedback]] corretivo de que a aprendizagem precisa.
+- Trate a "gentileza" como um parâmetro de desenho com um modo de falha: um tutor que nunca contrapõe nem corrige pode satisfazer os estudantes enquanto remove o [[feedback|retroalimentação]] corretivo de que a aprendizagem precisa.
 
 **Para desenvolvedores**
 

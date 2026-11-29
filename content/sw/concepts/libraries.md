@@ -41,7 +41,7 @@ connected_articles: [kolawole-ai-library-employment-competencies-review-2026, og
 
 Maktaba ni sehemu ya mfumo wa elimu ambayo daima imekuwa katika biashara ya upatikanaji wa habari, ndiyo sababu AI inafika huko si kama jambo jipya bali kama mabadiliko katika mnyororo wa ugavi. Fasihi mbili zinakutana kwenye ukurasa huu. Moja inasoma maktaba kama wapokeaji: wanafanya nini na AI, nini kinawazuia, na kazi inagawanywaje katika huduma za kiufundi, marejeleo, makusanyo, mzunguko, mafundisho na maendeleo ya wafanyakazi. Nyingine inasoma maktaba kama miundombinu: mahali ambapo wanafunzi na umma wanakutana na utafutaji kabisa, na kwa hiyo ndipo mabadiliko kutoka utafutaji hadi ujumuishaji yanahisiwa kwanza.
 
-Ukurasa huu unatofautiana kwa makusudi na [[librarians]], unaoshughulikia watu na jukumu lao la kitaalamu, na [[information-and-media-literacy]], unaoshughulikia dhana wanayoifundisha. Ukurasa huu unahusu taasisi: huduma zake, mifumo yake, muundo wake wa wafanyakazi na wajibu wake kwa umma.
+Ukurasa huu unatofautiana kwa makusudi na [[librarians|wakala wa makazi ya vitabu]], unaoshughulikia watu na jukumu lao la kitaalamu, na [[information-and-media-literacy|ujuzi wa taarifa]], unaoshughulikia dhana wanayoifundisha. Ukurasa huu unahusu taasisi: huduma zake, mifumo yake, muundo wake wa wafanyakazi na wajibu wake kwa umma.
 
 ## Jinsi AI inavyoingia katika shughuli za maktaba
 

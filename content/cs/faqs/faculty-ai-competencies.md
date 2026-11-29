@@ -2,14 +2,15 @@
 title: "Jaké kompetence potřebují akademičtí pracovníci ve vztahu k AI?"
 created: "2026-08-25T09:20:00-04:00"
 connected_faqs: [faculty-development-ai, ai-save-instructor-time, top-10-findings-ai-education-instructors]
+connected_podcasts: [orchestrators-not-sages]
 weight: 70
 foundations: [ai-literacy, educational-development, teacher-role, teacher-ai-competency]
 audience: [faculty developers, instructors]
 level: [adult learning]
-updated: "2026-11-15T16:18:15-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 type: faq
 translation_of: faqs/faculty-ai-competencies
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-28T19:00:00-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
@@ -60,7 +61,7 @@ Dotazník lze dokonce předpovědět až příliš dobře. [[moreira-choez-expla
 
 Výzkum [[agentic-ai|multiagentních]] pracovních postupů učitelů přidává druhý důvod testovat, a ne se ptát: systémové myšlení, pedagogická přesvědčení a [[self-efficacy|sebeúčinnost]] se při integraci AI ovlivňují navzájem, takže stejné setkání dopadá jinak na dva akademiky se stejným oborovým zázemím. To mluví pro diferencované programy a proti workshopu jednoho nástroje pro všechny, který většina institucí pořádá.
 
-Levná verze hodnocení výkonu je úloha, ne nástroj. Požádejte každého účastníka, aby přinesl jedno zadání, během setkání ho s modelem upravil a pak úpravu obhájil před kolegou: co se změnilo, co zadání nyní hodnotí, z čeho studenta už nelze známkovat. To zabere dvacet minut a řekne vám víc než jakákoli hodnoticí škála na konci dne.
+Levná verze hodnocení výkonu je úloha, ne nástroj. Požádejte každého účastníka, aby přinesl jedno zadání, během setkání ho s modelem upravil a pak úpravu obhájil před kolegou: co se změnilo, co zadání nyní hodnotí, z čeho studenta už nelze známkovat. To zabere dvacet minut a řekne vám víc než jakákoli hodnoticí škála na konci dne. Varianta se srovnáním testuje totéž s ostřejším kontrastem: požádejte účastníky, aby naplánovali hodinu, nechte model napsat stejnou hodinu a potom ať zdůvodní, co si ponechali, změnili nebo odmítli. [[yip-preservice-lesson-planning-genai-judgement-2026|Yip et al. (2027)]] provedli tento sled s 18 budoucími učiteli a našli tři stabilní vzorce — tradicionalisty orientované na učitele, selektivní spolupracovníky a rodící se stratégy — které sledovaly předchozí zkušenost a přesvědčení o tom, čí odpovědností hodina je, spíš než plynulost promptování. Pokud ho přijmete, záleží na dvou omezeních: úloha poskytuje důkaz o hodnotícím uvažování, ale žádný sdílený standard pro jeho posouzení, a je to výzkumný rozhovorový protokol, ne validovaný nástroj.
 
 ## Čekejte, že slabé místo bude integrace
 

@@ -46,4 +46,4 @@ ai_assist:
 
 ## संबंधित अवधारणाएँ
 
-[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design]], [[intelligent-tutoring]]
+[[adaptive-learning|अनुकूली अधिगम]], [[knowledge-graph|ज्ञान ग्राफ़]], [[assessment|मूल्यांकन]], [[personalized-learning|व्यक्तिगत शिक्षा]], [[learning-analytics|लर्निंग एनालिटिक्स]], [[curriculum-design|पाठ्यचर्या डिज़ाइन]], [[intelligent-tutoring|इंटेलिजेंट ट्यूटरिंग]]

@@ -21,7 +21,8 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [differential-effects-across-learner-groups, remote-proctoring, equity-in-ai-education, ai-literacy, ethics, bias-mitigation, ai-education, higher-ed, student-experience, parents-and-families]
-connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-nigerian-higher-education-2026, ai-divide-ses-personality-primary-education-2026, ai-science-chemistry-education-systematic-review-2025, amol-ai-egovernance-digital-inclusion-2026, arc-hubs-k12-ai-robotics-rural-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, bilingual-llm-lecture-companion-srl-2026, caee-digital-twins-stem-education-systematic-review-2026, llmersion-local-first-language-learning-2026, lodge-loble-cognitive-offloading-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, multilingual-adaptive-learning-nigeria-2026, oecd-digital-education-outlook-2026, prompt-privilege-equitable-ai-access-2026, raut-ai-rural-education-india-2026, rodrigues-aied-unplugged-numeracy-2026, school-ai-education-readiness-gaps-agency-2026, sec-ai-literacy-narrative-review-2026, structural-silence-underrepresented-language-ai-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, unesco-ai-guidelines-chemical-education-2026, watanabe-genai-education-gap-europe-2026]
+connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-nigerian-higher-education-2026, ai-divide-ses-personality-primary-education-2026, ai-science-chemistry-education-systematic-review-2025, amol-ai-egovernance-digital-inclusion-2026, arc-hubs-k12-ai-robotics-rural-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, bilingual-llm-lecture-companion-srl-2026, caee-digital-twins-stem-education-systematic-review-2026, llmersion-local-first-language-learning-2026, lodge-loble-cognitive-offloading-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, multilingual-adaptive-learning-nigeria-2026, oecd-digital-education-outlook-2026, prompt-privilege-equitable-ai-access-2026, raut-ai-rural-education-india-2026, rodrigues-aied-unplugged-numeracy-2026, school-ai-education-readiness-gaps-agency-2026, sec-ai-literacy-narrative-review-2026, structural-silence-underrepresented-language-ai-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, unesco-ai-guidelines-chemical-education-2026, watanabe-genai-education-gap-europe-2026, ma-ai-medical-education-lmic-2026, kreutz-media-repertoires-2026]
+connected_resources: [public-ai-libraries]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -32,7 +33,7 @@ connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-
 
 - デジタルデバイドはしばしば3つの水準で語られます。アクセス、技能、そして実際に利益を得るのは誰か。「デジタルデバイドを埋める」と言うとき、多くの人はどの水準を考えているでしょうか——そしてなぜそれは不完全でありうるでしょうか。
 - すべての学生に端末とインターネットへのアクセスを与えても、自動的に彼らがAIを効果的かつ批判的に使えるようになるわけではありません。アクセスを持つことと、利益を得られることの間にあるものは何でしょうか。
-- AIは不平等に新しい層を加えます。アルゴリズムのバイアスは周縁化された[[learners]]に不釣り合いに害を及ぼしえ、AIリテラシー自身が、技術が格差を広げるか狭めるかを決めます。これは以前の技術の隔たりとどう違うでしょうか。
+- AIは不平等に新しい層を加えます。アルゴリズムのバイアスは周縁化された[[learners|学習者]]に不釣り合いに害を及ぼしえ、AIリテラシー自身が、技術が格差を広げるか狭めるかを決めます。これは以前の技術の隔たりとどう違うでしょうか。
 - この隔たりはまた、どの共同体、言語、視点がAIシステムに表現され、そこで奉仕されるかにも及びます。表現そのものが、どうアクセスの一形態——あるいは排除の一形態——なのでしょうか。
 - 隔たりを埋めることが「正義と参加の問題」であるなら、責任を負うのは誰でしょうか。プラットフォーム、学校、政府、それともそのすべてでしょうか——そしてAIの便益の公正な配分は実際にどんなものでしょうか。
 
@@ -87,7 +88,7 @@ AIは、技術の公平性への含意に新しい層を加えます。アルゴ
 
 ## 関連する概念とのつながり
 
-デジタルデバイドは[[equity-in-ai-education]]研究の中核的な関心事であり、[[ai-literacy]](構造的な障壁に対処する中心的な機構として位置づけられている)と、[[ethics]]と[[bias-mitigation]](アルゴリズムのバイアスが周縁化された集団に不釣り合いに影響するため)と密接に結びついています。それは、アクセスと能力の格差が現れる場として[[ai-education]]と[[higher-ed]]につながり、誰がAIに形づくられた学習に意味を持って参加できるかを形づくるものとして[[student-experience]]に関係します。
+デジタルデバイドは[[equity-in-ai-education|公平性]]研究の中核的な関心事であり、[[ai-literacy|aIリテラシー]](構造的な障壁に対処する中心的な機構として位置づけられている)と、[[ethics|教育における倫理]]と[[bias-mitigation|バイアスの緩和]](アルゴリズムのバイアスが周縁化された集団に不釣り合いに影響するため)と密接に結びついています。それは、アクセスと能力の格差が現れる場として[[ai-education|教育におけるAI]]と[[higher-ed|高等教育]]につながり、誰がAIに形づくられた学習に意味を持って参加できるかを形づくるものとして[[student-experience|学生の経験]]に関係します。
 
 ## 実践への含意
 

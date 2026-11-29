@@ -37,11 +37,11 @@ updated: "2026-11-21T17:00:00-05:00"
 - Yaygın bir sezgidir ki "pratik pratiktir" — bir görevi yardımla yapmak, onu tek başına yapmakla aynı beceriyi inşa eder. Bu sezgi nerede yanıltıcı olabilir, özellikle yardım sizi sürecin içinden geçirmek yerine muhakemeyi sizin yerinize tamamlayan bir YZ olduğunda?
 - "Bir teknolojinin içindeki etkiler" ile "onun etkisi" ayrımı şudur: aracı kullanırken daha iyi performans göstermek ile onsuz daha yetkin hale gelmek. Eğitimci, tasarımcı veya öğrenciyseniz, bunlardan hangisi gerçek hedefiniz ve bunu başardığınızı nasıl anlardınız?
 - Kanıt, ne kadar bilişsel işi devrettiğinizin önemli olduğunu düşündürür: dilbilgisi gibi yüzeysel görevleri dış kaynaklığa yüklemek, derin muhakeme ve yapıyı devretmekten daha az aktarımı zedeler. Bir ödevde en son YZ kullandığınız zamanı düşünün. Hangi "katmanı" devrettiniz ve seçiminiz neyi hatırlayacağınız hakkında ne öngörüyor?
-- Olumlu aktarımı destekleyebilecek bazı koşullar vardır: [[pedagogy|pedagojik]] [[guardrails]], sönen destek, öğrenenin hazırbulunuşluğuna kalibrasyon. Bir YZ öğrenme aracı tasarlıyor (veya onun kullanıcısı) olsaydınız, kullanım sırasındaki kazanımların onsuz kalıcı bir yeteneğe dönüşmesini sağlamak için ısrarla neyi şart koşardınız?
+- Olumlu aktarımı destekleyebilecek bazı koşullar vardır: [[pedagogy|pedagojik]] [[guardrails|güvenlik rayları]], sönen destek, öğrenenin hazırbulunuşluğuna kalibrasyon. Bir YZ öğrenme aracı tasarlıyor (veya onun kullanıcısı) olsaydınız, kullanım sırasındaki kazanımların onsuz kalıcı bir yeteneğe dönüşmesini sağlamak için ısrarla neyi şart koşardınız?
 
 ## Giriş
 
-Öğrenmenin aktarımı eğitim [[research-methods-aied|araştırmasında]] temel bir kaygıdır ve YZ araçları bunu acil hale getirmiştir. Eğitimde YZ çalışmalarında belgelenen tanımlayıcı ampirik örüntü bir **aktarım paradoksudur**: YZ kullanan öğrenciler YZ’nin erişilebilir olduğu görevlerde tipik olarak anında, ölçülebilir kazanımlar gösterir, ama YZ kaldırıldığında ve öğrencilerin anlayışı bağımsız olarak göstermesi gerektiğinde bu kazanımlar sıklıkla sürdürülemez — hatta tersine döner. Bu örüntü, iş başındaki mekanizmalar olarak [[cognitive-offloading|Aşırı Bel Bağlama]], Bilişsel Yük Kuramı ve [[metacognition]] sorumlu tutar ve [[intelligent-tutoring|YZ Öğreticilik]] tasarımına ilişkin tartışmalarla doğrudan bağlantılıdır.
+Öğrenmenin aktarımı eğitim [[research-methods-aied|araştırmasında]] temel bir kaygıdır ve YZ araçları bunu acil hale getirmiştir. Eğitimde YZ çalışmalarında belgelenen tanımlayıcı ampirik örüntü bir **aktarım paradoksudur**: YZ kullanan öğrenciler YZ’nin erişilebilir olduğu görevlerde tipik olarak anında, ölçülebilir kazanımlar gösterir, ama YZ kaldırıldığında ve öğrencilerin anlayışı bağımsız olarak göstermesi gerektiğinde bu kazanımlar sıklıkla sürdürülemez — hatta tersine döner. Bu örüntü, iş başındaki mekanizmalar olarak [[cognitive-offloading|Aşırı Bel Bağlama]], Bilişsel Yük Kuramı ve [[metacognition|metabiliş]] sorumlu tutar ve [[intelligent-tutoring|YZ Öğreticilik]] tasarımına ilişkin tartışmalarla doğrudan bağlantılıdır.
 
 Hazırbulunuşluk aktarım değildir: YZ destekli konuşma pratiği, insanlarla konuşma [[anxiety-and-stress|kaygısında]] düşüş ve insanlarla iletişim kurma isteğinde yükseklikle ilişkilidir; ancak her iki çalışma da insan konuşmasını gözlemlememiştir; YZ provasından insan iletişim yeteneğine giden yol, test edilmemiş bir pedagojik öneri olarak kalmıştır ([[ai-speaking-practice-communicative-readiness-2026|Wang ve Li (2026)]]).
 
@@ -58,7 +58,7 @@ YZ kullanan öğrenciler, YZ’nin erişilebilir olduğu görevlerde tipik olara
 | Çalışma | Bağlam | Anında Etki | Aktarım Etkisi | Mekanizma |
 |---|---|---|---|---|
 | Bastani ve ark. (2025) | Lise matematiği | Daha yüksek pratik notları | Kitapsız finallerde **yaklaşık %17 daha kötü** | Genel amaçlı sohbet robotu işi yaptı |
-| Chen ve ark. (2025) | Programlama ödevi | Daha yüksek ödev puanları | Yardımsız sınavlarda **iyileşme yok** | [[llm]]-Öğretici problemleri öğrenciler için çözdü |
+| Chen ve ark. (2025) | Programlama ödevi | Daha yüksek ödev puanları | Yardımsız sınavlarda **iyileşme yok** | [[llm|büyük dil modelleri]]-Öğretici problemleri öğrenciler için çözdü |
 | Lehmann ve ark. (2025) | Programlama | Daha fazla konu işlendi | **Anlayışı zararlı**; boşlukları genişletti | Düşük ön bilgiye sahip öğrenenler için genel YZ |
 | Stadler ve ark. (2024) | Akademik araştırma | Daha hızlı görev tamamlama | Aramaya karşı **daha düşük nitelikli muhakeme** | Azalmış bilişsel [[student-engagement|angajman]] |
 | Kosmyna ve ark. (2025) | Kompozisyon yazma | Daha yüksek kompozisyon niteliği | Kendi alıntılarının **%83’ü hatırlayamadı** | Yazarlığın dış kaynaklığa yüklenmesi |
@@ -67,11 +67,11 @@ Beş çalışmanın tamamı, genel amaçlı YZ müdahale olduğunda **olumsuz ve
 
 ### Aktarımı zayıflatan mekanizmalar
 
-**Üstbilişsel yerinden edilme.** Muhakemeyi tamamlayan YZ, öğrencilerin kendi anlayışlarını izleme ve strateji seçme olanaklarını azaltır. YZ kullanan öğrenciler, sorgulandıklarında cevaplarını açıklamada daha yeteneksizdi. Bu, öz izleme üzerine [[metacognition]] araştırması ve [[vibe-compiler-metacognition-genai-agency-2026|yapılandırılmış kursların üstbilişsel yetkinliği artırırken ham LLM asistanlarının artırmadığına ilişkin kanıtla]] bağlantılıdır.
+**Üstbilişsel yerinden edilme.** Muhakemeyi tamamlayan YZ, öğrencilerin kendi anlayışlarını izleme ve strateji seçme olanaklarını azaltır. YZ kullanan öğrenciler, sorgulandıklarında cevaplarını açıklamada daha yeteneksizdi. Bu, öz izleme üzerine [[metacognition|metabiliş]] araştırması ve [[vibe-compiler-metacognition-genai-agency-2026|yapılandırılmış kursların üstbilişsel yetkinliği artırırken ham LLM asistanlarının artırmadığına ilişkin kanıtla]] bağlantılıdır.
 
 **Üretken yükün baskılanması.** Genel amaçlı YZ yalnızca dışsal (dikkat dağıtan) bilişsel yükü değil, *üretken* yükü de azaltır — kalıcı bilgiyi kodlayan üretken zihinsel emeği. Daha kolay pratik daha iyi hissettirir ama daha zayıf izler depolar. Bilişsel Yük Kuramına ve [[stanford-evidence-base-ai-k12-2026|öğreticiliğe özgü YZ ile genel YZ arasındaki]] ayrıma bakın.
 
-**Aşırı bel bağlama / uzmanlık ters çevirmesi.** Kendilerine cevaplar verilen acemiler şema inşa etmez. Genel YZ cevaplar sağlar; etkili öğreticilik yapılandırılmış rehberlik sağlar. Acemilere uzman düzeyinde kısayollar verildiğinde öğrenme aksamış olur — [[desirable-difficulties]] ilkesinin tersi.
+**Aşırı bel bağlama / uzmanlık ters çevirmesi.** Kendilerine cevaplar verilen acemiler şema inşa etmez. Genel YZ cevaplar sağlar; etkili öğreticilik yapılandırılmış rehberlik sağlar. Acemilere uzman düzeyinde kısayollar verildiğinde öğrenme aksamış olur — [[desirable-difficulties|i̇stenen zorluklar]] ilkesinin tersi.
 
 **Araca bağımlı performans.** Öğrenciler, alan genellemesi inşa etmek yerine YZ aracının özgün imkânlarına göre optimize edebilir ([[prompt-engineering|istek metni mühendisliği]], üretilen kod yapısına bel bağlama) — üretken görünen ama kalıcı öğrenmeyi yerinden eden bir [[cognitive-offloading-speedup-illusion|bilişsel dış kaynaklığa yükleme]] biçimi.
 
@@ -93,20 +93,20 @@ Sınırlı kanıt, aktarımın şu durumlarda mümkün olduğunu düşündürür
 - **Öğrenmeyi yardımdan ayıran ölçüt olarak aktarım.** [[yan-agentivism-learning-theory-ai-2026|Yan ve Gašević (2026)]], insan–YZ öğrenme kuramlarını azalan destek altında aktarım etrafında kurar: yardımlı performans, yalnızca destek geri çekildiğinde yetenek sürdüyorsa öğrenme sayılır; bu da aktarımı birçok sonuçtan biri değil, test haline getirir. Önermeleri yöneldir: YZ destekli çalışma sırasında kaynak denetimi veya gerekçelendirme istemek gecikmiş performansı iyileştirmeli, yeniden yapılandırma olmadan tekrarlanan düşük sürtüşmeli devir ise öğrenenlerin kendi yetkinliklerine ilişkin kalibrasyonunu zayıflatmalıdır.
 - **Rehberlik işle eş konumdadır.** Yukarıdaki tablodaki olumsuz aktarım örüntüsüne karşın, 36 katılımcılı bir karşılaştırmada masa robotu tarafından desteklenen öğrenenlerin yardım geri çekildiğinde puanlarını 10 üzerinden 7,0 düzeyinde tutarken, ChatGPT destekli öğrencilerin 10 üzerinden 4,4’e düştüğü görülmüştür; %60 daha yüksek bir kısa dönem aktarım puanı ([[aifred-desk-robotic-ai-guidance-2026|Orlando ve ark. (2026)]]). Sonuç, görevden yaklaşık 35 dakika sonra ölçülen kısa dönem aktarımdır; gecikmiş tutum testi yoktur ve tek bir kampüste 36 katılımcıyla yürütülmüştür.
 
-Bu, pedagojik koruyucu raylara sahip öğreticiliğe özgü araçların genel amaçlı [[conversational-ai|sohbet robotlarını]] geride bıraktığını gösteren [[intelligent-tutoring|YZ Öğreticilik]] araştırmasıyla ve yetkinlik arttıkça desteği söndürmeye ilişkin [[scaffolding]] ilkeleriyle uyumludur.
+Bu, pedagojik koruyucu raylara sahip öğreticiliğe özgü araçların genel amaçlı [[conversational-ai|sohbet robotlarını]] geride bıraktığını gösteren [[intelligent-tutoring|YZ Öğreticilik]] araştırmasıyla ve yetkinlik arttıkça desteği söndürmeye ilişkin [[scaffolding|i̇skeleleme]] ilkeleriyle uyumludur.
 
 ### Yanıtsız sorular
 
 1. **Zaman ölçeği:** Aktarım haftalar/aylar süren kullanımla iyileşir mi, yoksa bağımlılık derinleşir mi?
 2. **Alan farkları:** Aktarım iyi yapılandırılmış alanlarda (matematik) mi kötü yapılandırılmış alanlara (yazma) göre daha mı iyi?
-3. **Bireysel farklar:** Yüksek [[prior-knowledge]] sahip öğrenciler acemilere göre daha az aktarım kaybı mı yaşar?
+3. **Bireysel farklar:** Yüksek [[prior-knowledge|önceki bilgi]] sahip öğrenciler acemilere göre daha az aktarım kaybı mı yaşar?
 4. **Beceri düzeltme:** Açık "YZ-kapalı" pratik seansları araç bağımlılığını tersine çevirebilir mi?
 
 Zaman ölçeği sorusunun artık bir biçimselleştirmesi var. [[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]], yardım çekildikten sonraki aralığı bilişsel yıkanma olarak adlandırır ve ona dört aday sonuç verir: esnek geri sıçrama, kısmi plato, gizil iskele ve aşırı toparlanma. Makale, ciddiyeti belirleyen şeyin geri döndürülebilirlik olduğunu savunur ve bunu ölçmek için ön kayda açık üç kollu, yirmi iki haftalık bir protokol önerir. Yukarıdaki çalışmalar aktarımı yardım sona erdikten saatler sonra sınamıştı; dolayısıyla sonraki haftalar, ilk açık sorunun gerçekten ölçülmemiş kısmıdır.
 
 ### İlgili kavramlarla bağlantılar
 
-Öğrenmenin aktarımı [[metacognition]] (anlayışın öz izlenmesi), Bilişsel Yük Kuramıyla (üretken ve dışsal yük), [[desirable-difficulties]] (üretken zorlanma), [[scaffolding]] (sönen destek), [[cognitive-offloading|Aşırı Bel Bağlamayla]] (araca bağımlılık) ve [[sociocultural-learning]] (genel amaçlı YZ’nin öğrenciler için işi tamamlayarak GYÇ’nin dışında işlemesi) bağlantılıdır. Yardımlı performans ile gerçek öğrenme arasındaki köprüdür — [[stanford-evidence-base-ai-k12-2026]] ile [[intelligent-tutoring|YZ Öğreticilik]] etkililiği için merkezî soru arasındaki ayrım.
+Öğrenmenin aktarımı [[metacognition|metabiliş]] (anlayışın öz izlenmesi), Bilişsel Yük Kuramıyla (üretken ve dışsal yük), [[desirable-difficulties|i̇stenen zorluklar]] (üretken zorlanma), [[scaffolding|i̇skeleleme]] (sönen destek), [[cognitive-offloading|Aşırı Bel Bağlamayla]] (araca bağımlılık) ve [[sociocultural-learning|sosyokültürel öğrenme]] (genel amaçlı YZ’nin öğrenciler için işi tamamlayarak GYÇ’nin dışında işlemesi) bağlantılıdır. Yardımlı performans ile gerçek öğrenme arasındaki köprüdür — [[stanford-evidence-base-ai-k12-2026|Walker (2026)]] ile [[intelligent-tutoring|YZ Öğreticilik]] etkililiği için merkezî soru arasındaki ayrım.
 
 ## Yaygın yanlış anlamalar
 

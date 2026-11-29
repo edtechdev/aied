@@ -24,7 +24,7 @@ ai_assist:
 
 *Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím.*
 
-Požádáte o dvacet otázek ze svých přednáškových poznámek. Přijdou zpátky s klíči, vysvětleními, štítky obtížnosti a kategoriemi Bloomovy taxonomie, ve formátovaném dokumentu, který vypadá hotově. Na ten dokument se za chvíli podepíšete.
+Požádáte o dvacet otázek ze svých přednáškových poznámek. Přijdou zpátky s klíči, vysvětleními, štítky obtížnosti a kategoriemi [[bloom-taxonomy|Bloomovy taxonomie]], ve formátovaném dokumentu, který vypadá hotově. Na ten dokument se za chvíli podepíšete.
 
 Zde je krátká odpověď: vygenerované otázky jsou kandidáti, ne hodnocení. Každou si sami vyřešte, zkontrolujte, co položka po studentovi skutečně chce, a než se začne počítat, zjistěte, jak na ni studenti reagují. Ve dvou největších studiích není zajímavým signálem to, že generování funguje, ale to, kde selhává. Iterační generování uvnitř pracovního postupu specifického pro kurz přineslo použitelné zkoušky s výběrem z možností v 71 vysokoškolských třídách ([[assessing-quality-ai-generated-exams-field-2025|Isley a kol., 2025]]). V auditu 311 nasazených otázek v kurzech datové vědy kopírovaly štítky obtížnosti od modelu úrovně Bloomovy taxonomie, které model vygeneroval spolu s nimi, téměř dokonale (Spearmanovo ρ = 0,90), zatímco s tím, co studenti skutečně dosáhli, korelovaly na ρ = 0,06 ([[student-llm-use-ai-question-difficulty-data-science-2026|An a Wang, 2026]]). Štítek byl popis promptu, ne měření položky.
 
@@ -60,7 +60,7 @@ Dále zkontrolujte sladění s kompetencí: poskytuje odpověď důkazy pro zam�
 
 Přečtěte formulaci tak, jak by ji četl student. Je potřebná informace přítomná a byla odstraněna nejednoznačnost, která s vaším konstruktem nesouvisí?
 
-Podívejte se na možnosti a pravidla skórování společně. Jsou distraktory věrohodné a odlišné navzájem i od klíče a uznává klíč legitimní alternativní odpovědi, které by vaše rubrika ohodnotila?
+Podívejte se na možnosti a pravidla skórování společně. Jsou distraktory věrohodné a odlišné navzájem i od klíče a uznává klíč legitimní alternativní odpovědi, které by vaše [[rubrics|rubrika]] ohodnotila?
 
 Nakonec se zeptejte, koho položka vylučuje. Zátěž čtení, kulturní kontext, vizuální prvky a formátování mohou klást nároky nesouvisející s kompetencí. U vícejazyčného studenta nebo studenta se zdravotním postižením měří položka, která odměňuje rychlé čtení, něco, co jste nezamýšleli, a [[differential-effects-across-learner-groups|výkon podskupin]] je místo, kde se to ukáže.
 
@@ -93,7 +93,6 @@ V úvodním kurzu sociologie může být kompetencí rozlišení strukturálníh
 Pedagog zkontroluje, že scénář skutečně podporuje klíč, že žádné dvě možnosti nevyjadřují stejnou myšlenku a že odpovídání nezávisí na terminologii, kterou kurz nikdy nezavedl. Jednořádková doplňující otázka „který detail podporuje vaši volbu?“ vynese na povrch uvažování, které zvolená možnost skrývá. Adaptace je jako formát položky neotestovaná a její hodnota je užší: na kontrolní otázky výše lze odpovědět před administrací položky a špatný klíč lze opravit dřív, než ho studenti uvidí.
 
 Když studenti ve velkém dávají najevo nelibost, ten signál má strukturu. V analýze 5 214 211 relací s procvičovacími otázkami zobrazenými v platformě s učebnicí přicházel palec dolů v míře 2,00 na 1 000 relací proti 3,31 palce nahoru a jen 22 844 z 809 848 otázek někdy dostalo hodnocení ([[johnson-student-ratings-automatically-generated-questions-2025|Johnson a kol., 2025]]). Vzorec v hlasech nebyl náhodný: otázky, které žádaly odpověď s příslovcem, dostávaly 5,23 palce dolů na 1 000 proti 1,76 u odpovědí s přídavným jménem, a důležitost věty (poměr šancí 2,38) i podobnost textu odpovědi (1,64) hodnocením také hýbaly. Autory vyladěné pravidlo činilo zhruba 1,62 nelibostí na 1 000, když byly přítomny oba signály důležitosti. Praktický bod je, že hodnocení od studentů je pomalý, ale skutečný měřicí kanál: platforma, která odstraňuje opakovaně neoblíbené otázky, uzavírá smyčku, a pedagog, který testuje několik položek, získá stejný signál rychleji tím, že se zeptá, o kterém detailu student pochyboval.
-
 
 Pro studenty, kteří si generují vlastní procvičovací otázky, platí stejné pravidlo na jejich úrovni: položku zkuste vyřešit, zkontrolujte vysvětlení proti zdrojům kurzu a neřešitelné případy přineste někomu, kdo látku zná. [[study-with-ai|Procvičování s AI]], které učí studenty přijímat generované klíče nekriticky, učí špatný návyk.
 

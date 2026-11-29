@@ -33,10 +33,9 @@ connected_concepts: [bloom-taxonomy, item-response-theory, learning-sciences, le
 connected_articles: [genai-chatbots-language-learning-affordances-review-2026, ai-game-based-learning-systematic-review-2026, rismanchian-ai-education-four-decades-aixed-2026, educating-minds-generative-ai-2026, activity-theory-teacher-pd-ai-agent-design-2026, activity-theory-teachers-adoption-ai-sem-2026, generativism-learning-theory, learning-with-machines-toward-a-theory-of-epistemic-co-agency, absent-cognitive-baseline-2026, yan-agentivism-learning-theory-ai-2026, ai-literacy-instrument-development-systematic-review-2026, mishra-control-vs-agency-history-2025, wells-genai-research-assistant-sociology-2026]
 ---
 
-
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
 
-> **النظريات والأطر** — الجرد العملي للبنى التفسيرية والتنظيمية التي تستخدمها قاعدة المعارف هذه فعلًا. تشرح النظريات لماذا يحدث التعلّم ([[learning-theories]]، و[[self-determination-theory]]، و[[sociocultural-learning]]، و[[activity-theory-aied|نظرية النشاط]])؛ وتُنظّم الأطر قرارات التصميم والتعليم والتبنّي ([[tpack]]، و[[samr-model|SAMR]]، و[[technology-acceptance-model|نماذج تبني التقنية]]، و[[icap-framework|ICAP]]، و[[universal-design-for-learning|التصميم الشامل للتعلّم]])؛ وتجعل النماذج دعاوى التعلّم قابلة للاختبار والحساب ([[item-response-theory|نظرية الاستجابة للمفردة]]، و[[assessment-validity]]، و[[knowledge-tracing]]). استخدم هذه الصفحة للعثور على العدسة التي يستند إليها بحث ما، أو لاختيار واحدة لعملك.
+> **النظريات والأطر** — الجرد العملي للبنى التفسيرية والتنظيمية التي تستخدمها قاعدة المعارف هذه فعلًا. تشرح النظريات لماذا يحدث التعلّم ([[learning-theories|نظريات التعلُّم]]، و[[self-determination-theory|نظرية تحديد الذات]]، و[[sociocultural-learning|التعلُّم الاجتماعي-الثقافي]]، و[[activity-theory-aied|نظرية النشاط]])؛ وتُنظّم الأطر قرارات التصميم والتعليم والتبنّي ([[tpack|المعرفة التربوية التكنولوجية بالمحتوى]]، و[[samr-model|SAMR]]، و[[technology-acceptance-model|نماذج تبني التقنية]]، و[[icap-framework|ICAP]]، و[[universal-design-for-learning|التصميم الشامل للتعلّم]])؛ وتجعل النماذج دعاوى التعلّم قابلة للاختبار والحساب ([[item-response-theory|نظرية الاستجابة للمفردة]]، و[[assessment-validity|صدق التقييم]]، و[[knowledge-tracing|تتبّع المعرفة]]). استخدم هذه الصفحة للعثور على العدسة التي يستند إليها بحث ما، أو لاختيار واحدة لعملك.
 
 ## أسئلة للتفكير
 
@@ -126,7 +125,7 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 
 - يستطيع **المعلمون** المنطلقون من مشكلة أن يعملوا بأثر رجعي: إذا لم يكن المتعلّمون منخرطين، فإن [[icap-framework|ICAP]] و[[self-determination-theory|نظرية تحديد الذات]] تُسمّيان أسبابًا مختلفة وتقترحان إصلاحات مختلفة؛ وإذا كان السؤال هو ما إذا كان يُتبنّى أداة أصلًا، فإن [[technology-acceptance-model|نماذج التبني]] و[[samr-model|SAMR]] تسألان عنها أمورًا مختلفة.
 - يحصل **مصممو التعلّم** على أقصى نفع من أطر التصميم — [[universal-design-for-learning|التصميم الشامل للتعلّم]]، و[[learning-design|تصميم التعلّم]]، و[[scaffolding|السقالة]] — مقترنةً بنظرية تتنبأ بما يحدث عند إزالة السقالة.
-- ينبغي لـ**الباحثين** أن يُصرّحوا بأي عقدة تدّعيها الدراسة وما إذا كان التصميم قادرًا فعلًا على اختبارها؛ إذ تقرر نماذج القياس ([[item-response-theory|نظرية الاستجابة للمفردة]]، و[[assessment-validity]]، و[[self-report-measures|مقاييس التقرير الذاتي]]) ما إذا كانت النتيجة المُبلَّغ عنها تدعم ذلك الادعاء.
+- ينبغي لـ**الباحثين** أن يُصرّحوا بأي عقدة تدّعيها الدراسة وما إذا كان التصميم قادرًا فعلًا على اختبارها؛ إذ تقرر نماذج القياس ([[item-response-theory|نظرية الاستجابة للمفردة]]، و[[assessment-validity|صدق التقييم]]، و[[self-report-measures|مقاييس التقرير الذاتي]]) ما إذا كانت النتيجة المُبلَّغ عنها تدعم ذلك الادعاء.
 - يواجه **المسؤولون** هذه الأطر كأسئلة تبني وتغيير، حيث يُستخدم نموذج مرحلي غالبًا كحكاية نضج لا كأداة.
 
 ## ما لا تستطيع الأطر فعله

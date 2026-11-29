@@ -44,9 +44,9 @@ connected_articles: [jiang-chatgpt-inquiry-steam-review-2026, dai-chatbots-probl
 
 ## 探究式学习在知识库中的呈现
 
-**AI 作为共同探究者。** 一项关于 ChatGPT 在 STEAM 探究式学习中应用的[[meta-analysis-systematic-review|系统综述]]（[[jiang-chatgpt-inquiry-steam-review-2026]]，24 项研究）发现，ChatGPT 主要用于概念化、调查与讨论阶段——作为学习工具、辅导者、学习同伴、领域专家与[[teacher-role|教学]]助手——改善了表现、[[critical-thinking|批判性思维]]、[[student-engagement|投入]]与动机，同时在输出被当作权威时带来过度依赖、[[hallucination-risk|幻觉]]与肤浅结论的风险。
+**AI 作为共同探究者。** 一项关于 ChatGPT 在 STEAM 探究式学习中应用的[[meta-analysis-systematic-review|系统综述]]（[[jiang-chatgpt-inquiry-steam-review-2026|Jiang (2026)]]，24 项研究）发现，ChatGPT 主要用于概念化、调查与讨论阶段——作为学习工具、辅导者、学习同伴、领域专家与[[teacher-role|教学]]助手——改善了表现、[[critical-thinking|批判性思维]]、[[student-engagement|投入]]与动机，同时在输出被当作权威时带来过度依赖、[[hallucination-risk|幻觉]]与肤浅结论的风险。
 
-**提出问题作为起点。** 一项有 97 名三年级学生参与的准实验（[[dai-chatbots-problem-posing-primary-2026]]）显示，生成式 AI[[conversational-ai|聊天机器人]]在科学问题提出上显著优于搜索引擎，提升了问题质量，并产生了整合度更高的认识论[[network-analysis|网络]]，同时降低了认知负荷。
+**提出问题作为起点。** 一项有 97 名三年级学生参与的准实验（[[dai-chatbots-problem-posing-primary-2026|Dai (2026)]]）显示，生成式 AI[[conversational-ai|聊天机器人]]在科学问题提出上显著优于搜索引擎，提升了问题质量，并产生了整合度更高的认识论[[network-analysis|网络]]，同时降低了认知负荷。
 
 **大语言模型驱动的 IBL 中的认知层级模式。** 一项对 117 份访谈记录与互动记录的探索性研究（[[luo-ibl-patterns-llm-bloom-2026|Luo 等]]）识别出横跨 Bloom 认知层级的 14 种互动模式，显示学生的先备知识如何塑造大语言模型的使用，并凸显了把脚手架对准更高阶思维阶段、缓解过度依赖的必要性。
 

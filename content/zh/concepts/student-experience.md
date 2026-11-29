@@ -46,9 +46,9 @@ connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competen
 - **大规模调查：** [[ai-in-the-wild-college|AI in the Wild]] 分析数千名大学生的真实互动，而 [[genai-availability-grades-satisfaction|可得性与满意度研究]] 把人工智能获取与学生结果相关。这些是 [[self-report-measures|自陈测量]]：它们很好地捕捉感知与意向，而只近似地捕捉行为。
 - **不使用是一个有理由的立场，而非待弥合的缺口。** 一项跨机构的英国调查覆盖 7,087 名学生，发现 32% 完全不用生成式人工智能学习，非使用者引用想自己做这项工作（86%）、不准确（81%），以及伦理或环境关切（[[genai-student-experiences-uk-he-survey-2026|Gow et al., 2026]]）。
 - **互动模式：** [[tracing-genai-literacy-interaction-patterns|追踪生成式人工智能素养]] 作图学生如何在各项作业中与人工智能互动。[[misiejuk-cognitive-offloading-prompting-2026|提示分析]] 通过提示结构揭示认知参与水平。
-- **动机与能动性：** [[ai-availability-student-motivation|人工智能可得性与动机]] 考察知道人工智能可用是否改变学生努力。[[aied-unfinished-mission-bypass|人工智能教育未竟的使命]] 把 [[agency]] 与 [[motivation]] 框定为中心挑战。
+- **动机与能动性：** [[ai-availability-student-motivation|人工智能可得性与动机]] 考察知道人工智能可用是否改变学生努力。[[aied-unfinished-mission-bypass|人工智能教育未竟的使命]] 把 [[agency|学习者自主性]] 与 [[motivation|动机]] 框定为中心挑战。
 - **感知与态度：** [[genai-usage-design-students-survey|生成式人工智能使用调查]] 与 [[student-mental-models-genai|心理模型研究]] 调查学生如何理解与信任人工智能。
-- **公平维度：** 学生体验与 [[equity-in-ai-education]] 相交 —— 人工智能的获取与效果因学生群体而异。
+- **公平维度：** 学生体验与 [[equity-in-ai-education|公平性]] 相交 —— 人工智能的获取与效果因学生群体而异。
 
 ## 人工智能影响学生的方式
 
@@ -56,18 +56,18 @@ connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competen
 
 ### 认知影响
 
-- **正向：** 人工智能可以用 [[feedback]]、提示与解释 [[scaffolding|支架]] 学习，支持理解、练习与 [[help-seeking]]。学生可以用人工智能来 [[ai-literacy|学会如何用好人工智能]]，而设计良好的工具让学习者持续做认知工作（见 [[does-ai-help-students-learn|人工智能真的帮助学生学习吗？]]）。
-- **负向：** 人工智能可以驱动 [[cognitive-offloading|过度依赖与认知卸载]]，即学生委托他们需要练习的推理。这就是**表现—学习差距**：学生在*有* 人工智能时表现更好，但在后来无协助的任务上更差（见 [[ai-misuse-learning-harm|人工智能误用与学习伤害]]）。过度使用还可能侵蚀 [[metacognition]] 与 [[self-regulated-learning]]。
+- **正向：** 人工智能可以用 [[feedback|反馈]]、提示与解释 [[scaffolding|支架]] 学习，支持理解、练习与 [[help-seeking|求助行为（Help-Seeking）]]。学生可以用人工智能来 [[ai-literacy|学会如何用好人工智能]]，而设计良好的工具让学习者持续做认知工作（见 [[does-ai-help-students-learn|人工智能真的帮助学生学习吗？]]）。
+- **负向：** 人工智能可以驱动 [[cognitive-offloading|过度依赖与认知卸载]]，即学生委托他们需要练习的推理。这就是**表现—学习差距**：学生在*有* 人工智能时表现更好，但在后来无协助的任务上更差（见 [[ai-misuse-learning-harm|人工智能误用与学习伤害]]）。过度使用还可能侵蚀 [[metacognition|元认知]] 与 [[self-regulated-learning|自我调节学习]]。
 
 ### 动机影响
 
-- **正向：** 人工智能可以通过提供个性化、即时与低利害的支持来提高 [[motivation]] 与 [[student-engagement|参与]] —— 帮助学生坚持并感到胜任（见 [[self-determination-theory|自我决定]] 视角中的自主、胜任与关系）。
+- **正向：** 人工智能可以通过提供个性化、即时与低利害的支持来提高 [[motivation|动机]] 与 [[student-engagement|参与]] —— 帮助学生坚持并感到胜任（见 [[self-determination-theory|自我决定]] 视角中的自主、胜任与关系）。
 - **动机效应经由动机而起，而非经由接入。** 在 297 名学生中，自主支持与使用 AI 的自主动机对参与都没有直接效应（各 β = 0.070），而学生动机以 β = 0.74 预测参与（[[genai-motivation-engagement-2026|Ahmed 与 Sultan（2026）]]）。
-- **负向：** 知道人工智能可用，会降低学生的努力与生产性挣扎的动机（[[ai-availability-student-motivation|人工智能可得性与动机]]、[[wang-safety-gap-productive-struggle-2026|安全差距]]）。过度依赖可能侵蚀 [[agency]] 以及由自己做工作而来的成就感。
+- **负向：** 知道人工智能可用，会降低学生的努力与生产性挣扎的动机（[[ai-availability-student-motivation|人工智能可得性与动机]]、[[wang-safety-gap-productive-struggle-2026|安全差距]]）。过度依赖可能侵蚀 [[agency|学习者自主性]] 以及由自己做工作而来的成就感。
 
 ### 情感与福祉影响
 
-- **正向：** 人工智能可以提供低压、随需的帮助，减少提问的焦虑，支持 [[well-being]] 与自信。
+- **正向：** 人工智能可以提供低压、随需的帮助，减少提问的焦虑，支持 [[well-being|幸福感（Well-Being）]] 与自信。
 - **负向：** 人工智能使用与 [[anxiety-and-stress|焦虑与压力]] 相关，包括对被取代的恐惧、不确定的评估，以及必须跟上节奏的压力。诸如 [[kim-ai-anxiety-comprehensive-analysis|一项对人工智能焦虑的综合分析]] 与 [[aivaluate-anxiety-assessment-2026|AIvaluate]] 等研究记录了这些情感代价。围绕人工智能使用的 [[shame-guilt-ai-regulation-computing-education|羞耻与内疚]] 可以驱动隐瞒与选择性披露，损害诚实的参与和 [[social-emotional-learning|社会情感]] 福祉。这些压力是局部的与社会的，而非写下来的：见 [[social-norms-ai-use|人工智能使用的社会规范]]。评估条件加上自己的压力：[[harerimana-remote-proctoring-nursing-scoping-2026|一项对护理评估中远程监考的范围综述]] 发现，学生对连接问题和被错误指控作弊感到焦虑，一个监考应用的首次使用者把它描述为引发焦虑，并报告在被注视时难以集中，且尽管有预备资源，约五分之一的人遇到浏览器扩展或连接失败。
 
 ### 身份影响
@@ -79,7 +79,7 @@ connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competen
 
 - **负向：** 人工智能使 [[academic-integrity|学术不诚实]] 的新形式成为可能（人工智能生成的作文、未经授权的完成），驱动关于 [[reduce-ai-cheating|检测与减少]] 的争论。这与 [[equity-in-ai-education|公平]] 相互作用：对人工智能工具的获取与理解不平等，可能扩大学生之间的差距。
 - **一种使用是否算作弊，取决于学科。** 一项对 89 项研究的[[meta-analysis-systematic-review|系统综述]]发现，[[stem-education|STEM]] 学生在"AI 提升表现"上的净同意度为 +42%，而[[humanities-education|人文学科]]学生对"AI 使用构成作弊"（+44%）与"引发伦理关切"（+58%）的净同意度最高（[[ai-tools-academic-work-cheating-2026|Padhy（2026）]]）。因此一门课的诚信问题部分是学科判断，而不是一条固定标准，这也解释了学生遇到的规则为何既随政策变化，也随院系变化。
-- **正向／建设性：** 人工智能可以支持 [[authentic-assessment|真实的]]、[[process-oriented-assessment|面向过程的]] 评估与[[reflection|反思性实践]]（例如 [[pedlow-genai-selfassessment-2026|引导式自评]]），把诚信关切转化为 [[ai-literacy]] 与责任的机会。
+- **正向／建设性：** 人工智能可以支持 [[authentic-assessment|真实的]]、[[process-oriented-assessment|面向过程的]] 评估与[[reflection|反思性实践]]（例如 [[pedlow-genai-selfassessment-2026|引导式自评]]），把诚信关切转化为 [[ai-literacy|AI 素养]] 与责任的机会。
 
 学生对诚信的记述比不诚实框架所暗示的更不安定。[[mulisa-students-genai-integrity-perspectives-2026|Mulisa and Mezgebu (2026)]] 在埃塞俄比亚一所大学访谈了 27 名本科生，发现学生群体与自己对立：几乎所有人都使用生成式人工智能或看到同伴使用，多数人称赞它提高了他们的成就，少数人直言课程作业中的使用是不当行为，而最尖锐、被最广泛分享的抱怨是公平 —— 人工智能使用者得分高于诚实学习的学生，有些人把它描述为扼杀了他们的勤勉感，一位参与者不确定“我们是在从人工智能的使用中受益还是在受害”。程序一侧也很重要：[[munoz-misconduct-allegation-evidence-2026|Munoz et al. (2026)]] 编码了 1,162 起生成式人工智能违规案件，发现最常被引用的证据 —— 检测器输出、相似度报告、人工智能典型的内容模式 —— 证明力最弱，且由于流程中没有最低证据门槛，证据薄弱的案件把学生推向申诉。过度宽泛的定义扩大那种暴露：[[wright-transcription-not-generation-2026|Wright (2026)]] 表明，针对“[[generative-ai|生成式人工智能]]”的禁令会抓住那些仅仅转换学生已创作作品格式的工具，这种过度包容对残障与 [[equity-in-ai-education|公平]] 暴露的学生打击最重。[[sharma-judgment-visible-genai-assessment-2026|Sharma (2026)]] 指出建设性的出路，把诚信当作一种通过 [[evaluative-judgment|判断]] 实施的 [[pedagogy|教学]] 实践 —— 带标注的决策轨迹、核验、[[oral-assessment|口头答辩]]、版本历史 —— 而非通过监控确保的合规。
 
@@ -88,20 +88,20 @@ connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competen
 ### 社会与关系影响
 
 - **正向：** 人工智能可以中介 [[collaborative-learning|协作]] 与 [[human-ai-collaboration|人机互动]]，支持团队合作、同伴互动与获得多样视角。
-- **负向：** 人工智能可以减少真实的同伴与教师互动，制造 [[ai-sycophancy|谄媚]] 动态，且 —— 当它作为未披露的队友运作时 —— 以学习者看不见也无法争辩的方式重塑群体话语与 [[agency]]（见 [[jin-emergent-learner-agency-implicit-hai-2026|隐性人机交互中涌现的学习者能动性]]）。
+- **负向：** 人工智能可以减少真实的同伴与教师互动，制造 [[ai-sycophancy|谄媚]] 动态，且 —— 当它作为未披露的队友运作时 —— 以学习者看不见也无法争辩的方式重塑群体话语与 [[agency|学习者自主性]]（见 [[jin-emergent-learner-agency-implicit-hai-2026|隐性人机交互中涌现的学习者能动性]]）。
 
 ### 长期／能力影响
 
-- **正向：** 人工智能可以帮助学生为人工智能整合的工作场所建立可迁移的技能 —— [[lodge-adaptive-capabilities-genai-future-2026|自适应能力]]，如 [[ai-literacy]]、[[distributed-cognition]] 与 [[metacognition]] —— 并提高对人工智能技能就绪度的期望（[[ithaka-sr-ai-skills-college-graduates-2026|对毕业生的人工智能技能期望]]）。
+- **正向：** 人工智能可以帮助学生为人工智能整合的工作场所建立可迁移的技能 —— [[lodge-adaptive-capabilities-genai-future-2026|自适应能力]]，如 [[ai-literacy|AI 素养]]、[[distributed-cognition|分布式认知]] 与 [[metacognition|元认知]] —— 并提高对人工智能技能就绪度的期望（[[ithaka-sr-ai-skills-college-graduates-2026|对毕业生的人工智能技能期望]]）。
 - **负向：** 一段过度依赖或不加反思的人工智能体验，可能使学生更无法在没有人工智能的情况下表现，更少练习独立推理，并对自己的能力不确定（见 [[ai-misuse-learning-harm|人工智能误用与学习伤害]]）。
 
 **总体：** 同一个人工智能工具可以支持也可以破坏学生，取决于设计与使用。贯穿始终的护栏是让学习者持续做认知上重要的工作，同时用人工智能做支持（[[scaffolding|支架，而非替代]]），并关注影响的全部范围 —— 不只是表现。有一种配置改变了体验开始的位置：当人工智能生成课程阅读材料本身，而非只是帮做作业时，学生成了自己 [[curriculum-design|课程]] 的审计者。在 [[sidorkin-ai-generated-course-readings-2026|Sidorkin 的 (2026)]] 研究生课程中，学生重视生成文本的情境具体性与可调性，75% 同意他们比在没有人工智能伴侣的可比课程中学到更多，然而他们不得不从上下文推断来源质量，因为维基百科链接与同行评审引用出现在同样的列表里而没有标签，且 24 位调查受访者中有 4 位用了依赖语言，包括一位把自己描述为“在人工智能的安慰与结构上有些共依”。
 
-一名学生体验到的最长期结果 —— 他们是否下学期回来、累积学分并毕业 —— 是制度的而非教学的，而 [[student-support-and-success]] 追踪人工智能支持如何影响它们：任务完成容易移动，坚持与毕业则远不容易。
+一名学生体验到的最长期结果 —— 他们是否下学期回来、累积学分并毕业 —— 是制度的而非教学的，而 [[student-support-and-success|学生支持与成功]] 追踪人工智能支持如何影响它们：任务完成容易移动，坚持与毕业则远不容易。
 
 ## 关联
 
-学生体验连接到 [[cognitive-offloading|过度依赖]]（过度的人工智能依赖）、[[ai-literacy]]（有效使用的技能）、[[cognitive-offloading]]（人工智能如何改变认知工作）以及 [[student-engagement|参与]]（人工智能系统如何测量并响应学生行为）。它是 [[stakeholders]] 伞状类别中面向学习者的一员，也是总结人工智能影响学生之所有方式的家。
+学生体验连接到 [[cognitive-offloading|过度依赖]]（过度的人工智能依赖）、[[ai-literacy|AI 素养]]（有效使用的技能）、[[cognitive-offloading|认知外包]]（人工智能如何改变认知工作）以及 [[student-engagement|参与]]（人工智能系统如何测量并响应学生行为）。它是 [[stakeholders|利益相关者]] 伞状类别中面向学习者的一员，也是总结人工智能影响学生之所有方式的家。
 
 ## 实践启示
 

@@ -59,12 +59,12 @@ Là où elles diffèrent, c'est dans ce que chacune laisse derrière elle et dan
 
 | Concept | Sa question centrale | Ce qu'il laisse derrière lui | Comment la réflexion s'y rapporte |
 |---|---|---|---|
-| [[metacognition]] | Est-ce que je comprends cela, et à quel point en suis-je sûr ? | un jugement, souvent porté sur le moment | La surveillance peut se produire sans aucune trace ; la réflexion est l'examen délibéré que la surveillance alimente |
-| [[self-assessment]] | Quelle est la qualité de mon travail au regard de ces critères ? | une évaluation, un score, parfois une justification | Un *contenu* courant d'une réflexion ; l'auto-évaluation n'exige aucune réflexion écrite, et la réflexion peut porter sur l'expérience plutôt que sur la performance |
-| [[self-regulated-learning]] | Quel est mon objectif, quelle stratégie est-ce que j'utilise, et qu'est-ce que je change ? | un cycle planification-surveillance-ajustement | La réflexion est une phase à l'intérieur du cycle, pas le cycle lui-même |
-| [[eportfolio]] | Où vit le travail, et comment est-il organisé ? | un ensemble assemblé d'artefacts avec commentaires | Le contenant ; la conservation devient réflexion seulement lorsque quelqu'un demande à l'apprenant d'expliquer ses choix |
-| [[experiential-learning]] | Sur quelle expérience est-ce que je m'appuie ? | un cycle d'action et d'abstraction | Fournit le matériau sur lequel la réflexion travaille |
-| [[feedback]] | Que fais-je de cette information ? | une prise en compte, une révision | L'objet le plus courant de la réflexion |
+| [[metacognition|la métacognition]] | Est-ce que je comprends cela, et à quel point en suis-je sûr ? | un jugement, souvent porté sur le moment | La surveillance peut se produire sans aucune trace ; la réflexion est l'examen délibéré que la surveillance alimente |
+| [[self-assessment|auto-évaluation]] | Quelle est la qualité de mon travail au regard de ces critères ? | une évaluation, un score, parfois une justification | Un *contenu* courant d'une réflexion ; l'auto-évaluation n'exige aucune réflexion écrite, et la réflexion peut porter sur l'expérience plutôt que sur la performance |
+| [[self-regulated-learning|l'apprentissage autorégulé]] | Quel est mon objectif, quelle stratégie est-ce que j'utilise, et qu'est-ce que je change ? | un cycle planification-surveillance-ajustement | La réflexion est une phase à l'intérieur du cycle, pas le cycle lui-même |
+| [[eportfolio|portefeuille électronique]] | Où vit le travail, et comment est-il organisé ? | un ensemble assemblé d'artefacts avec commentaires | Le contenant ; la conservation devient réflexion seulement lorsque quelqu'un demande à l'apprenant d'expliquer ses choix |
+| [[experiential-learning|l'apprentissage expérientiel]] | Sur quelle expérience est-ce que je m'appuie ? | un cycle d'action et d'abstraction | Fournit le matériau sur lequel la réflexion travaille |
+| [[feedback|la rétroaction]] | Que fais-je de cette information ? | une prise en compte, une révision | L'objet le plus courant de la réflexion |
 
 La conséquence pratique de les maintenir distincts est que chacun nomme une chose différente à noter. Un jugement métacognitif est correct ou mal calibré. Une auto-évaluation est exacte ou gonflée. Une réflexion est spécifique ou générique, étayée ou non étayée, et c'est une propriété du texte plutôt que de l'état de l'apprenant.
 

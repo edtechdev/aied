@@ -28,6 +28,8 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [cognitive-offloading, ai-misuse-learning-harm, critical-thinking, agency, metacognition, self-regulated-learning, ai-literacy, trust-calibration, human-in-the-loop-ai, ai-sycophancy, reducing-ai-misuse, theory-development-aied, generative-ai]
 connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-study-time-math, young-people-learning-generative-ai-rapid-review-2026, du-yuan-epistemic-dependence-2026, ai-advice-suppresses-ikt-suspension-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, genai-thoughtless-use-self-directed-learning-2026, stamatoulis-genai-use-patterns-2026, cognitive-washout-ai-skill-decay-2026, ai-overreliance-complex-adaptive-system-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, family-school-autonomy-support-genai-2026, braun-cognitive-dormancy-ai-affordances-2026, jelson-students-chatgpt-essay-writing-2026]
+connected_videos: [cognitive-offloading-vs-surrender]
+connected_podcasts: [cognitive-offloading-and-surrender]
 ---
 
 *Автоматичен машинен превод на тази английска страница, който още не е проверен от носител на езика.*
@@ -55,7 +57,7 @@ connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-s
 
 | Конструкт | Основен въпрос | Типичен механизъм на вреда | Къде се измерва |
 | --- | --- | --- | --- |
-| [[cognitive-offloading]] | Колко умствена работа се делегира и калибрирана ли е тя? | Изместена практика: обучаемият прескача [[desirable-difficulties|полезната фрикция]], която изгражда умението | Време за реакция и точност при наличие и при липса на инструмент; панели с време за отговор |
+| [[cognitive-offloading|когнитивно изнасяне]] | Колко умствена работа се делегира и калибрирана ли е тя? | Изместена практика: обучаемият прескача [[desirable-difficulties|полезната фрикция]], която изгражда умението | Време за реакция и точност при наличие и при липса на инструмент; панели с време за отговор |
 | [[ai-misuse-learning-harm|Свръхразчитане]] | Хронично и некалибрирано ли е делегирането, вместо стратегическо? | Ерозия на умението, загуба на мотивация и самочувствие за компетентност, дълг към грамотността | Скали за самоотчитане, лог данни, представяне при задачи за пренасяне без помощ |
 | Когнитивна капитулация | Ангажирана ли е собствената [[evaluative-judgment|оценъчна преценка]] на обучаемия, преди отговорът да бъде приет? | Непроверено приемане на грешен резултат, завишена увереност, загуба на авторство | Опити, в които AI съветът е верен или грешен; поведение на отменяне и проверка |
 

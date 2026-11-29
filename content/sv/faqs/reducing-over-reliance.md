@@ -2,6 +2,7 @@
 title: "Hur förhindrar jag att studenter blir överberoende av AI?"
 created: "2026-09-16T15:58:20-04:00"
 connected_faqs: [study-with-ai, verify-ai-output, asynchronous-online-courses-ai, ai-disabled-neurodivergent-learners]
+connected_podcasts: [design-dont-detect]
 weight: 80
 type: faq
 foundations: [cognitive-offloading, reducing-ai-misuse]
@@ -11,9 +12,9 @@ ethics: [trust-calibration]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers]
 level: [higher ed, secondary, k 12]
-updated: "2026-11-15T16:03:31-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 translation_of: faqs/reducing-over-reliance
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-27T18:15:00-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
@@ -22,7 +23,6 @@ ai_assist:
     date: "2026-10-29"
     agent: hermes-agent
 ---
-
 
 *Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*
 
@@ -126,6 +126,16 @@ Feedback som riktar sig mot en stabil föreställning fungerar innan en uppgift 
 
 Formuleringen av prompten spelar mindre roll än dess position. Före ett moment, fråga vad studenten förväntar sig ska vara svårt och varför. Under momentet, fråga vilket steg de har fastnat på och vad de har försökt. En reflektion i slutet av projektet registrerar mest vad som hände, vilket är varför den ändrar så lite. Håll förutsägelsen på samma sida som arbetet, så kostar jämförelsen i slutet ingen arkivering.
 
+## Kan studenter lära sig att känna igen det?
+
+Ja, med en reservation som spelar roll för planeringen. Studenter kan lära sig att märka när ett verktyg tänker åt dem, men färdigheten kommer från övning i att bedöma utdata mot en standard, inte från att använda verktyget mer. En student som aldrig har fått kriterier för ett bra svar har inget att jämföra modellens svar med. [[yu-verification-without-criteria-2026|Yu et al. (2026)]] kallar resultatet verifiering utan kriterier.
+
+Deras granskning av 65 studier fann uppföljning och utvärdering i nästan varje studie, och ingen studie som lärde studenterna de kriterier som ett AI-svar ska bedömas mot. Interventionerna uppmuntrade pauser och förklaringar, vilket kan producera skenet av reflektion utan en standard att reflektera mot. Den praktiska konsekvensen är att ange kriterierna före den första frågan och sedan be studenten tillämpa dem på utdata.
+
+Evidensen för utbildningsinsatser är lovande och indirekt. [[ai-literacy-evidence|AI-kompetensinterventioner]] ger större vinster när de ligger inuti en disciplinär uppgift och körs mer än en gång, och kontinuumet i fem steg är praktikbaserat snarare än validerat. [[suazo-cognitive-offloading-critical-autonomy-review-2026|Suazo et al. (2026)]] fann att pedagogik och bedömningsdesign förmedlar utfallet mer än tekniken gör. Ingen studie här testar om studenterna bär med sig igenkänningen till en oassisterad uppgift veckor senare. Behandla det som en inlärbar rutin med en mätbar insats: en kriteriemening före frågan, en kontroll efter utdata, och en oassisterad jämförelse för att se om gapet minskar.
+
+Den studentvända versionen av rutinen finns i [[study-with-ai|Studera med AI]].
+
 ## Räkna med att risken klumpar sig
 
 [[lodge-loble-cognitive-offloading-2026|Lodge och Loble (2026)]] lokaliserar risken till förkunskaper och självreglering och namnger en **metakognitiv [[equity-in-ai-education|jämlikhetsklyfta]]**: att använda AI väl kräver resurser som nybörjare saknar, så de studenter som mest behöver övningen är de som sannolikt delegerar själva lärandet. De rapporterar att 80 % av australiska studenter redan använder AI och att två tredjedelar av lärarna i sekundärskolans tidiga år gör det (OECD 2025).
@@ -170,7 +180,7 @@ Det lämnar dig med en rimlig satsning, gjord billigt. Ändra en uppgift, behål
 
 **”Kommer inte de svagare studenterna bara att misslyckas på den oassisterade kontrollen?”** Ibland gör de det, och det resultatet är information snarare än en dom. En verktygsfri kontroll som stor del av en klass misslyckas på säger att övningen bar prestationen, vilket är det du behövde veta. Väg det som evidens, undervisa igen det som avslöjas, och erbjud ett nytt försök på en parallell uppgift. Ingen studie här testar om återundervisning efter en misslyckad oassisterad kontroll återhämtar lärandet, så den delen är din professionella bedömning.
 
-**”Några av mina studenter använder AI som ett ärligt stöd. Ska jag stoppa dem?”** Nej. En student som läser en ledtråd, försöker steget och kontrollerar resultatet gör den duplicerande avlastning som överlever att verktyget tas bort. Det du vill är en uppgift som håller den användningen tillgänglig och gör den exekutiva versionen mindre belönande, vilket handlar om vad uppgiften samlar in och vad bedömningsmallen betalar för.
+**”Några av mina studenter använder AI som ett ärligt stöd. Ska jag stoppa dem?”** Nej. En student som läser en ledtråd, försöker steget och kontrollerar resultatet gör den duplicerande avlastning som överlever att verktyget tas bort. Det du vill är en uppgift som håller den användningen tillgänglig och gör den exekutiva versionen mindre belönande, vilket handlar om vad uppgiften samlar in och vad [[rubrics|bedömningsmallen]] betalar för.
 
 **”Evidensen är tunn, så varför ändra något?”** Den är tunn på specifika ställen, som gränserna ovan namnger. Det som är konsekvent över studierna är riktningen: placering, synlig kontroll och ett oassisterat mått. En ändrad uppgift, med det oassisterade resultatet sparat, är en tillräckligt liten satsning för att köras på den grunden.
 

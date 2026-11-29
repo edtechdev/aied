@@ -35,7 +35,7 @@ connected_concepts: [learning-design, open-source, online-teaching-and-learning,
 
 ## Was man damit tun kann
 
-Schreiben Sie eine Lektion in einem beliebigen Texteditor und importieren Sie sie in jedes Werkzeug, das das Format unterstützt – ohne Kopieren, Einfügen und Neuformatieren. Interaktive Teile – Multiple-Choice-Wissenschecks mit Versuchslimits und Feedback auf Antwortebene – werden als einfache Eigenschaften ausgedrückt statt über eine grafische Oberfläche. Ein begleitendes `ASSESSMENT.md` an der Wurzel eines Bündels wird zum bewerteten [[assessment]] des Kurses. Das Projekt liefert außerdem einen `lesson-md`-Skill, der Claude, Codex oder einem anderen [[agentic-ai|Agenten]] das Format beibringt, sodass die Beschreibung eines Kurses in einfacher Sprache Lektionen, Assessments und ein vollständiges Bündel zurückgibt.
+Schreiben Sie eine Lektion in einem beliebigen Texteditor und importieren Sie sie in jedes Werkzeug, das das Format unterstützt – ohne Kopieren, Einfügen und Neuformatieren. Interaktive Teile – Multiple-Choice-Wissenschecks mit Versuchslimits und Feedback auf Antwortebene – werden als einfache Eigenschaften ausgedrückt statt über eine grafische Oberfläche. Ein begleitendes `ASSESSMENT.md` an der Wurzel eines Bündels wird zum bewerteten [[assessment|Leistungsbeurteilung]] des Kurses. Das Projekt liefert außerdem einen `lesson-md`-Skill, der Claude, Codex oder einem anderen [[agentic-ai|Agenten]] das Format beibringt, sodass die Beschreibung eines Kurses in einfacher Sprache Lektionen, Assessments und ein vollständiges Bündel zurückgibt.
 
 ## Für wen es gedacht ist
 

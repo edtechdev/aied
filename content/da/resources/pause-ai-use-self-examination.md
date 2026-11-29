@@ -37,7 +37,7 @@ connected_concepts: [cognitive-offloading, critical-thinking, ai-literacy, self-
 Hvert punkt er forankret i en udgivet artikel, og du kan folde citatet ud på ethvert spørgsmål — før eller efter du svarer — for at læse den præcise sætning, der motiverede det. Den siger med vilje udtrykkeligt, at den er et refleksionsværktøj, **ikke et valideret psykologisk instrument**, og at den ikke må bruges til kliniske, uddannelsesmæssige eller ansættelsesmæssige beslutninger.
 
 ## Hvem det er til
-Studerende, undervisere og forskere, der vil have en privat anledning til at undersøge deres egne AI-vaner, og kurser, der vil have en samtalestarter om [[cognitive-offloading]] uden at indsamle data om nogen. Fordi den intet gemmer, kan den bruges i en klasse uden en institutionel dataaftale — til gengæld kan den heller ikke fortælle dig noget om dine studerende som gruppe.
+Studerende, undervisere og forskere, der vil have en privat anledning til at undersøge deres egne AI-vaner, og kurser, der vil have en samtalestarter om [[cognitive-offloading|kognitiv udlicitering]] uden at indsamle data om nogen. Fordi den intet gemmer, kan den bruges i en klasse uden en institutionel dataaftale — til gengæld kan den heller ikke fortælle dig noget om dine studerende som gruppe.
 
 ## Noter
 Skrevet af Mahbub Ul Alam (SciLifeLab Data Centre, Uppsala Universitet); designbegrundelsen og valideringsgrænserne er dokumenteret i et tilhørende preprint, og kildekoden er offentlig.

@@ -46,4 +46,4 @@ Pro učitele, kteří chtějí vidět strukturu předpokladů za kurzem, [[learn
 
 ## Související pojmy
 
-[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design]], [[intelligent-tutoring]]
+[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design|návrh kurikula]], [[intelligent-tutoring]]

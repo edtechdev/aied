@@ -73,11 +73,11 @@ Tahadhari ni sentensi ya kubeba kwenye mkutano. Robo ya chini kabisa haikuonyesh
 
 ## Pima akiba badala ya kuihisi
 
-Kuokoa muda ndilo dai ambalo walimu hukosea kuhusu wenyewe kwa kuaminika zaidi. Katika tafiti tatu zilizosajiliwa mapema na washiriki 2,691, watu walikadiria chini mara walizotumia AI na kukadiria juu muda na juhudi vilivyoookolewa, wakiripoti kazi kuwa za haraka na rahisi ilhali vipimo halisi havikuonyesha tofauti. Kutumia kifaa mapema katika kikao kulitabiri kukitumia zaidi baadaye, hivyo kosa hujilimbikiza ndani ya mchana mmoja ([[efficiency-gain-illusion-ai-overreliance]]).
+Kuokoa muda ndilo dai ambalo walimu hukosea kuhusu wenyewe kwa kuaminika zaidi. Katika tafiti tatu zilizosajiliwa mapema na washiriki 2,691, watu walikadiria chini mara walizotumia AI na kukadiria juu muda na juhudi vilivyoookolewa, wakiripoti kazi kuwa za haraka na rahisi ilhali vipimo halisi havikuonyesha tofauti. Kutumia kifaa mapema katika kikao kulitabiri kukitumia zaidi baadaye, hivyo kosa hujilimbikiza ndani ya mchana mmoja ([[efficiency-gain-illusion-ai-overreliance|Yu, 2026]]).
 
 Kinachosaidia ni usawazishaji wa [[metacognition|kujitafakari]], na toleo la bei nafuu ni kumbukumbu. Kwa wiki mbili, andika muda wa kuanza na kumaliza kwenye kazi tatu zinazojirudia, moja ikiwa na kifaa na mbili bila. Tarajia kazi moja yenye akiba halisi kubwa, kadhaa zisizo na akiba, na mbili ambapo kifaa kiliongeza hatua ya ukaguzi iliyokula faida.
 
-Juhudi na uwezo pia hutengana. Utafiti wa ndani ya washiriki wa walimu 13 wa elimu ya juu uligundua upatikanaji wa AI ulipunguza juhudi za kiakili zilizoonekana za [[learning-design|ubunifu wa kujifunza]] kutoka wastani wa 6.33 hadi 3.33 (p = .004), ilhali mafunzo ya [[prompt-engineering|kuunda dokezo]] yaliyowekwa juu hayakuboresha ubora wa mibunifu ([[pishtari-teacher-ai-training-learning-design-2026]]). Msongo mdogo Alhamisi usiku ni faida halisi. Si ushahidi kwamba mibunifu iliboreka.
+Juhudi na uwezo pia hutengana. Utafiti wa ndani ya washiriki wa walimu 13 wa elimu ya juu uligundua upatikanaji wa AI ulipunguza juhudi za kiakili zilizoonekana za [[learning-design|ubunifu wa kujifunza]] kutoka wastani wa 6.33 hadi 3.33 (p = .004), ilhali mafunzo ya [[prompt-engineering|kuunda dokezo]] yaliyowekwa juu hayakuboresha ubora wa mibunifu ([[pishtari-teacher-ai-training-learning-design-2026|Pishtari, 2026]]). Msongo mdogo Alhamisi usiku ni faida halisi. Si ushahidi kwamba mibunifu iliboreka.
 
 ## Weka malengo na alama za mwisho upande wako
 
@@ -97,7 +97,7 @@ Unaweza kutumia [[automated-essay-scoring|upimaji wa insha kiotomatiki]] ikiwa u
 
 ## Kitakachokurudia
 
-**"Nilijaribu na matokeo yalikuwa ya jumla."** Walimu wengi katika utafiti walichukua tokeo la kwanza na kulihariri kwa mkono badala ya kurudia kwa dokezo la kufuatilia. Mzunguko wa pili na wa tatu unaotoa ngazi yako, usomaji wako, vipengele vyako vitatu vya mwisho vya maswali na mfano wa kile kinachofaa hubadilisha matokeo zaidi kuliko kubadilisha zana. [[ai-literacy]] ni uwekezaji wa bei nafuu, na [[prompt-engineering|uboreshaji wa dokezo]] ndipo unapolipa.
+**"Nilijaribu na matokeo yalikuwa ya jumla."** Walimu wengi katika utafiti walichukua tokeo la kwanza na kulihariri kwa mkono badala ya kurudia kwa dokezo la kufuatilia. Mzunguko wa pili na wa tatu unaotoa ngazi yako, usomaji wako, vipengele vyako vitatu vya mwisho vya maswali na mfano wa kile kinachofaa hubadilisha matokeo zaidi kuliko kubadilisha zana. [[ai-literacy|Ujuzi wa AI]] ni uwekezaji wa bei nafuu, na [[prompt-engineering|uboreshaji wa dokezo]] ndipo unapolipa.
 
 **"Nikiharakisha, muda utajazwa na mikutano."** Inawezekana, na ndiyo njia ya kawaida zaidi ambayo akiba hupotea. Weka mahali pa kwenda kwa maandishi pale mwenyekiti wako anaweza kuviona, kabla nafasi haijajaa.
 
@@ -121,4 +121,4 @@ Unaweza kutumia [[automated-essay-scoring|upimaji wa insha kiotomatiki]] ikiwa u
 
 ## Wapi kwenda baadaye
 
-[[ai-feedback-at-scale]] inapeleka swali la maoni mbele zaidi, na [[faculty-ai-competencies]] pamoja na [[faculty-development-ai]] vinashughulikia kile idara inaweza kujenga ili hili lisitokane na majaribio ya mtu mmoja mmoja. [[redesign-assessment-ai-era]] na [[reduce-ai-cheating]] vinashughulikia matokeo ya tathmini. [[ai-changing-teaching-workflows]] ni makala iliyo nyuma ya nambari za maandalizi, na [[human-in-the-loop-ai|usimamizi wa binadamu]] ni kanuni inayoongoza.
+[[ai-feedback-at-scale|AI inaweza kunisaidia vipi kutoa maoni bora kwa kiwango kikubwa?]] inapeleka swali la maoni mbele zaidi, na [[faculty-ai-competencies|uwezo gani wanaohitaji waelimishaji kuhusu AI?]] pamoja na [[faculty-development-ai|nitabuni maendeleo ya walimu ya AI yatakayobadilisha mazoezi vipi?]] vinashughulikia kile idara inaweza kujenga ili hili lisitokane na majaribio ya mtu mmoja mmoja. [[redesign-assessment-ai-era|Nitabuni upya tathmini vipi ili alama bado iniambie kitu kinachoweza kutetelewa kuhusu anachojua au anaweza kufanya mwanafunzi?]] na [[reduce-ai-cheating|nitawezaje kupunguza udanganyifu wa AI katika kozi yangu?]] vinashughulikia matokeo ya tathmini. [[ai-changing-teaching-workflows|Ler (2026)]] ni makala iliyo nyuma ya nambari za maandalizi, na [[human-in-the-loop-ai|usimamizi wa binadamu]] ni kanuni inayoongoza.

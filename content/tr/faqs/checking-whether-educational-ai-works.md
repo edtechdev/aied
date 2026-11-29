@@ -60,13 +60,13 @@ Bu literatüre iki sayı ailesi hâkimdir. İkisi de çıktınızın başka bir 
 
 **Anlaşma puanları** (QWK, karesel ağırlıklı kappa), modelin notlarının bir insanınkine ne kadar yakın hizalandığını ölçer. Bir model, neden yanlış olduğu konusunda hatalıyken son notta notlayıcıyla eşleşebilir; öğrencinin öğrendiği kısım ise o nedendir.
 
-Bir öğrenci yanlış bir yoldan, doğruya benzeyen bir yanlış yanıta ulaşabilir ve hiçbir benzerlik puanı bunu fark etmez. Önemsediğiniz şey akıl yürütmeyse, ölçünün onu okuması gerekir: bir insanın uyguladığı bir rubrik ya da o belirli adım için yazılmış bir kontrol.
+Bir öğrenci yanlış bir yoldan, doğruya benzeyen bir yanlış yanıta ulaşabilir ve hiçbir benzerlik puanı bunu fark etmez. Önemsediğiniz şey akıl yürütmeyse, ölçünün onu okuması gerekir: bir insanın uyguladığı bir [[rubrics|rubrik]] ya da o belirli adım için yazılmış bir kontrol.
 
-Linear Control Systems ders asistanı bunu doğru biçimde bildiriyor. En iyi yapılandırması referans yanıtlara karşı **0,4093** benzerlik puanına ulaştı ve iyileşme sıfırın üzerinde güvenilir biçimde ölçüldü; yazarlar sayıların sözcükleri ve biçimi ölçtüğünü açıkça belirtiyor ([[lora-finetuned-control-systems-course-qa-2026]]). Puan etkileyici değil ve makale yine de yararlı, çünkü puanın neyi kapsadığını söylüyor.
+Linear Control Systems ders asistanı bunu doğru biçimde bildiriyor. En iyi yapılandırması referans yanıtlara karşı **0,4093** benzerlik puanına ulaştı ve iyileşme sıfırın üzerinde güvenilir biçimde ölçüldü; yazarlar sayıların sözcükleri ve biçimi ölçtüğünü açıkça belirtiyor ([[lora-finetuned-control-systems-course-qa-2026|Lu et al., 2026]]). Puan etkileyici değil ve makale yine de yararlı, çünkü puanın neyi kapsadığını söylüyor.
 
 ## Her çıktıyı ayrı ayrı puanlayın
 
-WrAFT projesinde ince ayarlanmış bir model, 360 ayrılmış TOEFL denemesinde insan notlayıcılarla **0,84** anlaşma puanına ulaştı. Bu, notlandırma için güçlü bir sonuçtur. Aynı projenin geri bildirim yazmak üzere eğitilmiş modeli, kesilmiş ve ayrıştırılamaz çıktı üretti; farklı bir modeli yalnızca [[prompt-engineering|istem]]leyerek ise [[teacher-role|öğretmen]]lerin tercih ettiği geri bildirim elde edildi ([[wraft-automated-writing-evaluation-argumentative-2026]]).
+WrAFT projesinde ince ayarlanmış bir model, 360 ayrılmış TOEFL denemesinde insan notlayıcılarla **0,84** anlaşma puanına ulaştı. Bu, notlandırma için güçlü bir sonuçtur. Aynı projenin geri bildirim yazmak üzere eğitilmiş modeli, kesilmiş ve ayrıştırılamaz çıktı üretti; farklı bir modeli yalnızca [[prompt-engineering|istem]]leyerek ise [[teacher-role|öğretmen]]lerin tercih ettiği geri bildirim elde edildi ([[wraft-automated-writing-evaluation-argumentative-2026|Labib, 2026]]).
 
 Bilgi tabanı aynı başarısızlığı ikinci bir biçimde taşıyor: notlandırma modülü iyi puan alan, geri bildirimi ise cümle ortasında kesilmiş ve okunamaz gelen bir uygulama. Manşet sayısında bunu söyleyen hiçbir şey yoktu.
 
@@ -76,7 +76,7 @@ Bilgi tabanı aynı başarısızlığı ikinci bir biçimde taşıyor: notlandı
 
 Bir korelasyon size modelin genellikle doğru olduğunu söyler. Doğru olmadığı durumlarda ne yapacağınızı söylemez. Güvene dayalı yönlendirme sonucu, bilgi tabanındaki en temiz şablondur ve kopyalanacak kadar kısadır.
 
-Güven güvenilir bir uyarı işareti çıktı: model emin olmadığında yanılma olasılığı daha yüksekti (**β = -0,602, p < ,001**). Ekip, en az güvenilen yanıtların **%20**’sini bir insana gönderdi. Bu tek kural, insan notlarıyla anlaşmayı **0,78**’den **0,82**’ye çıkardı ve elle notlandırma işini kabaca **%80** azalttı ([[know-when-to-trust-ai-scoring-reliability-2026]]).
+Güven güvenilir bir uyarı işareti çıktı: model emin olmadığında yanılma olasılığı daha yüksekti (**β = -0,602, p < ,001**). Ekip, en az güvenilen yanıtların **%20**’sini bir insana gönderdi. Bu tek kural, insan notlarıyla anlaşmayı **0,78**’den **0,82**’ye çıkardı ve elle notlandırma işini kabaca **%80** azalttı ([[know-when-to-trust-ai-scoring-reliability-2026|Organisciak and Acar, 2026]]).
 
 Raporun içerdiği şeye bakın: bir eşik, bir kişi ve bir tasarruf. “Anlaşma 0,84” bunların hiçbirini içermez; üzerinde işlem yapılmasının zor ve tartışılmasının kolay olmasının nedeni budur.
 
@@ -84,27 +84,27 @@ Raporun içerdiği şeye bakın: bir eşik, bir kişi ve bir tasarruf. “Anlaş
 
 Birçok ekip artık ilkini yargılamak için ikinci bir model kullanıyor. Düzenleme makul ve ikinci model otomatik olarak doğru değil.
 
-Bir [[intelligent-tutoring|akıllı eğitmenlik sistemi]] için öncü bir modele ipucu yazdıran bir çalışma, bunların kabaca **%35**’inin fazla genel, yanlış ya da yanıtı ele veren ipuçları olduğunu ve modelin kendi otomatik kalite kontrollerinin hangilerinin kötü olduğu konusunda insan yargısıyla ayrıştığını buldu ([[reddig-maclellan-personalized-feedback-llm-2026]]).
+Bir [[intelligent-tutoring|akıllı eğitmenlik sistemi]] için öncü bir modele ipucu yazdıran bir çalışma, bunların kabaca **%35**’inin fazla genel, yanlış ya da yanıtı ele veren ipuçları olduğunu ve modelin kendi otomatik kalite kontrollerinin hangilerinin kötü olduğu konusunda insan yargısıyla ayrıştığını buldu ([[reddig-maclellan-personalized-feedback-llm-2026|Reddig, 2025]]).
 
 Pratik sürümü: yaklaşık elli çıktıdan bir örnek alın, bir insana puanlatın ve bunu denetleyicinizin puanlarıyla karşılaştırın. İkisinin ayrıştığı yerde denetleyici hakkında bir şey öğrenmiş olursunuz. Örneği ve ayrışma tablosunu saklayın, çünkü “nereden biliyorsunuz” diye soran bir hakeme yanıt veren ürün de odur.
 
 ## Görev izin verdiğinde niceliğin kendisini ölçün
 
-En temiz çözüm, modeli ölçmeyi amaçladığınız niceliğin kendisi üzerinde eğitmektir. İnce ayarlanmış bir model, test sorularının istatistiksel özelliklerini yeniden üretmek üzere eğitildi: her maddenin ne kadar zor olduğunu ve güçlü öğrencileri zayıflardan ne kadar iyi ayırdığını. Bu örüntüleri kendisine söylenerek değil, öğrenerek edindi ([[multimodal-item-parameter-estimation-2026]]). Hedef değerlendirmenin kendi özelliği olduğu için değerlendirme, sözcükler hakkında değil o özellik hakkında olabildi.
+En temiz çözüm, modeli ölçmeyi amaçladığınız niceliğin kendisi üzerinde eğitmektir. İnce ayarlanmış bir model, test sorularının istatistiksel özelliklerini yeniden üretmek üzere eğitildi: her maddenin ne kadar zor olduğunu ve güçlü öğrencileri zayıflardan ne kadar iyi ayırdığını. Bu örüntüleri kendisine söylenerek değil, öğrenerek edindi ([[multimodal-item-parameter-estimation-2026|Ormerod and Kim, 2026]]). Hedef değerlendirmenin kendi özelliği olduğu için değerlendirme, sözcükler hakkında değil o özellik hakkında olabildi.
 
-Bitiş noktası kadar ilerlemeyi de bildirin. SWIM’in yazma simülatörü her aşamanın puanını yan yana yayımladı: rubriğe dayalı istemleme **0,577**, ince ayar **0,474 ± 0,023**, [[reinforcement-learning|pekiştirmeli öğrenme]] **0,618 ± 0,005** ([[swim-student-writing-simulation-2026]]). Bir okur o tablodan eğitimin bir şey yapıp yapmadığını görebilir. Tek bir nihai sayı bunu söyleyemez ve ince ayarlı modelin istemden daha kötü performans gösterdiği bir aşamayı gizler.
+Bitiş noktası kadar ilerlemeyi de bildirin. SWIM’in yazma simülatörü her aşamanın puanını yan yana yayımladı: rubriğe dayalı istemleme **0,577**, ince ayar **0,474 ± 0,023**, [[reinforcement-learning|pekiştirmeli öğrenme]] **0,618 ± 0,005** ([[swim-student-writing-simulation-2026|Do, 2026]]). Bir okur o tablodan eğitimin bir şey yapıp yapmadığını görebilir. Tek bir nihai sayı bunu söyleyemez ve ince ayarlı modelin istemden daha kötü performans gösterdiği bir aşamayı gizler.
 
 ## Projenizin dışındaki bir şeyle karşılaştırın
 
 Önce bir temel çizgi edinin; ucuz olanı da dâhil. Ders asistanının dayanaksız modeli düz bir anahtar sözcük aramasının altında puan aldı; bu, yol haritasını değiştiren ve bulunması bir gün süren türden bir sonuçtur.
 
-Sonra dışarıdan bir kıyaslama, sayınızın hiç iyi olup olmadığını söyler. CDPK [[pedagogy|pedagoji]] kıyaslamasında EduQwen **%96,52**’ye ulaşırken Gemini-3 Pro **%90,55**’te kaldı ([[singh-eduqwen-pedagogical-rl-2026]]). Gerçek öğretmen mesleki gelişim sınavlarından kurulan ve **97 modeli** kapsayan Pedagoji Kıyaslaması ise doğruluğun **%28** ile **%89** arasında değiştiğini buldu ([[cdpk-pedagogy-benchmark-llms|Lelièvre ve arkadaşları, 2025]]).
+Sonra dışarıdan bir kıyaslama, sayınızın hiç iyi olup olmadığını söyler. CDPK [[pedagogy|pedagoji]] kıyaslamasında EduQwen **%96,52**’ye ulaşırken Gemini-3 Pro **%90,55**’te kaldı ([[singh-eduqwen-pedagogical-rl-2026|Singh, 2026]]). Gerçek öğretmen mesleki gelişim sınavlarından kurulan ve **97 modeli** kapsayan Pedagoji Kıyaslaması ise doğruluğun **%28** ile **%89** arasında değiştiğini buldu ([[cdpk-pedagogy-benchmark-llms|Lelièvre ve arkadaşları, 2025]]).
 
 Öğretmekle ilgili bir görevde modeller zayıftan iyiye uzandı; yani bir kıyaslama sonucu sisteminizi geniş bir aralığın içinde bir yere yerleştirir.
 
 ## Güvenliği tüm bir konuşma boyunca test edin
 
-Güvenlik testlerinin çoğu tek bir alışverişi kontrol eder. Eğitmenlikte önem taşıyan zararlar birikerek oluşur. SafeTutors, özellikle öğretmek için kurulmuş modellerin bile uzun bir konuşma boyunca bozulduğunu ve saklamaları gereken yanıtları açığa çıkarabildiğini buldu ([[hazra-safetutors-pedagogical-safety-2026]]).
+Güvenlik testlerinin çoğu tek bir alışverişi kontrol eder. Eğitmenlikte önem taşıyan zararlar birikerek oluşur. SafeTutors, özellikle öğretmek için kurulmuş modellerin bile uzun bir konuşma boyunca bozulduğunu ve saklamaları gereken yanıtları açığa çıkarabildiğini buldu ([[hazra-safetutors-pedagogical-safety-2026|Hazra, 2026]]).
 
 Kontrolü tam konuşmalar boyunca yürütün ve test turlarını kasten yazın: yanılan öğrenci, ısrar eden öğrenci, modeli rolünden vazgeçirmeye çalışan öğrenci. On tur dayanıp on birincide çözülen bir eğitmen, önem taşıyan testte başarısız olur ve yanıt başına bir test takımı onu temiz olarak puanlar.
 
@@ -112,7 +112,7 @@ Kontrolü tam konuşmalar boyunca yürütün ve test turlarını kasten yazın: 
 
 Gerçek öğrencileri bulmak yerine [[simulating-students|simüle öğrenci]]ler üretmek değerlendirmeyi çok daha ucuz kılar. Simüle bir öğrenci aynı zamanda bir ölçüm aracıdır ve araçların yanılabildiği biçimlerde yanılabilir: fazla işbirlikçi, fazla akıcı, bir ipucunu kabul etmeye fazla istekli.
 
-Bilgi tabanındaki en doğrudan test, simüle ve istemlenmiş öğrencileri, gerçek öğrenci–eğitmen matematik diyaloglarının en büyük kamusal koleksiyonundan alınan **382 ayrılmış diyaloga** karşı, dil, davranış ve düşünmeyi kapsayan yedi ölçüyle kıyasladı ([[simulated-students-tutoring-dialogues-2026]]). Başka çalışmalar gerçekçiliği farklı açılardan zorluyor: [[inside-llm-student-simulator-reasoning-2026|INSIDE]] modelleri hem öğrenci gibi davranmaya hem de öğrenci gibi düşünmeye eğitiyor ve geçmişe duyarlı profiller [[simulation|simülasyon]]u sabit bir kişilik yerine öğrencinin geçmişine koşullandırıyor ([[history-aware-student-simulation]]).
+Bilgi tabanındaki en doğrudan test, simüle ve istemlenmiş öğrencileri, gerçek öğrenci–eğitmen matematik diyaloglarının en büyük kamusal koleksiyonundan alınan **382 ayrılmış diyaloga** karşı, dil, davranış ve düşünmeyi kapsayan yedi ölçüyle kıyasladı ([[simulated-students-tutoring-dialogues-2026|Scarlatos, 2026]]). Başka çalışmalar gerçekçiliği farklı açılardan zorluyor: [[inside-llm-student-simulator-reasoning-2026|INSIDE]] modelleri hem öğrenci gibi davranmaya hem de öğrenci gibi düşünmeye eğitiyor ve geçmişe duyarlı profiller [[simulation|simülasyon]]u sabit bir kişilik yerine öğrencinin geçmişine koşullandırıyor ([[history-aware-student-simulation|Duan et al., 2026]]).
 
 Test düzeneğiniz simüle bir öğrenciyse, eğitmeninizi notlandırmasına izin vermeden önce simülatörü gerçek dökümlerle doğrulayın.
 
@@ -154,4 +154,4 @@ Simüle öğrenciler değerlendirmeyi bedava kılar. Ucuz kılarlar ve maliyeti 
 
 ## Sonraki adımlar
 
-[[making-ai-better-at-supporting-learning|YZ’yi kendi konumumuzda öğrenmeyi desteklemede nasıl daha iyi hâle getirebiliriz?]] aynı sorunun tasarım tarafını kapsar. [[training-ai-tutors-to-guide-rather-than-answer]] bir eğitmenlik davranışına giden eğitim yolunu ele alır ve [[evaluating-ai-interventions-methods]] bu sorunun öğretim elemanına dönük sürümüdür; [[reporting-interpreting-aied-research]] ise araştırmaya dönük olanıdır. Yöntemler [[ai-ed-evaluation]] ve [[llm-training-and-fine-tuning]] altında durur.
+[[making-ai-better-at-supporting-learning|YZ’yi kendi konumumuzda öğrenmeyi desteklemede nasıl daha iyi hâle getirebiliriz?]] aynı sorunun tasarım tarafını kapsar. [[training-ai-tutors-to-guide-rather-than-answer|Bir YZ eğitmeni öğrencileri yönlendirecek, onlara yanıt vermeyecek biçimde nasıl eğitilir?]] bir eğitmenlik davranışına giden eğitim yolunu ele alır ve [[evaluating-ai-interventions-methods|bir eğitmen YZ i̇le i̇lgili müdahaleleri değerlendirmek i̇çin hangi ölçütleri]] bu sorunun öğretim elemanına dönük sürümüdür; [[reporting-interpreting-aied-research|Eğitimde yapay zeka araştırmalarını bildirmenin]] ise araştırmaya dönük olanıdır. Yöntemler [[ai-ed-evaluation|aIEd değerlendirmesi]] ve [[llm-training-and-fine-tuning|LLM eğitimi]] altında durur.

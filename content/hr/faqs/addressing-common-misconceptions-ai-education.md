@@ -53,7 +53,7 @@ Pet uvjerenja odlučuje ima li ostatak argumenta smisla. Svako uzima stvaran sig
 
 U terenskom eksperimentu s gotovo 1.000 srednjoškolaca na [[math-education|matematici]] neograničen pristup generativnoj umjetnoj inteligenciji poboljšao je izvedbu tijekom pomognute vježbe i smanjio kasniju izvedbu na ispitu bez pomoći. Verzija sa zaštitnim ogradama koja je davala naputke umjesto cjelovitih odgovora uklonila je opaženu [[ai-misuse-learning-harm|štetu za učenje]] ([[generative-ai-guardrails-harm-learning|Generativna umjetna inteligencija bez zaštitnih ograda može naškoditi učenju]]). Oba su rezultata stvarna i stoje na različitim mjerama: samo je jedna od njih mjera koju potvrđuje izvadak ocjena. Studija vam daje smjer i nikakvu veličinu učinka za vaš kolegij.
 
-Studenti izvode isti zaključak o vlastitom radu, a odgovor je isti: proizvod pokazuje što su student i alat proizveli zajedno. Četiri pitanja postavljena sa zatvorenim prozorom razgovora kažu vam što se dogodilo. Mogu li objasniti obrazloženje? Riješiti sličan problem? Naći slabosti u generiranom odgovoru? Prenijeti ideju u novi kontekst? Ako su iskreni odgovori ne, gledate pomognutu izvedbu pod imenom učenja. Stavite jedno od ta četiri u [[assessment|procjenu]] i recite to u rubrici.
+Studenti izvode isti zaključak o vlastitom radu, a odgovor je isti: proizvod pokazuje što su student i alat proizveli zajedno. Četiri pitanja postavljena sa zatvorenim prozorom razgovora kažu vam što se dogodilo. Mogu li objasniti obrazloženje? Riješiti sličan problem? Naći slabosti u generiranom odgovoru? Prenijeti ideju u novi kontekst? Ako su iskreni odgovori ne, gledate pomognutu izvedbu pod imenom učenja. Stavite jedno od ta četiri u [[assessment|procjenu]] i recite to u [[rubrics|rubrici]].
 
 ### „Studentima se povratna informacija sviđa, pa ona djeluje.“
 
@@ -183,7 +183,7 @@ Nadzor ovisi o stručnosti koju jaka automatizacija odvraća ljude od izgradnje.
 
 ### „Poučavanje kritične i etičke upotrebe AI-ja košta produktivnost.“
 
-Neprovjerena automatizacija proizvodi ponovni rad, sigurnosne incidente, diskriminatorne odluke, [[legal-issues-and-risks|pravnu izloženost]], štetu za ugled i lažno samopouzdanje, a svako od toga trošak je koji brojka produktivnosti nije uračunala. Zaposlenik kojeg vrijedi zaposliti jest onaj koji raspoređuje posao između ljudi i alata držeći kvalitetu, povjerljivost, odgovornost i profesionalnu prosudbu. To je argument o produktivnosti, iznesen u smjeru koji bilanca obično promašuje ([[human-ai-collaboration|Suradnja čovjeka i umjetne inteligencije]], [[governance|Upravljanje umjetnom inteligencijom]]).
+Neprovjerena automatizacija proizvodi ponovni rad, sigurnosne incidente, diskriminatorne odluke, [[legal-issues-and-risks|pravnu izloženost]], štetu za ugled i lažno samopouzdanje, a svako od toga trošak je koji brojka produktivnosti nije uračunala. Zaposlenik kojeg vrijedi zaposliti jest onaj koji raspoređuje posao između ljudi i alata držeći kvalitetu, povjerljivost, odgovornost i profesionalnu prosudbu. To je argument o produktivnosti, iznesen u smjeru koji bilanca obično promašuje ([[human-ai-collaboration|Suradnja čovjeka]], [[governance|Upravljanje umjetnom inteligencijom]]).
 
 ## Odgovorite na ono što studenti vjeruju
 

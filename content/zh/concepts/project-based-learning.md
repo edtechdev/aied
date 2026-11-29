@@ -26,11 +26,12 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [problem-based-learning, active-learning, experiential-learning, collaborative-learning, educational-robotics, game-based-learning, computational-thinking, higher-ed, pedagogy, arts-and-media-education]
 connected_articles: [chen-pbl-pjbl-genai-meta-analysis-2026, pbl-structural-conditions-ai-2026, genai-counter-learner-groupthink-2025, bots-blocks-project-based-robotics-education-2026, game-based-gamified-robotics-education-review-2026, genai-literacy-training-teacher-education-dbr-2026, roboblockly-conversational-block-robotics-ct-2026, white-wu-robotics-ai-education-2026, educational-robotics-pathways-2026, tsingidou-ct-robotics-kindergarten-2026, creative-project-approach-ai-early-childhood-2025, spec-driven-development-ai-agents-sdpbl-2026, ai-ive-pbl-vocational-design-creativity-2026]
+connected_faqs: [ai-help-hurt-collaborative-learning]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **基于项目的学习（PBL）** — 一种主动的、以学习者为中心的[[pedagogy]]，学生通过参与需要探究、问题解决和知识应用以产出实体成果的、长期的真实世界项目来学习。PBL 强调学生[[agency|自主]]、协作和[[authentic-assessment|真实任务]]，并广泛与技术一起使用——包括[[educational-robotics|教育机器人]]和 AI——以给学习者动手的、有意义的项目。它与纯理论或讲授式教学相对照。
+> **基于项目的学习（PBL）** — 一种主动的、以学习者为中心的[[pedagogy|教学法与教学策略]]，学生通过参与需要探究、问题解决和知识应用以产出实体成果的、长期的真实世界项目来学习。PBL 强调学生[[agency|自主]]、协作和[[authentic-assessment|真实任务]]，并广泛与技术一起使用——包括[[educational-robotics|教育机器人]]和 AI——以给学习者动手的、有意义的项目。它与纯理论或讲授式教学相对照。
 
 ## 值得思考的问题
 
@@ -43,7 +44,7 @@ connected_articles: [chen-pbl-pjbl-genai-meta-analysis-2026, pbl-structural-cond
 
 ## 引言
 
-PBL 与[[active-learning]]、[[experiential-learning]]、[[collaborative-learning]]和[[constructivist]]教学法密切相关。它对 AI 和机器人教育尤其有价值，因为这些领域本质上是应用性的：学习者最好通过在项目情境中构建和测试来理解机器人、算法和系统。PBL 还培养[[computational-thinking]]、问题解决和[[self-regulated-learning|自我导向]]。
+PBL 与[[active-learning|主动学习]]、[[experiential-learning|体验式学习]]、[[collaborative-learning|协作学习]]和[[constructivist|建构主义]]教学法密切相关。它对 AI 和机器人教育尤其有价值，因为这些领域本质上是应用性的：学习者最好通过在项目情境中构建和测试来理解机器人、算法和系统。PBL 还培养[[computational-thinking|计算思维]]、问题解决和[[self-regulated-learning|自我导向]]。
 
 基于项目的学习与[[problem-based-learning|基于问题的学习]]密切相关——但有别于后者：两者都以学习者为中心、受情境驱动，但基于问题的学习以一个需要探究和知识建构才能解决的结构不良的*问题*为中心，而基于项目的学习以产出一个有形的*项目*或制品为中心。两者常被混淆，许多 AI 教育框架同时取法两者（AI 时代的处理见[[problem-based-learning|基于问题的学习]]页面）。
 
@@ -57,21 +58,21 @@ PBL 与[[active-learning]]、[[experiential-learning]]、[[collaborative-learnin
 
 - **作为大规模智能体设计者的学生：** [[zangari-student-created-ai-agents-codesigned-instruction-2026|Zangari 等（2026）]]让一个 700 名学生的软件设计课程中的 345 名本科生，各自构建一个向同伴讲解三种设计模式的[[conversational-ai|对话式智能体]]——A 部分是一个带支架的 Dialogflow CX 教程，B 部分是一个开放式设计任务。开放式性是最主要的正面主题（22.3%），而指令不清位居负面之首（23.7%），感知到的学习与小测分数仅有中度相关（r = 0.161–0.315）。给 PBL 的设计教训：学生创建的制品可以把自翻转课堂的所有权益处带入 AI 工具情境，但这项探索性的、无对照组的证据支持的是参与主张，而非因果优越性。
 
-- **AI 素养与协同设计：** PBL 是许多[[ai-literacy|AI 素养]]和[[teacher-education]]干预的基础，学习者协同创建 AI 工具或资源。
+- **AI 素养与协同设计：** PBL 是许多[[ai-literacy|AI 素养]]和[[teacher-education|教师教育]]干预的基础，学习者协同创建 AI 工具或资源。
 - **AI 智能体支持的软件 PBL：** [[spec-driven-development-ai-agents-sdpbl-2026|Tanaka 等（2026）]]把规范驱动开发（Spec-Driven Development）与[[agentic-ai|AI 智能体]]嵌入一个团队式本科软件 PBL 课程，把项目结构化为调查、规划、实现和评审阶段，配以由教师主持的理解检查。
-- **内嵌教学智能体的沉浸式 VR 工作室：** [[ai-ive-pbl-vocational-design-creativity-2026|Jin 等（2026）]]为职业[[design-education|设计教育]]规定了 **AI-IVE-PBL** 模型，把 PBL 与一个 AI 增强的沉浸式虚拟环境（[[virtual-and-augmented-reality|VR]]头显加一个[[llm]]支持的教学助手）配对。PBL 对职业学习者惯常的约束——设备有限、场景难以复制、教师[[scaffolding]]延迟——被沉浸加会中智能体所吸收，模型被表述为五阶段循环（发现、构想、建模、交流、改进），每阶段有具名行动者和制品，由持续的观念发展话语驱动。在一项为期 12 周的准实验（n = 63）中，该条件提高了设计能力和创造能力，并提升了认知和行为[[student-engagement|参与]]，而观念新颖性（创新思维）和情感参与未变——提醒我们一个项目的设计性部分和观念性部分的价值不会一起移动。
+- **内嵌教学智能体的沉浸式 VR 工作室：** [[ai-ive-pbl-vocational-design-creativity-2026|Jin 等（2026）]]为职业[[design-education|设计教育]]规定了 **AI-IVE-PBL** 模型，把 PBL 与一个 AI 增强的沉浸式虚拟环境（[[virtual-and-augmented-reality|VR]]头显加一个[[llm|大语言模型（LLM）]]支持的教学助手）配对。PBL 对职业学习者惯常的约束——设备有限、场景难以复制、教师[[scaffolding|脚手架]]延迟——被沉浸加会中智能体所吸收，模型被表述为五阶段循环（发现、构想、建模、交流、改进），每阶段有具名行动者和制品，由持续的观念发展话语驱动。在一项为期 12 周的准实验（n = 63）中，该条件提高了设计能力和创造能力，并提升了认知和行为[[student-engagement|参与]]，而观念新颖性（创新思维）和情感参与未变——提醒我们一个项目的设计性部分和观念性部分的价值不会一起移动。
 
-PBL 连接到[[active-learning]]、[[experiential-learning]]、[[collaborative-learning]]、[[educational-robotics]]、[[game-based-learning]]、[[computational-thinking]]以及[[higher-ed]]/[[k-12]]教学法。
+PBL 连接到[[active-learning|主动学习]]、[[experiential-learning|体验式学习]]、[[collaborative-learning|协作学习]]、[[educational-robotics|教育机器人（Robots in education）]]、[[game-based-learning|游戏化学习]]、[[computational-thinking|计算思维]]以及[[higher-ed|高等教育]]/[[k-12]]教学法。
 
 - **PBL 支持 AI 驱动的机器人学习。** [[educational-robotics-pathways-2026|路径研究]]表明，基于项目的机器人 + AI 课程让高中生通过参与真实世界实践、设计和好玩的创意表达来学习。
 
 ## PBL 在 AI 素养课程中
 
-- **在 AI 素养课程中测量 PBL。** Zhu 与 Kong（2026）开发并验证了一个 AI 基于项目学习量表（AI-PBLS），以香港中学和大学生经验为基础，并用它显示感知到的 PBL 通过 AI [[problem-solving]]中的赋能和 AI [[ethics|伦理]]意识这两个中介机制促进 AI 素养课程满意度。该量表为[[research-methods-aied|研究者]]提供了一个验证过的工具，中介发现强化了 PBL 作为载体的理由——它在[[ai-education|AI 教育]]中建构的不仅是内容，还有信心和伦理推理。
+- **在 AI 素养课程中测量 PBL。** Zhu 与 Kong（2026）开发并验证了一个 AI 基于项目学习量表（AI-PBLS），以香港中学和大学生经验为基础，并用它显示感知到的 PBL 通过 AI [[problem-solving|问题解决]]中的赋能和 AI [[ethics|伦理]]意识这两个中介机制促进 AI 素养课程满意度。该量表为[[research-methods-aied|研究者]]提供了一个验证过的工具，中介发现强化了 PBL 作为载体的理由——它在[[ai-education|AI 教育]]中建构的不仅是内容，还有信心和伦理推理。
 
 ### AI 时代的 PBL 与数字讲故事
 
-- 基于项目的学习与[[storytelling-in-education|数字讲故事]]结合，为艺术与设计教育中[[generative-ai|生成式 AI]]提供了一个教学法回应。一项对 426 名本科生的为期 15 周的嵌入性案例研究实施了 PBL-DS 框架，其中数字讲故事作为主要方法，让学生把本地文化遗产转化为情感共鸣的、[[multimodal]]叙事，培养 AI 所缺乏的创造能力。
+- 基于项目的学习与[[storytelling-in-education|数字讲故事]]结合，为艺术与设计教育中[[generative-ai|生成式 AI]]提供了一个教学法回应。一项对 426 名本科生的为期 15 周的嵌入性案例研究实施了 PBL-DS 框架，其中数字讲故事作为主要方法，让学生把本地文化遗产转化为情感共鸣的、[[multimodal|多模态人工智能]]叙事，培养 AI 所缺乏的创造能力。
 
 ## 实践启示
 

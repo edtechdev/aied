@@ -24,7 +24,7 @@ ai_assist:
 
 *Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja.*
 
-Pyydät luentomuistiinpanoistasi kaksikymmentä kysymystä. Ne palaavat vastausavaimineen, selityksineen, vaikeustasomerkintöineen ja Bloomin taksonomian luokkineen muotoillussa asiakirjassa, joka näyttää valmiilta. Nimesi on juuri menossa siihen.
+Pyydät luentomuistiinpanoistasi kaksikymmentä kysymystä. Ne palaavat vastausavaimineen, selityksineen, vaikeustasomerkintöineen ja [[bloom-taxonomy|Bloomin taksonomian]] luokkineen muotoillussa asiakirjassa, joka näyttää valmiilta. Nimesi on juuri menossa siihen.
 
 Tässä lyhyt vastaus: tuotetut kysymykset ovat ehdokkaita, eivät arviointi. Ratkaise jokainen itse, tarkista, mitä tehtävä vaatii opiskelijan todella tekevän, ja selvitä, miten opiskelijat siihen vastaavat, ennen kuin se lasketaan. Kahdessa suurimmassa tutkimuksessa kiinnostava signaali ei ole se, että tuottaminen toimii, vaan se, missä se epäonnistuu. Kurssikohtaisen työnkulun sisällä toistuva tuottaminen tuotti käyttökelpoisia monivalintatenttejä 71 korkeakoululuokalle ([[assessing-quality-ai-generated-exams-field-2025|Isley et al., 2025]]). Datatieteen 311 käyttöön otetun kysymyksen auditoinnissa mallin vaikeustasomerkinnät seurasivat lähes täydellisesti niiden rinnalle tuotettuja Bloomin tasoja (Spearman ρ = 0,90), mutta seurasivat opiskelijoiden todellisia pistemääriä vain arvolla ρ = 0,06 ([[student-llm-use-ai-question-difficulty-data-science-2026|An ja Wang, 2026]]). Merkintä kuvasi kehotetta, ei tehtävän mittausta.
 
@@ -60,7 +60,7 @@ Tarkista seuraavaksi yhteensopivuus: tuottaako vastaaminen näyttöä aiotusta t
 
 Lue sanamuoto kuin opiskelija. Onko tarvittava tieto läsnä, ja onko konstruktiisi liittymätön monitulkintaisuus poistettu?
 
-Katso vaihtoehdot ja pisteytyssäännöt yhdessä. Ovatko harhauttajat uskottavia ja erottuvatko ne toisistaan ja avaimesta, ja tunnistaako avain hyväksyttävät vaihtoehtoiset vastaukset, jotka rubriikkisi hyvittäisi?
+Katso vaihtoehdot ja pisteytyssäännöt yhdessä. Ovatko harhauttajat uskottavia ja erottuvatko ne toisistaan ja avaimesta, ja tunnistaako avain hyväksyttävät vaihtoehtoiset vastaukset, jotka [[rubrics|rubriikkisi]] hyvittäisi?
 
 Kysy lopuksi, ketä tehtävä sulkee ulkopuolelle. Lukukuorma, kulttuurinen konteksti, kuvitus ja muotoilu voivat asettaa vaatimuksia, jotka eivät liity tavoitteeseen. Monikieliselle tai vammaiselle opiskelijalle tehtävä, joka palkitsee nopeasta lukemisesta, mittaa jotain, mitä et tarkoittanut, ja [[differential-effects-across-learner-groups|alaryhmien suoriutuminen]] on se, missä se näkyy.
 
@@ -93,7 +93,6 @@ Sosiologian johdantokurssilla tavoite voisi olla rakenteellisen selityksen erott
 Opettaja tarkistaa, että skenaario todella tukee avainta, etteivät mitkään kaksi vaihtoehtoa ilmaise samaa ajatusta ja ettei vastaaminen riipu terminologiasta, jota kurssilla ei koskaan esitelty. Yhden rivin jatkokysymys ”mikä yksityiskohta tukee valintaasi?” tuo esiin päättelyn, jonka valittu vaihtoehto kätkee. Mukautus on testaamaton tehtävämuotona, ja sen arvo on kapeampi: yllä oleviin tarkistuskysymyksiin voi vastata ennen tehtävän käyttöönottoa, ja huono avain voidaan korjata ennen kuin opiskelijat näkevät sen.
 
 Kun opiskelijat ilmaisevat epätyytyväisyyttä laajassa mitassa, signaalissa on rakenne. Analyysissa, joka kattoi 5 214 211 istuntoa oppikirja-alustalla esitetyistä harjoituskysymyksistä, alapeukut saapuivat 2,00 kertaa 1 000 istuntoa kohden vastaan 3,31 yläpeukkua, ja vain 22 844 kysymystä 809 848:sta sai koskaan arvion ([[johnson-student-ratings-automatically-generated-questions-2025|Johnson ym., 2025]]). Äänten kuvio ei ollut satunnainen: kysymykset, jotka vaativat adverbi-vastauksia, keräsivät 5,23 alapeukkua 1 000:tta kohden vastaan 1,76 adjektiivivastauksilla, ja lauseen tärkeys (vetosuhde 2,38) sekä vastaustekstin samankaltaisuus (1,64) liikuttivat myös arviota. Kirjoittajien viritetty nyrkkisääntö oli noin 1,62 ei-tykkäystä 1 000:tta kohden, kun molemmat tärkeyssignaalit olivat läsnä. Käytännön opetus on, että opiskelijoiden arviot ovat hidas mutta todellinen mittauskanava: alusta, joka poistaa toistuvasti ei-tykätyt kysymykset, sulkee silmukan, ja opettaja, joka pilotoi muutamaa tehtävää, saa saman signaalin nopeammin kysymällä, mitä yksityiskohtaa opiskelija epäili.
-
 
 Opiskelijoille, jotka tuottavat omia harjoituskysymyksiään, sama sääntö pätee heidän tasollaan: yritä tehtävää, tarkista selitys kurssilähteitä vasten ja vie ratkaisemattomat tapaukset jonkun luo, joka tuntee aiheen. [[study-with-ai|Opiskeluharjoittelu]], joka opettaa opiskelijat hyväksymään tuotetut avaimet kritiikittä, opettaa väärän tavan.
 

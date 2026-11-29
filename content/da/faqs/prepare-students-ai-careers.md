@@ -97,7 +97,6 @@ Til uddannelsesevaluering skal du adskille målene. Præstation på kurset, demo
 
 Den samme logik gælder, før studerende kommer ind på arbejdsmarkedet. [[diener-incentivizing-learning-ai-assisted-work-2026|Diener et al. (2026)]] modellerer AI-assistance som en sekvens, hvor færdighed vokser gennem selvstændig øvelse og forfalder, når arbejdstagere accepterer AI-svar. I deres model kan nybegyndere blive fanget på et lavt færdighedsniveau, og eksperter kan miste færdigheder, selv mens outputnøjagtigheden forbliver høj, og strategiske arbejdstagere kan løse opgaven selvstændigt, selv når AI'en er mere nøjagtig, fordi fremtidig færdighed har værdi. Artiklen er teoretisk, ikke en intervention, men den skærper pensumspørgsmålet: planlæg og beløn selvstændig øvelse frem for at antage, at AI-assisteret output opbygger den kapacitet, der skal til for at føre tilsyn med arbejdet.
 
-
 ## Håndtér karriereangst uden at love vished
 
 Studerende kommer med reel frygt, og spørgeskemalitteraturen om dem er en beskrivelse af frygten frem for en prognose for arbejdsmarkedet. [[duan-ai-anxiety-career-decisions-college-2026|Duan et al. (2026)]] fandt, at [[anxiety-and-stress|AI-angst]] direkte og negativt forudsagde karrierebeslutninger, hvilket er et fund om beslutningslammelse, ikke om jobs. [[ai-anxiety-wellbeing|Billedet af trivsel]] dækker den bredere evidens.

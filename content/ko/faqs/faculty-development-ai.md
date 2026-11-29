@@ -1,8 +1,10 @@
 ---
 title: "실제로 실천을 바꾸는 AI 교수자 개발을 어떻게 설계합니까?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-11-08T00:14:58-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
+connected_videos: [educators-ai-evolution]
+connected_podcasts: [orchestrators-not-sages]
 weight: 65
 type: faq
 foundations: [educational-development, teacher-role, teacher-ai-competency]
@@ -13,7 +15,7 @@ discipline: [teacher education]
 level: [higher ed, k 12]
 institutions: [change-management]
 translation_of: faqs/faculty-development-ai
-source_updated: "2026-11-06T13:59:54-05:00"
+source_updated: "2026-11-20T08:06:12-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -42,7 +44,7 @@ pedagogy: [tpack]
 
 **2.** 검증, 공개, 위험 통제를 실제로 쓰이는 작업 템플릿 안에 넣어, 불안한 참가자가 그 걱정을 둘 곳을 갖게 하십시오.
 
-**3.** 시간을 평가와 루브릭에 쓰십시오. 기준선에서 가장 약한 영역이자 측정된 향상이 가장 큰 영역입니다.
+**3.** 시간을 평가와 [[rubrics|루브릭]]에 쓰십시오. 기준선에서 가장 약한 영역이자 측정된 향상이 가장 큰 영역입니다.
 
 **4.** [[discipline-specific-aied|분야별]] 코호트를 운영하고, 그 안에서 경험에 따라 차등화하십시오.
 
@@ -64,7 +66,7 @@ pedagogy: [tpack]
 
 ## 기술 부족을 빠진 조각으로 취급하지 마십시오
 
-솔깃한 진단은 역량 격차이며 더 나은 교육으로 메울 수 있다는 것입니다. [[ai-teaching-innovation-ai-tpack-2026|Bai와 Hsieh(2026)]]는 대학 교사 898명을 [[tpack|AI-TPACK]] 척도로 설문하고, 생성형 도구가 어떻게 작동하는지 이해하거나 그것을 유능하게 다룰 수 있는 교사가 그렇지 않은 교사보다 새로운 [[pedagogy|교수 실천]]을 고안하고 실행했다고 보고할 가능성이 더 높지 않다는 것을 발견했습니다. 통합 AI-TPACK 구성개념은 혁신적 행동으로 가는 직접 경로가 아예 없었습니다. 그 영향은 전적으로 [[ai-literacy]], 교수 [[self-efficacy]], 전문적 정체성을 통해 흘렀습니다.
+솔깃한 진단은 역량 격차이며 더 나은 교육으로 메울 수 있다는 것입니다. [[ai-teaching-innovation-ai-tpack-2026|Bai와 Hsieh(2026)]]는 대학 교사 898명을 [[tpack|AI-TPACK]] 척도로 설문하고, 생성형 도구가 어떻게 작동하는지 이해하거나 그것을 유능하게 다룰 수 있는 교사가 그렇지 않은 교사보다 새로운 [[pedagogy|교수 실천]]을 고안하고 실행했다고 보고할 가능성이 더 높지 않다는 것을 발견했습니다. 통합 AI-TPACK 구성개념은 혁신적 행동으로 가는 직접 경로가 아예 없었습니다. 그 영향은 전적으로 [[ai-literacy|AI 리터러시]], 교수 [[self-efficacy|자기효능감]], 전문적 정체성을 통해 흘렀습니다.
 
 그러면 세션의 목적이 달라집니다. 도구 시연은 이 세 가지 중 어느 것도 다루지 않습니다. 교사가 자기 과제를 다시 쓰고, 그 변경을 변호하고, 동료가 더 낫다고 동의하는 것을 듣는 세션은 세 가지를 한꺼번에 다룹니다. 내용이 더 얇더라도 산출물 주기가 시연을 앞서는 이유입니다.
 
@@ -72,7 +74,7 @@ pedagogy: [tpack]
 
 ## 어려운 부분을 그들이 쓰는 템플릿에 넣으십시오
 
-[[designing-ai-professional-development-itpack-2026|Dogan(2026)의 i-TPACK 프레임워크]]는 AI 전문성 개발에 대한 [[meta-analysis-systematic-review|PRISMA 검토]]와, 추가로 17편의 연구를 찾아낸 검색에서 나왔습니다. 이 프레임워크는 다섯 개 지식 영역(지능형 기술 지식, 기술 내용 지식, 기술 교수학적 지식, 통합 i-TPACK, [[ethics|AI 윤리]])을 네 개의 증거 기반 경로, 즉 [[active-learning]], 모델과 예시, 코칭과 전문가 지원, [[feedback]]와 성찰과 정렬하고, 사일로보다 집단적 시너지(Collective Synergy Over Silos)에서 구조 안의 유연성(Flexibility within Structure)에 이르는 다섯 가지 원칙으로 규율합니다.
+[[designing-ai-professional-development-itpack-2026|Dogan(2026)의 i-TPACK 프레임워크]]는 AI 전문성 개발에 대한 [[meta-analysis-systematic-review|PRISMA 검토]]와, 추가로 17편의 연구를 찾아낸 검색에서 나왔습니다. 이 프레임워크는 다섯 개 지식 영역(지능형 기술 지식, 기술 내용 지식, 기술 교수학적 지식, 통합 i-TPACK, [[ethics|AI 윤리]])을 네 개의 증거 기반 경로, 즉 [[active-learning|능동적 학습]], 모델과 예시, 코칭과 전문가 지원, [[feedback|피드백]]와 성찰과 정렬하고, 사일로보다 집단적 시너지(Collective Synergy Over Silos)에서 구조 안의 유연성(Flexibility within Structure)에 이르는 다섯 가지 원칙으로 규율합니다.
 
 이 프레임워크가 이 분야에 던지는 가장 날카로운 비판은 윤리가 많은 기존 프로그램에서 피상적으로 다루어지거나 아예 빠져 있다는 것이고, 해법은 배치입니다. 검증, 공개, 위험 통제는 참가자가 일주일 내내 쓰는 문서 안에 있어야 하고, 마지막 세션의 마지막 20분에 있어서는 안 됩니다. 위험 통제 열이 있는 템플릿은 채워지고, 책임 있는 사용에 관한 마무리 구간은 고개만 끄덕이고 끝납니다.
 
@@ -158,4 +160,4 @@ pedagogy: [tpack]
 
 ## 다음으로 갈 곳
 
-[[faculty-ai-competencies]]는 역량 목표 자체를, [[teacher-ai-competency|교사 AI 역량]]과 [[educational-development|교수진 개발]]은 그 뒤의 프레임워크 자료를 다룹니다. AI를 워크숍이 아니라 강좌에 구조화하는 방법은 [[designing-ai-into-learning]]을, 더 넓은 제도적 그림은 [[top-10-findings-ai-education-instructors]]와 [[institutional-ai-policy]]를 보십시오.
+[[faculty-ai-competencies|교수진은 aI와 관련하여 어떤 역량을 갖춰야 합니까?]]는 역량 목표 자체를, [[teacher-ai-competency|교사 AI 역량]]과 [[educational-development|교수진 개발]]은 그 뒤의 프레임워크 자료를 다룹니다. AI를 워크숍이 아니라 강좌에 구조화하는 방법은 [[designing-ai-into-learning|aI를 학습 경험에 어떻게 설계해야 합니까?]]을, 더 넓은 제도적 그림은 [[top-10-findings-ai-education-instructors|교수자가 알아야 할 AI 교육 연구의 핵심 발견 10가지는 무엇인가요?]]와 [[institutional-ai-policy|기관 AI 정책을 어떻게 작성하고 이행합니까?]]를 보십시오.

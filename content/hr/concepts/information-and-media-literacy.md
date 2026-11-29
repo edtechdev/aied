@@ -103,7 +103,6 @@ Stručnjaci za razvoj nastave mogu procijeniti kapacitet osoblja prije nego što
 
 Većina je studija ovdje mala, [[self-report-measures|samoprijavljena]] ili oboje: 236 studenata u jednoj anketi, 36 djece u jednoj intervenciji, 412 knjižničara koji ocjenjuju sebe. Bibliometrijska vidljivost nije praksa, a scientometrijski autori to izričito kažu. Nijedna studija u korpusu ne vrednuje kombinirani kurikulum informacijske i medijske pismenosti, a alati za detekciju i provjeru činjenica koje literatura o praksi preporučuje u ovim su izvorima uglavnom nemjereni. Tvrdnju da provjera potpomognuta umjetnom inteligencijom poboljšava ishode treba tretirati kao dizajnersku hipotezu dok je netko ne testira u odnosu na kontrolu.
 
-
 ## Uobičajene zablude
 
 - **Detektor rješava pitanje.** Detektor vraća vjerojatnost; potvrdite ga drugom metodom umjesto da ga tretirate kao ključ za odgovore.

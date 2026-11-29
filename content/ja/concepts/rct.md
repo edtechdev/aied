@@ -19,7 +19,7 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [research-methods-aied, ai-ed-evaluation, educational-measurement, generative-ai, higher-ed, ai-education, student-support-and-success]
-connected_articles: [roy-aila-lesson-planning-teacher-choices-2026, generative-ai-education-productivity-gaps, genai-can-harm-teaching-rct-2026, access-not-enough-ai-tutoring-2026, ai-tutoring-micro-rct-gcse-science-2026, studentbench-ai-human-tutoring-gre-2026, liu-course-integrated-ai-tutoring-rct-2026, barcaui-chatgpt-cognitive-crutch-knowledge-retention-2025]
+connected_articles: [roy-aila-lesson-planning-teacher-choices-2026, generative-ai-education-productivity-gaps, genai-can-harm-teaching-rct-2026, access-not-enough-ai-tutoring-2026, ai-tutoring-micro-rct-gcse-science-2026, studentbench-ai-human-tutoring-gre-2026, liu-course-integrated-ai-tutoring-rct-2026, barcaui-chatgpt-cognitive-crutch-knowledge-retention-2025, polanco-dewitte-curriculum-tailoring-premium-2025]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -60,7 +60,7 @@ connected_articles: [roy-aila-lesson-planning-teacher-choices-2026, generative-a
 - **長所:** 最も強力な因果推論。明確な結果の測定。効果量の推定を支えること。無作為化を通じた交絡変数の均衡化。
 - **限界:** 費用がかかり時間がかかる。人為的な環境は生態学的妥当性を低下させることがある。AI ツールの変化は試験が走り切るより速い。小さなサンプルはしばしば意味のある効果の検出に検出力不足である。対照群に潜在的に有益な AI を与えないことについての倫理的制約。これらの限界のうち二つは、割り当てがクラスタ単位であると形を変えます。すなわち、実効サンプルは学生の数ではなく*クラスタ*の数になるため、試験は頭数では大きく、その基準では薄くなりうるのです——Liu らの 2,379 人の学生は 34 の教員レベルクラスタに依拠しています——そして、定着が自発的で低い場合、意向対処推定は、ツールを*使った*ことが結果を変えたかではなく、*提供した*ことが結果を変えたかに答えるものです。
 
-教育における AI の実験デザインについてより完全な扱い——RCT が準実験、調査、あるいは計算論的デザインに対して適切となる場合を含めて——は [[research-methods-aied]] を参照してください。
+教育における AI の実験デザインについてより完全な扱い——RCT が準実験、調査、あるいは計算論的デザインに対して適切となる場合を含めて——は [[research-methods-aied|AIED における研究方法]] を参照してください。
 
 ## よくある誤解
 

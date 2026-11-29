@@ -7,7 +7,7 @@ foundations: [academic-integrity, agency]
 pedagogy: [collaborative-learning]
 technology: [generative-ai]
 assessment: [assessment, authentic-assessment, peer-assessment]
-connected_faqs: [group-work-ai]
+connected_faqs: [ai-help-hurt-collaborative-learning, group-work-ai]
 audience: [instructors, learners]
 level: [higher ed]
 confidence: high

@@ -2,14 +2,16 @@
 title: "Ako môžem vo svojom predmete znížiť podvádzanie s AI?"
 created: "2026-08-25T09:20:00-04:00"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education, top-10-findings-ai-education-instructors]
+connected_videos: [ai-misuse-to-collaboration]
+connected_podcasts: [design-dont-detect]
 weight: 88
 audience: [instructors, assessment designers]
 foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
 assessment: [assessment]
-updated: "2026-11-15T16:27:26-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 translation_of: faqs/reduce-ai-cheating
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:49:27-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
@@ -41,9 +43,9 @@ Tu je odpoveď: prestaňte sa snažiť dokázať, kto prácu napísal, a zmeňte
 
 Syntéza [[academic-integrity|akademickej integrity]] uvádza podstatné obmedzenia detekcie textu od AI a argumentuje, že integrita v ére generatívnej AI je čoraz viac problémom dizajnu hodnotenia, nie jednoducho problémom detekcie. Vezmite tie čísla na stretnutie, kde to obhajujete pred niekým, kto už licenciu kúpil.
 
-V kontrolovanej štúdii so 642 publikovanými anglickými abstraktmi dva komerčné detektory označili ľahké *upravovanie* textu pomocou AI, ktoré bolo v súlade s usmerneniami, v rozsahu 38 až 80 %. Neupravené originály z rokov 2023-25 označili v 9 až 15 %, pričom práca mimo [[stem-education|STEM]] bola výrazne nad prácou v STEM, p<0,001. Po „humanizácii“ textu pomocou AI tie isté nástroje zachytili menej ako 4 % prepisov označených ako AI ([[karr-ai-detection-humanization-2026]]). Prečítajte tie tri údaje v poradí. Povolené používanie bolo označené častejšie než zakázané a zakázané bolo väčšinou neviditeľné, keď ho niekto prehnal parafrázovačom. To je začarovaný kruh integrity, situácia catch-22: detektor trestá čestnú pomoc a zároveň umožňuje úmyselné vyhýbanie sa.
+V kontrolovanej štúdii so 642 publikovanými anglickými abstraktmi dva komerčné detektory označili ľahké *upravovanie* textu pomocou AI, ktoré bolo v súlade s usmerneniami, v rozsahu 38 až 80 %. Neupravené originály z rokov 2023-25 označili v 9 až 15 %, pričom práca mimo [[stem-education|STEM]] bola výrazne nad prácou v STEM, p<0,001. Po „humanizácii“ textu pomocou AI tie isté nástroje zachytili menej ako 4 % prepisov označených ako AI ([[karr-ai-detection-humanization-2026|Karr, 2026]]). Prečítajte tie tri údaje v poradí. Povolené používanie bolo označené častejšie než zakázané a zakázané bolo väčšinou neviditeľné, keď ho niekto prehnal parafrázovačom. To je začarovaný kruh integrity, situácia catch-22: detektor trestá čestnú pomoc a zároveň umožňuje úmyselné vyhýbanie sa.
 
-Terénne dôkazy idú rovnakým smerom. V utajenej štúdii zostalo 94 % úplne AI-generovaných odovzdaní vložených do živých online skúšok v piatich psychologických moduloch neodhalených a práca AI v priemere získala vyššie skóre než skutoční študenti ([[teichmann-detecting-undetectable-misconduct-2026]]). Univerzita Vanderbilt vypnula svoj licencovaný detektor po tom, čo sa jej nepodarilo potvrdiť inzerovanú mieru falošne pozitívnych výsledkov 1 %, čo by pri 75 000 ročných odovzdaniach znamenalo približne 750 nesprávne označených študentov.
+Terénne dôkazy idú rovnakým smerom. V utajenej štúdii zostalo 94 % úplne AI-generovaných odovzdaní vložených do živých online skúšok v piatich psychologických moduloch neodhalených a práca AI v priemere získala vyššie skóre než skutoční študenti ([[teichmann-detecting-undetectable-misconduct-2026|Teichmann, 2026]]). Univerzita Vanderbilt vypnula svoj licencovaný detektor po tom, čo sa jej nepodarilo potvrdiť inzerovanú mieru falošne pozitívnych výsledkov 1 %, čo by pri 75 000 ročných odovzdaniach znamenalo približne 750 nesprávne označených študentov.
 
 Nič z toho neukazuje, že detekcia nikdy nefunguje. Ukazuje to profil chýb, s ktorým musíte žiť. Označený študent je človek s odvolaním a výsledok so 642 abstraktmi hovorí, že označenie dopadá najtvrdšie na študentov, ktorí urobili to povolené. Celý argument, prečo to mení to, čo môže známka podopierať, je v [[redesign-assessment-ai-era|redizajne hodnotenia v ére AI]].
 
@@ -59,9 +61,9 @@ Trojročný kurz informatiky ukazuje, ako ďaleko dokáže posunúť správanie 
 
 Ponuka, približne v poradí, ako dobre každá možnosť prežije veľkú triedu.
 
-Samostatne, v triede, bez pomôcok: skúšky pod dohľadom, kvízy, písanie na čas. Dajte im väčšiu váhu než predtým, lebo domáca úloha je ten artefakt, ktorý AI nafukuje. [[oral-assessment|Ústne skúšky]] a obhajoby fungujú z rovnakého dôvodu, keďže dialog v reálnom čase sa ťažko outsourcuje ([[fenton-oral-exams-ai-authentic-assessment-2025]]).
+Samostatne, v triede, bez pomôcok: skúšky pod dohľadom, kvízy, písanie na čas. Dajte im väčšiu váhu než predtým, lebo domáca úloha je ten artefakt, ktorý AI nafukuje. [[oral-assessment|Ústne skúšky]] a obhajoby fungujú z rovnakého dôvodu, keďže dialog v reálnom čase sa ťažko outsourcuje ([[fenton-oral-exams-ai-authentic-assessment-2025|Fenton, 2025]]).
 
-Procesné artefakty: koncepty, záznamy uvažovania, anotované „ukáž svoje myslenie“, záznamy revízií, aby bol viditeľný *proces*, nielen produkt ([[authentic-products-authenticated-processes-2026]]). Vedľa nich fungujú [[authentic-assessment|autentické úlohy]]: miestne prípady, materiál z praxe, vlastné údaje študenta, čokoľvek, čo sa ťažko deleguje ([[kirsanov-beyond-detection-ai-online-assessments-2026]]).
+Procesné artefakty: koncepty, záznamy uvažovania, anotované „ukáž svoje myslenie“, záznamy revízií, aby bol viditeľný *proces*, nielen produkt ([[authentic-products-authenticated-processes-2026|Tsiligkiris, 2026]]). Vedľa nich fungujú [[authentic-assessment|autentické úlohy]]: miestne prípady, materiál z praxe, vlastné údaje študenta, čokoľvek, čo sa ťažko deleguje ([[kirsanov-beyond-detection-ai-online-assessments-2026|Kirsanov, 2026]]).
 
 Variácia zadania pre každého študenta, kde každý dostane na povrchu odlišnú, ale konštrukčne rovnocennú verziu, robí kopírovanie štrukturálne zbytočným. Garancia je podmienená schopnosťou modelu: [[varia-construct-equivalent-assessment-variant-generation-2026|VARIA]] zistila, že špičkové generátory dosahujú len 0,81-0,88 v spoločnom skóre integrity, kým modely mimo špičky klesajú na 0,50-0,55. Ak vaše varianty nie sú rovnocenné, kúpili ste si ochranu pred zdieľaním za cenu nespravodlivosti medzi študentmi.
 
@@ -69,7 +71,7 @@ Variácia zadania pre každého študenta, kde každý dostane na povrchu odliš
 
 Toto je časť, ktorú inštruktori preskakujú, a práve tu sú kauzálne dôkazy najsilnejšie.
 
-V terénnom [[rct|randomizovanom kontrolovanom pokuse]] nechránený tútorský systém v štýle ChatGPT zvýšil výkon v asistovanom cvičení o 48 % a znížil skóre v samostatnej skúške o 17 %. Verzia s ochrannými mantinelmi, ktorá napovedá namiesto odpovedania a je naplnená informáciami o úlohách od [[teacher-role|učiteľa]], škodu úplne odstránila ([[generative-ai-guardrails-harm-learning]]). Vo väčšej mierke štúdia s 26 811 študentmi zistila, že outsourcing domácich úloh zvýšil skóre z domácich úloh o 18 %, ale znížil skóre v [[summative-assessment|skúške bez pomôcok]] o 20 % do šiestich mesiacov ([[stromberg-generative-ai-learning-penalty-secondary-2026]]).
+V terénnom [[rct|randomizovanom kontrolovanom pokuse]] nechránený tútorský systém v štýle ChatGPT zvýšil výkon v asistovanom cvičení o 48 % a znížil skóre v samostatnej skúške o 17 %. Verzia s ochrannými mantinelmi, ktorá napovedá namiesto odpovedania a je naplnená informáciami o úlohách od [[teacher-role|učiteľa]], škodu úplne odstránila ([[generative-ai-guardrails-harm-learning|Bastani, 2025]]). Vo väčšej mierke štúdia s 26 811 študentmi zistila, že outsourcing domácich úloh zvýšil skóre z domácich úloh o 18 %, ale znížil skóre v [[summative-assessment|skúške bez pomôcok]] o 20 % do šiestich mesiacov ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg, 2026]]).
 
 Všimnite si tvar oboch výsledkov. Zisk a strata dopadajú na rôzne meradlá a len jedno z nich je to, ktoré certifikujete. Jediný randomizovaný pokus vám nedá veľkosť účinku vo vašom predmete. Dá vám smer a obe štúdie ukazujú rovnakým smerom.
 
@@ -111,9 +113,9 @@ Postup, ktorý tie princípy nesie, je dosť krátky na to, aby sa vytlačil na 
 
 ## Urobte vyhlásenie konkrétnym a lacným na vyplnenie
 
-Nahraďte všeobecné zaškrtávacie pole „použil som AI“ rámcom vyhlásenia [[discipline-specific-aied|špecifickým pre odbor]], ktorý priraďuje používanie ku kognitívnym fázam, napríklad štrukturálne plánovanie oproti generovaniu obsahu ([[genai-declaration-frameworks-higher-education]]). Krycí list, ktorý sa pýta na fázy, nástroj, prompty a to, ako bol výstup hodnotený, urobí viac práce než áno alebo nie.
+Nahraďte všeobecné zaškrtávacie pole „použil som AI“ rámcom vyhlásenia [[discipline-specific-aied|špecifickým pre odbor]], ktorý priraďuje používanie ku kognitívnym fázam, napríklad štrukturálne plánovanie oproti generovaniu obsahu ([[genai-declaration-frameworks-higher-education|Micallef and Petrovska, 2026]]). Krycí list, ktorý sa pýta na fázy, nástroj, prompty a to, ako bol výstup hodnotený, urobí viac práce než áno alebo nie.
 
-Dve podmienky ho robia čestným. Zverejnenie musí byť bezpečné, lebo represívne alebo vágne politiky aktívne ženú k zatajovaniu ([[gonsalves-student-non-compliance-ai-declarations-2025]]), a študenti zvažujú riziko, že vám povedia, proti riziku, že nepovedia ([[chang-should-i-tell-my-teacher-ai-disclosure-2026]]).
+Dve podmienky ho robia čestným. Zverejnenie musí byť bezpečné, lebo represívne alebo vágne politiky aktívne ženú k zatajovaniu ([[gonsalves-student-non-compliance-ai-declarations-2025|Gonsalves, 2025]]), a študenti zvažujú riziko, že vám povedia, proti riziku, že nepovedia ([[chang-should-i-tell-my-teacher-ai-disclosure-2026|Chang, 2026]]).
 
 Aj aritmetika musí hrať v prospech povedania. [[mohamed-temimi-assessment-imperfect-information-disclosure-2026|Mohamed a Temimi]] modelujú tento problém ako problém nedokonalých informácií, nie morálky. Zverejnenie je príťažlivé len dovtedy, kým cena čestnosti zostáva nízka, a keďže falošne pozitívne výsledky detektora dopadajú aj na čestných študentov, silnejší monitoring môže urobiť zatajovanie relatívne príťažlivejším vždy, keď zvýšená citlivosť prináša viac nových falošne pozitívnych než nových skutočne pozitívnych výsledkov. Čítajte zverejnené používanie ako kontext, nie ako priznanie, a dizajnujte pre študenta, ktorý má najväčšie pokušenie zatajiť.
 
@@ -121,11 +123,11 @@ Aj aritmetika musí hrať v prospech povedania. [[mohamed-temimi-assessment-impe
 
 Syntéza znižovania zneužívania AI zaraďuje [[ai-literacy|AI gramotnosť]] a výučbu [[prompt-engineering|tvorky promptov]] na druhú úroveň, pod štrukturálnu zmenu.
 
-Meraným príkladom je modul pre [[k-12]] so scénickým nácvikom promptov a automatickým hodnotením pomocou [[llm|veľkého jazykového modelu]]. Zlepšil skutočnú zručnosť tvorky promptov a zvýšil istotu v používaní AI na učenie o 10,4 %, pričom 87 % uviedlo, že sa naučili používať AI zodpovedne ([[aaai2026-prompting-literacy-k12]]).
+Meraným príkladom je modul pre [[k-12]] so scénickým nácvikom promptov a automatickým hodnotením pomocou [[llm|veľkého jazykového modelu]]. Zlepšil skutočnú zručnosť tvorky promptov a zvýšil istotu v používaní AI na učenie o 10,4 %, pričom 87 % uviedlo, že sa naučili používať AI zodpovedne ([[aaai2026-prompting-literacy-k12|Xiao, 2026]]).
 
-To, čomu študenti skutočne veria, je menej cynické, než naznačuje panika. Medzi 504 študentmi sociológie 65 % použilo generatívnu AI pri štúdiu, ale len 3 % na generovanie textu zadania a 2 % na generovanie celého konceptu. 81 % dostalo nejaké usmernenie k AI a len 46 % ho považovalo za veľmi jasné ([[student-genai-use-views-writing]]). Praktickým problémom je nejednoznačnosť, nie vzdor, a práve preto jasné pravidlo plus vyučovaný postup mení viac správania než varovanie. [[mulisa-students-genai-integrity-perspectives-2026|Mulisa a Mezgebu (2026)]] opisujú študentov, ktorí sa pýtajú, či je generatívna AI nástroj, ktorý uľahčuje podvádzanie, alebo partner, ktorý podporuje učenie, a na túto otázku by mali odpovedať vaše očakávania.
+To, čomu študenti skutočne veria, je menej cynické, než naznačuje panika. Medzi 504 študentmi sociológie 65 % použilo generatívnu AI pri štúdiu, ale len 3 % na generovanie textu zadania a 2 % na generovanie celého konceptu. 81 % dostalo nejaké usmernenie k AI a len 46 % ho považovalo za veľmi jasné ([[student-genai-use-views-writing|Kuznetsov, 2026]]). Praktickým problémom je nejednoznačnosť, nie vzdor, a práve preto jasné pravidlo plus vyučovaný postup mení viac správania než varovanie. [[mulisa-students-genai-integrity-perspectives-2026|Mulisa a Mezgebu (2026)]] opisujú študentov, ktorí sa pýtajú, či je generatívna AI nástroj, ktorý uľahčuje podvádzanie, alebo partner, ktorý podporuje učenie, a na túto otázku by mali odpovedať vaše očakávania.
 
-Škoda, ktorú stojí za to učiť výslovne, je [[ai-misuse-learning-harm|priepasť medzi výkonom a učením]]: výkon teraz stúpa, učenie neskôr klesá a [[student-experience|študent zažíva]] len to prvé. [[ai-tools-academic-work-cheating-2026]] a [[student-rationalization-ai-writing]] pokrývajú stránku rovesníckych noriem a racionalizácie, vrátane obhajoby „všetci to robia“, ktorú jasná norma spľasne. Ako silná je táto základňa, nájdete v [[ai-literacy-evidence]] a [[top-10-findings-ai-education-instructors]].
+Škoda, ktorú stojí za to učiť výslovne, je [[ai-misuse-learning-harm|priepasť medzi výkonom a učením]]: výkon teraz stúpa, učenie neskôr klesá a [[student-experience|študent zažíva]] len to prvé. [[ai-tools-academic-work-cheating-2026|Padhy (2026)]] a [[student-rationalization-ai-writing|Kim (2026)]] pokrývajú stránku rovesníckych noriem a racionalizácie, vrátane obhajoby „všetci to robia“, ktorú jasná norma spľasne. Ako silná je táto základňa, nájdete v [[ai-literacy-evidence|aké sú dôkazy o intervenciách v AI gramotnosti vo vysokoškolskom vzdelávaní?]] a [[top-10-findings-ai-education-instructors|aké je 10 najdôležitejších zistení z výskumu AI vo vzdelávaní, ktoré by učitelia mali poznať?]].
 
 ## V čom sa inštruktori mýlia
 
@@ -143,7 +145,7 @@ Zaškrtávacie pole je vyhlásenie. Zaškrtávacie pole zaznamenáva, že štude
 
 ## S čím sa na vás vrátia
 
-**„Nemám čas tento semester prepracovať predmet.“** Neprepracúvajte predmet. Prepracujte jedno zadanie: jeden samostatný krok, jeden riadok rubriky s bodmi. To je zmena na dve hodiny a je to zmena, ktorú rešerš 72 štúdií vyzdvihuje.
+**„Nemám čas tento semester prepracovať predmet.“** Neprepracúvajte predmet. Prepracujte jedno zadanie: jeden samostatný krok, jeden riadok [[rubrics|rubriky]] s bodmi. To je zmena na dve hodiny a je to zmena, ktorú rešerš 72 štúdií vyzdvihuje.
 
 **„Ústne obhajoby sú pri 300 študentoch nemožné.“** Potom ich nerobte 300. Zvýšte váhu časti bez pomôcok, vyžadujte procesné artefakty a ústne kontroly robte na vzorke odovzdaní, ktoré vyzerajú nekonzistentne s predchádzajúcou prácou. Tridsať študentov nepotrebuje 300 rozhovorov, aby sa zmenil výpočet.
 
@@ -169,4 +171,4 @@ Zaškrtávacie pole je vyhlásenie. Zaškrtávacie pole zaznamenáva, že štude
 
 ## Kam ďalej
 
-[[redesign-assessment-ai-era]] je spoločník k dizajnu hodnotenia a miesto, kde začať, ak je vašou otázkou, čo je známka dôkazom. [[should-we-use-ai-detectors]] rieši rozhodnutie o detektore priamo, [[course-ai-policy]] pokrýva formulácie, ktoré študenti skutočne čítajú, a [[ai-assessment-scale-reform]] dodáva schému označení. Na strane výučby [[ai-literacy-evidence]] a [[ai-misuse-learning-harm]] pokrývajú, čo práca s gramotnosťou stojí a prečo škoda vzniká.
+[[redesign-assessment-ai-era|Ako mám prestavať hodnotenie, aby známka stále hovorila niečo obhájiteľné o tom, čo študent vie alebo dokáže?]] je spoločník k dizajnu hodnotenia a miesto, kde začať, ak je vašou otázkou, čo je známka dôkazom. [[should-we-use-ai-detectors|Mali by sme používať detektory AI?]] rieši rozhodnutie o detektore priamo, [[course-ai-policy|ako napísať politiku používania AI v predmete a komunikovať ju študentom?]] pokrýva formulácie, ktoré študenti skutočne čítajú, a [[ai-assessment-scale-reform|Perkins et al. (2026)]] dodáva schému označení. Na strane výučby [[ai-literacy-evidence|aké sú dôkazy o intervenciách v AI gramotnosti vo vysokoškolskom vzdelávaní?]] a [[ai-misuse-learning-harm]] pokrývajú, čo práca s gramotnosťou stojí a prečo škoda vzniká.

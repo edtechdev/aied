@@ -47,7 +47,7 @@ connected_articles: [mirpour-learning-value-self-efficacy-ai-scales-2026, high-s
 
 ## 主要研究主题
 
-**AI 对学生动机的影响**是最直接的一线研究。**[[ai-availability-student-motivation]]**考察 AI 辅助的可得性如何影响学生动机与坚持性，连接到[[cognitive-offloading|过度依赖]]研究 —— 当 AI 做工作时动机被侵蚀。就坚持性而言，简短的接触便已足够：十分钟与一位有求必应的助手相处，使参与者在无辅助问题上跳过的比例为 0.20，对照组为 0.11（[[liu-ai-assistance-reduces-persistence-2026|Liu 等，2026]]）。**[[scheu-mobile-chatbot-journaling-motivation-2026]]**探索移动[[conversational-ai|聊天机器人]][[reflection|日志]]作为一种动机干预。**[[ai-learning-tools-engineering-education-needs]]**考察什么驱动学生在[[engineering-education|工程教育]]中采纳 AI 学习工具。
+**AI 对学生动机的影响**是最直接的一线研究。**[[ai-availability-student-motivation|Tran et al. (2026)]]**考察 AI 辅助的可得性如何影响学生动机与坚持性，连接到[[cognitive-offloading|过度依赖]]研究 —— 当 AI 做工作时动机被侵蚀。就坚持性而言，简短的接触便已足够：十分钟与一位有求必应的助手相处，使参与者在无辅助问题上跳过的比例为 0.20，对照组为 0.11（[[liu-ai-assistance-reduces-persistence-2026|Liu 等，2026]]）。**[[scheu-mobile-chatbot-journaling-motivation-2026|Scheu (2026)]]**探索移动[[conversational-ai|聊天机器人]][[reflection|日志]]作为一种动机干预。**[[ai-learning-tools-engineering-education-needs|Shao et al. (2026)]]**考察什么驱动学生在[[engineering-education|工程教育]]中采纳 AI 学习工具。
 
 一项 42 项研究的元分析（56 个效应量，6,059 名学生）发现，GenAI 支持的学习使动机提高 Hedges' g = 0.764（95% CI [0.566, 0.962]）—— 但 I² = 93.7%、95% 预测区间为 [−0.689, 2.217]，该均值掩盖了效应近乎为零或为负的情境（[[genai-learning-motivation-meta-analysis-2026|Fang 等（2026）]]）。
 

@@ -154,4 +154,4 @@ Gousopoulos는 그 귀결을 곧바로 이끌어 냅니다. AI가 산출물을 �
 
 ## 다음으로 갈 곳
 
-[[incorporating-ai-literacy]]는 이 페이지가 활용하는 이해를 쌓는 방법을 다루고, [[ai-literacy-evidence]]는 그 리터러시 작업이 어떤 가치가 있는지를 다룹니다. [[reducing-over-reliance]]는 도구에 기대는 학생의 설계 측면을, [[study-with-ai]]는 학생을 향한 짝 페이지를, [[asynchronous-online-courses-ai]]는 점검을 일정에 넣을 수업 시간이 없는 버전의 이 문제를 다룹니다. 학생이 점검하는 피드백에 관해서는 [[ai-feedback-quality]]와 [[hallucination-risk]]를 보십시오.
+[[incorporating-ai-literacy|제 강의에 AI 리터러시를 어떻게 통합해야 할까요?]]는 이 페이지가 활용하는 이해를 쌓는 방법을 다루고, [[ai-literacy-evidence|고등교육에서 AI 리터러시 중재의 증거는 무엇인가?]]는 그 리터러시 작업이 어떤 가치가 있는지를 다룹니다. [[reducing-over-reliance|학생들이 aI에 과잉 의존하지 않게 하려면 어떻게 해야 합니까?]]는 도구에 기대는 학생의 설계 측면을, [[study-with-ai|효과적으로 공부하고 배우기 위해 aI를 어떻게 사용해야 할까요?]]는 학생을 향한 짝 페이지를, [[asynchronous-online-courses-ai|aI가 작업을 대신할 수 있는 세상에서 비동기 온라인 강좌를 어떻게 설계하고 진행해야 합니까?]]는 점검을 일정에 넣을 수업 시간이 없는 버전의 이 문제를 다룹니다. 학생이 점검하는 피드백에 관해서는 [[ai-feedback-quality|AI 피드백 품질]]와 [[hallucination-risk|환각 위험]]를 보십시오.

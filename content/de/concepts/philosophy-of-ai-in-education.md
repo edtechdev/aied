@@ -67,7 +67,7 @@ Dies ist eine Konzeptseite zu den philosophischen und theoretischen Grundlagen v
 
 ## Verhältnis zu den Lerntheorien
 
-Die Philosophie von KI in der Bildung und [[learning-theories|Lerntheorien]] sind komplementäre Linsen. Lerntheorien erklären die Mechanismen des Lernens (etwa wie [[feedback|Feedback]], [[scaffolding|Scaffolding]] oder kognitive Last Ergebnisse prägen); Philosophie befragt die Voraussetzungen dieser Mechanismen — was als Wissen zählt, wer als Wissende oder Wissender zählt und was die lernende Person grundsätzlich ist. Posthumanistische und kritisch-philosophische Arbeiten fordern das Feld insbesondere heraus, über instrumentelle Rahmenwerke wie [[tpack|TPACK]] und SAM hinaus zu einer tieferen ontologischen Neuorientierung zu gelangen.([[elsayed-pedagogical-symbiosis-posthuman-learner]])
+Die Philosophie von KI in der Bildung und [[learning-theories|Lerntheorien]] sind komplementäre Linsen. Lerntheorien erklären die Mechanismen des Lernens (etwa wie [[feedback|Feedback]], [[scaffolding|Scaffolding]] oder kognitive Last Ergebnisse prägen); Philosophie befragt die Voraussetzungen dieser Mechanismen — was als Wissen zählt, wer als Wissende oder Wissender zählt und was die lernende Person grundsätzlich ist. Posthumanistische und kritisch-philosophische Arbeiten fordern das Feld insbesondere heraus, über instrumentelle Rahmenwerke wie [[tpack|TPACK]] und SAM hinaus zu einer tieferen ontologischen Neuorientierung zu gelangen.([[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed, 2026]])
 
 ## Verhältnis zur Theorieentwicklung
 

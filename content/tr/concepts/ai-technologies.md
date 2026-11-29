@@ -25,7 +25,7 @@ connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-educat
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-> **Teknolojiler** — eğitimdeki YZ sistemlerini güçlendiren modeller, mimariler ve yöntemler ile bilgi tabanının teknik katman kapsamasının şemsiye kavramı. [[pedagogy]] ve [[learning-theories]] *öğretme ve öğrenmenin nasıl gerçekleştiğini*, [[ai-ed-evaluation]] ise *YZ’nin işe yarayıp yaramadığını* ele alırken bu sayfa *teknik* çizgiyi çekip kavrar: YZ sistemleri ([[llm|büyük dil modelleri]], [[generative-ai|üretken YZ]], [[multimodal|çok kipli modeller]], [[educational-robotics|robotlar]]) ve bunları kurmak, denetlemek ve dağıtmak için kullanılan teknikler ([[prompt-engineering]], [[rag|getirme destekli üretim]], [[reinforcement-learning]], [[educational-nlp]], [[knowledge-graph|bilgi grafikleri]], [[agentic-ai|ajan orkestrasyonu]]).
+> **Teknolojiler** — eğitimdeki YZ sistemlerini güçlendiren modeller, mimariler ve yöntemler ile bilgi tabanının teknik katman kapsamasının şemsiye kavramı. [[pedagogy|Pedagojiler]] ve [[learning-theories|öğrenme kuramları]] *öğretme ve öğrenmenin nasıl gerçekleştiğini*, [[ai-ed-evaluation|aIEd değerlendirmesi]] ise *YZ’nin işe yarayıp yaramadığını* ele alırken bu sayfa *teknik* çizgiyi çekip kavrar: YZ sistemleri ([[llm|büyük dil modelleri]], [[generative-ai|üretken YZ]], [[multimodal|çok kipli modeller]], [[educational-robotics|robotlar]]) ve bunları kurmak, denetlemek ve dağıtmak için kullanılan teknikler ([[prompt-engineering|i̇stek metni mühendisliği]], [[rag|getirme destekli üretim]], [[reinforcement-learning|pekiştirmeli öğrenme]], [[educational-nlp|eğitimde NLP]], [[knowledge-graph|bilgi grafikleri]], [[agentic-ai|ajan orkestrasyonu]]).
 
 ## Düşünülmesi Gerekenler
 
@@ -45,7 +45,7 @@ connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-educat
 ## Eğitimde YZ sistemleri
 
 - **Büyük dil modelleri (LLM’ler).** Çoğu modern [[ai-education|AIED]] uygulamasının hesaplama omurgası — [[llm|LLM’ler]], özel ders, değerlendirme ve içerik üretimi için insana benzer metin üretir ve bilgi tabanında en çok atıf yapılan teknolojidir. [[llm-training-and-fine-tuning|Eğitim ve ince ayar]], genel LLM’leri eğitim kullanımı için uyarlar.
-- **Üretken YZ.** Metin, kod, görüntü ve diğer içerikleri üreten sistemlerin daha geniş kategorisi — [[generative-ai|üretken YZ]] (başlıca LLM’ler tarafından yönlendirilen), günümüz [[ai-education|AIED]] araştırma dalgasının arkasındaki teknolojidir. Ayrıca bkz. [[multimodal|çok kipli modeller]] (metin, görüntü, ses) ve [[simulation]].
+- **Üretken YZ.** Metin, kod, görüntü ve diğer içerikleri üreten sistemlerin daha geniş kategorisi — [[generative-ai|üretken YZ]] (başlıca LLM’ler tarafından yönlendirilen), günümüz [[ai-education|AIED]] araştırma dalgasının arkasındaki teknolojidir. Ayrıca bkz. [[multimodal|çok kipli modeller]] (metin, görüntü, ses) ve [[simulation|simülasyon]].
 - **Robotlar ve [[embodied-learning|gömülü]] sistemler.** [[educational-robotics|Eğitimde robotlar]], gömülü ve genellikle [[community-of-inquiry|sosyal bir varlık]] ekler — [[computational-thinking|hesaplamalı düşünme]] için programlanabilir kitler ve özel ders, [[storytelling-in-education|hikâye anlatımı]] ve rol yapma için insansı/sosyal robotlar. Robotik, [[agentic-ai|ajan YZ]] ve [[human-in-the-loop-ai|insan-razı-döngüde]] tasarımla kesişen ayrı bir teknik çizgidir.
 - **Bilgi temelli sistemler.** [[knowledge-graph|Bilgi grafikleri]] ve [[educational-nlp|eğitsel NLP]], alan bilgisini temsil eder ve işler; giderek daha fazla temellendirilmiş, açıklanabilir özel ders için LLM’lerle birleştirilmektedir.
 
@@ -65,16 +65,16 @@ connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-educat
 Teknik çizgi, bilgi tabanının diğer temalarından ayrılamaz:
 
 - **Pedagoji:** teknik tercihler pedagojik varsayımları somutlaştırır — [[socratic-method|Sokratik istek metni yazımı]] üzerine kurulu bir [[intelligent-tutoring|eğitmen]] öğrenenlerle birlikte akıl yürütürken, cevap üreten bir model doğrudan sunuma yönelebilir (bkz. [[pedagogy|pedagojiler ve öğretim stratejileri]]).
-- **Değerlendirme ve değerlendirme çalışması:** [[ai-ed-evaluation]] ve [[benchmark|kıyas ölçütleri]], YZ sistemlerinin gerçekten çalışıp çalışmadığını belirler; [[assessment]] ve [[automated-assessment]], not vermek ve üretmek için teknik yığını kullanır.
-- **Sorumlu kullanım:** teknik teknikler [[reducing-ai-misuse|YZ kötüye kullanımını azaltmak]] için merkezîdir — [[rag]] temellendirmesi, [[guardrails|güvenceler]], [[prompt-engineering]] [[scaffolding]] ve [[human-in-the-loop-ai|insan denetimi]], YZ’nin öğrenmeyi destekleyip desteklemediğini şekillendirir ([[cognitive-offloading]], [[hallucination-risk]]).
+- **Değerlendirme ve değerlendirme çalışması:** [[ai-ed-evaluation|aIEd değerlendirmesi]] ve [[benchmark|kıyas ölçütleri]], YZ sistemlerinin gerçekten çalışıp çalışmadığını belirler; [[assessment|Değerlendirme]] ve [[automated-assessment|otomatik değerlendirme]], not vermek ve üretmek için teknik yığını kullanır.
+- **Sorumlu kullanım:** teknik teknikler [[reducing-ai-misuse|YZ kötüye kullanımını azaltmak]] için merkezîdir — [[rag]] temellendirmesi, [[guardrails|güvenceler]], [[prompt-engineering|i̇stek metni mühendisliği]] [[scaffolding|i̇skeleleme]] ve [[human-in-the-loop-ai|insan denetimi]], YZ’nin öğrenmeyi destekleyip desteklemediğini şekillendirir ([[cognitive-offloading|bilişsel yükü dışarı aktarma]], [[hallucination-risk|halüsinasyon riski]]).
 
 **Araştırma ilgisi araç ekosisteminin dar bir diliminde yoğunlaşmaktadır.** 85 YZ aracını STEM ve mühendislik literatürüne karşı haritalandıran [[beyond-chatgpt-stem-ai-tool-mapping-2026|Terkowsky ve ark. (2026)]], bunlardan yalnızca 36’sının araştırmada görünür olduğunu ve [[conversational-ai|konuşmaya dayalı YZ]]/LLM’lerin 927 makale–araç bağlantısının %73,7’sini oluşturduğunu, yerleşik bir laboratuvar bağlamında 23 yayın bulunduğunu bulmuştur.
 
 ## Eğitimde Yapay Zeka açısından çıkarımlar
 
-- **Teknik okuryazarlık eleştirel kullanımı destekler:** temel modelleri ve teknikleri anlamak, eğitimcilerin ve öğrenenlerin YZ’yi iyi kullanmasına ve eleştirel biçimde değerlendirmesine yardımcı olur (bkz. [[ai-literacy]]).
+- **Teknik okuryazarlık eleştirel kullanımı destekler:** temel modelleri ve teknikleri anlamak, eğitimcilerin ve öğrenenlerin YZ’yi iyi kullanmasına ve eleştirel biçimde değerlendirmesine yardımcı olur (bkz. [[ai-literacy|YZ okuryazarlığı]]).
 - **Teknolojiyi pedagojik amaçla seçin:** YZ sistemi ve tekniği [[pedagogy|öğretim stratejisini]] izlemeli, tersi değil.
-- **Teknik katmanı değerlendirin:** [[ai-ed-evaluation]] ve [[benchmark]] araştırmaları, YZ sistemlerini yalnızca başlıca doğrulukta değil, güvenilirlik, pedagoji ve [[equity-in-ai-education|eşitlik]] üzerinden değerlendirir.
+- **Teknik katmanı değerlendirin:** [[ai-ed-evaluation|aIEd değerlendirmesi]] ve [[benchmark|karşılaştırma testi]] araştırmaları, YZ sistemlerini yalnızca başlıca doğrulukta değil, güvenilirlik, pedagoji ve [[equity-in-ai-education|eşitlik]] üzerinden değerlendirir.
 - **Robotlar ve ajanlar yığının bir parçasıdır:** [[educational-robotics|gömülü]] ve [[agentic-ai|ajansal]] sistemler, teknik repertuvarı metnin ötesine genişletir — ve kendi tasarım ve güvenlik kaygılarını getirir.
 
 ## Yaygın yanlış anlamalar

@@ -2,14 +2,16 @@
 title: "Jak zaprojektować SI jako część doświadczenia uczenia się?"
 created: "2026-08-25T09:20:00-04:00"
 connected_faqs: [designing-educational-ai-software, developing-ai-tutor]
+connected_videos: [ai-adapted-learning-designer]
+connected_podcasts: [friction-is-your-friend]
 weight: 72
 audience: [instructional designers, instructors]
 foundations: [learning-design, reducing-ai-misuse]
 pedagogy: [active-learning, pedagogy, scaffolding]
-updated: "2026-11-15T15:44:00-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 translation_of: faqs/designing-ai-into-learning
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:39:42-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -83,7 +85,7 @@ Urządzenia podlegają kryterium kształtowania kontra [[cognitive-offloading|od
 
 ## Sprawdzić, czy dopasowanie jest rzeczywiste
 
-[[mcinnes-salvaging-constructive-alignment-genai-2026|Analiza dyskursu McInnesa i współpracowników]] obejmująca 14 dokumentów z wytycznymi dla szkolnictwa wyższego ostrzega, że porady ujęte w języku efektywności, takie jak używanie generatywnej SI do szkicowania efektów uczenia się, rubryk i konspektów kursów, dają [[assessment|dopasowanie]], które wygląda na dopasowane, a zaniedbuje konstruktywną połowę. Efekty, aktywności i oceny powstają jako pozycje odrębne, a nie współzależne.
+[[mcinnes-salvaging-constructive-alignment-genai-2026|Analiza dyskursu McInnesa i współpracowników]] obejmująca 14 dokumentów z wytycznymi dla szkolnictwa wyższego ostrzega, że porady ujęte w języku efektywności, takie jak używanie generatywnej SI do szkicowania efektów uczenia się, [[rubrics|rubryk]] i konspektów kursów, dają [[assessment|dopasowanie]], które wygląda na dopasowane, a zaniedbuje konstruktywną połowę. Efekty, aktywności i oceny powstają jako pozycje odrębne, a nie współzależne.
 
 Ich rozwiązaniem jest zmiana kolejności. Nauczyciele akademiccy powinni rozumieć konstruktywne dopasowanie wystarczająco dobrze, żeby kierować wynikami SI, przesłuchiwać je i odrzucać, zanim powierzą mu jakąkolwiek część pracy, bo przyjęcie czegoś, co na powierzchni wygląda wiarygodnie, jest tym samym błędem oceny, przed którym ostrzegają studentów. Tam, gdzie SI jest używana, autorzy argumentują za systemami ograniczonymi instytucjonalnie i [[rag|wspieranymi przez wyszukiwanie]], skonfigurowanymi wokół lokalnej polityki i standardów jakości, a nie wokół ogólnych ustawień domyślnych wytrenowanych na internecie.
 

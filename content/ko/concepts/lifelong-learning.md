@@ -50,7 +50,7 @@ connected_articles: [ai-adult-learning-guidelines-dis2026, ai-guided-learning-au
 
 ## 연결
 
-평생학습은 [[adult-learning]]과 [[professional-training]](주요 맥락), [[personalized-learning]]과 [[adaptive-learning]](이를 뒷받침하는 AI 기제), [[self-regulated-learning]]과 [[metacognition]](관련 학습자 과정), [[equity-in-ai-education]](삶 전반에 걸친 접근)과 연결됩니다. 교육자 자신이 평생 학습자가 될 때는 [[educational-development]]와도 교차합니다.
+평생학습은 [[adult-learning|성인 학습]]과 [[professional-training|직장 학습]](주요 맥락), [[personalized-learning|개인화 학습]]과 [[adaptive-learning|적응 학습]](이를 뒷받침하는 AI 기제), [[self-regulated-learning|자기조절 학습]]과 [[metacognition|메타인지]](관련 학습자 과정), [[equity-in-ai-education|형평성]](삶 전반에 걸친 접근)과 연결됩니다. 교육자 자신이 평생 학습자가 될 때는 [[educational-development|교육 개발]]와도 교차합니다.
 
 ## 실천을 위한 함의
 

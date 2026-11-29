@@ -1,8 +1,10 @@
 ---
 title: "Como eu desenho um desenvolvimento docente em IA que realmente muda a prática?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-11-08T04:14:23-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
+connected_videos: [educators-ai-evolution]
+connected_podcasts: [orchestrators-not-sages]
 weight: 65
 type: faq
 foundations: [educational-development, teacher-role, teacher-ai-competency]
@@ -13,7 +15,7 @@ discipline: [teacher education]
 level: [higher ed, k 12]
 institutions: [change-management]
 translation_of: faqs/faculty-development-ai
-source_updated: "2026-11-06T13:59:54-05:00"
+source_updated: "2026-11-20T08:06:12-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -42,7 +44,7 @@ A conclusão para a reunião: padronize um ciclo de sessões em que cada partici
 
 **2.** Coloque verificação, declaração e controle de risco no modelo de trabalho, onde eles são usados, para que um participante nervoso tenha onde colocar a preocupação.
 
-**3.** Gaste as horas em avaliação e rubricas, a área mais fraca na linha de base e a de maior ganho medido.
+**3.** Gaste as horas em avaliação e [[rubrics|rubricas]], a área mais fraca na linha de base e a de maior ganho medido.
 
 **4.** Rode coortes [[discipline-specific-aied|específicas por disciplina]] e depois diferencie dentro delas por experiência.
 
@@ -72,7 +74,7 @@ A implicação de projeto é incômoda para quem tem um conjunto de slides: voc�
 
 ## Coloque as partes difíceis no modelo que eles usam
 
-O [[designing-ai-professional-development-itpack-2026|quadro i-TPACK de Dogan (2026)]] vem de uma [[meta-analysis-systematic-review|revisão PRISMA]] sobre desenvolvimento profissional em IA mais uma busca que revelou 17 estudos adicionais. Ele alinha cinco domínios de conhecimento (conhecimento tecnológico inteligente, conhecimento tecnológico do conteúdo, conhecimento tecnológico-pedagógico, i-TPACK integrado e [[ethics|ética]] em IA) a quatro caminhos baseados em evidência: [[active-learning|aprendizagem ativa]], modelos e exemplos, coaching e apoio especializado, e [[feedback]] e reflexão, governados por cinco princípios que vão da Sinergia Coletiva em vez de Silos à Flexibilidade dentro da Estrutura.
+O [[designing-ai-professional-development-itpack-2026|quadro i-TPACK de Dogan (2026)]] vem de uma [[meta-analysis-systematic-review|revisão PRISMA]] sobre desenvolvimento profissional em IA mais uma busca que revelou 17 estudos adicionais. Ele alinha cinco domínios de conhecimento (conhecimento tecnológico inteligente, conhecimento tecnológico do conteúdo, conhecimento tecnológico-pedagógico, i-TPACK integrado e [[ethics|ética]] em IA) a quatro caminhos baseados em evidência: [[active-learning|aprendizagem ativa]], modelos e exemplos, coaching e apoio especializado, e [[feedback|retroalimentação]] e reflexão, governados por cinco princípios que vão da Sinergia Coletiva em vez de Silos à Flexibilidade dentro da Estrutura.
 
 A crítica mais afiada do quadro ao campo é que a ética é tratada superficialmente ou está totalmente ausente em muitos programas existentes, e a correção é de posicionamento. Verificação, declaração e controle de risco pertencem ao documento que os participantes usam a semana inteira, não aos últimos 20 minutos da última sessão. Um modelo com uma coluna de controle de risco é preenchido; um segmento de encerramento sobre uso responsável recebe acenos de cabeça.
 
@@ -158,4 +160,4 @@ Um mandato institucional carregará o programa. O coeficiente do Cazaquistão co
 
 ## Para onde ir a seguir
 
-[[faculty-ai-competencies]] cobre o alvo de competência em si, e [[teacher-ai-competency|Competência em IA do professor]] e [[educational-development|Desenvolvimento docente]] trazem o material de quadro por trás dele. Para estruturar a IA em um curso em vez de em uma oficina, veja [[designing-ai-into-learning]]; para o quadro institucional mais amplo, [[top-10-findings-ai-education-instructors]] e [[institutional-ai-policy]].
+[[faculty-ai-competencies|Que competências o corpo docente precisa ter em relação à IA?]] cobre o alvo de competência em si, e [[teacher-ai-competency|Competência em IA do professor]] e [[educational-development|Desenvolvimento docente]] trazem o material de quadro por trás dele. Para estruturar a IA em um curso em vez de em uma oficina, veja [[designing-ai-into-learning|como a IA deve ser incorporada ao desenho da experiência de aprendizagem?]]; para o quadro institucional mais amplo, [[top-10-findings-ai-education-instructors|quais são os 10 principais achados da pesquisa em IA]] e [[institutional-ai-policy|como escrevemos]].

@@ -43,7 +43,7 @@ Jibu fupi: amua alama inakusudiwa kuwa ushahidi **wa** nini, weka angalau hatua 
 
 ## Amua alama ni ushahidi wa nini
 
-Anza kwa kusema waziwazi ni uwezo upi ambao alama inapaswa kuwakilisha. Unapima kile mwanafunzi anaweza kufanya kwa kujitegemea, kile anaweza kukamilisha ipasavyo akiwa na AI, uwezo wake wa kutathmini na kuelekeza AI, au mchanganyiko wa hivi? [[assessment-validity|Uhalali wa tathmini]] huchukulia hili kama tatizo la uhalali: bidhaa iliyosuguliwa haitoshi tena kuwa ushahidi kwamba mwanafunzi ana uwezo unaoonekana kuonyeshwa na bidhaa hiyo. Hii ni nusu ya upande wa tathmini wa hoja hiyo hiyo; nusu ya upande wa utekelezaji iko katika [[reduce-ai-cheating]], na mfumo wa jumla wa uhalali unapita katika [[evaluating-ai-interventions-methods]].
+Anza kwa kusema waziwazi ni uwezo upi ambao alama inapaswa kuwakilisha. Unapima kile mwanafunzi anaweza kufanya kwa kujitegemea, kile anaweza kukamilisha ipasavyo akiwa na AI, uwezo wake wa kutathmini na kuelekeza AI, au mchanganyiko wa hivi? [[assessment-validity|Uhalali wa tathmini]] huchukulia hili kama tatizo la uhalali: bidhaa iliyosuguliwa haitoshi tena kuwa ushahidi kwamba mwanafunzi ana uwezo unaoonekana kuonyeshwa na bidhaa hiyo. Hii ni nusu ya upande wa tathmini wa hoja hiyo hiyo; nusu ya upande wa utekelezaji iko katika [[reduce-ai-cheating|nitawezaje kupunguza udanganyifu wa AI katika kozi yangu?]], na mfumo wa jumla wa uhalali unapita katika [[evaluating-ai-interventions-methods|vipimo]].
 
 Sema jibu katika mtaala, katika karatasi ya kazi, na katika rubriki. Wanafunzi husoma hati tatu na hufuata ile iliyo mahususi zaidi. "Matumizi ya AI yanaruhusiwa kwa kutaja" si tamko la kile unachopima, na haimpi mwanafunzi njia ya kujua kama matumizi yanayoruhusiwa yanadhoofisha kitu unachokagua.
 
@@ -65,7 +65,7 @@ Dhana ya [[authentic-assessment|Tathmini Halisi]] pia inasisitiza kazi ya kiakil
 
 ## Pitia kazi hatua kwa hatua na uweke mpaka hapo
 
-Mbinu ya ngazi ya kazi inayofanya hili liwezekane ni ile ambayo [[mccorkle-aligned-genai-course-policy-2025|McCorkle]] anaitaja: orodhesha kila hatua ambayo mwanafunzi hufanya, uliza kwa kila hatua "nini, mahususi, ninachopima?", na utoe mpaka wa AI kutokana na jibu, ambayo pia ni njia ambayo matarajio yaliyo nyuma ya [[reduce-ai-cheating]] yanakuwa wazi na yanayotekelezeka.
+Mbinu ya ngazi ya kazi inayofanya hili liwezekane ni ile ambayo [[mccorkle-aligned-genai-course-policy-2025|McCorkle]] anaitaja: orodhesha kila hatua ambayo mwanafunzi hufanya, uliza kwa kila hatua "nini, mahususi, ninachopima?", na utoe mpaka wa AI kutokana na jibu, ambayo pia ni njia ambayo matarajio yaliyo nyuma ya [[reduce-ai-cheating|nitawezaje kupunguza udanganyifu wa AI katika kozi yangu?]] yanakuwa wazi na yanayotekelezeka.
 
 Iendeshe mara moja kwenye kazi yako inayopingwa zaidi na uandike tokeo lake katika karatasi ya kazi. Tokeo la kawaida hutenganisha kwa usafi: hatua za awali za kukumbuka na kuandika rasimu ndipo dhana inapoishi na ndipo chombo kinafanya uharibifu, wakati uumbaji wa maandishi, ukaguzi wa marejeleo, na uhariri wa lugha ni hatua ambazo matumizi ya chombo hayaonekani kwa dhana yako na pengine yanapaswa kuruhusiwa kabisa. Ruhusa za jumla na marufuku za jumla zote hushindwa kwa sababu jibu kwa kweli hutofautiana kwa hatua.
 
@@ -79,7 +79,7 @@ Ikiwa aya ya sababu, kumbukumbu ya mabadiliko, au tafakari juu ya pendekezo la A
 
 ## Tofauti ya kazi kwa kila mwanafunzi inategemea uwezo, si bure
 
-Muundo mmoja maarufu usio na ufuatiliaji ni **tofauti ya kazi kwa kila mwanafunzi**, ambapo kila mtahiniwa hupata toleo la kazi hiyo hiyo lenye sura tofauti lakini lenye dhana sawa, ili majibu yasishirikishwe kwa manufaa. [[varia-construct-equivalent-assessment-variant-generation-2026|VARIA]], [[benchmark]] ya toleo 600 yaliyozalishwa katika seli 60 za masharti, iligundua modeli za kiwango cha juu zikikusanyika kwa karibu kwenye alama ya jumla ya uadilifu (0.81-0.88) wakati marejeleo yasiyo ya kiwango cha juu yanaanguka hadi 0.50-0.55, na kwamba hakuna mkakati mmoja wa [[prompt-engineering|maelekezo]] unaoboresha utofauti wa sura na usawa wa dhana kwa wakati mmoja. Tofauti kwa kiwango kikubwa haiwezi kudhaniwa kutokana na maelekezo peke yake, kwa hiyo taasisi inapaswa kuthibitisha modeli na maelekezo yake yenyewe kabla ya kuchukulia uhakikisho huo kuwa wa kweli.
+Muundo mmoja maarufu usio na ufuatiliaji ni **tofauti ya kazi kwa kila mwanafunzi**, ambapo kila mtahiniwa hupata toleo la kazi hiyo hiyo lenye sura tofauti lakini lenye dhana sawa, ili majibu yasishirikishwe kwa manufaa. [[varia-construct-equivalent-assessment-variant-generation-2026|VARIA]], [[benchmark|kigezo cha kupima]] ya toleo 600 yaliyozalishwa katika seli 60 za masharti, iligundua modeli za kiwango cha juu zikikusanyika kwa karibu kwenye alama ya jumla ya uadilifu (0.81-0.88) wakati marejeleo yasiyo ya kiwango cha juu yanaanguka hadi 0.50-0.55, na kwamba hakuna mkakati mmoja wa [[prompt-engineering|maelekezo]] unaoboresha utofauti wa sura na usawa wa dhana kwa wakati mmoja. Tofauti kwa kiwango kikubwa haiwezi kudhaniwa kutokana na maelekezo peke yake, kwa hiyo taasisi inapaswa kuthibitisha modeli na maelekezo yake yenyewe kabla ya kuchukulia uhakikisho huo kuwa wa kweli.
 
 Kwa uamuzi wa ngazi ya kozi hilo linamaanisha jaribio moja kabla ya kujitolea: zalisha seti ya toleo kutoka kazi moja yako mwenyewe, mwombe mwenzako akague mawili kati yao kwa uwezo huo huo, na linganisha. Ikiwa alama zinatofautiana kwenye toleo hizo, dai la usawa halishiki kwa kazi yako na ulinzi wa majibu yaliyoshirikishwa unalipiwa kwa ukosefu wa haki.
 
@@ -97,7 +97,7 @@ Lengo ni muhimu kama vile utaratibu. [[ai-agents-joyful-assessment-third-space-2
 
 **"Hii inawaadhibu wanafunzi wenye wasiwasi na [[inclusive-learning|wanafunzi wenye ulemavu]]."** Inaweza. Vipengele vya mdomo vya moja kwa moja vinahitaji marekebisho yaliyopangwa mapema, uchaguzi wa muundo pale dhana inaporuhusu, na umakini kwa tofauti za lugha na upendeleo wa mkaguzi. Thibitisha uwezo, si masharti ya utendaji.
 
-**"Tunapaswa kununua kigunduzi tu."** Tokeo la utofautishaji linapinga hilo kama uti wa mgongo wa ubuni: ikiwa matokeo ya uongo yanapanda kwa kasi zaidi kuliko ya kweli, ufuatiliaji mkali zaidi hufanya kuficha kuwe kuvutia zaidi kwa uwiano. Ugunduzi unaweza kuwa na nafasi katika jibu linalobuni kazi upya pia, na [[should-we-use-ai-detectors]] inashughulikia hoja hiyo.
+**"Tunapaswa kununua kigunduzi tu."** Tokeo la utofautishaji linapinga hilo kama uti wa mgongo wa ubuni: ikiwa matokeo ya uongo yanapanda kwa kasi zaidi kuliko ya kweli, ufuatiliaji mkali zaidi hufanya kuficha kuwe kuvutia zaidi kwa uwiano. Ugunduzi unaweza kuwa na nafasi katika jibu linalobuni kazi upya pia, na [[should-we-use-ai-detectors|je, tunapaswa kutumia vifaa vya kugundua AI?]] inashughulikia hoja hiyo.
 
 **"Wanafunzi watatumia AI hata hivyo."** Watatumia, na swali la ubuni ni jibu lipi ambalo kazi yako hufanya kuwa rahisi zaidi. Ikiwa kutaja hakumgharimu mwanafunzi chochote na rubriki inalipa kwa mchakato, wengi wao watakichukua; ikiwa kutaja kunakaribisha shaka, kuficha kunakuwa chaguo la busara.
 
@@ -115,4 +115,4 @@ Lengo ni muhimu kama vile utaratibu. [[ai-agents-joyful-assessment-third-space-2
 
 ## Wapi pa kwenda baadaye
 
-Hoja ya uhalali iliyo nyuma ya ukurasa mzima iko katika [[assessment-validity|uhalali wa tathmini]]; mwenzake wa upande wa utekelezaji ni [[reduce-ai-cheating]], huku [[course-ai-policy]] ikiwa kando yake. [[writing-instruction-ai-best-practices]] inashughulikia maneno ambayo wanafunzi hufuata kwa kweli, na [[evaluating-ai-interventions-methods]] inashughulikia kama chombo unachoubuni kuzunguka kinafanya kazi hata kidogo.
+Hoja ya uhalali iliyo nyuma ya ukurasa mzima iko katika [[assessment-validity|uhalali wa tathmini]]; mwenzake wa upande wa utekelezaji ni [[reduce-ai-cheating|nitawezaje kupunguza udanganyifu wa AI katika kozi yangu?]], huku [[course-ai-policy|nitafanya nini kuandika sera ya AI ya kozi]] ikiwa kando yake. [[writing-instruction-ai-best-practices|Mbinu bora za ufundishaji wa uandishi katika muktadha wa AI?]] inashughulikia maneno ambayo wanafunzi hufuata kwa kweli, na [[evaluating-ai-interventions-methods|vipimo]] inashughulikia kama chombo unachoubuni kuzunguka kinafanya kazi hata kidogo.

@@ -39,7 +39,7 @@ connected_concepts: [teacher-ai-competency, learning-design, open-source, intell
 
 ## Bu kaynakla neler yapılabilir
 
-Uygulamalar Canvas, Moodle, Blackboard veya [[edtech-platform|LTI-compatible platform]] gibi notların ve erişimin eşitlendiği herhangi bir platforma gömülebilir; yayınlanan örnekler arasında hasta iletişimi [[simulation]] simülasyonu, bir öğrenci sonraki adıma geçmeden önce anlama düzeyini puanlayan vaka çalışması geri bildirim uygulaması ve kısa bir dil pratiği yarışması vardır. Projenin uygulamaları özel [[conversational-ai|chatbots]] yerine tercih etmesinin nedeni kullanım analitiğidir: tasarlanmış bir akış gözlemlenebilir ve revize edilebilir, açık bir sohbet ise böyle değildir. Başlıca sağlayıcıların modelleri seçilebilir ve platform her uygulamanın çalıştırma maliyetini izler.
+Uygulamalar Canvas, Moodle, Blackboard veya [[edtech-platform|LTI-compatible platform]] gibi notların ve erişimin eşitlendiği herhangi bir platforma gömülebilir; yayınlanan örnekler arasında hasta iletişimi [[simulation|simülasyon]] simülasyonu, bir öğrenci sonraki adıma geçmeden önce anlama düzeyini puanlayan vaka çalışması geri bildirim uygulaması ve kısa bir dil pratiği yarışması vardır. Projenin uygulamaları özel [[conversational-ai|chatbots]] yerine tercih etmesinin nedeni kullanım analitiğidir: tasarlanmış bir akış gözlemlenebilir ve revize edilebilir, açık bir sohbet ise böyle değildir. Başlıca sağlayıcıların modelleri seçilebilir ve platform her uygulamanın çalıştırma maliyetini izler.
 
 ## Kimler için
 

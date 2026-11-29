@@ -2,6 +2,7 @@
 title: "Hvordan hindrer jeg at studentene blir overavhengige av AI?"
 created: "2026-09-16T15:58:20-04:00"
 connected_faqs: [study-with-ai, verify-ai-output, asynchronous-online-courses-ai, ai-disabled-neurodivergent-learners]
+connected_podcasts: [design-dont-detect]
 weight: 80
 type: faq
 foundations: [cognitive-offloading, reducing-ai-misuse]
@@ -11,9 +12,9 @@ ethics: [trust-calibration]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers]
 level: [higher ed, secondary, k 12]
-updated: "2026-11-15T16:28:17-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 translation_of: faqs/reducing-over-reliance
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-27T18:15:00-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
 ai_assist:
@@ -125,6 +126,16 @@ Tilbakemelding som retter seg mot en stabil overbevisning, virker før en oppgav
 
 Ordlyden i spørsmålet betyr mindre enn plasseringen. Før en enhet kan du spørre hva studenten forventer blir vanskelig og hvorfor. Underveis kan du spørre hvilket trinn de sitter fast på og hva de har prøvd. En refleksjon ved slutten av prosjektet registrerer mest hva som skjedde, og derfor endrer den så lite. Hold prediksjonen på samme side som arbeidet, så sammenligningen til slutt ikke koster noe arkivarbeid.
 
+## Kan studenter lære å gjenkjenne det?
+
+Ja, med et forbehold som betyr noe for planleggingen. Studenter kan lære å legge merke til når et verktøy tenker for dem, men ferdigheten kommer fra øvelse i å vurdere utdata mot en standard, ikke fra å bruke verktøyet mer. En student som aldri har fått kriterier for et godt svar, har ingenting å sammenligne modellens svar med. [[yu-verification-without-criteria-2026|Yu og kollegene (2026)]] kaller resultatet verifisering uten kriterier.
+
+Gjennomgangen deres av 65 studier fant overvåking og evaluering i nesten hver studie, og ingen studie som lærte deltakerne kriteriene et AI-svar skal vurderes etter. Intervensjonene la inn pauser og forklaringer, noe som kan gi inntrykk av refleksjon uten en standard å reflektere mot. Den praktiske implikasjonen er å oppgi kriteriene før den første prompten, og deretter be studenten anvende dem på utdataene.
+
+Treningsbeviset er lovende og indirekte. [[ai-literacy-evidence|Intervensjoner for AI-kompetanse]] gir større gevinst når de ligger inne i en faglig oppgave og gjennomføres mer enn én gang, og kontinuumet med fem trinn er praksisbasert snarere enn validert. [[suazo-cognitive-offloading-critical-autonomy-review-2026|Suazo og kollegene (2026)]] fant at pedagogikk og vurderingsdesign påvirker utfallet mer enn teknologien gjør. Ingen studie her tester om studentene tar med seg gjenkjennelsen inn i en uassistert oppgave uker senere. Behandle det som en rutine som kan læres, med en målbar innsats: én kriteriesetning før prompten, én kontroll etter utdataene, og en uassistert sammenligning for å se om gapet minker.
+
+Den studentrettede versjonen av den rutinen finnes i [[study-with-ai]].
+
 ## Forvent at risikoen klynger seg
 
 [[lodge-loble-cognitive-offloading-2026|Lodge og Loble (2026)]] plasserer risikoen i forhåndskunnskap og selvregulering og navngir et **metakognitivt [[equity-in-ai-education|likestillingsgap]]**: å bruke AI godt krever ressurser som nybegynnere mangler, så studentene som trenger øvelsen mest, er de som mest sannsynlig delegerer selve læringen. De rapporterer at 80 % av australske studenter allerede bruker AI, og at to tredjedeler av lærerne tidlig i ungdomsskolen gjør det samme (OECD 2025).
@@ -169,7 +180,7 @@ Det etterlater deg med et rimelig veddemål, gjort billig. Endre én oppgave, be
 
 **«Vil ikke de svakere studentene bare stryke på den uassisterte kontrollen?»** Noen ganger vil de det, og det resultatet er informasjon snarere enn en dom. En verktøyfri kontroll som store deler av en klasse stryker på, sier at øvelsen bar prestasjonen, og det var det du trengte å vite. Vektlegg den som evidens, undervis på nytt det den avdekker, og tilby et andre forsøk på en parallell oppgave. Ingen studie her tester om ny undervisning etter en mislykket uassistert kontroll gjenoppretter læringen, så den delen er din faglige vurdering.
 
-**«Noen av studentene mine bruker AI som en ærlig støtte. Skal jeg stoppe dem?»** Nei. En student som leser et hint, prøver trinnet og sjekker resultatet, driver med den duplikative avlastningen som overlever at verktøyet fjernes. Det du vil ha, er en oppgave som holder den bruken tilgjengelig og gjør den eksekutive versjonen mindre lønnsom, og det handler om hva oppgaven samler inn og hva vurderingskriteriene betaler for.
+**«Noen av studentene mine bruker AI som en ærlig støtte. Skal jeg stoppe dem?»** Nei. En student som leser et hint, prøver trinnet og sjekker resultatet, driver med den duplikative avlastningen som overlever at verktøyet fjernes. Det du vil ha, er en oppgave som holder den bruken tilgjengelig og gjør den eksekutive versjonen mindre lønnsom, og det handler om hva oppgaven samler inn og hva [[rubrics|vurderingskriteriene]] betaler for.
 
 **«Evidensen er tynn, så hvorfor endre noe?»** Den er tynn på bestemte steder, som grensene over navngir. Det som er konsistent på tvers av studiene, er retningen: plassering, synlig kontroll og en uassistert måling. Én endret oppgave, med det uassisterte resultatet beholdt, er et lite nok veddemål til å kjøre på det grunnlaget.
 
@@ -187,4 +198,4 @@ Det etterlater deg med et rimelig veddemål, gjort billig. Endre én oppgave, be
 
 ## Hvor du kan gå videre
 
-Det nærliggende spørsmålet, om AI i det hele tatt gir læring, er dekket i [[does-ai-help-students-learn]]. [[reduce-ai-cheating]] håndterer integritet og grensene for deteksjon, og [[redesign-assessment-ai-era]] dekker vurderingsarkitekturen dette forutsetter. For de underliggende ideene, se [[cognitive-offloading|kognitiv avlasting]], [[metacognition|metakognisjon]] og [[desirable-difficulties|ønskelige vanskeligheter]].
+Det nærliggende spørsmålet, om AI i det hele tatt gir læring, er dekket i [[does-ai-help-students-learn|hjelper AI faktisk elevene mine å lære?]]. [[reduce-ai-cheating|Hvordan kan jeg redusere AI-juks]] håndterer integritet og grensene for deteksjon, og [[redesign-assessment-ai-era|hvordan redesigner jeg vurderingen slik at karakteren fortsatt sier noe forsvarlig om hva studenten kan?]] dekker vurderingsarkitekturen dette forutsetter. For de underliggende ideene, se [[cognitive-offloading|kognitiv avlasting]], [[metacognition|metakognisjon]] og [[desirable-difficulties|ønskelige vanskeligheter]].

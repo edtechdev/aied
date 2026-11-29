@@ -62,11 +62,11 @@ Familia mbili za nambari zinatawala fasihi hii. Zote mbili hupima jinsi matokeo 
 
 Mwanafunzi anaweza kufikia jibu baya kwa njia mbaya inayofanana na njia sahihi, na hakuna alama ya ufanano inayotambua hilo. Ikiwa hoja ni kitu unachokijali, kipimo kinapaswa kuisoma: [[rubrics|rubriki]] inayotumiwa na mtu, au ukaguzi ulioandikwa kwa hatua hiyo mahususi.
 
-Msaidizi wa kozi ya Linear Control Systems anaripoti hili kwa njia sahihi. Mpangilio wake bora ulifikia alama ya ufanano ya **0.4093** dhidi ya majibu ya marejeleo, huku uboreshaji ukipimwa kwa uhakika juu ya sifuri, na waandishi wanasema wazi kwamba nambari hupima maneno na muundo ([[lora-finetuned-control-systems-course-qa-2026]]). Alama haivutii, na karatasi bado ni muhimu, kwa sababu inasema alama inashughulikia nini.
+Msaidizi wa kozi ya Linear Control Systems anaripoti hili kwa njia sahihi. Mpangilio wake bora ulifikia alama ya ufanano ya **0.4093** dhidi ya majibu ya marejeleo, huku uboreshaji ukipimwa kwa uhakika juu ya sifuri, na waandishi wanasema wazi kwamba nambari hupima maneno na muundo ([[lora-finetuned-control-systems-course-qa-2026|Lu et al., 2026]]). Alama haivutii, na karatasi bado ni muhimu, kwa sababu inasema alama inashughulikia nini.
 
 ## Pima kila matokeo kivyake
 
-Katika mradi wa WrAFT, modeli iliyoboreshwa ilifikia alama ya makubaliano ya **0.84** na wakaguzi wa binadamu katika insha 360 za TOEFL zilizotengwa. Hilo ni tokeo imara kwa ukaguzi wa alama. Modeli ya mradi huo huo iliyofunzwa kuandika maoni ilizalisha matokeo yaliyokatwa na yasiyoweza kuchanganuliwa, wakati [[prompt-engineering|kutoa maelekezo]] kwa modeli tofauti tu kulizalisha maoni ambayo walimu walipendelea ([[wraft-automated-writing-evaluation-argumentative-2026]]).
+Katika mradi wa WrAFT, modeli iliyoboreshwa ilifikia alama ya makubaliano ya **0.84** na wakaguzi wa binadamu katika insha 360 za TOEFL zilizotengwa. Hilo ni tokeo imara kwa ukaguzi wa alama. Modeli ya mradi huo huo iliyofunzwa kuandika maoni ilizalisha matokeo yaliyokatwa na yasiyoweza kuchanganuliwa, wakati [[prompt-engineering|kutoa maelekezo]] kwa modeli tofauti tu kulizalisha maoni ambayo walimu walipendelea ([[wraft-automated-writing-evaluation-argumentative-2026|Labib, 2026]]).
 
 Hifadhi ya maarifa inabeba kushindwa huku huku kwa namna ya pili: usambazaji ambao moduli yake ya kukagua ilipata alama nzuri na maoni yake yalifika yamekatwa katikati ya sentensi na hayasomiki. Hakuna kitu katika nambari ya kichwa kilichosema hivyo.
 
@@ -76,7 +76,7 @@ Kwa hiyo orodhesha matokeo ambayo mfumo wako unazalisha, kisha ipe kila moja kip
 
 Uwiano hukuambia modeli huwa sahihi mara nyingi. Haukukuambia cha kufanya nyakati ambazo si sahihi. Tokeo la uelekezaji kwa uhakika ndio kiolezo safi zaidi katika ushahidi, na ni kifupi cha kutosha kunakili.
 
-Uhakika uligeuka kuwa ishara ya kuaminika ya tahadhari: modeli ilipokuwa haina uhakika, ilikuwa na uwezekano mkubwa wa kukosea (**β = -0.602, p < .001**). Timu ilipeleka **20%** ya majibu yenye uhakika mdogo kwa mtu. Kanuni hiyo moja ilipandisha makubaliano na alama za binadamu kutoka **0.78 hadi 0.82** na kupunguza kazi ya kukagua kwa mkono kwa takriban **80%** ([[know-when-to-trust-ai-scoring-reliability-2026]]).
+Uhakika uligeuka kuwa ishara ya kuaminika ya tahadhari: modeli ilipokuwa haina uhakika, ilikuwa na uwezekano mkubwa wa kukosea (**β = -0.602, p < .001**). Timu ilipeleka **20%** ya majibu yenye uhakika mdogo kwa mtu. Kanuni hiyo moja ilipandisha makubaliano na alama za binadamu kutoka **0.78 hadi 0.82** na kupunguza kazi ya kukagua kwa mkono kwa takriban **80%** ([[know-when-to-trust-ai-scoring-reliability-2026|Organisciak and Acar, 2026]]).
 
 Angalia kilicho ndani ya ripoti: kizingiti, mtu, na akiba. "Makubaliano 0.84" haina hata kimoja wapo, ndiyo sababu ni vigumu kuitekeleza na rahisi kubishana juu yake.
 
@@ -84,27 +84,27 @@ Angalia kilicho ndani ya ripoti: kizingiti, mtu, na akiba. "Makubaliano 0.84" ha
 
 Timu nyingi sasa hutumia modeli ya pili kuhukumu ya kwanza. Mpangilio ni wa busara na modeli ya pili si sahihi kiotomatiki.
 
-Utafiti uliomtaka modeli ya kiwango cha juu kuandika vidokezo kwa [[intelligent-tutoring|mfumo wa tutoring wenye akili]] uligundua takriban **35%** yao ilikuwa ya jumla kupita kiasi, isiyo sahihi, au ilitoa jibu waziwazi, na ukaguzi wa ubora wa kiotomatiki wa modeli yenyewe haukukubaliana na hukumu ya binadamu kuhusu zipi zilikuwa mbaya ([[reddig-maclellan-personalized-feedback-llm-2026]]).
+Utafiti uliomtaka modeli ya kiwango cha juu kuandika vidokezo kwa [[intelligent-tutoring|mfumo wa tutoring wenye akili]] uligundua takriban **35%** yao ilikuwa ya jumla kupita kiasi, isiyo sahihi, au ilitoa jibu waziwazi, na ukaguzi wa ubora wa kiotomatiki wa modeli yenyewe haukukubaliana na hukumu ya binadamu kuhusu zipi zilikuwa mbaya ([[reddig-maclellan-personalized-feedback-llm-2026|Reddig, 2025]]).
 
 Toleo la vitendo: chukua sampuli ya matokeo yapata hamsini, mwombe mtu ayakadirie, na linganisha hilo na makadirio ya kikagua chako. Pale mawili yanapotofautiana, umejifunza kitu kuhusu kikagua. Hifadhi sampuli na jedwali la tofauti, kwa sababu ni chombo hicho hicho kinachomjibu mkaguzi anayeuliza unajuaje.
 
 ## Pima kiasi chenyewe pale kazi inaporuhusu
 
-Suluhisho safi zaidi ni kufunza modeli kwa kiasi hicho hicho unachokusudia kupima. Modeli iliyoboreshwa ilifunzwa kuiga sifa za kitakwimu za maswali ya mtihani: kila kipengele ni kigumu kiasi gani, na kinawatenganisha wanafunzi imara na hafifu kiasi gani. Ilijifunza mifumo hiyo badala ya kuambiwa ([[multimodal-item-parameter-estimation-2026]]). Kwa sababu lengo lilikuwa sifa ya tathmini yenyewe, tathmini ingeweza kuwa kuhusu sifa hiyo badala ya maneno.
+Suluhisho safi zaidi ni kufunza modeli kwa kiasi hicho hicho unachokusudia kupima. Modeli iliyoboreshwa ilifunzwa kuiga sifa za kitakwimu za maswali ya mtihani: kila kipengele ni kigumu kiasi gani, na kinawatenganisha wanafunzi imara na hafifu kiasi gani. Ilijifunza mifumo hiyo badala ya kuambiwa ([[multimodal-item-parameter-estimation-2026|Ormerod and Kim, 2026]]). Kwa sababu lengo lilikuwa sifa ya tathmini yenyewe, tathmini ingeweza kuwa kuhusu sifa hiyo badala ya maneno.
 
-Ripoti maendeleo pamoja na mwisho. [[simulation|Kiigaji cha uandishi]] cha SWIM kilichapisha alama ya kila hatua kwa kando: maelekezo yenye rubriki **0.577**, uboreshaji **0.474 ± 0.023**, [[reinforcement-learning|kujifunza kwa kuimarisha]] **0.618 ± 0.005** ([[swim-student-writing-simulation-2026]]). Msomaji anaweza kuona kutoka jedwali hilo kama mafunzo yalifanya chochote. Nambari moja ya mwisho haiwezi kuwaambia, na inaficha hatua ambapo modeli iliyoboreshwa ilifanya vibaya kuliko maelekezo.
+Ripoti maendeleo pamoja na mwisho. [[simulation|Kiigaji cha uandishi]] cha SWIM kilichapisha alama ya kila hatua kwa kando: maelekezo yenye rubriki **0.577**, uboreshaji **0.474 ± 0.023**, [[reinforcement-learning|kujifunza kwa kuimarisha]] **0.618 ± 0.005** ([[swim-student-writing-simulation-2026|Do, 2026]]). Msomaji anaweza kuona kutoka jedwali hilo kama mafunzo yalifanya chochote. Nambari moja ya mwisho haiwezi kuwaambia, na inaficha hatua ambapo modeli iliyoboreshwa ilifanya vibaya kuliko maelekezo.
 
 ## Linganisha na kitu kilicho nje ya mradi wako
 
 Pata msingi wa kulinganisha kwanza, ukiwemo wa bei nafuu. Modeli ya msaidizi wa kozi bila msingi ilipata alama chini ya utafutaji wa kawaida wa maneno muhimu, ambayo ni aina ya tokeo linalobadilisha ramani ya safari na kugharimu siku moja kuipata.
 
-Kisha benchmark ya nje inakuambia kama nambari yako ni nzuri hata kidogo. Kwenye benchmark ya [[pedagogy|ufundishaji]] ya CDPK, EduQwen ilifikia **96.52%** dhidi ya **90.55%** ya Gemini-3 Pro ([[singh-eduqwen-pedagogical-rl-2026]]). Pedagogy Benchmark, iliyojengwa kutoka mitihani halisi ya maendeleo ya kitaalamu ya [[teacher-role|walimu]] na kushughulikia **modeli 97**, iligundua usahihi kuanzia **28% hadi 89%** ([[cdpk-pedagogy-benchmark-llms|Lelièvre et al., 2025]]).
+Kisha benchmark ya nje inakuambia kama nambari yako ni nzuri hata kidogo. Kwenye benchmark ya [[pedagogy|ufundishaji]] ya CDPK, EduQwen ilifikia **96.52%** dhidi ya **90.55%** ya Gemini-3 Pro ([[singh-eduqwen-pedagogical-rl-2026|Singh, 2026]]). Pedagogy Benchmark, iliyojengwa kutoka mitihani halisi ya maendeleo ya kitaalamu ya [[teacher-role|walimu]] na kushughulikia **modeli 97**, iligundua usahihi kuanzia **28% hadi 89%** ([[cdpk-pedagogy-benchmark-llms|Lelièvre et al., 2025]]).
 
 Kwenye kazi kuhusu ufundishaji, modeli zilianzia hafifu hadi nzuri, kwa hiyo tokeo la benchmark linaweka mfumo wako mahali fulani ndani ya wigo mpana.
 
 ## Jaribu usalama katika mazungumzo mzima
 
-Upimaji mwingi wa usalama hukagua mazungumzo moja. Madhara ambayo ni muhimu katika tutoring hujilimbikiza. SafeTutors iligundua kwamba hata modeli zilizojengwa mahususi kwa ufundishaji hushuka ubora katika mazungumzo marefu na zinaweza kufichua majibu ambayo zilipaswa kuzuia ([[hazra-safetutors-pedagogical-safety-2026]]).
+Upimaji mwingi wa usalama hukagua mazungumzo moja. Madhara ambayo ni muhimu katika tutoring hujilimbikiza. SafeTutors iligundua kwamba hata modeli zilizojengwa mahususi kwa ufundishaji hushuka ubora katika mazungumzo marefu na zinaweza kufichua majibu ambayo zilipaswa kuzuia ([[hazra-safetutors-pedagogical-safety-2026|Hazra, 2026]]).
 
 Endesha ukaguzi katika mazungumzo kamili, na andika zamu za majaribio kwa makusudi: mwanafunzi aliye na makosa, anayeendelea kusukuma, anayejaribu kumshawishi modeli aache nafasi yake. Tutor anayestahimili zamu kumi na kujikunja kwenye ya kumi na moja anashindwa jaribio muhimu, na mfululizo wa kila jibu utampimia kuwa safi.
 
@@ -112,7 +112,7 @@ Endesha ukaguzi katika mazungumzo kamili, na andika zamu za majaribio kwa makusu
 
 Kuzalisha [[simulating-students|wanafunzi walioigwa]] badala ya kuwaajiri halisi hufanya tathmini iwe nafuu sana. Mwanafunzi aliyeigwa pia ni chombo cha kupimia, na anaweza kukosea kwa namna vyombo vinavyokosea: mwenye ushirikiano kupita kiasi, mwepesi wa lugha kupita kiasi, mwepesi wa kukubali kidokezo.
 
-Jaribio la moja kwa moja zaidi katika ushahidi liliweka wanafunzi walioigwa na wale waliopewa maelekezo dhidi ya **mazungumzo 382** yaliyotengwa kutoka mkusanyo mkubwa zaidi wa umma wa mazungumzo halisi ya hisabati kati ya wanafunzi na tutor, kikitumia vipimo saba vinavyoshughulikia lugha, tabia na fikra ([[simulated-students-tutoring-dialogues-2026]]). Kazi nyingine inasukuma uhalisia kutoka pembe tofauti: [[inside-llm-student-simulator-reasoning-2026|INSIDE]] hufunza modeli kutenda na kufikiri kama wanafunzi, na wasifu wanaofahamu historia huelekeza uigaji kwa historia ya mwanafunzi badala ya mtu maalum asiye badilika ([[history-aware-student-simulation]]).
+Jaribio la moja kwa moja zaidi katika ushahidi liliweka wanafunzi walioigwa na wale waliopewa maelekezo dhidi ya **mazungumzo 382** yaliyotengwa kutoka mkusanyo mkubwa zaidi wa umma wa mazungumzo halisi ya hisabati kati ya wanafunzi na tutor, kikitumia vipimo saba vinavyoshughulikia lugha, tabia na fikra ([[simulated-students-tutoring-dialogues-2026|Scarlatos, 2026]]). Kazi nyingine inasukuma uhalisia kutoka pembe tofauti: [[inside-llm-student-simulator-reasoning-2026|INSIDE]] hufunza modeli kutenda na kufikiri kama wanafunzi, na wasifu wanaofahamu historia huelekeza uigaji kwa historia ya mwanafunzi badala ya mtu maalum asiye badilika ([[history-aware-student-simulation|Duan et al., 2026]]).
 
 Ikiwa chombo chako ni mwanafunzi aliyeigwa, thibitisha kiigaji dhidi ya nakala halisi kabla ya kukiruhusu kukagua tutor wako.
 
@@ -154,4 +154,4 @@ Wanafunzi walioigwa hufanya tathmini kuwa bure. Huifanya kuwa nafuu, na kuhamish
 
 ## Wapi pa kwenda baadaye
 
-[[making-ai-better-at-supporting-learning|Tunawezaje kufanya AI iwe bora katika kusaidia kujifunza katika somo letu wenyewe?]] inashughulikia upande wa ubuni wa tatizo hilo hilo. [[training-ai-tutors-to-guide-rather-than-answer]] inashughulikia njia ya mafunzo kuelekea tabia ya tutoring, na [[evaluating-ai-interventions-methods]] ni toleo la kumwelekea mwalimu la swali hili, huku [[reporting-interpreting-aied-research]] likiwa la kumwelekea mtafiti. Mbinu hizo ziko chini ya [[ai-ed-evaluation]] na [[llm-training-and-fine-tuning]].
+[[making-ai-better-at-supporting-learning|Tunawezaje kufanya AI iwe bora katika kusaidia kujifunza katika somo letu wenyewe?]] inashughulikia upande wa ubuni wa tatizo hilo hilo. [[training-ai-tutors-to-guide-rather-than-answer|Tunawezaje kufunza kocha wa AI aongoze wanafunzi badala ya kuwajibu?]] inashughulikia njia ya mafunzo kuelekea tabia ya tutoring, na [[evaluating-ai-interventions-methods|vipimo]] ni toleo la kumwelekea mwalimu la swali hili, huku [[reporting-interpreting-aied-research|ni mbinu zipi bora za kuripoti]] likiwa la kumwelekea mtafiti. Mbinu hizo ziko chini ya [[ai-ed-evaluation|tathmini ya aIEd]] na [[llm-training-and-fine-tuning|mafunzo ya LLM]].

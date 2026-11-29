@@ -57,7 +57,7 @@ La base di evidenze, sintetizzata nella revisione [[stanford-evidence-base-ai-k1
 | Studio | Contesto | Effetto immediato | Effetto di transfer | Meccanismo |
 |---|---|---|---|---|
 | Bastani et al. (2025) | Matematica delle superiori | Voti più alti nella pratica | **~17% peggio** negli esami finali a libro chiuso | Il chatbot di uso generale faceva il lavoro |
-| Chen et al. (2025) | Compiti di programmazione | Punteggi più alti nei compiti | **Nessun miglioramento** negli esami senza assistenza | Il [[llm]]-Tutor risolveva i problemi al posto degli studenti |
+| Chen et al. (2025) | Compiti di programmazione | Punteggi più alti nei compiti | **Nessun miglioramento** negli esami senza assistenza | Il [[llm|grandi modelli di linguaggio]]-Tutor risolveva i problemi al posto degli studenti |
 | Lehmann et al. (2025) | Programmazione | Più argomenti coperti | **Danneggiata la comprensione**; divari ampliati | IA generale per studenti con basi deboli |
 | Stadler et al. (2024) | Ricerca accademica | Completamento più rapido del compito | **Ragionamento di qualità inferiore** vs. ricerca | [[student-engagement|Coinvolgimento]] cognitivo ridotto |
 | Kosmyna et al. (2025) | Scrittura di saggi | Qualità del saggio più alta | **L'83% non è riuscito a ricordare** le proprie citazioni | Paternità esternalizzata |
@@ -106,7 +106,7 @@ Il problema della scala temporale ha ora una formalizzazione. [[cognitive-washou
 
 ### Collegamenti ai concetti correlati
 
-Il transfer dell'apprendimento si collega alla [[metacognition|metacognizione]] (auto-monitoraggio della comprensione), alla Teoria del Carico Cognitivo (carico pertinente vs. estraneo), alle [[desirable-difficulties|difficoltà desiderabili]] (lotta produttiva), allo [[scaffolding|scaffolding]] (dissolvenza del supporto), al [[cognitive-offloading|sovra-affidamento]] (dipendenza dallo strumento), e all'[[sociocultural-learning|apprendimento socioculturale]] (l'IA di uso generale opera al di fuori della ZPD completando il lavoro al posto degli studenti). È il ponte tra performance assistita e apprendimento genuino — la distinzione tra [[stanford-evidence-base-ai-k12-2026]] e la questione centrale per l'efficacia del [[intelligent-tutoring|tutoring con IA]].
+Il transfer dell'apprendimento si collega alla [[metacognition|metacognizione]] (auto-monitoraggio della comprensione), alla Teoria del Carico Cognitivo (carico pertinente vs. estraneo), alle [[desirable-difficulties|difficoltà desiderabili]] (lotta produttiva), allo [[scaffolding|scaffolding]] (dissolvenza del supporto), al [[cognitive-offloading|sovra-affidamento]] (dipendenza dallo strumento), e all'[[sociocultural-learning|apprendimento socioculturale]] (l'IA di uso generale opera al di fuori della ZPD completando il lavoro al posto degli studenti). È il ponte tra performance assistita e apprendimento genuino — la distinzione tra [[stanford-evidence-base-ai-k12-2026|Walker (2026)]] e la questione centrale per l'efficacia del [[intelligent-tutoring|tutoring con IA]].
 
 ## Idee sbagliate comuni
 

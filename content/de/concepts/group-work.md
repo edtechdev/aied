@@ -7,7 +7,7 @@ foundations: [academic-integrity, agency]
 pedagogy: [collaborative-learning]
 technology: [generative-ai]
 assessment: [assessment, authentic-assessment, peer-assessment]
-connected_faqs: [group-work-ai]
+connected_faqs: [ai-help-hurt-collaborative-learning, group-work-ai]
 audience: [instructors, learners]
 level: [higher ed]
 confidence: high
@@ -30,7 +30,7 @@ connected_articles: [nixon-social-cost-ai-teammate-2026, chen-zou-genai-group-as
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
-> **Gruppenarbeit** — Lernen und benotete Arbeit, die von einem Team statt von einer Einzelperson erzeugt wird, genutzt, um Zusammenarbeit, Kommunikation und geteilte Verantwortung zu entwickeln, während sie zugleich ein Ergebnis und oft eine Note für jedes Mitglied erzeugt. Sie sitzt dort, wo [[assessment|Assessmentdesign]] und [[collaborative-learning|kollaboratives Lernen]] sich treffen, und sie erbt die Spannungen beider: Trittbrettfahren und soziales Faulenzen, ungleiche Beiträge, Konfliktvermeidung und die Schwierigkeit, ein kollektives Produkt individuellem Lernen zuzuschreiben. [[generative-ai|Generative KI]] verschärft diese, weil Teams nun aushandeln müssen, wessen und welche Art von KI-[[student-engagement|Engagement]] als akzeptabel gilt — eine Aushandlung, die [[agency]]-[[research-methods-aied|Forschung]] zeigt, dass sie sich innerhalb einer einzigen Kohorte in entgegengesetzte Richtungen auflösen kann, und die [[agentic-ai|KI-Agenten]], die der Gruppe beitreten, selbst umformen können.
+> **Gruppenarbeit** — Lernen und benotete Arbeit, die von einem Team statt von einer Einzelperson erzeugt wird, genutzt, um Zusammenarbeit, Kommunikation und geteilte Verantwortung zu entwickeln, während sie zugleich ein Ergebnis und oft eine Note für jedes Mitglied erzeugt. Sie sitzt dort, wo [[assessment|Assessmentdesign]] und [[collaborative-learning|kollaboratives Lernen]] sich treffen, und sie erbt die Spannungen beider: Trittbrettfahren und soziales Faulenzen, ungleiche Beiträge, Konfliktvermeidung und die Schwierigkeit, ein kollektives Produkt individuellem Lernen zuzuschreiben. [[generative-ai|Generative KI]] verschärft diese, weil Teams nun aushandeln müssen, wessen und welche Art von KI-[[student-engagement|Engagement]] als akzeptabel gilt — eine Aushandlung, die [[agency|Handlungsfähigkeit der Lernenden]]-[[research-methods-aied|Forschung]] zeigt, dass sie sich innerhalb einer einzigen Kohorte in entgegengesetzte Richtungen auflösen kann, und die [[agentic-ai|KI-Agenten]], die der Gruppe beitreten, selbst umformen können.
 
 ## Fragen zum Nachdenken
 

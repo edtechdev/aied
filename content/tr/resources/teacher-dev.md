@@ -40,7 +40,7 @@ Darlık değerin kendisidir. Bir öğrencinin sınıfı karşısına aldığı b
 
 ## Neler yapılabilir
 
-Galeriyi derse göre ya da bir uygulamanın öğrenciye mi öğretmene mi dönük olduğuna göre filtreleyin, sonra doğrudan tarayıcıdan kullanın. Buradaki hiçbir şey benimsenecek bir platform değildir: her uygulama sınıfta yinelenen tek bir ana hitap eder, bu nedenle öğretmen uygun olanı alır ve [[accessibility]] çalışması bir ayarlar paneli olarak değil sakin görseller, büyük hedefler ve yazdırılabilir çıktılar olarak görünür.
+Galeriyi derse göre ya da bir uygulamanın öğrenciye mi öğretmene mi dönük olduğuna göre filtreleyin, sonra doğrudan tarayıcıdan kullanın. Buradaki hiçbir şey benimsenecek bir platform değildir: her uygulama sınıfta yinelenen tek bir ana hitap eder, bu nedenle öğretmen uygun olanı alır ve [[accessibility|erişilebilirlik]] çalışması bir ayarlar paneli olarak değil sakin görseller, büyük hedefler ve yazdırılabilir çıktılar olarak görünür.
 
 ## Kimler için
 

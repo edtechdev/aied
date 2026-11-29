@@ -21,7 +21,8 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [differential-effects-across-learner-groups, remote-proctoring, equity-in-ai-education, ai-literacy, ethics, bias-mitigation, ai-education, higher-ed, student-experience, parents-and-families]
-connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-nigerian-higher-education-2026, ai-divide-ses-personality-primary-education-2026, ai-science-chemistry-education-systematic-review-2025, amol-ai-egovernance-digital-inclusion-2026, arc-hubs-k12-ai-robotics-rural-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, bilingual-llm-lecture-companion-srl-2026, caee-digital-twins-stem-education-systematic-review-2026, llmersion-local-first-language-learning-2026, lodge-loble-cognitive-offloading-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, multilingual-adaptive-learning-nigeria-2026, oecd-digital-education-outlook-2026, prompt-privilege-equitable-ai-access-2026, raut-ai-rural-education-india-2026, rodrigues-aied-unplugged-numeracy-2026, school-ai-education-readiness-gaps-agency-2026, sec-ai-literacy-narrative-review-2026, structural-silence-underrepresented-language-ai-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, unesco-ai-guidelines-chemical-education-2026, watanabe-genai-education-gap-europe-2026]
+connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-nigerian-higher-education-2026, ai-divide-ses-personality-primary-education-2026, ai-science-chemistry-education-systematic-review-2025, amol-ai-egovernance-digital-inclusion-2026, arc-hubs-k12-ai-robotics-rural-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, bilingual-llm-lecture-companion-srl-2026, caee-digital-twins-stem-education-systematic-review-2026, llmersion-local-first-language-learning-2026, lodge-loble-cognitive-offloading-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, multilingual-adaptive-learning-nigeria-2026, oecd-digital-education-outlook-2026, prompt-privilege-equitable-ai-access-2026, raut-ai-rural-education-india-2026, rodrigues-aied-unplugged-numeracy-2026, school-ai-education-readiness-gaps-agency-2026, sec-ai-literacy-narrative-review-2026, structural-silence-underrepresented-language-ai-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, unesco-ai-guidelines-chemical-education-2026, watanabe-genai-education-gap-europe-2026, ma-ai-medical-education-lmic-2026, kreutz-media-repertoires-2026]
+connected_resources: [public-ai-libraries]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -32,7 +33,7 @@ connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-
 
 - 디지털 격차는 흔히 접근, 능력, 그리고 실제로 혜택을 받는 사람이라는 세 수준으로 설명됩니다. 사람들이 '디지털 격차를 좁힌다'고 말할 때 대체로 어느 수준을 떠올린다고 보시며, 왜 그것만으로는 불완전할 수 있을까요?
 - 모든 학생에게 기기와 인터넷 접근을 제공한다고 해서 그들이 AI를 효과적이거나 비판적으로 사용할 수 있게 되는 것은 아닙니다. 접근할 수 있는 것과 혜택을 누릴 수 있는 것을 가르는 것은 무엇일까요?
-- AI는 불평등에 새로운 층위를 더합니다. 알고리즘 편향은 소수화된 [[learners]]에게 불균형적으로 해를 끼칠 수 있고, AI 리터러시 자체가 이 기술이 간극을 넓힐지 좁힐지를 결정합니다. 이것이 이전 기술들의 격차와 다른 점은 무엇일까요?
+- AI는 불평등에 새로운 층위를 더합니다. 알고리즘 편향은 소수화된 [[learners|학습자]]에게 불균형적으로 해를 끼칠 수 있고, AI 리터러시 자체가 이 기술이 간극을 넓힐지 좁힐지를 결정합니다. 이것이 이전 기술들의 격차와 다른 점은 무엇일까요?
 - 이 격차는 AI 시스템에 어떤 공동체, 언어, 관점이 반영되고 또 그에 의해 서비스되는지로까지 이어집니다. 대표성은 그 자체로 어떻게 접근의 한 형태이거나 배제의 한 형태가 될까요?
 - 이 격차를 좁히는 것이 '정의와 참여의 문제'라면, 그 책임은 누구에게 있는 것일까요? 플랫폼, 학교, 정부, 아니면 이 모두이며, AI의 혜택이 공정하게 분배되는 것은 실제로 어떤 모습일까요?
 
@@ -49,7 +50,7 @@ connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-
 - **책임 있는 사용과 [[prompt-engineering|프롬프트]] 리터러시:** [[aaai2026-prompting-literacy-k12|K-12 프롬프트 리터러시 연구]]는 학생들이 AI [[conversational-ai|챗봇]]을 책임 있게 사용하는 능력을 [[teacher-role|가르침]]으로써 제2수준 격차에 대응합니다. 이는 접근만으로는 [[ai-literacy|AI를 잘 쓰는 것]]이 저절로 주어지지 않는다는 인식에 따른 것입니다.
 - **표현 능력은 그 자체로 하나의 제2수준 격차입니다.** MedQA에서 정확도는 프롬프트의 정교함에 따라 올랐으며(리터러시가 낮은 문장으로는 82.4%, 전문가 수준의 표현으로는 83.4%), 요청을 동등하지만 더 분명한 문장으로 고쳐 쓰는 Prompt Equity Transformer가 이 간극을 메워, 효과적인 프롬프트 작성의 부담을 학습자에게서 시스템으로 옮겼습니다([[prompt-privilege-equitable-ai-access-2026|Jin et al. (2026)]]).
 - **대표성과 구조적 침묵:** [[structural-silence-underrepresented-language-ai-2026|소수 대표 언어에 관한 연구]]는 디지털 격차가 AI 시스템에 어떤 공동체, 언어, 관점이 반영되고 서비스되는지, 즉 불평등의 문화적·인식론적 차원으로까지 이어짐을 보여 줍니다.
-- **코드 전환은 그 자체로 하나의 배제입니다.** 대부분의 [[llm]] 강의 도구는 단일 언어(영어) 오디오와 안정적인 인터넷을 전제로 하여, 영어와 가정 언어가 섞인 교실을 배제합니다. 인도의 UDISE+ 데이터는 학교 인터넷 접근률이 약 54%이며 도시-농촌 간 격차가 24포인트에 이르는 것으로 나타났으며, 온디바이스 전사와 로컬 우선 저장을 쓰는 이중언어 도구가 이에 대응합니다([[bilingual-llm-lecture-companion-srl-2026|Malhotra, 2026]]).
+- **코드 전환은 그 자체로 하나의 배제입니다.** 대부분의 [[llm|대규모 언어 모델]] 강의 도구는 단일 언어(영어) 오디오와 안정적인 인터넷을 전제로 하여, 영어와 가정 언어가 섞인 교실을 배제합니다. 인도의 UDISE+ 데이터는 학교 인터넷 접근률이 약 54%이며 도시-농촌 간 격차가 24포인트에 이르는 것으로 나타났으며, 온디바이스 전사와 로컬 우선 저장을 쓰는 이중언어 도구가 이에 대응합니다([[bilingual-llm-lecture-companion-srl-2026|Malhotra, 2026]]).
 
 - **공공 디지털 서비스는 격차를 재생산합니다.** 케냐의 eCitizen 전자정부 플랫폼은 주로 영어이고 스와힐리어가 제한적이며 텍스트 전용 인터페이스여서, 낮은 문해력, 시각 장애, 농촌 청년을 배제합니다. 네 개의 생계 플랫폼(Ajira Digital, KRA iTax, HELB, YEDF)에 걸친 인터뷰와 11명 라운드테이블은 언어 기술과 WCAG 2.1에 기반한 설계를 포용의 지렛대로 지목합니다([[amol-ai-egovernance-digital-inclusion-2026|Amol & Wanzare (2026)]]).
 
@@ -82,7 +83,7 @@ AI는 기술이 지니는 형평성 함의에 새로운 층위를 더합니다. 
 
 ## 관련 개념들과의 연결
 
-디지털 격차는 [[equity-in-ai-education]] 연구의 핵심 관심사로, 구조적 장벽에 대응하는 중심 메커니즘으로 자리한 [[ai-literacy]]와, 또 알고리즘 편향이 소수 집단에 불균형적으로 영향을 미치는 까닭에 [[ethics]] 및 [[bias-mitigation]]과 밀접하게 연결됩니다. 이는 접근과 역량 격차가 드러나는 장소인 [[ai-education]] 및 [[higher-ed]]와 이어지고, AI로 형성된 학습에 누가 의미 있게 참여할 수 있는지를 규정하는 [[student-experience]]와도 관련됩니다.
+디지털 격차는 [[equity-in-ai-education|형평성]] 연구의 핵심 관심사로, 구조적 장벽에 대응하는 중심 메커니즘으로 자리한 [[ai-literacy|AI 리터러시]]와, 또 알고리즘 편향이 소수 집단에 불균형적으로 영향을 미치는 까닭에 [[ethics|윤리]] 및 [[bias-mitigation|편향 완화]]과 밀접하게 연결됩니다. 이는 접근과 역량 격차가 드러나는 장소인 [[ai-education|교육에서의 인공지능]] 및 [[higher-ed|고등 교육]]와 이어지고, AI로 형성된 학습에 누가 의미 있게 참여할 수 있는지를 규정하는 [[student-experience|학생 경험]]와도 관련됩니다.
 
 ## 실천을 위한 함의
 

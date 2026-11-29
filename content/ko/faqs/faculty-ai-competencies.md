@@ -1,15 +1,16 @@
 ---
 title: "교수진은 AI와 관련하여 어떤 역량을 갖춰야 합니까?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-11-15T15:43:03-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 connected_faqs: [faculty-development-ai, ai-save-instructor-time, top-10-findings-ai-education-instructors]
+connected_podcasts: [orchestrators-not-sages]
 weight: 70
 foundations: [ai-literacy, educational-development, teacher-role, teacher-ai-competency]
 audience: [faculty developers, instructors]
 level: [adult learning]
 translation_of: faqs/faculty-ai-competencies
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-28T19:00:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -64,7 +65,7 @@ ai_assist:
 
 교사의 [[agentic-ai|다중 에이전트]] 워크플로 연구는 묻지 말고 시험해야 하는 두 번째 이유를 더합니다. 시스템 사고, 교수 신념, [[self-efficacy|자기효능감]]이 AI 통합에서 상호작용하므로, 같은 세션이 같은 전공 배경을 가진 두 교수진에게 다르게 도착합니다. 이는 차별화된 프로그램 설계를 지지하고, 대부분의 기관이 운영하는 만능 도구 워크숍에 반대합니다.
 
-수행 평가의 값싼 판본은 도구가 아니라 과제입니다. 참가자 각자에게 과제 하나를 가져오게 하고, 세션 중에 그 과제를 모형과 함께 수정하게 하고, 그다음 동료에게 그 수정을 변호하게 하십시오. 무엇이 바뀌었는지, 이제 무엇을 평가하는지, 학생이 더 이상 무엇으로 채점받을 수 없는지. 20분이 걸리고, 하루 끝의 어떤 평정 척도보다 많은 것을 알려 줍니다.
+수행 평가의 값싼 판본은 도구가 아니라 과제입니다. 참가자 각자에게 과제 하나를 가져오게 하고, 세션 중에 그 과제를 모형과 함께 수정하게 하고, 그다음 동료에게 그 수정을 변호하게 하십시오. 무엇이 바뀌었는지, 이제 무엇을 평가하는지, 학생이 더 이상 무엇으로 채점받을 수 없는지. 20분이 걸리고, 하루 끝의 어떤 평정 척도보다 많은 것을 알려 줍니다. 비교 변형은 같은 것을 더 날카로운 대비로 시험합니다. 참가자에게 수업을 계획하게 하고, 모형이 같은 수업의 초안을 쓰게 한 다음, 무엇을 유지하고 바꾸고 거부했는지 설명하게 하십시오. [[yip-preservice-lesson-planning-genai-judgement-2026|Yip과 동료들(2027)]]은 그 절차를 예비 교사 18명과 수행하여 세 가지 안정된 패턴, 즉 교사 중심 전통주의자, 선택적 협력자, 부상하는 전략가를 발견했으며, 이는 프롬프트 유창성이 아니라 이전 경험과 수업의 책임이 누구에게 있는지에 대한 신념을 따랐습니다. 이것을 도입하려면 두 가지 한계가 중요합니다. 과제는 평가적 추론의 증거를 만들어 내지만 그것을 판단할 공유 기준이 없고, 연구 면접 프로토콜이지 검증된 도구가 아닙니다.
 
 ## 약점은 통합일 것이라고 예상하십시오
 
@@ -136,4 +137,4 @@ ai_assist:
 
 ## 다음으로 갈 곳
 
-학생 대상 대응편은 [[incorporating-ai-literacy]]이고, [[ai-literacy-evidence]]는 그 리터러시 증거 기반이 얼마나 강한지를 다룹니다. 연구의 교수자 대상 요약은 [[top-10-findings-ai-education-instructors]]를 보십시오. [[teacher-ai-competency|교사 AI 역량]]과 [[educational-development|교수 개발]]이 프레임워크 자료를 담고 있고, [[course-ai-policy]]는 이 개발 작업이 결국 대부분 산출하는 문서입니다.
+학생 대상 대응편은 [[incorporating-ai-literacy|제 강의에 AI 리터러시를 어떻게 통합해야 할까요?]]이고, [[ai-literacy-evidence|고등교육에서 AI 리터러시 중재의 증거는 무엇인가?]]는 그 리터러시 증거 기반이 얼마나 강한지를 다룹니다. 연구의 교수자 대상 요약은 [[top-10-findings-ai-education-instructors|교수자가 알아야 할 AI 교육 연구의 핵심 발견 10가지는 무엇인가요?]]를 보십시오. [[teacher-ai-competency|교사 AI 역량]]과 [[educational-development|교수 개발]]이 프레임워크 자료를 담고 있고, [[course-ai-policy|강좌 AI 정책을 어떻게 작성하고 학생들에게 어떻게 전달합니까?]]는 이 개발 작업이 결국 대부분 산출하는 문서입니다.

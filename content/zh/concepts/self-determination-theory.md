@@ -22,7 +22,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [motivation, student-experience, affective-computing, affective-tutoring, self-regulated-learning, teacher-ai-competency, educational-development, professional-training, cognitive-offloading, student-engagement, ai-education, learning-theories]
-connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, tts-dialogue-lessons-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026]
+connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, tts-dialogue-lessons-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -46,7 +46,7 @@ SDT 在教育中的 AI [[research-methods-aied|研究]] 中日益被用作一面
 
 **基于 SDT 的教师专业发展** 把该理论的需求支持原则应用于为教育者迎接 AI 做准备。**[[teacher-education-ai-literacy-sdt-2026|Chiu 等人]]** 研究了 382 名 [[k-12|中学]] 教师，发现以 SDT 为基础的需求支持型专业发展能增强教师的 [[ai-literacy|AI 素养]]，并培育在线专业学习社群中持续的行为投入。[[qualitative-research|质性]] 分析识别出九项支持自主、胜任与关联的设计策略——弥合了孤立专业发展与专业学习社群之间的差距。
 
-**AI 中介学习投入中的 SDT** 考察 [[generative-ai|生成式 AI]] 工具如何塑造学生动机。**[[students-engagement-with-generative-ai-in-academic-learning-a-self-determination|Isaeva 等人]]** 把 SDT 与 [[network-analysis|认知网络分析]] 结合，研究学生在学业学习中对生成式 AI 的投入。**[[ai-availability-student-motivation]]** 探索 AI 的可得性如何影响学生动机与坚持，关联到关于动机侵蚀的 [[cognitive-offloading|过度依赖]] 关切。**[[liang-ai-learning-motivation-sdt-2026|Liang 等人（2026）]]** 以对 **2,086 名中学生** 的潜类别转变分析（latent transition analysis）把 SDT 扩展到 AI 学习，跟踪他们在为期一年的 AI [[curriculum-design|课程]] 中的动机，识别出 **三种动机画像（脱嵌、发展中、自我决定）**，它们在时间上稳定，并显示多数学生维持或向更高画像前进。关键地，达到或留在自我决定画像的学生显示出**最大的 [[ai-literacy|AI 素养]] 增益**——这是直接的纵向证据，表明满足自主、胜任与关联预测更好的 AI 学习结果，且动机是一种发展的（而非固定的）学习者属性。
+**AI 中介学习投入中的 SDT** 考察 [[generative-ai|生成式 AI]] 工具如何塑造学生动机。**[[students-engagement-with-generative-ai-in-academic-learning-a-self-determination|Isaeva 等人]]** 把 SDT 与 [[network-analysis|认知网络分析]] 结合，研究学生在学业学习中对生成式 AI 的投入。**[[ai-availability-student-motivation|Tran et al. (2026)]]** 探索 AI 的可得性如何影响学生动机与坚持，关联到关于动机侵蚀的 [[cognitive-offloading|过度依赖]] 关切。**[[liang-ai-learning-motivation-sdt-2026|Liang 等人（2026）]]** 以对 **2,086 名中学生** 的潜类别转变分析（latent transition analysis）把 SDT 扩展到 AI 学习，跟踪他们在为期一年的 AI [[curriculum-design|课程]] 中的动机，识别出 **三种动机画像（脱嵌、发展中、自我决定）**，它们在时间上稳定，并显示多数学生维持或向更高画像前进。关键地，达到或留在自我决定画像的学生显示出**最大的 [[ai-literacy|AI 素养]] 增益**——这是直接的纵向证据，表明满足自主、胜任与关联预测更好的 AI 学习结果，且动机是一种发展的（而非固定的）学习者属性。
 
 一个对照的课堂结果显示，这些需求并不一起移动：在 2,464 名初中生中，ChatGPT 支持的能力本位学习提高了自主支持与胜任满足，却产出了更大份额的低质量动机画像，而关联满足弱于非 AI 的能力本位学习（[[student-motivation-need-satisfaction-genai-sdt-2026|Schweder, Hagenauer 与 Raufelder（2026）]]）。
 
@@ -66,11 +66,11 @@ SDT 在教育中的 AI [[research-methods-aied|研究]] 中日益被用作一面
 
 一个共同行动者（co-agency）框架为 SDT 在 AI 中介教育中的适用边界划界：它改变了自主、胜任与关联得以产生的条件，却把[[equity-in-ai-education|权力平等]]、数据所有权与问责留给未处理的状态，这就是为什么其作者把人类认识论问责设为理论之外的一个不可妥协的条件（[[reclaiming-epistemic-agency-co-agency-2026|Poudyal（2026）]]）。
 
-**自主支持作为儿童 GenAI 使用的框架。** [[family-school-autonomy-support-genai-2026|Fan, Li 与 Zhang（2026）]] 把负责任使用的问题从限制重新安置到需求支持上，主张要紧的区别在于孩子周围的成人是支持自主还是控制它，并在 SDT 语汇内区分依赖型与自主型的 [[cognitive-offloading]]：依赖型卸载转移 [[agency|能动性]] 并降低内在动机，自主型卸载则提供[[scaffolding|脚手架]]而学习者保留认识论上的控制。该综述有两个特征与 SDT 的应用直接相关：它坚持自主支持不是纵容，并把当前指导所假定的家校协同当作一个未经检验的假设，把加性、协同与补偿三种版本形式化，只有一项对照家庭单独、学校单独、协同与常规实践指导的析因试验才能区分。
+**自主支持作为儿童 GenAI 使用的框架。** [[family-school-autonomy-support-genai-2026|Fan, Li 与 Zhang（2026）]] 把负责任使用的问题从限制重新安置到需求支持上，主张要紧的区别在于孩子周围的成人是支持自主还是控制它，并在 SDT 语汇内区分依赖型与自主型的 [[cognitive-offloading|认知外包]]：依赖型卸载转移 [[agency|能动性]] 并降低内在动机，自主型卸载则提供[[scaffolding|脚手架]]而学习者保留认识论上的控制。该综述有两个特征与 SDT 的应用直接相关：它坚持自主支持不是纵容，并把当前指导所假定的家校协同当作一个未经检验的假设，把加性、协同与补偿三种版本形式化，只有一项对照家庭单独、学校单独、协同与常规实践指导的析因试验才能区分。
 
 ## 与相关概念的关联
 
-SDT 直接与 [[motivation]] 相连（作为其母构念），与 [[affective-computing]] 和 [[affective-tutoring]] 相连（面向情感感知的 AI 设计），并与 [[student-experience]] 相连（学习者如何体验 AI 中介的环境）。该理论对自主的强调关联到 [[self-regulated-learning]]，而其胜任维度关联到 [[self-efficacy-tutoring-learning]] 与 [[teacher-ai-competency]]。SDT 与 [[professional-training]] 和 [[educational-development]] 格外相关，因为需求支持型设计是一条可迁移的原则，用于为教育者使用 AI 做准备。
+SDT 直接与 [[motivation|动机]] 相连（作为其母构念），与 [[affective-computing|情感计算]] 和 [[affective-tutoring|情感辅导]] 相连（面向情感感知的 AI 设计），并与 [[student-experience|学生体验]] 相连（学习者如何体验 AI 中介的环境）。该理论对自主的强调关联到 [[self-regulated-learning|自我调节学习]]，而其胜任维度关联到 [[self-efficacy-tutoring-learning|Cen et al. (2026)]] 与 [[teacher-ai-competency|教师 AI 素养]]。SDT 与 [[professional-training|职场学习]] 和 [[educational-development|教育发展]] 格外相关，因为需求支持型设计是一条可迁移的原则，用于为教育者使用 AI 做准备。
 
 **三种需要并未被生成式 AI 研究均匀地触及。** [[pan-generative-ai-student-motivation-sdt-review-2026|Pan、Abuhassna 与 Jiang（2026）]] 把 39 项研究对照一套包含 20 项活动的分类法编码，发现只出现了 14 项活动，其中胜任相关类型有七种，自主五种，关联两种。有六项活动在每项研究中都缺席，且多数要求学生评判或挑战工具：设计有挑战性的问题、预判工具的输出、给这些输出评分并与它辩论。关联是文献检验得最少的那种需要。
 

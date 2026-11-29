@@ -47,4 +47,4 @@ Työkalupakki on tutkimusprototyyppi, ei LMS-integraatio tai isännöity tutoroi
 
 ## Liittyvät käsitteet
 
-[[intelligent-tutoring]], [[llm]], [[agentic-ai]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]
+[[intelligent-tutoring]], [[llm]], [[agentic-ai|agenttinen tekoäly]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]

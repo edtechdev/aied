@@ -27,11 +27,11 @@ connected_concepts: [automated-assessment, assessment-validity, benchmark]
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-GradeBench, [[automated-assessment|otomatik değerlendirme]] hakkında dar ama yararlı bir soru sorar: bir öğrencinin el yazısı yanıtı, öğretim elemanının rubriği, bir referans çözüm ve öğretim elemanının fiilen seçtiği rubrik maddeleri verildiğinde, öncü bir model aynı maddeleri seçer mi? Altın etiketler, sınavlardan ve kısa sınavlardan gerçek öğretim elemanı ve asistan (TA) rubrik seçimleridir; yeniden puanlanmış model çıktıları değildir.
+GradeBench, [[automated-assessment|otomatik değerlendirme]] hakkında dar ama yararlı bir soru sorar: bir öğrencinin el yazısı yanıtı, öğretim elemanının [[rubrics|rubriği]], bir referans çözüm ve öğretim elemanının fiilen seçtiği rubrik maddeleri verildiğinde, öncü bir model aynı maddeleri seçer mi? Altın etiketler, sınavlardan ve kısa sınavlardan gerçek öğretim elemanı ve asistan (TA) rubrik seçimleridir; yeniden puanlanmış model çıktıları değildir.
 
 ## Bu kaynakla neler yapılabilir
 
-Herhangi bir puanlama satıcısının doğruluk iddiasına güvenmeden önce liderlik tablosunu okuyun ve liderlik tablosuna güvenmeden önce görev yapısını okuyun. [[benchmark]], ondan fazla kurumda 45 [[higher-ed|üniversite]] dersine yayılmış 125 sorudan alınan 464 görevi içerir; bir profesörün veya asistanın satır satır incelediği serbest yanıtlı sınav ve kısa sınav maddeleriyle sınırlıdır ve kısmi puana ağırlık verir — tam puan ve sıfır puan görevlerinin her biri %5 ile sınırlandırılmıştır, çünkü modeller bunları kolay bulur.
+Herhangi bir puanlama satıcısının doğruluk iddiasına güvenmeden önce liderlik tablosunu okuyun ve liderlik tablosuna güvenmeden önce görev yapısını okuyun. [[benchmark|Karşılaştırma testi]], ondan fazla kurumda 45 [[higher-ed|üniversite]] dersine yayılmış 125 sorudan alınan 464 görevi içerir; bir profesörün veya asistanın satır satır incelediği serbest yanıtlı sınav ve kısa sınav maddeleriyle sınırlıdır ve kısmi puana ağırlık verir — tam puan ve sıfır puan görevlerinin her biri %5 ile sınırlandırılmıştır, çünkü modeller bunları kolay bulur.
 
 Mevcut liderlik tablosu, insan uyumunun çok altında bir üst sınıra ulaşır: en iyi model %57.3 tam rubrik eşleşmesine ulaşır ve site, doğruluğu 1,000 yanıt başına maliyete karşı çizer; burada 0.8 puan geride olan bir model yaklaşık yedide biri kadar maliyetlidir. Bu maliyet ekseni, pratikte yararlı olan kısımdır, çünkü puanlama bir hacim işidir.
 

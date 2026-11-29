@@ -51,7 +51,7 @@ O dano antecipado está ele mesmo documentado: em dados de survey e de grupo foc
 
 ## A lacuna entre desempenho e aprendizagem
 
-O conceito central, articulado em [[genai-performance-vs-learning]], é que a IA generativa eleva facilmente o **desempenho** — eficiência imediata e qualidade do produto — ao mesmo tempo que frequentemente contorna o processamento cognitivo e [[metacognition|metacognitivo]] profundo exigido pela **aprendizagem**. Uma ferramenta que otimiza o desempenho pode, portanto, minar a aprendizagem. A lacuna agora está demonstrada causalmente em escala de campo: um [[rct|ensaio controlado randomizado]] constatou que a assistência de IA desprotegida elevou o desempenho na prática, mas reduziu as notas posteriores, sem assistência.
+O conceito central, articulado em [[genai-performance-vs-learning|Yan (2025)]], é que a IA generativa eleva facilmente o **desempenho** — eficiência imediata e qualidade do produto — ao mesmo tempo que frequentemente contorna o processamento cognitivo e [[metacognition|metacognitivo]] profundo exigido pela **aprendizagem**. Uma ferramenta que otimiza o desempenho pode, portanto, minar a aprendizagem. A lacuna agora está demonstrada causalmente em escala de campo: um [[rct|ensaio controlado randomizado]] constatou que a assistência de IA desprotegida elevou o desempenho na prática, mas reduziu as notas posteriores, sem assistência.
 
 ## Mecanismos do dano
 
@@ -79,7 +79,7 @@ A nuance prática mais importante é que o dano é **seletivo por tipo de avalia
 
 ## Implicações e saídas
 
-- **[[guardrails|Salvaguardas]] em vez de acesso bruto:** o [[prompt-engineering|prompting]] de "dica, não resposta" e o [[scaffolding|andaimento]] de autoria do professor neutralizam o efeito muleta (veja [[generative-ai-guardrails-harm-learning]]).
+- **[[guardrails|Salvaguardas]] em vez de acesso bruto:** o [[prompt-engineering|prompting]] de "dica, não resposta" e o [[scaffolding|andaimento]] de autoria do professor neutralizam o efeito muleta (veja [[generative-ai-guardrails-harm-learning|Bastani (2025)]]).
 - **[[assessment|Desenho de avaliação]]:** são necessárias avaliações resistentes à IA e supervisionadas/sem assistência para expor — e desestimular — o uso indevido.
 - **Letramento e metacognição:** treinamento em [[ai-literacy|letramento em IA]] e [[self-regulated-learning|aprendizagem autorregulada]] que ajude os estudantes a reconhecer padrões de dependência e o custo de contornar o próprio trabalho cognitivo.
 

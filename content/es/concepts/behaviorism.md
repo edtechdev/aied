@@ -80,7 +80,7 @@ El conductismo también aparece en cómo quien aprende se encuentra con la IA co
 1. **Ajustar la mecánica a los objetivos.** Los diseños conductistas de práctica y retroalimentación encajan con la fluidez procedimental y los resultados observables; por sí solos, encajan mal con objetivos de aprendizaje conceptual, transferible o agéntico.
 2. **Vigilar la brecha entre teoría y práctica.** Quien investiga debería comprobar si la mecánica conductista de una implementación de IA sirve al objetivo de aprendizaje declarado o replica en silencio la «trampa de Turing» de la IA como máquina de respuestas.([[ai-vocational-education-training-review|Deutscher et al., 2026]])
 3. **Combinar el conductismo con andamiajes más ricos.** Los diseños de retroalimentación inmediata son más eficaces cuando se insertan en un contexto más amplio de [[scaffolding|andamiaje]] y de [[self-regulated-learning|aprendizaje autorregulado]], en lugar de sostenerse solos como práctica pura.
-4. **Evaluar resultados observables *y* transferibles.** Los criterios de éxito conductistas (velocidad, precisión) deberían complementarse con medidas de si el aprendizaje se transfiere y se generaliza, según la [[transfer-of-learning|transferencia del aprendizaje]] y [[research-methods-aied]].
+4. **Evaluar resultados observables *y* transferibles.** Los criterios de éxito conductistas (velocidad, precisión) deberían complementarse con medidas de si el aprendizaje se transfiere y se generaliza, según la [[transfer-of-learning|transferencia del aprendizaje]] y [[research-methods-aied|métodos de investigación en AIED]].
 
 ## Concepciones erróneas
 

@@ -58,15 +58,15 @@ AI 对问题解决的双重性格在各研究中一致。在帮助侧，[[conver
 
 ### 意涵
 
-对教育者，证据的平衡指向结构化的、过程导向的整合：[[prompt-engineering|提示工程]]训练使学生从无焦点转向生产性的[[student-ai-interaction|AI 交互]]，把 AI 嵌入协作探究任务产生持久的[[learning-gains|增益]]，刻意把 AI 错误当作挑激则把限制转化为学习机会。对设计者，"效率不等于深层学习"的一致发现论证 AI 应质疑、挑战与脚手架，而非作答。对机构，负责任的整合要求把[[generative-ai|生成式 AI]]与显性的[[ai-literacy|AI 素养]]训练，以及奖励推理与论证而非正确产品的评估量规配对。贯穿以[[cognitive-psychology]]为基础的工作的反复主题是：问题解决通过努力性投入习得——而 AI 的角色应是保存那种努力，而非抹除它。
+对教育者，证据的平衡指向结构化的、过程导向的整合：[[prompt-engineering|提示工程]]训练使学生从无焦点转向生产性的[[student-ai-interaction|AI 交互]]，把 AI 嵌入协作探究任务产生持久的[[learning-gains|增益]]，刻意把 AI 错误当作挑激则把限制转化为学习机会。对设计者，"效率不等于深层学习"的一致发现论证 AI 应质疑、挑战与脚手架，而非作答。对机构，负责任的整合要求把[[generative-ai|生成式 AI]]与显性的[[ai-literacy|AI 素养]]训练，以及奖励推理与论证而非正确产品的评估量规配对。贯穿以[[cognitive-psychology|认知心理学]]为基础的工作的反复主题是：问题解决通过努力性投入习得——而 AI 的角色应是保存那种努力，而非抹除它。
 
 ### 与其他概念的关联
 
-问题解决是[[critical-thinking|批判性思维]]与[[computational-thinking|计算思维]]的应用结果，经[[problem-based-learning|问题本位学习]]与[[inquiry-based-learning|探究本位学习]]框架培养。它依赖维持认知要求的[[scaffolding]]、避免[[cognitive-offloading|认知卸载]]所需的[[self-regulated-learning|自我调节]]与[[metacognition|元认知]]监督，以及人—AI 协同工作的[[collaborative-learning|协作]]结构。[[cognitive-psychology|认知心理学]]与[[transfer-of-learning|迁移学习]]文献为学习者生成的问题与反思性反馈为何产生更持久的[[learning-gains|问题解决增益]]提供理论基础。习得此类技能时范例与练习的平衡本身是内容依赖的：[[rachatasumrit-example-problem-ratio-2026|Rachatasumrit、Koedinger 与 Carvalho（2025）]]表明，可泛化的问题解决技能最好通过范例整合练习（范例与问题交替）习得，因为范例提供习得并泛化一条正确规则所需的归纳信息，而纯粹的练习有强化虚假相关特征而非一般程序之虞。
+问题解决是[[critical-thinking|批判性思维]]与[[computational-thinking|计算思维]]的应用结果，经[[problem-based-learning|问题本位学习]]与[[inquiry-based-learning|探究本位学习]]框架培养。它依赖维持认知要求的[[scaffolding|脚手架]]、避免[[cognitive-offloading|认知卸载]]所需的[[self-regulated-learning|自我调节]]与[[metacognition|元认知]]监督，以及人—AI 协同工作的[[collaborative-learning|协作]]结构。[[cognitive-psychology|认知心理学]]与[[transfer-of-learning|迁移学习]]文献为学习者生成的问题与反思性反馈为何产生更持久的[[learning-gains|问题解决增益]]提供理论基础。习得此类技能时范例与练习的平衡本身是内容依赖的：[[rachatasumrit-example-problem-ratio-2026|Rachatasumrit、Koedinger 与 Carvalho（2025）]]表明，可泛化的问题解决技能最好通过范例整合练习（范例与问题交替）习得，因为范例提供习得并泛化一条正确规则所需的归纳信息，而纯粹的练习有强化虚假相关特征而非一般程序之虞。
 
 ## 用 LLM 智能体模拟协作问题解决
 
-- **用参与者特定的[[llm]]智能体模拟协作问题解决。**Fang（2026）在真实参与者的对话上训练个体 LLM 智能体以再现协作问题解决，并用[[network-analysis|认识网络分析]]验证[[simulation|模拟]]，显示模拟与真实对话统计不可区分（ENA 距离 0.17；置换 p = 0.65）。这提供了一条可规模化研究并生成真实协作问题解决话语的方式——对研究与这项 21 世纪技能的实践环境设计都有意涵。
+- **用参与者特定的[[llm|大语言模型（LLM）]]智能体模拟协作问题解决。**Fang（2026）在真实参与者的对话上训练个体 LLM 智能体以再现协作问题解决，并用[[network-analysis|认识网络分析]]验证[[simulation|模拟]]，显示模拟与真实对话统计不可区分（ENA 距离 0.17；置换 p = 0.65）。这提供了一条可规模化研究并生成真实协作问题解决话语的方式——对研究与这项 21 世纪技能的实践环境设计都有意涵。
 
 ### 自动化 CPS 技能编码
 

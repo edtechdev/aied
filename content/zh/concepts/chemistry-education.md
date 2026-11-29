@@ -41,17 +41,17 @@ connected_articles: [ai-science-chemistry-education-systematic-review-2025, unes
 
 ## 引言
 
-化学教育已成为 AI 教育研究的一片沃土，因为化学把**抽象的概念内容**、**专门的符号表征**和**物理实验操作**结合在一起。AI 工具（尤其是 ChatGPT 和会话智能体）被用于解释复杂主题、支持实验工作和实验设计、提供个性化的[[feedback]]和[[formative-assessment|形成性评价]]，以及[[simulation|模拟]]实验。与此同时，研究也记录了[[llm|LLM]]在严格化学任务上的**技术极限**，以及**认识论漂移**和过度依赖的风险。
+化学教育已成为 AI 教育研究的一片沃土，因为化学把**抽象的概念内容**、**专门的符号表征**和**物理实验操作**结合在一起。AI 工具（尤其是 ChatGPT 和会话智能体）被用于解释复杂主题、支持实验工作和实验设计、提供个性化的[[feedback|反馈]]和[[formative-assessment|形成性评价]]，以及[[simulation|模拟]]实验。与此同时，研究也记录了[[llm|LLM]]在严格化学任务上的**技术极限**，以及**认识论漂移**和过度依赖的风险。
 
 ### 主要研究主题
 
-**AI 支持的实验与实验设计**是化学教育研究的一项独特优势。**[[ai-supported-experimental-design-chemistry-2026|Yim & Lui]]** 把 AI [[conversational-ai|聊天机器人]]整合进一门高年级本科分析化学实验课：学生用 AI **设计实验手册**、亲手实施，并由认证专业人士验证——显著提升了实验信心和[[critical-thinking]]/[[problem-solving|问题解决]]技能，同时把教职人员的角色从"食谱式"演示转向指导。[[philosophy-experimentation-ai-chemistry-2026|实验哲学]]这一支考察 AI 如何重塑化学实验的认识论、本体论（"阈限空间"中的 AI 预测）和方法论，并警告**[[agency|能动性转移]]**和过度依赖。
+**AI 支持的实验与实验设计**是化学教育研究的一项独特优势。**[[ai-supported-experimental-design-chemistry-2026|Yim & Lui]]** 把 AI [[conversational-ai|聊天机器人]]整合进一门高年级本科分析化学实验课：学生用 AI **设计实验手册**、亲手实施，并由认证专业人士验证——显著提升了实验信心和[[critical-thinking|批判性思维]]/[[problem-solving|问题解决]]技能，同时把教职人员的角色从"食谱式"演示转向指导。[[philosophy-experimentation-ai-chemistry-2026|实验哲学]]这一支考察 AI 如何重塑化学实验的认识论、本体论（"阈限空间"中的 AI 预测）和方法论，并警告**[[agency|能动性转移]]**和过度依赖。
 
-**情境式与探究式教学**在结构化的[[pedagogy|教学法]]内使用 AI。**[[context-based-ai-secondary-chemistry-2026|Abdikayumova & Madybekova]]** 把 **7E 教学模型**与 PhET 模拟和 ChatGPT 辅导结合用于十年级化学，发现显著高于纯探究式或传统教学的成就与投入——展示了情境化、结构化探究和适应性 AI 的协同。这连接到[[constructivist]]和[[personalized-learning]]框架。
+**情境式与探究式教学**在结构化的[[pedagogy|教学法]]内使用 AI。**[[context-based-ai-secondary-chemistry-2026|Abdikayumova & Madybekova]]** 把 **7E 教学模型**与 PhET 模拟和 ChatGPT 辅导结合用于十年级化学，发现显著高于纯探究式或传统教学的成就与投入——展示了情境化、结构化探究和适应性 AI 的协同。这连接到[[constructivist|建构主义]]和[[personalized-learning|个性化学习]]框架。
 
-**AI 中介的形成性评价与人机协作。** **[[instructor-ai-roles-chatgpt-formative-assessment-2026|Ratniyom 等人]]** 发现，师范科学[[teacher-role|教师]]感知到不同的、基于成就的角色：人类教师是适应性专家（简化者/阐述者），而 ChatGPT 是一个个性化的自我调节学习工具，其角色从*耐心的[[intelligent-tutoring|导师]]*（低成就者）到*私人教练*（中等）再到*智力陪练*（高成就者）——提出了一个**教师—AI 协同学习生态**。这推进了[[human-ai-collaboration]]、[[formative-assessment]]和[[self-regulated-learning]]研究。
+**AI 中介的形成性评价与人机协作。** **[[instructor-ai-roles-chatgpt-formative-assessment-2026|Ratniyom 等人]]** 发现，师范科学[[teacher-role|教师]]感知到不同的、基于成就的角色：人类教师是适应性专家（简化者/阐述者），而 ChatGPT 是一个个性化的自我调节学习工具，其角色从*耐心的[[intelligent-tutoring|导师]]*（低成就者）到*私人教练*（中等）再到*智力陪练*（高成就者）——提出了一个**教师—AI 协同学习生态**。这推进了[[human-ai-collaboration|人机协作]]、[[formative-assessment|形式性评估]]和[[self-regulated-learning|自我调节学习]]研究。
 
-**技术准确性与批判性 AI 素养。** 系统性证据表明，[[llm|LLM]]能定义基本化学术语，却在严格的定量任务上表现很差，在空间推理（例如 NMR）上吃力，存在过度自信和记法敏感性（[[ai-science-chemistry-education-systematic-review-2025|Erümit & Özdemir Sarıalioğlu]]；[[unesco-ai-guidelines-chemical-education-2026|UNESCO 视角]]中 ChemBench/QCBench 的发现）。这使**对 AI 输出做评价性投入**——追问、验证、并与化学原理交叉核对——成为一项核心学习目标，连接到[[ai-literacy]]、[[critical-thinking]]和[[reducing-ai-misuse]]。
+**技术准确性与批判性 AI 素养。** 系统性证据表明，[[llm|LLM]]能定义基本化学术语，却在严格的定量任务上表现很差，在空间推理（例如 NMR）上吃力，存在过度自信和记法敏感性（[[ai-science-chemistry-education-systematic-review-2025|Erümit & Özdemir Sarıalioğlu]]；[[unesco-ai-guidelines-chemical-education-2026|UNESCO 视角]]中 ChemBench/QCBench 的发现）。这使**对 AI 输出做评价性投入**——追问、验证、并与化学原理交叉核对——成为一项核心学习目标，连接到[[ai-literacy|AI 素养]]、[[critical-thinking|批判性思维]]和[[reducing-ai-misuse|减少 AI 滥用]]。
 
 **伦理、政策与认识论漂移。**[[unesco-ai-guidelines-chemical-education-2026|UNESCO 指南视角]]警告**认识论漂移**——对不透明算法的依赖使科学探究与因果理解脱钩——并呼吁从内容传授转向**知识创造**、批判性 AI 化学素养、以人类推理为先的评价，以及弥合全球[[digital-divide|获取差距]]。
 
@@ -59,7 +59,7 @@ connected_articles: [ai-science-chemistry-education-systematic-review-2025, unes
 
 ### 与相关概念的关联
 
-化学教育位于更宽泛的[[stem-education]]领域之内，与[[physics-education]]共享很多（实验操作、抽象概念、问题解决），同时有独特的连接：经由 AI 中介的评价连接到[[assessment]]和[[formative-assessment]]；经由虚拟实验连接到[[simulation]]和实验室学习。其余连接通向：经由师范科学教师研究和[[educational-development|专业发展]]连接到[[teacher-education]]；经由 AI 在 STEM 中的[[governance]]连接到[[educational-policy-ai]]和[[ethics]]；以及经由实验的认识论/本体论连接到[[philosophy-of-ai-in-education]]。[[ai-literacy]]和[[reducing-ai-misuse]]概念对负责任使用这一维度至关重要，而[[higher-ed]]和[[k-12]]刻画了化学 AI 研究所处的学段。
+化学教育位于更宽泛的[[stem-education|STEM 教育]]领域之内，与[[physics-education|物理教育]]共享很多（实验操作、抽象概念、问题解决），同时有独特的连接：经由 AI 中介的评价连接到[[assessment|评估]]和[[formative-assessment|形式性评估]]；经由虚拟实验连接到[[simulation|模拟]]和实验室学习。其余连接通向：经由师范科学教师研究和[[educational-development|专业发展]]连接到[[teacher-education|教师教育]]；经由 AI 在 STEM 中的[[governance|AI 治理]]连接到[[educational-policy-ai|教育人工智能政策]]和[[ethics|伦理]]；以及经由实验的认识论/本体论连接到[[philosophy-of-ai-in-education|教育中的 AI 哲学]]。[[ai-literacy|AI 素养]]和[[reducing-ai-misuse|减少 AI 滥用]]概念对负责任使用这一维度至关重要，而[[higher-ed|高等教育]]和[[k-12]]刻画了化学 AI 研究所处的学段。
 
 ## 对化学教师的启示
 
@@ -68,7 +68,7 @@ connected_articles: [ai-science-chemistry-education-systematic-review-2025, unes
 - **分配有成就敏感度的不同 AI 角色。**[[instructor-ai-roles-chatgpt-formative-assessment-2026|教师—AI 角色研究]]发现，人类教师是适应性专家，ChatGPT 是一个个性化工具，其角色从耐心的导师（低成就者）到教练、再到智力陪练（高成就者）——按学生水平区分支持。
 - **把 AI 与结构化、情境化的教学法结合。**[[context-based-ai-secondary-chemistry-2026|7E + PhET + ChatGPT]]优于纯探究式和传统教学，表明 AI 在一个成熟的教学模型内部效果最好。
 - **警惕认识论漂移和过度依赖。**[[philosophy-experimentation-ai-chemistry-2026|实验哲学]]研究和 UNESCO 指导警告，不透明的 AI 会使探究与因果理解脱钩——要保全以人类推理为先的评价和学生能动性。
-- **有选择地批改开放式手写作答。** 在一场 296 名学生的手写普通化学期末考中，一个 [[multimodal|多模态]] LLM 对文本回答和化学反应方程批改可靠，但对绘图和作图差于随机（背景网格在视觉上干扰 AI 视觉）；为一个[[item-response-theory|IRT]]式风险过滤器配对[[human-in-the-loop-ai|延期]]处理、把图形题交回人类，使自动化在[[summative-assessment|终结性]]用途上站得住脚（[[cvengros-grading-handwritten-chemistry-ai-2026]]）。
+- **有选择地批改开放式手写作答。** 在一场 296 名学生的手写普通化学期末考中，一个 [[multimodal|多模态]] LLM 对文本回答和化学反应方程批改可靠，但对绘图和作图差于随机（背景网格在视觉上干扰 AI 视觉）；为一个[[item-response-theory|IRT]]式风险过滤器配对[[human-in-the-loop-ai|延期]]处理、把图形题交回人类，使自动化在[[summative-assessment|终结性]]用途上站得住脚（[[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros and Kortemeyer (2026)]]）。
 
 ## 常见误解
 

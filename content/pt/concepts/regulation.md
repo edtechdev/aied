@@ -64,7 +64,7 @@ Uma auditoria das políticas de privacidade de plataformas [[edtech-platform|EdT
 
 ## Conexões
 
-A regulação conecta-se a [[educational-policy-ai]], [[governance|governança]], [[ethics|ética]], [[privacy|privacidade]], [[pedagogical-safety|segurança pedagógica]] e [[academic-integrity|integridade acadêmica]]. Ela é a camada institucional que molda como todas as outras práticas de educação em IA operam. A regulação tanto restringe quanto habilita: ela estabelece os limites do uso aceitável da IA ao mesmo tempo que cria as condições — por meio do [[ai-literacy|letramento em IA]] e das expectativas de uso responsável — para a integração [[equity-in-ai-education|equitativa]] e segura.
+A regulação conecta-se a [[educational-policy-ai|política educacional de IA]], [[governance|governança]], [[ethics|ética]], [[privacy|privacidade]], [[pedagogical-safety|segurança pedagógica]] e [[academic-integrity|integridade acadêmica]]. Ela é a camada institucional que molda como todas as outras práticas de educação em IA operam. A regulação tanto restringe quanto habilita: ela estabelece os limites do uso aceitável da IA ao mesmo tempo que cria as condições — por meio do [[ai-literacy|letramento em IA]] e das expectativas de uso responsável — para a integração [[equity-in-ai-education|equitativa]] e segura.
 
 A regulação não se traduz para baixo automaticamente: 32 órgãos financiadores que operam onde existem regras estaduais de IA publicaram políticas gerais, mas nenhum instrumento específico de financiamento que carregasse essas regras ([[chan-ai-policy-gap-2026|Chan, 2026]]).
 

@@ -39,7 +39,7 @@ Varje punkt är förankrad i en publicerad artikel, och du kan fälla ut citerin
 
 ## Vem den är för
 
-Studenter, lärare och forskare som vill ha en privat ingång till att granska sina egna AI-vanor, och kurser som vill ha en diskussionsstart om [[cognitive-offloading]] utan att samla in data om någon. Eftersom den inte lagrar något kan den användas i en klass utan ett institutionellt dataavtal – priset är att den inte heller kan säga något om dina studenter som grupp.
+Studenter, lärare och forskare som vill ha en privat ingång till att granska sina egna AI-vanor, och kurser som vill ha en diskussionsstart om [[cognitive-offloading|kognitiv avlastning]] utan att samla in data om någon. Eftersom den inte lagrar något kan den användas i en klass utan ett institutionellt dataavtal – priset är att den inte heller kan säga något om dina studenter som grupp.
 
 ## Anteckningar
 Skriven av Mahbub Ul Alam (SciLifeLab Data Centre, Uppsala universitet); designmotiveringen och valideringsgränserna dokumenteras i en medföljande preprint, och källkoden är offentlig.

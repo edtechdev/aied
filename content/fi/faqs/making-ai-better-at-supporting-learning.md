@@ -40,7 +40,7 @@ Kouluttaminen on todellista ja joskus tarpeellista. Se on kolmas tai neljäs asi
 
 **2.** Laita omaan materiaaliin kohdistuva tiedonhaku mallin eteen. Se on suurin yksittäinen täällä raportoitu hyöty suhteessa kustannuksiin, ja se on peruutettavissa.
 
-**3.** Kehittele kehotetta arviointimatriisiasi vasten ja iteroi, kunnes parannus pysähtyy. Tasanne on merkki siitä, että kouluttaminen voisi lisätä jotain.
+**3.** Kehittele kehotetta [[rubrics|arviointimatriisiasi]] vasten ja iteroi, kunnes parannus pysähtyy. Tasanne on merkki siitä, että kouluttaminen voisi lisätä jotain.
 
 **4.** Mukauta painoja [[llm-training-and-fine-tuning|LoRA:lla]], kun tavoite on vakaa ja kapea: formaatti, arviointimatriisi, luettavuustaso, alan sanasto.
 
@@ -60,7 +60,7 @@ Jos ohitat tämän vaiheen, et voi tietää, auttoiko hienosäätösi. Pahempaa:
 
 [[rag|Tiedonhaulla laajennetun generaation]] lisääminen kurssimateriaalien päälle ilman mitään hienosäätöä nosti saman järjestelmän 52,3 %:sta **66,6 %:iin**. Hyöty tuli hakemistosta, ja siihen liittyy ominaisuus, jota koulutusajo ei tarjoa: kun asiakirjasi muuttuvat, indeksoit uudelleen.
 
-Kaksi muuta tulosta osoittavat samaan suuntaan. [[meta-analysis-systematic-review|PRISMA-katsaus]] 23 empiirisestä tutkimuksesta tekoälyn räätälöinnistä [[writing-education|kirjoitusopetukseen]] osoitti **[[prompt-engineering|kehotteistuksen]] hallitsevaksi (N = 13), hienosäädön edellä (N = 7)** ([[customizing-ai-writing-pedagogy-systematic-review-2026]]). Siellä, missä tietopohjan on pysyttävä ajan tasalla, tiedonhaku on ainoa vipu, joka pysyy ajan tasalla ilman koulutusajon uudelleenajoa.
+Kaksi muuta tulosta osoittavat samaan suuntaan. [[meta-analysis-systematic-review|PRISMA-katsaus]] 23 empiirisestä tutkimuksesta tekoälyn räätälöinnistä [[writing-education|kirjoitusopetukseen]] osoitti **[[prompt-engineering|kehotteistuksen]] hallitsevaksi (N = 13), hienosäädön edellä (N = 7)** ([[customizing-ai-writing-pedagogy-systematic-review-2026|Luo, 2026]]). Siellä, missä tietopohjan on pysyttävä ajan tasalla, tiedonhaku on ainoa vipu, joka pysyy ajan tasalla ilman koulutusajon uudelleenajoa.
 
 Tiedonhaulla on myös [[pedagogy|pedagoginen]] muoto. Mallin maadoittaminen omiin malliesimerkkeihisi ja arviointimatriiseihisi on se, miten se pysyy suunnittelemasi [[scaffolding|tukemisen]] sisällä ja vastaa asettamallasi tasolla ajautumatta yleisiin neuvoihin. Tuo ajautuminen on yleisin valmiiden tuutoreiden valitus, ja se on useammin tiedonhaun ongelma kuin painojen ongelma.
 
@@ -68,10 +68,10 @@ Tiedonhaulla on myös [[pedagogy|pedagoginen]] muoto. Mallin maadoittaminen omii
 
 Kehotetyö ei ole alkutyö, jota tehdään GPU:ta odotellessa. Kaksi tulosta osoittaa, mitä sillä saavutetaan yksin:
 
-- **Arviointimatriisin ohjaama kehotteistus, jota hiottiin iteratiivisesti yhdessä, nosti LLM:n ja ihmisen yksimielisyyden opiskelijoiden suunnittelutyöstä 54,75 %:sta 81,25 %:iin** (Cronbachin alfa 0,393:sta 0,798:aan) ilman mitään hienosäätöä ([[yasar-llms-iterative-pedagogical-design-2026]]).
+- **Arviointimatriisin ohjaama kehotteistus, jota hiottiin iteratiivisesti yhdessä, nosti LLM:n ja ihmisen yksimielisyyden opiskelijoiden suunnittelutyöstä 54,75 %:sta 81,25 %:iin** (Cronbachin alfa 0,393:sta 0,798:aan) ilman mitään hienosäätöä ([[yasar-llms-iterative-pedagogical-design-2026|Yaşar, 2026]]).
 - Kirjallisuuteen nojaava räätälöity kehote nosti tavoiteltujen matemaattisten [[misconceptions|väärinkäsitysten]] esiintymisen **0,98:aan**, kun laaja kehote sai **0,40** ([[zhuang-zhang-chatgpt-math-teacher-education-2026|Zhuang ym., 2025]]).
 
-Käytännön signaali on **tasanne**. Kohdetehtävien tuottamista koskevassa tutkimuksessa iteratiivinen kehotteen hienosäätö lakkasi parantamasta, ja GPT-4.1:n hienosäätö *optimoidulla kehotteella* lisäsi jäljellä olevan hyödyn ([[gpt-item-generation-l2-listening-2026]]). Tosissaan tehdyn kehotetyön jälkeen saavutettu tasanne on näyttöä siitä, että kouluttamisella on tilaa lisätä jotain. Kouluttamiseen tarttuminen ennen tasanteen saavuttamista on arvailua, ja arvailu maksaa kuukauden.
+Käytännön signaali on **tasanne**. Kohdetehtävien tuottamista koskevassa tutkimuksessa iteratiivinen kehotteen hienosäätö lakkasi parantamasta, ja GPT-4.1:n hienosäätö *optimoidulla kehotteella* lisäsi jäljellä olevan hyödyn ([[gpt-item-generation-l2-listening-2026|Aryadoust and Wong, 2026]]). Tosissaan tehdyn kehotetyön jälkeen saavutettu tasanne on näyttöä siitä, että kouluttamisella on tilaa lisätä jotain. Kouluttamiseen tarttuminen ennen tasanteen saavuttamista on arvailua, ja arvailu maksaa kuukauden.
 
 Huomaa, mitä kohdetehtävien tulos merkitsee järjestyksen kannalta. Hienosäätö rakennettiin optimoidulle kehotteelle, joten kehotetyö ei mennyt hukkaan, kun tiimi lopulta koulutti. Halpa askelma on myös kalliin askelman määrittely.
 
@@ -79,9 +79,9 @@ Huomaa, mitä kohdetehtävien tulos merkitsee järjestyksen kannalta. Hienosää
 
 Mukauttaminen kannattaa, kun tarvitset mallin pitämään ominaisuuden luotettavasti: luettavuustason, tuotosformaatin, alan, jota siltä puuttuu. Toistuva tulos on, että **kohdentaminen voittaa koon**.
 
-- Kolme **8B**-mallia, jotka hienosäädettiin asiantuntijoiden suunnittelemalla lasten lukemis[[curriculum-design|opetussuunnitelmalla]], päihittivät nollakutsu-GPT-4o:n ja Llama 3.3 70B:n vaikeustasoon liittyvillä mittareilla, ja turvallisuusongelmat olivat vähäisiä. Kirjoittajat kehystävät tämän **hallittavuudeksi skaalan sijaan** ([[llm-children-reading-story-generation]]).
-- **24 795 esimerkin** ohjausaineisto, joka maadoitettiin intialaisiin tietojärjestelmiin, tuotti **7B**-hienosäädön, joka sai **6,39** viiden arvioijan ulkoiselta paneelilta eli **0,15** sisään vahvasta yleisestä vertailumallista murto-osalla käyttöönottokustannuksista. Sama perusmalli sai **lähes nollan alakohtaisilla ulottuvuuksilla** ilman hienosäätöä ([[iks-instruct-dataset-indian-knowledge]]). Tuo ero yleisesti pätevän ja tässä pätevän välillä on koko perustelu alakohtaiselle mukauttamiselle.
-- Yksi [[llm-training-and-fine-tuning|LoRA]]-sovitin, joka koulutettiin noin **3 900** yhdistetyllä arvioidulla esimerkillä, nosti viisi pientä [[open-source|avointa mallia]] (4B:stä 30B:hen) samaan tai parempaan tasoon ihmisarvioijan kanssa kahdessa tietojenkäsittelytieteen tentissä ([[llm-graders-computer-science-exams-2026]]). Yksi sovitin, yksi aineisto, useita perusmalleja: se on käyttöönoton muoto, jonka pieni tiimi voi toteuttaa.
+- Kolme **8B**-mallia, jotka hienosäädettiin asiantuntijoiden suunnittelemalla lasten lukemis[[curriculum-design|opetussuunnitelmalla]], päihittivät nollakutsu-GPT-4o:n ja Llama 3.3 70B:n vaikeustasoon liittyvillä mittareilla, ja turvallisuusongelmat olivat vähäisiä. Kirjoittajat kehystävät tämän **hallittavuudeksi skaalan sijaan** ([[llm-children-reading-story-generation|Shen, 2026]]).
+- **24 795 esimerkin** ohjausaineisto, joka maadoitettiin intialaisiin tietojärjestelmiin, tuotti **7B**-hienosäädön, joka sai **6,39** viiden arvioijan ulkoiselta paneelilta eli **0,15** sisään vahvasta yleisestä vertailumallista murto-osalla käyttöönottokustannuksista. Sama perusmalli sai **lähes nollan alakohtaisilla ulottuvuuksilla** ilman hienosäätöä ([[iks-instruct-dataset-indian-knowledge|Singaravelu et al., 2026]]). Tuo ero yleisesti pätevän ja tässä pätevän välillä on koko perustelu alakohtaiselle mukauttamiselle.
+- Yksi [[llm-training-and-fine-tuning|LoRA]]-sovitin, joka koulutettiin noin **3 900** yhdistetyllä arvioidulla esimerkillä, nosti viisi pientä [[open-source|avointa mallia]] (4B:stä 30B:hen) samaan tai parempaan tasoon ihmisarvioijan kanssa kahdessa tietojenkäsittelytieteen tentissä ([[llm-graders-computer-science-exams-2026|Habibullah, 2026]]). Yksi sovitin, yksi aineisto, useita perusmalleja: se on käyttöönoton muoto, jonka pieni tiimi voi toteuttaa.
 
 Sana *vakaa* otsikossa kantaa painon. Formaatti, arviointimatriisi, luettavuustaso ja alan sanasto ovat vakaita tavoitteita. Harkintaa täynnä olevalla proosalla ei ole sellaista tavoitetta, ja siinä mukauttaminen epäonnistuu, kuten seuraavat kaksi jaksoa osoittavat.
 
@@ -89,13 +89,13 @@ Sana *vakaa* otsikossa kantaa painon. Formaatti, arviointimatriisi, luettavuusta
 
 Mukauttaminen opettaa mallille, *mitä tuottaa*. Jälkikoulutus opettaa sille, *miten käyttäytyä*. Tuutoroinnissa tuo ero on koko ongelma: yleiset mallit on jälkikoulutettu ihmisten mieltymyksellä avuliaisuuteen, mikä tarkoittaa nopeaa vastaamista, ja opettaminen edellyttää vastauksen pidättämistä.
 
-Vahvimmat koulutukselliset tulokset tulevat tältä portaalta. EduQwenin palkkiomalli asetti eksplisiittisesti **ohjaavat vastaukset suorien vastausten edelle**, ja sen kolmivaiheinen putki ylsi **96,52 %:iin** CDPK-vertailumittarissa Gemini-3 Pron **90,55 %:a** vastaan ([[singh-eduqwen-pedagogical-rl-2026]]). SWIMin [[simulation|kirjoitussimulaattori]] eteni arviointimatriisiin nojaavasta kehotteistuksesta (paras QWK **0,577**) ohjattuun hienosäätöön (**0,474 ± 0,023**) ja [[reinforcement-learning|vahvistusoppimiseen]] (**0,618 ± 0,005**) jokaisella piirteellä ja kehotteella ([[swim-student-writing-simulation-2026]]).
+Vahvimmat koulutukselliset tulokset tulevat tältä portaalta. EduQwenin palkkiomalli asetti eksplisiittisesti **ohjaavat vastaukset suorien vastausten edelle**, ja sen kolmivaiheinen putki ylsi **96,52 %:iin** CDPK-vertailumittarissa Gemini-3 Pron **90,55 %:a** vastaan ([[singh-eduqwen-pedagogical-rl-2026|Singh, 2026]]). SWIMin [[simulation|kirjoitussimulaattori]] eteni arviointimatriisiin nojaavasta kehotteistuksesta (paras QWK **0,577**) ohjattuun hienosäätöön (**0,474 ± 0,023**) ja [[reinforcement-learning|vahvistusoppimiseen]] (**0,618 ± 0,005**) jokaisella piirteellä ja kehotteella ([[swim-student-writing-simulation-2026|Do, 2026]]).
 
 Lue SWIMin luvut huolellisesti, koska keskimmäinen askel meni taaksepäin. Demonstraatioilla tehty ohjattu hienosäätö teki simulaattorista huonomman kuin kehote, josta se lähti, ja vain palkkiosignaali palautti menetyksen ja päihitti sitten vertailutason. Jos suunnitelmasi pysähtyy ohjattuun hienosäätöön, suunnitelma voi olla harhapolku.
 
 ## Ohjaa vaihetasolla
 
-Yksi löydös on helppo ohittaa ja kallis jättää huomiotta: **ohjauksen laatu voittaa ohjauksen määrän**. Ohjehienosäädetyt mallit oppivat algebran väärinkäsitykset vain, kun ne koulutettiin **vaihetason ratkaisujäljillä**. Pelkillä loppuvastauksilla koulutettuna tarkkuus pysyi **alle 30 %:n jokaisella aineistokoolla** ([[misconception-acquisition-dynamics-llms-2026]]).
+Yksi löydös on helppo ohittaa ja kallis jättää huomiotta: **ohjauksen laatu voittaa ohjauksen määrän**. Ohjehienosäädetyt mallit oppivat algebran väärinkäsitykset vain, kun ne koulutettiin **vaihetason ratkaisujäljillä**. Pelkillä loppuvastauksilla koulutettuna tarkkuus pysyi **alle 30 %:n jokaisella aineistokoolla** ([[misconception-acquisition-dynamics-llms-2026|Liu, 2026]]).
 
 Jos harjoitusesimerkkisi ovat kysymys ja oikea vastaus -pareja, koulutat väärää asiaa, eikä esimerkkien lisääminen korjaa sitä. Tarvitset välivaiheen työn: harha-askeleen, vaiheen jossa opiskelija eksyi, korjauksen. Sen kerääminen on datatekniikan ongelma, jossa on pedagoginen rajoite, ja se tarkoittaa yleensä istuntojen lokittamista vastausavainten keräämisen sijaan.
 
@@ -103,9 +103,9 @@ Jos harjoitusesimerkkisi ovat kysymys ja oikea vastaus -pareja, koulutat väär�
 
 Tämä on se osa, jonka innostus ohittaa.
 
-**Harkintaa täynnä oleva teksti.** WrAFTissa sama projekti, joka hienosääti onnistuneesti esseiden *pisteyttämiseen* (QWK 0,84), tuotti katkaistua ja jäsentämätöntä tuotosta hienosäätäessään *palautetta*, kun taas Claude 3.7:n suora kehotteistus tuotti palautteen, jonka opettajat arvioivat parhaaksi ([[wraft-automated-writing-evaluation-argumentative-2026]]). Hienosäätö opetti mallin saavuttamaan pistemäärän, ja pisteyttäminen oli ainoa asia, jonka se oppi.
+**Harkintaa täynnä oleva teksti.** WrAFTissa sama projekti, joka hienosääti onnistuneesti esseiden *pisteyttämiseen* (QWK 0,84), tuotti katkaistua ja jäsentämätöntä tuotosta hienosäätäessään *palautetta*, kun taas Claude 3.7:n suora kehotteistus tuotti palautteen, jonka opettajat arvioivat parhaaksi ([[wraft-automated-writing-evaluation-argumentative-2026|Labib, 2026]]). Hienosäätö opetti mallin saavuttamaan pistemäärän, ja pisteyttäminen oli ainoa asia, jonka se oppi.
 
-**Siirto mallien välillä.** Skaala ei ole luotettava ennustaja myöhemmälle suoriutumiselle LoRA-mukautuksessa, ja **samat hyperparametrit tuottivat laadullisesti erilaista käyttäytymistä eri arkkitehtuureilla** ([[aiawe-automated-writing-evaluation]]). Resepti, joka toimi yhdellä mallilla, ei ole resepti.
+**Siirto mallien välillä.** Skaala ei ole luotettava ennustaja myöhemmälle suoriutumiselle LoRA-mukautuksessa, ja **samat hyperparametrit tuottivat laadullisesti erilaista käyttäytymistä eri arkkitehtuureilla** ([[aiawe-automated-writing-evaluation|Gayed, 2026]]). Resepti, joka toimi yhdellä mallilla, ei ole resepti.
 
 **Arkkitehtuuri parametrimäärän edellä.** Kolmen avoimen teksti-kuva-mallin hienosäätö 1 000 kuvitetulla ydintekniikan kuvalla paransi Stable Diffusion XL:ää merkittävästi, antoi rajallista hyötyä SD-v3.5-Mediumille eikä tuottanut lainkaan mitattavaa parannusta Flux.1:lle ([[nuclear-diffusion-text-to-image-learning-2026]]).
 
@@ -117,15 +117,15 @@ Kuvio kaikissa neljässä: mukauttaminen siirtää mallia luotettavasti kohti ta
 
 Mukauttamisen askelmalla rima on matalampi kuin useimmat tiimit olettavat: **muutama sata tai muutama tuhat esimerkkiä ja yksi GPU**. LoRA kouluttaa pienen määrän lisättyjä parametreja ja jättää peruspainot jäädytetyiksi, joten useita malleja voi tarjoilla yhdestä sovittimesta.
 
-Rank on kompromissi eikä nuppi, jota maksimoidaan. Hyöty miljoonaa sovittimen parametria kohden laski monotonisesti rankin noustessa, ja kurssitason kohdistus oli koko- ja rank-päätös eikä ilmainen päivitys ([[lora-finetuned-control-systems-course-qa-2026]]).
+Rank on kompromissi eikä nuppi, jota maksimoidaan. Hyöty miljoonaa sovittimen parametria kohden laski monotonisesti rankin noustessa, ja kurssitason kohdistus oli koko- ja rank-päätös eikä ilmainen päivitys ([[lora-finetuned-control-systems-course-qa-2026|Lu et al., 2026]]).
 
-Se, mitkä kerrokset mukautat, on myös todellinen valinta. **Vain neljän viimeisen Transformer-kerroksen** päivittäminen BERT-pohjaisessa diskurssianalyysissa päihitti sekä vain ylimmän kerroksen mukauttamisen että täyssyvyisen hienosäädön ([[bert-discourse-english-teaching-2026]]). Kolme kokoonpanoa, kolme erilaista tulosta, ja halvin voitti.
+Se, mitkä kerrokset mukautat, on myös todellinen valinta. **Vain neljän viimeisen Transformer-kerroksen** päivittäminen BERT-pohjaisessa diskurssianalyysissa päihitti sekä vain ylimmän kerroksen mukauttamisen että täyssyvyisen hienosäädön ([[bert-discourse-english-teaching-2026|Wang, 2026]]). Kolme kokoonpanoa, kolme erilaista tulosta, ja halvin voitti.
 
 Kustannus, joka on helppo aliarvioida, on arviointi, ja se on suurempi kuin laskentabudjetti. Ks. [[checking-whether-educational-ai-works|Mistä tiedämme, toimiiko koulutuksellinen tekoäly oikein eikä vain pisteytä hyvin?]]
 
 ## Kalibroi odotuksesi
 
-Mallin ja kehotteen valinta yhdessä selittävät vain noin **15 %** LLM:ien ja opiskelijoiden [[learning-gains|oppimistulosten]] välisestä epäsuhdasta, ja tuossa tutkimuksessa vertailumittarien painotus ja yksimieliseen äänestykseen perustuvat yhdistelmät tekivät kohdistuksesta *huonompaa* ([[educational-llm-alignment]]). Esikoulutusdata on hallitseva vipu siihen, miten malli käyttäytyy, ja se on ainoa vipu, jota et voi vetää.
+Mallin ja kehotteen valinta yhdessä selittävät vain noin **15 %** LLM:ien ja opiskelijoiden [[learning-gains|oppimistulosten]] välisestä epäsuhdasta, ja tuossa tutkimuksessa vertailumittarien painotus ja yksimieliseen äänestykseen perustuvat yhdistelmät tekivät kohdistuksesta *huonompaa* ([[educational-llm-alignment|Hardy and Kim, 2026]]). Esikoulutusdata on hallitseva vipu siihen, miten malli käyttäytyy, ja se on ainoa vipu, jota et voi vetää.
 
 Mikään tuosta ei argumentoi yllä olevaa työtä vastaan. Se argumentoi sitä vastaan, että hienosäädön odotettaisiin korjaavan suunnitteluongelman. Jos ongelma on, että tuutorisi vastaa liian helposti, kouluttaminen voi auttaa. Jos ongelma on, että oppijasi eivät sitoudu siihen, kouluttaminen ei auta, ja 15 %:n luku sanoo, että raha on parempi käyttää muualla.
 

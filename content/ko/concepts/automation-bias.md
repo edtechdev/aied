@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-11-04"
     agent: hermes-agent
 connected_concepts: [trust-calibration, bias-mitigation, cognitive-offloading, human-in-the-loop-ai, explainable-ai, learning-analytics, recommender-systems-and-learning-paths, automated-assessment, scaffolding, self-efficacy, ai-detection, remote-proctoring, ai-literacy]
-connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, human-in-the-loop-ai-scoring-national-assessment-2026, in-the-loop-educational-ai-learning-sciences-2026, factria-responsible-institutional-analytics-2026, ludia-udl-ai-thought-partner-2026, extended-minds-coupling-flexibility-2026, ground-truth-reliability-aied, polished-artifacts-fragile-engagement-2026, page-cognitive-partnership-cycle-human-ai-2026, eight-mode-ai-engagement-typology-2026, assessing-student-drive-framework-2025, sun-llm-nursing-education-professional-identity-2026, geoscience-field-learning-genai-2026, ahmadfard-interactive-oer-review-2026, alshahrani-health-sciences-ai-use-2026, ai-literacy-legal-translation-2026, morales-cevallos-ai-forensic-science-education-2026, rana-genai-design-thinking-2025, kim-overtrust-ai-literacy-2026, haiml-human-centered-ai-metacognitive-model-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, academic-erasure-complexity-ai-writing-2026, llm-fallacy-misattribution]
+connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, human-in-the-loop-ai-scoring-national-assessment-2026, in-the-loop-educational-ai-learning-sciences-2026, factria-responsible-institutional-analytics-2026, ludia-udl-ai-thought-partner-2026, extended-minds-coupling-flexibility-2026, ground-truth-reliability-aied, polished-artifacts-fragile-engagement-2026, page-cognitive-partnership-cycle-human-ai-2026, eight-mode-ai-engagement-typology-2026, assessing-student-drive-framework-2025, sun-llm-nursing-education-professional-identity-2026, geoscience-field-learning-genai-2026, ahmadfard-interactive-oer-review-2026, alshahrani-health-sciences-ai-use-2026, ai-literacy-legal-translation-2026, morales-cevallos-ai-forensic-science-education-2026, rana-genai-design-thinking-2025, kim-overtrust-ai-literacy-2026, haiml-human-centered-ai-metacognitive-model-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, academic-erasure-complexity-ai-writing-2026, llm-fallacy-misattribution, surdilovic-diagnostic-deference-ai-faculty-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -40,7 +40,7 @@ connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-di
 
 ## 들어가며
 
-학생과 [[teacher-role|교사]]는 이미 판단을 산출하는 시스템 곁에서 일합니다: 에세이 채점기, 참여도 [[visualization|대시보드]], 감독 탐지기, 라벨을 만들어 내는 주석 모형, 교습 힌트. 그러한 산출물은 각각 그것을 받아들일지 결정해야 하는 사람에게 도달하며, 자동화 편향은 그 사람이 검증하지 않고 실패하는 예측 가능한 방식을 가리킵니다. 이 페이지는 문제의 인간 쪽을 다룹니다. 모형 내부의 편향 — 치우친 훈련 데이터, 집단별로 고르지 않은 오류율 — 은 [[bias-mitigation]]에 기록되어 있습니다. 여기서 묻는 것은 모형이 말을 한 뒤에 무슨 일이 일어나는가입니다.
+학생과 [[teacher-role|교사]]는 이미 판단을 산출하는 시스템 곁에서 일합니다: 에세이 채점기, 참여도 [[visualization|대시보드]], 감독 탐지기, 라벨을 만들어 내는 주석 모형, 교습 힌트. 그러한 산출물은 각각 그것을 받아들일지 결정해야 하는 사람에게 도달하며, 자동화 편향은 그 사람이 검증하지 않고 실패하는 예측 가능한 방식을 가리킵니다. 이 페이지는 문제의 인간 쪽을 다룹니다. 모형 내부의 편향 — 치우친 훈련 데이터, 집단별로 고르지 않은 오류율 — 은 [[bias-mitigation|편향 완화]]에 기록되어 있습니다. 여기서 묻는 것은 모형이 말을 한 뒤에 무슨 일이 일어나는가입니다.
 
 이 개념이 교육에서 중요한 이유는 루프 안의 인간이 좀처럼 전문가가 아니기 때문입니다. 학생에 관한 알고리즘 권고를 믿을지 결정하는 교사는 방에 다른 학생 서른 명이 있고 감사 기록도 없는 영역 전문가입니다. 에세이를 판단하기 전에 기계 점수를 보여 받은 평가자는 이력이 보이지 않는 숫자에 동의하지 말라는 요구를 받는 것입니다. 자동화 편향은 그런 처지가 왜 어려운지를 설명하며, "인간이 산출물을 검토한다"는 안전장치가 들리는 것보다 약한 이유이기도 합니다.
 
@@ -80,7 +80,7 @@ connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-di
 
 ### 분석 대시보드와 인간 참여형 주장
 
-[[in-the-loop-educational-ai-learning-sciences-2026|루프 안의 교육 AI에 관한 학습과학 고찰(2026)]]은 이 패턴에 일반적 형태를 부여합니다: 대시보드는 클릭으로 참여를 추론하고, 자동 [[writing-education|글쓰기 피드백]]은 논증보다 표면적 특징을 우대하며, 조기 경보 신호등은 궤적을 미리 해석합니다. 자동화 편향은 그 각각을 심화하며, 이 고찰은 [[trust]]를 안정된 태도가 아니라 투명성, 지각된 역량, 그리고 의미 있는 재정의 권리에 의해 형성되는 사회기술적 결과로 다룹니다.
+[[in-the-loop-educational-ai-learning-sciences-2026|루프 안의 교육 AI에 관한 학습과학 고찰(2026)]]은 이 패턴에 일반적 형태를 부여합니다: 대시보드는 클릭으로 참여를 추론하고, 자동 [[writing-education|글쓰기 피드백]]은 논증보다 표면적 특징을 우대하며, 조기 경보 신호등은 궤적을 미리 해석합니다. 자동화 편향은 그 각각을 심화하며, 이 고찰은 [[trust|신뢰]]를 안정된 태도가 아니라 투명성, 지각된 역량, 그리고 의미 있는 재정의 권리에 의해 형성되는 사회기술적 결과로 다룹니다.
 
 지식베이스의 두 설계는 그것을 진지하게 받아들입니다. [[factria-responsible-institutional-analytics-2026|FACTRIA(2026)]]는 권고하기를 거부함으로써 인간을 루프 안에 둡니다: 네 가지 실제 분석 사례를 읽는 열한 명의 [[stakeholders|이해관계자]]를 대상으로 한 사고 구술 연구(Cohen's k = 0.76으로 코딩)에서 [[conversational-ai|챗봇]]은 해석을 지원하고 결정을 내리기를 명시적으로 거부했으며, 저자들은 자동화 편향과 무비판적 수용을 잔여 위험으로 지목합니다. [[ludia-udl-ai-thought-partner-2026|LUDIA(2026)]]는 모든 산출물을 교육자를 거치게 한 뒤, 그 안전장치가 보이는 것보다 약하다고 인정합니다. 형편없는 제안을 받아들일 가능성이 가장 큰 교육자가 바로 LUDIA가 [[universal-design-for-learning|보편적 학습 설계]]를 이해한다고 믿는 사람이기 때문입니다.
 

@@ -41,7 +41,7 @@ La sección de IA reúne cuatro coaches conversacionales en Playlab: un AI Teach
 
 ## Para quién es
 
-Está dirigida al profesorado y al personal de [[educational-development]] de Hillsborough College, y al profesorado de otros lugares que busque un ejemplo práctico de un sitio pequeño de desarrollo profesional docente construido con páginas estáticas que se pueden copiar en lugar de reconstruir.
+Está dirigida al profesorado y al personal de [[educational-development|desarrollo educativo]] de Hillsborough College, y al profesorado de otros lugares que busque un ejemplo práctico de un sitio pequeño de desarrollo profesional docente construido con páginas estáticas que se pueden copiar en lugar de reconstruir.
 
 ## Notas y advertencias
 

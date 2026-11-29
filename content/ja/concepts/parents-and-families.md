@@ -21,6 +21,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [developmental-psychology, stakeholders, early-childhood-elementary-ai-education, ai-use-disclosure, ai-literacy, equity-in-ai-education, digital-divide, conversational-ai, self-determination-theory, cognitive-offloading, intelligent-tutoring]
 connected_articles: [ai-connectedness-adolescent-mental-health-2026, paratutor-parent-child-tutoring, liao-role-adaptive-ai-companion-book-talk-2026, family-school-autonomy-support-genai-2026, raise-framework-ai-education-reporting-2026, k12-teachers-ai-companion-literacy-2026, ai-play-framework-early-childhood-2026, all-girls-genai-makerspace-gender-equity-2026, creative-project-approach-ai-early-childhood-2025, demir-akar-ai-media-literacy-children-2026, virtual-tutoring-computer-assisted-learning-takeup-2026, stromberg-generative-ai-learning-penalty-secondary-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, llm-family-education-activity-theory-2026]
+connected_resources: [ai-guidance-by-age]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -86,7 +87,7 @@ connected_articles: [ai-connectedness-adolescent-mental-health-2026, paratutor-p
 
 2026 年の[[meta-analysis-systematic-review|スコーピングレビュー]]が、この領域がどこまで来たかを示します。[[llm-family-education-activity-theory-2026|Luo et al. (2026)]]は、6,540 件の記録、19 の学術会議から 53 件の HCI 研究を[[activity-theory-aied|活動理論]]を通じて分析し、文献が子どもと親の相互作用と言語、[[ai-literacy|AI リテラシー]]、関係的な学習に中心を置いていることを見出しました。53 件のうち 44 件（83%）が子どもと親の構成に設定されていました。会話型、身体化された、空間的なシステムは、展開する相互作用の文脈から支援を生み出し、LLM は教育の労力を再分配する一方、家族と組織は産出を解釈し、それがどう実践に入るかを決める責任を負い続けます。持続的な[[personalized-learning|パーソナライゼーション]]、修復の労力、そして家族が権威と規則をどう交渉するかが、レビューが名指すギャップであり、それはこの節が反対の方向から記録するのと同じ欠如です。
 
-**他のページとの関係。** [[stakeholders]]は、利害関係者の全体の短い概観で、家族はまだ深く覆われていない聴衆として挙げられています。このページは、その深さです。[[early-childhood-elementary-ai-education]]は、学校と家庭を横断する若い学習者の発達と[[pedagogy|教授法]]の領域を覆います。このページは、就学前の遊びの活動から中等教育の宿題まで、年齢を横断して家族を追います。[[ai-use-disclosure]]は、学習者が AI を使ったことを他者に告げるかどうかを覆います。このページは、その情報が家庭の大人に届くかどうかという隣接する問いと、家族が学校の AI 利用について何を告げられるかを覆います。
+**他のページとの関係。** [[stakeholders|ステークホルダー]]は、利害関係者の全体の短い概観で、家族はまだ深く覆われていない聴衆として挙げられています。このページは、その深さです。[[early-childhood-elementary-ai-education|幼児教育]]は、学校と家庭を横断する若い学習者の発達と[[pedagogy|教授法]]の領域を覆います。このページは、就学前の遊びの活動から中等教育の宿題まで、年齢を横断して家族を追います。[[ai-use-disclosure|AI の利用と開示の表明]]は、学習者が AI を使ったことを他者に告げるかどうかを覆います。このページは、その情報が家庭の大人に届くかどうかという隣接する問いと、家族が学校の AI 利用について何を告げられるかを覆います。
 
 ## よくある誤解
 

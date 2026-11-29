@@ -25,7 +25,7 @@ connected_articles: [genai-over-reliance-learning-2026, t2i-competence-paradox-2
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-> **Karma yöntemli araştırma** — [[quantitative-research|quantitative]] ve [[qualitative-research|qualitative]] iplikleri tek bir çalışmada bilinçli olarak birleştirme tasarımı ve uygulaması, öyleyse güçlü yönleri birbirini tamamlar ve zayıf yönleri birbirini dengeler. [[ai-education|AI in education]] bağlamında karma yöntemli tasarımlar yaygın olarak kullanılır, çünkü YZ etkileri aynı anda ölçülebilir ([[learning-gains|learning gains]], [[student-engagement|engagement]]) ve anlam yüklüdür (güven, [[agency]], kimlik) — ve ne bir anket ne de bir görüşme tek başına ikisini birden yakalar.
+> **Karma yöntemli araştırma** — [[quantitative-research|quantitative]] ve [[qualitative-research|qualitative]] iplikleri tek bir çalışmada bilinçli olarak birleştirme tasarımı ve uygulaması, öyleyse güçlü yönleri birbirini tamamlar ve zayıf yönleri birbirini dengeler. [[ai-education|AI in education]] bağlamında karma yöntemli tasarımlar yaygın olarak kullanılır, çünkü YZ etkileri aynı anda ölçülebilir ([[learning-gains|learning gains]], [[student-engagement|engagement]]) ve anlam yüklüdür (güven, [[agency|öğrenen etkenliği]], kimlik) — ve ne bir anket ne de bir görüşme tek başına ikisini birden yakalar.
 
 ## Dikkate Alınması Gereken Sorular
 
@@ -51,8 +51,8 @@ Karma yöntemli tasarımlar, nicel yöntemlerin genişliğini, kesinliğini ve n
 
 ## Karma yöntemler araştırmada nasıl görünür
 
-- **Mekanizmaları açıklamak.** [[same-ai-different-pathways]], YZ aracılı öğrenmenin mekanizmalarını disiplin-kurum bağlamları arasında çözmek için iplikleri birleştirir; burada yalnızca nicel farklılıklar opak kalırdı.
-- **Sonuç verisini deneyimle tamamlamak.** [[hazra-safetutors-pedagogical-safety-2026|AI tutor safety]], nicel zarar göstergelerini [[pedagogy|pedagojik]] zararın nitel anlatılarıyla eşler; [[t2i-competence-paradox-2026]], nicel anket sonuçlarını kimlik pazarlığının nitel anlatılarıyla eşler.
+- **Mekanizmaları açıklamak.** [[same-ai-different-pathways|Shen (2026)]], YZ aracılı öğrenmenin mekanizmalarını disiplin-kurum bağlamları arasında çözmek için iplikleri birleştirir; burada yalnızca nicel farklılıklar opak kalırdı.
+- **Sonuç verisini deneyimle tamamlamak.** [[hazra-safetutors-pedagogical-safety-2026|AI tutor safety]], nicel zarar göstergelerini [[pedagogy|pedagojik]] zararın nitel anlatılarıyla eşler; [[t2i-competence-paradox-2026|Liu (2026)]], nicel anket sonuçlarını kimlik pazarlığının nitel anlatılarıyla eşler.
 - **Birleştirme ama havuzlaştırma olmadan.** [[wang-reflective-ai-use-engagement-programming-2026|Wang and Zhao (2026)]], farklı örneklemlerden gelen ve asla birleştirilmeyen bir anketi (N = 131), 66 Eleştirel Etkileşim metninin insan kodlamasını ve programlama kayıtlarını (N = 1.423) koordine eder, YZ’siz iz kolunu onaylayıcı değil sınır testi rolüyle görevlendirir — her iplik yan yana raporlanmak yerine ayrı bir çıkarımsal iş alır.
 - **Tasarım ve değerlendirme.** [[genai-feedback-design-multisite-experiment|A multisite experiment on GenAI feedback design]], deneysel sonuç ölçümünü öğrenenlerden alınan nitel geri bildirimle birleştirir, nicel etki tahminini tasarım rehberliğiyle bütünleştirir.
 - **Büyük bir deneme içinde süreç kanıtı.** [[mata-sustaining-ai-enabled-student-support-2026|Mata et al. (2026)]], sistem gözlemini ve yöneticilerle yapılan tartışmaları, sekiz dönem boyunca 8.708 öğrencinin dört yıllık randomize değerlendirmesiyle eşler, 0,05 standart sapma büyüklüğündeki etkileri tespit etmeye güçlendirilmiştir; böylece aynı çalışma bir [[conversational-ai|sohbet robotu]] programını sürdüren örgütsel koşulları açıklar ve GPA ile süreklilik üzerine sıkı sınırlı sıfır sonuçlar rapor eder.
@@ -68,7 +68,7 @@ Karma yöntemli tasarımlar, nicel yöntemlerin genişliğini, kesinliğini ve n
 
 ## Daha geniş yöntemler manzarasıyla ilişki
 
-Karma yöntemler, [[quantitative-research|quantitative]] ve [[qualitative-research|qualitative]] gelenekler arasında yer alır, her birinin güçlü yönlerinden yararlanırken kasten bütünleşmenin tasarım disiplinini ekler. Eğitimde-YZ olgularının hem etkili hem anlam yüklü olduğu — ve alanın genişlik ve derinlik birleştiğinde en hızlı ilerlediği kabulünün bir yöntemsel yanıtıdır (bkz. [[research-methods-aied]]). [[educational-measurement]] (nicel ölçüm araçları), [[theory-development-aied]] (nitel teori kurma) ve [[ai-ed-evaluation]] (sonuç ve deneyim kanıtını bütünleştirme) ile bağlantılıdır.
+Karma yöntemler, [[quantitative-research|quantitative]] ve [[qualitative-research|qualitative]] gelenekler arasında yer alır, her birinin güçlü yönlerinden yararlanırken kasten bütünleşmenin tasarım disiplinini ekler. Eğitimde-YZ olgularının hem etkili hem anlam yüklü olduğu — ve alanın genişlik ve derinlik birleştiğinde en hızlı ilerlediği kabulünün bir yöntemsel yanıtıdır (bkz. [[research-methods-aied|AIED’de araştırma yöntemleri]]). [[educational-measurement|Eğitimde ölçme]] (nicel ölçüm araçları), [[theory-development-aied|eğitimde yapay zekada teori geliştirme]] (nitel teori kurma) ve [[ai-ed-evaluation|aIEd değerlendirmesi]] (sonuç ve deneyim kanıtını bütünleştirme) ile bağlantılıdır.
 
 ## Yaygın yanlış anlamalar
 

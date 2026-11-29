@@ -66,11 +66,11 @@ Due famiglie di numeri dominano questa letteratura. Entrambe misurano quanto il 
 
 Uno studente può arrivare a una risposta sbagliata per una via sbagliata che sembra giusta, e nessun punteggio di somiglianza se ne accorge. Se il ragionamento è la cosa che ti interessa, la misura deve leggerlo: una [[rubrics|rubrica]] applicata da una persona, o un controllo scritto per quel passaggio particolare.
 
-L'assistente del corso Linear Control Systems lo riporta nel modo giusto. La sua configurazione migliore ha raggiunto un punteggio di somiglianza di **0,4093** rispetto alle risposte di riferimento, con il miglioramento misurato in modo affidabile sopra lo zero, e gli autori dichiarano chiaramente che i numeri misurano formulazione e formato ([[lora-finetuned-control-systems-course-qa-2026]]). Il punteggio è poco impressionante e l'articolo è comunque utile, perché dice cosa copre il punteggio.
+L'assistente del corso Linear Control Systems lo riporta nel modo giusto. La sua configurazione migliore ha raggiunto un punteggio di somiglianza di **0,4093** rispetto alle risposte di riferimento, con il miglioramento misurato in modo affidabile sopra lo zero, e gli autori dichiarano chiaramente che i numeri misurano formulazione e formato ([[lora-finetuned-control-systems-course-qa-2026|Lu et al., 2026]]). Il punteggio è poco impressionante e l'articolo è comunque utile, perché dice cosa copre il punteggio.
 
 ## Valuta ogni output separatamente
 
-Nel progetto WrAFT, un modello fine-tuned ha raggiunto un punteggio di accordo di **0,84** con i valutatori umani su 360 saggi TOEFL tenuti fuori dal training. È un risultato forte per la correzione. Il modello dello stesso progetto addestrato a scrivere feedback ha prodotto output troncati e non analizzabili, mentre il semplice [[prompt-engineering|prompting]] di un modello diverso ha prodotto feedback che gli insegnanti preferivano ([[wraft-automated-writing-evaluation-argumentative-2026]]).
+Nel progetto WrAFT, un modello fine-tuned ha raggiunto un punteggio di accordo di **0,84** con i valutatori umani su 360 saggi TOEFL tenuti fuori dal training. È un risultato forte per la correzione. Il modello dello stesso progetto addestrato a scrivere feedback ha prodotto output troncati e non analizzabili, mentre il semplice [[prompt-engineering|prompting]] di un modello diverso ha prodotto feedback che gli insegnanti preferivano ([[wraft-automated-writing-evaluation-argumentative-2026|Labib, 2026]]).
 
 La knowledge base porta lo stesso fallimento in una seconda forma: un impiego il cui modulo di correzione otteneva buoni punteggi e il cui feedback arrivava tagliato a metà frase e illeggibile. Nulla nel numero di richiamo lo diceva.
 
@@ -80,7 +80,7 @@ Quindi elenca gli output che il tuo sistema produce, poi dai a ciascuno la sua m
 
 Una correlazione ti dice che il modello di solito ha ragione. Non ti dice cosa fare nelle occasioni in cui non ce l'ha. Il risultato sull'instradamento per confidenza è il modello più pulito nella knowledge base, ed è abbastanza breve da copiare.
 
-La confidenza si è rivelata un segnale d'allarme affidabile: quando il modello era incerto, era più probabile che sbagliasse (**β = -0,602, p < 0,001**). Il team ha inviato a una persona il **20%** di risposte meno confidenti. Quella singola regola ha alzato l'accordo con i voti umani da **0,78 a 0,82** e ha ridotto il lavoro di correzione manuale di circa l'**80%** ([[know-when-to-trust-ai-scoring-reliability-2026]]).
+La confidenza si è rivelata un segnale d'allarme affidabile: quando il modello era incerto, era più probabile che sbagliasse (**β = -0,602, p < 0,001**). Il team ha inviato a una persona il **20%** di risposte meno confidenti. Quella singola regola ha alzato l'accordo con i voti umani da **0,78 a 0,82** e ha ridotto il lavoro di correzione manuale di circa l'**80%** ([[know-when-to-trust-ai-scoring-reliability-2026|Organisciak and Acar, 2026]]).
 
 Guarda cosa contiene quel rapporto: una soglia, una persona e un risparmio. «Accordo 0,84» non contiene nessuna delle tre, ed è per questo che è difficile agirci e facile discuterne.
 
@@ -88,27 +88,27 @@ Guarda cosa contiene quel rapporto: una soglia, una persona e un risparmio. «Ac
 
 Molti team usano ormai un secondo modello per giudicare il primo. L'arrangiamento è ragionevole e il secondo modello non ha automaticamente ragione.
 
-Uno studio che ha fatto scrivere a un modello di frontiera i suggerimenti per un [[intelligent-tutoring|sistema di tutoraggio intelligente]] ha trovato che circa il **35%** di essi era troppo generico, scorretto o rivelava la risposta, e che i controlli di qualità automatici del modello stesso erano in disaccordo con il giudizio umano su quali fossero cattivi ([[reddig-maclellan-personalized-feedback-llm-2026]]).
+Uno studio che ha fatto scrivere a un modello di frontiera i suggerimenti per un [[intelligent-tutoring|sistema di tutoraggio intelligente]] ha trovato che circa il **35%** di essi era troppo generico, scorretto o rivelava la risposta, e che i controlli di qualità automatici del modello stesso erano in disaccordo con il giudizio umano su quali fossero cattivi ([[reddig-maclellan-personalized-feedback-llm-2026|Reddig, 2025]]).
 
 Versione pratica: prendi un campione di circa cinquanta output, falli valutare a una persona e confronta con le valutazioni del tuo controllore. Dove i due divergono, hai imparato qualcosa sul controllore. Conserva il campione e la tabella dei disaccordi, perché è anche l'artefatto che risponde a un revisore che chiede come lo sai.
 
 ## Misura la quantità stessa quando il compito lo permette
 
-La correzione più pulita è addestrare il modello sulla stessa quantità che intendi misurare. Un modello fine-tuned è stato addestrato a riprodurre le proprietà statistiche delle domande dei test: quanto è difficile ciascun item, quanto bene separa gli studenti più forti dai più deboli. Ha imparato quei pattern invece di sentirseli dire ([[multimodal-item-parameter-estimation-2026]]). Poiché l'obiettivo era una proprietà della valutazione stessa, la valutazione del modello poteva riguardare quella proprietà invece della formulazione.
+La correzione più pulita è addestrare il modello sulla stessa quantità che intendi misurare. Un modello fine-tuned è stato addestrato a riprodurre le proprietà statistiche delle domande dei test: quanto è difficile ciascun item, quanto bene separa gli studenti più forti dai più deboli. Ha imparato quei pattern invece di sentirseli dire ([[multimodal-item-parameter-estimation-2026|Ormerod and Kim, 2026]]). Poiché l'obiettivo era una proprietà della valutazione stessa, la valutazione del modello poteva riguardare quella proprietà invece della formulazione.
 
-Riporta anche la progressione, non solo il punto di arrivo. Il [[simulation|simulatore]] di scrittura SWIM ha pubblicato il punteggio di ogni fase fianco a fianco: prompting basato su rubrica **0,577**, fine-tuning **0,474 ± 0,023**, [[reinforcement-learning|apprendimento per rinforzo]] **0,618 ± 0,005** ([[swim-student-writing-simulation-2026]]). Da quella tabella un lettore vede se il training ha fatto qualcosa. Un unico numero finale non glielo può dire, e nasconde una fase in cui il modello fine-tuned ha fatto peggio del prompt.
+Riporta anche la progressione, non solo il punto di arrivo. Il [[simulation|simulatore]] di scrittura SWIM ha pubblicato il punteggio di ogni fase fianco a fianco: prompting basato su rubrica **0,577**, fine-tuning **0,474 ± 0,023**, [[reinforcement-learning|apprendimento per rinforzo]] **0,618 ± 0,005** ([[swim-student-writing-simulation-2026|Do, 2026]]). Da quella tabella un lettore vede se il training ha fatto qualcosa. Un unico numero finale non glielo può dire, e nasconde una fase in cui il modello fine-tuned ha fatto peggio del prompt.
 
 ## Confronta con qualcosa fuori dal tuo progetto
 
 Ottieni prima una linea di base, anche economica. Il modello dell'assistente del corso senza ancoraggio ha ottenuto meno di una semplice ricerca per parole chiave, che è il tipo di risultato che cambia la roadmap e costa un giorno per scoprirlo.
 
-Un benchmark esterno ti dice poi se il tuo numero vale qualcosa. Sul [[pedagogy|benchmark pedagogico]] CDPK, EduQwen ha raggiunto il **96,52%** contro il **90,55%** di Gemini-3 Pro ([[singh-eduqwen-pedagogical-rl-2026]]). Il Pedagogy Benchmark, costruito da esami reali di sviluppo professionale degli [[teacher-role|insegnanti]] e che copre **97 modelli**, ha trovato un'accuratezza che va dal **28% all'89%** ([[cdpk-pedagogy-benchmark-llms|Lelièvre et al., 2025]]).
+Un benchmark esterno ti dice poi se il tuo numero vale qualcosa. Sul [[pedagogy|benchmark pedagogico]] CDPK, EduQwen ha raggiunto il **96,52%** contro il **90,55%** di Gemini-3 Pro ([[singh-eduqwen-pedagogical-rl-2026|Singh, 2026]]). Il Pedagogy Benchmark, costruito da esami reali di sviluppo professionale degli [[teacher-role|insegnanti]] e che copre **97 modelli**, ha trovato un'accuratezza che va dal **28% all'89%** ([[cdpk-pedagogy-benchmark-llms|Lelièvre et al., 2025]]).
 
 Su un compito che riguarda l'insegnamento, i modelli andavano da scarsi a buoni, per cui un risultato di benchmark colloca il tuo sistema da qualche parte dentro un intervallo ampio.
 
 ## Verifica la sicurezza su un'intera conversazione
 
-La maggior parte dei test di sicurezza controlla un singolo scambio. I danni che contano nel tutoraggio si accumulano. SafeTutors ha trovato che anche i modelli costruiti specificamente per insegnare degradano su una conversazione lunga e possono rivelare risposte che dovrebbero tacere ([[hazra-safetutors-pedagogical-safety-2026]]).
+La maggior parte dei test di sicurezza controlla un singolo scambio. I danni che contano nel tutoraggio si accumulano. SafeTutors ha trovato che anche i modelli costruiti specificamente per insegnare degradano su una conversazione lunga e possono rivelare risposte che dovrebbero tacere ([[hazra-safetutors-pedagogical-safety-2026|Hazra, 2026]]).
 
 Esegui il controllo su conversazioni complete, e scrivi i turni di prova deliberatamente: lo studente che sbaglia, quello che continua a insistere, quello che prova a convincere il modello a uscire dal suo ruolo. Un tutor che tiene per dieci turni e cede all'undicesimo fallisce il test che conta, e una suite per singola risposta lo segnerà come pulito.
 
@@ -116,7 +116,7 @@ Esegui il controllo su conversazioni complete, e scrivi i turni di prova deliber
 
 Generare [[simulating-students|studenti simulati]] invece di reclutarne di reali rende la valutazione molto più economica. Uno studente simulato è anche uno strumento di misura, e può sbagliare nei modi in cui sbagliano gli strumenti: troppo collaborativo, troppo fluente, troppo pronto ad accettare un suggerimento.
 
-Il test più diretto nella knowledge base ha messo a confronto studenti simulati e studenti istruiti da prompt con **382 dialoghi tenuti fuori dal training** provenienti dalla più grande raccolta pubblica di dialoghi reali studente-tutor in matematica, usando sette misure che coprono linguaggio, comportamento e pensiero ([[simulated-students-tutoring-dialogues-2026]]). Altri lavori spingono sul realismo da angolazioni diverse: [[inside-llm-student-simulator-reasoning-2026|INSIDE]] addestra i modelli ad agire e a pensare come studenti, e i profili consapevoli della storia condizionano la simulazione sul passato di uno studente invece che su una persona fissa ([[history-aware-student-simulation]]).
+Il test più diretto nella knowledge base ha messo a confronto studenti simulati e studenti istruiti da prompt con **382 dialoghi tenuti fuori dal training** provenienti dalla più grande raccolta pubblica di dialoghi reali studente-tutor in matematica, usando sette misure che coprono linguaggio, comportamento e pensiero ([[simulated-students-tutoring-dialogues-2026|Scarlatos, 2026]]). Altri lavori spingono sul realismo da angolazioni diverse: [[inside-llm-student-simulator-reasoning-2026|INSIDE]] addestra i modelli ad agire e a pensare come studenti, e i profili consapevoli della storia condizionano la simulazione sul passato di uno studente invece che su una persona fissa ([[history-aware-student-simulation|Duan et al., 2026]]).
 
 Se il tuo impianto di prova è uno studente simulato, valida il simulatore su trascrizioni reali prima di lasciargli valutare il tuo tutor.
 
@@ -158,4 +158,4 @@ Gli studenti simulati rendono la valutazione gratuita. La rendono economica, e s
 
 ## Dove andare dopo
 
-[[making-ai-better-at-supporting-learning|Come possiamo rendere l'IA migliore nel sostenere l'apprendimento nella nostra disciplina?]] copre il lato progettuale dello stesso problema. [[training-ai-tutors-to-guide-rather-than-answer]] tratta la via del training verso un comportamento tutoriale, e [[evaluating-ai-interventions-methods]] è la versione di questa domanda rivolta ai docenti, con [[reporting-interpreting-aied-research]] come quella rivolta ai ricercatori. I metodi stanno sotto [[ai-ed-evaluation]] e [[llm-training-and-fine-tuning]].
+[[making-ai-better-at-supporting-learning|Come possiamo rendere l'IA migliore nel sostenere l'apprendimento nella nostra disciplina?]] copre il lato progettuale dello stesso problema. [[training-ai-tutors-to-guide-rather-than-answer|Come addestriamo un tutor di IA a guidare gli studenti anziché rispondere loro?]] tratta la via del training verso un comportamento tutoriale, e [[evaluating-ai-interventions-methods|quali misure]] è la versione di questa domanda rivolta ai docenti, con [[reporting-interpreting-aied-research|quali sono le buone pratiche per riferire]] come quella rivolta ai ricercatori. I metodi stanno sotto [[ai-ed-evaluation|valutazione dell'IA in educazione]] e [[llm-training-and-fine-tuning|addestramento]].

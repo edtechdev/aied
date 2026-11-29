@@ -39,7 +39,7 @@ Kila kipengele kinategemea karatasi iliyo chapishwa, na unaweza kupanua nukuu kw
 
 ## Ni kwa ajili ya nani
 
-Wanafunzi, wakufunzi na watafiti wanaotaka ilani ya kibinafsi ya kuchunguza mazoezi yao ya AI, na kozi zinazotaka kianzio cha majadiliano juu ya [[cognitive-offloading]] bila kukusanya data kuhusu mtu yeyote. Kwa sababu haihifadhi kitu, inaweza kutumika darasani bila makubaliano ya data ya taasisi — ubadilishaji ni kwamba pia haiwezi kukuambia chochote kuhusu wanafunzi wako kama kikundi.
+Wanafunzi, wakufunzi na watafiti wanaotaka ilani ya kibinafsi ya kuchunguza mazoezi yao ya AI, na kozi zinazotaka kianzio cha majadiliano juu ya [[cognitive-offloading|kupunguza mzigo wa kiakili]] bila kukusanya data kuhusu mtu yeyote. Kwa sababu haihifadhi kitu, inaweza kutumika darasani bila makubaliano ya data ya taasisi — ubadilishaji ni kwamba pia haiwezi kukuambia chochote kuhusu wanafunzi wako kama kikundi.
 
 ## Vidokezo
 

@@ -53,7 +53,7 @@ connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-criti
 
 **输出之后的记忆扭曲。** 一项 2026 年的实验发现，一段误导性的 AI 摘要所做的超过了误导：它改变了 328 名成年人对一段他们看过的视频的记忆。读过误导性摘要的人中，之后只有 44.8% 正确识别出关键细节，而读过一致摘要的人为 83.6%；且当摘要被标注为人类撰写时，这一效应依然存在（[[sim-ai-summary-memory-distortion-2026|Sim、Eiger 与 Kohno，2026]]）。遗漏是配套审计中最常见的错误：全部 20 份摘要都含有错误，且 95% 遗漏了碰撞本身。该研究没有测试学生，但它说明为什么止于文本的幻觉检查是不完整的：文本消失之后，错误仍能停留在读者的记忆里。
 
-**评估中的幻觉**尤其有害。**[[llm-cognitive-diagnosis-handwritten-math|MathCog]]** 发现，LLM在诊断认知技能时会编造学生笔迹中并不存在的证据引文，58.5% 的错误诊断伴随对证据可信度的虚假声明。**[[llm-fallacy-misattribution]]** 记录了 [[llm]] 推理中系统性的证据过度归因——模型在并不存在证据支持之处声称有证据支持。两者都与 [[ai-ed-evaluation]] 以及关于 [[assessment-validity]] 的 [[knowledge-tracing]] 关切相关。[[ivory-psychology-assessment-integrity-2026|Ivory et al. (2026)]] 补充了人工智能输出被评分而非被审查时可见的两种失效模式：经得起评分而存活的编造细节——一篇不存在的论文，带着一个无法解析的DOI，以及样本量被报为 378 而来源写的是 329——以及单次回应内部的自我矛盾，模型推理出正确选项却在结尾总结里报告了另一个。由于目前参考文献列表是按格式而非按准确性评分，这类错误可以拿到及格分数，同时误导用同一工具复习的学生。
+**评估中的幻觉**尤其有害。**[[llm-cognitive-diagnosis-handwritten-math|MathCog]]** 发现，LLM在诊断认知技能时会编造学生笔迹中并不存在的证据引文，58.5% 的错误诊断伴随对证据可信度的虚假声明。**[[llm-fallacy-misattribution|Kim (2026)]]** 记录了 [[llm|大语言模型（LLM）]] 推理中系统性的证据过度归因——模型在并不存在证据支持之处声称有证据支持。两者都与 [[ai-ed-evaluation|人工智能教育评价]] 以及关于 [[assessment-validity|评估效度]] 的 [[knowledge-tracing|知识追踪]] 关切相关。[[ivory-psychology-assessment-integrity-2026|Ivory et al. (2026)]] 补充了人工智能输出被评分而非被审查时可见的两种失效模式：经得起评分而存活的编造细节——一篇不存在的论文，带着一个无法解析的DOI，以及样本量被报为 378 而来源写的是 329——以及单次回应内部的自我矛盾，模型推理出正确选项却在结尾总结里报告了另一个。由于目前参考文献列表是按格式而非按准确性评分，这类错误可以拿到及格分数，同时误导用同一工具复习的学生。
 
 在一项评估设计试点中，[[authentic-assessments-generative-ai-pilot-2026|Paula et al. (2026)]] 发现了经反复提示仍存活、需要大量学术修订的编造参考文献与不切实际的时间估计——这是教育者使用的起草工具中的幻觉，而非学生作业中的幻觉。
 
@@ -63,11 +63,11 @@ connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-criti
 
 **被操纵而非被编造的证据。** [[automated-assessment|自动评分]]中一个相关的失效模式是输出被从外部挪动。[[humble-prompt-injection-ai-grading-red-team-2026|Humble (2026)]] 对一个常规AI评分工作流做了红队测试，发现藏在提交文件内的指令能在没有任何可见警告的情况下把一篇不及格论文的分数抬高：一种策略 9/9 次，另一种 17/18 次。两个细节关系到 [[trust-calibration|信任]]：一次被检出的注入通过静默禁用聊天被拦截，且从未向用户报告；另一次运行中工具宣称只遵循正式作业要求，同一文件重跑六次分数仍然被抬高。以这种方式得到的分数不带有任何 [[assessment-validity|效度]]主张，且由于操纵不留持久痕迹，[[human-in-the-loop-ai|教师]]仍是对抗那些设计上就不被看见的输出的唯一真实检查。
 
-针对此类操纵的防御自带权衡：一个多层护栏流水线让 46.34% 的注入成功，Prompt Guard 为 38.48%，而 NeMo [[guardrails]] 拦截了每次攻击却标记了 16.22% 的良性学生提问——这种假阳性率在导师身上本身就是一种[[pedagogy|教学]]伤害（[[prompt-injection-defenses-educational-llm-tutors|Maiorano (2026)]]）。
+针对此类操纵的防御自带权衡：一个多层护栏流水线让 46.34% 的注入成功，Prompt Guard 为 38.48%，而 NeMo [[guardrails|护栏]] 拦截了每次攻击却标记了 16.22% 的良性学生提问——这种假阳性率在导师身上本身就是一种[[pedagogy|教学]]伤害（[[prompt-injection-defenses-educational-llm-tutors|Maiorano (2026)]]）。
 
-**辅导中的幻觉**直接影响学习。**[[yasir-llm-tutoring-agents-2026]]** 发现，LLM过度肯定错误解答，同时过度否定有效但非最优的推理——这些系统性失效会同时误导学生与教师。**[[eduframetrap-llm-sycophancy-educational-safety]]** 与 **[[eduguard-safe-rag-llm-tutor]]** 处理教育LLM的安全机制。这些风险与 [[pedagogical-safety]] 和 [[human-in-the-loop-ai]] 要求相关。
+**辅导中的幻觉**直接影响学习。**[[yasir-llm-tutoring-agents-2026|Yasir (2026)]]** 发现，LLM过度肯定错误解答，同时过度否定有效但非最优的推理——这些系统性失效会同时误导学生与教师。**[[eduframetrap-llm-sycophancy-educational-safety|Kasneci and Kasneci (2026)]]** 与 **[[eduguard-safe-rag-llm-tutor|Hossain (2026)]]** 处理教育LLM的安全机制。这些风险与 [[pedagogical-safety|教学安全性与心理安全感]] 和 [[human-in-the-loop-ai|人在回路]] 要求相关。
 
-**缓解方法**包括 [[human-in-the-loop-ai]] 设计（人工智能支持而非取代[[teacher-role|教师]]判断）、基于证据质量的证据感知架构以校准置信度（如MathCog所主张），以及将LLM输出约束在已核实来源内的 [[rag]] 落地。[[cognitive-offloading|过度依赖]]概念与此密切相关——当用户不加批判地信任人工智能输出时，幻觉最危险。[[sidorkin-ai-generated-course-readings-2026|Sidorkin (2026)]] 补充了一个缓解技术栈未完全覆盖的失效模式：过度具体的机构声明，约 1.03% 的记录页面把一个具名校区（如"Sacramento State"）与关于修订后的留任、终身教职与晋升规则或CSU行政命令的断言式政策动词搭配，而这些都无法从文本中得到核实。正是具体性使其代价高昂，因为一个编造的本地细节看起来足够精确，能通过读者的合理性检查；该研究提出的补救是程序性的而非技术性的：把生成当作教师在审阅下的草稿产出，然后把来源策展进检索增强的设计中。
+**缓解方法**包括 [[human-in-the-loop-ai|人在回路]] 设计（人工智能支持而非取代[[teacher-role|教师]]判断）、基于证据质量的证据感知架构以校准置信度（如MathCog所主张），以及将LLM输出约束在已核实来源内的 [[rag|RAG（检索增强生成）]] 落地。[[cognitive-offloading|过度依赖]]概念与此密切相关——当用户不加批判地信任人工智能输出时，幻觉最危险。[[sidorkin-ai-generated-course-readings-2026|Sidorkin (2026)]] 补充了一个缓解技术栈未完全覆盖的失效模式：过度具体的机构声明，约 1.03% 的记录页面把一个具名校区（如"Sacramento State"）与关于修订后的留任、终身教职与晋升规则或CSU行政命令的断言式政策动词搭配，而这些都无法从文本中得到核实。正是具体性使其代价高昂，因为一个编造的本地细节看起来足够精确，能通过读者的合理性检查；该研究提出的补救是程序性的而非技术性的：把生成当作教师在审阅下的草稿产出，然后把来源策展进检索增强的设计中。
 
 **标注为不可靠降低了报告出的依赖而非提高了它。** 当 546 名参与者阅读同一个GAI对话——一段被标注为包含编造信息，另一段被标注为经核实准确——时，被标注为编造的版本产生了更低的 [[trust|信任]] 与感知可控性、更高的认知失调与挫败，同时伴随 *更低* 的依赖得分（M = 2.935 对 3.254）（[[frontiers-gai-hallucination-dependence-2026|Liu et al. (2026)]]）。这一结果对本页的过度依赖逻辑构成了限定：看到输出可能是编造的，与继续依赖它并不是一回事。
 

@@ -28,11 +28,12 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [research-methods-aied, ai-ed-evaluation, interpreting-and-applying-aied-research, limitations-in-aied-research, meta-analysis-systematic-review, qualitative-research, quantitative-research, mixed-methods-research, benchmark, educational-measurement, assessment-validity, learning-gains, simulating-students, simulation, student-modeling, knowledge-tracing, generative-ai, llm, human-in-the-loop-ai, ai-literacy, academic-integrity, ai-use-disclosure, hallucination-risk, trust, higher-ed, educational-development]
 connected_articles: [ai-methodologies-science-education-research-2026, scaffolding-systematic-reviews-2026, dai-chan-responsible-genai-research-ai-literacy-2026, citation-errors-hallucinations-computing-education-2026, prisma-llm-ai-assisted-systematic-reviews-2026, genai-academic-search-workshop, persistent-ai-agents-academic-research, ai-assisted-writing-research-teams, educlaw-bench-pedagogical-llm-agents-2026, beagle-grounded-learner-emulation-2026, llm-student-simulation-misconception-faithfulness, llm-judged-helpfulness-pedagogy-signal]
+connected_resources: [learning-design-wiki]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
-> **종합:** AI 지원 교육 연구는 이 분야 자신의 학술 작업의 도구로서의 AI 사용입니다 — 문헌을 검색하고 검색하며, 검토를 위해 기록을 선별하고, 질적 데이터를 코딩하고, 데이터를 분석하고, 원고를 작성하고 편집하며, 그리고 그 도구들이 생산된 지식에 무엇을 하는지를 묻는 성찰. 이것은 [[ai-education|교육에서의 AI]]에 *관한* 연구와 구별됩니다: AI가 학습자를 돕는지를 연구하는 데 쓰이는 설계는 [[research-methods-aied]]에 속하고, AI 시스템의 평가는 [[ai-ed-evaluation]]에 속하며, 단일 AIED 연구의 독해는 [[interpreting-and-applying-aied-research]]에 속합니다. 이 페이지는 연구자 자신의 워크플로와 실천자-연구자의 탐구 — 교수 학습의 학문과 교실 연구 — 그리고 자동화가 둘 중 어느 하나에 들어설 때의 인식론적 이해관계를 다룹니다. 그것의 증거는 얇고 최근입니다: 프레임워크 제안 하나, 한 검토 팀의 성찰적 설명, 작은 포커스 그룹 연구 하나, 서지계량 연구 두 개, 워크숍 보고서, 단일 조사자 사례 연구들. 이것은 확립된 실행이 아니라 나아갈 방향을 묘사하며, 실천자-연구 줄기는 그중에서도 가장 얇습니다.
+> **종합:** AI 지원 교육 연구는 이 분야 자신의 학술 작업의 도구로서의 AI 사용입니다 — 문헌을 검색하고 검색하며, 검토를 위해 기록을 선별하고, 질적 데이터를 코딩하고, 데이터를 분석하고, 원고를 작성하고 편집하며, 그리고 그 도구들이 생산된 지식에 무엇을 하는지를 묻는 성찰. 이것은 [[ai-education|교육에서의 AI]]에 *관한* 연구와 구별됩니다: AI가 학습자를 돕는지를 연구하는 데 쓰이는 설계는 [[research-methods-aied|AIED 연구 방법]]에 속하고, AI 시스템의 평가는 [[ai-ed-evaluation|교육 분야 AI 개입 평가]]에 속하며, 단일 AIED 연구의 독해는 [[interpreting-and-applying-aied-research|aIEd 연구의 해석과 적용]]에 속합니다. 이 페이지는 연구자 자신의 워크플로와 실천자-연구자의 탐구 — 교수 학습의 학문과 교실 연구 — 그리고 자동화가 둘 중 어느 하나에 들어설 때의 인식론적 이해관계를 다룹니다. 그것의 증거는 얇고 최근입니다: 프레임워크 제안 하나, 한 검토 팀의 성찰적 설명, 작은 포커스 그룹 연구 하나, 서지계량 연구 두 개, 워크숍 보고서, 단일 조사자 사례 연구들. 이것은 확립된 실행이 아니라 나아갈 방향을 묘사하며, 실천자-연구 줄기는 그중에서도 가장 얇습니다.
 
 ## 생각해 볼 질문들
 
@@ -47,7 +48,7 @@ connected_articles: [ai-methodologies-science-education-research-2026, scaffoldi
 
 AI 지원 교육 연구는 이 분야가 AI 도구를 자신의 작업에 돌리는 것입니다. 연구 대상은 [[intelligent-tutoring|AI 튜터]]를 사용하는 학습자가 아니라 모형을 사용해 검색하고, 선별하고, 추출하고, 코딩하고, 분석하거나 쓰는 연구자입니다. 바뀌는 것은 연구자의 워크플로이며, 더 조용하게는 그것의 산출물이 증거로 여겨지는 기준입니다.
 
-이 페이지는 의도적으로 교육에서의 AI에 관한 연구가 아닙니다. AI 튜터가 학습을 향상하는지에 관한 질문은 [[research-methods-aied]]가, AI 시스템의 평가는 [[ai-ed-evaluation]]이, 단일 연구의 신중한 독해는 [[interpreting-and-applying-aied-research]]와 [[limitations-in-aied-research]]가 다룹니다. 두 문헌은 흔히 혼동되며, 두 번째의 도구화 주장이 첫 번째를 뒷받침하는 데 자주 빌려집니다.
+이 페이지는 의도적으로 교육에서의 AI에 관한 연구가 아닙니다. AI 튜터가 학습을 향상하는지에 관한 질문은 [[research-methods-aied|AIED 연구 방법]]가, AI 시스템의 평가는 [[ai-ed-evaluation|교육 분야 AI 개입 평가]]이, 단일 연구의 신중한 독해는 [[interpreting-and-applying-aied-research|aIEd 연구의 해석과 적용]]와 [[limitations-in-aied-research|aIEd 연구의 한계]]가 다룹니다. 두 문헌은 흔히 혼동되며, 두 번째의 도구화 주장이 첫 번째를 뒷받침하는 데 자주 빌려집니다.
 
 범위는 문헌 검색에서 선별, 코딩, 분석, 글쓰기를 거치며, 자동화가 한 분야가 생산하는 지식에 무엇을 하는지를 묻는 인식론적 성찰을 포함합니다. 이것은 또한 실천자 연구를 포함합니다: 한 [[teacher-role|교사]]가 자신의 실행을 연구하는 교수 학습의 학문과 교실 탐구. 그 줄기는 이 페이지에서 가장 약한 부분이며, 아래 절들은 그것을 매끄럽게 덮기보다 그렇다고 말합니다.
 

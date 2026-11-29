@@ -20,6 +20,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [learner-identity, business-education, cs-education, math-education, physics-education, computational-thinking, k-12, higher-ed, intelligent-tutoring, automated-assessment, formative-assessment, personalized-learning, llm, discipline-specific-aied, teacher-education, chemistry-education, biology-education]
 connected_articles: [ai-pedagogical-accompaniment-amico, lnenicka-secondary-students-genai-stem-2026, dai-chatbots-problem-posing-primary-2026, jiang-chatgpt-inquiry-steam-review-2026, niri-steam-ai-literacy-review-2026, bin-bakheet-adaptive-ai-stem-deep-learning-2026, chen-preservice-teachers-chatgpt-lpa-2026, zhang-ct-ai-training-test-2026, liu-tool-tutor-crutch-programming-2026, becker-chatgpt-typology-physics-2026, ai-powered-personalized-learning-elementary-fractions-2026, concept-catalyst-engineering-scaffolds, generative-ai-reduced-study-time-math, avraamidou-ai-colonization-science-education, ai-science-chemistry-education-systematic-review-2025, ai-information-extraction-undergraduate-thesis-2026, simulation-assisted-drone-learning-stem-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, ai-supported-instruction-stem-meta-analysis-2026, caee-digital-twins-stem-education-systematic-review-2026, structured-genai-training-physics-problem-solving-rct-2026, intelligent-tutoring-mathematics-education-review-2026]
+connected_resources: [teacher-dev]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -46,7 +47,7 @@ connected_articles: [ai-pedagogical-accompaniment-amico, lnenicka-secondary-stud
 - **計算機科学：** [[cs-education|計算機科学教育]]は最も研究の多い STEM の下位領域です——[[code-review-genai-cs1|コードレビュー]]、[[debugtracker-classroom-debugging|デバッグツール]]、[[prompt-problems-nl-programming-mistakes|プロンプトに関する研究]]。
 - **工学：** [[concept-catalyst-engineering-scaffolds|工学の足場かけ]]、[[structured-ai-demonstrations-engineering-mechanics|力学の実演]]、[[ai-engineering-education-balancing-act|カリキュラムの両立]]が AI を[[engineering-education|工学教育]]に届けます。
 - **学部生の研究への足場かけ：** [[ai-information-extraction-undergraduate-thesis-2026|An および同僚（2026年）]]は、4 つの STEM 学部にわたり、研究論文を構造化され比較可能なデータセットに変換する AI システムを試行的に運用し、学部生の卒業研究の完成を支援しました。結果（学生 20 名、文献 80 件）は、実験パラメータの抽出で 90% 超、文献レビューの時間で約 65% の削減、影響力のある実験変数を学生が特定する能力の 50% の向上を示しました——これは、[[generative-ai|AI]]による足場かけを受けた[[higher-ed|学部生の研究]]が、STEM 教育における研究リテラシーと認識論的認知をどう強めうるかの証拠です。
-- **シミュレーションによる支援を伴う教授：** ドローンを用いた STEM 教育において、[[teacher-role|教員]]と AI が共同設計した[[simulation]]の足場かけは、同一のハンズオンの[[curriculum-design|カリキュラム]]に対して、30 名の中学生を対象に、シミュレーションによる支援を伴う教授が優れた[[learning-gains|学習成果]]をもたらすかどうかを検討する形で評価されました。生成 AI の役割は内容制作を加速することであり、教員の関与が教育学的な妥当性と文脈的な適切さを保ちました。
+- **シミュレーションによる支援を伴う教授：** ドローンを用いた STEM 教育において、[[teacher-role|教員]]と AI が共同設計した[[simulation|シミュレーション]]の足場かけは、同一のハンズオンの[[curriculum-design|カリキュラム]]に対して、30 名の中学生を対象に、シミュレーションによる支援を伴う教授が優れた[[learning-gains|学習成果]]をもたらすかどうかを検討する形で評価されました。生成 AI の役割は内容制作を加速することであり、教員の関与が教育学的な妥当性と文脈的な適切さを保ちました。
 - **成果は足場かけされた群に有利でした。** シミュレーション群は、カリキュラムに整合した STEM の知識（M = 3.00 対 2.06、t(28) = 2.23、p = .034、d = 0.82）と21世紀のコンピテンシー（d = 1.52）で、ハンズオン群を上回りました（[[simulation-assisted-drone-learning-stem-2026|Yeungら（2026）]]）。
 - **STEM におけるデジタルツイン：試作が測定された学習を追い越している。** 11の高等教育研究の PRISMA レビューは、そのすべてが動作するハードウェア同期の試作を示したものの、統計的に有意な学習の伸びを報告したのは3件（27.3%）のみであり、開発の複雑さと社会的相互作用の減少が繰り返し現れる障壁でした（[[caee-digital-twins-stem-education-systematic-review-2026|Pelayo-Gonzálezら、2026]]）。
 - **STEAM の[[arts-and-media-education|美術教育]]における AI 支援の計画：** 子どもの STEAM 美術教育の教員を対象とした実験研究（[[luo-tahir-chatgpt-steam-lesson-planning-2026|Luo と Tahir 2025]]）は、ChatGPT の支援を受けた授業案が、専門家による評価の質で教員が作成したものを上回ったことを見出しました（中央値 20.5 対 17.6、p = .002、大きな効果、教授 6 名による評価）。教員は効率性と学際的な統合の向上を報告しました（61% が 4+ と評価）。この結果は、教員の委任の仕方を通じて得られたものです——最も有用だったのは、自分で概要を示した授業案の内容の空白を ChatGPT に埋めさせることでした——これは、AI は、教員が課題を構造化し産出を批判的に評価するときに（計画全体をモデルに手渡すのではなく）STEM/STEAM の仕事を高める、という繰り返し現れる点を裏づけています。
@@ -80,10 +81,10 @@ STEM の構造化された知識表象、検証可能な答え、計算思考思
 
 ## STEM の教員への示唆
 
-- **教科に適した AI を選ぶ。** STEM は数学（チューリング）、物理学（[[socratic-method|ソクラテス式対話]]、[[simulation]]）、計算機科学（コード生成、レビュー）、工学（設計、労働力）にわたります——1 つの汎用チャットボットがすべてに合うと思い込むのではなく、各下位領域の特徴的な[[pedagogy|教育法]]に合った道具を選びましょう。
+- **教科に適した AI を選ぶ。** STEM は数学（チューリング）、物理学（[[socratic-method|ソクラテス式対話]]、[[simulation|シミュレーション]]）、計算機科学（コード生成、レビュー）、工学（設計、労働力）にわたります——1 つの汎用チャットボットがすべてに合うと思い込むのではなく、各下位領域の特徴的な[[pedagogy|教育法]]に合った道具を選びましょう。
 - **AI の構造的適合という利点を使うが、推論は守る。** STEM の検証可能な答えはそれを最も AI に扱いやすい領域にしますが、過度の依存と答えの置き換えに対しては、AI を構造化され習熟度志向のワークフローに埋め込むことで警戒しましょう。
 - **STEM のコース全体に AI リテラシーを埋め込む。** 研究（[[zha-ai-literacy-biology-case-study|生物学]]、[[ai-tpack-preservice-math-teachers|数学の教員養成]]）は、STEM の文脈が AI の学習を支えることを示しています——それらを孤立させるのではなく、自然に生じる場所で AI の概念を統合しましょう。
-- **AI の導入における[[equity-in-ai-education|公正]]とアクセスに注意する。** STEM の AI ツールは中立ではありません。採点のバイアス、[[digital-divide]]のアクセス、[[culturally-relevant-pedagogy|文化的に関連した]]設計を、導入しながら監視しましょう。
+- **AI の導入における[[equity-in-ai-education|公正]]とアクセスに注意する。** STEM の AI ツールは中立ではありません。採点のバイアス、[[digital-divide|デジタルデバイド]]のアクセス、[[culturally-relevant-pedagogy|文化的に関連した]]設計を、導入しながら監視しましょう。
 
 ## よくある誤解
 

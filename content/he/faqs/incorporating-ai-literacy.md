@@ -2,6 +2,7 @@
 title: "כיצד ישלב אוריינות AI בקורס שלי?"
 created: "2026-10-12T21:25:00-04:00"
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
+connected_podcasts: [friction-is-your-friend]
 weight: 86
 foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
@@ -163,4 +164,4 @@ ai_assist:
 
 ## לאן ממשיכים מכאן
 
-[[ai-literacy-evidence|מה הראיה על התערבויות באוריינות AI בהשכלה גבוהה?]] היא ההערכה הישרה של כמה הבסיס הזה חזק ואיפה הוא מדלדל. [[how-ai-impacts-students|כיצד AI משפיע על סטודנטים]] מכסה את צד הסטודנטים, [[verify-ai-output]] מכסה את הרגל האימות שהסטודנטים צריכים, ו-[[ai-literacy-assessment-misalignment|Zhang et al., 2026]] הוא המקום ללכת אליו אם אתם בונים את המדד ולא את השיעור. [[cognitive-offloading|הסתמכות יתר]] מסביר את המנגנון שמתחת לכלל ההתחייבות-קודם.
+[[ai-literacy-evidence|מה הראיה על התערבויות באוריינות AI בהשכלה גבוהה?]] היא ההערכה הישרה של כמה הבסיס הזה חזק ואיפה הוא מדלדל. [[how-ai-impacts-students|כיצד AI משפיע על סטודנטים]] מכסה את צד הסטודנטים, [[verify-ai-output|כיצד אלמד את הסטודנטים לאמת תוצרי בינה מלאכותית?]] מכסה את הרגל האימות שהסטודנטים צריכים, ו-[[ai-literacy-assessment-misalignment|Zhang et al., 2026]] הוא המקום ללכת אליו אם אתם בונים את המדד ולא את השיעור. [[cognitive-offloading|הסתמכות יתר]] מסביר את המנגנון שמתחת לכלל ההתחייבות-קודם.

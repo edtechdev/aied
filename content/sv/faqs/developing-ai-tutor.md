@@ -24,7 +24,6 @@ ai_assist:
     agent: hermes-agent
 ---
 
-
 *Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*
 
 Din handledare är tre veckor från en pilot. Chatten fungerar, modellen förklarar en derivata prydligt, och den interna demon fick applåder. Sedan ställer någon från det universitetspedagogiska centret frågan som din spec inte har något fält för: efter en termin med den här saken, kommer studenterna att lösa ett problem när den inte är i rummet? Det du har är en funktionslista. Det du inte har är en enda mening som säger vad studenten måste kunna göra på egen hand när kursen är slut.

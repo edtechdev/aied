@@ -2,6 +2,8 @@
 title: "Hur utformar jag lärarutveckling för AI som faktiskt förändrar praktiken?"
 created: "2026-09-16T15:58:20-04:00"
 connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
+connected_videos: [educators-ai-evolution]
+connected_podcasts: [orchestrators-not-sages]
 weight: 65
 type: faq
 foundations: [educational-development, teacher-role, teacher-ai-competency]
@@ -11,9 +13,9 @@ audience: [faculty developers, administrators]
 discipline: [teacher education]
 level: [higher ed, k 12]
 institutions: [change-management]
-updated: "2026-11-08T04:14:23-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 translation_of: faqs/faculty-development-ai
-source_updated: "2026-11-06T13:59:54-05:00"
+source_updated: "2026-11-20T08:06:12-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
@@ -57,7 +59,6 @@ Ytterligare två resultat förklarar varför demonstrationer inte färdas. I [[p
 Vad studierna har gemensamt: lärandet kom från att kritisera och revidera material. Människor förbättrar saken framför sig, och de förbättrar den snabbare när en kollega läser den också.
 
 Forskningskompetens kan vara målet, inte en bieffekt. I ett sex veckor långt AI-stött program med 105 kemilärare förbättrades varje mätt dimension från förtest till eftertest (Cohens dz = 0,47 till 0,63), och den största förändringen var forskningskompetens, som steg från 3,50 (SD = 0,88) till 4,16 (SD = 0,52; dz = 0,63) ([[ussenbay-chemistry-teachers-ai-professional-development-2026|Ussenbay m.fl. (2026)]]). Lärarna gick från att beskriva AI som ett verktyg för informationssökning och skrivande till att beskriva det som stöd för forskningsplanering och datainformerade beslut. Designen var en enkelgruppsstudie före–efter, så behandla vinsten som programevidens snarare än en kausal effekt; det den tillför är ett konkret sätt att göra forskarrollen till en del av samma fortbildningscykel.
-
 
 ## Sluta behandla färdighet som den saknade pusselbiten
 
@@ -147,7 +148,7 @@ Ett institutionellt mandat kommer att bära programmet. Kazakstan-koefficienten 
 
 **2.** Skriv om agendan så att första sessionen börjar på den artefakten, och lägg verifiering, redovisning och riskkontroll som kolumner i mallen deltagarna bär med sig hela veckan.
 
-**3.** Flytta en session till bedömningsmallar och [[assessment|bedömningsdesign]], och låt deltagarna gå därifrån med mallen skriven.
+**3.** Flytta en session till [[rubrics|bedömningsmallar]] och [[assessment|bedömningsdesign]], och låt deltagarna gå därifrån med mallen skriven.
 
 **4.** Få en mening skriftligt från dekanen eller prorektorn om att experimenterande är sanktionerat, och skydda sedan timmarna formellt så att de inte absorberas.
 

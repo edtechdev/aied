@@ -127,6 +127,6 @@ Pomáhá zkoumání v měřítku, ve kterém student může jednat: které úkol
 
 ## Kam dál
 
-[[career-development-and-readiness]] je pojmová stránka pro zaměstnatelnost, adaptabilitu a důkazy o pracovní síle a [[ai-literacy]] pokrývá, co gramotnost znamená nad rámec obsluhy nástrojů. Pro zabudování do konkrétního kurzu viz [[incorporating-ai-literacy|zabudování gramotnosti v oblasti AI]] a [[faculty-ai-competencies|jaké kompetence potřebují pedagogové]].
+[[career-development-and-readiness]] je pojmová stránka pro zaměstnatelnost, adaptabilitu a důkazy o pracovní síle a [[ai-literacy|gramotnost v oblasti AI]] pokrývá, co gramotnost znamená nad rámec obsluhy nástrojů. Pro zabudování do konkrétního kurzu viz [[incorporating-ai-literacy|zabudování gramotnosti v oblasti AI]] a [[faculty-ai-competencies|jaké kompetence potřebují pedagogové]].
 
 Pro [[assessment|design hodnocení]], který činí podporovaný a samostatný výkon rozlišitelnými, viz [[redesign-assessment-ai-era|přepracování hodnocení v éře AI]] a [[ai-grading-fairness-reliability|hodnocení od AI]]. Pro to, jak zabránit tomu, aby se podpora stala závislostí, viz [[reducing-over-reliance|snížení nadměrné závislosti]].

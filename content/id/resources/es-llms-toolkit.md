@@ -47,4 +47,4 @@ Perangkat ini adalah prototipe penelitian, bukan integrasi LMS atau layanan tuto
 
 ## Konsep terkait
 
-[[intelligent-tutoring]], [[llm]], [[agentic-ai]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]
+[[intelligent-tutoring|Tutoring cerdas]], [[llm|model bahasa besar]], [[agentic-ai|AI agensik]], [[knowledge-tracing|pelacakan pengetahuan]], [[assessment|penilaian]], [[explainable-ai|AI yang dapat dijelaskan]]

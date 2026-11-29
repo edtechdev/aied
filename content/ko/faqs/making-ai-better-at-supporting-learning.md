@@ -48,7 +48,7 @@ ai_assist:
 
 **2.** 여러분 자신의 자료에 대한 검색을 모델 앞에 두십시오. 여기서 보고된 비용 대비 가장 큰 단일 이득이며, 되돌릴 수 있습니다.
 
-**3.** 루브릭에 맞춰 프롬프트를 공학하고 개선이 멈출 때까지 반복하십시오. 정체 구간이 훈련이 무언가를 더할 수 있다는 신호입니다.
+**3.** [[rubrics|루브릭]]에 맞춰 프롬프트를 공학하고 개선이 멈출 때까지 반복하십시오. 정체 구간이 훈련이 무언가를 더할 수 있다는 신호입니다.
 
 **4.** 목표가 안정적이고 좁을 때 [[llm-training-and-fine-tuning|LoRA]]로 가중치를 적응시키십시오. 형식, 루브릭, 읽기 수준, 분과 어휘입니다.
 
@@ -177,4 +177,4 @@ SWIM 수치를 주의해서 읽으십시오. 중간 단계가 뒤로 갔기 때�
 
 ## 다음으로 갈 곳
 
-[[training-ai-tutors-to-guide-rather-than-answer|AI 튜터가 답하는 대신 안내하도록 어떻게 훈련합니까?]]는 사후 훈련 부분을 자세히 다룹니다. [[checking-whether-educational-ai-works|교육용 AI가 올바르게 작동하는지 어떻게 알 수 있습니까?]]는 그중 무엇이 통했는지 판별하는 방법을 다룹니다. [[developing-ai-tutor|효과적인 AI 튜터를 개발하는 모범 사례는 무엇입니까?]]는 같은 목표의 상호작용 설계 측면이고, [[designing-educational-ai-software|교육용 AI 소프트웨어를 설계하는 모범 사례는 무엇입니까?]]는 그것을 둘러싼 시스템을 다룹니다. 전체 개념 페이지는 [[llm-training-and-fine-tuning]]입니다.
+[[training-ai-tutors-to-guide-rather-than-answer|AI 튜터가 답하는 대신 안내하도록 어떻게 훈련합니까?]]는 사후 훈련 부분을 자세히 다룹니다. [[checking-whether-educational-ai-works|교육용 AI가 올바르게 작동하는지 어떻게 알 수 있습니까?]]는 그중 무엇이 통했는지 판별하는 방법을 다룹니다. [[developing-ai-tutor|효과적인 AI 튜터를 개발하는 모범 사례는 무엇입니까?]]는 같은 목표의 상호작용 설계 측면이고, [[designing-educational-ai-software|교육용 AI 소프트웨어를 설계하는 모범 사례는 무엇입니까?]]는 그것을 둘러싼 시스템을 다룹니다. 전체 개념 페이지는 [[llm-training-and-fine-tuning|LLM 훈련과 미세 조정]]입니다.

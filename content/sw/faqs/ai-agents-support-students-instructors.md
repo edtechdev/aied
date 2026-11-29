@@ -104,4 +104,4 @@ Upatikanaji hufunga pengo la usawa. Upatikanaji usio sawa wa mifumo yenye uwezo 
 
 ## Wapi kwenda baadaye
 
-[[developing-ai-tutor]] inashughulikia ujenzi unaowaelekea wanafunzi kutoka lengo hadi ngazi ya msaada, na [[evaluating-ai-interventions-methods]] inashughulikia kama kifaa kilifanya kazi. [[intelligent-tutoring]] na [[ai-literacy]] zinatoa msamiati wa ubunifu ambao mapendekezo yanadhania.
+[[developing-ai-tutor|Mbinu bora za kukuza mwalimu wa AI mwenye ufanisi ni zipi?]] inashughulikia ujenzi unaowaelekea wanafunzi kutoka lengo hadi ngazi ya msaada, na [[evaluating-ai-interventions-methods|vipimo]] inashughulikia kama kifaa kilifanya kazi. [[intelligent-tutoring|Ufafanuzi wa akili bandia]] na [[ai-literacy|ujuzi wa AI]] zinatoa msamiati wa ubunifu ambao mapendekezo yanadhania.

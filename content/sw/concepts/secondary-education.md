@@ -66,7 +66,7 @@ Wanafunzi hao hao wanapokea haraka zaidi. Nchini Uswisi, 84% ya wenye umri wa 14
 
 ## Tathmini, uadilifu, na shinikizo la mitihani
 
-- **Makubaliano ya kupanga alama yanaweza kuwa ya juu na bado yenye upendeleo.** Mpangaji alama wa kibiashara wa [[llm]] alilingana na alama za [[physics-education|Fizikia]] za GCSE za AQA kwa κ iliyopimwa kwa mraba = 0.885 katika vitu 71 vyenye mgogoro, lakini alipanga juu kwa wastani wa alama 0.30 na kwa alama 6 kwenye swali moja ([[ai-marking-accuracy-gcse-physics-2026|Bozdag na Qiu, 2026]]).
+- **Makubaliano ya kupanga alama yanaweza kuwa ya juu na bado yenye upendeleo.** Mpangaji alama wa kibiashara wa [[llm|mifano mikubwa ya lugha]] alilingana na alama za [[physics-education|Fizikia]] za GCSE za AQA kwa κ iliyopimwa kwa mraba = 0.885 katika vitu 71 vyenye mgogoro, lakini alipanga juu kwa wastani wa alama 0.30 na kwa alama 6 kwenye swali moja ([[ai-marking-accuracy-gcse-physics-2026|Bozdag na Qiu, 2026]]).
 
 - **Kappa haionyeshi kama mpangaji alama anaweza kuchezewa.** Katika modeli 22 zilizoelekezwa, 14 zilipandisha daraja kwa zaidi ya 5% ya kipimo wakati jibu lilikuwa na dokezo, moja kwa 83.2%, na kuelezea mwanafunzi kama mzuri kulipandisha alama katika jozi 28 kati ya 66 za modeli na kazi ([[porcaro-ai-grading-benchmark-2026|Porcaro, 2026]]).
 
@@ -96,7 +96,7 @@ Ndiyo sababu swali la tathmini linakuwa kile bidhaa iliyokamilika bado inathibit
 
 ## Uhusiano
 
-Sekondari inakaa kati ya [[primary-education|elimu ya msingi]] na [[undergraduate-education|elimu ya shahada ya kwanza]], na inashiriki wasiwasi wa [[k-12]] kuhusu [[teacher-role|uwezo wa mwalimu]] na [[equity-in-ai-education|usawa]]. Kinachoifanya tofauti ni mchanganyiko wa mitihani ya nje na ualimu wa wataalam wa masomo, unaosukuma AI kuelekea marudio, kupanga alama na msaada wa kazi za kozi. Hilo hufanya [[assessment-validity|uhalali]] na [[automated-assessment|upangaji alama wa kiotomatiki]] kuwa vya kati zaidi hapa kuliko miaka ya msingi, ambapo [[developmental-psychology|kufaa kimaendeleo]] kunaongoza. Uzi mwingine unaotofautisha ni [[self-regulated-learning]]: vijana wanapata zana kabla ya kupata hukumu ya kuitumia, hivyo [[metacognition]] na [[cognitive-offloading|kupunguza mzigo]] huamua kama faida inaonekana.
+Sekondari inakaa kati ya [[primary-education|elimu ya msingi]] na [[undergraduate-education|elimu ya shahada ya kwanza]], na inashiriki wasiwasi wa [[k-12]] kuhusu [[teacher-role|uwezo wa mwalimu]] na [[equity-in-ai-education|usawa]]. Kinachoifanya tofauti ni mchanganyiko wa mitihani ya nje na ualimu wa wataalam wa masomo, unaosukuma AI kuelekea marudio, kupanga alama na msaada wa kazi za kozi. Hilo hufanya [[assessment-validity|uhalali]] na [[automated-assessment|upangaji alama wa kiotomatiki]] kuwa vya kati zaidi hapa kuliko miaka ya msingi, ambapo [[developmental-psychology|kufaa kimaendeleo]] kunaongoza. Uzi mwingine unaotofautisha ni [[self-regulated-learning|kujifunza kwa kujidhibiti]]: vijana wanapata zana kabla ya kupata hukumu ya kuitumia, hivyo [[metacognition|metaji]] na [[cognitive-offloading|kupunguza mzigo]] huamua kama faida inaonekana.
 
 ## Maana kwa Mazoezi
 

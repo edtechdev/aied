@@ -36,11 +36,11 @@ connected_articles: [yan-agentivism-learning-theory-ai-2026, layer-sensitive-cog
 - Intuisi umum adalah bahwa 'latihan adalah latihan' — bahwa mengerjakan tugas dengan bantuan membangun keterampilan yang sama dengan mengerjakannya sendiri. Di mana intuisi itu bisa menyesatkan, terutama ketika bantuannya adalah AI yang menyelesaikan penalaran untuk Anda alih-alih menuntun Anda melaluinya?
 - Halaman ini menarik perbedaan antara 'efek dengan' teknologi dan 'efek dari' teknologi — tampil lebih baik saat memakai alat versus menjadi lebih mampu tanpanya. Jika Anda instruktur, perancang, atau siswa, mana dari keduanya yang menjadi tujuan nyata Anda, dan bagaimana Anda tahu Anda telah mencapainya?
 - Bukti menunjukkan bahwa seberapa banyak kerja kognitif yang Anda delegasikan itu penting: mengalihkan tugas permukaan seperti tata bahasa lebih sedikit merugikan transfer daripada mengalihkan penalaran dan struktur yang dalam. Pikirkan terakhir kali Anda memakai AI pada sebuah tugas. 'Lapisan' mana yang Anda delegasikan, dan apa yang diprediksi pilihan itu tentang apa yang akan Anda ingat?
-- Halaman ini mengusulkan kondisi yang mungkin mendukung transfer positif — [[pedagogy|pedagogis]] [[guardrails]], dukungan yang memudar, kalibrasi terhadap kesiapan pembelajar. Jika Anda merancang (atau menjadi pengguna) alat belajar AI, apa yang akan Anda tuntut agar keuntungan saat memakainya menjadi kemampuan yang tahan lama tanpanya?
+- Halaman ini mengusulkan kondisi yang mungkin mendukung transfer positif — [[pedagogy|pedagogis]] [[guardrails|pagar pengaman]], dukungan yang memudar, kalibrasi terhadap kesiapan pembelajar. Jika Anda merancang (atau menjadi pengguna) alat belajar AI, apa yang akan Anda tuntut agar keuntungan saat memakainya menjadi kemampuan yang tahan lama tanpanya?
 
 ## Pendahuluan
 
-Transfer belajar adalah persoalan mendasar dalam [[research-methods-aied|riset]] pendidikan, dan alat AI membuatnya mendesak. Pola empiris yang menentukan, yang didokumentasikan di seluruh studi AI dalam pendidikan, adalah **paradoks transfer**: siswa yang memakai AI biasanya menunjukkan keuntungan segera yang terukur pada tugas di mana AI tersedia, tetapi keuntungan itu sering gagal bertahan — atau bahkan terbalik — ketika AI diambil dan siswa harus menunjukkan pemahaman secara mandiri. Pola ini melibatkan [[cognitive-offloading|Ketergantungan Berlebih]], Teori Beban Kognitif, dan [[metacognition]] sebagai mekanisme yang bekerja, dan terhubung langsung dengan perdebatan tentang desain [[intelligent-tutoring|Tutoring AI]].
+Transfer belajar adalah persoalan mendasar dalam [[research-methods-aied|riset]] pendidikan, dan alat AI membuatnya mendesak. Pola empiris yang menentukan, yang didokumentasikan di seluruh studi AI dalam pendidikan, adalah **paradoks transfer**: siswa yang memakai AI biasanya menunjukkan keuntungan segera yang terukur pada tugas di mana AI tersedia, tetapi keuntungan itu sering gagal bertahan — atau bahkan terbalik — ketika AI diambil dan siswa harus menunjukkan pemahaman secara mandiri. Pola ini melibatkan [[cognitive-offloading|Ketergantungan Berlebih]], Teori Beban Kognitif, dan [[metacognition|metakognisi]] sebagai mekanisme yang bekerja, dan terhubung langsung dengan perdebatan tentang desain [[intelligent-tutoring|Tutoring AI]].
 
 Kesiapan bukan transfer: latihan berbicara berbantuan AI berkaitan dengan [[anxiety-and-stress|kecemasan berbicara]] yang lebih rendah dan kemauan berkomunikasi dengan manusia yang lebih tinggi, namun tidak satu pun dari kedua studi itu mengamati berbicara manusia, sehingga jalur dari latihan AI ke kemampuan komunikatif manusia tetap menjadi usulan pedagogis yang belum teruji ([[ai-speaking-practice-communicative-readiness-2026|Wang & Li (2026)]]).
 
@@ -57,7 +57,7 @@ Basis bukti, yang disintesiskan dalam tinjauan [[stanford-evidence-base-ai-k12-2
 | Studi | Konteks | Efek segera | Efek transfer | Mekanisme |
 |---|---|---|---|---|
 | Bastani et al. (2025) | Matematika sekolah menengah | Nilai latihan lebih tinggi | **~17% lebih buruk** pada ujian akhir buku tertutup | Chatbot serbaguna mengerjakan pekerjaannya |
-| Chen et al. (2025) | Pekerjaan rumah pemrograman | Skor pekerjaan rumah lebih tinggi | **Tidak ada peningkatan** pada ujian tanpa bantuan | Tutor [[llm]] menyelesaikan masalah untuk siswa |
+| Chen et al. (2025) | Pekerjaan rumah pemrograman | Skor pekerjaan rumah lebih tinggi | **Tidak ada peningkatan** pada ujian tanpa bantuan | Tutor [[llm|model bahasa besar]] menyelesaikan masalah untuk siswa |
 | Lehmann et al. (2025) | Pemrograman | Lebih banyak topik tercakup | **Merusak pemahaman**; melebarkan kesenjangan | AI umum untuk pembelajar berkemampuan awal rendah |
 | Stadler et al. (2024) | Riset akademik | Penyelesaian tugas lebih cepat | **Penalaran berkualitas lebih rendah** dibanding pencarian | [[student-engagement|Keterlibatan]] kognitif berkurang |
 | Kosmyna et al. (2025) | Penulisan esai | Kualitas esai lebih tinggi | **83% gagal mengingat** kutipan mereka sendiri | Kepengarangan dialihkan ke luar |
@@ -66,11 +66,11 @@ Kelima studi menunjukkan pola **transfer negatif atau nol** ketika AI serbaguna 
 
 ### Mekanisme yang melemahkan transfer
 
-**Perpindahan metakognitif.** AI yang menyelesaikan penalaran mengurangi kesempatan siswa untuk memantau pemahaman mereka sendiri dan memilih strategi. Siswa yang memakai AI kurang mampu menjelaskan jawaban mereka ketika ditanya. Ini terhubung ke riset [[metacognition]] tentang pemantauan diri dan [[vibe-compiler-metacognition-genai-agency-2026|bukti bahwa mata kuliah terstruktur meningkatkan kompetensi metakognitif sementara asisten LLM mentah tidak]].
+**Perpindahan metakognitif.** AI yang menyelesaikan penalaran mengurangi kesempatan siswa untuk memantau pemahaman mereka sendiri dan memilih strategi. Siswa yang memakai AI kurang mampu menjelaskan jawaban mereka ketika ditanya. Ini terhubung ke riset [[metacognition|metakognisi]] tentang pemantauan diri dan [[vibe-compiler-metacognition-genai-agency-2026|bukti bahwa mata kuliah terstruktur meningkatkan kompetensi metakognitif sementara asisten LLM mentah tidak]].
 
 **Penekanan beban germane.** AI serbaguna tidak hanya mengurangi beban kognitif extraneous (yang mengganggu) tetapi juga beban *germane* — usaha mental produktif yang mengodekan pengetahuan tahan lama. Latihan yang lebih mudah terasa lebih baik tetapi menyimpan jejak yang lebih lemah. Lihat Teori Beban Kognitif dan perbedaan antara [[stanford-evidence-base-ai-k12-2026|AI khusus tutoring vs AI umum]].
 
-**Ketergantungan berlebih / pembalikan keahlian.** Pemula yang diberi jawaban tidak membangun skema. AI umum memberikan jawaban; tutoring yang efektif memberikan panduan terstruktur. Ketika pemula diberi jalan pintas tingkat pakar, pembelajaran terganggu — prinsip [[desirable-difficulties]] secara terbalik.
+**Ketergantungan berlebih / pembalikan keahlian.** Pemula yang diberi jawaban tidak membangun skema. AI umum memberikan jawaban; tutoring yang efektif memberikan panduan terstruktur. Ketika pemula diberi jalan pintas tingkat pakar, pembelajaran terganggu — prinsip [[desirable-difficulties|kesulitan yang diinginkan]] secara terbalik.
 
 **Kinerja yang bergantung pada alat.** Siswa dapat mengoptimalkan untuk affordance spesifik alat AI ([[prompt-engineering|rekayasa prompt]], ketergantungan pada struktur kode yang dihasilkan) alih-alih membangun generalisasi domain — suatu bentuk [[cognitive-offloading-speedup-illusion|pengalihan kognitif]] yang terasa produktif tetapi menggeser pembelajaran tahan lama.
 
@@ -93,20 +93,20 @@ Bukti yang terbatas menunjukkan bahwa transfer mungkin terjadi ketika:
 
 - **Panduan berada di lokasi yang sama dengan pekerjaannya.** Berlawanan dengan pola transfer negatif dalam tabel di atas, perbandingan 36 peserta menemukan pembelajar yang dibantu robot meja mempertahankan skor mereka pada 7.0/10 setelah bantuan ditarik sementara pembelajar berbantuan ChatGPT turun ke 4.4/10, skor transfer jangka pendek 60% lebih tinggi ([[aifred-desk-robotic-ai-guidance-2026|Orlando et al. (2026)]]). Hasilnya adalah transfer jangka pendek yang diukur sekitar 35 menit setelah tugas, tanpa uji retensi tertunda, pada 36 peserta di satu kampus.
 
-Ini selaras dengan riset [[intelligent-tutoring|Tutoring AI]] yang menunjukkan bahwa alat khusus tutoring dengan pagar pengaman pedagogis mengungguli [[conversational-ai|chatbot]] serbaguna, dan dengan prinsip [[scaffolding]] tentang dukungan yang memudar seiring kompetensi tumbuh.
+Ini selaras dengan riset [[intelligent-tutoring|Tutoring AI]] yang menunjukkan bahwa alat khusus tutoring dengan pagar pengaman pedagogis mengungguli [[conversational-ai|chatbot]] serbaguna, dan dengan prinsip [[scaffolding|perancah]] tentang dukungan yang memudar seiring kompetensi tumbuh.
 
 ### Pertanyaan yang belum terjawab
 
 1. **Skala waktu:** Apakah transfer membaik selama pekan/bulan pemakaian, atau ketergantungan justru menguat?
 2. **Perbedaan domain:** Apakah transfer lebih baik di domain terstruktur baik (matematika) vs. domain terstruktur buruk (menulis)?
-3. **Perbedaan individu:** Apakah siswa dengan [[prior-knowledge]] tinggi mengalami kehilangan transfer lebih sedikit daripada pemula?
+3. **Perbedaan individu:** Apakah siswa dengan [[prior-knowledge|pengetahuan awal]] tinggi mengalami kehilangan transfer lebih sedikit daripada pemula?
 4. **Remediasi keterampilan:** Dapatkah sesi latihan eksplisit "AI-off" membalik ketergantungan pada alat?
 
 Pertanyaan skala waktu kini memiliki formalisasi. [[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]] menamai interval pasca-penarikan itu cognitive washout dan memberinya empat luaran kandidat: pantulan elastis, dataran parsial, perancah laten, dan pemulihan berlebih. Keterbalikan, argumen makalah itu, adalah yang menentukan keparahan, dan ia mengusulkan protokol tiga lengan dua puluh dua pekan yang dapat dipraregistrasi untuk mengukurnya. Studi di atas menguji transfer beberapa jam setelah bantuan berakhir, sehingga pekan-pekan sesudahnya adalah bagian dari pertanyaan terbuka pertama halaman ini yang benar-benar masih belum terukur.
 
 ### Koneksi ke konsep terkait
 
-Transfer belajar terhubung ke [[metacognition]] (pemantauan diri atas pemahaman), Teori Beban Kognitif (beban germane vs extraneous), [[desirable-difficulties]] (perjuangan produktif), [[scaffolding]] (dukungan yang memudar), [[cognitive-offloading|Ketergantungan Berlebih]] (ketergantungan pada alat), dan [[sociocultural-learning]] (AI serbaguna beroperasi di luar ZPD dengan menyelesaikan pekerjaan untuk siswa). Ia adalah jembatan antara kinerja terbantu dan pembelajaran sejati — pembeda antara [[stanford-evidence-base-ai-k12-2026]] dan pertanyaan sentral bagi efektivitas [[intelligent-tutoring|Tutoring AI]].
+Transfer belajar terhubung ke [[metacognition|metakognisi]] (pemantauan diri atas pemahaman), Teori Beban Kognitif (beban germane vs extraneous), [[desirable-difficulties|kesulitan yang diinginkan]] (perjuangan produktif), [[scaffolding|perancah]] (dukungan yang memudar), [[cognitive-offloading|Ketergantungan Berlebih]] (ketergantungan pada alat), dan [[sociocultural-learning|pembelajaran sosiokultural]] (AI serbaguna beroperasi di luar ZPD dengan menyelesaikan pekerjaan untuk siswa). Ia adalah jembatan antara kinerja terbantu dan pembelajaran sejati — pembeda antara [[stanford-evidence-base-ai-k12-2026|Walker (2026)]] dan pertanyaan sentral bagi efektivitas [[intelligent-tutoring|Tutoring AI]].
 
 ## Miskonsepsi Umum
 

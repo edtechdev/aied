@@ -71,7 +71,7 @@ Det gjenstående hullet handler om utviklingsbaner for kompetanse, og én ekstra
 
 Fortsatt åpent: bidraget og tidspunktet for første uavhengige forsøk, egenforklaring, innspill fra medstudenter, korrigerende tilbakemelding, hint og gradvis borttaking av støtte, og hvordan hver av dem samvirker med [[prior-knowledge|forkunnskaper]] og oppgavens vanskelighetsgrad.
 
-Teorihullet går parallelt. Å navngi en [[learning-theories|læringsteori]] er ikke å teste en. En studie trenger en teoretisk prediksjon knyttet til en bestemt atferd i systemet og en målbar læringsprosess, og statistisk mediering informerer den forklaringen uten å etablere en kausal mekanisme. [[theory-development-aied|Teoriutvikling i AI i utdanning]] og [[scaffolding|støtte]] fører argumentet videre.
+Teorihullet går parallelt. Å navngi en [[learning-theories|læringsteori]] er ikke å teste en. En studie trenger en teoretisk prediksjon knyttet til en bestemt atferd i systemet og en målbar læringsprosess, og statistisk mediering informerer den forklaringen uten å etablere en kausal mekanisme. [[theory-development-aied|Teoriutvikling]] og [[scaffolding|støtte]] fører argumentet videre.
 
 ## Valider målet før du tolker det
 

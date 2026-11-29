@@ -76,7 +76,7 @@ Outros insistem no argumento cívico: que o padrão dominante de uso abre mão d
 
 O movimento comum é tratar a adoção como uma decisão política e filosófica, e não técnica. A exigência comum é que a educação defina a sua própria agenda. Onde as críticas divergem é no que deve substituir o arranjo atual: as abordagens enativistas querem restaurar a participação corporificada, as abordagens da pedagogia crítica querem tornar o poder visível, as abordagens da infraestrutura querem tornar a seleção contestável, e as abordagens da sustentabilidade querem pôr o valor duradouro da aprendizagem à frente da eficiência ([[komodromos-generative-ai-pedagogical-sustainability-2026|Komodromos (2026)]]).
 
-Esses argumentos também estão em tensão com a autocrítica do próprio campo. Os problemas metodológicos documentados em [[limitations-in-aied-research]] — tamanhos de efeito meta-analíticos inflacionados, incoerência de construtos, a velocidade com que os achados envelhecem — dizem respeito à qualidade da evidência. Estes argumentos dizem respeito aos propósitos que a evidência serve. Um estudo rigoroso da pergunta errada não lhes responde.
+Esses argumentos também estão em tensão com a autocrítica do próprio campo. Os problemas metodológicos documentados em [[limitations-in-aied-research|limitações]] — tamanhos de efeito meta-analíticos inflacionados, incoerência de construtos, a velocidade com que os achados envelhecem — dizem respeito à qualidade da evidência. Estes argumentos dizem respeito aos propósitos que a evidência serve. Um estudo rigoroso da pergunta errada não lhes responde.
 
 ## Implicações para a prática
 

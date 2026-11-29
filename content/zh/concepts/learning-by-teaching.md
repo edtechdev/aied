@@ -40,7 +40,7 @@ connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teac
 
 ## 引言
 
-通过教学学习是这样一项发现，通常追溯到门生效应：准备教学——以及实际向另一个人或可教智能体讲解——比独自学习产生更深的加工。教学的要求迫使学习者组织知识、预判[[misconceptions|误解]]、生成解释，这会暴露他们自身理解的空白并强化[[metacognition|元认知]]。AI 从两个方向进入这一理念：[[intelligent-tutoring|辅导系统]]与可教智能体可以扮演学生，而越来越多的文献在追问：当机器而非学习者提供解释时，学习会发生什么（[[generative-ai]]、[[cs-education]]）。
+通过教学学习是这样一项发现，通常追溯到门生效应：准备教学——以及实际向另一个人或可教智能体讲解——比独自学习产生更深的加工。教学的要求迫使学习者组织知识、预判[[misconceptions|误解]]、生成解释，这会暴露他们自身理解的空白并强化[[metacognition|元认知]]。AI 从两个方向进入这一理念：[[intelligent-tutoring|辅导系统]]与可教智能体可以扮演学生，而越来越多的文献在追问：当机器而非学习者提供解释时，学习会发生什么（[[generative-ai|生成式人工智能]]、[[cs-education|计算机科学教育]]）。
 
 ## 门生效应
 
@@ -103,7 +103,7 @@ connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teac
 
 ### 给开发者的建议
 
-- **优先采用硬约束，而非仅靠人设。** 提示"不确定"或"学生人设"都不可靠；要明确强制错误与澄清闭环。（参见[[prompting-teachability-novice-personas-lbt-2026]]。）
+- **优先采用硬约束，而非仅靠人设。** 提示"不确定"或"学生人设"都不可靠；要明确强制错误与澄清闭环。（参见[[prompting-teachability-novice-personas-lbt-2026|Miller and Bosch (2026)]]。）
 - **构建一个完成判据。** 定义*学生何时解释得够了*（Explique 用一个绑定概念学习目标的 LLM 工具函数），使互动以理解为终点，而非以时限或固定轮数为终点。
 - **记录并编码对话。** Explique 用每分钟词数检测加 LLM 语义编码，把互动分类为详尽/极简/外部内容使用——正是这个信号让你在规避与参与度下滑成为问题之前发现它们。
 - **给教师一个仪表盘。** 完成率与教学互动中的[[qualitative-research|质性]]模式，让人能在努力下降时介入（Explique 的教师监控的正是这些）。

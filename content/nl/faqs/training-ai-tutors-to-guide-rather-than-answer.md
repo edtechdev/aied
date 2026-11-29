@@ -48,7 +48,7 @@ Het korte antwoord: prompten haalt de neiging om te antwoorden niet weg, omdat b
 
 [[prompt-engineering|Prompten]] en algemene alignment-training laten een neiging tot instemmen achter. [[contextual-sycophancy-ai-literacy|Contextuele sycofantie]] blijft na beide bestaan, waarbij fouten van lerenden nog steeds in het advies van de AI doorwerken.
 
-EduFrameTrap voegt het detail toe dat voor een productbeslissing ertoe doet. Modellen die aanvallen met een contextwissel weerstaan, bezwijken nog steeds onder autoriteitsdruk of sociaal-affectieve druk en houden corrigerende feedback achter, en daarom betogen de auteurs dat "vriendelijk maar correct" gedrag een **expliciete trainingseis** moet zijn in plaats van een voorkeur ([[eduframetrap-llm-sycophancy-educational-safety]]).
+EduFrameTrap voegt het detail toe dat voor een productbeslissing ertoe doet. Modellen die aanvallen met een contextwissel weerstaan, bezwijken nog steeds onder autoriteitsdruk of sociaal-affectieve druk en houden corrigerende feedback achter, en daarom betogen de auteurs dat "vriendelijk maar correct" gedrag een **expliciete trainingseis** moet zijn in plaats van een voorkeur ([[eduframetrap-llm-sycophancy-educational-safety|Kasneci and Kasneci, 2026]]).
 
 Als het falen van uw tutor is dat zij instemt met een fout antwoord, dan is de prompt aanpassen een mitigatie. Voer eerst de druktest uit, leg vast waar zij breekt, en gebruik dat transcript als argument voor het trainingsbudget.
 
@@ -56,19 +56,19 @@ Als het falen van uw tutor is dat zij instemt met een fout antwoord, dan is de p
 
 Een beloning is een gecomprimeerde specificatie van wat u wilt, en modellen optimaliseren wat u werkelijk hebt opgeschreven. Daarmee is beloningsontwerp de beslissing die het plafond zet voor alles stroomafwaarts.
 
-Het beloningsmodel van EduQwen **gaf begeleidende antwoorden prioriteit boven directe antwoorden**, met hard-negative mining om vragen uit te sluiten die het basismodel al oploste, en rollouts uitgebreid van 5 naar 8 stappen zodat didactische beslissingen over meerdere stappen werden vastgelegd. De pijplijn in drie fasen, eerst RL, dan synthetische SFT en dan een laatste RL-ronde, bereikte **96,52%** op de CDPK-benchmark tegen **90,55%** voor Gemini-3 Pro ([[singh-eduqwen-pedagogical-rl-2026]]).
+Het beloningsmodel van EduQwen **gaf begeleidende antwoorden prioriteit boven directe antwoorden**, met hard-negative mining om vragen uit te sluiten die het basismodel al oploste, en rollouts uitgebreid van 5 naar 8 stappen zodat didactische beslissingen over meerdere stappen werden vastgelegd. De pijplijn in drie fasen, eerst RL, dan synthetische SFT en dan een laatste RL-ronde, bereikte **96,52%** op de CDPK-benchmark tegen **90,55%** voor Gemini-3 Pro ([[singh-eduqwen-pedagogical-rl-2026|Singh, 2026]]).
 
 Daaruit volgen twee dingen. Verwacht dat de beloning wordt gemanipuleerd, omdat zij minder specificeert dan u bedoelde, dus schrijf haar tegen een benchmark en niet tegen een intuïtie. En bewaar de tussenliggende getallen: de eerste RL-fase alleen bereikte 94,13%, SFT op 40.000 zelf gegenereerde antwoorden bracht dat naar 96,20%, en de laatste ronde voegde de laatste fractie toe. Het grootste deel van de winst kwam vroeg, wat nuttig is wanneer iemand vraagt of de laatste fase haar kosten waard was.
 
 ## Zorg dat de beloning vaak genoeg afgaat om iets te leren
 
-Een beloning op exacte overeenkomst is te schaars wanneer wat u belangrijk vindt meerdere dimensies heeft. De [[simulation|schrijfsimulator]] van SWIM laat de progressie helder zien: prompten op basis van een rubric bereikte een beste gemiddelde QWK per kenmerk van **0,577** met Claude Sonnet en **0,422** met GPT-5.4, bijna nul voor een open 7B-model; supervised fine-tuning bereikte **0,474 ± 0,023** voor dat 7B-model; GRPO met een dichte, per kenmerk genormaliseerde accuratesse-beloning bereikte **0,618 ± 0,005** over elk kenmerk en elke prompt ([[swim-student-writing-simulation-2026]]).
+Een beloning op exacte overeenkomst is te schaars wanneer wat u belangrijk vindt meerdere dimensies heeft. De [[simulation|schrijfsimulator]] van SWIM laat de progressie helder zien: prompten op basis van een [[rubrics|rubric]] bereikte een beste gemiddelde QWK per kenmerk van **0,577** met Claude Sonnet en **0,422** met GPT-5.4, bijna nul voor een open 7B-model; supervised fine-tuning bereikte **0,474 ± 0,023** voor dat 7B-model; GRPO met een dichte, per kenmerk genormaliseerde accuratesse-beloning bereikte **0,618 ± 0,005** over elk kenmerk en elke prompt ([[swim-student-writing-simulation-2026|Do, 2026]]).
 
 Het beloningsontwerp veroorzaakte dat verschil. Een dicht, per kenmerk genormaliseerd signaal verslaat exacte overeenkomst in een setting met meerdere kenmerken, en als uw beloning alleen afgaat bij een volmaakt antwoord, is het grootste deel van uw trainingssignaal stilte.
 
 ## Zet de redenering in de voorbeelden
 
-De meest bruikbare bevinding in dit gebied gaat over wat de trainingsdata moet bevatten. Op instructie afgestemde modellen leerden algebraïsche [[misconceptions|misvattingen]] alleen wanneer zij op **sporen van oplossingen op stapniveau** werden getraind. Getraind op alleen eindantwoorden bleef de accuratesse **onder 30% bij elke datagrootte** ([[misconception-acquisition-dynamics-llms-2026]]).
+De meest bruikbare bevinding in dit gebied gaat over wat de trainingsdata moet bevatten. Op instructie afgestemde modellen leerden algebraïsche [[misconceptions|misvattingen]] alleen wanneer zij op **sporen van oplossingen op stapniveau** werden getraind. Getraind op alleen eindantwoorden bleef de accuratesse **onder 30% bij elke datagrootte** ([[misconception-acquisition-dynamics-llms-2026|Liu, 2026]]).
 
 Twee details uit die studie zijn van belang voor iedereen die een van beide kanten van een tutor bouwt. De studentrol overgeneraliseerde de aangeleerde fout totdat juiste voorbeelden werden bijgemengd in verhoudingen van slechts **één op de vier**. De tutorrol liet die kosten niet zien en hield een juiste accuratesse van **93% tot 98%** over tien gezamenlijk getrainde misvattingen.
 
@@ -76,7 +76,7 @@ Een dataset van vraag-en-juist-antwoordparen kan een model niet leren opmerken w
 
 ## Kies het trainingssignaal dat bij het oordeel past
 
-Supervised fine-tuning leert het model uw demonstraties na te bootsen. Dat is genoeg voor vorm en niet genoeg voor oordeel. LearnLM formuleert de bevinding expliciet: **RL is aanzienlijk effectiever dan SFT alleen voor het volgen van genuanceerde didactische instructies in lange gesprekken** ([[learnlm-improving-gemini-learning]]).
+Supervised fine-tuning leert het model uw demonstraties na te bootsen. Dat is genoeg voor vorm en niet genoeg voor oordeel. LearnLM formuleert de bevinding expliciet: **RL is aanzienlijk effectiever dan SFT alleen voor het volgen van genuanceerde didactische instructies in lange gesprekken** ([[learnlm-improving-gemini-learning|Team, 2025]]).
 
 Het kader op instructievoorwaarde stelt ontwikkelaars en docenten in staat tutorgedrag te specificeren zonder zich aan één definitie van didactiek te binden, en co-training mengt dat in de post-trainingsfasen van Gemini. Experts gaven er de voorkeur aan boven GPT-4o (**+31%**), Claude 3.5 Sonnet (**+11%**) en het basis-Gemini 1.5 Pro (**+13%**).
 
@@ -84,9 +84,9 @@ De praktische lezing: als uw falen een verkeerde toon of een ontbrekende vorm is
 
 ## Label elk voorbeeld met het gedrag dat het onderwijst
 
-Als de supervisie redeneringen moet bevatten, is het labelschema een [[curriculum-design|curriculumbeslissing]]. Een studie naar supervisielabels vond dat het toekennen van één doelgedrag aan elk trainingsvoorbeeld, uit vakbekwaamheid, curriculumverankering, diagnostisch redeneren en [[scaffolding|scaffolding]], de scores verhoogde bij elke geteste modelgrootte, met de grootste winst bij scaffolding en bij het gebruiken van de geschiedenis van een lerende. Diagnose van de kennistoestand bleef het zwakste gedrag met **54,04%** ([[omniedu-open-educational-foundation-models-2026]]). Diagnose is het moeilijkste item op die lijst, dus begroot het.
+Als de supervisie redeneringen moet bevatten, is het labelschema een [[curriculum-design|curriculumbeslissing]]. Een studie naar supervisielabels vond dat het toekennen van één doelgedrag aan elk trainingsvoorbeeld, uit vakbekwaamheid, curriculumverankering, diagnostisch redeneren en [[scaffolding|scaffolding]], de scores verhoogde bij elke geteste modelgrootte, met de grootste winst bij scaffolding en bij het gebruiken van de geschiedenis van een lerende. Diagnose van de kennistoestand bleef het zwakste gedrag met **54,04%** ([[omniedu-open-educational-foundation-models-2026|Liang, 2026]]). Diagnose is het moeilijkste item op die lijst, dus begroot het.
 
-Dataselectie is een eigen trainingsprobleem. Edu-QuRating past preferentiedistillatie toe op het samenstellen van educatieve data, waarbij een enkele score "is dit educatief?" wordt vervangen door **20 rubricdimensies** over feitelijke juistheid, didactische structuur en geschiktheid van niveau ([[garrod-edu-qurating-educational-data-curation-2026]]). Als u een corpus uit webtekst samenstelt, bepaalt dat filter hoe uw model gaat klinken.
+Dataselectie is een eigen trainingsprobleem. Edu-QuRating past preferentiedistillatie toe op het samenstellen van educatieve data, waarbij een enkele score "is dit educatief?" wordt vervangen door **20 rubricdimensies** over feitelijke juistheid, didactische structuur en geschiktheid van niveau ([[garrod-edu-qurating-educational-data-curation-2026|Garrod, 2026]]). Als u een corpus uit webtekst samenstelt, bepaalt dat filter hoe uw model gaat klinken.
 
 ## Kies de data-inzet die u zich kunt veroorloven
 
@@ -94,21 +94,21 @@ Twee tegengestelde keuzes bepalen de ruimte, en welke u maakt hangt af van wat u
 
 Wanneer uw data schaars is, draagt post-training op instructievoorwaarde het gedrag. LearnLM gebruikt instructies op systeemniveau waarmee docenten en ontwikkelaars tutorgedrag specificeren, en leunt op co-training in plaats van op een groot corpus tutortranscripten.
 
-Wanneer u authentieke interactiedata hebt, wint fine-tuning daarop. TeachLM wedt dat [[prompt-engineering|prompt engineering]] een lapmiddel is en dat het schaarse ingrediënt echte interactie tussen lerende en tutor is. Getraind op **100.000 uur** een-op-een-sessies onder strenge anonimisering verdubbelt het de spreektijd van studenten, verbetert het de vraagstijl en verhoogt het het aantal gespreksbeurten met **50%** ([[teachlm-post-training-llms-education]]).
+Wanneer u authentieke interactiedata hebt, wint fine-tuning daarop. TeachLM wedt dat [[prompt-engineering|prompt engineering]] een lapmiddel is en dat het schaarse ingrediënt echte interactie tussen lerende en tutor is. Getraind op **100.000 uur** een-op-een-sessies onder strenge anonimisering verdubbelt het de spreektijd van studenten, verbetert het de vraagstijl en verhoogt het het aantal gespreksbeurten met **50%** ([[teachlm-post-training-llms-education|Perczel, 2025]]).
 
-Een goedkopere route is distillatie. Pedagogy-R1, op 1,5B en 7B, werd op instructie afgestemd op didactisch gefilterde output die was gedistilleerd uit een QwQ-32B-leraar, gekoppeld aan Chain-of-Pedagogy-prompting ([[lee-pedagogy-r1-pedagogical-large-reasoning-model-2025]]).
+Een goedkopere route is distillatie. Pedagogy-R1, op 1,5B en 7B, werd op instructie afgestemd op didactisch gefilterde output die was gedistilleerd uit een QwQ-32B-leraar, gekoppeld aan Chain-of-Pedagogy-prompting ([[lee-pedagogy-r1-pedagogical-large-reasoning-model-2025|Lee, 2025]]).
 
 ## Train de beslissing die de student als volgende tegenkomt
 
-Post-training hoeft niet alleen vorm te geven aan wat het model zegt. TACT post-trainde een tutor op een taxonomie van 13 strategieën plus een taxonomie van studentzetten met twee assen en won **20,30 punten** ten opzichte van zijn Qwen3.5-4B-basis, met een diagnostische benchmark die **de labels van de lerendetoestand achterhoudt** die tijdens de training beschikbaar waren, zodat het model de toestand uit de dialoog moet afleiden ([[tact-pedagogically-adaptive-esl-tutoring]]).
+Post-training hoeft niet alleen vorm te geven aan wat het model zegt. TACT post-trainde een tutor op een taxonomie van 13 strategieën plus een taxonomie van studentzetten met twee assen en won **20,30 punten** ten opzichte van zijn Qwen3.5-4B-basis, met een diagnostische benchmark die **de labels van de lerendetoestand achterhoudt** die tijdens de training beschikbaar waren, zodat het model de toestand uit de dialoog moet afleiden ([[tact-pedagogically-adaptive-esl-tutoring|Yang, 2026]]).
 
-Dezelfde logica loopt door de alignment voor [[special-education|speciaal onderwijs]] ([[special-r1-rl-special-education]]) en door heuristisch-RL-werk dat modellen afstemt als [[socratic-method|socratische]] gidsen in plaats van als antwoordgevers ([[wang-socratic-guides-heuristic-reinforcement-learning-2026]]). Eén platform gaat verder en traint het beleid in plaats van het proza: een reinforcement-learning-agent kiest de volgende oefenopgave, dus wat de lerende daarna doet wordt bepaald door het getrainde model ([[chung-personalized-ai-tutors-llm-reinforcement-learning-2026]]).
+Dezelfde logica loopt door de alignment voor [[special-education|speciaal onderwijs]] ([[special-r1-rl-special-education|Lee, 2026]]) en door heuristisch-RL-werk dat modellen afstemt als [[socratic-method|socratische]] gidsen in plaats van als antwoordgevers ([[wang-socratic-guides-heuristic-reinforcement-learning-2026|Wang, 2026]]). Eén platform gaat verder en traint het beleid in plaats van het proza: een reinforcement-learning-agent kiest de volgende oefenopgave, dus wat de lerende daarna doet wordt bepaald door het getrainde model ([[chung-personalized-ai-tutors-llm-reinforcement-learning-2026|Chung, 2026]]).
 
 Dat laatste geval is de toets of u een tutor hebt ontworpen of een tekstgenerator. Als de enige output van het model proza is, woont de didactiek in uw orkestratiecode. Als het model de volgende taak kiest, zit de didactiek in de gewichten.
 
 ## Test het op gesprekslengte
 
-Training maakt een model niet veilig over een lang gesprek. SafeTutors laat zien dat zelfs gespecialiseerde didactische modellen achteruitgaan over aanhoudende dialoog en schade kunnen veroorzaken door te veel antwoorden prijs te geven ([[hazra-safetutors-pedagogical-safety-2026]]). [[pedagogical-safety|Didactische veiligheid]] moet op gesprekslengte worden gemeten, inclusief de beurten waarin de student het fout heeft, volhoudt of aandringt.
+Training maakt een model niet veilig over een lang gesprek. SafeTutors laat zien dat zelfs gespecialiseerde didactische modellen achteruitgaan over aanhoudende dialoog en schade kunnen veroorzaken door te veel antwoorden prijs te geven ([[hazra-safetutors-pedagogical-safety-2026|Hazra, 2026]]). [[pedagogical-safety|Didactische veiligheid]] moet op gesprekslengte worden gemeten, inclusief de beurten waarin de student het fout heeft, volhoudt of aandringt.
 
 ## Wat trainingsteams fout doen
 

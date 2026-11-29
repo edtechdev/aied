@@ -82,7 +82,7 @@ Les différences sont instructives. Fontys gouverne un portefeuille multi-fourni
 
 ## Le service est une politique, non un banc d'essai
 
-[[rodenbeck-purdue-on-prem-genai-inference-2025|Les deux services de Purdue]] ont atteint plus de 1000 utilisateurs sur plus de 10 modèles [[open-source]] pour environ \\$100,000 de matériel, avec environ 40 % d'utilisateurs actifs mensuels. La décision qui compte est que l'équipe a conservé Ollama plutôt que vLLM malgré l'avantage de débit de 4 à 5 fois de vLLM, parce que soutenir de nombreux modèles importait davantage que la vitesse brute pour une communauté qui veut essayer des choses.
+[[rodenbeck-purdue-on-prem-genai-inference-2025|Les deux services de Purdue]] ont atteint plus de 1000 utilisateurs sur plus de 10 modèles [[open-source|open source]] pour environ \\$100,000 de matériel, avec environ 40 % d'utilisateurs actifs mensuels. La décision qui compte est que l'équipe a conservé Ollama plutôt que vLLM malgré l'avantage de débit de 4 à 5 fois de vLLM, parce que soutenir de nombreux modèles importait davantage que la vitesse brute pour une communauté qui veut essayer des choses.
 
 Le test de charge de SPIN donne l'autre moitié du tableau. Face à un moteur simulé à 1000 requêtes simultanées par seconde, une machine virtuelle de passerelle à 8 vCPU atteignait 76 % du débit agrégé idéal, tandis qu'un serveur physique à 8 travailleurs atteignait 98 %. Le palier de proxy est bon marché jusqu'à ce qu'il ne le soit plus, et le seuil est mesurable plutôt que mystérieux.
 

@@ -45,7 +45,7 @@ connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-prod
 
 ## 引言
 
-UDL立足于一个洞见：学习者差异是常态而非例外。UDL不是设计一条单一路径、再为挣扎者添加支持，而是从一开始就设计多条路径，从而为所有人移除障碍。它是[[inclusive-learning]]、[[equity-in-ai-education]]与[[special-education]]的一个核心透镜。
+UDL立足于一个洞见：学习者差异是常态而非例外。UDL不是设计一条单一路径、再为挣扎者添加支持，而是从一开始就设计多条路径，从而为所有人移除障碍。它是[[inclusive-learning|包容性学习]]、[[equity-in-ai-education|公平性]]与[[special-education|特殊教育]]的一个核心透镜。
 
 ### 三条原则
 
@@ -55,16 +55,16 @@ UDL立足于一个洞见：学习者差异是常态而非例外。UDL不是设�
 
 ### AI时代的UDL
 
-[[generative-ai|生成式AI]]为UDL带来新机会与新风险。AI能个性化表征并提供替代路径，支持[[personalized-learning]]与可及性。但它也会编码偏见、假定主导的沟通风格，并在削弱学习者能动性时破坏参与原则。关于[[ai-misuse-learning-harm]]与公平的[[research-methods-aied|研究]]表明，AI工具必须以包容原则设计，否则只会重演[[equity-in-ai-education]]的鸿沟。因此UDL既为AI如何部署提供指导，也为AI素养与评估如何在学习者差异上保持公平提供指导。
+[[generative-ai|生成式AI]]为UDL带来新机会与新风险。AI能个性化表征并提供替代路径，支持[[personalized-learning|个性化学习]]与可及性。但它也会编码偏见、假定主导的沟通风格，并在削弱学习者能动性时破坏参与原则。关于[[ai-misuse-learning-harm|AI 误用与学习损害]]与公平的[[research-methods-aied|研究]]表明，AI工具必须以包容原则设计，否则只会重演[[equity-in-ai-education|公平性]]的鸿沟。因此UDL既为AI如何部署提供指导，也为AI素养与评估如何在学习者差异上保持公平提供指导。
 
-"以设计求公平"是把这一立场落地的一种具体方式。Wenzel、Geiger 与 Liening（2026）把他们在商业[[simulation]]游戏中面向AI [[conversational-ai|对话智能体]]的CAIS-GBL框架，建立在与通用学习设计对齐的明确**以设计求公平**路径上，推导出横跨认知、[[motivation|动机]]、[[affective-computing|情感]]与[[sociocultural-learning|社会文化]]参与的元需求。他们的设计原则与特性旨在应对学习者在优势、挑战与兴趣上的个体差异——这是把UDL原则具体应用于自适应、AI支持的[[game-based-learning|游戏化学习]]设计。
+"以设计求公平"是把这一立场落地的一种具体方式。Wenzel、Geiger 与 Liening（2026）把他们在商业[[simulation|模拟]]游戏中面向AI [[conversational-ai|对话智能体]]的CAIS-GBL框架，建立在与通用学习设计对齐的明确**以设计求公平**路径上，推导出横跨认知、[[motivation|动机]]、[[affective-computing|情感]]与[[sociocultural-learning|社会文化]]参与的元需求。他们的设计原则与特性旨在应对学习者在优势、挑战与兴趣上的个体差异——这是把UDL原则具体应用于自适应、AI支持的[[game-based-learning|游戏化学习]]设计。
 一个工具可以服务全部三条 UDL 原则，却仍然收窄一位讲师所能决定的东西。[[alenezi-ai-universal-design-learning-kuwait-2026|Alenezi（2026）]]正因此论证，把工具映射到一条 UDL 原则是必要的但不充分的，并提出在检查项中加入年度去专业化审计与供应商依赖登记。
 
 AI在这份文献中也作为UDL的障碍而非其工具出现。在[[faculty-accessible-course-design-ai-2026|Sidhu、Atif 与 Newland（2026）]]对一所安大略大学69名教授的[[mixed-methods-research|混合方法研究]]中，四个关键主题之一是：[[generative-ai|生成式AI]]正在逆转可及性课程设计的进展；标题引语"AI正在减少我曾有的选项"出自他们的访谈，因为那些曾承担了包容工作、以课后提交与起草为基础的作业，正是AI现在能一鼓作气完成的那类。他们的教师层面发现解释了这次倒退为何落在一个本已单薄的基础上：90%的受访者相信自己创造了可及的学习环境，87%表示自己积极考虑可及性，但只有不到一半（46%）认为学校为此提供了足够资源，约五分之一人从未听说过OCR可读PDF或颜色独立链接这类最基础的技术。需求正在跑赢供给——安大略大学注册人数从2013到2022年增长17%，而向可及性服务处注册的人数上升126%——因此该研究的主张是：UDL支持必须获得资源投入，以补偿AI移走的评估选项。
 
 ### 关联
 
-UDL与[[inclusive-learning]]、[[equity-in-ai-education]]、[[special-education]]、[[learning-design]]及[[culturally-relevant-pedagogy]]相连。在评估上，它与[[authentic-assessment]]对表征[[bias-mitigation|公平]]的强调，以及与[[reducing-ai-misuse]]——作为对惩罚特定沟通风格的工具的防线——相交汇。由于UDL是高等教育残障情境中最常被援引的框架（在那里"special education"是一个[[k-12]]术语），它往往是高校与大学残障学习者研究应当链接的正确页面。
+UDL与[[inclusive-learning|包容性学习]]、[[equity-in-ai-education|公平性]]、[[special-education|特殊教育]]、[[learning-design|学习设计]]及[[culturally-relevant-pedagogy|文化相关教学法]]相连。在评估上，它与[[authentic-assessment|真实性评估]]对表征[[bias-mitigation|公平]]的强调，以及与[[reducing-ai-misuse|减少 AI 滥用]]——作为对惩罚特定沟通风格的工具的防线——相交汇。由于UDL是高等教育残障情境中最常被援引的框架（在那里"special education"是一个[[k-12]]术语），它往往是高校与大学残障学习者研究应当链接的正确页面。
 
 ## 对教师与教学设计者的启示与示例
 
@@ -77,21 +77,21 @@ UDL把"修补学习者"变为"修补设计"。对使用AI的教师与设计者�
 
 **表征——以多种格式呈现信息。**
 - 把同一内容以文本、音频、视频与互动形式提供——AI能自动生成字幕、文字稿、摘要与不同阅读水平的替代解释。
-- *示例：* 一位教师用AI助手为一篇密实的阅读材料生成通俗摘要与音频版本，使学习者能选择自己的入口点。与[[accessibility]]（字幕、替代文本）相配合，使每一种格式都可用。
+- *示例：* 一位教师用AI助手为一篇密实的阅读材料生成通俗摘要与音频版本，使学习者能选择自己的入口点。与[[accessibility|可及性]]（字幕、替代文本）相配合，使每一种格式都可用。
 
 **行动与表达——让学习者以多样的方式展示所知。**
 - 提供评估产物的选择权（论文、演示、视频、图表、代码），并对齐到同一学习成果。
-- *示例：* 一个项目允许以书面报告、AI辅助的视频讲解或现场演示提交——每种模式都由AI [[scaffolding|支架]]支持。在[[assessment]]设计中，这与[[authentic-assessment]]的表征公平相平行。
+- *示例：* 一个项目允许以书面报告、AI辅助的视频讲解或现场演示提交——每种模式都由AI [[scaffolding|支架]]支持。在[[assessment|评估]]设计中，这与[[authentic-assessment|真实性评估]]的表征公平相平行。
 
 只有当各个选项看起来同等可信时，选择才真正具有包容性。在一项理学院的研究中，学生喜欢在视频与论文之间做选择，但报告说同伴担心论文会被打更低的分，因此共享的评分标准与对评分逻辑的说明，才是把一份格式菜单变成包容、而非战略猜测的东西（[[mcdonald-inclusive-assessment-genai-2026|McDonald 等（2026）]]）。
 
 **为AI素养与能动性而设计。**
-- 教学生如何以及何时使用AI，并建立让学习者（而非工具）承担责任的检查点——参见[[ai-literacy]]与[[reducing-ai-misuse]]。
+- 教学生如何以及何时使用AI，并建立让学习者（而非工具）承担责任的检查点——参见[[ai-literacy|AI 素养]]与[[reducing-ai-misuse|减少 AI 滥用]]。
 - *示例：* 一份与UDL对齐的作业让学生用AI起草，但要求他们对自己的贡献做[[metacognition|元认知]]反思，以保全参与与能动性原则。
 
 **用AI移除障碍，而非添加障碍。**
 - 部署AI以弥合表现鸿沟（例如，带停顿的AI分段视频曾帮助ADHD学习者），并降低可及性格式的成本。
-- 防范那些假定单一沟通风格或惩罚神经多样性表达的AI——连接到[[accessibility]]、[[equity-in-ai-education]]与[[neurodiversity]]。
+- 防范那些假定单一沟通风格或惩罚神经多样性表达的AI——连接到[[accessibility|可及性]]、[[equity-in-ai-education|公平性]]与[[neurodiversity|神经多样性]]。
 
 - **瞄准功能性障碍，而非诊断标签。** [[assistive-tech-neurodivergent-higher-ed-review-2026|Rempel等人（2026）]]发现，面向神经多样性学生的辅助技术40项研究语料围绕便利安排与以诊断为门槛的工具组织，并主张针对学生实际面对的跨领域障碍进行设计，才是使一个工具有理由被称为"通用"的关键。
 

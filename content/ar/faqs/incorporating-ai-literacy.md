@@ -4,6 +4,7 @@ created: "2026-10-12T16:10:00-04:00"
 updated: "2026-11-22T16:05:00-05:00"
 type: faq
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
+connected_podcasts: [friction-is-your-friend]
 weight: 86
 foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
@@ -163,4 +164,4 @@ ai_assist:
 
 ## إلى أين تذهب بعد ذلك
 
-[[ai-literacy-evidence|ما الدليل على تدخلات ثقافة الذكاء الاصطناعي في التعليم العالي؟]] هو التقييم الأمين لمدى قوة الأدلة وأين تضعف. و[[how-ai-impacts-students]] يغطي جانب الطالب، و[[verify-ai-output]] يغطي عادة التحقق التي يحتاجها الطلاب، و[[ai-literacy-assessment-misalignment]] هو الموضع الذي تذهب إليه إن كنت تبني المقياس لا الدرس. و[[cognitive-offloading]] يشرح الآلية الكامنة تحت قاعدة الالتزام أولًا.
+[[ai-literacy-evidence|ما الدليل على تدخلات ثقافة الذكاء الاصطناعي في التعليم العالي؟]] هو التقييم الأمين لمدى قوة الأدلة وأين تضعف. و[[how-ai-impacts-students|كيف يؤثر الذكاء الاصطناعي في الطلاب؟]] يغطي جانب الطالب، و[[verify-ai-output|كيف أُعلّم الطلاب التحقق من مخرجات الذكاء الاصطناعي؟]] يغطي عادة التحقق التي يحتاجها الطلاب، و[[ai-literacy-assessment-misalignment|Zhang (2026)]] هو الموضع الذي تذهب إليه إن كنت تبني المقياس لا الدرس. و[[cognitive-offloading|التفريغ المعرفي]] يشرح الآلية الكامنة تحت قاعدة الالتزام أولًا.

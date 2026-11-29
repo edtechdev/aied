@@ -2,14 +2,16 @@
 title: "Hoe moet AI worden ingebed in de leerervaring?"
 created: "2026-08-25T09:20:00-04:00"
 connected_faqs: [designing-educational-ai-software, developing-ai-tutor]
+connected_videos: [ai-adapted-learning-designer]
+connected_podcasts: [friction-is-your-friend]
 weight: 72
 audience: [instructional designers, instructors]
 foundations: [learning-design, reducing-ai-misuse]
 pedagogy: [active-learning, pedagogy, scaffolding]
-updated: "2026-11-15T15:46:36-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 translation_of: faqs/designing-ai-into-learning
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:39:42-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -83,7 +85,7 @@ Apparaten worden gestuurd door een criterium van vorming tegenover [[cognitive-o
 
 ## Controleer of de afstemming echt is
 
-[[mcinnes-salvaging-constructive-alignment-genai-2026|De discoursanalyse van McInnes en collega's]] van 14 stukken hogeronderwijsrichtlijnen waarschuwt dat op efficiëntie gericht advies, zoals generatieve AI gebruiken om uitkomsten, rubrics en cursusopzetten te schrijven, [[assessment|afstemming]] oplevert die er afgestemd uitziet terwijl de constructieve helft wordt verwaarloosd. Uitkomsten, activiteiten en toetsen worden gegenereerd als losse items in plaats van onderling afhankelijke.
+[[mcinnes-salvaging-constructive-alignment-genai-2026|De discoursanalyse van McInnes en collega's]] van 14 stukken hogeronderwijsrichtlijnen waarschuwt dat op efficiëntie gericht advies, zoals generatieve AI gebruiken om uitkomsten, [[rubrics|rubrics]] en cursusopzetten te schrijven, [[assessment|afstemming]] oplevert die er afgestemd uitziet terwijl de constructieve helft wordt verwaarloosd. Uitkomsten, activiteiten en toetsen worden gegenereerd als losse items in plaats van onderling afhankelijke.
 
 Hun remedie is herschikken. Onderwijsgevenden moeten constructieve afstemming goed genoeg begrijpen om AI-output te sturen, te ondervragen en te verwerpen voordat ze er enig deel van delegeren, omdat een plausibel oppervlak accepteren dezelfde evaluatiefout is waartegen docenten hun studenten waarschuwen. Waar AI wordt gebruikt, pleiten ze voor institutioneel afgebakende, [[rag|retrieval-augmented]] systemen die zijn geconfigureerd rond lokaal beleid en lokale kwaliteitsstandaarden in plaats van generieke, op het internet getrainde standaardinstellingen.
 
@@ -117,4 +119,4 @@ Efficiëntie is het doel van het herontwerp. Uitkomsten en rubrics met een model
 
 ## Waar u verder kunt gaan
 
-[[learning-design|Onderwijsontwerp]], [[active-learning|Actief leren]] en [[scaffolding]] bevatten het ontwerpvocabulaire. Voor de standaardinstellingen op interactieniveau die beslissen of een ontworpen activiteit het leren behoudt, zie [[reduce-ai-cheating]] en [[redesign-assessment-ai-era]]. [[designing-educational-ai-software]] behandelt hoe dezelfde principes de software zelf beperken, en [[developing-ai-tutor]] vertaalt ze naar de architectuur van een tutor.
+[[learning-design|Onderwijsontwerp]], [[active-learning|Actief leren]] en [[scaffolding]] bevatten het ontwerpvocabulaire. Voor de standaardinstellingen op interactieniveau die beslissen of een ontworpen activiteit het leren behoudt, zie [[reduce-ai-cheating|hoe kan ik AI-fraude in mijn cursus verminderen?]] en [[redesign-assessment-ai-era|hoe herontwerp ik toetsing zodat een cijfer nog iets verdedigbaars zegt over wat de student weet of kan?]]. [[designing-educational-ai-software|Wat zijn best practices en tips voor het ontwerpen van doeltreffende educatieve AI-software?]] behandelt hoe dezelfde principes de software zelf beperken, en [[developing-ai-tutor|wat zijn de beste praktijken voor het ontwikkelen van een effectieve AI-tutor?]] vertaalt ze naar de architectuur van een tutor.

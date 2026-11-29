@@ -108,4 +108,4 @@ El acceso cierra la brecha de equidad. Un acceso desigual a sistemas agénticos 
 
 ## A dónde ir después
 
-[[developing-ai-tutor]] cubre la construcción orientada al estudiante, del objetivo a la escalera de ayuda, y [[evaluating-ai-interventions-methods]] cubre si la cosa funcionó. [[intelligent-tutoring]] y [[ai-literacy]] aportan el vocabulario de diseño que las recomendaciones presuponen.
+[[developing-ai-tutor|¿Cuáles son las buenas prácticas para desarrollar un tutor de IA eficaz?]] cubre la construcción orientada al estudiante, del objetivo a la escalera de ayuda, y [[evaluating-ai-interventions-methods|¿Qué medidas]] cubre si la cosa funcionó. [[intelligent-tutoring|Tutoría inteligente]] y [[ai-literacy|alfabetización en IA]] aportan el vocabulario de diseño que las recomendaciones presuponen.

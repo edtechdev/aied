@@ -23,7 +23,6 @@ ai_assist:
     agent: hermes-agent
 ---
 
-
 *Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*
 
 Klockan är 11 på kvällen, inlämningen ska vara inne klockan nio på morgonen, och chattfönstret är redan öppet. Fråga fyra slutade ge mening för en timme sedan. Verktyget svarar på tio sekunder med något som låter som en students arbete när studenten förstår det, och du måste bestämma om du ska skriva in uppgiften eller skriva in din egen röra först.

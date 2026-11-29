@@ -25,12 +25,12 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [learners, metacognition, self-assessment, self-efficacy, scaffolding, feedback, feedback-literacy, help-seeking, motivation, cognitive-offloading, generative-ai, ai-literacy, self-directed-learning, agency, adaptive-learning, formative-assessment, learning-by-teaching, intelligent-tutoring, llm, retrieval-spacing-interleaving, cognitive-surrender, reflection, executive-function]
-connected_articles: [futterer-srl-genai-support-rct-2026, zhang-ai-self-regulated-learning-meta-analysis-2026, li-genai-dependency-effort-regulation-2026, fonteles-embodied-learning-human-in-the-loop-multimodal-2026, llm-math-homework-offloading-traces-2026, genai-curriculum-analytics-mapping-higher-ed-2026, aigc-affordance-student-self-regulation-2026, brunnstrom-ai-interaction-literacy-srl-2026, 5p-reflection-model-genai-2026, layer-sensitive-cognitive-offloading-writing-2026, reclaiming-epistemic-agency-co-agency-2026, de-barba-srl-genai-2026, rented-self-decoupling-performance-becoming-2026, song-genai-learning-partner-srl-over-time-2026, lim-bannert-student-regulation-genai-chatbot-2026, atif-dickson-deane-scaffold-shortcut-genai-srl-2026, viberg-efficiency-effectiveness-srl-llm-help-seeking-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, mejeh-fromm-srl-adaptive-learning-feedback-2026, banihashem-ai-srl-systematic-mapping-review-2025, yilmaz-genai-feedback-srl-online-higher-ed-2026, ai-anxiety-strategic-regulation-writing-2026, young-people-learning-generative-ai-rapid-review-2026, agentic-ai-pedagogical-best-practice-2026, decreasing-digital-distraction-college-online-learning-2026, mejia-domenzain-ml-findings-teachers-blended-2026, scan-framework-task-assignment-generative-ai-2025, learning-analytics-genai-secondary-writing-2026, alatoai-ai-learning-environments-self-regulation-2026, iqbal-human-genai-support-essay-revision-2026, melanou-genai-learning-dynamics-longitudinal-2026, genai-literacy-srl-special-education-2026, preservice-teachers-ai-support-innovative-competence-2026, genai-learning-procrastination-planned-behavior-2026, genai-srl-l2-writing-scale-2026, borchers-srl-language-generalization-2025, ai-project-hybrid-learning-self-regulated-2026, davis-ai-ta-forum-peer-co-regulation-2026, wang-genai-metacognitive-prompting-preconceptions-2026, gouroubera-genai-benin-2026, lasekan-chatbot-language-learning-partner-2026, wilder-adhd-ai-interview-eye-tracking-2025]
+connected_articles: [futterer-srl-genai-support-rct-2026, zhang-ai-self-regulated-learning-meta-analysis-2026, li-genai-dependency-effort-regulation-2026, fonteles-embodied-learning-human-in-the-loop-multimodal-2026, llm-math-homework-offloading-traces-2026, genai-curriculum-analytics-mapping-higher-ed-2026, aigc-affordance-student-self-regulation-2026, brunnstrom-ai-interaction-literacy-srl-2026, 5p-reflection-model-genai-2026, layer-sensitive-cognitive-offloading-writing-2026, reclaiming-epistemic-agency-co-agency-2026, de-barba-srl-genai-2026, rented-self-decoupling-performance-becoming-2026, song-genai-learning-partner-srl-over-time-2026, lim-bannert-student-regulation-genai-chatbot-2026, atif-dickson-deane-scaffold-shortcut-genai-srl-2026, viberg-efficiency-effectiveness-srl-llm-help-seeking-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, mejeh-fromm-srl-adaptive-learning-feedback-2026, banihashem-ai-srl-systematic-mapping-review-2025, yilmaz-genai-feedback-srl-online-higher-ed-2026, ai-anxiety-strategic-regulation-writing-2026, young-people-learning-generative-ai-rapid-review-2026, agentic-ai-pedagogical-best-practice-2026, decreasing-digital-distraction-college-online-learning-2026, mejia-domenzain-ml-findings-teachers-blended-2026, scan-framework-task-assignment-generative-ai-2025, learning-analytics-genai-secondary-writing-2026, alatoai-ai-learning-environments-self-regulation-2026, iqbal-human-genai-support-essay-revision-2026, melanou-genai-learning-dynamics-longitudinal-2026, genai-literacy-srl-special-education-2026, preservice-teachers-ai-support-innovative-competence-2026, genai-learning-procrastination-planned-behavior-2026, genai-srl-l2-writing-scale-2026, borchers-srl-language-generalization-2025, ai-project-hybrid-learning-self-regulated-2026, davis-ai-ta-forum-peer-co-regulation-2026, wang-genai-metacognitive-prompting-preconceptions-2026, gouroubera-genai-benin-2026, lasekan-chatbot-language-learning-partner-2026, wilder-adhd-ai-interview-eye-tracking-2025, mao-ai-practice-feedback-piano-self-regulated-2026, latha-gamification-srl-systematic-review-2026, liu-genai-srl-meta-analysis-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
-> 自己調整学習（SRL）は、学習者が自分の認知的・行動的な働きかけを首尾よい仕方で形づくり発展させうる能動的な参加者であると記述します。AI ツールは SRL の発達を[[scaffolding|足場かけ]]することもできれば、専門性を築く調整の要求を取り除くことで、それを不注意に短絡させることもできます。([[scheu-mobile-chatbot-journaling-motivation-2026]])([[stanford-evidence-base-ai-k12-2026]]) 縦断的な証拠はその区別を鋭くします。AI ツールを巡る省察的な利用は[[critical-thinking|批判的思考]]を予測しました（β = 0.43）が知識の伸びは予測せず、道具へのアクセスそのものはそのどちらも変えませんでした。([[melanou-genai-learning-dynamics-longitudinal-2026]])
+> 自己調整学習（SRL）は、学習者が自分の認知的・行動的な働きかけを首尾よい仕方で形づくり発展させうる能動的な参加者であると記述します。AI ツールは SRL の発達を[[scaffolding|足場かけ]]することもできれば、専門性を築く調整の要求を取り除くことで、それを不注意に短絡させることもできます。([[scheu-mobile-chatbot-journaling-motivation-2026|Scheu, 2026]])([[stanford-evidence-base-ai-k12-2026|Walker, 2026]]) 縦断的な証拠はその区別を鋭くします。AI ツールを巡る省察的な利用は[[critical-thinking|批判的思考]]を予測しました（β = 0.43）が知識の伸びは予測せず、道具へのアクセスそのものはそのどちらも変えませんでした。([[melanou-genai-learning-dynamics-longitudinal-2026|Melanou et al., 2026]])
 
 ## 検討すべき問い
 
@@ -50,7 +50,7 @@ SRL は、学習者が三つの相互に関連した段階を通じて自分の�
 2. **実行：** 方略の展開、自己観察、[[cognitive-psychology|注意]]の集中
 3. **自己省察：** [[self-assessment|自己評価]]、因果的な帰属、適応
 
-熟達した自己調整学習者は、成功を改善するために認知的方略を用い、[[metacognition|メタ認知]]を利用して自分の学習過程を継続的に洗練させます。([[scheu-mobile-chatbot-journaling-motivation-2026]])
+熟達した自己調整学習者は、成功を改善するために認知的方略を用い、[[metacognition|メタ認知]]を利用して自分の学習過程を継続的に洗練させます。([[scheu-mobile-chatbot-journaling-motivation-2026|Scheu, 2026]])
 
 技術を媒介としたコースにおける実証的研究は、段階の連関を確認します。8 週間の適応的確率論の研究（194 人の学生）では、行動前の段階における課題価値、自己効力感、目標志向、正の感情は行動的な調整行動を予測し、一方で負の感情はそれを妨げました。そして行動後の満足度は次の行動前の段階に前向きに送り込まれました（[[mejeh-fromm-srl-adaptive-learning-feedback-2026|Mejeh & Fromm (2026)]]）。
 
@@ -91,7 +91,7 @@ GenAI がサイクルのどこに入るかがその効果を決めます。Zimme
 | **見本に基づくコース** | 模範応答を通じた 7 日間の[[curriculum-design|カリキュラム]][[teacher-role|教師]]による省察的な日誌記述 | 知覚された力量と楽しみの増大 | **正** | 一貫して正 |
 | **[[llm|LLM]] 日誌アシスタント** | [[llm|GPT-3.5]] が下書きを要約し、明確化の問いを立て、言い換えを提案する | SRL 技能への直接的な効果は測定されず | **効果なし** | 時間とともに増大（[[feedback|フィードバックループ]]） |
 
-**主要な洞察：** コースは[[transfer-of-learning|技能の転移]]を通じて SRL 技能*と*内発的動機づけの両方を改善しました。一方、アシスタントは動機づけに影響を与えずに関与を改善しました。([[scheu-mobile-chatbot-journaling-motivation-2026]])
+**主要な洞察：** コースは[[transfer-of-learning|技能の転移]]を通じて SRL 技能*と*内発的動機づけの両方を改善しました。一方、アシスタントは動機づけに影響を与えずに関与を改善しました。([[scheu-mobile-chatbot-journaling-motivation-2026|Scheu, 2026]])
 
 ## AI ツールと SRL—動機づけの相互的ループ
 
@@ -125,7 +125,7 @@ AI ツールはこのループの異なる地点に入りえます。
 
 ## 個別指導特有の設計との関係
 
-[[stanford-evidence-base-ai-k12-2026|個別指導特有の AI]]は SRL 優先の設計と一致します。それは[[agency|行為主体性]]を保ち、戦略的な自己調整を要求する段階的な足場かけを提供します。汎用の AI はしばしば調整の要求を完全に取り除きます。([[stanford-evidence-base-ai-k12-2026]])
+[[stanford-evidence-base-ai-k12-2026|個別指導特有の AI]]は SRL 優先の設計と一致します。それは[[agency|行為主体性]]を保ち、戦略的な自己調整を要求する段階的な足場かけを提供します。汎用の AI はしばしば調整の要求を完全に取り除きます。([[stanford-evidence-base-ai-k12-2026|Walker, 2026]])
 
 例えば、次のとおりです。
 - Bastani et al. の個別指導特有の[[conversational-ai|チャットボット]]は、段階を追った推論を保ちました（SRL の要求）

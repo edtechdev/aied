@@ -20,6 +20,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [project-based-learning, case-based-learning, active-learning, collaborative-learning, scaffolding, critical-thinking, metacognition, cognitive-offloading, authentic-assessment, generative-ai, ai-literacy, medical-education, engineering-education, higher-ed, productive-failure]
 connected_articles: [chen-pbl-pjbl-genai-meta-analysis-2026, pbl-structural-conditions-ai-2026, educators-engagement-ai-pbl-review-2026, genai-simulate-patient-history-pbl-2026, learn-framework-responsible-genai-pbl-2026, ai-enhanced-pbl-chatgpt-scaffolding-2026, pbl-biomedical-engineering-genai-2026, ai-pbl-computational-thinking-2026, genai-counter-learner-groupthink-2025, dai-chatbots-problem-posing-primary-2026, jiang-chatgpt-inquiry-steam-review-2026, kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, genai-scenario-based-healthcare-education-2026, chen-osman-preservice-physics-tpack-ctd-pbl-2026, facilitator-vs-ai-mediated-pbl-pharmacology-2026]
+connected_faqs: [ai-help-hurt-collaborative-learning]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -74,7 +75,7 @@ PBL は成果物の生産よりも過程、協働、実証された理解を前�
 
 ### 生産的な失敗と PBL
 
-[[productive-failure|生産的な失敗（PF）]]は、PBL の[[constructivist|構成主義]]の中核—[[learners|学習者]]が教授の前に問題に取り組む—を共有しますが、構造は異なります。PF は、学習者が解決策を生み出すために苦労した*後まで*、意図的に教授と足場かけを差し控えます。一方、PBL は促進を全体に埋め込みます。AI 時代の PF の文献は、問題基盤型の場面の中で AI がどう振る舞うべきかを直接的に教えてくれます。[[kim-ai-productive-failure-adult-2026|Kim ら（2026）]]は、AI が PF の各段階を通じて非指示的な支援をもって[[desirable-difficulties|生産的な苦労]]を保つべきであることを示しています。[[puech-pedagogical-steering-llm-productive-failure-2025|Puech ら（2025）]]は、[[llm]][[intelligent-tutoring|チューター]]が答えを差し控え、複数の解決策の試みを引き出すように操縦できることを実証しています。そして[[rhaimi-productivemath-2025|ProductiveMath]]は、質の高い PF/PBL 様式の問題を設計するために AI を用います。AI がいつ問題、ヒント、あるいは答えを与えるべきかという設計上の問いは、この二つの[[pedagogy|教授法]]に共有されています。
+[[productive-failure|生産的な失敗（PF）]]は、PBL の[[constructivist|構成主義]]の中核—[[learners|学習者]]が教授の前に問題に取り組む—を共有しますが、構造は異なります。PF は、学習者が解決策を生み出すために苦労した*後まで*、意図的に教授と足場かけを差し控えます。一方、PBL は促進を全体に埋め込みます。AI 時代の PF の文献は、問題基盤型の場面の中で AI がどう振る舞うべきかを直接的に教えてくれます。[[kim-ai-productive-failure-adult-2026|Kim ら（2026）]]は、AI が PF の各段階を通じて非指示的な支援をもって[[desirable-difficulties|生産的な苦労]]を保つべきであることを示しています。[[puech-pedagogical-steering-llm-productive-failure-2025|Puech ら（2025）]]は、[[llm|大規模言語モデル（LLM）]][[intelligent-tutoring|チューター]]が答えを差し控え、複数の解決策の試みを引き出すように操縦できることを実証しています。そして[[rhaimi-productivemath-2025|ProductiveMath]]は、質の高い PF/PBL 様式の問題を設計するために AI を用います。AI がいつ問題、ヒント、あるいは答えを与えるべきかという設計上の問いは、この二つの[[pedagogy|教授法]]に共有されています。
 
 ## よくある誤解
 

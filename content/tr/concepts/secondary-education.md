@@ -66,7 +66,7 @@ Aynı öğrenciler en hızlı benimseyenlerdir. İsviçre'de 14–19 yaş arası
 
 ## Değerlendirme, bütünlük ve sınav baskısı
 
-- **Puanlama uzlaşısı yüksek olabilir ve yine de önyargılı olabilir.** Ticari bir [[llm]] puanlayıcısı, 71 tartışmalı madde boyunca AQA GCSE [[physics-education|Fizik]] puanlarıyla ikili ağırlıklı κ = 0,885 değerinde eşleşmiştir, ancak ortalama 0,30 puan ve bir soruda 6 puan aşırı vermiştir ([[ai-marking-accuracy-gcse-physics-2026|Bozdag ve Qiu, 2026]]).
+- **Puanlama uzlaşısı yüksek olabilir ve yine de önyargılı olabilir.** Ticari bir [[llm|büyük dil modelleri]] puanlayıcısı, 71 tartışmalı madde boyunca AQA GCSE [[physics-education|Fizik]] puanlarıyla ikili ağırlıklı κ = 0,885 değerinde eşleşmiştir, ancak ortalama 0,30 puan ve bir soruda 6 puan aşırı vermiştir ([[ai-marking-accuracy-gcse-physics-2026|Bozdag ve Qiu, 2026]]).
 
 - **Bir kappa, bir puanlayıcının oynanıp oynanamayacağını göstermez.** 22 uyarılmış model arasında, 14'ü cevapta bir not olduğunda ölçeğin %5'inden fazla artış sağlamıştır, biri %83,2 ile; öğrenciyi güçlü olarak tanımlamak ise 66 model-görev çiftinin 28'inde puanı yukarı taşımıştır ([[porcaro-ai-grading-benchmark-2026|Porcaro, 2026]]).
 
@@ -96,7 +96,7 @@ Bu yüzden değerlendirme sorusu, tamamlanmış bir ürünün hâlâ neyi sertif
 
 ## Bağlantılar
 
-Ortaöğretim [[primary-education]] ile [[undergraduate-education]] arasında yer alır ve [[k-12]] kaygılarını [[teacher-role|öğretmen kapasitesi]] ve [[equity-in-ai-education|eşitlik]] konusunda paylaşır. Onu ayırt eden şey, dış sınavlarla branş uzmanı öğretiminin birleşimidir ve bu, YZ'yi tekrar, puanlama ve ders çalışması desteğine doğru iter. Bu da [[assessment-validity|geçerlilik]] ile [[automated-assessment|otomatik puanlamayı]], [[developmental-psychology|gelişimsel uygunluğun]] egemen olduğu ilkokul yıllarına kıyasla burada daha merkezi hale getirir. Diğer ayırt edici iş akışı ise [[self-regulated-learning|öz düzenlemeli öğrenmedir]]: ergenler, aracı kullanmak için gereken yargıya ulaşmadan aracı alır, bu yüzden [[metacognition|üstbiliş]] ve [[cognitive-offloading|boşaltma]], bir kazanımın ortaya çıkıp çıkmayacağını belirler.
+Ortaöğretim [[primary-education|i̇lkokul eğitimi]] ile [[undergraduate-education|lisans eğitimi]] arasında yer alır ve [[k-12]] kaygılarını [[teacher-role|öğretmen kapasitesi]] ve [[equity-in-ai-education|eşitlik]] konusunda paylaşır. Onu ayırt eden şey, dış sınavlarla branş uzmanı öğretiminin birleşimidir ve bu, YZ'yi tekrar, puanlama ve ders çalışması desteğine doğru iter. Bu da [[assessment-validity|geçerlilik]] ile [[automated-assessment|otomatik puanlamayı]], [[developmental-psychology|gelişimsel uygunluğun]] egemen olduğu ilkokul yıllarına kıyasla burada daha merkezi hale getirir. Diğer ayırt edici iş akışı ise [[self-regulated-learning|öz düzenlemeli öğrenmedir]]: ergenler, aracı kullanmak için gereken yargıya ulaşmadan aracı alır, bu yüzden [[metacognition|üstbiliş]] ve [[cognitive-offloading|boşaltma]], bir kazanımın ortaya çıkıp çıkmayacağını belirler.
 
 ## Uygulama için çıkarımlar
 

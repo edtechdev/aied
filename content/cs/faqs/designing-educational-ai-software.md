@@ -2,15 +2,16 @@
 title: "Jaké jsou osvědčené postupy a tipy pro návrh efektivního vzdělávacího softwaru s AI?"
 created: "2026-08-25T09:20:00-04:00"
 connected_faqs: [developing-ai-tutor, designing-ai-into-learning, making-ai-better-at-supporting-learning]
+connected_podcasts: [friction-is-your-friend]
 weight: 64
 audience: [educational technology developers, software developers, instructional designers]
 foundations: [learning-design]
 ethics: [accessibility, equity-in-ai-education, pedagogical-safety]
 technology: [edtech-platform]
-updated: "2026-11-08T04:01:00-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 type: faq
 translation_of: faqs/designing-educational-ai-software
-source_updated: "2026-11-04T09:40:00-05:00"
+source_updated: "2026-11-20T07:39:42-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
@@ -30,7 +31,7 @@ Odpověď je užší, než většina zadání produktu předpokládá. Vzděláv
 
 **1.** Sepište, co rozhoduje systém a co rozhoduje učitel. Tahle hranice se stane architekturou.
 
-**2.** Hodnoťte vícekolovou interakci citlivou na obor proti skutečnému [[curriculum-design|kurikulu]], ne jednotlivé prompty proti obecné bezpečnostní rubrice.
+**2.** Hodnoťte vícekolovou interakci citlivou na obor proti skutečnému [[curriculum-design|kurikulu]], ne jednotlivé prompty proti obecné bezpečnostní [[rubrics|rubrice]].
 
 **3.** Ukotvěte odpovědi ve schváleném obsahu a držte ověřovací komponentu oddělenou od konverzační.
 
@@ -72,7 +73,7 @@ Držte rubriku a instrukce mimo kontextové okno, které student ovládá, obsah
 
 ## Podpořte práci, nedokončujte ji
 
-Systém, který odpovídá, ukončuje myšlení, kvůli kterému byl koupen. Do zadání patří dvě věci: pokusová brána, aby se žádný výstup neobjevil dřív, než student něco sám vloží, a [[human-in-the-loop-ai|lidská eskalační cesta]] s pojmenovaným cílem, což u produktu pro třídu znamená učitele, a to ve formě, se kterou učitel umí pracovat. [[scaffolding]] a [[socratic-method|sokratovský]] vzorec jsou produktovou verzí toho, co plán hodiny dělá ručně; [[developing-ai-tutor]] podrobně pokrývá diagnostiku, žebříky nápověd a zpětnou vazbu.
+Systém, který odpovídá, ukončuje myšlení, kvůli kterému byl koupen. Do zadání patří dvě věci: pokusová brána, aby se žádný výstup neobjevil dřív, než student něco sám vloží, a [[human-in-the-loop-ai|lidská eskalační cesta]] s pojmenovaným cílem, což u produktu pro třídu znamená učitele, a to ve formě, se kterou učitel umí pracovat. [[scaffolding]] a [[socratic-method|sokratovský]] vzorec jsou produktovou verzí toho, co plán hodiny dělá ručně; [[developing-ai-tutor|Jaké jsou osvědčené postupy pro vývoj efektivního AI tutora?]] podrobně pokrývá diagnostiku, žebříky nápověd a zpětnou vazbu.
 
 ## Dejte přístupnost a spravedlnost do specifikace
 
@@ -100,7 +101,6 @@ Učitel je záložní varianta. Všech šest učitelů v designové studii žád
 
 Potěšení je náhrada za vhodnost. V dotazníku u 405 studentů navazujícího magisterského studia designu ([[chu-design-students-ai-agent-tam-ttf-2026|Chu a Liu (2026)]]) nesla vhodnost úlohy a technologie vlastní cestu k postoji (β = 0,224) vedle [[technology-acceptance-model|vnímané užitečnosti]] a charakteristiky úlohy řídily vhodnost víc než charakteristiky nástroje (β = 0,322 versus 0,266). Vnímané potěšení zvýšilo snadnost použití a pro užitečnost neudělalo nic (β = −0,033, p = 0,483). Potěšení stojí za to budovat, ale nenahrazuje sladění funkcí s kroky zadání.
 
-
 Přístupnost je pozdější tiket. Buď je ve specifikaci, nebo se z ní stane přepis, a generované alternativní texty a titulky stejně potřebují lidskou kontrolu.
 
 ## Co vám vrátí
@@ -127,4 +127,4 @@ Přístupnost je pozdější tiket. Buď je ve specifikaci, nebo se z ní stane 
 
 ## Kam dál
 
-[[developing-ai-tutor]] pokrývá stavbu a [[designing-ai-into-learning]] pedagogické výchozí hodnoty kolem ní. Zda věc funguje po nasazení, viz [[checking-whether-educational-ai-works]]; bezpečnostní koncepty za testovacím plánem [[pedagogical-safety]] a [[hallucination-risk]]; kontext veřejných zakázek [[legal-issues-and-risks]].
+[[developing-ai-tutor|Jaké jsou osvědčené postupy pro vývoj efektivního AI tutora?]] pokrývá stavbu a [[designing-ai-into-learning|jak má být AI začleněna do zážitku z učení?]] pedagogické výchozí hodnoty kolem ní. Zda věc funguje po nasazení, viz [[checking-whether-educational-ai-works|jak poznáme, že vzdělávací AI funguje správně, a ne že jen dobře skóruje?]]; bezpečnostní koncepty za testovacím plánem [[pedagogical-safety]] a [[hallucination-risk]]; kontext veřejných zakázek [[legal-issues-and-risks]].

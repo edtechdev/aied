@@ -35,7 +35,7 @@ connected_articles: [heron-meekins-phronesis-hermeneutic-business-ai-2026, ai-de
 
 ## 들어가며
 
-경영학 교육에서의 AI는 [[ai-education|AI in education]]의 성장하는 [[discipline-specific-aied|분야별]] 줄기입니다. 경영대는 생성 AI가 편재하는 미래의 인력을 위해 학생을 준비시켜야 하며, 이를 위해서는 AI 리터러시와 분야별 응용(금융, 마케팅, 경영, 경제, 기업가정신)이 모두 필요합니다. 이 연구는 AI를 교수법적·전문적 도구로 통합하는 것과 [[academic-integrity|학문적 진실성]], [[ethics|윤리]]적 사용, [[assessment]] 재설계를 관리하는 것 사이의 긴장을 부각합니다.
+경영학 교육에서의 AI는 [[ai-education|AI in education]]의 성장하는 [[discipline-specific-aied|분야별]] 줄기입니다. 경영대는 생성 AI가 편재하는 미래의 인력을 위해 학생을 준비시켜야 하며, 이를 위해서는 AI 리터러시와 분야별 응용(금융, 마케팅, 경영, 경제, 기업가정신)이 모두 필요합니다. 이 연구는 AI를 교수법적·전문적 도구로 통합하는 것과 [[academic-integrity|학문적 진실성]], [[ethics|윤리]]적 사용, [[assessment|평가]] 재설계를 관리하는 것 사이의 긴장을 부각합니다.
 
 ## 지식베이스의 연구 속 경영학 교육에서의 AI
 
@@ -49,8 +49,8 @@ connected_articles: [heron-meekins-phronesis-hermeneutic-business-ai-2026, ai-de
 - **기억에서 모호함 속의 판단으로.** [[shi-genai-experiential-learning-management-education-2026|Shi, Dai & Zhang(2026)]]는 경영 수업을 위한 세 가지 생성 AI 기제를 제안합니다. 고전 이론들을 실제 공시 자료에 대비하여 가정과 경계 조건으로 분해하는 것, 교과서 판 사이의 떠오르는 사례들을 추적하는 것, 그리고 AI 역할이 파괴적 사건과 연쇄적 결과를 생성하는 시뮬레이션입니다.
 - **교육을 조직하는 목표로서의 실천적 지혜.** [[heron-meekins-phronesis-hermeneutic-business-ai-2026|Heron과 Meekins(2026)]]는 AI가 정보 생산을 이해의 증거로 다루는 경영학 교육의 습관을 심화시킨다고 논증하며, REVEAL — 연구하기(research), 검토하기(examine), 관점(viewpoint), 참여하기(engage), 정렬하기(align), 학습하기(learn) — 을 해석학적 발견법으로 제안합니다. 이것은 판단과 책임을 학습자에게 남겨 두면서 AI를 잠정적 대화 상대로 다루는 것입니다.
 - **조직 차원의 도입.** [[alrahmi-org-drivers-ai-adoption-he-2026|Al-Rahmi(2026)]]는 TOE와 확산 모형을 사용하여(교직원 300명) [[higher-ed|고등교육]]에서 AI 도입의 조직적·기술적 동인을 검토하여, 경영대와 그것의 기관이 AI 기반 의사결정 지원과 스마트 학습 플랫폼을 도입하는 방식에 관한 시사를 줍니다.
-- **경영 [[simulation]] 게임 속의 대화형 도구.** [[conversational-agents-business-simulation-gaming-2026|Wenzel, Geiger, and Liening(2026)]]는 경험적 기업가 학습에 쓰이는 경영 시뮬레이션 게임에서 적응적 교수 지원을 위한 AI가 강화한 [[conversational-ai|대화형 도구]](Lara)를 개발하고 평가합니다. [[equity-in-ai-education|형평성]] 우선 설계 입장과 [[universal-design-for-learning|보편적 학습 설계]]에 토대를 두어, CAIS-GBL 틀은 인지적, [[motivation|동기]]적, [[affective-computing|정서적]], [[sociocultural-learning|사회문화적]] [[student-engagement|참여]]를 겨냥하며, 예비 교사와 BSG 참가자들 사이의 평가는 인지적·[[community-of-inquiry|사회적 존재감]]과 [[self-regulated-learning]] 지원에 대한 긍정적 인식을 보였습니다. 이는 [[game-based-learning|시뮬레이션 기반]] 경영 교육에서 [[formative-assessment|형성적]] 피드백을 확장하는 모델입니다.
-- **복잡한 응용 과제를 위한 에이전틱 GAI.** [[ilieva-agentic-genai-higher-education-2026|Ilieva et al.(2026)]]는 **전자상거래** 수업을 중심으로 AGAI-HE 틀을 개발합니다. 학습 과제는 사업 모델을 비교하고, 시장과 운영상의 제약을 저울질하며, 전략적 권고를 방어하는 것을 요구합니다. 프롬프트–응답 챗봇이 잘 뒷받침하지 못하는 여러 단계의 응용 작업입니다. 130명의 학생을 대상으로 한 인식 연구에서 챗봇 지원과 에이전트 지원 모두 전통적 [[online-teaching-and-learning|이러닝]]보다 학습 향상, 개인화, 의사결정 지원, 작업 흐름 조직에서 높게 평가되었으나, 에이전트 대 챗봇의 유의미한 차이는 없었고, 가장 강한 지지는 세 가지 양식을 모두 결합하는 데 돌아갔습니다. 경영 프로그램을 위한 읽기는, 도입이 단순한 도구 업그레이드가 아니라 AI 지원이 어떻게 순서 지어지고 통제되는가에 관한 [[curriculum-design|교수설계]] 문제라는 것입니다([[agentic-ai]]).
+- **경영 [[simulation|모의]] 게임 속의 대화형 도구.** [[conversational-agents-business-simulation-gaming-2026|Wenzel, Geiger, and Liening(2026)]]는 경험적 기업가 학습에 쓰이는 경영 시뮬레이션 게임에서 적응적 교수 지원을 위한 AI가 강화한 [[conversational-ai|대화형 도구]](Lara)를 개발하고 평가합니다. [[equity-in-ai-education|형평성]] 우선 설계 입장과 [[universal-design-for-learning|보편적 학습 설계]]에 토대를 두어, CAIS-GBL 틀은 인지적, [[motivation|동기]]적, [[affective-computing|정서적]], [[sociocultural-learning|사회문화적]] [[student-engagement|참여]]를 겨냥하며, 예비 교사와 BSG 참가자들 사이의 평가는 인지적·[[community-of-inquiry|사회적 존재감]]과 [[self-regulated-learning|자기조절 학습]] 지원에 대한 긍정적 인식을 보였습니다. 이는 [[game-based-learning|시뮬레이션 기반]] 경영 교육에서 [[formative-assessment|형성적]] 피드백을 확장하는 모델입니다.
+- **복잡한 응용 과제를 위한 에이전틱 GAI.** [[ilieva-agentic-genai-higher-education-2026|Ilieva et al.(2026)]]는 **전자상거래** 수업을 중심으로 AGAI-HE 틀을 개발합니다. 학습 과제는 사업 모델을 비교하고, 시장과 운영상의 제약을 저울질하며, 전략적 권고를 방어하는 것을 요구합니다. 프롬프트–응답 챗봇이 잘 뒷받침하지 못하는 여러 단계의 응용 작업입니다. 130명의 학생을 대상으로 한 인식 연구에서 챗봇 지원과 에이전트 지원 모두 전통적 [[online-teaching-and-learning|이러닝]]보다 학습 향상, 개인화, 의사결정 지원, 작업 흐름 조직에서 높게 평가되었으나, 에이전트 대 챗봇의 유의미한 차이는 없었고, 가장 강한 지지는 세 가지 양식을 모두 결합하는 데 돌아갔습니다. 경영 프로그램을 위한 읽기는, 도입이 단순한 도구 업그레이드가 아니라 AI 지원이 어떻게 순서 지어지고 통제되는가에 관한 [[curriculum-design|교수설계]] 문제라는 것입니다([[agentic-ai|에이전틱 AI]]).
 - **수업에서 구축한 [[rag|RAG]] 챗봇은 결과가 아니라 기대를 움직였습니다.** 마케팅 원론 수업의 학부생 454명을 대상으로 한 한 학기 [[rct|무작위 시험]]에서, [[thoeni-ai-chatbots-higher-education-expectations-evidence-2026|Thoeni와 Fryer(2026)]]는 흥미, [[self-efficacy|자기효능감]], 참여, 시험 수행에 유의한 집단×시점 효과를 발견하지 못했습니다. 학생들이 주당 0.89회 로그인했고 즐거움을 80.4로 평가했음에도 그러했습니다.
 - **평가와 채점 혁신은 연구가 부족합니다.** [[mesny-innovative-assessment-grading-management-2026|Mesny, Roberge-Maltais & Galy(2026)]]는 네 개의 주요 경영 교육 학술지(AMLE, JME, Management Learning, IJME)에 걸쳐 20년간 평가 관련 글 58편을 조사했습니다. 대략 연 3편으로, 많은 것이 2010년과 2014년의 특별호에 실렸으며, 학습을 형성하는 데 있어 중심적 역할에 비해 평가와 채점이 연구가 부족하다는 것을 발견했습니다. 자기평가와 [[peer-assessment|동료평가]]가 담론을 지배하며(말뭉치의 거의 절반, 주로 [[group-work|모둠 활동]]의 [[summative-assessment|총괄적]] 평가를 위해), [[authentic-assessment|진본 평가]]는 주로 기술이 매개하는 [[simulation|시뮬레이션]]을 통해 나타나고 종종 [[experiential-learning|경험 학습]]과 혼동되며, 재평가와 기준 기반 채점, 그리고 비채점(ungrading)은 사실상 없습니다. 저자들은 경영 교육자들이 이러한 혁신에 더 능동적이고 상호적으로 참여할 것을 촉구하며, 프로그램 단위의 조정과 문서화된 교수학습 장학(Scholarship of Teaching and Learning) 증거로 뒷받침되는 점진적 실험(비채점 과제, 단일 과제에 대한 재평가, 기준 기반 루브릭)을 권고합니다.
 - **경영 수업의 평가 타당도는 간극으로 지적되는 데 그치지 않고 측정 가능합니다.** 1학년 재무 수업의 여덟 기수(문항 채점 75,404건)에서, 감독 없는 퀴즈가 감독하의 기말고사보다 갖는 우위는 ChatGPT 이후 두 배가 된 반면 감독하의 점수는 움직이지 않았으며, 저자들은 악용 가능한 격차의 60%가 이미 실현되었고 2024년에는 70%에 이르렀다고 추정합니다([[rodriguez-longarela-genai-unsupervised-assessment-finance-2026|Rodríguez Longarela & McGrath, 2026]]). 왜곡은 계산이 아니라 개념 문항에 떨어졌으므로, 수업 단위의 성적 가중치가 경영대가 그것을 처음 볼 수 있는 지점입니다.
@@ -60,13 +60,13 @@ connected_articles: [heron-meekins-phronesis-hermeneutic-business-ai-2026, ai-de
 
 ## 경제와 경영 교육
 
-경영학 교육에서의 AI는 핵심 학문으로서 **경제**와 **경영**을 아우릅니다. 지식베이스의 담론은 교수법적·교육과정적 차원(경영 프로그램에서 AI가 어떻게 가르쳐지고 사용되는가)과 전문 준비 차원(AI가 통합된 직장을 위한 학생 준비)에 초점을 맞춥니다. 핵심 주제는 [[ai-literacy|AI 리터러시]], 경영 기능에 걸친 [[generative-ai|생성 AI]] 응용, [[ethics|윤리]]적·[[academic-integrity|진실성]] 고려, 그리고 AI가 통합된 전문적 실무를 반영한 [[curriculum-design|교육과정]]과 [[assessment]] 재설계입니다.
+경영학 교육에서의 AI는 핵심 학문으로서 **경제**와 **경영**을 아우릅니다. 지식베이스의 담론은 교수법적·교육과정적 차원(경영 프로그램에서 AI가 어떻게 가르쳐지고 사용되는가)과 전문 준비 차원(AI가 통합된 직장을 위한 학생 준비)에 초점을 맞춥니다. 핵심 주제는 [[ai-literacy|AI 리터러시]], 경영 기능에 걸친 [[generative-ai|생성 AI]] 응용, [[ethics|윤리]]적·[[academic-integrity|진실성]] 고려, 그리고 AI가 통합된 전문적 실무를 반영한 [[curriculum-design|교육과정]]과 [[assessment|평가]] 재설계입니다.
 
 ## 경영학 교육에서의 AI가 중요한 이유
 
-경영은 생성 AI 도입이 가장 빠른 분야 가운데 하나이므로, 경영대는 AI가 통합된 직장을 위해 학생을 준비시켜야 한다는 절박한 압력을 받습니다. 이 연구는 효과적인 통합이 **교육과정이 이끌고 학생이 알려주는** 것임을 강조합니다. AI 도구를 더하는 것이 아니라, GenAI 리터러시와 윤리적 판단, 진본적 응용이 학위 구조를 통해 짜이도록 프로그램을 재설계하는 것입니다. 이것은 경영학 교육을 지식베이스의 더 넓은 주제 — [[ai-literacy|AI 리터러시]], [[teacher-role|교육자]] 준비, [[assessment]] 재설계, AI 시대의 [[curriculum-design|교육과정]] 개혁 — 와 연결합니다.
+경영은 생성 AI 도입이 가장 빠른 분야 가운데 하나이므로, 경영대는 AI가 통합된 직장을 위해 학생을 준비시켜야 한다는 절박한 압력을 받습니다. 이 연구는 효과적인 통합이 **교육과정이 이끌고 학생이 알려주는** 것임을 강조합니다. AI 도구를 더하는 것이 아니라, GenAI 리터러시와 윤리적 판단, 진본적 응용이 학위 구조를 통해 짜이도록 프로그램을 재설계하는 것입니다. 이것은 경영학 교육을 지식베이스의 더 넓은 주제 — [[ai-literacy|AI 리터러시]], [[teacher-role|교육자]] 준비, [[assessment|평가]] 재설계, AI 시대의 [[curriculum-design|교육과정]] 개혁 — 와 연결합니다.
 
-사례 연구와 시뮬레이션은 이 문헌에 가장 가까운 교수 형식이지만, 경영학 증거는 사례 기반 개입을 분리해 내지 못합니다. 교수법과 그 한계는 [[case-based-learning]]을 참조하십시오.
+사례 연구와 시뮬레이션은 이 문헌에 가장 가까운 교수 형식이지만, 경영학 증거는 사례 기반 개입을 분리해 내지 못합니다. 교수법과 그 한계는 [[case-based-learning|사례 기반 학습]]을 참조하십시오.
 
 ## 경영 교수자를 위한 시사점
 

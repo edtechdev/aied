@@ -54,11 +54,11 @@ Dua keluarga angka mendominasi literatur ini. Keduanya mengukur seberapa dekat k
 
 Siswa dapat mencapai jawaban yang salah melalui jalur salah yang tampak seperti jalur benar, dan tidak ada skor kemiripan yang menyadarinya. Jika penalaran adalah hal yang Anda pedulikan, ukurannya harus membaca penalaran itu: [[rubrics|rubrik]] yang diterapkan oleh manusia, atau pemeriksaan yang ditulis untuk langkah tertentu itu.
 
-Asisten mata kuliah Sistem Kendali Linear melaporkan hal ini dengan cara yang benar. Konfigurasi terbaiknya mencapai skor kemiripan **0,4093** terhadap jawaban acuan, dengan peningkatan yang terukur secara andal di atas nol, dan penulisnya menyatakan terus terang bahwa angka-angka itu mengukur pilihan kata dan format ([[lora-finetuned-control-systems-course-qa-2026]]). Skornya tidak mengesankan dan makalahnya tetap berguna, karena makalah itu menyebutkan apa yang dicakup skor tersebut.
+Asisten mata kuliah Sistem Kendali Linear melaporkan hal ini dengan cara yang benar. Konfigurasi terbaiknya mencapai skor kemiripan **0,4093** terhadap jawaban acuan, dengan peningkatan yang terukur secara andal di atas nol, dan penulisnya menyatakan terus terang bahwa angka-angka itu mengukur pilihan kata dan format ([[lora-finetuned-control-systems-course-qa-2026|Lu et al., 2026]]). Skornya tidak mengesankan dan makalahnya tetap berguna, karena makalah itu menyebutkan apa yang dicakup skor tersebut.
 
 ## Beri skor pada setiap keluaran secara terpisah
 
-Dalam proyek WrAFT, model yang disetel halus mencapai skor kesepakatan **0,84** dengan penilai manusia pada 360 esai TOEFL yang disisihkan. Itu hasil yang kuat untuk pemberian nilai. Model proyek yang sama yang dilatih menulis umpan balik menghasilkan keluaran yang terpotong dan tidak dapat diurai, sementara sekadar [[prompt-engineering|memberi prompt]] kepada model lain menghasilkan umpan balik yang lebih disukai guru ([[wraft-automated-writing-evaluation-argumentative-2026]]).
+Dalam proyek WrAFT, model yang disetel halus mencapai skor kesepakatan **0,84** dengan penilai manusia pada 360 esai TOEFL yang disisihkan. Itu hasil yang kuat untuk pemberian nilai. Model proyek yang sama yang dilatih menulis umpan balik menghasilkan keluaran yang terpotong dan tidak dapat diurai, sementara sekadar [[prompt-engineering|memberi prompt]] kepada model lain menghasilkan umpan balik yang lebih disukai guru ([[wraft-automated-writing-evaluation-argumentative-2026|Labib, 2026]]).
 
 Basis pengetahuan ini memuat kegagalan yang sama dalam bentuk kedua: sebuah penerapan yang modul penilaiannya memperoleh skor baik dan yang umpan baliknya tiba terpotong di tengah kalimat dan tidak dapat dibaca. Tidak ada apa pun dalam angka utamanya yang menyatakan hal itu.
 
@@ -68,7 +68,7 @@ Jadi daftarlah keluaran yang dihasilkan sistem Anda, lalu beri masing-masing uku
 
 Korelasi memberi tahu Anda bahwa model biasanya benar. Korelasi itu tidak memberi tahu apa yang harus dilakukan pada kesempatan ketika model tidak benar. Hasil perutean berbasis keyakinan adalah templat paling bersih dalam basis pengetahuan ini, dan cukup singkat untuk disalin.
 
-Keyakinan ternyata merupakan tanda peringatan yang andal: ketika model tidak yakin, model lebih cenderung salah (**β = -0,602, p < 0,001**). Tim mengirimkan **20%** respons yang paling tidak yakin kepada manusia. Satu aturan itu menaikkan kesepakatan dengan nilai manusia dari **0,78 menjadi 0,82** dan memangkas pekerjaan penilaian manual sekitar **80%** ([[know-when-to-trust-ai-scoring-reliability-2026]]).
+Keyakinan ternyata merupakan tanda peringatan yang andal: ketika model tidak yakin, model lebih cenderung salah (**β = -0,602, p < 0,001**). Tim mengirimkan **20%** respons yang paling tidak yakin kepada manusia. Satu aturan itu menaikkan kesepakatan dengan nilai manusia dari **0,78 menjadi 0,82** dan memangkas pekerjaan penilaian manual sekitar **80%** ([[know-when-to-trust-ai-scoring-reliability-2026|Organisciak and Acar, 2026]]).
 
 Perhatikan apa yang dimuat laporan itu: ambang, manusia, dan penghematan. “Kesepakatan 0,84” tidak memuat satu pun dari ketiganya, itulah sebabnya angka itu sulit ditindaklanjuti dan mudah diperdebatkan.
 
@@ -76,27 +76,27 @@ Perhatikan apa yang dimuat laporan itu: ambang, manusia, dan penghematan. “Kes
 
 Banyak tim kini menggunakan model kedua untuk menilai model pertama. Susunan itu masuk akal dan model kedua tidak otomatis benar.
 
-Sebuah studi yang meminta model mutakhir menulis petunjuk untuk [[intelligent-tutoring|sistem tutor cerdas]] menemukan sekitar **35%** petunjuk itu terlalu umum, salah, atau membocorkan jawaban, dan pemeriksaan kualitas otomatis milik model itu sendiri tidak sepakat dengan penilaian manusia tentang petunjuk mana yang buruk ([[reddig-maclellan-personalized-feedback-llm-2026]]).
+Sebuah studi yang meminta model mutakhir menulis petunjuk untuk [[intelligent-tutoring|sistem tutor cerdas]] menemukan sekitar **35%** petunjuk itu terlalu umum, salah, atau membocorkan jawaban, dan pemeriksaan kualitas otomatis milik model itu sendiri tidak sepakat dengan penilaian manusia tentang petunjuk mana yang buruk ([[reddig-maclellan-personalized-feedback-llm-2026|Reddig, 2025]]).
 
 Versi praktisnya: ambil sampel sekitar lima puluh keluaran, minta seseorang menilainya, dan bandingkan dengan penilaian pemeriksa Anda. Di tempat keduanya menyimpang, Anda telah mempelajari sesuatu tentang pemeriksa itu. Simpan sampel dan tabel ketidaksepakatan, karena itu juga artefak yang menjawab peninjau yang bertanya bagaimana Anda tahu.
 
 ## Ukur kuantitas itu sendiri ketika tugasnya memungkinkan
 
-Perbaikan paling bersih adalah melatih model pada kuantitas yang sama dengan yang ingin Anda ukur. Sebuah model yang disetel halus dilatih untuk mereproduksi sifat statistik soal ujian: seberapa sulit setiap butir, seberapa baik butir itu memisahkan siswa yang lebih kuat dari yang lebih lemah. Model itu mempelajari pola-pola tersebut dan bukan diberi tahu ([[multimodal-item-parameter-estimation-2026]]). Karena sasarannya adalah sifat dari penilaian itu sendiri, evaluasinya dapat tentang sifat tersebut dan bukan tentang pilihan kata.
+Perbaikan paling bersih adalah melatih model pada kuantitas yang sama dengan yang ingin Anda ukur. Sebuah model yang disetel halus dilatih untuk mereproduksi sifat statistik soal ujian: seberapa sulit setiap butir, seberapa baik butir itu memisahkan siswa yang lebih kuat dari yang lebih lemah. Model itu mempelajari pola-pola tersebut dan bukan diberi tahu ([[multimodal-item-parameter-estimation-2026|Ormerod and Kim, 2026]]). Karena sasarannya adalah sifat dari penilaian itu sendiri, evaluasinya dapat tentang sifat tersebut dan bukan tentang pilihan kata.
 
-Laporkan perkembangan dan bukan hanya titik akhirnya. [[simulation|Simulator]] menulis SWIM menerbitkan skor setiap tahap secara berdampingan: prompting berbasis rubrik **0,577**, penyetelan halus **0,474 ± 0,023**, [[reinforcement-learning|pembelajaran penguatan]] **0,618 ± 0,005** ([[swim-student-writing-simulation-2026]]). Pembaca dapat melihat dari tabel itu apakah pelatihan tersebut menghasilkan sesuatu. Satu angka akhir tidak dapat memberi tahu mereka, dan angka itu menyembunyikan satu tahap di mana model yang disetel halus berkinerja lebih buruk daripada prompt.
+Laporkan perkembangan dan bukan hanya titik akhirnya. [[simulation|Simulator]] menulis SWIM menerbitkan skor setiap tahap secara berdampingan: prompting berbasis rubrik **0,577**, penyetelan halus **0,474 ± 0,023**, [[reinforcement-learning|pembelajaran penguatan]] **0,618 ± 0,005** ([[swim-student-writing-simulation-2026|Do, 2026]]). Pembaca dapat melihat dari tabel itu apakah pelatihan tersebut menghasilkan sesuatu. Satu angka akhir tidak dapat memberi tahu mereka, dan angka itu menyembunyikan satu tahap di mana model yang disetel halus berkinerja lebih buruk daripada prompt.
 
 ## Bandingkan dengan sesuatu di luar proyek Anda
 
 Dapatkan garis dasar lebih dahulu, termasuk yang murah. Model asisten mata kuliah tanpa landasan memperoleh skor di bawah pencarian kata kunci biasa, dan itu jenis hasil yang mengubah peta jalan dan hanya memakan satu hari untuk ditemukan.
 
-Tolok ukur dari luar kemudian memberi tahu Anda apakah angka Anda berguna sama sekali. Pada tolok ukur [[pedagogy|pedagogi]] CDPK, EduQwen mencapai **96,52%** dibandingkan **90,55%** milik Gemini-3 Pro ([[singh-eduqwen-pedagogical-rl-2026]]). Pedagogy Benchmark, yang dibangun dari ujian pengembangan profesional [[teacher-role|guru]] sungguhan dan mencakup **97 model**, menemukan akurasi yang berkisar dari **28% hingga 89%** ([[cdpk-pedagogy-benchmark-llms|Lelièvre dkk., 2025]]).
+Tolok ukur dari luar kemudian memberi tahu Anda apakah angka Anda berguna sama sekali. Pada tolok ukur [[pedagogy|pedagogi]] CDPK, EduQwen mencapai **96,52%** dibandingkan **90,55%** milik Gemini-3 Pro ([[singh-eduqwen-pedagogical-rl-2026|Singh, 2026]]). Pedagogy Benchmark, yang dibangun dari ujian pengembangan profesional [[teacher-role|guru]] sungguhan dan mencakup **97 model**, menemukan akurasi yang berkisar dari **28% hingga 89%** ([[cdpk-pedagogy-benchmark-llms|Lelièvre dkk., 2025]]).
 
 Pada tugas tentang mengajar, model berkisar dari buruk hingga baik, sehingga hasil tolok ukur menempatkan sistem Anda di suatu tempat di dalam rentang yang lebar.
 
 ## Uji keselamatan pada percakapan utuh
 
-Sebagian besar pengujian keselamatan memeriksa satu pertukaran. Kerugian yang penting dalam tutor menumpuk. SafeTutors menemukan bahwa bahkan model yang dibangun khusus untuk mengajar mengalami degradasi sepanjang percakapan panjang dan dapat mengungkap jawaban yang seharusnya mereka tahan ([[hazra-safetutors-pedagogical-safety-2026]]).
+Sebagian besar pengujian keselamatan memeriksa satu pertukaran. Kerugian yang penting dalam tutor menumpuk. SafeTutors menemukan bahwa bahkan model yang dibangun khusus untuk mengajar mengalami degradasi sepanjang percakapan panjang dan dapat mengungkap jawaban yang seharusnya mereka tahan ([[hazra-safetutors-pedagogical-safety-2026|Hazra, 2026]]).
 
 Jalankan pemeriksaan pada percakapan yang lengkap, dan tulis giliran uji dengan sengaja: siswa yang salah, siswa yang terus mendesak, siswa yang mencoba membujuk model keluar dari perannya. Tutor yang bertahan sepuluh giliran lalu menyerah pada giliran kesebelas gagal dalam ujian yang penting, dan rangkaian uji per balasan akan memberinya skor bersih.
 
@@ -104,7 +104,7 @@ Jalankan pemeriksaan pada percakapan yang lengkap, dan tulis giliran uji dengan 
 
 Menghasilkan [[simulating-students|siswa simulasi]] daripada merekrut siswa sungguhan membuat evaluasi jauh lebih murah. Siswa simulasi juga merupakan instrumen pengukuran, dan instrumen itu dapat salah dengan cara instrumen salah: terlalu kooperatif, terlalu lancar, terlalu cepat menerima petunjuk.
 
-Uji paling langsung dalam literatur ini membandingkan siswa simulasi dan siswa yang diberi prompt terhadap **382 dialog yang disisihkan** dari kumpulan publik terbesar dialog matematika siswa dan tutor sungguhan, dengan tujuh ukuran yang mencakup bahasa, perilaku, dan berpikir ([[simulated-students-tutoring-dialogues-2026]]). Karya lain mendesak realisme dari sudut berbeda: [[inside-llm-student-simulator-reasoning-2026|INSIDE]] melatih model untuk bertindak dan berpikir seperti siswa, dan profil yang sadar riwayat mengondisikan simulasi pada masa lalu seorang siswa dan bukan pada persona tetap ([[history-aware-student-simulation|simulasi siswa yang sadar riwayat]]).
+Uji paling langsung dalam literatur ini membandingkan siswa simulasi dan siswa yang diberi prompt terhadap **382 dialog yang disisihkan** dari kumpulan publik terbesar dialog matematika siswa dan tutor sungguhan, dengan tujuh ukuran yang mencakup bahasa, perilaku, dan berpikir ([[simulated-students-tutoring-dialogues-2026|Scarlatos, 2026]]). Karya lain mendesak realisme dari sudut berbeda: [[inside-llm-student-simulator-reasoning-2026|INSIDE]] melatih model untuk bertindak dan berpikir seperti siswa, dan profil yang sadar riwayat mengondisikan simulasi pada masa lalu seorang siswa dan bukan pada persona tetap ([[history-aware-student-simulation|simulasi siswa yang sadar riwayat]]).
 
 Jika rangka uji Anda adalah siswa simulasi, validasi simulator itu terhadap transkrip sungguhan sebelum Anda membiarkannya menilai tutor Anda.
 

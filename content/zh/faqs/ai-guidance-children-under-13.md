@@ -5,6 +5,7 @@ updated: "2026-11-15T15:41:03-05:00"
 weight: 75
 type: faq
 foundations: [ai-literacy]
+connected_faqs: [equity-ethics-pedagogical-safety-research, incorporating-ai-literacy, how-ai-impacts-students]
 pedagogy: [social-emotional-learning]
 methods: [meta-analysis-systematic-review]
 ethics: [privacy, pedagogical-safety]
@@ -85,7 +86,7 @@ ai_assist:
 
 [[family-school-autonomy-support-genai-2026|Fan, Li and Zhang (2026)]]把这些安排形式化为相加模型、协同模型和补偿模型，并直白地指出协同版本没有支持性证据。一个能运转的家校安排必须是有意建起来的，这意味着要告诉家长在家里该做什么，而不只是不该做什么。
 
-披露是学校的工作，不是家庭的侦探工作。写下来学校用哪些工具、保留哪些数据、家庭如何提问。[[privacy]]、[[pedagogical-safety]]和[[ai-use-disclosure]]讲的是实质内容，[[equity-ethics-pedagogical-safety-research|关于公平、伦理、隐私与安全的综述]]讲的是这些在实践中大多有多薄弱。
+披露是学校的工作，不是家庭的侦探工作。写下来学校用哪些工具、保留哪些数据、家庭如何提问。[[privacy|隐私]]、[[pedagogical-safety|教学安全性与心理安全感]]和[[ai-use-disclosure|AI 使用与披露声明]]讲的是实质内容，[[equity-ethics-pedagogical-safety-research|关于公平、伦理、隐私与安全的综述]]讲的是这些在实践中大多有多薄弱。
 
 ## 采用之前先审核工具
 
@@ -99,7 +100,7 @@ ai_assist:
 
 ## 给成人一个明确的角色
 
-角色不定下来，就会有别的东西来占据它。[[paratutor-parent-child-tutoring|ParaTutor（Luo et al. 2026）]]在 [[llm]] 中介的家庭数学辅导中把家长和孩子的角色分开，23 对亲子、孩子 10 到 12 岁，四种条件。通用型辅助倾向于取代家长的辅导角色；角色分离的界面把它保住了。家长在内容上、以及在如何谈论内容上也感到吃力，这是一项设计要求，而不是家长的失败。
+角色不定下来，就会有别的东西来占据它。[[paratutor-parent-child-tutoring|ParaTutor（Luo et al. 2026）]]在 [[llm|大语言模型（LLM）]] 中介的家庭数学辅导中把家长和孩子的角色分开，23 对亲子、孩子 10 到 12 岁，四种条件。通用型辅助倾向于取代家长的辅导角色；角色分离的界面把它保住了。家长在内容上、以及在如何谈论内容上也感到吃力，这是一项设计要求，而不是家长的失败。
 
 陪伴孩子阅读的伙伴需要同样的谨慎。[[liao-role-adaptive-ai-companion-book-talk-2026|Liao (2026)]]发现，固定同伴角色的[[conversational-ai|AI 陪伴]]产生了显著更长的互动，但学生说出的词和句子占比更低，且在事实回忆上强于情感性或面向未来的反思。因此所提框架中设有“家长顾问”角色，论文也点出了教师和家长面对的支持真空。
 
@@ -179,4 +180,4 @@ ai_assist:
 
 ## 接下来可以去哪里
 
-[[how-ai-impacts-students]]讲这些工具对学习做了什么，[[incorporating-ai-literacy]]与[[ai-literacy|AI 素养]]讲该教什么。[[parents-and-families|家长与家庭]]和[[early-childhood-elementary-ai-education|幼儿与小学 AI 教育]]构成研究基础，[[equity-ethics-pedagogical-safety-research]]是隐私与安全论证继续的地方。如果你的问题是大龄学生的评估方面，[[should-we-use-ai-detectors]]和[[reduce-ai-cheating]]会把它带得更远。
+[[how-ai-impacts-students|人工智能正在如何影响学生？]]讲这些工具对学习做了什么，[[incorporating-ai-literacy|我应当如何把人工智能素养融入我的课程？]]与[[ai-literacy|AI 素养]]讲该教什么。[[parents-and-families|家长与家庭]]和[[early-childhood-elementary-ai-education|幼儿与小学 AI 教育]]构成研究基础，[[equity-ethics-pedagogical-safety-research|教育领域的人工智能研究应当如何纳入公平、无障碍、隐私、伦理与教学安全？]]是隐私与安全论证继续的地方。如果你的问题是大龄学生的评估方面，[[should-we-use-ai-detectors|我们应当使用人工智能检测工具吗？]]和[[reduce-ai-cheating|我怎样才能减少课程中的人工智能作弊？]]会把它带得更远。

@@ -39,7 +39,7 @@ Bir meslektaşınıza vereceğiniz yanıt: eş zamansız bir derste bir sınıf�
 
 **2.** Yeterlilik belgeleyen her değerlendirmede araçsız bir ölçüm tutun. Aşağıdaki nüfus verisindeki kalıcılık farkı, gözetim devreye girdiğinde kapanıyor.
 
-**3.** Üretim yükünü haklı çıkardığı yerlerde [[asynchronous-oral-assessment-2026|eş zamansız sözlü değerlendirme]] kullanın: tam zamanında istemler, öğrencinin revize edemediği kısa kayıtlar, rubriğin içine gömülmesi, otomatik oluşturulan dökümler.
+**3.** Üretim yükünü haklı çıkardığı yerlerde [[asynchronous-oral-assessment-2026|eş zamansız sözlü değerlendirme]] kullanın: tam zamanında istemler, öğrencinin revize edemediği kısa kayıtlar, [[rubrics|rubriğin]] içine gömülmesi, otomatik oluşturulan dökümler.
 
 **4.** Sağladığınız herhangi bir YZ'yi yanıtlamak yerine ipucu verecek biçimde yapılandırın ve genel bir şeye dışarıdan bağlantı vermek yerine dersin içine gömün.
 
@@ -97,7 +97,7 @@ Yol arkadaşı soru sahipliktir. [[coauthorship-integrity-reconceptualizing-asse
 
 [[lock-integrating-ai-online-learning-higher-ed-2025|Lock, Arteaga ve Johnson'ın (2025) derlemesi]], 32 ülkeye yayılmış 63 atıfla birlikte sosyal bir koşul ekliyor: ChatGPT'yi öğretmen özel dersiyle *birlikte* kullanan öğrenciler, yalnız başına kullananlara göre daha fazla [[learning-gains|öğrenme kazanımı]] algıladı. Bir asistan ya öğretim elemanını tamamlar ya da ilişkinin yerine geçer; bunlardan yalnızca biri bir ders tasarımıdır.
 
-İki uyarı ağırlığı hak ediyor. KhanMigo'nun başarısızlığı teknik değildi. Öğrenenler sohbet robotuyla etkileşime girmedi ve kazanım kanıtı sınırlıydı; bu da [[governance|örgütsel hazırlığa]] ve öğretim uyumuna işaret eder. Öğretim elemanı tarafı da hazır değil: Güney Afrika öğretmen yetiştirme karşılaştırmasında, YZ bütünleşik [[science-education|fen öğretimi]] için [[self-report-measures|öz bildirilen]] [[tpack|TPACK]] kampüs temelli bir üniversitede **%64,0** iken uzaktan bir üniversitede **%47,4** idi ve [[pedagogy|pedagojik]] bilgi her ikisinde en zayıf alandı ([[online-teaching-and-learning]]). Bir asistanı eş zamansız bir derse konuşlandırmak, çıktısını yargılamak zorunda olan insanları eğitmez.
+İki uyarı ağırlığı hak ediyor. KhanMigo'nun başarısızlığı teknik değildi. Öğrenenler sohbet robotuyla etkileşime girmedi ve kazanım kanıtı sınırlıydı; bu da [[governance|örgütsel hazırlığa]] ve öğretim uyumuna işaret eder. Öğretim elemanı tarafı da hazır değil: Güney Afrika öğretmen yetiştirme karşılaştırmasında, YZ bütünleşik [[science-education|fen öğretimi]] için [[self-report-measures|öz bildirilen]] [[tpack|TPACK]] kampüs temelli bir üniversitede **%64,0** iken uzaktan bir üniversitede **%47,4** idi ve [[pedagogy|pedagojik]] bilgi her ikisinde en zayıf alandı ([[online-teaching-and-learning|çevrim i̇çi öğretim]]). Bir asistanı eş zamansız bir derse konuşlandırmak, çıktısını yargılamak zorunda olan insanları eğitmez.
 
 ## Tartışmadaki hareketi notlandırın
 
@@ -137,7 +137,7 @@ Sizinle kalan üç görev: bir yazının öğrencinin kendi düşüncesi olup ol
 
 "Öğrenciler YZ kullanabilir" tasarıma karşı çalışılamayacak kadar geniş bir şartnamedir. Etkinliği tasarlanabilir kılan şey rolü adlandırmaktır ve roller varlık açısından sonuç taşır: pazarlama eğitiminde üretken YZ üzerine bir çalışma **eğitmen, takım arkadaşı ve araç** ayrımı yapıyor, her birinin öğretim, sosyal ve bilişsel varlığı farklı etkilediğini gösteriyor ve [[privacy|veri mahremiyeti]], intihal, bağımlılık ve değerlendirme adaleti gibi tanıdık etik açıkları listeliyor ([[genai-marketing-education-roles-2026|GenAI in Marketing Education]]). Aynı model bir ödevden önce [[socratic-method|Sokratik]] sorgulayıcı, bir ilk taslaktan sonra eleştirmen, bir vaka analizi sırasında simüle edilmiş paydaş, argümanı çürütülmesi gereken bir rakip, alıştırma sırasında ipucu veren bir eğitmen ya da asli akıl yürütme oluştuktan sonra getirilen bir editör olabilir. Bunlar farklı etkinliklerdir ve onları aynı kefeye koymak, "YZ'ye izin var"ın "hiçbir şey tasarlanmadı" anlamına gelmesinin yoludur.
 
-[[scaffolding]] testi sağlar. Destek, öğrenenlerin henüz tek başına yapamadıklarını yapmalarına yardımcı olmalı ve yeterlik geliştikçe azalmalıdır. Tam çözümler sunmayı sürdüren bir model görevi yapıyor demektir. YZ destekli her etkinlik için şu cümleyi tereddütsüz tamamlayabilmelisiniz:
+[[scaffolding|İskeleleme]] testi sağlar. Destek, öğrenenlerin henüz tek başına yapamadıklarını yapmalarına yardımcı olmalı ve yeterlik geliştikçe azalmalıdır. Tam çözümler sunmayı sürdüren bir model görevi yapıyor demektir. YZ destekli her etkinlik için şu cümleyi tereddütsüz tamamlayabilmelisiniz:
 
 *Buradaki YZ'nin işi _____, öğrencinin işi ise ________.*
 
@@ -145,7 +145,7 @@ Sizinle kalan üç görev: bir yazının öğrencinin kendi düşüncesi olup ol
 
 ## Yazmadıkları bir yanıtı yargılamalarını isteyin
 
-[[ai-literacy]] [[critical-thinking|eleştirel değerlendirmeyi]], [[metacognition|üst bilişsel]] yargıyı ve aracı ne zaman atlayacağını bilmeyi kapsar. Öz bildirilen güven, gösterilmiş yeterlilik için zayıf bir vekildir.
+[[ai-literacy|YZ okuryazarlığı]] [[critical-thinking|eleştirel değerlendirmeyi]], [[metacognition|üst bilişsel]] yargıyı ve aracı ne zaman atlayacağını bilmeyi kapsar. Öz bildirilen güven, gösterilmiş yeterlilik için zayıf bir vekildir.
 
 Her eş zamansız dersin hemen benimseyebileceği bir değişiklik: **bazen YZ çıktısını öğrencilere siz verin.** Birbiriyle yarışan iki yanıt uzatın ve hangisinin daha güçlü olduğunu ve nedenini sorun. En zayıf iddiayı, eksik varsayımı, doğrulanamaz kaynağı, akla yatkın ama yine de yanlış olan açıklamayı sorun. Fikirlerini neyin değiştireceğini sorun.
 
@@ -167,13 +167,13 @@ Süreç kanıtı her şeyi belgelemek demektir. Her istemi ve her tuş vuruşunu
 
 **"Bunlar eş zamansız bir ders seçmiş yetişkinler. YZ'ye yazdırıyorlarsa bu onların kararıdır."** Seçim argümanı, ders hiçbir şeyi belgelemeseydi geçerli olurdu. Belgeliyor. ALEKS kanıtı, gözetimli bir kontrolden sağ çıkmayan bir yeterlilik görüntüsü üreten bir kısayol gösteriyor ve maliyet sonradan, bir sonraki derste, lisans sınavında ya da işte ortaya çıkıyor. Bir [[equity-in-ai-education|hakkaniyet]] boyutu var: bilişsel yükü boşaltmaya en yatkın öğrenenler çoğu zaman en az zamanı olanlardır, yani eş zamansız bir dersin hizmet etmek için var olduğu grup.
 
-**"Yanıt tespit."** Tespit tartışmalıdır ve gözetim sonucu tasarımın denetimden üstün olduğunu gösteriyor: koşullar değiştiğinde zarar kayboldu. Tespitin ayrıca yanlış pozitif maliyetleri vardır ve öğretimi bir silahlanma yarışına çevirir. Görevi yeniden tasarlayın ve bir araçsız ölçüm tutun. Bkz. [[reduce-ai-cheating]] ve [[redesign-assessment-ai-era]].
+**"Yanıt tespit."** Tespit tartışmalıdır ve gözetim sonucu tasarımın denetimden üstün olduğunu gösteriyor: koşullar değiştiğinde zarar kayboldu. Tespitin ayrıca yanlış pozitif maliyetleri vardır ve öğretimi bir silahlanma yarışına çevirir. Görevi yeniden tasarlayın ve bir araçsız ölçüm tutun. Bkz. [[reduce-ai-cheating|Kursumda YZ ile aldatmayı nasıl azaltabilirim?]] ve [[redesign-assessment-ai-era|notanın öğrencinin ne bildiği ya da ne yapabildiği konusunda hâlâ savunulabilir bir şey söylemesi i̇çin değerlendirmeyi nasıl yeniden tasarlarım?]].
 
 **"Öğretim varlığı uzaktan imkânsızdır, dolayısıyla eş zamansız doğası gereği daha kötüdür."** Eş zamansız bir derste varlık tasarlanır. Yukarıdaki CoI yeniden çerçevelemesi, göstergelerinin üretken YZ çağında sosyoteknik kazanımlar olduğunu söylüyor ve AIDA denemesi hiç eşzamanlı toplantısı olmayan bir derste görev süresini iki katına çıkardı.
 
 **"Gözetim bir gözetlemedir ve bunu dayatmayacağım."** Savunulabilir bir konumdur ve seçenekleri açık bırakır. Süreci açan ürünler, eş zamansız sözlü değerlendirme ve YZ Vivası, kimsenin odasını izlemeden akıl yürütmeyi yakalar. Gözetimli bir koşul kullanacaksanız izlenceye koyun, gerekçesini açıklayın ve yeterlilik belgeleyen değerlendirmelerle sınırlayın.
 
-**"O zaman her şeyi eşzamanlı ve gözetimli yapalım."** Birçok öğrenci eş zamansız çalışmayı istihdam, bakım sorumlulukları, engellilik ya da coğrafya nedeniyle seçiyor. Tespitin kendi hakkaniyet maliyetleri de var: ana dili farklı yazarları işaretleyen araçlar, dürüst işi cezalandıran yanlış pozitifleri orantısız biçimde üretir ([[ai-detection]]). Orantılı alternatif, aksi halde esnek olan bir dersin içinde az sayıda doğrulama anıdır: kısa bir kayıtlı açıklama, kişiselleştirilmiş bir uygulama, öğretim elemanının seçtiği bir soruya yanıt, notlanmış bir karar izi, düşük riskli bireysel kontrol. Doğrulama, kanıtınızın geçerliliğini yükseltmeli ve biçimi sunmaya değer kılan esnekliği korumalıdır.
+**"O zaman her şeyi eşzamanlı ve gözetimli yapalım."** Birçok öğrenci eş zamansız çalışmayı istihdam, bakım sorumlulukları, engellilik ya da coğrafya nedeniyle seçiyor. Tespitin kendi hakkaniyet maliyetleri de var: ana dili farklı yazarları işaretleyen araçlar, dürüst işi cezalandıran yanlış pozitifleri orantısız biçimde üretir ([[ai-detection|YZ tespiti]]). Orantılı alternatif, aksi halde esnek olan bir dersin içinde az sayıda doğrulama anıdır: kısa bir kayıtlı açıklama, kişiselleştirilmiş bir uygulama, öğretim elemanının seçtiği bir soruya yanıt, notlanmış bir karar izi, düşük riskli bireysel kontrol. Doğrulama, kanıtınızın geçerliliğini yükseltmeli ve biçimi sunmaya değer kılan esnekliği korumalıdır.
 
 ## Kanıtın çözüme bağlamadığı şeyler
 
@@ -191,4 +191,4 @@ Süreç kanıtı her şeyi belgelemek demektir. Her istemi ve her tuş vuruşunu
 
 **5.** En zayıf ödeviniz üzerinde üç soru çalıştırın. Bir YZ sistemi bu etkinliği öğrenci materyali anlamadan tamamlayabilir mi? Buradaki öğrenmeyi hangi bilişsel etkinliğin üretmesi gerekiyor? Öğrencinin o etkinliği gerçekten yaptığını hangi kanıt gösterecek? İlk yanıt evetse ve diğer ikisi yanıtlanması zorsa, problem [[learning-design|öğrenme tasarımındadır]] ve politikanın hiçbir ifadesi bunu düzeltmez.
 
-**Bundan sonra nereye:** ders düzeyindeki kurallar [[course-ai-policy]] sayfasına; değerlendirmenin yeniden inşası [[redesign-assessment-ai-era]] sayfasına; altındaki güven problemi [[reducing-over-reliance]] sayfasına; öğretim elemanı iş yükleri ve YZ'nin gerçekçi olarak neyi ortadan kaldırdığı [[ai-save-instructor-time]] sayfasına; YZ'yi bir öğrenme deneyimine gömmeye tasarım düzeyinden bakış [[designing-ai-into-learning]] sayfasına aittir.
+**Bundan sonra nereye:** ders düzeyindeki kurallar [[course-ai-policy|bir kurs YZ politikası nasıl yazılır]] sayfasına; değerlendirmenin yeniden inşası [[redesign-assessment-ai-era|notanın öğrencinin ne bildiği ya da ne yapabildiği konusunda hâlâ savunulabilir bir şey söylemesi i̇çin değerlendirmeyi nasıl yeniden tasarlarım?]] sayfasına; altındaki güven problemi [[reducing-over-reliance|öğrencilerin YZ’ye aşırı güvenmesini nasıl önlerim?]] sayfasına; öğretim elemanı iş yükleri ve YZ'nin gerçekçi olarak neyi ortadan kaldırdığı [[ai-save-instructor-time|öğretmen olarak yapay zeka nasıl zaman kazandırır?]] sayfasına; YZ'yi bir öğrenme deneyimine gömmeye tasarım düzeyinden bakış [[designing-ai-into-learning|YZ öğrenme deneyiminin i̇çine nasıl tasarınmalıdır?]] sayfasına aittir.

@@ -41,7 +41,7 @@ connected_articles: [prompt-privilege-equitable-ai-access-2026, adhd-video-segme
 
 ## はじめに
 
-インクルーシブ学習とは、苦労する学習者のために後から適応させるのではなく、すべての学習者が意味ある形で参加できるように教育を構築するという設計上のコミットメントです。ここでは、隣接しつつも異なる概念——[[accessibility]](誰もが形式を知覚し操作できるか)、[[assistive-technology]](どんなツールが個人の[[digital-divide|アクセスの格差]]を埋めるか)、[[universal-design-for-learning]](設計は多様性をどう先読みすべきか)——の上に立つ傘として機能し、[[neurodiversity]]や[[special-education]]を、例外ではなく設計の文脈として捉えます。AIは、約束(個人化、配慮、翻訳)と新たな排除の源泉(コスト、データ、言語のカバレッジ、モデルに組み込まれた前提)の両方として登場します。
+インクルーシブ学習とは、苦労する学習者のために後から適応させるのではなく、すべての学習者が意味ある形で参加できるように教育を構築するという設計上のコミットメントです。ここでは、隣接しつつも異なる概念——[[accessibility|アクセシビリティ]](誰もが形式を知覚し操作できるか)、[[assistive-technology|支援技術]](どんなツールが個人の[[digital-divide|アクセスの格差]]を埋めるか)、[[universal-design-for-learning|学びのユニバーサルデザイン（Universal design for learning）]](設計は多様性をどう先読みすべきか)——の上に立つ傘として機能し、[[neurodiversity|ニューロダイバーシティ]]や[[special-education|特別支援教育]]を、例外ではなく設計の文脈として捉えます。AIは、約束(個人化、配慮、翻訳)と新たな排除の源泉(コスト、データ、言語のカバレッジ、モデルに組み込まれた前提)の両方として登場します。
 
 ## 関連する概念がどう組み合わさるか
 
@@ -95,7 +95,7 @@ connected_articles: [prompt-privilege-equitable-ai-access-2026, adhd-video-segme
 - **AIを使って成績差を縮める。** [[adhd-video-segmentation-computing-education|AIで区間分割された動画]]はADHDの成績差を解消しました——成果を均等化するという証拠があるところに、適応的なAIを展開しましょう。
 - **セキュリティとアクセシビリティのトレードオフを明示的に扱う。** [[behaviorally-adaptive-visual-diversion-assessment-2026|BAVD]]は、不正行為対策が視覚処理にニーズを持つ学習者を意図せず排除しうることをモデル化しています——誠実性とアクセスを天秤にかけましょう。
 - **アクセスは形式だけでなく言い回しにも左右される。** 基礎となる課題を固定したままで、読み書き能力の低い言い回しではモデルの精度が82.4%、専門家の言い回しでは83.4%に上がりました。したがって学生により良いプロンプトを求めることは新たな排除を生みます。リクエストを正規化するシステム側の書き換えは、内容を変えずに有意な差を除去しました([[prompt-privilege-equitable-ai-access-2026|Jin et al. (2026)]]))。
-- **AIが排除を再生産するのを防ぐ。** [[genai-minoritized-knowledges-disability|障害を中心に据えた批判]]は、英語圏の欧米中心の訓練データが障害のある知の様式を周縁化すると警告しています——[[equity-in-ai-education]]と並べてAIツールの認識論的な正義を監査しましょう。
+- **AIが排除を再生産するのを防ぐ。** [[genai-minoritized-knowledges-disability|障害を中心に据えた批判]]は、英語圏の欧米中心の訓練データが障害のある知の様式を周縁化すると警告しています——[[equity-in-ai-education|公平性]]と並べてAIツールの認識論的な正義を監査しましょう。
 
 ## よくある誤解
 

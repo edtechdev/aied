@@ -53,7 +53,7 @@ connected_articles: [access-not-enough-ai-tutoring-2026, genai-can-harm-teaching
 **総間接効果がほぼゼロでも、2つの生きたパスが隠れていることがある。** デザイン専攻学生568名の1回の自己報告調査では、間接的関連は促進焦点を経由して0.0929、予防焦点を経由して-0.0884となり、合計は0.0045であった一方、直接パスが総効果の98.7%を占めていた([[wang-ai-disruption-design-innovation-competence-2026|Wang et al. (2026)]])。
 
 ### 実験研究と準実験研究
-実験では、学習者を各条件（例：AIチューター対人間のチューター、あるいはAIによる足場かけあり対支援なし）に無作為に割り当て、成果に対する因果効果を推定する。**ランダム化比較試験（[[rct]]）**は、内的妥当性のゴールドスタンダードである。[[access-not-enough-ai-tutoring-2026|人間による支援とAIチュータリングを組み合わせた無作為化フィールド研究]]および[[genai-can-harm-teaching-rct-2026|教育における生成AIに関するRCT]]は、割り当てを用いて因果効果を切り分けている。**準実験**デザイン（事前／事後、無作為化を伴わないマッチング群）は、既存の学級のまま実施しやすいが、因果に関する主張は弱くなる。
+実験では、学習者を各条件（例：AIチューター対人間のチューター、あるいはAIによる足場かけあり対支援なし）に無作為に割り当て、成果に対する因果効果を推定する。**ランダム化比較試験（[[rct|ランダム化比較試験（RCT）]]）**は、内的妥当性のゴールドスタンダードである。[[access-not-enough-ai-tutoring-2026|人間による支援とAIチュータリングを組み合わせた無作為化フィールド研究]]および[[genai-can-harm-teaching-rct-2026|教育における生成AIに関するRCT]]は、割り当てを用いて因果効果を切り分けている。**準実験**デザイン（事前／事後、無作為化を伴わないマッチング群）は、既存の学級のまま実施しやすいが、因果に関する主張は弱くなる。
 
 [[kestin-ai-tutoring-outperforms-active-learning-rct-2025|Kestin et al.（2025年）]]は代わりに被験者内クロスオーバーを採用しています。すべての学生が同じ物理の内容を2度経験します。一度は授業内の[[active-learning|アクティブ・ラーニング]]の授業で、もう一度はコース独自のAIチューターを通してで、それぞれの前後に事前・事後テストを行うため、各学習者が自分自身の対照となり、個人間の差が相殺されます。
 
@@ -73,13 +73,13 @@ connected_articles: [access-not-enough-ai-tutoring-2026, genai-can-harm-teaching
 
 ## 量的研究が知識ベースに現れる仕方
 
-- **有効性と因果に関する主張。** RCTや準実験は、AIツールが学習を改善するかどうかを検定します（[[access-not-enough-ai-tutoring-2026]]、[[genai-can-harm-teaching-rct-2026]]、[[adaptive-pretesting-retention]]）。
+- **有効性と因果に関する主張。** RCTや準実験は、AIツールが学習を改善するかどうかを検定します（[[access-not-enough-ai-tutoring-2026|Robinson (2026)]]、[[genai-can-harm-teaching-rct-2026|Sungu et al. (2026)]]、[[adaptive-pretesting-retention|Akgun and Toker (2026)]]）。
 
 - **事前登録と再現。** [[chatbot-outreach-course-performance-2026|Meyer et al.（2026年）]]は、試行に先立って仮説と分析計画を述べ、ランダム化された比較を2学期と2つの大規模な非同期コースにわたって統合しています。その推定は、単一の標本ではなく、固定された計画と再現に基づくものです。
-- **メカニズムのモデル化。** SEM/PLS-SEMは、AIの採用と学習の媒介変数と調整変数を検定します（[[tian-genai-learning-adoption-pathways-2026]]、[[acceptance-ai-english-tools-2026]]、[[teacher-education-ai-literacy-sdt-2026]]）。
+- **メカニズムのモデル化。** SEM/PLS-SEMは、AIの採用と学習の媒介変数と調整変数を検定します（[[tian-genai-learning-adoption-pathways-2026|Tian (2026)]]、[[acceptance-ai-english-tools-2026|Wu (2026)]]、[[teacher-education-ai-literacy-sdt-2026|Chiu (2026)]]）。
 
 - **個人内効果と個人間効果を切り分けるパネルモデル。** [[genai-reliance-human-agency-collaborative-learning-2026|Wu and Lu（2026年）]]は、共同執筆のデータを3時点にわたり取得したランダム切片クロスラグ付きパネルモデルを推定しています。これは学生間の安定した差を個人内の時間的順序から切り分けます。依存の高まりが、知覚されたエージェンシーの低下に*先行する*と読むことを可能にする区別です。
-- **測定と尺度の開発。** この知識ベースは、量的測定ツールの開発と検証を記録しています（[[jin-glat-genai-literacy-assessment|GLAT]]、[[educational-measurement]]）。
+- **測定と尺度の開発。** この知識ベースは、量的測定ツールの開発と検証を記録しています（[[jin-glat-genai-literacy-assessment|GLAT]]、[[educational-measurement|教育測定]]）。
 
 - **パフォーマンス対持続的な学び。** [[barcaui-chatgpt-cognitive-crutch-knowledge-retention-2025|Barcaui（2025年）]]は120名の学生をAI支援学習か従来の学習かにランダムに割り当て、介入の45日後に驚愕的な20問のテストで保持を測定しています。成果はセッション終了時に現れたものではなく、遅延を経て生き残ったものなのです。
 
@@ -90,7 +90,7 @@ connected_articles: [access-not-enough-ai-tutoring-2026, genai-can-harm-teaching
 - 
 **プーリングはレビュー規模では失敗しうる。** 高等教育におけるGenAIを扱った103件の研究のPRISMAレビューは、デザイン、比較対象、測定指標があまりに異質であったためメタ分析を実施せず、代わりにアウトカム類型の一致度をκ = 0.781として報告した（[[generative-ai-higher-education-systematic-review-2026|Hawi & Samaha (2026)]]）。
 
-量的方法と[[qualitative-research|質的]]方法は補完するものです。量的研究は幅と因果の力を、質的研究は深さと意味を提供します。[[mixed-methods-research|混合研究法のデザイン]]は両者を組み合わせます。方法の完全な比較と、実験、調査、質的その他のデザイン間の対照については[[research-methods-aied]]を参照してください。
+量的方法と[[qualitative-research|質的]]方法は補完するものです。量的研究は幅と因果の力を、質的研究は深さと意味を提供します。[[mixed-methods-research|混合研究法のデザイン]]は両者を組み合わせます。方法の完全な比較と、実験、調査、質的その他のデザイン間の対照については[[research-methods-aied|AIED における研究方法]]を参照してください。
 
 ## よくある誤解
 

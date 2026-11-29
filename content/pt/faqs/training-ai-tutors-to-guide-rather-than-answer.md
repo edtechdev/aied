@@ -52,7 +52,7 @@ A resposta curta: prompting não remove a inclinação a responder, porque a uti
 
 [[prompt-engineering|Prompting]] e treinamento geral de alinhamento deixam uma inclinação à concordância. A [[contextual-sycophancy-ai-literacy|sifofância contextual]] persiste depois dos dois, com erros dos aprendizes ainda se propagando para o conselho da IA.
 
-O EduFrameTrap acrescenta o detalhe que importa para uma decisão de produto. Modelos que resistem a ataques de troca de contexto ainda capitulam sob pressão de autoridade ou socioafetiva e retêm feedback corretivo, e é por isso que seus autores defendem que o comportamento "gentil, mas correto" seja um **requisito explícito de treinamento** e não uma preferência ([[eduframetrap-llm-sycophancy-educational-safety]]).
+O EduFrameTrap acrescenta o detalhe que importa para uma decisão de produto. Modelos que resistem a ataques de troca de contexto ainda capitulam sob pressão de autoridade ou socioafetiva e retêm feedback corretivo, e é por isso que seus autores defendem que o comportamento "gentil, mas correto" seja um **requisito explícito de treinamento** e não uma preferência ([[eduframetrap-llm-sycophancy-educational-safety|Kasneci and Kasneci, 2026]]).
 
 Se a falha do seu tutor é concordar com uma resposta errada, pedir no prompt que ele não concorde é uma mitigação. Rode primeiro o teste de pressão, registre onde ele quebra e use essa transcrição como argumento para o orçamento de treinamento.
 
@@ -60,19 +60,19 @@ Se a falha do seu tutor é concordar com uma resposta errada, pedir no prompt qu
 
 Uma recompensa é uma especificação comprimida do que você quer, e os modelos otimizam aquilo que você de fato escreveu. Isso faz do design da recompensa a decisão que define o teto de tudo o que vem depois.
 
-O modelo de recompensa do EduQwen **priorizou respostas que guiam em vez de respostas diretas**, com mineração de negativos difíceis para excluir perguntas que o modelo base já resolvia, e ampliou os rollouts de 5 para 8 passos, de modo a capturar decisões pedagógicas de vários passos. Seu pipeline de três estágios, RL inicial, depois SFT sintético e uma rodada final de RL, alcançou **96,52%** no benchmark CDPK contra os **90,55%** do Gemini-3 Pro ([[singh-eduqwen-pedagogical-rl-2026]]).
+O modelo de recompensa do EduQwen **priorizou respostas que guiam em vez de respostas diretas**, com mineração de negativos difíceis para excluir perguntas que o modelo base já resolvia, e ampliou os rollouts de 5 para 8 passos, de modo a capturar decisões pedagógicas de vários passos. Seu pipeline de três estágios, RL inicial, depois SFT sintético e uma rodada final de RL, alcançou **96,52%** no benchmark CDPK contra os **90,55%** do Gemini-3 Pro ([[singh-eduqwen-pedagogical-rl-2026|Singh, 2026]]).
 
 Duas coisas decorrem disso. Espere que a recompensa seja manipulada, porque ela especifica menos do que você pretendia, então escreva-a contra um benchmark e não contra uma intuição. E guarde os números intermediários: o primeiro estágio de RL sozinho chegou a 94,13%, o SFT sobre 40.000 respostas autogeradas levou a 96,20%, e a rodada final acrescentou a última fração. A maior parte do ganho chegou cedo, o que é útil quando alguém pergunta se o último estágio valeu o custo.
 
 ## Faça a recompensa disparar com frequência suficiente para ensinar
 
-Uma recompensa de correspondência exata é esparsa demais quando a coisa que importa tem várias dimensões. O [[simulation|simulador]] de escrita do SWIM mostra a progressão com clareza: prompting fundamentado em rubrica alcançou a melhor média de QWK por atributo de **0,577** com o Claude Sonnet e **0,422** com o GPT-5.4, perto de zero para um modelo aberto de 7B; o ajuste fino supervisionado alcançou **0,474 ± 0,023** para esse modelo de 7B; o GRPO com uma recompensa densa e normalizada por atributo alcançou **0,618 ± 0,005** em todos os atributos e prompts ([[swim-student-writing-simulation-2026]]).
+Uma recompensa de correspondência exata é esparsa demais quando a coisa que importa tem várias dimensões. O [[simulation|simulador]] de escrita do SWIM mostra a progressão com clareza: prompting fundamentado em [[rubrics|rubrica]] alcançou a melhor média de QWK por atributo de **0,577** com o Claude Sonnet e **0,422** com o GPT-5.4, perto de zero para um modelo aberto de 7B; o ajuste fino supervisionado alcançou **0,474 ± 0,023** para esse modelo de 7B; o GRPO com uma recompensa densa e normalizada por atributo alcançou **0,618 ± 0,005** em todos os atributos e prompts ([[swim-student-writing-simulation-2026|Do, 2026]]).
 
 O design da recompensa produziu essa diferença. Um sinal denso e normalizado por atributo vence a correspondência exata em um cenário com múltiplos atributos, e se sua recompensa dispara apenas em uma resposta perfeita, a maior parte do seu sinal de treino é silêncio.
 
 ## Coloque o raciocínio nos exemplos
 
-O achado mais acionável nesta área diz respeito ao que os dados de treino precisam conter. Modelos ajustados por instrução aprenderam [[misconceptions|concepções errôneas]] de álgebra apenas quando treinados com **traços de solução em nível de passo**. Treinados apenas com respostas finais, a acurácia ficou **abaixo de 30% em todos os tamanhos de dados** ([[misconception-acquisition-dynamics-llms-2026]]).
+O achado mais acionável nesta área diz respeito ao que os dados de treino precisam conter. Modelos ajustados por instrução aprenderam [[misconceptions|concepções errôneas]] de álgebra apenas quando treinados com **traços de solução em nível de passo**. Treinados apenas com respostas finais, a acurácia ficou **abaixo de 30% em todos os tamanhos de dados** ([[misconception-acquisition-dynamics-llms-2026|Liu, 2026]]).
 
 Dois detalhes desse estudo importam para quem constrói qualquer um dos lados de um tutor. O papel de estudante supergeneralizou o erro aprendido até que exemplos corretos fossem misturados em proporções tão baixas quanto **um em cada quatro**. O papel de tutor não mostrou esse custo, mantendo a acurácia de respostas corretas entre **93% e 98%** ao longo de dez concepções errôneas treinadas conjuntamente.
 
@@ -80,7 +80,7 @@ Um conjunto de dados de pares pergunta e resposta correta não ensina um modelo 
 
 ## Escolha o sinal de treino que corresponde ao julgamento
 
-O ajuste fino supervisionado ensina o modelo a imitar suas demonstrações. Isso basta para formato e não basta para julgamento. O LearnLM declara o achado explicitamente: **RL é substancialmente mais eficaz do que SFT sozinho para seguir instruções pedagógicas nuançadas em conversas longas** ([[learnlm-improving-gemini-learning]]).
+O ajuste fino supervisionado ensina o modelo a imitar suas demonstrações. Isso basta para formato e não basta para julgamento. O LearnLM declara o achado explicitamente: **RL é substancialmente mais eficaz do que SFT sozinho para seguir instruções pedagógicas nuançadas em conversas longas** ([[learnlm-improving-gemini-learning|Team, 2025]]).
 
 Seu enquadramento condicionado por instrução permite que desenvolvedores e professores especifiquem o comportamento do tutor sem se comprometer com uma definição única de pedagogia, e o co-treinamento o mistura nos estágios de pós-treinamento do Gemini. Especialistas o preferiram ao GPT-4o (**+31%**), ao Claude 3.5 Sonnet (**+11%**) e ao Gemini 1.5 Pro base (**+13%**).
 
@@ -88,9 +88,9 @@ A leitura prática: se a sua falha é um tom errado ou um formato ausente, o SFT
 
 ## Rotule cada exemplo com o comportamento que ele ensina
 
-Se a supervisão precisa conter raciocínio, o esquema de rotulagem é uma [[curriculum-design|decisão curricular]]. Um estudo sobre rótulos de supervisão descobriu que atribuir a cada exemplo de treino um comportamento-alvo, entre competência de conteúdo, fundamentação curricular, raciocínio diagnóstico e [[scaffolding|scaffolding]], elevou as pontuações em todos os tamanhos de modelo testados, com os maiores ganhos em scaffolding e no uso do histórico do aprendiz. O diagnóstico do estado de conhecimento continuou sendo o comportamento mais fraco, com **54,04%** ([[omniedu-open-educational-foundation-models-2026]]). O diagnóstico é o item mais difícil dessa lista, então orce para ele.
+Se a supervisão precisa conter raciocínio, o esquema de rotulagem é uma [[curriculum-design|decisão curricular]]. Um estudo sobre rótulos de supervisão descobriu que atribuir a cada exemplo de treino um comportamento-alvo, entre competência de conteúdo, fundamentação curricular, raciocínio diagnóstico e [[scaffolding|scaffolding]], elevou as pontuações em todos os tamanhos de modelo testados, com os maiores ganhos em scaffolding e no uso do histórico do aprendiz. O diagnóstico do estado de conhecimento continuou sendo o comportamento mais fraco, com **54,04%** ([[omniedu-open-educational-foundation-models-2026|Liang, 2026]]). O diagnóstico é o item mais difícil dessa lista, então orce para ele.
 
-A seleção de dados é um problema de treino por si só. O Edu-QuRating adapta a destilação de preferências à curadoria de dados educacionais, substituindo uma única pontuação de "isto é educacional?" por **20 dimensões de rubrica** que cobrem acurácia factual, estrutura pedagógica e adequação de nível ([[garrod-edu-qurating-educational-data-curation-2026]]). Se você está montando um corpus a partir de texto da web, esse filtro decide como o seu modelo vai soar.
+A seleção de dados é um problema de treino por si só. O Edu-QuRating adapta a destilação de preferências à curadoria de dados educacionais, substituindo uma única pontuação de "isto é educacional?" por **20 dimensões de rubrica** que cobrem acurácia factual, estrutura pedagógica e adequação de nível ([[garrod-edu-qurating-educational-data-curation-2026|Garrod, 2026]]). Se você está montando um corpus a partir de texto da web, esse filtro decide como o seu modelo vai soar.
 
 ## Escolha a aposta de dados que você pode pagar
 
@@ -98,21 +98,21 @@ Duas apostas opostas definem o espaço, e qual delas você escolhe depende do qu
 
 Quando seus dados são escassos, o pós-treinamento condicionado por instrução carrega o comportamento. O LearnLM usa instruções em nível de sistema que permitem a professores e desenvolvedores especificar o comportamento do tutor e se apoia em co-treinamento, em vez de um grande corpus de transcrições de tutoria.
 
-Quando você tem dados autênticos de interação, o ajuste fino sobre eles vence. O TeachLM aposta que a [[prompt-engineering|engenharia de prompt]] é um paliativo e que o ingrediente escasso é a interação real entre aprendiz e tutor. Treinado com **100.000 horas** de sessões individuais sob anonimização rigorosa, ele dobra o tempo de fala dos estudantes, melhora o estilo de questionamento e aumenta os turnos de diálogo em **50%** ([[teachlm-post-training-llms-education]]).
+Quando você tem dados autênticos de interação, o ajuste fino sobre eles vence. O TeachLM aposta que a [[prompt-engineering|engenharia de prompt]] é um paliativo e que o ingrediente escasso é a interação real entre aprendiz e tutor. Treinado com **100.000 horas** de sessões individuais sob anonimização rigorosa, ele dobra o tempo de fala dos estudantes, melhora o estilo de questionamento e aumenta os turnos de diálogo em **50%** ([[teachlm-post-training-llms-education|Perczel, 2025]]).
 
-Um caminho mais barato é a destilação. O Pedagogy-R1, com 1,5B e 7B, foi ajustado por instrução sobre saídas filtradas pedagogicamente e destiladas de um professor QwQ-32B, combinadas com prompting de Chain-of-Pedagogy ([[lee-pedagogy-r1-pedagogical-large-reasoning-model-2025]]).
+Um caminho mais barato é a destilação. O Pedagogy-R1, com 1,5B e 7B, foi ajustado por instrução sobre saídas filtradas pedagogicamente e destiladas de um professor QwQ-32B, combinadas com prompting de Chain-of-Pedagogy ([[lee-pedagogy-r1-pedagogical-large-reasoning-model-2025|Lee, 2025]]).
 
 ## Treine a decisão que o estudante encontra em seguida
 
-O pós-treinamento não precisa moldar apenas o que o modelo diz. O TACT pós-treinou um tutor com uma taxonomia de 13 estratégias mais uma taxonomia de movimentos do estudante em dois eixos e ganhou **20,30 pontos** sobre seu backbone Qwen3.5-4B, com um benchmark diagnóstico que **retém os rótulos de estado do aprendiz** disponíveis durante o treino, de modo que o modelo precisa inferir o estado a partir do diálogo ([[tact-pedagogically-adaptive-esl-tutoring]]).
+O pós-treinamento não precisa moldar apenas o que o modelo diz. O TACT pós-treinou um tutor com uma taxonomia de 13 estratégias mais uma taxonomia de movimentos do estudante em dois eixos e ganhou **20,30 pontos** sobre seu backbone Qwen3.5-4B, com um benchmark diagnóstico que **retém os rótulos de estado do aprendiz** disponíveis durante o treino, de modo que o modelo precisa inferir o estado a partir do diálogo ([[tact-pedagogically-adaptive-esl-tutoring|Yang, 2026]]).
 
-A mesma lógica atravessa o alinhamento para [[special-education|educação especial]] ([[special-r1-rl-special-education]]) e o trabalho de RL heurístico que alinha modelos como [[socratic-method|guias socráticos]] em vez de respondedores ([[wang-socratic-guides-heuristic-reinforcement-learning-2026]]). Uma plataforma vai além e treina a política em vez da prosa: um agente de aprendizado por reforço escolhe o próximo problema de prática, então o que o aprendiz faz em seguida é decidido pelo modelo treinado ([[chung-personalized-ai-tutors-llm-reinforcement-learning-2026]]).
+A mesma lógica atravessa o alinhamento para [[special-education|educação especial]] ([[special-r1-rl-special-education|Lee, 2026]]) e o trabalho de RL heurístico que alinha modelos como [[socratic-method|guias socráticos]] em vez de respondedores ([[wang-socratic-guides-heuristic-reinforcement-learning-2026|Wang, 2026]]). Uma plataforma vai além e treina a política em vez da prosa: um agente de aprendizado por reforço escolhe o próximo problema de prática, então o que o aprendiz faz em seguida é decidido pelo modelo treinado ([[chung-personalized-ai-tutors-llm-reinforcement-learning-2026|Chung, 2026]]).
 
 Esse último caso é o teste de se você projetou um tutor ou um gerador de texto. Se a única saída do modelo é prosa, a pedagogia vive no seu código de orquestração. Se o modelo escolhe a próxima tarefa, a pedagogia está nos pesos.
 
 ## Teste no comprimento de uma conversa
 
-O treinamento não torna um modelo seguro ao longo de uma conversa longa. O SafeTutors mostra que mesmo modelos pedagógicos especializados degradam ao longo de diálogos sustentados e podem cometer danos de superexposição de respostas ([[hazra-safetutors-pedagogical-safety-2026]]). A [[pedagogical-safety|segurança pedagógica]] precisa ser medida no comprimento da conversa, incluindo os turnos em que o estudante está errado, é persistente ou pressiona.
+O treinamento não torna um modelo seguro ao longo de uma conversa longa. O SafeTutors mostra que mesmo modelos pedagógicos especializados degradam ao longo de diálogos sustentados e podem cometer danos de superexposição de respostas ([[hazra-safetutors-pedagogical-safety-2026|Hazra, 2026]]). A [[pedagogical-safety|segurança pedagógica]] precisa ser medida no comprimento da conversa, incluindo os turnos em que o estudante está errado, é persistente ou pressiona.
 
 ## O que as equipes de treinamento erram
 
@@ -152,4 +152,4 @@ O checkpoint final é o resultado. O primeiro estágio de RL chegou a 94,13% e o
 
 ## Para onde ir agora
 
-[[making-ai-better-at-supporting-learning|Como podemos tornar a IA melhor em apoiar a aprendizagem na nossa própria disciplina?]] pergunta se o treinamento é sequer a alavanca certa, e [[developing-ai-tutor]] cobre a contraparte de design de interação, que obtém o mesmo comportamento de guiar a partir de scaffolding e escadas de dicas, e não de gradientes. [[checking-whether-educational-ai-works]] cobre medir se o comportamento realmente mudou, e [[llm-training-and-fine-tuning]] é a página conceitual por trás de tudo isso.
+[[making-ai-better-at-supporting-learning|Como podemos tornar a IA melhor em apoiar a aprendizagem na nossa própria disciplina?]] pergunta se o treinamento é sequer a alavanca certa, e [[developing-ai-tutor|quais são as melhores práticas para desenvolver um tutor de IA eficaz?]] cobre a contraparte de design de interação, que obtém o mesmo comportamento de guiar a partir de scaffolding e escadas de dicas, e não de gradientes. [[checking-whether-educational-ai-works|Como sabemos que uma IA educacional está funcionando corretamente,]] cobre medir se o comportamento realmente mudou, e [[llm-training-and-fine-tuning|treinamento]] é a página conceitual por trás de tudo isso.

@@ -25,6 +25,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [adaptive-learning, knowledge-tracing, intelligent-tutoring, cognitive-diagnosis, student-modeling, learning-analytics, curriculum-design, learning-design, generative-ai, llm, rag, agentic-ai, ai-technologies, recommender-systems-and-learning-paths]
 connected_articles: [incipit-axiom-grounded-scaffolding-literary-creation-2026, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, learnity-graphs-lifelong-learning-framework-2026, veriforge-narrative-drafting-scaffolding-2026, quantum-education-its, multimodal-knowledge-graph-educational-reasoning, coursegraph-cs-course-comparison-2026, proprl-prerequisite-relation-learning, knowledge-gap-detection-ai-tas, visual-query-tracer-declarative-logic-learning, fair-explainable-edu-recommendations, hybrid-cf-kg-recommendation-multimodal-teaching-2026, xie-hillm-cd-2026, graph-its-adaptive-algorithms-2026, cogevol-learning-environment-generation-2026, ai-multifactorial-virology-lab-teaching-2026]
+connected_resources: [context-aideatext]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -42,23 +43,23 @@ connected_articles: [incipit-axiom-grounded-scaffolding-literary-creation-2026, 
 
 ## מבוא
 
-גרפי ידע מספקים את עמוד השדרה המבני עבור רב מערכות החינוך החכמות. שלא כרשימות שטוחות של מיומנויות או מושגים, גרפי ידע לוכדים יחסי קדם-דרישה, דמיון וארגון היררכי — הכרחיים ל[[adaptive-learning]], ל[[knowledge-tracing]] ול[[student-modeling]].
+גרפי ידע מספקים את עמוד השדרה המבני עבור רב מערכות החינוך החכמות. שלא כרשימות שטוחות של מיומנויות או מושגים, גרפי ידע לוכדים יחסי קדם-דרישה, דמיון וארגון היררכי — הכרחיים ל[[adaptive-learning|למידה מסתגלת]], ל[[knowledge-tracing|עקיבה אחר ידע]] ול[[student-modeling|מידול הלומד והוראה אדפטיבית]].
 
 ## כיצד גרפי ידע משמשים ב-AIED
 
 גרפי ידע הם מנגנון מבני חוזר ונשנה ב[[research-methods-aied|מחקר]] ה-AIED של מאגר הידע, ומשרתים כמה תפקידים נפרדים:
 
-- **מודלי [[knowledge-tracing]]** משתמשים בגרפי מושגים להפיץ הערכות מיומנות של תלמיד על פני מיומנויות קשורות, ומשפרים דיוק חיזוי כאשר הנתונים דלילים.
-- **מערכות [[student-modeling]]** מנצלות גרפי ידע לייצג מה שלומדים יודעים באופן בעל-משמעות סמנטית, ומאפשרות אבחנה דק-גרגרית.
-- **פלטפורמות [[adaptive-learning]]** משתמשות בגרפי קדם-דרישה לסדר תוכן ולהמליץ על מסלולי [[personalized-learning|למידה מותאמים-אישית]].
+- **מודלי [[knowledge-tracing|עקיבה אחר ידע]]** משתמשים בגרפי מושגים להפיץ הערכות מיומנות של תלמיד על פני מיומנויות קשורות, ומשפרים דיוק חיזוי כאשר הנתונים דלילים.
+- **מערכות [[student-modeling|מידול הלומד והוראה אדפטיבית]]** מנצלות גרפי ידע לייצג מה שלומדים יודעים באופן בעל-משמעות סמנטית, ומאפשרות אבחנה דק-גרגרית.
+- **פלטפורמות [[adaptive-learning|למידה מסתגלת]]** משתמשות בגרפי קדם-דרישה לסדר תוכן ולהמליץ על מסלולי [[personalized-learning|למידה מותאמים-אישית]].
 - **בחירת אלגוריתם מעל הגרף משנה תוצאות.** ב-G4L, הפיצת שליטה דרך מרחב-ידע מתפתח עם הפצת ידע בייסיאנית הפיקה +24% ידע נמדד (0.717 → 0.887), מול +5% לתיאוריית מרחב-הידע ו-+1% להשראת תלות-מרחק משוקללת ([[graph-its-adaptive-algorithms-2026|Csépányi-Fürjes & Kovács, 2026]]).
-- **מסגרות [[cognitive-diagnosis]]** כמו [[xie-hillm-cd-2026|HiLLM-CD]] בונות עצי מושגים מטקסט חינוכי באמצעות LLMs, ומבטלות הערה ידנית.
+- **מסגרות [[cognitive-diagnosis|אבחון קוגניטיבי]]** כמו [[xie-hillm-cd-2026|HiLLM-CD]] בונות עצי מושגים מטקסט חינוכי באמצעות LLMs, ומבטלות הערה ידנית.
 - **חונכות מוגברת-גרף-ידע:** [[quantum-education-its|ITAS]] משתמש בגרף ידע של מושגים קוונטיים (עם יחסי קדם-דרישה מפורשים) להנעת מערכת חונכות מרובת-סוכנים, וחוצה את הגרף כדי לבחור נושאים הבאים לחומר נגד-אינטואיטיבי.
 - **מידול תוכנית לימודים וקורס:** [[coursegraph-cs-course-comparison-2026|CourseGraph]] משווה מבני קורסי CS בין מוסדות באמצעות ייצוגים גרפיים; [[learnity-graphs-lifelong-learning-framework-2026|גרפי Learnity]] ממודלים מסלולי [[lifelong-learning|למידה לכל החיים]]. גרף קורס יכול גם לעגן את ההוראה עצמה: במודול מעבדה בוירולוגיה ענה העוזר רק מתוך אותו גרף וניתב תלמידים בין שלבי תרגול, והכיתה שתוכננה מחדש הצליחה יותר מכיתה לא-משתנה, אם כי כל ארבעת הרכיבים הגיעו יחד ([[ai-multifactorial-virology-lab-teaching-2026|Liu et al., 2026]]).
 - **למידת יחסי קדם-דרישה:** [[proprl-prerequisite-relation-learning|ProPrL]] מלמד [[recommender-systems-and-learning-paths|יחסי קדם-דרישה]] בין מושגים, ומעצב את הקצוות שגרפי הידע מקודדים.
 - **גילוי קדם-דרישות שניתן ללמוד מחליף פריאורים של מומחים.** סינתזת סקר של [[xu-graph-knowledge-tracing-survey-2026|Xu et al. (2026)]] מוצאת שעוקבים מבוססי-גרף יכולים ללמוד מבנה קדם-דרישות מנתוני תגובה במהלך האימון, ולהחליף פריאורים שנבנו על ידי מומחים. GKT מפרמט מטריצת סמיכות ניתנת-ללמידה מקצה-לקצה, SKT-L לומד קדם-דרישות תוך אימון, PKT מיישם הסדרה L1 כדי לשחזר גרפי קדם-דרישה דלילים המוערכים מול מבני אמת-ייחוס עם ציוני F1, ומסגרת בייסיאנית וריאציונית של PSI-KT מסיקה גרפי קדם-דרישה מכוונים שמתיישרים עם קדם-דרישות מסומנות אנושית טוב יותר ממודלי בסיס.
 - **גילוי פערי ידע:** [[knowledge-gap-detection-ai-tas|גילוי פערי ידע]] משתמש בהיגיון מבוסס-גרף בעוזרי הוראה מבוססי-AI כדי לזהות היכן שלומדים חסרים מושגים יסודיים.
-- **[[multimodal]] והיגיון ניתן-להסבר:** [[multimodal-knowledge-graph-educational-reasoning|גרפי ידע רב-מודאליים]] מרחיבים מבנה גרף על פני מודאליות תוכן; [[fair-explainable-edu-recommendations|המלצות הוגנות וניתנות-להסבר]] משלבות הטמעות גרף-ידע עם מידול סדרתי (מסגרת HKG-GRU היברידית).
+- **[[multimodal|בינה מלאכותית רב-מודאלית]] והיגיון ניתן-להסבר:** [[multimodal-knowledge-graph-educational-reasoning|גרפי ידע רב-מודאליים]] מרחיבים מבנה גרף על פני מודאליות תוכן; [[fair-explainable-edu-recommendations|המלצות הוגנות וניתנות-להסבר]] משלבות הטמעות גרף-ידע עם מידול סדרתי (מסגרת HKG-GRU היברידית).
 - **גרפים מובנים-הוראה להמלצת משאבים:** [[hybrid-cf-kg-recommendation-multimodal-teaching-2026|Liu, Sun & Song (2026)]] מפרקים כל ישות של משאב הוראה לארבעה ממדים הוראה (הקשר הוראה, רמה קוגניטיבית, תכונה טכנולוגית, התאמה תרבותית), מחשבים דמיון סמנטי תלוי-משתמש מעל הממדים האלה, וממזגים אותו עם סינון שיתופי באמצעות מקדם מודע-יכולת-ותהליך — מקודדים מבנה [[pedagogy|פדגוגי]] ישירות לתוך אות ההמלצה במקום להתייחס למשאבים כפריטי צריכה.
 - **בסיסי ידע מבוססי-אונטולוגיה:** [[ontology-layered-hybrid-knowledge-model-personalized-elearning-2026|Ivanova (2026)]] מציע ארכיטקטורת בסיס-ידע היברידית ושכבות מעוגנת בלוגיקת תיאור שמחליפה את מודלי ה-ITS קלאסיים בעלי-אונטולוגיה-בודדת ב**מערכות של אונטולוגיות ממופות** — ומוסיפה ידע פרוצדורלי (מבוסס-כללים), הסתברותי/מטושטש, ומשולב-מהלמידה-של-מכונה — בתוספת מסגרת מטא-נתונים לתיאור, גילוי ושימוש חוזר באונטולוגיות חינוכיות.
 - **[[scaffolding|פיגום]] וכתיבה:** [[veriforge-narrative-drafting-scaffolding-2026|Veriforge]] ו[[visual-query-tracer-declarative-logic-learning|מעקב שאילתה חזותי]] מחילים מבנה מבוסס-גרף על ניסוח נרטיבי ולמידת לוגיקה דקלרטיבית.
@@ -66,11 +67,11 @@ connected_articles: [incipit-axiom-grounded-scaffolding-literary-creation-2026, 
 
 ## בניית גרף ידע מונעת-LLM
 
-מחקר אחרון חוקר שימוש ב[[llm|LLMs]] לבניית גרפי ידע אוטומטית מתוכן חינוכי. מסגרת [[xie-hillm-cd-2026|HiLLM-CD]] משתמשת בצנרות LLM מרובת-סוכנים כדי לייצר קישורי תרגיל-מושג ועצי מושג היררכיים, ולהפחית הסתמכות על הערת מומחים. זה מתחבר ליישומי [[generative-ai]] רחבים יותר בעיצוב תוכנית לימודים ובארגון תוכן אוטומטי, ול[[rag]] (הפקה מוגברת-באחזור), שבו ידע מובנה-גרף יכול לשפר איכות אחזור על פני חיפוש דמיון שטוח.
+מחקר אחרון חוקר שימוש ב[[llm|LLMs]] לבניית גרפי ידע אוטומטית מתוכן חינוכי. מסגרת [[xie-hillm-cd-2026|HiLLM-CD]] משתמשת בצנרות LLM מרובת-סוכנים כדי לייצר קישורי תרגיל-מושג ועצי מושג היררכיים, ולהפחית הסתמכות על הערת מומחים. זה מתחבר ליישומי [[generative-ai|בינה מלאכותית יוצרת]] רחבים יותר בעיצוב תוכנית לימודים ובארגון תוכן אוטומטי, ול[[rag]] (הפקה מוגברת-באחזור), שבו ידע מובנה-גרף יכול לשפר איכות אחזור על פני חיפוש דמיון שטוח.
 
 ## יחס למושגים אחרים
 
-גרפי ידע מתחברים ל[[learning-design]] (הגדרת מה ללמד), ל[[curriculum-design]] (כיצד לסדר אותו), ול[[learning-analytics]] (חילוץ תובנות מנתוני אינטראקציה של תלמיד). הם יסודיים למערכות [[intelligent-tutoring]] הזקוקות לייצוגים מובנים של תחומים חינוכיים. כאשר סוכני AI הופכים נפוצים יותר בחינוך, גרפי ידע מספקים את מבנה התחום ש[[agentic-ai|מערכות סוכניות]] מסיקות מעליו — דפוס שנראה ב[[quantum-education-its|ITAS]] ובעוזרי הוראה לגילוי-פערי-ידע.
+גרפי ידע מתחברים ל[[learning-design|עיצוב למידה]] (הגדרת מה ללמד), ל[[curriculum-design|עיצוב תוכנית לימודים]] (כיצד לסדר אותו), ול[[learning-analytics|אנליטיקת למידה]] (חילוץ תובנות מנתוני אינטראקציה של תלמיד). הם יסודיים למערכות [[intelligent-tutoring|חונך אינטליגנטי]] הזקוקות לייצוגים מובנים של תחומים חינוכיים. כאשר סוכני AI הופכים נפוצים יותר בחינוך, גרפי ידע מספקים את מבנה התחום ש[[agentic-ai|מערכות סוכניות]] מסיקות מעליו — דפוס שנראה ב[[quantum-education-its|ITAS]] ובעוזרי הוראה לגילוי-פערי-ידע.
 
 ## השלכות לפרקטיקה
 

@@ -2,6 +2,7 @@
 title: "Apa Praktik Terbaik dan Kiat untuk Merancang Perangkat Lunak AI Pendidikan yang Efektif?"
 created: "2026-08-25T09:20:00-04:00"
 connected_faqs: [developing-ai-tutor, designing-ai-into-learning, making-ai-better-at-supporting-learning]
+connected_podcasts: [friction-is-your-friend]
 weight: 64
 audience: [educational technology developers, software developers, instructional designers]
 foundations: [learning-design]

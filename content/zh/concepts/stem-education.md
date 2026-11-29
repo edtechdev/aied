@@ -51,7 +51,7 @@ connected_articles: [ai-pedagogical-accompaniment-amico, lnenicka-secondary-stud
 - **计算机科学：** [[cs-education|计算机科学教育]]是被研究最多的 STEM 子领域——[[code-review-genai-cs1|代码评审]]、[[debugtracker-classroom-debugging|调试工具]]与 [[prompt-problems-nl-programming-mistakes|提示研究]]。
 - **工程：** [[concept-catalyst-engineering-scaffolds|工程支架]]、[[structured-ai-demonstrations-engineering-mechanics|力学演示]]与 [[ai-engineering-education-balancing-act|课程平衡]]把 AI 带进 [[engineering-education|工程教育]]。
 - **为本科生科研做支架：** [[ai-information-extraction-undergraduate-thesis-2026|An 及同事（2026）]] 试点了一个 AI 系统，把研究出版物转换成结构化、可比较的数据集，供四个 STEM 学院的本科生完成论文。结果（20 名学生、80 份文档）显示实验参数的提取率超过 90%，文献综述时间减少约 65%，学生识别有影响力的实验变量的能力提高 50%——这是 [[generative-ai|AI]]支架化的 [[higher-ed|本科生科研]]如何能加强 STEM 教育中研究素养与认识认知的证据。
-- **模拟支持的教学：** 在基于无人机的 STEM 教育中，[[teacher-role|教师]]与 AI 共同设计的 [[simulation]] 支架被与一门完全相同的动手 [[curriculum-design|课程]]作对照，涉及 30 名中学生，检验模拟支持的教学是否产出更优的 [[learning-gains|学习结果]]。GenAI 的角色是加速内容创作，而教师的参与保住了教学法效度与情境相关性。
+- **模拟支持的教学：** 在基于无人机的 STEM 教育中，[[teacher-role|教师]]与 AI 共同设计的 [[simulation|模拟]] 支架被与一门完全相同的动手 [[curriculum-design|课程]]作对照，涉及 30 名中学生，检验模拟支持的教学是否产出更优的 [[learning-gains|学习结果]]。GenAI 的角色是加速内容创作，而教师的参与保住了教学法效度与情境相关性。
 - **结果偏向支架组。**模拟组在与课程对齐的 STEM 知识上比动手组增益更大（M = 3.00 对 2.06；t(28) = 2.23，p = .034，d = 0.82），在 21 世纪胜任力上亦然（d = 1.52）（[[simulation-assisted-drone-learning-stem-2026|Yeung 等（2026）]]）。
 - **STEM 中的数字孪生：原型跑在已测量的学习之前。**一项对 11 项高等教育研究的 PRISMA 综述发现，每一项都展示了一个可运行的、与硬件同步的原型，但只有三项（27.3%）报告了统计上显著的学习增益，而开发复杂性与减少的社会互动是反复出现的障碍（[[caee-digital-twins-stem-education-systematic-review-2026|Pelayo-González 等，2026]]）。
 - **STEAM [[arts-and-media-education|艺术教育]]中 AI 辅助的规划：** 一项针对儿童 STEAM 艺术教师的实验研究（[[luo-tahir-chatgpt-steam-lesson-planning-2026|Luo 与 Tahir 2025]]）发现，ChatGPT 辅助的教案在专家评定的质量上胜过教师生成的教案（中位数 20.5 对 17.6，p = .002，效应大，六位教授评分），教师报告了在效率与跨学科整合上的增益（61% 评为 4 分及以上）。这一结果是通过教师的委派方法实现的——最有用的方式是让 ChatGPT 在一份自行勾勒的教案中填补内容缺口——强化了那个反复出现的论点：当教师构建任务并批判地评估输出，而不是把整份教案交给模型时，AI 才抬升 STEM／STEAM 的工作。
@@ -70,20 +70,20 @@ STEM 结构化的知识表征、可验证的答案与计算思维上的对齐，
 
 一批集中的 2026 年 *International Journal of STEM Education* 研究，厘清了 AI 如何在 STEM 的各子领域与各层级上发挥作用：
 
-- **[[discipline-specific-aied|学科特异]]的 [[governance]]塑造 [[student-ai-interaction|学生的 AI 使用]]。** 一项对 416 名捷克中学生的横断面研究（[[lnenicka-secondary-students-genai-stem-2026]]）发现，AI 的采用*按学科分层*而非统一：计算机科学与经济学把 [[generative-ai|GenAI]] 常态化为一种协作资源，而数学（65.9% 禁止）与自然科学（55.3%）显示出高感知的禁止，与糟糕的规则清晰度和持续的地下使用相伴出现。学生大多把 AI 当作工具性支架（解释、核对解答）而非替代品，但出现了一个 [[critical-thinking|批判性评估]]缺口——频繁的提示修改盖过了外部的事实核查，使行为朝 [[cognitive-offloading]] 偏移。这主张采取*对学科敏感*的指引，而非一刀切的禁令。
-- **AI 作为探究式 STEM 中的共同探究者。** 一项针对 97 名三年级学生的准实验（[[dai-chatbots-problem-posing-primary-2026]]）表明，GenAI [[conversational-ai|聊天机器人]]在 [[inquiry-based-learning|探究式学习]]中，就科学 [[problem-based-learning|问题提出]]而言显著胜过搜索引擎，改善了问题的质量，产出了更整合的认识 [[network-analysis|网络结构]]（ENA），并降低了认知负荷。一项关于 STEAM 中探究式学习里 ChatGPT 的 [[meta-analysis-systematic-review|系统综述]]（[[jiang-chatgpt-inquiry-steam-review-2026]]，24 项研究）确认，ChatGPT 支持问题表述、探究设计、[[problem-solving]]与反思——但当输出被当作权威时，也带来过度依赖、[[hallucination-risk|幻觉]]与浅层结论的风险。
-- **STEAM 是通往 AI 素养的不平坦路径。** 一项对 39 项研究的 PRISMA 系统综述（[[niri-steam-ai-literacy-review-2026]]）发现，STEAM 的实施主要发展技术素养（基础 AI 概念、计算思维、[[statistics-and-data-science-education|数据素养]]），却对 [[ethics|伦理]]意识、创造性想象，以及用 AI 进行创造／管理／设计发展不足。技术学科领先；艺术、工程与整合式 STEAM 落后——这表明 STEM 中的 AI 素养目前偏向技术技能，而非负责任地塑造 AI。
-- **自适应的 AI 型 STEM 项目能支持深层学习。** 一项六年级科学中的整群随机试点（[[bin-bakheet-adaptive-ai-stem-deep-learning-2026]]，N = 30）发现，一个自适应的 AI 型 STEM 项目（个性化内容、基于规则的掌握、实时反馈）在解释、解读、应用与想法生成上都产出了有利于实验组的大效应量——尽管两班设计需要谨慎解读。
-- **教师的接受度是异质的，且受学科塑造。** 一项对 128 名职前教师的[[latent-profile-analysis|潜在剖面分析]]（[[chen-preservice-teachers-chatgpt-lpa-2026]]）发现了四种 ChatGPT 接受度剖面（务实的评估者、技术先驱、抵制的怀疑者、环境的观察者），其中 STEM 教师集中于技术先驱，非 STEM 教师集中于抵制的剖面——而抵制的怀疑者表现出高易用性但低使用意图，需要差异化的 [[ai-literacy]] 培训。
+- **[[discipline-specific-aied|学科特异]]的 [[governance|AI 治理]]塑造 [[student-ai-interaction|学生的 AI 使用]]。** 一项对 416 名捷克中学生的横断面研究（[[lnenicka-secondary-students-genai-stem-2026|Lnenicka and Coufal (2026)]]）发现，AI 的采用*按学科分层*而非统一：计算机科学与经济学把 [[generative-ai|GenAI]] 常态化为一种协作资源，而数学（65.9% 禁止）与自然科学（55.3%）显示出高感知的禁止，与糟糕的规则清晰度和持续的地下使用相伴出现。学生大多把 AI 当作工具性支架（解释、核对解答）而非替代品，但出现了一个 [[critical-thinking|批判性评估]]缺口——频繁的提示修改盖过了外部的事实核查，使行为朝 [[cognitive-offloading|认知外包]] 偏移。这主张采取*对学科敏感*的指引，而非一刀切的禁令。
+- **AI 作为探究式 STEM 中的共同探究者。** 一项针对 97 名三年级学生的准实验（[[dai-chatbots-problem-posing-primary-2026|Dai (2026)]]）表明，GenAI [[conversational-ai|聊天机器人]]在 [[inquiry-based-learning|探究式学习]]中，就科学 [[problem-based-learning|问题提出]]而言显著胜过搜索引擎，改善了问题的质量，产出了更整合的认识 [[network-analysis|网络结构]]（ENA），并降低了认知负荷。一项关于 STEAM 中探究式学习里 ChatGPT 的 [[meta-analysis-systematic-review|系统综述]]（[[jiang-chatgpt-inquiry-steam-review-2026|Jiang (2026)]]，24 项研究）确认，ChatGPT 支持问题表述、探究设计、[[problem-solving|问题解决]]与反思——但当输出被当作权威时，也带来过度依赖、[[hallucination-risk|幻觉]]与浅层结论的风险。
+- **STEAM 是通往 AI 素养的不平坦路径。** 一项对 39 项研究的 PRISMA 系统综述（[[niri-steam-ai-literacy-review-2026|Niri (2026)]]）发现，STEAM 的实施主要发展技术素养（基础 AI 概念、计算思维、[[statistics-and-data-science-education|数据素养]]），却对 [[ethics|伦理]]意识、创造性想象，以及用 AI 进行创造／管理／设计发展不足。技术学科领先；艺术、工程与整合式 STEAM 落后——这表明 STEM 中的 AI 素养目前偏向技术技能，而非负责任地塑造 AI。
+- **自适应的 AI 型 STEM 项目能支持深层学习。** 一项六年级科学中的整群随机试点（[[bin-bakheet-adaptive-ai-stem-deep-learning-2026|Alamri and Alshaya (2026)]]，N = 30）发现，一个自适应的 AI 型 STEM 项目（个性化内容、基于规则的掌握、实时反馈）在解释、解读、应用与想法生成上都产出了有利于实验组的大效应量——尽管两班设计需要谨慎解读。
+- **教师的接受度是异质的，且受学科塑造。** 一项对 128 名职前教师的[[latent-profile-analysis|潜在剖面分析]]（[[chen-preservice-teachers-chatgpt-lpa-2026|Chen (2026)]]）发现了四种 ChatGPT 接受度剖面（务实的评估者、技术先驱、抵制的怀疑者、环境的观察者），其中 STEM 教师集中于技术先驱，非 STEM 教师集中于抵制的剖面——而抵制的怀疑者表现出高易用性但低使用意图，需要差异化的 [[ai-literacy|AI 素养]] 培训。
 - **教学生审问模型，而不只是使用它。**一次 45 分钟的[[prompt-engineering|提示]]与错误核查课程抬高了本科生物理后测分数（*d* = 0.814），并抹平了先前 AI 经验的优势（[[structured-genai-training-physics-problem-solving-rct-2026|Huang 等，2026]]）。
-- **AI 整合的 STEM 中的评估与认知过程。** [[zhang-ct-ai-training-test-2026|CTAT]]（34 个条目、经 IRT 验证）为在 AI 训练情境中评估 [[computational-thinking]] 提供了一份有效工具，揭示学生在数据表示、逻辑运算符排序与循环结构上最为吃力。一项关于 AI 辅助编程的扎根理论研究（[[liu-tool-tutor-crutch-programming-2026]]）表明，学习者在"领域掌握"与"工具掌握"之间经由 [[scaffolding]] 与外包循环而摆动，在常规外包下 [[metacognition|元认知]]校准被削弱——这是对"表现—学习"张力的过程性说明。
+- **AI 整合的 STEM 中的评估与认知过程。** [[zhang-ct-ai-training-test-2026|CTAT]]（34 个条目、经 IRT 验证）为在 AI 训练情境中评估 [[computational-thinking|计算思维]] 提供了一份有效工具，揭示学生在数据表示、逻辑运算符排序与循环结构上最为吃力。一项关于 AI 辅助编程的扎根理论研究（[[liu-tool-tutor-crutch-programming-2026|Liu (2026)]]）表明，学习者在"领域掌握"与"工具掌握"之间经由 [[scaffolding|脚手架]] 与外包循环而摆动，在常规外包下 [[metacognition|元认知]]校准被削弱——这是对"表现—学习"张力的过程性说明。
 
 ## 对 STEM 教师的启示
 
-- **选择与学科相称的 AI。** STEM 横跨数学（辅导）、物理（[[socratic-method|苏格拉底式对话]]、[[simulation]]）、计算机（代码生成、评审）与工程（设计、劳动力）——选择与各子领域标志性 [[pedagogy]] 相匹配的工具，而不是假定一个通用聊天机器人适合所有领域。
+- **选择与学科相称的 AI。** STEM 横跨数学（辅导）、物理（[[socratic-method|苏格拉底式对话]]、[[simulation|模拟]]）、计算机（代码生成、评审）与工程（设计、劳动力）——选择与各子领域标志性 [[pedagogy|教学法与教学策略]] 相匹配的工具，而不是假定一个通用聊天机器人适合所有领域。
 - **利用 AI 在结构化契合上的优势，但保护推理。** STEM 可验证的答案使它成为 AI 最易处理的领域；应通过把 AI 嵌入结构化的、以掌握为导向的工作流，来防范过度依赖与答案替换。
 - **在 STEM 课程中嵌入 AI 素养。** 研究（[[zha-ai-literacy-biology-case-study|生物]]、[[ai-tpack-preservice-math-teachers|数学教师培养]]）表明，STEM 情境支持 AI 学习——在 AI 概念自然出现之处整合它们，而不是把它们孤立起来。
-- **在 AI 采用中关注 [[equity-in-ai-education|公平]]与可及性。** STEM 的 AI 工具并非中立；在部署它们时，监测评分偏差、[[digital-divide]]可及性与 [[culturally-relevant-pedagogy|文化相关]]的设计。
+- **在 AI 采用中关注 [[equity-in-ai-education|公平]]与可及性。** STEM 的 AI 工具并非中立；在部署它们时，监测评分偏差、[[digital-divide|数字鸿沟]]可及性与 [[culturally-relevant-pedagogy|文化相关]]的设计。
 
 ## 常见误解
 

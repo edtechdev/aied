@@ -46,4 +46,4 @@ Kho này có giấy phép MIT và miễn phí để clone, nhưng nó không ph�
 
 ## Khái niệm liên quan
 
-[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design]], [[intelligent-tutoring]]
+[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design|thiết kế chương trình]], [[intelligent-tutoring]]

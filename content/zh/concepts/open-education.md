@@ -57,7 +57,7 @@ connected_articles: [beznosko-local-ai-rag-physics-oer-2026, powell-chatbot-enha
 
 ## 生成成本崩塌与数字公共产品的转向
 
-课程生产是变化已经可测量的地方：[[mooc-to-maic|MAIC]]报告，在 [[llm]] 驱动的[[agentic-ai|多智能体]]生成之下，[[online-teaching-and-learning|MOOC]] 的生产从每门课程约 \$25,000 与 60 小时，跌到不足 \$2 与 30 分钟。如果生产成本趋近于零，"OER 省钱"的论证就失去力量，剩下的只是许可自由、可验证性与质量保证。
+课程生产是变化已经可测量的地方：[[mooc-to-maic|MAIC]]报告，在 [[llm|大语言模型（LLM）]] 驱动的[[agentic-ai|多智能体]]生成之下，[[online-teaching-and-learning|MOOC]] 的生产从每门课程约 \$25,000 与 60 小时，跌到不足 \$2 与 30 分钟。如果生产成本趋近于零，"OER 省钱"的论证就失去力量，剩下的只是许可自由、可验证性与质量保证。
 
 [[tlili-double-edged-sword-oer-generative-ai-2026|Tlili、Farrow、Bozkurt、Amiel、Wiley 与 Downes（2026）]]把这一转向组织在 5 个框定问题周围，并得出一个令人不安的法律读法。由于美国版权局认为仅有提示词不足以构成作者身份，一份纯由 AI 生成的资源可能落入公有领域，按严格读法便默认合格为开放。他们对相反方向的失败所用的词是 openwashing（开放洗白）：一份人工制品被呈现为开放，而其训练数据、流水线或许可不开放。作者身份问题在成为许可问题之前先是一个法律问题，而[[legal-issues-and-risks|法律与版权的一面]]既贯穿所有权，也同样贯穿不当行为。
 
@@ -69,7 +69,7 @@ connected_articles: [beznosko-local-ai-rag-physics-oer-2026, powell-chatbot-enha
 
 开放教学法把学生从消费者变成贡献者：一份作业产出某种被发表、被许可、可再利用的东西。[[clinton-lisell-open-pedagogy-ai-tools-2026|Clinton-Lisell（2026）]]提供了这一理念在本领域最干净的检验。一门[[early-childhood-elementary-ai-education|儿童发展]]入门课程的两个班更新同一本教材，其中一个班使用生成式 AI 工具。在 113 份作业中，两个班的学生都报告[[information-and-media-literacy|信息素养]]技能有所增长，且这一增长在两者之间统计上无法区分：时间效应为 F(1, 84) = 47.30, p < 0.001, partial η2 = 0.36，而时间与班级的交互为 F(1, 84) = 0.04, p = 0.85。AI 班完成的工作更多，得分略低，180 分制下为 174.73 对 173.86。
 
-实践有它自己的成熟度文献。[[duan-open-educational-practices-evolution-2026|Duan（2026）]]按 [[meta-analysis-systematic-review|PRISMA]] 2020 从 540 条记录中筛出 14 种开放教学实践模型，在 3 个维度上加以比较，结论是生成式 AI 位于既有模型的下层而非取代它们；论文把这一论证放在与 [[tpack]] 相对的坐标上。[[ahmadfard-interactive-oer-review-2026|Ahmadfard（2026）]]在一项上溯至 1970 年的结构化综述中，就交互性得出类似结论：交互功能更像一个设计论证而非已被证明的效应，它报告的最强效应量借自早先的[[physics-education|物理教育]]研究，而非在 OER 中测得。
+实践有它自己的成熟度文献。[[duan-open-educational-practices-evolution-2026|Duan（2026）]]按 [[meta-analysis-systematic-review|PRISMA]] 2020 从 540 条记录中筛出 14 种开放教学实践模型，在 3 个维度上加以比较，结论是生成式 AI 位于既有模型的下层而非取代它们；论文把这一论证放在与 [[tpack|技术教学内容知识（TPACK）]] 相对的坐标上。[[ahmadfard-interactive-oer-review-2026|Ahmadfard（2026）]]在一项上溯至 1970 年的结构化综述中，就交互性得出类似结论：交互功能更像一个设计论证而非已被证明的效应，它报告的最强效应量借自早先的[[physics-education|物理教育]]研究，而非在 OER 中测得。
 
 另外两项研究显示实践层多快会变成治理层。[[patino-ai-international-cooperation-open-education-2026|Patiño、Martínez-Pérez、Ramírez-Montoya 与 Miranda（2026）]]记录了一次 UNESCO 与 ICDE 的驻留项目：来自 13 个国家的 110 名参与者、10 个团队；但他们的调查基础是来自 54 所机构的 72 份回答，且未给出应答率，对于一份瞄向联合国 2030 议程的路线图来说，这是薄弱的支撑。而[[guo-teachers-ai-literacy-open-education-practices-2026|Guo、Lu 与 Gao（2026）]]调查了中国 30 个省的 512 名教师，考察 AI 素养是否转化为开放教学实践，发现经由创新行为的中介路径在机构支持低时为 0.218，在支持高时降到不显著的 0.042。
 

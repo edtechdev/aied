@@ -30,7 +30,7 @@ connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif
 
 *Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*
 
-> **Informations- och mediekunnighet** är närbesläktade förmågor som AI skriver om vid samma söm. Informationskunnighet handlar om att hitta och verifiera korrekta data; mediekunnighet handlar om att förstå vem som skapade ett budskap, hur det byggdes och varför. De överlappar i det gemensamma målet att bygga det [[critical-thinking]] som låter människor navigera i en digital värld och upptäcka desinformation — och de delar nu ett andra problem: [[generative-ai|generativ AI]] producerar flytande, trovärdigt innehåll vars ursprung och avsikt är dolda, så den proveniensfråga som mediekunnigheten alltid ställde har flyttat in i informationskunnigheten också.
+> **Informations- och mediekunnighet** är närbesläktade förmågor som AI skriver om vid samma söm. Informationskunnighet handlar om att hitta och verifiera korrekta data; mediekunnighet handlar om att förstå vem som skapade ett budskap, hur det byggdes och varför. De överlappar i det gemensamma målet att bygga det [[critical-thinking|kritiskt tänkande]] som låter människor navigera i en digital värld och upptäcka desinformation — och de delar nu ett andra problem: [[generative-ai|generativ AI]] producerar flytande, trovärdigt innehåll vars ursprung och avsikt är dolda, så den proveniensfråga som mediekunnigheten alltid ställde har flyttat in i informationskunnigheten också.
 
 ## Frågor att fundera över
 

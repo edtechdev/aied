@@ -57,7 +57,7 @@ Die Evidenzbasis, synthetisiert im [[stanford-evidence-base-ai-k12-2026|Stanford
 | Studie | Kontext | Unmittelbarer Effekt | Transfereffekt | Mechanismus |
 |---|---|---|---|---|
 | Bastani et al. (2025) | Mathematik in der Oberstufe | Höhere Übungsnoten | **Etwa 17% schlechter** bei geschlossenen Abschlussprüfungen | Allgemeiner Chatbot erledigte die Arbeit |
-| Chen et al. (2025) | Programmierhausaufgaben | Höhere Hausaufgabenscores | **Keine Verbesserung** bei unassistierten Prüfungen | [[llm]]-Tutor löste Aufgaben für Studierende |
+| Chen et al. (2025) | Programmierhausaufgaben | Höhere Hausaufgabenscores | **Keine Verbesserung** bei unassistierten Prüfungen | [[llm|Große Sprachmodelle]]-Tutor löste Aufgaben für Studierende |
 | Lehmann et al. (2025) | Programmierung | Mehr abgedeckte Themen | **Verständnis geschädigt**; Lücken vergrößert | Allgemeine KI bei Lernenden mit geringem Vorwissen |
 | Stadler et al. (2024) | Akademische Forschung | Schnellere Aufgabenbewältigung | **Schlechtere Schlussfolgerqualität** gegenüber Suche | Reduziertes kognitives [[student-engagement|Engagement]] |
 | Kosmyna et al. (2025) | Essayschreiben | Höhere Essayqualität | **83% konnten sich nicht erinnern** an ihre eigenen Zitate | Ausgelagerte Autorschaft |
@@ -105,7 +105,7 @@ Die Frage der Zeitskala hat inzwischen eine Formalisierung. [[cognitive-washout-
 
 ### Verbindungen zu verwandten Konzepten
 
-Lerntransfer verbindet sich mit [[metacognition|Metakognition]] (Selbstüberwachung des Verständnisses), der Theorie der kognitiven Last (germane gegenüber fremder Last), [[desirable-difficulties|wünschenswerten Schwierigkeiten]] (produktives Ringen), [[scaffolding|Scaffolding]] (ausblendende Unterstützung), [[cognitive-offloading|übermäßiger Abhängigkeit]] (Werkzeugabhängigkeit) und [[sociocultural-learning|soziokulturellem Lernen]] (allgemeine KI operiert außerhalb der ZPD, indem sie Arbeit für Studierende vollzieht). Es ist die Brücke zwischen assistierter Leistung und echtem Lernen –, die Unterscheidung zwischen [[stanford-evidence-base-ai-k12-2026]] und die zentrale Frage für die Wirksamkeit von [[intelligent-tutoring|KI-Tutoring]].
+Lerntransfer verbindet sich mit [[metacognition|Metakognition]] (Selbstüberwachung des Verständnisses), der Theorie der kognitiven Last (germane gegenüber fremder Last), [[desirable-difficulties|wünschenswerten Schwierigkeiten]] (produktives Ringen), [[scaffolding|Scaffolding]] (ausblendende Unterstützung), [[cognitive-offloading|übermäßiger Abhängigkeit]] (Werkzeugabhängigkeit) und [[sociocultural-learning|soziokulturellem Lernen]] (allgemeine KI operiert außerhalb der ZPD, indem sie Arbeit für Studierende vollzieht). Es ist die Brücke zwischen assistierter Leistung und echtem Lernen –, die Unterscheidung zwischen [[stanford-evidence-base-ai-k12-2026|Walker (2026)]] und die zentrale Frage für die Wirksamkeit von [[intelligent-tutoring|KI-Tutoring]].
 
 ## Verbreitete Fehlvorstellungen
 

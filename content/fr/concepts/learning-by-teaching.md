@@ -102,7 +102,7 @@ La [[research-methods-aied|recherche]] ci-dessus converge vers quelques patrons 
 
 ### Conseils pour les développeurs
 
-- **Préférez les contraintes fortes au seul persona.** Inviter le modèle à l'« incertitude » ou à « un persona d'étudiant » n'est pas fiable ; forcez explicitement les erreurs et une boucle de clarification. (Voir [[prompting-teachability-novice-personas-lbt-2026]].)
+- **Préférez les contraintes fortes au seul persona.** Inviter le modèle à l'« incertitude » ou à « un persona d'étudiant » n'est pas fiable ; forcez explicitement les erreurs et une boucle de clarification. (Voir [[prompting-teachability-novice-personas-lbt-2026|Miller and Bosch (2026)]].)
 - **Construisez un critère d'achèvement.** Définissez *quand l'étudiant a assez expliqué* (Explique employait une fonction-outil d'un grand modèle de langue rattachée aux objectifs d'apprentissage du concept), afin que l'interaction s'achève sur la compréhension, et non sur une limite de temps ou un nombre de tours fixe.
 - **Journalisez et codez le dialogue.** Explique employait la détection du nombre de mots par minute ainsi qu'un codage sémantique par grand modèle de langue pour classer les interactions en usage détaillé / minimal / de contenus externes — c'est ce signal qui permet de détecter le contournement et le déclin de l'engagement avant qu'ils ne deviennent un problème.
 - **Donnez aux enseignants un tableau de bord.** Les taux d'achèvement et les schémas [[qualitative-research|qualitatifs]] des interactions d'enseignement permettent à un humain d'intervenir lorsque l'effort diminue (les enseignants d'Explique suivaient exactement cela).

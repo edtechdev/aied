@@ -1,8 +1,8 @@
 ---
 title: "Como devo lidar com a IA em tarefas em grupo e colaborativas?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-11-15T15:37:46-05:00"
-connected_faqs: [course-ai-policy, asynchronous-online-courses-ai]
+updated: "2026-11-29T04:35:00-05:00"
+connected_faqs: [ai-help-hurt-collaborative-learning, course-ai-policy, asynchronous-online-courses-ai]
 weight: 60
 type: faq
 foundations: [academic-integrity, agency]
@@ -13,7 +13,7 @@ research_method: [interviews]
 audience: [instructors, instructional designers, assessment designers]
 level: [higher ed, secondary]
 translation_of: faqs/group-work-ai
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-26T04:20:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -33,9 +33,11 @@ ai_assist:
 
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
 
-A apresentação do grupo volta polida e coerente, e nenhum membro consegue explicar o argumento nela. Ou as notas saem iguais, e você descobre depois que um estudante passou o trabalho inteiro pela [[generative-ai|IA generativa]] enquanto três outros se apoiaram na nota compartilhada. Nada no arquivo lhe diz qual dos dois aconteceu, e sua rubrica tem uma linha de colaboração que todo mundo cumpriu.
+Você está escrevendo o enunciado de uma tarefa em grupo que vale um terço da nota, e a frase de que precisa é a que fala de [[generative-ai|IA generativa]]. A versão do semestre passado dizia "uso permitido com reconhecimento", e o que voltou era coerente de um modo que não lhe dizia nada: notas iguais, uma só voz, nenhum registro de quem decidiu o quê, e uma linha de [[rubrics|rubrica]] sobre colaboração que todos os grupos cumpriram.
 
-Aqui está a resposta: decida o lugar da IA por tarefa, e não por curso; faça a negociação do grupo sobre IA algo que eles entregam e você avalia; sequencie o trabalho para que ele não possa ser dividido em sessões paralelas de chatbot; e mantenha ao menos um componente que cada membro responde sozinho. Tudo isso é desenho de tarefa, e nada disso foi testado contra um controle sem IA, então você está fazendo um argumento de desenho, não aplicando uma solução comprovada.
+A resposta é decidir o lugar da IA por fase da tarefa, e não por curso, fazer da negociação do grupo sobre IA algo que eles entregam e você avalia, sequenciar o trabalho para que ele não possa ser dividido em sessões paralelas de chatbot, e manter ao menos um componente que cada membro responde sozinho. Tudo isso é desenho de tarefa, e nada disso foi testado contra um controle sem IA, então você está fazendo um argumento de desenho, não aplicando uma solução comprovada.
+
+O que se segue é o como: o enunciado, a declaração, a sequência, a rubrica e a redação que você pode colar. [[ai-help-hurt-collaborative-learning]] é o porquê: o que a pesquisa sustenta, quão forte é cada afirmação e em que padrão está o seu grupo.
 
 ## A versão curta
 
@@ -49,103 +51,118 @@ Aqui está a resposta: decida o lugar da IA por tarefa, e não por curso; faça 
 
 **5.** Mantenha um componente que cada membro responde sozinho, e faça dele compreensão, não autoria.
 
-**6.** Leia a contenção de um grupo antes de corrigi-la. Recusar a IA pode ser [[self-regulated-learning|autorregulação]] deliberada ou pura falta de familiaridade.
+**6.** Leia a contenção de um grupo antes de corrigi-la. Recusar a IA pode ser [[self-regulated-learning|autorregulação]] deliberada ou pura falta de familiaridade, e as duas pedem respostas diferentes.
 
 ## Escreva a permissão por fase, não por curso
 
-[[chen-zou-genai-group-assessment-agency-2026|Chen e Zou (2026)]] estudaram grupos de três a cinco pessoas entregando uma apresentação que valia 30% da nota, sob uma [[educational-policy-ai|política institucional]] de "usar somente com reconhecimento explícito". O GenAI era permitido para geração de ideias, polimento da linguagem, diagramação visual e roteirização. Dentro dessa única política permissiva, os grupos chegaram a conclusões opostas, com raciocínio defensável de cada lado, e o desenho da tarefa moldou qual conclusão o grupo alcançava. O estudo é com 52 professores em formação inicial num único curso, e os autores pedem que seus padrões sejam lidos como respostas possíveis ao desenho, e não como uma distribuição que você deveria esperar. Uma regra no nível do curso não determina o que um grupo faz.
+[[chen-zou-genai-group-assessment-agency-2026|Chen e Zou (2026)]] estudaram grupos de três a cinco pessoas que entregavam uma apresentação valendo 30% da nota sob uma [[educational-policy-ai|política institucional]] de "usar somente com reconhecimento explícito". O GenAI era permitido para geração de ideias, polimento da linguagem, layout visual e roteirização. Dentro dessa única política permissiva, os grupos chegaram a conclusões opostas, com raciocínio defensável de cada lado, e o desenho da tarefa moldou qual conclusão o grupo alcançou. Cinquenta e dois professores em formação inicial num único curso, com os autores pedindo que seus padrões sejam lidos como respostas possíveis ao desenho, e não como uma distribuição que você deveria esperar. Uma regra no nível do curso não determina o que um grupo faz.
 
-Então escreva a permissão no nível do artefato. Nomeie as fases abertas à IA e as fases que devem ser trabalhadas sem ela, e diga aos estudantes por que a linha fica ali. A lógica de desenho da [[meta-analysis-systematic-review|revisão de escopo]] aponta na mesma direção: se a comunicação mediada por IA comprime a negociação e a construção coletiva de sentido, então os segmentos em que um grupo constrói compreensão compartilhada são os que vale a pena proteger ([[wei-perkins-genai-student-collaboration-scoping-2026|Wei e Perkins, 2026]]).
+Então escreva a permissão no nível do artefato. Nomeie as fases abertas à IA e as fases que devem ser trabalhadas sem ela, e diga aos estudantes por que a linha fica ali.
 
-Seja honesto sobre o fundamento na reunião de equipe. Nenhuma das duas revisões afirma que reter a IA melhora resultados de aprendizagem. Esse argumento se apoia na estrutura do trade-off abaixo, não numa comparação medida.
+Uma versão que você pode colar no enunciado:
 
-## Faça o grupo entregar sua negociação sobre IA
+> Esta tarefa tem quatro fases. As fases 1 e 3 são abertas à IA: você pode usar IA generativa para alternativas, feedback sobre o seu próprio rascunho e linguagem. As fases 2 e 4 são fechadas à IA: faça-as sem IA e traga suas anotações. Onde quer que você use IA, os prompts vão para o documento compartilhado em [pasta] com a data e quem os executou.
+
+Três frases, e cada uma remove uma decisão que o grupo tomaria em privado de outro modo. A frase da razão não é decoração: os grupos de Chen e Zou raciocinaram até conclusões opostas, então o grupo que entende por que uma fase é fechada é o grupo que consegue sustentar a linha quando o prazo aperta.
+
+Seja honesto sobre o fundamento na reunião de equipe. Nenhuma das duas revisões afirma que reter a IA melhora resultados de aprendizagem. O argumento se apoia na estrutura do trade-off — a IA comprime a negociação que produz compreensão compartilhada — e não numa comparação medida.
+
+## Faça da negociação um artefato entregue
 
 O argumento central de desenho de Chen e Zou é que a negociação do uso aceitável de GenAI deveria ela mesma se tornar um resultado explícito e avaliável. As equipes deveriam justificar e documentar coletivamente como o GenAI será e não será usado, em vez de deixar a norma à pressão dos pares ou ao risco percebido. Esse artefato só existe se o grupo de fato conversou, e é isso que o torna digno de pontos: ele converte uma regra não aplicável em julgamento estudantil revisável.
 
-Duas razões explicam por que os grupos intensificam o uso, e as duas respondem sensatamente a uma nota compartilhada. Desempenho: os estudantes leram os critérios e os [[benchmark|referenciais]] dos pares e usaram IA para proteger sua parte da nota. Segurança percebida por meio de normas: um clima coletivo permissivo reduziu o [[ai-misuse-learning-harm|risco de uso indevido]] sentido, então os grupos usaram a ferramenta mais abertamente e, no caso orientado à cooperação, de forma mais dependente. Se você quer transparência, uma norma de sala declarada é mais eficaz do que um aviso.
+Três perguntas bastam, e cabem em meia página:
 
-Peça o negativo tanto quanto o positivo. Uma declaração que registra o que o grupo decidiu não fazer, e por quê, lhe diz mais do que uma lista de ferramentas. Ela também dá a um grupo que discorda um lugar onde colocar a discordância, o que costuma ser a parte difícil já resolvida.
+> 1. Para que usamos a IA, fase por fase?
+> 2. Para que decidimos **não** usá-la, e por quê?
+> 3. Como conferimos o que ela produziu contra outra fonte?
 
-Não presuma que o documento reflita uma compreensão compartilhada. [[genai-group-writing-strategies-2026|Korchak, Costley e Fanguy (2026)]] entrevistaram 10 estudantes de pós-graduação de 23 a 39 anos (média 27,7) num curso de escrita científica, onde os grupos usaram GenAI por meio de estratégias pré-planejadas ou de interações abertas, conduzidas individualmente e coordenadas em documentos compartilhados. Um uso distintivo foi o GenAI como integrador editorial, fundindo seções paralelas em texto coerente. Sua observação mais incisiva: os relatos dos estudantes às vezes contradiziam suas próprias [[reflection|reflexões]] escritas, e um estudante negou ter uma estratégia de grupo enquanto descrevia uma por escrito. Uma estratégia que não é igualmente visível para cada membro também não é confiável para você.
+Peça o negativo tanto quanto o positivo. Uma declaração que registra o que o grupo descartou lhe diz mais do que uma lista de ferramentas, e dá a um grupo que discorda um lugar onde colocar a discordância — geralmente a parte difícil já resolvida. A pergunta três é a que distingue um grupo que usou IA de um grupo que a conferiu.
+
+Avalie o raciocínio, não o cumprimento. Dois pontos na linha de processo para uma declaração que nomeia um desacordo real e o resolve valem mais do que cinco pontos para uma lista de ferramentas.
+
+Não presuma que o documento reflita uma compreensão compartilhada. [[genai-group-writing-strategies-2026|Korchak, Costley e Fanguy (2026)]] entrevistaram 10 estudantes de pós-graduação num curso de escrita científica em que os grupos usaram GenAI por meio de estratégias pré-planejadas ou de interações abertas, conduzidas individualmente e coordenadas em documentos compartilhados. Sua observação mais incisiva: os relatos dos estudantes às vezes contradiziam suas próprias [[reflection|reflexões]] escritas, e um estudante negou ter uma estratégia de grupo enquanto descrevia uma por escrito. Uma estratégia que não é igualmente visível para cada membro também não é confiável para você.
 
 ## Sequencie o trabalho para que ele não possa ser dividido
 
-[[wei-perkins-genai-student-collaboration-scoping-2026|Wei e Perkins (2026)]] conduziram uma revisão de escopo guiada por PRISMA de 18 estudos em inglês publicados entre janeiro de 2023 e março de 2025, analisados com análise temática reflexiva e mapeados em oito temas. Os benefícios que relatam são desenvolvimento de conhecimento do grupo, geração de ideias, apoio ao pensamento reflexivo, eficiência de comunicação, coordenação de tarefas e feedback. Os riscos são interação reduzida entre pares e [[student-engagement|engajamento]] menor sob dependência excessiva, além de preocupações com privacidade, transparência e precisão. A avaliação deles é direta: os benefícios têm apoio empírico, enquanto os riscos de privacidade, transparência, viés e precisão são em grande parte discutidos conceitualmente, e boa parte da pesquisa é de curto prazo ou conceitual, com pouco trabalho longitudinal sobre dinâmica de grupo ou desenvolvimento cognitivo.
+O mecanismo da página de evidências governa esta. Se a IA comprime a negociação, então os segmentos em que um grupo constrói compreensão compartilhada são os que vale a pena proteger, e uma linha de rubrica não consegue protegê-los. A rubrica de Chen e Zou já exigia integração e coerência sob um tema multicultural, o insight reflexivo de cada membro ligado à sua própria contribuição em sala de aula, e colaboração de grupo demonstrada. Três grupos ainda dividiram e conquistaram.
 
-O trade-off governa o desenho. O trabalho em grupo ficou mais eficiente, com demanda reduzida de comunicação, negociação e construção coletiva de sentido, um achado que a revisão toma de Lin et al. Ganho de eficiência e perda de interação podem ser o mesmo mecanismo, o que significa que você não consegue ficar com a velocidade sem a perda, a menos que reconstrua a negociação como trabalho exigido. A revisão conclui que a [[group-work|avaliação baseada em grupos]] deveria deslocar seu foco do produto para o processo.
+Mude a sequência em vez da redação. Uma forma de quatro fases que resiste à divisão:
 
-Chen e Zou mostram como é difícil conseguir isso por acidente. Três padrões de [[agency|autonomia]] corriam em direções diferentes ao mesmo tempo. A autonomia orientada à cooperação (cinco grupos) intensificou o uso para manter o trabalho coeso, muitas vezes alimentando as contribuições dos colegas num [[conversational-ai|chatbot]] para decifrá-las e alinhar sua própria parte; um grupo reconstruiu seu fluxo de trabalho como discussão, externalização para o GenAI, revisão coletiva e nova discussão. A autonomia normativa (sete grupos) conteve deliberadamente o uso, seja julgando que a tarefa exigia conhecimento situado que a IA não alcançava ("a IA só sabe o momento em que você digita"), seja tratando seções geradas por IA como injustas com os colegas que as carregariam. A autonomia não enactada (três grupos) não mudou nada, particionando o trabalho em subtarefas discretas em plataformas individuais enquanto estudantes individuais usavam GenAI de formas que nunca compartilharam com a equipe.
+> **1. Enquadrar (fechada à IA).** O grupo escreve a pergunta, o público e os critérios de sucesso em um documento compartilhado. Quinze minutos, todos presentes.
+> **2. Gerar alternativas (aberta à IA).** Os membros fazem prompts separadamente ou juntos, e colam cada prompt e saída no documento compartilhado.
+> **3. Decidir (fechada à IA).** O grupo debate as alternativas até uma posição, registra o que rejeitou e por quê, e nomeia a objeção mais forte que resta.
+> **4. Redigir e defender (mista).** As seções podem ser redigidas com IA; a reunião de integração é fechada à IA, e cada membro explica uma seção que não escreveu.
 
-A rubrica deles já exigia integração e coerência sob um tema multicultural, insight reflexivo de cada membro ligado à sua própria contribuição em sala e colaboração de grupo demonstrada. Três grupos ainda dividiram e conquistaram. Um critério de coerência não produz colaboração por si só, então mude a sequência em vez da redação: coloque ao menos uma etapa em que a equipe inteira tenha de estar na mesma conversa, e faça da saída dessa etapa uma entrega.
+A fase 3 é a que paga. Os grupos orientados à cooperação de Chen e Zou reconstruíram seu fluxo de trabalho como discussão, externalização para o GenAI, revisão coletiva e nova discussão, e esse ciclo é o que a fase 3 institucionaliza. Seus grupos não enactados particionaram o trabalho em subtarefas discretas em plataformas individuais, que é o que só as fases 2 e 4 permitiriam.
 
-## Coloque uma interface no centro, e escolha-a de propósito
+Coloque ao menos uma etapa em que a equipe inteira tenha de estar na mesma conversa, e faça da saída dessa etapa uma entrega — a nota de alternativas rejeitadas, o registro de decisões, a declaração de negociação. Tudo o que não é recolhido é opcional na prática.
 
-[[xu-genai-collaborative-space-2026|Xu e colegas (2026)]] observaram 18 estudantes em seis grupos de três trabalhando numa única interface compartilhada do ChatGPT-4 por cerca de 45 minutos, e entrevistaram outros nove estudantes sobre trabalho em equipe assíncrono. Com uma interface compartilhada e visível, as equipes coconstruíram prompts coletivos, executaram um ciclo recorrente de trazer à superfície, avaliar e incorporar, trataram o chat como memória externa compartilhada e negociaram abertamente o papel da IA. No trabalho assíncrono, o prompting privado e a remoção dos rótulos de autoria produziram fluxos de informação opacos e privatizados que elevaram o custo de manter um modelo cognitivo compartilhado. O papel do GenAI também se deslocou, de assistente subordinado a colega contestado, e o sistema está cognitivamente envolvido permanecendo contextualmente alheio ao foco cambiante da equipe.
+## Escolha a interface de propósito
 
-A diferença prática é se o prompt é um artefato do grupo. Um documento compartilhado com os prompts e as saídas dentro dele lhe dá algo para ler e dá ao grupo algo com que discutir. O prompting privado dá a cada membro um assistente diferente e nenhum registro comum.
+[[xu-genai-collaborative-space-2026|Xu et al. (2026)]] observaram seis grupos de três trabalhando numa única interface compartilhada do ChatGPT-4 por cerca de 45 minutos, e entrevistaram outros nove estudantes sobre trabalho em equipe assíncrono. Com uma interface compartilhada e visível, as equipes coconstruíram prompts, executaram um ciclo recorrente de trazer à superfície, avaliar e incorporar, trataram o chat como memória externa compartilhada e negociaram abertamente o papel da IA. No trabalho assíncrono, o prompting privado e a remoção dos rótulos de autoria produziram fluxos opacos e privatizados que elevaram o custo de manter um modelo cognitivo compartilhado.
+
+A diferença prática é se o prompt é um artefato do grupo. Um documento compartilhado com os prompts e as saídas dentro dele lhe dá algo para ler e dá ao grupo algo com que discutir. O prompting privado dá a cada membro um assistente diferente e nenhum registro comum — o que é uma escolha, quer você a tenha feito de propósito ou não.
+
+A página de evidências traz o contraste completo, incluindo por que o caso assíncrono é pior e o que um ponto de verificação faz a respeito.
 
 ## Mantenha uma parte que cada membro responde sozinho
 
 Pareie a nota do grupo com um componente individual: uma [[oral-assessment|defesa oral]] da própria compreensão, ou uma explicação escrita de qualquer seção que o estudante não redigiu. Essa também é a resposta honesta ao problema do carona, porque avalia compreensão e não autoria, e compreensão é aquilo de que a nota de grupo sempre foi um proxy.
 
-[[llm-critical-thinking-teamwork-review|Martínez-Peláez e colegas (2025)]] triaram 203 estudos de 2023 e 2024 na Web of Science Core Collection e incluíram 22 sob um protocolo PRISMA 2020 registrado no PROSPERO. Eles descrevem os LLMs atuando como catalisadores da [[collaborative-learning|colaboração]]: geração de ideias, organização, [[peer-assessment|feedback entre pares]], avaliações simuladas baseadas em rubrica e revisões de especialistas, e barreiras de participação mais baixas. Para [[problem-solving|resolução de problemas]], relatam ajuda com soluções alternativas, perspectivas interdisciplinares e cenários autênticos. Também observam uma inversão útil: os LLMs muitas vezes produzem respostas incompletas ou incorretas, o que empurra os estudantes a questionar, verificar e melhorar o material. Essa troca é o que escutar no ponto de verificação individual.
+Três linhas de rubrica que não são mais vagas do que a linha de coerência que você já escreve:
 
-Suas limitações viajam junto com a citação: uma única base de dados, apenas artigos de periódico, nenhuma atenção a [[ethics|ética]] ou privacidade, os dois primeiros anos da tecnologia e nenhum instrumento de risco de viés aplicado. Leia "catalisadores" como descrição da prática observada, não como resultado medido.
+> - **Compreensão individual.** Explica o raciocínio de uma seção que não redigiu, incluindo uma limitação dela.
+> - **Evidência de processo.** A declaração de uso de IA entregue nomeia uma opção rejeitada e justifica a rejeição.
+> - **Integração.** As seções discutem entre si; a posição do grupo sobrevive à sua própria objeção mais forte.
 
-A detecção é o instrumento errado para separar contribuições individuais: nenhum destes seis estudos testa detectores em contextos de grupo, e os problemas da detecção no nível individual estão bem documentados. A contenção precisa ser interpretada antes de ser corrigida. Chen e Zou advertem que um grupo que recusa a IA pode estar evitando algo desconhecido em vez de exercer [[self-regulated-learning|autorregulação]] deliberada, e as duas situações pedem respostas diferentes: uma é um problema de ensino, a outra é uma posição refletida que você pode avaliar.
+[[llm-critical-thinking-teamwork-review|Martínez-Peláez et al. (2025)]] descrevem os LLMs produzindo respostas incompletas ou incorretas, o que empurra os estudantes a questionar, verificar e melhorar o material. Essa troca é o que escutar no ponto de verificação individual: um estudante que consegue dizer o que a ferramenta errou e como descobriu.
 
-Colegas simulados também não resolvem a questão. [[llm-agents-collaborative-problem-solving-simulation-2026|Fang (2026)]] ajustou agentes [[llm|LLM]] com diálogo real de participantes (adaptadores [[llm-training-and-fine-tuning|LoRA]]/QLoRA em LLaMA 3.2-3B) para modelar 48 participantes ao longo de 3.824 turnos e seis códigos temáticos, e então comparou o discurso real e o simulado com [[network-analysis|Análise de Rede Epistêmica]]. A rede simulada alcançou uma distância de 0,17 da rede empírica, abaixo do limiar de 0,30, com valor de p de permutação de 0,65, estatisticamente indistinguível, embora tenha enfatizado ligeiramente demais as ligações de Restrições Técnicas e Design e sub-representado Parâmetros de Dados e Desempenho. É um artigo de arcabouço, com confiança média, e sustenta uma afirmação: agentes específicos de participantes conseguem reproduzir discurso colaborativo realista. Não mostra que estudantes aprendem mais com colegas simulados.
+A detecção é o instrumento errado para separar contribuições individuais. Nenhum destes seis estudos testa detectores em contextos de grupo, e um artefato de grupo é o pior caso para ela: vários autores, um arquivo e um histórico de revisões que uma conta compartilhada achata.
 
 ## Forme os grupos pelo que os membros acreditam, não por quem é amigo
 
-Se a IA se torna um ponto de referência compartilhado ou apenas uma consulta depende em parte de quanto seus grupos já concordam. No estudo de [[wang-genai-metacognitive-prompting-preconceptions-2026|Wang et al. (2026)]], quatorze grupos de [[teacher-role|professores em formação]] realizaram uma investigação por simulação de 60 minutos com um chatbot [[metacognition|metacognitivo]] sob demanda. Grupos cujos membros tinham [[prior-knowledge|concepções prévias]] diferentes sobre a física encaminhavam o uso da IA por meio de conversa conceitual, com a IA no centro de sua rede de interação; grupos que já concordavam seguiram um caminho linear de pergunta e resposta e sustentaram avaliação negativa do resultado, o que os autores atribuem em parte a prompts proativos que chegavam depois de o consenso já ter se formado. Os dois tipos de grupo faziam os mesmos tipos de perguntas, então o que mudou foi a [[collaborative-learning|apropriação, não o volume]].
+Se a IA se torna um ponto de referência compartilhado ou apenas uma consulta depende em parte de quanto seus grupos já concordam. No estudo de [[wang-genai-metacognitive-prompting-preconceptions-2026|Wang et al. (2026)]], quatorze grupos de [[teacher-role|professores]] em formação realizaram uma investigação por simulação de 60 minutos com um chatbot [[metacognition|metacognitivo]] sob demanda. Grupos cujos membros tinham [[prior-knowledge|concepções prévias]] diferentes encaminhavam o uso da IA por meio de conversa conceitual; grupos que já concordavam seguiram um caminho linear de pergunta e resposta e sustentaram avaliação negativa da saída, o que os autores atribuem em parte a prompts que chegavam depois de o consenso já ter se formado.
 
 Duas medidas decorrem disso, e ambas são baratas:
 
 - Aplique um pré-teste curto sobre o conceito central e misture os padrões de resposta entre os grupos, em vez de deixar os estudantes se auto-selecionarem em grupos confortáveis.
 - Em grupos que convergem rápido, mantenha os [[self-regulated-learning|prompts de regulação compartilhada]] sob demanda em vez de empurrados, porque um empurrão que chega depois do acordo é lido como interrupção.
 
-Trate isso como hipótese, não como regra. São quatorze grupos, uma tarefa de 60 minutos sobre um único tópico, professores em formação em um país, e transcrições traduzidas do finlandês antes da codificação.
+Trate isso como hipótese, não como regra. São quatorze grupos, uma tarefa de 60 minutos sobre um único tópico, professores em formação em um país, e transcrições traduzidas antes da codificação.
 
-## O que instrutores e administradores erram sobre isso
+## O que os instrutores erram sobre isso
 
 Uma política de curso clara resolve o que os grupos fazem. Chen e Zou viram grupos chegarem a conclusões opostas dentro de uma única política permissiva. A tarefa, a rubrica e a leitura que o próprio grupo fez do risco decidiram.
 
 Um critério de colaboração produz colaboração. A rubrica deles nomeava integração, coerência e colaboração demonstrada, e três grupos ainda particionaram o trabalho e o remontaram. Critérios descrevem o produto; o sequenciamento produz a interação.
 
-O problema real do trabalho em grupo é o carona, e a IA o piora. Nenhum estudo aqui mostra que a IA tenha piorado o problema do carona, ou que alguma intervenção o reduza. A queixa de justiça é anterior à ferramenta: os estudantes contidos de Chen e Zou trataram gerar a própria seção por meio da IA como injusto com os colegas que a carregariam, e o raciocínio de desempenho mostra estudantes protegendo sua parte de uma nota compartilhada. Responsabilização individual e processo visível são defensáveis por razões de desenho, e não são soluções comprovadas.
+O problema real do trabalho em grupo é o carona, e a IA o piora. Nenhum estudo aqui mostra que a IA tenha piorado o carona, ou que alguma intervenção o reduza. A queixa de justiça é anterior à ferramenta.
 
-Mais IA no trabalho em grupo significa melhor colaboração. Martínez-Peláez e colegas descrevem apoios genuínos, e Wei e Perkins encontraram o lado dos benefícios com apoio empírico, enquanto o lado dos riscos permanece em grande parte conceitual. A cautela mais afiada na revisão é a evidência randomizada mostrando que a IA produziu sugestões mais inovadoras sem elevar significativamente a inovatividade geral dos participantes, ao mesmo tempo que homogeneizava ideias e convidava ao [[cognitive-offloading|descarregamento cognitivo]]. Ganhos medidos durante trabalho em grupo apoiado por IA também não foram demonstrados como [[transfer-of-learning|transferíveis]] para a colaboração sem a ferramenta.
+Mais IA no trabalho em grupo significa melhor colaboração. Os benefícios são reais e o lado do risco é largamente conceitual, mas os prejuízos específicos bastam para justificar proteger a interação em vez de maximizar o uso.
 
-Um documento compartilhado significa um processo compartilhado. Korchak, Costley e Fanguy encontraram relatos que contradiziam as reflexões escritas, e estratégias que nem todo membro conseguia ver. Procure o registro de decisões, não a pasta.
-
-A detecção consegue lhe dizer quem fez o quê. Nenhum destes estudos a testa em contexto de grupo, e um artefato de grupo é o pior caso para ela: vários autores, um arquivo e um histórico de revisões que uma conta compartilhada achata.
+Um documento compartilhado significa um processo compartilhado. Korchak, Costley e Fanguy encontraram relatos que contradiziam as reflexões escritas. Procure o registro de decisões, não a pasta.
 
 ## As objeções que você vai ouvir
 
-**"O trabalho em grupo já é injusto, e a IA piora isso."** A IA muda a forma do problema, e a queixa de justiça já estava dentro do grupo antes de alguém abrir um chatbot. O que é novo é quão barato um membro consegue produzir sozinho uma seção plausível. Um ponto de verificação individual mais um processo visível têm uma razão de desenho por trás. Nenhum dos dois foi demonstrado como redutor do problema do carona.
-
 **"Tenho 300 estudantes. Não consigo fazer defesas orais."** Então não faça 300 delas. Coloque a explicação individual por escrito para todos, e amostre verificações orais onde o trabalho entregue não corresponde ao trabalho anterior. O ponto é que cada membro saiba que uma conversa é possível.
 
-**"Não consigo avaliar processo."** Você já está avaliando um proxy dele e chamando o resultado de qualidade do produto. Avalie o artefato que só existe se o processo aconteceu: a declaração negociada de uso de IA, o registro de decisões, a breve explicação individual. Os três são delimitados e verificáveis, e as linhas da rubrica não são mais vagas do que as que você já escreve para coerência.
+**"Não consigo avaliar processo."** Você já está avaliando um proxy dele e chamando o resultado de qualidade do produto. Avalie o artefato que só existe se o processo aconteceu: a declaração negociada de uso de IA, o registro de decisões, a breve explicação individual. Os três são delimitados e verificáveis.
 
-**"Os estudantes vão fazer prompting privado, qualquer que seja a regra."** Alguns vão, e é por isso que a interface compartilhada e a declaração entregue pesam mais do que a regra. Xu e colegas descobriram que uma interface compartilhada visível mudou o que as equipes faziam com a ferramenta, e Chen e Zou descobriram que um clima permissivo elevou o uso aberto. O que você não consegue é inferir o caso privado a partir do arquivo do grupo, então desenhe para o visível.
+**"Isso não é uma questão de política para o departamento?"** O departamento pode definir o padrão. Ele não consegue sequenciar a sua tarefa. A mesma política institucional produziu comportamentos de grupo diferentes conforme a tarefa, o que coloca a decisão nas suas mãos, quer você quisesse ou não.
 
-**"Isso não é uma questão de política para o departamento?"** O departamento pode definir o padrão. Ele não consegue sequenciar a sua tarefa. O achado de Chen e Zou é que a mesma política institucional produziu comportamentos de grupo diferentes conforme a tarefa, o que coloca a decisão nas suas mãos, quer você quisesse ou não.
+## Monte o enunciado nesta semana
 
-## O que fazer nesta semana
+**1.** Cole a redação das fases no seu próximo enunciado de grupo e preencha a pasta. Nomeie duas fases fechadas à IA e dê uma razão de uma frase para cada.
 
-**1.** Acrescente ao próximo enunciado de grupo uma declaração de uso de IA de meia página, escrita em conjunto, e dê nota ao raciocínio. Inclua uma linha para o que o grupo decidiu não fazer com IA.
+**2.** Acrescente a declaração de uso de IA de três perguntas, meia página, escrita em conjunto, com nota no raciocínio.
 
-**2.** Encontre a etapa da tarefa que pode ser cortada em peças independentes e remontada. Reordene para que uma etapa exija a equipe inteira ao mesmo tempo, e faça essa etapa produzir algo que você recolhe.
+**3.** Coloque a fase 3 no calendário como uma única reunião com uma entrega: alternativas rejeitadas, registradas no documento compartilhado.
 
-**3.** Acrescente um ponto de verificação individual à rubrica: uma breve explicação escrita de uma seção que o estudante não redigiu, ou uma defesa oral de dois minutos.
+**4.** Acrescente a linha de compreensão individual à rubrica, avaliada sobre uma seção que o estudante não redigiu.
 
-**4.** Nomeie no enunciado os segmentos sem IA e diga por que são sem IA, em uma frase para cada.
+**5.** Decida onde os prompts vão ficar e escreva isso no enunciado. Se a resposta for "onde cada estudante os guarda", você escolheu o prompting privado sem dizer.
 
-**5.** Decida onde os prompts vão ficar. Se a resposta for "onde cada estudante os guarda", você escolheu o prompting privado sem dizer.
+## Para onde ir a seguir
 
-## Para onde ir em seguida
-
-[[group-work|trabalho em grupo]] e [[collaborative-learning|aprendizagem colaborativa]] trazem a evidência de base sobre avaliação em grupo e sobre o que torna a colaboração produtiva. [[course-ai-policy]] cobre a redação no nível do curso que os estudantes de fato leem, [[redesign-assessment-ai-era]] cobre o redesenho da avaliação dentro do qual isso se insere, e [[academic-integrity|integridade acadêmica]] é onde o lado da má conduta é tratado.
+[[ai-help-hurt-collaborative-learning]] é a companheira de evidências: o que os estudos agregados mostram, por que a eficiência e a perda de interação compartilham um mecanismo, e quais prejuízos estão estabelecidos em vez de argumentados. [[group-work|Trabalho em grupo]] e a [[collaborative-learning|aprendizagem colaborativa]] trazem a pesquisa de base, [[course-ai-policy]] cobre a redação no nível do curso que os estudantes de fato leem, [[redesign-assessment-ai-era]] cobre o redesenho da avaliação dentro do qual isso se insere, e a [[academic-integrity|integridade acadêmica]] é onde o lado da má conduta é tratado.

@@ -1,15 +1,16 @@
 ---
 title: "効果的な教育 AI ソフトウェアを設計するためのベストプラクティスとコツは何か？"
 created: "2026-10-10T22:54:48-04:00"
-updated: "2026-11-07T20:33:50-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 type: faq
 connected_faqs: [developing-ai-tutor, designing-ai-into-learning, making-ai-better-at-supporting-learning]
+connected_podcasts: [friction-is-your-friend]
 weight: 64
 foundations: [learning-design]
 ethics: [accessibility, equity-in-ai-education, pedagogical-safety]
 technology: [edtech-platform]
 translation_of: faqs/designing-educational-ai-software
-source_updated: "2026-11-04T09:40:00-05:00"
+source_updated: "2026-11-20T07:39:42-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -33,7 +34,7 @@ ai_assist:
 
 **1.** システムが決めることと教員が決めることを書き出します。その境界がアーキテクチャになります。
 
-**2.** 単発のプロンプトを汎用の安全ルーブリックで測るのではなく、本物の[[curriculum-design|カリキュラム]]に対して複数ターンで領域を意識した相互作用を評価します。
+**2.** 単発のプロンプトを汎用の安全[[rubrics|ルーブリック]]で測るのではなく、本物の[[curriculum-design|カリキュラム]]に対して複数ターンで領域を意識した相互作用を評価します。
 
 **3.** 応答を承認された内容に接地し、検証する構成要素を会話する構成要素から分離します。
 

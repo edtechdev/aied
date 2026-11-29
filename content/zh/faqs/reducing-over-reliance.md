@@ -1,17 +1,19 @@
 ---
 title: "我怎样才能让学生不过度依赖人工智能？"
 created: "2026-09-22T19:50:28-04:00"
-updated: "2026-11-15T15:44:17-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 weight: 80
 type: faq
 foundations: [cognitive-offloading, reducing-ai-misuse]
+connected_podcasts: [design-dont-detect]
+connected_faqs: [study-with-ai, verify-ai-output, asynchronous-online-courses-ai, ai-disabled-neurodivergent-learners]
 pedagogy: [desirable-difficulties, help-seeking, metacognition, self-regulated-learning]
 methods: [mixed-methods-research]
 ethics: [trust-calibration]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers]
 level: [higher ed, secondary, k 12]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-27T18:15:00-05:00"
 translation_of: faqs/reducing-over-reliance
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
@@ -132,6 +134,16 @@ ai_assist:
 
 提示怎么措辞，不如它出现在哪里重要。单元开始前，问学生预期哪部分会难、为什么。进行中，问他们卡在哪一步、已经试过什么。项目结束时的反思大多只是记录发生了什么，所以改变很小。把预测和作业放在同一页上，事后的对照就不用再翻找归档。
 
+## 学生能学会识别它吗
+
+能，但有一个对规划很重要的前提。学生可以学会察觉工具正在替他们思考，但这项技能来自拿输出对照标准做判断的练习，而不是来自更多地使用工具。一个从未被告知好答案标准的学生，没有任何东西可以用来对照模型的答案。[[yu-verification-without-criteria-2026|Yu 等（2026）]]把这种结果称作没有标准的核查。
+
+他们对 65 项研究的综述发现，几乎每项研究里都有监控与评价，却没有一项研究教过学习者应当据以判断 AI 输出的标准。这些干预促发了停顿和解释，而在没有可供对照的标准时，这只能造出反思的样子。实践含义是：在第一次提问之前就把标准说出来，然后让学生把标准应用到输出上。
+
+训练方面的证据有希望，但只是间接的。[[ai-literacy-evidence|AI 素养干预]]放在学科任务内部、并且不止跑一次时，带来的增益更大，而那个五阶段连续体是基于实践的，并没有经过验证。[[suazo-cognitive-offloading-critical-autonomy-review-2026|Suazo 等（2026）]]发现，教学法与评价设计对结果的中介作用大于技术本身。这里没有一项研究检验过学生能否在几周之后把这种识别带入一项无辅助任务。把它当作一套可教的例行程序，配一个可测量的赌注：提问前写一句标准，输出后做一次核对，再加一次无辅助的对照，看差距是否缩小。
+
+这套例行程序面向学生的版本在 [[study-with-ai]] 里。
+
 ## 预期风险会聚集
 
 [[lodge-loble-cognitive-offloading-2026|Lodge 和 Loble（2026）]] 把风险定位在先备知识和自我调节上，并提出一个**元认知[[equity-in-ai-education|公平]]差距**：用好 AI 需要新手所缺乏的资源，于是最需要练习的学生，恰恰最可能把学习本身外包出去。他们报告说，80% 的澳大利亚学生已经在使用 AI，初中阶段的教师中有三分之二在使用（OECD 2025）。
@@ -176,7 +188,7 @@ ai_assist:
 
 **“较弱的学生不会干脆考砸那次无辅助核查吗？”** 有时会，而那个结果是一条信息，不是判决。一次无工具核查如果有大半个班不及格，说明是练习在撑着表现，而这正是你需要知道的事。把它当作证据来权衡，把它暴露出来的内容重教一遍，并在一个平行任务上给第二次机会。这里没有研究检验过“无辅助核查失败之后重教”能否把学习补回来，所以那一部分靠你的专业判断。
 
-**“我有些学生是把 AI 当作诚实的脚手架来用的。我该拦住他们吗？”** 不该。读了提示、自己试着走那一步、再核对结果的学生，做的正是工具撤走后仍然成立的复制型卸载。你要的是一个让这种用法继续可行、同时让执行性版本回报更低的任务，这取决于任务收什么、量规为什么付分。
+**“我有些学生是把 AI 当作诚实的脚手架来用的。我该拦住他们吗？”** 不该。读了提示、自己试着走那一步、再核对结果的学生，做的正是工具撤走后仍然成立的复制型卸载。你要的是一个让这种用法继续可行、同时让执行性版本回报更低的任务，这取决于任务收什么、[[rubrics|量规]]为什么付分。
 
 **“证据这么薄，那还改什么？”** 它在特定的地方薄，上面的局限已经点名。跨研究一致的是方向：位置安排、可见的核验、一项无辅助的测量。改一项作业并保留无辅助的结果，是个足够小、可以照此下注的赌注。
 
@@ -194,4 +206,4 @@ ai_assist:
 
 ## 接下来可以去哪里
 
-相邻的那个问题——AI 到底能不能带来学习——见 [[does-ai-help-students-learn]]。[[reduce-ai-cheating]] 处理诚信与检测的限度，[[redesign-assessment-ai-era]] 覆盖所假定的测评架构。背后的概念见 [[cognitive-offloading]]、[[metacognition]] 和 [[desirable-difficulties]]。
+相邻的那个问题——AI 到底能不能带来学习——见 [[does-ai-help-students-learn|使用人工智能真的能帮助我的学生学习吗？]]。[[reduce-ai-cheating|我怎样才能减少课程中的人工智能作弊？]] 处理诚信与检测的限度，[[redesign-assessment-ai-era|我该如何重新设计评价，使成绩仍然能够可靠地说明学生知道什么、能做什么？]] 覆盖所假定的测评架构。背后的概念见 [[cognitive-offloading|认知外包]]、[[metacognition|元认知]] 和 [[desirable-difficulties|可取的困难]]。

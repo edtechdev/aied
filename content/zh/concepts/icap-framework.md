@@ -27,7 +27,7 @@ connected_articles: [icap-cognitive-engagement-llm-agents, hingle-collaborative-
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **ICAP 框架**（Interactive–Constructive–Active–Passive，互动—建构—主动—被动） —— 由 Michelene Chi 发展的一种认知投入分类学，把学习者行为划分为四种知识变化模式，按认知投入从低到高排列：*被动*、*主动*、*建构*与*互动*。在[[ai-education|人工智能教育]]中，ICAP 既提供一个设计目标（构建引出建构性与互动性投入、而非被动消费的工具），也提供一个评估透镜（测量学习者与 AI 系统是否真的处于较高的模式）。（[[hingle-collaborative-ai-literacy-2025]]）（[[icap-cognitive-engagement-llm-agents]]）
+> **ICAP 框架**（Interactive–Constructive–Active–Passive，互动—建构—主动—被动） —— 由 Michelene Chi 发展的一种认知投入分类学，把学习者行为划分为四种知识变化模式，按认知投入从低到高排列：*被动*、*主动*、*建构*与*互动*。在[[ai-education|人工智能教育]]中，ICAP 既提供一个设计目标（构建引出建构性与互动性投入、而非被动消费的工具），也提供一个评估透镜（测量学习者与 AI 系统是否真的处于较高的模式）。（[[hingle-collaborative-ai-literacy-2025|Hingle and Johri (2025)]]）（[[icap-cognitive-engagement-llm-agents|Do (2026)]]）
 
 ## 值得思考的问题
 
@@ -55,11 +55,11 @@ ICAP 立足于一个假设：*学习者做什么*决定了他们学到多少、�
 
 ### AI 工具的设计目标
 
-ICAP 重构了 AI 教育的核心设计问题：一个*替学习者作答*的 AI 工具使他们停留在被动/主动模式，而一个*提示、提问并[[scaffolding|搭支架]]*的工具则能把学习者推向建构性与互动性投入。这使 ICAP 与[[constructivist]] [[pedagogy|教学法]]和[[active-learning]]研究一致。（[[multimodal-learning-genai]]）（[[hingle-collaborative-ai-literacy-2025]]）
+ICAP 重构了 AI 教育的核心设计问题：一个*替学习者作答*的 AI 工具使他们停留在被动/主动模式，而一个*提示、提问并[[scaffolding|搭支架]]*的工具则能把学习者推向建构性与互动性投入。这使 ICAP 与[[constructivist|建构主义]] [[pedagogy|教学法]]和[[active-learning|主动学习]]研究一致。（[[multimodal-learning-genai|Varga-Atkins (2026)]]）（[[hingle-collaborative-ai-literacy-2025|Hingle and Johri (2025)]]）
 
 ### AI 代理的评估透镜
 
-ICAP 同时充当一个测量框架。在一项研究中，研究者把 ICAP 扩展为 7 点量表，以刻画协作对话中的认知投入，随后把训练有素的人工标注者与基于 [[llm|LLM]] 的标注（上下文学习、零样本[[prompt-engineering|提示]]与反思性代理）作比较。人类评分者间信度（kappa = 0.906–0.998）远超 LLM 标注（kappa = 0.541–0.609），凸显了 ICAP 在[[learning-analytics]]流水线的自动化投入测量中的作用——以及当前限度。（[[icap-cognitive-engagement-llm-agents]]）
+ICAP 同时充当一个测量框架。在一项研究中，研究者把 ICAP 扩展为 7 点量表，以刻画协作对话中的认知投入，随后把训练有素的人工标注者与基于 [[llm|LLM]] 的标注（上下文学习、零样本[[prompt-engineering|提示]]与反思性代理）作比较。人类评分者间信度（kappa = 0.906–0.998）远超 LLM 标注（kappa = 0.541–0.609），凸显了 ICAP 在[[learning-analytics|学习分析]]流水线的自动化投入测量中的作用——以及当前限度。（[[icap-cognitive-engagement-llm-agents|Do (2026)]]）
 
 ### 引导协作对话的促成
 
@@ -67,17 +67,17 @@ ICAP 同时充当一个测量框架。在一项研究中，研究者把 ICAP 扩
 
 ### ICAP 与学习分析设计
 
-ICAP 支撑着对浅层"投入"指标的批评：通过点击过滤器与仪表盘互动是*主动*而非*互动*的投入。有效的学习分析设计引出[[self-assessment|自我评估]]与双向对话，而非仅仅展示数据——这是直接从 Chi 的框架得出的推论。（[[interactive-learning-dashboards-engagement]]）
+ICAP 支撑着对浅层"投入"指标的批评：通过点击过滤器与仪表盘互动是*主动*而非*互动*的投入。有效的学习分析设计引出[[self-assessment|自我评估]]与双向对话，而非仅仅展示数据——这是直接从 Chi 的框架得出的推论。（[[interactive-learning-dashboards-engagement|Graf (2026)]]）
 
 ### 主动→建构的转变作为关键一步
 
-尽管 ICAP 描述的是一个层级，对学习最有后果的转变却是从*主动*到*建构*模式的跃迁（Chi & Boucher，2023）。主动投入（把知识应用到相似但非相同的情境）让学习者有所准备，但正是建构性投入——生成解释、摘要或新造物——使他们能够创造新知识。这是 AI 教育的要害：一个把学习者留在主动模式的工具（例如点击完成自适应练习）可能看起来高效，却从不把他们推入产出持久理解的建构性生成。刻意把主动→建构跃迁搭起支架来的协作性与读写聚焦干预，往往显示出最强的增益。（[[hingle-collaborative-ai-literacy-2025]]）
+尽管 ICAP 描述的是一个层级，对学习最有后果的转变却是从*主动*到*建构*模式的跃迁（Chi & Boucher，2023）。主动投入（把知识应用到相似但非相同的情境）让学习者有所准备，但正是建构性投入——生成解释、摘要或新造物——使他们能够创造新知识。这是 AI 教育的要害：一个把学习者留在主动模式的工具（例如点击完成自适应练习）可能看起来高效，却从不把他们推入产出持久理解的建构性生成。刻意把主动→建构跃迁搭起支架来的协作性与读写聚焦干预，往往显示出最强的增益。（[[hingle-collaborative-ai-literacy-2025|Hingle and Johri (2025)]]）
 
 这一主张中"最强增益"的部分是从框架作出的推断，而不是该综述实际运行的一项比较。其背后的九项研究综述（2015–2023）统计的是有多少干预*包含*了各模式（被动 9、主动 5、建构 7、互动 8），没有报告按模式的效应量，并指出没有一项纳入研究只依赖单一模式，因此其中没有任何东西把主动→建构的跃迁单独分离出来（[[hingle-collaborative-ai-literacy-2025|Hingle 等，2025]]）。排序是 Chi 的；该综述补充的是，实践者是在组合模式，而不是在选择其中一种。
 
 ### ICAP 作为 ITS 中的自适应支架信号
 
-ICAP 的模式可以被操作化为*目标状态*，一个[[intelligent-tutoring|自适应导师]]可据以基于演进中的[[student-modeling|学生模型]]来选择、为认知投入搭建支架。在一个逻辑 ITS 中，[[adaptive-scaffolding-cognitive-engagement-its|Dey Tithi 等]]在*主动*的"引导"解题示例模式与*建构*的"错解"示例模式之间动态选择。在 113 名学生上把贝叶斯知识追踪（BKT）与深度[[reinforcement-learning|强化学习]]（DRL）及非自适应基线作比较，两种自适应策略都改善了后测表现——但方式有别：BKT 给先前知识低的学生带来最大增益（帮助他们赶上），而 DRL 在先前知识高的学生中产生最高后测分数。这具体证明了：有效*个性化*智能导师的 ICAP 模式，取决于对学习者当前知识的建模——且没有任何单一模式或自适应方法适合每一位学习者。这直接把 ICAP 层级连接到[[adaptive-learning]]与[[knowledge-tracing]]设计。
+ICAP 的模式可以被操作化为*目标状态*，一个[[intelligent-tutoring|自适应导师]]可据以基于演进中的[[student-modeling|学生模型]]来选择、为认知投入搭建支架。在一个逻辑 ITS 中，[[adaptive-scaffolding-cognitive-engagement-its|Dey Tithi 等]]在*主动*的"引导"解题示例模式与*建构*的"错解"示例模式之间动态选择。在 113 名学生上把贝叶斯知识追踪（BKT）与深度[[reinforcement-learning|强化学习]]（DRL）及非自适应基线作比较，两种自适应策略都改善了后测表现——但方式有别：BKT 给先前知识低的学生带来最大增益（帮助他们赶上），而 DRL 在先前知识高的学生中产生最高后测分数。这具体证明了：有效*个性化*智能导师的 ICAP 模式，取决于对学习者当前知识的建模——且没有任何单一模式或自适应方法适合每一位学习者。这直接把 ICAP 层级连接到[[adaptive-learning|自适应学习]]与[[knowledge-tracing|知识追踪]]设计。
 
 ### ICAP 作为生成类人代理的认知状态模型
 
@@ -89,10 +89,10 @@ ICAP 对生成性、过程层面投入的强调，已被那些评估学生*如�
 
 ## 对设计与研究的启示
 
-1. **为较高的模式设计。** AI 工具应当提示学习者生成、解释与对话——建构性与互动性活动——而非交付被动内容或充当答案机器。（[[multimodal-learning-genai]]）
-2. **让学习者跨模式投入。** 有效的[[ai-literacy|AI 素养]]教学在多个 ICAP 水平上调动学习者——被动接触、主动操作、建构性生成与互动性对话——选择契合学习目标的那个模式。（[[hingle-collaborative-ai-literacy-2025]]）
-3. **诚实地测量投入。** ICAP 给研究者与设计师提供了一套共同词汇，以区分真正的认知投入与单纯的活动——这是对浅层[[student-engagement]]的矫正。（[[icap-cognitive-engagement-llm-agents]]）
-4. **留意人类与 LLM 标注之间的差距。** 如果自动化系统被用于给投入编码，其相对于训练有素的人类所存在的系统性不足必须被计入。（[[icap-cognitive-engagement-llm-agents]]）
+1. **为较高的模式设计。** AI 工具应当提示学习者生成、解释与对话——建构性与互动性活动——而非交付被动内容或充当答案机器。（[[multimodal-learning-genai|Varga-Atkins (2026)]]）
+2. **让学习者跨模式投入。** 有效的[[ai-literacy|AI 素养]]教学在多个 ICAP 水平上调动学习者——被动接触、主动操作、建构性生成与互动性对话——选择契合学习目标的那个模式。（[[hingle-collaborative-ai-literacy-2025|Hingle and Johri (2025)]]）
+3. **诚实地测量投入。** ICAP 给研究者与设计师提供了一套共同词汇，以区分真正的认知投入与单纯的活动——这是对浅层[[student-engagement|学生参与]]的矫正。（[[icap-cognitive-engagement-llm-agents|Do (2026)]]）
+4. **留意人类与 LLM 标注之间的差距。** 如果自动化系统被用于给投入编码，其相对于训练有素的人类所存在的系统性不足必须被计入。（[[icap-cognitive-engagement-llm-agents|Do (2026)]]）
 
 任务设计而不只是工具设计，决定了上限。在 40 门大学课程中编码的 829 条对话线程里，对话处于建构性或互动性水平时所产出的制品，在同伴对最终质量的评分上略高一些（[[zhuang-dialogue-to-task-cognitive-engagement-2026|Zhuang 等（2026）]]）。
 

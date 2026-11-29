@@ -21,6 +21,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [social-sciences-education, humanities-education, ai-literacy, assessment-validity, feedback, self-efficacy, student-ai-interaction]
 connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses]
+connected_resources: [integrating-generative-ai-in-psychology-courses]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -71,7 +72,7 @@ connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudi
 
 지식과 판단: [[mental-health-literacy-students-llms-2026|Richter와 동료들]]는 심리학 전공 학생 150명에게 정신건강 진술문 30개를 분류하게 하고, 각 80회 실행에 걸친 네 개의 LLM과 비교했습니다. [[reed-ai-literacy-ethical-judgment-scenarios-2026|Reed와 동료들]]는 학부생 531명을 대상으로 여섯 개의 비네트를 사용하여 [[ai-literacy|AI 리터러시]]가 응용 윤리 판단을 예측하는지 검증했습니다.
 
-성향: [[critical-genai-use-predictors|Hefter, Paaßen, Berthold]]은 [[self-report-measures|자기보고]]와 객관적 검사 모두로 측정한 지식이 비판적 GenAI 사용을 예측한다는 점을 발견했습니다. 인식론적 지향성과 지적 가치관이 나머지를 설명했습니다. [[hu-psychological-predictors-continued-chatgpt-use-2026|Hu]]는 지속 사용이 [[trust]]와 학업 [[self-efficacy|자기효능감]]에 의해 매개되며, [[anxiety-and-stress|AI 불안]]이 첫 번째 연결을 약화시킨다는 점을 발견했습니다. [[hawkins-feedback-literacy-ai-essay-writing|Hawkins와 동료들]]는 모의 AI 보조 쓰기 과제에서 피드백 리터러시가 에세이 성적의 유일한 유의미한 예측변인(β = 0.46)임을 발견했습니다.
+성향: [[critical-genai-use-predictors|Hefter, Paaßen, Berthold]]은 [[self-report-measures|자기보고]]와 객관적 검사 모두로 측정한 지식이 비판적 GenAI 사용을 예측한다는 점을 발견했습니다. 인식론적 지향성과 지적 가치관이 나머지를 설명했습니다. [[hu-psychological-predictors-continued-chatgpt-use-2026|Hu]]는 지속 사용이 [[trust|신뢰]]와 학업 [[self-efficacy|자기효능감]]에 의해 매개되며, [[anxiety-and-stress|AI 불안]]이 첫 번째 연결을 약화시킨다는 점을 발견했습니다. [[hawkins-feedback-literacy-ai-essay-writing|Hawkins와 동료들]]는 모의 AI 보조 쓰기 과제에서 피드백 리터러시가 에세이 성적의 유일한 유의미한 예측변인(β = 0.46)임을 발견했습니다.
 
 사용: [[burke-ai-proliferation-college-students-replication-2026|Burke와 동료들]]는 다섯 개 대학의 학부생 991명을 설문하여 대학생 사용률 81%를 확인했습니다. 가장 흔한 과제는 쓰기를 밀어낸 학습이었으며, AI 사용을 부정행위라고 부르는 학생 중 30.2%는 그래도 AI를 사용했습니다.
 
@@ -85,7 +86,7 @@ connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudi
 
 여기서 가장 자주 반복되는 틀은 개인 인지 계열입니다. [[self-regulated-learning|자기조절 학습]]과 [[metacognition|메타인지]], 자기효능감, 동기를 위한 [[self-determination-theory|자기결정이론]], 그리고 [[feedback|피드백]]은 그 [[feedback-literacy|리터러시]] 변형을 통해 등장합니다. 위 절의 연구들은 이 패턴의 전형입니다. 각 연구는 이 계열에서 구성개념 하나를 가져와 기제로 측정하고, 경로가 어느 방향으로 향하는지 보고합니다. Akkurt가 예외이자 더 흥미로운 쪽입니다. 수련생이 명제를 습득하는 대신 실무를 리허설하는 [[situated-learning|상황적]] 설계이기 때문입니다.
 
-두 가지 한계를 짚어 둘 가치가 있습니다. 이론은 보통 틀로 수입될 뿐 경쟁 이론과 겨루어 검증되는 일이 드문데, 이는 [[theory-development-aied|AI 교육의 이론 개발]]이 문서화한 약점입니다. 그리고 개인이라는 분석 단위는 논쟁적입니다. [[sociocultural-learning|사회문화적]] 설명과 [[activity-theory-aied|활동 이론]] 설명은 [[distributed-cognition|분산 인지]]와 함께 학습을 머릿속이 아니라 그 방 안에 위치시키며, 이는 챗봇이 하고 있는 일이 무엇인지를 바꿉니다. [[learning-theories|학습 이론]]은 지도를 담고 있고, [[cognitive-psychology]]은 이 연구들 대부분이 전제하는 작동 장치를 담고 있습니다.
+두 가지 한계를 짚어 둘 가치가 있습니다. 이론은 보통 틀로 수입될 뿐 경쟁 이론과 겨루어 검증되는 일이 드문데, 이는 [[theory-development-aied|AI 교육의 이론 개발]]이 문서화한 약점입니다. 그리고 개인이라는 분석 단위는 논쟁적입니다. [[sociocultural-learning|사회문화적]] 설명과 [[activity-theory-aied|활동 이론]] 설명은 [[distributed-cognition|분산 인지]]와 함께 학습을 머릿속이 아니라 그 방 안에 위치시키며, 이는 챗봇이 하고 있는 일이 무엇인지를 바꿉니다. [[learning-theories|학습 이론]]은 지도를 담고 있고, [[cognitive-psychology|인지 심리학]]은 이 연구들 대부분이 전제하는 작동 장치를 담고 있습니다.
 
 논문이 '스캐폴딩'이나 '비판적 사고'라고 말할 때, 어느 이론의 버전을 뜻하는지 물으십시오. 그 단어는 각 이론에서 서로 다른 일을 합니다.
 

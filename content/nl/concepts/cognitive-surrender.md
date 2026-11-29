@@ -27,11 +27,13 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [cognitive-offloading, ai-misuse-learning-harm, critical-thinking, agency, metacognition, self-regulated-learning, ai-literacy, trust-calibration, human-in-the-loop-ai, ai-sycophancy, reducing-ai-misuse, theory-development-aied, generative-ai]
 connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-study-time-math, young-people-learning-generative-ai-rapid-review-2026, du-yuan-epistemic-dependence-2026, ai-advice-suppresses-ikt-suspension-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, genai-thoughtless-use-self-directed-learning-2026, stamatoulis-genai-use-patterns-2026, cognitive-washout-ai-skill-decay-2026, ai-overreliance-complex-adaptive-system-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, family-school-autonomy-support-genai-2026, braun-cognitive-dormancy-ai-affordances-2026, jelson-students-chatgpt-essay-writing-2026]
+connected_videos: [cognitive-offloading-vs-surrender]
+connected_podcasts: [cognitive-offloading-and-surrender]
 ---
 
 *Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker.*
 
-> **Cognitieve overgave** - de uitvoer van een AI-systeem overnemen zonder het redeneren te doen waarmee u die zou kunnen beoordelen. Waar [[cognitive-offloading]] vraagt *hoeveel* mentaal werk een leerling delegeert en of die delegatie gekalibreerd is, vraagt overgave of de leerling überhaupt de evaluerende rol behoudt: het antwoord komt binnen, wordt geaccepteerd en wordt de eigen positie van de persoon zonder de controle die het [[critical-thinking|oordeel]] zou hebben gevormd. De term komt uit de Tri-System Theory van [[shaw-nave-cognitive-surrender-2026|Shaw en Nave (2026)]], die haar positioneert als een aparte fout, verschillend van zowel offloading als [[ai-misuse-learning-harm|overmatige afhankelijkheid]].
+> **Cognitieve overgave** - de uitvoer van een AI-systeem overnemen zonder het redeneren te doen waarmee u die zou kunnen beoordelen. Waar [[cognitive-offloading|cognitieve offloading]] vraagt *hoeveel* mentaal werk een leerling delegeert en of die delegatie gekalibreerd is, vraagt overgave of de leerling überhaupt de evaluerende rol behoudt: het antwoord komt binnen, wordt geaccepteerd en wordt de eigen positie van de persoon zonder de controle die het [[critical-thinking|oordeel]] zou hebben gevormd. De term komt uit de Tri-System Theory van [[shaw-nave-cognitive-surrender-2026|Shaw en Nave (2026)]], die haar positioneert als een aparte fout, verschillend van zowel offloading als [[ai-misuse-learning-harm|overmatige afhankelijkheid]].
 
 ## Vragen om over na te denken
 
@@ -44,7 +46,7 @@ connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-s
 
 ## Introductie
 
-Overgave is de houding achter de meest voorkomende fout in AI-ondersteunde studie: niet de tool te veel gebruiken, maar haar op haar woord geloven. De pagina over [[cognitive-offloading]] bevat het oudere construct en het bijbehorende bewijs, en [[ai-misuse-learning-harm|misbruik van AI]] bevat de schade-inventaris. Deze pagina bestaat omdat een aparte cluster van werk nu iets benoemt en meet wat die twee niet helemaal vangen.
+Overgave is de houding achter de meest voorkomende fout in AI-ondersteunde studie: niet de tool te veel gebruiken, maar haar op haar woord geloven. De pagina over [[cognitive-offloading|cognitieve offloading]] bevat het oudere construct en het bijbehorende bewijs, en [[ai-misuse-learning-harm|misbruik van AI]] bevat de schade-inventaris. Deze pagina bestaat omdat een aparte cluster van werk nu iets benoemt en meet wat die twee niet helemaal vangen.
 
 Drie dingen onderscheiden overgave. Het gaat om *oordeel*, niet om inspanning: een student kan veel tijd besteden aan [[prompt-engineering|prompten]], herformatteren en verfijnen van output zonder ook maar één keer de eigen maatstaf in te zetten voor de vraag of die output ergens goed voor is. Ze is vaak *onzichtbaar voor de leerling*: de signalen die normaal bij inspanning horen (aarzeling, onzekerheid, het gevoel het nog niet te weten) worden kortgesloten door vloeiende tekst. En ze wordt *niet betrouwbaar verholpen door oefening of prikkels alleen*, en daar wordt het bewijs scherp.
 
@@ -54,7 +56,7 @@ Geen van de drie is dezelfde fout als [[deskilling|vaardigheidsverlies]], dat vr
 
 | Construct | Kernvraag | Typisch schademechanisme | Waar het wordt gemeten |
 | --- | --- | --- | --- |
-| [[cognitive-offloading]] | Hoeveel mentaal werk wordt gedelegeerd, en is dat gekalibreerd? | Verplaatste oefening: de leerling slaat de [[desirable-difficulties|nuttige wrijving]] over die een vaardigheid opbouwt | Reactietijd en nauwkeurigheid met en zonder tool; panels met reactietijden |
+| [[cognitive-offloading|cognitieve offloading]] | Hoeveel mentaal werk wordt gedelegeerd, en is dat gekalibreerd? | Verplaatste oefening: de leerling slaat de [[desirable-difficulties|nuttige wrijving]] over die een vaardigheid opbouwt | Reactietijd en nauwkeurigheid met en zonder tool; panels met reactietijden |
 | [[ai-misuse-learning-harm|Overmatige afhankelijkheid]] | Is de delegatie chronisch en ongekalibreerd in plaats van strategisch? | Uitholling van vaardigheden, verlies van motivatie en zelfeffectiviteit, geletterdheidsschuld | Zelfrapportageschalen, logdata, prestatie op transfertaken zonder hulp |
 | Cognitieve overgave | Is het eigen [[evaluative-judgment|evaluerend oordeel]] van de leerling betrokken voordat het antwoord wordt geaccepteerd? | Ongecontroleerde acceptatie van foute output, opgeblazen vertrouwen, verlies van auteurschap | Trials waarin AI-advies juist versus fout is; override- en verificatiegedrag |
 

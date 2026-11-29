@@ -1,9 +1,10 @@
 ---
 title: "AI 탐지기를 사용해야 할까요?"
 created: "2026-09-17T09:21:00-04:00"
-updated: "2026-11-15T15:45:28-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, course-ai-policy, reduce-ai-cheating, addressing-common-misconceptions-ai-education]
+connected_podcasts: [design-dont-detect]
 weight: 85
 foundations: [academic-integrity]
 assessment: [ai-detection, assessment-validity]
@@ -11,7 +12,7 @@ ethics: [equity-in-ai-education, trust, privacy, ai-use-disclosure]
 level: [higher ed]
 institutions: [educational-policy-ai, governance]
 translation_of: faqs/should-we-use-ai-detectors
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:49:27-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -109,7 +110,7 @@ Grand Canyon University는 "이 학생이 AI를 사용했습니까?"에서 "이 
 
 ## 도구가 끼어들 수 없는 단계를 과제에 하나 넣으십시오
 
-비동기 [[oral-assessment|구술 평가]]는 제때 제시되는 프롬프트와, 내장된 루브릭에 대조해 채점되는 짧고 시간 제한이 있는 녹음 응답으로 구성되며, 한 연구에서는 대면 다지선다형 시험과 비슷한 성과를 냈고 다른 연구에서는 유의하게 더 나은 성과를 냈으며, 학생들은 더 능동적인 준비와 더 높은 지각된 전문적 관련성을 보고했습니다. [[administrator|행정가]]에게 중요한 속성은 이것이 감독 없이도 확장된다는 점입니다([[asynchronous-oral-assessment-2026|Pentland 등, 2026]]).
+비동기 [[oral-assessment|구술 평가]]는 제때 제시되는 프롬프트와, 내장된 [[rubrics|루브릭]]에 대조해 채점되는 짧고 시간 제한이 있는 녹음 응답으로 구성되며, 한 연구에서는 대면 다지선다형 시험과 비슷한 성과를 냈고 다른 연구에서는 유의하게 더 나은 성과를 냈으며, 학생들은 더 능동적인 준비와 더 높은 지각된 전문적 관련성을 보고했습니다. [[administrator|행정가]]에게 중요한 속성은 이것이 감독 없이도 확장된다는 점입니다([[asynchronous-oral-assessment-2026|Pentland 등, 2026]]).
 
 과제를 재설계하는 것이 검증을 강화하는 것보다 더 많은 일을 합니다. 학부 경제학 학생들을 대상으로 한 사례 연구는 약 3분의 1만이 AI 사용을 보고했고 공개는 그보다도 드물었으며, 비공개를 부정직이라기보다 모호한 정책 아래에서의 합리적 신중함으로 읽었습니다. 같은 학생들은 해결책으로 현실적이고 데이터에 기반한 과제를 선호했습니다([[kirsanov-beyond-detection-ai-online-assessments-2026|Kirsanov 등, 2026]]). AI 사용을 기대하고, 선언하게 하고, 면밀히 살피는 것이 단속하는 것보다 낫습니다. [[authentic-assessment|진정성]]은 강제되는 것이 아니라 설계되어야 하기 때문입니다([[beyond-detection-authentic-assessment-ai-2025|Kickbusch 등, 2025]]).
 
@@ -189,4 +190,4 @@ AI로 개요를 잡고 모든 문단을 직접 쓴 학생. AI가 그 작업에 �
 
 ## 다음으로 갈 곳
 
-설계 측의 동반 문서는 [[reduce-ai-cheating|내 강좌에서 AI 부정행위를 줄이려면 어떻게 해야 합니까?]]이고, [[redesign-assessment-ai-era]]는 평가 논증을 더 밀고 나갑니다. [[course-ai-policy]]는 강좌 정책의 문구와 전달 방식을, [[ai-literacy|AI 리터러시]]는 작업 자체를 잃지 않고 이 도구들과 일하는 데 학생들에게 필요한 것을 다룹니다. 논증 뒤에 있는 개념 페이지는 [[academic-integrity|학문적 진실성]], [[equity-in-ai-education|형평성]], [[legal-issues-and-risks|법적 문제와 위험]]이며, 위에서 다룬 탐지 관련 조항은 [[educational-policy-ai|교육 AI 정책]]의 제도적 층위입니다.
+설계 측의 동반 문서는 [[reduce-ai-cheating|내 강좌에서 AI 부정행위를 줄이려면 어떻게 해야 합니까?]]이고, [[redesign-assessment-ai-era|평가를 어떻게 재설계하면 성적이 학생이 알고 있거나 할 수 있는 것에 대해 여전히 방어 가능한 무언가를 말해 줄 수 있습니까?]]는 평가 논증을 더 밀고 나갑니다. [[course-ai-policy|강좌 AI 정책을 어떻게 작성하고 학생들에게 어떻게 전달합니까?]]는 강좌 정책의 문구와 전달 방식을, [[ai-literacy|AI 리터러시]]는 작업 자체를 잃지 않고 이 도구들과 일하는 데 학생들에게 필요한 것을 다룹니다. 논증 뒤에 있는 개념 페이지는 [[academic-integrity|학문적 진실성]], [[equity-in-ai-education|형평성]], [[legal-issues-and-risks|법적 문제와 위험]]이며, 위에서 다룬 탐지 관련 조항은 [[educational-policy-ai|교육 AI 정책]]의 제도적 층위입니다.

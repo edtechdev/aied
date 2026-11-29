@@ -23,7 +23,7 @@ ai_assist:
 
 Pravdepodobne držíte úlohu, ktorá roky fungovala a teraz vracia práce, ktoré nedokážete obhájiť. Známka hovorí A; artefakt môže byť väčšinou dielom nástroja. Alebo študent napáda nízku známku z dôvodov, ktoré nedokážete overiť, alebo váš program prepisuje pravidlá hodnotenia a pýta sa vás, čo sa má vo vašom kurze zmeniť do budúceho semestra.
 
-Krátka odpoveď: rozhodnite, **čoho** má byť známka dôkazom, a zaradte do úlohy aspoň jeden krok, ktorý študent absolvuje bez nástroja, a nastavte rubriku tak, aby platila za uvažovanie, a nie len za produkt. Prestavba, ktorá vynechá druhý a tretí krok, mení to, ako práca vzniká, bez toho, aby zmenila to, čo známka dokáže podporiť.
+Krátka odpoveď: rozhodnite, **čoho** má byť známka dôkazom, a zaradte do úlohy aspoň jeden krok, ktorý študent absolvuje bez nástroja, a nastavte [[rubrics|rubriku]] tak, aby platila za uvažovanie, a nie len za produkt. Prestavba, ktorá vynechá druhý a tretí krok, mení to, ako práca vzniká, bez toho, aby zmenila to, čo známka dokáže podporiť.
 
 ## Krátka verzia
 
@@ -39,7 +39,7 @@ Krátka odpoveď: rozhodnite, **čoho** má byť známka dôkazom, a zaradte do 
 
 ## Rozhodnite, čoho je známka dôkazom
 
-Začnite tým, že výslovne uvediete, ktorú schopnosť má známka zastupovať. Hodnotíte to, čo študent dokáže samostatne, to, čo dokáže primerane s AI, jeho schopnosť AI posúdiť a viesť, alebo nejakú kombináciu? [[assessment-validity|Validita hodnotenia]] to berie ako problém validity: vypracovaný artefakt už nie je dostatočným dôkazom toho, že študent má schopnosť, ktorú artefakt zjavne preukazuje. Toto je hodnotiaca polovica toho istého argumentu; polovica o vynucovaní je v [[reduce-ai-cheating]] a všeobecný rámec validity prechádza cez [[evaluating-ai-interventions-methods]].
+Začnite tým, že výslovne uvediete, ktorú schopnosť má známka zastupovať. Hodnotíte to, čo študent dokáže samostatne, to, čo dokáže primerane s AI, jeho schopnosť AI posúdiť a viesť, alebo nejakú kombináciu? [[assessment-validity|Validita hodnotenia]] to berie ako problém validity: vypracovaný artefakt už nie je dostatočným dôkazom toho, že študent má schopnosť, ktorú artefakt zjavne preukazuje. Toto je hodnotiaca polovica toho istého argumentu; polovica o vynucovaní je v [[reduce-ai-cheating|ako môžem vo svojom predmete znížiť podvádzanie s AI?]] a všeobecný rámec validity prechádza cez [[evaluating-ai-interventions-methods|aké meradlá a výskumné metódy môže inštruktor použiť]].
 
 Odpoveď povedzte v sylabe, v zadaní úlohy a v rubrike. Študenti čítajú tri dokumenty a riadia sa tým najkonkrétnejším. „Použitie AI je povolené s uvedením“ nie je tvrdenie o tom, čo meriate, a nedáva študentovi spôsob, ako zistiť, či povolené použitie podkopáva to, čo hodnotíte.
 
@@ -61,7 +61,7 @@ Koncept [[authentic-assessment|autentického hodnotenia]] tiež zdôrazňuje rea
 
 ## Prejdite úlohu krok za krokom a stanovte hranicu tam
 
-Metóda na úrovni úlohy, ktorá to robí zvládnuteľným, je tá, ktorú dokumentuje [[mccorkle-aligned-genai-course-policy-2025|McCorkle]]: urobte inventár každého kroku, ktorý študent vykoná, pri každom sa spýtajte „čo konkrétne hodnotím?“ a odvodte hranicu pre AI z odpovede, čo je aj spôsob, akým sa očakávania za [[reduce-ai-cheating]] stávajú výslovnými a vynútiteľnými.
+Metóda na úrovni úlohy, ktorá to robí zvládnuteľným, je tá, ktorú dokumentuje [[mccorkle-aligned-genai-course-policy-2025|McCorkle]]: urobte inventár každého kroku, ktorý študent vykoná, pri každom sa spýtajte „čo konkrétne hodnotím?“ a odvodte hranicu pre AI z odpovede, čo je aj spôsob, akým sa očakávania za [[reduce-ai-cheating|ako môžem vo svojom predmete znížiť podvádzanie s AI?]] stávajú výslovnými a vynútiteľnými.
 
 Prejdite to raz na svojej najspornejšej úlohe a výstup zapíšte do zadania úlohy. Typický výsledok sa delí čisto: rané kroky vyhľadávania a písania konceptu sú miestom, kde žije konštrukt a kde nástroj spôsobuje škodu, kým formátovanie, kontrola odkazov a jazyková úprava sú kroky, v ktorých je používanie nástroja pre váš konštrukt neviditeľné a pravdepodobne by sa mali povoliť úplne. Paušálne povolenia aj paušálne zákazy zlyhávajú, pretože odpoveď sa skutočne líši krok od kroku.
 
@@ -93,7 +93,7 @@ V [[qualitative-research|kvalitatívnej]] štúdii 12 akademikov a 17 študentov
 
 **„Toto znevýhodňuje úzkostlivých študentov a [[inclusive-learning|študentov so zdravotným postihnutím]].“** Môže. Živé ústne zložky potrebujú úpravy podmienok naplánované vopred, výber formátu tam, kde to konštrukt dovoľuje, a pozornosť voči jazykovej odlišnosti a skresleniu hodnotiteľa. Overujte schopnosť, nie podmienky výkonu.
 
-**„Mali by sme si jednoducho kúpiť detektor.“** Výsledok o rozlišovacej schopnosti hovorí proti tomu, aby bol chrbtovou kosťou dizajnu: ak falošné pozitíva rastú rýchlejšie než skutočné, silnejšie monitorovanie robí zatajovanie relatívne atraktívnejším. Detekcia môže mať miesto v odpovedi, ktorá zároveň prestavuje úlohu, a [[should-we-use-ai-detectors]] pokrýva ten argument.
+**„Mali by sme si jednoducho kúpiť detektor.“** Výsledok o rozlišovacej schopnosti hovorí proti tomu, aby bol chrbtovou kosťou dizajnu: ak falošné pozitíva rastú rýchlejšie než skutočné, silnejšie monitorovanie robí zatajovanie relatívne atraktívnejším. Detekcia môže mať miesto v odpovedi, ktorá zároveň prestavuje úlohu, a [[should-we-use-ai-detectors|mali by sme používať detektory AI?]] pokrýva ten argument.
 
 **„Študenti budú AI používať tak či tak.“** Budú, a dizajnová otázka je, ktorú odpoveď vaša úloha robí najľahšou. Ak vykázanie študenta nič nestojí a rubrika platí za postup, väčšina ho prijme; ak vykázanie vyvoláva podozrenie, zatajenie sa stáva racionálnou voľbou.
 
@@ -111,4 +111,4 @@ V [[qualitative-research|kvalitatívnej]] štúdii 12 akademikov a 17 študentov
 
 ## Kam ďalej
 
-Argument validity za celou touto stránkou je v [[assessment-validity]]; sprievodná stránka o vynucovaní je [[reduce-ai-cheating]], s [[course-ai-policy]] vedľa nej. [[writing-instruction-ai-best-practices]] pokrýva formulácie, ktorými sa študenti skutočne riadia, a [[evaluating-ai-interventions-methods]] pokrýva, či nástroj, okolo ktorého navrhujete, vôbec funguje.
+Argument validity za celou touto stránkou je v [[assessment-validity]]; sprievodná stránka o vynucovaní je [[reduce-ai-cheating|ako môžem vo svojom predmete znížiť podvádzanie s AI?]], s [[course-ai-policy|ako napísať politiku používania AI v predmete a komunikovať ju študentom?]] vedľa nej. [[writing-instruction-ai-best-practices|Aké sú osvedčené postupy pre výučbu písania v kontexte AI?]] pokrýva formulácie, ktorými sa študenti skutočne riadia, a [[evaluating-ai-interventions-methods|aké meradlá a výskumné metódy môže inštruktor použiť]] pokrýva, či nástroj, okolo ktorého navrhujete, vôbec funguje.

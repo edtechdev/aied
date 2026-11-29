@@ -112,7 +112,7 @@ Les scores de risque peuvent être exacts tout en étant non étayés : [[at-ris
 
 Un modèle de l'apprenant qui ne fait que prédire le risque ne suffit pas à l'aide à la décision : le couplage d'un modèle de risque calibré avec un recours par programmation en nombres entiers sur des actions discrètes — validé au regard de contraintes de calendrier, de budget, d'immuabilité et de disponibilité — a produit des plans d'intervention compacts là où l'optimisation seule acceptait des plans inexécutables ([[sc2r-counterfactual-recourse-educational-2026|Le, Abel & Laforge (2026)]]).
 
-Un estimateur en boîte noire peut aussi être distillé en un petit modèle auto-explicatif : un pipeline en deux étapes transforme un estimateur ajusté et son interprétation a posteriori en un « mentoré » de 2 milliards de paramètres qui renvoie une estimation accompagnée d'une narration, audité pour sa fidélité plutôt que pour sa fluidité ([[distilling-self-explaining-lm-learning-analytics-2026]]).
+Un estimateur en boîte noire peut aussi être distillé en un petit modèle auto-explicatif : un pipeline en deux étapes transforme un estimateur ajusté et son interprétation a posteriori en un « mentoré » de 2 milliards de paramètres qui renvoie une estimation accompagnée d'une narration, audité pour sa fidélité plutôt que pour sa fluidité ([[distilling-self-explaining-lm-learning-analytics-2026|Pan, 2026]]).
 
 ## Connexions avec d'autres concepts
 

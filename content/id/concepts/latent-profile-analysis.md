@@ -57,7 +57,7 @@ Tiga penggunaan berulang.
 - **Memulihkan subkelompok yang disembunyikan agregat.** Acquah dan rekan mempertahankan lima profil kesadaran etis dari Sangat Tinggi Menyeluruh (26.1 persen) hingga Kesadaran Etis Rendah (4.5 persen, kebajikan 2.06), sebaran yang membentang dari sedikit di atas seperempat sampel hingga di bawah sepersepuluh. Chen dan rekan menemukan bahwa Skeptis yang Menolak melaporkan kemudahan penggunaan yang dirasakan tinggi tetapi niat perilaku yang sangat rendah — demonstrasi paling jelas dalam korpus bahwa paradoks kemudahan-penggunaan/niat tidak terlihat oleh model tingkat rerata.
 - **Memprofilkan kalibrasi alih-alih level.** Studi literasi AI guru menerapkan LPA pada kesesuaian antara [[self-report-measures|laporan diri]] dan ukuran objektif, menghasilkan enam profil: estimasi berlebih, estimasi kurang, keselarasan, dan kelompok rendah/rendah yang terkonsentrasi pada guru tanpa pengalaman [[ai-literacy|literasi AI]] sebelumnya. Di sini profil menggambarkan pola lintas instrumen, bukan pita skor.
 
-Profil kemudian berfungsi sebagai variabel independen: disiplin membentuk keanggotaan di antara calon guru (Cramér's V = 0.532, mahasiswa STEM terkonsentrasi di Perintis Teknologi), dan keanggotaan memprediksi [[self-efficacy]], kelelahan, dan [[anxiety-and-stress|kecemasan AI]] di kemudian hari di bagian lain korpus.
+Profil kemudian berfungsi sebagai variabel independen: disiplin membentuk keanggotaan di antara calon guru (Cramér's V = 0.532, mahasiswa STEM terkonsentrasi di Perintis Teknologi), dan keanggotaan memprediksi [[self-efficacy|efikasi diri]], kelelahan, dan [[anxiety-and-stress|kecemasan AI]] di kemudian hari di bagian lain korpus.
 
 ## Memilih jumlah profil
 

@@ -4,6 +4,7 @@ created: "2026-10-12T19:10:00-04:00"
 updated: "2026-11-23T14:30:00-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, course-ai-policy, reduce-ai-cheating, addressing-common-misconceptions-ai-education]
+connected_podcasts: [design-dont-detect]
 weight: 85
 foundations: [academic-integrity]
 assessment: [ai-detection, assessment-validity]
@@ -193,4 +194,4 @@ ai_assist:
 
 ## לאן ממשיכים מכאן
 
-המקבילה בצד העיצוב היא [[reduce-ai-cheating|כיצד אוכל לצמצם רמייה בבינה מלאכותית בקורס שלי?]], ו[[redesign-assessment-ai-era]] ממשיך את טיעון ההערכה הלאה. [[course-ai-policy]] מכסה כיצד לנסח מדיניות קורס ולתקשר אותה, ו[[ai-literacy|אוריינות AI]] מכסה מה סטודנטים צריכים לדעת כדי לעבוד עם הכלים האלה בלי לאבד את העבודה עצמה. עמודי המושג שמאחורי הטיעון הם [[academic-integrity|יושרה אקדמית]], [[equity-in-ai-education|שוויון]] ו[[legal-issues-and-risks|סוגיות משפטיות וסיכונים]]; הסעיפים הספציפיים לזיהוי שלמעלה הם השכבה המוסדית של [[educational-policy-ai|מדיניות בינה מלאכותית בחינוך]].
+המקבילה בצד העיצוב היא [[reduce-ai-cheating|כיצד אוכל לצמצם רמייה בבינה מלאכותית בקורס שלי?]], ו[[redesign-assessment-ai-era|כיצד אתכנן מחדש הערכה כך שציון עדיין יגיד לי משהו הגני על מה שהסטודנט יודע או יכול לעשות?]] ממשיך את טיעון ההערכה הלאה. [[course-ai-policy|כיצד אכתוב מדיניות AI לקורס ואתקשר אותה לסטודנטים?]] מכסה כיצד לנסח מדיניות קורס ולתקשר אותה, ו[[ai-literacy|אוריינות AI]] מכסה מה סטודנטים צריכים לדעת כדי לעבוד עם הכלים האלה בלי לאבד את העבודה עצמה. עמודי המושג שמאחורי הטיעון הם [[academic-integrity|יושרה אקדמית]], [[equity-in-ai-education|שוויון]] ו[[legal-issues-and-risks|סוגיות משפטיות וסיכונים]]; הסעיפים הספציפיים לזיהוי שלמעלה הם השכבה המוסדית של [[educational-policy-ai|מדיניות בינה מלאכותית בחינוך]].

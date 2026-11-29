@@ -41,7 +41,7 @@ connected_concepts: [teacher-ai-competency, generative-ai, vibe-coding, ai-liter
 
 ## 누구를 위한 것인가
 
-[[generative-ai|생성형 AI]]로 작은 도구를 만들어 신뢰할 만한 호스팅 장소가 필요한 K–12 교사가 주된 사용자입니다. 이 플랫폼은 개발자가 아니라 [[vibe-coding]]을 위해 설계되었습니다. 교수 설계자와 교사 교육자는 컬렉션을 예시로, 그리고 [[teacher-ai-competency|교사의 AI 역량]]을 기르는 부담 낮은 방법으로 활용할 수 있습니다.
+[[generative-ai|생성형 AI]]로 작은 도구를 만들어 신뢰할 만한 호스팅 장소가 필요한 K–12 교사가 주된 사용자입니다. 이 플랫폼은 개발자가 아니라 [[vibe-coding|바이브 코딩]]을 위해 설계되었습니다. 교수 설계자와 교사 교육자는 컬렉션을 예시로, 그리고 [[teacher-ai-competency|교사의 AI 역량]]을 기르는 부담 낮은 방법으로 활용할 수 있습니다.
 
 ## 참고 사항
 

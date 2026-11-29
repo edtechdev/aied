@@ -2,14 +2,16 @@
 title: "Hur kan jag minska AI-fusk i min kurs?"
 created: "2026-08-25T09:20:00-04:00"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education, top-10-findings-ai-education-instructors]
+connected_videos: [ai-misuse-to-collaboration]
+connected_podcasts: [design-dont-detect]
 weight: 88
 audience: [instructors, assessment designers]
 foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
 assessment: [assessment]
-updated: "2026-11-15T16:03:31-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 type: faq
 translation_of: faqs/reduce-ai-cheating
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:49:27-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
@@ -56,7 +58,6 @@ Börja med en etikett. [[ai-assessment-scale-reform|AI Assessment Scale (AIAS)]]
 Ändra sedan artefakten. En [[meta-analysis-systematic-review|systematisk översikt]] av 72 studier om generativ AI i [[cs-education|datavetenskaplig utbildning]] bedömer omdesign som både genomförbar och mest hävstångseffektiv, och pekar ut ett drag: lägg till ett muntligt eller på annat sätt processynligt inslag i minst en bedömning med höga insatser per kurs. Den kallar det den enskilt mest effektiva interventionen i översikten. Detektering är det tunnaste område översikten täcker, med bara 3 studier, mot att 60 till 80 % av datavetenskapsstudenterna rapporterar generativ AI-användning i kursarbete, oftast utan uttryckligt lärartillstånd, och att 70 % av ett nationellt lärarurval uttryckligen ber om utbildning i AI-resistent bedömningsdesign ([[kumar-genai-computing-education-systematic-review-2026|Kumar m.fl.]]).
 
 En treårig datavetenskapskurs visar hur långt ett stöttat redovisningsflöde kan flytta beteende. [[shakil-scaffolding-genai-ethical-essay-2026|Shakil m.fl. (2026)]] krävde ett självständigt utkast med en checklista på fyra punkter, ett AI-steg för att förfina men inte skriva om, ett redovisningsformulär och en strukturerad reflektion, där ett saknat utkast eller formulär gav noll. Användningen steg från omkring två tredjedelar av studenterna under frivillig policy till 93 % under det stöttade året; 81 % och 84 % av AI-användarna uppgav att de förkastade eller modifierade förslag, bedömarna kodade 77–81 % av inlämningarna för kritiskt engagemang, och AI-användning förutsade inte uppsatskvalitet självständigt när tidigare skrivförmåga kontrollerades. Det här är en erfarenhetsrapport från en enda kurs, inte en kontrollerad studie, men den visar att integritetsarbetet flyttar från detektion till de villkor under vilka studenter redovisar och reviderar.
-
 
 Menyn, ungefär i ordning efter hur väl varje alternativ klarar en stor klass.
 
@@ -144,7 +145,7 @@ En kryssruta är en deklaration. En kryssruta registrerar att en student klickad
 
 ## Vad som kommer att slå tillbaka mot dig
 
-**”Jag har inte tid att göra om en kurs den här terminen.”** Gör inte om kursen. Gör om en uppgift: ett oassisterat steg, en rad i bedömningsmatrisen med poäng. Det är en tvåtimmarsförändring, och det är förändringen som översikten med 72 studier pekar ut.
+**”Jag har inte tid att göra om en kurs den här terminen.”** Gör inte om kursen. Gör om en uppgift: ett oassisterat steg, en rad i [[rubrics|bedömningsmatrisen]] med poäng. Det är en tvåtimmarsförändring, och det är förändringen som översikten med 72 studier pekar ut.
 
 **”Muntliga försvar är omöjliga med 300 studenter.”** Kör då inte 300 av dem. Vikta den slutna bokens del, kräv processartefakter och ta stickprov på muntliga kontroller av de inlämningar som ser inkonsekventa ut mot tidigare arbete. Trehundra studenter behöver inte 300 samtal för att kalkylen ska ändras.
 

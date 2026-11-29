@@ -51,7 +51,7 @@ Mpangilio huo si wa kudumu. Utafiti wa wanafunzi 560 wa chuo kikuu wa Indonesia 
 
 ## Wakati nia na tabia zinapotengana
 
-Mchango wenye manufaa zaidi wa nadharia kwa wataalamu wa mazoezi ni pengo la nia na tabia ambalo linalifanya lionekane. Wanafunzi wenye wasiwasi wa [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang]] bado walipanga kutumia AI, lakini waliripoti [[help-seeking]] kidogo, ukaguzi mdogo wa majibu na matumizi machache ya hakika. [[anxiety-and-stress|Wasiwasi]] uliacha nia ikiwa imezima na ukapunguza tabia, kinyume cha kile hadithi ya "wanafunzi wanasitasita" inavyotabiri.
+Mchango wenye manufaa zaidi wa nadharia kwa wataalamu wa mazoezi ni pengo la nia na tabia ambalo linalifanya lionekane. Wanafunzi wenye wasiwasi wa [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang]] bado walipanga kutumia AI, lakini waliripoti [[help-seeking|kutafuta msaada]] kidogo, ukaguzi mdogo wa majibu na matumizi machache ya hakika. [[anxiety-and-stress|Wasiwasi]] uliacha nia ikiwa imezima na ukapunguza tabia, kinyume cha kile hadithi ya "wanafunzi wanasitasita" inavyotabiri.
 
 Mgawanyo huo huo unaonekana katika utafiti wa utangazaji, ambapo tabia ndio yenye umuhimu wa kisiasa. [[gonsalves-student-non-compliance-ai-declarations-2025|Gonsalves na wenzake]] waligundua wanafunzi wengi wakishindwa kutangaza matumizi ya AI katika karatasi ya lazima, na wakaelezea kuacha kutaja hilo kama uamuzi wa kimkakati. [[liu-genai-truthful-declaration-tpb-deterrence-2026|Jaribio la kuzuia la Liu]] lilibainisha hoja: adhabu kubwa zaidi zilizotarajiwa kwa kuficha zilifuatana na mitazamo isiyo nzuri na kujiamini kidogo katika kutangaza, kinyume cha kile modeli ya kuzuia inatarajia.
 

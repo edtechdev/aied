@@ -47,4 +47,4 @@ La boîte à outils est un prototype de recherche, pas une intégration LMS ni u
 
 ## Concepts liés
 
-[[intelligent-tutoring]], [[llm]], [[agentic-ai]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]
+[[intelligent-tutoring|Tutorat intelligent]], [[llm|grands modèles de langue]], [[agentic-ai|IA agentique]], [[knowledge-tracing|traçage des connaissances]], [[assessment|évaluation]], [[explainable-ai|IA explicable]]

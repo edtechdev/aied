@@ -2,14 +2,16 @@
 title: "Làm thế nào để giảm gian lận AI trong khóa học của tôi?"
 created: "2026-08-25T09:20:00-04:00"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education, top-10-findings-ai-education-instructors]
+connected_videos: [ai-misuse-to-collaboration]
+connected_podcasts: [design-dont-detect]
 weight: 88
 audience: [instructors, assessment designers]
 foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
 assessment: [assessment]
-updated: "2026-11-15T16:02:54-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 translation_of: faqs/reduce-ai-cheating
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:49:27-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -41,11 +43,11 @@ Câu trả lời để nói với đồng nghiệp: thôi cố chứng minh ai �
 
 Bản tổng hợp [[academic-integrity|Liêm chính học thuật]] báo cáo những hạn chế đáng kể của việc phát hiện văn bản do AI tạo và lập luận rằng liêm chính trong thời đại AI sinh tạo ngày càng là một bài toán thiết kế đánh giá chứ không đơn thuần là một bài toán phát hiện. Hãy mang các con số vào cuộc họp nơi bạn biện hộ cho điều này trước một người đã mua bản quyền.
 
-Trong một nghiên cứu có kiểm soát trên 642 tóm tắt tiếng Anh đã công bố, hai công cụ phát hiện thương mại gắn cờ việc *biên tập* nhẹ bằng AI tuân thủ hướng dẫn ở mức 38-80%. Chúng gắn cờ những bản gốc 2023-25 chưa bị chỉnh sửa ở mức 9-15%, với các bài không thuộc [[stem-education|giáo dục STEM]] cao hơn hẳn STEM ở mức p<0.001. Sau khi bị “nhân hoá” bằng AI, chính những công cụ đó bắt được dưới 4% các bản viết lại được gắn nhãn AI ([[karr-ai-detection-humanization-2026]]). Hãy đọc ba con số đó theo thứ tự. Cách dùng được phép bị gắn cờ thường xuyên hơn cách dùng bị cấm, và cách dùng bị cấm thì gần như vô hình một khi ai đó đã cho nó qua một công cụ diễn đạt lại. Đó là thế bí catch-22 của liêm chính: công cụ phát hiện trừng phạt sự hỗ trợ trung thực trong khi lại tạo điều kiện cho việc lảng tránh có chủ đích.
+Trong một nghiên cứu có kiểm soát trên 642 tóm tắt tiếng Anh đã công bố, hai công cụ phát hiện thương mại gắn cờ việc *biên tập* nhẹ bằng AI tuân thủ hướng dẫn ở mức 38-80%. Chúng gắn cờ những bản gốc 2023-25 chưa bị chỉnh sửa ở mức 9-15%, với các bài không thuộc [[stem-education|giáo dục STEM]] cao hơn hẳn STEM ở mức p<0.001. Sau khi bị “nhân hoá” bằng AI, chính những công cụ đó bắt được dưới 4% các bản viết lại được gắn nhãn AI ([[karr-ai-detection-humanization-2026|Karr, 2026]]). Hãy đọc ba con số đó theo thứ tự. Cách dùng được phép bị gắn cờ thường xuyên hơn cách dùng bị cấm, và cách dùng bị cấm thì gần như vô hình một khi ai đó đã cho nó qua một công cụ diễn đạt lại. Đó là thế bí catch-22 của liêm chính: công cụ phát hiện trừng phạt sự hỗ trợ trung thực trong khi lại tạo điều kiện cho việc lảng tránh có chủ đích.
 
-Bằng chứng thực địa cũng đi theo hướng đó. Trong một nghiên cứu kín, 94% các bài nộp hoàn toàn do AI tạo được đưa vào các kỳ thi trực tuyến đang diễn ra trên năm mô-đun tâm lý học đã không bị phát hiện, và bài làm của AI trung bình đạt điểm cao hơn sinh viên thật ([[teichmann-detecting-undetectable-misconduct-2026]]). Đại học Vanderbilt đã tắt công cụ phát hiện có bản quyền của mình sau khi không kiểm chứng được mức dương tính giả 1% mà nhà cung cấp quảng cáo, một mức mà sẽ ngụ ý khoảng 750 sinh viên bị gán nhãn sai trong số 75,000 bài nộp hằng năm.
+Bằng chứng thực địa cũng đi theo hướng đó. Trong một nghiên cứu kín, 94% các bài nộp hoàn toàn do AI tạo được đưa vào các kỳ thi trực tuyến đang diễn ra trên năm mô-đun tâm lý học đã không bị phát hiện, và bài làm của AI trung bình đạt điểm cao hơn sinh viên thật ([[teichmann-detecting-undetectable-misconduct-2026|Teichmann, 2026]]). Đại học Vanderbilt đã tắt công cụ phát hiện có bản quyền của mình sau khi không kiểm chứng được mức dương tính giả 1% mà nhà cung cấp quảng cáo, một mức mà sẽ ngụ ý khoảng 750 sinh viên bị gán nhãn sai trong số 75,000 bài nộp hằng năm.
 
-Không điều nào trong đó chứng minh rằng phát hiện không bao giờ hiệu quả. Nó xác lập hồ sơ sai số mà bạn phải sống chung. Một sinh viên bị gắn cờ là một con người có quyền khiếu nại, và kết quả trên 642 tóm tắt nói rằng cờ rơi nặng nhất vào những sinh viên đã làm đúng điều được phép. Lập luận đầy đủ về việc tại sao điều này thay đổi thứ mà một điểm số có thể chứng minh nằm ở [[redesign-assessment-ai-era]].
+Không điều nào trong đó chứng minh rằng phát hiện không bao giờ hiệu quả. Nó xác lập hồ sơ sai số mà bạn phải sống chung. Một sinh viên bị gắn cờ là một con người có quyền khiếu nại, và kết quả trên 642 tóm tắt nói rằng cờ rơi nặng nhất vào những sinh viên đã làm đúng điều được phép. Lập luận đầy đủ về việc tại sao điều này thay đổi thứ mà một điểm số có thể chứng minh nằm ở [[redesign-assessment-ai-era|làm sao thiết kế lại đánh giá để điểm số vẫn cho tôi biết điều gì đó bảo vệ được về những gì sinh viên biết hoặc có thể làm?]].
 
 ## Thay đổi thứ mà bài tập làm cho dễ
 
@@ -53,16 +55,15 @@ Bản tổng hợp [[reducing-ai-misuse|Giảm việc lạm dụng AI]] xếp vi
 
 Hãy bắt đầu bằng một nhãn. [[ai-assessment-scale-reform|Thang Đánh giá AI (AIAS)]] gán cho mỗi bài tập một mức sử dụng AI, từ “không dùng AI” qua “AI chỉ để động não” và “AI hỗ trợ kèm ghi nguồn” đến “dùng AI hoàn toàn”, để kỳ vọng được nêu rõ và có thể thực thi thay vì phải suy ra.
 
-Rồi thay đổi sản phẩm. Một [[meta-analysis-systematic-review|tổng quan hệ thống]] 72 nghiên cứu về AI sinh tạo trong [[cs-education|giáo dục máy tính]] đánh giá việc thiết kế lại vừa khả thi vừa có đòn bẩy cao nhất, và chỉ ra một động thái: thêm một yếu tố nói miệng hoặc yếu tố khác làm quá trình hiển thị vào ít nhất một bài đánh giá có trọng số cao trong mỗi khóa học. Nó gọi đó là can thiệp hiệu quả nhất trong toàn bộ tập tài liệu. Phát hiện là mảng mỏng nhất mà bài tổng quan đề cập, chỉ với 3 nghiên cứu, so với 60-80% sinh viên máy tính báo cáo dùng AI sinh tạo trong bài tập, thường không có sự cho phép rõ ràng của giảng viên, và 70% của một mẫu giảng viên toàn quốc yêu cầu rõ ràng việc tập huấn về thiết kế đánh giá chống AI ([[kumar-genai-computing-education-systematic-review-2026]]).
+Rồi thay đổi sản phẩm. Một [[meta-analysis-systematic-review|tổng quan hệ thống]] 72 nghiên cứu về AI sinh tạo trong [[cs-education|giáo dục máy tính]] đánh giá việc thiết kế lại vừa khả thi vừa có đòn bẩy cao nhất, và chỉ ra một động thái: thêm một yếu tố nói miệng hoặc yếu tố khác làm quá trình hiển thị vào ít nhất một bài đánh giá có trọng số cao trong mỗi khóa học. Nó gọi đó là can thiệp hiệu quả nhất trong toàn bộ tập tài liệu. Phát hiện là mảng mỏng nhất mà bài tổng quan đề cập, chỉ với 3 nghiên cứu, so với 60-80% sinh viên máy tính báo cáo dùng AI sinh tạo trong bài tập, thường không có sự cho phép rõ ràng của giảng viên, và 70% của một mẫu giảng viên toàn quốc yêu cầu rõ ràng việc tập huấn về thiết kế đánh giá chống AI ([[kumar-genai-computing-education-systematic-review-2026|Kumar, 2026]]).
 
 Một khóa học máy tính kéo dài ba năm cho thấy một quy trình khai báo có giàn giáo có thể thay đổi hành vi đến đâu. [[shakil-scaffolding-genai-ethical-essay-2026|Shakil và cộng sự (2026)]] yêu cầu một bản nháp độc lập kèm danh sách kiểm bốn mục, một bước dùng AI để tinh chỉnh chứ không viết lại, một mẫu khai báo, và một bài suy ngẫm có cấu trúc, với bản nháp hoặc mẫu khai báo thiếu sẽ bị điểm không. Tỷ lệ tuân thủ tăng từ khoảng hai phần ba sinh viên dưới chính sách tự nguyện lên 93% trong năm có giàn giáo; 81% và 84% người dùng AI báo cáo đã từ chối hoặc sửa lại các gợi ý, người chấm mã hóa 77–81% bài nộp cho thấy có tham gia phê phán, và việc dùng AI không dự đoán độc lập chất lượng bài luận sau khi đã kiểm soát năng lực viết trước đó. Đây là một báo cáo trải nghiệm của một khóa học, không phải một thử nghiệm có đối chứng, nhưng nó cho thấy công việc liêm chính đang chuyển từ phát hiện sang những điều kiện mà sinh viên khai báo và sửa bài.
 
-
 Thực đơn, đại khái theo thứ tự mỗi lựa chọn chịu được một lớp đông đến đâu.
 
-Không có hỗ trợ, tại lớp, đóng sách: thi có giám sát, bài kiểm tra ngắn, viết có giới hạn thời gian. Hãy cho những thứ này trọng số lớn hơn trước đây, vì bài tập về nhà là sản phẩm mà AI làm phình lên. [[oral-assessment|Thi vấn đáp]] và buổi bảo vệ bài làm hiệu quả vì cùng lý do, vì đối thoại theo thời gian thực rất khó thuê ngoài ([[fenton-oral-exams-ai-authentic-assessment-2025]]).
+Không có hỗ trợ, tại lớp, đóng sách: thi có giám sát, bài kiểm tra ngắn, viết có giới hạn thời gian. Hãy cho những thứ này trọng số lớn hơn trước đây, vì bài tập về nhà là sản phẩm mà AI làm phình lên. [[oral-assessment|Thi vấn đáp]] và buổi bảo vệ bài làm hiệu quả vì cùng lý do, vì đối thoại theo thời gian thực rất khó thuê ngoài ([[fenton-oral-exams-ai-authentic-assessment-2025|Fenton, 2025]]).
 
-Sản phẩm quá trình: bản nháp, dấu vết lập luận, ghi chú có chú thích kiểu “cho thấy cách bạn nghĩ”, nhật ký sửa đổi, để *quá trình* hiển thị thay vì chỉ có sản phẩm ([[authentic-products-authenticated-processes-2026]]). [[authentic-assessment|Các nhiệm vụ chân thực]] song hành với chúng: tình huống địa phương, tài liệu thực tập, dữ liệu của chính sinh viên, bất cứ thứ gì khó giao cho người khác ([[kirsanov-beyond-detection-ai-online-assessments-2026]]).
+Sản phẩm quá trình: bản nháp, dấu vết lập luận, ghi chú có chú thích kiểu “cho thấy cách bạn nghĩ”, nhật ký sửa đổi, để *quá trình* hiển thị thay vì chỉ có sản phẩm ([[authentic-products-authenticated-processes-2026|Tsiligkiris, 2026]]). [[authentic-assessment|Các nhiệm vụ chân thực]] song hành với chúng: tình huống địa phương, tài liệu thực tập, dữ liệu của chính sinh viên, bất cứ thứ gì khó giao cho người khác ([[kirsanov-beyond-detection-ai-online-assessments-2026|Kirsanov, 2026]]).
 
 Việc tạo biến thể nhiệm vụ theo từng sinh viên, trong đó mỗi sinh viên nhận một phiên bản khác nhau về bề mặt nhưng tương đương về cấu trúc, khiến việc sao chép trở nên vô dụng về mặt cấu trúc. Hãy coi sự bảo đảm đó là có điều kiện theo năng lực: [[varia-construct-equivalent-assessment-variant-generation-2026|VARIA]] phát hiện các mô hình sinh biên tiên tiến chỉ đạt 0.81-0.88 trên một điểm số liêm chính kết hợp, trong khi các mô hình không ở biên sụp xuống 0.50-0.55. Nếu các biến thể của bạn không tương đương, bạn đã mua sự bảo vệ chống chia sẻ bài kèm theo sự bất công giữa các sinh viên.
 
@@ -70,7 +71,7 @@ Việc tạo biến thể nhiệm vụ theo từng sinh viên, trong đó mỗi 
 
 Đây là phần giảng viên hay bỏ qua, và cũng là nơi bằng chứng nhân quả mạnh nhất.
 
-Trong một [[rct|thử nghiệm ngẫu nhiên có kiểm soát]] thực địa, một gia sư kiểu ChatGPT không có rào chắn làm tăng kết quả luyện tập có hỗ trợ thêm 48% và làm giảm điểm thi không có hỗ trợ 17%. Một phiên bản có rào chắn, gợi ý thay vì trả lời và được nạp thông tin về bài toán do [[teacher-role|giáo viên]] soạn, đã xoá bỏ hoàn toàn tác hại ([[generative-ai-guardrails-harm-learning]]). Ở quy mô lớn hơn, một nghiên cứu trên 26,811 học sinh phát hiện việc thuê ngoài bài tập về nhà làm tăng điểm bài tập về nhà 18% trong khi làm giảm điểm [[summative-assessment|kỳ thi đóng sách]] 20% trong vòng sáu tháng ([[stromberg-generative-ai-learning-penalty-secondary-2026]]).
+Trong một [[rct|thử nghiệm ngẫu nhiên có kiểm soát]] thực địa, một gia sư kiểu ChatGPT không có rào chắn làm tăng kết quả luyện tập có hỗ trợ thêm 48% và làm giảm điểm thi không có hỗ trợ 17%. Một phiên bản có rào chắn, gợi ý thay vì trả lời và được nạp thông tin về bài toán do [[teacher-role|giáo viên]] soạn, đã xoá bỏ hoàn toàn tác hại ([[generative-ai-guardrails-harm-learning|Bastani, 2025]]). Ở quy mô lớn hơn, một nghiên cứu trên 26,811 học sinh phát hiện việc thuê ngoài bài tập về nhà làm tăng điểm bài tập về nhà 18% trong khi làm giảm điểm [[summative-assessment|kỳ thi đóng sách]] 20% trong vòng sáu tháng ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg, 2026]]).
 
 Hãy để ý hình dạng của cả hai kết quả. Phần tăng và phần mất rơi vào những thước đo khác nhau, và chỉ một trong số đó là thứ bạn chứng nhận. Một thử nghiệm ngẫu nhiên đơn lẻ không thể cho bạn độ lớn của hiệu ứng trong khóa học của bạn. Nó cho bạn hướng, và cả hai nghiên cứu đều chỉ cùng một hướng.
 
@@ -112,9 +113,9 @@ Chuỗi mang những nguyên tắc đó đủ ngắn để in lên một phiếu
 
 ## Làm cho việc khai báo cụ thể và rẻ để điền
 
-Hãy thay ô đánh dấu chung chung “tôi đã dùng AI” bằng một khuôn khổ khai báo [[discipline-specific-aied|đặc thù theo ngành]], ánh xạ việc sử dụng vào các giai đoạn nhận thức, ví dụ lập kế hoạch cấu trúc so với tạo nội dung ([[genai-declaration-frameworks-higher-education]]). Một trang bìa hỏi những giai đoạn nào, công cụ nào, những prompt nào, và đầu ra được đánh giá ra sao làm được nhiều việc hơn một câu trả lời có hoặc không.
+Hãy thay ô đánh dấu chung chung “tôi đã dùng AI” bằng một khuôn khổ khai báo [[discipline-specific-aied|đặc thù theo ngành]], ánh xạ việc sử dụng vào các giai đoạn nhận thức, ví dụ lập kế hoạch cấu trúc so với tạo nội dung ([[genai-declaration-frameworks-higher-education|Micallef and Petrovska, 2026]]). Một trang bìa hỏi những giai đoạn nào, công cụ nào, những prompt nào, và đầu ra được đánh giá ra sao làm được nhiều việc hơn một câu trả lời có hoặc không.
 
-Hai điều kiện khiến nó trung thực. Việc khai báo phải an toàn, vì những chính sách mang tính trừng phạt hoặc mơ hồ chủ động đẩy sinh viên về phía che giấu ([[gonsalves-student-non-compliance-ai-declarations-2025]]), và sinh viên cân nhắc rủi ro khi nói với bạn so với rủi ro khi không nói ([[chang-should-i-tell-my-teacher-ai-disclosure-2026]]).
+Hai điều kiện khiến nó trung thực. Việc khai báo phải an toàn, vì những chính sách mang tính trừng phạt hoặc mơ hồ chủ động đẩy sinh viên về phía che giấu ([[gonsalves-student-non-compliance-ai-declarations-2025|Gonsalves, 2025]]), và sinh viên cân nhắc rủi ro khi nói với bạn so với rủi ro khi không nói ([[chang-should-i-tell-my-teacher-ai-disclosure-2026|Chang, 2026]]).
 
 Phép tính cũng phải nghiêng về phía nói ra. [[mohamed-temimi-assessment-imperfect-information-disclosure-2026|Mohamed và Temimi]] mô hình hoá việc này như một bài toán thông tin không hoàn hảo chứ không phải một bài toán đạo đức. Việc khai báo chỉ hấp dẫn chừng nào chi phí của sự trung thực còn thấp, và vì dương tính giả của một công cụ phát hiện cũng rơi vào sinh viên trung thực, giám sát mạnh hơn có thể làm cho việc che giấu trở nên hấp dẫn hơn một cách tương đối mỗi khi độ nhạy tăng thêm tạo ra nhiều dương tính giả mới hơn là dương tính thật mới. Hãy đọc một lần sử dụng đã khai báo như bối cảnh chứ không phải lời thú tội, và thiết kế cho sinh viên dễ bị cám dỗ che giấu nhất.
 
@@ -122,11 +123,11 @@ Phép tính cũng phải nghiêng về phía nói ra. [[mohamed-temimi-assessmen
 
 Bản tổng hợp Giảm việc lạm dụng AI xếp việc dạy [[ai-literacy|năng lực AI]] và [[prompt-engineering|kỹ năng viết prompt]] vào Bậc 2, dưới thay đổi cấu trúc.
 
-Ví dụ đã được đo là một mô-đun [[k-12]] dùng việc luyện prompt theo tình huống với một [[llm]] tự chấm điểm. Nó cải thiện kỹ năng viết prompt thực tế và nâng mức tự tin khi dùng AI để học thêm 10.4%, với 87% báo cáo rằng họ đã học được cách dùng AI có trách nhiệm ([[aaai2026-prompting-literacy-k12]]).
+Ví dụ đã được đo là một mô-đun [[k-12]] dùng việc luyện prompt theo tình huống với một [[llm]] tự chấm điểm. Nó cải thiện kỹ năng viết prompt thực tế và nâng mức tự tin khi dùng AI để học thêm 10.4%, với 87% báo cáo rằng họ đã học được cách dùng AI có trách nhiệm ([[aaai2026-prompting-literacy-k12|Xiao, 2026]]).
 
-Điều sinh viên thực sự tin thì ít hoài nghi hơn cơn hoảng loạn gợi ra. Trong 504 sinh viên xã hội học, 65% đã dùng AI sinh tạo cho bài tập, nhưng chỉ 3% để tạo văn bản cho bài tập và 2% để tạo ra một bản nháp đầy đủ. 81% đã nhận được một số hướng dẫn về AI và chỉ 46% thấy nó rất rõ ràng ([[student-genai-use-views-writing]]). Sự mơ hồ, chứ không phải sự chống đối, là vấn đề thực tế, và đó là lý do một quy tắc rõ ràng cộng với một chuỗi được dạy thay đổi hành vi nhiều hơn một lời cảnh báo. [[mulisa-students-genai-integrity-perspectives-2026|Mulisa và Mezgebu (2026)]] mô tả sinh viên đang hỏi liệu AI sinh tạo là một công cụ tạo điều kiện cho gian lận hay một người bạn đồng hành hỗ trợ việc học, và chính câu hỏi đó là thứ mà kỳ vọng của bạn nên trả lời.
+Điều sinh viên thực sự tin thì ít hoài nghi hơn cơn hoảng loạn gợi ra. Trong 504 sinh viên xã hội học, 65% đã dùng AI sinh tạo cho bài tập, nhưng chỉ 3% để tạo văn bản cho bài tập và 2% để tạo ra một bản nháp đầy đủ. 81% đã nhận được một số hướng dẫn về AI và chỉ 46% thấy nó rất rõ ràng ([[student-genai-use-views-writing|Kuznetsov, 2026]]). Sự mơ hồ, chứ không phải sự chống đối, là vấn đề thực tế, và đó là lý do một quy tắc rõ ràng cộng với một chuỗi được dạy thay đổi hành vi nhiều hơn một lời cảnh báo. [[mulisa-students-genai-integrity-perspectives-2026|Mulisa và Mezgebu (2026)]] mô tả sinh viên đang hỏi liệu AI sinh tạo là một công cụ tạo điều kiện cho gian lận hay một người bạn đồng hành hỗ trợ việc học, và chính câu hỏi đó là thứ mà kỳ vọng của bạn nên trả lời.
 
-Tác hại đáng được dạy một cách rõ ràng là [[ai-misuse-learning-harm|khoảng cách giữa kết quả biểu hiện và việc học]]: kết quả biểu hiện tăng ngay bây giờ, việc học giảm về sau, và [[student-experience|sinh viên]] chỉ trải nghiệm phần đầu. [[ai-tools-academic-work-cheating-2026]] và [[student-rationalization-ai-writing]] đề cập phía chuẩn mực bạn học và sự biện minh, trong đó có lập luận “ai cũng làm thế” mà một chuẩn mực rõ ràng làm xẹp đi. Về nền tảng này vững đến đâu, xem [[ai-literacy-evidence]] và [[top-10-findings-ai-education-instructors]].
+Tác hại đáng được dạy một cách rõ ràng là [[ai-misuse-learning-harm|khoảng cách giữa kết quả biểu hiện và việc học]]: kết quả biểu hiện tăng ngay bây giờ, việc học giảm về sau, và [[student-experience|sinh viên]] chỉ trải nghiệm phần đầu. [[ai-tools-academic-work-cheating-2026|Padhy (2026)]] và [[student-rationalization-ai-writing|Kim (2026)]] đề cập phía chuẩn mực bạn học và sự biện minh, trong đó có lập luận “ai cũng làm thế” mà một chuẩn mực rõ ràng làm xẹp đi. Về nền tảng này vững đến đâu, xem [[ai-literacy-evidence|bằng chứng về các biện pháp can thiệp năng lực AI trong giáo dục đại học là gì?]] và [[top-10-findings-ai-education-instructors|10 phát hiện hàng đầu từ nghiên cứu AI trong giáo dục mà giảng viên nên biết là gì?]].
 
 ## Giảng viên hiểu sai gì về điều này
 
@@ -144,7 +145,7 @@ Một ô đánh dấu là một bản khai báo. Một ô đánh dấu ghi lại
 
 ## Những gì sẽ quay lại với bạn
 
-**“Tôi không có thời gian thiết kế lại cả khóa học trong học kỳ này.”** Đừng thiết kế lại khóa học. Hãy thiết kế lại một bài tập: một bước không có hỗ trợ, một dòng rubric có điểm. Đó là thay đổi trong hai giờ, và đó chính là thay đổi mà bài tổng quan 72 nghiên cứu chỉ ra.
+**“Tôi không có thời gian thiết kế lại cả khóa học trong học kỳ này.”** Đừng thiết kế lại khóa học. Hãy thiết kế lại một bài tập: một bước không có hỗ trợ, một dòng [[rubrics|rubric]] có điểm. Đó là thay đổi trong hai giờ, và đó chính là thay đổi mà bài tổng quan 72 nghiên cứu chỉ ra.
 
 **“Bảo vệ bằng miệng là bất khả thi với 300 sinh viên.”** Vậy đừng chạy 300 buổi. Hãy cho phần đóng sách trọng số, yêu cầu sản phẩm quá trình, và kiểm tra miệng theo mẫu trên những bài nộp có vẻ không khớp với bài làm trước đó. Ba trăm sinh viên không cần 300 cuộc trò chuyện để thay đổi phép tính.
 
@@ -170,4 +171,4 @@ Một ô đánh dấu là một bản khai báo. Một ô đánh dấu ghi lại
 
 ## Đi tiếp từ đây
 
-[[redesign-assessment-ai-era]] là phần bạn đồng hành về thiết kế đánh giá, và là nơi nên bắt đầu nếu câu hỏi của bạn là điểm số đang là bằng chứng cho điều gì. [[should-we-use-ai-detectors]] xử lý trực tiếp quyết định về công cụ phát hiện, [[course-ai-policy]] đề cập câu chữ mà sinh viên thực sự đọc, và [[ai-assessment-scale-reform]] cung cấp sơ đồ nhãn. Về phía giảng dạy, [[ai-literacy-evidence]] và [[ai-misuse-learning-harm]] đề cập công việc dạy năng lực đáng giá bao nhiêu và vì sao tác hại xảy ra.
+[[redesign-assessment-ai-era|thiết kế lại đánh giá]] là phần bạn đồng hành về thiết kế đánh giá, và là nơi nên bắt đầu nếu câu hỏi của bạn là điểm số đang là bằng chứng cho điều gì. [[should-we-use-ai-detectors|công cụ phát hiện AI]] xử lý trực tiếp quyết định đó, [[course-ai-policy|chính sách AI của khóa học]] đề cập câu chữ mà sinh viên thực sự đọc, và [[ai-assessment-scale-reform|Perkins et al. (2026)]] cung cấp sơ đồ nhãn. Về phía giảng dạy, [[ai-literacy-evidence|bằng chứng về năng lực AI]] và [[ai-misuse-learning-harm]] đề cập công việc dạy năng lực đáng giá bao nhiêu và vì sao tác hại xảy ra.

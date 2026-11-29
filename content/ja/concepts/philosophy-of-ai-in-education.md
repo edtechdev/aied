@@ -63,7 +63,7 @@ connected_articles: [genai-chinese-higher-education-integrity-2026, ensemble-cog
 
 ## 学習理論との関係
 
-教育における AI の哲学と[[learning-theories|学習理論]]は、補完的なレンズです。学習理論は学習の仕組みを説明します（例えば、[[feedback|フィードバック]]、[[scaffolding|足場かけ]]、認知負荷が成果をどう形づくるか）。哲学はそれらの仕組みの前提を問いただします。すなわち、何が知識として数えられ、誰が知る者として数えられ、学習者が根本的に何であるか、ということです。とりわけポストヒューマニズム的および批判的哲学的な研究は、[[tpack|TPACK]]や SAM のような道具主義的な枠組みを超えた、より深い存在論的再定位へとこの分野を進めるよう挑戦します（[[elsayed-pedagogical-symbiosis-posthuman-learner]]）。
+教育における AI の哲学と[[learning-theories|学習理論]]は、補完的なレンズです。学習理論は学習の仕組みを説明します（例えば、[[feedback|フィードバック]]、[[scaffolding|足場かけ]]、認知負荷が成果をどう形づくるか）。哲学はそれらの仕組みの前提を問いただします。すなわち、何が知識として数えられ、誰が知る者として数えられ、学習者が根本的に何であるか、ということです。とりわけポストヒューマニズム的および批判的哲学的な研究は、[[tpack|TPACK]]や SAM のような道具主義的な枠組みを超えた、より深い存在論的再定位へとこの分野を進めるよう挑戦します（[[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]]）。
 
 ## 理論構築との関係
 

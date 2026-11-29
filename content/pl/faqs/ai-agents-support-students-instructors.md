@@ -24,7 +24,7 @@ ai_assist:
 
 Pokaz dostawcy trwa czterdzieści minut. Agent czyta sylabus, pisze szkic quizu na następny tydzień, oznacza troje studentów, którzy nie otworzyli lektury, i proponuje wysłanie do nich maila. Prorektor chce decyzji o licencji do końca miesiąca.
 
-[[agentic-ai|Agent]] planuje, wywołuje narzędzia, utrzymuje kontekst, dzieli pracę na podzadania i dostosowuje się w kolejnych turach, czyli robi więcej niż [[conversational-ai|chatbot]]. Role po stronie studenta i po stronie prowadzącego, które się przez to otwierają, są realne. Dowody nie pokazują, by większa autonomia dawała więcej uczenia się: w jedynym tu badaniu bezpośredniego porównania agent i chatbot zremisowały. Autonomię trzeba umieścić tam, gdzie człowiek sprawdza wynik, planowanie zostawić uczącemu się i oceniać jakość nauczania własną rubryką.
+[[agentic-ai|Agent]] planuje, wywołuje narzędzia, utrzymuje kontekst, dzieli pracę na podzadania i dostosowuje się w kolejnych turach, czyli robi więcej niż [[conversational-ai|chatbot]]. Role po stronie studenta i po stronie prowadzącego, które się przez to otwierają, są realne. Dowody nie pokazują, by większa autonomia dawała więcej uczenia się: w jedynym tu badaniu bezpośredniego porównania agent i chatbot zremisowały. Autonomię trzeba umieścić tam, gdzie człowiek sprawdza wynik, planowanie zostawić uczącemu się i oceniać jakość nauczania własną [[rubrics|rubryką]].
 
 ## W skrócie
 

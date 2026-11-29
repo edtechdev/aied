@@ -26,7 +26,7 @@ connected_articles: [mishra-control-vs-agency-history-2025, prezenski-human-cent
 
 *Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*
 
-> **Historien om [[ai-education|AI i utbildningen]]** — studiet av hur artificiell intelligens och utbildning har samutvecklats sedan mitten av 1900-talet, och hur tidigare begreppsliga, terminologiska och designmässiga val fortsätter att forma dagens debatter om AI i lärande. I stället för att behandla generativ AI som en plötslig, oöverträffad kraft avslöjar en historisk lins återkommande spänningar — kontroll kontra handlingsutrymme, standardisering kontra [[creativity]], automatisering kontra förstärkning — som har strukturerat AI i utbildningen sedan dess ursprung.
+> **Historien om [[ai-education|AI]]** — studiet av hur artificiell intelligens och utbildning har samutvecklats sedan mitten av 1900-talet, och hur tidigare begreppsliga, terminologiska och designmässiga val fortsätter att forma dagens debatter om AI i lärande. I stället för att behandla generativ AI som en plötslig, oöverträffad kraft avslöjar en historisk lins återkommande spänningar — kontroll kontra handlingsutrymme, standardisering kontra [[creativity]], automatisering kontra förstärkning — som har strukturerat AI i utbildningen sedan dess ursprung.
 
 ## Frågor att fundera över
 
@@ -65,7 +65,7 @@ Ankomsten av [[generative-ai|generativ AI]] — en bred familj som omfattar [[ll
 
 **En omkastning av tillgångsekvationen.** Historiskt var individualiserad handledning sällsynt och dyr; GenAI gjorde adaptivt en-till-en-stöd nästan gratis och allmänt — vilket dramatiskt sänkte de tillgänglighets- och kostnadsbarriärer som formade tidigare AIED. Men det införde också nya risker: [[bias-mitigation|algoritmisk bias]], [[hallucination-risk|hallucination]], övervakning, datainsamling och färdighetsförlust bland utbildare.
 
-**Förnyad oro för AI-kompetens och missbruk.** Generativ-AI-eran gjorde [[ai-literacy]] akut och omramade [[academic-integrity]]-debatterna (detektering kontra dialog), samtidigt som den återupplivade långvarig oro för automatisering, standardisering och epistemiskt beroende. Dessa är de moderna uttrycken för fältets ursprungliga spänningar.
+**Förnyad oro för AI-kompetens och missbruk.** Generativ-AI-eran gjorde [[ai-literacy|AI-kompetens]] akut och omramade [[academic-integrity|akademisk integritet]]-debatterna (detektering kontra dialog), samtidigt som den återupplivade långvarig oro för automatisering, standardisering och epistemiskt beroende. Dessa är de moderna uttrycken för fältets ursprungliga spänningar.
 
 **Kronocentrismens risk.** Som [[mishra-control-vs-agency-history-2025|Mishra m.fl.]] varnar saknar hypeen kring generativ AI ofta historisk medvetenhet, vilket låter teknikentusiaster dominera samtalet. Att förstå att dagens GenAI-debatter ekar av Anderson–Papert-klyftan och 1955 års namnaval kring cybernetik hjälper oss att fatta medvetna val i stället för att behandla nuet som oundvikligt. Den verkliga frågan är inte vad generativa AI-verktyg kan göra, utan vad vi vill att de ska göra — ett beslut format av var vi har varit.
 

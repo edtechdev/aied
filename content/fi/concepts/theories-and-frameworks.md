@@ -27,7 +27,7 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 
 *Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja.*
 
-> **Teoriat ja viitekehykset** — tämän tietopohjan tosiasiallisesti käyttämä selittävien ja jäsentävien rakenteiden työluettelo. Teoriat selittävät, miksi oppiminen tapahtuu ([[learning-theories]], [[self-determination-theory]], [[sociocultural-learning]], [[activity-theory-aied|toimintateoria]]); viitekehykset jäsentävät suunnittelu-, opetus- ja omaksumispäätöksiä ([[tpack]], [[samr-model|SAMR]], [[technology-acceptance-model|teknologian omaksumismallit]], [[icap-framework|ICAP]], [[universal-design-for-learning|kaikille sopiva oppimissuunnittelu]]); mallit tekevät oppimisväitteistä testattavia ja laskettavia ([[item-response-theory|osiovasteoria]], [[assessment-validity]], [[knowledge-tracing]]). Käytä tätä sivua löytääksesi linssin, johon tutkimus nojaa, tai valitaksesi sellaisen omaan työhösi.
+> **Teoriat ja viitekehykset** — tämän tietopohjan tosiasiallisesti käyttämä selittävien ja jäsentävien rakenteiden työluettelo. Teoriat selittävät, miksi oppiminen tapahtuu ([[learning-theories]], [[self-determination-theory]], [[sociocultural-learning]], [[activity-theory-aied|toimintateoria]]); viitekehykset jäsentävät suunnittelu-, opetus- ja omaksumispäätöksiä ([[tpack|teknologis-pedagoginen aineenosasisältöosaaminen]], [[samr-model|SAMR]], [[technology-acceptance-model|teknologian omaksumismallit]], [[icap-framework|ICAP]], [[universal-design-for-learning|kaikille sopiva oppimissuunnittelu]]); mallit tekevät oppimisväitteistä testattavia ja laskettavia ([[item-response-theory|osiovasteoria]], [[assessment-validity]], [[knowledge-tracing]]). Käytä tätä sivua löytääksesi linssin, johon tutkimus nojaa, tai valitaksesi sellaisen omaan työhösi.
 
 ## Pohdittavaksi
 
@@ -116,7 +116,7 @@ Kaksi naapurisivua käsittelevät tarkoituksellisesti jotain muuta. [[philosophy
 ## Linssin valinta, kun kysymys on käytännöllinen
 
 - **Kouluttajat**, jotka lähtevät ongelmasta, voivat edetä takaperin: jos oppijat eivät sitoudu, [[icap-framework|ICAP]] ja [[self-determination-theory|SDT]] nimeävät eri syitä ja ehdottavat eri korjauksia; jos kysymys on, pitäisikö työkalu ylipäätään ottaa käyttöön, [[technology-acceptance-model|omaksumismallit]] ja [[samr-model|SAMR]] kysyvät siitä eri asioita.
-- **Oppimissuunnittelijat** saavat eniten suunnittelukehyksistä — [[universal-design-for-learning|UDL]], [[learning-design]] ja [[scaffolding]] — yhdistettynä teoriaan, joka ennustaa, mitä tapahtuu, kun tukeminen poistetaan.
+- **Oppimissuunnittelijat** saavat eniten suunnittelukehyksistä — [[universal-design-for-learning|UDL]], [[learning-design|oppimissuunnittelu]] ja [[scaffolding]] — yhdistettynä teoriaan, joka ennustaa, mitä tapahtuu, kun tukeminen poistetaan.
 - **Tutkijoiden** tulisi ilmaista, mitä solmua tutkimus väittää käsittelevänsä ja voiko asetelma todella testata sitä; mittausmallit ([[item-response-theory|IRT]], [[assessment-validity]], [[self-report-measures]]) ratkaisevat, tukeeko raportoitu tulos tuota väitettä.
 - **Hallinnon edustajat** kohtaavat nämä viitekehykset omaksumis- ja muutoskysymyksinä, joissa vaihemallia käytetään usein kypsyystarinana eikä instrumenttina.
 

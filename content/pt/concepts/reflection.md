@@ -34,7 +34,7 @@ connected_articles: [structured-reflection-ai-explanatory-feedback-2026, 5p-refl
 
 - Quando você termina uma tarefa difícil, qual é a diferença entre saber que a achou difícil e realmente descobrir *por que* a achou difícil? Qual dessas duas coisas uma entrada de diário de fim de semana captura?
 - Um estudante entrega uma reflexão cuidadosa de trezentas palavras que um modelo escreveu para ele. Há algo de errado com o documento em si — e o que exatamente a avaliação perdeu?
-- Vários estudos aqui constatam que acrescentar prompts de reflexão *reduz* quanto de prática os estudantes completam, ao mesmo tempo que os faz passar mais tempo em cada peça de [[feedback]]. Se a reflexão custa volume, quando essa troca vale a pena?
+- Vários estudos aqui constatam que acrescentar prompts de reflexão *reduz* quanto de prática os estudantes completam, ao mesmo tempo que os faz passar mais tempo em cada peça de [[feedback|retroalimentação]]. Se a reflexão custa volume, quando essa troca vale a pena?
 - Se um programa consegue pontuar automaticamente a profundidade de um ensaio reflexivo, isso torna a reflexão mais fácil de ensinar ou mais fácil de falsificar?
 - Professores com menos experiência apontam a falta de tempo como seu principal obstáculo para refletir; professores experientes apontam o acompanhamento do desempenho dos estudantes. O que isso implica para uma única ferramenta de reflexão implantada em uma escola inteira?
 - A reflexão costuma ser exigida, avaliada e estimulada por prompt. O que acontece com um hábito genuinamente reflexivo quando ele se torna um artefato de conformidade?
@@ -55,12 +55,12 @@ Onde elas diferem é no que cada uma deixa para trás e em que evidência conta.
 
 | Conceito | Sua pergunta central | O que deixa para trás | Como a reflexão se relaciona |
 |---|---|---|---|
-| [[metacognition]] | Eu entendo isto, e quão seguro estou? | um julgamento, muitas vezes feito no momento | O monitoramento pode ocorrer sem nenhum registro; a reflexão é o exame deliberado que o monitoramento alimenta |
-| [[self-assessment]] | Quão bom é meu trabalho segundo estes critérios? | uma classificação, uma pontuação, às vezes uma justificativa | Um *conteúdo* comum de uma reflexão; a autoavaliação não exige reflexão escrita, e a reflexão pode ser sobre a experiência, não sobre o desempenho |
-| [[self-regulated-learning]] | Qual é meu objetivo, que estratégia estou usando e o que mudo? | um ciclo de planejamento-monitoramento-ajuste | A reflexão é uma fase dentro do ciclo, não o ciclo em si |
-| [[eportfolio]] | Onde o trabalho vive, e como é organizado? | um conjunto montado de artefatos com comentário | O recipiente; a curadoria só se torna reflexão quando alguém pede ao estudante que explique as escolhas |
-| [[experiential-learning]] | De que experiência estou me valendo? | um ciclo de ação e abstração | Fornece o material sobre o qual a reflexão trabalha |
-| [[feedback]] | O que faço com esta informação? | uma assimilação, uma revisão | O objeto mais comum da reflexão |
+| [[metacognition|metacognição]] | Eu entendo isto, e quão seguro estou? | um julgamento, muitas vezes feito no momento | O monitoramento pode ocorrer sem nenhum registro; a reflexão é o exame deliberado que o monitoramento alimenta |
+| [[self-assessment|autoavaliação]] | Quão bom é meu trabalho segundo estes critérios? | uma classificação, uma pontuação, às vezes uma justificativa | Um *conteúdo* comum de uma reflexão; a autoavaliação não exige reflexão escrita, e a reflexão pode ser sobre a experiência, não sobre o desempenho |
+| [[self-regulated-learning|aprendizagem autorregulada]] | Qual é meu objetivo, que estratégia estou usando e o que mudo? | um ciclo de planejamento-monitoramento-ajuste | A reflexão é uma fase dentro do ciclo, não o ciclo em si |
+| [[eportfolio|E-portfólio]] | Onde o trabalho vive, e como é organizado? | um conjunto montado de artefatos com comentário | O recipiente; a curadoria só se torna reflexão quando alguém pede ao estudante que explique as escolhas |
+| [[experiential-learning|aprendizagem experiencial]] | De que experiência estou me valendo? | um ciclo de ação e abstração | Fornece o material sobre o qual a reflexão trabalha |
+| [[feedback|retroalimentação]] | O que faço com esta informação? | uma assimilação, uma revisão | O objeto mais comum da reflexão |
 
 A consequência prática de mantê-las separadas é que cada uma nomeia uma coisa diferente a avaliar. Um julgamento metacognitivo é correto ou descalibrado. Uma autoavaliação é precisa ou inflada. Uma reflexão é específica ou genérica, sustentada por evidências ou não, e isso é uma propriedade do texto, não do estado do estudante.
 
@@ -102,7 +102,7 @@ O mesmo andaime de painel analítico elevou a profundidade analítica e avaliati
 
 O construto costuma ser entregue por três veículos, e cada um tem seu próprio modo de falha.
 
-**Diários de rotina** falham pela decadência da motivação. [[scheu-mobile-chatbot-journaling-motivation-2026|Scheu et al. (2026)]] realizaram um experimento de campo randomizado 2×2 com 179 estudantes universitários alemães ao longo de 22 dias, com acompanhamento de 12 semanas, testando um curso de sete dias baseado em exemplos e um assistente de diário com [[llm]] que resume rascunhos, faz perguntas de esclarecimento e oferece formulações alternativas. Sustentar a rotina, e não desenhar o prompt, era o problema difícil.
+**Diários de rotina** falham pela decadência da motivação. [[scheu-mobile-chatbot-journaling-motivation-2026|Scheu et al. (2026)]] realizaram um experimento de campo randomizado 2×2 com 179 estudantes universitários alemães ao longo de 22 dias, com acompanhamento de 12 semanas, testando um curso de sete dias baseado em exemplos e um assistente de diário com [[llm|grandes modelos de linguagem]] que resume rascunhos, faz perguntas de esclarecimento e oferece formulações alternativas. Sustentar a rotina, e não desenhar o prompt, era o problema difícil.
 
 **[[eportfolio|Portfólios]]** falham quando o recipiente substitui o ato. [[ni-lam-multiliteracies-ai-portfolio-2026|Ni e Lam (2026)]] acompanharam 50 estudantes do primeiro ano de Gestão de Turismo ao longo de 16 semanas de e-portfólios no WordPress, com GenAI como provedora de feedback e sintetizadora de comentários de colegas e do [[teacher-role|professor]], traçando o desenvolvimento de multiletramentos em três estágios. [[sutama-chatgpt-eportfolio-speaking-2026|Sutama (2026)]] testou o ChatGPT alinhado à avaliação por e-portfólio contra um controle em 60 estudantes de EFL do ensino profissional e encontrou um efeito simultâneo grande (λ de Wilks = 0.476, p < .001, η² parcial = 0.524), com a fala em 82.733 versus 78.833 e o [[feedback-literacy|letramento em feedback]] em 79.666 versus 71.762.
 
@@ -157,7 +157,7 @@ Um prompt inicial que sobrevive à maioria dos modos de falha acima: *(1) O que 
 - **Prefira frequência a extensão.** Uma entrada curta após cada tentativa sustenta o hábito; uma entrada longa no fim do semestre é uma única tarefa de escrita com um rótulo reflexivo.
 - **Dê ao portfólio um ponto de verificação reflexivo.** Sem uma exigência de comentário em cada ponto de curadoria, um e-portfólio se torna um museu de produtos acabados.
 - **Adapte-se à expertise.** Professores menos experientes citam o tempo como principal obstáculo; professores experientes citam o acompanhamento do desempenho dos estudantes, então uma única interface de reflexão para todo o corpo docente não serve a nenhum dos dois grupos.
-- **Combine acesso à ferramenta com preparação.** O treinamento em estratégias metacognitivas e um parceiro de IA socrático melhoraram cada um por si a qualidade da escrita reflexiva no experimento com professores em formação inicial, o que sugere que a preparação não é [[scaffolding]] opcional para a ferramenta.
+- **Combine acesso à ferramenta com preparação.** O treinamento em estratégias metacognitivas e um parceiro de IA socrático melhoraram cada um por si a qualidade da escrita reflexiva no experimento com professores em formação inicial, o que sugere que a preparação não é [[scaffolding|andaime]] opcional para a ferramenta.
 
 ## Ideias equivocadas comuns
 

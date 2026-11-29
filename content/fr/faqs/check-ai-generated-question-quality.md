@@ -123,6 +123,6 @@ Pour les étudiants qui génèrent leurs propres questions d'entraînement, la m
 
 ## Où aller ensuite
 
-[[automated-question-generation]] est la page de concept pour les méthodes de génération et leur qualité mesurée, et [[educational-measurement]] couvre l'analyse d'items, la fiabilité et la psychométrie que le test ne fait qu'esquisser. Les deux relèvent de [[assessment-validity|la validité de l'évaluation]], qui est le standard que tout le cycle sert.
+[[automated-question-generation|Génération automatisée de questions]] est la page de concept pour les méthodes de génération et leur qualité mesurée, et [[educational-measurement|la mesure en éducation]] couvre l'analyse d'items, la fiabilité et la psychométrie que le test ne fait qu'esquisser. Les deux relèvent de [[assessment-validity|la validité de l'évaluation]], qui est le standard que tout le cycle sert.
 
 Le versant du jugement du même problème appartient à [[ai-grading-fairness-reliability|la notation par IA]], puisqu'un bon item mal noté ne vaut guère mieux qu'un mauvais item bien noté. Pour la question plus large de ce qu'une note devrait représenter quand les étudiants peuvent utiliser l'IA, voir [[redesign-assessment-ai-era|repenser l'évaluation à l'ère de l'IA]].

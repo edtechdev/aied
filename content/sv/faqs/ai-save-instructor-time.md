@@ -6,10 +6,10 @@ weight: 78
 foundations: [ai-literacy, educational-development, teacher-role]
 assessment: [ai-feedback-quality]
 audience: [instructors, faculty developers]
-updated: "2026-11-15T16:03:31-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 type: faq
 translation_of: faqs/ai-save-instructor-time
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-21T11:03:45-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
@@ -19,14 +19,13 @@ ai_assist:
     agent: hermes-agent
 ---
 
-
 *Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*
 
 Det är torsdag kväll i vecka åtta. Tre lektionsöversikter ska vara klara på måndag, laborationsrapporterna är halvrättade, och fredagens institutionsmöte har en punkt om vad alla har gjort med AI sedan augustiutbildningen. En kollega säger att verktyget halverade hennes planeringstid. Du provade det två gånger, lade fyrtio minuter på att laga ett arbetsblad och gick därifrån med intrycket att hela saken var överreklamerad.
 
 Ni beskriver båda samma verktyg. Det sparar tid när du tar fram material som du ändå skulle redigera, och det kostar tid när du riktar det mot ett omdöme om en enskild student. Om besparingen blir din beror på ett beslut som de flesta lärare aldrig fattar: vad de återvunna timmarna ska vara till.
 
-Slutsatsen för mötet: lämna över första utkastet och behåll omdömet. Lektionsöversikter, genomräknade exempel, diskussionsfrågor, [[formative-assessment|formativa]] quizfrågor, alternativa förklaringar, formuleringar i bedömningsmallar och rutinmässig administrativ text är arbete du kan specificera, kontrollera och rätta. Mål, slutbetyg och varje bedömning av en specifik student stannar hos dig. Namnge vad den frigjorda timmen köper, eftersom evidensen om tidsbesparing är evidens om vart tiden tar vägen.
+Slutsatsen för mötet: lämna över första utkastet och behåll omdömet. Lektionsöversikter, genomräknade exempel, diskussionsfrågor, [[formative-assessment|formativa]] quizfrågor, alternativa förklaringar, formuleringar i [[rubrics|bedömningsmallar]] och rutinmässig administrativ text är arbete du kan specificera, kontrollera och rätta. Mål, slutbetyg och varje bedömning av en specifik student stannar hos dig. Namnge vad den frigjorda timmen köper, eftersom evidensen om tidsbesparing är evidens om vart tiden tar vägen.
 
 ## Kortversionen
 
@@ -48,6 +47,8 @@ En andra datamängd i samma arbete, mer än 104 000 meddelanden från över 15 0
 
 Det är omfördelning snarare än minskning: det du vinner med [[generative-ai|generativ AI]] är skillnaden mellan en tom sida och ett utkast som är specifikt nog att argumentera med.
 
+Två försök med lärarval sätter samma fynd på en klocka. I 68 engelska sekundärskolor sjönk lektionsförberedelsetiden för naturvetenskap i årskurs 7 och 8 från 81,5 till 56,2 minuter i veckan, en besparing på 25,3 minuter, utan upptäckt kvalitetsförlust ([[roy-chatgpt-lesson-preparation-nfer-2024|Roy et al. (2024)]]). Doseringen var liten och krympte: verktyget täckte 39 % av de utvalda lektionerna under de första fem veckorna och 29 % under de följande. Ett Aila-försök i grundskolan fann planeringstid på 2,51 timmar i veckan mot 3,32, en femtedel mindre, på ett verktyg som nådde 7 % av lektionerna och avtog under terminen ([[roy-aila-lesson-planning-teacher-choices-2026|Roy et al. (2026)]]).
+
 ## Matcha uppgiften mot det verktyget gör bra
 
 Kvaliteten är ojämn i ett mönster som är stabilt nog att planera kring. Blinda granskare föredrog AI-versioner av lektionsavslutningar och utpasseringsbiljetter i 59,7 % av fallen framför material designat av yrkesverksamma, och föredrog AI-material för gymnasiets innehåll i 59,2 % av fallen. Besparingen växer också där din trygghet är lägst: att undervisa utanför sitt eget ämne är fallet med det största gapet mellan vad verktyget ger dig och vad du skulle ha skrivit själv.
@@ -55,6 +56,8 @@ Kvaliteten är ojämn i ett mönster som är stabilt nog att planera kring. Blin
 Två kategorier går åt andra hållet. På material för grundskolenivå föredrogs människor i ungefär 65 % av fallen för utvecklingsmässig lämplighet. Riktad [[scaffolding|stöttning]] för [[multilingual-learning|flerspråkiga]] [[learners|elever]] och elever i [[special-education|specialundervisning]] kom tillbaka neutral snarare än fel, vilket är värre än det låter, eftersom en neutral stöttning är en du bygger om från början.
 
 Testet som förutsäger detta innan du lägger en kväll på det: kan du ange specifikationen så exakt att du kan kontrollera utdata? En utpasseringsbiljett om ett mål, ja. Om ett stycke passar en viss nioåring som läser två år efter sin klass, nej.
+
+Utbildning är fallet som renodlat skiljer de två effekterna. I ett försök med tre armar sänkte tillgång till ChatGPT förberedelsetiden med 34 %, och tidigare utbildning sänkte den ytterligare 21 %, medan den extra utbildningen inte gav någon ytterligare vinst i blinda kvalitetsbedömningar ([[appel-genai-teacher-lesson-preparation-experiment-2026|Appel et al. (2026)]]). Snabbare och bättre gick isär: den tränade strategin var snabbare utan att vara bättre.
 
 ## Ge den återvunna timmen en destination
 

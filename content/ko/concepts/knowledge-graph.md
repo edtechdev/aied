@@ -17,6 +17,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [adaptive-learning, knowledge-tracing, intelligent-tutoring, cognitive-diagnosis, student-modeling, learning-analytics, curriculum-design, learning-design, generative-ai, llm, rag, agentic-ai, ai-technologies, recommender-systems-and-learning-paths]
 connected_articles: [incipit-axiom-grounded-scaffolding-literary-creation-2026, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, learnity-graphs-lifelong-learning-framework-2026, veriforge-narrative-drafting-scaffolding-2026, quantum-education-its, multimodal-knowledge-graph-educational-reasoning, coursegraph-cs-course-comparison-2026, proprl-prerequisite-relation-learning, knowledge-gap-detection-ai-tas, visual-query-tracer-declarative-logic-learning, fair-explainable-edu-recommendations, hybrid-cf-kg-recommendation-multimodal-teaching-2026, xie-hillm-cd-2026, graph-its-adaptive-algorithms-2026, cogevol-learning-environment-generation-2026, ai-multifactorial-virology-lab-teaching-2026]
+connected_resources: [context-aideatext]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -34,17 +35,17 @@ connected_articles: [incipit-axiom-grounded-scaffolding-literary-creation-2026, 
 
 ## 도입
 
-지식 그래프는 많은 지능형 교육 시스템의 구조적 뼈대를 제공합니다. 기술이나 개념의 평면적 목록과 달리, 지식 그래프는 선수 관계, 유사성, 위계적 조직을 포착하며, 이는 [[adaptive-learning]], [[knowledge-tracing]], [[student-modeling]]에 필수적입니다.
+지식 그래프는 많은 지능형 교육 시스템의 구조적 뼈대를 제공합니다. 기술이나 개념의 평면적 목록과 달리, 지식 그래프는 선수 관계, 유사성, 위계적 조직을 포착하며, 이는 [[adaptive-learning|적응 학습]], [[knowledge-tracing|지식 추적]], [[student-modeling|학습자 모델링과 적응형 수업]]에 필수적입니다.
 
 ## AIED에서 지식 그래프가 사용되는 방식
 
 지식 그래프는 지식베이스의 AIED [[research-methods-aied|연구]] 전반에 걸쳐 반복적으로 등장하는 구조적 메커니즘으로, 다음과 같은 구별되는 역할을 수행합니다:
 
-- **[[knowledge-tracing]] 모델**은 개념 그래프를 사용해 관련 기술 전반으로 학생의 숙달도 추정을 전파하여, 데이터가 희소할 때 예측 정확도를 높입니다.
-- **[[student-modeling]] 시스템**은 지식 그래프를 활용해 학습자가 아는 것을 의미적으로 의미 있는 방식으로 표현하여, 세밀한 진단을 가능하게 합니다.
-- **[[adaptive-learning]] 플랫폼**은 선수 그래프를 사용해 콘텐츠를 배열하고 [[personalized-learning|개인화된 학습]] 경로를 추천합니다.
+- **[[knowledge-tracing|지식 추적]] 모델**은 개념 그래프를 사용해 관련 기술 전반으로 학생의 숙달도 추정을 전파하여, 데이터가 희소할 때 예측 정확도를 높입니다.
+- **[[student-modeling|학습자 모델링과 적응형 수업]] 시스템**은 지식 그래프를 활용해 학습자가 아는 것을 의미적으로 의미 있는 방식으로 표현하여, 세밀한 진단을 가능하게 합니다.
+- **[[adaptive-learning|적응 학습]] 플랫폼**은 선수 그래프를 사용해 콘텐츠를 배열하고 [[personalized-learning|개인화된 학습]] 경로를 추천합니다.
 - **그래프 위에서의 알고리즘 선택이 결과를 바꾼다.** G4L에서 베이지안 지식 전파를 사용하는 진화하는 지식 공간 그래프(Evolving Knowledge Space Graph)를 통해 숙달도를 전파하면 측정된 지식이 +24%(0.717 → 0.887) 증가했고, 지식 공간 이론(Knowledge Space Theory)은 +5%, 가중 거리 의존 귀납(Weighted Distance Dependent Induction)은 +1%였다([[graph-its-adaptive-algorithms-2026|Csépányi-Fürjes & Kovács, 2026]]).
-- **[[cognitive-diagnosis]] 프레임워크**인 [[xie-hillm-cd-2026|HiLLM-CD]]는 LLM을 사용해 교육 텍스트에서 개념 트리를 구축하여 수동 주석을 없앴습니다.
+- **[[cognitive-diagnosis|인지 진단]] 프레임워크**인 [[xie-hillm-cd-2026|HiLLM-CD]]는 LLM을 사용해 교육 텍스트에서 개념 트리를 구축하여 수동 주석을 없앴습니다.
 - **지식 그래프 기반 튜터링:** [[quantum-education-its|ITAS]]는 양자 개념의 지식 그래프(명시적인 선수 관계 포함)를 사용해 다중 에이전트 튜터링 시스템을 구동하며, 직관에 반하는 자료에 대해 다음 주제를 선택하기 위해 그래프를 순회합니다.
 - **교육과정 및 강의 모델링:** [[coursegraph-cs-course-comparison-2026|CourseGraph]]는 그래프 표현을 사용해 여러 기관의 CS 강의 구조를 비교하고, [[learnity-graphs-lifelong-learning-framework-2026|Learnity graphs]]는 [[lifelong-learning|평생학습]] 경로를 모델링합니다. 강의 그래프는 교수 자체의 근거가 될 수도 있습니다. 바이러스학 실험 모듈에서 어시스턴트는 오직 그 그래프에서만 답하고 학생들을 연습 단계들 사이로 안내했으며, 재설계된 수업은 변경되지 않은 수업보다 나은 성과를 보였습니다. 다만 네 가지 구성요소가 함께 도입되었습니다([[ai-multifactorial-virology-lab-teaching-2026|Liu et al., 2026]]).
 - **선수 관계 학습:** [[proprl-prerequisite-relation-learning|ProPrL]]은 개념 간 [[recommender-systems-and-learning-paths|선수 관계]]를 학습하며, 지식 그래프가 부호화하는 간선을 형식화합니다.
@@ -52,7 +53,7 @@ connected_articles: [incipit-axiom-grounded-scaffolding-literary-creation-2026, 
 - **학습 가능한 선수 발견이 전문가 사전을 대체한다.** [[xu-graph-knowledge-tracing-survey-2026|Xu 외(2026)]]의 설문 종합은 그래프 기반 추적기가 훈련 중 응답 데이터에서 선수 구조를 학습하여 전문가가 만든 사전을 대체할 수 있음을 발견합니다. GKT는 학습 가능한 인접 행렬을 종단 간(end-to-end)으로 매개변수화하고, SKT-L은 훈련하면서 선수 관계를 학습하며, PKT는 L1 정규화를 적용해 희소 선수 그래프를 복원하고 이를 정답 구조와 비교해 F1 점수로 평가하며, PSI-KT의 변분 베이지안 프레임워크는 인간이 주석한 선수 관계와 더 잘 정렬되는 방향성 선수 그래프를 기준 모델보다 잘 추론합니다.
 
 - **지식 공백 탐지:** [[knowledge-gap-detection-ai-tas|지식 공백 탐지]]는 학습자에게 기초 개념이 빠져 있는 곳을 찾기 위해 AI 교수 보조에서 그래프 기반 추론을 사용합니다.
-- **[[multimodal]] 및 설명 가능한 추론:** [[multimodal-knowledge-graph-educational-reasoning|멀티모달 지식 그래프]]는 그래프 구조를 여러 콘텐츠 양식으로 확장하고, [[fair-explainable-edu-recommendations|공정하고 설명 가능한 추천]]은 지식 그래프 임베딩과 순차 모델링(하이브리드 HKG-GRU 프레임워크)을 결합합니다.
+- **[[multimodal|멀티모달 AI]] 및 설명 가능한 추론:** [[multimodal-knowledge-graph-educational-reasoning|멀티모달 지식 그래프]]는 그래프 구조를 여러 콘텐츠 양식으로 확장하고, [[fair-explainable-edu-recommendations|공정하고 설명 가능한 추천]]은 지식 그래프 임베딩과 순차 모델링(하이브리드 HKG-GRU 프레임워크)을 결합합니다.
 - **자료 추천을 위한 교육적으로 구조화된 그래프:** [[hybrid-cf-kg-recommendation-multimodal-teaching-2026|Liu, Sun & Song (2026)]]는 각 교수 자료 엔티티를 네 가지 교육적 차원(교수 맥락, 인지 수준, 기술적 특성, 문화적 적응성)으로 분해하고, 그 차원들 위에서 사용자 의존적 의미 유사도를 계산한 뒤, 능력 및 진행도 인식 계수와 협업 필터링을 융합합니다 — 자료를 소비 항목으로 다루는 대신 추천 신호에 [[pedagogy|교육적 구조]]를 직접 부호화하는 것입니다.
 - **온톨로지 기반 지식베이스:** [[ontology-layered-hybrid-knowledge-model-personalized-elearning-2026|Ivanova (2026)]]는 서술 논리(description logic)에 기반한 계층적 하이브리드 지식베이스 아키텍처를 제안하여, 고전 ITS의 단일 온톨로지 모델을 **매핑된 온톨로지들의 시스템(systems of mapped ontologies)**으로 대체하고 — 절차적(규칙 기반), 확률적/퍼지, ML 추출 암묵적 지식을 더하며 — 교육 온톨로지를 기술하고, 발견하고, 재사용하기 위한 메타데이터 프레임워크를 더합니다.
 - **[[scaffolding|스캐폴딩]]과 글쓰기:** [[veriforge-narrative-drafting-scaffolding-2026|Veriforge]]와 [[visual-query-tracer-declarative-logic-learning|시각적 쿼리 추적]]은 서사 작성과 선언적 논리 학습에 그래프 기반 구조를 적용합니다.
@@ -60,11 +61,11 @@ connected_articles: [incipit-axiom-grounded-scaffolding-literary-creation-2026, 
 
 ## LLM 기반 지식 그래프 구축
 
-최근 연구는 교육 콘텐츠에서 지식 그래프를 자동으로 구축하는 데 [[llm|LLM]]을 사용하는 것을 탐구합니다. [[xie-hillm-cd-2026|HiLLM-CD]] 프레임워크는 다중 에이전트 LLM 파이프라인을 사용해 연습문제-개념 연결과 위계적 개념 트리를 생성하여, 전문가 주석에 대한 의존을 줄입니다. 이것은 교육과정 설계와 자동 콘텐츠 조직에서의 더 넓은 [[generative-ai]] 응용, 그리고 평면적 유사도 검색보다 검색 품질을 높일 수 있는 [[rag]](검색 증강 생성)과 연결됩니다.
+최근 연구는 교육 콘텐츠에서 지식 그래프를 자동으로 구축하는 데 [[llm|LLM]]을 사용하는 것을 탐구합니다. [[xie-hillm-cd-2026|HiLLM-CD]] 프레임워크는 다중 에이전트 LLM 파이프라인을 사용해 연습문제-개념 연결과 위계적 개념 트리를 생성하여, 전문가 주석에 대한 의존을 줄입니다. 이것은 교육과정 설계와 자동 콘텐츠 조직에서의 더 넓은 [[generative-ai|생성형 AI]] 응용, 그리고 평면적 유사도 검색보다 검색 품질을 높일 수 있는 [[rag]](검색 증강 생성)과 연결됩니다.
 
 ## 다른 개념과의 관계
 
-지식 그래프는 [[learning-design]](무엇을 가르칠지 정의하기), [[curriculum-design]](어떻게 배열할지), [[learning-analytics]](학생 상호작용 데이터에서 인사이트 추출하기)와 연결됩니다. 지식 그래프는 교육 도메인의 구조화된 표현이 필요한 [[intelligent-tutoring]] 시스템의 기초입니다. AI 에이전트가 교육에서 보편화되면서, 지식 그래프는 [[agentic-ai|에이전트 시스템]]이 추론하는 도메인 구조를 제공합니다 — [[quantum-education-its|ITAS]]와 지식 공백 탐지 교수 보조에서 보이는 패턴입니다.
+지식 그래프는 [[learning-design|학습 설계]](무엇을 가르칠지 정의하기), [[curriculum-design|교육과정 설계]](어떻게 배열할지), [[learning-analytics|학습 분석]](학생 상호작용 데이터에서 인사이트 추출하기)와 연결됩니다. 지식 그래프는 교육 도메인의 구조화된 표현이 필요한 [[intelligent-tutoring|지능형 튜터링]] 시스템의 기초입니다. AI 에이전트가 교육에서 보편화되면서, 지식 그래프는 [[agentic-ai|에이전트 시스템]]이 추론하는 도메인 구조를 제공합니다 — [[quantum-education-its|ITAS]]와 지식 공백 탐지 교수 보조에서 보이는 패턴입니다.
 
 ## 실천을 위한 함의
 

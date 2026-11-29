@@ -63,7 +63,7 @@ Uma plataforma que você hospeda mantém os dados mais perto. O [Amplify GenAI](
 
 Um gateway sobre provedores mistos coloca uma única porta de entrada na frente de vários. Ele carrega cotas, SSO, registro e roteamento regional; a Fontys rodou um para 300 usuários sob um teto mensal de \$500 que nunca foi ultrapassado, e o [MindRouter](/aied/resources/mindrouter/) acrescenta agendamento ponderado por papel e medição de energia.
 
-A inferência própria é a forma mais cara e a mais independente. Os dois serviços da Purdue chegaram a mais de 1000 usuários com 10+ modelos [[open-source]] por cerca de \$100,000 em hardware, antes da equipe. Ela responde a um regulador sem pedir permissão a um fornecedor.
+A inferência própria é a forma mais cara e a mais independente. Os dois serviços da Purdue chegaram a mais de 1000 usuários com 10+ modelos [[open-source|código aberto]] por cerca de \$100,000 em hardware, antes da equipe. Ela responde a um regulador sem pedir permissão a um fornecedor.
 
 A última forma é a IA dentro de ferramentas que você já opera: um tipo de questão do Moodle, o parceiro de IA de uma plataforma de discussão, uma ferramenta de feedback de redações. Pouco esforço e mudança curso a curso, com pouco aprendizado no centro.
 

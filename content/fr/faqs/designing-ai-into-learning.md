@@ -33,6 +33,8 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_faqs: [designing-educational-ai-software, developing-ai-tutor]
+connected_videos: [ai-adapted-learning-designer]
+connected_podcasts: [friction-is-your-friend]
 ---
 
 *Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle.*
@@ -129,4 +131,4 @@ L'efficacité est le but de la refonte. Rédiger des objectifs et des grilles av
 
 ## Où aller ensuite
 
-[[learning-design|Instructional Design]], [[active-learning|Active Learning]] et [[scaffolding]] portent le vocabulaire de la conception. Pour les valeurs par défaut au niveau de l'interaction qui décident si une activité conçue préserve l'apprentissage, voir [[reduce-ai-cheating]] et [[redesign-assessment-ai-era]]. [[designing-educational-ai-software]] couvre la façon dont les mêmes principes contraignent le logiciel lui-même, et [[developing-ai-tutor]] les traduit dans l'architecture d'un tuteur.
+[[learning-design|Instructional Design]], [[active-learning|Active Learning]] et [[scaffolding|l'étayage]] portent le vocabulaire de la conception. Pour les valeurs par défaut au niveau de l'interaction qui décident si une activité conçue préserve l'apprentissage, voir [[reduce-ai-cheating|comment puis-je réduire la triche par IA dans mon cours ?]] et [[redesign-assessment-ai-era|comment repenser l'évaluation pour qu'une note me dise encore quelque chose de défendable sur ce que l'étudiant sait ou sait faire ?]]. [[designing-educational-ai-software|Quelles sont les bonnes pratiques]] couvre la façon dont les mêmes principes contraignent le logiciel lui-même, et [[developing-ai-tutor|quelles sont les bonnes pratiques pour développer un tuteur d'IA efficace ?]] les traduit dans l'architecture d'un tuteur.

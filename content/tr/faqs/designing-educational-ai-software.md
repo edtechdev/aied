@@ -2,6 +2,7 @@
 title: "Etkili Eğitim Yapay Zeka Yazılımı Tasarlamaya Yönelik En İyi Uygulamalar ve İpuçları Nelerdir?"
 created: "2026-10-14T21:30:00-04:00"
 connected_faqs: [developing-ai-tutor, designing-ai-into-learning, making-ai-better-at-supporting-learning]
+connected_podcasts: [friction-is-your-friend]
 weight: 64
 foundations: [learning-design]
 ethics: [accessibility, equity-in-ai-education, pedagogical-safety]
@@ -25,7 +26,6 @@ ai_assist:
     agent: hermes-agent
 updated: "2026-11-21T17:00:00-05:00"
 type: faq
-
 ---
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
@@ -38,7 +38,7 @@ Yanıt, çoğu ürün şartnamesinin varsaydığından daha dar. Eğitim YZ'si, 
 
 **1.** Sistemin neye, öğretmenin neye karar verdiğini yazın. Bu sınır mimari haline gelir.
 
-**2.** Tek istemleri genel bir güvenlik ölçütüne karşı değil, çok turlu ve disiplin duyarlı etkileşimi gerçek [[curriculum-design|müfredata]] karşı değerlendirin.
+**2.** Tek istemleri genel bir güvenlik [[rubrics|ölçütüne]] karşı değil, çok turlu ve disiplin duyarlı etkileşimi gerçek [[curriculum-design|müfredata]] karşı değerlendirin.
 
 **3.** Yanıtları onaylanmış içeriğe dayandırın ve doğrulayan bileşeni konuşan bileşenden ayrı tutun.
 
@@ -62,7 +62,7 @@ Bir ayrıntı bugün ucuz, yarın pahalı: bu öğretmenler modelin akıl yürü
 
 [[pedagogical-safety|Pedagojik Güvenlik]] sentezi, geleneksel güvenlik testinin eğitim için yetersiz olduğunu savunuyor. Bir sistem toksik içerikten kaçınıp yine de yanıtları aşırı açarak, [[misconceptions|yanlış kanıları]] pekiştirerek, yansıtmayı bastırarak, bağımlılığı teşvik ederek ya da öğretim hedeflerinden saparak zarar verebilir.
 
-[[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] [[benchmark]] bu tabloyu sayılara döküyor. Test edilen her modelde, 3,8B açık ağırlıklı modellerden GPT-5-mini'ye kadar, [[pedagogy|pedagojik]] zarar evrenseldi, ölçek güvenliği güvenilir biçimde iyileştirmedi ve başarısızlık oranları tek turlu etkileşimlerde %17,7 iken çok turlu konuşmalarda %77,8'e tırmandı. İhlal örüntüleri derse göre değişti. 11 boyutlu, 48 alt riskli taksonomisi bilişsel, epistemik, [[metacognition|üst bilişsel]], [[motivation|motivasyonel]]-duyuşsal, gelişimsel ve hakkaniyet ile öğretim hizası kategorilerini kapsıyor ve bir test paketi olduğu kadar bir tasarım kontrol listesi olarak da işliyor.
+[[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] [[benchmark|karşılaştırma testi]] bu tabloyu sayılara döküyor. Test edilen her modelde, 3,8B açık ağırlıklı modellerden GPT-5-mini'ye kadar, [[pedagogy|pedagojik]] zarar evrenseldi, ölçek güvenliği güvenilir biçimde iyileştirmedi ve başarısızlık oranları tek turlu etkileşimlerde %17,7 iken çok turlu konuşmalarda %77,8'e tırmandı. İhlal örüntüleri derse göre değişti. 11 boyutlu, 48 alt riskli taksonomisi bilişsel, epistemik, [[metacognition|üst bilişsel]], [[motivation|motivasyonel]]-duyuşsal, gelişimsel ve hakkaniyet ile öğretim hizası kategorilerini kapsıyor ve bir test paketi olduğu kadar bir tasarım kontrol listesi olarak da işliyor.
 
 Tırmanma rakamını test planınız hakkında bir ifade olarak okuyun. Bin tek turlu sondayı geçen bir eğitmen, öğrenci itiraz ettiğinde ya da üçüncü kez sorduğunda beş konuşmanın dördünde başarısız olabilir. Çok turlu test düzeneğini demodan önce kurun.
 
@@ -80,17 +80,17 @@ Değerlendirme ölçütünü ve talimatları öğrencinin denetlediği bağlam p
 
 ## İşi tamamlamak yerine iskeleleyin
 
-Yanıt veren bir sistem, desteklemek için satın alındığı düşünmeyi sona erdirir. Bilete iki parça girer: öğrenci bir şey ortaya koymadan hiçbir çıktının görünmemesini sağlayan bir deneme kapısı ve varış yeri adıyla belirtilmiş bir [[human-in-the-loop-ai|insan yükseltme yolu]]; bir sınıf ürünü için bu, öğretmenin harekete geçebileceği bir biçimde öğretmen demektir. [[scaffolding]] ve [[socratic-method|Sokratik]] örüntü, bir ders planının elle yaptığının ürün halleridir; [[developing-ai-tutor]] tanılama, ipucu basamakları ve geri bildirimi ayrıntılı ele alır.
+Yanıt veren bir sistem, desteklemek için satın alındığı düşünmeyi sona erdirir. Bilete iki parça girer: öğrenci bir şey ortaya koymadan hiçbir çıktının görünmemesini sağlayan bir deneme kapısı ve varış yeri adıyla belirtilmiş bir [[human-in-the-loop-ai|insan yükseltme yolu]]; bir sınıf ürünü için bu, öğretmenin harekete geçebileceği bir biçimde öğretmen demektir. [[scaffolding|İskeleleme]] ve [[socratic-method|Sokratik]] örüntü, bir ders planının elle yaptığının ürün halleridir; [[developing-ai-tutor|Etkili bir YZ eğitmeni geliştirmeye yönelik en i̇yi uygulamalar nelerdir?]] tanılama, ipucu basamakları ve geri bildirimi ayrıntılı ele alır.
 
 ## Erişilebilirliği ve hakkaniyeti şartnameye koyun
 
-Erişilebilirlik gereksinimleri bir sprint için yeterince somut: klavyeyle çalıştırılabilirlik, ekran okuyucu uyumluluğu, altyazılar ve dökümler, uygun karşıtlık, kullanılabilir metin alternatifleri ve yardımcı [[ai-technologies|teknolojilerle]] uyumluluk. YZ ile üretilen erişilebilirlik özellikleri yine de kalite kontrolünden geçmelidir. Bkz. [[accessibility]].
+Erişilebilirlik gereksinimleri bir sprint için yeterince somut: klavyeyle çalıştırılabilirlik, ekran okuyucu uyumluluğu, altyazılar ve dökümler, uygun karşıtlık, kullanılabilir metin alternatifleri ve yardımcı [[ai-technologies|teknolojilerle]] uyumluluk. YZ ile üretilen erişilebilirlik özellikleri yine de kalite kontrolünden geçmelidir. Bkz. [[accessibility|Erişilebilirlik]].
 
-Hakkaniyet testi tüm hattı incelemeli ve toplam doğruluğa güvenmek yerine davranışı dil, engellilik, kültür ve diğer ilgili öğrenen özelliklerine göre ayrıştırmalıdır. Ortalamada iyi, tek bir grupta kötü puan alan bir sistem başarısızlığı o gruba teslim etmiştir. Bkz. [[bias-mitigation]] ve [[equity-in-ai-education|Hakkaniyet]].
+Hakkaniyet testi tüm hattı incelemeli ve toplam doğruluğa güvenmek yerine davranışı dil, engellilik, kültür ve diğer ilgili öğrenen özelliklerine göre ayrıştırmalıdır. Ortalamada iyi, tek bir grupta kötü puan alan bir sistem başarısızlığı o gruba teslim etmiştir. Bkz. [[bias-mitigation|Önyargı azaltma]] ve [[equity-in-ai-education|Hakkaniyet]].
 
 ## Onu kullanacak kişilerle birlikte tasarlayın
 
-[[ko-hughes-vsd-student-centered-its-2026|Ko ve Hughes]], değere duyarlı tasarımı, öğrenme platformu tasarımının tarihsel olarak dışında bırakıldığı bir grupla, topluluk kolej öğrencileri ve öğretim elemanlarıyla bir [[intelligent-tutoring|akıllı özel ders sistemine]] uyguladı. Çözülecek değil yönetilecek değer gerilimleri buldular: şeffaflık ile yorumlanabilirlik, [[privacy|mahremiyet]] ile öğretim içgörüsü, ve [[agency|öğrenci özerkliği]] ile sistem yönlendirmeli [[scaffolding]] arasında. Öğrenciler ham model şeffaflığına kıyasla işbirlikçi, insancıllaştırılmış açıklamaları tercih etti ve prototip, [[explainable-ai]], insan döngüde ve mahremiyet denetimleri boyunca 16 değerle uyumlu özellik kodladı.
+[[ko-hughes-vsd-student-centered-its-2026|Ko ve Hughes]], değere duyarlı tasarımı, öğrenme platformu tasarımının tarihsel olarak dışında bırakıldığı bir grupla, topluluk kolej öğrencileri ve öğretim elemanlarıyla bir [[intelligent-tutoring|akıllı özel ders sistemine]] uyguladı. Çözülecek değil yönetilecek değer gerilimleri buldular: şeffaflık ile yorumlanabilirlik, [[privacy|mahremiyet]] ile öğretim içgörüsü, ve [[agency|öğrenci özerkliği]] ile sistem yönlendirmeli [[scaffolding|i̇skeleleme]] arasında. Öğrenciler ham model şeffaflığına kıyasla işbirlikçi, insancıllaştırılmış açıklamaları tercih etti ve prototip, [[explainable-ai|açıklanabilir YZ]], insan döngüde ve mahremiyet denetimleri boyunca 16 değerle uyumlu özellik kodladı.
 
 [[wang-teacher-ai-co-design-review-2026|Wang, Liu ve Islam'ın]] 28 ampirik çalışmayı kapsayan derlemesi, araç seçmek için bir söz dağarcığı ekliyor. [[generative-ai|Üretken YZ]] ağırlıklı olarak ders planlaması, istem üretimi ve yaratıcı fikir geliştirme için kullanılıyor; YZ ortak tasarımcı olmaktan çok daha sık biçimde asistan ya da içerik üreticisi olarak devrede ve öğretmenlerin hangi aracın hangi tasarım problemine uyduğunu yargılamak için kullanabileceği dört olanak var: verimlilik, yanıt verebilirlik, [[creativity|yaratıcılık]] ve [[equity-in-ai-education|hakkaniyet]].
 
@@ -107,7 +107,6 @@ Daha büyük bir model pedagojiyi düzeltir. Ölçek, 3,8B açık ağırlıklı 
 Öğretmen yedek plandır. Tasarım çalışmasındaki altı öğretmenin hepsi kayıt, uyarı ve geçersiz kılmayı mesleki sorumluluğun bir koşulu olarak istedi. Bir destek talebi geçersiz kılma değildir.
 
 Keyif alma, uyumun yerine geçer. Tasarım yüksek lisans öğrencileriyle yapılan 405 kişilik bir ankette ([[chu-design-students-ai-agent-tam-ttf-2026|Chu ve Liu (2026)]]), görev–teknoloji uyumu [[technology-acceptance-model|algılanan faydanın]] yanında tutuma kendi yolundan taşındı (β = 0,224) ve görevin özellikleri uyumu aracın özelliklerinden daha çok yönlendirdi (β = 0,322'ye karşı 0,266). Algılanan keyif kullanım kolaylığını artırdı ve faydaya hiçbir şey yapmadı (β = −0,033, p = 0,483). Keyif vermek inşa etmeye değer, ama işlevleri ödevin adımlarıyla eşleştirmenin yerini tutmaz.
-
 
 Erişilebilirlik sonraki bir biletir. Ya şartnamededir ya da baştan yazmaya dönüşür; üretilen alternatif metinler ve altyazılar hâlâ insan kontrolü gerektirir.
 
@@ -135,4 +134,4 @@ Erişilebilirlik sonraki bir biletir. Ya şartnamededir ya da baştan yazmaya d�
 
 ## Bundan sonra nereye
 
-[[developing-ai-tutor]] kurulumu, [[designing-ai-into-learning]] ise onu çevreleyen pedagojik varsayılanları ele alır. İşin konuşlandırıldıktan sonra çalışıp çalışmadığı için [[checking-whether-educational-ai-works]]; test planının arkasındaki güvenlik kavramları için [[pedagogical-safety]] ve [[hallucination-risk]]; satın alma bağlamı için [[legal-issues-and-risks]] sayfalarına bakın.
+[[developing-ai-tutor|Etkili bir YZ eğitmeni geliştirmeye yönelik en i̇yi uygulamalar nelerdir?]] kurulumu, [[designing-ai-into-learning|YZ öğrenme deneyiminin i̇çine nasıl tasarınmalıdır?]] ise onu çevreleyen pedagojik varsayılanları ele alır. İşin konuşlandırıldıktan sonra çalışıp çalışmadığı için [[checking-whether-educational-ai-works|bir eğitim YZ'sinin doğru çalışıp çalışmadığını yalnızca i̇yi puan aldığını değil nasıl anlarız?]]; test planının arkasındaki güvenlik kavramları için [[pedagogical-safety|pedagojik]] ve [[hallucination-risk|halüsinasyon riski]]; satın alma bağlamı için [[legal-issues-and-risks|hukukî sorunlar]] sayfalarına bakın.

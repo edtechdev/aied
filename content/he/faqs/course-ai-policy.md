@@ -2,6 +2,7 @@
 title: "כיצד אכתוב מדיניות AI לקורס ואתקשר אותה לסטודנטים?"
 created: "2026-10-12T19:40:00-04:00"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
+connected_podcasts: [design-dont-detect]
 weight: 70
 type: faq
 foundations: [academic-integrity, framing-ai-use-for-students, reducing-ai-misuse]
@@ -168,4 +169,4 @@ ai_assist:
 
 ## לאן להמשיך
 
-ממשל, מדיניות נתונים, רכש ומחזורי ביקורת שייכים ל[[institutional-ai-policy|איך כותבים ומיישמים מדיניות בינה מלאכותית מוסדית?]]; כללים מוסדיים ומחוזיים מחייבים נמצאים אצל [[educational-policy-ai|מדיניות]] ו[[governance|ממשל]]. בנייה מחדש של המשימה כך שציון עוד יתמוך בהסקה ניתנת להגנה נמצאת אצל [[redesign-assessment-ai-era]], הטיעון על אכיפה נמצא ב[[reduce-ai-cheating]], ההחלטה על הגלאי ב[[should-we-use-ai-detectors]], וסכמת התיוג ב[[ai-assessment-scale-reform|Perkins et al., 2026]].
+ממשל, מדיניות נתונים, רכש ומחזורי ביקורת שייכים ל[[institutional-ai-policy|איך כותבים ומיישמים מדיניות בינה מלאכותית מוסדית?]]; כללים מוסדיים ומחוזיים מחייבים נמצאים אצל [[educational-policy-ai|מדיניות]] ו[[governance|ממשל]]. בנייה מחדש של המשימה כך שציון עוד יתמוך בהסקה ניתנת להגנה נמצאת אצל [[redesign-assessment-ai-era|כיצד אתכנן מחדש הערכה כך שציון עדיין יגיד לי משהו הגני על מה שהסטודנט יודע או יכול לעשות?]], הטיעון על אכיפה נמצא ב[[reduce-ai-cheating|כיצד אוכל לצמצם רמאות בבינה מלאכותית בקורס שלי?]], ההחלטה על הגלאי ב[[should-we-use-ai-detectors|האם עלינו להשתמש במזהי בינה מלאכותית?]], וסכמת התיוג ב[[ai-assessment-scale-reform|Perkins et al., 2026]].

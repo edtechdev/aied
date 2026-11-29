@@ -35,7 +35,7 @@ connected_articles: [yip-preservice-lesson-planning-genai-judgement-2026, feng-a
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **教师AI素养（teacher AI competency）** — 教师将AI有效、合乎伦理且公平地融入教学与学习所需的知识、技能与倾向。它超越了单纯的技术工具使用，涵盖[[pedagogy|教学法]]层面的整合、[[assessment|评估素养]]、伦理判断，以及[[ai-literacy|善用AI]]的信心。教师AI素养是[[ai-literacy]]在教师一侧的对应物，并通过[[educational-development|专业发展]]得到培养。它也是[[teacher-role|教师角色]]在AI增强的课堂中如何转型的核心。
+> **教师AI素养（teacher AI competency）** — 教师将AI有效、合乎伦理且公平地融入教学与学习所需的知识、技能与倾向。它超越了单纯的技术工具使用，涵盖[[pedagogy|教学法]]层面的整合、[[assessment|评估素养]]、伦理判断，以及[[ai-literacy|善用AI]]的信心。教师AI素养是[[ai-literacy|AI 素养]]在教师一侧的对应物，并通过[[educational-development|专业发展]]得到培养。它也是[[teacher-role|教师角色]]在AI增强的课堂中如何转型的核心。
 
 ## 值得思考的问题
 
@@ -59,12 +59,12 @@ connected_articles: [yip-preservice-lesson-planning-genai-judgement-2026, feng-a
 - **技术熟练度：** 针对教育目标设计有效的[[prompt-engineering|提示]]，从教学适配性与安全性角度[[ai-ed-evaluation|评估AI]]工具，并实时排查故障。[[genai-pd-ai-pck-learning-gain-2026|一项密集的GenAI专业发展项目]]记录了全部五个AI-PCK成分上的显著增益（总体 *d* = 2.36），表明技术—教学技能是可训练的。
 - **规定智能体工作流：**当教师用自然语言配置聊天机器人时，主导的失败是意图丢失而非事实错误——机器人在53.8%的终端用户对话中跳过了必需的工作流步骤，并在33.4%的对话中省略了期望设置（[[eduwild-teacher-configured-chatbots-failures-2026|Liu 等（2026）]]），因此把有序、明确的步骤写出来本身就是一项可训练的素养维度。
 - **教学知识是决定性的一层。** 一项针对[[k-12|中学]][[ai-education|AI教育]]的跨层次研究（[[pedagogy-first-technology-second-teacher-knowledge-2026|46名教师，2,832名学生]]）发现，单纯的技术性AI知识并不足够——甚至可能略微削弱学生对"AI向善"的认知——而教学性AI知识则驱动了学生的认知及其学习AI的意愿。因此，素养框架应把教学性AI知识作为枢纽维度来赋权，而不是当作可有可无的软性附加项。
-- **教学整合：** 将AI使用映射到学习目标，设计支持学生[[metacognition|元认知]]与自我[[regulation|调节]]的[[scaffolding]]，并把AI整合进[[learning-design|教学设计]]。[[ai-tpack-teacher-multi-agent-workflow|AI-TPACK研究]]刻画了教师如何通过多[[agentic-ai|智能体]]工作流来组合技术、教学与内容知识，而[[teacher-ai-teaming-five-levels|五级教师—AI协作框架]]（交易型 → 协同型）则捕捉了[[generative-ai|GenAI]]可能替代、补充还是增强教师能力的不同方式。
+- **教学整合：** 将AI使用映射到学习目标，设计支持学生[[metacognition|元认知]]与自我[[regulation|调节]]的[[scaffolding|脚手架]]，并把AI整合进[[learning-design|教学设计]]。[[ai-tpack-teacher-multi-agent-workflow|AI-TPACK研究]]刻画了教师如何通过多[[agentic-ai|智能体]]工作流来组合技术、教学与内容知识，而[[teacher-ai-teaming-five-levels|五级教师—AI协作框架]]（交易型 → 协同型）则捕捉了[[generative-ai|GenAI]]可能替代、补充还是增强教师能力的不同方式。
 - **研究素养：** 用 AI 进行课堂数据分析是教师专长中一个可训练的维度；一项为期六周、有 105 名[[chemistry-education|化学]]教师参与的 AI 支持项目在所有测量维度上都产生了前后测增益（Cohen dz 0.47 到 0.63，p < 0.001）（[[ussenbay-chemistry-teachers-ai-professional-development-2026|Ussenbay 等（2026）]]）。它还把教师对 AI 的感知从检索与写作转向研究规划与基于数据的决策。
-- **评估素养：** 评估AI生成的内容与学生的AI产出，并理解当学生使用AI时[[assessment-validity|效度]]如何发生变化。这与[[automated-assessment]]、[[ai-detection]]以及更广义的[[assessment]]再设计议程相连。就推荐系统而言，这还延伸到判断AI的解释是否真正可理解、具有教学意义：[[xai-teachers-trust-edtech-recommendations-2026|Feldman-Maggor等人（2025）]]发现，当解释以领域（课程）语言表述而非暴露原始模型特征时，教师对AI分组建议的信任度更高——这是一种要求并评判[[explainable-ai|解释质量]]、而非接受不透明产出的技能。
-- **模型选择与提示设计是可展示的技能：** 工具性[[ai-literacy]]包含知道该用哪个模型、如何表述任务。[[teacher-ai-literacy-prompt-feedback-quality-2026|Jacobsen等人（2026）]]让ChatGPT-4、Claude 3与Gemini Advanced在四组系统性变化的提示下，对153名职前教师的备课目标进行批评（研究1共 N = 240条反馈，研究2为345条），[[feedback]]按九个质量类别评分。仅模型选择就解释了评分质量方差的26.9%（研究2为18.4%），提示设计在此之上又显著增加了15.9%（5.7%）；唯一具有决定性的提示特征是领域专属技术语言，将其移除会显著降低质量（β = −0.412），而在研究1中添加示例、删除思维链指令并无显著差异。他们的解读——学科术语既能解锁训练数据中的相关内容，又像角色提示那样把请求框定为专业请求——再加上"使用当前能力最强的前沿模型"这一经验法则，使模型选择成为一种教学决策而非技术决策。
+- **评估素养：** 评估AI生成的内容与学生的AI产出，并理解当学生使用AI时[[assessment-validity|效度]]如何发生变化。这与[[automated-assessment|自动化评估]]、[[ai-detection|人工智能检测]]以及更广义的[[assessment|评估]]再设计议程相连。就推荐系统而言，这还延伸到判断AI的解释是否真正可理解、具有教学意义：[[xai-teachers-trust-edtech-recommendations-2026|Feldman-Maggor等人（2025）]]发现，当解释以领域（课程）语言表述而非暴露原始模型特征时，教师对AI分组建议的信任度更高——这是一种要求并评判[[explainable-ai|解释质量]]、而非接受不透明产出的技能。
+- **模型选择与提示设计是可展示的技能：** 工具性[[ai-literacy|AI 素养]]包含知道该用哪个模型、如何表述任务。[[teacher-ai-literacy-prompt-feedback-quality-2026|Jacobsen等人（2026）]]让ChatGPT-4、Claude 3与Gemini Advanced在四组系统性变化的提示下，对153名职前教师的备课目标进行批评（研究1共 N = 240条反馈，研究2为345条），[[feedback|反馈]]按九个质量类别评分。仅模型选择就解释了评分质量方差的26.9%（研究2为18.4%），提示设计在此之上又显著增加了15.9%（5.7%）；唯一具有决定性的提示特征是领域专属技术语言，将其移除会显著降低质量（β = −0.412），而在研究1中添加示例、删除思维链指令并无显著差异。他们的解读——学科术语既能解锁训练数据中的相关内容，又像角色提示那样把请求框定为专业请求——再加上"使用当前能力最强的前沿模型"这一经验法则，使模型选择成为一种教学决策而非技术决策。
 - **视觉表征本身就是一个可测量的维度。** [[chen-ai-visualization-teaching-competency-scale-2026|Chen 等人（2026）]]在中国西部五个省份的 566 名教师中验证了一份五维度量表，用于生成、判断并据以行动视觉表征，各分量表的 alpha 从 0.911 到 0.934；它测量的是自报能力，没有重测信度，也没有对实践的观察。
-- **合乎伦理与批判性的使用：** 识别AI产出中的[[bias-mitigation|偏见]]，保护学生数据（[[privacy]]），并确保公平的结果（[[equity-in-ai-education]]）。[[llm-cultural-relevance-k12|文化相关的AI使用]]考察教师如何用LLM使材料多样化，而非强化主导规范。
+- **合乎伦理与批判性的使用：** 识别AI产出中的[[bias-mitigation|偏见]]，保护学生数据（[[privacy|隐私]]），并确保公平的结果（[[equity-in-ai-education|公平性]]）。[[llm-cultural-relevance-k12|文化相关的AI使用]]考察教师如何用LLM使材料多样化，而非强化主导规范。
 - **伦理责任是分散的，而非个人的。** 在七个国家案例中，教师被定位为AI使用的道德守门人，却缺乏制度性与认识论支持，因此伦理AI素养必须延伸到批判性与政治能动性，而非止于技术技能（[[raffaghelli-situated-ai-ethics-2026|Raffaghelli等人（2026）]]）。
 - **信心与态度：** 教师的[[self-efficacy|信心]]塑造其采用行为。[[teacher-ai-adoption-confidence|采用研究]]发现，信心、支持与感知效用驱动教师是否真正使用AI，而[[ai-pedagogical-orientation|教师的取向]]则塑造其在研究与教学中的采用。
 
@@ -120,7 +120,7 @@ connected_articles: [yip-preservice-lesson-planning-genai-judgement-2026, feng-a
 - **密集、有理论根基的项目：** [[genai-pd-ai-pck-learning-gain-2026|一项密集的GenAI专业发展项目]]覆盖163名教师/职前教师，在全部AI-PCK成分上产生显著增益，其中职前教师受益最大。[[teacher-education-ai-literacy-sdt-2026|基于自我决定理论的专业发展]]表明，支持需求满足的训练能提升教师的AI素养、态度与[[student-engagement|参与度]]，同时降低焦虑。
 - **[[design-based-research|设计本位]]与整合式路径：** [[genai-literacy-training-teacher-education-dbr-2026|基于DBR的GenAI素养训练]]针对过度偏重技术知识与前GenAI工具的问题；[[rail-ed-genai-literacy-teacher-education|整合性、发展性框架]]与[[sec-ai-literacy-narrative-review-2026|社会情感素养的整合]]把素养拓宽到纯技术之外。
 - **探究与真实实践：** [[quest-ai-inquiry-preservice-teachers|AI支持的探究模式]]在职前教师中建构AI素养与真实表现。
-- **情境特定的准备度：** [[sangwa-epiq-ai-faculty-readiness-2026|EPIQ-AI准备度框架]]强调，教师准备度是一个社会技术问题，需要教师能力、[[governance]]与质量保障的对齐。
+- **情境特定的准备度：** [[sangwa-epiq-ai-faculty-readiness-2026|EPIQ-AI准备度框架]]强调，教师准备度是一个社会技术问题，需要教师能力、[[governance|AI 治理]]与质量保障的对齐。
 - **支持必须按经验与AI熟练度差异化。** [[choi-teacher-ai-interaction-lesson-design-2026|Choi等人（2026）]]发现，教师在备课中实际如何与AI互动，取决于教学经验与AI熟练度的*交互*，而非任一单独因素。经验丰富且AI熟练度高的教师会批判性地按情境调整AI产出（重新提示、扩展），而新手——即便是技术上流利的——往往直接接受AI回应，很少考虑学生与情境。这主张按画像设计专业发展：为新手提供回应评估清单与提示模板，为AI熟练度较低的经验教师提供动手技能培养。
 - **时间上的收益本身取决于经验与信心，而非仅取决于支持的设计。**在[[roy-aila-lesson-planning-teacher-choices-2026|Roy 等（2026）]]对一项AI备课助手的试验中，学科知识信心较低、教学知识较低、从业时间较短或对技术信心较高的教师，工作量减少更大。因此，熟练度与信心是该干预效应的一部分，而不仅是其被采用的一部分。
 
@@ -166,7 +166,7 @@ connected_articles: [yip-preservice-lesson-planning-genai-judgement-2026, feng-a
 
 ## 教师 AI 素养与转型中的教师角色
 
-随着AI接管常规的教学与评估任务，教师独特的贡献转向编排、判断与关系：决定何时以及如何使用AI，为[[agency|学生能动性]]与批判性使用提供支架，确保公平，并提供AI无法给予的社会与情感支持。这把教师素养重新框定为围绕[[human-in-the-loop-ai|人在回路]]的监督、[[ethics|伦理判断]]，以及[[self-regulated-learning|支持自我调节学习]]——并与[[teacher-role]]和[[cognitive-offloading|防范过度依赖]]相连。
+随着AI接管常规的教学与评估任务，教师独特的贡献转向编排、判断与关系：决定何时以及如何使用AI，为[[agency|学生能动性]]与批判性使用提供支架，确保公平，并提供AI无法给予的社会与情感支持。这把教师素养重新框定为围绕[[human-in-the-loop-ai|人在回路]]的监督、[[ethics|伦理判断]]，以及[[self-regulated-learning|支持自我调节学习]]——并与[[teacher-role|教师角色]]和[[cognitive-offloading|防范过度依赖]]相连。
 
 ## 实践启示
 

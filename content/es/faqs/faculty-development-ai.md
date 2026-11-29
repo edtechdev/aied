@@ -3,6 +3,8 @@ title: "¿Cómo diseño un desarrollo profesional docente en IA que cambie realm
 created: "2026-09-22T18:29:07-04:00"
 updated: "2026-11-23T14:15:00-05:00"
 connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
+connected_videos: [educators-ai-evolution]
+connected_podcasts: [orchestrators-not-sages]
 weight: 65
 type: faq
 foundations: [educational-development, teacher-role, teacher-ai-competency]
@@ -166,4 +168,4 @@ Un mandato institucional sostendrá el programa. El coeficiente de Kazajistán s
 
 ## Adónde ir después
 
-[[faculty-ai-competencies]] cubre el objetivo de competencia en sí, y [[teacher-ai-competency|Competencia docente en IA]] y [[educational-development|Desarrollo del profesorado]] recogen el material marco que hay detrás. Para estructurar la IA en un curso y no en un taller, véase [[designing-ai-into-learning]]; para el panorama institucional más amplio, [[top-10-findings-ai-education-instructors]] e [[institutional-ai-policy]].
+[[faculty-ai-competencies|¿Qué competencias necesita el profesorado en relación con la IA?]] cubre el objetivo de competencia en sí, y [[teacher-ai-competency|Competencia docente en IA]] y [[educational-development|Desarrollo del profesorado]] recogen el material marco que hay detrás. Para estructurar la IA en un curso y no en un taller, véase [[designing-ai-into-learning|¿Cómo se debería diseñar la IA dentro de la experiencia de aprendizaje?]]; para el panorama institucional más amplio, [[top-10-findings-ai-education-instructors|¿Cuáles son los 10 hallazgos principales de la investigación sobre IA en educación que el profesorado debería conocer?]] e [[institutional-ai-policy|¿Cómo redactamos]].

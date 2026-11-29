@@ -1,14 +1,16 @@
 ---
 title: "我应当如何把人工智能素养融入我的课程？"
 created: "2026-09-22T19:48:12-04:00"
-updated: "2026-11-15T15:43:33-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 type: faq
 weight: 86
 foundations: [ai-literacy, cognitive-offloading, learning-design]
+connected_podcasts: [friction-is-your-friend]
+connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
 assessment: [assessment]
 level: [higher ed]
 audience: [instructors, instructional designers]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:39:42-05:00"
 translation_of: faqs/incorporating-ai-literacy
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
@@ -71,7 +73,7 @@ ai_assist:
 
 要把这当作一种你要教的能力，因为它不会随学科知识自动到来。在计算机教育的综合研究中，学生在改正 AI 生成代码上的表现显著*差于*在传统编程[[summative-assessment|考试]]任务上的表现。这是直接证据：评价和修复输出不会自动从一般学科技能迁移，而且没有教学，学生会重新提交错误的作业而毫无察觉。该综述把这纳入其 VIE 框架（Verification、Implementation、Equity），并主张批判性参与应当成为学生作业中一个计分的、可观察的组成部分，称之为“连接该文献中每一项有效干预的共同机制”。
 
-实务版本：评分量表里一行给你期望他们抓住的错误，一行给修复，一行给理由。如果批评不带分数，它出门时就只有三句话。
+实务版本：[[rubrics|评分量表]]里一行给你期望他们抓住的错误，一行给修复，一行给理由。如果批评不带分数，它出门时就只有三句话。
 
 ## 让它针对你的学科，并重复
 
@@ -163,4 +165,4 @@ AI 素养就是教提示词。提示词是可见的那部分。学生可以在�
 
 ## 接下来去哪里
 
-[[ai-literacy-evidence|关于高等教育中 AI 素养干预的证据如何？]]是对这个基础有多强、在哪里变薄的诚实评估。[[how-ai-impacts-students]]讲学生一侧，[[verify-ai-output]]讲学生需要的核查习惯，而如果你要做的是测量工具而不是课程，[[ai-literacy-assessment-misalignment]]是该去的地方。[[cognitive-offloading]]解释了“先承诺”规则底下的机制。
+[[ai-literacy-evidence|关于高等教育中 AI 素养干预的证据如何？]]是对这个基础有多强、在哪里变薄的诚实评估。[[how-ai-impacts-students|人工智能正在如何影响学生？]]讲学生一侧，[[verify-ai-output|我该如何教学生核查人工智能的输出？]]讲学生需要的核查习惯，而如果你要做的是测量工具而不是课程，[[ai-literacy-assessment-misalignment|Zhang (2026)]]是该去的地方。[[cognitive-offloading|认知外包]]解释了“先承诺”规则底下的机制。

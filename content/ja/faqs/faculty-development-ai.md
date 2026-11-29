@@ -1,9 +1,11 @@
 ---
 title: "本当に教育実践を変えるAIファカルティ・ディベロップメントを設計するには、どうすればよいですか？"
 created: "2026-10-10T23:04:27-04:00"
-updated: "2026-11-07T20:21:19-05:00"
-source_updated: "2026-11-06T13:59:54-05:00"
+updated: "2026-11-29T04:35:00-05:00"
+source_updated: "2026-11-20T08:06:12-05:00"
 connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
+connected_videos: [educators-ai-evolution]
+connected_podcasts: [orchestrators-not-sages]
 weight: 65
 type: faq
 foundations: [educational-development, teacher-role, teacher-ai-competency]
@@ -42,7 +44,7 @@ pedagogy: [tpack]
 
 **2.** 検証、開示、リスク管理を作業用テンプレートの中に置き、実際に使われるようにしてください。不安を抱える参加者が、その不安を置く場所を持てます。
 
-**3.** 時間は評価とルーブリックに費やしてください。事前測定で最も弱い領域であり、測定された伸びが最も大きい領域です。
+**3.** 時間は評価と[[rubrics|ルーブリック]]に費やしてください。事前測定で最も弱い領域であり、測定された伸びが最も大きい領域です。
 
 **4.** [[discipline-specific-aied|分野別]]のコホートを運営し、その中で経験に応じて分化させてください。
 
@@ -158,4 +160,4 @@ pedagogy: [tpack]
 
 ## 次に読むもの
 
-[[faculty-ai-competencies]]はコンピテンシーの目標そのものを扱い、[[teacher-ai-competency|教員のAIコンピテンシー]]と[[educational-development|教員開発]]がその背後の枠組みの材料を担っています。ワークショップではなくコースにAIを組み込む構造については[[designing-ai-into-learning]]を、より広い制度的な見取り図については[[top-10-findings-ai-education-instructors]]と[[institutional-ai-policy]]をご覧ください。
+[[faculty-ai-competencies|教員にはAIに関してどのような能力が必要ですか?]]はコンピテンシーの目標そのものを扱い、[[teacher-ai-competency|教員のAIコンピテンシー]]と[[educational-development|教員開発]]がその背後の枠組みの材料を担っています。ワークショップではなくコースにAIを組み込む構造については[[designing-ai-into-learning|AI は学習体験にどう設計されるべきか？]]を、より広い制度的な見取り図については[[top-10-findings-ai-education-instructors|教員が知っておくべき、教育分野のAI研究における重要な10の知見とは何ですか?]]と[[institutional-ai-policy|機関の AI 方針をどう書き、どう実施するか？]]をご覧ください。

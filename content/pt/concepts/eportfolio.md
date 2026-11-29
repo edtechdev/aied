@@ -28,7 +28,7 @@ connected_articles: [ni-lam-multiliteracies-ai-portfolio-2026, sutama-chatgpt-ep
 
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
 
-> **E-portfólio (e-portfolio)** — uma coleção digital do trabalho de um estudante, de suas reflexões e de evidências de desempenho, usada para [[assessment|avaliação]], aprendizagem e avaliação institucional. Na era da IA, os e-portfólios emergiram como uma forma de avaliação relativamente **robusta à IA e assistida por IA**: eles capturam o *processo* da aprendizagem (raciocínio, redação, reflexão), e não apenas o artefato final, tornando-os valiosos diante do colapso do artefato como proxy, e a [[generative-ai|IA generativa]] pode apoiar sua criação, seu [[feedback]] e sua avaliação.
+> **E-portfólio (e-portfolio)** — uma coleção digital do trabalho de um estudante, de suas reflexões e de evidências de desempenho, usada para [[assessment|avaliação]], aprendizagem e avaliação institucional. Na era da IA, os e-portfólios emergiram como uma forma de avaliação relativamente **robusta à IA e assistida por IA**: eles capturam o *processo* da aprendizagem (raciocínio, redação, reflexão), e não apenas o artefato final, tornando-os valiosos diante do colapso do artefato como proxy, e a [[generative-ai|IA generativa]] pode apoiar sua criação, seu [[feedback|retroalimentação]] e sua avaliação.
 
 ## Perguntas para refletir
 

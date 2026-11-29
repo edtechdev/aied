@@ -51,7 +51,7 @@ ai_assist:
 
 ## 当意向与行为分道而行
 
-这一理论对实践者最有用的贡献，是它让意向与行为之间的落差变得可见。[[zhang-ai-learning-tools-tpb-high-school-2026|Zhang 的]]焦虑学生仍然计划使用 AI，却报告更少的[[help-seeking]]、更少的答案核查与更少的实际使用。[[anxiety-and-stress|焦虑]]让意向保持完整，却缩小了行为，这与“学生不情愿”的说法所预测的正好相反。
+这一理论对实践者最有用的贡献，是它让意向与行为之间的落差变得可见。[[zhang-ai-learning-tools-tpb-high-school-2026|Zhang 的]]焦虑学生仍然计划使用 AI，却报告更少的[[help-seeking|求助行为（Help-Seeking）]]、更少的答案核查与更少的实际使用。[[anxiety-and-stress|焦虑]]让意向保持完整，却缩小了行为，这与“学生不情愿”的说法所预测的正好相反。
 
 同样的分离出现在披露研究中，而那里的行为在政治上才是要紧的。[[gonsalves-student-non-compliance-ai-declarations-2025|Gonsalves 及其同事]]发现大多数学生在强制性的封面页上未申报 AI 使用，并把这一遗漏框定为策略性的。[[liu-genai-truthful-declaration-tpb-deterrence-2026|Liu 的]]威慑检验使这一点更尖锐：对隐瞒更重的预期惩罚，伴随着更不利的态度与更低的申报信心，这与威慑模型的预期相反。
 

@@ -43,7 +43,7 @@ Ogni elemento è fondato su un articolo pubblicato, ed è possibile espandere la
 
 ## A chi è rivolto
 
-A studenti, insegnanti e ricercatori che vogliono uno stimolo privato per esaminare le proprie abitudini con l'IA, e a corsi che vogliono uno spunto di discussione sul [[cognitive-offloading]] senza raccogliere dati su nessuno. Poiché non memorizza nulla, può essere usato in una classe senza un accordo istituzionale sui dati — il compromesso è che non può nemmeno dire nulla sugli studenti come gruppo.
+A studenti, insegnanti e ricercatori che vogliono uno stimolo privato per esaminare le proprie abitudini con l'IA, e a corsi che vogliono uno spunto di discussione sul [[cognitive-offloading|offloading cognitivo]] senza raccogliere dati su nessuno. Poiché non memorizza nulla, può essere usato in una classe senza un accordo istituzionale sui dati — il compromesso è che non può nemmeno dire nulla sugli studenti come gruppo.
 
 ## Note
 

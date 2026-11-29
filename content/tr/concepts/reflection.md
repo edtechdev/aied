@@ -59,12 +59,12 @@ Farklılaştıkları nokta, her birinin geride ne bıraktığı ve hangi kanıt�
 
 | Kavram | Temel sorusu | Geride bıraktığı | Yansıtmayla ilişkisi |
 |---|---|---|---|
-| [[metacognition]] | Bunu anlıyor muyum ve ne kadar eminim? | çoğu zaman anda verilen bir yargı | İzleme hiç kayıt olmadan gerçekleşebilir; yansıtma, izlemenin beslediği kasıtlı incelemedir |
-| [[self-assessment]] | Çalışmam bu ölçütlere göre ne kadar iyi? | bir derecelendirme, bir puan, bazen bir gerekçe | Yansıtmanın yaygın bir *içeriği*; öz değerlendirme yazılı yansıtma gerektirmez ve yansıtma performanstan çok deneyimle ilgili olabilir |
-| [[self-regulated-learning]] | Hedefim ne, hangi stratejiyi kullanıyorum ve neyi değiştiriyorum? | planlama-izleme-uyarlama döngüsü | Yansıtma döngünün içindeki bir evredir, döngünün kendisi değil |
-| [[eportfolio]] | Çalışma nerede yaşıyor ve küratörlüğü nasıl yapılıyor? | yorumlarla birlikte bir araya getirilmiş eserler kümesi | Kap; küratörlük ancak birisi öğrenenden seçimleri açıklamasını istediğinde yansıtmaya dönüşür |
-| [[experiential-learning]] | Hangi deneyimden yararlanıyorum? | eylem ve soyutlama döngüsü | Yansıtmanın üzerinde çalıştığı malzemeyi sağlar |
-| [[feedback]] | Bu bilgiyle ne yapıyorum? | bir alım, bir revizyon | Yansıtmanın en yaygın nesnesi |
+| [[metacognition|metabiliş]] | Bunu anlıyor muyum ve ne kadar eminim? | çoğu zaman anda verilen bir yargı | İzleme hiç kayıt olmadan gerçekleşebilir; yansıtma, izlemenin beslediği kasıtlı incelemedir |
+| [[self-assessment|öz değerlendirme]] | Çalışmam bu ölçütlere göre ne kadar iyi? | bir derecelendirme, bir puan, bazen bir gerekçe | Yansıtmanın yaygın bir *içeriği*; öz değerlendirme yazılı yansıtma gerektirmez ve yansıtma performanstan çok deneyimle ilgili olabilir |
+| [[self-regulated-learning|öz düzenlemeli öğrenme]] | Hedefim ne, hangi stratejiyi kullanıyorum ve neyi değiştiriyorum? | planlama-izleme-uyarlama döngüsü | Yansıtma döngünün içindeki bir evredir, döngünün kendisi değil |
+| [[eportfolio|E-Portfolyo]] | Çalışma nerede yaşıyor ve küratörlüğü nasıl yapılıyor? | yorumlarla birlikte bir araya getirilmiş eserler kümesi | Kap; küratörlük ancak birisi öğrenenden seçimleri açıklamasını istediğinde yansıtmaya dönüşür |
+| [[experiential-learning|deneyimsel öğrenme]] | Hangi deneyimden yararlanıyorum? | eylem ve soyutlama döngüsü | Yansıtmanın üzerinde çalıştığı malzemeyi sağlar |
+| [[feedback|geri bildirim]] | Bu bilgiyle ne yapıyorum? | bir alım, bir revizyon | Yansıtmanın en yaygın nesnesi |
 
 Bunları ayrı tutmanın pratik sonucu, her birinin puanlanacak farklı bir şeyi adlandırmasıdır. Metabilişsel bir yargı doğrudur ya da yanlış kalibredir. Bir öz değerlendirme isabetlidir ya da şişirilmiştir. Bir yansıtma özgüldür ya da geneldir, kanıtlanmıştır ya da desteksizdir ve bu, öğrenenin durumunun değil metnin bir özelliğidir.
 
@@ -106,7 +106,7 @@ Aynı gösterge paneli iskelesi, yansıtıcı yazmada analitik ve değerlendiric
 
 Yapı genellikle üç araçla teslim edilir ve her birinin kendi başarısızlık kipi vardır.
 
-**Rutin günlük tutma**, motivasyon çürümesine yenilir. [[scheu-mobile-chatbot-journaling-motivation-2026|Scheu ve ark. (2026)]], 179 Alman üniversite öğrencisiyle 22 gün boyunca ve 12 haftalık bir izlemeyle randomize 2×2 saha deneyi yürüttü; örnek temelli yedi günlük bir kursu ve taslakları özetleyen, açıklayıcı sorular soran ve alternatif formülasyonlar öneren bir [[llm]] günlük asistanını sınadı. Zor problem, istemi tasarlamak değil rutini sürdürmekti.
+**Rutin günlük tutma**, motivasyon çürümesine yenilir. [[scheu-mobile-chatbot-journaling-motivation-2026|Scheu ve ark. (2026)]], 179 Alman üniversite öğrencisiyle 22 gün boyunca ve 12 haftalık bir izlemeyle randomize 2×2 saha deneyi yürüttü; örnek temelli yedi günlük bir kursu ve taslakları özetleyen, açıklayıcı sorular soran ve alternatif formülasyonlar öneren bir [[llm|büyük dil modelleri]] günlük asistanını sınadı. Zor problem, istemi tasarlamak değil rutini sürdürmekti.
 
 **[[eportfolio|Portfolyolar]]**, kap eylemin yerini aldığında başarısız olur. [[ni-lam-multiliteracies-ai-portfolio-2026|Ni ve Lam (2026)]], 50 birinci sınıf Turizm Yönetimi öğrencisini 16 hafta boyunca WordPress e-portfolyolarında izledi; GenAI burada geri bildirim sağlayıcı ve akran ve [[teacher-role|öğretmen]] yorumlarının sentezleyicisiydi ve çok okuryazarlık gelişimi üç evrede izlendi. [[sutama-chatgpt-eportfolio-speaking-2026|Sutama (2026)]], e-portfolyo değerlendirmesiyle hizalanmış ChatGPT'yi 60 mesleki EFL öğrencisinde bir kontrol grubuna karşı sınadı ve büyük bir bileşik etki buldu (Wilks' λ = 0,476, p < .001, kısmi η² = 0,524); konuşma 82,733'e karşı 78,833 ve [[feedback-literacy|geri bildirim okuryazarlığı]] 79,666'ya karşı 71,762 idi.
 
@@ -161,7 +161,7 @@ Yukarıdaki başarısızlık kiplerinin çoğunu atlatan bir başlangıç istemi
 - **Uzunluk yerine sıklığı yeğleyin.** Her denemeden sonra kısa bir kayıt alışkanlığı sürdürür; dönem sonunda uzun bir kayıt, yansıtıcı etiketi olan tek bir yazma görevidir.
 - **Portfolyoya yansıtıcı bir denetim noktası verin.** Her küratörlük noktasında bir yorum zorunluluğu olmadan e-portfolyo, bitmiş ürünlerden oluşan bir müzeye dönüşür.
 - **Uzmanlığa uyarlayın.** Daha az deneyimli öğretmenler zamanı temel engel olarak gösterir; deneyimli öğretmenler ise öğrenci performansını izlemeyi gösterir; dolayısıyla bütün bir kadro için tek bir yansıtma arayüzü iki gruba da hizmet etmez.
-- **Araç erişimini hazırlıkla eşleştirin.** Metabilişsel strateji eğitimi ve Sokratik bir YZ ortağı, öğretmen adayı deneyinde tek başına yazılı yansıtma kalitesini iyileştirdi; bu da hazırlığın araç için isteğe bağlı olmayan [[scaffolding]] olduğunu düşündürür.
+- **Araç erişimini hazırlıkla eşleştirin.** Metabilişsel strateji eğitimi ve Sokratik bir YZ ortağı, öğretmen adayı deneyinde tek başına yazılı yansıtma kalitesini iyileştirdi; bu da hazırlığın araç için isteğe bağlı olmayan [[scaffolding|i̇skeleleme]] olduğunu düşündürür.
 
 ## Yaygın yanlış anlamalar
 

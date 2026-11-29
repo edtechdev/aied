@@ -27,7 +27,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [critical-thinking, constructivist, writing-education, student-experience, generative-ai, reducing-ai-misuse, authentic-assessment, collaborative-learning, design-thinking, problem-solving, inquiry-based-learning, cognitive-offloading, scaffolding, arts-and-media-education]
-connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-configurations-creative-phases-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, bicer-genai-pd-math-creativity-2026, incipit-axiom-grounded-scaffolding-literary-creation-2026, jin-emergent-learner-agency-implicit-hai-2026, chatgpt-critical-creative-thinking-review, enhancing-creative-writing-with-robot-llm-integration-the-interplay-of-embodimen, t2i-competence-paradox-2026, mujib-ai-ibl-creative-math-2026, flowcode-ai-creative-coding, trikonet-trivalence-co-creativity-2026, genai-creativity-k12-scoping-review-2026, multi-agent-llm-social-learning, genai-dependence-research-creativity-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, ai-dependence-creativity-motivation-literacy-2026, ai-exemplar-attribution-creativity-education-2026]
+connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-configurations-creative-phases-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, bicer-genai-pd-math-creativity-2026, incipit-axiom-grounded-scaffolding-literary-creation-2026, jin-emergent-learner-agency-implicit-hai-2026, chatgpt-critical-creative-thinking-review, enhancing-creative-writing-with-robot-llm-integration-the-interplay-of-embodimen, t2i-competence-paradox-2026, mujib-ai-ibl-creative-math-2026, flowcode-ai-creative-coding, trikonet-trivalence-co-creativity-2026, genai-creativity-k12-scoping-review-2026, multi-agent-llm-social-learning, genai-dependence-research-creativity-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, ai-dependence-creativity-motivation-literacy-2026, ai-exemplar-attribution-creativity-education-2026, zhang-teachers-judge-creativity-genai-2026, koirala-llm-creativity-knowledge-scoping-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -52,14 +52,14 @@ connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-c
 
 - **模态要与创造阶段匹配。**在一项有 120 名艺术与设计学生的 2 × 2 实验中，发散阶段使用文本式 AI 在发散性创造表现上优于图像生成式 AI（均值差 0.823，Holm 校正后 p < 0.001）（[[wei-genai-configurations-creative-phases-2026|Wei 与 Li（2026）]]）。图像生成的收敛优势未通过 Holm 校正（校正后 p = 0.052），且没有任何序列——包括文生图——在最终创造表现上胜过其他方案。阶段层面的增益并未累加为更优的产品。
 
-- **同质化风险：**单一模型协助能减少学生间想法的多样性，因此同一模型产生收敛的输出。这是对[[writing-education]]与[[design-education|设计教育]]中创造力的直接威胁。
+- **同质化风险：**单一模型协助能减少学生间想法的多样性，因此同一模型产生收敛的输出。这是对[[writing-education|写作]]与[[design-education|设计教育]]中创造力的直接威胁。
 
 - **同质化是部署的属性，而非 AI 协助本身的属性。**在一项有 247 名参与者参与的写作实验中，单模型与双模型协助都提升了作文质量（相对对照 Δ = 0.332 与 0.234），然而只有双模型条件把跨参与者的想法多样性恢复到基线（[[multi-agent-llm-social-learning|Kumar 等人（2026）]]）。本页所警告的收敛输出，是由所有人使用的*同一个*模型产生的，因此设计杠杆是助手的数量与差异度，而不是 AI 的有无。
 
 - **保护创造能动性：**把学习者的生成性过程留在回路中——先起草的例行、要求原创综合、并用 AI 挑战而非取代——保存了产生持久学习的创造性工作。
 - **摩擦不等于创造收益。**对立面 AI 人格在 38.2% 的小组中驱动了挑战与反思话语，却未产生可测量的创造表现改进，因此更丰富的交互模式不是创造力的证据（[[jin-emergent-learner-agency-implicit-hai-2026|Jin 等人（2026）]]）。
-- **一张 K–12 田野地图：生成式 AI 主要*增强*创造力，很少*测量*它。**一项遵循 PRISMA 的[[meta-analysis-systematic-review|范围综述]]（45 项研究，2017–2025）把 K–12 文献分为四种用途——创造力[[assessment|评估]]（4 项研究）、人—AI 共创（3）、[[stakeholders|利益相关者]]的感知（14）与创造力增强（34）——并显示该领域仍多么狭窄：以语言为基础的讲故事与写作挤掉了几乎一切，而[[music-education|音乐]]、[[embodied-learning|具身]]与空间工作及[[equity-in-ai-education|公平]]导向的研究几乎缺席。保留作者身份的目的性构建[[scaffolding|支架]]（语音输入、故事板、发散的"多选项"提示）优于现成平台，且[[llm]]模型在发散思维上的评分接近人类评分者；然而作者自己的关切与本页追踪的同质化相同——语言多样性收缩、风格趋同、被 AI 污染的训练数据与共写中的[[metacognition|元认知]]懒惰——他们用 Runco 的术语"人工创造力"来概括它：看起来有创造而没有背后人类体验的输出。过度依赖作为风险在感知、共创与[[curriculum-design|课程]]研究中同样重现（[[genai-creativity-k12-scoping-review-2026]]）。
-- **共创是一种网络效应，而非个体特质：**[[trikonet-trivalence-co-creativity-2026|Ruhland（2026）]]借行动者网络理论把创造力建模为社会技术网络的涌现属性——人类与非人类行动者之间稳定化、去稳定化与再稳定化的三元互动，其中[[generative-ai|生成式 AI]]智能体被当作平等的、构成性的网络参与者。在一项[[pedagogy|教学性]][[ai-avatars-and-synthetic-instructors|化身]]在创造性网络中被共同设计的研究里，化身设计不是个体的创造行为，而是经学生、[[research-methods-aied|研究者]]与设计工具之间的转译过程涌现的。TriKoNet 框定了现成 AI 化身把创造[[agency]]移向机器诱导的便利（"便利陷阱"）的风险，并论证与[[learners|学习者]]共同构成 AI 的行动结构才能保存共创。
+- **一张 K–12 田野地图：生成式 AI 主要*增强*创造力，很少*测量*它。**一项遵循 PRISMA 的[[meta-analysis-systematic-review|范围综述]]（45 项研究，2017–2025）把 K–12 文献分为四种用途——创造力[[assessment|评估]]（4 项研究）、人—AI 共创（3）、[[stakeholders|利益相关者]]的感知（14）与创造力增强（34）——并显示该领域仍多么狭窄：以语言为基础的讲故事与写作挤掉了几乎一切，而[[music-education|音乐]]、[[embodied-learning|具身]]与空间工作及[[equity-in-ai-education|公平]]导向的研究几乎缺席。保留作者身份的目的性构建[[scaffolding|支架]]（语音输入、故事板、发散的"多选项"提示）优于现成平台，且[[llm|大语言模型（LLM）]]模型在发散思维上的评分接近人类评分者；然而作者自己的关切与本页追踪的同质化相同——语言多样性收缩、风格趋同、被 AI 污染的训练数据与共写中的[[metacognition|元认知]]懒惰——他们用 Runco 的术语"人工创造力"来概括它：看起来有创造而没有背后人类体验的输出。过度依赖作为风险在感知、共创与[[curriculum-design|课程]]研究中同样重现（[[genai-creativity-k12-scoping-review-2026|Rahimi (2026)]]）。
+- **共创是一种网络效应，而非个体特质：**[[trikonet-trivalence-co-creativity-2026|Ruhland（2026）]]借行动者网络理论把创造力建模为社会技术网络的涌现属性——人类与非人类行动者之间稳定化、去稳定化与再稳定化的三元互动，其中[[generative-ai|生成式 AI]]智能体被当作平等的、构成性的网络参与者。在一项[[pedagogy|教学性]][[ai-avatars-and-synthetic-instructors|化身]]在创造性网络中被共同设计的研究里，化身设计不是个体的创造行为，而是经学生、[[research-methods-aied|研究者]]与设计工具之间的转译过程涌现的。TriKoNet 框定了现成 AI 化身把创造[[agency|学习者自主性]]移向机器诱导的便利（"便利陷阱"）的风险，并论证与[[learners|学习者]]共同构成 AI 的行动结构才能保存共创。
 
 - **先思考的协作维持独立创造力：**Wong 与 Qiu（2026）发现，在用 ChatGPT *之前*生成自己想法的学生（"先思考，后 ChatGPT"协议）在受助任务上没有即时提升，却在之后的无人协助创造力任务上胜过自由 AI 组与人—组。自由使用 ChatGPT 只产生瞬时的表现，协助撤除即崩塌——一种[[cognitive-offloading|过度依赖]]而非学习——而旨在改进自己*想法*的协作性[[human-ai-collaboration|共创]]在独立创造力上产生持久增益。这给了直接实验证据：保护创造能动性不仅可欲，而且是把 AI 协助的工作转化为学习的东西。
 - **塑造群体构思的是范例的*感知*来源，而非其内容。**在 113 组二人组的 fNIRS 超扫描研究中，把完全相同的 ChatGPT 生成范例标注为人类产出或 AI 产出改变了群体创造力：人类归因在刺激阶段提高了想法独特性，并增强了前运动区与辅助运动区的脑间同步；AI 归因只增加了构思路径之间的切换；而范例撤除后两种效应都不再持续（[[ai-exemplar-attribution-creativity-education-2026|Xiaoyong 等人（2026）]]）。
@@ -70,16 +70,16 @@ connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-c
 一项全国调查使这一模式复杂化：在 5,764 名中国大学生中，AI 依赖与自报创造力负相关（r = −0.17），逃避与社交动机携带负向间接路径，而工具性与娱乐动机携带正向路径（[[ai-dependence-creativity-motivation-literacy-2026|Hou 等人（2026）]]）。
 
 - **具身回报不均。**一个与高创造力模型配对的实体机器人，在原创性上显著超过人—人与文本协作，而人—文本条件在意象与声音上保持优势——一个具身悖论，其中机器人放大了 AI 的输出却未改进风格（[[enhancing-creative-writing-with-robot-llm-integration-the-interplay-of-embodimen|Liu 与 Song（2026）]]）。
-- **在 AI 时代重申人类创造力。**生成式 AI 的崛起挑战各教育领域重申人类创造力的价值。一个面向艺术与设计教育的、基于[[project-based-learning|项目]]的数字[[storytelling-in-education|讲故事]]框架，被明确设计为培养 AI 所缺的情感、文化与叙事能力，学生从本地文化遗产产出[[multimodal]]叙事——把创造力定位为 AI 整合学习中人特有的贡献。
+- **在 AI 时代重申人类创造力。**生成式 AI 的崛起挑战各教育领域重申人类创造力的价值。一个面向艺术与设计教育的、基于[[project-based-learning|项目]]的数字[[storytelling-in-education|讲故事]]框架，被明确设计为培养 AI 所缺的情感、文化与叙事能力，学生从本地文化遗产产出[[multimodal|多模态人工智能]]叙事——把创造力定位为 AI 整合学习中人特有的贡献。
 
 ## 跨领域的创造力
 
 创造力不是单一的整体官能——它在写作、视觉艺术、[[math-education|数学]]与计算中实现方式不同，生成式 AI 与每一领域的创造过程以不同方式互动。理解这些差异，对设计保护而非绕过每一领域核心创造行为的 AI 辅助学习很重要。
 
-- **视觉艺术与设计 —— 能力悖论。**文生图（T2I）工具压缩了从想法到工件的距离，但便利并不简单地解放创造力。在一项对艺术与设计学生的研究中（调查 417 人），创造性能力强烈预测了使用 T2I 工具的*意向*——却也预测了更*克制、有选择的实际使用*，因为学生在效率与作者身份、原创性与技能保存之间权衡（[[t2i-competence-paradox-2026]]）。便利与随手可得使快速产出生成，而非持续的[[student-engagement|投入]]，因此该工具能悄悄变成一条捷径，侵蚀它本想加速的迭代式工作室工作流。
-- **数学 —— 创造力而无迁移。**一项在[[k-12|中学]]数学中的 AI 支持[[inquiry-based-learning|探究本位学习]]干预（学生平均 12.79 岁）显著提高了*创造性数学表现*与对数学的态度——但**没有**显著改进批判性[[problem-solving]]（[[mujib-ai-ibl-creative-math-2026]]）。创造力与收敛问题解决是可分的结果；AI 辅助的探究能增长创造性产出，而可迁移的分析技能滞后，强化了更广的[[cognitive-offloading|表现—学习差距]]。
-- **数学 —— 教师创造力随内容知识与教学知识而移动。**在一项对来自农村与资源不足地区的八名在职教师的嵌入式个案研究中，一个基于 Rhodes 4P 框架的、生成式 AI 引导的十个互动模块程序，把教师对数学创造力（MC）、内容知识（CK）与教学内容知识（PCK）作为相互关联的推理形式来调动，而非分开的领域（[[bicer-genai-pd-math-creativity-2026]]）。本页测量讨论所需的贡献是作者的主张：MC 并不独立于教师的数学知识及其关于如何使想法可及的知识而发展——且正是 AI 不带评判、非评价性的语气，使生产性挣扎感到足够安全而被尝试。
-- **创造性计算 —— 保护迭代的摩擦。**新手创造性编码者通过理解并扩展"基础范例"来学习，AI 能帮助性地支架它，也能诱人地绕过它。Flowcode 是一个 AI 驱动的创造性计算环境，把代码结构[[visualization|流程图]]与面向学习的聊天及刻意设计的摩擦配对——在两项研究中被显示能把 AI 使用引向理解与扩展代码，而非围绕它[[vibe-coding|感觉编程]]（[[flowcode-ai-creative-coding]]）。这里生产性困难是一个保存学习者生成回路的功能。
+- **视觉艺术与设计 —— 能力悖论。**文生图（T2I）工具压缩了从想法到工件的距离，但便利并不简单地解放创造力。在一项对艺术与设计学生的研究中（调查 417 人），创造性能力强烈预测了使用 T2I 工具的*意向*——却也预测了更*克制、有选择的实际使用*，因为学生在效率与作者身份、原创性与技能保存之间权衡（[[t2i-competence-paradox-2026|Liu (2026)]]）。便利与随手可得使快速产出生成，而非持续的[[student-engagement|投入]]，因此该工具能悄悄变成一条捷径，侵蚀它本想加速的迭代式工作室工作流。
+- **数学 —— 创造力而无迁移。**一项在[[k-12|中学]]数学中的 AI 支持[[inquiry-based-learning|探究本位学习]]干预（学生平均 12.79 岁）显著提高了*创造性数学表现*与对数学的态度——但**没有**显著改进批判性[[problem-solving|问题解决]]（[[mujib-ai-ibl-creative-math-2026|Mujib (2026)]]）。创造力与收敛问题解决是可分的结果；AI 辅助的探究能增长创造性产出，而可迁移的分析技能滞后，强化了更广的[[cognitive-offloading|表现—学习差距]]。
+- **数学 —— 教师创造力随内容知识与教学知识而移动。**在一项对来自农村与资源不足地区的八名在职教师的嵌入式个案研究中，一个基于 Rhodes 4P 框架的、生成式 AI 引导的十个互动模块程序，把教师对数学创造力（MC）、内容知识（CK）与教学内容知识（PCK）作为相互关联的推理形式来调动，而非分开的领域（[[bicer-genai-pd-math-creativity-2026|Bicer (2026)]]）。本页测量讨论所需的贡献是作者的主张：MC 并不独立于教师的数学知识及其关于如何使想法可及的知识而发展——且正是 AI 不带评判、非评价性的语气，使生产性挣扎感到足够安全而被尝试。
+- **创造性计算 —— 保护迭代的摩擦。**新手创造性编码者通过理解并扩展"基础范例"来学习，AI 能帮助性地支架它，也能诱人地绕过它。Flowcode 是一个 AI 驱动的创造性计算环境，把代码结构[[visualization|流程图]]与面向学习的聊天及刻意设计的摩擦配对——在两项研究中被显示能把 AI 使用引向理解与扩展代码，而非围绕它[[vibe-coding|感觉编程]]（[[flowcode-ai-creative-coding|Tseng et al. (2026)]]）。这里生产性困难是一个保存学习者生成回路的功能。
 - **文学创作 —— 主题与文本之间的单位。**[[incipit-axiom-grounded-scaffolding-literary-creation-2026|Incipit]]论证一部作品由*陈述的前提*而非主题组织，并在一个中间层级上建构——1,455 条公理记录横跨 149 部作品，由 472 个有类型的关系连接——在此层级上，一位在修改配置的写作者可以改变一个组织性承诺，一位读者可以为一次重构辩护，一位批评者可以比较两部作品。它自己的审计锐化了上面的测量要点：工件记录了一次策展，1,455 条公理中有 1,448 条恰好映射到一部作品，且提出的验证（五名评分者对 35 条记录的样本）尚未进行，因此该框架是一个研究纲领，而非关于创造学习的证据。
 
 - **一个生成式 AI 设计工作流能在表现持稳时降低创造自信。**在一项 36 名学生的建筑设计比较中，生成式 AI 图像生成在设计表现、认知负荷与任务特定创造自我效能上与先例检索相当，然而*一般*创造自我效能下降（DiD = −0.543，95% CI [−1.068, −0.017]）——任务支持与对自己创造力的自信可以分道而行（[[caeai-genai-architectural-design-creative-self-efficacy-2026|Xiao 等人（2026）]]）。
@@ -91,11 +91,11 @@ connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-c
 
 - **对[[teacher-role|教师]]：**排序作业，使学生在咨询 AI *之前*生成自己的初始想法（"先思考，后 ChatGPT"协议），然后用 AI 审问、扩展或对这些想法唱反调。把过程与原创综合与光鲜一并评分，使规避努力的捷径（一键 T2I 输出、感觉编程的解）一无所获。在艺术与设计中，把作者身份与技能发展当作被评的对象，而非只有工件。
 - **对开发者与设计者：**构建揭示并奖励迭代回路的工具——显示结构（如 Flowcode 的流程图）、在"交付第一个输出"的时刻加入[[desirable-difficulties|生产性摩擦]]、并提供替代方案与批评而非单一光鲜答案。当工具使下一个最佳版本毫不费力时，要紧的创造决策仍应是学习者的。
-- **对研究者：**把创造力当作[[discipline-specific-aied|领域特定]]且结果特定的——测量增益是否[[transfer-of-learning|迁移]]到收敛或无人协助的任务，而非只是受助输出是否看起来更有创造力。测量缺口是该领域最尖锐的问题：在 45 项研究的 K–12 语料中，只有四项评估研究使用了正式的创造力测量，多数研究从未定义该构念，且创造性*过程*——准备、酝酿、照明、核验——基本未被测量。因此该综述的处方是测量优先：经证据中心设计与隐蔽[[assessment]]在开放式任务内不引人注意地给创造力评分，并把创造性[[self-efficacy|自我效能]]当作结果的一部分，而非一个隐含的副作用（[[genai-creativity-k12-scoping-review-2026]]）。
+- **对研究者：**把创造力当作[[discipline-specific-aied|领域特定]]且结果特定的——测量增益是否[[transfer-of-learning|迁移]]到收敛或无人协助的任务，而非只是受助输出是否看起来更有创造力。测量缺口是该领域最尖锐的问题：在 45 项研究的 K–12 语料中，只有四项评估研究使用了正式的创造力测量，多数研究从未定义该构念，且创造性*过程*——准备、酝酿、照明、核验——基本未被测量。因此该综述的处方是测量优先：经证据中心设计与隐蔽[[assessment|评估]]在开放式任务内不引人注意地给创造力评分，并把创造性[[self-efficacy|自我效能]]当作结果的一部分，而非一个隐含的副作用（[[genai-creativity-k12-scoping-review-2026|Rahimi (2026)]]）。
 
 ## 关联
 
-创造力连接到[[critical-thinking]]与[[constructivist]]学习。它由那些保存学习的、同样的[[reducing-ai-misuse]][[scaffolding|支架]]，以及奖励原创推理而非光鲜产出的[[authentic-assessment]]设计所保护。
+创造力连接到[[critical-thinking|批判性思维]]与[[constructivist|建构主义]]学习。它由那些保存学习的、同样的[[reducing-ai-misuse|减少 AI 滥用]][[scaffolding|支架]]，以及奖励原创推理而非光鲜产出的[[authentic-assessment|真实性评估]]设计所保护。
 
 ## 常见误解
 

@@ -83,7 +83,7 @@ Escreva os degraus antes de escrever um prompt, porque a escada é uma decisão 
 8. O estudante explica a solução.
 9. O estudante resolve um problema comparável sem ajuda.
 
-O apoio se retira à medida que a competência aumenta, que é o mecanismo no centro do [[scaffolding]]. Ver uma solução resolvida não demonstra domínio, então qualquer sessão que alcance o sétimo degrau deve ao aprendiz o nono antes de contar como concluída.
+O apoio se retira à medida que a competência aumenta, que é o mecanismo no centro do [[scaffolding|andaime]]. Ver uma solução resolvida não demonstra domínio, então qualquer sessão que alcance o sétimo degrau deve ao aprendiz o nono antes de contar como concluída.
 
 A evidência causal para construir a escada vem de um experimento de campo em que uma interface GPT sem proteções aumentou o desempenho assistido em matemática e reduziu o desempenho posterior em prova sem assistência. Um tutor que dava dicas eliminou em grande parte essa penalidade de aprendizagem ([[generative-ai-guardrails-harm-learning|IA generativa sem proteções pode prejudicar a aprendizagem]]). A restrição é arquitetural. O mesmo modelo, com comportamento de ajuda diferente, produziu resultados opostos na medida que importa.
 
@@ -103,7 +103,7 @@ Para domínios com respostas formalmente verificáveis, acrescente ferramentas d
 
 ## Exija que o aprendiz aja sobre o feedback
 
-Feedback que diz "Correto", "Incorreto" ou "Bom trabalho" é um evento de pontuação vestido de interface de ensino. A base de conhecimento trata o [[feedback]] como um laço de provisão e aproveitamento: o feedback apoia a aprendizagem quando os estudantes o compreendem e agem sobre ele, e a segunda metade é a metade que os sistemas costumam pular. Construa o tutor para nomear o passo de raciocínio envolvido, dizer o que precisa ser reconsiderado, dar uma próxima ação concreta e pedir ao aprendiz que preveja ou explique antes de o feedback ser revelado.
+Feedback que diz "Correto", "Incorreto" ou "Bom trabalho" é um evento de pontuação vestido de interface de ensino. A base de conhecimento trata o [[feedback|retroalimentação]] como um laço de provisão e aproveitamento: o feedback apoia a aprendizagem quando os estudantes o compreendem e agem sobre ele, e a segunda metade é a metade que os sistemas costumam pular. Construa o tutor para nomear o passo de raciocínio envolvido, dizer o que precisa ser reconsiderado, dar uma próxima ação concreta e pedir ao aprendiz que preveja ou explique antes de o feedback ser revelado.
 
 A sequência que sustenta isso é: aprendiz primeiro, IA depois, aprendiz de novo. O estudante gera, escolhe, justifica, avalia ou reflete; o tutor responde; o estudante faz algo com a resposta. Projete a estrutura das interações para que isso não seja opcional. Um sistema em que o modelo consegue produzir três parágrafos em resposta a uma pergunta ensina o estudante a perguntar e a ler.
 
@@ -159,7 +159,7 @@ A escrita não tem uma única resposta correta, então a verificação é julgam
 
 **Um modelo de capacidades.** Acompanhe argumentação (especificidade da tese, alinhamento entre afirmação e evidência, contra-argumento), organização (foco do parágrafo, progressão lógica, transições), evidência (relevância da fonte, integração, interpretação), revisão (revisão global e no nível da frase, avaliação de feedback) e estilo (clareza, gramática, voz). Cada um vira um sinal separado no modelo do aprendiz, o que é o que torna o feedback direcionado possível.
 
-**Funde o coach na tarefa.** Recupere as instruções, a rubrica do instrutor, as leituras do curso, os requisitos de citação, as convenções de gênero, os exemplos do instrutor e a política de uso de IA, para que o feedback possa dizer "a rubrica do seu instrutor pede que você conecte cada afirmação principal a evidências de pelo menos duas leituras do curso" em vez de inventar expectativas genéricas. Conselho genérico é a falha padrão de uma ferramenta de escrita sem fundamentação, e os estudantes percebem em duas sessões.
+**Funde o coach na tarefa.** Recupere as instruções, a [[rubrics|rubrica]] do instrutor, as leituras do curso, os requisitos de citação, as convenções de gênero, os exemplos do instrutor e a política de uso de IA, para que o feedback possa dizer "a rubrica do seu instrutor pede que você conecte cada afirmação principal a evidências de pelo menos duas leituras do curso" em vez de inventar expectativas genéricas. Conselho genérico é a falha padrão de uma ferramenta de escrita sem fundamentação, e os estudantes percebem em duas sessões.
 
 **Defina permissões por etapa.** O envolvimento de IA em etapas diferentes afeta a percepção de autoria de modo diferente. O apoio ao planejamento reduz menos a autoria do que o apoio à redação, e a redação gerada por IA produz a maior queda ([[ai-writing-support-stage-ownership-2026|Do Planejamento à Revisão]]). Esse achado se converte diretamente em uma tabela de permissões. No planejamento, o coach faz perguntas, compara posições, questiona pressupostos e critica esboços, e não gera o argumento. Na redação, o aprendiz produz prosa primeiro e o coach desenvolve em vez de assumir o controle. Na revisão, o coach diagnostica e para ali: afirmações pouco claras, evidência faltante, evidência que não sustenta a afirmação, problemas de organização, o rascunho contra a rubrica. Na edição, depois da revisão, ele cuida de gramática, pontuação, concisão e formatação de citações.
 
@@ -204,7 +204,7 @@ A recuperação torna as respostas confiáveis. Ela reduz o [[hallucination-risk
 
 Passar no conjunto de testes de segurança significa que é seguro para estudantes. O teste de segurança comum cobre toxicidade e jailbreaks. As falhas pedagógicas que importam aqui, vazamento de respostas, bajulação e deriva, são invisíveis para ele, e se acumulam ao longo de uma conversa em vez de aparecer em um único turno.
 
-Engajamento é o objetivo. Duração da conversa e número de sessões são as métricas mais baratas de instrumentar, e é por isso que são promovidas a objetivos. O argumento do [[scaffolding]] diz que a sessão ideal fica mais curta à medida que o estudante melhora, então uma alta no engajamento é tão provavelmente um sintoma.
+Engajamento é o objetivo. Duração da conversa e número de sessões são as métricas mais baratas de instrumentar, e é por isso que são promovidas a objetivos. O argumento do [[scaffolding|andaime]] diz que a sessão ideal fica mais curta à medida que o estudante melhora, então uma alta no engajamento é tão provavelmente um sintoma.
 
 ## O que vai voltar contra você
 
@@ -234,4 +234,4 @@ Engajamento é o objetivo. Duração da conversa e número de sessões são as m
 
 ## Para onde ir a seguir
 
-[[designing-educational-ai-software]] cobre as regras de nível de software que um tutor precisa satisfazer, e [[designing-ai-into-learning]] cobre onde o tutor se situa em uma sequência de curso. [[evaluating-ai-interventions-methods]] e [[checking-whether-educational-ai-works]] tratam de se a coisa funciona. Se o seu problema é que o modelo responde com muita facilidade, [[making-ai-better-at-supporting-learning]] e [[training-ai-tutors-to-guide-rather-than-answer]] trabalham o lado de treinamento da mesma questão.
+[[designing-educational-ai-software|Quais são as melhores práticas]] cobre as regras de nível de software que um tutor precisa satisfazer, e [[designing-ai-into-learning|como a IA deve ser incorporada ao desenho da experiência de aprendizagem?]] cobre onde o tutor se situa em uma sequência de curso. [[evaluating-ai-interventions-methods|Que medidas]] e [[checking-whether-educational-ai-works|como sabemos que uma IA educacional está funcionando corretamente,]] tratam de se a coisa funciona. Se o seu problema é que o modelo responde com muita facilidade, [[making-ai-better-at-supporting-learning|como podemos fazer a IA apoiar melhor a aprendizagem]] e [[training-ai-tutors-to-guide-rather-than-answer|como treinamos um tutor de IA para orientar os estudantes em vez de lhes responder?]] trabalham o lado de treinamento da mesma questão.

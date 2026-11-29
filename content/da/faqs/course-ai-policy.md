@@ -2,6 +2,7 @@
 title: "Hvordan skriver jeg en AI-politik for et kursus og kommunikerer den til studerende?"
 created: "2026-09-16T15:58:20-04:00"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
+connected_podcasts: [design-dont-detect]
 weight: 70
 type: faq
 foundations: [academic-integrity, framing-ai-use-for-students, reducing-ai-misuse]
@@ -12,9 +13,9 @@ audience: [instructors, curriculum designers]
 level: [higher ed, secondary]
 methods: [qualitative-research]
 institutions: [educational-policy-ai]
-updated: "2026-11-15T16:01:30-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 translation_of: faqs/course-ai-policy
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:49:27-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
@@ -140,7 +141,7 @@ At skrive politikken er kommunikationen. Kim et al. fandt fem steder, hvor den r
 
 **»Studerende skjuler det bare.«** Nogle gør, og designspørgsmålet er, hvilke studerende din regel frister. Afskrækkelse går gennem en detektors **diskrimination** mellem skjult brug og legitimt arbejde frem for dens rå fangstrate. Når øget følsomhed producerer flere nye falske positiver end nye sande positiver, **kan stærkere overvågning gøre fortielse relativt mere attraktiv**, fordi ærlige studerende straffes hurtigere, end skjulte brugere identificeres. Tilladelse og deklaration er separate løftestænger: tilladelse flytter grænsen for acceptabel brug, deklaration ændrer synlighed. Diagnostisér, hvor din opgave trækker den studerende, der er mest fristet til at fortie, og design for den studerende.
 
-**»Jeg vil ikke forbyde værktøjer, jeg ikke kan detektere.«** Det behøver du ikke. Forbud er ét af fire designsvar, side om side med overvågning, tilladt brug med deklaration og redesign. Redesign ændrer, hvad opgaven belønner, og forbliver kosmetisk, hvis rubrikken stadig mest bedømmer slutproduktet. [[teaching-intro-ai-course-redesign-bill-of-rights-2026|Pisan (2026)]] viser niveauerne gjort eksplicitte: AI er udelukket i det indledende [[cs-education|programmeringskursus]], fordi udlicitering af de første løkker fjerner det, der undervises i; tilskyndet i projekter i datastrukturer (Copilot tilladt) og udelukket fra eksamener på papir; et studie- og repetitionsværktøj i det videregående systemkursus; og **påkrævet** i selve AI-kurset, hvor én grænse bar det meste af vægten. Modellen må skrive kode, og refleksioner skal være i den studerendes egen stemme. Eksamener blev fjernet helt, og bedømmelsen flyttede til arbejde, en model ikke stille kan spøgelsesskrive.
+**»Jeg vil ikke forbyde værktøjer, jeg ikke kan detektere.«** Det behøver du ikke. Forbud er ét af fire designsvar, side om side med overvågning, tilladt brug med deklaration og redesign. Redesign ændrer, hvad opgaven belønner, og forbliver kosmetisk, hvis [[rubrics|rubrikken]] stadig mest bedømmer slutproduktet. [[teaching-intro-ai-course-redesign-bill-of-rights-2026|Pisan (2026)]] viser niveauerne gjort eksplicitte: AI er udelukket i det indledende [[cs-education|programmeringskursus]], fordi udlicitering af de første løkker fjerner det, der undervises i; tilskyndet i projekter i datastrukturer (Copilot tilladt) og udelukket fra eksamener på papir; et studie- og repetitionsværktøj i det videregående systemkursus; og **påkrævet** i selve AI-kurset, hvor én grænse bar det meste af vægten. Modellen må skrive kode, og refleksioner skal være i den studerendes egen stemme. Eksamener blev fjernet helt, og bedømmelsen flyttede til arbejde, en model ikke stille kan spøgelsesskrive.
 
 **»Min institutions politik dækker allerede dette.«** Mindre, end du tror. Gabet går begge veje: 92 % af studyordningerne giver eksplicitte retningslinjer, lokale regler driver væk fra den institutionelle vejledning, og kun 47 institutioner havde begge niveauer synlige. Indkøb, data og revisionscyklusser hører til [[institutional-ai-policy|Hvordan skriver og implementerer vi en institutionel AI-politik?]], men oversættelsen til klasseværelset er din. Nash og Burriss konkluderer, at institutioner skal ruste lærere til at modsætte sig såvel som at adoptere, med den vejledning og [[educational-development|faglige udvikling]], der lader en underviser afvise en bestemt AI-brug uden at blive fremstillet som bagud. Deres deltageres teknodeterminisme modsagde deres egne [[pedagogy|pædagogiske]] forpligtelser. En institutionel politik er ikke dækning for din egen vurdering.
 
@@ -160,4 +161,4 @@ At skrive politikken er kommunikationen. Kim et al. fandt fem steder, hvor den r
 
 ## Videre herfra
 
-Styring, datapolitik, indkøb og revisionscyklusser hører til [[institutional-ai-policy|Hvordan skriver og implementerer vi en institutionel AI-politik?]]; påbudte institutionelle og kommunale regler ligger hos [[educational-policy-ai]] og [[governance]]. At genopbygge opgaven, så en karakter stadig understøtter en forsvarlig slutning, hører til [[redesign-assessment-ai-era]], håndhævelsesargumentet står i [[reduce-ai-cheating]], detektorbeslutningen i [[should-we-use-ai-detectors]], og etiketskemaet i [[ai-assessment-scale-reform]].
+Styring, datapolitik, indkøb og revisionscyklusser hører til [[institutional-ai-policy|Hvordan skriver og implementerer vi en institutionel AI-politik?]]; påbudte institutionelle og kommunale regler ligger hos [[educational-policy-ai]] og [[governance]]. At genopbygge opgaven, så en karakter stadig understøtter en forsvarlig slutning, hører til [[redesign-assessment-ai-era|hvordan redesigner jeg bedømmelsen, så en karakter stadig siger noget forsvarligt om, hvad den studerende ved eller kan?]], håndhævelsesargumentet står i [[reduce-ai-cheating|hvordan kan jeg reducere AI-snyd i mit kursus?]], detektorbeslutningen i [[should-we-use-ai-detectors|skal vi bruge AI-detektorer?]], og etiketskemaet i [[ai-assessment-scale-reform|Perkins et al. (2026)]].

@@ -47,4 +47,4 @@ Bộ công cụ là một nguyên mẫu nghiên cứu, không phải tích hợp
 
 ## Khái niệm liên quan
 
-[[intelligent-tutoring]], [[llm]], [[agentic-ai]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]
+[[intelligent-tutoring]], [[llm]], [[agentic-ai|AI tác tử]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]

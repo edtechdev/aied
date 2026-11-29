@@ -26,7 +26,7 @@ connected_articles: [ai-free-gates-engineering-students-india-2026, boyd-swan-em
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
-> **Berufsentwicklung und Berufsfähigkeit** — die Prozesse und Fähigkeiten, die Lernende darauf vorbereiten, eine Karriere in einem durch KI disruptiv veränderten Arbeitsmarkt aufzubauen, anzupassen und zu erhalten: Karriere-Adaptabilität, Beschäftigungsfähigkeit, Arbeitsmarktreife und die Fähigkeiten (einschließlich [[ai-literacy]]), die Arbeitgeber schätzen. Im Kontext von KI in der Bildung wird dieses Konzept zunehmend wichtiger, weil KI sowohl die Fähigkeiten umformt, die Absolventinnen und Absolventen brauchen, als auch **karrierebezogene KI-Angst** vor Jobverdrängung erzeugt — was Berufsfähigkeit zu einem Schutzfaktor für das [[well-being|Wohlbefinden]] der Studierenden macht.
+> **Berufsentwicklung und Berufsfähigkeit** — die Prozesse und Fähigkeiten, die Lernende darauf vorbereiten, eine Karriere in einem durch KI disruptiv veränderten Arbeitsmarkt aufzubauen, anzupassen und zu erhalten: Karriere-Adaptabilität, Beschäftigungsfähigkeit, Arbeitsmarktreife und die Fähigkeiten (einschließlich [[ai-literacy|KI-Kompetenz]]), die Arbeitgeber schätzen. Im Kontext von KI in der Bildung wird dieses Konzept zunehmend wichtiger, weil KI sowohl die Fähigkeiten umformt, die Absolventinnen und Absolventen brauchen, als auch **karrierebezogene KI-Angst** vor Jobverdrängung erzeugt — was Berufsfähigkeit zu einem Schutzfaktor für das [[well-being|Wohlbefinden]] der Studierenden macht.
 
 ## Fragen zum Nachdenken
 
@@ -39,7 +39,7 @@ connected_articles: [ai-free-gates-engineering-students-india-2026, boyd-swan-em
 
 ## Einführung
 
-Während KI Berufe transformiert, hat sich die Rolle der Bildung in der Berufsentwicklung vom Berechtigen hin zum Aufbau von **Anpassungsfähigkeit** verbreitert — der Fähigkeit, sich in wechselnden Rollen zurechtzufinden, anzupassen und erfolgreich zu sein. Dieses Konzept verbindet Bildung mit Beschäftigungsfähigkeit und verknüpft mit [[anxiety-and-stress]]: Studierende mit stärkeren Karriere-Adaptabilitäten erleben weniger KI-Angst.
+Während KI Berufe transformiert, hat sich die Rolle der Bildung in der Berufsentwicklung vom Berechtigen hin zum Aufbau von **Anpassungsfähigkeit** verbreitert — der Fähigkeit, sich in wechselnden Rollen zurechtzufinden, anzupassen und erfolgreich zu sein. Dieses Konzept verbindet Bildung mit Beschäftigungsfähigkeit und verknüpft mit [[anxiety-and-stress|Angst]]: Studierende mit stärkeren Karriere-Adaptabilitäten erleben weniger KI-Angst.
 
 ## Wie Berufsentwicklung und Berufsfähigkeit in der Wissensbasis erscheint
 
@@ -63,11 +63,11 @@ Während KI Berufe transformiert, hat sich die Rolle der Bildung in der Berufsen
 
 ## Berufsfähigkeit als Schutz- und Entwicklungsziel
 
-Ein wiederkehrendes Thema ist, dass Berufsentwicklung im KI-Zeitalter ein **bewusstes Bildungsziel** sein sollte, kein nachträglicher Gedanke: den Aufbau von Karriere-Adaptabilitäten, zentralen Selbsteinschätzungen, [[self-efficacy|Selbstwirksamkeit]] und von Arbeitgebern geschätzten KI-Fähigkeiten, während die Angst der Studierenden vor KI-Verdrängung direkt adressiert wird. Das verknüpft Berufsentwicklung mit [[professional-training|beruflicher Weiterbildung]], [[self-efficacy]], [[motivation|Motivation]] und [[anxiety-and-stress]] und positioniert Bildung sowohl als Fähigkeitspipeline als auch als Quelle psychologischer Bereitschaft.
+Ein wiederkehrendes Thema ist, dass Berufsentwicklung im KI-Zeitalter ein **bewusstes Bildungsziel** sein sollte, kein nachträglicher Gedanke: den Aufbau von Karriere-Adaptabilitäten, zentralen Selbsteinschätzungen, [[self-efficacy|Selbstwirksamkeit]] und von Arbeitgebern geschätzten KI-Fähigkeiten, während die Angst der Studierenden vor KI-Verdrängung direkt adressiert wird. Das verknüpft Berufsentwicklung mit [[professional-training|beruflicher Weiterbildung]], [[self-efficacy|Selbstwirksamkeit]], [[motivation|Motivation]] und [[anxiety-and-stress|Angst]] und positioniert Bildung sowohl als Fähigkeitspipeline als auch als Quelle psychologischer Bereitschaft.
 
 ## Verbindungen zu verwandten Konzepten
 
-Berufsentwicklung und Berufsfähigkeit verbindet sich mit [[professional-training]] (die beruflichen Fähigkeiten), [[ai-literacy]] (die KI-Kompetenz), [[self-efficacy]] und [[motivation]] (die psychologischen Ressourcen, die Anpassung stützen), [[anxiety-and-stress]] (Karriereangst als zentrale Komponente), [[higher-ed]] und [[k-12]] (die Settings, in denen Berufsfähigkeit aufgebaut wird), und [[student-experience]] (Karrieresorgen als Teil des Erlebens der Lernenden).
+Berufsentwicklung und Berufsfähigkeit verbindet sich mit [[professional-training|Berufliche Weiterbildung]] (die beruflichen Fähigkeiten), [[ai-literacy|KI-Kompetenz]] (die KI-Kompetenz), [[self-efficacy|Selbstwirksamkeit]] und [[motivation|Lernmotivation]] (die psychologischen Ressourcen, die Anpassung stützen), [[anxiety-and-stress|Angst]] (Karriereangst als zentrale Komponente), [[higher-ed|Hochschulbildung]] und [[k-12]] (die Settings, in denen Berufsfähigkeit aufgebaut wird), und [[student-experience|Erleben der Studierenden]] (Karrieresorgen als Teil des Erlebens der Lernenden).
 
 ## Verbreitete Fehlvorstellungen
 

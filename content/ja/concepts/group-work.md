@@ -7,7 +7,7 @@ foundations: [academic-integrity, agency]
 pedagogy: [collaborative-learning]
 technology: [generative-ai]
 assessment: [assessment, authentic-assessment, peer-assessment]
-connected_faqs: [group-work-ai]
+connected_faqs: [ai-help-hurt-collaborative-learning, group-work-ai]
 audience: [instructors, learners]
 level: [higher ed]
 confidence: high
@@ -26,7 +26,7 @@ connected_articles: [nixon-social-cost-ai-teammate-2026, chen-zou-genai-group-as
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
-> **グループ学習**とは、個人ではなくチームによって生み出される学習および成績評価される成果物であり、協働・コミュニケーション・共同責任を育むために用いられると同時に、成果物、そしてしばしば各メンバーへの評定も生み出します。それは[[assessment|評価設計]]と[[collaborative-learning|協働学習]]が出会う地点に位置し、両者の緊張関係を引き継ぎます。すなわち、フリーライダーと社会的怠業、貢献の不平等、対立の回避、そして集合的な成果物を個人の学習に帰属させる難しさです。[[generative-ai|生成AI]]はこれらを強めます。チームは今や、誰の、どのようなAIの[[student-engagement|関与]]が許容されると見なされるかを交渉せねばならず、その交渉は[[agency]]の[[research-methods-aied|研究]]が示すように一つのコーホートの中で正反対の方向に決着しうるものであり、[[agentic-ai|AIエージェント]]がグループに加わることでさらに形を変えられうるものです。
+> **グループ学習**とは、個人ではなくチームによって生み出される学習および成績評価される成果物であり、協働・コミュニケーション・共同責任を育むために用いられると同時に、成果物、そしてしばしば各メンバーへの評定も生み出します。それは[[assessment|評価設計]]と[[collaborative-learning|協働学習]]が出会う地点に位置し、両者の緊張関係を引き継ぎます。すなわち、フリーライダーと社会的怠業、貢献の不平等、対立の回避、そして集合的な成果物を個人の学習に帰属させる難しさです。[[generative-ai|生成AI]]はこれらを強めます。チームは今や、誰の、どのようなAIの[[student-engagement|関与]]が許容されると見なされるかを交渉せねばならず、その交渉は[[agency|学習者の主体性]]の[[research-methods-aied|研究]]が示すように一つのコーホートの中で正反対の方向に決着しうるものであり、[[agentic-ai|AIエージェント]]がグループに加わることでさらに形を変えられうるものです。
 
 ## 考えるための問い
 

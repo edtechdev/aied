@@ -51,13 +51,13 @@ connected_articles: [ai-scoring-language-bias-physics, bilingual-llm-lecture-com
 
 ## 技术路径
 
-- **为低资源语言微调：**Nwogo 等（2026）在一个[[adaptive-learning]]平台内，[[multilingual-adaptive-learning-nigeria-2026|在一个精心策展的尼日利亚皮钦语语料上微调了一个指令微调的 LLM]]，并系统地分析了量化（4/5/8 位）在语义保真度与计算效率之间的权衡——显示低资源语言可以在现实硬件约束下被服务。另见用于[[self-regulated-learning|自我调节学习]]的[[bilingual-llm-lecture-companion-srl-2026|双语 LLM 讲义伴侣]]。
+- **为低资源语言微调：**Nwogo 等（2026）在一个[[adaptive-learning|自适应学习]]平台内，[[multilingual-adaptive-learning-nigeria-2026|在一个精心策展的尼日利亚皮钦语语料上微调了一个指令微调的 LLM]]，并系统地分析了量化（4/5/8 位）在语义保真度与计算效率之间的权衡——显示低资源语言可以在现实硬件约束下被服务。另见用于[[self-regulated-learning|自我调节学习]]的[[bilingual-llm-lecture-companion-srl-2026|双语 LLM 讲义伴侣]]。
 - **语料与数据公平：**构建精心策展的语料（如尼日利亚皮钦语、经[[iks-instruct-dataset-indian-knowledge|IKS-Instruct]]的印度知识体系）是让模型能用学习者自己的语言输出的一个反复出现的策略。
 - **[[speech-and-voice-technologies|语音优先]]与口头语境：**[[kutti-ai-voice-first-learning-companion|语音优先伴侣]]和[[structural-silence-underrepresented-language-ai-2026|结构性沉默分析]]针对的是基于文本的 AI 令代表性不足语言的使用者失败的那些语境。
 
 ## 公平与教学法
 
-多语言 AI 必须超越翻译，体现[[culturally-relevant-pedagogy|文化相关教学法]]——生成在语言上和语境上都恰当的内容。对[[llm-cultural-relevance-k12|K-12 中 LLM 文化相关性]]和[[scaffolding-critical-engagement-genai-minority-students|少数族裔学生批判性地参与 GenAI]]的研究显示，语言和文化上的对齐塑造着学生是否真正受益。若不加处理，AI 中的单语偏见会加深[[digital-divide]]并损害泛[[global-south|南半球]]的[[equity-in-ai-education|公平]]。
+多语言 AI 必须超越翻译，体现[[culturally-relevant-pedagogy|文化相关教学法]]——生成在语言上和语境上都恰当的内容。对[[llm-cultural-relevance-k12|K-12 中 LLM 文化相关性]]和[[scaffolding-critical-engagement-genai-minority-students|少数族裔学生批判性地参与 GenAI]]的研究显示，语言和文化上的对齐塑造着学生是否真正受益。若不加处理，AI 中的单语偏见会加深[[digital-divide|数字鸿沟]]并损害泛[[global-south|南半球]]的[[equity-in-ai-education|公平]]。
 
 语码转换（translanguaging）是生成式[[conversational-ai|聊天机器人]]新增的、此前的语言工具并不具备的可供性。在一项对 24 项研究的[[meta-analysis-systematic-review|系统综述]]中，学习者会用自己的语言要求语境化的短语与解释，以此作为进入目标语的桥梁：综述者把这种用法归类为一种新的子可供性，而非对既有可供性的重新包装（[[genai-chatbots-language-learning-affordances-review-2026|Lopez 与 Arabadzhy（2026）]]）。
 
@@ -67,17 +67,17 @@ connected_articles: [ai-scoring-language-bias-physics, bilingual-llm-lecture-com
 
 ## 评价偏见
 
-多语言关切也影响[[automated-assessment|自动评价]]：[[ai-scoring-language-bias-physics|AI 评分可能表现出语言偏见]]（如在[[physics-education|物理]]中），惩罚非母语者。确保评价工具跨语言公平，是[[assessment-validity]]的一部分。
+多语言关切也影响[[automated-assessment|自动评价]]：[[ai-scoring-language-bias-physics|AI 评分可能表现出语言偏见]]（如在[[physics-education|物理]]中），惩罚非母语者。确保评价工具跨语言公平，是[[assessment-validity|评估效度]]的一部分。
 
 基于 LLM 的比较判断是一个偏见追随人类基线而非模型的例子：3–6 年级信息类写作的分数与研究者[[rubrics|量规]]趋同（r = .59–.73），并显示对多语言学习者类似人类评分的预测性偏见模式，且没有证据表明更强的模型能力或更高的成本改善了效度（[[llm-comparative-judgment-writing-screening-2026|Mercer & Reed（2026）]]）。
 
 ## 对多语言语境中教师的启示
 
 - **把 AI 延伸到学习者自己的语言，不只是英语。**为低资源和非优势语言微调或配置模型（[[multilingual-adaptive-learning-nigeria-2026|尼日利亚皮钦语平台]]），而不是强迫使用纯英语工具；尽可能把 AI 与[[rag|RAG]]和本地语料搭配。
-- **提防评价中的语言偏见。**[[ai-scoring-language-bias-physics|AI 评分]]可能惩罚非母语者——用语言觉知或人工审校的评价来保护[[assessment-validity]]和[[equity-in-ai-education|公平]]。
+- **提防评价中的语言偏见。**[[ai-scoring-language-bias-physics|AI 评分]]可能惩罚非母语者——用语言觉知或人工审校的评价来保护[[assessment-validity|评估效度]]和[[equity-in-ai-education|公平]]。
 - **反映文化与语境，而不只是翻译。**多语言 AI 必须超越翻译，走向[[culturally-relevant-pedagogy|文化相关教学法]]——生成在语言上和语境上都恰当的内容（[[llm-cultural-relevance-k12|K-12 文化相关性]]）。
 - **把 AI 与多语言支持结构配对。**在基于文本的 AI 失败处使用语音优先和口头模式（[[kutti-ai-voice-first-learning-companion|语音优先伴侣]]），并在双语语境中支持[[self-regulated-learning|自我调节]]（[[bilingual-llm-lecture-companion-srl-2026|双语讲义伴侣]]）。
-- **留意数字鸿沟。**AI 中的单语偏见会加深[[digital-divide]]并损害泛[[global-south]]的获取——在工具选择之外，还要规划公平的基础设施与获取。
+- **留意数字鸿沟。**AI 中的单语偏见会加深[[digital-divide|数字鸿沟]]并损害泛[[global-south|全球南方]]的获取——在工具选择之外，还要规划公平的基础设施与获取。
 
 - **适应的劳动落在教师身上。**[[wang-lote-teachers-generative-ai-engagement-2026|Wang、Ding 与 Liu（2026）]]发现，教授英语之外语言的大学教师会例行地调整提示、纠正模型的语言、在文化上重新语境化内容并更换工具。这项工作是由语言等级强加的，而不是由薄弱的数字能力造成的；在只统计工具是否被使用的采用统计中，它是不可见的。
 

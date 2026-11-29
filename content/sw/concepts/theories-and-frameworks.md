@@ -27,7 +27,7 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
 
-> **Nadharia na miundo** — orodha ya kazi ya miundo ya ufafanuzi na ya mpangilio ambayo hifadhi hii ya maarifa hutumia kweli. Nadharia zinaeleza kwa nini kujifunza hufanyika ([[learning-theories]], [[self-determination-theory]], [[sociocultural-learning]], [[activity-theory-aied|nadharia ya shughuli]]); miundo hupanga maamuzi ya ubuni, ufundishaji, na upokeaji ([[tpack]], [[samr-model|SAMR]], [[technology-acceptance-model|miundo ya kupokea teknolojia]], [[icap-framework|ICAP]], [[universal-design-for-learning|ubuni wa jumla kwa kujifunza]]); mifano hufanya madai ya kujifunza yawe yanayoweza kujaribiwa na kukokotolewa ([[item-response-theory|nadharia ya majibu ya kipengele]], [[assessment-validity]], [[knowledge-tracing]]). Tumia ukurasa huu kupata lenzi ambayo utafiti unategemea, au kuchagua moja kwa kazi yako mwenyewe.
+> **Nadharia na miundo** — orodha ya kazi ya miundo ya ufafanuzi na ya mpangilio ambayo hifadhi hii ya maarifa hutumia kweli. Nadharia zinaeleza kwa nini kujifunza hufanyika ([[learning-theories|nadharia za kujifunza]], [[self-determination-theory|nadhari ya kujitambua]], [[sociocultural-learning|kujifunza kwa mtazamo wa kitamaduni]], [[activity-theory-aied|nadharia ya shughuli]]); miundo hupanga maamuzi ya ubuni, ufundishaji, na upokeaji ([[tpack|maarifa ya teknolojia, ufundishaji]], [[samr-model|SAMR]], [[technology-acceptance-model|miundo ya kupokea teknolojia]], [[icap-framework|ICAP]], [[universal-design-for-learning|ubuni wa jumla kwa kujifunza]]); mifano hufanya madai ya kujifunza yawe yanayoweza kujaribiwa na kukokotolewa ([[item-response-theory|nadharia ya majibu ya kipengele]], [[assessment-validity|uhalali wa tathmini]], [[knowledge-tracing|ufuatiliaji wa maarifa]]). Tumia ukurasa huu kupata lenzi ambayo utafiti unategemea, au kuchagua moja kwa kazi yako mwenyewe.
 
 ## Maswali ya Kutafakari
 
@@ -116,8 +116,8 @@ Kurasa mbili za jirani zimebuniwa kwa makusudi kuhusu kitu kingine. [[philosophy
 ## Kuchagua lenzi wakati swali ni la vitendo
 
 - **Walimu** wanaozamia kutoka shwari wanaweza kufanya kazi nyuma: kama wanafunzi hawashiriki, [[icap-framework|ICAP]] na [[self-determination-theory|SDT]] zinataja sababu tofauti na zinapendekeza marekebisho tofauti; kama swali ni kama kupokea zana kabisa au la, [[technology-acceptance-model|miundo ya upokeaji]] na [[samr-model|SAMR]] huuliza mambo tofauti kuhusu hiyo.
-- **Wabuni wa kujifunza** wanapata zaidi kutoka fremu za ubuni — [[universal-design-for-learning|UDL]], [[learning-design]], na [[scaffolding]] — zilizounganishwa na nadharia inayotabiri nini kitatokea ngazi za msaada zikiondolewa.
-- **Watafiti** wanapaswa kutangaza ni nodi gani utafiti unadai na kama ubuni unaweza kuujaribu kweli; mifano ya upimaji ([[item-response-theory|IRT]], [[assessment-validity]], [[self-report-measures]]) huamua kama matokeo yaliyoripotiwa yanategemeza dai hilo.
+- **Wabuni wa kujifunza** wanapata zaidi kutoka fremu za ubuni — [[universal-design-for-learning|UDL]], [[learning-design|muundo wa kujifunza]], na [[scaffolding|ngazi za msaada]] — zilizounganishwa na nadharia inayotabiri nini kitatokea ngazi za msaada zikiondolewa.
+- **Watafiti** wanapaswa kutangaza ni nodi gani utafiti unadai na kama ubuni unaweza kuujaribu kweli; mifano ya upimaji ([[item-response-theory|IRT]], [[assessment-validity|uhalali wa tathmini]], [[self-report-measures|vipimo vya kujitangaza]]) huamua kama matokeo yaliyoripotiwa yanategemeza dai hilo.
 - **Wasimamizi** wanakutana na miundo hii kama maswali ya upokeaji na mabadiliko, ambapo mfano wa hatua mara nyingi hutumiwa kama hadithi ya ukomavu badala ya kifaa.
 
 ## Kile ambacho miundo haiwezi kufanya

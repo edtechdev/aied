@@ -2,6 +2,8 @@
 title: "Jak zaprojektować rozwój kadry w zakresie SI, który naprawdę zmienia praktykę?"
 created: "2026-09-16T15:58:20-04:00"
 connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
+connected_videos: [educators-ai-evolution]
+connected_podcasts: [orchestrators-not-sages]
 weight: 65
 type: faq
 foundations: [educational-development, teacher-role, teacher-ai-competency]
@@ -11,9 +13,9 @@ audience: [faculty developers, administrators]
 discipline: [teacher education]
 level: [higher ed, k 12]
 institutions: [change-management]
-updated: "2026-11-08T04:14:23-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 translation_of: faqs/faculty-development-ai
-source_updated: "2026-11-06T13:59:54-05:00"
+source_updated: "2026-11-20T08:06:12-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -38,7 +40,7 @@ Wniosek na zebranie: ustandaryzować cykl spotkań, w którym każda osoba przyn
 
 **2.** Włożyć weryfikację, ujawnianie i kontrolę ryzyka do szablonu roboczego, tam gdzie są używane, żeby zaniepokojona osoba miała gdzie odłożyć swój niepokój.
 
-**3.** Przeznaczyć godziny na ocenianie i rubryki, najsłabszy obszar w pomiarze wyjściowym i ten o największym zmierzonym przyroście.
+**3.** Przeznaczyć godziny na ocenianie i [[rubrics|rubryki]], najsłabszy obszar w pomiarze wyjściowym i ten o największym zmierzonym przyroście.
 
 **4.** Prowadzić [[discipline-specific-aied|kohorty dziedzinowe]], a w ich wnętrzu różnicować według doświadczenia.
 
@@ -57,7 +59,6 @@ Dwa dalsze wyniki wyjaśniają, dlaczego pokazy nie podróżują. W [[pishtari-t
 Co te badania łączy: uczenie się przyszło z krytykowania i poprawiania materiału. Ludzie poprawiają to, co mają przed sobą, i robią to szybciej, gdy ktoś z boku też to czyta.
 
 Kompetencja badawcza może być celem, a nie skutkiem ubocznym. W sześciotygodniowym programie wspieranym przez SI ze 105 nauczycielami chemii każdy mierzony wymiar poprawił się z pomiaru przed do po (dz Cohena = 0,47 do 0,63), a największa zmiana dotyczyła kompetencji badawczej, która wzrosła z 3,50 (SD = 0,88) do 4,16 (SD = 0,52; dz = 0,63) ([[ussenbay-chemistry-teachers-ai-professional-development-2026|Ussenbay i in. (2026)]]). Nauczyciele przeszli od opisywania SI jako narzędzia wyszukiwania i pisania do opisywania jej jako wsparcia planowania badań i decyzji opartych na danych. Projekt był jednogrupowym badaniem przed-po, więc przyrost trzeba traktować jako dowód programu, a nie efekt przyczynowy; wnosi konkretny sposób włączenia roli badacza w ten sam cykl rozwoju zawodowego.
-
 
 ## Przestać traktować umiejętności jako brakującego elementu
 

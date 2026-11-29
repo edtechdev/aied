@@ -36,7 +36,7 @@ Odpowiedź, którą warto dać współpracownikowi: w kursie asynchronicznym wsz
 
 **2.** Utrzymać jeden pomiar bez wsparcia w każdej ocenie, która poświadcza kompetencje. Opisana poniżej luka w utrwaleniu wiedzy, widoczna w danych populacyjnych, zamyka się, gdy tylko wprowadzi się nadzorowanie.
 
-**3.** Stosować [[asynchronous-oral-assessment-2026|ocenianie ustne asynchroniczne]] tam, gdzie stawka uzasadnia nakład produkcyjny: polecenia w trybie just-in-time, krótkie nagrania, których student nie może poprawić, rubryki wbudowane w system, transkrypcje generowane automatycznie.
+**3.** Stosować [[asynchronous-oral-assessment-2026|ocenianie ustne asynchroniczne]] tam, gdzie stawka uzasadnia nakład produkcyjny: polecenia w trybie just-in-time, krótkie nagrania, których student nie może poprawić, [[rubrics|rubryki]] wbudowane w system, transkrypcje generowane automatycznie.
 
 **4.** Skonfigurować każdą SI, którą się udostępnia, tak aby podpowiadała, a nie odpowiadała, i osadzić ją w kursie, zamiast linkować do czegoś ogólnego.
 
@@ -142,7 +142,7 @@ Jeśli w drugą lukę wpada niewiele myślenia, aktywność wymaga przeprojektow
 
 ## Prosić o ocenę odpowiedzi, której student nie napisał
 
-[[ai-literacy]] obejmuje [[critical-thinking|krytyczną ocenę]], osąd [[metacognition|metapoznawczy]] i wiedzę o tym, kiedy pominąć narzędzie. Deklarowana pewność siebie jest słabym wskaźnikiem zastępczym dla pokazanej kompetencji.
+[[ai-literacy|Kompetencje w zakresie SI]] obejmuje [[critical-thinking|krytyczną ocenę]], osąd [[metacognition|metapoznawczy]] i wiedzę o tym, kiedy pominąć narzędzie. Deklarowana pewność siebie jest słabym wskaźnikiem zastępczym dla pokazanej kompetencji.
 
 Jedna zmiana, którą każdy kurs asynchroniczny może wprowadzić od razu: **czasem to prowadzący wręcza studentom wynik pracy SI.** Warto podać dwie konkurencyjne odpowiedzi i zapytać, która jest mocniejsza i dlaczego. Warto prosić o najsłabsze twierdzenie, brakujące założenie, źródło niemożliwe do zweryfikowania, wiarygodne wyjaśnienie, które jednak jest błędne. Warto pytać, jaki dowód zmieniłby zdanie studenta.
 
@@ -164,7 +164,7 @@ Dowód procesu oznacza dokumentowanie wszystkiego. Zbieranie każdego promptu i 
 
 **„To dorośli, którzy sami wybrali kurs asynchroniczny. Jeśli pozwolili SI napisać pracę, to ich decyzja.”** Argument o wyborze byłby trafny, gdyby kurs niczego nie poświadczał. A poświadcza. Dowody z ALEKS pokazują, że skrót wytwarza pozór kompetencji, który nie przetrwa nadzorowanego sprawdzenia, a koszt pojawia się później: w następnym kursie, na egzaminie uprawniającym albo w pracy. Jest tu też [[equity-in-ai-education|wymiar równościowy]]: uczący się najczęściej skłonni do oddania pracy narzędziu to często ci z najmniejszą ilością czasu, a właśnie tej grupie kurs asynchroniczny ma służyć.
 
-**„Rozwiązaniem jest detekcja.”** Detekcja jest sporna, a wynik badania z nadzorowaniem pokazuje, dlaczego projekt wygrywa z pilnowaniem: szkoda zniknęła, gdy zmieniły się warunki. Detekcja niesie też koszty fałszywych trafień i zamienia nauczanie w wyścig zbrojeń. Warto przeprojektować zadanie i utrzymać jeden pomiar bez wsparcia. Zobacz [[reduce-ai-cheating]] i [[redesign-assessment-ai-era]].
+**„Rozwiązaniem jest detekcja.”** Detekcja jest sporna, a wynik badania z nadzorowaniem pokazuje, dlaczego projekt wygrywa z pilnowaniem: szkoda zniknęła, gdy zmieniły się warunki. Detekcja niesie też koszty fałszywych trafień i zamienia nauczanie w wyścig zbrojeń. Warto przeprojektować zadanie i utrzymać jeden pomiar bez wsparcia. Zobacz [[reduce-ai-cheating|jak ograniczyć oszukiwanie z użyciem SI]] i [[redesign-assessment-ai-era|jak przeprojektować ocenianie, żeby ocena nadal mówiła coś obronnego o tym, co student wie lub potrafi?]].
 
 **„Obecność dydaktyczna na odległość jest niemożliwa, więc tryb asynchroniczny jest z natury gorszy.”** Obecność w kursie asynchronicznym jest projektowana. Przytoczone wyżej przeformułowanie ramy CoI mówi, że jej wskaźniki są w erze GenAI osiągnięciami socjotechnicznymi, a badanie pilotażowe AIDA podwoiło czas pracy nad zadaniem w kursie bez żadnych spotkań synchronicznych.
 
@@ -188,4 +188,4 @@ Dowód procesu oznacza dokumentowanie wszystkiego. Zbieranie każdego promptu i 
 
 **5.** Zadać trzy pytania o najsłabsze zadanie. Czy system SI mógłby wykonać tę aktywność bez rozumienia materiału przez studenta? Jaka aktywność poznawcza ma tu wytworzyć uczenie się? Jaki dowód pokaże, że student rzeczywiście tę aktywność wykonał? Jeśli odpowiedź na pierwsze pytanie brzmi „tak”, a na dwa pozostałe trudno odpowiedzieć, problem leży w [[learning-design|projekcie uczenia się]] i żadne sformułowanie polityki go nie naprawi.
 
-**Dokąd dalej:** zasady na poziomie kursu należą do [[course-ai-policy]]; przebudowa oceniania jest omówiona w [[redesign-assessment-ai-era]]; problem nadmiernego polegania pod tym w [[reducing-over-reliance]]; obciążenie prowadzących i to, co SI realnie zdejmuje, w [[ai-save-instructor-time]]; a widok projektowy osadzania SI w doświadczeniu uczenia się w [[designing-ai-into-learning]].
+**Dokąd dalej:** zasady na poziomie kursu należą do [[course-ai-policy|jak napisać politykę dotyczącą SI]]; przebudowa oceniania jest omówiona w [[redesign-assessment-ai-era|jak przeprojektować ocenianie, żeby ocena nadal mówiła coś obronnego o tym, co student wie lub potrafi?]]; problem nadmiernego polegania pod tym w [[reducing-over-reliance|jak powstrzymać studentów przed nadmiernym poleganiem]]; obciążenie prowadzących i to, co SI realnie zdejmuje, w [[ai-save-instructor-time|jak mogę zaoszczędzić czas dzięki SI jako prowadzący zajęcia?]]; a widok projektowy osadzania SI w doświadczeniu uczenia się w [[designing-ai-into-learning|jak zaprojektować SI jako część doświadczenia uczenia się?]].

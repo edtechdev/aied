@@ -6,10 +6,10 @@ weight: 78
 foundations: [ai-literacy, educational-development, teacher-role]
 assessment: [ai-feedback-quality]
 audience: [instructors, faculty developers]
-updated: "2026-11-15T16:04:40-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 translation_of: faqs/ai-save-instructor-time
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-21T11:03:45-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
 
 Cả hai người đang mô tả cùng một công cụ. Nó tiết kiệm thời gian khi soạn tài liệu mà dù sao bạn cũng sẽ sửa, và nó tốn thời gian khi bạn nhắm nó vào một phán đoán về một sinh viên cụ thể. Việc khoản tiết kiệm đó có thành của bạn hay không phụ thuộc vào một quyết định mà phần lớn giảng viên không bao giờ đưa ra: những giờ lấy lại được dùng để làm gì.
 
-Điểm mấu chốt cho cuộc họp: giao bản nháp đầu tiên và giữ lại phán đoán. Đề cương bài giảng, ví dụ đã giải sẵn, câu hỏi thảo luận, các mục trắc nghiệm [[formative-assessment|đánh giá quá trình]], cách giải thích thay thế, lời văn rubric và văn bản hành chính thường lệ là những việc bạn có thể đặc tả, kiểm tra và sửa. Mục tiêu, điểm cuối cùng và mọi quyết định về một người học cụ thể thì vẫn thuộc về bạn. Hãy gọi tên thứ mà giờ được giải phóng mua được, vì bằng chứng về tiết kiệm thời gian là bằng chứng về việc thời gian đi đâu.
+Điểm mấu chốt cho cuộc họp: giao bản nháp đầu tiên và giữ lại phán đoán. Đề cương bài giảng, ví dụ đã giải sẵn, câu hỏi thảo luận, các mục trắc nghiệm [[formative-assessment|đánh giá quá trình]], cách giải thích thay thế, lời văn [[rubrics|rubric]] và văn bản hành chính thường lệ là những việc bạn có thể đặc tả, kiểm tra và sửa. Mục tiêu, điểm cuối cùng và mọi quyết định về một người học cụ thể thì vẫn thuộc về bạn. Hãy gọi tên thứ mà giờ được giải phóng mua được, vì bằng chứng về tiết kiệm thời gian là bằng chứng về việc thời gian đi đâu.
 
 ## Tóm tắt
 
@@ -47,6 +47,8 @@ Một bộ dữ liệu thứ hai trong cùng công trình, hơn 104,000 tin nh�
 
 Đó là tái phân bổ chứ không phải cắt giảm: thứ bạn nhận được từ [[generative-ai|AI sinh tạo]] là khoảng cách giữa một trang giấy trắng và một bản nháp đủ cụ thể để tranh luận với nó.
 
+Hai thử nghiệm về lựa chọn của giáo viên đặt cùng phát hiện đó lên đồng hồ. Trên 68 trường trung học ở Anh, thời gian soạn bài cho khoa học lớp 7 và 8 giảm từ 81,5 xuống 56,2 phút một tuần, tức tiết kiệm 25,3 phút, mà không phát hiện mất mát chất lượng nào ([[roy-chatgpt-lesson-preparation-nfer-2024|Roy và cộng sự, 2024]]). Liều lượng nhỏ và còn giảm dần: công cụ bao phủ 39% số bài được chỉ định trong năm tuần đầu và 29% trong giai đoạn sau. Một thử nghiệm Aila ở các trường tiểu học ghi nhận thời gian lập kế hoạch là 2,51 giờ một tuần so với 3,32 giờ, tức ít hơn một phần năm, trên một công cụ chỉ chạm tới 7% số bài và giảm dần qua học kỳ ([[roy-aila-lesson-planning-teacher-choices-2026|Roy và cộng sự, 2026]]).
+
 ## Ghép nhiệm vụ với việc công cụ làm tốt
 
 Chất lượng thì không đồng đều, theo một khuôn mẫu đủ ổn định để lập kế hoạch dựa vào. Những người đánh giá mù thích các phiên bản AI của phần kết bài giảng và phiếu cuối tiết trong 59.7% số lần so với tài liệu do chuyên gia thiết kế, và thích tài liệu AI cho nội dung bậc trung học phổ thông trong 59.2% số lần. Khoản tiết kiệm cũng tăng lên ở nơi sự tự tin của bạn thấp nhất: dạy ngoài môn học của mình là trường hợp có khoảng cách rộng nhất giữa thứ công cụ đưa cho bạn và thứ bạn sẽ tự viết.
@@ -54,6 +56,8 @@ Chất lượng thì không đồng đều, theo một khuôn mẫu đủ ổn �
 Hai loại thì đi ngược lại. Với tài liệu bậc tiểu học, con người được ưa thích trong khoảng 65% số lần vì mức phù hợp với sự phát triển. Các [[scaffolding|giàn giáo]] nhắm riêng cho [[learners|người học]] [[multilingual-learning|đa ngữ]] và học sinh trong [[special-education|giáo dục đặc biệt]] quay về ở mức trung tính chứ không sai, điều đó tệ hơn nghe có vẻ, vì một giàn giáo trung tính là thứ bạn phải dựng lại từ đầu.
 
 Phép thử dự báo được điều này trước khi bạn mất cả buổi tối cho nó: bạn có đặc tả được yêu cầu đủ chính xác để kiểm tra đầu ra không? Một phiếu cuối tiết cho một mục tiêu thì có. Một đoạn văn có phù hợp với một em chín tuổi cụ thể đang đọc chậm hơn lớp hai năm hay không thì không.
+
+Việc tập huấn là trường hợp tách hai hiệu ứng này ra một cách rõ ràng. Trong một thử nghiệm ba nhánh, quyền truy cập ChatGPT cắt thời gian soạn bài 34%, và việc tập huấn trước đó cắt thêm 21%, trong khi phần tập huấn bổ sung không tạo thêm lợi ích nào trong các đánh giá chất lượng mù ([[appel-genai-teacher-lesson-preparation-experiment-2026|Appel và cộng sự, 2026]]). Nhanh hơn và tốt hơn tách rời nhau: chiến lược được tập huấn thì nhanh hơn mà không tốt hơn.
 
 ## Cho giờ lấy lại được một đích đến
 
@@ -65,11 +69,11 @@ Lưu ý cần mang vào cuộc họp là câu này. Nhóm tứ phân vị thấp
 
 ## Đo khoản tiết kiệm thay vì cảm nhận nó
 
-Tiết kiệm thời gian là tuyên bố mà giảng viên hay hiểu sai nhất về chính mình. Qua ba nghiên cứu đã đăng ký trước với 2,691 người tham gia, người ta đánh giá thấp tần suất mình dùng AI và đánh giá cao thời gian cùng công sức nó tiết kiệm, báo cáo các việc là nhanh hơn và dễ hơn trong khi các đo lường khách quan cho thấy không có khác biệt. Việc dùng công cụ sớm hơn trong một phiên dự báo việc dùng nó nhiều hơn về sau, nên sai số này cộng dồn ngay trong một buổi chiều ([[efficiency-gain-illusion-ai-overreliance]]).
+Tiết kiệm thời gian là tuyên bố mà giảng viên hay hiểu sai nhất về chính mình. Qua ba nghiên cứu đã đăng ký trước với 2,691 người tham gia, người ta đánh giá thấp tần suất mình dùng AI và đánh giá cao thời gian cùng công sức nó tiết kiệm, báo cáo các việc là nhanh hơn và dễ hơn trong khi các đo lường khách quan cho thấy không có khác biệt. Việc dùng công cụ sớm hơn trong một phiên dự báo việc dùng nó nhiều hơn về sau, nên sai số này cộng dồn ngay trong một buổi chiều ([[efficiency-gain-illusion-ai-overreliance|Yu, 2026]]).
 
 Điều có ích là sự hiệu chuẩn [[metacognition|siêu nhận thức]], và phiên bản rẻ tiền là một cuốn nhật ký. Trong hai tuần, ghi giờ bắt đầu và kết thúc của ba việc lặp lại, một việc có công cụ và hai việc không. Hãy dự kiến một việc có khoản tiết kiệm thật lớn, vài việc không có gì, và một hai việc mà công cụ thêm một bước xem lại đã ăn hết khoản lời.
 
-Công sức và năng lực cũng tách rời nhau. Một nghiên cứu trong nhóm với 13 giảng viên đại học phát hiện việc có quyền truy cập AI làm giảm nỗ lực nhận thức được cảm nhận trong [[learning-design|thiết kế việc học]] từ trung vị 6.33 xuống 3.33 (p = .004), trong khi việc huấn luyện [[prompt-engineering|kỹ thuật viết prompt]] chồng lên trên không cải thiện chất lượng của các thiết kế ([[pishtari-teacher-ai-training-learning-design-2026]]). Ít căng thẳng hơn vào một tối thứ Năm là một lợi ích thật. Đó không phải bằng chứng rằng các thiết kế đã tốt hơn.
+Công sức và năng lực cũng tách rời nhau. Một nghiên cứu trong nhóm với 13 giảng viên đại học phát hiện việc có quyền truy cập AI làm giảm nỗ lực nhận thức được cảm nhận trong [[learning-design|thiết kế việc học]] từ trung vị 6.33 xuống 3.33 (p = .004), trong khi việc huấn luyện [[prompt-engineering|kỹ thuật viết prompt]] chồng lên trên không cải thiện chất lượng của các thiết kế ([[pishtari-teacher-ai-training-learning-design-2026|Pishtari, 2026]]). Ít căng thẳng hơn vào một tối thứ Năm là một lợi ích thật. Đó không phải bằng chứng rằng các thiết kế đã tốt hơn.
 
 ## Giữ mục tiêu và điểm cuối cùng ở phía bạn
 

@@ -31,7 +31,7 @@ connected_articles: [alharbi-ethical-genai-eap-2026, feedback-literacy-scripts-e
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **英语教育**——把 AI 应用于英语的[[teacher-role|教学]]与学习，尤其是**学术英语（English for Academic Purposes, EAP）**以及更广义的英语语言教学（EFL/ESL/L2）。这是一条[[discipline-specific-aied|学科特定的]][[ai-education|AIEd]]支线，既区别于一般的[[language-learning]]（任何语言的二语/外语习得），也区别于[[writing-education]]（作为一种通用技能的写作）：它以英语这一目标语言和学术语域为中心，拥有自己的标志性教学法——交际能力、基于体裁的学术写作、纠正性反馈，以及在学术语域中的读与写——这些都塑造了 AI 被如何设计、使用和评估。
+> **英语教育**——把 AI 应用于英语的[[teacher-role|教学]]与学习，尤其是**学术英语（English for Academic Purposes, EAP）**以及更广义的英语语言教学（EFL/ESL/L2）。这是一条[[discipline-specific-aied|学科特定的]][[ai-education|AIEd]]支线，既区别于一般的[[language-learning|语言学习]]（任何语言的二语/外语习得），也区别于[[writing-education|写作]]（作为一种通用技能的写作）：它以英语这一目标语言和学术语域为中心，拥有自己的标志性教学法——交际能力、基于体裁的学术写作、纠正性反馈，以及在学术语域中的读与写——这些都塑造了 AI 被如何设计、使用和评估。
 
 ## 值得思考的问题
 
@@ -42,23 +42,23 @@ connected_articles: [alharbi-ethical-genai-eap-2026, feedback-literacy-scripts-e
 
 ## 引言
 
-英语是受 AI 影响最深的学科支线之一，因为[[llm|LLM]]以英语为主导：它们最擅长生成、修改和评估英语文本，而这正是 EAP 与 EFL/ESL 教学的中心。这种英语优势造成了一种独特的双刃效应——一方面是对学术英语的强大[[scaffolding]]，另一方面是可能边缘化多语学习者的、对标准学术英语的固化偏好。
+英语是受 AI 影响最深的学科支线之一，因为[[llm|LLM]]以英语为主导：它们最擅长生成、修改和评估英语文本，而这正是 EAP 与 EFL/ESL 教学的中心。这种英语优势造成了一种独特的双刃效应——一方面是对学术英语的强大[[scaffolding|脚手架]]，另一方面是可能边缘化多语学习者的、对标准学术英语的固化偏好。
 
 ## 范围与焦点
 
 本概念组织的是**英语教育**中的 AI [[research-methods-aied|研究]]——语言学习中目标语言为英语的那一部分（包括 EFL/ESL/L2 语境）以及学术英语语域（EAP）。核心主题：
 
 - **学术英语（EAP）：** 对高等教育写作、阅读和反馈中使用的、基于体裁的学科特定英语的 AI 支持——区别于一般写作教学。
-- **英语语言教学（EFL/ESL/L2）：** 面向英语学习者的[[intelligent-tutoring|AI 导师]]、对话伙伴和[[feedback]]工具。
-- **英语特定的[[assessment]]：** 对英语写作与口语的自动评估和反馈，包括 EAP 写作修改和 L2 写作评估。
+- **英语语言教学（EFL/ESL/L2）：** 面向英语学习者的[[intelligent-tutoring|AI 导师]]、对话伙伴和[[feedback|反馈]]工具。
+- **英语特定的[[assessment|评估]]：** 对英语写作与口语的自动评估和反馈，包括 EAP 写作修改和 L2 写作评估。
 - **阅读与文学[[reading-education|可读性]]：**[[bird-multimodal-educational-literature-2026|Bird（2026）]]把 transformer 文本分类与计算语言学特征融合，按英国 Key Stage 对英国文学进行分类，达到 0.996 的 F1——这是对基于体裁的 EAP 阅读支持和阅读水平对齐的一种可扩展的、数据驱动的补充。
 - **语言公平：** AI 的英语主导与多语及世界英语写作者需求之间的张力。
 
 ## 英语教育如何区别于语言学习
 
-[[language-learning]]是习得任何第二/外语的更广的伞形概念——口头的、书面的、识字层面的——经由 AI 对话伙伴、发音工具和会话练习。英语教育是**英语特定**的情形，而在其中 EAP 又是**语域特定**的情形：
+[[language-learning|语言学习]]是习得任何第二/外语的更广的伞形概念——口头的、书面的、识字层面的——经由 AI 对话伙伴、发音工具和会话练习。英语教育是**英语特定**的情形，而在其中 EAP 又是**语域特定**的情形：
 
-| 维度 | [[language-learning]] | **英语教育（本页）** |
+| 维度 | [[language-learning|语言学习]] | **英语教育（本页）** |
 |-----------|----------------------|-----------------------------------|
 | 目标语言 | 任何 L2（法语、西班牙语、日语……） | 专指英语 |
 | 焦点 | 一般性的 L2 习得：[[speech-and-voice-technologies|口语对话]]、发音、识字 | 英语作为目标语言 + 学术英语语域 |
@@ -69,12 +69,12 @@ connected_articles: [alharbi-ethical-genai-eap-2026, feedback-literacy-scripts-e
 
 ## 英语教育如何区别于写作教育
 
-[[writing-education]]关乎作为一种通用认知与修辞技能的写作——跨所有语言和学科，从作文到学术诚信。英语教育专聚焦于**英语**，而在 EAP 内又聚焦于**学术语域**：
+[[writing-education|写作]]关乎作为一种通用认知与修辞技能的写作——跨所有语言和学科，从作文到学术诚信。英语教育专聚焦于**英语**，而在 EAP 内又聚焦于**学术语域**：
 
-| 维度 | [[writing-education]] | **英语教育（本页）** |
+| 维度 | [[writing-education|写作]] | **英语教育（本页）** |
 |-----------|----------------------|-----------------------------------|
 | 范围 | 一般性写作（任何语言、任何体裁） | 英语作为目标语言 + 学术英语语域 |
-| 标志性关切 | 作文、修改、[[agency]]、作者身份 | EAP 体裁、学术语域、L2/EFL 写作、英语中的[[feedback-literacy|反馈素养]] |
+| 标志性关切 | 作文、修改、[[agency|学习者自主性]]、作者身份 | EAP 体裁、学术语域、L2/EFL 写作、英语中的[[feedback-literacy|反馈素养]] |
 | 评估角度 | [[automated-essay-scoring|自动作文评分]]、广义写作反馈 | 英语特定评估（EAP 写作、EFL[[peer-assessment|同伴反馈]]、L2 写作评估） |
 | 公平角度 | 写作反馈中的偏见 | 偏见 + 英语主导/多语张力（世界英语） |
 
@@ -98,8 +98,8 @@ AI 的英语主导性是这条支线的定义性特征。因为模型在英语�
 - **刻意利用 AI 在学术英语上的强项。**因为模型在英语和标准学术英语中最强，EAP 教师可以把 AI 用于基于体裁的写作、阅读材料分层（[[genai-differentiated-eap-reading-materials-2026|EAP 材料]]）和修改反馈——但应把 AI 框定为起草/反馈伙伴，而非答案引擎。
 - **保护学术英语语域与[[feedback-literacy|反馈素养]]。**[[feedback-literacy-scripts-eap-writing|EAP 写作修改]]显示，反馈只有在学习者的反馈素养支撑下才有生产力——教学生解读、评判和依 AI 反馈行动，并用第二评分者机制核查 AI 质量。
 - **留意英语主导的公平张力。**模型偏袒标准学术英语，边缘化世界英语和多语写作者（[[genai-linguistic-diversity-academic-writing|世界英语]]、[[marked-pedagogies-linguistic-bias-writing-feedback|Marked Pedagogies]]）——审计反馈中的单语偏见和降低的期望。
-- **把 AI 合乎伦理地整合进 EAP。**[[alharbi-ethical-genai-eap-2026|EAP 中符合伦理的生成式 AI]]呼吁在[[higher-ed]]英语教学中透明、负责任地使用，以维护学术诚信。
-- **预期谨慎的、先准备后进课堂的采纳路径。**一项对 23 项研究的[[li-language-educators-genai-review-2026|系统综述]]（Li et al. 2026）发现，语言教师最看重[[generative-ai|生成式 AI]]在幕后准备上的价值——备课、材料制作和写作支持/反馈——而对直接的课堂使用犹豫不决，主要关切集中在[[academic-integrity|学术诚信]]（抄袭和[[assessment-validity|评估效度]]）。采纳受专业身份认同、[[pedagogy|教学]]、技术、[[governance|制度]]和诚信因素塑造，能力缺口则映射到 episteme（理解 AI 的能力与局限）、techne（[[prompt-engineering]]、AI 增强的任务/评估设计、识别 AI 生成文本）和 phronesis（[[ethics|伦理]]判断、偏见/隐私处理）——因此 EAP/EFL 教师应当刻意培养这些能力，并规划一条"先后台、后课堂"的实施路径。
+- **把 AI 合乎伦理地整合进 EAP。**[[alharbi-ethical-genai-eap-2026|EAP 中符合伦理的生成式 AI]]呼吁在[[higher-ed|高等教育]]英语教学中透明、负责任地使用，以维护学术诚信。
+- **预期谨慎的、先准备后进课堂的采纳路径。**一项对 23 项研究的[[li-language-educators-genai-review-2026|系统综述]]（Li et al. 2026）发现，语言教师最看重[[generative-ai|生成式 AI]]在幕后准备上的价值——备课、材料制作和写作支持/反馈——而对直接的课堂使用犹豫不决，主要关切集中在[[academic-integrity|学术诚信]]（抄袭和[[assessment-validity|评估效度]]）。采纳受专业身份认同、[[pedagogy|教学]]、技术、[[governance|制度]]和诚信因素塑造，能力缺口则映射到 episteme（理解 AI 的能力与局限）、techne（[[prompt-engineering|提示工程]]、AI 增强的任务/评估设计、识别 AI 生成文本）和 phronesis（[[ethics|伦理]]判断、偏见/隐私处理）——因此 EAP/EFL 教师应当刻意培养这些能力，并规划一条"先后台、后课堂"的实施路径。
 - **按熟练度和需求做区分。**[[ai-vs-human-assessment-efl-tpck-2026|EFL 评估]]和适应性辅导研究支持按学习者水平定制 AI 支持和评估，而非一刀切。
 
 - **把技术权重向产出性技能倾斜。**在 33 项 TEFL 研究中，合并估计为小到中等（g = 0.38，经剪补法后降为 0.28），并随教育层级上升而增强，更利于产出性技能——说与写——而非接受性技能（[[liu-emerging-tech-tefl-review-2026|Liu、Hashim 与 Sulaiman（2026）]]）。

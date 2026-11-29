@@ -5,6 +5,7 @@ updated: "2026-11-15T15:41:35-05:00"
 weight: 65
 type: faq
 methods: [meta-analysis-systematic-review]
+connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
 ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-learning, neurodiversity, universal-design-for-learning]
 research_method: [case study]
 audience: [instructors, instructional designers]
@@ -96,7 +97,7 @@ ai_assist:
 
 [[wright-transcription-not-generation-2026|Wright（2026）]]主张，把所有“AI 使用”一视同仁的规则过度涵盖，因为它们没有把语音转文字转录和 OCR 与生成式写作区分开。有影响精细动作控制、书写可辨认度或打字准确性的学生，一直依赖 Dragon NaturallySpeaking 这类独立语音转文字产品和独立 OCR，其中好几款已经停产或降级，而由 AI 驱动的转录正在填补这个功能空缺。
 
-因此，一条写成“禁止 AI”的规则，可能撤掉学生产出可辨认作品的主要手段。还没有人测量过这种替代的规模，这正是要明确写出、而不是等那个数字的理由。在政策里把转录和 OCR 作为便利措施与写作禁令并列写明，让这两个问题分开决定。这给机构带来的风险属于[[legal-issues-and-risks]]。
+因此，一条写成“禁止 AI”的规则，可能撤掉学生产出可辨认作品的主要手段。还没有人测量过这种替代的规模，这正是要明确写出、而不是等那个数字的理由。在政策里把转录和 OCR 作为便利措施与写作禁令并列写明，让这两个问题分开决定。这给机构带来的风险属于[[legal-issues-and-risks|法律问题与风险]]。
 
 在多数文件里这是一行字的修补，而它是政策里后果最重的一行。
 
@@ -164,4 +165,4 @@ LUDIA 是低成本替代方案的一个成型版本，而它的作者对“自�
 
 ## 接下来可以去哪里
 
-[[universal-design-for-learning]]讨论在障碍出现之前就预防它的设计路径，[[assistive-technology]]讲学生使用的工具层，[[accessibility]]讲一种格式究竟能不能被感知和操作，[[neurodiversity]]提供把差异当作多样性而非缺陷的视角，它们都在[[inclusive-learning]]这把伞下。[[reducing-over-reliance]]讨论过度依赖和反转效应，它们决定一个工具能不能持续帮上忙；[[equity-ethics-pedagogical-safety-research|把公平、无障碍、隐私、伦理与教学安全纳入 AIED 研究]]讨论研究一侧的义务。
+[[universal-design-for-learning|通用学习设计]]讨论在障碍出现之前就预防它的设计路径，[[assistive-technology|辅助技术]]讲学生使用的工具层，[[accessibility|可及性]]讲一种格式究竟能不能被感知和操作，[[neurodiversity|神经多样性]]提供把差异当作多样性而非缺陷的视角，它们都在[[inclusive-learning|包容性学习]]这把伞下。[[reducing-over-reliance|我怎样才能让学生不过度依赖人工智能？]]讨论过度依赖和反转效应，它们决定一个工具能不能持续帮上忙；[[equity-ethics-pedagogical-safety-research|把公平、无障碍、隐私、伦理与教学安全纳入 AIED 研究]]讨论研究一侧的义务。

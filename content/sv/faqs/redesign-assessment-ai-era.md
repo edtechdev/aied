@@ -19,7 +19,6 @@ ai_assist:
     agent: hermes-agent
 ---
 
-
 *Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*
 
 Du sitter förmodligen med en uppgift som fungerade i åratal och som nu ger dig arbete du inte kan försvara. Betyget säger A; produkten kan till stor del vara verktygets. Eller en student bestrider ett lågt betyg på grunder du inte kan kontrollera, eller ditt program skriver om sin bedömningspolicy och frågar vad som borde ändras i din kurs till nästa termin.

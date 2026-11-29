@@ -46,4 +46,4 @@ ai_assist:
 
 ## Связанные концепции
 
-[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design]], [[intelligent-tutoring]]
+[[adaptive-learning|Адаптивное обучение]], [[knowledge-graph|граф знаний]], [[assessment|оценивание]], [[personalized-learning|персонализированное обучение]], [[learning-analytics|аналитика обучения]], [[curriculum-design|проектирование учебного плана]], [[intelligent-tutoring|интеллектуальное тьюторство]]

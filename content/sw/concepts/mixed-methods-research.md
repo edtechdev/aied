@@ -24,7 +24,7 @@ connected_articles: [genai-over-reliance-learning-2026, t2i-competence-paradox-2
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
 
-> **Utafiti wa mbinu mchanganyiko** — kubuni na kufanya utafiti kwa kukusudia kuunganisha [[quantitative-research|mwelekeo wa kimahesabu]] na [[qualitative-research|mwelekeo wa kina]] ndani ya utafiti mmoja ili nguvu zao zikamiliane na udhaifu wao uzuiliane. Katika [[ai-education|AI katika elimu]], miundo ya mbinu mchanganyiko inatumika kwa wingi kwa sababu athari za AI zinapimwa ([[learning-gains|maendeleo ya kujifunza]], [[student-engagement|mahusiano]]) na zina maana (uaminifu, [[agency]], utambulisho) — hakuna dodoso wala mahojiano peke yake yanayodhibiti vyote viwili.
+> **Utafiti wa mbinu mchanganyiko** — kubuni na kufanya utafiti kwa kukusudia kuunganisha [[quantitative-research|mwelekeo wa kimahesabu]] na [[qualitative-research|mwelekeo wa kina]] ndani ya utafiti mmoja ili nguvu zao zikamiliane na udhaifu wao uzuiliane. Katika [[ai-education|AI katika elimu]], miundo ya mbinu mchanganyiko inatumika kwa wingi kwa sababu athari za AI zinapimwa ([[learning-gains|maendeleo ya kujifunza]], [[student-engagement|mahusiano]]) na zina maana (uaminifu, [[agency|wakala wa mwanafunzi]], utambulisho) — hakuna dodoso wala mahojiano peke yake yanayodhibiti vyote viwili.
 
 ## Maswali ya Kutafakari
 
@@ -51,8 +51,8 @@ Katika masomo 394 ya [[generative-ai|GenAI]] katika elimu ya juu, mbinu mchangan
 
 ## Jinsi mbinu mchanganyiko zinavyoonekana katika hifadhi ya maarifa
 
-- **Kuelezea mbinu.** [[same-ai-different-pathways]] unaunganisha mwelekeo ili kufungua mbinu za kujifunza zinazosababishwa na AI katika miktadha ya taaluma–taasisi, ambapo tofauti za kimahesabu peke yaze zingekuwa ngumu kueleweka.
-- **Kukamilisha data za matokeo na uzoefu.** [[hazra-safetutors-pedagogical-safety-2026|Usalama wa mwalimu wa AI]] unaunganisha viashiria vya madhara ya kimahesabu na maelezo ya kina ya [[pedagogy|madhara ya kielimu]]; [[t2i-competence-paradox-2026]] unaunganisha matokeo ya dodoso ya kimahesabu na maelezo ya kina ya upatanishi wa utambulisho.
+- **Kuelezea mbinu.** [[same-ai-different-pathways|Shen (2026)]] unaunganisha mwelekeo ili kufungua mbinu za kujifunza zinazosababishwa na AI katika miktadha ya taaluma–taasisi, ambapo tofauti za kimahesabu peke yaze zingekuwa ngumu kueleweka.
+- **Kukamilisha data za matokeo na uzoefu.** [[hazra-safetutors-pedagogical-safety-2026|Usalama wa mwalimu wa AI]] unaunganisha viashiria vya madhara ya kimahesabu na maelezo ya kina ya [[pedagogy|madhara ya kielimu]]; [[t2i-competence-paradox-2026|Liu (2026)]] unaunganisha matokeo ya dodoso ya kimahesabu na maelezo ya kina ya upatanishi wa utambulisho.
 - **Uunganishaji bila kuunganisha data.** [[wang-reflective-ai-use-engagement-programming-2026|Wang na Zhao (2026)]] wanaratibu dodoso (N = 131), uwekaji wa kodi wa binadamu wa maandishi 66 ya Critical Engagement, na kumbukumbu za programu (N = 1,423) zinazotoka sampuli tofauti na hazijawahi kuunganishwa, wakitoa tawi la kumbukumbu bila AI jukumu la kupima mipaka badala ya la kuthibitisha — kila mwelekeo unapewa kazi tofauti ya kuhitimisha badala ya kuripotiwa kando kando.
 - **Kubuni na kutathmini.** [[genai-feedback-design-multisite-experiment|Jaribio la maeneo mengi kuhusu kubuni kwa maoni ya GenAI]] linaunganisha upimaji wa matokeo wa kijaribio na maoni ya kina kutoka kwa wanafunzi, likijumuisha ukadiriaji wa athari ya kimahesabu na mwongozo wa kubuni.
 - **Ushahidi wa mchakato ndani ya jaribio kubwa.** [[mata-sustaining-ai-enabled-student-support-2026|Mata et al. (2026)]] wanaunganisha uchunguzi wa mfumo na majadiliano na [[administrator|wasimamizi]] dhidi ya tathmini ya nasibu ya miaka minne ya wanafunzi 8,708 katika semesta nane, yenye nguvu ya kugundua athari za 0.05 ya mabadiliko ya kiwango, hivyo utafiti huo huo unaelezea masharti ya shirika yaliyodumisha mpango wa [[conversational-ai|chatbot]] na kuripoti matokeo ya bure yaliyowekwa mipaka mikali kwa GPA na kudumu.
@@ -68,7 +68,7 @@ Katika masomo 394 ya [[generative-ai|GenAI]] katika elimu ya juu, mbinu mchangan
 
 ## Uhusiano na muktadha mpana wa mbinu
 
-Utafiti wa mbinu mchanganyiko upo kati ya mienendo ya [[quantitative-research|kimahesabu]] na [[qualitative-research|kina]], ukitumia nguvu za kila mmoja huku ukiongeza nidhamu ya kubuni ya uunganishaji wa kukusudia. Ni jibu la mbinu kwa utambuzi kwamba matukio ya AI katika elimu yana athari na maana — na kwamba uwanja unasonga haraka zaidi upana na kina vinapounganishwa (tazama [[research-methods-aied]]). Unahusiana na [[educational-measurement]] (vyombo vya kimahesabu), [[theory-development-aied]] (ujenzi wa nadharia ya kina), na [[ai-ed-evaluation]] (kuunganisha ushahidi wa matokeo na uzoefu).
+Utafiti wa mbinu mchanganyiko upo kati ya mienendo ya [[quantitative-research|kimahesabu]] na [[qualitative-research|kina]], ukitumia nguvu za kila mmoja huku ukiongeza nidhamu ya kubuni ya uunganishaji wa kukusudia. Ni jibu la mbinu kwa utambuzi kwamba matukio ya AI katika elimu yana athari na maana — na kwamba uwanja unasonga haraka zaidi upana na kina vinapounganishwa (tazama [[research-methods-aied|mbinu za utafiti katika AIED]]). Unahusiana na [[educational-measurement|upimaji wa kielimu]] (vyombo vya kimahesabu), [[theory-development-aied|uundaji wa nadharia katika AI katika elimu]] (ujenzi wa nadharia ya kina), na [[ai-ed-evaluation|tathmini ya aIEd]] (kuunganisha ushahidi wa matokeo na uzoefu).
 
 ## Dhana Potofu za Kawaida
 

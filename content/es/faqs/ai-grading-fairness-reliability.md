@@ -118,6 +118,6 @@ Dos direcciones de fallo necesitan atención por separado. Las deducciones exces
 
 ## Adónde ir después
 
-[[assessment-validity|La validez de la evaluación]] es el concepto que decide estas preguntas: si la evidencia respalda la inferencia que quiere hacer. [[automated-assessment]] cubre la tecnología y su rendimiento medido en distintos formatos, y [[ai-feedback-at-scale]] aborda el problema adyacente de los comentarios generados y si los estudiantes actúan sobre ellos.
+[[assessment-validity|La validez de la evaluación]] es el concepto que decide estas preguntas: si la evidencia respalda la inferencia que quiere hacer. [[automated-assessment|Evaluación automatizada]] cubre la tecnología y su rendimiento medido en distintos formatos, y [[ai-feedback-at-scale|¿Cómo puede ayudarme la IA a dar mejor retroalimentación a escala?]] aborda el problema adyacente de los comentarios generados y si los estudiantes actúan sobre ellos.
 
 Para qué debería representar una nota una vez que los estudiantes usan IA, incluida la sustitución del constructo y la evidencia de proceso autenticada, consulte [[redesign-assessment-ai-era|rediseñar la evaluación en la era de la IA]]. Para si la detección puede sustituir a un diseño de tarea defendible, consulte [[should-we-use-ai-detectors|si conviene usar detectores de IA]]. Para la pregunta de evaluación que hay debajo de todo ello, consulte [[checking-whether-educational-ai-works|comprobar si una IA educativa funciona]].

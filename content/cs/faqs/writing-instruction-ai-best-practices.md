@@ -87,12 +87,11 @@ Jedenáct řádků je víc, než většina úkolů potřebuje. Zúžte tabulku n
 
 ## Nechte lidskou zpětnou vazbu ve smyčce
 
-Největší studie ve výuce zde je [[pairr-ai-peer-review-2025|PAIRR]]: 654 studentů v deseti kurzech psaní a třech kurzech [[stem-education|STEM]] s důrazem na psaní. Psali návrhy, absolvovali [[peer-assessment|vrstevnické hodnocení]], získali zpětnou vazbu od AI podle rubriky, oba zdroje porovnali a zhodnotili, napsali plány revize, revidovali a reflektovali. Padesát osm procent upřednostnilo kombinaci vrstevnické a AI zpětné vazby. Šest procent upřednostnilo jen zpětnou vazbu od AI. Studenti považovali AI za užitečnou pro široké rady k revizi orientované na rubriku a vrstevníci dodali kontextové znalosti a autentickou reakci publika.
+Největší studie ve výuce zde je [[pairr-ai-peer-review-2025|PAIRR]]: 654 studentů v deseti kurzech psaní a třech kurzech [[stem-education|STEM]] s důrazem na psaní. Psali návrhy, absolvovali [[peer-assessment|vrstevnické hodnocení]], získali zpětnou vazbu od AI podle [[rubrics|rubriky]], oba zdroje porovnali a zhodnotili, napsali plány revize, revidovali a reflektovali. Padesát osm procent upřednostnilo kombinaci vrstevnické a AI zpětné vazby. Šest procent upřednostnilo jen zpětnou vazbu od AI. Studenti považovali AI za užitečnou pro široké rady k revizi orientované na rubriku a vrstevníci dodali kontextové znalosti a autentickou reakci publika.
 
 Buďte přesní v tom, co tvrdíte. PAIRR měřil zkušenost studentů se zpětnou vazbou a jejich hodnocení této zkušenosti, ne dlouhodobé [[learning-gains|učební přínosy]], takže je silným důkazem pro design zpětné vazby a slabším důkazem toho, že se psaní o měsíce později zlepší. Vrstevnický krok si nechte i tehdy, když je krok s AI rychlejší. Velká část práce se [[feedback|zpětnou vazbou]] odehrává ve srovnání obou zdrojů a vynecháním vrstevnického kroku odstraníte právě to, co studenti označili za cenné.
 
 Nástroj sám může být navržen tak, aby chránil krok uvažování. [[favero-thinking-not-writing-chatbot-2026|Favero a kol. (2026)]] postavili MAIKE, [[socratic-method|sokratovského]] chatbota, který diagnostikuje argumenty a klade cílené otázky, aniž by generoval text eseje. Ve studii ve výuce s 65 studenty středních škol strávili uživatelé MAIKE více tahů dialogem na úrovni myšlenek než kontrolní skupina (56 % vs 44 %) a přecházeli mezi diskusí a editací; zhruba 40 % studentů zlepšilo skóre své eseje. Studie neprokázala celkovou výhodu ve známce oproti kontrole, takže ji berte jako demonstraci designu o propojení rozhovoru s revizí, ne jako důkaz, že chatbot zvyšuje kvalitu psaní.
-
 
 ## Hodnoťte, co student se zpětnou vazbou udělal
 
@@ -140,7 +139,7 @@ Profesní odpovědnost mění formulaci. Přehled [[ethical-use-ai-engineering-e
 
 ## Nechte si jeden vzorek, na který nástroj nikdy nesáhne
 
-Výkon s asistencí není samostatná schopnost a potřebujete alespoň jedno čtení té druhé. Občasné podmínky bez AI stačí: krátké psaní bez AI, interpretace ve výuce, ústní vysvětlení, konzultace, spontánní revize nebo doplňující úloha, která přenáší stejné uvažování na nový případ. Na tom záleží nejvíc tehdy, když závěrečná práce nese podstatnou váhu známky. Neznamená to dozor u každého úkolu. Několik umístěných vzorků vám i studentovi dává výchozí bod pro interpretaci práce s asistencí, což je případ argumentu v [[redesign-assessment-ai-era]] specifický pro psaní.
+Výkon s asistencí není samostatná schopnost a potřebujete alespoň jedno čtení té druhé. Občasné podmínky bez AI stačí: krátké psaní bez AI, interpretace ve výuce, ústní vysvětlení, konzultace, spontánní revize nebo doplňující úloha, která přenáší stejné uvažování na nový případ. Na tom záleží nejvíc tehdy, když závěrečná práce nese podstatnou váhu známky. Neznamená to dozor u každého úkolu. Několik umístěných vzorků vám i studentovi dává výchozí bod pro interpretaci práce s asistencí, což je případ argumentu v [[redesign-assessment-ai-era|jak přepracovat hodnocení, aby známka stále říkala něco obhajitelného o tom, co student zná nebo umí?]] specifický pro psaní.
 
 Přečtěte oba texty vedle sebe a ptejte se, zda je uvažování z toho s asistencí vidět i v tom bez asistence. Kde je, esej dělá svou práci jako důkaz. Kde není, známka za práci s asistencí měří to, co dodal nástroj. To srovnání je také to, co musíte ukázat studentovi, který se odvolává proti známce, protože ukazuje na konkrétní kus myšlení, ne na dojem z prózy.
 
@@ -148,7 +147,7 @@ Přečtěte oba texty vedle sebe a ptejte se, zda je uvažování z toho s asist
 
 Dva výsledky, které vypadají protichůdně, se snášejí. Pečlivě kalibrované systémy s podrobnými rubrikami a příklady dokážou určité úkoly skórovat dobře a známkování pomocí [[llm|LLM]] bez nastavení se podstatně odchyluje od lidského úsudku. [[llms-do-not-grade-essays-like-humans-2026|Mathew et al.]] našli slabou shodu mezi člověkem a LLM, která se systematicky mění s kvalitou eseje: modely nadhodnocují krátké, povrchně čtivé eseje, podhodnocují delší a silnější eseje s drobnými povrchovými chybami a shlukují se ke středu škály. Tento vzorec podporuje AI pro [[formative-assessment|formativní]] zpětnou vazbu s nízkými sázkami, návrhy komentářů a třídění mnohem víc než pro autonomní [[summative-assessment|sumativní]] známkování ([[automated-essay-scoring|Automatizované skórování esejí]]).
 
-Studenti si podobnou hranici vedou sami. V kurzu technické komunikace pro pregraduální studenty, kde [[generative-ai|ChatGPT]] skóroval ručně psaný text a studenti to věděli, všech 13 účastníků považovalo zpětnou vazbu za jasnou a užitečnou pro povrchovou revizi. Většina oddělila užitečnost zpětné vazby od hodnotící autority: kritiku přijali a trvali na tom, že známku určí učitel ([[student-perspectives-ai-writing-grading-2026]]). Navrhněte [[human-in-the-loop-ai|lidský dohled]] jako bod, kde se z výstupu AI stává známka, ne jako zdvořilost nabízenou, když se to hodí.
+Studenti si podobnou hranici vedou sami. V kurzu technické komunikace pro pregraduální studenty, kde [[generative-ai|ChatGPT]] skóroval ručně psaný text a studenti to věděli, všech 13 účastníků považovalo zpětnou vazbu za jasnou a užitečnou pro povrchovou revizi. Většina oddělila užitečnost zpětné vazby od hodnotící autority: kritiku přijali a trvali na tom, že známku určí učitel ([[student-perspectives-ai-writing-grading-2026|AlGhamdi, 2026]]). Navrhněte [[human-in-the-loop-ai|lidský dohled]] jako bod, kde se z výstupu AI stává známka, ne jako zdvořilost nabízenou, když se to hodí.
 
 ## Posuďte důkazy, než přepíšete sylabus
 
@@ -158,7 +157,7 @@ Ten mix má praktický důsledek. Změňte jeden úkol, uchovejte artefakt a por
 
 ## V čem se učitelé v této věci mýlí
 
-**Detektor rozhodne, zda text napsal student.** Nerozhodne. V utajené terénní studii zůstalo 94 % zkouškových odevzdání vygenerovaných AI neodhaleno a získalo lepší skóre než skuteční studenti a kontrolovaná studie zjistila, že detektory označily povolené lehké úpravy AI z 38-80 %, zatímco minuly více než 96 % „humanizovaných“ přepisů ([[teichmann-detecting-undetectable-misconduct-2026]]; [[karr-ai-detection-humanization-2026]]). Detekce odpovídá na detekční otázku a [[assessment-validity|validita]] je jiná otázka.
+**Detektor rozhodne, zda text napsal student.** Nerozhodne. V utajené terénní studii zůstalo 94 % zkouškových odevzdání vygenerovaných AI neodhaleno a získalo lepší skóre než skuteční studenti a kontrolovaná studie zjistila, že detektory označily povolené lehké úpravy AI z 38-80 %, zatímco minuly více než 96 % „humanizovaných“ přepisů ([[teichmann-detecting-undetectable-misconduct-2026|Teichmann, 2026]]; [[karr-ai-detection-humanization-2026|Karr (2026)]]). Detekce odpovídá na detekční otázku a [[assessment-validity|validita]] je jiná otázka.
 
 **Zásada na úrovni kurzu je jasnější než pravidlo pro jednotlivý úkol.** Zásady Nash a Burrisse byly dokumenty na úrovni kurzu a 22 z 27 povolilo brainstorming, 22 omezilo nebo zamlžilo sestavování textu a 22 mlčelo o čtení. Jeden dokument pokrývající všechno bývá konkrétní v kroku, o který se učitel bojí, a vágní ve zbytku.
 
@@ -196,4 +195,4 @@ Ten mix má praktický důsledek. Změňte jeden úkol, uchovejte artefakt a por
 
 ## Kam dál
 
-Hodnotící strana tohoto argumentu, včetně návrhu autentizovaných kroků, je v [[redesign-assessment-ai-era]]. Dokument zásad, který studenti skutečně čtou, najdete v [[course-ai-policy]], a samotné nástroje zpětné vazby v [[ai-feedback-quality|kvalitě zpětné vazby od AI]]. [[verify-ai-output]] pokrývá, co by studenti měli kontrolovat, když model dodá tvrzení nebo zdroj, a [[coach-not-crutch-ai-writing|Lira et al. (2025)]] pojmenovává hranici, na které záleží nejvíc.
+Hodnotící strana tohoto argumentu, včetně návrhu autentizovaných kroků, je v [[redesign-assessment-ai-era|jak přepracovat hodnocení, aby známka stále říkala něco obhajitelného o tom, co student zná nebo umí?]]. Dokument zásad, který studenti skutečně čtou, najdete v [[course-ai-policy|jak napsat politiku AI pro kurz a sdělit ji studentům?]], a samotné nástroje zpětné vazby v [[ai-feedback-quality|kvalitě zpětné vazby od AI]]. [[verify-ai-output|Jak naučím studenty ověřovat výstupy AI?]] pokrývá, co by studenti měli kontrolovat, když model dodá tvrzení nebo zdroj, a [[coach-not-crutch-ai-writing|Lira et al. (2025)]] pojmenovává hranici, na které záleží nejvíc.

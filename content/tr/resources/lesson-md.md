@@ -34,7 +34,7 @@ connected_concepts: [learning-design, open-source, online-teaching-and-learning,
 
 ## Onunla neler yapılabilir
 
-Dersi herhangi bir metin düzenleyicide yazın ve biçimi destekleyen herhangi bir araca, kopyala-yapıştır ve yeniden biçimlendirme yapmadan aktarın. Etkileşimli parçalar — deneme sınırları ve cevap düzeyinde geri bildirim içeren çoktan seçmeli bilgi denetimleri — bir grafik arayüz yerine basit özellikler olarak ifade edilir. Kursun puanlı [[assessment]] bölümü, bir paket kök dizinindeki eşlikçi `ASSESSMENT.md` dosyasından oluşur. Proje ayrıca, biçimi Claude, Codex veya başka bir [[agentic-ai|ajan]]a öğreten bir `lesson-md` becerisi gönderiyor; böylece bir kursun sade dille tanımlanması dersleri, değerlendirmeleri ve eksiksiz bir paketi geri döndürüyor.
+Dersi herhangi bir metin düzenleyicide yazın ve biçimi destekleyen herhangi bir araca, kopyala-yapıştır ve yeniden biçimlendirme yapmadan aktarın. Etkileşimli parçalar — deneme sınırları ve cevap düzeyinde geri bildirim içeren çoktan seçmeli bilgi denetimleri — bir grafik arayüz yerine basit özellikler olarak ifade edilir. Kursun puanlı [[assessment|değerlendirme]] bölümü, bir paket kök dizinindeki eşlikçi `ASSESSMENT.md` dosyasından oluşur. Proje ayrıca, biçimi Claude, Codex veya başka bir [[agentic-ai|ajan]]a öğreten bir `lesson-md` becerisi gönderiyor; böylece bir kursun sade dille tanımlanması dersleri, değerlendirmeleri ve eksiksiz bir paketi geri döndürüyor.
 
 ## Kimler için
 

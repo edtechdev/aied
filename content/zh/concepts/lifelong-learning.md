@@ -58,7 +58,7 @@ connected_articles: [ai-adult-learning-guidelines-dis2026, ai-guided-learning-au
 
 ## 关联
 
-终身学习与[[adult-learning]]和[[professional-training]]（其主要情境）、[[personalized-learning]]和[[adaptive-learning]]（支持它的智能机制）、[[self-regulated-learning]]和[[metacognition]]（涉及的学习者过程），以及[[equity-in-ai-education]]（贯穿生命历程的学习机会）相联系。当教育者本人就是终身学习者时，它还牵涉[[educational-development]]。
+终身学习与[[adult-learning|成人学习者]]和[[professional-training|职场学习]]（其主要情境）、[[personalized-learning|个性化学习]]和[[adaptive-learning|自适应学习]]（支持它的智能机制）、[[self-regulated-learning|自我调节学习]]和[[metacognition|元认知]]（涉及的学习者过程），以及[[equity-in-ai-education|公平性]]（贯穿生命历程的学习机会）相联系。当教育者本人就是终身学习者时，它还牵涉[[educational-development|教育发展]]。
 
 ## 实践启示
 

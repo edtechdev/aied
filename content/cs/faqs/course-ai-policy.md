@@ -2,6 +2,7 @@
 title: "Jak napsat politiku AI pro kurz a sdělit ji studentům?"
 created: "2026-09-16T15:58:20-04:00"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
+connected_podcasts: [design-dont-detect]
 weight: 70
 type: faq
 foundations: [academic-integrity, framing-ai-use-for-students, reducing-ai-misuse]
@@ -12,9 +13,9 @@ audience: [instructors, curriculum designers]
 level: [higher ed, secondary]
 methods: [qualitative-research]
 institutions: [educational-policy-ai]
-updated: "2026-11-15T16:25:48-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 translation_of: faqs/course-ai-policy
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:49:27-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
@@ -140,7 +141,7 @@ Napsat politiku znamená ji komunikovat. Kim et al. našli pět míst, kde žije
 
 **„Studenti to prostě zatají.“** Někteří ano, a designová otázka je, které studenty vaše pravidlo pokouší. Odstrašení běží přes **rozlišovací schopnost** detektoru mezi skrytým použitím a legitimitou práce, a ne přes jeho hrubou míru záchytu. Když větší citlivost přinese více nových falešně pozitivních než nových skutečně pozitivních výsledků, **silnější monitoring může učinit zamlčení relativně atraktivnějším**, protože poctiví studenti jsou postihováni rychleji, než jsou skrytí uživatelé identifikováni. Povolení a zveřejnění jsou oddělené páky: povolení posouvá hranici přijatelného použití, zveřejnění mění viditelnost. Diagnostikujte, kam vaše úloha táhne studenta s největším pokušením zamlčet, a navrhujte pro toho studenta.
 
-**„Nechci zakazovat nástroje, které nedokážu detekovat.“** Nemusíte. Zákaz je jedna ze čtyř designových reakcí, vedle monitoringu, povoleného použití se zveřejněním a redesignu. Redesign mění to, co úloha odměňuje, a zůstává kosmetický, pokud rubrika stále známkuje hlavně finální produkt. [[teaching-intro-ai-course-redesign-bill-of-rights-2026|Pisan (2026)]] ukazuje úrovně zřetelně: AI je zakázána v [[cs-education|úvodním kurzu programování]], protože outsourcing prvních cyklů odstraní to, co se učí; na projektech v datových strukturách je podporována (Copilot povolen) a ze zkoušek na papíře vyloučena; v pokročilém kurzu systémů je studijní a opakovací pomůckou; a v samotném kurzu o AI je **vyžadována**, kde jedna hranice nesla většinu váhy. Model smí psát kód a reflexe musí být vlastním hlasem studenta. Zkoušky byly zcela odstraněny a hodnocení se přesunulo na práci, kterou model nemůže v tichosti napsat za studenta.
+**„Nechci zakazovat nástroje, které nedokážu detekovat.“** Nemusíte. Zákaz je jedna ze čtyř designových reakcí, vedle monitoringu, povoleného použití se zveřejněním a redesignu. Redesign mění to, co úloha odměňuje, a zůstává kosmetický, pokud [[rubrics|rubrika]] stále známkuje hlavně finální produkt. [[teaching-intro-ai-course-redesign-bill-of-rights-2026|Pisan (2026)]] ukazuje úrovně zřetelně: AI je zakázána v [[cs-education|úvodním kurzu programování]], protože outsourcing prvních cyklů odstraní to, co se učí; na projektech v datových strukturách je podporována (Copilot povolen) a ze zkoušek na papíře vyloučena; v pokročilém kurzu systémů je studijní a opakovací pomůckou; a v samotném kurzu o AI je **vyžadována**, kde jedna hranice nesla většinu váhy. Model smí psát kód a reflexe musí být vlastním hlasem studenta. Zkoušky byly zcela odstraněny a hodnocení se přesunulo na práci, kterou model nemůže v tichosti napsat za studenta.
 
 **„Politika mé instituce to už pokrývá.“** Méně, než si myslíte. Mezera jde oběma směry: 92 % sylabů uvádí výslovné pokyny, místní pravidla se od institucionálních pokynů odchylují a obě úrovně bylo možné zjistit jen u 47 institucí. Nákup, data a revizní cykly patří k [[institutional-ai-policy|Jak napsat a zavést institucionální politiku AI?]], ale překlad do učebny je váš. Nash a Burriss uzavírají, že instituce musí vybavit učitele, aby dokázali AI odmítnout i přijmout, s pokyny a [[educational-development|profesním rozvojem]], které pedagogovi umožní odmítnout konkrétní použití AI, aniž by byl rámován jako zaostalý. Technodeterminismus jejich účastníků odporoval jejich vlastním [[pedagogy|pedagogickým]] závazkům. Institucionální politika není krytí pro váš úsudek.
 
@@ -160,4 +161,4 @@ Napsat politiku znamená ji komunikovat. Kim et al. našli pět míst, kde žije
 
 ## Kam dál
 
-Správa, datová politika, nákup a revizní cykly patří k [[institutional-ai-policy|Jak napsat a zavést institucionální politiku AI?]]; nařízená institucionální a okresní pravidla leží u [[educational-policy-ai]] a [[governance]]. Přestavba úlohy tak, aby známka stále unesla obhajitelnou inferenci, patří k [[redesign-assessment-ai-era]], argument o vymáhání je v [[reduce-ai-cheating]], rozhodnutí o detektoru v [[should-we-use-ai-detectors]] a systém štítků v [[ai-assessment-scale-reform]].
+Správa, datová politika, nákup a revizní cykly patří k [[institutional-ai-policy|Jak napsat a zavést institucionální politiku AI?]]; nařízená institucionální a okresní pravidla leží u [[educational-policy-ai]] a [[governance]]. Přestavba úlohy tak, aby známka stále unesla obhajitelnou inferenci, patří k [[redesign-assessment-ai-era|jak přepracovat hodnocení, aby známka stále říkala něco obhajitelného o tom, co student zná nebo umí?]], argument o vymáhání je v [[reduce-ai-cheating|jak omezit podvádění s pomocí AI]], rozhodnutí o detektoru v [[should-we-use-ai-detectors|máme používat AI detektory?]] a systém štítků v [[ai-assessment-scale-reform|Perkins et al. (2026)]].

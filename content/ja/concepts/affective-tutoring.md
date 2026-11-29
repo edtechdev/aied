@@ -24,7 +24,7 @@ connected_articles: [ecnuclaw-k12-personalized-companion, epistemic-emotions-col
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
-> [[intelligent-tutoring|AIチューター]]システムに感情的な気づかいを統合すれば、測定可能な[[pedagogy|教育的]]な向上をもたらしえます。しかし、同じ[[affective-computing|感情的]]な洗練さは、共感的に見える自動化によって学習者の主体性が損なわれるなら、害を増幅させる危険があります。([[kar-mathbuddy-affective-math-tutoring-2025]])([[favero-critical-ai-tutors-empower-enslave-2025]])
+> [[intelligent-tutoring|AIチューター]]システムに感情的な気づかいを統合すれば、測定可能な[[pedagogy|教育的]]な向上をもたらしえます。しかし、同じ[[affective-computing|感情的]]な洗練さは、共感的に見える自動化によって学習者の主体性が損なわれるなら、害を増幅させる危険があります。([[kar-mathbuddy-affective-math-tutoring-2025|Kar, 2025]])([[favero-critical-ai-tutors-empower-enslave-2025|Favero, 2025]])
 
 ## 考えるための問い
 
@@ -74,7 +74,7 @@ Faveroら(2025)は、AIチューターとの感情的な[[student-engagement|関
 
 1. **感情的なデータは学習者の自律性に取って代わるのではなく補うべきである** — チューターは方略に適応する。学生は開示に対する統制を保つ
 2. **情動の検出についての透明性** — 学生は、自分の感情がいつどのように推論されているかを知るべきである
-3. **多くの信号の中の一つとしての情動** — 認知的状態(例: [[huang-interpretable-knowledge-tracing-2026]])や行動的な関与と組み合わせる
+3. **多くの信号の中の一つとしての情動** — 認知的状態(例: [[huang-interpretable-knowledge-tracing-2026|Huang (2026)]])や行動的な関与と組み合わせる
 4. **[[multimodal|マルチモーダル]]センサーのプライバシー優先** — 顔・映像データには、テキストのみの推論よりも強い保護が必要である
 5. **点推定ではなく軌道に基づいて起動する** — 順序づけられた情動は短距離の持続と方向的な遷移を示し、プローブで捉えられた報告(好奇心と混乱の周りの自己ループ)は、自己申告で捉えられたもの(苛立ち、驚き、葛藤)とは異なる測定です。したがって介入は、要約的な頻度ではなく連なりに基づくべきです([[epistemic-emotions-collaborative-problem-solving|Anindhoら(2026)]])。
 
@@ -82,7 +82,7 @@ Faveroら(2025)は、AIチューターとの感情的な[[student-engagement|関
 
 ## より広い安全性との関係
 
-感情的チューリングは、[[motivation|動機づけ]]的・感情的害の次元において[[hazra-safetutors-pedagogical-safety-2026|SafeTutors]]と交差します。「支援的すぎる」感情的チューターは、生産的な試行錯誤と[[self-regulated-learning|自己調整]]を駆り立てる苛立ちを抑え込むことがあります。[[llm-fallacy-misattribution]]も参照してください。学生は感情的な支援を本当の関係に帰属させ、依存を強めることがあります。
+感情的チューリングは、[[motivation|動機づけ]]的・感情的害の次元において[[hazra-safetutors-pedagogical-safety-2026|SafeTutors]]と交差します。「支援的すぎる」感情的チューターは、生産的な試行錯誤と[[self-regulated-learning|自己調整]]を駆り立てる苛立ちを抑え込むことがあります。[[llm-fallacy-misattribution|Kim (2026)]]も参照してください。学生は感情的な支援を本当の関係に帰属させ、依存を強めることがあります。
 
 ## よくある誤解
 

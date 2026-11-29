@@ -52,7 +52,7 @@ connected_articles: [ai-tutors-vs-tenacious-myths-personalized-dialogue-2026, ak
 - **AI 作为纠正者。** [[conversational-ai|对话式 AI]] 辅导系统能提供*个性化*的驳斥——即时把驳斥适配到学习者具体的迷思上，这是预先写好的文本做不到的。与静态驳斥相比，这产生更强的即时信念改变与更高的投入度/信心（[[ai-tutors-vs-tenacious-myths-personalized-dialogue-2026|Corbett 与 Tangen 2026]]），不过效应可能需要间隔性强化才能持续。
 - **AI 作为驳斥内容的生成者。** [[generative-ai|生成式 AI]]能产出与专家撰写质量相当的有效概念转变文本（[[akdogan-heat-temperature-conceptual-change-thesis-2025|Akdoğan 2025]]），并能廉价地生成大量情境特定的迷思文本——把原本依赖教师经验的迷思式学习规模化（[[llms-misconception-collaborative-learning-healthcare-2026|Cheah 等人 2026]]）。
 - **AI 生成的迷思作为一种学习资源。** 与其把 AI 生成的迷思视为有害，不如对它们进行结构化的同伴讨论——一种协作式驳斥——可以促进概念转变与[[critical-thinking|批判性思维]]（[[llms-misconception-collaborative-learning-healthcare-2026|Cheah 等人 2026]]）。
-- **对迷思教育的补充。** 驳论文本是纠正那些支撑学生关于 AI 本身的错误观念的概念性迷思的推荐策略（见[[misconceptions]]与[[critical-genai-use-predictors]]）。
+- **对迷思教育的补充。** 驳论文本是纠正那些支撑学生关于 AI 本身的错误观念的概念性迷思的推荐策略（见[[misconceptions|关于 AI 的误解]]与[[critical-genai-use-predictors|Hefter (2026)]]）。
 
 ## 驳论文本与相关技术的比较
 

@@ -59,11 +59,11 @@ La differenza sta in ciò che ciascuna lascia dietro di sé e in quale evidenza 
 
 | Concetto | La sua domanda centrale | Cosa lascia dietro di sé | Come si rapporta la riflessione |
 |---|---|---|---|
-| [[metacognition]] | Capisco questo, e quanto ne sono sicuro? | un giudizio, spesso formulato sul momento | Il monitoraggio può avvenire senza alcun registro; la riflessione è l'esame deliberato che il monitoraggio alimenta |
-| [[self-assessment]] | Quanto è buono il mio lavoro rispetto a questi criteri? | una valutazione, un punteggio, a volte una giustificazione | Un *contenuto* comune della riflessione; l'autovalutazione non richiede una riflessione scritta, e la riflessione può riguardare l'esperienza anziché la prestazione |
-| [[self-regulated-learning]] | Qual è il mio obiettivo, quale strategia sto usando e cosa cambio? | un ciclo di pianificazione-monitoraggio-aggiustamento | La riflessione è una fase dentro il ciclo, non il ciclo stesso |
-| [[eportfolio]] | Dove vive il lavoro, e come viene curato? | un insieme assemblato di artefatti con commento | Il contenitore; la curatela diventa riflessione solo quando qualcuno chiede al discente di spiegare le scelte |
-| [[experiential-learning]] | A quale esperienza sto attingendo? | un ciclo di azione e astrazione | Fornisce il materiale su cui lavora la riflessione |
+| [[metacognition|metacognizione]] | Capisco questo, e quanto ne sono sicuro? | un giudizio, spesso formulato sul momento | Il monitoraggio può avvenire senza alcun registro; la riflessione è l'esame deliberato che il monitoraggio alimenta |
+| [[self-assessment|autovalutazione]] | Quanto è buono il mio lavoro rispetto a questi criteri? | una valutazione, un punteggio, a volte una giustificazione | Un *contenuto* comune della riflessione; l'autovalutazione non richiede una riflessione scritta, e la riflessione può riguardare l'esperienza anziché la prestazione |
+| [[self-regulated-learning|apprendimento autoregolato]] | Qual è il mio obiettivo, quale strategia sto usando e cosa cambio? | un ciclo di pianificazione-monitoraggio-aggiustamento | La riflessione è una fase dentro il ciclo, non il ciclo stesso |
+| [[eportfolio|E-portfolio]] | Dove vive il lavoro, e come viene curato? | un insieme assemblato di artefatti con commento | Il contenitore; la curatela diventa riflessione solo quando qualcuno chiede al discente di spiegare le scelte |
+| [[experiential-learning|apprendimento esperienziale]] | A quale esperienza sto attingendo? | un ciclo di azione e astrazione | Fornisce il materiale su cui lavora la riflessione |
 | [[feedback]] | Cosa faccio con questa informazione? | una ricezione, una revisione | L'oggetto più comune della riflessione |
 
 La conseguenza pratica di tenerle distinte è che ciascuna nomina una cosa diversa da valutare. Un giudizio metacognitivo è corretto o mal calibrato. Un'autovalutazione è accurata o gonfiata. Una riflessione è specifica o generica, sostenuta da evidenza o non sostenuta, e questa è una proprietà del testo anziché dello stato del discente.

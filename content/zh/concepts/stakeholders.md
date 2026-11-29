@@ -41,19 +41,19 @@ connected_articles: [genai-student-experiences-uk-he-survey-2026, ai-uk-higher-e
 
 ## 利益相关者全景
 
-- **学习者（学生）。** 首要受众——[[k-12]]、[[higher-ed]]与[[adult-learning]]中的学生。本知识库通过[[student-experience]]、[[student-engagement]]、[[misconceptions]]、[[student-modeling]]、[[well-being]]与[[agency]]覆盖学习者。学习者的 AI[[ai-literacy]]、自我调节（[[self-regulated-learning]]）与[[cognitive-offloading|过度依赖]]的风险是核心关切。
-- **教师与教师群体。** 把 AI 整合进教学的教育者。由[[teacher-role]]、[[teacher-ai-competency]]、[[teacher-education]]、[[educational-development]]与[[tpack]]覆盖。教师面对双重挑战：在自己的教学中使用 AI，以及教学生负责任地使用它（参见[[pedagogy|教学法与教学策略]]）。
-- **教学设计者与学习技术人员。** 围绕 AI 设计课程、课纲与学习体验的专业人士。与[[learning-design]]（学科）及[[curriculum-design]]相关，尽管教学设计者的*人/角色*尚无专门页面——被归在此处。
-- **管理者与机构领导者。** 制定政策、分配资源并治理采纳的教务长、院长、CIO 与领导者。由[[administrator]]覆盖，并与[[educational-policy-ai]]、[[governance]]及[[regulation]]相连。
-- **政策制定者与监管者。** 设定法律与监管框架的政府及机构主体。与[[educational-policy-ai]]、[[regulation]]及[[governance]]相关。
+- **学习者（学生）。** 首要受众——[[k-12]]、[[higher-ed|高等教育]]与[[adult-learning|成人学习者]]中的学生。本知识库通过[[student-experience|学生体验]]、[[student-engagement|学生参与]]、[[misconceptions|关于 AI 的误解]]、[[student-modeling|学习者建模与自适应教学]]、[[well-being|幸福感（Well-Being）]]与[[agency|学习者自主性]]覆盖学习者。学习者的 AI[[ai-literacy|AI 素养]]、自我调节（[[self-regulated-learning|自我调节学习]]）与[[cognitive-offloading|过度依赖]]的风险是核心关切。
+- **教师与教师群体。** 把 AI 整合进教学的教育者。由[[teacher-role|教师角色]]、[[teacher-ai-competency|教师 AI 素养]]、[[teacher-education|教师教育]]、[[educational-development|教育发展]]与[[tpack|技术教学内容知识（TPACK）]]覆盖。教师面对双重挑战：在自己的教学中使用 AI，以及教学生负责任地使用它（参见[[pedagogy|教学法与教学策略]]）。
+- **教学设计者与学习技术人员。** 围绕 AI 设计课程、课纲与学习体验的专业人士。与[[learning-design|学习设计]]（学科）及[[curriculum-design|课程设计]]相关，尽管教学设计者的*人/角色*尚无专门页面——被归在此处。
+- **管理者与机构领导者。** 制定政策、分配资源并治理采纳的教务长、院长、CIO 与领导者。由[[administrator|管理者]]覆盖，并与[[educational-policy-ai|教育人工智能政策]]、[[governance|AI 治理]]及[[regulation|教育中的人工智能监管]]相连。
+- **政策制定者与监管者。** 设定法律与监管框架的政府及机构主体。与[[educational-policy-ai|教育人工智能政策]]、[[regulation|教育中的人工智能监管]]及[[governance|AI 治理]]相关。
 - **[[parents-and-families|家长与家庭]]。** 存在于[[research-methods-aied|研究]]中（例如监测[[student-ai-interaction|学生的 AI 使用]]、对 AI 的态度），如今已有专门页面覆盖——作为利益相关者归在此处。
 
 ## 利益相关者在研究中如何呈现
 
-- **面向特定角色的能力框架。** [[teacher-ai-competency]]与[[tpack]]定义教师有效使用 AI 所需之物；[[ai-literacy]]定义所有受众（尤其学生）所需之物。
-- **按角色的差异影响。** 研究考察 AI 如何以不同方式影响不同受众——[[student-experience]]研究学生结果，[[teacher-role]]研究教学整合，[[administrator]]研究机构战略，[[educational-development]]研究专业学习。
-- **多利益相关者的治理。** [[governance]]与[[educational-policy-ai]]研究强调对齐国家、机构与课堂层面的利益相关者——政策制定者设定期望，管理者执行，教师调适，学生体验结果。
-- **跨受众的公平。** [[equity-in-ai-education]]考察 AI 的收益与危害如何在学习者与机构之间分布，把利益相关者连接到[[bias-mitigation|公平]]与接入。
+- **面向特定角色的能力框架。** [[teacher-ai-competency|教师 AI 素养]]与[[tpack|技术教学内容知识（TPACK）]]定义教师有效使用 AI 所需之物；[[ai-literacy|AI 素养]]定义所有受众（尤其学生）所需之物。
+- **按角色的差异影响。** 研究考察 AI 如何以不同方式影响不同受众——[[student-experience|学生体验]]研究学生结果，[[teacher-role|教师角色]]研究教学整合，[[administrator|管理者]]研究机构战略，[[educational-development|教育发展]]研究专业学习。
+- **多利益相关者的治理。** [[governance|AI 治理]]与[[educational-policy-ai|教育人工智能政策]]研究强调对齐国家、机构与课堂层面的利益相关者——政策制定者设定期望，管理者执行，教师调适，学生体验结果。
+- **跨受众的公平。** [[equity-in-ai-education|公平性]]考察 AI 的收益与危害如何在学习者与机构之间分布，把利益相关者连接到[[bias-mitigation|公平]]与接入。
 
 - **角色差异比观察到更容易被断言。** 一项对 152 名高等教育人员 167 份贡献的 SWOT 分析发现，教师、研究者与管理者在相同的优势与威胁上趋同，而完全匿名的收集方式使角色无法辨识，因此该研究无法检验其对比这些角色的计划（[[beyond-hype-stakeholder-perceptions-genai-2026|Humble 与 Mozelius，2026]]）。
 
@@ -61,16 +61,16 @@ connected_articles: [genai-student-experiences-uk-he-survey-2026, ai-uk-higher-e
 
 贯穿这些利益相关者的一条共同线索是**身份**——对"相对于 AI 及本领域，自己是谁、正成为谁"的感知。本知识库把身份视为分布于各受众，而非属于任何单一群体。
 
-- **学习者身份** —— 学生不断演进的学科性、专业性、创造性与学术性身份（[[learner-identity]]）。它与[[agency]]有别但因果相连：能动性是在[[situated-learning|情境中]]行动的能力，而身份是从能动性行动中累积起来的持久自我感，它在 AI 下受到作者权丧失与能力怀疑的威胁。
-- **教师身份** —— 教育者的专业自我理解（[[teacher-role]]），被 AI 重塑为目的与角色的问题，而不只是技能问题（参见[[laidlaw-genai-identity-crisis-faculty-2026|GenAI 作为身份危机]]）。
+- **学习者身份** —— 学生不断演进的学科性、专业性、创造性与学术性身份（[[learner-identity|学习者身份]]）。它与[[agency|学习者自主性]]有别但因果相连：能动性是在[[situated-learning|情境中]]行动的能力，而身份是从能动性行动中累积起来的持久自我感，它在 AI 下受到作者权丧失与能力怀疑的威胁。
+- **教师身份** —— 教育者的专业自我理解（[[teacher-role|教师角色]]），被 AI 重塑为目的与角色的问题，而不只是技能问题（参见[[laidlaw-genai-identity-crisis-faculty-2026|GenAI 作为身份危机]]）。
 - **设计师与领导者** —— 专业身份也塑造着教学设计者、[[administrator|管理者]]与政策制定者对 AI 的取向，尽管本知识库明确的身份覆盖集中于学习者与教师。
 
-身份是利益相关者全景的人性锚：它是 AI 必须为每个受众支持（而非侵蚀）之物，也是把原本彼此分离的角色页面——尤其[[learner-identity]]、[[agency]]与[[teacher-role]]——连接起来的构念。能动性关乎*控制*，而身份关乎*自我*，AI 设计必须同时保全两者：对自己学习的控制，以及对本领域中"自己是谁"的健全的作者性感知。
+身份是利益相关者全景的人性锚：它是 AI 必须为每个受众支持（而非侵蚀）之物，也是把原本彼此分离的角色页面——尤其[[learner-identity|学习者身份]]、[[agency|学习者自主性]]与[[teacher-role|教师角色]]——连接起来的构念。能动性关乎*控制*，而身份关乎*自我*，AI 设计必须同时保全两者：对自己学习的控制，以及对本领域中"自己是谁"的健全的作者性感知。
 
 ## 对 AI 教育的启示
 
 - **为完整的利益相关者集合设计：** 有效的[[ai-education|AI 教育]]必须服务学习者、支持教师、告知管理者、并与政策对齐——而不只是优化一个受众。
-- **建立面向特定角色的能力：** 教师、学生、设计师与领导者各自需要量身定制的 AI 素养与支持（参见[[ai-literacy]]、[[teacher-ai-competency]]、[[educational-development]]）。
+- **建立面向特定角色的能力：** 教师、学生、设计师与领导者各自需要量身定制的 AI 素养与支持（参见[[ai-literacy|AI 素养]]、[[teacher-ai-competency|教师 AI 素养]]、[[educational-development|教育发展]]）。
 - **跨层级对齐：** 本知识库的治理研究显示，当机构领导、教师实践与学生经验对齐而非碎片化时，AI 才会成功。
 - **把家长与更广泛的社群纳入考量：** 家庭是 AI 采纳中的利益相关者，其角色与关切值得明确的关注。
 

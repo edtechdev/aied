@@ -2,6 +2,7 @@
 title: "Miten kirjoitan kurssin tekoälykäytännön ja viestin siitä opiskelijoille?"
 created: "2026-09-16T15:58:20-04:00"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
+connected_podcasts: [design-dont-detect]
 weight: 70
 type: faq
 foundations: [academic-integrity, framing-ai-use-for-students, reducing-ai-misuse]
@@ -12,9 +13,9 @@ audience: [instructors, curriculum designers]
 level: [higher ed, secondary]
 methods: [qualitative-research]
 institutions: [educational-policy-ai]
-updated: "2026-11-15T16:23:19-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 translation_of: faqs/course-ai-policy
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:49:27-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -140,7 +141,7 @@ Käytännön kirjoittaminen on viestintää. Kim ym. löysivät viisi paikkaa, j
 
 **”Opiskelijat vain piilottavat sen.”** Osa piilottaa, ja suunnittelukysymys on, keitä opiskelijoita sääntösi houkuttaa. Pelotevaikutus kulkee ilmaisimen **erottelukyvyn** kautta piilotetun käytön ja laillisen työn välillä eikä sen raa’an kiinnijäämisasteen kautta. Kun lisäherkkyys tuottaa enemmän uusia vääriä positiivisia kuin uusia oikeita positiivisia, **voimakkaampi valvonta voi tehdä salailusta suhteellisesti houkuttelevampaa**, koska rehellisiä opiskelijoita rangaistaan nopeammin kuin piilottelijoita tunnistetaan. Lupa ja ilmoittaminen ovat erillisiä vipuja: lupa siirtää hyväksyttävän käytön rajaa, ilmoittaminen muuttaa näkyvyyttä. Diagnosoi, mihin tehtäväsi vetää sitä opiskelijaa, jota salailu houkuttaa eniten, ja suunnittele sen opiskelijan varalle.
 
-**”En halua kieltää työkaluja, joita en pysty havaitsemaan.”** Sinun ei tarvitse. Kielto on yksi neljästä suunnitteluvastauksesta; muut ovat valvonta, ilmoittamisen kanssa sallittu käyttö ja uudelleensuunnittelu. Uudelleensuunnittelu muuttaa sitä, mitä tehtävä palkitsee, ja jää kosmeettiseksi, jos arviointimatriisi arvioi edelleen pääosin lopputuotetta. [[teaching-intro-ai-course-redesign-bill-of-rights-2026|Pisan (2026)]] näyttää tasot nimenomaisesti: tekoäly on kielletty johdantokurssilla [[cs-education|ohjelmoinnissa]], koska ensimmäisten silmukoiden ulkoistaminen poistaa sen, mitä opetetaan; sitä kannustetaan tietorakenteiden projekteissa (Copilot sallittu) ja se on kielletty kynä ja paperi -kokeissa; se on opiskelun ja kertauksen apuväline ylemmän tason järjestelmäkurssilla; ja se on **pakollinen** itse tekoälykurssilla, jossa yksi raja kantoi suurimman osan painosta. Malli saa kirjoittaa koodia, ja pohdintojen on oltava opiskelijan omalla äänellä. Kokeet poistettiin kokonaan, ja arviointi siirrettiin työhön, jota malli ei voi hiljaa haamukirjoittaa.
+**”En halua kieltää työkaluja, joita en pysty havaitsemaan.”** Sinun ei tarvitse. Kielto on yksi neljästä suunnitteluvastauksesta; muut ovat valvonta, ilmoittamisen kanssa sallittu käyttö ja uudelleensuunnittelu. Uudelleensuunnittelu muuttaa sitä, mitä tehtävä palkitsee, ja jää kosmeettiseksi, jos [[rubrics|arviointimatriisi]] arvioi edelleen pääosin lopputuotetta. [[teaching-intro-ai-course-redesign-bill-of-rights-2026|Pisan (2026)]] näyttää tasot nimenomaisesti: tekoäly on kielletty johdantokurssilla [[cs-education|ohjelmoinnissa]], koska ensimmäisten silmukoiden ulkoistaminen poistaa sen, mitä opetetaan; sitä kannustetaan tietorakenteiden projekteissa (Copilot sallittu) ja se on kielletty kynä ja paperi -kokeissa; se on opiskelun ja kertauksen apuväline ylemmän tason järjestelmäkurssilla; ja se on **pakollinen** itse tekoälykurssilla, jossa yksi raja kantoi suurimman osan painosta. Malli saa kirjoittaa koodia, ja pohdintojen on oltava opiskelijan omalla äänellä. Kokeet poistettiin kokonaan, ja arviointi siirrettiin työhön, jota malli ei voi hiljaa haamukirjoittaa.
 
 **”Oppilaitokseni käytäntö kattaa tämän jo.”** Vähemmän kuin luulet. Kuilu kulkee molempiin suuntiin: 92 % selosteista antaa nimenomaiset ohjeet, paikalliset säännöt erkanevat oppilaitoksen ohjauksesta, ja vain 47 oppilaitoksessa molemmat tasot olivat havaittavissa. Hankinnat, data ja tarkistuskierrokset kuuluvat sivulle [[institutional-ai-policy|Miten kirjoitamme ja otamme käyttöön oppilaitoksen tekoälykäytännön?]], mutta luokkahuonekäännös on sinun. Nash ja Burriss päättävät, että oppilaitosten on varustettava opettajat sekä vastustamaan että ottamaan käyttöön, sellaisella ohjauksella ja [[educational-development|ammatillisella kehittämisellä]], joka antaa opettajalle mahdollisuuden kieltäytyä tietystä tekoälyn käytöstä tulematta leimatuksi ajastaan jälkeen jääneeksi. Heidän osallistujiensa teknodeterminismi oli ristiriidassa heidän omien [[pedagogy|pedagogisten]] sitoumustensa kanssa. Oppilaitoksen käytäntö ei ole peite omalle harkinnallesi.
 

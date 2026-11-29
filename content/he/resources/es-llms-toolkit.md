@@ -47,4 +47,4 @@ ai_assist:
 
 ## מושגים מחוברים
 
-[[intelligent-tutoring]], [[llm]], [[agentic-ai]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]
+[[intelligent-tutoring|חונך אינטליגנטי]], [[llm|מודלי שפה גדולים]], [[agentic-ai|בינה מלאכותית סוכנית]], [[knowledge-tracing|עקיבה אחר ידע]], [[assessment|הערכה]], [[explainable-ai|בינה מלאכותית מוסברת]]

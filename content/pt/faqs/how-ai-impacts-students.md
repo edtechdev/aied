@@ -34,7 +34,7 @@ A resposta curta, em uma forma que você pode repetir para um amigo: a IA é út
 
 **1.** Decida antes de abrir a ferramenta quais partes do trabalho você vai fazer sozinho.
 
-**2.** Use-a para destravar, para obter [[feedback]] e para ver um exemplo resolvido. Faça o raciocínio você mesmo.
+**2.** Use-a para destravar, para obter [[feedback|retroalimentação]] e para ver um exemplo resolvido. Faça o raciocínio você mesmo.
 
 **3.** Antes de entregar, feche a aba e explique seu argumento em voz alta para ninguém.
 
@@ -50,7 +50,7 @@ Apoio personalizado, imediato e de baixo risco pode elevar a [[motivation|motiva
 
 ## Guarde o passo que você está tentando aprender
 
-A IA convida ao [[cognitive-offloading|descarregamento cognitivo]], que significa entregar o raciocínio que você deveria praticar. O caso mais claro é um [[rct|ensaio controlado aleatório]] em que um [[intelligent-tutoring|tutor de IA]] sem restrições melhorou o desempenho na prática e reduziu o desempenho na prova posterior ([[ai-misuse-learning-harm]]). Você fica melhor na tarefa tutoriada e não fica melhor naquilo que a prova mede. O uso excessivo também pode desgastar a [[metacognition|metacognição]] e a [[self-regulated-learning|autorregulação da aprendizagem]], e então você perde a capacidade de saber se sabe algo.
+A IA convida ao [[cognitive-offloading|descarregamento cognitivo]], que significa entregar o raciocínio que você deveria praticar. O caso mais claro é um [[rct|ensaio controlado aleatório]] em que um [[intelligent-tutoring|tutor de IA]] sem restrições melhorou o desempenho na prática e reduziu o desempenho na prova posterior ([[ai-misuse-learning-harm|uso indevido de IA]]). Você fica melhor na tarefa tutoriada e não fica melhor naquilo que a prova mede. O uso excessivo também pode desgastar a [[metacognition|metacognição]] e a [[self-regulated-learning|autorregulação da aprendizagem]], e então você perde a capacidade de saber se sabe algo.
 
 Uma síntese de 2026 com 72 estudos em [[cs-education|educação em computação]] põe números nisso. A [[generative-ai|IA generativa]] elevou de forma confiável a conclusão de tarefas no curto prazo e reduziu o tempo dedicado a elas em 36 estudos. Os ganhos "não se transferem para o desempenho independente" em 21 estudos. O benefício dependia do [[prior-knowledge|conhecimento prévio]]: estudantes bem preparados convertiam a ajuda em habilidade durável, e estudantes mal preparados a usavam como muleta que removia a [[productive-failure|falha produtiva]], ampliando as diferenças de competência dentro de uma mesma sala ([[kumar-genai-computing-education-systematic-review-2026|Kumar et al., revisão sistemática]]).
 
@@ -84,7 +84,7 @@ O lado emocional também pode ser bom. Em um estudo [[qualitative-research|quali
 
 ## O que os estudantes erram sobre a IA e a própria aprendizagem
 
-**Uma entrega melhor significa que você aprendeu mais.** A síntese de educação em computação encontrou a conclusão de tarefas subindo no curto prazo em 36 estudos, enquanto os ganhos falhavam em se transferir em 21 ([[kumar-genai-computing-education-systematic-review-2026|Kumar et al., revisão sistemática]]), e o [[rct|ensaio controlado aleatório]] encontrou a prática melhorando enquanto o desempenho na prova posterior caía ([[ai-misuse-learning-harm]]). O documento e a aprendizagem são dois produtos, e apenas um é avaliado.
+**Uma entrega melhor significa que você aprendeu mais.** A síntese de educação em computação encontrou a conclusão de tarefas subindo no curto prazo em 36 estudos, enquanto os ganhos falhavam em se transferir em 21 ([[kumar-genai-computing-education-systematic-review-2026|Kumar et al., revisão sistemática]]), e o [[rct|ensaio controlado aleatório]] encontrou a prática melhorando enquanto o desempenho na prova posterior caía ([[ai-misuse-learning-harm|uso indevido de IA]]). O documento e a aprendizagem são dois produtos, e apenas um é avaliado.
 
 **Usar mais vai resolver a sua ansiedade em relação a ela.** A ansiedade se correlacionou com menor motivação e menor regulação emocional, enquanto a duração do uso diário não previu quase nada (r = 0,053), então mais horas não são a alavanca ([[zhang-ai-anxiety-academic-motivation-emotion-2026|Zhang et al., ansiedade em relação à IA e motivação acadêmica]]). A alavanca nesse estudo é a regulação emocional e o apoio metacognitivo.
 
@@ -94,13 +94,13 @@ O lado emocional também pode ser bom. Em um estudo [[qualitative-research|quali
 
 ## O que seus amigos vão dizer
 
-**"É só uma ferramenta, como uma calculadora."** Uma calculadora remove aritmética que você já aprendeu. O [[rct|ensaio controlado aleatório]] e a síntese descrevem uma ferramenta que pode remover raciocínio que você ainda não aprendeu, e é por isso que o mesmo uso deixa um estudante mais forte e outro mais fraco ([[ai-misuse-learning-harm]], [[kumar-genai-computing-education-systematic-review-2026|Kumar et al., revisão sistemática]]).
+**"É só uma ferramenta, como uma calculadora."** Uma calculadora remove aritmética que você já aprendeu. O [[rct|ensaio controlado aleatório]] e a síntese descrevem uma ferramenta que pode remover raciocínio que você ainda não aprendeu, e é por isso que o mesmo uso deixa um estudante mais forte e outro mais fraco ([[ai-misuse-learning-harm|uso indevido de IA]], [[kumar-genai-computing-education-systematic-review-2026|Kumar et al., revisão sistemática]]).
 
 **"Eu só uso para edição, então não conta."** A edição é legítima em muitos cursos, e é também o uso que mais facilmente levanta suspeita, o que é um argumento para declará-la. O que conta é definido pelo seu curso, então obtenha a resposta por escrito.
 
 **"Se eu parar, vou ficar para trás."** Os ganhos de curto prazo são reais e a transferência é a parte fraca ([[kumar-genai-computing-education-systematic-review-2026|Kumar et al., revisão sistemática]]). Ficar para trás é medido pelo que você consegue fazer em uma sala sem a ferramenta, e é aí que acontecem a prova, o estágio e a entrevista.
 
-**"Minhas notas estão boas, então nada está errado."** Notas são uma medida de desempenho, e a lacuna entre desempenho e aprendizagem é exatamente o caso em que elas parecem boas ([[ai-misuse-learning-harm]]). Se você quer saber se aprendeu algo, pergunte o que conseguiria fazer sem a ferramenta.
+**"Minhas notas estão boas, então nada está errado."** Notas são uma medida de desempenho, e a lacuna entre desempenho e aprendizagem é exatamente o caso em que elas parecem boas ([[ai-misuse-learning-harm|uso indevido de IA]]). Se você quer saber se aprendeu algo, pergunte o que conseguiria fazer sem a ferramenta.
 
 ## O que fazer nesta semana
 
@@ -116,4 +116,4 @@ O lado emocional também pode ser bom. Em um estudo [[qualitative-research|quali
 
 ## Para onde ir agora
 
-[[does-ai-help-students-learn|Usar IA realmente ajuda os estudantes a aprender?]] é a questão de evidência por trás desta página, e [[study-with-ai]] cobre rotinas de trabalho. [[ai-anxiety-wellbeing]] aprofunda o lado da ansiedade, e [[guardrails]] explica como um scaffolding se torna um substituto. A visão de design de curso está em [[incorporating-ai-literacy|Como devo incorporar o letramento em IA ao meu curso?]] e em [[ai-literacy-evidence|Qual é a evidência sobre intervenções de letramento em IA no ensino superior?]].
+[[does-ai-help-students-learn|Usar IA realmente ajuda os estudantes a aprender?]] é a questão de evidência por trás desta página, e [[study-with-ai|como devo usar a IA para estudar]] cobre rotinas de trabalho. [[ai-anxiety-wellbeing|Como a IA afeta a ansiedade]] aprofunda o lado da ansiedade, e [[guardrails|salvaguardas]] explica como um scaffolding se torna um substituto. A visão de design de curso está em [[incorporating-ai-literacy|Como devo incorporar o letramento em IA ao meu curso?]] e em [[ai-literacy-evidence|Qual é a evidência sobre intervenções de letramento em IA no ensino superior?]].

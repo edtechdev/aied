@@ -53,7 +53,7 @@ Fem overbevisninger afgør, om resten af argumentet betyder noget. Hver af dem t
 
 I et felteksperiment med næsten 1.000 gymnasieelever i [[math-education|matematik]] forbedrede ubegrænset adgang til generativ AI præstationen under assisteret øvelse og reducerede den senere uassisterede eksamenspræstation. En guardrail-version, der gav hints i stedet for komplette svar, eliminerede den observerede [[ai-misuse-learning-harm|læringsskade]] ([[generative-ai-guardrails-harm-learning|Generativ AI uden guardrails kan skade læring]]). Begge resultater er ægte, og de hviler på forskellige målinger: kun den ene af dem er den måling, en karakterudskrift attesterer. Undersøgelsen giver dig en retning og ingen effektstørrelse for dit kursus.
 
-De studerende laver den samme slutning om deres eget arbejde, og svaret er det samme: produktet viser, hvad den studerende og værktøjet producerede sammen. Fire spørgsmål stillet med chatvinduet lukket fortæller dig, hvad der skete. Kan de forklare ræsonnementet? Løse en lignende opgave? Finde svaghederne i det genererede svar? Bære idéen ind i en ny kontekst? Hvis de ærlige svar er nej, ser du på assisteret præstation under navnet læring. Sæt et af de fire ind i [[assessment|bedømmelsen]], og sig det i rubrikken.
+De studerende laver den samme slutning om deres eget arbejde, og svaret er det samme: produktet viser, hvad den studerende og værktøjet producerede sammen. Fire spørgsmål stillet med chatvinduet lukket fortæller dig, hvad der skete. Kan de forklare ræsonnementet? Løse en lignende opgave? Finde svaghederne i det genererede svar? Bære idéen ind i en ny kontekst? Hvis de ærlige svar er nej, ser du på assisteret præstation under navnet læring. Sæt et af de fire ind i [[assessment|bedømmelsen]], og sig det i [[rubrics|rubrikken]].
 
 ### »De studerende kan lide feedbacken, så feedbacken virker.«
 
@@ -215,7 +215,7 @@ Spørgsmålene udefra er enklere, og svarene skal være kortere, fordi de vil bl
 
 ### »Vil AI revolutionere uddannelse eller ødelægge den?«
 
-Begge påstande overdriver, hvad teknologien gør af sig selv. AI kan udvide adgangen til forklaring, oversættelse, øvelse, feedback og assisterende støtte, og den kan tilføje misinformation, privatlivsrisiko, bias, overafhængighed og nye integritetsproblemer. Design, undervisning, institutionelle beslutninger og det ansvar, de lærende beholder, afgør, hvilken liste der vokser ([[ai-education|AI i uddannelse]]). Det spørgsmål, der er værd at stille en bestyrelse, er mere snævert og besværligt: for hvilke lærende, opgaver og udfald, under hvilke betingelser, giver denne brug mere gavn end skade.
+Begge påstande overdriver, hvad teknologien gør af sig selv. AI kan udvide adgangen til forklaring, oversættelse, øvelse, feedback og assisterende støtte, og den kan tilføje misinformation, privatlivsrisiko, bias, overafhængighed og nye integritetsproblemer. Design, undervisning, institutionelle beslutninger og det ansvar, de lærende beholder, afgør, hvilken liste der vokser ([[ai-education|AI]]). Det spørgsmål, der er værd at stille en bestyrelse, er mere snævert og besværligt: for hvilke lærende, opgaver og udfald, under hvilke betingelser, giver denne brug mere gavn end skade.
 
 ### »AI er stort set bare en lommeregner mere.«
 

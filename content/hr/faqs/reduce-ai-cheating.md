@@ -2,14 +2,16 @@
 title: "Kako mogu smanjiti varanje uz umjetnu inteligenciju na svojem kolegiju?"
 created: "2026-08-25T09:20:00-04:00"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education, top-10-findings-ai-education-instructors]
+connected_videos: [ai-misuse-to-collaboration]
+connected_podcasts: [design-dont-detect]
 weight: 88
 audience: [instructors, assessment designers]
 foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
 assessment: [assessment]
-updated: "2026-11-15T16:26:17-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 translation_of: faqs/reduce-ai-cheating
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:49:27-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
@@ -56,7 +58,6 @@ Počnite s oznakom. [[ai-assessment-scale-reform|Ljestvica ocjenjivanja uz umjet
 Zatim promijenite artefakt. [[meta-analysis-systematic-review|Sustavni pregled]] 72 studije o generativnoj umjetnoj inteligenciji u [[cs-education|računalnom obrazovanju]] ocjenjuje redizajn izvedivim i najdjelotvornijim i izdvaja jedan potez: dodajte usmeni ili na drugi način procesno vidljiv element barem jednom ocjenjivanju s visokim ulozima na kolegiju. Naziva ga jednom najdjelotvornijom intervencijom u pregledu. Otkrivanje je najtanje područje koje pregled pokriva, sa samo 3 studije, nasuprot 60 do 80% studenata računarstva koji izvješćuju o upotrebi generativne umjetne inteligencije u kolegijima, obično bez izričitog odobrenja nastavnika, i 70% jednog nacionalnog uzorka nastavnika koji izričito traže osposobljavanje za dizajn ocjenjivanja otpornog na umjetnu inteligenciju ([[kumar-genai-computing-education-systematic-review-2026|Kumar i sur., 2026]]).
 
 Trogodišnji računalni kolegij pokazuje koliko daleko razrađen tijek prijave može pomaknuti ponašanje. [[shakil-scaffolding-genai-ethical-essay-2026|Shakil i sur. (2026)]] zahtijevali su samostalan nacrt s popisom od četiri stavke, korak u kojem umjetna inteligencija dorađuje, a ne prepisuje, obrazac prijave i strukturiranu refleksiju, pri čemu su nedostajući nacrt ili obrazac donosili nulu. Prihvaćanje je poraslo s otprilike dvije trećine studenata pod dobrovoljnom politikom na 93% u godini s razrađenim postupkom; 81% i 84% korisnika umjetne inteligencije izvijestilo je da odbija ili mijenja prijedloge, ocjenjivači su kodirali 77–81% predaja za kritički angažman, a upotreba umjetne inteligencije nije neovisno predviđala kvalitetu eseja nakon kontrole prethodne sposobnosti pisanja. To je izvještaj o iskustvu jednog kolegija, a ne kontrolirano ispitivanje, ali pokazuje kako se posao oko integriteta pomiče s otkrivanja na uvjete pod kojima studenti prijavljuju i dorađuju.
-
 
 Izbor, otprilike po redu kako svaka opcija preživljava veliku grupu.
 
@@ -126,7 +127,7 @@ Izmjereni primjer je modul u [[k-12|osnovnom i srednjem obrazovanju]] koji rabi 
 
 Ono što studenti doista vjeruju manje je cinično nego što panika sugerira. Među 504 studenta sociologije, 65% rabilo je generativnu umjetnu inteligenciju za kolegije, ali samo 3% za stvaranje teksta zadatka i 2% za stvaranje cijelog nacrta. Njih 81% dobilo je neke smjernice o umjetnoj inteligenciji, a samo 46% ocijenilo ih je vrlo jasnima ([[student-genai-use-views-writing|Kuznetsov i sur., 2026]]). Dvosmislenost, a ne prkos, praktični je problem, zato jasno pravilo uz poučeni slijed mijenja više ponašanja nego upozorenje. [[mulisa-students-genai-integrity-perspectives-2026|Mulisa i Mezgebu (2026)]] opisuju studente koji pitaju je li generativna umjetna inteligencija alat koji olakšava varanje ili partner koji podupire učenje, a na to pitanje trebaju odgovoriti vaša očekivanja.
 
-Šteta koju vrijedi izričito poučavati jest [[ai-misuse-learning-harm|jaz između izvedbe i učenja]]: izvedba raste sada, učenje pada kasnije, a [[student-experience|student doživljava]] samo prvo. [[ai-tools-academic-work-cheating-2026|Padhy (2026)]] i [[student-rationalization-ai-writing|Kim i sur., 2026]] pokrivaju stranu norme vršnjaka i racionalizacija, uključujući obranu „svi to rade“ koju jasna norma ispuhuje. O tome koliko je ta osnova snažna vidi [[ai-literacy-evidence]] i [[top-10-findings-ai-education-instructors]].
+Šteta koju vrijedi izričito poučavati jest [[ai-misuse-learning-harm|jaz između izvedbe i učenja]]: izvedba raste sada, učenje pada kasnije, a [[student-experience|student doživljava]] samo prvo. [[ai-tools-academic-work-cheating-2026|Padhy (2026)]] i [[student-rationalization-ai-writing|Kim i sur., 2026]] pokrivaju stranu norme vršnjaka i racionalizacija, uključujući obranu „svi to rade“ koju jasna norma ispuhuje. O tome koliko je ta osnova snažna vidi [[ai-literacy-evidence|koji su dokazi o intervencijama za pismenost u području umjetne inteligencije u visokom obrazovanju?]] i [[top-10-findings-ai-education-instructors|kojih je 10 najvažnijih nalaza istraživanja umjetne inteligencije u obrazovanju koje bi nastavnici trebali znati?]].
 
 ## U čemu nastavnici ovdje griješe
 
@@ -144,7 +145,7 @@ Kućica je izjava. Kućica bilježi da je student kliknuo. Izjava po fazama kaž
 
 ## Što će vam se vratiti kao prigovor
 
-**„Nemam vremena ovaj semestar redizajnirati kolegij.“** Ne redizajnirajte kolegij. Redizajnirajte jedan zadatak: jedan korak bez pomoći, jedan redak rubrike s bodovima. To je promjena od dva sata i to je promjena koju pregled od 72 studije izdvaja.
+**„Nemam vremena ovaj semestar redizajnirati kolegij.“** Ne redizajnirajte kolegij. Redizajnirajte jedan zadatak: jedan korak bez pomoći, jedan redak [[rubrics|rubrike]] s bodovima. To je promjena od dva sata i to je promjena koju pregled od 72 studije izdvaja.
 
 **„Usmene obrane nemoguće su sa 300 studenata.“** Onda ih ne provodite 300. Dajte težinu dijelu bez literature, zahtijevajte procesne artefakte i usmeno provjerite uzorak predaja koje izgledaju nekonzistentno s prethodnim radom. Tri stotine studenata ne treba 300 razgovora da bi se promijenila računica.
 

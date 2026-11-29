@@ -76,7 +76,6 @@ La prospettiva dell'amministratore si collega alle [[educational-policy-ai|polit
 - Indaghi l'uso effettivo anziché l'uso autorizzato, perché i due divergono e il numero non autorizzato è quello che porta un rischio a cui si è già esposti.
 - Anticipi la politica rispetto al dispiegamento dove la leva esiste ancora. Una volta che l'uso è diffuso, la politica diventa negoziazione con una pratica già assestata.
 
-
 ## Idee sbagliate comuni
 
 - **"La priorità strategica implica capacità strategica."** [[baroudi-anticipatory-governance-ai-higher-ed-2026|Baroudi (2026)]] ha rilevato che solo il **7% delle istituzioni aveva creato ruoli dirigenziali senior per l'IA** anche se il **49% trattava l'IA come priorità strategica**. Il divario non è indifferenza: è che l'intento è stato dichiarato mentre la struttura che dovrebbe portarlo non è stata finanziata. Leggere una strategia di IA pubblicata come evidenza di prontezza istituzionale sopravvaluta ciò che esiste.

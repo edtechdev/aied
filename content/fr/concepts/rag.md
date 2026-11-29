@@ -26,7 +26,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [llm, generative-ai, hallucination-risk, knowledge-graph, edtech-platform, intelligent-tutoring, llm-training-and-fine-tuning, pedagogical-safety, k-12, higher-ed, ai-technologies]
-connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedback-implementation-2026, roy-aila-lesson-planning-teacher-choices-2026, eduguard-safe-rag-llm-tutor, eduzone-llm-safety-k12, retrieval-augmented-tutoring-algorithm-kite, structrag-diagram-reasoning-ai-tutoring, book-level-synthetic-textbook-organization, veriforge-narrative-drafting-scaffolding-2026, pchl-he-framework-genai-content-creation-2026, algorag-rag-theoretical-cs-education-2026, course-specific-rag-help-seeking-higher-ed-2026, wiki-llm-indexing-ml-classes-2026, on-premises-rag-tutoring-business-education-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, ai-multifactorial-virology-lab-teaching-2026]
+connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedback-implementation-2026, roy-aila-lesson-planning-teacher-choices-2026, eduguard-safe-rag-llm-tutor, eduzone-llm-safety-k12, retrieval-augmented-tutoring-algorithm-kite, structrag-diagram-reasoning-ai-tutoring, book-level-synthetic-textbook-organization, veriforge-narrative-drafting-scaffolding-2026, pchl-he-framework-genai-content-creation-2026, algorag-rag-theoretical-cs-education-2026, course-specific-rag-help-seeking-higher-ed-2026, wiki-llm-indexing-ml-classes-2026, on-premises-rag-tutoring-business-education-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, ai-multifactorial-virology-lab-teaching-2026, henriksen-rucai-local-first-teaching-assistant-2026, yan-domain-grounded-heritage-chatbot-2026]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -42,7 +42,6 @@ connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedb
 - Pour un développeur ou un enseignant : que faut-il qu'un tuteur « sache » au-delà des contenus du manuel — la pédagogie, quand retenir les réponses, comment sonder la compréhension ? Où la RAG seule échouerait-elle à le fournir, et avec quoi la combineriez-vous ?
 
 ## Introduction
-
 
 Une variante locale du schéma est documentée pour l'enseignement de la physique. [[beznosko-local-ai-rag-physics-oer-2026|Beznosko et al. (2026)]] font tourner un modèle via Ollama sur la machine personnelle d'un enseignant, récupèrent dans des notes de cours, des manuels et des séries de problèmes, et génèrent des quiz, des résumés et des guides de étude à partir de ce contexte. L'argument est d'abord la confidentialité — rien ne quitte l'appareil — et ensuite l'adéquation disciplinaire, puisque le corpus de récupération est le cours lui-même. Le coût reconnu est la taille du modèle : ce qui tient dans environ 8 Go de mémoire vidéo n'est pas le modèle le plus capable disponible.
 

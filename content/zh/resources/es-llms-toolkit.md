@@ -47,4 +47,4 @@ ai_assist:
 
 ## 关联概念
 
-[[intelligent-tutoring]]、[[llm]]、[[agentic-ai]]、[[knowledge-tracing]]、[[assessment]]、[[explainable-ai]]
+[[intelligent-tutoring|智能辅导]]、[[llm|大语言模型（LLM）]]、[[agentic-ai|智能体式 AI]]、[[knowledge-tracing|知识追踪]]、[[assessment|评估]]、[[explainable-ai|可解释 AI]]

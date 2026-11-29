@@ -24,7 +24,7 @@ ai_assist:
 
 *Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*
 
-Ai o grilă de evaluare în care crezi, mai multe lucrări decât ore și un instrument care îți returnează un punctaj plus câteva paragrafe încrezătoare în timpul necesar pentru a citi un singur eseu. Îl încerci pe lucrări pe care le-ai notat deja. Jumătate dintre punctaje par corecte. Unul este ciudat de generos, altul ciudat de aspru și încă nu poți spune dacă asta ține de instrument sau de eseu.
+Ai o [[rubrics|grilă de evaluare]] în care crezi, mai multe lucrări decât ore și un instrument care îți returnează un punctaj plus câteva paragrafe încrezătoare în timpul necesar pentru a citi un singur eseu. Îl încerci pe lucrări pe care le-ai notat deja. Jumătate dintre punctaje par corecte. Unul este ciudat de generos, altul ciudat de aspru și încă nu poți spune dacă asta ține de instrument sau de eseu.
 
 Răspunsul scurt pe care să îl dai unui coleg: notarea cu IA își câștigă un loc ca asistent supervizat sau ca al doilea cititor, pe sarcini la care ai verificat-o față de lucrări pe care le-ai notat deja. Acordul nu se transferă între tipuri de evaluare. Într-un examen de farmacie cu șaisprezece studenți, [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat et al. (2026)]] au găsit un acord aproape perfect pe itemii obiectivi și un acord nesigur pe răspunsurile deschise. În trei universități englezești, [[opraise-automated-marking-ai-assessment-2026|proiectul OpRaise]] a găsit că evaluatorii IA și cei umani cad de acord asupra benzii de diplomă între 35% și 65% din cazuri, în funcție de instituție, cu notele comprimate spre mijloc. O justificare fluentă nu este dovadă că criteriile tale au fost aplicate. Dacă rezultatul este [[assessment-validity|valid pentru decizia ta]] este o întrebare locală la care trebuie să răspunzi singur, iar [[human-in-the-loop-ai|o persoană rămâne responsabilă]] pentru orice devine notă înregistrată.
 
@@ -110,6 +110,6 @@ Două direcții de eșec cer atenție separată. Deducerile excesive sunt cele p
 
 ## Încotro mai departe
 
-[[assessment-validity|Validitatea evaluării]] este conceptul care decide aceste întrebări: dacă dovezile susțin inferența pe care vrei să o faci. [[automated-assessment]] acoperă tehnologia și performanța ei măsurată pe formate, iar [[ai-feedback-at-scale]] tratează problema adiacentă a comentariilor generate și dacă studenții acționează pe baza lor.
+[[assessment-validity|Validitatea evaluării]] este conceptul care decide aceste întrebări: dacă dovezile susțin inferența pe care vrei să o faci. [[automated-assessment]] acoperă tehnologia și performanța ei măsurată pe formate, iar [[ai-feedback-at-scale|cum mă poate ajuta IA să ofer feedback mai bun la scară largă?]] tratează problema adiacentă a comentariilor generate și dacă studenții acționează pe baza lor.
 
 Pentru ce ar trebui să reprezinte o notă odată ce studenții folosesc IA, inclusiv substituirea constructului și dovezi de proces autentificate, vezi [[redesign-assessment-ai-era|reproiectarea evaluării în era IA]]. Pentru dacă detectarea poate substitui un design de sarcină defendabil, vezi [[should-we-use-ai-detectors|dacă să folosim detectoare de IA]]. Pentru întrebarea de evaluare de sub toate acestea, vezi [[checking-whether-educational-ai-works|verificarea dacă o IA educațională funcționează]].

@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [research-methods-aied, ai-ed-evaluation, educational-measurement, generative-ai, higher-ed, ai-education, student-support-and-success]
-connected_articles: [roy-aila-lesson-planning-teacher-choices-2026, generative-ai-education-productivity-gaps, genai-can-harm-teaching-rct-2026, access-not-enough-ai-tutoring-2026, ai-tutoring-micro-rct-gcse-science-2026, studentbench-ai-human-tutoring-gre-2026, liu-course-integrated-ai-tutoring-rct-2026, barcaui-chatgpt-cognitive-crutch-knowledge-retention-2025]
+connected_articles: [roy-aila-lesson-planning-teacher-choices-2026, generative-ai-education-productivity-gaps, genai-can-harm-teaching-rct-2026, access-not-enough-ai-tutoring-2026, ai-tutoring-micro-rct-gcse-science-2026, studentbench-ai-human-tutoring-gre-2026, liu-course-integrated-ai-tutoring-rct-2026, barcaui-chatgpt-cognitive-crutch-knowledge-retention-2025, polanco-dewitte-curriculum-tailoring-premium-2025]
 ---
 
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
@@ -64,7 +64,7 @@ La randomizzazione è ciò che distingue un RCT da altri disegni: assegnando cas
 - **Punti di forza:** inferenza causale più forte; misurazione pulita degli esiti; supporta la stima della dimensione dell'effetto; bilancia i confondenti tramite la randomizzazione.
 - **Limiti:** costoso e lento; i contesti artificiali possono ridurre la validità ecologica; gli strumenti di IA cambiano più rapidamente di quanto possano durare le sperimentazioni; i campioni piccoli spesso hanno potenza insufficiente per rilevare effetti significativi; vincoli etici nel negare un'IA potenzialmente benefica al gruppo di controllo. Due di questi limiti cambiano forma quando l'assegnazione è per cluster: il campione effettivo diventa il numero di *cluster* anziché il numero di studenti, quindi una sperimentazione può essere grande per numero di partecipanti e sottile secondo questa misura — i 2.379 studenti di Liu et al. poggiano su 34 cluster a livello di insegnante — e quando l'adozione è volontaria e bassa, una stima intent-to-treat risponde alla domanda se l'*offerta* dello strumento abbia cambiato gli esiti, non se il suo uso lo abbia fatto.
 
-Per il trattamento più completo del disegno sperimentale nell'IA nell'educazione — incluso quando un RCT sia appropriato rispetto a disegni quasi-sperimentali, basati su indagine o computazionali — si veda [[research-methods-aied]].
+Per il trattamento più completo del disegno sperimentale nell'IA nell'educazione — incluso quando un RCT sia appropriato rispetto a disegni quasi-sperimentali, basati su indagine o computazionali — si veda [[research-methods-aied|metodi di ricerca nell'AIED]].
 
 ## Idee sbagliate comuni
 

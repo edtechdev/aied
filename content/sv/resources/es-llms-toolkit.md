@@ -47,4 +47,4 @@ Verktygsseten är en forskningsprototyp, inte en LMS-integration eller en hostad
 
 ## Anslutna begrepp
 
-[[intelligent-tutoring]], [[llm]], [[agentic-ai]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]
+[[intelligent-tutoring]], [[llm]], [[agentic-ai|agentisk AI]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]

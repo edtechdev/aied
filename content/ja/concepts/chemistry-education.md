@@ -20,6 +20,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [stem-education, physics-education, discipline-specific-aied, generative-ai, ai-literacy, assessment, formative-assessment, feedback, human-ai-collaboration, self-regulated-learning, constructivist, personalized-learning, simulation, critical-thinking, reducing-ai-misuse, cognitive-offloading, ethics, educational-policy-ai, teacher-education, philosophy-of-ai-in-education, higher-ed, k-12, agency, biology-education]
 connected_articles: [ai-science-chemistry-education-systematic-review-2025, unesco-ai-guidelines-chemical-education-2026, context-based-ai-secondary-chemistry-2026, ai-supported-experimental-design-chemistry-2026, instructor-ai-roles-chatgpt-formative-assessment-2026, philosophy-experimentation-ai-chemistry-2026, cvengros-grading-handwritten-chemistry-ai-2026]
+connected_resources: [teacher-dev]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -63,7 +64,7 @@ connected_articles: [ai-science-chemistry-education-systematic-review-2025, unes
 - **達成度に応じた異なるAIの役割を割り当ててください。** [[instructor-ai-roles-chatgpt-formative-assessment-2026|教員とAIの役割に関する研究]]は、人間の教員を適応的な専門家とし、ChatGPTをPatient tutor（低達成者）からCoach、Intellectual Sparring Partner（高達成者）へと移行する個別化された道具とすることを見出しています — 学生の水準に応じて支援を差別化してください。
 - **AIを構造化された文脈的な教育法と組み合わせてください。** [[context-based-ai-secondary-chemistry-2026|7E + PhET + ChatGPT]]は探究のみの教授と従来型の教授を上回り、AIは確立された教授模型の中で最もよく働くことを示しています。
 - **認識論的漂流と過度の依存に留意してください。** [[philosophy-experimentation-ai-chemistry-2026|実験の哲学]]の研究とUNESCOの指針は、不透明なAIが探究を因果的な理解から切り離しうることを警告しています — 人間の推論を優先する評価と学生の主体性を保ってください。
-- **自由記述の手書き答案を選択的に採点してください。** 296名の学生による一般化学の期末試験の手書き答案において、[[multimodal|マルチモーダル]]なLLMは記述の答えと化学反応式は確実に採点しましたが、作図とグラフは無作為より劣っていました（背景の格子がAIの視覚を視覚的に惑わせるため）。[[item-response-theory|IRT]]に基づくリスクのフィルタと、図形的な項目を人間に[[human-in-the-loop-ai|委ねる]]ことを組み合わせることで、[[summative-assessment|総括的]]な利用において自動化は正当化できるものとなりました（[[cvengros-grading-handwritten-chemistry-ai-2026]]）。
+- **自由記述の手書き答案を選択的に採点してください。** 296名の学生による一般化学の期末試験の手書き答案において、[[multimodal|マルチモーダル]]なLLMは記述の答えと化学反応式は確実に採点しましたが、作図とグラフは無作為より劣っていました（背景の格子がAIの視覚を視覚的に惑わせるため）。[[item-response-theory|IRT]]に基づくリスクのフィルタと、図形的な項目を人間に[[human-in-the-loop-ai|委ねる]]ことを組み合わせることで、[[summative-assessment|総括的]]な利用において自動化は正当化できるものとなりました（[[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros and Kortemeyer (2026)]]）。
 
 ## よくある誤解
 

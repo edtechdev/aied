@@ -65,7 +65,7 @@ Nástup [[generative-ai|generativní AI]] — široké rodiny zahrnující [[llm
 
 **Obrácení rovnice přístupu.** Historicky bylo personalizované tutorování vzácné a drahé; GenAI učinila adaptivní individuální podporu téměř zdarma a všudypřítomnou — dramaticky snížila bariéry dostupnosti a nákladů, které formovaly dřívější AIED. Přinesla však i nová rizika: [[bias-mitigation|algoritmickou zaujatost]], [[hallucination-risk|halucinace]], dohled, sběr dat a deprofesionalizaci pedagogů.
 
-**Obnovená obava o gramotnost v AI a její zneužití.** Éra generativní AI učinila [[ai-literacy]] naléhavou a přerámovala debaty o [[academic-integrity]] (detekce versus dialog), zároveň oživila dlouholeté obavy z automatizace, standardizace a epistemické závislosti. To jsou moderní projevy původních napětí oboru.
+**Obnovená obava o gramotnost v AI a její zneužití.** Éra generativní AI učinila [[ai-literacy|gramotnost v oblasti AI]] naléhavou a přerámovala debaty o [[academic-integrity|akademická integrita]] (detekce versus dialog), zároveň oživila dlouholeté obavy z automatizace, standardizace a epistemické závislosti. To jsou moderní projevy původních napětí oboru.
 
 **Riziko chronocentrismu.** Jak varují [[mishra-control-vs-agency-history-2025|Mishra et al.]], humbuk kolem generativní AI často postrádá historické povědomí, takže konverzaci ovládají technologičtí evangelisté. Porozumění tomu, že dnešní debaty o GenAI ozvěnou Andersonova–Papertova rozkolu a rozhodnutí o pojmenování z roku 1955, nám pomáhá činit záměrné volby, místo abychom přítomnost pokládali za nevyhnutelnou. Skutečná otázka není, co nástroje generativní AI umějí, ale co chceme, aby dělaly — rozhodnutí utvářené tím, kde jsme byli.
 

@@ -24,7 +24,6 @@ ai_assist:
 connected_concepts: [philosophy-of-ai-in-education, critical-pedagogy, limitations-in-aied-research, theory-development-aied, misconceptions, ai-literacy, agency, cognitive-offloading, equity-in-ai-education, digital-divide, institutional-ai-infrastructure, educational-policy-ai, governance, sustainability, teacher-role, educational-development, higher-ed, trust, automation-bias, critical-thinking]
 connected_articles: [watson-generative-ai-meaning-mediating-infrastructure-2026, komodromos-generative-ai-pedagogical-sustainability-2026, videla-why-education-cannot-be-automated-2026, wang-jin-anthropocentrism-learnification-ai-education-2026, williamson-experimental-futuring-ai-prototyping-governance-2026, tlili-double-edged-sword-oer-generative-ai-2026, fajardo-ramos-teacher-education-ai-agenda-2026, li-mroziak-reorienting-critical-ai-literacy, ai-literacy-power-knowledge, caeai-ai-companions-learning-over-performance-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, beyond-agent-label-agentic-ai-governance-2026, ma-ai-cal-rct-rural-china-2026]
 
-
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -78,7 +77,7 @@ connected_articles: [watson-generative-ai-meaning-mediating-infrastructure-2026,
 
 Общий ход — трактовать внедрение как политическое и философское решение, а не техническое. Общее требование — чтобы образование задавало собственную повестку. Критика расходится в том, что должно заменить нынешнее устройство: энактивистские подходы хотят восстановить воплощённое участие, подходы критической педагогики — сделать власть видимой, инфраструктурные подходы — сделать отбор оспариваемым, а подходы устойчивости — поставить долговечную учебную ценность впереди эффективности ([[komodromos-generative-ai-pedagogical-sustainability-2026|Komodromos, 2026]]).
 
-Эти аргументы также пребывают в напряжении с самокритикой самой области. Методологические проблемы, зафиксированные на странице [[limitations-in-aied-research]] — раздутые метааналитические размеры эффекта, несогласованность конструктов, скорость, с которой результаты стареют, — касаются качества свидетельств. Эти аргументы касаются того, каким целям свидетельства служат. Строгое исследование неправильного вопроса на них не отвечает.
+Эти аргументы также пребывают в напряжении с самокритикой самой области. Методологические проблемы, зафиксированные на странице [[limitations-in-aied-research|ограничения исследований в области ИИ в образовании]] — раздутые метааналитические размеры эффекта, несогласованность конструктов, скорость, с которой результаты стареют, — касаются качества свидетельств. Эти аргументы касаются того, каким целям свидетельства служат. Строгое исследование неправильного вопроса на них не отвечает.
 
 ## Значение для практики
 

@@ -100,4 +100,4 @@ Akses menutup kesenjangan kesetaraan. Akses yang tidak setara ke sistem agentik 
 
 ## Ke mana selanjutnya
 
-[[developing-ai-tutor]] membahas bangunan yang berorientasi mahasiswa dari tujuan sampai tangga bantuan, dan [[evaluating-ai-interventions-methods]] membahas apakah alat itu bekerja. [[intelligent-tutoring]] dan [[ai-literacy]] memasok kosakata desain yang diasumsikan halaman ini.
+[[developing-ai-tutor|Apa praktik terbaik untuk mengembangkan tutor AI yang efektif?]] membahas bangunan yang berorientasi mahasiswa dari tujuan sampai tangga bantuan, dan [[evaluating-ai-interventions-methods|ukuran]] membahas apakah alat itu bekerja. [[intelligent-tutoring|Tutoring cerdas]] dan [[ai-literacy|literasi AI]] memasok kosakata desain yang diasumsikan halaman ini.

@@ -2,14 +2,15 @@
 title: "Milyen kompetenciákra van szükségük az oktatóknak a MI-vel kapcsolatban?"
 created: "2026-08-25T09:20:00-04:00"
 connected_faqs: [faculty-development-ai, ai-save-instructor-time, top-10-findings-ai-education-instructors]
+connected_podcasts: [orchestrators-not-sages]
 weight: 70
 foundations: [ai-literacy, educational-development, teacher-role, teacher-ai-competency]
 audience: [faculty developers, instructors]
 level: [adult learning]
-updated: "2026-11-15T16:22:03-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 type: faq
 translation_of: faqs/faculty-ai-competencies
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-28T19:00:00-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
@@ -60,7 +61,7 @@ A magabiztossági kérdőívet akár túl jól is meg lehet jósolni. [[moreira-
 
 A tanári [[agentic-ai|többágenses]] munkafolyamatokról szóló kutatás második okot ad arra, hogy mérjen, ne kérdezzen: a rendszergondolkodás, a pedagógiai hiedelmek és a [[self-efficacy|önhatékonyság]] kölcsönhatnak a MI-integrációban, tehát ugyanaz az ülés másképp hat két olyan oktatóra, akiknek azonos a tantárgyi háttere. Ez differenciált programozás mellett érvel, és az ellen a mindenkihez egyformán szóló eszközműhely ellen, amelyet a legtöbb intézmény tart.
 
-A teljesítménymérés olcsó változata egy feladat, nem egy műszer. Kérje meg minden résztvevőt, hogy hozzon egy feladatot, dolgozza át a modellel az ülés alatt, majd védje meg az átdolgozást egy kollégának: mi változott, mit értékel most, mit nem lehet már osztályozni a hallgatónál. Ez húsz percet vesz igénybe, és többet mond bármilyen napvégi értékelő skálánál.
+A teljesítménymérés olcsó változata egy feladat, nem egy műszer. Kérje meg minden résztvevőt, hogy hozzon egy feladatot, dolgozza át a modellel az ülés alatt, majd védje meg az átdolgozást egy kollégának: mi változott, mit értékel most, mit nem lehet már osztályozni a hallgatónál. Ez húsz percet vesz igénybe, és többet mond bármilyen napvégi értékelő skálánál. Egy összehasonlító változat ugyanezt élesebb kontraszttal teszteli: kérje meg a résztvevőket, hogy tervezzenek egy órát, készíttesse el a modellel ugyanazt az órát, majd számoltassa el őket azzal, mit tartottak meg, változtattak meg vagy vetettek el. [[yip-preservice-lesson-planning-genai-judgement-2026|Yip és mtsai (2027)]] 18 tanárképzős hallgatóval futtatták le ezt a sorrendet, és három stabil mintázatot találtak — tanárközpontú tradicionalisták, szelektív együttműködők és kibontakozó stratégák —, amelyek a korábbi tapasztalatot és azt a hitet követték, kié a felelősség egy óráért, nem a promptfolyékonyságot. Két korlát számít, ha bevezeti: a feladat bizonyítékot ad az értékelő érvelésről, de nincs közös mércéje annak megítélésére, és ez kutatási interjúprotokoll, nem validált műszer.
 
 ## Számítson arra, hogy a gyenge pont az integráció lesz
 

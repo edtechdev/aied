@@ -2,14 +2,16 @@
 title: "Hur ska AI utformas in i lärandeupplevelsen?"
 created: "2026-08-25T09:20:00-04:00"
 connected_faqs: [designing-educational-ai-software, developing-ai-tutor]
+connected_videos: [ai-adapted-learning-designer]
+connected_podcasts: [friction-is-your-friend]
 weight: 72
 audience: [instructional designers, instructors]
 foundations: [learning-design, reducing-ai-misuse]
 pedagogy: [active-learning, pedagogy, scaffolding]
-updated: "2026-11-15T16:03:31-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 type: faq
 translation_of: faqs/designing-ai-into-learning
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:39:42-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
@@ -22,7 +24,6 @@ ai_assist:
     date: "2026-11-01"
     agent: hermes-agent
 ---
-
 
 *Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*
 
@@ -84,7 +85,7 @@ Enheter styrs av ett kriterium för formande kontra [[cognitive-offloading|avlas
 
 ## Kontrollera att samstämmigheten är verklig
 
-[[mcinnes-salvaging-constructive-alignment-genai-2026|McInnes och kollegors diskursanalys]] av 14 vägledningsdokument för högre utbildning varnar för att effektivitetsinriktade råd, som att använda generativ AI för att skriva utfall, bedömningsmatriser och kursöversikter, producerar [[assessment|samstämmighet]] som ser samstämmig ut medan den försummar den konstruktiva halvan. Utfall, aktiviteter och bedömningar genereras som separata poster snarare än som ömsesidigt beroende.
+[[mcinnes-salvaging-constructive-alignment-genai-2026|McInnes och kollegors diskursanalys]] av 14 vägledningsdokument för högre utbildning varnar för att effektivitetsinriktade råd, som att använda generativ AI för att skriva utfall, [[rubrics|bedömningsmatriser]] och kursöversikter, producerar [[assessment|samstämmighet]] som ser samstämmig ut medan den försummar den konstruktiva halvan. Utfall, aktiviteter och bedömningar genereras som separata poster snarare än som ömsesidigt beroende.
 
 Deras botemedel är ny sekvensering. Lärare bör förstå konstruktiv samstämmighet tillräckligt väl för att styra, förhöra och avvisa AI-utdata innan de delegerar någon del av den, eftersom att acceptera en trovärdig yta är samma utvärderingsfel som lärare varnar studenter för. Där AI används argumenterar de för institutionellt avgränsade, [[rag|retrieval-förstärkta]] system konfigurerade kring lokal policy och lokala kvalitetsstandarder snarare än generiska internettränade defaultvärden.
 
@@ -118,4 +119,4 @@ Effektivitet är målet för ombearbetningen. Att skriva utfall och bedömningsm
 
 ## Vart du går härnäst
 
-[[learning-design|Instruktionsdesign]], [[active-learning|Aktivt lärande]] och [[scaffolding|stöttning]] innehåller designvokabulären. För de interaktionsnivådefaults som avgör om en designad aktivitet bevarar lärandet, se [[reduce-ai-cheating]] och [[redesign-assessment-ai-era]]. [[designing-educational-ai-software]] täcker hur samma principer begränsar mjukvaran själv, och [[developing-ai-tutor]] översätter dem till en handledares arkitektur.
+[[learning-design|Instruktionsdesign]], [[active-learning|Aktivt lärande]] och [[scaffolding|stöttning]] innehåller designvokabulären. För de interaktionsnivådefaults som avgör om en designad aktivitet bevarar lärandet, se [[reduce-ai-cheating|hur kan jag minska AI-fusk i min kurs?]] och [[redesign-assessment-ai-era|hur gör jag om bedömningen så att ett betyg fortfarande säger något försvarbart om vad studenten kan eller vet?]]. [[designing-educational-ai-software|Vilka bästa metoder och tips finns för att designa ändamålsenlig pedagogisk AI-programvara?]] täcker hur samma principer begränsar mjukvaran själv, och [[developing-ai-tutor|vad är bästa praxis för att utveckla en effektiv AI-handledare?]] översätter dem till en handledares arkitektur.

@@ -2,6 +2,7 @@
 title: "Hvordan skriver jeg en AI-policy for emnet og kommuniserer den til elevene?"
 created: "2026-09-16T15:58:20-04:00"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
+connected_podcasts: [design-dont-detect]
 weight: 70
 type: faq
 foundations: [academic-integrity, framing-ai-use-for-students, reducing-ai-misuse]
@@ -12,9 +13,9 @@ audience: [instructors, curriculum designers]
 level: [higher ed, secondary]
 methods: [qualitative-research]
 institutions: [educational-policy-ai]
-updated: "2026-11-15T16:28:17-05:00"
+updated: "2026-11-29T04:50:00-05:00"
 translation_of: faqs/course-ai-policy
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:49:27-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
 ai_assist:
@@ -140,7 +141,7 @@ En detektorscore avgjør en omstridt sak. Den når ikke standarden en integritet
 
 **«Studentene kommer bare til å skjule det.»** Noen vil det, og designspørsmålet er hvilke studenter regelen din frister. Avskrekking går gjennom en detektors **evne til å skille** skjult bruk fra legitimt arbeid, ikke gjennom dens rå treffrate. Når ekstra følsomhet gir flere nye falske positive enn nye sanne positive, **kan sterkere overvåking gjøre skjuling relativt mer attraktivt**, fordi ærlige studenter straffes raskere enn skjulte brukere identifiseres. Tillatelse og erklæring er separate håndtak: tillatelse flytter grensen for akseptabel bruk, erklæring endrer synlighet. Diagnostiser hvor oppgaven din trekker studenten som er mest fristet til å skjule, og design for den studenten.
 
-**«Jeg vil ikke forby verktøy jeg ikke kan oppdage.»** Det behøver du ikke. Forbud er én av fire designresponser, sammen med overvåking, tillatt bruk med erklæring og redesign. Redesign endrer hva oppgaven belønner, og forblir kosmetisk hvis rubrikken fortsatt i hovedsak vurderer sluttproduktet. [[teaching-intro-ai-course-redesign-bill-of-rights-2026|Pisan (2026)]] viser nivåene gjort uttrykkelige: AI er forbudt i [[cs-education|innføringsemnet i programmering]], fordi å sette bort de første løkkene fjerner det som undervises; oppmuntret i prosjekter i datastrukturer (Copilot tillatt) og forbudt på penn-og-papir-eksamen; en studie- og repetisjonshjelp i systememnet på høyere nivå; og **påkrevd** i selve AI-emnet, der én grense bar det meste av vekten. Modellen kan skrive kode, og refleksjonene må være i studentens egen stemme. Eksamen ble fjernet helt, og vurderingen flyttet til arbeid en modell ikke i stillhet kan spøkelsesskrive.
+**«Jeg vil ikke forby verktøy jeg ikke kan oppdage.»** Det behøver du ikke. Forbud er én av fire designresponser, sammen med overvåking, tillatt bruk med erklæring og redesign. Redesign endrer hva oppgaven belønner, og forblir kosmetisk hvis [[rubrics|rubrikken]] fortsatt i hovedsak vurderer sluttproduktet. [[teaching-intro-ai-course-redesign-bill-of-rights-2026|Pisan (2026)]] viser nivåene gjort uttrykkelige: AI er forbudt i [[cs-education|innføringsemnet i programmering]], fordi å sette bort de første løkkene fjerner det som undervises; oppmuntret i prosjekter i datastrukturer (Copilot tillatt) og forbudt på penn-og-papir-eksamen; en studie- og repetisjonshjelp i systememnet på høyere nivå; og **påkrevd** i selve AI-emnet, der én grense bar det meste av vekten. Modellen kan skrive kode, og refleksjonene må være i studentens egen stemme. Eksamen ble fjernet helt, og vurderingen flyttet til arbeid en modell ikke i stillhet kan spøkelsesskrive.
 
 **«Institusjonens policy dekker allerede dette.»** Mindre enn du tror. Gapet går begge veier: 92 % av emneplanene gir uttrykkelige retningslinjer, lokale regler driver bort fra institusjonell veiledning, og bare 47 institusjoner hadde begge nivåene synlige. Innkjøp, data og revisjonssykluser hører til [[institutional-ai-policy|Hvordan skriver og implementerer vi en institusjonell AI-policy?]], men oversettelsen til klasserommet er din. Nash og Burriss konkluderer med at institusjonene må utstyre lærere til å motsette seg like mye som til å ta i bruk, med den veiledningen og [[educational-development|profesjonelle utviklingen]] som lar en underviser avslå en bestemt AI-bruk uten å bli framstilt som gammeldags. Teknodeterminismen hos deltakerne deres motsa deres egne [[pedagogy|pedagogiske]] forpliktelser. En institusjonell policy er ikke dekning for din egen vurdering.
 
@@ -160,4 +161,4 @@ En detektorscore avgjør en omstridt sak. Den når ikke standarden en integritet
 
 ## Hvor du kan gå videre
 
-Styring, datapolicy, innkjøp og revisjonssykluser hører til [[institutional-ai-policy|Hvordan skriver og implementerer vi en institusjonell AI-policy?]]; pålagte institusjonelle regler og regler fra skoleeier ligger hos [[educational-policy-ai|politikk]] og [[governance|styring]]. Å bygge oppgaven om slik at en karakter fortsatt støtter en forsvarlig slutning, ligger hos [[redesign-assessment-ai-era]], håndhevingsargumentet er i [[reduce-ai-cheating]], detektorvalget i [[should-we-use-ai-detectors]], og merkeordningen i [[ai-assessment-scale-reform|vurderingsskalaer]].
+Styring, datapolicy, innkjøp og revisjonssykluser hører til [[institutional-ai-policy|Hvordan skriver og implementerer vi en institusjonell AI-policy?]]; pålagte institusjonelle regler og regler fra skoleeier ligger hos [[educational-policy-ai|politikk]] og [[governance|styring]]. Å bygge oppgaven om slik at en karakter fortsatt støtter en forsvarlig slutning, ligger hos [[redesign-assessment-ai-era|hvordan redesigner jeg vurderingen slik at karakteren fortsatt sier noe forsvarlig om hva studenten kan?]], håndhevingsargumentet er i [[reduce-ai-cheating|hvordan kan jeg redusere AI-juks i emnet mitt?]], detektorvalget i [[should-we-use-ai-detectors|bør vi bruke AI-detektorer?]], og merkeordningen i [[ai-assessment-scale-reform|vurderingsskalaer]].

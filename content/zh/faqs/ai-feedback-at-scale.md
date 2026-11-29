@@ -5,6 +5,7 @@ updated: "2026-11-15T15:40:01-05:00"
 weight: 70
 type: faq
 technology: [human-in-the-loop-ai]
+connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time]
 assessment: [ai-feedback-quality, automated-assessment, feedback, feedback-literacy, formative-assessment]
 methods: [mixed-methods-research, meta-analysis-systematic-review]
 research_method: [experiment]

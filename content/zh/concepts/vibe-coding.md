@@ -10,7 +10,7 @@ level: [higher ed, k 12]
 confidence: high
 discipline: [cs education, writing education]
 connected_concepts: [generative-ai, llm, prompt-engineering, cs-education, computational-thinking, writing-education, agentic-ai, human-ai-collaboration, ai-literacy, teacher-role, cognitive-offloading]
-connected_articles: [vibe-coding-writing-cs-achievement-2026, gaide-vibe-coding-k12-teachers, vibe-coding-programming-process-visualizer, caee-vibe-coding-simulation-development-engineering-education-2026, prompt-problems-nl-programming-mistakes, code-to-learn-genai-artifact-construction-2026, reshaping-cs-education-genai, flowcode-ai-creative-coding, zimmer-ai-intrapreneurship-faculty-innovation-2026, vibe-coding-design-diversity-2026, ho-invariant-core-faculty-development-2027, lin-teacher-vibe-coding-uncertainty-2026]
+connected_articles: [vibe-coding-writing-cs-achievement-2026, gaide-vibe-coding-k12-teachers, vibe-coding-programming-process-visualizer, caee-vibe-coding-simulation-development-engineering-education-2026, prompt-problems-nl-programming-mistakes, code-to-learn-genai-artifact-construction-2026, reshaping-cs-education-genai, flowcode-ai-creative-coding, zimmer-ai-intrapreneurship-faculty-innovation-2026, vibe-coding-design-diversity-2026, ho-invariant-core-faculty-development-2027, lin-teacher-vibe-coding-uncertainty-2026, parlant-teachers-as-makers-genai-2026]
 updated: "2026-11-24T16:52:32-05:00"
 translation_of: "concepts/vibe-coding"
 source_updated: "2026-11-24T12:00:00-05:00"
@@ -37,7 +37,7 @@ ai_assist:
 
 ## 引言
 
-氛围编程描述了一种由 LLM 集成开发平台（Replit、Lovable、Cursor 等）所启发的交互风格：用户用自然语言描述一个程序，模型生成一个可工作的系统，用户基于观察到的行为迭代，而不是通过编辑源码来迭代。这一术语由 OpenAI 联合创始人 Andrej Karpathy 在 2025 年 2 月提出，用以捕捉对模型的依赖达到"代码"从意识中淡出这一程度的体验。氛围编程处在本知识库已经追踪的数条线索的交汇处——它是应用于[[cs-education|编程]]的[[generative-ai|生成式 AI]]，是[[prompt-engineering|提示驱动]]工作的一种极端形式，是[[human-ai-collaboration]]的一个具体实例，也是[[teacher-role|非程序员]]与终端用户构建自己软件（终端用户开发）迄今最清晰的一条路径。
+氛围编程描述了一种由 LLM 集成开发平台（Replit、Lovable、Cursor 等）所启发的交互风格：用户用自然语言描述一个程序，模型生成一个可工作的系统，用户基于观察到的行为迭代，而不是通过编辑源码来迭代。这一术语由 OpenAI 联合创始人 Andrej Karpathy 在 2025 年 2 月提出，用以捕捉对模型的依赖达到"代码"从意识中淡出这一程度的体验。氛围编程处在本知识库已经追踪的数条线索的交汇处——它是应用于[[cs-education|编程]]的[[generative-ai|生成式 AI]]，是[[prompt-engineering|提示驱动]]工作的一种极端形式，是[[human-ai-collaboration|人机协作]]的一个具体实例，也是[[teacher-role|非程序员]]与终端用户构建自己软件（终端用户开发）迄今最清晰的一条路径。
 
 它也有很深的根。用日常语言编程的想法远早于 LLM——从 COBOL 立志成为"一套面向非专业程序员的英语编程系统"，经 Donald Knuth 的文学化编程，到对以受限英语子集进行自然语言编程的研究。只有到了 LLM，把真正对话式、欠明确的指令映射为可运行代码才变得可行。氛围编程是其中的一个特定变体：用户刻意不检查或编辑生成的源码，完全依赖迭代提示与行为评估。
 
@@ -51,7 +51,7 @@ ai_assist:
 
 ## 氛围编程作为终端用户开发与教师工具
 
-氛围编程的一个重大承诺是，它让非程序员——包括[[teacher-role|教师]]和领域专家——构建自己的软件，这是 LLM 时代的终端用户开发。一项[[gaide-vibe-coding-k12-teachers|GAIDE 框架研究]]显示，[[k-12|K-12]] 教师（非程序员）在为期八周的研讨会上用氛围编程创建了 AI 驱动的学习工具，提升了他们的[[ai-literacy|AI 素养]]，并展示了"做中学"作为一种专业发展模式。在[[higher-ed|高等教育]]中，一位教师在数天内通过氛围编程快速构建了一个[[vibe-coding-programming-process-visualizer|由 IDE 活动日志生成的编程过程可视化器]]，使学生的编程过程对教学和[[academic-integrity]]审查可见。这些案例把氛围编程定位为不仅是一种学习者技能，而是一种[[educational-development|重塑谁能创造教育技术]]的创作能力。
+氛围编程的一个重大承诺是，它让非程序员——包括[[teacher-role|教师]]和领域专家——构建自己的软件，这是 LLM 时代的终端用户开发。一项[[gaide-vibe-coding-k12-teachers|GAIDE 框架研究]]显示，[[k-12|K-12]] 教师（非程序员）在为期八周的研讨会上用氛围编程创建了 AI 驱动的学习工具，提升了他们的[[ai-literacy|AI 素养]]，并展示了"做中学"作为一种专业发展模式。在[[higher-ed|高等教育]]中，一位教师在数天内通过氛围编程快速构建了一个[[vibe-coding-programming-process-visualizer|由 IDE 活动日志生成的编程过程可视化器]]，使学生的编程过程对教学和[[academic-integrity|学术诚信]]审查可见。这些案例把氛围编程定位为不仅是一种学习者技能，而是一种[[educational-development|重塑谁能创造教育技术]]的创作能力。
 
 一项比较性的有声思维研究请 15 名职前教师、13 名在职教师和 10 名编程专家在 30 分钟内构建一个教育类网页应用，随后追踪每个群体如何管理不确定性（[[lin-teacher-vibe-coding-uncertainty-2026|Lin 与 Zou，2026]]）。三个群体都循环经历了问题框定、开发和验证，但他们降低不确定性的方式不同，其制品也因此出现分化。
 
@@ -71,13 +71,13 @@ ai_assist:
 
 ## 学习、能动性与过度依赖的风险
 
-氛围编程重新打开了关于当 AI 自动化了实现时学到什么的核心问题。由于用户不读代码，他们必须信任模型的行为——这使得氛围编程成为[[agency]]与[[cognitive-offloading|过度依赖]]之间张力的一个高风险案例，这种张力贯穿于 AI 辅助编程之中。课程正在回应，从教实现转向教如何指挥、验证和审计 AI 生成的产物（见[[reshaping-cs-education-genai|重塑本科 CS 教育]]与[[agentic-ai|智能体软件工程]]）。氛围编程也改变了学习者的认识论位置：成功更少依赖于写代码，而更多依赖于精确地表达意图并对照目标评估行为，这些能力更接近[[computational-thinking|计算思维]]与结构化写作，而不是传统的语法掌握。
+氛围编程重新打开了关于当 AI 自动化了实现时学到什么的核心问题。由于用户不读代码，他们必须信任模型的行为——这使得氛围编程成为[[agency|学习者自主性]]与[[cognitive-offloading|过度依赖]]之间张力的一个高风险案例，这种张力贯穿于 AI 辅助编程之中。课程正在回应，从教实现转向教如何指挥、验证和审计 AI 生成的产物（见[[reshaping-cs-education-genai|重塑本科 CS 教育]]与[[agentic-ai|智能体软件工程]]）。氛围编程也改变了学习者的认识论位置：成功更少依赖于写代码，而更多依赖于精确地表达意图并对照目标评估行为，这些能力更接近[[computational-thinking|计算思维]]与结构化写作，而不是传统的语法掌握。
 
 第二个限制出现在构建过程本身：移除编码门槛可能让诊断负担原封不动。两项工程案例研究中，一位教师在几小时内用自然语言提示 Gemini，构建了电池热管理系统和三个 ARQ 协议的可工作网页[[simulation|模拟]]（[[caee-vibe-coding-simulation-development-engineering-education-2026|Tarasak 等人（2026）]]）。随后一个重复分组错误在反复提示下仍然存活，其中包括一条陈述了所需行为的提示。只有当教师从协议行为推理到超时间隔不足时才被修好，而该参数从未在界面中暴露。两项模拟对学习的影响都没有被测量，因此该叙述确立的是可行性，而非有效性。
 
 ## 与相关概念的联系
 
-氛围编程与[[prompt-engineering]]（提示质量是散文驱动开发的机制）、[[cs-education]]（作为该技术使用最多、争论最多的领域）、[[computational-thinking]]（即使没有代码访问也预测成功的心智建模）、[[writing-education]]（写作成为一种编程技能）和[[agentic-ai]]（指挥一个模型生成产物而非手工构建）有天然的联系。它也与[[ai-literacy]]和[[teacher-role]]相交，因为构建自己工具的能力改变了教师和学习者能做的事。最后，它提出了与 AI 代码生成在整个计算机教育中所提出的完全相同类型的[[academic-integrity]]与考评问题。
+氛围编程与[[prompt-engineering|提示工程]]（提示质量是散文驱动开发的机制）、[[cs-education|计算机科学教育]]（作为该技术使用最多、争论最多的领域）、[[computational-thinking|计算思维]]（即使没有代码访问也预测成功的心智建模）、[[writing-education|写作]]（写作成为一种编程技能）和[[agentic-ai|智能体式 AI]]（指挥一个模型生成产物而非手工构建）有天然的联系。它也与[[ai-literacy|AI 素养]]和[[teacher-role|教师角色]]相交，因为构建自己工具的能力改变了教师和学习者能做的事。最后，它提出了与 AI 代码生成在整个计算机教育中所提出的完全相同类型的[[academic-integrity|学术诚信]]与考评问题。
 
 本知识库中的一项教师层面案例研究提供了组织层。[[zimmer-ai-intrapreneurship-faculty-innovation-2026|Zimmer（2026）]]描述了*AI 内部创业*——教育者自己构建工具而不是等待机构采购——包括一位不写代码的作者用 Claude Code 为一个含 321 条课程链接的检查器构建工具。决定性的使能因素是组织性的而非技术性的：工作自由度、奖励和时间的可得性，其中时间被描述为在学术场景中最为明显地处于赤字，并被晋升与终身教职制度削弱。安全仍是清醒的告诫：一个能工作的原型并不等于一个经过审查的原型，而课堂部署还会加上学生数据与一个 LMS 连接。
 

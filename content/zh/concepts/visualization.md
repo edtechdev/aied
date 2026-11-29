@@ -46,7 +46,7 @@ connected_articles: [interactive-learning-dashboards-engagement, mllm-scientific
 
 ## 作为学习界面的可视化
 
-可视化在教育中最既定的角色是学习分析仪表板。常规的学习分析仪表板（LAD）以"展示数据 → 寄望于洞察"的模型运行，把行为指标呈现在学习者被动浏览的图表中。对[[interactive-learning-dashboards-engagement]]的研究挑战了这一范式：当一个仪表板加入一个[[llm|大语言模型]]驱动的[[pedagogical-agent|教学智能体]]和一个交互式的学习判断[[self-assessment|自评]]时，"诱导"条件——学习者在看到指标之前先回答关于自己数据的问题——产生了比被动仪表板或"告知式"智能体更多的反思和更准确的水平校准。其教训是：学习者如何与可视化互动，比仅仅看到它们更要紧。这与[[learning-analytics|学习分析]]和[[self-regulated-learning|自我调节学习]]相关，其中视觉反馈支持[[metacognition|元认知]]判断校准，而非单纯的信息展示。
+可视化在教育中最既定的角色是学习分析仪表板。常规的学习分析仪表板（LAD）以"展示数据 → 寄望于洞察"的模型运行，把行为指标呈现在学习者被动浏览的图表中。对[[interactive-learning-dashboards-engagement|Graf (2026)]]的研究挑战了这一范式：当一个仪表板加入一个[[llm|大语言模型]]驱动的[[pedagogical-agent|教学智能体]]和一个交互式的学习判断[[self-assessment|自评]]时，"诱导"条件——学习者在看到指标之前先回答关于自己数据的问题——产生了比被动仪表板或"告知式"智能体更多的反思和更准确的水平校准。其教训是：学习者如何与可视化互动，比仅仅看到它们更要紧。这与[[learning-analytics|学习分析]]和[[self-regulated-learning|自我调节学习]]相关，其中视觉反馈支持[[metacognition|元认知]]判断校准，而非单纯的信息展示。
 
 面向[[teacher-role|教师]]的仪表板带来另一组设计教训。[[mejia-domenzain-ml-findings-teachers-blended-2026|Mejia-Domenzain 等（2026）]]发现教师系统性地偏好更简单、更传统的可视化（柱状图、饼图、图例），即便更复杂的设计（例如热力图）带来更细致的洞察——视觉偏好并不总与信息量一致，这呼应了关于饼图相对可读性的争论。可视化素养（VL）并未驱动设计偏好，但高 VL 的教师产出更深、更细致的解释（例如更多人识别出时间序列数据中的趋势），确认 VL 是衡量教师如何阅读分析设计时的一个[[research-methods-aied|混淆变量]]。在组间比较上，教师强烈偏好叠加而非并置，并偏好展示完整信息的图（例如包含"未观看的学生"这一组）而非显式的差异编码，尽管更年轻的教师给差异图排名更高。这些发现论证，仪表板设计必须在教师陈述的偏好与更复杂编码所提供的解释深度之间取得平衡。
 
@@ -54,17 +54,17 @@ connected_articles: [interactive-learning-dashboards-engagement, mllm-scientific
 
 ## AI 生成与多模态的视觉内容
 
-第二条主要脉络关乎 AI 直接产出可视化。[[nuclear-diffusion-text-to-image-learning-2026]]表明，经领域适配的文本转图像模型能生成专业 STEM 概念的准确插图：在核领域图像上微调 Stable Diffusion 把领域准确率从 12% 提到 78%，使教师能按需生成正确的反应堆部件与安全系统可视化。这种生成能力强大但不均衡。[[mllm-scientific-visualization-literacy]]把六个多模态大语言模型对照 485 名人类参与者[[benchmark|基准化]]于科学可视化素养，发现没有统一的胜任力：封闭源的 Gemini 在若干子集上超过人类均值，而所有[[open-source|开源]]模型都低于它，在细粒度[[quantitative-research|定量]]估计与基于纹理或基于整合的可视化上尤其薄弱。因此 AI 应当支持——而非替代——人类可视化素养，这一发现对[[ai-literacy|AI 素养]]与[[formative-assessment|形成性评估]]有直接意义。
+第二条主要脉络关乎 AI 直接产出可视化。[[nuclear-diffusion-text-to-image-learning-2026]]表明，经领域适配的文本转图像模型能生成专业 STEM 概念的准确插图：在核领域图像上微调 Stable Diffusion 把领域准确率从 12% 提到 78%，使教师能按需生成正确的反应堆部件与安全系统可视化。这种生成能力强大但不均衡。[[mllm-scientific-visualization-literacy|Do et al. (2026)]]把六个多模态大语言模型对照 485 名人类参与者[[benchmark|基准化]]于科学可视化素养，发现没有统一的胜任力：封闭源的 Gemini 在若干子集上超过人类均值，而所有[[open-source|开源]]模型都低于它，在细粒度[[quantitative-research|定量]]估计与基于纹理或基于整合的可视化上尤其薄弱。因此 AI 应当支持——而非替代——人类可视化素养，这一发现对[[ai-literacy|AI 素养]]与[[formative-assessment|形成性评估]]有直接意义。
 
-提示生成图表提出了一个与「AI 能否产出胜任的可视化」不同的问题：学习者是否仍在执行使该工件具有教育意义的分析与编码工作。一个 2026 年的框架把这称为过程—产出分野，并提出把透明、邀请与消退作为 [[scaffolding]] 与替代之间的能动性界线（[[genai-visualization-education-framework-2026|Purohit 等人，2026]]）。
+提示生成图表提出了一个与「AI 能否产出胜任的可视化」不同的问题：学习者是否仍在执行使该工件具有教育意义的分析与编码工作。一个 2026 年的框架把这称为过程—产出分野，并提出把透明、邀请与消退作为 [[scaffolding|脚手架]] 与替代之间的能动性界线（[[genai-visualization-education-framework-2026|Purohit 等人，2026]]）。
 
 频率不等于重要性，而这一落差本身就是一个教学对象。一个从作者自己那篇钙钛矿（perovskite）手稿中绘出的词云凸显了"PSC"、"stability"与"PCE"，却低估了"space applications"、"manufacturing"与"device modeling"，还纳入了"can"、"one"这类非技术词（[[maitra-next-gen-literature-reviews-ai-guide-2026|Maitra 与 Gong，2026]]）。同一份草稿生成的思维导图对该领域的组织已足够有用，因此作者要求学生说出每张图遗漏了什么，而不是把它当作摘要来读。
 
-伦理与可靠性为对 AI 生成视觉内容的热情降温。[[data-comics-for-education-evaluating-effectiveness-benefits-ethics]]发现[[generative-ai|生成式 AI]]辅助的数据漫画无论先前可视化素养如何都提升了[[student-engagement|投入]]与理解，但参与者提出对误信息风险与[[academic-integrity|署名]]归属的担忧，三分之二指出诸如过于繁杂的版面造成信息过载之类的缺点。反事实基准 CFES-P24 把这一审视延伸到[[cfes-p24-multimodal-slide-auditing-2026|幻灯片审计]]，显示多模态大语言模型能可靠识别[[learning-design|学习设计]]构念（操作、原则、证据定位），而在比较性判断与严重性校准上却大相径庭——这是复合分数掩盖了哪种能力失败、且置信度不等于可靠性的证据。这些作品合起来论证，应当对 AI 生成的可视化做分层的[[ai-ed-evaluation|评价]]，而非整体评分。
+伦理与可靠性为对 AI 生成视觉内容的热情降温。[[data-comics-for-education-evaluating-effectiveness-benefits-ethics|Shan et al. (2026)]]发现[[generative-ai|生成式 AI]]辅助的数据漫画无论先前可视化素养如何都提升了[[student-engagement|投入]]与理解，但参与者提出对误信息风险与[[academic-integrity|署名]]归属的担忧，三分之二指出诸如过于繁杂的版面造成信息过载之类的缺点。反事实基准 CFES-P24 把这一审视延伸到[[cfes-p24-multimodal-slide-auditing-2026|幻灯片审计]]，显示多模态大语言模型能可靠识别[[learning-design|学习设计]]构念（操作、原则、证据定位），而在比较性判断与严重性校准上却大相径庭——这是复合分数掩盖了哪种能力失败、且置信度不等于可靠性的证据。这些作品合起来论证，应当对 AI 生成的可视化做分层的[[ai-ed-evaluation|评价]]，而非整体评分。
 
 ## 幻灯片、漫画与多视图工具的实践
 
-实用系统把这些原则大规模地付诸实践。AISSA 把基于大语言模型的[[rubrics|评分标准]]评分与学习分析仪表板结合，对学生演示幻灯片交付自动化、迭代的反馈，每次评价在 1–3 分钟内处理 90 份演示，成本以美分计，被感知的[[usability-research|可用性]]很高——而学生选择性地应用反馈，有时无视与其视觉设计冲突的建议。在[[cs-education|编程教育]]中，Flowcode 把一个代码结构流程图与一个面向学习的聊天配对，帮助新手创意编程者理解并扩展找到的范例，其中可视化与[[desirable-difficulties|生产性摩擦]]把 AI 使用导向学习而非绕过。然而视觉[[scaffolding|脚手架]]并非普遍有效：[[code-anchor-multi-view-visualization]]发现尽管有视觉脚手架，学生仍把约 47% 的注视时间花在代码上，其驱动因素是能动性、表示契合度与隐喻视图的被感知正当性。这些[[student-experience|学习者体验]]发现提醒，可视化设计必须顾及[[affective-computing|情感]]与社会因素，而不只是认知可供性。
+实用系统把这些原则大规模地付诸实践。AISSA 把基于大语言模型的[[rubrics|评分标准]]评分与学习分析仪表板结合，对学生演示幻灯片交付自动化、迭代的反馈，每次评价在 1–3 分钟内处理 90 份演示，成本以美分计，被感知的[[usability-research|可用性]]很高——而学生选择性地应用反馈，有时无视与其视觉设计冲突的建议。在[[cs-education|编程教育]]中，Flowcode 把一个代码结构流程图与一个面向学习的聊天配对，帮助新手创意编程者理解并扩展找到的范例，其中可视化与[[desirable-difficulties|生产性摩擦]]把 AI 使用导向学习而非绕过。然而视觉[[scaffolding|脚手架]]并非普遍有效：[[code-anchor-multi-view-visualization|Sibia (2026)]]发现尽管有视觉脚手架，学生仍把约 47% 的注视时间花在代码上，其驱动因素是能动性、表示契合度与隐喻视图的被感知正当性。这些[[student-experience|学习者体验]]发现提醒，可视化设计必须顾及[[affective-computing|情感]]与社会因素，而不只是认知可供性。
 
 ## 意义
 

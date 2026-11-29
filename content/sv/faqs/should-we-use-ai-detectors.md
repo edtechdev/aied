@@ -2,6 +2,7 @@
 title: "Bör vi använda AI-detektorer?"
 created: "2026-09-17T09:21:00-04:00"
 connected_faqs: [redesign-assessment-ai-era, course-ai-policy, reduce-ai-cheating, addressing-common-misconceptions-ai-education]
+connected_podcasts: [design-dont-detect]
 weight: 85
 foundations: [academic-integrity]
 assessment: [ai-detection, assessment-validity]
@@ -9,10 +10,10 @@ ethics: [equity-in-ai-education, trust, privacy, ai-use-disclosure]
 level: [higher ed]
 audience: [instructors, administrators, assessment professionals]
 institutions: [educational-policy-ai, governance]
-updated: "2026-11-15T16:03:31-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 type: faq
 translation_of: faqs/should-we-use-ai-detectors
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:49:27-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
@@ -29,7 +30,6 @@ ai_assist:
     date: "2026-11-03"
     agent: hermes-agent
 ---
-
 
 *Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*
 
@@ -107,7 +107,7 @@ Avsluta med ett beslut du kan redogöra för utan poängen. Antingen visade stud
 
 ## Lägg in ett steg i uppgiften som verktyget inte kan sitta inuti
 
-Asynkrona [[oral-assessment|muntliga bedömningar]], byggda som just-in-time-promptar med korta, tidsbegränsade inspelade svar som rättas mot inbyggda bedömningsmallar, presterade jämförbart med fysiska flervalsprov i en studie och signifikant bättre i en annan, med studenter som rapporterade mer aktiv förberedelse och högre upplevd yrkesrelevans. För en [[administrator|administratör]] är egenskapen som spelar roll att detta skalar utan bevakning ([[asynchronous-oral-assessment-2026|Pentland et al., 2026]]).
+Asynkrona [[oral-assessment|muntliga bedömningar]], byggda som just-in-time-promptar med korta, tidsbegränsade inspelade svar som rättas mot inbyggda [[rubrics|bedömningsmallar]], presterade jämförbart med fysiska flervalsprov i en studie och signifikant bättre i en annan, med studenter som rapporterade mer aktiv förberedelse och högre upplevd yrkesrelevans. För en [[administrator|administratör]] är egenskapen som spelar roll att detta skalar utan bevakning ([[asynchronous-oral-assessment-2026|Pentland et al., 2026]]).
 
 Att göra om uppgiften gör mer arbete än att härda kontrollen. En fallstudie av ekonomistudenter på grundnivå fann att bara ungefär en tredjedel rapporterade någon AI-användning, med redovisning ännu ovanligare, och tolkade utebliven redovisning som rationell försiktighet under en otydlig policy snarare än oärlighet. Samma studenter föredrog verklighetsnära, databaserade uppgifter som lösningen ([[kirsanov-beyond-detection-ai-online-assessments-2026|Kirsanov et al., 2026]]). Att förvänta sig, deklarera och granska AI-användning slår att övervaka den, eftersom [[authentic-assessment|autenticitet]] måste designas snarare än upprätthållas ([[beyond-detection-authentic-assessment-ai-2025|Kickbusch et al., 2025]]).
 
@@ -155,7 +155,7 @@ En student som använder transkription därför att skrivandet är opålitligt. 
 
 **En detektorlicens kostar mindre än att göra om bedömningen.** Licensen är den minsta posten, och den bär dataskyddsexponering, upphandlingsarbete och en permanent ström av överklaganden byggda på ett instrument vars fel är mönstrat efter språklig bakgrund. Lärare beskriver erfarenheten som ”misstanke utan utväg”, så budgetposten som förändrar utfall är verifieringskapacitet och vägledning ([[best-response-student-ai-dialog-2026|Mandernach, 2026]]).
 
-**Marknaden för kringgående är en produkt av detektionsregimen, inte en rival till den.** [[roe-ai-humanizers-legitimacy-assessment-2026|Roe et al. (2026)]] katalogiserade 55 webbplatser för AI-humanisering och fann att de de analyserade, som låg på första sidan i Google, såldes i freemiumnivåer med affiliateprogram. Webbplatserna marknadsför inte fusk: de marknadsför skydd mot falska positiva, oförklarade universitets- och företagslogotyper placerade under textrutan, framgångsgrader på 99,8-100 % och användarantal som inte går att verifiera, utan att någon webbplats anger en registrerad affärsadress. Den politiska konsekvensen är att detektion och kringgående är två halvor av en och samma transaktion, eftersom den ena leverantören säljer en klassificering av författarskap och den andra löftet att ändra den, så att ta bort eller lägga till en detektor ändrar vem som tjänar på loopen utan att röra efterfrågan. Det du kontrollerar är den andra insatsen: om studenter har en väg att fråga om härkomst som inte börjar med misstanke, och om [[ai-literacy]] täcker läsning av kommersiella påståenden om AI så som den täcker läsning av AI-utdata.
+**Marknaden för kringgående är en produkt av detektionsregimen, inte en rival till den.** [[roe-ai-humanizers-legitimacy-assessment-2026|Roe et al. (2026)]] katalogiserade 55 webbplatser för AI-humanisering och fann att de de analyserade, som låg på första sidan i Google, såldes i freemiumnivåer med affiliateprogram. Webbplatserna marknadsför inte fusk: de marknadsför skydd mot falska positiva, oförklarade universitets- och företagslogotyper placerade under textrutan, framgångsgrader på 99,8-100 % och användarantal som inte går att verifiera, utan att någon webbplats anger en registrerad affärsadress. Den politiska konsekvensen är att detektion och kringgående är två halvor av en och samma transaktion, eftersom den ena leverantören säljer en klassificering av författarskap och den andra löftet att ändra den, så att ta bort eller lägga till en detektor ändrar vem som tjänar på loopen utan att röra efterfrågan. Det du kontrollerar är den andra insatsen: om studenter har en väg att fråga om härkomst som inte börjar med misstanke, och om [[ai-literacy|AI-kompetens]] täcker läsning av kommersiella påståenden om AI så som den täcker läsning av AI-utdata.
 
 **Ett generellt förbud skyddar institutionen.** Alltför omfattande regler kan riva bort en anpassning och bjuda in diskrimineringsargumentet du försökte undvika, eftersom felet de producerar är koncentrerat till identifierbara grupper i stället för jämnt fördelat ([[wright-transcription-not-generation-2026|Wright, 2026]], [[hadra-ai-detector-accuracy-efl-2026|Hadra et al. (2026)]]).
 
@@ -187,4 +187,4 @@ En student som använder transkription därför att skrivandet är opålitligt. 
 
 ## Vart du går härnäst
 
-Designsidan av samma sak är [[reduce-ai-cheating|Hur kan jag minska AI-fusk i min kurs?]], och [[redesign-assessment-ai-era|Att göra om bedömningen i AI-eran]] för bedömningsargumentet vidare. [[course-ai-policy|Kursens AI-policy]] täcker hur en kurs-policy formuleras och kommuniceras, och [[ai-literacy|AI-kompetens]] täcker vad studenter behöver kunna för att arbeta med de här verktygen utan att tappa själva arbetet. Konceptsidorna bakom argumentet är [[academic-integrity|Akademisk integritet]], [[equity-in-ai-education|Rättvisa i AI-utbildning]] och [[legal-issues-and-risks|Rättsliga frågor och risker]]; de detektionsspecifika klausulerna ovan är den institutionella nivån i [[educational-policy-ai|Utbildningspolitik för AI]].
+Designsidan av samma sak är [[reduce-ai-cheating|Hur kan jag minska AI-fusk]], och [[redesign-assessment-ai-era|Att göra om bedömningen i AI-eran]] för bedömningsargumentet vidare. [[course-ai-policy|Kursens AI-policy]] täcker hur en kurs-policy formuleras och kommuniceras, och [[ai-literacy|AI-kompetens]] täcker vad studenter behöver kunna för att arbeta med de här verktygen utan att tappa själva arbetet. Konceptsidorna bakom argumentet är [[academic-integrity|Akademisk integritet]], [[equity-in-ai-education|Rättvisa i AI-utbildning]] och [[legal-issues-and-risks|Rättsliga frågor och risker]]; de detektionsspecifika klausulerna ovan är den institutionella nivån i [[educational-policy-ai|Utbildningspolitik för AI]].

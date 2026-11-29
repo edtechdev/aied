@@ -46,4 +46,4 @@ Repot är MIT-licensierat och fritt att klona, men det är inget fristående ver
 
 ## Anslutna begrepp
 
-[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design]], [[intelligent-tutoring]]
+[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design|kurrikulumdesign]], [[intelligent-tutoring]]

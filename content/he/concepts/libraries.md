@@ -27,7 +27,7 @@ ai_assist:
     date: "2026-11-08"
     agent: hermes-agent
 connected_concepts: [information-and-media-literacy, librarians, ai-literacy, digital-divide, governance, generative-ai, higher-ed]
-connected_articles: [ayinde-ai-academic-libraries-systematic-review-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026]
+connected_articles: [kolawole-ai-library-employment-competencies-review-2026, ogungbo-ai-library-services-integrative-review-2026, ayinde-ai-academic-libraries-systematic-review-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -45,7 +45,7 @@ connected_articles: [ayinde-ai-academic-libraries-systematic-review-2026, mirza-
 
 הספרייה היא החלק של מערכת החינוך שעסק תמיד בגישה למידע, ולכן AI מגיע אליה פחות כחידוש ויותר כשינוי בשרשרת האספקה. שני גופי ספרות נפגשים בעמוד הזה. האחד חוקר ספריות כמאמצות: מה הן עושות עם AI, מה עוצר אותן, וכיצד העבודה מתחלקת בין שירותים טכניים, ייעוץ, אוספים, השאלה, הוראה ופיתוח צוות. השני חוקר ספריות כתשתית: המקום שבו סטודנטים והציבור פוגשים חיפוש בכלל, ולכן המקום שבו מעבר מחיפוש לסינתזה מורגש לראשונה.
 
-העמוד נבדל במכוון מ[[librarians]], שעוסק באנשים ובתפקידם המקצועי, ומ[[information-and-media-literacy]], שעוסק במבנה שהם מלמדים. העמוד הזה עוסק במוסד: בשירותיו, במערכותיו, במודל כוח האדם שלו ובחובתו הציבורית.
+העמוד נבדל במכוון מ[[librarians|ספרנים]], שעוסק באנשים ובתפקידם המקצועי, ומ[[information-and-media-literacy|אוריינות מידע ומדיה]], שעוסק במבנה שהם מלמדים. העמוד הזה עוסק במוסד: בשירותיו, במערכותיו, במודל כוח האדם שלו ובחובתו הציבורית.
 
 ## כיצד AI נכנס לפעילות הספרייה
 

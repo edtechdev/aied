@@ -44,7 +44,7 @@ connected_articles: [civic-education-ai-lesson-plans, nkalanga-digital-borders-c
 
 ## クラスタ全体におけるAIの現れ方
 
-- **公民科では、カリキュラムの生産者として。** 53の公民科基準に沿って作成された310件のAI生成指導案の分析では、90%が低次の目標を狙い、94%が多文化的内容を含まなかった（[[civic-education-ai-lesson-plans]]）。問題は事実誤認ではなく既定の教授法にある。モデルは与えられた基準の最も浅い読みを再現した。
+- **公民科では、カリキュラムの生産者として。** 53の公民科基準に沿って作成された310件のAI生成指導案の分析では、90%が低次の目標を狙い、94%が多文化的内容を含まなかった（[[civic-education-ai-lesson-plans|Trust (2025)]]）。問題は事実誤認ではなく既定の教授法にある。モデルは与えられた基準の最も浅い読みを再現した。
 - **公民科では、研究対象として。** [[nkalanga-digital-borders-civic-literacy-2026|Nkalanga (2026)]]は南アフリカのアルゴリズムによる国境統治を市民的リテラシーの問題として読み解き、自動化された国家の決定について市民が理解すべきことから生じる五つの要請を導く。
 - **経営分野では、カリキュラムの問いとして。** [[csaszar-ai-management-education-2026|Csaszar et al. (2026)]]は価値ベース戦略のレンズを通じて、AIが経営教育の目的をどう変えるかを分析し、この技術がどの活動を代替し、どの活動を補完するのかを問う。[[espino-ai-business-education-review-2026|Espino & Espino (2026)]]はその問いに先立つ10年分の研究を整理し、[[drummond-genai-business-schools-framework-2026|Drummond & Dale (2026)]]は学校がどう対応すべきかについて学生の知見に基づく枠組みを構築する。
 - **経営分野では、採点の問題として。** [[mesny-innovative-assessment-grading-management-2026|Mesny (2026)]]はシラバスではなく評価設計を変革の場として扱う。[[automated-scoring-marketing-posts-agreement-2026|学生のマーケティング投稿の自動採点]]は一致度と誤差を直接測定しており、これは本クラスタにおける[[assessment-validity|妥当性]]の問いの変種である。人間の採点者と一致する評点が、必ずしも意図した学習を測る評点とは限らない。
@@ -64,7 +64,7 @@ connected_articles: [civic-education-ai-lesson-plans, nkalanga-digital-borders-c
 
 さらに二つは、心理学の学生が何を知り、どう判断するかを検証している。[[mental-health-literacy-students-llms-2026|Richter and colleagues]]は30のメンタルヘルスに関する記述を150人の心理学学生に、そして4つのLLMに各80回の実行で提示した。[[reed-ai-literacy-ethical-judgment-scenarios-2026|Reed and colleagues]]は6つのヴィネットを用い、531人の学部生でAIリテラシーが応用的な倫理判断を予測するかを検証した。
 
-残りは学生一般に関するものである。[[cognitive-psychology|認知心理学]]、[[developmental-psychology|発達心理学]]、[[motivation|動機づけ]]、[[self-efficacy|自己効力感]]は、学習がどう働くかについてのページであり、心理学の授業がどう教えられるかについてのページではない。シミュレートされたAI支援のエッセイ課題では、フィードバックリテラシーがエッセイ評点の唯一の有意な予測因子だった（β = 0.46, p = 0.017; [[hawkins-feedback-literacy-ai-essay-writing]]）。
+残りは学生一般に関するものである。[[cognitive-psychology|認知心理学]]、[[developmental-psychology|発達心理学]]、[[motivation|動機づけ]]、[[self-efficacy|自己効力感]]は、学習がどう働くかについてのページであり、心理学の授業がどう教えられるかについてのページではない。シミュレートされたAI支援のエッセイ課題では、フィードバックリテラシーがエッセイ評点の唯一の有意な予測因子だった（β = 0.46, p = 0.017; [[hawkins-feedback-literacy-ai-essay-writing|Hawkins (2026)]]）。
 
 [[critical-genai-use-predictors|批判的なGenAI利用]]は、自己報告と客観テストの両方で測定された知識によって、また認識論的志向や知的価値観とともに予測される。心理学は回答者の出身分野でもある。最近の2年間にわたる反復研究で最大の単一専攻は心理学であり、991人中300人を占める。したがってこの分野は、そうした調査の標本を供給しながら、その研究対象にはなっていない。
 

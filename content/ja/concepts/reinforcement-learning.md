@@ -24,7 +24,7 @@ connected_articles: [history-aware-student-simulation, q-learning-lab-rl-teachin
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
-> **強化学習**は、報酬信号を通じて AI チューターやエージェントを訓練します。[[special-r1-rl-special-education]]、[[singh-eduqwen-pedagogical-rl-2026]]、[[pedagogical-safety-rl]]、[[ai-coaching-rl-skill-development]]は、安全性と技能転移（[[intelligent-tutoring]]、[[agentic-ai]]）を含む[[pedagogy|教育学的]]目標に強化学習を沿わせています。
+> **強化学習**は、報酬信号を通じて AI チューターやエージェントを訓練します。[[special-r1-rl-special-education|Lee (2026)]]、[[singh-eduqwen-pedagogical-rl-2026|Singh (2026)]]、[[pedagogical-safety-rl|Olukolaa and Rahimi (2026)]]、[[ai-coaching-rl-skill-development|Wang (2026)]]は、安全性と技能転移（[[intelligent-tutoring|知的個別指導]]、[[agentic-ai|エージェンティックAI]]）を含む[[pedagogy|教育学的]]目標に強化学習を沿わせています。
 
 ## 検討すべき問い
 
@@ -38,25 +38,25 @@ connected_articles: [history-aware-student-simulation, q-learning-lab-rl-teachin
 
 ## AIED における強化学習の仕組み
 
-強化学習（RL）は、望ましい行動に報酬を与えることでエージェントを訓練します。エージェントは試行錯誤を通じて累積報酬を最大化する方策（ポリシー）を学習します。[[ai-education|教育における AI]] では、RL は個別指導エージェントや学習の伴走者を訓練するために用いられ、それらは単一の解答ではなく一連の意思決定（どのようなヒントを与えるか、いつ難易度を上げるか、どのように練習のペースを配分するか）を行わなければなりません。このため RL は、長期的な教育学的意思決定が重要な[[adaptive-learning]]や[[intelligent-tutoring]]によく適合します。
+強化学習（RL）は、望ましい行動に報酬を与えることでエージェントを訓練します。エージェントは試行錯誤を通じて累積報酬を最大化する方策（ポリシー）を学習します。[[ai-education|教育における AI]] では、RL は個別指導エージェントや学習の伴走者を訓練するために用いられ、それらは単一の解答ではなく一連の意思決定（どのようなヒントを与えるか、いつ難易度を上げるか、どのように練習のペースを配分するか）を行わなければなりません。このため RL は、長期的な教育学的意思決定が重要な[[adaptive-learning|適応学習]]や[[intelligent-tutoring|知的個別指導]]によく適合します。
 
 ## ナレッジベースに記録されている応用
 
-- **教育学的に整合した強化学習。** [[singh-eduqwen-pedagogical-rl-2026|EduQwen]]は、答えを与えるのではなく*導く*モデルを訓練するために RL-SFT-RL パイプラインを用い、報酬を教育学的目標に沿わせています。[[special-r1-rl-special-education]]は[[special-education]]のためのチューター設計に RL を適用しています。
+- **教育学的に整合した強化学習。** [[singh-eduqwen-pedagogical-rl-2026|EduQwen]]は、答えを与えるのではなく*導く*モデルを訓練するために RL-SFT-RL パイプラインを用い、報酬を教育学的目標に沿わせています。[[special-r1-rl-special-education|Lee (2026)]]は[[special-education|特別支援教育]]のためのチューター設計に RL を適用しています。
 - **教育学的な指示追従において強化学習が教師ありファインチューニングを上回る。** LearnLM の訓練では、選好に基づく RL が SFT 単独よりも有意に効果的であることがわかりました。選好に基づく判断は、指示ラベル付きの教師ありデータでは部分的にしか扱えない、長い会話にわたる文脈依存の区別を捉えるからです（[[learnlm-improving-gemini-learning|LearnLM Team (2025)]]）。
-- **安全性と技能転移。** [[pedagogical-safety-rl]]は、報酬の最適化が学習者の幸福を犠牲にしないよう、安全性の制約を RL ベースの個別指導に組み込んでいます。[[ai-coaching-rl-skill-development]]は、本物の技能発達と転移を支える RL 駆動のコーチングを示しています。
+- **安全性と技能転移。** [[pedagogical-safety-rl|Olukolaa and Rahimi (2026)]]は、報酬の最適化が学習者の幸福を犠牲にしないよう、安全性の制約を RL ベースの個別指導に組み込んでいます。[[ai-coaching-rl-skill-development|Wang (2026)]]は、本物の技能発達と転移を支える RL 駆動のコーチングを示しています。
 - **報酬が何を見落とすかが、誰が利益を得るかを形作る。** [[adaptive-scaffolding-cognitive-engagement-its|Tithi et al. (2026)]]は、テスト得点と時間効率で報酬を与えた深層 RL チューターが、事後テストで BKT ヒューリスティックと同程度の成績であったこと（A = .58 対 .58、いずれも 65.7 に対し）を発見しました。しかし、建設的な誤答例の修復に割り当てられた練習問題は 4% にすぎず、[[prior-knowledge|既習知識]]の多い学生を有利に扱っていました。
-- **シミュレーションと練習。** [[history-aware-student-simulation]]と[[q-learning-lab-rl-teaching]]は、RL と[[simulating-students|シミュレートされた学習者]]を用いて[[pedagogical-agent|教育学的エージェント]]を訓練・評価し、RL を[[student-modeling]]や[[learning-analytics]]に結びつけています。
+- **シミュレーションと練習。** [[history-aware-student-simulation|Duan et al. (2026)]]と[[q-learning-lab-rl-teaching|Jueng (2026)]]は、RL と[[simulating-students|シミュレートされた学習者]]を用いて[[pedagogical-agent|教育学的エージェント]]を訓練・評価し、RL を[[student-modeling|学習者モデル化と適応的教授]]や[[learning-analytics|ラーニングアナリティクス]]に結びつけています。
 
 - **長期的で安全性を重み付けした強化学習。** [[residencyrl-clinical-rl-training-2026|ResidencyRL (Liévin et al., 2026)]]は、60 ターン全体の臨床遭遇を最適化します。これは並行する[[conversational-ai|対話システム]]の 12 ターン以下の地平をはるかに超えるものです。敵対的なシミュレート患者に対する訓練で、安全性に整合した報酬を用いた場合、診断精度が 7.0% 向上し、見落とされたレッドフラッグの割合は約 3 分の 1 に減りました。
 
 ## 分野全体のエビデンス
 
-[[meta-analysis-systematic-review|PRISMA]] 基準の[[riedmann-reinforcement-learning-education-review-2026|教育における強化学習の系統的レビュー（Riedmann, Schaper & Lugrin, 2025）]]は、89 件の研究（2000–2024）を統合し、STEM（特に[[math-education]]）に集中した[[adaptive-learning]]と[[intelligent-tutoring|個別指導]]の応用が 2016 年以降に急増したことを見出しました。レビューは、モデルフリー RL が支配的であったこと（n = 72。Q 学習が最も一般的なアルゴリズム）を報告しています。それでも、古典的な RL の方が深層 RL よりも一貫して効果的でした（有意な優位性を示した論文が 61% 対 36%）。適応は、内容スケジューリング（n = 53）と指導関連（n = 36）のメカニズムに分かれ、指導において RL がベースラインを上回ることがより多いことが示されました。また、学習の伸び——特に正規化された学習の伸び——が最も効果的な報酬源でした。このレビューはまた、過半数の研究（n = 54）が統計的検定を省略しており、この分野の成長がその方法論的厳密さを上回っていると警告しています。
+[[meta-analysis-systematic-review|PRISMA]] 基準の[[riedmann-reinforcement-learning-education-review-2026|教育における強化学習の系統的レビュー（Riedmann, Schaper & Lugrin, 2025）]]は、89 件の研究（2000–2024）を統合し、STEM（特に[[math-education|数学教育]]）に集中した[[adaptive-learning|適応学習]]と[[intelligent-tutoring|個別指導]]の応用が 2016 年以降に急増したことを見出しました。レビューは、モデルフリー RL が支配的であったこと（n = 72。Q 学習が最も一般的なアルゴリズム）を報告しています。それでも、古典的な RL の方が深層 RL よりも一貫して効果的でした（有意な優位性を示した論文が 61% 対 36%）。適応は、内容スケジューリング（n = 53）と指導関連（n = 36）のメカニズムに分かれ、指導において RL がベースラインを上回ることがより多いことが示されました。また、学習の伸び——特に正規化された学習の伸び——が最も効果的な報酬源でした。このレビューはまた、過半数の研究（n = 54）が統計的検定を省略しており、この分野の成長がその方法論的厳密さを上回っていると警告しています。
 
 ## ナレッジベースとのつながり
 
-RL は、エージェントが単一の正しい応答ではなく長期的な学習を最適化しなければならない、現代の[[agentic-ai]]や[[intelligent-tutoring]]設計の多くを支えています。RL は[[llm-training-and-fine-tuning]]（訓練手法としての RL）、[[scaffolding]]（生産的な苦闘を保つ報酬設計）、[[self-regulated-learning]]（学習者が自身の方略を調整するのを助けるエージェント）と結びついています。報酬の設計が教育的価値を符号化するため、AIED における RL 研究は[[pedagogical-safety]]と、[[equity-in-ai-education|公平な]]チューター行動の公平性上の検討と緊密に結びついています。
+RL は、エージェントが単一の正しい応答ではなく長期的な学習を最適化しなければならない、現代の[[agentic-ai|エージェンティックAI]]や[[intelligent-tutoring|知的個別指導]]設計の多くを支えています。RL は[[llm-training-and-fine-tuning|lLMの訓練とファインチューニング]]（訓練手法としての RL）、[[scaffolding|足場かけ]]（生産的な苦闘を保つ報酬設計）、[[self-regulated-learning|自己調整学習]]（学習者が自身の方略を調整するのを助けるエージェント）と結びついています。報酬の設計が教育的価値を符号化するため、AIED における RL 研究は[[pedagogical-safety|教授法的安全性と心理的安全性]]と、[[equity-in-ai-education|公平な]]チューター行動の公平性上の検討と緊密に結びついています。
 
 ## よくある誤解
 

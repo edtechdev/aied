@@ -62,7 +62,7 @@ AIED 中的可持续性横跨三种相互重叠的框定：**可持续教育**�
 
 - **培养可持续性意识的 AI 整合课程。** [[liu-ai-sustainable-engineering-education-2026|Liu 等（2026）]]提出 AI-SEE 框架（智能驱动、绿色赋能、责任引领、实践融合），把 AI 整合进 [[curriculum-design|课程]]，作为认知 [[scaffolding|支架]]与系统性可持续性分析的资源。在一个 144 名工科学生的案例中，它增强了可持续性意识，并在个人、学术、职业与社会层面产生了行为上的 [[student-engagement|参与]]，还带来了课堂之外的社会扩散。
 - **AI 与绿色及可持续教育。** [[talebzadeh-ai-green-education-2026|Talebzadeh（2026）]]发现，在可持续发展教学法约束下，AI 辅助的 [[learning-design|教学设计]]改善了教师工作流与 [[pedagogy|教学法]]设计。[[riandi-teacher-ai-green-energy-education-2026|Riandi 等（2026）]]发现，教师对 AI 在科学/绿色能源中的实际使用，以及他们参与开发与 ESD 对齐的材料——比抽象的 AI 知识或态度更能预测他们把 AI 整合进 [[k-12|绿色能源教育]]的能力。
-- **可持续性作为以价值为基础的事业。** [[alsuhaymi-sustainable-education-ai-digitalization-2026|Alsuhami 与 Atallah（2026）]]论证，AI 对可持续教育的贡献是有条件的、由治理中介的：只有当采纳服从于明确的教育价值与以人为本的目的，而非服从于技术化与商品化时，它才支持可持续性。这把可持续性与 [[ethics]] 及 [[critical-pedagogy]] 联系起来。
+- **可持续性作为以价值为基础的事业。** [[alsuhaymi-sustainable-education-ai-digitalization-2026|Alsuhami 与 Atallah（2026）]]论证，AI 对可持续教育的贡献是有条件的、由治理中介的：只有当采纳服从于明确的教育价值与以人为本的目的，而非服从于技术化与商品化时，它才支持可持续性。这把可持续性与 [[ethics|伦理]] 及 [[critical-pedagogy|批判教育学]] 联系起来。
 
 ## 使 AI 本身可持续
 
@@ -70,17 +70,17 @@ AIED 中的可持续性横跨三种相互重叠的框定：**可持续教育**�
 
 - **大型模型的环境影响。** [[llm-environmental-impact-student-usage-2026|对 LLM 使用的研究]]记录了大型语言模型的碳足迹与水足迹；考虑到大学生中的高采纳率，这一影响相当可观。这是可持续 AI 的直接环境维度。
 - **高能效与本地部署。** [[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen 等（2026）]]证明，AI 知识库助手可以在消费级硬件上配合 [[open-education|开放教育资源]]运行，降低教育中 AI 的环境与成本足迹——一个具体的可持续 AI 设计模式。
-- **伦理与治理框架。** 可持续 AI 不只是环境问题：它还需要 [[governance]] 与 [[ethics]] 框架来确保透明、问责、[[human-in-the-loop-ai|人类监督]]与 [[equity-in-ai-education|公平]]的获取——正如 [[daniel-ai-sustainability-scoping-review-2026|Daniel 等（2026）]]指出的，这恰恰是当前大学应用中常常缺失的。
+- **伦理与治理框架。** 可持续 AI 不只是环境问题：它还需要 [[governance|AI 治理]] 与 [[ethics|伦理]] 框架来确保透明、问责、[[human-in-the-loop-ai|人类监督]]与 [[equity-in-ai-education|公平]]的获取——正如 [[daniel-ai-sustainability-scoping-review-2026|Daniel 等（2026）]]指出的，这恰恰是当前大学应用中常常缺失的。
 
 ## 可持续学习作为教学目标
 
-一条相关的脉络把可持续性不只框定为环境或机构关切，而是框定为学习本身的一种属性。关于这一重构服务于特定利益的更广泛论证，汇集在[[critiques-of-ai-in-education|AI 教育批判]]之下。[[zhu-e3-hot-embodied-intelligence-sustainable-learning|Zhu 等（2026）]]论证，AI 辅助学习有认知外包、脱离真实情境的风险，并提出（E3-HOT）框架以实现**可持续学习**——能够持续、能够迁移、始终与真实问题相连的学习，而不是被 [[cognitive-offloading]] 短路的学习。这把可持续性与 [[agency]] 和 [[critical-thinking]] 联系起来。
+一条相关的脉络把可持续性不只框定为环境或机构关切，而是框定为学习本身的一种属性。关于这一重构服务于特定利益的更广泛论证，汇集在[[critiques-of-ai-in-education|AI 教育批判]]之下。[[zhu-e3-hot-embodied-intelligence-sustainable-learning|Zhu 等（2026）]]论证，AI 辅助学习有认知外包、脱离真实情境的风险，并提出（E3-HOT）框架以实现**可持续学习**——能够持续、能够迁移、始终与真实问题相连的学习，而不是被 [[cognitive-offloading|认知外包]] 短路的学习。这把可持续性与 [[agency|学习者自主性]] 和 [[critical-thinking|批判性思维]] 联系起来。
 
 - **一种把守的框架。**[[komodromos-generative-ai-pedagogical-sustainability-2026|Komodromos（2026）]]把教学可持续性定义为由经济、社会、环境与制度条件所产生的持久学习价值，且这些条件可以维持；然后让这种价值成为一道不可补偿的关卡，而不是五根支柱之一。
 
 ## 与其他概念的关联
 
-可持续性与教育中的 AI 位于 [[ethics]]、[[governance]]、[[ai-education]] 以及环境/能源科学的交叉点上。它借助 [[teacher-education]] 与 [[teacher-role]] 进行能力建设，借助 [[learning-design]] 进行教学，并通过"可持续学习"这一透镜，连接到知识库对 [[cognitive-offloading]] 和 [[critical-thinking]] 的处理。由于两条路径都是横向的，可持续性是一条基础主题，贯穿 [[higher-ed|高等教育]]、K-12 和职业情境。
+可持续性与教育中的 AI 位于 [[ethics|伦理]]、[[governance|AI 治理]]、[[ai-education|AI 教育]] 以及环境/能源科学的交叉点上。它借助 [[teacher-education|教师教育]] 与 [[teacher-role|教师角色]] 进行能力建设，借助 [[learning-design|学习设计]] 进行教学，并通过"可持续学习"这一透镜，连接到知识库对 [[cognitive-offloading|认知外包]] 和 [[critical-thinking|批判性思维]] 的处理。由于两条路径都是横向的，可持续性是一条基础主题，贯穿 [[higher-ed|高等教育]]、K-12 和职业情境。
 
 ## 常见误解
 

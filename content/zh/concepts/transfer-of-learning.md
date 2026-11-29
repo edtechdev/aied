@@ -36,11 +36,11 @@ connected_articles: [yan-agentivism-learning-theory-ai-2026, layer-sensitive-cog
 - 一个常见直觉是"练习就是练习"——在有帮助下做任务，与独立做它，建立的是同一种技能。这种直觉在哪里可能误导人，尤其是当那份帮助是一个替你完成推理、而非引导你完成推理的 AI？
 - 本页区分一项技术的"效应伴随（effects with）"与"效应属于（effects of）"——在使用工具时表现更好，与在没有它时变得更有能力。如果你是教师、设计者或学生，哪个才是你真正的目标，而你会如何知道自己达到了它？
 - 证据表明，你委派多少认知工作是有影响的：卸载表层任务（如语法）对迁移的伤害，小于卸载深层推理与结构。想想你上次在作业上用 AI 的情形。你委派了哪一"层"，你的选择对你最终能保留什么预示了什么？
-- 本页提出若干可能支持正向迁移的条件——[[pedagogy|教学]] [[guardrails]]、渐隐支持、对准学习者的就绪度。如果你在设计（或是用户）一个 AI 学习工具，你会坚持什么，好让使用期间的增益变成没有它时的持久能力？
+- 本页提出若干可能支持正向迁移的条件——[[pedagogy|教学]] [[guardrails|护栏]]、渐隐支持、对准学习者的就绪度。如果你在设计（或是用户）一个 AI 学习工具，你会坚持什么，好让使用期间的增益变成没有它时的持久能力？
 
 ## 引言
 
-学习迁移是教育 [[research-methods-aied|研究]]中的一项基础关切，而 AI 工具使它变得紧迫。跨"教育中的 AI"研究记录的定义性经验模式是一个**迁移悖论**：使用 AI 的学生通常在 AI 可用的任务上表现出即时、可测的增益，但当 AI 被移除、学生必须独立展示理解时，这些增益常常无法持久——甚至反转。这一模式牵连到 [[cognitive-offloading|过度依赖]]、认知负荷理论与 [[metacognition]] 作为起作用的机制，并直接连接到关于 [[intelligent-tutoring|AI 辅导]]设计的争论。
+学习迁移是教育 [[research-methods-aied|研究]]中的一项基础关切，而 AI 工具使它变得紧迫。跨"教育中的 AI"研究记录的定义性经验模式是一个**迁移悖论**：使用 AI 的学生通常在 AI 可用的任务上表现出即时、可测的增益，但当 AI 被移除、学生必须独立展示理解时，这些增益常常无法持久——甚至反转。这一模式牵连到 [[cognitive-offloading|过度依赖]]、认知负荷理论与 [[metacognition|元认知]] 作为起作用的机制，并直接连接到关于 [[intelligent-tutoring|AI 辅导]]设计的争论。
 
 就绪不等于迁移：AI 辅助的口语练习与更低的口语[[anxiety-and-stress|焦虑]]、更高的与人交流意愿相关，然而两项研究都没有观察人的口语，使"从 AI 排练到人际交流能力"这条路径成为一个未经检验的教学提案（[[ai-speaking-practice-communicative-readiness-2026|Wang & Li（2026）]]）。
 
@@ -57,7 +57,7 @@ connected_articles: [yan-agentivism-learning-theory-ai-2026, layer-sensitive-cog
 | 研究 | 情境 | 即时效应 | 迁移效应 | 机制 |
 |---|---|---|---|---|
 | Bastani et al.（2025） | 高中数学 | 练习成绩更高 | 闭卷期末**差约 17%** | 通用聊天机器人做了工作 |
-| Chen et al.（2025） | 编程作业 | 作业分数更高 | 无辅助考试上**无改善** | [[llm]]-导师替学生解了题 |
+| Chen et al.（2025） | 编程作业 | 作业分数更高 | 无辅助考试上**无改善** | [[llm|大语言模型（LLM）]]-导师替学生解了题 |
 | Lehmann et al.（2025） | 编程 | 覆盖更多主题 | **损害理解**；差距扩大 | 面向低先验学习者的通用 AI |
 | Stadler et al.（2024） | 学术研究 | 任务完成更快 | 相对搜索**推理质量更低** | 认知 [[student-engagement|参与]]减少 |
 | Kosmyna et al.（2025） | 论文写作 | 论文质量更高 | **83% 无法回忆**自己的引语 | 作者身份被外包 |
@@ -66,11 +66,11 @@ connected_articles: [yan-agentivism-learning-theory-ai-2026, layer-sensitive-cog
 
 ### 破坏迁移的机制
 
-**元认知位移。** AI 完成推理，减少了学生监控自己理解、选择策略的机会。使用 AI 的学生在被追问时更无法解释自己的答案。这连接到 [[metacognition]] 关于自我监控的研究，以及 [[vibe-compiler-metacognition-genai-agency-2026|结构化课程提升元认知能力、而原始 LLM 助手不提升的证据]]。
+**元认知位移。** AI 完成推理，减少了学生监控自己理解、选择策略的机会。使用 AI 的学生在被追问时更无法解释自己的答案。这连接到 [[metacognition|元认知]] 关于自我监控的研究，以及 [[vibe-compiler-metacognition-genai-agency-2026|结构化课程提升元认知能力、而原始 LLM 助手不提升的证据]]。
 
 **相关负荷抑制。** 通用 AI 减少的不只是外在（分心的）认知负荷，也减少*相关*负荷——那种编码持久知识的生产性心理努力。更容易的练习感觉更好，但存下的痕迹更弱。参见认知负荷理论，以及 [[stanford-evidence-base-ai-k12-2026|辅导专用 AI 与通用 AI]]之别。
 
-**过度依赖/专长反转。** 拿到答案的新手不会建立图式。通用 AI 给答案；有效辅导给结构化引导。当新手被给予专家级捷径时，学习被打断——这是反过来的 [[desirable-difficulties]] 原则。
+**过度依赖/专长反转。** 拿到答案的新手不会建立图式。通用 AI 给答案；有效辅导给结构化引导。当新手被给予专家级捷径时，学习被打断——这是反过来的 [[desirable-difficulties|可取的困难]] 原则。
 
 **工具依赖的表现。**学生可能为 AI 工具的具体可供性做优化（[[prompt-engineering|提示工程]]、依赖生成的代码结构），而非建立领域泛化——这是一种 [[cognitive-offloading-speedup-illusion|认知卸载]]，感觉有成效却挤走了持久学习。
 
@@ -92,20 +92,20 @@ connected_articles: [yan-agentivism-learning-theory-ai-2026, layer-sensitive-cog
 - **迁移作为区分学习与辅助的判据。** [[yan-agentivism-learning-theory-ai-2026|Yan 与 Gašević（2026）]]把他们关于人–AI 学习的理论建立在"支持减少下的迁移"上：只有在支持撤除后能力仍然持续，辅助表现才算学习，这使迁移成为检验，而非若干结果之一。他们的命题是有方向的：在 AI 支持的工作中要求来源核查或论证，应改善延迟表现，而反复的低摩擦委派、不重建，应削弱学习者对自己能力的校准。
 - **指导与工作并置。** 与上表的负面迁移模式相对，一项 36 人的比较发现，由一台桌面机器人辅助的学习者在帮助撤除后把分数保持在 7.0/10，而 ChatGPT 辅助的学习者跌到 4.4/10，短期迁移分数高 60%（[[aifred-desk-robotic-ai-guidance-2026|Orlando et al.（2026）]]）。该结果是任务后约 35 分钟测得的短期迁移，无延迟保持测试，在一所校园的 36 名参与者中。
 
-这与 [[intelligent-tutoring|AI 辅导]]研究一致——带教学护栏的辅导专用工具优于通用 [[conversational-ai|聊天机器人]]——也与 [[scaffolding]] 关于随能力增长渐隐支持的原则一致。
+这与 [[intelligent-tutoring|AI 辅导]]研究一致——带教学护栏的辅导专用工具优于通用 [[conversational-ai|聊天机器人]]——也与 [[scaffolding|脚手架]] 关于随能力增长渐隐支持的原则一致。
 
 ### 未解问题
 
 1. **时间尺度：** 迁移会随数周/数月的使用改善，还是依赖会加深？
 2. **领域差异：** 在结构良好的领域（数学）中迁移是否优于结构不良的领域（写作）？
-3. **个体差异：** 高 [[prior-knowledge]] 学生是否比新手损失更少的迁移？
+3. **个体差异：** 高 [[prior-knowledge|先备知识]] 学生是否比新手损失更少的迁移？
 4. **技能补救：** 明确的"无 AI"练习时段能否反转工具依赖？
 
 时间尺度问题如今有了一种形式化。[[cognitive-washout-ai-skill-decay-2026|Yajee（2026）]]把撤回之后的这段时间命名为认知冲刷（cognitive washout），并给出四种候选结局：弹性回弹、部分平台期、潜在脚手架与过度恢复。该文论证，决定严重程度的是可逆性，并提出一个可预注册的三臂、二十周方案来测量它。上述研究测试的是协助结束后数小时内的迁移，因此之后的数周才是本页第一个开放问题中真正仍未被测量的部分。
 
 ### 与相关概念的关联
 
-学习迁移与 [[metacognition]]（对理解的自我监控）、认知负荷理论（相关负荷 vs. 外在负荷）、[[desirable-difficulties]]（有效挣扎）、[[scaffolding]]（渐隐支持）、[[cognitive-offloading|过度依赖]]（工具依赖）以及 [[sociocultural-learning]]（通用 AI 通过替学生完成工作而运作在 ZPD 之外）相连。它是辅助表现与真实学习之间的桥梁——[[stanford-evidence-base-ai-k12-2026]] 与 [[intelligent-tutoring|AI 辅导]]有效性的核心问题之别。
+学习迁移与 [[metacognition|元认知]]（对理解的自我监控）、认知负荷理论（相关负荷 vs. 外在负荷）、[[desirable-difficulties|可取的困难]]（有效挣扎）、[[scaffolding|脚手架]]（渐隐支持）、[[cognitive-offloading|过度依赖]]（工具依赖）以及 [[sociocultural-learning|社会文化学习]]（通用 AI 通过替学生完成工作而运作在 ZPD 之外）相连。它是辅助表现与真实学习之间的桥梁——[[stanford-evidence-base-ai-k12-2026|Walker (2026)]] 与 [[intelligent-tutoring|AI 辅导]]有效性的核心问题之别。
 
 ## 常见误解
 

@@ -55,9 +55,9 @@ connected_articles: [genai-over-reliance-learning-2026, t2i-competence-paradox-2
 
 ## 混合方法在研究中的体现
 
-- **解释机制。**[[same-ai-different-pathways]]结合脉络以拆解 AI 中介学习在学科–机构情境中的机制，那里单看定量差异是不透明的。
+- **解释机制。**[[same-ai-different-pathways|Shen (2026)]]结合脉络以拆解 AI 中介学习在学科–机构情境中的机制，那里单看定量差异是不透明的。
 
-- **以经验补充结果数据。**[[hazra-safetutors-pedagogical-safety-2026|AI 导学安全]]把定量伤害指标与关于[[pedagogy|教学]]伤害的定性叙述配对；[[t2i-competence-paradox-2026]]把定量调查结果与关于身份协商的定性叙述配对。
+- **以经验补充结果数据。**[[hazra-safetutors-pedagogical-safety-2026|AI 导学安全]]把定量伤害指标与关于[[pedagogy|教学]]伤害的定性叙述配对；[[t2i-competence-paradox-2026|Liu (2026)]]把定量调查结果与关于身份协商的定性叙述配对。
 
 - **整合而不合并。****[[wang-reflective-ai-use-engagement-programming-2026|Wang 与 Zhao（2026）]]**协调一份调查（N = 131）、对 66 篇批判性参与文本的人工编码，以及来自不同样本、从不合并的编程日志（N = 1,423），把无 AI 痕迹分支赋予一个边界检验角色而非确证角色 —— 每条脉络被赋予一个独特的推断任务，而非并排报告。
 

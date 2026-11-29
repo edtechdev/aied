@@ -34,7 +34,7 @@ connected_faqs: [ai-bias-fairness-education]
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
 
-> **Kupunguza upendeleo katika elimu ya AI** — kutambua, kupima, na kupunguza tabia isiyo ya haki, iliyowekwa na mtindo wa utambulisho katika [[intelligent-tutoring|makufunzi wa AI]], watiaji alama, wapendekezi, na mifumo ya kielimu. Upendeleo unaweza kuingia katika hatua yoyote ya mfumo wa AI — data ya mafunzo, tabia ya mfano, ilani, utiaji alama, na utekelezaji — na kuonekana kama matibabu tofauti ya wanafunzi kulingana na lugha, jinsia, rangi, utamaduni, au sifa zingine za utambulisho. Kupunguza kunahusisha upangaji wa data, algoriti za kupunguza upendeleo, [[prompt-engineering|ubuni wa ilani]], mbinu za haki za utiaji alama, [[explainable-ai|uwazi]], na tathmini. Ni mwenzake wa kiufundi wa [[equity-in-ai-education]] na wasiwasi kuu wa [[ethics|maadili]] katika elimu ya AI.
+> **Kupunguza upendeleo katika elimu ya AI** — kutambua, kupima, na kupunguza tabia isiyo ya haki, iliyowekwa na mtindo wa utambulisho katika [[intelligent-tutoring|makufunzi wa AI]], watiaji alama, wapendekezi, na mifumo ya kielimu. Upendeleo unaweza kuingia katika hatua yoyote ya mfumo wa AI — data ya mafunzo, tabia ya mfano, ilani, utiaji alama, na utekelezaji — na kuonekana kama matibabu tofauti ya wanafunzi kulingana na lugha, jinsia, rangi, utamaduni, au sifa zingine za utambulisho. Kupunguza kunahusisha upangaji wa data, algoriti za kupunguza upendeleo, [[prompt-engineering|ubuni wa ilani]], mbinu za haki za utiaji alama, [[explainable-ai|uwazi]], na tathmini. Ni mwenzake wa kiufundi wa [[equity-in-ai-education|usawa]] na wasiwasi kuu wa [[ethics|maadili]] katika elimu ya AI.
 
 ## Maswali ya Kutafakari
 
@@ -47,7 +47,7 @@ connected_faqs: [ai-bias-fairness-education]
 
 ## Utangulizi
 
-Kupunguza upendeleo ni muhimu kwa sababu [[ai-education|AI katika elimu]] si ya neutral: mifumo iliyofunzwa kwa data ya lugha na utamaduni inayotawala inaweza kuwahatarisha wanafunzi waliotengwa kwa njia ya mfumo, kuanzia utiaji alama unaotegemea AI unaoadhibu waandishi wasio wa asili hadi [[llm|makufunzi wa LLM]] wanaojibu kwa njia tofauti kwa vikundi tofauti. Upendeleo ni wasiwali unaopita nyanja nyingi unaoonekana katika [[automated-assessment|Kupanga Alama kwa Kiotomatiki]], [[automated-essay-scoring]], [[knowledge-tracing]], mifumo ya mapendekezo, na [[conversational-ai|makufunzi wa mazungumzo wa AI]].
+Kupunguza upendeleo ni muhimu kwa sababu [[ai-education|AI katika elimu]] si ya neutral: mifumo iliyofunzwa kwa data ya lugha na utamaduni inayotawala inaweza kuwahatarisha wanafunzi waliotengwa kwa njia ya mfumo, kuanzia utiaji alama unaotegemea AI unaoadhibu waandishi wasio wa asili hadi [[llm|makufunzi wa LLM]] wanaojibu kwa njia tofauti kwa vikundi tofauti. Upendeleo ni wasiwali unaopita nyanja nyingi unaoonekana katika [[automated-assessment|Kupanga Alama kwa Kiotomatiki]], [[automated-essay-scoring|kupima insha kwa kiotomatiki]], [[knowledge-tracing|ufuatiliaji wa maarifa]], mifumo ya mapendekezo, na [[conversational-ai|makufunzi wa mazungumzo wa AI]].
 
 [[solyst-youth-systematic-evaluation-genai-2026|Solyst na wenzake (2026)]] wanaonyesha kuwa kupunguza upendeleo kunaweza kufundishwa badala ya kuundwa tu: vijana waliohimizwa kuchunguza matokeo ya modeli ya maandishi-hadi-picha walizalisha tathmini za utaratibu za uwakilishi, na maombi yao ya picha za watu yalielekea weupe kabla ya uingiliaji.
 
@@ -107,7 +107,7 @@ Kupunguza upendeleo si rekebisho moja bali mchakato unaoendelea unaopita mfumo:
 
 ## Uhusiano na dhana zinazohusiana
 
-Kupunguza upendeleo ni mbinu ya kiufundi ambayo [[equity-in-ai-education|Usawa]] unatekelezwa kupitia hiyo, na mahitaji kuu ya [[ethics|maadili]] na ubini wa AI unaowajibika. Unaungana na [[ai-ed-evaluation]] (upendeleo kama kigezo cha tathmini), [[educational-measurement]] na [[assessment-validity]] (haki katika utiaji alama), na [[privacy|faragha]] (kama wasiwali unaohusiana wa AI unaowajibika). Pia unaungana na [[cognitive-offloading|Kutegemea Kupita Kiasi]] (kwa kuwa mifumo yenye upendeleo ni yenye madhara hasa inapotumika kupita kiasi) na [[ai-literacy]] (kusaidia watumiaji kutambua na kuhoji AI yenye upendeleo).
+Kupunguza upendeleo ni mbinu ya kiufundi ambayo [[equity-in-ai-education|Usawa]] unatekelezwa kupitia hiyo, na mahitaji kuu ya [[ethics|maadili]] na ubini wa AI unaowajibika. Unaungana na [[ai-ed-evaluation|tathmini ya aIEd]] (upendeleo kama kigezo cha tathmini), [[educational-measurement|upimaji wa kielimu]] na [[assessment-validity|uhalali wa tathmini]] (haki katika utiaji alama), na [[privacy|faragha]] (kama wasiwali unaohusiana wa AI unaowajibika). Pia unaungana na [[cognitive-offloading|Kutegemea Kupita Kiasi]] (kwa kuwa mifumo yenye upendeleo ni yenye madhara hasa inapotumika kupita kiasi) na [[ai-literacy|ujuzi wa AI]] (kusaidia watumiaji kutambua na kuhoji AI yenye upendeleo).
 
 ## Athari kwa AI katika elimu
 
@@ -117,7 +117,7 @@ Kupunguza upendeleo ni mbinu ya kiufundi ambayo [[equity-in-ai-education|Usawa]]
 - **Fanya mifumo kuwa ya uwazi:** uwazi katika maamuzi ya AI ni muhimu kwa kugundua na kurekebisha upendeleo.
 - **Unganisha mbinu za kiufundi na za binadamu:** unganisha algoriti za kupunguza upendeleo na usimamizi wa binadamu-ndani-ya-mzunguko, hasa kwa hali za matokeo makubwa au za uaminifu wa chini.
 
-Kila kitu katika ukurasa huu kinahusu upendeleo ndani ya mfumo. [[automation-bias]] inahusu upendeleo kwa mtu anayesoma pato lake — kukubali pendekezo ambalo mwanadamu angehoji kama angefikia peke yake — na inaendelea hata pale mfano ni sahihi.
+Kila kitu katika ukurasa huu kinahusu upendeleo ndani ya mfumo. [[automation-bias|Upendeleo wa kiotomatiki]] inahusu upendeleo kwa mtu anayesoma pato lake — kukubali pendekezo ambalo mwanadamu angehoji kama angefikia peke yake — na inaendelea hata pale mfano ni sahihi.
 
 ## Dhana Potofu za Kawaida
 

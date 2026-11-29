@@ -76,7 +76,7 @@ Drugi naglašavaju građanski slučaj: da prevladavajući obrazac upotrebe žrtv
 
 Zajednički je potez tretirati usvajanje kao političku i filozofsku odluku, a ne tehničku. Zajednički je zahtjev da obrazovanje postavi vlastitu agendu. Razilaze se po tome što bi trebalo zamijeniti sadašnje uređenje: enaktivni pristupi žele vratiti utjelovljeno sudjelovanje, pristupi kritičke pedagogije žele učiniti moć vidljivom, infrastrukturni pristupi žele učiniti odabir osporivim, a pristupi održivosti žele staviti trajnu vrijednost učenja ispred učinkovitosti ([[komodromos-generative-ai-pedagogical-sustainability-2026|Komodromos (2026.)]]).
 
-Ti se argumenti također nalaze u tenziji s vlastitom samokritikom područja. Metodološki problemi dokumentirani na stranici [[limitations-in-aied-research]] — napuhane veličine metaanalitičkih učinaka, nekoherencija konstrukta, brzina kojom nalazi stare — tiču se kvalitete dokaza. Ovi se argumenti tiču svrhe kojoj dokaz služi. Rigorozna studija pogrešnog pitanja ne odgovara na njih.
+Ti se argumenti također nalaze u tenziji s vlastitom samokritikom područja. Metodološki problemi dokumentirani na stranici [[limitations-in-aied-research|ograničenja u istraživanjima umjetne inteligencije u obrazovanju]] — napuhane veličine metaanalitičkih učinaka, nekoherencija konstrukta, brzina kojom nalazi stare — tiču se kvalitete dokaza. Ovi se argumenti tiču svrhe kojoj dokaz služi. Rigorozna studija pogrešnog pitanja ne odgovara na njih.
 
 ## Implikacije za praksu
 

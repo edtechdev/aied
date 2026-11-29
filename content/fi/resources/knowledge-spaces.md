@@ -46,4 +46,4 @@ Repositorio on MIT-lisensoitu ja vapaasti kloonattavissa, mutta se ei ole itsen�
 
 ## Liittyvät käsitteet
 
-[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design]], [[intelligent-tutoring]]
+[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design|opetussuunnitelman suunnittelu]], [[intelligent-tutoring]]

@@ -25,12 +25,12 @@ ai_assist:
     date: "2026-11-24"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, scaffolding, intelligent-tutoring, learning-analytics, stem-education, student-modeling, student-experience, agentic-ai, metacognition, knowledge-tracing, adaptive-learning, generative-ai, cognitive-offloading, self-regulated-learning, formative-assessment, ai-literacy, agency, critical-thinking, pedagogy, productive-failure]
-connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-standardized-patient-scaffolding-medical-2026, hashmi-socratic-physics-chatbot-2025, ai-agents-constructive-conflict-design-education-2026, syal-multimodal-dialogue-stem-2026, retrieval-augmented-tutoring-algorithm-kite, genai-performance-vs-learning, embodied-inquiry-ai-facilitator-physics-2026, prober-ai-inquiry-writing, generative-ai-guardrails-harm-learning, stanford-evidence-base-ai-k12-2026, puech-pedagogical-steering-llm-productive-failure-2025, wang-safety-gap-productive-struggle-2026, rhaimi-productivemath-2025, lukesova-clue-before-correction-2026, socratic-nuclear-ai-learning, lftutor-logical-fallacy-education-2026, guardrails-ai-teaching-assistants-programming-2026, genai-socratic-tutor-biology-argumentation-2026, etq-ai-conversational-teacher-training-2026, socratic-probing-agent-physics-cave-detection-2026, jackson-ai-chatbots-learning-assistants-cs-2026]
+connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-standardized-patient-scaffolding-medical-2026, hashmi-socratic-physics-chatbot-2025, ai-agents-constructive-conflict-design-education-2026, syal-multimodal-dialogue-stem-2026, retrieval-augmented-tutoring-algorithm-kite, genai-performance-vs-learning, embodied-inquiry-ai-facilitator-physics-2026, prober-ai-inquiry-writing, generative-ai-guardrails-harm-learning, stanford-evidence-base-ai-k12-2026, puech-pedagogical-steering-llm-productive-failure-2025, wang-safety-gap-productive-struggle-2026, rhaimi-productivemath-2025, lukesova-clue-before-correction-2026, socratic-nuclear-ai-learning, lftutor-logical-fallacy-education-2026, guardrails-ai-teaching-assistants-programming-2026, genai-socratic-tutor-biology-argumentation-2026, etq-ai-conversational-teacher-training-2026, socratic-probing-agent-physics-cave-detection-2026, jackson-ai-chatbots-learning-assistants-cs-2026, mikaelyan-socratic-challenger-2026]
 ---
 
 *انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔*
 
-> **سوکریٹک طریقہ** — [[pedagogy|پیداگوجیکل]] نقطہ نظر جو براہِ راست تدریس کے بجائے رہنمائی والے سوال اور مکالمے پر قائم ہے، اور اب پیداوری AI ٹیوٹرنگ نظاموں کے لیے موافق بنایا جا رہا ہے۔ [[ai-education|تعلیم میں AI]] میں سوکریٹک طریقہ ان LLMs کے ذریعے عملی شکل پاتا ہے جو کھوجی سوال پوچھتے ہیں، استدلال کو سکافولڈ کرتے ہیں اور براہِ راست جواب روک لیتے ہیں — مقصد جواب ڈھونڈنے کے بجائے گہری سمجھ اور [[desirable-difficulties|پیداواری جدوجہد]] کو فروغ دینا ہے۔([[hashmi-socratic-physics-chatbot-2025]])([[favero-critical-ai-tutors-empower-enslave-2025]])
+> **سوکریٹک طریقہ** — [[pedagogy|پیداگوجیکل]] نقطہ نظر جو براہِ راست تدریس کے بجائے رہنمائی والے سوال اور مکالمے پر قائم ہے، اور اب پیداوری AI ٹیوٹرنگ نظاموں کے لیے موافق بنایا جا رہا ہے۔ [[ai-education|تعلیم میں AI]] میں سوکریٹک طریقہ ان LLMs کے ذریعے عملی شکل پاتا ہے جو کھوجی سوال پوچھتے ہیں، استدلال کو سکافولڈ کرتے ہیں اور براہِ راست جواب روک لیتے ہیں — مقصد جواب ڈھونڈنے کے بجائے گہری سمجھ اور [[desirable-difficulties|پیداواری جدوجہد]] کو فروغ دینا ہے۔([[hashmi-socratic-physics-chatbot-2025|Hashmi, 2025]])([[favero-critical-ai-tutors-empower-enslave-2025|Favero, 2025]])
 
 ## غور کرنے کے لیے سوالات
 
@@ -42,7 +42,7 @@ connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-s
 
 ## تعارف
 
-سوکریٹک طریقہ قدیم ترین پیداگوجیکل تکنیکوں میں سے ایک ہے — جس کا آغاز قدیم ایتھنز میں سقراط سے ہوتا ہے — اور اسے [[generative-ai|پیداواری AI]] کے دور میں نئی اہمیت مل گئی ہے۔ AI تعلیم کی [[research-methods-aied|تحقیق]] میں سوکریٹک طریقہ سے مراد وہ AI نظام ہیں جو سیکھنے والوں کو رہنمائی والے مکالمے میں شامل کرتے ہیں، اور ایسے سوال پوچھتے ہیں جو طلبہ کو جواب تک خود پہنچنے کی طرف لے جائیں، براہِ راست جواب دے دینے کے بجائے۔ جواب دینے کے بجائے منظم سوال پوچھنا گہری سیکھائی کے لیے سب سے مضبوط پیداگوجیکل سکافولڈوں میں سے ایک ہے؛ جب اسے AI کے ذریعے خودکار کیا جائے تو یہ قابلِ پیمائش استدلالی فائدے دیتا ہے، مگر اسے احتیاط سے کیلیبریٹ بھی کرنا پڑتا ہے تاکہ سیکھنے والوں کو مایوس نہ کیا جائے اور انسانی مربیت کی جگہ نہ لے لی جائے۔([[hashmi-socratic-physics-chatbot-2025]])([[favero-critical-ai-tutors-empower-enslave-2025]])
+سوکریٹک طریقہ قدیم ترین پیداگوجیکل تکنیکوں میں سے ایک ہے — جس کا آغاز قدیم ایتھنز میں سقراط سے ہوتا ہے — اور اسے [[generative-ai|پیداواری AI]] کے دور میں نئی اہمیت مل گئی ہے۔ AI تعلیم کی [[research-methods-aied|تحقیق]] میں سوکریٹک طریقہ سے مراد وہ AI نظام ہیں جو سیکھنے والوں کو رہنمائی والے مکالمے میں شامل کرتے ہیں، اور ایسے سوال پوچھتے ہیں جو طلبہ کو جواب تک خود پہنچنے کی طرف لے جائیں، براہِ راست جواب دے دینے کے بجائے۔ جواب دینے کے بجائے منظم سوال پوچھنا گہری سیکھائی کے لیے سب سے مضبوط پیداگوجیکل سکافولڈوں میں سے ایک ہے؛ جب اسے AI کے ذریعے خودکار کیا جائے تو یہ قابلِ پیمائش استدلالی فائدے دیتا ہے، مگر اسے احتیاط سے کیلیبریٹ بھی کرنا پڑتا ہے تاکہ سیکھنے والوں کو مایوس نہ کیا جائے اور انسانی مربیت کی جگہ نہ لے لی جائے۔([[hashmi-socratic-physics-chatbot-2025|Hashmi, 2025]])([[favero-critical-ai-tutors-empower-enslave-2025|Favero, 2025]])
 
 سوکریٹک اور ہدایتی فیڈ بیک نے مختلف چیزیں ہلائیں: سوکریٹک فیڈ بیک نے فہم کی نگرانی اور کام کی سمت بندی بڑھائی، ہدایتی فیڈ بیک نے لازمی خصوصیات کی ترجیح میں زیادہ اسکور کیا، اور حسبِ ضرورت بنائے گئے ایجنٹ سے صرف ہدایتی حالت ہی مستفیض ہوئی ([[agent-type-feedback-style-self-directed-learning-2026|Han et al. (2026)]]).
 
@@ -53,7 +53,7 @@ connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-s
 جواب دے دینے والے ہدایتی AI ٹیوٹرز کے برعکس، سوکریٹک AI ٹیوٹرز ایسے سوالوں کی ترتیب استعمال کرتے ہیں جو:
 - **[[prior-knowledge|پیشگی علم]] سامنے لاتے ہیں** — یہ پوچھتے ہوئے کہ طالب علم کسی موضوع کے بارے میں پہلے سے کیا جانتا ہے
 - **استدلال کی کھوج کرتے ہیں** — "آپ کو ایسا کیوں لگتا ہے؟" یا "اگر صورتِ حال مختلف ہوتی تو کیا ہوتا؟"
-- **[[misconceptions]] آشکار کرتے ہیں** — احتیاط سے چنے گئے متضاد مثالوں کے ذریعے
+- **[[misconceptions|AI کے بارے میں غلط فہمیاں]] آشکار کرتے ہیں** — احتیاط سے چنے گئے متضاد مثالوں کے ذریعے
 - **فہم کی طرف رہنمائی کرتے ہیں** — جواب ظاہر کیے بغیر
 
 سوکریٹک نقطہ نظر [[llm-training-and-fine-tuning|EduQwen]] کے اس اصول کا براہِ راست مظہر ہے: **"جواب دینے" کے بجائے "رہنمائی" کو انعام دیں۔** تاہم حقیقی وقت کی سوکریٹک کیلیبریشن کاغذی بینچ پیداگوجی سے مشکل ہے: EduQwen کثیر الانتخابی [[benchmark|بینچ مارک]] پر درست رہنمائی کے لیے بہتر بناتا ہے، جبکہ زندہ سوکریٹک ٹیوٹر کو فیصلہ کرنا ہوتا ہے کہ *کب* رہنمائی کرے، *کب* اشارہ دے، اور *کب* جواب دے — طالب علم کے حقیقی وقت کے اشاروں کی بنیاد پر۔ [[affective-tutoring|جذباتی حالت]] ایک اہم تعدیل کرنے والا عامل ہے: مایوس طالب علم کو سوکریٹک طرز پر لوٹنے سے پہلے ایک مختصر براہِ راست جواب درکار ہو سکتا ہے۔ ایک سخت تر متغیر تدریس کو بالکل ہٹا دیتا ہے: تعارفی طبیعیات کا ایک ایجنٹ جو صرف کھوج کرتا ہے، طلبہ سے کہتا ہے کہ وہ ایک بدلے ہوئے متغیر کے خلاف اپنی درست پیش گوئی کا دفاع کریں (cave detection)، اور درست جواب کے بعد بھی پیغام کو غلط جواب والے پیغام سے الگ نہ پہچانے دے ([[socratic-probing-agent-physics-cave-detection-2026|Cho (2026)]]).
@@ -97,11 +97,11 @@ connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-s
 
 ## علم بنیاد میں تحقیق
 
-**[[hashmi-socratic-physics-chatbot-2025|سوکریٹک فزکس چیٹ بوٹ]]** تجرباتی ثبوت دیتا ہے کہ سوکریٹک طریقہ کو پیداوری AI کے ذریعے بڑے پیمانے پر عملی شکل دی جا سکتی ہے، جو بیک وقت [[teacher-role|تدریس]] کا آلہ اور [[learning-analytics]] کے لیے ڈیٹا جمع کرنے کا ذریعہ بنتا ہے۔ ماضی کے قاعدہ پر مبنی سوکریٹک نظاموں کے برعکس، [[llm]] پر مبنی طریقے طالب علم کے جوابات کی بنیاد پر سوالوں کی ترتیب کو متحرک طور پر موافق بنا سکتے ہیں۔
+**[[hashmi-socratic-physics-chatbot-2025|سوکریٹک فزکس چیٹ بوٹ]]** تجرباتی ثبوت دیتا ہے کہ سوکریٹک طریقہ کو پیداوری AI کے ذریعے بڑے پیمانے پر عملی شکل دی جا سکتی ہے، جو بیک وقت [[teacher-role|تدریس]] کا آلہ اور [[learning-analytics|لرننگ اینالیٹکس]] کے لیے ڈیٹا جمع کرنے کا ذریعہ بنتا ہے۔ ماضی کے قاعدہ پر مبنی سوکریٹک نظاموں کے برعکس، [[llm|بڑے لینگویج ماڈلز]] پر مبنی طریقے طالب علم کے جوابات کی بنیاد پر سوالوں کی ترتیب کو متحرک طور پر موافق بنا سکتے ہیں۔
 
-**[[ai-agents-constructive-conflict-design-education-2026|مخالف AI ایجنٹس]]** تعمیری اختلاف — سوکریٹک کی ایک شکل — کا مظاہرہ کرتے ہیں، اور [[prompt-engineering|پرامپٹنگ]] کے ذریعے نوآموز ڈیزائنرز کو اپنے مفروضوں پر نظرثانی کی طرف مائل کرتے ہیں، جس سے زیادہ ڈیزائن تکرار اور اعلیٰ درجہ بندی والا حتمی کام سامنے آتا ہے۔ یہ سوکریٹک سوال کو [[design-thinking]] اور [[critical-thinking]] سے جوڑتا ہے۔
+**[[ai-agents-constructive-conflict-design-education-2026|مخالف AI ایجنٹس]]** تعمیری اختلاف — سوکریٹک کی ایک شکل — کا مظاہرہ کرتے ہیں، اور [[prompt-engineering|پرامپٹنگ]] کے ذریعے نوآموز ڈیزائنرز کو اپنے مفروضوں پر نظرثانی کی طرف مائل کرتے ہیں، جس سے زیادہ ڈیزائن تکرار اور اعلیٰ درجہ بندی والا حتمی کام سامنے آتا ہے۔ یہ سوکریٹک سوال کو [[design-thinking|ڈیزائن سوچ]] اور [[critical-thinking|تنقیدی سوچ]] سے جوڑتا ہے۔
 
-**[[syal-multimodal-dialogue-stem-2026|کثیرالہیتی مکالماتی نظام]]** سوکریٹک ٹیوٹرنگ کو بصری شعبوں تک پھیلاتے ہیں، اور زیرو ری ٹریننگ مداخلتی پروٹوکول استعمال کرتے ہیں جو ماڈلوں سے وضاحت، استدلال اور خود تصحیح کا تقاضا کرتا ہے — ایک [[multimodal]] سوکریٹک سکافولڈ۔
+**[[syal-multimodal-dialogue-stem-2026|کثیرالہیتی مکالماتی نظام]]** سوکریٹک ٹیوٹرنگ کو بصری شعبوں تک پھیلاتے ہیں، اور زیرو ری ٹریننگ مداخلتی پروٹوکول استعمال کرتے ہیں جو ماڈلوں سے وضاحت، استدلال اور خود تصحیح کا تقاضا کرتا ہے — ایک [[multimodal|کثیرالوسیط AI]] سوکریٹک سکافولڈ۔
 
 **[[retrieval-augmented-tutoring-algorithm-kite|ریٹریول سے بڑھائی گئی ٹیوٹرنگ]]** سوکریٹک اصولوں کو ریٹریول کے ذریعے عملی شکل دیتی ہے، اور ہر جواب کو مستند کورس مواد میں جما دیتی ہے، صرف ماڈل کے پیرامیٹرک علم پر انحصار کے بجائے — یہ اس خلا کو پورا کرتی ہے کہ صرف پیداگوجیکل معیار مواد کی وفاداری کے بغیر ناکافی ہے۔
 
@@ -113,11 +113,11 @@ connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-s
 
 ## ایجنسی اور تنقیدی استعمال
 
-Favero et al. (2025) خبردار کرتے ہیں کہ سوکریٹک AI بھی [[agency]] کو کمزور کر سکتا ہے اگر طلبہ سوال کی ساخت کے اندرونی بنانے کے بجائے اس پر انحصار کرنے لگیں۔ مقصد مستقل سوکریٹک سکافولڈنگ نہیں بلکہ **سکافولڈ شدہ منتقلی** ہے — طلبہ بالآخر خود سوکریٹک ہو جائیں۔
+Favero et al. (2025) خبردار کرتے ہیں کہ سوکریٹک AI بھی [[agency|سیکھنے والے کی ایجنسی]] کو کمزور کر سکتا ہے اگر طلبہ سوال کی ساخت کے اندرونی بنانے کے بجائے اس پر انحصار کرنے لگیں۔ مقصد مستقل سوکریٹک سکافولڈنگ نہیں بلکہ **سکافولڈ شدہ منتقلی** ہے — طلبہ بالآخر خود سوکریٹک ہو جائیں۔
 
 ## دیگر تصورات سے روابط
 
-سوکریٹک طریقہ [[scaffolding]] (بالکل اتنی معاونت دینا جتنی ضروری ہو)، پیداوری جدوجہد (طلبہ کو دشواری سے نبرد آزما ہونے دینا)، اور [[intelligent-tutoring]] (موافق سوال کی ترتیب) سے گہرا جڑا ہے۔ یہ [[cognitive-offloading|حد سے زیادہ انحصار]] کے متضاد ہے — براہِ راست جواب پانے والے طلبہ سیکھائی سے گزر سکتے ہیں، جبکہ سوکریٹک رہنمائی علمی مشغولیت برقرار رکھتی ہے۔ یہ استدلال کو نظر آنے کے قابل بنا کر [[self-regulated-learning]] اور [[metacognition]] کی معاونت کرتا ہے، اور حقیقی وقت میں فہم کی کھوج کے لیے استعمال ہونے پر [[formative-assessment]] سے جڑتا ہے۔
+سوکریٹک طریقہ [[scaffolding|سکافولڈنگ]] (بالکل اتنی معاونت دینا جتنی ضروری ہو)، پیداوری جدوجہد (طلبہ کو دشواری سے نبرد آزما ہونے دینا)، اور [[intelligent-tutoring|ذہین ٹیوٹرنگ]] (موافق سوال کی ترتیب) سے گہرا جڑا ہے۔ یہ [[cognitive-offloading|حد سے زیادہ انحصار]] کے متضاد ہے — براہِ راست جواب پانے والے طلبہ سیکھائی سے گزر سکتے ہیں، جبکہ سوکریٹک رہنمائی علمی مشغولیت برقرار رکھتی ہے۔ یہ استدلال کو نظر آنے کے قابل بنا کر [[self-regulated-learning|خود ضابطگی والی سیکھنا]] اور [[metacognition|میٹا کوگنیشن]] کی معاونت کرتا ہے، اور حقیقی وقت میں فہم کی کھوج کے لیے استعمال ہونے پر [[formative-assessment|تشکیلی جانچ]] سے جڑتا ہے۔
 
 ## کھلے سوالات
 

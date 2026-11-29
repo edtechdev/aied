@@ -2,15 +2,16 @@
 title: "Hur ska jag integrera AI-kompetens i min kurs?"
 created: "2026-08-24T09:50:00-04:00"
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
+connected_podcasts: [friction-is-your-friend]
 weight: 86
 foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
 level: [higher ed]
 audience: [instructors, instructional designers]
-updated: "2026-11-15T16:03:31-05:00"
+updated: "2026-11-29T04:35:00-05:00"
 type: faq
 translation_of: faqs/incorporating-ai-literacy
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:39:42-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
@@ -19,7 +20,6 @@ ai_assist:
     date: "2026-10-29"
     agent: hermes-agent
 ---
-
 
 *Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*
 
@@ -65,7 +65,7 @@ Mönstret som är värt att bygga en uppgift kring är trovärdiga men ofullkoml
 
 Behandla det som en kompetens du undervisar i, eftersom den inte kommer med ämneskunskapen. I syntesen om datavetenskaplig utbildning presterade studenterna betydligt *sämre* på att rätta AI-genererad kod än på [[summative-assessment|traditionella programmeringstentamina]]. Det är direkt bevis för att värdering och reparation av utdata inte överförs automatiskt från allmän disciplinär färdighet, och att studenter utan undervisning kommer att lämna in felaktigt arbete igen utan att märka det. Översikten fogar in detta i sin VIE-ram (Verification, Implementation, Equity) och argumenterar för att kritiskt engagemang ska vara en betygsatt, observerbar del av studenternas arbete, och kallar det ”den gemensamma mekanism som länkar samman varje effektiv intervention i den granskade litteraturen”.
 
-Praktisk version: en rubrikrad för felet du förväntade dig att de skulle fånga, en för reparationen, en för motiveringen. Om kritiken inte bär poäng får den tre meningar på vägen ut genom dörren.
+Praktisk version: en [[rubrics|rubrikrad]] för felet du förväntade dig att de skulle fånga, en för reparationen, en för motiveringen. Om kritiken inte bär poäng får den tre meningar på vägen ut genom dörren.
 
 ## Gör det specifikt för ditt ämne, och upprepa det
 

@@ -49,7 +49,7 @@ connected_articles: [llm-open-ended-questions-biology-statistics-2026, biology-d
 
 **生物学实验室中的 AI。** **[[chatgpt-virtual-lab-teaching-assistant-biology-2026|Doğru 与 Faulconer]]** 在一门本科生物实验室中测试了 ChatGPT 作为**虚拟助教**，发现人类助教更准确、更有效，尽管学生有 40% 的时间更喜欢 AI 的回答，且只能测出 45% 的 AI 输出——这既突显了卸下负担的潜力，也突显了针对错误实验信息设置「安全网」的安全需求。这与化学线索的 [[ai-supported-experimental-design-chemistry-2026|AI 支持的实验设计]] 和 [[philosophy-experimentation-ai-chemistry-2026|实验哲学]] 相平行——都关心动手科学实验室中的 AI。
 
-**嵌入生物学课程的 AI 素养。** **[[zha-ai-literacy-biology-case-study|Zha 等人]]** 把机器学习与神经网络概念整合进一门高中荣誉生物课，发现 AI 知识有显著增益，且生物学情境支持了 AI 学习——这是把 AI 素养嵌入 [[stem-education]] 而非贬入课外活动的证据。**[[chatgpt-math-biology-challenge-based-learning-2025|Elizondo-García 等人]]** 在生物与数学课程中把 ChatGPT 用于**挑战式学习**，发现学生看重即时性却担心真实性、[[teacher-role|教师]] 被取代，以及技能侵蚀——呼吁更新学术诚信规范与 AI 使用伦理。
+**嵌入生物学课程的 AI 素养。** **[[zha-ai-literacy-biology-case-study|Zha 等人]]** 把机器学习与神经网络概念整合进一门高中荣誉生物课，发现 AI 知识有显著增益，且生物学情境支持了 AI 学习——这是把 AI 素养嵌入 [[stem-education|STEM 教育]] 而非贬入课外活动的证据。**[[chatgpt-math-biology-challenge-based-learning-2025|Elizondo-García 等人]]** 在生物与数学课程中把 ChatGPT 用于**挑战式学习**，发现学生看重即时性却担心真实性、[[teacher-role|教师]] 被取代，以及技能侵蚀——呼吁更新学术诚信规范与 AI 使用伦理。
 
 **[[critical-thinking-biological-sciences-ai-2025|Papaneophytou 与 Nicolaou]]** 论证，生物学教学必须把**批判性思维**——怀疑、语境理解与伦理推理——当作一项明确的学习目标，因为 [[human-in-the-loop-ai|人类监督]] 对验证 AI 输出、防范 [[equity-in-ai-education|偏见]] 仍然不可或缺。这与更广的 [[reducing-ai-misuse|减少 AI 滥用]] 与 [[cognitive-offloading|认知卸载]] 关切相连。
 
@@ -63,7 +63,7 @@ connected_articles: [llm-open-ended-questions-biology-statistics-2026, biology-d
 
 ### 与相关概念的关联
 
-生物学教育位于更广的 [[stem-education]] 领域之内，与 [[chemistry-education]] 和 [[physics-education]] 共享实验实践与专业术语上的关切。独特的关联有：经由 AI 时代对怀疑与监督的强调与 [[critical-thinking]] 相连；经由把 AI 概念嵌入生物课程与 [[ai-literacy]] 相连；经由虚拟实验助手与挑战式学习与 [[human-ai-collaboration]] 相连；经由生成式 [[ai-misuse-learning-harm|AI 滥用]] 与政策与 [[academic-integrity]] 和 [[ethics]] 相连；以及经由 AI 中介的评估与 [[assessment]] 相连。[[higher-ed]] 与 [[k-12]] 概念捕捉了生物学 AI 研究发生的层次，而 [[intelligent-tutoring]] 和 [[simulation]] 连接到 AI 辅助的实验与教学支持。
+生物学教育位于更广的 [[stem-education|STEM 教育]] 领域之内，与 [[chemistry-education|化学教育]] 和 [[physics-education|物理教育]] 共享实验实践与专业术语上的关切。独特的关联有：经由 AI 时代对怀疑与监督的强调与 [[critical-thinking|批判性思维]] 相连；经由把 AI 概念嵌入生物课程与 [[ai-literacy|AI 素养]] 相连；经由虚拟实验助手与挑战式学习与 [[human-ai-collaboration|人机协作]] 相连；经由生成式 [[ai-misuse-learning-harm|AI 滥用]] 与政策与 [[academic-integrity|学术诚信]] 和 [[ethics|伦理]] 相连；以及经由 AI 中介的评估与 [[assessment|评估]] 相连。[[higher-ed|高等教育]] 与 [[k-12]] 概念捕捉了生物学 AI 研究发生的层次，而 [[intelligent-tutoring|智能辅导]] 和 [[simulation|模拟]] 连接到 AI 辅助的实验与教学支持。
 
 ## 对生物学教师的启示
 
