@@ -8,13 +8,17 @@ weight: 88
 audience: [instructors, assessment designers]
 foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
 assessment: [assessment]
-updated: "2026-11-29T04:35:00-05:00"
+updated: "2026-11-29T11:46:59-05:00"
 type: faq
 translation_of: faqs/reduce-ai-cheating
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -148,6 +152,8 @@ Valintaruutu on ilmoitus. Valintaruutu kirjaa, että opiskelija klikkasi. Vaihei
 **”Minulla ei ole aikaa suunnitella kurssia uudelleen tällä lukukaudella.”** Älä suunnittele kurssia uudelleen. Suunnittele yksi tehtävä uudelleen: yksi vaihe ilman tukea, yksi [[rubrics|arviointimatriisin]] rivi pisteineen. Se on kahden tunnin muutos, ja se on muutos, jonka 72 tutkimuksen katsaus nostaa esiin.
 
 **”Suulliset puolustukset ovat mahdottomia 300 opiskelijalla.”** Silloin älä pidä niitä 300:lle. Painota kirjat kiinni -osuutta, vaadi prosessiartefakteja ja ota suullisia tarkistuksia otoksena niistä palautuksista, jotka näyttävät olevan ristiriidassa aiempien töiden kanssa. Kolmensadan opiskelijan ei tarvitse käydä 300 keskustelua, jotta laskelma muuttuu.
+
+Valmistelukustannus on se osa, joka liikkuu. Suunnittelutieteellinen tutkimus tuotti kymmenen kysymystä opiskelijaa kohden kunkin opiskelijan omasta palautuksesta, järjesti ne Bloomin tason mukaan ja lehtori muokkasi ne ennen toimittamista – juuri se luonnostelutyö tekee otokseen perustuvasta suullisesta kuulustelusta kallista ([[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam ym., 2026]]). Sen pilotti kattoi 15 opiskelijaa eikä koskaan testannut, arvioivatko kysymykset sitä, mitä lehtori tarkoitti, joten kohtele luonnosteltuja kysymyksiä raaka-aineena ja pidä tarkistus mukana.
 
 **”Tarvitsen jotain näytettävää rehellisyystoimistolle.”** Prosessinäyttö on vahvempaa kuin ilmaisimen pistemäärä, koska Munoz ym. havaitsivat, että vastausmahdollisuus ja kurssin omat tallenteet ovat ne, joihin asiakirja nojaa. Merkitty prosenttiosuus on epäily. Nauhoitettu selitys on tallenne.
 

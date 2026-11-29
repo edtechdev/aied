@@ -8,13 +8,17 @@ weight: 88
 audience: [instructors, assessment designers]
 foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
 assessment: [assessment]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-11-29T11:46:59-05:00"
 type: faq
 translation_of: faqs/reduce-ai-cheating
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -148,6 +152,8 @@ En avkrysningsboks er en erklæring. En avkrysningsboks registrerer at en studen
 **«Jeg har ikke tid til å redesigne et emne dette semesteret.»** Ikke redesign emnet. Redesign én oppgave: ett uassistert trinn, én [[rubrics|rubrikklinje]] med poeng. Det er en endring på to timer, og det er endringen gjennomgangen av 72 studier peker ut.
 
 **«Muntlige forsvar er umulig med 300 studenter.»** Da skal du ikke kjøre 300 av dem. Vekt komponenten med lukket bok, krev prosessartefakter, og ta stikkprøver med muntlig kontroll på innleveringene som virker uforenlige med tidligere arbeid. Tre hundre studenter trenger ikke 300 samtaler for å endre kalkylen.
+
+Forberedelseskostnaden er den delen som er i bevegelse. En designvitenskapelig studie genererte ti spørsmål per student ut fra den enkelte students egen innlevering, sekvensert etter Bloom-nivå og redigert av faglærer før levering, og det er dette utkastarbeidet som gjør en stikkprøvebasert muntlig eksaminasjon dyr ([[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam mfl., 2026]]). Piloten omfattet 15 studenter og testet aldri om spørsmålene vurderer det faglæreren hadde til hensikt, så behandle utkastspørsmål som råmateriale og behold gjennomgangen.
 
 **«Jeg trenger noe å vise integritetskontoret.»** Prosessbelegg er sterkere enn en detektorscore, fordi Munoz et al. fant at det er muligheten til å svare og emnets egne registreringer som saken hviler på. En flagget prosent er en påstand. En innspilt forklaring er et dokument.
 

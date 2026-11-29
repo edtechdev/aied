@@ -7,13 +7,17 @@ foundations: [ai-literacy, cognitive-offloading, learner-identity]
 pedagogy: [well-being]
 ethics: [equity-in-ai-education]
 audience: [learners]
-updated: "2026-11-15T16:05:39-05:00"
+updated: "2026-11-29T11:40:29-05:00"
 type: faq
 translation_of: faqs/how-ai-impacts-students
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T13:05:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -43,6 +47,8 @@ Jawaban singkatnya, dalam bentuk yang dapat Anda ulangi kepada teman: AI berguna
 AI dapat menjadi [[scaffolding|perancah]] pemahaman ketika ia menjelaskan, memberi petunjuk, dan memberi Anda latihan pada tingkat tempat Anda bekerja, dan ketika ia menjaga Anda tetap mengerjakan bagian yang penting secara kognitif. Versi itu juga mendukung [[help-seeking|mencari bantuan]], karena Anda dapat mengajukan pertanyaan yang tidak akan Anda ajukan di depan ruangan ([[does-ai-help-students-learn|Apakah menggunakan AI benar-benar membantu siswa belajar?]]).
 
 Dukungan yang dipersonalisasi, segera, dan berisiko rendah dapat menaikkan [[motivation|motivasi]] dan [[student-engagement|keterlibatan]], dan [[self-determination-theory|teori penentuan diri]] menjelaskan mengapa versi yang berguna berhasil: ia memberi makan otonomi, kompetensi, dan keterhubungan. Versi yang tidak berguna mengerjakan pekerjaannya dan membiarkan ketiganya tak tersentuh. Jika digunakan dengan baik, ia juga dapat membangun [[ai-literacy|literasi AI]], [[distributed-cognition|kognisi terdistribusi]], dan [[metacognition|metakognisi]] yang dimaksud orang ketika mereka berbicara tentang kesiapan untuk tempat kerja yang terintegrasi AI (lihat [[lodge-adaptive-capabilities-genai-future-2026|kapabilitas adaptif]]). Tidak ada dari semua itu yang berasal dari memakai alatnya. Itu berasal dari apa yang Anda lakukan saat memakainya. Sebagian besar mahasiswa memperoleh efek baik dan buruk itu pada minggu yang sama, dan itulah argumen pada [[student-experience|Pengalaman Mahasiswa]].
+
+Seberapa suka Anda pada sebuah alat adalah pertanyaan yang terpisah dari apakah alat itu membantu. 96 mahasiswa sarjana menilai platform diskusi AI yang wajib secara positif pada kejelasan, keandalan dan efisiensi tetapi netral pada daya tarik dan kenikmatan ([[colclasure-student-experience-ai-discussion-boards-2026|Colclasure dkk., 2026]]), dan kelas terbelah lebar pada setiap skala. Banyak mahasiswa memperoleh manfaat nyata dari sesuatu yang tidak mereka nikmati, jadi nilai alat itu dari apa yang dilakukannya untuk langkah yang sedang Anda pelajari dan jangan membaca perasaan datar sebagai bukti bahwa alat itu gagal.
 
 ## Simpan langkah yang sedang Anda pelajari
 

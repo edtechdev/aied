@@ -9,12 +9,16 @@ research_method: [policy analysis, literature review, delphi]
 audience: [administrators, policymakers, institutions]
 level: [higher ed]
 institutions: [change-management, educational-policy-ai, governance]
-updated: "2026-11-15T16:02:48-05:00"
+updated: "2026-11-29T11:40:29-05:00"
 translation_of: faqs/institutional-ai-policy
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -104,6 +108,8 @@ Tiga kalimat termasuk dalam dokumen itu sendiri: bukti apa yang dapat menjadi da
 ## Nyatakan apa yang akan Anda ukur sebelum Anda menerbitkan
 
 Tidak ada studi dalam korpus ini yang mengukur apakah kebijakan AI sebuah institusi mengubah perilaku mahasiswa, praktik staf, atau hasil pembelajaran. Yang ada bersifat deskriptif. Manikonda dan Outlaw menemukan bahasa kebijakan yang lemah dan tidak selaras. Ashiq mendokumentasikan penyimpangan. Baroudi menyebut ketiadaan bukti longitudinal dan kausal sebagai kesenjangan. Eldredge dkk. memperingatkan bahwa menganalisis dokumen publik menciptakan bias keterlihatan, sehingga hilangnya bahasa privasi atau ekuitas adalah temuan tentang panduan yang diterbitkan, bukan tentang praktik.
+
+Baseline deskriptif terbesar bersifat regional, bukan nasional. [[unesco-ai-higher-education-latin-america-caribbean-2026|Survei UNESCO IESALC]] terhadap 200 institusi pendidikan tinggi di 19 negara di Amerika Latin dan Karibia menemukan 87% melaporkan AI sedang dipakai, dibandingkan 26% yang memiliki strategi AI formal, 8% dengan anggaran khusus dan 9% dengan mekanisme evaluasi formal apa pun, sementara 57% tidak memantau apa pun. Perlakukan angka-angka itu sebagai himpunan pembanding bagi institusi Anda sendiri: adopsi tanpa mekanisme evaluasi adalah kasus yang paling lazim, bukan pengecualian.
 
 Dua kebiasaan mengikutinya. Lampirkan rencana evaluasi pada kebijakan: apa yang akan Anda ukur, kapan, dan siapa yang memiliki temuannya. Dan ketika seorang kolega mengutip kebijakan institusi lain sebagai bukti bahwa suatu langkah berhasil, periksa apakah klaimnya tentang dokumen atau tentang hasil. [[policy-deficit-ai-sel-2026|Tran, Liu dan Nguyen (2026)]] meninjau 65 makalah telaah sejawat tentang AI dan [[social-emotional-learning|pembelajaran sosial-emosional]] dan menemukan hampir tiga perempatnya tidak menyebut implikasi kebijakan sama sekali. Dari minoritas yang menyebutkannya, sebagian besar kurang detail spesifik pelaku yang dibutuhkan pembuatan kebijakan nyata: siapa yang harus bertindak, atas apa, mengapa, kapan, dan bagaimana.
 

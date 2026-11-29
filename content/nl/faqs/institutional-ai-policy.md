@@ -9,12 +9,16 @@ research_method: [policy analysis, literature review, delphi]
 audience: [administrators, policymakers, institutions]
 level: [higher ed]
 institutions: [change-management, educational-policy-ai, governance]
-updated: "2026-11-15T15:46:36-05:00"
+updated: "2026-11-29T11:41:17-05:00"
 translation_of: faqs/institutional-ai-policy
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -57,7 +61,7 @@ Kijk wat opleidingen publiceren wanneer niets de vraag afdwingt. [[institutional
 
 Het onderwerp was smaller dan het volume suggereert. [[academic-integrity|Academische integriteit]] was het meest voorkomende trefwoord (n = 139), vóór citeren (59), [[assessment|beoordeling]] (50) en plagiaat (38). [[ai-use-disclosure|Openbaarmaking van AI]] en contractfraude kwamen elk één keer voor. HIPAA kwam vijf keer voor, FERPA elf keer, en elektronische patiëntendossiers helemaal niet. Het vocabulaire van rechtvaardigheid was vrijwel afwezig: inclusie (n = 9), toegankelijkheid (n = 9), rechtvaardige toegang (n = 2).
 
-Dat is aandacht zonder bindende verplichting erachter, en dat is het goedkoopste gebrek om te verhelpen. Tel uw modale werkwoorden en schrijf een consequentie waar u er een bedoelt. Definieer plagiaat en verboden gebruik in woorden die een eerstejaarsstudent kan toepassen. Scoor het resultaat vervolgens tegen het instrument dat [[gutowski-hurley-genai-policy-legal-education-2025|Gutowski en Hurley (2025)]] bouwden: vijf dimensies met expliciete rubrieken, over verbiedendheid, toelaatbaarheid, onderwijskundige integratie, transparantie en verantwoording, en diepgang. De meeste instellingen in hun sector namen over het algemeen verbiedende standpunten in terwijl ze discretie aan individuele docenten voorbehielden. Geen enkele aanpak werd algemeen aanvaard, en duidelijkheid zelf werd behandeld als de voorwaarde voor verdedigbare handhaving. Hun aanbevelingen zijn procedureel: alomvattende richtlijnen ongeacht uw standpunt, belanghebbenden betrokken bij het opstellen, proactieve scholing, bestuur dat ontworpen is om mee te buigen, en evaluatiecycli.
+Dat is aandacht zonder bindende verplichting erachter, en dat is het goedkoopste gebrek om te verhelpen. Tel uw modale werkwoorden en schrijf een consequentie waar u er een bedoelt. Definieer plagiaat en verboden gebruik in woorden die een eerstejaarsstudent kan toepassen. Scoor het resultaat vervolgens tegen het instrument dat [[gutowski-hurley-genai-policy-legal-education-2025|Gutowski en Hurley (2025)]] bouwden: vijf dimensies met expliciete [[rubrics|rubrieken]], over verbiedendheid, toelaatbaarheid, onderwijskundige integratie, transparantie en verantwoording, en diepgang. De meeste instellingen in hun sector namen over het algemeen verbiedende standpunten in terwijl ze discretie aan individuele docenten voorbehielden. Geen enkele aanpak werd algemeen aanvaard, en duidelijkheid zelf werd behandeld als de voorwaarde voor verdedigbare handhaving. Hun aanbevelingen zijn procedureel: alomvattende richtlijnen ongeacht uw standpunt, belanghebbenden betrokken bij het opstellen, proactieve scholing, bestuur dat ontworpen is om mee te buigen, en evaluatiecycli.
 
 ## Bepaal wie het bezit en wie in de commissie zit
 
@@ -104,6 +108,8 @@ Drie zinnen horen in het document zelf: op welk bewijs een bevinding mag rusten,
 ## Zeg wat u zult meten voordat u publiceert
 
 Geen enkele studie in dit corpus meet of het AI-beleid van een instelling het gedrag van studenten, de praktijk van medewerkers of leeruitkomsten heeft veranderd. Wat er is, is beschrijvend. Manikonda en Outlaw vinden de beleidstaal zwak en slecht afgestemd. Ashiq documenteert drift. Baroudi noemt het ontbreken van longitudinaal en causaal bewijs als een gat. Eldredge et al. waarschuwen dat het analyseren van openbare documenten een zichtbaarheidsbias creëert, zodat ontbrekende privacy- of rechtvaardigheidstaal een bevinding is over gepubliceerde richtlijnen en niet over de praktijk.
+
+De grootste beschrijvende nulmeting is regionaal en niet nationaal. [[unesco-ai-higher-education-latin-america-caribbean-2026|UNESCO IESALC's survey]] onder 200 instellingen voor hoger onderwijs in 19 landen in Latijns-Amerika en het Caribisch gebied vond dat 87% AI in gebruik meldde tegen 26% met een formele AI-strategie, 8% met een eigen budget en 9% met enig formeel evaluatiemechanisme, terwijl 57% helemaal niets monitorde. Behandel die cijfers als de vergelijkingsset voor uw eigen instelling: adoptie zonder evaluatiemechanisme is het modale geval, niet de uitzondering.
 
 Daar volgen twee gewoonten uit. Hang een evaluatieplan aan het beleid: wat u meet, wanneer, en wie verantwoordelijk is voor de bevinding. En wanneer een collega het beleid van een andere instelling aanhaalt als bewijs dat een maatregel werkt, controleer dan of de claim over een document gaat of over een uitkomst. [[policy-deficit-ai-sel-2026|Tran, Liu en Nguyen (2026)]] beoordeelden 65 peerreviewde artikelen over AI en [[social-emotional-learning|sociaal-emotioneel leren]] en vonden dat bijna driekwart helemaal geen beleidsimplicaties noemde. Van de minderheid die dat wel deed, miste het meeste de actorenspecifieke details die echt beleidswerk nodig heeft: wie moet handelen, waarop, waarom, wanneer en hoe.
 

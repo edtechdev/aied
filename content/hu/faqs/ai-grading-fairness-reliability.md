@@ -1,7 +1,7 @@
 ---
 title: "Használhatok MI-t a diákok munkájának tisztességes és megbízható osztályozására?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T16:17:55-05:00"
+updated: "2026-11-29T11:46:59-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, should-we-use-ai-detectors, checking-whether-educational-ai-works, ai-bias-fairness-education]
 weight: 84
@@ -11,11 +11,15 @@ methods: [quantitative-research, mixed-methods-research]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, assessment professionals, administrators]
 level: [higher ed]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_of: faqs/ai-grading-fairness-reliability
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-30"
@@ -57,6 +61,8 @@ Válassza a legalacsonyabb fokot, amely a tényleges korlátjára válaszol. Ha 
 Az egyezés az itemtípus függvénye. [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat és mtsai (2026)]] egy 16 diák által kitöltött, vegyes formátumú gyógyszerészi vizsgát osztályoztak, és 0,935 és 1,000 közötti egyezést jelentettek a kar által adott jegyekkel a feleletválasztós, a „jelölje meg mindet, ami érvényes" és a hiányos kiegészítéses itemeken. A szubjektív, nyílt végű válaszokon az egyezés megbízhatatlan volt. Két részlet fontosabb a címsornál. A helyes válaszokat az osztályozás során megadták, ami hízelgő az objektív itemek eredményeire, és egy rubrika hozzáadása nem javította következetesen az egyezést, ami aláássa azt a gyakori feltevést, hogy egy jó rubrika következetes javítóvá alakítja az LLM-et. Tizenhat diák nem támaszt alá állítást az Ön kurzusáról. Az egyetlen vizsgán belüli szórás az átvihető megállapítás: egy rendszer, amely kezeli a feleletválasztós szakaszát, semmit nem mond az esszéiről.
 
 A sávszerinti egyezés mérsékelt és egyenetlen. [[opraise-automated-marking-ai-assessment-2026|Az OpRaise jelentés]] hiteles egyetemi pszichológiai esszéket vizsgált, és az MI és az emberi értékelők közötti egyezést a brit diplomaminősítési sávban 63%-nak találta Cambridge-ben, 53%-nak Nottinghamben és 35%-nak a Manchester Metropolitan egyetemen. A jegyek a közép felé tömörödtek, a széleket pedig a legkevésbé pontosan osztályozták: egy esszét, amelyet egy ember 75-re értékelt, minden MI-rendszer több ponttal alacsonyabbra pontozott, egy 50-re értékeltet pedig több ponttal magasabbra. Ez a tömörödés az, amire figyelni kell, mert éppen az eloszlás tetején és alján lévő diákoknak árt, miközben a közép rendben lévőnek látszik. Ez projektjelentés, nem lektorált kísérlet, és ez a leghasznosabb figyelmeztetés a bizonyítékbázisban.
+
+Az, hogy hány sávot használ, még bármilyen prompt előtt meghatározza a plafont. [[kainth-classification-vs-generative-ai-grading-2026|Kainth (2026)]] 89%-os pontos egyezést jelent a kétsávos rubrikákon, amely 46%-ra esik az ötsávos rubrikákon, és 83%-ra áll vissza ott, ahol a modell magabiztos volt, 39 500 esszé és 144 rubrika körében. A szabályozás is kötelezővé kezd válni: az Ofqual 2024-es álláspontja szerint a MI kizárólagos értékelőként való használata a diákok munkáján nem felel meg az előírásaiknak, az EU MI-rendelete pedig a tanulási eredményeket értékelő rendszereket magas kockázatúként sorolja be.
 
 A saját jegyei tökéletlen referencia. Az oktatók nem értenek egyet egymással, és az Ön korábbi pontszáma egy hasonló esszén ítélet, nem alapszabály. Az egyezés egyetlen javítóval azt bizonyítja, hogy azzal a javítóval konzisztens, ami nem ugyanaz, mint a tisztesség. Ahol a tét indokolja, használjon második képzett olvasót a nehéz esetek eldöntésére, és kezelje az MI és egy emberi javító közötti nézeteltérést úgy, mint okot a munka újraolvasására, nem pedig ítéletet arról, melyik oldalnak van igaza.
 

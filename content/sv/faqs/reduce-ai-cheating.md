@@ -8,13 +8,17 @@ weight: 88
 audience: [instructors, assessment designers]
 foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
 assessment: [assessment]
-updated: "2026-11-29T04:35:00-05:00"
+updated: "2026-11-29T11:40:30-05:00"
 type: faq
 translation_of: faqs/reduce-ai-cheating
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -148,6 +152,8 @@ En kryssruta är en deklaration. En kryssruta registrerar att en student klickad
 **”Jag har inte tid att göra om en kurs den här terminen.”** Gör inte om kursen. Gör om en uppgift: ett oassisterat steg, en rad i [[rubrics|bedömningsmatrisen]] med poäng. Det är en tvåtimmarsförändring, och det är förändringen som översikten med 72 studier pekar ut.
 
 **”Muntliga försvar är omöjliga med 300 studenter.”** Kör då inte 300 av dem. Vikta den slutna bokens del, kräv processartefakter och ta stickprov på muntliga kontroller av de inlämningar som ser inkonsekventa ut mot tidigare arbete. Trehundra studenter behöver inte 300 samtal för att kalkylen ska ändras.
+
+Det är förberedelsekostnaden som rör sig. En designvetenskaplig studie genererade tio frågor per student utifrån studentens egen inlämning, ordnade efter Blooms nivå och redigerade av läraren före leverans, vilket är det utkastarbete som gör ett stickprov av muntliga försvar dyrt ([[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam m.fl., 2026]]). Dess pilot omfattade 15 studenter och testade aldrig om frågorna bedömer det läraren avsåg, så behandla utkastade frågor som råmaterial och behåll granskningen.
 
 **”Jag behöver något att visa integritetskontoret.”** Processbevis är starkare än en detektorpoäng, eftersom Munoz m.fl. fann att svarsmöjligheten och kursens egna dokument är det akten vilar på. En flaggad procentandel är en anklagelse. En inspelad förklaring är ett underlag.
 

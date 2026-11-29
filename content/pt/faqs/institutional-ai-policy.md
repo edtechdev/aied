@@ -1,7 +1,7 @@
 ---
 title: "Como escrevemos e implementamos uma política institucional de IA?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-11-15T15:37:46-05:00"
+updated: "2026-11-29T11:25:55-05:00"
 connected_faqs: [course-ai-policy, equity-ethics-pedagogical-safety-research, adopting-ai-options-and-issues]
 weight: 65
 type: faq
@@ -11,10 +11,14 @@ audience: [administrators, policymakers, institutions]
 level: [higher ed]
 institutions: [change-management, educational-policy-ai, governance]
 translation_of: faqs/institutional-ai-policy
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -108,6 +112,8 @@ Três frases pertencem ao próprio documento: em que evidência uma conclusão p
 ## Diga o que você vai medir antes de publicar
 
 Nenhum estudo neste corpus mede se a política de IA de uma instituição mudou o comportamento dos estudantes, a prática das equipes ou os resultados de aprendizagem. O que existe é descritivo. Manikonda e Outlaw constatam que a linguagem das políticas é fraca e desalinhada. Ashiq documenta a deriva. Baroudi nomeia a ausência de evidência longitudinal e causal como lacuna. Eldredge et al. alertam que analisar documentos públicos cria um viés de visibilidade, de modo que a ausência de linguagem sobre privacidade ou equidade é um achado sobre a orientação publicada e não sobre a prática.
+
+A maior linha de base descritiva é regional, não nacional. A pesquisa do [[unesco-ai-higher-education-latin-america-caribbean-2026|UNESCO IESALC]] com 200 instituições de ensino superior em 19 países da América Latina e do Caribe constatou 87% relatando IA em uso contra 26% com uma estratégia formal de IA, 8% com um orçamento dedicado e 9% com algum mecanismo formal de avaliação, enquanto 57% não monitoravam nada. Trate esses números como o conjunto de comparação para a sua própria instituição: adoção sem mecanismo de avaliação é o caso modal, não a exceção.
 
 Duas práticas decorrem disso. Anexe um plano de avaliação à política: o que você vai medir, quando e quem é responsável pelo achado. E quando um colega citar a política de outra instituição como prova de que uma medida funciona, verifique se a alegação é sobre um documento ou sobre um resultado. [[policy-deficit-ai-sel-2026|Tran, Liu e Nguyen (2026)]] revisaram 65 artigos revisados por pares sobre IA e [[social-emotional-learning|aprendizagem socioemocional]] e constataram que quase três quartos não mencionavam qualquer implicação de política. Da minoria que mencionava, a maior parte carecia do detalhe específico por ator de que a formulação real de políticas precisa: quem deve agir, sobre o quê, por quê, quando e como.
 

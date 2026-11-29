@@ -1,7 +1,7 @@
 ---
 title: "Kurumsal Bir YZ Politikasını Nasıl Yazıp Uygularız?"
 created: "2026-10-14T23:05:00-04:00"
-updated: "2026-11-15T16:08:48-05:00"
+updated: "2026-11-29T11:49:42-05:00"
 connected_faqs: [course-ai-policy, equity-ethics-pedagogical-safety-research, adopting-ai-options-and-issues]
 weight: 65
 type: faq
@@ -11,10 +11,14 @@ audience: [administrators, policymakers, institutions]
 level: [higher ed]
 institutions: [change-management, educational-policy-ai, governance]
 translation_of: faqs/institutional-ai-policy
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -108,6 +112,8 @@ Belgenin kendisine üç cümle aittir: bir bulgunun hangi kanıta dayanabileceğ
 ## Yayımlamadan önce neyi ölçeceğinizi söyleyin
 
 Bu derlemde hiçbir çalışma bir kurumun YZ politikasının öğrenci davranışını, personel pratiğini ya da öğrenme çıktılarını değiştirip değiştirmediğini ölçmüyor. Var olan betimleyicidir. Manikonda ve Outlaw politika dilini zayıf ve hizasız buluyor. Ashiq sürüklenmeyi belgeliyor. Baroudi boylamsal ve nedensel kanıtın yokluğunu bir boşluk olarak adlandırıyor. Eldredge ve ark. kamuya açık belgeleri analiz etmenin bir görünürlük yanlılığı yarattığı uyarısını yapıyor; dolayısıyla eksik gizlilik ya da eşitlik dili, pratik hakkında değil yayımlanmış rehberlik hakkında bir bulgudur.
+
+En büyük betimleyici referans kümesi ulusal değil bölgesel. [[unesco-ai-higher-education-latin-america-caribbean-2026|UNESCO IESALC'nin araştırması]], Latin Amerika ve Karayipler'de 19 ülkedeki 200 yükseköğretim kurumunu taradı ve kurumların %87'si YZ'yi kullanımda bildirirken %26'sının resmi bir YZ stratejisi, %8'inin ayrılmış bir bütçesi ve %9'unun herhangi bir resmi değerlendirme mekanizması vardı; %57'si ise hiçbir şeyi izlemiyordu. Bu rakamları kendi kurumunuz için karşılaştırma kümesi olarak alın: değerlendirme mekanizması olmadan benimseme tipik durumdur, istisna değil.
 
 Bundan iki alışkanlık doğuyor. Politikaya bir değerlendirme planı ekleyin: neyi, ne zaman ölçeceğiniz ve bulgunun sahibinin kim olduğu. Ve bir meslektaşınız bir önlemin işe yaradığının kanıtı olarak başka bir kurumun politikasını gösterdiğinde, iddianın bir belge mi yoksa bir sonuç mu hakkında olduğunu kontrol edin. [[policy-deficit-ai-sel-2026|Tran, Liu ve Nguyen (2026)]] YZ ve [[social-emotional-learning|sosyal-duygusal öğrenme]] üzerine 65 hakemli makaleyi gözden geçirdi ve neredeyse dörtte üçünün hiçbir politika çıkarımından söz etmediğini buldu. Söz eden azınlığın çoğunda gerçek politika yapımının ihtiyaç duyduğu aktöre özgü ayrıntı yoktu: kim, ne üzerine, neden, ne zaman ve nasıl davranmalı.
 

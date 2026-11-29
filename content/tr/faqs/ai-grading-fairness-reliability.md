@@ -1,7 +1,7 @@
 ---
 title: "Öğrenci Çalışmalarını YZ ile Adil ve Güvenilir Biçimde Notlandırabilir miyim?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T16:08:48-05:00"
+updated: "2026-11-29T11:49:42-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, should-we-use-ai-detectors, checking-whether-educational-ai-works, ai-bias-fairness-education]
 weight: 84
@@ -11,11 +11,15 @@ methods: [quantitative-research, mixed-methods-research]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, assessment professionals, administrators]
 level: [higher ed]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_of: faqs/ai-grading-fairness-reliability
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-30"
@@ -24,7 +28,7 @@ ai_assist:
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-İnandığınız bir değerlendirme ölçütünüz, saatlerinizden çok tesliminiz ve bir denemeyi okumak için gereken sürede bir puan ile birkaç kendinden emin paragraf döndüren bir aracınız var. Onu daha önce notlandırdığınız çalışmalarda deniyorsunuz. Puanların yarısı doğru görünüyor. Biri tuhaf biçimde cömert, biri tuhaf biçimde sert ve bunun araçtan mı yoksa denemeden mi kaynaklandığını henüz söyleyemiyorsunuz.
+İnandığınız bir [[rubrics|değerlendirme ölçütünüz]], saatlerinizden çok tesliminiz ve bir denemeyi okumak için gereken sürede bir puan ile birkaç kendinden emin paragraf döndüren bir aracınız var. Onu daha önce notlandırdığınız çalışmalarda deniyorsunuz. Puanların yarısı doğru görünüyor. Biri tuhaf biçimde cömert, biri tuhaf biçimde sert ve bunun araçtan mı yoksa denemeden mi kaynaklandığını henüz söyleyemiyorsunuz.
 
 Bir meslektaşınıza vereceğiniz kısa yanıt: YZ notlandırma, daha önce notladığınız çalışmalara karşı denetlediğiniz görevlerde, gözetimli bir yardımcı ya da ikinci okuyucu olarak yer kazanır. Uzlaşma, değerlendirme türleri arasında aktarılmaz. On altı öğrencinin girdiği bir eczacılık sınavında [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat ve ark. (2026)]], nesnel madde türlerinde neredeyse tam uzlaşma, açık uçlu yanıtlarda ise güvenilmez uzlaşma buldu. Üç İngiliz üniversitesinde [[opraise-automated-marking-ai-assessment-2026|OpRaise projesi]], YZ ile insan değerlendiricilerin derece bandında kuruma göre zamanın %35 ile %65'i arasında uzlaştığını ve puanların ortaya doğru sıkıştığını buldu. Akıcı bir gerekçe, ölçütlerinizin uygulandığının kanıtı değildir. Sonucun [[assessment-validity|kararınız için geçerli]] olup olmadığı, kendinizin yanıtlaması gereken yerel bir sorudur ve kayda geçen bir not haline gelen her şeyden [[human-in-the-loop-ai|bir kişi sorumlu kalır]].
 
@@ -57,6 +61,8 @@ Gerçek kısıtınızı ele alan en alt basamağı seçin. Notlandırma yükün�
 Uzlaşma madde türüne bağlıdır. [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat ve ark. (2026)]], 16 öğrencinin tamamladığı karma biçimli bir eczacılık sınavını notlandırdı ve çoktan seçmeli, uygun olanların tümünü seç ve boşluk doldurma maddelerinde fakülte notlandırmasıyla 0,935 ile 1,000 arasında uyum bildirdi. Öznel açık uçlu yanıtlardaki uzlaşma güvenilmezdi. Manşetten çok iki ayrıntı önemlidir. Notlandırma sırasında doğru yanıtlar sağlandı, bu da nesnel madde sonuçlarını pohpohlar; bir değerlendirme ölçütü eklemek ise uzlaşmayı tutarlı biçimde iyileştirmedi, bu da iyi bir ölçütün bir LLM'yi tutarlı bir notlandırıcıya dönüştürdüğü yaygın varsayımını zayıflatır. On altı öğrenci dersiniz hakkında bir iddiayı destekleyemez. Aktarılabilir bulgu, tek bir sınavın içindeki varyasyondur: çoktan seçmeli bölümünüzü işleyen bir sistem, denemeleriniz hakkında hiçbir şey söylemez.
 
 Bant uzlaşması orta düzeyde ve dengesizdir. [[opraise-automated-marking-ai-assessment-2026|OpRaise raporu]] otantik lisans psikoloji denemelerini inceledi ve YZ ile insan değerlendiricilerin BK derece bandındaki uzlaşmasını Cambridge'de %63, Nottingham'da %53 ve Manchester Metropolitan'da %35 olarak buldu. Puanlar ortaya doğru sıkıştı ve kuyruklar en düşük doğrulukla notlandı: bir insanın 75 verdiği deneme her YZ sistemi tarafından birkaç puan daha düşük, 50 verilen bir deneme ise birkaç puan daha yüksek notlandı. İzlenmesi gereken arıza bu sıkışmadır, çünkü tam olarak dağılımınızın en üstündeki ve en altındaki öğrencilere zarar verirken ortayı iyi görünür bırakır. Bu, hakemli bir deneme değil bir proje raporudur ve kanıt tabanındaki en yararlı uyarıdır.
+
+Kaç bant kullandığınız, herhangi bir istemden önce tavanı belirler. [[kainth-classification-vs-generative-ai-grading-2026|Kainth (2026)]], 39.500 deneme ve 144 rubrik üzerinde iki bantlı rubriklerde %89 tam uzlaşma bildiriyor; bu oran beş bantlı rubriklerde %46'ya düşüyor ve modelin kendinden emin olduğu yerde %83'e çıkıyor. Düzenleme de bağlayıcı olmaya başladı: Ofqual'ın 2024'teki tutumu, YZ'yi öğrenci çalışmasının tek notlandırıcısı olarak kullanmanın kendi düzenlemelerine uymadığı yönünde ve EU AI Act öğrenme çıktılarını değerlendiren sistemleri yüksek riskli olarak sınıflandırıyor.
 
 Kendi notlarınız kusurlu bir referanstır. Eğitmenler birbirleriyle anlaşmaz ve benzer bir denemeye verdiğiniz önceki puan bir yargıdır, bir temel doğru değildir. Bir notlandırıcıyla uzlaşma, o notlandırıcıyla tutarlılığı gösterir; bu da adaletle aynı şey değildir. Risklerin gerektirdiği yerde zor vakaları karara bağlamak için ikinci bir yetkin okuyucu kullanın ve YZ ile insan notlandırıcı arasındaki anlaşmazlığı, hangi tarafın haklı olduğuna dair bir hüküm değil, çalışmayı yeniden okuma dürtüsü olarak ele alın.
 

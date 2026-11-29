@@ -1,7 +1,7 @@
 ---
 title: "Tôi có thể dùng AI để chấm bài của sinh viên một cách công bằng và đáng tin cậy không?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T15:56:55-05:00"
+updated: "2026-11-29T11:41:17-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, should-we-use-ai-detectors, checking-whether-educational-ai-works, ai-bias-fairness-education]
 weight: 84
@@ -11,11 +11,15 @@ methods: [quantitative-research, mixed-methods-research]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, assessment professionals, administrators]
 level: [higher ed]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_of: faqs/ai-grading-fairness-reliability
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-30"
@@ -57,6 +61,8 @@ Hãy chọn nấc thấp nhất giải quyết được ràng buộc thực tế
 Sự đồng thuận phụ thuộc vào dạng câu hỏi. [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat và cộng sự (2026)]] chấm một kỳ thi dược đa dạng hình thức do 16 sinh viên hoàn thành và báo cáo mức tương hợp với điểm của giảng viên từ 0.935 đến 1.000 cho các câu trắc nghiệm một đáp án, chọn tất cả đáp án đúng và điền vào chỗ trống. Mức đồng thuận trên các câu trả lời mở chủ quan là không đáng tin. Hai chi tiết quan trọng hơn con số tiêu đề. Đáp án đúng được cung cấp trong lúc chấm, điều này làm đẹp kết quả ở các câu khách quan, và việc thêm rubric không cải thiện đồng thuận một cách nhất quán, điều này bào mòn giả định phổ biến rằng một rubric tốt biến LLM thành một người chấm ổn định. Mười sáu sinh viên không đủ để đưa ra khẳng định về học phần của bạn. Sự biến thiên bên trong một kỳ thi mới là phát hiện chuyển giao được: một hệ thống xử lý tốt phần trắc nghiệm của bạn không nói gì về những bài luận của bạn.
 
 Đồng thuận theo dải điểm ở mức trung bình và không đều. [[opraise-automated-marking-ai-assessment-2026|Báo cáo OpRaise]] xem xét những bài luận tâm lý đại học đích thực và tìm thấy mức đồng thuận giữa người chấm AI và người chấm người về dải điểm bằng cấp của Anh là 63% ở Cambridge, 53% ở Nottingham và 35% ở Manchester Metropolitan. Điểm bị nén về giữa, với hai đuôi được chấm kém chính xác nhất: một bài luận được người chấm cho 75 bị mọi hệ thống AI chấm thấp hơn vài điểm, và một bài được cho 50 bị chấm cao hơn vài điểm. Sự nén đó là kiểu thất bại cần để ý, vì nó làm hại đúng những sinh viên ở đỉnh và đáy phân bố của bạn trong khi để phần giữa trông vẫn ổn. Đây là một báo cáo dự án chứ không phải một thử nghiệm bình duyệt, và nó là cảnh báo hữu ích nhất trong toàn bộ cơ sở bằng chứng.
+
+Số dải điểm bạn dùng đặt ra mức trần trước cả bất kỳ prompt nào. [[kainth-classification-vs-generative-ai-grading-2026|Kainth (2026)]] báo cáo mức đồng thuận chính xác 89% trên rubric hai dải, giảm còn 46% trên rubric năm dải và phục hồi lên 83% ở những chỗ mô hình tự tin, trên 39,500 bài luận và 144 rubric. Quy định pháp lý cũng đã bắt đầu ràng buộc: lập trường năm 2024 của Ofqual là việc dùng AI làm người chấm duy nhất cho bài làm của sinh viên không tuân thủ các quy định của họ, và EU AI Act xếp các hệ thống đánh giá kết quả học tập vào nhóm rủi ro cao.
 
 Điểm của chính bạn là một tham chiếu không hoàn hảo. Giảng viên bất đồng với nhau, và điểm trước đây của bạn trên một bài luận tương tự là một phán đoán, không phải chân lý nền. Đồng thuận với một người chấm xác lập tính nhất quán với người chấm đó, điều không giống với tính công bằng. Ở đâu mức độ hệ trọng biện minh cho điều đó, hãy dùng một người đọc thứ hai có năng lực để phân xử những ca khó, và coi sự bất đồng giữa AI và một người chấm người là lời nhắc đọc lại bài chứ không phải phán quyết bên nào đúng.
 

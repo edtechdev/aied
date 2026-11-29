@@ -1,7 +1,7 @@
 ---
 title: "Wie schreiben und implementieren wir eine institutionelle KI-Richtlinie?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-11-15T15:46:13-05:00"
+updated: "2026-11-29T11:25:55-05:00"
 connected_faqs: [course-ai-policy, equity-ethics-pedagogical-safety-research, adopting-ai-options-and-issues]
 weight: 65
 type: faq
@@ -11,10 +11,14 @@ audience: [administrators, policymakers, institutions]
 level: [higher ed]
 institutions: [change-management, educational-policy-ai, governance]
 translation_of: faqs/institutional-ai-policy
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -108,6 +112,8 @@ Drei Sätze gehören in das Dokument selbst: auf welche Belege eine Feststellung
 ## Sagen Sie vor der Veröffentlichung, was Sie messen werden
 
 Keine Studie in dieser Literatur misst, ob die KI-Richtlinie einer Institution das Verhalten von Studierenden, die Praxis des Personals oder die Lernergebnisse verändert hat. Was existiert, ist beschreibend. Manikonda und Outlaw finden die Sprache der Richtlinien schwach und schlecht ausgerichtet. Ashiq dokumentiert Drift. Baroudi benennt das Fehlen longitudinaler und kausaler Belege als Lücke. Eldredge et al. warnen, dass die Analyse öffentlicher Dokumente einen Sichtbarkeitsbias erzeugt, sodass fehlende Sprache zu Privatsphäre oder Gerechtigkeit ein Befund über veröffentlichte Leitlinien ist und nicht über die Praxis.
+
+Die größte deskriptive Baseline ist regional, nicht national. [[unesco-ai-higher-education-latin-america-caribbean-2026|Die Umfrage von UNESCO IESALC]] unter 200 Hochschuleinrichtungen in 19 Ländern Lateinamerikas und der Karibik fand 87%, die KI im Einsatz berichteten, gegenüber 26% mit einer formalen KI-Strategie, 8% mit einem eigenen Budget und 9% mit irgendeinem formalen Evaluationsmechanismus, während 57% gar nichts beobachteten. Nehmen Sie diese Zahlen als Vergleichsgruppe für Ihre eigene Institution: Übernahme ohne Evaluationsmechanismus ist der Normalfall, nicht die Ausnahme.
 
 Daraus folgen zwei Gewohnheiten. Hängen Sie einen Evaluationsplan an die Richtlinie: was Sie messen, wann, und wer den Befund verantwortet. Und wenn eine Kollegin die Richtlinie einer anderen Institution als Beleg dafür anführt, dass eine Maßnahme funktioniert, prüfen Sie, ob die Aussage von einem Dokument oder von einem Ergebnis handelt. [[policy-deficit-ai-sel-2026|Tran, Liu und Nguyen (2026)]] haben 65 begutachtete Arbeiten zu KI und [[social-emotional-learning|sozial-emotionalem Lernen]] gesichtet und festgestellt, dass fast drei Viertel überhaupt keine politischen Implikationen erwähnten. Von der Minderheit, die es tat, fehlte den meisten die akteursspezifische Genauigkeit, die echte Politikgestaltung braucht: wer handeln sollte, wodurch, warum, wann und wie.
 

@@ -8,10 +8,14 @@ pedagogy: [well-being]
 ethics: [equity-in-ai-education]
 audience: [learners]
 translation_of: faqs/how-ai-impacts-students
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T13:05:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -20,7 +24,7 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
-updated: "2026-11-15T16:26:08-05:00"
+updated: "2026-11-29T11:49:42-05:00"
 type: faq
 ---
 
@@ -47,6 +51,8 @@ Jibu fupi, kwa namna unayoweza kuirudia kwa rafiki: AI ni yenye manufaa pale una
 AI inaweza [[scaffolding|kutoa ngazi za msaada]] wa ufahamu inapoeleza, kudokeza na kukupa mazoezi kwenye ngazi unayofanyia kazi, na inapokufanya uendelee kufanya sehemu muhimu ya kiakili. Toleo hilo pia linasaidia [[help-seeking|kutafuta msaada]], kwa sababu unaweza kuuliza swali ambalo usingeliuliza mbele ya chumba ([[does-ai-help-students-learn|Je, kutumia AI kunasaidia wanafunzi kujifunza kwa kweli?]]).
 
 Msaada wa kibinafsi, wa papo hapo na wa hatari ndogo unaweza kuinua [[motivation|motisha]] na [[student-engagement|ushirikiano]], na [[self-determination-theory|nadharia ya kujiamulia]] inaelezea kwa nini toleo lenye manufaa hufanya kazi: hulisha uhuru, uwezo na uhusiano. Toleo lisilo na manufaa hufanya kazi na kuacha vyote vitatu bila kuguswa. Likitumika vizuri, linaweza pia kujenga [[ai-literacy|ujuzi wa AI]], [[distributed-cognition|utambuzi uliosambaa]] na [[metacognition|metaji]] ambayo watu humaanisha wanapozungumza kuhusu utayari wa mahali pa kazi palipounganishwa na AI (ona [[lodge-adaptive-capabilities-genai-future-2026|uwezo wa kubadilika]]). Hakuna kati ya hivyo kinachotokana na kutumia zana. Kinatokana na kile unachofanya wakati unaitumia. Wanafunzi wengi hupata athari nzuri na mbaya katika wiki moja, na hiyo ndio hoja kwenye [[student-experience|Uzoefu wa Mwanafunzi]].
+
+Kiasi unachopenda zana ni swali tofauti na kama inasaidia. Wanafunzi 96 wa shahada ya kwanza waliipa jukwaa la majadiliano la AI lililokuwa la lazima alama chanya kwenye ueleweka, kutegemewa na ufanisi lakini wastani kwenye mvuto na kufurahisha ([[colclasure-student-experience-ai-discussion-boards-2026|Colclasure et al., 2026]]), na darasa liligawanyika sana kwenye kila kipimo. Wanafunzi wengi walipata manufaa halisi kutoka kwenye kitu ambacho hawakukifurahia, kwa hivyo pima zana kwa kile inachofanya kwa hatua unayojifunza na usisome hisia tulivu kama uthibitisho kwamba ilishindwa.
 
 ## Hifadhi hatua unayojaribu kujifunza
 

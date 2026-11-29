@@ -1,7 +1,7 @@
 ---
 title: "Kursumda YZ ile Aldatmayı Nasıl Azaltabilirim?"
 created: "2026-10-14T10:36:01-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T11:49:42-05:00"
 type: faq
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education, top-10-findings-ai-education-instructors]
 connected_videos: [ai-misuse-to-collaboration]
@@ -11,10 +11,14 @@ audience: [instructors, assessment designers]
 foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
 assessment: [assessment]
 translation_of: faqs/reduce-ai-cheating
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -156,6 +160,8 @@ Bir onay kutusu bir beyandır. Bir onay kutusu öğrencinin tıkladığını kay
 **"Bu dönem bir dersi yeniden tasarlayacak zamanım yok."** Dersi yeniden tasarlamayın. Bir ödevi yeniden tasarlayın: bir yardımsız adım, puanlı bir [[rubrics|rubrik]] satırı. Bu iki saatlik bir değişiklik ve 72 çalışmalık derlemenin öne çıkardığı değişiklik de bu.
 
 **"300 öğrenciyle sözlü savunma imkânsız."** Öyleyse 300 tane yapmayın. Kapalı kitap bileşenine ağırlık verin, süreç ürünlerini şart koşun ve önceki işle tutarsız görünen teslimlerde örnekleme yoluyla sözlü kontrol yapın. Hesaplamayı değiştirmek için 300 öğrencinin 300 konuşmaya ihtiyacı yok.
+
+Değişen kısım hazırlık maliyeti. Bir tasarım bilimi çalışması, her öğrenci için o öğrencinin kendi tesliminden on soru üretti, soruları Bloom düzeyine göre sıraladı ve öğretim elemanı bunları teslimden önce düzenledi; örneklemeyle yürütülen bir sözlü savunmayı pahalı kılan da bu taslak hazırlama işi ([[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam ve ark., 2026]]). Pilotu 15 öğrenciyi kapsadı ve soruların öğretim elemanının amaçladığı şeyi ölçüp ölçmediğini hiç test etmedi, bu yüzden taslak soruları ham malzeme olarak ele alın ve incelemeyi elden bırakmayın.
 
 **"Dürüstlük ofisine gösterecek bir şeyim olmalı."** Süreç kanıtı bir dedektör puanından daha güçlüdür, çünkü Munoz ve arkadaşları dosyanın yanıt fırsatına ve dersin kendi kayıtlarına dayandığını buldu. İşaretlenmiş bir yüzde bir iddiadır. Kayda alınmış bir açıklama bir kayıttır.
 

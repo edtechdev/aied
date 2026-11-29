@@ -7,13 +7,17 @@ foundations: [ai-literacy, cognitive-offloading, learner-identity]
 pedagogy: [well-being]
 ethics: [equity-in-ai-education]
 audience: [learners]
-updated: "2026-11-15T15:43:21-05:00"
+updated: "2026-11-29T11:40:29-05:00"
 type: faq
 translation_of: faqs/how-ai-impacts-students
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T13:05:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -47,6 +51,8 @@ La risposta breve, in una forma che puoi ripetere a un amico: l'IA serve dove ti
 L'IA può [[scaffolding|fare da impalcatura]] alla comprensione quando spiega, dà indizi e ti offre pratica al livello a cui stai lavorando, e quando ti lascia fare la parte cognitivamente importante. Quella versione sostiene anche la [[help-seeking|richiesta di aiuto]], perché puoi fare una domanda che non faresti davanti a un'aula piena ([[does-ai-help-students-learn|Usare l'IA aiuta davvero gli studenti ad apprendere?]]).
 
 Un supporto personalizzato, immediato e a basso rischio può alzare la [[motivation|motivazione]] e l'[[student-engagement|coinvolgimento]], e la [[self-determination-theory|teoria dell'autodeterminazione]] spiega perché la versione utile funziona: alimenta autonomia, competenza e relazionalità. La versione inutile fa il lavoro e lascia tutte e tre ferme dov'erano. Usata bene, può anche costruire l'[[ai-literacy|alfabetizzazione all'IA]], la [[distributed-cognition|cognizione distribuita]] e la [[metacognition|metacognizione]] che le persone intendono quando parlano di preparazione a un mondo del lavoro integrato con l'IA (vedi [[lodge-adaptive-capabilities-genai-future-2026|capacità adattive]]). Niente di tutto questo viene dall'uso dello strumento: viene da ciò che fai mentre lo usi. La maggior parte degli studenti prende gli effetti buoni e quelli cattivi nella stessa settimana, ed è l'argomento che trovi in [[student-experience|Student Experience]].
+
+Quanto ti piace uno strumento è una questione separata dal fatto che sia utile. Novantasei studenti universitari hanno giudicato positivamente una piattaforma di discussione con IA obbligatoria su perspicuità, affidabilità ed efficienza, ma in modo neutro su attrattiva e divertimento ([[colclasure-student-experience-ai-discussion-boards-2026|Colclasure et al., 2026]]), e la classe si è divisa ampiamente su ogni scala. Molti studenti hanno ricavato un uso reale da qualcosa che non gli piaceva, quindi giudica lo strumento per ciò che fa per il passaggio che stai imparando e non leggere una sensazione piatta come prova che abbia fallito.
 
 ## Tieni il passaggio che stai cercando di imparare
 

@@ -1,7 +1,7 @@
 ---
 title: "Môžem použiť AI na spravodlivé a spoľahlivé hodnotenie študentských prác?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T16:27:26-05:00"
+updated: "2026-11-29T11:46:59-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, should-we-use-ai-detectors, checking-whether-educational-ai-works, ai-bias-fairness-education]
 weight: 84
@@ -11,11 +11,15 @@ methods: [quantitative-research, mixed-methods-research]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, assessment professionals, administrators]
 level: [higher ed]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_of: faqs/ai-grading-fairness-reliability
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-30"
@@ -57,6 +61,8 @@ Zvoľte najnižší stupeň, ktorý rieši vaše skutočné obmedzenie. Ak vaša
 Zhoda závisí od typu položky. [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat et al. (2026)]] oznámkovali zmiešanú skúšku z farmácie, ktorú absolvovalo 16 študentov, a uviedli zhodu s hodnotením fakulty medzi 0,935 a 1,000 pri položkách s výberom jednej možnosti, s výberom všetkých platných možností a s doplnením. Zhoda pri subjektívnych otvorených odpovediach bola nespoľahlivá. Dva detaily sú dôležitejšie než titulok. Počas hodnotenia boli poskytnuté správne odpovede, čo výsledky pri objektívnych položkách prikrášľuje, a pridanie rubriky zhodu konzistentne nezlepšilo, čo podkopáva bežný predpoklad, že dobrá rubrika premení LLM na konzistentného hodnotiteľa. Šestnásť študentov neunesie tvrdenie o vašom kurze. Prenositeľným zistením je variácia vnútri jednej skúšky: systém, ktorý zvládne vašu časť s výberom z viacerých možností, nehovorí nič o vašich esejach.
 
 Zhoda na stupni je mierna a nerovnomerná. [[opraise-automated-marking-ai-assessment-2026|Správa OpRaise]] skúmala autentické eseje z psychológie na bakalárskom stupni a zistila zhodu medzi hodnotiteľmi AI a ľuďmi na britskom stupni známky 63 % v Cambridgei, 53 % v Nottinghame a 35 % na Manchester Metropolitan. Známky sa stláčali k stredu, pričom konce sa označovali najmenej presne: esej, ktorú človek oznámkoval 75, dostala od každého systému AI o niekoľko bodov menej, a esej oznámkovaná 50 o niekoľko bodov viac. Práve toto stláčanie treba sledovať, pretože poškodzuje študentov na vrchole a na dne vašej distribúcie, kým stred vyzerá dobre. Je to projektová správa, nie recenzovaná štúdia, a je to najužitočnejšie varovanie v dôkazovej základni.
+
+Koľko pásiem použijete, určuje strop skôr než akýkoľvek prompt. [[kainth-classification-vs-generative-ai-grading-2026|Kainth (2026)]] uvádza presnú zhodu 89 % pri dvojpásmových rubrikách, ktorá klesá na 46 % pri päťpásmových rubrikách a znovu stúpa na 83 %, keď bol model istý, naprieč 39 500 esejami a 144 rubrikami. Regulácia tiež začala zaväzovať: pozícia Ofqual z roku 2024 je, že používanie AI ako jediného hodnotiteľa študentskej práce nie je v súlade s jej predpismi, a EU AI Act klasifikuje systémy, ktoré hodnotia výsledky učenia, ako vysokorizikové.
 
 Vaše vlastné známky sú nedokonalá referencia. Vyučujúci sa navzájom nezhodujú a vaše predchádzajúce skóre na podobnej eseji je úsudok, nie základná pravda. Zhoda s jedným hodnotiteľom preukazuje konzistenciu s týmto hodnotiteľom, čo nie je to isté ako spravodlivosť. Kde to závažnosť prípadu odôvodňuje, použite druhého kvalifikovaného čitateľa na posúdenie ťažkých prípadov a nezhodu medzi AI a ľudským hodnotiteľom berte ako podnet prácu znovu prečítať, nie ako verdikt o tom, kto má pravdu.
 

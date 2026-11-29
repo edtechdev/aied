@@ -8,13 +8,17 @@ weight: 88
 audience: [instructors, assessment designers]
 foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
 assessment: [assessment]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-11-29T11:46:59-05:00"
 type: faq
 translation_of: faqs/reduce-ai-cheating
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -148,6 +152,8 @@ Kućica je izjava. Kućica bilježi da je student kliknuo. Izjava po fazama kaž
 **„Nemam vremena ovaj semestar redizajnirati kolegij.“** Ne redizajnirajte kolegij. Redizajnirajte jedan zadatak: jedan korak bez pomoći, jedan redak [[rubrics|rubrike]] s bodovima. To je promjena od dva sata i to je promjena koju pregled od 72 studije izdvaja.
 
 **„Usmene obrane nemoguće su sa 300 studenata.“** Onda ih ne provodite 300. Dajte težinu dijelu bez literature, zahtijevajte procesne artefakte i usmeno provjerite uzorak predaja koje izgledaju nekonzistentno s prethodnim radom. Tri stotine studenata ne treba 300 razgovora da bi se promijenila računica.
+
+Trošak pripreme je dio koji se mijenja. Studija dizajnerske znanosti generirala je deset pitanja po studentu iz predaje samog studenta, poredanih po Bloomovoj razini i koje je predavač uredio prije dostave, a to je nacrtni posao zbog kojeg uzorkovana usmena obrana postaje skupa ([[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam i sur., 2026]]). Njezin pilot obuhvatio je 15 studenata i nikada nije provjerio ocjenjuju li pitanja ono što je predavač namjeravao, pa nacrtana pitanja tretirajte kao sirovi materijal i zadržite pregled.
 
 **„Trebam nešto pokazati uredu za akademsku čestitost.“** Procesni dokazi snažniji su od rezultata detektora, jer su Munoz i suradnici našli da se spis oslanja na mogućnost odgovora i na vlastite evidencije kolegija. Označeni postotak je optužba. Snimljeno objašnjenje je zapis.
 

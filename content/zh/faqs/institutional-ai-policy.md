@@ -1,7 +1,7 @@
 ---
 title: "我们如何撰写并落实一项机构层面的人工智能政策？"
 created: "2026-09-22T20:06:03-04:00"
-updated: "2026-11-15T15:43:55-05:00"
+updated: "2026-11-29T11:25:55-05:00"
 weight: 65
 type: faq
 ethics: [equity-in-ai-education, ethics, privacy]
@@ -10,11 +10,15 @@ research_method: [policy analysis, literature review, delphi]
 audience: [administrators, policymakers, institutions]
 level: [higher ed]
 institutions: [change-management, educational-policy-ai, governance]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_of: faqs/institutional-ai-policy
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -112,6 +116,8 @@ ai_assist:
 ## 公布之前先说清你要测量什么
 
 没有任何研究测量过一所机构的 AI 政策是否改变了学生行为、员工实践或学习结果。存在的是描述性的东西。Manikonda 和 Outlaw 发现政策语言薄弱且错位。Ashiq 记录了漂移。Baroudi 把纵向与因果证据的缺失列为一个缺口。Eldredge 等人提醒，分析公开文件会产生可见性偏差，所以隐私或公平语言的缺失，是关于已公布指南的发现，而不是关于实践的发现。
+
+规模最大的描述性基线是区域性的，而不是全国性的。[[unesco-ai-higher-education-latin-america-caribbean-2026|UNESCO IESALC 的调查]]覆盖拉丁美洲和加勒比地区 19 个国家的 200 所高等教育机构，发现 87% 报告在使用 AI，而只有 26% 有正式的 AI 战略、8% 有专项预算、9% 有任何正式的评估机制，57% 则完全没有监测。把这些数字当作你自己机构的对照集：有采用而没有评估机制是常态，不是离群值。
 
 由此有两个习惯。给政策附上一份评估计划：你会测量什么、什么时候测、谁拥有这个发现。以及，当同事引用另一所机构的政策来证明某项措施有效时，核查那个说法是关于一份文件，还是关于一个结果。[[policy-deficit-ai-sel-2026|Tran, Liu and Nguyen (2026)]]综述了 65 篇关于 AI 与[[social-emotional-learning|社会情感学习]]的同行评议论文，发现近四分之三完全没提政策意涵。在提到的那少数里，多数缺少真正政策制定所需的行动者具体信息：谁应当行动、针对什么、为什么、何时、如何。
 

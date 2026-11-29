@@ -7,13 +7,17 @@ foundations: [ai-literacy, cognitive-offloading, learner-identity]
 pedagogy: [well-being]
 ethics: [equity-in-ai-education]
 audience: [learners]
-updated: "2026-11-15T16:24:30-05:00"
+updated: "2026-11-29T11:46:59-05:00"
 type: faq
 translation_of: faqs/how-ai-impacts-students
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T13:05:00-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -43,6 +47,8 @@ Krátká odpověď ve formě, kterou můžete zopakovat kamarádovi: AI je užit
 AI může [[scaffolding|scaffoldovat]] porozumění, když vysvětluje, napovídá a dává vám procvičování na úrovni, na které pracujete, a když vás nechává dělat kognitivně důležitou část. Tahle verze také podporuje [[help-seeking|vyhledávání pomoci]], protože se můžete zeptat na otázku, kterou byste se před plnou místností nezeptal ([[does-ai-help-students-learn|Pomáhá používání AI studentům skutečně učit se?]]).
 
 Personalizovaná, okamžitá podpora s nízkými riziky může zvednout [[motivation|motivaci]] a [[student-engagement|zapojení]] a [[self-determination-theory|teorie sebeurčení]] vysvětluje, proč užitečná verze funguje: živí autonomii, kompetenci a sounáležitost. Zbytečná verze udělá práci a nechá všechny tři nedotčené. Při dobrém použití může také budovat [[ai-literacy|gramotnost v oblasti AI]], [[distributed-cognition|distribuovanou kognici]] a [[metacognition|metakognici]], které lidé mají na mysli, když mluví o připravenosti na pracoviště integrující AI (viz [[lodge-adaptive-capabilities-genai-future-2026|adaptivní schopnosti]]). Nic z toho nepochází z používání nástroje. Pochází to z toho, co děláte, když ho používáte. Většina studentů zažije dobré i špatné účinky v témže týdnu, což je argument na stránce [[student-experience|Studentská zkušenost]].
+
+Jak moc vám nástroj sedí, je jiná otázka než to, zda pomáhá. Devadesát šest vysokoškolských studentů hodnotilo povinnou diskusní platformu s AI pozitivně v srozumitelnosti, spolehlivosti a efektivitě, ale neutrálně v atraktivitě a potěšení ([[colclasure-student-experience-ai-discussion-boards-2026|Colclasure a kol., 2026]]) a třída se na každé škále široce rozcházela. Řada studentů měla skutečný užitek z něčeho, co je nebavilo, takže nástroj posuzujte podle toho, co dělá pro krok, který se učíte, a plochý pocit nečtěte jako důkaz, že selhal.
 
 ## Uchovejte krok, který se snažíte naučit
 

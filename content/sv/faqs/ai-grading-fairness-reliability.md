@@ -1,7 +1,7 @@
 ---
 title: "Kan jag använda AI för att bedöma studentarbeten rättvist och tillförlitligt?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T16:03:31-05:00"
+updated: "2026-11-29T11:40:30-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, should-we-use-ai-detectors, checking-whether-educational-ai-works, ai-bias-fairness-education]
 weight: 84
@@ -11,11 +11,15 @@ methods: [quantitative-research, mixed-methods-research]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, assessment professionals, administrators]
 level: [higher ed]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_of: faqs/ai-grading-fairness-reliability
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-30"
@@ -57,6 +61,8 @@ Välj det lägsta steget som adresserar din faktiska begränsning. Om din rättn
 Samstämmigheten beror på uppgiftstypen. [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat m.fl. (2026)]] bedömde en farmaceutisk tentamen i blandat format som 16 studenter hade gjort och rapporterade överensstämmelse med lärarnas bedömning mellan 0,935 och 1,000 för flervalsfrågor, "välj alla som stämmer" och lucktext. Samstämmigheten för subjektiva öppna svar var opålitlig. Två detaljer spelar större roll än rubriken. De korrekta svaren tillhandahölls under bedömningen, vilket smickrar resultaten för objektiva uppgifter, och att lägga till en bedömningsmatris förbättrade inte samstämmigheten konsekvent, vilket undergräver det vanliga antagandet att en bra matris förvandlar en LLM till en konsekvent bedömare. Sexton studenter kan inte bära ett påstående om din kurs. Variationen inom en och samma tentamen är det överförbara fyndet: ett system som klarar din flervalsdel säger ingenting om dina uppsatser.
 
 Bandsamstämmigheten är måttlig och ojämn. [[opraise-automated-marking-ai-assessment-2026|OpRaise-rapporten]] undersökte autentiska psykologiuppsatser på grundnivå och fann samstämmighet mellan AI-bedömare och mänskliga bedömare om brittiskt betygsband på 63 % vid Cambridge, 53 % vid Nottingham och 35 % vid Manchester Metropolitan. Poängen pressades mot mitten, och svansarna bedömdes minst träffsäkert: en uppsats som en människa gav 75 fick flera poäng lägre av varje AI-system, och en uppsats som fick 50 fick flera poäng högre. Den kompressionen är felet att vaka över, eftersom den skadar precis de studenter som ligger högst och lägst i din fördelning medan mitten ser bra ut. Det här är en projektrapport och inte en peer-reviewad studie, och den är den mest användbara varningen i evidensbasen.
+
+Hur många betygsband du använder sätter taket innan någon prompt gör det. [[kainth-classification-vs-generative-ai-grading-2026|Kainth (2026)]] rapporterar exakt samstämmighet på 89 % med tvåbandsmatriser, som faller till 46 % med fembandsmatriser och återhämtar sig till 83 % där modellen var säker, över 39 500 uppsatser och 144 bedömningsmatriser. Regelverket har också börjat binda: Ofquals ståndpunkt från 2024 är att AI som enda bedömare av studentarbeten inte uppfyller myndighetens regelverk, och EU AI Act klassar system som utvärderar läranderesultat som högrisk.
 
 Dina egna poäng är en ofullkomlig referens. Lärare är oense med varandra, och din tidigare poäng på en liknande uppsats är ett omdöme, inte en grundsanning. Samstämmighet med en bedömare etablerar konsekvens med den bedömaren, vilket inte är samma sak som rättvisa. Använd en andre kvalificerad läsare för att avgöra svåra fall där insatserna motiverar det, och behandla en oenighet mellan AI:n och en mänsklig bedömare som en anledning att läsa om arbetet snarare än som en dom över vilken sida som har rätt.
 

@@ -7,13 +7,17 @@ foundations: [ai-literacy, cognitive-offloading, learner-identity]
 pedagogy: [well-being]
 ethics: [equity-in-ai-education]
 audience: [learners]
-updated: "2026-11-15T16:23:35-05:00"
+updated: "2026-11-29T11:46:59-05:00"
 type: faq
 translation_of: faqs/how-ai-impacts-students
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T13:05:00-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -43,6 +47,8 @@ Lyhyt vastaus, sellaisessa muodossa, että voit toistaa sen ystävälle: tekoäl
 Tekoäly voi toimia ymmärryksen [[scaffolding|tukemisena]], kun se selittää, vihjaa ja antaa sinulle harjoitusta sillä tasolla, jolla työskentelet, ja kun se pitää sinut tekemässä sitä kognitiivisesti tärkeää osaa. Se versio tukee myös [[help-seeking|avun hakemista]], koska voit kysyä kysymyksen, jota et kysyisi koko huoneen edessä ([[does-ai-help-students-learn|Auttaako tekoälyn käyttö opiskelijoita todella oppimaan?]]).
 
 Personoitu, välitön ja vähäriskinen tuki voi nostaa [[motivation|motivaatiota]] ja [[student-engagement|sitoutumista]], ja [[self-determination-theory|itsemääräämisteoria]] selittää, miksi hyödyllinen versio toimii: se ruokkii autonomiaa, osaamista ja yhteenkuuluvuutta. Hyödytön versio tekee työn ja jättää kaikki kolme koskematta. Hyvin käytettynä se voi myös rakentaa sitä [[ai-literacy|tekoälylukutaitoa]], [[distributed-cognition|hajautettua kognitiota]] ja [[metacognition|metakognitiota]], jota tarkoitetaan puhuttaessa valmiudesta tekoälyä hyödyntävään työelämään (katso [[lodge-adaptive-capabilities-genai-future-2026|adaptiiviset kyvyt]]). Mikään siitä ei tule työkalun käytöstä. Se tulee siitä, mitä teet sitä käyttäessäsi. Useimmat opiskelijat saavat hyvät ja huonot vaikutukset samalla viikolla, ja se on argumentti sivulla [[student-experience|Opiskelijakokemus]].
+
+Se, kuinka paljon pidät työkalusta, on eri kysymys kuin se, auttaako se. 96 perustutkinto-opiskelijaa arvioi pakollisen tekoälykeskustelualustan myönteiseksi selkeyden, luotettavuuden ja tehokkuuden osalta mutta neutraaliksi vetovoiman ja nautittavuuden osalta ([[colclasure-student-experience-ai-discussion-boards-2026|Colclasure ym., 2026]]), ja luokka jakautui laajasti jokaisella asteikolla. Moni opiskelija sai todellista hyötyä asiasta, josta ei nauttinut, joten arvioi työkalua sen perusteella, mitä se tekee sille vaiheelle, jota olet oppimassa, äläkä tulkitse tasaista tunnetta todisteeksi epäonnistumisesta.
 
 ## Pidä se askel, jota yrität oppia
 

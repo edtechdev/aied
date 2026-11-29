@@ -1,7 +1,7 @@
 ---
 title: "Czy mogę używać AI do oceniania pracy studentów w sposób sprawiedliwy i rzetelny?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T15:51:00-05:00"
+updated: "2026-11-29T11:46:59-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, should-we-use-ai-detectors, checking-whether-educational-ai-works, ai-bias-fairness-education]
 weight: 84
@@ -11,11 +11,15 @@ methods: [quantitative-research, mixed-methods-research]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, assessment professionals, administrators]
 level: [higher ed]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_of: faqs/ai-grading-fairness-reliability
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-30"
@@ -57,6 +61,8 @@ Wybierz najniższy szczebel, który rozwiązuje twoje rzeczywiste ograniczenie. 
 Zgodność zależy od typu zadania. [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat i wsp. (2026)]] ocenili egzamin farmaceutyczny o mieszanym formacie, który rozwiązało 16 studentów, i podali zgodność z ocenianiem wykładowców między 0,935 a 1,000 dla zadań wielokrotnego wyboru, wyboru wszystkich pasujących odpowiedzi i uzupełniania luk. Zgodność dla subiektywnych odpowiedzi otwartych była niewiarygodna. Dwa szczegóły znaczą więcej niż nagłówek. Podczas oceniania dostarczono poprawne odpowiedzi, co schlebi wynikom dla zadań obiektywnych, a dodanie rubryki nie poprawiało zgodności w sposób systematyczny, co podważa powszechne założenie, że dobra rubryka zamienia LLM w spójnego oceniającego. Szesnastu studentów nie wystarczy do twierdzenia o twoim kursie. Przenośnym ustaleniem jest zmienność wewnątrz jednego egzaminu: system, który radzi sobie z twoją sekcją wielokrotnego wyboru, nic nie mówi o twoich esejach.
 
 Zgodność na poziomie przedziału oceny jest umiarkowana i nierówna. [[opraise-automated-marking-ai-assessment-2026|Raport OpRaise]] zbadał autentyczne eseje psychologiczne studentów studiów licencjackich i stwierdził zgodność między oceniającymi AI i ludzkimi co do brytyjskiego przedziału oceny na poziomie 63% w Cambridge, 53% w Nottingham i 35% na Manchester Metropolitan. Oceny zostały ściśnięte ku środkowi, a najgorzej oceniono skraje: esej, który człowiek ocenił na 75, każdy system AI ocenił o kilka punktów niżej, a esej oceniony na 50 o kilka punktów wyżej. To ściśnięcie jest awarią, na którą trzeba uważać, bo uderza dokładnie w studentów z góry i z dołu twojego rozkładu, pozostawiając środek w porządku. To raport projektowy, a nie recenzowane badanie, i jest to najbardziej użyteczne ostrzeżenie w bazie dowodów.
+
+To, ile przedziałów ocen stosujesz, wyznacza pułap, zanim zrobi to jakikolwiek prompt. [[kainth-classification-vs-generative-ai-grading-2026|Kainth (2026)]] podaje dokładną zgodność 89% przy rubrykach dwuprzedziałowych, spadającą do 46% przy rubrykach pięcioprzedziałowych i wracającą do 83% tam, gdzie model był pewny, na 39 500 esejach i 144 rubrykach. Regulacje też zaczęły wiązać: stanowisko Ofqual z 2024 roku mówi, że używanie AI jako jedynego oceniającego pracę studenta nie spełnia jego przepisów, a EU AI Act klasyfikuje systemy oceniające efekty uczenia się jako systemy wysokiego ryzyka.
 
 Twoje własne oceny są niedoskonałym punktem odniesienia. Oceniający nie zgadzają się ze sobą, a twoja wcześniejsza ocena podobnego eseju jest osądem, nie prawdą wzorcową. Zgodność z jednym oceniającym ustala spójność z tym oceniającym, co nie jest tym samym co sprawiedliwość. Tam, gdzie stawka na to pozwala, użyj drugiego wykwalifikowanego czytelnika do rozstrzygania trudnych przypadków, a rozbieżność między AI i ludzkim oceniającym traktuj jako sygnał do ponownego przeczytania pracy, a nie werdykt o tym, kto ma rację.
 

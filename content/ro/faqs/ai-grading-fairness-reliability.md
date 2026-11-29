@@ -1,7 +1,7 @@
 ---
 title: "Pot folosi IA pentru a nota corect și fiabil lucrările studenților?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T16:17:19-05:00"
+updated: "2026-11-29T11:46:59-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, should-we-use-ai-detectors, checking-whether-educational-ai-works, ai-bias-fairness-education]
 weight: 84
@@ -11,11 +11,15 @@ methods: [quantitative-research, mixed-methods-research]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, assessment professionals, administrators]
 level: [higher ed]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_of: faqs/ai-grading-fairness-reliability
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-30"
@@ -57,6 +61,8 @@ Alege treapta cea mai de jos care răspunde constrângerii tale reale. Dacă vol
 Acordul depinde de tipul de item. [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat et al. (2026)]] au notat un examen de farmacie cu format mixt, susținut de 16 studenți, și au raportat o concordanță cu notarea cadrelor didactice între 0,935 și 1,000 pentru itemii cu alegere multiplă, selectează-tot-ce-se-aplică și completare de spații libere. Acordul pe răspunsurile subiective deschise a fost nesigur. Două detalii contează mai mult decât rezultatul principal. Răspunsurile corecte au fost furnizate în timpul notării, ceea ce flattează rezultatele pe itemii obiectivi, iar adăugarea unei grile nu a îmbunătățit constant acordul, ceea ce subminează presupunerea răspândită că o grilă bună transformă un LLM într-un notator consistent. Șaisprezece studenți nu pot susține o afirmație despre cursul tău. Variația din interiorul unui singur examen este constatarea transferabilă: un sistem care se descurcă la secțiunea ta cu alegere multiplă nu spune nimic despre eseurile tale.
 
 Acordul pe bandă este moderat și neuniform. [[opraise-automated-marking-ai-assessment-2026|Raportul OpRaise]] a examinat eseuri autentice de psihologie de licență și a găsit un acord între evaluatorii IA și cei umani asupra benzii de diplomă din Regatul Unit de 63% la Cambridge, 53% la Nottingham și 35% la Manchester Metropolitan. Notele au fost comprimate spre mijloc, iar extremele au fost notate cel mai puțin exact: un eseu notat 75 de un om a primit cu câteva puncte mai puțin de la fiecare sistem IA, iar un eseu notat 50, cu câteva puncte mai mult. Această comprimare este eșecul de urmărit, pentru că îi afectează exact pe studenții din vârful și din coada distribuției tale, lăsând mijlocul să pară în regulă. Acesta este un raport de proiect, nu un studiu revizuit de colegi, și este cel mai util avertisment din baza de dovezi.
+
+Câte benzi folosești stabilește plafonul înainte de orice prompt. [[kainth-classification-vs-generative-ai-grading-2026|Kainth (2026)]] raportează un acord exact de 89% pe grilele cu două benzi, care scade la 46% pe grilele cu cinci benzi și revine la 83% acolo unde modelul era încrezător, pe 39.500 de eseuri și 144 de grile. Reglementarea a început și ea să lege: poziția Ofqual din 2024 este că folosirea IA ca unic notator al muncii studentului nu respectă reglementările sale, iar EU AI Act clasifică sistemele care evaluează rezultatele învățării drept cu risc ridicat.
 
 Notele tale sunt o referință imperfectă. Instructorii nu sunt de acord între ei, iar punctajul tău anterior pe un eseu similar este o judecată, nu un adevăr de referință. Acordul cu un singur notator stabilește consistența cu acel notator, ceea ce nu este același lucru cu corectitudinea. Acolo unde miza o justifică, folosește un al doilea cititor calificat pentru a arbitra cazurile dificile și tratează un dezacord între IA și un notator uman ca un îndemn de a reciti lucrarea, nu ca un verdict despre care parte are dreptate.
 

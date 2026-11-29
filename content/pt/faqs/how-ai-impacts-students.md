@@ -1,7 +1,7 @@
 ---
 title: "Como a IA está impactando os estudantes?"
 created: "2026-08-27T07:59:08-04:00"
-updated: "2026-11-15T15:37:46-05:00"
+updated: "2026-11-29T11:25:55-05:00"
 type: faq
 connected_faqs: [does-ai-help-students-learn, study-with-ai, ai-anxiety-wellbeing, ai-guidance-children-under-13]
 weight: 82
@@ -10,10 +10,14 @@ pedagogy: [well-being]
 ethics: [equity-in-ai-education]
 audience: [learners]
 translation_of: faqs/how-ai-impacts-students
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T13:05:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -47,6 +51,8 @@ A resposta curta, em uma forma que você pode repetir para um amigo: a IA é út
 A IA pode dar [[scaffolding|scaffolding]] à compreensão quando explica, dá dicas e oferece prática no nível em que você está trabalhando, e quando mantém você fazendo a parte cognitivamente importante. Essa versão também apoia a [[help-seeking|busca por ajuda]], porque você pode fazer uma pergunta que não faria diante de uma sala ([[does-ai-help-students-learn|Usar IA realmente ajuda os estudantes a aprender?]]).
 
 Apoio personalizado, imediato e de baixo risco pode elevar a [[motivation|motivação]] e o [[student-engagement|engajamento]], e a [[self-determination-theory|teoria da autodeterminação]] explica por que a versão útil funciona: ela alimenta autonomia, competência e pertencimento. A versão inútil faz o trabalho e deixa as três intocadas. Bem usada, ela também pode construir o [[ai-literacy|letramento em IA]], a [[distributed-cognition|cognição distribuída]] e a [[metacognition|metacognição]] que as pessoas querem dizer quando falam de preparo para um mercado de trabalho integrado à IA (veja [[lodge-adaptive-capabilities-genai-future-2026|capacidades adaptativas]]). Nada disso vem de usar a ferramenta. Vem do que você faz enquanto a usa. A maioria dos estudantes recebe os efeitos bons e os ruins na mesma semana, o que é o argumento em [[student-experience|Experiência do Estudante]].
+
+O quanto você gosta de uma ferramenta é uma questão separada de se ela ajuda. 96 estudantes de graduação avaliaram uma plataforma obrigatória de discussão com IA como positiva em clareza, confiabilidade e eficiência, mas neutra em atratividade e prazer ([[colclasure-student-experience-ai-discussion-boards-2026|Colclasure et al., 2026]]), e a turma se dividiu amplamente em todas as escalas. Muitos estudantes tiraram uso real de algo de que não gostaram, então julgue a ferramenta pelo que ela faz pelo passo que você está aprendendo e não leia um sentimento morno como prova de que ela falhou.
 
 ## Guarde o passo que você está tentando aprender
 

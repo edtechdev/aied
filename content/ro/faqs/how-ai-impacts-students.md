@@ -7,13 +7,17 @@ foundations: [ai-literacy, cognitive-offloading, learner-identity]
 pedagogy: [well-being]
 ethics: [equity-in-ai-education]
 audience: [learners]
-updated: "2026-11-15T16:18:40-05:00"
+updated: "2026-11-29T11:46:59-05:00"
 type: faq
 translation_of: faqs/how-ai-impacts-students
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T13:05:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -43,6 +47,8 @@ Răspunsul scurt, într-o formă pe care o poți repeta unui prieten: IA este ut
 IA poate să ofere [[scaffolding|sprijin de tip schelă]] pentru înțelegere când explică, dă indicii și te lasă să exersezi la nivelul la care lucrezi, și când te ține să faci tu partea cognitiv importantă. Versiunea aceea sprijină și [[help-seeking|cererea de ajutor]], pentru că poți pune o întrebare pe care nu ai pune-o în fața unei săli ([[does-ai-help-students-learn|Folosirea IA îi ajută într-adevăr pe studenți să învețe?]]).
 
 Sprijinul personalizat, imediat și cu miză mică poate ridica [[motivation|motivația]] și [[student-engagement|angajamentul]], iar [[self-determination-theory|teoria autodeterminării]] explică de ce funcționează versiunea utilă: hrănește autonomia, competența și relaționarea. Versiunea inutilă face munca și le lasă pe toate trei neatinse. Folosită bine, poate construi și [[ai-literacy|alfabetizarea în IA]], [[distributed-cognition|cogniția distribuită]] și [[metacognition|metacogniția]] la care se referă oamenii când vorbesc despre pregătirea pentru un loc de muncă integrat cu IA (vezi [[lodge-adaptive-capabilities-genai-future-2026|capacitățile adaptive]]). Nimic din toate acestea nu vine din folosirea instrumentului. Vine din ce faci în timp ce îl folosești. Majoritatea studenților primesc efectele bune și pe cele rele în aceeași săptămână, ceea ce este argumentul din [[student-experience|Experiența studentului]].
+
+Cât de mult îți place un instrument este o întrebare separată de întrebarea dacă ajută. 96 de studenți la licență au evaluat pozitiv o platformă obligatorie de discuții cu IA la claritate, fiabilitate și eficiență, dar neutru la atractivitate și plăcere ([[colclasure-student-experience-ai-discussion-boards-2026|Colclasure et al., 2026]]), iar clasa s-a împărțit larg pe fiecare scală. Mulți studenți au avut folos real dintr-un lucru care nu le-a plăcut, așa că judecă instrumentul după ce face pentru pasul la care înveți și nu citi un sentiment plat ca dovadă că a eșuat.
 
 ## Păstrează pasul pe care încerci să îl înveți
 

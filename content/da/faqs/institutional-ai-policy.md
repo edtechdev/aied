@@ -9,12 +9,16 @@ research_method: [policy analysis, literature review, delphi]
 audience: [administrators, policymakers, institutions]
 level: [higher ed]
 institutions: [change-management, educational-policy-ai, governance]
-updated: "2026-11-15T16:01:30-05:00"
+updated: "2026-11-29T11:41:17-05:00"
 translation_of: faqs/institutional-ai-policy
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -57,7 +61,7 @@ Se på, hvad programmer offentliggør, når intet tvinger spørgsmålet frem. [[
 
 Emneområdet var snævrere, end mængden antyder. [[academic-integrity|Akademisk integritet]] var det hyppigste nøgleord (n = 139), foran citat (59), [[assessment|vurdering]] (50) og plagiering (38). [[ai-use-disclosure|Åbenhed om AI]] og kontraktfusk optrådte hver én gang. HIPAA optrådte fem gange, FERPA elleve, og elektroniske patientjournaler slet ikke. Lighedsvokabularet var næsten fraværende: inklusion (n = 9), tilgængelighed (n = 9), ligelig adgang (n = 2).
 
-Det er opmærksomhed uden en bindende forpligtelse bag, hvilket er den billigste defekt at rette. Tæl dine modalverber og skriv en konsekvens, hvor du mener en. Definer plagiering og forbudte anvendelser i ord, en førsteårsstuderende kan anvende. Bedøm derefter resultatet mod det instrument, [[gutowski-hurley-genai-policy-legal-education-2025|Gutowski og Hurley (2025)]] byggede: fem dimensioner med eksplicitte rubrikker, der dækker forbudsgrad, tilladelighed, pædagogisk integration, gennemsigtighed og ansvarlighed samt dybde. De fleste institutioner i deres sektor indtog generelt prohibitive positioner, mens de forbeholdt skøn til den enkelte underviser. Ingen enkelt tilgang blev accepteret, og klarhed blev selv behandlet som forudsætningen for forsvarlig håndhævelse. Deres anbefalinger er proceduremæssige: omfattende retningslinjer uanset holdning, interessenter involveret i udarbejdelsen, proaktiv træning, styring designet til at kunne tilpasse sig og revisionscyklusser.
+Det er opmærksomhed uden en bindende forpligtelse bag, hvilket er den billigste defekt at rette. Tæl dine modalverber og skriv en konsekvens, hvor du mener en. Definer plagiering og forbudte anvendelser i ord, en førsteårsstuderende kan anvende. Bedøm derefter resultatet mod det instrument, [[gutowski-hurley-genai-policy-legal-education-2025|Gutowski og Hurley (2025)]] byggede: fem dimensioner med eksplicitte [[rubrics|rubrikker]], der dækker forbudsgrad, tilladelighed, pædagogisk integration, gennemsigtighed og ansvarlighed samt dybde. De fleste institutioner i deres sektor indtog generelt prohibitive positioner, mens de forbeholdt skøn til den enkelte underviser. Ingen enkelt tilgang blev accepteret, og klarhed blev selv behandlet som forudsætningen for forsvarlig håndhævelse. Deres anbefalinger er proceduremæssige: omfattende retningslinjer uanset holdning, interessenter involveret i udarbejdelsen, proaktiv træning, styring designet til at kunne tilpasse sig og revisionscyklusser.
 
 ## Beslut, hvem der ejer det, og hvem der sidder i udvalget
 
@@ -104,6 +108,8 @@ Tre sætninger hører i dokumentet selv: hvilken evidens en afgørelse kan hvile
 ## Sig, hvad du vil måle, før du offentliggør
 
 Ingen undersøgelse i denne litteratur måler, om en institutions AI-policy ændrede studerendes adfærd, medarbejdernes praksis eller læringsudfald. Det, der findes, er beskrivende. Manikonda og Outlaw finder policysproget svagt og fejljusteret. Ashiq dokumenterer drift. Baroudi navngiver fraværet af longitudinel og kausal evidens som et gab. Eldredge et al. advarer om, at analyse af offentlige dokumenter skaber en synlighedsbias, så manglende sprog om privatliv eller lighed er et fund om offentliggjort vejledning snarere end om praksis.
+
+Den største beskrivende baseline er regional snarere end national. [[unesco-ai-higher-education-latin-america-caribbean-2026|UNESCO IESALCs undersøgelse]] af 200 videregående uddannelsesinstitutioner i 19 lande i Latinamerika og Caribien fandt, at 87 % rapporterede AI i brug mod 26 % med en formel AI-strategi, 8 % med et dedikeret budget og 9 % med en formel evalueringsmekanisme, mens 57 % ikke overvågede noget som helst. Behandl de tal som sammenligningsgrundlag for din egen institution: adoption uden en evalueringsmekanisme er det typiske tilfælde, ikke undtagelsen.
 
 To vaner følger. Vedhæft en evalueringsplan til policyen: hvad du vil måle, hvornår, og hvem der ejer fundet. Og når en kollega citerer en anden institutions policy som bevis for, at en foranstaltning virker, så tjek, om påstanden handler om et dokument eller om et udfald. [[policy-deficit-ai-sel-2026|Tran, Liu og Nguyen (2026)]] gennemgik 65 fagfællebedømte artikler om AI og [[social-emotional-learning|social-emotionel læring]] og fandt, at næsten tre fjerdedele slet ikke nævnte policyimplikationer. Af det mindretal, der gjorde, manglede de fleste den aktørspecifikke detalje, som reel policyudformning kræver: hvem der bør handle, på hvad, hvorfor, hvornår og hvordan.
 

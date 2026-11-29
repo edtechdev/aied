@@ -1,7 +1,7 @@
 ---
 title: "Kan ik AI gebruiken om het werk van studenten eerlijk en betrouwbaar te beoordelen?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T15:46:36-05:00"
+updated: "2026-11-29T11:41:17-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, should-we-use-ai-detectors, checking-whether-educational-ai-works, ai-bias-fairness-education]
 weight: 84
@@ -11,11 +11,15 @@ methods: [quantitative-research, mixed-methods-research]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, assessment professionals, administrators]
 level: [higher ed]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_of: faqs/ai-grading-fairness-reliability
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-30"
@@ -57,6 +61,8 @@ Kies de laagste trede die uw werkelijke beperking aanpakt. Als uw beoordelingsla
 Overeenstemming hangt af van het itemtype. [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat et al. (2026)]] beoordeelden een farmacie-examen met gemengde formats dat door 16 studenten was gemaakt en rapporteerden concordantie met de beoordeling door docenten tussen 0,935 en 1,000 voor multiplechoice, select-all-that-apply en invulvragen. Overeenstemming bij subjectieve open vragen was onbetrouwbaar. Twee details wegen zwaarder dan de kop. De juiste antwoorden werden tijdens de beoordeling verstrekt, wat de resultaten bij objectieve items flattert, en het toevoegen van een rubric verbeterde de overeenstemming niet consistent, wat de gangbare veronderstelling ondermijnt dat een goede rubric een LLM in een consistente beoordelaar verandert. Zestien studenten kunnen geen claim over uw vak dragen. De variatie binnen één examen is de overdraagbare bevinding: een systeem dat uw multiplechoicegedeelte aankan, zegt niets over uw essays.
 
 Bandovereenstemming is matig en ongelijk. [[opraise-automated-marking-ai-assessment-2026|Het OpRaise-rapport]] onderzocht authentieke essays van bachelorstudenten psychologie en vond overeenstemming tussen AI en menselijke beoordelaars over de Britse graadband van 63% in Cambridge, 53% in Nottingham en 35% aan Manchester Metropolitan. De cijfers werden naar het midden samengedrukt, waarbij de staarten het minst nauwkeurig werden beoordeeld: een essay dat een mens 75 gaf, kreeg van elk AI-systeem meerdere punten lager, en een essay met een 50 meerdere punten hoger. Die samendrukking is de faalwijze om op te letten, want ze treft precies de studenten boven en onder in uw verdeling, terwijl het midden er goed uitziet. Dit is een projectrapport en geen peer-reviewed trial, en het is de nuttigste waarschuwing in de bewijsbasis.
+
+Hoeveel banden u gebruikt, bepaalt het plafond nog voordat een prompt dat doet. [[kainth-classification-vs-generative-ai-grading-2026|Kainth (2026)]] rapporteert een exacte overeenstemming van 89% bij rubrieken met twee banden, die zakt naar 46% bij rubrieken met vijf banden en weer uitkomt op 83% waar het model zeker was, over 39.500 essays en 144 rubrieken. Regelgeving begint ook te binden: het standpunt van Ofqual uit 2024 is dat het gebruik van AI als enige beoordelaar van studentwerk niet voldoet aan zijn regels, en de EU AI Act classificeert systemen die leeruitkomsten evalueren als hoogrisico.
 
 Uw eigen cijfers zijn een onvolmaakte referentie. Docenten zijn het onderling oneens, en uw eerdere score op een vergelijkbaar essay is een oordeel, geen grondwaarheid. Overeenstemming met één beoordelaar stelt consistentie met die beoordelaar vast, wat niet hetzelfde is als eerlijkheid. Waar de belangen dat rechtvaardigen, gebruikt u een tweede bekwame lezer om moeilijke gevallen te beslechten, en behandelt u een meningsverschil tussen de AI en een menselijke beoordelaar als een aansporing om het werk opnieuw te lezen, niet als een uitspraak over wie gelijk heeft.
 

@@ -1,7 +1,7 @@
 ---
 title: "Voinko käyttää tekoälyä opiskelijoiden töiden arviointiin oikeudenmukaisesti ja luotettavasti?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T16:29:00-05:00"
+updated: "2026-11-29T11:46:59-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, should-we-use-ai-detectors, checking-whether-educational-ai-works, ai-bias-fairness-education]
 weight: 84
@@ -11,11 +11,15 @@ methods: [quantitative-research, mixed-methods-research]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, assessment professionals, administrators]
 level: [higher ed]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_of: faqs/ai-grading-fairness-reliability
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-30"
@@ -57,6 +61,8 @@ Valitse alin porras, joka vastaa todelliseen rajoitteeseesi. Jos arviointikuorma
 Yhdenmukaisuus riippuu tehtävätyypistä. [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat et al. (2026)]] arvioivat 16 opiskelijan suorittaman sekamuotoisen farmasian tentin ja raportoivat vastaavuuden tiedekunnan arvioinnin kanssa välillä 0,935–1,000 monivalinta-, valitse kaikki oikeat - ja täydennystehtävissä. Yhdenmukaisuus subjektiivisissa avoimissa vastauksissa oli epäluotettavaa. Kaksi yksityiskohtaa merkitsee enemmän kuin otsikkotulos. Oikeat vastaukset annettiin arvioinnin aikana, mikä imartelee objektiivisten tehtävien tuloksia, eikä rubriikin lisääminen parantanut yhdenmukaisuutta johdonmukaisesti, mikä horjuttaa yleistä oletusta, että hyvä rubriikki muuttaa LLM:n johdonmukaiseksi arvioijaksi. Kuusitoista opiskelijaa ei riitä tukemaan väitettä kurssistasi. Yhden tentin sisäinen vaihtelu on siirrettävä löydös: järjestelmä, joka hoitaa monivalintaosuutesi, ei kerro esseistäsi mitään.
 
 Luokkayhdenmukaisuus on kohtalaista ja epätasaista. [[opraise-automated-marking-ai-assessment-2026|OpRaise-raportti]] tarkasteli aitoja psykologian kandidaattitason esseitä ja havaitsi tekoälyn ja inhimillisten arvioijien välisen yhdenmukaisuuden Ison-Britannian tutkintoluokasta olevan 63 % Cambridgessa, 53 % Nottinghamissa ja 35 % Manchester Metropolitanissa. Pisteet painuivat keskikohtaa kohti, ja ääripäät arvioitiin epätarkimmin: essee, jonka ihminen arvioi 75:ksi, sai jokaiselta tekoälyjärjestelmältä useita pisteitä vähemmän, ja essee, joka arvioitiin 50:ksi, useita pisteitä enemmän. Juuri tätä painumista on varottava, koska se vahingoittaa täsmälleen jakauman ylä- ja alapään opiskelijoita ja jättää keskikohdan näyttämään hyvältä. Tämä on hankeraportti eikä vertaisarvioitu koe, ja se on näyttöpohjan hyödyllisin varoitus.
+
+Kuinka monta arvosanaluokkaa käytät asettaa katon ennen kuin mikään kehote ehtii. [[kainth-classification-vs-generative-ai-grading-2026|Kainth (2026)]] raportoi 89 %:n täsmällisen yksimielisyyden kaksiluokkaisilla rubriikeilla, joka laski 46 %:iin viisiluokkaisilla ja palautui 83 %:iin silloin, kun malli oli varma, 39 500 esseen ja 144 rubriikin joukossa. Sääntely on myös alkanut sitoa: Ofqualin vuoden 2024 kanta on, että tekoälyn käyttäminen opiskelijatyön ainoana arvioijana ei täytä sen säännöksiä, ja EU AI Act luokittelee oppimistuloksia arvioivat järjestelmät korkean riskin järjestelmiksi.
 
 Omat pisteesi ovat epätäydellinen vertailukohta. Opettajat ovat eri mieltä keskenään, ja aiempi pistemääräsi samankaltaisesta esseestä on harkinta, ei totuusperusta. Yhdenmukaisuus yhden arvioijan kanssa osoittaa johdonmukaisuutta sen arvioijan kanssa, mikä ei ole sama kuin oikeudenmukaisuus. Kun panokset sen oikeuttavat, käytä toista pätevää lukijaa ratkaisemaan vaikeat tapaukset, ja kohtele tekoälyn ja inhimillisen arvioijan erimielisyyttä kehotuksena lukea työ uudelleen eikä tuomiona siitä, kumpi on oikeassa.
 

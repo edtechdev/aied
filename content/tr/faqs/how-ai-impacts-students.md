@@ -1,7 +1,7 @@
 ---
 title: "YZ Öğrencileri Nasıl Etkiliyor?"
 created: "2026-10-14T22:50:00-04:00"
-updated: "2026-11-15T16:08:48-05:00"
+updated: "2026-11-29T11:49:42-05:00"
 type: faq
 connected_faqs: [does-ai-help-students-learn, study-with-ai, ai-anxiety-wellbeing, ai-guidance-children-under-13]
 weight: 82
@@ -10,10 +10,14 @@ pedagogy: [well-being]
 ethics: [equity-in-ai-education]
 audience: [learners]
 translation_of: faqs/how-ai-impacts-students
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T13:05:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -47,6 +51,8 @@ Kısa yanıt, bir arkadaşınıza aktarabileceğiniz biçimde: YZ, geri bildirim
 YZ, açıkladığında, ipucu verdiğinde ve size çalıştığınız düzeyde alıştırma yaptırdığında, bir de bilişsel açıdan önemli kısmı sizin yapmanızı sağladığında anlamayı [[scaffolding|iskele kurar]]. Bu sürüm [[help-seeking|yardım aramayı]] da destekler, çünkü bir odanın önünde sormayacağınız bir soruyu sorabilirsiniz ([[does-ai-help-students-learn|YZ kullanmak öğrencilerin öğrenmesine gerçekten yardımcı oluyor mu?]]).
 
 Kişiselleştirilmiş, anında ve düşük riskli destek [[motivation|motivasyon]] ve [[student-engagement|katılımı]] artırabilir; [[self-determination-theory|öz belirleme kuramı]] yararlı sürümün neden işe yaradığını açıklar: özerklik, yeterlik ve aidiyet duygusunu besler. Yararsız sürüm işi kendisi yapar ve bu üçüne hiç dokunmaz. İyi kullanıldığında, insanların YZ ile bütünleşmiş bir işyerine hazır olmaktan kastettiklerini de geliştirebilir: [[ai-literacy|YZ okuryazarlığı]], [[distributed-cognition|dağıtılmış biliş]] ve [[metacognition|üstbiliş]] (bkz. [[lodge-adaptive-capabilities-genai-future-2026|uyarlanabilir yetkinlikler]]). Bunların hiçbiri aracı kullanmaktan gelmez. Kullanırken ne yaptığınızdan gelir. Çoğu öğrenci iyi ve kötü etkileri aynı hafta içinde yaşar; [[student-experience|Öğrenci Deneyimi]] sayfasındaki sav da budur.
+
+Bir aracı ne kadar sevdiğiniz, işe yarayıp yaramadığından ayrı bir soru. Doksan altı lisans öğrencisi zorunlu bir YZ tartışma platformunu açıklık, güvenilirlik ve verimlilik açısından olumlu, çekicilik ve keyif açısından ise nötr değerlendirdi ([[colclasure-student-experience-ai-discussion-boards-2026|Colclasure ve ark., 2026]]) ve sınıf her ölçekte geniş biçimde bölündü. Pek çok öğrenci keyif almadığı bir şeyden gerçek yarar gördü, bu yüzden aracı öğrenmeye çalıştığınız adım için ne yaptığına göre yargılayın ve yavan bir hissi başarısız olduğunun kanıtı diye okumayın.
 
 ## Öğrenmeye çalıştığınız adımı kendinize saklayın
 

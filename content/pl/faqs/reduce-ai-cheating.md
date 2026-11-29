@@ -8,13 +8,17 @@ weight: 88
 audience: [instructors, assessment designers]
 foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
 assessment: [assessment]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-11-29T11:46:59-05:00"
 type: faq
 translation_of: faqs/reduce-ai-cheating
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -148,6 +152,8 @@ Szkodą wartą wyraźnego nauczania jest [[ai-misuse-learning-harm|luka między 
 **„Nie mam czasu przeprojektować kursu w tym semestrze”.** Nie trzeba przeprojektowywać kursu. Wystarczy przeprojektować jedno zadanie: jeden samodzielny krok, jedna linijka [[rubrics|rubryki]] z punktami. To zmiana na dwie godziny i właśnie ją wyróżnia przegląd 72 badań.
 
 **„Obrony ustne są niemożliwe przy 300 studentach”.** Więc nie prowadzić ich 300. Zwiększyć wagę części zamkniętej, wymagać artefaktów procesu i pobierać próbkę kontroli ustnych przy pracach, które wyglądają niespójnie z wcześniejszą pracą. Trzystu studentów nie potrzebuje 300 rozmów, żeby zmienić rachunek.
+
+Koszt przygotowania jest tą częścią, która się zmienia. Badanie typu design science wygenerowało dziesięć pytań na studenta z jego własnej pracy, uporządkowanych według poziomu Blooma i zredagowanych przez wykładowcę przed dostarczeniem, i to właśnie ta praca redakcyjna czyni wyrywkową obronę ustną kosztowną ([[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam i in., 2026]]). Jego pilotaż objął 15 studentów i nigdy nie sprawdził, czy pytania oceniają to, co wykładowca zamierzał, więc szkice pytań trzeba traktować jako materiał wyjściowy i zachować przegląd.
 
 **„Potrzebuję czegoś do pokazania biuru uczciwości akademickiej”.** Dowód procesu jest mocniejszy niż wynik detektora, bo Munoz i wsp. stwierdzili, że akta opierają się na szansie odpowiedzi i na własnych zapisach kursu. Oznaczony odsetek to zarzut. Nagrane wyjaśnienie to zapis.
 

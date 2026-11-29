@@ -9,10 +9,14 @@ audience: [instructors, assessment designers]
 foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
 assessment: [assessment]
 translation_of: faqs/reduce-ai-cheating
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -21,7 +25,7 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
-updated: "2026-11-29T03:40:00-05:00"
+updated: "2026-11-29T11:49:42-05:00"
 type: faq
 ---
 
@@ -152,6 +156,8 @@ Kisanduku cha kuteua ni tamko. Kisanduku cha kuteua kinarekodi kuwa mwanafunzi a
 **"Sina muda wa kubuni kozi upya muhula huu."** Usibuni kozi upya. Buni kazi moja upya: hatua moja isiyosaidiwa, mstari mmoja wa [[rubrics|rubriki]] wenye pointi. Hilo ni badiliko la saa mbili, na ndilo badiliko ambalo mapitio ya tafiti 72 yanataja.
 
 **"Utetezi wa mdomo hauwezekani na wanafunzi 300."** Basi usiendeshe 300 kati yao. Ipe uzito sehemu ya kitabu kimefungwa, hitaji athari za mchakato, na chukua sampuli za ukaguzi wa mdomo kwenye mawasilisho yanayoonekana kutopatana na kazi za awali. Wanafunzi mia tatu hawana haja ya mazungumzo 300 kubadilisha mahesabu.
+
+Gharama ya maandalizi ndiyo sehemu inayosonga. Utafiti wa sayansi ya ubuni ulizalisha maswali kumi kwa kila mwanafunzi kutokana na kazi ya mwanafunzi huyo mwenyewe, yakipangwa kwa ngazi ya Bloom na kuhaririwa na mhadhiri kabla ya kuwasilishwa, na hiyo ndiyo kazi ya kuandika rasimu inayofanya viva ya sampuli kuwa ghali ([[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam et al., 2026]]). Jaribio lake la awali lilihusisha wanafunzi 15 na halikupima kamwe kama maswali yanapima kile mhadhiri alikusudia, kwa hivyo chukulia maswali yaliyoandikiwa rasimu kama malighafi na ubaki na mapitio.
 
 **"Nahitaji kitu cha kuonyesha ofisi ya uadilifu."** Ushahidi wa mchakato ni imara zaidi kuliko alama ya kigunduzi, kwa sababu Munoz et al. waligundua nafasi ya kujibu na rekodi za kozi yenyewe ndivyo faili inavyotegemea. Asilimia iliyoalamishwa ni dai. Maelezo yaliyorekodiwa ni rekodi.
 

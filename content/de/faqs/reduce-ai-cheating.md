@@ -1,7 +1,7 @@
 ---
 title: "Wie kann ich KI-Betrug in meinem Kurs reduzieren?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-11-29T04:35:00-05:00"
+updated: "2026-11-29T11:25:55-05:00"
 type: faq
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education, top-10-findings-ai-education-instructors]
 connected_videos: [ai-misuse-to-collaboration]
@@ -11,10 +11,14 @@ audience: [instructors, assessment designers]
 foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
 assessment: [assessment]
 translation_of: faqs/reduce-ai-cheating
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -152,6 +156,8 @@ Ein Häkchen ist eine Erklärung. Ein Häkchen hält fest, dass eine studierende
 **„Ich habe dieses Semester keine Zeit, einen Kurs neu zu designen.“** Designen Sie nicht den Kurs neu. Designen Sie eine Aufgabe neu: ein unbeaufsichtigter Schritt, eine [[rubrics|Rasterzeile]] mit Punkten. Das ist eine Änderung von zwei Stunden, und es ist die Änderung, die der Review über 72 Studien hervorhebt.
 
 **„Mündliche Verteidigungen sind mit 300 Studierenden unmöglich.“** Dann führen Sie nicht 300 durch. Gewichten Sie die Closed-Book-Komponente, verlangen Sie Prozessartefakte und ziehen Sie mündliche Stichproben bei den Abgaben, die zu früheren Arbeiten inkonsistent wirken. Dreihundert Studierende brauchen keine 300 Gespräche, um die Kalkulation zu verändern.
+
+Der Vorbereitungsaufwand ist der Teil, der sich verschiebt. Eine Design-Science-Studie erzeugte pro studierender Person zehn Fragen aus deren eigener Abgabe, sequenziert nach Bloom-Stufe und von der Lehrperson vor der Ausgabe redaktionell bearbeitet — das ist die Entwurfsarbeit, die eine stichprobenartige mündliche Prüfung teuer macht ([[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam et al., 2026]]). Ihr Pilot umfasste 15 Studierende und prüfte nie, ob die Fragen messen, was die Lehrperson beabsichtigt hatte; behandeln Sie entworfene Fragen deshalb als Rohmaterial und behalten Sie die Prüfung bei.
 
 **„Ich brauche etwas, das ich dem Integritätsbüro zeigen kann.“** Prozessbelege sind stärker als ein Detektorwert, weil Munoz et al. fanden, dass die Gelegenheit zur Stellungnahme und die eigenen Aufzeichnungen des Kurses das sind, worauf die Akte ruht. Ein markierter Prozentsatz ist ein Vorwurf. Eine protokollierte Erklärung ist ein Beleg.
 

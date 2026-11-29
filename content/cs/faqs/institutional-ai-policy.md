@@ -9,12 +9,16 @@ research_method: [policy analysis, literature review, delphi]
 audience: [administrators, policymakers, institutions]
 level: [higher ed]
 institutions: [change-management, educational-policy-ai, governance]
-updated: "2026-11-15T16:18:55-05:00"
+updated: "2026-11-29T11:46:59-05:00"
 translation_of: faqs/institutional-ai-policy
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -57,7 +61,7 @@ Podívejte se, co programy zveřejňují, když je k otázce nic nenutí. [[inst
 
 Témata byla užší, než objem naznačuje. [[academic-integrity|Akademická integrita]] byla nejčastějším klíčovým slovem (n = 139), před citováním (59), [[assessment|hodnocením]] (50) a plagiátorstvím (38). [[ai-use-disclosure|Zveřejnění použití AI]] a smluvní podvádění se objevily jednou. HIPAA se objevila pětkrát, FERPA jedenáctkrát a elektronické zdravotní záznamy se neobjevily vůbec. Slovník rovnosti byl téměř nepřítomný: inkluze (n = 9), přístupnost (n = 9), rovný přístup (n = 2).
 
-To je pozornost bez závazku za ní, což je nejlevnější vada k opravě. Spočítejte modální slovesa a napište důsledek tam, kde nějaký myslíte. Definujte plagiátorství a zakázané použití slovy, která student prvního ročníku dokáže použít. Pak výsledek ohodnoťte nástrojem, který postavili [[gutowski-hurley-genai-policy-legal-education-2025|Gutowski a Hurley (2025)]]: pět dimenzí s explicitními rubrikami, pokrývajících zákazovost, permisivnost, vzdělávací integraci, transparentnost a odpovědnost, a hloubku. Většina institucí v jejich sektoru zaujala obecně zákazové pozice a zároveň si vyhradila diskreci pro jednotlivé vyučující. Žádný jediný přístup nebyl přijat a jasnost sama byla brána jako předpoklad obhajitelného vymáhání. Jejich doporučení jsou procesní: komplexní směrnice bez ohledu na postoj, zainteresované strany zapojené do psaní, proaktivní školení, správa navržená tak, aby se přizpůsobovala, a cykly revizí.
+To je pozornost bez závazku za ní, což je nejlevnější vada k opravě. Spočítejte modální slovesa a napište důsledek tam, kde nějaký myslíte. Definujte plagiátorství a zakázané použití slovy, která student prvního ročníku dokáže použít. Pak výsledek ohodnoťte nástrojem, který postavili [[gutowski-hurley-genai-policy-legal-education-2025|Gutowski a Hurley (2025)]]: pět dimenzí s explicitními [[rubrics|rubrikami]], pokrývajících zákazovost, permisivnost, vzdělávací integraci, transparentnost a odpovědnost, a hloubku. Většina institucí v jejich sektoru zaujala obecně zákazové pozice a zároveň si vyhradila diskreci pro jednotlivé vyučující. Žádný jediný přístup nebyl přijat a jasnost sama byla brána jako předpoklad obhajitelného vymáhání. Jejich doporučení jsou procesní: komplexní směrnice bez ohledu na postoj, zainteresované strany zapojené do psaní, proaktivní školení, správa navržená tak, aby se přizpůsobovala, a cykly revizí.
 
 ## Rozhodněte, kdo to vlastní a kdo sedí ve výboru
 
@@ -104,6 +108,8 @@ Tři věty patří přímo do dokumentu: o jaké důkazy se zjištění může o
 ## Řekněte, co budete měřit, dřív než to zveřejníte
 
 Žádná studie v tomto korpusu neměří, zda politika AI nějaké instituce změnila chování studentů, praxi personálu nebo výsledky učení. Co existuje, je popisné. Manikonda a Outlaw nacházejí jazyk politik slabý a nevyvážený. Ashiq dokumentuje drift. Baroudi pojmenovává absenci longitudinálních a kauzálních důkazů jako mezeru. Eldredge a kol. varují, že analýza veřejných dokumentů vytváří zkreslení viditelnosti, takže chybějící jazyk o soukromí nebo rovnosti je zjištění o zveřejněném vedení, ne o praxi.
+
+Největší popisná základna je regionální, nikoli národní. [[unesco-ai-higher-education-latin-america-caribbean-2026|Průzkum UNESCO IESALC]] mezi 200 institucemi vysokého školství v 19 zemích Latinské Ameriky a Karibiku zjistil, že 87 % uvádí AI v použití, proti 26 % s formální strategií AI, 8 % s vyčleněným rozpočtem a 9 % s jakýmkoli formálním mechanismem hodnocení, zatímco 57 % nesledovalo vůbec nic. Ta čísla berte jako srovnávací soubor pro svou instituci: přijetí bez mechanismu hodnocení je typický případ, ne odchylka.
 
 Z toho plynou dva návyky. Připojte k politice plán hodnocení: co budete měřit, kdy a kdo vlastní zjištění. A když kolega cituje politiku jiné instituce jako důkaz, že opatření funguje, ověřte, zda tvrzení je o dokumentu, nebo o výsledku. [[policy-deficit-ai-sel-2026|Tran, Liu a Nguyen (2026)]] prošli 65 recenzovaných prací o AI a [[social-emotional-learning|socioemočním učení]] a zjistili, že téměř tři čtvrtiny nezmínily žádné politické implikace. Z menšiny, která je zmínila, většině chyběl detail specifický pro aktéra, který skutečná tvorba politik potřebuje: kdo má jednat, na co, proč, kdy a jak.
 

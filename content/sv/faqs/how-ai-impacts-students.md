@@ -7,13 +7,17 @@ foundations: [ai-literacy, cognitive-offloading, learner-identity]
 pedagogy: [well-being]
 ethics: [equity-in-ai-education]
 audience: [learners]
-updated: "2026-11-15T16:03:31-05:00"
+updated: "2026-11-29T11:40:30-05:00"
 type: faq
 translation_of: faqs/how-ai-impacts-students
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T13:05:00-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -43,6 +47,8 @@ Det korta svaret, i en form du kan upprepa för en vän: AI är användbart där
 AI kan [[scaffolding|stötta]] förståelse när det förklarar, ger ledtrådar och ger dig övning på den nivå du arbetar på, och när det håller dig kvar vid den kognitivt viktiga delen. Den versionen stöder också [[help-seeking|hjälpsökande]], eftersom du kan ställa en fråga du inte skulle ställa inför en hel sal ([[does-ai-help-students-learn|Hjälper AI-användning faktiskt studenter att lära sig?]]).
 
 Personligt, omedelbart stöd med låg insats kan höja [[motivation|motivationen]] och [[student-engagement|engagemang]], och [[self-determination-theory|självbestämmandeteorin]] förklarar varför den användbara versionen fungerar: den när autonomi, kompetens och samhörighet. Den oanvändbara versionen gör jobbet och lämnar alla tre orörda. Rätt använt kan det också bygga den [[ai-literacy|AI-kompetens]], [[distributed-cognition|distribuerade kognition]] och [[metacognition|metakognition]] som folk menar när de talar om beredskap för en AI-integrerad arbetsplats (se [[lodge-adaptive-capabilities-genai-future-2026|adaptiva förmågor]]). Inget av det kommer från att använda verktyget. Det kommer från vad du gör medan du använder det. De flesta studenter får de goda och de dåliga effekterna i samma vecka, vilket är argumentet på [[student-experience|Studentupplevelsen]].
+
+Hur mycket du gillar ett verktyg är en annan fråga än om det hjälper. Nittioosex studenter på grundnivå bedömde en obligatorisk AI-plattform för diskussioner som positiv när det gäller tydlighet, pålitlighet och effektivitet men neutral när det gäller attraktivitet och nöje ([[colclasure-student-experience-ai-discussion-boards-2026|Colclasure m.fl., 2026]]), och klassen delade sig brett på varje skala. Många studenter fick verklig nytta av något de inte uppskattade, så bedöm verktyget efter vad det gör för steget du lär dig och läs inte en platt känsla som bevis för att det misslyckades.
 
 ## Behåll steget du försöker lära dig
 
@@ -113,4 +119,3 @@ Den emotionella sidan kan också vara god. I en [[qualitative-research|kvalitati
 ## Vart du går härnäst
 
 [[does-ai-help-students-learn|Hjälper AI-användning faktiskt studenter att lära sig?]] är evidensfrågan bakom de här svaren, och [[study-with-ai|att studera med AI]] täcker arbetsrutiner. [[ai-anxiety-wellbeing|AI, ångest och välbefinnande]] tar ångestsidan vidare, och [[guardrails|skyddsräcken]] förklarar hur ett stöd blir en ersättning. Kursdesignperspektivet finns i [[incorporating-ai-literacy|Hur ska jag integrera AI-kompetens]] och [[ai-literacy-evidence|Vad säger evidensen om insatser för AI-kompetens i högre utbildning?]].
-

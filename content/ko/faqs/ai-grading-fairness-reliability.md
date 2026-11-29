@@ -1,7 +1,7 @@
 ---
 title: "AI로 학생 과제를 공정하고 신뢰롭게 채점할 수 있을까요?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T15:38:46-05:00"
+updated: "2026-11-29T11:25:55-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, should-we-use-ai-detectors, checking-whether-educational-ai-works, ai-bias-fairness-education]
 weight: 84
@@ -11,11 +11,15 @@ methods: [quantitative-research, mixed-methods-research]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, assessment professionals, administrators]
 level: [higher ed]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_of: faqs/ai-grading-fairness-reliability
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-30"
@@ -57,6 +61,8 @@ ai_assist:
 일치도는 문항 유형에 달려 있습니다. [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat 등(2026)]]은 학생 16명이 치른 혼합 형식 약학 시험을 채점하고, 객관식, 모두 고르기, 빈칸 채우기 문항에서 교수 채점과의 일치도가 0.935에서 1.000 사이라고 보고했습니다. 주관적 개방형 응답에서의 일치는 신뢰할 수 없었습니다. 두 가지 세부가 표제보다 중요합니다. 채점 중에 정답이 제공되었고, 그것은 객관식 문항 결과를 실제보다 좋게 만듭니다. 그리고 루브릭을 추가해도 일치도가 일관되게 개선되지 않았고, 그것은 좋은 루브릭이 LLM을 일관된 채점자로 바꾼다는 흔한 가정을 약화합니다. 학생 16명으로는 여러분의 강좌에 관한 주장을 지지할 수 없습니다. 전이 가능한 발견은 한 시험 안에서의 변이입니다. 여러분의 객관식 구획을 처리하는 시스템은 여러분의 에세이에 관해 아무것도 말하지 않습니다.
 
 밴드 일치도는 중간 정도이고 고르지 않습니다. [[opraise-automated-marking-ai-assessment-2026|OpRaise 보고서]]는 실제 학부 심리학 에세이를 검토하고, 영국 학위 등급 밴드에 대한 AI와 인간 채점자의 일치율이 케임브리지 63%, 노팅엄 53%, 맨체스터 메트로폴리탄 35%라고 밝혔습니다. 점수는 중간으로 압축되었고, 양 극단이 가장 부정확하게 채점되었습니다. 인간이 75점을 준 에세이는 모든 AI 시스템이 몇 점 낮게 채점했고, 50점을 받은 에세이는 몇 점 높게 채점되었습니다. 그 압축이 바로 주시해야 할 실패입니다. 그것은 분포의 위와 아래에 있는 학생들을 정확히 훼손하면서 중간은 괜찮아 보이게 두기 때문입니다. 이것은 동료 심사를 거친 시험이 아니라 프로젝트 보고서이며, 증거 기반 안에서 가장 유용한 경고입니다.
+
+몇 개의 밴드를 쓰는지가 어떤 프롬프트보다 먼저 상한을 정합니다. [[kainth-classification-vs-generative-ai-grading-2026|Kainth(2026)]]는 39,500편의 에세이와 144개의 루브릭에서 2개 밴드 루브릭의 정확 일치율 89%가 5개 밴드 루브릭에서 46%로 떨어지고, 모델이 확신한 경우에는 83%로 회복된다고 보고합니다. 규제도 구속력을 갖기 시작했습니다. Ofqual의 2024년 입장은 AI를 학생 작업의 단독 채점자로 쓰는 것이 그 규정을 준수하지 않는다는 것이고, EU AI Act는 학습 성과를 평가하는 시스템을 고위험으로 분류합니다.
 
 여러분 자신의 점수는 불완전한 준거입니다. 교수자들은 서로 의견이 다르고, 비슷한 에세이에 대한 여러분의 이전 점수는 판단이지 정답이 아닙니다. 한 채점자와의 일치는 그 채점자와의 일관성을 세울 뿐이며, 공정성과 같은 것은 아닙니다. 사안이 그것을 정당화한다면 어려운 사례를 판정할 두 번째 자격 있는 채점자를 두고, AI와 인간 채점자의 불일치는 어느 쪽이 옳은지에 대한 평결이 아니라 과제를 다시 읽으라는 신호로 다루십시오.
 

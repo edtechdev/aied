@@ -1,7 +1,7 @@
 ---
 title: "Comment rédiger et mettre en œuvre une politique institutionnelle sur l'IA ?"
 created: "2026-09-22T19:12:18-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T11:25:55-05:00"
 weight: 65
 type: faq
 connected_faqs: [course-ai-policy, equity-ethics-pedagogical-safety-research, adopting-ai-options-and-issues]
@@ -10,11 +10,15 @@ research_method: [policy analysis, literature review, delphi]
 audience: [administrators, policymakers, institutions]
 level: [higher ed]
 institutions: [change-management, educational-policy-ai, governance]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_of: faqs/institutional-ai-policy
 translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -116,6 +120,8 @@ Trois phrases appartiennent au document lui-même : sur quelles preuves une conc
 ## Dire ce que vous mesurerez avant de publier
 
 Aucune étude de ce corpus ne mesure si la politique d'IA d'un établissement a changé le comportement des étudiants, les pratiques du personnel ou les résultats d'apprentissage. Ce qui existe est descriptif. Manikonda et Outlaw trouvent un langage politique faible et mal aligné. Ashiq documente la dérive. Baroudi nomme l'absence de données longitudinales et causales comme une lacune. Eldredge et al. avertissent qu'analyser des documents publics crée un biais de visibilité, de sorte que l'absence de langage sur la confidentialité ou l'équité est une conclusion sur les orientations publiées plutôt que sur les pratiques.
+
+La plus grande base descriptive de référence est régionale plutôt que nationale. [[unesco-ai-higher-education-latin-america-caribbean-2026|L'enquête de l'UNESCO IESALC]] auprès de 200 établissements d'enseignement supérieur de 19 pays d'Amérique latine et des Caraïbes a trouvé 87% d'établissements déclarant une IA en usage, contre 26% dotés d'une stratégie formelle en matière d'IA, 8% d'un budget dédié et 9% d'un mécanisme d'évaluation formel, tandis que 57% ne surveillaient rien du tout. Traitez ces chiffres comme l'ensemble de comparaison pour votre propre établissement : l'adoption sans mécanisme d'évaluation est le cas le plus courant, pas l'exception.
 
 Deux habitudes en découlent. Attachez un plan d'évaluation à la politique : ce que vous mesurerez, quand, et qui détient le résultat. Et quand un collègue cite la politique d'un autre établissement comme preuve qu'une mesure fonctionne, vérifiez si l'affirmation porte sur un document ou sur un résultat. [[policy-deficit-ai-sel-2026|Tran, Liu et Nguyen (2026)]] ont examiné 65 articles évalués par les pairs sur l'IA et l'[[social-emotional-learning|apprentissage socio-émotionnel]] et ont trouvé que près des trois quarts ne mentionnaient aucune implication politique. Parmi la minorité qui le faisait, la plupart manquaient du détail propre aux acteurs dont la vraie fabrique des politiques a besoin : qui devrait agir, sur quoi, pourquoi, quand et comment.
 

@@ -2,14 +2,14 @@
 title: "Vibe-Coding Center"
 created: "2026-11-13T08:43:40-05:00"
 type: resource
-summary: "Przewodnik terenowy dla edukatora po budowaniu statycznej strony edukacyjnej z asystentem kodującym AI: trzy pliki instrukcji Markdown o projekcie, bezpieczeństwie i prywatności studentów, z czytelnymi przewodnikami i pakietem do pobrania."
+summary: "Przewodnik terenowy dla edukatora po budowaniu statycznej strony edukacyjnej z asystentem kodującym AI: cztery pliki instrukcji Markdown o projekcie, bezpieczeństwie, prywatności studentów i naprawie, a do tego biblioteka umiejętności gotowych dla agenta i pakiet do pobrania."
 url: https://mguhlin.github.io/vcc/
 source_code: https://github.com/mguhlin/vcc
 author: "Miguel Guhlin"
 resource_type: [ebook or guide, collection of tools]
 access: [free]
 license: "MIT"
-last_verified: "2026-11-13"
+last_verified: "2026-11-24"
 foundations: [ai-literacy, learning-design, design-thinking]
 technology: [generative-ai, open-source, vibe-coding]
 ethics: [accessibility, privacy]
@@ -17,15 +17,20 @@ audience: [instructors, instructional designers, faculty developers]
 level: [k 12, higher ed]
 connected_resources: [vibes-diy, fpds-apps-and-resources]
 translation_of: resources/vibe-coding-center
-source_updated: "2026-11-13T12:45:00-05:00"
+source_updated: "2026-11-24T09:45:00-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, ai-literacy, accessibility, learning-design, design-thinking, generative-ai, privacy]
+updated: "2026-11-29T11:46:59-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -34,7 +39,9 @@ connected_concepts: [vibe-coding, ai-literacy, accessibility, learning-design, d
 
 ## Co można z tym zrobić
 
-Trzy pliki instrukcji niosą wskazówki: `WEB_DESIGN.md`, `EDU_COMPLIANCE.md` i `securevcc.md`. Pobierz je do katalogu głównego projektu, wypełnij szablon briefu projektu, a potem poproś asystenta o odczytanie i zastosowanie wszystkich trzech; przewodnik mówi wprost, że obecność nie jest aktywacją, więc pliki trzeba wymienić w żądaniu. Czytelne przewodniki objaśniają każdy z nich, w tym przejście „Trzy zasadnicze kontrole przed udostępnieniem”: zbieraj mniej danych studentów, sprawdź odsłonięty klucz API i dopasuj projekt narzędzia do jego zadania uczenia się. Kompletny pakiet dodaje samą stronę, pakiet promptów, przegląd przed publikacją i skrypty przebudowy, z manifestem SHA-256 dla pobrania.
+Cztery pliki instrukcji niosą wskazówki: `WEB_DESIGN.md`, `EDU_COMPLIANCE.md`, `securevcc.md` oraz nowszy czwarty przewodnik, Vibe-Code Rescue, do stabilizowania projektu, który wciąż się psuje. Pobierz je do katalogu głównego projektu razem z wypełnionym `PROJECT_BRIEF.md`, który zapisuje, co budujesz i komu to służy, a potem poproś asystenta o odczytanie i zastosowanie wszystkich czterech; przewodnik mówi wprost, że obecność nie jest aktywacją, więc pliki trzeba wymienić w żądaniu. Czytelne przewodniki objaśniają każdy z nich, w tym przejście „Cztery kontrole przed udostępnieniem”: zbieraj mniej danych studentów, sprawdź odsłonięty klucz API, dopasuj projekt narzędzia do jego zadania uczenia się oraz odtwórz i napraw błąd, zanim zaufasz poprawce.
+
+Obok przewodników znajduje się biblioteka 25 umiejętności wielokrotnego użytku obejmujących przepływy pracy nad uczeniem się, pisaniem, dowodami i tworzeniem aplikacji; każda z nich jest dostarczona jako Markdown z promptem konfiguracyjnym i promptem użycia, a do tego szkice koncepcyjne i ilustracje tytułowe, które podpowiadają, a nie dostarczają gotowych aplikacji. Każdą umiejętność można też utworzyć w projekcie jako umiejętność agenta. Kompletny pakiet zawiera cztery wyróżnione przewodniki, 29 plików umiejętności gotowych dla agenta, licząc same przewodniki, pliki referencyjne i proweniencyjne SecureVCC, przykładowe pliki wskaźnikowe dla `AGENTS.md` i `CLAUDE.md`, grafikę tytułową i oba objaśnienia wizualne oraz źródło strony ze skryptami przeglądu zasobów i przebudowy. Obok pobrania znajduje się manifest SHA-256, a czytanie nie wymaga konta.
 
 Towarzysząca strona [przykładów EduSynth Hub](https://mguhlin.github.io/funquiz/examples.html) pokazuje wyniki jako działające narzędzia statyczne, a nie zrzuty ekranu: generator biletów wyjściowych, który pisze pytanie na wybranym poziomie taksonomii SOLO, portfolio studenta będące pojedynczym plikiem HTML na GitHub Pages oraz przeszukiwalna biblioteka zasobów rozwoju zawodowego — wszystko działa po stronie klienta, bez logowania do LMS.
 
@@ -44,4 +51,4 @@ Nauczyciele i [[learning-design|projektanci nauczania]] w K-12 i szkolnictwie wy
 
 ## Uwagi i zastrzeżenia
 
-Centrum jest wskazówką, a nie produktem zgodności: strona nie rości sobie zgodności z własnym celem WCAG 2.2 AA, na pytanie „czy użycie tych plików czyni moją stronę zgodną?” odpowiada nie, i mówi, że przegląd inżynierski nie zastępuje autoryzacji szkoły ani przeglądu prawnego. Półka bezpieczeństwa wskazuje axe-core, Gitleaks, ZAP i Playwright; to odniesienia, a nie dołączone oprogramowanie, a te inwazyjne są przeznaczone dla celu jednorazowego lub wyraźnie autoryzowanego. Czytanie nie wymaga konta. Przebudowa stron HTML wymaga Pythona i `markdown-it-py`, co jest zależnością budowania, a nie zależnością odwiedzającego. Repozytorium ma licencję MIT, natomiast grafiki osób trzecich i linkowane projekty zachowują własne warunki, opisane w `CREDITS.md`.
+Centrum jest wskazówką, a nie produktem zgodności: przewodnik edukacyjny oddziela zabezpieczenia inżynierskie od przeglądu prawnego i autoryzacji szkoły, więc przegląd inżynierski nie zastępuje żadnego z nich. Przewodnik bezpieczeństwa prosi o dowody ze źródeł i bezpieczne testy syntetyczne, zamiast traktować ukryty przycisk, działające logowanie albo czysty raport skanera jako dowód, że prywatne informacje są chronione. Przebudowa opublikowanych stron HTML wymaga Pythona i zależności wymienionej w `requirements.txt`, co jest zależnością budowania, a nie zależnością odwiedzającego. Repozytorium ma licencję MIT, natomiast grafiki osób trzecich i linkowane projekty zachowują własne warunki, opisane w `CREDITS.md`; strona przypisuje dopracowanie projektu unslop autorstwa Damira Sokolovsky'ego na licencji CC BY 4.0.

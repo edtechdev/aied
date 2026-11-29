@@ -9,12 +9,16 @@ research_method: [policy analysis, literature review, delphi]
 audience: [administrators, policymakers, institutions]
 level: [higher ed]
 institutions: [change-management, educational-policy-ai, governance]
-updated: "2026-11-15T16:07:04-05:00"
+updated: "2026-11-29T11:41:17-05:00"
 translation_of: faqs/institutional-ai-policy
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -57,7 +61,7 @@ Hãy xem các chương trình công bố gì khi không có gì buộc họ ph�
 
 Nội dung hẹp hơn khối lượng gợi ý. Liêm chính học thuật là từ khóa xuất hiện nhiều nhất (n = 139), trên trích dẫn (59), [[assessment|đánh giá]] (50) và đạo văn (38). [[ai-use-disclosure|Việc công khai dùng AI]] và gian lận hợp đồng mỗi thứ xuất hiện một lần. HIPAA xuất hiện năm lần, FERPA mười một lần, và hồ sơ sức khỏe điện tử không xuất hiện lần nào. Từ vựng về công bằng gần như vắng mặt: tính bao gồm (n = 9), khả năng tiếp cận (n = 9), tiếp cận công bằng (n = 2).
 
-Đó là sự chú ý mà không có cam kết ràng buộc phía sau, và đây là khiếm khuyết rẻ nhất để sửa. Hãy đếm các động từ tình thái của bạn và viết một hệ quả ở chỗ bạn muốn có một hệ quả. Định nghĩa đạo văn và các cách dùng bị cấm bằng những từ mà một sinh viên năm nhất áp dụng được. Rồi cho điểm kết quả theo công cụ mà [[gutowski-hurley-genai-policy-legal-education-2025|Gutowski và Hurley (2025)]] đã xây: năm chiều với thang đánh giá rõ ràng, bao gồm mức độ cấm, mức độ cho phép, tích hợp giáo dục, minh bạch và trách nhiệm giải trình, và độ sâu. Phần lớn các cơ sở trong ngành của họ đưa ra vị thế nhìn chung là cấm đoán trong khi vẫn dành quyền tùy nghi cho từng giảng viên. Không có cách tiếp cận nào được chấp nhận, và bản thân sự rõ ràng được xem là điều kiện tiên quyết cho việc thực thi bảo vệ được. Các khuyến nghị của họ mang tính thủ tục: hướng dẫn toàn diện bất kể lập trường của bạn, các bên liên quan tham gia soạn thảo, đào tạo chủ động, quản trị được thiết kế để linh hoạt, và các chu kỳ rà soát.
+Đó là sự chú ý mà không có cam kết ràng buộc phía sau, và đây là khiếm khuyết rẻ nhất để sửa. Hãy đếm các động từ tình thái của bạn và viết một hệ quả ở chỗ bạn muốn có một hệ quả. Định nghĩa đạo văn và các cách dùng bị cấm bằng những từ mà một sinh viên năm nhất áp dụng được. Rồi cho điểm kết quả theo công cụ mà [[gutowski-hurley-genai-policy-legal-education-2025|Gutowski và Hurley (2025)]] đã xây: năm chiều với [[rubrics|thang đánh giá]] rõ ràng, bao gồm mức độ cấm, mức độ cho phép, tích hợp giáo dục, minh bạch và trách nhiệm giải trình, và độ sâu. Phần lớn các cơ sở trong ngành của họ đưa ra vị thế nhìn chung là cấm đoán trong khi vẫn dành quyền tùy nghi cho từng giảng viên. Không có cách tiếp cận nào được chấp nhận, và bản thân sự rõ ràng được xem là điều kiện tiên quyết cho việc thực thi bảo vệ được. Các khuyến nghị của họ mang tính thủ tục: hướng dẫn toàn diện bất kể lập trường của bạn, các bên liên quan tham gia soạn thảo, đào tạo chủ động, quản trị được thiết kế để linh hoạt, và các chu kỳ rà soát.
 
 ## Quyết định ai sở hữu nó và ai ngồi trong ủy ban
 
@@ -104,6 +108,8 @@ Ba câu thuộc về chính văn bản: một kết luận có thể dựa trên
 ## Nói bạn sẽ đo gì trước khi công bố
 
 Không có nghiên cứu nào trong kho văn bản này đo xem chính sách AI của một cơ sở có làm thay đổi hành vi sinh viên, thực hành của nhân viên hay kết quả học tập hay không. Những gì hiện có là mô tả. Manikonda và Outlaw thấy ngôn ngữ chính sách yếu và lệch. Ashiq ghi nhận sự trôi dạt. Baroudi nêu sự vắng mặt của bằng chứng dọc và bằng chứng nhân quả như một khoảng trống. Eldredge và cộng sự cảnh báo rằng phân tích văn bản công khai tạo ra thiên lệch khả kiến, nên việc thiếu ngôn ngữ về quyền riêng tư hay công bằng là một phát hiện về hướng dẫn đã công bố chứ không phải về thực hành.
+
+Mốc mô tả lớn nhất mang tính khu vực chứ không phải quốc gia. [[unesco-ai-higher-education-latin-america-caribbean-2026|Khảo sát của UNESCO IESALC]] trên 200 cơ sở giáo dục đại học ở 19 quốc gia Mỹ Latinh và Caribe cho thấy 87% báo cáo có dùng AI, so với 26% có một chiến lược AI chính thức, 8% có ngân sách riêng và 9% có bất kỳ cơ chế đánh giá chính thức nào, trong khi 57% không theo dõi gì cả. Hãy coi những con số đó là tập so sánh cho cơ sở của chính bạn: việc áp dụng mà không có cơ chế đánh giá là trường hợp phổ biến nhất, không phải ngoại lệ.
 
 Hai thói quen đi theo. Gắn một kế hoạch đánh giá vào chính sách: bạn sẽ đo gì, khi nào, và ai sở hữu phát hiện. Và khi một đồng nghiệp trích dẫn chính sách của cơ sở khác như bằng chứng rằng một biện pháp hiệu quả, hãy kiểm tra xem khẳng định đó nói về một văn bản hay về một kết quả. [[policy-deficit-ai-sel-2026|Tran, Liu và Nguyen (2026)]] tổng quan 65 bài báo bình duyệt về AI và [[social-emotional-learning|học tập cảm xúc xã hội]] và thấy gần ba phần tư không nhắc tới hệ quả chính sách nào. Trong số thiểu số có nhắc, phần lớn thiếu chi tiết về chủ thể mà việc làm chính sách thực sự cần: ai nên hành động, về cái gì, vì sao, khi nào và như thế nào.
 

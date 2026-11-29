@@ -9,12 +9,16 @@ research_method: [policy analysis, literature review, delphi]
 audience: [administrators, policymakers, institutions]
 level: [higher ed]
 institutions: [change-management, educational-policy-ai, governance]
-updated: "2026-11-15T16:25:22-05:00"
+updated: "2026-11-29T11:46:59-05:00"
 translation_of: faqs/institutional-ai-policy
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -57,7 +61,7 @@ Katso, mitä ohjelmat julkaisevat, kun mikään ei pakota kysymään. [[institut
 
 Aihepiiri oli kapeampi kuin määrä antaa ymmärtää. [[academic-integrity|Akateeminen rehellisyys]] oli yleisin avainsana (n = 139), ennen viittaamista (59), [[assessment|arviointia]] (50) ja plagiointia (38). [[ai-use-disclosure|Tekoälyn käytön ilmoittaminen]] ja sopimushuijaus esiintyivät kumpikin kerran. HIPAA esiintyi viisi kertaa, FERPA yksitoista, eivätkä sähköiset potilastiedot lainkaan. Yhdenvertaisuussanasto oli lähes poissa: inkluusio (n = 9), saavutettavuus (n = 9), yhdenvertainen pääsy (n = 2).
 
-Se on huomiota ilman sitovaa sitoumusta, ja se on halvin korjattava puute. Laske modaaliverbisi ja kirjoita seuraus, kun sellaisen tarkoitat. Määrittele plagiointi ja kielletyt käytöt sanoin, joita ensimmäisen vuoden opiskelija osaa soveltaa. Pisteytä sitten tulos [[gutowski-hurley-genai-policy-legal-education-2025|Gutowskin ja Hurleyn (2025)]] rakentamalla välineellä: viisi ulottuvuutta eksplisiittisine arviointikriteereineen, kattaen kieltävyyden, sallivuuden, koulutuksellisen integraation, läpinäkyvyyden ja vastuullisuuden sekä syvyyden. Useimmat sektorinsa instituutiot ottivat yleisesti kieltäviä kantoja jättäen harkintavallan yksittäisille opettajille. Yhtään lähestymistapaa ei hyväksytty, ja selkeyttä itseään pidettiin puolustettavan täytäntöönpanon edellytyksenä. Heidän suosituksensa ovat menettelyllisiä: kattavat ohjeet kannasta riippumatta, sidosryhmät mukaan luonnosteluun, ennakoiva koulutus, joustavaksi suunniteltu hallinto ja tarkastussykleistä huolehtiminen.
+Se on huomiota ilman sitovaa sitoumusta, ja se on halvin korjattava puute. Laske modaaliverbisi ja kirjoita seuraus, kun sellaisen tarkoitat. Määrittele plagiointi ja kielletyt käytöt sanoin, joita ensimmäisen vuoden opiskelija osaa soveltaa. Pisteytä sitten tulos [[gutowski-hurley-genai-policy-legal-education-2025|Gutowskin ja Hurleyn (2025)]] rakentamalla välineellä: viisi ulottuvuutta eksplisiittisine [[rubrics|arviointikriteereineen]], kattaen kieltävyyden, sallivuuden, koulutuksellisen integraation, läpinäkyvyyden ja vastuullisuuden sekä syvyyden. Useimmat sektorinsa instituutiot ottivat yleisesti kieltäviä kantoja jättäen harkintavallan yksittäisille opettajille. Yhtään lähestymistapaa ei hyväksytty, ja selkeyttä itseään pidettiin puolustettavan täytäntöönpanon edellytyksenä. Heidän suosituksensa ovat menettelyllisiä: kattavat ohjeet kannasta riippumatta, sidosryhmät mukaan luonnosteluun, ennakoiva koulutus, joustavaksi suunniteltu hallinto ja tarkastussykleistä huolehtiminen.
 
 ## Päätä, kuka sen omistaa ja ketkä komiteassa istuvat
 
@@ -104,6 +108,8 @@ Kolme lausetta kuuluu itse asiakirjaan: mihin näyttöön löydös voi nojata, e
 ## Sano, mitä mittaat, ennen kuin julkaiset
 
 Mikään tämän aineiston tutkimus ei mittaa, muuttiko instituution tekoälyperiaate opiskelijoiden käyttäytymistä, henkilöstön käytäntöjä tai oppimistuloksia. Olemassa oleva on kuvailevaa. Manikonda ja Outlaw löytävät periaatekielen heikkona ja epäsuhtaisena. Ashiq dokumentoi ajautumisen. Baroudi nimeää pitkittäis- ja kausaalinäytön puutteen aukoksi. Eldredge ym. varoittavat, että julkisten asiakirjojen analysointi luo näkyvyysharhan, joten puuttuva yksityisyys- tai yhdenvertaisuuskieli on löydös julkaistusta ohjauksesta eikä käytännöstä.
+
+Suurin kuvaileva vertailuaineisto on alueellinen eikä kansallinen. [[unesco-ai-higher-education-latin-america-caribbean-2026|UNESCO IESALCin kysely]] 200 korkeakouluinstituutiosta 19 maassa Latinalaisessa Amerikassa ja Karibiassa havaitsi, että 87 % raportoi tekoälyn olevan käytössä, kun taas 26 %:lla oli muodollinen tekoälystrategia, 8 %:lla oma budjetti ja 9 %:lla jonkinlainen muodollinen arviointimekanismi, ja 57 % ei seurannut mitään. Pidä näitä lukuja oman instituutiosi vertailuaineistona: käyttöönotto ilman arviointimekanismia on tyypillisin tapaus, ei poikkeus.
 
 Siitä seuraa kaksi tottumusta. Liitä periaatteeseen arviointisuunnitelma: mitä mittaat, milloin ja kuka omistaa löydöksen. Ja kun kollega viittaa toisen instituution periaatteeseen todisteena siitä, että jokin toimenpide toimii, tarkista, koskeeko väite asiakirjaa vai tulosta. [[policy-deficit-ai-sel-2026|Tran, Liu ja Nguyen (2026)]] kävivät läpi 65 vertaisarvioitua artikkelia tekoälystä ja [[social-emotional-learning|sosioemotionaalisesta oppimisesta]] ja löysivät, että lähes kolme neljäsosaa ei maininnut lainkaan periaatteellisia seurauksia. Niistä harvoista, jotka mainitsivat, useimmilta puuttui se toimijakohtainen yksityiskohta, jota todellinen politiikka tarvitsee: kuka toimii, mihin, miksi, milloin ja miten.
 

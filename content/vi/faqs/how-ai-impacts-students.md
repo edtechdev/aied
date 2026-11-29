@@ -7,13 +7,17 @@ foundations: [ai-literacy, cognitive-offloading, learner-identity]
 pedagogy: [well-being]
 ethics: [equity-in-ai-education]
 audience: [learners]
-updated: "2026-11-15T16:01:50-05:00"
+updated: "2026-11-29T11:41:17-05:00"
 type: faq
 translation_of: faqs/how-ai-impacts-students
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T13:05:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -43,6 +47,8 @@ Câu trả lời ngắn, ở dạng bạn có thể nhắc lại cho một ngư�
 AI có thể [[scaffolding|dựng giàn giáo]] cho sự hiểu biết khi nó giải thích, gợi ý và cho bạn luyện tập ở đúng mức bạn đang làm, và khi nó giữ cho bạn làm phần quan trọng về mặt nhận thức. Phiên bản đó cũng hỗ trợ [[help-seeking|việc tìm kiếm sự giúp đỡ]], vì bạn có thể hỏi một câu mà bạn sẽ không hỏi trước cả phòng ([[does-ai-help-students-learn|Dùng AI có thực sự giúp sinh viên học không?]]).
 
 Sự hỗ trợ cá nhân hóa, tức thời, rủi ro thấp có thể nâng cao [[motivation|động lực]] và [[student-engagement|mức tham gia]], và [[self-determination-theory|lý thuyết tự quyết]] giải thích vì sao phiên bản hữu ích lại hiệu quả: nó nuôi dưỡng tính tự chủ, năng lực và sự kết nối. Phiên bản vô dụng thì làm hộ công việc và để cả ba thứ đó nguyên vẹn. Dùng đúng cách, nó cũng có thể xây [[ai-literacy|năng lực AI]], [[distributed-cognition|nhận thức phân tán]] và [[metacognition|siêu nhận thức]] mà người ta muốn nói tới khi bàn về sự sẵn sàng cho một môi trường làm việc có AI tích hợp (xem [[lodge-adaptive-capabilities-genai-future-2026|năng lực thích ứng]]). Không thứ nào trong đó đến từ việc dùng công cụ. Chúng đến từ điều bạn làm trong lúc dùng nó. Phần lớn sinh viên nhận cả tác động tốt lẫn tác động xấu trong cùng một tuần, và đó là lập luận ở [[student-experience|Trải nghiệm sinh viên]].
+
+Bạn thích một công cụ đến mức nào là câu hỏi khác với việc nó có giúp ích hay không. 96 sinh viên đại học đánh giá một nền tảng thảo luận AI bắt buộc là tích cực ở các mặt rõ ràng, đáng tin cậy và hiệu quả, nhưng trung tính ở mặt hấp dẫn và thú vị ([[colclasure-student-experience-ai-discussion-boards-2026|Colclasure và cộng sự, 2026]]), và cả lớp chia rẽ rộng ở mọi thang đo. Nhiều sinh viên vẫn dùng được thật từ một thứ họ không thích, nên hãy đánh giá công cụ theo việc nó làm gì cho bước bạn đang học và đừng đọc một cảm giác nhạt nhòa như bằng chứng rằng nó đã thất bại.
 
 ## Giữ lại bước mà bạn đang cố học
 

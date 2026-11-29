@@ -1,7 +1,7 @@
 ---
 title: "Posso usare l'IA per valutare il lavoro degli studenti in modo equo e affidabile?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-11-29T11:40:29-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, should-we-use-ai-detectors, checking-whether-educational-ai-works, ai-bias-fairness-education]
 weight: 84
@@ -11,11 +11,15 @@ methods: [quantitative-research, mixed-methods-research]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, assessment professionals, administrators]
 level: [higher ed]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_of: faqs/ai-grading-fairness-reliability
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-30"
@@ -61,6 +65,8 @@ Scegli il gradino più basso che risponde al tuo vincolo reale. Se il carico di 
 L'accordo dipende dal tipo di item. [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat et al. (2026)]] hanno valutato un esame di farmacia a formato misto svolto da 16 studenti e hanno riportato una concordanza con la correzione dei docenti tra 0,935 e 1,000 per gli item a scelta multipla, a selezione multipla e a completamento. L'accordo sulle risposte aperte soggettive era inaffidabile. Due dettagli contano più del titolo. Le risposte corrette erano fornite durante la valutazione, il che lusinga i risultati sugli item oggettivi, e l'aggiunta di una rubrica non migliorava in modo coerente l'accordo, il che indebolisce l'assunto comune che una buona rubrica trasformi un LLM in un correttore coerente. Sedici studenti non possono sostenere un'affermazione sul tuo corso. La variazione dentro un singolo esame è il risultato trasferibile: un sistema che gestisce la tua sezione a scelta multipla non dice nulla sui tuoi saggi.
 
 L'accordo sulle fasce è moderato e disomogeneo. [[opraise-automated-marking-ai-assessment-2026|Il rapporto OpRaise]] ha esaminato saggi autentici di psicologia di laurea triennale e ha trovato un accordo tra valutatori IA e umani sulla fascia di laurea britannica del 63% a Cambridge, del 53% a Nottingham e del 35% alla Manchester Metropolitan. I voti erano compressi verso il centro, con le code valutate in modo meno accurato: un saggio che un umano aveva valutato 75 riceveva da ogni sistema di IA un punteggio inferiore di diversi punti, e un saggio valutato 50 un punteggio superiore di diversi punti. Quella compressione è l'errore da tenere d'occhio, perché danneggia esattamente gli studenti in cima e in fondo alla tua distribuzione lasciando il centro apparentemente a posto. È un rapporto di progetto e non uno studio peer-reviewed, ed è l'avvertimento più utile della base di evidenza.
+
+Il numero di fasce che usi fissa il tetto prima ancora di qualsiasi prompt. [[kainth-classification-vs-generative-ai-grading-2026|Kainth (2026)]] riporta un accordo esatto dell'89% su rubriche a due fasce, che scende al 46% su rubriche a cinque fasce e risale all'83% dove il modello era sicuro, su 39.500 saggi e 144 rubriche. Anche la normativa ha iniziato a vincolare: la posizione di Ofqual del 2024 è che usare l'IA come unico correttore del lavoro degli studenti non è conforme alla sua regolamentazione, e l'EU AI Act classifica come ad alto rischio i sistemi che valutano gli esiti di apprendimento.
 
 I tuoi voti sono un riferimento imperfetto. Gli insegnanti non sono d'accordo tra loro, e il tuo punteggio precedente su un saggio simile è un giudizio, non una verità di fondo. L'accordo con un correttore stabilisce coerenza con quel correttore, che non è la stessa cosa dell'equità. Dove la posta in gioco lo giustifica, usa un secondo lettore qualificato per dirimere i casi difficili, e tratta un disaccordo tra l'IA e un correttore umano come un invito a rileggere il lavoro più che come un verdetto su chi ha ragione.
 

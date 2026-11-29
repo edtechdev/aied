@@ -1,7 +1,7 @@
 ---
 title: "Kan jeg bruke AI til å vurdere studentarbeid rettferdig og pålitelig?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T16:16:11-05:00"
+updated: "2026-11-29T11:46:59-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, should-we-use-ai-detectors, checking-whether-educational-ai-works, ai-bias-fairness-education]
 weight: 84
@@ -11,11 +11,15 @@ methods: [quantitative-research, mixed-methods-research]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, assessment professionals, administrators]
 level: [higher ed]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_of: faqs/ai-grading-fairness-reliability
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-30"
@@ -57,6 +61,8 @@ Velg det laveste trinnet som adresserer den faktiske begrensningen din. Hvis sen
 Samstemtheten avhenger av oppgavetypen. [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat mfl. (2026)]] sensurerte en farmasieksamen med blandet format besvart av 16 studenter og rapporterte samsvar med faglærersensuren mellom 0,935 og 1,000 for flervalg, «velg alle som passer» og utfyllingsoppgaver. Samstemtheten på subjektive åpne svar var upålitelig. To detaljer betyr mer enn overskriften. Riktige svar ble oppgitt under sensuren, noe som smigrer resultatene på objektive oppgaver, og å legge til en rubrikk forbedret ikke samstemtheten konsekvent, noe som undergraver den vanlige antakelsen om at en god rubrikk gjør en språkmodell til en konsistent sensor. Seksten studenter kan ikke bære en påstand om emnet ditt. Variasjonen innenfor én eksamen er funnet som lar seg overføre: et system som håndterer flervalgdelen din, sier ingenting om essayene dine.
 
 Båndsamstemthet er moderat og ujevn. [[opraise-automated-marking-ai-assessment-2026|OpRaise-rapporten]] undersøkte autentiske bacheloressay i psykologi og fant samstemthet mellom AI og menneskelige sensorer på det britiske gradsbåndet på 63 % ved Cambridge, 53 % ved Nottingham og 35 % ved Manchester Metropolitan. Karakterene var komprimert mot midten, med halene minst nøyaktig vurdert: et essay en menneskelig sensor ga 75, fikk flere poeng lavere av alle AI-systemene, og et essay som fikk 50, fikk flere poeng høyere. Den komprimeringen er feilen å se etter, fordi den skader nettopp studentene på toppen og bunnen av fordelingen din mens midten ser fin ut. Dette er en prosjektrapport og ikke et fagfellevurdert forsøk, og den er den mest nyttige advarselen i evidensgrunnlaget.
+
+Hvor mange bånd du bruker, setter taket før noen prompt gjør det. [[kainth-classification-vs-generative-ai-grading-2026|Kainth (2026)]] rapporterer eksakt samstemthet på 89 % ved rubrikker med to bånd, som faller til 46 % ved rubrikker med fem bånd og stiger til 83 % der modellen var sikker, på tvers av 39 500 essay og 144 rubrikker. Regulering har også begynt å binde: Ofquals standpunkt fra 2024 er at bruk av AI som eneste sensor for studentarbeid ikke er i samsvar med regelverket deres, og EU AI Act klassifiserer systemer som vurderer læringsutbytte som høyrisiko.
 
 Dine egne karakterer er en ufullkommen referanse. Sensorer er uenige med hverandre, og din tidligere poengsum på et lignende essay er et skjønn, ikke en grunnsannhet. Samstemthet med én sensor etablerer konsistens med den sensoren, som ikke er det samme som rettferdighet. Der innsatsen forsvarer det, bruk en andre kvalifisert sensor til å avgjøre vanskelige saker, og behandle uenighet mellom AI-en og en menneskelig sensor som en oppfordring til å lese arbeidet på nytt, ikke som en dom over hvem som har rett.
 

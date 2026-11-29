@@ -1,9 +1,9 @@
 ---
 title: "AIは学生にどのような影響を与えているでしょうか？"
 created: "2026-10-10T23:04:27-04:00"
-updated: "2026-11-15T15:43:36-05:00"
+updated: "2026-11-29T11:25:55-05:00"
 type: faq
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T13:05:00-05:00"
 connected_faqs: [does-ai-help-students-learn, study-with-ai, ai-anxiety-wellbeing, ai-guidance-children-under-13]
 weight: 82
 foundations: [ai-literacy, cognitive-offloading, learner-identity]
@@ -14,6 +14,10 @@ translation_of: faqs/how-ai-impacts-students
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -47,6 +51,8 @@ ai_assist:
 AIは、あなたが取り組んでいる水準で説明し、ヒントを出し、練習させ、認知上重要な部分をあなたにやらせ続けるとき、理解を[[scaffolding|足場かけ]]できます。その版は[[help-seeking|援助要請]]も支えます。部屋の前では聞かない質問をできるからです（[[does-ai-help-students-learn|AIを使うことは実際に学生の学習を助けるのでしょうか？]]）。
 
 個別化され、即時で、低リスクの支援は[[motivation|動機づけ]]と[[student-engagement|関与]]を高めえ、なぜ役に立つ版が機能するのかを[[self-determination-theory|自己決定理論]]が説明します。自律性、有能感、関係性を満たすからです。役に立たない版は仕事を代わりにやって、その3つすべてに触れません。うまく使えば、AIが統合された職場への準備というときに人が意味する[[ai-literacy|AIリテラシー]]、[[distributed-cognition|分散認知]]、[[metacognition|メタ認知]]を育てることにもなります（[[lodge-adaptive-capabilities-genai-future-2026|適応的能力]]を参照）。それらのどれも、ツールを使うことからは来ません。使っている間にあなたが何をするかから来ます。ほとんどの学生は良い効果と悪い効果を同じ週に受け取ります。それが[[student-experience|学生経験]]のページの議論です。
+
+そのツールをどれだけ好ましく思うかは、それが役に立つかどうかとは別の問いです。必修のAIディスカッション・プラットフォームについて、96人の学部生は明瞭さ、信頼性、効率性を肯定的に評価した一方、魅力と楽しさについては中立と評価し（[[colclasure-student-experience-ai-discussion-boards-2026|Colclasureら（2026年）]]）、どの尺度でもクラスの評価は大きく割れました。楽しめなかったものから実際に役立つものを得た学生は多くいます。ですからツールは、あなたが学んでいる段階に対して何をするかで判断し、平板な感情を失敗の証拠として読まないでください。
 
 ## 学ぼうとしている段階を自分に残す
 

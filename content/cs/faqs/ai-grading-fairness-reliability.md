@@ -1,7 +1,7 @@
 ---
 title: "Můžu používat AI k férovému a spolehlivému hodnocení studentských prací?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T16:20:19-05:00"
+updated: "2026-11-29T11:46:59-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, should-we-use-ai-detectors, checking-whether-educational-ai-works, ai-bias-fairness-education]
 weight: 84
@@ -11,11 +11,15 @@ methods: [quantitative-research, mixed-methods-research]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, assessment professionals, administrators]
 level: [higher ed]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_of: faqs/ai-grading-fairness-reliability
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-30"
@@ -57,6 +61,8 @@ Vyberte nejnižší příčku, která řeší vaše skutečné omezení. Pokud v
 Shoda závisí na typu položky. [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat a kol. (2026)]] oznámkovali farmaceutickou zkoušku smíšeného formátu, kterou vyplnilo 16 studentů, a hlásili shodu s hodnocením fakulty mezi 0,935 a 1,000 u položek s výběrem z možností, s výběrem všech platných možností a s doplněním. Shoda u subjektivních otevřených odpovědí byla nespolehlivá. Dva detaily jsou důležitější než titulkův výsledek. Během hodnocení byly dodány správné odpovědi, což výsledkům u objektivních položek lichotí, a přidání rubriky shodu konzistentně nezlepšilo, což podkopává běžný předpoklad, že dobrá rubrika promění LLM v konzistentního hodnotitele. Šestnáct studentů nepodpoří tvrzení o vašem kurzu. Přenosné je zjištění o variaci uvnitř jedné zkoušky: systém, který zvládá vaši část s výběrem z možností, neříká nic o vašich esejích.
 
 Shoda na stupni známky je střední a nerovnoměrná. [[opraise-automated-marking-ai-assessment-2026|Zpráva OpRaise]] zkoumala autentické eseje z bakalářské psychologie a našla shodu mezi hodnotiteli z AI a lidmi na britském stupni známky 63 % v Cambridge, 53 % v Nottinghamu a 35 % na Manchester Metropolitan. Známky byly staženy ke středu a nejméně přesně byly oznámkovány okraje: esej, kterou člověk oznámkoval 75, dostala od každého systému AI o několik bodů méně, a esej oznámkovaná 50 o několik bodů více. Právě na tuhle kompresi je třeba dávat pozor, protože poškozuje přesně studenty na vrcholu a na dně vašeho rozdělení, zatímco střed vypadá v pořádku. Je to projektová zpráva, ne recenzovaná studie, a je to nejužitečnější varování v této důkazní základně.
+
+Kolik pásem použijete, určuje strop dřív než jakýkoli prompt. [[kainth-classification-vs-generative-ai-grading-2026|Kainth (2026)]] uvádí přesnou shodu 89 % u dvoupásmových rubrik, která klesá na 46 % u pětipásmových rubrik a vrací se na 83 %, když si byl model jistý, a to napříč 39 500 esejemi a 144 rubrikami. Regulace už také začíná zavazovat: postoj Ofqual z roku 2024 říká, že použití AI jako jediného hodnotitele studentské práce není v souladu s jeho předpisy, a EU AI Act řadí systémy, které vyhodnocují výsledky učení, mezi vysokorizikové.
 
 Vaše vlastní známky jsou nedokonalá reference. Pedagogové se neshodnou mezi sebou a vaše dřívější skóre u podobné eseje je úsudek, ne ground truth. Shoda s jedním hodnotitelem prokazuje konzistenci s tímto hodnotitelem, což není totéž jako férovost. Tam, kde to sázky ospravedlňují, použijte druhého kvalifikovaného čtenáře k rozhodnutí obtížných případů a neshodu mezi AI a lidským hodnotitelem berte jako pobídku k opětovnému přečtení práce, ne jako verdikt o tom, kdo má pravdu.
 

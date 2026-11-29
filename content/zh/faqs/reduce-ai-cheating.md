@@ -1,7 +1,7 @@
 ---
 title: "我怎样才能减少课程中的人工智能作弊？"
 created: "2026-09-22T19:51:00-04:00"
-updated: "2026-11-29T04:35:00-05:00"
+updated: "2026-11-29T11:25:55-05:00"
 type: faq
 weight: 88
 audience: [instructors, assessment designers]
@@ -10,11 +10,15 @@ connected_podcasts: [design-dont-detect]
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education, top-10-findings-ai-education-instructors]
 foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
 assessment: [assessment]
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_of: faqs/reduce-ai-cheating
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -156,6 +160,8 @@ ai_assist:
 **“我没有时间这学期重新设计一门课。”** 不要重新设计整门课。重新设计一份作业：一个无辅助环节，一条带分数的[[rubrics|评分细则]]。那是两小时的改动，也正是那篇 72 项研究的综述特别指出的改动。
 
 **“300 名学生的口试答辩不可能做。”** 那就不要做 300 场。给闭卷部分加权，要求过程性材料，并对那些看起来与早前作业不一致的提交做抽样的口头检查。300 名学生不需要 300 次谈话来改变算计。
+
+真正在变动的是准备成本。一项设计科学研究从每个学生自己提交的作业里为这名学生生成十个问题，按 Bloom 层级排序，并在交付前由授课教师编辑——正是这份起草工作让抽样口试变得昂贵（[[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam et al., 2026]]）。它的试点覆盖 15 名学生，且从未检验这些问题是否测到了教师本想测的东西，所以把起草好的问题当作原材料，保留审阅这一步。
 
 **“我需要拿点东西给学术诚信办公室看。”** 过程证据比检测器分数更强，因为 Munoz 等人发现，回应机会和课程自己的记录才是档案所依赖的东西。一个标记百分比是一项指控。一段记录下来的解释是一份记录。
 

@@ -1,7 +1,7 @@
 ---
 title: كيف أُقلّل الغشّ بالذكاء الاصطناعي في مقرري الدراسي؟
 created: "2026-10-12T15:35:00-04:00"
-updated: "2026-11-22T16:05:00-05:00"
+updated: "2026-11-29T11:25:55-05:00"
 type: faq
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education, top-10-findings-ai-education-instructors]
 connected_videos: [ai-misuse-to-collaboration]
@@ -10,10 +10,14 @@ weight: 88
 foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
 assessment: [assessment]
 translation_of: faqs/reduce-ai-cheating
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -155,6 +159,8 @@ ai_assist:
 **«ليس لدي وقت لإعادة تصميم مقرّر هذا الفصل».** لا تعد تصميم المقرّر. أعد تصميم واجب واحد: خطوة واحدة بلا مساعدة، وسطر واحد في [[rubrics|السلم الوصفي]] بنقاط. ذلك تغيير في ساعتين، وهو التغيير الذي تفرده مراجعة الـ72 دراسة.
 
 **«الدفاع الشفهي مستحيل مع 300 طالب».** إذن لا تُجرِ 300 منه. أعطِ الوزن للمكوّن بلا مصادر، واطلب آثار العملية، واختبر شفهيًا بالعينة التسليمات التي تبدو غير متسقة مع عمل سابق. فثلاث مئة طالب لا يحتاجون 300 محادثة لتغيير الحساب.
+
+كلفة التحضير هي الجزء المتحرّك. فقد ولّدت دراسة في علم التصميم عشرة أسئلة لكل طالب من تسليم الطالب نفسه، مرتّبة حسب مستوى Bloom ومحرَّرة من المدرّس قبل التسليم، وهذا هو عمل الصياغة الذي يجعل الامتحان الشفهي بالعيّنة مكلفًا ([[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam et al., 2026]]). وقد شملت تجربتها الأولية 15 طالبًا ولم تختبر قط هل تقيس الأسئلة ما قصده المدرّس، فتعامل مع الأسئلة المصوغة كمادة خام واحفظ المراجعة.
 
 **«أحتاج شيئًا أُظهره لمكتب النزاهة».** دليل العملية أقوى من درجة مُكتشِف، لأن مونوز وآخرين وجدوا أن فرصة الرد وسجلات المقرّر نفسه هي ما يستند إليه الملف. فنسبة موسومة ادعاء. وشرح مسجَّل سجل.
 

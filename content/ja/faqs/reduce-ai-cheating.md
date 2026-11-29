@@ -1,9 +1,9 @@
 ---
 title: "コースでのAIカンニングを減らすにはどうすればよいですか?"
 created: "2026-10-10T22:56:00-04:00"
-updated: "2026-11-29T04:35:00-05:00"
+updated: "2026-11-29T11:25:55-05:00"
 type: faq
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education, top-10-findings-ai-education-instructors]
 connected_videos: [ai-misuse-to-collaboration]
 connected_podcasts: [design-dont-detect]
@@ -14,6 +14,10 @@ translation_of: faqs/reduce-ai-cheating
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -151,6 +155,8 @@ AIを許可すれば誤用は私の問題ではなくなる。ガードレール
 **「今学期に科目を再設計する時間はありません」** 科目を再設計しないでください。課題を1つ再設計します。支援なしのステップ1つ、配点のある[[rubrics|ルーブリック]]行1つ。2時間の変更で、72研究のレビューが特に挙げている変更です。
 
 **「300人の学生に口頭ディフェンスは無理です」** ならば300回やらないでください。クローズドブック部分の比重を上げ、プロセスの成果物を要求し、以前の作業と矛盾して見える提出物に口頭確認を抽出して行います。300人の学生が計算を変えるのに300の会話は要りません。
+
+動いているのは準備のコストの部分です。デザインサイエンスの研究は、学生ごとの提出物からその学生専用の問いを10問生成し、Bloomの水準で順序づけ、実施前に講師が編集しました。抽出して行う口頭試問を高くつくものにしているのは、この下書きの作業です（[[islam-personalized-viva-questions-blooms-taxonomy-2026|Islamら（2026年）]]）。パイロットは15人を対象とし、その問いが講師の意図したものを評価しているかどうかは検証していません。ですから下書きされた問いは素材として扱い、レビューは残してください。
 
 **「誠実性担当部署に示すものが必要です」** プロセスの証拠は検出器のスコアより強い。Munoz らは、回答の機会と科目自身の記録がファイルの拠り所になると見出したからです。フラグの付いた割合は申立てです。録音された説明は記録です。
 

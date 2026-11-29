@@ -12,6 +12,10 @@ contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
     date: "2026-10-29"
     agent: hermes-agent
   - model: stepfun/step-5-preview:free
@@ -22,9 +26,9 @@ ai_assist:
     role: translation
     date: "2026-11-22"
     agent: hermes-agent
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-11-29T11:40:29-05:00"
 translation_of: faqs/reduce-ai-cheating
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 ---
 
@@ -155,6 +159,8 @@ Una casella è una dichiarazione. Una casella registra che uno studente ha clicc
 **"Non ho tempo di riprogettare un corso questo semestre."** Non riprogettare il corso. Riprogetta un compito: un passo senza assistenza, una riga di [[rubrics|rubrica]] con punti. È un cambiamento di due ore, ed è quello che la revisione di 72 studi isola.
 
 **"Le discussioni orali sono impossibili con 300 studenti."** Allora non farne 300. Dai peso alla componente a libri chiusi, richiedi artefatti di processo e campiona controlli orali sugli elaborati che sembrano incoerenti con il lavoro precedente. Trecento studenti non hanno bisogno di 300 conversazioni per cambiare il calcolo.
+
+Il costo di preparazione è la parte che si sta muovendo. Uno studio di design science ha generato dieci domande per studente a partire dalla consegna dello studente stesso, ordinate per livello di Bloom e corrette dal docente prima della somministrazione, ed è questo il lavoro di stesura che rende caro un controllo orale campionato ([[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam et al., 2026]]). Il suo pilot ha coinvolto 15 studenti e non ha mai verificato se le domande valutino ciò che il docente intendeva, quindi tratta le domande abbozzate come materiale grezzo e tieni la revisione.
 
 **"Mi serve qualcosa da mostrare all'ufficio integrità."** Le prove di processo sono più forti di un punteggio di rilevatore, perché Munoz et al. hanno trovato che il fascicolo si regge sull'opportunità di rispondere e sui registri del corso stesso. Una percentuale segnalata è un'accusa. Una spiegazione registrata è un verbale.
 

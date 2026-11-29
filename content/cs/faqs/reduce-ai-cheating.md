@@ -8,13 +8,17 @@ weight: 88
 audience: [instructors, assessment designers]
 foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
 assessment: [assessment]
-updated: "2026-11-29T04:35:00-05:00"
+updated: "2026-11-29T11:46:59-05:00"
 type: faq
 translation_of: faqs/reduce-ai-cheating
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -148,6 +152,8 @@ Zaškrtávací pole je prohlášení. Zaškrtávací pole zaznamenává, že stu
 **„Nemám čas tento semestr překopat kurz.“** Nepřekopávejte kurz. Překopejte jedno zadání: jeden samostatný krok, jeden řádek [[rubrics|rubriky]] s body. To je změna na dvě hodiny a je to změna, kterou přehled 72 studií vyzdvihuje.
 
 **„Ústní obhajoby jsou u 300 studentů nemožné.“** Tak jich neveďte 300. Zvyšte váhu části s uzavřenými materiály, vyžadujte procesní artefakty a ústní kontroly dělejte namátkou u prací, které vypadají nekonzistentně s dřívější prací. Tři sta studentů nepotřebuje 300 rozhovorů, aby se kalkulace změnila.
+
+Mění se hlavně náklady na přípravu. Studie design science vygenerovala deset otázek na studenta z jeho vlastního odevzdaného textu, seřazených podle úrovně Bloomovy taxonomie a před doručením upravených vyučujícím, a právě tahle práce s návrhem otázek dělá namátkovou ústní obhajobu (viva) drahou ([[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam a kol., 2026]]). Její pilotní běh zahrnul 15 studentů a nikdy netestoval, zda otázky měří to, co vyučující zamýšlel, takže navržené otázky berte jako surovinu a revizi si ponechte.
 
 **„Potřebuji něco pro integritní oddělení.“** Procesní důkazy jsou silnější než skóre detektoru, protože Munoz et al. zjistili, že spis stojí na možnosti reakce a na vlastních záznamech kurzu. Označené procento je obvinění. Nahrané vysvětlení je záznam.
 

@@ -1,7 +1,7 @@
 ---
 title: "AI가 학생들에게 어떤 영향을 미치고 있습니까?"
 created: "2026-08-27T07:59:08-04:00"
-updated: "2026-11-15T15:46:45-05:00"
+updated: "2026-11-29T11:25:55-05:00"
 type: faq
 connected_faqs: [does-ai-help-students-learn, study-with-ai, ai-anxiety-wellbeing, ai-guidance-children-under-13]
 weight: 82
@@ -10,10 +10,14 @@ pedagogy: [well-being]
 ethics: [equity-in-ai-education]
 audience: [learners]
 translation_of: faqs/how-ai-impacts-students
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T13:05:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -47,6 +51,8 @@ ai_assist:
 AI는 설명하고, 힌트를 주고, 지금 작업하는 수준에 맞는 연습을 제공할 때, 그리고 인지적으로 중요한 부분을 여러분이 계속 하도록 둘 때 이해에 [[scaffolding|비계]]를 세울 수 있습니다. 그 버전은 [[help-seeking|도움 요청]]도 지원합니다. 방 안에서 여러 사람 앞에 두고는 하지 않을 질문을 할 수 있기 때문입니다([[does-ai-help-students-learn|AI를 쓰는 것이 실제로 학습에 도움이 됩니까?]]).
 
 개인화되고 즉각적이며 부담이 낮은 지원은 [[motivation|동기]]와 [[student-engagement|참여]]를 높일 수 있고, [[self-determination-theory|자기결정이론]]이 유용한 버전이 왜 작동하는지 설명합니다. 자율성, 유능감, 관계성이라는 세 가지를 채워 주기 때문입니다. 쓸모없는 버전은 일을 대신 해 버리고 그 셋을 모두 그대로 둡니다. 잘 쓰면 [[ai-literacy|AI 리터러시]], [[distributed-cognition|분산 인지]], [[metacognition|메타인지]] — 사람들이 AI가 통합된 직장에 대한 준비도를 말할 때 뜻하는 것 — 을 기를 수도 있습니다([[lodge-adaptive-capabilities-genai-future-2026|적응 역량]] 참조). 그 어느 것도 도구를 쓰는 것 자체에서 나오지 않습니다. 그것을 쓰면서 여러분이 하는 일에서 나옵니다. 대부분의 학생이 좋은 효과와 나쁜 효과를 같은 주에 겪으며, 그것이 [[student-experience|학생 경험]]에서 다루는 논변입니다.
+
+도구가 얼마나 마음에 드는지는 그것이 도움이 되는지와 별개의 질문입니다. 학부생 96명은 필수 AI 토론 플랫폼을 명료성, 신뢰성, 효율성에서는 긍정적으로 평가했지만 매력도와 즐거움에서는 중립적으로 평가했고([[colclasure-student-experience-ai-discussion-boards-2026|Colclasure 등, 2026]]), 학급은 모든 척도에서 크게 갈렸습니다. 즐기지 않은 무언가에서 실제로 쓸모를 얻은 학생이 많으므로, 도구는 여러분이 배우는 그 단계에 무엇을 해 주는지로 판단하고, 무덤덤한 느낌을 실패의 증거로 읽지 마십시오.
 
 ## 배우려는 그 단계는 직접 남겨 두기
 

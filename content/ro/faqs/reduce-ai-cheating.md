@@ -8,13 +8,17 @@ weight: 88
 audience: [instructors, assessment designers]
 foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
 assessment: [assessment]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-11-29T11:46:59-05:00"
 type: faq
 translation_of: faqs/reduce-ai-cheating
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -145,9 +149,11 @@ O bifă este o declarație. O bifă consemnează că un student a dat click. O d
 
 ## Ce se va întoarce împotriva ta
 
-**„Nu am timp să reproiectez un curs semestrul acesta.”** Nu reproiecta cursul. Reproiectează o sarcină: un pas fără asistență, o linie de rubrică cu puncte. Este o schimbare de două ore și este schimbarea pe care o scoate în evidență revizuirea celor 72 de studii.
+**„Nu am timp să reproiectez un curs semestrul acesta.”** Nu reproiecta cursul. Reproiectează o sarcină: un pas fără asistență, o linie de [[rubrics|rubrică]] cu puncte. Este o schimbare de două ore și este schimbarea pe care o scoate în evidență revizuirea celor 72 de studii.
 
 **„Susținerile orale sunt imposibile cu 300 de studenți.”** Atunci nu ține 300. Dă greutate componentei cu material închis, cere artefacte de proces și eșantionează verificări orale pe lucrările care par inconsecvente față de munca anterioară. Trei sute de studenți nu au nevoie de 300 de conversații pentru ca socoteala să se schimbe.
+
+Costul de pregătire este partea care se mișcă. Un studiu de știință a designului a generat zece întrebări pentru fiecare student, pornind de la lucrarea acelui student, ordonate după nivelul din taxonomia Bloom și editate de lector înainte de livrare, ceea ce este munca de redactare care face scumpă o susținere orală pe eșantion ([[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam et al., 2026]]). Studiul său pilot a acoperit 15 studenți și nu a testat niciodată dacă întrebările evaluează ce a intenționat lectorul, așa că tratează întrebările redactate ca materie primă și păstrează revizuirea.
 
 **„Am nevoie de ceva să arăt biroului de integritate.”** Dovada de proces este mai puternică decât scorul unui detector, pentru că Munoz et al. au constatat că șansa de a răspunde și evidențele proprii ale cursului sunt cele pe care se sprijină dosarul. Un procent semnalat este o acuzație. O explicație înregistrată este o dovadă.
 

@@ -1,7 +1,7 @@
 ---
 title: "機関の AI 方針をどう書き、どう実施するか？"
 created: "2026-10-10T23:04:27-04:00"
-updated: "2026-11-15T15:43:36-05:00"
+updated: "2026-11-29T11:25:55-05:00"
 connected_faqs: [course-ai-policy, equity-ethics-pedagogical-safety-research, adopting-ai-options-and-issues]
 weight: 65
 type: faq
@@ -11,10 +11,14 @@ audience: [administrators, policymakers, institutions]
 level: [higher ed]
 institutions: [change-management, educational-policy-ai, governance]
 translation_of: faqs/institutional-ai-policy
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -108,6 +112,8 @@ ai_assist:
 ## 公表する前に何を測るかを言う
 
 このコーパスには、機関のAI方針が学生の行動、職員の実践、学習成果を変えたかを測った研究はありません。あるのは記述的なものです。ManikondaとOutlawは方針の言葉が弱く整合していないと見出します。Ashiqは漂流を記録します。Baroudiは縦断的・因果的な証拠の不在を隙間として名指しします。Eldredgeらは、公開文書の分析が可視性の偏りを生むと警告します。つまりプライバシーや公平性の言葉の欠如は、実践についてではなく公表された指針についての発見なのです。
+
+最も大きな記述的な基準値は、国単位ではなく地域単位のものです。[[unesco-ai-higher-education-latin-america-caribbean-2026|UNESCO IESALCの調査]]は、ラテンアメリカとカリブ海の19か国にわたる高等教育機関200校を対象とし、87%がAIを利用中と回答したのに対し、正式なAI戦略を持つ機関は26%、専任の予算を持つ機関は8%、何らかの正式な評価の仕組みを持つ機関は9%で、57%は何も監視していませんでした。これらの数字を自校の比較セットとしてください。評価の仕組みを欠いた導入は外れ値ではなく、最頻の事例です。
 
 そこから2つの習慣が導かれます。方針に評価計画を添えてください。何を、いつ測り、誰がその発見を所有するのか。そして、同僚が別の機関の方針を、ある施策が機能する証拠として挙げるとき、その主張が文書についてのものか成果についてのものかを確かめてください。[[policy-deficit-ai-sel-2026|Tran、Liu、Nguyen（2026年）]]はAIと[[social-emotional-learning|社会情動的学習]]に関する査読論文65本をレビューし、4分の3近くが政策的含意にまったく触れていないことを見出しました。触れた少数派の多くも、実際の政策形成が必要とする行為者ごとの細部を欠いていました。誰が、何について、なぜ、いつ、どう行動すべきかです。
 

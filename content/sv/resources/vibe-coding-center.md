@@ -2,14 +2,14 @@
 title: "Vibe-Coding Center"
 created: "2026-11-13T08:43:40-05:00"
 type: resource
-summary: "En fältguide för lärare till att bygga en statisk undervisningswebbplats med en AI-kodningsassistent: tre Markdown-instruktionsfiler för design, säkerhet och elevers integritet, med läsbara guider och ett nedladdningsbart paket."
+summary: "En fältguide för lärare till att bygga en statisk undervisningswebbplats med en AI-kodningsassistent: fyra Markdown-instruktionsfiler för design, säkerhet, elevers integritet och reparation, plus ett bibliotek med agent-redo skills och ett nedladdningsbart paket."
 url: https://mguhlin.github.io/vcc/
 source_code: https://github.com/mguhlin/vcc
 author: "Miguel Guhlin"
 resource_type: [ebook or guide, collection of tools]
 access: [free]
 license: "MIT"
-last_verified: "2026-11-13"
+last_verified: "2026-11-24"
 foundations: [ai-literacy, learning-design, design-thinking]
 technology: [generative-ai, open-source, vibe-coding]
 ethics: [accessibility, privacy]
@@ -17,15 +17,20 @@ audience: [instructors, instructional designers, faculty developers]
 level: [k 12, higher ed]
 connected_resources: [vibes-diy, fpds-apps-and-resources]
 translation_of: resources/vibe-coding-center
-source_updated: "2026-11-13T12:45:00-05:00"
+source_updated: "2026-11-24T09:45:00-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, ai-literacy, accessibility, learning-design, design-thinking, generative-ai, privacy]
+updated: "2026-11-29T11:40:30-05:00"
 ---
 
 *Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*
@@ -34,7 +39,9 @@ connected_concepts: [vibe-coding, ai-literacy, accessibility, learning-design, d
 
 ## Vad du kan göra med den
 
-Tre instruktionsfiler bär vägledningen: `WEB_DESIGN.md`, `EDU_COMPLIANCE.md` och `securevcc.md`. Ladda ner dem till en projektrot, fyll i mallen för projektbrief och be sedan assistenten läsa och tillämpa alla tre; guiden är tydlig med att närvaro inte är aktivering, så filerna måste namnges i förfrågan. Läsbara guider förklarar var och en, inklusive en genomgång av ”tre väsentliga kontroller innan du delar”: samla in mindre elevdata, granska en exponerad API-nyckel och anpassa ett verktygs design till dess lärandeuppgift. Det kompletta paketet lägger till själva sajten, promptpaket, lanseringsgranskning och ombyggnadsskript, med ett SHA-256-manifest för nedladdningen.
+Fyra instruktionsfiler bär vägledningen: `WEB_DESIGN.md`, `EDU_COMPLIANCE.md`, `securevcc.md` samt en nyare fjärde guide, Vibe-Code Rescue, för att stabilisera ett projekt som fortsätter att gå sönder. Ladda ner dem till en projektrot tillsammans med en ifylld `PROJECT_BRIEF.md` som dokumenterar vad du bygger och vem det är till för, och be sedan assistenten läsa och tillämpa alla fyra; guiden är tydlig med att närvaro inte är aktivering, så filerna måste namnges i förfrågan. Läsbara guider förklarar var och en, inklusive en genomgång av ”fyra kontroller innan du delar”: samla in mindre elevdata, granska en exponerad API-nyckel, anpassa ett verktygs design till dess lärandeuppgift, och återskapa och åtgärda en bugg innan du litar på fixen.
+
+Vid sidan av guiderna finns ett bibliotek med 25 återanvändbara skills som täcker arbetsflöden för lärande, skrivande, evidens och apputveckling, var och en levererad som Markdown med en uppsättningsprompt och en användningsprompt, plus konceptskisser och hero-illustrationer som antyder snarare än levererar färdiga appar. Varje skill kan också skapas inne i ett projekt som en agentskill. Det kompletta paketet innehåller de fyra utvalda guiderna, 29 agent-redo skillfiler inklusive guiderna själva, SecureVCC:s referens- och proveniensfiler, pekarexempel för både `AGENTS.md` och `CLAUDE.md`, hero-bilder och båda de visuella förklaringarna, samt sajtens källkod med skript för resursgranskning och ombyggnad. Ett SHA-256-manifest följer med nedladdningen, och läsning kräver inget konto.
 
 Den medföljande sidan [EduSynth Hub-exempel](https://mguhlin.github.io/funquiz/examples.html) visar resultaten som fungerande statiska verktyg i stället för skärmbilder: en generator för exit tickets som skriver en fråga på en vald nivå i SOLO-taxonomin, en studentportfolio som är en enda HTML-fil på GitHub Pages och ett sökbart bibliotek med resurser för kompetensutveckling, allt som körs på klientsidan utan LMS-inloggning.
 
@@ -44,4 +51,4 @@ Lärare och [[learning-design|instruktionsdesigners]] i K-12 och högre utbildni
 
 ## Anteckningar och förbehåll
 
-Centret är vägledning, inte en efterlevnadsprodukt: sajten gör inget anspråk på överensstämmelse med sitt eget WCAG 2.2 AA-mål, svarar nej på frågan ”gör användningen av dessa filer min sajt kompatibel?” och säger att en teknisk granskning inte ersätter skolans godkännande eller juridisk granskning. Säkerhetshyllan pekar på axe-core, Gitleaks, ZAP och Playwright; de är referenser snarare än medföljande programvara, och de invasiva är avsedda för ett tillfälligt eller uttryckligen auktoriserat mål. Läsning kräver inget konto. Att bygga om HTML-sidorna kräver Python och `markdown-it-py`, vilket är ett byggberoende och inte ett beroende för besökaren. Repot är MIT-licensierat, medan tredjepartsbilder och de länkade projekten behåller sina egna villkor, dokumenterade i `CREDITS.md`.
+Centret är vägledning, inte en efterlevnadsprodukt: utbildningsguiden skiljer tekniska skyddsåtgärder från juridisk granskning och skolans godkännande, så en teknisk granskning ersätter inte någon av dem. Säkerhetsguiden begär källbevis och säkra syntetiska tester i stället för att behandla en dold knapp, en fungerande inloggning eller en ren skannerapport som bevis för att privat information är skyddad. Att bygga om de publicerade HTML-sidorna kräver Python och det beroende som listas i `requirements.txt`, vilket är ett byggberoende och inte ett beroende för besökaren. Repot är MIT-licensierat, medan tredjepartsbilder och de länkade projekten behåller sina egna villkor, dokumenterade i `CREDITS.md`; sajten krediterar designförfining till unslop av Damir Sokolovsky under CC BY 4.0.

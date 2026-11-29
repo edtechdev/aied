@@ -8,13 +8,17 @@ weight: 88
 audience: [instructors, assessment designers]
 foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
 assessment: [assessment]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-11-29T11:46:59-05:00"
 type: faq
 translation_of: faqs/reduce-ai-cheating
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -145,9 +149,11 @@ Egy jelölőnégyzet bevallás. A jelölőnégyzet azt rögzíti, hogy a diák k
 
 ## Mi jön vissza Önre
 
-**„Nincs időm egy kurzust újratervezni ebben a félévben.”** Ne tervezze újra a kurzust. Tervezzen újra egy feladatot: egyetlen támogatás nélküli lépés, egy rubrikasor pontokkal. Ez kétórás változtatás, és a 72 kutatásos áttekintés pontosan ezt emeli ki.
+**„Nincs időm egy kurzust újratervezni ebben a félévben.”** Ne tervezze újra a kurzust. Tervezzen újra egy feladatot: egyetlen támogatás nélküli lépés, egy [[rubrics|rubrikasor]] pontokkal. Ez kétórás változtatás, és a 72 kutatásos áttekintés pontosan ezt emeli ki.
 
 **„300 diákkal lehetetlen szóbeli védéseket tartani.”** Akkor ne tartson 300-at. Adjon súlyt a zárt könyvű résznek, kérjen folyamatalkotásokat, és mintavételesen ellenőrizze szóban azokat a beadásokat, amelyek nem illenek a korábbi munkához. Háromszáz diáknak nem kell háromszáz beszélgetés ahhoz, hogy megváltozzon a számítás.
+
+Az előkészítési költség az, ami mozog. Egy design-science tanulmány diákonként tíz kérdést generált a diák saját beadásából, Bloom szintje szerint sorrendezve és az oktató által a kiosztás előtt szerkesztve, és éppen ez a tervezési munka teszi drágává a mintavételes szóbeli védést ([[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam és mtsai., 2026]]). Kísérleti bevezetése 15 diákot fedett le, és soha nem tesztelte, hogy a kérdések azt mérik-e, amit az oktató szándékolt, ezért a megírt kérdéseket nyersanyagként kezelje, és tartsa meg a felülvizsgálatot.
 
 **„Valamit mutatnom kell az integritási irodának.”** A folyamatbizonyíték erősebb, mint egy detektorpontszám, mert Munoz és mtsai. szerint az ügyirat azon áll vagy bukik, hogy volt-e válaszlehetőség, és hogy mit rögzített a kurzus maga. A megjelölt százalék vád. A felvett magyarázat feljegyzés.
 

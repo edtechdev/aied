@@ -9,12 +9,16 @@ research_method: [policy analysis, literature review, delphi]
 audience: [administrators, policymakers, institutions]
 level: [higher ed]
 institutions: [change-management, educational-policy-ai, governance]
-updated: "2026-11-15T15:46:36-05:00"
+updated: "2026-11-29T11:46:59-05:00"
 translation_of: faqs/institutional-ai-policy
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -104,6 +108,8 @@ Trzy zdania należą do samego dokumentu: na jakich dowodach może opierać się
 ## Powiedzieć, co się będzie mierzyć, zanim się opublikuje
 
 Żadne badanie w tym korpusie nie mierzy, czy polityka SI danej instytucji zmieniła zachowanie studentów, praktykę personelu lub efekty uczenia się. To, co istnieje, jest opisowe. Manikonda i Outlaw stwierdzają, że język polityk jest słaby i niedopasowany. Ashiq dokumentuje dryf. Baroudi wskazuje brak dowodów podłużnych i przyczynowych jako lukę. Eldredge i in. ostrzegają, że analiza dokumentów publicznych tworzy obciążenie widocznością, więc brak języka prywatności lub równości jest ustaleniem o publikowanych wytycznych, a nie o praktyce.
+
+Największa opisowa baza odniesienia jest regionalna, a nie krajowa. [[unesco-ai-higher-education-latin-america-caribbean-2026|Badanie UNESCO IESALC]] obejmujące 200 instytucji szkolnictwa wyższego w 19 krajach Ameryki Łacińskiej i Karaibów wykazało, że 87% zgłaszało używanie SI, wobec 26%, które miały formalną strategię dotyczącą SI, 8% z dedykowanym budżetem i 9% z jakimkolwiek formalnym mechanizmem ewaluacji, podczas gdy 57% nie monitorowało niczego. Te liczby trzeba traktować jako zbiór porównawczy dla własnej instytucji: przyjęcie bez mechanizmu ewaluacji to przypadek typowy, a nie odstępstwo.
 
 Wynikają z tego dwa nawyki. Dołączyć do polityki plan ewaluacji: co będzie mierzone, kiedy i kto odpowiada za ustalenie. A gdy kolega cytuje politykę innej instytucji jako dowód, że dany środek działa, sprawdzić, czy twierdzenie dotyczy dokumentu, czy wyniku. [[policy-deficit-ai-sel-2026|Tran, Liu i Nguyen (2026)]] przejrzeli 65 recenzowanych prac o SI i [[social-emotional-learning|społeczno-emocjonalnym uczeniu się]] i stwierdzili, że prawie trzy czwarte nie wspominało w ogóle o implikacjach politycznych. Z tej mniejszości większości brakowało szczegółu o podmiotach, którego naprawdę wymaga kształtowanie polityki: kto powinien działać, w jakiej sprawie, dlaczego, kiedy i jak.
 

@@ -9,12 +9,16 @@ research_method: [policy analysis, literature review, delphi]
 audience: [administrators, policymakers, institutions]
 level: [higher ed]
 institutions: [change-management, educational-policy-ai, governance]
-updated: "2026-11-15T16:26:15-05:00"
+updated: "2026-11-29T11:46:59-05:00"
 translation_of: faqs/institutional-ai-policy
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -57,7 +61,7 @@ Nézze meg, mit tesznek közzé a programok, amikor semmi nem kényszeríti ki a
 
 A témaanyag szűkebb volt, mint a mennyiség sugallja. A [[academic-integrity|tanulmányi integritás]] volt a leggyakoribb kulcsszó (n = 139), megelőzve a hivatkozást (59), az [[assessment|értékelést]] (50) és a plágiumot (38). Az [[ai-use-disclosure|MI közzététele]] és a szerződéses csalás egy-egy alkalommal jelent meg. A HIPAA ötször, a FERPA tizenegyszer szerepelt, az elektronikus egészségügyi nyilvántartás pedig egyáltalán nem. A méltányossági szókészlet szinte hiányzott: befogadás (n = 9), akadálymentesség (n = 9), méltányos hozzáférés (n = 2).
 
-Ez figyelem kötelező vállalás nélkül, és ez a legolcsóbban javítható hiba. Számolja meg a módbeli segédigéket, és írjon következményt oda, ahol ilyet ért. Határozza meg a plágiumot és a tiltott használatokat olyan szavakkal, amelyeket egy elsőéves is alkalmazni tud. Ezután pontozza az eredményt azon eszköz mentén, amelyet [[gutowski-hurley-genai-policy-legal-education-2025|Gutowski és Hurley (2025)]] épített: öt dimenzió kifejezett rubrikákkal, lefedve a tiltás mértékét, a megengedést, az oktatási integrációt, az átláthatóságot és az elszámoltathatóságot, valamint a mélységet. Ágazatukban a legtöbb intézmény általában tiltó álláspontot foglalt el, miközben a döntést az egyes oktatókra bízta. Egyetlen megközelítést sem fogadtak el egységesen, és magát az egyértelműséget tekintették a védhető kikényszerítés előfeltételének. Ajánlásaik eljárási jellegűek: átfogó irányelvek, bármilyen az álláspont, a tervezésbe bevont érintettek, proaktív képzés, rugalmasra tervezett irányítás és felülvizsgálati ciklusok.
+Ez figyelem kötelező vállalás nélkül, és ez a legolcsóbban javítható hiba. Számolja meg a módbeli segédigéket, és írjon következményt oda, ahol ilyet ért. Határozza meg a plágiumot és a tiltott használatokat olyan szavakkal, amelyeket egy elsőéves is alkalmazni tud. Ezután pontozza az eredményt azon eszköz mentén, amelyet [[gutowski-hurley-genai-policy-legal-education-2025|Gutowski és Hurley (2025)]] épített: öt dimenzió kifejezett [[rubrics|rubrikákkal]], lefedve a tiltás mértékét, a megengedést, az oktatási integrációt, az átláthatóságot és az elszámoltathatóságot, valamint a mélységet. Ágazatukban a legtöbb intézmény általában tiltó álláspontot foglalt el, miközben a döntést az egyes oktatókra bízta. Egyetlen megközelítést sem fogadtak el egységesen, és magát az egyértelműséget tekintették a védhető kikényszerítés előfeltételének. Ajánlásaik eljárási jellegűek: átfogó irányelvek, bármilyen az álláspont, a tervezésbe bevont érintettek, proaktív képzés, rugalmasra tervezett irányítás és felülvizsgálati ciklusok.
 
 ## Döntse el, ki birtokolja, és ki üljön a bizottságban
 
@@ -104,6 +108,8 @@ Három mondat tartozik magába a dokumentumba: milyen bizonyítékra támaszkodh
 ## Mondja meg, mit fog mérni, mielőtt közzétesz
 
 Ebben a korpuszban egyetlen tanulmány sem méri, hogy egy intézmény MI-szabályzata megváltoztatta-e a hallgatói viselkedést, a munkatársak gyakorlatát vagy a tanulási eredményeket. Ami van, az leíró. Manikonda és Outlaw gyengének és összehangolatlannak találják a szabályzati nyelvet. Ashiq sodródást dokumentál. Baroudi a longitudinális és oksági bizonyíték hiányát résként nevezi meg. Eldredge és mtsai figyelmeztetnek, hogy a nyilvános dokumentumok elemzése láthatósági torzítást hoz létre, így a hiányzó adatvédelmi vagy méltányossági nyelv a közzétett útmutatásról szóló megállapítás, nem a gyakorlatról szóló.
+
+A legnagyobb leíró viszonyítási alap regionális, nem nemzeti. [[unesco-ai-higher-education-latin-america-caribbean-2026|A UNESCO IESALC felmérése]] 200 felsőoktatási intézményt vizsgált 19 országban Latin-Amerikában és a Karib-térségben, és azt találta, hogy 87% számolt be MI-használatról, szemben a 26%-kal, amelynek volt formális MI-stratégiája, a 8%-kal, amelynek volt dedikált büdzséje, és a 9%-kal, amelynek volt bármilyen formális értékelési mechanizmusa, miközben 57% semmit nem követett nyomon. Tekintse ezeket a számokat a saját intézménye összehasonlítási halmazának: az értékelési mechanizmus nélküli bevezetés a tipikus eset, nem a kiugró.
 
 Két szokás következik ebből. Csatoljon értékelési tervet a szabályzathoz: mit fog mérni, mikor, és ki birtokolja a megállapítást. És amikor egy kollégája egy másik intézmény szabályzatát hozza fel bizonyítékul arra, hogy egy intézkedés működik, ellenőrizze, hogy az állítás egy dokumentumról vagy egy eredményről szól-e. [[policy-deficit-ai-sel-2026|Tran, Liu és Nguyen (2026)]] 65 lektorált tanulmányt tekintett át a MI-ről és a [[social-emotional-learning|társadalmi-érzelmi tanulásról]], és azt találták, hogy közel háromnegyedük egyáltalán nem említett szakpolitikai következményeket. Abból a kisebbségből, amely említett, a legtöbbből hiányzott a szereplőspecifikus részlet, amelyre a valódi szakpolitikaalkotásnak szüksége van: kinek kell cselekednie, min, miért, mikor és hogyan.
 

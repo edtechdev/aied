@@ -1,7 +1,7 @@
 ---
 title: "Kann ich KI einsetzen, um die Arbeiten von Studierenden fair und verlässlich zu benoten?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T15:38:57-05:00"
+updated: "2026-11-29T11:25:55-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, should-we-use-ai-detectors, checking-whether-educational-ai-works, ai-bias-fairness-education]
 weight: 84
@@ -11,11 +11,15 @@ methods: [quantitative-research, mixed-methods-research]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, assessment professionals, administrators]
 level: [higher ed]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_of: faqs/ai-grading-fairness-reliability
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-30"
@@ -57,6 +61,8 @@ Wählen Sie die niedrigste Sprosse, die Ihre tatsächliche Einschränkung adress
 Die Übereinstimmung hängt vom Itemtyp ab. [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat et al. (2026)]] benoteten eine Pharmazieprüfung im gemischten Format, die 16 Studierende bearbeitet hatten, und berichteten eine Konkordanz mit der Bewertung durch die Lehrenden zwischen 0.935 und 1.000 für Multiple-Choice-, Auswahl-mehrerer-Antworten- und Lückentext-Items. Die Übereinstimmung bei subjektiven offenen Antworten war unzuverlässig. Zwei Details zählen mehr als die Schlagzeile. Während der Benotung wurden die richtigen Antworten mitgeliefert, was Ergebnisse bei objektiven Items schmeichelt, und das Hinzufügen einer Rubrik verbesserte die Übereinstimmung nicht durchgängig, was die verbreitete Annahme untergräbt, eine gute Rubrik mache aus einem LLM einen konsistenten Bewertenden. Sechzehn Studierende tragen keine Aussage über Ihren Kurs. Die Variation innerhalb einer einzigen Prüfung ist der übertragbare Befund: ein System, das Ihren Multiple-Choice-Teil bewältigt, sagt nichts über Ihre Essays.
 
 Die Übereinstimmung auf der Notenstufe ist moderat und ungleich. [[opraise-automated-marking-ai-assessment-2026|Der OpRaise-Bericht]] untersuchte authentische Psychologie-Essays von Bachelorstudierenden und fand eine Übereinstimmung zwischen KI und menschlichen Bewertenden auf der britischen Notenstufe von 63% in Cambridge, 53% in Nottingham und 35% an der Manchester Metropolitan. Die Noten wurden zur Mitte hin zusammengedrückt, wobei die Ränder am ungenauesten benotet wurden: ein Essay, den ein Mensch mit 75 benotete, wurde von jedem KI-System um einige Punkte niedriger bewertet, und ein mit 50 benoteter Essay um einige Punkte höher. Diese Kompression ist der Fehler, auf den Sie achten müssen, denn sie schadet genau den Studierenden am oberen und unteren Rand Ihrer Verteilung, während die Mitte in Ordnung aussieht. Das ist ein Projektbericht und kein begutachteter Versuch, und es ist die nützlichste Warnung im Evidenzbestand.
+
+Wie viele Stufen Sie verwenden, setzt die Obergrenze, bevor ein Prompt sie setzt. [[kainth-classification-vs-generative-ai-grading-2026|Kainth (2026)]] berichtet exakte Übereinstimmung von 89% bei zweistufigen Rubriken, fallend auf 46% bei fünfstufigen Rubriken und wieder steigend auf 83%, wo das Modell sicher war, über 39.500 Essays und 144 Rubriken. Auch die Regulierung beginnt zu greifen: Ofquals Position von 2024 ist, dass die Nutzung von KI als alleinigem Bewerter studentischer Arbeiten nicht mit seinen Regeln vereinbar ist, und der EU AI Act stuft Systeme, die Lernergebnisse bewerten, als hochriskant ein.
 
 Ihre eigenen Noten sind eine unvollkommene Referenz. Bewertende widersprechen einander, und Ihre frühere Punktzahl für einen ähnlichen Essay ist ein Urteil, keine Grundwahrheit. Übereinstimmung mit einem Bewertenden stellt Konsistenz mit diesem Bewertenden her, was nicht dasselbe ist wie Fairness. Wo die Folgen es rechtfertigen, ziehen Sie eine zweite qualifizierte Leserin hinzu, die schwierige Fälle entscheidet, und behandeln Sie eine Unstimmigkeit zwischen KI und menschlichem Bewertenden als Anlass, die Arbeit neu zu lesen, nicht als Urteil darüber, welche Seite recht hat.
 

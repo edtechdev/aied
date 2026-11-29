@@ -1,7 +1,7 @@
 ---
 title: "Tunaandika na Kutekeleza Sera ya AI ya Taasisi Je?"
 created: "2026-10-13T10:20:00-04:00"
-updated: "2026-11-15T16:26:08-05:00"
+updated: "2026-11-29T11:49:42-05:00"
 connected_faqs: [course-ai-policy, equity-ethics-pedagogical-safety-research, adopting-ai-options-and-issues]
 weight: 65
 type: faq
@@ -11,10 +11,14 @@ audience: [administrators, policymakers, institutions]
 level: [higher ed]
 institutions: [change-management, educational-policy-ai, governance]
 translation_of: faqs/institutional-ai-policy
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -108,6 +112,8 @@ Sentensi tatu zinapaswa kuwa ndani ya hati yenyewe: hitimisho linaweza kukaa juu
 ## Sema utakachopima kabla ya kuchapisha
 
 Hakuna utafiti unaopima kama sera ya AI ya taasisi ilibadilisha tabia ya wanafunzi, mazoea ya wafanyakazi au matokeo ya kujifunza. Kilichopo ni cha kuelezea. Manikonda na Outlaw wanagundua lugha ya sera ni hafifu na isiyolingana. Ashiq anaandika kupotoka. Baroudi anataja kutokuwepo kwa ushahidi wa muda mrefu na wa kisababishi kama pengo. Eldredge na wenzake wanaonya kwamba kuchanganua hati za umma huzaa upendeleo wa uonekani, hivyo kukosekana kwa lugha ya faragha au usawa ni hitimisho kuhusu mwongozo uliochapishwa badala ya kuhusu mazoea.
+
+Msingi mkubwa zaidi wa kuelezea ni wa kikanda badala ya wa kitaifa. [[unesco-ai-higher-education-latin-america-caribbean-2026|Utafiti wa UNESCO IESALC]] wa taasisi 200 za elimu ya juu katika nchi 19 za Amerika ya Kilatini na Karibiani uligundua 87% wakiripoti AI inatumika dhidi ya 26% walio na mkakati rasmi wa AI, 8% walio na bajeti maalum na 9% walio na utaratibu wowote rasmi wa tathmini, huku 57% wakifuatilia chochote kabisa. Chukulia takwimu hizo kama seti ya kulinganisha kwa taasisi yako mwenyewe: kuasili bila utaratibu wa tathmini ndiyo hali ya kawaida, si hali ya kipekee.
 
 Mazoea mawili yanafuata. Ambatanisha mpango wa tathmini na sera: utapima nini, lini, na nani anamiliki hitimisho. Na mwenzako anapotaja sera ya taasisi nyingine kama uthibitisho kwamba hatua inafanya kazi, hakiki kama dai ni kuhusu hati au kuhusu tokeo. [[policy-deficit-ai-sel-2026|Tran, Liu na Nguyen (2026)]] walipitia karatasi 65 zilizopitiwa na wenzao kuhusu AI na [[social-emotional-learning|kujifunza kijamii na kihisia]] na kugundua karibu robo tatu hazikutaja athari zozote za sera kabisa. Kati ya wachache waliotaja, wengi hawakuwa na umahususi wa mhusika ambao utungaji sera halisi unahitaji: nani afanye, kuhusu nini, kwa nini, lini na vipi.
 

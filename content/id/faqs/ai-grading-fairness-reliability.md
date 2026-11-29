@@ -1,7 +1,7 @@
 ---
 title: "Dapatkah Saya Menggunakan AI untuk Menilai Pekerjaan Siswa Secara Adil dan Andal?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T15:56:14-05:00"
+updated: "2026-11-29T11:40:29-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, should-we-use-ai-detectors, checking-whether-educational-ai-works, ai-bias-fairness-education]
 weight: 84
@@ -11,11 +11,15 @@ methods: [quantitative-research, mixed-methods-research]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, assessment professionals, administrators]
 level: [higher ed]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_of: faqs/ai-grading-fairness-reliability
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-30"
@@ -57,6 +61,8 @@ Pilih anak tangga terendah yang menjawab kendala Anda yang sebenarnya. Jika beba
 Kesepakatan bergantung pada jenis butir. [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat et al. (2026)]] menilai ujian farmasi berformat campuran yang dikerjakan 16 mahasiswa dan melaporkan kesesuaian dengan penilaian fakultas antara 0,935 dan 1,000 untuk butir pilihan ganda, pilih-semua-yang-berlaku, dan isian singkat. Kesepakatan pada jawaban subjektif terbuka tidak dapat diandalkan. Dua detail lebih penting daripada judul beritanya. Jawaban benar disediakan selama penilaian, yang membuat hasil butir objektif tampak lebih baik, dan penambahan rubrik tidak secara konsisten memperbaiki kesepakatan, yang melemahkan asumsi umum bahwa rubrik yang baik mengubah LLM menjadi penilai yang konsisten. Enam belas mahasiswa tidak dapat menopang klaim tentang mata kuliah Anda. Variasi di dalam satu ujian itulah temuan yang dapat dipindahkan: sistem yang menangani bagian pilihan ganda Anda tidak mengatakan apa pun tentang esai Anda.
 
 Kesepakatan band bersifat moderat dan tidak merata. [[opraise-automated-marking-ai-assessment-2026|Laporan OpRaise]] meneliti esai psikologi sarjana yang autentik dan menemukan kesepakatan antara penilai AI dan manusia pada band gelar Inggris sebesar 63% di Cambridge, 53% di Nottingham, dan 35% di Manchester Metropolitan. Nilai terkompresi ke arah tengah, dengan ekor paling tidak akurat: esai yang dinilai manusia 75 diberi skor beberapa poin lebih rendah oleh setiap sistem AI, dan esai yang dinilai 50 beberapa poin lebih tinggi. Kompresi itulah kegagalan yang harus diwaspadai, karena ia merugikan justru siswa di puncak dan dasar distribusi Anda sementara bagian tengahnya tampak baik-baik saja. Ini adalah laporan proyek, bukan uji coba yang ditelaah sejawat, dan itulah peringatan paling berguna dalam basis bukti ini.
+
+Berapa banyak band yang Anda pakai menetapkan batas atasnya sebelum prompt mana pun melakukannya. [[kainth-classification-vs-generative-ai-grading-2026|Kainth (2026)]] melaporkan kesepakatan eksak 89% pada rubrik dua band, turun menjadi 46% pada rubrik lima band dan pulih ke 83% ketika model yakin, di seluruh 39,500 esai dan 144 rubrik. Regulasi juga mulai mengikat: posisi Ofqual 2024 adalah bahwa penggunaan AI sebagai satu-satunya penilai karya mahasiswa tidak memenuhi regulasinya, dan EU AI Act mengklasifikasikan sistem yang mengevaluasi hasil belajar sebagai berisiko tinggi.
 
 Nilai Anda sendiri adalah rujukan yang tidak sempurna. Para pengajar saling tidak sepakat, dan skor Anda sebelumnya pada esai serupa adalah pertimbangan, bukan kebenaran dasar. Kesepakatan dengan satu penilai menetapkan konsistensi dengan penilai itu, yang tidak sama dengan keadilan. Jika taruhannya menuntut, gunakan pembaca kedua yang berkualifikasi untuk memutuskan kasus sulit, dan perlakukan ketidaksepakatan antara AI dan penilai manusia sebagai dorongan untuk membaca ulang pekerjaan itu, bukan sebagai vonis tentang pihak mana yang benar.
 

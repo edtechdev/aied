@@ -2,14 +2,14 @@
 title: "Vibe-Coding Center"
 created: "2026-11-13T08:43:40-05:00"
 type: resource
-summary: "Kouluttajan kenttäopas staattisen koulutussivuston rakentamiseen tekoälykoodausavustajalla: kolme Markdown-ohjetiedostoa suunnitteluun, turvallisuuteen ja opiskelijoiden tietosuojaan, luettavine oppaineen ja ladattavine paketteineen."
+summary: "Kouluttajan kenttäopas staattisen koulutussivuston rakentamiseen tekoälykoodausavustajalla: neljä Markdown-ohjetiedostoa suunnitteluun, turvallisuuteen, opiskelijoiden tietosuojaan ja korjaamiseen, sekä kirjasto agenttivalmiita taitoja ja ladattava paketti."
 url: https://mguhlin.github.io/vcc/
 source_code: https://github.com/mguhlin/vcc
 author: "Miguel Guhlin"
 resource_type: [ebook or guide, collection of tools]
 access: [free]
 license: "MIT"
-last_verified: "2026-11-13"
+last_verified: "2026-11-24"
 foundations: [ai-literacy, learning-design, design-thinking]
 technology: [generative-ai, open-source, vibe-coding]
 ethics: [accessibility, privacy]
@@ -17,15 +17,20 @@ audience: [instructors, instructional designers, faculty developers]
 level: [k 12, higher ed]
 connected_resources: [vibes-diy, fpds-apps-and-resources]
 translation_of: resources/vibe-coding-center
-source_updated: "2026-11-13T12:45:00-05:00"
+source_updated: "2026-11-24T09:45:00-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, ai-literacy, accessibility, learning-design, design-thinking, generative-ai, privacy]
+updated: "2026-11-29T11:46:59-05:00"
 ---
 
 *Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja.*
@@ -34,7 +39,9 @@ connected_concepts: [vibe-coding, ai-literacy, accessibility, learning-design, d
 
 ## Mitä sillä voi tehdä
 
-Kolme ohjetiedostoa kantaa ohjeistuksen: `WEB_DESIGN.md`, `EDU_COMPLIANCE.md` ja `securevcc.md`. Lataa ne projektin juureen, täytä projektiesitelmän malli ja pyydä sitten avustajaa lukemaan ja soveltamaan kaikki kolme; opas sanoo suoraan, että läsnäolo ei ole aktivointia, joten tiedostot on nimettävä pyynnössä. Luettavat oppaat selittävät jokaisen, mukaan lukien ”Kolme olennaista tarkistusta ennen jakamista” -läpikäynti: kerää vähemmän opiskelijadataa, tarkasta paljastunut API-avain ja sovita työkalun suunnittelu sen oppimistehtävään. Täydellinen paketti lisää sivuston itsensä, kehotepakin, julkaisun tarkistuksen ja uudelleenrakennusskriptit sekä SHA-256-manifestin lataukselle.
+Neljä ohjetiedostoa kantaa ohjeistuksen: `WEB_DESIGN.md`, `EDU_COMPLIANCE.md`, `securevcc.md` ja uudempi neljäs opas, Vibe-Code Rescue, jatkuvasti hajoavan projektin vakauttamiseen. Lataa ne projektin juureen täytetyn `PROJECT_BRIEF.md`:n viereen, joka kertoo, mitä olet rakentamassa ja kenelle se on tarkoitettu, ja pyydä sitten avustajaa lukemaan ja soveltamaan kaikki neljä; opas sanoo suoraan, että läsnäolo ei ole aktivointia, joten tiedostot on nimettävä pyynnössä. Luettavat oppaat selittävät jokaisen, mukaan lukien ”neljä tarkistusta ennen jakamista” -läpikäynti: kerää vähemmän opiskelijadataa, tarkasta paljastunut API-avain, sovita työkalun suunnittelu sen oppimistehtävään ja toista ja korjaa vika ennen kuin luotat korjaukseen.
+
+Oppaiden rinnalla on kirjasto, jossa on 25 uudelleenkäytettävää taitoa oppimisen, kirjoittamisen, näytön ja sovelluskehityksen työnkulkuihin, kukin Markdownina varustettuna asennuskehotuksella ja käyttökehotuksella, sekä konseptiluonnokset ja hero-kuvitukset, jotka vihjaavat valmiista sovelluksista sen sijaan että toimittaisivat niitä. Jokainen taito voidaan luoda myös projektin sisällä agenttitaitona. Täydellinen paketti sisältää neljä esiteltyä opasta, 29 agenttivalmista taitotiedostoa oppaat itse mukaan lukien, SecureVCC:n viite- ja provenienssitiedostot, osoitinesimerkit sekä AGENTS.md:lle että CLAUDE.md:lle, hero-kuvituksen ja molemmat visuaaliset selitykset sekä sivuston lähdekoodin resurssien tarkistus- ja uudelleenrakennusskripteineen. SHA-256-manifesti toimitetaan latauksen mukana, eikä lukeminen vaadi tiliä.
 
 Sisarsivu [EduSynth Hub examples](https://mguhlin.github.io/funquiz/examples.html) näyttää tulokset toimivina staattisina työkaluina eikä kuvakaappauksina: poistumislipukegeneraattori, joka kirjoittaa kysymyksen valitulla SOLO-taksonomian tasolla, opiskelijaportfolio, joka on yksi HTML-tiedosto GitHub Pagesissa, ja haettava täydennyskoulutuksen resurssikirjasto – kaikki toimivat selainpuolella ilman LMS-kirjautumista.
 
@@ -44,4 +51,4 @@ Opettajille ja [[learning-design|opetussuunnittelijoille]] K–12:ssa ja korkeak
 
 ## Huomioita ja varauksia
 
-Keskus on ohjeistusta, ei vaatimustenmukaisuustuote: sivusto ei esitä vaatimustenmukaisuusväitettä omalle WCAG 2.2 AA -tavoitteelleen, vastaa kysymykseen ”tekevätkö näiden tiedostojen käyttö sivustostani vaatimustenmukaisen?” ei, ja sanoo, että insinööritarkastus ei korvaa koulun hyväksyntää eikä oikeudellista tarkastusta. Turvallisuushylly osoittaa axe-coreen, Gitleaksiin, ZAP:iin ja Playwrightiin; ne ovat viittauksia eivätkä paketoitua ohjelmistoa, ja tunkeilevat niistä on tarkoitettu kertakäyttöiseen tai nimenomaisesti valtuutettuun kohteeseen. Lukeminen ei vaadi tiliä. HTML-sivujen uudelleenrakentaminen vaatii Pythonin ja `markdown-it-py`:n, joka on rakennusriippuvuus eikä vierailijan riippuvuus. Repo on MIT-lisensoitu, kun taas kolmannen osapuolen kuvitus ja linkitetyt projektit pitävät omat ehtonsa, jotka on dokumentoitu `CREDITS.md`:ssä.
+Keskus on ohjeistusta, ei vaatimustenmukaisuustuote: koulutusopas erottaa insinöörilliset suojatoimet oikeudellisesta tarkastuksesta ja koulun valtuutuksesta, joten insinööritarkastus ei korvaa kumpaakaan. Turvallisuusopas vaatii lähdenäyttöä ja turvallisia synteettisiä testejä sen sijaan, että piilotettu painike, toimiva kirjautuminen tai puhdas skanneriraportti tulkittaisiin todisteeksi siitä, että yksityiset tiedot on suojattu. Julkaistujen HTML-sivujen uudelleenrakentaminen vaatii Pythonin ja `requirements.txt`:ssä luetellun riippuvuuden, joka on rakennusriippuvuus eikä vierailijan riippuvuus. Repo on MIT-lisensoitu, kun taas kolmannen osapuolen kuvitus ja linkitetyt projektit pitävät omat ehtonsa, jotka on dokumentoitu `CREDITS.md`:ssä; sivusto mainitsee suunnittelun hionnan tekijäksi unslopin, jonka on tehnyt Damir Sokolovsky, CC BY 4.0 -lisenssillä.

@@ -1,7 +1,7 @@
 ---
 title: "¿Puedo usar la IA para calificar el trabajo de los estudiantes de forma justa y fiable?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-11-29T11:25:59-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, should-we-use-ai-detectors, checking-whether-educational-ai-works, ai-bias-fairness-education]
 weight: 84
@@ -11,11 +11,15 @@ methods: [quantitative-research, mixed-methods-research]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, assessment professionals, administrators]
 level: [higher ed]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_of: faqs/ai-grading-fairness-reliability
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-07"
@@ -65,6 +69,8 @@ Elija el peldaño más bajo que atienda su restricción real. Si su carga de cor
 La concordancia depende del tipo de ítem. [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat et al. (2026)]] calificaron un examen de farmacia de formato mixto completado por 16 estudiantes e informaron de una concordancia con la calificación del profesorado de entre 0,935 y 1,000 en ítems de opción múltiple, de selección múltiple y de rellenar espacios. La concordancia en las respuestas subjetivas abiertas no fue fiable. Dos detalles importan más que el titular. Se proporcionaron las respuestas correctas durante la calificación, lo que favorece artificialmente los resultados en ítems objetivos, y añadir una rúbrica no mejoró la concordancia de forma consistente, lo que socava la suposición común de que una buena rúbrica convierte un LLM en un calificador consistente. Dieciséis estudiantes no sostienen una afirmación sobre su curso. La variación dentro de un mismo examen es el hallazgo transferible: un sistema que maneja su sección de opción múltiple no dice nada sobre sus ensayos.
 
 La concordancia por bandas es moderada y desigual. [[opraise-automated-marking-ai-assessment-2026|El informe OpRaise]] examinó ensayos auténticos de psicología de grado y encontró una concordancia entre evaluadores de IA y humanos en la banda de grado del Reino Unido del 63% en Cambridge, el 53% en Nottingham y el 35% en Manchester Metropolitan. Las notas se comprimieron hacia el centro, con las colas calificadas con menos precisión: un ensayo que un humano puntuó con 75 recibió varios puntos menos de todos los sistemas de IA, y un ensayo puntuado con 50, varios puntos más. Esa compresión es el fallo que hay que vigilar, porque daña exactamente a los estudiantes de arriba y de abajo de su distribución mientras deja el centro con buen aspecto. Se trata de un informe de proyecto y no de un ensayo revisado por pares, y es la advertencia más útil de la base de evidencia.
+
+Cuántas bandas use fija el techo antes de que lo haga cualquier prompt. [[kainth-classification-vs-generative-ai-grading-2026|Kainth (2026)]] informa de una concordancia exacta del 89% en rúbricas de dos bandas, que cae al 46% en rúbricas de cinco bandas y se recupera hasta el 83% donde el modelo se mostró seguro, en 39.500 ensayos y 144 rúbricas. La regulación también ha empezado a obligar: la postura de Ofqual en 2024 es que usar IA como único calificador del trabajo del estudiantado no cumple su normativa, y el EU AI Act clasifica como de alto riesgo los sistemas que evalúan resultados de aprendizaje.
 
 Sus propias notas son una referencia imperfecta. Los docentes discrepan entre sí, y su puntuación anterior en un ensayo similar es un juicio, no una verdad de referencia. La concordancia con un evaluador establece consistencia con ese evaluador, lo que no es lo mismo que equidad. Donde las consecuencias lo justifiquen, use un segundo evaluador cualificado para arbitrar los casos difíciles, y trate un desacuerdo entre la IA y un evaluador humano como un motivo para releer el trabajo y no como un veredicto sobre qué parte tiene razón.
 

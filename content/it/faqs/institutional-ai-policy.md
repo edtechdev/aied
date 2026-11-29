@@ -9,12 +9,16 @@ research_method: [policy analysis, literature review, delphi]
 audience: [administrators, policymakers, institutions]
 level: [higher ed]
 institutions: [change-management, educational-policy-ai, governance]
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-11-29T11:40:29-05:00"
 translation_of: faqs/institutional-ai-policy
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -112,6 +116,8 @@ Tre frasi appartengono al documento stesso: su quali prove può poggiare una con
 ## Dì cosa misurerai prima di pubblicare
 
 Nessuno studio di questo corpus misura se la policy sull'IA di un'istituzione abbia cambiato il comportamento degli studenti, la pratica del personale o gli esiti di apprendimento. Quello che esiste è descrittivo. Manikonda e Outlaw trovano il linguaggio delle policy debole e disallineato. Ashiq documenta la deriva. Baroudi nomina l'assenza di evidenze longitudinali e causali come una lacuna. Eldredge et al. avvertono che analizzare documenti pubblici crea un bias di visibilità, quindi l'assenza di linguaggio su privacy o equità è un dato sulla guida pubblicata e non sulla pratica.
+
+La più ampia baseline descrittiva è regionale, non nazionale. [[unesco-ai-higher-education-latin-america-caribbean-2026|l'indagine di UNESCO IESALC]] su 200 istituzioni di istruzione superiore in 19 paesi dell'America Latina e dei Caraibi ha trovato l'87% che dichiara l'IA in uso contro il 26% con una strategia formale sull'IA, l'8% con un budget dedicato e il 9% con un qualche meccanismo formale di valutazione, mentre il 57% non monitorava nulla. Tratta quei dati come il gruppo di confronto per la tua istituzione: l'adozione senza un meccanismo di valutazione è il caso modale, non l'eccezione.
 
 Ne seguono due abitudini. Allega un piano di valutazione alla policy: cosa misurerai, quando e chi possiede il risultato. E quando un collega cita la policy di un'altra istituzione come prova che una misura funziona, controlla se l'affermazione riguarda un documento o un esito. [[policy-deficit-ai-sel-2026|Tran, Liu e Nguyen (2026)]] hanno esaminato 65 articoli peer-reviewed su IA e [[social-emotional-learning|apprendimento socioemotivo]] e hanno trovato che quasi tre quarti non menzionavano alcuna implicazione di policy. Della minoranza che lo faceva, la maggior parte mancava del dettaglio specifico per attore di cui ha bisogno la vera formulazione delle politiche: chi dovrebbe agire, su cosa, perché, quando e come.
 

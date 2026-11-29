@@ -1,7 +1,7 @@
 ---
 title: "Kan jeg bruge AI til at bedømme studerendes arbejde retfærdigt og pålideligt?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T15:56:21-05:00"
+updated: "2026-11-29T11:41:17-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, should-we-use-ai-detectors, checking-whether-educational-ai-works, ai-bias-fairness-education]
 weight: 84
@@ -11,11 +11,15 @@ methods: [quantitative-research, mixed-methods-research]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, assessment professionals, administrators]
 level: [higher ed]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_of: faqs/ai-grading-fairness-reliability
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-30"
@@ -24,7 +28,7 @@ ai_assist:
 
 *Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*
 
-Du har en rubrik, du tror på, flere besvarelser end timer, og et værktøj, der returnerer en score plus flere selvsikre afsnit på den tid, det tager at læse ét essay. Du prøver det på arbejde, du allerede har bedømt. Halvdelen af scorerne ser rigtige ud. Én er mærkeligt gavmild, én mærkeligt hård, og du kan endnu ikke afgøre, om det er værktøjet eller essayet.
+Du har en [[rubrics|rubrik]], du tror på, flere besvarelser end timer, og et værktøj, der returnerer en score plus flere selvsikre afsnit på den tid, det tager at læse ét essay. Du prøver det på arbejde, du allerede har bedømt. Halvdelen af scorerne ser rigtige ud. Én er mærkeligt gavmild, én mærkeligt hård, og du kan endnu ikke afgøre, om det er værktøjet eller essayet.
 
 Det korte svar til en kollega: AI-bedømmelse gør sig fortjent til en plads som superviseret assistent eller som anden læser, på opgaver hvor du har tjekket den mod arbejde, du allerede har bedømt. Overensstemmelse overføres ikke mellem bedømmelsestyper. I en farmacieksamen med seksten studerende fandt [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat et al. (2026)]] næsten perfekt overensstemmelse på objektive opgavetyper og upålidelig overensstemmelse på åbne besvarelser. På tværs af tre engelske universiteter fandt [[opraise-automated-marking-ai-assessment-2026|OpRaise-projektet]], at AI og menneskelige bedømmere var enige om karakterbåndet i mellem 35 % og 65 % af tilfældene alt efter institution, med karakterer komprimeret mod midten. En flydende begrundelse er ikke evidens for, at dine kriterier blev anvendt. Om resultatet er [[assessment-validity|gyldigt for din beslutning]], er et lokalt spørgsmål, du selv må besvare, og [[human-in-the-loop-ai|et menneske er ansvarligt]] for alt, hvad der bliver en registreret karakter.
 
@@ -57,6 +61,8 @@ Vælg det laveste trin, der adresserer din faktiske begrænsning. Hvis din bedø
 Overensstemmelsen afhænger af opgavetypen. [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat et al. (2026)]] bedømte en farmacieksamen i blandet format besvaret af 16 studerende og rapporterede samstemmighed med fakultetets bedømmelse mellem 0,935 og 1,000 for multiple-choice-, select-all-that-apply- og fill-in-the-blank-opgaver. Overensstemmelsen på subjektive åbne besvarelser var upålidelig. To detaljer betyder mere end overskriften. De korrekte svar blev udleveret under bedømmelsen, hvilket smigrer resultaterne for objektive opgaver, og tilføjelsen af en rubrik forbedrede ikke overensstemmelsen konsistent, hvilket undergraver den almindelige antagelse, at en god rubrik forvandler en LLM til en konsistent bedømmer. Seksten studerende kan ikke bære en påstand om dit kursus. Variationen inden for én eksamen er det overførbare fund: et system, der klarer din multiple-choice-del, siger intet om dine essays.
 
 Båndoverensstemmelsen er moderat og ujævn. [[opraise-automated-marking-ai-assessment-2026|OpRaise-rapporten]] undersøgte autentiske bachelor-essays i psykologi og fandt overensstemmelse mellem AI og menneskelige bedømmere om det britiske karakterbånd på 63 % ved Cambridge, 53 % ved Nottingham og 35 % ved Manchester Metropolitan. Karaktererne blev komprimeret mod midten, med halerne bedømt mindst præcist: et essay, som et menneske bedømte til 75, blev scoret flere point lavere af hvert eneste AI-system, og et essay bedømt til 50 blev scoret flere point højere. Den komprimering er den svigt, man skal holde øje med, fordi den rammer præcis de studerende i top og bund af din fordeling, mens midten ser fin ud. Det er en projektrapport og ikke et peer-reviewet forsøg, og det er den mest nyttige advarsel i evidensgrundlaget.
+
+Hvor mange bånd du bruger, sætter loftet, før nogen prompt gør det. [[kainth-classification-vs-generative-ai-grading-2026|Kainth (2026)]] rapporterer eksakt overensstemmelse på 89 % ved rubrikker med to bånd, faldende til 46 % ved rubrikker med fem bånd og igen stigende til 83 %, hvor modellen var sikker, på tværs af 39.500 essays og 144 rubrikker. Reguleringen er også begyndt at binde: Ofquals holdning fra 2024 er, at brug af AI som eneste bedømmer af studerendes arbejde ikke er i overensstemmelse med deres regler, og EU AI Act klassificerer systemer, der evaluerer læringsudfald, som højrisiko.
 
 Dine egne karakterer er en ufuldkommen reference. Undervisere er uenige med hinanden, og din tidligere score på et lignende essay er en vurdering, ikke en grundsandhed. Overensstemmelse med én bedømmer etablerer konsistens med den bedømmer, hvilket ikke er det samme som retfærdighed. Hvor indsatsen berettiger det, brug en anden kvalificeret læser til at afgøre vanskelige sager, og behandl en uenighed mellem AI'en og en menneskelig bedømmer som en anledning til at læse arbejdet igen frem for som en dom over, hvem der har ret.
 

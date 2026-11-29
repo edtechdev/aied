@@ -1,7 +1,7 @@
 ---
 title: "人工智能正在如何影响学生？"
 created: "2026-09-22T19:45:33-04:00"
-updated: "2026-11-15T15:44:17-05:00"
+updated: "2026-11-29T11:25:55-05:00"
 type: faq
 weight: 82
 foundations: [ai-literacy, cognitive-offloading, learner-identity]
@@ -9,11 +9,15 @@ connected_faqs: [does-ai-help-students-learn, study-with-ai, ai-anxiety-wellbein
 pedagogy: [well-being]
 ethics: [equity-in-ai-education]
 audience: [learners]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T13:05:00-05:00"
 translation_of: faqs/how-ai-impacts-students
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -51,6 +55,8 @@ ai_assist:
 AI 可以[[scaffolding|脚手架]]式地支撑理解——当它在你所处的水平上做解释、给提示、提供练习，并且让你继续做认知上重要的那部分时。这一版也支持[[help-seeking|求助]]，因为你可以问一个你不会当着满屋子人问的问题（[[does-ai-help-students-learn|使用 AI 真的有助于学生学习吗？]]）。
 
 个性化、即时、低风险的支持可以提高[[motivation|动机]]和[[student-engagement|投入]]，而[[self-determination-theory|自我决定理论]]解释了有用的那一版为什么有效：它喂养了自主、胜任和关联。没用的那一版把活儿干了，这三样一个都没动。用得好的话，它还能培育人们谈到“为 AI 融合的职场做好准备”时所指的[[ai-literacy|AI 素养]]、[[distributed-cognition|分布式认知]]和[[metacognition|元认知]]（见[[lodge-adaptive-capabilities-genai-future-2026|适应能力]]）。这一切都不来自使用工具，而来自你在使用它的时候做了什么。多数学生在同一周里既得到好的效应，也得到坏的效应，这正是[[student-experience|学生体验]]那一页的论点。
+
+你有多喜欢一个工具，与它是否有帮助是两个问题。96 名本科生给一个必修的 AI 讨论平台在清晰易懂、可靠性和效率上打了正面评价，但在吸引力和愉悦感上是中性的（[[colclasure-student-experience-ai-discussion-boards-2026|Colclasure et al., 2026]]），而且全班在每一个量表上的分化都很大。不少学生从自己并不享受的东西里得到了真实的好处，所以按它对你正在学的那一步起什么作用来评判它，不要把感受平淡读成它失败的证据。
 
 ## 把你要学的那一步留给自己
 

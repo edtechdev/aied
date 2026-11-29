@@ -1,7 +1,7 @@
 ---
 title: "Wie beeinflusst KI Studierende?"
 created: "2026-08-27T07:59:08-04:00"
-updated: "2026-11-15T15:44:25-05:00"
+updated: "2026-11-29T11:25:55-05:00"
 type: faq
 connected_faqs: [does-ai-help-students-learn, study-with-ai, ai-anxiety-wellbeing, ai-guidance-children-under-13]
 weight: 82
@@ -10,10 +10,14 @@ pedagogy: [well-being]
 ethics: [equity-in-ai-education]
 audience: [learners]
 translation_of: faqs/how-ai-impacts-students
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T13:05:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -47,6 +51,8 @@ Die kurze Antwort, in einer Form, die Sie weitergeben können: KI ist nützlich,
 KI kann Verstehen [[scaffolding|scaffolden]], wenn sie erklärt, Hinweise gibt und Ihnen Übung auf dem Niveau bietet, auf dem Sie arbeiten, und wenn sie Sie den kognitiv wichtigen Teil machen lässt. Diese Version unterstützt auch [[help-seeking|Hilfesuche]], weil Sie eine Frage stellen können, die Sie vor einem ganzen Raum nicht stellen würden ([[does-ai-help-students-learn|Does using AI actually help students learn?]]).
 
 Personalisierte, unmittelbare Unterstützung mit niedrigen Einsätzen kann [[motivation|Motivation]] und [[student-engagement|Engagement]] erhöhen, und die [[self-determination-theory|Selbstbestimmungstheorie]] erklärt, warum die nützliche Version funktioniert: Sie bedient Autonomie, Kompetenz und Verbundenheit. Die nutzlose Version erledigt die Arbeit und lässt alle drei unberührt. Gut genutzt, kann sie auch die [[ai-literacy|KI-Kompetenz]], das [[distributed-cognition|verteilte Denken]] und die [[metacognition|Metakognition]] aufbauen, die gemeint sind, wenn von Bereitschaft für einen KI-integrierten Arbeitsplatz die Rede ist (siehe [[lodge-adaptive-capabilities-genai-future-2026|adaptive capabilities]]). Nichts davon kommt aus der Nutzung des Werkzeugs. Es kommt daraus, was Sie beim Nutzen tun. Die meisten Studierenden bekommen die guten und die schlechten Effekte in derselben Woche, was das Argument auf [[student-experience|Student Experience]] ist.
+
+Wie sehr Ihnen ein Werkzeug gefällt, ist eine andere Frage als die, ob es hilft. 96 Studierende im Grundstudium bewerteten eine verpflichtende KI-Diskussionsplattform positiv bei Verständlichkeit, Verlässlichkeit und Effizienz, aber neutral bei Attraktivität und Freude ([[colclasure-student-experience-ai-discussion-boards-2026|Colclasure et al., 2026]]), und die Klasse teilte sich auf jeder Skala weit. Viele Studierende hatten echten Nutzen von etwas, das ihnen keinen Spaß machte; beurteilen Sie das Werkzeug also danach, was es für den Schritt tut, den Sie gerade lernen, und lesen Sie ein flaches Gefühl nicht als Beweis, dass es versagt hat.
 
 ## Behalten Sie den Schritt, den Sie lernen wollen
 

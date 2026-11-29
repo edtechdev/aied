@@ -1,7 +1,7 @@
 ---
 title: "¿Cómo puedo reducir las trampas con IA en mi curso?"
 created: "2026-09-22T18:29:08-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-11-29T11:25:59-05:00"
 type: faq
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education, top-10-findings-ai-education-instructors]
 connected_videos: [ai-misuse-to-collaboration]
@@ -10,11 +10,15 @@ weight: 88
 audience: [instructors, assessment designers]
 foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
 assessment: [assessment]
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_of: faqs/reduce-ai-cheating
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-07"
@@ -160,6 +164,8 @@ Una casilla es una declaración. Una casilla registra que un estudiante hizo cli
 **"No tengo tiempo para rediseñar un curso este semestre."** No rediseñe el curso. Rediseñe una tarea: un paso sin asistencia, una línea de la [[rubrics|rúbrica]] con puntos. Es un cambio de dos horas, y es el cambio que destaca la revisión de 72 estudios.
 
 **"Las defensas orales son imposibles con 300 estudiantes."** Entonces no haga 300. Dé más peso al componente a libro cerrado, exija artefactos de proceso y haga comprobaciones orales por muestreo en las entregas que parecen incoherentes con el trabajo anterior. Trescientos estudiantes no necesitan 300 conversaciones para cambiar el cálculo.
+
+El coste de preparación es la parte que se está moviendo. Un estudio de ciencia del diseño generó diez preguntas por estudiante a partir de la propia entrega de ese estudiante, secuenciadas por el nivel de Bloom y editadas por el docente antes de entregarlas, que es el trabajo de redacción que hace caro un examen oral por muestreo ([[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam et al., 2026]]). Su piloto abarcó 15 estudiantes y nunca comprobó si las preguntas evalúan lo que el docente pretendía, así que trate las preguntas redactadas como material en bruto y mantenga la revisión.
 
 **"Necesito algo que mostrar a la oficina de integridad."** La evidencia de proceso es más fuerte que la puntuación de un detector, porque Munoz et al. encontraron que la oportunidad de responder y los registros del propio curso son aquello en lo que se apoya el expediente. Un porcentaje señalado es una acusación. Una explicación grabada es un registro.
 

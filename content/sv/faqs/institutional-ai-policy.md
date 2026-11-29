@@ -9,12 +9,16 @@ research_method: [policy analysis, literature review, delphi]
 audience: [administrators, policymakers, institutions]
 level: [higher ed]
 institutions: [change-management, educational-policy-ai, governance]
-updated: "2026-11-15T16:03:31-05:00"
+updated: "2026-11-29T11:40:30-05:00"
 translation_of: faqs/institutional-ai-policy
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -57,7 +61,7 @@ Titta på vad program publicerar när inget tvingar fram frågan. [[institutiona
 
 Ämnesinnehållet var snävare än volymen antyder. [[academic-integrity|Akademisk integritet]] var det vanligaste nyckelordet (n = 139), före citering (59), [[assessment|bedömning]] (50) och plagiering (38). [[ai-use-disclosure|Redovisning av AI-användning]] och beställningsfusk förekom en gång var. HIPAA förekom fem gånger, FERPA elva, och elektroniska patientjournaler inte alls. Jämlikhetsvokabulär var nära frånvarande: inkludering (n = 9), tillgänglighet (n = 9), jämlik tillgång (n = 2).
 
-Det är uppmärksamhet utan ett bindande åtagande bakom, vilket är det billigaste felet att åtgärda. Räkna dina modalverb och skriv en konsekvens där du menar en. Definiera plagiering och förbjuden användning med ord som en förstårsstudent kan tillämpa. Poängsätt sedan resultatet mot det instrument som [[gutowski-hurley-genai-policy-legal-education-2025|Gutowski och Hurley (2025)]] byggde: fem dimensioner med explicita rubriker, som täcker förbjudande, tillåtande, pedagogisk integration, transparens och ansvarsskyldighet, samt djup. De flesta lärosäten i deras sektor intog i allmänhet förbjudande positioner samtidigt som de förbehöll sig skönsmässighet för enskilda lärare. Ingen enskild ansats accepterades, och klarhet i sig behandlades som förutsättningen för försvarbar verkställighet. Deras rekommendationer är procedurella: heltäckande riktlinjer oavsett hållning, intressenter involverade i utkastet, proaktiv utbildning, styrning designad för att kunna anpassas, och översynscykler.
+Det är uppmärksamhet utan ett bindande åtagande bakom, vilket är det billigaste felet att åtgärda. Räkna dina modalverb och skriv en konsekvens där du menar en. Definiera plagiering och förbjuden användning med ord som en förstårsstudent kan tillämpa. Poängsätt sedan resultatet mot det instrument som [[gutowski-hurley-genai-policy-legal-education-2025|Gutowski och Hurley (2025)]] byggde: fem dimensioner med explicita [[rubrics|rubriker]], som täcker förbjudande, tillåtande, pedagogisk integration, transparens och ansvarsskyldighet, samt djup. De flesta lärosäten i deras sektor intog i allmänhet förbjudande positioner samtidigt som de förbehöll sig skönsmässighet för enskilda lärare. Ingen enskild ansats accepterades, och klarhet i sig behandlades som förutsättningen för försvarbar verkställighet. Deras rekommendationer är procedurella: heltäckande riktlinjer oavsett hållning, intressenter involverade i utkastet, proaktiv utbildning, styrning designad för att kunna anpassas, och översynscykler.
 
 ## Bestäm vem som äger den och vem som sitter i kommittén
 
@@ -104,6 +108,8 @@ Tre meningar hör hemma i själva dokumentet: vilka bevis ett fynd får vila på
 ## Säg vad du ska mäta innan du publicerar
 
 Ingen studie mäter huruvida ett lärosätes AI-policy förändrade studentbeteende, personalens praktik eller läranderesultat. Det som finns är beskrivande. Manikonda och Outlaw finner att policyspråket är svagt och felinriktat. Ashiq dokumenterar drift. Baroudi namnger frånvaron av longitudinell och kausal evidens som en lucka. Eldredge et al. varnar för att analys av offentliga dokument skapar en synlighetsbias, så saknat integritets- eller jämlikhetsspråk är ett fynd om publicerad vägledning snarare än om praktik.
+
+Den största beskrivande baslinjen är regional snarare än nationell. [[unesco-ai-higher-education-latin-america-caribbean-2026|UNESCO IESALC:s enkät]] bland 200 lärosäten i 19 länder i Latinamerika och Karibien fann att 87 % rapporterade AI i bruk, mot 26 % med en formell AI-strategi, 8 % med en egen budget och 9 % med någon formell utvärderingsmekanism, medan 57 % inte följde upp något alls. Behandla siffrorna som jämförelseunderlag för ditt eget lärosäte: införande utan utvärderingsmekanism är det typiska fallet, inte avvikelsen.
 
 Två vanor följer. Knyt en utvärderingsplan till policyn: vad du ska mäta, när, och vem som äger fyndet. Och när en kollega citerar ett annat lärosätes policy som bevis för att en åtgärd fungerar, kontrollera om påståendet handlar om ett dokument eller om ett utfall. [[policy-deficit-ai-sel-2026|Tran, Liu och Nguyen (2026)]] granskade 65 peer-review-granskade artiklar om AI och [[social-emotional-learning|socioemotionellt lärande]] och fann att nästan tre fjärdedelar inte nämnde några policyimplikationer alls. Av den minoritet som gjorde det saknade de flesta den aktörsspecifika detalj som verkligt policyskapande behöver: vem som bör agera, på vad, varför, när och hur.
 

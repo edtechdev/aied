@@ -8,13 +8,17 @@ weight: 88
 audience: [instructors, assessment designers]
 foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
 assessment: [assessment]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-11-29T11:41:17-05:00"
 type: faq
 translation_of: faqs/reduce-ai-cheating
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -148,6 +152,8 @@ Een aankruisvakje is een verklaring. Een aankruisvakje legt vast dat een student
 **“Ik heb geen tijd om deze periode een cursus opnieuw te ontwerpen.”** Ontwerp de cursus niet opnieuw. Ontwerp één opdracht opnieuw: één stap zonder hulp, één [[rubrics|rubriekregel]] met punten. Dat is een wijziging van twee uur, en het is de wijziging die de review van 72 studies afzonderlijk noemt.
 
 **“Mondelinge verdedigingen zijn onmogelijk met 300 studenten.”** Voer er dan geen 300 uit. Geef het onderdeel met gesloten boek meer gewicht, eis procesartefacten, en neem steekproefsgewijs mondelinge controles af bij de inzendingen die niet passen bij eerder werk. Driehonderd studenten hebben geen 300 gesprekken nodig om de afweging te veranderen.
+
+De voorbereidingskosten zijn het deel dat in beweging is. Een ontwerpgerichte studie genereerde tien vragen per student uit de eigen inzending van die student, geordend naar Bloom-niveau en door de docent bewerkt voordat ze werden gebruikt, en dat is het schrijfwerk dat een steekproefsgewijze mondelinge verdediging duur maakt ([[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam et al., 2026]]). De pilot omvatte 15 studenten en toetste nooit of de vragen meten wat de docent bedoelde, dus behandel opgestelde vragen als ruw materiaal en houd de controle.
 
 **“Ik heb iets nodig om aan het integriteitsbureau te laten zien.”** Procesbewijs is sterker dan een detectorscore, omdat Munoz et al. vonden dat de reactiemogelijkheid en de eigen administratie van de cursus zijn waarop het dossier rust. Een gemarkeerd percentage is een beschuldiging. Een vastgelegde uitleg is een dossierstuk.
 

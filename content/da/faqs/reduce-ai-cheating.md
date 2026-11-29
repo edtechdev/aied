@@ -8,13 +8,17 @@ weight: 88
 audience: [instructors, assessment designers]
 foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
 assessment: [assessment]
-updated: "2026-11-29T04:35:00-05:00"
+updated: "2026-11-29T11:41:17-05:00"
 type: faq
 translation_of: faqs/reduce-ai-cheating
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -148,6 +152,8 @@ En afkrydsning er en deklaration. En afkrydsning registrerer, at en studerende k
 **»Jeg har ikke tid til at redesigne et kursus i dette semester.«** Redesign ikke kurset. Redesign én opgave: et trin uden støtte, en [[rubrics|rubriklinje]] med point. Det er en ændring på to timer, og det er den ændring, reviewet af 72 studier fremhæver.
 
 **»Mundtlige forsvar er umulige med 300 studerende.«** Så kør ikke 300 af dem. Vægt den lukkede-bogs-komponent, kræv procesartefakter, og tag stikprøver af mundtlige tjek på de afleveringer, der ser inkonsistente ud med tidligere arbejde. 300 studerende behøver ikke 300 samtaler for at ændre kalkulen.
+
+Forberedelsesomkostningen er den del, der er under forandring. Et designvidenskabeligt studie genererede ti spørgsmål per studerende ud fra den pågældende studerendes egen aflevering, sekventeret efter Blooms niveau og redigeret af underviseren før udlevering, hvilket er det udarbejdelsesarbejde, der gør et stikprøve-viva dyrt ([[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam et al., 2026]]). Dets pilotprojekt omfattede 15 studerende og testede aldrig, om spørgsmålene vurderer det, underviseren havde til hensigt, så behandl udarbejdede spørgsmål som råmateriale og behold gennemgangen.
 
 **»Jeg har brug for noget at vise integritetskontoret.«** Procesbevis er stærkere end en detektorscore, fordi Munoz et al. fandt, at svar-muligheden og kursets egne optegnelser er det, sagen hviler på. En markeret procentdel er en påstand. En optaget forklaring er en optegnelse.
 

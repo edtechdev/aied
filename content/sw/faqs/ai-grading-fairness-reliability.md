@@ -1,7 +1,7 @@
 ---
 title: "Je, Ninaweza Kutumia AI Kupa Alama Kazi za Wanafunzi kwa Haki na kwa Uthabiti?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T16:26:08-05:00"
+updated: "2026-11-29T11:49:42-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, should-we-use-ai-detectors, checking-whether-educational-ai-works, ai-bias-fairness-education]
 weight: 84
@@ -11,11 +11,15 @@ methods: [quantitative-research, mixed-methods-research]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, assessment professionals, administrators]
 level: [higher ed]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_of: faqs/ai-grading-fairness-reliability
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-30"
@@ -57,6 +61,8 @@ Chagua ngazi ya chini kabisa inayoshughulikia kikwazo chako halisi. Kama mzigo w
 Makubaliano hutegemea aina ya kipengele. [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat na wenzake (2026)]] walipa alama mtihani wa famasia wenye miundo mseto uliofanywa na wanafunzi 16 na kuripoti uwiano na upaaji wa alama wa kitivo kati ya 0.935 na 1.000 kwa vipengele vya chaguo-msingi, chagua-yote-yanayofaa na jaza-pengo. Makubaliano kwenye majibu ya wazi ya kimtazamo hayakuwa ya kutegemewa. Mambo mawili ni muhimu zaidi kuliko kichwa cha habari. Majibu sahihi yalitolewa wakati wa kupa alama, jambo linalopamba matokeo ya vipengele vyenye jibu la kiolengwa, na kuongeza rubriki hakukuboresha makubaliano kwa uthabiti, jambo linalodhoofisha dhana ya kawaida kwamba rubriki nzuri huibadilisha LLM kuwa mkadiriaji thabiti. Wanafunzi 16 hawawezi kuunga mkono dai kuhusu kozi yako. Tofauti iliyo ndani ya mtihani mmoja ndiyo ugunduzi unaoweza kuhamishwa: mfumo unaoshughulikia sehemu yako ya chaguo-msingi hausemi chochote kuhusu insha zako.
 
 Makubaliano ya bendi ni ya wastani na hayalingani. [[opraise-automated-marking-ai-assessment-2026|Ripoti ya OpRaise]] ilichunguza insha halisi za saikolojia za shahada ya kwanza na kupata makubaliano kati ya wakadiriaji wa AI na wa binadamu kuhusu bendi ya shahada ya Uingereza ya 63% huko Cambridge, 53% huko Nottingham na 35% huko Manchester Metropolitan. Alama zilibanwa kuelekea katikati, huku mikia ikipa alama kwa usahihi mdogo zaidi: insha ambayo mtu aliipa 75 ilipewa alama chini kwa pointi kadhaa na kila mfumo wa AI, na insha iliyopewa 50 ilipewa juu kwa pointi kadhaa. Ubana huo ndio kushindwa kunakopaswa kuangaliwa, kwa sababu kunadhuru hasa wanafunzi walio juu na chini kabisa ya mgawanyo wako huku katikati kikionekana salama. Hii ni ripoti ya mradi badala ya jaribio lililopitishwa na wataalam wa rika, na ni onyo lenye manufaa zaidi katika msingi wa ushahidi.
+
+Idadi ya bendi unazotumia huweka kikomo cha juu kabla ya agizo lolote kufanya hivyo. [[kainth-classification-vs-generative-ai-grading-2026|Kainth (2026)]] anaripoti makubaliano halisi ya 89% kwenye rubriki za bendi mbili, yakishuka hadi 46% kwenye rubriki za bendi tano na kupanda tena hadi 83% pale mfano ulipokuwa na uhakika, katika insha 39,500 na rubriki 144. Udhibiti pia umeanza kufunga: msimamo wa Ofqual wa 2024 ni kwamba kutumia AI kama mkadiriaji pekee wa kazi za wanafunzi hakitii kanuni zake, na EU AI Act inaweka mifumo inayotathmini matokeo ya kujifunza katika kundi la hatari kubwa.
 
 Alama zako mwenyewe ni rejeo lisilo kamili. Waalimu hutofautiana wao kwa wao, na alama yako ya awali kwenye insha kama hiyo ni hukumu, si ukweli wa msingi. Makubaliano na mkadiriaji mmoja huthibitisha uthabiti na mkadiriaji huyo, jambo ambalo si sawa na haki. Pale uzito wa maamuzi unahalalisha, tumia msomaji wa pili mwenye sifa kutatua kesi ngumu, na chukua kutokubaliana kati ya AI na mkadiriaji wa binadamu kama kichocheo cha kusoma kazi hiyo upya badala ya hukumu ya upande upi uko sahihi.
 

@@ -7,13 +7,17 @@ foundations: [ai-literacy, cognitive-offloading, learner-identity]
 pedagogy: [well-being]
 ethics: [equity-in-ai-education]
 audience: [learners]
-updated: "2026-11-15T16:28:17-05:00"
+updated: "2026-11-29T11:46:59-05:00"
 type: faq
 translation_of: faqs/how-ai-impacts-students
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T13:05:00-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -43,6 +47,8 @@ Det korte svaret, i en form du kan gjenta til en venn: AI er nyttig der du treng
 AI kan [[scaffolding|støtte]] forståelse når den forklarer, gir hint og lar deg øve på nivået du arbeider på, og når den holder deg i den kognitivt viktige delen. Den versjonen støtter også [[help-seeking|hjelpesøking]], fordi du kan stille et spørsmål du ikke ville stilt foran en hel klasse ([[does-ai-help-students-learn|Hjelper bruk av AI faktisk studentene å lære?]]).
 
 Personlig, umiddelbar støtte med lav innsats kan heve [[motivation|motivasjon]] og [[student-engagement|engasjement]], og [[self-determination-theory|selvbestemmelsesteorien]] forklarer hvorfor den nyttige versjonen virker: den gir næring til autonomi, kompetanse og tilhørighet. Den ubrukelige versjonen gjør arbeidet og lar alle tre stå urørt. Brukt godt kan den også bygge den [[ai-literacy|AI-kompetansen]], [[distributed-cognition|distribuerte kognisjonen]] og [[metacognition|metakognisjonen]] folk mener når de snakker om beredskap for en AI-integrert arbeidsplass (se [[lodge-adaptive-capabilities-genai-future-2026|adaptive evner]]). Ingenting av det kommer fra å bruke verktøyet. Det kommer fra det du gjør mens du bruker det. De fleste studenter får de gode og de dårlige effektene i samme uke, og det er argumentet på [[student-experience|Studentopplevelsen]].
+
+Hvor godt du liker et verktøy, er et annet spørsmål enn om det hjelper. Nittiseks bachelorstudenter vurderte en pålagt AI-diskusjonsplattform positivt på klarhet, pålitelighet og effektivitet, men nøytralt på attraktivitet og glede ([[colclasure-student-experience-ai-discussion-boards-2026|Colclasure mfl., 2026]]), og klassen spredte seg mye på hver skala. Mange studenter fikk reell nytte av noe de ikke likte, så vurder verktøyet etter hva det gjør for trinnet du lærer, og les ikke en flat følelse som bevis på at det sviktet.
 
 ## Behold trinnet du prøver å lære
 

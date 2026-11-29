@@ -7,13 +7,17 @@ foundations: [ai-literacy, cognitive-offloading, learner-identity]
 pedagogy: [well-being]
 ethics: [equity-in-ai-education]
 audience: [learners]
-updated: "2026-11-15T15:46:36-05:00"
+updated: "2026-11-29T11:41:17-05:00"
 type: faq
 translation_of: faqs/how-ai-impacts-students
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T13:05:00-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -43,6 +47,8 @@ Het korte antwoord, in een vorm die u aan een vriend kunt doorgeven: AI is nutti
 AI kan begrip [[scaffolding|ondersteunen]] wanneer zij uitlegt, hints geeft en u oefening biedt op het niveau waarop u werkt, en wanneer zij u het cognitief belangrijke deel laat doen. Die versie ondersteunt ook [[help-seeking|hulp zoeken]], omdat u een vraag kunt stellen die u niet voor een volle zaal zou stellen ([[does-ai-help-students-learn|Helpt AI-gebruik studenten eigenlijk met leren?]]).
 
 Gepersonaliseerde, onmiddellijke steun met lage inzet kan [[motivation|motivatie]] en [[student-engagement|betrokkenheid]] verhogen, en de [[self-determination-theory|zelfdeterminatietheorie]] verklaart waarom de nuttige versie werkt: zij voedt autonomie, competentie en verbondenheid. De nutteloze versie doet het werk en laat alle drie onaangeroerd. Goed gebruikt kan zij ook de [[ai-literacy|AI-geletterdheid]], [[distributed-cognition|verdeelde cognitie]] en [[metacognition|metacognitie]] opbouwen die mensen bedoelen als zij het over gereedheid voor een AI-geïntegreerde werkplek hebben (zie [[lodge-adaptive-capabilities-genai-future-2026|adaptieve capaciteiten]]). Niets daarvan komt uit het gebruik van de tool. Het komt uit wat u doet terwijl u haar gebruikt. De meeste studenten krijgen de goede en de slechte effecten in dezelfde week, en dat is het argument op [[student-experience|Studentervaring]].
+
+Hoe graag u een tool hebt, is een andere vraag dan of hij helpt. Zesennegentig bachelorstudenten beoordeelden een verplicht AI-discussieplatform positief op helderheid, betrouwbaarheid en efficiëntie, maar neutraal op aantrekkelijkheid en plezier ([[colclasure-student-experience-ai-discussion-boards-2026|Colclasure et al., 2026]]), en de klas verdeelde zich sterk op elke schaal. Veel studenten hadden echt nut van iets waar ze geen plezier aan beleefden, dus beoordeel de tool op wat hij doet voor de stap die u leert, en lees een vlak gevoel niet als bewijs dat hij faalde.
 
 ## Houd de stap vast die u probeert te leren
 

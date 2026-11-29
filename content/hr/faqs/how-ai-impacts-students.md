@@ -7,13 +7,17 @@ foundations: [ai-literacy, cognitive-offloading, learner-identity]
 pedagogy: [well-being]
 ethics: [equity-in-ai-education]
 audience: [learners]
-updated: "2026-11-15T16:19:32-05:00"
+updated: "2026-11-29T11:46:59-05:00"
 type: faq
 translation_of: faqs/how-ai-impacts-students
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T13:05:00-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -43,6 +47,8 @@ Kratak odgovor, u obliku koji možete ponoviti prijatelju: umjetna inteligencija
 Umjetna inteligencija može [[scaffolding|postupno poduprijeti]] razumijevanje kad objašnjava, daje nagovještaje i nudi vježbu na razini na kojoj radite, i kad vas zadržava u kognitivno važnom dijelu. Ta verzija podupire i [[help-seeking|traženje pomoći]], jer možete postaviti pitanje koje ne biste postavili pred punom prostorijom ([[does-ai-help-students-learn|Pomaže li upotreba umjetne inteligencije studentima da uče?]]).
 
 Personalizirana, neposredna potpora s niskim ulozima može podignuti [[motivation|motivaciju]] i [[student-engagement|angažman]], a [[self-determination-theory|teorija samoodređenja]] objašnjava zašto korisna verzija djeluje: hrani autonomiju, kompetenciju i povezanost. Beskorisna verzija obavi posao i ostavi sve tri nedirnutima. Uz dobru upotrebu može izgraditi i [[ai-literacy|pismenost u području umjetne inteligencije]], [[distributed-cognition|distribuiranu kogniciju]] i [[metacognition|metakogniciju]] koje ljudi misle kad govore o pripremljenosti za radno okruženje integrirano s umjetnom inteligencijom (vidi [[lodge-adaptive-capabilities-genai-future-2026|prilagodljive sposobnosti]]). Ništa od toga ne dolazi od upotrebe alata. Dolazi od onoga što radite dok ga upotrebljavate. Većina studenata dobre i loše učinke dobije u istom tjednu, i to je argument na stranici [[student-experience|Studentsko iskustvo]].
+
+Koliko vam se alat sviđa odvojeno je pitanje od toga pomaže li. 96 studenata preddiplomskog studija ocijenilo je obveznu platformu za AI rasprave pozitivno na razumljivosti, pouzdanosti i učinkovitosti, ali neutralno na privlačnosti i uživanju ([[colclasure-student-experience-ai-discussion-boards-2026|Colclasure i sur., 2026]]), a grupa se na svakoj skali znatno razišla. Mnogi su studenti imali stvarnu korist od nečega u čemu nisu uživali, pa alat prosudite po tome što čini za korak koji učite i nemojte ravnodušan dojam čitati kao dokaz da nije uspio.
 
 ## Zadržite korak koji pokušavate naučiti
 

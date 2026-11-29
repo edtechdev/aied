@@ -1,7 +1,7 @@
 ---
 title: "AIを使って学生の作品を公平かつ信頼できる形で採点できますか？"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T15:43:36-05:00"
+updated: "2026-11-29T11:25:55-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, should-we-use-ai-detectors, checking-whether-educational-ai-works, ai-bias-fairness-education]
 weight: 84
@@ -11,11 +11,15 @@ methods: [quantitative-research, mixed-methods-research]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, assessment professionals, administrators]
 level: [higher ed]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_of: faqs/ai-grading-fairness-reliability
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-30"
@@ -57,6 +61,8 @@ ai_assist:
 一致は項目の種類に依存します。[[falahat-chatgpt-grading-pharmacy-exams-2026|Falahatら（2026年）]]は、16人の学生が解いた混合形式の薬学の試験を採点し、多肢選択、該当するものをすべて選ぶ形式、空欄補充の項目で、教員の採点との一致が0.935から1.000のあいだと報告しました。主観的な自由記述の回答における一致は信頼できませんでした。見出しの数字よりも重要な細部が2つあります。採点のあいだに正しい答えが渡されており、それが客観的な項目の結果を実際よりよく見せていたこと、そしてルーブリックを加えても一致が一貫して改善しなかったことです。後者は、よいルーブリックがLLMを一貫した採点者に変えるという一般的な前提を掘り崩します。16人の学生はあなたのコースについての主張を支えられません。1つの試験の内部にある変動が、転移できる発見です。多肢選択の部分を扱えるシステムは、あなたのエッセイについて何も語りません。
 
 バンドの一致は中程度で、むらがあります。[[opraise-automated-marking-ai-assessment-2026|OpRaiseの報告]]は、実際の学部の心理学のエッセイを検討し、AIと人間の評価者のあいだの英国の学位バンドの一致が、ケンブリッジで63%、ノッティンガムで53%、マンチェスター・メトロポリタンで35%であったことを見出しました。点数は中央へ圧縮され、両端が最も不正確に採点されていました。人間が75と採点したエッセイは、どのAIシステムでも数点低く採点され、50と採点したエッセイは数点高く採点されました。この圧縮こそ警戒すべき失敗です。あなたの分布の最上位と最下位の学生をまさに傷つけながら、中央は問題なく見えるからです。これは査読を受けた試験ではなくプロジェクトの報告書であり、証拠基盤のなかで最も有用な警告です。
+
+天井を決めるのは、どんなプロンプトよりも先に、いくつのバンドを使うかです。[[kainth-classification-vs-generative-ai-grading-2026|Kainth（2026年）]]は、39,500本のエッセイと144のルーブリックを対象に、2バンドのルーブリックでは完全一致が89%、5バンドでは46%まで下がり、モデルが自信を持った場合は83%まで回復したと報告しています。規制も効き始めています。Ofqualの2024年の立場は、学生の作品を唯一の採点者としてAIを使うことはその規則に適合しないというもので、EU AI Actは学習成果を評価するシステムを高リスクに分類しています。
 
 あなた自身の点数は不完全な参照点です。教員は互いに一致せず、似たエッセイについてのあなたの以前の点数は判断であって、地の真実ではありません。1人の採点者との一致は、その採点者との一貫性を確立するだけであり、公平と同じではありません。利害がそれを正当化するなら、難しい事例を裁定するために2人目の資格ある読み手を使い、AIと人間の採点者の不一致は、どちらが正しいかについての評決ではなく、作品を読み直す合図として扱ってください。
 

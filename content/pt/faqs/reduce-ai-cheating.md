@@ -1,7 +1,7 @@
 ---
 title: "Como posso reduzir a cola com IA no meu curso?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-11-29T04:35:00-05:00"
+updated: "2026-11-29T11:25:55-05:00"
 type: faq
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education, top-10-findings-ai-education-instructors]
 connected_videos: [ai-misuse-to-collaboration]
@@ -10,10 +10,14 @@ weight: 88
 foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
 assessment: [assessment]
 translation_of: faqs/reduce-ai-cheating
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -151,6 +155,8 @@ Uma caixa de seleção é uma declaração. Uma caixa registra que um estudante 
 **"Não tenho tempo de redesenhar um curso neste semestre."** Não redesenhe o curso. Redesenhe uma tarefa: uma etapa sem assistência, uma linha de [[rubrics|rubrica]] com pontos. É uma mudança de duas horas, e é a mudança que a revisão de 72 estudos destaca.
 
 **"Defesas orais são impossíveis com 300 estudantes."** Então não faça 300. Dê peso ao componente sem consulta, exija artefatos de processo e faça verificações orais por amostragem nas entregas que parecem inconsistentes com o trabalho anterior. Trezentos estudantes não precisam de 300 conversas para mudar o cálculo.
+
+O custo de preparação é a parte que está mudando. Um estudo de design gerou dez perguntas por estudante a partir da própria entrega daquele estudante, sequenciadas pelo nível de Bloom e editadas pelo docente antes da aplicação, que é o trabalho de rascunho que torna caro uma defesa oral por amostragem ([[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam et al., 2026]]). O piloto cobriu 15 estudantes e nunca testou se as perguntas avaliam o que o docente pretendia, então trate as perguntas rascunhadas como matéria-prima e mantenha a revisão.
 
 **"Preciso de algo para mostrar ao setor de integridade."** Evidência de processo é mais forte do que uma nota de detector, porque Munoz et al. constataram que a oportunidade de resposta e os registros do próprio curso são o que sustenta o arquivo. Uma porcentagem sinalizada é uma alegação. Uma explicação registrada é um registro.
 

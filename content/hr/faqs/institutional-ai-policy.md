@@ -9,12 +9,16 @@ research_method: [policy analysis, literature review, delphi]
 audience: [administrators, policymakers, institutions]
 level: [higher ed]
 institutions: [change-management, educational-policy-ai, governance]
-updated: "2026-11-15T16:24:51-05:00"
+updated: "2026-11-29T11:46:59-05:00"
 translation_of: faqs/institutional-ai-policy
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -57,7 +61,7 @@ Pogledajte što programi objavljuju kad ih ništa ne prisiljava na to pitanje. [
 
 Tema je bila uža nego što količina sugerira. [[academic-integrity|Akademski integritet]] bio je najčešća ključna riječ (n = 139), ispred citiranja (59), [[assessment|ocjenjivanja]] (50) i plagiranja (38). [[ai-use-disclosure|Prijavljivanje upotrebe umjetne inteligencije]] i kupovanje radova (contract cheating) pojavili su se po jednom. HIPAA se pojavila pet puta, FERPA jedanaest, a elektronički zdravstveni zapisi nijednom. Rječnik pravičnosti gotovo je izostao: uključivost (n = 9), pristupačnost (n = 9), pravičan pristup (n = 2).
 
-To je pozornost bez obvezujuće obveze iza sebe, a to je najjeftiniji nedostatak za popraviti. Prebrojite svoje modalne glagole i napišite posljedicu ondje gdje je mislite. Definirajte plagiranje i zabranjene upotrebe riječima koje student prve godine može primijeniti. Zatim ocijenite rezultat prema instrumentu koji su izradili [[gutowski-hurley-genai-policy-legal-education-2025|Gutowski i Hurley (2025)]]: pet dimenzija s izričitim rubrikama, koje pokrivaju prohibitivnost, permisivnost, obrazovnu integraciju, transparentnost i odgovornost te dubinu. Većina institucija u njihovu sektoru zauzela je uglavnom prohibitivne stavove, pridržavajući diskreciju pojedinim nastavnicima. Nijedan pristup nije bio prihvaćen, a sama je jasnoća tretirana kao preduvjet obranjive provedbe. Njihove su preporuke proceduralne: sveobuhvatne smjernice kakav god bio vaš stav, dionici uključeni u izradu nacrta, proaktivno osposobljavanje, upravljanje osmišljeno da se prilagodi i ciklusi revizije.
+To je pozornost bez obvezujuće obveze iza sebe, a to je najjeftiniji nedostatak za popraviti. Prebrojite svoje modalne glagole i napišite posljedicu ondje gdje je mislite. Definirajte plagiranje i zabranjene upotrebe riječima koje student prve godine može primijeniti. Zatim ocijenite rezultat prema instrumentu koji su izradili [[gutowski-hurley-genai-policy-legal-education-2025|Gutowski i Hurley (2025)]]: pet dimenzija s izričitim [[rubrics|rubrikama]], koje pokrivaju prohibitivnost, permisivnost, obrazovnu integraciju, transparentnost i odgovornost te dubinu. Većina institucija u njihovu sektoru zauzela je uglavnom prohibitivne stavove, pridržavajući diskreciju pojedinim nastavnicima. Nijedan pristup nije bio prihvaćen, a sama je jasnoća tretirana kao preduvjet obranjive provedbe. Njihove su preporuke proceduralne: sveobuhvatne smjernice kakav god bio vaš stav, dionici uključeni u izradu nacrta, proaktivno osposobljavanje, upravljanje osmišljeno da se prilagodi i ciklusi revizije.
 
 ## Odlučite tko ga posjeduje i tko sjedi u odboru
 
@@ -104,6 +108,8 @@ Tri rečenice pripadaju samom dokumentu: na čemu se nalaz može temeljiti, da s
 ## Recite što ćete mjeriti prije objavljivanja
 
 Nijedno istraživanje u ovom korpusu ne mjeri je li institucionalna politika o umjetnoj inteligenciji promijenila ponašanje studenata, praksu osoblja ili ishode učenja. Ono što postoji je opisno. Manikonda i Outlaw nalaze da je jezik politika slab i neusklađen. Ashiq dokumentira zastranjivanje. Baroudi nedostatak longitudinalnih i kauzalnih dokaza imenuje prazninom. Eldredge i sur. upozoravaju da analiza javnih dokumenata stvara pristranost vidljivosti, pa je izostanak jezika o privatnosti ili pravičnosti nalaz o objavljenim smjernicama, a ne o praksi.
+
+Najveća opisna osnovica regionalna je, a ne nacionalna. [[unesco-ai-higher-education-latin-america-caribbean-2026|Anketa UNESCO IESALC-a]] na 200 visokoškolskih ustanova u 19 zemalja Latinske Amerike i Kariba pokazala je da 87% izvješćuje o upotrebi umjetne inteligencije, nasuprot 26% s formalnom strategijom za umjetnu inteligenciju, 8% s namjenskim proračunom i 9% s bilo kakvim formalnim mehanizmom evaluacije, dok 57% nije pratilo ništa. Te brojke uzmite kao usporedni skup za vlastitu ustanovu: prihvaćanje bez mehanizma evaluacije jest najčešći slučaj, a ne iznimka.
 
 Iz toga slijede dvije navike. Priložite politici plan evaluacije: što ćete mjeriti, kada i tko je vlasnik nalaza. I kad kolega citira politiku druge institucije kao dokaz da mjera djeluje, provjerite odnosi li se tvrdnja na dokument ili na ishod. [[policy-deficit-ai-sel-2026|Tran, Liu i Nguyen (2026)]] pregledali su 65 recenziranih radova o umjetnoj inteligenciji i [[social-emotional-learning|socioemocionalnom učenju]] i utvrdili da gotovo tri četvrtine njih uopće ne spominje implikacije za politiku. Od manjine koja ih spominje većini je nedostajala pojedinost o akteru koju stvarno oblikovanje politike treba: tko bi trebao djelovati, na što, zašto, kada i kako.
 

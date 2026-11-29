@@ -1,7 +1,7 @@
 ---
 title: "Mogu li koristiti AI za pošteno i pouzdano ocjenjivanje studentskih radova?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T16:16:10-05:00"
+updated: "2026-11-29T11:46:59-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, should-we-use-ai-detectors, checking-whether-educational-ai-works, ai-bias-fairness-education]
 weight: 84
@@ -11,11 +11,15 @@ methods: [quantitative-research, mixed-methods-research]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, assessment professionals, administrators]
 level: [higher ed]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_of: faqs/ai-grading-fairness-reliability
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-30"
@@ -57,6 +61,8 @@ Odaberite najnižu razinu koja rješava vaše stvarno ograničenje. Ako vaše op
 Sukladnost ovisi o tipu čestice. [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat i sur. (2026)]] ocijenili su farmaceutski ispit mješovitog formata koji je ispunilo 16 studenata i izvijestili o sukladnosti s ocjenjivanjem nastavnika između 0,935 i 1,000 za čestice višestrukog izbora, odabira svih točnih i dopunjavanja. Sukladnost na subjektivnim otvorenim odgovorima bila je nepouzdana. Dva su detalja važnija od naslova. Točni odgovori bili su dostupni tijekom ocjenjivanja, što laska rezultatima na objektivnim česticama, a dodavanje rubrike nije dosljedno poboljšalo sukladnost, što potkopava uobičajenu pretpostavku da dobra rubrika pretvara LLM u dosljednog ocjenjivača. Šesnaest studenata ne može podržati tvrdnju o vašem kolegiju. Varijacija unutar jednog ispita je nalaz koji se prenosi: sustav koji dobro rješava vaš dio s višestrukim izborom ne govori ništa o vašim esejima.
 
 Sukladnost o razini ocjene umjerena je i nejednaka. [[opraise-automated-marking-ai-assessment-2026|Izvješće OpRaise]] ispitalo je autentične eseje iz psihologije na preddiplomskom studiju i pronašlo sukladnost između AI i ljudskih ocjenjivača o britanskoj razini ocjene od 63% u Cambridgeu, 53% u Nottinghamu i 35% na Manchester Metropolitanu. Ocjene su bile sabijene prema sredini, a krajevi distribucije ocijenjeni su najnetočnije: esej koji je čovjek ocijenio sa 75 svaki je AI sustav ocijenio nekoliko bodova niže, a esej ocijenjen sa 50 nekoliko bodova više. To je sabijanje neuspjeh na koji treba paziti, jer šteti upravo studentima na vrhu i dnu vaše distribucije, dok sredina izgleda dobro. Ovo je izvješće projekta, a ne recenzirano istraživanje, i najkorisnije je upozorenje u bazi dokaza.
+
+Broj razina koje rabite postavlja gornju granicu prije bilo kojeg upita. [[kainth-classification-vs-generative-ai-grading-2026|Kainth (2026)]] izvješćuje o točnoj sukladnosti od 89% na dvorazinskim rubrikama, koja pada na 46% na petorazinskim rubrikama i vraća se na 83% ondje gdje je model bio samouvjeren, na 39.500 eseja i 144 rubrike. I regulativa je počela obvezivati: stajalište Ofquala iz 2024. jest da upotreba umjetne inteligencije kao jedinog ocjenjivača studentskih radova nije u skladu s njegovim propisima, a EU AI Act svrstava sustave koji ocjenjuju ishode učenja u visokorizične.
 
 Vaše vlastite ocjene nesavršen su referent. Nastavnici se međusobno ne slažu, a vaša prethodna ocjena sličnog eseja prosudba je, a ne istina o stanju stvari. Sukladnost s jednim ocjenjivačem uspostavlja dosljednost s tim ocjenjivačem, što nije isto što i pravednost. Gdje ulog to opravdava, uključite drugog kvalificiranog čitatelja da presudi teške slučajeve, a neslaganje između AI i ljudskog ocjenjivača tretirajte kao poticaj da ponovno pročitate rad, a ne kao presudu o tome koja je strana u pravu.
 

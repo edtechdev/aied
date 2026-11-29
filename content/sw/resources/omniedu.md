@@ -1,6 +1,7 @@
 ---
 title: "OmniEdu"
 created: "2026-11-29T03:03:00-05:00"
+updated: "2026-11-29T03:03:00-05:00"
 type: resource
 summary: "Mifano huria ya msingi ya K–12 ya 4B, 9B na 27B, iliyotolewa pamoja na mchanganyiko wa maelekezo, mchakato wa data, usanidi wa urekebishaji mahususi na seti ya zana za tathmini."
 url: https://github.com/haolpku/Omni-Edu

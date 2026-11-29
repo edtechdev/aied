@@ -7,13 +7,17 @@ foundations: [ai-literacy, cognitive-offloading, learner-identity]
 pedagogy: [well-being]
 ethics: [equity-in-ai-education]
 audience: [learners]
-updated: "2026-11-15T15:44:42-05:00"
+updated: "2026-11-29T11:46:59-05:00"
 type: faq
 translation_of: faqs/how-ai-impacts-students
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T13:05:00-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -43,6 +47,8 @@ Krótka odpowiedź w formie, którą można powtórzyć znajomemu: SI jest użyt
 SI może stanowić [[scaffolding|rusztowanie]] rozumienia, gdy wyjaśnia, podpowiada i daje ćwiczenie na poziomie, na którym się pracuje, oraz gdy utrzymuje wykonywanie poznawczo istotnej części. Ta wersja wspiera też [[help-seeking|poszukiwanie pomocy]], ponieważ można zadać pytanie, którego nie zadałoby się na forum grupy ([[does-ai-help-students-learn|Czy korzystanie z SI naprawdę pomaga studentom w nauce?]]).
 
 Personalizowane, natychmiastowe wsparcie o niskiej stawce może podnosić [[motivation|motywację]] i [[student-engagement|zaangażowanie]], a [[self-determination-theory|teoria autodeterminacji]] wyjaśnia, dlaczego użyteczna wersja działa: zasila autonomię, kompetencję i więź. Wersja bezużyteczna wykonuje pracę i pozostawia wszystkie trzy nietknięte. Dobrze użyta, może też budować [[ai-literacy|kompetencje w zakresie SI]], [[distributed-cognition|poznanie rozproszone]] i [[metacognition|metapoznanie]], o których mowa, gdy mówi się o gotowości do pracy w środowisku zintegrowanym z SI (zob. [[lodge-adaptive-capabilities-genai-future-2026|zdolności adaptacyjne]]). Nic z tego nie pochodzi z używania narzędzia. Pochodzi z tego, co robi się w trakcie jego używania. Większość studentów doświadcza dobrych i złych skutków w tym samym tygodniu, i to jest argument przedstawiony na stronie [[student-experience|Doświadczenie studenckie]].
+
+Sympatia do narzędzia to osobne pytanie od tego, czy narzędzie pomaga. Dziewięćdziesięciu sześciu studentów studiów licencjackich oceniło obowiązkową platformę dyskusyjną z SI pozytywnie pod względem przejrzystości, niezawodności i wydajności, ale neutralnie pod względem atrakcyjności i przyjemności ([[colclasure-student-experience-ai-discussion-boards-2026|Colclasure i in., 2026]]), a klasa rozdzieliła się szeroko na każdej skali. Wielu studentów odniosło realną korzyść z czegoś, co nie sprawiało im przyjemności, więc o narzędziu trzeba sądzić po tym, co robi dla kroku, którego się uczysz, i nie odczytywać obojętnego wrażenia jako dowodu, że zawiodło.
 
 ## Zachować krok, którego próbuje się nauczyć
 

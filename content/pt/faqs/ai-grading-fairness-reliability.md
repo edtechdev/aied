@@ -1,7 +1,7 @@
 ---
 title: "Posso usar IA para corrigir o trabalho dos estudantes com justiça e confiabilidade?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T15:37:46-05:00"
+updated: "2026-11-29T11:25:55-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, should-we-use-ai-detectors, checking-whether-educational-ai-works, ai-bias-fairness-education]
 weight: 84
@@ -11,11 +11,15 @@ methods: [quantitative-research, mixed-methods-research]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, assessment professionals, administrators]
 level: [higher ed]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_of: faqs/ai-grading-fairness-reliability
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-30"
@@ -57,6 +61,8 @@ Escolha o degrau mais baixo que atende à sua restrição real. Se sua carga de 
 A concordância depende do tipo de item. [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat et al. (2026)]] corrigiram um exame de farmácia de formato misto respondido por 16 estudantes e relataram concordância com a correção do corpo docente entre 0,935 e 1,000 para itens de múltipla escolha, selecione todas as aplicáveis e preenchimento de lacuna. A concordância nas respostas subjetivas abertas não foi confiável. Dois detalhes importam mais que a manchete. As respostas corretas foram fornecidas durante a correção, o que favorece os resultados nos itens objetivos, e acrescentar uma rubrica não melhorou a concordância de forma consistente, o que enfraquece a suposição comum de que uma boa rubrica transforma um LLM em um avaliador consistente. Dezesseis estudantes não sustentam uma afirmação sobre o seu curso. A variação dentro de um único exame é o achado transferível: um sistema que dá conta da sua seção de múltipla escolha não diz nada sobre as suas redações.
 
 A concordância de faixa é moderada e desigual. [[opraise-automated-marking-ai-assessment-2026|O relatório do OpRaise]] examinou redações autênticas de graduandos em psicologia e encontrou concordância entre avaliadores de IA e humanos na faixa de nota britânica de 63% em Cambridge, 53% em Nottingham e 35% na Manchester Metropolitan. As notas foram comprimidas para o meio, com as caudas avaliadas com menos precisão: uma redação que um humano deu 75 recebeu vários pontos a menos de todos os sistemas de IA, e uma que recebeu 50, vários pontos a mais. Essa compressão é a falha a vigiar, porque prejudica exatamente os estudantes do topo e da base da sua distribuição enquanto o meio parece bem. Isto é um relatório de projeto, não um ensaio revisado por pares, e é o aviso mais útil da base de evidência.
+
+Quantas faixas você usa define o teto antes de qualquer prompt. [[kainth-classification-vs-generative-ai-grading-2026|Kainth (2026)]] relata concordância exata de 89% em rubricas de duas faixas, caindo para 46% em rubricas de cinco faixas e voltando a 83% onde o modelo estava confiante, em 39.500 redações e 144 rubricas. A regulação também começou a vincular: a posição da Ofqual em 2024 é que usar IA como único avaliador do trabalho do estudante não cumpre os seus regulamentos, e o EU AI Act classifica como de alto risco os sistemas que avaliam resultados de aprendizagem.
 
 As suas próprias notas são uma referência imperfeita. Professores discordam entre si, e a sua nota anterior em uma redação parecida é um julgamento, não uma verdade de base. A concordância com um avaliador estabelece consistência com aquele avaliador, o que não é o mesmo que justiça. Onde os riscos justificam, use um segundo leitor qualificado para arbitrar os casos difíceis, e trate uma discordância entre a IA e um avaliador humano como um convite a reler o trabalho, não como um veredito sobre quem está certo.
 

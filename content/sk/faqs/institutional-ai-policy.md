@@ -9,12 +9,16 @@ research_method: [policy analysis, literature review, delphi]
 audience: [administrators, policymakers, institutions]
 level: [higher ed]
 institutions: [change-management, educational-policy-ai, governance]
-updated: "2026-11-15T16:27:26-05:00"
+updated: "2026-11-29T11:46:59-05:00"
 translation_of: faqs/institutional-ai-policy
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -104,6 +108,8 @@ Tri vety patria priamo do dokumentu: o aké dôkazy sa zistenie môže oprieť, 
 ## Povedzte, čo budete merať, skôr než to publikujete
 
 Žiadna štúdia v tomto korpuse nemeria, či inštitucionálna politika AI zmenila správanie študentov, prax personálu alebo výsledky učenia. Čo existuje, je deskriptívne. Manikonda a Outlaw nachádzajú jazyk politík slabý a nevyvážený. Ashiq dokumentuje posun. Baroudi pomenúva absenciu longitudinálnych a kauzálnych dôkazov ako medzeru. Eldredge et al. upozorňujú, že analyzovanie verejných dokumentov vytvára skreslenie viditeľnosti, takže chýbajúci jazyk o súkromí alebo rovnosti je zistenie o publikovanom usmernení, nie o praxi.
+
+Najväčšia deskriptívna základňa je regionálna, nie národná. [[unesco-ai-higher-education-latin-america-caribbean-2026|Prieskum UNESCO IESALC]] medzi 200 inštitúciami vysokoškolského vzdelávania v 19 krajinách Latinskej Ameriky a Karibiku zistil, že 87 % uvádza používanie AI oproti 26 % s formálnou stratégiou AI, 8 % s vyčleneným rozpočtom a 9 % s akýmkoľvek formálnym mechanizmom hodnotenia, kým 57 % nesledovalo vôbec nič. Berte tie čísla ako porovnávaciu množinu pre svoju vlastnú inštitúciu: prijatie bez mechanizmu hodnotenia je typický prípad, nie výnimka.
 
 Z toho vyplývajú dva zvyky. Pripojte k politike plán hodnotenia: čo budete merať, kedy a kto vlastní zistenie. A keď kolega cituje politiku inej inštitúcie ako dôkaz, že opatrenie funguje, overte, či tvrdenie hovorí o dokumente alebo o výsledku. [[policy-deficit-ai-sel-2026|Tran, Liu a Nguyen (2026)]] prešli 65 recenzovaných prác o AI a [[social-emotional-learning|sociálno-emocionálnom učení]] a zistili, že takmer tri štvrtiny nespomínajú žiadne politické implikácie. Z tej menšiny, ktorá áno, väčšine chýbal detail špecifický pre aktéra, ktorý skutočná tvorba politiky potrebuje: kto má konať, na čo, prečo, kedy a ako.
 

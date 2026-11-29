@@ -1,7 +1,7 @@
 ---
 title: "Puis-je utiliser l'IA pour noter le travail des étudiants de façon équitable et fiable ?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T11:25:55-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, should-we-use-ai-detectors, checking-whether-educational-ai-works, ai-bias-fairness-education]
 weight: 84
@@ -11,11 +11,15 @@ methods: [quantitative-research, mixed-methods-research]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, assessment professionals, administrators]
 level: [higher ed]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_of: faqs/ai-grading-fairness-reliability
 translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-30"
@@ -61,6 +65,8 @@ Choisissez l'échelon le plus bas qui répond à votre contrainte réelle. Si vo
 La concordance dépend du type d'item. [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat et al. (2026)]] ont noté un examen de pharmacie à format mixte passé par 16 étudiants et rapporté une concordance avec la notation des enseignants entre 0.935 et 1.000 pour les items à choix multiple, à sélection multiple et à texte à trous. La concordance sur les réponses ouvertes subjectives était non fiable. Deux détails comptent plus que le titre. Les bonnes réponses étaient fournies pendant la notation, ce qui flatte les résultats sur items objectifs, et l'ajout d'une grille n'améliorait pas systématiquement la concordance, ce qui affaiblit l'hypothèse courante qu'une bonne grille transforme un LLM en correcteur cohérent. Seize étudiants ne peuvent pas soutenir une affirmation sur votre cours. La variation à l'intérieur d'un même examen est le résultat transférable : un système qui gère votre section de choix multiple ne dit rien de vos dissertations.
 
 La concordance de classe est modérée et inégale. [[opraise-automated-marking-ai-assessment-2026|Le rapport OpRaise]] a examiné de vraies dissertations de psychologie de licence et trouvé une concordance entre évaluateurs IA et humains sur la classe de diplôme britannique de 63% à Cambridge, 53% à Nottingham et 35% à Manchester Metropolitan. Les notes étaient comprimées vers le milieu, les extrémités étant les moins bien notées : une dissertation notée 75 par un humain recevait plusieurs points de moins de chaque système d'IA, et une dissertation notée 50 plusieurs points de plus. Cette compression est la défaillance à surveiller, parce qu'elle pénalise exactement les étudiants du haut et du bas de votre distribution tout en laissant le milieu paraître correct. Il s'agit d'un rapport de projet et non d'un essai évalué par les pairs, et c'est l'avertissement le plus utile de la base de preuves.
+
+Le nombre de bandes que vous utilisez fixe le plafond avant même qu'une invite n'entre en jeu. [[kainth-classification-vs-generative-ai-grading-2026|Kainth (2026)]] rapporte une concordance exacte de 89% sur des grilles à deux bandes, qui tombe à 46% sur des grilles à cinq bandes et remonte à 83% là où le modèle était confiant, sur 39 500 copies et 144 grilles. La réglementation a aussi commencé à contraindre : la position d'Ofqual en 2024 est que l'usage de l'IA comme seul correcteur du travail des étudiants n'est pas conforme à sa réglementation, et l'EU AI Act classe les systèmes qui évaluent des acquis d'apprentissage comme à haut risque.
 
 Vos propres notes sont une référence imparfaite. Les enseignants ne sont pas d'accord entre eux, et votre note antérieure sur une dissertation semblable est un jugement, pas une vérité de référence. La concordance avec un seul correcteur établit une cohérence avec ce correcteur, ce qui n'est pas la même chose que l'équité. Là où les enjeux le justifient, faites appel à un second lecteur qualifié pour arbitrer les cas difficiles, et traitez un désaccord entre l'IA et un correcteur humain comme une invitation à relire le travail plutôt que comme un verdict sur la partie qui a raison.
 

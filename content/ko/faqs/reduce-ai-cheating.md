@@ -1,7 +1,7 @@
 ---
 title: "제 강좌에서 AI 부정행위를 줄이려면 어떻게 해야 합니까?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-11-29T11:25:55-05:00"
 type: faq
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education, top-10-findings-ai-education-instructors]
 connected_videos: [ai-misuse-to-collaboration]
@@ -10,10 +10,14 @@ weight: 88
 foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
 assessment: [assessment]
 translation_of: faqs/reduce-ai-cheating
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -151,6 +155,8 @@ AI를 허용하면 오용은 더 이상 내 문제가 아니라고 생각하기 
 **"이번 학기에 강좌를 재설계할 시간이 없습니다."** 강좌를 재설계하지 마십시오. 과제 하나를 재설계하십시오. 도움 없는 단계 하나, 점수가 붙은 [[rubrics|루브릭]] 항목 하나입니다. 그것은 두 시간짜리 변경이고, 72개 연구 검토가 따로 지목한 변경입니다.
 
 **"학생 300명에게 구술 변론은 불가능합니다."** 그렇다면 300건을 하지 마십시오. 폐쇄 도서 요소의 비중을 높이고, 과정 산출물을 요구하고, 이전 작업과 일관되지 않아 보이는 제출물에 구술 점검을 표본으로 적용하십시오. 300명의 학생에게 계산을 바꾸기 위해 300번의 대화가 필요한 것은 아닙니다.
+
+변하고 있는 것은 준비 비용입니다. 한 설계과학 연구는 학생마다 그 학생 자신의 제출물에서 질문 열 개를 생성하고, Bloom 수준에 따라 배열한 뒤 전달 전에 강사가 편집하게 했습니다. 표본 구술 시험을 비싸게 만드는 것이 바로 이 초안 작성 작업입니다([[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam 등, 2026]]). 그 파일럿은 학생 15명을 대상으로 했고, 그 질문이 강사가 의도한 것을 평가하는지는 시험하지 않았습니다. 따라서 초안이 된 질문은 원재료로 다루고 검토는 그대로 남겨 두십시오.
 
 **"정직성 사무국에 보여 줄 것이 필요합니다."** 과정 증거가 탐지기 점수보다 강합니다. Munoz et al.은 답변 기회와 강좌 자체의 기록이 그 파일이 기대는 것임을 발견했기 때문입니다. 표시된 비율은 혐의입니다. 녹음된 설명은 기록입니다.
 

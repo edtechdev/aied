@@ -8,13 +8,17 @@ weight: 88
 audience: [instructors, assessment designers]
 foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
 assessment: [assessment]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-11-29T11:41:17-05:00"
 type: faq
 translation_of: faqs/reduce-ai-cheating
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -148,6 +152,8 @@ Một ô đánh dấu là một bản khai báo. Một ô đánh dấu ghi lại
 **“Tôi không có thời gian thiết kế lại cả khóa học trong học kỳ này.”** Đừng thiết kế lại khóa học. Hãy thiết kế lại một bài tập: một bước không có hỗ trợ, một dòng [[rubrics|rubric]] có điểm. Đó là thay đổi trong hai giờ, và đó chính là thay đổi mà bài tổng quan 72 nghiên cứu chỉ ra.
 
 **“Bảo vệ bằng miệng là bất khả thi với 300 sinh viên.”** Vậy đừng chạy 300 buổi. Hãy cho phần đóng sách trọng số, yêu cầu sản phẩm quá trình, và kiểm tra miệng theo mẫu trên những bài nộp có vẻ không khớp với bài làm trước đó. Ba trăm sinh viên không cần 300 cuộc trò chuyện để thay đổi phép tính.
+
+Chi phí chuẩn bị là phần đang dịch chuyển. Một nghiên cứu khoa học thiết kế đã tạo mười câu hỏi cho mỗi sinh viên từ chính bài nộp của sinh viên đó, sắp theo bậc Bloom và được giảng viên biên tập trước khi dùng, và chính phần soạn thảo này là thứ khiến một buổi vấn đáp lấy mẫu trở nên đắt ([[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam và cộng sự, 2026]]). Thử nghiệm thí điểm của nó chỉ gồm 15 sinh viên và chưa từng kiểm tra liệu các câu hỏi có đánh giá đúng điều giảng viên muốn hay không, nên hãy coi câu hỏi được soạn ra là nguyên liệu thô và giữ lại bước rà soát.
 
 **“Tôi cần thứ gì đó để trình văn phòng liêm chính.”** Bằng chứng quá trình mạnh hơn một điểm số của công cụ phát hiện, vì Munoz và các cộng sự phát hiện rằng cơ hội phản hồi và hồ sơ của chính khóa học là những thứ mà hồ sơ vụ việc dựa vào. Một tỷ lệ phần trăm bị gắn cờ là một cáo buộc. Một lời giải thích được ghi lại là một bản ghi.
 

@@ -9,12 +9,16 @@ research_method: [policy analysis, literature review, delphi]
 audience: [administrators, policymakers, institutions]
 level: [higher ed]
 institutions: [change-management, educational-policy-ai, governance]
-updated: "2026-11-15T16:25:06-05:00"
+updated: "2026-11-29T11:46:59-05:00"
 translation_of: faqs/institutional-ai-policy
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -57,7 +61,7 @@ Uită-te la ce publică programele când nimic nu forțează întrebarea. [[inst
 
 Subiectul era mai îngust decât sugerează volumul. [[academic-integrity|Integritatea academică]] a fost cuvântul-cheie cel mai frecvent (n = 139), înaintea citării (59), a [[assessment|evaluării]] (50) și a plagiatului (38). [[ai-use-disclosure|Divulgarea IA]] și contract cheating au apărut fiecare o dată. HIPAA a apărut de cinci ori, FERPA de unsprezece, iar dosarele medicale electronice deloc. Vocabularul de echitate era aproape absent: incluziune (n = 9), accesibilitate (n = 9), acces echitabil (n = 2).
 
-Asta este atenție fără un angajament obligatoriu în spate, care este defectul cel mai ieftin de reparat. Numără-ți verbele modale și scrie o consecință acolo unde vrei una. Definește plagiatul și utilizările interzise în cuvinte pe care un student din anul întâi le poate aplica. Apoi punctează rezultatul cu instrumentul pe care l-a construit [[gutowski-hurley-genai-policy-legal-education-2025|Gutowski și Hurley (2025)]]: cinci dimensiuni cu rubrici explicite, acoperind caracterul prohibitiv, permisivitatea, integrarea educațională, transparența și responsabilitatea, și profunzimea. Cele mai multe instituții din sectorul lor au luat poziții în general prohibitive, rezervând discreția instructorilor individuali. Nicio abordare nu a fost acceptată, iar claritatea însăși a fost tratată ca precondiție a unei aplicări care poate fi apărată. Recomandările lor sunt procedurale: ghiduri cuprinzătoare indiferent de poziția ta, părți interesate implicate în redactare, formare proactivă, guvernanță proiectată să fie flexibilă și cicluri de revizuire.
+Asta este atenție fără un angajament obligatoriu în spate, care este defectul cel mai ieftin de reparat. Numără-ți verbele modale și scrie o consecință acolo unde vrei una. Definește plagiatul și utilizările interzise în cuvinte pe care un student din anul întâi le poate aplica. Apoi punctează rezultatul cu instrumentul pe care l-a construit [[gutowski-hurley-genai-policy-legal-education-2025|Gutowski și Hurley (2025)]]: cinci dimensiuni cu [[rubrics|rubrici]] explicite, acoperind caracterul prohibitiv, permisivitatea, integrarea educațională, transparența și responsabilitatea, și profunzimea. Cele mai multe instituții din sectorul lor au luat poziții în general prohibitive, rezervând discreția instructorilor individuali. Nicio abordare nu a fost acceptată, iar claritatea însăși a fost tratată ca precondiție a unei aplicări care poate fi apărată. Recomandările lor sunt procedurale: ghiduri cuprinzătoare indiferent de poziția ta, părți interesate implicate în redactare, formare proactivă, guvernanță proiectată să fie flexibilă și cicluri de revizuire.
 
 ## Decide cine o deține și cine stă în comitet
 
@@ -104,6 +108,8 @@ Trei propoziții își au locul în documentul însuși: pe ce probe se poate sp
 ## Spune ce vei măsura înainte de a publica
 
 Niciun studiu din acest corpus nu măsoară dacă politica de IA a unei instituții a schimbat comportamentul studenților, practica personalului sau rezultatele învățării. Ce există este descriptiv. Manikonda și Outlaw găsesc limbajul politicilor slab și nealiniat. Ashiq documentează deriva. Baroudi numește absența dovezilor longitudinale și cauzale drept o lacună. Eldredge și colegii avertizează că analiza documentelor publice creează un bias de vizibilitate, deci lipsa limbajului despre confidențialitate sau echitate este o constatare despre ghidajul publicat, nu despre practică.
+
+Cea mai mare bază descriptivă de referință este regională, nu națională. [[unesco-ai-higher-education-latin-america-caribbean-2026|Sondajul UNESCO IESALC]] pe 200 de instituții de învățământ superior din 19 țări din America Latină și Caraibe a găsit 87% care raportează IA în uz, față de 26% cu o strategie formală de IA, 8% cu un buget dedicat și 9% cu vreun mecanism formal de evaluare, în timp ce 57% nu monitorizau nimic. Tratează cifrele ca set de comparație pentru propria instituție: adoptarea fără un mecanism de evaluare este cazul modal, nu excepția.
 
 Urmează două obiceiuri. Atașează politicii un plan de evaluare: ce vei măsura, când și cine deține constatarea. Și când un coleg citează politica altei instituții drept dovadă că o măsură funcționează, verifică dacă afirmația este despre un document sau despre un rezultat. [[policy-deficit-ai-sel-2026|Tran, Liu și Nguyen (2026)]] au revizuit 65 de lucrări recenzate despre IA și [[social-emotional-learning|învățarea socio-emoțională]] și au constatat că aproape trei sferturi nu menționau deloc implicații de politică. Dintre minoritatea care o făcea, cele mai multe nu aveau detaliul specific actorului de care are nevoie o politică reală: cine ar trebui să acționeze, asupra a ce, de ce, când și cum.
 

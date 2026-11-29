@@ -8,13 +8,17 @@ weight: 88
 audience: [instructors, assessment designers]
 foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
 assessment: [assessment]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-11-29T11:46:59-05:00"
 type: faq
 translation_of: faqs/reduce-ai-cheating
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -148,6 +152,8 @@ Zaškrtávacie pole je vyhlásenie. Zaškrtávacie pole zaznamenáva, že štude
 **„Nemám čas tento semester prepracovať predmet.“** Neprepracúvajte predmet. Prepracujte jedno zadanie: jeden samostatný krok, jeden riadok [[rubrics|rubriky]] s bodmi. To je zmena na dve hodiny a je to zmena, ktorú rešerš 72 štúdií vyzdvihuje.
 
 **„Ústne obhajoby sú pri 300 študentoch nemožné.“** Potom ich nerobte 300. Zvýšte váhu časti bez pomôcok, vyžadujte procesné artefakty a ústne kontroly robte na vzorke odovzdaní, ktoré vyzerajú nekonzistentne s predchádzajúcou prácou. Tridsať študentov nepotrebuje 300 rozhovorov, aby sa zmenil výpočet.
+
+Náklady na prípravu sú tou časťou, ktorá sa hýbe. Štúdia v oblasti dizajnovej vedy vygenerovala desať otázok na študenta z jeho vlastného odovzdania, zoradených podľa úrovne Bloomovej taxonómie a pred doručením upravených vyučujúcim, čo je práca s konceptom, ktorá robí vzorkovanú obhajobu drahou ([[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam et al., 2026]]). Jej pilotné overenie pokrylo 15 študentov a nikdy netestovalo, či otázky hodnotia to, čo vyučujúci zamýšľal, takže pripravené otázky berte ako surový materiál a kontrolu si ponechajte.
 
 **„Potrebujem niečo, čo ukážem oddeleniu pre integritu.“** Procesný dôkaz je silnejší než skóre detektora, lebo Munoz a kolegovia zistili, že spis sa opiera o možnosť reagovať a o vlastné záznamy predmetu. Označené percento je obvinenie. Nahraté vysvetlenie je záznam.
 

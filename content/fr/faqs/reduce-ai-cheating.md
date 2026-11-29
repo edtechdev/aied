@@ -1,17 +1,21 @@
 ---
 title: "Comment puis-je réduire la triche par IA dans mon cours ?"
 created: "2026-09-22T19:10:56-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T11:25:55-05:00"
 type: faq
 weight: 88
 audience: [instructors, assessment designers]
 foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
 assessment: [assessment]
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_of: faqs/reduce-ai-cheating
 translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -160,6 +164,8 @@ Une case à cocher est une déclaration. Une case à cocher atteste qu'un étudi
 **« Je n'ai pas le temps de refondre un cours ce trimestre. »** Ne refondez pas le cours. Refondez un devoir : une étape sans assistance, une ligne de [[rubrics|grille]] avec des points. C'est un changement de deux heures, et c'est celui que la revue de 72 études isole.
 
 **« Les soutenances orales sont impossibles avec 300 étudiants. »** Alors n'en faites pas 300. Donnez du poids à la composante à livre fermé, exigez des artefacts de processus, et faites des vérifications orales par échantillon sur les copies qui semblent incompatibles avec le travail antérieur. Trois cents étudiants n'ont pas besoin de 300 conversations pour changer le calcul.
+
+Le coût de préparation est la partie qui bouge. Une étude de conception a généré dix questions par étudiant à partir de la copie de cet étudiant, séquencées selon le niveau de Bloom et modifiées par l'enseignant avant de les distribuer, ce qui est le travail de rédaction qui rend coûteuse une soutenance par échantillon ([[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam et al., 2026]]). Son pilote portait sur 15 étudiants et n'a jamais testé si les questions évaluent ce que l'enseignant visait, alors traitez les questions rédigées comme une matière première et gardez la relecture.
 
 **« Il me faut quelque chose à montrer au bureau d'intégrité. »** Une preuve de processus est plus solide qu'un score de détecteur, car Munoz et al. ont constaté que la possibilité de répondre et les dossiers propres au cours sont ce sur quoi repose le dossier. Un pourcentage de signalements est une allégation. Une explication enregistrée est une pièce au dossier.
 

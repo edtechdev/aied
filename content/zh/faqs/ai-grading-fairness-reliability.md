@@ -1,7 +1,7 @@
 ---
 title: "我可以用 AI 公平、可靠地给学生作业评分吗？"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T15:39:17-05:00"
+updated: "2026-11-29T11:25:55-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, should-we-use-ai-detectors, checking-whether-educational-ai-works, ai-bias-fairness-education]
 weight: 84
@@ -11,11 +11,15 @@ methods: [quantitative-research, mixed-methods-research]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, assessment professionals, administrators]
 level: [higher ed]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_of: faqs/ai-grading-fairness-reliability
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-30"
@@ -57,6 +61,8 @@ ai_assist:
 一致性取决于题目类型。[[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat 等人（2026）]]评了一场 16 名学生完成的混合题型药学考试，报告的选择题、多选全对题与填空题与教师评分的一致度在 0.935 到 1.000 之间。主观开放式作答上的一致并不可靠。有两个细节比标题数字更重要。评分时提供了正确答案，这会让客观题结果显得更好看；而加进量规并没有稳定改善一致性，这削弱了那个常见假设——一份好量规能把 LLM 变成一个稳定的阅卷人。16 名学生撑不起关于你这门课的结论。一场考试内部的差异才是可迁移的发现：一个能处理你选择题部分的系统，对你的作文什么也没说。
 
 等级一致率是中等且不均衡的。[[opraise-automated-marking-ai-assessment-2026|OpRaise 报告]]考察了真实的本科心理学作文，发现 AI 与人类评分者在英国学位等级上的一致率为剑桥 63%、诺丁汉 53%、曼彻斯特都会大学 35%。分数向中间压缩，两端被评得最不准：一篇人类给了 75 的作文，每个 AI 系统都低了几分；一篇给了 50 的，则高了几分。这种压缩正是要警惕的失效，因为它恰好伤害你分布两端的学生，而让中间看起来没问题。这是一份项目报告而非同行评议的试验，但它是整个证据库中最有用的警告。
+
+你使用几个档位，在任何提示词之前就设定了上限。[[kainth-classification-vs-generative-ai-grading-2026|Kainth (2026)]] 报告，在两档量规上精确一致率为 89%，在五档量规上降到 46%，而在模型有把握的地方回升到 83%，覆盖 39,500 篇作文和 144 份量规。监管也开始产生约束力：Ofqual 2024 年的立场是，把 AI 作为学生作业的唯一评分者不符合其规定，而 EU AI Act 把评估学习结果的系统列为高风险。
 
 你自己的分数是一个不完美的参照。教师之间彼此就不一致，你过去对一篇类似作文的打分是一个判断，不是基准真相。与某一位阅卷人一致，只证明与那一位阅卷人一致，并不等于公平。在利害关系足以支持时，用第二位合格阅卷人来裁定困难案例，并把 AI 与人类阅卷人之间的分歧当作重读这份作业的提示，而不是判定哪一方对的裁决。
 

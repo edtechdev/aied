@@ -7,13 +7,17 @@ foundations: [ai-literacy, cognitive-offloading, learner-identity]
 pedagogy: [well-being]
 ethics: [equity-in-ai-education]
 audience: [learners]
-updated: "2026-11-15T16:22:03-05:00"
+updated: "2026-11-29T11:46:59-05:00"
 type: faq
 translation_of: faqs/how-ai-impacts-students
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T13:05:00-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -43,6 +47,8 @@ A rövid válasz, olyan formában, hogy el tudja mondani egy barátjának: a MI 
 A MI [[scaffolding|állványozhatja]] a megértést, amikor magyaráz, súg és olyan szinten ad gyakorlást, amelyen éppen dolgozik, és amikor a kognitívan fontos részt Önnél hagyja. Az a változat a [[help-seeking|segítségkérést]] is támogatja, mert olyan kérdést is feltehet, amelyet egy terem előtt nem tenne fel ([[does-ai-help-students-learn|Tényleg segít a MI-használat a diákok tanulásában?]]).
 
 A személyre szabott, azonnali, alacsony tétű támogatás emelheti a [[motivation|motivációt]] és a [[student-engagement|bevonódást]], és a [[self-determination-theory|önmeghatározás-elmélet]] megmagyarázza, miért működik a hasznos változat: táplálja az autonómiát, a kompetenciát és a kapcsolódást. A haszontalan változat elvégzi a munkát, és mindhármat érintetlenül hagyja. Jól használva az [[ai-literacy|MI-írástudást]], az [[distributed-cognition|elosztott kogníciót]] és a [[metacognition|metakogníciót]] is építheti, amit az emberek a MI-vel integrált munkahelyre való felkészültség alatt értenek (lásd [[lodge-adaptive-capabilities-genai-future-2026|adaptív képességek]]). Ebből semmi nem az eszköz használatából származik. Abból származik, amit használat közben tesz. A legtöbb diák ugyanabban a héten kapja a jó és a rossz hatást, és ez az érv a [[student-experience|diákélmény]] oldalán.
+
+Az, hogy mennyire kedvel egy eszközt, külön kérdés attól, hogy segít-e. Kilencvenhat egyetemista egy kötelező MI-alapú vitafórum-platformot pozitívan értékelt az áttekinthetőség, a megbízhatóság és a hatékonyság dimenziójában, de semlegesen a vonzerő és az élvezet dimenziójában ([[colclasure-student-experience-ai-discussion-boards-2026|Colclasure és mtsai., 2026]]), és az osztály minden skálán szélesen szóródott. Sok diák valódi hasznot húzott valamiből, amit nem élvezett, ezért az eszközt aszerint ítélje meg, mit tesz azért a lépésért, amelyet éppen tanul, és ne olvassa a lapos érzést annak bizonyítékaként, hogy az eszköz elbukott.
 
 ## Tartsa meg azt a lépést, amelyet meg akar tanulni
 

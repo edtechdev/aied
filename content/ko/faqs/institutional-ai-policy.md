@@ -1,7 +1,7 @@
 ---
 title: "기관 AI 정책을 어떻게 작성하고 이행합니까?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-11-15T15:43:03-05:00"
+updated: "2026-11-29T11:25:55-05:00"
 connected_faqs: [course-ai-policy, equity-ethics-pedagogical-safety-research, adopting-ai-options-and-issues]
 weight: 65
 type: faq
@@ -11,10 +11,14 @@ audience: [administrators, policymakers, institutions]
 level: [higher ed]
 institutions: [change-management, educational-policy-ai, governance]
 translation_of: faqs/institutional-ai-policy
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-29T08:20:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -108,6 +112,8 @@ ai_assist:
 ## 공개 전에 무엇을 측정할지 말하십시오
 
 이 코퍼스에는 기관의 AI 정책이 학생 행동, 교직원 실천, 학습 성과를 바꾸었는지 측정한 연구가 없습니다. 있는 것은 기술적 연구입니다. Manikonda와 Outlaw는 정책 언어가 약하고 어긋나 있다고 봅니다. Ashiq는 표류를 기록합니다. Baroudi는 종단적·인과적 증거의 부재를 공백으로 지목합니다. Eldredge 등은 공개 문서를 분석하는 것이 가시성 편향을 만든다고 경고하며, 따라서 프라이버시나 형평성 언어의 부재는 실천이 아니라 공개된 지침에 관한 발견입니다.
+
+가장 큰 기술적 기준선은 국가 단위가 아니라 지역 단위입니다. 라틴 아메리카와 카리브해 19개국 고등교육 기관 200곳을 대상으로 한 [[unesco-ai-higher-education-latin-america-caribbean-2026|UNESCO IESALC의 설문 조사]]에서 AI를 사용 중이라고 답한 곳은 87%인 반면, 공식 AI 전략이 있는 곳은 26%, 전담 예산이 있는 곳은 8%, 공식 평가 기제를 갖춘 곳은 9%였고, 57%는 아무것도 모니터링하지 않았습니다. 그 수치를 여러분 기관의 비교 집합으로 삼으십시오. 평가 기제 없는 도입은 예외가 아니라 가장 흔한 경우입니다.
 
 두 가지 습관이 따라옵니다. 정책에 평가 계획을 붙이십시오. 무엇을, 언제 측정하고, 그 결과를 누가 소유하는지입니다. 그리고 동료가 어떤 조치가 효과가 있다는 증거로 다른 기관의 정책을 인용할 때, 그 주장이 문서에 관한 것인지 결과에 관한 것인지 확인하십시오. [[policy-deficit-ai-sel-2026|Tran, Liu and Nguyen (2026)]]는 AI와 [[social-emotional-learning|사회정서학습]]에 관한 동료심사 논문 65편을 검토하고, 거의 4분의 3이 정책적 함의를 전혀 언급하지 않았음을 발견했습니다. 언급한 소수도 대부분 실제 정책 형성에 필요한 행위자별 세부, 즉 누가 무엇에 관해 왜, 언제, 어떻게 행동해야 하는지를 갖추지 못했습니다.
 

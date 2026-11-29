@@ -8,13 +8,17 @@ weight: 88
 audience: [instructors, assessment designers]
 foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
 assessment: [assessment]
-updated: "2026-11-15T15:59:02-05:00"
+updated: "2026-11-29T11:40:29-05:00"
 type: faq
 translation_of: faqs/reduce-ai-cheating
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -148,6 +152,8 @@ Kotak centang adalah deklarasi. Kotak centang mencatat bahwa seorang mahasiswa m
 **“Saya tidak punya waktu merombak satu mata kuliah semester ini.”** Jangan rombak mata kuliahnya. Rombak satu tugas: satu langkah tanpa bantuan, satu baris [[rubrics|rubrik]] dengan poin. Itu perubahan dua jam, dan itulah perubahan yang disoroti tinjauan 72 studi.
 
 **“Pertahanan lisan mustahil dengan 300 mahasiswa.”** Maka jangan jalankan 300 pertahanan lisan. Beri bobot pada komponen buku tertutup, wajibkan artefak proses, dan ambil sampel pemeriksaan lisan pada pengumpulan yang tampak tidak konsisten dengan pekerjaan sebelumnya. Tiga ratus mahasiswa tidak memerlukan 300 percakapan untuk mengubah kalkulasinya.
+
+Biaya persiapan adalah bagian yang terus bergeser. Sebuah studi desain-sains menghasilkan sepuluh pertanyaan per mahasiswa dari kiriman mahasiswa itu sendiri, diurutkan menurut tingkat Bloom dan disunting dosen sebelum disampaikan, dan itulah pekerjaan penyusunan draf yang membuat viva berbasis sampel menjadi mahal ([[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam dkk., 2026]]). Uji pilinya mencakup 15 mahasiswa dan tidak pernah menguji apakah pertanyaan itu menilai apa yang dimaksud dosen, jadi perlakukan pertanyaan hasil draf sebagai bahan mentah dan pertahankan tinjauannya.
 
 **“Saya butuh sesuatu untuk ditunjukkan kepada kantor integritas.”** Bukti proses lebih kuat daripada skor detektor, karena Munoz et al. menemukan bahwa kesempatan menjawab dan catatan mata kuliah itu sendiri adalah dasar berkasnya. Persentase yang ditandai hanyalah tuduhan. Penjelasan yang direkam adalah catatan.
 
