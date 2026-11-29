@@ -1,13 +1,13 @@
 ---
 title: Tecnologie
 created: "2026-10-14T21:57:00-04:00"
-updated: "2026-11-08T11:15:12-05:00"
+updated: "2026-11-28T21:15:00-05:00"
 type: concept
 foundations: [agentic-ai]
 technology: [ai-technologies, educational-nlp, educational-robotics, generative-ai, knowledge-graph, llm, multimodal, prompt-engineering, rag, reinforcement-learning, simulation]
 confidence: high
 translation_of: "concepts/ai-technologies"
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-28T20:50:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -40,12 +40,16 @@ connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-educat
 
 L'[[ai-education|IA in educazione]] gira su uno stack tecnico specifico, e comprenderlo conta per gli [[teacher-role|educatori]] e i ricercatori anche quando non costruiscono sistemi stessi — perché le scelte tecniche plasmano ciò che l'IA può e non può fare in classe, i rischi che porta, e come valutarla. Questa pagina organizza la copertura dei concetti tecnici della knowledge base: i sistemi di IA, le tecniche che li adattano e controllano, e come lo strato tecnico si collega a pedagogia, valutazione e valutazione dell'AIED.
 
+**Che cosa copre il termine.** Intelligenza artificiale designa sia un campo sia una classe di sistemi: software che svolge compiti associati alla cognizione umana — classificare, prevedere, generare, decidere — apprendendo schemi statistici dai dati anziché seguendo regole scritte per ciascun caso. I termini sono annidati, e l'annidamento è ciò di cui un professionista ha bisogno. L'intelligenza artificiale è l'ombrello; l'[[machine-learning|apprendimento automatico]] è il sottoinsieme che migliora grazie ai dati; l'apprendimento profondo è apprendimento automatico costruito su reti neurali a molti strati; l'[[generative-ai|IA generativa]] è il sottoinsieme che produce testo, immagini, audio o codice; e i [[llm|grandi modelli linguistici]] sono i membri produttori di testo di quel sottoinsieme. Un'affermazione sull'"IA" in classe indica quasi sempre uno strumento basato su LLM, mentre l'intelligenza artificiale generale — sistemi che eguaglierebbero o supererebbero la prestazione umana in tutti i domini — descrive un'ipotesi che la ricerca educativa attuale non mette alla prova.
+
 ## Sistemi di IA in educazione
 
 - **Grandi modelli linguistici (LLM).** La spina dorsale computazionale della maggior parte dell'[[ai-education|AIED]] moderna — gli [[llm|LLM]] generano testo simile a umano per tutoraggio, valutazione e generazione di contenuti, e sono la tecnologia più referenziata nella knowledge base. [[llm-training-and-fine-tuning|Addestramento e fine-tuning]] adatta gli LLM generali all'uso educativo.
 - **IA generativa.** La categoria più ampia di sistemi che producono testo, codice, immagini e altri contenuti — l'[[generative-ai|IA generativa]] (guidata principalmente dagli LLM) è la tecnologia dietro l'attuale ondata di ricerca sull'[[ai-education|AIED]]. Vedi anche i [[multimodal|modelli multimodali]] (testo, immagine, audio) e la [[simulation|simulazione]].
 - **Robot e sistemi [[embodied-learning|incarnati]].** I [[educational-robotics|robot in educazione]] aggiungono una presenza incarnata e spesso [[community-of-inquiry|sociale]] — kit programmabili per il [[computational-thinking|pensiero computazionale]] e robot umanoidi/sociali per tutoraggio, [[storytelling-in-education|narrazione]] e gioco di ruolo. La robotica è un filone tecnico distinto che si sovrappone all'[[agentic-ai|IA agentica]] e al design [[human-in-the-loop-ai|human-in-the-loop]].
 - **Sistemi basati sulla conoscenza.** I [[knowledge-graph|grafi di conoscenza]] e l'[[educational-nlp|NLP educativa]] rappresentano ed elaborano la conoscenza di dominio, sempre più combinati con gli LLM per un tutoraggio fondato e spiegabile.
+
+Una tassonomia basata sulle funzioni arriva più lontano nella formazione professionale dei docenti di un elenco di architetture di modelli. [[jaksic-engaging-high-school-teachers-ai-2025|Jaksic, Ansaf e Massey (2025)]] hanno organizzato un workshop di una giornata per nove docenti di scuola secondaria intorno a sei famiglie di applicazioni dell'IA — classificazione, riconoscimento, memoria, processo decisionale, ottimizzazione e previsione — ciascuna abbinata a un'applicazione che i docenti usavano già, dal filtro antispam alla valutazione del credito. I docenti sono arrivati divisi sulla questione se l'IA fosse una minaccia: il 40% la considerava tale e il 40% era indeciso, e ogni partecipante ha riferito di aver imparato qualcosa di nuovo. L'unità organizzativa è ciò che il sistema fa, che un docente può riconoscere in uno strumento didattico senza sapere come è stato addestrato.
 
 ## Tecniche e metodi
 

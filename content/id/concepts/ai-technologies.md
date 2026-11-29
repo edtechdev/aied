@@ -5,9 +5,9 @@ type: concept
 foundations: [agentic-ai]
 technology: [ai-technologies, educational-nlp, educational-robotics, generative-ai, knowledge-graph, llm, multimodal, prompt-engineering, rag, reinforcement-learning, simulation]
 confidence: high
-updated: "2026-11-08T11:03:58-05:00"
+updated: "2026-11-28T20:50:00-05:00"
 translation_of: "concepts/ai-technologies"
-source_updated: "2026-11-16T05:33:47-05:00"
+source_updated: "2026-11-28T20:50:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -35,6 +35,8 @@ connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-educat
 ## Pendahuluan
 
 [[ai-education|AI dalam pendidikan]] berjalan di atas tumpukan teknis tertentu, dan memahaminya penting bagi [[teacher-role|pendidik]] dan peneliti bahkan ketika mereka tidak membangun sistem sendiri — karena pilihan teknis membentuk apa yang bisa dan tidak bisa dilakukan AI di ruang kelas, risiko yang dibawanya, serta cara mengevaluasinya. Halaman ini mengorganisasi cakupan konsep teknis basis pengetahuan: sistem AI, teknik yang mengadaptasi dan mengendalikannya, dan bagaimana lapisan teknis terhubung dengan pedagogi, penilaian, dan evaluasi.
+
+**Apa yang dicakup istilah ini.** Kecerdasan buatan menamai sekaligus sebuah bidang dan satu kelas sistem: perangkat lunak yang menjalankan tugas-tugas yang dikaitkan dengan kognisi manusia — mengklasifikasi, memprediksi, menghasilkan, memutuskan — dengan mempelajari pola statistik dari data, bukan dengan mengikuti aturan yang ditulis untuk setiap kasus. Istilah-istilahnya bersarang, dan sarang itulah yang dibutuhkan seorang praktisi. Kecerdasan buatan adalah payungnya; [[machine-learning|pembelajaran mesin]] adalah subhimpunan yang membaik dari data; pembelajaran mendalam adalah pembelajaran mesin yang dibangun di atas jaringan saraf berlapis banyak; [[generative-ai|AI generatif]] adalah subhimpunan yang menghasilkan teks, gambar, audio, atau kode; dan [[llm|model bahasa besar (LLM)]] adalah anggota penghasil teks dari subhimpunan itu. Klaim tentang 'AI' di ruang kelas hampir selalu berarti alat berbasis LLM, sedangkan kecerdasan buatan umum (AGI) — sistem yang akan menyamai atau melampaui kinerja manusia di berbagai domain — menggambarkan hipotesis yang tidak diuji oleh penelitian pendidikan saat ini.
 
 ## Sistem AI dalam pendidikan
 

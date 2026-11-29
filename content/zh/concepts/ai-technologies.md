@@ -1,13 +1,13 @@
 ---
 title: 技术
 created: "2026-08-19T18:10:00-04:00"
-updated: "2026-11-18T03:15:00-05:00"
+updated: "2026-11-28T20:50:00-05:00"
 type: concept
 foundations: [agentic-ai]
 technology: [ai-technologies, educational-nlp, educational-robotics, generative-ai, knowledge-graph, llm, multimodal, prompt-engineering, rag, reinforcement-learning, simulation]
 confidence: high
 translation_of: concepts/ai-technologies
-source_updated: "2026-11-16T05:33:47-05:00"
+source_updated: "2026-11-28T20:50:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -39,6 +39,8 @@ connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-educat
 ## 引言
 
 [[ai-education|AI 教育]]运行在一套特定的技术栈上，理解它对 [[teacher-role|教育者]]与研究者很重要，即便他们自己并不构建系统——因为技术选择塑造 AI 在课堂上能与不能做什么、它携带的风险，以及如何评估它。本页组织知识库的技术概念覆盖：那些 AI 系统、适配与控制它们的技术，以及技术层如何连接教学、考核与评估。
+
+**这一术语涵盖什么**。人工智能既是一个领域的名称，也是一类系统的名称：这类软件通过从数据中学习统计规律，而不是逐案遵循写好的规则，来完成与人类认知相关的任务——分类、预测、生成、决策。这几个词层层嵌套，而正是这种嵌套关系才是实践者所需要的。人工智能是总括；[[machine-learning|机器学习]]是从数据中改进的子集；深度学习是建立在多层神经网络之上的机器学习；[[generative-ai|生成式 AI]]是产出文本、图像、音频或代码的子集；而[[llm|大语言模型]]则是该子集中产出文本的那一部分成员。课堂里关于“AI”的说法，几乎总是指某个由 LLM 支撑的工具；而通用人工智能——即在各个领域都能达到或超越人类表现的系统——描述的是一个当前教育研究并不检验的假设。
 
 ## 教育中的 AI 系统
 

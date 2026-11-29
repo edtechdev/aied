@@ -1,12 +1,12 @@
 ---
 title: 技術（Technologies）
 created: "2026-10-10T22:09:41-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-28T20:50:00-05:00"
 type: concept
 foundations: [agentic-ai]
 technology: [ai-technologies, educational-nlp, educational-robotics, generative-ai, knowledge-graph, llm, multimodal, prompt-engineering, rag, reinforcement-learning, simulation]
 confidence: high
-source_updated: "2026-11-16T05:33:47-05:00"
+source_updated: "2026-11-28T20:50:00-05:00"
 translation_of: concepts/ai-technologies
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
@@ -35,6 +35,8 @@ connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-educat
 ## はじめに
 
 [[ai-education|教育におけるAI]]は特定の技術スタックの上で動いており、システムを自分で構築しない[[teacher-role|教育者]]や研究者にとってもそれを理解することが重要です — 技術的な選択は、教室でAIにできることとできないこと、それが携えるリスク、そしてその評価の方法を形づくるからです。このページは知識ベースの技術概念の記述を整理します。AIシステム、それらを適応・制御する技法、そして技術層が教育学、評価、そして評価とどうつながるかです。
+
+**この用語が指すもの。** 人工知能は、一つの分野と、ある種のシステム群の両方を指します。人間の認知に伴う作業——分類、予測、生成、意思決定——を、事例ごとに書かれた規則に従うのではなく、データから統計的なパターンを学習することによって行うソフトウェアです。これらの語は入れ子になっており、その入れ子の関係こそ実務者に必要なものです。人工知能が傘であり、[[machine-learning|機械学習]]はデータから改善する部分集合、深層学習は多層のニューラルネットワークの上に築かれた機械学習、[[generative-ai|生成AI]]はテキスト・画像・音声・コードを生成する部分集合、そして[[llm|大規模言語モデル]]はその部分集合のうちテキストを生成する成員です。教室での「AI」についての主張は、ほとんど常にLLMを基盤とするツールを指しますが、汎用人工知能（AGI）——領域を問わず人間の能力に匹敵し、あるいは上回るシステム——は、現在の教育研究が検証していない仮説を述べたものです。
 
 ## 教育におけるAIシステム
 

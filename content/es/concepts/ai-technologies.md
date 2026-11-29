@@ -1,13 +1,13 @@
 ---
 title: Tecnologías
 created: "2026-09-28T20:12:29-04:00"
-updated: "2026-11-17T15:00:00-05:00"
+updated: "2026-11-28T20:50:00-05:00"
 type: concept
 foundations: [agentic-ai]
 technology: [ai-technologies, educational-nlp, educational-robotics, generative-ai, knowledge-graph, llm, multimodal, prompt-engineering, rag, reinforcement-learning, simulation]
 confidence: high
 translation_of: concepts/ai-technologies
-source_updated: "2026-11-16T05:33:47-05:00"
+source_updated: "2026-11-28T20:50:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -39,6 +39,8 @@ connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-educat
 ## Introducción
 
 [[ai-education|La IA en la educación]] funciona sobre una pila técnica concreta, y entenderla importa al [[teacher-role|profesorado]] y al personal investigador incluso cuando no construyen sistemas por sí mismos, porque las decisiones técnicas moldean lo que la IA puede y no puede hacer en el aula, los riesgos que conlleva y cómo evaluarla. La capa técnica abarca los sistemas de IA, las técnicas que los adaptan y controlan, y cómo se conecta la capa técnica con la pedagogía, la evaluación y la medición.
+
+**Qué abarca el término.** La inteligencia artificial designa a la vez un campo y una clase de sistemas: software que realiza tareas asociadas a la cognición humana —clasificar, predecir, generar, decidir— aprendiendo patrones estadísticos de los datos en lugar de seguir reglas escritas para cada caso. Los términos se anidan, y ese anidamiento es lo que necesita quien ejerce la práctica. La inteligencia artificial es el paraguas; el [[machine-learning|aprendizaje automático]] es el subconjunto que mejora a partir de datos; el aprendizaje profundo es aprendizaje automático construido sobre redes neuronales de muchas capas; la [[generative-ai|IA generativa]] es el subconjunto que produce texto, imágenes, audio o código; y los [[llm|grandes modelos de lenguaje (LLM)]] son los miembros productores de texto de ese subconjunto. Una afirmación sobre la «IA» en un aula casi siempre se refiere a una herramienta respaldada por un LLM, mientras que la inteligencia artificial general (AGI) —sistemas que igualarían o superarían el desempeño humano en todos los dominios— describe una hipótesis que la investigación educativa actual no pone a prueba.
 
 ## Sistemas de IA en la educación
 

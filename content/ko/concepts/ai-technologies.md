@@ -1,13 +1,13 @@
 ---
 title: 기술
 created: "2026-08-19T18:10:00-04:00"
-updated: "2026-11-08T00:14:58-05:00"
+updated: "2026-11-28T20:50:00-05:00"
 type: concept
 foundations: [agentic-ai]
 technology: [ai-technologies, educational-nlp, educational-robotics, generative-ai, knowledge-graph, llm, multimodal, prompt-engineering, rag, reinforcement-learning, simulation]
 confidence: high
 translation_of: concepts/ai-technologies
-source_updated: "2026-11-16T05:33:47-05:00"
+source_updated: "2026-11-28T20:50:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -35,6 +35,8 @@ connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-educat
 ## 들어가며
 
 [[ai-education|교육에서의 인공지능]]은 특정한 기술 스택 위에서 돌아가며, [[teacher-role|교수자]]와 연구자가 스스로 시스템을 만들지 않더라도 그것을 이해하는 일이 중요합니다. 기술적 선택이 AI가 교실에서 할 수 있는 일과 할 수 없는 일, 그것이 지니는 위험, 그리고 그것을 평가하는 방법을 규정하기 때문입니다. 이 페이지는 지식베이스의 기술 개념 커버리지를 정리합니다. AI 시스템, 그것을 적응시키고 통제하는 기법, 그리고 기술적 층위가 교수법·평가·검증과 연결되는 방식입니다.
+
+**이 용어가 포괄하는 것.** 인공지능은 하나의 분야이자 한 부류의 시스템을 가리킵니다. 인간의 인지와 연관된 과업 — 분류, 예측, 생성, 의사결정 — 을 사례마다 작성된 규칙을 따르는 대신 데이터에서 통계적 패턴을 학습함으로써 수행하는 소프트웨어입니다. 이 용어들은 중첩되어 있으며, 실무자에게 필요한 것은 바로 그 중첩 구조입니다. 인공지능이 우산이고, [[machine-learning|기계 학습]]은 데이터로부터 개선되는 부분집합이며, 딥러닝은 다층 신경망 위에 구축된 기계 학습, [[generative-ai|생성형 AI]]는 텍스트·이미지·오디오·코드를 산출하는 부분집합, 그리고 [[llm|대규모 언어 모델]]은 그 부분집합 가운데 텍스트를 산출하는 구성원입니다. 교실에서 "AI"에 관한 주장은 거의 항상 LLM 기반 도구를 뜻하는 반면, 범용 인공지능(AGI) — 여러 영역에서 인간의 수행에 필적하거나 능가할 시스템 — 은 현 교육 연구가 검증하지 않는 가설을 기술한 것입니다.
 
 ## 교육에서의 AI 시스템
 

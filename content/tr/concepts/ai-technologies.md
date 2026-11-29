@@ -1,13 +1,13 @@
 ---
 title: "Teknolojiler"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-28T20:50:00-05:00"
 created: "2026-10-14T06:55:12-04:00"
 type: concept
 foundations: [agentic-ai]
 technology: [ai-technologies, educational-nlp, educational-robotics, generative-ai, knowledge-graph, llm, multimodal, prompt-engineering, rag, reinforcement-learning, simulation]
 confidence: high
 translation_of: concepts/ai-technologies
-source_updated: "2026-11-16T05:33:47-05:00"
+source_updated: "2026-11-28T20:50:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -39,6 +39,8 @@ connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-educat
 ## Giriş
 
 [[ai-education|Eğitimde yapay zeka]] belirli bir teknik yığın üzerinde çalışır ve bunu anlamak, sistemleri kendileri inşa etmese bile [[teacher-role|eğitimciler]] ve araştırmacılar için önemlidir — çünkü teknik tercihler, sınıfta YZ’nin ne yapıp ne yapamayacağını, taşıdığı riskleri ve nasıl değerlendirileceğini şekillendirir. Bu sayfa bilgi tabanının teknik kavram kapsamasını düzenler: YZ sistemleri, onları uyarlayan ve denetleyen teknikler ve teknik katmanın pedagojiye, değerlendirmeye ve değerlendirme çalışmasına bağlantısı.
+
+**Terimin kapsadıkları.** Yapay zeka hem bir alanı hem de bir sistem sınıfını adlandırır: insan bilişiyle ilişkilendirilen görevleri — sınıflandırma, tahmin, üretme, karar verme — her durum için yazılmış kuralları izleyerek değil, veriden istatistiksel örüntüler öğrenerek yerine getiren yazılımlar. Terimler iç içe geçer ve bir uygulayıcının ihtiyaç duyduğu şey bu iç içeliktir. Yapay zeka şemsiye terimdir; [[machine-learning|makine öğrenmesi]] veriden iyileşen alt kümedir; derin öğrenme, çok katmanlı sinir ağları üzerine kurulu makine öğrenmesidir; [[generative-ai|üretken YZ]] metin, görsel, ses veya kod üreten alt kümedir; [[llm|büyük dil modelleri]] ise bu alt kümenin metin üreten üyeleridir. Bir sınıfta "YZ" hakkındaki bir iddia neredeyse her zaman LLM destekli bir aracı kastederken, genel yapay zeka (AGI) — alanlar arasında insan performansına denk gelecek ya da onu aşacak sistemler — mevcut eğitim araştırmasının test etmediği bir varsayımı tanımlar.
 
 ## Eğitimde YZ sistemleri
 

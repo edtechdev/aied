@@ -6,7 +6,7 @@ foundations: [agentic-ai]
 technology: [ai-technologies, educational-nlp, educational-robotics, generative-ai, knowledge-graph, llm, multimodal, prompt-engineering, rag, reinforcement-learning, simulation]
 confidence: high
 translation_of: concepts/ai-technologies
-source_updated: "2026-11-16T05:33:47-05:00"
+source_updated: "2026-11-28T20:50:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -22,7 +22,7 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-updated: "2026-11-22T19:30:19-05:00"
+updated: "2026-11-28T20:50:00-05:00"
 connected_concepts: [llm, generative-ai, multimodal, reinforcement-learning, educational-nlp, knowledge-graph, simulation, educational-robotics, agentic-ai, prompt-engineering, vibe-coding, rag, llm-training-and-fine-tuning, ai-ed-evaluation, benchmark, pedagogy, learning-theories, ai-literacy, adaptive-learning, personalized-learning]
 connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-education-scoping-review, genai-meta-analysis-programming-learning, cstutorbench-slm-tutors, educational-llm-alignment, eduguard-safe-rag-llm-tutor, hazra-safetutors-pedagogical-safety-2026, elbench-education-llm-benchmark-2026, teachy-mini-generative-social-robot-higher-ed-2026, benzion-ai-physics-simulations-virtual-lab, jaksic-engaging-high-school-teachers-ai-2025]
 ---
@@ -43,6 +43,8 @@ connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-educat
 ## مقدّمة
 
 يعمل [[ai-education|الذكاء الاصطناعي في التعليم]] على مجموعة تقنية محدّدة، وفهمها يهمّ [[teacher-role|المربّين]] والباحثين حتى حين لا يبنون الأنظمة بأنفسهم — لأن الخيارات التقنية تشكّل ما يستطيع الذكاء الاصطناعي فعله وما لا يستطيعه في الفصل الدراسي، والمخاطر التي يحملها، وكيفية تقييمه. وتُنظّم هذه الصفحة تغطية المفاهيم التقنية في قاعدة المعارف: أنظمة الذكاء الاصطناعي، والتقنيات التي تُكيِّفها وتتحكّم فيها، وكيف تتصل الطبقة التقنية بالبيداغوجيا والتقويم والتقييم.
+
+**ما يشمله المصطلح.** يسمّي الذكاء الاصطناعي حقلًا وفئةً من الأنظمة معًا: برمجيات تؤدّي مهامّ تُقرَن بالإدراك البشري — التصنيف والتنبؤ والتوليد والقرار — بالتعلّم من الأنماط الإحصائية في البيانات لا باتّباع قواعد تُكتَب لكل حالة. والمصطلحات متداخلة، وهذا التداخل هو ما يحتاجه الممارس. فالذكاء الاصطناعي هو المظلّة؛ و[[machine-learning|تعلّم الآلة]] هو المجموعة الفرعية التي تتحسّن بالبيانات؛ والتعلّم العميق هو تعلّم آلة مبني على شبكات عصبية متعددة الطبقات؛ و[[generative-ai|الذكاء الاصطناعي التوليدي]] هو المجموعة الفرعية التي تُنتج نصًّا أو صورًا أو صوتًا أو شيفرة؛ و[[llm|النماذج اللغوية الكبيرة]] هي الأعضاء المنتِجة للنص في تلك المجموعة. والادّعاء عن «الذكاء الاصطناعي» في الصف يعني في الغالب أداة مدعومة بنموذج لغوي كبير، أما الذكاء الاصطناعي العام (AGI) — أنظمة تضاهي الأداء البشري أو تتجاوزه عبر الميادين — فيصف افتراضًا نظريًا لا تختبره أبحاث التعليم الراهنة.
 
 ## أنظمة الذكاء الاصطناعي في التعليم
 

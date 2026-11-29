@@ -1,13 +1,13 @@
 ---
 title: "Technologies de l'IA"
 created: "2026-08-19T18:10:00-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-28T20:50:00-05:00"
 type: concept
 foundations: [agentic-ai]
 technology: [ai-technologies, educational-nlp, educational-robotics, generative-ai, knowledge-graph, llm, multimodal, prompt-engineering, rag, reinforcement-learning, simulation]
 confidence: high
 translation_of: concepts/ai-technologies
-source_updated: "2026-11-16T05:33:47-05:00"
+source_updated: "2026-11-28T20:50:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -43,6 +43,8 @@ connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-educat
 ## Introduction
 
 L'[[ai-education|IA en éducation]] fonctionne sur une pile technique spécifique, et la comprendre importe pour les [[teacher-role|éducateurs]] et les chercheurs, même lorsqu'ils ne construisent pas eux-mêmes les systèmes — parce que les choix techniques façonnent ce que l'IA peut et ne peut pas faire dans la classe, les risques qu'elle porte, et la manière de l'évaluer. La couche technique couvre les systèmes d'IA, les techniques qui les adaptent et les contrôlent, et la manière dont elle se relie à la pédagogie, à l'évaluation et à l'évaluation des systèmes.
+
+**Ce que le terme recouvre.** L'intelligence artificielle désigne à la fois un domaine et une classe de systèmes : des logiciels qui accomplissent des tâches associées à la cognition humaine —classer, prédire, générer, décider— en apprenant des régularités statistiques à partir de données plutôt qu'en suivant des règles écrites pour chaque cas. Les mots s'emboîtent, et cet emboîtement est ce dont un praticien a besoin. L'intelligence artificielle est le terme générique ; l'[[machine-learning|apprentissage automatique]] est le sous-ensemble qui s'améliore à partir des données ; l'apprentissage profond est de l'apprentissage automatique bâti sur des réseaux de neurones à nombreuses couches ; l'[[generative-ai|IA générative]] est le sous-ensemble qui produit du texte, des images, de l'audio ou du code ; et les [[llm|grands modèles de langue (LLM)]] sont les membres producteurs de texte de ce sous-ensemble. Une affirmation sur « l'IA » dans une classe désigne presque toujours un outil adossé à un LLM, tandis que l'intelligence artificielle générale (AGI) —des systèmes qui égaleraient ou dépasseraient la performance humaine dans tous les domaines— décrit une hypothèse que la recherche actuelle en éducation ne teste pas.
 
 ## Les systèmes d'IA en éducation
 

@@ -1,13 +1,13 @@
 ---
 title: Technologien
 created: "2026-08-19T18:10:00-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-28T20:50:00-05:00"
 type: concept
 foundations: [agentic-ai]
 technology: [ai-technologies, educational-nlp, educational-robotics, generative-ai, knowledge-graph, llm, multimodal, prompt-engineering, rag, reinforcement-learning, simulation]
 confidence: high
 translation_of: concepts/ai-technologies
-source_updated: "2026-11-16T05:33:47-05:00"
+source_updated: "2026-11-28T20:50:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -39,6 +39,8 @@ connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-educat
 ## Einführung
 
 [[ai-education|KI in der Bildung]] läuft auf einem bestimmten technischen Stack, und ihn zu verstehen ist für [[teacher-role|Lehrende]] und Forschende bedeutsam, auch wenn sie selbst keine Systeme bauen — weil technische Entscheidungen prägen, was KI im Klassenzimmer kann und nicht kann, welche Risiken sie birgt und wie man sie bewertet. Diese Seite ordnet die Abdeckung technischer Konzepte der Wissensbasis: die KI-Systeme, die Verfahren, die sie anpassen und steuern, und wie die technische Ebene mit Pädagogik, Assessment und Evaluation verbunden ist.
+
+**Was der Begriff umfasst.** Künstliche Intelligenz bezeichnet zugleich ein Feld und eine Klasse von Systemen: Software, die Aufgaben menschlicher Kognition — klassifizieren, vorhersagen, erzeugen, entscheiden — erfüllt, indem sie statistische Muster aus Daten lernt, statt Regeln zu befolgen, die für jeden Fall geschrieben wurden. Die Begriffe liegen ineinander, und diese Schachtelung ist es, was Praktikerinnen und Praktiker brauchen. Künstliche Intelligenz ist der Oberbegriff; [[machine-learning|maschinelles Lernen]] ist die Teilmenge, die sich aus Daten verbessert; Deep Learning ist maschinelles Lernen auf vielen Schichten neuronaler Netze; [[generative-ai|generative KI]] ist die Teilmenge, die Text, Bilder, Audio oder Code erzeugt; und [[llm|große Sprachmodelle (LLMs)]] sind die textproduzierenden Mitglieder dieser Teilmenge. Eine Aussage über „KI“ im Klassenzimmer meint fast immer ein LLM-gestütztes Werkzeug, während künstliche Allgemeinintelligenz (AGI) — Systeme, die menschliche Leistung bereichsübergreifend erreichen oder übertreffen würden — ein hypothetisches Konstrukt beschreibt, das die gegenwärtige Bildungsforschung nicht prüft.
 
 ## KI-Systeme in der Bildung
 

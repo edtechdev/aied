@@ -1,7 +1,7 @@
 ---
 title: "শিক্ষায় এআই-এর কারিগরি ভিত্তি"
 created: "2026-08-19T18:10:00-04:00"
-updated: "2026-11-25T08:41:41-05:00"
+updated: "2026-11-28T20:50:00-05:00"
 type: concept
 foundations: [agentic-ai]
 technology: [ai-technologies, educational-nlp, educational-robotics, generative-ai, knowledge-graph, llm, multimodal, prompt-engineering, rag, reinforcement-learning, simulation]
@@ -9,7 +9,7 @@ confidence: high
 connected_concepts: [llm, generative-ai, multimodal, reinforcement-learning, educational-nlp, knowledge-graph, simulation, educational-robotics, agentic-ai, prompt-engineering, vibe-coding, rag, llm-training-and-fine-tuning, ai-ed-evaluation, benchmark, pedagogy, learning-theories, ai-literacy, adaptive-learning, personalized-learning]
 connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-education-scoping-review, genai-meta-analysis-programming-learning, cstutorbench-slm-tutors, educational-llm-alignment, eduguard-safe-rag-llm-tutor, hazra-safetutors-pedagogical-safety-2026, elbench-education-llm-benchmark-2026, teachy-mini-generative-social-robot-higher-ed-2026, benzion-ai-physics-simulations-virtual-lab, jaksic-engaging-high-school-teachers-ai-2025]
 translation_of: concepts/ai-technologies
-source_updated: "2026-11-16T05:33:47-05:00"
+source_updated: "2026-11-28T20:50:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: tencent/hy4-flash:free
@@ -33,6 +33,8 @@ ai_assist:
 ## ভূমিকা
 
 [[ai-education|শিক্ষায় এআই]] একটি নির্দিষ্ট কারিগরি স্ট্যাকের ওপর চলে, এবং এটি বোঝা [[teacher-role|শিক্ষকদের]] ও গবেষকদের জন্য গুরুত্বপূর্ণ, এমনকি তারা নিজেরা ব্যবস্থা তৈরি না করলেও — কারণ কারিগরি পছন্দগুলি নির্ধারণ করে যে শ্রেণিকক্ষে এআই কী করতে পারে ও কী করতে পারে না, এটি কী ঝুঁকি বহন করে, এবং কীভাবে এর মূল্যায়ন করা যায়। কারিগরি স্তরটি এআই ব্যবস্থা, সেগুলিকে খাপ খাইয়ে ও নিয়ন্ত্রণ করে এমন কৌশল, এবং শিক্ষণবিদ্যা, মূল্যায়ন ও মূল্যনির্ধারণের সঙ্গে এর সংযোগ নিয়ে গঠিত।
+
+**শব্দটি কী অন্তর্ভুক্ত করে।** কৃত্রিম বুদ্ধিমত্তা একইসঙ্গে একটি ক্ষেত্র ও এক শ্রেণির ব্যবস্থার নাম: এমন সফটওয়্যার যা মানুষের জ্ঞানভিত্তিক কাজ — শ্রেণিবিন্যাস, পূর্বাভাস, উৎপাদন, সিদ্ধান্ত — সম্পাদন করে ডেটা থেকে পরিসংখ্যানগত নিদর্শন শিখে, প্রতিটি ক্ষেত্রের জন্য লেখা নিয়ম অনুসরণ করে নয়। শব্দগুলি একটির ভেতরে আরেকটি বসে, এবং এই বিন্যাসই একজন ব্যবহারিক ব্যক্তির প্রয়োজন। কৃত্রিম বুদ্ধিমত্তা হলো ছাতা; [[machine-learning|মেশিন লার্নিং]] হলো সেই উপসেট যা ডেটা থেকে উন্নত হয়; ডিপ লার্নিং হলো বহু-স্তরীয় নিউরাল নেটওয়ার্কের ওপর নির্মিত মেশিন লার্নিং; [[generative-ai|জেনারেটিভ এআই]] হলো সেই উপসেট যা পাঠ্য, ছবি, অডিও বা কোড উৎপন্ন করে; আর [[llm|বৃহৎ ভাষা মডেল (এলএলএম)]] হলো সেই উপসেটের পাঠ্য-উৎপাদক সদস্য। শ্রেণিকক্ষে 'এআই' সম্পর্কে কোনো দাবি প্রায় সবসময়ই এলএলএম-সমর্থিত একটি সরঞ্জাম বোঝায়, অন্যদিকে সাধারণ কৃত্রিম বুদ্ধিমত্তা (AGI) — যে ব্যবস্থা বিভিন্ন ক্ষেত্রে মানুষের পারফরম্যান্সের সমান বা তার চেয়ে বেশি হবে — এমন একটি অনুমান বর্ণনা করে যা বর্তমান শিক্ষা গবেষণা পরীক্ষা করে না।
 
 ## শিক্ষায় এআই ব্যবস্থা
 
