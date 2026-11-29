@@ -1,7 +1,7 @@
 ---
 title: Educational Measurement
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-28T21:50:00-05:00"
+updated: "2026-11-28T22:25:00-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [educational-nlp, knowledge-tracing, learning-analytics]
@@ -97,6 +97,21 @@ Automated item selection can shorten an instrument without reshaping it: ant col
 - **Validating a scale for an AI-specific construct.** [[chang-ai-cognitive-offloading-scale-2026|Chang (2026)]] walks the sequence for [[cognitive-offloading|cognitive offloading]]: 26 candidate items reduced to 20 across three functions (5 memory, 10 assistive, 5 thinking), with Study 1 on N = 665 reporting KMO = 0.965 and χ²(325) = 8904.89 before extraction. Study 2 on N = 1,123 fitted a second-order model at CFI = 0.951, TLI = 0.944, RMSEA = 0.047 and SRMR = 0.036, with CR 0.840–0.906, AVE 0.501–0.570, α = 0.944 and one-month retest 0.937 (n = 99). Full scalar invariance across gender held, with ΔCFI ≤ 0.001. The limits belong to the same account: no CVI, no HTMT and no latent-factor correlations were reported, so discriminant and content validity are asserted rather than demonstrated. The first-order three-factor model also posted SRMR = 0.158 against 0.051 for the one-factor model, and several items index attitudes toward reliance rather than behavior.
 
 The criterion problem is where most AI instruments stall, and one recent scale shows what task-based evidence looks like. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] developed a 13-item measure across six studies with 1,341 adults, confirmed three factors under a higher-order factor, held invariance across sex, and reported retest coefficients of .70 at one week and .65 at two. The criterion study is the part worth copying: a GPT-4o fact-checking task in which evidence was present, broken, irrelevant or absent, scored for veracity accuracy, with higher scores predicting better judgment when no usable evidence existed.
+
+### Instrument reference table
+
+The instruments documented above differ less in construct than in what they can support as evidence. The table maps the main entries to their format, the validation behind them, and the claim each one cannot carry.
+
+| Instrument | Construct and scope | Format | Validation behind it | What it cannot tell you |
+| --- | --- | --- | --- | --- |
+| GLAT | GenAI literacy: know and understand, use and apply, evaluate and create, ethics | 20 multiple-choice items on a 25-concept blueprint | 355 students, classical test theory and 2PL IRT, α = 0.80 | Whether the same score means the same thing in another course or population |
+| AIL-SAQ | Primary students' AI literacy | 15 self-report items, Grades 4 to 6 | Exploratory factor analysis on 335 students, confirmatory on 579, α = .934 | Demonstrated competence, since the student reports on themselves |
+| SAIL | AI literacy across three domains and four scaffolded levels | Delphi-derived framework | Expert consensus | A score: the framework structures instruction but has no validated cut points |
+| AI Literacy Heptagon | Seven dimensions at four Bloom-aligned levels | Conceptual framework | Construct mapping | Anything about a learner until someone builds items and validates them |
+| TAILS | Language teachers' AI literacy on the ED-AI dimensions | Factor-analyzed scale | Factor analysis in language teacher education | Transfer to teachers of other subjects |
+| Teachers' GenAI use questionnaire | Six dimensions of teachers' educational use | 486-teacher validation | Confirms use is multidimensional | What happens in the classroom, which self-report cannot carry |
+| CTAIU (critical thinking in AI use) | Verification, motivation to understand AI, reflection on responsible AI | 13 items | Six studies, 1,341 adults, with a chatbot fact-checking criterion task | Whether it adds anything over an AI literacy measure, which the authors did not test |
+| TAM and UTAUT instruments | Perceived usefulness, ease of use, intention to use | Survey scales | A long replication record across technologies | Observed use, since intention and behavior diverge |
 
 ## Issues and limitations: what measurement can miss or get wrong
 
