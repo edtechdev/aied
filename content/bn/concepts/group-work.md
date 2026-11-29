@@ -1,7 +1,7 @@
 ---
 title: "শিক্ষায় এআই: দলগত কাজ"
 created: "2026-09-10T05:34:38-04:00"
-updated: "2026-11-29T15:35:39-05:00"
+updated: "2026-11-29T16:21:40-05:00"
 type: concept
 foundations: [academic-integrity, agency]
 pedagogy: [collaborative-learning]
@@ -14,7 +14,7 @@ confidence: high
 connected_concepts: [pedagogical-patterns, ai-education, collaborative-learning, assessment, peer-assessment, academic-integrity, agency, authentic-assessment, ai-use-disclosure, higher-ed, teacher-education, formative-assessment, student-engagement, learning-design, problem-based-learning, sociocultural-learning]
 connected_articles: [nixon-social-cost-ai-teammate-2026, chen-zou-genai-group-assessment-agency-2026, jin-emergent-learner-agency-implicit-hai-2026, genai-counter-learner-groupthink-2025, xu-genai-collaborative-space-2026, hao-human-ai-collaborative-problem-solving-cognition, golrang-propact-pair-programming-2026, spritz-ai-disciplinary-mediation-student-teams-2026, oppenheimer-llms-collaborative-learning-partners-2026, polished-artifacts-fragile-engagement-2026, breideband-community-builder-cobi-2026, niari-ai-pedagogical-mediator-collaborative-learning, neurodivergent-computing-students, academic-league-of-ai-2026, teacher-student-agency-orchestration, dollinger-equitable-assessment-ai-2026, ethics-training-agents-group-ethics-discussion-2026, rothwell-ai-interpersonal-skills-undergraduate-teams-2026]
 translation_of: concepts/group-work
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-11-29T15:45:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -105,7 +105,8 @@ GenAI ও দলগত মূল্যায়ন সম্পর্কে স�
 - **শুধু ফলাফল নয়, প্রক্রিয়া মূল্যায়ন করুন।** [[peer-assessment|সহপাঠী মূল্যায়ন]], মধ্যবর্তী deliverables এবং প্রতিফলিত অবদান সেই মিথস্ক্রিয়া তৈরি করে যার মাধ্যমে নিয়ম ও ভাগাভাগি বোঝাপড়া আসলে গড়ে ওঠে।
 - **ব্যক্তিকে নয়, নেটওয়ার্ককে গ্রেড দিন।** GenAI-যুগের সমতা সম্পর্কে একটি ধারণাগত পুনর্মূল্যায়নে বলা হয় দলগত কাজকে কৃত্রিম সীমাবদ্ধতার অধীনে বিচ্ছিন্ন কর্মক্ষমতা হিসেবে নয়, বরং দৃষ্টিভঙ্গির একটি নথিভুক্ত সংশ্লেষণ, একটি "সমন্বিত জ্ঞান নেটওয়ার্ক" হিসেবে মূল্যায়ন করা উচিত ([[dollinger-equitable-assessment-ai-2026|Dollinger & Nieminen, 2026]])।
 - **শুধু সামঞ্জস্য মানদণ্ডের উপর নির্ভর করবেন না।** সংহতি দাবি করে এমন একটি [[rubrics|রুব্রিক]] লাইন সহযোগিতা তৈরি করে না যদি কাজের কাঠামো এখনও ভাগ-করে-শাসন-করার অনুমতি দেয়; কর্মপ্রবাহকে অবশ্যই যৌথ কাজ দাবি করতে হবে।
-- **প্রবেশ সুচিন্তিতভাবে ডিজাইন করুন।** দল একটি এআই ইন্টারফেস ভাগ করে নিচ্ছে কি না, নাকি প্রতিটি সদস্য ব্যক্তিগতভাবে প্রম্পট করছে, তা সহযোগিতার স্বচ্ছতা ও ভাগাভাগি জ্ঞানীয় মডেল বজায় রাখার খরচ বদলে দেয়। **অন্তর্ভুক্তিকে দলগত ফলাফল হিসেবে গণ্য করুন।** [[nixon-social-cost-ai-teammate-2026|সর্বাধিক সময় দখলকারী এআই সহদল]] পণ্যটি অক্ষত রাখে, অথচ শিক্ষার্থীরা কম একে অপরের ভিত্তিতে গড়ে তোলে এবং কম [[belonging|অন্তর্ভুক্তি]] জানায়, তাই উৎপাদনশীল দেখতে একটি দল দলগত কাজের যে উদ্দেশ্য ছিল তা হারাতে পারে।
+- **প্রবেশ সুচিন্তিতভাবে ডিজাইন করুন।** দল একটি এআই ইন্টারফেস ভাগ করে নিচ্ছে কি না, নাকি প্রতিটি সদস্য ব্যক্তিগতভাবে প্রম্পট করছে, তা সহযোগিতার স্বচ্ছতা ও ভাগাভাগি জ্ঞানীয় মডেল বজায় রাখার খরচ বদলে দেয়।
+- **অন্তর্ভুক্তিকে দলগত ফলাফল হিসেবে গণ্য করুন।** [[nixon-social-cost-ai-teammate-2026|সর্বাধিক সময় দখলকারী এআই সহদল]] পণ্যটি অক্ষত রাখে, অথচ শিক্ষার্থীরা কম একে অপরের ভিত্তিতে গড়ে তোলে এবং কম [[belonging|অন্তর্ভুক্তি]] জানায়, তাই উৎপাদনশীল দেখতে একটি দল দলগত কাজের যে উদ্দেশ্য ছিল তা হারাতে পারে।
 - **এআই-র ভূমিকা দৃশ্যমানভাবে স্থির করুন।** একজন নিরপেক্ষ মধ্যস্থতাকারী বিশ্বস্ত; উপদেষ্টা বা চ্যালেঞ্জার বিশ্বস্ত নয়, যদি না সেই ভূমিকা স্পষ্ট ও উদ্দেশ্যপ্রণোদিত হয়। একটি বিরোধী ব্যক্তিত্ব দলীয় একমত চিন্তার মোকাবেলা করতে পারে, কিন্তু শুধুমাত্র একটি ডিজাইন করা বৈশিষ্ট্য হিসেবে যার মানসিক-নিরাপত্তা খরচ স্বীকৃত।
 - **দক্ষতার সাথে আত্ম-নিয়ন্ত্রণের ভারসাম্য বজায় রাখুন।** সহযোগিতামূলক এআই যা কাজের দক্ষতা সর্বাধিক করে, শিক্ষার্থীদের নিয়ন্ত্রণমূলক সংযোগ দুর্বল করতে পারে; নকশায় ইচ্ছাকৃতভাবে concerted interpretation-এর জন্য জায়গা রক্ষা করা উচিত।
 - **উত্তরদাতার চেয়ে যুক্তিবাদী অংশীদারকে অগ্রাধিকার দিন।** মতবিরোধ মসৃণ করার পরিবর্তে তা উন্মোচন করতে এআইকে গঠন করুন, যাতে দলগত কাজ বোঝাপড়া গড়ে তোলা জ্ঞানীয় সংঘর্ষ বজায় রাখে।

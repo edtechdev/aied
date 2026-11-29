@@ -1,7 +1,7 @@
 ---
 title: Grup Çalışması
 created: "2026-10-14T21:40:00-04:00"
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-11-29T16:21:37-05:00"
 type: concept
 foundations: [academic-integrity, agency]
 pedagogy: [collaborative-learning]
@@ -12,7 +12,7 @@ audience: [instructors, learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/group-work
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-11-29T15:45:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -110,7 +110,8 @@ GenAI ve grup değerlendirmesi üzerine en doğrudan bulgu, [[chen-zou-genai-gro
 - **Yalnızca ürünü değil süreci değerlendirin.** [[peer-assessment|Akran değerlendirmesi]], ara teslimatlar ve yansıtıcı katkılar, normların ve paylaşılan anlayışın gerçekten inşa edildiği etkileşimleri yaratır.
 - **Ağı notlandırın, yalıtılmış performansı değil.** GenAI çağındaki eşitliğin kavramsal bir yeniden değerlendirmesi, grup çalışmasının yapay kısıtlar altında yalıtılmış performans olarak değil, perspektifler arasında belgelenmiş bir sentez, bir “bütünleşik bilgi ağı” olarak değerlendirilmesi gerektiğini savunur ([[dollinger-equitable-assessment-ai-2026|Dollinger ve Nieminen, 2026]]).
 - **Yalnızca bir tutarlılık ölçütüne güvenmeyin.** Bütünleşme talep eden bir [[rubrics|rubrics]] satırı, görev yapısı hâlâ böl ve yönet biçiminde çalışmaya izin veriyorsa işbirliği üretmez; iş akışı ortak çalışma gerektirmelidir.
-- **Erişimi kasıtlı biçimde tasarlayın.** Grubun tek bir YZ arayüzünü paylaşıp paylaşmadığı veya her üyenin özel olarak istem yazıp yazmadığı, işbirliğinin şeffaflığını ve paylaşılan bir bilişsel modeli sürdürmenin maliyetini değiştirir.- **Aidiyeti bir grup çıktısı olarak ele alın.** [[nixon-social-cost-ai-teammate-2026|En çok sözü alan YZ takım arkadaşları]] ürünü bozmadan bırakırken öğrenciler birbirinin üzerine daha az inşa eder ve daha düşük [[belonging|aidiyet]] bildirir; bu yüzden verimli görünen bir grup, grup çalışmasının ne için olduğunu kaybediyor olabilir.
+- **Erişimi kasıtlı biçimde tasarlayın.** Grubun tek bir YZ arayüzünü paylaşıp paylaşmadığı veya her üyenin özel olarak istem yazıp yazmadığı, işbirliğinin şeffaflığını ve paylaşılan bir bilişsel modeli sürdürmenin maliyetini değiştirir.
+- **Aidiyeti bir grup çıktısı olarak ele alın.** [[nixon-social-cost-ai-teammate-2026|En çok sözü alan YZ takım arkadaşları]] ürünü bozmadan bırakırken öğrenciler birbirinin üzerine daha az inşa eder ve daha düşük [[belonging|aidiyet]] bildirir; bu yüzden verimli görünen bir grup, grup çalışmasının ne için olduğunu kaybediyor olabilir.
 - **YZ’nin rolünün ne olduğuna görünür biçimde karar verin.** Tarafsız bir arabulucuya güvenilir; danışman veya meydan okuyucuya güvenilmez, bu rol açık ve kasıtlı olmadıkça. Karşıt bir persona grup düşüncesine karşı koyabilir, ancak yalnızca psikolojik güvenlik maliyetleri kabul edilmiş tasarlanmış bir özellik olarak.
 - **Verimliliği öz-düzenlemeye karşı dengeleyin.** Görev verimliliğini en üst düzeye çıkaran işbirlikçi YZ, öğrenenlerin düzenleyici katılımını zayıflatabilir; tasarım, uyumlu yorumlama için alanı kasıtlı olarak korumalıdır.
 - **Cevap verene karşılık argümantif bir ortağı tercih edin.** Anlaşmazlığı yumuşatmak yerine ortaya çıkarmak üzere YZ’yi yapılandırın, böylece grup çalışması anlayışı inşa eden bilişsel çatışmayı korur.

@@ -11,7 +11,7 @@ audience: [instructors, learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/group-work
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-11-29T15:45:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -35,7 +35,7 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
-updated: "2026-11-29T15:28:00-05:00"
+updated: "2026-11-29T16:21:37-05:00"
 connected_concepts: [pedagogical-patterns, ai-education, collaborative-learning, assessment, peer-assessment, academic-integrity, agency, authentic-assessment, ai-use-disclosure, higher-ed, teacher-education, formative-assessment, student-engagement, learning-design, problem-based-learning, sociocultural-learning]
 connected_articles: [nixon-social-cost-ai-teammate-2026, chen-zou-genai-group-assessment-agency-2026, jin-emergent-learner-agency-implicit-hai-2026, genai-counter-learner-groupthink-2025, xu-genai-collaborative-space-2026, hao-human-ai-collaborative-problem-solving-cognition, golrang-propact-pair-programming-2026, spritz-ai-disciplinary-mediation-student-teams-2026, oppenheimer-llms-collaborative-learning-partners-2026, polished-artifacts-fragile-engagement-2026, breideband-community-builder-cobi-2026, niari-ai-pedagogical-mediator-collaborative-learning, neurodivergent-computing-students, academic-league-of-ai-2026, teacher-student-agency-orchestration, dollinger-equitable-assessment-ai-2026, ethics-training-agents-group-ethics-discussion-2026, rothwell-ai-interpersonal-skills-undergraduate-teams-2026]
 ---
@@ -118,7 +118,8 @@ connected_articles: [nixon-social-cost-ai-teammate-2026, chen-zou-genai-group-as
 - **قوّموا العملية، لا المنتج فحسب.** [[peer-assessment|التقويم بالأقران]] والمخرجات الوسيطة والمساهمات التأمّلية تُنشئ التفاعلات التي تُبنى بها الأعراف والفهم المشترك فعلًا.
 - **لا تعتمدوا على معيار التماسك وحده.** لا يُنتج سطر [[rubrics|سلّم تقدير]] يطالب بالإدماج تعاونًا إذا كان هيكل المهمّة ما زال يسمح بالفرّق واغتنام الفرصة؛ فعلى سير العمل أن يتطلّب عملًا مشتركًا.
 - **قيّموا الشبكة، لا المؤدّي المعزول.** تجادل إعادةُ تقويم مفاهيمي للإنصاف في عصر الذكاء الاصطناعي التوليدي بأن يُقوَّم العمل الجماعي بوصفه توليفًا موثّقًا عبر وجهات النظر، «شبكة معرفية متكاملة»، بدلًا من أداءات معزولة تحت قيود مصطنعة ([[dollinger-equitable-assessment-ai-2026|دولينغر ونيمينن، 2026]]).
-- **صمّموا الوصول بقصد.** إن مشاركة المجموعة لواجهة ذكاء اصطناعي واحدة أو مطالبة كل عضو على انفراد يُغيّر شفافية التعاون وكلفة استدامة نموذج معرفي مشترك. - **اجعلوا الانتماء ناتجًا جماعيًا.** [[nixon-social-cost-ai-teammate-2026|زميل الذكاء الاصطناعي الذي يستحوذ على أكبر حصة من الحديث]] يُبقي المنتج سليمًا بينما يبني الطلاب على بعضهم أقل ويبلغون عن [[belonging|انتماء]] أدنى، فقد تخسر مجموعة تبدو منتجة ما كان العمل الجماعي من أجله.
+- **صمّموا الوصول بقصد.** إن مشاركة المجموعة لواجهة ذكاء اصطناعي واحدة أو مطالبة كل عضو على انفراد يُغيّر شفافية التعاون وكلفة استدامة نموذج معرفي مشترك.
+- **اجعلوا الانتماء ناتجًا جماعيًا.** [[nixon-social-cost-ai-teammate-2026|زميل الذكاء الاصطناعي الذي يستحوذ على أكبر حصة من الحديث]] يُبقي المنتج سليمًا بينما يبني الطلاب على بعضهم أقل ويبلغون عن [[belonging|انتماء]] أدنى، فقد تخسر مجموعة تبدو منتجة ما كان العمل الجماعي من أجله.
 - **قرّروا، مرئيًا، ما هو دور الذكاء الاصطناعي.** الوسيط المحايد موثوق؛ والمستشار أو المُتحدّي ليس كذلك، إلّا إذا كان الدور صريحًا ومقصودًا. فالشخصية المعارضة قد تُعارض التفكير الجمعي، لكن فقط كميزة مصمّمة مع إقرار تكاليفها على الأمان النفسي.
 - **وازنوا الكفاءة مقابل التنظيم الذاتي.** فالذكاء الاصطناعي التعاوني الذي يُعظّم كفاءة المهمّة قد يُقوّض مشاركة المتعلّمين التنظيمية؛ ويجب أن يحمي التصميم عن قصد فضاء للتفسير المتناسق.
 - **فضّلوا الشريك الجدلي على مُعطي الأجوبة.** ابنوا الذكاء الاصطناعي لإبراز الخلاف لا لتنظيمه، فيحفظ العمل الجماعي الصراع المعرفي الذي يبني الفهم.

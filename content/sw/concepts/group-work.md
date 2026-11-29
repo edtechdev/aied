@@ -1,6 +1,7 @@
 ---
 title: Kazi za Kikundi
 created: "2026-10-13T04:41:00-04:00"
+updated: "2026-11-29T16:21:37-05:00"
 type: concept
 foundations: [academic-integrity, agency]
 pedagogy: [collaborative-learning]
@@ -11,7 +12,7 @@ audience: [instructors, learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/group-work
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-11-29T15:45:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -105,7 +106,8 @@ Mstari wa pili wa utafiti unachukua AI kama mshiriki badala ya zana, na matokeo 
 - **Tathmini mchakato, si bidhaa tu.** [[peer-assessment|Tathmini ya marika]], bidhaa za kati, na michango ya kutafakari huunda mwingiliano ambao kupitia wake kanuni na ufahamu wa pamoja hujengwa kweli.
 - **Pima mtandao, si mtendaji peke yake.** Tathmini upya ya dhana ya usawa katika zama za GenAI inadai kazi za kikundi zipimwe kama muunganisho ulioandikwa wa mitazamo, "mtandao wa maarifa uliounganishwa," badala ya utendaji peke yake chini ya vikwazo vya bandia ([[dollinger-equitable-assessment-ai-2026|Dollinger & Nieminen, 2026]]).
 - **Usitegemee kigezo cha mshikamano peke yake.** Mstari wa [[rubrics|rubriki]] unaodai muunganisho hauzalishi ushirikiano ikiwa muundo wa kazi bado unaruhusu gawanya-na-teka; mtiririko wa kazi lazima udai kazi ya pamoja.
-- **Buni upatikanaji kwa makusudi.** Kama kikundi kinashiriki kiolesura kimoja cha AI au kila mwanachama anatoa ilani kwa faragha hubadilisha uwazi wa ushirikiano na gharama ya kudumisha mfano wa pamoja wa kiakili. - **Chukulia ujuzi wa kuwa mwanachama kama matokeo ya kikundi.** [[nixon-social-cost-ai-teammate-2026|Wenzake wa AI wanaochukua muda mwingi zaidi]] huacha bidhaa ikiwa kama ilivyo wakati wanafunzi wanajenga juu ya wenzao kidogo na wanaripoti [[belonging|ujuzi mdogo wa kuwa mwanachama]], kwa hivyo kikundi kinachoonekana chenye tija kinaweza kuwa kinapoteza kile kazi ya kikundi ilikusudiwa.
+- **Buni upatikanaji kwa makusudi.** Kama kikundi kinashiriki kiolesura kimoja cha AI au kila mwanachama anatoa ilani kwa faragha hubadilisha uwazi wa ushirikiano na gharama ya kudumisha mfano wa pamoja wa kiakili.
+- **Chukulia ujuzi wa kuwa mwanachama kama matokeo ya kikundi.** [[nixon-social-cost-ai-teammate-2026|Wenzake wa AI wanaochukua muda mwingi zaidi]] huacha bidhaa ikiwa kama ilivyo wakati wanafunzi wanajenga juu ya wenzao kidogo na wanaripoti [[belonging|ujuzi mdogo wa kuwa mwanachama]], kwa hivyo kikundi kinachoonekana chenye tija kinaweza kuwa kinapoteza kile kazi ya kikundi ilikusudiwa.
 - **Amua, kwa uwazi, nini jukumu la AI ni.** Mpatanishi huru anaaminika; mshauri au mtoaji changamoto haaminiwi, isipokuwa jukumu hilo ni wazi na lilikusudiwa. Tabia ya kupingana inaweza kupinga ufikiri wa kikundi, lakini tu kama kipengele kilichobuniwa na gharama zake za usalama wa kisaikolojia zikitambuliwa.
 - **Sawazisha ufanisi dhidi ya kujidhibiti.** AI ya ushirikiano inayozalisha ufanisi wa juu wa kazi inaweza kupunguza ushirikiano wa kujidhibiti kwa wanafunzi; kubuni kunapaswa kulinda kwa makusudi nafasi ya tafsiri ya pamoja.
 - **Pendelea mshiriki wa majadiliano juu ya mtoaji majibu.** Weka AI ionyeshe kutokubaliana badala ya kulisugua, ili kazi za kikundi zihifadhi migogoro ya kiakili inayojenga ufahamu.

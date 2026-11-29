@@ -1,7 +1,7 @@
 ---
 title: Trabajo en grupo
 created: "2026-09-28T21:09:40-04:00"
-updated: "2026-11-29T15:40:38-05:00"
+updated: "2026-11-29T16:21:37-05:00"
 type: concept
 foundations: [academic-integrity, agency]
 pedagogy: [collaborative-learning]
@@ -12,7 +12,7 @@ audience: [instructors, learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/group-work
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-11-29T15:45:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -110,7 +110,8 @@ Una segunda línea de investigación trata la IA como participante y no como her
 - **Evalúe el proceso, no solo el producto.** La [[peer-assessment|evaluación entre pares]], las entregas intermedias y las contribuciones reflexivas crean las interacciones mediante las cuales se construyen de verdad las normas y el entendimiento compartido.
 - **Califique la red, no a la persona actuando aislada.** Una reevaluación conceptual de la equidad en la era de la IA generativa sostiene que el trabajo en grupo debería evaluarse como una síntesis documentada entre perspectivas, una «red de conocimiento integrada», y no como un desempeño aislado bajo restricciones artificiales ([[dollinger-equitable-assessment-ai-2026|Dollinger y Nieminen, 2026]]).
 - **No se apoye solo en un criterio de coherencia.** Una línea de [[rubrics|rúbrica]] que exige integración no produce colaboración si la estructura de la tarea sigue permitiendo dividir y vencer; el flujo de trabajo tiene que exigir trabajo conjunto.
-- **Diseñe el acceso de forma deliberada.** Que el grupo comparta una interfaz de IA o que cada integrante escriba prompts en privado cambia la transparencia de la colaboración y el coste de mantener un modelo cognitivo compartido. **Trate la pertenencia como un resultado del grupo.** [[nixon-social-cost-ai-teammate-2026|Los compañeros de equipo de IA que acaparan el mayor tiempo de palabra]] dejan intacto el producto mientras el estudiantado se apoya menos entre sí y declara un menor sentido de [[belonging|pertenencia]], así que un grupo que parece productivo puede estar perdiendo aquello para lo que servía el trabajo en grupo.
+- **Diseñe el acceso de forma deliberada.** Que el grupo comparta una interfaz de IA o que cada integrante escriba prompts en privado cambia la transparencia de la colaboración y el coste de mantener un modelo cognitivo compartido.
+- **Trate la pertenencia como un resultado del grupo.** [[nixon-social-cost-ai-teammate-2026|Los compañeros de equipo de IA que acaparan el mayor tiempo de palabra]] dejan intacto el producto mientras el estudiantado se apoya menos entre sí y declara un menor sentido de [[belonging|pertenencia]], así que un grupo que parece productivo puede estar perdiendo aquello para lo que servía el trabajo en grupo.
 - **Decida, de forma visible, cuál es el papel de la IA.** Un mediador neutral inspira confianza; una consejera o una cuestionadora no, salvo que ese papel sea explícito y previsto. Una persona contraria puede contrarrestar el pensamiento de grupo, pero solo como rasgo diseñado y con sus costes de seguridad psicológica reconocidos.
 - **Equilibre la eficiencia con la autorregulación.** La IA colaborativa que maximiza la eficiencia de la tarea puede socavar la implicación reguladora de quienes aprenden; el diseño debe proteger deliberadamente espacio para la interpretación concertada.
 - **Prefiera un interlocutor argumentativo a un dador de respuestas.** Estructure la IA para que saque a la luz el desacuerdo en lugar de suavizarlo, de modo que el trabajo en grupo preserve el conflicto cognitivo que construye el entendimiento.
