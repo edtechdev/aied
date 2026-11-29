@@ -1,5 +1,5 @@
 ---
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
 title: Etkenik YZ
 created: "2026-10-14T21:45:00-04:00"
@@ -13,7 +13,7 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/agentic-ai
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-24T01:20:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -65,6 +65,11 @@ Etkenik YZ, öğrenme hedeflerine ulaşmak için çok adımlı iş akışların�
 
 Bilgi tabanının [[agentic-ai-education-scoping-review|kapsam derlemesi]] — bugüne kadarki alanın en kapsamlı sentezi, **474 çalışmayı (2020–2026)** eşleyerek — **2025'ten bu yana patlayıcı biçimde** büyümüş ama edebiyatı hâlâ [[higher-ed]], [[stem-education|STEM disiplinleri]] ve metne dayalı öğretmenlik senaryolarında yoğunlaşmış konferans bildirileriyle domine edilen bir alanı belgeler. Derleme, yayın özelliklerini, çalışma tasarımlarını, aracı rollerini, YZ modellerini ve mimarileri, etkenik yeteneğin altı boyutunu ve eğitim kuramı bütünleşmesinin kapsamını analiz ederek alanın sınırları ve boşlukları için bir yol haritası sunar. Dikkate değer olarak, incelenen çalışmaların yalnızca **%29'u** (474'ten 138'i) sistemlerini açıkça eğitim kuramına temellendirdi; bu, teknik odaklı ile pedagojik odaklı çalışma arasındaki disiplinler arası ayrımı ortaya koyuyor.
 
+İkinci bir sistematik derleme, alanın tasarım mantığını ve kanıt kalitesini denetler. [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman ve ark. (2026)]] Scopus başlıklarından ve özetlerinden 170 birincil makaleyi (2022–2026) 23 tasarım boyutunda kodladı.
+
+- **Kuram ve özerklik raporlanmıyor.** %90,0'ı herhangi bir [[learning-theories|öğrenme kuramına]] dayanmıyor ve %57,1'i aracının özerkliğini belirtmiyor. Özerkliğin belirtildiği yerlerde %25,9'u yarı özerk, %14,1'i tam özerk ve %2,9'u gözetimli aracılar kullanıyor.
+- **Roller pedagojik bir gerekçe olmadan birleştiriliyor.** %43,5'i tek bir aracıya gerekçesiz olarak birden çok rol veriyor; değerlendirme en yaygın tek rol (%22,4). Birden çok sorunu ele almak, birden çok rolü öngörüyor (OR = 3,06, %95 GA 1,48–6,03, p = 0,010).
+- **Kanıt tabanı etkililik iddialarını taşıyamıyor.** Yalnızca %11,2'si bir karşılaştırma grubu kullanıyor ve 5 makale (%2,9) derlemenin güçlü kanıt ölçütlerini karşılıyor.
 ## Alanın role dayalı bir haritası
 
 [[agentic-ai-education-scoping-review|474 çalışmalık kapsam derlemesi]] ve [[kostopoulos-agentic-ai-education-2025|Kostopoulos ve ark.'nın kavramsal taraması]] araştırma genişliğini ve yeteneği eşlediği yerlerde, [[baradziej-agentic-ai-higher-education-2026|Baradziej (2026)]] etkenik YZ'yi **oynadığı role göre** düzenler — bu sistemleri nerede konuşlandıracağınıza ve yöneteceğinize karar vermek için bir [[governance|kurumsal]] çerçeveleme. 48 yükseköğretim çalışması boyunca, kanıt ağırlığı sırasına göre altı rol ortaya çıkar: kişiselleştirilmiş öğrenme ve uyarlanabilir öğretmenlik (18/48), [[automated-assessment]] ve geri bildirim (12), öğretim yardımı ve güçlendirme (11), idari ve [[student-support-and-success|öğrenci desteği]] (8), müfredat tasarımı ve işgücü hizalaması (5) ve araştırma desteği ile akademik işlemler (4). Rol merceği, her konuşlandırmada yinelenen bir tasarım seçimini ön plana çıkarır: insanın an be an ne kadar kontrolü elinde tuttuğu (bir "Kopilot" ilişkisi) ile aracının ne kadar sahibi olduğu (bir "Otopilot" ilişkisi) — aracının öğrenmeyi iskeleyeleyip iskeleyelemediğini belirleyen özerklik ekseni.

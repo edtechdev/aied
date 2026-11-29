@@ -12,8 +12,8 @@ level: [higher ed, adult learning]
 confidence: high
 connected_resources: [pause-ai-use-self-examination]
 translation_of: concepts/cognitive-surrender
-source_updated: "2026-11-14T08:32:58-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 translation_note: "*Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*"
 contributors: [editor]
 ai_assist:
@@ -47,6 +47,8 @@ connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-s
 Predaja je dispozicija iza najčešćeg neuspjeha u učenju potpomognutom umjetnom inteligencijom: nije pretjerana upotreba alata, nego uzimanje njegove riječi zdravo za gotovo. Stranica [[cognitive-offloading|kognitivnog rasterećenja]] nosi stariji konstrukt i njegove dokaze, a [[ai-misuse-learning-harm|zloupotreba umjetne inteligencije]] nosi popis šteta. Ova stranica postoji jer zaseban skup radova sada imenuje i mjeri nešto što to dvoje ne obuhvaća posve.
 
 Tri stvari razlikuju predaju. Riječ je o *prosudbi*, a ne o trudu: učenik može provesti znatno vrijeme [[prompt-engineering|oblikujući poticaje]], preoblikujući i dotjerujući rezultate, a da pritom nijednom ne aktivira vlastiti kriterij o tome je li rezultat dobar. Često je *nevidljiva učeniku*: signalizacija koja inače prati trud - oklijevanje, nesigurnost, osjećaj da još ne znam - biva prekinuta tečnim tekstom. I *ne ispravlja se pouzdano samom praksom ili poticajima*, i tu se dokazi usmjeravaju.
+
+Nijedna od tih triju stvari nije isti neuspjeh kao [[deskilling|gubitak vještina]], koji pita koja sposobnost ostaje nakon što se pomoć ukloni.
 
 ## Rasterećenje, pretjerano oslanjanje i predaja: tri različita neuspjeha
 

@@ -1,7 +1,7 @@
 ---
 title: 교육과정 설계
 created: "2026-06-02T10:44:35-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 type: concept
 connected_faqs: [incorporating-ai-literacy]
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role]
@@ -13,7 +13,7 @@ level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
 translation_of: concepts/curriculum-design
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-28T03:30:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -26,7 +26,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [pedagogical-partnerships, business-education, learning-design, ai-literacy, scaffolding, educational-development, teacher-role, higher-ed, k-12, stem-education, cs-education, generative-ai, agentic-ai, metacognition, prompt-engineering, collaborative-learning, pedagogy, recommender-systems-and-learning-paths]
-connected_articles: [ai-assisted-se-curriculum-syllabus-analysis-2026, ai-modeling-problem-generation-platform-2026, ai-particle-physics-education-redesign-2026, ai-video-dual-gatekeeping-2026, ase-26-agentic-software-engineering-curriculum, bursic-ai-residency-education-curriculum-2026, caruana-pre-university-ai-education-slr-2026, computing-assessment-genai-workshop-report-2026, critical-media-literacy-education-2026, curriculum-as-code-instructional-design-2026, finkelstein-principled-ai-education-2025, genai-curriculum-analytics-mapping-higher-ed-2026, hingle-collaborative-ai-literacy-2025, icet-ml-education-trust-2026, ithaka-sr-ai-skills-college-graduates-2026, karaismailoglu-ai-lesson-plans-science-experts-2026, kharbach-k12-ai-literacy-frameworks-scoping-review-2026, learnai-just-in-time-ai-cocreation-university-2026, lee-ai-convergence-curriculum-korean-university-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, mcinnes-salvaging-constructive-alignment-genai-2026, mechanical-engineering-ai-curriculum-2026, niri-steam-ai-literacy-review-2026, refrain-amplify-genai-curriculum-2026, reshaping-cs-education-genai, rewriting-curriculum-genai-pedagogy-2026, rodafinos-llm-curriculum-audit-2026, rook-plumb-genai-curricula-student-insights-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, tracing-genai-literacy-interaction-patterns, workforce-readiness-smart-manufacturing-wrl-2026, ying-genai-journalism-assessment-2026, zhou-constructive-alignment-genai-business-2026]
+connected_articles: [ai-assisted-se-curriculum-syllabus-analysis-2026, ai-modeling-problem-generation-platform-2026, ai-particle-physics-education-redesign-2026, ai-video-dual-gatekeeping-2026, ase-26-agentic-software-engineering-curriculum, bursic-ai-residency-education-curriculum-2026, caruana-pre-university-ai-education-slr-2026, computing-assessment-genai-workshop-report-2026, critical-media-literacy-education-2026, curriculum-as-code-instructional-design-2026, finkelstein-principled-ai-education-2025, genai-curriculum-analytics-mapping-higher-ed-2026, hingle-collaborative-ai-literacy-2025, icet-ml-education-trust-2026, ithaka-sr-ai-skills-college-graduates-2026, karaismailoglu-ai-lesson-plans-science-experts-2026, kharbach-k12-ai-literacy-frameworks-scoping-review-2026, learnai-just-in-time-ai-cocreation-university-2026, lee-ai-convergence-curriculum-korean-university-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, mcinnes-salvaging-constructive-alignment-genai-2026, mechanical-engineering-ai-curriculum-2026, niri-steam-ai-literacy-review-2026, refrain-amplify-genai-curriculum-2026, reshaping-cs-education-genai, rewriting-curriculum-genai-pedagogy-2026, rodafinos-llm-curriculum-audit-2026, rook-plumb-genai-curricula-student-insights-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, tracing-genai-literacy-interaction-patterns, workforce-readiness-smart-manufacturing-wrl-2026, ying-genai-journalism-assessment-2026, zhou-constructive-alignment-genai-business-2026, polanco-dewitte-curriculum-tailoring-premium-2025]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -93,6 +93,8 @@ K-12 [[machine-learning|머신러닝]] 활동 설계는 표면에 머물러 있�
 모델 역량의 교육과정 수준 결과는 AI 저항형 설계가 유통기한을 갖는다는 것입니다. 컴퓨팅 교육자들은 모델이 아직 할 수 없는 것에 맞춰 과제를 조정하다가 그 조정이 무너지는 것을 목격했습니다. 한 사이버보안 교수의 문제는 7~8개월 전에는 진정한 [[problem-solving|문제 해결]]을 요구했는데 그 후에는 간단히 풀렸습니다. 한 진행자는 유통기한을 약 한 학기로 추정했습니다. 워크숍의 구조적 발견은 거의 모든 적응이 기관의 조정 없이 한 강좌 안에서 개별 교수자에 의해 이루어졌다는 것으로, 지속 가능한 교육과정적 대응이 요구하는 조정이 부재했음을 보여 줍니다([[computing-assessment-genai-workshop-report-2026|Akbar et al., 2026)]]).
 
 **생성 AI가 허용될 때의 전체 강좌 정렬.** 입문용 핵·입자 [[physics-education|물리]] 강좌의 2026년 재설계([[ai-particle-physics-education-redesign-2026|Mikhasenko et al.]])는 서로 다른 역할을 하는 세 가지 활동 유형을 통합했습니다. 개념과 기호를 위한 강의, 표준 분석 연습을 위한 튜토리얼, 그리고 비정상적으로 어렵고 다방법적인 문제로 이루어진 탐색적 "연구 형태" 과제로서의 숙제입니다. 보고된 마찰(선언되지 않은 프로그래밍 선수과목, 답을 얻는 것이 아니라 이해하기에 충분하지 않은 시간, 강의·튜토리얼·숙제·[[summative-assessment|시험]] 간의 정렬 불일치)은 생성 AI를 허용하는 것이 한 가지 과제 유형의 변경이 아니라 전체 강좌에 걸친 교육과정 정렬 작업을 요구한다는 것을 보여 줍니다. 이들이 권하는 구조는 AI 허용 탐색 과제는 가산점이 붙는 심화 과제로 유지하고, 보조 없이 치르는 서술형 시험이 성적을 결정하는 것입니다.
+
+**교육과정 통합은 포장이 아니라 처치 그 자체다.** 사전 등록된 플랑드르 [[rct|시험]]은 2,440명의 중등학생을 학급 내에서 전통적 수업, 범용 [[conversational-ai|챗봇]], 또는 동일한 기반 모델로 금융 리터러시 모듈을 위해 구축한 챗봇에 무작위 배정했다. 범용 도구는 전통적 수업과 동등했고(−0.004 SD), 맞춤형 도구는 즉각적 학습을 0.126 SD 높였다. 이는 모듈 완료율을 13.2퍼센트포인트 끌어올림으로써 달성되었으며, 범용 도구는 아무것도 움직이지 못했다([[polanco-dewitte-curriculum-tailoring-premium-2025|Polanco-Jiménez & De Witte, 2025]]). 교육과정 설계자에게 이 결과는 ‘만들 것인가 살 것인가’라는 질문을 다시 틀 짓게 한다. 성과는 기반 모델이 아니라 연습, 피드백, 범위를 가르친 순서에 맞춘 데서 나왔다. 같은 연구는 완료를 주시해야 할 교육과정 설계 성과로 만든다. 표본 대부분이 모듈을 끝내지 못했고 학습 추정치는 그 결측 점수를 어떻게 다루는지에 달려 있기 때문이다.
 
 **통합 양식을 가르는 것은 사용 빈도가 아니라 정렬의 깊이입니다.** 경영 모듈 사례 17건에서 여섯 개는 생성 AI를 교수·학습·평가 전반에 체계적으로 내장했고(구성적), 아홉 개는 일관성 없이, 두 개는 산발적으로 그렇게 했습니다. 구성적 사례들이 가장 강한 참여, 역량, 교육과정 관련성 결과를 보고했습니다([[zhou-constructive-alignment-genai-business-2026|Zhou et al. (2026)]]).
 

@@ -1,7 +1,7 @@
 ---
 title: 인지적 항복
 created: "2026-09-20T15:37:15-04:00"
-updated: "2026-11-17T19:40:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -13,7 +13,7 @@ connected_faqs: [reducing-over-reliance, verify-ai-output, does-ai-help-students
 connected_resources: [pause-ai-use-self-examination]
 confidence: high
 translation_of: concepts/cognitive-surrender
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -43,6 +43,8 @@ connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-s
 항복은 AI 지원 학습에서 가장 흔한 실패 뒤에 놓인 태도입니다. 도구를 너무 많이 쓰는 것이 아니라, 도구의 말을 그대로 믿는 것입니다. [[cognitive-offloading]] 페이지는 더 오래된 구성개념과 그 증거를 담고 있고, [[ai-misuse-learning-harm|AI 오용]] 페이지는 피해 목록을 담고 있습니다. 이 페이지가 존재하는 이유는, 이제 그 둘이 포착하지 못하는 무언가를 이름 붙이고 측정하는 뚜렷한 연구 무리가 생겼기 때문입니다.
 
 세 가지가 항복을 구별되게 만듭니다. 그것은 노력이 아니라 *판단*에 관한 것입니다. 학생은 상당한 시간을 [[prompt-engineering|프롬프트 작성]], 산출물 재형식화와 다듬기에 쓰면서도, 단 한 번도 산출물이 괜찮은지에 대한 자신만의 기준을 동원하지 않을 수 있습니다. 그것은 흔히 *학습자에게 보이지 않습니다* — 보통 노력을 동반하는 신호인 망설임, 불확실성, 아직 모른다는 느낌이 유창한 텍스트에 의해 단락됩니다. 그리고 그것은 *연습이나 인센티브만으로 믿을 만하게 고쳐지지 않으며*, 이것이 증거가 날카로워지는 지점입니다.
+
+이 세 가지 중 어느 것도 [[deskilling|탈숙련]]과 같은 실패가 아닙니다. 탈숙련은 지원이 제거된 뒤에 어떤 능력이 남는지를 묻습니다.
 
 ## 과도 의존, 과의존, 항복: 세 가지 다른 실패
 

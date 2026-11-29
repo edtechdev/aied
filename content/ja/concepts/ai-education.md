@@ -1,7 +1,7 @@
 ---
 title: 教育におけるAI
 created: "2026-09-22T14:35:13-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, teacher-role]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -13,7 +13,7 @@ connected_faqs: [top-10-findings-ai-education-instructors]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/ai-education
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -99,7 +99,7 @@ connected_articles: [rismanchian-ai-education-four-decades-aixed-2026, mishra-co
 
 AIが指導と学習をどのように支えるかは、この分野の中心です。主要な概念は次のとおりです。
 
-- **中核となる教授法:** [[pedagogy|教授法と教育戦略]](ナレッジベースの教育方法の網羅の最上位概念)と、[[pedagogical-patterns|教授のパターン]](それらの方法が行き着く検証された順序)、[[active-learning|アクティブラーニング]]、[[collaborative-learning|協調学習]]、[[group-work|グループワーク]]、[[project-based-learning|プロジェクトベース学習]]、[[problem-based-learning|問題基盤型学習]]、[[productive-failure|生産的失敗]]、[[inquiry-based-learning|探究型学習]]、[[experiential-learning|経験学習]]、[[game-based-learning|ゲームベース学習]]、[[learning-by-teaching|教えることによる学習]]、[[scaffolding|足場かけ]]、[[socratic-method|ソクラテス式問答法]]、[[critical-pedagogy|批判的教育学]]、[[pedagogical-partnerships|教育パートナーシップ]]、[[storytelling-in-education|ストーリーテリング]]、[[learning-design|学習設計]]、[[online-teaching-and-learning|オンライン教育と学習]]、[[video-education|教育における動画]]です。
+- **中核となる教授法:** [[pedagogy|教授法と教育戦略]](ナレッジベースの教育方法の網羅の最上位概念)と、[[pedagogical-patterns|教授のパターン]](それらの方法が行き着く検証された順序)、[[active-learning|アクティブラーニング]]、[[collaborative-learning|協調学習]]、[[group-work|グループワーク]]、[[project-based-learning|プロジェクトベース学習]]、[[problem-based-learning|問題基盤型学習]]、[[productive-failure|生産的失敗]]、[[inquiry-based-learning|探究型学習]]、[[experiential-learning|経験学習]]、[[game-based-learning|ゲームベース学習]]、[[learning-by-teaching|教えることによる学習]]、[[scaffolding|足場かけ]]、[[worked-examples|例題]]、[[socratic-method|ソクラテス式問答法]]、[[critical-pedagogy|批判的教育学]]、[[pedagogical-partnerships|教育パートナーシップ]]、[[storytelling-in-education|ストーリーテリング]]、[[learning-design|学習設計]]、[[online-teaching-and-learning|オンライン教育と学習]]、[[video-education|教育における動画]]です。
 - **学習理論と学習プロセス:** [[learning-theories|学習理論]]の最上位概念([[behaviorism|行動主義]]、[[cognitive-psychology|認知主義]]、[[constructivist|構成主義]]、[[sociocultural-learning|社会文化的学習]]、[[distributed-cognition|分散認知]]、[[situated-learning|状況的学習]]、[[embodied-learning|身体化された学習]]、[[community-of-inquiry|探究共同体]])は、学習者に向き合うプロセス、すなわち[[self-regulated-learning|自己調整学習]]、[[self-determination-theory|自己決定理論]]、[[motivation|動機づけ]]、[[self-efficacy|自己効力感]]、[[self-directed-learning|自己主導学習]]、[[metacognition|メタ認知]]、[[desirable-difficulties|望ましい困難]]、[[transfer-of-learning|学習の転移]]、[[prior-knowledge|事前知識]]、[[icap-framework|ICAP認知エンゲージメント]]、[[reflection]]、[[refutation-text|反駁テキスト]]、[[retrieval-spacing-interleaving|検索練習・分散・インターリービング]]、[[activity-theory-aied|活動理論]]と並びます。発達的な枠組みはこれらを横断します。[[developmental-psychology|発達心理学]]は、同じ過程が5歳、15歳、25歳でなぜ異なって見えるのかを説明します。
 - **学習者のエンゲージメントと経験:** [[student-engagement|学生エンゲージメント]]、[[help-seeking|援助要請]]、[[social-emotional-learning|社会情動的学習]]、[[well-being|ウェルビーイング]]、[[creativity|創造性]]、[[problem-solving|問題解決]]、[[mastery-learning|完全習得学習]]、[[student-ai-interaction|学生とAIの相互作用]]が、学習者が実際にAIとどう出会い、どう影響を受けるかを形づくります。そこでは[[empathy|共感]]が、しばしば主張されながらめったに測定されない情動的な成果であり、そして[[social-norms-ai-use|AI利用をめぐって定着する社会的規範]]が、それをどれだけ率直に議論できるかを決めます。コースを超えて、[[student-support-and-success|学生の支援と成功]]は制度的側面の仕事——指導、働きかけ、紹介、そして配分——を扱います。
 
@@ -179,6 +179,7 @@ AIが機能するかどうかをどうやって知るかは、それ自体が一
 
 - **信頼と批判的な利用:** [[trust|信頼]]、[[trust-calibration|信頼の較正]]、[[ai-sycophancy|AIの追従性]]、[[critical-thinking|批判的思考]]、[[cognitive-offloading|認知のオフローディング]]、[[critical-pedagogy|批判的教育学]]、[[reducing-ai-misuse|AIの不正利用の削減]]([[framing-ai-use-for-students|学生に対するAI利用の位置づけ]]も参照してください)。学習者と教員がAIを採用し依拠するかどうかは[[technology-acceptance-model|技術受容]]の研究でモデル化され、[[global-south|グローバルサウス]]の研究は導入における公平性と文化的文脈を前面に出します。実証的には、AIがどのように自分を説明するかがこの信頼を形づくります。[[xai-teachers-trust-edtech-recommendations-2026|Feldman-Maggorら(2025)]]は、[[explainable-ai|説明可能なAI]]が理解しやすさを通じてAIの推薦に対する教員の信頼を高めることを示し、領域に基づく(カリキュラムの言語による)説明が、データに基づく特徴量重要度の出力よりも信頼され、受け入れられました。
 
+- **意図・信念・帰属感：** 学生が自分が大切にしていると語ることのほうに実際に沿って行動するかどうかは、態度、社会的期待、感じられる統制を区別する[[theory-of-planned-behavior|計画的行動理論]]によってモデル化されます。困難を前にして粘り強く続けられるかどうかは[[mindset|マインドセット]]に、その分野にとどまるかどうかは[[belonging|帰属意識]]にかかっています。この3つは、行動をあらかじめ設計するためよりも、起きた行動を事後に説明するために使われることのほうが多くなっています。
 - **AIがどう想像されるか：** [[metaphors-and-analogies|メタファーと類推]]は、教育者と学生がAIに何を期待するかを形づくり、[[ai-literacy|AIリテラシー]]の教授法としても機能しえます。[[roe-perkins-furze-metaphors-critical-ai-literacy-2025|Roe, Perkins and Furze（2025）]]が示すとおりです。
 
 - **この分野の進化:** ナレッジベースは、教育におけるAIを、初期の[[intelligent-tutoring|知的個別指導システム]]や[[knowledge-tracing|知識トレーシング]]から、LLMが駆動する[[intelligent-tutoring|個別指導]]、[[pedagogical-agent|エージェント]]、[[agentic-ai|エージェント型AI]]へとたどります。これは、ツール中心の研究から社会技術的な枠組み([[design-thinking|デザイン思考]]、[[curriculum-design|カリキュラム設計]]、[[institutional-change-framework-ai|組織変革]])への急速な移行であり、手作業で作られたシステムから、学習者や[[teacher-role|非プログラマー]]が自然言語で振る舞いを指定する利用者主導のワークフロー([[vibe-coding|バイブコーディング]])への移行でもあります。[[rismanchian-ai-education-four-decades-aixed-2026|RismanchianとDoroudi]]は、AI×Edフレームワークでこの軌跡を定式化し、40年分の会議論文集の論文をたどることで、この分野が多様な混合(AIを人間の知能と学習の類推として扱う相当量の研究を含む)から、応用的でデータ駆動、研究者向けの利用へとほぼ独占的に焦点を移したことを示しました。この転回を、[[llm|LLM]]の台頭が今部分的に反転させつつあるようです(AIED 2024における「類推としてのAI」の論文4件のうち3件はLLMベースでした)。

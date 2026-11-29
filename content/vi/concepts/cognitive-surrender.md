@@ -12,8 +12,8 @@ level: [higher ed, adult learning]
 confidence: high
 connected_resources: [pause-ai-use-self-examination]
 translation_of: "concepts/cognitive-surrender"
-source_updated: "2026-11-14T08:32:58-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 translation_note: "*Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*"
 contributors: [editor]
 ai_assist:
@@ -47,6 +47,8 @@ connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-s
 Đầu hàng nhận thức là khuynh hướng nằm sau thất bại phổ biến nhất trong việc học có AI hỗ trợ: không phải dùng công cụ quá nhiều, mà là tin vào lời của nó. Trang [[cognitive-offloading|giảm tải nhận thức]] giữ khái niệm cũ hơn cùng bằng chứng của nó, và trang [[ai-misuse-learning-harm|lạm dụng AI]] giữ bản kiểm kê tổn hại. Trang này tồn tại vì một cụm công trình riêng biệt nay đã đặt tên và đo lường được điều mà hai trang kia chưa nắm bắt trọn vẹn.
 
 Ba điều phân biệt việc đầu hàng nhận thức. Nó liên quan đến *phán đoán*, không phải nỗ lực: một sinh viên có thể dành nhiều thời gian để [[prompt-engineering|nhắc]], định dạng lại và tinh chỉnh đầu ra mà không một lần huy động tiêu chuẩn của chính mình về việc đầu ra đó có tốt hay không. Nó thường *vô hình đối với người học*: những tín hiệu thường đi kèm với nỗ lực - sự do dự, sự không chắc chắn, cảm giác chưa biết - bị chặn ngắn bởi văn bản trôi chảy. Và nó *không được khắc phục một cách đáng tin cậy chỉ bằng luyện tập hay động cơ khuyến khích*, đây chính là điểm mà bằng chứng trở nên sắc bén.
+
+Không điều nào trong ba điều đó là cùng một thất bại như [[deskilling|suy giảm kỹ năng]], vốn hỏi năng lực nào còn lại khi sự trợ giúp bị lấy đi.
 
 ## Giảm tải, phụ thuộc quá mức, đầu hàng: ba thất bại khác nhau
 

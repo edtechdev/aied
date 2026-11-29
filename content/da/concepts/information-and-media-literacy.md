@@ -10,9 +10,9 @@ audience: [librarians, instructors, learners, curriculum designers]
 level: [higher ed, k 12, adult learning]
 page_kind: [synthesis]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-25T21:00:12-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed]
-connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026]
+connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026, ayres-critical-ai-literacies-media-literacy-2026, kreutz-media-repertoires-2026]
 ---
 
 *Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*
@@ -70,6 +70,10 @@ Mediekompetencens grundlæggende spørgsmål forudsatte en skaber med et formål
 **Personliggjort argumentation er den aktuelle overbeviselsestrusselmodel.** [[salvi-conversational-persuasiveness-gpt4-2025|Salvi et al. (2025)]] randomiserede 900 amerikanske voksne til ti-minutters onlinedebatter mod et menneske eller GPT-4, med eller uden seks almindelige demografiske felter. Upersonliggjort GPT-4 var statistisk ikke forskelig fra en menneskelig modstander, mens personliggjort GPT-4 hævede odds for enig efter debatten med 81,2 % og var mere overbevisende i 64,4 % af tilfældene. Deltagerne identificerede en AI-modstander i omkring tre ud af fire debatter, men skiftede alligevel yderligere, når de troede, modstanderen var AI, så kildedetektion virkede ikke som inokulation. Manipulationen var usynlig i prosaen: stilmål adskilte sig kun lidt mellem betingelserne, hvilket placerer fordelen i, hvilke argumenter der blev valgt, snarere end i, hvordan de var skrevet.
 
 Curriculumsevidensen tyder på, at skolerne ikke er fulgt med. Ekspertinterviewene beskriver [[teacher-education|læreruddannelse]] som den bindende begrænsning snarere end studerendes modstand og argumenterer for en [[critical-pedagogy|kritisk-pædagogisk]] indramning, der behandler evaluering som etisk og deltagende praksis i stedet for værktøjstræning. En bestilt rapport for public service-medier fandt, at tilbuddet til 14–19-årige hælder mod funktionelle AI-færdigheder og væk fra kritisk evaluering, på trods af at den gennemgik mere end 40 rammer og interviewede 35 eksperter ([[ai-literacies-young-adults-2025|AI-literacies-rapporten, 2025]]).
+
+Sagen om at flette de to sammen er nu blevet argumenteret direkte. [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] behandler kritiske AI-kompetencer som mediekompetencer, og dens klasserumsmetode, *skrifteauditten af grænsefladen*, beder de lærende om at analysere en chatbot-transskription, som de ville analysere en reklame, og navngive dens signaler, implicitte påstande, følelsesmæssige håndtag og sandsynlige incitamenter.
+
+[[kreutz-media-repertoires-2026|Kreutz (2026)]] udvider mediepertoire-tilgangen til læring og argumenterer for, at analyseenheden bør være relationerne mellem en lærendes mediepraksisser snarere end hvert enkelt medie; generativ AI virker samtidig som et repertoireselement, som dialogisk partner og som formidler mellem den lærende og andre kilder.
 
 ## AI som et defensivt værktøj — påstande og forbehold
 

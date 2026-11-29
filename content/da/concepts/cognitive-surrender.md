@@ -12,8 +12,8 @@ level: [higher ed, adult learning]
 connected_resources: [pause-ai-use-self-examination]
 confidence: high
 translation_of: concepts/cognitive-surrender
-source_updated: "2026-11-14T08:32:58-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 translation_note: "*Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*"
 contributors: [editor]
 ai_assist:
@@ -47,6 +47,8 @@ connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-s
 Overgivelse er den disposition, der ligger bag den mest almindelige fejl i AI-støttet studium: ikke at bruge værktøjet for meget, men at tage dets ord for gode varer. Siden om [[cognitive-offloading]] rummer det ældre konstrukt og dets evidens, og [[ai-misuse-learning-harm|misbrug af AI]] rummer skadeskataloget. Denne side findes, fordi en særskilt klynge af arbejde nu navngiver og måler noget, som de to ikke helt fanger.
 
 Tre ting kendetegner overgivelse. Det handler om *dømmekraft*, ikke om indsats: en elev kan bruge betydelig tid på [[prompt-engineering|prompting]], omformatering og forfinelse af output uden nogensinde at inddrage sin egen standard for, om output er godt. Det er ofte *usynligt for eleven*: den signalering, der normalt ledsager indsats (tøven, usikkerhed, fornemmelsen af endnu ikke at vide), kortsluttes af flydende tekst. Og det *løses ikke pålideligt af praksis eller incitamenter alene*, hvilket er der, hvor evidensen bliver skarp.
+
+Ingen af de tre er den samme fejl som [[deskilling|færdighedstab]], som spørger, hvilken evne der er tilbage, når hjælpen fjernes.
 
 ## Udlicitering, overafhængighed, overgivelse: tre forskellige fejl
 

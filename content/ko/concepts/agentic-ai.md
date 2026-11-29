@@ -2,7 +2,7 @@
 connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
 title: 에이전틱 AI
 created: "2026-08-01T04:07:54-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 connected_faqs: [ai-agents-support-students-instructors, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 type: concept
 foundations: [agency, agentic-ai, ai-literacy, cognitive-offloading]
@@ -13,7 +13,7 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/agentic-ai
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-24T01:20:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -65,6 +65,11 @@ connected_articles: [adversarial-stress-testing-role-playing-agents, agentic-ai-
 
 이 지식베이스의 [[agentic-ai-education-scoping-review|scoping review]] — 지금까지 이 분야를 가장 포괄적으로 종합한 것으로, **474개 연구(2020–2026)**를 지도화합니다 — 는 **2025년 이후 폭발적으로 성장한** 분야를 기록하지만, 그 문헌은 여전히 [[higher-ed|고등교육]], [[stem-education|STEM]] 학문, 그리고 텍스트 기반 튜터링 시나리오에 집중된 학술대회 논문이 지배합니다. 이 고찰은 출판 특성, 연구 설계, 에이전트 역할, AI 모델과 아키텍처, 에이전틱 능력의 여섯 차원, 그리고 교육 이론 통합의 정도를 분석하며, 이 분야의 전선과 공백을 위한 로드맵을 제공합니다. 주목할 점으로, 검토된 연구의 **29%**(474개 중 138개)만이 시스템을 교육 이론에 명시적으로 기반하여 세웠고, 이는 기술 지향적 작업과 교수법 지향적 작업 사이의 학문적 분열을 드러냅니다.
 
+두 번째 체계적 문헌고찰은 이 분야의 설계 논리와 증거의 질을 검토합니다. [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al. (2026)]]는 Scopus 제목과 초록에서 170편의 일차 논문(2022–2026)을 23개 설계 차원에 걸쳐 코딩했습니다.
+
+- **이론과 자율성은 보고되지 않습니다.** 90.0%는 어떤 [[learning-theories|learning theory]]에도 기대지 않으며, 57.1%는 에이전트의 자율성 수준을 명시하지 않습니다. 자율성이 명시된 경우 25.9%는 반자율 에이전트, 14.1%는 완전 자율 에이전트, 2.9%는 감독형 에이전트를 운용합니다.
+- **역할은 교육학적 논거 없이 묶여 있습니다.** 43.5%는 아무런 정당화 없이 한 에이전트에 여러 역할을 부여하며, 단일 역할로는 평가가 가장 흔합니다(22.4%). 여러 문제를 다루는 것은 여러 역할을 예측합니다(OR = 3.06, 95% CI 1.48–6.03, p = 0.010).
+- **증거 기반은 효과성 주장을 지탱하지 못합니다.** 비교 집단을 사용하는 연구는 11.2%뿐이며, 이 문헌고찰의 강한 증거 기준을 충족하는 논문은 5편(2.9%)입니다.
 ## 역할에 기반한 이 분야의 지도
 
 [[agentic-ai-education-scoping-review|the 474-study scoping review]]와 [[kostopoulos-agentic-ai-education-2025|Kostopoulos et al.'s conceptual survey]]가 연구의 폭과 능력을 지도화하는 데서, [[baradziej-agentic-ai-higher-education-2026|Baradziej (2026)]]는 에이전틱 AI를 **그가 맡는 역할**로 조직합니다 — 이 시스템들을 어디에 배치하고 거버넌스할지를 결정하기 위한 [[governance|institutional]] 틀 짓기입니다. 고등 교육 연구 48개를 가로질러, 증거의 무게 순서로 여섯 역할이 나타납니다. 개인화된 학습과 적응형 튜터링(18/48), [[automated-assessment|자동 평가]]과 피드백(12), 교수 조력과 증강(11), 행정과 [[student-support-and-success|학생 지원]](8), 교육 과정 설계와 인력 정합(5), 그리고 연구 지원과 학술 운영(4)입니다. 역할 렌즈는 모든 배치에 되돌아오는 한 가지 설계 선택을 전면에 내세웁니다. 인간이 순간순간 얼마나 많은 통제를 유지하는가("Copilot" 관계) 대 에이전트가 얼마나 많은 것을 소유하는가("Autopilot" 관계) — 이것이 에이전트가 학습을 조력하는지 대체하는지를 결정하는 자율성 축입니다.

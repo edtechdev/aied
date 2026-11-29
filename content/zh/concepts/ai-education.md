@@ -1,7 +1,7 @@
 ---
 title: AI 教育
 created: "2026-09-22T14:35:06-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, teacher-role]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -13,7 +13,7 @@ connected_faqs: [top-10-findings-ai-education-instructors]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/ai-education
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -99,7 +99,7 @@ connected_articles: [rismanchian-ai-education-four-decades-aixed-2026, mishra-co
 
 AI 如何支持教与学，是这一领域的核心。关键概念包括：
 
-- **核心教学法：** [[pedagogy|教学法与教学策略]] —— 教学方法的总括页面 —— 以及 [[pedagogical-patterns|教学样式]]（那些方法所收敛成的、经过检验的序列）、[[active-learning|主动学习]]、[[collaborative-learning|协作学习]]、[[group-work|小组作业]]、[[project-based-learning|项目式学习]]、[[problem-based-learning|问题式学习]]、[[productive-failure|生产性失败]]、[[inquiry-based-learning|探究式学习]]、[[experiential-learning|体验式学习]]、[[game-based-learning|游戏式学习]]、[[learning-by-teaching|以教促学]]、[[scaffolding|支架]]、[[socratic-method|苏格拉底法]]、[[critical-pedagogy|批判教育学]]、[[pedagogical-partnerships|教学伙伴关系]]、[[storytelling-in-education|讲故事]]、[[learning-design|学习设计]]、[[online-teaching-and-learning|在线教与学]] 以及 [[video-education|教育中的视频]]。
+- **核心教学法：** [[pedagogy|教学法与教学策略]] —— 教学方法的总括页面 —— 以及 [[pedagogical-patterns|教学样式]]（那些方法所收敛成的、经过检验的序列）、[[active-learning|主动学习]]、[[collaborative-learning|协作学习]]、[[group-work|小组作业]]、[[project-based-learning|项目式学习]]、[[problem-based-learning|问题式学习]]、[[productive-failure|生产性失败]]、[[inquiry-based-learning|探究式学习]]、[[experiential-learning|体验式学习]]、[[game-based-learning|游戏式学习]]、[[learning-by-teaching|以教促学]]、[[scaffolding|支架]]、[[worked-examples|示例]]、[[socratic-method|苏格拉底法]]、[[critical-pedagogy|批判教育学]]、[[pedagogical-partnerships|教学伙伴关系]]、[[storytelling-in-education|讲故事]]、[[learning-design|学习设计]]、[[online-teaching-and-learning|在线教与学]] 以及 [[video-education|教育中的视频]]。
 - **学习理论与过程：** [[learning-theories|学习理论]] 总括页面（[[behaviorism|行为主义]]、[[cognitive-psychology|认知主义]]、[[constructivist|建构主义]]、[[sociocultural-learning|社会文化]]、[[distributed-cognition|分布式认知]]、[[situated-learning|情境学习]]、[[embodied-learning|具身学习]]、[[community-of-inquiry|探究共同体]]）与面向学习者的过程并列，如 [[self-regulated-learning|自我调节学习]]、[[self-determination-theory|自我决定理论]]、[[motivation|动机]]、[[self-efficacy|自我效能感]]、[[self-directed-learning|自主学习]]、[[metacognition|元认知]]、[[desirable-difficulties|合意困难]]、[[transfer-of-learning|学习迁移]]、[[prior-knowledge|先备知识]]、[[icap-framework|ICAP 认知参与]]、[[reflection|反思]]、[[refutation-text|驳斥式文本]]、[[retrieval-spacing-interleaving|提取、间隔与交错]] 与 [[activity-theory-aied|活动理论]]。发展性框架横贯其中：[[developmental-psychology|发展心理学]] 解释了为何同样的过程在五岁、十五岁与二十五岁看起来不同。
 - **学习者投入与体验：** [[student-engagement|学生投入]]、[[help-seeking|求助]]、[[social-emotional-learning|社会情感学习]]、[[well-being|幸福感]]、[[creativity|创造性]]、[[problem-solving|问题解决]]、[[mastery-learning|掌握学习]] 与 [[student-ai-interaction|学生—AI 互动]] 塑造了学习者实际如何遇见 AI 并受其影响，其中 [[empathy|共情]] 是被频繁主张、却很少被测量的情感结果，而 [[social-norms-ai-use|围绕 AI 使用沉淀下来的社会规范]] 决定了这一切能在多大程度上被公开讨论。在课程之外，[[student-support-and-success|学生支持与成功]] 涵盖机构一侧的工作 —— 学业指导、外展、转介与稀缺支持资源的分配 —— 在这些工作上，AI 可靠地推动任务完成，却不推动坚持或毕业。
 
@@ -179,6 +179,7 @@ AI 既改变了我们评价学习者的方式，也改变了我们评价 AI 系�
 若干主题横跨整个领域：
 
 - **信任与批判性使用：**[[trust|信任]]、[[trust-calibration|信任校准]]、[[ai-sycophancy|人工智能谄媚]]、[[critical-thinking|批判性思维]]、[[cognitive-offloading|认知卸载]]、[[critical-pedagogy|批判性教学法]]与[[reducing-ai-misuse|减少人工智能误用]]（另见[[framing-ai-use-for-students|如何向学生界定人工智能的使用]]）。学习者和教师如何决定采纳并依赖人工智能，由[[technology-acceptance-model|技术接受]]研究来建模，而[[global-south|全球南方]]研究则凸显采纳过程中的公平与文化情境。就实证而言，人工智能如何解释自身会塑造这种信任：[[xai-teachers-trust-edtech-recommendations-2026|Feldman-Maggor 等（2025）]]表明，[[explainable-ai|可解释人工智能]]通过可理解性建立起教师对人工智能建议的信任，其中以学科驱动（课程语言）给出的解释，比数据驱动的特征重要性输出更受信任和接受。
+- **意图、信念与归属：** 学生是否会按照他们所称看重的价值行动，由[[theory-of-planned-behavior|计划行为理论]]建模，该理论区分态度、社会期待与感知控制；他们能否在困难中坚持，取决于[[mindset|思维]]，而他们是否留在本学科，取决于[[belonging|归属感]]。这三者更多被用来在事后解释行为，而不是用来为行为做设计。
 - **AI 如何被想象：** [[metaphors-and-analogies|隐喻与类比]]塑造教育者与学生对 AI 的期待，也可以作为一种[[ai-literacy|AI 素养]]的教学方法，正如 [[roe-perkins-furze-metaphors-critical-ai-literacy-2025|Roe、Perkins 与 Furze（2025）]]所展示的。
 - **这一领域的演变：**本知识库追溯了教育中的人工智能从早期[[intelligent-tutoring|智能导学系统]]与[[knowledge-tracing|知识追踪]]，走向大语言模型驱动的[[intelligent-tutoring|导学]]、[[pedagogical-agent|智能体]]与[[agentic-ai|智能体式 AI]]的历程，也就是从以工具为中心的研究快速转向社会技术框架（[[design-thinking|设计思维]]、[[curriculum-design|课程设计]]、[[institutional-change-framework-ai|机构变革]]），并从人工编写系统转向由用户驱动的工作流：学习者或[[teacher-role|非程序员]]用自然语言指定行为（[[vibe-coding|氛围编程]]）。[[rismanchian-ai-education-four-decades-aixed-2026|Rismanchian 与 Doroudi]]用他们的 AI×Ed 框架把这一轨迹形式化，跨四十年会议论文集的论文追溯显示，这一领域从多样混合的格局，包括大量把人工智能当作人类智能与学习之类比的研究，转向几乎只关注应用性、数据驱动、面向研究者的用途；而[[llm|大语言模型]]的兴起如今似乎正在部分逆转这一转向（AIED 2024 上四篇“人工智能作为类比”的论文中，有三篇基于大语言模型）。
 - **情绪、焦虑与职业前景：**人工智能引发并塑造情绪反应，[[anxiety-and-stress|人工智能焦虑与压力]]涵盖监考监控、诚信担忧与职业被取代等，而[[career-development-and-readiness|职业发展与就业准备]]则涉及教育如何让学习者为一劳动力市场被人工智能扰动的未来做好准备（另见[[well-being|福祉]]）。

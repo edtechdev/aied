@@ -12,8 +12,8 @@ level: [higher ed, k 12]
 confidence: high
 connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
 translation_of: concepts/agentic-ai
-source_updated: "2026-11-22T12:10:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-24T01:20:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -64,6 +64,12 @@ Työstetty erotteluesimerkki tekee rajasta konkreettisen. Staattinen FAQ-chatbot
 ## Alaa: nopea laajeneminen ja nykymuoto
 
 Tietopohjan [[agentic-ai-education-scoping-review|kartoittava katsaus]] - alan kattavin synteesi tähän mennessä, joka kartoittaa **474 tutkimusta (2020-2026)** - dokumentoi alan, joka on **kasvanut räjähdysmäisesti vuodesta 2025**, mutta jonka kirjallisuutta hallitsevat yhä konferenssijulkaisut, jotka keskittyvät [[higher-ed|korkeakoulutukseen]], [[stem-education|STEM-aloihin]] ja tekstipohjaisiin opastusskenaarioihin. Katsaus analysoi julkaisuominaisuuksia, tutkimusasetelmia, agenttien rooleja, tekoälymalleja ja arkkitehtuureja, agenttisen kyvykkyyden kuutta ulottuvuutta sekä kasvatustieteellisen teorian integraation laajuutta ja tarjoaa tiekartan alan rintamalinjoihin ja aukkoihin. Merkittävää on, että vain **29 % katsatuista tutkimuksista** (138 tutkimusta 474:stä) perusti järjestelmänsä nimenomaisesti kasvatustieteelliseen teoriaan, mikä paljastaa kurinalaisen kuilun teknisesti suuntautuneen ja pedagogisesti suuntautuneen työn välillä.
+
+Toinen systemaattinen katsaus tarkastelee alan suunnittelulogiikkaa ja näytön laatua. [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al. (2026)]] koodasivat 170 primaaritutkimusta Scopuksen otsikoiden ja tiivistelmien perusteella (2022–2026) 23 suunnitteludimension yli.
+
+- **Teoria ja autonomia jäävät raportoimatta.** 90,0 % ei nojaa mihinkään [[learning-theories|oppimisteoriaan]], ja 57,1 % jättää agentin autonomian määrittelemättä. Kun autonomia ilmoitetaan, 25,9 % käyttää puoliautonomisia agentteja, 14,1 % täysin autonomisia ja 2,9 % valvottuja.
+- **Rooleja niputetaan ilman pedagogista perustelua.** 43,5 % antaa yhdelle agentille useita rooleja ilman perustelua, kun taas arviointi on yleisin yksittäinen rooli (22,4 %). Useiden ongelmien käsittely ennustaa useita rooleja (OR = 3,06, 95% CI 1,48-6,03, p = 0,010).
+- **Näyttöperusta ei kanna tehokkuusväitteitä.** Vain 11,2 % käyttää vertailuryhmää, ja 5 tutkimusta (2,9 %) täyttää katsauksen vahvan näytön kriteerit.
 
 ## Alan roolipohjainen kartta
 

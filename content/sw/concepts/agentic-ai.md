@@ -2,7 +2,7 @@
 connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
 title: Akili Bandia Inayojitegemea
 created: "2026-10-13T05:34:00-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 type: concept
 foundations: [agency, agentic-ai, ai-literacy, cognitive-offloading]
 pedagogy: [scaffolding]
@@ -13,7 +13,7 @@ level: [higher ed, k 12]
 confidence: high
 connected_faqs: [ai-agents-support-students-instructors, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 translation_of: concepts/agentic-ai
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-24T01:20:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -66,6 +66,11 @@ Kigezo cha kutofautisha kinachotumika hufanya mstari kuwa dhahiri. Chatbot ya FA
 
 [[agentic-ai-education-scoping-review|Mapitio ya wigo]] katika hifadhi hii ya maarifa — muhtasari kamili zaidi wa uwanja hadi sasa, unaoramanisha **masudio 474 (2020–2026)** — unarekodi uwanja ambao umeota **kwa kasi kupindukia tangu 2025**, lakini fasihi yake bado inatawaliwa na makala za mkutano zilizokusanywa katika [[higher-ed|elimu ya juu]], [[stem-education|taaluma za STEM]], na hali za kufundisha kwa maandishi. Mapitio yanachanganua sifa za machapisho, miundo ya masudio, majukumu ya mawakala, mifano na miundo ya AI, vipimo sita vya uwezo unaojitegemea, na kiwango cha kuunganisha nadharia ya kielimu, huku yakitoa ramani ya mipaka ya uwanja na mapengo yake. Kwa kushangaza, masudio **29% tu yaliyopitiwa** (138 kati ya 474) yalijenga mifumo yao waziwazi juu ya nadharia ya kielumu, na kufichua mgawanyo wa taaluma kati ya kazi zinazoelekezwa kiufundi na zile zinazoelekezwa kielimu.
 
+Mapitio ya pili ya kimfumo hukagua mantiki ya kubuni ya uwanja na ubora wa ushahidi. [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al. (2026)]] walikodi karatasi 170 za msingi kutoka kwa majina na muhtasari wa Scopus (2022–2026) katika vipimo 23 vya kubuni.
+
+- **Nadharia na uhuru haziripotiwi.** 90.0% hazitumii [[learning-theories|nadharia ya kujifunza]] yoyote, na 57.1% zinaacha uhuru wa wakala bila kubainishwa. Pale uhuru unapotajwa, 25.9% huendesha mawakala wenye uhuru wa nusu, 14.1% wenye uhuru kamili na 2.9% wanaosimamiwa.
+- **Majukumu hufungwa pamoja bila hoja ya kifundisho.** 43.5% humpa wakala mmoja majukumu kadhaa bila uhalali, wakati tathmini ni jukumu moja linalojitokeza zaidi (22.4%). Kushughulikia matatizo mengi hutabiri majukumu mengi (OR = 3.06, 95% CI 1.48–6.03, p = 0.010).
+- **Msingi wa ushahidi hauwezi kubeba madai ya ufanisi.** Ni 11.2% tu wanaotumia kikundi cha ulinganisho, na karatasi 5 (2.9%) zinakidhi vigezo vya ushahidi imara vya mapitio.
 ## Ramani ya uwanja kulingana na jukumu
 
 Ambapo [[agentic-ai-education-scoping-review|mapitio ya wigo ya masudio 474]] na [[kostopoulos-agentic-ai-education-2025|uchunguzi wa dhana wa Kostopoulos et al.]] waramanisha upana wa utafiti na uwezo, [[baradziej-agentic-ai-higher-education-2026|Baradziej (2026)]] anaipanga AI inayojitegemea kulingana na **jukumu linalocheza** — muundo wa [[governance|taasisi]] wa kuamua ni wapi na jinsi ya kusimamia mifumo hii. Katika masudio 48 ya elimu ya juu, majukumu sita yanajitokeza kwa mpangilio wa uzito wa ushahidi: kujifunza kulingana na mtu na kufundisha kulingana na mabadiliko (18/48), [[automated-assessment|tathmini ya kiotomatiki]] na maoni (12), msaada wa kufundisha na kuongeza uwezo (11), msaada wa utawala na wa [[student-support-and-success|wanafunzi]] (8), kubuni mtaala na kulinganisha na mahitaji ya wafanyakazi (5), na msaada wa utafiti na shughuli za kitaaluma (4). Lenzi ya jukumu inaweka mbele chaguo la kubuni linalojirudia katika kila utekelezaji: ni kiasi gani cha udhibiti wa wakati hadi wakati binadamu anahifadhi (uhusiano wa "Copilot") dhidi ya kiasi gani wakala anamiliki (uhusiano wa "Autopilot") — mwelekeo wa uhuru ambao huamua ikiwa wakala anaweka ngazi za msaada kwa kujifunza au anachukua nafasi yake.

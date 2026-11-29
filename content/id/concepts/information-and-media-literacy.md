@@ -10,9 +10,9 @@ audience: [librarians, instructors, learners, curriculum designers]
 level: [higher ed, k 12, adult learning]
 page_kind: [synthesis]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-11-24T10:45:00-05:00"
+source_updated: "2026-11-25T21:00:12-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-11-08"
     agent: hermes-agent
 connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed]
-connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026, ayres-critical-ai-literacies-media-literacy-2026]
+connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026, ayres-critical-ai-literacies-media-literacy-2026, kreutz-media-repertoires-2026]
 ---
 
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*
@@ -72,6 +72,8 @@ Pertanyaan pendiri literasi media mengasumsikan pembuat dengan tujuan. Deepfake,
 Bukti kurikulum menunjukkan sekolah belum mengejar. Wawancara pakar menggambarkan [[teacher-education|pelatihan guru]] sebagai kendala pengikat alih-alih resistensi siswa, dan berargumen untuk pembingkaian [[critical-pedagogy]] yang memperlakukan evaluasi sebagai praktik etis dan partisipatif alih-alih pelatihan alat. Laporan yang ditugaskan untuk media layanan publik menemukan penyediaan bagi usia 14–19 tahun condong ke keterampilan AI fungsional dan menjauh dari evaluasi kritis, meskipun meninjau lebih dari 40 kerangka dan mewawancarai 35 pakar ([[ai-literacies-young-adults-2025|the AI literacies report, 2025]]).
 
 Kasus anyaman kini telah diperdebatkan secara langsung. [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] memperlakukan literasi AI kritis sebagai literasi media, dan metode kelasnya, *audit antarmuka pengakuan*, meminta siswa menganalisis transkrip chatbot seperti mereka menganalisis iklan, menamai isyaratnya, klaim tersirat, tuas emosional, dan insentif yang mungkin.
+
+[[kreutz-media-repertoires-2026|Kreutz (2026)]] memperluas pendekatan repertoar media ke pembelajaran dan berargumen bahwa unit analisis seharusnya adalah relasi di antara praktik media seorang pembelajar, bukan setiap medium; AI generatif bertindak sekaligus sebagai elemen repertoar, mitra dialogis, dan perantara antara pembelajar dan sumber lain.
 
 ## AI sebagai alat defensif — klaim dan catatan
 

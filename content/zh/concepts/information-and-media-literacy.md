@@ -10,9 +10,9 @@ audience: [librarians, instructors, learners, curriculum designers]
 level: [higher ed, k 12, adult learning]
 page_kind: [synthesis]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-25T21:00:12-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -29,7 +29,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed]
-connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026]
+connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026, ayres-critical-ai-literacies-media-literacy-2026, kreutz-media-repertoires-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -74,6 +74,10 @@ connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif
 **个性化论证是当前的劝说威胁模型。** [[salvi-conversational-persuasiveness-gpt4-2025|Salvi 等（2025）]] 把 900 名美国成年人随机分配到与人类或 GPT-4 进行的十分钟在线辩论中，无论是否提供六项普通人口统计字段。未个性化的 GPT-4 与人类对手在统计上无法区分，而个性化的 GPT-4 把辩论后达成一致的几率提高了 81.2%，并在 64.4% 的场次中更具说服力。参与者在约四场辩论中的三场识别出了 AI 对手，却在相信对手是 AI 时进一步转向，因此来源识别并没有起到免疫作用。这种操纵在行文中不可见：各条件之间的风格测量差异很小，可见优势来自选择了哪些论证，而不是如何写出它们。
 
 课程证据表明学校尚未跟上。专家访谈把[[teacher-education|教师培训]]描述为约束性的瓶颈，而不是学生的抵触，并主张采用一种 [[critical-pedagogy]] 框架，把评估当作伦理性的、参与式的实践，而不是工具培训。一份为公共服务媒体委托的报告发现，面向 14–19 岁青少年的供给偏向功能性 AI 技能，偏离批判性评估，尽管该报告综述了 40 多个框架并访谈了 35 位专家（[[ai-literacies-young-adults-2025|这份 AI 素养报告，2025]]）。
+
+这种编织的论证现已被直接提出。[[ayres-critical-ai-literacies-media-literacy-2026|Ayres（2026）]]把批判性 AI 素养视为媒介素养，其课堂方法——*告解式界面审查*——要求学生像分析广告一样分析聊天机器人的对话记录，指出其中的线索、隐含主张、情绪杠杆以及可能的激励。
+
+[[kreutz-media-repertoires-2026|Kreutz（2026）]]把媒介剧目（media repertoire）方法扩展到学习，主张分析单位应是一个学习者各种媒介实践之间的关系，而不是每一种媒介；生成式 AI 同时充当剧目中的元素、对话伙伴，以及学习者与其他来源之间的中介。
 
 ## AI 作为防御性工具——主张与告诫
 

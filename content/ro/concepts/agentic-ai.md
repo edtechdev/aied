@@ -12,8 +12,8 @@ level: [higher ed, k 12]
 confidence: high
 connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
 translation_of: concepts/agentic-ai
-source_updated: "2026-11-22T12:10:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-24T01:20:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 translation_note: "*Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*"
 contributors: [editor]
 ai_assist:
@@ -65,6 +65,11 @@ Un discriminator lucrat face linia concretă. Un chatbot static de întrebări f
 
 [[agentic-ai-education-scoping-review|Revizuirea de amploare]] din baza de cunoștințe - cea mai cuprinzătoare sinteză a domeniului de până acum, cartografiind **474 de studii (2020-2026)** - documentează un domeniu care a crescut **exploziv din 2025**, dar a cărui literatură este încă dominată de lucrări de conferință concentrate în [[higher-ed|învățământul superior]], în [[stem-education|discipline STEM]] și în scenarii de tutoriat bazate pe text. Revizuirea analizează caracteristicile publicațiilor, designurile studiilor, rolurile agenților, modelele și arhitecturile de IA, șase dimensiuni ale capabilității agentice și măsura integrării teoriei educaționale, oferind o foaie de parcurs a frontierelor și lacunelor domeniului. Notabil, doar **29% dintre studiile revizuite** (138 din 474) își fundamentau explicit sistemele în teoria educațională, expunând o diviziune disciplinară între munca orientată tehnic și cea orientată pedagogic.
 
+O a doua revizuire sistematică auditează logica de proiectare a domeniului și calitatea dovezilor. [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al. (2026)]] au codat 170 de articole primare din titluri și rezumate Scopus (2022–2026) pe 23 de dimensiuni de proiectare.
+
+- **Teoria și autonomia nu sunt raportate.** 90,0% nu se bazează pe nicio [[learning-theories|teorie a învățării]], iar 57,1% lasă autonomia agentului nespecificată. Acolo unde autonomia este precizată, 25,9% folosesc agenți semi-autonomi, 14,1% complet autonomi și 2,9% supravegheați.
+- **Rolurile sunt grupate fără un argument pedagogic.** 43,5% atribuie unui agent mai multe roluri fără justificare, în timp ce evaluarea este cel mai frecvent rol unic (22,4%). Abordarea mai multor probleme prezice mai multe roluri (OR = 3,06, IC 95% 1,48–6,03, p = 0,010).
+- **Baza de dovezi nu poate susține afirmații despre eficacitate.** Doar 11,2% folosesc un grup de comparație, iar 5 articole (2,9%) îndeplinesc criteriile de dovezi solide ale revizuirii.
 ## O hartă a domeniului după roluri
 
 Acolo unde [[agentic-ai-education-scoping-review|revizuirea de amploare a 474 de studii]] și [[kostopoulos-agentic-ai-education-2025|studiul conceptual al lui Kostopoulos et al.]] cartografiază amploarea cercetării și capabilitățile, [[baradziej-agentic-ai-higher-education-2026|Baradziej (2026)]] organizează IA agentică după **rolul pe care îl joacă** - o încadrare [[governance|instituțională]] pentru a decide unde să desfășori și să guvernezi aceste sisteme. În 48 de studii din învățământul superior apar șase roluri, în ordinea greutății probatorii: învățare personalizată și tutoriat adaptiv (18/48), [[automated-assessment|evaluare automată]] și feedback (12), asistență și augmentare a predării (11), suport administrativ și [[student-support-and-success|suport pentru studenți]] (8), design curricular și aliniere la piața muncii (5) și suport de cercetare și operațiuni academice (4). Lentila rolurilor scoate în față o alegere de proiectare care reapare în fiecare desfășurare: cât control de moment păstrează omul (o relație de „Copilot”) versus cât deține agentul (o relație de „Autopilot”) - axa autonomiei care determină dacă un agent sprijină sau suplinește învățarea.

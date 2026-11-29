@@ -1,7 +1,7 @@
 ---
 title: Rendición cognitiva
 created: "2026-09-28T21:09:18-04:00"
-updated: "2026-11-17T19:40:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -13,7 +13,7 @@ connected_faqs: [reducing-over-reliance, verify-ai-output, does-ai-help-students
 connected_resources: [pause-ai-use-self-examination]
 confidence: high
 translation_of: concepts/cognitive-surrender
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -47,6 +47,8 @@ connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-s
 La rendición es la disposición que hay detrás del fallo más común en el estudio asistido por IA: no usar la herramienta demasiado, sino dar por buena su palabra. La página sobre [[cognitive-offloading|descarga cognitiva]] contiene el constructo anterior y su evidencia, y la de [[ai-misuse-learning-harm|mal uso de la IA]] contiene el inventario de daños. Un grupo de trabajos distinto ahora nombra y mide algo que esas dos no acaban de capturar.
 
 Tres cosas distinguen la rendición. Tiene que ver con el *juicio* y no con el esfuerzo: un estudiante puede pasar bastante tiempo [[prompt-engineering|escribiendo prompts]], reformateando y refinando la salida sin recurrir ni una sola vez a su propio criterio sobre si la salida vale algo. A menudo es *invisible para quien aprende*: las señales que normalmente acompañan al esfuerzo —la duda, la incertidumbre, la sensación de no saber todavía— quedan cortocircuitadas por un texto fluido. Y *no se corrige de forma fiable solo con práctica o incentivos*, que es donde la evidencia se vuelve incisiva.
+
+Ninguno de los tres es el mismo fallo que la [[deskilling|pérdida de habilidades]], que pregunta qué capacidad queda cuando se retira la ayuda.
 
 ## Descarga, dependencia excesiva, rendición: tres fallos distintos
 

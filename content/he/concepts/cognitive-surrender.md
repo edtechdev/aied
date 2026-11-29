@@ -1,7 +1,7 @@
 ---
 title: כניעה קוגניטיבית
 created: "2026-10-12T19:50:00-04:00"
-updated: "2026-11-23T14:45:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -13,7 +13,7 @@ connected_faqs: [reducing-over-reliance, verify-ai-output, does-ai-help-students
 connected_resources: [pause-ai-use-self-examination]
 confidence: high
 translation_of: concepts/cognitive-surrender
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -51,6 +51,8 @@ connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-s
 כניעה היא הנטייה שמאחורי הכישלון הנפוץ ביותר בלמידה בתמיכת AI: לא שימוש בכלי יותר מדי, אלא לקיחת דברו כמובן מאליו. עמוד [[cognitive-offloading]] מחזיק את הבנייה הישנה יותר ואת הראיות שלה, ו[[ai-misuse-learning-harm|שימוש-לרעה-ב-AI]] מחזיק את מלאי הנזק. העמוד הזה קיים מפני שאשכול נפרד של עבודה נושא ומודד עכשיו משהו שהשניים האלה אינם מתעדים במלואו.
 
 שלושה דברים מבדילים כניעה. היא עוסקת ב*שיפוט*, לא במאמץ: תלמיד יכול לבזבז זמן רב ב[[prompt-engineering|הנחיה]], עיצוב מחדש ושיפור הפלט בלי לגייס פעם אחת את התקן שלו עצמו לשאלה אם הפלט טוב בכלל. היא לרוב *בלתי-נראית ללומד*: האיתור שבדרך כלל מלווה מאמץ — היסוס, אי-ודאות, תחושת עוד-לא-ידוע — נקטם על ידי טקסט שוטף. והיא *לא נמתנת באופן מהימן על ידי תרגול או תמריצים לבד*, וזה היכן שהראיות הופכות חדות.
+
+אף אחד מהשלושה אינו אותו כישלון כמו [[deskilling|אובדן מיומנות]], ששואל איזו יכולת נותרת לאחר שהסיוע מוסר.
 
 ## פריקת עומס, הסתמכות-יתר, כניעה: שלושה כישלונות שונים
 

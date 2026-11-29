@@ -10,9 +10,9 @@ audience: [librarians, instructors, learners, curriculum designers]
 level: [higher ed, k 12, adult learning]
 page_kind: [synthesis]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-25T21:00:12-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed]
-connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026]
+connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026, ayres-critical-ai-literacies-media-literacy-2026, kreutz-media-repertoires-2026]
 ---
 
 *Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom.*
@@ -70,6 +70,10 @@ Zakladajúce otázky mediálnej gramotnosti predpokladali tvorcu s úmyslom. Dee
 **Personalizovaný argument je súčasný model hrozby presviedčania.** [[salvi-conversational-persuasiveness-gpt4-2025|Salvi a spol. (2025)]] randomizovali 900 amerických dospelých do deseminútových online debat proti človeku alebo GPT-4, s šiestimi bežnými demografickými poľami alebo bez nich. Nepersonalizované GPT-4 bolo štatisticky nerozoznateľné od ľudského súpera, zatiaľ čo personalizované GPT-4 zvýšilo šancu na súhlas po debâte o 81,2 % a bolo presvedčivejšie v 64,4 % prípadov. Účastníci rozpoznali AI súpera zhruba v troch zo štyroch debát, a predsa sa posunuli ďalej vtedy, keď verili, že súper je AI, takže detekcia zdroja nefungovala ako inokulácia. Manipulácia bola v proze neviditeľná: štýlové ukazovatele sa medzi podmienkami málo líšili, čo umiestňuje výhodu skôr do toho, ktoré argumenty boli vybrané, ako do toho, ako boli napísané.
 
 Dôkazy z kurikula naznačujú, že školy to ešte nedobehli. Expertné rozhovory opisujú [[teacher-education|prípravu učiteľov]] ako zväzujúce obmedzenie, a nie odpor študentov, a argumentujú za rámovanie [[critical-pedagogy|kritickej pedagogiky]], ktoré pokladá hodnotenie za etickú a participatívnu prax namiesto tréningu nástrojov. Správa zadaná pre verejnoprávne médiá zistila, že ponuka pre mladých vo veku 14–19 rokov sa prikláňa k funkčným zručnostiam AI a odkláňa sa od kritického hodnotenia, a to aj napriek preskúmaniu viac než 40 rámcov a rozhovorom s 35 expertmi ([[ai-literacies-young-adults-2025|správa o AI gramotnostiach, 2025]]).
+
+Prípad prepletania bol teraz argumentovaný priamo. [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] pokladá kritické AI gramotnosti za mediálne gramotnosti a jeho triedna metóda, *spovedný audit rozhrania*, žiada od študujúcich, aby analyzovali prepis chatbota tak, ako by analyzovali reklamu — pomenovali jeho signály, implikované tvrdenia, emocionálne páky a pravdepodobné stimuly.
+
+[[kreutz-media-repertoires-2026|Kreutz (2026)]] rozširuje prístup mediálnych repertoárov na učenie a tvrdí, že analytickou jednotkou by mali byť vzťahy medzi mediálnymi praktikami študujúceho, nie každé médium osobitne; generatívna AI pôsobí súčasne ako prvok repertoáru, ako dialogický partner a ako sprostredkovateľ medzi študujúcim a inými zdrojmi.
 
 ## AI ako obranný nástroj — tvrdenia a výhrady
 

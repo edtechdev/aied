@@ -1,7 +1,7 @@
 ---
 title: 교육에서의 인공지능
 created: "2026-09-22T14:35:21-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, teacher-role]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -13,7 +13,7 @@ connected_faqs: [top-10-findings-ai-education-instructors]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/ai-education
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -95,7 +95,7 @@ connected_articles: [rismanchian-ai-education-four-decades-aixed-2026, mishra-co
 
 AI가 교수와 학습을 어떻게 지원하는가는 이 분야의 핵심입니다. 주요 개념은 다음과 같습니다.
 
-- **핵심 교수법:** [[pedagogy|교수법과 교수 전략]]은 지식베이스의 교수 방법 커버리지를 총괄하는 상위 개념이며, [[pedagogical-patterns|교육학적 패턴]](그 방법들이 귀결되는 검증된 순서들), [[active-learning|능동적 학습]], [[collaborative-learning|협력 학습]], [[group-work|모둠 활동]], [[project-based-learning|프로젝트 기반 학습]], [[problem-based-learning|문제 기반 학습]], [[productive-failure|생산적 실패]], [[inquiry-based-learning|탐구 기반 학습]], [[experiential-learning|경험 학습]], [[game-based-learning|게임 기반 학습]], [[learning-by-teaching|가르치며 배우기]], [[scaffolding|스캐폴딩]], [[socratic-method|소크라테스식 문답법]], [[critical-pedagogy|비판적 교수법]], [[pedagogical-partnerships|교수 파트너십]], [[storytelling-in-education|스토리텔링]], [[learning-design|학습 설계]], [[online-teaching-and-learning|온라인 교수와 학습]], [[video-education|교육에서의 영상]]이 함께합니다.
+- **핵심 교수법:** [[pedagogy|교수법과 교수 전략]]은 지식베이스의 교수 방법 커버리지를 총괄하는 상위 개념이며, [[pedagogical-patterns|교육학적 패턴]](그 방법들이 귀결되는 검증된 순서들), [[active-learning|능동적 학습]], [[collaborative-learning|협력 학습]], [[group-work|모둠 활동]], [[project-based-learning|프로젝트 기반 학습]], [[problem-based-learning|문제 기반 학습]], [[productive-failure|생산적 실패]], [[inquiry-based-learning|탐구 기반 학습]], [[experiential-learning|경험 학습]], [[game-based-learning|게임 기반 학습]], [[learning-by-teaching|가르치며 배우기]], [[scaffolding|스캐폴딩]], [[worked-examples|예제]], [[socratic-method|소크라테스식 문답법]], [[critical-pedagogy|비판적 교수법]], [[pedagogical-partnerships|교수 파트너십]], [[storytelling-in-education|스토리텔링]], [[learning-design|학습 설계]], [[online-teaching-and-learning|온라인 교수와 학습]], [[video-education|교육에서의 영상]]이 함께합니다.
 - **학습 이론과 과정:** [[learning-theories|학습 이론]] 상위 개념([[behaviorism|행동주의]], [[cognitive-psychology|인지주의]], [[constructivist|구성주의]], [[sociocultural-learning|사회문화적 접근]], [[distributed-cognition|분산 인지]], [[situated-learning|상황 학습]], [[embodied-learning|체화 학습]], [[community-of-inquiry|탐구 공동체]])이 [[self-regulated-learning|자기조절 학습]], [[self-determination-theory|자기결정이론]], [[motivation|동기]], [[self-efficacy|자기효능감]], [[self-directed-learning|자기주도 학습]], [[metacognition|메타인지]], [[desirable-difficulties|바람직한 어려움]], [[transfer-of-learning|학습 전이]], [[prior-knowledge|선행 지식]], [[icap-framework|ICAP 인지적 참여]], [[reflection|성찰]], [[refutation-text|반박 텍스트]], [[retrieval-spacing-interleaving|인출, 간격, 교차 학습]], [[activity-theory-aied|활동 이론]]처럼 학습자에게 향하는 과정과 나란히 자리합니다. 발달적 틀은 이것들을 가로지릅니다. [[developmental-psychology|발달 심리학]]은 같은 과정이 다섯 살, 열다섯 살, 스물다섯 살에서 왜 다르게 보이는지를 설명합니다.
 - **학습자 참여와 경험:** [[student-engagement|학생 참여]], [[help-seeking|도움 요청]], [[social-emotional-learning|사회정서 학습]], [[well-being|웰빙]], [[creativity|창의성]], [[problem-solving|문제 해결]], [[mastery-learning|완전 학습]], [[student-ai-interaction|학생-AI 상호작용]]은 학습자가 실제로 AI를 어떻게 마주하고 영향을 받는지를 규정하며, [[empathy|공감]]은 흔히 주장되지만 좀처럼 측정되지 않는 정서적 결과입니다. 그리고 [[social-norms-ai-use|AI 활용을 둘러싸고 자리 잡는 사회적 규범]]이 그것을 얼마나 공개적으로 논의할 수 있는지를 결정합니다. 과목 너머에서는 [[student-support-and-success|학생 지원과 성공]]가 제도 쪽의 작업 — 상담, 외연, 의뢰, 그리고 희소한 지원의 배분 — 을 다루며, AI는 거기서 과제 완수는 확실히 움직이지만 지속이나 졸업은 움직이지 않습니다.
 
@@ -175,6 +175,7 @@ AI가 효과가 있는지 우리가 어떻게 아는가는 그 자체로 하나�
 
 - **신뢰와 비판적 사용:** [[trust|신뢰]], [[trust-calibration|신뢰 보정]], [[ai-sycophancy|AI 아부]], [[critical-thinking|비판적 사고]], [[cognitive-offloading|인지적 오프로딩]], [[critical-pedagogy|비판적 교수법]], [[reducing-ai-misuse|AI 오용 줄이기]]입니다([[framing-ai-use-for-students|학생에게 AI 사용의 기준을 제시하기]]도 참고하십시오). 학습자와 교사가 AI를 어떻게 받아들이고 의존할지 결정하는 방식은 [[technology-acceptance-model|기술 수용]] 연구가 모형화하며, [[global-south|글로벌 사우스]] 연구는 수용에서 형평성과 문화적 맥락을 앞세웁니다. 경험적으로는 AI가 자신을 설명하는 방식이 이 신뢰를 형성합니다. [[xai-teachers-trust-edtech-recommendations-2026|Feldman-Maggor 외(2025)]]는 [[explainable-ai|설명 가능한 AI]]가 이해 가능성을 통해 교사의 AI 추천 신뢰를 높인다는 것을 보여 주었으며, 도메인 기반(교육과정 언어) 설명이 데이터 기반 특성 중요도 출력보다 더 신뢰받고 수용되었습니다.
 
+- **의도, 신념, 소속감:** 학생들이 자신이 중요하게 여긴다고 말하는 것에 따라 실제로 행동하는지는 태도, 사회적 기대, 지각된 통제를 구분하는 [[theory-of-planned-behavior|계획된 행동 이론]]으로 모형화됩니다. 어려움을 겪으면서도 계속 해나가는지는 [[mindset|마인드셋]]에, 해당 분야에 남아 있는지는 [[belonging|소속감]]에 달려 있습니다. 이 세 가지는 행동을 설계하는 데보다 이미 일어난 행동을 사후에 설명하는 데 더 자주 사용됩니다.
 - **AI가 상상되는 방식:** [[metaphors-and-analogies|은유와 유추]]는 교육자와 학생이 AI에 대해 기대하는 것을 형성하며, [[roe-perkins-furze-metaphors-critical-ai-literacy-2025|Roe, Perkins와 Furze(2025)]]가 보여 주듯 [[ai-literacy|AI 리터러시]]를 위한 교수 방법으로도 기능할 수 있습니다.
 - **분야의 진화:** 지식베이스는 교육에서의 인공지능을 초기의 [[intelligent-tutoring|지능형 튜터링 시스템]]과 [[knowledge-tracing|지식 추적]]에서 LLM 기반 [[intelligent-tutoring|튜터링]], [[pedagogical-agent|에이전트]], [[agentic-ai|에이전트형 AI]]로 이어지는 흐름으로 추적합니다. 도구 중심 연구에서 사회기술적 프레임워크([[design-thinking|디자인 사고]], [[curriculum-design|교육과정 설계]], [[institutional-change-framework-ai|기관 변화]])로, 그리고 직접 작성한 시스템에서 학습자나 [[teacher-role|비프로그래머]]가 자연어로 동작을 지정하는 사용자 주도 작업 흐름([[vibe-coding|바이브 코딩]])으로의 빠른 전환입니다. [[rismanchian-ai-education-four-decades-aixed-2026|Rismanchian과 Doroudi]]는 AI×Ed 프레임워크로 이 궤적을 형식화하며, 40년에 걸친 학회 논문집의 논문들을 추적해 이 분야가 다양한 구성(AI를 인간 지능과 학습에 대한 유추로 다루는 상당한 연구 포함)에서 응용적이고 데이터 기반이며 연구자 대상인 활용으로 거의 전적으로 옮겨 갔음을 보여 줍니다. 이 전환은 이제 [[llm|LLM]]의 부상으로 일부 되돌려지는 것으로 보입니다(AIED 2024의 "AI-as-analogy" 논문 네 편 중 세 편이 LLM 기반이었습니다).
 - **정서, 불안, 진로의 미래:** AI는 정서적 반응을 유발하고 형성합니다. 감독 감시, 정직성에 대한 두려움, 진로 상실을 아우르는 [[anxiety-and-stress|AI 불안과 스트레스]]가 그렇고, [[career-development-and-readiness|진로 개발과 준비]]는 AI로 뒤흔들린 노동 시장을 위해 교육이 학습자를 어떻게 준비시키는지를 다룹니다([[well-being|웰빙]]도 참고하십시오).

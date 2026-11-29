@@ -10,9 +10,9 @@ audience: [librarians, instructors, learners, curriculum designers]
 level: [higher ed, k 12, adult learning]
 page_kind: [synthesis]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-25T21:00:12-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed]
-connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026]
+connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026, ayres-critical-ai-literacies-media-literacy-2026, kreutz-media-repertoires-2026]
 ---
 
 *Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja.*
@@ -70,6 +70,10 @@ Medialukutaidon perustavat kysymykset olettivat tekijän, jolla oli tarkoitus. D
 **Personoitu väittely on nykyinen suostuttelun uhkamalli.** [[salvi-conversational-persuasiveness-gpt4-2025|Salvi et al. (2025)]] satunnaisti 900 yhdysvaltalaista aikuista kymmenminuutisiin verkkoväittelyihin ihmistä tai GPT-4:ttä vastaan, joko kuuden tavanomaisen demografisen kentän kanssa tai ilman. Personoimaton GPT-4 ei tilastollisesti erottunut ihmisvastustajasta, kun taas personoitu GPT-4 nosti todennäköisyyttä päästä väittelyn jälkeen yhteisymmärrykseen 81,2 % ja oli vakuuttavampi 64,4 % ajasta. Osallistujat tunnistivat tekoälyvastustajan noin kolmeno neljästä väittelystä, mutta siirtyivät silti pidemmälle, kun he uskoivat vastustajan olevan tekoäly, joten alkuperän havaitseminen ei toiminut rokotteena. Manipulaatio jäi näkymättömäksi tekstissä: tyylimittaukset erosivat vähän toisistaan, mikä sijoittaa edun siihen, mitä argumentteja valittiin, ei siihen, miten ne kirjoitettiin.
 
 Opetussuunnitelmanäyttö viittaa siihen, etteivät koulut ole pysyneet mukana. Asiantuntijahaastattelut kuvaavat [[teacher-education|opettajankoulutuksen]] sitovana rajoitteena opiskelijoiden vastustuksen sijaan ja argumentoivat [[critical-pedagogy|kriittisen pedagogiikan]] kehyksen puolesta, joka kohtelee arviointia eettisenä ja osallistavana käytäntönä työkalukoulutuksen sijaan. Julkisen palvelun medialle tehty tilaustyö havaitsi 14–19-vuotiaille suunnatun tarjonnan kallistuvan toiminnallisiin tekoälytaitoihin ja pois kriittisestä arvioinnista, vaikka siinä tarkasteltiin yli 40 viitekehystä ja haastateltiin 35 asiantuntijaa ([[ai-literacies-young-adults-2025|tekoälylukutaitojen raportti, 2025]]).
+
+Punomisen perustelu on nyt esitetty suoraan. [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] käsittelee kriittisiä tekoälylukutaitoja medialukutaitoina, ja sen luokkahuonemenetelmä, *tunnustuksellinen käyttöliittymäauditointi*, pyytää oppijoita analysoimaan chatbotin keskustelutallenteen kuin mainoksen: nimeämään sen vihjeet, implisiittiset väitteet, emotionaaliset vivut ja todennäköiset kannustimet.
+
+[[kreutz-media-repertoires-2026|Kreutz (2026)]] laajentaa mediareservien lähestymistapaa oppimiseen ja väittää, että analyysiyksikön tulisi olla oppijan mediakäytäntöjen väliset suhteet eikä kukin media erikseen; generatiivinen tekoäly toimii samanaikaisesti reservin osana, dialogisena kumppanina ja välittäjänä oppijan ja muiden lähteiden välillä.
 
 ## Tekoäly puolustavana työkaluna — väitteet ja varaukset
 

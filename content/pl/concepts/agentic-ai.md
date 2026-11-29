@@ -12,8 +12,8 @@ level: [higher ed, k 12]
 confidence: high
 connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
 translation_of: concepts/agentic-ai
-source_updated: "2026-11-22T12:10:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-24T01:20:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 translation_note: "*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*"
 contributors: [editor]
 ai_assist:
@@ -64,6 +64,11 @@ Opracowany dyskryminator czyni tę granicę konkretną. Statyczny chatbot FAQ, k
 
 [[agentic-ai-education-scoping-review|Przegląd zakresowy]] bazy wiedzy - najobszerniejsza dotychczas synteza dziedziny, mapująca **474 badania (2020-2026)** - dokumentuje dziedzinę, która **gwałtownie rosła od 2025 r.**, ale której literatura nadal zdominowana jest przez referaty konferencyjne skupione w [[higher-ed|szkolnictwie wyższym]], [[stem-education|dyscyplinach STEM]] i scenariuszach korepetycji tekstowej. Przegląd analizuje charakterystyki publikacji, projekty badań, role agentów, modele i architektury SI, sześć wymiarów zdolności agentowej oraz zakres integracji teorii edukacyjnej, dając mapę drogową po granicach i lukach dziedziny. Warto zauważyć, że tylko **29% zrecenzowanych badań** (138 z 474) wyraźnie osadziło swoje systemy w teorii edukacyjnej, co ujawnia podział dyscyplinarny między pracą zorientowaną technicznie a pracą zorientowaną pedagogicznie.
 
+Drugi przegląd systematyczny audytuje logikę projektową dziedziny i jakość dowodów. [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman i wsp. (2026)]] zakodowali 170 artykułów pierwotnych na podstawie tytułów i streszczeń w Scopus (2022–2026), w 23 wymiarach projektowych.
+
+- **Teoria i autonomia nie są raportowane.** 90,0% nie opiera się na żadnej [[learning-theories|teorii uczenia się]], a 57,1% pozostawia autonomię agenta nieokreśloną. Tam, gdzie autonomia jest podana, 25,9% wykorzystuje agentów półautonomicznych, 14,1% w pełni autonomicznych, a 2,9% nadzorowanych.
+- **Role są łączone bez uzasadnienia pedagogicznego.** 43,5% przypisuje jednemu agentowi kilka ról bez uzasadnienia, a ocenianie jest najczęstszą pojedynczą rolą (22,4%). Rozwiązywanie wielu problemów przewiduje wiele ról (OR = 3,06, 95% CI 1,48–6,03, p = 0,010).
+- **Baza dowodowa nie udźwignie twierdzeń o skuteczności.** Tylko 11,2% stosuje grupę porównawczą, a 5 artykułów (2,9%) spełnia kryteria mocnych dowodów przyjęte w przeglądzie.
 ## Mapa dziedziny oparta na rolach
 
 Tam, gdzie [[agentic-ai-education-scoping-review|przegląd zakresowy 474 badań]] i [[kostopoulos-agentic-ai-education-2025|przegląd koncepcyjny Kostopoulosa i wsp.]] mapują szerokość badań i zdolności, [[baradziej-agentic-ai-higher-education-2026|Baradziej (2026)]] porządkuje SI agentową według **roli, jaką odgrywa** - ujęcie [[governance|instytucjonalne]] służące decyzji, gdzie wdrażać te systemy i jak nimi zarządzać. W 48 badaniach szkolnictwa wyższego wyłania się sześć ról w kolejności ciężaru dowodowego: uczenie spersonalizowane i korepetycje adaptacyjne (18/48), [[automated-assessment|ocena zautomatyzowana]] i informacje zwrotne (12), wspomaganie i wzmacnianie nauczania (11), wsparcie administracyjne i [[student-support-and-success|wsparcie studentów]] (8), projektowanie programu nauczania i dopasowanie do rynku pracy (5) oraz wsparcie badań i operacje akademickie (4). Soczewka ról wysuwa na pierwszy plan wybór projektowy, który powraca w każdym wdrożeniu: ile kontroli z chwili na chwilę zachowuje człowiek (relacja „Copilot"), a ile przejmuje agent (relacja „Autopilot") - oś autonomii, która decyduje o tym, czy agent daje rusztowanie uczeniu się, czy je zastępuje.

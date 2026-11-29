@@ -12,8 +12,8 @@ level: [higher ed, adult learning]
 confidence: high
 connected_resources: [pause-ai-use-self-examination]
 translation_of: concepts/cognitive-surrender
-source_updated: "2026-11-14T08:32:58-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 translation_note: "*Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*"
 contributors: [editor]
 ai_assist:
@@ -47,6 +47,8 @@ connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-s
 A megadás az a beállítódás, amely az MI-támogatott tanulás leggyakoribb kudarca mögött áll: nem az, hogy túl sokat használjuk az eszközt, hanem hogy szavát vesszük. A [[cognitive-offloading|kognitív leterhelés]] oldal hordozza a régebbi konstruktumot és annak bizonyítékait, az [[ai-misuse-learning-harm|MI-visszaélés]] oldal pedig a kárleltárt. Ez az oldal azért létezik, mert a munka egy különálló csoportja most nevet ad valaminek és méri is azt, amit ez a kettő nem egészen ragad meg.
 
 Három dolog különbözteti meg a megadást. Az *ítélőképességről* szól, nem a ráfordításról: egy diák jelentős időt tölthet [[prompt-engineering|promptolással]], a kimenet újraformázásával és finomításával, anélkül hogy egyszer is elővenné a saját mércéjét arra nézve, jó-e egyáltalán a kimenet. Gyakran *láthatatlan a tanuló számára*: a ráfordítást általában kísérő jelzések (tétovázás, bizonytalanság, a még-nem-tudás érzése) rövidre zárulnak a folyékony szöveg miatt. És *nem javítja meg megbízhatóan önmagában a gyakorlás vagy az ösztönzők*, és itt válik élessé a bizonyíték.
+
+A három közül egyik sem ugyanaz a kudarc, mint a [[deskilling|készségvesztés]], amely azt kérdezi, milyen képesség marad, amikor a segítséget elvonják.
 
 ## Leterhelés, túlzott támaszkodás, megadás: három különböző kudarc
 

@@ -1,7 +1,7 @@
 ---
 title: Kognitive Kapitulation
 created: "2026-09-20T15:37:15-04:00"
-updated: "2026-11-17T19:40:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -13,7 +13,7 @@ connected_faqs: [reducing-over-reliance, verify-ai-output, does-ai-help-students
 connected_resources: [pause-ai-use-self-examination]
 confidence: high
 translation_of: concepts/cognitive-surrender
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -47,6 +47,8 @@ connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-s
 Kapitulation ist die Disposition hinter dem häufigsten Versagen im KI-gestützten Studieren: das Werkzeug nicht zu viel zu nutzen, sondern ihm aufs Wort zu glauben. Die Seite [[cognitive-offloading|kognitive Entlastung]] hält das ältere Konstrukt und seine Evidenz, und [[ai-misuse-learning-harm|KI-Missbrauch]] hält das Inventar der Schäden. Diese Seite existiert, weil ein eigenständiges Cluster von Arbeiten nun etwas benennt und misst, was jene beiden nicht ganz erfassen.
 
 Drei Dinge unterscheiden die Kapitulation. Sie handelt von *Urteil*, nicht von Anstrengung: Eine studierende Person kann beträchtliche Zeit mit [[prompt-engineering|Prompting]], Umformatierung und Verfeinerung von Ausgaben verbringen, ohne ein einziges Mal ihren eigenen Maßstab dafür zu rekrutieren, ob die Ausgabe gut ist. Sie ist der lernenden Person oft *unsichtbar*: Die Signalgebung, die normalerweise Anstrengung begleitet — Zögern, Unsicherheit, das Gefühl, es noch nicht zu wissen —, wird durch flüssigen Text kurzgeschlossen. Und sie wird *nicht verlässlich durch Übung oder Anreize allein behoben*, und genau da wird die Evidenz spitz.
+
+Keine der drei ist dieselbe Versagensweise wie [[deskilling|Dequalifizierung]], die fragt, welche Fähigkeit bleibt, wenn die Hilfe entfernt wird.
 
 ## Entlastung, übermäßiges Vertrauen, Kapitulation: drei verschiedene Versagensweisen
 

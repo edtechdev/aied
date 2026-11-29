@@ -12,8 +12,8 @@ level: [higher ed, k 12]
 confidence: high
 connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
 translation_of: concepts/agentic-ai
-source_updated: "2026-11-22T12:10:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-24T01:20:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
@@ -65,6 +65,11 @@ Vypracovaný rozlišovač robí hranicu konkrétnou. Statický FAQ chatbot, ktor
 
 [[agentic-ai-education-scoping-review|Scoping review]] vedomostnej bázy, najkomplexnejšia syntéza oboru do dnešného dňa, ktorá mapuje **474 štúdií (2020 - 2026)**, dokumentuje obor, ktorý **od roku 2025 explozívne rástol**, ale ktorého literatúra je stále ovládaná konferenčnými príspevkami sústredenými na [[higher-ed|vysoké školstvo]], [[stem-education|disciplíny STEM]] a textové tutorské scenáre. Prehľad analyzuje publikačné charakteristiky, dizajny štúdií, roly agentov, modely a architektúry AI, šesť dimenzií agentickej schopnosti a mieru integrácie vzdelávacej teórie, čím poskytuje cestovnú mapu hraníc a medzier oboru. Významné je, že len **29 % skúmaných štúdií** (138 zo 474) výslovne zakotvilo svoje systémy vo vzdelávacej teórii, čo odhaľuje disciplinárnu priepasť medzi technicky orientovanou a pedagogicky orientovanou prácou.
 
+Druhý systematický prehľad audituje dizajnovú logiku oboru a kvalitu dôkazov. [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman a spol. (2026)]] zakódovali 170 primárnych článkov z názvov a abstraktov v Scopus (2022–2026) v 23 dizajnových dimenziách.
+
+- **Teória a autonómia sa neuvádzajú.** 90,0 % sa neopiera o žiadnu [[learning-theories|teóriu učenia]] a 57,1 % necháva autonómiu agenta nešpecifikovanú. Tam, kde je autonómia uvedená, 25,9 % používa poloautonómnych agentov, 14,1 % plne autonómnych a 2,9 % agentov pod dohľadom.
+- **Roly sa zväzujú bez pedagogického argumentu.** 43,5 % priraďuje jednému agentovi viacero rolí bez odôvodnenia, pričom hodnotenie je najčastejšou samostatnou rolou (22,4 %). Riešenie viacerých problémov predpovedá viacero rolí (OR = 3,06, 95 % CI 1,48–6,03, p = 0,010).
+- **Dôkazová základňa neunesie tvrdenia o efektívnosti.** Len 11,2 % používa porovnávaciu skupinu a 5 článkov (2,9 %) spĺňa kritériá silných dôkazov použité v prehľade.
 ## Mapa oboru podľa rolí
 
 Kým [[agentic-ai-education-scoping-review|scoping review so 474 štúdiami]] a [[kostopoulos-agentic-ai-education-2025|konceptuálny prehľad Kostopoulosa a spol.]] mapujú šírku výskumu a schopností, [[baradziej-agentic-ai-higher-education-2026|Baradziej (2026)]] organizuje agentickú AI podľa **roly, ktorú hrá**, čo je [[governance|inštitucionálne]] rámcovanie na rozhodovanie o tom, kde tieto systémy nasadiť a ako ich riadiť. Naprieč 48 vysokoškolskými štúdiami sa v poradí podľa dôkaznej váhy vynára šesť rolí: personalizované učenie a adaptívne tutorstvo (18/48), [[automated-assessment|automatizované hodnotenie]] a spätná väzba (12), asistencia a rozšírenie výučby (11), administratívna a [[student-support-and-success|študentská podpora]] (8), návrh kurikula a zlaďovanie s trhom práce (5) a podpora výskumu a akademické operácie (4). Rola ako šošovka zvýrazňuje dizajnovú voľbu, ktorá sa opakuje v každom nasadení: koľko kontroly z minúty na minútu si človek zachová (vzťah „kopilot") oproti tomu, koľko vlastní agent (vzťah „autopilot"), teda os autonómie, ktorá určuje, či agent učeniu poskytuje lešenie alebo ho nahrádza.

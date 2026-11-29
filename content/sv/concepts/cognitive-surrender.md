@@ -12,8 +12,8 @@ level: [higher ed, adult learning]
 confidence: high
 connected_resources: [pause-ai-use-self-examination]
 translation_of: "concepts/cognitive-surrender"
-source_updated: "2026-11-14T08:32:58-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 translation_note: "*Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*"
 contributors: [editor]
 ai_assist:
@@ -47,6 +47,8 @@ connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-s
 Kapitulation är den disposition som ligger bakom det vanligaste misslyckandet i AI-stött studium: inte att använda verktyget för mycket, utan att ta det på orden. Sidan [[cognitive-offloading]] rymmer det äldre konstruktet och dess evidens, och [[ai-misuse-learning-harm|AI-missbruk]] rymmer inventariet över skador. Den här sidan finns därför att ett särskilt kluster av arbeten nu namnger och mäter något som dessa två inte riktigt fångar.
 
 Tre saker skiljer kapitulation. Det handlar om *omdöme*, inte ansträngning: en elev kan lägga avsevärd tid på att [[prompt-engineering|prompta]], formatera om och förfina output utan att en enda gång ta i anspråk sin egen måttstock för om output är något bra. Det är ofta *osynligt för eleven*: den signalering som normalt åtföljer ansträngning - tvekan, osäkerhet, känslan av att ännu inte veta - kortsluts av flytande text. Och det *åtgärdas inte pålitligt enbart genom övning eller incitament*, vilket är där evidensen blir skarp.
+
+Ingen av de tre är samma misslyckande som [[deskilling|färdighetsförlust]], som frågar vilken förmåga som återstår när hjälpen tas bort.
 
 ## Avlastning, överlitan, kapitulation: tre olika misslyckanden
 

@@ -10,9 +10,9 @@ audience: [librarians, instructors, learners, curriculum designers]
 level: [higher ed, k 12, adult learning]
 page_kind: [synthesis]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-25T21:00:12-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed]
-connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026]
+connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026, ayres-critical-ai-literacies-media-literacy-2026, kreutz-media-repertoires-2026]
 ---
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
@@ -70,6 +70,10 @@ connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif
 **व्यक्तिगत बनाया गया तर्क वर्तमान अनुनय-खतरा मॉडल है।** [[salvi-conversational-persuasiveness-gpt4-2025|Salvi et al. (2025)]] ने 900 अमेरिकी वयस्कों को मानव या GPT-4 के विरुद्ध दस-मिनट के ऑनलाइन वाद-विवाद में यादृच्छिक रूप से बाँटा, छह सामान्य जनसांख्यिकीय क्षेत्रों के साथ या बिना। गैर-व्यक्तिगत GPT-4 सांख्यिकीय रूप से मानव प्रतिद्वंद्वी से अप्रभेद्य था, जबकि व्यक्तिगत GPT-4 ने वाद-विवाद के बाद सहमति की संभावना 81.2% बढ़ा दी और 64.4% समय अधिक प्रभावशाली रहा। प्रतिभागियों ने लगभग चार में से तीन वाद-विवादों में AI प्रतिद्वंद्वी को पहचान लिया, फिर भी जब वे मानते थे कि प्रतिद्वंद्वी AI है तो और अधिक खिसके, इसलिए स्रोत-पहचान टीके के रूप में काम नहीं आई। हेरफेर गद्य में अदृश्य था: शैली-माप स्थितियों के बीच बहुत कम भिन्न थे, जो लाभ को इस बात में रखते हैं कि कौन-से तर्क चुने गए, न कि वे कैसे लिखे गए।
 
 पाठ्यक्रम साक्ष्य सुझाता है कि विद्यालय पीछे रह गए हैं। विशेषज्ञ साक्षात्कार [[teacher-education|शिक्षक प्रशिक्षण]] को छात्र-प्रतिरोध के बजाय निर्णायक अवरोध के रूप में वर्णित करते हैं, और एक [[critical-pedagogy]] फ्रेमिंग का तर्क देते हैं जो मूल्यांकन को उपकरण प्रशिक्षण के बजाय नैतिक और सहभागी प्रथा मानती है। सार्वजनिक सेवा मीडिया के लिए एक आयोगित रिपोर्ट ने 14–19 वर्ष के युवाओं के लिए प्रावधान को कार्यात्मक AI कौशलों की ओर झुका हुआ और आलोचनात्मक मूल्यांकन से दूर पाया, 40 से अधिक ढाँचों की समीक्षा और 35 विशेषज्ञों के साक्षात्कार के बावजूद ([[ai-literacies-young-adults-2025|AI साक्षरताएँ रिपोर्ट, 2025]])।
+
+गुँथन का यह मामला अब सीधे तर्कित किया गया है। [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] आलोचनात्मक AI साक्षरताओं को मीडिया साक्षरताओं के रूप में देखते हैं, और उनकी कक्षा-विधि, *स्वीकारोक्तिपरक इंटरफ़ेस ऑडिट*, शिक्षार्थियों से चैटबॉट प्रतिलेख का विश्लेषण वैसे ही करने को कहती है जैसे वे किसी विज्ञापन का करते, उसके संकेतों, निहित दावों, भावनात्मक लीवरों और संभावित प्रोत्साहनों का नाम लेते हुए।
+
+[[kreutz-media-repertoires-2026|Kreutz (2026)]] मीडिया रेपर्ट्वार दृष्टिकोण को अधिगम तक बढ़ाते हैं और तर्क देते हैं कि विश्लेषण की इकाई प्रत्येक माध्यम नहीं बल्कि शिक्षार्थी की मीडिया प्रथाओं के बीच के संबंध होनी चाहिए; जनरेटिव AI एक साथ रेपर्ट्वार का तत्व, संवादात्मक साथी और शिक्षार्थी तथा अन्य स्रोतों के बीच मध्यस्थ की भूमिका निभाता है।
 
 ## AI एक रक्षात्मक उपकरण के रूप में — दावे और चेतावनियाँ
 

@@ -1,7 +1,7 @@
 ---
 title: עיצוב תוכנית לימודים
 created: "2026-10-12T20:55:00-04:00"
-updated: "2026-11-23T13:15:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 type: concept
 connected_faqs: [incorporating-ai-literacy]
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role]
@@ -13,7 +13,7 @@ level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
 translation_of: concepts/curriculum-design
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-28T03:30:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -30,7 +30,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [pedagogical-partnerships, business-education, learning-design, ai-literacy, scaffolding, educational-development, teacher-role, higher-ed, k-12, stem-education, cs-education, generative-ai, agentic-ai, metacognition, prompt-engineering, collaborative-learning, pedagogy, recommender-systems-and-learning-paths]
-connected_articles: [ai-assisted-se-curriculum-syllabus-analysis-2026, ai-modeling-problem-generation-platform-2026, ai-particle-physics-education-redesign-2026, ai-video-dual-gatekeeping-2026, ase-26-agentic-software-engineering-curriculum, bursic-ai-residency-education-curriculum-2026, caruana-pre-university-ai-education-slr-2026, computing-assessment-genai-workshop-report-2026, critical-media-literacy-education-2026, curriculum-as-code-instructional-design-2026, finkelstein-principled-ai-education-2025, genai-curriculum-analytics-mapping-higher-ed-2026, hingle-collaborative-ai-literacy-2025, icet-ml-education-trust-2026, ithaka-sr-ai-skills-college-graduates-2026, karaismailoglu-ai-lesson-plans-science-experts-2026, kharbach-k12-ai-literacy-frameworks-scoping-review-2026, learnai-just-in-time-ai-cocreation-university-2026, lee-ai-convergence-curriculum-korean-university-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, mcinnes-salvaging-constructive-alignment-genai-2026, mechanical-engineering-ai-curriculum-2026, niri-steam-ai-literacy-review-2026, refrain-amplify-genai-curriculum-2026, reshaping-cs-education-genai, rewriting-curriculum-genai-pedagogy-2026, rodafinos-llm-curriculum-audit-2026, rook-plumb-genai-curricula-student-insights-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, tracing-genai-literacy-interaction-patterns, workforce-readiness-smart-manufacturing-wrl-2026, ying-genai-journalism-assessment-2026, zhou-constructive-alignment-genai-business-2026]
+connected_articles: [ai-assisted-se-curriculum-syllabus-analysis-2026, ai-modeling-problem-generation-platform-2026, ai-particle-physics-education-redesign-2026, ai-video-dual-gatekeeping-2026, ase-26-agentic-software-engineering-curriculum, bursic-ai-residency-education-curriculum-2026, caruana-pre-university-ai-education-slr-2026, computing-assessment-genai-workshop-report-2026, critical-media-literacy-education-2026, curriculum-as-code-instructional-design-2026, finkelstein-principled-ai-education-2025, genai-curriculum-analytics-mapping-higher-ed-2026, hingle-collaborative-ai-literacy-2025, icet-ml-education-trust-2026, ithaka-sr-ai-skills-college-graduates-2026, karaismailoglu-ai-lesson-plans-science-experts-2026, kharbach-k12-ai-literacy-frameworks-scoping-review-2026, learnai-just-in-time-ai-cocreation-university-2026, lee-ai-convergence-curriculum-korean-university-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, mcinnes-salvaging-constructive-alignment-genai-2026, mechanical-engineering-ai-curriculum-2026, niri-steam-ai-literacy-review-2026, refrain-amplify-genai-curriculum-2026, reshaping-cs-education-genai, rewriting-curriculum-genai-pedagogy-2026, rodafinos-llm-curriculum-audit-2026, rook-plumb-genai-curricula-student-insights-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, tracing-genai-literacy-interaction-patterns, workforce-readiness-smart-manufacturing-wrl-2026, ying-genai-journalism-assessment-2026, zhou-constructive-alignment-genai-business-2026, polanco-dewitte-curriculum-tailoring-premium-2025]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -97,6 +97,8 @@ LearnAI מראה כיצד נראית גרסה מוטמעת: שכבת חשיפה 
 השלכה ברמת תוכנית הלימודים מיכולת המודל היא שעיצוב עמיד-בינה מלאכותית פג-תוקף. מחנכי מחשוב תיארו כיול מטלות כנגד מה שהמודלים לא יכלו עדיין לעשות, וצפייה בכיול מתרפה — הבעיות של מרצה סייבר אחד דרשו פתרון [[problem-solving|בעיות]] אמית שבעה או שמונה חודשים קודם, ואז נפתרו פשוט — כאשר מנחה העריך אורך-חיים במדף של כחצי סמסטר. הממצא המבני של הסדנה הוא שכמעט כל התאמה נעשתה על ידי מרצה בודד בתוך קורס בודד, בלי התיאום המוסדי שתגובה תוכנית-לימודים עמידה הייתה דורשת ([[computing-assessment-genai-workshop-report-2026|Akbar et al., 2026)]]).
 
 **התאמת קורס-שלם כאשר בינה מלאכותית יוצרת מותרת.** עיצוב מחדש מ-2026 של קורס מבוא ל[[physics-education|פיזיקה]] גרעינית וחלקיקים ([[ai-particle-physics-education-redesign-2026|Mikhasenko et al.]]) שילב שלושה סוגי פעילות בתפקידים נבדלים — הרצאות לקונספטים וסימונים, שעורי הדרכה לפרקטיקה אנליטית סטנדרטית, ומטלות-בית כרכום חקר "בצורת מחקר" של בעיות קשות במיוחד ורב-מתודיות. החיכוך המדווח (דרישת תכנות מוקדמת שלא הוכרזה, זמן לא מספיק להבין ולא רק להשיג תשובות, וחוסר-התאמה בין הרצאות, שעורי הדרכה, מטלות-בית ובחינת [[summative-assessment|מבחן]]) ממחיש שהתרת בינה מלאכותית יוצרת מאלצת עבודת התאמת תוכנית לימודים על פני הקורס כולו, ולא שינוי בסוג מטלה אחד; המבנה המומלץ שלהם שומר את העבודה החקרנית המותרת-בינה מלאכותית כמטלות מתקדמות נושאות-בונוס, בעוד הבחינה הכתובה ללא סיוע קובעת את הציון.
+
+**שילוב בתוכנית הלימודים הוא הטיפול עצמו, לא האריזה.** [[rct|ניסוי]] פלמי רשום מראש הקצה באקראי 2,440 תלמידי תיכון בתוך כיתותיהם להוראה מסורתית, ל[[conversational-ai|צ'אטבוט]] למטרות כלליות, או לצ'אטבוט שנבנה עבור מודול האוריינות הפיננסית על אותו מודל בסיס. הכלי הגנרי השווה להוראה המסורתית (−0.004 SD), בעוד שהכלי המותאם העלה את הלמידה המיידית ב-0.126 SD. הוא עשה זאת בכך שהעלה את השלמת המודול ב-13.2 נקודות אחוז, בעוד שהכלי הגנרי לא הזיז דבר ([[polanco-dewitte-curriculum-tailoring-premium-2025|Polanco-Jiménez & De Witte, 2025]]). עבור מעצבי תוכניות לימודים התוצאה ממסגרת מחדש את שאלת „לבנות או לקנות“: התשואה באה מיישור התרגילים, המשוב וההיקף לרצף הנלמד, ולא מהמודל הבסיסי. אותו מחקר הופך את ההשלמה לתוצאת עיצוב תוכנית לימודים שראויה למעקב, משום שרוב המדגם לא סיים את המודול מעולם, והערכת הלמידה נשענת על האופן שבו מטופלים הציונים החסרים הללו.
 
 **עומק ההתאמה, לא תדירות השימוש, הוא שמפריד בין דפוסי השילוב.** על פני 17 מקרים של מודולים עסקיים, שישה הטמיעו GenAI באופן שיטתי בהוראה, בלמידה ובהערכה (קונסטרוקטיבי), תשעה עשו זאת באופן לא-עקבי (מעורב) ושניים באופן ספורדי (אד הוק); המקרים הקונסטרוקטיביים דיווחו על התוצאות החזקות ביותר במעורבות, ביכולת וברלוונטיות-תוכנית-הלימודים ([[zhou-constructive-alignment-genai-business-2026|Zhou et al. (2026)]]).
 

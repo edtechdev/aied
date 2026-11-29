@@ -12,8 +12,8 @@ level: [higher ed, adult learning]
 confidence: high
 connected_resources: [pause-ai-use-self-examination]
 translation_of: concepts/cognitive-surrender
-source_updated: "2026-11-14T08:32:58-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -47,6 +47,8 @@ connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-s
 Overgave is de houding achter de meest voorkomende fout in AI-ondersteunde studie: niet de tool te veel gebruiken, maar haar op haar woord geloven. De pagina over [[cognitive-offloading]] bevat het oudere construct en het bijbehorende bewijs, en [[ai-misuse-learning-harm|misbruik van AI]] bevat de schade-inventaris. Deze pagina bestaat omdat een aparte cluster van werk nu iets benoemt en meet wat die twee niet helemaal vangen.
 
 Drie dingen onderscheiden overgave. Het gaat om *oordeel*, niet om inspanning: een student kan veel tijd besteden aan [[prompt-engineering|prompten]], herformatteren en verfijnen van output zonder ook maar één keer de eigen maatstaf in te zetten voor de vraag of die output ergens goed voor is. Ze is vaak *onzichtbaar voor de leerling*: de signalen die normaal bij inspanning horen (aarzeling, onzekerheid, het gevoel het nog niet te weten) worden kortgesloten door vloeiende tekst. En ze wordt *niet betrouwbaar verholpen door oefening of prikkels alleen*, en daar wordt het bewijs scherp.
+
+Geen van de drie is dezelfde fout als [[deskilling|vaardigheidsverlies]], dat vraagt welke vaardigheid overblijft zodra de hulp wegvalt.
 
 ## Offloading, overmatige afhankelijkheid, overgave: drie verschillende fouten
 

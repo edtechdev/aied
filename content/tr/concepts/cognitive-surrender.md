@@ -12,7 +12,7 @@ connected_faqs: [reducing-over-reliance, verify-ai-output, does-ai-help-students
 connected_resources: [pause-ai-use-self-examination]
 confidence: high
 translation_of: concepts/cognitive-surrender
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -42,6 +42,8 @@ connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-s
 Teslimiyet, YZ destekli çalışmanın en yaygın başarısızlığının ardındaki eğilimdir: aracı aşırı kullanmak değil, sözünü dinlemek. [[cognitive-offloading]] sayfası eski yapıyı ve kanıtlarını barındırır ve [[ai-misuse-learning-harm|YZ’nin kötüye kullanımı]] zarar envanterini taşır. Bu sayfa, bu ikisinin tam olarak yakalayamadığı bir şeyi adlandıran ve ölçen belirgin bir çalışma kümesi olduğu için vardır.
 
 Teslimiyeti üç şey diğerlerinden ayırır. *Yargı* ile ilgilidir, çabayla değil: bir öğrenci, çıktının iyi olup olmadığına ilişkin kendi standardını bir kez bile devreye sokmadan [[prompt-engineering|istek metni yazmaya]], çıktıyı yeniden biçimlendirmeye ve iyileştirmeye önemli zaman harcayabilir. Çoğu zaman *öğrenen tarafından görülmez*: çabaya eşlik eden olağan sinyaller — duraksama, belirsizlik, henüz bilmediği hissi — akıcı metin tarafından kısa devre yaptırılır. Ve *yalnızca pratik veya teşviklerle güvenilir biçimde düzeltilemez*, kanıtın sivrildiği yer tam olarak burasıdır.
+
+Bu üçünden hiçbiri, yardım kaldırıldığında hangi becerinin kaldığını soran [[deskilling|beceri körelmesi]] ile aynı başarısızlık değildir.
 
 ## Yük dışarı aktarma, aşırı güven, teslimiyet: üç farklı başarısızlık
 

@@ -10,9 +10,9 @@ audience: [librarians, instructors, learners, curriculum designers]
 level: [higher ed, k 12, adult learning]
 page_kind: [synthesis]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-25T21:00:12-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed]
-connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026]
+connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026, ayres-critical-ai-literacies-media-literacy-2026, kreutz-media-repertoires-2026]
 ---
 
 *Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*
@@ -70,6 +70,10 @@ A médiaírástudás alapító kérdései egy célirányos alkotót feltételezt
 **A személyre szabott érvelés a jelenlegi meggyőzési fenyegetési modell.** [[salvi-conversational-persuasiveness-gpt4-2025|Salvi és mtsai. (2025)]] 900 amerikai felnőttöt véletlenletes osztottak tízperces online vitákba ember vagy GPT-4 ellen, hat közönséges demográfiai mezővel vagy anélkül. A nem személyre szabott GPT-4 statisztikailag nem különböztethető meg az emberi ellenféltől, míg a személyre szabott GPT-4 81,2%-kal növelte a vita utáni egyetértés esélyét, és 64,4%-ban volt meggyőzőbb. A résztveők körülbelül négyből három vitában azonosították az MI-ellenfelet, mégis akkor is erősebben tolódtak el, ha azt hitték, hogy az ellenfél MI, tehát a forrásfelismerés nem működött oltásként. A manipuláció a prózában láthatatlan maradt: a stílusjellemzők különbségei kicsik voltak a feltételek között, ami az előnyt abban mutatja, hogy mely érveket választották, nem abban, hogy hogyan írták volna meg.
 
 A tantervi bizonyíték arra utal, hogy az iskolák nem tartottak lépést. A szakértői interjúk a [[teacher-education|tanárképzést]] nevezik meg szűk keresztmetszetként, nem a diákok ellenállását, és olyan [[critical-pedagogy|kritikai pedagógiai]] keretezést sürgetnek, amely az értékelést etikai és részvételi gyakorlatként kezeli, nem eszközképzésként. A közszolgálati média számára készült megbízott jelentés azt találta, hogy a 14–19 évesek ellátása a funkcionális MI-készségek felé billen, a kritikai értékeléstől elfelé, annak ellenére, hogy több mint 40 keretrendszert tekintettek át, és 35 szakértőt interjúvoltak meg ([[ai-literacies-young-adults-2025|az AI literacies jelentés, 2025]]).
+
+Az összefonás melletti érvet most közvetlenül kifejtették. [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] a kritikai MI-írástudásokat médiaírástudásként kezeli, és osztálytermi módszere, a *vallomásos felület-audit*, arra kéri a tanulókat, hogy egy chatbot-átiratot úgy elemezzenek, ahogy egy reklámot elemeznének: megnevezve annak jelzéseit, implikált állításait, érzelmi emelőit és valószínű ösztönzőit.
+
+[[kreutz-media-repertoires-2026|Kreutz (2026)]] a médiarepertoár-megközelítést a tanulásra terjeszti ki, és amellett érvel, hogy az elemzés egysége ne az egyes médiumok, hanem a tanuló médiagyakorlatai közötti viszonyok legyenek; a generatív MI egyszerre működik a repertoár elemeként, dialogikus partnerként és közvetítőként a tanuló és más források között.
 
 ## Az MI mint védekező eszköz — állítások és fenntartások
 

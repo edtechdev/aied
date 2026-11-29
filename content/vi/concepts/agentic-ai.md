@@ -12,8 +12,8 @@ discipline: [stem education]
 confidence: high
 connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
 translation_of: concepts/agentic-ai
-source_updated: "2026-11-22T12:10:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-24T01:20:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 translation_note: "*Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*"
 contributors: [editor]
 ai_assist:
@@ -64,6 +64,11 @@ Một ví dụ phân biệt cụ thể làm rõ ranh giới. Một chatbot FAQ t
 
 [[agentic-ai-education-scoping-review|Tổng quan phạm vi]] của cơ sở kiến thức - bản tổng hợp toàn diện nhất về lĩnh vực cho đến nay, lập bản đồ **474 nghiên cứu (2020-2026)** - ghi nhận một lĩnh vực đã **tăng trưởng bùng nổ từ năm 2025**, nhưng tài liệu của nó vẫn bị chi phối bởi các bài hội nghị tập trung ở [[higher-ed|giáo dục đại học]], [[stem-education|các ngành STEM]] và các kịch bản gia sư dựa trên văn bản. Tổng quan phân tích các đặc điểm công bố, thiết kế nghiên cứu, vai trò tác tử, mô hình và kiến trúc AI, sáu chiều của năng lực tác tử, và mức độ tích hợp lý thuyết giáo dục, cung cấp một lộ trình về các biên giới và khoảng trống của lĩnh vực. Đáng chú ý, chỉ **29% các nghiên cứu được xem xét** (138 trong 474) neo rõ ràng hệ thống của mình trong lý thuyết giáo dục, phơi bày một sự chia tách ngành giữa công trình định hướng kỹ thuật và công trình định hướng sư phạm.
 
+Một tổng quan hệ thống thứ hai rà soát logic thiết kế và chất lượng bằng chứng của lĩnh vực. [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman và cộng sự (2026)]] đã mã hóa 170 bài báo sơ cấp từ tiêu đề và tóm tắt Scopus (2022–2026) trên 23 chiều kích thiết kế.
+
+- **Lý thuyết và quyền tự chủ không được báo cáo.** 90.0% không dựa trên bất kỳ [[learning-theories|lý thuyết học tập]] nào, và 57.1% không nêu rõ mức tự chủ của tác tử. Ở những nơi có nêu, 25.9% vận hành tác tử bán tự chủ, 14.1% hoàn toàn tự chủ và 2.9% có giám sát.
+- **Vai trò được gộp mà không có lập luận sư phạm.** 43.5% giao cho một tác tử nhiều vai trò mà không có biện minh, trong khi đánh giá là vai trò đơn lẻ phổ biến nhất (22.4%). Giải quyết nhiều vấn đề dự báo nhiều vai trò (OR = 3.06, KTC 95% 1.48–6.03, p = 0.010).
+- **Nền tảng bằng chứng không thể gánh các tuyên bố về hiệu quả.** Chỉ 11.2% sử dụng nhóm so sánh, và 5 bài báo (2.9%) đáp ứng tiêu chí bằng chứng mạnh của tổng quan.
 ## Bản đồ lĩnh vực theo vai trò
 
 Nếu [[agentic-ai-education-scoping-review|tổng quan phạm vi 474 nghiên cứu]] và [[kostopoulos-agentic-ai-education-2025|khảo sát khái niệm của Kostopoulos và cộng sự]] lập bản đồ bề rộng nghiên cứu và năng lực, thì [[baradziej-agentic-ai-higher-education-2026|Baradziej (2026)]] tổ chức AI tác tử theo **vai trò mà nó đảm nhận** - một cách định khung ở cấp [[governance|thể chế]] để quyết định triển khai và quản trị các hệ thống này ở đâu. Qua 48 nghiên cứu về giáo dục đại học, sáu vai trò nổi lên theo trọng lượng bằng chứng: học tập cá nhân hóa và gia sư thích ứng (18/48), [[automated-assessment|đánh giá tự động]] và phản hồi (12), hỗ trợ và tăng cường giảng dạy (11), hỗ trợ hành chính và [[student-support-and-success|hỗ trợ sinh viên]] (8), thiết kế chương trình và gắn kết với thị trường lao động (5), và hỗ trợ nghiên cứu cùng vận hành học thuật (4). Lăng kính vai trò làm nổi bật một lựa chọn thiết kế lặp lại trong mọi triển khai: con người giữ bao nhiêu quyền kiểm soát tức thời (quan hệ "Copilot") so với việc tác tử làm chủ bao nhiêu (quan hệ "Autopilot") - trục tự chủ quyết định liệu một tác tử làm giàn giáo cho việc học hay thay thế nó.

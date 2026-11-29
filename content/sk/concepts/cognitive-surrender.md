@@ -12,8 +12,8 @@ level: [higher ed, adult learning]
 connected_resources: [pause-ai-use-self-examination]
 confidence: high
 translation_of: concepts/cognitive-surrender
-source_updated: "2026-11-14T08:32:58-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
@@ -47,6 +47,8 @@ connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-s
 Kapitulácia je dispozícia, ktorá stojí za najčastejším zlyhaním pri štúdiu podporovanom AI: nejde o prílišné používanie nástroja, ale o to, že človek jeho tvrdeniu uverí. Stránka [[cognitive-offloading|kognitívne odľahčenie]] obsahuje starší konštrukt aj jeho dôkazy a [[ai-misuse-learning-harm|zneužívanie AI]] obsahuje súpis škôd. Táto stránka existuje preto, že samostatný súbor prác teraz pomenúva a meria niečo, čo tieto dve stránky celkom nezachytávajú.
 
 Kapituláciu odlišujú tri veci. Ide o *úsudok*, nie o námahu: študent môže stráviť značný čas [[prompt-engineering|prácou s promptmi]], preformátovaním a vylepšovaním výstupu a pritom ani raz nezapojí vlastné kritérium na to, či je výstup vôbec dobrý. Často je *pre študenta neviditeľná*: signály, ktoré zvyčajne sprevádzajú námahu, teda váhanie, neistota, pocit, že ešte neviem, sú skratované plynulým textom. A *nedá sa spoľahlivo napraviť len praxou alebo stimulmi*, pričom práve sem smerujú dôkazy.
+
+Žiadne z tých troch nie je tým istým zlyhaním ako [[deskilling|strata zručností]], ktorá sa pýta, aká schopnosť zostane po odstránení pomoci.
 
 ## Odľahčenie, nadmerná závislosť, kapitulácia: tri odlišné zlyhania
 

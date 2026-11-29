@@ -1,7 +1,7 @@
 ---
 title: 認知的降伏
 created: "2026-10-10T22:31:16-04:00"
-updated: "2026-11-17T19:40:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -13,7 +13,7 @@ connected_faqs: [reducing-over-reliance, verify-ai-output, does-ai-help-students
 connected_resources: [pause-ai-use-self-examination]
 confidence: high
 translation_of: concepts/cognitive-surrender
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -43,6 +43,8 @@ connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-s
 降伏は、AI支援された学習における最も一般的な失敗の背後にある性向です。道具を使いすぎることではなく、その言葉を額面通りに受け取ることです。[[cognitive-offloading|認知的オフローディング]]のページが古い構成概念とその証拠を持ち、[[ai-misuse-learning-harm|AIの誤用]]が害の一覧を持ちます。このページが存在するのは、それら二つが十分に捉えないものを名づけ測る、明確な一群の研究が今や存在するからです。
 
 三つのことが降伏を区別します。降伏は労力ではなく*判断*に関するものです。生徒は[[prompt-engineering|プロンプトを工夫]]し、出力を整形し磨き上げるのに相当の時間を費やしながら、その出力が良いかどうかについて自分自身の基準を一度も動員しないことがありえます。しばしば*学習者には見えません*。通常は労力に伴う合図 — ためらい、不確かさ、まだ知らないという感覚 — が、流暢なテキストによって短絡されてしまうのです。そして、*練習やインセンティブだけでは確実に修正されません*。ここで証拠は鋭いものになります。
+
+この三つのいずれも、[[deskilling|技能喪失]]という同じ失敗ではありません。技能喪失は、支援が取り除かれた後にどのような能力が残るかを問うものです。
 
 ## オフローディング、過度の依存、降伏：三つの異なる失敗
 

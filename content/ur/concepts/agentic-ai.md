@@ -13,7 +13,7 @@ confidence: high
 connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
 translation_of: concepts/agentic-ai
 source_updated: "2026-11-24T01:20:00-05:00"
-updated: "2026-11-24T20:00:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 translation_note: "*انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔*"
 contributors: [editor]
 ai_assist:

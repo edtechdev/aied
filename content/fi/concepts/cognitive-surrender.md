@@ -12,8 +12,8 @@ level: [higher ed, adult learning]
 confidence: high
 connected_resources: [pause-ai-use-self-examination]
 translation_of: concepts/cognitive-surrender
-source_updated: "2026-11-14T08:32:58-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -47,6 +47,8 @@ connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-s
 Antautuminen on taipumus tekoälyavusteisen opiskelun yleisimmän epäonnistumisen taustalla: ei työkalun liiallinen käyttö, vaan sen sanan ottaminen todesta. [[cognitive-offloading|Kognitiivisen siirtokuormituksen]] sivu pitää hallussaan vanhempaa konstruktiota ja sen evidenssiä, ja [[ai-misuse-learning-harm|tekoälyn väärinkäyttö]] pitää hallussaan haittaluetteloa. Tämä sivu on olemassa siksi, että erillinen tutkimusrypäs nimeää ja mittaa nyt jotain, mitä nuo kaksi eivät aivan tavoita.
 
 Kolme asiaa erottaa antautumisen. Se koskee *harkintaa*, ei vaivannäköä: opiskelija voi käyttää huomattavasti aikaa [[prompt-engineering|kehoittamiseen]], tuotoksen muotoiluun ja hiontaan käyttämättä kertaakaan omaa standardiaan sen arvioimiseen, onko tuotos missään määrin hyvä. Se on usein *oppijalle näkymätöntä*: vaivannäköön normaalisti liittyvä signalointi - epäröinti, epävarmuus, tunne siitä, ettei vielä tiedä - oikosuljetaan sujuvalla tekstillä. Eikä sitä *korjata luotettavasti pelkällä harjoituksella tai kannustimilla*, ja juuri tässä evidenssi muuttuu teräväksi.
+
+Mikään kolmesta ei ole sama epäonnistuminen kuin [[deskilling|taitojen menetys]], joka kysyy, mikä kyky jää jäljelle, kun apu poistetaan.
 
 ## Siirtokuormitus, liiallinen nojautuminen, antautuminen: kolme eri epäonnistumista
 

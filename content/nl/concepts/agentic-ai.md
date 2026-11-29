@@ -12,8 +12,8 @@ level: [higher ed, k 12]
 confidence: high
 connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
 translation_of: concepts/agentic-ai
-source_updated: "2026-11-22T12:10:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-24T01:20:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -65,6 +65,11 @@ Een uitgewerkt onderscheidend voorbeeld maakt de grens concreet. Een statische F
 
 De [[agentic-ai-education-scoping-review|scoping review]] van de kennisbank, de meest omvattende synthese van het vakgebied tot nu toe, met **474 studies (2020 tot 2026)** in kaart gebracht, documenteert een veld dat **sinds 2025 explosief is gegroeid**, maar waarvan de literatuur nog steeds wordt gedomineerd door conferentiebijdragen, geconcentreerd in [[higher-ed|hoger onderwijs]], [[stem-education|STEM-disciplines]] en tekstgebaseerde tutoringscenario's. De review analyseert publicatiekenmerken, studiedesigns, agentrollen, AI-modellen en architecturen, zes dimensies van agentieke capaciteit en de mate van integratie van onderwijstheorie, en biedt zo een routekaart voor de frontlinies en lacunes van het veld. Opmerkelijk is dat slechts **29% van de bestudeerde studies** (138 van 474) hun systemen expliciet fundeerde in onderwijstheorie, wat een disciplinaire kloof blootlegt tussen technisch georiënteerd en pedagogisch georiënteerd werk.
 
+Een tweede systematische review toetst de ontwerplogica en de kwaliteit van het bewijs in het veld. [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al. (2026)]] codeerden 170 primaire artikelen uit Scopus-titels en -samenvattingen (2022–2026) over 23 ontwerpdimensies.
+
+- **Theorie en autonomie blijven ongerapporteerd.** 90,0% baseert zich op geen enkele [[learning-theories|leertheorie]], en 57,1% laat de autonomie van de agent onbepaald. Waar autonomie wel wordt vermeld, betreft 25,9% semi-autonome agenten, 14,1% volledig autonome en 2,9% agenten onder toezicht.
+- **Rollen worden gebundeld zonder pedagogisch argument.** 43,5% kent één agent meerdere rollen toe zonder rechtvaardiging, terwijl beoordeling de meest voorkomende enkelvoudige rol is (22,4%). Het aanpakken van meerdere problemen voorspelt meerdere rollen (OR = 3,06, 95% BI 1,48–6,03, p = 0,010).
+- **De bewijsbasis kan effectiviteitsclaims niet dragen.** Slechts 11,2% gebruikt een controlegroep, en 5 artikelen (2,9%) voldoen aan de criteria voor sterk bewijs van de review.
 ## Een rolgebaseerde kaart van het veld
 
 Waar [[agentic-ai-education-scoping-review|de scoping review van 474 studies]] en [[kostopoulos-agentic-ai-education-2025|de conceptuele survey van Kostopoulos et al.]] de breedte van het onderzoek en de capaciteit in kaart brengen, ordent [[baradziej-agentic-ai-higher-education-2026|Baradziej (2026)]] agentieke AI naar **de rol die ze speelt**: een [[governance|institutionele]] inkadering om te bepalen waar deze systemen worden ingezet en bestuurd. Over 48 studies in het hoger onderwijs komen zes rollen naar voren, in volgorde van bewijskracht: gepersonaliseerd leren en adaptieve tutoring (18 van 48), [[automated-assessment|geautomatiseerde beoordeling]] en feedback (12), ondersteuning en versterking van lesgeven (11), administratieve en [[student-support-and-success|leerlingondersteuning]] (8), curriculumontwerp en afstemming op de arbeidsmarkt (5), en onderzoeksondersteuning en academische bedrijfsvoering (4). De rolbenadering zet de ontwerpkeuze op de voorgrond die bij elke implementatie terugkeert: hoeveel controle de mens van moment tot moment behoudt (een 'Copilot'-relatie) tegenover hoeveel de agent bezit (een 'Autopilot'-relatie). Dat is de autonomieas die bepaalt of een agent leren ondersteunt of vervangt.

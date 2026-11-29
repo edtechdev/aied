@@ -1,7 +1,7 @@
 ---
 title: Resa cognitiva
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-17T19:40:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -13,7 +13,7 @@ connected_faqs: [reducing-over-reliance, verify-ai-output, does-ai-help-students
 connected_resources: [pause-ai-use-self-examination]
 confidence: high
 translation_of: concepts/cognitive-surrender
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -47,6 +47,8 @@ connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-s
 La resa è la disposizione dietro il fallimento più comune nello studio supportato dall'IA: non usare troppo lo strumento, ma darne per buona la parola. La pagina sul [[cognitive-offloading|cognitive offloading]] detiene il costrutto più antico e le sue evidenze, e [[ai-misuse-learning-harm|l'uso improprio dell'IA]] detiene l'inventario dei danni. Questa pagina esiste perché un distinto gruppo di lavori nomina e misura oggi qualcosa che quei due non colgono del tutto.
 
 Tre cose distinguono la resa. Riguarda il *giudizio*, non lo sforzo: uno studente può dedicare tempo considerevole al [[prompt-engineering|prompt engineering]], alla riformattazione e al perfezionamento dell'output senza mai una volta mobilitare un proprio criterio sul fatto che l'output sia buono o meno. È spesso *invisibile a chi apprende*: la segnalazione che normalmente accompagna lo sforzo — esitazione, incertezza, il senso di non sapere ancora — è cortocircuitata da un testo fluente. E *non è affidabilmente corretta dalla sola pratica o dai soli incentivi*, ed è qui che le evidenze si fanno stringenti.
+
+Nessuno dei tre è lo stesso fallimento della [[deskilling|dequalificazione]], che chiede quale capacità resta una volta rimosso l'aiuto.
 
 ## Scaricamento, eccessiva dipendenza, resa: tre fallimenti diversi
 

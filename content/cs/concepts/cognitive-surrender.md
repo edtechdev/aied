@@ -12,8 +12,8 @@ level: [higher ed, adult learning]
 connected_resources: [pause-ai-use-self-examination]
 confidence: high
 translation_of: concepts/cognitive-surrender
-source_updated: "2026-11-14T08:32:58-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 translation_note: "*Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím.*"
 contributors: [editor]
 ai_assist:
@@ -47,6 +47,8 @@ connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-s
 Kapitulace je dispozice za nejčastějším selháním studia podporovaného AI: nejde o přílišné používání nástroje, ale o to, že člověk jeho slovům věří. Stránka [[cognitive-offloading|kognitivního odklánění]] drží starší konstrukt a jeho důkazy a [[ai-misuse-learning-harm|zneužívání AI]] drží inventář újmy. Tato stránka existuje proto, že jeden svébytný soubor prací nyní pojmenovává a měří něco, co tyto dvě stránky zcela nezachycují.
 
 Kapitulaci odlišují tři věci. Jde o *úsudek*, ne o úsilí: student může trávit značný čas [[prompt-engineering|promptováním]], přeformátováním a laděním výstupu, aniž by kdy zapojil vlastní měřítko toho, zda je výstup dobrý. Často je *neviditelná pro studenta*: signály, které běžně doprovázejí úsilí (váhání, nejistota, pocit, že ještě nevím), jsou zkratovány plynulým textem. A *nenapraví ji spolehlivě pouhá praxe nebo pobídky*, což je místo, kde se důkazy zostřují.
+
+Žádná z těch tří není stejnou chybou jako [[deskilling|ztráta dovedností]], která se ptá, jaká schopnost zbývá, když je pomoc odstraněna.
 
 ## Odklánění, nadměrná závislost, kapitulace: tři různé chyby
 

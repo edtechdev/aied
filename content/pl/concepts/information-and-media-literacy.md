@@ -10,9 +10,9 @@ audience: [librarians, instructors, learners, curriculum designers]
 level: [higher ed, k 12, adult learning]
 page_kind: [synthesis]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-25T21:00:12-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed]
-connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026]
+connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026, ayres-critical-ai-literacies-media-literacy-2026, kreutz-media-repertoires-2026]
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -70,6 +70,10 @@ Fundamentowe pytania kompetencji medialnych zakładały twórcę z celem. Deepfa
 **Spersonalizowany argument to obecny model zagrożenia perswazyjnego.** [[salvi-conversational-persuasiveness-gpt4-2025|Salvi i wsp. (2025)]] randomizowali 900 dorosłych Amerykanów do dziesięciominutowych debat online z człowiekiem albo GPT-4, z sześcioma zwykłymi polami demograficznymi lub bez nich. Niepersonalizowany GPT-4 był statystycznie nieodróżnialny od ludzkiego przeciwnika, podczas gdy spersonalizowany GPT-4 podnosił szanse na porozumienie po debacie o 81,2% i był bardziej przekonujący w 64,4% przypadków. Uczestnicy rozpoznali przeciwnika SI w około trzech na cztery debaty, a przesuwali się jeszcze bardziej, gdy wierzyli, że przeciwnikiem jest SI, więc wykrywanie źródła nie działało jako uodparnienie. Manipulacja była niewidoczna w prozie: miary stylu niewiele się różniły między warunkami, lokalizując przewagę w tym, które argumenty zostały wybrane, a nie w tym, jak zostały napisane.
 
 Dowody z programów nauczania sugerują, że szkoły nie nadążyły. Wywiady eksperckie opisują [[teacher-education|szkolenie nauczycieli]] jako wiążące ograniczenie, a nie opór uczniów, i argumentują za ramowaniem przez [[critical-pedagogy|pedagogikę krytyczną]], które traktuje ewaluację jako praktykę etyczną i partycypacyjną, a nie szkolenie z narzędzi. Raport zamówiony dla mediów służby publicznej stwierdził, że oferta dla osób w wieku 14–19 lat przechyla się w stronę funkcjonalnych umiejętności SI i odchodzi od oceny krytycznej, mimo przejrzenia ponad 40 ram i wywiadów z 35 ekspertami ([[ai-literacies-young-adults-2025|raport o kompetencjach w zakresie SI, 2025]]).
+
+Sprawa splatania została teraz przedstawiona wprost. [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] traktuje krytyczne kompetencje w zakresie SI jako kompetencje medialne, a jej metoda klasowa, *spowiedniczy audyt interfejsu*, prosi uczących się o analizę transkrypcji chatbota tak, jak analizowaliby reklamę: nazywając jej sygnały, dorozumiane twierdzenia, dźwignie emocjonalne i prawdopodobne zachęty.
+
+[[kreutz-media-repertoires-2026|Kreutz (2026)]] rozszerza podejście repertuarów medialnych na uczenie się i twierdzi, że jednostką analizy powinny być relacje między praktykami medialnymi uczącego się, a nie każdy środek przekazu osobno; generatywna SI działa jednocześnie jako element repertuaru, jako partner dialogowy i jako pośrednik między uczącym się a innymi źródłami.
 
 ## SI jako narzędzie defensywne — twierdzenia i zastrzeżenia
 

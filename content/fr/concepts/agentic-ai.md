@@ -2,7 +2,7 @@
 connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
 title: "IA agentique"
 created: "2026-08-01T04:07:54-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 connected_faqs: [ai-agents-support-students-instructors, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 type: concept
 foundations: [agency, agentic-ai, ai-literacy, cognitive-offloading]
@@ -13,7 +13,7 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/agentic-ai
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-24T01:20:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -64,6 +64,12 @@ Un discriminateur appliqué rend la frontière concrète. Un agent conversationn
 ## Le champ : une expansion rapide et sa forme actuelle
 
 La [[agentic-ai-education-scoping-review|revue de cadrage]], la synthèse la plus complète du champ à ce jour, cartographiant **474 études (2020–2026)**, documente un champ qui a connu une croissance **explosive depuis 2025**, mais dont la littérature reste dominée par des articles de colloque concentrés dans l'[[higher-ed|enseignement supérieur]], les [[stem-education|disciplines STIM]] et les scénarios de tutorat textuels. La revue analyse les caractéristiques des publications, les plans d'étude, les rôles des agents, les modèles et architectures d'IA, six dimensions de la capacité agentique, et l'ampleur de l'intégration de la théorie éducative, fournissant une feuille de route des frontières et des lacunes du champ. Fait notable, seulement **29% des études examinées** (138 sur 474) fondaient explicitement leurs systèmes sur une théorie éducative, révélant une fracture disciplinaire entre les travaux d'orientation technique et ceux d'orientation pédagogique.
+
+Une seconde revue systématique audite la logique de conception du champ et la qualité de ses preuves. [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al. (2026)]] ont codé 170 articles primaires à partir des titres et résumés Scopus (2022–2026) selon 23 dimensions de conception.
+
+- **La théorie et l'autonomie ne sont pas déclarées.** 90,0 % ne s'appuient sur aucune [[learning-theories|théorie de l'apprentissage]], et 57,1 % laissent l'autonomie de l'agent non spécifiée. Lorsqu'elle est indiquée, 25,9 % utilisent des agents semi-autonomes, 14,1 % pleinement autonomes et 2,9 % supervisés.
+- **Les rôles sont regroupés sans argument pédagogique.** 43,5 % attribuent plusieurs rôles à un même agent sans justification, tandis que l'évaluation est le rôle unique le plus fréquent (22,4 %). Traiter plusieurs problèmes prédit plusieurs rôles (OR = 3,06, IC à 95 % 1,48-6,03, p = 0,010).
+- **La base de preuves ne peut porter d'affirmation d'efficacité.** Seuls 11,2 % utilisent un groupe de comparaison, et 5 articles (2,9 %) satisfont aux critères de preuve solide de la revue.
 
 ## Une carte du champ fondée sur les rôles
 

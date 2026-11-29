@@ -10,9 +10,9 @@ audience: [librarians, instructors, learners, curriculum designers]
 level: [higher ed, k 12, adult learning]
 page_kind: [synthesis]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-25T21:00:12-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-11-21"
     agent: hermes-agent
 connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed]
-connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026]
+connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026, ayres-critical-ai-literacies-media-literacy-2026, kreutz-media-repertoires-2026]
 ---
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
@@ -70,6 +70,10 @@ Medya okuryazarlığının kurucu soruları amacı olan bir üretici varsayıyor
 **Kişiselleştirilmiş argüman, güncel ikna tehdit modelidir.** [[salvi-conversational-persuasiveness-gpt4-2025|Salvi ve ark. (2025)]], 900 ABD yetişkinini insanla ya da GPT-4 ile, altı sıradan demografik alanın olmamasıyla ya da olmasıyla on dakikalık çevrimiçi tartışmalara rastgele atadı. Kişiselleştirilmemiş GPT-4, insan rakiple istatistiksel olarak ayırt edilemezken; kişiselleştirilmiş GPT-4, tartışma sonrası hemfikiriğin olasılığını %81,2 artırdı ve zamanların %64,4’ünde daha ikna ediciydi. Katılımcılar dört tartışmadan yaklaşık üçünde YZ rakibini tespit etti, ancak rakibin YZ olduğuna inandıklarında daha da kaydılar; bu yüzden kaynak tespiti aşı gibi işlemedi. Manipülasyon metinde görünmezdi: üslup ölçümleri koşullar arasında pek az fark gösterdi ve avantaj, nasıl yazıldıklarından çok hangi argümanların seçildiğinde yatıyordu.
 
 Müfredat kanıtları okulların yetişemediğini gösteriyor. Uzman görüşmeleri, bağlayıcı kısıt olarak öğrenci direncini değil [[teacher-education|öğretmen eğitimini]] tanımlıyor ve değerlendirmeyi araç eğitimi yerine etik ve katılımcı bir pratik olarak ele alan bir [[critical-pedagogy]] çerçevesini savunuyor. Kamu hizmeti medyası için sipariş edilen bir rapor, 40’tan fazla çerçeveyi inceleyip 35 uzmanla görüşmesine rağmen, 14–19 yaş grubuna sunulanın işlevsel YZ becerilerine kaydığını ve eleştirel değerlendirmeden uzaklaştığını buldu ([[ai-literacies-young-adults-2025|the AI literacies report, 2025]]).
+
+Örgüleme davası artık doğrudan savunulmuştur. [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] eleştirel YZ okuryazarlıklarını medya okuryazarlıkları olarak ele alır ve sınıf yöntemi, *itirafçı arayüz denetimi*, öğrenenlerden bir sohbet botu dökümünü tıpkı bir reklamı analiz eder gibi analiz etmelerini, ipuçlarını, ima edilen iddiaları, duygusal kaldıraçları ve olası teşvikleri adlandırmalarını ister.
+
+[[kreutz-media-repertoires-2026|Kreutz (2026)]] medya repertuvarları yaklaşımını öğrenmeye genişletir ve analiz biriminin her bir ortam değil, öğrenenin medya pratikleri arasındaki ilişkiler olması gerektiğini savunur; üretici YZ aynı zamanda repertuvarın bir öğesi, diyalojik bir ortak ve öğrenen ile diğer kaynaklar arasında bir aracı olarak işler.
 
 ## Savunma aracı olarak YZ — iddialar ve uyarılar
 

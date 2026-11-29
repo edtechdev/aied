@@ -1,7 +1,7 @@
 ---
 title: Rendição cognitiva
 created: "2026-09-20T15:37:15-04:00"
-updated: "2026-11-17T19:40:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -13,7 +13,7 @@ connected_faqs: [reducing-over-reliance, verify-ai-output, does-ai-help-students
 connected_resources: [pause-ai-use-self-examination]
 confidence: high
 translation_of: concepts/cognitive-surrender
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -47,6 +47,8 @@ connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-s
 A rendição é a disposição por trás da falha mais comum no estudo apoiado por IA: não usar a ferramenta em excesso, mas tomar sua palavra como verdade. A página de [[cognitive-offloading|descarregamento cognitivo]] guarda o construto mais antigo e sua evidência, e a de [[ai-misuse-learning-harm|uso indevido de IA]] guarda o inventário de danos. Esta página existe porque um grupo distinto de trabalhos agora nomeia e mensura algo que essas duas não capturam exatamente.
 
 Três coisas distinguem a rendição. Ela trata de *julgamento*, não de esforço: um estudante pode gastar tempo considerável fazendo [[prompt-engineering|prompting]], reformatando e refinando o produto sem jamais recorrer ao próprio critério sobre se o produto é bom. Ela é frequentemente *invisível ao estudante*: a sinalização que normalmente acompanha o esforço — hesitação, incerteza, a sensação de ainda não saber — é atalhada pelo texto fluente. E ela *não é confiavelmente corrigida só pela prática ou por incentivos*, e é aqui que a evidência fica afiada.
+
+Nenhuma das três é a mesma falha que a [[deskilling|perda de habilidades]], que pergunta que capacidade resta quando a ajuda é retirada.
 
 ## Descarregamento, excesso de confiança, rendição: três falhas diferentes
 

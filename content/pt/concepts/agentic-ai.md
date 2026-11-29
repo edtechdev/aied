@@ -2,7 +2,7 @@
 connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
 title: IA agêntica
 created: "2026-08-01T04:07:54-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 connected_faqs: [ai-agents-support-students-instructors, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 type: concept
 foundations: [agency, agentic-ai, ai-literacy, cognitive-offloading]
@@ -13,7 +13,7 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/agentic-ai
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-24T01:20:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -69,6 +69,11 @@ Um discriminador aplicado torna a linha concreta. Um chatbot de FAQ estático qu
 
 A [[agentic-ai-education-scoping-review|revisão de escopo]] da base de conhecimento — a síntese mais abrangente do campo até hoje, mapeando **474 estudos (2020–2026)** — documenta um campo que cresceu **explosivamente desde 2025**, mas cuja literatura ainda é dominada por artigos de conferência concentrados no [[higher-ed|ensino superior]], nas [[stem-education|disciplinas STEM]] e em cenários de tutoria baseada em texto. A revisão analisa características de publicação, desenhos de estudo, papéis dos agentes, modelos e arquiteturas de IA, seis dimensões da capacidade agêntica e a extensão da integração da teoria educacional, fornecendo um roteiro das fronteiras e lacunas do campo. Notavelmente, apenas **29% dos estudos revisados** (138 de 474) fundamentaram explicitamente seus sistemas em teoria educacional, expondo uma divisão disciplinar entre o trabalho tecnicamente orientado e o pedagogicamente orientado.
 
+Uma segunda revisão sistemática audita a lógica de design do campo e a qualidade da evidência. [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al. (2026)]] codificaram 170 artigos primários a partir de títulos e resumos do Scopus (2022–2026) em 23 dimensões de design.
+
+- **Teoria e autonomia não são reportadas.** 90,0% não se apoiam em nenhuma [[learning-theories|teoria da aprendizagem]], e 57,1% deixam a autonomia do agente não especificada. Onde a autonomia é declarada, 25,9% operam agentes semiautônomos, 14,1% totalmente autônomos e 2,9% supervisionados.
+- **Papéis são agrupados sem argumento pedagógico.** 43,5% atribuem a um agente vários papéis sem justificativa, enquanto a avaliação é o papel único mais comum (22,4%). Abordar múltiplos problemas prevê múltiplos papéis (OR = 3,06, IC 95% 1,48–6,03, p = 0,010).
+- **A base de evidências não sustenta alegações de eficácia.** Apenas 11,2% usam grupo de comparação, e 5 artigos (2,9%) atendem aos critérios de evidência forte da revisão.
 ## Um mapa do campo baseado em papéis
 
 Onde a [[agentic-ai-education-scoping-review|revisão de escopo de 474 estudos]] e a [[kostopoulos-agentic-ai-education-2025|pesquisa conceitual de Kostopoulos et al.]] mapeiam a amplitude e a capacidade da pesquisa, [[baradziej-agentic-ai-higher-education-2026|Baradziej (2026)]] organiza a IA agêntica pelo **papel que ela desempenha** — um enquadramento [[governance|institucional]] para decidir onde implantar e governar esses sistemas. Ao longo de 48 estudos do ensino superior, seis papéis emergem em ordem de peso de evidência: aprendizagem personalizada e tutoria adaptativa (18/48), [[automated-assessment|avaliação]] e feedback (12), assistência e ampliação do ensino (11), apoio administrativo e [[student-support-and-success|ao estudante]] (8), desenho curricular e alinhamento com o mundo do trabalho (5), e apoio à pesquisa e às operações acadêmicas (4). A lente de papéis coloca em primeiro plano uma escolha de desenho que reaparece em toda implantação: quanto do controle momento a momento a pessoa retém (uma relação de "Copiloto") versus quanto o agente possui (uma relação de "Piloto automático") — o eixo de autonomia que determina se um agente andaimenta a aprendizagem ou a substitui.

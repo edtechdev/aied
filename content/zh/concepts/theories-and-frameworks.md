@@ -52,6 +52,7 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 - **[[learning-theories|学习理论（总括）]]** —— 整个家族，包括[[behaviorism|行为主义]]与[[constructivist|建构主义]]这两个经典极点，以及"名义上建构主义、实践上行为主义"这一在 AI 实现中反复出现的差距。联结主义与认知负荷理论也在此覆盖。
 - **[[constructivist|建构主义]]** —— 学习即主动建构知识。它支撑了[[project-based-learning|项目式]]工作、对话式[[intelligent-tutoring|AI 辅导]]，以及"操练—反馈系统违背了自己声明的教学法"这一批评。
 - **[[sociocultural-learning|社会文化理论]]** —— 学习由工具与社会互动中介，这正是 AI 被理论化为一种中介性造物、而非单纯辅助的原因。
+- **[[mindset|思维模式]] 与 [[belonging|归属感]]** —— 两种关于自我的信念，用来解释坚持性：能力是否被视为可发展的，以及学生是否被算作其知识正被提供的那一群体的成员。两者都不是工具的属性，因此无论使用什么技术，二者都适用。
 - **[[activity-theory-aied|活动理论]]** —— 把整个活动系统（含矛盾）作为分析单位。在面向教师的 AI 研究中常见，因为有趣的发现通常是工具、规则与共同体之间的张力。
 - **[[situated-learning|情境学习]]**与**[[embodied-learning|具身学习]]** —— 学习与情境及身体相连，是对把 AI 当作纯语言媒介的反向制衡。
 - **[[distributed-cognition|分布式认知]]** —— 思考散布在人与造物之间，这使 AI 辅助被框定为认知劳动的再分配，而非替代。

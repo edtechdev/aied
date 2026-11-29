@@ -10,9 +10,9 @@ audience: [librarians, instructors, learners, curriculum designers]
 level: [higher ed, k 12, adult learning]
 page_kind: [synthesis]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-25T21:00:12-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed]
-connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026]
+connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026, ayres-critical-ai-literacies-media-literacy-2026, kreutz-media-repertoires-2026]
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -70,6 +70,10 @@ Maswali ya mwanzo ya ujuzi wa vyombo vya habari yalidhani mtengenezaji mwenye ma
 **Ushawishi wenye kibinafsi ndio mfano wa sasa wa tishio la ushawishi.** [[salvi-conversational-persuasiveness-gpt4-2025|Salvi et al. (2025)]] waligawa baathi 900 wa wazima Marekani kwa ubishi wa mtandaoni wa dakika kumi dhidi ya binadamu au GPT-4, kwa au bila sehemu sita za demografia za kawaida. GPT-4 isiyo na kibinafsi ilikuwa tofautisayo kiuchanganuzi na mpinzani wa binadamu, huku GPT-4 yenye kibinafsi ikiongeza uwezekano wa kukubaliana baada ya ubishi kwa 81.2% na ikawa yenye ushawishi zaidi katika 64.4% ya nyakati. Washiriki walimtambua mpinzani wa AI katika takriban tatu kati ya nne za ubishi lakini wakageuka zaidi walipodhani mpinzani ni AI, kwa hiyo utambuzi wa chanzo haukuufanya kama chanjo. Uhandisi huo ulikuwa haonekani katika maandishi: hatua za mtindo zilitofautiana kidogo kati ya hali, ikiainisha faida katika mabishano yaliyochaguliwa badala ya jinsi yaliyoandikwa.
 
 Ushahidi wa mtaala unaonyesha shule hazijafikia. Mahojiano ya wataalamu yanaelezea [[teacher-education|mafunzo ya walimu]] kama kikwazo kikuu badala ya upinzani wa wanafunzi, na yanatetea mwafaka wa [[critical-pedagogy]] unaochukulia tathmini kama mazoezi ya kimaadili na ya ushirikiano badala ya mafunzo ya zana. Ripoti iliyoagizwa kwa vyombo vya habari vya huduma ya umma ilipata kwamba utoaji kwa wenye umri wa 14–19 unaelekea ujuzi wa kiutendaji wa AI na kuachana na tathmini mahususi, ingawa ilihakiki mifumo zaidi ya 40 na kuwahoji wataalamu 35 ([[ai-literacies-young-adults-2025|the AI literacies report, 2025]]).
+
+Hoja hii ya kuunganisha sasa imejadiliwa moja kwa moja. [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] anachukulia ujuzi mahususi wa AI kama ujuzi wa vyombo vya habari, na mbinu yake ya darasani, *ukaguzi wa kukiri wa kiolesura*, inawaomba wanafunzi kuchanganua nakala ya mazungumzo ya chatbot kama wangavyoichanganua tangazo, wakitaja ishara zake, madai yaliyodokezwa, vichocheo vya kihisia na motisha zinazowezekana.
+
+[[kreutz-media-repertoires-2026|Kreutz (2026)]] anapanua mbinu ya repertoa za vyombo vya habari hadi kwenye ujifunzaji na anahoji kwamba kitengo cha uchanganuzi kiwe mahusiano kati ya mazoea ya vyombo vya habari ya mwanafunzi badala ya kila chombo peke yake; AI jenereta hufanya kazi wakati mmoja kama kipengele cha repertoa, kama mshirika wa mazungumzo na kama mpatanishi kati ya mwanafunzi na vyanzo vingine.
 
 ## AI kama chombo cha kujihami — madai na tahadhari
 

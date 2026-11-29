@@ -12,8 +12,8 @@ level: [higher ed, k 12]
 confidence: high
 connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
 translation_of: concepts/agentic-ai
-source_updated: "2026-11-22T12:10:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-24T01:20:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 translation_note: "*Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím.*"
 contributors: [editor]
 ai_assist:
@@ -65,6 +65,12 @@ Zpracovaný rozlišovací příklad činí hranici konkrétní. Statický FAQ ch
 ## Obor: rychlé rozšiřování a současná podoba
 
 [[agentic-ai-education-scoping-review|Scoping review]] znalostní báze, dosud nejkomplexnější syntéza oboru mapující **474 studií (2020-2026)**, dokumentuje obor, který **od roku 2025 explozivně roste**, ale jehož literatura je stále ovládána konferenčními příspěvky soustředěnými na [[higher-ed|vysokoškolské vzdělávání]], [[stem-education|obory STEM]] a textové scénáře doučování. Přehled analyzuje publikační charakteristiky, designy studií, role agentů, modely a architektury AI, šest dimenzí agentní schopnosti a míru integrace vzdělávací teorie, čímž poskytuje mapu hranic a mezer oboru. Pozoruhodné je, že jen **29 % zkoumaných studií** (138 ze 474) explicitně zakotvilo své systémy ve vzdělávací teorii, což odhaluje oborovou propast mezi technicky a pedagogicky orientovanou prací.
+
+Druhý systematický přehled prověřuje designovou logiku oboru a kvalitu jeho důkazů. [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al. (2026)]] kódovali 170 primárních studií podle názvů a abstraktů ze Scopusu (2022–2026) napříč 23 designovými dimenzemi.
+
+- **Teorie a autonomie zůstávají nevykázané.** 90,0 % se neopírá o žádnou [[learning-theories|teorii učení]] a 57,1 % nechává autonomii agenta nespecifikovanou. Tam, kde je autonomie uvedena, 25,9 % používá semi-autonomní agenty, 14,1 % plně autonomní a 2,9 % pod dohledem.
+- **Role se sdružují bez pedagogického zdůvodnění.** 43,5 % přiřazuje jednomu agentovi několik rolí bez odůvodnění, zatímco hodnocení je nejčastější samostatnou rolí (22,4 %). Řešení více problémů predikuje více rolí (OR = 3,06, 95% CI 1,48-6,03, p = 0,010).
+- **Důkazní základna neunese tvrzení o účinnosti.** Jen 11,2 % používá srovnávací skupinu a 5 studií (2,9 %) splňuje kritéria přehledu pro silné důkazy.
 
 ## Mapa oboru podle rolí
 

@@ -2,7 +2,7 @@
 connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
 title: Agentische KI
 created: "2026-08-01T04:07:54-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 connected_faqs: [ai-agents-support-students-instructors, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 type: concept
 foundations: [agency, agentic-ai, ai-literacy, cognitive-offloading]
@@ -13,7 +13,7 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/agentic-ai
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-24T01:20:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -69,6 +69,12 @@ Ein durchgerechnetes Unterscheidungsbeispiel macht die Grenze konkret. Ein stati
 ## Das Feld: rasche Expansion und heutige Gestalt
 
 Das [[agentic-ai-education-scoping-review|Scoping-Review]] der Wissensbasis — die bislang umfassendste Synthese des Feldes, die **474 Studien (2020–2026)** kartiert — dokumentiert ein Feld, das **seit 2025 explosionsartig gewachsen** ist, dessen Literatur aber weiterhin von Konferenzbeiträgen dominiert wird, die sich auf [[higher-ed]], [[stem-education|MINT-Fächer]] und textbasierte Tutor-Szenarien konzentrieren. Das Review analysiert Publikationsmerkmale, Studiendesigns, Agentenrollen, KI-Modelle und -Architekturen, sechs Dimensionen agentischer Fähigkeit sowie das Ausmaß der Integration von Bildungstheorie und liefert damit eine Landkarte der Forschungsfronten und Lücken des Feldes. Bemerkenswert ist, dass nur **29 % der begutachteten Studien** (138 von 474) ihre Systeme explizit in Bildungstheorie verankerten, was eine disziplinäre Spaltung zwischen technisch und pädagogisch orientierter Arbeit offenlegt.
+
+Ein zweites systematisches Review prüft die Designlogik des Feldes und die Qualität seiner Evidenz. [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al. (2026)]] kodierten 170 Primärarbeiten anhand von Scopus-Titeln und -Abstracts (2022–2026) über 23 Designdimensionen.
+
+- **Theorie und Autonomie bleiben unberichtet.** 90.0% stützen sich auf keine [[learning-theories|Lerntheorie]], und 57.1% lassen die Autonomie des Agenten unspezifiziert. Wo Autonomie angegeben wird, setzen 25.9% halbautonome Agenten ein, 14.1% vollständig autonome und 2.9% überwachte.
+- **Rollen werden ohne pädagogisches Argument gebündelt.** 43.5% weisen einem Agenten mehrere Rollen ohne Begründung zu, während Bewertung die häufigste Einzelrolle ist (22.4%). Die Adressierung mehrerer Probleme sagt mehrere Rollen voraus (OR = 3.06, 95% CI 1.48-6.03, p = 0.010).
+- **Die Evidenzbasis trägt keine Wirksamkeitsaussagen.** Nur 11.2% nutzen eine Vergleichsgruppe, und 5 Arbeiten (2.9%) erfüllen die Kriterien des Reviews für starke Evidenz.
 
 ## Eine rollenbasierte Karte des Feldes
 

@@ -2,7 +2,7 @@
 connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
 title: 智能体式 AI
 created: "2026-08-01T04:07:54-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 connected_faqs: [ai-agents-support-students-instructors, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 type: concept
 foundations: [agency, agentic-ai, ai-literacy, cognitive-offloading]
@@ -13,7 +13,7 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/agentic-ai
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-24T01:20:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -65,6 +65,11 @@ connected_articles: [adversarial-stress-testing-role-playing-agents, agentic-ai-
 
 本知识库的[[agentic-ai-education-scoping-review|范围综述]]——迄今为止对该领域最全面的综合，绘制了 **474 项研究（2020–2026）**——记录了一个自 **2025 年以来爆炸式增长**的领域，但其文献仍由集中在[[higher-ed]]、[[stem-education|STEM 学科]]与文本型导学情境的会议论文主导。该综述分析了出版特征、研究设计、智能体角色、AI 模型与架构、智能体能力的六个维度，以及教育理论整合的程度，为该领域的前沿与缺口提供了一张路线图。值得注意的是，只有 **29% 的受审研究**（474 项中的 138 项）明确地把系统锚定在教育理论之上，暴露出技术取向与教学法取向工作之间的学科分裂。
 
+第二项系统综述审查了这一领域的设计逻辑与证据质量。[[raman-agentic-ai-design-logic-evidence-theory-2026|Raman 等（2026）]]编码了来自 Scopus 标题与摘要的 170 篇一次文献（2022–2026），覆盖 23 个设计维度。
+
+- **理论与自主性均未报告。** 90.0% 不依托任何[[learning-theories|学习理论]]，57.1% 未说明智能体的自主程度。在明确说明自主程度的研究中，25.9% 运行半自主智能体，14.1% 运行完全自主智能体，2.9% 运行受监督智能体。
+- **角色被捆绑在一起，缺乏教学法论证。** 43.5% 在无正当理由的情况下给一个智能体指派多个角色，而评估是最常见的单一角色（22.4%）。处理多个问题能预测多个角色（OR = 3.06，95% CI 1.48–6.03，p = 0.010）。
+- **证据基础无法支撑有效性主张。** 只有 11.2% 使用了对照组，仅 5 篇论文（2.9%）达到该综述的强证据标准。
 ## 该领域的一张基于角色的地图
 
 在[[agentic-ai-education-scoping-review|474 项研究的范围综述]]与[[kostopoulos-agentic-ai-education-2025|Kostopoulos 等的概念综述]]绘制研究广度与能力之处，[[baradziej-agentic-ai-higher-education-2026|Baradziej（2026）]]按智能体式 AI **所扮演的角色**来组织它——一个用于决定在哪里部署并治理这些系统的[[governance|机构性]]框定。在 48 项高等教育研究中，六个角色按证据分量依次出现：个性化学习与自适应导学（18/48）、[[automated-assessment]]与反馈（12）、教学辅助与增强（11）、行政与[[student-support-and-success|学生支持]]（8）、课程设计与劳动力对齐（5）、研究支持与学术运营（4）。角色透镜把一个在每次部署中反复出现的设计选择推到前景：人保留多少逐刻的掌控（一种"Copilot"关系），对智能体拥有多少（一种"Autopilot"关系）——即那条决定一个智能体是给学习搭脚手架还是取代它的自主性轴。

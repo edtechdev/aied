@@ -10,9 +10,9 @@ audience: [librarians, instructors, learners, curriculum designers]
 level: [higher ed, k 12, adult learning]
 page_kind: [synthesis]
 confidence: high
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-25T21:00:12-05:00"
 translation_note: "Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-11-22"
     agent: hermes-agent
 connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed]
-connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026]
+connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026, ayres-critical-ai-literacies-media-literacy-2026, kreutz-media-repertoires-2026]
 ---
 
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
@@ -70,6 +70,10 @@ Le domande fondative dell'alfabetizzazione mediatica presupponevano un creatore 
 **L'argomentazione personalizzata è l'attuale modello di minaccia della persuasione.** [[salvi-conversational-persuasiveness-gpt4-2025|Salvi et al. (2025)]] hanno randomizzato 900 adulti statunitensi in dibattiti online di dieci minuti contro un umano o GPT-4, con o senza sei campi demografici ordinari. Il GPT-4 non personalizzato era statisticamente indistinguibile da un avversario umano, mentre il GPT-4 personalizzato ha aumentato le probabilità di accordo dopo il dibattito dell'81,2% ed era più persuasivo nel 64,4% dei casi. I partecipanti hanno identificato un avversario IA in circa tre dibattiti su quattro eppure si sono spostati ulteriormente quando credevano che l'avversario fosse un'IA, quindi l'individuazione della fonte non ha funzionato come inoculazione. La manipolazione era invisibile nella prosa: le misure di stile differivano poco tra le condizioni, collocando il vantaggio in quali argomenti venissero scelti piuttosto che in come fossero scritti.
 
 Le prove curricolari suggeriscono che le scuole non hanno recuperato. Le interviste agli esperti descrivono la [[teacher-education|formazione degli insegnanti]] come il vincolo decisivo, non la resistenza degli studenti, e sostengono una cornice di [[critical-pedagogy]] che tratta la valutazione come pratica etica e partecipativa invece che come addestramento agli strumenti. Un rapporto commissionato per i media di servizio pubblico ha rilevato che l'offerta per i 14–19 anni pende verso competenze IA funzionali e si allontana dalla valutazione critica, pur avendo esaminato più di 40 quadri e intervistato 35 esperti ([[ai-literacies-young-adults-2025|the AI literacies report, 2025]]).
+
+Il caso dell'intreccio è ormai argomentato direttamente. [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] tratta le alfabetizzazioni critiche all'IA come alfabetizzazioni mediatiche, e il suo metodo d'aula, l'*audit confessionale dell'interfaccia*, chiede a chi apprende di analizzare la trascrizione di un chatbot come analizzerebbe una pubblicità, nominandone i segnali, le affermazioni implicite, le leve emotive e gli incentivi probabili.
+
+[[kreutz-media-repertoires-2026|Kreutz (2026)]] estende l'approccio dei repertori mediatici all'apprendimento e sostiene che l'unità di analisi dovrebbe essere costituita dalle relazioni tra le pratiche mediali di chi apprende e non da ciascun medium; l'IA generativa agisce simultaneamente come elemento del repertorio, come interlocutore dialogico e come intermediaria tra chi apprende e altre fonti.
 
 ## L'IA come strumento difensivo — promesse e cautele
 

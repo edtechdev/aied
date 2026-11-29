@@ -10,9 +10,9 @@ audience: [librarians, instructors, learners, curriculum designers]
 level: [higher ed, k 12, adult learning]
 page_kind: [synthesis]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-25T21:00:12-05:00"
 translation_note: "Αυτόματη μηχανική μετάφραση αυτής της αγγλικής σελίδας, που δεν έχει ακόμη ελεγχθεί από φυσικό ομιλητή."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed]
-connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026]
+connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026, ayres-critical-ai-literacies-media-literacy-2026, kreutz-media-repertoires-2026]
 ---
 
 *Αυτόματη μηχανική μετάφραση αυτής της αγγλικής σελίδας, που δεν έχει ακόμη ελεγχθεί από φυσικό ομιλητή.*
@@ -70,6 +70,10 @@ connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif
 **Η εξατομικευμένη επιχειρηματολογία είναι το τρέχον μοντέλο απειλής πειθούς.** Οι [[salvi-conversational-persuasiveness-gpt4-2025|Salvi και συν. (2025)]] τυχαιοποίησαν 900 ενήλικες ΗΠΑ σε δεκάλεπτες διαδικτυακές αντιπαραθέσεις είτε ενάντια σε άνθρωπο είτε ενάντια στο GPT-4, με ή χωρίς έξι συνήθη δημογραφικά πεδία. Το μη εξατομικευμένο GPT-4 δεν διέφερε στατιστικά από ανθρώπινο αντίπαλο, ενώ το εξατομικευμένο GPT-4 αύξησε τις πιθανότητες συμφωνίας μετά την αντιπαράθεση κατά 81,2% και ήταν πιο πειστικό το 64,4% των φορών. Οι συμμετέχοντες ανίχνευσαν αντίπαλο ΤΝ σε περίπου τρία από τέσσερις διαλόγους, όμως μεταστράφηκαν περισσότερο όταν πίστευαν ότι ο αντίπαλος ήταν ΤΝ, οπότε η ανίχνευση της πηγής δε λειτούργησε ως εμβολιασμός. Η χειραγώγηση ήταν αόρατη στο κείμενο: τα μέτρα ύφους διέφεραν ελάχιστα μεταξύ συνθηκών, πράγμα που εντοπίζει το πλεονέκτημα στο ποια επιχειρήματα επιλέχθηκαν και όχι στο πώς γράφτηκαν.
 
 Τα τεκμήρια από τα προγράμματα σπουδών υποδηλώνουν ότι τα σχολεία δεν έχουν προφτάσει. Οι συνεντεύξεις ειδικών περιγράφουν την [[teacher-education|εκπαίδευση εκπαιδευτικών]] ως τον δεσμευτικό περιορισμό παρά την αντίσταση των μαθητών, και υποστηρίζουν μια πλαισίωση [[critical-pedagogy|κριτικής παιδαγωγικής]] που αντιμετωπίζει την αξιολόγηση ως ηθική και συμμετοχική πρακτική αντί για εκπαίδευση σε εργαλεία. Μια έκθεση που ανατέθηκε από τα δημόσια μέσα ενημέρωσης βρήκε την πρόβλεψη για νέους 14–19 ετών να κλίνει προς λειτουργικές δεξιότητες ΤΝ και μακριά από την κριτική αξιολόγηση, παρά την ανασκόπηση περισσότερων από 40 πλαισίων και συνεντεύξεις με 35 ειδικούς ([[ai-literacies-young-adults-2025|η έκθεση για τους γραμματισμούς σε ΤΝ, 2025]]).
+
+Η υπόθεση της πλέξης έχει πλέον υποστηριχθεί άμεσα. Ο [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] αντιμετωπίζει τους κριτικούς γραμματισμούς στην ΤΝ ως γραμματισμούς στα μέσα, και η μέθοδος της τάξης του, ο *εξομολογητικός έλεγχος διεπαφής*, ζητά από τους εκπαιδευόμενους να αναλύσουν ένα απόσπασμα συνομιλίας με chatbot όπως θα ανέλυαν μια διαφήμιση, ονομάζοντας τα σήματά του, τους υπονοούμενους ισχυρισμούς, τους συναισθηματικούς μοχλούς και τα πιθανά κίνητρά του.
+
+Ο [[kreutz-media-repertoires-2026|Kreutz (2026)]] επεκτείνει την προσέγγιση των ρεπερτορίων μέσων στη μάθηση και υποστηρίζει ότι η μονάδα ανάλυσης πρέπει να είναι οι σχέσεις ανάμεσα στις πρακτικές μέσων του εκπαιδευόμενου και όχι κάθε μέσο χωριστά· η γενετική ΤΝ λειτουργεί ταυτόχρονα ως στοιχείο του ρεπερτορίου, ως διαλογικός εταίρος και ως διαμεσολαβητής ανάμεσα στον εκπαιδευόμενο και άλλες πηγές.
 
 ## Η ΤΝ ως αμυντικό εργαλείο — ισχυρισμοί και επιφυλάξεις
 

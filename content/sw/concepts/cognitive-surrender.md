@@ -1,7 +1,7 @@
 ---
 title: Kujisalimisha kwa Kiakili
 created: "2026-10-13T09:52:00-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -13,7 +13,7 @@ connected_faqs: [reducing-over-reliance, verify-ai-output, does-ai-help-students
 connected_resources: [pause-ai-use-self-examination]
 confidence: high
 translation_of: concepts/cognitive-surrender
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -47,6 +47,8 @@ connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-s
 Kujisalimisha ni mwelekeo unaosababisha kushindwa kwa kawaida zaidi katika masomo yanayosaidiwa na AI: si kutumia zana kupita kiasi, bali kulichukua neno lake kuwa kweli. Ukurasa wa [[cognitive-offloading]] unashikilia muundo wa zamani na ushahidi wake, na [[ai-misuse-learning-harm|matumizi-mabaya-ya-AI]] unashikilia orodha ya madhara. Ukurasa huu upo kwa sababu kundi tofauti la kazi sasa linajina na kupima kitu ambacho hivi viwili havikukamata kabisa.
 
 Vitu vitatu vinatofautisha kujisalimisha. Ni kuhusu *hukumu*, si juhudi: mwanafunzi anaweza kutumia muda mwingi [[prompt-engineering|kutoa ilani]], kubadilisha umbo na kuboresha matokeo bila kuwaomba hata mara moja kigezo chake mwenyewe cha kama matokeo ni mazuri. Mara nyingi *haonekani kwa mwanafunzi*: ishara ambayo kwa kawaida inahudhuria juhudi — kusita, kutokuwa na uhakika, hisia ya kutokujua bado — inakatwa kwa njia fupi na maandishi yanayotiririka. Na *haitatuliwi kwa uaminifu na mazoezi peke yake*, ambayo ni mahali ambapo ushahidi unapata mwelekeo.
+
+Hakuna kati ya haya matatu ni kushindwa kama [[deskilling|kupoteza ujuzi]], ambako kunauliza ni uwezo gani unabaki baada ya msaada kuondolewa.
 
 ## Kupunguza mzigo, kutegemea kupita kiasi, kujisalimisha: makushindwa matatu tofauti
 

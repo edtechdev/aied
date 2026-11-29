@@ -10,9 +10,9 @@ audience: [librarians, instructors, learners, curriculum designers]
 level: [higher ed, k 12, adult learning]
 page_kind: [synthesis]
 confidence: high
-updated: "2026-11-23T13:45:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-25T21:00:12-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-11-08"
     agent: hermes-agent
 connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed]
-connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026]
+connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026, ayres-critical-ai-literacies-media-literacy-2026, kreutz-media-repertoires-2026]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -70,6 +70,10 @@ connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif
 **הטיעון המותאם-אישית הוא מודל איום השכנוע הנוכחי.** [[salvi-conversational-persuasiveness-gpt4-2025|Salvi et al. (2025)]] הקצו באקראי 900 מבוגרים אמריקאים לדיונים מקוונים בני עשר דקות מול אדם או GPT-4, עם או בלי שישה שדות דמוגרפיים רגילים. GPT-4 לא-מותאם היה בלתי-ניתן-להבחנה סטטיסטית מיריב אנושי, בעוד GPT-4 מותאם העלה את סיכויי ההסכמה לאחר הדיון ב-81.2% והיה משכנע יותר ב-64.4% מהמקרים. המשתתפים זיהו יריב AI בכשלושה מתוך ארבעה דיונים, אך הוסטו רחוק יותר כשהאמינו שהיריב הוא AI, ולכן זיהוי המקור לא פעל כחיסון. המניפולציה הייתה בלתי-נראית בפרוזה: מדדי סגנון השתנו מעט בין התנאים, מה שממקם את היתרון באילו טיעונים נבחרו ולא באופן שבו הם נכתבו.
 
 ראיות תכנית הלימודים מרמזות שבתי הספר לא הדביקו את הפער. ראיונות המומחים מתארים את [[teacher-education|הכשרת המורים]] כאילוץ המכריע ולא את התנגדות הסטודנטים, וטוענים בעד מסגור [[critical-pedagogy]] שמתייחס להערכה כפרקטיקה אתית ומשתתפת ולא כהכשרה בכלים. דוח שהוזמן עבור מדיה ציבורית מצא שההיצע לבני 14–19 נוטה לכישורי AI פונקציונליים ולהתרחק מהערכה ביקורתית, אף שסקר יותר מ‑40 מסגרות וראיין 35 מומחים ([[ai-literacies-young-adults-2025|the AI literacies report, 2025]]).
+
+הטענה בעד השזירה הוצגה כעת ישירות. [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] מתייחס לאוריינות AI ביקורתיות כאוריינות מדיה, ושיטת הכיתה שלו, *סקירת הממשק המתוודה*, מבקשת מהלומדים לנתח תמלול של צ׳אטבוט כפי שהיו מנתחים פרסומת, תוך שמות האותות שלה, הטענות המשתמעות, המנופים הרגשיים והתמריצים הסבירים.
+
+[[kreutz-media-repertoires-2026|Kreutz (2026)]] מרחיב את גישת הרפרטוארים של המדיה ללמידה וטוען שיחידת הניתוח צריכה להיות היחסים בין פרקטיקות המדיה של הלומד ולא כל מדיום בנפרד; בינה מלאכותית יוצרת פועלת בו-זמנית כמרכיב ברפרטואר, כשותף דיאלוגי וכמתווך בין הלומד לבין מקורות אחרים.
 
 ## AI ככלי הגנתי — טענות והסתייגויות
 

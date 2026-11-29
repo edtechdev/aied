@@ -12,8 +12,8 @@ level: [higher ed, adult learning]
 confidence: high
 connected_resources: [pause-ai-use-self-examination]
 translation_of: concepts/cognitive-surrender
-source_updated: "2026-11-14T08:32:58-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 translation_note: "*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*"
 contributors: [editor]
 ai_assist:
@@ -47,6 +47,8 @@ connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-s
 Kapitulacja to dyspozycja stojąca za najczęstszą porażką w nauce wspieranej przez SI: nie zbyt intensywne korzystanie z narzędzia, lecz branie go za słowo. Strona [[cognitive-offloading|odciążania poznawczego]] zawiera starszy konstrukt i jego dowody, a [[ai-misuse-learning-harm|niewłaściwe korzystanie z SI]] zawiera inwentarz szkód. Ta strona istnieje, ponieważ odrębny klaster prac nazywa i mierzy teraz coś, czego te dwie nie ujmują do końca.
 
 Trzy rzeczy wyróżniają kapitulację. Dotyczy *osądu*, a nie wysiłku: student może spędzić sporo czasu na [[prompt-engineering|promptowaniu]], przeformatowywaniu i dopracowywaniu wyniku, ani raz nie uruchamiając własnego standardu tego, czy wynik jest dobry. Często jest *niewidoczna dla ucznia*: sygnały, które zwykle towarzyszą wysiłkowi - wahanie, niepewność, poczucie, że jeszcze się nie wie - są zwarte przez płynny tekst. I *nie daje się wiarygodnie naprawić samą praktyką ani samymi zachętami*, i tu dowody stają się wyostrzone.
+
+Żadna z tych trzech nie jest tą samą porażką co [[deskilling|utrata umiejętności]], która pyta, jaka zdolność pozostaje po usunięciu pomocy.
 
 ## Odciążanie, nadmierne poleganie, kapitulacja: trzy różne porażki
 

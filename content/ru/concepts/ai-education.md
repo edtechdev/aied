@@ -1,7 +1,7 @@
 ---
 title: "ИИ в образовании"
 created: "2026-10-13T21:00:00-04:00"
-updated: "2026-11-28T20:40:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, teacher-role]
 technology: [generative-ai, intelligent-tutoring, llm]

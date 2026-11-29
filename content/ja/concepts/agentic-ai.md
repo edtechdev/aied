@@ -2,7 +2,7 @@
 connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
 title: エージェンティックAI
 created: "2026-10-10T21:52:44-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 connected_faqs: [ai-agents-support-students-instructors, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 type: concept
 foundations: [agency, agentic-ai, ai-literacy, cognitive-offloading]
@@ -13,7 +13,7 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/agentic-ai
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-24T01:20:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -65,6 +65,11 @@ connected_articles: [adversarial-stress-testing-role-playing-agents, agentic-ai-
 
 ナレッジベースの[[agentic-ai-education-scoping-review|スコーピングレビュー]]は、これまでで最も包括的な分野の統合であり、**474件の研究(2020年–2026年)**を整理したものです。このレビューは、**2025年以降に爆発的に成長**した分野を記録していますが、文献は依然として会議論文が支配的で、[[higher-ed|高等教育]]、[[stem-education|STEM分野]]、テキストベースの指導場面に集中していると述べています。このレビューは、出版動向、研究デザイン、エージェントの役割、AIモデルとアーキテクチャ、エージェンティック能力の6次元、教育理論との統合の程度を分析し、分野のフロンティアと空白に対する道筋を示しています。特に、検討した研究のうち**29%**(474件中138件)しか、システムを教育理論に明示的に根拠づけておらず、技術志向の研究と教授法志向の研究の間の断絶が浮き彫りになっています。
 
+2本目の系統的レビューは、この分野の設計ロジックとエビデンスの質を精査しています。[[raman-agentic-ai-design-logic-evidence-theory-2026|Ramanら(2026)]]は、Scopusのタイトルと抄録から170本の一次論文(2022年–2026年)を、23の設計次元にわたってコーディングしました。
+
+- **理論と自律性は報告されていない。**90.0%はいかなる[[learning-theories|学習理論]]にも基づいておらず、57.1%はエージェントの自律性を特定していません。自律性が明示されている場合、25.9%が半自律的エージェント、14.1%が完全自律的エージェント、2.9%が監督下のエージェントを運用しています。
+- **役割は教育学的な根拠なしに束ねられている。**43.5%は根拠を示さずに1つのエージェントへ複数の役割を割り当てており、単一役割としては評価が最も多い(22.4%)。複数の問題への取り組みは複数の役割を予測します(OR = 3.06、95% CI 1.48–6.03、p = 0.010)。
+- **エビデンス基盤は有効性の主張を支えられない。**比較群を用いているのはわずか11.2%で、レビューの強いエビデンス基準を満たす論文は5本(2.9%)にすぎません。
 ## 役割に基づく分野の見取り図
 
 [[agentic-ai-education-scoping-review|474件のスコーピングレビュー]]と[[kostopoulos-agentic-ai-education-2025|Kostopoulosらの概念的サーベイ]]が研究の広がりと能力を整理するのに対し、[[baradziej-agentic-ai-higher-education-2026|Baradziej (2026)]]は、エージェンティックAIを**それが担う役割**によって整理します。これは、これらのシステムをどこに導入し、どのように統治するかを決めるための[[governance|制度的]]な枠組みです。高等教育の48件の研究を横断して、証拠の重みの順に6つの役割が浮かび上がりました。パーソナライズされた学習と適応的指導(48件中18件)、[[automated-assessment|自動評価]]とフィードバック(12件)、指導支援と拡張(11件)、運営と[[student-support-and-success|学生支援]](8件)、カリキュラム設計と人材ニーズの整合(5件)、研究支援と学術業務(4件)です。役割という視点は、あらゆる導入場面で再発する設計上の選択を前景化します。人間が瞬間ごとにどれだけの制御を保持するか(「Copilot(副操縦士)」の関係)と、エージェントがどれだけを所有するか(「Autopilot(自動操縦)」の関係)です。これは、エージェントが学習に足場かけを行うのか取って代わるのかを決める、自律性の軸です。

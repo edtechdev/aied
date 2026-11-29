@@ -10,9 +10,9 @@ audience: [librarians, instructors, learners, curriculum designers]
 level: [higher ed, k 12, adult learning]
 page_kind: [synthesis]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-25T21:00:12-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed]
-connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026]
+connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026, ayres-critical-ai-literacies-media-literacy-2026, kreutz-media-repertoires-2026]
 ---
 
 *Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*
@@ -70,6 +70,10 @@ Utemeljiteljska pitanja medijske pismenosti pretpostavljala su stvaratelja s nam
 **Personalizirani argument trenutačan je model prijetnje uvjeravanjem.** [[salvi-conversational-persuasiveness-gpt4-2025|Salvi i sur. (2025.)]] randomizirali su 900 odraslih Amerikanaca u desetominutne internetske debate protiv čovjeka ili GPT-4, sa ili bez šest uobičajenih demografskih polja. Nepersonalizirani GPT-4 statistički se nije razlikovao od ljudske protivnice, dok je personalizirani GPT-4 povećao vjerojatnost slaganja nakon rasprave za 81,2 % i bio uvjerljiviji u 64,4 % slučajeva. Sudionici su prepoznali protivnika umjetne inteligencije u otprilike tri od četiri debate, ali su se još više pomaknuli kada su vjerovali da je protivnik umjetna inteligencija, pa prepoznavanje izvora nije djelovalo kao cjepivo. Manipulacija je bila nevidljiva u prozi: mjere stila slabo su se razlikovale među uvjetima, što premješta prednost na to koji su argumenti odabrani, a ne na to kako su napisani.
 
 Kurikularni dokazi upućuju na to da škole nisu sustigle. Stručni intervjui opisuju [[teacher-education|obuku nastavnika]] kao ograničavajući čimbenik, a ne otpor studenata, i zagovaraju uokvirivanje kroz [[critical-pedagogy|kritičku pedagogiju]] koje vrednovanje tretira kao etičku i participativnu praksu, a ne kao obuku za alate. Naručeno izvješće za javne medijske servise utvrdilo je da se ponuda za mlade od 14 do 19 godina naginje funkcionalnim UI vještinama i odmiče od kritičkog vrednovanja, unatoč pregledu više od 40 okvira i intervjuima s 35 stručnjaka ([[ai-literacies-young-adults-2025|izvješće o UI pismenostima, 2025.]]).
+
+Slučaj preplitanja sada je izravno argumentiran. [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] tretira kritičke pismenosti o umjetnoj inteligenciji kao medijske pismenosti, a njegova razredna metoda, *ispovjedni pregled sučelja*, traži od studenata da analiziraju transkript chatbota kao što bi analizirali reklamu, imenujući njegove znakove, implicirane tvrdnje, emocionalne poluge i vjerojatne poticaje.
+
+[[kreutz-media-repertoires-2026|Kreutz (2026)]] proširuje pristup medijskih repertoara na učenje i tvrdi da bi se analiza trebala usredotočiti na odnose među medijskim praksama studenta, a ne na svaki medij zasebno; generativna umjetna inteligencija djeluje istovremeno kao element repertoara, kao dijaloški partner i kao posrednik između studenta i drugih izvora.
 
 ## UI kao obrambeni alat — tvrdnje i ograde
 

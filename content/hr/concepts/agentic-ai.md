@@ -12,8 +12,8 @@ level: [higher ed, k 12]
 confidence: high
 connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
 translation_of: concepts/agentic-ai
-source_updated: "2026-11-22T12:10:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-24T01:20:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 translation_note: "*Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*"
 contributors: [editor]
 ai_assist:
@@ -64,6 +64,12 @@ Radni primjer razlikovanja granicu čini konkretnom. Statični chatbot za česta
 ## Područje: brzo širenje i sadašnji oblik
 
 [[agentic-ai-education-scoping-review|Pregled opsega]] u ovoj bazi znanja - najobuhvatnija sinteza područja do danas, koja mapira **474 studije (2020-2026)** - dokumentira područje koje **eksplozivno raste od 2025.**, ali čijom literaturom još dominiraju konferencijski radovi koncentrirani na [[higher-ed|visoko obrazovanje]], [[stem-education|STEM discipline]] i tekstualne tutorske scenarije. Pregled analizira obilježja objavljivanja, dizajne studija, uloge agenata, modele i arhitekture umjetne inteligencije, šest dimenzija agentske sposobnosti te mjeru integracije obrazovne teorije, pružajući kartu za fronte i praznine područja. Značajno je da je samo **29% pregledanih studija** (138 od 474) izričito utemeljilo svoje sustave u obrazovnoj teoriji, što otkriva disciplinarni jaz između tehnički usmjerenog i pedagoški usmjerenog rada.
+
+Drugi sustavni pregled revidira logiku dizajna područja i kvalitetu njegovih dokaza. [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman i sur. (2026)]] kodirali su 170 primarnih radova prema naslovima i sažecima u Scopusu (2022–2026) kroz 23 dimenzije dizajna.
+
+- **Teorija i autonomija ostaju neprijavljene.** 90,0 % ne oslanja se ni na jednu [[learning-theories|teoriju učenja]], a 57,1 % ostavlja autonomiju agenta nespecificiranom. Gdje je autonomija navedena, 25,9 % koristi poluautonomne agente, 14,1 % potpuno autonomne i 2,9 % nadzirane.
+- **Uloge se grupiraju bez pedagoškog argumenta.** 43,5 % dodjeljuje jednom agentu nekoliko uloga bez obrazloženja, dok je procjena najčešća pojedinačna uloga (22,4 %). Rješavanje više problema predviđa više uloga (OR = 3,06, 95% CI 1,48-6,03, p = 0,010).
+- **Dokazna baza ne može nositi tvrdnje o učinkovitosti.** Samo 11,2 % koristi usporednu skupinu, a 5 radova (2,9 %) zadovoljava kriterije pregleda za jake dokaze.
 
 ## Karta područja prema ulogama
 

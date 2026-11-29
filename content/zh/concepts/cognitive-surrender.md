@@ -1,7 +1,7 @@
 ---
 title: 认知投降
 created: "2026-09-20T15:37:15-04:00"
-updated: "2026-11-18T03:40:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -13,7 +13,7 @@ connected_faqs: [reducing-over-reliance, verify-ai-output, does-ai-help-students
 connected_resources: [pause-ai-use-self-examination]
 confidence: high
 translation_of: concepts/cognitive-surrender
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -47,6 +47,8 @@ connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-s
 投降是 AI 支持的学习中最常见的失败背后的那种倾向：不是把工具用得太多，而是把它的说法当真。[[cognitive-offloading]]页面承载这个较旧的构念及其证据，[[ai-misuse-learning-harm|AI 误用]]页面承载伤害清单。本页之所以存在，是因为一批独立的研究工作现在命名并测量了这两者都没能完全捕捉到的某种东西。
 
 有三件事把投降区分出来。它关乎*判断*，而非努力：一个学生可以花大量时间[[prompt-engineering|提示]]、重组格式、打磨输出，却从未启用过自己的标准去判断这份输出好不好。它常常*对学习者不可见*：通常伴随努力而出现的信号 —— 犹豫、不确定、"还不知道"的感觉 —— 被流畅的文本短路了。而且它*无法仅靠练习或激励可靠地纠正*，这正是证据指向最锋利的地方。
+
+这三者中没有一个是与[[deskilling|去技能化]]相同的失败——去技能化问的是，当辅助被撤走之后还剩下什么能力。
 
 ## 卸载、过度依赖、投降：三种不同的失败
 

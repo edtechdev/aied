@@ -10,9 +10,9 @@ audience: [librarians, instructors, learners, curriculum designers]
 level: [higher ed, k 12, adult learning]
 page_kind: [synthesis]
 confidence: high
-updated: "2026-11-22T16:05:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-25T21:00:12-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-11-22"
     agent: hermes-agent
 connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed]
-connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026]
+connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026, ayres-critical-ai-literacies-media-literacy-2026, kreutz-media-repertoires-2026]
 ---
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
@@ -70,6 +70,10 @@ connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif
 **الجدل القائل بأن الحجج المضللة تُبنى من خصائص سطحية لا مضامينها.** [[salvi-conversational-persuasiveness-gpt4-2025|Salvi وآخرون (2025)]] وزّعوا 900 بالغ أمريكي عشوائيًا على مناظرات مدتها عشر دقائق ضد إنسان أو GPT-4، مع إعطاء ستة حقول ديموغرافية عادية أو دونها. فكان GPT-4 غير المخصص مُتساويًا إحصائيًا مع الخصم البشري، بينما رفع GPT-4 المخصص احتمال الموافقة بعد المناظرة بنسبة 81.2% وكان الأكثر إقناعًا في 64.4% من الأحيان. وقد ميّز المشاركون الخصم بالذكاء الاصطناعي في نحو ثلاث مناظرات من أربع، ومع ذلك انزاحوا أكثر حين اعتقدوا أن الخصم ذكاء اصطناعي، فالكشف عن المصدر لم ينجح بوصفه تطعيمًا. وكان التلاعب خفيًا في النثر: لم تختلف مقاييس الأسلوب اختلافًا يُذكر بين الشروط، مما يضع الميزة في الحجج المختارة لا في كيفية كتابتها.
 
 تشير أدلة المناهج إلى أن المدارس لم تلحق بالركب. تصف مقابلات الخبراء [[teacher-education|تدريب المعلمين]] بأنه القيد الحاسم لا مقاومة الطلاب، وتدعو إلى تأطير [[critical-pedagogy]] يتعامل مع التقييم كممارسة أخلاقية تشاركية بدلًا من تدريب على الأدوات. ووجد تقرير مكلَّف لوسائل الإعلام العامة أن ما يُتاح للفئة 14–19 عامًا يميل نحو مهارات الذكاء الاصطناعي الوظيفية وبعيدًا عن التقييم النقدي، رغم مراجعته أكثر من 40 إطارًا ومقابلته 35 خبيرًا ([[ai-literacies-young-adults-2025|the AI literacies report, 2025]]).
+
+وقد جرى الآن عرض قضية التضفير مباشرةً. يتعامل [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] مع ثقافات الذكاء الاصطناعي النقدية بوصفها ثقافات إعلامية، وتطلب طريقته الصفية، *مراجعة الواجهة الاعترافية*، من المتعلمين أن يحللوا نص محادثة مع روبوت دردشة كما يحللون إعلانًا، بتسمية إشاراته وادعاءاته الضمنية وروافعه العاطفية وحوافزه المحتملة.
+
+يمدّ [[kreutz-media-repertoires-2026|Kreutz (2026)]] مقاربة المخزون الإعلامي إلى التعلم، ويرى أن وحدة التحليل ينبغي أن تكون العلاقات بين ممارسات المتعلم الإعلامية لا كل وسيط على حدة؛ فالذكاء الاصطناعي التوليدي يعمل في الوقت نفسه عنصرًا في المخزون، وشريكًا حواريًا، ووسيطًا بين المتعلم ومصادر أخرى.
 
 ## الذكاء الاصطناعي أداة دفاعية — الادعاءات والتحفظات
 

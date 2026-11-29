@@ -1,7 +1,7 @@
 ---
 title: "তথ্য ও মিডিয়া সাক্ষরতা এবং এআই"
 created: "2026-11-05T04:08:36-05:00"
-updated: "2026-11-25T08:43:41-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 type: concept
 foundations: [information-and-media-literacy, ai-literacy, critical-thinking, academic-integrity]
 pedagogy: [critical-pedagogy]
@@ -13,9 +13,9 @@ page_kind: [synthesis]
 confidence: high
 contributors: [editor]
 connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed]
-connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026, ayres-critical-ai-literacies-media-literacy-2026]
+connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026, ayres-critical-ai-literacies-media-literacy-2026, kreutz-media-repertoires-2026]
 translation_of: concepts/information-and-media-literacy
-source_updated: "2026-11-24T10:45:00-05:00"
+source_updated: "2026-11-25T21:00:12-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: tencent/hy4-flash:free
@@ -67,6 +67,8 @@ ai_assist:
 পাঠ্যক্রমের প্রমাণ ইঙ্গিত করে যে স্কুলগুলো তাল মিলিয়ে উঠতে পারেনি। বিশেষজ্ঞ সাক্ষাৎকারে [[teacher-education|শিক্ষক প্রশিক্ষণ]]-কে শিক্ষার্থীদের বিরোধিতার বদলে বাঁধা হিসেবে বর্ণনা করা হয়েছে, এবং এমন একটি [[critical-pedagogy|সমালোচনামূলক শিক্ষাদান]] কাঠামোর পক্ষে মত দেওয়া হয়েছে যা মূল্যায়নকে হাতিয়ার প্রশিক্ষণের বদলে নৈতিক ও অংশগ্রহণমূলক অনুশীলন হিসেবে দেখে। পাবলিক সার্ভিস মিডিয়ার জন্য কমিশন করা একটি প্রতিবেদনে 14–19 বছর বয়সীদের জন্য প্রদান কার্যকরী এআই দক্ষতার দিকে ঝুঁকে পড়েছে এবং সমালোচনামূলক মূল্যায়ন থেকে দূরে সরে গেছে, যদিও 40টির বেশি কাঠামো পর্যালোচনা ও 35 জন বিশেষজ্ঞের সাক্ষাৎকার নেওয়া হয়েছে ([[ai-literacies-young-adults-2025|the AI literacies report, 2025]])।
 
 এই বিনুনির পক্ষে যুক্তি এখন সরাসরি উপস্থাপন করা হয়েছে। [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] সমালোচনামূলক এআই সাক্ষরতাকে মিডিয়া সাক্ষরতা হিসেবে দেখেন, এবং তার শ্রেণিকক্ষ পদ্ধতি, *স্বীকারোক্তিমূলক ইন্টারফেস অডিট*, শিক্ষার্থীদের একটি চ্যাটবট কথোপকথনকে বিজ্ঞাপনের মতো বিশ্লেষণ করতে বলে — এর ইঙ্গিত, অন্তর্নিহিত দাবি, আবেগপ্রবণ কৌশল এবং সম্ভাব্য প্রণোদনা নামকরণ করে।
+
+[[kreutz-media-repertoires-2026|Kreutz (2026)]] মিডিয়া রেপার্টোয়ার পদ্ধতিকে শিখনে প্রসারিত করেন এবং যুক্তি দেন যে বিশ্লেষণের একক প্রতিটি মাধ্যম নয়, বরং শিক্ষার্থীর মিডিয়া চর্চাগুলোর মধ্যকার সম্পর্ক হওয়া উচিত; উৎপাদক এআই একই সঙ্গে রেপার্টোয়ারের উপাদান, সংলাপমূলক সহযোগী এবং শিক্ষার্থী ও অন্যান্য উৎসের মধ্যে মধ্যস্থতাকারী হিসেবে কাজ করে।
 
 ## প্রতিরক্ষামূলক হাতিয়ার হিসেবে এআই — দাবি ও সতর্কতা
 

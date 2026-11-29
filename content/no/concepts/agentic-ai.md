@@ -12,8 +12,8 @@ level: [higher ed, k 12]
 confidence: high
 connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
 translation_of: "concepts/agentic-ai"
-source_updated: "2026-11-22T12:10:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-24T01:20:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 translation_note: "*Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare.*"
 contributors: [editor]
 ai_assist:
@@ -65,6 +65,11 @@ En gjennomarbeidet diskriminator gjør grensen konkret. En statisk FAQ-chatbot s
 
 Kunnskapsbasens [[agentic-ai-education-scoping-review|hurtiggjennomgang]] - den mest omfattende syntesen av feltet til dags dato, med kartlegging av **474 studier (2020-2026)** - dokumenterer et felt som har vokst **eksplosivt siden 2025**, men hvis litteratur fortsatt domineres av konferanseartikler konsentrert i [[higher-ed]], [[stem-education|STEM-fag]] og tekstbaserte veiledningsscenarier. Gjennomgangen analyserer publikasjonsegenskaper, studiedesign, agentroller, AI-modeller og arkitekturer, seks dimensjoner av agentisk kapabilitet og graden av integrering av utdanningsteori, og gir et kart over feltets fronter og hull. Merkverdig var bare **29 % av de gjennomgåtte studiene** (138 av 474) eksplisitt forankret i utdanningsteori, noe som avdekker et faglig skille mellom teknisk orientert og pedagogisk orientert arbeid.
 
+En andre systematisk gjennomgang gransker feltets designlogikk og evidenskvalitet. [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al. (2026)]] kodet 170 primærartikler fra Scopus-titler og -sammendrag (2022–2026) på tvers av 23 designdimensjoner.
+
+- **Teori og autonomi rapporteres ikke.** 90,0 % bygger ikke på noen [[learning-theories|læringsteori]], og 57,1 % lar agentens autonomi være uspesifisert. Der autonomi er oppgitt, bruker 25,9 % semi-autonome agenter, 14,1 % fullt autonome og 2,9 % agenter under tilsyn.
+- **Roller slås sammen uten et pedagogisk argument.** 43,5 % gir én agent flere roller uten begrunnelse, mens vurdering er den vanligste enkeltrollen (22,4 %). Å adressere flere problemer forutsier flere roller (OR = 3,06, 95 % KI 1,48–6,03, p = 0,010).
+- **Evidensgrunnlaget kan ikke bære påstander om effekt.** Bare 11,2 % bruker en sammenligningsgruppe, og 5 artikler (2,9 %) oppfyller gjennomgangens kriterier for sterkt bevis.
 ## Et rollet kart over feltet
 
 Der [[agentic-ai-education-scoping-review|hurtiggjennomgangen av 474 studier]] og [[kostopoulos-agentic-ai-education-2025|Kostopoulos et al.s konseptuelle oversikt]] kartlegger forskningsbredde og kapabilitet, organiserer [[baradziej-agentic-ai-higher-education-2026|Baradziej (2026)]] agentisk AI etter **rollen den spiller** - en [[governance|institusjonell]] innramming for å avgjøre hvor disse systemene skal tas i bruk og styres. På tvers av 48 studier fra høyere utdanning framtrer seks roller i rekkefølge etter evidensvekt: tilpasset læring og adaptiv veiledning (18/48), [[automated-assessment]] og tilbakemelding (12), undervisningsassistanse og -forsterkning (11), administrativ og [[student-support-and-success|elevstøtte]] (8), læreplansdesign og arbeidsmarkedsalignering (5), og forskningsstøtte og akademisk drift (4). Rollelinsen løfter fram et designvalg som går igjen i hver utrulling: hvor mye løpende kontroll mennesket beholder (en «Copilot»-relasjon) kontra hvor mye agenten eier (en «Autopilot»-relasjon) - den autonomiaksen som avgjør om en agent stillaser læring eller fortrenger den.

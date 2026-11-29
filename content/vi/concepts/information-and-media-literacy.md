@@ -10,9 +10,9 @@ audience: [librarians, instructors, learners, curriculum designers]
 level: [higher ed, k 12, adult learning]
 page_kind: [synthesis]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-25T21:00:12-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed]
-connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026]
+connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026, ayres-critical-ai-literacies-media-literacy-2026, kreutz-media-repertoires-2026]
 ---
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
@@ -70,6 +70,10 @@ Các câu hỏi khai sinh của năng lực truyền thông giả định có m�
 **Lập luận được cá nhân hóa là mô hình mối đe dọa thuyết phục hiện nay.** [[salvi-conversational-persuasiveness-gpt4-2025|Salvi và cộng sự (2025)]] phân ngẫu nhiên 900 người trưởng thành Hoa Kỳ vào các cuộc tranh luận trực tuyến mười phút với một con người hoặc GPT-4, có hoặc không có sáu trường nhân khẩu học thông thường. GPT-4 không cá nhân hóa không phân biệt được về mặt thống kê với đối thủ con người, trong khi GPT-4 cá nhân hóa nâng tỷ lệ đồng ý sau tranh luận lên 81.2% và thuyết phục hơn 64.4% số lần. Người tham gia nhận ra đối thủ là AI ở khoảng ba trong bốn cuộc tranh luận, nhưng lại dịch chuyển xa hơn khi họ tin đối thủ là AI, nên việc phát hiện nguồn không hoạt động như miễn dịch. Sự thao túng không hiện ra trong văn bản: các thước đo phong cách khác biệt ít giữa các điều kiện, định vị lợi thế ở những lập luận được chọn chứ không phải ở cách chúng được viết.
 
 Bằng chứng về chương trình giảng dạy cho thấy các trường chưa theo kịp. Các cuộc phỏng vấn chuyên gia mô tả [[teacher-education|đào tạo giáo viên]] là ràng buộc chặt chẽ chứ không phải sự phản kháng của sinh viên, và lập luận cho một định khung [[critical-pedagogy|sư phạm phản biện]] coi đánh giá là thực hành đạo đức và có tham gia thay vì đào tạo công cụ. Một báo cáo đặt hàng cho truyền thông phục vụ công phát hiện việc cung cấp cho lứa 14–19 tuổi nghiêng về các kỹ năng AI chức năng và xa rời đánh giá phản biện, dù đã xem xét hơn 40 khuôn khổ và phỏng vấn 35 chuyên gia ([[ai-literacies-young-adults-2025|báo cáo về năng lực AI, 2025]]).
+
+Lập luận về sự bện chặt giờ đã được trình bày trực tiếp. [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] coi các năng lực AI phản biện như năng lực truyền thông, và phương pháp lớp học của bài báo, *cuộc kiểm toán giao diện mang tính thú nhận*, yêu cầu người học phân tích bản ghi cuộc trò chuyện với chatbot như cách họ phân tích một quảng cáo, gọi tên các dấu hiệu, tuyên bố ngầm, đòn bẩy cảm xúc và động cơ thúc đẩy có khả năng của nó.
+
+[[kreutz-media-repertoires-2026|Kreutz (2026)]] mở rộng cách tiếp cận kho tàng truyền thông sang việc học và cho rằng đơn vị phân tích nên là các quan hệ giữa những thực hành truyền thông của người học chứ không phải từng phương tiện; AI sinh tạo đồng thời hoạt động như một phần tử của kho tàng, một đối tác đối thoại và một trung gian giữa người học với các nguồn khác.
 
 ## AI như một công cụ phòng thủ — các khẳng định và lưu ý
 

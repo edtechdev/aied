@@ -1,7 +1,7 @@
 ---
 title: Когнитивная капитуляция
 created: "2026-10-13T20:20:00-04:00"
-updated: "2026-11-28T20:20:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]

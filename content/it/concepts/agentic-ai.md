@@ -12,8 +12,8 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 translation_of: "concepts/agentic-ai"
-updated: "2026-11-22T12:30:00-05:00"
-source_updated: "2026-11-22T12:10:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
+source_updated: "2026-11-24T01:20:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -69,6 +69,12 @@ Un discriminatore applicato rende concreta la linea. Un chatbot FAQ statico che 
 ## Il campo: rapida espansione e forma attuale
 
 La [[agentic-ai-education-scoping-review|revisione d'ambito]] della knowledge base — la sintesi più completa del campo ad oggi, che mappa **474 studi (2020–2026)** — documenta un campo cresciuto **in modo esplosivo dal 2025**, ma la cui letteratura è ancora dominata da articoli di conferenza concentrati nell'[[higher-ed|istruzione superiore]], nelle discipline [[stem-education|STEM]] e negli scenari di tutoraggio basati su testo. La revisione analizza le caratteristiche delle pubblicazioni, i disegni di studio, i ruoli degli agenti, i modelli e le architetture di IA, sei dimensioni della capacità agentica e il grado di integrazione della teoria educativa, fornendo una roadmap delle frontiere e delle lacune del campo. In particolare, solo il **29% degli studi revisionati** (138 su 474) fondavano esplicitamente i propri sistemi su teoria educativa, esponendo una divisione disciplinare tra lavoro orientato alla tecnica e lavoro orientato alla pedagogia.
+
+Una seconda revisione sistematica verifica la logica di progettazione del campo e la qualità delle sue evidenze. [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al. (2026)]] hanno codificato 170 articoli primari da titoli e abstract Scopus (2022–2026) su 23 dimensioni di progettazione.
+
+- **Teoria e autonomia non vengono riportate.** Il 90,0% non si basa su alcuna [[learning-theories|teoria dell'apprendimento]], e il 57,1% lascia non specificata l'autonomia dell'agente. Dove l'autonomia è indicata, il 25,9% impiega agenti semi-autonomi, il 14,1% pienamente autonomi e il 2,9% supervisionati.
+- **I ruoli vengono accorpati senza un'argomentazione pedagogica.** Il 43,5% assegna più ruoli a un solo agente senza giustificazione, mentre la valutazione è il ruolo singolo più comune (22,4%). Affrontare più problemi predice più ruoli (OR = 3,06, IC al 95% 1,48-6,03, p = 0,010).
+- **La base di evidenze non regge affermazioni di efficacia.** Solo l'11,2% usa un gruppo di confronto, e 5 articoli (2,9%) soddisfano i criteri di evidenza forte della revisione.
 
 ## Una mappa del campo basata sui ruoli
 

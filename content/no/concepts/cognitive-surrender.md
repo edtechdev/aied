@@ -12,8 +12,8 @@ level: [higher ed, adult learning]
 connected_resources: [pause-ai-use-self-examination]
 confidence: high
 translation_of: "concepts/cognitive-surrender"
-source_updated: "2026-11-14T08:32:58-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 translation_note: "*Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare.*"
 contributors: [editor]
 ai_assist:
@@ -47,6 +47,8 @@ connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-s
 Overgivelse er disposisjonen bak den vanligste svikten i AI-støttet studium: ikke å bruke verktøyet for mye, men å ta det på ordet. Siden om [[cognitive-offloading]] holder det eldre konstruktet og dets evidens, og [[ai-misuse-learning-harm|misbruk av AI]] holder skadeinventaret. Denne siden finnes fordi en egen klynge arbeid nå navngir og måler noe de to ikke helt fanger.
 
 Tre ting skiller overgivelse. Det handler om *dømmekraft*, ikke innsats: en elev kan bruke betydelig tid på [[prompt-engineering|prompting]], omformatering og raffinering av resultat uten en eneste gang å hente fram sin egen standard for hvorvidt resultatet er noe bra. Det er ofte *usynlig for eleven*: signalene som normalt følger innsats - nøling, usikkerhet, følelsen av å ennå ikke vite - kortsluttes av flytende tekst. Og det *rettes ikke pålitelig opp av praksis eller insentiver alene*, og det er der evidensen blir spiss.
+
+Ingen av de tre er den samme svikten som [[deskilling|ferdighetstap]], som spør hvilken kompetanse som er igjen når hjelpen fjernes.
 
 ## Avlasting, overavhengighet, overgivelse: tre forskjellige svikter
 

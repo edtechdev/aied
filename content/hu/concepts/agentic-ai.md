@@ -12,8 +12,8 @@ level: [higher ed, k 12]
 confidence: high
 connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
 translation_of: "concepts/agentic-ai"
-source_updated: "2026-11-22T12:10:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-24T01:20:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 translation_note: "*Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*"
 contributors: [editor]
 ai_assist:
@@ -65,6 +65,12 @@ Egy kidolgozott megkülönböztető példa konkréttá teszi a határt. Egy stat
 ## A terület: rohamos bővülés és mai alakja
 
 A tudásbázis [[agentic-ai-education-scoping-review|áttekintő tanulmánya]], a terület eddigi legátfogóbb szintézise, amely **474 tanulmányt (2020-2026)** térképez fel, olyan területet dokumentál, amely **2025 óta robbanásszerűen nőtt**, de szakirodalmát még mindig a konferenciadolgozatok uralják, túlnyomórészt a [[higher-ed|felsőoktatásban]], a [[stem-education|STEM-tantárgyakban]] és szövegalapú tutorálási forgatókönyvekben. Az áttekintés elemzi a publikációs jellemzőket, a vizsgálati terveket, az ágensszerepeket, az MI-modelleket és -architektúrákat, az ügynöki képesség hat dimenzióját és az oktatáselméleti integráció mértékét, ütemtervet adva a terület határaihoz és hiányaihoz. Figyelemre méltó, hogy **az áttekintett tanulmányoknak csak 29%-a** (474-ből 138) alapozta kifejezetten oktatási elméletre a rendszerét, ami feltárja a technikailag és a pedagógiailag orientált munka közötti tudományági szakadékot.
+
+Egy második szisztematikus áttekintés a terület tervezési logikáját és bizonyítékainak minőségét vizsgálja. [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman és mtsai. (2026)]] 170 elsődleges tanulmányt kódoltak a Scopus címei és absztraktjai alapján (2022–2026) 23 tervezési dimenzió mentén.
+
+- **A teória és az autonómia nem jelenik meg.** A 90,0% semmilyen [[learning-theories|tanuláselméletre]] nem támaszkodik, és a 57,1% nyitva hagyja az ügynök autonómiáját. Ahol az autonómiát megadják, 25,9% félig autonóm ügynököket, 14,1% teljesen autonómokat, 2,9% pedig felügyelt ügynököket használ.
+- **A szerepek pedagógiai érv nélkül csoportosulnak.** A 43,5% indoklás nélkül több szerepet rendel egy ügynökhöz, miközben az értékelés a leggyakoribb önálló szerep (22,4%). Több probléma kezelése több szerepet jelez előre (OR = 3,06, 95% CI 1,48-6,03, p = 0,010).
+- **A bizonyítékbázis nem hordozhat hatékonysági állításokat.** Csak 11,2% használ kontrollcsoportot, és 5 tanulmány (2,9%) felel meg az áttekintés erős bizonyítékra vonatkozó kritériumainak.
 
 ## A terület szerepalapú térképe
 

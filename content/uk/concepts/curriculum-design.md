@@ -1,7 +1,7 @@
 ---
 title: Конструювання навчальної програми
 created: "2026-10-13T21:40:00-04:00"
-updated: "2026-11-28T11:00:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 type: concept
 connected_faqs: [incorporating-ai-literacy]
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role]

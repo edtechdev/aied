@@ -12,8 +12,8 @@ level: [higher ed, k 12]
 confidence: high
 connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
 translation_of: concepts/agentic-ai
-source_updated: "2026-11-22T12:10:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-24T01:20:00-05:00"
+updated: "2026-11-29T02:00:00-05:00"
 translation_note: "*Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*"
 contributors: [editor]
 ai_assist:
@@ -63,6 +63,12 @@ En gennemarbejdet diskriminator gør grænsen konkret. En statisk FAQ-chatbot, d
 ## Feltet: hurtig vækst og nuværende form
 
 Vidensbasens [[agentic-ai-education-scoping-review|scoping review]], den mest omfattende syntese af feltet til dato, som kortlægger **474 studier (2020-2026)**, dokumenterer et felt, der er **eksploderet siden 2025**, men hvis litteratur stadig domineres af konferenceartikler koncentreret om [[higher-ed|højere uddannelse]], [[stem-education|STEM-fag]] og tekstbaserede vejledningsscenarier. Reviewet analyserer publikationskarakteristika, studiedesigns, agentroller, AI-modeller og arkitekturer, seks dimensioner af agentbaseret kapabilitet og omfanget af uddannelsesteoretisk integration og giver dermed et kort over feltets fronter og huller. Bemærkelsesværdigt var kun **29 % af de gennemgåede studier** (138 af 474) eksplicit forankret i uddannelsesteori, hvilket blotlægger et fagligt skel mellem teknisk orienteret og pædagogisk orienteret arbejde.
+
+En anden systematisk gennemgang reviderer feltets designlogik og evidenskvalitet. [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al. (2026)]] kodede 170 primære artikler ud fra Scopus-titler og -abstracts (2022–2026) på tværs af 23 designdimensioner.
+
+- **Teori og autonomi rapporteres ikke.** 90,0 % bygger ikke på nogen [[learning-theories|læringsteori]], og 57,1 % lader agentens autonomi være uspecificeret. Hvor autonomien er angivet, anvender 25,9 % semi-autonome agenter, 14,1 % fuldt autonome og 2,9 % overvågede.
+- **Roller samles uden et pædagogisk argument.** 43,5 % tildeler én agent flere roller uden begrundelse, mens vurdering er den mest almindelige enkeltrolle (22,4 %). At håndtere flere problemer forudsiger flere roller (OR = 3,06, 95 % CI 1,48-6,03, p = 0,010).
+- **Evidensgrundlaget kan ikke bære effektpåstande.** Kun 11,2 % anvender en sammenligningsgruppe, og 5 artikler (2,9 %) opfylder gennemgangens kriterier for stærk evidens.
 
 ## Et rollebaseret kort over feltet
 
