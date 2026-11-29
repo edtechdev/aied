@@ -28,7 +28,7 @@ type: faq
 
 Onyesho la muuzaji linadumu dakika arobaini. Wakala anasoma mtaala, anaandika rasimu ya maswali ya wiki ijayo, anaweka alama kwa wanafunzi watatu ambao hawajafungua usomaji, na anajitolea kuwatumia barua pepe. Makamu wako wa chuo anataka uamuzi wa leseni kabla ya mwisho wa mwezi.
 
-[[agentic-ai|Wakala]] hupanga, huita zana, huhifadhi muktadha, hugawanya kazi katika kazi ndogo ndogo na hujibadilisha katika zamu mbalimbali, jambo ambalo ni zaidi ya kile [[conversational-ai|chatbot]] hufanya. Majukumu ya upande wa mwanafunzi na upande wa mkufunzi ambayo hilo linafungua ni halisi. Ushahidi hauonyeshi kwamba uhuru zaidi huzalisha kujifunza zaidi: katika utafiti mmoja wa uso kwa uso uliopo hapa, wakala na chatbot walilingana. Weka uhuru pale ambapo mtu hukagua matokeo, acha upangaji ukiwa kwa mwanafunzi, na pima ubora wa ufundishaji kwa rubriki yako mwenyewe.
+[[agentic-ai|Wakala]] hupanga, huita zana, huhifadhi muktadha, hugawanya kazi katika kazi ndogo ndogo na hujibadilisha katika zamu mbalimbali, jambo ambalo ni zaidi ya kile [[conversational-ai|chatbot]] hufanya. Majukumu ya upande wa mwanafunzi na upande wa mkufunzi ambayo hilo linafungua ni halisi. Ushahidi hauonyeshi kwamba uhuru zaidi huzalisha kujifunza zaidi: katika utafiti mmoja wa uso kwa uso uliopo hapa, wakala na chatbot walilingana. Weka uhuru pale ambapo mtu hukagua matokeo, acha upangaji ukiwa kwa mwanafunzi, na pima ubora wa ufundishaji kwa [[rubrics|rubriki]] yako mwenyewe.
 
 ## Toleo fupi
 

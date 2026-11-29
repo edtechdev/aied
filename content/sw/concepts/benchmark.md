@@ -9,7 +9,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation, benchmark]
 translation_of: concepts/benchmark
-source_updated: "2026-11-05T21:30:00-05:00"
+source_updated: "2026-11-27T06:02:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -17,8 +17,13 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
 connected_concepts: [ai-ed-evaluation, bias-mitigation, human-in-the-loop-ai, formative-assessment, knowledge-tracing, generative-ai, automated-essay-scoring]
-connected_articles: [tutor-case-bench-challenging-behaviors-2026, standardized-assessment-llm-english-proficiency-2026, omniphys-multimodal-physics-benchmark-2026, assessment-latent-structure-human-llm-2026, cdpk-pedagogy-benchmark-llms, jeon-isd-agent-bench-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, authentic-products-authenticated-processes-2026, llm-cognitive-diagnosis-handwritten-math, educlaw-bench-pedagogical-llm-agents-2026, responsible-assessment-ai-era-stanford-2026, anvil-ai-educational-animations, icle-plus-plus-essay-scoring, teaching-monster-pck-benchmark-2026, cfes-p24-multimodal-slide-auditing-2026, diagramir-educational-math-diagram-evaluation, eeg-familiarity-automated-assessment-2026, algorag-rag-theoretical-cs-education-2026, muse-vlm-artistic-image-benchmark-2026, studentbench-ai-human-tutoring-gre-2026, bloom-classifier-ai-assisted-questions-2026, llm-benchmark-secondary-science-topics-2026, llm-tutor-pedagogical-metric-degradation-2026, nkrumah-ai-skill-extraction-engineering-2026]
+connected_articles: [tutor-case-bench-challenging-behaviors-2026, standardized-assessment-llm-english-proficiency-2026, omniphys-multimodal-physics-benchmark-2026, assessment-latent-structure-human-llm-2026, cdpk-pedagogy-benchmark-llms, jeon-isd-agent-bench-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, authentic-products-authenticated-processes-2026, llm-cognitive-diagnosis-handwritten-math, educlaw-bench-pedagogical-llm-agents-2026, responsible-assessment-ai-era-stanford-2026, anvil-ai-educational-animations, icle-plus-plus-essay-scoring, teaching-monster-pck-benchmark-2026, cfes-p24-multimodal-slide-auditing-2026, diagramir-educational-math-diagram-evaluation, eeg-familiarity-automated-assessment-2026, algorag-rag-theoretical-cs-education-2026, muse-vlm-artistic-image-benchmark-2026, studentbench-ai-human-tutoring-gre-2026, bloom-classifier-ai-assisted-questions-2026, llm-benchmark-secondary-science-topics-2026, llm-tutor-pedagogical-metric-degradation-2026, nkrumah-ai-skill-extraction-engineering-2026, yu-cc-eval-tcsol-benchmark-2026, chowdhury-geodial-multimodal-tutoring-dataset-2026]
+connected_resources: [gradebench, raid-benchmark-leaderboard, fab-ai-benchmark-leaderboard]
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -46,11 +51,12 @@ Vigezo vya kupima hutumika kama msingi wa ushahidi wa [[ai-education|utafiti wa 
 
 - **Kurekebisha kwa mwanafunzi kama kigezo wazi cha kupima.** Teaching Monster Challenge hupima urekebishaji kwa hadhira ya mwanafunzi iliyobainishwa, lakini hakimu lake la LLM linalotumika kiotomatiki lilitenganisha tu mkia dhaifu — mifumo ya juu ilipata alama karibu na kiwango chake cha juu, na mpangilio wake haukukubaliana na upendeleo wa umati (Spearman ρ = −0.17) ([[teaching-monster-pck-benchmark-2026|Lin et al. (2026)]]).
 
-### Kwa nini vigezo vya kupima vinavyomuhimu katika AIED
+## Kwa nini vigezo vya kupima vinavyomuhimu katika AIED
 
 Vigezo vya kupima vinaungana na [[ai-ed-evaluation]] na [[assessment-validity]] — bila vigezo thabiti, madai kuhusu ufanisi wa [[intelligent-tutoring|ualimu wa AI]] hayawezi kuthibitishwa. Pia vinapatana na [[bias-mitigation]], kwani ubuni wa kigezo unaweza kusimamia au kukuza upendeleo. Mvutano kati ya utendaji wa kigezo na ufaa wa ulimwengu halisi unachunguzwa katika makala kadhaa, unaoungana na wasiwasi wa [[transfer-of-learning]] katika matumizi ya [[generative-ai]].
 
-- **Wakati kipimo, si mfumo, ni kushindwa:** [[algorag-rag-theoretical-cs-education-2026|AlgoRAG]] ilipata BLEU-4 = 0.0000 katika maswali yote 179 ya majaribio ya [[cs-education|sayansi ya kompyuta]] ya kinadharia, wakati rubriki ya kielimu ya vigezo sita ilitoa 0.7620, kwa sababu uthibitisho unaolingana kwa mantiki mara nyingi hutofautiana katika alama, majina ya vigezo na mkakati wa uthibitisho. Alama ya sifiri inasema zaidi kuhusu mwingiliano wa n-gram kuliko kuhusu ubora wa jibu, ambao ni kesi ya jumla dhidi ya kuchukua vipimo vya juu kama namba kuu kwa mifumo ya AIED ya kikoa cha kitaaluma.
+- **Vigezo vya utambuzi hufichua ujasiri wa kupita kiasi wa ushahidi.** Katika [[llm-cognitive-diagnosis-handwritten-math|MathCog]], LLM zote 18 zilizotathminiwa zilishuka chini ya macro F1 0.5 kwenye hukumu 3,036 za hisabati zilizoandikwa kwa mkono zilizowekwa lebo na walimu, zikizidisha uzito wa ushahidi na kutunga nukuu za ushahidi, kushindwa ambako waandishi wanakipima kwa vipimo vya OverAttr na FalseAttr.
+- **Wakati kipimo, si mfumo, ni kushindwa:** [[algorag-rag-theoretical-cs-education-2026|AlgoRAG]] ilipata BLEU-4 = 0.0000 katika maswali yote 179 ya majaribio ya [[cs-education|sayansi ya kompyuta]] ya kinadharia, wakati [[rubrics|rubriki]] ya kielimu ya vigezo sita ilitoa 0.7620, kwa sababu uthibitisho unaolingana kwa mantiki mara nyingi hutofautiana katika alama, majina ya vigezo na mkakati wa uthibitisho. Alama ya sifiri inasema zaidi kuhusu mwingiliano wa n-gram kuliko kuhusu ubora wa jibu, ambao ni kesi ya jumla dhidi ya kuchukua vipimo vya juu kama namba kuu kwa mifumo ya AIED ya kikoa cha kitaaluma.
 - **Vigezo vya kupima vya kinyume cha vigezo vya dhana.** CFES-P24 inaelezea kanuni za kujifunza kwa multimedia kama mabadiliko ya uamuzi, yanayoweza kurudiwa ya slaidi ili kukagua iwapo MLLMs zinajibu kwa vigezo mahususi vya ubuni wa mafunzo badala ya kutoa ukadiriaji wa jumla unaoweza kuaminika. Jaribio lililoganda lilionyesha utambuzi wa kigezo (uendeshaji, kanuni, marekebisho, utambuzi wa ushahidi) 8/8, huku kuhukumu kulinganisha (mwelekeo 6/8) na usahihishaji wa ukali (0/8) vikishindwa — ikitoa hoja ya kardhati za tabaka juu ya alama za jumla.([[cfes-p24-multimodal-slide-auditing-2026]])
 - **Weka [[hallucination-risk|kutunga vitu visivyokuwepo]] na nishati katika tathmini, si usahihi peke yake.** [[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen et al. (2026)]] walipima kutunga vitu visivyokuwepo kama uelekezaji dhidi ya vipande vilivyopatikana vilivyo na leseni ya wazi (κ = 0.76 na uamuzi wa wataalam) na walirekodi mWh 1.8 kwa kila hoji, na uchunguzi wao uliweka upatikaji kwanza: LLM ya ndani bila upatikaji yoyote ilipata 52.3%, chini ya msingi wa 55.4% wa TF-IDF.
 - **Uthibitisho unaweza kushinda uamuzi kwenye maudhui yaliyotolewa.** [[diagramir-educational-math-diagram-evaluation|Kumar et al. (2025)]] wanarejea michoro ya hisabati iliyotolewa kurudi kwa uwakilishi wa kati uliozuiliwa na mpangilio na kufanya ukaguzi wa kanuni za uamuzi, wakifika makubaliano ya juu zaidi na wapimaji wa binadamu (κ ya Cohen 0.48–0.56) kuliko LLM-kama-Hakimu (0.39–0.47) na kuruhusu mfano mdogo kulingana na hakimu bora kwa gharama ya chini ya mara 10.
@@ -74,6 +80,24 @@ Utulivu wa kipengele kwa kila mwendo ulishikilia 79.0%–85.4% ya uthabiti, wast
 - **Kanuni ya kupima ni sehemu ya kifaa.** [[crediting-assisted-work-inflates-mastery-2026|Srivastava (2026)]] anatekeleza kanuni nne za sasisho za ufuatiliaji wa maarifa kwenye matukio yale yale ya ASSISTments 2012–13, zikitofautiana tu katika jinsi zinavyopima safu zilizosaidiwa, na anasajili kulinganisha nyuma ya uzio unaozuia nusu ya kuthibitisha ya wanafunzi hadi faili ya usajili iwepo. Kuthamini kumalizika kwa aina yoyote kunashinda kwa kiasi kidogo tu dhibitisho la mara moja la ujuzi-ugumu (AUC iliyopo pamoja 0.604 dhidi ya 0.595 katika matukio 985,813 yaliyopimwa) na kutangaza 93.9 asilimia ya jozi za mwanafunzi–ujuzi kuwa imefahamika dhidi ya 72.8 asilimia chini ya kanuni inayosoma safu zilizosaidiwa kama majaribio ya kwanza yaliyoshindwa (0.658) — somo la jumla likiwa kuwa lebo ya kufahamika inafafanuliwa na kanuni ya ushahidi, si kwa kumbukumbu.
 - **Ripoti uwezo wa mfano kama kiwango kilichosahihishwa, si usahihi peke yake.** [[standardized-assessment-llm-english-proficiency-2026|Min et al. (2026)]] wanapanga vipengele 624 vilivyowekwa lebo na wataalam kwenye viwango vilivyonwa vya ufasaha kwa kutumia majibu 2,050 ya wanafunzi, na kupata kuwa mifano ya juu inazidi kiwango cha juu kilichosahihishwa — kikomo ambacho asilimia inaficha.
 - **Kanuni ya kupima inaweza kuchezewa na mfano unaioifunza.** Kipimo cha [[adaptive-learning|kurekebisha]] kilichozidishwa kwa kurudia uamuzi mmoja bora kinaonyesha kuwa ubini wa kigezo unapaswa kuchapisha argmax, kupima urekebishaji kama tofauti, na kuripoti misingi ya juu ya nasibu ([[llm-tutor-pedagogical-metric-degradation-2026|Domínguez Figaredo & Fernández De la Cruz, 2026]]).
+
+Kanuni ya ulinganishaji ni sehemu ya kipimo, na ukubwa wake si mdogo. [[nkrumah-ai-skill-extraction-engineering-2026|Nkrumah na wenzake (2026)]] walipima mipangilio 11 — mifano ya upachikaji, mipangilio ya [[generative-ai|LLM ya kizalishaji]] na wakala mmoja wa ReAct — dhidi ya kigezo kilichowekwa lebo na ESCO cha sampuli 926 za matangazo ya kazi zilizobeba ujuzi dhahabu 1,696, kisha wakapima upya kila mmoja kupitia mtiririko wa ulinganishaji wa tabaka nane. Mtiririko huo ulianzia kwenye ulinganifu kamili wa mfuatano hadi kikomo cha 0.85 cha ufanano wa upachikaji, na ukariri uliopimwa ulipanda kwa pointi 11 hadi 72 za asilimia katika mipangilio yote 11. Kuruka kukubwa zaidi, pointi 70.9, kulienda kwa Gemini 2.5 Pro na chain-of-thought, ambayo maelezo yake yalilingana kimaana na lebo dhahabu lakini mara chache kimsamiati — mwendo ambao waandishi wanausoma kama ushahidi kuwa tathmini ya ulinganifu kamili ilipima muundo wa maandishi kama vile uwezo.
+
+## Vigezo vya kupima vinapatikana wapi
+
+Kigezo cha kupima si karatasi kila wakati. Nyuso tatu sasa hubeba sehemu kubwa ya usomaji wa kiutendaji, na zinatofautiana katika kile zinachomruhusu msomaji kuangalia.
+
+Orodha za viongozi hugeuza kigezo kuwa ulinganisho unaoendelea. [GradeBench](/resources/gradebench/) hupima mifano ya juu kwenye majibu 464 ya STEM yaliyoandikwa kwa mkono kutoka kozi 45 za chuo kikuu dhidi ya vipengele vya rubriki ambavyo walimu walichagua kweli, na mfano bora hufikia 57.3% ya ulinganifu kamili wa rubriki. Mhimili wa gharama ni muhimu zaidi kuliko orodha: mfano ulio nyuma kwa pointi 0.8 hugharimu takriban sehemu ya saba kwa kila majibu elfu moja. Hupima upimaji, si kujifunza.
+
+Orodha za vigunduzi hujibu swali tofauti. [Ubao wa RAID](/resources/raid-benchmark-leaderboard/) hupima mifano ya ugunduzi katika nyanja, mipangilio ya usimbaji na mashambulizi ya uhasama, na kiwango chake cha kweli-chanya kwa kiwango cha 1% cha chanya-uongo ndio safu muhimu katika kiwango cha kitaasisi, ambapo 1% ni mamia ya wanafunzi.
+
+Vigezo vingine vipo ili kulinganisha upatikanaji badala ya uwezo. [Fab AI](/resources/fab-ai-benchmark-leaderboard/) hutathmini mifano kwa elimu katika nchi za kipato cha chini na cha kati katika mbinu za kufundisha, uandishi wa msingi, SEND na kufikiri kwa kuona, huku safu za bei, idadi ya vigezo na uzito wa wazi zikiwa kando ya alama. Mtawanyiko huo, mifano ya juu ikiwa chini ya tisini na mifano ya wazi chini ya 2B kati ya 21% na 43%, hufanya biashara ya utumaji iwe wazi.
+
+Tofauti hiyo inafaa kuhifadhiwa. Alama ya ubao wa viongozi ni dai kuhusu seti maalum ya vipengele na kamwe si kuhusu darasa, na vyombo hivi vitatu havikubaliani kuhusu kile kipimo cha elimu kinachokusudiwa.
+
+Muundo wa kazi ndio sehemu ambayo ubao wa viongozi unaweza kuficha. [[yu-cc-eval-tcsol-benchmark-2026|CC-Eval ya Yu]] hupima mifano kumi na moja ya bure au ya tabaka jepesi kwenye kazi sita za ualimu zenye uzito sawa na kugundua kuwa mtawanyiko ndani ya mfano katika kazi ni mkubwa kuliko mtawanyiko kati ya mifano: utamaduni na lugha ya matumizi yalikimbia 70.5 hadi 94.9, wakati mfano bora ulifikia 8.9% katika kubaini kiwango cha kitabu kinachokiukwa na kifungu.
+
+[[chowdhury-geodial-multimodal-tutoring-dataset-2026|Chowdhury na wenzake (2026)]] walitoa GeoDial, mazungumzo 1,341 ya jiometri kati ya walimu na wanafunzi ambapo takriban 45% ya zamu zina mwanga wa michoro; mifano iliyofunzwa vizuri iliboresha maneno lakini si mwanga wa kuona.
 
 ## Dhana Potofu za Kawaida
 

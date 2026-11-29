@@ -9,13 +9,17 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/personalized-learning
-source_updated: "2026-11-05T21:30:00-05:00"
+source_updated: "2026-11-23T09:46:14-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [adaptive-learning, intelligent-tutoring, student-modeling, knowledge-tracing, cognitive-diagnosis, scaffolding, student-experience, learning-analytics, formative-assessment, summative-assessment, generative-ai, edtech-platform, higher-ed, online-teaching-and-learning, recommender-systems-and-learning-paths]
 connected_articles: [aybar-bellido-genai-individualization-sustainable-higher-ed-2026, bespoke-industry-personalized-lecture-videos-2026, prompt-engineering-personalization-ai-teaching-assistant-2026, turano-ai-tutoring-not-a-monolith-2026, mishra-control-vs-agency-history-2025, khalifeh-redefining-personalized-learning-ai-2026, zhao-deeptutor-agentic-personalized-tutoring-2026, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, ai-powered-personalized-learning-elementary-fractions-2026, ai-coaching-rl-skill-development, personalized-ai-generated-videos-preference-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, graph-its-adaptive-algorithms-2026, instructor-ai-roles-chatgpt-formative-assessment-2026, marked-pedagogies-linguistic-bias-writing-feedback, alsheikh-mapping-ai-integration-higher-education-2026, riedmann-reinforcement-learning-education-review-2026, student-reception-genai-analogies-computing-2026, personalization-paradox-adaptive-learning-emotions-2026, personapath-personalized-learning-paths-2026, govea-sotomayor-personalized-learning-meta-analysis-2026, nawarathne-genai-learning-styles-2026]
@@ -69,6 +73,8 @@ Mapitio ya PRISMA 2020 ya uingiliaji 22 ya elimu ya juu yanaweka msaada wa kujif
 
 [[intelligent-tutoring|Ufundishaji wenye akili]] uko katikati: ITS ni majukwaa ya *kubadilika* ya kawaida yanayotoa mafunzo yaliyobinafsishwa kupitia kuunda mifano yaliyopangwa ya wanafunzi, wakati walezi wenye msingi wa [[llm]] wanabinafsisha kwa mazungumzo. Zote tatu ni wanachama wa upande wa matumizi katika familia ya [[student-modeling|kuunda mifano ya wanafunzi na mafunzo yanayobadilika]] — hutumia uwakilishi wa mwanafunzi unaozalishwa na [[student-modeling|kuunda mifano ya wanafunzi]], [[knowledge-tracing]], na [[cognitive-diagnosis]] ili kuamua kufundisha nini ifuatayo. Tofauti ni muhimu kwa tathmini: masudio yanayotumia "adaptive," "personalized," au "individualized" badala yao (angalia hapa chini) yanaweza kuficha iwapo faida inayodaiwa inatokana na kubadilika kwa wakati halisi, uchaguzi wa mwanafunzi, au kurekebishwa kwa maudhui.
 
+Mapitio ya kimfumo ya 2026 ya masomo 61 ya elimu ya juu yanatoa tofauti hiyo makali ya kijaribio. Udhibiti unaoelekezwa na mwanafunzi, ikimaanisha wanafunzi waliamua lini, nini na vipi kuuliza, uliwekwa kodi katika masomo 46 (75.4%). Mifumo iliyojengwa kwa ajili au iliyobinafsishwa kwa kozi ilionekana katika 10 (16.4%) na marekebisho yanayoendeshwa na mfumo yaliyorekodiwa katika matano (8.2%); uchanganuzi wa unyeti wa mapitio uliacha moja ([[aybar-bellido-genai-individualization-sustainable-higher-ed-2026|Aybar-Bellido na wenzake, 2026]]). Mengi ya kile fasihi inakiita kujifunza kubinafsishwa ni ufikiaji rahisi wa msaidizi wa jumla, si mfano wa mwanafunzi.
+
 ## Changamoto za Kupima
 
 - **Mfumo dhidi ya ubinafsishaji unaohisika** — Mfumo unaweza kubadilika bila mwanafunzi kuhisi kutambuliwa
@@ -97,11 +103,13 @@ Bernstein na Sibia (2026) wanakaza tofauti kati ya ubinafsishaji wa hamu na ubin
 
 Mhimili wa tatu wa ubinafsishaji ni *lengo*, na ni ingizo ambalo wapangaji wa AI washughulikia vibaya zaidi. [[personapath-personalized-learning-paths-2026|Liu et al. (2026)]] walioanisha persona 2,000 za wanafunzi za kisasa na grafu ya sharti la dhana 4,092 ya vitabu 347 na kuwauliza LLM kumi kupanga, hatua kwa hatua, ni maarifa gani mwanafunzi anapaswa kujifunza kufikia kitengo cha lengo kilichotajwa. Mifano ilizalisha mitaala yenye muundo sahihi — DeepSeek-V3.1 ilifika 90.9% kwenye uhalali wa sharti-na-[[hallucination-risk|kutunga]] — huku ikishindwa kuzibadilisha kwa mwanafunzi: uwezo wa kubadilika ulifikia upeo wa 44.7%, kiwango cha mwisho cha kupita cha DeepSeek-V3.1 kilikuwa 29.5% katika Elimu ya Msingi na 14.6% katika Elimu ya Juu, na kuondoa uga wa umahiri kutoka kwa persona kuligharimu hadi pointi 26.1 za asilimia ya uwezo wa kubadilika huku uhalali ukibaki karibu bila kubadilika. Kuzalisha njia nzima kwa mapitio moja badala ya kwa mwingiliano kulipandisha uhalali kwa pointi 30.8 huku ukipunguza uwezo wa kubadilika kwa 28.8. Dai la "personalized" ni dai kuhusu kuitikia hali ya mwanafunzi, na kigezo cha hali ni sehemu ambayo wapangaji hawa wanaweza kuacha bila shida zaidi — mlinganisho wa kihesabu wa wasiwasi wa kupima uliotajwa hapo juu.
 
-Mhimili wa nne ni *hadhira* badala ya mwanafunzi binafsi: [[bespoke-industry-personalized-lecture-videos-2026|Bespoke]] huzalisha upya mhadhara uliopo kwa kikundi cha kitaalamu kilichotajwa (afya, fedha, au nishati), na wataalam wake wapima walitoa alama za juu zaidi kwa pointi 0.32 kwa kina cha ubinafsishaji (3.97 dhidi ya 3.65) huku urekebishaji wa hadhira ukichelewa (3.52). Kurekebisha kwa kundi badala ya mwanafunzi ni aina ya ubinafsishaji ya bei rahisi na ya kudhibitiwa zaidi, lakini rubriki iliyopima ilitathmini ufaafu uliohukumiwa, si matokeo ya mwanafunzi.
+Mhimili wa nne ni *hadhira* badala ya mwanafunzi binafsi: [[bespoke-industry-personalized-lecture-videos-2026|Bespoke]] huzalisha upya mhadhara uliopo kwa kikundi cha kitaalamu kilichotajwa (afya, fedha, au nishati), na wataalam wake wapima walitoa alama za juu zaidi kwa pointi 0.32 kwa kina cha ubinafsishaji (3.97 dhidi ya 3.65) huku urekebishaji wa hadhira ukichelewa (3.52). Kurekebisha kwa kundi badala ya mwanafunzi ni aina ya ubinafsishaji ya bei rahisi na ya kudhibitiwa zaidi, lakini [[rubrics|rubriki]] iliyopima ilitathmini ufaafu uliohukumiwa, si matokeo ya mwanafunzi.
 
 Ubinafsishaji unaweza kuzidi mwasilishaji wa binadamu: katika kozi kubwa mtandaoni (wajibu 493), wanafunzi waliorodhesha video za AI zilizobinafsishwa juu ya zile za binadamu zisizobinafsishwa (wastani wa kiwango 2.26 dhidi ya 2.69) na 88.4% waliorodhesha baadhi ya video zilizobinafsishwa kwanza, dhidi ya 73.8% kwa zilizorekodiwa na binadamu ([[personalized-ai-generated-videos-preference-2026|Tomlinson et al. (2026)]]).
 
 Ubinafsishaji unaweza pia kukusanya vigezo vyote vitatu vya mwanafunzi katika mchakato mmoja kwenye jukwaa halisi la lugha ya pili: [[gharahighehi-personalized-second-language-learner-preferences-2026|Gharahighehi et al. (2026)]] wanachanganya mifano ya upendeleo, umahiri na ushiriki juu ya kumbukumbu za NedBox kutoka wanafunzi 7,346. Wanapanga nyenzo kwa kipendekeza chepesi cha EASE (AUROC 0.955), wanapanga upya kumi bora kwa makadirio ya umahiri ya DeepIRT (MCC bora 0.34), na kuchuja vipengele ambavyo msitu wa maisha unaonyesha kuwa na hatari kubwa ya kuacha (C-index 0.662). Ugumu wa kuingia kwa kila mwanafunzi huwekwa katika kiwango ambacho uwezekano uliotabiriwa wa jibu sahihi uko karibu zaidi na 0.75.
+
+**AI inayozalisha hufungua upya swali la mitindo ya kujifunza bila kulitatua.** [[nawarathne-genai-learning-styles-2026|Nawarathne, Haddela na Kodagoda (2026)]] walipitia masomo 41 yanayounganisha AI inayozalisha na VARK, Kolb, Felder-Silverman na Honey & Mumford, na waligundua thamani iko katika kunyumbulika kwa njia nyingi — maudhui yale yale katika miundo kadhaa kwa wakati mmoja — badala ya kuoanisha na upendeleo thabiti wa mtindo. Mapitio pia yanarekodi ukosoaji wa muda mrefu kwamba nadharia za mitindo ya kujifunza hazina ushahidi imara wa kijaribio.
 
 ## Nguvu ya ushahidi
 
@@ -118,18 +126,6 @@ Uhakika wa GRADE ulipimwa kuwa wa chini sana. Usomaji wa kweli ni kwamba makadir
 ## Utata wa istilahi
 
 Tatizo linalojirudia ni kuwa "kujifunza kwa ubinafsi" ni istilahi mpana ya bega la kivuli, iliyofafanuliwa vibaya. Mapitio ya kimfumo ([[khalifeh-redefining-personalized-learning-ai-2026|Khalifeh et al., 2026]]) yanagundua kuwa [[adaptive-learning|kujifunza kinachobadilika]], mafunzo ya kibinafsi, kujifunza kwa kubinafsishwa, na kujifunza kwa ubinafsi yanatumika badala yao, bila ufafanuzi unaokubalika kwa uwazi — chanzo cha utata wa dhana ambacho kinatatiza uundaji wa utafiti na mazoezi yanayotegemea ushahidi. Uwanja unaitia zaidi na zaidi kwa mfumo na ufafanuzi wa pamoja ili "personalized" iwe alama ya dai la usahihi na la ushahidi badala ya lebo ya utata (hoja iliyoimarishwa na [[limitations-in-aied-research|kikosovi cha matumizi dhaifu ya dhana]] cha hifadhi ya maarifa).
-
-## Dhana Potofu za Kawaida
-
-**"Kujifunza kubinafsishwa na kujifunza kwa kujibadilisha ni kitu kimoja."** Mifumo inayojibadilisha ni *njia* moja ya kufikia ubinafsishaji, si fasili yake. Ubinafsishaji unaweza vilevile kufikiwa kupitia wasifu tuli wa mwanafunzi, njia zinazotegemea uchaguzi, au upangaji wa mwalimu wa kibinadamu ambao haujibadilishi kwa wakati halisi. Kuchukulia mbili hizo kama visawe hufanya shule inayotoa uchaguzi mpana wa mwanafunzi lakini bila injini inayojibadilisha ionekane haijabinafsishwa, na hufanya zoezi la kurudia lenye ujibadilishaji mkali lionekane linamlenga mwanafunzi zaidi kuliko ilivyo.
-
-**"Ubinafsishaji hulipa kwa kufunika eneo kubwa zaidi."** Pale utambuzi ulio nyuma ya njia umethibitishwa kweli, hulipa kwa *kupunguza mzigo badala ya ufunikaji*: marekebisho ya njia fupi zaidi yalitumia hatua 3.82 kwa wastani na kupunguza muda wa kusoma kwa 22.0% (dakika 57.6 dhidi ya 73.8), huku mzigo wa kiakili ukibeba athari. Faida ni hatua chache zisizohitajika, si maudhui zaidi kwa saa.
-
-**"Modeli inayoweza kuzalisha [[curriculum-design|mtaala]] madhubuti inaweza kuubinafsisha."** Uzalishaji na ujibadilishaji ni uwezo tofauti, na pengo kati yao ni kubwa. Modeli zinazozalisha mtaala zilizalisha matokeo yenye muundo mzuri, huku DeepSeek-V3.1 ikifikia 90.9% katika uhalali wa sharti la awali na wa upotoshaji, wakati ujibadilishaji ulifikia kilele cha 44.7%, na kiwango cha mwisho cha kufaulu cha 29.5% katika hali ya Msingi. Uhalali wa sharti la awali si ubinafsishaji.
-
-**"Kuzalisha nyenzo kunaondoa kikwazo kinachowekwa na maudhui halisi."** Uzalishaji hulegeza kikwazo kimoja na hauwezi kulegeza vingine. [[arthur-dagflow-agentic-synthetic-data-statistics-2026|DagFlow-AI]] huzalisha seti za data za takwimu za sanisi zinazolingana na maslahi yaliyotajwa na mwanafunzi, malengo ya kozi na kiwango cha ujuzi kinachokusudiwa, ulinganifu wa pande tatu ambao seti halisi za data mara chache huukidhi, lakini waandishi wake wanasema kikomo kwa uwazi: data sanisi haiwezi kufundisha ukusanyaji wa data, upimaji au ubunifu wa utafiti, hivyo zana inakamilisha data halisi badala ya kuichukua nafasi.
-
-**"[[learning-gains|Faida za kujifunza]] zilizoripotiwa ndizo zinazothibitisha mifumo hii."** Katika masomo ya kujifunza kwa kuimarisha na ubinafsishaji yaliyochunguzwa hapa, sera zilizidi msingi usiojibadilisha mara nyingi zaidi katika ujibadilishaji unaohusiana na mwongozo na katika vigezo vya kihisia (63% ya masomo yaliyojaribiwa), wakati faida ya kujifunza, hasa faida ya kujifunza iliyorekebishwa, ilikuwa matokeo yaliyoripotiwa kwa *uchache* zaidi. Fasihi inayoripoti ushirikiano na hisia zaidi kuliko kujifunza si ushahidi kuwa kujifunza kunatawala.
 
 ## Athari kwa mazoezi
 
@@ -149,3 +145,15 @@ Tatizo linalojirudia ni kuwa "kujifunza kwa ubinafsi" ni istilahi mpana ya bega 
 
 - Acha kuchanganya ubinafsishaji na ujibadilishaji katika dhana mnazopima, na sema kwa uwazi ni utaratibu upi uliozalisha athari.
 - Ripoti faida ya kujifunza iliyorekebishwa kama matokeo ya msingi; uchache wake katika fasihi ni pengo la kuziba badala ya kawaida ya kurithi.
+
+## Dhana Potofu za Kawaida
+
+**"Kujifunza kubinafsishwa na kujifunza kwa kujibadilisha ni kitu kimoja."** Mifumo inayojibadilisha ni *njia* moja ya kufikia ubinafsishaji, si fasili yake. Ubinafsishaji unaweza vilevile kufikiwa kupitia wasifu tuli wa mwanafunzi, njia zinazotegemea uchaguzi, au upangaji wa mwalimu wa kibinadamu ambao haujibadilishi kwa wakati halisi. Kuchukulia mbili hizo kama visawe hufanya shule inayotoa uchaguzi mpana wa mwanafunzi lakini bila injini inayojibadilisha ionekane haijabinafsishwa, na hufanya zoezi la kurudia lenye ujibadilishaji mkali lionekane linamlenga mwanafunzi zaidi kuliko ilivyo.
+
+**"Ubinafsishaji hulipa kwa kufunika eneo kubwa zaidi."** Pale utambuzi ulio nyuma ya njia umethibitishwa kweli, hulipa kwa *kupunguza mzigo badala ya ufunikaji*: marekebisho ya njia fupi zaidi yalitumia hatua 3.82 kwa wastani na kupunguza muda wa kusoma kwa 22.0% (dakika 57.6 dhidi ya 73.8), huku mzigo wa kiakili ukibeba athari. Faida ni hatua chache zisizohitajika, si maudhui zaidi kwa saa.
+
+**"Modeli inayoweza kuzalisha [[curriculum-design|mtaala]] madhubuti inaweza kuubinafsisha."** Uzalishaji na ujibadilishaji ni uwezo tofauti, na pengo kati yao ni kubwa. Modeli zinazozalisha mtaala zilizalisha matokeo yenye muundo mzuri, huku DeepSeek-V3.1 ikifikia 90.9% katika uhalali wa sharti la awali na wa upotoshaji, wakati ujibadilishaji ulifikia kilele cha 44.7%, na kiwango cha mwisho cha kufaulu cha 29.5% katika hali ya Msingi. Uhalali wa sharti la awali si ubinafsishaji.
+
+**"Kuzalisha nyenzo kunaondoa kikwazo kinachowekwa na maudhui halisi."** Uzalishaji hulegeza kikwazo kimoja na hauwezi kulegeza vingine. [[arthur-dagflow-agentic-synthetic-data-statistics-2026|DagFlow-AI]] huzalisha seti za data za takwimu za sanisi zinazolingana na maslahi yaliyotajwa na mwanafunzi, malengo ya kozi na kiwango cha ujuzi kinachokusudiwa, ulinganifu wa pande tatu ambao seti halisi za data mara chache huukidhi, lakini waandishi wake wanasema kikomo kwa uwazi: data sanisi haiwezi kufundisha ukusanyaji wa data, upimaji au ubunifu wa utafiti, hivyo zana inakamilisha data halisi badala ya kuichukua nafasi.
+
+**"[[learning-gains|Faida za kujifunza]] zilizoripotiwa ndizo zinazothibitisha mifumo hii."** Katika masomo ya kujifunza kwa kuimarisha na ubinafsishaji yaliyochunguzwa hapa, sera zilizidi msingi usiojibadilisha mara nyingi zaidi katika ujibadilishaji unaohusiana na mwongozo na katika vigezo vya kihisia (63% ya masomo yaliyojaribiwa), wakati faida ya kujifunza, hasa faida ya kujifunza iliyorekebishwa, ilikuwa matokeo yaliyoripotiwa kwa *uchache* zaidi. Fasihi inayoripoti ushirikiano na hisia zaidi kuliko kujifunza si ushahidi kuwa kujifunza kunatawala.

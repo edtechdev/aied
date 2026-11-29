@@ -8,13 +8,17 @@ technology: [intelligent-tutoring]
 level: [k 12]
 confidence: high
 translation_of: concepts/transfer-of-learning
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, metacognition, desirable-difficulties, cognitive-offloading, scaffolding, sociocultural-learning, intelligent-tutoring, k-12, self-regulated-learning, learning-theories, productive-failure]
 connected_articles: [yan-agentivism-learning-theory-ai-2026, layer-sensitive-cognitive-offloading-writing-2026, stanford-evidence-base-ai-k12-2026, educational-llm-alignment, cognitive-offloading-speedup-illusion, vibe-compiler-metacognition-genai-agency-2026, learnity-graphs-lifelong-learning-framework-2026, young-people-learning-generative-ai-rapid-review-2026, puech-pedagogical-steering-llm-productive-failure-2025, rachatasumrit-example-problem-ratio-2026, ai-particle-physics-education-redesign-2026, shi-genai-experiential-learning-management-education-2026, ai-speaking-practice-communicative-readiness-2026, aifred-desk-robotic-ai-guidance-2026, cognitive-washout-ai-skill-decay-2026]
@@ -73,6 +77,8 @@ Darasa lililolindwa linaweza pia kufundisha tabia potofu: [[shi-genai-experienti
 **Uweka kwa wengine unaolingana na tabaka na uhamishaji.** [[layer-sensitive-cognitive-offloading-writing-2026|Chen (2026)]] anajaribu moja kwa moja tofauti ya Salomon, Perkins & Globerson ya "athari na dhidi ya athari za teknolojia" katika uandishi unaosaidiwa na [[generative-ai|GenAI]]: majaribio ya kijaribio-kwa-majaribio ya wiki nane yaligundua ushirikiano wazi wa AI ulipandisha utendaji wa uandishi unaosaidiwa lakini ulizalisha matokeo ya *chini kabisa* ya uhamishaji wa karibu wa huru bila AI, wakati msaada ulio na mipaka na tafakari ulihifadhi uwezo huru. Tabaka za kina za kuweka kwa wengine (ufikiri, muundo) zilitabiri uhamishaji mbaya zaidi ya tabaka za uso (sarufi). Hii ni ushahidi wa moja kwa moja wa darasa kuwa faida za utendaji za AI zilizosaidiwa *na* msaada hazihamishwi kwa utendaji huru unaosaidiwa *bila* — na kuwa kina cha kuweka kwa wengine, sio tu iwapo AI inatumika, huunda uhamishaji.
 
 Mfano wa nyongeza, hata kama ni wa kuchanganyika, unakuja kutoka [[physics-education|fizikia]]: kubuni upya na Chuo Kikuu cha Bochum cha kozi ya utangulizi ya fizikia ya nyuklia na chembechembe ([[ai-particle-physics-education-redesign-2026|Mikhasenko et al., 2026]]) ilikuwa na wanafunzi walikamilisha matatizo ya utafiti ya ushirikiano, yenye rasilimali zaidi kwa msaada wa AI, hata hivyo wanafunzi wale wale walipata wastani wa 20.6/80 katika mtihani wa kawaida wa kuandika bila msaada, na majaribio kadhaa makubwa yalishindwa kukamilisha mahesabu ya kawaida. Waandishi wanasoma hili kama ushahidi kwamba utendaji unaosaidiwa hauhamishwi kiotomatiki hadi utendaji usioombwa, na dawa yao ni ubuni wa makusudi: kufanya mtihani wa kuandika kuwa uamuzi pekee wa alama, kutoa matatizo ya mafunzo mapema ili muda wa darasa uwe majadiliano yaliyoandaliwa, na kuongeza maandalizi ya sharti, mifano iliyofanya kazi na kuimarisha kuzunguka kazi ya uchunguzi ya AI inayoruhusiwa.
+
+Kioo chake ni [[deskilling|kupoteza ujuzi]], ambapo uwezo haujengi kamwe au hupungua kwa kukosa matumizi.
 
 ## Hali zinazounga mkono uhamishaji chanya
 

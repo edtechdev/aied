@@ -2,6 +2,7 @@
 title: "Je, Tunapaswa Kutumia Vifaa vya Kugundua AI?"
 created: "2026-10-13T06:05:00-04:00"
 connected_faqs: [redesign-assessment-ai-era, course-ai-policy, reduce-ai-cheating, addressing-common-misconceptions-ai-education]
+connected_podcasts: [design-dont-detect]
 weight: 85
 audience: [instructors, administrators, assessment professionals]
 foundations: [academic-integrity]
@@ -9,10 +10,10 @@ assessment: [ai-detection, assessment-validity]
 ethics: [equity-in-ai-education, trust, privacy, ai-use-disclosure]
 level: [higher ed]
 institutions: [educational-policy-ai, governance]
-updated: "2026-11-15T16:26:08-05:00"
+updated: "2026-11-29T03:40:00-05:00"
 type: faq
 translation_of: faqs/should-we-use-ai-detectors
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:49:27-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -110,7 +111,7 @@ Maliza na uamuzi unaoweza kuutamka bila alama. Ama mwanafunzi alionyesha uelewa 
 
 ## Weka hatua moja katika kazi ambayo kifaa hakiwezi kuingia ndani
 
-[[oral-assessment|Tathmini za mdomo]] zisizo za wakati mmoja, zilizoundwa kama dokezo za wakati unaofaa zenye majibu mafupi yaliyorekodiwa na yenye kikomo cha muda, yakipimwa kwa rubriki zilizopachikwa, zilifanya sawa na mitihani ya chaguo-nyingi ya ana kwa ana katika utafiti mmoja na vizuri zaidi kwa kiasi kikubwa katika mwingine, huku wanafunzi wakiripoti maandalizi makali zaidi na umuhimu wa kitaaluma unaoonekana zaidi. Kwa [[administrator|mwendeshaji wa taasisi]], sifa inayojalisha ni kwamba hii inaenea bila msimamizi wa mtihani ([[asynchronous-oral-assessment-2026]]).
+[[oral-assessment|Tathmini za mdomo]] zisizo za wakati mmoja, zilizoundwa kama dokezo za wakati unaofaa zenye majibu mafupi yaliyorekodiwa na yenye kikomo cha muda, yakipimwa kwa [[rubrics|rubriki]] zilizopachikwa, zilifanya sawa na mitihani ya chaguo-nyingi ya ana kwa ana katika utafiti mmoja na vizuri zaidi kwa kiasi kikubwa katika mwingine, huku wanafunzi wakiripoti maandalizi makali zaidi na umuhimu wa kitaaluma unaoonekana zaidi. Kwa [[administrator|mwendeshaji wa taasisi]], sifa inayojalisha ni kwamba hii inaenea bila msimamizi wa mtihani ([[asynchronous-oral-assessment-2026]]).
 
 Kubuni upya kazi hufanya kazi zaidi kuliko kuimarisha ukaguzi. Uchunguzi wa kesi wa wanafunzi wa shahada ya kwanza wa uchumi uligundua kwamba takriban theluthi moja tu waliripoti matumizi yoyote ya AI, huku ufichuzi ukiwa nadra zaidi, na ulisoma kutofichua kama tahadhari ya kimantiki chini ya sera isiyoeleweka badala ya udanganyifu. Wanafunzi hao hao walipendelea kazi za ulimwengu halisi zenye data kama suluhisho ([[kirsanov-beyond-detection-ai-online-assessments-2026]]). Kutarajia, kutangaza na kuchunguza matumizi ya AI huzidi kuudhibiti, kwa sababu [[authentic-assessment|uhalisia]] unapaswa kubuniwa badala ya kulazimishwa ([[beyond-detection-authentic-assessment-ai-2025]]).
 

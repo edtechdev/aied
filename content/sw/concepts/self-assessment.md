@@ -11,7 +11,7 @@ level: [higher ed]
 connected_faqs: [ai-feedback-at-scale, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education]
 confidence: high
 translation_of: concepts/self-assessment
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-22T12:23:33-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -19,13 +19,17 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
 connected_concepts: [evaluative-judgment, self-report-measures, peer-assessment, metacognition, self-regulated-learning, feedback-literacy, formative-assessment, assessment-validity, self-efficacy, scaffolding, cognitive-offloading, cognitive-surrender, trust-calibration, assessment, learning-gains, educational-measurement, ai-literacy, reflection]
 connected_articles: [self-directed-growth-generative-ai-learning-analytics, age-tiered-ai-literacy-guidebooks-2026, chatgpt-critical-creative-thinking-review, yasir-llm-tutoring-agents-2026, ai-literacy-self-assessment-questionnaire-primary-2025, assessing-teachers-ai-literacy-measurement-tools-2026]
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
 
-> **Tathmini binafsi** — kuhukumu kazi yako mwenyewe, uwezo wako, au maendeleo yako kulingana na vigezo, pamoja na mazoezi na vyombo vilivyojengwa juu ya kitendo hicho. Neno hili lina sura mbili ambazo ni rahisi kuziunganisha kuwa moja. Kama **mbinu ya kufundisha** ni kujipima alama, mapitio ya kujitathmini yanayotegemea rubriki, kujikagua mwenyewe, na tafakari zilizoongozwa: shughuli zilizokusudiwa kukuza [[metacognition|ufuatiliaji]] na [[evaluative-judgment|hukumu]] ambazo [[self-regulated-learning]] hutegemea. Kama **kipimo cha kielimu** ni [[self-report-measures|chombo cha kujitangaza]], ambapo kadirio la mwanafunzi kuhusu ujuzi wake, uaminifu, au kujifunza huchukua nafasi ya uchunguzi ambao hakuna mtu aliyefanya. Inakaa kando ya [[peer-assessment]] kama nusu nyingine ya dhana ya wanafunzi-kama-wathibitishaji, na inarithi utegemezi ule ule wa [[scaffolding]] na vigezo wazi. Sura zote mbili hutegemea uwezo ule ule na zote mbili hushindwa kwa mwelekeo ule ule: kadirio ni mkarimu kwa mfumo, na kadiri kazi iliyowasilishwa na mwanafunzi inavyoweza kuzalishwa na zana ya [[generative-ai|AI ya kizalishaji]], ndivyo kazi hiyo inavyosema kidogo zaidi kuhusu uwepo wa uwezo huo.
+> **Tathmini binafsi** — kuhukumu kazi yako mwenyewe, uwezo wako, au maendeleo yako kulingana na vigezo, pamoja na mazoezi na vyombo vilivyojengwa juu ya kitendo hicho. Neno hili lina sura mbili ambazo ni rahisi kuziunganisha kuwa moja. Kama **mbinu ya kufundisha** ni kujipima alama, mapitio ya kujitathmini yanayotegemea [[rubrics|rubriki]], kujikagua mwenyewe, na tafakari zilizoongozwa: shughuli zilizokusudiwa kukuza [[metacognition|ufuatiliaji]] na [[evaluative-judgment|hukumu]] ambazo [[self-regulated-learning]] hutegemea. Kama **kipimo cha kielimu** ni [[self-report-measures|chombo cha kujitangaza]], ambapo kadirio la mwanafunzi kuhusu ujuzi wake, uaminifu, au kujifunza huchukua nafasi ya uchunguzi ambao hakuna mtu aliyefanya. Inakaa kando ya [[peer-assessment]] kama nusu nyingine ya dhana ya wanafunzi-kama-wathibitishaji, na inarithi utegemezi ule ule wa [[scaffolding]] na vigezo wazi. Sura zote mbili hutegemea uwezo ule ule na zote mbili hushindwa kwa mwelekeo ule ule: kadirio ni mkarimu kwa mfumo, na kadiri kazi iliyowasilishwa na mwanafunzi inavyoweza kuzalishwa na zana ya [[generative-ai|AI ya kizalishaji]], ndivyo kazi hiyo inavyosema kidogo zaidi kuhusu uwepo wa uwezo huo.
 
 ## Maswali ya Kutafakari
 
@@ -68,6 +72,8 @@ Kinapotumiwa kama kipimo, tathmini binafsi kwa kawaida hufika kimevaa kitu kingi
 Usahihi ni tatizo kuu, na mwelekeo ni thabiti. Ushahidi safi zaidi unatokana na utafiti uliojenga vipimo sambamba vya kujitangaza na vya lengo vya [[ai-literacy|ujuzi wa AI]] wa [[teacher-role|walimu]] ndani ya mfumo mmoja. Kwa walimu 288 wa K-12, mahusiano kati ya vipimo vya lengo na vya kujitangaza vilikuwa kati ya r = 0.07 na r = 0.24, na [[latent-profile-analysis|uchanganuzi wa wasifu wa asili]] uligundua wasifu sita: walimu 43 walijipanga juu kwa uthabiti wakipata alama za chini kwenye kipimo cha lengo, 59 walionyesha mtindo wa kinyume, na wasifu uliosalia ulikusanyika karibu na wastani au uligawanyika kulingana na uzoefu wa awali wa ujuzi wa AI. Vipimo viwili vya ujuzi mmoja, vilivyojengwa na timu moja juu ya dhana moja, vinashiriki karibu chochote.
 
 Picha ya ngazi ya uwanja inalingana na utafiti huo mmoja. [[assessing-teachers-ai-literacy-measurement-tools-2026|Mapitio ya Zainal, Mohd Matore na Maat ya 2026 ya vyombo vya kupima ujuzi wa AI wa walimu]] ilitathmini vyombo 33 vilivyochapishwa kati ya 2019 na 2025 na viligundua kuwa 31 (93.9%) vilikuwa skela za kujitangaza za uaminifu unaohisiwa, viwili tu (6.1%) vilipima maarifa kwa njia ya lengo, na hakuna kilichotumia kazi za utendaji. Kusoma kwao ni lile ambalo sura ya upimaji ya ukurasa huu hutegemea: alama ya kujitangaza inarekodi uaminifu ulioripotiwa badala ya uwezo, hivyo haiwezi kuchukua nafasi ya ujuzi, na wanadai kwa ajili ya kazi za utendaji na [[item-response-theory|uchanganuzi wa nadharia ya majibu-kipengele]] pamoja na tathmini binafsi ili kutenganisha uwezo uliothibitishwa na uaminifu ulioripotiwa.
+
+Mapitio ya kimfumo ya masudio 67 ya ChatGPT na ufahamu hufanya tahadhari ya upimaji iwe dhahiri: kufikiri kibunifu kwa kawaida kulipimwa kwa kazi za moja kwa moja za utendaji wakati kufikiri kwa kina kulitegemea [[self-report-measures|kujitangaza]], hivyo tofauti zinazoonekana kati ya hivyo viwili zinaakisi sehemu utumiaji wa vyombo badala ya ufahamu ([[chatgpt-critical-creative-thinking-review|Li et al. (2026)]]).
 
 Usahihi pia hutegemea kile kinachokadiriwa. Uchanganuzi wa kisaikometriki wa tathmini binafsi ya ujuzi wa GenAI inayotegemea taksonomia, uliohusisha wafanyakazi 158 na wanafunzi wa chuo kikuu, uligundua wasifu uliopinduliwa, wanaojibu wakidai umiliki wa uundaji kabla ya misingi ya dhana iliyo chini yake, na mahusiano dhaifu tu (r = 0.188) kati ya wasifu wa wanafunzi na wa wataalam. Utafiti wa wanafunzi wa [[teacher-education|mafunzo ya walimu]] uligundua sura ileile kutoka upande mwingine: karibu wote (97.8%) walipanga uchanganuzi mahususi wa media kuwa muhimu wakati 13.8% tu walisema kozi zao zilishughulikia hilo, na chini ya nusu (44.9%) waliamini walikuwa na ujuzi wa kuchanganua kwa njia mahususi habari ya media. Ujuzi wa media uliotathminiwa binafsi ulikuwa nyuma ya umuhimu uliotathminiwa binafsi.
 

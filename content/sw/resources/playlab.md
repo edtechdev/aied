@@ -30,7 +30,7 @@ connected_concepts: [ai-literacy, learning-design, generative-ai, rag, human-in-
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
 
-**Playlab** ni jukwaa la watengenezaji ambapo waelimishaji hujenga programu zao wenyewe za AI badala ya kuchagua kutoka kwenye kiolezo cha mtu mwingine. Programu ni [[rag|iliyowekwa katika mtaala wako mwenyewe]], rubriki na marejeo badala ya maarifa ya jumla ya mfano, inaendeshwa kwa mfano unaochagua (Anthropic, OpenAI, Google, Meta) na gharama inaonekana wakati unajenga, na inaweza kuvuta kutoka kwa [[knowledge-graph|grafiki za maarifa]] zilizowekwa mapema za Illustrative Mathematics, OpenSciEd, viwango za jimbo na OER Commons.
+**Playlab** ni jukwaa la watengenezaji ambapo waelimishaji hujenga programu zao wenyewe za AI badala ya kuchagua kutoka kwenye kiolezo cha mtu mwingine. Programu ni [[rag|iliyowekwa katika mtaala wako mwenyewe]], [[rubrics|rubriki]] na marejeo badala ya maarifa ya jumla ya mfano, inaendeshwa kwa mfano unaochagua (Anthropic, OpenAI, Google, Meta) na gharama inaonekana wakati unajenga, na inaweza kuvuta kutoka kwa [[knowledge-graph|grafiki za maarifa]] zilizowekwa mapema za Illustrative Mathematics, OpenSciEd, viwango za jimbo na OER Commons.
 
 ## Unaweza kufanya nini nayo
 

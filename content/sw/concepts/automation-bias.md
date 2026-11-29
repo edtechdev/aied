@@ -1,7 +1,7 @@
 ---
 title: Upendeleo wa Kiotomatiki
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T03:40:00-05:00"
 type: concept
 foundations: [cognitive-offloading, human-ai-collaboration, ai-literacy]
 pedagogy: [metacognition]
@@ -10,7 +10,7 @@ audience: [instructors, learners, administrators, software developers]
 confidence: high
 connected_faqs: [reducing-over-reliance, verify-ai-output]
 translation_of: concepts/automation-bias
-source_updated: "2026-11-19T09:45:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-11-24"
     agent: hermes-agent
 connected_concepts: [trust-calibration, bias-mitigation, cognitive-offloading, human-in-the-loop-ai, explainable-ai, learning-analytics, recommender-systems-and-learning-paths, automated-assessment, scaffolding, self-efficacy, ai-detection, remote-proctoring, ai-literacy]
-connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, human-in-the-loop-ai-scoring-national-assessment-2026, in-the-loop-educational-ai-learning-sciences-2026, factria-responsible-institutional-analytics-2026, ludia-udl-ai-thought-partner-2026, extended-minds-coupling-flexibility-2026, ground-truth-reliability-aied, polished-artifacts-fragile-engagement-2026, page-cognitive-partnership-cycle-human-ai-2026, eight-mode-ai-engagement-typology-2026, assessing-student-drive-framework-2025, sun-llm-nursing-education-professional-identity-2026, geoscience-field-learning-genai-2026, ahmadfard-interactive-oer-review-2026, alshahrani-health-sciences-ai-use-2026, ai-literacy-legal-translation-2026, morales-cevallos-ai-forensic-science-education-2026, rana-genai-design-thinking-2025, kim-overtrust-ai-literacy-2026, haiml-human-centered-ai-metacognitive-model-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, academic-erasure-complexity-ai-writing-2026, llm-fallacy-misattribution]
+connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, human-in-the-loop-ai-scoring-national-assessment-2026, in-the-loop-educational-ai-learning-sciences-2026, factria-responsible-institutional-analytics-2026, ludia-udl-ai-thought-partner-2026, extended-minds-coupling-flexibility-2026, ground-truth-reliability-aied, polished-artifacts-fragile-engagement-2026, page-cognitive-partnership-cycle-human-ai-2026, eight-mode-ai-engagement-typology-2026, assessing-student-drive-framework-2025, sun-llm-nursing-education-professional-identity-2026, geoscience-field-learning-genai-2026, ahmadfard-interactive-oer-review-2026, alshahrani-health-sciences-ai-use-2026, ai-literacy-legal-translation-2026, morales-cevallos-ai-forensic-science-education-2026, rana-genai-design-thinking-2025, kim-overtrust-ai-literacy-2026, haiml-human-centered-ai-metacognitive-model-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, academic-erasure-complexity-ai-writing-2026, llm-fallacy-misattribution, surdilovic-diagnostic-deference-ai-faculty-2026]
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -94,13 +94,15 @@ Dhana hii inafikia mtiririko wa utafiti kupitia ufafanuzi. [[ground-truth-reliab
 
 Kwa wanafunzi, utaratibu huo unahusu nani anapewa sifa ya kufikiri. [[polished-artifacts-fragile-engagement-2026|Uchambuzi wa CSCL wa kazi zilizong'arishwa (2026)]] unaweka msingi wake wa kijamii na kiakili katika upendeleo wa kiotomatiki — kuhusisha AI umahiri mkubwa wa kielimu kuliko hali inavyostahili — na kuunganisha na uzi wa pili ambapo bidhaa za nje zilizong'arishwa huleta kufungwa. [[page-cognitive-partnership-cycle-human-ai-2026|Mzunguko wa ushirikiano wa kiakili (2026)]] unaorodhesha upendeleo wa kiotomatiki kati ya mbinu nne za kushindwa zinazoruhusu kurudia kuchukua nafasi ya kufikiri, pamoja na [[cognitive-offloading|kupakua mzigo]], udanganyifu wa kuelewa na ukuzaji wa makosa kwa mzunguko. [[eight-mode-ai-engagement-typology-2026|Aina za mwingiliano (2026)]] unauchukulia kama hali moja kati ya nane: kumuuliza modeli kile fasihi inasema ni hatua ya Oracle ambayo hatari yake ya kawaida ni kukubali jibu.
 
-Karatasi mbili zinasema kizuizi ni mwelekeo badala ya kanuni. [[assessing-student-drive-framework-2025|Mfumo wa Drive (2025)]] unapendekeza [[agency|wakala wa kibinadamu]] makini kama kizuizi cha kiakili dhidi ya upendeleo wa kiotomatiki na kudhoofika kwa ujuzi kunakofuata kupakua mzigo. [[sun-llm-nursing-education-professional-identity-2026|Mapitio ya uuguzi (2026)]], yakisoma masomo 489 katika nchi 47 kupitia upatikanaji wa ujuzi wa Benner, nadharia ya mzigo wa kiakili, upendeleo wa kiotomatiki na uundaji wa utambulisho wa Wenger, yanahitimisha kwamba zana hiyo hiyo husaidia au hudhuru kutegemea kama inaondoa kazi isiyohusiana na umahiri au kazi inayounda umahiri.
+Karatasi mbili zinasema kizuizi ni mwelekeo badala ya kanuni. [[assessing-student-drive-framework-2025|Mfumo wa Drive (2025)]] unapendekeza [[agency|wakala wa kibinadamu]] makini kama kizuizi cha kiakili dhidi ya upendeleo wa kiotomatiki na [[deskilling|kudhoofika kwa ujuzi]] kunakofuata kupakua mzigo. [[sun-llm-nursing-education-professional-identity-2026|Mapitio ya uuguzi (2026)]], yakisoma masomo 489 katika nchi 47 kupitia upatikanaji wa ujuzi wa Benner, nadharia ya mzigo wa kiakili, upendeleo wa kiotomatiki na uundaji wa utambulisho wa Wenger, yanahitimisha kwamba zana hiyo hiyo husaidia au hudhuru kutegemea kama inaondoa kazi isiyohusiana na umahiri au kazi inayounda umahiri.
 
 ### Pale upendeleo unatajwa kama hatari badala ya kupimwa
 
 Sehemu kubwa ya hifadhi ya maarifa inaorodhesha upendeleo wa kiotomatiki katika modeli ya vitisho bila kuujaribu, na tofauti hiyo ni muhimu kwa kiasi cha uzito dhana hii inaweza kubeba. [[ahmadfard-interactive-oer-review-2026|Mapitio ya OER za maingiliano (2026)]] unaijumuisha kati ya hatari zinazorudia zinazodhoofisha wakala wa mwanafunzi na mwalimu, zikitajwa badala ya kupimwa. [[alshahrani-health-sciences-ai-use-2026|Utafiti wa sayansi ya afya (2026)]] unasoma wasiwasi wa [[ethics|kimaadili]] wa wanafunzi 310 kama hoja ya [[professional-training|mafunzo ya kitaaluma]] yanayoshughulikia upendeleo wa kiotomatiki waziwazi. [[ai-literacy-legal-translation-2026|Utafiti wa tafsiri ya kisheria (2026)]] unaomba uhariri wa baada na uthibitishaji vifundishwe kama stadi zinazopimwa, ukikitaja shinikizo la upendeleo wa kiotomatiki na udanganyifu wa ubora yanayofanya tafsiri mbovu kuwa rahisi kukosa. [[morales-cevallos-ai-forensic-science-education-2026|Mapitio ya sayansi ya uchunguzi (2026)]] unagundua upendeleo wa kiotomatiki umeandikwa katika masomo yaliyojumuishwa na unapendekeza mazoezi ya kesi yaliyojengwa kutoka kushindwa kulikoripotiwa. [[rana-genai-design-thinking-2025|Utafiti wa kufikiri kwa ubuni (2025)]] unaubadilisha kuwa hitaji la ubuni: [[scaffolding|viunzi]] vinavyoweka uamuzi wa kibinadamu katikati, vikipinga kupakua mzigo na upendeleo wa kiotomatiki.
 
 Upendeleo tofauti umo katika matokeo badala ya mtumiaji. Katika Esmeraldas, Ecuador, washiriki 90 wa elimu na wa jamii walieleza zana za picha zilizobadilisha rangi ya ngozi, muundo wa nywele na sura za uso za washiriki wa Kiafrika-Ecuador, mmoja akiiita "aina ya ubaguzi, hata kama ni ya kidijitali" — madhara ya kuwakilisha ambacho hakuna kipimo cha usahihi kinachochukulia ([[medranda-morales-ethnoeducation-ai-literacy-ecuador-2026|Medranda Morales & García Iturralde, 2026]]).
+
+Jaribio la elimu ya meno lilibadilisha tu lebo ya chanzo kwenye mapendekezo yanayofanana na likapata viwango vya karibu vya kufuata na vya kusahihisha chini ya sifa za AI na za kitivo, huku makadirio yakiwa hayana usahihi wa kutosha kuthibitisha usawa ([[surdilovic-diagnostic-deference-ai-faculty-2026|Surdilovic et al. (2026)]]).
 
 ## Pale ushahidi ni mwembamba, mchanganyiko, au kinyume
 

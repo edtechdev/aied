@@ -37,7 +37,7 @@ connected_concepts: [formative-assessment, ai-feedback-quality, feedback, multim
 
 ## Unaweza kufanya nini nayo
 
-Wanafunzi hurekodi maelezo ya sauti huku wakichora kwenye ubao. Maoni yanarudiwa katika sekunde chache juu ya jibu lile la [[multimodal|hali nyingi]]. Walimu huunda shughuli zao wenyewe au hutumia maktaba ya zilizolingana na viwango, ili vigezo vya maoni vifuate mtaala badala ya muuzaji: FAQ inasema zana inaaidia masomo yote ya K-12 na umri wote, na inaorodhesha lugha 64 za maoni, katika lugha ya mwanafunzi anayozungumza au ile mwalimu anayochagua. Dashibodi ya mwalimu inaonyesha mifumo ya kiwango cha darasa kama dhana potofu za kawaida na mifano bora; kazi hutumwa kwa kiungo cha LMS au msimbo wa kujiunga, na kuingia kwa Google, Microsoft, au Clever.
+Wanafunzi hurekodi maelezo ya sauti huku wakichora kwenye ubao. Maoni yanarudiwa katika sekunde chache juu ya jibu lile la [[multimodal|hali nyingi]]. Walimu huunda shughuli zao wenyewe au hutumia maktaba ya zilizolingana na viwango, ili vigezo vya maoni vifuate mtaala badala ya muuzaji: FAQ inasema zana inaaidia masomo yote ya K-12 na umri wote, na inaorodhesha lugha 64 za maoni, katika lugha ya mwanafunzi anayozungumza au ile mwalimu anayochagua. Dashibodi ya mwalimu inaonyesha mifumo ya kiwango cha darasa kama dhana potofu za kawaida na [[rubrics|mifano bora]]; kazi hutumwa kwa kiungo cha LMS au msimbo wa kujiunga, na kuingia kwa Google, Microsoft, au Clever.
 
 ## Ni ya nani
 

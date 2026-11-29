@@ -11,13 +11,17 @@ audience: [learners, instructors, researchers]
 connected_faqs: [how-ai-impacts-students, does-ai-help-students-learn, reducing-over-reliance, study-with-ai]
 confidence: high
 translation_of: concepts/learners
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [differential-effects-across-learner-groups, student-experience, learner-identity, agency, student-ai-interaction, cognitive-offloading, self-regulated-learning, help-seeking, metacognition, motivation, self-efficacy, student-engagement, prior-knowledge, student-modeling, knowledge-tracing, simulating-students, ai-literacy, equity-in-ai-education, well-being, misconceptions, stakeholders, assessment]
 connected_articles: [uneven-impact-generative-ai-student-learning-2026, student-perceptions-ai-study-productivity-2026, student-llm-interaction-taxonomy-review-2026, student-ai-conversations-cognitive-engagement-2026, layer-sensitive-cognitive-offloading-writing-2026, genai-performance-vs-learning, shaw-nave-cognitive-surrender-2026, metacognitively-discordant-completion-genai-2026, verification-quality-reliance-calibration-genai-2026, simulating-students-llm-review-2026, stanbkt-bayesian-knowledge-tracing, demographic-signals-llm-student-assessment-2026, ai-literacy-learning-engagement-psych-capital-2026, genai-student-experiences-uk-he-survey-2026, mulisa-students-genai-integrity-perspectives-2026, munoz-misconduct-allegation-evidence-2026, wright-transcription-not-generation-2026, sharma-judgment-visible-genai-assessment-2026, harerimana-remote-proctoring-nursing-scoping-2026]
@@ -80,16 +84,6 @@ Kwa sababu faida hufuata faida ya awali, kazi ya upande wa mwanafunzi haitengani
 
 Soma na [[stakeholders]] kwa watu wanaomzunguka mwanafunzi, na na [[pedagogy]] na [[learning-design]] kwa kile walimu wanafanya na matokeo haya. [[assessment]] huamua ni uwezo gani wa mwanafunzi unaonekana; [[limitations-in-aied-research]] inaeleza kwa nini ushahidi mwingi wa upande wa mwanafunzi ni wa muda mfupi, unaojiripoti na umefanywa kwa sampuli za urahisi; na [[misconceptions]] ni sehemu ya kawaida ya kuingilia kwa wanafunzi wenyewe.
 
-## Dhana Potofu za Kawaida
-
-**"Wanafunzi na wajifunzaji ni idadi moja."** Hazibadilishani kwa njia yenye manufaa: *wanafunzi* hutaja nafasi ya kitaasisi, *wajifunzaji* hutaja shughuli, na mtu anaweza kuwa mmoja bila mwingine: mfanyakazi katika [[professional-training|mafunzo ya mahali pa kazi]] ni mwajifunzaji lakini si mwanafunzi. Kuchanganya haya kunapunguza msingi wa ushahidi kwa watu walio na rekodi za uandikishaji na kwa utulivu kunawaondoa watu wazima, wataalamu na [[self-directed-learning|wajifunzaji wanaojiongoza]] ambao utafiti wa [[lifelong-learning|kujifunza kwa maisha yote]] unahusu.
-
-**"Wajifunzaji huripoti AI inaboresha ufahamu wao, hivyo inawaokolea muda."** Madai mawili hutenganishwa katika data ya utafiti. Katika kazi kuhusu tija ya kusoma, **92.3%** walisema AI iliboresha ufahamu wao, wakati **38.5%** pekee walisema ilipunguza muda wao wote wa kusoma. Nambari kuu inaelezea ufahamu unaohisiwa; pengo chini yake linaonyesha kwamba ufahamu ulioboreka na muda uliorejeshwa ni matokeo tofauti, na dai la "AI huokoa muda" linalorudiwa sana linabebwa na nambari ndogo.
-
-**"Wanafunzi wanaotumia AI kwa njia za mkato ni kasoro ya maadili."** Hifadhi ya maarifa inachukulia mvuto wa juhudi ndogo kama tatizo la muundo na sera badala ya tatizo la tabia: wanafunzi hulieleza kwa maneno yao wenyewe, na fasihi ya [[reducing-ai-misuse|matumizi mabaya]] na [[academic-integrity|uadilifu]] inaweka kiungo katika muundo wa kazi na mazingira. Kuiweka kwa mtazamo wa maadili hakuelezi chochote kuhusu kwa nini mwanafunzi yule yule hufanya tofauti katika kozi mbili.
-
-**"Pale shutuma ya makosa inatolewa, ushahidi upo."** Uchanganuzi wa faili za kesi za shutuma 1,162 za GenAI unaonyesha kile wajifunzaji hukutana nacho kweli pale mwitikio wa kitaasisi unapofika, na upande wa mwanafunzi katika taratibu za makosa ni mwembamba zaidi katika fasihi kuliko upande wa mwanafunzi katika matumizi. Ukurasa kuhusu wajifunzaji unaoandika matumizi yao tu na si kukutana kwao na shutuma umeandika nusu ya uzoefu.
-
 ## Athari kwa mazoezi
 
 **Kwa waelimishaji**
@@ -107,3 +101,13 @@ Soma na [[stakeholders]] kwa watu wanaomzunguka mwanafunzi, na na [[pedagogy]] n
 
 - Weka tofauti ya mwajifunzaji na mwanafunzi wazi katika upigaji sampuli, na ripoti nani anaachwa nayo.
 - Soma upande wa mshtakiwa pamoja na upande wa mtumiaji; upande wa taratibu ni nusu nyembamba ya fasihi hii.
+
+## Dhana Potofu za Kawaida
+
+**"Wanafunzi na wajifunzaji ni idadi moja."** Hazibadilishani kwa njia yenye manufaa: *wanafunzi* hutaja nafasi ya kitaasisi, *wajifunzaji* hutaja shughuli, na mtu anaweza kuwa mmoja bila mwingine: mfanyakazi katika [[professional-training|mafunzo ya mahali pa kazi]] ni mwajifunzaji lakini si mwanafunzi. Kuchanganya haya kunapunguza msingi wa ushahidi kwa watu walio na rekodi za uandikishaji na kwa utulivu kunawaondoa watu wazima, wataalamu na [[self-directed-learning|wajifunzaji wanaojiongoza]] ambao utafiti wa [[lifelong-learning|kujifunza kwa maisha yote]] unahusu.
+
+**"Wajifunzaji huripoti AI inaboresha ufahamu wao, hivyo inawaokolea muda."** Madai mawili hutenganishwa katika data ya utafiti. Katika kazi kuhusu tija ya kusoma, **92.3%** walisema AI iliboresha ufahamu wao, wakati **38.5%** pekee walisema ilipunguza muda wao wote wa kusoma. Nambari kuu inaelezea ufahamu unaohisiwa; pengo chini yake linaonyesha kwamba ufahamu ulioboreka na muda uliorejeshwa ni matokeo tofauti, na dai la "AI huokoa muda" linalorudiwa sana linabebwa na nambari ndogo.
+
+**"Wanafunzi wanaotumia AI kwa njia za mkato ni kasoro ya maadili."** Hifadhi ya maarifa inachukulia mvuto wa juhudi ndogo kama tatizo la muundo na sera badala ya tatizo la tabia: wanafunzi hulieleza kwa maneno yao wenyewe, na fasihi ya [[reducing-ai-misuse|matumizi mabaya]] na [[academic-integrity|uadilifu]] inaweka kiungo katika muundo wa kazi na mazingira. Kuiweka kwa mtazamo wa maadili hakuelezi chochote kuhusu kwa nini mwanafunzi yule yule hufanya tofauti katika kozi mbili.
+
+**"Pale shutuma ya makosa inatolewa, ushahidi upo."** Uchanganuzi wa faili za kesi za shutuma 1,162 za GenAI unaonyesha kile wajifunzaji hukutana nacho kweli pale mwitikio wa kitaasisi unapofika, na upande wa mwanafunzi katika taratibu za makosa ni mwembamba zaidi katika fasihi kuliko upande wa mwanafunzi katika matumizi. Ukurasa kuhusu wajifunzaji unaoandika matumizi yao tu na si kukutana kwao na shutuma umeandika nusu ya uzoefu.

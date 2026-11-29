@@ -37,7 +37,7 @@ Jibu kwa chumba hicho, na hali ya ushahidi katika [[higher-ed|elimu ya juu]], ni
 
 **2.** Wafanye watoe jibu lao wenyewe kabla ya kuona la modeli.
 
-**3.** Pima uchambuzi huo, ukitumia rubriki unayotumia tayari kwa kazi hiyo.
+**3.** Pima uchambuzi huo, ukitumia [[rubrics|rubriki]] unayotumia tayari kwa kazi hiyo.
 
 **4.** Uendeshe zaidi ya mara moja katika muhula.
 

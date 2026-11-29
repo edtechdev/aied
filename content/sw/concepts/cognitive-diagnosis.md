@@ -6,13 +6,17 @@ technology: [intelligent-tutoring, knowledge-tracing, learning-analytics, studen
 assessment: [assessment, educational-measurement, psychometrically-aware-ai]
 confidence: high
 translation_of: concepts/cognitive-diagnosis
-source_updated: "2026-10-27T10:05:00-04:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [knowledge-tracing, knowledge-graph, student-modeling, educational-measurement, item-response-theory, assessment, intelligent-tutoring, adaptive-learning, personalized-learning, automated-assessment, learning-analytics]
 connected_articles: [llm-cognitive-diagnosis-handwritten-math, correct-answer-trap-misconceptions, llm-misconception-difficulty-easy-trap, llm-student-misconception-identification, student-math-competence-clustering, moon-cognitive-agent-compilation-problem-solver-modeling-2026, educlaw-bench-pedagogical-llm-agents-2026, huang-interpretable-knowledge-tracing-2026, xie-hillm-cd-2026, yasir-llm-tutoring-agents-2026, zhang-ct-ai-training-test-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, personalized-neural-cognitive-architecture-search-2026, pradeesh-outcome-knowledge-tracing-affinity-2026, privacy-preserving-multi-llm-federated-cognitive-diagnosis-2026, llm-common-modeling-mistakes-formalisms-2026, mechanics-cognitive-diagnostic-physics-2026, exrec-exercise-recommendation-knowledge-tracing-2025, llm-distractor-generation-student-reasoning-2026, misconception-acquisition-dynamics-llms-2026, pivot-generative-video-tutors-stem-2026, colearn-agentic-tutor-co-learning-loop-2026, omniedu-open-educational-foundation-models-2026, culturally-embedded-ai-diagnostic-assessment-2026]
@@ -65,16 +69,6 @@ Utambuzi wa kiakili uko katika moyo wa usanifu wa [[intelligent-tutoring]] na ni
 
 Utambuzi wa kiakili unaunganisha na [[knowledge-tracing]], [[student-modeling]], [[educational-measurement]], na [[assessment]]. Ufahamu wake unalisha [[intelligent-tutoring]] na [[adaptive-learning]], na kazi ya zama ya LLM inaunganisha na utambuzi wa dhana potofu katika [[intelligent-tutoring|AI Tutoring]].
 
-## Dhana Potofu za Kawaida
-
-- **"Utambuzi ni uwezo uliotatuliwa kwa mifano."** [[omniedu-open-educational-foundation-models-2026|OmniEdu (Liang et al., 2026)]] ulisimamia hoja ya kiutambuzi kama mmoja wa vipimo vinne vya uwezo katika familia wazi ya 4B/9B/27B, na **utambuzi wa hali ya maarifa ulibaki mdhaifu zaidi** kati ya hivyo vinne. Utambuzi ni uwezo uliokataa mafunzo yaliyozalisha vingine.
-
-- **"Mifano inaweza kuiga makosa ya mwanafunzi, hivyo inaweza kuyatambua."** Kizuizi ni kinyume chake. Mifano ilijenga suluhisho katika **95.2% ya alama za vichocheo** na ikaiga dhana potofu mahususi ya Eedi kwa **usahihi 0.92**, lakini **kutoa suluhisho sahihi**, si kuiga kosa, ndiko kulikowazuia. Kuzalisha jibu lisilo sahihi linalowezekana ni rahisi kuliko kutambua moja.
-
-- **"Utambuzi unahitaji orodha ya dhana potofu iliyojengwa kwa mkono."** Kwenye **jozi 6,106** za uundaji rasmi wa mantiki ya pendekezo sahihi na zisizo sahihi, mtiririko wa kazi uligundua **makundi 248 ya mabadiliko yanayoelezea jozi 5,156 (84.44%)**, dhidi ya **4,370 (71.57%)** kwa makosa yaliyochaguliwa kwa mkono ya seti ya marejeleo. Ugunduzi ulilingana au kuzidi utunzaji wa wataalamu, na uhamishwa hadi mantiki ya modali, hivyo orodha ni mahali pa kuanzia, si dari.
-
-- **"Utambuzi unafaa tu ikiwa unataja dhana potofu."** Kutambua ni matokeo gani ya kozi ambayo mwajifunzaji ameyafikia huchukulia matokeo kama dhana za maarifa badala yake, kikitoa mahusiano ya dhana kupitia ramani za uhusiano zilizothibitishwa na wataalamu. Kwa programu zinazotegemea matokeo hicho ni kipimo kinachotumika zaidi, hata ikiwa ni kivivu zaidi.
-
 ## Athari kwa mazoezi
 
 **Kwa waelimishaji**
@@ -88,3 +82,13 @@ Utambuzi wa kiakili unaunganisha na [[knowledge-tracing]], [[student-modeling]],
 - Pima pande zote mbili: kutambua jibu lisilo sahihi na kuzalisha lilo sahihi. Takwimu ya 95.2% ya kurejesha suluhisho inapendekeza kwamba uzalishaji ni nusu rahisi na hali ya kushindwa iko katika utambuzi.
 - Pendelea ugunduzi kuliko orodha isiyobadilika pale muundo wa nyanja unaruhusu, na ripoti ufikiaji dhidi ya seti ya marejeleo ili ulinganisho uwe wazi.
 - Usitoe alama ya kiutambuzi bila kutaja muundo unaoupima na jinsi ilivyothibitishwa kwa njia huru kutoka kwa ishara iliyoizalisha.
+
+## Dhana Potofu za Kawaida
+
+- **"Utambuzi ni uwezo uliotatuliwa kwa mifano."** [[omniedu-open-educational-foundation-models-2026|OmniEdu (Liang et al., 2026)]] ulisimamia hoja ya kiutambuzi kama mmoja wa vipimo vinne vya uwezo katika familia wazi ya 4B/9B/27B, na **utambuzi wa hali ya maarifa ulibaki mdhaifu zaidi** kati ya hivyo vinne. Utambuzi ni uwezo uliokataa mafunzo yaliyozalisha vingine.
+
+- **"Mifano inaweza kuiga makosa ya mwanafunzi, hivyo inaweza kuyatambua."** Kizuizi ni kinyume chake. Mifano ilijenga suluhisho katika **95.2% ya alama za vichocheo** na ikaiga dhana potofu mahususi ya Eedi kwa **usahihi 0.92**, lakini **kutoa suluhisho sahihi**, si kuiga kosa, ndiko kulikowazuia. Kuzalisha jibu lisilo sahihi linalowezekana ni rahisi kuliko kutambua moja.
+
+- **"Utambuzi unahitaji orodha ya dhana potofu iliyojengwa kwa mkono."** Kwenye **jozi 6,106** za uundaji rasmi wa mantiki ya pendekezo sahihi na zisizo sahihi, mtiririko wa kazi uligundua **makundi 248 ya mabadiliko yanayoelezea jozi 5,156 (84.44%)**, dhidi ya **4,370 (71.57%)** kwa makosa yaliyochaguliwa kwa mkono ya seti ya marejeleo. Ugunduzi ulilingana au kuzidi utunzaji wa wataalamu, na uhamishwa hadi mantiki ya modali, hivyo orodha ni mahali pa kuanzia, si dari.
+
+- **"Utambuzi unafaa tu ikiwa unataja dhana potofu."** Kutambua ni matokeo gani ya kozi ambayo mwajifunzaji ameyafikia huchukulia matokeo kama dhana za maarifa badala yake, kikitoa mahusiano ya dhana kupitia ramani za uhusiano zilizothibitishwa na wataalamu. Kwa programu zinazotegemea matokeo hicho ni kipimo kinachotumika zaidi, hata ikiwa ni kivivu zaidi.

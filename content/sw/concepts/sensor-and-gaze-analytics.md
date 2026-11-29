@@ -1,7 +1,7 @@
 ---
 title: Uchanganuzi wa Vihisi na Mtazamo
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-08T13:08:24-05:00"
+updated: "2026-11-29T03:40:00-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [student-engagement, self-regulated-learning, embodied-learning]
@@ -12,7 +12,7 @@ ethics: [privacy, bias-mitigation, neurodiversity, equity-in-ai-education]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/sensor-and-gaze-analytics
-source_updated: "2026-11-05T22:30:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -39,7 +39,7 @@ connected_articles: [nissan-nursing-empathy-computer-vision-2026, gaze-informed-
 
 ## Utangulizi
 
-Uchanganuzi wa vihisi na mtazamo unaeleza familia ya mbinu zinazobadilisha vipimo halisi vya mwanafunzi kuwa hitimisho za kielimu. Vipimo vinajumuisha mahali macho yanapokaa na kwa muda gani, shughuli ya umeme ya ngozi ya kichwa, mwitikio wa tezi za jasho, utofauti kati ya mapigo ya moyo, na nafasi na mwendo wa kichwa na kiwiliwili. Hitimisho vinajumuisha makini, ushiriki, mzigo wa kiakili, kuchanganyikiwa, msongo, na, katika mazingira ya tathmini, tuhuma.
+Uchanganuzi wa vihisi na mtazamo unaeleza familia ya mbinu zinazobadilisha vipimo halisi vya mwanafunzi kuwa hitimisho za kielimu. Vipimo vinajumuisha mahali macho yanapokaa na kwa muda gani, shughuli ya umeme ya ngozi ya kichwa, mwitikio wa tezi za jasho, utofauti kati ya mapigo ya moyo, na nafasi na mwendo wa kichwa na kiwiliwili. Hitimisho vinajumuisha makini, ushiriki, mzigo wa kiakili, kuchanganyikiwa, msongo, na, katika mazingira ya tathmini, tuhuma. Lengo ni tabaka hilo la kipimo: kwa mpango mpana na madai yake, tazama [[affective-computing|kompyuta ya kihisia]]; kwa jinsi mwalimu anapaswa kutenda kwa hitimisho akiwa nalo, tazama [[affective-tutoring|ufundishaji unaozingatia hisia]].
 
 Kuvutia ni wazi. [[self-report-measures|Kujiripoti]] ni kwa nyuma na kwa ujumla, na maswali hupima kujifunza kwa nyakati chache. Vihisi hufanya kazi daima na humgharimu mwanafunzi jitihada ndogo ya kufahamu. Mchanganyiko huo umefanya uhisi kuwa katikati ya [[learning-analytics|uchanganuzi wa kujifunza]] na [[student-modeling|uundaji wa mwanafunzi]], na umezalisha fasihi kubwa ambapo uhisi ni wa kuvutia kiufundi na tafsiri ni chembamba.
 
@@ -50,6 +50,8 @@ Kuvutia ni wazi. [[self-report-measures|Kujiripoti]] ni kwa nyuma na kwa ujumla,
 **Mtazamo na kutulia.** Vifuatiliaji vya macho huripoti mahali jicho linaelekea, muda linaokaa, wakati linapohama kwa kasi, na kiwango cha mtawanyiko. Mifumo ya skrini kama WebGazer hukisia mtazamo kutoka kamera ya wavuti, ilhali miwani hufuatilia jicho moja kwa moja. TutorLoop hubadilisha mtazamo kuwa vipimo viwili: makini kama asilimia ya pointi za mtazamo ndani ya eneo la maudhui, na mzigo kama entropy ya mtazamo, kwa hoja kwamba mtazamo uliotawanyika hufuata mzigo wa kiakili ([[tutorloop-sensor-cognitive-feedback-2026|TutorLoop, 2026]]). Ollie, msaidizi anayeongozwa na mtazamo kwa ajili ya watoto, badala yake hufafanua maeneo ya kupendeza katika picha na kuanzisha simulizi mtoto anapotazama moja ([[gaze-informed-ai-children|Wu na wenzake, 2026]]).
 
 **Elektroensefalografia.** EEG hurekodi mabadiliko ya volti kwenye ngozi ya kichwa kwa ufumbuzi wa juu wa muda. Ni ishara pekee katika familia hii inayofikia shughuli ya gamba la ubongo moja kwa moja, ndiyo sababu inavutia utafiti wa tathmini. Mifumo ya kielimu ya vitendo hutumia elektrodi kavu na njia chache: E3Sense ilichukua njia nne kavu za EEG kwa 125 Hz na kuchambua mbili za mbele ([[e3sense-multimodal-learner-engagement-sensing-2026|Anupkrishnan na wenzake, 2026]]). Vifaa vya kiwango cha utafiti huchukua njia kinyume: Kosmyna na wenzake (2025) walitumia EEG ya njia 32 kulinganisha wanafunzi wanaoandika kwa [[llm|LLM]], injini ya utafutaji, au bila zana, na waligundua muunganisho hafifu zaidi wa neva katika kundi la LLM ([[your-brain-on-chatgpt-cognitive-debt-essay-writing|Kosmyna na wenzake, 2025]]). Utafiti huo pia ni onyo lililo wazi zaidi kuhusu ushahidi wa njia moja, kwa kuwa dai lake kuu linategemea kikao cha hiari cha kubadilishana ambacho washiriki 18 tu kati ya 54 walihudhuria.
+
+**Uchunguzi wa fNIRS wa wanafunzi wawili pamoja.** Kurekodi wanafunzi wawili kwa wakati mmoja hupima uwiano kati ya ubongo, si ubongo mmoja: [[ai-exemplar-attribution-creativity-education-2026|Xiaoyong et al. (2026)]] waligundua kwamba [[rubrics|mifano]] iliyohusishwa na binadamu iliongeza uwiano wa kabla ya mwendo na upekee wa mawazo, uhusishaji wa AI ulipunguza, na hakuna faida ya kitabia iliyodumu baada ya kuondolewa.
 
 **Shughuli ya elektroderma.** EDA hupima upitishaji wa tezi za jasho, kipimo cha msisimko wa mfumo wa neva wa huruma. Huitikia msongo, jitihada, na ukali wa kihisia, na haiwezi kutofautisha kati yao. Dhana hiyo hiyo inaonekana katika kanda za mkono na katika elektrodi za paji la uso zilizowekwa sentimita chache mbali kwa fremu ya kifuatiliaji cha macho ([[e3sense-multimodal-learner-engagement-sensing-2026|Anupkrishnan na wenzake, 2026]]).
 
@@ -65,7 +67,7 @@ Ishara hizi zinatofautiana kwa kiwango cha sampuli, kelele, na mzigo wa vifaa. E
 
 **Ukadiriaji wa makini katika madarasa.** [[multimodal|Kibadilishaji cha multimodali]] kiliunganisha picha za uso na ishara zinazovaa kwenye DIPSER, mkusanyiko wa data wa asili wa wahusika 57, na kufikia MAE ya 0.283. Ubora wake juu ya msingi wa kuona pekee ulikuwa mdogo, na waandishi wanahitimisha kwamba sifa za uso zilikuwa chanzo kikuu cha taarifa ([[student-attention-estimation-fairness-2026|Fragkiadakis na wenzake, 2026]]).
 
-**Mzigo wa kiakili na muda wa maoni.** TutorLoop ilitumia makini na mzigo unaotokana na mtazamo kuchagua kati ya [[feedback|aina nne za maoni]] kwa wakala wa kujifunza kwa uimarishaji. Kwa washiriki 187 mfumo kamili uliingilia mara chache kuliko msingi lakini ukaboresha makini na kupunguza mzigo ([[tutorloop-sensor-cognitive-feedback-2026|TutorLoop, 2026]]).
+**Mzigo wa kiakili na muda wa maoni.** TutorLoop ilitumia makini na mzigo unaotokana na mtazamo kuchagua kati ya [[feedback|aina nne za maoni]] kwa wakala wa [[reinforcement-learning|kujifunza kwa uimarishaji]]. Kwa washiriki 187 mfumo kamili uliingilia mara chache kuliko msingi lakini ukaboresha makini na kupunguza mzigo ([[tutorloop-sensor-cognitive-feedback-2026|TutorLoop, 2026]]).
 
 **Usimamizi wa mitihani na uadilifu.** Usimamizi unaotegemea mkao huripoti utendaji wa karibu na kilele kwenye seti yake ya hali zilizowekwa lebo: usahihi wa 99.56% na AUC ya 0.9957 ([[arif-automated-online-proctoring-yolov11-2026|Arif na wenzake, 2026]]). AI inayovaa hubadilisha tatizo hilo hilo kutoka upande mwingine. Miwani janja huondoa kushuka kwa mtazamo na kuhama kwa mkao ambako usimamizi unategemea, hali ambayo Corbin na wenzake wanaiita uwazi wa pande mbili ([[corbin-ai-glasses-wearable-ai-assessment-2026|Corbin na wenzake, 2026]]).
 
@@ -85,7 +87,9 @@ Uhusiano wa neva sio alama. Picha zilizojengwa upya kutoka EEG zilihusiana na ut
 
 Makini sio kujifunza. Katika TutorLoop, makini yalihusiana na kujifunza kwa r = 0.017, ilhali mzigo ulihusiana kinyume kwa r = -0.168 ([[tutorloop-sensor-cognitive-feedback-2026|TutorLoop, 2026]]). Mfumo unaoongeza ishara ya makini kwa kiwango cha juu ungekuwa umeboresha kitu kilicho karibu na kelele.
 
-Kihisi kinaweza kurekodi uwepo wa pamoja pale utafiti unadai mwingiliano: [[hur-computational-analysis-teacher-group-interactions-2026|Hur et al. (2026)]] waligundua kitambuzi cha mkao kilifikia ukumbukaji wa 55% tu, kikikamata matukio 11 kati ya 20 yaliyotambuliwa na wawekaji kodi wa binadamu katika mwingiliano wa makundi ya mwalimu–mwanafunzi. Mwalimu alikuwa ndani ya mpaka wa kundi katika 49.2% ya sehemu zilizowekwa kodi wakati wanafunzi walimtazama mwalimu kwa 25.4% tu, na hakuna kipengele cha sauti kilichobadilika katika ulinganisho wowote, hivyo mchakato ulirekodi uwepo wa pamoja wa kimaeneo badala ya mwingiliano endelevu.
+Ishara pia inaweza kupindua dhana. Katika [[simulation|uigaji]] 37 wa uuguzi yaliyorekodiwa, kitambuzi cha tabasamu kilihusiana kinyume na [[empathy|huruma]] iliyokadiriwa na mwangalizi (r = −0.322) wakati utambuzi wa mgusano wa kimwili ulikubaliana na vipimo vinne vya mwangalizi kwa 0.46 hadi 0.54; wangalizi walikuwa wakiona tabasamu kwa mgonjwa aliye katika maumivu kama kutokubaliana, na modeli ilikuwa ikisoma tendo la uso ([[nissan-nursing-empathy-computer-vision-2026|Nissan et al., 2026]]).
+
+Kihisi kinaweza kurekodi uwepo wa pamoja pale utafiti unadai mwingiliano: [[hur-computational-analysis-teacher-group-interactions-2026|Hur et al. (2026)]] waligundua kitambuzi cha mkao kilifikia ukumbukaji wa 55% tu, kikikamata matukio 11 kati ya 20 yaliyotambuliwa na wawekaji kodi wa binadamu katika mwingiliano wa makundi ya [[teacher-role|mwalimu]]–mwanafunzi. Mwalimu alikuwa ndani ya mpaka wa kundi katika 49.2% ya sehemu zilizowekwa kodi wakati wanafunzi walimtazama mwalimu kwa 25.4% tu, na hakuna kipengele cha sauti kilichobadilika katika ulinganisho wowote, hivyo mchakato ulirekodi uwepo wa pamoja wa kimaeneo badala ya mwingiliano endelevu.
 
 Wasifu wa kifiziolojia sio utambuzi. Modeli za msongo wa mtihani hutabiri kundi la alama kutoka msisimko na mwendo, na waandishi wanasisitiza kwamba matokeo yanapaswa kuwekwa kando ya mazingira binafsi na muktadha wa afya ya akili badala ya katika uamuzi wenye hatari kubwa ([[physiological-signals-exam-outcomes-ml|Yamazaki na Rimal, 2026]]).
 
@@ -101,7 +105,7 @@ Mwisho, ukusanyaji sio muunganisho. Kim na Han waligundua kwamba masomo mengi ya
 
 **Kushindwa kwa usawa hujikita kwenye miili inayotofautiana.** Ukadiriaji wa makini unaotegemea uso unategemea rangi ya ngozi, miwani, na mwanga. Makini unaotegemea mtazamo huadhibu wanafunzi wanaokwepa kuangalia machoni, wakiwemo wanafunzi wengine wenye tawahudi na [[neurodiversity|wanafunzi wenye utofauti wa neva]]. Usimamizi unaotegemea mkao huweka alama kwa tiki, kujisisimua, na kanuni za kitamaduni za mwendo. Utafiti wa usimamizi haujaribu kama mkao uliowekwa alama unalingana na makosa, au kama kitambuzi kinawashughulikia kwa haki [[inclusive-learning|wanafunzi wenye ulemavu]] au tofauti za kitamaduni katika mtazamo ([[arif-automated-online-proctoring-yolov11-2026|Arif na wenzake, 2026]]). Udhibiti sio suluhisho hapa; ni njia ya kuficha kosa ndani ya kanuni.
 
-**Madai ya usawa yanahitaji ushahidi wa ngazi ya mhusika.** Kirekebishaji kinacholenga jinsia kilipunguza pengo la MAE la uthibitishaji kutoka 0.02 hadi 0.005, kisha kikaongeza pengo hilo na kosa la kundi baya zaidi kwa wahusika waliohifadhiwa ([[student-attention-estimation-fairness-2026|Fragkiadakis na wenzake, 2026]]). Kuripoti mgawanyiko mmoja kama uthibitisho wa usawa ni kushindwa kwa ubuni kunakoleta gharama ya usawa.
+**Madai ya usawa yanahitaji ushahidi wa ngazi ya mhusika.** Kirekebishaji kinacholenga jinsia kilipunguza pengo la MAE la uthibitishaji kutoka 0.02 hadi 0.005, kisha kikaongeza pengo hilo na kosa la kundi baya zaidi kwa wahusika waliohifadhiwa ([[student-attention-estimation-fairness-2026|Fragkiadakis na wenzake, 2026]]). Kuripoti mgawanyiko mmoja kama uthibitisho wa usawa ni kushindwa kwa ubuni kunakoleta gharama ya [[equity-in-ai-education|usawa]].
 
 **Faragha inaweza kuundwa ndani.** TutorLoop iliendesha WebGazer upande wa mteja ili mtazamo mbichi usitoke kwenye kivinjari ([[tutorloop-sensor-cognitive-feedback-2026|TutorLoop, 2026]]). Uchaguzi huo unaonyesha kwamba sehemu ya gharama ni ya usanifu badala ya ya asili. Swali gumu zaidi ni kama uamuzi huo unapaswa kuwepo kabisa.
 

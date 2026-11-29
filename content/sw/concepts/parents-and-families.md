@@ -10,7 +10,7 @@ confidence: medium
 audience: [instructors, policymakers, researchers]
 level: [preschool, primary education, secondary, k 12]
 translation_of: concepts/parents-and-families
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -18,8 +18,13 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
 connected_concepts: [developmental-psychology, stakeholders, early-childhood-elementary-ai-education, ai-use-disclosure, ai-literacy, equity-in-ai-education, digital-divide, conversational-ai, self-determination-theory, cognitive-offloading, intelligent-tutoring]
 connected_articles: [ai-connectedness-adolescent-mental-health-2026, paratutor-parent-child-tutoring, liao-role-adaptive-ai-companion-book-talk-2026, family-school-autonomy-support-genai-2026, raise-framework-ai-education-reporting-2026, k12-teachers-ai-companion-literacy-2026, ai-play-framework-early-childhood-2026, all-girls-genai-makerspace-gender-equity-2026, creative-project-approach-ai-early-childhood-2025, demir-akar-ai-media-literacy-children-2026, virtual-tutoring-computer-assisted-learning-takeup-2026, stromberg-generative-ai-learning-penalty-secondary-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, llm-family-education-activity-theory-2026]
+connected_resources: [ai-guidance-by-age]
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -40,6 +45,8 @@ connected_articles: [ai-connectedness-adolescent-mental-health-2026, paratutor-p
 Sehemu kubwa ya muda wa watoto na AI hutokea nje ya darasa, katika miktadha ambayo fasihi ya utafiti kwa kawaida huchukulia kama nyuma. Kazi juu ya ufundishaji na matokeo ya kujifunza kwa kawaida hufanywa shuleni, huku kazi juu ya mwongozo wa familia ikiwa kwa kawaida ya ushauri badala ya iliyojaribiwa, hivyo familia ni malengo ya mwongozo mwingi kuhusu matumizi ya [[ethics|AI yenye uwajibikisho]] na pia somo la ushahidi mdogo sana kuhusu kama mwongozo huo unafaa kazi.
 
 Ukurasa huu huchukua kaya kama mshiriki kwa haki yake mwenyewe. Unahusisha ufundishaji wa mzazi na mtoto unaosababishwa na AI, zana za marafiki na za kusoma ambazo watoto huzikutia nyumbani, kile shule huwajulisha na wasiwajulisha familia kuhusu matumizi ya AI, [[ai-literacy]] ya wazazi wenyewe na kile kinachojulikana kuhusu mitazamo yao, na hali za upatikanaji na gharama ambazo familia hutumia zana hizi. Ambapo ushahidi ni hafifu, ukurasa unakisema hivyo badala ya kujaza pengo.
+
+Kile mtoto anachoweza kufanya na zana katika umri fulani ni swali la maendeleo badala ya suala la mapendeleo; [[developmental-psychology|saikolojia ya maendeleo]] ndiyo inayobeba maelezo hayo.
 
 ## Wazazi kama waelimishaji wanaosaidiwa nyumbani
 

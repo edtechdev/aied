@@ -11,7 +11,7 @@ ethics: [equity-in-ai-education]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/edtech-platform
-source_updated: "2026-11-04T16:51:25-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tuto
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
 
-> **Jukwaa la Elimu ya Kidijitali** — mifumo ya kidijitali, mifumo ya usimamizi wa kujifunza (LMS), mifumo ya kufundisha kwa msaada, na mazingira ya [[online-teaching-and-learning|kujifunza mtandaoni]] ambayo ndiyo njia ya kufikisha AI kwa wanafunzi na waelimishaji. Katika [[ai-education|AI katika elimu]], jukwaa ni *tabaka la miundombinu* linaloamua iwapo uwezo wa AI unawafikia wanafunzi, jinsi unavyotumwa (wazi dhidi ya wa wamiliki, uliounganishwa dhidi ya pekee), na nani anaweza kuufikia, kulibadilisha, na kulitathmini. Utafiti katika hifadhi hii ya maarifa huchunguza jukwaa kutoka mwelekeo mbalimbali: ubuni wake, vizuizi vya kupokelewa na mahusiano, utawala wa taasisi, na athari zake za usawa.([[access-not-enough-ai-tutoring-2026]]) ([[oatutor-open-source-adaptive-tutor-2023]])
+> **Jukwaa la Elimu ya Kidijitali** — mifumo ya kidijitali, mifumo ya usimamizi wa kujifunza (LMS), mifumo ya kufundisha kwa msaada, na mazingira ya [[online-teaching-and-learning|kujifunza mtandaoni]] ambayo ndiyo njia ya kufikisha AI kwa wanafunzi na waelimishaji. Katika [[ai-education|AI katika elimu]], jukwaa ni *tabaka la miundombinu* linaloamua iwapo uwezo wa AI unawafikia wanafunzi, jinsi unavyotumwa (wazi dhidi ya wa wamiliki, uliounganishwa dhidi ya pekee), na nani anaweza kuufikia, kulibadilisha, na kulitathmini. Utafiti huchunguza jukwaa kutoka mwelekeo mbalimbali: ubuni wake, vizuizi vya kupokelewa na mahusiano, utawala wa taasisi, na athari zake za usawa.([[access-not-enough-ai-tutoring-2026]]) ([[oatutor-open-source-adaptive-tutor-2023]])
 
 ## Maswali ya Kutafakari
 
@@ -49,7 +49,7 @@ Majukwaa katika AI katika elimu hufanya kazi kadhaa tofauti:
 - **Kusanya na kuchanganua data ya kujifunza** — msingi wa [[learning-analytics]] na [[student-modeling]].
 - **Simamia upatikanaji na utumaji** — maamuzi kuhusu [[open-source]] dhidi ya wa wamiliki, mahali dhidi ya wingu, na taasisi na wanafunzi wapi wanaoweza kuitumia.
 
-## Matokeo makuu kutoka makala za hifadhi ya maarifa
+## Matokeo makuu kutoka kwa utafiti
 
 ### Kupokelewa, si uwezo, mara nyingi ni kizuizi kinachofunga
 

@@ -1,5 +1,5 @@
 ---
-connected_resources: [matt-pocock-skills]
+connected_resources: [matt-pocock-skills, context-aideatext]
 title: Mbinu ya Sokratiki
 created: "2026-10-13T06:35:00-04:00"
 type: concept
@@ -11,7 +11,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/socratic-method
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-26T13:42:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -19,8 +19,12 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
 connected_concepts: [pedagogical-patterns, scaffolding, intelligent-tutoring, learning-analytics, stem-education, student-modeling, student-experience, agentic-ai, metacognition, knowledge-tracing, adaptive-learning, generative-ai, cognitive-offloading, self-regulated-learning, formative-assessment, ai-literacy, agency, critical-thinking, pedagogy, productive-failure]
-connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-standardized-patient-scaffolding-medical-2026, hashmi-socratic-physics-chatbot-2025, ai-agents-constructive-conflict-design-education-2026, syal-multimodal-dialogue-stem-2026, retrieval-augmented-tutoring-algorithm-kite, genai-performance-vs-learning, embodied-inquiry-ai-facilitator-physics-2026, prober-ai-inquiry-writing, generative-ai-guardrails-harm-learning, stanford-evidence-base-ai-k12-2026, puech-pedagogical-steering-llm-productive-failure-2025, wang-safety-gap-productive-struggle-2026, rhaimi-productivemath-2025, lukesova-clue-before-correction-2026, socratic-nuclear-ai-learning, lftutor-logical-fallacy-education-2026, guardrails-ai-teaching-assistants-programming-2026, genai-socratic-tutor-biology-argumentation-2026, etq-ai-conversational-teacher-training-2026, socratic-probing-agent-physics-cave-detection-2026, jackson-ai-chatbots-learning-assistants-cs-2026]
+connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-standardized-patient-scaffolding-medical-2026, hashmi-socratic-physics-chatbot-2025, ai-agents-constructive-conflict-design-education-2026, syal-multimodal-dialogue-stem-2026, retrieval-augmented-tutoring-algorithm-kite, genai-performance-vs-learning, embodied-inquiry-ai-facilitator-physics-2026, prober-ai-inquiry-writing, generative-ai-guardrails-harm-learning, stanford-evidence-base-ai-k12-2026, puech-pedagogical-steering-llm-productive-failure-2025, wang-safety-gap-productive-struggle-2026, rhaimi-productivemath-2025, lukesova-clue-before-correction-2026, socratic-nuclear-ai-learning, lftutor-logical-fallacy-education-2026, guardrails-ai-teaching-assistants-programming-2026, genai-socratic-tutor-biology-argumentation-2026, etq-ai-conversational-teacher-training-2026, socratic-probing-agent-physics-cave-detection-2026, jackson-ai-chatbots-learning-assistants-cs-2026, mikaelyan-socratic-challenger-2026]
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -77,6 +81,8 @@ Pengo kati ya "ujuzi unaotegemea maarifa" (4.0/5) na "ufanisi wa jumla" (3.4/5) 
 - Chatbot haiwezi kutoa msaada wa mahusiano wa mwalimu wa kibinadamu
 - Wanafunzi wengine wanaweza kukwama katika vizuizi vya Sokratiki bila suluhisho
 
+- Uwasilishaji unaweza kutofautiana zaidi ya ubuni unavyobainisha. Katika kozi ya C++, kipengele kilichouliza iwapo chatbot ilitoa maswali ya kutafakari au ya matumizi kilikuwa cha chini zaidi na chenye tofauti kubwa zaidi katika dodoso kwa 3.86 kati ya 5 (SD 1.24), ambayo waandishi walisoma kama uwasilishaji usiolingana wa kile ilani ya mfumo ilikitaja ([[jackson-ai-chatbots-learning-assistants-cs-2026|Jackson, Mware na Jiang (2026)]]).
+
 ### Ugunduzi wa kupinga: upatikanaji bila vikomo unaweza kushinda hali zilizowekwa vikomo
 
 Si ushahidi wote unapendelea kuzuia AI. [[socratic-nuclear-ai-learning|Socrates went Nuclear (Clin Deffarges, Kosmyna & Maes, 2026)]], utafiti wa EEG wa nasibu wa washiriki 50 unaolinganisha boti ya ChatGPT isiyo na vikomo, hali ya kidokezo cha Sokratiki tu, na hali ya maswali yaliyopunguzwa yanayobadilika katika kazi ya kujifunza usalama wa nyuklia, uligundua kuwa **chatbot isiyo na vikomo ilizalisha maendeleo makubwa ya kujifunza** kuliko hali zote mbili zilizowekwa vikomo (*p* < .03, *d* > 0.80) — ingawa **hali inayobadilika ilizalisha [[student-engagement|mwingiliano wa kiakili]] uliopimwa na EEG wa juu zaidi** (*p* = .018). Matokeo yanachanganya dhana kuwa mwingiliano wa kielimu uliopunguzwa (Sokratiki) daima hutoa kujifunza kwa kina: katika kupata ukweli wa muda mfupi, upatikanaji huria ulishinda, wakati kupunguza upatikanaji kulipandisha mwingiliano wa kiakili uliopimwa bila kuubadilisha kuwa maendeleo makubwa ya majaribio ya baada ya haraka. Hii ni hatua muhimu ya urekebishaji pamoja na matokeo yenye nguvu zaidi ya [[learning-gains|matokeo ya kujifunza]] hapo juu: vikomo vinaweza kuongeza mwingiliano, lakini uhamisho wa mwingiliano hadi kukumbuka si wa kiotomatiki, na kupunguza kupita kiasi kunaweza kukasirisha tu wanafunzi wanaotafuta majibu.
@@ -88,6 +94,8 @@ Msaada mkubwa zaidi wa sababu kwa vikomo unaelekea upande mwingine: katika mapit
 Katika mafunzo ya mahojiano ya [[medical-education|kliniki]], [[ai-standardized-patient-scaffolding-medical-2026|jaribio la MeduAI-SP (Yang et al., 2026)]] lilikuwa na [[pedagogical-agent|wakala wa mwalimu]] akitoa ilani za Sokratiki tu kwa haja iliyoashiriwa — maarifa muhimu yanayokosekana, kufunga mapema, kizuizi cha mazungumzo, au kushindwa kwa mawasiliano — yakizipanga kama maswali ya kutafakari kama vile iwapo maarifa yaliyokusanywa yalitosha kusaidia utambuzi unaoongoza. Wanafunzi waliofunzwa chini ya ngazi hii za msaada za Sokratiki walipata pointi 31 za juu katika kipengele cha "kuonyesha huruma" cha orodha ya kuona (P iliyorekebishwa ya Holm = 8.30e-4) na pointi 0.90 za juu katika kipimo cha mawasiliano cha OSCE cha 1–5 (P = 4.50e-4), zikiunganisha maswali yasiyo-toa majibu na maendeleo yanayoweza kupimwa ya mawasiliano yanayoelekea mgonjwa badala ya usahihi wa utambuzi (84% dhidi ya 86%; P = 1.000).
 
 Uaminifu hauhakikishwi na usanidi: mwanzilishi wa ISLE aliyeundwa kwa lengo alirudisha mpangilio wa majaribio-kabla-utabiri ambao wanafunzi walikuwa wamegeuza, lakini alipolazimishwa "tuambie tu" ni mizigo ipi ilikuwa muhimu zaidi ilizalisha thamani za uzito ambazo hakuna aliyeweza kupima, ikivuka kutoka kuuliza hadi kutunga data ([[embodied-inquiry-ai-facilitator-physics-2026|Tufino & Damiani (2026)]]).
+
+[[mikaelyan-socratic-challenger-2026|Mikaelyan et al. (2026)]] walichora mtiririko wa hatua nane wa kazi ya Sokratiki ya GenAI katika kozi moja ya shahada ya kwanza na kugundua kuwa tafakari 22 kati ya 45 zilikuwa na lugha dhahiri ya utambuzi wa kujifunza, huku ukadiriaji wa hatua ukiwa juu; hakuna matokeo ya kujifunza yaliyopimwa.
 
 ## Utafiti katika hifadhi ya maarifa
 

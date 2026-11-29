@@ -35,7 +35,7 @@ connected_concepts: [generative-ai, llm, formative-assessment, teacher-ai-compet
 
 ## Unachoweza kufanya nayo
 
-Kwa K-12: vizalishaji vya mpango wa somo, karatasi ya kazi, lengo la [[special-education|IEP]], swali la hesabu la maneno, shughuli ya kusoma, mpango wa somo la sayansi na majaribio ya sayansi, kocha wa foniki na kusoma, kirekebishaji cha alama ya Lexile, kizalishaji cha [[automated-question-generation|jaribio la mitaala]], kizalishaji cha mtazamo wa kihistoria na matukio ya maadili ya teknolojia. Kwa wataalam wa chuo kikuu: mkaguzi wa maandishi, kirekebishaji cha maneno mengine, kizalishaji cha masomo ya kesi, kizalishaji cha mawazo ya utafiti, [[feedback|maoni ya kazi]], ilani za majadiliano na kizalishaji cha rubriki. Tovuti pia huchapisha upya muhtasari wa utafiti wa hivi karibuni juu ya AI katika elimu.
+Kwa K-12: vizalishaji vya mpango wa somo, karatasi ya kazi, lengo la [[special-education|IEP]], swali la hesabu la maneno, shughuli ya kusoma, mpango wa somo la sayansi na majaribio ya sayansi, kocha wa foniki na kusoma, kirekebishaji cha alama ya Lexile, kizalishaji cha [[automated-question-generation|jaribio la mitaala]], kizalishaji cha mtazamo wa kihistoria na matukio ya maadili ya teknolojia. Kwa wataalam wa chuo kikuu: mkaguzi wa maandishi, kirekebishaji cha maneno mengine, kizalishaji cha masomo ya kesi, kizalishaji cha mawazo ya utafiti, [[feedback|maoni ya kazi]], ilani za majadiliano na kizalishaji cha [[rubrics|rubriki]]. Tovuti pia huchapisha upya muhtasari wa utafiti wa hivi karibuni juu ya AI katika elimu.
 
 ## Vidokezo
 

@@ -10,7 +10,7 @@ discipline: [english education, language learning, writing education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/english-education
-source_updated: "2026-11-06T03:00:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -20,6 +20,8 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [language-learning, writing-education, reading-education, multilingual-learning, higher-ed, k-12, generative-ai, llm, automated-assessment, ai-feedback-quality, feedback-literacy, equity-in-ai-education, bias-mitigation, academic-integrity, discipline-specific-aied]
 connected_articles: [alharbi-ethical-genai-eap-2026, feedback-literacy-scripts-eap-writing, genai-differentiated-eap-reading-materials-2026, tact-pedagogically-adaptive-esl-tutoring, sutama-chatgpt-eportfolio-speaking-2026, irwin-muller-efl-peer-feedback-literacy, ai-vs-human-assessment-efl-tpck-2026, acceptance-ai-english-tools-2026, ai-tools-arab-english-classrooms, self-referential-l2-writing-llm-assessment, ai-interlocutor-l2-spoken-dialogue, genai-linguistic-diversity-academic-writing, governing-unseen-ai-literacy-language-teachers-2026, structural-silence-underrepresented-language-ai-2026, liu-emerging-tech-tefl-review-2026, bird-multimodal-educational-literature-2026, li-language-educators-genai-review-2026, zhao-ji-appraisal-human-ai-revisions-2026, ai-limitations-efl-higher-education-review-2026]
+connected_resources: [teacher-dev]
+connected_faqs: [ai-support-reading-comprehension]
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -51,7 +53,7 @@ Dhana hii inaandaa [[research-methods-aied|utafiti]] wa AI katika **elimu ya Kii
 
 [[language-learning|Kujifunza lugha]] ni paa pana la kupata lugha yoyote ya pili/ya kigeni — inayozungumzwa, inayoandikwa, na inayosomeka — kupitia wazungumzaji wa AI, zana za matamshi, na mazoezi ya mazungumzo. Elimu ya Kiingereza ni hali ya **mahususi ya Kiingereza**, na ndani yake, EAP ni hali ya **mahususi ya mtiririko**:
 
-| Kipimo | [[language-learning]] | **Elimu ya Kiingereza (ukurasa huu)** |
+| Kipimo | [[language-learning]] | **Elimu ya Kiingereza** |
 |-----------|----------------------|-----------------------------------|
 | Lugha lengwa | L2 yoyote (Kifaransa, Kihispania, Kijapani, …) | Kiingereza mahususi |
 | Lengo | Upata L2 kwa ujumla: [[speech-and-voice-technologies|mazungumzo yanayozungumzwa]], matamshi, usomaji | Kiingereza kama lugha lengwa + mtiririko wa Kiingereza cha kitaaluma |
@@ -64,7 +66,7 @@ Hivi mbili vinajirudia sana (kujifunza Kiingereza kungekuwa pia kupata L2), laki
 
 [[writing-education|Elimu ya uandishi]] inahusu uandishi kama ujuzi wa jumla wa kiakili na wa mahubiri — katika lugha zote na taaluma zote, kutoka insha hadi uadilifu wa kitaaluma. Elimu ya Kiingereza inazingatia hasa **Kiingereza** na, ndani ya EAP, **mtiririko wa kitaaluma**:
 
-| Kipimo | [[writing-education]] | **Elimu ya Kiingereza (ukurasa huu)** |
+| Kipimo | [[writing-education]] | **Elimu ya Kiingereza** |
 |-----------|----------------------|-----------------------------------|
 | Wigo | Uandishi kwa ujumla (lugha yoyote, aina yoyote) | Kiingreza kama lugha lengwa + mtiririko wa Kiingereza cha kitaaluma |
 | Wasiwasi wa kipekee | Insha, kuboresha, [[agency|wakala]], uandishi | Aina ya EAP, mtiririko wa kitaaluma, uandishi wa L2/EFL, [[feedback-literacy|ujuzi wa maoni]] kwa Kiingereza |

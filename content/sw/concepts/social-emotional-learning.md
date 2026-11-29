@@ -11,13 +11,17 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/social-emotional-learning
-source_updated: "2026-11-07T13:45:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [anxiety-and-stress, ai-literacy, affective-computing, well-being, self-regulated-learning, self-efficacy, motivation, agency, collaborative-learning, ethics, teacher-ai-competency, teacher-role, scaffolding, educational-development, student-experience, learning-gains, higher-ed]
 connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrative-review-2026, mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, teacher-education-ai-literacy-sdt-2026, student-dependency-on-ai-literacy-self-efficacy-2026, self-efficacy-tutoring-learning, shame-guilt-ai-regulation-computing-education, substitution-to-scaffolding-ai-harm-cycle-2026, ai-chatbot-collective-efficacy-collaborative-learning, kar-mathbuddy-affective-math-tutoring-2025, ai-campus-wellbeing-tools, policy-deficit-ai-sel-2026, human-ai-complementarity-social-emotional-learning-2026, parlant-emotional-micro-interventions-2026, shastry-gray-empathy-offloading-2026, sycophantic-ai-social-interaction-2026]
@@ -41,6 +45,7 @@ Kujifunza kihisia na kijamii kinahusiana kwa karibu na, lakini kinatofautiana na
 
 ### Jinsi SEL inavyoonekana katika utafiti
 
+- **Huruma ni ukingo wa kihisia wa SEL, na ndiyo ngumu zaidi kuitathmini.** [[empathy]] inashughulikia ushahidi kuhusu kuifundisha na kuipima: uigizaji wa jukumu, VR na mazungumzo ya LLM zote huongeza alama za kujitangaza, tathmini za waangalizi hushikamana, na viwakilishi vya maono ya kompyuta hupinduka kuhusu kutabasamu. Soma ushahidi huo kabla ya kuchukua ongezeko la huruma kama ushahidi kwamba programu ilifanya kazi.
 - **Kujumuisha SEC katika ujuzi wa AI:** [[sec-ai-literacy-narrative-review-2026|Mapitio ya hadithi ya Palmquist na wenzake]] yanapendekeza mfumo uliojumuishwa unaochanganya ujuzi wa AI na uwezo wa kihisia na kijamii, wakidai kuwa ufasaha wa kiufundi peke yake haitoshi — waelimishaji na wanafunzi wanahitaji akili ya kiteknolojia na ya kihisia ili kurambaza katika mazingira ya kujifunza yanayopatikana kwa njia ya AI, huku likikuza [[personalized-learning|kujifunza kibinafsi]], ushirikiano, na [[student-engagement|mahusiano]] yenye maadili.
 - **Waelimishaji na mazoezi ya mahusiano:** Utafiti juu ya [[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|mifumo ya ujuzi wa AI]] na [[mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai|uaminifu wa mwalimu–mwanafunzi]] unasisitiza kuwa SEL inaunga vipimo vya mahusiano vya kujifunza (mahusiano ya mwalimu–mwanafunzi na mwanafunzi–mwanafunzi), ambavyo AI inapaswa kuyajumuisha badala ya kuyachukua nafasi.
 - **Kile ambacho [[pedagogical-agent|wakala wa kibunifu]] anaweza na hawezi kubeba katika SEL.** Katika uchunguzi 108 wa vipimo vya vipofu, wakala wa kibunifu wa AI wa kibunifu alikuwa thabiti zaidi ya waelimishaji katika kudumisha sauti ya heshima na ngazi za taratibu za kawaida, huku waelimishaji wakimshinda katika kuongoza tafakari na kukuza maarifa ya kihisia na kijamii — ikisaidia mgawanyo wa kazi, si kubadilisha ([[human-ai-complementarity-social-emotional-learning-2026|Raave na wenzake, 2026]]).

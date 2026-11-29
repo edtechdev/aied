@@ -9,7 +9,7 @@ assessment: [ai-feedback-quality, feedback, feedback-literacy, formative-assessm
 discipline: [writing education]
 confidence: high
 translation_of: concepts/feedback-literacy
-source_updated: "2026-11-04T17:45:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -17,8 +17,12 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
 connected_concepts: [pedagogical-patterns, eportfolio, ai-feedback-quality, feedback, formative-assessment, self-regulated-learning, ai-literacy, peer-assessment, self-assessment, writing-education, metacognition, trust-calibration, cognitive-offloading, higher-ed, reflection]
-connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, genai-use-critical-thinking-moderation-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026]
+connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, genai-use-critical-thinking-moderation-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026]
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -36,7 +40,9 @@ connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feed
 
 Ujuzi wa maoni unamaanisha kwa sababu maoni yaliyobuniwa vizuri yanawasaidia tu wanafunzi wanaoweza kuyafasiri na kutenda juu yake. Mwanafunzi ambaye hawezi kutathmini iwapo maoni yaliyozalishwa na AI ni sahihi, au ambaye hajui jinsi ya kubadilisha maoni kuwa marekebisho mahususi, hujifunza kidogo sana kutoka maoni sawa kuliko mwenzake mwenye ujuzi zaidi wa maoni. Kadiri AI inavyobadilisha utoaji wa maoni, ujuzi wa maoni umekuwa hali ya mipaka ya kati ya iwapo maoni ya AI yanaboresha kujifunza.
 
-### Ujuzi wa maoni ni nini
+[[corbin-recognition-feedback-2026|Corbin, Tai na Flenady (2026)]] wanaweka utambuzi kabla ya ujuzi: mwanafunzi anapaswa kumpa mtoaji maoni nafasi ya kuongoza, na apewe nafasi ya kujibu, vinginevyo ujuzi hauna kitu cha kufanyia kazi.
+
+## Ujuzi wa maoni ni nini
 
 Ujuzi wa maoni unaeleweka kwa upana kama seti ya uwezo unaohusiana — uwezo wa kuthamini maoni, kufanya maamuzi, kudhibiti hisia, na kuchukua hatua (baada ya Carless & Boud). Makala ya hifadhi hii ya maarifa inakusanya ujuzi wa maoni kuzunguka uwezo kadhaa:
 
@@ -47,7 +53,7 @@ Ujuzi wa maoni unaeleweka kwa upana kama seti ya uwezo unaohusiana — uwezo wa 
 - **Kutenda juu ya maoni** — kubadilisha maoni kuwa marekebisho mahususi au mabadiliko ya mbinu ([[feedback|Mzunguko wa Maoni]], [[self-regulated-learning]]).
 - **Kuhukumu mamlaka ya tathmini** — uwezo zaidi unaopendekezwa na [[student-perspectives-ai-writing-grading-2026|AlGhamdi (2026)]]: pamoja na kuthamini maoni, kufanya maamuzi, kudhibiti hisia na kuchukua hatua, wanafunzi wanaofikiri kuhusu maoni yaliyozalishwa na AI walihitaji kuhukumu *chanzo gani kina mamlaka ya tathmini*, tofauti na kuhukumu ubora wa maoni. Kwa sababu washiriki walielewezwa kuwa ChatGPT ilizalisha alama na maoni vyote, ujuzi wao wa maoni ulitumika juu ya chanzo na uhalali wa tathmini, si tu maudhui yake, na ulizalisha madai ya uthibitisho wa mkufunzi badala ya kukubaliwa kwa kupitisha.
 
-### Jinsi ujuzi wa maoni unavyoonekana katika utafiti
+## Jinsi ujuzi wa maoni unavyoonekana katika utafiti
 
 - **Ujuzi wa maoni kama kigezo cha kurekebisha cha thamani ya maoni ya AI:** [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]] wanaonyesha kuwa ujuzi wa maoni unarekebisha uhusiano kati ya kukubali ChatGPT na [[self-regulated-learning]]: wanafunzi wenye ujuzi mkubwa zaidi wanahisi faida kubwa ya SRL kutoka maoni ya AI, huku wanafunzi wenye ujuzi dhaifu zaidi wakionyesha athari ndogo au hata hasi ([[cognitive-offloading|Kutegemea Kupita Kiasi]]). Ujuzi wa maoni ni hali ya mipaka ya iwapo wanafunzi wanaweza 'kuelewa maana ya' maoni ya AI.
 
@@ -64,24 +70,26 @@ Ujuzi wa maoni unaeleweka kwa upana kama seti ya uwezo unaohusiana — uwezo wa 
 - **Maoni ya marika na ujuzi wa maoni:** [[irwin-muller-efl-peer-feedback-literacy|Irwin & Muller (2025)]] wanaweka GenAI ndani ya maoni ya marika ya EFL kufunza ujuzi wa maoni na kuwezesha kupokea katika madarasa ya kuzungumza, na [[scaffolding-srl-feedback-genai-human-peers|masudio ya ngazi za msaada]] yanalinganisha GenAI dhidi ya wanafunzi wenzako wa binadamu katika kukuza maoni ya kujidhibiti.
 - **Maoni yanahifadhiwa kama data ya kudumu, inayoweza kushauriwa.** Kufunga ChatGPT na [[eportfolio|e-portfolio]] kulipandisha utendaji wa kuzungumza na ujuzi wa maoni pamoja (partial η² = 0.218 kwa hii ya pili), kadiri wanafunzi walivyotendea maoni yaliyohifadhiwa kutoka kwa mhadhiri, wanafunzi wenzako, na AI kama data ya kupatanisha badala ya marekebisho ya mara moja ([[sutama-chatgpt-eportfolio-speaking-2026|Laksana et al. (2026)]]).
 - **Ujuzi wa maoni katika analytics ya kujifunza na [[visualization|dashibodi]] za GenAI:** [[jin-genai-learning-analytics-feedback-literacy|Jin et al. (2025)]] wanachunguza jinsi wanafunzi wanavyohisi maoni ya [[learning-analytics]] yanayoendeshwa na GenAI kutoka mtazamo wa ujuzi wa maoni.
-- **Ujuzi wa maoni kama lengo la ubuni wa ujuzi wa AI na [[assessment|tathmini]]:** [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond & Nicholls (2025)]] wanatumia tathmini ya mchakato-juu-bidhaa ambapo wanafunzi wanakemea matokeo ya ChatGPT dhidi ya rubriki ili kujenga ujuzi wa maoni, kisaikolojia, na AI pamoja; [[learner-centered-feedback-ai|maoni ya AI yanayozingatia mwanafunzi]] na [[care-full-feedback-genai|ubuni wa maoni wa kutunza]] unaunganisha ubora wa maoni na uwezo wa mwanafunzi wa kushiriki.
+- **Ujuzi wa maoni kama lengo la ubuni wa ujuzi wa AI na [[assessment|tathmini]]:** [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond & Nicholls (2025)]] wanatumia tathmini ya mchakato-juu-bidhaa ambapo wanafunzi wanakemea matokeo ya ChatGPT dhidi ya [[rubrics|rubriki]] ili kujenga ujuzi wa maoni, kisaikolojia, na AI pamoja; [[learner-centered-feedback-ai|maoni ya AI yanayozingatia mwanafunzi]] na [[care-full-feedback-genai|ubuni wa maoni wa kutunza]] unaunganisha ubora wa maoni na uwezo wa mwanafunzi wa kushiriki.
 - **Ujuzi wa maoni unaweza kufundishwa, na AI inaweza kutoa nyenzo za mazoezi.** Mwongozo wa dhana unaagiza wakufunzi kuzalisha mfululizo wa alama wa sampuli za kazi za AI, zinazokidhi vigezo vyote, baadhi na hakuna, kisha kuongoza wanafunzi kupitia ukosoaji ulioigwa, uchanganuzi wa darasa unaoongozwa na tathmini huru ([[ai-feedback-literacy-assessment-as-learning-2026|Pennington na Hock (2026)]]).
 
-[[wang-student-ai-collaboration-peer-feedback-2026|Wang na Guo (2026)]] wanachukulia ujuzi wa maoni kama unaoweza kukuzwa kupitia mazoezi: wakaguzi wa marika wa EFL waliofanya kazi kwa mazungumzo na AI ya uzalishaji ili kuzalisha maoni waliboresha uwezo wao wenyewe wa kuhukumu na kutumia maoni, si maoni waliyotoa pekee.
+- **Ujuzi wa maoni ni njia kutoka maoni ya AI hadi kujidhibiti.** Katika utafiti wa mawimbi mawili wa wanafunzi 520 wa shahada ya kwanza wa Kichina, [[yuan-genai-feedback-writing-self-regulation-2026|Yuan (2026)]] aligundua ujuzi wa maoni ulibeba 32.4% ya uhusiano kati ya matumizi ya maoni ya AI ya kizalishaji na kujidhibiti kwa uandishi baadaye, dhidi ya 9.1% kupitia wasiwasi mdogo wa uandishi.
 
-**Ujuzi wa maoni lazima ufunike chanzo cha mashine pamoja na cha binadamu.** [[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman et al. (2026)]] wanaomba wanafunzi kutathmini maoni ya marika na maoni ya chatbot kwenye rasimu moja katika tafakari moja, jambo linalofanya kulinganisha yenyewe kuwa kazi ya kujifunza. Wanafunzi wao walipunguza mamlaka ya chatbot ikilinganishwa na ya mkufunzi, na waandishi wanasoma upunguzaji huo kama ujuzi badala ya kusitasita.
-
-### Kwa nini ujuzi wa maoni unamaanisha kwa AI katika elimu
+## Kwa nini ujuzi wa maoni unamaanisha kwa AI katika elimu
 
 AI hubadilisha maoni katika mwelekeo miwili ambayo yote yanaongeza uzito wa ujuzi wa maoni. Kwanza, AI huongeza sana *wingi na haraka* ya maoni ([[ai-feedback-quality]], [[feedback|Mzunguko wa Maoni]]), hivyo wanafunzi wanakabili maoni mengi zaidi ambayo lazima wayapange na wayatathmini. Pili, maoni yaliyozalishwa na AI yanabeba hatari tofauti — upungufu wa usahihi, [[hallucination-risk|kutunga vitu visivyokuwepo]], na 'dhuluma ya utawala' — ambayo yanahitaji ujuzi wa [[critical-thinking|tathmini mahususi]] na uangalifu dhidi ya Kutegemea Kupita Kiasi na [[llm-fallacy-misattribution|kushindwa kuhusisha kwa njia sahihi]]. Ujuzi wa maoni kwa hivyo unakuwa kijenzi cha msingi cha [[ai-literacy]]: kujua si tu jinsi ya kutoa ilani kwa AI kwa maoni, bali jinsi ya kuhukumu iwapo maoni yanastahili kutendea na jinsi ya kuyabadilisha kuwa kujifunza halisi badala ya kukamilisha kazi.
 
 [[ai-feedback-ecosystem-higher-education-2026|Bearman na wenzake (2026)]] wanaongeza madai zaidi kwenye orodha hiyo. Katika utafiti wao wa warsha, wanafunzi hawakuwa wakidhibiti chanzo kimoja cha maoni bali mtandao: walipima maoni ya mwelimishaji dhidi ya matokeo ya AI, rubriki, nyenzo za kozi na wanafunzi wenzako, na wakati maoni ya binadamu yalikuwa ya polepole waliendelea kufanya kazi na AI kama mfumo wa kushikilia, wakirekebisha baadaye ikiwa yalikuwa yamewapotosha. Waandishi wanapendekeza kuwa wanafunzi wanaweza kutenda kama mfumo wao wenyewe wa binadamu-katika-mzunguko kwa kudhibiti mahusiano hayo kutoka kchakato wa kina hadi mwelekeo mpana, ambao yenyewe ni uwezo wa ujuzi wa maoni. Onyo lao ni kwamba maoni mepesi au ya marehemu ya mwelimishaji ndiyo yanayosukumia wanafunzi kuelekea vyanzo visivyothibitishwa.
 
-### Mahusiano na dhana zinazohusiana
+## Mahusiano na dhana zinazohusiana
 
 Ujuzi wa maoni unaungana na [[ai-feedback-quality]] na [[feedback|Mzunguko wa Maoni]] (upande wa utoaji unaokamilisha), [[formative-assessment]] (mzunguko wa tathmini unaoulisha), na [[self-regulated-learning]] ([[self-assessment]] na mabadiliko inayounga mkono). Ni sehemu ndogo ya [[ai-literacy]] inapotumika kwa maoni yaliyozalishwa na AI, inakutana na [[peer-assessment]] katika miktadha ya ushirikiano, na ni yenye madhara makubwa hasa kwa [[writing-education]]. Pia inaungana na [[metacognition]] na [[trust-calibration]] — uwezo wa kuhukumu iwapo maoni yanaaminika.
 
 Kutenda juu ya maoni si sawa na kuboresha bidhaa. Miongoni mwa walimu 22 wa hisabati wa maandalzi ya awali, kukubali kwa uteuzi maoni ya AI na ya wanafunzi wenzako kilikuwa kiwango cha kawaida (32 ya matukio 44), hata kama watano tu waliboresha ubora wa kazi yao iliyobuniwa — pengo la tafsiri ambao waandishi wanamhusisha na [[evaluative-judgment|uamuzi wa tathmini]] badala ya kupokea ([[ai-peer-feedback-stem-teacher-education-2026|Oh, 2026]]).
+
+[[wang-student-ai-collaboration-peer-feedback-2026|Wang na Guo (2026)]] wanachukulia ujuzi wa maoni kama unaoweza kukuzwa kupitia mazoezi: wakaguzi wa marika wa EFL waliofanya kazi kwa mazungumzo na AI ya uzalishaji ili kuzalisha maoni waliboresha uwezo wao wenyewe wa kuhukumu na kutumia maoni, si maoni waliyotoa pekee.
+
+**Ujuzi wa maoni lazima ufunike chanzo cha mashine pamoja na cha binadamu.** [[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman et al. (2026)]] wanaomba wanafunzi kutathmini maoni ya marika na maoni ya chatbot kwenye rasimu moja katika tafakari moja, jambo linalofanya kulinganisha yenyewe kuwa kazi ya kujifunza. Wanafunzi wao walipunguza mamlaka ya chatbot ikilinganishwa na ya mkufunzi, na waandishi wanasoma upunguzaji huo kama ujuzi badala ya kusitasita.
 
 ## Dhana Potofu za Kawaida
 

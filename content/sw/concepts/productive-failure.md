@@ -8,13 +8,17 @@ technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
 translation_of: concepts/productive-failure
-source_updated: "2026-11-07T13:20:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, constructivist, learning-theories, desirable-difficulties, problem-based-learning, case-based-learning, inquiry-based-learning, metacognition, cognitive-offloading, scaffolding, feedback, prior-knowledge, transfer-of-learning, socratic-method, critical-thinking, human-ai-collaboration, hallucination-risk, ai-ed-evaluation, learning-gains, student-engagement]
 connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026]
@@ -53,6 +57,8 @@ Kushindwa kwa zao unakaa ndani ya familia pana ya nadhari za kujifunza zinazozin
 
 ### Kujifunza kutoka kwa makosa makubwa
 Michakato inayojumuisha makosa inaweza kusaidia uhifadji na mabadiliko ya dhana, hasa wanafunzi wakipatiwa fursa za kutafakari na kupanga upya ufahamu wao (Kapur, 2008; Schwartz & Martin, 2004). Katika zama za AI, hii inatekelezwa katika mifumo ambapo wanafunzi hutambua na kusahihisha makosa yao wenyewe badala ya kupokea marekebisho ya moja kwa moja — mfano, kazi za [[lukesova-clue-before-correction-2026|clue-before-correction]] ambapo AI hutoa vidokezo vilivyoongozwa na wanafunzi hutambua suluhisho sahihi, hupunguza mzigo wa kiakili na kusaidia marekebisho ya kujitegemea. Maoni ya kina huzalisha [[learning-gains|mafanikio ya kujifunza]] makubwa zaidi kwa kiwango kinachoweza kuthibitishwa kuliko maoni ya uthibitishaji pekee (Hattie & Timperley), na wakati wa maoni unahusika.
+
+**Makosa yalikuwa mtaala katika kazi iliyodhibitiwa ya uandishi wa msimbo iliyosaidiwa na AI.** [[shen-ai-skill-formation-2026|Shen na Tamkin (2026)]] waliwapa watengenezaji kujifunza maktaba mpya ya Python wakiwa na au bila msaidizi wa GPT-4o, na kundi lisilosaidiwa lilikumbana na wastani wa makosa matatu dhidi ya moja chini ya msaada (Q1–Q3: 2.0–5.0 dhidi ya 0.0–3.0). Makosa ambayo msaidizi aliondoa yalikuwa yale mahususi ya maktaba yanayolazimu ufahamu wa korutini, kama korutini isiyosubiriwa au kitu cha korutini kilichopitishwa mahali panapotarajiwa kazi. Kundi lisilosaidiwa kisha lilipata alama 17% zaidi kwenye jaribio lililofanywa bila AI, huku pengo kubwa zaidi likiwa kwenye utatuzi wa hitilafu na dogo zaidi kwenye kusoma msimbo, na kuandika tena msimbo uliozalishwa badala ya kuubandika hakukufunga lolote. Waandishi wanasoma utatuzi huru wa makosa kama utaratibu huku wakipima uhusiano badala ya kuupatanisha.
 
 ### Makosa dhidi ya makosa makubwa
 Tofauti muhimu: **makosa** (mistakes) kwa kawaida ni telezi au kupotea kwa muda (mara nyingi kutokana na uangalifu au mzigo mkubwa) ambayo yanaweza kuwa na thamani ndogo ya utambuzi, wakati **makosa makubwa** (errors) yanaakisi kutoelewana kwa kweli au hoja zilizo na kasoro na ni nyenzo bora zaidi ya kujifunza kwa sababu hufichua dhana potofu inayoweza kushughulikiwa. Uchanganuzi wa makosa — kutambua *kwa nini* jibu ni potofu — ni kiini cha kujifunza kutoka kwa makosa makubwa, na ni ujuzi muhimu wa [[pedagogy|mbinu za kufundisha]] (na lengo la kubuni ya [[ai-feedback-quality|maoni ya AI]]).

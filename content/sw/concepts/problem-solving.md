@@ -7,13 +7,17 @@ pedagogy: [cognitive-psychology, problem-solving]
 technology: [generative-ai]
 confidence: medium
 translation_of: concepts/problem-solving
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [critical-thinking, computational-thinking, collaborative-learning, problem-based-learning, inquiry-based-learning, creativity, scaffolding, self-regulated-learning, cognitive-psychology]
 connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, ai-assisted-collaborative-learning-model-dbr, llm-critical-thinking-teamwork-review, adaptive-ai-scaffold-collaborative-problem-solving-2026, genai-assisted-problem-posing-physics-2026, genai-feedback-design-multisite-experiment, dai-chatbots-problem-posing-primary-2026, llm-computational-thinking-physics-2026, rule-integrated-llm-tutoring-primary-math-2026, rachatasumrit-example-problem-ratio-2026]
@@ -52,11 +56,11 @@ Tabia mbili za AI kwa utatuzi wa matatizo ni thabiti katika masudio. Kwa upande 
 
 ### Athari
 
-Kwa waelimishaji, usawa wa ushahidi unaelekea kuunganishwa kwa mpangilio, unaoelekea mchakato: mafunzo ya [[prompt-engineering|uhandisi wa ilani]] yanasogeza wanafunzi kutoka mwingiliano wa [[student-ai-interaction|AI]] usio na mwelekeo hadi wenye tija, kujumuisha AI ndani ya kazi za uchunguzi wa ushirikiano huzalisha [[learning-gains|maendeleo]] ya kudumu, na kutumia makosa ya AI kwa makusudi kama mifano ya kuchochea hubadilisha kikomo kuwa fursa ya kujifunza. Kwa wabuni, ugunduzi thabiti kwamba ufanisi haulingani na kujifunza kwa kina unadai AI inayouliza, inayotoa changamoto, na inaweka ngazi za msaada badala ya kujibu. Kwa taasisi, kuunganisha kwa uwajibikisho kunahitaji kuunganisha [[generative-ai|GenAI]] na mafunzo mahususi ya [[ai-literacy|ujuzi wa AI]] na rubriki za tathmini zinazopenda hoja na udhibitisho juu ya bidhaa sahihi. Mada inayojirudia katika kazi zinazotegemea [[cognitive-psychology]] ni kwamba utatuzi wa matatizo hujifunzwa kupitia mwingiliano wa juhudi — na jukumu la AI linapaswa kuhifadhi juhudi hiyo, si kuifuta.
+Kwa waelimishaji, usawa wa ushahidi unaelekea kuunganishwa kwa mpangilio, unaoelekea mchakato: mafunzo ya [[prompt-engineering|uhandisi wa ilani]] yanasogeza wanafunzi kutoka mwingiliano wa [[student-ai-interaction|AI]] usio na mwelekeo hadi wenye tija, kujumuisha AI ndani ya kazi za uchunguzi wa ushirikiano huzalisha [[learning-gains|maendeleo]] ya kudumu, na kutumia makosa ya AI kwa makusudi kama mifano ya kuchochea hubadilisha kikomo kuwa fursa ya kujifunza. Kwa wabuni, ugunduzi thabiti kwamba ufanisi haulingani na kujifunza kwa kina unadai AI inayouliza, inayotoa changamoto, na inaweka ngazi za msaada badala ya kujibu. Kwa taasisi, kuunganisha kwa uwajibikisho kunahitaji kuunganisha [[generative-ai|GenAI]] na mafunzo mahususi ya [[ai-literacy|ujuzi wa AI]] na [[rubrics|rubriki]] za tathmini zinazopenda hoja na udhibitisho juu ya bidhaa sahihi. Mada inayojirudia katika kazi zinazotegemea [[cognitive-psychology]] ni kwamba utatuzi wa matatizo hujifunzwa kupitia mwingiliano wa juhudi — na jukumu la AI linapaswa kuhifadhi juhudi hiyo, si kuifuta.
 
 ### Mahusiano na dhana zingine
 
-Utatuzi wa matatizo ni matokeo ya kutumika ya [[critical-thinking|ufikiri mahususi]] na [[computational-thinking|ufikiri wa kikokotozi]], na unalimwa kupitia mifumo ya [[problem-based-learning|kujifunza kwa msingi wa matatizo]] na [[inquiry-based-learning|kujifunza kwa msingi wa uchunguzi]]. Inategemea [[scaffolding]] inayodumisha mahitaji ya kiakili, uangalizi wa [[self-regulated-learning|kujidhibiti]] na [[metacognition|metaji]] ili kuepuka [[cognitive-offloading|kupachika kiakili]], na miundo ya [[collaborative-learning|ushirikiano]] ambamo binadamu na AI hufanya kazi pamoja. [[cognitive-psychology|Saikolojia ya kiakili]] na fasihi ya [[transfer-of-learning|uhamisho wa kujifunza]] zinatoa msingi wa nadharia kwa nini matatizo yaliyozalishwa na mwanafunzi na maoni ya kutafakari huzalisha [[learning-gains|maendeleo ya kudumu zaidi ya utatuzi wa matatizo]]. Usawa wa mifano iliyofanyiwa kazi dhidi ya mazoezi ya kupata ujuzi huo yenyewe unategemea maudhui: [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger & Carvalho (2025)]] wanaonyesha ujuzi wa utatuzi wa matatizo unaoweza kueneza unajifunza vizuri zaidi kupitia mazoezi yaliyounganishwa na mifano (kubadilisha mifano iliyofanyiwa kazi na matatizo), kwa sababu mifano iliyofanyiwa kazi hutoa habari ya induksheni inayohitajika kupata na kueneza kanuni sahihi, wakati mazoezi peke yake yana hatari ya kuimarisha sifa zilizounganishwa kwa uongo badala ya utaratibu wa jumla.
+Utatuzi wa matatizo ni matokeo ya kutumika ya [[critical-thinking|ufikiri mahususi]] na [[computational-thinking|ufikiri wa kikokotozi]], na unalimwa kupitia mifumo ya [[problem-based-learning|kujifunza kwa msingi wa matatizo]] na [[inquiry-based-learning|kujifunza kwa msingi wa uchunguzi]]. Inategemea [[scaffolding]] inayodumisha mahitaji ya kiakili, uangalizi wa [[self-regulated-learning|kujidhibiti]] na [[metacognition|metaji]] ili kuepuka [[cognitive-offloading|kupachika kiakili]], na miundo ya [[collaborative-learning|ushirikiano]] ambamo binadamu na AI hufanya kazi pamoja. [[cognitive-psychology|Saikolojia ya kiakili]] na fasihi ya [[transfer-of-learning|uhamisho wa kujifunza]] zinatoa msingi wa nadharia kwa nini matatizo yaliyozalishwa na mwanafunzi na maoni ya kutafakari huzalisha [[learning-gains|maendeleo ya kudumu zaidi ya utatuzi wa matatizo]]. Usawa wa [[worked-examples|mifano iliyofanyiwa kazi]] dhidi ya mazoezi ya kupata ujuzi huo yenyewe unategemea maudhui: [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger & Carvalho (2025)]] wanaonyesha ujuzi wa utatuzi wa matatizo unaoweza kueneza unajifunza vizuri zaidi kupitia mazoezi yaliyounganishwa na mifano (kubadilisha mifano iliyofanyiwa kazi na matatizo), kwa sababu mifano iliyofanyiwa kazi hutoa habari ya induksheni inayohitajika kupata na kueneza kanuni sahihi, wakati mazoezi peke yake yana hatari ya kuimarisha sifa zilizounganishwa kwa uongo badala ya utaratibu wa jumla.
 
 ## Kuiga Utatuzi wa Matatizo wa Ushirikiano na Mawakala wa LLM
 
@@ -65,14 +69,6 @@ Utatuzi wa matatizo ni matokeo ya kutumika ya [[critical-thinking|ufikiri mahusu
 ### Uwekaji wa Kodi wa Ujuzi wa CPS wa Kiotomatiki
 
 - Kupima uwezo wa [[collaborative-learning|utatuzi wa matatizo wa ushirikiano (CPS)]] kwa kawaida kunahitaji kuweka kodi ya tabia kutoka data ya mchakato wa kazi ya kuiga katika ujuzi mahususi wa CPS. [[prompt-engineering|Ilani inayotambua muktadha]] ya mifano ya lugha iliyofunzwa mapema inaweza kuendelesha uwekaji huu wa kodi, ikifuatilia utegemezi wa muktadha na kuunganisha uwezo wa kiakili na wa kijamii ili kufikia utendaji bora zaidi ya viwango thabiti vya data za kazi za CPS — ikishughulikia uzito wa kazi ya uwekaji wa kodi wa mikono na kuwezesha tathmini ya kiwango kikubwa, ya wakati halisi.
-
-## Dhana Potofu za Kawaida
-
-**"AI inayosaidia wanafunzi kuchunguza mitazamo inawasaidia kufikiri."** Tabia ile ile inasaidia matokeo mawili tofauti sana: zana za AI huwasaidia wanafunzi kuchunguza mitazamo mingi na kuzalisha matatizo yao wenyewe, na zinaweza pia kuhimiza uvivu wa metaji. Swali la kutofautisha ni kama mwanafunzi ndiye anayefanya uundaji wa mfumo au anapokea, kwa kuwa mfumo unaotoa mitazamo tarajali umefanya hatua ya kuzalisha ambayo zoezi lilikuwepo kuidai.
-
-**"Utatuzi wa matatizo ndio lengo, kwa hivyo kuweka matatizo ni nyongeza."** Kuweka matatizo ndipo uhamishaji hujengwa, kwa kuwa kunahitaji mwanafunzi kuunda muundo badala ya kufanya kazi ndani ya ule ambao mfumo umetoa. [[curriculum-design|Mtaala]] unaotoa tu matatizo yaliyoundwa vizuri hufunza utendaji kwenye matatizo yaliyoundwa vizuri, ambayo si hali ambayo wanafunzi hukutana nayo baadaye.
-
-**"Uigaji wa utatuzi wa matatizo wa ushirikiano ni mbadala wa ushirikiano."** Uigaji huiga muundo wa mwingiliano, na ujuzi unaoendelezwa ni udhibiti wa tatizo la pamoja na washiriki waliopo kweli. Mawakala mahususi kwa mshiriki wanaoiga washirika halisi ni chombo cha utafiti cha kusoma udhibiti huo, chenye manufaa kwa kile kinachofichua kuhusu mchakato, si njia ya kuwapa wanafunzi mazoezi bila wenzao.
 
 ## Athari kwa mazoezi
 
@@ -90,3 +86,11 @@ Utatuzi wa matatizo ni matokeo ya kutumika ya [[critical-thinking|ufikiri mahusu
 **Kwa watafiti**
 
 - Uigaji wa mawakala mahususi kwa mshiriki ni chombo chenye nguvu cha kusoma udhibiti wa ushirikiano. Ripoti kama hivyo badala ya kama ushahidi kuhusu ushirikiano wa wanafunzi usiosimamiwa.
+
+## Dhana Potofu za Kawaida
+
+**"AI inayosaidia wanafunzi kuchunguza mitazamo inawasaidia kufikiri."** Tabia ile ile inasaidia matokeo mawili tofauti sana: zana za AI huwasaidia wanafunzi kuchunguza mitazamo mingi na kuzalisha matatizo yao wenyewe, na zinaweza pia kuhimiza uvivu wa metaji. Swali la kutofautisha ni kama mwanafunzi ndiye anayefanya uundaji wa mfumo au anapokea, kwa kuwa mfumo unaotoa mitazamo tarajali umefanya hatua ya kuzalisha ambayo zoezi lilikuwepo kuidai.
+
+**"Utatuzi wa matatizo ndio lengo, kwa hivyo kuweka matatizo ni nyongeza."** Kuweka matatizo ndipo uhamishaji hujengwa, kwa kuwa kunahitaji mwanafunzi kuunda muundo badala ya kufanya kazi ndani ya ule ambao mfumo umetoa. [[curriculum-design|Mtaala]] unaotoa tu matatizo yaliyoundwa vizuri hufunza utendaji kwenye matatizo yaliyoundwa vizuri, ambayo si hali ambayo wanafunzi hukutana nayo baadaye.
+
+**"Uigaji wa utatuzi wa matatizo wa ushirikiano ni mbadala wa ushirikiano."** Uigaji huiga muundo wa mwingiliano, na ujuzi unaoendelezwa ni udhibiti wa tatizo la pamoja na washiriki waliopo kweli. Mawakala mahususi kwa mshiriki wanaoiga washirika halisi ni chombo cha utafiti cha kusoma udhibiti huo, chenye manufaa kwa kile kinachofichua kuhusu mchakato, si njia ya kuwapa wanafunzi mazoezi bila wenzao.

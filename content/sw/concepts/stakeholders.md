@@ -7,7 +7,7 @@ audience: [instructors, learners, administrators]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/stakeholders
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -21,7 +21,7 @@ connected_articles: [genai-student-experiences-uk-he-survey-2026, ai-uk-higher-e
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
 
-> **Wahusika** — wigo wa wahusika wanaume wanaohusika na, wanaathirika na, na wanaowajibikia [[ai-education|AI katika elimu]], na dhana kuu ya hifadhi ya maarifa juu ya ni wale wanaotenda ni akina nani. [[ai-education|AI katika elimu]] ni uwanja wa wahusika wengi: wanafunzi wanaotumia AI, [[teacher-role|walimu]] na [[educational-development|wataalam]] wanaounganisha nayo, [[administrator|wasimamizi]] wanaoisimamia, wabuni wa mafunzo wanaojenga uzoefu wa kujifunza kuzunguka hiyo, na watunga sera wanaoidhibiti. Kila hadhira ina mahitaji tofauti, uwezo, majukumu, na mitazamo, na hifadhi ya maarifa inawatendea kama muktadha wa kibinadamu ambamo zana za AI zinaundwa, kutumwa, na kutathminiwa.
+> **Wahusika** — wigo wa wahusika wa kibinadamu wanaohusika na, wanaathirika na, na wanaowajibikia [[ai-education|AI katika elimu]], na dhana kuu ya ni wale wanaotenda ni akina nani. [[ai-education|AI katika elimu]] ni uwanja wa wahusika wengi: wanafunzi wanaotumia AI, [[teacher-role|walimu]] na [[educational-development|wataalam]] wanaounganisha nayo, [[administrator|wasimamizi]] wanaoisimamia, wabuni wa mafunzo wanaojenga uzoefu wa kujifunza kuzunguka hiyo, na watunga sera wanaoidhibiti. Kila hadhira ina mahitaji tofauti, uwezo, majukumu, na mitazamo, na hadhira hizi ni muktadha wa kibinadamu ambamo zana za AI zinaundwa, kutumwa, na kutathminiwa.
 
 ## Maswali ya Kutafakari
 
@@ -32,11 +32,11 @@ connected_articles: [genai-student-experiences-uk-he-survey-2026, ai-uk-higher-e
 
 ## Utangulizi
 
-[[ai-education|AI katika elimu]] kimsingi ni kuhusu watu — wanafunzi na waelimishaji ambao kazi yao inabadilika, na viongozi na wabuni wanaosukumia jinsi inavyotumika. Kuelewa wahusika tofauti ni muhimu kwa sababu mfumo ule ule wa AI unaonekana tofauti sana kutoka mitazamo tofauti: zana ambayo mwanafunzi anaona kama msaada mahususi inaweza kuonekana kwa mwalimu kama hatari ya uadilifu, kwa msimamizi kama uamuzi wa ununuzi na utawala, na kwa mbuni kama chaguo la kieledu. Hifadhi ya maarifa inapanga maelezo ya hadhira hizi katika kurasa kadhaa za dhana.
+[[ai-education|AI katika elimu]] kimsingi ni kuhusu watu — wanafunzi na waelimishaji ambao kazi yao inabadilika, na viongozi na wabuni wanaosukumia jinsi inavyotumika. Kuelewa wahusika tofauti ni muhimu kwa sababu mfumo ule ule wa AI unaonekana tofauti sana kutoka mitazamo tofauti: zana ambayo mwanafunzi anaona kama msaada mahususi inaweza kuonekana kwa mwalimu kama hatari ya uadilifu, kwa msimamizi kama uamuzi wa ununuzi na utawala, na kwa mbuni kama chaguo la kieledu. Kila moja ya hadhira hizi inachunguzwa kama jukumu mahususi, likiwa na mahitaji yake na msingi wake wa ushahidi.
 
 ## Mazingira ya wahusika
 
-- **Wanafunzi (wanafunzi).** Hadhira ya msingi — wanafunzi katika [[k-12]], [[higher-ed]], na [[adult-learning]]. Hifadhi ya maarifa inawashughulikia wanafunzi kupitia [[student-experience]], [[student-engagement]], [[misconceptions]], [[student-modeling]], [[well-being]], na [[agency]]. Ujuzi wa AI wa wanafunzi [[ai-literacy]], kujidhibiti ([[self-regulated-learning]]), na hatari ya [[cognitive-offloading|kutegemea kupita kiasi]] ni wasiwasi wa kati.
+- **Wanafunzi (wanafunzi).** Hadhira ya msingi — wanafunzi katika [[k-12]], [[higher-ed]], na [[adult-learning]]. Upande wa wanafunzi umeandikwa kupitia [[student-experience]], [[student-engagement]], [[misconceptions]], [[student-modeling]], [[well-being]], na [[agency]]. Ujuzi wa AI wa wanafunzi [[ai-literacy]], kujidhibiti ([[self-regulated-learning]]), na hatari ya [[cognitive-offloading|kutegemea kupita kiasi]] ni wasiwasi wa kati.
 - **Walimu na wataalam.** Waelimishaji wanaounganisha AI katika mafunzo. Wameshughulikiwa na [[teacher-role]], [[teacher-ai-competency]], [[teacher-education]], [[educational-development]], na [[tpack]]. Walimu wanakabiliwa na changamoto mbili za kutumia AI katika mafunzo yao wenyewe na kuwafundisha wanafunzi kuitumia kwa uwajibikisho (ona [[pedagogy|mbinu za kufundisha na mikakati ya kufundisha]]).
 - **Wabuni wa mafunzo na wateknolojia wa kujifunza.** Wataalam wanaounda kozi, mitaala, na uzoefu wa kujifunza kuzunguka AI. Wanahusiana na [[learning-design]] (taaluma) na [[curriculum-design]], ingawa *watu/jukumu* la mbuni wa mafunzo bado halina ukurasa mahususi — limepangwa hapa.
 - **Wasimamizi na viongozi wa taasisi.** Manaibu, madakani, CIO, na viongozi wanaosimamia sera, kugawa rasilimali, na kudhibiti kupokelewa. Wameshughulikiwa na [[administrator]], na wanaungana na [[educational-policy-ai]], [[governance]], na [[regulation]].
@@ -54,11 +54,11 @@ connected_articles: [genai-student-experiences-uk-he-survey-2026, ai-uk-higher-e
 
 ## Utambulisho katika hadhira
 
-Mnyororo wa kawaida katika wahusika hawa ni **utambulisho** — hisia ya ni nani na anakuwa nani kuhusiana na AI na kuhusiana na taaluma. Hifadhi ya maarifa inatendea utambulisho kama uliosambaa katika hadhira badala ya kuwa wa kikundi kimoja tu.
+Mnyororo wa kawaida katika wahusika hawa ni **utambulisho** — hisia ya ni nani na anakuwa nani kuhusiana na AI na kuhusiana na taaluma. Utambulisho umesambaa katika hadhira badala ya kuwa wa kikundi kimoja tu.
 
 - **Utambulisho wa mwanafunzi** — utambulisho wa taaluma, wa kitaaluma, wa ubunifu, na wa kitaaluma unaoendelea ya wanafunzi ([[learner-identity]]). Ni tofauti na, lakini unaoungana na sababu, [[agency]]: agency ni uwezo wa [[situated-learning|hali]] wa kutenda, wakati utambulisho ni hisia ya kudumu ya nafsi inayokusanywa kutoka matendo ya wakala na inayotishiwa na kupoteza umiliki wa kazi na shaka ya uwezo chini ya AI.
 - **Utambulisho wa mwalimu** — uelewa wa kitaaluma wa waelimishaji ([[teacher-role]]), ulioundwa upya na AI kama swali la kusudi na jukumu badala ya ujuzi peke yake (ona [[laidlaw-genai-identity-crisis-faculty-2026|GenAI kama mgogoro wa utambulisho]]).
-- **Wabuni na viongozi** — utambulisho wa kitaaluma pia huunda jinsi wabuni wa mafunzo, [[administrator|wasimamizi]], na watunga sera wanavyoelekea AI, ingawa maelezo ya utambulisho ya hifadhi ya maarifa yanakusanyika kwa wanafunzi na walimu.
+- **Wabuni na viongozi** — utambulisho wa kitaaluma pia huunda jinsi wabuni wa mafunzo, [[administrator|wasimamizi]], na watunga sera wanavyoelekea AI, ingawa ushahidi dhahiri wa utambulisho unakusanyika kwa wanafunzi na walimu.
 
 Utambulisho ni nanga ya kibinadamu ya mazingira ya wahusika: ni kile ambacho AI lazima isaidie (si kudhoofisha) kwa kila hadhira, na ni dhana inayounganisha kurasa za jukumu zinazotengwa — [[learner-identity]], [[agency]], na [[teacher-role]] hasa. Pale agency inahusiana na *udhibiti* na utambulisho unahusiana na *nafsi*, ubini wa AI lazima uhifadhi viwili: udhibiti juu ya kujifunza kwako na hisia thabiti, ya umiliki, ya ni nani wewe katika taaluma.
 
@@ -66,14 +66,14 @@ Utambulisho ni nanga ya kibinadamu ya mazingira ya wahusika: ni kile ambacho AI 
 
 - **Buni kwa seti kamili ya wahusika:** [[ai-education|AI katika elimu]] yenye ufanisi lazima ihudumie wanafunzi, isaidie walimu, iwajulishe wasimamizi, na ilingane na sera — si kuboresha hadhira moja tu.
 - **Jenga uwezo wa jukumu mahususi:** walimu, wanafunzi, wabuni, na viongozi kila mmoja anahitaji ujuzi wa AI na msaada uliopangwa (ona [[ai-literacy]], [[teacher-ai-competency]], [[educational-development]]).
-- **Linganisha katika viwango:** utafiti wa utawala wa hifadhi ya maarifa unaonyesha AI inafaulu wakati uongozi wa taasisi, mazoezi ya mwalimu, na uzoefu wa mwanafunzi vinapoliganishwa badala ya kutengwa.
+- **Linganisha katika viwango:** utafiti wa utawala unaonyesha AI inafaulu wakati uongozi wa taasisi, mazoezi ya mwalimu, na uzoefu wa mwanafunzi vinapoliganishwa badala ya kutengwa.
 - **Zingatia wazazi na jamii pana:** familia ni wahusika katika kupokelewa kwa AI ambao jukumu na wasiwasi wao wanastahili umakini mahususi.
 
 ## Dhana Potofu za Kawaida
 
 **"Wahusika katika AI katika elimu wanashiriki nia katika tokeo moja."** Maslahi yao mara nyingi yanapingana moja kwa moja, na kipengele kile kile husomwa tofauti kwa jukumu: "msaada wa kibinafsi" wa mwanafunzi unaweza wakati mmoja kuwa "hatari ya uadilifu" ya mwalimu. Michakato ya ubuni inayodhani lengo la pamoja itatatua mvutano huo kwa bahati kwa upande wa anayesema kwa sauti kubwa zaidi.
 
-**"Kumpa kila kundi la wahusika sauti hutatua mgogoro."** Ushauri si upimaji wa uzito. Muundo wa ukurasa wenyewe unaweka swali la ubuni katika jinsi ya kumpa kila wasiwasi **uzito wa kweli badala ya kuacha sauti kubwa ishinde**, ambayo ni tatizo la utaratibu, nani anaamua, kwa ushahidi gani, na kwa rufaa gani, si tatizo la mawasiliano.
+**"Kumpa kila kundi la wahusika sauti hutatua mgogoro."** Ushauri si upimaji wa uzito. Swali la ubuni ni jinsi ya kumpa kila wasiwasi **uzito wa kweli badala ya kuacha sauti kubwa ishinde**, ambayo ni tatizo la utaratibu: nani anaamua, kwa ushahidi gani, na kwa rufaa gani, si tatizo la mawasiliano.
 
 **"Uchanganuzi wa wahusika ni zoezi la awamu ya awali."** Mivutano huendelea hadi utekelezaji, kwa sababu majukumu yanaendelea kufasiri mfumo ule ule tofauti. Tabaka la [[personalized-learning|ubinafsishaji]] linalowakabili wanafunzi na dashibodi ya uadilifu inayowakabili wataalam ni data ile ile inayotazamwa kutoka nafasi mbili, na mgogoro hujirudia kila moja inaporekebishwa.
 

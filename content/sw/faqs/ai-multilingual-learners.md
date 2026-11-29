@@ -116,7 +116,7 @@ Toa njia mbadala zinazoweza kufanya kazi. Wanafunzi wanahitaji njia wazi ya msaa
 
 **4.** Ongeza ukaguzi mmoja unaorekodi maana au uamuzi wa mwanafunzi mwenyewe, kama dokezo la sentensi mbili kuhusu badiliko alilokubali au kukataa.
 
-**5.** Kama rubriki yako inapa alama [[writing-education|ubora wa maandishi]], tenganisha kigezo hicho na kile cha dhana na usome upya mawasilisho mawili ya kila aina ukiwa na mgawanyo huo akilini.
+**5.** Kama [[rubrics|rubriki]] yako inapa alama [[writing-education|ubora wa maandishi]], tenganisha kigezo hicho na kile cha dhana na usome upya mawasilisho mawili ya kila aina ukiwa na mgawanyo huo akilini.
 
 ## Wapi kwenda baadaye
 

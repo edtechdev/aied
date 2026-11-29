@@ -7,13 +7,17 @@ technology: [adaptive-learning, generative-ai, intelligent-tutoring, llm, person
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/lifelong-learning
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [self-directed-learning, adult-learning, professional-training, personalized-learning, adaptive-learning, self-regulated-learning, metacognition, equity-in-ai-education, higher-ed, educational-development, scaffolding, intelligent-tutoring, cognitive-offloading]
 connected_articles: [ai-adult-learning-guidelines-dis2026, ai-guided-learning-audiovideo-2026, learnity-graphs-lifelong-learning-framework-2026, andragogy-cognitive-delegation-genai-2026, ai-lifelong-learning-policy, community-centered-ai-education-adults, cognitive-commons-ai-expertise-regeneration, kim-ai-andragogy-2026]
@@ -35,7 +39,9 @@ connected_articles: [ai-adult-learning-guidelines-dis2026, ai-guided-learning-au
 
 Kujifunza maisha yote unamaanisha elimu endelevu katika maisha yote — kuboresha ujuzi, kujifunza ujuzi mpya, [[educational-development|maendeleo ya kitaaluma]], na kujifunza kisicho rasmi zaidi ya digrii za shule rasmi. AI inazidi kuwa kitovu cha hili, kwa pande mbili: kama zana inayounga mkono wanafunzi wazima na kama nguvu inayobadilisha ujuzi ambao watu wazima lazima wasasishe mara kwa mara.
 
-### Jinsi kujifunza maisha yote kinavyoonekana katika utafiti
+Kama watu wazima wanahifadhi kile wanachojifunza ni swali la [[deskilling|kupoteza ujuzi]] linaloulizwa katika maisha yote ya kazi.
+
+## Jinsi kujifunza maisha yote kinavyoonekana katika utafiti
 
 - **Miongozo ya ubuni kwa kujifunza kwa watu wazima:** [[ai-adult-learning-guidelines-dis2026|Utafiti kutoka taasisi ya AI-ALOE]] unafupisha miongozo ya ubuni yaliyotokana na ushahidi kwa teknolojia za kujifunza kwa watu wazima zinazoendeshwa na AI, ikisisitiza msaada wa vitendo, unaozingatia miktadha.
 - **Upataji wa ujuzi unaoongozwa na AI:** [[ai-guided-learning-audiovideo-2026|Kujifunza kwa sauti/video kunaoongozwa na AI]] kunaonyesha jinsi AI inaweza kutoa ngazi za msaada katika hatua za kupokea–kuelewa–kujigaia za upataji wa ujuzi, kwa kubadilisha nyenzo kulingana na mwanafunzi.
@@ -47,17 +53,9 @@ Kujifunza maisha yote unamaanisha elimu endelevu katika maisha yote — kuboresh
 - **Sera na jamii:** [[ai-lifelong-learning-policy|AI katika sera ya kujifunza maisha yote]] na [[community-centered-ai-education-adults|elimu ya AI inayozingatia jamii]] hushughulikia vipimo vya taasisi na usawa vya kujifunza kwa watu wazima kwa AI.
 - **Uzazi upya wa utaalam ni hatari yenyewe.** Katika kazi za Marekani zinazoathirika zaidi na AI, wafanyakazi wenye umri wa miaka 22–25 waliona kupungua kwa 16% kwa uhusiano kwa ajira (Oktoba 2022–Septemba 2025) huku wale wenye miaka 35–49 wakiongezeka zaidi ya 8%, na utaalam wa kina unaohitajika kuthibitisha matokeo ya AI unategemea nafasi za kiwango cha kuanzia ambazo kupungua huko kunaziondoa ([[cognitive-commons-ai-expertise-regeneration|Lovett (2026)]]).
 
-### Mahusiano
+## Mahusiano
 
 Kujifunza maisha yote kinaungana na [[adult-learning]] na [[professional-training]] (miktadha yake kuu), [[personalized-learning]] na [[adaptive-learning]] (mifumo ya AI inayokitegemea), [[self-regulated-learning]] na [[metacognition]] (mchakato wa mwanafunzi unaohusika), na [[equity-in-ai-education]] (upatikanaji katika maisha yote). Pia kinapatana na [[educational-development]] wakati waelimishaji wenyewe ni wanafunzi wa maisha yote.
-
-## Dhana Potofu za Kawaida
-
-**"Kufichuliwa kwa AI kunaathiri zaidi kazi za ngazi ya chini, hivyo wafanyakazi wenye uzoefu wako salama."** Mfano wa ajira unabadilisha sehemu ya dhana hiyo wakati tatizo la utaalamu linakwenda ndani zaidi. Katika kazi za Marekani zilizofichuliwa zaidi na AI, wafanyakazi wenye umri wa **22-25 waliona kupungua kwa ajira kwa 16% kwa uwiano (Okt 2022-Sep 2025)** wakati wale wa **35-49 walikua zaidi ya 8%**, ulinzi ulioambatana na utaalamu uliokusanywa. Lakini njia inayozalisha utaalamu huo inapita katika kazi ya ngazi ya chini inayopunguzwa sasa, hivyo ulinzi huo ni wa muda kwa njia ambayo takwimu ya sehemu mbalimbali inaificha. **Uzalishaji upya wa utaalamu wenyewe uko hatarini**: kazi ya malezi ikitoweka, kikundi ambacho kingekuwa wataalamu wenye uzoefu ni kidogo.
-
-**"Kujifunza maisha yote kunamaanisha watu wazima kuchukua kozi nyingi zaidi."** Kuchukua kozi ni aina moja ya utoaji wa sharti pana: kudumisha na kujenga upya uwezo kadiri kazi zinavyobadilika. Nguvu kazi inayohitaji uzalishaji upya endelevu haikosi ofa za kozi; inakosa fursa za mazoezi ambapo uwezo mpya houndwa kweli.
-
-**"Kujifunza maisha yote ni jukumu la mtu binafsi, hivyo ubunifu wa kitaasisi ni wa pili."** Tatizo la uzalishaji upya ni la kimuundo, linahusu mahali kazi ya malezi ipo kabisa, na watu binafsi hawawezi kuunda kazi ambayo maendeleo yao yenyewe yanahitaji. Kuifasiri kama motisha hakuelezi chochote kuhusu kupungua kwa 16% kulikojikita chini ya usambazaji wa umri.
 
 ## Athari kwa mazoezi
 
@@ -76,3 +74,11 @@ Kujifunza maisha yote kinaungana na [[adult-learning]] na [[professional-trainin
 
 - Ripoti athari za ajira kwa makundi ya umri badala ya takwimu ya jumla ya kuhamishwa; tofauti ya 16% dhidi ya 8% ndiyo ugunduzi.
 - Chunguza mahali kazi ya malezi inapotoweka, kwa kuwa huo ni utaratibu ambao faida za sasa huwa uhaba wa baadaye.
+
+## Dhana Potofu za Kawaida
+
+**"Kufichuliwa kwa AI kunaathiri zaidi kazi za ngazi ya chini, hivyo wafanyakazi wenye uzoefu wako salama."** Mfano wa ajira unabadilisha sehemu ya dhana hiyo wakati tatizo la utaalamu linakwenda ndani zaidi. Katika kazi za Marekani zilizofichuliwa zaidi na AI, wafanyakazi wenye umri wa **22-25 waliona kupungua kwa ajira kwa 16% kwa uwiano (Okt 2022-Sep 2025)** wakati wale wa **35-49 walikua zaidi ya 8%**, ulinzi ulioambatana na utaalamu uliokusanywa. Lakini njia inayozalisha utaalamu huo inapita katika kazi ya ngazi ya chini inayopunguzwa sasa, hivyo ulinzi huo ni wa muda kwa njia ambayo takwimu ya sehemu mbalimbali inaificha. **Uzalishaji upya wa utaalamu wenyewe uko hatarini**: kazi ya malezi ikitoweka, kikundi ambacho kingekuwa wataalamu wenye uzoefu ni kidogo.
+
+**"Kujifunza maisha yote kunamaanisha watu wazima kuchukua kozi nyingi zaidi."** Kuchukua kozi ni aina moja ya utoaji wa sharti pana: kudumisha na kujenga upya uwezo kadiri kazi zinavyobadilika. Nguvu kazi inayohitaji uzalishaji upya endelevu haikosi ofa za kozi; inakosa fursa za mazoezi ambapo uwezo mpya houndwa kweli.
+
+**"Kujifunza maisha yote ni jukumu la mtu binafsi, hivyo ubunifu wa kitaasisi ni wa pili."** Tatizo la uzalishaji upya ni la kimuundo, linahusu mahali kazi ya malezi ipo kabisa, na watu binafsi hawawezi kuunda kazi ambayo maendeleo yao yenyewe yanahitaji. Kuifasiri kama motisha hakuelezi chochote kuhusu kupungua kwa 16% kulikojikita chini ya usambazaji wa umri.

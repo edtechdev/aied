@@ -9,7 +9,7 @@ discipline: [chemistry education, stem education, teacher education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/chemistry-education
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -17,8 +17,13 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
 connected_concepts: [stem-education, physics-education, discipline-specific-aied, generative-ai, ai-literacy, assessment, formative-assessment, feedback, human-ai-collaboration, self-regulated-learning, constructivist, personalized-learning, simulation, critical-thinking, reducing-ai-misuse, cognitive-offloading, ethics, educational-policy-ai, teacher-education, philosophy-of-ai-in-education, higher-ed, k-12, agency, biology-education]
 connected_articles: [ai-science-chemistry-education-systematic-review-2025, unesco-ai-guidelines-chemical-education-2026, context-based-ai-secondary-chemistry-2026, ai-supported-experimental-design-chemistry-2026, instructor-ai-roles-chatgpt-formative-assessment-2026, philosophy-experimentation-ai-chemistry-2026, cvengros-grading-handwritten-chemistry-ai-2026]
+connected_resources: [teacher-dev]
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -48,6 +53,8 @@ Elimu ya kemia imekuwa uwanja wenye rutuba kwa utafiti wa AI katika elimu kwa sa
 **Usahihi wa kiufundi na ujuzi mahususi wa kushindua wa AI.** Ushahidi wa mpangilio unaonyesha [[llm|LLM]] zinaweza kufafanua istilahi za msingi za kemia lakini hufanya duni katika kazi mahimu za kihisabati na zinapata shida na mantiki ya nafasi (mf., NMR), kujiamini kupita kiasi, na hisia ya alama ([[ai-science-chemistry-education-systematic-review-2025|Erümit & Özdemir Sarıalioğlu]]; matokeo ya ChemBench/QCBench katika [[unesco-ai-guidelines-chemical-education-2026|mtazamo wa UNESCO]]). Hii inafanya **ushirikiano wa kutathmini na matokeo ya AI** — kuhoji, kuthibitisha, na kulinganisha dhidi ya kanuni za kemia — kuwa lengo kuu la kujifunza, likiunganisha kwenye [[ai-literacy]], [[critical-thinking]], na [[reducing-ai-misuse]].
 
 **Maadili, sera, na kutelekeza maarifa.** [[unesco-ai-guidelines-chemical-education-2026|Mtazamo wa miongozo ya UNESCO]] unaonya kuhusu **kutelekeza maarifa** — kutegemea kanuni zisizo wazi kunaondoa utafiti wa kisayansi kutoka kwa ufahamu wa sababu — na unaitia msaada mabadiliko kutoka utoaji wa maudhui hadi **kuunda maarifa**, ujuzi mahususi wa kemia ya AI ya kushindua, tathmini inayopanga kwanza hoja za kibinadamu, na kufunga pengo la ufikiaji la [[digital-divide|kimataifa]].
+
+**Maoni ya kihisia yanaweza kuongeza wasiwasi ambayo yanalenga.** Muhula mmoja wa maoni ya kihisia ya AI katika maabara za darasa la tisa ulisindikizwa na kuongezeka kwa wasiwasi wa maabara (F = 4.60) na hisia ya mafanikio isiyobadilika, wakati darasa la uchunguzi lililoongozwa na mwalimu lilipata ongezeko (F = 7.92) ([[liu-chemistry-lab-emotional-feedback-2026|Liu et al. (2026)]]).
 
 ### Uhusiano na dhana zinazohusiana
 

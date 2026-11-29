@@ -10,10 +10,10 @@ level: [higher ed, k 12]
 confidence: high
 discipline: [cs education, writing education]
 connected_concepts: [generative-ai, llm, prompt-engineering, cs-education, computational-thinking, writing-education, agentic-ai, human-ai-collaboration, ai-literacy, teacher-role, cognitive-offloading]
-connected_articles: [vibe-coding-writing-cs-achievement-2026, gaide-vibe-coding-k12-teachers, vibe-coding-programming-process-visualizer, caee-vibe-coding-simulation-development-engineering-education-2026, prompt-problems-nl-programming-mistakes, code-to-learn-genai-artifact-construction-2026, reshaping-cs-education-genai, flowcode-ai-creative-coding, zimmer-ai-intrapreneurship-faculty-innovation-2026, vibe-coding-design-diversity-2026, ho-invariant-core-faculty-development-2027, lin-teacher-vibe-coding-uncertainty-2026]
-updated: "2026-11-24T16:43:11-05:00"
+connected_articles: [vibe-coding-writing-cs-achievement-2026, gaide-vibe-coding-k12-teachers, vibe-coding-programming-process-visualizer, caee-vibe-coding-simulation-development-engineering-education-2026, prompt-problems-nl-programming-mistakes, code-to-learn-genai-artifact-construction-2026, reshaping-cs-education-genai, flowcode-ai-creative-coding, zimmer-ai-intrapreneurship-faculty-innovation-2026, vibe-coding-design-diversity-2026, ho-invariant-core-faculty-development-2027, lin-teacher-vibe-coding-uncertainty-2026, parlant-teachers-as-makers-genai-2026]
+updated: "2026-11-29T03:40:00-05:00"
 translation_of: "concepts/vibe-coding"
-source_updated: "2026-11-24T12:00:00-05:00"
+source_updated: "2026-11-27T09:55:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -58,6 +58,8 @@ Utafiti wa kulinganisha wa kusema unavyofikiri (think-aloud) ulijiuliza walimu 1
 - **Walimu wa kwenye kazi walifanya ratiba zilizojulikana kuwa za kiotomatiki.** Ukaguzi wa kusoma kila wiki na kazi za karatasi za tablet zilikuwa matatizo yaliyofahamika, kwa hivyo vitu walivyozalishia vilichukua nafasi ya mazoezi yaliyopo: 8 kati ya 13 vilianguka kwenye kuchukua nafasi.
 - **Walimu wa kabla ya kufanya kazi waliangazia kupitia kanuni za kiualimu.** Miradi yao ilijenga kitu kipya zaidi, ikiwa na uongezaji katika visa 9 kati ya 15 na mabadiliko katika kisa 1.
 - **Wataalam walifanya kazi kwa muundo badala ya kutumia ilani kwa nguvu zaidi.** Walifanya majaribio madogo ya uwezo, waliuliza mfano maswali ya kufafanua, wakagawa kitu kwenye sehemu zinazoweza kupimwa, na wakaweka ukaguzi wa kiotomatiki.
+
+- **Vitu vilivyoundwa na walimu vinaweza kuwa mtaala, si zana ya mtaala tu.** Karatasi ya msimamo inaandika vitu vitano vya kivinjari vya [[open-source|chanzo huria]] vilivyoundwa kwa AI kwa falsafa, sheria, fizikia na hisabati, na inadai kuwa utabiri pamoja na maelezo — si uendeshaji peke yake — ndio unaothibitisha ufahamu ([[parlant-teachers-as-makers-genai-2026|Parlant, 2026]]).
 
 Tofauti hiyo inaonyesha msingi wa maarifa ambao kila kikundi kilileta, si upungufu wa ujuzi. Ndio sababu waandishi wanadai kuwa maandalizi ya walimu yanapaswa kuunganisha utaalamu wa kiualimu, wa muktadha na wa kiufundi badala ya kufundisha ujuzi wa kutoa ilani peke yake.
 

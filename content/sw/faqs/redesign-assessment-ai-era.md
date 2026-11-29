@@ -27,7 +27,7 @@ type: faq
 
 Pengine umeshika kazi ambayo ilifanya kazi kwa miaka na sasa inarudisha kazi ambayo huwezi kuitetea. Alama inasema A; bidhaa ya kazi inaweza kuwa zaidi ya chombo. Au mwanafunzi anapinga alama ya chini kwa sababu ambazo huwezi kuzikagua, au programu yako inaandika upya sera yake ya tathmini na inakuuliza nini kibadilike katika kozi yako kufikia muhula ujao.
 
-Jibu fupi: amua alama inakusudiwa kuwa ushahidi **wa** nini, weka angalau hatua moja katika kazi ambayo mwanafunzi anaikamilisha bila chombo, na ifanye rubriki ilipe kwa hoja badala ya bidhaa tu. Ubunifu upya unaoruka hatua ya pili na ya tatu hubadilisha jinsi kazi inavyozalishwa bila kubadilisha kile alama inaweza kuunga mkono.
+Jibu fupi: amua alama inakusudiwa kuwa ushahidi **wa** nini, weka angalau hatua moja katika kazi ambayo mwanafunzi anaikamilisha bila chombo, na ifanye [[rubrics|rubriki]] ilipe kwa hoja badala ya bidhaa tu. Ubunifu upya unaoruka hatua ya pili na ya tatu hubadilisha jinsi kazi inavyozalishwa bila kubadilisha kile alama inaweza kuunga mkono.
 
 ## Toleo fupi
 

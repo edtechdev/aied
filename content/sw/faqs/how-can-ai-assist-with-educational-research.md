@@ -46,7 +46,7 @@ Jibu fupi kwa mkutano huo: AI inaweza kuchukua utafutaji, mzunguko wa kwanza wa 
 
 **2.** Weka uendeshaji kiotomatiki kwenye uchujaji. Baki na watu kwa uchimbaji wa data, upatanishaji na muunganiko.
 
-**3.** Kamilisha kitabu cha misimbo na vigezo kabla mzunguko wa kiotomatiki kugusa data.
+**3.** Kamilisha kitabu cha misimbo na [[rubrics|vigezo]] kabla mzunguko wa kiotomatiki kugusa data.
 
 **4.** Amua uthibitishaji unamaanisha nini na nani anasaini. Makubaliano kati ya modeli na msimboji ni kipimo cha ufanano, si matokeo ya ubora.
 

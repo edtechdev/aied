@@ -6,13 +6,17 @@ technology: [knowledge-graph, learning-analytics]
 confidence: high
 methods: [network-analysis, research-methods-aied]
 translation_of: concepts/network-analysis
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-23T11:40:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [learning-analytics, knowledge-graph, meta-analysis-systematic-review, student-modeling, student-engagement, collaborative-learning, metacognition, ai-literacy, scaffolding, feedback]
 connected_articles: [caeai-response-length-ai-ethics-education-2026, penny-transition-network-analysis-efl-writing-2026, tracing-genai-literacy-interaction-patterns, hao-human-ai-collaborative-problem-solving-cognition, misiejuk-cognitive-offloading-prompting-2026, youtube-frames-chatgpt-education, agency-gap-ai-writing, synthetic-educational-data-structural-fidelity-2026, dang-human-ai-collaboration-competency-2026]
@@ -72,6 +76,7 @@ Mbinu za mtandao zinatumika katika msingi wote wa ushahidi wa hifadhi ya maarifa
 2. **Tumia ENA kulinganisha uundaji muundo wa ufikiri.** Unapouliza jinsi wanafunzi au hali tofauti (binadamu dhidi ya AI) zinavyounda muundo wa kufikiri kwao, ENA hutoa kulinganisha kwa moja kwa moja, kwa njia ya kuona, kwa mitandao ya kuonekana pamoja — mbinu inayofaa zaidi kwa [[student-modeling|kuunda mfano wa mwanafunzi]] wa jinsi wanafunzi wanavyounganisha mawazo.
 3. **Thibitisha kuweka kodi kiotomatiki.** Kwa seti kubwa za data za kumbukumbu, uainishaji unaotegemea [[llm|LLM]] ni wenye nguvu lakini unabidi ukaguliwe dhidi ya kuweka kodi kwa binadamu (ripoti makubaliano ya wakadiriaji) kabla ya kutafsiri muundo wa mtandao.
 4. **Buni kwa ajili ya kutofautisha.** Uchanganuzi wa mtandao mara nyingi hufichua kuwa *zana moja* ya AI huzalisha mifumo tofauti ya mwingiliano kati ya vikundi vidogo vya wanafunzi — ikijulisha ubuni unaobadilika badala ya tathmini ya ukubwa mmoja kwa wote.
+5. **Chukua mazingira kama mfumo.** [[learning-environments-as-systems|Mazingira ya kujifunza kama mifumo]] hutumia mbinu za mtandao kuweka wazi picha ya sehemu na mwingiliano katika viwango mbalimbali.
 
 ## Uthibitishaji wa ENA wa Mazungumzo ya Ushirikiano Yanayotengwa
 

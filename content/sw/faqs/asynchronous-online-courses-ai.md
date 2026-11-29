@@ -39,7 +39,7 @@ Jibu la kumpa mwenzako: katika kozi isiyohitaji kuhudhuria, kila kitu ambacho da
 
 **2.** Weka kipimo kimoja bila msaada kwenye tathmini yoyote inayothibitisha uwezo. Pengo la uhifadhi katika takwimu za idadi ya watu hapa chini hufungwa mara tu usimamizi unapowekwa.
 
-**3.** Tumia [[asynchronous-oral-assessment-2026|tathmini ya mdomo isiyohitaji kuhudhuria]] pale hatari inapohalalisha kazi ya uzalishaji: maswali ya wakati unaofaa, rekodi fupi ambazo mwanafunzi hawezi kuzirekebisha, vigezo vilivyopachikwa, nakala zinazozalishwa kiotomatiki.
+**3.** Tumia [[asynchronous-oral-assessment-2026|tathmini ya mdomo isiyohitaji kuhudhuria]] pale hatari inapohalalisha kazi ya uzalishaji: maswali ya wakati unaofaa, rekodi fupi ambazo mwanafunzi hawezi kuzirekebisha, [[rubrics|vigezo vilivyopachikwa]], nakala zinazozalishwa kiotomatiki.
 
 **4.** Sanidi AI yoyote unayotoa ili idokeze badala ya kujibu, na uipachike ndani ya kozi badala ya kuunganisha nje kwa kitu cha jumla.
 

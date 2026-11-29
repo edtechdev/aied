@@ -9,7 +9,7 @@ discipline: [stem education, cs education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/cs-education
-source_updated: "2026-11-07T12:15:00-05:00"
+source_updated: "2026-11-26T10:35:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -17,8 +17,13 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
 connected_concepts: [computational-thinking, vibe-coding, stem-education, information-technology, automated-assessment, prompt-engineering, ai-literacy, agentic-ai, curriculum-design, human-ai-collaboration, higher-ed, k-12, educational-robotics, game-based-learning, generative-ai, intelligent-tutoring, cognitive-offloading, teacher-education, professional-training, ai-education, collaborative-learning, prior-knowledge, scaffolding, assessment-validity]
 connected_articles: [shakil-code-commits-complexity-genai-2026, mihaylova-llm-feedback-live-programming-course-2026, kumar-genai-computing-education-systematic-review-2026, vibe-coding-writing-cs-achievement-2026, tutortrace-learner-behavioral-states-2026, code-review-genai-cs1, dura-llm-cs2, reshaping-cs-education-genai, ase-26-agentic-software-engineering-curriculum, test-driven-ai-assisted-learning, genai-oop-programming-assessments-2026, trust-reliance-ai-education-2026, constructing-epistemic-ai-literacy-student-ai-co-programming, chatgpt-teachable-agent-programming-lbt-2024, llm-programming-support-governance-cs-education, conversational-agents-novice-programmers-scoping-2025, debugtracker-classroom-debugging, llm-automated-grading-programming-comparison-2026, ai-generated-traces-novice-programmers, student-misconceptions-conditionals-loops-taxonomy, jost-llm-programming-education-learning-outcomes, genai-meta-analysis-programming-learning, golrang-propact-pair-programming-2026, critical-engagement-code-completion, suacode-african-students-motivations, cross-cultural-student-perceptions-genai-computing, neurodivergent-computing-students, microbit-robotics-machine-learning-teacher-training-2026, computational-thinking-educational-robotics-secondary-2026, roboblockly-conversational-block-robotics-ct-2026, edusim-llm-robotic-simulation-education-2026, llm-computational-thinking-physics-2026, student-ai-inquiry-types-cs2-2026, chatgpt-qiskit-homework-autogradable-2026, llm-adaptive-programming-error-explanations-2026, soft-barriers-copying-ai-programming-2026, zhang-ml-student-progress-programming-2026, spec-driven-development-ai-agents-sdpbl-2026, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, algorag-rag-theoretical-cs-education-2026, llms-unplugged-teaching-resources-2026, instructional-governance-design-computing-education-2026, judgment-centred-software-engineering-education-2026, llm-graders-computer-science-exams-2026, student-llm-use-cs-subfields-2026, educator-guided-llm-pedagogical-agent-2026, socraticrepair-program-debugging-2026, browser-sized-agents-slm-webllm-tutor-2026, novice-se-students-oversight-genai-2026, porcaro-ai-grading-benchmark-2026, porcaro-ai-grader-reliability-2026, yalwa-genai-programming-education-sustained-use-2026]
+connected_resources: [liascript, code-viva]
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -64,6 +69,7 @@ connected_articles: [shakil-code-commits-complexity-genai-2026, mihaylova-llm-fe
 
 Elimu ya programu inajumuisha programu ya vitalu ya kuanzia hadi maendeleo ya programu ya juu, na inazidi kutegemea msimbo wa ujumla katika matokeo halisi na yanayoweza kuonekana.
 
+- **Aina kumi na saba za makosa ya mahitaji, zilizohesabiwa katika timu 211.** Makosa ya kipaumbele yaliongoza (81% ya timu za Shahada), na ilani moja ya GenAI ya risasi-sifuri ililingana au kuzidi timu katika upeo, muundo wa hadithi, vipaumbele na juhudi ([[spichkova-genai-agile-requirements-2026|Spichkova (2026)]]).
 - **Programu ya kuona ya vitalu:** mazingira kama Scratch na Blockly huruhusu wanaoanza kuunganisha vitalu vya picha badala ya kuandika maandishi, yakiondoa makosa ya muundo na kuufanya muundo wa programu uonekane — yenye thamani hasa kwa wanafunzi wadogo na kwa kudhibiti [[educational-robotics|roboti za kielimu]]. Katika enzi ya AI zinazidi kuunganishwa na mawakala wa mazungumzo ya AI (mfano, [[microbit-robotics-machine-learning-teacher-training-2026|Micro:bit + MakeCode katika mafunzo ya walimu]], [[cstutorbench-slm-tutors|watafsiri wa mifano midogo ya lugha]]).
 - **Programu ya vitalu ya [[embodied-learning|kujifunza kwa mwili]]:** [[roboblockly-conversational-block-robotics-ct-2026|RoboBlockly Studio]] inaunganisha programu ya vitalu na wakala wa kufundisha wa mazungumzo ya AI na utekelezaji wa roboti wa mwili, ikiunda mzunguko wa kurudia wa kuandika–kuendesha–kuona–kurekebisha unaohifadhi [[agency]] ya mwanafunzi.
 - **Udhibiti wa roboti kwa lugha ya asili:** [[edusim-llm-robotic-simulation-education-2026|EduSim-LLM]] huruhusu wanaoanza kudhibiti roboti zilizoigwa kwa maagizo ya lugha ya asili, kupunguza kizuizi kwa programu ya roboti bila hitaji la utaalamu wa msimbo wa kiwango cha chini.
@@ -103,6 +109,7 @@ Kwa sababu programu ni mahali ambapo msaada wa AI una nguvu zaidi, ni pia mahali
 ### Usawa, utamaduni, na nani anaingia katika kompyuta
 
 - **Kupanua ushiriki:** [[suacode-african-students-motivations|SuaCode]] inarekodi motisha za kuandika msimbo kwa simu mahiri kati ya wanafunzi wa Afrika (chini ya 1% ya wanaoacha shule ya sekondari wana ujuzi wa msingi wa kuandika msimbo), ikielimisha MOOCs zinazopatikana zinazosaidiwa na AI kwa [[equity-in-ai-education|miktadha yenye rasilimali ndogo]].
+- **Malango yasiyo na AI, kazi inayoanza na AI.** [[ai-free-gates-engineering-students-india-2026|Goutham na Gu (2026)]] waliwahoji wanafunzi 23 wa uhandisi wa India: wote isipokuwa mmoja walitumia AI kwa uchunguzi wa nafasi za kazi ambao uliiondoa, wakati waajiri waliitaka, hivyo alama zilizochujwa zinathibitisha kidogo zaidi.
 - **Utofauti wa neva na ushirikiano:** [[neurodivergent-computing-students|Wanafunzi wa kompyuta wenye ujauzito tofauti wa neva]] wanaripoti kukosa raha na miundo ya ushirikiano isiyo wazi; kazi zilizopangwa, timu ndogo za kudumu, na majukumu wazi huboresha [[accessibility]] — masomo ya kubini kwa zana za AI zinazoingia madarasani ya kompyuta.
 - **Utamaduni unaunda maadili yanayohisiwa:** [[cross-cultural-student-perceptions-genai-computing|wanafunzi wa kompyuta wa Kanada dhidi ya Korea Kusini]] walihukumu mazoezi sawa ya kuandika msimbo yanayosaidiwa na AI kwa njia tofauti licha ya sera zinazofanya kazi sawa — ulinganifuaji wa sera hauzalishi ulinganifuaji wa mtazamo, wasiwasi wa [[academic-integrity]] na [[equity-in-ai-education]].
 - **Uwazi wa [[explainable-ai|ushirikiano]]:** [[student-perception-ai-use-collaboration|Graf et al.]] wanagundua kuwa imani zisizo sawa za wenzi kuhusu matumizi ya AI ya kila mmoja huitabiri alama za chini za mradi, hasa kwa wanafunzi wenye utendaji wa chini — mifumo ya uwazi (ufichuzi, kumbukumbu za pamoja) inaweza kuhitajika katika programu ya ushirikiano.
@@ -118,6 +125,8 @@ Elimu ya CS inaungana na [[computational-thinking]], [[stem-education]], [[autom
 
 **Muunganishaji wa masudio 72 na mfumo wa VIE.** [[kumar-genai-computing-education-systematic-review-2026|Kumar, Wongsirichot na Nanthaamornphong (2026)]] walipitia fasihi ya kielimu ya generative AI katika kompyuta na elimu ya programu (Januari 2022 – Aprili 2026, masudio 72, sehemu 33) na wakaweka mbele hasa kipengele cha kimuundo kinachofanya taaluma iwe ya kipekee: AI yenyewe inazalisha kitu cha kutathminiwa, hivyo kutumia zana, kujifunza ujuzi na kutathminiwa vinajumuika katika kitufe kimoja. Muunganishaji wao wa mandhari 14 unagundua kuwa athari iliyorudiwa zaidi ya uwanja — maendeleo ya ufanisi na ukamilishaji wa muda mfupi (masudio 36) — ni pia iliyopotosha zaidi: maendeleo hayo haya [[transfer-of-learning|heshimiwa]] kwa utendaji bila msaada (masudio 21), na [[prior-knowledge|maarifa ya awali]] yanasimamia iwapo msaada unakuwa ujuzi wa kudumu au tegemeo. Utafiti wa [[ai-detection|kugundua]] ni nyembamba (masudio 3) wakati kubini upya kozi ni na ushahidi wa kulinganishwa (masudio 25), na mapitio yanakusanya korpusi katika mahitaji matatu ya pamoja ya kubini — Uthibitishaji, Utekelezaji na Usawa — ambapo ushirikiano mahususi na matokeo ya AI lazima kiwe kipengele cha alama, cha kuonekana cha kazi ya mwanafunzi badala ya hamu iliyoachwa kwa uamuzi wa mwanafunzi ([[scaffolding]], [[assessment-validity]]).
 
+- **Mwongozo wa kitaasisi kuhusu msimbo ni karibu tupu.** Katika taasisi 27 za Kanada, [[ho-silent-on-code-genai-guidance-polytechnics-2026|Ho et al. (2026)]] waligundua 12 zinataja msimbo, karibu kila mara kama aina moja ya matokeo kati ya mengi, na hakuna inayotaja msaidizi wa upangaji programu, inaweka kanuni za uhusishaji wa msimbo, au kutoa mwongozo wa tathmini maalum kwa programu.
+
 ## Athari kwa wakufunzi wa kompyuta
 
 - **Buni tathmini ambazo AI haiwezi kupita bila juhudi.** Tumia mifumo ya kushindwa inayorudiwa ya GenAI (violesura, madarasa ya ujumla, urithi, kazi zinazotegemea picha) badala ya kuzuia zana kabisa — [[genai-oop-programming-assessments-2026|mifumo ya GenAI bado inapata shida hapo]].
@@ -132,7 +141,7 @@ Elimu ya CS inaungana na [[computational-thinking]], [[stem-education]], [[autom
 
 - **"Makubaliano kuhusu msimbo yanamaanisha kwamba mtoa alama anasoma msimbo."** Watoa alama wawili wa mwalimu kwenye kipimo walikubaliana kwa **0.815** kuhusu majibu ya C++: **mifano nne** ilizidi kwa muda ulio juu ya 100% ya kiwango hicho na **kumi na nne** ikashuka chini, hadi **33%**. Katika kazi hiyo hiyo ya msimbo, kidokezo cha kuomba alama kamili kilipandisha alama ya Qwen3 235B kwa **83.2% ya kiwango**, na mifano saba katika betri walitoa alama kwa majibu matupu, kwa hiyo [[porcaro-ai-grading-benchmark-2026|mzunguko wa kuwapa alama msimbo wa wanafunzi unahitaji majaribio ya kushindwa kando ya nambari ya makubaliano]].
 
-- **"Athari ni sawa katika kila hatua ya kozi."** Ilikua pamoja na kazi: kwenye **programu 60 kamili za Java** zilizopewa alama kwa rubriki ya **ngazi 14**, athari ya lebo ilikuwa **mara 2.8** ya ukubwa wake kwa majibu mafupi kwenye GPT-4.1-mini na **mara 2.4** kwenye Qwen, ingawa **mara 0.4** tu kwenye Gemini. [[porcaro-ai-grader-reliability-2026|Kazi na rubriki ni sehemu ya kile athari inachopima]], kwa hiyo ukubwa uliothibitishwa kwa majibu mafupi hauhamii kwa programu.
+- **"Athari ni sawa katika kila hatua ya kozi."** Ilikua pamoja na kazi: kwenye **programu 60 kamili za Java** zilizopewa alama kwa [[rubrics|rubriki]] ya **ngazi 14**, athari ya lebo ilikuwa **mara 2.8** ya ukubwa wake kwa majibu mafupi kwenye GPT-4.1-mini na **mara 2.4** kwenye Qwen, ingawa **mara 0.4** tu kwenye Gemini. [[porcaro-ai-grader-reliability-2026|Kazi na rubriki ni sehemu ya kile athari inachopima]], kwa hiyo ukubwa uliothibitishwa kwa majibu mafupi hauhamii kwa programu.
 
 ## Dhana Potofu za Kawaida
 

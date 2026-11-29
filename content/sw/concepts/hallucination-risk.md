@@ -1,6 +1,6 @@
 ---
 title: Hatari ya Kutunga Vitu Visivyokuwepo
-updated: "2026-11-28T22:40:00-05:00"
+updated: "2026-11-29T04:05:00-05:00"
 created: "2026-10-13T06:18:00-04:00"
 type: concept
 foundations: [cognitive-offloading]
@@ -11,7 +11,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/hallucination-risk
-source_updated: "2026-11-28T22:25:00-05:00"
+source_updated: "2026-11-28T21:50:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:

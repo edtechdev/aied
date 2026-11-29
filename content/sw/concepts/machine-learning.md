@@ -5,13 +5,17 @@ technology: [ai-technologies, generative-ai, learning-analytics, machine-learnin
 confidence: medium
 created: "2026-10-13T05:35:00-04:00"
 translation_of: concepts/machine-learning
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [student-modeling, learning-analytics, intelligent-tutoring, adaptive-learning, personalized-learning, reinforcement-learning, generative-ai, llm]
 connected_articles: [at-risk-students-ml-prediction, trace-course-grade-prediction-2026, precision-education-student-digital-twins-2026, sc2r-counterfactual-recourse-educational-2026, interactive-online-learning-ai-2025, adaptive-scaffolding-cognitive-engagement-its, pedagogical-safety-rl, automated-online-exam-proctoring-decade-review-2026, pradeesh-outcome-knowledge-tracing-affinity-2026, bird-multimodal-educational-literature-2026, razavi-powers-item-difficulty-llm-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, riedmann-reinforcement-learning-education-review-2026, yin-arthur-ai-teaching-assistant-engineering-econ-2026, culturally-aware-student-stress-chatbot-2026, synthetic-educational-data-structural-fidelity-2026]
@@ -42,7 +46,7 @@ Kujifunza kwa mashine ndicho kinabadilisha alama za kielimu kuwa akili inayoweza
 
 Upande wa [[knowledge-tracing]], [[pradeesh-outcome-knowledge-tracing-affinity-2026|Pradeesh et al. (2026)]] wanaonyesha kuwa mfano unaorudia unaweza kurekebishwa kwa muundo wa [[curriculum-design|mtaala]] wenyewe: mfano wao wa OKT unachukua matokeo ya kozi ya Elimu Inayotegemea Matokeo kama dhana za maarifa, unaunganisha ramani za uhusiano wa OBE zilizothibitishwa na wataalam (mahusiano kati ya matokeo ya kozi na ya programu) na Memory Augmented Neural Network kwa athari ya kuvuka matokeo, na kuunganisha mifupa ya GRU na embeddings za BERT zinazorekebishwa na kikoa — kufikia 81% ya AUC na kushinda DKT, DKVMN, EKT, na SimpleKT kwenye data ya moja kwa moja ya programu ya uhandisi.
 
-**Utambuzi kutoka majibu ya namba katika jedwali.** [[yin-arthur-ai-teaching-assistant-engineering-econ-2026|Yin et al. (2026)]] wanaonyesha miti iliyoimarishwa na mteremko ikitatua upande wa *utambuzi* wa ufundishaji katika kikoa ambalo kwa muda mrefu limekuwa limefungwa kwa AI: kwa Maswali ya Formula ya Kichanganuzi ya Uchumi wa Uhandisi, ambapo suluhisho za wanafunzi zilizoandikwa kwa mkono hazina data ya kidijitali iliyo na muundo, wanafunza mifupa ya lebo nyingi ya [[intelligent-tutoring|XGBoost]] kwa kila swali ili kuunganisha majibu ya kati na ya mwisho yaliyowasilishwa na lebo za makosa za rubriki ya mwalimu (usahihi wa wastani 0.81, recall 0.79, accuracy 0.65). Uongezi wa data wa kuficha kwa nasibu — kuficha vipengele vya ingizo kuwa "NaN" kwa uwezekano tofauti — unahifadhi utegemezi wa mantiki wa suluhisho za jedwali vyema kuliko mbinu za interpolation kama SMOTE na huboresha utambuzi kwa kiasi kikubwa, na kujumuisha majibu ya kati husaidia zaidi. Ni ushahidi kwamba mifano inayotegemea miti pamoja na uongezaji unaotambua muundo inaweza kuanzisha maoni ya ufundishaji ambapo mbinu zinazozalisha hazina data ya mafunzo.
+**Utambuzi kutoka majibu ya namba katika jedwali.** [[yin-arthur-ai-teaching-assistant-engineering-econ-2026|Yin et al. (2026)]] wanaonyesha miti iliyoimarishwa na mteremko ikitatua upande wa *utambuzi* wa ufundishaji katika kikoa ambalo kwa muda mrefu limekuwa limefungwa kwa AI: kwa Maswali ya Formula ya Kichanganuzi ya Uchumi wa Uhandisi, ambapo suluhisho za wanafunzi zilizoandikwa kwa mkono hazina data ya kidijitali iliyo na muundo, wanafunza mifupa ya lebo nyingi ya [[intelligent-tutoring|XGBoost]] kwa kila swali ili kuunganisha majibu ya kati na ya mwisho yaliyowasilishwa na lebo za makosa za [[rubrics|rubriki]] ya mwalimu (usahihi wa wastani 0.81, recall 0.79, accuracy 0.65). Uongezi wa data wa kuficha kwa nasibu — kuficha vipengele vya ingizo kuwa "NaN" kwa uwezekano tofauti — unahifadhi utegemezi wa mantiki wa suluhisho za jedwali vyema kuliko mbinu za interpolation kama SMOTE na huboresha utambuzi kwa kiasi kikubwa, na kujumuisha majibu ya kati husaidia zaidi. Ni ushahidi kwamba mifano inayotegemea miti pamoja na uongezaji unaotambua muundo inaweza kuanzisha maoni ya ufundishaji ambapo mbinu zinazozalisha hazina data ya mafunzo.
 
 Mwelekeo wa kikoa la sehemu ya [[reinforcement-learning|RL]] unatolewa na [[riedmann-reinforcement-learning-education-review-2026|mapitio ya kimfumo ya Riedmann, Schaper na Lugrin (2025)]] ya masudio 89 ya RL katika elimu: yanathibitisha kuwa RL ni mstari mkubwa wa ML wa kuzalisha sera za ufundishaji na ngazi za msaada zinazorekebishwa, lakini yanapata mbinu za kawaida (Q-learning) kuwa na ufanisi thabiti zaidi kuliko Deep RL (61% dhidi ya 36% ya ukuu wa kiwango cha kuhitajika) na yanabainisha kuwa zaidi ya nusu ya masudio hayafanyi upimaji wa kihisia — tahadhari ya [[research-methods-aied|mbinu]] inayoakisi wasiwasi wa uthibitisho vilivyoelezewa hapa chini.
 

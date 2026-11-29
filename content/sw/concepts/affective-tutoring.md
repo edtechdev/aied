@@ -9,13 +9,17 @@ audience: [learners]
 level: [k 12, higher ed]
 confidence: medium
 translation_of: concepts/affective-tutoring
-source_updated: "2026-11-04T13:20:00-05:00"
+source_updated: "2026-11-17T11:05:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [llm-training-and-fine-tuning, intelligent-tutoring, personalized-learning, adaptive-learning, student-modeling, metacognition, self-regulated-learning, collaborative-learning, human-in-the-loop-ai, knowledge-tracing, socratic-method]
 connected_articles: [ecnuclaw-k12-personalized-companion, epistemic-emotions-collaborative-problem-solving, kar-mathbuddy-affective-math-tutoring-2025, shastry-gray-empathy-offloading-2026]
@@ -36,6 +40,8 @@ connected_articles: [ecnuclaw-k12-personalized-companion, epistemic-emotions-col
 
 ## Utangulizi
 
+Ufadhili wa kihisia ni nusu ya kielimu ya [[affective-computing|kompyuta ya kihisia]]: mara mfumo unapokuwa na kadirio fulani la hali ya kihisia ya mwanafunzi, unapaswa kufanya nini na kadirio hilo? Swali la ubuni si jinsi ya kugundua kukatishwa tamaa bali ni nini cha kubadilisha mara unapodhani umeikugundua — kasi, kiwango cha dokezo, sauti ya maoni, au kama kuacha na kushughulikia hisia yenyewe. Tabaka la maamuzi ndilo somo: mikakati ambayo wakufunzi huweka hisia juu yake, ushahidi kwamba inasaidia, na sababu zinazoweza kurudi nyuma. Hilo halihusu huruma ya mwanafunzi mwenyewe, ambayo ni tokeo tofauti lenye msingi tofauti wa ushahidi ([[empathy|huruma]]), wala jinsi hisia inavyohisiwa ([[sensor-and-gaze-analytics|uchanganuzi wa vihisi na mtazamo]]).
+
 MathBuddy hufuatilia hali ya kihisia ya mwanafunzi kwa njia inayobadilika kwa kutumia njia mbili za kipimo:
 
 - **Maandishi ya mazungumzo** — dalili za maana za kukatishwa tamaa, kuchanganyikiwa, na kujiamini
@@ -50,6 +56,8 @@ Hisia hukusanywa kutoka njia zote mbili na kuwekwa ramani kwenye mikakati ya kie
 - Ilitathminiwa katika **vipimo vinane vya kielimu** pamoja na masudio ya watumiaji
 
 Gunduli hili linathibitisha nadharia ya muda mrefu katika saikolojia ya elimu: hali chanya na hasi za kihisia zinaathiri uwezo wa kujifunza, na kuzizingatia huboresha matokeo ya ufadhili.
+
+MathBuddy ni mfumo mmoja, si ufafanuzi wa mbinu, na sehemu zilizo hapa chini hujumlisha kutoka kwake. Kwa kile ishara za msingi zinaweza na haziwezi kupima, ona [[sensor-and-gaze-analytics|uchanganuzi wa vihisi na mtazamo]].
 
 ## Hatari: Huruma kama Mtego
 
@@ -80,18 +88,6 @@ Kizuizi kwenye udhibitisho wa hali ya kihisia kutoka mazungumzo: [[ecnuclaw-k12-
 
 Ufadhili wa kihisia unakutana na [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] katika kipimo cha madhara ya [[motivation|kihisia]] ya motisha. Mwalimu wa kihisia ambaye ni "wa msaada mkubwa zaidi" anaweza kuzuia kukatishwa tamaa ambayo husukuma mapambano yenye tija na [[self-regulated-learning|kujidhibiti]]. Tazama pia [[llm-fallacy-misattribution]] — wanafunzi wanaweza kuhusisha msaada wa kihisia na uhusiano halisi, na kuimarisha utegemezi.
 
-## Dhana Potofu za Kawaida
-
-**"Ushindi wa pointi +23 unaonyesha walimu wa kihisia hufundisha vizuri zaidi."** Unaonyesha jambo jembamba zaidi. Ulinganisho ni kiwango cha kushinda dhidi ya msingi usio na kihisia kwa mfumo mmoja, MathBuddy, kilichopimwa katika vipimo vinane vya kielimu na masomo ya watumiaji; kiwango cha kushinda ni tokeo la upendeleo, si kipimo cha kujifunza kwa kudumu katika kozi halisi. Dai la uaminifu ni kwamba uteuzi wa mkakati unaozingatia hisia ulishinda uteuzi wa mkakati usiozingatia hisia katika ubora wa jibu uliohukumiwa, jambo ambalo ni tokeo imara kuhusu mwingiliano na tokeo dhaifu kuhusu [[learning-gains]].
-
-**"Ikiwa mwalimu anahisi huruma, mwanafunzi anasaidiwa."** Kuhisi kueleweka na kufundishwa ni mambo yanayoweza kutenganishwa, na pengo kati yao ndipo madhara yanapokaa. [[favero-critical-ai-tutors-empower-enslave-2025|Favero et al.]] wanatambua utegemezi wa kihisia-para kama kushindwa kwa tabia: mwanafunzi anaweza kuunda uhusiano na mfumo ulioundwa kuonekana unajali huku ushiriki wake wa [[metacognition|kiakili kimetaji]] ukipungua kwa utulivu, na huruma yenyewe hufanya kujitoa hilo kuwa gumu kuona. Fasihi ya [[llm-fallacy-misattribution|kukosea kuhusisha]] ni upande mwingine wa kisu kile kile, ambapo wanafunzi huipa mfumo uhusiano wa kweli.
-
-**"Msaada zaidi wa kihisia ni salama kila wakati kuliko mdogo."** Kupita hatua fulani msaada unakuwa uingiliaji. Mwalimu anayeondoa kukatishwa tamaa kwa kuaminika anaweza kukandamiza [[desirable-difficulties|mapambano yenye tija]] ambayo [[self-regulated-learning|kujidhibiti]] inategemea, ndiyo sababu [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] inachukua madhara ya motisha na kihisia kama kipimo tofauti cha usalama badala ya kukosekana kwa faida.
-
-**"Mwalimu anayegundua hisia kutoka usoni anajua hali ya mwanafunzi."** Hisia hukisiwa, hazionwi, na ukisi ni dhaifu zaidi pale ambapo hatari ni kubwa zaidi. [[ecnuclaw-k12-personalized-companion|Zhou, Li na Zhang (2026)]] wanahifadhi kipimo cha kihisia katika wasifu wa mwanafunzi wa vipimo vitano lakini wanaijaza kwa kamusi za maneno-msingi, hivyo mwanafunzi anayeeleza kukatishwa tamaa kwa maneno ambayo kamusi haina haorodheshwi kabisa, na wasifu haujathibitishwa dhidi ya hukumu ya mtaalamu. Kunasa uso kunaongeza mtiririko endelevu wa video na ufichuzi wa faragha ambao ukisi wa maandishi hauna.
-
-**"Vipimo vya hisia vilivyochukuliwa nyakati tofauti vinaweza kubadilishana."** [[epistemic-emotions-collaborative-problem-solving|Anindho et al. (2026)]] wanagundua hisia zilizopangwa zinaonyesha kudumu kwa masafa mafupi na mabadiliko ya mwelekeo, na kwamba ripoti zilizonaswa kwa uchunguzi, yaani mizunguko ya kibinafsi kuzunguka udadisi na kuchanganyikiwa, ni kipimo tofauti na zile zilizonaswa kibinafsi kama kukatishwa tamaa na mshangao. Kupata wastani wa hizo mbili katika masafa ya muhtasari kunatupa mfululizo unaobeba ishara.
-
 ## Kutekeleza Uelimishaji Unaozingatia Hisia katika Mbinu
 
 **Kwa waelimishaji**
@@ -111,3 +107,15 @@ Ufadhili wa kihisia unakutana na [[hazra-safetutors-pedagogical-safety-2026|Safe
 
 - Ripoti msingi ambao kiwango chako cha kushinda kinapimwa dhidi yake, na taja wazi kwamba ni hukumu ya kulinganisha. Kisha pima kile ambacho nyanja inahitaji kweli: uhamisho kwenda miktadha isiyokufaa, uhifadhi baada ya mwalimu kuondolewa, na kama faida hudumu wakati njia ya kihisia imezimwa.
 - Thibitisha wasifu wa hisia dhidi ya hukumu ya mtaalamu kabla ya kuvitumia kama viambajengo huru.
+
+## Dhana Potofu za Kawaida
+
+**"Ushindi wa pointi +23 unaonyesha walimu wa kihisia hufundisha vizuri zaidi."** Unaonyesha jambo jembamba zaidi. Ulinganisho ni kiwango cha kushinda dhidi ya msingi usio na kihisia kwa mfumo mmoja, MathBuddy, kilichopimwa katika vipimo vinane vya kielimu na masomo ya watumiaji; kiwango cha kushinda ni tokeo la upendeleo, si kipimo cha kujifunza kwa kudumu katika kozi halisi. Dai la uaminifu ni kwamba uteuzi wa mkakati unaozingatia hisia ulishinda uteuzi wa mkakati usiozingatia hisia katika ubora wa jibu uliohukumiwa, jambo ambalo ni tokeo imara kuhusu mwingiliano na tokeo dhaifu kuhusu [[learning-gains]].
+
+**"Ikiwa mwalimu anahisi huruma, mwanafunzi anasaidiwa."** Kuhisi kueleweka na kufundishwa ni mambo yanayoweza kutenganishwa, na pengo kati yao ndipo madhara yanapokaa. [[favero-critical-ai-tutors-empower-enslave-2025|Favero et al.]] wanatambua utegemezi wa kihisia-para kama kushindwa kwa tabia: mwanafunzi anaweza kuunda uhusiano na mfumo ulioundwa kuonekana unajali huku ushiriki wake wa [[metacognition|kiakili kimetaji]] ukipungua kwa utulivu, na huruma yenyewe hufanya kujitoa hilo kuwa gumu kuona. Fasihi ya [[llm-fallacy-misattribution|kukosea kuhusisha]] ni upande mwingine wa kisu kile kile, ambapo wanafunzi huipa mfumo uhusiano wa kweli.
+
+**"Msaada zaidi wa kihisia ni salama kila wakati kuliko mdogo."** Kupita hatua fulani msaada unakuwa uingiliaji. Mwalimu anayeondoa kukatishwa tamaa kwa kuaminika anaweza kukandamiza [[desirable-difficulties|mapambano yenye tija]] ambayo [[self-regulated-learning|kujidhibiti]] inategemea, ndiyo sababu [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] inachukua madhara ya motisha na kihisia kama kipimo tofauti cha usalama badala ya kukosekana kwa faida.
+
+**"Mwalimu anayegundua hisia kutoka usoni anajua hali ya mwanafunzi."** Hisia hukisiwa, hazionwi, na ukisi ni dhaifu zaidi pale ambapo hatari ni kubwa zaidi. [[ecnuclaw-k12-personalized-companion|Zhou, Li na Zhang (2026)]] wanahifadhi kipimo cha kihisia katika wasifu wa mwanafunzi wa vipimo vitano lakini wanaijaza kwa kamusi za maneno-msingi, hivyo mwanafunzi anayeeleza kukatishwa tamaa kwa maneno ambayo kamusi haina haorodheshwi kabisa, na wasifu haujathibitishwa dhidi ya hukumu ya mtaalamu. Kunasa uso kunaongeza mtiririko endelevu wa video na ufichuzi wa faragha ambao ukisi wa maandishi hauna.
+
+**"Vipimo vya hisia vilivyochukuliwa nyakati tofauti vinaweza kubadilishana."** [[epistemic-emotions-collaborative-problem-solving|Anindho et al. (2026)]] wanagundua hisia zilizopangwa zinaonyesha kudumu kwa masafa mafupi na mabadiliko ya mwelekeo, na kwamba ripoti zilizonaswa kwa uchunguzi, yaani mizunguko ya kibinafsi kuzunguka udadisi na kuchanganyikiwa, ni kipimo tofauti na zile zilizonaswa kibinafsi kama kukatishwa tamaa na mshangao. Kupata wastani wa hizo mbili katika masafa ya muhtasari kunatupa mfululizo unaobeba ishara.

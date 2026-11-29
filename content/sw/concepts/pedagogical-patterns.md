@@ -11,7 +11,7 @@ confidence: high
 connected_faqs: [designing-ai-into-learning]
 contributors: [editor]
 translation_of: concepts/pedagogical-patterns
-source_updated: "2026-11-04T17:29:51-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash
@@ -26,8 +26,13 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
 connected_concepts: [pedagogy, learning-design, scaffolding, feedback, formative-assessment, peer-assessment, ai-feedback-quality, evaluative-judgment, feedback-literacy, human-in-the-loop-ai, oral-assessment, process-oriented-assessment, productive-failure, retrieval-spacing-interleaving, desirable-difficulties, misconceptions, refutation-text, learning-by-teaching, socratic-method, collaborative-learning, cognitive-offloading, metacognition, prompt-engineering, transfer-of-learning, assessment-validity, academic-integrity, ai-literacy, online-teaching-and-learning, higher-ed, k-12]
 connected_articles: [pairr-ai-peer-review-2025, gift-ai-pairr-business-writing-2025, stillman-dear-gemini-pairr-critical-ai-literacies-2026, ai-peer-feedback-l2-writing-engagement-2026, chang-genai-peer-feedback-collaborative-argumentation-2026, rethinking-ai-writing-feedback-literacy, farrokhnia-genai-feedback-student-revisions-2026, guardrails-ai-teaching-assistants-programming-2026, ai-standardized-patient-scaffolding-medical-2026, hashmi-socratic-physics-chatbot-2025, agent-type-feedback-style-self-directed-learning-2026, adaptive-pretesting-retention, barcaui-chatgpt-cognitive-crutch-knowledge-retention-2025, ai-tutor-modality-randomized-field-experiment-2026, rachatasumrit-example-problem-ratio-2026, adaptive-scaffolding-cognitive-engagement-its, structured-reflection-ai-explanatory-feedback-2026, generative-ai-guardrails-harm-learning, guided-llm-scaffolding-independent-learning, preferred-scaffolding-ai-mathematical-modeling, puech-pedagogical-steering-llm-productive-failure-2025, pedagogy-ai-mistakes, kumar-genai-computing-education-systematic-review-2026, lukesova-clue-before-correction-2026, wang-genai-novice-learner-learning-by-teaching-2026, chatgpt-teachable-agent-programming-lbt-2024, explique-teachable-agent-algorithms-546-students-2026, socrates-students-instructors-llms-lbt-2025, code-review-genai-cs1, asynchronous-oral-assessment-2026, aivaluate-anxiety-assessment-2026, ai-supported-oral-assessment-tvet-2026, quantum-education-its, agentic-education-coding, pbl-biomedical-engineering-genai-2026, walkington-teachers-multi-agent-personalized-problem-generation-2026, zhao-learnlens-feedback-educators-loop, humble-prompt-injection-ai-grading-red-team-2026, golrang-propact-pair-programming-2026, cheng-symbiotic-role-design-human-genai-collaboration-2026, paratutor-parent-child-tutoring, ai-tutors-vs-tenacious-myths-personalized-dialogue-2026, akdogan-heat-temperature-conceptual-change-thesis-2025, ai-supported-inquiry-photosynthesis-respiration-2026, ai-enhanced-flipped-classroom-three-year-2026, flipped-learning-genai-design-education-2026, jing-genai-learning-outcomes-higher-ed-meta-analysis-2026, ai-tutor-statistical-programming-adoption-2026, beck-genai-literacy-economics-hands-on, ccct-cooperative-learning-technique, ai-assisted-seminar-learning-information-literacy-2026, alam-process-oriented-collaborative-essays-2026]
+connected_resources: [learning-design-wiki]
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -105,7 +110,7 @@ Andiko la tatu la utekelezaji ule ule wa 2024 linauliza wanafunzi wanaiita zana 
 
 ### Ukosoaji wa AI kisha marekebisho
 
-**Ushahidi: imejaribiwa — na hakuna cha muhimu.** Tengeneza, omba AI maoni yanayotokana na rubriki, tathmini maoni hayo kwa njia mahususi dhidi ya rubriki na vyanzo, andika mpango wa marekebisho, rekebisha, na fikiria.
+**Ushahidi: imejaribiwa — na hakuna cha muhimu.** Tengeneza, omba AI maoni yanayotokana na [[rubrics|rubriki]], tathmini maoni hayo kwa njia mahususi dhidi ya rubriki na vyanzo, andika mpango wa marekebisho, rekebisha, na fikiria.
 
 Jaribio la factorial lililodhibitiwa 2 × 2 na wanafunzi 120 wa Kiingereza waligundua faida ya ubora wa uandishi ilikuwa ya juu zaidi kwa kikundi kilichofunzwa kuchuja na kutathmini vyote viwili (M = 7.92), dhidi ya 6.10, 4.56 na 3.10 kwa hali zingine, huku marekebisho ya kina yakiinuka kutoka 28% hadi 48% na faida ikidumu katika mada mpya na baada ya msaada wa AI kuondolewa ([[rethinking-ai-writing-feedback-literacy|Dai, 2026]]). Hakuna cha muhimu ni sehemu ya kufundisha: katika jaribio nasibu la vikundi vitatu na wanafunzi 70, maoni ya AI yaliyochochewa na mfululizo wa mawazo yalikuwa ya *ubora wa juu zaidi* kwa kiasi kikubwa kuliko maoni ya AI ya zero-shot (p = .01) na maoni ya mwalimu (p = .008), lakini faida hii ya ubora **haikusababisha faida zaidi za marekebisho** — maoni ya mwalimu yalizalisha maboresho yanayofanana ([[farrokhnia-genai-feedback-student-revisions-2026|Farrokhnia et al., 2026]]).
 
@@ -146,6 +151,14 @@ Majaribio ya karibu na waelimishaji 68 wa awali yaligundua kuelezea kwa mwanafun
 **Ushahidi: imejaribiwa, lakini katika mazingira yanayodhibitiwa au yasiyodhibitiwa badala ya madarasa ya kawaida.** Wanafunzi wawili hushiriki AI moja na kupewa majukumu wazi na kanuni za mzunguko; AI inasanidiwa kuchukua jukumu inapohitajika na pato lake linaenda kwa kikundi kizima. Katika toleo la upangaji wa jozi AI iliyoshirikiwa huiga mwingiliano wa pamoja na juhudi za jozi, hutabiri kushindwa hadi sekunde 30 mapema, na huongeza ngazi za msaada kwa tabaka kutoka kutofanya chochote hadi kidokezo cha moja kwa moja.
 
 Majaribio ya ndani ya mada na jozi 26 ziligundua hali ya maoni ilipata mafanikio ya juu zaidi ya urekebishaji wa kosa (t[49.96] = −13.51, p < .0001) na kumaliza haraka zaidi (t[44.70] = 4.39, p < .0001), ingawa ilihitaji vifaa vya [[sensor-and-gaze-analytics|ufuatiliaji wa macho]] maradufu na pupilometri na haikujaribu uhamishaji kwenye kazi ya jozi bila usimamizi ([[golrang-propact-pair-programming-2026|Golrang et al., 2026]]). Majaribio ya karibu na wanafunzi 58 wa nyumbani katika vikundi 16 yaligundua ubunifu wa jukumu liliinua alama za maudhui ya ramani ya mawazo kutoka 3.65 hadi 4.59 katika skela ya SOLO 1–5 (z = 3.771, p < 0.001) huku idadi ya nodi na matawi ikisalia sawa — lakini bila kikundi cha kudhibiti, athari za mazoezi haziwezi kutolewa ([[cheng-symbiotic-role-design-human-genai-collaboration-2026|Cheng et al., 2026]]).
+
+### Rasimu zilizorudiwa kwa ushirikiano uliopimwa
+
+**Ushahidi: maelezo ya mazoezi — mzunguko mmoja wa kwanza, hakuna hali ya kulinganisha, hakuna matokeo yaliyopimwa.**
+
+Wanafunzi huandika insha katika timu ndogo katika angalau hatua mbili zilizoandikwa kwa nyaraka, huchagua kutoka seti isiyobadilika ya vichwa, na hupimwa kwa ushahidi wa kurudiwa na ushirikiano pamoja na bidhaa; GenAI inaruhusiwa ndani ya mipaka iliyotajwa badala ya kupigwa marufuku au kulazimishwa.
+
+Katika moduli ya mwaka wa kwanza ya shahada ya Msanidi wa Biashara (Business Analyst) kwa njia ya ujifunzaji wa kazi katika Chuo Kikuu cha Queen Mary London, wanafunzi 23 katika timu 11 zilizojichagua waliandika insha ya maneno 1,500 iliyorudiwa kwa njia hii, huku GenAI ikizuiwa kuwasilisha maandishi yaliyozalishwa na kuzalisha orodha za marejeo. Waandishi wanaeleza ubunifu mpya wa [[pedagogy|kifundishaji]] kwa programu nzima na wanaripoti utambuzi unaojitokeza badala ya matokeo. Dai lao ni kwamba vigezo vya kuweka alama, si maelekezo, ndivyo vilivyofanya ushahidi wa mchakato kuwa mzigo wa maana, na kwamba pale wanafunzi walipotumia zana hiyo wengine waliichukulia pato lake kama dai la kupingana — hoja mbadala za kujaribu, miundo ya kukubali au kukataa ([[alam-process-oriented-collaborative-essays-2026|Alam & Jackson, 2026]]).
 
 ### Majadiliano yanayosaidiwa na AI
 

@@ -8,13 +8,17 @@ discipline: [language learning]
 level: [k 12]
 confidence: high
 translation_of: concepts/storytelling-in-education
-source_updated: "2026-11-04T14:10:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [student-engagement, motivation, creativity, educational-robotics, language-learning, social-emotional-learning]
 connected_articles: [motibo-digital-storytelling-robots-motivation-2026, robobuddy-llm-social-robots-classroom-2025, icub-humanoid-storytelling-llm-hri-2025, remind-robot-mediated-roleplay-antibullying-2026, white-wu-robotics-ai-education-2026, ai-generated-interactive-fiction-education-2026, konca-preschool-genai-storytelling-ai-literacy-2026]
@@ -36,7 +40,7 @@ connected_articles: [motibo-digital-storytelling-robots-motivation-2026, robobud
 
 Kusimulia hadithi kumejikita katika nadharia za [[motivation]], [[student-engagement]], na [[constructivist]] [[learning-theories|za kujifunza]]. Kinasaidia [[language-learning]], [[creativity]], [[social-emotional-learning]], na ufahamu. Katika nyakati za AI, hadithi zinazoenezwa na [[llm|LLM]] na roboti zinaruhusu uundaji pamoja, ambapo wanafunzi na [[agentic-ai|mawakala wa AI]] wanajenga hadithi pamoja, na hadithi ya mwingiliano inayojibu mwanafunzi.
 
-### Jinsi hadithi zinavyoonekana katika utafiti wa hifadhi ya maarifa
+## Jinsi hadithi zinavyoonekana katika utafiti wa hifadhi ya maarifa
 
 - **Hadithi zinazoenezwa na roboti:** [[motibo-digital-storytelling-robots-motivation-2026|MotiBo]] hutumia roboti ya kidijitali ya kusimulia hadithi ya mwingiliano inayofanana na binadamu, na kupata maendeleo makubwa katika ushiriki wa tabia na wa kiakili juu ya mbinu za karatasi na PowerPoint; [[robobuddy-llm-social-robots-classroom-2025|RoboBuddy]] inawaruhusu walimu kuunda shughuli za hadithi zinazotegemea hali za LLM kutoka maudhui ya [[curriculum-design|mtaala]].
 
@@ -47,6 +51,8 @@ Kusimulia hadithi kumejikita katika nadharia za [[motivation]], [[student-engage
 - **Hadithi za kidijitali kama kizuizi dhidi ya AI:** Kadiri [[generative-ai|AI ya kizazi]] inavyopanda, hadithi za kidijitali zinatafsiriwa upya kama gari la uwezo wa kihisia, wa kitamaduni, na wa hadithi ambao AI kinakosa. Katika mfano wa [[project-based-learning|kujifunza kwa msingi wa mradi]] kwa elimu ya sanaa na [[design-education|ubunifu]], wanafunzi walitafsiri urithi wa kitamaduni wa ndani kuwa simulizi za [[multimodal]] katika kazi 92 za hadithi za kidijitali, na kuonyesha jinsi hadithi zinavyodumisha ubunifu wa binadamu katika nyakati za AI.
 
 - **Hadithi zinazozalishwa ni rahisi kuzalisha na ngumu kuziweka zenye mshikamano.** Kwa wanafunzi 22 wa STEM, hadithi za kubuni za mwingiliano zilizozalishwa na AI zilipimwa vizuri kwa uwazi wa hadithi (M = 4.11) na urefu (M = 4.14), lakini ushiriki ulikaa katikati ya upande wowote (M = 3.08) na mshikamano wa maudhui ya hadithi ulikuwa dhaifu zaidi (M = 2.92) ([[ai-generated-interactive-fiction-education-2026]]). Uundaji pamoja unarithi udhaifu huo katika tabaka ambalo hadithi inapaswa kufanya kazi yake.
+
+- **Hadithi ni mfumo wa kutathmini, si lengo la matokeo peke yake.** Katika shule ya awali ya Kituruki, watoto 22 walijenga vitabu vya picha wakiwa na mwalimu aliyeandika kila ilani ya picha. Hukumu zao kuhusu picha zilizozalishwa zilihusu ufaafu wa hadithi — ni yupi kati ya wachaguo wanne darasa lingehifadhi, iwapo kitu cha ziada "kama rubani" kilifaa, iwapo picha ilikuwa mbaya kwa sababu ua lililoombwa lilikosekana — zikiwekwa kando ya hukumu za uwezekano kama "kipepeo mwenye miwani hawezi kuwepo" ([[konca-preschool-genai-storytelling-ai-literacy-2026|Konca & Yigit-Gencten, 2026]]). Usimulizi wa hadithi uliipa darasa sababu ya kuchunguza matokeo kipengele kwa kipengele, jambo ambalo ndilo lililofanya hoja zao kuhusu zana zionekane kabisa.
 
 Kusimulia hadithi kinaungana na [[student-engagement]], [[motivation]], [[creativity]], [[educational-robotics]], [[language-learning]], [[social-emotional-learning]], na [[educational-robotics]].
 

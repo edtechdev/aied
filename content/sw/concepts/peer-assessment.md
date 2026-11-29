@@ -9,13 +9,17 @@ confidence: high
 discipline: [writing education]
 audience: [learners, instructors]
 translation_of: concepts/peer-assessment
-source_updated: "2026-11-04T17:45:00-05:00"
+source_updated: "2026-11-22T11:45:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, writing-education, formative-assessment, self-assessment, ai-feedback-quality, ai-literacy, self-regulated-learning, metacognition, student-experience, collaborative-learning, academic-integrity, feedback-literacy, feedback, group-work, assessment, scaffolding]
 connected_articles: [ai-peer-feedback-l2-writing-engagement-2026, usher-faraon-who-grades-best-2026, pairr-ai-peer-review-2025, becerra-aicofe-feedback-2026, ai-internal-feedback-evaluative-judgments, learner-centered-feedback-ai, genai-linguistic-diversity-academic-writing, gift-ai-pairr-business-writing-2025, scaffolding-srl-feedback-genai-human-peers, irwin-muller-efl-peer-feedback-literacy, genai-feedback-design-multisite-experiment, chang-genai-peer-feedback-collaborative-argumentation-2026, chen-zou-genai-group-assessment-agency-2026, code-review-genai-cs1, multimodal-affective-its-presentation, hao-peer-exposure-bridging-social-capital-ai-summaries-2026, qu-wang-disclose-or-not-genai-2026, llm-critical-thinking-teamwork-review, ai-agents-peer-learning-discourse, oneill-presumed-effective-meta-analysis-2026, teacher-vs-ai-peer-feedback-l2-writing-2026, issa-teamwork-framework-academic-integrity-2024, stillman-dear-gemini-pairr-critical-ai-literacies-2026]
@@ -28,7 +32,7 @@ connected_articles: [ai-peer-feedback-l2-writing-engagement-2026, usher-faraon-w
 ## Maswali ya Kutafakari
 
 - Kumbuka wakati kazi yako ilitathminiwa na mwanafunzi mwenzako — au wewe ulitathmini yake. Ulijifunza zaidi kutoka nini: kutoa maoni au kupokea, na kwa nini?
-- Kwa nini maoni ya mwanafunzi yanaweza kuwa na ufahamu zaidi wa muktadha na ya kihisia kuliko maoni ya AI, wakati maoni ya AI ni thabiti zaidi na yanayoendeshwa na rubriki? Vyote viwili vinawezaje kujazana?
+- Kwa nini maoni ya mwanafunzi yanaweza kuwa na ufahamu zaidi wa muktadha na ya kihisia kuliko maoni ya AI, wakati maoni ya AI ni thabiti zaidi na yanayoendeshwa na [[rubrics|rubriki]]? Vyote viwili vinawezaje kujazana?
 - Wanafunzi huwa na tabia ya kupunguza alama za kazi nzuri na AI huwa na tabia ya kupandisha alama za kazi dhaifu. Ikiwa hakuna moja inayoweza kuaminika kwa usahihi katika wigo wote wa ubora, alama kutoka chanzo chochote kinapaswa kutumika kwa nini?
 - Tathmini ya marika inategemea sana [[scaffolding]] na vigezo wazi, na upendeleo wa urafiki na [[anxiety-and-stress|wasiwasi]] wa kijamii vinaweza kufanya ukaguzi wa marika bila mafunzo kuwa mbaya zaidi kuliko kutokuwepo. Mafunzo ya kutosha yanaonekana vipi katika muktadha wako?
 - Ikiwa AI inaweza kutengeneza maoni juu ya mpangilio na muundo, je, hufanya tathmini ya marika kuwa ya kupitwa na matumizi — au inawaachia wanafunzi nafasi ya kutoa maoni mahususi na yenye ufahamu wa hadhira ambayo wao tu wanaweza kutoa?

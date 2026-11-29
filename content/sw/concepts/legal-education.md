@@ -14,13 +14,17 @@ audience: [instructors, curriculum designers, administrators, researchers]
 page_kind: [synthesis]
 confidence: medium
 translation_of: concepts/legal-education
-source_updated: "2026-11-07T13:45:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [academic-integrity, assessment-validity, authentic-assessment, ai-use-disclosure, governance, educational-policy-ai, critical-thinking, case-based-learning, socratic-method, experiential-learning, professional-training, career-development-and-readiness, ai-literacy, hallucination-risk, legal-issues-and-risks]
 connected_articles: [lorteau-sarro-ai-legal-education-2025, gutowski-hurley-genai-policy-legal-education-2025, llm-turing-test-italian-legal-exams-2026, tuo-armada-multi-agent-debate-overreliance-2026, xie-genai-mystery-game-legal-education-2026]
@@ -57,7 +61,7 @@ Ushahidi wa majaribio unaanza kufika: [[xie-genai-mystery-game-legal-education-2
 
 ## Ushahidi wa sera unaoonyesha nini
 
-Gutowski na Hurley wanatathmini sera kwa vipimo vitano na rubriki za 0–5: **kukataza**, **kuruhusu**, **muunganisho wa elimu**, **uwazi na uwajibikisho**, na **kina**. Uchunguzi wao uligundua kuwa shule nyingi za sheria zilichukua misimamo kwa jumla ya kukataza, mara nyingi ikielezewa kama kununua muda wa kusoma teknolojia, huku sera karibu zote zikihifadhi uamuzi kwa wakufunzi binafsi. Ukadiriaji wa kuruhusu na kukataza ulihusishwa kinyume, kama inavyotarajiwa, na waandishi wanaripoti hakuna mbinu moja iliyokubalika: sera zinategemea kutoka utawala kamili hadi hakuna sera iliyoainishwa.
+Gutowski na Hurley wanatathmini sera kwa vipimo vitano na [[rubrics|rubriki]] za 0–5: **kukataza**, **kuruhusu**, **muunganisho wa elimu**, **uwazi na uwajibikisho**, na **kina**. Uchunguzi wao uligundua kuwa shule nyingi za sheria zilichukua misimamo kwa jumla ya kukataza, mara nyingi ikielezewa kama kununua muda wa kusoma teknolojia, huku sera karibu zote zikihifadhi uamuzi kwa wakufunzi binafsi. Ukadiriaji wa kuruhusu na kukataza ulihusishwa kinyume, kama inavyotarajiwa, na waandishi wanaripoti hakuna mbinu moja iliyokubalika: sera zinategemea kutoka utawala kamili hadi hakuna sera iliyoainishwa.
 
 Pia wanarekodi jinsi ushahidi wa sekta ni mwembamba. Utafiti wa ABA wa 2024 juu ya AI na elimu ya sheria ulipata majibu kutoka shule 29 tu, takribani 15% ya shule za sheria zilizothibitishwa na ABA, kwa hivyo haiwezi kuchukuliwa kama inayowakilisha; na utafiti wa LexisNexis wa wanafunzi 800 wa sheria uligundua 9% tu wakiripoti matumizi ya sasa ya AI inayozalisha kwa masomo yao, na 25% wakipanga kuipitisha. Waandishi wanasoma matumizi madogo yaliyoripotiwa kwa sehemu kama jibu kwa kanuni zisizo wazi, kwani uwazi hupunguza hofu ya kuzivunja.
 

@@ -9,7 +9,7 @@ level: [higher ed]
 confidence: high
 methods: [research-methods-aied]
 translation_of: concepts/rct
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -17,8 +17,12 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
 connected_concepts: [research-methods-aied, ai-ed-evaluation, educational-measurement, generative-ai, higher-ed, ai-education, student-support-and-success]
-connected_articles: [roy-aila-lesson-planning-teacher-choices-2026, generative-ai-education-productivity-gaps, genai-can-harm-teaching-rct-2026, access-not-enough-ai-tutoring-2026, ai-tutoring-micro-rct-gcse-science-2026, studentbench-ai-human-tutoring-gre-2026, liu-course-integrated-ai-tutoring-rct-2026, barcaui-chatgpt-cognitive-crutch-knowledge-retention-2025]
+connected_articles: [roy-aila-lesson-planning-teacher-choices-2026, generative-ai-education-productivity-gaps, genai-can-harm-teaching-rct-2026, access-not-enough-ai-tutoring-2026, ai-tutoring-micro-rct-gcse-science-2026, studentbench-ai-human-tutoring-gre-2026, liu-course-integrated-ai-tutoring-rct-2026, barcaui-chatgpt-cognitive-crutch-knowledge-retention-2025, polanco-dewitte-curriculum-tailoring-premium-2025]
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -37,7 +41,7 @@ connected_articles: [roy-aila-lesson-planning-teacher-choices-2026, generative-a
 
 Kugawa kwa nasibu ndicho kinachotofautisha RCT na miundo mingine: kwa kugawa wanafunzi kwa nasibu kwenye hali, RCT husawazisha vigezo vinavyojulikana na visivyojulikana vinavyochanganya kati ya vikundi, hivyo tofauti yoyote inayoonekana katika matokeo inaweza kuhusishwa na uingiliaji kwa uhalali wa juu wa ndani.
 
-### Jinsi RCT zinaonekana katika utafiti
+## Jinsi RCT zinaonekana katika utafiti
 
 - **Micro-RCT kama mwitikio kwa teknolojia inayobadilika haraka:** [[ai-tutoring-micro-rct-gcse-science-2026|Harrison et al. (2026)]] wanadai kuwa majaribio makubwa ya kawaida hayawezi kukaa na kasi ya majukwaa ya [[edtech-platform|ufundishaji]] yanayobadilika kwa kiwango kikubwa wakati wa utafiti, na wanatumia majaribio ya nasibu-mikro yanayoongozwa na [[teacher-role|mwalimu]] katika shule za sekondari za Kiingereza (wanafunzi 644 kati ya 929 wanaokamilisha upimaji wa baada, g = 0.33) ili kadirio la sababu libaki linarudiwa. Mabadiliko ya biashara yanatamkwa katika muundo wao wenyewe: upotevu wa 30.7%, matokeo yanayolingana na [[curriculum-design|mtaala]] badala ya yaliyowekwa viwango huru, na wiki nne tu za ufuatiliaji.
 - **Madai ya ufanisi wa sababu:** RCT katika AIED hupima iwapo mwalimu wa AI, zana, au matibabu ya kielimu yanaboresha matokeo. [[generative-ai-education-productivity-gaps|Jaribio la nasibu kuhusu AI ya kizalishaji]] lenye washiriki 1,174 lilipata GenAI ikipunguza kwa kiasi kikubwa mapengo ya tija yanayotokana na elimu, ikifunga takribani robo tatu ya tofauti ya utendaji wa awali — kadirio wazi la athari ya AI.
@@ -53,7 +57,7 @@ Kugawa kwa nasibu ndicho kinachotofautisha RCT na miundo mingine: kwa kugawa wan
 - **Tokeo lililopimwa baada ya kuchelewa, si mwisho wa kikao.** Kugawa kwa nasibu wanafunzi 120 wa [[higher-ed|shahada ya kwanza]] kwenye masomo yanayosaidiwa na AI au ya jadi ya mada zile zile na kupima uhifadhi siku 45 baadaye, kikundi kilichosaidiwa na AI kilipata asilimia 57.5 dhidi ya 68.5, pengo la takribani pointi 11 za asilimia ([[barcaui-chatgpt-cognitive-crutch-knowledge-retention-2025|Barcaui (2025)]]).
 - **Zana ya shule ya hiari inaweza bado kusogeza mzigo wa kazi kwa dozi ya asilimia 7.** [[roy-aila-lesson-planning-teacher-choices-2026|Roy et al. (2026)]] waligawa kwa nasibu walimu 464 katika shule 108 za msingi za Kiingereza kwa kiwango cha shule. Muda wa maandalizi ulitokea 0.76 ya ule wa kikundi cha ulinganisho (95% CI 0.64 hadi 0.89) ingawa zana ilishughulikia asilimia 7 ya masomo na matumizi yalipungua katika wiki kumi, hivyo kadirio linaweka mpaka wa kile kutoa zana kulifanya kwa mzigo wa kazi, si kile upokeaji kamili ungefanya.
 
-### Nguvu na mapungufu
+## Nguvu na mapungufu
 
 - **Nguvu:** utabiti mkali wa sababu; kupima matokeo kwa uwazi; kusaidia kadirio la ukubwa wa athari; husawazisha vigezo vinavyochanganya kupitia kugawa kwa nasibu.
 - **Mapungufu:** ya gharama na ya polepole; mipangilio ya bandia inaweza kupunguza uhalali wa mazingira halisi; zana za AI zinabadilika haraka kuliko majaribio yanavyoweza kuendeshwa; sampuli ndogo mara nyingi hazina nguvu ya kugundua athari zenye maana; vikwazo vya maadili juu ya kuzuia AI inayoweza kufaa kutoka kwa kikundi cha kudhibiti. Mbili kati ya vikomo hivi hubadilika umbo wakati mgawanyo unapopangwa kwa vikundi: sampuli yenye ufanisi inakuwa idadi ya *vikundi* badala ya idadi ya wanafunzi, hivyo jaribio linaweza kuwa kubwa kwa hesabu ya vichwa na nyembamba kwa kipimo hicho — wanafunzi 2,379 wa Liu et al. hutegemea vikundi 34 vya kiwango cha mwalimu — na wakati upokeaji ni wa hiari na mdogo, kadirio la nia-ya-matibabu hujibu iwapo kutoa zana kulibadilisha matokeo, si iwapo kuitumia kulitenda hivyo.

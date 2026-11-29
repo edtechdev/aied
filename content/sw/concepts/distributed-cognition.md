@@ -6,13 +6,17 @@ foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [distributed-cognition, embodied-learning, learning-theories, metacognition, situated-learning]
 confidence: high
 translation_of: concepts/distributed-cognition
-source_updated: "2026-11-07T13:45:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [learning-theories, cognitive-offloading, embodied-learning, situated-learning, human-ai-collaboration, agency, metacognition, self-regulated-learning, constructivist, collaborative-learning, ai-education]
 connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, niari-ai-pedagogical-mediator-collaborative-learning, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, elsayed-pedagogical-symbiosis-posthuman-learner, fowlin-operationalizing-learning-principles-ai, cognitive-commons-ai-expertise-regeneration, choi-teacher-ai-interaction-lesson-design-2026, xu-genai-collaborative-space-2026, cognitive-distribution-student-genai-interaction-2026, akgun-toker-genai-critical-thinking-transactive-memory-2026, schlauch-sociomaterial-literacy-postdigital-design-2026, rivera-novoa-genai-extended-cognition-2026]
@@ -34,7 +38,7 @@ connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, niari
 
 Hili ni dhana ya nadharia ya kujifunza katika mwelekeo wa [[learning-theories]] wa hifadhi ya maarifa, na inahusiana kwa karibu na [[embodied-learning]], [[situated-learning]], na [[cognitive-offloading]]. Utambuzi Uliosambaa (DCog), ulioanzia kazi ya Edwin Hutchins na wenzake, unaeleza jinsi michakato ya kiutambuzi kama vile kumbukumbu, mantiki, na [[problem-solving]] inavyosambaa kati ya mawakala na mifumo ya vitu badala ya kukaa katika kichwa kimoja. Katika [[ai-education|elimu ya AI]] hili ni muhimu kwa sababu mifumo ya AI inazidi kufanya kazi kama washirika halisi wa kiutambuzi wanaobeba sehemu ya mzigo wa kufikiri, na hivyo kuinua swali la *wapi* kujifunza kunatokea hasa na *nani* anawajibika.
 
-### Jinsi AI inavyobadilisha usambazaji wa utambuzi
+## Jinsi AI inavyobadilisha usambazaji wa utambuzi
 
 Mifumo ya AI ya kizazi na ya mwingiliano inasambaza upya kazi ya kiutambuzi kwa njia ambazo zana za awali hazikuweza. Hifadhi ya maarifa inarekodi mwelekeo kadhaa wa mabadiliko haya:
 
@@ -52,7 +56,7 @@ Mifumo ya AI ya kizazi na ya mwingiliano inasambaza upya kazi ya kiutambuzi kwa 
 
 - **Kiasi cha matumizi ya AI hakifichui ni aina gani ya kazi iliyosambaa inayotokea:** [[cognitive-offloading-llm-synthesis-writing|Poquet et al. (2026)]] waligundua wasifu wa msingi wa kiasi wa wanafunzi 97 ulitofautiana kwa [[prior-knowledge|maarifa ya awali]] na uandishi lakini si kwa [[prompt-engineering|kuuliza kwa jukumu amilifu au ngazi ya uelewa]], hivyo shughuli iliyoshirikiwa na mgawanyo wa kazi unaweza kuandamana na kiasi kile kile cha matumizi.
 
-### Utambuzi uliosambaa na mitazamo inayohusiana
+## Utambuzi uliosambaa na mitazamo inayohusiana
 
 Hifadhi ya maarifa inatendea utambuzi uliosambaa pamoja na mila zake za kinadharia zinazopakana, ambazo zinajirudia lakini si sawa:
 
@@ -61,11 +65,11 @@ Hifadhi ya maarifa inatendea utambuzi uliosambaa pamoja na mila zake za kinadhar
 - **[[cognitive-offloading]]** ni mbinu ya vitendo ambayo kazi ya kiutambuzi inakabidhiwa kwa mifumo ya nje (ikiwa ni pamoja na AI), na ni mwenzake mwenye hatari wa hali ya kueleza ya DCog.
 - **Utambuzi uliopanuliwa / nadharia ya akili iliyopanuliwa** (inayotumika katika kazi za baada-binadamu) inadai kuwa vitu vya nje vinaweza kuwa *sehemu zinazounda* za mfumo wa kiutambuzi, si vyombo tu — madai makini zaidi kuwa AI ni sehemu ya akili ya mwanafunzi yenyewe.([[elsayed-pedagogical-symbiosis-posthuman-learner]])
 
-### Utambuzi wa nani? Tatizo la kitengo cha uchanganuzi
+## Utambuzi wa nani? Tatizo la kitengo cha uchanganuzi
 
 [[schlauch-sociomaterial-literacy-postdigital-design-2026|Schlauch (2026)]] anasukuma swali hilo la kitengo cha uchanganuzi kwa nguvu zaidi kuliko kazi nyingi katika mila hii. Dai lake ni kwamba ujuzi wa kusoma na kuandika si milki ya mtu binafsi bali ni kitu kinachotekelezwa kwa vifaa na mashine, jambo linalofanya mwanafunzi binafsi kuwa kitengo kisicho sahihi cha uchanganuzi. Mfumo wa uwezo unaozingatia mtu kwa hivyo hauwezi kusajili michango ya miundombinu au isiyo ya binadamu, ndiyo sababu uwanja unaendelea kutaja usambazaji kisha kuuhamishia tena kwa mwanafunzi. Ukingo wa usawa ni hoja yake ya ugumu: kujitafakari kunategemea uzoefu wa maisha na mahusiano ya mamlaka, kwa hivyo wanafunzi ambao mazoea yao ya lugha au uandishi yako mbali zaidi na kanuni iliyowekwa kodi hubeba gharama kubwa zaidi. Hoja ni ya kinadharia na hairipoti seti ya data, na mielekeo yake ya ubuni inabaki mapendekezo yasiyojaribiwa.
 
-### Kwa nini ina maana kwa ubunifu na tathmini ya AI
+## Kwa nini ina maana kwa ubunifu na tathmini ya AI
 
 Utambuzi uliosambaa hutoa chombo cha ubunifu na chombo cha tathmini. Kwa ubunifu, unauliza jinsi kazi ya kiutambuzi inavyogawanywa kati ya wanafunzi na AI ili kuhifadhi (si kupunguza) uwezo wa kazi wa mwanafunzi binadamu, [[metacognition]], na kujidhibiti. Kwa tathmini, unabadilisha vipimo vya mafanikio: badala ya kuuliza tu "je, utendaji uliboreka?", DCog unauliza kama usambazaji wa utambuzi unasaidia kujifunza kudumu, uwezo wa kazi wa maarifa, na haki ya elimu — mtazamo unaoungana na wasiwasi wa hifadhi ya maarifa kuhusu [[ai-ed-evaluation]] na [[learning-theories]].
 

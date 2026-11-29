@@ -1,6 +1,6 @@
 ---
 title: Mgawanyo wa Kidijitali
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T03:40:00-05:00"
 created: "2026-10-13T06:20:00-04:00"
 type: concept
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13]
@@ -8,7 +8,7 @@ foundations: [ai-education, ai-literacy]
 ethics: [accessibility, equity-in-ai-education]
 confidence: high
 translation_of: concepts/digital-divide
-source_updated: "2026-11-21T10:00:49-05:00"
+source_updated: "2026-11-25T21:00:12-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -20,8 +20,13 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
 connected_concepts: [differential-effects-across-learner-groups, remote-proctoring, equity-in-ai-education, ai-literacy, ethics, bias-mitigation, ai-education, higher-ed, student-experience, parents-and-families]
-connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-nigerian-higher-education-2026, ai-divide-ses-personality-primary-education-2026, ai-science-chemistry-education-systematic-review-2025, amol-ai-egovernance-digital-inclusion-2026, arc-hubs-k12-ai-robotics-rural-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, bilingual-llm-lecture-companion-srl-2026, caee-digital-twins-stem-education-systematic-review-2026, llmersion-local-first-language-learning-2026, lodge-loble-cognitive-offloading-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, multilingual-adaptive-learning-nigeria-2026, oecd-digital-education-outlook-2026, prompt-privilege-equitable-ai-access-2026, raut-ai-rural-education-india-2026, rodrigues-aied-unplugged-numeracy-2026, school-ai-education-readiness-gaps-agency-2026, sec-ai-literacy-narrative-review-2026, structural-silence-underrepresented-language-ai-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, unesco-ai-guidelines-chemical-education-2026, watanabe-genai-education-gap-europe-2026]
+connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-nigerian-higher-education-2026, ai-divide-ses-personality-primary-education-2026, ai-science-chemistry-education-systematic-review-2025, amol-ai-egovernance-digital-inclusion-2026, arc-hubs-k12-ai-robotics-rural-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, bilingual-llm-lecture-companion-srl-2026, caee-digital-twins-stem-education-systematic-review-2026, llmersion-local-first-language-learning-2026, lodge-loble-cognitive-offloading-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, multilingual-adaptive-learning-nigeria-2026, oecd-digital-education-outlook-2026, prompt-privilege-equitable-ai-access-2026, raut-ai-rural-education-india-2026, rodrigues-aied-unplugged-numeracy-2026, school-ai-education-readiness-gaps-agency-2026, sec-ai-literacy-narrative-review-2026, structural-silence-underrepresented-language-ai-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, unesco-ai-guidelines-chemical-education-2026, watanabe-genai-education-gap-europe-2026, ma-ai-medical-education-lmic-2026, kreutz-media-repertoires-2026]
+connected_resources: [public-ai-libraries]
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -57,6 +62,7 @@ Mwelekeo wa inference ya ukingo huongeza kipengele cha vifaa kwenye migawanyo ya
 
 - **Tenganisha matumizi, si upatikanaji pekee.** [[raut-ai-rural-education-india-2026|Mapitio la muungano la Raut]] linaripoti kuwa miongoni mwa vijana wa vijijini wa India wenye umri 14–16, 85.5% wa wavulana na 79.4% wa wasichana walisema wanaweza kutumia simu mahiri, hivyo uwepo wa kifaa katika kaya haukei kikamilifu pengo la jinsia katika matumizi ya vitendo.
 
+- **Kiwango cha rasilimali huamua AI ipi inafika darasani.** Mapitio ya upeo ya AI katika elimu ya matibabu yaligundua mazingira ya kipato cha chini yakiripoti zana za mazungumzo zinazofikika kama Snapchat AI kwa kazi za darasani na maandalizi ya mitihani, wakati mazingira yenye rasilimali zaidi yalitumia mifumo maalum ikijumuisha zana za uchunguzi wa ujauzito, majukwaa ya kufundisha kesi pepe na mifumo ya msaada wa kliniki ([[ma-ai-medical-education-lmic-2026|Ma et al. (2026)]]). Vizuizi vilivyoripotiwa, miongoni mwake upatikanaji wa miundombinu, upatikanaji wa mtandao, faragha ya data na urekebishaji wa lugha, viko katika viwango vya kwanza na vya pili vya mgawanyo badala ya uwezo wa mfano peke yake, jambo linalofanya hili kuwa swali la [[equity-in-ai-education|usawa]] sawa na la kiufundi.
 ## AI inazidisha (na inaweza kufunga) migawanyo
 
 AI inaongeza tabaka mpya kwa athari za usawa za teknolojia. Upendeleo wa algoriti unaweza kuathiri kwa kiasi kikubwa wanafunzi kutoka jamii zilizotengwa, na [[ai-literacy|ujuzi wa AI]] — uwezo wa kuelewa, kutathmini kwa njia mahususi, na kupunguza upendeleo na hatari za AI — ni yenyewe kigezo muhimu cha iwapo AI inapana au kupunguza mapengo. [[research-methods-aied|Utafiti]] unaonyesha kuwa waelimishaji wenye ujuzi wa juu wa AI ni wenye ufanisi zaidi katika kutambua na kupunguza matokeo yenye upendeleo. Mgawanyo wa kidijitali katika zama za AI kwa hivyo si tatizo rahisi la upatikanaji wa kiufundi bali ni swali la haki na ushiriki: nani anaweza kupata AI, nani anaweza kuitumia kwa njia mahususi, na nani anayefaidika.
@@ -83,6 +89,8 @@ Mafunzo ya AI ya shule yaliyopangwa ni katalisi ya kisaikolojia lakini si sawa y
 - **Mgawanyiko huu unaweza kuwa mdogo zaidi kuliko ule wa mtandao.** Kuoanisha matumizi ya AI ya uzalishaji ya 2025 ya kila nchi na mwaka wa mtandao wenye matumizi ya jumla yanayolingana, pengo la elimu lilikuwa dogo katika nchi 13 kati ya 16 zilizoweza kuoanishwa, kati ya 35 ([[watanabe-genai-education-gap-europe-2026|Watanabe (2026)]]).
 
 - **Kiwango cha uwezo kiko ndani ya upatikanaji.** Walimu waliolipia wenyewe usajili wa kila mwezi wa \$20 waliripoti makosa zaidi na utendaji udogo kuliko wenzao walio na akaunti za taasisi zinazolipiwa, mgawanyiko katika kile zana inavyoweza kufanya badala ya iwapo inafikiika ([[negash-genai-lecturers-somaliland-2026|Negash (2026)]]).
+
+[[kreutz-media-repertoires-2026|Kreutz (2026)]] anapanga upya kiwango cha tatu kama sifa ya muundo wa repertoire: pengo la AI ni fursa isiyo sawa ya kujenga repertoire ya midia inayohusiana na kujifunza ambamo AI inayozalisha inaunganishwa na vitabu vya kiada, vyanzo maalum na msaada wa kijamii kwa uthibitisho, badala ya upatikanaji au uwezo peke yake.
 
 ## Mahusiano na dhana zinazohusiana
 

@@ -9,13 +9,17 @@ confidence: medium
 institutions: [change-management]
 connected_resources: [campus-ai-framework, institutional-ai-readiness-pack]
 translation_of: concepts/change-management
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-23T11:40:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [governance, educational-policy-ai, educational-development, administrator, ai-literacy, equity-in-ai-education, technology-acceptance-model, academic-integrity, student-support-and-success]
 connected_articles: [ding-genai-colleague-teacher-depletion-2026, mata-sustaining-ai-enabled-student-support-2026, institutional-change-framework-ai, leveraging-complex-systems-leading-for-transformative-change, crompton-governing-genai-higher-ed-delphi-2026, baroudi-anticipatory-governance-ai-higher-ed-2026, ai-adaptation-gap-higher-education-2026, ai-uk-higher-education-policy-2026, alrahmi-org-drivers-ai-adoption-he-2026, adarkwah-genai-unesco-policy-2026, ai-digital-transformation-liberal-arts-lingnan-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, computing-assessment-genai-workshop-report-2026, instruction-partners-ai-in-action-learning-tour-2026, dot-framework-survey-2026, flipped-classroom-ai-assessment-math-2026, packard-thinking-partner-framework-adult-learners-2026]
@@ -57,6 +61,8 @@ Uchunguzi unakubaliana juu ya vigezo kadhaa vya usimamizi wa mabadiliko. **Miund
 
 Warsha ya mazoezi ya tathmini na waelimishaji 73 wa sayansi ya kompyuta inatoa mlinganisho kutoka upande wa darasa. Karibu kila mabadiliko walioelezea washiriki yalikuwa yamefanywa na mwalimu mmoja katika kozi moja bila uratibu wa taasisi — wenzake ndani ya idara moja wakiwa na msimamo tofauti bila kitu kinacholinganisha — na majibu ya mtaala ambao ripoti inaitia hayatakamilika kwa wakati ili kusaidia wanafunzi waliojiandikisha sasa; ugumu wa kazi pia ulishuhudiwa kuisha kwenye mzunguko wa karibu semesta moja, ambayo hufanya usawazishaji dhidi ya uwezo wa sasa wa mfano kuwa rasilimali ya taasisi inayoharibika haraka badala ya uamuzi wa mara moja ([[computing-assessment-genai-workshop-report-2026|Akbar et al., 2026]]).
 
+**Matumizi yale yale ya zana yanaweza kubuni au kuchosha, na taasisi ndiyo inayoamua ni kipi.** [[ding-genai-colleague-teacher-depletion-2026|Ding et al. (2026)]] walichunguza walimu 436 wa ubuni wa chuo kikuu na kugundua njia mbili muhimu kutoka matumizi ya AI ya kizalishaji. Moja inapita kupitia [[self-efficacy|uwezo binafsi]] wa kufundisha (β = 0.322) na ustawi (β = 0.300) kuelekea kazi ya kibunifu zaidi na kujiondoa kidogo; nyingine inapita kupitia wasiwasi wa AI (β = 0.268) na msongo wa kazi (β = 0.262) kuelekea kinyume. Msaada wa shirika ulioonekana uliimarisha viungo vinavyowezesha (b = 0.153 na b = 0.176), huku ukiukwaji wa mkataba wa kisaikolojia ukaimarisha vile vinavyochosha (b = 0.171 na b = 0.194). Msaada si ziada ya ari: unasaidia kuamua njia ipi usambazaji unapita.
+
 ## Athari
 
 Usimamizi wa mabadiliko katika elimu ya AI unabeba athari chanya na hasi. **Chanya**, miundo iliyopangwa inatoa taasisi njia kutoka usimamizi wa mgogoro wa kuitikia hadi utawala wa kushiriki na wa kutabiri; [[crompton-governing-genai-higher-ed-delphi-2026|mafanikio ya Delphi]] na [[baroudi-anticipatory-governance-ai-higher-ed-2026|utawala wa kutarajia]] vyote vinasaidia kuchukua [[ai-literacy]] na [[ethics]] kama uwezo wa taasisi unaovuka mipaka badala ya kanuni zilizotengwa. **Hasi**, kupitishwa kwa vipande kunapanua mapengo yaliyopo: [[adarkwah-genai-unesco-policy-2026|uchanganuzi wa mfumo wa UNESCO]] wa vyuo vikuu 30 vya kuongoza unagundua kanuni za msingi za maadili na [[governance]] zimekubaliwa kwa upana lakini [[inclusive-learning|ujumuishaji]], usawa, na [[sustainability]] (upatikanaji wa mtandao, usawa wa jinsia, athari ya mazingira) mara nyingi hupuuzwa — na viwango vya kitaifa vya utayari wa AI havitabii sera thabiti ya taasisi. [[league-ethical-governance-student-data-2026|Mfumo wa LEAGUE]] unaongeza wasiwasi huu hadi [[learning-analytics]], ukidai kuwa utawala lazima usogeze zaidi ya uzingativu (FERPA/GDPR) kuelekea uhalali, usawa, [[agency]], ufaafu, na maadili kwa kubini, kikagua mazoezi ya data ya wanafunzi kwa uwazi na kieledu.
@@ -66,6 +72,8 @@ Katika taasisi ambapo mkakati unaenda mbele ya miundombinu kazi inazidi: waendel
 **Kwa [[administrator|wasimamizi]] na [[educational-policy-ai|watunga sera]]**, ushahidi unaitia utawala wa kushiriki, uwekezaji wa miundombinu, na kujenga uwezo kuliko nyaraka za mkakati za matamanio, zikitafsiri sera ya kitaifa hadi msaada halisi wa mtaalamu badala ya kutoa maagizo kutoka juu. **Kwa wataalamu**, usimamizi wa mabadiliko inamaanisha kuhamia kutoka mpitishaji hadi mjaribio unaoendeshwa na uchunguzi, kushirikisha [[pedagogical-partnerships|wanafunzi kama washirika]], na kuweka mageuzo katika kanuni za kudumu za kieledu badala ya zana ambazo zinaweza kuwa za zamani ndani ya miezi — na onyo kuwa maendeleo ya kitaalama lazima yalenge mzunguko kamili wa ubini (tathmini ya mahitaji, maoni) badala ya matumizi ya zana peke yake, kama [[dot-framework-survey-2026|utafiti wa mfumo wa DOT]] unavyoonyesha.
 
 Somo la taasisi linafuatia mzunguko wa kusambaa wa muongo mmoja katika hisabati ya chuo kikuu, likihamia kutoka mipango ya mtu binafsi na warsha za marika hadi upatikanaji wa pamoja wa wataalamu na ufadhili wa kati ([[flipped-classroom-ai-assessment-math-2026|Law, 2026]]).
+
+[[learning-environments-as-systems|Mazingira ya kujifunza kama mifumo]] hutoa uchanganuzi wa jambo hili: juhudi ya mabadiliko inayolenga ngazi moja huzalisha athari katika ngazi zingine, hivyo programu ya maendeleo ya wataalamu ambayo haifikii mzigo wa kazi, ununuzi au sera hubadilisha masharti yanayoamua kama mazoezi mapya yataendelea.
 
 Kubuni upya kozi kunabeba gharama ambayo taasisi zinapaswa kuiweka katika bajeti, si kuidhani: kupitisha kozi iliyounganishwa na AI kuligharimu takriban saa 15 hadi 20 za kazi ya kubuni upya kwa kila kozi kabla ya marekebisho yoyote endelevu [[packard-thinking-partner-framework-adult-learners-2026|Packard et al. (2026)]].
 

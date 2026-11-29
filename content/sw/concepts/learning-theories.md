@@ -9,13 +9,17 @@ level: [higher ed]
 confidence: high
 connected_faqs: [research-gaps-aied]
 translation_of: concepts/learning-theories
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-24T01:20:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [behaviorism, cognitive-psychology, constructivist, metacognition, distributed-cognition, self-regulated-learning, self-determination-theory, self-efficacy, motivation, sociocultural-learning, scaffolding, transfer-of-learning, learning-gains, desirable-difficulties, active-learning, experiential-learning, collaborative-learning, embodied-learning, cognitive-offloading, learning-design, learning-sciences, philosophy-of-ai-in-education, ai-education, pedagogy]
 connected_articles: [yan-agentivism-learning-theory-ai-2026, deceptive-overgeneralization-adaptive-learning-2026, airis-hybrid-human-ai-cognition-2026, voicu-ai-interpretive-cognition-ssh-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, self-directed-growth-generative-ai-learning-analytics, generativism-learning-theory, ai-vocational-education-training-review, genai-educational-outcomes-meta-analysis, elsayed-pedagogical-symbiosis-posthuman-learner, videla-embodied-ai-education-choreography, generative-ai-mediational-agent-sociocultural-2026, kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, lukesova-clue-before-correction-2026, rachatasumrit-example-problem-ratio-2026, saranya-pedagogical-practices-genai-learning-theories-2026]
@@ -38,7 +42,7 @@ connected_articles: [yan-agentivism-learning-theory-ai-2026, deceptive-overgener
 
 Hii ni dhana ya jumla ya uzi wa nadharia za kujifunza katika hifadhi ya maarifa. Nadharia za kujifunza zipo katika moyo wa Akili Bandia katika elimu kwa sababu kila mfunzi wa AI, mfumo unaobadilika, na zana ya maoni yanajumuisha dhana kuhusu jinsi watu wanavyojifunza — iwe wabuni wanazitangaza au la. Hifadhi ya maarifa inazirekodi nadharia hizi moja kwa moja na huzitendea kama lenzi ya dhana ambayo kupitia ubuni na athari za AI zinathaminiwa. Uwanja wa utafiti unaopima miundo hiyo ni ukurasa tofauti: [[learning-sciences|sayansi za kujifunza]] hujifunza kujifunza kwa kielelezo — majaribio, majaribio ya darasa, na [[design-based-research|utafiti wa ubuni]] — na hutendea nadharia kama kitu cha kuthibitishwa au kukanushwa, huku ukurasa huu ukikusanya miundo yenyewe; misemo miwili inatengwa katika hifadhi hii ya maarifa, na "sayansi moja ya kujifunza" ikitaja uzi huu wa nadharia.
 
-### Mandhari ya nadharia za kujifunza
+## Mandhari ya nadharia za kujifunza
 
 Hifadhi ya maarifa inarekodi familia kadhaa za nadharia za kujifunza, kila moja na dhana zake:
 
@@ -48,13 +52,17 @@ Hifadhi ya maarifa inarekodi familia kadhaa za nadharia za kujifunza, kila moja 
 - **Motisha na kujielekeza.** [[self-determination-theory]] (uhuru, uwezo, uhusiano), [[self-efficacy]] (kujiamini katika uwezo wako), [[self-regulated-learning]] (kuweka malengo, kufuatilia, na marekebisho), na [[motivation]] yanaeleza kwa nini wanafunzi hushirikiana na AI kama wanavyofanya.
 - **Muktadha wa kujifunza na shughuli.** [[experiential-learning]], [[active-learning]], [[project-based-learning]], [[collaborative-learning]], [[transfer-of-learning]], [[desirable-difficulties]], na [[embodied-learning]] yanaeleza aina za shughuli na muktadha ambazo huzalisha kujifunza endelevu.
 
-### Nadharia za kujifunza na manufaa ya kujifunza
+Mapitio ya kimfumo ya 2026 ya masomo 163 ya GenAI yanaweka fasihi kwenye mapokeo matano ya nadharia na kugundua miundo ya kikonstruktivi na kikonetivi ikitawala, huku miundo ya uimarishaji ya kibehauvi ikibaki kwa kiasi kikubwa katika majukwaa ya kubadilika ya kiwango cha msingi ([[saranya-pedagogical-practices-genai-learning-theories-2026|Saranya & Saravanan, 2026]]). Wakaguzi wake walikisia nadharia ya kila somo kutoka mazoezi yaliyoelezwa kwa sababu masomo ya msingi mara chache yalitaja moja, jambo ambalo yenyewe ni ugunduzi kuhusu jinsi uwanja unavyoripoti nadharia.
+
+Pengo la nadharia huenea zaidi wakala wanapotenda bila kuulizwa. [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al. (2026)]] wanaweka msimbo kwa karatasi 170 za AI ya wakala katika elimu na kugundua 153 (90.0%) hazihusishi nadharia yoyote ya kujifunza, 6 (3.5%) zinataja moja, na 164 (96.5%) hazionyeshi muunganisho zaidi ya kutajwa kwa juu juu. Mifumo ya msingi iko karibu kutokuwepo: [[cognitive-offloading|mzigo wa kiakili]] unaonekana katika karatasi moja, wakati nadharia ya schema na [[sociocultural-learning|nadharia ya kijamii-kitamaduni]] hazionekani hata moja, ingawa zote tatu zinahusiana moja kwa moja na jinsi wakala anapaswa kupanga, kuunda na kupatanisha mafundisho. Mapitio yanapendekeza ukuaji wa kutarajia, mzigo wa uhuru na uhuru uliosambazwa kama viundwa vya kupanua mifumo iliyopo kwa mawakala wanaoanzisha.
+
+## Nadharia za kujifunza na manufaa ya kujifunza
 
 Nadharia za kujifunza hatimaye huthminiwa na matokeo yake, na dhana ya [[learning-gains]] ya hifadhi ya maarifa ni mahali nadharia inapokutana na ushahidi. Kila nadharia inatoa utabiri tofauti kuhusu kile kinacho *hesabika* kama kujifunza na jinsi ya kupima: behaviorism inatabiri manufaa ya utendaji yanayoweza kuonekana katika kazi za zoezi-na-maoni; constructivism inatabiri uelewa wa kina unaohamishika kwa matatizo mapya; nadharia ya kijamii-kitamaduni inatabiri manufaa katika ushiriki na [[problem-solving|utatuzi wa matatizo]] uliowakilishwa; na nadharia ya mzigo wa kiakili inatabiri manufaa tu wakati mafunzo yanaheshimu mipaka ya kumbukumbu ya kazi. Uchaguzi wa kipimo, basi, huamua ni utabiri wa nadharia ipi ambao tathmini inaweza kuthibitisha. Katika enzi ya AI, tofauti kali kati ya utendaji unaosaidiwa na AI na [[learning-gains|manufaa ya kujifunza]] yasiyosaidiwa (angalia [[generative-ai-reduced-study-time-math]], [[stromberg-generative-ai-learning-penalty-secondary-2026]]) inaweza kusomwa kupitia lenzi hii: usomaji wa behaviorism unaona alama za juu za kazi za nyumbani kama mafanikio, huku usomaji wa constructivist, wenye mwelekeo wa uelewa endelevu, ukiona ushahidi ule ule kama kushindwa kujifunza.
 
 **Ushahidi uliokusanywa ni chanya, na hupima dhana nyembamba zaidi kuliko nadharia zinavyofanya.** [[meta-analysis-systematic-review|Meta-analysis]] ya PRISMA ya masudio 53 inaweka msaada wa GenAI kwa g = 0.40 kwenye mafanikio ya kitaaluma, 0.72 kwenye [[critical-thinking|ufikiri wa kiwango cha juu]], 0.76 kwenye uandishi na 0.81 kwenye motisha, huku maoni ya GenAI yakiwa utaratibu mkubwa zaidi kwa g = 1.27 ([[genai-educational-outcomes-meta-analysis|Dong (2026)]]). Haya ni mafanikio kwenye vyombo ambavyo masudio yaliyojumuishwa yalichagua, hivyo yanatatua usomaji wa behaviorism au cognitivism wa "inafanya kazi" na kuacha utabiri wa constructivist kuhusu uelewa endelevu unaoweza kuhamishwa bila kupimwa. Vikundi vya nchi pia vilitofautiana, kutoka g = 0.71 ya China hadi g = 0.01 isiyo na umuhimu ya Uturuki, hivyo kadirio lililokusanywa ni wastani wa kupimwa kienyeji badala ya sifa ya zana.
 
-### Kwa nini nadharia za kujifunza zinafaa kwa Akili Bandia katika elimu
+## Kwa nini nadharia za kujifunza zinafaa kwa Akili Bandia katika elimu
 
 Nadharia za kujifunza zinafaa kwa sababu tatu:
 
@@ -62,7 +70,7 @@ Nadharia za kujifunza zinafaa kwa sababu tatu:
 - **Zinabainisha pengo la nadharia-mazoezi.** Kazi ya kielelezo inarudia kugundua kuwa matumizi ya AI yanawakilisha nadharia tofauti na yale mazungumzo yanayodai — hasa lugha ya constructivist iliyounganishwa na mienendo ya zoezi-na-mazoezi ya behaviorist.([[ai-vocational-education-training-review]]) Kutathmini AI kwa hivyo kunahitaji kuuliza *ipi* nadharia ambayo mfumo unawakilisha kweli, si tu kama ina "fanya kazi."
 - **Zinafanyiwa upya kwa makusudi.** Generative AI ni [[prompt-engineering|kuhamasisha]] waelimishaji kurudia kama nadharia za kiklasiki zinatosha. [[generativism-learning-theory|Generativism]] inapendekeza kuwa kujifunza katika enzi ya AI inatokea kwa kiwango kinachoongezeka kupitia uundaji wa pamoja wa kurudia kati ya wanafunzi wa binadamu na mifumo ya AI, ikipanua badala ya kuchukua nafasi ya kiklasiki nne (behaviorism, cognitivism, constructivism, connectivism).([[generativism-learning-theory]])
 
-### Mienendo mipya ya nadharia kutoka kazi ya hivi karibuni ya AIED
+## Mienendo mipya ya nadharia kutoka kazi ya hivi karibuni ya AIED
 
 Kazi ya hivi karibuni ya nadharia inapanua uzi wa kiklasiki katika mienendo kadhaa, kila moja ikizingatia upya uhusiano wa binadamu–AI badala ya kutendea AI kama zana ya upande wa kati:
 
@@ -74,31 +82,21 @@ Kazi ya hivi karibuni ya nadharia inapanua uzi wa kiklasiki katika mienendo kadh
 - **Nadharia inayoweza kutekelezwa ya KLI.** [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger & Carvalho (2025)]] wanaweka mfumo wa Maarifa-Kujifunza-Mafunzo katika mfano wa kikokotoo unaoweza kutekelezwa (mfano wa Apprentice Learner wenye mienendo ya kumbukumbu ya mtindo wa ACT-R) ambao unarudia mwingiliano wa kuvuka katika data ya binadamu: mazoezi ya asili husaidia kumbukumbu ya ukweli wa verbatim (kwa kuchelewa kusahau) huku mazoezi yaliyounganishwa na mifano yakisaidia uvumbuzi wa ujuzi unaoweza kusambaa. Kwa sababu KLI inaunganisha maarifa ya mara kwa mara (ya ukweli) na mienendo ya kumbukumbu na maarifa ya kubadilika (ya ujuzi) na uvumbuzi, matokeo ni mwingiliano wa maudhui-matibabu uliotabiriwa badala ya kupingana kati ya mapendekezo ya kupima na mifano iliyofanya kazi — na mafanikio ya mfano tu wakati mienendo ya kumbukumbu ipo yanaonyesha kuwa mazoezi na mifano yanajukumu tofauti, ya kujazana.
 - **Mwili kama changamoto ya kiontolojia kwa dhana ya AI.** [[videla-embodied-ai-education-choreography|Videla, Penny na Ross (2026)]] wanadai kuwa mgawanyiko wa kiontolojia unatenganisha utambuzi wa kimwili na wa kiutendaji kutoka kwa lugha ya uwakilishi ambayo AI inaijumuisha, hivyo AI inapaswa kuondolewa kama kituo cha maarifa badala ya kuchukuliwa kama zana isiyo na upendeleo.
 
-### Jinsi hifadhi ya maarifa inavyoandaa uzi huu
+## Jinsi hifadhi ya maarifa inavyoandaa uzi huu
 
-Badala ya kutendea nadharia za kujifunza kama falsafa ya kufikiri, hifadhi ya maarifa inazitegemea kila moja katika utafiti wa Akili Bandia katika elimu unaoitumia. Kurasa za [[constructivist]] na [[behaviorism]] zinarekodi jinsi miundo ya AI inawakilisha (au kuvunja) kila nadharia; Nadharia ya Mzigo wa Kiakili, [[self-regulated-learning]], [[metacognition]], na [[transfer-of-learning]] zinaunganisha nadharia na mienendo na matokeo mahususi ya AI. Hii inaonyesha jinsi hifadhi ya maarifa inavyotendea vikoa vingine vya jiji kama [[feedback]] na [[assessment]] — mfumo thabiti wa dhana zinazoshirikiana badala ya kurasa zilizotengwa.
+Badala ya kutendea nadharia za kujifunza kama falsafa ya kufikiri, hifadhi ya maarifa inazitegemea kila moja katika utafiti wa Akili Bandia katika elimu unaoitumia. Kurasa za [[constructivist]] na [[behaviorism]] zinarekodi jinsi miundo ya AI inawakilisha (au kuvunja) kila nadharia; Nadharia ya Mzigo wa Kiakili, [[self-regulated-learning]], [[metacognition]], na [[transfer-of-learning]] zinaunganisha nadharia na mienendo na matokeo mahususi ya AI. Hii inaonyesha jinsi hifadhi ya maarifa inavyotendea vikoa vingine vya jiji kama [[feedback]] na [[assessment]] — mfumo thabiti wa dhana zinazoshirikiana badala ya kurasa zilizotengwa. Mpaka unafaa kutajwa: [[learning-environments-as-systems|mazingira ya kujifunza kama mifumo]] si nadharia ya kujifunza. Haufanyi dai lolote kuhusu kile kinachotokea ndani ya mwanafunzi; unachukulia mazingira kama mfumo wa ngazi nyingi na unauliza jinsi uingiliaji na upimaji vinapaswa kuwekwa ndani yake.
 
-### Nadharia za kujifunza na "elimu kuhusu AI"
+## Nadharia za kujifunza na "elimu kuhusu AI"
 
 Nadharia za kujifunza pia zinaonekana kama maudhui katika mitaala ya [[ai-literacy|ujuzi wa AI]]: wanafunzi hujifunza behaviorism, cognitivism, constructivism, na connectivism ili kuelewa dhana za [[pedagogy|kieledu]] nyuma ya zana wanazotumia.([[generativism-learning-theory]]) Kufundisha uzi huu huwapa wanafunzi (na waelimishaji) msamiati wa kukosoa kwa nini bidhaa ya AI imejengwa kama ilivyojengwa — na kama mienendo yake inahudumia lengo la kujifunza lililowekwa.
 
 - **Wakala wa kuwakilisha.** Warschauer, Tate, na Ritchie (2026) wanadai generative AI inavunja tofauti ya kijamii-kitamaduni kati ya njia za kuwakilisha na mwingiliano wa kijamii, wakipendekeza *wakala wa kuwakilisha* — mfumo ambao unawasilisha vitendo na unazalisha michango ya muda, isiyo na uwajibikaji, ikikaa katika nafasi ya mseto kati ya zana na mshirika wa kijamii. Hii inazaa tabia tano za ushiriki wa binadamu-kwanza (ubinafsi wa utambuzi wa binadamu, [[student-engagement|ushiriki]] wenye kusudi, wakala wa usimamizi, tahadhari ya maarifa, kujidhibiti kwa kutafakari).([[generative-ai-mediational-agent-sociocultural-2026]])
 
-### Nadharia zilizopendekezwa kwa enzi ya AI
+## Nadharia zilizopendekezwa kwa enzi ya AI
 
 Pamoja na familia za kiklasiki, hifadhi ya maarifa inarekodi nadharia zilizoandikwa mahususi kwa kujifunza na mifumo ya AI, na hizi zinabeba athari za ubuni ambazo nadharia za zamani zinaziacha wazi. [[yan-agentivism-learning-theory-ai-2026|Agentivism (Yan na Gašević 2026)]] ni mfano wa kiwango cha kati: inafafanua kujifunza kama ukuaji endelevu wa uwezo wa binadamu badala ya kukamilika kwa kazi, inataja mienendo manne (wakala uliokabidhiwa, ufuatiliaji wa maarifa na uthibitishaji, uandamanishaji wa kujenga upya, na uhamishaji chini ya msaada uliopunguzwa), na inatangaza mausia sita yanayoweza kupimwa, miongoni mwao kuwa msaada wa AI unaohifadhi uwajibikaji wa mwanafunzi kwa kuweka muundo wa tatizo, kuweka vigezo na kuthibitisha unazalisha kujifunza thabiti zaidi ya msaada unaotoa majibu.
 
-[[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]] **Pedagogical Symbiosis** inatoa dai kali la upangishaji: mwanafunzi ni chombo cha *Post-Human* ambaye utambuzi wake ni wa mseto badala ya kusaidiwa na zana, ulioandaliwa na kanuni nne: kupunguza mzigo wa kiakili na kuongeza, uundaji wa pamoja wa maarifa, ushirikiano wa metaji, na uundaji wa utambulisho wa nguvu; unaotekelezwa kama rubriki ya Symbiotic Portfolio na [[teacher-role|jukumu la mwalimu]] wa "Cognitive Choreographer"; ni wazi kuwa haijapimwa.
-
-## Dhana Potofu za Kawaida
-
-**"Moja ya nadharia za kujifunza ni sahihi, hivyo kuchagua nadharia ni suala la ladha."** Nadharia zinatoa madai tofauti kuhusu kile kinachojumuishwa kama ushahidi, hivyo data ile ile inaweza kuunga mkono hitimisho pinzani. Mfano ulio wazi zaidi: alama za kazi za nyumbani zilizopandishwa zinasomwa kama **kujifunza chini ya behaviorism** na kama **kushindwa kujenga ufahamu wa kudumu chini ya constructivism**. Kuchagua nadharia kwa hivyo huamua kama uingiliaji ulifanikiwa, jambo linalolifanya uamuzi wa upimaji badala ya upendeleo wa kimtindo.
-
-**"Chombo kinachosaidia kujifunza kwa kina kitaonekana kama kujifunza kwa kina chini ya mfumo wowote."** Kitaonekana kama mafanikio chini ya mmoja na kushindwa chini ya mwingine, kama ilivyo juu. Ndio sababu vipimo vya matokeo vya uwanja vinahitaji kuhesabiwa haki dhidi ya nadharia iliyotajwa badala ya kuazimwa kana kwamba haviegemei kwa nadharia.
-
-**"Nadharia zaidi zinamaanisha uwanja unaoeleweka zaidi."** Mkusanyiko bila uamuzi ni kinyume cha maendeleo. Nadharia zinazopendekezwa kwa enzi ya AI zinaongezeka kwa kasi zaidi kuliko zinavyopimwa, na dalili ya ukomavu ni utabiri pinzani kutatuliwa, jambo linalohitaji miundo inayoweza kuvitofautisha, si katalogi zinazovibeba.
-
-**"Elimu kuhusu AI ni sawa na AI katika elimu, kwa nadharia."** Zinategemea nyuzi tofauti: moja inauliza jinsi wanafunzi wanavyoelewa AI kama somo, nyingine jinsi AI inavyobadilisha jinsi kujifunza kunavyotokea. Kuzichanganya kunazalisha mapitio ya fasihi yanayochanganya besi mbili tofauti za ushahidi na kuripoti picha iliyoshikamana ya hakuna.
+[[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]] **Pedagogical Symbiosis** inatoa dai kali la upangishaji: mwanafunzi ni chombo cha *Post-Human* ambaye utambuzi wake ni wa mseto badala ya kusaidiwa na zana, ulioandaliwa na kanuni nne: kupunguza mzigo wa kiakili na kuongeza, uundaji wa pamoja wa maarifa, ushirikiano wa metaji, na uundaji wa utambulisho wa nguvu; unaotekelezwa kama [[rubrics|rubriki]] ya Symbiotic Portfolio na [[teacher-role|jukumu la mwalimu]] wa "Cognitive Choreographer"; ni wazi kuwa haijapimwa.
 
 ## Hii inamaanisha nini kwa mazoezi
 
@@ -115,3 +113,13 @@ Pamoja na familia za kiklasiki, hifadhi ya maarifa inarekodi nadharia zilizoandi
 **Kwa watafiti**
 
 - Buni kwa ajili ya uamuzi kati ya nadharia badala ya mkusanyiko wa miundo. Ukomavu unaonekana kama utabiri pinzani uliotatuliwa, si kama ukuaji wa msamiati.
+## Dhana Potofu za Kawaida
+
+**"Moja ya nadharia za kujifunza ni sahihi, hivyo kuchagua nadharia ni suala la ladha."** Nadharia zinatoa madai tofauti kuhusu kile kinachojumuishwa kama ushahidi, hivyo data ile ile inaweza kuunga mkono hitimisho pinzani. Mfano ulio wazi zaidi: alama za kazi za nyumbani zilizopandishwa zinasomwa kama **kujifunza chini ya behaviorism** na kama **kushindwa kujenga ufahamu wa kudumu chini ya constructivism**. Kuchagua nadharia kwa hivyo huamua kama uingiliaji ulifanikiwa, jambo linalolifanya uamuzi wa upimaji badala ya upendeleo wa kimtindo.
+
+**"Chombo kinachosaidia kujifunza kwa kina kitaonekana kama kujifunza kwa kina chini ya mfumo wowote."** Kitaonekana kama mafanikio chini ya mmoja na kushindwa chini ya mwingine, kama ilivyo juu. Ndio sababu vipimo vya matokeo vya uwanja vinahitaji kuhesabiwa haki dhidi ya nadharia iliyotajwa badala ya kuazimwa kana kwamba haviegemei kwa nadharia.
+
+**"Nadharia zaidi zinamaanisha uwanja unaoeleweka zaidi."** Mkusanyiko bila uamuzi ni kinyume cha maendeleo. Nadharia zinazopendekezwa kwa enzi ya AI zinaongezeka kwa kasi zaidi kuliko zinavyopimwa, na dalili ya ukomavu ni utabiri pinzani kutatuliwa, jambo linalohitaji miundo inayoweza kuvitofautisha, si katalogi zinazovibeba.
+
+**"Elimu kuhusu AI ni sawa na AI katika elimu, kwa nadharia."** Zinategemea nyuzi tofauti: moja inauliza jinsi wanafunzi wanavyoelewa AI kama somo, nyingine jinsi AI inavyobadilisha jinsi kujifunza kunavyotokea. Kuzichanganya kunazalisha mapitio ya fasihi yanayochanganya besi mbili tofauti za ushahidi na kuripoti picha iliyoshikamana ya hakuna.
+

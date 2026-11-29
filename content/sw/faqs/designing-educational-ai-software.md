@@ -3,12 +3,13 @@ title: "Ni Mbinu Bora na Vidokezo Gani vya Kubuni Programu Bora ya AI katika Eli
 created: "2026-10-13T09:40:00-04:00"
 type: faq
 connected_faqs: [developing-ai-tutor, designing-ai-into-learning, making-ai-better-at-supporting-learning]
+connected_podcasts: [friction-is-your-friend]
 weight: 64
 foundations: [learning-design]
 ethics: [accessibility, equity-in-ai-education, pedagogical-safety]
 technology: [edtech-platform]
 translation_of: faqs/designing-educational-ai-software
-source_updated: "2026-11-04T09:40:00-05:00"
+source_updated: "2026-11-20T07:39:42-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -32,7 +33,7 @@ Jibu ni jembamba kuliko vipimo vingi vya bidhaa vinavyodhani. AI ya kielimu hufa
 
 **1.** Andika mfumo unaamua nini na mwalimu anaamua nini. Mpaka huo unakuwa usanifu.
 
-**2.** Tathmini mwingiliano wa hatua nyingi unaojua taaluma dhidi ya [[curriculum-design|mtaala]] halisi, si maswali ya hatua moja dhidi ya vigezo vya jumla vya usalama.
+**2.** Tathmini mwingiliano wa hatua nyingi unaojua taaluma dhidi ya [[curriculum-design|mtaala]] halisi, si maswali ya hatua moja dhidi ya [[rubrics|vigezo]] vya jumla vya usalama.
 
 **3.** Tegemeza majibu kwenye maudhui yaliyoidhinishwa, na utenganishe sehemu ya uthibitishaji na ile ya mazungumzo.
 

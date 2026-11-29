@@ -13,7 +13,7 @@ level: [higher ed]
 confidence: medium
 contributors: [editor]
 translation_of: concepts/oral-assessment
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash
@@ -24,8 +24,13 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
 connected_concepts: [pedagogical-patterns, assessment, authentic-assessment, assessment-validity, academic-integrity, automated-assessment, ai-detection, speech-and-voice-technologies, multimodal, anxiety-and-stress, feedback, higher-ed]
 connected_articles: [ai-second-language-listening-speaking-assessment-2025, corbin-ai-glasses-wearable-ai-assessment-2026, fenton-oral-exams-ai-authentic-assessment-2025, asynchronous-oral-assessment-2026, ai-supported-oral-assessment-tvet-2026, aivaluate-anxiety-assessment-2026, code-review-genai-cs1, multimodal-embodied-cognition-oral-explanations-2026, socratic-tests-conversational-assessment, tool-invariant-framework-agentic-ai, ai-standardized-patient-scaffolding-medical-2026, pgr-students-genai-uses-qualitative-2026, computing-assessment-genai-workshop-report-2026, assessment-feedback-trilemma-model-2026, onodipe-enhance-not-replace-ai-classroom-2026, deng-certification-consultation-university-teaching-2026, webb-davies-voice-first-written-assessment-2026, challen-conversational-assessment-chat-exams-2026]
+connected_resources: [code-viva]
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -34,7 +39,7 @@ connected_articles: [ai-second-language-listening-speaking-assessment-2025, corb
 
 ## Maswali ya Kutafakari
 
-- Orals zinatangazwa katika nyakati za AI kwa sababu mashine haiwezi kukaa chumbani na kujibu kwa niaba yako. Hata hivyo, mkusanyiko unaodai hili hauna [[rct|jaribio la nasibu]] la mdomo dhidi ya tathmini ya maandishi. Ungehitaji kuona nini kabla ya kuchukua hoja hiyo kama iliyokwishaamua?
+- Orals zinatangazwa katika nyakati za AI kwa sababu mashine haiwezi kukaa chumbani na kujibu kwa niaba yako. Hata hivyo, mkusanyiko unaodai hili hauna jaribio la nasibu la mdomo dhidi ya tathmini ya maandishi. Ungehitaji kuona nini kabla ya kuchukua hoja hiyo kama iliyokwishaamua?
 - Kila ya kazi hiyo inaripoti mbinu mbili tofauti za kupungua kwa [[anxiety-and-stress|wasiwasi]]: kuondoa uangalizi wa moja kwa moja wa [[teacher-role|mwalimu]], na kuzoea na umbile kupitia mazoezi. Hizi zinaonyesha mbinu tofauti. Ni ipi inayolingana na miktadha yako, na ni ipi ungeiamini kujumuishwa?
 - Upangaji wa hotuba peke yake unaweza kuchukua ufasaha wa mdomo kama ufahamu wa dhana. Ikiwa mwanafunzi anaonyesha kwa ishara kwa usahihi lakini anasema neno lisilo sahihi, au anasema neno sahihi bila kulielewa, tathmini yako inapima nini hasa?
 - Kila muundo wa mdomo katika mkusanyiko huu unagonga ukuta ule ule: wafanyakazi na muda wa vyumba. Ikiwa kizuizi ni saa 28 za mawasiliano kwa muhula kwa wanafunzi 15, je, jibu la kweli ni idadi ndogo za kazi zinazotetelewa, timu kubwa ya kufundisha, au umbile tofauti?
@@ -51,6 +56,8 @@ Mabadiliko hayo sasa yanaonekana katika mkusanyiko wa utafiti, lakini si kwa usa
 
 Toleo la kweli la dai la uadilifu ni nyembamba zaidi kuliko linavyosemwa mara nyingi. Orals hufanya kubadilishwa kuwa vigumu kuficha; mkusanyiko haonyeshi kuwa wanapunguza matumizi ya AI. Katika [[code-review-genai-cs1|somo la mapitio ya msimbo wa mdomo wa CS1]], mahojiano ya dakika kumi na tano ya kila wiki yalibeba asilimia 70 ya alama ya kila kazi, na herufi zilizobandikwa kwa jumla bado zilipanda kutoka asilimia 61.0 hadi 68.1 (p < 0.0001) katika miaka mitatu ya kieledu, huku alama za mtihani zikisogeza kwa asilimia mbili isiyo na umuhimu wa kihisabati. Asilimia 90 ya wanafunzi walisema mapitio yaliwahimiza kuelewa msimbo wao vizuri zaidi na asilimia 65 kuwa yaliwasaidia kuepuka utegemezi kupita kiasi wa AI, lakini tabia iliyopimwa haikufuata. Tathmini ya mdomo ilibadilisha kile kilichoweza kufichwa, si kile wanafunzi walichofanya.
 
+Toleo lenye mipaka la kizuizi hicho linaonekana katika modeli ya tathmini ya Webb-Davies, Ratner na Bassett, ambapo viva huanzishwa tu pale mkaguzi anaposhindwa kujenga upya kiungo kinachowezekana kati ya msingi wa kufikiri uliozingatiwa na mawasilisho ya mwisho. Waandishi ni wazi kuwa hii si mdomo wa kawaida: inauliza jinsi msimamo ulivyokua au kwa nini ushahidi ulichaguliwa, na akaunti iliyothibitishwa haibebi adhabu. Ubuni huo huweka tathmini ya mdomo nadra vya kutosha kukua kwa kiwango huku ikikiri kuwa hukumu yenyewe haiwezi kuendeshwa kiotomatiki ([[webb-davies-voice-first-written-assessment-2026|Webb-Davies et al., 2026]]).
+
 ## Nafasi ya kubuni ambayo mkusanyiko unashughulikia kweli
 
 Umbile katika mkusanyiko zinatandaza mfululizo mpana wa otomatiki na ulinganifu wa wakati, na kila moja inatatua sehemu tofauti ya tatizo.
@@ -61,7 +68,11 @@ Umbile katika mkusanyiko zinatandaza mfululizo mpana wa otomatiki na ulinganifu 
 
 **Utoaji wa otomatiki na upangaji.** [[ai-supported-oral-assessment-tvet-2026|Mfumo wa sauti uliojaribiwa katika madarasa ya ufundi wa magari na uhandisi]] ulitathmini wanafunzi 33, ambao 21 walikubaliana kuwa kazi ya sauti ya moja kwa moja ilihisi ya kweli na hakuna aliyekana kuwa kusema kwa wakati halisi kulifaa kazi hiyo zaidi kuliko [[eportfolio|jalada]] la maandishi. Hesabu za maneno kwa maswali sawa zilitofautiana mara tano hadi nane kati ya wanafunzi, ufasaha haukutoa faida ya usahihi kwenye vipengele vilivyofungwa, na alama ya awali ya wakala ililingana na ya kocha wa binadamu katika asilimia 95 ya majaribio ya karibu ya kilimo cha bustani na maziwa. [[socratic-tests-conversational-assessment|Mtihani wa Socratic wa mazungumzo]] huchukua njia tofauti ya kubuni, yakilenga maswali ya dhana; ushahidi wake ni dodoso la kujitangaza la wanafunzi 98, ambao asilimia 80.6 walikubaliana kuwa AI ilitoa ngazi za msaada kwa ufanisi na asilimia 52 waliripoti mzigo mdogo wa akili kuliko mitihani ya jadi. Karatasi zote mbili zinapima kukubalika badala ya kujifunza.
 
+**AI kama ngazi ya msaada ya vifaa kwa mdomo wa moja kwa moja unaosimamiwa na binadamu.** Mpangilio wa tatu humweka mkufunzi kama mthamini na kutumia AI kufanya mazoezi ya jozi yawezekane. Katika [[onodipe-enhance-not-replace-ai-classroom-2026|kozi za takwimu za biashara za Onodipe na wenzake (2025)]], mdomo wa moja kwa moja wa Zoom wa mtu mmoja kwa mmoja haukuweza kumfikia kila mwanafunzi ndani ya kikomo cha muda, kwa hivyo wanafunzi walifanya kazi katika jozi za vyumba vya kujitenga na ilani iliyopangwa ya ChatGPT inayoshughulikia aina za maswali ambayo mtihani ungeuliza, huku mkufunzi akizunguka vyumba kuchunguza kufikiri. Karatasi inaripoti vifaa na upungufu wa mzigo wa mkufunzi lakini hakuna kulinganisha kwa matokeo, kwa hivyo ni ubuni wa kujaribiwa badala ya ushahidi kuwa mazoezi yaliyopatanishwa na AI yanahifadhi kile mdomo unachothibitisha. Kivutio chake ni kwamba inalenga kizuizi cha upangaji na saa za mawasiliano ambacho Fenton anakitaja bila kuendesha kiotomatiki utoaji au upangaji.
+
 **Ushahidi wa mdomo kama utetezi badala ya uchunguzi.** [[tool-invariant-framework-agentic-ai|Mfumo wa tathmini usio na mabadiliko ya zana]] hufunga dodoso za ndani ya darasa bila AI na utetezi wa mdomo wa dakika kumi ya kazi zilizosaidiwa na AI zenye maelezo yaliyoondolewa, zilizopangwa kwenye ufahamu wa msimbo, ufahamu wa mbinu, istilahi, tafsiri na uthibitishaji, ukitaka uthibitishaji kupitisha bila kujali jumla. Muundo unadaiwa badala ya kuthibitishwa; hesabu ya karatasi yenyewe kwa wanafunzi 15 ni saa mbili na nusu za mawasiliano kwa kila kazi na takribani saa 28 za mawasiliano kwa muhula katika kazi 11 zinazotetelewa.
+
+**Uchunguzi wa sampuli, si ufunikaji kamili.** Deng (2026) anapendekeza kuchunguza sampuli ya bahati nasibu kutoka kazi zilizowasilishwa na mwanafunzi mwenyewe ana kwa ana, chini ya masharti manne ya uaminifu: wachunguzi zaidi ya mmoja, vipindi vilivyorekodiwa na vinavyoweza kukaguliwa, njia ya rufaa, na mshauri ambaye si mthibitishaji ([[deng-certification-consultation-university-teaching-2026|Deng, 2026]]). Ubuni unadaiwa badala ya kujaribiwa, lakini unakabiliana na ukuta wa saa za mawasiliano kwa kuchukua sampuli badala ya kuchunguza kila kitu.
 
 Muundo wa mwingiliano huamua kile kazi ya kuzungumza inayopatanishwa na AI inaweza kuthibitisha. Kazi za mazungumzo za Duolingo English Test, 713 kati yao katika jaribio la awali, zilihitaji uteuzi wa majibu badala ya mazungumzo yanayoitikia, jambo ambalo wakaguzi wanadai kutolinganisha mahitaji ya kiakili ya kazi na kigezo ambacho mtihani unadai kupima ([[ai-second-language-listening-speaking-assessment-2025|Goh na Aryadoust (2025)]]).
 
@@ -85,6 +96,7 @@ Hakuna muundo unaoshikilia nafasi isiyobadilika katika mabadilishano haya: uonek
 
 Sababu ya uadilifu ya mdomo pia ina kikomo cha muda: [[corbin-ai-glasses-wearable-ai-assessment-2026|Corbin et al. (2026)]] wanadai kwamba miwani na vipokea sauti vya AI vinaweza kuwasilisha vidokezo vya siri vya wakati halisi ndani ya viva ya moja kwa moja, kwa kuwa AI inayovaliwa haizalishi mabadiliko ya mtazamo au ishara inayotambulika, hivyo viva za mwingiliano haziko tena salama.
 
+- **Mazungumzo yanayopangwa na mashine huwa laini pale mhoji anapotoa ngazi za msaada.** [[challen-conversational-assessment-chat-exams-2026|Challen na Zilles (2026)]] walitenganisha mhoji asiyeona [[rubrics|rubriki]] na mthamini aliyefichwa; upangaji upya wa kipofu wa majaribio 40 ulikubaliana kwa asilimia 35 na ukatoa alama ya juu mara mbili pale mthamini aliyetumika alipoitoa mara 20.
 ## Dhana Potofu za Kawaida
 
 - **"Tathmini ya mdomo haiwezi kupanuka."** Katika [[code-review-genai-cs1|masudio ya ukaguzi wa msimbo wa mdomo wa CS1]], **mahojiano ya dakika kumi na tano kila wiki yalibeba asilimia sabini ya alama ya kila kazi**, na uwiano wa herufi zilizopachikwa kwa jumla bado ulibaki na maana. Gharama ni halisi na ubuni unatekelezwa katika kiwango cha kozi.

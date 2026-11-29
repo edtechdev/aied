@@ -9,13 +9,17 @@ audience: [instructors, learners, instructional designers, administrators]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/pedagogical-partnerships
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [pedagogy, collaborative-learning, agency, self-directed-learning, curriculum-design, learning-design, assessment, authentic-assessment, teacher-role, student-engagement, student-experience, educational-policy-ai, governance, equity-in-ai-education, inclusive-learning, human-ai-collaboration, student-ai-interaction, generative-ai]
 connected_articles: [guided-inquiry-genai-course-policy-2026, lo-co-creating-custom-gpts-sap-2026, williams-ingle-assessment-co-creation-ai-2025, matthews-five-guiding-principles-ai-sap-trust-2025, chang-co-designing-ai-youth-relational-privacy-2025, fawns-entangled-pedagogy-genai-students-2026, anastasia-shared-agency-partnership-framework-2026, maybee-disruptive-partnerships-sap-2025, student-centered-genai-responsible-framework-2026, zangari-student-created-ai-agents-codesigned-instruction-2026]
@@ -62,7 +66,7 @@ Mwinuko wa ushirikiano wa mbinu za kufundisha na AI ni mmoja wa mikondo inayoong
 
 - **Uundaji pamoja kwa kiwango kikubwa, unaopimwa kwa tahadhari.** Katika kozi ya ubuni wa programu ya wanafunzi 710, wanafunzi walijenga [[intelligent-tutoring|mwalimu wa AI]] kwa ajili ya mwenza wao badala ya kuitumia. Uhuru wa ubuni ulikuwa mada kuu chanya (asilimia 22.3) na maelekezo yasiyo wazi malalamiko ya juu (asilimia 23.7), lakini kujifunza kwao kulihusiana na alama za dodoso kwa r = 0.161 hadi 0.315 tu na ubuni haukuwa na kikundi cha kudhibiti ([[zangari-student-created-ai-agents-codesigned-instruction-2026|Zangari et al. (2026)]]). Kujenga zana ni mbinu ya kufundisha inayowezekana na, kwa ushahidi huu, isiyothibitishwa, ndiyo sababu hoja yake inakaa juu ya shughuli ya ubuni badala ya faida za matokeo.
 
-- **Uundaji pamoja wa darasa zote, unaotathminiwa na [[self-assessment|tathmini binafsi]].** Programu ya kwanza ya masomo ya habari ilikuwa na wanafunzi na watawalimu wakibini pamoja malengo na sera za kozi katika wiki ya kwanza na kuzirudia katika muhula, huku wanafunzi wakijipatia alama wenyewe na vikundi vyao dhidi ya malengo ya kibinafsi, malengo ya timu na rubriki ya pamoja badala ya bidhaa za mwisho ([[maybee-disruptive-partnerships-sap-2025|Maybee, LeGrand na Fundator (2025)]]).
+- **Uundaji pamoja wa darasa zote, unaotathminiwa na [[self-assessment|tathmini binafsi]].** Programu ya kwanza ya masomo ya habari ilikuwa na wanafunzi na watawalimu wakibini pamoja malengo na sera za kozi katika wiki ya kwanza na kuzirudia katika muhula, huku wanafunzi wakijipatia alama wenyewe na vikundi vyao dhidi ya malengo ya kibinafsi, malengo ya timu na [[rubrics|rubriki]] ya pamoja badala ya bidhaa za mwisho ([[maybee-disruptive-partnerships-sap-2025|Maybee, LeGrand na Fundator (2025)]]).
 - **Uundaji pamoja katika tathmini na AI.** Ushirikiano wa wanafunzi-wataalam umetathmini pamoja matokeo ya AI katika tathmini za kozi na kubini pamoja vigezo vya kutathmini, ikiboresha uelewa wa faida na mipaka ya AI na kusaidia [[self-regulated-learning]] ([[williams-ingle-assessment-co-creation-ai-2025]]).
 - **Ushirikiano kuhifadhi uaminifu wa mbinu za kufundisha.** Mbele ya kutokuwa na uhakika unaosababishwa na AI na "ai-aibu," mazoezi ya ushirikiano yanayolima *uaminifu wa mbinu za kufundisha* — uhusiano wa kujifunza wa kujiamini, wa kubadilishana, ulio wazi kwa kutokuwa na uhakika na unaelekezwa pamoja kupitia mazungumzo — yanatoa njia ya kudumisha kiini cha mahusiano cha elimu ([[matthews-five-guiding-principles-ai-sap-trust-2025]]).
 - **Vijana kama waundaji wakuu wa mifumo ya AI.** Mbinu za ubini za ushiriki zinawahusisha wanafunzi waliotengwa kihistoria kama washirika katika kubini mifumo ya AI ambayo itaathiri madarasa yao, zikionyesha thamani za wanafunzi na [[ethics|maadili]] yao ([[chang-co-designing-ai-youth-relational-privacy-2025]]).

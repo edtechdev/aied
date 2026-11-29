@@ -8,13 +8,17 @@ page_kind: [evaluation]
 confidence: high
 methods: [usability-research]
 translation_of: concepts/usability-research
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [research-methods-aied, qualitative-research, human-ai-collaboration, student-experience, ai-ed-evaluation, learning-design, design-thinking, intelligent-tutoring]
 connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivemath-2025, supplynet-visual-exploratory-learning, anvil-ai-educational-animations, code-anchor-multi-view-visualization, learn-framework-responsible-genai-pbl-2026, feedback-futures-genai, llm-chatbots-cs-multiple-choice, conversational-ai-agents-umbrella-review-2026]
@@ -50,7 +54,7 @@ Utafiti wa utekelezaji na wa UX unajibu maswali kama: Je, wanafunzi wanaweza kuf
 - **Mwingiliano wa binadamu–robota na wa [[conversational-ai|AI ya mazungumzo]].** [[icub-humanoid-storytelling-llm-hri-2025|Somo la hadithi ya robota ya binadamu]] ni somo la wazi la utekelezaji wa mwingiliano unaoendeshwa na [[llm]]; [[conversational-ai-agents-umbrella-review-2026|mapitio ya mwanya ya mawakala wa mazungumzo ya AI]] yanabainisha utekelezaji na ubora wa mwingiliano kama mada inayojirudia.
 - **Ubuni na uboreshaji.** Matokeo ya utekelezaji hulisha ubuni unaojirudia (ona [[design-thinking]] na [[learning-design]]), na kuboresha zana kabla au pamoja na upimaji wa ufanisi.
 - **Kifaa kimoja katika miktadha mingi, na kizingiti cha paa kinachokizuia.** [[mendonca-llm-feedback-perceived-usefulness-programming-2026|Mendonça et al. (2026)]] walishikilia uwanja, kazi, na kifaa kuwa thabiti wakati kiwango cha kieledu kilitofautiana, hivyo viwango 144 vya wanafunzi kuhusu majibu 893 ya maoni na ripoti 237 vinalinganisha miktadha badala ya taaluma — na ufaa unaoonekana pekee ndicho kilichotofautiana kati ya viwango. Somo pia linataja kikomo cha aina hii ya tathmini ya mtumiaji: asilimia 72.2 hadi 86.4 ya wanafunzi walipata wastani wa angalau 4 ya 5, na waandishi wanataja kuwa tofauti zao zisizo na umuhimu hazithibitishi usawa kwa sababu hakuna mpaka uliowekwa mapema.
-- **Ubuni wa wanaoratingi umeripotiwa kama sehemu ya matokeo.** [[bespoke-industry-personalized-lecture-videos-2026|Puech et al. (2026)]] waliwafanya wataalam 25 wa uwanja unaolingana kuhukumu mihadhhara 92 iliyozalishwa upya dhidi ya rubriki iliyoegemezwa kwenye "ubora wa mhadhara wa kawaida wa [[online-teaching-and-learning|MOOC]]," wakigawa kila video kwa mkaguzi mmoja (k = 1) ili kusambaza jopo kwenye sehemu kubwa zaidi ya mkusanyiko badala ya kukusanya ratingi zinazojirudia. Kubadilishana kunamfanywa kama mfano badala ya kufichwa: mfano wa kukamatia-kubahatisha unahusisha asilimia takribani 35 ya tofauti iliyosalia na mkaguzi (ICC = 0.35) na vipindi vinajikusanya kwa mkaguzi, ambavyo ndivyo jopo la wataalam linaweza kuripoti "asilimia 87 yakiwa juu au juu ya kizingiti" na upeo unaoaminika.
+- **Ubuni wa wanaoratingi umeripotiwa kama sehemu ya matokeo.** [[bespoke-industry-personalized-lecture-videos-2026|Puech et al. (2026)]] waliwafanya wataalam 25 wa uwanja unaolingana kuhukumu mihadhhara 92 iliyozalishwa upya dhidi ya [[rubrics|rubriki]] iliyoegemezwa kwenye "ubora wa mhadhara wa kawaida wa [[online-teaching-and-learning|MOOC]]," wakigawa kila video kwa mkaguzi mmoja (k = 1) ili kusambaza jopo kwenye sehemu kubwa zaidi ya mkusanyiko badala ya kukusanya ratingi zinazojirudia. Kubadilishana kunamfanywa kama mfano badala ya kufichwa: mfano wa kukamatia-kubahatisha unahusisha asilimia takribani 35 ya tofauti iliyosalia na mkaguzi (ICC = 0.35) na vipindi vinajikusanya kwa mkaguzi, ambavyo ndivyo jopo la wataalam linaweza kuripoti "asilimia 87 yakiwa juu au juu ya kizingiti" na upeo unaoaminika.
 
 ## Uhusiano na familia nyingine za utafiti
 

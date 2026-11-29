@@ -24,7 +24,7 @@ ai_assist:
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
 
-Unaomba maswali ishirini kutoka madokezo yako ya muhadhara. Yanarudi pamoja na funguo za majibu, maelezo, lebo za ugumu na makundi ya tasnonomia ya Bloom, katika hati iliyopangwa inayoonekana kama imekamilika. Jina lako linakaribia kuwekwa juu yake.
+Unaomba maswali ishirini kutoka madokezo yako ya muhadhara. Yanarudi pamoja na funguo za majibu, maelezo, lebo za ugumu na makundi ya [[bloom-taxonomy|tasnonomia ya Bloom]], katika hati iliyopangwa inayoonekana kama imekamilika. Jina lako linakaribia kuwekwa juu yake.
 
 Jibu fupi: maswali yaliyozalishwa ni watahiniwa, si tathmini. Tatua kila moja mwenyewe, hakiki kipengele kinachohitaji mwanafunzi afanye kwa kweli, na tambua jinsi wanafunzi wanavyojibu kabla hakijahesabiwa. Katika tafiti mbili kubwa zaidi, ishara ya kuvutia si kwamba uzalishaji unafanya kazi bali ni wapi unashindwa. Uzalishaji wa kurudia ndani ya mtiririko wa kazi maalum wa kozi ulizalisha mitihani ya chaguo-msingi inayoweza kutumika katika madarasa 71 ya chuo ([[assessing-quality-ai-generated-exams-field-2025|Isley na wenzake, 2025]]). Katika ukaguzi wa sayansi ya data wa maswali 311 yaliyotumika, lebo za ugumu za mfano zilifuata viwango vya Bloom vilivyozalishwa pamoja nazo karibu kikamilifu (Spearman ρ = 0.90) huku zikifuata kile wanafunzi walichopata kwa ρ = 0.06 ([[student-llm-use-ai-question-difficulty-data-science-2026|An na Wang, 2026]]). Lebo ilikuwa maelezo ya kidokezo, si kipimo cha kipengele.
 
@@ -60,7 +60,7 @@ Hakiki upatanisho baadaye: kujibu kunatoa ushahidi kwa matokeo yaliyokusudiwa, a
 
 Soma maneno kama mwanafunzi angesomevyo. Je, taarifa inayohitajika ipo, na utata usiohusiana na dhana yako umeondolewa?
 
-Angalia chaguo na kanuni za upaaji wa alama pamoja. Je, vichocheo vya udanganyifu vinawezekana na vinatofautiana kutoka kwa kila kimoja na kutoka kwa ufunguo, na ufunguo unatambua majibu mbadala halali ambayo rubriki yako ingeyapa alama?
+Angalia chaguo na kanuni za upaaji wa alama pamoja. Je, vichocheo vya udanganyifu vinawezekana na vinatofautiana kutoka kwa kila kimoja na kutoka kwa ufunguo, na ufunguo unatambua majibu mbadala halali ambayo [[rubrics|rubriki]] yako ingeyapa alama?
 
 Hatimaye, uliza kipengele kinamwacha nje nani. Mzigo wa kusoma, muktadha wa kitamaduni, michoro na mpangilio vinaweza kuweka mahitaji yasiyohusiana na matokeo. Kwa mwanafunzi wa lugha nyingi au mwenye ulemavu, kipengele kinachothawabisha kusoma kwa haraka kinapima kitu usichokikusudia, na [[differential-effects-across-learner-groups|utendaji wa vikundi vidogo]] ndipo hilo linapoonekana.
 

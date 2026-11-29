@@ -2,13 +2,14 @@
 title: "Nitafanya jinsi gani ili kujumuisha Ujuzi wa AI katika Kozi Yangu?"
 created: "2026-10-13T05:26:00-04:00"
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
+connected_podcasts: [friction-is-your-friend]
 weight: 86
 audience: [instructors, instructional designers]
 foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
 level: [higher ed]
 translation_of: faqs/incorporating-ai-literacy
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:39:42-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -20,7 +21,7 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
-updated: "2026-11-15T16:26:08-05:00"
+updated: "2026-11-29T03:40:00-05:00"
 type: faq
 ---
 
@@ -68,7 +69,7 @@ Muundo unaostahili kujengewa kazi ni matokeo yanayowezekana lakini hayakamiliki 
 
 Chukulia hilo kama uwezo unaoufundisha, kwa sababu hauji pamoja na maarifa ya somo. Katika muunganiko wa elimu ya kompyuta, wanafunzi walifanya vibaya zaidi kwa kiasi kikubwa katika kurekebisha msimbo uliozalishwa na AI kuliko katika kazi za [[summative-assessment|mtihani]] wa programu za kawaida. Huo ni ushahidi wa moja kwa moja kwamba kutathmini na kurekebisha matokeo hakuhamishwi kiotomatiki kutoka ujuzi wa jumla wa kitawaaluma, na kwamba bila mafunzo wanafunzi watawasilisha kazi isiyo sahihi bila kugundua. Mapitio yanaingiza hili katika mfumo wake wa VIE (Uthibitishaji, Utekelezaji, Usawa) na wanahoji kwamba kujihusisha kwa kina kunapaswa kuwa sehemu inayopimwa na inayoonekana ya kazi ya mwanafunzi, wakiuita "utaratibu wa pamoja unaounganisha kila afua yenye matokeo katika mkusanyiko."
 
-Toleo la kivitendo: mstari mmoja wa vigezo kwa kosa ulilotarajia wanalinasa, mmoja kwa urekebishaji, mmoja kwa uhalali wa hoja. Ikiwa ukosoaji hauna alama, unapata sentensi tatu mlangoni wakati wa kutoka.
+Toleo la kivitendo: mstari mmoja wa [[rubrics|vigezo]] kwa kosa ulilotarajia wanalinasa, mmoja kwa urekebishaji, mmoja kwa uhalali wa hoja. Ikiwa ukosoaji hauna alama, unapata sentensi tatu mlangoni wakati wa kutoka.
 
 ## Ifanye mahususi kwa taaluma yako, na urudie
 

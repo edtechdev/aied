@@ -8,13 +8,17 @@ technology: [generative-ai]
 discipline: [stem education]
 confidence: high
 translation_of: concepts/inquiry-based-learning
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [problem-based-learning, project-based-learning, active-learning, critical-thinking, metacognition, self-regulated-learning, scaffolding, cognitive-offloading, generative-ai, llm, stem-education, collaborative-learning, higher-ed, k-12, productive-failure]
 connected_articles: [jiang-chatgpt-inquiry-steam-review-2026, dai-chatbots-problem-posing-primary-2026, luo-ibl-patterns-llm-bloom-2026, mujib-ai-ibl-creative-math-2026, zhao-genai-higher-order-thinking-meta-2026, niri-steam-ai-literacy-review-2026, kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, lukesova-clue-before-correction-2026, ai-supported-inquiry-photosynthesis-respiration-2026, ai-information-extraction-undergraduate-thesis-2026, ai-assisted-inquiry-ssi-climate, geoscience-field-learning-genai-2026, facilitator-vs-ai-mediated-pbl-pharmacology-2026, yahya-generative-ai-inquiry-based-learning-review-2026]
@@ -57,7 +61,7 @@ Kujifunza kwa uchunguzi kinazingatia maswali yanayoendeshwa na mwanafunzi na mch
 
 Muundo wa IBL unaoelekezwa na maswali na unaozingatia mchakato ni nyenzo halisi ya matumizi ya AI ya uzalifu: wanafunzi hujifunza *pamoja* na AI kama mshirika badala ya *kutoka* kwake kama mbadala. Ushahidi wa hifadhi ya maarifa unakusanyika kwenye msongo wa msingi — AI inaweza kupunguza ugumu wa upataaji wa taarifa na uundaji wa maswali (ikipunguza [[cognitive-offloading|mzigo wa kiakili]] na kuruhusu [[reflection|tafakari]] ya kina), lakini bila ngazi za msaada za ubuni inahatarisha kutegemea kupita kiasi na kupuuza ufahamu wa kiwango cha juu. Jukumu la mwelekezi, ubuni wa ngazi za msaada, na ufundishaji mahususi wa ujuzi wa kutathmini ni vifaa vinavyodhamiria kama AI inaongeza kina au inachukua nafasi ya uchunguzi.
 
-Utafiti mmoja unachukua nafasi ya mwelekezi badala ya kuongeza zana kando yake. Katika kozi ya famakolojia ya wiki nne, wanafunzi 136 wa mwaka wa pili wa tiba waligawanywa kati ya kujifunza kwa msingi wa matatizo kunaoongozwa na mwelekezi na kunaoongozwa na AI. Mikono yote miwili ilipata maendeleo makubwa kwenye majaribio ya chaguo-msingi kabla/baada na tofauti kati ya vikundi haikuwa na umuhimu (p = 0.474), lakini vikundi vilivyoongozwa na mwelekezi vilipata alama za juu kwenye ufikiri mahususi (14.75 dhidi ya 13.09, p < 0.001) na kwenye rubriki ya [[group-work|tathmini ya kikundi]] (26.51 dhidi ya 24.74, p = 0.035) ([[facilitator-vs-ai-mediated-pbl-pharmacology-2026|Shetty na Rao, 2026]]). Matokeo ya uchunguzi yaligawanyika kwa aina: maarifa ya maudhui yalistahimili ubadilishaji na mchakato wa hoja haukustahimili, ambayo ndiyo maana ya kusema mwelekezi ndiye kigezo.
+Utafiti mmoja unachukua nafasi ya mwelekezi badala ya kuongeza zana kando yake. Katika kozi ya famakolojia ya wiki nne, wanafunzi 136 wa mwaka wa pili wa tiba waligawanywa kati ya kujifunza kwa msingi wa matatizo kunaoongozwa na mwelekezi na kunaoongozwa na AI. Mikono yote miwili ilipata maendeleo makubwa kwenye majaribio ya chaguo-msingi kabla/baada na tofauti kati ya vikundi haikuwa na umuhimu (p = 0.474), lakini vikundi vilivyoongozwa na mwelekezi vilipata alama za juu kwenye ufikiri mahususi (14.75 dhidi ya 13.09, p < 0.001) na kwenye [[rubrics|rubriki]] ya [[group-work|tathmini ya kikundi]] (26.51 dhidi ya 24.74, p = 0.035) ([[facilitator-vs-ai-mediated-pbl-pharmacology-2026|Shetty na Rao, 2026]]). Matokeo ya uchunguzi yaligawanyika kwa aina: maarifa ya maudhui yalistahimili ubadilishaji na mchakato wa hoja haukustahimili, ambayo ndiyo maana ya kusema mwelekezi ndiye kigezo.
 
 ### Kushindwa kwa uzalifu na uchunguzi
 

@@ -1,6 +1,6 @@
 ---
 title: Kusini ya Dunia
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T03:40:00-05:00"
 created: "2026-10-13T06:20:00-04:00"
 type: concept
 foundations: [ai-literacy]
@@ -9,7 +9,7 @@ ethics: [culturally-relevant-pedagogy, equity-in-ai-education, global-south]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/global-south
-source_updated: "2026-11-19T09:45:00-05:00"
+source_updated: "2026-11-24T10:25:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -21,8 +21,12 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
 connected_concepts: [differential-effects-across-learner-groups, equity-in-ai-education, generative-ai, culturally-relevant-pedagogy, ai-literacy, higher-ed, k-12, inclusive-learning, technology-acceptance-model, benchmark]
-connected_articles: [genai-assessment-african-higher-education-review-2026, adeniranye-ai-integration-nigerian-higher-education-2026, nguyen-genai-global-south-review-2026, socio-cognitive-genai-adoption-engineering-2026, connected-ai-lesson-planning-vietnam, iks-instruct-dataset-indian-knowledge, nsmq-riddles-science-math-benchmark, genai-minoritized-knowledges-disability, llm-cultural-relevance-k12, genai-integration-constructivist-higher-ed-bangladesh-2026, khlaif-assistive-genai-visually-impaired-2026, culturally-aware-student-stress-chatbot-2026, el-salvador-ai-tutoring-selection-claim-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, ai-ethical-awareness-ghana-students-2026, teachers-contextual-ethical-reasoning-ai-2026, gouroubera-genai-benin-2026]
+connected_articles: [genai-assessment-african-higher-education-review-2026, adeniranye-ai-integration-nigerian-higher-education-2026, nguyen-genai-global-south-review-2026, socio-cognitive-genai-adoption-engineering-2026, connected-ai-lesson-planning-vietnam, iks-instruct-dataset-indian-knowledge, nsmq-riddles-science-math-benchmark, genai-minoritized-knowledges-disability, llm-cultural-relevance-k12, genai-integration-constructivist-higher-ed-bangladesh-2026, khlaif-assistive-genai-visually-impaired-2026, culturally-aware-student-stress-chatbot-2026, el-salvador-ai-tutoring-selection-claim-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, ai-ethical-awareness-ghana-students-2026, teachers-contextual-ethical-reasoning-ai-2026, gouroubera-genai-benin-2026, ma-ai-medical-education-lmic-2026]
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -61,6 +65,7 @@ Utafiti wa kawaida wa AI na wa teknolojia ya elimu umeelekezwa kihistoria na dat
 
 - **Usawa ni kipimo kisichochunguzwa zaidi katika mikanda yote.** [[meta-analysis-systematic-review|Mapitio ya PRISMA-ScR]] ya masudio 75 ya Kusini ya Dunia (2022–2025) yaligundua usawa kuwa kipimo kisichochunguzwa zaidi katika maeneo yake matano licha ya umuhimu wake kwa elimu ya ujumuishaji, na yaliripoti pengo kati ya msimamo wa maadili ulioelezwa na wanafunzi na tabia yao ([[nguyen-genai-global-south-review-2026|Nguyen & Perkins, 2026]]).
 
+- **Msingi wa ushahidi wa elimu ya matibabu umejikita katika nchi mbili.** Mapitio ya kina ya AI katika elimu ya matibabu katika nchi zenye kipato cha chini na cha kati yalichunguza rekodi 8,136 hadi masudio 33, huku manne tu yakitoka nchi zenye kipato cha chini na China na India zikichangia idadi kubwa zaidi ([[ma-ai-medical-education-lmic-2026|Ma et al. (2026)]]). Waandishi wanabainisha [[research-methods-aied|muundo wao wa utafutaji]] wa Kiingereza pekee kama sababu inayowezekana ya ukosefu huo wa usawa, na wanakataa kupanga nchi kwa matumizi ya AI ya kitaifa kwa sababu mazingira ya sera na uwekezaji wa umma hayakupimwa kwa uthabiti.
 ## Athari
 
 Kuzingatia miktadha ya Kusini ya Dunia kunahitaji kuenda zaidi ya kudhani kuwa mifano na vigezo vya Magharibi vinahamishika moja kwa moja. Inahitaji data zilizojengwa mahali pa kitu, [[pedagogy]] inayofaa kitamaduni, viwango vya tathmini vinavyozingatia jamii, na utafiti unaochukua maarifa ya maisha na ya jamii ya wanafunzi kama yenye mamlaka — yakilingana na miundo kama kujifunza AI kwa msingi wa jamii na utafiti wa [[technology-acceptance-model|kukubalika kwa teknolojia]] uliobadilishwa kuendana na masharti ya mahali pa kitu.

@@ -9,13 +9,17 @@ discipline: [language learning]
 level: [higher ed]
 confidence: high
 translation_of: concepts/eportfolio
-source_updated: "2026-11-04T11:20:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [assessment, authentic-assessment, formative-assessment, feedback, feedback-literacy, generative-ai, self-regulated-learning, metacognition, student-engagement, language-learning, higher-ed, reflection]
 connected_articles: [ni-lam-multiliteracies-ai-portfolio-2026, sutama-chatgpt-eportfolio-speaking-2026, responsible-assessment-ai-era-stanford-2026, zhan-boud-du-authentic-assessment-scoping-review-2025, beyond-detection-authentic-assessment-ai-2025, elsayed-pedagogical-symbiosis-posthuman-learner, pbl-structural-conditions-ai-2026, learn-framework-responsible-genai-pbl-2026]
@@ -45,21 +49,11 @@ Utafiti wa hifadhi hii ya maarifa unaonyesha kuwa kasha za kielektroniki zinazid
 - **ChatGPT + kasha la kielektroniki kwa [[language-learning|kujifunza lugha]].** [[sutama-chatgpt-eportfolio-speaking-2026|Laksana et al. (2026)]] wanachanganya ChatGPT na tathmini ya kasha la kielektroniki (mfano wa CEA) kwa kuzungumza kwa EFL: MANOVA ilionyesha mafanikio makubwa yenye umuhimu katika utendaji wa kuzungumza (F(1)=48.554, p<.001) na [[feedback-literacy|ujuzi wa maoni]] (F(1)=16.135, p<.001), huku kasha za kielektroniki zikisaidia uwezo wa kuzungumza na [[metacognition|uwezo wa metaji]] wa kutumia maoni kwa ufanisi.
 - **Kasha kama mkakati wa tathmini wa zama za AI.** [[responsible-assessment-ai-era-stanford-2026|Responsible assessment (2026)]] inatetea kuhamia kutoka majaribio ya mara moja hadi **tathmini endelevu iliyojengeka kwa kutumia kasha** na mbinu zinazotegemea uwezo. [[pbl-structural-conditions-ai-2026|Rowe (2026)]] anataja kasha (pamoja na utetezi wa mdomo na mazoezi yanayotazamwa) kama majibu ya sehemu ya tatizo wazi la tathmini katika kiwango kikubwa wakati bidhaa-kama-kiashiria imepasuka.
 - **Kasha kama alama za kujifunza zinazoweza kutathminiwa.** [[learn-framework-responsible-genai-pbl-2026|Uden & Hwang (2026)]] wanatumia **kasha binafsi za kujifunza** kama mbinu ya mfumo wa LEARN — alama za kujifunza zinazoweza kutathminiwa (kasha, ufichuzi wa matumizi ya AI) ambazo hufanya utegemezi wa AI kuwa wa uwazi na unaoweza kukaguliwa.
-- **Kasha za ushirikiano kwa wanafunzi wa mseto.** [[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]] anapendekeza **Kasha la Ushirikiano (Symbiotic Portfolio)** kwa mwanafunzi wa baada ya binadamu/mseto, linalotathminiwa kwa rubriki ya vigezo vitano (Mazungumzo ya Kizalishaji, Ukaguzi wa Maarifa, Tafakari Mahususi, n.k.) — mfano wazi wa kutathmini kazi ya ushirikiano ya binadamu+AI.
+- **Kasha za ushirikiano kwa wanafunzi wa mseto.** [[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]] anapendekeza **Kasha la Ushirikiano (Symbiotic Portfolio)** kwa mwanafunzi wa baada ya binadamu/mseto, linalotathminiwa kwa [[rubrics|rubriki]] ya vigezo vitano (Mazungumzo ya Kizalishaji, Ukaguzi wa Maarifa, Tafakari Mahususi, n.k.) — mfano wazi wa kutathmini kazi ya ushirikiano ya binadamu+AI.
 
 ## Kwa nini kasha za kielektroniki ni muhimu kwa muunganishaji wa AI
 
 Kwa sababu kasha za kielektroniki zinaweka mbele **mchakato, tafakari, na ufahamu ulioonyeshwa** badala ya bidhaa moja ya mwisho, zinashughulikia moja kwa moja tatizo kuu la AI: wakati AI inaweza kutengeneza bidhaa iliyosuguliwa, bidhaa haitoki tena ushahidi wa ushirikiano uliokuwa nyuma yake. Kasha za kielektroniki huhamisha tathmini kuelekea ushahidi unaodumu — rasimu, marekebisho, alama za kufikiri, na [[self-assessment|tathmini binafsi]] ya tafakari — huku AI yenyewe ikiweza kusaidia katika kutoa maoni, [[scaffolding|kutoa ngazi za msaada]] za tafakari, na (kwa ubuni unaofaa wa rubriki) kusaidia tathmini. Hii inafanya kasha za kielektroniki ziwe nguzo ya [[authentic-assessment|tathmini halisi]], [[formative-assessment|tathmini ya kujifunza]], na [[process-oriented-assessment|tathmini inayotegemea mchakato]] katika zama za [[generative-ai|AI ya kizalishaji]], na nyumba ya asili ya [[feedback-literacy|ujuzi wa maoni]] na [[self-regulated-learning|kujifunza kwa kujidhibiti]].
-
-## Dhana Potofu za Kawaida
-
-**"Kasha la kielektroniki ni folda ya kidijitali ya kazi zilizokamilika."** Thamani ya tathmini inatokana na kunasa *mchakato*, yaani kufikiri, kuandaa rasimu, marekebisho na tafakari, badala ya bidhaa ya mwisho. Ndio sababu hasa kasha za kielektroniki ni thabiti kwa AI kwa kiwango cha kulinganisha: pale bidhaa inapoweza kuzalishwa, tathmini iliyojengwa juu ya mchakato huhifadhi ushahidi ambao tathmini iliyojengwa juu ya bidhaa imeupoteza.
-
-**"AI inafanya kasha za kielektroniki kuwa rahisi kughushi kama insha."** Hali ya kushindwa ni tofauti na ushahidi unaonyesha muundo ukielekea upande mwingine. Kuchanganya ChatGPT na tathmini ya kasha la kielektroniki (mfano wa CEA) katika uongeleaji wa EFL kulizalisha faida kubwa katika utendaji wa uongeleaji (**F(1) = 48.554, p < .001**) na [[feedback-literacy|ujuzi wa maoni]] (**F(1) = 16.135, p < .001**), huku kasha za kielektroniki zikisaidia tabaka la tafakari. Kasha halikuwa kiungo dhaifu baada ya AI kuongezwa kwenye kozi; lilibeba tathmini.
-
-**"Matokeo makubwa ya vigezo vingi yanathibitisha kuwa kasha lilikuwa kiungo tendaji."** Yanathibitisha kuwa mchanganyiko ulisogeza matokeo. Utafiti ulichanganya zana ya AI, muundo wa kasha na kazi za uongeleaji, na muundo wa aina hiyo hauwezi kutenga ni kipengele gani kilizalisha faida. Dai linaloweza kutetewa ni kuhusu mchanganyiko, na tahadhari ya [[learning-gains|faida za kujifunza]] inatumika: faida zilizoripotiwa zinahitaji kufuatiliwa hadi kwenye kipengele kabla ya kutumika upya.
-
-**"Kasha za kielektroniki zinachukua nafasi ya hitaji la tathmini isiyosaidiwa."** Zinakamilisha hilo. Kasha hutoa ushahidi wa mchakato na ukuaji kwa wakati; hakitoi ushahidi wa kile mwanafunzi anachoweza kufanya bila msaada, na kuchanganya mambo hayo mawili hurejesha tatizo la bidhaa-kama-kiashiria ambalo muundo ulipitishwa kuutatua.
 
 ## Athari kwa mazoezi
 
@@ -77,3 +71,13 @@ Kwa sababu kasha za kielektroniki zinaweka mbele **mchakato, tafakari, na ufaham
 **Kwa watafiti**
 
 - Buni kwa ajili ya kutenga vipengele unaposoma mchanganyiko wa AI na kasha; vinginevyo uwanja hukusanya athari za mchanganyiko ambao hauwezi kuugawanya.
+
+## Dhana Potofu za Kawaida
+
+**"Kasha la kielektroniki ni folda ya kidijitali ya kazi zilizokamilika."** Thamani ya tathmini inatokana na kunasa *mchakato*, yaani kufikiri, kuandaa rasimu, marekebisho na tafakari, badala ya bidhaa ya mwisho. Ndio sababu hasa kasha za kielektroniki ni thabiti kwa AI kwa kiwango cha kulinganisha: pale bidhaa inapoweza kuzalishwa, tathmini iliyojengwa juu ya mchakato huhifadhi ushahidi ambao tathmini iliyojengwa juu ya bidhaa imeupoteza.
+
+**"AI inafanya kasha za kielektroniki kuwa rahisi kughushi kama insha."** Hali ya kushindwa ni tofauti na ushahidi unaonyesha muundo ukielekea upande mwingine. Kuchanganya ChatGPT na tathmini ya kasha la kielektroniki (mfano wa CEA) katika uongeleaji wa EFL kulizalisha faida kubwa katika utendaji wa uongeleaji (**F(1) = 48.554, p < .001**) na [[feedback-literacy|ujuzi wa maoni]] (**F(1) = 16.135, p < .001**), huku kasha za kielektroniki zikisaidia tabaka la tafakari. Kasha halikuwa kiungo dhaifu baada ya AI kuongezwa kwenye kozi; lilibeba tathmini.
+
+**"Matokeo makubwa ya vigezo vingi yanathibitisha kuwa kasha lilikuwa kiungo tendaji."** Yanathibitisha kuwa mchanganyiko ulisogeza matokeo. Utafiti ulichanganya zana ya AI, muundo wa kasha na kazi za uongeleaji, na muundo wa aina hiyo hauwezi kutenga ni kipengele gani kilizalisha faida. Dai linaloweza kutetewa ni kuhusu mchanganyiko, na tahadhari ya [[learning-gains|faida za kujifunza]] inatumika: faida zilizoripotiwa zinahitaji kufuatiliwa hadi kwenye kipengele kabla ya kutumika upya.
+
+**"Kasha za kielektroniki zinachukua nafasi ya hitaji la tathmini isiyosaidiwa."** Zinakamilisha hilo. Kasha hutoa ushahidi wa mchakato na ukuaji kwa wakati; hakitoi ushahidi wa kile mwanafunzi anachoweza kufanya bila msaada, na kuchanganya mambo hayo mawili hurejesha tatizo la bidhaa-kama-kiashiria ambalo muundo ulipitishwa kuutatua.

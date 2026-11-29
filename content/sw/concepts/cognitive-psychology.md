@@ -6,13 +6,17 @@ pedagogy: [cognitive-psychology, learning-theories, metacognition]
 technology: [generative-ai, intelligent-tutoring, knowledge-tracing]
 confidence: high
 translation_of: concepts/cognitive-psychology
-source_updated: "2026-11-07T12:10:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [behaviorism, constructivist, learning-theories, metacognition, cognitive-offloading, knowledge-tracing, cognitive-diagnosis, student-modeling, intelligent-tutoring, adaptive-learning, personalized-learning, item-response-theory, developmental-psychology, longitudinal-research, distributed-cognition, icap-framework, transfer-of-learning, self-regulated-learning, ai-education, learning-sciences, retrieval-spacing-interleaving]
 connected_articles: [sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-education, cogtax-cognitive-taxonomy, educlaw-bench-pedagogical-llm-agents-2026, nie-personavlm-long-term-personalization-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, fang-human-ai-collaboration-patterns-instructional-design-2026, crediting-assisted-work-inflates-mastery-2026]
@@ -77,6 +81,8 @@ Jaribio la 2026 linatoa upande wa kumbukumbu wa mpaka huo hali halisi ya kushind
 2. **Wakilishe mwanafunzi, si kujibu tu.** Ambatisha [[student-modeling]] ya muundo na [[knowledge-tracing]] kwa mazungumzo ya AI ili mfumo ubadilike na maarifa yaliyobainishwa badala ya kujibu kwa ufasaha lakini bila ufahamu.([[educlaw-bench-pedagogical-llm-agents-2026]])
 3. **Heshimu vikomo vya kumbukumbu ya kazi.** Tumia Nadharia ya Mzigo wa Kiakili kwa uzoefu wa mtumiaji wa AI: punguza mzigo wa nje (msuguano, violesura vilivyopakiwa) huku ukihifadhi kuchakata kwa mzigo unaojenga ([[desirable-difficulties|mapambano yenye tija]], mazoezi ya kurejesha) badala ya kupunguza mahitaji yote ya kiakili.
 4. **Sawazisha metaji.** Kwa sababu [[metacognition]] inadhibiti wanafunzi wanapochagua kupunguza mzigo, kufundisha usawazishaji (kujua kile mtu anaweza kufanya bila msaada) ni jibu la kiakili kwa kutegemea kupita kiasi (tazama [[cognitive-offloading]]).
+
+Maendeleo ni swali tofauti: mifumo hii huchukuliwa kama thabiti, wakati [[developmental-psychology|saikolojia ya ukuaji]] inauliza jinsi inavyobadilika kwa umri na maana yake kwa matumizi ya AI yaliyowekwa kwa makundi ya umri.
 
 ## Dhana Potofu za Kawaida
 

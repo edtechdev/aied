@@ -6,13 +6,17 @@ research_method: [survey]
 confidence: high
 methods: [mixed-methods-research, qualitative-research, quantitative-research, research-methods-aied]
 translation_of: concepts/mixed-methods-research
-source_updated: "2026-11-05T22:30:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [research-methods-aied, qualitative-research, quantitative-research, educational-measurement, learning-gains, theory-development-aied, ai-ed-evaluation, student-experience]
 connected_articles: [genai-over-reliance-learning-2026, t2i-competence-paradox-2026, fouad-bentley-trust-utility-gap-physics-2026, same-ai-different-pathways, genai-feedback-design-multisite-experiment, hazra-safetutors-pedagogical-safety-2026, becker-chatgpt-typology-physics-2026, edtech-privacy-deferral-2026, bluesky-aied-discourse-social-media-analysis-2026]
@@ -73,3 +77,5 @@ Utafiti wa mbinu mchanganyiko upo kati ya mienendo ya [[quantitative-research|ki
 - **"Ushahidi wa uchunguzi na wa mahojiano unaweza kubeba dai la mfumo."** Kuunganisha uchunguzi wa mfumo na majadiliano na watendaji dhidi ya **tathmini ya nasibu ya miaka minne ya wanafunzi 8,708 katika mihula minane**, yenye uwezo wa kugundua athari za **mkengeuko wa kawaida wa 0.05**, kunaonyesha kile ambacho tawi la kina haliwezi kufanya peke yake: kugundua athari ndogo kwa kuaminika. Kuchanganya mbinu si njia ya kuhamisha uwezo kati ya matawi.
 
 - **"Uthibitishaji wa pande tatu unamaanisha mbinu mbili dhaifu hufanya dai imara."** Thamani ya kuunganisha ni kwamba kila tawi hujibu swali tofauti. Ubuni unaoendesha vyote viwili kisha kuripoti ugunduzi wa kina kama uthibitisho wa ule wa kiwango haukufanya uthibitishaji wa pande tatu, umerudia tu.
+
+- **Muunganiko unaweza kuwa kanuni ya kuingiza, si simulizi.** [[liu-auditable-assessment-preservice-2026|Liu (2026)]] alihesabu kipaumbele cha ubunifu upya tu pale kilipotokea katika angalau vyanzo viwili huru kati ya vitano na katika chanzo kimoja kinachohusika na utekelezaji, kwa hivyo mtazamo peke yake haukuweza kukipandisha cheo.

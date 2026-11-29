@@ -58,7 +58,7 @@ Aina ya kushindwa ni rahisi kurudia. [[generative-ai|Chombo cha matumizi ya juml
 
 Muunganisho wa [[ai-ed-evaluation|Tathmini ya AI katika Elimu]] unapendekeza faida ya kujifunza bila msaada, uhifadhi wa baadaye, uhamishaji hadi kazi mpya, ubora wa kufikiri, [[misconceptions|dhana potofu]], unyakuzi wa maoni, na utendaji wa vikundi vidogo. Ushiriki, kuridhika, kumbukumbu za matumizi ya AI, [[self-efficacy|kujiamini kwa uwezo]], na [[technology-acceptance-model|manufaa yanayodhaniwa]] ni vipimo vya pili vinavyofaa na mbadala hafifu wa kujifunza. Mzigo wa kazi na uokoaji wa muda huhesabiwa kama matokeo ya utekelezaji, swali tofauti.
 
-Kiwango cha chini cha ngazi ya darasa ni kipimo cha msingi, hatua, kipimo cha papo hapo baada ya hatua, na kipimo cha baadaye bila msaada. Ongeza hali ya kulinganisha pale unapoweza: mazoea yaliyopo, hakuna AI, AI isiyozuiwa dhidi ya AI yenye kinga, au miundo miwili mbadala. Pima utendaji wenye msaada na bila msaada kwa vyombo tofauti, kwa kuwa rubriki moja itavichanganya.
+Kiwango cha chini cha ngazi ya darasa ni kipimo cha msingi, hatua, kipimo cha papo hapo baada ya hatua, na kipimo cha baadaye bila msaada. Ongeza hali ya kulinganisha pale unapoweza: mazoea yaliyopo, hakuna AI, AI isiyozuiwa dhidi ya AI yenye kinga, au miundo miwili mbadala. Pima utendaji wenye msaada na bila msaada kwa vyombo tofauti, kwa kuwa [[rubrics|rubriki]] moja itavichanganya.
 
 ## Soma namba yoyote kama dhana
 

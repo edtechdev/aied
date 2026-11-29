@@ -10,13 +10,17 @@ page_kind: [evaluation]
 confidence: high
 methods: [design-based-research]
 translation_of: concepts/educational-technology-developers
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [edtech-platform, learning-design, curriculum-design, design-based-research, educational-development, open-source, learning-analytics, intelligent-tutoring, human-in-the-loop-ai, human-ai-collaboration, teacher-ai-competency, technology-acceptance-model, universal-design-for-learning, assessment-validity, ai-ed-evaluation, governance, educational-policy-ai, sustainability, privacy]
 connected_articles: [oatutor-open-source-adaptive-tutor-2023, moodle-ai-tutoring-deep-learning, learnlm-improving-gemini-learning, savvy-student-attention-video-learning, xai-teachers-trust-edtech-recommendations-2026, oneill-presumed-effective-meta-analysis-2026, a4l-analytics-pipeline, stanbkt-bayesian-knowledge-tracing, instructional-agents-multi-agent-course-gen, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, credential-cognitive-stewardship-ai-assessment, reclaiming-epistemic-agency-co-agency-2026, genai-mindtool-generative-learning, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, vocabulary-difficulty-prediction, shen-sustainable-ai-knowledge-base-cs-education-2026, tuo-armada-multi-agent-debate-overreliance-2026]
@@ -40,7 +44,7 @@ Mtengenezaji yuko kiwango kimoja chini ya jukwaa. [[edtech-platform]] inaeleza m
 
 Wadhifa pia unatofautiana na majirani zake. [[learning-design]] na [[curriculum-design]] hubuni kozi kwa kikundi kinachojulikana; mtengenezaji wa teknolojia hubuni bidhaa ambayo kozi nyingi, zinazofundishwa na watu wasio wajua, zitatumia — ambayo ndiyo sababu chaguo za kwanza, uwezo wa kubadilika na nyaraka zabeba uzito wa mbinu za kufundisha. [[educational-development]] inaunga mkono wafanyakazi wa mafunzo wa taasisi kutoka ndani yake; watengenezaji wako nje au kando, wakitoa zana ambazo wafanyakazi hao wanataka watumie. Na [[design-based-research]] ni kiwango cha ushahidi ambacho watengenezaji hawa wanatafutwa kwa kiwango kinachoongezeka kutimiza: ya kurudia, ya miktadha, na inayoripotiwa na mipaka yake yenyewe.
 
-### Nani anajenga AI ya kielimu
+## Nani anajenga AI ya kielimu
 
 **Maabara ya utafiti yanayojenga miundombinu ya umma.** [[oatutor-open-source-adaptive-tutor-2023|OATutor]] ilijengwa katika UC Berkeley kama mfumo wa kwanza wa kufundisha unaobadilika wenye chanzo wazi kabisa juu ya kanuni za [[intelligent-tutoring|ITS]]: msimbo wa leseni ya MIT na maktaba ya aljebra ya Creative Commons, [[knowledge-tracing|ukadiriaji wa ustahiki wa Bayesian Knowledge Tracing]], miundombinu ya majaribio ya A/B na msaada wa LTI. Sababu yake ya kuwepo ni uamuzi wa ubuni — majukwaa ya umiliki yalikuwa yamefunga utafiti wa [[adaptive-learning]] katika mifumo ya kufungwa — na njia yake ya uundaji ni nyingine: waundaji 16 walizalisha kozi ya College Algebra katika miezi sita baada ya masaa 2.27 ya mafunzo.
 
@@ -52,13 +56,13 @@ Wadhifa pia unatofautiana na majirani zake. [[learning-design]] na [[curriculum-
 
 **Wajenzi ndani ya taasisi.** [[moodle-ai-tutoring-deep-learning]] inaingiza ufundishaji wa [[llm|LLM]] katika LMS iliyopo badala ya kutoa zana ya kujitegemea, ikipunguza kizingiti cha kupitishwa ambacho fasihi ya ITS inataja kama sababu mifumo inashindwa katika mazoezi. [[savvy-student-attention-video-learning]] inageukia ishara za makini za [[multimodal|hali nyingi]] kuwa violesura ambavyo walimu wanaweza kusoma kabla ya kutoa video. [[instructional-agents-multi-agent-course-gen|Instructional Agents]] inaendesha hatua tatu za kwanza za ADDIE na mawakala walio na wajibu mahususi, na upunguzaji wake ni somo la ubuni: msingi wa wakala mmoja ulipata alama mbaya zaidi, [[human-ai-collaboration|Full Co-Pilot]] ilishinda Autonomous kwa pointi 0.5–0.9, na hakuna tofauti ya ubora kati ya nyenzo za nyuma ilifanya ile ya bei nafuu kuwa ya kwanza.
 
-### Kile ambacho dai la ubuni linaweza kutegemea
+## Kile ambacho dai la ubuni linaweza kutegemea
 
 **Msingi wa ushahidi ni dhaifu zaidi ya inavyoonekana.** [[oneill-presumed-effective-meta-analysis-2026]] ilikagua meta-analyses 14 zinazodai kuwa AI inaboresha elimu na haikugundua yoyote inayothibitisha madai yake: zote mbili zaidi zilifafanua matibabu kama zana badala ya uingiliaji wa mbinu za kufundisha, 61% ya masudio 59 ya msingi yaliyothibitishwa yalikuwa na matatizo ya uhalali, heterogeneity ilikuwa juu kilipo ripotiwa, uchanganuzi wa moderator ulikuwa na nguvu kidogo, na upendeleo wa kuchapisha haukuthibitishwa kwa njia halali kamwe. [[meta-analysis-systematic-review|Meta-analysis]] iliyofutwa bado ilitajwa kama yenye mamlaka na 60% ya makala za baadaye yaliyochaguliwa. Kwa mtengenezaji, "AI inaboresha kujifunza" ni dai la kategoria ya bidhaa, si ingizo la ubuni.
 
 **Ripoti kutokuwa na uhakika na gharama kamili, si usahihi tu.** Kwa [[stanbkt-bayesian-knowledge-tracing|StanBKT]], hoja ya Bayesian hainunui chochote katika utabiri na inanunua kila kitu katika uwezo wa kusema ni athari zipi zilikuwa za kujiamini. [[shen-sustainable-ai-knowledge-base-cs-education-2026]] inaripoti upunguzaji wa urejeshaji, [[llm-training-and-fine-tuning|mafunzo ya kina]] yanayozingatia quantization, VRAM, nishati kwa kila swali na [[hallucination-risk|uzushi]] uliopimwa dhidi ya nyenzo wazi zilizorejeshwa — pamoja na onyo la waandishi wenyewe kwamba mfumo sio mwalimu aliyehakikishwa. Huo ni nidhamu ya [[ai-ed-evaluation|tathmini]] inayofanya dai la utekelezaji liwe na kutafsirika.
 
-### Kubuni pamoja na walimu na wanafunzi
+## Kubuni pamoja na walimu na wanafunzi
 
 **Maelezo yanapaswa kuzungumza lugha ya mwalimu.** [[xai-teachers-trust-edtech-recommendations-2026]] ilifanya jaribio la ndani-ya-mtu na walimu 41 wa [[chemistry-education|kemia]] kwenye zana ya mapendekezo ya ML: ueleweka, [[trust]] na kupitisha vilihusiana kwa njia chanya, na maelezo yanayoendeshwa na mada katika lugha ya mitaala yalizalisha ueleweka juu zaidi, [[trust-calibration|uaminifu]] uliojifunzwa na kupitisha kuliko maelezo ya umuhimu wa vipengele. Uaminifu pia ulikuwa unaobadilika — walimu kadhaa walisema uzoefu wa darasa tu ungeutatua — na kupitisha kulitegemea kulingana kwa mbinu za kufundisha na kupunguza kazi.
 
@@ -66,16 +70,9 @@ Wadhifa pia unatofautiana na majirani zake. [[learning-design]] na [[curriculum-
 
 **Kubuni pamoja katika kiwango cha taasisi.** [[new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of|AIDA]] katika Open University ilijengwa kupitia masudio sita ya ubuni katika miezi 18 na wanafunzi 498 na wafanyakazi 20. Karibu 20% mwanzoni walikuwa na shaka; baada ya matumizi ya mikono 96% walitaka ibakishwe, na [[rct|RCT]] ya uchunguzi iligundua muda wa matumizi mara mbili lakini hakuna tofauti zenye maana katika data ya michakato ya kujifunza. Vigezo vinavyowezesha vilikuwa vya shirika — uongozi wa juu, ushirikiano wa vitengo mbalimbali, mazoezio yanayoendeshwa na data — pamoja na mapengo katika uwezo wa mawazo ya mifumo.
 
-### Ununuzi, uwazi na baada ya fedha kumalizika
+## Ununuzi, uwazi na baada ya fedha kumalizika
 
 [[shen-sustainable-ai-knowledge-base-cs-education-2026]] inatoa ingizo ambazo uamuzi wa ununuzi unahitaji: sakafu ya vifaa ya VRAM ya GB 12, kizingiti cha usahihi kwa mfano wa darasa la 7B, nishati kwa kila swali, na mpangilio wa chaguo — urejeshaji kwanza (bila huo mfano ulipata 52.3%, chini ya msingi wa TF-IDF), kisha mafunzo ya kina, kisha compression inayozingatia quantization; leseni wazi ni sharti la kutoa corpus eneo la kati. [[reclaiming-epistemic-agency-co-agency-2026]] inaweka uamuzi ule ule kama utawala: mahitaji ya uwazi yanageukia ununuzi kuwa utawala wa maarifa, kupigania na uasili vinaisha masharti, na wilaya zenye uwezo mdogo zaidi zinakabili kizingiti cha juu. [[credential-cognitive-stewardship-ai-assessment]] inaongeza kuwa utawala wa wauzaji ulionekana katika 29% tu ya vifurushi 30 vya sera yaliyokaguliwa, ambavyo vilibainisha kile AI inaweza kufanya kwa urahisi zaidi ya kile ushahidi wa kujifunza uliobaki. [[genai-mindtool-generative-learning]] inaweka swali la ubuni — je, bidhaa inahimiza kujifunza *na* zana au kupunguza kazi ya kiakili — na [[vocabulary-difficulty-prediction]] inaonyesha biashara kwa kiwango kidogo: mfano wa juu wa [[explainable-ai|sanduku jeusi]] (r > 0.91) ulikuwa wa kutafsirika kidogo zaidi ya ule wa kutafsirika (r > 0.77).
-
-## Dhana Potofu za Kawaida
-
-- **"Meta-analysis zinaunga mkono dai la bidhaa."** Haziungi, na sababu ni maalum badala ya suala la kiwango. Ukaguzi wa **meta-analysis 14** zinazodai AI inaboresha elimu uligundua **hakuna iliyohalalisha madai yake**, zote isipokuwa mbili zilishindwa kwa mbinu, na **meta-analysis iliyoondolewa bado ilitajwa kama yenye mamlaka na 60% ya makala za baadaye zilizosampuliwa**. Kuondolewa kulienea kwa kasi zaidi kuliko marekebisho, ambayo inamaanisha maandishi ambayo ramani ya njia ina uwezekano wa kutaja yana madai ambayo uwanja umekwisha yaondoa.
-- **"Kuongeza nukuu na asili kunafanya mfumo uwe wa kuaminika zaidi."** Katika mazingira ya mjadala wa [[agentic-ai|mawakala wengi]], kuongeza nukuu na ishara za mamlaka kwenye msimamo wa AI **kuliongeza kuachana na hukumu sahihi kutoka 15.0% hadi 31.8%**. Asili haikuwa taarifa isiyoegemea upande: ilifanya jibu lisilo sahihi kuwa la kushawishi zaidi. Ishara za uaminifu zinapaswa kuwa ushahidi wa usahihi, si mapambo kuzunguka dai.
-- **"Ubuni wa pamoja na watumiaji unathibitisha ubuni."** Ubuni wa pamoja unajibu swali tofauti na ufanisi. Zana inapobuniwa pamoja na wanafunzi na **96% wanasema wanataka ibaki**, hilo ni ugunduzi kuhusu kukubalika. Kama kujifunza kuliboreshwa ni kipimo tofauti, na vyote viwili vinaweza kuelekeza pande tofauti bila kimoja kuwa kosa.
-- **"Mawakala ni kiwango kijacho cha uwezo."** Upunguzaji wa [[instructional-agents-multi-agent-course-gen|Instructional Agents]] ni mfano kinyume unaofaa: msingi wa wakala mmoja ulipata alama **mbaya zaidi** na usanidi wa Full Co-Pilot **ulishinda** ule wa Autonomous. Uhuru zaidi haukuwa ubuni bora; mpangilio wa co-pilot ulikuwa. Uchaguzi wa usanifu unapaswa kupimwa badala ya kudhaniwa kuwa unaboreka pamoja na uwezo.
 
 ## Maana kwa Mazoezi
 
@@ -90,3 +87,10 @@ Wadhifa pia unatofautiana na majirani zake. [[learning-design]] na [[curriculum-
 
 - Uliza jinsi zana ilipimwa kwenye kazi unayokusudia kuitumia, na kama tathmini ilikuwa ya co-pilot au autonomous. Vyote viwili havibadilishani.
 - Uliza tathmini ilifanyika lini. Madai ya uwezo yanayohusishwa na toleo la mfano lisilotajwa huzeeka haraka na kueleza mfumo ambao hutakuwa unaendesha.
+
+## Dhana Potofu za Kawaida
+
+- **"Meta-analysis zinaunga mkono dai la bidhaa."** Haziungi, na sababu ni maalum badala ya suala la kiwango. Ukaguzi wa **meta-analysis 14** zinazodai AI inaboresha elimu uligundua **hakuna iliyohalalisha madai yake**, zote isipokuwa mbili zilishindwa kwa mbinu, na **meta-analysis iliyoondolewa bado ilitajwa kama yenye mamlaka na 60% ya makala za baadaye zilizosampuliwa**. Kuondolewa kulienea kwa kasi zaidi kuliko marekebisho, ambayo inamaanisha maandishi ambayo ramani ya njia ina uwezekano wa kutaja yana madai ambayo uwanja umekwisha yaondoa.
+- **"Kuongeza nukuu na asili kunafanya mfumo uwe wa kuaminika zaidi."** Katika mazingira ya mjadala wa [[agentic-ai|mawakala wengi]], kuongeza nukuu na ishara za mamlaka kwenye msimamo wa AI **kuliongeza kuachana na hukumu sahihi kutoka 15.0% hadi 31.8%**. Asili haikuwa taarifa isiyoegemea upande: ilifanya jibu lisilo sahihi kuwa la kushawishi zaidi. Ishara za uaminifu zinapaswa kuwa ushahidi wa usahihi, si mapambo kuzunguka dai.
+- **"Ubuni wa pamoja na watumiaji unathibitisha ubuni."** Ubuni wa pamoja unajibu swali tofauti na ufanisi. Zana inapobuniwa pamoja na wanafunzi na **96% wanasema wanataka ibaki**, hilo ni ugunduzi kuhusu kukubalika. Kama kujifunza kuliboreshwa ni kipimo tofauti, na vyote viwili vinaweza kuelekeza pande tofauti bila kimoja kuwa kosa.
+- **"Mawakala ni kiwango kijacho cha uwezo."** Upunguzaji wa [[instructional-agents-multi-agent-course-gen|Instructional Agents]] ni mfano kinyume unaofaa: msingi wa wakala mmoja ulipata alama **mbaya zaidi** na usanidi wa Full Co-Pilot **ulishinda** ule wa Autonomous. Uhuru zaidi haukuwa ubuni bora; mpangilio wa co-pilot ulikuwa. Uchaguzi wa usanifu unapaswa kupimwa badala ya kudhaniwa kuwa unaboreka pamoja na uwezo.

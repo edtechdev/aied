@@ -2,6 +2,8 @@
 title: "Nitabuni Maendeleo ya Walimu ya AI Yatakayobadilisha Mazoezi Vipi?"
 created: "2026-10-13T06:00:00-04:00"
 connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
+connected_videos: [educators-ai-evolution]
+connected_podcasts: [orchestrators-not-sages]
 weight: 65
 type: faq
 foundations: [educational-development, teacher-role, teacher-ai-competency]
@@ -12,7 +14,7 @@ discipline: [teacher education]
 level: [higher ed, k 12]
 institutions: [change-management]
 translation_of: faqs/faculty-development-ai
-source_updated: "2026-11-06T13:59:54-05:00"
+source_updated: "2026-11-20T08:06:12-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -41,7 +43,7 @@ Jambo la msingi kwa mkutano: sanifisha mzunguko wa vikao ambapo kila mshiriki hu
 
 **2.** Weka uthibitishaji, ufichuzi na udhibiti wa hatari kwenye kiolezo cha kazi, mahali vinapotumika, ili mshiriki mwenye wasiwasi awe na mahali pa kuweka wasiwasi huo.
 
-**3.** Tumia masaa kwenye tathmini na rubriki, eneo dhaifu zaidi mwanzoni na lenye faida kubwa zaidi iliyopimwa.
+**3.** Tumia masaa kwenye tathmini na [[rubrics|rubriki]], eneo dhaifu zaidi mwanzoni na lenye faida kubwa zaidi iliyopimwa.
 
 **4.** Endesha [[discipline-specific-aied|makundi maalum kwa taaluma]], kisha tofautisha ndani yao kwa uzoefu.
 

@@ -9,7 +9,7 @@ level: [higher ed]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/community-of-inquiry
-source_updated: "2026-11-07T14:45:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -43,11 +43,11 @@ Mfumo wa Jumuiya ya Uchunguzi unaelezea uzoefu wa kujifunza mtandaoni wenye tham
 - **Uwepo wa kijamii** — uwezo wa washiriki kujitangaza wenyewe kijamii na kihisia, unaoonyeshwa kupitia mawasiliano ya [[affective-computing|kihisia]], mawasiliano ya wazi, na muungano wa kikundi.
 - **Uwepo wa kufundisha** — ubini, urahisishaji, na uelekeo wa michakato ya kiakili na ya kijamii ili kufikia matokeo yenye maana ya kibinafsi na yenye thamani ya elimu, ikijumuisha ubini/mpangilio, urahisishaji wa mazungumzo, na mafunzo ya moja kwa moja.
 
-CoI imetokana na mifumo ya kimapragmatiki ya [[constructivist]] na Dewey: uchunguzi ni wa kijamii, wa kurudia, na unaoendeshwa na ugumu unaohisiwa unaomfanya mtu kutafuta suluhisho.
+CoI imejikita katika [[constructivist]] na mapokeo ya kimapragmatiki ya Dewey: uchunguzi ni wa kijamii, wa kurudia, na unaoendeshwa na ugumu unaohisiwa unaomfanya mtu kutafuta suluhisho.
 
 ## CoI kama mfumo wa kufundisha mtandaoni
 
-CoI ilitoka katika, na inahusishwa zaidi na, [[online-teaching-and-learning]]. Inatoa msamiati wa kutambua *kwa nini* kozi ya mtandaoni inafanya kazi au inashindwa: ushiriki wa chini wa [[student-engagement|ushiriki]] na upweke katika kozi zisizo za wakati mmoja kwa kawaida ni kushindwa kwa uwepo wa kijamii na wa kufundisha, wakati majadiliano ya uso mara nyingi yanaakisi uwepo dhaifu wa kiakili. Hii hufanya CoI lenzi ya vitendo ya ubini kwa hali zile zile zinazozalishwa na chombo cha mtandaoni — kuondolewa kwa uwepo wa pamoja wa kimwili, hitaji la kujenga jamii kwa makusudi, na kupanga majadiliano ambayo huchukua nafasi ya mawasiliano ya ana kwa ana. Katika zama za [[generative-ai]], CoI pia ni mahali ambapo waongozaji wa mtandaoni hukabiliana na maswali magumu zaidi: nani "anawepo" wakati mawakala wa [[llm]] wanapoweka, kusimamia, au kujibu, na jinsi ya kuhifadhi uwepo watatu wenye maana mazungumzo yaliyozalishwa na mashine yanaweza kuyaiga. Kwa hivyo ukurasa wa kufundisha mtandaoni wa hifadhi ya maarifa huchukulia Jumuiya ya Uchunguzi kama mfumo wa msingi wa mfululizo wa uwepo wa kijamii na ujenzi wa jamii wa mazoezi yake yanayopendekezwa.
+CoI ilitoka katika, na inahusishwa zaidi na, [[online-teaching-and-learning]]. Inatoa msamiati wa kutambua *kwa nini* kozi ya mtandaoni inafanya kazi au inashindwa: ushiriki wa chini wa [[student-engagement|ushiriki]] na upweke katika kozi zisizo za wakati mmoja kwa kawaida ni kushindwa kwa uwepo wa kijamii na wa kufundisha, wakati majadiliano ya uso mara nyingi yanaakisi uwepo dhaifu wa kiakili. Hii hufanya CoI lenzi ya vitendo ya ubini kwa hali zile zile zinazozalishwa na chombo cha mtandaoni — kuondolewa kwa uwepo wa pamoja wa kimwili, hitaji la kujenga jamii kwa makusudi, na kupanga majadiliano ambayo huchukua nafasi ya mawasiliano ya ana kwa ana. Katika zama za [[generative-ai]], CoI pia ni mahali ambapo waongozaji wa mtandaoni hukabiliana na maswali magumu zaidi: nani "anawepo" wakati mawakala wa [[llm]] wanapoweka, kusimamia, au kujibu, na jinsi ya kuhifadhi uwepo watatu wenye maana mazungumzo yaliyozalishwa na mashine yanaweza kuyaiga. Kwa hivyo Jumuiya ya Uchunguzi ni mfumo wa msingi wa mfululizo wa uwepo wa kijamii na ujenzi wa jamii katika mazoezi yanayopendekezwa.
 
 ## CoI chini ya shinikizo la AI ya kizalishaji
 
@@ -70,7 +70,7 @@ Waandishi wenyewe wa mfumo wanatoa taksonomia ya majukumu kwa hali hiyo: [[ai-co
 ## Athari za vitendo
 
 - Uhusiano kati ya ushiriki wa GenAI na ubora wa uchunguzi **unategemea uwajibikisho wa binadamu**, si wa mstari: uwepo mkubwa unaweza kutokea na ushiriki mkubwa au mdogo wa GenAI wakati uwajibikisho ni mkubwa, na uwepo dhaifu na mmoja wowote wakati uwajibikisho ni dhaifu.
-- [[assessment]] ya uchunguzi inapaswa kubadilika kutoka matokeo ya mwisho yaliyoboreshwa hadi **ushahidi unaoonyesha mchakato** — [[prompt-engineering|kutoa ilani]] na alama za marekebisho, mazoezi ya kufichua na kuhusisha, hatua za uthibitishaji, na kumbukumbu za mwingiliano. Hii inalingana na mwendo mpana zaidi wa hifadhi ya maarifa kuelekea [[authentic-assessment|halisi]], [[process-oriented-assessment|inayoonyesha mchakato]] tathmini na mbali na mwitiko unaotegemea kugundua.
+- [[assessment]] ya uchunguzi inapaswa kubadilika kutoka matokeo ya mwisho yaliyoboreshwa hadi **ushahidi unaoonyesha mchakato** — [[prompt-engineering|kutoa ilani]] na alama za marekebisho, mazoezi ya kufichua na kuhusisha, hatua za uthibitishaji, na kumbukumbu za mwingiliano. Hii inalingana na mwendo mpana zaidi kuelekea [[authentic-assessment|halisi]], [[process-oriented-assessment|inayoonyesha mchakato]] tathmini na mbali na mwitiko unaotegemea kugundua.
 - Kwa mbinu za kufundisha, wanaojifunza mara nyingi wanahitaji mafunzo ya wazi (mfano, mazoezi ya [[simulation|kulingana na mfano]] yenye majukumu yaliyoandikwa na pointi za maamuzi ya GenAI) ili kudumisha uchunguzi halisi chini ya hali za GenAI — na waongozaji wanapaswa kuonyesha jinsi ya kuhoji matokeo yaliyozalishwa, ambayo inategemea kujenga [[ai-literacy]], [[critical-thinking|utathmini mahususi]], na [[trust-calibration|uaminifu]] uliorekebishwa.
 
 ## Dhana Potofu za Kawaida

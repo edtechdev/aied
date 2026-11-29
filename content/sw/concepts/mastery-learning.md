@@ -7,13 +7,17 @@ assessment: [assessment]
 confidence: medium
 created: "2026-10-13T06:25:00-04:00"
 translation_of: concepts/mastery-learning
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [adaptive-learning, personalized-learning, intelligent-tutoring, knowledge-tracing, student-modeling, self-regulated-learning, formative-assessment, desirable-difficulties, retrieval-spacing-interleaving]
 connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, neural-symbolic-knowledge-tracing, mesny-innovative-assessment-grading-management-2026, crediting-assisted-work-inflates-mastery-2026, simulating-learner-task-selection, schuetze-knowledge-tracing-forgetting-2026]
@@ -34,6 +38,8 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, neural
 ## Utangulizi
 
 Kujifunza kwa ustadi kinashikilia kwamba mafanikio yanapaswa kushikiliwa thabiti wakati muda na msaada yanatofautiana: wanafunzi hufanya kazi kupitia vizio vidogo vilivyopangwa vizuri na hupokea maoni ya kurekebisha hadi wanapofikia kigezo cha ustadi, badala ya kusogezwa bila kujali kile wamejifunza. Mabadiliko ya mfumo ya Bloom hufanya [[formative-assessment|tathmini ya kuunda]] ya mara kwa mara na ufahamu wazi wa uwezo kuwa kati ya mafunzo, na ni muunganisho hasa huo — uchunguzi, maoni, mwendo unaobadilika — ambao [[adaptive-learning]] na [[intelligent-tutoring]] hufanya otomatiki. AI kwa hiyo inapanua uwezekano wa mbinu za ustadi na inaongeza swali kama maoni yaliyozalishwa yamepimwa vizuri vya kutosha kuthibitisha.
+
+Utendaji bila usaidizi katika kigezo pia ni kipimo cha kivitendo cha [[deskilling|kupoteza ujuzi]].
 
 ## Asili na Wazo la Msingi
 
@@ -58,7 +64,7 @@ Mwishowe, ushahidi unaonya dhidi ya kudhani msaada unaozalishwa na AI ni wa manu
 
 - **Kujifunza kwa ustadi kwa udhibiti wa pamoja ni wa ufanisi kama mkakati wa uteuzi wa kazi wa mwanafunzi tu.** Utafiti wa mfano ([[simulating-students|wanafunzi 1,000 walioigwa]] kwa kila mzunguko, vigezo vya AFM na BKT vilivyolingana na kumbukumbu halisi za MathTutor na DataShop) ulilinganisha mikakati tisa ya uteuzi wa kazi. Ufanisi unatofautiana kwa kiwango cha ukubwa: mkakati unaokwepa hatari wa "Kupunguza Hasara ya Mbaya Zaidi" — kuchagua ujuzi ambao hasara ya ustadi ya mbaya zaidi ni ndogo zaidi — unazalisha mazoezi ya kupita mara 30.28 katika kutatua equations (mara 28.93 katika kutafsiri grafu), dhidi ya 1.73 +/- 0.38 kwa wastani kwa mikakati mingine. Vizuri vilivyolengwa vinaamua kwa upasuaji: vizazi vya uteuzi wa kazi vinapunguza mazoezi ya kupita hadi 12.88/14.46x, na upendeleo wa "Pendelea Ngumu" wa uteuzi wa tatizo unapunguza hadi 1.98x (Cohen's d = 1.86) — wakati mikakati iliyo na ufanisi tayari haiathiriwi. Athari ya kubuni: vizazi vinapaswa kujua mkakati, kulinda wajidhibiti wenye magonjwa bila kutoza wazuri, na kubuni upya kwa mfano-kwanza inakwepa kuwafichua wanafunzi kwa mazoezi ya kupita mara 30 kugundua suluhisho. ([[simulating-learner-task-selection]])
 
-Kupima alama kwa msingi wa viwango ni mwenzake wa tathmini wa kujifunza kwa ustadi, na [[mesny-innovative-assessment-grading-management-2026|Mesny, Roberge-Maltais na Galy (2026)]] wanatambua kati ya mbinu tano za uvumbuzi zilizolingana na "tathmini kwa kujifunza" ambazo waelimishaji wa elimu ya juu wanaweza kupitisha — lakini wanagundua ni karibu kutokuwepo katika majadiliano ya elimu ya usimamizi. Wanaihakia kwa vizazi vya kawaida: "kupima alama kwa mkondo" wa kurejelea kiwango, ishara za nje (viwango, mafunzo, uthibitisho), na mtazamo wa nyenzo wa wanafunzi wote wanapinga mbinu za ustadi, zisizo na alama. Pendekezo lao ni majaribio ya kuongezeka — mfano, kuanzisha rubriki za msingi wa viwango kwa kazi moja kabla ya kupanua — zinazosaidiwa na kuratibu ya kiwango cha mpango na ushahidi uliorekodiwa wa Scholarship ya [[teacher-role|Ufundishaji]] na Kujifunza.
+Kupima alama kwa msingi wa viwango ni mwenzake wa tathmini wa kujifunza kwa ustadi, na [[mesny-innovative-assessment-grading-management-2026|Mesny, Roberge-Maltais na Galy (2026)]] wanatambua kati ya mbinu tano za uvumbuzi zilizolingana na "tathmini kwa kujifunza" ambazo waelimishaji wa elimu ya juu wanaweza kupitisha — lakini wanagundua ni karibu kutokuwepo katika majadiliano ya elimu ya usimamizi. Wanaihakia kwa vizazi vya kawaida: "kupima alama kwa mkondo" wa kurejelea kiwango, ishara za nje (viwango, mafunzo, uthibitisho), na mtazamo wa nyenzo wa wanafunzi wote wanapinga mbinu za ustadi, zisizo na alama. Pendekezo lao ni majaribio ya kuongezeka — mfano, kuanzisha [[rubrics|rubriki]] za msingi wa viwango kwa kazi moja kabla ya kupanua — zinazosaidiwa na kuratibu ya kiwango cha mpango na ushahidi uliorekodiwa wa Scholarship ya [[teacher-role|Ufundishaji]] na Kujifunza.
 
 ## Dhana Potofu za Kawaida
 

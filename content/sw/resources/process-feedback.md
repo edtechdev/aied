@@ -37,7 +37,7 @@ connected_concepts: [academic-integrity, metacognition, writing-education, self-
 
 ## Unachoweza kufanya nayo
 
-Mwalimu anaweza kuona ripoti ya mwanafunzi mmoja au kupakia mamia kwa wakati mmoja kutoka dashibodi ya mwalimu, na wanafunzi wanaweza kuona ripoti zao wenyewe na [[metacognition|kutafakari]] juu yazo. Inafanya kazi katika Google Docs kupitia kiendelezi cha kivinjari, katika nafasi yake ya uandishi ya mradi, na katika waharakiri wa LMS kama Canvas, na muunganishaji wa LTI unapatikana; ripoti inaweza pia kupakuliwa kama PDF na kupakiwa kwenye jukwaa lolote. Mradi hutangaza ilani za kutafakari za kuongoza mapitio ya kibinafsi ya mwanafunzi, mwongozo juu ya kusoma michoro ya matumizi ya AI, na miongozo ya wataalamu.
+Mwalimu anaweza kuona ripoti ya mwanafunzi mmoja au kupakia mamia kwa wakati mmoja kutoka dashibodi ya mwalimu, na wanafunzi wanaweza kuona ripoti zao wenyewe na [[reflection|kutafakari]] juu yazo. Inafanya kazi katika Google Docs kupitia kiendelezi cha kivinjari, katika nafasi yake ya uandishi ya mradi, na katika waharakiri wa LMS kama Canvas, na muunganishaji wa LTI unapatikana; ripoti inaweza pia kupakuliwa kama PDF na kupakiwa kwenye jukwaa lolote. Mradi hutangaza ilani za kutafakari za kuongoza mapitio ya kibinafsi ya mwanafunzi, mwongozo juu ya kusoma michoro ya matumizi ya AI, na miongozo ya wataalamu.
 
 ## Ni kwa ajili ya nani
 

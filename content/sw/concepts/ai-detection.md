@@ -13,13 +13,17 @@ confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education, should-we-use-ai-detectors, reduce-ai-cheating, ai-guidance-children-under-13]
 institutions: [educational-policy-ai]
 translation_of: concepts/ai-detection
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-16T20:30:23-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [academic-integrity, llm, generative-ai, assessment, assessment-validity, authentic-assessment, ai-literacy, cognitive-offloading, equity-in-ai-education, bias-mitigation, higher-ed, ai-education, legal-issues-and-risks]
 connected_articles: [roe-ai-humanizers-legitimacy-assessment-2026, hashem-cheating-habitus-ai-governance-discourse-2026, lieske-ai-proposals-counter-ai-cheating-2026, sessional-academics-contract-cheating-digital-misconduct-2026, tench-ai-policy-isnt-a-playbook-2026, evaluation-age-ai-output-evidence-2026, best-response-student-ai-dialog-2026, detecting-llm-generated-text-latent-prompt, ivory-psychology-assessment-integrity-2026, llm-detecting-llm-generated-content-education, beyond-detection-authentic-assessment-ai-2025, responsible-assessment-ai-era-stanford-2026, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, student-rationalization-ai-writing, socially-fluent-ai-identity-detection, ssaho-ai-academic-integrity-review-2025, bassett-ai-detectors-education-2026, teichmann-detecting-undetectable-misconduct-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, hadra-ai-detector-accuracy-efl-2026, van-vlasselaer-ai-detector-reliability-2026, munoz-misconduct-allegation-evidence-2026, wright-transcription-not-generation-2026, sharma-judgment-visible-genai-assessment-2026, weidlich-inference-at-risk-assessment-validity-2026, ai-written-admissions-essays-penalized-2026, detecting-gpt-assisted-writing-stylometric-2026, angelier-ai-detection-pitfalls-inclusive-assessment-2026, argus-academic-integrity-genai-2026, student-llm-code-detection-cs1-2026, kazakh-ai-text-detectors-2026, making-ai-work-for-students-ofs-2026]
@@ -58,6 +62,7 @@ Utafiti mara kwa mara unatoa onyo dhidi ya kutegemea kugundua peke yake:
 - **Kushindwa kwa uhalali na haki:** zana za kugundua zinaweza kuwa na upendeleo dhidi ya waandishi wasio wazawa, zikizalisha matokeo ya uwongo yanayowaadhibu wanafunzi bila haki, wasiwasi unaoungana na [[bias-mitigation]] na [[equity-in-ai-education]].
 - **Viwango vya makosa yanayostahili kuzingatiwa na kupotea kwa uaminifu:** kugundua kwa kuegemea haujengeki kunadhoofisha [[trust]] ya mwanafunzi na uadilifu wa mchakato wa tathmini.
 - **Kutegemea kazi:** kama ilivyoonyeshwa na utafiti wa kujigundua, usahihi hubadilika kwa kiasi kikubwa kulingana na aina ya kazi, hivyo hakuna kifaa kimoja cha kugundua kinachotegemea kote katika tathmini zote.
+- **Ukubwa wa kipimo hubadilisha uamuzi.** Kwenye insha za PISA 2025 zenye lebo ya asili, kifaa cha kugundua cha embedding kilishikilia ukumbusho wa AI wa maandishi yote kwa 0.94 au zaidi chini ya uandishi-upya wa mtindo wa mwanafunzi wakati ukumbusho wa ngazi ya sentensi ulishuka hadi 0.59 ([[schaller-ai-text-detection-authentic-writing-2026|Schaller et al. (2026)]]).
 - **Hata kifaa kilichothibitishwa kinategemea msingi wa kihistoria:** Utafiti wa CS2 wa miaka sita ulithibitisha kifaa chake dhidi ya msingi wa awali ya LLM: alama za H zilikuwa karibu sifuri kabla ya LLM kutangazwa hadi zilipanda hadi wastani wa 11.9 ifikapo 2026 ([[argus-academic-integrity-genai-2026|Racovan et al. (2026)]]).
 - **Mtego wa uadilifi, uliopimwa.** [[karr-ai-detection-humanization-2026|Utafiti uliodhibitiwa wa muhtasari 152 zilizochapishwa (Karr et al. 2026)]] unaonyesha kuwa kushindwa kwa [[educational-policy-ai|sera]] si dhana potofu tu bali ni kitu kilichopimwa: uhariri mwepesi wa AI unaotii miongozo unatiwa alama kwa 38–80%, nakala asili za hivi karibuni zisizobadilishwa kwa 9–15% (zisizo za STEM juu sana ya za STEM), na maandishi ya AI yaliyosaidiwa na programu ya kufanya ya kibinadamu yanayeponyoka kugunduliwa katika kesi >96%. Kwa sababu vifaa vya kugundua hutegemea mtindo wa uso (msongamano wa tokeni ndefu na maneno ya kitaaluma) badala ya nia ya uandishi, msaada wa kweli wa AI huvuta adhabu wakati kuepuka kwa makusudi kwa kutumia humanizer kinaponyoka — waandishi wanadai alama za kifaa hazipaswi kuwa kamwe ushahidi peke yake wa tabia mbaya.
 
@@ -91,6 +96,8 @@ Utafiti wa kugundua pia unabeba hoja ya uhalali inayodumu zaidi ya maswali ya us
 Bassett et al. wanahitimisha kuwa kugundua maudhui ya AI ni suluhisho lisilofaa kwa tatizo ambalo haliwezi kutatuliwa kupitia ufuatiliaji na adhabu: mkazo unapaswa kuhama kwenye [[assessment|ubini wa tathmini]] unaotambua jukumu la AI katika kujifunza na ukweli kuwa tathmini zisizosimamiwa haziwezi kulindwa. Hii inaimarisha msimamo wa hifadhi ya maarifa wa [[beyond-detection-authentic-assessment-ai-2025|kupita kugundua]] pamoja na hoja ya moja kwa moja, inayotegemea ushahidi, ya kuacha zana za kugundua.
 
 Kati ya tathmini 40 za saikolojia zilizojumuisha aina 16, 36 (90%) zilitoa matokeo ya ChatGPT yaliyohukumiwa ya kutosha kwa kupitisha, na zile nne zilizoshindwa zilikuwa kazi zinazohitaji uwepo, kitu cha kuona, au seti ya data ya mwanafunzi mwenyewe — ushahidi kwamba mpaka wa kupitisha, si kugundua, uliamua i kazi ya AI ilihesabiwa kama mafanikio ([[ivory-psychology-assessment-integrity-2026|Ivory et al. (2026)]]).
+
+**Utendaji unabaki nyuma ya ushahidi.** Katika utafiti wa taasisi 127, [[making-ai-work-for-students-ofs-2026|OfS na Advance HE (2026)]] waligundua matumizi ya vifaa vya kugundua yakiendelea miaka kadhaa baada ya makubaliano ya utafiti kuipinga. Wafanyakazi walielezea alama zikiingia katika kesi za tabia mbaya kama ushahidi unaounga mkono, taasisi zingine zilikuwa zimeacha kutumia vifaa vya kugundua kabisa, na Turnitin iliwaambia watafiti kuwa matokeo ya zana yake yanapaswa kuwa nukta moja ya data wakati wa kuthibitisha uandishi. Wanafunzi walielezea upande wa kupokea: mara wakiwekewa alama, hakuna njia ya kuthibitisha uandishi, na mikakati kama kuondoa em dash au kuongeza makosa ya makusudi ili kupunguza alama.
 
 ### Upendeleo wa kifaa na mbinu ya mashindano ya silaha
 

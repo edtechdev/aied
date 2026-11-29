@@ -11,13 +11,17 @@ audience: [learners, instructors, faculty developers]
 level: [higher ed]
 confidence: high
 translation_of: concepts/engineering-education
-source_updated: "2026-11-07T12:15:00-05:00"
+source_updated: "2026-11-19T13:45:26-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [problem-based-learning, stem-education, cs-education, design-education, math-education, physics-education, professional-training, educational-development, assessment, ethics, higher-ed, ai-education, generative-ai]
 connected_articles: [apostolakis-trusstutor-bench-statics-2026, mechanical-engineering-ai-curriculum-2026, pbl-biomedical-engineering-genai-2026, engineering-faculty-metaphors-ai-understanding-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ethical-use-ai-engineering-education-review-2026, multimodal-embodied-cognition-oral-explanations-2026, ai-engineering-computing-workforce-grey-literature-2026, ai-engineering-education-balancing-act, structured-ai-demonstrations-engineering-mechanics, isaza-chatgpt-engineering-prompting-2026, liu-ai-sustainable-engineering-education-2026, yin-arthur-ai-teaching-assistant-engineering-econ-2026, genai-xr-architectural-design-education-2026, habit-over-intention-genai-help-seeking-engineering-2026]
@@ -46,6 +50,7 @@ Utafiti wa elimu ya uhandisi ni wa kipekee kwa sababu unakaa katika mwingiliano 
 - **Tathmini ya mwili na ya [[multimodal|njia nyingi]]:** [[multimodal-embodied-cognition-oral-explanations-2026|Morphew et al.]] wanatengeneza mfumo wa njia nyingi unaounganisha ufuatiliaji wa ishara wa kompyuta-ya-kuona na uchanganuzi wa [[llm|LLM]] wa maneno ili kutathmini ufahamu wa dhana ya wanafunzi wa uhandisi wa takwimu, ukionyesha kuwa ishara zinaongeza ushahidi wa uchunguzi zaidi ya maneno na kuwa muunganisho wa karibu wa ishara–maneno unaonyesha ufahamu unaoshirikiana.
 - **Mabadiliko ya wafanyakazi:** [[ai-engineering-computing-workforce-grey-literature-2026|Fletcher et al.]] wanapitia fasihi ya kijivu ya Marekani kuhusu AI na wafanyakazi wa uhandisi/kompyuta, wakiweka "Tatizo la Treni Mbili" (mabadiliko ya haraka dhidi ya sera ya haraka) na kupendekeza uwezo wa kudumu wa AI, [[ethics|maadili]] na [[governance|utawala]], na vyeti vinavyotegemea ujuzi kwa majukumu yanayojitokeza.
 - **Kupokea na utegemezi wa wanafunzi:** [[tam-critical-use-genai-engineering-2026|Nguyen et al.]] wanapanua Mfano wa Kupokea Teknolojia na *matumizi mahususi* kuonyesha jinsi wanafunzi wa uhandisi/Sayansi ya Kompyuta wanavyounda nia za kutumia [[generative-ai|GenAI]] na jinsi nia hiyo inavyotabiri utegemezi katika kazi za ufahamu, tathmini, programu, na miradi ya uhandisi — wakipata utegemezi wa wastani, unaofaa na matumizi makubwa kwa kazi zinazohusiana na ufahamu lakini matumizi madogo kwa uandishi kamili wa tathmini. [[socio-cognitive-genai-adoption-engineering-2026|Asag & Al Mamun]] wanaunganisha TAM na [[technology-acceptance-model|UTAUT]] kuonyesha kupokea kwa wanafunzi wa uhandisi wa Bangladesh, wakielezea 64% ya tofauti ya matumizi na kusisitiza umuhimu wa kazi, uwezo wa kuonyesha matokeo, na kanuni za kibinafsi kama vichocheo muhimu.
+- **Kuzoea kunachukua nafasi ya mtu:** tabia, si nia, ilitabiri kama wanafunzi na waelimishaji wa uhandisi wa Ufilipino waliomba msaada kwa watu mara chache zaidi mara tu GenAI ilipopatikana, na wasiwasi wa uadilifu wa kitaaluma ulikuwa kigezo pekee kilichopunguza mabadiliko hayo ([[habit-over-intention-genai-help-seeking-engineering-2026|Pao, Domingo & Bernardo, 2026]]).
 - **[[prompt-engineering|Mikakati ya kutoa ilani]] inatabiri utendaji, si wingi wa matumizi:** miongoni mwa wanafunzi 128 wa mwaka wa nne wa uhandisi, Ufanisi wa Kuuliza AI na Utatuzi wa Matatizo Unaosukumwa na AI vilikuwa watabiri wenye nguvu zaidi wa mafanikio ya kitaaluma na yalibaki muhimu baada ya kudhibiti wastani wa GPA wa kukusanya ([[isaza-chatgpt-engineering-prompting-2026|Isaza Dominguez et al. (2026)]]).
 
 - **Mifano ya wanafunzi wenyewe inazidi kile zana zinatoa:** [[ai-engineering-education-balancing-act|Kudina (2026)]] aligundua kuwa wanafunzi 100 wa uhandisi walithamini zaidi LLM kwa msaada wa uandishi, ufafanuzi wa dhana, na kuandika kodi, lakini wakawaweka kama "oracle" na "mwalimu" — mamlaka na [[personalized-learning|ubinafsishaji]] ambo lo mtengeneza maandishi ya uwezekano hauwezi kutoa, "matumaini ya kikatili" ambayo yanategemea ujuzi wa uthibitisho ambao wanafunzi bado wanajenga.

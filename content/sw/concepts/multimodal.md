@@ -10,7 +10,7 @@ level: [higher ed]
 confidence: high
 connected_resources: [splatworks]
 translation_of: concepts/multimodal
-source_updated: "2026-11-05T21:30:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:

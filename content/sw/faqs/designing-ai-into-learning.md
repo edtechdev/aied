@@ -1,15 +1,17 @@
 ---
 title: "AI Inapaswa Kubuniwa Je Katika Uzoefu wa Kujifunza?"
 created: "2026-10-13T10:05:00-04:00"
-updated: "2026-11-15T16:26:08-05:00"
+updated: "2026-11-29T03:40:00-05:00"
 type: faq
 connected_faqs: [designing-educational-ai-software, developing-ai-tutor]
+connected_videos: [ai-adapted-learning-designer]
+connected_podcasts: [friction-is-your-friend]
 weight: 72
 audience: [instructional designers, instructors]
 foundations: [learning-design, reducing-ai-misuse]
 pedagogy: [active-learning, pedagogy, scaffolding]
 translation_of: faqs/designing-ai-into-learning
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:39:42-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -91,7 +93,7 @@ Vifaa vinaongozwa na kigezo cha kujenga dhidi ya [[cognitive-offloading|uhamisha
 
 ## Hakiki kwamba upatanisho ni wa kweli
 
-[[mcinnes-salvaging-constructive-alignment-genai-2026|Uchanganuzi wa mazungumzo wa McInnes na wenzake]] wa vipande 14 vya mwongozo wa elimu ya juu unaonya kwamba ushauri uliowekwa kwa mtazamo wa ufanisi, kama kutumia AI ya kizalishaji kuandika matokeo, rubriki na muhtasari wa kozi, huzalisha [[assessment|upatanisho]] unaoonekana umepatana huku ukiacha nusu ya ujenzi. Matokeo, shughuli na tathmini huzalishwa kama vitu tofauti badala ya vitu vinavyotegemeana.
+[[mcinnes-salvaging-constructive-alignment-genai-2026|Uchanganuzi wa mazungumzo wa McInnes na wenzake]] wa vipande 14 vya mwongozo wa elimu ya juu unaonya kwamba ushauri uliowekwa kwa mtazamo wa ufanisi, kama kutumia AI ya kizalishaji kuandika matokeo, [[rubrics|rubriki]] na muhtasari wa kozi, huzalisha [[assessment|upatanisho]] unaoonekana umepatana huku ukiacha nusu ya ujenzi. Matokeo, shughuli na tathmini huzalishwa kama vitu tofauti badala ya vitu vinavyotegemeana.
 
 Dawa yao ni kupanga upya mfululizo. Waelimishaji wanapaswa kuelewa upatanisho wa kujenga vya kutosha kuongoza, kuhoji na kukataa matokeo ya AI kabla ya kuhamisha sehemu yoyote yake, kwa sababu kukubali uso unaoonekana kuwa wa kweli ni kushindwa hicho hicho cha tathmini ambacho wakufunzi huwaonya wanafunzi dhidi yake. Pale AI inatumiwa, wanapendekeza mifumo iliyowekewa mipaka na taasisi, [[rag|iliyoongozwa na urejeshaji]], iliyoundwa kuzunguka sera za ndani na viwango vya ubora badala ya chaguo-msingi za jumla zilizofunzwa kwa mtandao.
 

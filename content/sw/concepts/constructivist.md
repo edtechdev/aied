@@ -8,13 +8,17 @@ pedagogy: [active-learning, collaborative-learning, experiential-learning, learn
 technology: [generative-ai]
 confidence: high
 translation_of: concepts/constructivist
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [community-of-inquiry, cognitive-psychology, active-learning, learning-by-teaching, scaffolding, self-regulated-learning, collaborative-learning, experiential-learning, project-based-learning, embodied-learning, learning-design, generative-ai, intelligent-tutoring, cognitive-offloading, agency, critical-thinking, ai-literacy, misconceptions, learning-theories, behaviorism, chemistry-education, theory-development-aied, productive-failure]
 connected_articles: [lee-learner-question-types-ai-education-2026, mishra-control-vs-agency-history-2025, code-to-learn-genai-artifact-construction-2026, ai-writes-code-student-writes-model-2026, ai-vocational-education-training-review, generative-refusal-ai-tools-for-thought, genai-mindtool-generative-learning, ai-agents-constructive-conflict-design-education-2026, hingle-collaborative-ai-literacy-2025, ai-internal-feedback-evaluative-judgments, icap-cognitive-engagement-llm-agents, conversational-ai-tutors-framework, embodied-inquiry-ai-facilitator-physics-2026, beyond-detection-authentic-assessment-ai-2025, teacher-ai-teaming-five-levels, learning-with-machines-toward-a-theory-of-epistemic-co-agency, ojeda-ramirez-community-based-ai-learning, vargas-ai-catalyst-situated-learning-2026, niari-ai-pedagogical-mediator-collaborative-learning, educational-robotics-pathways-2026, cogevolution-student-cognitive-evolution-agent-2026, synthetic-position-self-authorship-2026, stromberg-generative-ai-learning-penalty-secondary-2026]
@@ -97,7 +101,7 @@ Hii inaakisi mpangilio wa [[icap-framework|ICAP]] — shirikiano la ujenzi na mw
 - **Msuguano wa ujenzi** — mawakala wa AI wanaopinga ambao wanatoa changamoto kwa kubini au ufikiri wa mwanafunzi, na kuashiria kufikiria upya na ujenzi wa kina zaidi wa mbadala, katika mtindo wa ufundishaji wa Socratic.([[ai-agents-constructive-conflict-design-education-2026]])
 
 - **Upinzani wa kuiga si upinzani.** Msimamo wa kupinga ambao unaweza kutamkwa kwa ombi lakini haupingani kamwe unazoeza mchoreo wa mazungumzo huku ukizuia kile kinachoufanya wenye nguvu: hauna uhalishaji, mkanda, au mwathirika wa matokeo, hivyo tofauti na mwenzio wa binadamu haitoi njia ya marekebisho ([[synthetic-position-self-authorship-2026|Du et al. (2026)]]).
-- **Maoni ya ndani kupitia kulinganisha** — kuwafanya wanafunzi kulinganisha kazi zao dhidi ya mifano iliyozalishwa na AI ili kitendo cha kulinganisha chenyewe kizalisha kujifunza.([[ai-internal-feedback-evaluative-judgments]])
+- **Maoni ya ndani kupitia kulinganisha** — kuwafanya wanafunzi kulinganisha kazi zao dhidi ya [[rubrics|mifano]] iliyozalishwa na AI ili kitendo cha kulinganisha chenyewe kizalisha kujifunza.([[ai-internal-feedback-evaluative-judgments]])
 - **Kutoa ilani kwa ufahamu wa aina ya swali** — kugawa maswali ya wanafunzi katika majukumu ya ujenzi ili mfumo iweze kupandisha kwa makusudi mwanafunzi kutoka utafutaji wa taarifa kwenda uchunguzi wa kuchunguza, wa mazungumzo badala ya kuiga kina wowote cha kiakili unaowezwa na swali. Kwa sababu nia ya mwelekezi na mwanafunzi-mwenza zinaendelea kubadilishwa na wagawaji wa kiotomatiki, kubini huu huweka binadamu akithibitisha mgawanyo kabla ya kuendesha [[feedback|maoni]] au [[scaffolding|ngazi za msaada]].([[lee-learner-question-types-ai-education-2026]])
 - **Jamii kama kigezo cha kutathmini** — wanafunzi wanabuni kitu halisi kwa jamii yao kwa kutumia AI kama rasilimali ya kubini, wakati maarifa ya jamii na wataalam wa jamii wanahudumu kama kigezo kinachohukumu matokeo, na kuacha nafasi ya kikomo, kukataa, au matumizi yasiyo ya kimkakati pale shirikiano mahususi linahitaji.([[ojeda-ramirez-community-based-ai-learning|Ojeda-Ramirez, Gyles & Peppler (2026)]])
 

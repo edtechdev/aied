@@ -8,7 +8,7 @@ technology: [affective-computing]
 audience: [learners]
 confidence: high
 translation_of: concepts/self-determination-theory
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-24T07:20:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -16,8 +16,12 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
 connected_concepts: [motivation, student-experience, affective-computing, affective-tutoring, self-regulated-learning, teacher-ai-competency, educational-development, professional-training, cognitive-offloading, student-engagement, ai-education, learning-theories]
-connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, tts-dialogue-lessons-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026]
+connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, tts-dialogue-lessons-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -51,11 +55,13 @@ Matokeo ya darasa yanayopingana yanaonyesha kuwa mahitaji hayaenda pamoja: miong
 
 Jaribio la usanidi linafanya uwazi zaidi: miongoni mwa wanafunzi 498 wa uzazi wa kitabibu, matumizi ya GAI yalihusishwa kwa udhaifu tu na kuridhika kwa mahitaji (β = 0.155) na yalibainika kuwa hayana lazima kwa ushiriki wa juu, huku kuridhika kwa mahitaji ya uwezo ikiwa hali ya msingi katika usanidi wenye nguvu zaidi ([[genai-learning-engagement-medical-undergraduates-2026|He et al. (2026)]]).
 
+Katika ngazi ya pamoja, [[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya & Yildiz Durak (2026)]] waliainisha shughuli 18 za uundaji wa mifano ya kihisabati zilizopatanishwa na ChatGPT-4o dhidi ya uhuru, uwezo na uhusiano wa pamoja, pamoja na vipengele vya [[sociocultural-learning|udhibiti unaoshirikiwa kijamii]]. ChatGPT-4o ilionekana kuwa na tija kwa uwezo na uhuru lakini yenye mipaka kwa uhusiano, na shughuli chache ziliulenga moja kwa moja.
+
 **Njia mbili kutoka hali ya kujifunza hadi matumizi ya AI.** [[dual-ai-learning-pathways-sdt-2026|Shen na Arunrugstichai (2026)]] wanaunganisha SDT na mfano wa Hook wa ushiriki wa tabia ili kueleza kwa nini matumizi ya GenAI yanatofautiana kutoka msaada wa ujenzi hadi utegemezi wa kudhibitiwa. Katika data ya utafiti wa sekta ya **wanafunzi 508 wa chuo kikuu** wenye historia tofauti za shule ya juu na miktadha ya sasa (Uchina na Uthai), ripoti za nyuma za **shinikizo la shule ya juu dhidi ya msaada wa uhuru** zilitabiri kwa njia tofauti ni njia ipi ya mbili wanafunzi walifuata hadi chuo kikuu — moja kuelekea matumizi ya GenAI ya ujenzi na huria na nyingine kuelekea utegemezi wa kudhibitiwa — na matokeo yalikuwa thabiti katika uchanganuzi wa vikundi vingi vya miktadha tofauti. Mfano unaunganisha michakato ya motisha ya SDT na ubora unaohisiwa wa kujifunza unaosaidiwa na AI, ukiweka msaada wa uhuru kama kigezi kinachoelekeza wanafunzi kuelekea matumizi ya AI ya tija badala ya utegemezi.
 
 - **ChatGPT na mahitaji ya SDT katika kujifunza lugha:** [[chatgpt-english-language-learning-malaysia|Annamalai et al. (2026)]] walitumia lenzi ya SDT na wanafunzi 25 wa vyuo vikuu ya Malaysia, wakigundua kuwa ChatGPT inasaidia uhuru, uhusiano, na uwezo katika [[language-learning|kujifunza Kiingereza]] — ikiongeza sarufi, uandishi, na kazi za mazungumzo huku ikiwaruhusu [[teacher-role|waelimishaji]] kuzingatia mafunzo ya kiwango cha juu.
 
-**SDT inayotumika kwa mazoezi ya waelimishaji wenyewe yanayopatanishwa na AI.** [[claassen-learning-analytics-genai-learning-design-2026|Claassen et al. (2026)]] walitumia SDT kama lenzi ya tafsiri juu ya jinsi waelimishaji wanaunganisha [[learning-analytics|uchanganuzi wa kujifunza]] na AI ya kizalishaji katika [[learning-design|ubini wa kujifunza]] — wakigundua kuwa kuunga mkono mahitaji ya msingi ya waelimishaji (uhuru, uwezo, uhusiano) hukuza [[problem-solving]] ya kibunifu ambayo kazi yao ya ubini inahitaji. Katika uchanganuzi wao wa ENA, matumizi ya GenAI yalihusishwa na kubini kwa kujitambua kwa mwanafunzi (mfano, kuunda pamoja rubriki za tathmini na wanafunzi), ikipanua SDT kutoka wanafunzi hadi waelimishaji wanaojenga mazingira ya AI yanayounga mkono mahitaji.
+**SDT inayotumika kwa mazoezi ya waelimishaji wenyewe yanayopatanishwa na AI.** [[claassen-learning-analytics-genai-learning-design-2026|Claassen et al. (2026)]] walitumia SDT kama lenzi ya tafsiri juu ya jinsi waelimishaji wanaunganisha [[learning-analytics|uchanganuzi wa kujifunza]] na AI ya kizalishaji katika [[learning-design|ubini wa kujifunza]] — wakigundua kuwa kuunga mkono mahitaji ya msingi ya waelimishaji (uhuru, uwezo, uhusiano) hukuza [[problem-solving]] ya kibunifu ambayo kazi yao ya ubini inahitaji. Katika uchanganuzi wao wa ENA, matumizi ya GenAI yalihusishwa na kubini kwa kujitambua kwa mwanafunzi (mfano, kuunda pamoja [[rubrics|rubriki]] za tathmini na wanafunzi), ikipanua SDT kutoka wanafunzi hadi waelimishaji wanaojenga mazingira ya AI yanayounga mkono mahitaji.
 
 Kwa walimu wenyewe, ushirikiano wa AI unakata kwa njia mbili: utafiti wa mawimbi matatu ya walimu 468 wa chuo kikuu uligundua uliongeza ushiriki wa kazi kupitia upatikanaji wa kisaikolojia huku ukipunguza kupitia ugenini wa kazi, na [[teacher-ai-competency|ujuzi wa kidijitali]] uliimarisha njia ya kwanza na udhoofisha ya pili ([[teacher-ai-collaboration-work-engagement-2026|Sun et al. (2026)]]).
 

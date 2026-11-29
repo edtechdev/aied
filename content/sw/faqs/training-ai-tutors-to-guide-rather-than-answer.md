@@ -69,7 +69,7 @@ Mambo mawili yanafuata. Tarajia zawadi kuchezewa, kwa sababu inabainisha kidogo 
 
 ## Fanya zawadi iwake mara za kutosha kufundisha
 
-Zawadi ya kulinganisha kamili ni nyembamba mno pale kitu unachokijali kinapokuwa na vipimo kadhaa. [[simulation|Simulator]] ya uandishi ya SWIM inaonyesha maendeleo kwa uwazi: ilani inayotegemea rubriki ilifikia wastani bora wa sifa wa QWK wa **0.577** na Claude Sonnet na **0.422** na GPT-5.4, karibu sifuri kwa modeli huria ya 7B; urekebishaji unaosimamiwa ulifikia **0.474 ± 0.023** kwa modeli hiyo ya 7B; GRPO yenye zawadi mnene, iliyosawazishwa kwa sifa, ilifikia **0.618 ± 0.005** kwenye kila sifa na ilani ([[swim-student-writing-simulation-2026]]).
+Zawadi ya kulinganisha kamili ni nyembamba mno pale kitu unachokijali kinapokuwa na vipimo kadhaa. [[simulation|Simulator]] ya uandishi ya SWIM inaonyesha maendeleo kwa uwazi: ilani inayotegemea [[rubrics|rubriki]] ilifikia wastani bora wa sifa wa QWK wa **0.577** na Claude Sonnet na **0.422** na GPT-5.4, karibu sifuri kwa modeli huria ya 7B; urekebishaji unaosimamiwa ulifikia **0.474 ± 0.023** kwa modeli hiyo ya 7B; GRPO yenye zawadi mnene, iliyosawazishwa kwa sifa, ilifikia **0.618 ± 0.005** kwenye kila sifa na ilani ([[swim-student-writing-simulation-2026]]).
 
 Usanifu wa zawadi ulizalisha pengo hilo. Ishara mnene iliyosawazishwa kwa sifa hushinda kulinganisha kamili katika mazingira ya sifa nyingi, na ikiwa zawadi yako huwaka tu kwenye jibu kamili, sehemu kubwa ya ishara yako ya mafunzo ni ukimya.
 

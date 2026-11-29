@@ -2,6 +2,7 @@
 title: "Nitafanya Nini Kuandika Sera ya AI ya Kozi na Nikiwasilisheje kwa Wanafunzi?"
 created: "2026-10-13T05:20:00-04:00"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
+connected_podcasts: [design-dont-detect]
 weight: 70
 type: faq
 foundations: [academic-integrity, framing-ai-use-for-students, reducing-ai-misuse]
@@ -13,7 +14,7 @@ level: [higher ed, secondary]
 methods: [qualitative-research]
 institutions: [educational-policy-ai]
 translation_of: faqs/course-ai-policy
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:49:27-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -25,7 +26,7 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
-updated: "2026-11-15T16:26:08-05:00"
+updated: "2026-11-29T03:40:00-05:00"
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -144,7 +145,7 @@ Kuandika sera ndiko kuwasiliana. Kim et al. waligundua maeneo matano ambapo sera
 
 **"Wanafunzi wataificha tu."** Baadhi watafanya hivyo, na swali la ubuni ni wanafunzi gani ambao kanuni yako inawashawishi. Kuzuia kunaendeshwa kupitia **utofautishaji** wa kigunduzi kati ya matumizi yaliyofichwa na kazi halali badala ya kiwango chake ghafi cha kukamata. Pale unyeti wa ziada unapozalisha chanya za uongo mpya nyingi kuliko chanya za kweli mpya, **ufuatiliaji mkali zaidi unaweza kufanya kuficha kuvutie zaidi kwa uwiano**, kwa sababu wanafunzi waaminifu wanaadhibiwa haraka kuliko wanaoficha wanavyotambulika. Ruhusa na kutamka ni vianzio tofauti: ruhusa huhamisha mpaka wa matumizi yanayokubalika, kutamka hubadilisha kuonekana. Tambua pale kazi yako inapomvuta zaidi mwanafunzi anayeshawishika kuficha, na buni kwa ajili ya mwanafunzi huyo.
 
-**"Sitaki kuzuia vyombo visivyoweza kugundulika."** Huna lazima. Marufuku ni moja ya majibu manne ya ubuni, pamoja na ufuatiliaji, matumizi yanayoruhusiwa pamoja na kutamka, na ubuni upya. Ubuni upya hubadilisha kile kazi inachotua, na hubaki kama mapambo ikiwa rubriki bado inatia alama zaidi zao la mwisho. [[teaching-intro-ai-course-redesign-bill-of-rights-2026|Pisan (2026)]] anaonyesha ngazi zikiwa wazi: AI imezuiwa katika [[cs-education|kozi ya utangulizi ya upangaji programu]], kwa sababu kuhamisha mizunguko ya kwanza kwa nje huondoa kitu kinachofundishwa; inahimizwa kwenye miradi katika miundo ya data (Copilot inaruhusiwa) na imezuiwa katika mitihani ya kalamu na karatasi; ni msaada wa kusoma na kupitia katika kozi ya juu ya mifumo; na **inahitajika** katika kozi ya AI yenyewe, ambapo mpaka mmoja ulibeba uzito mwingi. Modeli inaweza kuandika msimbo, na tafakari lazima ziwe kwa sauti ya mwanafunzi mwenyewe. Mitihani iliondolewa kabisa, na tathmini ilihamia kwenye kazi ambayo modeli haiwezi kuandika kwa siri kwa utulivu.
+**"Sitaki kuzuia vyombo visivyoweza kugundulika."** Huna lazima. Marufuku ni moja ya majibu manne ya ubuni, pamoja na ufuatiliaji, matumizi yanayoruhusiwa pamoja na kutamka, na ubuni upya. Ubuni upya hubadilisha kile kazi inachotua, na hubaki kama mapambo ikiwa [[rubrics|rubriki]] bado inatia alama zaidi zao la mwisho. [[teaching-intro-ai-course-redesign-bill-of-rights-2026|Pisan (2026)]] anaonyesha ngazi zikiwa wazi: AI imezuiwa katika [[cs-education|kozi ya utangulizi ya upangaji programu]], kwa sababu kuhamisha mizunguko ya kwanza kwa nje huondoa kitu kinachofundishwa; inahimizwa kwenye miradi katika miundo ya data (Copilot inaruhusiwa) na imezuiwa katika mitihani ya kalamu na karatasi; ni msaada wa kusoma na kupitia katika kozi ya juu ya mifumo; na **inahitajika** katika kozi ya AI yenyewe, ambapo mpaka mmoja ulibeba uzito mwingi. Modeli inaweza kuandika msimbo, na tafakari lazima ziwe kwa sauti ya mwanafunzi mwenyewe. Mitihani iliondolewa kabisa, na tathmini ilihamia kwenye kazi ambayo modeli haiwezi kuandika kwa siri kwa utulivu.
 
 **"Sera ya taasisi yangu inashughulikia hili tayari."** Kidogo kuliko unavyodhani. Pengo linaenda pande zote mbili: 92% ya mitaala inatoa miongozo ya wazi, kanuni za ndani hupotoka kutoka mwongozo wa kitaasisi, na taasisi 47 pekee zilikuwa na ngazi zote mbili zinazoweza kutambulika. Ununuzi, data na mizunguko ya mapitio ni vya [[institutional-ai-policy|Tunaandikaje na Kutekeleza Sera ya AI ya Taasisi?]], lakini tafsiri ya darasani ni yako. Nash na Burriss wanahitimisha kwamba taasisi zinapaswa kuwapa walimu zana za kupinga na pia kuchukua, pamoja na mwongozo na [[educational-development|maendeleo ya kitaaluma]] yanayomruhusu mwalimu kukataa matumizi mahususi ya AI bila kuonekana kuwa amechelewa na wakati. Uamuzi wa kiufundi wa washiriki wao ulikinzana na ahadi zao za [[pedagogy|ufundishaji]]. Sera ya taasisi si kifuniko cha uamuzi wako wa busara.
 

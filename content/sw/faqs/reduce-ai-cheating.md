@@ -2,12 +2,14 @@
 title: "Nitawezaje Kupunguza Udanganyifu wa AI katika Kozi Yangu?"
 created: "2026-10-13T05:25:00-04:00"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education, top-10-findings-ai-education-instructors]
+connected_videos: [ai-misuse-to-collaboration]
+connected_podcasts: [design-dont-detect]
 weight: 88
 audience: [instructors, assessment designers]
 foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
 assessment: [assessment]
 translation_of: faqs/reduce-ai-cheating
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-20T07:49:27-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -19,7 +21,7 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
-updated: "2026-11-15T16:26:08-05:00"
+updated: "2026-11-29T03:40:00-05:00"
 type: faq
 ---
 
@@ -147,7 +149,7 @@ Kisanduku cha kuteua ni tamko. Kisanduku cha kuteua kinarekodi kuwa mwanafunzi a
 
 ## Nini kitakurudia
 
-**"Sina muda wa kubuni kozi upya muhula huu."** Usibuni kozi upya. Buni kazi moja upya: hatua moja isiyosaidiwa, mstari mmoja wa rubriki wenye pointi. Hilo ni badiliko la saa mbili, na ndilo badiliko ambalo mapitio ya tafiti 72 yanataja.
+**"Sina muda wa kubuni kozi upya muhula huu."** Usibuni kozi upya. Buni kazi moja upya: hatua moja isiyosaidiwa, mstari mmoja wa [[rubrics|rubriki]] wenye pointi. Hilo ni badiliko la saa mbili, na ndilo badiliko ambalo mapitio ya tafiti 72 yanataja.
 
 **"Utetezi wa mdomo hauwezekani na wanafunzi 300."** Basi usiendeshe 300 kati yao. Ipe uzito sehemu ya kitabu kimefungwa, hitaji athari za mchakato, na chukua sampuli za ukaguzi wa mdomo kwenye mawasilisho yanayoonekana kutopatana na kazi za awali. Wanafunzi mia tatu hawana haja ya mazungumzo 300 kubadilisha mahesabu.
 

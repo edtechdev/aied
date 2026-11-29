@@ -10,13 +10,17 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/help-seeking
-source_updated: "2026-11-08T08:56:00-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [learners, self-regulated-learning, metacognition, scaffolding, intelligent-tutoring, student-experience, cognitive-offloading, learning-analytics, k-12, higher-ed, socratic-method, pedagogical-agent, ai-literacy, trust-calibration, affective-tutoring, feedback, active-learning, agentic-ai, student-support-and-success]
 connected_articles: [leite-its-k12-meta-analysis-2025, taufer-human-ai-interaction-haidl-2026, abdelghani-student-llm-epistemic-proactivity-math-2026, mihaylova-llm-feedback-live-programming-course-2026, humburg-scistory-ai-supported-inquiry-science-learning-games-2025, penquiry-pen-based-llm-qa-2026, tutortrace-learner-behavioral-states-2026, viberg-efficiency-effectiveness-srl-llm-help-seeking-2026, one-click-away-khanmigo-two-year-school-experiment-2026, virtual-tutoring-computer-assisted-learning-takeup-2026, studychat-student-dialogues-chatgpt-ai-course-2026, lak2026-hint-button-unproductive-use, ai-fallibility-warning-help-seeking, regulating-ai-tutor-adolescent-srl, guided-llm-scaffolding-independent-learning, rethinking-scaffolding-llm-tutors, uneven-impact-generative-ai-student-learning-2026, reed-resource-literacy-genai-composition-2026, course-specific-rag-help-seeking-higher-ed-2026, adaptive-scaffolding-contingency-comet-tutor-2026, helpcoach-ai-help-seeking-scaffolding-2026, guided-ai-tutor-impasse-resolution-2026, student-query-demand-hybrid-ai-support-2026, wyszynski-genai-user-input-engineering-statics-2026, huang-multi-agent-self-regulated-learning-cs-2026, habit-over-intention-genai-help-seeking-engineering-2026]
@@ -64,6 +68,8 @@ Utafiti katika hifadhi hii ya maarifa unabainisha mifumo halisi, inayoweza kuchu
 
 Viashiria viwili rahisi, vinavyoweza kuelezewa — maombi ya vidokezo ya mapema na kusoma vidokezo kwa juu juu — vinaweza kuhesabiwa kutoka kumbukumbu za kawaida za katahini na vinahusishwa kwa uthabiti na kupungua kwa [[learning-gains|faida za kujifunza]] kwa mihula mingi, hata baada ya kudhibiti [[prior-knowledge|maarifa ya awali]]. Hii inafanya iwe rahisi kwa [[learning-analytics]] [[visualization|dashibodi]] na uingiliaji wa muda halisi, tofauti na vigunduzi changamano vya kujifunza kwa mashine vya "kupiga mchezo wa mfumo".([[lak2026-hint-button-unproductive-use]])
 
+Njia ya kutafuta msaada inaweza pia kufunguka nje ya kozi kabisa. Katika [[lambert-genai-mental-health-support-students-2026|uchunguzi wa wanafunzi katika chuo kikuu cha Uingereza]], sababu iliyotajwa zaidi na wanafunzi kwa kutumia AI ya kizalishaji ilikuwa ushauri walipokuwa na huzuni ya kihisia, kabla ya maarifa kuhusu [[well-being|afya ya akili]] na kabla ya kuitumia kama mtaalamu wa tiba au kocha wa kibinafsi — aina ya kutafuta msaada ambayo mwalimu haioni kamwe na hawezi kuipanga. [[lambert-genai-mental-health-support-students-2026|Lambert na wenzake (2026)]] wanasoma mtindo huo kama kutafuta msaada kwa njia isiyo rasmi, kukolezwa miongoni mwa wanafunzi wenye afya ya akili ya chini na wale walio na ulemavu uliotangazwa. Hilo hubadilisha swali la ubuni kuwa la wajibu wa kutunza: ikiwa zana ya matumizi ya jumla ndipo mwanafunzi anapoelekeza huzuni yake kwanza, njia ya rufaa kuelekea msaada wa binadamu lazima ionekane kutoka ndani ya mwingiliano huo.
+
 ## Kubuni mifumo ya AI kukuza utafiti msaada wenye tija
 
 ### Ngazi za msaada za jinsi wanafunzi wanauliza
@@ -90,9 +96,9 @@ Badala ya kuondoa msaada, utafiti unapendekeza kubuni upya jinsi unavyotolewa:
 
 - **Kuhamisha kutoka *kama* hadi *jinsi*** — swali muhimu la kubuni ni jinsi ya kupanga utoaji wa vidokezo unaolingana na kanuni za mapambano yenye tija, si kama vidokezo vitolewe kabisa.([[lak2026-hint-button-unproductive-use]])
 
-- **Usaidizi wa meta-uchanganuzi kwa uwasilishaji unaodhibitiwa na mwanafunzi.** Kukusanya majaribio 18 ya K-12 ya Marekani, mifano iliyotatuliwa (g = 0.324) na vidokezo vya mahitaji (g = 0.365) vilikuwa na umuhimu wakati vidokezo vya wakati unaofaa vilivyoshikwa moja kwa moja havikuwa — ingawa waandishi wanaonya wadhibiti dhaifu wa kibinafsi wanaweza kutumia vibaya vipengele vya mahitaji ([[leite-its-k12-meta-analysis-2025|Leite et al., 2025]]).
+- **[[meta-analysis-systematic-review|Usaidizi wa meta-uchanganuzi]] kwa uwasilishaji unaodhibitiwa na mwanafunzi.** Kukusanya majaribio 18 ya [[k-12|K-12]] ya Marekani, mifano iliyotatuliwa (g = 0.324) na vidokezo vya mahitaji (g = 0.365) vilikuwa na umuhimu wakati vidokezo vya wakati unaofaa vilivyoshikwa moja kwa moja havikuwa — ingawa waandishi wanaonya wadhibiti dhaifu wa kibinafsi wanaweza kutumia vibaya vipengele vya mahitaji ([[leite-its-k12-meta-analysis-2025|Leite et al., 2025]]).
 
-- **Urefu wa ujumbe ni kianzio ambacho utafiti wa uwasilishaji umepima kweli.** Katika kozi ya programu ya moja kwa moja, vidokezo virefu vya LLM vilitabiri usahihi mbaya zaidi wa uwasilishaji unaofuata, majaribio mengi yaliyobaki na uwasilishaji upya wa polepole, kwa kila mkengeuko wa kawaida wa herufi 204.9 katika jozi 14,809 za mwanafunzi na zoezi ([[mihaylova-llm-feedback-live-programming-course-2026|Mihaylova et al., 2026]]). Usomevu haukuhamisha matokeo yoyote kwa kiasi, kwa hivyo kiasi kilikuwa na umuhimu zaidi kuliko ugumu.
+- **Urefu wa ujumbe ni kianzio ambacho utafiti wa uwasilishaji umepima kweli.** Katika kozi ya programu ya moja kwa moja, vidokezo virefu vya LLM vilitabiri usahihi mbaya zaidi wa uwasilishaji unaofuata, majaribio mengi yaliyobaki na uwasilishaji upya wa polepole, kwa kila mkengeuko wa kawaida wa herufi 204.9 katika jozi 14,809 za mwanafunzi na zoezi ([[mihaylova-llm-feedback-live-programming-course-2026|Mihaylova et al., 2026]]). [[reading-education|Usomevu]] haukuhamisha matokeo yoyote kwa kiasi, kwa hivyo kiasi kilikuwa na umuhimu zaidi kuliko ugumu.
 - **Vidokezo vya awali kwenye sehemu ile ile ya kozi vilihusishwa na mafanikio ya chini kwenye hatua ya ujumuishaji.** Wanafunzi waliopewa maoni kuhusu hatua za awali za mradi walitatua hatua yao ya mwisho kwa 95.6% ya muda dhidi ya 98.1% kwa wale wasio na maoni hayo, mgawo wa log-odds wa -1.096 ([[mihaylova-llm-feedback-live-programming-course-2026|Mihaylova et al., 2026]]). Waandishi hawasomi hilo kama madhara, kwa kuwa wanafunzi wanaotafuta vidokezo kwa hakika ni wale ambao wangepambana hapo hata hivyo, swali la [[self-regulated-learning|ufuatiliaji]] ambalo ukurasa huu unauliza.
 
 ### Tatizo la kupokea katika watahiniwa wa LLM
@@ -100,9 +106,14 @@ Badala ya kuondoa msaada, utafiti unapendekeza kubuni upya jinsi unavyotolewa:
 
 Wanafunzi wa ulimwengu halisi mara nyingi **wanapita [[conversational-ai|chatbot]] ya [[scaffolding]]** — si lazima kwa njia ya kudhuru, lakini mara nyingi kwa sababu ya kutolingana kati ya muundo wa kieledu wa chatbot na malengo ya mwanafunzi mwenyewe ya kujifunza. Mistari ya tathmini lazima ipime si kama katahini anaweka ngazi za msaada tu, bali kama wanafunzi *wanachukua* ngazi hizo za msaada, badala ya kudhaniwa kuwa watazichukua.([[rethinking-scaffolding-llm-tutors]])
 
+- Katika mchezo wa kuigiza jukumu wa wiki tatu wa darasa la tano, wanafunzi wote 42 katika hali ya GenAI waliuliza mwalimu wa ndani ya mchezo, na 61.9% walitaja nafasi ya kuuliza miongoni mwa kile walichothamini; kadhaa walisema waliuliza maswali waliyohofia kumwuliza mwalimu halisi ([[zhou-genai-contextual-games-computational-thinking-2026|Zhou et al., 2026]]).
 ## Kutafuta msaada na kujifunza kwa kujidhibiti
 
 Kutafuta msaada ni sehemu ya lazima ya [[self-regulated-learning]]: utafiti msaada wenye tija unahitaji wanafunzi kufuatilia ufahamu, kuhukumu lini msaada unahitajika, na kuchagua vyanzo vinavyofaa. Katika miktadha ya GenAI, hii inakuwa ngumu zaidi, kwa kuwa wanafunzi lazima pia watekeleze [[agency]] juu ya AI na kudumisha uangalifu wa maarifa badala ya kujitoa kwake. Utafiti katika hifadhi hii ya maarifa unaunga mkono hitaji la [[scaffolding|ngazi za msaada]] zinazokuza matumizi ya AI [[agentic-ai|ya kuwakilisha zaidi]] na yenye utangulizi wa maarifa, na unasisitiza hatari ya [[cognitive-offloading|Kutegemea Kupita Kiasi]] na [[cognitive-offloading]] utafiti msaada unapodhoofika kuwa utafiti wa majibu bila masharti.([[regulating-ai-tutor-adolescent-srl]])([[guided-llm-scaffolding-independent-learning]])
+
+Ushahidi wa kiwango cha idadi ya watu unachanganya hadithi ya uingizwaji: kati ya wanafunzi 12,191 wa PISA 2025 katika mikoa minne ya China, matumizi ya mara kwa mara ya GenAI kwa kazi za shule yaliambatana na kutafuta msaada zaidi wa kielimu (β = 0.169), si kidogo ([[wu-genai-scientific-literacy-china-2026|Wu et al. (2026)]]).
+
+Kumbukumbu huweka mahitaji kwenye saa na kwenye kipengele. Katika kozi ya Statics yenye wanafunzi 215, maswali kwa msaidizi wa kitabu cha masomo anayeungwa mkono na ChatGPT yalifikia kilele siku za Jumapili na Jumatatu na tena kati ya saa 1 na 3 asubuhi, saa ambazo masaa ya ofisi yalikuwa yamefungwa ([[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski, Barry na Dosse, 2026]]). Kile wanafunzi wanaomba hufuata ugumu: majaribio ya kuulizwa katika kozi ya [[graduate-education|uzamili]] ya lugha ya mkusanyiko yalikuwa na uwezekano mdogo wa kuwa sahihi (OR = 0.35), na uhamasishaji wa metaji ulikita kwenye vipengele vya wastani, ambapo majaribio yaliyoulizwa yalikuwa na mara 3.79 za uwezekano wa mafanikio ([[huang-multi-agent-self-regulated-learning-cs-2026|Huang et al., 2026]]). [[item-response-theory|Ugumu wa kipengele]], zaidi ya ubuni wa vidokezo, huamua kama msaada unakuwa wa kutafakari.
 
 ### Utafiti msaada unaopatanishwa na LLM kama mchakato wa hatua nne
 
@@ -118,6 +129,7 @@ Katika [[english-education|uandishi]] wa mtandaoni kamili, upatikanaji wa zana s
 
 **Mtiririko wa pili unauliza swali lile lile kutoka upande wa miundombinu.** [[taufer-human-ai-interaction-haidl-2026|Taufer na wenzake (2026)]] wanadai kuwa mabadilishano ya binadamu na AI ni daraja la data lake lenyewe: uwakilishi wao hurekodi hali ya kihesabu iliyochochea ombi, ombi lenyewe, jibu, tathmini ya mtumiaji juu yake na utekelezaji uliofuata, kama kitu kimoja. Maswali kisha huainishwa kama urejeshaji wa kosa, hatua inayofuata iliyokwama, msaada wa kimawazo au uthibitishaji kutokana na muktadha huo. Katika usambazaji wa JupyterLab wa wanafunzi 35 unaojumuisha jozi 140 za mwanafunzi na kazi, hesabu za mwingiliano tuli zilihusiana na seli zilizotekelezwa kwa mafanikio kwa r = 0.12 tu, wakati jozi 37 zilikuwa na ufikiaji na hazikutumia kamwe na 26 zilitumia nje ya hali waliyopangiwa.
 
+- Pale rekodi ya ufundishaji inaweza kupimwa, kuizuia ombi ni jambo la busara, kwa hivyo kutokuwepo kwa kutafuta msaada hakuwezi kusomwa kama kutokuwepo kwa hitaji: kiashiria kile kile cha kumbukumbu kinamaanisha kitu tofauti chini ya tathmini ([[nakamura-observability-authenticity-paradox-stem-assessment-2026|Nakamura, 2026]]).
 ## Athari za kubuni na utafiti
 
 1. **Buni uwezo wa utafiti msaada kwa makusudi.** Vitufe vya msaada vinavyoendelea na vinavyoonekana wazi vinaweza kuwezesha mikakati ya kupita; ahirisha upatikanaji na upange utoaji kuunga mkono [[desirable-difficulties|mapambano yenye tija]].([[lak2026-hint-button-unproductive-use]])
@@ -133,3 +145,11 @@ Katika [[english-education|uandishi]] wa mtandaoni kamili, upatikanaji wa zana s
 - **"Maombi ya msaada yanahusu kujifunza."** **Mahitaji ya msaada wa kiendeshaji** yanachanganya dhana hiyo: katika **maswali 4,093**, angalau **20.4% yaliuliza kuhusu hali ya kuwasilisha inayosubiri badala ya maarifa**. Moja ya tano ya mahitaji ya msaada ilikuwa ya kiutawala.
 
 - **"Kutumia katahini wa AI kunamaanisha kufuatilia kujifunza kwako mwenyewe."** Katika utafiti wa **wanafunzi 98 wa Darasa la 9** wanaotumia katahini wa GenAI, mwingiliano **ulitawaliwa na maombi ya kifaa karibu bila ufuatiliaji au tathmini ya kujifunza kwao wenyewe**. Kuomba majibu si kutafuta msaada kwa maana ambayo dhana hii inakusudia.
+
+## Wakati tabia inachukua nafasi ya kuuliza
+
+Kutafuta msaada kwa kawaida huchunguzwa kama uamuzi — hukumu ya kama kuuliza kunafaa gharama yake. Utafiti wa PLS-SEM wa 2026 wa wanafunzi na waelimishaji 392 wa uhandisi nchini Ufilipino unaonyesha kwamba, mara [[generative-ai|AI ya kizalishaji]] inapowekwa, uamuzi umekwisha kufanywa kwa kiasi kikubwa: **tabia ilitabiri kuhamishwa kwa kutafuta msaada wa binadamu kwa β = 0.711**, wakati [[technology-acceptance-model|nia ya tabia]] ilitabiri kwa β = 0.039, njia isiyotofautiana kitakwimu na sifuri. Nusu ya watumiaji wa GenAI katika sampuli hiyo (49.6%) waliripoti kuomba msaada kwa mtu mara chache zaidi, na 15.8% pekee walitaja binadamu kama rasilimali yao ya kwanza walipokwama, dhidi ya 30.4% waliotaja zana.
+
+Athari mbili zinafuata kwa jinsi kutafuta msaada kunavyopangwa. Kwanza, uingiliaji unaolenga mitazamo au kufanya kuuliza kuvutia zaidi unashindana na utaratibu ambao tayari ni wa kiotomatiki — unahitaji kulenga utaratibu, si imani. Pili, kipengele kimoja tu kilichopunguza *kuhamishwa* kilikuwa wasiwasi kuhusu [[academic-integrity|uadilifu wa kitaaluma]] (β = −0.329), jambo linalodokeza kwamba kuhifadhi ushauri wa binadamu kunapatikana kwa uwezekano mkubwa zaidi kupitia vituo vinavyohitajika vya mwingiliano — ukaguzi wa wenza, [[oral-assessment|utetezi wa mdomo]], msaada wa maabara unaosimamiwa — kuliko kupitia ujumbe.([[habit-over-intention-genai-help-seeking-engineering-2026|Pao et al., 2026]])
+
+Uchunguzi huo hupima tabia; mahojiano yanaweza kusema jinsi inavyoundwa. [[traberg-help-becomes-habit-genai-reliance-2026|Traberg na wenzake (2026)]] wanaelezea mzunguko kati ya wanafunzi 15 wa Norway: msuguano wa kitaaluma hufanya zana ivutie, msaada mzuri unaorudiwa hupunguza ufikiri kabla ya matumizi yafuatayo, na mazoezi ya mara kwa mara yanayosaidiwa na AI hubadilisha jinsi kufanya kazi peke yako kunavyohisi. Mandhari yao ya kuchora mistari na kulinda nafsi ya kufikiri yanaonyesha wanafunzi wakipinga mzunguko wenyewe, jambo linaloweka kianzio cha kiutendaji kwenye upatikanaji wakati wa kazi ngumu badala ya kwenye nia.

@@ -8,13 +8,17 @@ pedagogy: [active-learning, cognitive-psychology, collaborative-learning, learni
 technology: [educational-nlp, learning-analytics]
 confidence: high
 translation_of: concepts/icap-framework
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [active-learning, collaborative-learning, student-engagement, learning-analytics, constructivist, learning-design, metacognition, ai-literacy, human-in-the-loop-ai, limitations-in-aied-research]
 connected_articles: [icap-cognitive-engagement-llm-agents, hingle-collaborative-ai-literacy-2025, interactive-learning-dashboards-engagement, multimodal-learning-genai, llm-facilitation-timing-online-discussions, adaptive-scaffolding-cognitive-engagement-its, cogevolution-student-cognitive-evolution-agent-2026, assessing-student-drive-framework-2025]
@@ -88,6 +92,8 @@ Msititi wa ICAP juu ya mwingiliko wa uzalishaji na wa kiwango cha mchakato umech
 2. **Shirikisha wanafunzi katika hali zote.** Mafunzo ya [[ai-literacy|ujuzi wa AI]] yenye ufanisi yanashirikisha wanafunzi katika viwango vingi vya ICAP — mwonekano wa kupitisha, mabadiliko ya kuendeshwa, uzalishaji wa kuunda, na majadiliano ya kuingiliana — huku yanachagua hali inayolingana na lengo la kujifunza.([[hingle-collaborative-ai-literacy-2025]])
 3. **Pima mwingiliko kwa ukweli.** ICAP inawapa watafiti na wabuni msamiati wa pamoja wa kutofautisha mwingiliko halisi wa kiakili na shughuli tu — marekebisho ya [[student-engagement]] iliyo dhaifu.([[icap-cognitive-engagement-llm-agents]])
 4. **Angalia pengo la uwekaji wa lebo la kibinadamu–LLM.** Kama mifumo ya kiotomatiki yanatumika kuweka kodi ya mwingiliko, upungufu wao wa mpangilio kulingana na wataalam waliofunzwa lazima uhesabiwe.([[icap-cognitive-engagement-llm-agents]])
+
+Ubunifu wa kazi, na si ubunifu wa zana peke yake, huweka kikomo cha juu. Katika nyuzi 829 zilizowekwa kodi katika kozi 40 za chuo kikuu, kazi zilizozalishwa pale mazungumzo yalipokuwa ya Kuunda au ya Kuingiliana zilipata alama za wenzao za ubora wa mwisho kwa kiasi kidogo zaidi ([[zhuang-dialogue-to-task-cognitive-engagement-2026|Zhuang et al. (2026)]]).
 
 ## Dhana Potofu za Kawaida
 

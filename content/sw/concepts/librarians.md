@@ -11,13 +11,17 @@ audience: [librarians, learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/librarians
-source_updated: "2026-10-25T20:50:00-04:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [ai-literacy, information-and-media-literacy, libraries, evaluative-judgment, critical-thinking, academic-integrity, human-in-the-loop-ai, human-ai-collaboration, recommender-systems-and-learning-paths, knowledge-graph, scaffolding, inquiry-based-learning, research-methods-aied, higher-ed, learners]
 connected_articles: [ai-assisted-seminar-learning-information-literacy-2026, genai-academic-search-workshop, maybee-disruptive-partnerships-sap-2025, aarc-ai-research-competency-2026, pearls-epistemic-verification-2026, hingle-collaborative-ai-literacy-2025, ithaka-sr-ai-skills-college-graduates-2026, bird-multimodal-educational-literature-2026, cognitive-offloading-llm-synthesis-writing, citation-errors-hallucinations-computing-education-2026]
@@ -36,7 +40,7 @@ connected_articles: [ai-assisted-seminar-learning-information-literacy-2026, gen
 
 ## Utangulizi
 
-Wakala wa makazi ya vitabu ni wataalam wanaokaa kati ya swali la mwanafunzi na rekodi ya kitaaluma: wakala wa kumbukumbu na wa mawasiliano, wataalam wa masomo, wakala wa makazi ya vitabu wanaofundisha wanaotoa mafunzo ya ujuzi wa habari, na wafanyakazi wanaosimamia maktaba na hazina. Katika [[ai-education|AI katika elimu]] wanatajwa mara chache zaidi kuliko [[teacher-role|walimu]] na [[administrator|wasimamizi]], hata hivyo korpusi inawapa nafasi mahususi, inayoweza kujaribiwa. Wao ni jibu la binadamu kwa tatizo la kuaminika ambalo [[generative-ai]] linaunda, ni wakufunzi wanaofundisha [[evaluative-judgment]] na mkakati wa utafutaji badala ya kutoa vyanzo tu, na — katika kesi yenye nguvu zaidi ya hifadhi ya maarifa — sehemu iliyobuniwa ya mfumo wa AI badala ya huduma iliyo kando yake.
+Wakala wa makazi ya vitabu ni wataalam wanaokaa kati ya swali la mwanafunzi na rekodi ya kitaaluma: wakala wa kumbukumbu na wa mawasiliano, wataalam wa masomo, wakala wa makazi ya vitabu wanaofundisha wanaotoa mafunzo ya ujuzi wa habari, na wafanyakazi wanaosimamia maktaba na hazina. Katika [[ai-education|AI katika elimu]] wanatajwa mara chache zaidi kuliko [[teacher-role|walimu]] na [[administrator|wasimamizi]], hata hivyo korpusi inawapa nafasi mahususi, inayoweza kujaribiwa. Wao ni jibu la binadamu kwa tatizo la kuaminika ambalo [[generative-ai]] linaunda, ni wakufunzi wanaofundisha [[information-and-media-literacy|ujuzi wa habari]] na [[evaluative-judgment]] na mkakati wa utafutaji badala ya kutoa vyanzo tu, na — katika kesi yenye nguvu zaidi ya hifadhi ya maarifa — sehemu iliyobuniwa ya mfumo wa AI badala ya huduma iliyo kando yake.
 
 Ukurasa huu unatendea nafasi kama tofauti na majirani zake. [[educational-technology-developers]] wanajenga mifumo ya urejeshaji na mapendekezo; wakala wa makazi ya vitabu wanaamua kile mifumo hiyo haipaswi kuaminiwa kuhitimisha. [[academic-integrity]] inaweka matumizi ya AI kama uandishi na ufichuzi; uwekaji wa wakala wa makazi ya vitabu — kusikia, asili, ufikivu — ni wa karibu lakini mahususi zaidi.
 

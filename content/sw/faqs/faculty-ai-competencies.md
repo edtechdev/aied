@@ -2,12 +2,13 @@
 title: "Uwezo Gani Wanaohitaji Waelimishaji kuhusu AI?"
 created: "2026-10-13T05:28:00-04:00"
 connected_faqs: [faculty-development-ai, ai-save-instructor-time, top-10-findings-ai-education-instructors]
+connected_podcasts: [orchestrators-not-sages]
 weight: 70
 foundations: [ai-literacy, educational-development, teacher-role, teacher-ai-competency]
 audience: [faculty developers, instructors]
 level: [adult learning]
 translation_of: faqs/faculty-ai-competencies
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-28T19:00:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -19,7 +20,7 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
-updated: "2026-11-15T16:26:08-05:00"
+updated: "2026-11-29T03:40:00-05:00"
 type: faq
 ---
 
@@ -64,7 +65,7 @@ Dodoso linaweza hata kutabirika vizuri mno. [[moreira-choez-explainable-ml-facul
 
 Utafiti wa mitiririko ya kazi ya [[agentic-ai|mawakala wengi]] wa mwalimu unaongeza sababu ya pili ya kujaribu badala ya kuuliza: kufikiri kwa mifumo, imani za ufundishaji na [[self-efficacy|kujiamini]] huingiliana katika ujumuishaji wa AI, hivyo kipindi kile kile huwafikia kwa namna tofauti wahadhiri wawili wenye asili ya somo moja. Hilo linatoa hoja kwa programu zilizotofautishwa, na kinyume na warsha ya zana ya ukubwa mmoja inayotosha kila mtu ambayo taasisi nyingi huendesha.
 
-Toleo la bei nafuu la tathmini ya utendaji ni kazi, si kifaa. Omba kila mshiriki alete kazi moja, airekebishe na modeli wakati wa kipindi, kisha atetee marekebisho hayo kwa mwenzake: nini kilibadilika, sasa kinatathmini nini, mwanafunzi hawezi kupewa alama kwa kitu gani tena. Hilo huchukua dakika ishirini na linakuambia zaidi ya kipimo chochote cha mwisho wa siku.
+Toleo la bei nafuu la tathmini ya utendaji ni kazi, si kifaa. Omba kila mshiriki alete kazi moja, airekebishe na modeli wakati wa kipindi, kisha atetee marekebisho hayo kwa mwenzake: nini kilibadilika, sasa kinatathmini nini, mwanafunzi hawezi kupewa alama kwa kitu gani tena. Hilo huchukua dakika ishirini na linakuambia zaidi ya kipimo chochote cha mwisho wa siku. Toleo la ulinganisho hujaribu kitu kilekile kwa utofautishaji mkali zaidi: waombe washiriki wapange somo, modeli iandike rasimu ya somo hilo hilo, kisha waeleze walichokibakiza, walichokibadilisha au walichokikataa. [[yip-preservice-lesson-planning-genai-judgement-2026|Yip na wenzake (2027)]] waliendesha mfuatano huo kwa walimu 18 wa kabla ya utumishi na wakagundua mienendo mitatu thabiti — wanamapokeo wanaomweka mwalimu katikati, washirikishi wanaochagua, na wabunifu chipukizi — iliyofuata uzoefu wa awali na imani kuhusu nani anawajibika kwa somo badala ya ufasaha wa kuandika dokezo. Mipaka miwili ni muhimu ikiwa utaitumia: kazi hiyo huzalisha ushahidi wa kufikiri kwa tathmini lakini hakuna kiwango cha pamoja cha kuihukumia, na ni itifaki ya mahojiano ya utafiti, si kifaa kilichothibitishwa.
 
 ## Tarajia udhaifu uwe kwenye ujumuishaji
 

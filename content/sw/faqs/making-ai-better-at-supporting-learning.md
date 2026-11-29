@@ -48,7 +48,7 @@ Mafunzo ni jambo la kweli na wakati mwingine ni lazima. Ni kitu cha tatu au cha 
 
 **2.** Weka upatikanaji juu ya nyenzo zako mwenyewe mbele ya modeli. Ni faida kubwa zaidi ya mara moja iliyoripotiwa hapa kwa gharama hiyo, na inaweza kurudishwa nyuma.
 
-**3.** Andika ilani kwa kuzingatia rubriki yako na urudie hadi maboresho yakome. Kiwango tambarare ni ishara kwamba mafunzo yanaweza kuongeza kitu.
+**3.** Andika ilani kwa kuzingatia [[rubrics|rubriki]] yako na urudie hadi maboresho yakome. Kiwango tambarare ni ishara kwamba mafunzo yanaweza kuongeza kitu.
 
 **4.** Rekebisha uzito kwa [[llm-training-and-fine-tuning|LoRA]] pale lengo lilipo imara na finyu: muundo, rubriki, kiwango cha usomaji, msamiati wa taaluma.
 

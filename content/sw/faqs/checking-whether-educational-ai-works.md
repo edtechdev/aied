@@ -60,7 +60,7 @@ Familia mbili za nambari zinatawala fasihi hii. Zote mbili hupima jinsi matokeo 
 
 **Alama za makubaliano** (QWK, kappa yenye uzito wa mraba) hupima jinsi alama za modeli zinavyolingana na za mtu. Modeli inaweza kufanana na mkaguzi kwenye alama ya mwisho huku ikiwa mbaya kuhusu kwa nini, na "kwa nini" ndicho kipande ambacho mwanafunzi hujifunza kutokana nacho.
 
-Mwanafunzi anaweza kufikia jibu baya kwa njia mbaya inayofanana na njia sahihi, na hakuna alama ya ufanano inayotambua hilo. Ikiwa hoja ni kitu unachokijali, kipimo kinapaswa kuisoma: rubriki inayotumiwa na mtu, au ukaguzi ulioandikwa kwa hatua hiyo mahususi.
+Mwanafunzi anaweza kufikia jibu baya kwa njia mbaya inayofanana na njia sahihi, na hakuna alama ya ufanano inayotambua hilo. Ikiwa hoja ni kitu unachokijali, kipimo kinapaswa kuisoma: [[rubrics|rubriki]] inayotumiwa na mtu, au ukaguzi ulioandikwa kwa hatua hiyo mahususi.
 
 Msaidizi wa kozi ya Linear Control Systems anaripoti hili kwa njia sahihi. Mpangilio wake bora ulifikia alama ya ufanano ya **0.4093** dhidi ya majibu ya marejeleo, huku uboreshaji ukipimwa kwa uhakika juu ya sifuri, na waandishi wanasema wazi kwamba nambari hupima maneno na muundo ([[lora-finetuned-control-systems-course-qa-2026]]). Alama haivutii, na karatasi bado ni muhimu, kwa sababu inasema alama inashughulikia nini.
 

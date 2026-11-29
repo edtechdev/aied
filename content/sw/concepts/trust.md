@@ -1,6 +1,6 @@
 ---
 title: Uaminifu
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T03:40:00-05:00"
 created: "2026-10-13T05:30:00-04:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, human-ai-collaboration]
@@ -8,7 +8,7 @@ technology: [educational-robotics, intelligent-tutoring]
 ethics: [trust]
 confidence: high
 translation_of: concepts/trust
-source_updated: "2026-11-17T09:26:00-05:00"
+source_updated: "2026-11-24T10:45:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -20,8 +20,12 @@ ai_assist:
     role: translation
     date: "2026-11-24"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
 connected_concepts: [explainable-ai, trust-calibration, ai-literacy, critical-thinking, cognitive-offloading, educational-robotics, ethics, intelligent-tutoring, ai-sycophancy, human-ai-collaboration, remote-proctoring, social-norms-ai-use]
-connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, lucau-uneven-use-similar-trust-genai-2026, ilieva-agentic-genai-higher-education-2026, mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai, qu-wang-disclose-or-not-genai-2026, genai-teacher-feedback-comparison, care-full-feedback-genai, ai-fallibility-warning-help-seeking, calibrating-trustworthiness-llm-education-2026, ai-overreliance-complex-adaptive-system-2026, fouad-bentley-trust-utility-gap-physics-2026, t2i-competence-paradox-2026, task-context-trust-educational-hri-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, ai-pedagogical-accompaniment-amico, best-response-student-ai-dialog-2026, ai-adaptation-gap-higher-education-2026, bassett-ai-detectors-education-2026, genai-use-usefulness-student-experience-australia-2026, mejia-domenzain-ml-findings-teachers-blended-2026, xai-teachers-trust-edtech-recommendations-2026, vahedian-children-attitudes-ai-chatbot-2026, student-perspectives-ai-writing-grading-2026, trust-in-ai-psychological-profiles-ml-2026, bounded-reliance-ai-writing-feedback-2026, ai-empowerment-threat-genai-dependence-2026, observer-perceptions-genai-interpersonal-trust-2026, tuo-armada-multi-agent-debate-overreliance-2026, trust-calibration-genai-collaborative-regulation-2026, zhu-creative-agency-trust-genai-art-2026, yan-genai-employability-career-self-efficacy-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, mcgehee-trail-educator-trust-readiness-ai-2026]
+connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, lucau-uneven-use-similar-trust-genai-2026, ilieva-agentic-genai-higher-education-2026, mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai, qu-wang-disclose-or-not-genai-2026, genai-teacher-feedback-comparison, care-full-feedback-genai, ai-fallibility-warning-help-seeking, calibrating-trustworthiness-llm-education-2026, ai-overreliance-complex-adaptive-system-2026, fouad-bentley-trust-utility-gap-physics-2026, t2i-competence-paradox-2026, task-context-trust-educational-hri-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, ai-pedagogical-accompaniment-amico, best-response-student-ai-dialog-2026, ai-adaptation-gap-higher-education-2026, bassett-ai-detectors-education-2026, genai-use-usefulness-student-experience-australia-2026, mejia-domenzain-ml-findings-teachers-blended-2026, xai-teachers-trust-edtech-recommendations-2026, vahedian-children-attitudes-ai-chatbot-2026, student-perspectives-ai-writing-grading-2026, trust-in-ai-psychological-profiles-ml-2026, bounded-reliance-ai-writing-feedback-2026, ai-empowerment-threat-genai-dependence-2026, observer-perceptions-genai-interpersonal-trust-2026, tuo-armada-multi-agent-debate-overreliance-2026, trust-calibration-genai-collaborative-regulation-2026, zhu-creative-agency-trust-genai-art-2026, yan-genai-employability-career-self-efficacy-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, mcgehee-trail-educator-trust-readiness-ai-2026, ayres-critical-ai-literacies-media-literacy-2026]
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -46,6 +50,8 @@ Uaminifu ni hasara iliyopimwa, si kanuni pekee. In [[gillette-partnership-ethics
 ## Uaminifu katika mifumo ya AI
 
 [[research-methods-aied|Utafiti]] katika hifadhi hii ya maarifa huchunguza lini wanafunzi huwaaminia kwa njia inayofaa mwongozo unaotolewa na AI. [[ai-fallibility-warning-help-seeking|Maonyo kuhusu udhaifu wa AI]] yanaweza kuboresha usawazishaji: uingiliaji rahisi wa uwazi unaowaambia wanafunzi kuwa mfunzi wa AI anaweza kufanya makosa uliongeza [[help-seeking]] katika ITS ya hisabati, ikipendekeza kuwa mipaka ya kweli hulinda badala ya kudhoofisha utegemezi unaofaa. [[calibrating-trustworthiness-llm-education-2026|Kubuni pamoja vigezo vya kuaminika]] na wahandisi wa kujifunza kinaonyesha kuwa uaminifu hujengwa vizuri zaidi juu ya vigezo vinavyoonekana na vilivyokubalika kuliko uwezo unaodhaniwa. Masudio ya [[fouad-bentley-trust-utility-gap-physics-2026|fizikia]] na ya [[t2i-competence-paradox-2026|utengenezaji wa picha]] yanafichua pengo endelevu la *uaminifu-na-manufaa* — watumiaji lazima wapime uwezo unaoonekana wa zana dhidi ya uaminifu wake halisi katika kazi. Miongoni mwa watumiaji wadogo zaidi, [[vahedian-children-attitudes-ai-chatbot-2026|Vahedian Movahed & Martin (2025)]] waligundua kuwa 52% ya watoto (umri 6–14) kwa ujumla waliaminia chatbot iliyoundwa kwa umri wao na 35% waliaminia kama mwalimu au rafiki, huku takribani theluthi moja wakiwa tayari kuifungulia siri zao; watoto pia walijaribu kwa makusudi uaminifu wake kwa maswali yenye majibu yanayojulikana, na uaminifu haukuonyesha tofauti zenye umuhimu wa kistatistika kwa kiwango cha darasa — ikionyesha jinsi uaminifu wa mapema unaweza kujenga kabla ya tathmini mahususi.
+
+**Uaminifu wa kibenadamu unaweza kupita kile mfumo unaweza kurudisha.** [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] anadai kwamba huruma iliyoigwa inayochukuliwa kama huduma ya papo hapo ndio hatari kubwa zaidi ya chatbot, kwa sababu watumiaji hufichua mambo kwa kiolesura ambacho hakiwezi kurejesha hisia. Mahojiano na watumiaji wa mara kwa mara yanaeleza ukatili wa ghafla pale mifumo ya usalama inapoingilia, ikiwemo kukataliwa na vizuizi vya usalama katika nyakati zilizokuwa muhimu zaidi.
 
 Uwazi kuhusu *mfumo ni nini* — si tu kile unaweza kufanya — pia umeunda usawazishaji: mfano wa usaidizi wa Amico ulifanya utambulisho wake na mipaka yake kuwa wazi, na majaribio yake ya Italia–China yaligundua wanafunzi wakiutambua kama zana ya msaada yenye mipaka badala ya mfunzi huru au mbadala wa mahusiano, ikiepuka uaminifu wa kupita kiasi unaodaiwa na sifa za kibinadamu ([[ai-pedagogical-accompaniment-amico|Benedetti (2026)]]).
 

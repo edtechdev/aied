@@ -12,13 +12,17 @@ page_kind: [framework, synthesis]
 confidence: high
 methods: [research-methods-aied]
 translation_of: concepts/learning-sciences
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [learning-theories, cognitive-psychology, pedagogy, learning-design, research-methods-aied, theory-development-aied, design-based-research, teacher-education, educational-development, discipline-specific-aied, intelligent-tutoring, learning-analytics, assessment-validity, educational-measurement, cognitive-offloading, learning-gains, transfer-of-learning, teacher-role, equity-in-ai-education, educational-policy-ai]
 connected_articles: [competent-generative-ai-use-measures-review-2026, deceptive-overgeneralization-adaptive-learning-2026, demographic-signals-llm-student-assessment-2026, learning-paths-patterns-learning-design-2026, pause-ai-cognitive-offloading-self-reflection-2026, perrotta-zero-shot-governance-2026, rachatasumrit-example-problem-ratio-2026, reichert-human-centered-llm-chatbot-design-teachers-2026, sutedjo-faculty-genai-tpack-21-2026, wang-tutor-copilot-human-ai-live-tutoring-rct-2024, genai-support-threaten-learning-k20-expert-consensus-2026, three-pathways-student-ai-interaction-2026, agent-type-feedback-style-self-directed-learning-2026, metacognitive-processes-genai-interaction-logs-2026, sun-student-genai-entanglement-literacy-demands-2026, genai-reliance-human-agency-collaborative-learning-2026, wang-genai-metacognitive-prompting-preconceptions-2026]
@@ -80,13 +84,6 @@ Uwanja pia hujenga nadharia badala ya kupima tu miundo iliyokopwa: [[theory-deve
 
 Matokeo yana maana tu yanapofika kwenye ufundishaji, na safari hiyo inapitia kurasa tatu. [[educational-development]] ni mazoezi ya kitaasisi inayoyabeba — maendeleo ya waelimishaji, viwango, sera na [[learner-identity|kazi ya utambulisho]] hufanya uamuzi kama ubini uliothibitishwa unafika darasa, ambayo ni kwa nini ushahidi wa uwanja mara nyingi unaongoza kile taasisi zimetekeleza. [[teacher-education]] ni mahali maarifa yanapaswa kufika kabla ya mwalimu kuingia chumbani, na [[teacher-role]] ni mahali yanafika baadaye, katika hukumu ya wakati hadi wakati kuhusu lini kuingilia, ni kifaa kipi cha kutumia, na lini kumuacha mwanafunzi peke yake. Hakuna kati ya hizo tatu inayozalisha matokeo ya sayansi za kujifunza; zote tatu hufanya uamuzi kama matokeo hayo yanabadilisha mazoezi.
 
-## Dhana Potofu za Kawaida
-
-- **"Kizingiti cha juu cha ustadi kinahakikisha mwanafunzi anaweza kutofautisha."** [[deceptive-overgeneralization-adaptive-learning-2026|An, McLaren na Stamper (2026)]] walifanya **majaribio kumi na moja (N = 192)** na mifumo ya [[intelligent-tutoring]] na kugundua kwamba katika **kizingiti cha ustadi cha 95% mfumo ulisimamisha mazoezi kabla wanafunzi kufikia kesi inayohitaji kitendo kuzuiwa**, hivyo kasoro haikugunduliwa. Ustadi wa kitendo haukujumuisha kujua ni lini usikitumie, na kizingiti kilithibitisha kigezo kisicho sahihi.
-- **"Mifano zaidi ni salama zaidi."** [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger na Carvalho (2025)]] wanachukua uwiano wa mfano–tatizo kama **mwingiliano wa maudhui na matibabu**, na katika jaribio la 2×2 bora **lilitegemea maudhui**. Hakuna uwiano sahihi wa jumla, hivyo kiolezo kisichobadilika cha kufundisha ni kubahatisha dhidi ya mwingiliano.
-- **"Kurekebisha [[misconceptions|dhana potofu]] ni suala la kuwaambia wanafunzi jibu sahihi."** Mazoezi mafupi ya usitende yenye [[feedback]] inayotaja kizuizi kilichokosekana yalipunguza matumizi mabaya hadi **0.0%–23.1% (Cohen's h 1.70–2.44)**, na uchanganuzi wa pili wa **seti kumi na tatu za data za K-12 za *Decimal Point*** uligundua muundo ule ule. Uingiliaji uliofanikiwa ulikuwa mazoezi ya kutofautisha yenye maoni yaliyolengwa, si marekebisho kwa tamko, ambayo ni kile kazi ya [[refutation-text|maandishi ya kupinga]] inathibitisha kwa ujumla.
-- **"Kiwango cha juu cha Bloom kinamaanisha [[active-learning|kujifunza kwa vitendo]] zaidi."** Aina ya kujifunza ilifuatilia kiwango cha matokeo yaliyokusudiwa, **Upataji ukishuka kutoka takriban 50% ya shughuli katika kiwango cha Bloom 1 hadi karibu 20% katika kiwango 6**. Mahitaji ya kiakili na aina ya shughuli husonga pamoja lakini si mhimili mmoja, hivyo kuweka lebo ya kiwango cha Bloom kwenye kazi hakukwambii wanafunzi watafanya nini nayo.
-
 ## Hii inamaanisha nini kwa mazoezi
 
 **Kwa wakufunzi**
@@ -101,3 +98,10 @@ Matokeo yana maana tu yanapofika kwenye ufundishaji, na safari hiyo inapitia kur
 - Usisimamishe mazoezi kwa usahihi peke yake. Fanya sharti la kuzuia kuwa ujuzi wake wenyewe, la sivyo mfumo utathibitisha upitishaji kupita kiasi.
 - Acha uwiano uwe kigezo badala ya kitu kisichobadilika, kwa sababu ushahidi unasema bora hutegemea maudhui.
 - Ripoti ni kigezo kipi ambacho kigezo chako kinapima, tofauti na kigezo kipi ambacho uthibitisho wako unapima.
+
+## Dhana Potofu za Kawaida
+
+- **"Kizingiti cha juu cha ustadi kinahakikisha mwanafunzi anaweza kutofautisha."** [[deceptive-overgeneralization-adaptive-learning-2026|An, McLaren na Stamper (2026)]] walifanya **majaribio kumi na moja (N = 192)** na mifumo ya [[intelligent-tutoring]] na kugundua kwamba katika **kizingiti cha ustadi cha 95% mfumo ulisimamisha mazoezi kabla wanafunzi kufikia kesi inayohitaji kitendo kuzuiwa**, hivyo kasoro haikugunduliwa. Ustadi wa kitendo haukujumuisha kujua ni lini usikitumie, na kizingiti kilithibitisha kigezo kisicho sahihi.
+- **"Mifano zaidi ni salama zaidi."** [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger na Carvalho (2025)]] wanachukua uwiano wa mfano–tatizo kama **mwingiliano wa maudhui na matibabu**, na katika jaribio la 2×2 bora **lilitegemea maudhui**. Hakuna uwiano sahihi wa jumla, hivyo kiolezo kisichobadilika cha kufundisha ni kubahatisha dhidi ya mwingiliano.
+- **"Kurekebisha [[misconceptions|dhana potofu]] ni suala la kuwaambia wanafunzi jibu sahihi."** Mazoezi mafupi ya usitende yenye [[feedback]] inayotaja kizuizi kilichokosekana yalipunguza matumizi mabaya hadi **0.0%–23.1% (Cohen's h 1.70–2.44)**, na uchanganuzi wa pili wa **seti kumi na tatu za data za K-12 za *Decimal Point*** uligundua muundo ule ule. Uingiliaji uliofanikiwa ulikuwa mazoezi ya kutofautisha yenye maoni yaliyolengwa, si marekebisho kwa tamko, ambayo ni kile kazi ya [[refutation-text|maandishi ya kupinga]] inathibitisha kwa ujumla.
+- **"Kiwango cha juu cha Bloom kinamaanisha [[active-learning|kujifunza kwa vitendo]] zaidi."** Aina ya kujifunza ilifuatilia kiwango cha matokeo yaliyokusudiwa, **Upataji ukishuka kutoka takriban 50% ya shughuli katika kiwango cha Bloom 1 hadi karibu 20% katika kiwango 6**. Mahitaji ya kiakili na aina ya shughuli husonga pamoja lakini si mhimili mmoja, hivyo kuweka lebo ya kiwango cha Bloom kwenye kazi hakukwambii wanafunzi watafanya nini nayo.

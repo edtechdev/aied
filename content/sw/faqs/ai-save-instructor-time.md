@@ -7,7 +7,7 @@ foundations: [ai-literacy, educational-development, teacher-role]
 assessment: [ai-feedback-quality]
 audience: [instructors, faculty developers]
 translation_of: faqs/ai-save-instructor-time
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-11-21T11:03:45-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -19,7 +19,7 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
-updated: "2026-11-15T16:26:08-05:00"
+updated: "2026-11-29T03:40:00-05:00"
 type: faq
 ---
 
@@ -29,7 +29,7 @@ Ni Alhamisi usiku wa wiki ya nane. Muhtasari wa masomo matatu unatakiwa Jumatatu
 
 Ninyi wote wawili mnaelezea kifaa kimoja. Hupunguza muda kwenye kuandika rasimu ya nyenzo ambayo ungeirekebisha hata hivyo, na hugharimu muda pale unapoelekeza kwenye hukumu kuhusu mwanafunzi fulani. Kama akiba hiyo inakuwa yako inategemea uamuzi ambao walimu wengi hawaufanyi kamwe: masaa yaliyopatikana ni ya nini.
 
-Jambo la msingi kwa mkutano: kabidhi rasimu ya kwanza na uendelee kuhukumu. Muhtasari wa masomo, mifano iliyotatuliwa, maswali ya majadiliano, vipengele vya maswali ya [[formative-assessment|tathmini ya hatua]], maelezo mbadala, maneno ya rubriki na maandishi ya kawaida ya utawala ni kazi unazoweza kubainisha, kukagua na kusahihisha. Malengo, alama za mwisho na uamuzi wowote kuhusu mwanafunzi fulani vinabaki kwako. Taja saa iliyoachiliwa inanunua nini, kwa sababu ushahidi kuhusu kuokoa muda ni ushahidi kuhusu muda unaenda wapi.
+Jambo la msingi kwa mkutano: kabidhi rasimu ya kwanza na uendelee kuhukumu. Muhtasari wa masomo, mifano iliyotatuliwa, maswali ya majadiliano, vipengele vya maswali ya [[formative-assessment|tathmini ya hatua]], maelezo mbadala, maneno ya [[rubrics|rubriki]] na maandishi ya kawaida ya utawala ni kazi unazoweza kubainisha, kukagua na kusahihisha. Malengo, alama za mwisho na uamuzi wowote kuhusu mwanafunzi fulani vinabaki kwako. Taja saa iliyoachiliwa inanunua nini, kwa sababu ushahidi kuhusu kuokoa muda ni ushahidi kuhusu muda unaenda wapi.
 
 ## Toleo fupi
 
@@ -51,6 +51,8 @@ Seti ya pili ya data katika kazi hiyo hiyo, zaidi ya jumbe 104,000 kutoka kwa wa
 
 Hiyo ni ugawaji upya badala ya punguzo: unachopata kutoka [[generative-ai|AI zalishi]] ni tofauti kati ya ukurasa mtupu na rasimu mahususi vya kutosha kuijadili.
 
+Jaribio mbili za uchaguzi wa walimu zinaweka tokeo hilo hilo kwenye saa. Katika shule 68 za sekondari za Uingereza, muda wa maandalizi ya somo kwa sayansi ya Mwaka wa 7 na wa 8 ulishuka kutoka dakika 81.5 hadi 56.2 kwa wiki, akiba ya dakika 25.3, bila upotevu wowote wa ubora uliogundulika ([[roy-chatgpt-lesson-preparation-nfer-2024|Roy na wenzake, 2024]]). Kipimo kilikuwa kidogo na kilipungua: kifaa kilishughulikia 39% ya masomo yaliyotajwa katika wiki tano za kwanza na 29% katika wiki tano zilizofuata. Jaribio la Aila katika shule za msingi liligundua muda wa kupanga wa saa 2.51 kwa wiki dhidi ya 3.32, pungufu ya moja ya tano, kwenye kifaa kilichofikia 7% ya masomo na kilipungua katika kipindi chote ([[roy-aila-lesson-planning-teacher-choices-2026|Roy na wenzake, 2026]]).
+
 ## Linganisha kazi na kile kifaa kinafanya vizuri
 
 Ubora hautofanani kwa mfumo thabiti vya kutosha kupanga kwa misingi yake. Wakaguzi wasioona vyanzo walipendelea matoleo ya AI ya hitimisho la masomo na tiketi za kutoka kwa 59.7% ya wakati juu ya nyenzo zilizobuniwa na wataalamu, na walipendelea nyenzo za AI kwa maudhui ya shule ya sekondari kwa 59.2% ya wakati. Akiba pia hukua pale ujasiri wako ulipo chini zaidi: kufundisha nje ya somo lako mwenyewe ni kesi yenye pengo pana zaidi kati ya kile kifaa kinakupa na kile ungeandika peke yako.
@@ -58,6 +60,8 @@ Ubora hautofanani kwa mfumo thabiti vya kutosha kupanga kwa misingi yake. Wakagu
 Kategoria mbili zinaenda upande mwingine. Kwenye nyenzo za ngazi ya msingi, binadamu walipendelewa kwa takriban 65% ya wakati kwa ufaafu wa maendeleo. [[scaffolding|Msaada wa hatua kwa hatua]] unaolengwa kwa [[learners|wanafunzi]] wa [[multilingual-learning|lugha nyingi]] na wanafunzi katika [[special-education|elimu maalum]] ulirudi ukiwa wa kati badala ya makosa, jambo ambalo ni baya zaidi kuliko linavyosikika, kwa kuwa msaada wa kati ni ule unaoujenga upya tangu mwanzo.
 
 Jaribio linalotabiri hili kabla ya kutumia jioni nzima: unaweza kubainisha mahitaji kwa usahihi wa kutosha kukagua matokeo? Tiketi ya kutoka kuhusu lengo moja, ndiyo. Kama aya inamfaa mtoto fulani wa miaka tisa anayesoma miaka miwili nyuma ya darasa lake, hapana.
+
+Mafunzo ni kisa kinachotenganisha athari hizo mbili kwa uwazi. Katika jaribio la matawi matatu, ufikiaji wa ChatGPT ulipunguza muda wa maandalizi kwa 34%, na mafunzo ya awali yalipunguza kwa 21% zaidi, huku mafunzo ya ziada yasizalishi faida yoyote ya nyongeza katika alama za ubora zisizoona vyanzo ([[appel-genai-teacher-lesson-preparation-experiment-2026|Appel na wenzake, 2026]]). Haraka na bora zilitengana: mkakati uliofundishwa ulikuwa wa haraka bila kuwa bora.
 
 ## Ipe saa iliyopatikana mahali pa kwenda
 

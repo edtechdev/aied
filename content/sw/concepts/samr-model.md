@@ -9,7 +9,7 @@ audience: [instructors, curriculum designers, researchers]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/samr-model
-source_updated: "2026-11-02T09:55:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -45,7 +45,7 @@ SAMR inaelezea kina cha ubadilishaji wa kiteknolojia wa kazi za kujifunza. Viwan
 
 SAMR inaunganishwa mara nyingi na [[icap-framework|mfumo wa ICAP]] kwa sababu mbili zinalingana: mazingira manne ya kupikia-hadi-kujifunza katika [[thermomix-genai-education-analogy-2026|Rummel, Nachtigall & Panadero (2026)]] yanapanga hali za [[student-engagement|ushiriki]] za ICAP kuelekea viwango vya SAMR — ICAP *Passive* na SAMR *Substitution*, *Active* na *Augmentation*, *Constructive* na *Modification*, na *Interactive* na *Redefinition* — ikionyesha mwelekeo kutoka kupeana kwa upitishaji hadi ujenzi wa pamoja wa mwingiliano.
 
-## Ushahidi kutoka hifadhi ya maarifa
+## Ushahidi kutoka kwa utafiti
 
 - **Kuunganisha AI katika elimu ya juu ni kwa nyongeza kwa kiasi kikubwa, si kubadilisha kabisa.** [[alsheikh-mapping-ai-integration-higher-education-2026|AlSheikh na wenzake (2026)]], katika mapitio ya kimfumo ya PRISMA ya masudio 22 ya uingiliaji yaliyochujwa kutoka rekodi 959, walipanga viwango vya kuunganisha AI kwa mfano wa SAMR na waligundua kuwa masudio mengi yalikusanyika katika kiwango cha **Ubadilishaji au Uboreshaji**, na machache katika Marekebisho na moja tu ukiakaribia Ufafanuzi upya. AI kwa kawaida ililetwa kuboresha mazoezi yaliyopo — ikitawaliwa na [[automated-assessment|uendeshaji otomatiki wa tathmini]] na [[personalized-learning|msaada wa mafunzo ya kibinafsi]] — badala ya kufikiria upya mitaala au [[learning-gains|matokeo ya kujifunza]].
 - **SAMR ni lenzi ya kawaida ya kuchanganua kwa mabadiliko ya [[curriculum-design|mtaala]] yanayoendeshwa na GenAI.** [[rewriting-curriculum-genai-pedagogy-2026|Sabani na wenzake (2026)]] wanapanga mabadiliko matano ya mtaala (ya tuli hadi ya mienendo, ya kuwasilisha hadi ya uwezo, ya ndani hadi ya [[governance|taasisi]]) kuelekea lenzi zilizokwishaanzishwa ikijumuisha SAMR na ulinganifu wa ujenzi, wakitumia mfano kufafanua michango ya [[pedagogy|kufundisha]] ambayo GenAI hubadilisha mtaala.
@@ -64,7 +64,7 @@ Miundo mitatu huchanganywa mara nyingi lakini inajibu maswali tofauti:
 - **[[tpack|TPACK]]** inaelezea *maarifa* ambayo mwalimu anahitaji ili kuunganisha teknolojia kwa ufanisi — mwingiliano wa maarifa ya kiteknolojia, ya kufundisha, na ya maudhui, yaliyopanuliwa katika zama za AI hadi AI-TPACK/GenAI-TPACK.
 - **SAMR** inagawa *jinsi gani kwa kina* teknolojia hubadilisha kazi ya kujifunza, kutoka kuboresha hadi ufafanuzi upya.
 
-SAMR inaeleweka vyema zaidi kama lenzi ya kina cha kuunganisha inayotumika katika kupanga na kutathmini, ikijumuisha nadharia ya kupitisha (ambayo inaeleza kupitishwa) na TPACK (ambayo inaeleza uwezo wa mwalimu). Katika zama za AI, inatumika kwa njia yenye tija zaidi kuuliza kama AI ya kizalishaji inatumika kuboresha kazi zilizopo au kuwezesha kazi mpya kabisa — tofauti inayopitia utafiti wote wa tathmini na mtaala wa hifadhi hii ya maarifa.
+SAMR inaeleweka vyema zaidi kama lenzi ya kina cha kuunganisha inayotumika katika kupanga na kutathmini, ikijumuisha nadharia ya kupitisha (ambayo inaeleza kupitishwa) na TPACK (ambayo inaeleza uwezo wa mwalimu). Katika zama za AI, inatumika kwa njia yenye tija zaidi kuuliza kama AI ya kizalishaji inatumika kuboresha kazi zilizopo au kuwezesha kazi mpya kabisa — tofauti inayopitia utafiti wote wa tathmini na mtaala.
 
 ## Athari kwa mazoezi
 

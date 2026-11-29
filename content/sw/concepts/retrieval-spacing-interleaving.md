@@ -11,13 +11,17 @@ audience: [instructors, learners, instructional designers]
 page_kind: [synthesis]
 confidence: high
 translation_of: concepts/retrieval-spacing-interleaving
-source_updated: "2026-11-04T16:51:25-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, desirable-difficulties, cognitive-psychology, prior-knowledge, metacognition, self-regulated-learning, mastery-learning, knowledge-tracing, cognitive-offloading, transfer-of-learning, formative-assessment, productive-failure, learners]
 connected_articles: [adaptive-pretesting-retention, memdora-ai-spaced-repetition, llm-interaction-depth-task-quality-recall-2026, rachatasumrit-example-problem-ratio-2026, schuetze-knowledge-tracing-forgetting-2026, bilingual-llm-lecture-companion-srl-2026, student-cheat-sheets-make-or-take, knowloop-confusion-to-consolidation-2026, simulating-learner-task-selection, nie-personavlm-long-term-personalization-2026, learning-to-learn-in-the-age-of-generative-ai-a-scoping-review-and-conceptual-fr, agentic-ai-pedagogical-best-practice-2026, ai-tutor-modality-randomized-field-experiment-2026, pan-chatgpt-prequestions-memory-comprehension-2026]
@@ -88,10 +92,12 @@ Ujumuishaji wa kuchanganya hapa kwa hivyo unategemea familia ileile ya nadharia 
 
 - **Sampuli ndogo na miktadha moja.** Sampuli ya kuchanganuzi ya utafiti wa upimaji wa awali ni wanafunzi 89 wa shahada ya kwanza katika kozi moja ya takwimu zinazotumika, huku wanafunzi 27–34 kwa kila mkono; utafiti wa mwingiliano wa LLM una n = 22 na muundo wa kikundi kimoja ambao hauwezi kusaidia dai la sababishi; utafiti wa kufundisha-kurudi una washiriki 22. Waandishi wa upimaji wa awali wanasema kuwa kurudia katika nyanja na aina za kazi zinahitajika kwa ujumuishaji.
 - **Vipindi vya kuhifadhi vifupi au visivyokuwepo.** Utafiti wa kina wa mwingiliano ulipima kukumbuka wa mara moja tu, bila kipimo cha ucheleweshaji, kwa hivyo tupu lake ni tupu kwa kuhifadhi ya muda mfupi hasa. Faida ya kuhifadhi ya Memdora na [[llm-interaction-depth-task-quality-recall-2026|mgawanyiko wa kina wa LLM]] hufuatiliwa kwa njia sawa juu ya wiki ambazo fasihi ya kueneza muda ingehitaji; dirisha la wiki saba la utafiti wa upimaji wa awali ni refu zaidi katika mkusanyiko.
-- **[[self-report-measures|Ripoti binafsi]] na vipimo vya mbadala.** Juhudi ya mazoezi katika utafiti wa upimaji wa awali ni kiashiria cha tabia kilichotiwa alama na wakaguzi wawili dhidi ya rubriki kutoka kwa kumbukumbu za mazungumzo, ambao waandishi wanabainisha wazi si kipimo cha hali ya [[motivation|motisha]] ya ndani; kipimo cha kina cha LLM ni mbadala unaotegemea neno kuu unaokamata umbo la juu ya kutafuta maelezo badala ya ubora wake.
+- **[[self-report-measures|Ripoti binafsi]] na vipimo vya mbadala.** Juhudi ya mazoezi katika utafiti wa upimaji wa awali ni kiashiria cha tabia kilichotiwa alama na wakaguzi wawili dhidi ya [[rubrics|rubriki]] kutoka kwa kumbukumbu za mazungumzo, ambao waandishi wanabainisha wazi si kipimo cha hali ya [[motivation|motisha]] ya ndani; kipimo cha kina cha LLM ni mbadala unaotegemea neno kuu unaokamata umbo la juu ya kutafuta maelezo badala ya ubora wake.
 - **Vipimo na mipaka ya kufuatilia.** Miundo ya [[knowledge-tracing]] katika mkusanyiko inashindwa hasa mahali ambapo maamuzi ya kueneza muda yanahitaji, na waandishi wanahusisha mafanikio ya awali na kufaa kwa seti kamili ya data kwa njia ya kuangalia nyuma badala ya uthibitishaji unaofaa kwa matumizi. Ubora wa kadi flash ya mshirika wa lugha mbili haujathibitishwa dhidi ya ukweli wa msingi, bila safu ya kiotomatiki ya kukagua ukweli, na haujafanya utafiti wowote wa matokeo.
 - **Kuchanganya hakina ushahidi wa moja kwa moja hapa.** Kama ilivyotajwa hapo juu, mkusanyiko hauna kulinganisha kwa vikundi-dhidi-ya-kuchanganya, tu mfano ambapo Kuchanganya ni mkakati mmoja unaoweza kuchaguliwa kati ya kadhaa.
 - **Wanafunzi na maudhui.** Msingi wa ushahidi unazingatia [[higher-ed|elimu ya juu]], nyenzo za STEM na takwimu, na utofautishaji wa ukweli-dhidi-ya-ujuzi kutoka jiometria na maudhui ya usawazishaji mwingi; ujumuishaji kwa miktadha ya [[k-12|K-12]], kwa [[humanities-education|sayansi za kibinadamu]] na uandishi, na kwa madarasa yasiyo ya Magharibi hayathibitishwi na masudio haya.
+
+[[pan-chatgpt-prequestions-memory-comprehension-2026|Pan, Schweppe, Teo, Indrajaya na Wenzel (2026)]] waliweka AI ya kizalishaji mbele ya athari ya upimaji: maswali mawili ya awali yaliyozalishwa na ChatGPT yalijibiwa kabla ya kusoma maandishi ya maneno 675. Katika majaribio manne yenye watu wazima 90, 128, 153 na 157, kuuliza maswali ya awali kulishinda kusoma peke yake (d = 1.12 kwenye maswali yaliyofanyiwa mazoezi, d = 0.78 kwenye yasiyofanyiwa mazoezi) na kulilingana na maswali yaliyozalishwa na binadamu. Wanafunzi karibu hawakujibu kwa usahihi kamwe — usahihi wa 0.056 katika Jaribio la 1 — na bado walijifunza zaidi, ambayo ni alama ya athari ya upimaji wa awali. Uhamishaji ulipungua kwa umbali: maswali yaliyopimwa yalishinda maswali yasiyopimwa ya chanzo kile kile (d = 0.46), ambayo yalishinda maswali yasiyopimwa ya chanzo tofauti (d = 0.32). Uzalishaji wa maswali ukawa rahisi; urejeshaji ulibaki wa lazima.
 
 ## Dhana Potofu za Kawaida
 

@@ -10,13 +10,17 @@ discipline: [stem education, cs education]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/educational-robotics
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [early-childhood-elementary-ai-education, computational-thinking, cs-education, stem-education, embodied-learning, human-ai-collaboration, project-based-learning, game-based-learning, llm, motivation, student-engagement, social-emotional-learning, agency, trust, well-being, ethics, privacy, language-learning, k-12, higher-ed, ai-technologies]
 connected_articles: [pepper-social-robot-formal-education-scoping-review-2026, robot-assisted-language-learning-meta-analysis-2026, white-wu-robotics-ai-education-2026, computational-thinking-educational-robotics-secondary-2026, roboblockly-conversational-block-robotics-ct-2026, edusim-llm-robotic-simulation-education-2026, knowledge-based-design-generative-social-robots-2026, teachy-mini-generative-social-robot-higher-ed-2026, motibo-digital-storytelling-robots-motivation-2026, robobuddy-llm-social-robots-classroom-2025, remind-robot-mediated-roleplay-antibullying-2026, task-context-trust-educational-hri-2026, human-autonomy-agency-hri-review-2025, icub-humanoid-storytelling-llm-hri-2025, pepper-robot-sign-language-lis-2025, social-robot-study-companions, enhancing-creative-writing-with-robot-llm-integration-the-interplay-of-embodimen, game-based-gamified-robotics-education-review-2026, bots-blocks-project-based-robotics-education-2026, educational-robotics-pathways-2026, tsingidou-ct-robotics-kindergarten-2026, ai-toys-child-development-2026, creative-project-approach-ai-early-childhood-2025, teaching-with-robots-five-types-perspective-2026, arc-hubs-k12-ai-robotics-rural-2026, teaching-rl-humanoid-robotics-high-school-2026, aifred-desk-robotic-ai-guidance-2026, vlm-task-planning-humanoid-robot-autism-education-2026]
@@ -39,7 +43,7 @@ Roboti ya kielimu ni matumizi tofauti lakini yanayoungana kwa karibu na [[ai-edu
 
 Ushahidi ni nyembamba kuliko wingi wa kazi unavyopendekeza: mapitio ya AI na roboti katika elimu yanapata masomo mengi ya kitaalamu yanahusisha wanafunzi chini ya miaka 13 kwa wiki nne au chini, yamekusanyika katika nchi chache za kuwekeza mapema, zikiwa na [[learning-gains|utendaji wa kujifunza]] kama matokeo yaliyochunguzwa zaidi na maadili, usawa na sera zikichelewa utekelezaji ([[white-wu-robotics-ai-education-2026|White na Wu (2026)]]).
 
-### Roboti za kijamii na mwingiliano wa binadamu–roboti
+## Roboti za kijamii na mwingiliano wa binadamu–roboti
 
 Nyuzi mbili zinaunda upande wa kijamii wa roboti katika elimu.
 
@@ -47,7 +51,7 @@ Nyuzi mbili zinaunda upande wa kijamii wa roboti katika elimu.
 
 **Mwingiliano wa binadamu–roboti (HRI)** ni somo la taalimu za watu na roboti wanavyoingiliana, likijumuisha mtazamo, mawasiliano, ushirikiano, na mienendo ya kijamii, kiakili, na [[ethics|ya maadili]] ya mwingiliano huo. Katika elimu, HRI inategemea jinsi wanafunzi wanavyoona, kuaminiana, na kujifunza na roboti — iwe kupanga roboti, kuzungumza na roboti ya mafunzo, au kuzoea hali za kijamii. Utafiti wa [[research-methods-aied|utafiti]] wa HRI huchunguza jinsi mwonekano wa roboti, tabia, muktadha wa kazi, na umbo la kimwili vinaunda [[usability-research|uzuri wa matumizi]], imani, wakala, na kujifunza. Wasiwasi muhimu katika HRI ya kielimu ni pamoja na kuhifadhi [[agency]] wa binadamu, kujenga [[trust]], kuunga mkono [[self-efficacy]], na kuhakikisha kwamba mwingiliano na roboti unaunga mkono badala ya kudhoofisha uhuru na kujifunza kijamii. Inaungana roboti na [[human-ai-collaboration]] na [[social-emotional-learning]].
 
-### Jinsi roboti zinavyotumika katika elimu
+## Jinsi roboti zinavyotumika katika elimu
 
 [[teaching-with-robots-five-types-perspective-2026|Christ na wenzake (2026)]] wanaongeza aina ya jukumu badala ya orodha ya teknolojia: aina zao tano za roboti za darasa zilizotokana na warsha hutofautiana kwa *kazi ya kielimu na kiwango cha kubaini*, si kwa vifaa. Aina ya a inaendesha onyesho lisilo la mwingiliano la mifumo ya kijamii ya jumla (theya ya hisia iliyopangwa ikifuatwa na majadiliano ya mienendo kama kuongezeka au kutoelewana); aina ya b ni roboti ya mwingiliano inayoitikia kugusa inayounga mkono theya ya kimwili ya ushiriki, [[embodied-learning|kujifunza kwa umbo]], ufahamu wa mipaka na udhibiti wa hisia; aina ya c ni mshirika wa lugha ya mdomo anayeonyesha huruma na kukumbuka mwingiliano na mwanafunzi mmoja, akiunda mpangilio salama wa moja kwa moja kwa kujifichua; aina ya d inaongozwa nje na mtaalamu aliyefichwa kama kichekesho na digrii za ziada za uhuru, lengo likiwa kupunguza mnara wa kijamii; na aina ya e ni roboti isiyo la mwingiliao inayorudia matendo yaliyotazamwa hivi karibuni shuleni ili wanafunzi waweze kutafakari tabia ya hali — tofauti na aina ya a ikiwa hasa kubaini kwake mahususi wa muktadha badala ya jumla. Aina hii ni wazi kuhusu kuwa nafasi ya ubunifu isiyothibitishwa iliyowekwa kwenye mpango mmoja wa kitaifa wa afya ya akili, kwa hivyo ni menyu ya kubuni na kutathmini majukumu ya roboti, si ushahidi kwamba yoyote kati yao inafanya kazi.
 
@@ -65,11 +69,13 @@ Nyuzi mbili zinaunda upande wa kijamii wa roboti katika elimu.
 - **Kile roboti za CT za cheo hufanya kwa kweli.** Mapitio ya [[meta-analysis-systematic-review|mpango]] ya masomo 53 yalipata [[problem-based-learning|kujifunza kulingana na matatizo]], kuambatana hadithi, na kutoa ngazi za msaada kama mikakati inayotumika mara nyingi, zikiwa na masomo mengi yakitaja hakuna mfumo wa CT na kutumia zana za tathmini za ad hoc badala ya kifaa kilichothibitishwa kama TechCheck-K ([[tsingidou-ct-robotics-kindergarten-2026|Tsingidou na Sapounidis (2026)]]).
 - **Upangaji wa LLM badala ya mazungumzo.** [[vlm-task-planning-humanoid-robot-autism-education-2026|Kudláčková (2026)]] anatumia mfano wa lugha-kuona kubadilisha picha za Kazi za Sanduku la Viatu, shughuli zilizopangwa kwa kuona zinazotumika kwa wanafunzi walio kwenye wigo wa [[neurodiversity|tawahudi]], kuwa tatizo la PDDL ambalo humanoidi ya Nao hutekeleza au kuonyesha, huku usahihi wa mpango ukipimwa kwenye kazi sita badala ya matokeo yoyote ya mwanafunzi.
 
-### Uhusika na kielimu
+## Uhusika na kielimu
 
 Mada inayoainisha ni kwamba roboti zinafanikiwa zinapounga malengo halisi ya kujifunza — si kama mazoezi ya kiufundi yaliyotengwa. Projector ya roboti iliyosakinishwa mezani iliyounganishwa na ChatGPT ya laptop wakati msaada ulipatikana (6.7 dhidi ya 7.3/10, p = .41) lakini ilishikilia alama yake baada ya kuondolewa (7.0 dhidi ya 4.4/10, p = .003), alama ya uhamisho wa muda mfupi ya juu zaidi ya 60% — faida inayotegemea kazi ambayo waandishi wanaiambatia kuwa kwa sababu ya kuwa mahali pa kijiografia badala ya kubadilishwa kwa jumla ([[aifred-desk-robotic-ai-guidance-2026|Orlando na wenzake (2026)]]). Thamani ya roboti inategemea muktadha wa kielimu: kufundisha mawazo ya kompyuta ([[computational-thinking]]), kuunga mkono [[stem-education|STEAM]], kujenga ujuzi wa [[cs-education|programu]], kusukuma wanafunzi ([[motivation]], [[student-engagement|kushiriki]]), au kuunga mkono [[social-emotional-learning]] na [[equity-in-ai-education|ujumuishaji]]. Roboti pia inaungana na [[project-based-learning]], [[game-based-learning]], na [[experiential-learning]]. Mazingatio muhimu ya ubunifu ni pamoja na kuhifadhi [[agency]] wa mwanafunzi, kujenga [[trust]], kuunga mkono [[self-efficacy]], na kuweka kujifunza katika [[embodied-learning|mwingiliano wa kimwili]]. Katika [[language-learning]], [[robot-assisted-language-learning-meta-analysis-2026|ushahidi wa uchanganuzi-makubwa]] unaonyesha ufanisi wa kujifunza lugha kwa roboti ya kimwili.
 
 - **Njia za kujifunza roboti zinazoendeshwa na AI.** [[educational-robotics-pathways-2026|Utafiti wa ubora]] wa wanafunzi wa sekondari katika mtaala wa roboti+AI ulipata kujifunza kupitia mazoezi ya kweli, kubuni, na kujieleza kwa ubunifu wa kucheza (lenzi ya ujenzi, ya mfumo mbalimbali wa kimataifa).
+
+- Lan na Chen (2026) wanapendekeza kipimo cha kuamua ni lini mabadiliko ya mwili ni marekebisho ya uso. Ubadilishanaji unakubalika tu ikiwa kerneli isiyobadilika, yaani lengo, mpangilio wa awamu, kanuni za matawi, vigezo, maelekezo ya mtu na sauti, inasalia, na usanidi unakataliwa pale mwili mpya unaongeza mahitaji bila kuendeleza lengo ([[lan-pedagogical-ai-agents-instructional-proxies-2026|Lan & Chen, 2026]]).
 
 ## Dhana Potofu za Kawaida
 

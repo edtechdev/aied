@@ -17,7 +17,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [k 12, higher ed]
 connected_resources: [vibes-diy, fpds-apps-and-resources]
 translation_of: resources/vibe-coding-center
-source_updated: "2026-11-13T12:45:00-05:00"
+source_updated: "2026-11-24T09:45:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -35,6 +35,8 @@ connected_concepts: [vibe-coding, ai-literacy, accessibility, learning-design, d
 ## Unachoweza kufanya nacho
 
 Faili tatu za maelekezo hubeba mwongozo: `WEB_DESIGN.md`, `EDU_COMPLIANCE.md` na `securevcc.md`. Zipakue kwenye mzizi wa mradi, kamilisha kiolezo cha muhtasari wa mradi, kisha mwombe msaidizi asome na kutumia zote tatu; mwongozo unasema wazi kwamba kuwepo si uanzishaji, hivyo faili lazima zitajwe katika ombi. Miongozo inayosomeka inaeleza kila moja, ikiwa ni pamoja na mwongozo wa "Ukaguzi Tatu Muhimu Kabla ya Kushiriki": kukusanya data chache za wanafunzi, kukagua ufunguo wa API ulio wazi, na kuoanisha muundo wa zana na kazi yake ya kujifunza. Kifurushi kamili huongeza tovuti yenyewe, pakiti ya ilani, mapitio ya uzinduzi na script za kujenga upya, pamoja na manifest ya SHA-256 kwa ajili ya upakuaji.
+
+Kando ya miongozo kuna maktaba ya stadi 25 zinazoweza kutumika tena zinazoshughulikia mitiririko ya kazi ya kujifunza, uandishi, ushahidi na uendelezaji wa programu, kila moja ikitolewa kama Markdown pamoja na dokezo la usanidi na dokezo la matumizi, pamoja na michoro ya dhana na picha kuu zinazodokeza badala ya kutoa programu zilizokamilika. Kila stadi inaweza pia kuundwa ndani ya mradi kama stadi ya wakala. Kifurushi kamili kina miongozo minne iliyoangaziwa, faili 29 za stadi zilizo tayari kwa wakala zikijumuisha miongozo yenyewe, marejeleo ya SecureVCC na faili za asili, mifano ya viashiria kwa AGENTS.md na CLAUDE.md, sanaa kuu na vielelezo viwili vya kuona, pamoja na chanzo cha tovuti chenye script za mapitio ya rasilimali na ujenzi upya. Manifest ya SHA-256 inasafiri pamoja na upakuaji, na kusoma hakuhitaji akaunti.
 
 Ukurasa shirikishi wa [mifano ya EduSynth Hub](https://mguhlin.github.io/funquiz/examples.html) huonyesha matokeo kama zana tuli zinazofanya kazi badala ya picha: kizalisha cha tikiti ya kutoka kinachoandika swali katika ngazi iliyochaguliwa ya SOLO Taxonomy, jalada la mwanafunzi ambalo ni faili moja ya HTML kwenye GitHub Pages, na maktaba ya rasilimali za maendeleo ya kitaaluma inayotafutika, zote zikiendeshwa upande wa mteja bila kuingia kwenye LMS.
 

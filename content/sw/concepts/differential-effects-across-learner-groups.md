@@ -1,6 +1,6 @@
 ---
 title: Athari Tofauti Kati ya Vikundi vya Wanafunzi
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T03:40:00-05:00"
 created: "2026-10-13T04:41:00-04:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, digital-divide, accessibility, neurodiversity, multilingual-learning, bias-mitigation, culturally-relevant-pedagogy]
@@ -13,7 +13,7 @@ page_kind: [evaluation, synthesis]
 confidence: medium
 connected_faqs: [equity-ethics-pedagogical-safety-research, research-gaps-aied, ai-bias-fairness-education]
 translation_of: concepts/differential-effects-across-learner-groups
-source_updated: "2026-11-21T08:41:49-05:00"
+source_updated: "2026-11-25T09:35:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -25,8 +25,12 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
 connected_concepts: [equity-in-ai-education, inclusive-learning, digital-divide, neurodiversity, accessibility, special-education, multilingual-learning, language-learning, bias-mitigation, culturally-relevant-pedagogy, universal-design-for-learning, assistive-technology, global-south, personalized-learning, learners, learner-identity, interpreting-and-applying-aied-research]
-connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-video-segmentation-computing-education, ai-divide-ses-personality-primary-education-2026, ai-tutoring-micro-rct-gcse-science-2026, all-girls-genai-makerspace-gender-equity-2026, arc-hubs-k12-ai-robotics-rural-2026, assistive-tech-neurodivergent-higher-ed-review-2026, bjet-genai-engagement-minority-ethnic-students-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, demographic-signals-llm-student-assessment-2026, edufair-bench-pedagogical-fairness-llm-tutors-2026, fairness-theatre-early-warning-systems-2026, genai-minoritized-knowledges-disability, gender-bias-transfer-llm-writing, hadra-ai-detector-accuracy-efl-2026, international-students-conversational-ai-adaptation, liu-course-integrated-ai-tutoring-rct-2026, marked-pedagogies-linguistic-bias-writing-feedback, nagy-ai-use-domestic-international-students-2026, neurodivergent-computing-students, petricini-ai-literacy-communication-equity-2026, porcaro-ai-grader-reliability-2026, porcaro-ai-grading-benchmark-2026, robot-assisted-language-learning-meta-analysis-2026, structural-silence-underrepresented-language-ai-2026, student-ai-inquiry-types-cs2-2026, student-attention-estimation-fairness-2026, wang-genai-metacognitive-prompting-preconceptions-2026, zhang-ai-students-disabilities-meta-analysis-2024]
+connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-video-segmentation-computing-education, ai-divide-ses-personality-primary-education-2026, ai-tutoring-micro-rct-gcse-science-2026, all-girls-genai-makerspace-gender-equity-2026, arc-hubs-k12-ai-robotics-rural-2026, assistive-tech-neurodivergent-higher-ed-review-2026, bjet-genai-engagement-minority-ethnic-students-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, demographic-signals-llm-student-assessment-2026, edufair-bench-pedagogical-fairness-llm-tutors-2026, fairness-theatre-early-warning-systems-2026, genai-minoritized-knowledges-disability, gender-bias-transfer-llm-writing, hadra-ai-detector-accuracy-efl-2026, international-students-conversational-ai-adaptation, liu-course-integrated-ai-tutoring-rct-2026, marked-pedagogies-linguistic-bias-writing-feedback, nagy-ai-use-domestic-international-students-2026, neurodivergent-computing-students, petricini-ai-literacy-communication-equity-2026, porcaro-ai-grader-reliability-2026, porcaro-ai-grading-benchmark-2026, robot-assisted-language-learning-meta-analysis-2026, structural-silence-underrepresented-language-ai-2026, student-ai-inquiry-types-cs2-2026, student-attention-estimation-fairness-2026, wang-genai-metacognitive-prompting-preconceptions-2026, zhang-ai-students-disabilities-meta-analysis-2024, li-visual-ai-equity-tension-2026]
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -53,6 +57,8 @@ Haijalengi kurudia maenea jirani. [[equity-in-ai-education|Usawa katika Elimu ya
 **Utafiti wa kikundi kimoja si utafiti wa athari tofauti.** Sehemu kubwa ya fasihi katika eneo hili hupima kikundi kimoja bila kikundi cha kulinganisha. [[zhang-ai-students-disabilities-meta-analysis-2024|Zhang na wengine (2024)]] walikusanya masomo 29 ya (quasi-)majaribio ya AI kwa wanafunzi wenye ulemavu na wakapata athari chanya ya wastani (Hedges' g = 0.588, 95% CI [0.349, 0.826]) — bila mlinganishaji wa watu wenye neva za kawaida. Hilo linakuambia kuwa muingiliano ulisaidia, si kwamba ulisaidia kikundi hiki kwa njia tofauti.
 
 **Uchanganuzi wa vikundi vidogo kwa kawaida ni vidogo sana kujibu swali.** [[ai-tutoring-micro-rct-gcse-science-2026|Micro-RCT ya sayansi ya GCSE]] ni wazi kwa kushindwa: mwingiliano wake wa matibabu-kwa-hali ulikuwa alama 0.57 (95% CI −2.25 hadi 3.39), na makadirio ya tabaka ya g = 0.28 (95% CI −0.04 hadi 0.59) kwa kikundi kimoja na g = 0.35 (95% CI 0.18 hadi 0.52) kwa kingine. Kipindi cha kikundi kidogo kinachopitisha sifuri ni swali kwa jaribio la ndani, si msingi wa kanuni ya darasa lote.
+
+**Wastani unaweza kuboreka huku mgawanyo ukigawanyika.** [[li-visual-ai-equity-tension-2026|Li na wengine (2026)]] waligundua kuwa mwalimu wa AI wa kuona mwenye muundo alipimwa juu zaidi kwa urahisi wa matumizi na ufanisi unaohisiwa kuliko chatbot ya maandishi, lakini data hiyo hiyo ilionyesha alama za chini kutoka kwa wanafunzi wenye uzoja wa awali usiofurahisha wa chatbot na kutoka kwa wale wanaofanya kazi kwenye kompyuta kibao au simu badala ya kompyuta ya kubebwa.
 
 **Sifa za kidemografia kwa kawaida hufanywa simulizi.** Demografia halisi ya wanafunzi mara chache huambatishwa kwa maingizo ya mfano, hivyo ukaguzi hutoa persona badala yake. [[demographic-signals-llm-student-assessment-2026|Rooein, Benedetto na Hovy (2026)]] waliendesha mifano sita iliyoboreshwa kwa maagizo katika kazi tatu za kielimu chini ya hali za mfano-chaguo-msingi, persona-wazi, na historia-ya-kifichuanio — 192,480 wito wa inference — na wakapata kwamba persona wazi na historia za mazungumzo *zisizo wazi* zote zinabadilisha tabia ya mfano. Tofauti yao inastahili kuhifadhiwa: ufahamu wa tofauti za wanafunzi unaweza kuwa unaotakiwa (kurekebisha maoni kwa lugha ya kwanza ya mwanafunzi), huku uvuvuzi ule ule ukiumia wakati unabadilisha hukumu ya kazi zinazofanana.
 

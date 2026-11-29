@@ -32,7 +32,7 @@ updated: "2026-11-15T16:26:08-05:00"
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
 
-Ni wiki ya sita. Una mkusanyiko wa rasimu, rubriki unayoiamini, na shaka inayokua kwamba theluthi moja ya maoni yako yanapitishwa kwa macho haraka na kusahauka. Mwenzako anataja kwamba zana sasa inatoa maoni kwenye kila rasimu ndani ya saa moja. Mkutano wa idara unahitaji jibu: hii ni uboreshaji, au njia ya haraka zaidi ya kuzalisha maandishi ambayo hakuna anayeyasoma?
+Ni wiki ya sita. Una mkusanyiko wa rasimu, [[rubrics|rubriki]] unayoiamini, na shaka inayokua kwamba theluthi moja ya maoni yako yanapitishwa kwa macho haraka na kusahauka. Mwenzako anataja kwamba zana sasa inatoa maoni kwenye kila rasimu ndani ya saa moja. Mkutano wa idara unahitaji jibu: hii ni uboreshaji, au njia ya haraka zaidi ya kuzalisha maandishi ambayo hakuna anayeyasoma?
 
 Jibu fupi la kumpa mwenzako: maoni ya AI yanapata nafasi yake kwa ufikiaji, uwakati na uthabiti, ndani ya bendi nyembamba. Kazi ya lugha ya kiwango cha uhariri wa nakala na maoni ya awali yanayoongozwa na rubriki zinafaa kuwekwa kiotomatiki. Kufikia ni sehemu ya bei nafuu. Katika jaribio la kubahatisha kwa makundi lenye wanafunzi 1,176 wa shahada ya kwanza mwaka wa kwanza, miundo ya kufikiri na ya mseto ilishinda ukosoaji wa moja kwa moja wa AI katika [[transfer-of-learning|uhamisho]] ulioahirishwa bila AI. Katika jaribio la kubahatisha la insha lenye wanafunzi 70, maoni ya AI yaliyopewa ukadiriaji wa juu hayakuzalisha marekebisho bora zaidi ya yale ya [[teacher-role|mwalimu]] mwenye uzoefu. Kile mwanafunzi anachofanya na maoni ndicho kinaamua matokeo, na [[feedback-literacy|ufahamu wa maoni]] hutenganisha wanafunzi wanaopata faida na wale wanaonakili.
 

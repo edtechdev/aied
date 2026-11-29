@@ -1,6 +1,6 @@
 ---
 connected_resources: [writing-rhetoric-studies-in-the-loop]
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T03:40:00-05:00"
 title: Kupunguza Upendeleo
 created: "2026-10-13T06:34:00-04:00"
 type: concept
@@ -11,7 +11,7 @@ audience: [learners, instructors]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/bias-mitigation
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-27T01:40:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -23,8 +23,13 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
 connected_concepts: [differential-effects-across-learner-groups, automation-bias, explainable-ai, guardrails, equity-in-ai-education, ethics, ai-ed-evaluation, automated-assessment, automated-essay-scoring, educational-measurement, knowledge-tracing, llm, generative-ai, privacy, human-in-the-loop-ai, trust, cognitive-offloading, ai-literacy, student-experience, ai-education, recommender-systems-and-learning-paths]
-connected_articles: [face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, nspa-neuro-symbolic-pedagogical-alignment-2026, ai-scoring-language-bias-physics, gender-bias-transfer-llm-writing, paternalistic-filter-llm-history-education, fair-explainable-edu-recommendations, temporal-smoothness-debiased-kt, ground-truth-reliability-aied, data-annotations-pedagogical-hints, xai-education-framework, antiskillbench-persona-skills-privacy-2026, genai-minoritized-knowledges-disability, marked-pedagogies-linguistic-bias-writing-feedback, lopez-pernas-llm-appropriate-student-support-2026, bias-representation-text-to-image-education-2026, agarwal-ethical-values-norms-aied-2026, nlp-student-evaluation-teaching-scoping-review-2026, genai-social-bias-software-engineering-education-2026, fairness-theatre-early-warning-systems-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026]
+connected_articles: [face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, nspa-neuro-symbolic-pedagogical-alignment-2026, ai-scoring-language-bias-physics, gender-bias-transfer-llm-writing, paternalistic-filter-llm-history-education, fair-explainable-edu-recommendations, temporal-smoothness-debiased-kt, ground-truth-reliability-aied, data-annotations-pedagogical-hints, xai-education-framework, antiskillbench-persona-skills-privacy-2026, genai-minoritized-knowledges-disability, marked-pedagogies-linguistic-bias-writing-feedback, lopez-pernas-llm-appropriate-student-support-2026, bias-representation-text-to-image-education-2026, agarwal-ethical-values-norms-aied-2026, nlp-student-evaluation-teaching-scoping-review-2026, genai-social-bias-software-engineering-education-2026, fairness-theatre-early-warning-systems-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, villegas-ch-algorithmic-bias-reweighting-2026]
+connected_faqs: [ai-bias-fairness-education]
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -86,6 +91,8 @@ Utafiti wa hifadhi hii ya maarifa unaonyesha mikakati kadhaa inayokamiliana:
 - **Ukaguzi wa mfumo mzima:** [[antiskillbench-persona-skills-privacy-2026|ukaguzi wa ujuzi-wa-persona]] na ukaguzi wa mfumo kama utafiti wa kichujio cha kibaba unaonyesha thamani ya kukagua miundo katika hali za utambulisho kabla ya utekelezaji.
 - **Upimaji wa haki unakosekana kwa kiasi kikubwa mahali uchanganuzi unapopanua.** Mapitio ya wigo ya PRISMA-ScR ya masudio 421 yanayotumia NLP katika tathmini ya wanafunzi ya kufundisha yalipata kipimo rasmi cha haki katika masudio 8 tu (1.9%) na hatari ya matumizi ya taasisi katika 18, huku mipaka ya utafiti ikionekana katika 70.5% na ulinzi wa faragha katika 42.3%; waandishi wanasoma kuwa kuwepo kwa njia moja kama [[llm|LLM]] inapanua repertoa ya kiufundi bila kupata kwa uwiano katika uthibitishaji au kuripoti matumizi yenye uwajibikisho ([[nlp-student-evaluation-teaching-scoping-review-2026|Eicher & da Silva (2026)]]).
 - **Ukubwa wa kikundi si mbadala wa hasara:** mbili kati ya mbinu sita za haki za baada ya tukio zilielekeza marekebisho kwa vikundi vilivyokuwa na faida tayari kwa sababu zilitumia ukubwa wa kikundi kufafanua hasara; kugawa upya hasara kwa tofauti iliyoshuhudiwa ilielekeza mbinu moja lakini iliacha nyingine ikigeuka matabiri sifuri — kikomo cha kile ambacho kupunguza kwa baada ya tukio kinaweza kudai ([[fairness-theatre-early-warning-systems-2026|McConvey et al. (2026)]]).
+
+[[villegas-ch-algorithmic-bias-reweighting-2026|Villegas-Ch et al. (2026)]] walilinganisha uwekaji upya wa uzito na upunguzaji upendeleo wa kishindani katika seti mbili za data za utabiri na kugundua kuwa hakuna mmoja uliotawala: mafunzo ya kishindani yaliongeza usahihi katika ASSISTments huku yakipanua vipimo viwili vya tofauti, na mtindo huo ukageuka katika OULAD.
 
 ## Kupunguza katika mfumo wote wa AI
 

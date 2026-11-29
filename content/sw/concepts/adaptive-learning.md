@@ -6,7 +6,7 @@ pedagogy: [scaffolding]
 technology: [cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, student-modeling]
 confidence: high
 translation_of: concepts/adaptive-learning
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-24T09:30:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -14,8 +14,12 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
 connected_concepts: [online-teaching-and-learning, knowledge-tracing, personalized-learning, intelligent-tutoring, student-modeling, scaffolding, cognitive-diagnosis, llm, learning-analytics, higher-ed, k-12, formative-assessment, behaviorism, ai-technologies, recommender-systems-and-learning-paths]
-connected_articles: [mars-momentum-aware-adaptive-rating-assessment-2026, deceptive-overgeneralization-adaptive-learning-2026, turano-ai-tutoring-not-a-monolith-2026, adaptive-ai-scaffold-collaborative-problem-solving-2026, mejeh-fromm-srl-adaptive-learning-feedback-2026, simon-student-engagement-adaptive-learning-2026, ai-enhanced-pbl-chatgpt-scaffolding-2026, ai-student-engagement-online-learning-review-2025, virtual-tutoring-computer-assisted-learning-takeup-2026, making-ai-tutoring-productive-mastery-math-2026, chudziak-ai-math-tutoring-platform, khalifeh-redefining-personalized-learning-ai-2026, zhao-deeptutor-agentic-personalized-tutoring-2026, ai-powered-personalized-learning-elementary-fractions-2026, adaptive-pretesting-retention, adapt-adaptive-lesson-plan-transformer, zerkouk-comprehensive-review-its-2025, stanford-evidence-base-ai-k12-2026, context-based-ai-secondary-chemistry-2026, bin-bakheet-adaptive-ai-stem-deep-learning-2026, graph-its-adaptive-algorithms-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, adaptive-scaffolding-cognitive-engagement-its, burneo-can-edtech-close-learning-gaps-2026, alsheikh-mapping-ai-integration-higher-education-2026, an-goel-self-directed-modeling-2026, riedmann-reinforcement-learning-education-review-2026, chung-personalized-ai-tutors-llm-reinforcement-learning-2026, colearn-agentic-tutor-co-learning-loop-2026, configuration-aware-diagnostic-adaptive-scaffolding-2026]
+connected_articles: [adapt-adaptive-lesson-plan-transformer, adaptive-ai-scaffold-collaborative-problem-solving-2026, adaptive-pretesting-retention, adaptive-scaffolding-cognitive-engagement-its, ai-enhanced-pbl-chatgpt-scaffolding-2026, ai-powered-personalized-learning-elementary-fractions-2026, ai-student-engagement-online-learning-review-2025, alsheikh-mapping-ai-integration-higher-education-2026, an-goel-self-directed-modeling-2026, ayasrah-adaptive-assessment-conceptual-mastery-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, bin-bakheet-adaptive-ai-stem-deep-learning-2026, burneo-can-edtech-close-learning-gaps-2026, chudziak-ai-math-tutoring-platform, chung-personalized-ai-tutors-llm-reinforcement-learning-2026, colearn-agentic-tutor-co-learning-loop-2026, configuration-aware-diagnostic-adaptive-scaffolding-2026, context-based-ai-secondary-chemistry-2026, deceptive-overgeneralization-adaptive-learning-2026, graph-its-adaptive-algorithms-2026, khalifeh-redefining-personalized-learning-ai-2026, making-ai-tutoring-productive-mastery-math-2026, mars-momentum-aware-adaptive-rating-assessment-2026, mejeh-fromm-srl-adaptive-learning-feedback-2026, riedmann-reinforcement-learning-education-review-2026, simon-student-engagement-adaptive-learning-2026, stanford-evidence-base-ai-k12-2026, turano-ai-tutoring-not-a-monolith-2026, virtual-tutoring-computer-assisted-learning-takeup-2026, zerkouk-comprehensive-review-its-2025, zhao-deeptutor-agentic-personalized-tutoring-2026, ma-ai-cal-rct-rural-china-2026]
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -33,7 +37,7 @@ connected_articles: [mars-momentum-aware-adaptive-rating-assessment-2026, decept
 
 ## Utangulizi
 
-### Mbinu za msingi
+## Mbinu za msingi
 
 - **Mzunguko wa kupima-mfano-kubadilisha:** [[knowledge-tracing]] inakadiria kile mwanafunzi anajua, [[student-modeling]] inamwakilisha mwanafunzi, na mfumo hubadilisha ugumu, maudhui, na [[feedback]] ipasavyo.
 - **Kubinafsika katika kiwango kikubwa:** mifumo ya [[personalized-learning]] hutumia algoriti za kufaa ili kutoa njia za kipekee za kujifunza kwa kila mwanafunzi. [[deeptutor]] na [[ai-powered-personalized-learning-elementary-fractions-2026|walimu wa vipimo vya msingi]] wanaonyesha kubinafsika kwa kufaa katika mazoezi.
@@ -41,7 +45,8 @@ connected_articles: [mars-momentum-aware-adaptive-rating-assessment-2026, decept
 - **Muunganisho wa ITS:** [[intelligent-tutoring|Mifumo ya ufundishaji yenye akili]] ni [[edtech-platform|jukwaa la kawaida la kujifunza]] kufaa, ikichanganya uchunguzi na kubadilika.
 - **Uundaji wa wasifu na uchunguzi unaoendeshwa na AutoML:** Mifumo ya kielimu ya jadi inashindwa kuchakata data ya tabia ya kujifunza ya chanzo mbalimbali na isiyo sawa, ambayo inazuia uundaji wa wasifu wa mwanafunzi na maendeleo ya mifano ya uchunguzi. Mfumo wa utafutaji wa usanifu wa akili ya neva unaoelekezwa na [[machine-learning|mifumo inayojifunza]] kiotomatiki unaunganisha data ya kielimu ya [[multimodal|hali nyingi]] na mbinu za aina mbalimbali, ikizalisha mifano ya uchunguzi yaliyoundwa kwa wasifu mbalimbali wa wanafunzi na ikisaidia uchanganuzi unaobadilika badala ya usio na mabadiliko ya michakato ya kujifunza.
 
-### Ushahidi wa ufanisi
+- **Ufikiaji ni kikomo cha ubuni, si athari ya kando.** [[ayasrah-adaptive-assessment-conceptual-mastery-2026|Itifaki iliyowekwa kwa nasibu kwa vikundi pamoja na ukaguzi wa ubuni unaotegemea simulizi]] iligundua mfululizo unaotegemea masharti ya awali ulifikia dhana 6.3 kati ya 8 dhidi ya 8.0 kwa mfululizo usiobadilika, hivyo itifaki inaweka ufikiaji wa mtaala kama sakafu ya wazi badala ya kuacha masharti ya awali yaamue.
+## Ushahidi wa ufanisi
 
 Hifadhi ya maarifa inarekodi ushahidi mchanganyiko: mifumo ya kufaa inaboresha matokeo pale kubadilika kunategemea [[student-modeling|mifano ya mwanafunzi]] ya kuaminika, lakini kubadilika ambako hakusawazishwa vizuri kunaweza kudhuru kujifunza. [[personalized-learning|Utafiti wa kubinafsika]] unatofautisha kubadilika kwa ufanisi na uboreshaji wa kisamba. [[khalifeh-redefining-personalized-learning-ai-2026|Mapitio ya kimfumo]] yanagundua kuwa "kufaa," "kubinafsika," "kibinafsi," na "kwa kawaida" hutumika bila uthabiti — hivyo ukubwa wa athari unategemea sana jinsi kubadilika kunavyotekelezwa, na uwanja unaitia mfumo mmoja uliopangwa.
 
@@ -51,17 +56,19 @@ Mapitio ya PRISMA 2020 ambayo yalichuja rekodi 959 hadi muingilio 22 wa elimu ya
 
 Kupitishwa, si mbinu ya kufaa, ilikuwa kizuizi kikuu katika jaribio la nasibu la wilaya la miaka miwili: kupunguza uandikishaji hadi hatua moja kulipandisha kupitishwa kwa kipindi cha kwanza kutoka takribani 45% hadi 83% kwa mabadiliko ya ubuni peke yake, na maendeleo ya nia-ya-kutibu yalikua kadiri kupitishwa kulivyopanda ([[virtual-tutoring-computer-assisted-learning-takeup-2026|Oreopoulos et al. (2026)]]).
 
+- **Linganisha kigezo cha kulinganisha kabla ya kuheshimu ubadilikaji.** Katika [[rct|RCT]] iliyosajiliwa ya wanafunzi 8,647 katika shule 105 za msingi za vijijini China, programu ya CAL inayoendeshwa na AI [[adaptive-learning|inayobadilika]] ililinganishwa na toleo lisilobadilika kwa maudhui, vifaa, ratiba, mchezo na maoni. Ubadilikaji peke yake ulitoa −0.037 SD dhidi ya CAL ya kawaida, huku muda wa uhakika ukiondoa athari chanya yenye maana ([[ma-ai-cal-rct-rural-china-2026|Ma et al., 2026]]).
+
 Mapitio unaolingana na PRISMA ya masudio 44 yanagundua fasihi ya ushiriki ikiinamataa kuelekea [[student-engagement|ushiriki wa tabia]] na iliyo nyembamba zaidi kwa ushiriki wa mwakala, na yanaripoti athari ya uvumbuzi — ushiriki unapopungua kwa muda katika masudio ya mfululizo ya ALEKS na W-Pal mara uvumbuzi wa zana unapopungua ([[simon-student-engagement-adaptive-learning-2026|Simon, Zeng na Fryer (2026)]]).
 
-### Enzi ya AI: kubadilika kwa msingi wa LLM na hatari zake
+## Enzi ya AI: kubadilika kwa msingi wa LLM na hatari zake
 
 [[generative-ai|AI ya kizalishaji]] imepanua kile mifumo ya kufaa inaweza kufanya — walimu wa [[agentic-ai|mawakala]] wa mazungumzo, maudhui yanayotegemea [[rag]], na [[intelligent-tutoring|ufundishaji]] unaoendeshwa na [[llm]] hubadilisha si tu ugumu wa matatizo bali lugha na mtindo wa maelezo (mfano, [[learnmate2-llm-adaptive-learning|LearnMate-2]], [[deeptutor]], [[chudziak-ai-math-tutoring-platform|ufundishaji unaokufaa wa mawakala wengi]]). Hata hivyo, kubadilika kwa msingi wa LLM kuanzisha hatari mpya: bila [[student-modeling|mifano ya mwanafunzi]] ya kuaminika, kubadilika kunaweza kutegemea ishara za kisiwa; kubadilika kupita kiasi kunaweza kupunguza mapambano yenye tija wanafunzi wanayohitaji (tazama [[desirable-difficulties]], [[cognitive-offloading]]); na usawa kati ya kubinafsisha na kuhifadhi [[agency|wakala]] wa mwanafunzi ni swali la wazi la ubuni (tazama [[agentic-ai|AI ya mawakala]]). Toleo la kubadilika lililoombwa na mwanafunzi hufanya kazi bila [[student-modeling|mfano wa mwanafunzi]] wowote: katika kozi ya uzamili ya Sidorkin (2026) masomo yalibadilishwa tu wanafunzi walipouliza maswali ya kufuatia ili kuyaelekeza upya, kuyapana au kuyalinganisha na mahali pao, na maombi yanayoelekezwa kwa ufahamu yalizalisha [[scaffolding|ngazi za msaada]] zenye kina zaidi (alama za ufafanuzi mara 3.4 hadi 8.7 zaidi ya maandishi ya msingi), Kuhitaji angalau maswali matatu ya kufuatia kwa kila somo kuligeuza nyenzo kuwa mwingiliano. Pia inahamisha mzigo wa kufaa kwa mwanafunzi: kubadilika hapa hutokea tu ikiwa mwanafunzi anajua la kuomba.
 
-### Uhusiano na kujifunza kwa kibinafsi na ufundishaji wenye akili
+## Uhusiano na kujifunza kwa kibinafsi na ufundishaji wenye akili
 
 Kujifunza kufaa mara nyingi huchanganyika na [[personalized-learning|kujifunza kwa kibinafsi]], lakini yanatofautiana. **Kujifunza kufaa** ni *mbinu* — marekebisho ya wakati halisi ya maudhui, kasi, na ugumu kulingana na mfano wa mwanafunzi. **Kujifunza kwa kibinafsi** ni *lengo pana* la kulinganisha uzoefu wote wa kujifunza na mtu binafsi, ambao marekebisho ya wakati halisi ni utekelezaji mmoja. Mifumo ya kufaa ni *njia* za kawaida kuelekea kubinafsisha. [[intelligent-tutoring|Ufundishaji wenye akili]] ni *jukwaa* la kawaida: ITS huchanganya uchunguzi (uundaji wa mfano wa mwanafunzi, kufuatilia maarifa) na kubadilika, na walimu wenye msingi wa LLM hubadilisha kwa njia ya mazungumzo. Pamoja na [[personalized-learning|kujifunza kwa kibinafsi]], kujifunza kufaa ni mwanachama wa upande wa matumizi wa familia ya [[student-modeling|uundaji wa mfano wa mwanafunzi na mafunzo ya kufaa]] — ikitumia uwakilishi wa mwanafunzi ambao [[student-modeling|uundaji wa mfano wa mwanafunzi]], [[knowledge-tracing]], na [[cognitive-diagnosis]] huzalisha.
 
-### Ushahidi wa utafiti
+## Ushahidi wa utafiti
 
 - **Ushahidi wa [[meta-analysis-systematic-review|meta-uchanganuzi]] kuhusu zana za kufaa + AI.** [[burneo-can-edtech-close-learning-gaps-2026|Uchanganuzi wa meta wa Benki ya Dunia]] wa [[rct|RCT]] 14 unachanganya kujifunza kwa kompyuta kunaokufaa, ufundishaji wenye akili, na AI ya kizalishaji kwenye kipimo cha pamoja, ukikadiria wastani wa maendeleo ya kujifunza ya ~0.125 SD bila tofauti yenye umuhimu kati ya vizazi viwili vya teknolojia — ushahidi kwamba mbinu ya kufaa, si kizazi maalum cha zana, inayoongoza maendeleo.
 - **Ukadiriaji unaoeleweka pamoja na uelekezaji uliowekewa bajeti ya muda.** [[mars-momentum-aware-adaptive-rating-assessment-2026|Sahu et al. (2026)]] huhifadhi viambajengo vichache vya wazi vya mwanafunzi, yaani unyeti wa ukadiriaji, ubora wa jibu na mwendo, na huelekeza maswali chini ya bajeti ya muda, hivyo kupunguza kwa karibu nusu tetemeko la kusasisha ukadiriaji dhidi ya Elo isiyobadilika huku ikibaki nyuma ya ufuatiliaji wa maarifa wa neva katika utabiri (AUC 0.7532 dhidi ya 0.8658 ya GKT).
@@ -83,17 +90,9 @@ Kujifunza kufaa mara nyingi huchanganyika na [[personalized-learning|kujifunza k
 - **Badilisha sifa ya kizuizi, si wastani dhaifu.** Uundaji wa mfano wa hali za maarifa ulipanga [[critical-thinking|ufikiri wa kichanganuzi]] kama mgumu zaidi kupata na rahisi zaidi kupoteza — uwezekano wa mwendo wa mbele wa chini zaidi 0.31 na wa nyuma wa juu zaidi 0.22-0.23 — ikifanya mazoezi upya ya sifa iliyoashiriwa kuwa lengo la kubadilika lenye kina zaidi kuliko ustadi wa jumla ([[bayesian-cognitive-diagnosis-personalized-learning-paths|Feng na Huang, 2026)]]).
 - **Kubadilika kutoka mfululizo wa michakato, si alama za jumla.** [[adaptive-ai-scaffold-collaborative-problem-solving-2026|Wong, Bulathwela na Cukurova (2026)]] walizalisha kanuni za ngazi za msaada kwa kuchimba *mpangilio* wa zamu za mazungumzo 65 za wanafunzi katika vikundi vya watatu, wakiondoza kujifunza kufaa kutoka vipimo vya tabia au utendaji vilivyounganishwa kuelekea mfululizo wa michakato ya kibinafsi; ngazi za msaada za juu zilipandisha tabia ya kazi lakini pia kuandika maandishi, na ubuni haujapimwa.
 
-## Dhana Potofu za Kawaida
-
-- **"Kufaa maana yake kubinafsika, maana yake kuwa kibinafsi."** [[khalifeh-redefining-personalized-learning-ai-2026|Mapitio ya kimfumo]] yanagundua maneno haya manne yakitumika **bila uthabiti katika fasihi**, ambayo inamaanisha kwamba ukubwa wa athari unaoripotiwa unategemea pakubwa jinsi kubadilika kulivyofafanuliwa kiutendaji badala ya kubadilika wenyewe. Uchanganuzi wa meta unaochanganya masomo yaliyotumia maneno tofauti unachanganya matibabu tofauti, na wastani haufafanui hata moja yao.
-
-- **"Ustadi unaofikiwa katika mfumo ni ustadi uliojifunzwa."** Katika **jaribio la uwanja la wanafunzi 6,000 wa shule ya kati**, kanuni ya ustadi ya AI ya sahihi tatu mfululizo ilipandisha **ufikiaji uliofafanuliwa na jukwaa kwa takriban pointi 28.7 za asilimia bila kuboresha** kipimo cha uhamishaji. Kanuni iliboresha kigezo cha jukwaa lenyewe. Hii ni onyesho lililo wazi zaidi linalopatikana kwamba ishara ya ustadi ni mfano wa kujifunza, si kujifunza.
-
-- **"Kubadilika kulingana na usahihi hujua lini kuacha."** [[deceptive-overgeneralization-adaptive-learning-2026|An, McLaren, na Stamper (2026)]] waligundua mifumo inayokisia ustadi kutoka usahihi ikiwa katika hatari ya **kumaliza mazoezi mapema sana**: mfumo husoma mfululizo sahihi kama ufahamu na huondoa mazoezi ambayo mwanafunzi alikuwa bado anayahitaji. Kubadilika kunakokoma kwa mafanikio kunaweza kuondoa majaribio yale yale yanayozalisha uhifadhi.
-
-- **"Kizuizi ni jinsi kubadilika kunavyokuwa bora."** Katika **jaribio la nasibu la wilaya la miaka miwili**, kizuizi kilichofunga kilikuwa **kupitishwa**: kupunguza uandikishaji hadi hatua moja kulipandisha kupitishwa kwa kipindi cha kwanza kutoka takriban **45% hadi 83%** kwa mabadiliko ya muundo pekee, na faida za nia-ya-kutibu zilikua sawia. Kubadilika kwa werevu zaidi hakumhudumii yeyote asiyefika kwake.
-
-- **"Ushiriki hudumu pindi unapowekwa."** Mapitio yanayolingana na PRISMA ya **masomo 44** yaligundua fasihi ya ushiriki ikielekea ushiriki wa kitabia na nyembamba zaidi kwa ushiriki wa kiakili wa mwakala, na yanaripoti **athari ya ubunifu**: ushiriki unaopungua kwa muda katika masomo ya muda mrefu ya ALEX na mifumo kama hiyo. Ushiriki wa mwanzo si sifa thabiti ya muundo.
+- **Utambuzi unapita utekelezaji.** Miongoni mwa waelimishaji 90, 74 (82.2%) walitambua wanafunzi wanaohitaji kubadilishwa lakini 50 (55.6%) tu walikuwa wametekeleza hatua yoyote ya ubadilikaji; kizuizi kikuu kilikuwa taarifa kuhusu wanafunzi, si teknolojia, ambayo 12% waliitaja ([[hilali-adaptive-learning-challenges-2026|Hilali na Chergui (2026)]]).
+- **Udhibiti ni sehemu ya matibabu.** Nani anadhibiti ubadilikaji ni muhimu kama kile kinachobadilishwa: katika masudio 83, udhibiti wa mfumo ulitoa g = 1.05 (95% CI [.65, 1.45]) na udhibiti wa mwalimu g = .86 [.46, 1.26] kwenye maarifa, wakati udhibiti wa mwanafunzi ulifikia g = .31 [−.44, 1.05] tu ([[gao-adaptive-support-collaborative-learning-meta-2026|Gao et al., 2026]]).
+- **Kumbukumbu ya mzunguko funge inaunganisha ufundishaji na mazoezi.** [[zhao-deeptutor-agentic-personalized-tutoring-2026|DeepTutor]] huhifadhi msitu wa alama wa ngazi tatu wa jinsi mwanafunzi anavyokosea, ikiruhusu udhaifu unaofichuliwa wakati wa ufundishaji kuunda swali linalofuata linalozalishwa, kwa +10.8% kwenye vipimo vya kibinafsi na +29.4% kwenye hoja ya jumla ya kawakala.
 
 ## Athari kwa mazoezi
 
@@ -109,3 +108,15 @@ Kujifunza kufaa mara nyingi huchanganyika na [[personalized-learning|kujifunza k
 
 - Ripoti ufafanuzi wa kiutendaji wa "kufaa" pamoja na ukubwa wowote wa athari unaoutaja, kwa sababu ufafanuzi wa fasihi unatofautiana na nambari zilizochanganywa zinarithi utata huo.
 - Tofautisha kigezo chako cha ustadi na matokeo ya kujifunza katika uthibitishaji wako mwenyewe. Ikiwa kipimo chako cha uthibitishaji ni ishara ile ile inayoongoza kubadilika, si ushahidi huru.
+
+## Dhana Potofu za Kawaida
+
+- **"Kufaa maana yake kubinafsika, maana yake kuwa kibinafsi."** [[khalifeh-redefining-personalized-learning-ai-2026|Mapitio ya kimfumo]] yanagundua maneno haya manne yakitumika **bila uthabiti katika fasihi**, ambayo inamaanisha kwamba ukubwa wa athari unaoripotiwa unategemea pakubwa jinsi kubadilika kulivyofafanuliwa kiutendaji badala ya kubadilika wenyewe. Uchanganuzi wa meta unaochanganya masomo yaliyotumia maneno tofauti unachanganya matibabu tofauti, na wastani haufafanui hata moja yao.
+
+- **"Ustadi unaofikiwa katika mfumo ni ustadi uliojifunzwa."** Katika **jaribio la uwanja la wanafunzi 6,000 wa shule ya kati**, kanuni ya ustadi ya AI ya sahihi tatu mfululizo ilipandisha **ufikiaji uliofafanuliwa na jukwaa kwa takriban pointi 28.7 za asilimia bila kuboresha** kipimo cha uhamishaji. Kanuni iliboresha kigezo cha jukwaa lenyewe. Hii ni onyesho lililo wazi zaidi linalopatikana kwamba ishara ya ustadi ni mfano wa kujifunza, si kujifunza.
+
+- **"Kubadilika kulingana na usahihi hujua lini kuacha."** [[deceptive-overgeneralization-adaptive-learning-2026|An, McLaren, na Stamper (2026)]] waligundua mifumo inayokisia ustadi kutoka usahihi ikiwa katika hatari ya **kumaliza mazoezi mapema sana**: mfumo husoma mfululizo sahihi kama ufahamu na huondoa mazoezi ambayo mwanafunzi alikuwa bado anayahitaji. Kubadilika kunakokoma kwa mafanikio kunaweza kuondoa majaribio yale yale yanayozalisha uhifadhi.
+
+- **"Kizuizi ni jinsi kubadilika kunavyokuwa bora."** Katika **jaribio la nasibu la wilaya la miaka miwili**, kizuizi kilichofunga kilikuwa **kupitishwa**: kupunguza uandikishaji hadi hatua moja kulipandisha kupitishwa kwa kipindi cha kwanza kutoka takriban **45% hadi 83%** kwa mabadiliko ya muundo pekee, na faida za nia-ya-kutibu zilikua sawia. Kubadilika kwa werevu zaidi hakumhudumii yeyote asiyefika kwake.
+
+- **"Ushiriki hudumu pindi unapowekwa."** Mapitio yanayolingana na PRISMA ya **masomo 44** yaligundua fasihi ya ushiriki ikielekea ushiriki wa kitabia na nyembamba zaidi kwa ushiriki wa kiakili wa mwakala, na yanaripoti **athari ya ubunifu**: ushiriki unaopungua kwa muda katika masomo ya muda mrefu ya ALEX na mifumo kama hiyo. Ushiriki wa mwanzo si sifa thabiti ya muundo.

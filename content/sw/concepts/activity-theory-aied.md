@@ -9,13 +9,17 @@ audience: [instructors]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/activity-theory-aied
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-23T11:40:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [sociocultural-learning, learning-theories, distributed-cognition, situated-learning, agency, teacher-role, learning-analytics, generative-ai, technology-acceptance-model]
 connected_articles: [jiang-genai-activity-theory-disciplines-2026, genai-runaway-object-math-higher-ed, raffaghelli-situated-ai-ethics-2026, activity-theory-teachers-adoption-ai-sem-2026, lee-anson-k12-teachers-ai-activity-theory, ai-disruption-engineering-education-chat-2026, activity-theory-teacher-pd-ai-agent-design-2026, chat-anchored-learning-analytics-ai-literacy-2026, llm-family-education-activity-theory-2026, generative-ai-mediational-agent-sociocultural-2026]
@@ -36,7 +40,7 @@ connected_articles: [jiang-genai-activity-theory-disciplines-2026, genai-runaway
 
 ## Utangulizi
 
-### Dhana
+## Dhana
 
 Nadharia ya shughuli inashuka kutoka saikolojia ya kihistoria-kitamaduni ya Vygotsky na Leontiev (ikiendelezwa baadaye na Engeström) na ni mkondo mkuu wa mapokeo pana ya [[sociocultural-learning|kijamii-kitamaduni]]. Dai lake kuu ni kwamba shughuli ya binadamu haipunguzeki hadi utambuzi wa mtu binafsi au matumizi ya zana yaliyotengwa; ni **mfumo wa pamoja, unaoelekezwa na lengo, na unaoongozwa na zana**. Mfano wa kawaida wa Engeström wa mfumo wa shughuli unajumuisha elementi sita zinazoingiliana:
 
@@ -51,7 +55,7 @@ Sifa inayofafanua ni **mgongano**: mifumo ya shughuli ina misongo ya kimuundo in
 
 Nafasi ya zana ndiyo inayompa AI inayozalisha mkazo. Insha ya kijamii-kitamaduni ya 2026 inadai kwamba [[llm]] hupatanisha shughuli na pia huzalisha michango inayotegemea muktadha ambayo hubadilisha mwelekeo wake, hivyo kuiita zana kunapunguza ushawishi wake wakati kuiita mshirikishi kunaihusisha na nia, uwajibikisho na uanachama wa jamii ambao haina ([[generative-ai-mediational-agent-sociocultural-2026|Warschauer, Tate na Ritchie, 2026]]). **Wakala wao wa kupatanishi** anakaa katika nafasi ya zana bila kuwa na nafasi katika jamii, ambayo inamaanisha mgawanyo wa kazi unapaswa kuchanganuliwa kuzunguka michango na si kuzunguka vyombo pekee.
 
-### Kwa nini nadharia ya shughuli inamuhimu kwa AI katika elimu
+## Kwa nini nadharia ya shughuli inamuhimu kwa AI katika elimu
 
 AI inaleta **zana/vitu vipya vya kupatanishi** katika mifumo ya shughuli ya kielimu iliyopo, ambayo huzalisha fursa na migongano. Nadharia ya shughuli inatoa utafiti wa AIED msamiati na mbinu ya kuchanganua mabadiliko haya:
 
@@ -65,11 +69,13 @@ AI inaleta **zana/vitu vipya vya kupatanishi** katika mifumo ya shughuli ya kiel
 - **Utalii na tofauti ya muktadha mbalimbali.** Kwa sababu mifumo ya shughuli inaweka kihistoria na kitamaduni, nadharia ya shughuli inaeleza kwa nini zana ile ile ya AI inazalisha matokeo tofauti katika taaluma na miktadha tofauti — kila taaluma ikifanya kazi kama mfumo wa shughuli wenye kanuni zake, jamii, na mgawanyo wa kazi [[jiang-genai-activity-theory-disciplines-2026|(mfano, tofauti katika matumizi ya GenAI na ufafanuzi wa wanafunzi wa chuo kikuu katika nyanja mbalimbali za kitaaluma)]].
 - **Zana moja, mifumo miwili ya shughuli, upenyezaji usio sawa.** Miongoni mwa wanazuoni kumi wa hisabati waliiochanganuliwa kupitia CHAT, GenAI ilibaki zana ya pembeni katika mfumo wa shughuli ya utafiti huku ikibadilisha upya jukumu la mwalimu kuelekea mpatanishi wa [[critical-thinking|ufikiri mahususi]] katika kufundisha, na kukubaliwa kukienea kupitia matumizi ya wanafunzi na mitandao ya marika badala ya sera ya [[governance|taasisi]] ([[genai-runaway-object-math-higher-ed|Bakogianni et al., 2026]]).
 
-### Nadharia ya shughuli na miundo inayohusiana
+## Nadharia ya shughuli na miundo inayohusiana
 
 Nadharia ya shughuli iko ndani ya familia ya [[sociocultural-learning|kijamii-kitamaduni]] na mara nyingi hupangwa na, au inatofautishwa na, miundo mingine: **[[distributed-cognition|utambuzi uliosambazwa]]** na **[[situated-learning|kujifunza kuliwekwa katika hali]]** vinashiriki msisitizo wake kwenye muktadha na upatanishi; **[[community-of-inquiry|jamii ya uchunguzi]]** na **communities of practice** vinashiriki mwelekeo wake wa pamoja; na miundo ya **technology-acceptance** (mfano, [[technology-acceptance-model|TAM]]) zinatoa akaunti inayopingana, zaidi ya imani ya mtu binafsi ya kukubaliwa ambayo nadharia ya shughuli inakosoa kwa kupanguza vipengele vya pamoja na vya kimuundo. Katika utafiti wa AIED, nadharia ya shughuli mara nyingi huunganishwa na nadharia zingine — mfano, iliyopangwa na [[self-determination-theory|Nadharia ya Kujitambua]] katika ubunifu wa uingiliaji wa PD ya walimu, au na nadharia ya mifumo ya kiikolojia katika miundo ya maadili ya AI iliyowekwa katika hali [[raffaghelli-situated-ai-ethics-2026|(Raffaghelli et al., 2026)]].
 
-### Mada kuu za utafiti
+Nadharia ya shughuli ni mojawapo ya mapokeo ya mifumo ambayo [[learning-environments-as-systems|mazingira ya kujifunza kama mifumo]] huchota. Mfumo wake wa shughuli — mhusika, kitu, zana, jamii, kanuni, mgawanyo wa kazi — ndio kielelezo kilichobainishwa kikamilifu zaidi cha sehemu-na-mwingiliano, na msisitizo wake kwamba misongo huendesha maendeleo kinaifanya kuwa chombo cha uchunguzi, si maelezo peke yake.
+
+## Mada kuu za utafiti
 
 - **Jinsi AI inavyosambaza upya mgawanyo wa kazi** katika kufundisha, kujifunza, na mifumo ya shughuli ya utafiti.
 - **Migongano ya mfumo** kama viendeshaji vya mabadiliko ya viwango na mabadiliko ya kupanuka katika elimu iliyoongezwa na AI.
@@ -78,7 +84,7 @@ Nadharia ya shughuli iko ndani ya familia ya [[sociocultural-learning|kijamii-ki
 - **Analytics ya kujifunza iliyoanzishwa na nadharia** inayoweka msingi wa kupima katika elementi za mfumo wa shughuli.
 - **Lengo la shughuli iliyoongozwa na AI** — iwapo lengo la kujifunza linasogea kutoka ustadi hadi matokeo, na maana yake kwa [[learning-gains|matokeo ya kujifunza]].
 
-### Athari za vitendo
+## Athari za vitendo
 
 Kwa wabuni na waelimishaji, nadharia ya shughuli inashauri kutazama zaidi ya zana ya AI yenyewe hadi mfumo mzima wa shughuli ambao unaingia: kanuni zinazosimamia matumizi yanayokubalika, jamii na viwango vyake, mgawanyo wa kazi kati ya binadamu na mashine, na lengo/kusudi la shughuli. Ujumuishaji wa AI unaodumu unahitaji *kubuni upya mfumo* — kushughulikia migongano, kusasisha viwango, na kusawazisha upya majukumu — si tu kutoa zana bora zaidi au mafunzo ya mtu binafsi. Kwa watafiti, nadharia ya shughuli inatoa kitengo madhubuti cha uchanganuzi (mfumo wa shughuli, si mtu binafsi) na mbinu (uingiliaji wa [[formative-assessment|umma]], uchanganuzi wa mgongano) kwa kujifunza na kuunda jukumu la AI katika elimu.
 

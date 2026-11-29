@@ -9,13 +9,17 @@ ethics: [equity-in-ai-education, privacy]
 level: [higher ed]
 confidence: high
 translation_of: concepts/remote-proctoring
-source_updated: "2026-11-04T16:51:25-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [anxiety-and-stress, academic-integrity, summative-assessment, assessment, automated-assessment, online-teaching-and-learning, ai-misuse-learning-harm, privacy, equity-in-ai-education, digital-divide, student-experience, trust, governance, legal-issues-and-risks, higher-ed]
 connected_articles: [corbin-ai-glasses-wearable-ai-assessment-2026, automated-online-exam-proctoring-decade-review-2026, academic-dishonesty-automated-proctoring-ai-2026, conijn-fear-big-brother-proctored-exams-2022, biology-degree-integrity-genai-cheating-2026, harerimana-remote-proctoring-nursing-scoping-2026, akcapinar-ai-cheating-risk-lms-prediction-2026]
@@ -29,7 +33,7 @@ connected_articles: [corbin-ai-glasses-wearable-ai-assessment-2026, automated-on
 
 - Kabla ya kusoma, unapopitia picha ya 'uadilifu wa kitaaluma katika mitihani mtandaoni,' hisia yako ya kwanza ya kulihifadhi ni ipi — na je, hisia hiyo ni kuhusu kugundua wadanganyifu au kuhusu kujenga uaminifu? Ukurasa unadai hizi zinaakisi falsafa mbili tofauti sana.
 - Usimamizi wa mitihani ya nje unatofautiana kuanzia binadamu anayetazama kupitia kamera ya mtandao hadi mifumo ya AI inayochanganua miendo ya macho, mkao wa kichwa, na mielekeo ya uso. Mfumo wa AI *unatazama* nini kweli unapoashiria 'tabia ya kutiliwa shaka,' na una uhakika kiasi gani kuwa kuangalia mbali ya skrini ni sawa na udanganyifu?
-- Ukurasa unaonya kuwa ufuatiliaji unaweza kupunguza tija: kutazamwa kunainua [[anxiety-and-stress|wasiwasi wa mtihani]], na wanafunzi wenye mkazo wanaweza kuwa *na uwezekano mkubwa zaidi* wa kudanganya. Unaweza kufikiria wakati ambao mkazo au ufuatiliaji uliathari utendaji wako mwenyewe? Je, uzoefu huo unadhoofisha hoja ya usimamizi?
+- Ukurasa unaonya kuwa ufuatiliaji unaweza kupunguza tija: kutazamwa kunainua wasiwasi wa mtihani, na wanafunzi wenye mkazo wanaweza kuwa *na uwezekano mkubwa zaidi* wa kudanganya. Unaweza kufikiria wakati ambao mkazo au ufuatiliaji uliathari utendaji wako mwenyewe? Je, uzoefu huo unadhoofisha hoja ya usimamizi?
 - Usimamizi wa otomatiki hurekodi nafasi ya kuishi ya mwanafunzi, uso, na sauti, mara nyingi bila chaguo halisi isipokuwa ridhaa. Mstari uko wapi kati ya usimamizi wa mtihani wa busara na ufuatiliaji unaowadhani wanafunzi wahalifu hadi wathibitishe uaminifu — na nani anapaswa kuuchora?
 - Utafiti unaonyesha usimamizi unaweza kuashiria tabia zisizo na madhara kuwa za kutiliwa shaka, na kuzalia mashtaka ya uongo, na kuwa usahihi wa mfano unatofautiana katika demografia na mazingira. Kama wewe ni [[administrator]], unapima vipi uadilifu unaorejeshwa dhidi ya usawa na uaminifu unaoweza kupungua?
 - Ukurasa unaelekeza usimamizi kama chombo kimoja, si suluhisho — mbadala kama tathmini ya mdomo na [[process-oriented-assessment|tathmini ya mchakato]] zipo. Kabla ya kusoma, ni mbinu ipi ambayo ungetetea kwa tathmini ya hatua kubwa katika muktadha wa nje, na ni ushahidi upi unaweza kubadilisha mawazo yako?

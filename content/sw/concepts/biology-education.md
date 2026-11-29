@@ -8,7 +8,7 @@ discipline: [biology education, stem education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/biology-education
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -34,7 +34,7 @@ connected_articles: [llm-open-ended-questions-biology-statistics-2026, biology-d
 
 ## Utangulizi
 
-Utafiti wa elimu ya biolojia kuhusu AI unakusanyika karibu na mvutano: AI imebadilisha kabisa *utafiti* wa biolojia (AlphaFold, 'omics, biolojia ya kihesabu), lakini kupitishwa kwake katika *elimu* ya biolojia kumekuwa kwa tahadhari katika hali ya wasiwasi kuhusu wizi wa AI ya kizalishaji, habari potofu, na upungufu wa ufikiri mahususi. Makala za biolojia za hifadhi ya maarifa kwa pamoja zinachunguza jinsi zana za AI zinavyofanya kazi kama wasaidizi wa ualimu wa maabara, jinsi ujuzi wa AI unaweza kuingizwa katika kozi za biolojia, jinsi ufikiri mahususi lazima vilindwe katika zama za AI, na jinsi zana maalum za AI zinaunga mkono kazi ya uwanja na utambulisho wa spishi.
+Fasihi ya elimu ya biolojia kuhusu AI inakusanyika karibu na mvutano. Mbinu za kihesabu zimebadilisha ugunduzi wa kibaiolojia (AlphaFold, 'omics, biolojia ya kihesabu), wakati mazoezi ya darasani yamesonga kwa tahadhari katika hali ya wasiwasi kuhusu wizi wa AI ya kizalishaji, habari potofu, na upungufu wa ufikiri mahususi. Fasihi ya biolojia kwa pamoja inachunguza jinsi zana za AI zinavyofanya kazi kama wasaidizi wa ualimu wa maabara, jinsi ujuzi wa AI unaweza kuingizwa katika kozi za biolojia, jinsi ufikiri mahususi unapaswa kulindwa katika zama za AI, na jinsi zana maalum za AI zinaunga mkono kazi ya uwanja na utambulisho wa spishi.
 
 ### Mada kuu za utafiti
 
@@ -42,7 +42,7 @@ Utafiti wa elimu ya biolojia kuhusu AI unakusanyika karibu na mvutano: AI imebad
 
 **Ujuzi wa AI uliowekwa ndani ya mitaala ya biolojia.** **[[zha-ai-literacy-biology-case-study|Zha et al.]]** waliunganisha dhana za kujifunza kwa mashine na mitandao ya neva katika kozi ya heshima ya biolojia ya shule ya juu, wakipata maendeleo makubwa ya maarifa ya AI na kuwa muktadha wa biolojia uliunga mkono ujifunzi wa AI — ushahidi wa kuweka ujuzi wa AI katika [[stem-education]] badala ya kuisogeza kwa shughuli za nje ya mtaala. **[[chatgpt-math-biology-challenge-based-learning-2025|Elizondo-García et al.]]** walitumia ChatGPT ndani ya **kujifunza kwa msingi wa changamoto** katika kozi za biolojia na hisabati, wakipata wanafunzi walithamini upatikanaji wa haraka lakini walihofia uhalisi, kubadilishwa kwa [[teacher-role|mwalimu]], na kupungua kwa ujuzi — wakiitisha misimbo ya uadilifu wa kitaaluma na maadili ya matumizi ya AI yaliyosasishwa.
 
-**Ufikiri mahususi katika zama za AI.** **[[critical-thinking-biological-sciences-ai-2025|Papaneophytou & Nicolaou]]** wanadai kuwa AI inapounda utafiti wa kibaiolojia, **ufikiri mahususi** — shaka ya kisayansi, ufahamu wa muktadha, na hoja za maadili — lazima kulimwe kwa makusudi, huku [[human-in-the-loop-ai|uangalizi wa binadamu]] ukibaki muhimu ili kuthibitisha matokeo ya AI na kuzuia [[equity-in-ai-education|upendeleo]]. Hii inaungana na [[reducing-ai-misuse]] na [[cognitive-offloading]] wasiwasi wa hifadhi ya maarifa yote.
+**Ufikiri mahususi katika zama za AI.** **[[critical-thinking-biological-sciences-ai-2025|Papaneophytou & Nicolaou]]** wanatoa hoja kwamba ufundishaji wa biolojia lazima uufanye **ufikiri mahususi** — shaka ya kisayansi, ufahamu wa muktadha, na hoja za maadili — kuwa lengo la kujifunza lililo wazi, kwa sababu [[human-in-the-loop-ai|uangalizi wa binadamu]] unabaki muhimu ili kuthibitisha matokeo ya AI na kuzuia [[equity-in-ai-education|upendeleo]]. Hii inaungana na wasiwasi mpana wa [[reducing-ai-misuse]] na [[cognitive-offloading]].
 
 **Mazoezi ya hoja ya AI ya Sokratiki katika maandalizi ya walimu.** Jaribio la karibu na waalimu 124 wa biolojia wa mapema lilipata kuwa Kocha wa [[socratic-method|Sokratiki]] wa ChatGPT-4 kwenye masuala ya kisayansi-kijamii ulipandisha ubora wa hoja juu ya majadiliano ya marika ya nje ya mtandao (3.91 yaliyorekebishwa dhidi ya 3.21, F(1,121) = 14.23, p < .001), na maendeleo makubwa zaidi katika ujuzi wa kupinga na ushahidi wa kupinga ([[genai-socratic-tutor-biology-argumentation-2026|Ergasheva et al., 2026]]).
 

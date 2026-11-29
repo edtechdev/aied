@@ -10,13 +10,17 @@ level: [higher ed, k 12]
 connected_faqs: [does-ai-help-students-learn, how-ai-impacts-students, ai-anxiety-wellbeing]
 confidence: high
 translation_of: concepts/student-experience
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [learners, pedagogical-partnerships, learner-identity, agency, well-being, anxiety-and-stress, social-emotional-learning, remote-proctoring, generative-ai, llm, higher-ed, ai-literacy, cognitive-offloading, equity-in-ai-education, k-12, scaffolding, metacognition, self-regulated-learning, framing-ai-use-for-students, academic-integrity, stakeholders, self-report-measures, student-engagement, social-norms-ai-use, student-support-and-success]
 connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competence-paradox-2026, best-response-student-ai-dialog-2026, chatgpt-perception-online-learning-engagement-2026, ai-tools-academic-work-cheating-2026, genai-student-experiences-uk-he-survey-2026, metacognitively-discordant-completion-genai-2026, ai-generated-interactive-fiction-education-2026, ai-in-the-wild-college, genai-availability-grades-satisfaction, student-rationalization-ai-writing, tracing-genai-literacy-interaction-patterns, misiejuk-cognitive-offloading-prompting-2026, ai-availability-student-motivation, aied-unfinished-mission-bypass, student-mental-models-genai, genai-usage-design-students-survey, spritz-ai-disciplinary-mediation-student-teams-2026, ithaka-sr-ai-skills-college-graduates-2026, student-ai-inquiry-types-cs2-2026, lnenicka-secondary-students-genai-stem-2026, dai-chatbots-problem-posing-primary-2026, bassett-ai-detectors-education-2026, wang-safety-gap-productive-struggle-2026, aivaluate-anxiety-assessment-2026, kim-ai-anxiety-comprehensive-analysis, student-perceptions-ai-study-productivity-2026, teo-ai-adoption-tertiary-meta-analysis-2026, pedlow-genai-selfassessment-2026, dollinger-equitable-assessment-ai-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, genai-use-usefulness-student-experience-australia-2026, genai-motivation-engagement-2026, genai-decision-capability-cognitive-load-2026, genai-professionalization-metaphors-2026, sidorkin-ai-generated-course-readings-2026, mulisa-students-genai-integrity-perspectives-2026, munoz-misconduct-allegation-evidence-2026, wright-transcription-not-generation-2026, sharma-judgment-visible-genai-assessment-2026, harerimana-remote-proctoring-nursing-scoping-2026]
@@ -102,16 +106,6 @@ Matokeo ya muda mrefu zaidi ambayo mwanafunzi huyapata — iwapo atarejea kipind
 
 Uzoefu wa mwanafunzi unaungana na [[cognitive-offloading|Kutegemea Kupita Kiasi]] (utegemezi kupita kiasi wa AI), [[ai-literacy]] (ujuzi wa matumizi yenye ufanisi), [[cognitive-offloading]] (jinsi AI inavyobadilisha kazi ya kiakili), na [[student-engagement|ushirikiano]] (jinsi mifumo ya AI inavyopima na kujibu tabia ya mwanafunzi). Ni mwanachama wa upande wa mwanafunzi wa [[stakeholders]] mwanya, na ni nyumba ya kuelezwa kwa njia zote ambazo AI inaathiri wanafunzi.
 
-## Dhana Potofu za Kawaida
-
-**"Wanafunzi wanaokwepa AI wamebaki nyuma."** Kutotumia mara nyingi ni msimamo wenye hoja badala ya pengo: dodoso la kitaasisi mbalimbali nchini Uingereza la **wanafunzi 7,087** liligundua **32% hawakutumia GenAI kwa masomo kabisa**, huku wasiotumia wakitaja kutaka kufanya kazi wenyewe. Kuchukulia hilo kama upungufu wa upitishaji hubadilisha ugunduzi na kuwashinikiza wanafunzi kutoka kwenye chaguo linaloweza kutetewa.
-
-**"Taarifa za wanafunzi ni kipimo kinachofaa cha kujifunza."** Ni [[self-report-measures|vipimo vya kujiripoti]]: hukamata mitazamo na nia vizuri na tabia kwa kadirio tu. Pengo la utendaji dhidi ya kujifunza katika fasihi hii, wanafunzi wanaofanya vizuri zaidi na AI na vibaya zaidi kwenye kazi za baadaye bila msaada, ni hasa kesi ambapo taarifa ya kujiripoti na matokeo hutofautiana, hivyo kikundi cha wanafunzi kilichoridhika si ushahidi wa kikundi cha wanafunzi kinachojifunza.
-
-**"Kama wanafunzi wanahisi AI inasaidia, basi inasaidia."** Kuhisi kusaidiwa ni data halisi kuhusu uzoefu na uamuzi usioaminika kuhusu matokeo. Pengo limeandikwa na wanafunzi katika kikundi kilichoathirika hawautambui kwa uhakika, hivyo mtazamo na matokeo yanapaswa kukusanywa kama vipimo tofauti badala ya kimoja kusimama kwa kingine.
-
-**"Uzoefu wa mwanafunzi ni jambo laini kuhusiana na matokeo."** Ni kiashiria cha mbele cha upitishaji na ufichuzi: wanafunzi wanaohisi matumizi yao yanahukumiwa huficha, na matumizi yaliyofichwa ndiyo hali ambayo [[reducing-ai-misuse|matumizi mabaya]] na madhara hayanaonekana zaidi kwa taasisi.
-
 ## Athari kwa Mazoezi
 
 **Kwa walimu**
@@ -128,3 +122,13 @@ Uzoefu wa mwanafunzi unaungana na [[cognitive-offloading|Kutegemea Kupita Kiasi]
 **Kwa watafiti**
 
 - Ripoti ukubwa na sababu za kikundi cha wasiotumia kwa uwazi; 32% ya sampuli ya wanafunzi 7,087 ni idadi, si mabaki.
+## Dhana Potofu za Kawaida
+
+**"Wanafunzi wanaokwepa AI wamebaki nyuma."** Kutotumia mara nyingi ni msimamo wenye hoja badala ya pengo: dodoso la kitaasisi mbalimbali nchini Uingereza la **wanafunzi 7,087** liligundua **32% hawakutumia GenAI kwa masomo kabisa**, huku wasiotumia wakitaja kutaka kufanya kazi wenyewe. Kuchukulia hilo kama upungufu wa upitishaji hubadilisha ugunduzi na kuwashinikiza wanafunzi kutoka kwenye chaguo linaloweza kutetewa.
+
+**"Taarifa za wanafunzi ni kipimo kinachofaa cha kujifunza."** Ni [[self-report-measures|vipimo vya kujiripoti]]: hukamata mitazamo na nia vizuri na tabia kwa kadirio tu. Pengo la utendaji dhidi ya kujifunza katika fasihi hii, wanafunzi wanaofanya vizuri zaidi na AI na vibaya zaidi kwenye kazi za baadaye bila msaada, ni hasa kesi ambapo taarifa ya kujiripoti na matokeo hutofautiana, hivyo kikundi cha wanafunzi kilichoridhika si ushahidi wa kikundi cha wanafunzi kinachojifunza.
+
+**"Kama wanafunzi wanahisi AI inasaidia, basi inasaidia."** Kuhisi kusaidiwa ni data halisi kuhusu uzoefu na uamuzi usioaminika kuhusu matokeo. Pengo limeandikwa na wanafunzi katika kikundi kilichoathirika hawautambui kwa uhakika, hivyo mtazamo na matokeo yanapaswa kukusanywa kama vipimo tofauti badala ya kimoja kusimama kwa kingine.
+
+**"Uzoefu wa mwanafunzi ni jambo laini kuhusiana na matokeo."** Ni kiashiria cha mbele cha upitishaji na ufichuzi: wanafunzi wanaohisi matumizi yao yanahukumiwa huficha, na matumizi yaliyofichwa ndiyo hali ambayo [[reducing-ai-misuse|matumizi mabaya]] na madhara hayanaonekana zaidi kwa taasisi.
+

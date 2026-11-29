@@ -8,13 +8,17 @@ assessment: [feedback]
 discipline: [cs education]
 confidence: high
 translation_of: concepts/learning-by-teaching
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-14T21:52:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, generative-ai, active-learning, constructivist, scaffolding, self-regulated-learning, metacognition, desirable-difficulties, cognitive-offloading, cs-education, collaborative-learning, intelligent-tutoring, pedagogical-agent, pedagogy]
 connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teachable-agent-algorithms-546-students-2026, prompting-teachability-novice-personas-lbt-2026, socrates-students-instructors-llms-lbt-2025, teaching-ai-vocabulary-lbt-llms-2026, knowloop-confusion-to-consolidation-2026, simulating-novice-students-machine-unlearning-2026, simulating-students-java-programming-errors-llms, knowledge-building-tutor-learning-2026]
@@ -62,6 +66,7 @@ Changamoto kuu ya kubuni kwa mawakala wanaofundishwa wa msingi wa LLM ni kwamba 
 - **Vikomo vya mwanafunzi wa Explique** (Wang et al.) vinamwambia mwanafunzi (a) kubaki mwanafunzi, (b) kuendelea kuomba ufafanuzi hadi maelezo ya mwanafunzi ni sahihi, na (c) kamwe kufichua maelezo lengwa — na *kupinga* wanafunzi wanaojaribu kubadilisha wajibu na kumwomba mwanafunzi kuelezea nyuma.
 - **Kusikufunza kama njia ya kiwango cha uzito kwenda kukosea.** Kusikufunza kwa mashine kunadhibiti vipengele 16 vya maarifa vilivyolengwa katika Mistral-7B, kikishusha usahihi kutoka takribani 0.75 kwa uwiano wa kusahau wa 10% hadi chini ya 0.5 kwa 40% huku mfano wa msingi ukishikilia karibu 0.85. Maarifa yaliyodhibitiwa yalirudi kupitia kujifunza tena kwa usimamizi na mazungumzo ya uongozi, hivyo kiwango cha maarifa cha mwanafunzi ni kigawi badala ya madai ([[simulating-novice-students-machine-unlearning-2026|Song, Guo & Lin, 2026]]).
 
+- **Usimamizi kama kazi ya mwanafunzi anayefundishwa.** Katika kesi ya ubunifu ya kozi mbili, wanafunzi huajiri, huanzisha na hufundisha msaidizi wa matumizi ya jumla, kisha huandika kile alichokosea; waelimishaji wanaripoti kwamba kuelezea kanuni kwa zana kuliwafafanulia wanafunzi kanuni hizo ([[rodak-braddock-hire-ai-personal-assistants-2025|Rodak na Braddock, 2025]]).
 ## Kuuliza, Kujidhibiti, na Kujifunza kwa Njia ya Amilifu
 
 Vipaumbele viwili zaidi vinajirudia katika hifadhi ya maarifa:

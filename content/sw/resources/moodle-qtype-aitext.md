@@ -34,7 +34,7 @@ connected_concepts: [automated-essay-scoring, ai-feedback-quality, formative-ass
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
 
-Muunganisho mwingi wa maswali ya AI hutuma kila jibu kwa wito mmoja wa kutathmini usiobadilika. Aina hii ya swali la Moodle hufanya kinyume: mwalimu huandika rubriki. Kila swali hubeba **ilani** inayoiambia modeli jinsi ya kutathmini jibu na **mpango wa alama** wa hiari unaoeleza jinsi alama zinavyotolewa, hivyo kipengele cha "andika sentensi kwa wakati uliopita" kinaweza kubainisha alama kumi kwa hakuna makosa, sifuri kwa sarufi iliyovunjika, na alama moja inayotolewa kwa kila kosa la tahajia. Modeli hurudisha alama na [[feedback|maoni]], na mwalimu anaweza kuona maoni hayo kando ya jibu wakati wa kutathmini kwa mkono.
+Muunganisho mwingi wa maswali ya AI hutuma kila jibu kwa wito mmoja wa kutathmini usiobadilika. Aina hii ya swali la Moodle hufanya kinyume: mwalimu huandika [[rubrics|rubriki]]. Kila swali hubeba **ilani** inayoiambia modeli jinsi ya kutathmini jibu na **mpango wa alama** wa hiari unaoeleza jinsi alama zinavyotolewa, hivyo kipengele cha "andika sentensi kwa wakati uliopita" kinaweza kubainisha alama kumi kwa hakuna makosa, sifuri kwa sarufi iliyovunjika, na alama moja inayotolewa kwa kila kosa la tahajia. Modeli hurudisha alama na [[feedback|maoni]], na mwalimu anaweza kuona maoni hayo kando ya jibu wakati wa kutathmini kwa mkono.
 
 ## Unachoweza kufanya nacho
 

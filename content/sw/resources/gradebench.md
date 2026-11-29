@@ -27,7 +27,7 @@ connected_concepts: [automated-assessment, assessment-validity, benchmark]
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
 
-GradeBench inauliza swali finyu na lenye manufaa kuhusu [[automated-assessment|upangaji wa alama wa kiotomatiki]]: ukipewa jibu la mwanafunzi lililoandikwa kwa mkono, rubriki ya mwalimu, suluhisho la rejeleo na vipengele vya rubriki ambavyo mwalimu amevichagua kweli, je, modeli ya kisasa huchagua vipengele hivyo hivyo? Lebo za dhahabu ni chaguzi halisi za rubriki za walimu na wasaidizi wa ufundishaji (TA) kutoka mitihani na majaribio, si matokeo ya modeli yaliyopangwa alama upya.
+GradeBench inauliza swali finyu na lenye manufaa kuhusu [[automated-assessment|upangaji wa alama wa kiotomatiki]]: ukipewa jibu la mwanafunzi lililoandikwa kwa mkono, [[rubrics|rubriki]] ya mwalimu, suluhisho la rejeleo na vipengele vya rubriki ambavyo mwalimu amevichagua kweli, je, modeli ya kisasa huchagua vipengele hivyo hivyo? Lebo za dhahabu ni chaguzi halisi za rubriki za walimu na wasaidizi wa ufundishaji (TA) kutoka mitihani na majaribio, si matokeo ya modeli yaliyopangwa alama upya.
 
 ## Unachoweza kufanya nacho
 

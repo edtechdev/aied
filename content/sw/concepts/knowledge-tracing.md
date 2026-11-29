@@ -7,13 +7,17 @@ technology: [adaptive-learning, intelligent-tutoring, knowledge-tracing, learnin
 audience: [learners]
 confidence: medium
 translation_of: concepts/knowledge-tracing
-source_updated: "2026-11-05T23:00:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [learners, student-modeling, knowledge-graph, adaptive-learning, personalized-learning, intelligent-tutoring, learning-analytics, formative-assessment, ai-education, ai-ed-evaluation, multimodal, teacher-role, cognitive-offloading, llm, simulating-students, recommender-systems-and-learning-paths, student-support-and-success]
 connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, huang-interpretable-knowledge-tracing-2026, thymen-temporal-hypergraph-knowledge-tracing-2026, skill-acquisition-without-temporal-info, xie-hillm-cd-2026, zerkouk-comprehensive-review-its-2025, graph-its-adaptive-algorithms-2026, pradeesh-outcome-knowledge-tracing-affinity-2026, schuetze-knowledge-tracing-forgetting-2026, exrec-exercise-recommendation-knowledge-tracing-2025, colearn-agentic-tutor-co-learning-loop-2026, crediting-assisted-work-inflates-mastery-2026, system-one-llm-knowledge-tracing-2026, knowledge-tracing-compression-math-2026]
@@ -36,7 +40,7 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, huang-
 
 Ufuatiliaji wa maarifa hubadilisha majibu ghafi ya mazoezi kuwa makadirio ya kile mwanafunzi amepata ustadi na kile bado anahitaji kujifunza. Tofauti na ufuatiliaji rahisi wa usahihi, ufuatiliaji wa maarifa huunda mfano wa mienendo ya kijamii ya muda ya kujifunza — wakati maarifa yanapopatikana, yanapopotea, na jinsi dhana zinavyohusiana.
 
-### Mbinu zilizoonyeshwa katika hifadhi ya maarifa
+## Mbinu zilizoonyeshwa katika hifadhi ya maarifa
 
 - **Mbinu za Bayesian:** [[stanbkt-bayesian-knowledge-tracing]] husanifisha utekelezaji wa BKT, wakati [[mbp-kt-meta-behavioral-knowledge-tracing]] unajumuisha ishara za tabia ya metaji
 
@@ -61,7 +65,7 @@ Ufuatiliaji wa maarifa hubadilisha majibu ghafi ya mazoezi kuwa makadirio ya kil
 
 - **Ukubwa wa kipengele cha maarifa ni uamuzi wa uundaji wenyewe.** [[elhefny-knowledge-component-granularity-language-tutoring-2026|El Hefny na Meurers (2026)]] walilinganisha mifano 19 ya vipengele vya maarifa katika viwango 11 vya uongozi wa ufundishaji wa lugha kwenye majibu 153,819 ya jaribio la kwanza kutoka wanafunzi 1,059 wa darasa la saba. Mshindi hutegemea lengo la utabiri: kitambulisho cha kipengele kinachoweza kutekelezwa kilichogawanywa kipembamba kiliongoza utabiri uliozuiwa na mwanafunzi (RMSE 0.4083), wakati Kitambulisho cha Sifa kilichotegemea maana pamoja na Aina ya Zoezi kiliongoza utabiri uliozuiwa na kipengele (RMSE 0.4243). Vitambulisho vilivyogawanywa kipembamba pia vilionyesha viwango vya kujifunza vya wastani karibu sifuri (Kitambulisho cha Kipengele Kinachoweza Kutekelezwa 0.000).
 
-### Uhusiano na dhana zingine
+## Uhusiano na dhana zingine
 
 Ufuatiliaji wa maarifa unahusiana karibu na [[student-modeling]] — wakati ufuatiliaji wa maarifa mahususi huunda mfano wa maarifa ya kiakili kwa muda, kuunda mfano wa mwanafunzi ni mazoezi pana zaidi ya kuwakilisha nyanja zote za mwanafunzi (hali ya [[affective-computing|kihisia]], [[student-engagement|ushirikiano]], mapendeleo). Ufuatiliaji wa maarifa unalisha mifumo ya [[adaptive-learning]] na [[personalized-learning]] inayohitaji kujua nini kifundishwe ijayo, na majukwaa ya [[intelligent-tutoring]] yanayotumia makadirio ya ustadi kuchagua matatizo yanayofaa. Unaungana na [[learning-analytics]] kwa ajili ya ubuni wa dashibodi na uingiliaji, na na [[cognitive-diagnosis]] kwa [[assessment]] ya ujuzi wa undani mdogo. Vijenzi vya ufuatiliaji wa maarifa pia vinaelekeza [[simulating-students|wanafunzi walioigwa]] — hali ya kiakili ya mwanafunzi aliyeigwa mara nyingi hufomaliwa kwa mienendo ile ile ya ustadi/kupotea ambayo ufuatiliaji wa maarifa huunda mfano, hivyo [[simulation]] ni njia ya *kuzalisha* hali za maarifa ambazo mbinu za ufuatiliaji kwa kawaida *huzitambua* kutoka data halisi ya majibu.
 
@@ -78,16 +82,6 @@ Ufuatiliaji wa maarifa unahusiana karibu na [[student-modeling]] — wakati ufua
 **Onyo la uwezo: mifano ya jumla ya lugha inafuatilia maarifa kidogo tu juu ya msingi wa kawaida.** [[worden-foundationalassist-knowledge-tracing-dataset-2026|Worden et al. (2026)]] walitoa FoundationalASSIST, ambayo inarejesha maandishi kamili ya swali, majibu wanafunzi walioyatoa kweli na chaguo zao za kuchanganya ambazo seti za data za awali za ufuatiliaji zilitupa, na wakapima [[llm|LLM]] nne za mstari wa mbele kama vifuatiliaji vya zero-shot. Bora, GPT-OSS-120B, ilifikia asilimia 56.2 dhidi ya asilimia 51.3 ambayo kanuni ya kutabiri-sahihi-daima tayari inapata (AUC-ROC 0.559), bila uboreshaji kutoka historia ndefu zaidi, na Llama-3.3-70B ilikuwa sahihi asilimia 85.4 ya wakati mwanafunzi alijibiwa sahihi lakini asilimia 12.6 tu alipokosea — ushahidi kwamba mfano wa kuuza kama ulivyo unafuatilia matumaini badala ya ufahamu, hivyo ujuzi wa kifuatiliaji unapaswa kusomwa dhidi ya msingi wa kawaida ambao kazi yake inaruhusu.
 
 - **LLM ya kupita-moja inaweza kufuatilia maarifa kabla ya wanafunzi yeyote kurekodiwa.** Ikiulizwa kama swali moja la kuandikwa bila data ya jukwaa lengwa, Jev ilifikia AUC ya wastani ya .706, juu ya bora ya mifano 28 ya kina ya ufuatiliaji yaliyofunzwa kwa wanafunzi 8 (.689) na ikaendelea mbele hadi ufuatiliaji uliosimamiwa unapofika sawa kwa wanafunzi 64-128 ([[system-one-llm-knowledge-tracing-2026|Lee & Park, 2026]]).
-
-## Dhana Potofu za Kawaida
-
-**"Lebo ya umahiri inamaanisha mwanafunzi anaijua."** Umahiri si usahihi: mwanafunzi anaweza kuonekana mwenye umahiri na kutumia ujuzi vibaya kwa utaratibu wakati sharti lililofichwa linapokiukwa, na thamani ya lebo inategemea kanuni ya kuhesabu iliyo nyuma yake. Kuhesabu ukamilishaji uliotangazwa kulionyesha **93.9% ya jozi 113,428 za mwanafunzi na ujuzi** kama zenye umahiri dhidi ya **72.8%** chini ya kanuni kali, na jozi ambazo kanuni nyeupe iliitangulia zilifika tu **70.9% ya usahihi bila msaada**. Kanuni mbili zinazoweza kutetewa zilizalisha tofauti ya pointi 21 katika nani alitangazwa kuwa tayari.
-
-**"Mifano ya mfuatano ndiyo inayofanya ufuatiliaji kuwa sahihi."** Sehemu kubwa ya faida inayoonekana ni nafuu kuliko hivyo. Kwenye majibu 1,927,265 ya hisabati kutoka wanafunzi 8,996 wa Finland, utambulisho wa kipengele peke yake ulifika **AUC .8362**, na kuongeza kipimo kimoja cha ubichi kuhusiana na ugumu wa kipengele kulipandisha hadi **.866**. Sehemu kubwa ya kile mifano ya kina ya mfuatano inanunua inapatikana kutoka msingi wa ugumu wa kipengele pamoja na ubichi, hivyo ulinganisho wa usanifu unahitaji msingi huo ili uwe na maana.
-
-**"Mfano bora kwenye seti moja ya data ndiye mfano bora kwa kozi yako."** Usahihi hutegemea mazingira. OKT ilifika **89.81% AUC** kwenye data hai ya LMS ya programu ya [[engineering-education|uhandisi]] (wanafunzi 2,416, matokeo 966), ikishinda DKT, DKVMN, EKT na SimpleKT, huku ikitoa matokeo ya ushindani tu kwenye ASSISTments. Usanifu ule ule unaoshinda kwenye familia moja ya data hauna ubora wa kipekee kwenye nyingine, hivyo AUC ya kichwa kutoka mahali pengine ni ushahidi hafifu kuhusu wanafunzi wako.
-
-**"Maarifa hudumu isipokuwa kuna ushahidi wa kusahau."** Kusahau ndiyo hali ya kawaida inayostahili kuundwa mfano. [[schuetze-knowledge-tracing-forgetting-2026|Schuetze, Yan na Carvalho (2025)]] waliosoa BKT, BKT yenye Kusahau na Mfano wa Vipengele vya Nyongeza kwenye mfuatano wa vipindi vingi na kugundua kuwa ubora wa mfano hubadilika uhifadhi unapowakilishwa, na kwamba jinsi mifano hii inavyothibitishwa *hutofautiana* na jinsi inavyotumika.
 
 ## Athari kwa Mazoezi
 
@@ -107,3 +101,13 @@ Ufuatiliaji wa maarifa unahusiana karibu na [[student-modeling]] — wakati ufua
 
 - Ripoti matokeo kwenye familia zaidi ya moja ya data kabla ya kudai ubora wa usanifu, kwa kuwa tofauti ya OKT inageuka kati ya data ya LMS ya uhandisi na ASSISTments.
 - Ripoti kanuni ya kuhesabu umahiri kama kigezo cha matokeo, si kama tanbihi ya mbinu.
+
+## Dhana Potofu za Kawaida
+
+**"Lebo ya umahiri inamaanisha mwanafunzi anaijua."** Umahiri si usahihi: mwanafunzi anaweza kuonekana mwenye umahiri na kutumia ujuzi vibaya kwa utaratibu wakati sharti lililofichwa linapokiukwa, na thamani ya lebo inategemea kanuni ya kuhesabu iliyo nyuma yake. Kuhesabu ukamilishaji uliotangazwa kulionyesha **93.9% ya jozi 113,428 za mwanafunzi na ujuzi** kama zenye umahiri dhidi ya **72.8%** chini ya kanuni kali, na jozi ambazo kanuni nyeupe iliitangulia zilifika tu **70.9% ya usahihi bila msaada**. Kanuni mbili zinazoweza kutetewa zilizalisha tofauti ya pointi 21 katika nani alitangazwa kuwa tayari.
+
+**"Mifano ya mfuatano ndiyo inayofanya ufuatiliaji kuwa sahihi."** Sehemu kubwa ya faida inayoonekana ni nafuu kuliko hivyo. Kwenye majibu 1,927,265 ya hisabati kutoka wanafunzi 8,996 wa Finland, utambulisho wa kipengele peke yake ulifika **AUC .8362**, na kuongeza kipimo kimoja cha ubichi kuhusiana na ugumu wa kipengele kulipandisha hadi **.866**. Sehemu kubwa ya kile mifano ya kina ya mfuatano inanunua inapatikana kutoka msingi wa ugumu wa kipengele pamoja na ubichi, hivyo ulinganisho wa usanifu unahitaji msingi huo ili uwe na maana.
+
+**"Mfano bora kwenye seti moja ya data ndiye mfano bora kwa kozi yako."** Usahihi hutegemea mazingira. OKT ilifika **89.81% AUC** kwenye data hai ya LMS ya programu ya [[engineering-education|uhandisi]] (wanafunzi 2,416, matokeo 966), ikishinda DKT, DKVMN, EKT na SimpleKT, huku ikitoa matokeo ya ushindani tu kwenye ASSISTments. Usanifu ule ule unaoshinda kwenye familia moja ya data hauna ubora wa kipekee kwenye nyingine, hivyo AUC ya kichwa kutoka mahali pengine ni ushahidi hafifu kuhusu wanafunzi wako.
+
+**"Maarifa hudumu isipokuwa kuna ushahidi wa kusahau."** Kusahau ndiyo hali ya kawaida inayostahili kuundwa mfano. [[schuetze-knowledge-tracing-forgetting-2026|Schuetze, Yan na Carvalho (2025)]] waliosoa BKT, BKT yenye Kusahau na Mfano wa Vipengele vya Nyongeza kwenye mfuatano wa vipindi vingi na kugundua kuwa ubora wa mfano hubadilika uhifadhi unapowakilishwa, na kwamba jinsi mifano hii inavyothibitishwa *hutofautiana* na jinsi inavyotumika.

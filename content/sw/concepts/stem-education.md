@@ -9,7 +9,7 @@ discipline: [cs education, math education, physics education]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/stem-education
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-16T22:45:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -17,8 +17,13 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
 connected_concepts: [learner-identity, business-education, cs-education, math-education, physics-education, computational-thinking, k-12, higher-ed, intelligent-tutoring, automated-assessment, formative-assessment, personalized-learning, llm, discipline-specific-aied, teacher-education, chemistry-education, biology-education]
 connected_articles: [ai-pedagogical-accompaniment-amico, lnenicka-secondary-students-genai-stem-2026, dai-chatbots-problem-posing-primary-2026, jiang-chatgpt-inquiry-steam-review-2026, niri-steam-ai-literacy-review-2026, bin-bakheet-adaptive-ai-stem-deep-learning-2026, chen-preservice-teachers-chatgpt-lpa-2026, zhang-ct-ai-training-test-2026, liu-tool-tutor-crutch-programming-2026, becker-chatgpt-typology-physics-2026, ai-powered-personalized-learning-elementary-fractions-2026, concept-catalyst-engineering-scaffolds, generative-ai-reduced-study-time-math, avraamidou-ai-colonization-science-education, ai-science-chemistry-education-systematic-review-2025, ai-information-extraction-undergraduate-thesis-2026, simulation-assisted-drone-learning-stem-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, ai-supported-instruction-stem-meta-analysis-2026, caee-digital-twins-stem-education-systematic-review-2026, structured-genai-training-physics-problem-solving-rct-2026, intelligent-tutoring-mathematics-education-review-2026]
+connected_resources: [teacher-dev]
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -36,6 +41,8 @@ connected_articles: [ai-pedagogical-accompaniment-amico, lnenicka-secondary-stud
 ## Utangulizi
 
 ### STEM kama nyanja kuu ya AIED
+
+Sehemu ya taaluma huainisha kurasa za masomo katika makundi manne — [[humanities-education|elimu ya binadamu na sanaa]], [[social-sciences-education|sayansi ya jamii]], STEM, na [[professions-education|fani za kitaalamu]] — na STEM ndilo kundi kubwa zaidi kati yao kwa tofauti kubwa, jambo ambalo lenyewe ni ugunduzi kuhusu mahali ushahidi wa AI katika elimu unapokwenda kukusanyika.
 
 - **Hisabati:** [[math-education|Elimu ya hisabati]] utafiti unajumuisha [[generative-ai-reduced-study-time-math|athari ya GenAI kwenye kujifunza hisabati]], [[ai-powered-personalized-learning-elementary-fractions-2026|kufundisha sehemu za msingi]], na [[student-math-competence-clustering|makundi ya uwezo]].
 - **Ushahidi wa mafunzo mahiri ya hisabati ni wenye mipaka na wa masharti.** Mapitio ya kusimulia yaliyopangwa ya machapisho 20 (2020–Aprili 2026) yaligundua faida iliyopimwa iliyo wazi zaidi kwa [[feedback|maoni]] ya utambuzi wa wakati halisi yaliyowekwa juu ya mfumo ule ule unaobadilika, lakini yakahitimisha kwamba mafunzo mahiri yanasaidia kujifunza hisabati pale tu [[student-modeling|uundaji wa mwanafunzi]] halali, ngazi za msaada zilizosawazishwa na upatanishi wa mwalimu vinapoungana, na kwamba upanuzi ni wa kiufundi, si wa kielimu ([[intelligent-tutoring-mathematics-education-review-2026|Ogunsakin et al. (2026)]]).

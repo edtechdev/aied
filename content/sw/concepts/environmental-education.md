@@ -10,13 +10,17 @@ institutions: [educational-policy-ai, governance]
 discipline: [environmental education]
 confidence: medium
 translation_of: concepts/environmental-education
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [sustainability, global-south, critical-pedagogy, inquiry-based-learning, science-education, engineering-education, teacher-education, curriculum-design, ethics, governance]
 connected_articles: [daniel-ai-sustainability-scoping-review-2026, ai-assisted-inquiry-ssi-climate, aied-carbon-footprint-reporting, llm-environmental-impact-student-usage-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, liu-ai-sustainable-engineering-education-2026, riandi-teacher-ai-green-energy-education-2026, talebzadeh-ai-green-education-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning]
@@ -46,7 +50,7 @@ Nyuzi ya tatu, dhaifu zaidi, inachukulia "kujifunza endelevu" kama sifa ya [[ped
 
 ## Kufundisha mada za mazingira na hali ya hewa kwa AI
 
-Ushahidi thabiti zaidi ni majaribio ya pande tatu kwa kiasi yanayotumia mabadiliko ya hali ya hewa kama suala la kisayansi-kijamii. Wanafunzi wanaofanya kazi na mshirika wa AI ndani ya kazi ya [[inquiry-based-learning|uchunguzi]] iliyopangwa walipata wanafunzi wanaofanya uchunguzi peke yake (d = 0.69) na mafunzo ya jadi (d = 1.88) kwenye rubric ya kufanya maamuzi, zikiwa na faida kubwa zaidi kwenye hatua ambazo wanafunzi waliingia dhaifu zaidi — ufuatiliaji na usimamizi unaobadilika, na kuzalisha mbadala. Hali ya AI ilikuwa *nyongeza ya* uchunguzi badala ya kubadilishwa, na ukusanyaji wa data na uchanganuzi haukutenganisha vikundi kabisa, zikipendekeza kwamba AI iliunga mkono mawazo kuhusu biashara badala ya ukusanyaji wa ushahidi.([[ai-assisted-inquiry-ssi-climate]])
+Ushahidi thabiti zaidi ni majaribio ya pande tatu kwa kiasi yanayotumia mabadiliko ya hali ya hewa kama suala la kisayansi-kijamii. Wanafunzi wanaofanya kazi na mshirika wa AI ndani ya kazi ya [[inquiry-based-learning|uchunguzi]] iliyopangwa walipata wanafunzi wanaofanya uchunguzi peke yake (d = 0.69) na mafunzo ya jadi (d = 1.88) kwenye [[rubrics|rubric]] ya kufanya maamuzi, zikiwa na faida kubwa zaidi kwenye hatua ambazo wanafunzi waliingia dhaifu zaidi — ufuatiliaji na usimamizi unaobadilika, na kuzalisha mbadala. Hali ya AI ilikuwa *nyongeza ya* uchunguzi badala ya kubadilishwa, na ukusanyaji wa data na uchanganuzi haukutenganisha vikundi kabisa, zikipendekeza kwamba AI iliunga mkono mawazo kuhusu biashara badala ya ukusanyaji wa ushahidi.([[ai-assisted-inquiry-ssi-climate]])
 
 Katika kiwango cha [[curriculum-design|mtaala]], mfumo wa AI-SEE unaunganisha AI katika [[engineering-education|mtaala wa uhandisi]] juu ya nguzo nne (inayoendeshwa na akili, inayowezeshwa kijani, inayoongoza uwajibikaji, iliyounganishwa na mazoezi) badala ya moduli ya uendelevu iliyoambatanishwa; jaribio la wanafunzi 144 liliripoti faida katika ufahamu wa uendelevu na [[student-engagement|kushiriki]] kwa tabia katika viwango vya kibinafsi, kitaaluma, kitaaluma, na kijamii. Waandishi wanatahadharisha kwamba hii ni ushahidi wa taasisi moja, wa kujitegulia, wa wakati mmoja wa mahojiano kutoka mpango mmoja wa usafiri wa China.([[liu-ai-sustainable-engineering-education-2026]])
 
