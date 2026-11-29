@@ -59,6 +59,8 @@ connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernande
 - **有依据的动力学，而非提示出来的人设。** [[adaptive-virtual-patient-psychotherapy-training|Chen et al.（2026）]] 用近 2,000 小时真实心理治疗转录，把一个虚拟病人的披露动力学参数化，然后在每一轮更新该水平；在 20 位临床医生的 1,033 轮中，其披露随治疗师的[[empathy|共情]]与探索而上升，而同一个 LLM 上仅靠提示的基线则保持平坦。
 - **角色扮演让学习者进入那个角色。** 在模拟智能体提供对应方之处，角色扮演则把那个角色交给学习者。[[remind-robot-mediated-roleplay-antibullying-2026|Sanoubari 及同事（2026）]] 让 18 名 9—10 岁的孩子观看由社交机器人上演的霸凌场景，推理每个角色的立场，然后通过操纵一个机器人化身来排练防卫，并报告在防卫的 [[self-efficacy|自我效能]]感上有增益，以及对"与霸凌者对抗是否真能阻止霸凌"的信念得到了更好的校准。他们"由机器人中介的应用戏剧"这一框定，把人类引导者保留在论坛剧场的角色中，并把自动化局限于叙事控制——这提醒我们，角色扮演中要求高的部分是反思，而非机械。[[lock-integrating-ai-online-learning-higher-ed-2025|Lock、Arteaga 与 Johnson（2025）]] 把角色扮演与模拟并列，作为 AI 支持的[[online-teaching-and-learning|在线学习]]所倚赖的策略之一。
 
+成本与交付形式是与保真度可以分开回答的两个问题。一个双队列试点用同一个 LLM 病人案例对 19 名一年级医学生运行，每名学生每次会话约 US\$2，此外另需一名教师与一名职员各一小时来组织小组会话（[[tischkau-ai-simulated-patient-formats-2026|Tischkau 等（2026）]]）。由教师主持的小组交付与单人笔记本上的会面，在措辞相同的九个条目上没有可检测的差异（r = 0.02 至 0.11），综合中位数也相同，因此主持所增添的东西在学习者评分中看不出来。
+
 - **模拟的学习者：** 学生行为模型让 [[research-methods-aied|研究者]]与设计师能在正式部署前测试[[intelligent-tutoring|辅导系统]]与 [[curriculum-design|课程]]，为 [[student-modeling|学习者建模与自适应教学]] 与 [[knowledge-tracing|知识追踪]] 提供依据。
 - **信任与保真度：** 一个模拟的价值取决于它建模真实情境的保真度——也取决于学习者对其局限的意识，与 [[trust-calibration|信任校准]] 相连。
 - 学生模拟器在真正要紧之处未能通过保真度检验：即便是最好的微调模型也漏掉了真实学生会犯的错误，而[[prompt-engineering|提示]]方法表现最差，因此模拟器必须在被信任之前先被测量（[[simulated-students-tutoring-dialogues-2026|Scarlatos 等（2026）]]）。
