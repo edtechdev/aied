@@ -1,7 +1,7 @@
 ---
 title: "Moodle-Fragentyp KI-Text"
 created: "2026-11-12T11:18:00-05:00"
-updated: "2026-11-16T19:14:57-05:00"
+updated: "2026-11-29T15:38:39-05:00"
 type: resource
 summary: "Ein Open-Source-Fragentyp für Moodle (GPL v3), der Freitextantworten mit einem großen Sprachmodell anhand eines Prompts pro Frage und eines optionalen Bewertungsschemas bewertet, OpenAI, Azure oder ein selbst gehostetes Ollama-Modell nutzt und das KI-Feedback einer menschlichen Bewertungsperson anzeigt."
 url: https://github.com/marcusgreen/moodle-qtype_aitext
@@ -34,7 +34,7 @@ connected_concepts: [automated-essay-scoring, ai-feedback-quality, formative-ass
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
-Die meisten KI-Quiz-Integrationen schicken jede Antwort an einen festen Bewertungsaufruf. Dieser Moodle-Fragentyp macht das Gegenteil: Die Lehrkraft schreibt das Bewertungsschema. Jede Frage trägt einen **Prompt**, der dem Modell sagt, wie die Antwort zu bewerten ist, und ein optionales **Bewertungsschema**, das beschreibt, wie Punkte vergeben werden, sodass ein Item „Schreibe einen Satz im Präteritum" zehn Punkte für fehlerfrei, null für gebrochene Grammatik und einen Punkt Abzug pro Rechtschreibfehler festlegen kann. Das Modell gibt eine Note und [[feedback|Feedback]] zurück, und eine Lehrkraft kann dieses Feedback beim manuellen Bewerten neben der Antwort sehen.
+Die meisten KI-Quiz-Integrationen schicken jede Antwort an einen festen Bewertungsaufruf. Dieser Moodle-Fragentyp macht das Gegenteil: Die Lehrkraft schreibt das [[rubrics|Bewertungsschema]]. Jede Frage trägt einen **Prompt**, der dem Modell sagt, wie die Antwort zu bewerten ist, und ein optionales **Bewertungsschema**, das beschreibt, wie Punkte vergeben werden, sodass ein Item „Schreibe einen Satz im Präteritum" zehn Punkte für fehlerfrei, null für gebrochene Grammatik und einen Punkt Abzug pro Rechtschreibfehler festlegen kann. Das Modell gibt eine Note und [[feedback|Feedback]] zurück, und eine Lehrkraft kann dieses Feedback beim manuellen Bewerten neben der Antwort sehen.
 
 ## Was man damit tun kann
 

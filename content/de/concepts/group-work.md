@@ -1,7 +1,7 @@
 ---
 title: Gruppenarbeit
 created: "2026-09-10T05:34:38-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-11-29T15:39:17-05:00"
 type: concept
 foundations: [academic-integrity, agency]
 pedagogy: [collaborative-learning]
@@ -110,8 +110,8 @@ Ein zweiter Forschungsstrang betrachtet KI als Beteiligten statt als Werkzeug, u
 - **Prozess bewerten, nicht nur Produkt.** [[peer-assessment|Peer-Bewertung]], Zwischenergebnisse und reflexive Beiträge schaffen die Interaktionen, durch die Normen und geteiltes Verstehen tatsächlich konstruiert werden.
 - **Das Netzwerk bewerten, nicht die isolierte Leistung.** Eine konzeptionelle Neubewertung von Gerechtigkeit im GenAI-Zeitalter argumentiert, Gruppenarbeit solle als dokumentierte Synthese über Perspektiven hinweg — als „integriertes Wissensnetz“ — bewertet werden statt als isolierte Leistung unter künstlichen Beschränkungen ([[dollinger-equitable-assessment-ai-2026|Dollinger & Nieminen, 2026]]).
 - **Nicht auf ein Kohärenzkriterium allein verlassen.** Eine [[rubrics|Rubrik]]zeile, die Integration verlangt, erzeugt keine Kollaboration, wenn die Aufgabenstruktur weiterhin Teilen-und-Erobern erlaubt; der Arbeitsablauf muss gemeinsame Arbeit erfordern.
-- **Zugriff bewusst gestalten.** Ob die Gruppe ein KI-Interface teilt oder jedes Mitglied privat promptet, verändert die Transparenz der Zusammenarbeit und die Kosten, ein geteiltes kognitives Modell aufrechtzuerhalten.
 - **Zugehörigkeit als Gruppenergebnis behandeln.** [[nixon-social-cost-ai-teammate-2026|KI-Teammitglieder, die den meisten Redeanteil beanspruchen]], lassen das Produkt intakt, während Studierende weniger aufeinander aufbauen und geringere [[belonging|Zugehörigkeit]] berichten, sodass eine Gruppe, die produktiv aussieht, verlieren kann, wofür die Gruppenarbeit da war.
+  **Zugriff bewusst gestalten.** Ob die Gruppe ein KI-Interface teilt oder jedes Mitglied privat promptet, verändert die Transparenz der Zusammenarbeit und die Kosten, ein geteiltes kognitives Modell aufrechtzuerhalten.
 - **Sichtbar entscheiden, welche Rolle die KI hat.** Ein neutraler Mediator wird vertraut; ein Berater oder Herausforderer wird es nicht, es sei denn, diese Rolle ist explizit und beabsichtigt. Eine konträre Persona kann Gruppendenken entgegenwirken, aber nur als gestaltetes Merkmal mit anerkannten psychologischen Sicherheitskosten.
 - **Effizienz gegen Selbstregulation abwägen.** Kollaborative KI, die Aufgabeneffizienz maximiert, kann das regulatorische Engagement der Lernenden unterlaufen; Design sollte Raum für konzertierte Interpretation bewusst schützen.
 - **Einen argumentativen Partner gegenüber einem Antwortgeber bevorzugen.** KI so strukturieren, dass sie Uneinigkeit aufdeckt statt sie zu glätten, sodass Gruppenarbeit den kognitiven Konflikt bewahrt, der Verstehen aufbaut.

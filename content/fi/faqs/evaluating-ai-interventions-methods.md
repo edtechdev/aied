@@ -7,7 +7,7 @@ audience: [instructors, researchers, faculty developers]
 assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, research-methods-aied]
-updated: "2026-11-15T16:23:35-05:00"
+updated: "2026-11-29T15:38:30-05:00"
 type: faq
 translation_of: faqs/evaluating-ai-interventions-methods
 source_updated: "2026-11-13T00:25:09-05:00"
@@ -54,7 +54,7 @@ Epäonnistumisen kaavan voi helposti toisintaa. [[generative-ai|Yleistarkoitukse
 
 [[ai-ed-evaluation|Tekoälykoulutuksen arvioinnin]] synteesi suosittelee oppimisen lisäystä ilman tekoälyä, viivästynyttä muistamista, siirtoa uuteen tehtävään, päättelyn laatua, [[misconceptions|väärinkäsityksiä]], palautteen omaksumista ja alaryhmien suoriutumista. Sitoutuminen, tyytyväisyys, tekoälyn käyttölokit, [[self-efficacy|minäpystyvyys]] ja [[technology-acceptance-model|koettu hyödyllisyys]] ovat kohtuullisia toissijaisia mittareita ja huonoja korvikkeita oppimiselle. Työkuorma ja säästetty aika ovat toteutuksen lopputuloksia, eli eri kysymys.
 
-Luokkahuonemittakaavan vähimmäisvaatimus on lähtömittaus, interventio, välitön jälkimittaus ja myöhempi mittaus ilman tukea. Lisää vertailuasetelma, jos voit: nykyinen käytäntö, ei tekoälyä, rajoittamaton tekoäly tuettua tekoälyä vastaan tai kaksi vaihtoehtoista suunnittelua. Pisteytä tuettu ja tuettamaton suoriutuminen eri välineillä, koska yksi arviointimatriisi sekoittaa ne.
+Luokkahuonemittakaavan vähimmäisvaatimus on lähtömittaus, interventio, välitön jälkimittaus ja myöhempi mittaus ilman tukea. Lisää vertailuasetelma, jos voit: nykyinen käytäntö, ei tekoälyä, rajoittamaton tekoäly tuettua tekoälyä vastaan tai kaksi vaihtoehtoista suunnittelua. Pisteytä tuettu ja tuettamaton suoriutuminen eri välineillä, koska yksi [[rubrics|arviointimatriisi]] sekoittaa ne.
 
 ## Lue jokainen luku hypoteesina
 

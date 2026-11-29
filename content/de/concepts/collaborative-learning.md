@@ -1,7 +1,7 @@
 ---
 title: Kollaboratives Lernen
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T12:54:10-05:00"
+updated: "2026-11-29T15:39:17-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [collaborative-learning, scaffolding]
@@ -106,8 +106,6 @@ Kollaboratives Lernen besetzt die Spitze des [[icap-framework|ICAP-Frameworks]] 
 - **GenAI kann den Moderationsplatz statt des Tutorplatzes einnehmen.** Chen et al. (2026) führten ein 16-wöchiges Quasi-Experiment mit 64 Studierenden im Grundstudium durch, in dem beide Bedingungen einen KI-Agenten und eine strukturierte Plattform hatten und sich nur das Regulierungsgerüst unterschied: ein adaptiver SSRL-Agent gegenüber statischen digitalen Arbeitsblättern ([[chen-genai-team-moderator-cscl-shared-regulation-2026|Chen et al., 2026]]). Die adaptive Gruppe zeigte höhere Partizipationsgleichheit, aber keine höhere Intensität — die Signatur von Umverteilung statt von mehr Gespräch.
 - **Die Initiierung von Regulation überholt die strategische Anpassung.** [[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts et al. (2026)]] setzten einen simulierten metakognitiven Agenten ein, um 14 Gruppen angehender Lehrkräfte während einer 60-minütigen Untersuchung zum Thema Energie anzuleiten; über 58 Prompts hinweg initiierten die Gruppen nach 55 % eine Regulation, adaptierten aber nur in 16 % strategisch, und Prompts zum Fehlen einer geteilten Perspektive wurden am wenigsten angenommen und lösten offene Abwehr aus.
 - **Interaktiv ist nicht automatisch tiefer.** In einem achtwöchigen Quasi-Experiment mit 87 Studierenden im Grundstudium erzielten Paare, die mit einem generativen Multi-Agenten-System arbeiteten, die besten Designprojekte (M = 89,64 gegenüber 86,45 bei Einzelarbeit am selben System). Die Zugewinne im Bewusstsein für kritisches Denken liefen gegenläufig: am größten in Einzelarbeit (M = 0,41), nahezu unverändert in der Peer-Kollaboration (M = 0,06) und leicht negativ in der Bedingung mit KI-Partner (M = −0,04) ([[bjet-many-hands-make-light-work-2026|Chu, Dai und Zhai (2026)]]). Die Konfiguration veränderte, welche Art von Denken aktiviert wurde, nicht wie viel davon.
-
-- **Interaktiv ist nicht automatisch tiefer.** In einem achtwöchigen Quasi-Experiment mit 87 Studierenden im Grundstudium erzielten Paare, die mit einem GenAI-Multiagentensystem arbeiteten, die besten Designprojekte (M = 89.64 gegenüber 86.45 für Einzelarbeit am selben System). Die Zuwächse im kritischen Denkbewusstsein liefen in die andere Richtung: am größten in Einzelarbeit (M = 0.41), nahezu flach bei Peer-Kollaboration (M = 0.06) und leicht negativ in der paarweisen KI-Bedingung (M = -0.04) ([[bjet-many-hands-make-light-work-2026|Chu, Dai und Zhai (2026)]]). Die Konfiguration veränderte, welche Art des Denkens aktiviert wurde, nicht wie viel davon.
 
 ## Praktische Anleitung
 

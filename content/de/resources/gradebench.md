@@ -1,7 +1,7 @@
 ---
 title: "GradeBench"
 created: "2026-11-18T18:45:00-05:00"
-updated: "2026-11-18T18:45:00-05:00"
+updated: "2026-11-29T15:38:39-05:00"
 type: resource
 summary: "Ein öffentliches Leaderboard für Frontier-Modelle, die echte handschriftliche MINT-Antworten auf Hochschulniveau anhand der von der Lehrkraft ausgewählten Kriterien des Bewertungsrasters bewerten."
 url: https://gradebench.com/
@@ -27,7 +27,7 @@ connected_concepts: [automated-assessment, assessment-validity, benchmark]
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
-GradeBench stellt eine enge, nützliche Frage zur [[automated-assessment|automatisierten Bewertung]]: Wählt ein Frontier-Modell dieselben Bewertungskriterien aus, wenn es die handschriftliche Antwort eines Studierenden, das Bewertungsraster der Lehrperson, eine Musterlösung und die von der Lehrperson tatsächlich ausgewählten Kriterien erhält? Die Gold-Labels sind echte Rasterauswahlen von Lehrpersonen und TAs aus Klausuren und Quizzen, nicht nachträglich bewertete Modellausgaben.
+GradeBench stellt eine enge, nützliche Frage zur [[automated-assessment|automatisierten Bewertung]]: Wählt ein Frontier-Modell dieselben Bewertungskriterien aus, wenn es die handschriftliche Antwort eines Studierenden, das [[rubrics|Bewertungsraster]] der Lehrperson, eine Musterlösung und die von der Lehrperson tatsächlich ausgewählten Kriterien erhält? Die Gold-Labels sind echte Rasterauswahlen von Lehrpersonen und TAs aus Klausuren und Quizzen, nicht nachträglich bewertete Modellausgaben.
 
 ## Was Sie damit tun können
 

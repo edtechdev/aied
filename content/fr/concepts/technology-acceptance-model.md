@@ -1,7 +1,7 @@
 ---
 title: "Les modèles d'adoption des technologies"
 created: "2026-08-18T14:55:00-04:00"
-updated: "2026-11-29T13:06:16-05:00"
+updated: "2026-11-29T15:39:13-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, technology-acceptance-model]
@@ -54,6 +54,7 @@ Les **modèles d'adoption des technologies (Technology adoption models)** sont l
 
 ## La famille de modèles
 
+### Modèle d'acceptation des technologies (TAM)
 Proposé par Davis (1989), le TAM explique l'adoption par deux croyances centrales — l'**utilité perçue (Perceived Usefulness, PU)** et la **facilité d'usage perçue (Perceived Ease of Use, PEOU)** — qui façonnent l'**attitude (ATT)** des utilisateurs, puis l'**intention comportementale (BI)**, puis l'usage réel. Fondé sur la [[learning-environments-as-systems|théorie des systèmes d'information]] (adaptée de la Theory of Reasoned Action), le TAM est devenu le cadre dominant pour l'adoption de l'[[generative-ai|IA générative]] en éducation. Dans la recherche éducative sur l'IA générative, il est fréquemment étendu par la [[ai-literacy|littératie en IA]], la [[trust|confiance]], l'influence sociale, la [[self-determination-theory|théorie de l'autodétermination]] et l'**usage critique** pour saisir la complexité de l'adoption au-delà de la simple appropriation.
 
 ### UTAUT / UTAUT2 / UTAUT3

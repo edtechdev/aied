@@ -1,7 +1,7 @@
 ---
 title: Selbstbewertung
 created: "2026-09-21T11:21:57-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-11-29T15:39:17-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition, self-regulated-learning, scaffolding]
@@ -34,7 +34,7 @@ connected_articles: [self-directed-growth-generative-ai-learning-analytics, age-
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
-> **Selbstbewertung** – die eigene Arbeit, Kompetenz oder den eigenen Fortschritt gegen Kriterien zu beurteilen, sowie die Praktiken und Instrumente, die auf diesem Akt aufbauen. Der Begriff trägt zwei Gesichter, die leicht in eines zusammengezogen werden. Als **Unterrichtstechnik** ist es Selbstbenotung, rubrikbasiertes Selbst-Review, Selbstprüfung und angeleitete Reflexion: Aktivitäten, die das [[metacognition|Monitoring]] und [[evaluative-judgment|Urteil]] entwickeln sollen, auf denen [[self-regulated-learning|Selbstreguliertes Lernen]] läuft. Als **Bildungsmaß** ist es ein [[self-report-measures|Selbstauskunftsinstrument]], in dem die Einschätzung eines Lernenden über die eigene Fähigkeit, das eigene Vertrauen oder das eigene Lernen für eine Beobachtung steht, die niemand gemacht hat. Sie steht neben [[peer-assessment|Peer-Bewertung]] als andere Hälfte der Studierenden-als-Beurteilende, und erbt dieselbe Abhängigkeit von [[scaffolding|Scaffolding]] und expliziten Kriterien. Beide Gesichter drehen sich um dieselbe Fähigkeit und scheitern in dieselbe Richtung: Die Einschätzung ist systematisch großzügig, und je mehr die eingereichte Arbeit eines Lernenden von einem [[generative-ai|generativen KI]]-Werkzeug erzeugt werden kann, desto weniger sagt diese Arbeit darüber aus, ob die Fähigkeit überhaupt vorhanden ist.
+> **Selbstbewertung** – die eigene Arbeit, Kompetenz oder den eigenen Fortschritt gegen Kriterien zu beurteilen, sowie die Praktiken und Instrumente, die auf diesem Akt aufbauen. Der Begriff trägt zwei Gesichter, die leicht in eines zusammengezogen werden. Als **Unterrichtstechnik** ist es Selbstbenotung, [[rubrics|rubrikbasiertes]] Selbst-Review, Selbstprüfung und angeleitete Reflexion: Aktivitäten, die das [[metacognition|Monitoring]] und [[evaluative-judgment|Urteil]] entwickeln sollen, auf denen [[self-regulated-learning|Selbstreguliertes Lernen]] läuft. Als **Bildungsmaß** ist es ein [[self-report-measures|Selbstauskunftsinstrument]], in dem die Einschätzung eines Lernenden über die eigene Fähigkeit, das eigene Vertrauen oder das eigene Lernen für eine Beobachtung steht, die niemand gemacht hat. Sie steht neben [[peer-assessment|Peer-Bewertung]] als andere Hälfte der Studierenden-als-Beurteilende, und erbt dieselbe Abhängigkeit von [[scaffolding|Scaffolding]] und expliziten Kriterien. Beide Gesichter drehen sich um dieselbe Fähigkeit und scheitern in dieselbe Richtung: Die Einschätzung ist systematisch großzügig, und je mehr die eingereichte Arbeit eines Lernenden von einem [[generative-ai|generativen KI]]-Werkzeug erzeugt werden kann, desto weniger sagt diese Arbeit darüber aus, ob die Fähigkeit überhaupt vorhanden ist.
 
 ## Fragen zum Nachdenken
 

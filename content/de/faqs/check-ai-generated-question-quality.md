@@ -1,7 +1,7 @@
 ---
 title: "Wie prüfe ich, ob KI-generierte Quiz- und Prüfungsfragen wirklich gut sind?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T15:40:02-05:00"
+updated: "2026-11-29T15:38:39-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, redesign-assessment-ai-era, checking-whether-educational-ai-works, does-ai-help-students-learn]
 weight: 78
@@ -24,7 +24,7 @@ ai_assist:
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
-Sie bitten um zwanzig Fragen aus Ihren Vorlesungsnotizen. Zurück kommen sie mit Lösungsschlüsseln, Erklärungen, Schwierigkeitslabels und Bloom-Taxonomie-Kategorien, in einem formatierten Dokument, das fertig aussieht. Ihr Name kommt bald darauf.
+Sie bitten um zwanzig Fragen aus Ihren Vorlesungsnotizen. Zurück kommen sie mit Lösungsschlüsseln, Erklärungen, Schwierigkeitslabels und [[bloom-taxonomy|Bloom-Taxonomie]]-Kategorien, in einem formatierten Dokument, das fertig aussieht. Ihr Name kommt bald darauf.
 
 Kurze Antwort für eine Kollegin: generierte Fragen sind Kandidaten, kein Assessment. Lösen Sie jede selbst, prüfen Sie, was ein Item von einer studierenden Person tatsächlich verlangt, und finden Sie heraus, wie Studierende darauf reagieren, bevor es zählt. In den beiden größten Studien ist das interessante Signal nicht, dass Generierung funktioniert, sondern wo sie scheitert. Iterative Generierung innerhalb eines kursspezifischen Workflows produzierte brauchbare Multiple-Choice-Prüfungen in 71 College-Klassen ([[assessing-quality-ai-generated-exams-field-2025|Isley et al., 2025]]). In einem Data-Science-Audit von 311 eingesetzten Fragen folgten die Schwierigkeitslabels des Modells den Bloom-Stufen, die es daneben erzeugt hatte, nahezu perfekt (Spearman ρ = 0.90), während sie dem, was Studierende tatsächlich erreichten, mit ρ = 0.06 folgten ([[student-llm-use-ai-question-difficulty-data-science-2026|An und Wang, 2026]]). Das Label war eine Beschreibung des Prompts, keine Messung des Items.
 
@@ -60,7 +60,7 @@ Prüfen Sie als Nächstes die Passung: Liefert die Beantwortung Evidenz für das
 
 Lesen Sie die Formulierung, wie eine studierende Person sie liest. Ist die nötige Information vorhanden, und wurde Mehrdeutigkeit entfernt, die nichts mit Ihrem Konstrukt zu tun hat?
 
-Betrachten Sie die Optionen und die Bewertungsregeln zusammen. Sind die Distraktoren plausibel und voneinander und vom Schlüssel unterscheidbar, und erkennt der Schlüssel legitime alternative Antworten an, die Ihre Rubrik anrechnen würde?
+Betrachten Sie die Optionen und die Bewertungsregeln zusammen. Sind die Distraktoren plausibel und voneinander und vom Schlüssel unterscheidbar, und erkennt der Schlüssel legitime alternative Antworten an, die Ihre [[rubrics|Rubrik]] anrechnen würde?
 
 Fragen Sie schließlich, wen das Item ausschließt. Leselast, kultureller Kontext, Visualisierungen und Formatierung können Anforderungen stellen, die nichts mit dem Lernziel zu tun haben. Für eine mehrsprachige oder behinderte studierende Person misst ein Item, das schnelles Lesen belohnt, etwas, das Sie nicht beabsichtigt haben, und [[differential-effects-across-learner-groups|die Leistung in Teilgruppen]] ist der Ort, an dem das sichtbar wird.
 

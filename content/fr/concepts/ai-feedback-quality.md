@@ -2,7 +2,7 @@
 title: "Qualité de la rétroaction par IA"
 connected_resources: [my-essay-feedback]
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T13:06:16-05:00"
+updated: "2026-11-29T15:41:21-05:00"
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale, checking-whether-educational-ai-works]
 type: concept
 foundations: [ai-literacy]
@@ -132,8 +132,6 @@ La qualité de la rétroaction par l'IA s'étend sur plusieurs dimensions :
 - **C'est la structure qui portait le gain, et non le modèle.** Quatre phases — élicitation, enquête, recadrage, consolidation — ont produit un avantage de 5.64 points en pensée critique sur les commentaires de l'enseignant dans un cours de science des données ([[structured-genai-feedback-critical-thinking-data-science-2026|Yin et al. (2026)]]).
 
 L'architecture peut compter davantage que l'identité de l'auteur. [[yap-liu-ai-hybrid-feedback-performance-2026|Yap et Liu (2026)]] ont fait rédiger par des enseignants une rétroaction fondée sur des règles, à partir de critères, d'appariements entre items et compétences et de bandes de performance, puis n'ont mobilisé un modèle que pour l'étendre par une rétroaction orientée vers la suite (feedforward). Globalement, les étudiants n'ont pas jugé cet hybride différemment d'une rétroaction entièrement générée par l'IA, mais les étudiants de niveau moyen ont préféré la version produite uniquement par l'IA et les étudiants forts ont mieux noté l'hybride.
-
-- **La structure portait le gain, non le modèle.** Quatre phases — élicitation, questionnement, recadrage, consolidation — ont produit un avantage de 5.64 points en pensée critique par rapport aux commentaires de l'enseignant dans un cours de science des données ([[structured-genai-feedback-critical-thinking-data-science-2026|Yin et al. (2026)]]).
 
 La responsabilité est une dimension distincte : une rétroaction qu'aucun enseignant ne peut expliquer ni défendre signale un appauvrissement éducatif, quelle que soit son exactitude (Zagami, 2026). Un processus de rétroaction défendable exige donc une personne nommée capable de porter le jugement, et pas seulement un modèle qui l'a produit ([[zagami-connection-requires-refusal-2026|Zagami, 2026]]).
 

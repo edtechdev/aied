@@ -1,7 +1,7 @@
 ---
 title: Lerntransfer
 created: "2026-05-07T18:02:28-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-11-29T15:39:17-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, metacognition, scaffolding, transfer-of-learning]
@@ -49,6 +49,8 @@ Lerntransfer ist ein fundamentales Anliegen in der Bildungs[[research-methods-ai
 Bereitschaft ist nicht Transfer: KI-assistierte Sprechpraxis war mit niedrigerer [[anxiety-and-stress|Sprechangst]] und höherer Bereitschaft assoziiert, mit Menschen zu sprechen, doch beobachtete keine Studie menschliches Sprechen, wodurch die Route von KI-Probe zu menschlicher kommunikativer Fähigkeit ein ungetesteter pädagogischer Vorschlag bleibt ([[ai-speaking-practice-communicative-readiness-2026|Wang & Li (2026)]]).
 
 ### Das Transferparadox
+
+Studierende, die KI nutzen, zeigen typischerweise **unmittelbare, messbare Gewinne** bei den Aufgaben, bei denen KI verfügbar ist. Doch wenn KI entfernt wird:
 
 - werden Effekte **gemischt oder negativ**
 - scheitern Gewinne oft daran, sich auf **nicht bewertete Settings zu übertragen**

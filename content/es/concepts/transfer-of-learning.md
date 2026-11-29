@@ -1,7 +1,7 @@
 ---
 title: "Transferencia del aprendizaje"
 created: "2026-09-28T20:20:21-04:00"
-updated: "2026-11-29T13:06:16-05:00"
+updated: "2026-11-29T15:38:38-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, metacognition, scaffolding, transfer-of-learning]
@@ -111,6 +111,8 @@ La cuestión de la escala temporal tiene ahora una formalización. [[cognitive-w
 La transferencia del aprendizaje conecta con la [[metacognition|metacognición]] (automonitorización de la comprensión), la teoría de la carga cognitiva (carga pertinente frente a extrínseca), las [[desirable-difficulties|dificultades deseables]] (esfuerzo productivo), el [[scaffolding|andamiaje]] (retirada progresiva del apoyo), la [[cognitive-offloading|dependencia excesiva]] (dependencia de la herramienta) y el [[sociocultural-learning|aprendizaje sociocultural]] (la IA de propósito general opera fuera de la ZDP al completar el trabajo por el estudiantado). Es el puente entre el desempeño asistido y el aprendizaje genuino: la distinción que representa [[stanford-evidence-base-ai-k12-2026|Walker (2026)]] y la pregunta central para la eficacia de la [[intelligent-tutoring|tutoría con IA]].
 
 ## Concepciones erróneas
+
+**«Las ganancias en tareas asistidas por IA demuestran un aprendizaje transferible.»** El patrón que encuentra la evidencia es el contrario: **los cinco estudios** de la síntesis reseñada aquí muestran **transferencia negativa o nula** cuando la intervención es IA de propósito general —estudiantado de matemáticas de secundaria con mejores calificaciones en la práctica que obtuvo **alrededor de un 17% peor** en exámenes finales sin material, y un estudio de escritura de ensayos en el que **el 83% no recordó** sus propias citas—. El desempeño asistido inmediato es la medida menos transferible de la que se dispone.
 
 **«Si un estudiante puede hacerlo con la IA, puede hacerlo.»** Esa es la definición del fracaso y no su ausencia. La transferencia exige que la capacidad sobreviva a la retirada del apoyo, y los estudios que prueban esa retirada encuentran que la capacidad estaba en la herramienta. Quien puede producir un artefacto mientras el razonamiento se realiza en otro lugar ha sido entrenado en una habilidad distinta: operar la herramienta.
 

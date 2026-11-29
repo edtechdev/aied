@@ -1,7 +1,7 @@
 ---
 title: "Recherche d'aide"
 created: "2026-08-06T10:20:04-04:00"
-updated: "2026-11-29T13:06:16-05:00"
+updated: "2026-11-29T15:41:21-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [help-seeking, metacognition, scaffolding, self-regulated-learning]
@@ -104,11 +104,6 @@ Plutôt que de retirer l'aide, la recherche recommande de repenser la manière d
 - **Un soutien [[meta-analysis-systematic-review|méta-analytique]] à une délivrance contrôlée par l'étudiant.** En regroupant 18 expériences américaines en [[k-12|K-12]], les exemples travaillés (g = 0.324) et les indices à la demande (g = 0.316) étaient significatifs, tandis que les indices juste-à-temps déclenchés automatiquement ne l'étaient pas — bien que les auteurs avertissent que les apprenants les moins autorégulés peuvent exploiter les fonctionnalités à la demande ([[leite-its-k12-meta-analysis-2025|Leite et coll., 2025]]).
 - **La longueur du message est le levier que la recherche sur la délivrance a réellement mesuré.** Dans un cours de programmation en direct, des indices de LLM plus longs prédisaient une moins bonne correction de la soumission suivante, plus de tentatives restantes et une resoumission plus lente, par écart-type de 204,9 caractères sur 14 809 paires étudiant-exercice ([[mihaylova-llm-feedback-live-programming-course-2026|Mihaylova et coll., 2026]]). La [[reading-education|lisibilité]] ne déplaçait presque aucun résultat, si bien que le volume importait plus que la difficulté.
 - **Des indices antérieurs sur la même partie du cours correspondaient à une moindre réussite à l'étape intégrative.** Les étudiants ayant reçu une rétroaction sur les étapes antérieures d'un projet résolvaient leur étape finale dans 95,6 % des cas, contre 98,1 % pour ceux qui n'en avaient pas reçu, soit un coefficient log-odds de −1.096 ([[mihaylova-llm-feedback-live-programming-course-2026|Mihaylova et coll., 2026]]). Les auteurs ne l'interprètent pas comme un préjudice, car les étudiants qui cherchent des indices sont plausiblement ceux qui auraient échoué à cette étape de toute façon, ce qui est une question de [[self-regulated-learning|suivi métacognitif]].
-
-- **Un soutien méta-analytique en faveur d'une délivrance contrôlée par l'étudiant.** En regroupant 18 expériences américaines en K-12, les exemples travaillés (g = 0.324) et les indices à la demande (g = 0.316) étaient significatifs, tandis que les indices automatiques déclenchés juste à temps ne l'étaient pas — les auteurs avertissent toutefois que les apprenants moins autorégulés peuvent exploiter les fonctionnalités à la demande ([[leite-its-k12-meta-analysis-2025|Leite et al., 2025]]).
-
-- **La longueur du message est le levier que la recherche sur la délivrance a réellement mesuré.** Dans un cours de programmation en direct, des indices de LLM plus longs prédisaient une moins bonne exactitude à la soumission suivante, davantage de tentatives restantes et une resoumission plus lente, par écart-type de 204.9 caractères sur 14 809 paires étudiant-exercice ([[mihaylova-llm-feedback-live-programming-course-2026|Mihaylova et al., 2026]]). La lisibilité ne déplaçait presque aucun résultat, si bien que le volume comptait plus que la difficulté.
-- **Des indices antérieurs sur la même partie du cours étaient associés à une moindre réussite à l'étape intégrative.** Les étudiants ayant reçu une rétroaction sur les étapes antérieures d'un projet résolvaient leur étape finale dans 95.6% des cas, contre 98.1% pour ceux qui n'en avaient pas reçu, avec un coefficient log-odds de −1.096 ([[mihaylova-llm-feedback-live-programming-course-2026|Mihaylova et al., 2026]]). Les auteurs ne lisent pas cela comme un préjudice, puisque les étudiants qui demandent des indices sont plausiblement ceux qui auraient de toute façon buté à cet endroit, ce qui est une question de [[self-regulated-learning|surveillance]].
 
 ### Le problème du recours dans les tuteurs à grands modèles de langue
 

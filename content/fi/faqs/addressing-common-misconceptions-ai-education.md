@@ -12,7 +12,7 @@ ethics: [equity-in-ai-education, pedagogical-safety, trust-calibration]
 weight: 95
 audience: [instructors, instructional designers, administrators, policymakers, learners, researchers, parents and families]
 institutions: [governance]
-updated: "2026-11-19T19:35:52-05:00"
+updated: "2026-11-29T15:38:30-05:00"
 type: faq
 translation_of: faqs/addressing-common-misconceptions-ai-education
 source_updated: "2026-11-18T16:55:00-05:00"
@@ -53,7 +53,7 @@ Viisi uskomusta ratkaisee, onko argumentin loppuosalla väliä. Jokainen ottaa t
 
 Kenttäkokeessa, jossa oli lähes 1 000 lukion [[math-education|matematiikan]] opiskelijaa, rajoittamaton generatiivisen tekoälyn käyttö paransi suoritusta tuetun harjoittelun aikana ja heikensi myöhempää tukematonta koesuoritusta. Versio, jossa oli suojakaiteet ja joka tarjosi vihjeitä täydellisten vastausten sijaan, poisti havaitun [[ai-misuse-learning-harm|oppimishaitan]] ([[generative-ai-guardrails-harm-learning|Generative AI Without Guardrails Can Harm Learning]]). Molemmat tulokset ovat todellisia, ja ne ovat eri mittareilla: vain toinen niistä on mittari, jonka opintosuoritusote vahvistaa. Tutkimus antaa sinulle suunnan eikä yhtään vaikutuskokoa kurssillesi.
 
-Opiskelijat tekevät saman päätelmän omasta työstään, ja vastaus on sama: tuotos näyttää, mitä opiskelija ja työkalu tuottivat yhdessä. Neljä kysymystä, jotka esitetään, kun chat-ikkuna on suljettu, kertovat, mitä tapahtui. Osaavatko he selittää päättelyn? Ratkaista samankaltaisen ongelman? Löytää tuotetun vastauksen heikkoudet? Siirtää idean uuteen asiayhteyteen? Jos rehelliset vastaukset ovat ei, katsot tuettua suoritusta oppimisen nimellä. Laita yksi noista neljästä [[assessment|arviointiin]] ja sano se arviointikriteereissä.
+Opiskelijat tekevät saman päätelmän omasta työstään, ja vastaus on sama: tuotos näyttää, mitä opiskelija ja työkalu tuottivat yhdessä. Neljä kysymystä, jotka esitetään, kun chat-ikkuna on suljettu, kertovat, mitä tapahtui. Osaavatko he selittää päättelyn? Ratkaista samankaltaisen ongelman? Löytää tuotetun vastauksen heikkoudet? Siirtää idean uuteen asiayhteyteen? Jos rehelliset vastaukset ovat ei, katsot tuettua suoritusta oppimisen nimellä. Laita yksi noista neljästä [[assessment|arviointiin]] ja sano se [[rubrics|arviointikriteereissä]].
 
 ### ”Opiskelijat pitävät palautteesta, joten palaute toimii.”
 

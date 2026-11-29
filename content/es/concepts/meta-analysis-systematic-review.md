@@ -1,7 +1,7 @@
 ---
 title: Metaanálisis y revisión sistemática
 created: "2026-09-28T18:22:28-04:00"
-updated: "2026-11-15T10:16:27-05:00"
+updated: "2026-11-29T15:40:38-05:00"
 type: concept
 foundations: [ai-education]
 connected_faqs: [reporting-interpreting-aied-research]
@@ -157,6 +157,8 @@ Dentro del panorama metodológico, el metaanálisis y la revisión sistemática 
 6. **Un valor p de moderador sin corregir no es un hallazgo.** Khodjaev et al. (2026) informan de tres de siete moderadores con p < 0,05 sin corregir, ninguno tras la corrección de Holm, y aun así dan por respaldada su hipótesis sobre el nivel educativo con padj = 0,233 ([[khodjaev-genai-outcomes-meta-analysis-2026|Khodjaev et al. (2026)]]). Informe el valor corregido o dé el moderador por nulo.
 
 ## La IA generativa en el aprendizaje por escenarios en ciencias de la salud
+
+- **Revisión PRISMA 2020 de la IA generativa en el aprendizaje por escenarios en ciencias de la salud.** Neto y sus colaboradores (2026) buscaron sistemáticamente en cinco bases de datos (9 de noviembre de 2025) estudios revisados por pares sobre IA generativa en la educación sanitaria basada en escenarios, casos, problemas y [[simulation|simulaciones]], filtrando 1.151 registros hasta 23 estudios incluidos, evaluados con la herramienta de valoración de [[mixed-methods-research|métodos mixtos]] (MMAT). Su síntesis temática arrojó seis temas transversales anclados en el [[prompt-engineering|diseño de prompts]] como especificación instruccional, y documentó lagunas en la estandarización de la validación, en los diseños longitudinales y comparativos y en la cuantificación de la eficiencia: una plantilla para una revisión sistemática rigurosa de IA generativa [[medical-education|específica de un dominio]].
 
 ## Concepciones erróneas
 

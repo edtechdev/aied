@@ -1,7 +1,7 @@
 ---
 title: Metaanalyse und systematischer Review
 created: "2026-08-14T05:24:40-04:00"
-updated: "2026-11-18T18:50:00-05:00"
+updated: "2026-11-29T15:39:17-05:00"
 type: concept
 foundations: [ai-education]
 connected_faqs: [reporting-interpreting-aied-research]
@@ -129,7 +129,7 @@ Eine Metaanalyse mit vier Studien zeigt dieselbe Lehre von der Seite der kleinen
 - **Qualitätsbewertung zum Gewichten, nicht zum Ausschließen.** Das Review bewertete jede Studie mit **MMAT 2018** und ließ diese Bewertung in das Vertrauen einfließen, das jedem synthetisierten Befund zugewiesen wurde, statt schwächere Designs auszusieben. Studien geringerer Qualität gehen daher mit entsprechend geringerem Gewicht ein, was die Gestalt der Evidenzbasis — einschließlich ihrer Schwächen — bewahrt, statt eine gefilterte Version davon zu präsentieren. Diese Wahl ist bedeutsam, weil Ausschlusskriterien und Gewichtungsregeln die Schlussfolgerung eines Reviews verändern können, ohne dessen Protokollkonformität zu verändern.
 - **Qualitätsbewertung kann auch ausschließen und neu auszählen.** [[kim-ai-embodied-learning-review-2026|Kim und Han (2026)]] gingen mit ihren 23 eingeschlossenen Studien den anderen Weg: Statt zu gewichten, berechneten sie jede Häufigkeit neu, wobei die drei als „Low“ eingestuften und die vier nicht bewertbaren Paper entfernt wurden, sodass 16 übrig blieben, und berichteten, welche den Schnitt überstanden. Deep Learning blieb an erster Stelle (45,5 % von 22 Tags), die [[multimodal|multimodale]] Nutzung veränderte sich kaum (31,3 % der Paper), und die Rangfolge der Outcomes hielt sich innerhalb von 2,4 Prozentpunkten, während Interaktion von 12,5 % auf 6,7 % fiel, Content-Erstellung von 7,5 % auf 3,3 % und Bilddaten von Platz eins auf Platz vier abrutschten, da Bewegungsdaten zur häufigsten Modalität wurden. Beides beantwortet unterschiedliche Fragen: Gewichten bewahrt die Gestalt der Literatur, Neuauszählen zeigt, welche ihrer Muster auf ihren schwächsten Mitgliedern ruhen.
 - **Die Dominanz von Selbstberichten verdient eine eigene Warnzeile.** Die Autoren benennen Selbstberichte zusätzlich zu ihrer Bewertung auf Studienebene als Limitation über die eingeschlossenen Studien hinweg, und in diesem Fall greift der Vorbehalt doppelt: Die inhaltlichen Befunde des Reviews selbst betreffen Lehrkräfte, die **ihre eigene Bewertungskompetenz überschätzen**, sodass die methodische Limitation und der Gegenstand dasselbe Problem sind. Eine Synthese, deren eingeschlossene Studien Kompetenzen per Selbstbericht messen — zu einem Thema, bei dem [[self-assessment|Selbsteinschätzung]] nachweislich unzuverlässig ist —, muss dies in den Limitationen benennen und nicht nur beiläufig erwähnen.
-- **Kodierung durch eine einzelne Person wird als Limitation berichtet, nicht ausgelassen.** Screening und Kodierung erfolgten durch den Erstautor, Grenzfälle wurden im Konsens mit dem
+- **Kodierung durch eine einzelne Person wird als Limitation berichtet, nicht ausgelassen.** Screening und Kodierung erfolgten durch den Erstautor, Grenzfälle wurden im Konsens mit dem zweiten Autor gelöst, und die Reliabilität wurde **nicht durch unabhängige Doppelkodierung quantifiziert** — sodass die interpretativen Kategorien, insbesondere die KI-Rollen und Aufsichtsebenen, ein Risiko für Einzelkodierenden-Bias tragen, das die Autoren offen benennen. Viele Reviews in diesem Feld lassen diesen Satz weg; ihn aufzunehmen erlaubt Lesenden zu beurteilen, wie viel Gewicht die interpretativen Kategorien tragen können.
 
 ## Verhältnis zu anderen Methoden
 
@@ -150,6 +150,8 @@ Innerhalb der methodologischen Landschaft der Wissensbasis sind Metaanalyse und 
 6. **Ein unkorrigierter Moderator-p-Wert ist kein Befund.** Khodjaev et al. (2026) berichten drei von sieben Moderatoren bei p < .05 unkorrigiert, keiner überlebt die Holm-Korrektur, doch ihre Diskussion bezeichnet ihre Hypothese zur Bildungsebene bei padj = .233 als gestützt ([[khodjaev-genai-outcomes-meta-analysis-2026|Khodjaev et al. (2026)]]). Berichten Sie den korrigierten Wert oder berichten Sie den Moderator als null.
 
 ## GenAI im szenariobasierten Lernen in Gesundheitsberufen
+
+- **PRISMA-2020-Review zu GenAI im szenariobasierten Lernen in Gesundheitsberufen.** — Neto und Kollegen (2026) durchsuchten systematisch fünf Datenbanken (9. Nov. 2025) nach begutachteten GenAI-Studien über szenario-, fall-, problem- und [[simulation|simulationsbasierte]] Gesundheitsberufsbildung und screenten 1,151 Datensätze auf 23 eingeschlossene Studien, bewertet mit dem [[mixed-methods-research|Mixed Methods]] Appraisal Tool (MMAT). Ihre thematische Synthese brachte sechs querschnittende Themen an die Oberfläche, verankert auf [[prompt-engineering|Promptdesign]] als unterrichtliche Spezifikation, und dokumentierte Lücken in Validierungsstandardisierung, Längsschnitt-/Vergleichsdesigns und Effizienzquantifizierung —, eine Vorlage für rigorosen [[medical-education|fachspezifischen]] GenAI-systematischen Review.
 
 ## Verbreitete Fehlvorstellungen
 

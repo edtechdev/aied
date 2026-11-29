@@ -1,7 +1,7 @@
 ---
 title: "Snorkl"
 created: "2026-10-07T09:15:00-04:00"
-updated: "2026-10-10T09:50:22-04:00"
+updated: "2026-11-29T15:38:39-05:00"
 type: resource
 summary: "Ein Klassenraumwerkzeug, das Lernenden sofortiges KI-Feedback zu ihren aufgezeichneten gesprochenen und gezeichneten Erklärungen ihres Denkens gibt und Lehrkräften Analytik zu diesen Erklärungen liefert."
 url: https://snorkl.app/
@@ -34,7 +34,7 @@ connected_concepts: [formative-assessment, ai-feedback-quality, feedback, multim
 
 ## Was man damit tun kann
 
-Lernende zeichnen eine gesprochene Erklärung auf, während sie auf einem Whiteboard zeichnen. Feedback kommt binnen Sekunden auf diese [[multimodal|multimodale]] Antwort zurück. Lehrkräfte erstellen eigene Aktivitäten oder greifen auf eine Bibliothek standardorientierter zurück, sodass die Feedbackkriterien dem Curriculum folgen statt dem Anbieter: Die FAQ sagt, das Werkzeug unterstütze alle K–12-Fächer und Altersstufen und listet 64 Sprachen für Feedback, jeweils in der gesprochenen Sprache der lernenden Person oder in einer, die die Lehrkraft wählt. Ein Lehrkräfte-Dashboard zeigt Muster auf Klassenebene wie verbreitete Fehlvorstellungen und beispielhafte Arbeiten; Aufgaben gehen per LMS-Link oder Beitrittscode hinaus, mit Google-, Microsoft- oder Clever-Anmeldung.
+Lernende zeichnen eine gesprochene Erklärung auf, während sie auf einem Whiteboard zeichnen. Feedback kommt binnen Sekunden auf diese [[multimodal|multimodale]] Antwort zurück. Lehrkräfte erstellen eigene Aktivitäten oder greifen auf eine Bibliothek standardorientierter zurück, sodass die Feedbackkriterien dem Curriculum folgen statt dem Anbieter: Die FAQ sagt, das Werkzeug unterstütze alle K–12-Fächer und Altersstufen und listet 64 Sprachen für Feedback, jeweils in der gesprochenen Sprache der lernenden Person oder in einer, die die Lehrkraft wählt. Ein Lehrkräfte-Dashboard zeigt Muster auf Klassenebene wie verbreitete Fehlvorstellungen und [[rubrics|beispielhafte Arbeiten]]; Aufgaben gehen per LMS-Link oder Beitrittscode hinaus, mit Google-, Microsoft- oder Clever-Anmeldung.
 
 ## Für wen es gedacht ist
 

@@ -1,7 +1,7 @@
 ---
 title: "Hvordan kan AI støtte flersprogede lærende uden at fejlvurdere deres viden eller slette deres stemme?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T15:58:04-05:00"
+updated: "2026-11-29T15:40:00-05:00"
 type: faq
 connected_faqs: [ai-disabled-neurodivergent-learners, writing-instruction-ai-best-practices, redesign-assessment-ai-era, verify-ai-output, ai-support-reading-comprehension]
 weight: 72
@@ -116,7 +116,7 @@ Tilbyd brugbare alternativer. De studerende har brug for en klar vej til mennesk
 
 **4.** Tilføj ét tjek, der registrerer den studerendes egen betydning eller beslutning, fx en note på to sætninger om en ændring, de accepterede eller afviste.
 
-**5.** Hvis din rubrik scorer [[writing-education|skrivekvalitet]], adskil det kriterium fra det begrebsmæssige, og læs to besvarelser af hver igen med opdelingen i mente.
+**5.** Hvis din [[rubrics|rubrik]] scorer [[writing-education|skrivekvalitet]], adskil det kriterium fra det begrebsmæssige, og læs to besvarelser af hver igen med opdelingen i mente.
 
 ## Hvor du kan gå videre hen
 

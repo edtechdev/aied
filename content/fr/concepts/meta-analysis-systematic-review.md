@@ -1,7 +1,7 @@
 ---
 title: "Méta-analyse et revue systématique"
 created: "2026-08-14T05:24:40-04:00"
-updated: "2026-11-15T11:59:25-05:00"
+updated: "2026-11-29T15:41:21-05:00"
 type: concept
 foundations: [ai-education]
 connected_faqs: [reporting-interpreting-aied-research]
@@ -152,6 +152,8 @@ Dans le paysage méthodologique, la méta-analyse et la revue systématique cons
 6. **Une valeur p de modérateur non corrigée n'est pas un résultat.** Khodjaev et coll. (2026) rapportent trois des sept modérateurs à p < .05 sans correction, aucun ne survivant à la correction de Holm, alors que leur discussion présente son hypothèse sur le niveau éducatif comme soutenue à padj = .233 ([[khodjaev-genai-outcomes-meta-analysis-2026|Khodjaev et coll. (2026)]]). Rapportez la valeur corrigée ou rapportez le modérateur comme nul.
 
 ## L'IA générative dans l'apprentissage par scénarios en santé
+
+- **Une revue PRISMA 2020 de l'IA générative dans l'apprentissage par scénarios en santé.** Neto et ses collègues (2026) ont recherché systématiquement dans cinq bases de données (9 nov. 2025) les études sur l'IA générative évaluées par les pairs portant sur l'apprentissage en santé fondé sur des scénarios, des cas, des problèmes et des [[simulation|simulations]], en triant 1 151 enregistrements jusqu'à 23 études incluses, évaluées avec l'outil d'appréciation des [[mixed-methods-research|méthodes mixtes]] (MMAT). Leur synthèse thématique a fait apparaître six thèmes transversaux ancrés sur l'[[prompt-engineering|ingénierie des invites]] comme spécification pédagogique, et a documenté des lacunes dans la standardisation de la validation, dans les dispositifs longitudinaux et comparatifs et dans la quantification de l'efficience — un modèle de revue systématique rigoureuse de l'IA générative propre à un [[medical-education|domaine de la formation médicale]].
 
 ## Idées fausses courantes
 

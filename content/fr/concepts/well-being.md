@@ -1,7 +1,7 @@
 ---
 title: "Le bien-être"
 created: "2026-08-13T18:30:57-04:00"
-updated: "2026-11-29T13:06:16-05:00"
+updated: "2026-11-29T15:41:21-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [motivation, social-emotional-learning]
@@ -87,6 +87,8 @@ Une revue de portée de 28 études sur l'IA conversationnelle dans l'enseignemen
 - **L'anxiété liée aux détecteurs comme risque pour le bien-être.** [[sovereign-hive-titl-further-education-2026|Herron (2026)]] nomme la « flagxiety » — l'anxiété induite par la crainte d'allégations non fiables de la part des [[ai-detection|détecteurs d'IA]] — et soutient que les apprenants marginalisés de l'enseignement supérieur court, dont l'unicité cognitive peut être lue comme une faute, ont besoin d'une régulation relationnelle plutôt que d'une interface non régulée susceptible de déclencher un arrêt cognitif.
 
 **Pour les enseignants, la compétence n'atteint le bien-être que par la satisfaction professionnelle.** [[kayali-ai-literacy-tpack-wellbeing-2026|Kayalı et al. (2026)]] ont modélisé 350 enseignants en exercice et constaté que la [[ai-literacy|littératie en IA]] alimentait fortement chaque composante du [[tpack|AI-TPACK]] (β = 0.65 à 0.73), mais les composantes se séparaient sur la satisfaction : la connaissance technologique du contenu en IA l'élevait (β = 0.41) tandis que la connaissance technique seule l'abaissait (β = −0.30). La satisfaction portait ensuite l'effet vers le bien-être émotionnel, psychologique et social (β = 0.42, 0.68 et 0.57) sans qu'aucun chemin direct ne subsiste — bien que le modèle n'explique que 11 pour cent de la satisfaction.
+
+Le chiffre de prévalence le plus clair pour un seul établissement provient d'une enquête menée dans une grande université britannique, où un quart des 2 020 répondants ont déclaré avoir utilisé l'IA générative pour un soutien en santé mentale au cours des six mois précédents. [[lambert-genai-mental-health-support-students-2026|Lambert et ses collègues (2026)]] ont trouvé que cet usage se concentrait chez les étudiants dont le bien-être était plus faible sur une échelle de bien-être positif validée, chez les étudiants ayant déclaré un handicap, chez les étudiants de 26 à 29 ans et chez les étudiants s'identifiant comme asiatiques — et 2,7 % ont dit s'être tournés vers l'outil alors qu'ils éprouvaient des pensées d'automutilation. Il s'agit d'une voie de soutien qui opère en dehors des services de conseil, ce qui explique pourquoi les auteurs soutiennent que les universités devraient l'anticiper plutôt que la traiter comme une nouveauté. Les limites sont fortes : un seul établissement, un taux de réponse de 9,1 % et un usage auto-déclaré.
 
 ## Le bien-être comme considération de conception
 

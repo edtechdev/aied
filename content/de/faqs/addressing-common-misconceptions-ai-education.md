@@ -1,7 +1,7 @@
 ---
 title: "Wie können wir verbreitete Fehlvorstellungen über KI in der Bildung ausräumen?"
 created: "2026-09-04T04:39:00-04:00"
-updated: "2026-11-19T19:35:52-05:00"
+updated: "2026-11-29T15:39:17-05:00"
 type: faq
 connected_faqs: [top-10-findings-ai-education-instructors, reduce-ai-cheating, should-we-use-ai-detectors, writing-instruction-ai-best-practices, what-not-to-do-ai-education]
 connected_podcasts: [confident-and-wrong-misconceptions]
@@ -57,7 +57,7 @@ Fünf Überzeugungen entscheiden darüber, ob der Rest dieser Seite von Belang i
 
 In einem Feldexperiment mit fast 1.000 Gymnasiastinnen und Gymnasiasten im Fach [[math-education|Mathematik]] verbesserte uneingeschränkter Zugang zu generativer KI die Leistung während der begleiteten Übung und verringerte die spätere Prüfungsleistung ohne Unterstützung. Eine mit Leitplanken versehene Version, die Hinweise statt vollständiger Lösungen lieferte, beseitigte den beobachteten [[ai-misuse-learning-harm|Lernschaden]] ([[generative-ai-guardrails-harm-learning|Generative KI ohne Leitplanken kann dem Lernen schaden]]). Beide Ergebnisse sind real, und sie liegen auf verschiedenen Maßen: Nur eines davon ist das Maß, das ein Zeugnis bescheinigt. Die Studie gibt Ihnen eine Richtung und keine Effektstärke für Ihren Kurs.
 
-Studierende ziehen dieselbe Schlussfolgerung über ihre eigene Arbeit, und die Antwort ist dieselbe: Das Produkt zeigt, was der Studierende und das Werkzeug gemeinsam erzeugt haben. Vier Fragen, gestellt bei geschlossenem Chatfenster, sagen Ihnen, was passiert ist. Können sie die Argumentation erklären? Ein ähnliches Problem lösen? Die Schwächen in der generierten Antwort finden? Die Idee in einen neuen Kontext tragen? Wenn die ehrlichen Antworten Nein lauten, betrachten Sie begleitete Leistung unter dem Namen Lernen. Setzen Sie eine dieser vier in das [[assessment|Leistungsbeurteilung]] und sagen Sie es in der Bewertungsmatrix.
+Studierende ziehen dieselbe Schlussfolgerung über ihre eigene Arbeit, und die Antwort ist dieselbe: Das Produkt zeigt, was der Studierende und das Werkzeug gemeinsam erzeugt haben. Vier Fragen, gestellt bei geschlossenem Chatfenster, sagen Ihnen, was passiert ist. Können sie die Argumentation erklären? Ein ähnliches Problem lösen? Die Schwächen in der generierten Antwort finden? Die Idee in einen neuen Kontext tragen? Wenn die ehrlichen Antworten Nein lauten, betrachten Sie begleitete Leistung unter dem Namen Lernen. Setzen Sie eine dieser vier in das [[assessment|Leistungsbeurteilung]] und sagen Sie es in der [[rubrics|Bewertungsmatrix]].
 
 ### „Studierende mögen das Feedback, also funktioniert das Feedback.“
 

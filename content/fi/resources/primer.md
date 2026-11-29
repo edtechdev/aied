@@ -1,7 +1,7 @@
 ---
 title: "Primer"
 created: "2026-11-13T18:05:00-05:00"
-updated: "2026-11-13T18:05:00-05:00"
+updated: "2026-11-29T15:38:30-05:00"
 type: resource
 summary: "Whartonin Generative AI Labs -yksikön avoimen lähdekoodin kirjoitusjärjestelmä, joka muuttaa kouluttajan kanssa käydyn jäsennellyn haastattelun ajettavaksi, mukautuvaksi oppimissimulaatioksi, jolla on omat mentori-, harjoitus- ja palauteagenttinsa."
 url: https://gail.wharton.upenn.edu/primer/
@@ -35,7 +35,7 @@ Primer on [[open-source|avointa lähdekoodia]] oleva järjestelmä, jolla rakenn
 
 ## Mitä sillä voi tehdä
 
-Haastattelu etenee yksi kysymys kerrallaan: oppitunti, opiskelijoiden taso ja aiempi osaaminen, yleiset väärinkäsitykset, opettajan lähestymistapa ja se, miten onnistumista arvioidaan. Kouluttajat voivat puhua tai kirjoittaa ja ladata opetussuunnitelmia, tuntisuunnitelmia tai arviointikriteerejä. Tuloksena on suunnitteluasiakirja, joka kattaa tavoitteet, skenaarion kulun, hahmot, panokset ja mukautumislogiikan, ja jonka kouluttaja muokkaa ja hyväksyy kuten tuntisuunnitelman. Sen jälkeen viisi agenttia rakentaa sen: Intake, Design, Casting Director, Image Generation ja Experience Builder, joka kokoaa tuloksen yhdelle opiskelijalle tai koko luokalle.
+Haastattelu etenee yksi kysymys kerrallaan: oppitunti, opiskelijoiden taso ja aiempi osaaminen, yleiset väärinkäsitykset, opettajan lähestymistapa ja se, miten onnistumista arvioidaan. Kouluttajat voivat puhua tai kirjoittaa ja ladata opetussuunnitelmia, tuntisuunnitelmia tai [[rubrics|arviointikriteerejä]]. Tuloksena on suunnitteluasiakirja, joka kattaa tavoitteet, skenaarion kulun, hahmot, panokset ja mukautumislogiikan, ja jonka kouluttaja muokkaa ja hyväksyy kuten tuntisuunnitelman. Sen jälkeen viisi agenttia rakentaa sen: Intake, Design, Casting Director, Image Generation ja Experience Builder, joka kokoaa tuloksen yhdelle opiskelijalle tai koko luokalle.
 
 Ajonaikana kolme agenttia kohtaa opiskelijan. Mentori aktivoi aiempaa osaamista ja nostaa esiin väärinkäsityksiä. Harjoitusagentti näyttelee roolipelivastapuolta tai teachback-oppilasta, jossa opiskelija selittää käsitettä ja muokkaa selitystään, kun sitä kyseenalaistetaan. Palauteagentti työskentelee litteraatin pohjalta ja käsittelee yksittäisiä hetkiä sekä sitä, miten oppi kantaa skenaarion ulkopuolelle. Jokaisella agentilla on maailmansisäinen hahmo ja opetuksellinen kerros, joka seuraa tavoitteita ja kerää näyttöä, ja kouluttaja saa yksilö- ja koosteraportit.
 
