@@ -6,10 +6,23 @@
 >
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
-**Last updated:** 2026-11-27
-**Total backlog:** 12 articles awaiting ingest · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Last updated:** 2026-11-29
+**Total backlog:** 17 articles awaiting ingest · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
+
+### Identified 2026-11-29 (weekly journal scan)
+
+Five relevant items from the 2026-11-22..29 window that were not ingested this run. The two
+BJET articles are paywalled (Wiley served an abstract-only page, no body text); the three
+open-access items were backlogged to keep the batch bounded — their landing pages serve full text.
+
+- **Evolving role of educators in higher education: an interview study on three perspectives** — Krebs, Ivanjek & Steinmaurer, *IJETHE* 23:68. Open access; 20 semi-structured interviews, inductive reflexive thematic analysis. https://doi.org/10.1186/s41239-026-00642-5
+- **Cautious or dependent? The relationship between DHH students' GenAI use behaviours and digital literacy development** — Shang & Wang, *BJET*. Paywalled; abstract only. 24 deaf or hard-of-hearing secondary students, single-group four-week quasi-experiment, three AI-use profiles. https://doi.org/10.1111/bjet.70103
+- **Analysing cognitive and social presences in a 3D immersive learning environment: An intelligent multimodal learning analytics approach** — Que, Tao, Cukurova & Song, *BJET*. Paywalled; abstract only. 136 university students, GenAI coding of multimodal CoI data across eight prompting strategies. https://doi.org/10.1111/bjet.70102
+- **Enhancing domain adaptation of LLM via model composition in solving medical exam questions** — Liang, Zou, Xie & Wang, *CAEAI* 11, Article 100638. Open access; MedCALM composition framework, a model-engineering paper with no learner outcome. https://doi.org/10.1016/j.caeai.2026.100638
+- **A socio-technical framework for educational excellence: Empirical validation of artificial intelligence and Jidoka integration in accounting pedagogy within emerging financial markets** — *CAEAI* 11, Article 100647. Open access; cross-sectional SEM, 345 participants, data collected 2021 (pre-generative-AI). https://doi.org/10.1016/j.caeai.2026.100647
+
 
 ### Identified 2026-11-25 (daily scan)
 

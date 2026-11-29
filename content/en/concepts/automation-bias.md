@@ -1,7 +1,7 @@
 ---
 title: Automation Bias
 created: "2026-11-04T18:28:28-05:00"
-updated: "2026-11-28T17:05:00-05:00"
+updated: "2026-11-29T08:55:00-05:00"
 type: concept
 foundations: [cognitive-offloading, human-ai-collaboration, ai-literacy]
 pedagogy: [metacognition]
@@ -17,7 +17,7 @@ ai_assist:
     date: "2026-11-04"
     agent: hermes-agent
 connected_concepts: [trust-calibration, bias-mitigation, cognitive-offloading, human-in-the-loop-ai, explainable-ai, learning-analytics, recommender-systems-and-learning-paths, automated-assessment, scaffolding, self-efficacy, ai-detection, remote-proctoring, ai-literacy]
-connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, human-in-the-loop-ai-scoring-national-assessment-2026, in-the-loop-educational-ai-learning-sciences-2026, factria-responsible-institutional-analytics-2026, ludia-udl-ai-thought-partner-2026, extended-minds-coupling-flexibility-2026, ground-truth-reliability-aied, polished-artifacts-fragile-engagement-2026, page-cognitive-partnership-cycle-human-ai-2026, eight-mode-ai-engagement-typology-2026, assessing-student-drive-framework-2025, sun-llm-nursing-education-professional-identity-2026, geoscience-field-learning-genai-2026, ahmadfard-interactive-oer-review-2026, alshahrani-health-sciences-ai-use-2026, ai-literacy-legal-translation-2026, morales-cevallos-ai-forensic-science-education-2026, rana-genai-design-thinking-2025, kim-overtrust-ai-literacy-2026, haiml-human-centered-ai-metacognitive-model-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, academic-erasure-complexity-ai-writing-2026, llm-fallacy-misattribution, surdilovic-diagnostic-deference-ai-faculty-2026]
+connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, human-in-the-loop-ai-scoring-national-assessment-2026, in-the-loop-educational-ai-learning-sciences-2026, factria-responsible-institutional-analytics-2026, ludia-udl-ai-thought-partner-2026, extended-minds-coupling-flexibility-2026, ground-truth-reliability-aied, polished-artifacts-fragile-engagement-2026, page-cognitive-partnership-cycle-human-ai-2026, eight-mode-ai-engagement-typology-2026, assessing-student-drive-framework-2025, sun-llm-nursing-education-professional-identity-2026, geoscience-field-learning-genai-2026, ahmadfard-interactive-oer-review-2026, alshahrani-health-sciences-ai-use-2026, ai-literacy-legal-translation-2026, morales-cevallos-ai-forensic-science-education-2026, rana-genai-design-thinking-2025, kim-overtrust-ai-literacy-2026, haiml-human-centered-ai-metacognitive-model-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, academic-erasure-complexity-ai-writing-2026, llm-fallacy-misattribution, surdilovic-diagnostic-deference-ai-faculty-2026, liu-teachers-detect-ai-factual-errors-2026]
 ---
 
 > **Synthesis:** Automation bias is the human failure mode that makes an AI-assisted decision wrong even when the system is right. People accept an automated recommendation they would have questioned had they reached the same conclusion themselves, and they stop looking for the evidence that would have contradicted it. In education the decisive judgments are already automated at several points — scores, readiness flags, proctoring verdicts, ground-truth labels, hints — so the bias attaches to whoever signs off on the output. It is less a personality trait than a property of a workflow: it appears where verification is optional, where the output is fluent, and where the checker pays a price for doubting.
@@ -69,6 +69,9 @@ The clearest statement of the mechanism is in the teacher-facing work. [[hoppe-t
 The sharpest gap is at the point of judgment. [[human-in-the-loop-ai-scoring-national-assessment-2026|The national-assessment scoring study (2026)]] has raters review machine scores, and its authors name the untested mechanism directly: whether raters shown AI scores before judging are anchored by them or defer to them is unmeasured, and they propose blinded against non-blinded rater experiments as the next step. The human-in-the-loop claim in that design is therefore an assumption, not a finding — and it is the good version of the design.
 
 A safety-oversight experiment now supplies the measurement in an adjacent setting. Across 416 raters and 3,957 items, presenting model candidates before the human answer cut rater accuracy on items the model got wrong from 36.7% to 20.6%, while accuracy rose by 7.3 points on items the model got right ([[shi-human-ai-complementarity-safety-2026|Shi et al., 2026]]). The raters became more accurate overall and less able to catch the errors they were there to catch, which is the bias operating as the national-assessment authors suspected: the machine answer sets the frame, and the human adjusts within it.
+
+A teacher-facing version has now been run on content rather than scores. [[liu-teachers-detect-ai-factual-errors-2026|Liu et al. (2026)]] had 303 primary teachers review twelve AI answers containing planted errors; 49.2% raised no flag at all, and d′ = 0.287 against c = 1.105 describes omission more than blindness.
+
 
 ### Analytics dashboards and the human-in-the-loop claim
 

@@ -1,7 +1,7 @@
 ---
 title: Anxiety and Stress
 created: "2026-08-25T09:40:00-04:00"
-updated: "2026-11-21T08:41:49-05:00"
+updated: "2026-11-29T08:55:00-05:00"
 type: concept
 foundations: [academic-integrity]
 pedagogy: [social-emotional-learning, well-being]
@@ -60,6 +60,7 @@ That reframing has a boundary in speaking: among 708 [[multilingual-learning|Eng
 - [[aivaluate-anxiety-assessment-2026|AIvaluate]] studies student anxiety during AI-mediated [[assessment|performance-based assessments]], showing assessment anxiety persists and must be designed for.
 - **Moral panic and educator anxiety:** [[moral-panic-genai-classroom|the moral-panic framing]] shows faculty anxiety about GenAI mirrors earlier panics (calculators, search engines) — a [[teacher-role|teacher]]-side stress response that shapes classroom policy.
 - **Teachers' "state of vulnerability" and feeling "stuck."** [[farazouli-navigating-uncertainty-teachers-genai-2026|Farazouli et al. (2026)]] capture the *educator* side of AI anxiety directly: 24 Swedish university teachers described the emergence of GAI as alarming and overwhelming, and reported a **state of vulnerability** — low confidence, insecurity, and discomfort driven by limited knowledge of GAI's capabilities, limited exposure, and fear of "not being ahead of students." Teachers felt "stuck" between utopian and dystopian discourses, burdened by amplified responsibility for [[bias-mitigation|fairness]] and quality, and worried about feeling incompetent when assessing student work potentially (co-)produced with AI. This frames teacher AI anxiety as a genuine emotional and professional response to role reconfiguration — not mere resistance — and argues for supporting teacher confidence and well-being, not just tool training.
+- **Anxiety is not the inverse of readiness.** Two 2026 teacher samples put anxiety with engagement rather than against it: [[pinto-llorente-responsible-genai-preservice-teachers-2026|Pinto-Llorente et al. (2026)]] found it correlated positively with favorable attitudes (ρ = 0.28) and digital flow (ρ = 0.26) in 298 pre-service teachers, and [[wu-yi-wang-genai-readiness-scale-teachers-2026|Wu et al. (2026)]] found near-zero correlations with dependence anxiety and technostress in 284 K-12 teachers.
 
 - **A teacher-side stress construct distinct from AI anxiety.** [[zhao-genai-stress-scale-k12-teachers-2026|Zhao, Li, Fang & Long (2026)]] developed and initially validated the GenAI Stress Scale for Chinese K-12 teachers (T-GenAISS) on 612 respondents, modeling GenAI stress as a transactional appraisal — demands exceeding resources — rather than a free-floating fear of the technology. Seven dimensions emerged, including technological dependence, job replacement, privacy violation and against-ethics, so the construct is stimulus-bound and teacher-specific rather than a renamed instance of learner AI anxiety.
 
