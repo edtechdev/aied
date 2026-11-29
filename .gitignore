@@ -98,3 +98,8 @@ drafts/
 
 # Agent working briefs: they carry absolute local paths (/home/...) and are never published
 .hermes-*.md
+
+# sharded site build scratch
+dist-a/
+dist-b/
+.content-hold/
