@@ -1,7 +1,7 @@
 ---
 title: "Etkili Bir YZ Eğitmeni Geliştirmeye Yönelik En İyi Uygulamalar Nelerdir?"
 created: "2026-10-14T21:30:00-04:00"
-updated: "2026-11-15T16:08:48-05:00"
+updated: "2026-11-29T16:13:48-05:00"
 connected_faqs: [training-ai-tutors-to-guide-rather-than-answer, making-ai-better-at-supporting-learning, checking-whether-educational-ai-works, designing-educational-ai-software]
 weight: 74
 type: faq
@@ -160,7 +160,7 @@ Yazmanın tek bir doğru cevabı yoktur, dolayısıyla doğrulama bir yargıdır
 
 **Bir yetenek modeli.** Savunmayı (tez belirginliği, iddia-kanıt uyumu, karşı argüman), düzenlemeyi (paragraf odağı, mantıksal ilerleme, geçişler), kanıtı (kaynak ilgililiği, bütünleştirme, yorumlama), revizyonu (bütünsel ve cümle düzeyinde revizyon, geri bildirimin değerlendirilmesi) ve üslubu (açıklık, dilbilgisi, ses) izleyin. Her biri öğrenen modelinde ayrı bir sinyal olur; hedefli geri bildirimi olanaklı kılan da budur.
 
-**Koçu ödeve dayandırın.** Yönergeleri, eğitmenin değerlendirme ölçütlerini, ders okumalarını, atıf koşullarını, tür kurallarını, eğitmenin örneklerini ve YZ kullanım politikasını geri getirin; böylece geri bildirim genel geçer beklentiler uydurmak yerine "eğitmeninizin değerlendirme ölçütü her ana iddiayı en az iki ders okumasından kanıta bağlamanızı istiyor" diyebilir. Genel geçer tavsiye, dayandırılmamış bir yazma aracının varsayılan hatasıdır ve öğrenciler bunu iki oturum içinde anlar.
+**Koçu ödeve dayandırın.** Yönergeleri, eğitmenin [[rubrics|değerlendirme ölçütü]]nü, ders okumalarını, atıf koşullarını, tür kurallarını, eğitmenin örneklerini ve YZ kullanım politikasını geri getirin; böylece geri bildirim genel geçer beklentiler uydurmak yerine "eğitmeninizin değerlendirme ölçütü her ana iddiayı en az iki ders okumasından kanıta bağlamanızı istiyor" diyebilir. Genel geçer tavsiye, dayandırılmamış bir yazma aracının varsayılan hatasıdır ve öğrenciler bunu iki oturum içinde anlar.
 
 **İzinleri aşama bazında belirleyin.** YZ'nin farklı aşamalardaki varlığı algılanan sahipliği farklı biçimde etkiler. Planlama desteği sahipliği taslak desteğinden daha az düşürür ve YZ tarafından üretilen taslak en büyük düşüşü yaratır ([[ai-writing-support-stage-ownership-2026|Planlamadan Revizyona]]). Bu bulgu doğrudan bir izin tablosuna dönüşür. Planlamada koç sorular sorar, konumları karşılaştırır, varsayımlara meydan okur ve taslakları eleştirir; savunmayı üretmez. Taslakta öğrenci metni önce üretir, koç devralmak yerine geliştirir. Revizyonda koç tanılar ve orada durur: belirsiz iddialar, eksik kanıt, iddiayı desteklemeyen kanıt, düzenleme sorunları, taslağın ölçütlere göre durumu. Düzenlemede, revizyondan sonra, dilbilgisi, noktalama, kısalık ve atıf biçimlendirmesiyle ilgilenir.
 

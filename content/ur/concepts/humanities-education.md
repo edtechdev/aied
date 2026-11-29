@@ -6,7 +6,7 @@ foundations: [ai-literacy, critical-thinking, philosophy-of-ai-in-education]
 level: [higher ed]
 confidence: high
 discipline: [humanities education]
-updated: "2026-11-22T04:30:00-05:00"
+updated: "2026-11-29T16:20:00-05:00"
 translation_of: "concepts/humanities-education"
 source_updated: "2026-11-17T07:20:00-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
@@ -69,6 +69,8 @@ connected_articles: [voicu-ai-interpretive-cognition-ssh-2026, capodieci-humanit
 - **نتیجے کو تشریحی اصطلاحات میں بیان کریں۔** انسانیت میں [[ai-literacy|AI خواندگی]] قاری کی پوزیشن کو دلیل میں پہچاننے کی صلاحیت ہے، پرامپٹ لکھنے کی صلاحیت نہیں، اور [[critical-thinking|تنقیدی سوچ]] وہ صلاحیت ہے جس کی ابھارنے سے اِسا استعمال مطالبہ کرتا ہے۔
 
 ## عام غلط فہمیاں
+
+**"انسانیت نصاب کا AI سے سب سے کم متاثر حصہ ہیں۔"** نمائش کا اندازہ آڈٹ شدہ جانچی اشیاء کے 58.6% پر لگایا گیا ہے، جو مضامین اور رپورٹس میں مرکوز ہے ([[villanueva-ai-vulnerability-assessment-audit-2026|Villanueva, 2026]])۔
 
 **"انسانیت کی تعلیم میں AI ٹیکنو مرکزی افزودگی ہے۔"** Lingnan کا معاملہ تبدیلی کو فکری سمجھتا ہے اور ڈیجیٹل روانی کو لبرل آرٹس کے پہلو کے طور پر رکھتا ہے، اُن کے پاس نہیں۔
 

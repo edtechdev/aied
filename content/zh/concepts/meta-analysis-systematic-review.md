@@ -1,7 +1,7 @@
 ---
 title: 元分析与系统综述
 created: "2026-08-14T05:24:40-04:00"
-updated: "2026-11-18T03:14:54-05:00"
+updated: "2026-11-29T16:15:12-05:00"
 type: concept
 foundations: [ai-education]
 connected_faqs: [reporting-interpreting-aied-research]
@@ -14,6 +14,10 @@ source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -153,6 +157,8 @@ connected_articles: [edurev-100741-tpack-genai-review, genai-meta-analysis-progr
 6. **未经校正的调节变量 p 值不是发现。** Khodjaev 等（2026）报告七个调节变量中有三个在未校正时 p < .05，经 Holm 校正后无一存活，而他们的讨论在 padj = .233 处称其教育阶段假设得到支持（[[khodjaev-genai-outcomes-meta-analysis-2026|Khodjaev 等（2026）]]）。报告校正后的值，或把该调节变量报告为零。
 
 ## 医疗情境学习中的 GenAI
+
+- **医疗情境学习中 GenAI 的 PRISMA 2020 综述。** Neto 及同事（2026）于五个数据库中做了系统检索（2025 年 11 月 9 日），覆盖情境式、案例式、问题式与 [[simulation|模拟式]]医疗教育中经过同行评议的 GenAI 研究，从 1,151 条记录筛出 23 项纳入研究，并使用 [[mixed-methods-research|混合方法]]评价工具（MMAT）进行评价。他们的主题式综合浮现出六个交叉主题，均锚定于作为教学规约的 [[prompt-engineering|提示设计]]，并记录了在验证标准化、纵向／比较设计与效率量化方面的缺口——这是一份严谨的 [[medical-education|领域特异]] GenAI 系统综述的模板。
 
 ## 常见误解
 

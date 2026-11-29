@@ -1,6 +1,7 @@
 ---
 title: "Snorkl"
 created: "2026-10-07T09:15:00-04:00"
+updated: "2026-11-29T16:14:01-05:00"
 type: resource
 summary: "Công cụ lớp học K-12 cho sinh viên giải thích suy nghĩ bằng lời nói và trên bảng trắng, rồi nhận phản hồi định hình của AI, kèm phân tích cho giáo viên."
 url: https://snorkl.app/
@@ -33,7 +34,7 @@ connected_concepts: [formative-assessment, ai-feedback-quality, feedback, multim
 
 ## Bạn có thể làm gì với nó
 
-Sinh viên ghi một lời giải thích bằng giọng nói trong khi vẽ trên bảng trắng. Phản hồi quay về trong vài giây cho câu trả lời [[multimodal|đa phương thức]] đó. Giáo viên tạo hoạt động của riêng mình hoặc dùng một thư viện các hoạt động khớp chuẩn, nên tiêu chí phản hồi theo chương trình giảng dạy chứ không theo nhà cung cấp: phần FAQ nói công cụ hỗ trợ mọi môn và mọi độ tuổi K-12, và liệt kê 64 ngôn ngữ cho phản hồi, hoặc bằng ngôn ngữ sinh viên nói hoặc bằng ngôn ngữ giáo viên chọn. Bảng điều khiển giáo viên làm nổi bật các mẫu ở cấp lớp như những hiểu lầm phổ biến và bài mẫu; bài tập được gửi qua liên kết LMS hoặc mã tham gia, với đăng nhập bằng Google, Microsoft hoặc Clever.
+Sinh viên ghi một lời giải thích bằng giọng nói trong khi vẽ trên bảng trắng. Phản hồi quay về trong vài giây cho câu trả lời [[multimodal|đa phương thức]] đó. Giáo viên tạo hoạt động của riêng mình hoặc dùng một thư viện các hoạt động khớp chuẩn, nên tiêu chí phản hồi theo chương trình giảng dạy chứ không theo nhà cung cấp: phần FAQ nói công cụ hỗ trợ mọi môn và mọi độ tuổi K-12, và liệt kê 64 ngôn ngữ cho phản hồi, hoặc bằng ngôn ngữ sinh viên nói hoặc bằng ngôn ngữ giáo viên chọn. Bảng điều khiển giáo viên làm nổi bật các mẫu ở cấp lớp như những hiểu lầm phổ biến và [[rubrics|bài mẫu]]; bài tập được gửi qua liên kết LMS hoặc mã tham gia, với đăng nhập bằng Google, Microsoft hoặc Clever.
 
 ## Dành cho ai
 

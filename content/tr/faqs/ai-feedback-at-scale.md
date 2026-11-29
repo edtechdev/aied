@@ -3,7 +3,7 @@ title: "YZ Ölçekte Daha İyi Geri Bildirim Vermeme Nasıl Yardım Edebilir?"
 created: "2026-10-14T22:30:00-04:00"
 connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time]
 weight: 70
-updated: "2026-11-15T16:08:48-05:00"
+updated: "2026-11-29T16:13:48-05:00"
 type: faq
 technology: [human-in-the-loop-ai]
 assessment: [ai-feedback-quality, automated-assessment, feedback, feedback-literacy, formative-assessment]
@@ -34,7 +34,7 @@ ai_assist:
 
 **YZ geri bildirimi kapsama, zamanındalık ve tutarlılıkta dar bir bant içinde değer kazanır; sonucu belirleyen ise yorumun kendisi değil, öğrencinin o yorumla ne yaptığıdır.**
 
-Altıncı hafta. Elinizde bir yığın taslak, inandığınız bir değerlendirme ölçütü ve yorumlarınızın üçte birinin göz gezdirilip unutulduğuna dair büyüyen bir kuşku var. Bir meslektaşınız artık bir aracın her taslağa bir saat içinde yorum yazdığından söz ediyor. Bölüm toplantısı bir yanıt bekliyor: bu bir yükseltme mi, yoksa kimsenin okumadığı metni daha hızlı üretmenin bir yolu mu?
+Altıncı hafta. Elinizde bir yığın taslak, inandığınız bir [[rubrics|değerlendirme ölçütü]] ve yorumlarınızın üçte birinin göz gezdirilip unutulduğuna dair büyüyen bir kuşku var. Bir meslektaşınız artık bir aracın her taslağa bir saat içinde yorum yazdığından söz ediyor. Bölüm toplantısı bir yanıt bekliyor: bu bir yükseltme mi, yoksa kimsenin okumadığı metni daha hızlı üretmenin bir yolu mu?
 
 Bir meslektaşınıza vereceğiniz kısa yanıt şudur: YZ geri bildirimi yerini kapsama, zamanındalık ve tutarlılıkta, dar bir bant içinde kazanır. Kopya düzenleme ölçeğindeki dil çalışması ve değerlendirme ölçütü yönlendirmeli ilk tur yorumlar otomatikleştirilmeye değer. Erişim, işin ucuz kısmıdır. 1.176 birinci sınıf lisans öğrencisiyle yapılan küme randomize bir deneyde yansıtıcı ve hibrit tasarımlar, gecikmeli ve YZ'siz [[transfer-of-learning|aktarım]] üzerinde doğrudan YZ eleştirisini yendi. 70 öğrenciyle yapılan randomize bir deneme çalışmasında, daha yüksek puan alan YZ geri bildirimi, deneyimli bir [[teacher-role|öğretmeninkinden]] daha iyi düzeltmeler üretmedi. Bir yorumla ne yapıldığı sonucu belirler ve [[feedback-literacy|geri bildirim okuryazarlığı]], kazanç sağlayan öğrencileri kopyalayanlardan ayırır.
 

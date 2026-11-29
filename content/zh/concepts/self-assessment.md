@@ -1,7 +1,7 @@
 ---
 title: 自我评价
 created: "2026-09-21T11:21:57-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-11-29T16:14:54-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition, self-regulated-learning, scaffolding]
@@ -34,7 +34,7 @@ connected_articles: [self-directed-growth-generative-ai-learning-analytics, age-
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **自我评价（self-assessment）** — 依据标准评判自己的工作、能力或进步，以及建立在这一行为之上的实践与工具。这个词有两副面孔，很容易被混为一谈。作为一种**教学技术**，它是自我评分、基于量规的自评、自检和引导式反思：旨在发展[[metacognition|监控]]与[[evaluative-judgment|判断]]能力的活动，而[[self-regulated-learning|自我调节学习]]正是靠这两者运转。作为一种**教育测量**，它是一种[[self-report-measures|自我报告式工具]]，学习者对自己技能、信心或学习的估计，代替了没有人做过的观察。它与[[peer-assessment|同伴互评]]并列，是"学生作为评价者"的另一半，同样依赖于[[scaffolding|脚手架]]和明确的标准。两副面孔都依赖同一种能力，也都朝同一个方向失效：估计系统性地偏乐观，而学习者的提交作业越可能是[[generative-ai|生成式 AI]]工具产出的，这份作业就越不能说明这种能力究竟是否存在。
+> **自我评价（self-assessment）** — 依据标准评判自己的工作、能力或进步，以及建立在这一行为之上的实践与工具。这个词有两副面孔，很容易被混为一谈。作为一种**教学技术**，它是自我评分、基于[[rubrics|量规]]的自评、自检和引导式反思：旨在发展[[metacognition|监控]]与[[evaluative-judgment|判断]]能力的活动，而[[self-regulated-learning|自我调节学习]]正是靠这两者运转。作为一种**教育测量**，它是一种[[self-report-measures|自我报告式工具]]，学习者对自己技能、信心或学习的估计，代替了没有人做过的观察。它与[[peer-assessment|同伴互评]]并列，是"学生作为评价者"的另一半，同样依赖于[[scaffolding|脚手架]]和明确的标准。两副面孔都依赖同一种能力，也都朝同一个方向失效：估计系统性地偏乐观，而学习者的提交作业越可能是[[generative-ai|生成式 AI]]工具产出的，这份作业就越不能说明这种能力究竟是否存在。
 
 ## 值得思考的问题
 

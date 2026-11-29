@@ -10,9 +10,9 @@ connected_faqs: [ai-help-hurt-collaborative-learning, group-work-ai]
 audience: [instructors, learners]
 level: [higher ed]
 confidence: high
-updated: "2026-11-29T14:08:50-05:00"
+updated: "2026-11-29T16:20:00-05:00"
 translation_of: "concepts/group-work"
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-11-29T15:45:00-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:

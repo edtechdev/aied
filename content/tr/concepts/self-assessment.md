@@ -16,6 +16,10 @@ translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından g
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
     agent: hermes-agent
@@ -29,13 +33,13 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [evaluative-judgment, self-report-measures, peer-assessment, metacognition, self-regulated-learning, feedback-literacy, formative-assessment, assessment-validity, self-efficacy, scaffolding, cognitive-offloading, cognitive-surrender, trust-calibration, assessment, learning-gains, educational-measurement, ai-literacy, reflection]
 connected_articles: [self-directed-growth-generative-ai-learning-analytics, age-tiered-ai-literacy-guidebooks-2026, chatgpt-critical-creative-thinking-review, yasir-llm-tutoring-agents-2026, ai-literacy-self-assessment-questionnaire-primary-2025, assessing-teachers-ai-literacy-measurement-tools-2026]
-updated: "2026-11-29T14:02:24-05:00"
+updated: "2026-11-29T16:17:29-05:00"
 
 ---
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-> **Öz değerlendirme** — kendi işinizi, yetkinliğinizi veya ilerlemenizi ölçütlere karşı yargılamak ve bu eylem üzerine kurulu uygulamalar ve araçlar. Terim, tek birinde kolayca birleşebilen iki yüz taşır. Bir **öğretim tekniği** olarak, kendi kendine puanlama, derecelendirme anahtarına dayalı öz inceleme, öz kontrol ve yönlendirilmiş yansımadır: [[self-regulated-learning|Öz düzenlemeli öğrenme]] çalıştığı [[metacognition|izlemeyi]] ve [[evaluative-judgment|yargıyı]] geliştirmeyi amaçlayan etkinlikler. Bir **eğitim ölçüsü** olarak, bir [[self-report-measures|öz bildirim aracıdır]]; öğrencinin kendi becerisi, özgüveni veya öğrenmesine ilişkin tahmini, kimsenin yapmadığı bir gözlemin yerini tutar. Öğrenciler-değerlendirici olarak rolün diğer yarısı olarak [[peer-assessment|akran değerlendirmesi]]nin yanında yer alır ve [[scaffolding|i̇skeleleme]] ile açık ölçütlere aynı bağımlılığı devralır. Her iki yüz de aynı yetiye dayanır ve her ikisi de aynı yönde başarısız olur: tahmin sistematik biçimde cömerttir ve öğrencinin sunulan işi ne kadar çok bir [[generative-ai|üretici YZ]] aracıyla üretilebiliyorsa, o iş yetinin orada olup olmadığı hakkında o kadar az şey söyler.
+> **Öz değerlendirme** — kendi işinizi, yetkinliğinizi veya ilerlemenizi ölçütlere karşı yargılamak ve bu eylem üzerine kurulu uygulamalar ve araçlar. Terim, tek birinde kolayca birleşebilen iki yüz taşır. Bir **öğretim tekniği** olarak, kendi kendine puanlama, [[rubrics|derecelendirme anahtarı]]na dayalı öz inceleme, öz kontrol ve yönlendirilmiş yansımadır: [[self-regulated-learning|Öz düzenlemeli öğrenme]] çalıştığı [[metacognition|izlemeyi]] ve [[evaluative-judgment|yargıyı]] geliştirmeyi amaçlayan etkinlikler. Bir **eğitim ölçüsü** olarak, bir [[self-report-measures|öz bildirim aracıdır]]; öğrencinin kendi becerisi, özgüveni veya öğrenmesine ilişkin tahmini, kimsenin yapmadığı bir gözlemin yerini tutar. Öğrenciler-değerlendirici olarak rolün diğer yarısı olarak [[peer-assessment|akran değerlendirmesi]]nin yanında yer alır ve [[scaffolding|i̇skeleleme]] ile açık ölçütlere aynı bağımlılığı devralır. Her iki yüz de aynı yetiye dayanır ve her ikisi de aynı yönde başarısız olur: tahmin sistematik biçimde cömerttir ve öğrencinin sunulan işi ne kadar çok bir [[generative-ai|üretici YZ]] aracıyla üretilebiliyorsa, o iş yetinin orada olup olmadığı hakkında o kadar az şey söyler.
 
 ## Düşünülmesi Gerekenler
 

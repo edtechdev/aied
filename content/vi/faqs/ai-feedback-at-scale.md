@@ -28,7 +28,7 @@ ai_assist:
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
 
-Đã là tuần thứ sáu. Bạn có một chồng bản nháp, một rubric bạn tin vào, và một nghi ngờ đang lớn dần rằng một phần ba số nhận xét của bạn bị đọc lướt rồi quên. Một đồng nghiệp nhắc rằng giờ có một công cụ nhận xét mọi bản nháp trong vòng một giờ. Cuộc họp khoa cần một câu trả lời: đây là một nâng cấp, hay một cách nhanh hơn để tạo ra văn bản không ai đọc?
+Đã là tuần thứ sáu. Bạn có một chồng bản nháp, một [[rubrics|rubric]] bạn tin vào, và một nghi ngờ đang lớn dần rằng một phần ba số nhận xét của bạn bị đọc lướt rồi quên. Một đồng nghiệp nhắc rằng giờ có một công cụ nhận xét mọi bản nháp trong vòng một giờ. Cuộc họp khoa cần một câu trả lời: đây là một nâng cấp, hay một cách nhanh hơn để tạo ra văn bản không ai đọc?
 
 Câu trả lời ngắn để nói với đồng nghiệp: phản hồi bằng AI có chỗ đứng ở độ phủ, tính kịp thời và tính nhất quán, trong một dải hẹp. Việc xử lý ngôn ngữ ở mức hiệu đính và những nhận xét vòng đầu có rubric dẫn đường là đáng tự động hóa. Độ phủ là phần rẻ. Trong một thí nghiệm ngẫu nhiên theo cụm với 1,176 sinh viên năm thứ nhất, các thiết kế phản tư và hỗn hợp vượt qua phê bình trực tiếp của AI ở [[transfer-of-learning|khả năng chuyển giao trễ khi không có AI]]. Trong một thí nghiệm viết luận ngẫu nhiên với 70 sinh viên, phản hồi AI được đánh giá cao hơn không tạo ra bản sửa tốt hơn so với phản hồi của một [[teacher-role|giáo viên]] giàu kinh nghiệm. Điều sinh viên làm với một nhận xét quyết định kết quả, và [[feedback-literacy|năng lực đọc phản hồi]] tách những sinh viên hưởng lợi khỏi những sinh viên chỉ chép.
 

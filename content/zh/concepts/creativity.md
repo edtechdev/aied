@@ -1,7 +1,7 @@
 ---
 title: 创造力
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-11-29T16:15:39-05:00"
 type: concept
 foundations: [critical-thinking, design-thinking]
 pedagogy: [constructivist, problem-solving]
@@ -85,6 +85,8 @@ connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-c
 
 - **具身回报不均。**一个与高创造力模型配对的实体机器人，在原创性上显著超过人—人与文本协作，而人—文本条件在意象与声音上保持优势——一个具身悖论，其中机器人放大了 AI 的输出却未改进风格（[[enhancing-creative-writing-with-robot-llm-integration-the-interplay-of-embodimen|Liu 与 Song（2026）]]）。
 - **在 AI 时代重申人类创造力。**生成式 AI 的崛起挑战各教育领域重申人类创造力的价值。一个面向艺术与设计教育的、基于[[project-based-learning|项目]]的数字[[storytelling-in-education|讲故事]]框架，被明确设计为培养 AI 所缺的情感、文化与叙事能力，学生从本地文化遗产产出[[multimodal|多模态人工智能]]叙事——把创造力定位为 AI 整合学习中人特有的贡献。
+
+**教师可能因情境不同而以不同方式解读创造力。** 在一项跨国研究中，[[zhang-teachers-judge-creativity-genai-2026|Zhang 等（2026）]]请中国与美国的 654 名高等教育教师评判 GenAI 辅助的学生作品之创造力。新颖性、解决度、美学与情感构成了共享的评价核心，但两个样本对线索的权重不同——中国教师更看重多样性与可迁移性，美国教师更看重灵感与情感——作者把这一差异解读为与情境相关，而非纯粹的文化效应。实践要点在于：评判作品的创造力，并不等于把创造力归因于学生，而当作品是用 AI 做成的时候，两者会分道扬镳。
 
 ## 跨领域的创造力
 

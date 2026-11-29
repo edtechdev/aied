@@ -1,7 +1,7 @@
 ---
 title: "小学教育"
 created: "2026-11-18T03:22:52-05:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-11-29T16:14:54-05:00"
 type: concept
 pedagogy: [scaffolding, game-based-learning, self-regulated-learning, social-emotional-learning]
 technology: [adaptive-learning, intelligent-tutoring, conversational-ai, generative-ai]
@@ -118,7 +118,7 @@ connected_articles: [ai-elementary-language-education-review-2026, guo-ai-litera
 - **先决定数据存放在哪里，再选择模型。** 一台由学校托管、参数量 1B 至 13B 的小型 [[llm|语言模型]]，仅可在校园网内访问、禁止对外流量，用推理深度换取架构层面的隐私。检验标准是领导者能否解释并控制儿童数据发生了什么（[[zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026|Zulfiqar 与 Iqbal，2026]]）。
 
 - **把技能而非接触机会当作 [[equity-in-ai-education|公平]] 的杠杆。** 在荷兰 4,497 名六年级学生中，起中介作用的是数字素养，而非 AI 使用强度，它连接了背景与 [[learning-gains|成绩]]（[[ai-divide-ses-personality-primary-education-2026|Wang 等，2026]]）。
-韩国的八名计算机科学背景薄弱的小学教师每两周会面一次，持续六个月，从挑选工具转向自建测验生成器、数据收集应用与对话伙伴（[[noh-curators-creators-vibe-coding-cop-2026|Noh，2026]]）。他们把一次性的技术培训描述为此后再未回去使用的东西，并把这一转变归功于一些小的成功体验，以及一个可以持续带来未完成工作的固定场所。
+- 韩国的八名计算机科学背景薄弱的小学教师每两周会面一次，持续六个月，从挑选工具转向自建测验生成器、数据收集应用与对话伙伴（[[noh-curators-creators-vibe-coding-cop-2026|Noh，2026]]）。他们把一次性的技术培训描述为此后再未回去使用的东西，并把这一转变归功于一些小的成功体验，以及一个可以持续带来未完成工作的固定场所。
 
 ## 关联
 

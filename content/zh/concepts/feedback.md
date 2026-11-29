@@ -2,7 +2,7 @@
 connected_resources: [clarity, pedagogical-promptbook, snorkl]
 title: 反馈
 created: "2026-08-15T19:02:13-04:00"
-updated: "2026-11-29T14:08:50-05:00"
+updated: "2026-11-29T16:15:12-05:00"
 type: concept
 assessment: [ai-feedback-quality, assessment, automated-assessment, feedback, feedback-literacy, formative-assessment, peer-assessment]
 connected_faqs: [developing-ai-tutor, ai-feedback-at-scale]
@@ -163,8 +163,6 @@ AI 在三个有影响的方向上改变反馈，每一个都提高了其他侧�
 
 反馈是教育中最具影响力、证据最充分的机制之一，而 AI 既放大又复杂化它。架构良好的 AI 反馈可以比肩或超越人类反馈，并规模化到整个班级，但它要求学习者具备新能力（[[feedback-literacy|反馈素养]]、[[ai-literacy|AI 素养]]），并带来风险（不加批判的接受、[[cognitive-offloading|过度依赖]]）。随着 AI 生成的反馈变得无处不在，知识库把反馈框定为一个整体系统——质量、回路、素养与评估情境协同工作——而非任何单一组件。
 
-**差异是维度上的，而非总体上的。** 在一项有 36 名职前教师参与的交叉实验中，教师反馈在撰写教学目标上带来更大的增益，而 AI 反馈在设计教学过程上带来更大的增益，且教师反馈在每一个心流维度上都领先（[[wang-human-ai-vs-teacher-collaboration-instructional-design-2026|Wang 等人，2026]]）。
-
 - **反馈可以瞄准反馈的提供者。** 导学培训是一个未被充分探索的反馈情境：自动化系统可以对导学者的开放式回答作序列标注，以标出表扬的类型（基于努力的表扬——可取的过程聚焦之一种——对基于结果的，对基于个人的，最不可取的特质归因之一种），从而提供能改变导学行为的解释性反馈。其约束条件是专家标注的数据。一种数据增强方法——GPT-4o 生成合成标注回答，把 13 个实例的低资源集扩展到 520 个，然后微调 GPT-3.5——追回了大部分差距：在基于努力的表扬上 F2 +20.5%，基于结果的 +17.3%，而在*未见过的*基于人类别上 +16.5%。对未见过表扬类型的泛化测试，是把这与过拟合作区分的效度检验，而其机制更接近教师模型蒸馏，而非经典数据增强。（[[xu-automated-feedback-tutor-training-2025|Xu (2025)]]）
 - **看不见修改的反馈会被重复。**在一个由智能体批评草稿论证的[[science-education|科学学习]]游戏中，学生跨多轮修改，但一个量化的 8B 模型对一份改进后的草稿返回了实质上相同的批评，因此驱动修改的回路也产生了终结它的挫败（[[humburg-scistory-ai-supported-inquiry-science-learning-games-2025|Humburg 等人，2025]]）。
 
@@ -177,6 +175,7 @@ AI 在三个有影响的方向上改变反馈，每一个都提高了其他侧�
 - **经人工审核的 AI 反馈改进了修改，但没有改进后测学习。**在一项涉及 354 名本科生与 1,366 篇作文的随机试验中，AI 介导的助教反馈提升了修改质量（Cohen's d = 0.50），而后测分数持平，且随着助教采纳更多建议，这一收益有所增大（[[lu-ai-mediated-feedback-feedbackwriter-rct-2026|Lu 等人，2026]]）。
 
 两项新研究收窄了 AI 反馈所能宣称的范围。在 391 名德国中学生中，教师撰写与 LLM 反馈之间没有任何结果存在显著差异：修改、后续写作、任务时间与感知在统计上无法区分。贝叶斯后验在后续写作（.80）与情感（.90）上偏向教师反馈，其中四分之一到五分之二的质量落在等价区间内。仅即时 AI 反馈被评为更有用、更有激励性（[[meyer-teacher-ai-feedback-writing-2026|Meyer 等人，2026]]）。在一项为期八周、涉及 247 名本科生的研究中，感知到的反馈质量预测了能力（β = 0.52）、自主性（β = 0.44）与关联感（β = 0.28），这把部分效应定位在反馈如何被体验上，而不只是其准确性（[[liu-ai-feedback-motivational-pathways-2026|Liu 等人，2026]]）。
+**差异是维度上的，而非总体上的。** 在一项有 36 名职前教师参与的交叉实验中，教师反馈在撰写教学目标上带来更大的增益，而 AI 反馈在设计教学过程上带来更大的增益，且教师反馈在每一个心流维度上都领先（[[wang-human-ai-vs-teacher-collaboration-instructional-design-2026|Wang 等人，2026]]）。
 
 二语（L2）综合为这一层级提供了一个实证锚点。在 48 项受控研究中，作为反馈与评估提供者部署的生成式 AI 产生了最大的效应（g = 1.15，剔除离群值后降至 g = 0.83），超过其作为互动伙伴（g = 0.81）或教学整合者（g = 0.28）的用法（[[zhang-genai-l2-learning-meta-analysis-2026|Zhang 等人，2026]]）。
 

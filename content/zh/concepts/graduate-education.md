@@ -1,7 +1,7 @@
 ---
 title: "研究生教育"
 created: "2026-11-18T03:23:01-05:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-11-29T16:15:39-05:00"
 type: concept
 pedagogy: [professional-training, self-regulated-learning, scaffolding, metacognition, collaborative-learning]
 technology: [generative-ai, llm, simulation, intelligent-tutoring, learning-analytics]
@@ -132,3 +132,9 @@ connected_articles: [genai-medical-education-transformation-review-2026, packard
 - **“AI 可以无代价地取代引导者。”** 在 AI 主导的问题导向学习中多项选择题增益相当，但批判性思维与小组过程并非如此，且受调查教师中只有 15.8% 写过任何 AI 使用政策。
 
 - **“研究生层次的 [[ai-literacy|AI 素养]] 就是工具熟练度。”** 该研究生框架把认知基础、操作技能、高阶思维、元认知反思与伦理责任区分开来。
+
+## 生成式 AI 在博士培养中的运用
+
+博士项目同时朝两个方向采纳 GenAI——既作为研究工具，也作为候选人必须学会用来教学的东西——而古巴一项 2026 年的参与式行动研究检验了同一套序列能否同时服务两者。34 名同时任教的博士候选人完成了一个整合模型（Dr. I.D.E.A. 模型），其中研究能力与 AI 支持的数字能力、创造性教学能力都在同一项真实任务上得到演练。全部 34 人都把 GenAI 整合进了一门课程，26 人把有记录的重设计维持了至少三周，25 人在随访时仍在使用 AI 支持的做法。（[[idea-model-doctoral-education-genai-2026|Padrón Alvarez 与 Estrada Molina，2026]]）
+
+自报的能力增益（d = 1.69 至 2.10）应被读作没有对照组的感知变化；持久的贡献在于操作层——共同建构的使用类别、个人 AI 使用日志，以及在索引数据库中的强制核验。

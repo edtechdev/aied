@@ -27,7 +27,7 @@ connected_concepts: [automated-assessment, assessment-validity, benchmark]
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
 
-GradeBench đặt ra một câu hỏi hẹp nhưng hữu ích về [[automated-assessment|chấm điểm tự động]]: với một câu trả lời viết tay của sinh viên, rubric của giảng viên, một lời giải tham chiếu và các mục rubric mà giảng viên thực sự đã chọn, liệu một mô hình tiên phong có chọn đúng những mục đó không? Nhãn vàng là các lựa chọn rubric thực tế của giảng viên và trợ giảng từ các bài thi và bài kiểm tra, không phải đầu ra của mô hình được chấm lại.
+GradeBench đặt ra một câu hỏi hẹp nhưng hữu ích về [[automated-assessment|chấm điểm tự động]]: với một câu trả lời viết tay của sinh viên, [[rubrics|rubric]] của giảng viên, một lời giải tham chiếu và các mục rubric mà giảng viên thực sự đã chọn, liệu một mô hình tiên phong có chọn đúng những mục đó không? Nhãn vàng là các lựa chọn rubric thực tế của giảng viên và trợ giảng từ các bài thi và bài kiểm tra, không phải đầu ra của mô hình được chấm lại.
 
 ## Bạn có thể làm gì với nó
 

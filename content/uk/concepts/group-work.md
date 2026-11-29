@@ -1,7 +1,7 @@
 ---
 title: Групова робота
 created: "2026-10-13T21:30:00-04:00"
-updated: "2026-11-29T14:08:50-05:00"
+updated: "2026-11-29T16:15:32-05:00"
 type: concept
 foundations: [academic-integrity, agency]
 pedagogy: [collaborative-learning]
@@ -12,7 +12,7 @@ audience: [instructors, learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/group-work
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-11-29T15:45:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:

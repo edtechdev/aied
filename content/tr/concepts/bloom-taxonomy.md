@@ -1,7 +1,7 @@
 ---
 title: Bloom Taksonomisi
 created: "2026-11-21T04:00:00-05:00"
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-11-29T16:17:29-05:00"
 type: concept
 research_method: [literature review]
 foundations: [theories-and-frameworks, learning-design, curriculum-design, critical-thinking]
@@ -17,6 +17,10 @@ source_updated: "2026-11-26T03:25:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -76,6 +80,13 @@ Paralel bir hat, tasarım sorusunu doğrudan ölçer. [[llm|LLM'ler]] için Bloo
 - **Yalnızca ürünü değil süreci değerlendirin.** Ürün makine üretimi olabiliyorsa, değerlendirilebilir kanıt öğrencinin uyguladığı sorgulamaya, uyarlanmaya ve yönlendirmeye kayar.
 - **Sözlüğü koruyun, merdiveni bırakın.** Altı düzey, amaçlanan talep için yararlı ortak bir dil olmaya devam eder; alttan üste katı dizi, YZ'nin savunulamaz kıldığı parçadır.
 - **Uygun olduğu yerde analitik bir mercek olarak kullanın.** Devredilen işi düzeye göre kodlamak, öğrenenlerin bir sisteme ne devrettiğini betimleyebilir — lisans öğrencilerinin en çok Oluşturma düzeyinde dışarı aktardığı gibi — ancak kodlar öğrenmeyi değil davranışı betimler ([[student-cognitive-offloading-ai-higher-ed-2026|Piatnitckaia et al., 2026]]).
+
+## Kanıtın zayıf olduğu yerler
+
+- **Sınıflandırıcı çalışmaları tek madde bankası kullanır.** Bozulma bulguları kendi çalışmaları içinde güçlüdür ve birçok konu alanında yinelenmemiştir.
+- **Zorluk bulgusu matematikten gelir.** 265 dört seçenekli madde boyunca açıklanan varyansın %5'inin altında olması, tek bir sınav sisteminden çıkan keskin bir sonuçtur, her disiplin hakkında genel bir yasa değildir.
+- **Henüz tasarım denemesi yok.** Ters diziler, önce ürün odaklı yeniden dönüş ve Bloom ile uzlaşık kontrol tek tek vakalarda savunulmuş ya da gösterilmiştir; hiçbiri geleneksel biçimde sıralanmış bir dersle karşılaştırılmamıştır.
+- **Uzlaşı çalışmaları öğrenenleri değil yargıçları ölçer.** Orta düzeydeki değerlendiriciler arası uzlaşı, etiketlerin uzmanlar arasında tartışmalı olduğunu söyler; öğrencilerin görevle ne yaptığı hakkında hiçbir şey söylemez.
 
 ## Yaygın yanlış anlamalar
 

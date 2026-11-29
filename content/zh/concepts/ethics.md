@@ -1,7 +1,7 @@
 ---
 title: 伦理
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-11-29T16:15:12-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, institutional-ai-policy]
 type: concept
 foundations: [academic-integrity, ai-literacy]
@@ -72,11 +72,12 @@ connected_notebooks:
 - **使用的增长快于伦理共识。** 在一个美国[[teacher-education|师范教育]]项目的四个学期中，学生的 GenAI 使用从 57% 升至 83%（备考）与从 44% 升至 76%（学习），而“不确定”的伦理回应稳步上升，且使用者比非使用者把其学术用途评为更合乎伦理（[[longitudinal-ai-usage-ethics-policy-teacher-education-2026|Parker 等人（2026）]]）。
 
 **伦理是该领域的核心，却很少作为结果。**在一项对 394 项生成式 AI 高等教育研究的范围综述中，伦理与学术诚信是被针对得最少的结果之一，且治理实践被低报（[[mapping-genai-higher-ed-scoping-review|Lin 等人（2026）]]）。
+
 - **规范框架不可互换。** 在 151 名西班牙本科生中，道德公平是打算在备考中使用大语言模型的必要条件（d = 0.338）却不是充分预测因子，而后果主义（β = 0.350）与义务论（β = 0.329）判断则是 — 学生应用若干规范框架（[[ethical-conditions-llm-exam-preparation-2026|Pérez-Portabella 等人（2026）]]）。
 - **一个共享的多维结构。** [[bilgic-sever-ethical-dimensions-ai-higher-ed-2026|Bilgiç 与 Sever]]的六个主题 — 横跨数据伦理、算法伦理与教学伦理 — 形成一个从基本原则（透明、问责、公平、自主）到行为结果的互联因果链，强调负责任的人工智能使用既取决于清晰的机构路线图，也取决于个人觉察。
 
 - **伦理显著性随教育层级上升。** [[licardo-students-ethical-challenges-genai-2026|Licardo 与 Šindić（2026）]]调查了 1,299 名横跨小学、中学与高等教育的斯洛文尼亚学生，发现对 GenAI 伦理挑战的感知重要性随层级单调上升。自评的 AI 知识与熟悉度没有增加任何可检测之物，因此组织伦理关切的是层级轴，而不是既有知识。
-伦理问题随信任的增长而增多，而不是阻碍信任：对已经依赖该模型的职前教师而言，作者身份与问责变得更加紧迫。该研究把这种不适读作伦理判断的发展，因此关于"谁设计了什么"的不确定性上升，标志着伙伴关系中的一个阶段，而不是对采用的抗拒（[[chimwayange-teacher-genai-partnership-design-technology-2026|Chimwayange，2026]]）。
+- 伦理问题随信任的增长而增多，而不是阻碍信任：对已经依赖该模型的职前教师而言，作者身份与问责变得更加紧迫。该研究把这种不适读作伦理判断的发展，因此关于"谁设计了什么"的不确定性上升，标志着伙伴关系中的一个阶段，而不是对采用的抗拒（[[chimwayange-teacher-genai-partnership-design-technology-2026|Chimwayange，2026]]）。
 
 ## 从原则到机构治理
 

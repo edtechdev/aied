@@ -1,7 +1,7 @@
 ---
 title: Teknoloji Benimseme Modelleri
 created: "2026-10-14T21:35:00-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-11-29T16:17:29-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, technology-acceptance-model]
@@ -14,6 +14,10 @@ source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -93,9 +97,9 @@ Planlı Davranış Kuramı gibi inanış çerçevelerinin yanına paralel öngö
 - **Öğretmenler için kabul kaldıraçları olarak [[explainable-ai|açıklanabilirlik]] ve alan uygunluğu:** Otomasyona güven kuramını öğretmenlerin YZ önerilerini kabulüne uyarlayan çalışmada [[xai-teachers-trust-edtech-recommendations-2026|Feldman-Maggor ve ark. (2025)]], (açıklanabilir YZ tarafından yükseltilen) anlaşılabilirliğin bir YZ gruplama aracına olan güven ve kabulle pozitif biçimde ilişkili olduğunu ve [[curriculum-design|müfredat]] dilindeki alan odaklı açıklamaların veri odaklı öznitelik önemliliği açıklamalarını üç başlığın tümünde geride bıraktığını bulmuştur. Kabul ayrıca [[pedagogy|pedagojik]] uyum ve iş yükü azaltma potansiyeliyle yönlendirilmiştir — standart TAM/UTAUT yapılarının nadiren yakaladığı, güvenin ötesinde durumsal faktörler; bu, benimseme modellerini bağlam ve açıklanabilirlikle genişletme savını pekiştirir.
 - **Öğretim materyalleri düzeyinde ölçülen kabul (2026).** [[age-tiered-ai-literacy-guidebooks-2026|Wang, Chuang ve Wu (2026)]], 794 [[k-12]] öğrenci ve 37 öğretmenin kullandığı yaşa göre kademelenmiş iki YZ okuryazarlığı kılavuzu için Performans Beklentisi, Çaba Beklentisi, Algılanan Oyunsallık ve Davranışsal Niyeti işlemsel hale getirmiş; dört faktörlü yapıyı örneklem bölünmüş EFA ve CFA ile doğrulayarak 9-12 ve 13-18 sürümleri arasında ölçüm değişmezliğini desteklemiştir. Daha genç öğrenenler dört yapının tümünde daha yüksek düzeyler bildirmiş; oyunsallık her iki kohortta da niyetin en güçlü eşdizimlisi olmuştur — genç grupta standardize oyunsallık-niyet katsayısı 1,00’ı aşmakta ve iki yapı arasındaki HTMT ,950 olmuştur. Yazarlar bunu devasa bir etki değil, yapı çakışması ve olası bir baskılama olarak okurlar; materyallere uygulanan kabul enstrümanlarının ampirik olarak birbirine dolaşmış faktörler üretebileceğini ve yapısal yorumu karmaşıklaştırabileceğini hatırlatan yararlı bir not.
 
-Temiz bir arayüz avantajı bile niyeti harekete geçirmeyebilir: 18-25 yaş arası yetişkinler bir üniversite programı bilgisini ya bir dayanaklı [[conversational-ai|sohbet robotundan]] ya da programın web sitesinden aradığında, her algısal ölçüt sohbet robotunun lehine çıkmış ama onu tekrar kullanmaya ilişkin davranışsal niyet farklılaşmamıştır; teknolojiye hazır bulunuşluğun avantajın büyüklüğünü düzenlediği ve en az rahat olan kullanıcıların en az kazanç elde ettiği görülmüştür ([[ai-conversational-interfaces-information-seeking-2026|Goebert ve ark., 2026]]).
+22 öğretim üyesiyle iki dalgalı bir görüşme çalışmasında, YZ hakkında daha fazla şey öğrenmek bazılarını daha kabul edici değil daha temkinli yaptı; bu, modelin deneyimden kullanım kolaylığına doğru varsaydığı yönü tersine çevirir ([[stalboerger-faculty-perceptions-2026|Stalboerger ve ark., 2026]]).
 
-Temiz bir arayüz avantajı bile niyeti harekete geçirmeyebilir: 18-25 yaş arası yetişkinler bir üniversite programı bilgisini ya bir dayanaklı sohbet robotundan ya da programın web sitesinden aradığında, her algısal ölçüt sohbet robotunu lehine çıkarmış ama onu tekrar kullanmaya ilişkin davranışsal niyet farklılaşmamıştır; teknolojiye hazır bulunuşluğun avantajın büyüklüğünü düzenlediği ve en az rahat olan kullanıcıların en az kazanç elde ettiği görülmüştür ([[ai-conversational-interfaces-information-seeking-2026|Goebert ve ark., 2026]]).
+Temiz bir arayüz avantajı bile niyeti harekete geçirmeyebilir: 18-25 yaş arası yetişkinler bir üniversite programı bilgisini ya bir dayanaklı [[conversational-ai|sohbet robotundan]] ya da programın web sitesinden aradığında, her algısal ölçüt sohbet robotunun lehine çıkmış ama onu tekrar kullanmaya ilişkin davranışsal niyet farklılaşmamıştır; teknolojiye hazır bulunuşluğun avantajın büyüklüğünü düzenlediği ve en az rahat olan kullanıcıların en az kazanç elde ettiği görülmüştür ([[ai-conversational-interfaces-information-seeking-2026|Goebert ve ark., 2026]]).
 
 ## Sınırlar ve genişlemeler
 

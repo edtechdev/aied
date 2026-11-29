@@ -2,7 +2,7 @@
 connected_resources: [clarity, pedagogical-promptbook, snorkl]
 title: Geri Bildirim
 created: "2026-10-14T21:30:00-04:00"
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-11-29T16:17:29-05:00"
 type: concept
 assessment: [ai-feedback-quality, assessment, automated-assessment, feedback, feedback-literacy, formative-assessment, peer-assessment]
 connected_faqs: [developing-ai-tutor, ai-feedback-at-scale]
@@ -12,6 +12,10 @@ source_updated: "2026-11-22T14:15:40-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -91,7 +95,13 @@ YZ geri bildirimi birbirinin oyununu yükselten üç önemli yönde değiştirir
 
 - **[[personalized-learning|Kişiselleştirme]] bir önyargı vektörüdür.** Sekizinci sınıf kompozisyonları sabit tutulduğunda, dört LLM ırk, dil veya engellilik açısından işaretlenmiş öğrenciler için aşırı övgü dolu geri bildirim verdi ve eleştiriyi geri tuttu — dolayısıyla bir geri bildirim sistemine hangi öğrenci niteliklerinin beslendiği bir adalet kararıdır, tarafsız bir karar değil ([[marked-pedagogies-linguistic-bias-writing-feedback|Tan, Phalen & Demszky (2026)]]).
 
+- **Açıklamalar güvenilmemeli, sınanmalıdır.** Ölçüt temelli öğretim niteliği puanlamasında, modelden bağımsız SHAP atıfları LLM tarafından üretilen gerekçelerden daha sadık çıkmıştır: en üst sıradaki cümleleri silmek tahminleri daha tutarlı biçimde kaydırmış ve SHAP mimariler arasında aktarılabilmişken LLM öz açıklamaları aktarılamamıştır ([[shap-llm-rationales-teaching-quality-assessment|Bueno ve ark., 2026]]).
+
 - **Öğrenenden gelen değerlendirme talepleri.** YZ geri bildirimi hatalı veya uydurma olabileceğinden, öğrenciler buna [[trust|güven]] edip edip üzerine hareket etmeyeceğine karar vermek zorundadır. [[feedback-literacy|Geri bildirim okuryazarlığı]] ve [[trust-calibration|güven kalibrasyonu]] ile kritik hale geldiği yer burasıdır: [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]], yalnızca geri bildirim okuryazarı olan öğrencilerin YZ geri bildirimini [[self-regulated-learning|öz düzenlemeli öğrenme]] kazanımlarına dönüştürdüğünü gösterirken, [[llm-fallacy-misattribution|the LLM fallacy]] öğrencilerin YZ geri bildirimini kendi yetkinliklerine fazla mal edebileceğini yakalar.
+
+- **Yararlılık ve yetke ayrı hükümlerdir.** Yazılarının ChatGPT tarafından puanlandığı söylenen on üç lisans öğrencisi geri bildirimi açık ve yararlı bulmuştur, ancak neredeyse hepsi bu yargıyı sistemi notlandırıcı olarak kabul etmekten ayırmıştır; bu iki hükümlü güven ayrımı, şeffaflığı bir öğretim müdahalesi hâline getirir ([[student-perspectives-ai-writing-grading-2026|AlGhamdi, 2026]]).
+
+- **Makine taslağına ölçüt eleştirisi yargıcı inşa eder.** İkinci sınıf bir psikoloji değerlendirmesinde öğrenciler, ChatGPT ile üretilmiş bir basın bültenini revize etmeden önce notlandırma ölçütüne karşı puanlamıştır; %94'ü amaç ve yöntem kapsamını geçer düzey ya da daha düşük bulurken %92'si üslubunu geçerli saymış ve erken ölçüt etkileşimi daha iyi metin revizyonlarını öngörmüştür (d = 0,36) ([[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond ve Nicholls, 2025]]).
 
 - **Geri bildirim okuryazarlığı kullanımla kurulur, demografik verilerle değil.** 486 İngilizceyi yabancı dil olarak öğrenen lisans öğrencisinde, yalnızca YZ aracı kullanım sıklığı YZ geri bildirim okuryazarlığını öngördü (β = 0.29) — bölüm veya öğrenim yılı değil — dolayısıyla YZ aracılı geri bildirime erişimi iskelelemek, bir tasarım sorusu kadar bir [[equity-in-ai-education|eşitlik]] sorusudur ([[liu-deris-ai-feedback-literacy-uptake|Liu & Deris (2025)]]).
 
@@ -129,6 +139,9 @@ Geri bildirim araştırması, her biri kendine özgü geri bildirim dinamikleri 
 - **Toplayıcı geri bildirim**, [[summative-assessment|summative assessment]] bağlı geri bildirimdir — ünite sonu sınavları, [[oral-assessment|oral exams]] ve gözetimli/kapalı kitap sınavları. YZ çağında toplayıcı ortam, YZ direncinin en çok önemli olduğu yerdir (bkz. [[summative-assessment|Toplayıcı değerlendirme]]): gözetimli bir sözlü sınav veya kapalı kitap değerlendirmesine ilişkin geri bildirim gerçek öğrenmeyi sınar, oysa YZ destekli ödevlere ilişkin geri bildirim şişirilebilir. [[fenton-oral-exams-ai-authentic-assessment-2025|Oral assessments]], geri bildirim anını canlı ve etkileşimli bir diyaloğa dönüştürür — geri bildirim anında, konuşma diline yakın ve değerlendirmenin kendisinden ayrılmaz hale gelir; işte bu yüzden YZ ikamesine direnirler.
 - **Akran geri bildirimi** sosyal bir katman ekler — [[peer-assessment|peer feedback]] geri bildirim okuryazarlığını geliştirir ve giderek YZ ile güçlendirilir ([[becerra-aicofe-feedback-2026|AI peer feedback]], [[irwin-muller-efl-peer-feedback-literacy|GenAI in EFL peer feedback]]). Bununla birlikte akran geri bildirimi, yalnızca gerçekten iletilen kadar iyidir: bir dönem boyunca süren alan deneyinde, akran geri bildirimi verilen öğrencilerin üçte ikisinden azı hiç metinsel geri bildirim almadı ve iletilenlerin çoğu hedefe yönelik olmayan övgüydü — dolayısıyla bireysel GPT-4 geri bildirimi güvenilmez akranların yerini aldığında, öğrenciler en yüksek katılımı sürdürdü ve en büyük içerik [[learning-gains|learning gains]] kaydetti ([[gpt4-feedback-student-activation-2026|Geschwind et al., 2026]]); bu, YZ’nin üstünlüğünün doğuştan bir üstünlük değil bir *güvenilirlik* avantajı olduğunun kanıtıdır.
 - **İstek metniyle iskeleleme, GenAI’yı bir geri bildirim kolaylaştırıcısına dönüştürür.** [[chang-genai-peer-feedback-collaborative-argumentation-2026|Chang et al. (2026)]], akran geri bildirimi için yapılandırılmış istek metinleri (bağlam, hedef, rol) verilen öğrencilerin daha fazla açıklama ve öneri ürettiğini ve yalnızca bu grubun itiraz verileriyle ve karşı görüşü ele almada öne çıktığını buldu.
+
+- **Revizyon yollarını karşılaştırmak duruşu görünür kılar.** 168 tartışmacı makale üzerine bir değerlendirme (appraisal) analizi, akran geri bildirimi revizyonlarının daha daraltıcı hâle geldiğini, YZ revizyonlarının ise dengeli bir Daralt/Genişlet karışımını koruduğunu bulur; böylece ikisini art arda yürütmek öğrencilere her birinin karşıt görüşleri nasıl ele aldığını gösterir ([[zhao-ji-appraisal-human-ai-revisions-2026|Zhao ve Ji, 2026]]).
+
 - **Otomatik geri bildirim** iletişimi ölçekler — kompozisyon puanlamasından kısa cevap puanlamasına kadar [[automated-assessment|automated scoring and feedback]]. [[yin-arthur-ai-teaching-assistant-engineering-econ-2026|Arthur (Yin et al. 2026)]] bunu yapılandırılmamış [[quantitative-research|quantitative]] problemlere taşıyor: soru başına bir [[machine-learning|XGBoost]] teşhis omurgası, öğrencilerin gönderdiği sayısal cevaplardan rubrikle etiketlenmiş hataları çıkarır ve bunları doğal dil geri bildirimine dönüştürür; diyaloga dayalı bir düzen ise yalnızca güven düşük olduğunda ara adımları ister — geri bildirim doğruluğunu öğrencilerden istenen yük ile dengeleme.
 - **Otomatik yazma değerlendirmesi, ölçülebilir bir maliyeti olan bir iletişim tarafı aracıdır.** 2019–2024 yıllarına ait 50 ampirik çalışmanın bir incelemesinde, otomatik yazma değerlendirmesinin 25 çalışmada dil bilgisi, noktalama ve cümle kurulumunu iyileştirdiği ve 15 çalışmada öğretmenlerin mekanik düzeltme iş yükünü azalttığı; argüman, tutarlılık ve organizasyon için zaman açtığı görüldü; kazanımlar yalnızca araçlar yapılandırılmış taslak ve revizyon döngülerinin içinde yer aldığında sürdü, ağır bağımlılık daha zayıf [[critical-thinking|critical thinking]] ve [[creativity|yaratıcılıkla]] ilişkilendirildi ve araçlar standartlaştırılmış İngilizce normlarını yeniden üretti; İngilizceyi yabancı dil olarak kullananlar bunu kendi retorik gelenekleriyle uyumsuz bildirdi ([[ai-powered-writing-feedback-awe-review-2026|Gres et al., 2026]]).
 

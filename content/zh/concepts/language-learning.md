@@ -2,7 +2,7 @@
 connected_resources: [mglearn]
 title: 语言学习
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T14:06:35-05:00"
+updated: "2026-11-29T16:15:33-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -85,15 +85,18 @@ connected_articles: [chatbots-oral-proficiency-efl-systematic-review, student-ai
 
 - **关注 AI 输出的语用错误，而不仅是语法错误。** 五门在线语言教学方法中的教师指出语用盲区，即 AI 输出语法正确但在语气、正式程度或文化上错误（[[ai-ethics-tensions-online-pedagogy-2026|Baoyi and Khan (2026)]]）。
 - **在 ASR 支持的口语中优先反馈质量而非数量。** [[asr-english-speaking-feedback-metacognition-2026|Chen et al. (2026)]] 发现，准确的错误纠正与结构化反思任务改善大学英语口语中的 [[feedback|反馈]] 内化与反思行为，而频繁的 ASR 使用与识别准确率只在部分程度上提升动机或反思——技术精度本身不能驱动更深的认知参与，语言水平调节收益（更强的学习者更有效地内化反馈）。这论证了教学上合理的反馈（如发音解释而非简单错误标记）、支架式反思与按水平区分的支持。
+
 - **先给线索，再给纠正。** 一项"纠正前给线索"的 ChatGPT 任务，让学习者从引导性提示中推断修正而非接受直接纠正，降低了认知负荷并支持个性化修改——但收益主要对已有足够[[prior-knowledge|先备知识]]的学习者成立（58 名学生，CEFR A1–B1）（[[lukesova-clue-before-correction-2026|Lukešová & Jennings (2026)]]）。
 - **提供将差异定位到可察觉之处的[[speech-and-voice-technologies|发音反馈]]。** Profy 从大体未标注的语音中学习水平，并显示学习者*在何处*偏离母语者分布；其前后可懂度置信区间不重叠，不同于引出模仿基线——证据表明模仿练习可以在没有专家评分者的情况下得到支持（[[ai-guided-learning-audiovideo-2026|Kawamura (2026)]]）。
 - **把转录渠道当作第二信号，而不是替代品。** 在一个 CEFR 平衡的学习者语料上，一个 WavLM 音频分类器胜过读转录的零样本 GPT-4o 分类器，因此第一语言的词汇痕迹是真实的，但弱于发音、节奏与语调（[[acoustic-lexical-native-language-identification-learners-2026|Uluslu 等（2026）]]）。
 - **支持学习者对 AI 辅助学习的心理适应。** [[wu-psychological-adaptation-ai-japanese-learning-2026|Wu (2026)]] 跟踪一学期内的日语学习者，发现他们按技术压力与韧性的平衡分入适应不良、适度与积极三种适应画像，多数学习者逐渐转向积极适应，并报告更高的 [[self-efficacy|自我效能]] 与更低的倦怠——这是设计 AI 中介语言练习的信号：要管理技术压力，而不仅是工具可得。
 - **警惕评分与反馈对学习者的偏见。** [[ai-scoring-language-bias-physics|AI 评分]]可能惩罚非母语模式；[[genai-linguistic-diversity-academic-writing|语言多样性研究]]警告 AI 偏向标准英语——使用自参照或人工审核的评价。
 - **支持全谱系的学习者。** [[dyslexlens-dyslexic-learners-ai|阅读障碍与无障碍研究]]与 [[culturally-relevant-pedagogy|文化回应性]]设计（[[ai-tools-arab-english-classrooms|阿拉伯语—英语情境]]）表明，AI 必须适应多样的学习者需求，而不能假定其普适。
+
 - **被排除的不只是评分，还有基础设施。** 孟加拉语占全球网络内容不到 0.5%，英语与孟加拉语训练词元之比为 67:1 的赤字，城乡连接差距为 36.5% 对 71.4% 的互联网普及率，因此母语化、离线优先的设计是准入的前提而非便利（[[structural-silence-underrepresented-language-ai-2026|Roy and Roy (2026)]]）。
 - **教育者看重生成式 AI 于备课工作，而非课堂实时使用。** 一项 [[li-language-educators-genai-review-2026|对 23 项研究的 PRISMA 系统综述]]（Li et al. 2026）发现，语言教育者最看重生成式 AI 于幕后准备——[[curriculum-design|备课]]、材料制作与写作支持/反馈——但对直接的、面向课堂的实施仍存犹豫，反映出"原则上认同 AI"与"课堂上实际使用"之间的理论—实践差距。采纳受专业身份、教学法、技术、[[governance|制度]]与 [[academic-integrity|学术诚信]] 因素塑造，教育者从不采纳到全面整合分布于一个连续谱上；态度往往随接触从最初的不安演变为自信的、有选择的使用。
 - **培养语言教师的 [[ai-literacy|AI 素养]]。** [[governing-unseen-ai-literacy-language-teachers-2026|系统综述]]发现，语言教师的 AI 素养是一个关键缺口——在工具采纳之外投资教师 [[educational-development|专业发展]]。随着 AI 重塑语言教育，AI 素养对教师批判性参与该技术也至关重要：面向语言 [[teacher-education|教师教育]]开发了教师 AI 素养量表（TAILS），将 ED-AI 六维框架（知识、评价、协作、情境化、[[agency|自主性]]、[[ethics|伦理]]）操作化，并以职前英语语言教师验证。
+
 - **高压力双语任务中的四种互动画像。** [[student-ai-interaction-consecutive-interpreting-2026|Kuang, Li and Weng (2026)]] 用眼动、笔迹与语音记录对 22 名口译学员开展研究，显示学生在 AI 输出与自身笔记之间以四种不同方式分配注意力——深度投入者、快速扫描者、传统者与频繁切换者——且 58.3% 的阶段级观察在理解与产出两个阶段之间改变画像。只有理解阶段的模式预测产出质量，而 AI 使用最重的组群在表达流利度与目标语质量上得分最低，这为教学习者描述与反思自身策略、而非规定一种工具使用方式提供了依据。
 - **围绕成本与连接安排完整的四技能循环。** [[llmersion-local-first-language-learning-2026|Guo et al. (2026)]] 发布 LLMersion-1，一个本地优先的原型，在学习者自己的文档上以消费级硬件完成听、读、说、写四项技能——1B 的辅导者量化为 808 MB，整个常驻栈不到 4 GB——并把五年每日练习的电费定为约 \$18，而云订阅为 \$1,200。未报告学习者结果，且发音反馈仅为音段级。
 - **关于聊天机器人口语增益的证据随特征而不均衡。** 在这一问题上唯一的系统综合中，2021 至 2024 年的十项研究最可靠地改善了范围与可懂度，而连贯性只被考察过一次、互动几乎从未被考察；十项中有四项只报告了一个整体性分数（[[chatbots-oral-proficiency-efl-systematic-review|Soriano-Gonzalez 与 Belda-Medina（2026）]]）。
@@ -102,9 +105,9 @@ connected_articles: [chatbots-oral-proficiency-efl-systematic-review, student-ai
 
 Zhang、Aubrey、Wu 与 Chiu 对 48 项对照研究（N = 5196）的综合发现，生成式 AI 的收益取决于配置而非在场与否。反馈与评价用途产生的效应最大（g = 1.15），而教学整合为 g = 0.28；学习者主导的模式（g = 0.92）优于自主运行的模式（g = 0.34）。阅读未见显著效应，口语的名义 g = 1.48 在剔除三个极端离群值后降至 g = 0.65（[[zhang-genai-l2-learning-meta-analysis-2026|Zhang 等，2026]]）。
 
-- **就书面准确性而言，没有可检出的优势。** [[monteros-contreras-hybrid-feedback-efl-ecuador-2026|Monteros Campues 与 Contreras-Falcones（2026）]]在六周、41 名 A2 写作者中发现，ChatGPT 加教师反馈相对于仅教师反馈没有可检出的优势。两组都接受了教师中介，且区间很宽，因此该结果既不能确立等价，也不能确立不存在收益。
+聊天机器人的教学价值是被整体评判的。一项针对 533 名泰国职前教师、在职教师与大学讲师的心理测量学评价，为游戏化的、专门用途的 L2 读写聊天机器人开发了一个 47 题的设计特征池，随后筛减为暂定的 39 题（[[wiboolyasarin-ai-chatbots-l2-literacy-2026|Wiboolyasarin 等人，2026]]）。一个可解释的三成分结构——自适应且融入课堂的支持、游戏化的动机与进度追踪，以及教学上丰富且文化相关的内容——与极高的因子相关（0.883–0.926）并存，且未通过区分效度检验。双因子模型拟合最佳：教育者评判的是对教学设计质量的宽泛总体感知，加上较小的领域特定成分，因此三个领域组织的是设计优先级，而不是已验证的子量表。该工具是暂定的，在用于评价之前需要独立验证。
 
-- **聊天机器人的教学价值是被整体评判的。** 一项针对 533 名泰国职前教师、在职教师与大学讲师的心理测量学评价，为游戏化的、专门用途的 L2 读写聊天机器人开发了一个 47 题的设计特征池，随后筛减为暂定的 39 题（[[wiboolyasarin-ai-chatbots-l2-literacy-2026|Wiboolyasarin 等人，2026]]）。一个可解释的三成分结构——自适应且融入课堂的支持、游戏化的动机与进度追踪，以及教学上丰富且文化相关的内容——与极高的因子相关（0.883–0.926）并存，且未通过区分效度检验。双因子模型拟合最佳：教育者评判的是对教学设计质量的宽泛总体感知，加上较小的领域特定成分，因此三个领域组织的是设计优先级，而不是已验证的子量表。该工具是暂定的，在用于评价之前需要独立验证。
+就书面准确性而言，[[monteros-contreras-hybrid-feedback-efl-ecuador-2026|Monteros Campues 与 Contreras-Falcones（2026）]]在六周、41 名 A2 写作者中发现，ChatGPT 加教师反馈相对于仅教师反馈没有可检出的优势。两组都接受了教师中介，且区间很宽，因此该结果既不能确立等价，也不能确立不存在收益。
 
 ## 常见误解
 

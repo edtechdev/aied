@@ -33,7 +33,7 @@ connected_concepts: [academic-integrity, metacognition, writing-education, self-
 
 ## Bạn có thể làm gì với nó
 
-Giáo viên có thể xem báo cáo của một sinh viên hoặc tải hàng trăm báo cáo cùng lúc từ bảng điều khiển giáo viên, và sinh viên có thể xem báo cáo của chính mình và [[metacognition|phản tư]] về chúng. Nó hoạt động trong Google Docs qua một tiện ích trình duyệt, trong không gian viết của chính dự án, và trong các trình soạn thảo của LMS như Canvas, với tích hợp LTI có sẵn; một báo cáo cũng có thể được tải về dưới dạng PDF và đưa lên bất kỳ nền tảng nào. Dự án công bố các câu hỏi phản tư để hướng dẫn sinh viên tự rà soát, hướng dẫn đọc các mẫu sử dụng AI, và hướng dẫn cho giáo viên.
+Giáo viên có thể xem báo cáo của một sinh viên hoặc tải hàng trăm báo cáo cùng lúc từ bảng điều khiển giáo viên, và sinh viên có thể xem báo cáo của chính mình và [[reflection|phản tư]] về chúng. Nó hoạt động trong Google Docs qua một tiện ích trình duyệt, trong không gian viết của chính dự án, và trong các trình soạn thảo của LMS như Canvas, với tích hợp LTI có sẵn; một báo cáo cũng có thể được tải về dưới dạng PDF và đưa lên bất kỳ nền tảng nào. Dự án công bố các câu hỏi phản tư để hướng dẫn sinh viên tự rà soát, hướng dẫn đọc các mẫu sử dụng AI, và hướng dẫn cho giáo viên.
 
 ## Dành cho ai
 

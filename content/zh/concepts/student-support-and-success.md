@@ -1,7 +1,7 @@
 ---
 title: 学生支持与成功
 created: "2026-10-01T20:31:35-04:00"
-updated: "2026-11-29T14:06:35-05:00"
+updated: "2026-11-29T16:15:39-05:00"
 type: concept
 foundations: [ai-education, human-ai-collaboration]
 pedagogy: [help-seeking, student-experience, student-engagement]
@@ -63,13 +63,13 @@ connected_articles: [cefa-ai-learner-support-review-2026, mata-sustaining-ai-ena
 
 **学业指导与学业规划。** 课程与成绩预测提供规划所需输入——一个模型联合预测学生将选哪些课程以及会取得什么成绩（[[trace-course-grade-prediction-2026|Savala（2026）]]），另一个模型以内在可解释的决策树预测大型在线编程课程中模块层面的进度（[[zhang-ml-student-progress-programming-2026|Zhang、Jeffries 与 Koprinska（2026）]]）。转学分本身就是一个指导问题：CourseGraph 把课程内容建模为知识图谱，以评估流动学生的外部课程等效性（[[coursegraph-cs-course-comparison-2026|Nijdam 等（2026）]]）。在机构层面，一项对 155 项高等教育中 AI 与服务交付研究的综述发现，学习分析是最常见的应用，有 46 项研究（29.7%），超过聊天机器人与虚拟助手的 31 项（20.0%）和预测性分析的 29 项（18.7%）（[[ai-higher-ed-service-delivery-systematic-review-2026|Nyamboga（2026）]]）。
 
-**转介与支持分配。** 预测不是方案，二者之间的鸿沟正是本领域最尖锐批评所在。SC2R 将其形式化为**可行动性鸿沟（actionability gap）**：只有当风险评分的建议在语义上可行且可被机器检验——受时间、预算、不可更改性与[[usability-research|可用性]]的约束，而不仅仅是模型上有效——它才成为决策支持（[[sc2r-counterfactual-recourse-educational-2026|Le、Abel 与 Laforge（2026）]]）。模型能否良好分配支持在经验上存在争议：面对为 4,500 个合成学生情境推荐支持计划的任务，三个 LLM 表现出对学生需求的敏感度有限，且模型之间差异悬殊（[[lopez-pernas-llm-appropriate-student-support-2026|López-Pernas 等（2026）]]）。
+**转介与支持分配。** 预测不是方案，二者之间的鸿沟正是本领域最尖锐批评所在。SC2R 将其形式化为**可行动性鸿沟（actionability gap）**：只有当风险评分的建议在语义上可行且可被机器检验——受时间、预算、不可更改性与可得性的约束，而不仅仅是模型上有效——它才成为决策支持（[[sc2r-counterfactual-recourse-educational-2026|Le、Abel 与 Laforge（2026）]]）。模型能否良好分配支持在经验上存在争议：面对为 4,500 个合成学生情境推荐支持计划的任务，三个 LLM 表现出对学生需求的敏感度有限，且模型之间差异悬殊（[[lopez-pernas-llm-appropriate-student-support-2026|López-Pernas 等（2026）]]）。
 
 **学业支持的获取。** 面向具体课程的检索系统瞄准的是最不可能开口求助的学生。Beacon 由单一编程模块的审定材料构建，相关性评分很高（89%），多数学生认为它支持而非取代了自己的学习（66.7%），这一结论来自一项仅含 15 名学生和 4 名学者的小型评估（[[course-specific-rag-help-seeking-higher-ed-2026|Zhou 等（2026）]]）。辅导的参与率是另一类问题：一项为期两年的虚拟辅导层[[rct|随机试验]]不得不把参与率与学习分开检验，因为触达到需要支持的学生并不等于提供了支持（[[virtual-tutoring-computer-assisted-learning-takeup-2026|Fryer 等（2026）]]）。
 
 **行政协助。** 领导与管理本身被当作独立的应用领域研究，有一个十域分类法刻画 AI 在教育领导力中的落点（[[sposato-ai-educational-leadership-taxonomy-2025|Sposato（2025）]]）。机构运营的服务还延伸到指导之外的健康领域：一个综合校园福祉框架把预防——改进反馈收集方式——与通过心理健康检测实现的干预结合起来（[[ai-campus-wellbeing-tools|Tang（2026）]]）。证书问题与之相邻：当一个智能体可以替学生完成一门课程时，写着"已修得"的证书便失去意义，这使得完成记录本身成为一个设计问题（[[credentials-carry-evidence-ai-agents-2026|Srivastava（2026）]]）。
 
-**内部助手与公共聊天机器人竞争的是可用性，而不是能力。** 在 Open University 的五项共同设计研究中（315 名学生、20 名教职员工），拟议的 i-AIDA 最强的卖点是全天候访问，得到一项 96 名学生调查中 73% 的认同，而直接使用把需求从 18 名学生中的 9 名提升到 18 名中的 16 名（d = .81）（[[rienties-institutional-ai-assistant-co-design-2026|Rienties 等，2026]]）。学生给它打 7.58 分（满分 10），与其他生成式工具相比，而约 10–15% 的人是出于价值观而非可用性反对，称 AI 辅助的学习稀释了正当的学习。
+**内部助手与公共聊天机器人竞争的是可用性，而不是能力。** 在 Open University 的五项共同设计研究中（315 名学生、20 名教职员工），拟议的 i-AIDA 最强的卖点是全天候访问，得到一项 96 名学生调查中 73% 的认同，而直接使用把需求从 18 名学生中的 9 名提升到 18 名中的 16 名（d = .81）（[[rienties-institutional-ai-assistant-co-design-2026|Rienties 等，2026]]）。学生给它打 7.58 分（满分 10），与其他生成式工具相比，而约 10–15% 的人是出于价值观而非[[usability-research|可用性]]反对，称 AI 辅助的学习稀释了正当的学习。
 
 AI 支持渠道所取代的东西，值得同样的核算。在四项研究中（N = 249、494、743 与 737），对 AI 提供情感支持能力的信念提高了把这种支持卸载给它的意愿，而效应完全经由感知能力传导（总效应 c = 0.83；间接效应 ab = 0.73）（[[shastry-gray-empathy-offloading-2026|Shastry 与 Gray，2026]]）。在一项行为测量上，表示不会卸载的参与者选择了更少的[[empathy|共情]]词，因此把学生导向 AI 福祉渠道，可能以减少人类支持为代价，而[[self-report-measures|自我报告]]显示不出这一点。
 
@@ -120,3 +120,9 @@ AI 支持渠道所取代的东西，值得同样的核算。在四项研究中�
 **"结果阶梯会坍缩：参与就是留存。"** 每一级测量的是不同的东西：选择加入、回应、坚持、完成，而一个项目可以推动较低层级而让较高层级保持不变。把回应比例当作成功来报告，恰恰犯了这个替换错误。
 
 **"公平性关切是停止使用数据的理由。"** 它是谨慎依据分数行动的理由。依据一个预测因子行动可以分配支持，也可以分配怀疑，而风险集中于被模型判得最不利的学生，这使补救成为对使用的治理，而不是放弃测量。
+
+## 聊天机器人与网站：机构信息的两种渠道
+
+学生服务越来越多地通过对话式助手回应问题，而一项 2026 年的随机实验直接检验了这一权衡：299 名 18–25 岁的成年人通过大学网站或一个以项目 PDF 为依据的 GPT-4o 助手，查找五项项目信息。聊天机器人更快（312 秒对 505 秒）、更准确（95.6% 对 78.5%，OR = 7.84），并且在除行为意图之外的每一项感知测量上都评分更高，而行为意图没有差异。（[[ai-conversational-interfaces-information-seeking-2026|Goebert 等，2026]]）
+
+例外恰恰在操作上最重要：在"关于课程免修该联系谁"这个问题上，网站胜出，96.5% 对 85.2%。与具名的人或办公室绑定的信息，仍然是有导航的网站胜过生成式回答的地方，因此助手更适合作为网站之上的一层来部署，而不是它的替代品。

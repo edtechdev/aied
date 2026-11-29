@@ -1,7 +1,7 @@
 ---
 title: 知识图谱
 created: "2026-08-09T16:55:17-04:00"
-updated: "2026-11-29T14:06:35-05:00"
+updated: "2026-11-29T16:15:33-05:00"
 connected_resources: [context-aideatext]
 type: concept
 foundations: [ai-education, curriculum-design]
@@ -55,7 +55,7 @@ connected_articles: [incipit-axiom-grounded-scaffolding-literary-creation-2026, 
 - **图上的算法选择会改变结果。** 在G4L中，通过一个演化知识空间图以贝叶斯知识传播来传播掌握度，产生了 +24% 的测得知识（0.717 → 0.887），而知识空间理论为 +5%，加权距离依赖归纳为 +1%（[[graph-its-adaptive-algorithms-2026|Csépányi-Fürjes 与 Kovács，2026]]）。
 - **[[cognitive-diagnosis|认知诊断]]框架**如 [[xie-hillm-cd-2026|HiLLM-CD]] 用LLM从教育文本构建概念树，免除了人工标注。
 - **以知识图谱增强的辅导：** [[quantum-education-its|ITAS]] 使用一个量子概念知识图谱（带显式的前置关系）来驱动一个多智能体辅导系统，遍历图谱为反直觉材料选择下一个主题。
-- **课程与课程建模：** [[coursegraph-cs-course-comparison-2026|CourseGraph]] 用图表示比较跨院校的CS课程结构；[[learnity-graphs-lifelong-learning-framework-2026|Learnity图]]对[[lifelong-learning|终身学习]]路径进行建模。
+- **课程与课程建模：** [[coursegraph-cs-course-comparison-2026|CourseGraph]] 用图表示比较跨院校的CS课程结构；[[learnity-graphs-lifelong-learning-framework-2026|Learnity图]]对[[lifelong-learning|终身学习]]路径进行建模。课程图也可以为教学本身提供依据：在一个病毒学实验室模块中，助手仅依据该图作答，并在练习层级之间引导学生，重新设计后的班级表现优于未改动的班级，尽管四个组成部分是同时到位的（[[ai-multifactorial-virology-lab-teaching-2026|Liu 等人，2026]]）。
 - **前置关系学习：** [[proprl-prerequisite-relation-learning|ProPrL]] 学习概念间的[[recommender-systems-and-learning-paths|前置关系]]，把知识图谱所编码的边形式化。
 - **可学习的前置关系发现取代专家先验。** [[xu-graph-knowledge-tracing-survey-2026|Xu 等人（2026）]] 的综述综合发现，基于图的追踪器能在训练中从作答数据学习前置结构，取代专家手工设定的先验。GKT 端到端地参数化一个可学习的邻接矩阵，SKT-L 在训练中学习前置关系，PKT 施加 L1 正则以恢复稀疏前置图并以 F1 分数对照真实结构评估，而 PSI-KT 的变分贝叶斯框架推断有向前置图，其与人工标注的前置关系对齐得比基线模型更好。
 - **知识缺口检测：** [[knowledge-gap-detection-ai-tas|知识缺口检测]] 在 AI 助教中用基于图的推理识别学习者在哪些基础概念上存在缺失。

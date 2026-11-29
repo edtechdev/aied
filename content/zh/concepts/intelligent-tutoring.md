@@ -2,7 +2,7 @@
 connected_resources: [deeptutor, openmaic, learnharness, ai-tutor-pro-teaching-assistant-pro]
 title: 智能辅导
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T14:06:35-05:00"
+updated: "2026-11-29T16:15:33-05:00"
 connected_faqs: [ai-agents-support-students-instructors, developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works, making-simulated-students-behave-like-learners]
 type: concept
 pedagogy: [scaffolding]
@@ -67,7 +67,7 @@ AI 辅导涵盖使用人工智能——特别是 [[llm|大语言模型]]与结�
 
 [[llm|LLM]] 的出现为辅导领域带来了一种富有成效的张力。传统智能辅导系统（ITS）提供精确性与透明性——你确切知道系统为何做出某个决定——但缺乏灵活性。LLM 辅导提供自然对话与广博知识，却可能产生幻觉、过度支架化，或完全绕过学习。现代的 [[research-methods-aied|研究]]日益探索**混合方法**，把结构化的 ITS 组件与 LLM 的灵活性结合起来。[[reddig-maclellan-personalized-feedback-llm-2026|Reddig、Arora 与 MacLellan（2025）]] 在 Apprentice Tutor 大学代数 ITS 中具体展示了这一点：在提示中提供 GPT-4 辅导器的界面结构与贝叶斯 [[knowledge-tracing|知识追踪]] 技能估计，把因式分解上的逻辑错误诊断从 40% 提升到 81%（整体错误识别提升到 87.8%），并产出约 66% 针对错误的提示——这直接证明把 LLM 嵌入 ITS 的结构化框架能够约束生成、抑制幻觉式诊断，并产出具备上下文感知的纠正性反馈，尽管仍有约三分之一的提示过于笼统、不正确或直接泄露答案。
 
-- **护栏通常校准到了错误的单位上。** [[muttineni-llm-tutor-cross-session-leakage-2026|Muttineni 等人（2026）]]表明，逐轮与逐会话的检查都会把一个完整解答放给一个改换数字的练习变体，因为作业题的任何数值都不出现在其中；改为按每位学习者、跨会话匹配回复中键入的解答结构，把这种泄露削减了 86% 与 82%，而诚实完成率保持在 98%。
+护栏通常校准到了错误的单位上。[[muttineni-llm-tutor-cross-session-leakage-2026|Muttineni 等人（2026）]]表明，逐轮与逐会话的检查都会把一个完整解答放给一个改换数字的练习变体，因为作业题的任何数值都不出现在其中；改为按每位学习者、跨会话匹配回复中键入的解答结构，把这种泄露削减了 86% 与 82%，而诚实完成率保持在 98%。
 
 把教学法训练进模型是与提示模型不同的另一条路径：LearnLM 将教学法数据混入 Gemini 的 [[llm-training-and-fine-tuning|后训练]]阶段，在教育专家偏好评测中胜过 GPT-4o（+31%）、Claude 3.5 Sonnet（+11%）与基础版 Gemini 1.5 Pro（+13%）；并且由于是共同训练而非事后微调，这些优势在未来的基础模型发布中依然保留（[[learnlm-improving-gemini-learning|LearnLM Team（2025）]]）。
 

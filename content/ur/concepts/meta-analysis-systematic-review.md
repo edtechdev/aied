@@ -8,7 +8,7 @@ research_method: [literature review]
 page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation, meta-analysis-systematic-review, research-methods-aied]
-updated: "2026-11-24T20:00:00-05:00"
+updated: "2026-11-29T16:20:00-05:00"
 translation_of: "concepts/meta-analysis-systematic-review"
 source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
@@ -150,6 +150,8 @@ connected_articles: [edurev-100741-tpack-genai-review, genai-meta-analysis-progr
 6. **غیر تصحیح شدہ موڈریٹر p-value کوئی دریافت نہیں۔** Khodjaev et al. (2026) سات میں سے تین موڈریٹر p < .05 پر غیر تصحیح شدہ بتاتے ہیں، کوئی بھی Holm تصحیح میں نہ بچا، پھر بھی اُن کی بحث اپنے تعلیمی سطح کے مفروضے کو padj = .233 پر تائید یافتہ کہتی ہے ([[khodjaev-genai-outcomes-meta-analysis-2026|Khodjaev et al. (2026)]])۔ تصحیح شدہ قدر بتائیں یا موڈریٹر کو بے اثر بتائیں۔
 
 ## صحت کی دیکھ بھال کے منظرنامے کی تعلیم میں GenAI
+
+- **صحت کی دیکھ بھال کے منظرنامے کی تعلیم میں GenAI کا PRISMA 2020 جائزہ۔** Neto اور ساتھی (2026) نے پانچ ڈیٹا بیس (9 نومبر 2025) میں منظم طریقے سے ہم مرتبہ جائزہ شدہ GenAI مطالعات تلاش کیے، منظرنامے، کیس، مسئلہ اور [[simulation|نقلی]] بنیاد پر صحت کی دیکھ بھال کی تعلیم میں، 1,151 ریکارڈ چھانٹ کر 23 شامل مطالعات تک پہنچے اور اُنہیں [[mixed-methods-research|مخلوط طریقوں]] کے اپرائزال ٹول (MMAT) سے جانچا۔ اُن کی موضوعاتی ترکیب نے [[prompt-engineering|پرامپٹ ڈیزائن]] کو تدریسی تفصیل کے طور پر لنگر بنا کر چھ بین قطعی موضوعات سامنے لائے، اور تصدیق کی معیار بندی، طولی/تقابلی ڈیزائنوں اور کارکردگی کی مقدار بندی میں خلا دستاویز کیے — یہ سخت [[medical-education|شعبے سے مخصوص]] GenAI منظم جائزے کا نمونہ ہے۔
 
 ## عام غلط فہمیاں
 

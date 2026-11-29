@@ -1,7 +1,7 @@
 ---
 title: 生成式人工智能
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T14:08:50-05:00"
+updated: "2026-11-29T16:15:12-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 technology: [intelligent-tutoring, llm, prompt-engineering, rag]
@@ -72,9 +72,7 @@ connected_articles: [genai-learning-motivation-meta-analysis-2026, typology-gene
 
 除这些核心脉络外，近期工作把证据基础延伸到[[governance|制度]]、交互与学科情境。Qin（2026）记录了岭南大学如何把 GenAI 素养制度化为全体本科生的数字博雅转型的一部分。Chang 与 Li（2026）表明学生—AI 对话编码了与学科相关的认知[[student-engagement|投入]]，约 62% 的提示反映高阶认知要求。Neto 及同事（2026）[[meta-analysis-systematic-review|系统综述]]了情境化医疗教育中的 GenAI，发现[[prompt-engineering|提示设计]]起教学规范的作用，但很少与教学框架对齐（34.8%）或以可复现的细节报告（34.8%）。GenAI 还为基于实践的[[teacher-education|教师培训]]驱动学习者角色扮演模拟：[[zhuang-zhang-chatgpt-math-teacher-education-2026|Zhuang 与 Zhang（2025）]]构建了 *Student GPT*，一个模拟[[k-12|初中生]]、持有常见比例推理[[misconceptions|误解]]的定制 ChatGPT 聊天机器人，让职前数学教师获得负担得起、针对内容的诊断学生思维练习——证据表明提示设计（有文献依据的提示可靠地引出目标概念错误，0.98 对 0.40）可以把一个现成的生成模型引导成有用的教学角色。
 
-一项由 GenAI 引导的数学教师专业发展案例研究，以八名来自农村资源匮乏学区的在职教师为对象，让[[bicer-genai-pd-math-creativity-2026|Bicer 等（2026）]]把数学[[creativity|创造力]]、内容知识与教学内容知识作为跨十个模块相互关联的推理来投入，并把功劳归于渐进的支架撤除与模拟学生推理；他们报告的是投入模式，而不是可测量的增益。
-
-一项博士层面的变体把 GenAI 嵌入一段整合的研究与教学序列，而不是一场独立的工坊：在 34 名同时担任大学教师的古巴博士生中，四分之三把一份有记录的课程重设计维持了至少三周，尽管这一自报设计无法把能力增益归因于它（[[idea-model-doctoral-education-genai-2026|Padrón Alvarez 与 Estrada Molina（2026）]]）。
+一项由 GenAI 引导的数学教师专业发展案例研究，以八名来自农村资源匮乏学区的在职教师为对象，让[[bicer-genai-pd-math-creativity-2026|Bicer 等（2026）]]把数学[[creativity|创造力]]、内容知识与教学内容知识作为跨十个模块相互关联的推理来投入，并把功劳归于渐进的支架撤除与模拟学生推理；他们报告的是投入模式，而不是可测量的增益。一项博士层面的变体把 GenAI 嵌入一段整合的研究与教学序列，而不是一场独立的工坊：在 34 名同时担任大学教师的古巴博士生中，四分之三把一份有记录的课程重设计维持了至少三周，尽管这一自报设计无法把能力增益归因于它（[[idea-model-doctoral-education-genai-2026|Padrón Alvarez 与 Estrada Molina（2026）]]）。
 
 对[[li-language-educators-genai-review-2026|语言教育者的系统综述]]（Li 等 2026）发现，教育者最看重 GenAI 的是备课内容工作——教案、材料制作与写作支持——而对课堂实时使用犹豫，担忧集中在[[academic-integrity|学术诚信]]（抄袭与[[assessment-validity|评估效度]]）、职业替代与技术压力；采用受专业认同、教学法、技术、制度与诚信因素塑造，能力缺口映射到 episteme、techne 与 phronesis。
 
