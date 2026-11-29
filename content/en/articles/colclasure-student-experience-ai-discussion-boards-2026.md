@@ -1,7 +1,7 @@
 ---
 title: "Student Experience of AI-Driven Discussion Boards in an Undergraduate Course"
-created: "2026-11-29T13:00:00-05:00"
-updated: "2026-11-29T13:05:00-05:00"
+created: "2026-11-29T07:36:00-05:00"
+updated: "2026-11-29T07:46:00-05:00"
 type: article
 authors: ["Colclasure, B. C.", "Greig, J.", "Ruth, T. K.", "Beasley, V."]
 published: "2026"
@@ -28,7 +28,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Colclasure, Greig, Ruth, and Beasley surveyed 96 undergraduates in a general elective arts and humanities course about their [[student-experience|experience]] of Packback, an AI-driven discussion board platform they had to buy for $49.00 USD. On the User Experience Questionnaire, students rated perspicuity (1.52), dependability (1.22), and efficiency (1.06) positively on a -3 to 3 scale, but were neutral on attractiveness (0.54), stimulation (0.31), and novelty (0.48). Standard deviations of 0.97 to 1.36 mean the averages hide a divided class.
+> **Synthesis:** Colclasure, Greig, Ruth, and Beasley surveyed 96 undergraduates in a general elective arts and humanities course about their [[student-experience|experience]] of Packback, an AI-driven discussion board platform they had to buy for \$49.00 USD. On the User Experience Questionnaire, students rated perspicuity (1.52), dependability (1.22), and efficiency (1.06) positively on a -3 to 3 scale, but were neutral on attractiveness (0.54), stimulation (0.31), and novelty (0.48). Standard deviations of 0.97 to 1.36 mean the averages hide a divided class.
 
 When a required platform sits in front of students for a semester, how does it feel to use, and does that vary by student? The [[online-teaching-and-learning|online discussion board]] is a fair test, because students work there without an instructor present.
 
@@ -45,7 +45,7 @@ When a required platform sits in front of students for a semester, how does it f
 
 ALEC211: Knowledge, Society, and Leadership is a 3-credit, 16-week Arts and Humanities core elective in the Herbert College of Agriculture at the University of Tennessee, Knoxville, taught in Spring 2024 as one in-person section and one asynchronous online section. Students completed eight discussion boards on Packback, posting one open-ended question and two peer replies each; the platform scored posts and gave feedback the instructor could override before grades posted.
 
-Packback was a required purchase at $49.00 USD. Of 100 enrolled students, 97 responded (97%), one declined consent, and 96 complete responses remained: 61 online (63.5%), 35 in person (36.5%), 44 male (45.8%), 50 female (52.1%), 59 agriculture majors (61.5%).
+Packback was a required purchase at \$49.00 USD. Of 100 enrolled students, 97 responded (97%), one declined consent, and 96 complete responses remained: 61 online (63.5%), 35 in person (36.5%), 44 male (45.8%), 50 female (52.1%), 59 agriculture majors (61.5%).
 
 The [[self-report-measures|User Experience Questionnaire]] (Laugwitz et al., 2008) supplied 26 adjective pairs on a 7-point semantic differential coded from -3 to 3. Reliability ran from .80 to .91. T-tests compared scores by gender, modality, academic standing, prior use, and major.
 
@@ -67,7 +67,7 @@ Nothing separated attractiveness or the hedonic scales; the gender gap there ran
 
 - **Instructors.** Treat a neutral enjoyment score as information about the task, not only the tool. Required graded discussion on a paid platform can produce efficient compliance without interest, so the prompts and peer replies have to supply the reason to engage.
 - **Instructional designers.** Ask the usability and the motivation questions separately when piloting. This tool is easy and dependable and adds nothing to the pleasure of the course; only the second half predicts repeat use.
-- **Administrators.** Weigh a required purchase against measured benefit. At $49.00 per student the platform earned positive pragmatic ratings and neutral experiential ones, so "students liked it" will not carry a renewal case.
+- **Administrators.** Weigh a required purchase against measured benefit. At \$49.00 per student the platform earned positive pragmatic ratings and neutral experiential ones, so "students liked it" will not carry a renewal case.
 - **Educational technology developers.** Look at the affective items first. The lowest pairs were enjoyable and exciting, not fast, organized, or clear, which puts the remaining product work on the social side.
 
 ## Limitations

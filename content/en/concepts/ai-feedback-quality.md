@@ -1,7 +1,7 @@
 ---
 title: AI Feedback Quality
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T08:05:00-05:00"
+updated: "2026-11-29T13:40:00-05:00"
 connected_resources: [my-essay-feedback]
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale, checking-whether-educational-ai-works]
 type: concept
@@ -128,6 +128,10 @@ AI feedback quality spans multiple dimensions:
 Architecture can matter more than authorship. [[yap-liu-ai-hybrid-feedback-performance-2026|Yap and Liu (2026)]] had educators author rule-based feedback from criteria, item mappings and performance bands, then used a model only to extend it with feedforward. Students rated that hybrid no differently from fully AI-generated feedback overall, but medium performers preferred the AI-only version and strong performers rated the hybrid higher.
 
 Accountability is a separate dimension: feedback that no educator can explain or defend marks educational thinning, whatever its accuracy (Zagami, 2026). A defensible feedback process therefore needs a named person who can warrant the judgment, not only a model that produced it ([[zagami-connection-requires-refusal-2026|Zagami, 2026]]).
+
+Uptake can move against quality rather than with it. In a learnersourcing platform, a GPT-4o mini assistant produced mostly correct and well-structured peer feedback across 7670 instances, yet only 9% (690) were revised, and the ignored instances scored higher on correctness while weaker specificity and a less positive tone drew revision ([[pozdniakov-ai-peer-feedback-minimal-adoption-2026|Pozdniakov et al., 2026]]).
+
+Revision volume is not a quality proxy. In a twelve-week experiment with 329 students, hybrid AI feedback produced the most revisions at 27.5%, against 21.1% for directive and 12.1% for metacognitive feedback, while time on task, confidence and revised-work quality did not differ significantly across conditions ([[alsaiari-directive-metacognitive-feedback-types-2026|Alsaiari et al., 2026]]).
 
 ## Connection to broader concepts
 

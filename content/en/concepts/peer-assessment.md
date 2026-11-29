@@ -1,7 +1,7 @@
 ---
 title: Peer Assessment
 created: "2026-08-13T17:54:24-04:00"
-updated: "2026-11-22T11:45:00-05:00"
+updated: "2026-11-29T13:40:00-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, group-work-ai]
 pedagogy: [collaborative-learning, metacognition, self-regulated-learning]
@@ -12,6 +12,12 @@ audience: [learners, instructors]
 reviewed_by: [editor]
 connected_concepts: [pedagogical-patterns, writing-education, formative-assessment, self-assessment, ai-feedback-quality, ai-literacy, self-regulated-learning, metacognition, student-experience, collaborative-learning, academic-integrity, feedback-literacy, feedback, group-work, assessment, scaffolding]
 connected_articles: [ai-peer-feedback-l2-writing-engagement-2026, usher-faraon-who-grades-best-2026, pairr-ai-peer-review-2025, becerra-aicofe-feedback-2026, ai-internal-feedback-evaluative-judgments, learner-centered-feedback-ai, genai-linguistic-diversity-academic-writing, gift-ai-pairr-business-writing-2025, scaffolding-srl-feedback-genai-human-peers, irwin-muller-efl-peer-feedback-literacy, genai-feedback-design-multisite-experiment, chang-genai-peer-feedback-collaborative-argumentation-2026, chen-zou-genai-group-assessment-agency-2026, code-review-genai-cs1, multimodal-affective-its-presentation, hao-peer-exposure-bridging-social-capital-ai-summaries-2026, qu-wang-disclose-or-not-genai-2026, llm-critical-thinking-teamwork-review, ai-agents-peer-learning-discourse, oneill-presumed-effective-meta-analysis-2026, teacher-vs-ai-peer-feedback-l2-writing-2026, issa-teamwork-framework-academic-integrity-2024, stillman-dear-gemini-pairr-critical-ai-literacies-2026]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-29"
+    agent: hermes-agent
+
 ---
 
 > **Peer assessment** — the practice in which students evaluate, grade, or give [[feedback|feedback]] on one another's work, through written peer review, peer grading, peer code review, or group and team assessment. In [[writing-education|writing]] [[pedagogy|pedagogy]] it is a long-standing best practice: students learn both from receiving criteria-based feedback and from providing it, and peer talk about shared work correlates with deeper learning, audience awareness, and social development. In the AI era it is being re-examined as an [[assessment|assessment design]] choice rather than a single activity — a human complement to [[ai-feedback-quality|AI-generated feedback]], a training ground for [[feedback-literacy|feedback literacy]], and a site where [[academic-integrity|academic integrity]] and [[agency|student agency]] are renegotiated.
@@ -59,6 +65,8 @@ The dominant design pattern keeps the peer central and adds AI around them. The 
 The same 2024 implementation has a second write-up that reads the reflections for how students described the tool rather than for how they rated the feedback. [[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman et al. (2026)]] coded the revision reflections of the 13 sections and 10 courses, and found only about half the students adopted the anthropomorphic roles the prompt offered: tutor (28.6%) and collaborator (23.1%). The rest reached for tool or resource (9.9%), friends or peers (7.7%), robot or computer (7.7%), or schemas of their own. The authors read that placement as the point: students put the chatbot at the periphery of a writing ecology whose center is the student, the peers and the instructor.
 
 The pattern generalizes to professional writing. [[gift-ai-pairr-business-writing-2025|MacArthur et al. (2025)]] applied PAIRR to an upper-division business writing course where five major assignments each required a draft, audience analysis, peer review by 2–3 peers, and revision (34 of 46 enrolled students participated; 69% multilingual). Students valued AI feedback but sometimes found it too general, and valued peers' contextual knowledge — "my peers looked at it from the employer's perspective… ChatGPT did not do that as much." One quarter of coded reflections in the larger PAIRR study expressed skepticism about AI feedback or noted inaccuracies, which the authors read as developing AI literacy. The study is descriptive and course-specific.
+
+Adoption, not quality, was the binding constraint. An inline assistant in a learnersourcing platform produced feedback that met most of its own quality criteria across 433 students, but students revised only 9% of 7670 instances, and feedback graded for completion gave them no reason to act on it ([[pozdniakov-ai-peer-feedback-minimal-adoption-2026|Pozdniakov et al., 2026]]).
 
 ## GenAI as a scaffold inside peer feedback and group assessment
 

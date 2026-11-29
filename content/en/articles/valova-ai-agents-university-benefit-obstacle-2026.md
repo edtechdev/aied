@@ -1,7 +1,7 @@
 ---
 title: "AI Agents in University Education: A Benefit or an Obstacle?"
-created: "2026-11-29T13:00:00-05:00"
-updated: "2026-11-29T13:05:00-05:00"
+created: "2026-11-29T07:36:00-05:00"
+updated: "2026-11-29T07:46:00-05:00"
 type: article
 authors: ["Valova, I.", "Kaneva, T.", "Kanev, G.", "Todorova, N."]
 published: "2026"
