@@ -182,7 +182,7 @@ minutes, which breaks the standing preview the user is watching, and the draft i
    never the MagicDNS hostname, which they do not read as a link.
 
 **Tables.** The site's global CSS already gives every cell a 1px border but sets no `vertical-align`, so
-long rows centre their text. Keep the site (`BaseLayout.astro`, the `th, td` rule) and the preview
+long rows center their text. Keep the site (`BaseLayout.astro`, the `th, td` rule) and the preview
 renderer in step: `vertical-align: top`, 1px borders, a header background, faint zebra striping, and a
 slightly smaller font inside the table. GFM tables cannot set column widths, so the browser splits them
 by content; mention that rather than fighting it.

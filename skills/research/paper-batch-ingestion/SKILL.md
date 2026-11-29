@@ -34,15 +34,18 @@ authors, journal and DOI. Do not start work from the filename.
    entry and the llms files all agree. A machine check is cheap: for every article, compare `title:` against
    the text of the first `[..](https://…)` in `## Citation`; anything beyond case differences is a rewrite.
 
-2. **Dedupe by DOI across the whole corpus**, not just by title:
+2. **Dedupe by DOI against page frontmatter**, not by grepping the corpus:
 
    ```bash
-   grep -rl --include='*.md' -F '<doi>' content/ raw/
+   grep -rl --include='*.md' -F '<doi>' content/en --include='*.md' | xargs grep -l 'source_url:.*<doi>'
    ```
 
-   A hit means the paper is already ingested; report which page it lives on rather than silently
-dropping an input the user counted. Two files with the same title are often different papers; two
-batches of the same paper are often different filenames.
+   `grep -rl -F '<doi>' content/ raw/` returns every page whose **reference list cites** that DOI, so a
+   batch of six hits can mean the paper is new and simply well cited. One run reported six hits for two
+   untouched papers, all of them bibliography lines. A hit in a page's `source_url:` is an ingestion;
+   anything else is a citation. Report which page already holds an ingested paper rather than silently
+   dropping an input the user counted. Two files with the same title are often different papers; two
+   batches of the same paper are often different filenames.
 3. **Land the source copies in the same step as the page**, because the gates read them and their absence
 is silent: `pdf-sources/<slug>.pdf`, `pdf-sources/<slug>.pdf.txt` (`pdftotext -layout`), and
 `raw/papers/<slug>.md` (the same extraction). Both directories are gitignored. `verify-number-grounding.py`
@@ -148,9 +151,34 @@ python3 tooling/scripts/check-citation-attribution.py
   valid while a hyphenated `teacher-education` is not.
 - US English must be run on the WOVEN CONCEPT PAGES and the revised FAQ, not only the article: a weave is new
   prose that `check-us-english.py <article>` never reads.
+- **`--changed` skips untracked files, so a brand-new page passes by not being seen.** A drafted page is
+  untracked until `git add`, and `verify-number-grounding.py --changed` then prints `0 with numbers to
+  review` for it while the page holds a number the paper never prints. `git add` the new pages before the
+  gate run, or pass the file explicitly, and treat a suspiciously clean number result on a fresh page as a
+  skip rather than a pass.
+- **Run `date -Iseconds` before stamping anything.** A batch stamped its pages to 13:00 against a machine
+  clock reading 07:38, and gate 18 rejected every one of them as a future date. The clock is a tool call,
+  never an assumption about what time it feels like.
 - Before the build, parse every changed file with a YAML loader that rejects duplicate keys at any depth. An
   appended `ai_assist` entry that leaves two `agent:` lines in one item passes a top-level key scan and then
   fails `astro check` with `Map keys must be unique`, after the content is finished.
+
+## Two defects the gates pass and the Pages build rejects
+
+Both were found by pushing a finished 52-file batch, and both cost a CI round trip because no local gate
+reads the Astro content schema.
+
+- **An unquoted `published: 2026` is an integer, and the schema rejects it.** `published` is a union of date
+  and string; a bare four-digit year YAML-loads as a number and `astro build` dies at content sync with
+  `published: Did not match union ... Expected type "date", received "number"` before rendering a page. One
+  subagent's unquoted value was the whole failure while every other page quoted the year. Check every new
+  page's `published` and `created` are quoted strings; `astro sync` is the real check but OOM-kills on a
+  loaded host, so a plain YAML load over the changed pages is the cheap substitute.
+- **`created` later than the commit that adds the page fails gate 18 in CI, not locally.** The gate compares
+  the stamp against the adding commit's time; a subagent running on a clock ahead of the commit produced
+  `created 07:30` for a 06:49 commit. `check-created-dates.py --changed` passed locally because HEAD~1 was
+  that same commit, so the local base hid it. When the real creation time is unknown, stamp the page at or
+  just before the commit.
 
 ## What to tell the user
 
@@ -160,4 +188,9 @@ python3 tooling/scripts/check-citation-attribution.py
 - That a woven concept page or revised FAQ is now stale in every locale that translates it, so a locale
   refresh is queued work rather than a surprise.
 - Commit subject-line only, from a message file (`git commit -F` or the repo's commit wrapper), never `-m`:
-  backticks and `$` in the string are evaluated by the shell and truncate the message mid-sentence.
+  backticks and `$` in the string are evaluated by the shell and truncate the message mid-sentence. The
+  wrapper still accepts `-m`, which is the trap: a message containing a backticked identifier failed with
+  `published:: command not found` and committed nothing.
+- Nothing is pushed on the strength of "the batch is done". Push is its own authorization, and after it watch
+  the run: `gh run watch <id> --exit-status` times out against a 10-minute build at the 600s foreground cap,
+  so poll `gh run view --json status,conclusion`, then curl each new URL for a 200 and a distinctive phrase.

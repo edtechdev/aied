@@ -6,9 +6,16 @@ Every markdown page in this knowledge base lives under this one folder:
 
 - `<locale>` — a language code from `site.config.json` (`i18n.locales`). `en` holds
   the pages the knowledge base is written in; the other folders hold translations
-  of individual pages. Each locale folder keeps the same four collections, so the
-  tree is predictable whichever language you are reading.
-- `<collection>` — one of `articles`, `concepts`, `faqs`, `resources`.
+  of individual pages.
+- `<collection>` — one of `articles`, `concepts`, `faqs`, `resources` or
+  `newsletters`. `content/en/audio/` holds the podcast and explainer transcripts,
+  which are pages in their own right but not a collection.
+
+English is the only locale with `articles/` and `audio/`: research summaries and
+transcripts are written once, in English. Every locale carries the other four
+collections, but not at equal depth: all 32 translated locales have the full FAQ
+set (47) and 65–66 of the resource pages, some carry all 255 concept pages and
+others are still filling that map in, and each has its own newsletter archive.
 - `<slug>` — the page's URL slug, and the name other pages link to with
   `[[slug]]`.
 

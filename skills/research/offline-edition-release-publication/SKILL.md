@@ -70,6 +70,12 @@ publish-offline-editions.py --locales <loc[,loc]> --assets-dir <staged> --publis
 - **Prune leftovers.** The publisher promotes by renaming the old canonical to a run-scoped backup; list
   the release for `.backup-*` / `.staging-*` assets, confirm each has a live canonical twin, then delete
   by asset id (`gh api -X DELETE repos/<owner>/<repo>/releases/assets/<id>`).
+- **`gh release view --json assets` gives NODE ids (`RA_kw…`), and the DELETE endpoint 404s on them.**
+  `databaseId` is `null` for release assets, so the only id `gh` shows you is not the id the API wants.
+  Read the numeric ids from the release instead: `gh api repos/<owner>/<repo>/releases/tags/<tag>
+  --jq '.assets[] | "\(.id)\t\(.name)"'`. A 404 on every delete is this, not a permissions problem — and
+  `--silent` hides the status, so pass `-i` and read the first line (`HTTP/2.0 204 No Content` is success).
+  Re-list afterwards and require zero `backup|staging` names plus every canonical still present.
 - **Regenerate the site manifest** (`gen-offline-manifest.py`) and commit catalog + manifest in the same
   reviewable change, or the site prints stale sizes and the manifest gate fails.
 

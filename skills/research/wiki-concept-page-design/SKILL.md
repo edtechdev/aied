@@ -80,6 +80,20 @@ See `references/historical-concept-page.md` for the history-of-aied pattern (cre
 ### Splitting a concept page: check whether the seam exists
 Before agreeing to split a page in two, test whether the boundary the user is proposing is real. A worked case (2026-10-02, "should training/post-training and fine-tuning be separate pages?"): supervised fine-tuning **is** the first stage of post-training, so the proposed seam cuts through a single stage, and every strong anchor ran both halves in one pipeline (RL-SFT-RL, SFT-then-GRPO, mixed post-training). Splitting would have double-homed most of the evidence base. Also check length before treating size as the motive: median concept page in this corpus is ~2,000 words with the longest at ~9,200, so a 2,300-word page is not oversized. Recommend one page with the two halves as distinct sections, and say why.
 
+## Gates a brand-new concept page must pass (verified 2026-11-23)
+
+A new page trips six gates that an edit to an existing page does not. Check them before declaring done:
+
+- **`check-concept-prose.py --changed`** — added sentences must be **≤55 words** and paragraphs ≤150 words, and no added sentence may duplicate an existing one (90% overlap counts). A `## Questions to Consider` item that restates a body sentence IS a duplicate: phrase the question as a question, not as the claim. Splitting one long sentence into two is the usual fix.
+- **`check-self-reference.py --changed`** — sentences must state the claim about the subject, not about the page. "this page does not originate it", "most of the evidence in this corpus lives", "what stops this page from becoming a survey", "it has no dedicated page in this wiki" all fail. Write the claim about the world.
+- **`check-us-english.py <files>`** (no `--changed` flag) — respell British forms in body prose using the curated pair list in `respell-us-english.py`. Also fix `operationalises`/`re-stabilisation` even though the word list misses them.
+- **`audit-article-sections.py --changed`** — a "What this means for practice" section wants **3–5 bullets**. Adding a 6th fails. Merge the new point into an existing bullet rather than appending one.
+- **`check-concept-screen.py --changed`** — once the slug is a registered facet value, every article that links to it needs a recorded decision in `concept-screen.yaml`. For an `integrated` entry the `reason` must literally contain `<slug> (...): was missing <the gap>` — the check is `has_missing_gap`, a 320-char window after the slug. `integrated: null` counts as a recorded decision; a list without the phrase does not.
+- **`check-summary-plain-language.py --changed`** — a Key Findings bullet may not carry statistical notation (`X² = 214.38, p < 0.0001`); write the finding in words and leave coefficients in the body.
+- **`check-created-dates.py --changed`** — `created` must not postdate the commit that added the file. Touching an old article re-surfaces this; set `created` to the commit time.
+
+`astro check` can OOM on a loaded machine — rerun with `NODE_OPTIONS=--max-old-space-size=6144`.
+
 ## Pitfalls
 - **Enriching existing is the default.** Users prefer a well-enriched existing page over a redundant new one. Only create when the cluster is genuinely distinct.
 - **Watch name collisions with an existing umbrella.** If the new narrow concept's name could be mistaken for the existing broader page, rename the broader page (confirm the new name with the user first via a short choice list) rather than leaving two confusable names.
