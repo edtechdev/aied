@@ -9,9 +9,9 @@ technology: [generative-ai]
 connected_faqs: [verify-ai-output]
 level: [higher ed]
 confidence: medium
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-28T22:40:00-05:00"
 translation_of: "concepts/critical-thinking"
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-28T22:25:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -50,6 +50,8 @@ Các bài viết của cơ sở kiến thức khám phá tư duy phản biện q
 
 Liên hệ giữa việc dùng GenAI và tư duy phản biện tự báo cáo gần như đi hoàn toàn qua [[feedback-literacy|năng lực phản hồi]] GenAI: ở 421 sinh viên đại học Trung Quốc, năng lực phản hồi làm trung gian 71.98% tổng liên hệ (β=0.185), và đường trực tiếp còn lại chỉ dương ở những sinh viên ít phản tư hơn (β=0.177) và không có ý nghĩa ở những người phản tư nhiều hơn ([[genai-use-critical-thinking-moderation-2026|Yan và cộng sự (2026)]]).
 
+[[abao-genai-critical-thinking-stem-review-2026|Tổng quan của Abao và cộng sự (2026)]] về 17 nghiên cứu STEM định khung lại câu hỏi như một câu hỏi về trách nhiệm nhận thức: điều quan trọng là người học giữ lại, chia sẻ hay ủy thác phần lập luận nào có hệ quả, chứ không phải họ đã nhắc bao nhiêu hay nhắc tinh vi đến đâu. Một prompt mạnh về kỹ thuật vẫn có thể trao đi phần lập luận, trong khi một prompt bình thường lại có thể mở ra một cuộc trao đổi mang tính đánh giá.
+
 Kho ngữ liệu cũng mang cách đọc bi quan bằng lập luận thay vì đo lường. [[muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026|Muñiz và Castro Samayoa (2026)]] lập luận rằng mô thức sử dụng chi phối làm xói mòn tư duy phản biện, không phải việc tiếp cận một mô hình. Họ đặt điều này trên khẳng định của Dewey rằng tư duy chỉ cải thiện qua rèn luyện, và trên ba cơ chế: mất ma sát, [[automation-bias|thiên lệch tự động hóa]], và một khung hiệu quả. Căng thẳng với Zhao và cộng sự là có thật và chưa được giải quyết trong kho ngữ liệu. Thu hoạch tổng hợp phân tích g = 0.609 của họ mô tả các can thiệp được thiết kế, trong khi Muñiz và Castro Samayoa mô tả việc sử dụng điển hình. Đọc cùng nhau, hai bên đồng ý rằng biến số thiết kế là điều quan trọng, và bất đồng về việc mặc định không được quản lý trông như thế nào.
 
 **Một mốc [[meta-analysis-systematic-review|tổng hợp phân tích]] cho khẳng định về điều tiết.** Trên 29 thí nghiệm, GenAI nâng tư duy bậc cao ở mức vừa phải (g = 0.609), với tư duy phản biện ở ES = 0.691 — thấp hơn [[problem-solving|giải quyết vấn đề]] (0.745) và cao hơn [[creativity|sáng tạo]] (0.444) — mạnh nhất với các can thiệp 8–16 tuần (0.759) và với người học có khả năng tự điều chỉnh cao (0.863 so với 0.284) ([[zhao-genai-higher-order-thinking-meta-2026|Zhao và cộng sự (2025)]]).
@@ -86,6 +88,8 @@ Một khảo sát cắt ngang lớn hơn chỉ theo hướng ngược lại: ở
 
 [[lara-nieto-critical-thinking-ai-scale-2026|Lara Nieto-Márquez và cộng sự (2026)]] cung cấp thước đo đầu tiên được xây riêng cho tư duy phản biện với AI và phát hiện ba miền đề xuất chồng lấn quá mức để tách rời: tương quan tiềm ẩn rất cao, phương sai trích xuất trung bình rơi dưới bình phương tương quan, và không nhân tố nào đạt tiêu chí giản biệt. Tổng điểm thì đáng tin, nhưng các chiều vẫn là tạm thời.
 
+Trong một khóa học toán, [[joung-math-error-genai-literacy-2026|Joung (2026)]] cho sinh viên đánh giá các lời giải mẫu có gắn sẵn lỗi GPT-4o do giảng viên cố ý chèn vào; phát hiện lỗi được cải thiện nhiều hơn tính toán, nhưng chuyển giao ra ngoài khóa học thì không được đo.
+
 Vấn đề đo lường đang được tấn công trực diện thay vì qua các bài kiểm tra mục đích chung. [[lau-critical-thinking-ai-use-scale-2026|Lau và cộng sự (2026)]] đã xây dựng một thước đo 13 mục về tư duy phản biện trong việc sử dụng AI qua sáu nghiên cứu với 1.341 người trưởng thành, gồm ba khía cạnh — kiểm chứng, động lực hiểu AI và phản tư về AI có trách nhiệm — dưới một nhân tố bậc cao. Bằng chứng tiêu chí của nó hiếm gặp trong tài liệu này: điểm số dự báo độ chính xác trên một nhiệm vụ kiểm chứng thông tin với chatbot, và lợi thế tăng lên khi công cụ không cung cấp bằng chứng nào dùng được. Kiểm chứng là khía cạnh mang hiệu ứng hành vi, và thước đo liên hệ với khuynh hướng tư duy phản biện mạnh hơn nhiều so với thái độ tích cực đối với AI.
 
 ## Kết nối với các khái niệm khác
@@ -106,6 +110,7 @@ Tư duy phản biện giao thoa với [[scaffolding|giàn giáo]] (thiết kế 
 
 - **Tích hợp lấy kiểm chứng làm trung tâm trong một ngành học.** Một tổng quan phản biện về [[generative-ai|AI sinh tạo]] trong [[chemistry-education|giáo dục hóa học]] đại học (Vega-Baudrit và Rivera Álvarez, 2026) lập luận rằng vì lập luận hóa học phải được phối hợp xuyên các biểu diễn vĩ mô, vi mô và ký hiệu, sinh viên không thể kiểm chứng điều họ không hiểu, nên [[prior-knowledge|kiến thức trước đó]] và [[scaffolding|giàn giáo]] đến trước và việc kiểm chứng nên được thiết kế vào [[assessment|đánh giá]] như một hoạt động được chấm: xác định một giả định sai, sửa một lỗi đơn vị hoặc cơ chế, hoặc biện minh cho việc bác bỏ một câu trả lời được tạo ra, giữ nhật ký prompt và lịch sử sửa đổi như các dấu vết lập luận. ([[vega-baudrit-genai-university-chemistry-education-review-2026|Vega-Baudrit và Rivera Álvarez 2026]])
 - **Kiểm chứng như một hoạt động học tập, không chỉ một biện pháp bảo vệ.** [[pearls-epistemic-verification-2026|Wang (2026)]] tổ chức việc đánh giá hiện vật AI quanh sáu chiều phụ thuộc lẫn nhau — Process, Evidence, Access, Reproducibility, Legitimacy và Source — và coi việc tập hợp căn cứ đó, thay vì sự trôi chảy của đầu ra, là điều xây dựng chuyên môn ngành học.
+- **Trôi chảy không phải là hiểu.** [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] coi đầu ra trôi chảy là một thuộc tính bề mặt mời gọi sự chấp nhận thay vì soi xét, và định khung mục tiêu giảng dạy là khoảng cách diễn giải chứ không phải sự hoài nghi.
 
 **Tính dễ tổn thương lớn nhất được chuyên gia đánh giá trong cơ sở kiến thức là tư duy phản biện.** Trên 65 quá trình học tập được 30 chuyên gia đánh giá, Tư duy Phản biện và Tư duy Phản biện-Phân tích nhận xếp hạng gián đoạn cao nhất của báo cáo (trung bình 4.00 trên 5; 96% người đánh giá ở mức 3 trở lên) với mức tăng cường dưới ngưỡng (2.40, 43%) ([[genai-support-threaten-learning-k20-expert-consensus-2026|Kendeou, Greene & Nixon và cộng sự, 2026]]). Mười trong mười tám quá trình bậc cao chỉ đạt đồng thuận về tính dễ tổn thương, điều báo cáo đọc là rủi ro một phía thay vì một sự đánh đổi.
 

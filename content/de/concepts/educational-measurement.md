@@ -1,7 +1,7 @@
 ---
 title: Bildungsmessung
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-28T22:40:00-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [educational-nlp, knowledge-tracing, learning-analytics]
@@ -9,7 +9,7 @@ assessment: [assessment-validity, item-response-theory, psychometrically-aware-a
 connected_faqs: [ai-literacy-evidence, evaluating-ai-interventions-methods]
 confidence: medium
 translation_of: concepts/educational-measurement
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-28T22:25:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -85,7 +85,7 @@ AI literacy ist das Konstrukt mit der dichtesten Abdeckung durch Messinstrumente
 
 ### Instrumente zur Beurteilungsqualität und Validität
 
-- **Automatisierte Bewertungs- und Rubrik-Instrumente.** [[harmogen-ai-assessment-rubric-generation|HARMOGEN-R]] generiert Bewertungsrubriken; [[ai-assisted-instructor-supervised-grading-feedback|Cruz et al. (2026)]] bewertet die Qualität KI-gestützter Benotung anhand elaborierter [[feedback|Feedback]]-Kriterien; [[ai-assessment-scale-reform|Perkins et al., 2026]] thematisiert, wie KI traditionelle Bewertungsskalen aufbricht.
+- **Automatisierte Bewertungs- und [[rubrics|Rubrik]]-Instrumente.** [[harmogen-ai-assessment-rubric-generation|HARMOGEN-R]] generiert Bewertungsrubriken; [[ai-assisted-instructor-supervised-grading-feedback|Cruz et al. (2026)]] bewertet die Qualität KI-gestützter Benotung anhand elaborierter [[feedback|Feedback]]-Kriterien; [[ai-assessment-scale-reform|Perkins et al., 2026]] thematisiert, wie KI traditionelle Bewertungsskalen aufbricht.
 - **Validitätsstärkende Designs.** [[roe-assessment-twins-2026|Assessment-Zwillinge]] kombinieren eine gegenüber [[generative-ai|GenAI]] anfällige Aufgabe mit einem weniger anfälligen Äquivalent, das dieselben Lernergebnisse erfasst, und ordnen Bedrohungen entlang der sechs Stränge der Validitätsevidenz nach Messick zu.
 - **Partitionierung des Ergebnisraums nach Unterstützung.** Ein Messprogramm definiert **Modell-Autorenschaft** — inwieweit die Lernenden und nicht das System den fachlichen Inhalt eines Artefakts selbst hervorbringen — als ein Konstrukt mit vier Facetten und vier Niveaustufen und berichtet, dass von 24 auditierten Studien nahezu alle die Leistung bei verfügbarer KI maßen und keine nach deren Entzug ([[ai-writes-code-student-writes-model-2026|Gousopoulos (2026)]]).
 - **Diskurs- und Engagement-Kodierung.** [[icap-cognitive-engagement-llm-agents|Do et al., 2026]] erweitert das [[icap-framework|ICAP]]-Framework zu einem 7-stufigen Kodierungsschema für kognitives Engagement und vergleicht menschliche Annotation (κ = 0,906–0,998) mit LLM-basiertem Labeling (κ = 0,541–0,609) — eine Studie zu Messinstrumenten, die zeigt, dass automatisierte Kodierung geschulten Menschen weiterhin unterlegen ist. Vorangetrieben wird die automatisierte Kodierung auch durch [[prompt-engineering|kontextbewusstes Prompting]], das kontextuelle Abhängigkeiten modelliert und kognitive sowie soziale Fähigkeiten zusammenführt, um Kompetenzen des [[collaborative-learning|kollaborativen Problemlösens]] aus Prozessdaten mit überlegener Leistung gegenüber starken Baselines zu kodieren — dies ermöglicht großangelegte Echtzeit-Assessments und adressiert zugleich den hohen Arbeitsaufwand der manuellen Kodierung.
@@ -109,6 +109,21 @@ Die automatisierte Itemauswahl kann ein Instrument verkürzen, ohne es umzugesta
 - **Validierung einer Skala für ein KI-spezifisches Konstrukt.** [[chang-ai-cognitive-offloading-scale-2026|Chang (2026)]] geht die Abfolge für [[cognitive-offloading|kognitives Offloading]] durch: 26 Kandidaten-Items, reduziert auf 20 über drei Funktionen hinweg (5 Gedächtnis, 10 Unterstützung, 5 Denken), wobei Studie 1 mit N = 665 vor der Extraktion KMO = 0,965 und χ²(325) = 8904,89 berichtet. Studie 2 mit N = 1.123 passte ein Modell zweiter Ordnung an, mit CFI = 0,951, TLI = 0,944, RMSEA = 0,047 und SRMR = 0,036 sowie CR 0,840–0,906, AVE 0,501–0,570, α = 0,944 und einer Retest-Reliabilität nach einem Monat von 0,937 (n = 99). Volle skalare Invarianz über die Geschlechter hinweg war gegeben, mit ΔCFI ≤ 0,001. Die Einschränkungen gehören zum selben Bild: Es wurden kein CVI, kein HTMT und keine latenten Faktorkorrelationen berichtet, sodass Diskriminanz- und Inhaltsvalidität behauptet statt belegt werden. Das Drei-Faktoren-Modell erster Ordnung wies zudem SRMR = 0,158 gegenüber 0,051 für das Einfaktormodell auf, und mehrere Items erfassen Einstellungen gegenüber dem Sich-Verlassen auf KI statt des Verhaltens.
 
 Das Kriterienproblem ist der Punkt, an dem die meisten KI-Instrumente stecken bleiben, und eine neuere Skala zeigt, wie aufgabenbasierte Evidenz aussieht. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] entwickelten über sechs Studien mit 1.341 Erwachsenen ein 13-Item-Maß, bestätigten drei Faktoren unter einem Faktor höherer Ordnung, hielten die Invarianz über das Geschlecht hinweg und berichteten Retest-Koeffizienten von 0,70 nach einer Woche und 0,65 nach zwei. Die Kriterienstudie ist der Teil, der Nachahmung verdient: eine Faktenprüfungsaufgabe mit GPT-4o, in der Evidenz vorhanden, beschädigt, irrelevant oder abwesend war, bewertet nach der Genauigkeit des Wahrheitsurteils, wobei höhere Werte ein besseres Urteil vorhersagten, wenn keine brauchbare Evidenz vorlag.
+
+### Instrumenten-Referenztabelle
+
+Die oben dokumentierten Instrumente unterscheiden sich weniger im Konstrukt als darin, was sie als Evidenz stützen können. Die Tabelle ordnet die wichtigsten Einträge ihrem Format, der dahinterstehenden Validierung und der Aussage zu, die jedes Instrument nicht tragen kann.
+
+| Instrument | Konstrukt und Umfang | Format | Dahinterstehende Validierung | Was es Ihnen nicht sagen kann |
+| --- | --- | --- | --- | --- |
+| GLAT | GenAI-Literalität: kennen und verstehen, nutzen und anwenden, bewerten und erschaffen, Ethik | 20 Multiple-Choice-Items auf einem 25-Konzepte-Blueprint | 355 Studierende, klassische Testtheorie und 2PL-IRT, α = 0.80 | Ob derselbe Wert in einem anderen Kurs oder einer anderen Population dasselbe bedeutet |
+| AIL-SAQ | KI-Kompetenz von Grundschulkindern | 15 Selbstberichts-Items, Klassen 4 bis 6 | Explorative Faktoranalyse mit 335 Studierenden, konfirmatorische mit 579, α = .934 | Nachgewiesene Kompetenz, da die Schülerinnen und Schüler über sich selbst berichten |
+| SAIL | KI-Kompetenz über drei Domänen und vier gestufte Niveaus | Aus einem Delphi-Verfahren abgeleiteter Rahmen | Expertenkonsens | Einen Score: Der Rahmen strukturiert Unterricht, hat aber keine validierten Schwellenwerte |
+| AI Literacy Heptagon | Sieben Dimensionen auf vier an Bloom ausgerichteten Stufen | Konzeptueller Rahmen | Konstruktabbildung | Alles über eine lernende Person, bis jemand Items entwickelt und diese validiert |
+| TAILS | KI-Kompetenz von Sprachlehrkräften entlang der ED-AI-Dimensionen | Faktorenanalytisch geprüfte Skala | Faktoranalyse in der Sprachlehrkräfteausbildung | Übertragbarkeit auf Lehrkräfte anderer Fächer |
+| Fragebogen zur GenAI-Nutzung von Lehrkräften | Sechs Dimensionen der pädagogischen Nutzung durch Lehrkräfte | Validierung mit 486 Lehrkräften | Bestätigt, dass die Nutzung mehrdimensional ist | Was im Klassenzimmer geschieht, was Selbstauskünfte nicht tragen können |
+| CTAIU (kritisches Denken bei der KI-Nutzung) | Verifikation, Motivation, KI zu verstehen, Reflexion über verantwortungsvolle KI | 13 Items | Sechs Studien, 1,341 Erwachsene, mit einer Kriteriumsaufgabe zur Faktenprüfung per Chatbot | Ob es über ein KI-Kompetenzmaß hinaus etwas hinzufügt, was die Autorinnen und Autoren nicht geprüft haben |
+| TAM- und UTAUT-Instrumente | Wahrgenommener Nutzen, Benutzerfreundlichkeit, Nutzungsabsicht | Umfrageskalen | Eine lange Replikationsgeschichte über Technologien hinweg | Beobachtete Nutzung, da Absicht und Verhalten auseinanderfallen |
 
 ## Probleme und Grenzen: was Messung verpassen oder falsch machen kann
 

@@ -1,7 +1,7 @@
 ---
 title: Calibração da confiança
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-28T22:40:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
 pedagogy: [metacognition]
@@ -10,7 +10,7 @@ audience: [learners]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education, reducing-over-reliance, verify-ai-output, study-with-ai]
 translation_of: concepts/trust-calibration
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-28T22:25:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -152,6 +152,8 @@ A verificação é também o lado observável da calibração, e agora é mensur
 **Os aprendizes que parecem mais resilientes são os que mais confiaram na ferramenta.** Em uma pesquisa com 300 estudantes universitários sul-coreanos, [[kim-overtrust-ai-literacy-2026|Kim, Kim e Zhang (2026)]] constataram que a confiança excessiva se correlacionava com a [[self-efficacy|autoeficácia]] acadêmica (r = 0,230), a [[motivation|motivação]] intrínseca (r = 0,224) e a expectativa de desempenho (r = 0,360), e não com o letramento em IA (r = 0,051). No modelo serial, a autoeficácia previu a confiança excessiva diretamente em B = 0,3901 (IC 95% [0,2190, 0,5612]), acima de seu efeito total de 0,3397, o que os autores leem como supressão. A calibração não pode ser lida a partir da confiança de quem aprende.
 
 A calibração é um estado, não um desfecho, e o desfecho que ela licencia tem página própria. [[automation-bias]] documenta o erro específico de aceitar um julgamento automatizado sem verificá-lo: um professor que aceita um alerta de dashboard pelo valor de face, ou um avaliador que aceita uma nota de máquina em uma redação que não releu.
+
+**Confiança e dependência podem se reforçar mutuamente sem novas evidências de acurácia.** [[xia-curiosity-ai-trust-dependence-2026|Xia et al. (2026)]] acompanharam 952 estudantes ao longo de três ondas anuais: a confiança previu a dependência funcional posterior, a dependência previu a confiança posterior, e a curiosidade e a dependência se alternaram entre as duas. A confiança assentada na familiaridade é exatamente a confiança que impede a checagem de acontecer.
 
 ## Ideias equivocadas comuns
 

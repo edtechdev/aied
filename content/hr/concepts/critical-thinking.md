@@ -9,9 +9,9 @@ technology: [generative-ai]
 connected_faqs: [verify-ai-output]
 level: [higher ed]
 confidence: medium
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-28T22:40:00-05:00"
 translation_of: "concepts/critical-thinking"
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-28T22:25:00-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
@@ -49,6 +49,8 @@ Strukturirana kontrola dijaloga, a ne bolji poticaj, ono je što razlikuje tutor
 Članci baze znanja istražuju kritičko mišljenje kroz [[design-based-research|dizajnirane]] i empirijske perspektive. [[ai-agents-constructive-conflict-design-education-2026|Adverzarni UI agenti]] provode konstruktivni sukob kako bi potaknuli preispitivanje kod dizajnera početnika — sokratovska varijanta koja prisiljava na kritičku ponovnu procjenu. [[genai-can-harm-teaching-rct-2026|RCT istraživanje o genAI-u u poučavanju]] postavlja pitanje mogu li UI alati koji optimiziraju površinske ishode nenamjerno potisnuti kritičko mišljenje koje vodi dubljem učenju. Izmjereni dokazi izoštravaju poantu: pomiče li se kritičko mišljenje, ovisi o tome kako su UI-posredovana povratna informacija i zadaci osmišljeni te o učeničkoj [[metacognition|metakognitivnoj]] regulaciji, a ne o pristupu modelu.
 
 Veza između upotrebe genAI-a i samoprijavljenog kritičkog mišljenja išla je gotovo u cijelosti kroz genAI [[feedback-literacy|pismenost o povratnim informacijama]]: kod 421 kineskog studenta pismenost o povratnim informacijama posredovala je 71,98 % ukupne veze (β = 0,185), a preostali izravni put bio je pozitivan samo za manje refleksivne studente (β = 0,177) i nije bio značajan za refleksivnije ([[genai-use-critical-thinking-moderation-2026|Yan i sur. (2026.)]]).
+
+[[abao-genai-critical-thinking-stem-review-2026|Pregled Abao i sur. (2026.)]] 17 STEM studija preokviruje pitanje kao pitanje kognitivne odgovornosti: važno je koje posljedično rasuđivanje učenik zadržava, dijeli ili prepušta, a ne koliko poticaja upućuje ni koliko su oni sofisticirani. Tehnički snažan poticaj ipak može predati rasuđivanje, dok običan može pokrenuti evaluacijsku razmjenu.
 
 Korpus nosi i pesimistično čitanje kao argument, a ne kao mjerenje. [[muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026|Muñiz i Castro Samayoa (2026.)]] tvrde da dominantan obrazac upotrebe erodira kritičko mišljenje, a ne pristup modelu. To temelje na Deweyevoj tvrdnji da se mišljenje poboljšava samo vježbom i na tri mehanizma: uklonjeno trenje, [[automation-bias|pristranost automatizacije]] i okvir učinkovitosti. Napetost sa Zhao i sur. stvarna je i u korpusu neriješena. Njihov metaanalitički dobitak od g = 0,609 opisuje osmišljene intervencije, dok Muñiz i Castro Samayoa opisuju tipičnu upotrebu. Čitani zajedno, oboje se slažu da je dizajnerska varijabla ono što je važno, a ne slažu se oko toga kako izgleda neupravljana zadana postavka.
 
@@ -88,6 +90,8 @@ Veće presječno istraživanje upućuje u suprotnom smjeru: među 1.157 kineskih
 
 [[lara-nieto-critical-thinking-ai-scale-2026|Lara Nieto-Márquez i sur. (2026)]] ponudili su prvu namjensku mjeru kritičkog mišljenja s umjetnom inteligencijom i pronašli da se njezina tri predložena domena previše preklapaju pa ih je teško razdvojiti: latentne korelacije bile su vrlo visoke, prosječna objašnjena varijanca pali su ispod kvadrata korelacija, a kriterij diskriminantne valjanosti nije ispunjen ni za jedan faktor. Ukupni je rezultat pouzdan, ali dimenzije ostaju privremene.
 
+U kolegiju matematike [[joung-math-error-genai-literacy-2026|Joung (2026.)]] dao je studentima da prosuđuju riješene zadatke s pogreškama GPT-4o koje je nastavnik namjerno ugradio; prepoznavanje pogrešaka poboljšalo se više nego računanje, ali prijenos izvan kolegija nije mjeren.
+
 Problemu mjerenja pristupa se izravno, a ne preko općenamjenskih testova. [[lau-critical-thinking-ai-use-scale-2026|Lau i sur. (2026)]] izgradili su mjeru kritičkog mišljenja u upotrebi umjetne inteligencije od 13 čestica kroz šest studija i 1.341 odraslu osobu, s trima fasetama — provjerom, motivacijom da se razumije umjetna inteligencija i refleksijom o odgovornoj umjetnoj inteligenciji — pod jednim faktorom višeg reda. Njezini kriterijski dokazi rijetki su u ovoj literaturi: rezultati su predviđali točnost na zadatku provjere činjenica s chatbotom, a prednost je rasla kada alat nije pružao upotrebljive dokaze. Bihevioralni učinak nosila je provjera, a mjera je bila daleko snažnije povezana s dispozicijom za kritičko mišljenje nego s pozitivnim stavovima prema umjetnoj inteligenciji.
 
 ## Veze s drugim konceptima
@@ -109,6 +113,7 @@ Kritičko mišljenje presijeca se s [[scaffolding|postupnom potporom]] (osmišlj
 
 - **Integracija usmjerena na verifikaciju u jednoj disciplini.** Kritički pregled [[generative-ai|generativne umjetne inteligencije]] u sveučilišnom [[chemistry-education|kemijskom obrazovanju]] (Vega-Baudrit i Rivera Álvarez, 2026.) tvrdi da, budući da se kemijsko rasuđivanje mora uskladiti kroz makroskopske, submikroskopske i simboličke prikaze, studenti ne mogu provjeriti ono što ne razumiju, pa [[prior-knowledge|prethodno znanje]] i [[scaffolding|postupna potpora]] dolaze prvi, a verifikaciju treba ugraditi u [[assessment|procjenu]] kao procijenjenu aktivnost: prepoznati pogrešnu pretpostavku, ispraviti pogrešku u jedinici ili mehanizmu ili obrazložiti odbijanje generiranog odgovora, čuvajući zapise poticaja i povijesti revizija kao tragove rasuđivanja. ([[vega-baudrit-genai-university-chemistry-education-review-2026|Vega-Baudrit i Rivera Álvarez 2026.]])
 - **Verifikacija kao aktivnost učenja, a ne samo zaštita.** [[pearls-epistemic-verification-2026|Wang (2026.)]] organizira vrednovanje UI artefakata oko šest međuovisnih dimenzija — proces, dokaz, pristup, reproducibilnost, legitimnost i izvor — i tretira sastavljanje tog jamstva, a ne fluentnost rezultata, kao ono što gradi disciplinsku stručnost.
+- **Tečnost nije razumijevanje.** [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026.)]] tretira tečan rezultat kao površinsko svojstvo koje poziva na prihvaćanje umjesto na pregled i cilj poučavanja postavlja kao interpretativnu distancu, a ne cinizam.
 
 **Najveća ranjivost koju su stručnjaci ocijenili u bazi znanja jest kritičko mišljenje.** Kroz 65 procesa učenja koje je ocijenilo 30 stručnjaka, kritičko mišljenje i kritičko-analitičko mišljenje dobili su najvišu ocjenu poremećaja u izvješću (prosjek 4,00 od 5; 96 % ocjenjivača na 3 ili više), uz poboljšanje ispod praga (2,40, 43 %) ([[genai-support-threaten-learning-k20-expert-consensus-2026|Kendeou, Greene i Nixon i sur., 2026.]]). Deset od osamnaest procesa višeg reda postiglo je konsenzus samo o ranjivosti, što izvješće čita kao jednostrani rizik, a ne kompromis.
 

@@ -9,9 +9,9 @@ technology: [generative-ai]
 connected_faqs: [verify-ai-output]
 level: [higher ed]
 confidence: medium
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-28T22:40:00-05:00"
 translation_of: "concepts/critical-thinking"
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-28T22:25:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -50,6 +50,8 @@ Articolele din baza de cunoștințe explorează gândirea critică prin lentile 
 
 Legătura dintre folosirea GenAI și gândirea critică autoevaluată a trecut aproape în întregime prin [[feedback-literacy|alfabetizarea în feedback]] la GenAI: la 421 de studenți de licență chinezi, alfabetizarea în feedback a mediat 71,98% din asocierea totală (β=0,185), iar calea directă reziduală a fost pozitivă doar pentru studenții mai puțin reflexivi (β=0,177) și nesemnificativă pentru cei mai reflexivi ([[genai-use-critical-thinking-moderation-2026|Yan et al. (2026)]]).
 
+[[abao-genai-critical-thinking-stem-review-2026|Revizuirea lui Abao et al. din 2026]] a 17 studii STEM reformulează întrebarea ca pe una de responsabilitate cognitivă: contează ce raționament cu consecințe păstrează cursantul, împărtășește sau deleagă, iar nu cât și cât de sofisticat formulează prompturi. Un prompt tehnic puternic poate totuși preda raționamentul, în timp ce unul obișnuit poate porni un schimb evaluativ.
+
 Corpusul conține și lectura pesimistă, în registru argumentativ, iar nu de măsurare. [[muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026|Muñiz și Castro Samayoa (2026)]] susțin că tiparul dominant de utilizare erodează gândirea critică, nu accesul la un model. Ei își întemeiază poziția pe afirmația lui Dewey că gândirea se îmbunătățește doar prin exercițiu și pe trei mecanisme: frecarea eliminată, [[automation-bias|prejudecata de automatizare]] și un cadru al eficienței. Tensiunea cu Zhao et al. este reală și nerezolvată în corpus. Câștigul lor meta-analitic de g = 0,609 descrie intervenții proiectate, în timp ce Muñiz și Castro Samayoa descriu utilizarea tipică. Citite împreună, cele două surse sunt de acord că variabila decisivă este designul și nu sunt de acord cu privire la felul în care arată comportamentul implicit negestionat.
 
 **Un punct de ancorare [[meta-analysis-systematic-review|meta-analitic]] pentru afirmația despre moderare.** În 29 de experimente, GenAI a ridicat moderat gândirea de ordin superior (g = 0,609), cu gândirea critică la ES = 0,691 — sub [[problem-solving|rezolvarea de probleme]] (0,745) și peste [[creativity|creativitate]] (0,444) — cel mai puternic pentru intervenții de 8–16 săptămâni (0,759) și pentru învățăceii cu autoreglare ridicată (0,863 față de 0,284) ([[zhao-genai-higher-order-thinking-meta-2026|Zhao et al. (2025)]]).
@@ -87,6 +89,8 @@ Un sondaj transversal mai amplu arată în direcția opusă: la 1.157 de studen�
 
 [[lara-nieto-critical-thinking-ai-scale-2026|Lara Nieto-Márquez et al. (2026)]] au furnizat prima măsurătoare concepută special pentru gândirea critică cu IA și au găsit că cele trei domenii propuse se suprapuneau prea mult pentru a fi separate: corelațiile latente erau foarte ridicate, varianța medie extrasă scădea sub corelațiile la pătrat, iar criteriul validității discriminante nu era îndeplinit pentru niciun factor. Scorul total este fiabil, dar dimensiunile rămân provizorii.
 
+La un curs de matematică, [[joung-math-error-genai-literacy-2026|Joung (2026)]] le-a cerut studenților să judece soluții rezolvate cu erori GPT-4o introduse deliberat de profesor; detectarea erorilor s-a îmbunătățit mai mult decât calculul, dar transferul dincolo de curs nu a fost măsurat.
+
 Problema măsurării este atacat direct, nu prin teste de uz general. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] au construit o măsură de 13 itemi a gândirii critice în utilizarea IA, în șase studii și pe 1.341 adulți, cu trei fațete — verificare, motivația de a înțelege IA și reflecția asupra IA responsabile — sub un singur factor de ordin superior. Dovada de criteriu este neobișnuită în această literatură: scorurile au prezis acuratețea într-o sarcină de verificare a faptelor cu un chatbot, iar avantajul a crescut când instrumentul nu oferea dovezi utilizabile. Verificarea a purtat efectul comportamental, iar măsura s-a legat mult mai puternic de dispoziția spre gândire critică decât de atitudinile pozitive față de IA.
 
 ## Conexiuni cu alte concepte
@@ -107,6 +111,7 @@ Gândirea critică se intersectează cu [[scaffolding|sprijinirea structurată]]
 
 - **Integrare centrată pe verificare într-o disciplină.** O revizuire critică a [[generative-ai|IA generative]] în [[chemistry-education|educația universitară în chimie]] (Vega-Baudrit și Rivera Álvarez, 2026) susține că, deoarece raționamentul chimic trebuie coordonat între reprezentări macroscopice, submicroscopice și simbolice, studenții nu pot verifica ceea ce nu înțeleg, astfel încât [[prior-knowledge|cunoașterea anterioară]] și [[scaffolding|sprijinirea]] vin primele, iar verificarea ar trebui proiectată în [[assessment|evaluare]] ca activitate evaluată: identifică o presupunere falsă, corectează o eroare de unitate sau de mecanism ori justifică respingerea unui răspuns generat, păstrând jurnalele de prompturi și istoricurile de revizuire ca urme ale raționamentului. ([[vega-baudrit-genai-university-chemistry-education-review-2026|Vega-Baudrit și Rivera Álvarez 2026]])
 - **Verificarea ca activitate de învățare, nu doar ca protecție.** [[pearls-epistemic-verification-2026|Wang (2026)]] organizează evaluarea artefactelor IA în jurul a șase dimensiuni interdependente — Proces, Dovezi, Acces, Reproducibilitate, Legitimitate și Sursă — și tratează alcătuirea acestei garanții, iar nu fluența rezultatului, drept ceea ce construiește expertiza disciplinară.
+- **Fluența nu este înțelegere.** [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] tratează rezultatul fluent ca o proprietate de suprafață care invită la acceptare, iar nu la inspectare, și încadrează scopul didactic ca distanță interpretativă, iar nu ca cinism.
 
 **Cea mai mare vulnerabilitate evaluată de experți din baza de cunoștințe este gândirea critică.** În 65 de procese de învățare evaluate de 30 de experți, Gândirea critică și Gândirea critic-analitică au atras cea mai înaltă evaluare de perturbare din raport (medie 4,00 din 5; 96% dintre evaluatori la 3 sau peste), cu îmbunătățirea sub prag (2,40, 43%) ([[genai-support-threaten-learning-k20-expert-consensus-2026|Kendeou, Greene & Nixon et al., 2026]]). Zece din optsprezece procese de ordin superior au ajuns la consens doar pe vulnerabilitate, ceea ce raportul citește ca risc unilateral, iar nu ca schimb.
 

@@ -1,7 +1,7 @@
 ---
 title: "Le calibrage de la confiance"
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-28T22:40:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
 pedagogy: [metacognition]
@@ -10,7 +10,7 @@ audience: [learners]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education, reducing-over-reliance, verify-ai-output, study-with-ai]
 translation_of: concepts/trust-calibration
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-28T22:25:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -143,6 +143,8 @@ La vérification est aussi le versant observable du calibrage, et elle est déso
 **Les apprenants qui semblent les plus résilients sont ceux qui faisaient le plus confiance à l'outil.** Dans une enquête auprès de 300 étudiants universitaires sud-coréens, [[kim-overtrust-ai-literacy-2026|Kim, Kim et Zhang (2026)]] ont constaté que la surconfiance corrélait avec l'[[self-efficacy|auto-efficacité académique]] (r = 0.230), la [[motivation|motivation intrinsèque]] (r = 0.224) et l'attente de performance (r = 0.360), et non avec la littératie en IA (r = 0.051). Dans le modèle sériel, l'auto-efficacité prédisait directement la surconfiance à B = 0.3901 (IC à 95% [0.2190, 0.5612]), au-dessus de son effet total de 0.3397, ce que les auteurs lisent comme une suppression. Le calibrage ne se lit pas dans la confiance d'un apprenant.
 
 Le calibrage est un état, pas un résultat, et le résultat qu'il autorise a sa propre page. L'[[automation-bias|biais d'automatisation]] documente l'erreur spécifique consistant à accepter un jugement automatisé sans le vérifier : un enseignant qui prend un signalement de tableau de bord au pied de la lettre, ou un correcteur qui accepte un score machine sur une copie qu'il n'a pas relue.
+
+**La confiance et la dépendance peuvent s'auto-renforcer sans nouvelle preuve d'exactitude.** [[xia-curiosity-ai-trust-dependence-2026|Xia et al. (2026)]] ont suivi 952 étudiants sur trois vagues annuelles : la confiance prédisait une dépendance fonctionnelle ultérieure, la dépendance prédisait une confiance ultérieure, et la curiosité et la dépendance alternaient entre les deux. Une confiance installée par la familiarité est exactement celle qui empêche la vérification d'avoir lieu.
 
 ## Idées fausses courantes
 

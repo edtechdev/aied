@@ -8,8 +8,8 @@ assessment: [assessment-validity, item-response-theory, psychometrically-aware-a
 connected_faqs: [ai-literacy-evidence, evaluating-ai-interventions-methods]
 confidence: medium
 translation_of: concepts/educational-measurement
-source_updated: "2026-11-28T21:50:00-05:00"
-updated: "2026-11-28T22:05:00-05:00"
+source_updated: "2026-11-28T22:25:00-05:00"
+updated: "2026-11-28T22:40:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -102,7 +102,7 @@ YZ okuryazarlığı, bilgi tabanında en zengin araç kapsamına sahip yapıdır
 
 ### Değerlendirme kalitesi ve geçerlilik araçları
 
-- **Otomatik puanlama ve derecelendirme ölçeği araçları.** [[harmogen-ai-assessment-rubric-generation|HARMOGEN-R]], değerlendirme derecelendirme ölçekleri üretir; [[ai-assisted-instructor-supervised-grading-feedback]], YZ puanlama kalitesini Ayrıntılı [[feedback]] ölçütlerine karşı değerlendirir; [[ai-assessment-scale-reform]], YZ’nin geleneksel değerlendirme ölçeklerini nasıl altüst ettiğini ele alır.
+- **Otomatik puanlama ve [[rubrics|derecelendirme ölçeği]] araçları.** [[harmogen-ai-assessment-rubric-generation|HARMOGEN-R]], değerlendirme derecelendirme ölçekleri üretir; [[ai-assisted-instructor-supervised-grading-feedback]], YZ puanlama kalitesini Ayrıntılı [[feedback]] ölçütlerine karşı değerlendirir; [[ai-assessment-scale-reform]], YZ’nin geleneksel değerlendirme ölçeklerini nasıl altüst ettiğini ele alır.
 
 - **Geçerliliği güçlendiren tasarımlar.** [[roe-assessment-twins-2026|Değerlendirme ikizleri]], aynı sonuçları değerlendiren daha az savunmasız bir eşdeğerle [[generative-ai|üretici YZ]]’ye açık bir görevi eşleştirir; Messick’in altı geçerlilik kanıtı dizisi boyunca tehditleri haritalar.
 
@@ -131,6 +131,21 @@ Otomatik madde seçimi, bir aracı yeniden şekillendirmeden kısaltabilir: birl
 - **YZ’ye özgü bir yapı için ölçek doğrulama.** [[chang-ai-cognitive-offloading-scale-2026|Chang (2026)]], [[cognitive-offloading]] için diziyi adım adım izler: 26 aday madde üç işlev boyunca (5 bellek, 10 yardımcı, 5 düşünme) 20’ye indirilmiş; Çalışma 1’de N = 665 ile KMO = 0,965 ve çıkarma öncesi χ²(325) = 8904,89 raporlanmıştır. Çalışma 2’de N = 1.123 ile ikinci düzey model CFI = 0,951, TLI = 0,944, RMSEA = 0,047 ve SRMR = 0,036 ile uyum göstermiş; CR 0,840–0,906, AVE 0,501–0,570, α = 0,944 ve bir aylık yeniden test 0,937 (n = 99) bulunmuştur. Cinsiyet genelinde tam skaler değişmezlik sağlanmış, ΔCFI ≤ 0,001’dir. Sınırlar da aynı hesaba aittir: CVI, HTMT ve gizil faktör korelasyonları raporlanmamıştır; dolayısıyla ayırt edici ve içerik geçerliliği gösterilmek yerine iddia edilmiştir. Birinci düzey üç faktörlü model ayrıca SRMR = 0,158 ile tek faktörlü modelin 0,051’ine karşı çıkmış ve birkaç madde davranıştan çok bağımlılığa ilişkin tutumları indekslemektedir.
 
 Kriter sorunu, YZ ölçütlerinin çoğunun tıkandığı yerdir ve yakın tarihli bir ölçek, görev temelli kanıtın nasıl göründüğünü gösterir. [[lau-critical-thinking-ai-use-scale-2026|Lau ve ark. (2026)]], altı çalışmada 1.341 yetişkinle 13 maddelik bir ölçüt geliştirmiş, üst düzey bir faktör altında üç faktörü doğrulamış, cinsiyet genelinde değişmezliği korumuş ve bir haftada 0,70, iki haftada 0,65 yeniden test katsayıları bildirmiştir. Kopyalanmaya değer kısım kriter çalışmasıdır: kanıtın mevcut, bozuk, ilgisiz ya da yok olduğu bir GPT-4o olgu doğrulama görevi doğruluk açısından puanlanmış ve daha yüksek puanlar, kullanılabilir kanıt bulunmadığında daha iyi yargıyı yordamıştır.
+
+### Araç başvuru tablosu
+
+Yukarıda belgelenen araçlar, kanıt olarak neleri destekleyebildikleri bakımından yapı olarak birbirinden daha az farklılaşır. Tablo, ana girişleri biçimlerine, arkalarındaki doğrulamaya ve her birinin taşıyamayacağı iddiaya eşler.
+
+| Araç | Yapı ve kapsam | Biçim | Arkasındaki doğrulama | Size neyi söyleyemeyeceği |
+| --- | --- | --- | --- | --- |
+| GLAT | GenAI okuryazarlığı: bilme ve anlama, kullanma ve uygulama, değerlendirme ve oluşturma, etik | 25 kavramlık bir plan üzerinde 20 çoktan seçmeli madde | 355 öğrenci, klasik test kuramı ve 2PL IRT, α = 0.80 | Aynı puanın başka bir derste ya da popülasyonda aynı şeyi ifade edip etmediği |
+| AIL-SAQ | İlkokul öğrencilerinin YZ okuryazarlığı | 4-6. sınıflar için 15 öz bildirim maddesi | 335 öğrencide açımlayıcı faktör analizi, 579’da doğrulayıcı, α = .934 | Gösterilmiş yetkinlik, çünkü öğrenci kendisi hakkında bildirimde bulunur |
+| SAIL | Üç alan ve dört iskeleli düzey boyunca YZ okuryazarlığı | Delphi kaynaklı çerçeve | Uzman görüş birliği | Bir puan: çerçeve öğretimi yapılandırır ama doğrulanmış kesme noktaları yoktur |
+| AI Literacy Heptagon | Bloom ile hizalanmış dört düzeyde yedi boyut | Kavramsal çerçeve | Yapı haritalaması | Biri madde geliştirip bunları doğrulayana kadar öğrenen hakkında hiçbir şey |
+| TAILS | Dil öğretmenlerinin ED-AI boyutlarında YZ okuryazarlığı | Faktör analizi yapılmış ölçek | Dil öğretmeni eğitiminde faktör analizi | Diğer derslerin öğretmenlerine aktarım |
+| Öğretmenlerin GenAI kullanımı anketi | Öğretmenlerin eğitimsel kullanımının altı boyutu | 486 öğretmenle doğrulama | Kullanımın çok boyutlu olduğunu doğrular | Sınıfta ne olduğu; öz bildirim bunu taşıyamaz |
+| CTAIU (YZ kullanımında eleştirel düşünme) | Doğrulama, YZ’yi anlama motivasyonu, sorumlu YZ üzerine düşünme | 13 madde | Altı çalışma, 1,341 yetişkin ve bir sohbet botu olgu doğrulama kriter görevi | Bir YZ okuryazarlığı ölçüsünün üzerine bir şey katıp katmadığı; yazarlar bunu test etmemiştir |
+| TAM ve UTAUT araçları | Algılanan fayda, kullanım kolaylığı, kullanım niyeti | Anket ölçekleri | Teknolojiler arası uzun bir yineleme kaydı | Gözlenen kullanım, çünkü niyet ile davranış ayrışır |
 
 ## Sorunlar ve sınırlar: ölçmenin gözden kaçırabilecekleri ve yanlış yapabilecekleri
 

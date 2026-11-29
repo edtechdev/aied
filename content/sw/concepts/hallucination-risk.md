@@ -1,6 +1,6 @@
 ---
 title: Hatari ya Kutunga Vitu Visivyokuwepo
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-28T22:40:00-05:00"
 created: "2026-10-13T06:18:00-04:00"
 type: concept
 foundations: [cognitive-offloading]
@@ -11,7 +11,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/hallucination-risk
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-28T22:25:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -70,6 +70,8 @@ Ulinzi dhidi ya uandishi kama huo unabeba mabadilishano yake: mtiririko wa ulinz
 **Vidokezo vya uaminifu vinaweza kuongeza utii badala yake.** Mwendo kinyume unaonekana pale matokeo yasiyotegemewa yanapopambwa: kuongeza marejeleo na ishara za uaminifu kwenye kiolesura cha mijadala ya ARMADA kulipandisha sehemu ya washiriki waliohama kutoka hukumu sahihi ya awali kuelekea msimamo usio sahihi wa AI kwa asilimia 112 (asilimia 31.8 dhidi ya 15.0), na ukaguzi wa mkono uligundua baadhi ya kesi zilizotajwa zikihusishwa vibaya na marejeleo yasiyohusika au ya kutunga ([[tuo-armada-multi-agent-debate-overreliance-2026|Tuo et al., 2026]]).
 
 Hali tofauti ya kushindwa ni swali lisilo sahihi (ill-posed). Katika [[bauyrzhan-genai-inorganic-chemistry-verification-2026|utafiti wa kuchunguza wa kigezo cha chatbot tatu kwenye maswali 42 ya kemia yasiyo ya organiki]], kila chatbot ilijibu kauli zilizo na kasoro kwa ujasiri, bila kutaja kasoro hiyo, kuuliza ufafanuzi au kukataa, na alama za kutokuwa na uhakika hazikuwahi kufikia hitimisho. Kushindwa huku si jibu lisilo sahihi bali msingi potofu uliokubaliwa kimya.
+
+**Kutojali kwa kielimu ni hali tofauti ya kushindwa.** [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] anataja matokeo yenye ufasaha yasiyofungamanishwa na kizuizi cha ushahidi, na ujuzi wake wa kielimu unalenga pengo kati ya mfumo wenye kujiamini unaosikika wa kweli na msingi usiokuwepo.
 
 Kugundua ni jambo moja; mwelekeo wa kuangalia ni jingine. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] waligundua kwamba watu wazima waliopata alama za juu katika kipimo cha ufikiri mahususi katika matumizi ya AI walihukumu ukweli kwa usahihi zaidi katika kazi ya kuhakiki ukweli ya GPT-4o, na faida iliongezeka pale chatbot haikutoa ushahidi unaofanya kazi — hali ambayo madai ya kutunga vitu visivyokuwepo ni magumu zaidi kuyagundua. Pande ya uthibitishaji, na si motisha ya jumla au tafakari, ndiyo iliyoleta athari, hali inayoweka ustahimilivu wa kutunga vitu visivyokuwepo katika tabia ya kukagua badala ya mitazamo kuelekea AI.
 

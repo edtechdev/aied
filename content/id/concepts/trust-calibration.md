@@ -8,9 +8,9 @@ ethics: [hallucination-risk, trust-calibration]
 audience: [learners]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education, reducing-over-reliance, verify-ai-output, study-with-ai]
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-28T22:40:00-05:00"
 translation_of: "concepts/trust-calibration"
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-28T22:25:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -149,6 +149,8 @@ Verifikasi juga merupakan sisi teramati dari kalibrasi, dan kini dapat diukur se
 **Pembelajar yang tampak paling tangguh adalah yang lebih memercayai alat itu.** Dalam survei atas 300 mahasiswa universitas Korea Selatan, [[kim-overtrust-ai-literacy-2026|Kim, Kim dan Zhang (2026)]] menemukan kepercayaan berlebih berkorelasi dengan [[self-efficacy|efikasi diri akademik]] (r = 0.230), [[motivation|motivasi intrinsik]] (r = 0.224) dan ekspektasi kinerja (r = 0.360), dan tidak berkorelasi dengan literasi AI (r = 0.051). Dalam model serial, efikasi diri memprediksi kepercayaan berlebih secara langsung pada B = 0.3901 (95% CI [0.2190, 0.5612]), di atas efek totalnya 0.3397, yang oleh penulis dibaca sebagai supresi. Kalibrasi tidak dapat dibaca dari keyakinan seorang pembelajar.
 
 Kalibrasi adalah keadaan, bukan luaran, dan luaran yang disahkannya memiliki halaman tersendiri. [[automation-bias]] mendokumentasikan kesalahan spesifik berupa menerima penilaian otomatis tanpa memeriksanya: seorang guru yang menerima tanda dasbor apa adanya, atau seorang penilai yang menerima skor mesin atas naskah yang tidak ia baca ulang.
+
+**Kepercayaan dan ketergantungan dapat saling menopang tanpa bukti akurasi baru.** [[xia-curiosity-ai-trust-dependence-2026|Xia et al. (2026)]] mengikuti 952 siswa lintas tiga gelombang tahunan: kepercayaan memprediksi ketergantungan fungsional berikutnya, ketergantungan memprediksi kepercayaan berikutnya, dan rasa ingin tahu serta ketergantungan bergantian di antaranya. Kepercayaan yang mengendap karena keakraban justru adalah kepercayaan yang menghentikan pemeriksaan agar tidak terjadi.
 
 ## Miskonsepsi Umum
 

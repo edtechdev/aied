@@ -2,7 +2,7 @@
 connected_resources: [pressing-prompts, student-guide-to-ai]
 title: 批判的思考
 created: "2026-10-10T21:52:28-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-28T22:40:00-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, cognitive-offloading]
 pedagogy: [scaffolding, socratic-method]
@@ -11,7 +11,7 @@ connected_faqs: [verify-ai-output]
 level: [higher ed]
 confidence: medium
 translation_of: concepts/critical-thinking
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-28T22:25:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -50,6 +50,8 @@ connected_articles: [abao-genai-critical-thinking-stem-review-2026, ai-overrelia
 
 GenAI利用と自己申告された批判的思考の結びつきは、ほぼ完全にGenAIの[[feedback-literacy|フィードバックリテラシー]]を通じて生じていました。中国の学部生421人では、フィードバックリテラシーが全体的な関連の71.98%を媒介し(β=0.185)、残った直接の経路は内省性の低い学生でのみ正でした(β=0.177)が、より内省的な学生では有意ではありませんでした([[genai-use-critical-thinking-moderation-2026|Yan他(2026)]])。
 
+[[abao-genai-critical-thinking-stem-review-2026|Abao他(2026)のレビュー]]は、STEM研究17件を通じて、この問いを認知的責任の問題として組み直します。重要なのは、学習者が結果を左右するどの推論を自分に残し、共有し、あるいは委ねるかであって、どれだけ、あるいはどれほど洗練されたプロンプトを書くかではありません。技術的に強いプロンプトでも推論を引き渡してしまうことがあり、平凡なプロンプトでも評価的なやり取りを始められます。
+
 文献はまた、悲観的な読みを測定ではなく論証として携えています。[[muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026|Muñiz and Castro Samayoa（2026）]]は、支配的な用法のパターンが、モデルへのアクセスではなく批判的思考を蝕むと論じます。彼らはこれを、思考は練習を通じてのみ改善するという Dewey の主張と、3つの機構——摩擦の除去、[[automation-bias|自動化バイアス]]、効率性の枠組み——に置いています。Zhao らとの緊張は現実のもので、文献の中では未解決です。彼らのメタ分析的な伸び g = 0.609 は設計された介入を記述し、Muñiz and Castro Samayoa は典型的な用法を記述します。併せて読むと、両者は設計の変数が重要だという点で一致し、管理されない既定がどのようなものかについて食い違っています。
 
 **調整という主張の[[meta-analysis-systematic-review|メタ分析的な]]よりどころ。**29件の実験を通じて、GenAIは高次の思考を中程度に高め(g=0.609)、批判的思考はES=0.691でした——[[problem-solving|問題解決]](0.745)を下回り、[[creativity|創造性]](0.444)を上回り——8〜16週間の介入で最も強く(0.759)、自己制御学習(SRL)が高い学習者で最も強く(0.863対0.284)([[zhao-genai-higher-order-thinking-meta-2026|Zhao他(2025)]])。
@@ -86,6 +88,8 @@ GenAI利用と自己申告された批判的思考の結びつきは、ほぼ完
 
 [[lara-nieto-critical-thinking-ai-scale-2026|Lara Nieto-Márquez et al. (2026)]]は、AIを用いた批判的思考の最初の目的を持った測定尺度を提供し、提案された三つの領域が重なりすぎて分離できないことを見出しました。潜在的な相関は非常に高く、抽出された平均分散は相関の二乗を下回り、弁別的妥当性の基準を満たす因子は一つもありませんでした。合計スコアは信頼できますが、次元は暫定的なままです。
 
+数学のコースでは、[[joung-math-error-genai-literacy-2026|Joung(2026)]]が、教員が意図的に埋め込んだGPT-4oの誤りを含む解答を学生に判定させました。誤りの検出は計算よりも大きく改善しましたが、コースを越えた転移は測定されていません。
+
 測定の問題は、汎用のテストを介するのではなく、直接的に攻められています。[[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]]は、6つの研究と1,341人の成人を通じて、AI利用における批判的思考を測る13項目の尺度を構築し、検証、AIを理解しようとする動機、責任あるAIについての省察という3つの側面を、1つの高次の因子の下に置きました。その基準の証拠は、この文献では珍しいものです。スコアはチャットボットのファクトチェック課題での正確さを予測し、ツールが使える証拠を提供しなかったときには、その優位はさらに広がりました。行動の効果を担ったのは検証であり、この尺度はAIへの肯定的な態度よりも、批判的思考の性向とはるかに強く関連していました。
 
 ## 他の概念とのつながり
@@ -102,6 +106,7 @@ GenAI利用と自己申告された批判的思考の結びつきは、ほぼ完
 - **批判的な[[human-ai-collaboration|人間–AI相互作用]]の構造としての役割の交代。**Kenzhebayeva他(2026)は、62人の教育心理学の教育実習前の学生が4つの専門的役割(ケース構成者、研究アナリスト、実践–介入主義者、内省的研究者)を交代し、生成された推奨を議論の対象とするデザインに基づく研究を報告します。参加者はAIの出力を心理学の理論と比較し、事例に合わない推奨を修正または拒否し、後のサイクルでは理論的な正当化の要求が増えましたが、権威があるように見える回答への過度の依存は続きました。([[kenzhebayeva-ai-role-rotation-pedagogical-model-2026|Kenzhebayeva他 2026]])
 - **専門分野における検証中心の統合。**大学の[[chemistry-education|化学教育]]における[[generative-ai|生成AI]]の批判的レビュー(Vega-Baudrit and Rivera Álvarez, 2026)は、化学的な推論が巨視的、微視的、記号的な表現にわたって調整されなければならないため、学生は理解していないことを検証できないと論じ、[[prior-knowledge]]と[[scaffolding]]が先に来て、検証は評価される活動として[[assessment]]に組み込まれるべきだと主張します。誤った前提を特定する、単位や機構の誤りを正す、生成された答えを却下する根拠を示すなどで、推論の痕跡としてプロンプトの記録と修正の履歴を残します。([[vega-baudrit-genai-university-chemistry-education-review-2026|Vega-Baudrit and Rivera Álvarez 2026]])
 - **防衛策だけでなく学習活動としての検証。**[[pearls-epistemic-verification-2026|Wang(2026)]]は、AI生成物の評価を、過程、証拠、アクセス、再現性、正当性、出典という相互依存する6つの次元に基づいて組織し、その保証を組み立てること、すなわち出力の流暢さではなく、が学問的専門性を築くものであると扱います。
+- **流暢さは理解ではない。**[[ayres-critical-ai-literacies-media-literacy-2026|Ayres(2026)]]は、流暢な出力を、点検よりも受容を誘う表層的な性質として扱い、教授の目標を懐疑主義ではなく解釈的な距離として枠づけます。
 
 **ナレッジベースで最も高く専門家評価された脆弱性は批判的思考です。**30人の専門家が評価した65の学習過程を通じて、批判的思考と批判的分析的思考は、報告書で最も高い混乱評価を受けました(平均5点中4.00点。評価者の96%が3以上)一方、強化は基準を下回り(2.40、43%)([[genai-support-threaten-learning-k20-expert-consensus-2026|Kendeou, Greene & Nixon他、2026]])。18の高次過程のうち10は、脆弱性のみについて合意に達しました。報告書はこれを一方的なリスク、トレードオフではないと読みます。
 

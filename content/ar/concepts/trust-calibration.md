@@ -1,7 +1,7 @@
 ---
 title: معايرة الثقة
 created: "2026-10-12T23:50:00-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-28T22:40:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
 pedagogy: [metacognition]
@@ -10,7 +10,7 @@ audience: [learners]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education, reducing-over-reliance, verify-ai-output, study-with-ai]
 translation_of: concepts/trust-calibration
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-28T22:25:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash
@@ -148,6 +148,8 @@ connected_articles: [abramson-trust-interaction-design-ai-enabled-systems-review
 **المتعلّمون الذين يبدون أكثر مرونة هم أنفسهم من وثقوا بالأداة أكثر.** في استقصاء شمل 300 طالب جامعي في كوريا الجنوبية، وجد [[kim-overtrust-ai-literacy-2026|Kim وKim وZhang (2026)]] أن الثقة المفرطة ترتبط بـ[[self-efficacy|الكفاءة الذاتية الأكاديمية]] (r = 0.230)، و[[motivation|الدافع الداخلي]] (r = 0.224)، وتوقّع الأداء (r = 0.360)، ولا ترتبط بثقافة الذكاء الاصطناعي (r = 0.051). وفي النموذج التسلسلي تنبّأت الكفاءة الذاتية بالثقة المفرطة مباشرةً عند B = 0.3901 (فاصل ثقة 95% [0.2190, 0.5612])، وهو أعلى من أثرها الكلي 0.3397، وهذا ما يقرأه المؤلفون ككبت. فالمعايرة لا تُقرأ من ثقة المتعلّم.
 
 المعايرة حالة لا نتيجة، والنتيجة التي تُجيزها لها صفحتها الخاصة. توثّق [[automation-bias]] الخطأ المحدّد، أي قبول حكم آلي دون فحصه: مدرّس يأخذ إشارة لوحة معلومات بقيمتها الظاهرة، أو مُقيّم يقبل درجة آلية على نص لم يُعِد قراءته.
+
+**الثقة والاعتماد يمكن أن يعزّز كل منهما الآخر دون دليل جديد على الدقة.** تابع [[xia-curiosity-ai-trust-dependence-2026|Xia وآخرون (2026)]] 952 طالبًا عبر ثلاث موجات سنوية: فتنبّأت الثقة باعتماد وظيفي لاحق، وتنبّأ الاعتماد بثقة لاحقة، وتعاقب الفضول والاعتماد بينهما. والثقة التي تستقرّ بالألفة هي بالضبط الثقة التي تمنع الفحص من الحدوث.
 
 ## المفاهيم الخاطئة الشائعة
 

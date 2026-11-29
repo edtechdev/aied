@@ -1,7 +1,7 @@
 ---
 title: "শিক্ষামূলক পরিমাপ"
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-28T22:40:00-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [educational-nlp, knowledge-tracing, learning-analytics]
@@ -11,7 +11,7 @@ confidence: medium
 connected_concepts: [interpreting-and-applying-aied-research, item-response-theory, assessment-validity, psychometrically-aware-ai, knowledge-tracing, student-modeling, educational-nlp, learning-analytics, ai-ed-evaluation, ai-assisted-educational-research, automated-assessment, limitations-in-aied-research, ai-literacy, technology-acceptance-model, self-efficacy, benchmark, self-report-measures, motivation, student-engagement]
 connected_articles: [acceptance-ai-english-tools-2026, age-tiered-ai-literacy-guidebooks-2026, ai-empathy-scale-psychometric-evaluation-2026, ai-literacy-assessment-misalignment, ai-literacy-heptagon-2026, ai-literacy-self-assessment-questionnaire-primary-2025, ai-scoring-language-bias-physics, ai-writes-code-student-writes-model-2026, assessing-student-drive-framework-2025, assessing-teachers-ai-literacy-measurement-tools-2026, assessment-latent-structure-human-llm-2026, bayesian-consensus-irt-item-banks-2026, bloom-taxonomy-llm-item-classification-2026, causal-modeling-competency-assessment-2026, chang-ai-cognitive-offloading-scale-2026, competent-generative-ai-use-measures-review-2026, cvengros-grading-handwritten-chemistry-ai-2026, edubehaviors-auditable-coding-educational-dialogues-2026, el-salvador-ai-tutoring-selection-claim-2026, genai-srl-l2-writing-scale-2026, guo-ai-literacy-developmental-paces-2026, human-in-the-loop-ai-scoring-national-assessment-2026, icap-cognitive-engagement-llm-agents, jin-glat-genai-literacy-assessment, know-when-to-trust-ai-scoring-reliability-2026, lau-critical-thinking-ai-use-scale-2026, llm-benchmark-secondary-science-topics-2026, llm-difficulty-calibration-programming-exams-2026, llm-item-difficulty-prediction, mental-health-literacy-students-llms-2026, multimodal-item-parameter-estimation-2026, personalized-neural-cognitive-architecture-search-2026, proiqa-math-item-quality-assessment-2026, questionnaire-teachers-genai-uses-validation-2026, razavi-powers-item-difficulty-llm-2026, roe-assessment-twins-2026, same-construct-same-conclusion-self-report-vs-performance-2026, semantic-variability-llm-conversation-assessment-2026, student-llm-use-ai-question-difficulty-data-science-2026, studentbench-ai-human-tutoring-gre-2026, synthetic-educational-data-structural-fidelity-2026, tassilova-ai-anxiety-scale-russian-2026, teacher-education-ai-literacy-sdt-2026, worden-foundationalassist-knowledge-tracing-dataset-2026, xiong-ai-educational-measurement-review-2026]
 translation_of: concepts/educational-measurement
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-28T22:25:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -98,6 +98,21 @@ ai_assist:
 - **এআই-নির্দিষ্ট একটি গঠন-প্রত্যয়ের জন্য স্কেল বৈধকরণ।** [[chang-ai-cognitive-offloading-scale-2026|Chang (2026)]] [[cognitive-offloading|জ্ঞানীয় অফলোডিং]]-এর ক্রম অনুসরণ করেন: 26টি প্রার্থী আইটেম তিনটি ফাংশন জুড়ে 20-এ হ্রাস (5 স্মৃতি, 10 সহায়ক, 5 চিন্তা), Study 1-এ N = 665-এ নিষ্কাশনের আগে KMO = 0.965 এবং χ²(325) = 8904.89 রিপোর্ট করে। Study 2-এ N = 1,123-এ CFI = 0.951, TLI = 0.944, RMSEA = 0.047 এবং SRMR = 0.036-এ একটি দ্বিতীয়-ক্রম মডেল ফিট হয়েছে, CR 0.840–0.906, AVE 0.501–0.570, α = 0.944 এবং এক-মাস পুনঃপরীক্ষা 0.937 (n = 99)। লিঙ্গ জুড়ে সম্পূর্ণ scalar অপরিবর্তনশীলতা টিকে গেছে, ΔCFI ≤ 0.001 সহ। সীমাগুলি একই বিবরণের অন্তর্গত: কোনো CVI, কোনো HTMT এবং কোনো সুপ্ত-ফ্যাক্টর সম্পর্ক রিপোর্ট করা হয়নি, তাই বৈষম্যমূলক ও বিষয়বস্তু-বৈধতা প্রদর্শিত নয় বরং দাবি করা হয়েছে। প্রথম-ক্রম তিন-ফ্যাক্টর মডেলও এক-ফ্যাক্টর মডেলের 0.051-এর বিপরীতে SRMR = 0.158 পোস্ট করেছে, এবং বেশ কয়েকটি আইটেম আচরণের বদলে নির্ভরতার প্রতি মনোভাব সূচিত করে।
 
 মানদণ্ডের সমস্যা হলো সেখানেই যেখানে বেশিরভাগ এআই সরঞ্জাম আটকে যায়, আর একটি সাম্প্রতিক স্কেল দেখায় কাজ-ভিত্তিক প্রমাণ কেমন দেখতে হয়। [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] ছয়টি গবেষণায় 1,341 প্রাপ্তবয়স্ক জুড়ে একটি 13-আইটেমের পরিমাপ তৈরি করেছেন, একটি উচ্চতর-ক্রম ফ্যাক্টরের অধীনে তিনটি উপাদান নিশ্চিত করেছেন, লিঙ্গ জুড়ে অপরিবর্তনশীলতা ধরে রেখেছেন, এবং এক সপ্তাহে .70 ও দুই সপ্তাহে .65 পুনঃপরীক্ষা সহগ রিপোর্ট করেছেন। মানদণ্ড-গবেষণাটিই অনুকরণের যোগ্য অংশ: একটি GPT-4o তথ্য-যাচাই কাজ, যেখানে প্রমাণ উপস্থিত, নষ্ট, অপ্রাসঙ্গিক বা অনুপস্থিত ছিল এবং সত্যতা-নির্ভুলতার জন্য স্কোর করা হয়েছিল, যেখানে উচ্চতর স্কোর ব্যবহারযোগ্য প্রমাণ না থাকলে আরও ভালো বিচার পূর্বানুমান করেছে।
+
+### সরঞ্জামের রেফারেন্স সারণি
+
+উপরে নথিভুক্ত সরঞ্জামগুলি গঠনের চেয়ে প্রমাণ হিসেবে কী সমর্থন করতে পারে তাতে বেশি ভিন্ন। সারণিটি প্রধান এন্ট্রিগুলিকে তাদের বিন্যাস, তাদের পেছনের বৈধতা এবং প্রত্যেকটি যে দাবি বহন করতে পারে না তার সঙ্গে মিলিয়ে দেয়।
+
+| সরঞ্জাম | গঠন ও পরিধি | বিন্যাস | পেছনের বৈধতা | যা এটি আপনাকে বলতে পারে না |
+| --- | --- | --- | --- | --- |
+| GLAT | GenAI সাক্ষরতা: জানা ও বোঝা, ব্যবহার ও প্রয়োগ, মূল্যায়ন ও সৃষ্টি, নৈতিকতা | 25-ধারণার ব্লুপ্রিন্টে 20টি বহুনির্বাচনী আইটেম | 355 শিক্ষার্থী, ধ্রুপদী পরীক্ষা-তত্ত্ব ও 2PL IRT, α = 0.80 | একই স্কোর অন্য কোর্স বা জনগোষ্ঠীতে একই জিনিস বোঝায় কি না |
+| AIL-SAQ | প্রাথমিক শিক্ষার্থীদের এআই সাক্ষরতা | 15টি স্ব-প্রতিবেদন আইটেম, চতুর্থ থেকে ষষ্ঠ শ্রেণি | 335 শিক্ষার্থীর উপর অন্বেষণমূলক উপাদান-বিশ্লেষণ, 579-এর উপর নিশ্চিতকরণমূলক, α = .934 | প্রদর্শিত সামর্থ্য, কারণ শিক্ষার্থী নিজেই নিজের সম্পর্কে প্রতিবেদন করে |
+| SAIL | তিনটি ডোমেইন ও চারটি স্ক্যাফোল্ডেড স্তরে এআই সাক্ষরতা | দেলফি-উদ্ভূত কাঠামো | বিশেষজ্ঞ ঐকমত্য | একটি স্কোর: কাঠামোটি নির্দেশনা গঠন করে কিন্তু বৈধায়িত কাট-পয়েন্ট নেই |
+| এআই সাক্ষরতা সপ্তভুজ | ব্লুম-সামঞ্জস্যপূর্ণ চারটি স্তরে সাতটি মাত্রা | ধারণাগত কাঠামো | গঠন-মানচিত্রণ | কোনো শিক্ষার্থী সম্পর্কে যেকোনো কিছু, যতক্ষণ না কেউ আইটেম তৈরি করে সেগুলি বৈধায়িত করে |
+| TAILS | ED-AI মাত্রায় ভাষা শিক্ষকদের এআই সাক্ষরতা | উপাদান-বিশ্লেষিত স্কেল | ভাষা শিক্ষক শিক্ষায় উপাদান বিশ্লেষণ | অন্য বিষয়ের শিক্ষকদের কাছে স্থানান্তর |
+| শিক্ষকদের GenAI ব্যবহার প্রশ্নাবলি | শিক্ষকদের শিক্ষামূলক ব্যবহারের ছয়টি মাত্রা | 486-শিক্ষক বৈধায়ন | নিশ্চিত করে যে ব্যবহার বহুমাত্রিক | শ্রেণিকক্ষে কী ঘটে, যা স্ব-প্রতিবেদন বহন করতে পারে না |
+| CTAIU (এআই ব্যবহারে সমালোচনামূলক চিন্তা) | যাচাই, এআই বোঝার প্রেরণা, দায়িত্বশীল এআই নিয়ে প্রতিফলন | 13টি আইটেম | ছয়টি গবেষণা, 1,341 প্রাপ্তবয়স্ক, একটি চ্যাটবট তথ্য-যাচাই মানদণ্ড কাজসহ | এআই সাক্ষরতার পরিমাপের ওপরে এটি কিছু যোগ করে কি না, যা লেখকরা পরীক্ষা করেননি |
+| TAM ও UTAUT সরঞ্জাম | অনুভূত উপযোগিতা, ব্যবহারে সহজতা, ব্যবহারের অভিপ্রায় | জরিপ স্কেল | প্রযুক্তি জুড়ে দীর্ঘ পুনরাবৃত্তি রেকর্ড | পর্যবেক্ষিত ব্যবহার, কারণ অভিপ্রায় ও আচরণের বিচ্যুতি ঘটে |
 
 ## সমস্যা ও সীমাবদ্ধতা: পরিমাপ কী মিস করতে পারে বা ভুল করতে পারে
 

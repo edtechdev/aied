@@ -1,7 +1,7 @@
 ---
 title: Güven Kalibrasyonu
 created: "2026-10-14T22:15:00-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-28T22:40:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
 pedagogy: [metacognition]
@@ -10,7 +10,7 @@ audience: [learners]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education, reducing-over-reliance, verify-ai-output, study-with-ai]
 translation_of: concepts/trust-calibration
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-28T22:25:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -145,6 +145,8 @@ Doğrulama aynı zamanda kalibrasyonun gözlenebilir yüzüdür ve artık bir e�
 **En dayanıklı görünen öğrenenler, araca daha çok güvenenlerdir.** 300 Güney Koreli üniversite öğrencisiyle yapılan bir ankette [[kim-overtrust-ai-literacy-2026|Kim, Kim ve Zhang (2026)]], aşırı güvenin [[self-efficacy|akademik öz-yeterlilik]] (r = 0,230), [[motivation|içsel motivasyon]] (r = 0,224) ve performans beklentisi (r = 0,360) ile ilişkili olduğunu, YZ okuryazarlığıyla ise ilişkili olmadığını (r = 0,051) bulmuştur. Seri modelde öz-yeterlilik aşırı güveni doğrudan B = 0,3901 düzeyinde yordamıştır (95% GA [0,2190; 0,5612]) ve bu, yazarların baskılama olarak okuduğu 0,3397’lik toplam etkisinin üzerindedir. Kalibrasyon, bir öğrenenin özgüveninden okunamaz.
 
 Kalibrasyon bir sonuç değil bir durumdur ve izin verdiği sonucun kendi sayfası vardır. [[automation-bias]], otomatik bir yargıyı sınamadan kabul etmenin özgül hatasını belgeler: bir öğretmenin gösterge panelindeki bir işareti olduğu gibi alması ya da bir değerlendiricinin yeniden okumadığı bir yazıya makine puanını kabul etmesi.
+
+**Güven ve bağımlılık, doğruluğa dair yeni kanıt olmadan birbirini besleyebilir.** [[xia-curiosity-ai-trust-dependence-2026|Xia ve ark. (2026)]] 952 öğrenciyi üç yıllık dalga boyunca izlemiştir: güven sonraki işlevsel bağımlılığı yordamış, bağımlılık sonraki güveni yordamış ve arada merak ile bağımlılık birbirini izlemiştir. Aşinalıkla yerleşen güven, tam da denetimin gerçekleşmesini durduran güvendir.
 
 ## Yaygın yanlış anlamalar
 

@@ -9,9 +9,9 @@ technology: [generative-ai]
 connected_faqs: [verify-ai-output]
 level: [higher ed]
 confidence: medium
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-28T22:40:00-05:00"
 translation_of: "concepts/critical-thinking"
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-28T22:25:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -50,6 +50,8 @@ Artikel-artikel dalam basis pengetahuan mengeksplorasi berpikir kritis melalui l
 
 Kaitan penggunaan GenAI dengan berpikir kritis yang dilaporkan sendiri berjalan hampir seluruhnya melalui [[feedback-literacy|literasi umpan balik]] GenAI: pada 421 mahasiswa sarjana Tiongkok, literasi umpan balik memediasi 71.98% dari asosiasi total (β=0.185), dan jalur langsung residual hanya positif bagi siswa yang kurang reflektif (β=0.177) serta tidak signifikan bagi yang lebih reflektif ([[genai-use-critical-thinking-moderation-2026|Yan et al. (2026)]]).
 
+[[abao-genai-critical-thinking-stem-review-2026|Tinjauan Abao et al. (2026)]] atas 17 studi STEM membingkai ulang pertanyaan sebagai pertanyaan tanggung jawab kognitif: yang penting adalah penalaran konsekuensial mana yang dipertahankan, dibagikan, atau didelegasikan pembelajar, bukan seberapa banyak atau seberapa canggih mereka memberi prompt. Prompt yang secara teknis kuat tetap dapat menyerahkan penalaran, sementara prompt yang biasa dapat memulai pertukaran evaluatif.
+
 Korpus juga memuat bacaan pesimistis dalam bentuk argumen alih-alih pengukuran. [[muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026|Muñiz dan Castro Samayoa (2026)]] berargumen bahwa pola penggunaan yang dominan menggerus berpikir kritis, bukan akses ke model. Mereka bersandar pada klaim Dewey bahwa berpikir membaik hanya melalui latihan, dan pada tiga mekanisme: hilangnya gesekan, [[automation-bias|bias otomasi]], dan bingkai efisiensi. Ketegangan dengan Zhao et al. nyata dan belum terselesaikan dalam korpus. Keuntungan meta-analitik mereka sebesar g = 0.609 menggambarkan intervensi yang dirancang, sementara Muñiz dan Castro Samayoa menggambarkan penggunaan tipikal. Dibaca bersama, keduanya sepakat bahwa variabel desainlah yang penting, dan berbeda pendapat tentang seperti apa default yang tidak dikelola.
 
 **Titik jangkar [[meta-analysis-systematic-review|meta-analitik]] untuk klaim moderasi.** Di 29 eksperimen, GenAI menaikkan berpikir tingkat tinggi secara moderat (g = 0.609), dengan berpikir kritis pada ES = 0.691 — di bawah [[problem-solving|pemecahan masalah]] (0.745) dan di atas [[creativity|kreativitas]] (0.444) — paling kuat untuk intervensi 8–16 minggu (0.759) dan bagi pembelajar dengan SRL tinggi (0.863 berbanding 0.284) ([[zhao-genai-higher-order-thinking-meta-2026|Zhao et al. (2025)]]).
@@ -86,6 +88,8 @@ Survei lintas-seksional yang lebih besar menunjuk arah sebaliknya: di antara 1,1
 - **Penalaran daring dapat diukur dari perilaku pencarian, dan terbelah menjadi dua.** Di antara 459 mahasiswa tahun pertama dengan log yang dapat dianalisis saat mencari di web terbuka, [[illmann-gen-cor-log-data-indicators-2026|Illmann et al. (2026)]] menemukan bahwa formulasi kueri dan inspeksi halaman hasil membentuk faktor terpisah yang tak berkorelasi, sehingga satu skor akuisisi salah menggambarkan konstruknya.
 
 [[lara-nieto-critical-thinking-ai-scale-2026|Lara Nieto-Márquez et al. (2026)]] menyediakan ukuran khusus pertama untuk berpikir kritis dengan AI dan menemukan tiga domain yang diusulkannya tumpang-tindih terlalu berat untuk dipisahkan: korelasi laten sangat tinggi, average variance extracted jatuh di bawah korelasi kuadrat, dan kriteria validitas diskriminan tidak terpenuhi untuk faktor mana pun. Skor totalnya reliabel, tetapi dimensinya tetap provisoris.
+
+Dalam sebuah mata kuliah matematika, [[joung-math-error-genai-literacy-2026|Joung (2026)]] meminta siswa menilai solusi yang sudah dikerjakan dengan kesalahan GPT-4o yang sengaja disematkan oleh pengajar; deteksi kesalahan meningkat lebih banyak daripada komputasi, tetapi transfer di luar mata kuliah tidak diukur.
 
 Masalah pengukuran kini ditangani secara langsung, bukan melalui tes serbaguna. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] membangun ukuran 13 butir untuk berpikir kritis dalam penggunaan AI lintas enam studi dan 1,341 orang dewasa, dengan tiga faset — verifikasi, motivasi untuk memahami AI, dan refleksi atas AI yang bertanggung jawab — di bawah satu faktor orde tinggi. Bukti kriterianya jarang dalam literatur ini: skor memprediksi akurasi pada tugas pemeriksaan fakta dengan chatbot, dan keunggulannya melebar ketika alat itu tidak menyediakan bukti yang dapat dipakai. Verifikasi membawa efek perilaku, dan ukuran itu jauh lebih kuat berkaitan dengan disposisi berpikir kritis daripada dengan sikap positif terhadap AI.
 

@@ -9,9 +9,9 @@ technology: [generative-ai]
 connected_faqs: [verify-ai-output]
 level: [higher ed]
 confidence: medium
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-28T22:40:00-05:00"
 translation_of: "concepts/critical-thinking"
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-28T22:25:00-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -50,6 +50,8 @@ Tietopohjan artikkelit tarkastelevat kriittistä ajattelua [[design-based-resear
 
 GenAI:n käytön yhteys itse raportoituun kriittiseen ajatteluun kulki lähes kokonaan GenAI-[[feedback-literacy|palautelukutaidon]] kautta: 421 kiinalaisella perusopiskelijalla palautelukutaito välitti 71,98 % kokonaisyhteydestä (β=0,185), ja jäännössuora polku oli positiivinen vain vähemmän reflektiivisille opiskelijoille (β=0,177) ja ei-merkitsevä reflektiivisemmille ([[genai-use-critical-thinking-moderation-2026|Yan et al. (2026)]]).
 
+[[abao-genai-critical-thinking-stem-review-2026|Abaon ym. vuoden 2026 katsaus]] 17 STEM-tutkimuksesta kehystää kysymyksen uudelleen kognitiivisen vastuun kysymykseksi: ratkaisevaa on, mitä seurauksia tuottavaa päättelyä oppija pitää itsellään, jakaa vai delegoi, ei se, kuinka paljon tai kuinka taitavasti hän kehottaa. Teknisesti vahva kehote voi silti luovuttaa päättelyn, kun taas tavanomainen kehote voi käynnistää arvioivan vaihdon.
+
 Korpus kantaa myös pessimistisen luennan argumenttina mittaamisen sijaan. [[muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026|Muñiz ja Castro Samayoa (2026)]] väittävät, että vallitseva käyttökuvio kuluttaa kriittistä ajattelua, ei mallin saatavuus. He perustavat tämän Deweyn väitteeseen, että ajattelu paranee vain harjoituksen kautta, ja kolmeen mekanismiin: poistettu kitka, [[automation-bias|automaatioharha]] ja tehokkuuskehys. Jännite Zhao et al:n kanssa on todellinen eikä ratkennut korpuksessa. Heidän meta-analyyttinen voittonsa g = 0,609 kuvaa suunniteltuja interventioita, kun taas Muñiz ja Castro Samayoa kuvaavat tyypillistä käyttöä. Yhdessä luettuina molemmat ovat samaa mieltä siitä, että suunnittelumuuttuja ratkaisee, ja eri mieltä siitä, miltä hallitsematon oletusasetus näyttää.
 
 **[[meta-analysis-systematic-review|Meta-analyyttinen]] ankkuri moderointiväitteelle.** 29 kokeessa GenAI nosti korkeamman asteen ajattelua kohtalaisesti (g = 0,609), kriittisen ajattelun osalta ES = 0,691 — alle [[problem-solving|ongelmanratkaisun]] (0,745) ja yli [[creativity|luovuuden]] (0,444) — voimakkaimmin 8–16 viikon interventioissa (0,759) ja korkean itsesäätelyn oppijoilla (0,863 vs. 0,284) ([[zhao-genai-higher-order-thinking-meta-2026|Zhao et al. (2025)]]).
@@ -87,6 +89,8 @@ Suurempi poikkileikkauskysely osoittaa toiseen suuntaan: 1 157 kiinalaisella jat
 
 [[lara-nieto-critical-thinking-ai-scale-2026|Lara Nieto-Márquez et al. (2026)]] tarjosivat ensimmäisen erikoistyökalun kriittiselle ajattelulle tekoälyn kanssa ja havaitsivat, että sen kolme ehdotettua ulottuvuutta olivat vahvasti limittyneitä keskenään: latentit korrelaatiot olivat erittäin korkeita, keskimääräinen selitetty varianssi jäi neliöidytyihin korrelaatioihin verrattuna, eikä missään tekijässä täyttynyt diskriminanttivaliditeetin kriteeri. Kokonaispistemäärä on luotettava, mutta ulottuvuudet ovat vielä alustavia.
 
+Matematiikan kurssilla [[joung-math-error-genai-literacy-2026|Joung (2026)]] antoi opiskelijoiden arvioida valmiiksi ratkaistuja tehtäviä, joihin opettaja oli upottanut tahallaan GPT-4o:n virheitä; virheiden havaitseminen parani enemmän kuin laskeminen, mutta siirtymää kurssin ulkopuolelle ei mitattu.
+
 Mittausongelmaan käydään nyt suoraan käsiksi yleispätevien testien sijaan. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] rakensivat 13 kohdan mittarin tekoälyn käytön kriittiselle ajattelulle kuuden tutkimuksen ja 1 341 aikuisen aineistossa; siinä on kolme ulottuvuutta — verifiointi, motivaatio ymmärtää tekoälyä ja reflektio vastuullisesta tekoälystä — kaikki yhden toisen kertaluvun faktorin alla. Sen kriteerinäyttö on tässä kirjallisuudessa harvinaista: pisteet ennustivat tarkkuutta chatbotin faktantarkistustehtävässä, ja etu kasvoi, kun työkalu ei tarjonnut käyttökelpoista näyttöä. Verifiointi kantoi käyttäytymisvaikutuksen, ja mittari oli selvästi voimakkaammin yhteydessä kriittisen ajattelun dispositioon kuin myönteisiin asenteisiin tekoälyä kohtaan.
 
 ## Yhteydet muihin käsitteisiin
@@ -107,6 +111,7 @@ Kriittinen ajattelu leikkaa [[scaffolding|tukemisen]] (tekoälytuen suunnittelu,
 
 - **Verifiointikeskeinen integraatio oppiaineessa.** Kriittinen katsaus [[generative-ai|generatiivisesta tekoälystä]] yliopiston [[chemistry-education|kemian opetuksessa]] (Vega-Baudrit ja Rivera Álvarez, 2026) väittää, että koska kemiallinen päättely on koordinoitava makroskooppisten, submikroskooppisten ja symbolisten esitysten välillä, opiskelijat eivät voi verifioida sitä, mitä eivät ymmärrä, joten [[prior-knowledge|aiempi tietämys]] ja [[scaffolding|tukeminen]] tulevat ensin ja verifiointi tulisi suunnitella [[assessment|arviointiin]] arvioiduksi toiminnoksi: tunnista väärä oletus, korjaa yksikkö- tai mekanismivirhe tai perustele tuotetun vastauksen hylkääminen pitäen kehotelokit ja revisiohistorian päättelyn jälkinä. ([[vega-baudrit-genai-university-chemistry-education-review-2026|Vega-Baudrit ja Rivera Álvarez 2026]])
 - **Verifiointi oppimistoimintana, ei vain suojakeinona.** [[pearls-epistemic-verification-2026|Wang (2026)]] järjestää tekoälyartefaktien arvioinnin kuuden toisistaan riippuvaisen ulottuvuuden ympärille — Process, Evidence, Access, Reproducibility, Legitimacy ja Source — ja kohtelee tuon oikeutuksen kokoamista, ei tuotoksen sujuvuutta, alakohtaisen asiantuntemuksen rakentajana.
+- **Sujuvuus ei ole ymmärtämistä.** [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] pitää sujuvaa tuotosta pintatason ominaisuutena, joka houkuttelee hyväksymään tarkastamisen sijaan, ja kehystää opetuksen tavoitteeksi tulkinnallisen etäisyyden kyynisyyden sijaan.
 
 **Tietopohjan suurin asiantuntijoiden arvioima haavoittuvuus on kriittinen ajattelu.** 65 oppimisprosessista, jotka 30 asiantuntijaa arvioi, kriittinen ajattelu ja kriittis-analyyttinen ajattelu saivat raportin korkeimman häiriöluokituksen (keskiarvo 4,00 viidestä; 96 % arvioijista vähintään 3) ja vahvistuminen jäi kynnyksen alle (2,40, 43 %) ([[genai-support-threaten-learning-k20-expert-consensus-2026|Kendeou, Greene & Nixon et al., 2026]]). Kahdeksastatoista korkeamman asteen prosessista kymmenen saavutti konsensuksen vain haavoittuvuudesta, minkä raportti lukee yksipuoliseksi riskiksi vaihtokaupan sijaan.
 

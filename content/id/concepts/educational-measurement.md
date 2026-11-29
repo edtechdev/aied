@@ -7,9 +7,9 @@ technology: [educational-nlp, knowledge-tracing, learning-analytics]
 assessment: [assessment-validity, item-response-theory, psychometrically-aware-ai]
 connected_faqs: [ai-literacy-evidence, evaluating-ai-interventions-methods]
 confidence: medium
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-28T22:40:00-05:00"
 translation_of: "concepts/educational-measurement"
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-28T22:25:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -107,6 +107,21 @@ Seleksi butir otomatis dapat memendekkan instrumen tanpa membentuknya ulang: opt
 - **Memvalidasi skala untuk konstruk yang spesifik AI.** [[chang-ai-cognitive-offloading-scale-2026|Chang (2026)]] menelusuri urutan untuk [[cognitive-offloading]]: 26 butir kandidat dikurangi menjadi 20 di tiga fungsi (5 memori, 10 asisten, 5 berpikir), dengan Studi 1 pada N = 665 melaporkan KMO = 0.965 dan χ²(325) = 8904.89 sebelum ekstraksi. Studi 2 pada N = 1,123 mencocokkan model orde kedua pada CFI = 0.951, TLI = 0.944, RMSEA = 0.047 dan SRMR = 0.036, dengan CR 0.840–0.906, AVE 0.501–0.570, α = 0.944 dan uji ulang satu bulan 0.937 (n = 99). Invarian skalar penuh lintas gender terpenuhi, dengan ΔCFI ≤ 0.001. Batasannya termasuk dalam uraian yang sama: tidak ada CVI, tidak ada HTMT dan tidak ada korelasi faktor laten yang dilaporkan, sehingga validitas diskriminan dan isi dinyatakan alih-alih dibuktikan. Model tiga faktor orde pertama juga mencatat SRMR = 0.158 berbanding 0.051 untuk model satu faktor, dan beberapa butir mengindeks sikap terhadap ketergantungan alih-alih perilaku.
 
 Masalah kriteria adalah tempat sebagian besar instrumen AI mandek, dan satu skala terkini menunjukkan seperti apa bukti berbasis tugas. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] mengembangkan ukuran 13 butir lintas enam studi dengan 1,341 orang dewasa, mengonfirmasi tiga faktor di bawah satu faktor orde tinggi, mempertahankan invariansi lintas jenis kelamin, dan melaporkan koefisien uji ulang 0.70 pada satu pekan dan 0.65 pada dua pekan. Studi kriterianya adalah bagian yang layak ditiru: tugas pemeriksaan fakta dengan GPT-4o yang di dalamnya bukti hadir, rusak, tidak relevan, atau tidak ada, dinilai untuk akurasi kebenaran, dengan skor yang lebih tinggi memprediksi penilaian yang lebih baik ketika tidak ada bukti yang dapat dipakai.
+
+### Tabel rujukan instrumen
+
+Instrumen yang didokumentasikan di atas berbeda bukan terutama dalam konstruk melainkan dalam apa yang dapat mereka dukung sebagai bukti. Tabel ini memetakan entri-entri utama ke formatnya, validasi di baliknya, dan klaim yang tidak dapat dibawa oleh masing-masing instrumen.
+
+| Instrumen | Konstruk dan cakupan | Format | Validasi di baliknya | Apa yang tidak dapat diberitahukannya |
+| --- | --- | --- | --- | --- |
+| GLAT | Literasi GenAI: mengetahui dan memahami, menggunakan dan menerapkan, mengevaluasi dan menciptakan, etika | 20 butir pilihan ganda pada cetak biru 25 konsep | 355 siswa, teori tes klasik dan IRT 2PL, α = 0.80 | Apakah skor yang sama berarti hal yang sama di mata kuliah atau populasi lain |
+| AIL-SAQ | Literasi AI siswa sekolah dasar | 15 butir laporan diri, kelas 4 sampai 6 | Analisis faktor eksploratori pada 335 siswa, konfirmatori pada 579, α = .934 | Kompetensi yang ditunjukkan, karena siswa melaporkan tentang dirinya sendiri |
+| SAIL | Literasi AI lintas tiga domain dan empat tingkat berperancah | Kerangka turunan Delphi | Konsensus pakar | Sebuah skor: kerangka ini menata pengajaran tetapi tidak memiliki titik potong yang tervalidasi |
+| Heptagon Literasi AI | Tujuh dimensi pada empat tingkat yang selaras dengan Bloom | Kerangka konseptual | Pemetaan konstruk | Apa pun tentang pembelajar sampai seseorang menyusun butir dan memvalidasinya |
+| TAILS | Literasi AI guru bahasa pada dimensi ED-AI | Skala yang dianalisis faktor | Analisis faktor dalam pendidikan guru bahasa | Transfer ke guru mata pelajaran lain |
+| Kuesioner penggunaan GenAI oleh guru | Enam dimensi penggunaan pendidikan oleh guru | Validasi 486 guru | Menegaskan bahwa penggunaan bersifat multidimensional | Apa yang terjadi di kelas, yang tidak dapat dibawa oleh laporan diri |
+| CTAIU (berpikir kritis dalam penggunaan AI) | Verifikasi, motivasi untuk memahami AI, refleksi atas AI yang bertanggung jawab | 13 butir | Enam studi, 1,341 orang dewasa, dengan tugas kriteria pemeriksaan fakta berbantuan chatbot | Apakah ia menambah sesuatu di atas ukuran literasi AI, yang tidak diuji para penulis |
+| Instrumen TAM dan UTAUT | Kegunaan yang dipersepsikan, kemudahan penggunaan, niat untuk menggunakan | Skala survei | Rekam jejak replikasi yang panjang lintas teknologi | Penggunaan yang teramati, karena niat dan perilaku menyimpang |
 
 ## Masalah dan keterbatasan: apa yang bisa terlewat atau keliru dalam pengukuran
 

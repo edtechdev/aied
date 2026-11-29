@@ -1,7 +1,7 @@
 ---
 title: Calibrazione della fiducia
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-28T22:40:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
 pedagogy: [metacognition]
@@ -10,7 +10,7 @@ audience: [learners]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education, reducing-over-reliance, verify-ai-output, study-with-ai]
 translation_of: concepts/trust-calibration
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-28T22:25:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -143,6 +143,8 @@ La verifica è anche il lato osservabile della calibrazione, e oggi è misurabil
 **I discenti che sembrano più resilienti sono quelli che si fidavano di più dello strumento.** In un sondaggio su 300 studenti universitari sudcoreani, [[kim-overtrust-ai-literacy-2026|Kim, Kim e Zhang (2026)]] hanno trovato che il sovraffidamento correlava con l'[[self-efficacy|auto-efficacia accademica]] (r = 0,230), la [[motivation|motivazione intrinseca]] (r = 0,224) e l'aspettativa di prestazione (r = 0,360), e non con l'alfabetizzazione all'IA (r = 0,051). Nel modello seriale l'auto-efficacia prediceva direttamente il sovraffidamento a B = 0,3901 (IC 95% [0,2190, 0,5612]), sopra il suo effetto totale di 0,3397, che gli autori leggono come soppressione. La calibrazione non si può dedurre dalla fiducia di un discente.
 
 La calibrazione è uno stato, non un esito, e l'esito che autorizza ha una propria pagina. [[automation-bias]] documenta l'errore specifico di accettare un giudizio automatizzato senza verificarlo: un insegnante che prende per buono un flag di dashboard, o un valutatore che accetta un punteggio automatico su un elaborato che non ha riletto.
+
+**Fiducia e dipendenza possono alimentarsi a vicenda senza nuove prove di accuratezza.** [[xia-curiosity-ai-trust-dependence-2026|Xia et al. (2026)]] hanno seguito 952 studenti attraverso tre ondate annuali: la fiducia prediceva la successiva dipendenza funzionale, la dipendenza prediceva la successiva fiducia, e curiosità e dipendenza si alternavano nel mezzo. La fiducia consolidata per familiarità è esattamente la fiducia che impedisce che il controllo avvenga.
 
 ## Idee sbagliate comuni
 

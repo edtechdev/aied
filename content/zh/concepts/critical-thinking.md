@@ -2,7 +2,7 @@
 connected_resources: [pressing-prompts, student-guide-to-ai]
 title: 批判性思维
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-28T22:40:00-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, cognitive-offloading]
 pedagogy: [scaffolding, socratic-method]
@@ -11,7 +11,7 @@ connected_faqs: [verify-ai-output]
 level: [higher ed]
 confidence: medium
 translation_of: concepts/critical-thinking
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-28T22:25:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -54,6 +54,8 @@ connected_articles: [abao-genai-critical-thinking-stem-review-2026, ai-overrelia
 
 生成式人工智能使用与自陈批判性思维之间的关联，几乎完全经由生成式人工智能[[feedback-literacy]]传导：在 421 名中国本科生中，反馈素养中介了总关联的 71.98%（β=0.185），而剩余的直接路径只对反思性较低的学生为正（β=0.177），对反思性较高的学生不显著（[[genai-use-critical-thinking-moderation-2026|Yan 等（2026）]]）。
 
+[[abao-genai-critical-thinking-stem-review-2026|Abao 等（2026）对 17 项 STEM 研究的综述]]把这一问题重新框定为认知责任问题：要紧的是学习者保留、分享或委派了哪一部分关键推理，而不是他们提示了多少、或提示得多么精巧。一个技术上很强的提示仍可能把推理交出去，而一个普通的提示却可能开启一场评价性的交流。
+
 知识库也以论证而非测量的形式承载了悲观解读。[[muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026|Muñiz 与 Castro Samayoa（2026）]]论证，主导的使用模式侵蚀批判性思维，而不是模型的可及性。他们依据杜威的论断——思考只有通过练习才会改善——以及三个机制：被移除的摩擦、[[automation-bias|自动化偏见]]与一种效率框架。与 Zhao 等人的张力真实存在，且在语料库中未获解决。他们的元分析增益 g = 0.609 描述的是经过设计的干预，而 Muñiz 与 Castro Samayoa 描述的是典型使用。合起来读，两者都同意设计变量才是要紧的，而对无管理的默认状态长什么样意见不一。
 
 **对调节主张的一个[[meta-analysis-systematic-review|元分析]]锚点。**在 29 项实验中，生成式人工智能使高阶思维适度提高（g = 0.609），其中批判性思维为 ES = 0.691——低于[[problem-solving|问题解决]]（0.745），高于[[creativity|创造力]]（0.444）——在 8–16 周的干预中最强（0.759），对高 SRL 学习者最强（0.863 对 0.284）（[[zhao-genai-higher-order-thinking-meta-2026|Zhao 等（2025）]]）。
@@ -84,6 +86,8 @@ connected_articles: [abao-genai-critical-thinking-stem-review-2026, ai-overrelia
 
 [[lara-nieto-critical-thinking-ai-scale-2026|Lara Nieto-Márquez 等（2026）]]提供了第一份专为"与 AI 一起的批判性思维"打造的测量工具，并发现其三个拟议领域重叠过重而无法分离：潜在相关非常高，平均方差抽取低于相关平方，且没有任何因子满足区分效度判据。总量表是可靠的，但各维度仍是暂定的。
 
+在一门数学课程中，[[joung-math-error-genai-literacy-2026|Joung（2026）]]让学生评判教师刻意嵌入 GPT-4o 错误的示范解答；错误检测的提升大于计算的提升，但课程之外的迁移并未被测量。
+
 测量问题正在被直接攻克，而不是通过通用测验。[[lau-critical-thinking-ai-use-scale-2026|Lau 等（2026）]]在六项研究、1,341 名成人中构建了一份 13 题的 AI 使用中批判性思维测量，其三个维度——验证、理解 AI 的动机、对负责任 AI 的反思——同处于一个高阶因子之下。它的效标证据在这一文献中并不常见：分数预测了聊天机器人事实核查任务上的准确率，而当工具没有提供任何可用证据时，这一优势扩大。行为效应由验证承载，而该测量与批判性思维倾向的关联远强于与对 AI 的正面态度的关联。
 
 ## 与其他概念的关联
@@ -99,6 +103,7 @@ connected_articles: [abao-genai-critical-thinking-stem-review-2026, ai-overrelia
 - **角色轮换作为批判性[[human-ai-collaboration|人机互动]]的结构。**Kenzhebayeva 及同事（2026）报告了一项设计型研究：62 名职前教育心理学家轮换四种专业角色（案例建构者、研究分析师、实践–干预者、反思型研究者），使生成的推荐成为讨论的对象。参与者把人工智能输出与心理学理论相比较，并修改或拒绝不符合案例的推荐；后续循环中出现了更多要求理论论证的请求，而对看似权威的回复的过度依赖依然存在。（[[kenzhebayeva-ai-role-rotation-pedagogical-model-2026|Kenzhebayeva 等，2026]]）
 - **一个学科中以验证为中心的整合。**一篇关于大学[[chemistry-education|化学教育]]中[[generative-ai|生成式人工智能]]的批判性综述（Vega-Baudrit 与 Rivera Álvarez，2026）论证，由于化学推理必须在宏观、微观与符号三种表征之间被协调，学生无法验证自己不理解的东西，因此[[prior-knowledge]]与[[scaffolding]]先行，而验证应当被设计进[[assessment]]之中、作为一项被评估的活动：识别一个错误假设、纠正一个单位或机理错误，或论证为何拒绝一个生成的答案，并保留提示日志与修订历史作为推理轨迹。（[[vega-baudrit-genai-university-chemistry-education-review-2026|Vega-Baudrit 与 Rivera Álvarez，2026]]）
 - **验证作为一种学习活动，而不只是一种屏障。**[[pearls-epistemic-verification-2026|Wang（2026）]]把对人工智能产物的评价组织为六个相互依存的维度——过程（Process）、证据（Evidence）、获取（Access）、可复现性（Reproducibility）、正当性（Legitimacy）与来源（Source）——并把组装这套论据、而非产出的流畅度，当作建构学科专长的东西。
+- **流畅不等于理解。**[[ayres-critical-ai-literacies-media-literacy-2026|Ayres（2026）]]把流畅的输出视为一种招致接受而非审视的表面属性，并把教学目标框定为解释性距离，而不是愤世嫉俗。
 
 - **承载关联的是伙伴关系的结构，而非暴露。** [[akgun-toker-genai-critical-thinking-transactive-memory-2026|Akgun 与 Toker（2026）]]用交互记忆系统理论对 891 名美国与土耳其大学生建模，发现自我评价的思考能力与对 AI 伙伴的信心都不直接预测批判性思维的实际表现。两者都汇入 GenAI 熟悉度，后者又只预测两种行为：劳动的专业化与协调（b = 0.636）以及产出的反思性转化（b = 0.367）。这些行为预测批判性思维（b = 0.230 与 b = 0.175），且不再留有直接路径（CFI = 0.974，RMSEA = 0.048）。这是该领域反复出现的零结果在机制层面的版本：使用时长与自评胜任力不是批判性思维的代理，而一项研究在问及暴露时所测量的，是链条的输入而非其结果。
 

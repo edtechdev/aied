@@ -2,7 +2,7 @@
 connected_resources: [pressing-prompts, student-guide-to-ai]
 title: Kritisches Denken
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-28T22:40:00-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, cognitive-offloading]
 pedagogy: [scaffolding, socratic-method]
@@ -11,7 +11,7 @@ connected_faqs: [verify-ai-output]
 level: [higher ed]
 confidence: medium
 translation_of: concepts/critical-thinking
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-28T22:25:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -54,6 +54,8 @@ Kritisches Denken wird durch [[design-based-research|designbasierte]] und empiri
 
 Der Zusammenhang zwischen der GenAI-Nutzung und dem selbstberichteten kritischen Denken verlief nahezu vollständig über die GenAI-[[feedback-literacy|Feedback-Literacy]]: Bei 421 chinesischen Studierenden im Bachelorstudium mediierte die Feedback-Literacy 71,98 % des Gesamtzusammenhangs (β=0,185), und der verbleibende direkte Pfad war nur bei weniger reflexiven Studierenden positiv (β=0,177), bei stärker reflexiven hingegen nicht signifikant ([[genai-use-critical-thinking-moderation-2026|Yan et al. (2026)]]).
 
+[[abao-genai-critical-thinking-stem-review-2026|Die Übersichtsarbeit von Abao et al. (2026)]] über 17 STEM-Studien rahmt die Frage als eine Frage kognitiver Verantwortung neu: Entscheidend ist, welche folgenreiche Argumentation die lernende Person behält, teilt oder delegiert, und nicht, wie viel oder wie raffiniert sie promptet. Ein technisch starker Prompt kann die Argumentation dennoch abgeben, während ein gewöhnlicher einen bewertenden Austausch anstoßen kann.
+
 Die Literatur vertritt die pessimistische Lesart auch in Form von Argumenten statt von Messungen. [[muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026|Muñiz und Castro Samayoa (2026)]] argumentieren, dass das dominante Nutzungsmuster kritisches Denken erodiert und nicht den Zugang zu einem Modell. Sie stützen dies auf Deweys These, dass Denken sich nur durch Übung verbessert, sowie auf drei Mechanismen: wegfallende Reibung, [[automation-bias|Automation Bias]] und einen Effizienzrahmen. Die Spannung zu Zhao et al. ist real und in der Literatur ungelöst. Ihr metaanalytischer Zugewinn von g = 0,609 beschreibt gezielt gestaltete Interventionen, während Muñiz und Castro Samayoa die typische Nutzung beschreiben. Zusammengedacht stimmen beide darin überein, dass die Designvariable entscheidend ist, und sind uneins darüber, wie der ungesteuerte Standardfall aussieht.
 
 **Ein [[meta-analysis-systematic-review|metaanalytischer]] Ankerpunkt für die These eines Moderatoreffekts.** Über 29 Experimente hinweg steigerte GenAI das Denken höherer Ordnung in moderatem Maße (g = 0,609), wobei kritisches Denken bei ES = 0,691 lag — unter [[problem-solving|Problemlösen]] (0,745) und über [[creativity|Kreativität]] (0,444) — am stärksten bei 8–16-wöchigen Interventionen (0,759) und bei Lernenden mit hoher SRL (0,863 gegenüber 0,284) ([[zhao-genai-higher-order-thinking-meta-2026|Zhao et al. (2025)]]).
@@ -91,6 +93,8 @@ Eine größere Querschnittsstudie weist in die andere Richtung: Bei 1.157 chines
 
 [[lara-nieto-critical-thinking-ai-scale-2026|Lara Nieto-Márquez et al. (2026)]] lieferten das erste zweckgebundene Messinstrument für kritisches Denken mit KI und fanden, dass seine drei vorgeschlagenen Domänen zu stark überlappten, um getrennt zu werden: Die latenten Korrelationen waren sehr hoch, die durchschnittlich extrahierte Varianz fiel unter die quadrierten Korrelationen, und das Kriterium der Diskriminanzvalidität wurde für keinen Faktor erfüllt. Der Gesamtscore ist reliabel, aber die Dimensionen bleiben provisorisch.
 
+In einem Mathematikkurs ließ [[joung-math-error-genai-literacy-2026|Joung (2026)]] Studierende ausgearbeitete Lösungen beurteilen, in die die Lehrkraft absichtlich GPT-4o-Fehler eingebettet hatte; die Fehlererkennung verbesserte sich stärker als das Rechnen, ein Transfer über den Kurs hinaus wurde jedoch nicht gemessen.
+
 Das Messproblem wird direkt angegangen und nicht über allgemeine Tests. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] entwickelten in sechs Studien mit 1.341 Erwachsenen ein 13-Item-Maß für kritisches Denken bei der KI-Nutzung, mit drei Facetten — Verifikation, Motivation, KI zu verstehen, und Reflexion über verantwortungsvolle KI — unter einem Faktor höherer Ordnung. Die Kriterienevidenz ist in dieser Literatur ungewöhnlich: Die Werte sagten die Genauigkeit in einer Faktenprüfungsaufgabe mit einem Chatbot voraus, und der Vorteil wuchs, wenn das Werkzeug keine brauchbare Evidenz lieferte. Verifikation trug den Verhaltenseffekt, und das Maß hing weit stärker mit kritischer Denkdisposition zusammen als mit positiven Einstellungen gegenüber KI.
 
 ## Verbindungen zu anderen Konzepten
@@ -112,6 +116,7 @@ Kritisches Denken überschneidet sich mit [[scaffolding|Scaffolding]] (KI-Unters
 
 - **Verifikationszentrierte Integration in einem Fach.** Ein kritischer Review von [[generative-ai|generativer KI]] in der universitären [[chemistry-education|Chemiebildung]] (Vega-Baudrit und Rivera Álvarez, 2026) argumentiert, dass, weil chemisches Denken über makroskopische, submikroskopische und symbolische Repräsentationen hinweg koordiniert werden muss, Studierende nicht verifizieren können, was sie nicht verstehen, weshalb [[prior-knowledge|Vorwissen]] und [[scaffolding|Scaffolding]] zuerst kommen und Verifikation in das [[assessment|Assessment]] als bewertete Aktivität gestaltet werden sollte: eine falsche Annahme identifizieren, einen Einheiten- oder Mechanismusfehler korrigieren oder die Ablehnung einer erzeugten Antwort begründen, und dabei Prompt-Logs und Überarbeitungshistorien als Spuren des Denkens führen. ([[vega-baudrit-genai-university-chemistry-education-review-2026|Vega-Baudrit und Rivera Álvarez 2026]])
 - **Verifikation als Lernaktivität, nicht nur als Schutz.** [[pearls-epistemic-verification-2026|Wang (2026)]] organisiert die Evaluation von KI-Artefakten um sechs interdependente Dimensionen — Prozess, Belege, Zugang, Reproduzierbarkeit, Legitimität und Quelle — und behandelt das Zusammenstellen dieser Begründung, statt der Flüssigkeit der Ausgabe, als das, was fachliche Expertise aufbaut.
+- **Flüssigkeit ist nicht Verstehen.** [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] behandelt flüssige Ausgaben als Oberflächeneigenschaft, die eher zur Annahme als zur Prüfung einlädt, und fasst das Lehrziel als interpretative Distanz statt als Zynismus.
 
 **Die größte von Expertinnen und Experten bewertete Verletzlichkeit in der Wissensbasis ist kritisches Denken.** Über 65 von 30 Expertinnen und Experten bewertete Lernprozesse hinweg zogen Kritisches Denken und kritisch-analytisches Denken die höchste Störungsbewertung des Berichts auf sich (Mittelwert 4.00 von 5; 96% der Bewertenden bei 3 oder darüber), mit Verbesserung unter der Schwelle (2.40, 43%) ([[genai-support-threaten-learning-k20-expert-consensus-2026|Kendeou, Greene & Nixon et al., 2026]]). Zehn von achtzehn höherstufigen Prozessen erreichten Konsens nur über Verletzlichkeit, was der Bericht als einseitiges Risiko liest statt als Trade-off.
 

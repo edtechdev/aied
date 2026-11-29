@@ -1,7 +1,7 @@
 ---
 title: כיול אמון
 created: "2026-10-12T22:05:00-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-28T22:40:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
 pedagogy: [metacognition]
@@ -27,7 +27,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 translation_of: concepts/trust-calibration
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-28T22:25:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 connected_concepts: [automation-bias, explainable-ai, ai-literacy, cognitive-offloading, hallucination-risk, metacognition, self-regulated-learning, human-ai-collaboration, misconceptions, reducing-ai-misuse, pedagogical-safety, self-report-measures, ai-misuse-learning-harm, cognitive-surrender]
@@ -145,6 +145,8 @@ connected_articles: [abramson-trust-interaction-design-ai-enabled-systems-review
 **הלומדים שנראים העמידים ביותר הם דווקא אלה שסמכו על הכלי יותר.** בסקר של 300 סטודנטים באוניברסיטה בדרום קוריאה, [[kim-overtrust-ai-literacy-2026|Kim, Kim and Zhang (2026)]] מצאו שאמון-יתר מתאם עם [[self-efficacy|מסוגלות עצמית אקדמית]] (r = 0.230), עם [[motivation|מוטיבציה פנימית]] (r = 0.224) ועם ציפיית ביצועים (r = 0.360), ולא עם אוריינות AI (r = 0.051). במודל הסדרתי מסוגלות עצמית ניבאה אמון-יתר ישירות ב-B = 0.3901 (95% CI [0.2190, 0.5612]), מעל האפקט הכולל שלה 0.3397, שהמחברים קוראים כדיכוי. אין לקרוא כיול מתוך הביטחון של הלומד.
 
 כיול הוא מצב, לא תוצאה, ולתוצאה שהוא מתיר יש עמוד משלה. [[automation-bias]] מתעד את השגיאה הספציפית של קבלת שיפוט אוטומטי בלי לבדוק אותו: מורה שלוקח דגל בלוח בקרה כפשוטו, או מדרג שמקבל ציון מכונה על חיבור שלא קרא שוב.
+
+**אמון ותלות יכולים להזין זה את זה בלי ראיה חדשה לדיוק.** [[xia-curiosity-ai-trust-dependence-2026|Xia ואח' (2026)]] עקבו אחר 952 סטודנטים על פני שלושה גלים שנתיים: אמון ניבא תלות תפקודית מאוחרת, תלות ניבאה אמון מאוחר, וסקרנות ותלות התחלפו ביניהם. אמון שמתבסס על היכרות הוא בדיוק האמון שמונע מן הבדיקה לקרות.
 
 ## תפיסות מוטעות נפוצות
 

@@ -1,7 +1,7 @@
 ---
 title: Vertrauenskalibrierung
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-28T22:40:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
 pedagogy: [metacognition]
@@ -10,7 +10,7 @@ audience: [learners]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education, reducing-over-reliance, verify-ai-output, study-with-ai]
 translation_of: concepts/trust-calibration
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-28T22:25:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -151,6 +151,8 @@ Verifikation ist auch die beobachtbare Seite der Kalibrierung, und sie ist inzwi
 **Die Lernenden, die am widerstandsfähigsten wirken, sind die, die dem Werkzeug mehr vertrauten.** In einer Befragung von 300 südkoreanischen Studierenden fand [[kim-overtrust-ai-literacy-2026|Kim, Kim und Zhang (2026)]] Übervertrauen korreliert mit [[self-efficacy|akademischer Selbstwirksamkeit]] (r = 0.230), [[motivation|intrinsischer Motivation]] (r = 0.224) und Leistungserwartung (r = 0.360), nicht aber mit KI-Kompetenz (r = 0.051). Im seriellen Modell sagte Selbstwirksamkeit Übervertrauen direkt mit B = 0.3901 vorher (95% CI [0.2190, 0.5612]), über ihrem Gesamteffekt von 0.3397, was die Autoren als Suppression lesen. Kalibrierung lässt sich nicht an der Zuversicht einer lernenden Person ablesen.
 
 Kalibrierung ist ein Zustand, kein Ergebnis, und das Ergebnis, das sie erlaubt, hat eine eigene Seite. [[automation-bias]] dokumentiert den spezifischen Fehler, ein automatisiertes Urteil ohne Prüfung zu übernehmen: eine Lehrkraft, die ein Dashboard-Flag für bare Münze nimmt, oder eine Bewerterin, die eine Maschinenbewertung für einen Text akzeptiert, den sie nicht erneut gelesen hat.
+
+**Vertrauen und Abhängigkeit können sich wechselseitig verstärken, ohne neue Belege für Genauigkeit.** [[xia-curiosity-ai-trust-dependence-2026|Xia et al. (2026)]] begleiteten 952 Studierende über drei jährliche Wellen: Vertrauen sagte spätere funktionale Abhängigkeit voraus, Abhängigkeit sagte späteres Vertrauen voraus, und dazwischen wechselten sich Neugier und Abhängigkeit ab. Vertrauen, das sich durch Vertrautheit einstellt, ist genau jenes Vertrauen, das die Prüfung verhindert.
 
 - Berichten Sie Erholungsraten für anfänglich falsch liegende Teilnehmende getrennt von der Gesamtgenauigkeit, weil der Aggregatswert die Unter-Zufall-Zahl verbirgt, auf die es am meisten ankommt.
 

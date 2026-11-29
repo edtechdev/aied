@@ -1,6 +1,6 @@
 ---
 title: Urekebishaji wa Uaminifu
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-28T22:40:00-05:00"
 created: "2026-10-13T05:02:00-04:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
@@ -10,7 +10,7 @@ audience: [learners]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education, reducing-over-reliance, verify-ai-output, study-with-ai]
 translation_of: concepts/trust-calibration
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-28T22:25:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -141,6 +141,8 @@ Uthibitishaji pia ni upande unaoonekana wa urekebishaji, na sasa unaweza kupimwa
 **Wanafunzi wanaoonekana kuwa imara zaidi ndio waliomwamini zana zaidi.** Katika utafiti wa wanafunzi 300 wa chuo kikuu cha Korea Kusini, [[kim-overtrust-ai-literacy-2026|Kim, Kim na Zhang (2026)]] waligundua uaminifu kupita kiasi ukihusiana na [[self-efficacy|kujiamini kwa kitaaluma]] (r = 0.230), [[motivation|motisha ya ndani]] (r = 0.224) na matarajio ya utendaji (r = 0.360), na sio na ujuzi wa AI (r = 0.051). Katika mfano wa mfululizo kujiamini kulitarajia uaminifu kupita kiasi moja kwa moja kwa B = 0.3901 (95% CI [0.2190, 0.5612]), juu ya athari yake ya jumla ya 0.3397, jambo ambalo waandishi wanalisoma kama ukandamizaji. Urekebishaji hauwezi kusomwa kutoka kwa kujiamini cha mwanafunzi.
 
 Urekebishaji ni hali, sio matokeo, na matokeo inayoruhusu yana ukurasa wake mwenyewe. [[automation-bias]] inaandika kosa mahususi la kukubali hukumu ya kiotomatiki bila kuikagua: mwalimu anayechukua alama ya dashibodi kama ilivyo, au mkaguzi anayekubali alama ya mashine kwenye karatasi ambayo hakuisoma upya.
+
+**Uaminifu na utegemezi vinaweza kujijenga kila mmoja bila ushahidi mpya wa usahihi.** [[xia-curiosity-ai-trust-dependence-2026|Xia et al. (2026)]] walifuatilia wanafunzi 952 katika mawimbi matatu ya kila mwaka: uaminifu ulitabiri utegemezi wa kazi baadaye, utegemezi ulitabiri uaminifu baadaye, na udadisi na utegemezi vikapishana katikati. Uaminifu unaotulia kwa uzoefu ndio hasa uaminifu unaozuia ukaguzi kutokea.
 
 ## Dhana Potofu za Kawaida
 

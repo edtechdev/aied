@@ -1,7 +1,7 @@
 ---
 title: Halüsinasyon Riski
 created: "2026-10-14T21:50:00-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-28T22:40:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [generative-ai, human-in-the-loop-ai, llm]
@@ -11,7 +11,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/hallucination-risk
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-28T22:25:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -70,6 +70,8 @@ Bu tür bir manipülasyona karşı savunmalar kendi ödünleşimlerini taşır: 
 **İnandırıcılık ipuçları bunun yerine boyun eğmeyi büyütebilir.** Güvenilmez bir çıktı süslenip sunulduğunda ters hareket ortaya çıkar: ARMADA tartışma arayüzüne atıf ve inandırıcılık sinyalleri eklemek, katılımcıların doğru bir başlangıç yargısından yanlış bir YZ konumuna geçme oranını %112 artırmış (%15,0’a karşı %31,8) ve elle denetim, atıf yapılan bazı vakaların ilgisiz ya da uydurma kaynaklara yanlış atfedildiğini bulmuştur ([[tuo-armada-multi-agent-debate-overreliance-2026|Tuo ve ark., 2026]]).
 
 Ayrı bir hata kipi kötü kurulmuş sorundur. [[bauyrzhan-genai-inorganic-chemistry-verification-2026|Üç sohbet botunu 42 inorganik kimya problemi üzerinde keşifsel bir ölçüt setine tabi tutan çalışmada]], her sohbet botu kusurlu ifadelere kendinden emin biçimde yanıt vermiş; kusuru işaretlemeden, açıklama istemeden ya da reddetmeden ve belirsizlik işaretleri sonuca ulaşmadan. Başarısızlık yanlış bir cevap değil, sessizce kabul edilmiş yanlış bir önermedir.
+
+**Epistemolojik kayıtsızlık ayrı bir başarısızlık kipidir.** [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]], kanıt kısıtından kopmuş akıcı çıktıları adlandırır ve epistemik okuryazarlığı, kendinden emin ve gerçek gibi görünen bir sistem ile bulunmayan temellendirme arasındaki boşluğu hedefler.
 
 Tespit etmek bir şeydir; bakma eğilimi başka bir şeydir. [[lau-critical-thinking-ai-use-scale-2026|Lau ve ark. (2026)]], YZ kullanımında eleştirel düşünme ölçütünde daha yüksek puan alan yetişkinlerin bir GPT-4o olgu doğrulama görevinde doğruluğu daha isabetli yargıladığını ve avantajın, sohbet botu işleyen hiçbir kanıt sunmadığında — uydurulmuş bir iddianın yakalanmasının en zor olduğu koşulda — genişlediğini bulmuştur. Etkiyi genel motivasyon ya da düşünme değil, doğrulama boyutu yönlendirmiştir; bu da halüsinasyona dayanıklılığı YZ’ye yönelik tutumlarda değil, bir kontrol etme alışkanlığında konumlandırır.
 

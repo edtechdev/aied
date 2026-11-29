@@ -1,7 +1,7 @@
 ---
 title: Rischio di allucinazione
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-28T22:40:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [generative-ai, human-in-the-loop-ai, llm]
@@ -11,7 +11,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/hallucination-risk
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-28T22:25:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -74,6 +74,8 @@ Le difese contro tali manipolazioni comportano il proprio compromesso: una pipel
 **I segnali di credibilità possono invece amplificare la deferenza.** Il movimento opposto compare quando un output inaffidabile viene agghindato: aggiungere citazioni e segnali di credibilità all'interfaccia di dibattito ARMADA ha alzato del 112% la frazione di partecipanti che abbandonavano un giudizio iniziale corretto per una posizione errata dell'IA (31,8% contro 15,0%), e il controllo manuale ha rilevato alcuni casi citati attribuiti male a riferimenti irrilevanti o fittizi ([[tuo-armada-multi-agent-debate-overreliance-2026|Tuo et al., 2026]]).
 
 Una modalità di fallimento distinta è il problema posto male. In [[bauyrzhan-genai-inorganic-chemistry-verification-2026|un benchmark esplorativo di tre chatbot su 42 problemi di chimica inorganica]], ogni chatbot ha risposto con sicurezza a enunciati difettosi, senza segnalare il difetto, chiedere chiarimenti o rifiutarsi, e gli indicatori di incertezza non hanno mai raggiunto la conclusione. Il fallimento non è una risposta sbagliata ma una premessa falsa accettata in silenzio.
+
+**L'indifferenza epistemologica è una modalità di fallimento distinta.** [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] nomina output fluenti sganciati da un vincolo probatorio, e la sua alfabetizzazione epistemica prende di mira lo scarto tra un sistema sicuro e verosimile e l'assenza di fondamento.
 
 Rilevare è una cosa; la disposizione a controllare è un'altra. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] hanno trovato che gli adulti con punteggi più alti in una misura del pensiero critico nell'uso dell'IA giudicavano la veridicità con maggiore accuratezza in un compito di fact-checking con GPT-4o, e il vantaggio si allargava quando il chatbot non offriva evidenze funzionanti — la condizione in cui un'affermazione allucinata è più difficile da cogliere. È la sfaccettatura della verifica, non la motivazione generale né la riflessione, ad aver guidato l'effetto, il che colloca la resilienza alle allucinazioni in un'abitudine al controllo anziché negli atteggiamenti verso l'IA.
 

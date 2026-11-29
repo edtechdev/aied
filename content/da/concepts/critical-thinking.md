@@ -9,9 +9,9 @@ technology: [generative-ai]
 connected_faqs: [verify-ai-output]
 level: [higher ed]
 confidence: medium
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-28T22:40:00-05:00"
 translation_of: "concepts/critical-thinking"
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-28T22:25:00-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
@@ -50,6 +50,8 @@ Vidensbasens artikler udforsker kritisk tænkning gennem [[design-based-research
 
 Sammenhængen mellem GenAI-brug og selvrapporteret kritisk tænkning gik næsten udelukkende gennem GenAI-[[feedback-literacy|feedbackkompetence]]: hos 421 kinesiske bachelorstuderende medierede feedbackkompetence 71,98 % af den samlede sammenhæng (β=0,185), og den resterende direkte bane var positiv kun for mindre reflekterende studerende (β=0,177) og ikke-signifikant for mere reflekterende ([[genai-use-critical-thinking-moderation-2026|Yan et al. (2026)]]).
 
+[[abao-genai-critical-thinking-stem-review-2026|Abao et al.s gennemgang fra 2026]] af 17 STEM-studier omformulerer spørgsmålet til et spørgsmål om kognitivt ansvar: det, der betyder noget, er, hvilket konsekvensrigt ræsonnement den lærende beholder, deler eller delegerer, ikke hvor meget eller hvor sofistikeret vedkommende prompter. En teknisk set stærk prompt kan stadig aflevere ræsonnementet, mens en almindelig prompt kan starte en evaluerende udveksling.
+
 Korpuset rummer også den pessimistiske læsning som argument frem for måling. [[muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026|Muñiz og Castro Samayoa (2026)]] argumenterer for, at det dominerende brugsmønster eroderer kritisk tænkning, ikke adgangen til en model. De bygger på Deweys påstand om, at tænkning kun forbedres gennem øvelse, og på tre mekanismer: fjernet friktion, [[automation-bias|automatiseringsbias]] og en effektivitetsramme. Spændingen med Zhao et al. er reel og uafklaret i korpuset. Deres metaanalytiske gevinst på g = 0,609 beskriver designede interventioner, mens Muñiz og Castro Samayoa beskriver typisk brug. Læst sammen er de enige om, at designvariablen er det afgørende, og uenige om, hvordan den ustyrede standard ser ud.
 
 **Et [[meta-analysis-systematic-review|metaanalytisk]] anker for moderationspåstanden.** På tværs af 29 eksperimenter hævede GenAI højere ordens tænkning moderat (g = 0,609), med kritisk tænkning på ES = 0,691 — under [[problem-solving|problemløsning]] (0,745) og over [[creativity|kreativitet]] (0,444) — stærkest for 8–16-ugers interventioner (0,759) og for lærende med høj SRL (0,863 mod 0,284) ([[zhao-genai-higher-order-thinking-meta-2026|Zhao et al. (2025)]]).
@@ -87,6 +89,8 @@ En større tværsnitsundersøgelse peger den anden vej: blandt 1.157 kinesiske k
 
 [[lara-nieto-critical-thinking-ai-scale-2026|Lara Nieto-Márquez et al. (2026)]] leverede det første formålsbyggede mål for kritisk tænkning med AI og fandt, at dets tre foreslåede domæner overlappede for kraftigt til at kunne adskilles: latente korrelationer var meget høje, gennemsnitlig varians udtrukket faldt under de kvadrerede korrelationer, og kriteriet for diskriminantvaliditet blev opfyldt for ingen faktor. Totalscoren er pålidelig, men dimensionerne forbliver foreløbige.
 
+I et matematikkursus lod [[joung-math-error-genai-literacy-2026|Joung (2026)]] studerende vurdere gennemarbejdede løsninger med GPT-4o-fejl, som underviseren bevidst havde indlejret; fejldetektionen blev forbedret mere end regnefærdigheden, men transfer ud over kurset blev ikke målt.
+
 Måleproblemet angribes direkte frem for gennem generelle tests. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] opbyggede et 13-punkts mål for kritisk tænkning i AI-brug på tværs af seks studier og 1.341 voksne, med tre facetter — verifikation, motivation for at forstå AI og refleksion over ansvarlig AI — under én faktor af højere orden. Dets kriterieevidens er usædvanlig i denne litteratur: scorerne forudsagde nøjagtighed i en faktatjekopgave med en chatbot, og fordelen voksede, når værktøjet ikke stillede brugbar evidens til rådighed. Verifikation bar adfærdseffekten, og målet var langt stærkere forbundet med kritisk-tænkning-disposition end med positive holdninger til AI.
 
 ## Forbindelser til andre begreber
@@ -107,6 +111,7 @@ Kritisk tænkning krydser [[scaffolding]] (at designe AI-støtte, der bevarer ko
 
 - **Verifikationscentreret integration i en disciplin.** En kritisk gennemgang af [[generative-ai|generativ AI]] i universitets-[[chemistry-education|kemisk uddannelse]] (Vega-Baudrit og Rivera Álvarez, 2026) argumenterer for, at fordi kemisk ræsonnement skal koordineres på tværs af makroskopiske, submikroskopiske og symbolske repræsentationer, kan studerende ikke verificere, hvad de ikke forstår, så [[prior-knowledge|forhåndsviden]] og [[scaffolding]] kommer først, og verifikation bør designes ind i [[assessment|vurderingen]] som en vurderet aktivitet: identificér en falsk antagelse, ret en enheds- eller mekanismefejl eller begrund afvisningen af et genereret svar, og behold promptlogs og revisionshistorikker som ræsonnementsspor. ([[vega-baudrit-genai-university-chemistry-education-review-2026|Vega-Baudrit og Rivera Álvarez 2026]])
 - **Verifikation som læringsaktivitet, ikke kun som sikkerhedsforanstaltning.** [[pearls-epistemic-verification-2026|Wang (2026)]] organiserer vurdering af AI-artefakter omkring seks indbyrdes afhængige dimensioner — Process, Evidence, Access, Reproducibility, Legitimacy og Source — og behandler det at samle denne berettigelse, frem for outputtets flydenhed, som det, der opbygger disciplinær ekspertise.
+- **Flydenhed er ikke forståelse.** [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] betragter flydende output som en overfladeegenskab, der inviterer til accept frem for inspektion, og rammesætter undervisningsmålet som fortolkningsmæssig afstand frem for kynisme.
 
 **Den største ekspertvurderede sårbarhed i vidensbasen er kritisk tænkning.** På tværs af 65 læringsprocesser vurderet af 30 eksperter fik Critical Thinking og Critical-Analytic Thinking rapportens højeste forstyrrelsesrating (gennemsnit 4,00 af 5; 96 % af bedømmerne på eller over 3), med forbedring under tærsklen (2,40; 43 %) ([[genai-support-threaten-learning-k20-expert-consensus-2026|Kendeou, Greene & Nixon et al., 2026]]). Ti af atten højere ordens processer opnåede konsensus om kun sårbarhed, hvilket rapporten læser som ensidig risiko frem for en afvejning.
 

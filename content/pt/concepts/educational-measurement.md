@@ -1,7 +1,7 @@
 ---
 title: "Medição educacional"
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-28T22:40:00-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [educational-nlp, knowledge-tracing, learning-analytics]
@@ -9,7 +9,7 @@ assessment: [assessment-validity, item-response-theory, psychometrically-aware-a
 connected_faqs: [ai-literacy-evidence, evaluating-ai-interventions-methods]
 confidence: medium
 translation_of: concepts/educational-measurement
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-28T22:25:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -83,7 +83,7 @@ O letramento em IA é o constructo com a cobertura instrumental mais rica. Exist
 
 ### Instrumentos de qualidade e validade da avaliação
 
-- **Correção automatizada e instrumentos de rubrica.** [[harmogen-ai-assessment-rubric-generation|HARMOGEN-R]] gera rubricas de avaliação; [[ai-assisted-instructor-supervised-grading-feedback|Correção e feedback supervisionados por instrutor com IA]] avalia a qualidade da correção por IA contra critérios de [[feedback|Feedback]] elaborado; [[ai-assessment-scale-reform|Reforma da escala de avaliação]] trata de como a IA rompe as escalas tradicionais de avaliação.
+- **Correção automatizada e instrumentos de [[rubrics|rubrica]].** [[harmogen-ai-assessment-rubric-generation|HARMOGEN-R]] gera rubricas de avaliação; [[ai-assisted-instructor-supervised-grading-feedback|Correção e feedback supervisionados por instrutor com IA]] avalia a qualidade da correção por IA contra critérios de [[feedback|Feedback]] elaborado; [[ai-assessment-scale-reform|Reforma da escala de avaliação]] trata de como a IA rompe as escalas tradicionais de avaliação.
 - **Desenhos que fortalecem a validade.** [[roe-assessment-twins-2026|Gêmeos de avaliação]] emparelham uma tarefa vulnerável a [[generative-ai|IA generativa]] com um equivalente menos vulnerável que avalia os mesmos desfechos, mapeando ameaças ao longo das seis vertentes de evidência de validade de Messick.
 - **Particionando o espaço de desfechos por assistência.** Um programa de medição define **autoria do modelo** — até que ponto quem aprende, e não o sistema, origina o conteúdo de nível de domínio de um artefato — como um constructo de quatro facetas e quatro níveis, e relata que, de 24 estudos auditados, quase todos mediram desempenho com a IA disponível e nenhum mediu após sua retirada ([[ai-writes-code-student-writes-model-2026|Gousopoulos (2026)]]).
 - **Codificação de discurso e engajamento.** [[icap-cognitive-engagement-llm-agents|Engajamento cognitivo com framework ICAP estendido]] estende o [[icap-framework|framework ICAP]] em um esquema de codificação de engajamento cognitivo de 7 pontos, comparando anotação humana (κ = 0,906–0,998) com rotulação por LLM (κ = 0,541–0,609) — um estudo de instrumento de medição que mostra que a codificação automatizada ainda fica atrás de humanos treinados. A codificação automatizada também avança via [[prompt-engineering|prompting consciente de contexto]], que modela dependências contextuais e funde competências cognitivas e sociais para codificar competências de [[collaborative-learning|resolução colaborativa de problemas]] a partir de dados de processo com desempenho superior ao de baselines fortes — possibilitando avaliação em larga escala e em tempo real ao mesmo tempo em que enfrenta a intensidade de trabalho da codificação manual.
@@ -107,6 +107,21 @@ A seleção automatizada de itens pode encurtar um instrumento sem reformulá-lo
 - **Validando uma escala para um constructo específico de IA.** [[chang-ai-cognitive-offloading-scale-2026|Chang (2026)]] percorre a sequência para [[cognitive-offloading|descarregamento cognitivo]]: 26 itens candidatos reduzidos a 20 em três funções (5 de memória, 10 assistivos, 5 de pensamento), com o Estudo 1 em N = 665 relatando KMO = 0,965 e χ²(325) = 8.904,89 antes da extração. O Estudo 2, em N = 1.123, ajustou um modelo de segunda ordem com CFI = 0,951, TLI = 0,944, RMSEA = 0,047 e SRMR = 0,036, com CR 0,840–0,906, AVE 0,501–0,570, α = 0,944 e reteste de um mês em 0,937 (n = 99). A invariância escalar plena entre gêneros se manteve, com ΔCFI ≤ 0,001. Os limites pertencem ao mesmo relato: nenhum CVI, nenhum HTMT e nenhuma correlação de fatores latentes foram relatados, de modo que a validade discriminante e de conteúdo é afirmada, e não demonstrada. O modelo de primeira ordem com três fatores também registrou SRMR = 0,158 contra 0,051 do modelo de um fator, e vários itens indexam atitudes em relação à dependência, e não comportamento.
 
 O problema do critério é onde a maioria dos instrumentos de IA trava, e uma escala recente mostra como é a evidência baseada em tarefa. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] desenvolveram uma medida de 13 itens em seis estudos com 1.341 adultos, confirmaram três fatores sob um fator de ordem superior, mantiveram a invariância entre sexos e relataram coeficientes de teste-reteste de 0,70 em uma semana e 0,65 em duas. O estudo de critério é a parte que vale copiar: uma tarefa de verificação de fatos com GPT-4o na qual a evidência estava presente, quebrada, irrelevante ou ausente, pontuada pela acurácia de veracidade, com pontuações mais altas prevendo melhor julgamento quando não havia evidência utilizável.
+
+### Tabela de referência de instrumentos
+
+Os instrumentos documentados acima diferem menos em constructo do que naquilo que podem sustentar como evidência. A tabela mapeia as principais entradas para o seu formato, a validação por trás delas e a afirmação que cada uma não pode carregar.
+
+| Instrumento | Constructo e escopo | Formato | Validação por trás | O que ele não pode lhe dizer |
+| --- | --- | --- | --- | --- |
+| GLAT | Letramento em GenAI: conhecer e compreender, usar e aplicar, avaliar e criar, ética | 20 itens de múltipla escolha sobre um projeto de 25 conceitos | 355 estudantes, CTT e IRT 2PL, α = 0.80 | Se a mesma pontuação significa a mesma coisa em outro curso ou população |
+| AIL-SAQ | Letramento em IA de estudantes do ensino fundamental | 15 itens de autorrelato, do 4º ao 6º ano | Análise fatorial exploratória em 335 estudantes, confirmatória em 579, α = .934 | Competência demonstrada, já que o estudante relata sobre si mesmo |
+| SAIL | Letramento em IA em três domínios e quatro níveis escalonados | Estrutura derivada de Delphi | Consenso de especialistas | Uma pontuação: a estrutura organiza o ensino, mas não tem pontos de corte validados |
+| Heptágono do Letramento em IA | Sete dimensões em quatro níveis alinhados a Bloom | Estrutura conceitual | Mapeamento de constructo | Qualquer coisa sobre um aprendiz até que alguém construa itens e os valide |
+| TAILS | Letramento em IA de professores de línguas nas dimensões ED-AI | Escala com análise fatorial | Análise fatorial na formação de professores de línguas | Transferência para professores de outras disciplinas |
+| Questionário de uso de GenAI por professores | Seis dimensões do uso educacional por professores | Validação com 486 professores | Confirma que o uso é multidimensional | O que acontece na sala de aula, que o autorrelato não pode carregar |
+| CTAIU (pensamento crítico no uso de IA) | Verificação, motivação para compreender a IA, reflexão sobre a IA responsável | 13 itens | Seis estudos, 1,341 adultos, com uma tarefa critério de verificação de fatos com chatbot | Se ela acrescenta algo a uma medida de letramento em IA, o que os autores não testaram |
+| Instrumentos TAM e UTAUT | Utilidade percebida, facilidade de uso, intenção de uso | Escalas de survey | Um longo histórico de replicações entre tecnologias | Uso observado, já que intenção e comportamento divergem |
 
 ## Problemas e limitações: o que a medição pode perder ou errar
 

@@ -1,7 +1,7 @@
 ---
 title: 환각 위험
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-28T22:40:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [generative-ai, human-in-the-loop-ai, llm]
@@ -11,7 +11,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/hallucination-risk
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-28T22:25:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -70,6 +70,8 @@ connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-criti
 **신뢰도 단서는 오히려 복종을 키울 수 있다.** 신뢰할 수 없는 산출물이 겉모습을 갖추면 반대 방향의 움직임이 나타납니다. ARMADA 토론 인터페이스에 인용과 신뢰도 신호를 더하자, 참가자가 올바른 초기 판단에서 벗어나 틀린 AI 입장으로 옮겨 간 비율이 112% 높아졌으며(31.8% 대 15.0%), 수동 점검 결과 인용된 사례 중 일부는 무관하거나 허구의 참고문헌에 잘못 귀속되어 있었습니다([[tuo-armada-multi-agent-debate-overreliance-2026|Tuo et al., 2026]]).
 
 뚜렷이 구별되는 실패 양상은 부정한 문제(ill-posed problem)입니다. [[bauyrzhan-genai-inorganic-chemistry-verification-2026|세 챗봇을 대상으로 한 무기화학 문항 42개의 탐색적 벤치마크]]에서, 모든 챗봇은 결함이 있는 진술에 대해 결함을 표시하거나 확인을 요청하거나 거부하지 않고 자신 있게 답변했으며, 불확실성 표지는 결론에 도달하지 못했습니다. 그 실패는 틀린 답이 아니라 침묵 속에 받아들여진 거짓 전제입니다.
+
+**인식론적 무관심은 별개의 실패 양상입니다.** [[ayres-critical-ai-literacies-media-literacy-2026|Ayres(2026)]]는 증거의 제약에서 벗어난 유창한 산출물을 지목하며, 그 인식론적 리터러시는 자신감 있고 사실처럼 들리는 체계와 결여된 근거 사이의 간극을 겨냥합니다.
 
 탐지는 하나의 일이고, 살펴보려는 성향은 또 다른 일입니다. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]]는 AI 사용에서의 비판적 사고 척도에서 높은 점수를 받은 성인일수록 GPT-4o 팩트체크 과제에서 진위를 더 정확하게 판단했으며, 챗봇이 작동하는 증거를 제공하지 않았을 때 — 환각된 주장을 가장 잡아내기 어려운 조건 — 그 우위가 더 벌어졌음을 발견했습니다. 효과를 이끈 것은 일반적 동기나 성찰이 아니라 검증 측면이었고, 이는 환각에 대한 회복력을 AI에 대한 태도가 아니라 확인하는 습관에 위치시킵니다.
 

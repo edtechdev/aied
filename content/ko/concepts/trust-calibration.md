@@ -1,7 +1,7 @@
 ---
 title: 신뢰 보정
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-28T22:40:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
 pedagogy: [metacognition]
@@ -10,7 +10,7 @@ audience: [learners]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education, reducing-over-reliance, verify-ai-output, study-with-ai]
 translation_of: concepts/trust-calibration
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-28T22:25:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -142,6 +142,8 @@ AI 자체의 확률 출력도 그 기술을 가르칠 수 있습니다. 초보�
 **가장 회복력 있어 보이는 학습자가 도구를 더 신뢰한 사람들입니다.** 한국 대학생 300명 설문에서 [[kim-overtrust-ai-literacy-2026|Kim, Kim and Zhang (2026)]]는 과신이 [[self-efficacy|학업 자기효능감]](r = 0.230), [[motivation|내재적 동기]](r = 0.224), 성과 기대(r = 0.360)와 상관하며 AI 리터러시(r = 0.051)와는 상관하지 않음을 발견했습니다. 직렬 모형에서 자기효능감은 과신을 B = 0.3901(95% CI [0.2190, 0.5612])로 직접 예측했으며, 이는 총효과 0.3397보다 높아 저자들은 이를 억제 효과로 읽습니다. 보정은 학습자의 자신감에서 읽어낼 수 없습니다.
 
 보정은 결과가 아니라 상태이며, 그것이 허용하는 결과에는 자체 페이지가 있습니다. [[automation-bias]]는 자동화된 판단을 확인하지 않고 받아들이는 특정 오류를 기록합니다: 교사가 대시보드 플래그를 액면 그대로 받아들이거나, 채점자가 다시 읽지 않은 스크립트의 기계 점수를 수용하는 경우입니다.
+
+**신뢰와 의존은 정확성에 관한 새로운 증거 없이도 서로를 부추길 수 있습니다.** [[xia-curiosity-ai-trust-dependence-2026|Xia 외(2026)]]는 952명의 학생을 3회의 연례 조사에 걸쳐 추적했습니다. 신뢰는 이후의 기능적 의존을 예측했고, 의존은 이후의 신뢰를 예측했으며, 그 사이에서 호기심과 의존이 번갈아 나타났습니다. 친숙함으로 굳어진 신뢰가 바로 점검이 일어나지 않게 만드는 신뢰입니다.
 
 ## 흔한 오해
 

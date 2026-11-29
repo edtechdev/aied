@@ -9,9 +9,9 @@ technology: [generative-ai]
 connected_faqs: [verify-ai-output]
 level: [higher ed]
 confidence: medium
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-28T22:40:00-05:00"
 translation_of: "concepts/critical-thinking"
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-28T22:25:00-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -49,6 +49,8 @@ Gestructureerde dialoogsturing, niet een betere prompt, is wat een drogredentuto
 De artikelen in de kennisbank verkennen kritisch denken door [[design-based-research|ontwerpgerichte]] en empirische lenzen. [[ai-agents-constructive-conflict-design-education-2026|Adversariële AI-agenten]] ensceneren constructief conflict om beginnende ontwerpers tot heroverweging te brengen — een Socratische variant die kritische herevaluatie afdwingt. [[genai-can-harm-teaching-rct-2026|RCT-onderzoek naar GenAI in het onderwijs]] werpt de vraag op of AI-tools die oppervlakkige uitkomsten optimaliseren, onbedoeld het kritisch denken kunnen onderdrukken dat tot dieper leren leidt. Gemeten bewijs scherpt dit aan: of kritisch denken beweegt, hangt af van hoe AI-gemedieerde feedback en taken zijn ontworpen, en van de [[metacognition|metacognitieve]] regulatie van leerlingen, niet van toegang tot een model.
 
 De relatie tussen GenAI-gebruik en zelfgerapporteerd kritisch denken liep bijna volledig via GenAI-[[feedback-literacy|feedbackgeletterdheid]]: bij 421 Chinese bachelorstudenten medieerde feedbackgeletterdheid 71.98% van het totale verband (β=0.185), en het resterende directe pad was alleen positief voor minder reflectieve studenten (β=0.177) en niet significant voor meer reflectieve studenten ([[genai-use-critical-thinking-moderation-2026|Yan et al. (2026)]]).
+
+[[abao-genai-critical-thinking-stem-review-2026|De review van Abao et al. (2026)]] van 17 STEM-studies herkadert de vraag als een kwestie van cognitieve verantwoordelijkheid: wat telt is welke redenering met gevolgen de student zelf houdt, deelt of delegeert, niet hoeveel of hoe geraffineerd er wordt geprompt. Een technisch sterke prompt kan de redenering alsnog overdragen, terwijl een gewone prompt een evaluatieve uitwisseling op gang kan brengen.
 
 Het corpus bevat ook de pessimistische lezing als argument in plaats van als meting. [[muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026|Muñiz en Castro Samayoa (2026)]] betogen dat het dominante gebruikspatroon kritisch denken uitholt, niet de toegang tot een model. Zij baseren dit op Dewey's stelling dat denken alleen door oefening verbetert, en op drie mechanismen: weggenomen wrijving, [[automation-bias|automatiseringsbias]] en een efficiëntiekader. De spanning met Zhao et al. is reëel en onopgelost in het corpus. Hun meta-analytische winst van g = 0.609 beschrijft ontworpen interventies, terwijl Muñiz en Castro Samayoa het typische gebruik beschrijven. Samen gelezen zijn beide het erover eens dat de ontwerpvariabele ertoe doet, en verschillen zij van mening over hoe de onbeheerde standaard eruitziet.
 
@@ -88,6 +90,8 @@ Een grotere cross-sectionele enquête wijst de andere kant op: onder 1,157 Chine
 
 [[lara-nieto-critical-thinking-ai-scale-2026|Lara Nieto-Márquez et al. (2026)]] leverden de eerste doelgerichte maat voor kritisch denken met AI en vonden dat de drie voorgestelde domeinen zwaar overlapten om te scheiden: latente correlaties waren zeer hoog, de gemiddelde geëxtraheerde variantie lag onder de kwadraten van de correlaties, en aan het criterium voor discriminantvaliditeit werd voor geen factor voldaan. De totaalscore is betrouwbaar, maar de dimensies blijven voorlopig.
 
+In een wiskundecursus liet [[joung-math-error-genai-literacy-2026|Joung (2026)]] studenten uitgewerkte oplossingen beoordelen waarin de docent opzettelijk GPT-4o-fouten had aangebracht; foutdetectie verbeterde meer dan rekenen, maar transfer buiten de cursus werd niet gemeten.
+
 Het meetprobleem wordt direct aangepakt in plaats van via algemene tests. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] bouwden over zes studies en 1,341 volwassenen een maat van 13 items voor kritisch denken in AI-gebruik, met drie facetten — verificatie, motivatie om AI te begrijpen, en reflectie op verantwoorde AI — onder één hogere-orde factor. De criteriumevidentie is ongebruikelijk in deze literatuur: scores voorspelden nauwkeurigheid op een factchecktaak met een chatbot, en het voordeel groeide wanneer de tool geen bruikbaar bewijs leverde. Verificatie droeg het gedragseffect, en de maat hing veel sterker samen met een dispositie tot kritisch denken dan met positieve houdingen tegenover AI.
 
 ## Verbanden met andere concepten
@@ -108,6 +112,7 @@ Kritisch denken raakt aan [[scaffolding]] (AI-ondersteuning ontwerpen die de cog
 
 - **Verificatiegerichte integratie in een discipline.** Een kritische review van [[generative-ai|generatieve AI]] in universitair [[chemistry-education|scheikundeonderwijs]] (Vega-Baudrit en Rivera Álvarez, 2026) betoogt dat, omdat chemisch redeneren moet worden gecoördineerd over macroscopische, submicroscopische en symbolische representaties, studenten niet kunnen verifiëren wat zij niet begrijpen, zodat [[prior-knowledge|voorkennis]] en [[scaffolding]] voorop staan en verificatie in [[assessment|beoordeling]] moet worden ontworpen als een beoordeelde activiteit: een valse aanname identificeren, een eenheid- of mechanismefout corrigeren, of onderbouwen waarom een gegenereerd antwoord wordt verworpen, met promptlogs en revisiegeschiedenissen als redeneersporen. ([[vega-baudrit-genai-university-chemistry-education-review-2026|Vega-Baudrit en Rivera Álvarez 2026]])
 - **Verificatie als leeractiviteit, niet alleen als waarborg.** [[pearls-epistemic-verification-2026|Wang (2026)]] ordent de evaluatie van AI-artefacten rond zes onderling afhankelijke dimensies — Process, Evidence, Access, Reproducibility, Legitimacy en Source — en behandelt het samenstellen van dat bewijs, in plaats van de vloeiendheid van de output, als wat disciplinaire expertise opbouwt.
+- **Vloeiendheid is geen begrip.** [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] behandelt vloeiende output als een oppervlakkige eigenschap die eerder tot aanvaarding dan tot inspectie uitnodigt, en kadert het onderwijsdoel als interpretatieve afstand in plaats van cynisme.
 
 **De grootste door experts beoordeelde kwetsbaarheid in de kennisbank is kritisch denken.** Over 65 leerprocessen die door 30 experts werden beoordeeld, kregen Critical Thinking en Critical-Analytic Thinking de hoogste disruptiescore van het rapport (gemiddelde 4.00 van 5; 96% van de beoordelaars op of boven 3) met versterking onder de drempel (2.40, 43%) ([[genai-support-threaten-learning-k20-expert-consensus-2026|Kendeou, Greene & Nixon et al., 2026]]). Tien van de achttien hogere-orde processen bereikten alleen consensus over kwetsbaarheid, wat het rapport leest als eenzijdig risico in plaats van een afweging.
 

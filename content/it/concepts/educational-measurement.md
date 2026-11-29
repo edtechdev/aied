@@ -1,7 +1,7 @@
 ---
 title: Misurazione Educativa
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-28T22:40:00-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [educational-nlp, knowledge-tracing, learning-analytics]
@@ -9,7 +9,7 @@ assessment: [assessment-validity, item-response-theory, psychometrically-aware-a
 connected_faqs: [ai-literacy-evidence, evaluating-ai-interventions-methods]
 confidence: medium
 translation_of: "concepts/educational-measurement"
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-28T22:25:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -116,6 +116,21 @@ La selezione automatizzata degli item può abbreviare uno strumento senza rimode
 - **Validare una scala per un costrutto specifico dell'IA.** [[chang-ai-cognitive-offloading-scale-2026|Chang (2026)]] percorre la sequenza per l'[[cognitive-offloading|eccessivo affidamento]]: 26 item candidati ridotti a 20 su tre funzioni (5 memoria, 10 assistivo, 5 pensiero), con lo Studio 1 su N = 665 che riporta KMO = 0,965 e χ²(325) = 8904,89 prima dell'estrazione. Lo Studio 2 su N = 1.123 ha adattato un modello di secondo ordine a CFI = 0,951, TLI = 0,944, RMSEA = 0,047 e SRMR = 0,036, con CR 0,840–0,906, AVE 0,501–0,570, α = 0,944 e retest a un mese 0,937 (n = 99). L'invarianza scalare completa per genere reggeva, con ΔCFI ≤ 0,001. I limiti appartengono allo stesso resoconto: nessun CVI, nessun HTMT e nessuna correlazione tra fattori latenti sono stati riportati, quindi la validità discriminante e di contenuto è affermata anziché dimostrata. Il modello a tre fattori di primo ordine registrava anche SRMR = 0,158 contro 0,051 per il modello a un fattore, e diversi item indicizzano atteggiamenti verso l'affidamento anziché comportamenti.
 
 Il problema del criterio è il punto in cui la maggior parte degli strumenti sull'IA si arena, e una scala recente mostra che cosa significhi un'evidenza basata su compiti. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] hanno sviluppato una misura di 13 item su sei studi con 1.341 adulti, confermato tre fattori sotto un fattore di ordine superiore, mantenuto l'invarianza per sesso e riportato coefficienti di retest di 0,70 a una settimana e 0,65 a due. Lo studio di criterio è la parte da copiare: un compito di fact-checking con GPT-4o in cui l'evidenza era presente, difettosa, irrilevante o assente, valutato per l'accuratezza di veridicità, con punteggi più alti che predicevano giudizi migliori quando non esisteva alcuna evidenza utilizzabile.
+
+### Tabella di riferimento degli strumenti
+
+Gli strumenti documentati sopra differiscono meno nel costrutto che in ciò che possono sostenere come prova. La tabella mappa le voci principali sul loro formato, sulla validazione alle loro spalle e sull'affermazione che ciascuno non può portare.
+
+| Strumento | Costrutto e ambito | Formato | Validazione alle spalle | Cosa non può dirti |
+| --- | --- | --- | --- | --- |
+| GLAT | Alfabetizzazione GenAI: conoscere e comprendere, usare e applicare, valutare e creare, etica | 20 item a scelta multipla su un blueprint di 25 concetti | 355 studenti, teoria classica dei test e IRT 2PL, α = 0.80 | Se lo stesso punteggio significhi la stessa cosa in un altro corso o in un'altra popolazione |
+| AIL-SAQ | Alfabetizzazione all'IA degli studenti della primaria | 15 item di auto-dichiarazione, dalle classi 4 alla 6 | Analisi fattoriale esplorativa su 335 studenti, confermativa su 579, α = .934 | La competenza dimostrata, dato che lo studente riferisce di sé |
+| SAIL | Alfabetizzazione all'IA su tre domini e quattro livelli progressivamente scaffolded | Quadro derivato da Delphi | Consenso tra esperti | Un punteggio: il quadro struttura l'insegnamento ma non ha punti di taglio validati |
+| Eptagono dell'alfabetizzazione all'IA | Sette dimensioni su quattro livelli allineati a Bloom | Quadro concettuale | Mappatura del costrutto | Qualunque cosa su chi apprende, finché qualcuno non costruisce item e li valida |
+| TAILS | Alfabetizzazione all'IA degli insegnanti di lingua sulle dimensioni ED-AI | Scala analizzata fattorialmente | Analisi fattoriale nella formazione degli insegnanti di lingua | Il trasferimento agli insegnanti di altre materie |
+| Questionario sull'uso di GenAI da parte degli insegnanti | Sei dimensioni dell'uso educativo degli insegnanti | Validazione su 486 insegnanti | Conferma che l'uso è multidimensionale | Ciò che accade in classe, che l'auto-dichiarazione non può portare |
+| CTAIU (pensiero critico nell'uso dell'IA) | Verifica, motivazione a capire l'IA, riflessione sull'IA responsabile | 13 item | Sei studi, 1,341 adulti, con un compito criteriale di fact-checking tramite chatbot | Se aggiunga qualcosa rispetto a una misura di alfabetizzazione all'IA, cosa che gli autori non hanno verificato |
+| Strumenti TAM e UTAUT | Utilità percepita, facilità d'uso, intenzione d'uso | Scale di indagine | Una lunga storia di repliche attraverso le tecnologie | L'uso osservato, dato che intenzione e comportamento divergono |
 
 ## Problemi e limiti: ciò che la misurazione può mancare o sbagliare
 

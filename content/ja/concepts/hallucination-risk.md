@@ -1,7 +1,7 @@
 ---
 title: ハルシネーション・リスク
 created: "2026-10-10T22:38:13-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-28T22:40:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [generative-ai, human-in-the-loop-ai, llm]
@@ -11,7 +11,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/hallucination-risk
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-28T22:25:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -70,6 +70,8 @@ connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-criti
 **信頼性の手がかりは、かえって追従を増幅しえます。** 逆の動きは、信頼できない出力が飾り立てられるときに現れます。ARMADAの討論インターフェースに引用と信頼性の信号を加えると、正しい初期判断から誤ったAIの立場へと乗り換えた参加者の割合が112%上昇し(31.8%対15.0%)、手作業による点検では、引用された事例のいくつかが無関係あるいは架空の文献に誤って帰属されていました([[tuo-armada-multi-agent-debate-overreliance-2026|Tuo et al., 2026]])。
 
 別の失敗様式は、設定が不適切な問題（ill-posed problem）です。[[bauyrzhan-genai-inorganic-chemistry-verification-2026|3つのチャットボットに42問の無機化学の問題を試す探求的ベンチマーク]]では、どのチャットボットも、欠陥のある言明について、その欠陥を指摘せず、説明を求めず、拒否することもなく、自信をもって答えました。不確実性の標識が結論に到達することはありませんでした。この失敗は間違った答えではなく、黙って受け入れた誤った前提です。
+
+**認識論的な無関心は、別個の失敗様式です。** [[ayres-critical-ai-literacies-media-literacy-2026|Ayres(2026)]]は、証拠による制約から切り離された流暢な出力を名指しし、その認識論的リテラシーは、自信に満ち真実のように響くシステムと、欠けている根拠との間の隔たりを標的にします。
 
 検出はひとつのことですが、確かめようとする性向は別のことです。[[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]]は、AI利用における批判的思考の尺度で高いスコアを得た成人ほど、GPT-4oのファクトチェック課題で真偽をより正確に判断し、チャットボットが有効な証拠を提供しなかったとき——幻覚された主張を見抜くのが最も難しい条件——に優位が広がることを見出しました。効果を駆動したのは一般的な動機づけや省察ではなく検証の側面であり、これは幻覚への抵抗力を、AIへの態度ではなく確認の習慣のうちに位置づけます。
 

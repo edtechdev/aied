@@ -1,7 +1,7 @@
 ---
 title: Medición educativa
 created: "2026-09-28T18:23:55-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-28T22:40:00-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [educational-nlp, knowledge-tracing, learning-analytics]
@@ -9,7 +9,7 @@ assessment: [assessment-validity, item-response-theory, psychometrically-aware-a
 connected_faqs: [ai-literacy-evidence, evaluating-ai-interventions-methods]
 confidence: medium
 translation_of: concepts/educational-measurement
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-28T22:25:00-05:00"
 translation_note: "Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -125,6 +125,21 @@ La selección automatizada de ítems puede acortar un instrumento sin remodelarl
 - **Validar una escala para un constructo específico de la IA.** [[chang-ai-cognitive-offloading-scale-2026|Chang (2026)]] recorre la secuencia para la [[cognitive-offloading|delegación cognitiva]]: 26 ítems candidatos reducidos a 20 en tres funciones (5 de memoria, 10 de apoyo, 5 de pensamiento), con el Estudio 1 sobre N = 665 informando de KMO = 0,965 y χ²(325) = 8904,89 antes de la extracción. El Estudio 2 sobre N = 1.123 ajustó un modelo de segundo orden con CFI = 0,951, TLI = 0,944, RMSEA = 0,047 y SRMR = 0,036, con CR 0,840–0,906, AVE 0,501–0,570, α = 0,944 y una retest de un mes de 0,937 (n = 99). La invarianza escalar completa por género se mantuvo, con ΔCFI ≤ 0,001. Los límites pertenecen al mismo relato: no se informó de CVI, ni de HTMT, ni de correlaciones entre factores latentes, así que la validez discriminante y de contenido se afirma en lugar de demostrarse. El modelo de tres factores de primer orden también registró SRMR = 0,158 frente a 0,051 del modelo de un factor, y varios ítems indexan actitudes hacia la dependencia y no comportamiento.
 
 El problema del criterio es donde se atascan la mayoría de los instrumentos de IA, y una escala reciente muestra cómo es la evidencia basada en tareas. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] desarrollaron una medida de 13 ítems en seis estudios con 1.341 adultos, confirmaron tres factores bajo un factor de orden superior, mantuvieron la invarianza por sexo e informaron de coeficientes de retest de 0,70 a la semana y 0,65 a las dos semanas. El estudio de criterio es la parte que merece copiarse: una tarea de comprobación de datos con GPT-4o en la que la evidencia estaba presente, rota, irrelevante o ausente, puntuada por la exactitud del juicio de veracidad, con puntuaciones más altas que predecían mejor juicio cuando no existía evidencia utilizable.
+
+### Tabla de referencia de instrumentos
+
+Los instrumentos documentados más arriba difieren menos en el constructo que en lo que pueden sostener como evidencia. La tabla asigna a las entradas principales su formato, la validación que las respalda y la afirmación que cada una no puede sostener.
+
+| Instrumento | Constructo y alcance | Formato | Validación que lo respalda | Lo que no puede decirle |
+| --- | --- | --- | --- | --- |
+| GLAT | Alfabetización en IA generativa: saber y comprender, usar y aplicar, evaluar y crear, ética | 20 ítems de opción múltiple sobre un plano de 25 conceptos | 355 estudiantes, teoría clásica de los tests y TRI 2PL, α = 0.80 | Si la misma puntuación significa lo mismo en otro curso u otra población |
+| AIL-SAQ | Alfabetización en IA del alumnado de primaria | 15 ítems de autoinforme, grados 4 a 6 | Análisis factorial exploratorio con 335 estudiantes y confirmatorio con 579, α = .934 | Competencia demostrada, ya que el estudiantado informa sobre sí mismo |
+| SAIL | Alfabetización en IA en tres dominios y cuatro niveles andamiados | Marco derivado de un Delphi | Consenso de personas expertas | Una puntuación: el marco estructura la enseñanza pero no tiene puntos de corte validados |
+| Heptágono de la alfabetización en IA | Siete dimensiones en cuatro niveles alineados con Bloom | Marco conceptual | Mapeo del constructo | Nada sobre quien aprende hasta que alguien construya ítems y los valide |
+| TAILS | Alfabetización en IA del profesorado de lenguas según las dimensiones ED-AI | Escala analizada factorialmente | Análisis factorial en la formación de profesorado de lenguas | La transferencia a docentes de otras materias |
+| Cuestionario de uso de IA generativa del profesorado | Seis dimensiones del uso educativo docente | Validación con 486 docentes | Confirma que el uso es multidimensional | Lo que ocurre en el aula, que el autoinforme no puede sostener |
+| CTAIU (pensamiento crítico en el uso de IA) | Verificación, motivación para comprender la IA, reflexión sobre la IA responsable | 13 ítems | Seis estudios, 1,341 adultos, con una tarea criterio de comprobación de hechos con un chatbot | Si aporta algo por encima de una medida de alfabetización en IA, algo que los autores no probaron |
+| Instrumentos TAM y UTAUT | Utilidad percibida, facilidad de uso, intención de uso | Escalas de encuesta | Un largo historial de replicación entre tecnologías | El uso observado, ya que la intención y la conducta divergen |
 
 ## Problemas y limitaciones: qué puede dejar pasar o hacer mal la medición
 

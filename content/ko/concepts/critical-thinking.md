@@ -2,7 +2,7 @@
 connected_resources: [pressing-prompts, student-guide-to-ai]
 title: 비판적 사고
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-28T22:40:00-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, cognitive-offloading]
 pedagogy: [scaffolding, socratic-method]
@@ -11,7 +11,7 @@ connected_faqs: [verify-ai-output]
 level: [higher ed]
 confidence: medium
 translation_of: concepts/critical-thinking
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-28T22:25:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -50,6 +50,8 @@ connected_articles: [abao-genai-critical-thinking-stem-review-2026, ai-overrelia
 
 생성형 AI 사용과 자기보고한 비판적 사고 사이의 연결은 거의 전적으로 생성형 AI [[feedback-literacy]]를 통해 이루어졌습니다. 중국 학부생 421명에서, 피드백 리터러시가 전체 연관의 71.98%를 매개했으며(β=0.185), 남은 직접 경로는 덜 성찰적인 학생에게서만 양이었고(β=0.177) 더 성찰적인 학생에게서는 유의미하지 않았습니다([[genai-use-critical-thinking-moderation-2026|Yan 외(2026)]]).
 
+[[abao-genai-critical-thinking-stem-review-2026|Abao 외(2026)의 리뷰]]는 STEM 연구 17편을 통해 이 질문을 인지적 책임의 문제로 다시 틀 짓습니다. 중요한 것은 학습자가 어떤 결과를 낳는 추론을 스스로 보유하고, 공유하고, 위임하는가이지, 얼마나 많이 또는 얼마나 정교하게 프롬프트를 쓰는가가 아닙니다. 기술적으로 강력한 프롬프트도 추론을 넘겨버릴 수 있는 반면, 평범한 프롬프트가 평가적 교환을 시작할 수 있습니다.
+
 **이 코퍼스는 또한 측정이 아니라 논증의 형태로 비관적 독해를 담고 있습니다.** [[muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026|Muñiz와 Castro Samayoa(2026)]]는 지배적인 사용 양상이 모형에 대한 접근이 아니라 비판적 사고를 침식한다고 주장합니다. 그들은 사고가 오직 연습을 통해서만 개선된다는 듀이의 주장과, 세 가지 기제 — 제거된 마찰, [[automation-bias|자동화 편향]], 효율성 프레임 — 에 근거합니다. Zhao 등과의 긴장은 실재하며 코퍼스 안에서 해소되지 않았습니다. 그들의 메타분석적 이득 g = 0.609는 설계된 개입을 서술하는 반면, Muñiz와 Castro Samayoa는 전형적 사용을 서술합니다. 함께 읽으면 두 편은 설계 변수가 중요하다는 데 동의하고, 관리되지 않은 기본값이 어떤 모습인지에 대해서는 의견을 달리합니다.
 
 **조절 주장에 대한 [[meta-analysis-systematic-review|메타분석적]] 닻.** 29개 실험에 걸쳐 생성형 AI는 고차원적 사고를 중간 정도 높였으며(g = 0.609), 비판적 사고는 ES = 0.691로, [[problem-solving|문제 해결]](0.745)보다 낮고 [[creativity|창의성]](0.444)보다 높았으며, 8–16주 개입(0.759)과 높은 자기조절 학습(SRL) 학습자(0.284에 대비 0.863)에서 가장 강했습니다([[zhao-genai-higher-order-thinking-meta-2026|Zhao 외(2025)]]).
@@ -81,6 +83,8 @@ connected_articles: [abao-genai-critical-thinking-stem-review-2026, ai-overrelia
 
 [[lara-nieto-critical-thinking-ai-scale-2026|Lara Nieto-Márquez et al. (2026)]]는 AI를 사용한 비판적 사고에 관한 최초의 목적 설계 측정을 제공하고, 제안된 세 영역이 분리하기에는 너무 많이 겹침을 발견했습니다. 즉 잠재 상관이 매우 높았고, 평균 분산 추출이 상관의 제곱보다 낮았으며, 변별 타당성 기준은 어떤 요인에서도 충족되지 않았습니다. 총점은 신뢰롭지만, 차원들은 여전히 잠정적입니다.
 
+한 수학 강좌에서 [[joung-math-error-genai-literacy-2026|Joung(2026)]]은 교수자가 의도적으로 심어 놓은 GPT-4o의 오류가 있는 풀이를 학생들이 판정하게 했습니다. 오류 탐지는 계산보다 더 많이 향상되었지만, 강좌를 넘어선 전이는 측정되지 않았습니다.
+
 측정 문제는 범용 테스트를 거치는 대신 직접적으로 공략되고 있습니다. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]]는 6개 연구와 성인 1,341명을 통해 AI 사용에서의 비판적 사고를 측정하는 13문항 척도를 구축했으며, 검증, AI를 이해하려는 동기, 책임 있는 AI에 대한 성찰이라는 세 측면을 하나의 고차 요인 아래에 두었습니다. 이 척도의 기준 증거는 이 문헌에서 드물게 나타납니다. 점수는 챗봇 팩트체크 과제에서의 정확성을 예측했고, 도구가 쓸 만한 증거를 제공하지 않았을 때 그 우위는 더욱 커졌습니다. 행동적 효과를 이끈 것은 검증이었으며, 이 척도는 AI에 대한 긍정적 태도보다 비판적 사고 성향과 훨씬 강하게 관련되었습니다.
 
 ## 다른 개념과의 연결
@@ -97,6 +101,7 @@ connected_articles: [abao-genai-critical-thinking-stem-review-2026, ai-overrelia
 - **비판적 [[human-ai-collaboration|인간-AI 상호작용]]의 구조로서의 역할 순환.** Kenzhebayeva와 동료들(2026)은 62명의 예비 교육심리학자가 네 전문 역할(사례 구성자, 연구 분석가, 실천 개입주의자, 성찰적 연구자)을 순환한 설계 기반 연구를 보고합니다. 이 역할들은 생성된 추천을 논의의 대상으로 만들었습니다. 참가자들은 AI 산출물을 심리학 이론과 비교하고 사례에 맞지 않는 추천을 수정하거나 거부했으며, 이후 주기에서는 이론적 정당화를 더 요청했고, 권위 있어 보이는 응답에 대한 과잉 의존은 지속되었습니다.([[kenzhebayeva-ai-role-rotation-pedagogical-model-2026|Kenzhebayeva 외 2026]])
 - **한 분야에서의 검증 중심 통합.** 대학 [[chemistry-education|화학 교육]]에서의 [[generative-ai|생성형 AI]]에 대한 비판적 고찰(Vega-Baudrit와 Rivera Álvarez, 2026)은 화학적 추론이 거시적·아원자적·상징적 표상에 걸쳐 조율되어야 하므로, 학생은 이해하지 못하는 것을 검증할 수 없으며, 따라서 [[prior-knowledge]]와 [[scaffolding]]이 먼저이고 검증이 [[assessment]]에 평가되는 활동으로 설계되어야 한다고 — 거짓 가정을 찾아내고, 단위나 메커니즘 오류를 바로잡거나, 생성된 답변을 거부하는 것을 정당화하고, 프롬프트 기록과 수정 이력을 추론의 흔적으로 남기는 것 — 주장합니다.([[vega-baudrit-genai-university-chemistry-education-review-2026|Vega-Baudrit and Rivera Álvarez 2026]])
 - **안전장치만이 아니라 학습 활동으로서의 검증.** [[pearls-epistemic-verification-2026|Wang(2026)]]은 AI 산출물 평가를 여섯 개의 상호의존적 차원 — Process, Evidence, Access, Reproducibility, Legitimacy, Source — 으로 조직하고, 산출물의 유창함이 아니라 그 보증을 조립하는 것을 학문적 전문성을 쌓는 것으로 다룹니다.
+- **유창성은 이해가 아닙니다.** [[ayres-critical-ai-literacies-media-literacy-2026|Ayres(2026)]]는 유창한 산출물을 점검보다 수용을 부르는 표층적 속성으로 다루고, 교수의 목표를 냉소주의가 아니라 해석적 거리로 틀 짓습니다.
 
 **이 지식베이스에서 가장 큰 전문가 평정 취약성은 비판적 사고입니다.** 30명의 전문가가 평정한 65개 학습 과정에 걸쳐, 비판적 사고와 비판적 분석적 사고는 이 보고서에서 가장 높은 교란 평정을 받았습니다(5점 중 평균 4.00. 평정자의 96%가 3 이상). 향상은 문턱 아래였습니다(2.40, 43%)([[genai-support-threaten-learning-k20-expert-consensus-2026|Kendeou, Greene & Nixon 외, 2026]]). 18개 고차원 과정 중 10개는 취약성에만 합의에 이르렀으며, 보고서는 이것을 절충이 아니라 일방적 위험으로 읽습니다.
 

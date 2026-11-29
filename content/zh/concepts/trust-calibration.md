@@ -1,7 +1,7 @@
 ---
 title: 信任校准
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-28T22:40:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
 pedagogy: [metacognition]
@@ -10,7 +10,7 @@ audience: [learners]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education, reducing-over-reliance, verify-ai-output, study-with-ai]
 translation_of: concepts/trust-calibration
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-28T22:25:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -146,6 +146,8 @@ AI 自身的概率输出也能教会这项技能。在 300 名新手判断图像
 **看起来最有韧性的学习者，恰恰是更信任工具的那些人。** 在一项对 300 名韩国大学生的调查中，[[kim-overtrust-ai-literacy-2026|Kim、Kim 与 Zhang（2026）]]发现过度信任与[[self-efficacy|学业自我效能]]（r = 0.230）、[[motivation|内在动机]]（r = 0.224）与绩效期望（r = 0.360）相关，而与 AI 素养不相关（r = 0.051）。在序列模型中，自我效能直接预测过度信任，B = 0.3901（95% CI [0.2190, 0.5612]），高于其 0.3397 的总效应，作者将之读作抑制效应。校准无法从学习者的信心中读出来。
 
 校准是一种状态，而不是一个结果，而它所许可的结果另有自己的页面。[[automation-bias]]记录了不加核查就接受自动判断这一具体错误：一位教师照单全收仪表盘上的标记，或一位评分者接受机器对一份自己未重读的答卷给出的分数。
+
+**信任与依赖可以在没有新的准确性证据的情况下相互助推。**[[xia-curiosity-ai-trust-dependence-2026|Xia 等（2026）]]在三次年度调查中跟踪了 952 名学生：信任预测了后来的功能性依赖，依赖预测了后来的信任，而好奇心与依赖在两者之间交替出现。由熟悉感沉淀下来的信任，恰恰是那种让核查不再发生的信任。
 
 ## 常见误解
 

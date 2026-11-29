@@ -1,7 +1,7 @@
 ---
 title: Risco de alucinação
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-28T22:40:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [generative-ai, human-in-the-loop-ai, llm]
@@ -11,7 +11,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/hallucination-risk
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-28T22:25:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -74,6 +74,8 @@ As **abordagens de mitigação** incluem desenhos de [[human-in-the-loop-ai|huma
 **Sinais de credibilidade podem amplificar a deferência.** O movimento oposto aparece quando uma saída não confiável é embelezada: acrescentar citações e sinais de credibilidade à interface de debate ARMADA elevou a fração de participantes que trocavam um julgamento inicial correto por uma posição incorreta da IA em 112% (31,8% vs. 15,0%), e a verificação manual encontrou alguns casos citados atribuídos a referências irrelevantes ou fictícias ([[tuo-armada-multi-agent-debate-overreliance-2026|Tuo et al., 2026]]).
 
 Um modo de falha distinto é o problema mal-posto. Em [[bauyrzhan-genai-inorganic-chemistry-verification-2026|um benchmark exploratório de três chatbots em 42 problemas de química inorgânica]], todos os chatbots responderam com confiança a afirmações defeituosas, sem sinalizar o defeito, pedir esclarecimento ou recusar, e os marcadores de incerteza nunca chegaram à conclusão. A falha não é uma resposta errada, mas uma premissa falsa aceita em silêncio.
+
+**A indiferença epistemológica é um modo de falha distinto.** [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] nomeia saídas fluentes desancoradas de qualquer restrição probatória, e seu letramento epistêmico mira a lacuna entre um sistema confiante e de som verdadeiro e a ausência de fundamentação.
 
 Detectar é uma coisa; a disposição de olhar é outra. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] descobriram que adultos com pontuações mais altas em uma medida de pensamento crítico no uso de IA julgaram a veracidade com mais acurácia em uma tarefa de verificação de fatos com GPT-4o, e a vantagem se ampliou quando o chatbot não oferecia evidência funcional — a condição em que uma afirmação alucinada é mais difícil de flagrar. A faceta de verificação, e não a motivação geral ou a reflexão, sustentou o efeito, o que situa a resiliência a alucinações em um hábito de checagem, e não em atitudes em relação à IA.
 

@@ -9,9 +9,9 @@ technology: [generative-ai]
 connected_faqs: [verify-ai-output]
 level: [higher ed]
 confidence: medium
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-28T22:40:00-05:00"
 translation_of: "concepts/critical-thinking"
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-28T22:25:00-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
@@ -50,6 +50,8 @@ Tútora logických klamov od debatného chatbota oddeľuje štruktúrované riad
 
 Súvislosť používania generatívnej AI so samovyhláseným kritickým myslením prechádzala takmer výlučne cez [[feedback-literacy|gramotnosť v spätnej väzbe]]: u 421 čínskych bakalárov gramotnosť v spätnej väzbe mediovala 71,98 % celkovej asociácie (β=0,185) a zvyšková priama cesta bola pozitívna len u menej reflexívnych študentov (β=0,177) a nevýznamná u reflexívnejších ([[genai-use-critical-thinking-moderation-2026|Yan a spol. (2026)]]).
 
+[[abao-genai-critical-thinking-stem-review-2026|Prehľad Abao a spol. (2026)]] 17 štúdií STEM prerámuje tento problém na otázku kognitívnej zodpovednosti: rozhoduje, ktoré uvažovanie s dôsledkami si študent ponechá, zdieľa alebo deleguje, a nie to, koľko alebo ako sofistikovane promptuje. Technicky silný prompt môže stále odovzdať uvažovanie, kým obyčajný prompt môže začať hodnotiacu výmenu.
+
 Korpus nesie aj pesimistické čítanie v podobe argumentu, a nie merania. [[muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026|Muñiz a Castro Samayoa (2026)]] argumentujú, že kritické myslenie eroduje dominantný vzor používania, a nie prístup k modelu. Opierajú to o Deweyho tvrdenie, že myslenie sa zlepšuje len cvičením, a o tri mechanizmy: odstránené trenie, [[automation-bias|automatizačnú predpojatosť]] a rámec efektívnosti. Napätie so Zhao a spol. je reálne a v korpuse nevyriešené. Ich metaanalytický prírastok g = 0,609 opisuje navrhnuté intervencie, kým Muñiz a Castro Samayoa opisujú typické používanie. Čítané spolu, obe strany súhlasia, že rozhodujúcou premennou je dizajn, a nezhodujú sa v tom, ako vyzerá neriadený predvolený stav.
 
 **[[meta-analysis-systematic-review|Metaanalytická]] kotva pre tvrdenie o moderovaní.** Naprieč 29 experimentmi generatívna AI mierne zvýšila myslenie vyššieho rádu (g = 0,609), pričom kritické myslenie dosiahlo ES = 0,691 — pod [[problem-solving|riešením problémov]] (0,745) a nad [[creativity|kreativitou]] (0,444) — najsilnejšie pri intervenciách trvajúcich 8–16 týždňov (0,759) a u študentov s vysokou SRL (0,863 oproti 0,284) ([[zhao-genai-higher-order-thinking-meta-2026|Zhao a spol. (2025)]]).
@@ -86,6 +88,8 @@ Väčší prierezový prieskum ukazuje opačným smerom: u 1 157 čínskych post
 
 [[lara-nieto-critical-thinking-ai-scale-2026|Lara Nieto-Márquez a spol. (2026)]] dodali prvú zameranú metriku kritického myslenia s AI a zistili, že jej tri navrhované domény sa príliš silno prekrývali: latentné korelácie boli veľmi vysoké, priemerná vysvetlená variancia klesla pod štvorcové korelácie a kritérium diskriminantnej platnosti nebolo splnené pre žiadny faktor. Celkové skóre je spoľahlivé, ale dimenzie zostávajú provizórne.
 
+V kurze matematiky dal [[joung-math-error-genai-literacy-2026|Joung (2026)]] študentom posudzovať vypracované riešenia s chybami GPT-4o, ktoré inštruktor zámerne vložil; odhaľovanie chýb sa zlepšilo viac ako výpočet, ale prenos mimo kurzu sa nemeral.
+
 Problém merania sa rieši priamo, a nie prostredníctvom testov všeobecných schopností. [[lau-critical-thinking-ai-use-scale-2026|Lau a spol. (2026)]] zostavili 13-položkovú mieru kritického myslenia pri používaní AI naprieč šiestimi štúdiami a 1 341 dospelými, s tromi fasetami — overovaním, motiváciou porozumieť AI a reflexiou o zodpovednej AI — pod jedným faktorom vyššieho rádu. Kriteriálne dôkazy sú v tejto literatúre zriedkavé: skóre predpovedalo presnosť v úlohe overovania faktov s chatbotom a výhoda rástla, keď nástroj neposkytol žiadny použiteľný dôkaz. Behaviorálny efekt nieslo overovanie a miera súvisela oveľa silnejšie s dispozíciou ku kritickému mysleniu než s pozitívnymi postojmi k AI.
 
 ## Súvislosti s inými konceptmi
@@ -106,6 +110,7 @@ Kritické myslenie sa pretína s [[scaffolding|podporným lešením]] (navrhovan
 
 - **Na overovanie zameraná integrácia v disciplíne.** Kritický prehľad [[generative-ai|generatívnej AI]] v univerzitnom [[chemistry-education|vzdelávaní chémie]] (Vega-Baudrit a Rivera Álvarez, 2026) argumentuje, že pretože chemické uvažovanie sa musí koordinovať naprieč makroskopickými, submikroskopickými a symbolickými reprezentáciami, študenti nemôžu overiť to, čomu nerozumejú, takže [[prior-knowledge|predchádzajúce vedomosti]] a [[scaffolding|podporné lešenie]] idú prvé a overovanie by sa malo navrhnúť do [[assessment|hodnotenia]] ako hodnotená činnosť: identifikovať falošný predpoklad, opraviť chybu jednotky alebo mechanizmu, alebo odôvodniť odmietnutie vygenerovanej odpovede, pričom sa uchovávajú logy promptov a histórie revízií ako stopy uvažovania. ([[vega-baudrit-genai-university-chemistry-education-review-2026|Vega-Baudrit a Rivera Álvarez 2026]])
 - **Overovanie ako učebná činnosť, nielen zábezpeka.** [[pearls-epistemic-verification-2026|Wang (2026)]] organizuje hodnotenie artefaktov AI okolo šiestich vzájomne závislých dimenzií — Process, Evidence, Access, Reproducibility, Legitimacy a Source — a pokladá zostavenie tohto odôvodnenia, a nie plynulosť výstupu, za to, čo buduje odbornosť v disciplíne.
+- **Plynulosť nie je porozumenie.** [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] považuje plynulý výstup za povrchovú vlastnosť, ktorá zvádza k prijatiu namiesto preskúmania, a cieľ výučby rámuje ako interpretačný odstup, a nie cynizmus.
 
 **Najväčšou zraniteľnosťou v tejto vedomostnej báze hodnotenou expertmi je kritické myslenie.** Naprieč 65 učebnými procesmi hodnotenými 30 expertmi získali Critical Thinking a Critical-Analytic Thinking najvyššie hodnotenie narušenia v správe (priemer 4,00 z 5; 96 % hodnotiteľov na úrovni 3 alebo vyššie) s podporou pod prahom (2,40, 43 %) ([[genai-support-threaten-learning-k20-expert-consensus-2026|Kendeou, Greene a Nixon a spol., 2026]]). Desať z osemnástich procesov vyššieho rádu dosiahlo konsenzus len na zraniteľnosti, čo správa číta ako jednostranné riziko, a nie kompromis.
 

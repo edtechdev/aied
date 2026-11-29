@@ -9,9 +9,9 @@ technology: [generative-ai]
 connected_faqs: [verify-ai-output]
 level: [higher ed]
 confidence: medium
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-28T22:40:00-05:00"
 translation_of: "concepts/critical-thinking"
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-28T22:25:00-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
@@ -50,6 +50,8 @@ A tudásbázis cikkei [[design-based-research|tervezésalapú]] és empirikus le
 
 A GenAI-használat és az önbevalláson alapuló kritikus gondolkodás kapcsolata szinte teljes egészében a GenAI [[feedback-literacy|visszajelzés-írástudáson]] keresztül futott: 421 kínai egyetemista körében a visszajelzés-írástudás a teljes összefüggés 71,98%-át közvetítette (β=0,185), a maradék közvetlen út pedig csak a kevésbé reflektív diákoknál volt pozitív (β=0,177), a reflektívebbeknél nem szignifikáns ([[genai-use-critical-thinking-moderation-2026|Yan és mtsai. (2026)]]).
 
+[[abao-genai-critical-thinking-stem-review-2026|Abao és mtsai. 2026-os áttekintése]] 17 STEM-tanulmányról a kérdést a kognitív felelősség kérdéseként keretezi újra: az számít, hogy mely következményes érvelést tartja meg, osztja meg vagy delegálja a tanuló, nem az, hogy mennyi vagy milyen kifinomult promptot ad. Egy technikailag erős prompt is átadhatja az érvelést, míg egy hétköznapi elindíthat egy értékelő eszmecserét.
+
 A korpusz a pesszimista olvasatot is hordozza, érvelésben, nem mérésben. [[muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026|Muñiz és Castro Samayoa (2026)]] amellett érvelnek, hogy a domináns használati minta erodálja a kritikus gondolkodást, nem a modellhez való hozzáférés. Ezt Dewey állítására alapozzák, hogy a gondolkodás csak gyakorlás révén javul, és három mechanizmusra: a megszüntetett súrlódásra, az [[automation-bias|automatizálási torzításra]] és a hatékonysági keretre. A feszültség Zhao és mtsai. eredményeivel valós, és a korpuszban feloldatlan. Az ő meta-analitikus nyereségük (g = 0,609) tervezett beavatkozásokat ír le, míg Muñiz és Castro Samayoa a tipikus használatot. Együtt olvasva a kettő egyetért abban, hogy a tervezési változó számít, és vitatkozik arról, hogyan néz ki a kezeletlen alapértelmezés.
 
 **Egy [[meta-analysis-systematic-review|meta-analitikus]] horgony a moderációs állításhoz.** 29 kísérletben a GenAI mérsékelten növelte a magasabb rendű gondolkodást (g = 0,609), a kritikus gondolkodás ES = 0,691 volt — a [[problem-solving|problémamegoldás]] (0,745) alatt és a [[creativity|kreativitás]] (0,444) felett —, a legerősebb 8–16 hetes beavatkozásoknál (0,759) és a magas SRL-szintű tanulóknál (0,863 szemben a 0,284-gyel) ([[zhao-genai-higher-order-thinking-meta-2026|Zhao és mtsai. (2025)]]).
@@ -87,6 +89,8 @@ Egy nagyobb keresztmetszeti felmérés ellenkező irányba mutat: 1 157 kínai v
 
 [[lara-nieto-critical-thinking-ai-scale-2026|Lara Nieto-Márquez és mtsai. (2026)]] szolgáltatta az első, kifejezetten MI-vel való kritikus gondolkodás mérésére készült eszközt, és azt találták, hogy három javasolt dimenziójuk túl mélyen átlap egymást: a látens korrelációk nagyon magasak voltak, a kinyert átlagos variancia a négyzetes korrelációk alá esett, és a diszkrimináns érvényességi kritériumnak egyetlen faktor sem felelt meg. A teljes pontszám megbízható, de a dimenziók feltételesek maradnak. ([[melanou-genai-learning-dynamics-longitudinal-2026|Melanou és mtsai. 2026]])
 
+Egy matematikai kurzuson [[joung-math-error-genai-literacy-2026|Joung (2026)]] megoldott feladatokat bíráltatott a diákokkal, amelyekbe az oktató szándékosan GPT-4o-hibákat ágyazott; a hibafelismerés jobban javult, mint a számítás, de a kurzuson túli átvitelt nem mérték.
+
 A mérés problémáját közvetlenül célozzák, nem általános célú teszteken keresztül. [[lau-critical-thinking-ai-use-scale-2026|Lau és mtsai. (2026)]] hat tanulmányra és 1 341 felnőttre kiterjedő 13 tételes mérőeszközt építettek az MI használata közbeni kritikus gondolkodásra, három facettel — ellenőrzés, az MI megértésére irányuló motiváció és a felelős MI-re való reflexió — egy magasabb rendű faktor alatt. Kritériumérvényességi bizonyítékai ritkák ebben az irodalomban: a pontszámok előrejelezték a pontosságot egy chatbotos tényellenőrzési feladatban, és az előny nőtt, amikor az eszköz nem kínált felhasználható bizonyítékot. A viselkedéses hatást az ellenőrzés hordozta, és a mérőeszköz sokkal erősebben kapcsolódott a kritikus gondolkodás diszpozíciójához, mint az MI iránti pozitív attitűdökhöz.
 
 ## Kapcsolódás más fogalmakhoz
@@ -108,6 +112,7 @@ A kritikus gondolkodás metszi a [[scaffolding|vázolást]] (olyan MI-támogatá
 
 - **Ellenőrzésközpontú integráció egy tudományágban.** A [[generative-ai|generatív MI]] egyetemi [[chemistry-education|kémiaoktatásban]] való használatáról szóló kritikus áttekintés (Vega-Baudrit és Rivera Álvarez, 2026) amellett érvel, hogy mivel a kémiai érvelést a makroszkopikus, szubmikroszkopikus és szimbolikus reprezentációk között kell összehangolni, a diákok nem tudják ellenőrizni azt, amit nem értenek, ezért a [[prior-knowledge|előzetes tudás]] és a [[scaffolding|vázolás]] jön előbb, és az ellenőrzést be kell tervezni az [[assessment|értékelésbe]] értékelt tevékenységként: azonosítsanak egy hibás feltevést, javítsanak egy mértékegység- vagy mechanizmus-hibát, vagy indokolják egy generált válasz elutasítását, prompt-naplókat és revíziós előzményeket tartva meg érvelési nyomként. ([[vega-baudrit-genai-university-chemistry-education-review-2026|Vega-Baudrit és Rivera Álvarez 2026]])
 - **Az ellenőrzés mint tanulási tevékenység, nem csupán biztosíték.** [[pearls-epistemic-verification-2026|Wang (2026)]] az MI-artefaktumok értékelését hat egymástól függő dimenzió köré szervezi — folyamat, bizonyíték, hozzáférés, reprodukálhatóság, legitimitás és forrás —, és magának ennek a megalapozásnak az összeállítását tekinti annak, ami tudományági szakértelmet épít, nem a kimenet folyékonyságát.
+- **A folyékonyság nem megértés.** [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] a folyékony kimenetet olyan felszíni tulajdonságként kezeli, amely inkább elfogadásra, mint vizsgálatra hív, és a tanítási célt interpretatív távolságként keretezi, nem cinizmusként.
 
 **A tudásbázis legnagyobb szakértői értékelésű sebezhetősége a kritikus gondolkodás.** 30 szakértő által értékelt 65 tanulási folyamat közül a Critical Thinking és a Critical-Analytic Thinking kapta a jelentés legmagasabb zavarási minősítését (átlag 4,00 az 5-ből; az értékelők 96%-a 3 vagy afölött) a küszöb alatti erősítéssel (2,40, 43%) ([[genai-support-threaten-learning-k20-expert-consensus-2026|Kendeou, Greene és Nixon és mtsai., 2026]]). A tizennyolc magasabb rendű folyamat közül tíz csak a sebezhetőségben ért el konszenzust, amit a jelentés egyoldalú kockázatként olvas, nem kompromisszumként.
 

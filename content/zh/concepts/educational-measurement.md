@@ -1,7 +1,7 @@
 ---
 title: 教育测量
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-28T22:40:00-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [educational-nlp, knowledge-tracing, learning-analytics]
@@ -9,7 +9,7 @@ assessment: [assessment-validity, item-response-theory, psychometrically-aware-a
 connected_faqs: [ai-literacy-evidence, evaluating-ai-interventions-methods]
 confidence: medium
 translation_of: concepts/educational-measurement
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-28T22:25:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -90,7 +90,7 @@ AI 素养是工具覆盖最丰富的构念。存在两大族：**基于表现的
 
 ### 测评质量与效度工具
 
-- **自动评分与量规工具。** [[harmogen-ai-assessment-rubric-generation|HARMOGEN-R]]生成测评量规；[[ai-assisted-instructor-supervised-grading-feedback]]按细化[[feedback]]标准评估 AI 评分的质量；[[ai-assessment-scale-reform]]处理 AI 如何扰乱传统测评量表。
+- **自动评分与[[rubrics|量规]]工具。** [[harmogen-ai-assessment-rubric-generation|HARMOGEN-R]]生成测评量规；[[ai-assisted-instructor-supervised-grading-feedback]]按细化[[feedback]]标准评估 AI 评分的质量；[[ai-assessment-scale-reform]]处理 AI 如何扰乱传统测评量表。
 - **强化效度的设计。** [[roe-assessment-twins-2026|测评双生子]]把一个易受[[generative-ai|生成式 AI]]影响的任务与一个不易受影响的等价任务配对，两者评估相同的结果，并在 Messick 效度证据的六个脉络上映射威胁。
 - **按辅助程度切分结果空间。** 一个测量项目把**模型作者身份**——学习者在多大程度上（而非系统）发起了一件制品在领域层面的内容——定义为一个四侧面、四层级的构念，并报告在 24 项被审计的研究中，几乎所有都在 AI 可用的情况下测量了表现，而没有一项在撤销辅助后测量（[[ai-writes-code-student-writes-model-2026|Gousopoulos（2026）]]）。
 - **话语与参与的编码。** [[icap-cognitive-engagement-llm-agents]]把[[icap-framework|ICAP]]框架扩展为一个 7 点认知参与编码方案，把人类标注（κ = 0.906–0.998）与基于 LLM 的标注（κ = 0.541–0.609）作比较——这是一项测量工具研究，表明自动编码仍落后于受训人类。自动编码也正通过[[prompt-engineering|语境感知的提示]]推进，它建模语境依赖并融合认知与社会能力，从过程数据中编码[[collaborative-learning|协作式问题解决]]技能，性能优于强基线——使大规模、实时的评估成为可能，同时应对了人工编码的劳动密集性。
@@ -114,6 +114,21 @@ AI 素养是工具覆盖最丰富的构念。存在两大族：**基于表现的
 - **为一个 AI 特定构念验证量表。** [[chang-ai-cognitive-offloading-scale-2026|Chang（2026）]]走完了[[cognitive-offloading|认知卸载]]的验证序列：26 个候选题目被缩减为 20 个，覆盖三种功能（5 个记忆、10 个辅助、5 个思考），研究一（N = 665）在抽取前报告 KMO = 0.965 与 χ²(325) = 8904.89。研究二（N = 1,123）拟合二阶模型，CFI = 0.951、TLI = 0.944、RMSEA = 0.047、SRMR = 0.036，CR 0.840–0.906、AVE 0.501–0.570、α = 0.944，一个月重测为 0.937（n = 99）。跨性别的完全标量不变性成立，ΔCFI ≤ 0.001。局限属于同一份说明：没有报告 CVI、没有 HTMT、也没有潜因子相关，因此区分效度与内容效度是被断言而非被证明的。一阶三因子模型的 SRMR 为 0.158，而单因子模型为 0.051，且若干题目衡量的是对依赖的态度而非行为。
 
 效标问题正是多数 AI 工具止步之处，而一份新近的量表显示了基于任务的证据是什么样子。[[lau-critical-thinking-ai-use-scale-2026|Lau 等（2026）]]在六项研究、1,341 名成人中开发了一份 13 题的测量，确认了一个高阶因子之下的三个因子，保持了跨性别的不变性，并报告了一周 0.70、两周 0.65 的重测系数。值得照搬的是其中的效标研究：一项 GPT-4o 事实核查任务，其中证据分别处于存在、损坏、无关或缺失的状态，按真实性判断的准确率计分，分数越高，在不存在可用证据时的判断越好。
+
+### 工具参照表
+
+上文记录的工具，彼此的差别与其说在构念，不如说在它们能作为证据支持什么。下表把主要条目对应到其形式、其背后的验证，以及每一个工具都无法承载的主张。
+
+| 工具 | 构念与范围 | 形式 | 其背后的验证 | 它无法告诉你的 |
+| --- | --- | --- | --- | --- |
+| GLAT | 生成式 AI 素养：了解与理解、使用与应用、评估与创造、伦理 | 25 个概念蓝图上的 20 道选择题 | 355 名学生，经典测验理论与 2PL IRT，α = 0.80 | 同一分数在另一门课程或另一个人群中是否意味着同一件事 |
+| AIL-SAQ | 小学生的 AI 素养 | 15 道自陈题，四至六年级 | 对 335 名学生做探索性因素分析、对 579 名做验证性分析，α = .934 | 实际表现出的能力，因为学生是在自评 |
+| SAIL | 跨三个领域、四个支架化层级的 AI 素养 | 德尔菲法导出的框架 | 专家共识 | 分数：该框架为教学提供结构，但没有经验证的切分点 |
+| AI 素养七边形 | 对齐 Bloom 的四个层级上的七个维度 | 概念框架 | 构念映射 | 关于学习者的任何结论，直到有人编制题目并加以验证 |
+| TAILS | 语言教师按 ED-AI 维度的 AI 素养 | 经因素分析的量表 | 语言教师教育中的因素分析 | 向其他学科教师的迁移 |
+| 教师 GenAI 使用问卷 | 教师教育性使用的六个维度 | 486 名教师验证 | 确认使用是多维的 | 课堂上发生了什么，这是自陈无法承载的 |
+| CTAIU（AI 使用中的批判性思维） | 验证、理解 AI 的动机、对负责任 AI 的反思 | 13 道题 | 六项研究、1,341 名成人，并含一项聊天机器人事实核查效标任务 | 它是否在 AI 素养测量之外还有增量，作者未作检验 |
+| TAM 与 UTAUT 工具 | 感知有用性、易用性、使用意向 | 调查量表 | 跨技术的长期复现记录 | 实际观察到的使用，因为意向与行为会分化 |
 
 ## 问题与局限：测量可能遗漏或弄错什么
 

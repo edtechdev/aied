@@ -1,7 +1,7 @@
 ---
 title: "La mesure en éducation"
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-28T22:40:00-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [educational-nlp, knowledge-tracing, learning-analytics]
@@ -9,7 +9,7 @@ assessment: [assessment-validity, item-response-theory, psychometrically-aware-a
 connected_faqs: [ai-literacy-evidence, evaluating-ai-interventions-methods]
 confidence: medium
 translation_of: concepts/educational-measurement
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-28T22:25:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -114,6 +114,21 @@ La sélection automatisée d'items peut raccourcir un instrument sans le remodel
 - **Valider une échelle pour un construit propre à l'IA.** [[chang-ai-cognitive-offloading-scale-2026|Chang (2026)]] déroule la séquence pour la [[cognitive-offloading|décharge cognitive]] : 26 items candidats réduits à 20 au travers de trois fonctions (5 mémoire, 10 d'assistance, 5 pensée), avec l'étude 1 sur N = 665 rapportant KMO = 0.965 et χ²(325) = 8904.89 avant extraction. L'étude 2 sur N = 1,123 a ajusté un modèle de second ordre à CFI = 0.951, TLI = 0.944, RMSEA = 0.047 et SRMR = 0.036, avec CR 0.840–0.906, AVE 0.501–0.570, α = 0.944 et un retest à un mois de 0.937 (n = 99). L'invariance scalaire complète entre les genres tenait, avec ΔCFI ≤ 0.001. Les limites relèvent du même compte rendu : aucun CVI, aucun HTMT et aucune corrélation entre facteurs latents n'ont été rapportés, si bien que la validité discriminante et la validité de contenu sont affirmées plutôt que démontrées. Le modèle de premier ordre à trois facteurs affichait aussi un SRMR = 0.158 contre 0.051 pour le modèle à un facteur, et plusieurs items indexent des attitudes envers la dépendance plutôt qu'un comportement.
 
 Le problème de critère est l'endroit où la plupart des instruments sur l'IA s'enlisent, et une échelle récente montre à quoi ressemblent des preuves fondées sur une tâche. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] ont développé une mesure en 13 items sur six études auprès de 1 341 adultes, confirmé trois facteurs sous un facteur d'ordre supérieur, tenu l'invariance selon le sexe et rapporté des coefficients de retest de 0.70 à une semaine et de 0.65 à deux semaines. L'étude de critère est la partie à copier : une tâche de vérification des faits avec GPT-4o où la preuve était présente, défectueuse, hors sujet ou absente, notée sur l'exactitude du jugement de véracité. Les scores plus élevés y prédisaient un meilleur jugement lorsque aucune preuve exploitable n'existait.
+
+### Tableau de référence des instruments
+
+Les instruments documentés ci-dessus diffèrent moins par leur construit que par ce qu'ils peuvent étayer à titre de preuve. Le tableau associe les principales entrées à leur format, à la validation qui les sous-tend et à l'affirmation que chacune ne peut pas porter.
+
+| Instrument | Construit et portée | Format | Validation à l'appui | Ce qu'il ne peut pas vous dire |
+| --- | --- | --- | --- | --- |
+| GLAT | Littératie en IAG : connaître et comprendre, utiliser et appliquer, évaluer et créer, éthique | 20 items à choix multiples sur un plan de 25 concepts | 355 étudiants, théorie classique des tests et TRI 2PL, α = 0.80 | Si le même score signifie la même chose dans un autre cours ou une autre population |
+| AIL-SAQ | Littératie en IA des élèves du primaire | 15 items d'auto-déclaration, de la 4e à la 6e année | Analyse factorielle exploratoire sur 335 élèves, confirmatoire sur 579, α = .934 | Une compétence démontrée, puisque l'élève se déclare lui-même |
+| SAIL | Littératie en IA sur trois domaines et quatre niveaux étayés | Cadre dérivé d'une méthode Delphi | Consensus d'experts | Un score : le cadre structure l'enseignement mais n'a aucun seuil validé |
+| Heptagone de la littératie en IA | Sept dimensions à quatre niveaux alignés sur Bloom | Cadre conceptuel | Cartographie du construit | Rien sur un apprenant tant que personne n'a construit d'items et ne les a validés |
+| TAILS | Littératie en IA des enseignants de langues sur les dimensions ED-AI | Échelle analysée factoriellement | Analyse factorielle en formation des enseignants de langues | Le transfert aux enseignants d'autres disciplines |
+| Questionnaire sur l'usage de l'IAG par les enseignants | Six dimensions de l'usage pédagogique des enseignants | Validation auprès de 486 enseignants | Confirme que l'usage est multidimensionnel | Ce qui se passe en classe, que l'auto-déclaration ne peut pas porter |
+| CTAIU (pensée critique dans l'usage de l'IA) | Vérification, motivation à comprendre l'IA, réflexion sur une IA responsable | 13 items | Six études, 1,341 adultes, avec une tâche critère de vérification des faits par chatbot | Si elle ajoute quoi que ce soit à une mesure de littératie en IA, ce que les auteurs n'ont pas testé |
+| Instruments TAM et UTAUT | Utilité perçue, facilité d'utilisation, intention d'usage | Échelles de sondage | Un long historique de réplication à travers les technologies | L'usage observé, puisque l'intention et le comportement divergent |
 
 ## Problèmes et limites : ce que la mesure peut manquer ou se tromper sur
 

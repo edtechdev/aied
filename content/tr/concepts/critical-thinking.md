@@ -2,7 +2,7 @@
 connected_resources: [pressing-prompts, student-guide-to-ai]
 title: Eleştirel Düşünme
 created: "2026-10-14T22:20:00-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-28T22:40:00-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, cognitive-offloading]
 pedagogy: [scaffolding, socratic-method]
@@ -11,7 +11,7 @@ connected_faqs: [verify-ai-output]
 level: [higher ed]
 confidence: medium
 translation_of: concepts/critical-thinking
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-28T22:25:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -50,6 +50,8 @@ Eleştirel düşünme, [[design-based-research|tasarım temelli]] ve ampirik mer
 
 Üretken YZ kullanımı ile öz bildirimli eleştirel düşünme arasındaki bağlantı neredeyse tamamen üretken YZ [[feedback-literacy]] üzerinden geçiyordu: 421 Çinli lisans öğrencisinde geri bildirim okuryazarlığı toplam ilişkinin %71,98’ini aracılık etti (β=0,185) ve artık doğrudan yol yalnızca daha az yansıtıcı öğrenciler için pozifti (β=0,177), daha yansıtıcı olanlar için anlamlı değildi ([[genai-use-critical-thinking-moderation-2026|Yan ve ark. (2026)]]).
 
+[[abao-genai-critical-thinking-stem-review-2026|Abao ve ark. (2026) derlemesi]] 17 STEM çalışmasını ele alarak soruyu bir bilişsel sorumluluk sorusu olarak yeniden çerçeveler: önemli olan öğrenenin hangi sonuç doğuran akıl yürütmeyi kendinde tuttuğu, paylaştığı ya da devrettiğidir, ne kadar ya da ne ölçüde sofistike istem yazdığı değil. Teknik olarak güçlü bir istem yine de akıl yürütmeyi devredebilirken, sıradan bir istem değerlendirici bir alışveriş başlatabilir.
+
 Literatür karamsar okumayı da ölçümle değil argümanla taşır. [[muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026|Muñiz ve Castro Samayoa (2026)]], baskın kullanım örüntüsünün bir modele erişimi değil eleştirel düşünmeyi aşındırdığını savunur. Bunu Dewey'in düşünmenin yalnızca alıştırmayla geliştiği iddiasına ve üç mekanizmaya dayandırırlar: kaldırılan sürtünme, [[automation-bias|otomasyon yanlılığı]] ve verimlilik çerçevesi. Zhao ve ark. ile gerilim gerçektir ve literatürde çözülmemiştir. Onların meta-analitik kazanımı g= 0,609 tasarlanmış müdahaleleri betimlerken Muñiz ve Castro Samayoa tipik kullanımı betimler. Birlikte okunduğunda ikisi de tasarım değişkeninin önemli olduğunda uzlaşır ve yönetilmeyen varsayılanın neye benzediğinde ayrışır.
 
 **Moderasyon iddiası için [[meta-analysis-systematic-review|meta-analitik]] bir çapa.** 29 deney boyunca üretken YZ üst düzey düşünmeyi ölçülü biçimde yükseltti (g = 0,609); eleştirel düşünme ES = 0,691 düzeyindeydi — [[problem-solving|problem çözmenin]] (0,745) altında ve [[creativity|yaratıcılığın]] (0,444) üzerinde — en güçlü etki 8–16 haftalık müdahalelerde (0,759) ve yüksek öz düzenlemeli öğrenenlerde (0,863’e karşı 0,284) görüldü ([[zhao-genai-higher-order-thinking-meta-2026|Zhao ve ark. (2025)]]).
@@ -82,6 +84,8 @@ Daha geniş bir enine kesit anket tersi yönü işaret etmektedir: 1.157 Çinli 
 
 [[lara-nieto-critical-thinking-ai-scale-2026|Lara Nieto-Márquez ve ark. (2026)]], YZ ile eleştirel düşünmenin ilk amaca yönelik ölçümünü sundu ve önerilen üç alanın birbirini ayırırken fazlasıyla örtüştüğünü buldu: gizli korelasyonlar çok yüksekti, çıkarılan ortalama varyans karelenmiş korelasyonların altına düştü ve ayırt edici geçerlik kriteri hiçbir faktör için karşılanmadı. Toplam puan güvenilirdir, ancak boyutlar geçici olmaya devam ediyor.
 
+Bir matematik dersinde [[joung-math-error-genai-literacy-2026|Joung (2026)]], öğrencilerden öğretim elemanının kasıtlı olarak yerleştirdiği GPT-4o hataları içeren çözülmüş örnekleri değerlendirmelerini istemiştir; hata tespiti hesaplamadan daha fazla gelişti, ancak ders dışına aktarım ölçülmedi.
+
 Ölçüm sorunu, genel amaçlı testler yerine doğrudan ele alınıyor. [[lau-critical-thinking-ai-use-scale-2026|Lau ve ark. (2026)]], altı çalışma ve 1.341 yetişkin üzerinden, YZ kullanımında eleştirel düşünmenin 13 maddelik bir ölçütünü geliştirdi; ölçüt tek bir üst düzey faktör altında üç boyut barındırıyor — doğrulama, YZ’yi anlama motivasyonu ve sorumlu YZ üzerine düşünme. Kriter kanıtı bu literatürde ender görülür: puanlar bir sohbet botu olgu doğrulama görevinde doğruluğu yordadı ve avantaj, araç kullanılabilir hiçbir kanıt sunmadığında büyüdü. Davranışsal etkiyi doğrulama taşıdı ve ölçüt, YZ’ye yönelik olumlu tutumlardan çok eleştirel düşünme eğilimiyle çok daha güçlü ilişkiliydi.
 
 ## Diğer kavramlarla bağlantılar
@@ -101,6 +105,7 @@ Eleştirel düşünme; bilişsel talebi ayakta tutan YZ desteği tasarlamakla [[
 
 - **İlişkiyi taşıyan, maruz kalma değil ortaklığın yapısıdır.** [[akgun-toker-genai-critical-thinking-transactive-memory-2026|Akgun ve Toker (2026)]], 891 ABD’li ve Türk üniversite öğrencisini işlemsel bellek sistemleri kuramıyla modelledi ve ne öz değerlendirilen düşünme yeteneğinin ne de YZ ortaklığına duyulan güvenin eleştirel düşünme icrasını doğrudan öngördüğünü buldu. Her ikisi de GenAI aşinalığını beslemiş, bu da yalnızca iki davranışı öngörmüştür: uzmanlaşma ve iş bölümü (b = 0,636) ile çıktının yansıtıcı dönüşümü (b = 0,367). Bu davranışlar eleştirel düşünmeyi öngörmüş (b = 0,230 ve b = 0,175) ve doğrudan bir yol kalmamıştır (CFI = 0,974, RMSEA = 0,048). Bu, alanın yinelenen sıfır sonucunun mekanizma düzeyindeki sürümüdür: kullanım saatleri ve öz değerlendirilen yetkinlik, eleştirel düşünmenin vekili değildir ve bir çalışma maruz kalma hakkında sorduğunda ölçtüğü şey, zincirin sonucu değil girdisidir.
 - **Yalnızca bir güvence değil, bir öğrenme etkinliği olarak doğrulama.** [[pearls-epistemic-verification-2026|Wang (2026)]], YZ yapıtı değerlendirmesini — Süreç, Kanıt, Erişim, Yeniden Üretilebilirlik, Meşruluk ve Kaynak — altı birbirine bağımlı boyut çevresinde düzenler ve disiplin uzmanlığını inşa eden şeyin, çıktının akıcılığından ziyade bu gerekçeyi bir araya getirmek olduğunu ele alır.
+- **Akıcılık anlama değildir.** [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]], akıcı çıktıyı inceleme yerine kabulü davet eden bir yüzey özelliği olarak ele alır ve öğretim hedefini sinizmden ziyade yorumlayıcı mesafe olarak çerçeveler.
 
 **Bilgi tabanındaki en büyük uzman derecelendirmeli kırılganlık eleştirel düşünmedir.** 30 uzman tarafından derecelendirilen 65 öğrenme süreci boyunca Eleştirel Düşünme ve Eleştirel-Analitik Düşünme, raporun en yüksek bozulma derecesini aldı (5 üzerinden ortalama 4,00; derecelendirenlerin %96’sı 3 veya üzerinde) ve iyileştirme eşiğin altında kaldı (2,40, %43) ([[genai-support-threaten-learning-k20-expert-consensus-2026|Kendeou, Greene & Nixon ve ark., 2026]]). On sekiz üst düzey süreçten onu yalnızca kırılganlıkta fikir birliğine vardı; bunu rapor, bir ödünleşmeden ziyade tek taraflı risk olarak okumaktadır.
 

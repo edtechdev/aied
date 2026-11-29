@@ -2,7 +2,7 @@
 connected_resources: [pressing-prompts, student-guide-to-ai]
 title: "La pensée critique"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-28T22:40:00-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, cognitive-offloading]
 pedagogy: [scaffolding, socratic-method]
@@ -11,7 +11,7 @@ connected_faqs: [verify-ai-output]
 level: [higher ed]
 confidence: medium
 translation_of: concepts/critical-thinking
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-28T22:25:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -54,6 +54,8 @@ La pensée critique est étudiée à travers des lentilles [[design-based-resear
 
 Le lien entre l'usage de l'IA générative et la pensée critique auto-déclarée passait presque entièrement par la [[feedback-literacy]] envers l'IA générative : chez 421 étudiants de premier cycle chinois, la littératie envers la rétroaction médiatisait 71.98 % de l'association totale (β=0.185), et le chemin direct résiduel n'était positif que pour les étudiants les moins réflexifs (β=0.177) et non significatif pour les plus réflexifs ([[genai-use-critical-thinking-moderation-2026|Yan et al. (2026)]]).
 
+[[abao-genai-critical-thinking-stem-review-2026|La revue 2026 d'Abao et al.]] portant sur 17 études STEM reformule la question en termes de responsabilité cognitive : ce qui compte, c'est le raisonnement à conséquences que l'apprenant garde, partage ou délègue, non la quantité ou la sophistication de ses prompts. Un prompt techniquement fort peut malgré tout céder le raisonnement, tandis qu'un prompt ordinaire peut amorcer un échange évaluatif.
+
 La littérature porte aussi la lecture pessimiste sur le mode de l'argument plutôt que de la mesure. [[muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026|Muñiz et Castro Samayoa (2026)]] soutiennent que c'est le schéma d'usage dominant, et non l'accès à un modèle, qui érode la pensée critique. Ils s'appuient sur l'affirmation de Dewey selon laquelle la pensée ne s'améliore que par l'exercice, et sur trois mécanismes : la friction supprimée, le [[automation-bias|biais d'automatisation]] et un cadre d'efficience. La tension avec Zhao et al. est réelle et non résolue dans la littérature. Leur gain méta-analytique de g = 0.609 décrit des interventions conçues, tandis que Muñiz et Castro Samayoa décrivent l'usage typique. Lues ensemble, les deux positions s'accordent sur le fait que la variable de conception est ce qui compte, et divergent sur ce à quoi ressemble le défaut non géré.
 
 **Un ancrage [[meta-analysis-systematic-review|méta-analytique]] pour la thèse de la modération.** Sur 29 expériences, l'IA générative a accru modérément la pensée d'ordre supérieur (g = 0.609), la pensée critique se situant à ES = 0.691 — en dessous de la [[problem-solving|résolution de problèmes]] (0.745) et au-dessus de la [[creativity|créativité]] (0.444) — avec l'effet le plus fort pour les interventions de 8 à 16 semaines (0.759) et pour les apprenants à haut niveau d'ASR (0.863 contre 0.284) ([[zhao-genai-higher-order-thinking-meta-2026|Zhao et al. (2025)]]).
@@ -75,6 +77,8 @@ Une enquête transversale plus large pointe dans l'autre sens : parmi 1 157 étu
 - **Le raisonnement en ligne se mesure à partir du comportement de recherche, et il se scinde en deux.** Chez 459 étudiants de première année munis de journaux analysables recherchant sur le web ouvert, [[illmann-gen-cor-log-data-indicators-2026|Illmann et al. (2026)]] ont constaté que la formulation de requêtes et l'examen des pages de résultats formaient des facteurs séparés et non corrélés, si bien qu'un score unique d'acquisition déforme le construit.
 
 [[lara-nieto-critical-thinking-ai-scale-2026|Lara Nieto-Márquez et al. (2026)]] ont fourni le premier instrument construit à cette fin pour mesurer la pensée critique avec l'IA, et ont trouvé que ses trois domaines proposés se recoupaient trop lourdement pour être séparés : les corrélations latentes étaient très élevées, la variance moyenne extraite tombait sous les corrélations au carré, et le critère de validité discriminante n'était satisfait pour aucun facteur. Le score total est fiable, mais les dimensions demeurent provisoires.
+
+Dans un cours de mathématiques, [[joung-math-error-genai-literacy-2026|Joung (2026)]] a fait juger par les étudiants des solutions rédigées contenant des erreurs de GPT-4o délibérément intégrées par l'enseignant ; la détection des erreurs s'est améliorée davantage que le calcul, mais le transfert au-delà du cours n'a pas été mesuré.
 
 - **Les connaissances antérieures et le moment de la tâche fixent le signe de l'effet.** Sur 108 documents examinés, l'IA générative a élevé la performance de pensée critique des chercheurs expérimentés (+0.20) et l'a abaissée pour les novices (−0.13) ; un accès précoce aide en situation de pression temporelle mais nuit à la pensée critique lorsque le temps de délibération existe ([[zapata-hernandez-genai-cognitive-infrastructure-review-2026|Zapata-Hernandez et al. 2026]]).
 
@@ -104,6 +108,7 @@ La pensée critique recoupe le [[scaffolding]] (concevoir un soutien par l'IA qu
 - **La rotation des rôles comme structure d'[[human-ai-collaboration|interaction humaine-IA]] critique.** Kenzhebayeva et collègues (2026) rapportent une étude de conception dans laquelle 62 futurs psychologues de l'éducation ont tourné à travers quatre rôles professionnels (Case Constructor, Research Analyst, Practitioner-Interventionist, Reflective Researcher) qui faisaient des recommandations générées l'objet de la discussion : les participants comparaient la production de l'IA à la théorie psychologique et modifiaient ou rejetaient les recommandations qui ne convenaient pas au cas, et les cycles ultérieurs montraient davantage de demandes de justification théorique, tandis que la sur-dépendance à des réponses en apparence autoritaires persistait. ([[kenzhebayeva-ai-role-rotation-pedagogical-model-2026|Kenzhebayeva et al. 2026]])
 - **Une intégration centrée sur la vérification dans une discipline.** Une revue critique de l'[[generative-ai|IA générative]] dans l'[[chemistry-education|enseignement universitaire de la chimie]] (Vega-Baudrit et Rivera Álvarez, 2026) soutient que, le raisonnement chimique devant être coordonné à travers les représentations macroscopique, submicroscopique et symbolique, les étudiants ne peuvent vérifier ce qu'ils ne comprennent pas ; les [[prior-knowledge]] et le [[scaffolding]] viennent donc d'abord, et la vérification devrait être conçue dans l'[[assessment]] comme une activité évaluée : identifier une hypothèse fausse, corriger une erreur d'unité ou de mécanisme, ou justifier le rejet d'une réponse générée, en conservant les journaux de prompts et les historiques de révision comme traces de raisonnement. ([[vega-baudrit-genai-university-chemistry-education-review-2026|Vega-Baudrit et Rivera Álvarez 2026]])
 - **La vérification comme activité d'apprentissage, et pas seulement comme garde-fou.** [[pearls-epistemic-verification-2026|Wang (2026)]] organise l'évaluation des artéfacts d'IA autour de six dimensions interdépendantes — Process, Evidence, Access, Reproducibility, Legitimacy et Source — et traite l'assemblage de cette garantie, plutôt que la fluidité de la production, comme ce qui construit l'expertise disciplinaire.
+- **La fluidité n'est pas la compréhension.** [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] traite la production fluide comme une propriété de surface qui invite à l'acceptation plutôt qu'à l'inspection, et définit l'objectif pédagogique comme une distance interprétative plutôt que du cynisme.
 
 **La vulnérabilité la plus fortement évaluée par les experts est la pensée critique.** Sur 65 processus d'apprentissage évalués par 30 experts, la pensée critique et la pensée critique-analytique ont recueilli la note de perturbation la plus élevée du rapport (moyenne de 4.00 sur 5 ; 96 % des évaluateurs à 3 ou plus) avec une amélioration sous le seuil (2.40, 43 %) ([[genai-support-threaten-learning-k20-expert-consensus-2026|Kendeou, Greene & Nixon et al., 2026]]). Dix des dix-huit processus d'ordre supérieur n'ont atteint de consensus que sur la vulnérabilité, ce que le rapport lit comme un risque unilatéral plutôt que comme un arbitrage.
 
