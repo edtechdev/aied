@@ -24,7 +24,7 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-updated: "2026-11-29T12:46:38-05:00"
+updated: "2026-11-29T15:28:00-05:00"
 connected_concepts: [pedagogical-patterns, metacognition, desirable-difficulties, cognitive-offloading, scaffolding, sociocultural-learning, intelligent-tutoring, k-12, self-regulated-learning, learning-theories, productive-failure]
 connected_articles: [yan-agentivism-learning-theory-ai-2026, layer-sensitive-cognitive-offloading-writing-2026, stanford-evidence-base-ai-k12-2026, educational-llm-alignment, cognitive-offloading-speedup-illusion, vibe-compiler-metacognition-genai-agency-2026, learnity-graphs-lifelong-learning-framework-2026, young-people-learning-generative-ai-rapid-review-2026, puech-pedagogical-steering-llm-productive-failure-2025, rachatasumrit-example-problem-ratio-2026, ai-particle-physics-education-redesign-2026, shi-genai-experiential-learning-management-education-2026, ai-speaking-practice-communicative-readiness-2026, aifred-desk-robotic-ai-guidance-2026, cognitive-washout-ai-skill-decay-2026]
 ---
@@ -49,6 +49,8 @@ connected_articles: [yan-agentivism-learning-theory-ai-2026, layer-sensitive-cog
 الجهوزية ليست نقلاً: ارتبطت الممارسة الشفهية المساعدة بالذكاء الاصطناعي ب[[anxiety-and-stress|قلقٍ]] أقلّ من التحدّث ورغبةٍ أعلى في التواصل مع البشر، لكن أياً من الدراستين لم تُراقب التحدّث البشري، تاركةً الطريق من التدريب الشفهي بالذكاء الاصطناعي إلى القدرة التواصلية البشرية اقتراحاً بيداغوجياً غير مُختبر ([[ai-speaking-practice-communicative-readiness-2026|وانغ ولي (2026)]]).
 
 ### مفارقة النقل
+
+يُظهر الطلاب المستخدمون للذكاء الاصطناعي عادةً **مكاسب فورية قابلة للقياس** في المهام حيث يكون الذكاء الاصطناعي متاحاً. لكن عند إزالة الذكاء الاصطناعي:
 
 - تصبح الآثار **مختلطة أو سلبية**
 - تفشل المكاسب في **الانتقال** إلى بيئات غير مقوَّمة في الغالب

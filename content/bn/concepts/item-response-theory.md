@@ -1,7 +1,7 @@
 ---
 title: "আইটেম রেসপন্স থিওরি (IRT)"
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-25T12:30:13-05:00"
+updated: "2026-11-29T15:28:39-05:00"
 type: concept
 technology: [knowledge-tracing, student-modeling]
 assessment: [assessment-validity, educational-measurement, psychometrically-aware-ai]
@@ -66,6 +66,8 @@ IRT ক্ষমতা (θ) এবং আইটেম প্যারামি�
 - [[ai-second-language-listening-speaking-assessment-2025|Goh and Aryadoust (2025)]] সীমা চাপ দেন: IRT জনসংখ্যার প্রশ্নের উত্তর দেয়, যেখানে শেখার জন্য মূল্যায়ন জিজ্ঞাসা করে একজন ব্যক্তি পরিবর্তিত হয়েছে কিনা, যা তাদের মতে সুপ্ত মার্কভ পদ্ধতির মতো ইডিওগ্রাফিক মডেল প্রয়োজন।
 
 ## সংযোগ
+
+IRT হলো [[educational-measurement|শিক্ষামূলক পরিমাপ]] ও [[assessment-validity|মূল্যায়নের বৈধতা]]-এর একটি ভিত্তি, যা [[adaptive-learning|অভিযোজিত শিক্ষণ]] (অভিযোজিত আইটেম নির্বাচন) ও [[student-modeling|শিক্ষার্থী মডেলিং]]-কে সমর্থন করে, এবং [[psychometrically-aware-ai|সাইকোমেট্রিকভাবে সচেতন এআই]] (পরিমাপ তত্ত্বের সাথে সামঞ্জস্যপূর্ণ এআই মূল্যায়ন) ও [[knowledge-tracing|জ্ঞান ট্রেসিং]]-এর সাথে যুক্ত। প্রোগ্রামিং মূল্যায়নের জন্য [[llm-difficulty-calibration-programming-exams-2026|এলএলএম কঠিনতা-ক্রমাঙ্কন]]-এও এটি উপস্থিত।
 
 ## সাধারণ ভুল ধারণা
 

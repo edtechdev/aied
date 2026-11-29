@@ -4,7 +4,7 @@ type: concept
 technology: [ai-technologies, generative-ai, learning-analytics, machine-learning, student-modeling]
 confidence: medium
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-11-25T10:21:51-05:00"
+updated: "2026-11-29T15:28:00-05:00"
 connected_concepts: [student-modeling, learning-analytics, intelligent-tutoring, adaptive-learning, personalized-learning, reinforcement-learning, generative-ai, llm]
 connected_articles: [at-risk-students-ml-prediction, trace-course-grade-prediction-2026, precision-education-student-digital-twins-2026, sc2r-counterfactual-recourse-educational-2026, interactive-online-learning-ai-2025, adaptive-scaffolding-cognitive-engagement-its, pedagogical-safety-rl, automated-online-exam-proctoring-decade-review-2026, pradeesh-outcome-knowledge-tracing-affinity-2026, bird-multimodal-educational-literature-2026, razavi-powers-item-difficulty-llm-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, riedmann-reinforcement-learning-education-review-2026, yin-arthur-ai-teaching-assistant-engineering-econ-2026, culturally-aware-student-stress-chatbot-2026, synthetic-educational-data-structural-fidelity-2026]
 translation_of: concepts/machine-learning
@@ -67,5 +67,11 @@ ai_assist:
 
 ## সাধারণ ভ্রান্ত ধারণা
 
+**"নির্ভুল পূর্বানুমানের জন্য অস্বচ্ছ মডেল দরকার।"** ব্যাখ্যাযোগ্যতা ও কর্মক্ষমতা সেই ধারণাটি যতটা অনুমোদন করে তার চেয়ে বেশি পৃথকযোগ্য। [[zhang-ml-student-progress-programming-2026|Zhang, Jeffries ও Koprinska (2025)]] দেখান যে অন্তর্নিহিতভাবে ব্যাখ্যাযোগ্য সিদ্ধান্ত বৃক্ষ — **কেবল 3-5টি পাতার নোডে ছাঁটা** — প্রোগ্রামিংয়ে শিক্ষার্থী-অগ্রগতির পূর্বানুমানে নিজের জোর ধরে রাখে। যখন পাঁচ-নোডের একটি বৃক্ষ আপনার কাজে একটি কালো বাক্সের সমান ফল দেয়, তখন কালো বাক্সটি নির্ভুলতার বদলে অস্বচ্ছতা কিনছে, আর এমন শিক্ষাগত প্রেক্ষাপটে যেখানে সিদ্ধান্ত শিক্ষার্থীকে ব্যাখ্যা করতে হয়, কাচের বাক্সই ভালো লেনদেন।
+
 **"শিক্ষায় মেশিন লার্নিং একটি নিরপেক্ষ ভবিষ্যদ্বাণী প্রযুক্তি।"** এর প্রয়োগগুলো শাখার শাসন-ব্যর্থতা সঙ্গে বহন করে, এবং প্রক্টরিং হলো সবচেয়ে স্পষ্ট দৃষ্টান্ত: যে মডেল আচরণগত বা শারীরবৃত্তীয় সংকেত থেকে কোনো শিক্ষার্থী সম্পর্কে কিছু অনুমান করে, সে একটি আস্থা-স্কোর সংযুক্ত অভিযোগ করছে, এবং সেই অনুমানের প্রমাণ-ভিত্তি মোতায়েনের হার যা বোঝায় তার চেয়ে অনেক দুর্বল।
+
+**"জেনারেটিভ এআই শিক্ষায় চিরায়ত মেশিন লার্নিংকে অপ্রচলিত করে দিয়েছে।"** এরা ভিন্ন কাজ করে। শিক্ষার্থী-অবস্থার পূর্বানুমান, কাঠিন্য-অনুমান ও অগ্রগতি-পূর্বাভাস চিরায়ত এমএল সমস্যা হয়েই থাকে, আর নলেজ-ট্রেসিং ও আইটেম-ক্রমাঙ্কনের সাহিত্য একটি ভাষা-মডেল দিয়ে পরিবেশিত হয় না। জেনারেটিভ এআই মেশিন লার্নিংয়ের একটি উপসেট, তার প্রতিস্থাপন নয়।
+
+**"শিক্ষক-শিক্ষায় শিক্ষার্থীদের মেশিন লার্নিং নয়, এলএলএম সম্পর্কে শেখানো উচিত।"** সাক্ষরতাকে জেনারেটিভ স্তরে সীমিত রাখলে অনুশীলনকারীরা তাদের শিক্ষার্থীদের সম্পর্কে সিদ্ধান্ত নেওয়া পূর্বানুমান-ব্যবস্থাগুলো জিজ্ঞাসাবাদ করতে অক্ষম থাকেন — যেখানে পরিণতিসংক্রান্ত ত্রুটিগুলো কেন্দ্রীভূত হয়।
 

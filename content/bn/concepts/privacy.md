@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: "গোপনীয়তা"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-25T10:19:20-05:00"
+updated: "2026-11-29T15:27:48-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13, institutional-ai-policy]
 type: concept
 technology: [learning-analytics, personalized-learning]
@@ -76,6 +76,8 @@ Fine-tuned GPT-4o-mini \$0.92 per 1M tokens খরচে 0.9589 recall অর্
 - **কে সুরক্ষিত তা যাচাই করুন।** গোপনীয়তা-সুরক্ষা ডিফল্টভাবে কেবল কিছু শিক্ষার্থীকে রক্ষা করতে পারে না; [[equity-in-ai-education|সমতা]] দাবি করে বয়স, ভাষা, অক্ষমতা ও সামাজিক-অর্থনৈতিক সীমারেখা জুড়ে একই যত্ন প্রযোজ্য।
 
 ## সংযোগ
+
+গোপনীয়তা সংযুক্ত [[learning-analytics|শিক্ষণ বিশ্লেষণ]] (তথ্য-সংগ্রাহক), [[personalized-learning|ব্যক্তিগতকরণ]] (তথ্য-ভোক্তা), [[k-12|কে-১২ শিক্ষায় এআই]] (কঠোরতর সুরক্ষা), [[ethics|নীতিশাস্ত্র]] (মানক কাঠামো), [[regulation|নিয়ন্ত্রণ]] (আইনি প্রয়োজনীয়তা), [[governance|শাসন]] (প্রাতিষ্ঠানিক দায়িত্ব), [[equity-in-ai-education|সমতা]] (কে সুরক্ষিত), [[pedagogical-safety|শিক্ষাগত নিরাপত্তা]] (শিশু-সুরক্ষা) এবং [[educational-policy-ai|শিক্ষায় এআই নীতি]] (নীতি-প্রতিক্রিয়া) — এই সবগুলোর সঙ্গে। এটি সেই ভিত্তিগত বাধাগুলোর একটি যা শিক্ষায় যেকোনো দায়িত্বশীল এআই মোতায়েনকে পূরণ করতে হয়: বিশ্বস্ত এআই শুরু হয় বিশ্বস্ত তথ্য দিয়ে।
 
 ## সাধারণ ভুল ধারণা
 
