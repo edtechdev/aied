@@ -1,14 +1,14 @@
 ---
 title: "Collaboration humain-IA"
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T03:05:00-05:00"
 type: concept
 confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
 translation_of: concepts/human-ai-collaboration
-source_updated: "2026-11-23T09:48:57-05:00"
+source_updated: "2026-11-24T13:05:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -69,6 +69,7 @@ Les données probantes montrent que la collaboration humain-IA est un dispositif
 - **Le recours est un processus de population, et pas seulement un choix individuel.** Dans un modèle fondé sur les agents, une preuve sociale visible en faveur d'usages non vérifiés a fait chuter la vérification de 0.29 à 0.002 et a fait monter la dépendance excessive de 0.30 à 0.52, tandis qu'une vérification par les pairs visible rétablissait une vérification quasi complète — changer ce que les apprenants voient faire aux autres l'emporte sur la réduction du coût de la vérification ([[ai-overreliance-complex-adaptive-system-2026|Biswas (2026)]]).
 
 - **La catégorie de la co-création est la plus mince de toute la carte.** Sur 99 notices consacrées à la créativité et à la génération de connaissances par LLM, [[koirala-llm-creativity-knowledge-scoping-2026|Koirala et coll. (2026)]] n'en assignent que **deux** à la collaboration humain-IA, lues de façon descriptive ; la catégorie n'établit ni supériorité ni passage à l'échelle. Son contenu consiste en flux de travail itératifs où des personnes et des systèmes génèrent, sélectionnent, vérifient et révisent, ainsi qu'en propositions de « scientifiques de l'IA » interconnectés sous supervision humaine. La revue lit ces propositions comme une justification pour de futures recherches plutôt que comme un bénéfice établi, et le contraste avec le reste de la carte est instructif : la créativité scientifique et le soutien à la recherche (39), la créativité en éducation (23) et l'innovation pédagogique et technologique (23) dominent.
+
 Cela fait de la collaboration humain-IA une construction *pédagogique* autant que technique : la valeur du partenariat est façonnée par la manière dont les enseignants conçoivent l'interaction, dont les apprenants la régulent, et dont le système favorise ou décourage l'engagement productif.
 
 ## Comment la collaboration humain-IA apparaît dans la recherche

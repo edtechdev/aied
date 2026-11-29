@@ -1,14 +1,14 @@
 ---
 title: Colaboração humano-IA
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T03:05:00-05:00"
 type: concept
 confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
 translation_of: concepts/human-ai-collaboration
-source_updated: "2026-11-23T09:48:57-05:00"
+source_updated: "2026-11-24T13:05:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -70,6 +70,7 @@ A evidência da base de conhecimento mostra que a colaboração humano-IA é um 
 - **A dependência é um processo populacional, não apenas uma escolha individual.** Em um modelo baseado em agentes, a prova social visível de uso não verificado fez a verificação colapsar de 0,29 para 0,002 e elevou o excesso de dependência de 0,30 para 0,52, enquanto a verificação visível por pares restaurou a verificação quase completa — mudar o que quem aprende vê os outros fazerem vence reduzir o custo de verificar ([[ai-overreliance-complex-adaptive-system-2026|Biswas (2026)]]).
 
 - **A categoria de cocriação é a mais fina de todo o mapa.** Entre 99 registros sobre criatividade e geração de conhecimento com LLMs, [[koirala-llm-creativity-knowledge-scoping-2026|Koirala et al. (2026)]] atribuem apenas **dois** à colaboração humano-IA, lidos de forma descritiva; a categoria não estabelece nem superioridade nem escalabilidade. Seu conteúdo são fluxos de trabalho iterativos em que pessoas e sistemas geram, selecionam, verificam e revisam, além de propostas de "cientistas de IA" interconectados sob supervisão humana. A revisão lê essas propostas como justificativa para mais pesquisa, e não como benefício estabelecido, e o contraste com o resto do mapa é instrutivo: criatividade científica e apoio à pesquisa (39), criatividade na educação (23) e inovação pedagógica e tecnológica (23) dominam.
+
 Isso faz da colaboração humano-IA um construto *pedagógico* tanto quanto técnico: o valor da parceria é moldado por como os professores desenham a interação, como quem aprende a regula, e como o sistema convida ou desencoraja o engajamento produtivo.
 
 ## Como a colaboração humano-IA aparece na pesquisa

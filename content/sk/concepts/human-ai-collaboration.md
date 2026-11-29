@@ -6,9 +6,9 @@ confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T03:05:00-05:00"
 translation_of: "concepts/human-ai-collaboration"
-source_updated: "2026-11-23T09:48:57-05:00"
+source_updated: "2026-11-24T13:05:00-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
@@ -65,6 +65,7 @@ Dôkazy tejto vedomostnej bázy ukazujú, že spolupráca človeka a AI je dvojs
 - **Závislosť je populačný proces, nielen individuálna voľba.** V agentovom modeli viditeľný sociálny dôkaz pre neoverené používanie zrútil overovanie z 0,29 na 0,002 a zdvihol nadmernú závislosť z 0,30 na 0,52, kým viditeľné rovesnícke overovanie obnovilo takmer úplné overovanie — zmeniť to, čo študenti vidia u iných, prekonáva znižovanie nákladov na kontrolu ([[ai-overreliance-complex-adaptive-system-2026|Biswas (2026)]]).
 
 - **Kategória spolutvorby je na celej mape najtenšia.** Spomedzi 99 záznamov o kreativite a generovaní poznatkov s LLM [[koirala-llm-creativity-knowledge-scoping-2026|Koirala a spol. (2026)]] priraďujú len **dva** spolupráci človeka a AI, čítané opisne; kategória nepreukazuje ani prevahu, ani škálovateľnosť. Jej obsahom sú iteratívne pracovné postupy, v ktorých ľudia a systémy generujú, vyberajú, overujú a revidujú, plus návrhy na vzájomne prepojených „AI vedcov“ pod ľudským dohľadom. Prehľad číta tieto návrhy ako odôvodnenie ďalšieho výskumu, nie ako preukázaný prínos, a kontrast so zvyškom mapy je poučný: dominujú vedecká kreativita a podpora výskumu (39), kreativita vo vzdelávaní (23) a pedagogické a technologické inovácie (23).
+
 To robí zo spolupráce človeka a AI *pedagogický* konštrukt rovnako ako technický: hodnotu partnerstva formuje to, ako učitelia interakciu navrhujú, ako ju študenti regulujú a ako systém pozýva alebo odrádza produktívnu angažovanosť.
 
 ## Ako sa spolupráca človeka a AI objavuje vo výskume

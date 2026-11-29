@@ -6,9 +6,9 @@ confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T03:05:00-05:00"
 translation_of: "concepts/human-ai-collaboration"
-source_updated: "2026-11-23T09:48:57-05:00"
+source_updated: "2026-11-24T13:05:00-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
@@ -65,6 +65,7 @@ Kunskapsbasens evidens visar att människa–AI-samarbete är ett tveeggat arran
 - **Förlitande är en populationsprocess, inte bara ett individuellt val.** I en agentbaserad modell kollapsade synligt socialt bevis för overifierad användning verifieringen från 0,29 till 0,002 och lyfte överberoendet från 0,30 till 0,52, medan synlig kamratverifiering återställde nästan fullständig verifiering — att ändra vad elever ser andra göra slår att sänka kontrollkostnaderna ([[ai-overreliance-complex-adaptive-system-2026|Biswas (2026)]]).
 
 - **Kategorin för samskapande är den tunnaste på hela kartan.** Bland 99 poster om LLM-kreativitet och kunskapsgenerering tilldelar [[koirala-llm-creativity-knowledge-scoping-2026|Koirala m.fl. (2026)]] bara **två** till människa–AI-samarbete, lästa deskriptivt; kategorin fastställer varken överlägsenhet eller skalbarhet. Innehållet är iterativa arbetsflöden där människor och system genererar, väljer, kontrollerar och reviderar, plus förslag på sammankopplade "AI-forskare" under mänsklig tillsyn. Översikten läser dessa förslag som skäl för vidare forskning snarare än som dokumenterad nytta, och kontrasten mot resten av kartan är lärorik: vetenskaplig kreativitet och forskningsstöd (39), kreativitet i utbildningen (23) samt pedagogisk och teknologisk innovation (23) dominerar.
+
 Detta gör människa–AI-samarbete till ett *pedagogiskt* konstrukt i lika hög grad som ett tekniskt: partnerskapets värde formas av hur lärare designar interaktionen, hur elever reglerar den och hur systemet bjuder in till eller motverkar produktivt engagemang.
 
 ## Hur människa–AI-samarbete framträder i forskningen

@@ -10,9 +10,9 @@ page_kind: [evaluation]
 confidence: high
 connected_faqs: [research-gaps-aied, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, research-methods-aied]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:55:00-05:00"
 translation_of: "concepts/limitations-in-aied-research"
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-11-24T10:25:00-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
@@ -72,6 +72,7 @@ A tudásbázis [[research-methods-aied|kutatásmódszertani]] oldala részletezi
 - **A háromfeltételes tervezés hiányzik.** Tizenkét áttekintett GenAI-tanulmány közül egyik sem mért segített teljesítményt egyszerre az azonnali és a késleltetett MI nélküli teszttel, ellenőrzött kizárással, tehát a segített nyereségek soha nem kapcsolódnak a megőrzéshez ([[wei-assisted-performance-unaided-retention-2026|Wei (2026)]]).
 
 - **A jelentési hiányosságok elég nagyok ahhoz, hogy számszerűsíthetők legyenek.** A képzési ágens-MI-ről szóló 170 tanulmány címének és absztraktjának kódolásakor [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman és mtsai. (2026)]] minden „nincs megadva” bejegyzést jelentési hiányosságnak tekint, nem bizonyított tervezési hiányosságnak: 60,0% nem nevez meg képzési szintet, 23,5% pedig területet sem. Az empirikus absztraktok közül 81,5% elhagyja a mintanagyságot, 71,8% pedig a hatásnagyságot. Csak 19 tanulmány (11,2%) használ kontrollcsoportot. A keresés egyetlen adatbázist (Scopus) használt, angol nyelvű publikációkat 2022 és 2026 között, és kizárta a másodlagos tanulmányokat a kettős számolás elkerülése érdekében.
+
 **A kivitelezhetőség egy eredményosztály, nem előszó.** Egy MI-szimulált beteges két kohorszos pilotja 72 meghívott diák közül 19-et (26%) toborzott, minden találkozót és felmérést végigvitt (100%), és egyetlen ülést sem zárt le technikai hiba — valós eredmények, de a kivitelezhetőségi és elfogadhatósági eredményeket az adatgyűjtés után határozták meg, és haladási kritériumokat nem regisztráltak előre ([[tischkau-ai-simulated-patient-formats-2026|Tischkau és mtsai. (2026)]]). A befejezési arány csak előre rögzített kritériumokhoz képest informatív; különben „működött” és „hasznos volt” ugyanaz a mondat.
 
 ## A sebesség problémája: az MI gyorsabban fejlődik, mint az eredmények

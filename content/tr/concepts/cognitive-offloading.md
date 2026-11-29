@@ -1,5 +1,5 @@
 ---
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T03:05:00-05:00"
 title: Bilişsel Yükü Dışarı Aktarma
 created: "2026-10-14T21:46:00-04:00"
 type: concept
@@ -12,7 +12,7 @@ connected_faqs: [top-10-findings-ai-education-instructors, does-ai-help-students
 confidence: high
 connected_resources: [pause-ai-use-self-examination, student-guide-to-ai]
 translation_of: concepts/cognitive-offloading
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -208,6 +208,7 @@ Profil düzeyindeki kanıt bu ayrımı keskinleştirir: 530 tıp lisans öğrenc
 **Yük dışarı aktarma maliyeti ortadan kaldırmaz, aktarır.** [[qu-llm-usage-critical-thinking-task-assessment-2026|Qu ve Chen (2026)]], bir LLM'nin üretken kullanımının algılanan görev maliyetini düşürmek yerine yükselttiğini (β = 0,561) buldu; çünkü istem yazma, kontrol etme ve çıktıyı uzlaştırma öğrencide kalır. Açıklayıcı kullanım maliyeti değiştirmedi ve daha yüksek eleştirel düşünmeyi öngördü; bu ilişkinin %56,74'ünü görev değeri taşıdı.
 
 - **Bağımlılık yalnızca bir sıklık sayımı değil, işlevsel bir ölçüt gerektirir.** [[huang-journalism-genai-dependency-grounded-theory-2026|Huang ve Ma'nın (2026)]] 20 gazetecilik öğrencisiyle yaptığı gömülü teori çalışması araçsal, bilişsel ve duyuşsal bağımlılığı ayırır ve bir boyutu ancak görev araç olmadan ilerleyemiyorsa — yani ikame edilebilirlik zayıflamışsa — bağımlılık sayar.
+
 [[hosseini-critical-ai-engagement-framework-2026|Hosseini ve ark. (2026)]] çabayı devretmek olan bilişsel yük dışarı aktarmayı, bir iddianın oluşturulmasını, yorumlanmasını veya gerekçelendirilmesini devretmek olan epistemik yük dışarı aktarmadan ayırır; onlara göre epistemik iş devredilebilse bile hesap verebilirlik devredilemez.
 
 Soruyu yanıtlanabilir tutan ayrım görev düzeyindedir ve [[le-cognitive-offloading-competence-assessment-2026|Le (2026)]] bunu, değerlendirme pratiğinin genellikle tek bir şeye indirgediği üç ayrı yargı olarak ortaya koyar: ürünün kabul edilip edilemeyeceği, görevin öğrenciye neyi alıştırma fırsatı verdiği ve öğrencinin yeterliği hakkında neyin çıkarılabileceği. Akıcı bir çıktı diğerlerinin hiçbirini çözmez. Makale katılımcı verisi olmayan kavramsal bir sentez olduğundan katkısı, herhangi bir dağılımın işe yaradığına dair kanıt değil, önerdiği karar desteğidir — aracın ne yaptığı ile öğrencinin ne yapması gerektiğini dağıtmanın bir yolu.

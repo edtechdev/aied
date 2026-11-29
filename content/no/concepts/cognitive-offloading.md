@@ -11,8 +11,8 @@ audience: [learners]
 confidence: high
 connected_resources: [pause-ai-use-self-examination, student-guide-to-ai]
 translation_of: concepts/cognitive-offloading
-source_updated: "2026-11-22T12:10:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
+updated: "2026-11-29T03:05:00-05:00"
 translation_note: "*Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare.*"
 contributors: [editor]
 ai_assist:
@@ -227,6 +227,7 @@ Evidens på profilnivå skjerper denne distinksjonen: blant 530 medisinstudenter
 **Avlasting flytter kostnaden i stedet for å fjerne den.** [[qu-llm-usage-critical-thinking-task-assessment-2026|Qu og Chen (2026)]] fant at generativ bruk av en LLM forutsa høyere opplevd oppgavekostnad (β = 0,561) snarere enn lavere, fordi prompting, kontroll og avstemming av output alle blir hos studenten. Forklarende bruk lot kostnaden være uendret og forutsa høyere kritisk tenkning, med oppgaveverdi som bar 56,74 % av den sammenhengen.
 
 - **Avhengighet trenger et operasjonelt kriterium, ikke bare en frekvenstelling.** [[huang-journalism-genai-dependency-grounded-theory-2026|Huang og Ma (2026)]] grounded theory om 20 journalistikkstudenter skiller instrumentell, kognitiv og affektiv avhengighet og regner en dimensjon som avhengighet bare når oppgaven ikke kan gjennomføres uten verktøyet — svekket substituerbarhet.
+
 [[hosseini-critical-ai-engagement-framework-2026|Hosseini et al. (2026)]] skiller kognitiv avlasting, å delegere innsats, fra epistemisk avlasting, å delegere formingen, tolkningen eller begrunnelsen av en påstand; i deres fremstilling kan ansvarlighet ikke delegeres selv når det epistemiske arbeidet kan.
 
 Distinksjonen som holder spørsmålet besvarbart, er på oppgavenivå, og [[le-cognitive-offloading-competence-assessment-2026|Le (2026)]] legger den fram som tre separate vurderinger som vurderingspraksis har en tendens til å kollapse: om produktet kan godtas, hva oppgaven ga studenten anledning til å øve på, og hva som kan sluttes om studentens kompetanse. Et flytende output avgjør ingen av de andre. Fordi artikkelen er en konseptuell syntese uten deltakerdata, er bidraget beslutningsstøtten den foreslår — en måte å fordele hva verktøyet gjør og hva studenten må gjøre — snarere enn bevis for at noen fordeling virker.

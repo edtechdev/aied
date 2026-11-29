@@ -6,9 +6,9 @@ confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T03:05:00-05:00"
 translation_of: "concepts/human-ai-collaboration"
-source_updated: "2026-11-23T09:48:57-05:00"
+source_updated: "2026-11-24T13:05:00-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -65,6 +65,7 @@ Het bewijs in de kennisbank laat zien dat mens–AI-samenwerking een tweesnijden
 - **Afhankelijkheid is een populatieproces, niet alleen een individuele keuze.** In een agentgebaseerd model liet zichtbaar sociaal bewijs voor ongeverifieerd gebruik verificatie instorten van 0,29 naar 0,002 en steeg overmatige afhankelijkheid van 0,30 naar 0,52, terwijl zichtbare verificatie door leeftijdsgenoten bijna volledige verificatie herstelde — veranderen wat lerenden anderen zien doen verslaat het verlagen van de controlekosten ([[ai-overreliance-complex-adaptive-system-2026|Biswas (2026)]]).
 
 - **De categorie co-creatie is de dunste in de hele kaart.** Van de 99 records over creativiteit en kennisgeneratie met LLM's kennen [[koirala-llm-creativity-knowledge-scoping-2026|Koirala et al. (2026)]] er slechts **twee** toe aan mens–AI-samenwerking, beschrijvend gelezen; de categorie stelt noch superioriteit noch schaalbaarheid vast. De inhoud bestaat uit iteratieve werkstromen waarin mensen en systemen genereren, selecteren, controleren en herzien, plus voorstellen voor onderling verbonden "AI-wetenschappers" onder menselijk toezicht. De review leest die voorstellen als grond voor verder onderzoek in plaats van als vastgesteld voordeel, en het contrast met de rest van de kaart is leerzaam: wetenschappelijke creativiteit en onderzoekondersteuning (39), creativiteit in het onderwijs (23) en pedagogische en technologische innovatie (23) domineren.
+
 Dit maakt mens–AI-samenwerking net zozeer een *pedagogisch* construct als een technisch: de waarde van het partnerschap wordt bepaald door hoe docenten de interactie ontwerpen, hoe lerenden die reguleren en hoe het systeem productieve betrokkenheid uitnodigt of ontmoedigt.
 
 ## Hoe mens–AI-samenwerking in het onderzoek verschijnt

@@ -1,7 +1,7 @@
 ---
 title: Descarregamento cognitivo
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T03:05:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -12,7 +12,7 @@ connected_faqs: [top-10-findings-ai-education-instructors, does-ai-help-students
 confidence: high
 connected_resources: [pause-ai-use-self-examination, student-guide-to-ai]
 translation_of: concepts/cognitive-offloading
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -227,6 +227,7 @@ Evidências no nível do perfil aprofundam essa distinção: entre 530 graduando
 **O descarregamento transfere o custo em vez de o remover.** [[qu-llm-usage-critical-thinking-task-assessment-2026|Qu e Chen (2026)]] verificaram que o uso generativo de um LLM previa maior custo percebido da tarefa (β = 0,561) e não menor, porque o prompting, a verificação e a reconciliação dos resultados permanecem com o estudante. O uso explicativo deixou o custo inalterado e previu maior pensamento crítico, com o valor da tarefa a suportar 56,74% dessa associação.
 
 - **A dependência precisa de um critério operacional, não apenas de uma contagem de frequência.** A teoria fundamentada de [[huang-journalism-genai-dependency-grounded-theory-2026|Huang e Ma (2026)]] sobre 20 estudantes de jornalismo separa dependência instrumental, cognitiva e afetiva e só conta uma dimensão como dependência quando a tarefa não pode avançar sem a ferramenta — substituibilidade diminuída.
+
 [[hosseini-critical-ai-engagement-framework-2026|Hosseini et al. (2026)]] separam o descarregamento cognitivo, delegar esforço, do descarregamento epistémico, delegar a formação, interpretação ou justificação de uma afirmação; na sua leitura, a responsabilização não pode ser delegada mesmo quando o trabalho epistémico pode.
 
 A distinção que mantém a pergunta respondível é ao nível da tarefa, e [[le-cognitive-offloading-competence-assessment-2026|Le (2026)]] apresenta-a como três juízos separados que a prática de avaliação tende a colapsar: se o produto pode ser aceite, o que a tarefa deu ao estudante oportunidade de praticar e o que se pode inferir sobre a competência do estudante. Um resultado fluente não decide nenhum dos outros. Como o artigo é uma síntese concetual sem dados de participantes, o seu contributo é o auxílio à decisão que propõe — uma forma de alocar o que a ferramenta faz e o que o estudante tem de fazer — e não a prova de que qualquer alocação funcione.

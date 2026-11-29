@@ -1,7 +1,7 @@
 ---
 title: "AIEd Araştırmalarındaki Sınırlılıklar"
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T02:55:00-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [learning-theories]
@@ -14,7 +14,7 @@ connected_podcasts: [clapping-for-the-car]
 connected_videos: [reality-of-ai-in-ed-research]
 methods: [ai-ed-evaluation, benchmark, research-methods-aied]
 translation_of: concepts/limitations-in-aied-research
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-11-24T10:25:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -76,6 +76,7 @@ Bilgi tabanının [[research-methods-aied|araştırma yöntemleri]] sayfası her
 - **Üç koşul tasarımı eksik.** Gözden geçirilen on iki GenAI çalışmasının hiçbiri, desteklenmiş performansı, doğrulanmış dışlama ile yapılan hem hemen hem de geciktirilmiş YZ’suz bir testle birlikte ölçmedi; dolayısıyla desteklenmiş kazanımlar asla akılda tutma ile bağdaştırılmaz ([[wei-assisted-performance-unaided-retention-2026|Wei (2026)]]).
 
 - **Raporlama boşlukları nicelleştirilebilecek kadar büyük.** Eğitimde ajan YZ üzerine 170 makalenin başlık ve özetlerini kodlarken [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman ve ark. (2026)]], her "belirtilmemiş" ifadesini kanıtlanmış bir tasarım boşluğu değil, bir raporlama boşluğu olarak ele alıyor: %60,0'ı hiçbir eğitim düzeyi, %23,5'i hiçbir alan belirtmiyor. Ampirik özetlerin %81,5'i örneklem büyüklüğünü, %71,8'i etki büyüklüğünü atlıyor. Yalnızca 19 makale (%11,2) karşılaştırma grubu kullanıyor. Arama tek bir veritabanı (Scopus) ve 2022–2026 arası İngilizce yayınlarla yapıldı; çift sayımı önlemek için ikincil çalışmalar dışlandı.
+
 **Fizibilite bir sonuç sınıfıdır, önsöz değil.** YZ ile simüle edilmiş bir hastanın iki kohortlu pilotu, davet edilen 72 öğrenciden 19’unu (%26) dahil etmiş, her karşılaşmayı ve anketi tamamlamış (%100) ve hiçbir oturumu teknik arızada bitirmemiştir — gerçek sonuçlar; ancak fizibilite ve kabul edilebilirlik sonuçları toplandıktan sonra tanımlandığından ve ilerleme ölçütleri önceden belirlenmediğinden ([[tischkau-ai-simulated-patient-formats-2026|Tischkau vd. (2026)]]). Bir tamamlama oranı yalnızca önceden sabitlenmiş ölçütlere karşı bilgilendiricidir; aksi hâlde “çalışmıştır” ile “işe yaramıştır” aynı cümledir.
 
 ## Hız sorunu: YZ, bulgulardan daha hızlı evrimleşir

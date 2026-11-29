@@ -11,8 +11,8 @@ audience: [learners]
 confidence: high
 connected_resources: [pause-ai-use-self-examination, student-guide-to-ai]
 translation_of: concepts/cognitive-offloading
-source_updated: "2026-11-22T12:10:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
+updated: "2026-11-29T03:05:00-05:00"
 translation_note: "*Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*"
 contributors: [editor]
 ai_assist:
@@ -226,6 +226,7 @@ Bằng chứng ở cấp hồ sơ làm sắc nét phân biệt đó: trong 530 s
 **Giảm tải chuyển chi phí chứ không loại bỏ nó.** [[qu-llm-usage-critical-thinking-task-assessment-2026|Qu và Chen (2026)]] phát hiện rằng việc dùng LLM theo hướng sinh tạo dự báo chi phí cảm nhận của nhiệm vụ cao hơn (β = 0,561) chứ không thấp hơn, bởi vì việc đặt prompt, kiểm tra và dung hòa đầu ra đều vẫn nằm ở sinh viên. Việc dùng để giải thích không làm thay đổi chi phí và dự báo tư duy phản biện cao hơn, với giá trị nhiệm vụ gánh 56,74% mối liên hệ đó.
 
 - **Phụ thuộc cần một tiêu chí vận hành, không chỉ là đếm tần suất.** Lý thuyết nền tảng của [[huang-journalism-genai-dependency-grounded-theory-2026|Huang và Ma (2026)]] về 20 sinh viên báo chí phân tách sự phụ thuộc công cụ, nhận thức và cảm xúc, và chỉ coi một chiều kích là phụ thuộc khi nhiệm vụ không thể tiến hành nếu thiếu công cụ — tức khả năng thay thế bị suy giảm.
+
 [[hosseini-critical-ai-engagement-framework-2026|Hosseini và cộng sự (2026)]] phân biệt giảm tải nhận thức, tức ủy thác nỗ lực, với giảm tải nhận thức luận, tức ủy thác việc hình thành, diễn giải hoặc biện minh cho một luận điểm; theo họ, trách nhiệm giải trình không thể ủy thác kể cả khi công việc nhận thức luận có thể.
 
 Sự phân biệt giữ cho câu hỏi còn có thể trả lời nằm ở cấp nhiệm vụ, và [[le-cognitive-offloading-competence-assessment-2026|Le (2026)]] trình bày nó như ba phán đoán riêng biệt mà thực tiễn đánh giá thường gộp làm một: sản phẩm có thể được chấp nhận hay không, nhiệm vụ đã cho người học cơ hội luyện tập điều gì, và có thể suy ra gì về năng lực của người học. Một đầu ra trôi chảy không giải quyết được bất kỳ điều nào trong hai điều còn lại. Vì bài báo là một tổng hợp khái niệm không có dữ liệu người tham gia, đóng góp của nó là công cụ hỗ trợ quyết định mà nó đề xuất — một cách phân bổ việc gì công cụ làm và việc gì người học phải làm — chứ không phải bằng chứng rằng bất kỳ phân bổ nào cũng hiệu quả.

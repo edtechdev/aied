@@ -1,14 +1,14 @@
 ---
 title: Ushirikiano wa Binadamu–AI
 created: "2026-10-13T06:05:00-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T03:05:00-05:00"
 type: concept
 confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
 translation_of: concepts/human-ai-collaboration
-source_updated: "2026-11-23T09:48:57-05:00"
+source_updated: "2026-11-24T13:05:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -68,6 +68,7 @@ Ushahidi wa hifadhi hii ya maarifa unaonyesha kuwa ushirikiano wa binadamu–AI 
 - **Utegemezi ni mchakato wa idadi ya watu, si chaguo la mtu binafsi tu.** Katika mfano unaotegemea mawakala, ushahidi wa kijamii unaoonekana kwa matumizi yasiyothibitishwa ulipunguza uthibitishaji kutoka 0.29 hadi 0.002 na uliinua kutegemea kupita kiasi kutoka 0.30 hadi 0.52, wakati uthibitishaji wa marika unaoonekana ulirudisha karibu uthibitishaji kamili — kubadilisha wanafunzi wanaoona wengine wanafanya kunashinda kupunguza gharama za ukaguzi ([[ai-overreliance-complex-adaptive-system-2026|Biswas (2026)]]).
 
 - **Kundi la uumbaji-shirikishi ndilo jembamba zaidi kwenye ramani yote.** Miongoni mwa rekodi 99 za ubunifu na uundaji wa maarifa kwa LLM, [[koirala-llm-creativity-knowledge-scoping-2026|Koirala na wenzake (2026)]] wanatenga **mbili** tu kwa ushirikiano wa binadamu–AI, zikisomwa kwa maelezo; kundi hilo haliweki ubora wala uwezo wa kupanuka. Yaliyomo ni mitiririko ya kazi ya kurudia ambapo watu na mifumo huzalisha, huchagua, hukagua na kurekebisha, pamoja na mapendekezo ya "wanasayansi wa AI" waliounganishwa chini ya usimamizi wa binadamu. Mapitio yanasoma mapendekezo hayo kama sababu ya utafiti zaidi badala ya faida iliyothibitishwa, na tofauti na sehemu nyingine ya ramani ni ya kufundisha: ubunifu wa kisayansi na msaada wa utafiti (39), ubunifu katika elimu (23) na uvumbuzi wa kifundisho na kiteknolojia (23) vinatawala.
+
 Hii inafanya ushirikiano wa binadamu–AI kuwa dhana ya mbinu za kufundisha kiasi kama ni ya kiufundi: thamani ya ushirikiano inaundwa na jinsi walimu wanavyobuni mwingiliano, jinsi wanafunzi wanavyoudhibiti, na jinsi mfumo unavyoalika au kuvunja ushirikiano wa zao.
 
 ## Jinsi ushirikiano wa binadamu–AI unavyoonekana katika utafiti

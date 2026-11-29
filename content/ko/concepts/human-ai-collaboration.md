@@ -1,14 +1,14 @@
 ---
 title: 인간-AI 협업
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T03:05:00-05:00"
 type: concept
 confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
 translation_of: concepts/human-ai-collaboration
-source_updated: "2026-11-23T09:48:57-05:00"
+source_updated: "2026-11-24T13:05:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -66,6 +66,7 @@ connected_articles: [ai-emotional-alerts-teachers-mathematics-classroom-2026, ai
 - **의존은 개인의 선택만이 아니라 집단의 과정입니다.** 에이전트 기반 모델에서, 검증되지 않은 사용에 대한 가시적 사회적 증거는 검증을 0.29에서 0.002로 붕괴시키고 과잉 의존을 0.30에서 0.52로 끌어올린 반면, 가시적 동료 검증은 거의 완전한 검증을 회복시켰습니다 — 학습자들이 타인이 하는 것을 보게 바꾸는 것이 점검 비용을 낮추는 것보다 낫습니다([[ai-overreliance-complex-adaptive-system-2026|Biswas (2026)]]).
 
 - **공동 창작 범주는 지도 전체에서 가장 얇습니다.** LLM 창의성 및 지식 생성에 관한 99개 기록 가운데 [[koirala-llm-creativity-knowledge-scoping-2026|Koirala 등(2026)]]이 인간-AI 협업에 배정한 것은 **두 개**뿐이며, 서술적으로 읽힙니다. 이 범주는 우월성도 확장성도 입증하지 않습니다. 그 내용은 사람과 시스템이 생성하고 선택하고 확인하고 수정하는 반복적 워크플로와, 인간의 감독 아래 상호 연결된 "AI 과학자" 제안입니다. 리뷰는 이 제안들을 확립된 이익이 아니라 추가 연구의 근거로 읽으며, 지도의 나머지 부분과의 대비는 시사하는 바가 큽니다. 과학적 창의성과 연구 지원(39), 교육에서의 창의성(23), 교육학적·기술적 혁신(23)이 우세합니다.
+
 이것은 인간-AI 협업을 기술적 구성물만큼이나 *교육학적* 구성물로 만듭니다: 그 파트너십의 가치는 교사가 상호작용을 어떻게 설계하는지, 학습자가 그것을 어떻게 조절하는지, 그리고 시스템이 생산적인 참여를 어떻게 초대하거나 억제하는지에 의해 형성됩니다.
 
 ## 인간-AI 협업이 연구에서 어떻게 나타나는가

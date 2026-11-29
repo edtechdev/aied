@@ -1,7 +1,7 @@
 ---
 title: Grenzen der AIED-Forschung
 created: "2026-08-15T09:18:04-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:55:00-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [learning-theories]
@@ -12,7 +12,7 @@ confidence: high
 connected_faqs: [research-gaps-aied, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, research-methods-aied]
 translation_of: concepts/limitations-in-aied-research
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-11-24T10:25:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -79,6 +79,7 @@ Die Literatur zu den [[research-methods-aied|Forschungsmethoden]] beschreibt det
 - **Das Drei-Bedingungen-Design fehlt.** In den zwölf betrachteten GenAI-Studien wurde in keiner die Leistung mit Unterstützung zusammen mit sowohl einem unmittelbaren als auch einem verzögerten Test ohne KI bei verifiziertem Ausschluss gemessen, sodass die Zuwächse mit Unterstützung nie mit der Behaltensleistung verknüpft werden ([[wei-assisted-performance-unaided-retention-2026|Wei (2026)]]).
 
 - **Berichtslücken sind groß genug, um sie zu quantifizieren.** Bei der Kodierung von Titeln und Abstracts von 170 Arbeiten zu agentischer KI in der Bildung behandelt [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al. (2026)]] jedes „nicht angegeben“ als Berichtslücke, nicht als belegte Designlücke: 60,0 % nennen keine Bildungsebene und 23,5 % keine Domäne. Unter den empirischen Abstracts fehlt bei 81,5 % die Stichprobengröße und bei 71,8 % die Effektstärke. Nur 19 Arbeiten (11,2 %) verwenden eine Vergleichsgruppe. Die Suche nutzte eine Datenbank (Scopus), englischsprachige Publikationen von 2022 bis 2026 und schloss Sekundärstudien aus, um Doppelzählungen zu vermeiden.
+
 **Machbarkeit ist eine Ergebnisklasse, kein Vorwort.** Eine Pilotstudie mit zwei Kohorten zu einem KI-simulierten Patienten rekrutierte 19 von 72 eingeladenen Studierenden (26%), schloss jede Begegnung und jede Befragung vollständig ab (100%) und beendete keine Sitzung aufgrund eines technischen Fehlers — reale Ergebnisse, doch die Endpunkte zu Machbarkeit und Akzeptanz wurden erst nach der Datenerhebung definiert, und es waren keine Progressionskriterien vorab festgelegt ([[tischkau-ai-simulated-patient-formats-2026|Tischkau et al. (2026)]]). Eine Abschlussquote ist nur im Abgleich mit vorab fixierten Kriterien aussagekräftig; andernfalls sind „es lief“ und „es funktionierte“ derselbe Satz.
 
 ## Das Geschwindigkeitsproblem: KI entwickelt sich schneller als Befunde

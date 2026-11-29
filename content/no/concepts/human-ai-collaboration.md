@@ -6,9 +6,9 @@ confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T03:05:00-05:00"
 translation_of: "concepts/human-ai-collaboration"
-source_updated: "2026-11-23T09:48:57-05:00"
+source_updated: "2026-11-24T13:05:00-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
 ai_assist:
@@ -67,6 +67,7 @@ Kunnskapsbasens evidens viser at menneske-AI-samarbeid er en tveegget ordning hv
 - **Avhengighet er en populasjonsprosess, ikke bare et individuelt valg.** I en agentbasert modell kollapset synlig sosialt bevis for uverifisert bruk verifiseringen fra 0.29 til 0.002 og løftet overavhengigheten fra 0.30 til 0.52, mens synlig verifisering blant jevnaldrende gjenopprettet nesten fullstendig verifisering — å endre hva elevene ser at andre gjør, slår det å senke kostnaden ved å sjekke ([[ai-overreliance-complex-adaptive-system-2026|Biswas (2026)]]).
 
 - **Kategorien for samskaping er den tynneste på hele kartet.** Blant 99 poster om LLM-kreativitet og kunnskapsgenerering tildeler [[koirala-llm-creativity-knowledge-scoping-2026|Koirala et al. (2026)]] bare **to** til menneske-AI-samarbeid, lest deskriptivt; kategorien etablerer verken overlegenhet eller skalerbarhet. Innholdet er iterative arbeidsflyter der mennesker og systemer genererer, velger, sjekker og reviderer, i tillegg til forslag om sammenkoblede «AI-forskere» under menneskelig tilsyn. Oversikten leser disse forslagene som begrunnelse for videre forskning snarere enn som dokumentert nytte, og kontrasten til resten av kartet er lærerik: vitenskapelig kreativitet og forskningsstøtte (39), kreativitet i utdanningen (23) og pedagogisk og teknologisk innovasjon (23) dominerer.
+
 Dette gjør menneske-AI-samarbeid til en *pedagogisk* konstruksjon like mye som en teknisk: verdien av partnerskapet formes av hvordan lærere designer interaksjonen, hvordan elevene regulerer den, og hvordan systemet inviterer til eller motvirker produktivt engasjement.
 
 ## Hvordan menneske-AI-samarbeid fremstår i forskningen

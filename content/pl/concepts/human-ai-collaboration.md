@@ -6,9 +6,9 @@ confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T03:05:00-05:00"
 translation_of: "concepts/human-ai-collaboration"
-source_updated: "2026-11-23T09:48:57-05:00"
+source_updated: "2026-11-24T13:05:00-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -64,6 +64,7 @@ Dowody z bazy wiedzy pokazują, że współpraca człowiek–SI jest układem ob
 - **Poleganie jest procesem populacyjnym, a nie tylko indywidualnym wyborem.** W modelu opartym na agentach widoczny dowód społeczny dla niezweryfikowanego użycia załamał weryfikację z 0.29 do 0.002 i podniósł nadmierne poleganie z 0.30 do 0.52, podczas gdy widoczna weryfikacja rówieśnicza przywróciła niemal pełną weryfikację — zmiana tego, co uczący się widzą u innych, bije obniżanie kosztu sprawdzania ([[ai-overreliance-complex-adaptive-system-2026|Biswas (2026)]]).
 
 - **Kategoria współtworzenia jest najcieńsza na całej mapie.** Spośród 99 rekordów dotyczących kreatywności i generowania wiedzy z LLM [[koirala-llm-creativity-knowledge-scoping-2026|Koirala i wsp. (2026)]] przypisują zaledwie **dwa** do współpracy człowiek–SI, czytane opisowo; kategoria nie ustala ani wyższości, ani skalowalności. Jej treścią są iteracyjne przepływy pracy, w których ludzie i systemy generują, wybierają, sprawdzają i poprawiają, a także propozycje wzajemnie połączonych „naukowców SI” pod nadzorem człowieka. Przegląd czyta te propozycje jako uzasadnienie dalszych badań, a nie jako ustaloną korzyść, a kontrast z resztą mapy jest pouczający: dominują kreatywność naukowa i wsparcie badań (39), kreatywność w edukacji (23) oraz innowacja pedagogiczna i technologiczna (23).
+
 To czyni współpracę człowiek–SI konstruktem *pedagogicznym* w nie mniejszym stopniu niż technicznym: wartość partnerstwa kształtuje to, jak nauczyciele projektują interakcję, jak uczący się ją regulują i jak system zaprasza lub zniechęca do produktywnego zaangażowania.
 
 ## Jak współpraca człowiek–SI przejawia się w badaniach

@@ -1,7 +1,7 @@
 ---
 title: 认知外包
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T03:05:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -12,7 +12,7 @@ connected_faqs: [top-10-findings-ai-education-instructors, does-ai-help-students
 confidence: high
 connected_resources: [pause-ai-use-self-examination, student-guide-to-ai]
 translation_of: concepts/cognitive-offloading
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -230,6 +230,7 @@ connected_podcasts: [cognitive-offloading-and-surrender]
 **外包转移了成本，而不是消除了成本。** [[qu-llm-usage-critical-thinking-task-assessment-2026|Qu and Chen（2026）]]发现，对 LLM 的生成式使用预测的是更高的感知任务成本（β = 0.561），而非更低，因为提示、核查与输出整合都仍然留在学生身上。解释性使用没有改变成本，并预测了更高的批判性思维，其中任务价值承载了这一关联的 56.74%。
 
 - **依赖需要一个可操作的判据，而不只是频次统计。** [[huang-journalism-genai-dependency-grounded-theory-2026|Huang 与 Ma（2026）]]对 20 名新闻专业学生的扎根理论研究，区分了工具性、认知性与情感性依赖，并且只有当任务离开该工具便无法推进——即替代性受损——时才把某一维度计为依赖。
+
 [[hosseini-critical-ai-engagement-framework-2026|Hosseini 等（2026）]]把委派努力的认知外包，与委派主张之形成、解释或辩护的认知论外包区分开来；在他们看来，即便认知工作可以委派，问责也不能委派。
 
 使这个问题保持可回答的区分是任务层面的，[[le-cognitive-offloading-competence-assessment-2026|Le（2026）]]把它展开为评价实践常常合并的三项独立判断：产出是否可以接受、任务给了学习者练习什么的机会、以及可以对学习者的能力推断什么。一个流畅的产出并不能了结其余任何一项。由于该文是没有参与者数据的概念性综合，它的贡献在于所提出的决策辅助——一种在工具所做与学习者必做之间分配的方法——而不是任何分配确实有效的证据。

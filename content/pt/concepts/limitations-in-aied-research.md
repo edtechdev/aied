@@ -1,7 +1,7 @@
 ---
 title: Limitações na Pesquisa em AIEd
 created: "2026-08-15T09:18:04-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:55:00-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [learning-theories]
@@ -12,7 +12,7 @@ confidence: high
 connected_faqs: [research-gaps-aied, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, research-methods-aied]
 translation_of: concepts/limitations-in-aied-research
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-11-24T10:25:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -75,6 +75,7 @@ A página de [[research-methods-aied|métodos de pesquisa]] da base de conhecime
 - **O desenho de três condições está ausente.** Entre doze estudos de GenAI revisados, nenhum mediu o desempenho assistido junto com um teste imediato e um teste tardio sem IA com exclusão verificada, de modo que os ganhos assistidos nunca são vinculados à retenção ([[wei-assisted-performance-unaided-retention-2026|Wei (2026)]]).
 
 - **As lacunas de reporte são grandes o bastante para serem quantificadas.** Ao codificar títulos e resumos de 170 artigos sobre IA agêntica na educação, [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al. (2026)]] tratam cada "não especificado" como lacuna de reporte, não como lacuna de design comprovada: 60,0% não nomeiam nível educacional e 23,5% não nomeiam domínio. Entre os resumos empíricos, 81,5% omitem o tamanho da amostra e 71,8% omitem o tamanho do efeito. Apenas 19 artigos (11,2%) usam grupo de comparação. A busca usou uma única base (Scopus), publicações em inglês de 2022 a 2026, e excluiu estudos secundários para evitar dupla contagem.
+
 **Viabilidade é uma classe de resultado, não um prefácio.** Um piloto de duas coortes de um paciente simulado por IA recrutou 19 de 72 estudantes convidados (26%), completou todos os encontros e questionários (100%) e não encerrou nenhuma sessão por falha técnica — resultados reais, mas os resultados de viabilidade e aceitabilidade foram definidos após a coleta e nenhum critério de progressão foi pré-especificado ([[tischkau-ai-simulated-patient-formats-2026|Tischkau et al. (2026)]]). Uma taxa de conclusão só é informativa contra critérios fixados de antemão; caso contrário, "rodou" e "funcionou" são a mesma frase.
 
 ## O problema da velocidade: a IA evolui mais rápido do que os achados

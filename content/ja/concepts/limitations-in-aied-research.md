@@ -1,7 +1,7 @@
 ---
 title: "AIEd研究の限界"
 created: "2026-10-10T22:38:07-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:55:00-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [learning-theories]
@@ -11,7 +11,7 @@ page_kind: [evaluation]
 confidence: high
 connected_faqs: [research-gaps-aied, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, research-methods-aied]
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-11-24T10:25:00-05:00"
 translation_of: concepts/limitations-in-aied-research
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
@@ -75,6 +75,7 @@ connected_podcasts: [clapping-for-the-car]
 - **三条件デザインが欠けている。** レビューされた12件のGenAI研究のうち、支援ありのパフォーマンスと、AI不使用が検証された即時テストおよび遅延テストの両方を併せて測定したものは一つもなく、そのため支援による向上が保持に結び付けられることはない([[wei-assisted-performance-unaided-retention-2026|Wei (2026)]])。
 
 - **報告の欠落は定量化できるほど大きい。** 教育におけるエージェント型AIに関する170本の論文のタイトルと抄録をコーディングすると、[[raman-agentic-ai-design-logic-evidence-theory-2026|Raman ら（2026年）]]は「明記なし」をすべて報告の欠落として扱い、実証された設計の欠落とはみなしません。60.0% が教育段階を明記せず、23.5% が領域を明記していません。実証的な抄録のうち、81.5% が標本サイズを、71.8% が効果量を省略しています。比較群を用いたのは 19本（11.2%）のみです。検索は単一のデータベース（Scopus）と2022年から2026年までの英語文献を用い、二重計上を避けるため二次研究を除外しました。
+
 **実行可能性は前置きではなく、成果の一種である。** AI模擬患者を用いた2コホートのパイロット研究は、招待した学生72名中19名(26%)を募集し、すべての面談と調査を完了し(100%)、技術的障害によって終了したセッションは一つもなかった——これは実際の結果ではあるが、実行可能性と受容性のアウトカムはデータ収集後に定義されたものであり、進行基準は事前規定されていなかった([[tischkau-ai-simulated-patient-formats-2026|Tischkau et al. (2026)]])。完了率は、あらかじめ固定された基準に照らしてはじめて情報価値を持つ。そうでなければ、「実施できた」と「うまく機能した」は同じ文になってしまう。
 
 ## 速度の問題。AIは知見より速く進化する

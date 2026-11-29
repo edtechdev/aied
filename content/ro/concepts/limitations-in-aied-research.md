@@ -10,9 +10,9 @@ page_kind: [evaluation]
 confidence: high
 connected_faqs: [research-gaps-aied, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, research-methods-aied]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:55:00-05:00"
 translation_of: "concepts/limitations-in-aied-research"
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-11-24T10:25:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -71,6 +71,7 @@ Pagina de [[research-methods-aied|metode de cercetare]] a bazei de cunoștințe 
 - **Lipseste designul cu trei condiții.** Din cele douăsprezece studii GenAI recenzate, niciunul nu a măsurat performanța asistată alături atât de un test imediat fără IA, cât și de unul amânat, cu excludere verificată, astfel încât câștigurile asistate nu sunt niciodată legate de retenție ([[wei-assisted-performance-unaided-retention-2026|Wei (2026)]]).
 
 - **Lacunele de raportare sunt suficient de mari pentru a fi cuantificate.** Codând titluri și rezumate a 170 de lucrări despre IA agentică în educație, [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al. (2026)]] tratează fiecare „nespecificat” ca o lacună de raportare, nu ca o lacună de design dovedită: 60,0% nu numesc niciun nivel educațional, iar 23,5% nu numesc niciun domeniu. Între rezumatele empirice, 81,5% omit dimensiunea eșantionului și 71,8% omit mărimea efectului. Doar 19 lucrări (11,2%) folosesc un grup de comparație. Căutarea a folosit o singură bază de date (Scopus), publicații în limba engleză din 2022 până în 2026, și a exclus studiile secundare pentru a evita dubla numărare.
+
 **Fezabilitatea este o clasă de rezultate, nu un prefață.** Un pilot pe două cohorte cu un pacient simulat de IA a recrutat 19 din cei 72 de studenți invitați (26%), a finalizat fiecare întâlnire și chestionar (100%) și nu a încheiat nicio sesiune pe o defecțiune tehnică — rezultate reale, dar criteriile de fezabilitate și acceptabilitate au fost definite după colectare și niciun criteriu de progresie nu a fost specificat înainte ([[tischkau-ai-simulated-patient-formats-2026|Tischkau et al., 2026]]). O rată de finalizare este informativă doar față de criterii fixate în prealabil; altfel „a funcționat” și „a mers” sunt aceeași propoziție.
 
 ## Problema vitezei: IA evoluează mai repede decât constatările

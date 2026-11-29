@@ -1,7 +1,7 @@
 ---
 title: "মানব-এআই সহযোগিতা"
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-11-25T15:07:12-05:00"
+updated: "2026-11-29T03:05:00-05:00"
 type: concept
 confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]

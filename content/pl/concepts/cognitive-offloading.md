@@ -11,8 +11,8 @@ audience: [learners]
 confidence: high
 connected_resources: [pause-ai-use-self-examination, student-guide-to-ai]
 translation_of: concepts/cognitive-offloading
-source_updated: "2026-11-22T12:10:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
+updated: "2026-11-29T03:05:00-05:00"
 translation_note: "*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*"
 contributors: [editor]
 ai_assist:
@@ -224,6 +224,7 @@ Dowody na poziomie profilu zaostrzają to rozróżnienie: wśród 530 studentów
 **Odciążanie przenosi koszt, zamiast go usuwać.** [[qu-llm-usage-critical-thinking-task-assessment-2026|Qu i Chen (2026)]] stwierdzili, że generatywne użycie LLM przewidywało wyższy postrzegany koszt zadania (β = 0,561), a nie niższy, ponieważ formułowanie promptów, sprawdzanie i uzgadnianie wyników pozostają po stronie studenta. Użycie objaśniające nie zmieniło kosztu i przewidywało wyższe krytyczne myślenie, przy czym wartość zadania niosła 56,74% tego związku.
 
 - **Zależność wymaga kryterium operacyjnego, a nie tylko liczenia częstotliwości.** Teoria ugruntowana [[huang-journalism-genai-dependency-grounded-theory-2026|Huang i Ma (2026)]] oparta na 20 studentach dziennikarstwa rozdziela zależność instrumentalną, poznawczą i afektywną i uznaje wymiar za zależność tylko wtedy, gdy zadanie nie może się odbyć bez narzędzia — osłabiona zastępowalność.
+
 [[hosseini-critical-ai-engagement-framework-2026|Hosseini i wsp. (2026)]] oddzielają odciążanie poznawcze, czyli delegowanie wysiłku, od odciążania epistemicznego, czyli delegowania tworzenia, interpretacji lub uzasadnienia twierdzenia; w ich ujęciu odpowiedzialności nie można delegować, nawet gdy pracę epistemiczną można.
 
 Rozróżnieniem, które utrzymuje pytanie w stanie odpowiadalnym, jest poziom zadania, a [[le-cognitive-offloading-competence-assessment-2026|Le (2026)]] przedstawia je jako trzy odrębne osądy, które praktyka oceniania zwykle zapada w jeden: czy produkt można przyjąć, co zadanie dało studentowi szansę przećwiczyć i co można wywnioskować o kompetencji studenta. Płynny wynik nie rozstrzyga żadnego z pozostałych. Ponieważ artykuł jest syntezą koncepcyjną bez danych uczestników, jego wkładem jest proponowana pomoc decyzyjna — sposób rozdzielenia tego, co robi narzędzie, i tego, co musi zrobić student — a nie dowód, że jakikolwiek podział działa.

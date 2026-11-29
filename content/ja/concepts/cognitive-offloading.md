@@ -1,7 +1,7 @@
 ---
 title: 認知的オフローディング
 created: "2026-10-10T22:09:40-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T03:05:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -12,7 +12,7 @@ connected_faqs: [top-10-findings-ai-education-instructors, does-ai-help-students
 confidence: high
 connected_resources: [pause-ai-use-self-examination, student-guide-to-ai]
 translation_of: concepts/cognitive-offloading
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -235,6 +235,7 @@ connected_podcasts: [cognitive-offloading-and-surrender]
 **オフローディングはコストを除去するのではなく移転させる。** [[qu-llm-usage-critical-thinking-task-assessment-2026|Qu and Chen (2026)]]は、LLMの生成的な利用が、知覚された課題コストの低下ではなく上昇（β = 0.561）を予測したことを見出しました。プロンプティング、確認、出力の突き合わせがすべて学生の側に残るからです。説明的な利用はコストを変えず、より高い批判的思考を予測し、その関連の56.74%は課題価値が担っていました。
 
 - **依存には頻度の集計だけでなく操作的な基準が要る。** 20名のジャーナリズム専攻学生を対象とした[[huang-journalism-genai-dependency-grounded-theory-2026|Huang and Ma (2026)]]のグラウンデッド・セオリーは、道具的・認知的・感情的依存を区別し、その課題が道具なしでは進めない場合、すなわち代替可能性が損なわれている場合にのみ、その次元を依存として数えます。
+
 [[hosseini-critical-ai-engagement-framework-2026|Hosseini et al. (2026)]]は、労力を委ねる認知的オフローディングと、主張の形成・解釈・正当化を委ねる認識論的オフローディングを区別します。彼らの説明では、認識論的な作業を委ねることはできても、説明責任を委ねることはできません。
 
 この問いを答えうるものに保つ区別は課題の水準にあり、[[le-cognitive-offloading-competence-assessment-2026|Le (2026)]]はそれを、評価の実践がしばしば一つに潰してしまう三つの別個の判断として整理します。成果物を受け入れてよいか、その課題が学習者に何を練習する機会を与えたか、学習者のコンピテンスについて何を推論してよいか、という三つです。流暢な出力は、他のいずれをも決しません。この論文は参加者データを持たない概念的統合であるため、その貢献は、何らかの配分が機能するという証拠ではなく、提案する意思決定の補助——道具が何を担い、学習者が何を担うべきかを配分する方法——にあります。

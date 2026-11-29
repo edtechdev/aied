@@ -10,9 +10,9 @@ page_kind: [evaluation]
 confidence: high
 connected_faqs: [research-gaps-aied, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, research-methods-aied]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:55:00-05:00"
 translation_of: "concepts/limitations-in-aied-research"
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-11-24T10:25:00-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -75,6 +75,7 @@ Tietopohjan [[research-methods-aied|tutkimusmenetelmät]]-sivu erittelee kunkin 
 - **Kolmitila-asetelma puuttuu.** Kahdessatoista katsotussa GenAI-tutkimuksessa yksikään ei mitannut avustettua suoriutumista sekä välittömässä että viivästetyssä ei-tekoälytestissä varmistetulla poissulonnalla, joten avustetut voitot eivät koskaan kytkeydy pidempään säilymiseen ([[wei-assisted-performance-unaided-retention-2026|Wei (2026)]]).
 
 - **Raportointiaukot ovat tarpeeksi suuria mitattaviksi.** Koodaamalla 170 koulutuksen agenttisen tekoälyn artikkelin otsikot ja tiivistelmät [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al. (2026)]] kohtelee jokaista "ei ilmoitettu" -merkintää raportointiaukkona, ei osoitettuna suunnitteluaukkona: 60.0% ei nimeä koulutusastetta ja 23.5% ei toimialaa. Empiirisistä tiivistelmistä 81.5% jättää ilmoittamatta otoskoon ja 71.8% vaikutuskoon. Vain 19 artikkelia (11.2%) käyttää vertailuryhmää. Haku käytti yhtä tietokantaa (Scopus), englanninkielisiä julkaisuja vuosilta 2022–2026 ja sulki pois toissijaiset tutkimukset kaksinkertaisen laskennan välttämiseksi.
+
 **Toteutettavuus on tulosluokka, ei johdanto.** Kahden kohortin pilotti tekoälyn simuloidusta potilaasta rekrytoi 19 72 kutsutusta opiskelijasta (26 %), suoritti jokaisen kohtaamisen ja kyselyn loppuun (100 %) eikä päättänyt yhtään istuntoa tekniseen vikaan — todellisia tuloksia, mutta toteutettavuuden ja hyväksyttävyyden tulokset määriteltiin vasta keruun jälkeen, eikä jatkamiskriteerejä oltu esitetty etukäteen ([[tischkau-ai-simulated-patient-formats-2026|Tischkau et al. (2026)]]). Valmistumisprosentti on informatiivinen vain etukäteen määritettyjen kriteerien vastaisesti; muuten "se käynnistyi" ja "se toimi" ovat sama lause.
 
 ## Nopeusongelma: tekoäly kehittyy havaintoja nopeammin

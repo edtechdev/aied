@@ -6,9 +6,9 @@ confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T03:05:00-05:00"
 translation_of: "concepts/human-ai-collaboration"
-source_updated: "2026-11-23T09:48:57-05:00"
+source_updated: "2026-11-24T13:05:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -65,6 +65,7 @@ Dovezile bazei de cunoștințe arată că colaborarea om–IA este o aranjare cu
 - **Dependența este un proces de populație, nu doar o alegere individuală.** Într-un model bazat pe agenți, dovada socială vizibilă pentru utilizarea neverificată a prăbușit verificarea de la 0,29 la 0,002 și a ridicat supra-dependența de la 0,30 la 0,52, în timp ce verificarea vizibilă a colegilor a restaurat o verificare aproape completă — schimbarea a ceea ce văd cursanții că fac alții întrece reducerea costurilor verificării ([[ai-overreliance-complex-adaptive-system-2026|Biswas (2026)]]).
 
 - **Categoria co-creării este cea mai subțire din întreaga hartă.** Dintre cele 99 de înregistrări despre creativitate și generare de cunoștințe cu LLM, [[koirala-llm-creativity-knowledge-scoping-2026|Koirala et al. (2026)]] atribuie doar **două** colaborării om–IA, citite descriptiv; categoria nu stabilește nici superioritate, nici scalabilitate. Conținutul ei îl constituie fluxuri de lucru iterative în care oamenii și sistemele generează, selectează, verifică și revizuiesc, plus propuneri de „oameni de știință AI“ interconectați sub supraveghere umană. Recenzia citește aceste propuneri ca justificare pentru cercetări ulterioare, nu ca beneficiu dovedit, iar contrastul cu restul hărții este instructiv: domină creativitatea științifică și sprijinul pentru cercetare (39), creativitatea în educație (23) și inovația pedagogică și tehnologică (23).
+
 Aceasta face din colaborarea om–IA un construct *pedagogic* tot atât cât unul tehnic: valoarea parteneriatului este modelată de felul în care profesorii proiectează interacțiunea, de felul în care cursanții o reglementează și de felul în care sistemul invită sau descurajează implicarea productivă.
 
 ## Cum apare colaborarea om–IA în cercetare

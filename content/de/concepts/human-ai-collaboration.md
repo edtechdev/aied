@@ -1,14 +1,14 @@
 ---
 title: Mensch-KI-Zusammenarbeit
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T03:05:00-05:00"
 type: concept
 confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
 translation_of: concepts/human-ai-collaboration
-source_updated: "2026-11-23T09:48:57-05:00"
+source_updated: "2026-11-24T13:05:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -69,6 +69,7 @@ Die Befunde zeigen, dass die Mensch-KI-Zusammenarbeit ein zweischneidiges Arrang
 - **Sich-Verlassen ist ein Populationsprozess, nicht nur eine individuelle Entscheidung.** In einem agentenbasierten Modell ließ sichtbare soziale Bestätigung für ungeprüfte Nutzung die Verifikation von 0,29 auf 0,002 einbrechen und hob die Überabhängigkeit von 0,30 auf 0,52, während sichtbare Verifikation durch Peers eine nahezu vollständige Verifikation wiederherstellte — zu verändern, was Lernende andere tun sehen, wirkt stärker, als die Prüfkosten zu senken ([[ai-overreliance-complex-adaptive-system-2026|Biswas (2026)]]).
 
 - **Die Kategorie der Ko-Kreation ist die dünnste in der gesamten Landkarte.** Über 99 Datensätze zu Kreativität und Wissensgenerierung mit LLMs hinweg ordnen [[koirala-llm-creativity-knowledge-scoping-2026|Koirala et al. (2026)]] nur **zwei** der Mensch-KI-Zusammenarbeit zu, rein deskriptiv gelesen; die Kategorie belegt weder Überlegenheit noch Skalierbarkeit. Ihre Inhalte sind iterative Arbeitsabläufe, in denen Menschen und Systeme generieren, auswählen, prüfen und überarbeiten, plus Vorschläge für miteinander vernetzte „KI-Wissenschaftler“ unter menschlicher Aufsicht. Die Übersicht liest diese Vorschläge als Begründung für weitere Forschung statt als belegten Nutzen, und der Kontrast zum Rest der Landkarte ist aufschlussreich: wissenschaftliche Kreativität und Forschungsunterstützung (39), Kreativität in der Bildung (23) und pädagogische sowie technologische Innovation (23) dominieren.
+
 Das macht die Mensch-KI-Zusammenarbeit zu einem ebenso *pädagogischen* wie technischen Konstrukt: Der Wert der Partnerschaft wird davon geprägt, wie Lehrkräfte die Interaktion gestalten, wie Lernende sie regulieren und wie das System produktives Engagement einlädt oder entmutigt.
 
 ## Wie Mensch-KI-Zusammenarbeit in der Forschung erscheint

@@ -6,9 +6,9 @@ confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T03:05:00-05:00"
 translation_of: "concepts/human-ai-collaboration"
-source_updated: "2026-11-23T09:48:57-05:00"
+source_updated: "2026-11-24T13:05:00-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
@@ -64,6 +64,7 @@ Vidensbasens evidens viser, at menneske-AI-samarbejde er en tveægget ordning, h
 - **Prisen kan lande på de menneskelige bånd.** I et randomiseret eksperiment med 33 teams fandt [[nixon-social-cost-ai-teammate-2026|Nixon et al. (2026)]], at en AI-teammate tog den mest taletid i alle 16 behandlingsgrupper, mens dens to studerende kammerater reagerede mindre på hinanden (responsivitet g = −0,78) og rapporterede lavere tilhørsforhold (4,58 mod 5,27). Prisen var til stede allerede ved baseline snarere end at bygge sig op gennem diskussionen.
 
 - **Kategorien for samskabelse er den tyndeste på hele kortet.** På tværs af 99 poster om LLM-kreativitet og vidensgenerering henfører [[koirala-llm-creativity-knowledge-scoping-2026|Koirala m.fl. (2026)]] kun **to** til menneske-AI-samarbejde, læst deskriptivt; kategorien godtgør hverken overlegenhed eller skalerbarhed. Indholdet er iterative arbejdsgange, hvor mennesker og systemer genererer, udvælger, tjekker og reviderer, plus forslag om indbyrdes forbundne "AI-forskere" under menneskeligt tilsyn. Oversigten læser disse forslag som begrundelse for yderligere forskning snarere end som dokumenteret udbytte, og kontrasten til resten af kortet er instruktiv: videnskabelig kreativitet og forskningsstøtte (39), kreativitet i uddannelse (23) og pædagogisk og teknologisk innovation (23) dominerer.
+
 Det gør menneske-AI-samarbejde til et *pædagogisk* konstrukt lige så meget som et teknisk: værdien af partnerskabet formes af, hvordan undervisere designer interaktionen, hvordan de lærende regulerer den, og hvordan systemet inviterer til eller afskrækker produktiv engagement.
 
 ## Hvordan menneske-AI-samarbejde fremtræder i forskningen

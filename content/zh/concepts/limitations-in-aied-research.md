@@ -1,7 +1,7 @@
 ---
 title: AIEd 研究的局限
 created: "2026-08-15T09:18:04-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:55:00-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [learning-theories]
@@ -12,7 +12,7 @@ confidence: high
 connected_faqs: [research-gaps-aied, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, research-methods-aied]
 translation_of: concepts/limitations-in-aied-research
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-11-24T10:25:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -79,6 +79,7 @@ connected_podcasts: [clapping-for-the-car]
 - **缺失的是三条件设计。** 在被审阅的十二项 GenAI 研究中，没有一项在配有经过验证的排除程序的情况下，同时测量受助表现、即时的无AI测验与延后的无AI测验，因此受助增益从未与保持效果挂钩（[[wei-assisted-performance-unaided-retention-2026|Wei（2026）]]）。
 
 - **报告缺口大到可以量化。** 在编码 170 篇教育中的智能体式 AI 论文的标题与摘要时，[[raman-agentic-ai-design-logic-evidence-theory-2026|Raman 等（2026）]]把每一个"未说明"都视为报告缺口，而非已被证明的设计缺口：60.0% 未说明教育阶段，23.5% 未说明领域。在实证类摘要中，81.5% 缺失样本量，71.8% 缺失效应量。只有 19 篇（11.2%）使用了对照组。检索仅使用一个数据库（Scopus）、2022 至 2026 年的英文出版物，并排除二次研究以避免重复计数。
+
 **可行性是一类结果，而不是一段前言。** 一项关于AI模拟病人的双队列试点，从受邀的 72 名学生中招募了 19 名（26%），完成了每一次会面与问卷（100%），且没有任何一次课程因技术故障而终止——这些是真实结果，但可行性与可接受性这两类结果是收集之后才定义的，也没有预先设定任何推进标准（[[tischkau-ai-simulated-patient-formats-2026|Tischkau 等（2026）]]）。完成率只有对照事先固定的标准才有信息量；否则"它跑起来了"与"它奏效了"就是同一句话。
 
 ## 速度问题：AI 的演进快于研究发现

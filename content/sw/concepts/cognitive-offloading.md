@@ -1,7 +1,7 @@
 ---
 title: Kupunguza Mzigo wa Kiakili
 created: "2026-10-13T05:30:00-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T03:05:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -12,7 +12,7 @@ connected_faqs: [top-10-findings-ai-education-instructors, does-ai-help-students
 confidence: high
 connected_resources: [pause-ai-use-self-examination, student-guide-to-ai]
 translation_of: concepts/cognitive-offloading
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -230,6 +230,7 @@ Ushahidi wa kiwango cha wasifu unafinyaza tofauti hiyo: miongoni mwa wanafunzi 5
 **Kupunguza mzigo huhamisha gharama badala ya kuiondoa.** [[qu-llm-usage-critical-thinking-task-assessment-2026|Qu na Chen (2026)]] waligundua kwamba matumizi ya kizalishaji ya LLM yalitabiri gharama kubwa zaidi ya kazi inayohisiwa (β = 0.561) badala ya ndogo, kwa sababu kuandika maagizo, kukagua na kupatanisha matokeo yote hubaki kwa mwanafunzi. Matumizi ya kueleza hayakubadilisha gharama na yalitabiri ufikiri mahususi wa juu zaidi, huku thamani ya kazi ikibeba 56.74% ya uhusiano huo.
 
 - **Utegemezi unahitaji kigezo cha kiutendaji, si hesabu ya mara tu.** Nadharia ya msingi ya [[huang-journalism-genai-dependency-grounded-theory-2026|Huang na Ma (2026)]] kuhusu wanafunzi 20 wa uandishi wa habari inatenganisha utegemezi wa zana, wa kiakili na wa kihisia, na inahesabu kipimo kuwa utegemezi pale tu kazi isiweze kuendelea bila zana — uwezo mdogo wa kubadilishwa.
+
 [[hosseini-critical-ai-engagement-framework-2026|Hosseini et al. (2026)]] wanatenganisha kupunguza mzigo wa kiakili, yaani kukabidhi juhudi, na kupunguza mzigo wa kimaarifa, yaani kukabidhi uundaji, tafsiri au uhalali wa dai; kwao, uwajibikaji hauwezi kukabidhiwa hata pale kazi ya kimaarifa inaweza.
 
 Tofauti inayoiweka swali liweze kujibiwa ni ya ngazi ya kazi, na [[le-cognitive-offloading-competence-assessment-2026|Le (2026)]] anaiweka kama hukumu tatu tofauti ambazo mazoea ya tathmini huwa yanazifanya kuwa moja: kama matokeo yanaweza kukubaliwa, kile kazi ilichompa mwanafunzi nafasi ya kufanya mazoezi, na kile kinachoweza kuhitimishwa kuhusu uwezo wa mwanafunzi. Matokeo yenye usawaziko hayatatui yoyote ya mengine. Kwa kuwa makala ni muunganisho wa kimawazo usio na data ya washiriki, mchango wake ni kifaa cha maamuzi kinachopendekeza — njia ya kugawa kile zana inachofanya na kile mwanafunzi anapaswa kufanya — badala ya ushahidi kwamba mgawanyo wowote unafanya kazi.

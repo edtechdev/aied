@@ -1,14 +1,14 @@
 ---
 title: Collaborazione tra esseri umani e IA
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T03:05:00-05:00"
 type: concept
 confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
 translation_of: concepts/human-ai-collaboration
-source_updated: "2026-11-23T09:48:57-05:00"
+source_updated: "2026-11-24T13:05:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -70,6 +70,7 @@ L'evidenza della knowledge base mostra che la collaborazione tra esseri umani e 
 - **L'affidamento è un processo di popolazione, non solo una scelta individuale.** In un modello basato su agenti, la prova sociale visibile per un uso non verificato faceva collassare la verifica da 0,29 a 0,002 e alzava l'eccessivo affidamento da 0,30 a 0,52, mentre la verifica visibile dei pari ripristinava una verifica quasi completa — cambiare ciò che gli studenti vedono fare agli altri batte il ridurre i costi di verifica ([[ai-overreliance-complex-adaptive-system-2026|Biswas (2026)]]).
 
 - **La categoria della co-creazione è la più sottile dell'intera mappa.** Su 99 record relativi a creatività e generazione di conoscenza con LLM, [[koirala-llm-creativity-knowledge-scoping-2026|Koirala et al. (2026)]] ne assegnano solo **due** alla collaborazione tra esseri umani e IA, letti in senso descrittivo; la categoria non stabilisce né superiorità né scalabilità. I suoi contenuti sono flussi di lavoro iterativi in cui persone e sistemi generano, selezionano, verificano e rivedono, oltre a proposte di "scienziati AI" interconnessi sotto supervisione umana. La rassegna legge queste proposte come motivazione per ulteriori ricerche e non come beneficio accertato, e il contrasto con il resto della mappa è istruttivo: dominano la creatività scientifica e il supporto alla ricerca (39), la creatività nell'istruzione (23) e l'innovazione pedagogica e tecnologica (23).
+
 Questo rende la collaborazione tra esseri umani e IA un costrutto *pedagogico* almeno quanto tecnico: il valore del partenariato è plasmato da come i docenti progettano l'interazione, da come gli studenti la regolano, e da come il sistema invita o scoraggia il coinvolgimento produttivo.
 
 ## Come appare la collaborazione tra esseri umani e IA nella ricerca

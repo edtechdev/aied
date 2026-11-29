@@ -11,8 +11,8 @@ audience: [learners]
 confidence: high
 connected_resources: [pause-ai-use-self-examination, student-guide-to-ai]
 translation_of: "concepts/cognitive-offloading"
-source_updated: "2026-11-22T12:10:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
+updated: "2026-11-29T03:05:00-05:00"
 translation_note: "*Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*"
 contributors: [editor]
 ai_assist:
@@ -229,6 +229,7 @@ Profilnivåevidensen skärper den åtskillnaden: bland 530 medicinstudenter på 
 **Avlastning flyttar kostnaden i stället för att ta bort den.** [[qu-llm-usage-critical-thinking-task-assessment-2026|Qu och Chen (2026)]] fann att generativ användning av en LLM förutsade högre upplevd uppgiftskostnad (β = 0,561) snarare än lägre, eftersom promptning, kontroll och avstämning av utdata alla stannar hos studenten. Förklarande användning lämnade kostnaden oförändrad och förutsade högre kritiskt tänkande, där uppgiftsvärde bar 56,74 % av sambandet.
 
 - **Beroende kräver ett operationellt kriterium, inte bara en frekvensräkning.** [[huang-journalism-genai-dependency-grounded-theory-2026|Huang och Ma (2026)]] grundade teori om 20 journalistikstudenter skiljer instrumentellt, kognitivt och affektivt beroende och räknar en dimension som beroende först när uppgiften inte kan genomföras utan verktyget — försämrad utbytbarhet.
+
 [[hosseini-critical-ai-engagement-framework-2026|Hosseini m.fl. (2026)]] skiljer kognitiv avlastning, att delegera ansträngning, från epistemisk avlastning, att delegera formandet, tolkningen eller rättfärdigandet av ett påstående; i deras framställning kan ansvarsskyldighet inte delegeras ens när det epistemiska arbetet kan det.
 
 Den distinktion som håller frågan besvarbar är på uppgiftsnivå, och [[le-cognitive-offloading-competence-assessment-2026|Le (2026)]] lägger fram den som tre separata bedömningar som bedömningspraktiken tenderar att kollapsa: om produkten får godtas, vad uppgiften gav studenten en chans att öva på, och vad som får slutas om studentens kompetens. En flytande utdata avgör ingen av de andra. Eftersom artikeln är en begreppslig syntes utan deltagardata är bidraget det beslutsstöd den föreslår — ett sätt att fördela vad verktyget gör och vad studenten måste göra — snarare än bevis för att någon fördelning fungerar.

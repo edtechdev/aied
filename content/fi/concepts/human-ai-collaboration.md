@@ -6,9 +6,9 @@ confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T03:05:00-05:00"
 translation_of: "concepts/human-ai-collaboration"
-source_updated: "2026-11-23T09:48:57-05:00"
+source_updated: "2026-11-24T13:05:00-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -65,6 +65,7 @@ Tietopohjan näyttö osoittaa, että ihmisen ja tekoälyn yhteistyö on kaksiter
 - **Nojautuminen on populaatioprosessi, ei vain yksilöllinen valinta.** Agenttipohjaisessa mallissa näkyvä sosiaalinen todiste varmistamattomasta käytöstä romahdutti varmentamisen 0,29:stä 0,002:een ja nosti liiallista nojautumista 0,30:stä 0,52:een, kun taas näkyvä vertaisvarmentaminen palautti lähes täydellisen varmentamisen — sen muuttaminen, mitä oppijat näkevät toisten tekevän, voittaa tarkistuskustannusten laskemisen ([[ai-overreliance-complex-adaptive-system-2026|Biswas (2026)]]).
 
 - **Yhteisluomisen luokka on koko kartan ohuin.** 99 LLM-luovuutta ja tiedontuotantoa koskevan tietueen joukossa [[koirala-llm-creativity-knowledge-scoping-2026|Koirala et al. (2026)]] osoittavat vain **kaksi** ihmisen ja tekoälyn yhteistyöhön, kuvailevasti luettuna; luokka ei osoita paremmuutta eikä skaalautuvuutta. Sen sisältönä ovat iteratiiviset työnkulut, joissa ihmiset ja järjestelmät tuottavat, valitsevat, tarkistavat ja muokkaavat, sekä ehdotukset toisiinsa kytkeytyvistä "AI-tieteilijöistä" ihmisen valvonnassa. Katsaus lukee nämä ehdotukset perusteluksi lisätutkimukselle eikä osoitetuksi hyödyksi, ja kontrasti muuhun karttaan on opettavainen: tieteellinen luovuus ja tutkimuksen tuki (39), luovuus koulutuksessa (23) sekä pedagoginen ja teknologinen innovaatio (23) hallitsevat.
+
 Tämä tekee ihmisen ja tekoälyn yhteistyöstä *pedagogisen* konstruktin yhtä lailla kuin teknisen: kumppanuuden arvoa muovaa se, miten opettajat suunnittelevat vuorovaikutuksen, miten oppijat säätelevät sitä ja miten järjestelmä kutsuu tuottavaan sitoutumiseen tai estää sen.
 
 ## Miten ihmisen ja tekoälyn yhteistyö näkyy tutkimuksessa

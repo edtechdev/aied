@@ -1,14 +1,14 @@
 ---
 title: 人机协作
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T03:05:00-05:00"
 type: concept
 confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
 translation_of: concepts/human-ai-collaboration
-source_updated: "2026-11-23T09:48:57-05:00"
+source_updated: "2026-11-24T13:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -71,6 +71,7 @@ connected_articles: [ai-emotional-alerts-teachers-mathematics-classroom-2026, ai
 - **依赖是一个群体过程，不只是个人选择。** 在一个基于智能体的模型中，对未核验使用的可见社会证明把核验率从 0.29 压到 0.002，把过度依赖从 0.30 抬到 0.52，而可见的同伴核验恢复了近乎完全的核验 —— 改变学习者看到他人做什么，胜过降低检查成本（[[ai-overreliance-complex-adaptive-system-2026|Biswas (2026)]]）。
 
 - **共同创造类别是整个图谱中最薄弱的一类。** 在 99 条关于大模型的创造力与知识生成的记录中，[[koirala-llm-creativity-knowledge-scoping-2026|Koirala 等（2026）]]仅将**两项**归入人机协作，且为描述性解读；该类别既不确立优越性，也不确立可扩展性。其内容是人机双方生成、选择、核查与修订的迭代工作流，以及在人类监督下相互连接的“AI 科学家”提案。该综述将这些提案读作进一步研究的理由，而非已确立的收益；与图谱其余部分的对比颇具启发性：科学创造力与研究支持（39）、教育中的创造力（23）以及教学法与技术创新（23）占据主导。
+
 这使人机协作成为一个*教学* 构念，与技术构念同样重要：这种伙伴关系的价值由教师如何设计互动、学习者如何调节它、以及系统如何邀请或抑制生产性参与共同塑造。
 
 ## 人机协作在研究中的体现

@@ -1,7 +1,7 @@
 ---
 title: "Limites de la recherche en AIED"
 created: "2026-08-15T09:18:04-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T02:55:00-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [learning-theories]
@@ -12,7 +12,7 @@ confidence: high
 connected_faqs: [research-gaps-aied, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, research-methods-aied]
 translation_of: concepts/limitations-in-aied-research
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-11-24T10:25:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -75,6 +75,7 @@ La littérature sur les [[research-methods-aied|méthodes de recherche]] détail
 - **Le dispositif à trois conditions manque.** Sur douze études d'IA générative examinées, aucune ne mesurait la performance assistée à la fois par un test sans IA immédiat et un test sans IA différé avec exclusion vérifiée, si bien que les gains assistés ne sont jamais reliés à la rétention ([[wei-assisted-performance-unaided-retention-2026|Wei (2026)]]).
 
 - **Les lacunes de reporting sont assez importantes pour être quantifiées.** En codant les titres et résumés de 170 articles sur l'IA agentique en éducation, [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al. (2026)]] traite chaque « non précisé » comme une lacune de reporting, et non comme une lacune de conception démontrée : 60,0 % ne nomment aucun niveau d'enseignement et 23,5 % aucun domaine. Parmi les résumés empiriques, 81,5 % omettent la taille d'échantillon et 71,8 % la taille d'effet. Seuls 19 articles (11,2 %) utilisent un groupe de comparaison. La recherche a utilisé une seule base (Scopus), des publications en anglais de 2022 à 2026, et a exclu les études secondaires pour éviter les doubles comptages.
+
 **La faisabilité est une catégorie de résultats, pas un préambule.** Un pilote sur deux cohortes d'un patient simulé par IA a recruté 19 des 72 étudiants invités (26 %), a mené à terme toutes les rencontres et tous les questionnaires (100 %) et n'a interrompu aucune session pour une défaillance technique — des résultats réels, mais les critères de faisabilité et d'acceptabilité ont été définis après la collecte et aucun critère de progression n'avait été préspécifié ([[tischkau-ai-simulated-patient-formats-2026|Tischkau et al. (2026)]]). Un taux d'achèvement n'est informatif que rapporté à des critères fixés à l'avance ; sinon « ça a tourné » et « ça a marché » sont la même phrase.
 
 ## Le problème de la vitesse : l'IA évolue plus vite que les résultats

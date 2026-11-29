@@ -10,9 +10,9 @@ page_kind: [evaluation]
 confidence: high
 connected_faqs: [research-gaps-aied, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, research-methods-aied]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:55:00-05:00"
 translation_of: "concepts/limitations-in-aied-research"
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-11-24T10:25:00-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
 ai_assist:
@@ -75,6 +75,7 @@ Kunnskapsbasens side om [[research-methods-aied|forskningsmetoder]] detaljerer s
 - **Trebetingelsesdesignet mangler.** På tvers av tolv gjennomgåtte GenAI-studier målte ingen assistert prestasjon sammen med både en umiddelbar og en forsinket test uten AI med verifisert ekskludering, så assisterte gevinster blir aldri knyttet til retensjon ([[wei-assisted-performance-unaided-retention-2026|Wei (2026)]]).
 
 - **Rapporteringshullene er store nok til å kvantifiseres.** Ved koding av titler og abstrakter i 170 artikler om agentisk AI i utdanning behandler [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al. (2026)]] hvert «ikke spesifisert» som et rapporteringshull, ikke som et påvist designhull: 60,0 % oppgir ingen utdanningsnivå, og 23,5 % oppgir ingen domene. Blant empiriske abstrakter mangler 81,5 % utvalgsstørrelse og 71,8 % effektstørrelse. Bare 19 artikler (11,2 %) bruker en sammenligningsgruppe. Søket brukte én database (Scopus), engelskspråklige publikasjoner fra 2022 til 2026, og utelukket sekundærstudier for å unngå dobbelttelling.
+
 **Gjennomførbarhet er en utfallsklasse, ikke et opplegg på forhånd.** En pilot med to kohorter av en AI-simulert pasient rekrutterte 19 av 72 inviterte studenter (26 %), fullførte alle møter og undersøkelser (100 %) og avsluttet ingen økt med teknisk feil — reelle resultater, men gjennomførbarhets- og akseptabilitetsutfallene ble definert etter datainnsamlingen, og ingen progresjonskriterier var forhåndsspesifisert ([[tischkau-ai-simulated-patient-formats-2026|Tischkau et al. (2026)]]). En fullføringsrate er bare informativ mot kriterier fastsatt på forhånd; ellers er «den kjørte» og «den virket» den samme setningen.
 
 ## Hastighetsproblemet: AI utvikler seg raskere enn funnene

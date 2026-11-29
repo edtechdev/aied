@@ -10,9 +10,9 @@ page_kind: [evaluation]
 confidence: high
 connected_faqs: [research-gaps-aied, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, research-methods-aied]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:55:00-05:00"
 translation_of: "concepts/limitations-in-aied-research"
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-11-24T10:25:00-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -75,6 +75,7 @@ De pagina over [[research-methods-aied|onderzoeksmethoden]] van de kennisbank de
 - **De drie-conditie-opzet ontbreekt.** In twaalf beoordeelde GenAI-studies mat geen enkele zowel de geassisteerde prestatie als zowel een onmiddellijke als een uitgestelde test zonder AI met geverifieerde exclusie, dus geassisteerde winst wordt nooit aan retentie gekoppeld ([[wei-assisted-performance-unaided-retention-2026|Wei (2026)]]).
 
 - **Rapportagehiaten zijn groot genoeg om te kwantificeren.** Bij het coderen van titels en abstracts van 170 artikelen over agentische AI in het onderwijs behandelt [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al. (2026)]] elke "niet gespecificeerd" als een rapportagehiaat, niet als een bewezen ontwerphiaat: 60,0% noemt geen onderwijsniveau en 23,5% noemt geen domein. Bij empirische abstracts ontbreekt bij 81,5% een steekproefomvang en bij 71,8% een effectgrootte. Slechts 19 artikelen (11,2%) gebruiken een vergelijkingsgroep. De zoekopdracht gebruikte één databank (Scopus), Engelstalige publicaties van 2022 tot 2026, en sloot secundaire studies uit om dubbeltelling te vermijden.
+
 **Haalbaarheid is een uitkomstklasse, geen voorwoord.** Een pilot met twee cohorten van een AI-gesimuleerde patiënt wervende 19 van 72 uitgenodigde studenten (26%), voltooide alle ontmoetingen en enquêtes (100%) en eindigde met geen enkele sessie op een technisch mankement — echte resultaten, maar de haalbaarheids- en aanvaardbaarheidsuitkomsten werden pas na de dataverzameling gedefinieerd en er waren geen progressiecriteria vooraf vastgelegd ([[tischkau-ai-simulated-patient-formats-2026|Tischkau et al. (2026)]]). Een voltooiingspercentage is slechts informatief tegen vooraf vastgestelde criteria; anders zijn "het liep" en "het werkte" dezelfde zin.
 
 ## Het snelheidsprobleem: AI evolueert sneller dan bevindingen

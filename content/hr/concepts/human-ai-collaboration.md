@@ -6,9 +6,9 @@ confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T03:05:00-05:00"
 translation_of: "concepts/human-ai-collaboration"
-source_updated: "2026-11-23T09:48:57-05:00"
+source_updated: "2026-11-24T13:05:00-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
@@ -66,6 +66,7 @@ Dokazi baze znanja pokazuju da je suradnja čovjeka i umjetne inteligencije dvos
 - **Oslanjanje je populacijski proces, a ne samo pojedinačni izbor.** U modelu utemeljenom na agentima vidljiv društveni dokaz za neprovjerenu upotrebu srušio je provjeru s 0,29 na 0,002 i podigao pretjerano oslanjanje s 0,30 na 0,52, dok je vidljiva vršnjačka provjera vratila gotovo potpunu provjeru — mijenjanje toga što učenici vide da drugi čine nadjačava snižavanje troška provjere ([[ai-overreliance-complex-adaptive-system-2026|Biswas (2026.)]]).
 
 - **Kategorija su-stvaranja najtanja je na cijeloj karti.** Među 99 zapisa o kreativnosti i generiranju znanja s LLM-ovima, [[koirala-llm-creativity-knowledge-scoping-2026|Koirala i sur. (2026.)]] samo **dva** pripisuju suradnji čovjeka i umjetne inteligencije, čitano opisno; kategorija ne utvrđuje ni superiornost ni skalabilnost. Njezin sadržaj čine iterativni radni tokovi u kojima ljudi i sustavi generiraju, odabiru, provjeravaju i revidiraju, uz prijedloge za međusobno povezane „AI znanstvenike“ pod ljudskim nadzorom. Pregled te prijedloge čita kao obrazloženje za daljnja istraživanja, a ne kao dokazanu korist, a kontrast s ostatkom karte je poučan: dominiraju znanstvena kreativnost i potpora istraživanjima (39), kreativnost u obrazovanju (23) te pedagoške i tehnološke inovacije (23).
+
 To suradnju čovjeka i umjetne inteligencije čini *pedagoškim* konstruktom koliko i tehničkim: vrijednost partnerstva oblikuju to kako nastavnici osmišljavaju interakciju, kako je učenici reguliraju i kako sustav poziva na produktivan angažman ili ga obeshrabruje.
 
 ## Kako se suradnja čovjeka i umjetne inteligencije pojavljuje u istraživanjima

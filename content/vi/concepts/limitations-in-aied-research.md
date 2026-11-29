@@ -10,9 +10,9 @@ page_kind: [evaluation]
 confidence: high
 connected_faqs: [research-gaps-aied, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, research-methods-aied]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:55:00-05:00"
 translation_of: "concepts/limitations-in-aied-research"
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-11-24T10:25:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -75,6 +75,7 @@ Trang [[research-methods-aied|phương pháp nghiên cứu]] của cơ sở ki�
 - **Thiết kế ba điều kiện vắng mặt.** Trong số mười hai nghiên cứu GenAI được tổng quan, không nghiên cứu nào đo hiệu năng có hỗ trợ song song với cả một bài kiểm tra không dùng AI ngay sau đó và một bài kiểm tra trễ hơn với việc loại trừ đã được xác minh, nên những lợi ích có hỗ trợ không bao giờ được gắn với sự giữ gìn kiến thức ([[wei-assisted-performance-unaided-retention-2026|Wei, 2026]]).
 
 - **Các lỗ hổng báo cáo đủ lớn để định lượng.** Khi mã hóa tiêu đề và tóm tắt của 170 bài báo về AI tác tử trong giáo dục, [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman và cộng sự (2026)]] coi mọi "không nêu rõ" là lỗ hổng báo cáo, chứ không phải lỗ hổng thiết kế đã được chứng minh: 60,0% không nêu bậc học và 23,5% không nêu lĩnh vực. Trong các tóm tắt thực nghiệm, 81,5% thiếu cỡ mẫu và 71,8% thiếu độ lớn hiệu ứng. Chỉ 19 bài (11,2%) dùng nhóm so sánh. Tìm kiếm chỉ dùng một cơ sở dữ liệu (Scopus), các ấn phẩm tiếng Anh từ 2022 đến 2026, và loại trừ các nghiên cứu thứ cấp để tránh đếm trùng.
+
 **Khả thi là một lớp kết quả, không phải lời mở đầu.** Một thí điểm hai nhóm với bệnh nhân do AI mô phỏng tuyển 19 trong 72 sinh viên được mời (26%), hoàn thành mọi cuộc gặp và khảo sát (100%), và không kết thúc ca nào vì lỗi kỹ thuật — kết quả thật, nhưng các kết quả về khả thi và chấp nhận được được định nghĩa sau khi thu thập và không có tiêu chí tiến triển nào được xác lập trước ([[tischkau-ai-simulated-patient-formats-2026|Tischkau và cộng sự, 2026]]). Tỷ lệ hoàn thành chỉ có thông tin khi đối chiếu với các tiêu chí được cố định trước; nếu không, "nó đã chạy" và "nó đã hiệu quả" là cùng một câu.
 
 ## Vấn đề tốc độ: AI tiến hóa nhanh hơn các phát hiện

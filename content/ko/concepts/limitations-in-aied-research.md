@@ -1,7 +1,7 @@
 ---
 title: AIEd 연구의 한계
 created: "2026-08-15T09:18:04-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:55:00-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [learning-theories]
@@ -12,7 +12,7 @@ confidence: high
 connected_faqs: [research-gaps-aied, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, research-methods-aied]
 translation_of: concepts/limitations-in-aied-research
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-11-24T10:25:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -74,6 +74,7 @@ connected_podcasts: [clapping-for-the-car]
 - **3조건 설계가 빠져 있다.** 검토된 12편의 생성형 AI 연구 가운데, 검증된 배제를 갖춘 즉각적 무-AI 시험과 지연된 무-AI 시험 둘 다와 나란히 보조 수행을 측정한 연구는 없었으므로, 보조 이득은 결코 유지와 연결되지 않습니다([[wei-assisted-performance-unaided-retention-2026|Wei (2026)]]).
 
 - **보고 격차는 정량화할 수 있을 만큼 큽니다.** 교육에서의 에이전트형 AI 논문 170편의 제목과 초록을 코딩하면서, [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al. (2026)]]는 모든 "명시되지 않음"을 입증된 설계 격차가 아니라 보고 격차로 다룹니다. 즉 60.0%는 교육 수준을 명시하지 않았고 23.5%는 분야를 명시하지 않았습니다. 경험적 초록 가운데 81.5%는 표본 크기를, 71.8%는 효과크기를 빠뜨렸습니다. 비교 집단을 사용한 논문은 19편(11.2%)뿐입니다. 검색은 하나의 데이터베이스(Scopus)와 2022년부터 2026년까지의 영어 출판물을 사용했고, 이중 계수를 피하기 위해 2차 연구를 제외했습니다.
+
 **실행 가능성은 서문이 아니라 하나의 결과 범주입니다.** AI 모의 환자의 두 코호트 파일럿은 초대된 학생 72명 중 19명(26%)을 모집했고, 모든 만남과 설문을 완료했으며(100%), 기술적 실패로 끝난 세션은 없었습니다 — 실제 결과이지만, 실행 가능성과 수용성 결과는 수집 후에 정의되었고 진행 기준은 사전에 명시되지 않았습니다([[tischkau-ai-simulated-patient-formats-2026|Tischkau et al. (2026)]]). 완료율은 사전에 고정된 기준에 비추어서만 정보를 줍니다. 그렇지 않으면 "돌아갔다"와 "작동했다"는 같은 문장입니다.
 
 ## 속도 문제: AI는 발견보다 빠르게 진화한다

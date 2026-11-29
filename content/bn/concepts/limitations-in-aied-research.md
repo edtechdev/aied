@@ -1,7 +1,7 @@
 ---
 title: "শিক্ষায় এআই গবেষণার সীমাবদ্ধতা"
 created: "2026-08-15T09:18:04-04:00"
-updated: "2026-11-25T12:33:45-05:00"
+updated: "2026-11-29T02:55:00-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [learning-theories]

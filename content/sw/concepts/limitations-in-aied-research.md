@@ -1,7 +1,7 @@
 ---
 title: Vizingiti katika Utafiti wa AIEd
 created: "2026-10-13T05:20:00-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:55:00-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [learning-theories]
@@ -12,7 +12,7 @@ confidence: high
 connected_faqs: [research-gaps-aied, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, research-methods-aied]
 translation_of: concepts/limitations-in-aied-research
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-11-24T10:25:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -76,6 +76,7 @@ Ukurasa wa [[research-methods-aied|mbinu za utafiti]] wa hifadhi ya maarifa unae
 - **Muundo wa hali tatu haupo.** Katika masudio kumi na mbili ya GenAI yaliyopitiwa, hakuna yoyote iliyopima utendaji unaosaidiwa pamoja na jaribio la AI-bila-muda na la kuchelewa bila AI zilizothibitishwa kutoekuwepo, kwa hiyo faida zisizo za moja kwa moja hazijawekwa kwenye uhifadhi ([[wei-assisted-performance-unaided-retention-2026|Wei (2026)]]).
 
 - **Mapungufu ya kuripoti ni makubwa vya kutosha kupimwa.** Wakati wa kuweka msimbo wa vichwa na muhtasari wa karatasi 170 kuhusu AI ya wakala katika elimu, [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al. (2026)]] huchukulia kila "haijabainishwa" kama pengo la kuripoti, si pengo la muundo lililothibitishwa: 60.0% haitaji ngazi ya elimu, na 23.5% haitaji nyanja. Miongoni mwa muhtasari wa kimajaribio, 81.5% huacha ukubwa wa sampuli na 71.8% huacha ukubwa wa athari. Ni karatasi 19 tu (11.2%) zinazotumia kundi la ulinganishi. Utafutaji ulitumia hifadhidata moja (Scopus), machapisho ya Kiingereza kuanzia 2022 hadi 2026, na uliondoa masudio ya pili ili kuepuka kuhesabu mara mbili.
+
 **Uwezekano ni kikundi cha matokeo, si mwanzo.** Jaribio la vikundi viwili la mgonjwa aliyeigwa na AI lilikarabatisha wanafunzi 19 kati ya 72 walioalikwa (26%), ikikamilisha kila kukutana na dodoso (100%), na isikimaliza kipindi chochote kwenye kushindwa kya kiufundi — matokeo halisi, lakini matokeo ya uwezekano na ukubalikaji yalifafanuliwa baada ya ukusanyaji na hakuna vigezo vya maendeleo vilivyotangulia. Kiwango cha kukamilika ni cha maana tu dhidi ya vigezo vilivyoekwa kabla; vinginevyo "ilikimbia" na "ilifanya kazi" ni sentensi moja ile ile ([[tischkau-ai-simulated-patient-formats-2026|Tischkau et al. (2026)]]).
 
 ## Tatizo la kasi: AI inabadilika haraka kuliko matokeo

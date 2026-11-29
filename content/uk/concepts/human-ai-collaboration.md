@@ -1,7 +1,7 @@
 ---
 title: Співпраця людини та ШІ
 created: "2026-10-13T22:20:00-04:00"
-updated: "2026-11-28T11:00:00-05:00"
+updated: "2026-11-29T03:05:00-05:00"
 type: concept
 confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]

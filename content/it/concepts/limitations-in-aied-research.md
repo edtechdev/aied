@@ -1,7 +1,7 @@
 ---
 title: "Limiti nella ricerca AIEd"
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:55:00-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [learning-theories]
@@ -12,7 +12,7 @@ confidence: high
 connected_faqs: [research-gaps-aied, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, research-methods-aied]
 translation_of: concepts/limitations-in-aied-research
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-11-24T10:25:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -80,7 +80,8 @@ La pagina sui [[research-methods-aied|metodi di ricerca]] della knowledge base d
 - **Il progetto a tre condizioni è assente.** Tra dodici studi GenAI esaminati, nessuno ha misurato la performance assistita insieme sia a un test immediato senza IA sia a uno differito con esclusione verificata, quindi i guadagni assistiti non sono mai legati alla ritenzione ([[wei-assisted-performance-unaided-retention-2026|Wei (2026)]]).
 
 - **Le lacune di rendicontazione sono abbastanza grandi da essere quantificate.** Codificando titoli e abstract di 170 articoli su IA agentica in educazione, [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al. (2026)]] tratta ogni "non specificato" come una lacuna di rendicontazione, non come una lacuna di progettazione dimostrata: il 60,0% non nomina alcun livello di istruzione e il 23,5% alcun dominio. Tra gli abstract empirici, l'81,5% omette la dimensione del campione e il 71,8% la dimensione dell'effetto. Solo 19 articoli (11,2%) usano un gruppo di confronto. La ricerca ha usato un solo database (Scopus), pubblicazioni in inglese dal 2022 al 2026, ed escluso gli studi secondari per evitare doppi conteggi.
-**La fattibilità è una classe di esito, non un preambolo.** Un pilota a due coorti su un paziente simulato con IA ha reclutato 19 degli 82 studenti invitati (26%), ne ha completati ogni incontro e questionario (100%) e non ha chiuso alcuna sessione con un fallimento tecnico — risultati reali, ma gli esiti di fattibilità e accettabilità erano definiti dopo la raccolta e nessun criterio di progressione era stato prespecificato ([[tischkau-ai-simulated-patient-formats-2026|Tischkau et al. (2026)]]). Un tasso di completamento è informativo solo rispetto a criteri fissati in anticipo; altrimenti "ha funzionato" e "è riuscito" sono la stessa frase.
+
+**La fattibilità è una classe di esito, non un preambolo.** Un pilota a due coorti su un paziente simulato con IA ha reclutato 19 dei 72 studenti invitati (26%), ne ha completati ogni incontro e questionario (100%) e non ha chiuso alcuna sessione con un fallimento tecnico — risultati reali, ma gli esiti di fattibilità e accettabilità erano definiti dopo la raccolta e nessun criterio di progressione era stato prespecificato ([[tischkau-ai-simulated-patient-formats-2026|Tischkau et al. (2026)]]). Un tasso di completamento è informativo solo rispetto a criteri fissati in anticipo; altrimenti "ha funzionato" e "è riuscito" sono la stessa frase.
 
 ## Il problema della velocità: l'IA si evolve più rapidamente dei risultati
 

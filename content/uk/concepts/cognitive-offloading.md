@@ -1,7 +1,7 @@
 ---
 title: Розвантаження когніції
 created: "2026-10-13T22:20:00-04:00"
-updated: "2026-11-28T11:00:00-05:00"
+updated: "2026-11-29T03:05:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -14,7 +14,7 @@ connected_videos: [cognitive-offloading-vs-surrender]
 confidence: high
 connected_resources: [pause-ai-use-self-examination, student-guide-to-ai]
 translation_of: concepts/cognitive-offloading
-source_updated: "2026-11-27T09:55:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:

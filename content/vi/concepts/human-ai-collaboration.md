@@ -6,9 +6,9 @@ confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T03:05:00-05:00"
 translation_of: "concepts/human-ai-collaboration"
-source_updated: "2026-11-23T09:48:57-05:00"
+source_updated: "2026-11-24T13:05:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -63,6 +63,7 @@ Bằng chứng của cơ sở kiến thức cho thấy hợp tác người–AI 
 - **Sự phụ thuộc là một quá trình quần thể, không chỉ một lựa chọn cá nhân.** Trong một mô hình dựa trên tác tử, bằng chứng xã hội hữu hình cho việc sử dụng chưa kiểm chứng làm sụp việc kiểm chứng từ 0.29 xuống 0.002 và nâng sự phụ thuộc quá mức từ 0.30 lên 0.52, trong khi việc kiểm chứng của bạn học được nhìn thấy khôi phục việc kiểm chứng gần như hoàn toàn — thay đổi điều người học thấy người khác làm hiệu quả hơn việc hạ thấp chi phí kiểm tra ([[ai-overreliance-complex-adaptive-system-2026|Biswas (2026)]]).
 
 - **Hạng mục đồng sáng tạo là mỏng nhất trên toàn bộ bản đồ.** Trong số 99 bản ghi về sáng tạo và tạo lập tri thức với LLM, [[koirala-llm-creativity-knowledge-scoping-2026|Koirala và cộng sự (2026)]] chỉ gán **hai** cho hợp tác người–AI, được đọc theo hướng mô tả; hạng mục này không xác lập ưu thế hay khả năng mở rộng. Nội dung của nó là các quy trình làm việc lặp lại, trong đó con người và hệ thống tạo ra, lựa chọn, kiểm tra và sửa đổi, cùng với các đề xuất về "nhà khoa học AI" liên kết với nhau dưới sự giám sát của con người. Tổng quan đọc những đề xuất đó như lý do cho nghiên cứu tiếp theo chứ không phải lợi ích đã được chứng minh, và sự tương phản với phần còn lại của bản đồ rất đáng chú ý: sáng tạo khoa học và hỗ trợ nghiên cứu (39), sáng tạo trong giáo dục (23) và đổi mới sư phạm và công nghệ (23) chiếm ưu thế.
+
 Điều này khiến hợp tác người–AI trở thành một cấu trúc *sư phạm* nhiều ngang với một cấu trúc kỹ thuật: giá trị của sự hợp tác được định hình bởi cách giáo viên thiết kế tương tác, cách người học điều tiết nó, và cách hệ thống mời gọi hay ngăn cản sự tham gia sinh lợi.
 
 ## Cách hợp tác người–AI xuất hiện trong nghiên cứu

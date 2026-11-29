@@ -1,7 +1,7 @@
 ---
 title: Коллаборация человека и ИИ
 created: "2026-10-13T14:50:00-04:00"
-updated: "2026-11-28T20:20:00-05:00"
+updated: "2026-11-29T03:05:00-05:00"
 type: concept
 confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]

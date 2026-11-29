@@ -1,14 +1,14 @@
 ---
 title: İnsan–YZ İşbirliği
 created: "2026-10-14T07:52:47-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T03:05:00-05:00"
 type: concept
 confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
 translation_of: concepts/human-ai-collaboration
-source_updated: "2026-11-23T09:48:57-05:00"
+source_updated: "2026-11-24T13:05:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -66,6 +66,7 @@ Bilgi tabanının kanıtları, insan–YZ işbirliğinin sonucunun YZ’nin kend
 - **Güven bir nüfus süreci olup yalnızca bireysel bir tercih değildir.** Ajan temelli bir modelde, doğrulanmamış kullanıma ilişkin görünür sosyal kanıt, doğrulama oranını 0,29’dan 0,002’ye düşürdü ve aşırı güveni 0,30’dan 0,52’ye yükseltti; oysa görünür akran doğrulaması neredeyse tam doğrulamayı geri getirdi — öğrencilerin başkalarının ne yaptığını görmesini değiştirmek, denetim maliyetini düşürmekten daha etkilidir ([[ai-overreliance-complex-adaptive-system-2026|Biswas (2026)]]).
 
 - **Ortak yaratım kategorisi tüm haritanın en incesidir.** LLM'lerle yaratıcılık ve bilgi üretimine ilişkin 99 kayıt arasında [[koirala-llm-creativity-knowledge-scoping-2026|Koirala ve ark. (2026)]] yalnızca **ikisini** insan–YZ işbirliğine atfeder ve bunlar betimleyici olarak okunur; kategori ne üstünlük ne de ölçeklenebilirlik ortaya koyar. İçeriği, insanların ve sistemlerin ürettiği, seçtiği, denetlediği ve revize ettiği yinelemeli iş akışları ile insan gözetimi altında birbirine bağlı "YZ bilim insanları" önerilerinden oluşur. Derleme bu önerileri yerleşik bir fayda değil, daha ileri araştırma için gerekçe olarak okur ve haritanın geri kalanıyla karşıtlık öğreticidir: bilimsel yaratıcılık ve araştırma desteği (39), eğitimde yaratıcılık (23) ve pedagojik ve teknolojik yenilik (23) baskındır.
+
 Bu durum insan–YZ işbirliğini teknik bir kavram kadar *pedagojik* bir kavram haline getirir: ortaklığın değeri; öğretmenlerin etkileşimi nasıl tasarladığına, öğrenenlerin onu nasıl düzenlediğine ve sistemin üretken katılımı nasıl davet ettiğine ya da caydırdığına bağlı olarak şekillenir.
 
 ## İnsan–YZ işbirliği araştırmalarda nasıl görünür

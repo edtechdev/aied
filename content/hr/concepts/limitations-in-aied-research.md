@@ -10,9 +10,9 @@ page_kind: [evaluation]
 confidence: high
 connected_faqs: [research-gaps-aied, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, research-methods-aied]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:55:00-05:00"
 translation_of: "concepts/limitations-in-aied-research"
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-11-24T10:25:00-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
@@ -76,6 +76,7 @@ Stranica o [[research-methods-aied|istraživačkim metodama]] ove baze znanja de
 - **Nedostaje dizajn s tri uvjeta.** Kroz dvanaest pregledanih genAI studija nijedna nije izmjerila potpomognutu izvedbu zajedno i s neposrednim i s odgođenim testom bez umjetne inteligencije uz provjerenu isključenost, pa se dobici uz pomoć nikada ne povezuju sa zadržanjem ([[wei-assisted-performance-unaided-retention-2026|Wei (2026)]]).
 
 - **Praznine u izvještavanju dovoljno su velike da se kvantificiraju.** Kodirajući naslove i sažetke 170 radova o agentnoj umjetnoj inteligenciji u obrazovanju, [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman i sur. (2026.)]] svako „nije navedeno“ tretira kao prazninu u izvještavanju, a ne kao dokazanu prazninu u dizajnu: 60,0 % ne navodi obrazovnu razinu, a 23,5 % ne navodi domenu. Među empirijskim sažecima 81,5 % izostavlja veličinu uzorka, a 71,8 % veličinu učinka. Samo 19 radova (11,2 %) koristi usporednu skupinu. Pretraživanje je koristilo jednu bazu (Scopus), publikacije na engleskom od 2022. do 2026. i isključilo sekundarne studije kako bi se izbjeglo dvostruko brojanje.
+
 **Izvedivost je razred ishoda, a ne predgovor.** Dvokohortni pilot AI-simuliranog pacijenta registrirao je 19 od 72 pozvanoga studenta (26 %), dovršio sve susrete i ankete (100 %) i nije završio nijednu sesiju tehničkim neuspjehom — stvarni rezultati, ali su ishodi izvedivosti i prihvatljivosti definirani nakon prikupljanja i nisu prethodno specificirani kriteriji napredovanja ([[tischkau-ai-simulated-patient-formats-2026|Tischkau i sur. (2026)]]). Stopa dovršenosti mjerljiva je samo u odnosu na kriterije fiksne unaprijed; inače su „izvelo se“ i „radilo je“ ista rečenica.
 
 ## Problem brzine: umjetna inteligencija se razvija brže od nalaza

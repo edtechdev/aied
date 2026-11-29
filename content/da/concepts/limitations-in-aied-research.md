@@ -10,9 +10,9 @@ page_kind: [evaluation]
 confidence: high
 connected_faqs: [research-gaps-aied, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, research-methods-aied]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:55:00-05:00"
 translation_of: "concepts/limitations-in-aied-research"
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-11-24T10:25:00-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
@@ -75,6 +75,7 @@ Vidensbasens side om [[research-methods-aied|forskningsmetoder]] detaljerer styr
 - **Tre-betingelsesdesignet mangler.** På tværs af tolv gennemgåede GenAI-studier målte ingen assisteret præstation sammen med både en øjeblikkelig og en forsinket test uden AI med verificeret udelukkelse, så gevinster fra assistance bliver aldrig bundet til fastholdelse ([[wei-assisted-performance-unaided-retention-2026|Wei (2026)]]).
 
 - **Rapporteringshuller er store nok til at blive kvantificeret.** Ved kodning af titler og abstracts i 170 artikler om agentisk AI i uddannelse behandler [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman m.fl. (2026)]] hvert "ikke angivet" som et rapporteringshul, ikke som et påvist designhul: 60,0 % angiver intet uddannelsesniveau, og 23,5 % angiver intet domæne. Blandt de empiriske abstracts udelader 81,5 % en stikprøvestørrelse og 71,8 % en effektstørrelse. Kun 19 artikler (11,2 %) bruger en sammenligningsgruppe. Søgningen brugte én database (Scopus), engelsksprogede publikationer fra 2022 til 2026 og udelukkede sekundære studier for at undgå dobbelttælling.
+
 **Gennemførlighed er en udfaldsklasse, ikke en indledning.** En pilot med to kohorter af en AI-simuleret patient rekrutterede 19 af 72 inviterede studerende (26 %), gennemførte alle møder og spørgeskemaer (100 %) og afsluttede ingen session på grund af teknisk svigt - reelle resultater, men gennemførligheds- og acceptabilitetsudfald blev defineret efter dataindsamlingen, og der var ikke præspecificeret progresionskriterier ([[tischkau-ai-simulated-patient-formats-2026|Tischkau et al. (2026)]]). En gennemførelsessats er kun informativ i forhold til kriterier fastsat på forhånd; ellers er "den kørte" og "den virkede" den samme sætning.
 
 ## Hastighedsproblemet: AI udvikler sig hurtigere end fundene

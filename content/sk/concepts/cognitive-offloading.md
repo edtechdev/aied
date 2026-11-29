@@ -11,8 +11,8 @@ audience: [learners]
 confidence: high
 connected_resources: [pause-ai-use-self-examination, student-guide-to-ai]
 translation_of: concepts/cognitive-offloading
-source_updated: "2026-11-22T12:10:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
+updated: "2026-11-29T03:05:00-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
@@ -226,6 +226,7 @@ Dôkazy na úrovni profilov zaostrujú toto rozlíšenie: medzi 530 bakalármi m
 **Odľahčenie náklady presúva, nie odstraňuje.** [[qu-llm-usage-critical-thinking-task-assessment-2026|Qu a Chen (2026)]] zistili, že generatívne používanie LLM predpovedalo vyššie vnímané náklady úlohy (β = 0,561), nie nižšie, pretože promptovanie, overovanie a zosúlaďovanie výstupov zostávajú na študentovi. Vysvetľujúce používanie náklady nezmenilo a predpovedalo vyššie kritické myslenie, pričom hodnota úlohy niesla 56,74 % tohto vzťahu.
 
 - **Závislosť potrebuje operačné kritérium, nie iba počítanie frekvencie.** Zakotvená teória [[huang-journalism-genai-dependency-grounded-theory-2026|Huang a Ma (2026)]] o 20 študentoch žurnalistiky rozdeľuje inštrumentálnu, kognitívnu a afektívnu závislosť a za závislosť považuje dimenziu len vtedy, keď úloha nemôže prebehnúť bez nástroja — oslabená nahraditeľnosť.
+
 [[hosseini-critical-ai-engagement-framework-2026|Hosseini a spol. (2026)]] oddeľujú kognitívne odľahčenie, delegovanie úsilia, od epistemického odľahčenia, delegovania formovania, interpretácie alebo odôvodnenia tvrdenia; v ich podaní sa zodpovednosť delegovať nedá, aj keď epistemickú prácu áno.
 
 Rozlíšenie, ktoré udržiava otázku zodpovedateľnou, je na úrovni úlohy a [[le-cognitive-offloading-competence-assessment-2026|Le (2026)]] ho predkladá ako tri samostatné úsudky, ktoré hodnotiaca prax zvyčajne zlieva do jedného: či produkt možno prijať, čo úloha študentovi dala možnosť precvičiť a čo možno o študentovej kompetencii usúdiť. Plynulý výstup nerozhoduje ani jeden z ostatných. Keďže ide o koncepčnú syntézu bez údajov o účastníkoch, jej prínosom je navrhovaná rozhodovacia pomôcka — spôsob rozdelenia toho, čo robí nástroj a čo musí urobiť študent — a nie dôkaz, že nejaké rozdelenie funguje.

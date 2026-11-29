@@ -11,8 +11,8 @@ audience: [learners]
 confidence: high
 connected_resources: [pause-ai-use-self-examination, student-guide-to-ai]
 translation_of: concepts/cognitive-offloading
-source_updated: "2026-11-22T12:10:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
+updated: "2026-11-29T03:05:00-05:00"
 translation_note: "*Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*"
 contributors: [editor]
 ai_assist:
@@ -229,6 +229,7 @@ Două studii recente dau descărcării un aparat de măsurare. Scala cu 35 de it
 **Descărcarea transferă costul în loc să îl elimine.** [[qu-llm-usage-critical-thinking-task-assessment-2026|Qu și Chen (2026)]] au constatat că utilizarea generativă a unui LLM prevedea un cost perceput al sarcinii mai mare (β = 0,561), nu mai mic, pentru că formularea prompturilor, verificarea și reconcilierea rezultatelor rămân la student. Utilizarea explicativă a lăsat costul neschimbat și a prezis o gândire critică mai ridicată, valoarea sarcinii purtând 56,74% din această asociere.
 
 - **Dependența are nevoie de un criteriu operațional, nu doar de o numărare a frecvenței.** Teoria fundamentată a [[huang-journalism-genai-dependency-grounded-theory-2026|Huang și Ma (2026)]] asupra a 20 de studenți la jurnalism separă dependența instrumentală, cognitivă și afectivă și consideră o dimensiune drept dependență doar când sarcina nu poate continua fără instrument — substituibilitate afectată.
+
 [[hosseini-critical-ai-engagement-framework-2026|Hosseini et al. (2026)]] separă descărcarea cognitivă, delegarea efortului, de descărcarea epistemică, delegarea formării, interpretării sau justificării unei afirmații; în lectura lor, responsabilitatea nu poate fi delegată chiar și atunci când munca epistemică poate fi.
 
 Distincția care ține întrebarea la care se poate răspunde este la nivelul sarcinii, iar [[le-cognitive-offloading-competence-assessment-2026|Le (2026)]] o expune ca trei judecăți separate pe care practica evaluării tinde să le colapseze: dacă produsul poate fi acceptat, ce i-a oferit sarcina studentului ocazia să exerseze și ce se poate infera despre competența studentului. Un rezultat fluent nu hotărăște niciuna dintre celelalte. Deoarece lucrarea este o sinteză conceptuală fără date de la participanți, contribuția ei este ajutorul decizional pe care îl propune — o modalitate de a aloca ce face instrumentul și ce trebuie să facă studentul — și nu dovada că vreo alocare funcționează.

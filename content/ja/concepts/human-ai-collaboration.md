@@ -1,14 +1,14 @@
 ---
 title: 人間とAIの協働
 created: "2026-10-10T22:38:05-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T03:05:00-05:00"
 type: concept
 confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
 translation_of: concepts/human-ai-collaboration
-source_updated: "2026-11-23T09:48:57-05:00"
+source_updated: "2026-11-24T13:05:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -65,6 +65,7 @@ connected_articles: [ai-emotional-alerts-teachers-mathematics-classroom-2026, ai
 - **依存は個人の選択であるだけでなく、集団のプロセスである。** エージェントベースモデルでは、未検証の利用に対する目に見える社会的証明が、検証を0.29から0.002へと崩落させ、過度の依存を0.30から0.52へと押し上げた一方、他者の検証が目に見える場合にはほぼ完全な検証が回復した——学習者が他者の何をしているかを目にするものを変えることは、確認のコストを下げることよりも効果的である([[ai-overreliance-complex-adaptive-system-2026|Biswas (2026)]])。
 
 - **共創カテゴリーは地図全体で最も薄い。** LLMによる創造性と知識生成に関する99件の記録のうち、[[koirala-llm-creativity-knowledge-scoping-2026|Koirala et al. (2026)]]が人間とAIの協働に割り当てたのは**2件**のみで、記述的に読まれたものである。このカテゴリーは優越性も拡張性も確立していない。その内容は、人とシステムが生成し、選択し、確認し、修正する反復的なワークフローと、人間の監督下で相互接続された「AI科学者」の提案である。レビューはこれらの提案を、確立された便益ではなくさらなる研究の根拠として読んでおり、地図の他の部分との対比は示唆に富む。科学的創造性と研究支援(39)、教育における創造性(23)、そして教育学的・技術的革新(23)が支配的である。
+
 このことは、人間とAIの協働を、技術的な構成概念であるのと同じくらい*教育学的*な構成概念にする。すなわち、この連携の価値は、教師が相互作用をどう設計するか、学習者がそれをどう調整するか、そしてシステムが生産的な関与をどう促し、あるいは阻むかによって形づくられる。
 
 ## 協働が研究にどう現れるか

@@ -6,9 +6,9 @@ confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T03:05:00-05:00"
 translation_of: "concepts/human-ai-collaboration"
-source_updated: "2026-11-23T09:48:57-05:00"
+source_updated: "2026-11-24T13:05:00-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
@@ -64,6 +64,7 @@ A tudásbázis bizonyítékai azt mutatják, hogy az ember–MI együttműködé
 - **A támaszkodás populációs folyamat, nem csupán egyéni választás.** Egy ágensalapú modellben az ellenőrizetlen használat látható társas bizonyítéka az ellenőrzést 0,29-ről 0,002-re omlasztotta, a túlzott támaszkodást pedig 0,30-ról 0,52-re emelte, míg a látható társas ellenőrzés csaknem teljes ellenőrzést állított vissza — annak megváltoztatása, amit a tanulók másoktól látnak, felülmúlja az ellenőrzési költségek csökkentését ([[ai-overreliance-complex-adaptive-system-2026|Biswas (2026)]]).
 
 - **A társalkotás kategóriája a legvékonyabb az egész térképen.** A nagy nyelvi modellekkel folytatott kreativitásról és tudástermelésről szóló 99 rekord közül [[koirala-llm-creativity-knowledge-scoping-2026|Koirala és mtsai. (2026)]] mindössze **kettőt** rendelnek az ember–MI együttműködéshez, leíró jelleggel olvasva; a kategória sem fölényt, sem skálázhatóságot nem igazol. Tartalmát iteratív munkafolyamatok adják, amelyekben emberek és rendszerek generálnak, válogatnak, ellenőriznek és átdolgoznak, valamint egymással összekapcsolt „MI-tudósokra“ tett javaslatok emberi felügyelet mellett. Az áttekintés e javaslatokat a további kutatás indokaként, nem pedig igazolt haszonként olvassa, és a térkép többi részével való ellentét tanulságos: a tudományos kreativitás és a kutatástámogatás (39), az oktatási kreativitás (23), valamint a pedagógiai és technológiai innováció (23) dominál.
+
 Ez az ember–MI együttműködést *pedagógiai* konstrukcióvá teszi épp annyira, mint technikaivá: a partnerség értékét az alakítja, hogyan tervezik a tanárok az interakciót, hogyan szabályozzák a tanulók, és hogyan hívja vagy bátortalanítja el a rendszer a produktív elköteleződést.
 
 ## Hogyan jelenik meg az ember–MI együttműködés a kutatásban

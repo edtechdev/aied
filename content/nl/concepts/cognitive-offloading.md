@@ -11,8 +11,8 @@ audience: [learners]
 confidence: high
 connected_resources: [pause-ai-use-self-examination, student-guide-to-ai]
 translation_of: concepts/cognitive-offloading
-source_updated: "2026-11-22T12:10:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
+updated: "2026-11-29T03:05:00-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -225,6 +225,7 @@ Bewijs op profielniveau scherpt dat onderscheid aan: onder 530 medische bachelor
 **Offloading verplaatst de kosten in plaats van ze weg te nemen.** [[qu-llm-usage-critical-thinking-task-assessment-2026|Qu en Chen (2026)]] vonden dat generatief gebruik van een LLM een hogere ervaren taaklast voorspelde (β = 0,561) in plaats van een lagere, omdat prompten, controleren en het met elkaar verzoenen van output allemaal bij de student blijven. Verklarend gebruik liet de kosten onveranderd en voorspelde hoger kritisch denken, waarbij taakwaarde 56,74% van dat verband droeg.
 
 - **Afhankelijkheid vraagt om een operationeel criterium, niet alleen om een frequentietelling.** De grounded theory van [[huang-journalism-genai-dependency-grounded-theory-2026|Huang en Ma (2026)]] over 20 journalistiekstudenten onderscheidt instrumentele, cognitieve en affectieve afhankelijkheid en rekent een dimensie pas als afhankelijkheid wanneer de taak zonder het hulpmiddel niet kan doorgaan — verminderde vervangbaarheid.
+
 [[hosseini-critical-ai-engagement-framework-2026|Hosseini et al. (2026)]] onderscheiden cognitieve offloading, het delegeren van inspanning, van epistemische offloading, het delegeren van de vorming, interpretatie of rechtvaardiging van een bewering; in hun analyse kan verantwoording niet worden gedelegeerd, ook wanneer het epistemische werk dat wel kan.
 
 Het onderscheid dat de vraag beantwoordbaar houdt, ligt op taakniveau, en [[le-cognitive-offloading-competence-assessment-2026|Le (2026)]] zet het uiteen als drie afzonderlijke oordelen die de beoordelingspraktijk doorgaans samenvalt: of het product mag worden aanvaard, wat de taak de student de kans gaf te oefenen, en wat er over de competentie van de student mag worden afgeleid. Een vloeiende output beslecht geen van de andere. Omdat het artikel een conceptuele synthese is zonder deelnemersdata, is de bijdrage het beslismiddel dat het voorstelt — een manier om te verdelen wat het hulpmiddel doet en wat de student moet doen — en niet het bewijs dat een verdeling werkt.

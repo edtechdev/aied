@@ -10,9 +10,9 @@ page_kind: [evaluation]
 confidence: high
 connected_faqs: [research-gaps-aied, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, research-methods-aied]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:55:00-05:00"
 translation_of: "concepts/limitations-in-aied-research"
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-11-24T10:25:00-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
@@ -75,6 +75,7 @@ Stránka [[research-methods-aied|výzkumných metod]] znalostní báze podrobně
 - **Chybí design se třemi podmínkami.** Napříč dvanácti přezkoumanými studiemi GenAI žádná neměřila asistovaný výkon spolu s okamžitým i odloženým testem bez AI s ověřeným vyloučením, takže zisky z asistence se nikdy nevážou na udržení ([[wei-assisted-performance-unaided-retention-2026|Wei (2026)]]).
 
 - **Mezery ve vykazování jsou dost velké na to, aby se daly kvantifikovat.** Při kódování názvů a abstraktů 170 prací o agentní AI ve vzdělávání považuje [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al. (2026)]] každé „neuvedeno“ za mezeru ve vykazování, nikoli za prokázanou mezeru v designu: 60,0 % neuvádí žádnou úroveň vzdělávání a 23,5 % žádnou doménu. Mezi empirickými abstrakty chybí u 81,5 % velikost vzorku a u 71,8 % velikost efektu. Pouze 19 prací (11,2 %) používá srovnávací skupinu. Vyhledávání použilo jednu databázi (Scopus), anglickojazyčné publikace z let 2022 až 2026 a vyloučilo sekundární studie, aby se zabránilo dvojímu započítání.
+
 **Provozuschopnost je třída výsledku, ne úvod.** Pilot se dvěma kohortami simulovaného pacienta prostřednictvím AI získal 19 z 72 pozvaných studentů (26 %), dokončil všechna setkání a průzkumy (100 %) a žádné sezení neskončilo technickým selháním — skutečné výsledky, avšak výsledky provozuschopnosti a přijatelnosti byly definovány až po sběru dat a žádná kritéria pro postup nebyly předem stanoveny ([[tischkau-ai-simulated-patient-formats-2026|Tischkau et al. (2026)]]). Míra dokončení je informativní jen vůči kritériím stanoveným předem; jinak jsou „běželo to“ a „fungovalo to“ stejná věta.
 
 ## Problém rychlosti: AI se vyvíjí rychleji než zjištění

@@ -6,9 +6,9 @@ confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T03:05:00-05:00"
 translation_of: "concepts/human-ai-collaboration"
-source_updated: "2026-11-23T09:48:57-05:00"
+source_updated: "2026-11-24T13:05:00-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
@@ -65,6 +65,7 @@ Důkazy ve znalostní bázi ukazují, že spolupráce člověka s AI je oboustra
 - **Spoléhání je populační proces, nejen individuální volba.** V agentním modelu viditelný sociální důkaz neověřeného používání zhroutil ověřování z 0,29 na 0,002 a zvedl nadměrnou závislost z 0,30 na 0,52, zatímco viditelné ověřování vrstevníky obnovilo téměř úplné ověřování — změna toho, co studující vidí druhé dělat, poráží snižování nákladů na kontrolu ([[ai-overreliance-complex-adaptive-system-2026|Biswas (2026)]]).
 
 - **Kategorie spoluutváření je v celé mapě nejtenčí.** Napříč 99 záznamy o kreativitě a generování znalostí s LLM přiřazují [[koirala-llm-creativity-knowledge-scoping-2026|Koirala et al. (2026)]] jen **dva** ke spolupráci člověka s AI, a to popisně; kategorie neprokazuje ani převahu, ani škálovatelnost. Jejím obsahem jsou iterativní pracovní postupy, v nichž lidé a systémy generují, vybírají, kontrolují a revidují, plus návrhy na vzájemně propojené „AI vědce“ pod lidským dohledem. Přehled čte tyto návrhy jako odůvodnění dalšího výzkumu, nikoli jako prokázaný přínos, a kontrast se zbytkem mapy je poučný: dominují vědecká kreativita a podpora výzkumu (39), kreativita ve vzdělávání (23) a pedagogické a technologické inovace (23).
+
 To činí ze spolupráce člověka s AI stejně tak *pedagogický* konstrukt jako technický: hodnotu partnerství utváří to, jak učitelé navrhují interakci, jak ji studující regulují a jak systém vyzývá k produktivní angažovanosti, nebo ji odrazuje.
 ## Jak se spolupráce člověka s AI objevuje ve výzkumu
 

@@ -1,7 +1,7 @@
 ---
 title: 인지 부하 외주화
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T03:05:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -12,7 +12,7 @@ connected_faqs: [top-10-findings-ai-education-instructors, does-ai-help-students
 confidence: high
 connected_resources: [pause-ai-use-self-examination, student-guide-to-ai]
 translation_of: concepts/cognitive-offloading
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -229,6 +229,7 @@ connected_podcasts: [cognitive-offloading-and-surrender]
 **외주화는 비용을 없애는 것이 아니라 전가한다.** [[qu-llm-usage-critical-thinking-task-assessment-2026|Qu and Chen (2026)]]은 LLM의 생성적 사용이 지각된 과제 비용을 낮추기보다 높인다는 것(β = 0.561)을 발견했습니다. 프롬프트 작성, 확인, 출력 조정이 모두 학생에게 남기 때문입니다. 설명적 사용은 비용을 변화시키지 않았고 더 높은 비판적 사고를 예측했으며, 그 연관의 56.74%는 과제 가치가 담당했습니다.
 
 - **의존에는 빈도 집계가 아니라 조작적 기준이 필요하다.** 언론학 전공 학생 20명을 대상으로 한 [[huang-journalism-genai-dependency-grounded-theory-2026|Huang and Ma(2026)]]의 근거이론 연구는 도구적·인지적·정서적 의존을 구분하고, 도구 없이는 과제가 진행될 수 없을 때 — 즉 대체 가능성이 훼손되었을 때 — 에만 해당 차원을 의존으로 간주합니다.
+
 [[hosseini-critical-ai-engagement-framework-2026|Hosseini 등(2026)]]은 노력을 위임하는 인지적 외주화와 주장의 형성·해석·정당화를 위임하는 인식론적 외주화를 구분합니다. 그들의 설명에서 인식론적 작업은 위임할 수 있어도 책무성은 위임할 수 없습니다.
 
 이 질문을 답할 수 있는 것으로 유지하는 구분은 과제 수준에 있으며, [[le-cognitive-offloading-competence-assessment-2026|Le(2026)]]는 이를 평가 실무가 흔히 하나로 뭉개는 세 가지 별개의 판단으로 정리합니다. 산출물을 수용해도 되는지, 그 과제가 학습자에게 무엇을 연습할 기회를 주었는지, 학습자의 역량에 대해 무엇을 추론해도 되는지입니다. 유창한 산출물은 나머지 어느 것도 결정하지 않습니다. 이 논문은 참가자 데이터가 없는 개념적 종합이므로, 그 기여는 어떤 배분이 작동한다는 증거가 아니라 제안하는 의사결정 보조 도구 — 도구가 무엇을 하고 학습자가 무엇을 해야 하는지를 배분하는 방법 — 에 있습니다.

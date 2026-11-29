@@ -10,9 +10,9 @@ page_kind: [evaluation]
 confidence: high
 connected_faqs: [research-gaps-aied, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, research-methods-aied]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:55:00-05:00"
 translation_of: "concepts/limitations-in-aied-research"
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-11-24T10:25:00-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
@@ -75,6 +75,7 @@ Stránka o [[research-methods-aied|výskumných metódach]] v tejto vedomostnej 
 - **Chýba dizajn s tromi podmienkami.** Naprieč dvanástimi prehodnotenými štúdiami GenAI žiadna nemerala asistovaný výkon spolu s okamžitým aj odloženým testom bez AI s overeným vylúčením, takže zisky z asistencie sa nikdy nespájajú s udržaním ([[wei-assisted-performance-unaided-retention-2026|Wei (2026)]]).
 
 - **Medzery v reportovaní sú dosť veľké na to, aby sa dali kvantifikovať.** Pri kódovaní názvov a abstraktov 170 prác o agentovej AI vo vzdelávaní [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman a spol. (2026)]] považujú každé „neuvedené” za medzeru v reportovaní, nie za preukázanú medzeru v dizajne: 60,0 % neuvádza žiadnu vzdelávaciu úroveň a 23,5 % neuvádza žiadnu oblasť. Medzi empirickými abstraktmi 81,5 % vynecháva veľkosť vzorky a 71,8 % veľkosť efektu. Iba 19 prác (11,2 %) používa porovnávaciu skupinu. Vyhľadávanie použilo jednu databázu (Scopus), anglickojazyčné publikácie z rokov 2022 až 2026 a vylúčilo sekundárne štúdie, aby sa vyhlo dvojitému počítaniu.
+
 **Spustiteľnosť je trieda výsledku, nie úvod.** Pilot s dvoma kohortami simulovaného pacienta generovaného AI nabelal 19 z 72 pozvaných študentov (26 %), dokončil každé stretnutie a prieskum (100 %) a žiadnu reláciu neukončil technické zlyhanie — skutočné výsledky, ale výsledky spustiteľnosti a prijateľnosti boli definované až po zbere a žiadne kritériá postupu boli stanovené vopred ([[tischkau-ai-simulated-patient-formats-2026|Tischkau a spol. (2026)]]). Miera dokončenia je informatívna len voči vopred stanoveným kritériám; inak sú „zapadlo to“ a „fungovalo to“ istou vetou.
 
 ## Problém rýchlosti: AI sa vyvíja rýchlejšie ako zistenia
