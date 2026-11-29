@@ -123,6 +123,8 @@ Distrust the feeling that the prose reads well. Novices asked to explain LLM-gen
 
 **"A detector backs up the policy."** On the evidence above, a detector score fails the standard an integrity case requires, the human-versus-AI split does not hold for work made with AI, and the regime costs you the [[trust|trust]] you need for students to disclose anything.
 
+The habit being asked for is measurable, which helps when a student insists they are careful. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] found that adults scoring higher on critical thinking in AI use verified more often and by more routes, and judged claims in a chatbot fact-checking task more accurately, with the widest gap where the tool offered no usable evidence. Carefulness in their data is what someone does with an unsupported answer, not what they say about checking.
+
 ## What will come back at you
 
 **"They can just do it for the grade."** Partly true, so grade materials the AI cannot produce on a student's behalf. A specification written before the first prompt, a prediction recorded before the artifact runs, a source list checked against the record, a stated domain reason for rejection: each requires the student to hold a position the generator cannot supply. A fabricated reason is as visible as a fabricated citation. Where a student has no domain knowledge to check against, verification is theater and no rubric rescues it, which is an argument for teaching the content first.
