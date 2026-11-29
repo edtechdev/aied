@@ -1,7 +1,7 @@
 ---
 title: "जनरेटिव-AI"
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T13:13:17-05:00"
+updated: "2026-11-29T15:51:56-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 technology: [intelligent-tutoring, llm, prompt-engineering, rag]
@@ -58,9 +58,9 @@ connected_articles: [genai-learning-motivation-meta-analysis-2026, typology-gene
 
 शिक्षक उपकरण उपयोग की एक गणना दिखाती है कि ध्यान उत्पादन पर केंद्रित है निर्देश पर नहीं: छह में से नौ देशों के 211 शिक्षकों द्वारा नामित 50 उपकरणों में लगभग आधे चित्र, ऑडियो, वीडियो और प्रस्तुति उपकरण थे, जबकि ट्यूटरिंग और चैटबॉट उपकरण सबसे छोटी शिक्षण-मुँह वाली समूह बनाते थे ([[typology-generative-ai-tools-education-2026|बॉवर, टॉरिंगटन और लाई (2026)]])।
 
-80+ लेखों के साथ, जनरेटिव-AI ज्ञानकोष का सबसे बड़ा प्रौद्योगिकी धाग है। इसके 394 अध्ययनों में अनिर्दिष्ट संस्करण वाला ChatGPT 94 में, ChatGPT-3/3.5 परिवार 66 में और ChatGPT-4 परिवार 52 में आया, इसलिए कई रिपोर्ट की गई क्षमताएँ उन मॉडल पीढ़ियों का वर्णन करती हैं जो अब प्रतिस्थापित हो चुकी हैं ([[mapping-genai-higher-ed-scoping-review|Lin et al. (2026)]])। शोध प्रभावशीलता अध्यायनों ([[genai-meta-analysis-programming-learning|मेटा-विश्लेषण]]), सुरक्षा चिंताओं ([[hazra-safetutors-pedagogical-safety-2026|ट्यूटर हानियाँ]], [[eduguard-safe-rag-llm-tutor|गार्डरेलिंग]]) और डिज़ाइन सिद्धांतों ([[instructional-guidance-genai-learning|निर्देशात्मक मार्गदर्शन]]) में फैला है।
-
 ## ज्ञानकोष की जनरेटिव-AI कवरेज
+
+80+ लेखों के साथ, जनरेटिव-AI ज्ञानकोष का सबसे बड़ा प्रौद्योगिकी धाग है। इसके 394 अध्ययनों में अनिर्दिष्ट संस्करण वाला ChatGPT 94 में, ChatGPT-3/3.5 परिवार 66 में और ChatGPT-4 परिवार 52 में आया, इसलिए कई रिपोर्ट की गई क्षमताएँ उन मॉडल पीढ़ियों का वर्णन करती हैं जो अब प्रतिस्थापित हो चुकी हैं ([[mapping-genai-higher-ed-scoping-review|Lin et al. (2026)]])। शोध प्रभावशीलता अध्यायनों ([[genai-meta-analysis-programming-learning|मेटा-विश्लेषण]]), सुरक्षा चिंताओं ([[hazra-safetutors-pedagogical-safety-2026|ट्यूटर हानियाँ]], [[eduguard-safe-rag-llm-tutor|गार्डरेलिंग]]) और डिज़ाइन सिद्धांतों ([[instructional-guidance-genai-learning|निर्देशात्मक मार्गदर्शन]]) में फैला है।
 
 22 अध्ययनों का तीन-स्तरीय मेटा-विश्लेषण पाता है कि जनरेटिव-AI-सहायित समस्या-आधारित और [[project-based-learning|परियोजना-आधारित शिक्षा]] शिक्षार्थी-आंतरिक परिणामों पर बड़ा संचित प्रभाव उत्पन्न करती है (g = 0.819), हालाँकि PET-PEESE सुधार उसे g = 0.378 तक घटा देता है; एम्बेडिंग भी मायने रखती थी, सामान्य चैटबॉट g = 0.970 पर संचित हुए जबकि अनुकूलित या API प्रणालियाँ g = 0.455 पर ([[chen-pbl-pjbl-genai-meta-analysis-2026|Chen (2026)]])।
 
