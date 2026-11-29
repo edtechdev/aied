@@ -7,58 +7,18 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-11-29
-**Total backlog:** 15 articles awaiting ingest · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 0 articles awaiting ingest · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
-### Identified 2026-11-29 (weekly journal scan)
-
-Three relevant items from the 2026-11-22..29 window that were not ingested this run. All three
-are open access and their landing pages serve full text; they were backlogged to keep the batch
-bounded.
-
-- **Evolving role of educators in higher education: an interview study on three perspectives** — Krebs, Ivanjek & Steinmaurer, *IJETHE* 23:68. Open access; 20 semi-structured interviews, inductive reflexive thematic analysis. https://doi.org/10.1186/s41239-026-00642-5
-- **Enhancing domain adaptation of LLM via model composition in solving medical exam questions** — Liang, Zou, Xie & Wang, *CAEAI* 11, Article 100638. Open access; MedCALM composition framework, a model-engineering paper with no learner outcome. https://doi.org/10.1016/j.caeai.2026.100638
-- **A socio-technical framework for educational excellence: Empirical validation of artificial intelligence and Jidoka integration in accounting pedagogy within emerging financial markets** — *CAEAI* 11, Article 100647. Open access; cross-sectional SEM, 345 participants, data collected 2021 (pre-generative-AI). https://doi.org/10.1016/j.caeai.2026.100647
-
-
-### Identified 2026-11-25 (daily scan)
-
-Eleven in-scope candidates from the 2026-11-22..25 window. Four need a PDF or a
-non-blocking host; seven were open and simply not reached inside the 20-article cap.
-
-- **Generating Personalized Viva Questions from Students' Own Assignments with Artificial Intelligence and Bloom's Revised Taxonomy** — Islam, Datta & Chowdhury, *Education Sciences* 16(12), 2007. MDPI early-access version: abstract only.
-  - https://doi.org/10.3390/educsci16122007
-- **Enhancing Students' AI Prompt-Engineering Skills and Learning Effectiveness: An Integrated Perspective of AI Readiness and ARCS-Based Learning Motivation** — Lin, Wang & Chen, *Journal of Educational Computing Research*. SAGE paywall; abstract only.
-  - https://doi.org/10.1177/07356331261508423
-- **A framework for integrating generative AI into regional anatomy education: evaluation of learning outcomes and student experiences** — Ren et al., *BMC Medical Education*.
-  - https://doi.org/10.1186/s12909-026-10927-y
-- **Evaluation of ChatGPT-assisted problem-based learning in undergraduate emergency medicine education: a self-controlled study** — Cheng et al., *BMC Medical Education*.
-  - https://doi.org/10.1186/s12909-026-10911-6
-- **From dyad to triad: human–AI collaboration and the changing roles of teachers and learners in formal education** — Conrad, *Frontiers in Education*.
-  - https://doi.org/10.3389/feduc.2026.2009337
-- **Responsibility drift in AI-assisted scholarship: a systemic hypothesis and its implications for researcher AI literacy** — Serpil, *Frontiers in Education*.
-  - https://doi.org/10.3389/feduc.2026.2002658
-- **A Training Model Framework to Professional Development for Teachers: A Cross-National DigCompEdu Reloaded Approach** — Moreira & Dias-Trindade, *Education Sciences* 16(12), 2006.
-  - https://doi.org/10.3390/educsci16122006
-- **From "I found nothing" to "This is novel": AI literacy and the epistemology of novelty assessment** — Bellingham & Alrofiai, *Frontiers in Education*.
-  - https://doi.org/10.3389/feduc.2026.2015782
-
-
-### Identified 2026-11-26 (daily scan) — resolved
-
-All candidates from this window were followed up: nine were ingested as pages, Umar and Li (2026) is now ingested, and the academic LLM hosting workshop report was set aside as Tier 3 adjacent research. Nothing remains awaiting action here.
-
-### Identified 2026-11-27 (daily scan)
-
-- **Development and initial psychometric evaluation of the artificial intelligence literacy scale for medical students (AIL-MS): A mixed-methods cross-sectional study** — Feng Chen et al., *BMC Medical Education*. Full text was not retrievable at discovery (publisher PDF endpoint 404); the user supplied the Article in Press PDF on 2026-11-27 and it was **INGESTED** as `content/en/articles/chen-ail-ms-medical-students-2026.md`.
-  - https://doi.org/10.1186/s12909-026-10936-x
-- **Initiatives, outcomes, benefits, and challenges of integrating artificial intelligence in Ethiopian education** — *Discover Education*. Open access; ranked below the ingest cut.
-  - https://doi.org/10.1007/s44217-026-02470-1
-- **Faculty psychological readiness for responsible AI integration in higher education: perceived policy support, teaching engagement, teaching innovation, and professional practice** — *Frontiers in Psychology*. Open access; ranked below the ingest cut.
-  - https://doi.org/10.3389/fpsyg.2026.2002882
-- **AI, Bias, and Inclusion: A Two-Phase Mixed-Methods Study of Gender Bias, Awareness, and Trust in Artificial Intelligence** — arXiv 2611.32869. Open; ranked below the ingest cut.
-  - https://arxiv.org/abs/2611.32869
+Nothing is awaiting a full text as of 2026-11-29. Resolved by ingestion that day:
+`krebs-educator-roles-higher-education-interviews-2026`,
+`bellingham-novelty-assessment-ai-literacy-2026`,
+`conrad-dyad-triad-human-ai-collaboration-2026`,
+`islam-personalized-viva-questions-blooms-taxonomy-2026`,
+`cheng-chatgpt-problem-based-learning-emergency-medicine-2026`,
+`ren-generative-ai-regional-anatomy-framework-2026`; the AIL-MS entry had been ingested earlier as
+`chen-ail-ms-medical-students-2026`.
 
 ## Backlog cleared — 2026-11-23
 

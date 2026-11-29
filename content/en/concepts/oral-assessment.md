@@ -1,7 +1,7 @@
 ---
 title: Oral Assessment
 created: "2026-09-23T08:35:38-04:00"
-updated: "2026-11-29T08:05:00-05:00"
+updated: "2026-11-29T09:15:00-05:00"
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale]
 type: concept
 connected_resources: [code-viva]
@@ -19,6 +19,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash
     role: drafting
     date: "2026-09-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, assessment, authentic-assessment, assessment-validity, academic-integrity, automated-assessment, ai-detection, speech-and-voice-technologies, multimodal, anxiety-and-stress, feedback, higher-ed]
 connected_articles: [ai-second-language-listening-speaking-assessment-2025, corbin-ai-glasses-wearable-ai-assessment-2026, fenton-oral-exams-ai-authentic-assessment-2025, asynchronous-oral-assessment-2026, ai-supported-oral-assessment-tvet-2026, aivaluate-anxiety-assessment-2026, code-review-genai-cs1, multimodal-embodied-cognition-oral-explanations-2026, socratic-tests-conversational-assessment, tool-invariant-framework-agentic-ai, ai-standardized-patient-scaffolding-medical-2026, pgr-students-genai-uses-qualitative-2026, computing-assessment-genai-workshop-report-2026, assessment-feedback-trilemma-model-2026, onodipe-enhance-not-replace-ai-classroom-2026, deng-certification-consultation-university-teaching-2026, webb-davies-voice-first-written-assessment-2026, challen-conversational-assessment-chat-exams-2026]
@@ -66,6 +70,8 @@ A rehearsal format belongs in this inventory: in AIView, 31 computing students a
 **Sampled probing, not full coverage.** Deng (2026) proposes examining a random draw from a student's own submitted work face to face, under four credibility conditions: more than one prober, recorded and auditable sessions, an appeal route, and a consultant who is not the certifier ([[deng-certification-consultation-university-teaching-2026|Deng, 2026]]). The design is argued rather than tested, but it meets the contact-hour wall by sampling rather than examining everything.
 
 Interaction format decides what an AI-mediated speaking task can certify. The Duolingo English Test's dialogue tasks, 713 of them in the pilot, required answer selection rather than reactive talk, which the reviewers argue misaligns the cognitive demands of the task with the construct the test claims to measure ([[ai-second-language-listening-speaking-assessment-2025|Goh & Aryadoust (2025)]]).
+
+The preparation cost that makes vivas rare is not fixed. A design-science study generated ten questions per student from that student's own submission, sequenced by Bloom's level and reviewed by the lecturer before delivery, on a baseline of 83 records and a 15-student pilot ([[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam et al., 2026]]). Feasibility is what the pilot shows: questions were edited by the lecturer before use and the study reports no independent rating of their quality, so drafting cost falls while assessment quality stays untested.
 
 ## Anxiety, bias, and who the format disadvantages
 

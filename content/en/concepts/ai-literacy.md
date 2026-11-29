@@ -1,7 +1,7 @@
 ---
 title: AI Literacy
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-28T21:50:00-05:00"
+updated: "2026-11-29T09:15:00-05:00"
 type: concept
 foundations: [academic-integrity, ai-education, ai-literacy, educational-development]
 technology: [generative-ai, llm]
@@ -11,6 +11,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-11-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-29"
     agent: hermes-agent
 connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence, faculty-ai-competencies, addressing-common-misconceptions-ai-education, ai-guidance-children-under-13, verify-ai-output]
 connected_podcasts: [ai-literacy-output-versus-system, performance-illusion]
@@ -83,6 +87,8 @@ Disciplinary verification raises the same bar further. [[vega-baudrit-genai-univ
 **The dimension set depends on who is being taught.** [[feng-ai-literacy-psychological-dimensions-2026|Feng and Carolus (2026)]] screened 2642 records down to 58 school-education studies and found three constructs under one name: six dimensions for teachers, eight for students, and a decision-oriented set for administrators. AI knowledge and skills, ethics and societal implications, generative-AI competency and a psychological dimension are shared across all three. The psychological dimension splits into cognitive elements — reasoning in 20 studies, [[metacognition|metacognition]] in 8, cognitive readiness in 7 — and non-cognitive ones, with attitudes in 16, [[self-efficacy|self-efficacy]] in 9, motivation in 9 and emotional readiness in 6.
 
 A recent moderated mediation gives that development claim a mechanism. [[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan, Fang and Zou]] surveyed 421 undergraduates and found that [[feedback|feedback]] literacy carried 71.98% of the association between GenAI use and self-reported critical thinking, with the direct path going non-significant once the mediator entered. Reflective thinking moderated the structure: at high reflection the effect ran almost entirely through [[feedback-literacy|feedback literacy]], while at low reflection use was directly associated with critical thinking — the pattern a skills-only account would misinterpret as benefit.
+
+Calibration has a second object: not only how far to trust an output, but what an absence of evidence warrants. A novelty verdict — "I found no previous work making this argument; it appears novel" — bundles a search, a comparison, and an inference from non-detection, and the three can fail independently, so the same sentence can be well calibrated about the search and badly calibrated about the claim ([[bellingham-novelty-assessment-ai-literacy-2026|Bellingham & Alrofiai, 2026]]). The discipline they derive is claim calibration, search more or claim less, which turns a prompting skill into a judgment about what the inquiry behind an answer can support.
 
 ## How AI literacy is developed
 

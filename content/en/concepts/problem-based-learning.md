@@ -1,7 +1,7 @@
 ---
 title: Problem-Based Learning
 created: "2026-08-20T06:55:00-04:00"
-updated: "2026-11-24T08:15:00-05:00"
+updated: "2026-11-29T09:15:00-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [active-learning, collaborative-learning, scaffolding]
@@ -13,6 +13,11 @@ reviewed_by: [editor]
 connected_concepts: [project-based-learning, case-based-learning, active-learning, collaborative-learning, scaffolding, critical-thinking, metacognition, cognitive-offloading, authentic-assessment, generative-ai, ai-literacy, medical-education, engineering-education, higher-ed, productive-failure]
 connected_articles: [chen-pbl-pjbl-genai-meta-analysis-2026, pbl-structural-conditions-ai-2026, educators-engagement-ai-pbl-review-2026, genai-simulate-patient-history-pbl-2026, learn-framework-responsible-genai-pbl-2026, ai-enhanced-pbl-chatgpt-scaffolding-2026, pbl-biomedical-engineering-genai-2026, ai-pbl-computational-thinking-2026, genai-counter-learner-groupthink-2025, dai-chatbots-problem-posing-primary-2026, jiang-chatgpt-inquiry-steam-review-2026, kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, genai-scenario-based-healthcare-education-2026, chen-osman-preservice-physics-tpack-ctd-pbl-2026, facilitator-vs-ai-mediated-pbl-pharmacology-2026]
 connected_faqs: [ai-help-hurt-collaborative-learning]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-29"
+    agent: hermes-agent
 ---
 
 > **Problem-based learning (PBL)** — a learner-centered pedagogy in which students acquire knowledge and skills by working to understand and resolve a realistic, often ill-structured problem, with a facilitator guiding inquiry rather than delivering instruction. In the AI era, PBL's structural features — problem-driven inquiry, [[collaborative-learning|collaborative knowledge construction]], facilitation over instruction, and [[reflection|metacognitive reflection]] — have emerged as the same conditions under which [[generative-ai|generative AI]] integration becomes educationally productive rather than substitutive.
@@ -52,6 +57,8 @@ The three-level meta-analysis that pools GenAI-supported PBL with project-based 
 - **Staged withdrawal turns the final choice into a judgment task.** In [[abril-jimenez-human-centred-engineering-genai-2026|Abril-Jimenez et al. (2026)]], 105 second-year engineering students used GenAI to explore a problem and build prototypes, then selected a solution with the tools deliberately restricted and criteria set in advance. The authors credit that restriction, not the tool, with the critical evaluation.
 
 - **AI can carry the tutor's knowledge delivery but not the social regulation of group learning.** In a four-week pharmacology quasi-experiment, [[facilitator-vs-ai-mediated-pbl-pharmacology-2026|Shetty & Rao (2026)]] found AI-mediated PBL matched facilitator-led academic gains (between-group p = 0.474), while facilitator-led groups retained advantages in group dynamics (26.51 vs 24.74, p = 0.035) and critical thinking (14.75 vs 13.09, p < 0.001).
+
+Exam-score evidence now sits beside those design arguments, in a design that cannot isolate the AI. In a self-controlled study of 121 fourth-year emergency medicine students, final-exam scores across two teaching phases were 68.97 with ChatGPT-assisted PBL against 60.23 before it, a mean difference of 8.74 (95% CI 7.16–10.31), and the pass rate rose from 55.4% to 78.5% ([[cheng-chatgpt-problem-based-learning-emergency-medicine-2026|Cheng et al., 2026]]). The authors are explicit that PBL and ChatGPT entered together, in a fixed order, on different topics, so the gain attaches to the whole condition rather than to the model.
 
 ## PBL vs. related pedagogies
 

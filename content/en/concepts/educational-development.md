@@ -2,11 +2,15 @@
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 title: Educational Development
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-11-29T09:15:00-05:00"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-11-18"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-29"
     agent: hermes-agent
 connected_faqs: [ai-save-instructor-time, faculty-ai-competencies, faculty-development-ai]
 connected_podcasts: [orchestrators-not-sages]
@@ -138,6 +142,9 @@ Participation and substance can move in opposite directions, and the reason is s
 **The setting changes the shape of the development, not the need for it.** In medical education, an AI residency treats faculty development and co-learning as the mechanism rather than an add-on ([[bursic-ai-residency-education-curriculum-2026|Bursic et al.]]). A review of 86 early-childhood resources identifies educator development as one of its four themes ([[early-childhood-ai-holistic-competencies-review-2026|the review]]). CTE renewal reaches for faculty development once curriculum change exposes a capability gap ([[wang-legacy-curriculum-ai-cte-renewal-2026|Wang]]). And among 146 teachers, engagement in professional development mediated the link between motivation and intended GenAI use ([[yuan-teacher-need-satisfaction-genai-2026|Yuan et al.]]).
 
 A worked example of the cohort model comes from a university library. [[jordan-faculty-ai-oer-creation-2025|Jordan et al. (2025)]] paid seven faculty stipends for an eight-week program that combined four weeks of instruction, independent project development and peer feedback, grounded in Knowles's adult learning principles and the CLEAR prompt framework. The gains were modest in AI familiarity and larger in OER familiarity, and the authors treat the stipend and the union agreement that let adjuncts be paid as part of the intervention rather than as administration.
+
+Educators route around professional development they read as a tool update. In the same interviews with educators, students, and educational developers, the AI training that drew resistance was the technical walkthrough. What participants described as usable was support tied to their own subject and to decisions they already make, and uptake was bounded by workload and by a research-reward culture that treats teaching development as optional ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). That moves the uptake problem from a skills deficit to an incentive problem, which no amount of workshop content fixes.
+
 ## Common Misconceptions
 
 **"A skills workshop is the intervention educational development needs."** Readiness is a sociotechnical alignment problem, not an individual deficit, which is why a standalone "AI workshop" falls short of the need it addresses. A program that worked the question directly was a **six-week summer institute** taking ten faculty from Education, Health Sciences, Business and other programs through identity-level work. Duration and cohort are not incidental to that design; they are what distinguishes it from a feature tour.

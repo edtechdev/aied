@@ -1,7 +1,7 @@
 ---
 title: Human AI Collaboration
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-11-24T13:05:00-05:00"
+updated: "2026-11-29T09:15:00-05:00"
 type: concept
 confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
@@ -10,6 +10,11 @@ pedagogy: [student-ai-interaction]
 reviewed_by: [editor]
 connected_concepts: [pedagogical-partnerships, community-of-inquiry, student-ai-interaction, generative-ai, ai-literacy, llm, scaffolding, intelligent-tutoring, teacher-role, higher-ed, k-12, cognitive-offloading, student-experience, metacognition, self-regulated-learning, creativity, chemistry-education, biology-education, human-in-the-loop-ai, agentic-ai, productive-failure]
 connected_articles: [ai-emotional-alerts-teachers-mathematics-classroom-2026, ai-integration-instructional-design-collaboratory-2026, ai-overreliance-complex-adaptive-system-2026, ai-standardized-patient-scaffolding-medical-2026, bjet-many-hands-make-light-work-2026, bounded-reliance-ai-writing-feedback-2026, choi-teacher-ai-interaction-lesson-design-2026, conversational-ai-agents-umbrella-review-2026, dang-human-ai-collaboration-competency-2026, ethics-training-agents-group-ethics-discussion-2026, generative-ai-mediational-agent-sociocultural-2026, haiml-human-centered-ai-metacognitive-model-2026, hao-human-ai-collaborative-problem-solving-cognition, hong-authorship-legitimation-deficit-human-ai-co-creation-2026, human-ai-collaboration-academic-writing-2026, humburg-scistory-ai-supported-inquiry-science-learning-games-2025, iqbal-human-genai-support-essay-revision-2026, kuhail-great-debaters-ai-facilitators-2026, liao-role-adaptive-ai-companion-book-talk-2026, lu-ai-mediated-feedback-feedbackwriter-rct-2026, niari-ai-pedagogical-mediator-collaborative-learning, nixon-social-cost-ai-teammate-2026, ojeda-ramirez-community-based-ai-learning, oppenheimer-llms-collaborative-learning-partners-2026, principal-trait-analysis-human-ai-skills-2026, reichert-human-centered-llm-chatbot-design-teachers-2026, robinson-lesson-study-dialogic-engagement-ai-2026, scan-framework-task-assignment-generative-ai-2025, spritz-ai-disciplinary-mediation-student-teams-2026, student-mental-models-genai, substitution-to-scaffolding-ai-harm-cycle-2026, sun-student-genai-entanglement-literacy-demands-2026, talebzadeh-ai-group-activity-roles-2026, tang-chatbots-learning-design-2026, teacher-ai-collaboration-work-engagement-2026, think-first-chatgpt-later-2026, tuo-armada-multi-agent-debate-overreliance-2026, wang-agentic-translation-education-2026, wang-genai-novice-learner-learning-by-teaching-2026, wang-teacher-ai-co-design-review-2026, wang-tutor-copilot-human-ai-live-tutoring-rct-2024, xu-genai-collaborative-space-2026, zhu-ai-pair-programming-secondary-2026, li-human-ai-professional-competence-2026, koirala-llm-creativity-knowledge-scoping-2026]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-29"
+    agent: hermes-agent
 ---
 
 > **Human-AI collaboration** — the division of cognitive labor between people and models — is the core interaction theme: [[human-ai-collaboration-trust-expectations|Razmerita et al. (2026)]], [[humanlike-ai-collaborative-writing|Yin et al. (2026)]], [[genai-mindtool-generative-learning|Dabbagh et al. (2026)]], and [[teacher-student-agency-orchestration|Bella et al. (2026)]] examine trust, agency, and complementary roles ([[human-in-the-loop-ai|human-in-the-loop]], [[agentic-ai|agentic AI]]). The defining question is whether the partnership **preserves or replaces** the learner's own cognitive work — the same arrangement can support learning or substitute for it depending on how responsibility is shared.
@@ -91,6 +96,9 @@ This makes human-AI collaboration a *pedagogical* construct as much as a technic
 - **Role rotation is a collaboration lever independent of the AI.** [[zhu-ai-pair-programming-secondary-2026|Zhu et al. (2026)]] found that rotating driver–navigator roles in pair programming lowered cognitive load and programming anxiety whether or not AI support was present, so part of the benefit belongs to the human pairing rather than to the tool.
 
 - **Competence as accountable delegation.** [[li-human-ai-professional-competence-2026|Li and Torrisi-Steele (2026)]] introduce Human–AI Professional Competence and, across 560 learners and 240 faculty, find that cognitive delegation alone does not predict it (β = −.041, p = .242) while cognitive ownership and experiential judgment do; faculty likewise separate delegable execution from nondelegable verification and judgment.
+
+The unit of collaboration is also described as a triad rather than a dyad. In that account the system contributes dialogically responsive content while epistemic responsibility stays with the human, and the competency that carries it is generative–evaluative reasoning about a third element whose contribution must itself be evaluated ([[conrad-dyad-triad-human-ai-collaboration-2026|Conrad, 2026]]). The failure mode named there is reciprocal delegation, where the task is both designed by the system and completed by it and the person is left reading the result.
+
 ## Connections
 
 Human-AI collaboration connects to [[human-in-the-loop-ai|human-in-the-loop]] (oversight), [[agentic-ai|agentic AI]] (autonomy), [[teacher-role|teacher role]] (teachers' changing work), [[scaffolding|scaffolding]] and [[metacognition|metacognition]] (how collaboration supports learning), and [[cognitive-offloading|Over-Reliance]] (the failure mode when collaboration becomes substitution). It is a core theme across [[ai-literacy|AI literacy]], [[self-regulated-learning|self-regulated learning]], and [[student-experience|student experience]].

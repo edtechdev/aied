@@ -1,7 +1,7 @@
 ---
 title: "How Can I Reduce AI Cheating in My Course?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-11-20T07:49:27-05:00"
+updated: "2026-11-29T09:15:00-05:00"
 type: faq
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education, top-10-findings-ai-education-instructors]
 connected_podcasts: [design-dont-detect]
@@ -20,6 +20,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-11-06"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-29"
     agent: hermes-agent
 ---
 
@@ -148,6 +152,8 @@ A checkbox is a declaration. A checkbox records that a student clicked. A staged
 **"I do not have time to redesign a course this term."** Do not redesign the course. Redesign one assignment: one unassisted step, one [[rubrics|rubric]] line with points. That is a two-hour change, and it is the change the 72-study review singles out.
 
 **"Oral defenses are impossible with 300 students."** Then do not run 300 of them. Weight the closed-book component, require process artifacts, and sample oral checks on the submissions that look inconsistent with earlier work. Three hundred students do not need 300 conversations to change the calculus.
+
+The preparation cost is the part that is moving. A design-science study generated ten questions per student from that student's own submission, sequenced by Bloom's level and edited by the lecturer before delivery, which is the drafting work that makes a sampled viva expensive ([[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam et al., 2026]]). Its pilot covered 15 students and never tested whether the questions assess what the lecturer intended, so treat drafted questions as raw material and keep the review.
 
 **"I need something to show the integrity office."** Process evidence is stronger than a detector score, because Munoz et al. found that the response opportunity and the course's own records are what the file rests on. A flagged percentage is an allegation. A recorded explanation is a record.
 
