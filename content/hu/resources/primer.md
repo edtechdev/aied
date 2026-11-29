@@ -19,7 +19,6 @@ technology: [generative-ai, simulation]
 audience: [instructors, instructional designers, faculty developers, researchers, software developers]
 level: [higher ed]
 translation_of: resources/primer
-source_updated: "2026-11-13T17:40:00-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
