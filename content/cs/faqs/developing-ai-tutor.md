@@ -12,7 +12,7 @@ assessment: [feedback]
 discipline: [math education, writing education]
 methods: [ai-ed-evaluation]
 ethics: [pedagogical-safety]
-updated: "2026-11-15T16:27:51-05:00"
+updated: "2026-11-29T15:36:00-05:00"
 translation_of: faqs/developing-ai-tutor
 source_updated: "2026-11-13T00:25:09-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
@@ -156,7 +156,7 @@ Psaní nemá jedinou správnou odpověď, takže ověřování je úsudek a náv
 
 **Model kompetencí.** Sledujte argumentaci (konkrétnost teze, soulad tvrzení a důkazů, protiargument), organizaci (zaměření odstavce, logický postup, přechody), důkazy (relevantnost zdroje, zapojení, interpretace), revizi (globální i větová revize, hodnocení zpětné vazby) a styl (srozumitelnost, gramatika, hlas). Každá položka se stane samostatným signálem v modelu studenta, což je to, co cílenou zpětnou vazbu vůbec umožňuje.
 
-**Zakotvěte kouče v zadání.** Načtěte instrukce, rubriku instruktora, texty kurzu, požadavky na citace, žánrové konvence, příklady instruktora a zásady používání AI, aby zpětná vazba mohla říct „rubrika vašeho instruktora žádá, abyste každé hlavní tvrzení propojili s důkazy nejméně ze dvou textů kurzu“ místo vymýšlení obecných očekávání. Obecná rada je výchozí selhání nezakotveného nástroje na psaní a studenti to poznají do dvou relací.
+**Zakotvěte kouče v zadání.** Načtěte instrukce, [[rubrics|rubriku]] instruktora, texty kurzu, požadavky na citace, žánrové konvence, příklady instruktora a zásady používání AI, aby zpětná vazba mohla říct „rubrika vašeho instruktora žádá, abyste každé hlavní tvrzení propojili s důkazy nejméně ze dvou textů kurzu“ místo vymýšlení obecných očekávání. Obecná rada je výchozí selhání nezakotveného nástroje na psaní a studenti to poznají do dvou relací.
 
 **Nastavte povolení podle fáze.** Zapojení AI v různých fázích ovlivňuje vnímané vlastnictví různě. Podpora při plánování snižuje vlastnictví méně než podpora při psaní konceptu a text generovaný AI přináší největší pokles ([[ai-writing-support-stage-ownership-2026|Od plánování k revizi]]). Tento nález se přímo překládá do tabulky povolení. Při plánování kouč klade otázky, srovnává pozice, zpochybňuje předpoklady a kritizuje osnovy, ale argument negeneruje. Při psaní konceptu student nejdřív vytvoří text a kouč ho rozvíjí, nepřebírá ho. Při revizi kouč diagnostikuje a tam skončí: nejasná tvrzení, chybějící důkazy, důkazy, které tvrzení nepodporují, organizační problémy, koncept proti rubrice. Při editaci, po revizi, řeší gramatiku, interpunkci, stručnost a formát citací.
 

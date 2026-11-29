@@ -10,7 +10,7 @@ methods: [mixed-methods-research, meta-analysis-systematic-review]
 research_method: [experiment]
 audience: [instructors, assessment designers, assessment professionals]
 level: [higher ed, secondary]
-updated: "2026-11-15T16:17:31-05:00"
+updated: "2026-11-29T15:36:00-05:00"
 translation_of: faqs/ai-feedback-at-scale
 source_updated: "2026-11-13T00:25:09-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
@@ -28,7 +28,7 @@ ai_assist:
 
 *Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím.*
 
-Je šestý týden. Na stole máte hromadu konceptů, rubriku, které věříte, a rostoucí podezření, že třetinu vašich komentářů studenti jen prolétnou a zapomenou. Kolega zmíní, že jeden nástroj teď do hodiny okomentuje každý koncept. Porada katedry potřebuje odpověď: je to zlepšení, nebo jen rychlejší způsob, jak vyrábět text, který nikdo nečte?
+Je šestý týden. Na stole máte hromadu konceptů, [[rubrics|rubriku]], které věříte, a rostoucí podezření, že třetinu vašich komentářů studenti jen prolétnou a zapomenou. Kolega zmíní, že jeden nástroj teď do hodiny okomentuje každý koncept. Porada katedry potřebuje odpověď: je to zlepšení, nebo jen rychlejší způsob, jak vyrábět text, který nikdo nečte?
 
 Krátká odpověď pro kolegu: zpětná vazba od AI si své místo zaslouží v pokrytí, včasnosti a konzistenci, a to v úzkém pásmu. Jazyková práce v rozsahu korektury a první komentáře vedené rubrikou stojí za automatizaci. Dosah je ta levná část. Ve shlukově randomizovaném experimentu s 1 176 studenty prvního ročníku porazily reflektivní a hybridní návrhy přímou kritiku od AI v odloženém [[transfer-of-learning|přenosu]] bez AI. V randomizovaném experimentu s esejemi u 70 studentů nepřinesla lépe hodnocená zpětná vazba od AI lepší revize než zkušený [[teacher-role|učitel]]. O výsledku rozhoduje to, co student s komentářem udělá, a [[feedback-literacy|gramotnost v oblasti zpětné vazby]] odděluje studenty, kteří z ní těží, od těch, kteří ji opisují.
 

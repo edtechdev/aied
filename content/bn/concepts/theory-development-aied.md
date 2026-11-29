@@ -8,7 +8,7 @@ research_method: [literature review]
 page_kind: [framework]
 confidence: medium
 methods: [research-methods-aied]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T15:37:11-05:00"
 translation_of: "concepts/theory-development-aied"
 source_updated: "2026-11-21T15:40:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
@@ -21,6 +21,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [learning-theories, philosophy-of-ai-in-education, limitations-in-aied-research, research-methods-aied, generative-ai, constructivist, metacognition, cognitive-offloading, learning-gains, ai-education, ai-ed-evaluation, community-of-inquiry, cognitive-surrender, critiques-of-ai-in-education]
 connected_articles: [ranieri-biagini-ai-higher-education-taxonomy-review-2026, yan-agentivism-learning-theory-ai-2026, deceptive-overgeneralization-adaptive-learning-2026, reclaiming-epistemic-agency-co-agency-2026, generativism-learning-theory, learning-with-machines-toward-a-theory-of-epistemic-co-agency, du-yuan-epistemic-dependence-2026, absent-cognitive-baseline-2026, cognitive-commons-ai-expertise-regeneration, genai-performance-vs-learning, constructing-epistemic-ai-literacy-student-ai-co-programming, credential-cognitive-stewardship-ai-assessment, ai-cognitive-partner-co-regulation-learning, epistemic-proactivity-math, strydom-human-gai-paradigms-2026, critical-thinking-paradox-genai-learning-2026, dollinger-equitable-assessment-ai-2026, shaw-nave-cognitive-surrender-2026, reconceptualizing-community-inquiry-generative-ai, farazouli-navigating-uncertainty-teachers-genai-2026, rismanchian-ai-education-four-decades-aixed-2026, daoism-ai-education-philosophy-2026, edubehaviors-auditable-coding-educational-dialogues-2026, metacognitive-ownership-human-ai-regulation-2026, synthetic-position-self-authorship-2026, capability-decision-model-teacher-readiness-2026, ai-connectedness-adolescent-mental-health-2026, page-cognitive-partnership-cycle-human-ai-2026, friction-paradox-generative-ai-education-abroad-2026, webb-pck-genai-2026]
@@ -122,5 +126,7 @@ AIEd-এ তত্ত্ব-উন্নয়ন ক্ষেত্রটি �
 ## সাধারণ ভুল ধারণা
 
 **"সরঞ্জামটি কাজ করেছে — এই ফল একটি তাত্ত্বিক অবদান।"** তা নয়, এবং কারণটি গঠনগত। যেখানে একটি কাঠামোর প্রস্তাব *কনফিগারেশনের মধ্যে পার্থক্য* পূর্বানুমান করে, সেখানে কেবল গড় এফেক্ট প্রতিবেদন করা একটি গবেষণা **সেগুলো নিশ্চিত বা খণ্ডন করতে পারে না** — নকশাটি যে পার্থক্য নিয়ে তত্ত্ব কথা বলে তা দেখতেই পারে না। গড় লাভ দেখানো একটি ট্রায়াল আপনাকে বলে কিছু ঘটেছে, কোন প্রক্রিয়া তা ঘটিয়েছে তা নয়, তাই তত্ত্বটি আগে যতটা সমর্থিত ছিল ঠিক ততটাই সমর্থিত থাকে।
+
+**"একটি প্রতিষ্ঠিত তত্ত্ব এআইতে প্রয়োগ করাই তত্ত্ব-উন্নয়ন।"** তত্ত্ব-ব্যবহারের সমস্যা এর বিপরীত বলে: প্রয়োগ অগ্রগতি নয়, আর এই ক্ষেত্রে বারবার ফিরে আসা ধরনটি হলো ধার করা নির্মাণকে পরীক্ষাযোগ্য পূর্বানুমানের বদলে শব্দভাণ্ডার হিসেবে ব্যবহার করা। পার্থক্যটি গুরুত্বপূর্ণ, কারণ যে ধার করা কাঠামো মিথ্যাপনযোগ্য পার্থক্য তৈরি করতে পারে না, তা অলংকার, তত্ত্ব নয়।
 
 **"এআইয়ের শিক্ষাদানগত কার্যের বিদ্যমান শ্রেণিবিন্যাস ইতিমধ্যে এই ব্যবস্থাগুলো যা করে তা কভার করে।"** তারা এর অনেকটাই কভার করে না। শ্রেণিবদ্ধযোগ্য প্রয়োগ-কার্য আছে এমন 154টি প্রকাশনার মধ্যে **90টি (58.4%) পূর্ববর্তী কাঠামোর চারটি শ্রেণি এড়িয়ে গেছে**, তাই নতুন কাজ কার্যকে delegated control, epistemic position ও embedded pedagogy-র সঙ্গে ক্রস করে। যে শ্রেণিবিন্যাস প্রতি পাঁচটির মধ্যে প্রায় তিনটি ক্ষেত্রেই ভুল শ্রেণিবদ্ধ করে তা ক্ষেত্রের সাধারণ শব্দভাণ্ডার হতে পারে না, আর এই ফাঁক কোনো নিবন্ধের ঘাটতি নয়, ঘটনাটির বিষয়ে একটি ফল।

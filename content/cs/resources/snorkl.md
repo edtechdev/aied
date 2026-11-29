@@ -17,6 +17,7 @@ audience: [instructors, learners, administrators]
 confidence: medium
 translation_of: resources/snorkl
 source_updated: "2026-10-07T09:15:00-04:00"
+updated: "2026-11-29T15:36:00-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
@@ -33,7 +34,7 @@ connected_concepts: [formative-assessment, ai-feedback-quality, feedback, multim
 
 ## Co s ním můžete dělat
 
-Studenti nahrají hlasové vysvětlení a přitom kreslí na tabuli. Zpětná vazba se vrací během sekund k této [[multimodal|multimodální]] odpovědi. Učitelé vytvářejí vlastní aktivity nebo čerpají z knihovny aktivit sladěných se standardy, takže kritéria zpětné vazby sledují kurikulum, nikoli dodavatele: FAQ uvádí, že nástroj podporuje všechny předměty a věkové skupiny K-12, a uvádí 64 jazyků pro zpětnou vazbu, buď v jazyce, kterým student mluví, nebo v jazyce, který zvolí učitel. Učitelský dashboard ukazuje vzorce na úrovni třídy, jako jsou častá nedorozumění a vzorové práce; zadání se rozesílají odkazem v LMS nebo kódem pro připojení, s přihlášením přes Google, Microsoft nebo Clever.
+Studenti nahrají hlasové vysvětlení a přitom kreslí na tabuli. Zpětná vazba se vrací během sekund k této [[multimodal|multimodální]] odpovědi. Učitelé vytvářejí vlastní aktivity nebo čerpají z knihovny aktivit sladěných se standardy, takže kritéria zpětné vazby sledují kurikulum, nikoli dodavatele: FAQ uvádí, že nástroj podporuje všechny předměty a věkové skupiny K-12, a uvádí 64 jazyků pro zpětnou vazbu, buď v jazyce, kterým student mluví, nebo v jazyce, který zvolí učitel. Učitelský dashboard ukazuje vzorce na úrovni třídy, jako jsou častá nedorozumění a [[rubrics|vzorové práce]]; zadání se rozesílají odkazem v LMS nebo kódem pro připojení, s přihlášením přes Google, Microsoft nebo Clever.
 
 ## Pro koho je určen
 

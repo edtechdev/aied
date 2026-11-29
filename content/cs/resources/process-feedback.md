@@ -17,6 +17,7 @@ confidence: high
 connected_resources: [pause-ai-use-self-examination]
 translation_of: resources/process-feedback
 source_updated: "2026-10-24T08:37:08-04:00"
+updated: "2026-11-29T15:36:00-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
@@ -33,7 +34,7 @@ connected_concepts: [academic-integrity, metacognition, writing-education, self-
 
 ## Co s ní můžete dělat
 
-Učitel může zobrazit zprávu pro jednoho studenta nebo jich z učitelského dashboardu načíst stovky najednou a studenti mohou vidět své vlastní zprávy a [[metacognition|reflektovat]] je. Funguje v Google Docs přes rozšíření prohlížeče, ve vlastním psacím prostoru projektu a v editorech LMS, jako je Canvas, s dostupnou integrací LTI; zprávu lze také stáhnout jako PDF a nahrát na jakoukoli platformu. Projekt zveřejňuje reflektivní podněty pro vedení studentského sebehodnocení, pokyny ke čtení vzorců používání AI a průvodce pro učitele.
+Učitel může zobrazit zprávu pro jednoho studenta nebo jich z učitelského dashboardu načíst stovky najednou a studenti mohou vidět své vlastní zprávy a [[reflection|reflektovat]] je. Funguje v Google Docs přes rozšíření prohlížeče, ve vlastním psacím prostoru projektu a v editorech LMS, jako je Canvas, s dostupnou integrací LTI; zprávu lze také stáhnout jako PDF a nahrát na jakoukoli platformu. Projekt zveřejňuje reflektivní podněty pro vedení studentského sebehodnocení, pokyny ke čtení vzorců používání AI a průvodce pro učitele.
 
 ## Pro koho je určena
 
