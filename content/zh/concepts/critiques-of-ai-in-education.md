@@ -1,7 +1,7 @@
 ---
 title: 对教育中 AI 的批判
 created: "2026-11-21T15:40:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:40:00-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -13,7 +13,7 @@ ethics: [equity-in-ai-education, digital-divide, trust]
 methods: [meta-analysis-systematic-review, research-methods-aied]
 institutions: [institutional-ai-infrastructure, educational-policy-ai, governance]
 translation_of: concepts/critiques-of-ai-in-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-26T03:25:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -62,6 +62,14 @@ connected_articles: [watson-generative-ai-meaning-mediating-infrastructure-2026,
 
 第三组批判把注意力从工具转向围绕它的基础设施。Watson、Morgner 与 Brezovec 把生成式 AI 视为一种中介意义的基础设施，并把它的机制命名为*语义转导*：把一项教育需求——提示、简报、[[rubrics|量规]]、试题、体裁或政策——重新格式化为一种在交际上可信的形式（[[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson、Morgner 与 Brezovec（2026）]]）。由于转导是选择性的，它既可以纳入也可以排除。有三个场域反复出现：接入与能力的鸿沟；通过“好答案”或“好学生”应当像什么的模板而产生的误认；以及关于教学法被当作什么意思的规范性漂移。这种排除往往不是禁令，而是一次两面夹击——各类机构提高对速度、打磨与地道流畅度的期待，同时又收紧真实性规制。
 
+## 从证据看设计依据是什么
+
+这些概念性批判的实证对应物，是一项对教育中智能体式 AI 的 170 篇论文的系统综述，该综述按 23 个维度对论文的标题与摘要进行编码（[[raman-agentic-ai-design-logic-evidence-theory-2026|Raman 等（2026）]]）。其在批判一侧的发现描述出这样一个领域：它依据技术能力而非有据可查的需求来构建。近一半的论文以利用 AI 能力（49.4%）或提升参与度（47.6%）作为开发理由，而公平仅在 9.4% 的论文中出现。理论基本缺席：90.0% 的论文未涉及任何学习理论。
+
+证据质量单薄。只有 5 篇论文（2.9%）满足强证据标准，即实验或准实验设计、设有对照组与足够大的样本；73.5% 提供的是弱证据。对照组仅出现在 11.2% 的论文中，效应量出现在 9.4% 中，61.8% 完全没有指出任何挑战。只有 18.2% 在提出解决方案之前识别出既有研究中的空白，23.5% 报告曾咨询教师或学生。
+
+一项设计良好的试验也可能一无所获。一项已注册的 [[rct|RCT]] 涵盖中国农村 105 所小学的 8,647 名学生，将 AI 驱动的[[adaptive-learning|自适应]] CAL 与匹配的非自适应版本以及不使用 CAL 的情形相比较，结果未发现 AI 组具有任何优势（[[ma-ai-cal-rct-rural-china-2026|Ma 等，2026]]）。其精确的零结果表明，严谨的方法并不保证存在值得采纳的收益。
+
 ## 议程设定、模拟式创新与实验性未来构建
 
 其他批判者关注的是谁来设定条款。Fajardo-Ramos、Chiappe 与 Martínez-Pérez 主张，教育技术一再生产“模拟式创新”——没有教学法方向的符号性现代化——并追问教育能否为 AI 设定议程，而不是一味适应它（[[fajardo-ramos-teacher-education-ai-agenda-2026|Fajardo-Ramos、Chiappe 与 Martínez-Pérez（2026）]]）。Williamson 与同事研究的是政策机器而非课堂，他们把这种预期性治理的模式命名为“实验性未来构建”：面向未来的 AI 话语被转化为试点、原型与采购（[[williamson-experimental-futuring-ai-prototyping-governance-2026|Williamson 等，2026]]）。Tlili 与同事把关于开放教育资源的技术乐观主义与批判实在论解读并置，并拒绝在两者之间作出选择（[[tlili-double-edged-sword-oer-generative-ai-2026|Tlili 等（2026）]]）。
@@ -73,6 +81,16 @@ connected_articles: [watson-generative-ai-meaning-mediating-infrastructure-2026,
 共同的举动是把采纳当作一种政治与哲学的决定，而非技术决定。共同的要求是教育要设定自己的议程。批判之间的分歧在于应当用什么来取代当下的安排：生成论（enactivist）的立场希望恢复具身参与，批判教育学希望让权力变得可见，基础设施的取向希望让选择变得可争议，可持续性取向希望把持久的学习价值置于效率之前（[[komodromos-generative-ai-pedagogical-sustainability-2026|Komodromos（2026）]]）。
 
 这些论证也与该领域自身的自我批判处于紧张关系之中。[[limitations-in-aied-research]] 页所记录的方法论问题——被夸大的元分析效应量、构念不连贯、研究发现老化的速度——关乎证据的质量。而这些论证关乎证据所服务的目的。一项针对错误问题的严谨研究并不能回答它们。
+
+## 对实践的启示
+
+以下各点是从上述论证中推出的，而不是批评者给出的——他们大多拒绝开处方。每一点都是向你自己的情境提出的问题。
+
+- **教师。** 追问一项工具是改变了学生必须做的事，还是只改变了他们做这件事的速度。前者是教学决定；后者是披着前者外衣的工作量决定。
+- **教师发展工作者。** 把三个问题纳入课程审查：是谁决定这项工具应当出现在这里，它回应了什么需求，以及一旦工具承担了那部分工作，这门课就不再教什么。
+- **管理者。** 在采购之前要求提供需求的证据；在该领域自己的综述中，能力与参与度为开发提供的理由远比公平更常见。
+- **治理人员。** 把为何选择某个供应商或模型记录在员工可以读到的地方，因为对提供者的依赖本身就是一个关于谁来做决定的论证。
+- **研究者。** 把每一项批判当作关于制度的假设而非前提，并设计出能够证明它错误的研究。
 
 ## 批判未能定论的问题
 

@@ -1,7 +1,7 @@
 ---
 title: 作为系统的学习环境
 created: "2026-11-23T11:20:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:40:00-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition]
@@ -11,7 +11,7 @@ institutions: [governance, educational-policy-ai, change-management, institution
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/learning-environments-as-systems
-source_updated: "2026-11-23T11:20:00-05:00"
+source_updated: "2026-11-26T03:25:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -108,6 +108,13 @@ connected_articles: [teeni-control-ai-by-design-human-learning-2026, mishra-cont
 
 有两条边界值得明说。[[computational-thinking|计算思维]]把**系统思维**作为自身实践之一——界定系统边界、并把微观层面的相互作用综合为宏观层面行为的能力——那是一种学习者身上的*认知*能力，而不是环境的属性；面向学生的证据见该页。而[[critical-thinking|批判性思维]]并不是一种系统传统，尽管两者常被放在一起教授。把环境层面的立场与学习者层面的能力分开，正是使二者不被混为一谈的关键。
 
+## 实践启示
+
+- **教师。** 先点名一项变革瞄准的层级，再追问向上一个层级和向下一个层级各有什么在移动。
+- **课程设计者。** 在把某个结果归咎于工具之前，先检查制度规则与评价政策给课程带进了什么，因为那个结果可能是环境造成的。
+- **教师发展人员。** 寻找单向循环：只报告而不使行动成为可能的仪表盘，会让教师的判断停在原处。
+- **管理者。** 把工作量、支持与采购同试点一并规划，因为课程层面的成功变革通常正是在这里止步。
+- **研究者。** 分别陈述你测量的层级和你主张的层级，然后点明效应在两者之间跨越的机制。
 ## 常见误解
 
 - **它是一种学习理论。**它不是。它对学习者内部发生了什么不作任何主张，也不与[[learning-theories|学习理论]]竞争。它是关于分析与干预单元的一种立场，并且同时与好几种学习解释相容。

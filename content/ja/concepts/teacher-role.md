@@ -1,7 +1,7 @@
 ---
 title: 教授と教師の役割
 created: "2026-10-10T22:55:24-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:40:00-05:00"
 type: concept
 foundations: [ai-literacy, educational-development, learning-design, teacher-ai-competency]
 pedagogy: [scaffolding]
@@ -11,7 +11,7 @@ level: [k 12, higher ed]
 connected_faqs: [top-10-findings-ai-education-instructors, ai-save-instructor-time, faculty-ai-competencies, faculty-development-ai, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 
 confidence: high
-source_updated: "2026-11-23T09:46:14-05:00"
+source_updated: "2026-11-25T07:20:00-05:00"
 translation_of: concepts/teacher-role
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
@@ -59,6 +59,7 @@ connected_articles: [ai-changing-teaching-workflows, ai-emotional-alerts-teacher
 - **協働設計と行為主体性:** [[teacher-authored-prompts-student-ai-dialogue|教師が執筆するプロンプト]]と[[gaide-vibe-coding-k12-teachers|教師のための vibe coding]]は、受動的な消費者ではなく能動的な AI の設計者としての教育者を示します——自分の学生に対して AI がどう振る舞うかを形づくるプロンプトと足場かけを書くのです。子どもの STEAM 芸術の授業計画において、[[luo-tahir-chatgpt-steam-lesson-planning-2026|Luo and Tahir (2025)]]は、教師が ChatGPT にどう委任する*か*が重要であることを実験的に確かめました。自分で描いた授業の骨格の内容の空白を埋めること(60% が好み推奨した方法)は、教師の設計の自律性を保ちながら、専門家による評価の計画の質を高めました(中央値 20.5 対 17.6, p = .002,大きな効果)。これは AI に全体の計画を生成させることや、完成したものを確認させることだけを上回りました。AI は主として霊感と空白の発見の協働者として役立ち、完全に独創的な革新の源ではありませんでした——これは、道具が見落とした子どもの安全と文化的バイアスの欠陥を捕まえることを含め、教師が設計の主体であり出力の判定者であり続けることを強化します。[[wang-teacher-ai-co-design-review-2026|学習課題の教師と AI の協働設計]]の[[meta-analysis-systematic-review|システマティックレビュー]](Wang, Liu & Islam 2026)は、この共設計者の姿勢が依然として均一でないことを見出しています——支配的な様態は今も AI を助手・内容生成とすることです——そして[[talebzadeh-ai-group-activity-roles-2026|Talebzadeh (2026)]]は、教師の「[[multilingual-learning|二言語的な]]学習の設計者」としての行為主体性こそが、AI が設計した集団の活動を差別化された ZPD に沿った指導に変えることを示しています。
 
 - **ボットを*作成*することと、それが教える内容を*支配*することは同じではない。** 目的と規則のチャットボットの著作ツールを設定した27人の[[k-12|中学校]]の教師は、生成された振る舞いに忠実さが部分的にしか現れないのを見ました——整合は応答性 88.9%、人格 81.5% から規則 70.4%、目的 59.3% へと下がり、規則の遵守は選ばれたモデルによって異なりました——これは、教師を設計者とする役割を、意図の保証ではなく意図のリハーサルにする、実行/評価の乖離です([[teachers-configure-educational-chatbots-2026|Riahi 他 (2026)]])。
+- **授業中の制御であり、作成時だけのものではない。** 75分間のプログラミングの授業で、教師は[[pedagogical-agent|TA エージェント]]の支援レベルをリアルタイムに変更しました——無言、ヒントベース、技術的、自動の間で——クラス全体で8回、個別の学生22人に対しても行い、その間に15件のアラートが答え探しと表面的な完了を記録しました（[[zhang-classaid-instructor-orchestration-2026|Zhang 他 (2026)]]）。教師の権限は、エージェントが与えてよい支援の種類を設定することによって行使され、個々の答えを承認することによるのではありません。
 - **作成は、ITS の文献がほとんど差し出さない教育者の役割の一部です。** 21の教室研究を通じて、教育者自身が内容を作成することを求めた領域非依存のシステムはわずか2つで、教育者の視点からの160の記述のうち66が学習者の分析と監視に関わるものでした([[gnadlinger-educator-perspectives-its-design-2026|Gnadlinger and Kriglstein, 2026]])。教材と評価があらかじめ作られて届くところでは、共設計者という立場はすでにベンダーによって決められています。
 - **[[teacher-education|養成前段階]]の準備:** [[ai-tpack-preservice-math-teachers|TPACK に基づく訓練]]と[[educational-development]]のプログラムは、これからの教師を教室に入る前に AI で拡張された教室へ備えさせます。[[zhuang-zhang-chatgpt-math-teacher-education-2026|模擬的な学生のロールプレイ]]はこれを実践的な訓練に拡張します。数学的に[[misconceptions|誤概念]]を抱いた中学生を演じるカスタムの ChatGPT ボット(Student GPT)は、養成前段階の教師が、リスクの低い環境で学生の推論を診断し導くリハーサルを積むことを可能にします。中心的な教育の作業——学生の思考を読み、矯正すること——への備えを整えます。
 - **証拠の基盤がほとんど入り込んでいない、教師向けの辺境:** [[edustories-classroom-case-studies-2026|Štefánik 他 (2026)]]は **Edustories**——現実の初等・中等学校の教室からの教師執筆の事例研究1,492件——を編纂しました。学生の行動への挑戦、教師が試みた介入、そしてその後何が起きたかです。まさに、AI 教育の研究の多くが個人化された学生の支援を対象としてきた一方で、教育の多くは集団的な教室で起こるからです。[[benchmark|ベンチマーク]]として4つの言語モデルの系列に介入が成功したかどうかの予測をさせたところ、最強のモデルは人間の専門家の 64% に対して 58% の正確さに達しました。著者らはこの隔たりを両方向に読みます。現在の[[teacher-ai-competency|教師向け]]支援の限界として、そして新たに生じつつある可能性の証拠としてです。このページがそれから得るのは、能力の主張ではなく計測された天井です。教師への助言は、信頼される前に専門家の判断より優れていなければならず、そして今日の順序はその逆です。並行した欠落が[[yalcin-genai-programming-education-systematic-review-2026|Yalçın 他 (2026)]]の高等教育のプログラミングにおける GenAI の46の実証研究の PRISMA レビューに現れています。教育者の役割と制度的な実践は、この分野で最も研究されていない領域の一つであり、46件中26件は自分の教授アプローチについて符号化可能な記述を与えていませんでした。したがって、報告された成果を生み出した設計上の決定は、他の教育者にすらしばしば見えないのです。

@@ -1,7 +1,7 @@
 ---
 title: "تعلیم میں AI کی تنقید"
 created: "2026-11-21T15:40:00-05:00"
-updated: "2026-11-24T20:00:00-05:00"
+updated: "2026-11-29T02:40:00-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -13,7 +13,7 @@ ethics: [equity-in-ai-education, digital-divide, trust]
 methods: [meta-analysis-systematic-review, research-methods-aied]
 institutions: [institutional-ai-infrastructure, educational-policy-ai, governance]
 translation_of: concepts/critiques-of-ai-in-education
-source_updated: "2026-11-24T09:30:00-05:00"
+source_updated: "2026-11-26T03:25:00-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:

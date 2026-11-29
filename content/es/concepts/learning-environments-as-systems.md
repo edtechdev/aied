@@ -1,7 +1,7 @@
 ---
 title: Los entornos de aprendizaje como sistemas
 created: "2026-11-23T14:15:00-05:00"
-updated: "2026-11-28T10:30:00-05:00"
+updated: "2026-11-29T02:40:00-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition]

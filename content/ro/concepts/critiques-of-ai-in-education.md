@@ -2,7 +2,7 @@
 title: Critici ale IA în educație
 type: concept
 created: "2026-11-21T15:40:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:40:00-05:00"
 research_method: [literature review]
 confidence: high
 foundations: [ai-education, philosophy-of-ai-in-education, theories-and-frameworks]
@@ -13,7 +13,7 @@ ethics: [equity-in-ai-education, digital-divide, trust]
 methods: [meta-analysis-systematic-review, research-methods-aied]
 institutions: [institutional-ai-infrastructure, educational-policy-ai, governance]
 translation_of: concepts/critiques-of-ai-in-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-26T03:25:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:

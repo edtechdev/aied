@@ -1,7 +1,7 @@
 ---
 title: Leeromgevingen als systemen
 created: "2026-11-23T11:20:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:40:00-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition]
@@ -11,7 +11,7 @@ institutions: [governance, educational-policy-ai, change-management, institution
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/learning-environments-as-systems
-source_updated: "2026-11-23T11:20:00-05:00"
+source_updated: "2026-11-26T03:25:00-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -108,6 +108,13 @@ Zijn theoretische buren zijn [[learning-theories|leertheorieën]] en [[theories-
 
 Twee grenzen zijn het duidelijk uitspreken waard. [[computational-thinking|Computationeel denken]] bevat **systeemdenken** als een van zijn eigen praktijken — het vermogen om systeemgrenzen te definiëren en interacties op microniveau te synthetiseren tot gedrag op macroniveau — wat een *cognitief* vermogen van een lerende is, geen eigenschap van de omgeving; zie die pagina voor het bewijs gericht op studenten. En [[critical-thinking|kritisch denken]] is geen systeemtraditie, hoewel de twee vaak samen worden onderwezen. Het gescheiden houden van de houding op omgevingsniveau en het vermogen op lerendenniveau is wat voorkomt dat de twee met elkaar verward worden.
 
+## Implicaties voor de praktijk
+
+- **Docenten.** Benoem het niveau waarop een verandering zich richt en vraag dan wat er één niveau hoger en één niveau lager beweegt.
+- **Cursusontwerpers.** Controleer wat er vanuit institutionele regels en toetsbeleid de cursus binnenkomt voordat u een tool de schuld geeft van een uitkomst die de setting heeft geproduceerd.
+- **Faculteitsontwikkelaars.** Zoek naar eenrichtingslussen: een dashboard dat rapporteert zonder handelen mogelijk te maken laat het oordeel van de docent waar het was.
+- **Bestuurders.** Plan werklast, ondersteuning en inkoop samen met de pilot, want daar stopt een geslaagde verandering op cursusniveau meestal.
+- **Onderzoekers.** Vermeld het niveau dat u meet en het niveau dat u claimt afzonderlijk, en benoem dan het mechanisme waarmee een effect tussen beide is overgestoken.
 ## Veelvoorkomende misverstanden
 
 - **Het is een leertheorie.** Dat is het niet. Het doet geen claim over wat er binnen een lerende gebeurt, en het concurreert niet met [[learning-theories|leertheorie]]. Het is een houding over de eenheid van analyse en interventie, en het is compatibel met verschillende verklaringen van leren tegelijk.

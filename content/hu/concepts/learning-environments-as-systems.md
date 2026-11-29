@@ -1,7 +1,7 @@
 ---
 title: "Tanulási környezetek mint rendszerek"
 created: "2026-11-23T11:20:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:40:00-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition]
@@ -11,7 +11,7 @@ institutions: [governance, educational-policy-ai, change-management, institution
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/learning-environments-as-systems
-source_updated: "2026-11-23T11:20:00-05:00"
+source_updated: "2026-11-26T03:25:00-05:00"
 translation_note: "*Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*"
 contributors: [editor]
 ai_assist:
@@ -107,6 +107,14 @@ A tervezési szintű használat az, hogy a megváltoztatott szinten kívüli szi
 Elméleti szomszédai a [[learning-theories|tanuláselméletek]] és a [[theories-and-frameworks|elméletek és keretrendszerek]]; a [[activity-theory-aied|tevékenységelmélet]], amely ellentmondás-diagnosztikát ad; a [[distributed-cognition|elosztott kogníció]] és a [[situated-learning|szituált tanulás]], amelyek a kogníciót az emberek és a környezetek hálózatában helyezik el; valamint a [[network-analysis|hálózatelemzés]], amely a részek és kölcsönhatások képét módszerként teszi operatívvá.
 
 Két határt érdemes nyíltan megfogalmazni. A [[computational-thinking|komputációs gondolkodás]] a **rendszerszintű gondolkodást** is magában hordozza saját gyakorlataként — a rendszerhatárok meghatározásának és a mikroszintű kölcsönhatások makroszintű viselkedéssé szintetizálásának képessége —, ami a tanuló *kognitív* kapacitása, nem pedig a környezet tulajdonsága; a diákokhoz forduló bizonyítékokért lásd azt az oldalt. A [[critical-thinking|kritikai gondolkodás]] pedig nem rendszertani hagyomány, bár a kettőt gyakran együtt tanítják. Az, hogy a környezet-szintű álláspontot elkülönítjük a tanuló-szintű kapacitástól, az, ami megakadályozza, hogy a kettőt összekeverjék.
+
+## Következmények a gyakorlatra
+
+- **Oktatók.** Nevezzék meg a szintet, amelyet egy változás céloz, majd kérdezzék meg, mi mozdul egy szinttel feljebb és egy szinttel lejjebb.
+- **Kurzustervezők.** Vizsgálják meg, mi kerül a kurzusba az intézményi szabályokból és az értékelési politikából, mielőtt egy eszközt okolnak olyan eredményért, amelyet a környezet termelt.
+- **Oktatófejlesztők.** Keressenek egyirányú hurkokat: az az irányítópult, amely jelent anélkül, hogy cselekvést tenne lehetővé, ott hagyja a tanár ítélőképességét, ahol volt.
+- **Adminisztrátorok.** A pilot programmal együtt tervezzék a munkaterhelést, a támogatást és a közbeszerzéseket, mert a sikeres kurzusszintű változás általában ott áll meg.
+- **Kutatók.** Külön mondják ki a mért szintet és az állított szintet, majd nevezzék meg a mechanizmust, amelyen át egy hatás a kettő között átment.
 
 ## Gyakori tévhitek
 

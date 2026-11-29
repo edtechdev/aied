@@ -1,7 +1,7 @@
 ---
 title: Læringsmiljøer som systemer
 created: "2026-11-23T11:20:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:40:00-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition]
@@ -11,7 +11,7 @@ institutions: [governance, educational-policy-ai, change-management, institution
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/learning-environments-as-systems
-source_updated: "2026-11-23T11:20:00-05:00"
+source_updated: "2026-11-26T03:25:00-05:00"
 translation_note: "*Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*"
 contributors: [editor]
 ai_assist:
@@ -107,6 +107,14 @@ Brugen på designniveau er at planlægge for konsekvenser på andre niveauer end
 Dens teoretiske naboer er [[learning-theories|læringsteori]] og [[theories-and-frameworks|teorier og rammer]]; [[activity-theory-aied|aktivitetsteori]], som leverer modsigelsesdiagnostikken; [[distributed-cognition|distribueret kognition]] og [[situated-learning|situeret læring]], som lokaliserer kognition på tværs af mennesker og kontekster; og [[network-analysis|netværksanalyse]], som operationaliserer billedet af dele og samspil som metode.
 
 To grænser er værd at angive åbenlyst. [[computational-thinking|Computational thinking]] bærer **systemtænkning** som en af sine egne praksisser — evnen til at definere systemgrænser og syntetisere mikroniveau-interaktioner til makroniveauadfærd — hvilket er en *kognitiv* kapacitet hos en lærende, ikke en egenskab ved miljøet; se den side for elevrettet evidens. Og [[critical-thinking|kritisk tænkning]] er ikke en systemtradition, selv om de ofte undervises sammen. At holde holdningen på miljøniveau adskilt fra kapaciteten på lærendeniveau er det, der forhindrer, at de to bliver forvekslet.
+
+## Implikationer for praksis
+
+- **Undervisere.** Navngiv det niveau, en ændring sigter mod, og spørg så, hvad der flytter sig et niveau op og et niveau ned.
+- **Kursusdesignere.** Undersøg, hvad der kommer ind i kurset fra institutionelle regler og vurderingspolitik, før I giver et værktøj skylden for et resultat, som rammen producerede.
+- **Underviserudviklere.** Led efter enrettede løkker: et dashboard, der rapporterer uden at muliggøre handling, lader lærerens dømmekraft stå, hvor den var.
+- **Administratorer.** Planlæg arbejdsbyrde, støtte og indkøb sammen med piloten, for det er der, en vellykket ændring på kursusniveau som regel stopper.
+- **Forskere.** Angiv det niveau, I måler, og det niveau, I hævder, hver for sig, og navngiv så den mekanisme, hvorved en effekt krydsede mellem dem.
 
 ## Almindelige fejlopfattelser
 

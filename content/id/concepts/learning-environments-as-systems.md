@@ -1,7 +1,7 @@
 ---
 title: "Lingkungan Belajar sebagai Sistem"
 created: "2026-11-23T11:20:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:40:00-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition]
@@ -11,7 +11,7 @@ institutions: [governance, educational-policy-ai, change-management, institution
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/learning-environments-as-systems
-source_updated: "2026-11-23T11:20:00-05:00"
+source_updated: "2026-11-26T03:25:00-05:00"
 translation_note: "*Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*"
 contributors: [editor]
 ai_assist:
@@ -107,6 +107,14 @@ Penggunaan pada tingkat desain adalah merencanakan konsekuensi pada tingkat-ting
 Teori-teori yang menjadi tetangganya adalah [[learning-theories|teori pembelajaran]] dan [[theories-and-frameworks|teori dan kerangka]]; [[activity-theory-aied|teori aktivitas]], yang menyediakan diagnostik kontradiksi; [[distributed-cognition|kognisi terdistribusi]] dan [[situated-learning|pembelajaran tersituasi]], yang melokasikan kognisi di seluruh orang dan setting; serta [[network-analysis|analisis jaringan]], yang mengoperasionalkan gambaran bagian-dan-interaksi sebagai metode.
 
 Dua batas perlu dinyatakan terus terang. [[computational-thinking|Berpikir komputasional]] membawa **berpikir sistem** sebagai salah satu praktiknya — kemampuan mendefinisikan batas sistem dan mensintesis interaksi tingkat mikro menjadi perilaku tingkat makro — yang merupakan kapasitas *kognitif* pada pembelajar, bukan sifat lingkungan; lihat halaman itu untuk bukti yang menyasar siswa. Dan [[critical-thinking|berpikir kritis]] bukan tradisi sistem, meskipun keduanya sering diajarkan bersamaan. Menjaga sikap tingkat lingkungan tetap terpisah dari kapasitas tingkat pembelajar itulah yang mencegah keduanya dicampuradukkan.
+
+## Implikasi bagi Praktik
+
+- **Instruktur.** Sebutkan tingkat yang menjadi sasaran suatu perubahan, lalu tanyakan apa yang bergerak satu tingkat ke atas dan satu tingkat ke bawah.
+- **Perancang kursus.** Periksa apa yang masuk ke kursus dari aturan institusional dan kebijakan penilaian sebelum menyalahkan sebuah alat atas hasil yang dihasilkan oleh konteksnya.
+- **Pengembang staf pengajar.** Cari lingkar satu arah: dasbor yang melaporkan tanpa memungkinkan tindakan membiarkan pertimbangan guru di tempatnya semula.
+- **Administrator.** Rencanakan beban kerja, dukungan, dan pengadaan bersama pilot, karena di situlah perubahan berhasil pada tingkat kursus biasanya berhenti.
+- **Peneliti.** Nyatakan secara terpisah tingkat yang Anda ukur dan tingkat yang Anda klaim, lalu sebutkan mekanisme yang dilalui suatu efek di antara keduanya.
 
 ## Miskonsepsi Umum
 

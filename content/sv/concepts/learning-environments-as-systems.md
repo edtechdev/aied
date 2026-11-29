@@ -1,7 +1,7 @@
 ---
 title: "Lärmiljöer som system"
 created: "2026-11-23T11:20:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:40:00-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition]
@@ -11,7 +11,7 @@ institutions: [governance, educational-policy-ai, change-management, institution
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/learning-environments-as-systems
-source_updated: "2026-11-23T11:20:00-05:00"
+source_updated: "2026-11-26T03:25:00-05:00"
 translation_note: "*Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*"
 contributors: [editor]
 ai_assist:
@@ -108,6 +108,13 @@ Dess teoretiska grannar är [[learning-theories|lärandeteorier]] och [[theories
 
 Två gränser är värda att ange öppet. [[computational-thinking|Komputationellt tänkande]] bär **systemtänkande** som en av sina egna praktiker — förmågan att definiera systemgränser och syntetisera mikronivåers interaktioner till makronivåbeteende — vilket är en *kognitiv* förmåga hos en elev, inte en egenskap hos miljön; se den sidan för den elevvända evidensen. Och [[critical-thinking|kritiskt tänkande]] är inte en systemtradition, även om de ofta undervisas tillsammans. Att hålla hållningen på miljönivån separerad från förmågan på elevnivån är vad som hindrar de två från att blanda samman.
 
+## Implikationer för praktiken
+
+- **Lärare.** Namnge nivån en förändring riktar sig mot och fråga sedan vad som rör sig en nivå upp och en nivå ned.
+- **Kursdesigners.** Kontrollera vad som kommer in i kursen från institutionella regler och bedömningspolicy innan du skyller ett verktyg för ett utfall som miljön producerade.
+- **Lärarutvecklare.** Leta efter enkelriktade loopar: en instrumentpanel som rapporterar utan att möjliggöra handling lämnar lärarens omdöme där det var.
+- **Administratörer.** Planera arbetsbelastning, stöd och upphandling tillsammans med piloten, eftersom det är där en lyckad förändring på kursnivå oftast stannar.
+- **Forskare.** Ange nivån du mäter och nivån du hävdar separat och namnge sedan mekanismen genom vilken en effekt korsade mellan dem.
 ## Vanliga missuppfattningar
 
 - **Det är en lärandeteori.** Det är den inte. Den gör inget anspråk om vad som sker inne i en elev, och den konkurrerar inte med [[learning-theories|lärandeteori]]. Det är en hållning om enheten för analys och intervention, och den är förenlig med flera beskrivningar av lärande samtidigt.

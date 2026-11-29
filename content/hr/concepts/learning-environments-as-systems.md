@@ -1,7 +1,7 @@
 ---
 title: Okruženja učenja kao sustavi
 created: "2026-11-23T11:20:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:40:00-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition]
@@ -11,7 +11,7 @@ institutions: [governance, educational-policy-ai, change-management, institution
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/learning-environments-as-systems
-source_updated: "2026-11-23T11:20:00-05:00"
+source_updated: "2026-11-26T03:25:00-05:00"
 translation_note: "*Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*"
 contributors: [editor]
 ai_assist:
@@ -107,6 +107,14 @@ Dizajnerska upotreba jest planirati posljedice na razinama različitim od one ko
 Njezini su teoretski susjedi [[learning-theories|teorije učenja]] i [[theories-and-frameworks|teorije i okviri]]; [[activity-theory-aied|teorija aktivnosti]], koja daje dijagnostiku proturječnosti; [[distributed-cognition|distribuirana kognicija]] i [[situated-learning|situirano učenje]], koje smještaju kogniciju između ljudi i konteksta; te [[network-analysis|mrežna analiza]], koja operacionalizira sliku dijelova i interakcija kao metodu.
 
 Dvije je granice vrijedno izreći izravno. [[computational-thinking|Računalno razmišljanje]] nosi **sustavsko razmišljanje** kao jednu od svojih praksi — sposobnost definiranja granica sustava i sinteze interakcija na mikrorazini u ponašanje na makrorazini — što je *kognitivna* sposobnost učenika, a ne svojstvo okruženja; za dokaze okrenute učenicima pogledajte tu stranicu. A [[critical-thinking|kritičko mišljenje]] nije sustavska tradicija, iako se ta dva često poučavaju zajedno. Držanje stava o razini okruženja odvojenim od sposobnosti na razini učenika ono je što sprječava njihovo izjednačavanje.
+
+## Implikacije za praksu
+
+- **Nastavnici.** Imenujte razinu koju promjena cilja, a zatim pitajte što se pomiče jednu razinu gore i jednu razinu dolje.
+- **Dizajneri kolegija.** Provjerite što u kolegij ulazi iz institucionalnih pravila i politike ocjenjivanja prije nego alat okrivite za ishod koji je proizvelo okruženje.
+- **Razvojni savjetnici za nastavu.** Tražite jednosmjerne petlje: nadzorna ploča koja izvješćuje bez omogućavanja djelovanja ostavlja prosudbu nastavnika ondje gdje je bila.
+- **Administracija.** Planirajte radno opterećenje, potporu i nabavu zajedno s pilotom, jer se tu uspješna promjena na razini kolegija obično zaustavlja.
+- **Istraživači.** Navedite odvojeno razinu koju mjerite i razinu koju tvrdite, a zatim imenujte mehanizam kojim je učinak prešao između njih.
 
 ## Uobičajene zablude
 

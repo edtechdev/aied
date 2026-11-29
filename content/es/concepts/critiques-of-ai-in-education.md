@@ -1,7 +1,7 @@
 ---
 title: Críticas a la IA en la educación
 created: "2026-11-21T15:40:00-05:00"
-updated: "2026-11-28T10:30:00-05:00"
+updated: "2026-11-29T02:40:00-05:00"
 type: concept
 research_method: [literature review]
 confidence: high

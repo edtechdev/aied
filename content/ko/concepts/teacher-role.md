@@ -1,7 +1,7 @@
 ---
 title: 교수(Teaching)
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:40:00-05:00"
 type: concept
 foundations: [ai-literacy, educational-development, learning-design, teacher-ai-competency]
 pedagogy: [scaffolding]
@@ -12,7 +12,7 @@ connected_faqs: [top-10-findings-ai-education-instructors, ai-save-instructor-ti
 
 confidence: high
 translation_of: concepts/teacher-role
-source_updated: "2026-11-23T09:46:14-05:00"
+source_updated: "2026-11-25T07:20:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -56,6 +56,7 @@ connected_articles: [ai-changing-teaching-workflows, ai-emotional-alerts-teacher
 - **태도가 아닌 설계 역량으로서의 준비도:** [[charles-teacher-readiness-by-design-ai-rich-2026|Charles (2026)]]는 AI가 풍부한 상호작용 학습에 대한 교사의 준비도를 도입, 자신감, 디지털 역량만으로 읽어낼 수 없다고 주장합니다. 이들 중 어느 것도 교사가 실제로 만들어내는 설계의 질을 예측하지 못하기 때문입니다. 설계에 의한 준비도(readiness-by-design)는 실천 지향적입니다: 교사들은 AI 관련 교수학적 지식, 교수학적 신념, [[self-efficacy|자기효능감]], 윤리적 지향을 *설계 매개*(도구 선택, 과제와 프롬프트 설계, 비계, 투명성, 검증, 평가 재설계, 접근성 계획, 인간 감독)를 통해 동원하며, 이는 그러한 전환을 가능하게 하고 조절하는 제도적·정책적 생태 속에서 이루어집니다. 실천적 무게를 지니는 두 가지 주장이 있습니다. 첫째, 자기효능감은 품질 지표가 아니라 동원 자원이므로, AI 관련 교수학적 지식이나 윤리적 지향 없는 자신감은 오히려 부실한 설계를 가속할 수 있습니다. 둘째, 정책 명확성과 물질적 지원은 서로 다른 조절 요인이므로, 자원이 충분한 학교에서도 교사들은 무엇이 허용되는지 여전히 추측해야 할 수 있습니다. Charles는 또한 AI 미사용을 준비 부족과 동일시하지 않습니다: AI를 의도적으로 쓰지 않기로 한 이성적 결정 그 자체가 준비도를 입증할 수 있습니다.
 - **공동 설계와 주체성:** [[teacher-authored-prompts-student-ai-dialogue|교사가 직접 작성한 프롬프트]]와 [[gaide-vibe-coding-k12-teachers|교사를 위한 바이브 코딩]]은 교육자를 AI의 수동적 소비자가 아니라 능동적 설계자로 보여줍니다 — 학생들을 위한 AI의 행동 방식을 만드는 프롬프트와 비계를 직접 쓰는 사람들 말입니다. 아동 STEAM 예술 수업 계획에서 [[luo-tahir-chatgpt-steam-lesson-planning-2026|Luo and Tahir (2025)]]는 교사가 ChatGPT에 *어떻게* 위임하는지가 중요하다는 것을 실험으로 확인했습니다: 스스로 개요를 잡은 수업의 콘텐츠 빈틈을 메우는 방식(60%가 선호하고 추천한 방식)은 전문가 평가 기준 수업 계획 질을 높이면서(중앙값 20.5 대 17.6, p = .002, 효과 크기 큼) 교사의 설계 자율성을 보존하여, AI가 전체 계획을 생성하게 하거나 완성된 계획을 단순히 검토하게 하는 방식을 능력했습니다. AI는 주로 영감과 빈틈 발견의 협력자 역할을 했으며 완전히 새로운 혁신의 원천은 아니었습니다 — 이는 교사가 출력물의 설계자이자 심판자로 남으며, 도구가 놓친 아동 안전 및 문화 편향 문제까지 잡아낸다는 점을 강화합니다. [[wang-teacher-ai-co-design-review-2026|학습 과제의 교사–AI 공동 설계]]에 대한 [[meta-analysis-systematic-review|체계적 검토]](Wang, Liu & Islam 2026)는 이러한 공동 설계자 입장이 여전히 고르지 않다고 판단합니다 — 지배적 방식은 여전히 AI를 조력자/콘텐츠 생성기로 삼는 것입니다 — 그리고 [[talebzadeh-ai-group-activity-roles-2026|Talebzadeh (2026)]]는 AI가 설계한 집단 활동을 차별적이고 ZPD에 맞춘 교수로 바꾸는 것이 교사가 "[[multilingual-learning|이중언어]] 학습 설계자"로서 지닌 주체성임을 보여줍니다.
 - **봇을 만드는 것은 봇이 가르치는 것을 통제하는 것과 같지 않습니다.** 목적과 규칙이 부여된 챗봇 저작 도구를 구성했던 27명의 [[k-12|중학교]] 교사는 생성된 행동에서 부분적 충실도만을 보았습니다 — 정렬은 응답성 88.9%, 페르소나 81.5%에서 규칙 70.4%, 목적 59.3%로 떨어졌고, 규칙 준수는 선택한 모델에 따라 달랐습니다 — 이는 교사-설계자 역할을 의도의 리허설이지 보장은 아닌 것으로 만드는 실행/평가 격차입니다([[teachers-configure-educational-chatbots-2026|Riahi et al. (2026)]]).
+- **수업 중의 통제이며, 저작 시점만의 것이 아닙니다.** 75분짜리 프로그래밍 수업에서 교사는 [[pedagogical-agent|TA 에이전트]]의 지원 수준을 실시간으로 변경했습니다 — 침묵, 힌트 기반, 기술적, 자동 사이에서 — 학급 전체로 8회, 개별 학생 22명에 대해서도 변경했으며, 그동안 15건의 경보가 정답 찾기와 피상적 완료를 표시했습니다([[zhang-classaid-instructor-orchestration-2026|Zhang et al. (2026)]]). 교사의 권위는 에이전트가 제공할 수 있는 도움의 종류를 설정함으로써 행사되며, 개별 답변을 승인함으로써 행사되지 않습니다.
 - **저작은 ITS 문헌이 교사 역할에서 대체로 감춰둔 부분입니다.** 교실 연구 21편 가운데 교육자가 직접 콘텐츠를 저작해야 하는 영역 불문 시스템을 서술한 것은 2편뿐이었고, 교육자 관점 진술 160개 중 66개는 학습자 분석과 모니터링에 관한 것이었습니다([[gnadlinger-educator-perspectives-its-design-2026|Gnadlinger와 Kriglstein, 2026]]). 자료와 평가가 미리 만들어진 채 도착하는 곳에서는 공동 설계자 입장이 이미 공급업체에 의해 결정된 것입니다.
 - **[[teacher-education|예비교사]] 준비:** [[ai-tpack-preservice-math-teachers|TPACK 기반 훈련]]과 [[educational-development|전문성 개발]] 프로그램은 미래 교사들이 현장에 들어가기 전에 AI가 결합된 교실을 준비하도록 합니다. [[zhuang-zhang-chatgpt-math-teacher-education-2026|시뮬레이션 학생 역할극]]은 이를 실천 연습으로 확장합니다: 수학적으로 [[misconceptions|오개념]]에 빠진 중학생 역할을 하는 커스텀 ChatGPT 봇(Student GPT)이 예비교사들이 위험이 낮은 환경에서 학생 추론을 진단하고 이끄는 연습을 하게 하여, 학생의 사고를 읽고 교정하는 중심 교수 과제를 준비시킵니다.
 - **증거 기반이 거의 진입하지 못한 교사 대상 개척 분야:** [[edustories-classroom-case-studies-2026|Štefánik et al. (2026)]]는 실제 초등·고등학교 교실의 교사 집필 사례 연구 1,492건을 모은 **Edustories**를 구성합니다 — 도전적인 학생 행동, 교사가 시도한 개입, 그리고 그 결과를 담은 — 이는 대부분의 AI-교육 연구가 개별화된 학생 지원을 겨냥한 반면 대부분의 교수는 집단 교실에서 일어나기 때문입니다. 개입이 성공했는지를 예측하는 일에서 네 개 언어 모델 계열을 [[benchmark|벤치마킹]]한 결과, 가장 강력한 모델들도 인간 전문가의 64%에 비해 58% 정확도에 그쳤습니다. 저자들은 이 격차를 양방향으로 해석합니다: 현재 [[teacher-ai-competency|교사 대상]] 지원의 한계이자, 동시에 떠오르는 가능성의 증거로. 이 페이지가 거기서 얻는 것은 능력 주장이 아니라 측정된 상한입니다: 교사에게 주는 조언이 신뢰받으려면 전문가 판단보다 나아야 하는데, 오늘날 순서는 그 반대입니다. [[yalcin-genai-programming-education-systematic-review-2026|Yalçın et al. (2026)]]의 고등교육 프로그래밍 교육 GenAI에 관한 46편의 실증 연구를 다룬 PRISMA 검토에서도 유사한 격차가 나타납니다: 강사 역할과 제도적 실천은 이 분야에서 가장 덜 연구된 영역이었고, 46편 중 26편은 교수 접근에 대한 코드화 가능한 서술을 제시하지 않아, 보고된 결과를 낳은 설계 결정이 다른 강사에게조차 보이지 않는 경우가 많습니다.

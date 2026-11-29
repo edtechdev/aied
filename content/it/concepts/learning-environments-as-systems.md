@@ -1,7 +1,7 @@
 ---
 title: Gli ambienti di apprendimento come sistemi
 created: "2026-11-23T11:20:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:40:00-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition]
@@ -11,7 +11,7 @@ institutions: [governance, educational-policy-ai, change-management, institution
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/learning-environments-as-systems
-source_updated: "2026-11-23T11:20:00-05:00"
+source_updated: "2026-11-26T03:25:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -108,6 +108,13 @@ I suoi vicini teorici sono le [[learning-theories|teorie dell'apprendimento]] e 
 
 Due confini vale la pena dichiarare apertamente. Il [[computational-thinking|pensiero computazionale]] porta il **pensiero sistemico** come una delle proprie pratiche — la capacità di definire i confini di un sistema e sintetizzare le interazioni a livello micro in un comportamento a livello macro — che è una capacità *cognitiva* di chi apprende, non una proprietà dell'ambiente; si veda quella pagina per l'evidenza rivolta agli studenti. E il [[critical-thinking|pensiero critico]] non è una tradizione dei sistemi, anche se i due vengono spesso insegnati insieme. Mantenere la posizione a livello di ambiente separata dalla capacità a livello di chi apprende è ciò che impedisce di confonderle.
 
+## Implicazioni per la pratica
+
+- **Docenti.** Nominate il livello che un cambiamento prende di mira, poi chiedetevi che cosa si muove un livello sopra e un livello sotto.
+- **Progettisti di corsi.** Verificate che cosa entra nel corso dalle regole istituzionali e dalle politiche di valutazione prima di attribuire a uno strumento un esito che il contesto ha prodotto.
+- **Responsabili dello sviluppo professionale dei docenti.** Cercate i cicli unidirezionali: una dashboard che riporta senza consentire di agire lascia il giudizio del docente dov'era.
+- **Amministratori.** Pianificate carico di lavoro, supporto e acquisti insieme al pilot, perché è lì che di solito si ferma un cambiamento riuscito a livello di corso.
+- **Ricercatori.** Dichiarate separatamente il livello che misurate e il livello che rivendicate, poi nominate il meccanismo con cui un effetto è passato dall'uno all'altro.
 ## Fraintendimenti comuni
 
 - **È una teoria dell'apprendimento.** Non lo è. Non afferma nulla su ciò che avviene dentro chi apprende e non compete con le [[learning-theories|teorie dell'apprendimento]]. È una posizione sull'unità di analisi e di intervento, ed è compatibile con diverse spiegazioni dell'apprendimento contemporaneamente.

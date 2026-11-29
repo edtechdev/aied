@@ -1,5 +1,5 @@
 ---
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:40:00-05:00"
 title: Öğrenme Ortamları olarak Sistemler
 created: "2026-11-23T11:20:00-05:00"
 type: concept
@@ -11,7 +11,7 @@ institutions: [governance, educational-policy-ai, change-management, institution
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/learning-environments-as-systems
-source_updated: "2026-11-23T11:20:00-05:00"
+source_updated: "2026-11-26T03:25:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -108,6 +108,13 @@ Teorik komşuları [[learning-theories|öğrenme teorileri]] ile [[theories-and-
 
 İki sınırın açıkça belirtilmesinde yarar vardır. [[computational-thinking|Hesaplayıcı düşünme]], kendi pratiklerinden biri olarak **sistem düşüncesini** taşır — sistem sınırlarını tanımlama ve mikro düzey etkileşimleri makro düzey davranışında sentezleme yeteneği — ki bu bir öğrencide *bilişsel* bir kapasitedir, ortamın bir özelliği değil; öğrenci yönelimli kanıt için o sayfaya bakın. Ve [[critical-thinking|eleştirel düşünme]] bir sistem geleneği değildir, her ne kadar sıkça birlikte öğretilseler de. Ortam düzeyindeki duruşu öğrenci düzeyindeki kapasiteden ayırmak, ikisinin birbirine karışmasını engeller.
 
+## Uygulama için çıkarımlar
+
+- **Öğretim elemanları.** Bir değişikliğin hedeflediği düzeyi adlandırın, sonra bir düzey yukarıda ve bir düzey aşağıda neyin hareket ettiğini sorun.
+- **Ders tasarımcıları.** Bir sonucu aracın üzerine yıkmadan önce kurumsal kurallardan ve değerlendirme politikasından derse neyin girdiğini denetleyin.
+- **Akademik gelişim uzmanları.** Tek yönlü döngüleri arayın: rapor verip eyleme olanak tanımayan bir gösterge paneli, öğretim elemanının yargısını olduğu yerde bırakır.
+- **Yöneticiler.** İş yükünü, desteği ve tedariki pilotla birlikte planlayın; çünkü ders düzeyinde başarılı bir değişiklik genellikle tam orada durur.
+- **Araştırmacılar.** Ölçtüğünüz düzeyi ve iddia ettiğiniz düzeyi ayrı ayrı belirtin, sonra bir etkinin ikisi arasında geçtiği mekanizmayı adlandırın.
 ## Yaygın yanlış anlamalar
 
 - **Bu bir öğrenme teorisidir.** Değildir. Bir öğrencinin içinde neler olduğuna dair bir iddiada bulunmaz ve [[learning-theories|öğrenme teorisi]] ile rekabet etmez. Analiz ile müdahale birimi hakkındaki bir duruştur ve aynı anda birkaç öğrenme anlatısıyla uyumludur.

@@ -1,7 +1,7 @@
 ---
 title: 학습 환경을 시스템으로 보기
 created: "2026-11-23T11:20:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:40:00-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition]
@@ -19,7 +19,7 @@ ai_assist:
 connected_concepts: [ai-education, learning-design, curriculum-design, learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition, situated-learning, research-methods-aied, design-based-research, ai-ed-evaluation, change-management, governance, educational-policy-ai, institutional-ai-infrastructure, technology-acceptance-model, network-analysis, learning-analytics, feedback, assessment, agency, human-ai-collaboration, teacher-role, educational-development, critical-thinking, computational-thinking, theories-and-frameworks, learning-sciences, student-engagement, metacognition, shadow-ai]
 connected_articles: [teeni-control-ai-by-design-human-learning-2026, mishra-control-vs-agency-history-2025, leveraging-complex-systems-leading-for-transformative-change, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, gnadlinger-educator-perspectives-its-design-2026, assessment-feedback-trilemma-model-2026, trikonet-trivalence-co-creativity-2026, pandey-davies-he-governance-administrative-ai-2026, ai-higher-ed-service-delivery-systematic-review-2026, nyale-ai-integrated-workplaces-digital-capability-2026, metacognitive-learning-scenarios-taxonomy, in-the-loop-educational-ai-learning-sciences-2026, videla-why-education-cannot-be-automated-2026, watson-generative-ai-meaning-mediating-infrastructure-2026, zhao-genai-literacy-administrative-work-2026, learner-agency-ai-simulation-2026, cheeseman-human-in-the-loop-humanness-higher-ed-2026, activity-theory-teachers-adoption-ai-sem-2026]
 translation_of: concepts/learning-environments-as-systems
-source_updated: "2026-11-23T11:20:00-05:00"
+source_updated: "2026-11-26T03:25:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 ---
 
@@ -108,6 +108,13 @@ AI 교육에 관한 대부분의 연구는 하나의 층위에서 쓰입니다. 
 
 두 경계를 분명히 말해 둘 가치가 있습니다. [[computational-thinking|컴퓨팅적 사고]]는 **시스템 사고**를 자기 실천 중 하나로 담지합니다 — 시스템 경계를 정의하고 미시 수준의 상호작용을 거시 수준의 행동으로 종합하는 능력 — 그것은 환경의 속성이 아니라 학습자의 *인지적* 역량입니다. 학생 대상 증거는 그 페이지를 보십시오. 그리고 [[critical-thinking|비판적 사고]]는 시스템 전통이 아닙니다. 둘이 흔히 함께 가르쳐질 뿐입니다. 환경 수준의 입장을 학습자 수준의 역량과 분리해 두는 것이 둘을 혼동하지 않게 하는 것입니다.
 
+## 실천을 위한 함의
+
+- **교수자.** 변화가 겨냥하는 수준을 지목하고, 그다음 한 수준 위와 한 수준 아래에서 무엇이 움직이는지 물어라.
+- **과정 설계자.** 어떤 결과를 도구 탓으로 돌리기 전에 제도적 규칙과 평가 정책에서 무엇이 교과로 들어오는지 확인하라.
+- **교수개발자.** 단방향 고리를 찾아라. 보고만 하고 행동을 가능하게 하지 않는 대시보드는 교수자의 판단을 있던 자리에 그대로 둔다.
+- **관리자.** 시범 운영과 함께 업무량, 지원, 조달을 계획하라. 교과 수준의 성공적인 변화는 보통 바로 그 지점에서 멈추기 때문이다.
+- **연구자.** 측정하는 수준과 주장하는 수준을 따로 진술하고, 그다음 효과가 둘 사이를 넘어간 메커니즘을 밝혀라.
 ## 흔한 오해
 
 - **그것은 학습 이론이다.** 아닙니다. 학습자 내부에서 일어나는 일에 대한 주장이 없고, [[learning-theories|학습 이론]]과 경쟁하지도 않습니다. 분석과 개입의 단위에 관한 입장이며, 여러 학습 설명과 동시에 양립 가능합니다.

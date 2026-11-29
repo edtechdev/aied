@@ -10,8 +10,8 @@ institutions: [governance, educational-policy-ai, change-management, institution
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/learning-environments-as-systems
-source_updated: "2026-11-23T11:20:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-26T03:25:00-05:00"
+updated: "2026-11-29T02:40:00-05:00"
 translation_note: "*Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*"
 contributors: [editor]
 ai_assist:
@@ -108,6 +108,13 @@ Vecinii săi teoretici sunt [[learning-theories|teoriile învățării]] și [[t
 
 Două limite merită enunțate clar. [[computational-thinking|Gândirea computațională]] poartă **gândirea sistemică** ca una dintre propriile sale practici — capacitatea de a define granițele sistemului și de a sintetiza interacțiunile la nivel micro în comportament la nivel macro — care este o capacitate *cognitivă* a învățăcelului, nu o proprietate a mediului; a se vedea acea pagină pentru dovezi adresate elevilor. Și [[critical-thinking|gândirea critică]] nu este o tradiție sistemică, deși cele două sunt predate adesea împreună. A păstra abordarea la nivel de mediu separat de capacitatea la nivel de învățăcel este ceea ce împiedică confuzia dintre ele.
 
+## Implicații pentru practică
+
+- **Profesori.** Numiti nivelul pe care îl vizează o schimbare, apoi întrebați-vă ce se mișcă cu un nivel mai sus și cu un nivel mai jos.
+- **Proiectanții de cursuri.** Verificați ce intră în curs din regulile instituționale și din politica de evaluare înainte de a da vina pe un instrument pentru un rezultat pe care l-a produs contextul.
+- **Responsabili de dezvoltarea personalului didactic.** Căutați bucle unidirecționale: un tablou de bord care raportează fără a permite acțiunea lasă judecata profesorului acolo unde era.
+- **Administratori.** Planificați volumul de muncă, sprijinul și achizițiile împreună cu pilotul, fiindcă acolo se oprește de obicei o schimbare reușită la nivel de curs.
+- **Cercetători.** Declarați separat nivelul pe care îl măsurați și nivelul pe care îl susțineți, apoi numiți mecanismul prin care un efect a trecut dintre ele.
 ## Idei greșite frecvente
 
 - **Este o teorie a învățării.** Nu este. Nu face nicio afirmație despre ceea ce se întâmplă în interiorul învățăcelului și nu concurează cu [[learning-theories|teoria învățării]]. Este o abordare despre unitatea de analiză și intervenție și este compatibilă cu mai multe explicații ale învățării, deodată.

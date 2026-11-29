@@ -1,7 +1,7 @@
 ---
 title: "Les environnements d'apprentissage comme systèmes"
 created: "2026-11-23T14:30:00-05:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T02:40:00-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition]
@@ -11,7 +11,7 @@ institutions: [governance, educational-policy-ai, change-management, institution
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/learning-environments-as-systems
-source_updated: "2026-11-23T11:20:00-05:00"
+source_updated: "2026-11-26T03:25:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -107,6 +107,14 @@ L'[[ai-education|IA en éducation]] est le concept parapluie, et cette posture e
 Ses voisins théoriques sont les [[learning-theories|théories de l'apprentissage]] et les [[theories-and-frameworks|théories et cadres]] ; la [[activity-theory-aied|théorie de l'activité]], qui fournit le diagnostic de contradiction ; la [[distributed-cognition|cognition distribuée]] et l'[[situated-learning|apprentissage situé]], qui situent la cognition entre personnes et contextes ; et l'[[network-analysis|analyse de réseaux]], qui opérationnalise le tableau des parties et des interactions comme méthode.
 
 Deux frontières méritent d'être dites franchement. La [[computational-thinking|pensée computationnelle]] porte la **pensée systémique** comme l'une de ses propres pratiques — la capacité de définir les frontières d'un système et de synthétiser des interactions à l'échelle micro en comportements à l'échelle macro — ce qui est une capacité *cognitive* chez l'apprenant, non une propriété de l'environnement ; renvoyons à cette page pour les preuves côté étudiant. Et la [[critical-thinking|pensée critique]] n'est pas une tradition systémique, quoique les deux soient souvent enseignées ensemble. Maintenir la posture centrée sur l'environnement distincte de la capacité centrée sur l'apprenant, c'est ce qui empêche les deux d'être confondues.
+
+## Implications pour la pratique
+
+- **Enseignants.** Nommez le niveau que vise un changement, puis demandez ce qui bouge d'un niveau au-dessus et d'un niveau en dessous.
+- **Concepteurs de cours.** Vérifiez ce qui entre dans le cours depuis les règles institutionnelles et la politique d'évaluation avant d'accuser un outil d'un résultat que le cadre a produit.
+- **Développeurs pédagogiques.** Cherchez les boucles unidirectionnelles : un tableau de bord qui informe sans permettre l'action laisse le jugement de l'enseignant là où il était.
+- **Administrations.** Planifiez la charge de travail, le soutien et les achats en même temps que le pilote, car c'est là qu'un changement réussi au niveau du cours s'arrête le plus souvent.
+- **Chercheurs.** Énoncez séparément le niveau que vous mesurez et le niveau que vous affirmez, puis nommez le mécanisme par lequel un effet a traversé de l'un à l'autre.
 
 ## Idées fausses courantes
 

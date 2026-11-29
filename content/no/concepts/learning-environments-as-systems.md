@@ -1,7 +1,7 @@
 ---
 title: "Læringsmiljøer som systemer"
 created: "2026-11-23T11:20:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:40:00-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition]
@@ -11,7 +11,7 @@ institutions: [governance, educational-policy-ai, change-management, institution
 level: [higher ed, k 12]
 confidence: medium
 translation_of: "concepts/learning-environments-as-systems"
-source_updated: "2026-11-23T11:20:00-05:00"
+source_updated: "2026-11-26T03:25:00-05:00"
 translation_note: "*Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalere.*"
 contributors: [editor]
 ai_assist:
@@ -108,6 +108,13 @@ Dens teoretiske naboer er [[learning-theories|læringsteorier]] og [[theories-an
 
 To grenser er verdt å si rett ut. [[computational-thinking|Beregningstenkning]] bærer **systemtenkning** som en av sine egne praksiser — evnen til å definere systemgrenser og syntetisere mikronivå-samspill til makronivå-atferd — noe som er en *kognitiv* kapabilitet hos en elev, ikke en egenskap ved miljøet; se den siden for evidensen som er rettet mot elevene. Og [[critical-thinking|kritisk tenkning]] er ikke en systemtradisjon, selv om de to ofte undervises sammen. Å holde miljønivåets holdning atskilt fra kapabiliteten på elevnivå er det som hindrer de to i å bli blandet sammen.
 
+## Implikasjoner for praksis
+
+- **Lærere og undervisere.** Navngi nivået en endring retter seg mot, og spør deretter hva som beveger seg ett nivå opp og ett nivå ned.
+- **Emnedesignere.** Sjekk hva som kommer inn i emnet fra institusjonelle regler og vurderingspolitikk før du skylder på et verktøy for et utfall settingen har produsert.
+- **Faglig utviklingsansvarlige.** Se etter enveis løkker: et dashbord som rapporterer uten å muliggjøre handling, lar lærerens skjønn bli der det var.
+- **Administratorer.** Planlegg arbeidsbelastning, støtte og innkjøp sammen med piloten, siden det er der en vellykket endring på emnenivå vanligvis stopper.
+- **Forskere.** Oppgi nivået du måler og nivået du hevder separat, og navngi deretter mekanismen som en effekt krysset mellom dem gjennom.
 ## Vanlige misoppfatninger
 
 - **Det er en læringsteori.** Det er den ikke. Den gir ingen påstand om hva som skjer inne i en elev, og den konkurrerer ikke med [[learning-theories|læringsteori]]. Det er en holdning om analyseenheten og intervensjonen, og den er forenelig med flere forklaringer på læring samtidig.

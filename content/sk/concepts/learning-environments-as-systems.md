@@ -9,9 +9,9 @@ methods: [research-methods-aied, design-based-research, network-analysis, ai-ed-
 institutions: [governance, educational-policy-ai, change-management, institutional-ai-infrastructure]
 level: [higher ed, k 12]
 confidence: medium
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:40:00-05:00"
 translation_of: concepts/learning-environments-as-systems
-source_updated: "2026-11-23T11:20:00-05:00"
+source_updated: "2026-11-26T03:25:00-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
@@ -108,6 +108,13 @@ Jeho teoretickými susedmi sú [[learning-theories|teórie učenia]] a [[theorie
 
 Dve hranice si zaslúžia vyslovenie. [[computational-thinking|Počítačové myslenie]] nesie **systémové myslenie** ako jednu zo svojich vlastných praktík — schopnosť definovať hranice systému a syntetizovať mikroúrovňové interakcie do makroúrovňového správania — čo je *kognitívna* kapacita žiaka a nie vlastnosť prostredia; dôkazy orientované na študenta nájdete na tejto stránke. A [[critical-thinking|kritické myslenie]] nie je systémovou tradíciou, hoci sa tieto dva pojmy často učia spoločne. Udržiavanie postoja na úrovni prostredia oddeleného od kapacity na úrovni žiaka bráni tomu, aby sa tieto dva pojmy zamiešali.
 
+## Dôsledky pre prax
+
+- **Učitelia.** Pomenujte úroveň, na ktorú zmena mieri, a potom sa pýtajte, čo sa hýbe o úroveň vyššie a o úroveň nižšie.
+- **Tvorcovia kurzov.** Skontrolujte, čo do kurzu vstupuje z inštitucionálnych pravidiel a z politiky hodnotenia, skôr než obviníte nástroj z výsledku, ktorý vytvorilo prostredie.
+- **Tí, ktorí rozvíjajú pedagogický zbor.** Hľadajte jednosmerné slučky: panel, ktorý referuje bez toho, aby umožnil konať, necháva úsudok učiteľa tam, kde bol.
+- **Administrátori.** Plánujte pracovné zaťaženie, podporu a obstarávanie spolu s pilotom, pretože práve tam sa úspešná zmena na úrovni kurzu zvyčajne zastaví.
+- **Výskumníci.** Uveďte oddelene úroveň, ktorú meriate, a úroveň, ktorú tvrdíte, a potom pomenujte mechanizmus, ktorým efekt medzi nimi prešiel.
 ## Časté mylné predstavy
 
 - **Je to teória učenia.** Nie je. Nerobí žiadne tvrdenie o tom, čo sa deje vo vnútri žiaka, a nekonkuruje [[learning-theories|teórii učenia]]. Je to postoj o jednotke analýzy a intervencie a je kompatibilný s niekoľkými pohľadmi na učenie naraz.

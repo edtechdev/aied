@@ -1,7 +1,7 @@
 ---
 title: Učební prostředí jako systémy
 created: "2026-11-23T11:20:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:40:00-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition]
@@ -11,7 +11,7 @@ institutions: [governance, educational-policy-ai, change-management, institution
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/learning-environments-as-systems
-source_updated: "2026-11-23T11:20:00-05:00"
+source_updated: "2026-11-26T03:25:00-05:00"
 translation_note: "*Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím.*"
 contributors: [editor]
 ai_assist:
@@ -107,6 +107,14 @@ Použití na úrovni designu spočívá v plánování důsledků na úrovních 
 Jeho teoretickými sousedy jsou [[learning-theories|teorie učení]] a [[theories-and-frameworks|teorie a rámce]]; [[activity-theory-aied|teorie aktivity]], která dodává diagnostiku protikladů; [[distributed-cognition|distribuované poznávání]] a [[situated-learning|situované učení]], které umisťují poznávání napříč lidmi a kontexty; a [[network-analysis|analýza sítí]], která obraz částí a interakcí zužitkňuje jako metodu.
 
 Dvě hranice stojí za to říct otevřeně. [[computational-thinking|Počítačové myšlení]] nese **systémové myšlení** jako jednu ze svých vlastních praxí — schopnost definovat hranice systémů a syntetizovat interakce na mikrourovni do chování na makrourovni — což je *kognitivní* kapacita žáka, nikoli vlastnost prostředí; důkazy orientované na studenty naleznete na té stránce. A [[critical-thinking|kritické myšlení]] není systémovou tradicí, i když se často učí společně. Udržet postoj na úrovni prostředí oddělený od kapacity na úrovni žáka je to, co brání jejich zaměňování.
+
+## Důsledky pro praxi
+
+- **Vyučující.** Pojmenujte úroveň, kterou změna cílí, a pak se ptejte, co se hýbe o úroveň výš a o úroveň níž.
+- **Tvůrci kurzů.** Než obviníte nástroj z výsledku, který vyrobilo prostředí, zkontrolujte, co do kurzu vstupuje z institucionálních pravidel a politiky hodnocení.
+- **Rozvoj pedagogických pracovníků.** Hledejte jednosměrné smyčky: dashboard, který podává zprávy, aniž by umožňoval jednání, nechává úsudek učitele tam, kde byl.
+- **Administrátoři.** Plánujte pracovní zátěž, podporu a nákupy spolu s pilotem, protože právě tam se úspěšná změna na úrovni kurzu obvykle zastaví.
+- **Výzkumníci.** Uveďte odděleně úroveň, kterou měříte, a úroveň, kterou tvrdíte, a pak pojmenujte mechanismus, jímž efekt mezi nimi přešel.
 
 ## Časté mylné predstavy
 

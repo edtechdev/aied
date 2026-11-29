@@ -1,7 +1,7 @@
 ---
 title: Środowiska uczenia się jako systemy
 created: "2026-11-23T11:20:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:40:00-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition]
@@ -11,7 +11,7 @@ institutions: [governance, educational-policy-ai, change-management, institution
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/learning-environments-as-systems
-source_updated: "2026-11-23T11:20:00-05:00"
+source_updated: "2026-11-26T03:25:00-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -108,6 +108,13 @@ Jej teoretycznymi sąsiadami są [[learning-theories|teorie uczenia się]] i [[t
 
 Dwie granice warto wyraźnie nazwać. [[computational-thinking|Myślenie obliczeniowe]] obejmuje **myślenie systemowe** jako jedną z własnych praktyk — zdolność definiowania granic systemu i syntezowania interakcji na poziomie mikro w zachowanie na poziomie makro — co jest *poznawczą* zdolnością uczącego się, a nie właściwością środowiska; tamtejsza strona pokazuje dowody skierowane do uczniów. A [[critical-thinking|myślenie krytyczne]] nie jest tradycją systemową, choć uczy się ich często razem. Utrzymywanie postawy na poziomie środowiska osobno od zdolności na poziomie uczącego się to właśnie to, co zapobiega ich myleniu.
 
+## Implikacje dla praktyki
+
+- **Nauczyciele.** Nazwijcie poziom, który ma na celu zmiana, a potem zapytajcie, co porusza się o jeden poziom wyżej i o jeden poziom niżej.
+- **Projektanci kursów.** Sprawdźcie, co wchodzi do kursu z reguł instytucjonalnych i polityki oceniania, zanim obwinią narzędzie o wynik, który wytworzył kontekst.
+- **Osoby rozwijające kadrę akademicką.** Szukajcie pętli jednokierunkowych: pulpit, który raportuje, nie umożliwiając działania, zostawia osąd nauczyciela tam, gdzie był.
+- **Administratorzy.** Planujcie obciążenie pracą, wsparcie i zakupy razem z pilotażem, bo właśnie tam zwykle zatrzymuje się udana zmiana na poziomie kursu.
+- **Badacze.** Podajcie osobno poziom, który mierzycie, i poziom, który twierdzicie, a następnie nazwijcie mechanizm, przez który efekt przeszedł między nimi.
 ## Częste błędne wyobrażenia
 
 - **To teoria uczenia się.** Nie jest. Nie twierdzi nic o tym, co dzieje się wewnątrz uczącego się, i nie konkuruje z [[learning-theories|teorią uczenia się]]. To postawa wobec jednostki analizy i interwencji, zgodna z kilkoma wyjaśnieniami uczenia się naraz.

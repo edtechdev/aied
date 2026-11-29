@@ -1,7 +1,7 @@
 ---
 title: 教师角色
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:40:00-05:00"
 type: concept
 foundations: [ai-literacy, educational-development, learning-design, teacher-ai-competency]
 pedagogy: [scaffolding]
@@ -11,7 +11,7 @@ level: [k 12, higher ed]
 connected_faqs: [top-10-findings-ai-education-instructors, ai-save-instructor-time, faculty-ai-competencies, faculty-development-ai, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 confidence: high
 translation_of: concepts/teacher-role
-source_updated: "2026-11-23T09:46:14-05:00"
+source_updated: "2026-11-25T07:20:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -56,6 +56,7 @@ connected_articles: [ai-changing-teaching-workflows, ai-emotional-alerts-teacher
 - **共同设计与自主性：**[[teacher-authored-prompts-student-ai-dialogue|教师自撰提示]]和[[gaide-vibe-coding-k12-teachers|面向教师的氛围编程]]显示教育者是主动的人工智能设计者，而非被动使用者——他们撰写塑造人工智能对学生行为的提示与支架。在儿童的 STEAM 艺术课程规划中，[[luo-tahir-chatgpt-steam-lesson-planning-2026|Luo 与 Tahir（2025）]]通过实验证实，教师*如何*委托给 ChatGPT 很重要：在自己拟出的提纲中填补内容空缺（60% 的人偏好并推荐的方法）既保留了教师的设计自主性，又提升了专家评定的方案质量（中位数 20.5 对 17.6，p = .002，效应量大），优于让人工智能生成完整方案或仅对完成稿做检查。人工智能主要充当灵感来源与找短板的协作者，而不是全新创意的源泉——这强化了教师仍然是设计主体与产出裁判者，包括发现工具所遗漏的儿童安全与文化偏见问题。一篇对[[wang-teacher-ai-co-design-review-2026|教师与人工智能共同设计学习任务]]的[[meta-analysis-systematic-review|系统综述]]（Wang、Liu 与 Islam，2026）发现这种共同设计者的姿态仍不均衡——主导模式仍是"人工智能作为助手/内容生成器"——而[[talebzadeh-ai-group-activity-roles-2026|Talebzadeh（2026）]]显示，教师作为"[[multilingual-learning|双语]]学习设计者"的自主性，才是把人工智能设计的团队活动转化为差异化、与 ZPD 对齐的教学的关键。
 
 - **制作一个机器人不等于控制它教什么。**27 名[[k-12|中学]]教师配置了一款"按目的与规则"的聊天机器人创作工具，生成的对话行为只有部分保真：响应性对齐率从 88.9%、人物设定 81.5%，下降到规则遵循 70.4%、目的 59.3%，且规则遵循依所选模型而异——这种"执行/评价缺口"使"教师作为设计者"这一角色成为对意图的排练而非其保证（[[teachers-configure-educational-chatbots-2026|Riahi 等（2026）]]）。
+- **课堂进行中的控制，而不只是编写阶段的控制。** 在一堂 75 分钟的编程课上，教师实时调整了[[pedagogical-agent|TA 代理]]的支持级别——在沉默、基于提示、技术性和自动之间——整班调整了 8 次，并针对 22 名个别学生分别调整，同时有 15 条警报标记出索取答案和浅层完成（[[zhang-classaid-instructor-orchestration-2026|Zhang 等（2026）]]）。教师的权威体现在设定代理可以提供何种帮助，而不是逐一批准每个答案。
 - **编写内容，是教育者角色中 ITS 文献大多略去的那一部分。** 在 21 项课堂研究中，只有 2 项描述了要求教育者自行编写内容的领域无关系统，而 160 条教育者视角陈述中有 66 条涉及学习者分析与监控（[[gnadlinger-educator-perspectives-its-design-2026|Gnadlinger 与 Kriglstein，2026]]）。当材料与评估以预制形式到来时，共同设计者的姿态已经由供应商替教育者决定了。
 - **[[teacher-education|职前]]培养：**[[ai-tpack-preservice-math-teachers|基于 TPACK 的培训]]和[[educational-development]]项目让未来教师在进入课堂之前为人工智能增强的课堂做好准备。[[zhuang-zhang-chatgpt-math-teacher-education-2026|模拟学生角色扮演]]把它延伸为动手实践：一个扮演充满数学[[misconceptions|迷思概念]]的中学生的定制 ChatGPT 机器人（Student GPT），让职前教师在低风险环境中演练诊断与引导学生推理，为一项核心教学任务——读懂并补救学生的思维——做好准备。
 

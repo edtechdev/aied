@@ -1,7 +1,7 @@
 ---
 title: "Oppimisympäristöt järjestelminä"
 created: "2026-11-23T11:20:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:40:00-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition]
@@ -11,7 +11,7 @@ institutions: [governance, educational-policy-ai, change-management, institution
 level: [higher ed, k 12]
 confidence: medium
 translation_of: "concepts/learning-environments-as-systems"
-source_updated: "2026-11-23T11:20:00-05:00"
+source_updated: "2026-11-26T03:25:00-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -107,6 +107,14 @@ Suunnittelullinen käyttö tarkoittaa, että seuraukset suunnitellaan myös niil
 Sen teoreettisia naapureita ovat [[learning-theories|oppimisteoriat]] ja [[theories-and-frameworks|teoriat ja viitekehykset]]; [[activity-theory-aied|toimintateoria]], joka tarjoaa ristiriita-diagnostiikan; [[distributed-cognition|hajautettu kognitio]] ja [[situated-learning|sijoitettu oppiminen]], jotka sijoittavat kognition ihmisten ja ympäristöjen kesken; sekä [[network-analysis|verkostoanalyysi]], joka tekee osien ja vuorovaikutusten kuvasta menetelmän.
 
 Kaksi rajaa kannattaa ilmaista suoraan. [[computational-thinking|Laskennallisella ajattelulla]] on **järjestelmäajattelu** yhtenä omista käytännöistään — kyky määritellä järjestelmän rajat ja syntetisoida mikrotason vuorovaikutukset makrotason käyttäytymiseksi — mikä on oppijan *kognitiivinen* kapasiteetti eikä ympäristön ominaisuus; oppilaille suunnattu evidenssi on kyseisellä sivulla. Ja [[critical-thinking|kriittinen ajattelu]] ei ole systeemiperinne, vaikka niitä usein opetetaan yhdessä. Ympäristötason asenteen pitäminen erillään oppijatason kapasiteetista on se, mikä estää niiden sekoittumisen.
+
+## Käytännön seuraukset
+
+- **Opettajat.** Nimetkää taso, johon muutos kohdistuu, ja kysykää sitten, mikä liikkuu yhden tason ylös ja yhden alas.
+- **Kurssisuunnittelijat.** Tarkistakaa, mitä kurssille tulee institutionaalisista säännöistä ja arviointipolitiikasta, ennen kuin syytätte välinettä tuloksesta, jonka ympäristö tuotti.
+- **Opetuksen kehittäjät.** Etsikää yksisuuntaisia silmukoita: kojelauta, joka raportoi mahdollistamatta toimintaa, jättää opettajan harkinnan sinne, missä se oli.
+- **Hallinto.** Suunnitelkaa työmäärä, tuki ja hankinnat yhdessä pilotin kanssa, sillä siihen onnistunut kurssitason muutos yleensä pysähtyy.
+- **Tutkijat.** Ilmoittakaa erikseen taso, jota mittaatte, ja taso, jonka väitätte, ja nimetkää sitten mekanismi, jota pitkin vaikutus siirtyi niiden välillä.
 
 ## Yleiset väärinkäsitykset
 

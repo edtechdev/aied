@@ -1,7 +1,7 @@
 ---
 title: Lernumgebungen als Systeme
 created: "2026-11-23T11:20:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:40:00-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition]
@@ -11,7 +11,7 @@ institutions: [governance, educational-policy-ai, change-management, institution
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/learning-environments-as-systems
-source_updated: "2026-11-23T11:20:00-05:00"
+source_updated: "2026-11-26T03:25:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -107,6 +107,14 @@ Die Nutzung auf Designebene besteht darin, für Konsequenzen auf anderen Ebenen 
 Seine theoretischen Nachbarn sind [[learning-theories|Lerntheorien]] und [[theories-and-frameworks|Theorien und Frameworks]]; [[activity-theory-aied|Aktivitätstheorie]], die die Widerspruchsdiagnostik liefert; [[distributed-cognition|verteilte Kognition]] und [[situated-learning|situiertes Lernen]], die Kognition über Personen und Settings verteilen; und [[network-analysis|Netzwerkanalyse]], die das Bild der Teile und Interaktionen als Methode opertionalisiert.
 
 Zwei Grenzen sind deutlich zu benennen. [[computational-thinking|Informatisches Denken]] trägt **Systemdenken** als eine seiner eigenen Praktiken — die Fähigkeit, Systemgrenzen zu definieren und Wechselwirkungen auf Mikroebene in Verhaltensweisen auf Makroebene zu synthetisieren —, was eine *kognitive* Fähigkeit einer lernenden Person ist, keine Eigenschaft der Umgebung; siehe jene Seite für die Belege aus der Lernendenperspektive. Und [[critical-thinking|kritisches Denken]] ist keine Systemtradition, obwohl beide oft gemeinsam gelehrt werden. Die Haltung auf Umgebungsebene von der Fähigkeit auf Lernendenebene zu trennen ist es, was beide vor Verwechslung bewahrt.
+
+## Implikationen für die Praxis
+
+- **Lehrende.** Benennen Sie die Ebene, auf die eine Veränderung zielt, und fragen Sie dann, was sich eine Ebene höher und eine Ebene tiefer bewegt.
+- **Kursdesigner.** Prüfen Sie, was aus institutionellen Regeln und Prüfungspolitik in den Kurs hineinwirkt, bevor Sie einem Werkzeug ein Ergebnis anlasten, das die Rahmung erzeugt hat.
+- **Hochschuldidaktik.** Suchen Sie nach einseitigen Schleifen: Ein Dashboard, das berichtet, ohne Handeln zu ermöglichen, lässt das Urteil der Lehrkraft dort, wo es war.
+- **Hochschulverwaltung.** Planen Sie Arbeitslast, Support und Beschaffung zusammen mit dem Pilotprojekt, denn dort endet eine erfolgreiche Veränderung auf Kursebene meist.
+- **Forschende.** Nennen Sie getrennt die Ebene, die Sie messen, und die Ebene, die Sie behaupten, und benennen Sie dann den Mechanismus, über den ein Effekt zwischen beiden gewandert ist.
 
 ## Verbreitete Fehlvorstellungen
 

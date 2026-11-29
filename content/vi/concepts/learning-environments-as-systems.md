@@ -10,8 +10,8 @@ institutions: [governance, educational-policy-ai, change-management, institution
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/learning-environments-as-systems
-source_updated: "2026-11-23T11:20:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-26T03:25:00-05:00"
+updated: "2026-11-29T02:40:00-05:00"
 translation_note: "*Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*"
 contributors: [editor]
 ai_assist:
@@ -107,6 +107,13 @@ Những hàng xóm về lý thuyết của nó là [[learning-theories|lý thuy�
 
 Có hai biên giới đáng nêu rõ. [[computational-thinking|Tư duy tính toán]] mang **tư duy hệ thống** như một trong các thực hành của chính nó — khả năng định nghĩa ranh giới hệ thống và tổng hợp các tương tác ở cấp vi mô thành hành vi ở cấp vĩ mô — đó là một năng lực *nhận thức* của người học, không phải đặc tính của môi trường; xem trang đó để có bằng chứng hướng tới người học. Và [[critical-thinking|tư duy phản biện]] không phải một truyền thống hệ thống, dù hai thứ thường được dạy cùng nhau. Giữ lập trường ở cấp môi trường tách biệt khỏi năng lực ở cấp người học là điều giữ hai thứ không bị đánh đồng.
 
+## Hàm ý cho thực tiễn
+
+- **Giảng viên.** Gọi tên cấp độ mà một thay đổi nhắm tới, rồi hỏi điều gì dịch chuyển ở một cấp trên và một cấp dưới.
+- **Nhà thiết kế khóa học.** Kiểm tra điều gì đi vào khóa học từ quy định của tổ chức và chính sách đánh giá trước khi đổ lỗi cho một công cụ về kết quả mà bối cảnh đã tạo ra.
+- **Chuyên gia phát triển giảng viên.** Tìm những vòng lặp một chiều: một bảng điều khiển chỉ báo cáo mà không cho phép hành động sẽ để phán đoán của giảng viên nguyên chỗ cũ.
+- **Quản trị viên.** Lên kế hoạch khối lượng công việc, hỗ trợ và mua sắm song song với thí điểm, vì đó thường là nơi một thay đổi thành công ở cấp khóa học dừng lại.
+- **Nhà nghiên cứu.** Nêu riêng cấp độ bạn đo và cấp độ bạn khẳng định, rồi gọi tên cơ chế mà một hiệu ứng đã vượt qua giữa chúng.
 ## Những hiểu lầm phổ biến
 
 - **Nó là một lý thuyết học tập.** Không phải. Nó không tuyên bố gì về điều gì xảy ra bên trong người học, và nó không cạnh tranh với [[learning-theories|lý thuyết học tập]]. Đó là một lập trường về đơn vị phân tích và can thiệp, và nó tương thích với một số lời tường thuật về việc học cùng lúc.

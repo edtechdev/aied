@@ -1,7 +1,7 @@
 ---
 title: "শিক্ষাদান: এআই কীভাবে শিক্ষকদের কাজ, পরিচয় ও স্বাধীনতা পুনর্গঠন করে"
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-25T08:17:15-05:00"
+updated: "2026-11-29T02:40:00-05:00"
 type: concept
 foundations: [ai-literacy, educational-development, learning-design, teacher-ai-competency]
 pedagogy: [scaffolding]
