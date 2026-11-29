@@ -1,7 +1,7 @@
 ---
 title: La regolamentazione dell'IA nell'istruzione
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-08T14:14:01-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 foundations: [academic-integrity]
 ethics: [equity-in-ai-education, ethics, privacy, pedagogical-safety]
@@ -10,10 +10,14 @@ level: [higher ed]
 confidence: high
 institutions: [educational-policy-ai, governance]
 translation_of: "concepts/regulation"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -51,6 +55,7 @@ La regolamentazione è lo strato giuridico e politico della [[governance|governa
 - **L'etica come regolamentazione:** i quadri [[ethics|etica]] svolgono funzioni sempre più regolamentari — il [[ai-ethics-education-public-discourse|public discourse on AI ethics]] plasma le attese di policy, e la [[league-ethical-governance-student-data-2026|ethical governance of student data]] mostra come i principi etici si irrigidiscano in regole vincolanti.
 - **Legge sulle pari opportunità e sugli accomodamenti ragionevoli:** le regole sull'IA eccessivamente inclusive possono collidere con doveri statutari. [[wright-transcription-not-generation-2026|Wright (2026)]] sostiene che i divieti che bandiscono la "[[generative-ai|generative AI]]" senza distinguere la generazione di contenuti dalla conversione di formato catturano gli strumenti di trascrizione basati sull'IA e possono attivare il dovere di accomodamento ragionevole ai sensi dello UK Equality Act 2010, dello US Americans with Disabilities Act e dell'Australian Disability Discrimination Act 1992 — rendendo la stesura di un divieto una questione regolamentare, non solo di integrità accademica (si vedano i [[legal-issues-and-risks|legal issues and risks]]). [[li-genai-assessment-language-equity-2026|Li (2026)]] estende la stessa collisione alla provenienza linguistica: le regole di valutazione che non separano il legittimo supporto linguistico dalla sostituzione sostanziale impongono oneri di conformità distorti per coorte agli studenti che usano l'inglese come lingua aggiuntiva, e il quadro progettato per correggere questa situazione è difeso attraverso il ragionamento sulla discriminazione indiretta più l'aspettativa del diritto amministrativo che un decisore possa enunciare la regola applicata, le prove su cui si è basato e perché l'esito fosse proporzionale — il criterio che una impugnazione in sede di revisione applica a una decisione amministrativa.
 - **Conformità e responsabilità:** la [[student-regulatory-awareness-genai|student regulatory awareness]] esamina se chi apprende conosca e rispetti effettivamente le regole sull'IA, e i [[dot-framework-survey-2026|technology-adoption frameworks]] esplorano come le preoccupazioni regolamentari ed etiche influenzino le decisioni di adozione.
+- **Regolamentazione della valutazione:** Ofqual (2024) ritiene che un sistema di IA che agisca come unico correttore del lavoro degli studenti non sia conforme alla sua regolamentazione, e l'AI Act dell'UE classifica come ad alto rischio i sistemi che valutano gli esiti di apprendimento ([[kainth-classification-vs-generative-ai-grading-2026|Kainth, 2026]]). Kainth interpreta entrambe le cose come la fissazione di un test — trasparenza verso gli esperti della materia, caratteristiche rilevanti per il costrutto, ripetibilità e dati di addestramento specificabili — che i classificatori per singola domanda superano e i correttori generativi basati su prompt non superano.
 
 ## Il divario di governance
 

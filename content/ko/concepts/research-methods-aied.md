@@ -1,7 +1,7 @@
 ---
 title: AIED 연구 방법
 created: "2026-08-13T05:48:37-04:00"
-updated: "2026-11-07T23:52:37-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 foundations: [ai-education]
 assessment: [educational-measurement]
@@ -12,10 +12,14 @@ confidence: high
 connected_faqs: [research-gaps-aied, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, rct, research-methods-aied]
 translation_of: concepts/research-methods-aied
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-23T12:00:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -42,6 +46,8 @@ connected_articles: [ai-methodologies-science-education-research-2026, access-no
 AIED 연구의 중심 긴장은 인과 추론에 가장 강한 설계 — 무작위 실험 — 이 실제 AI 도구를 실제 교실에서 운용하기 가장 어려운 경우가 많고, 가장 진정성 있는 맥락(현장 배치, 사례 연구, 로그 자료 분석)은 인과적 통제가 더 약하다는 것입니다. 어떤 단일 방법도 이것을 해결하지 않습니다. 이 분야는 방법들 사이의 삼각검증을 통해, 그리고 각 설계가 어떤 종류의 주장을 뒷받침할 수 있는지를 명시적으로 밝힘으로써 나아갑니다. 모든 방법은 또한 관통하는 한계를 짊어집니다. 일반화 가능성, 측정 타당성, AI 변화의 빠른 속도, 재현 가능성, 그리고 이론의 빈약한 사용이 그것이며, 독자들은 이것을 저울질해야 합니다([[limitations-in-aied-research|aIEd 연구의 한계]] 참고).
 
 이 페이지의 주제는 발견이 아니라 방법입니다. [[learning-sciences|학습 과학]]은 이 방법들이 섬기는 실질적인 분야입니다. 이 페이지가 한 연구를 어떻게 설계하고 측정하고 보고해야 하는지를 다룬다면, 그 페이지는 이 분야가 사람이 어떻게 학습하는지와 학습 환경을 어떻게 설계해야 하는지에 관해 확립한 것을 다룹니다. 그리고 학습과학은 설계 기반 방법과 혼합 방법을 여러 선택지 가운데 둘이 아니라 그 분야의 대표적 접근으로 다룹니다.
+
+두 번째 틀짓기 질문은 분석 수준입니다. [[learning-environments-as-systems|학습 환경을 시스템으로 보기]]는 연구가 측정하는 수준 — 학습자, 강좌, 기관, 정책 — 이 귀결을 수반하는 이론적 결정이라고 주장합니다. 한 수준에서 도입된 효과가 다른 수준으로 전파되기 때문입니다. 도입된 수준만 측정하는 설계는 그 메커니즘을 완전히 놓칠 수 있습니다.
 
 이 페이지에 인접한 것은 [[ai-assisted-educational-research|AI 지원 교육 연구]]로, 이는 이 분야 고유의 작업 도구로서의 AI를 다룹니다. 문헌 검색, 선별, 고찰 자동화, 질적 코딩, 분석, 글쓰기가 여기에 해당하며, 교수법 연구(scholarship of teaching and learning) 같은 실무자 연구도 그 범위에 들고, 이 페이지가 서술하는 설계들과는 구별됩니다.
 
@@ -76,11 +82,13 @@ AIED 연구의 중심 긴장은 인과 추론에 가장 강한 설계 — 무작
 
 ### 질적 방법
 
-인터뷰, 포커스 그룹, 주제 분석은 학생과 교사가 AI 도구를 어떻게 경험하는지, 그것에 어떤 의미를 부여하는지, 그리고 표준화된 측정이 놓치는 긴장과 해가 무엇인지를 풍부하고 맥락적인 서술로 만들어 냅니다. [[hazra-safetutors-pedagogical-safety-2026|AI 튜터 안전에 관한 연구]]와 [[ai-changing-teaching-workflows|AI가 교수 업무 흐름을 바꾸는 방식]]은 질적 증거에 크게 의존합니다. 질적 접근의 전체 다룸 — 주제 분석, 근거이론, 현상학/현상기록학, 담화 분석, 관찰과 민족지, 사례 연구, 인터뷰와 포커스 그룹 — 은 전용 개념 페이지 [[qualitative-research|질적 연구]]를 참고하십시오.
+인터뷰, 포커스 그룹, 주제 분석은 학생과 교사가 AI 도구를 어떻게 경험하는지, 그것에 어떤 의미를 부여하는지, 그리고 표준화된 측정이 놓치는 긴장과 해가 무엇인지를 풍부하고 맥락적인 서술로 만들어 냅니다. [[hazra-safetutors-pedagogical-safety-2026|AI 튜터 안전에 관한 연구]]와 [[ai-changing-teaching-workflows|AI가 교수 업무 흐름을 바꾸는 방식]]은 질적 증거에 크게 의존합니다. 질적 접근의 전체 다룸은 전용 개념 페이지 [[qualitative-research|질적 연구]]에 있습니다. 주제 분석, 근거이론, 현상학/현상기록학, 담화 분석, 관찰과 민족지, 사례 연구, 인터뷰와 포커스 그룹이 여기에 들며, 각 방법에는 [[rubrics|모범 예시]]가 함께 실려 있습니다.
 
 - **강점:** 깊은 생태학적·개념적 통찰. 예상 밖의 현상, 위험, 메커니즘을 드러냅니다. 이론 구성과 신뢰, [[agency|자율성]], 저자와 같은 논쟁적 구인의 연구에 필수적입니다.
 - **한계:** 제한된 일반화 가능성. 해석적이고 연구자 의존적입니다. 작은 표본. 인과 주장에 대한 뒷받침이 약합니다. 여러 연구에 걸쳐 종합하기 어려울 수 있습니다.
 - **사례:** [[hazra-safetutors-pedagogical-safety-2026|Hazra (2026)]], [[ai-changing-teaching-workflows|Ler (2026)]], [[scaffolding-critical-engagement-genai-minority-students|Wang and Bian (2026)]].
+
+같은 전통은 한 강좌 전체에 걸쳐 펼쳐질 수 있습니다. 경험적 질적 연구에서 [[nouri-ai-research-methodology-students-2026|Nouri, Panahi와 Ghalavand(2026)]]는 17주짜리 연구방법 강좌에 걸쳐 의학도서관정보학 전공 학생 14명으로부터 경험 등록 양식(Experience Registration Forms) 138건을 수집한 뒤, 반복되는 참가자 연결 기록에 주제 분석을 적용했습니다. 학생들은 AI를 불확실성을 줄이고 제안서 작성을 시작하는 데 도움을 주는 지지적 연구 동반자로 서술하면서도, 조작된 참고문헌, 약화된 독립적 추론, 그리고 허용된 사용이 학습 지원인지 부정행위인지에 대한 불확실성을 함께 보고했습니다. 저자들은 이를 인식론적·윤리적 긴장을 도입하는 인지적 매개자로 읽고, 연구방법 교육에는 도구 접근만이 아니라 명시적인 비판적 AI 리터러시 지도가 필요하다고 주장합니다.
 
 ### 혼합 방법 설계
 

@@ -1,7 +1,7 @@
 ---
 title: "Designeducation"
 created: "2026-09-17T14:04:29-04:00"
-updated: "2026-11-19T01:10:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 foundations: [ai-literacy, design-thinking]
 pedagogy: [creativity, professional-training]
@@ -12,10 +12,14 @@ audience: [instructors, instructional designers, curriculum designers, faculty d
 level: [higher ed]
 confidence: high
 translation_of: concepts/design-education
-source_updated: "2026-11-18T10:20:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -72,7 +76,7 @@ Sie unterscheidet sich auch von [[design-thinking|Design Thinking]], einer mensc
 
 - **Disziplinen unterscheiden sich darin, welche Verhaltensweisen sich auszahlen.** [[same-ai-different-pathways|Shen (2026)]] verglich 221 Designstudierende mit 222 Wirtschafts-Studierenden und fand, dass [[ai-literacy|KI-Kompetenz]] sowohl [[prompt-engineering|Prompting]]-Kompetenz als auch Verifikationsverhalten vorhersagte (p < 0,001). Verifikation sagte in der Designkohorte direkt die Aufgabenqualität voraus, in der Wirtschaft die Kalibrierungsgenauigkeit — offene Ideenfindung gegenüber auditartigen analytischen Standards —, und Verifikation fungierte als [[metacognition|metakognitive]] Absicherung gegen [[cognitive-offloading|kognitives Offloading]].
 
-- **Studio-Urteile lassen sich annähern, wenn ein Bewertungsraster vermittelt.** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar et al. (2026)]] erhöhten die Übereinstimmung zwischen LLM und Mensch bei 80 Designpostern von 54,75% auf 81,25%, indem sie die Deskriptoren des Bewertungsrasters iterativ verfeinerten; Prompts für Lehrende, Peer-Reviewer und Antragsgutachter erzeugten epistemisch unterschiedliches Feedback zur selben Arbeit. Die Autoren behandeln das Bewertungsraster als revidierbare Schnittstelle zwischen pädagogischer Absicht und maschineller Inferenz und behalten [[human-in-the-loop-ai|menschliche Aufsicht]] gegenüber halluzinierten Begründungen bei.
+- **Studio-Urteile lassen sich annähern, wenn ein [[rubrics|Bewertungsraster]] vermittelt.** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar et al. (2026)]] erhöhten die Übereinstimmung zwischen LLM und Mensch bei 80 Designpostern von 54,75% auf 81,25%, indem sie die Deskriptoren des Bewertungsrasters iterativ verfeinerten; Prompts für Lehrende, Peer-Reviewer und Antragsgutachter erzeugten epistemisch unterschiedliches Feedback zur selben Arbeit. Die Autoren behandeln das Bewertungsraster als revidierbare Schnittstelle zwischen pädagogischer Absicht und maschineller Inferenz und behalten [[human-in-the-loop-ai|menschliche Aufsicht]] gegenüber halluzinierten Begründungen bei.
 
 - **Studierende verhandeln die Werkzeuge, statt sie einfach zu akzeptieren.** [[t2i-competence-paradox-2026|Liu, Meng & Zhang (2026)]] befragten 417 Kunst- und Designstudierende: Leistungserwartung, sozialer Einfluss, Neuheitswert und kreative Kompetenz sagten die Absicht zur Nutzung von Text-zu-Bild-Werkzeugen voraus, während die Aufwandserwartung negativ vorhersagte — gelesen als abkürzungsorientierte Nutzung für Kursarbeiten. Ihr Kompetenzparadox besteht darin, dass kreative Kompetenz die Absicht stützt, aber eine selektivere Nutzung vorhersagt, wenn Studierende Autorschaft und den Erhalt von Fähigkeiten abwägen — ein Problem der [[assessment-validity|Validität der Leistungsbeurteilung]] in einem Studio, in dem der Prozess der bewertete Gegenstand ist. [[rana-genai-design-thinking-2025|Rana et al. (2025)]] kamen aus 112 Reflexionen eines 12-wöchigen [[design-thinking|Design-Thinking]]-Kurses zu einem kompatiblen Schluss: Vorteile dominierten (86% positives Sentiment), ethische Bedenken trieben 62% des negativen Sentiments, und eine durch Scaffolding gestützte Integration bewegte Studierende von Skepsis zu 72% positiver Orientierung.
 - **GenAI kann einen Workflow unterstützen und gleichzeitig den kreativen Selbstglauben schwächen.** In einem Experiment mit 36 Architekturstudierenden entsprach ein DALL-E 3-Workflow der Referenzrecherche hinsichtlich bewerteter Leistung und kognitiver Belastung, doch die allgemeine kreative [[self-efficacy|Selbstwirksamkeit]] sank (DiD = −0,543), während das aufgabenspezifische Vertrauen stabil blieb ([[caeai-genai-architectural-design-creative-self-efficacy-2026|Xiao et al., 2026]]).

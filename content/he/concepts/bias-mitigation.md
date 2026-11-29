@@ -1,7 +1,7 @@
 ---
 title: צמצום הטיה
 created: "2026-10-12T19:40:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 technology: [generative-ai, llm]
@@ -11,10 +11,14 @@ level: [higher ed, k 12]
 confidence: high
 connected_resources: [writing-rhetoric-studies-in-the-loop]
 translation_of: concepts/bias-mitigation
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-27T01:40:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -87,6 +91,8 @@ connected_faqs: [ai-bias-fairness-education]
 - **ביקור צינור-רחב:** [[antiskillbench-persona-skills-privacy-2026|ביקור מיומנויות-פרסונה]] וביקורים שיטתיים כמו מחקר המסנן הפטרנליסטי מראים את הערך של ביקור מודלים בתנאי זהות לפני פריסה.
 - **מדידת הוגנות חסרה ברובה היכן שהניתוח מתרחב.** סקירת היקף PRISMA-ScR של 421 מחקרים המחילים NLP על הערכת הוראה של סטודנטים מצאה מדד הוגנות רשמי ב-8 מחקרים בלבד (1.9%) וסיכון שימוש מוסדי ב-18, בעוד מגבלות מחקר הופיעו ב-70.5% והגנות פרטיות ב-42.3%; המחברים קוראים את הד coexisting כ[[llm|אימוץ LLM]] מרחיב את הרפרטואר הטכני בלי רווחים פרופורציונליים בולידציה או בדיווח שימוש-אחראי ([[nlp-student-evaluation-teaching-scoping-review-2026|Eicher & da Silva (2026)]]).
 - **גודל קבוצה אינו ייצוג חוסר-יתרון:** שתיים מתוך שש שיטות הוגנות פוסט-הוק ניהלו תיקונים לקבוצות שכבר-מעובדות מכיוון שהשתמשו בגודל קבוצה להגדרת חוסר-יתרון; הקצאה מחדש של חוסר-יתרון על ידי פער נצפה ניהלה שיטה אחת אך השאירה את השנייה הופכת אפס תחזיות — גבול על מה שצמצום פוסט-הוק יכול לטעון ([[fairness-theatre-early-warning-systems-2026|McConvey et al. (2026)]]).
+
+[[villegas-ch-algorithmic-bias-reweighting-2026|Villegas-Ch et al. (2026)]] השוו דירוג-מחדש (reweighting) עם סילוק-הטיה יריבי בשני מאגרי נתוני חיזוי ומצאו שאף אחד מהם לא שלט: אימון יריבי העלה את הדיוק ב-ASSISTments תוך הרחבת שני מדדי פער, והדפוס התהפך ב-OULAD.
 
 ## צמצום לאורך צינור AI
 

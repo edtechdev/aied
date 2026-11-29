@@ -1,17 +1,21 @@
 ---
 title: 生涯学習
 created: "2026-10-10T22:38:07-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 pedagogy: [lifelong-learning, professional-training, scaffolding]
 technology: [adaptive-learning, generative-ai, intelligent-tutoring, llm, personalized-learning]
 level: [higher ed, k 12]
 confidence: medium
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_of: concepts/lifelong-learning
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -35,6 +39,8 @@ connected_articles: [ai-adult-learning-guidelines-dis2026, ai-guided-learning-au
 ## はじめに
 
 生涯学習とは、生涯にわたる継続的な教育——スキルの高度化、再訓練、[[educational-development|専門的な成長]]、そして正規の学位を超えた非公式の学習——を指します。AIはますますその中心にあります。大人の学習者を支える道具として、そして大人が継続的に更新しなければならない技能を変える力としての両方です。
+
+大人が学んだことを保つかどうかは、キャリア全体にわたって問われる[[deskilling|技能喪失]]の問いです。
 
 ## 研究に現れる生涯学習
 

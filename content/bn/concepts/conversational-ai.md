@@ -1,7 +1,7 @@
 ---
 title: "শিক্ষায় কথোপকথনমূলক এআই এজেন্ট"
 created: "2026-08-22T04:44:37-04:00"
-updated: "2026-11-25T10:32:34-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 foundations: [ai-literacy, human-ai-collaboration]
 technology: [conversational-ai, generative-ai, intelligent-tutoring, llm, pedagogical-agent]
@@ -9,9 +9,13 @@ confidence: medium
 connected_concepts: [intelligent-tutoring, pedagogical-agent, generative-ai, llm, student-ai-interaction, ai-literacy, human-ai-collaboration, cognitive-offloading, feedback, metacognition, self-regulated-learning, language-learning, academic-integrity, hallucination-risk, equity-in-ai-education, reducing-ai-misuse, speech-and-voice-technologies, parents-and-families, executive-function]
 connected_articles: [rho-disengaged-conversational-behaviors-2026, mata-sustaining-ai-enabled-student-support-2026, usher-faraon-who-grades-best-2026, llm-agents-5e-esl-grammar-2026, semantic-variability-llm-conversation-assessment-2026, colbran-student-perspectives-genai-chatbots-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, conversational-ai-agents-umbrella-review-2026, conversational-ai-tutors-framework, measuring-llm-tutors-teach-vs-solve, stanford-evidence-base-ai-k12-2026, rethinking-scaffolding-llm-tutors, conversational-agents-novice-programmers-scoping-2025, ba-ai-agents-cscl-review-2026, lee-wu-gender-motivation-genai-achievement-2026, liao-role-adaptive-ai-companion-book-talk-2026, xu-genai-collaborative-space-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, culturally-aware-student-stress-chatbot-2026, studentbench-ai-human-tutoring-gre-2026, pergantis-chatbots-executive-functions-systematic-review-2025, helpcoach-ai-help-seeking-scaffolding-2026, fang-chatbot-psychosocial-extended-use-2025, ai-conversational-interfaces-information-seeking-2026, polanco-dewitte-curriculum-tailoring-premium-2025, yan-domain-grounded-heritage-chatbot-2026]
 translation_of: concepts/conversational-ai
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-11-28T03:30:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: tencent/hy4-flash:free
     role: translation
     date: "2026-11-25"
@@ -19,6 +23,7 @@ ai_assist:
 ---
 
 *ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।*
+
 > **কথোপকথনমূলক এআই (CAI) এজেন্ট** — কথোপকথনকে অনুকরণ ও স্বয়ংক্রিয় করার জন্য এআই-চালিত বাক্য বা পাঠ্য-ভিত্তিক এজেন্ট, নিয়ম-ভিত্তিক চ্যাটবট থেকে শুরু করে NLP/ML এবং [[multimodal|মাল্টিমোডাল]] এলএলএম-ভিত্তিক সহকারী পর্যন্ত — শিক্ষার সবচেয়ে বহুল ব্যবহৃত এআই ইন্টারফেসের অন্তর্ভুক্ত; [[teacher-role|শিক্ষণ]], মনস্তাত্ত্বিক এবং অধিজ্ঞানীয় সহায়তার জন্য মূল্যায়ন করা হলেও প্রযুক্তিগত, জ্ঞানগত ও [[ethics|নৈতিক]] উদ্বেগ টিকে আছে।
 
 ## বিবেচনার প্রশ্ন
@@ -41,6 +46,8 @@ ai_assist:
 **চ্যাটবট থেকে টিউটরিং এজেন্টে।** CAI নিয়ম-ভিত্তিক FAQ চ্যাটবট থেকে [[intelligent-tutoring|টিউটরিং-কেন্দ্রিক]] [[pedagogical-agent|এজেন্ট]]-এর দিকে বিবর্তিত হয়েছে। [[conversational-ai-tutors-framework|কথোপকথনমূলক এআই টিউটর কাঠামো]] যুক্তি দেয় যে প্রমাণিত ITS [[ai-technologies|প্রযুক্তি]] ([[knowledge-tracing|জ্ঞান ট্রেসিং]], আবেগ শনাক্তকরণ, [[student-modeling|শিক্ষার্থী মডেলিং]]) জেনারেটিভ টিউটরদের ভিত্তি হওয়া উচিত, আর [[generative-ai|জেনারেটিভ এআই]] নমনীয় সংলাপ সরবরাহ করবে। [[measuring-llm-tutors-teach-vs-solve|এলএলএম টিউটর শিক্ষা দেয় না সমাধান করে]] এবং [[stanford-evidence-base-ai-k12-2026|টিউটরিং-নির্দিষ্ট বনাম সাধারণ এআই]]-এর গবেষণা দেখায় যে শিক্ষাগতভাবে নকশা করা [[guardrails|গার্ডরেল]] গুরুত্বপূর্ণ: কাঁচা সাধারণ চ্যাটবট যুক্তি সংক্ষিপ্ত করতে পারে, অথচ কাঠামোবদ্ধ টিউটর [[desirable-difficulties|উৎপাদনশীল সংগ্রাম]] বজায় রাখে।
 
 সমস্যা- ও প্রকল্প-ভিত্তিক শিখন গবেষণায়, সাধারণ চ্যাটবট কোর্স প্ল্যাটফর্ম বা ভার্চুয়াল রোগীতে রূপান্তরিত সিস্টেমের চেয়ে বড় সমন্বিত প্রভাব দিয়েছে (g = 0.970 বনাম 0.455), তাই নকশার চেয়ে প্রদান-ধরণ বেশি গুরুত্বপূর্ণ হতে পারে ([[chen-pbl-pjbl-genai-meta-analysis-2026|Chen et al. (2026)]])।
+
+উল্টো ক্রমটি দেখা যায় যখন বিশেষ-নির্মিত ব্যবস্থাটি প্ল্যাটফর্ম-হোস্টেড নয়, বরং [[curriculum-design|পাঠ্যক্রম]]-অনুযায়ী তৈরি। 2,440 জন মাধ্যমিক শিক্ষার্থী নিয়ে প্রাক-নিবন্ধিত একটি ফ্লেমিশ [[rct|এলোমেলো নিয়ন্ত্রিত পরীক্ষায়]] একটি সাধারণ-উদ্দেশ্যের চ্যাটবট প্রথাগত নির্দেশনা থেকে আলাদা করা যায় না এমন শিখন-ফলাফল তৈরি করেছে (−0.004 SD)। নির্দিষ্ট অর্থ-সাক্ষরতা মডিউলের জন্য নির্মিত একটি চ্যাটবট সেই ফলাফল 0.126 SD বাড়িয়েছে, এবং পার্থক্যটি সমাপ্তির মধ্য দিয়ে গেছে: উপযোগী সরঞ্জামটি মডিউল-সমাপ্তি 13.2 শতাংশ-পয়েন্ট বাড়িয়েছে 23.8%-এর ভিত্তির বিপরীতে, আর সাধারণ সরঞ্জামটি তা করেনি ([[polanco-dewitte-curriculum-tailoring-premium-2025|Polanco-Jiménez ও De Witte, 2025]])। এলোমেলো নমুনার মাত্র 25.3% সম্পূর্ণ উত্তর-পরীক্ষার ডেটা দিয়েছে, তাই অনুমানটি নির্ভর করে সেই অনুপস্থিত স্কোরগুলো কীভাবে গণনা করা হয় তার ওপর। দুটি ফলাফল পরস্পর-সামঞ্জস্যপূর্ণ: একটি সমন্বিত [[meta-analysis-systematic-review|মেটা-বিশ্লেষণ]] সরঞ্জাম-ধরনের গড় প্রভাব অনুমান করে, অন্যদিকে এই পরীক্ষাটি একটি নির্দিষ্ট পাঠ্যক্রমের বিপরীতে নকশা করার রিটার্ন মাপে — এবং কেবল উপযোগী সরবরাহই এমন শিক্ষার্থীদের আকর্ষণ করেছে যারা অন্যথায় থেমে যেত।
 
 [[benchmark|বেঞ্চমার্ক]] শিক্ষার্থীরা কতখানি স্ক্যাফোল্ডিং গ্রহণ করে তা বাড়িয়ে বলতে পারে: নয়টি ডেটাসেটের 9,490টি চ্যাটে, বাস্তব বাস্তবায়নে শিক্ষার্থীরা আন্তঃব্যক্তিক কম খরচে চ্যাটবটের শিক্ষাগত কাঠামো এড়িয়ে নিজেদের লক্ষ্যের দিকে মিথস্ক্রিয়া পরিচালিত করেছে — এটি বিচ্ছিন্নতা নয়, বরং একটি যান্ত্রিক [[help-seeking|সহায়তা-সন্ধান]] পদক্ষেপ ([[rethinking-scaffolding-llm-tutors|Neagu et al. (2026)]])।
 

@@ -1,17 +1,21 @@
 ---
 title: 인간-AI 협업
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-11-29T03:05:00-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
 translation_of: concepts/human-ai-collaboration
-source_updated: "2026-11-24T13:05:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -105,6 +109,8 @@ connected_articles: [ai-emotional-alerts-teachers-mathematics-classroom-2026, ai
 - **파트너십은 학생 학습뿐 아니라 연구 과정 자체로 확장됩니다.** [[potter-participatory-design-writing-analytics-2026|Potter 등(2026)]]은 GPT-4o가 보안 RAG 플랫폼에서 코드와 예비 주제의 초안을 작성하게 하고, 세 명의 핵심 연구자와 두 명의 외부 검증자가 해석적 권위를 유지하여 네 가지 최종 주제로 통합했습니다. 이 혼합 워크플로는 연구자의 노동을 제거한 것이 아니라 재분배했습니다.
 
 - **역할 교대는 AI와 무관한 협업 레버입니다.** [[zhu-ai-pair-programming-secondary-2026|Zhu et al. (2026)]]는 짝 프로그래밍에서 드라이버–내비게이터 역할을 교대시키는 것이 AI 지원이 있든 없든 인지 부하와 프로그래밍 불안을 낮추었음을 발견했습니다. 그러므로 이점 가운데 일부는 도구가 아니라 인간의 짝 맺기에 속합니다.
+
+협업의 단위는 이자 관계(dyad)가 아니라 삼자 관계(triad)로 서술되기도 합니다. 그 설명에서 시스템은 대화적으로 반응하는 내용을 제공하지만 인식론적 책임은 인간에게 남으며, 그것을 떠받치는 역량은 그 기여 자체를 평가해야 하는 제3의 요소에 관한 생성–평가적 추론입니다([[conrad-dyad-triad-human-ai-collaboration-2026|Conrad, 2026]]). 그곳에서 명명된 실패 양식은 상호 위임으로, 과제가 시스템에 의해 설계되고 시스템에 의해 완료되어 사람은 결과를 읽는 일만 남게 됩니다.
 
 - **책임 있는 위임으로서의 역량.** [[li-human-ai-professional-competence-2026|Li and Torrisi-Steele (2026)]]는 인간–AI 전문 역량(Human–AI Professional Competence)을 도입하고, 560명의 학습자와 240명의 교수진을 걸쳐 인지적 위임만으로는 그것을 예측하지 못하지만(β = −.041, p = .242) 인지적 소유와 경험적 판단은 그것을 예측한다고 발견합니다. 교수진 역시 위임 가능한 집행과 위임 불가능한 검증·판단을 구별합니다.
 

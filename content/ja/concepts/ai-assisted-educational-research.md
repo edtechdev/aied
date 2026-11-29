@@ -1,7 +1,7 @@
 ---
 title: 教育研究におけるAIの支援
 created: "2026-10-10T22:04:20-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 foundations: [ai-literacy, human-ai-collaboration, academic-integrity]
 technology: [generative-ai, llm, human-in-the-loop-ai, simulating-students, simulation]
@@ -14,10 +14,14 @@ page_kind: [synthesis]
 connected_faqs: [making-simulated-students-behave-like-learners, how-can-ai-assist-with-educational-research]
 confidence: medium
 translation_of: concepts/ai-assisted-educational-research
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -102,7 +106,7 @@ ChatGPT-4o と Copilot にプロンプトを与えると、コミュニケーシ
 
 [[zambrano-llm-human-ai-codebook-development-2026|Zambrano ら（2026）]]は、LLM によるコードブック構築のための 4 つの理論注入の方略——理論なし、理論の名前のみ、完全な参考文献の提示、論文の提示——を、5 人の評価者が 7 次元で評価した 12 のコードブックにわたって比較しています。理論の名前だけを与えて論文を与えない方が、有用性（Full References Given の 3.20 に対し 4.40）と具体性（Papers Provided の 2.40 に対し 3.80）で全文を与えることを上回り、論文の全文は理論的な整合（3.60 に対し 4.60）でのみ勝ち、避けるよう指示されたにもかかわらずモデルの 4 段階を再現しました。人間の精緻化はどちらの研究でも不可欠なままでした。2 人のコーダーが重複する GPT の提案を統合し、最終的なコードブックは 11 と 15 の構成概念に落ち着いたので、ワークフローは委任ではなく協働でした。
 
-[[zhou-gaiva-human-ai-video-analysis-2026|Zhou ら（2026）]]は、映像の様態でのコーディングの最初の証拠を提供します。教室の文字起こしの GPT-4o によるコーディングは、Coordinated Collaboration でカッパ 0.91 に達し、人間同士のカッパは 0.83 でした。人間の評価者は文字起こしのルーブリックを信頼できる形で適用し、二重にコーディングされた部分集合で正確さ、完全さ、具体性にわたって ICC 0.89〜0.99 でした。MLLM による文字起こしの後に文字起こしに基づく LLM のコーディングを行うという段階的な設計が結果を担いました。直接の映像のコーディングは、人間との一致が最高でもカッパ 0.20 だったからです。
+[[zhou-gaiva-human-ai-video-analysis-2026|Zhou ら（2026）]]は、映像の様態でのコーディングの最初の証拠を提供します。教室の文字起こしの GPT-4o によるコーディングは、Coordinated Collaboration でカッパ 0.91 に達し、人間同士のカッパは 0.83 でした。人間の評価者は文字起こしの[[rubrics|ルーブリック]]を信頼できる形で適用し、二重にコーディングされた部分集合で正確さ、完全さ、具体性にわたって ICC 0.89〜0.99 でした。MLLM による文字起こしの後に文字起こしに基づく LLM のコーディングを行うという段階的な設計が結果を担いました。直接の映像のコーディングは、人間との一致が最高でもカッパ 0.20 だったからです。
 
 [[marrone-genai-qualitative-coding-metacognitive-reflections-2026|Marrone ら（2026）]]は、これまでで最大の多利害関係者のコーディングの事例を報告しています。14,100 件の学生の内省で GPT-4o-mini を微調整し、学校、大学、州の教育省にわたる 18,883 件のラベル付き標本を得ました。正確さは構成概念に依存し、目標設定は 91.28%、学習についての内省は 67.44%、努力の調整は 60.74% で、最終的な分割では全体で 81.94% でした。9 段階の共設計のワークフローはおよそ 744 時間を要し、そのほぼ 500 時間は専門的なアルゴリズム開発の労働でした。
 

@@ -1,7 +1,7 @@
 ---
 title: "Soutien aux étudiants et réussite"
 created: "2026-10-01T20:31:35-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [ai-education, human-ai-collaboration]
 pedagogy: [help-seeking, student-experience, student-engagement]
@@ -15,10 +15,14 @@ level: [higher ed, undergraduate]
 confidence: high
 connected_faqs: [ai-agents-support-students-instructors, institutional-ai-policy]
 translation_of: concepts/student-support-and-success
-source_updated: "2026-11-19T10:16:37-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -104,15 +108,19 @@ Les systèmes de soutien agissent sur les étudiants, ce qui rend leurs modes de
 
 La durabilité, dans cette littérature, est une propriété organisationnelle, et non technique. Le programme de CSUN a survécu quatre ans parce que le canal était détenu de manière centrale, supervisé conjointement par le bureau des études de premier cycle et le bureau du registraire, et rédigé par un seul spécialiste de la communication afin d'assurer une voix cohérente. Son ciblage s'est dégradé pour une raison tout aussi organisationnelle : parce que les données des étudiants n'étaient pas centralisées, un rappel d'aide financière exigeait qu'un bureau identifie les non-déclarants et qu'un autre transmette le sous-ensemble, et cette friction était suffisamment lourde pour que les campagnes ciblées passent de 36 % de l'ensemble des campagnes en AY2018-19 à 6 % en AY2022-23. L'endroit où le travail est réalisé, qui détient les données, et si la coordination entre unités est soutenable, déterminent ce qu'un système de soutien peut réellement faire — c'est pourquoi le travail dépend du [[change-management|management du changement]], de la [[governance|gouvernance]] et de la [[educational-policy-ai|politique éducative et IA]] plutôt que du seul déploiement.
 
+La disponibilité automatisée n'est pas du soin : la détresse, le handicap et les difficultés matérielles exigent une interprétation, une escalade et une personne responsable de la réponse (Zagami, 2026). Cela fait d'une voie d'escalade nommée, et d'une personne qui peut en être tenue responsable, une partie des conditions institutionnelles plutôt qu'un filet de secours pour le moment où le système échoue ([[zagami-connection-requires-refusal-2026|Zagami, 2026]]).
+
 ## Connexions avec les concepts liés
 
-Le soutien aux étudiants se rattache à la [[student-experience|expérience étudiante]] comme contrepartie tournée vers l'étudiant — les mêmes technologies vues du côté de l'étudiant plutôt que de celui de l'institution — et à la [[help-seeking|recherche d'aide]] pour le mécanisme par lequel les étudiants qui ont besoin de soutien l'obtiennent effectivement ; le démarchage et les assistants spécifiques à un cours sont deux tentatives pour abaisser le coût de la demande. L'[[learning-analytics|analytique de l'apprentissage]] détient la prédiction qui alimente l'allocation, la [[student-modeling|modélisation de l'apprenant]] et le [[knowledge-tracing|suivi des connaissances]] les modèles sous-jacents, et [[recommender-systems-and-learning-paths|les systèmes de recommandation et les parcours d'apprentissage]] la couche de recommandation. Elle se relie au [[well-being|bien-être]] à travers les systèmes de santé mentale et de prévention sur le campus, au [[career-development-and-readiness|développement de carrière et à la préparation]] comme le résultat qui suit l'achèvement, à l'[[equity-in-ai-education|équité]] et à la [[privacy|confidentialité]] à travers les risques d'agir sur des scores, et à l'[[administrator|administration]], aux [[stakeholders|parties prenantes]] et au [[change-management|management du changement]] comme les rôles et les processus qui décident si l'ensemble se pérennise. Les [[learning-gains|gains d'apprentissage]] sont le nœud de mesure adjacent : ses résultats sont administratifs plutôt que pédagogiques, et les deux n'évoluent pas ensemble.
+Le soutien aux étudiants se rattache à la [[student-experience|expérience étudiante]] comme contrepartie tournée vers l'étudiant — les mêmes technologies vues du côté de l'étudiant plutôt que de celui de l'institution — et à la [[help-seeking|recherche d'aide]] pour le mécanisme par lequel les étudiants qui ont besoin de soutien l'obtiennent effectivement ; le démarchage et les assistants spécifiques à un cours sont deux tentatives pour abaisser le coût de la demande. L'[[learning-analytics|analytique de l'apprentissage]] détient la prédiction qui alimente l'allocation, la [[student-modeling|modélisation de l'apprenant]] et le [[knowledge-tracing|suivi des connaissances]] les modèles sous-jacents, et [[recommender-systems-and-learning-paths|les systèmes de recommandation et les parcours d'apprentissage]] la couche de recommandation. Elle se relie au [[well-being|bien-être]] à travers les systèmes de santé mentale et de prévention sur le campus, au [[career-development-and-readiness|développement de carrière et à la préparation]] comme le résultat qui suit l'achèvement, à l'[[equity-in-ai-education|équité]] et à la [[privacy|confidentialité]] à travers les risques d'agir sur des scores, et à l'[[administrator|administration]], aux [[stakeholders|parties prenantes]] et au [[change-management|management du changement]] comme les rôles et les processus qui décident si l'ensemble se pérennise. Elle se relie aussi à l'[[belonging|appartenance]], le résultat que la plupart du travail de soutien cherche à produire, et à la [[pedagogical-safety|sécurité psychologique]] comme la condition dans laquelle les étudiants admettent qu'ils ont besoin d'aide en premier lieu.
+
+Les [[learning-gains|gains d'apprentissage]] sont le nœud de mesure adjacent : ses résultats sont administratifs plutôt que pédagogiques, et les deux n'évoluent pas ensemble.
 
 ## Idées fausses courantes
 
 **« Prédire quels étudiants auront des difficultés est l'intervention. »** La prédiction est l'intrant du soutien et n'est pas le soutien. Les données probantes les séparent délibérément. Un tableau de bord d'alerte précoce qui aboutit à un score a ajouté de la mesure sans ajouter de l'aide.
 
-**« Un programme de rétention qui a relevé la persistance prouve que l'IA a fonctionné. »** Il prouve que le programme a fonctionné, et la couche d'IA doit être évaluée séparément du démarchage qu'elle déclenche. Une étude randomisée sur quatre ans de CSUNny, un chatbot par messages non génératif de la California State University, Northridge, a suivi **deux cohortes de premier cycle (N = 8 708)** pendant **huit semestres**, avec des **taux de désinscription annuels ne dépassant jamais 4 %** — un résultat de réceptivité solide à propos de la *messagerie*, et non la preuve qu'un système génératif ou prédictif obtiendrait le même résultat.
+**« Un programme de rétention qui a relevé la persistance prouve que l'IA a fonctionné. »** Il prouve que le programme a fonctionné, et la couche d'IA doit être évaluée séparément du démarchage qu'elle déclenche. L'essai CSUNny en montre directement la limite : un taux de désinscription inférieur à 4 % sur huit semestres est un résultat à propos de la *messagerie*, et non la preuve qu'un système génératif ou prédictif obtiendrait le même résultat.
 
 **« L'échelle des résultats se confond : l'engagement, c'est la rétention. »** Chaque barreau mesure autre chose — s'inscrire, répondre, persister, terminer — et un programme peut faire bouger les barreaux inférieurs en laissant les supérieurs plats. Rapporter la part de répondants comme une réussite commet précisément cette substitution.
 

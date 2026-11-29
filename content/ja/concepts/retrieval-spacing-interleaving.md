@@ -1,7 +1,7 @@
 ---
 title: 検索練習、間隔空け、交互学習
 created: "2026-10-10T23:10:00-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 pedagogy: [desirable-difficulties, metacognition, self-regulated-learning, mastery-learning, prior-knowledge, transfer-of-learning]
 foundations: [cognitive-offloading]
@@ -12,10 +12,14 @@ audience: [instructors, learners, instructional designers]
 page_kind: [synthesis]
 confidence: high
 translation_of: concepts/retrieval-spacing-interleaving
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -89,7 +93,7 @@ connected_articles: [adaptive-pretesting-retention, memdora-ai-spaced-repetition
 
 - **小規模サンプルと単一の文脈。** プレテスト研究の分析サンプルは、1つの応用統計学コースの学部生89名であり、群あたり27–34名である。LLM相互作用研究はn = 22の単一群設計で、因果的主張を支持しない。ティーチバック研究は参加者22名である。プレテスト研究の著者らは、一般化可能性のためには領域や課題種類を横断した反復が必要だと述べている。
 - **短期または欠如した保持間隔。** 相互作用深度研究は即時再生のみを検証し、遅延測定がないため、その有意差なしという結果は、あくまで短期保持に限った有意差なしである。Memdoraの保持上の利点も[[llm-interaction-depth-task-quality-recall-2026|LLM深度の解離]]も、分散学習の文献が要求する数週間にわたって追跡されていない。プレテスト研究の7週間の観察窓が、利用可能な中で最長である。
-- **[[self-report-measures|自己報告]]と代理指標。** プレテスト研究における練習努力は、会話ログに基づきルーブリックに照らして2名の評定者が採点する行動指標であり、著者らはこれが内的な[[motivation|動機づけ]]状態の測定ではないと明示している。LLM深度の指標はキーワードに基づく代理指標であり、説明を求める行為の質ではなく、その表面的な形式を捉えている。
+- **[[self-report-measures|自己報告]]と代理指標。** プレテスト研究における練習努力は、会話ログに基づき[[rubrics|ルーブリック]]に照らして2名の評定者が採点する行動指標であり、著者らはこれが内的な[[motivation|動機づけ]]状態の測定ではないと明示している。LLM深度の指標はキーワードに基づく代理指標であり、説明を求める行為の質ではなく、その表面的な形式を捉えている。
 - **計測とモデリングの限界。** [[knowledge-tracing|知識追跡]]モデルは、分散学習の判断がまさにそれを必要とする場面で機能せず、著者らは過去の成功を、実際の運用に即した検証ではなく、事後的な全データセットへの適合に帰している。バイリンガル対応コンパニオンのフラッシュカードの質はグラウンドトゥルースに対して検証されておらず、自動ファクトチェック層も存在せず、成果に関する研究は一切実施されていない。
 - **インターリービングには実質的に直接的証拠がない。** ブロック学習とインターリービングの比較研究は存在せず、インターリービングが複数の選択可能な戦略のうちの1つとして登場するシミュレーションのみである。
 - **対象集団と内容。** 証拠基盤は[[higher-ed|高等教育]]、STEMと統計学の教材、および幾何学と重回帰の内容に由来する事実とスキルの区別に集中している。[[k-12|K-12]]環境、[[humanities-education|人文学]]やライティング、そして非西洋の教室への一般化は、これらの研究によって確立されていない。

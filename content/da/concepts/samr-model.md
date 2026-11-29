@@ -8,12 +8,16 @@ page_kind: [framework]
 audience: [instructors, curriculum designers, researchers]
 level: [k 12, higher ed]
 confidence: high
-updated: "2026-11-08T06:59:36-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 translation_of: "concepts/samr-model"
-source_updated: "2026-11-02T09:55:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-08"
@@ -46,7 +50,7 @@ SAMR beskriver dybden af den teknologiske transformation af læringsopgaver. Det
 
 SAMR parres ofte med [[icap-framework|ICAP-rammen]], fordi de to stemmer overens: de fire madlavning-til-læring-scenarier i [[thermomix-genai-education-analogy-2026|Rummel, Nachtigall & Panadero (2026)]] kortlægger ICAP-[[student-engagement|engagement]]-tilstande på SAMR-niveauer — ICAP *Passive* med SAMR *Substitution*, *Active* med *Augmentation*, *Constructive* med *Modification* og *Interactive* med *Redefinition* — og illustrerer en progression fra passiv delegering til interaktiv medkonstruktion.
 
-## Evidens fra vidensbasen
+## Evidens fra forskningen
 
 - **AI-integration i videregående uddannelse er i høj grad gradvis, ikke transformerende.** [[alsheikh-mapping-ai-integration-higher-education-2026|AlSheikh m.fl. (2026)]] vurderede i et PRISMA-systematisk review af 22 interventionsstudier, udvalgt blandt 959 poster, AI-integration med SAMR-modellen og fandt, at de fleste studier klyngede sig på **Substitution- eller Augmentation**-niveauet, med færre på Modification og kun ét, der nærmede sig Redefinition. AI blev typisk introduceret for at forbedre eksisterende praksis — domineret af [[automated-assessment|automatisering af evaluering]] og [[personalized-learning|personaliserede læringsstøtte]] — snarere end for at gentænke læseplaner eller [[learning-gains|læringsudbytter]].
 - **SAMR er en almindelig analytisk linse for GenAI-drevet [[curriculum-design|pensum]]ændring.** [[rewriting-curriculum-genai-pedagogy-2026|Sabani m.fl. (2026)]] kortlægger fem læseplansskift (statisk til dynamisk, formidling til kapacitet, lokalt til [[governance|institutionelt]]) på etablerede linser, herunder SAMR og konstruktiv sammenhæng, og bruger modellen til at tydeliggøre de [[pedagogy|pædagogiske]] mekanismer, hvorved GenAI omformer læseplanen.
@@ -64,7 +68,7 @@ Tre rammer forveksles ofte, men besvarer forskellige spørgsmål:
 - **[[tpack|TPACK]]** beskriver den *viden*, en lærer har brug for for at integrere teknologi effektivt — samspillet mellem teknologisk, pædagogisk og indholdsmæssig viden, i AI-tiden udvidet til AI-TPACK/GenAI-TPACK.
 - **SAMR** klassificerer *hvor dybt* en teknologi transformerer en læringsopgave, fra forbedring til redefinition.
 
-SAMR forstås bedst som en linse for integrationsdybde, der bruges i planlægning og evaluering, og som supplerer adoptionsteori (der forklarer optagelse) og TPACK (der forklarer lærerens formåen). I AI-tiden bruges den mest produktivt til at spørge, om generativ AI anvendes til at forbedre eksisterende opgaver eller til at muliggøre genuint nye — en skelnen, der går igen i vidensbasens forskning i evaluering og læseplaner.
+SAMR forstås bedst som en linse for integrationsdybde, der bruges i planlægning og evaluering, og som supplerer adoptionsteori (der forklarer optagelse) og TPACK (der forklarer lærerens formåen). I AI-tiden bruges den mest produktivt til at spørge, om generativ AI anvendes til at forbedre eksisterende opgaver eller til at muliggøre genuint nye — en skelnen, der går igen i forskningen om evaluering og læseplaner.
 
 ## Implikationer for praksis
 

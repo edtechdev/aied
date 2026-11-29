@@ -1,7 +1,7 @@
 ---
 title: Teorie dell'apprendimento
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-11-29T13:23:43-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [behaviorism, learning-theories, metacognition, self-regulated-learning]
@@ -10,10 +10,14 @@ level: [higher ed]
 confidence: high
 connected_faqs: [research-gaps-aied]
 translation_of: "concepts/learning-theories"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-24T01:20:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -59,6 +63,8 @@ La knowledge base documenta diverse famiglie di teorie dell'apprendimento, ciasc
 
 Una revisione sistematica del 2026 su 163 studi sulla GenAI mappa la letteratura su cinque tradizioni teoriche e trova dominanti i progetti costruttivisti e connessionisti, con i progetti comportamentisti di rinforzo confinati in gran parte nelle piattaforme adattive del livello primario ([[saranya-pedagogical-practices-genai-learning-theories-2026|Saranya e Saravanan, 2026]]). I revisori hanno inferito la teoria di ciascuno studio dalla pratica descritta perché gli studi primari raramente ne nominavano una, ed è questo stesso un risultato sul modo in cui il campo rende conto della teoria.
 
+Il divario teorico si allarga una volta che gli agenti agiscono senza essere chiamati in causa. [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al. (2026)]] codificano 170 articoli sull'IA agentica nell'educazione e trovano che 153 (90,0%) non impegnano alcuna teoria dell'apprendimento, 6 (3,5%) ne nominano una, e 164 (96,5%) non mostrano integrazione oltre una menzione superficiale. I quadri centrali sono quasi assenti: il [[cognitive-offloading|carico cognitivo]] compare in un solo articolo, mentre la teoria degli schemi e la [[sociocultural-learning|teoria socioculturale]] non compaiono in nessuno, benché tutte e tre incidano direttamente su come un agente dovrebbe scandire, strutturare e mediare l'istruzione. La revisione propone l'anticipazione dello scaffolding, il carico di autonomia e l'autonomia distribuita come costrutti per estendere i quadri esistenti agli agenti che prendono l'iniziativa.
+
 ## Teorie dell'apprendimento e guadagni di apprendimento
 
 Le teorie dell'apprendimento sono in ultima analisi valutate dai loro esiti, e il concetto di [[learning-gains|guadagni di apprendimento]] della knowledge base è il punto in cui la teoria incontra l'evidenza. Ciascuna teoria fa una previsione diversa su ciò che *conta* come apprendimento e su come misurarlo: il comportamentismo prevede guadagni osservabili di prestazione in compiti di esercitazione e feedback; il costruttivismo prevede una comprensione più profonda che si trasferisce a problemi nuovi; la teoria socioculturale prevede guadagni nella partecipazione e nella [[problem-solving|risoluzione di problemi]] mediata; la teoria del carico cognitivo prevede guadagni solo quando l'istruzione rispetta i limiti della memoria di lavoro. Le scelte di misurazione, dunque, decidono quale previsione teorica una valutazione può confermare. Nell'era dell'IA, la netta divergenza tra la prestazione assistita dall'IA e i [[learning-gains|guadagni di apprendimento]] non assistiti (vedi [[generative-ai-reduced-study-time-math|Rismanchian (2026)]], [[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg (2026)]]) può essere letta attraverso questa lente: una lettura comportamentista vede i punteggi gonfiati nei compiti a casa come un successo, mentre una lettura costruttivista, focalizzata sulla comprensione duratura, vede la stessa evidenza come un fallimento dell'apprendimento.
@@ -87,7 +93,7 @@ Il lavoro teorico recente estende il filone classico in diverse direzioni, ciasc
 
 ## Come la knowledge base organizza questo filone
 
-Anziché trattare le teorie dell'apprendimento come filosofia astratta, la knowledge base fonda ciascuna nella ricerca sull'IA nell'educazione che la utilizza. Le pagine [[constructivist|costruttivista]] e [[behaviorism|comportamentista]] documentano come i progetti di IA incarnino (o tradiscano) ciascuna teoria; la Teoria del Carico Cognitivo, l'[[self-regulated-learning|apprendimento autoregolato]], la [[metacognition|metacognizione]] e il [[transfer-of-learning|trasferimento dell'apprendimento]] collegano la teoria a meccanismi ed esiti specifici dell'IA. Questo rispecchia il modo in cui la knowledge base tratta altri domini ombrello come il [[feedback]] e la [[assessment|valutazione]] — un sistema coerente di concetti interagenti piuttosto che pagine isolate.
+Anziché trattare le teorie dell'apprendimento come filosofia astratta, la knowledge base fonda ciascuna nella ricerca sull'IA nell'educazione che la utilizza. Le pagine [[constructivist|costruttivista]] e [[behaviorism|comportamentista]] documentano come i progetti di IA incarnino (o tradiscano) ciascuna teoria; la Teoria del Carico Cognitivo, l'[[self-regulated-learning|apprendimento autoregolato]], la [[metacognition|metacognizione]] e il [[transfer-of-learning|trasferimento dell'apprendimento]] collegano la teoria a meccanismi ed esiti specifici dell'IA. Questo rispecchia il modo in cui la knowledge base tratta altri domini ombrello come il [[feedback]] e la [[assessment|valutazione]] — un sistema coerente di concetti interagenti piuttosto che pagine isolate. Vale la pena dichiarare il confine: gli [[learning-environments-as-systems|ambienti di apprendimento come sistemi]] non sono una teoria dell'apprendimento. Non avanzano alcuna pretesa su ciò che accade dentro chi apprende; trattano l'ambiente come un sistema a più livelli e chiedono come interventi e misurazione vadano collocati al suo interno.
 
 ## Le teorie dell'apprendimento e l'"educazione sull'IA"
 

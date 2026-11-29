@@ -6,12 +6,16 @@ technology: [adaptive-learning, personalized-learning]
 assessment: [assessment]
 confidence: medium
 created: "2026-09-28T21:04:13-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 translation_of: concepts/mastery-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: translation
     date: "2026-09-28"
@@ -39,6 +43,8 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, neural
 ## Introducción
 
 El aprendizaje para el dominio sostiene que el rendimiento debe mantenerse constante mientras el tiempo y el apoyo varían: quienes aprenden trabajan a través de unidades pequeñas y bien secuenciadas y reciben retroalimentación correctiva hasta cumplir un criterio de dominio, en lugar de avanzar sin importar lo que hayan aprendido. El replanteamiento de Bloom sitúa la [[formative-assessment|evaluación formativa]] frecuente y una definición explícita de la competencia en el centro de la enseñanza, y es justamente esa combinación —diagnóstico, retroalimentación, ritmo adaptativo— la que automatizan el [[adaptive-learning|aprendizaje adaptativo]] y la [[intelligent-tutoring|tutoría inteligente]]. Por eso la IA amplía la viabilidad de los enfoques de dominio y agudiza la pregunta de si la retroalimentación generada está lo bastante bien calibrada como para certificarlo.
+
+El rendimiento sin ayuda en el criterio es también la prueba práctica de la [[deskilling|pérdida de habilidades]].
 
 ## Orígenes e idea central
 

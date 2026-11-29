@@ -1,16 +1,20 @@
 ---
 title: التعلّم التكيفي
 created: "2026-10-12T19:40:00-04:00"
-updated: "2026-11-22T16:05:00-05:00"
+updated: "2026-11-29T12:29:59-05:00"
 type: concept
 pedagogy: [scaffolding]
 technology: [cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, student-modeling]
 confidence: high
 translation_of: concepts/adaptive-learning
-source_updated: "2026-11-22T12:23:33-05:00"
+source_updated: "2026-11-24T09:30:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-12"
@@ -60,6 +64,8 @@ connected_articles: [adapt-adaptive-lesson-plan-transformer, adaptive-ai-scaffol
 **الأساس البيداغوجي لا القدرة التقنية هو ما يقود التكيف.** مراجعة لـ15 عامًا من 127 دراسة تدريس ذكي تجد أن معظم الأنظمة بُنيت حول ما يمكن للتقنية فعله لا حول مبدأ بيداغوجي معلن، وتضع متوسط مكسب أنظمة التدريس الذكية عند نحو 20% مقابل حتى 98% للتدريس البشري ([[zerkouk-comprehensive-review-its-2025|Zerkouk et al. (2025)]]).
 
 التبنّي لا آلية التكيف كان القيد الملزم في اختبار عشوائي مضبوط على مستوى منطقة تعليمية لمدة سنتين: تقليص التسجيل إلى خطوة واحدة رفع تبني الجلسة الأولى من نحو 45% إلى 83% بتغييرات تصميمية وحدها، ونمت مكاسب نية المعالجة مع ارتفاع التبني ([[virtual-tutoring-computer-assisted-learning-takeup-2026|Oreopoulos et al. (2026)]]).
+
+- **طابِق الحالة المقابلة قبل أن تنسب الفضل إلى التكيّف.** في [[rct|تجربة عشوائية مضبوطة]] مسجّلة شملت 8,647 طالبًا في 105 مدارس ابتدائية ريفية صينية، قُوبل برنامج [[adaptive-learning|تعلّم تكيفي]] بمساعدة الحاسوب (CAL) يقوده الذكاء الاصطناعي بنسخة غير تكيفية على مستوى المحتوى والعتاد والجدول والتلعيب والتغذية الراجعة. وأنتج التكيّف وحده -0.037 انحراف معياري مقابل CAL المعتاد، مع استبعاد فترة الثقة أثرًا إيجابيًا ذا معنى ([[ma-ai-cal-rct-rural-china-2026|Ma et al., 2026]]).
 
 مراجعة متوافقة مع PRISMA لـ44 دراسة تجد أدبيات التفاعل تميل إلى [[student-engagement|التفاعل السلوكي]] وهي أرقّ ما يكون على التفاعل الوكيلي، وتذكر أثر الحداثة — تراجع التفاعل مع الوقت في الدراسات الطولية لـALEKS وW-Pal بمجرد خفوت حداثة الأداة ([[simon-student-engagement-adaptive-learning-2026|Simon, Zeng & Fryer (2026)]]).
 

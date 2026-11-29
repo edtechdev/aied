@@ -11,12 +11,16 @@ confidence: high
 discipline: [cs education, writing education]
 connected_concepts: [generative-ai, llm, prompt-engineering, cs-education, computational-thinking, writing-education, agentic-ai, human-ai-collaboration, ai-literacy, teacher-role, cognitive-offloading]
 connected_articles: [vibe-coding-writing-cs-achievement-2026, gaide-vibe-coding-k12-teachers, vibe-coding-programming-process-visualizer, caee-vibe-coding-simulation-development-engineering-education-2026, prompt-problems-nl-programming-mistakes, code-to-learn-genai-artifact-construction-2026, reshaping-cs-education-genai, flowcode-ai-creative-coding, zimmer-ai-intrapreneurship-faculty-innovation-2026, vibe-coding-design-diversity-2026, ho-invariant-core-faculty-development-2027, lin-teacher-vibe-coding-uncertainty-2026, parlant-teachers-as-makers-genai-2026]
-updated: "2026-11-24T16:52:32-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/vibe-coding"
-source_updated: "2026-11-24T12:00:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-24"
@@ -59,9 +63,13 @@ Sebuah studi komparatif think-aloud meminta 15 guru prajabatan, 13 guru dalam ja
 - **Guru prajabatan membingkai lewat prinsip pedagogis.** Proyek mereka lebih sering membangun sesuatu yang baru, dengan amplifikasi pada 9 dari 15 kasus dan transformasi pada 1.
 - **Para pakar bekerja secara struktural, bukan sekadar meng-prompt lebih keras.** Mereka menjalankan penyelidikan kemampuan yang sempit, mengajukan pertanyaan klarifikasi kepada model, memecah artefak menjadi modul yang dapat diuji, dan mengotomasi pemeriksaan.
 
+- **Artefak buatan guru dapat menjadi kurikulum, bukan sekadar alat untuknya.** Sebuah makalah posisi mendokumentasikan lima artefak peramban [[open-source|sumber terbuka]] yang dibangun dengan AI untuk filsafat, hukum, fisika, dan matematika, dan berargumen bahwa prediksi plus penjelasan — bukan manipulasi semata — adalah yang membuktikan pemahaman ([[parlant-teachers-as-makers-genai-2026|Parlant, 2026]]).
+
 Alur kerja itu menyimpang karena tiap kelompok membawa basis pengetahuan yang berbeda, bukan karena satu kelompok kekurangan keterampilan. Persiapan guru oleh karena itu seharusnya mengintegrasikan keahlian pedagogis, kontekstual, dan teknis, alih-alih melatih keterampilan prompting saja.
 
 **Pengarangan adalah langkah penilaian, bukan sekadar cerita akses.** [[ho-invariant-core-faculty-development-2027|Ho (2026)]] menarik konsekuensinya: jika artefak tak lagi membuktikan pemikiran yang seharusnya dimunculkannya, penilaian harus menangkap proses, dan bukti proses membutuhkan pengamatan panjang yang tidak dapat disediakan staf terbatas. Alat yang dibangun guru dapat membawa keputusan pedagogis, perancah, dan dorongan yang tidak akan dibawa produk belian, yang mengembalikan pertimbangan desain kepada instruktur yang menilai pembelajarannya.
+
+Komunitas praktik selama enam bulan, bukan alatnya, merupakan intervensi bagi delapan guru sekolah dasar, lima anggota pendiri yang bergabung lebih dulu dan tiga anggota tambahan yang bergabung atas undangan sejawat. Perubahan yang digambarkan para penulis adalah identitas alih-alih teknik, dari kurator menjadi pencipta, dan kemajuan yang terlihat menyembunyikan pengerjaan ulang yang berat, dengan satu guru memperbaiki aplikasinya lebih dari 100 kali sementara tampilannya tidak berubah ([[noh-curators-creators-vibe-coding-cop-2026|Noh, 2026]]).
 
 ## Homogenisasi Desain: Akses Tanpa Keragaman
 

@@ -1,7 +1,7 @@
 ---
 title: "নীতিশাস্ত্র"
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-25T12:29:25-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, institutional-ai-policy]
 type: concept
 foundations: [academic-integrity, ai-literacy]
@@ -12,9 +12,13 @@ connected_concepts: [business-education, equity-in-ai-education, privacy, bias-m
 connected_articles: [adarkwah-genai-unesco-policy-2026, agarwal-ethical-values-norms-aied-2026, ai-ethics-bibliometric-2026, ai-ethics-education-public-discourse, alharbi-ethical-genai-eap-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, ayanwale-ethical-engagement-ai-growth-modeling-2026, bilgic-sever-ethical-dimensions-ai-higher-ed-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, cost-of-ethics-crisis-cs-ethics-education, daoism-ai-education-philosophy-2026, ethical-ai-higher-ed-game-theory, ethical-conditions-llm-exam-preparation-2026, ethical-use-ai-engineering-education-review-2026, ethically-mediated-ai-tpack-china-2026, ethics-education-meta-analysis-moral-outcomes-2026, fekete-ethical-ai-literacy-gaps-2026, genai-higher-ed-agency-responsibility-discourse-2026, gillette-partnership-ethics-genai-higher-education-2026, gonsalves-student-non-compliance-ai-declarations-2025, hazra-safetutors-pedagogical-safety-2026, kirsanov-beyond-detection-ai-online-assessments-2026, learning-analytics-to-educational-interventions-2026, licardo-students-ethical-challenges-genai-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, luo-eaton-ai-student-feedback-ethics-2026, mu-ai-competence-ethical-awareness-anxiety-2026, pal-ethically-aware-learning-ai-classroom-2026, qi-information-ethics-ai-judgment-2026, raffaghelli-situated-ai-ethics-2026, vetter-hidden-cost-disclosure-genai-2026, xai-education-framework]
 connected_notebooks:
 translation_of: concepts/ethics
-source_updated: "2026-11-24T08:38:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-25"
@@ -22,6 +26,7 @@ ai_assist:
 ---
 
 *ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।*
+
 > **নীতিশাস্ত্র** — শিক্ষামূলক প্রেক্ষাপটে এআই-এর নকশা, মোতায়েন ও ব্যবহার নিয়ন্ত্রণকারী নৈতিক নীতি। [[ai-education|শিক্ষায় এআই]]-এর নীতিশাস্ত্র [[privacy|ডেটা গোপনীয়তা]], অ্যালগরিদমিক ন্যায্যতা, স্বচ্ছতা, জবাবদিহিতা এবং শিখন পরিবেশে এআই কী করা উচিত ও কী করা উচিত নয়—এই বৃহত্তর প্রশ্ন পর্যন্ত বিস্তৃত। এটি এআই-শিক্ষা-সংক্রান্ত অন্যান্য উদ্বেগের—[[equity-in-ai-education|সমতা]], [[bias-mitigation|পক্ষপাত প্রশমন]], [[academic-integrity|শিক্ষাগত সততা]], [[governance|শাসন]] এবং [[pedagogical-safety|শিক্ষাগত নিরাপত্তা]]—আদর্শিক ভিত্তি, এবং এই ক্ষেত্রটি ক্রমশ বিমূর্ত নীতির তালিকা থেকে পরিস্থিতিভিত্তিক, প্রেক্ষাপট-সংবেদনশীল ও প্রতিষ্ঠানগতভাবে সমর্থিত নৈতিক চর্চার দিকে এগিয়ে চলেছে।
 
 ## বিবেচনার প্রশ্ন
@@ -39,6 +44,7 @@ ai_assist:
 [[gillette-partnership-ethics-genai-higher-education-2026|গিলেট প্রমুখ (2026)]] সুইডিশ জরিপ ও ফোকাস-গ্রুপ উপাত্তের ভিত্তিতে যুক্তি দেন যে প্রতিষ্ঠানগুলোর উচিত জেনারেটিভ এআই-সংক্রান্ত প্রশ্ন প্রতারণার কাঠামোর বদলে অংশীদারিত্ব-নীতিশাস্ত্রের মাধ্যমে নিষ্পত্তি করা, যা Carolyn Merchant-এর পারস্পরিক পরস্পরনির্ভরতা, বৈচিত্র্যের প্রতি শ্রদ্ধা, অন্তর্ভুক্তি, জবাবদিহিতা এবং দীর্ঘমেয়াদি [[sustainability|টেকসইতা]]র প্রতি অঙ্গীকারের উপর ভিত্তি করে গড়া: 31% অংশগ্রহণকারী অনুরোধ ছাড়াই নীতিশাস্ত্রের প্রসঙ্গ তুলেছেন, এবং অধিকাংশই তাদের প্রাপ্ত নির্দেশনার চেয়ে স্পষ্ট প্রতিষ্ঠানগত নির্দেশনা চেয়েছেন।
 
 ## মূল নৈতিক মাত্রা
+
 - **নীতিশাস্ত্র কেবল নিষেধাত্মক নয়, উৎপাদনশীল।** [[learning-analytics-genai-learning-design|রিয়েনটিস, দিভিয়াক ও ল (2026)]] সিদ্ধান্তে পৌঁছান যে নৈতিক উপযোগিতা ও বিশ্বাসযোগ্যতা শিক্ষার গুণমানের গঠনমূলক উপাদান — নৈতিক উপযোগিতা সৃজনশীল কাজে কারিগরি-শিল্পসম্মত ভারসাম্যের পূর্বাভাস দেয়, তাই নীতিশাস্ত্র একটি নকশা-চলক, কেবল চূড়ান্ত সম্মতিপালনের ধাপ নয়।
 
 - **ন্যায্যতা ও পক্ষপাত:** [[bias-mitigation|পক্ষপাত প্রশমন]] ও [[equity-in-ai-education|সমতা]] গবেষণা পরীক্ষা করে এআই সিস্টেম সব শিক্ষার্থীর প্রতি ন্যায্য আচরণ করে কি না। [[ai-scoring-language-bias-physics|ভাষাগত পক্ষপাত]] ও [[bias-mitigation|পক্ষপাত প্রশমন]] গবেষণা বাস্তব-জগতের বৈষম্য নথিভুক্ত করে, এবং [[marked-pedagogies-linguistic-bias-writing-feedback|লেখা-প্রতিক্রিয়া গবেষণা]] দেখায় যে শিক্ষার্থীর বৈশিষ্ট্য দিয়ে [[ai-feedback-quality|এআই প্রতিক্রিয়া]] ব্যক্তিগতকরণ নিজেই পক্ষপাতের বাহক হয়ে উঠতে পারে।
@@ -63,6 +69,7 @@ ai_assist:
 - **একটি অভিন্ন বহুমাত্রিক গঠন।** [[bilgic-sever-ethical-dimensions-ai-higher-ed-2026|বিলগিচ ও সেভার]]-এর ছয়টি থিম — যা ডেটা নীতিশাস্ত্র, অ্যালগরিদম নীতিশাস্ত্র ও শিক্ষাগত নীতিশাস্ত্র জুড়ে বিস্তৃত — মৌলিক নীতি (স্বচ্ছতা, জবাবদিহিতা, ন্যায্যতা, স্বায়ত্তশাসন) থেকে আচরণগত ফলাফল পর্যন্ত একটি পরস্পরসংযুক্ত কারণ-শৃঙ্খল গঠন করে, যা জোর দেয় যে দায়িত্বশীল এআই ব্যবহার ব্যক্তিগত সচেতনতার মতোই স্পষ্ট প্রতিষ্ঠানগত রোডম্যাপের উপর নির্ভরশীল।
 
 - **শিক্ষার স্তরের সঙ্গে নৈতিক প্রাসঙ্গিকতা বাড়ে।** [[licardo-students-ethical-challenges-genai-2026|লিকার্দো ও শিন্দিচ (2026)]] প্রাথমিক, মাধ্যমিক ও উচ্চশিক্ষা জুড়ে 1,299 জন স্লোভেনীয় শিক্ষার্থীর জরিপ করে দেখেন GenAI নৈতিক চ্যালেঞ্জের অনুভূত গুরুত্ব স্তরের সঙ্গে একনাগাড়ে বেড়েছে। স্ব-মূল্যায়িত এআই জ্ঞান ও পরিচিতি কোনো শনাক্তযোগ্য কিছু যোগ করেনি, তাই পূর্বজ্ঞানের বদলে স্তর-অক্ষই নৈতিক উদ্বেগ সংগঠিত করেছে।
+- নৈতিক প্রশ্নগুলো বিশ্বাসের সঙ্গে বেড়েছে, তা আটকায়নি, কারণ যাঁরা মডেলের ওপর নির্ভর করতে শুরু করেছিলেন সেই প্রাক-সেবা শিক্ষকদের কাছে লেখকত্ব ও জবাবদিহি আরও জরুরি হয়ে ওঠে। গবেষণাটি সেই অস্বস্তিকে বিকশিত নৈতিক বিচার হিসেবে পড়ে, তাই কে কী নকশা করল তা নিয়ে বাড়তে থাকা অনিশ্চয়তা গ্রহণের প্রতিরোধ নয়, বরং অংশীদারত্বের একটি স্তর চিহ্নিত করে ([[chimwayange-teacher-genai-partnership-design-technology-2026|Chimwayange, 2026]])।
 
 ## নীতি থেকে প্রতিষ্ঠানগত শাসন
 

@@ -10,11 +10,15 @@ confidence: high
 institutions: [educational-policy-ai, regulation]
 connected_resources: [code-viva, fpds-apps-and-resources, institutional-ai-readiness-pack, process-feedback, student-guide-to-ai, ai-infused-assignment-playbook, designing-university-assessment-ai-2027]
 translation_of: concepts/academic-integrity
-source_updated: "2026-11-24T18:30:00-05:00"
-updated: "2026-11-23T14:15:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 translation_note: "Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-13"
@@ -165,6 +169,8 @@ Una tercera vía se sitúa entre la detección y el rediseño. [[akcapinar-ai-ch
 Entregar el bolígrafo al estudiantado produce una frontera más estricta que imponerla. [[rodak-hire-ai-future-focused-literacy-2026|Rodak (2026)]] hizo que 72 estudiantes de tres secciones de un curso obligatorio de escritura empresarial de grado coescribieran la política de IA del curso y redactaran después un alcance de trabajo para un asistente concreto. Todas las listas excluían el copiar y pegar sin declarar, dejar que el asistente hiciera las tareas y las fuentes inventadas por la IA, mientras que el 81% contrató al asistente para preguntas de práctica y corrección de pruebas. Las líneas se leen como autoría y no como cumplimiento, y convierten el «¿puedo usar IA?» en un «¿esto entra dentro del encargo?».
 
 El encuadre de la integridad tiene también un dividendo conductual: [[habit-over-intention-genai-help-seeking-engineering-2026|Pao et al. (2026)]] encontraron que la preocupación por la integridad académica era el único constructo que reducía la sustitución de la búsqueda de ayuda humana por la IA generativa en estudiantes de ingeniería filipinos, de modo que un encuadre educativo de la integridad preserva el apoyo humano que la prohibición deja intacto.
+
+El cambio tiene un coste en tiempo para el profesorado: reconstruir una unidad de TIC de grado en torno a cuestionarios en línea semanales y breves, entregas en borrador y una presentación oral en la semana 11 produjo un aumento considerable de la carga de trabajo docente. Sus autores tratan ese aumento como intencionado y no como incidental, nombran como fatiga ante la IA la presión que alivió y leen esa fatiga como síntoma de un diseño de la evaluación de alto impacto y orientado al producto, y no de las herramientas ([[galea-ai-fatigue-compassionate-practice-2026|Galea, 2026]]).
 
 ## Conexiones
 

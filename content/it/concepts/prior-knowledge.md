@@ -1,17 +1,21 @@
 ---
 title: Conoscenze pregresse
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-08T14:09:36-05:00"
+updated: "2026-11-29T13:23:43-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [constructivist, learning-theories, metacognition, prior-knowledge, scaffolding]
 technology: [personalized-learning, student-modeling]
 confidence: high
 translation_of: concepts/prior-knowledge
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -32,7 +36,7 @@ connected_articles: [agentic-ai-pedagogical-best-practice-2026, genai-mindtool-g
 
 - Cos'hai imparato a fondo e cos'hai faticato a imparare? Quanta parte della differenza dipendeva da ciò che già sapevi quando hai iniziato?
 - Avere conoscenze pregresse non basta — devono essere attivamente recuperate e collegate. Quando il ricordare ciò che già sapevi (o il non riuscire a ricordarlo) ha cambiato quanto bene hai imparato qualcosa di nuovo?
-- La pagina dice che le conoscenze pregresse possono *interferire* quando sono sbagliate (un misconcepimento). Riesci a pensare a una convinzione che avevi e che ha reso più difficile apprendere informazioni nuove e corrette?
+- Le conoscenze pregresse possono *interferire* quando sono sbagliate (un misconcepimento). Riesci a pensare a una convinzione che avevi e che ha reso più difficile apprendere informazioni nuove e corrette?
 - L'IA generativa che precarica le risposte può bypassare la pratica di recupero che attiva le conoscenze pregresse. Come potrebbe uno strumento progettato per aiutarti a imparare impedirti di fatto di richiamare ciò che sai?
 - Se un'IA deve stimare il tuo stato di conoscenze pregresse per personalizzare, cosa succede quando quella stima è sbagliata? Quanto sei sicuro che un sistema possa conoscere accuratamente ciò che già sai?
 - In che cosa "attivare le conoscenze pregresse" è diverso dal porre semplicemente una domanda agli studenti prima dell'[[teacher-role|insegnamento]]? Cosa renderebbe quell'attivazione un reale approfondimento dell'apprendimento che segue?
@@ -60,9 +64,11 @@ L'IA generativa ha reso le conoscenze pregresse una considerazione centrale di d
 - **Il rischio del bypass.** L'[[agentic-ai-pedagogical-best-practice-2026|IA agentiva proattiva]] che precarica e presenta contenuti può bypassare la pratica di recupero che attiva le conoscenze pregresse — lo studente non deve mai richiamare o integrare ciò che sa prima di ricevere una risposta. Questo è uno dei sei rischi pedagogici identificati nel framework di best practice per l'educazione [[agentic-ai|agentiva]], e si collega direttamente al [[cognitive-offloading|sovraccarico affidato alla macchina (Over-Reliance)]] e al principio delle [[desirable-difficulties|difficoltà desiderabili]] secondo cui l'elaborazione faticosa sostiene un apprendimento duraturo.
 - **Le conoscenze pregresse modellano il pattern di scaricamento, non solo gli esiti.** In uno studio sulla scrittura per sintesi, il cluster ad alta conoscenza e scaricamento minimo ha prodotto l'80% del proprio saggio contro il 2% del cluster con scaricamento più pesante (media 25,1 prompt), perciò il volume di prompt tracciava le conoscenze pregresse piuttosto che lo sforzo ([[cognitive-offloading-llm-synthesis-writing|Poquet et al. (2026)]]).
 - **Il divario di beneficio si amplifica.** Poiché l'uso produttivo dell'IA dipende da ciò che uno studente già conosce, gli studenti con conoscenze pregresse più forti la sfruttano meglio, mentre i novizi sono i più propensi a trattarla come un sostituto — un rischio distributivo che può allargare i divari di risultato anche quando l'accesso è pari ([[lodge-loble-cognitive-offloading-2026|Lodge & Loble (2026)]]).
-- **Priming e attivazione come design.** Gli [[genai-mindtool-generative-learning|approcci GenAI come mindtool]] "innescano deliberatamente il compito di apprendimento" attivando conoscenze pregresse e curiosità attraverso domande-stimolo, visuali generate dall'IA e analogie (ad es. "Cosa sai già sugli ecosistemi?") prima di introdurre nuovi contenuti — modellando il percorso recupero-e-integrazione anziché il percorso fornitura-della-risposta.
-- **Modellazione dello studente e memoria.** I sistemi di IA modellano sempre più lo stato di conoscenze pregresse degli studenti e la memoria longitudinale (ad es. incorporando lo stato di conoscenze pregresse e le curve dell'oblio nella memoria dei tutor), abilitando la ripetizione dilazionata e il ripasso adattivo che si costruiscono su ciò che ciascuno studente già conosce ([[nie-personavlm-long-term-personalization-2026|Nie, 2026]]).
+- **Priming e attivazione come design.** Gli [[genai-mindtool-generative-learning|approcci GenAI come mindtool]] "innescano deliberatamente il compito di apprendimento" attivando conoscenze pregresse e curiosità attraverso domande-stimolo, visuali generate dall'IA e [[metaphors-and-analogies|analogie]] (ad es. "Cosa sai già sugli ecosistemi?") prima di introdurre nuovi contenuti — modellando il percorso recupero-e-integrazione anziché il percorso fornitura-della-risposta.
+- **Modellazione dello studente e memoria.** I sistemi di IA modellano sempre più lo stato di conoscenze pregresse degli studenti e la [[longitudinal-research|memoria longitudinale]] (ad es. incorporando lo stato di conoscenze pregresse e le curve dell'oblio nella memoria dei tutor), abilitando la ripetizione dilazionata e il ripasso adattivo che si costruiscono su ciò che ciascuno studente già conosce ([[nie-personavlm-long-term-personalization-2026|Nie et al., 2026]]).
 - **Una leva di adattamento personalizzato.** Poiché gli studenti differiscono ampiamente nelle conoscenze pregresse, l'adattamento deve essere calibrato sull'individuo — un argomento centrale a favore dell'[[personalized-learning|apprendimento personalizzato]] e dello [[scaffolding|scaffolding]] adattivo che incontrano gli studenti nel loro stato attuale effettivo anziché in un assunto di media di classe.
+- **Le conoscenze pregresse sono state l'unica caratteristica dello studente che ha moderato il supporto adattivo.** Gli studenti che già conoscevano il contenuto guadagnavano di più (g = 0,74, IC al 95% [0,42, 1,05]) di quelli che non lo conoscevano (g = 0,63 [0,46, 0,80]), ed entrambi ne beneficiavano, il che si accorda con un'[[adaptive-learning|adattività]] che ritira l'aiuto ridondante anziché con un'inversione dell'expertise ([[gao-adaptive-support-collaborative-learning-meta-2026|Gao et al., 2026]]).
+- **Un framework che parte dal divario.** [[bridging-instructional-design-framework-math|Un framework di progettazione didattica ponte]] per la matematica tratta i criteri pedagogici mancanti, non gli strumenti mancanti, come il problema, e ordina le risorse digitali rispetto alle conoscenze pregresse su cui ciascuna dovrebbe costruire.
 
 ## Implicazioni per il design dell'IA nell'educazione
 

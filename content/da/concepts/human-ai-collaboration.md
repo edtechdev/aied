@@ -6,12 +6,16 @@ confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
-updated: "2026-11-29T03:05:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 translation_of: "concepts/human-ai-collaboration"
-source_updated: "2026-11-24T13:05:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-08"
@@ -99,6 +103,8 @@ Det gør menneske-AI-samarbejde til et *pædagogisk* konstrukt lige så meget so
 - **Partnerskab strækker sig til forskningsprocessen selv, ikke kun til studerendes læring** — [[potter-participatory-design-writing-analytics-2026|Potter m.fl. (2026)]] lod GPT-4o udkaste koder og foreløbige temaer i en sikker RAG-platform, mens tre kernforskere og to eksterne validatorer beholdt den fortolkende autoritet og konsoliderede fire endelige temaer. Den hybride arbejdsgang omfordelte forskerarbejdskraften snarere end at fjerne den.
 - **Rolle-rotation er et samarbejdsmæssigt håndtag uafhængigt af AI'en.** [[zhu-ai-pair-programming-secondary-2026|Zhu et al. (2026)]] fandt, at rotation af driver–navigator-roller i parprogrammering sænkede den kognitive belastning og programmeringsangsten, hvorvidt der var AI-støtte eller ej, så en del af gevinsten hører det menneskelige partnerskab snarere end værktøjet.
 - **Kompetence som ansvarlig delegering.** [[li-human-ai-professional-competence-2026|Li og Torrisi-Steele (2026)]] introducerer Human–AI Professional Competence og finder på tværs af 560 lærende og 240 undervisere, at kognitiv delegation alene ikke forudsiger den (β = −0,041, p = 0,242), mens kognitiv ejerskabsforpligtelse og erfaringsbaseret dømmekraft gør det; underviserne adskiller ligeledes delegerbar udførelse fra ikke-delegerbar verifikation og dømmekraft.
+
+Samarbejdets enhed beskrives også som en triade snarere end en dyade. I den fremstilling bidrager systemet med dialogisk responsivt indhold, mens det epistemiske ansvar bliver hos mennesket, og den kompetence, der bærer det, er generativ–evaluativ ræsonnering om et tredje element, hvis bidrag selv skal evalueres ([[conrad-dyad-triad-human-ai-collaboration-2026|Conrad, 2026]]). Den fejlmåde, der nævnes dér, er gensidig delegering, hvor opgaven både designes af systemet og udføres af det, og personen lades tilbage med at læse resultatet.
 
 ## Forbindelser
 

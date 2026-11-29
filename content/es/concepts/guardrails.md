@@ -1,7 +1,7 @@
 ---
 title: Salvaguardas
 created: "2026-09-28T21:08:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 technology: [human-in-the-loop-ai, llm, prompt-engineering, rag, reinforcement-learning]
 ethics: [ai-sycophancy, bias-mitigation, pedagogical-safety]
@@ -9,10 +9,14 @@ level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/guardrails
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -58,6 +62,8 @@ La demostración empírica más citada es el [[generative-ai-guardrails-harm-lea
 ### 1. Salvaguardas a nivel de prompt (el patrón «pista, no respuesta»)
 
 El diseño del GPT Tutor de [[generative-ai-guardrails-harm-learning|Bastani]] muestra el patrón fundacional: el prompt instruye al modelo a **dar pistas, no respuestas**, y se siembra con **información específica del problema redactada por el [[teacher-role|profesorado]]** (solución correcta, errores comunes, orientaciones de retroalimentación) para que sus pistas sean precisas y comprobables. Relacionado: el diálogo [[socratic-method|socrático]] y los requisitos de [[scaffolding|andamiaje]] paso a paso que obligan al estudiantado a articular antes de revelar la salida. Es una estrategia de [[prompt-engineering|ingeniería de prompts]] que preserva el [[desirable-difficulties|esfuerzo productivo]].
+
+Los límites de esta capa son arquitectónicos y no de nivel de prompt: un tutor guiado por prompt sigue siendo reactivo, no guarda estado sobre el conocimiento y los objetivos de quien aprende y está atado a una tarea y no a un currículo. Las salvaguardas suavizan los daños del uso no estructurado, pero el artículo sitúa sus efectos medidos sobre el aprendizaje cerca de cero y localiza la ganancia en un entorno diseñado ([[khosravi-learning-with-ai-working-alongside-ai-2026|Khosravi, 2026]]).
 
 ### 2. Anclaje en conocimiento (RAG)
 

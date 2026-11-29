@@ -1,7 +1,7 @@
 ---
 title: 共感
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-11-11T07:40:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [professional-training, experiential-learning, social-emotional-learning]
@@ -11,10 +11,14 @@ audience: [instructors, medical educators, curriculum designers, researchers]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/empathy
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-10"
@@ -47,6 +51,8 @@ AIは3つの異なる地点で入ってきます。そしてそれらを混同�
 3. **共感的な行為者としてのAI。** 患者、コーチ、伴走者を演じ、理解しているように見えるよう設計された[[conversational-ai|チャットボット]]であり、その共感が本物なのか、演じられたものなのか、人間の接触の代替なのかという問いを提起します。
 
 最初の2つは学習者についてであり、3つ目はシステムについてです。これらを混ぜたページは、「AIは共感を高める」という主張を生みますが、それは3つの異なる意味を持ちます。
+
+[[deskilling|技能喪失]]は、共感そのものが機械に委ねられるとき、情動の領域にも及びます。
 
 ## 共感は教えられるのか
 

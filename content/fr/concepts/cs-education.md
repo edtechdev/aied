@@ -2,7 +2,7 @@
 connected_resources: [liascript, code-viva]
 title: "L'enseignement de l'informatique"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [ai-literacy, computational-thinking]
 technology: [generative-ai, llm, prompt-engineering]
@@ -11,10 +11,14 @@ discipline: [stem education, cs education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/cs-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-26T10:35:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -136,6 +140,8 @@ Parce que la programmation est le domaine où l'assistance par l'IA est la plus 
 ### Connexions
 
 L'enseignement de l'informatique se relie à la [[computational-thinking|pensée computationnelle]], à l'[[stem-education|enseignement des STIM]], à l'[[automated-assessment|notation automatisée]], à l'[[prompt-engineering|ingénierie des invites]], à l'[[ai-literacy|littératie en IA]], à l'[[agentic-ai|IA agentique]], à la [[curriculum-design|conception de programmes]], à la [[human-ai-collaboration|collaboration humain-IA]], à l'[[higher-ed|enseignement supérieur]], à l'[[k-12|école primaire et secondaire]] et à la [[professional-training|formation professionnelle]]. Son voisin appliqué le plus proche est l'[[information-technology|enseignement des technologies de l'information]] : l'enseignement de l'informatique prend le programme et l'algorithme pour objet, tandis que l'enseignement des technologies de l'information prend le système organisationnel déployé et le jugement du praticien sur celui-ci — ce qui explique pourquoi les deux domaines débattent de préjudices différents de l'IA, selon que la génération de code érode la compétence en programmation ou que le dépannage assisté par IA érode la compétence de diagnostic, et posent à leurs diplômés des questions différentes, selon qu'ils savent construire un système ou gouverner les systèmes qu'ils administrent. C'est le domaine où les outils d'[[ai-education|IAED]] sont à la fois utilisés et construits, ce qui en fait un banc d'essai pour le [[intelligent-tutoring|tutorat intelligent]], la [[educational-robotics|robotique éducative]], l'[[collaborative-learning|apprentissage collaboratif]], l'[[game-based-learning|apprentissage par le jeu]] et les risques de [[cognitive-offloading|dépendance excessive]].
+
+- **Les orientations institutionnelles sur le code sont presque vides.** Dans 27 établissements canadiens, [[ho-silent-on-code-genai-guidance-polytechnics-2026|Ho et coll. (2026)]] ont constaté que 12 mentionnent le code, presque toujours comme un type de production parmi d'autres, et qu'aucun ne nomme un assistant de programmation, n'établit de conventions d'attribution du code ni n'offre d'orientation d'évaluation propre à la programmation.
 
 **Une synthèse de 72 études et le cadre VIE.** [[kumar-genai-computing-education-systematic-review-2026|Kumar, Wongsirichot et Nanthaamornphong (2026)]] ont passé en revue la littérature empirique sur l'IA générative dans l'enseignement de l'informatique et de la programmation (janvier 2022 – avril 2026, 72 études, 33 lieux de publication) et mis au premier plan exactement la caractéristique structurelle qui rend la discipline singulière. L'IA génère l'artefact évaluable lui-même, si bien que l'usage de l'outil, l'apprentissage de la compétence et l'évaluation se confondent en une seule frappe au clavier. Leur synthèse de 14 thèmes montre que l'effet le plus répliqué du domaine — les gains d'efficacité et d'achèvement à court terme (36 études) — est aussi le plus trompeur : ces gains ne [[transfer-of-learning|se transfèrent]] pas à la performance sans aide (21 études), et la [[prior-knowledge|connaissance préalable]] module si l'assistance devient une compétence durable ou une béquille. Les recherches sur la [[ai-detection|détection]] sont minces (3 études) tandis que la refonte des cours est relativement bien étayée (25 études), et la revue consolide ses 72 études en trois exigences de conception interdépendantes : Verification, Implementation et Equity. Chacune traite l'engagement critique envers les sorties de l'IA comme une composante notée et observable du travail de l'étudiant, et non comme une aspiration laissée à sa discrétion ([[scaffolding|étayage]], [[assessment-validity|validité de l'évaluation]]).
 

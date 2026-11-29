@@ -1,7 +1,7 @@
 ---
 title: Pädagogische Agenten
 created: "2026-08-08T11:47:01-04:00"
-updated: "2026-11-19T12:54:50-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 pedagogy: [scaffolding, student-ai-interaction]
 technology: [generative-ai, intelligent-tutoring, llm, personalized-learning]
@@ -11,10 +11,14 @@ level: [higher ed, k 12]
 confidence: medium
 connected_faqs: [ai-agents-support-students-instructors]
 translation_of: concepts/pedagogical-agent
-source_updated: "2026-11-19T09:45:00-05:00"
+source_updated: "2026-11-27T10:10:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -44,6 +48,7 @@ connected_articles: [wang-teacher-student-centered-agents-physics-2026, aclime-p
 
 Ein pädagogischer Agent ist eine interaktive KI-Komponente innerhalb eines Lernsystems, die Lernende über Dialog, Fragen oder Prompts anspricht, um kognitive und [[metacognition|metakognitive Prozesse]] zu stützen. Anders als passive [[visualization|Dashboards]] oder statisches Feedback setzen pädagogische Agenten evidenzbasierte Tutoringstrategien ein – etwa das Hervorlocken von Selbst[[assessment|bewertungen]] der Lernenden, bevor sie [[feedback|Rückmeldung]] geben, oder [[scaffolding|Scaffolding]] von [[problem-solving|Problemlösen]] durch sokratischen Dialog. Der Dachbegriff deckt nun alles ab, von einem einzelnen konversationellen [[intelligent-tutoring|intelligenten Tutor]] bis zu Flotten rollenspezialisierter [[agentic-ai|Agenten]], die dozieren, mentorieren, Zusammenarbeit erleichtern und sogar Kursgenerierung orchestrieren, alles verankert in jahrzehntelanger [[research-methods-aied|Forschung]] zu intelligenten Tutoringsystemen.
 - **Ein Agent, dessen Rolle Regulierung statt Erklärung ist.** Chen et al. (2026) bauten SSRLAgent, um den geteilten Regulationszustand einer Gruppe zu diagnostizieren und entsprechend zu prompten, und hielten in beiden Bedingungen einen inhaltsunterstützenden Agenten konstant ([[chen-genai-team-moderator-cscl-shared-regulation-2026|Chen et al., 2026]]). Weil beide Arme einen Agenten und eine strukturierte Plattform hatten, hängen die Gewinne an der [[adaptive-learning|Adaptivität]] der Regulations-Prompts, nicht an der Anwesenheit eines konversationellen Agenten.
+- **Regelbasiertes Prompting kann Regulation ohne Anpassung anstoßen.** [[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts et al. (2026)]] testeten einen metakognitiven Wizard-of-Oz-Agenten (MAI), dessen Schlüsselwortregeln 14 Gruppen von Lehramtsstudierenden ansprachen. Gruppen initiierten Regulation nach 55 % seiner 58 Prompts, doch eine geteilte strategische Anpassung folgte nur in 9 Fällen. Kognitive Trigger-Prompts wurden zu 82 % als zeitgerecht beurteilt, während Prompts zum Fehlen einer geteilten Perspektive zu 52 % als relevant beurteilt wurden und Abwehr hervorriefen.
 
 ## Wie pädagogische Agenten in der Wissensbasis untersucht werden
 
@@ -51,6 +56,8 @@ Ein pädagogischer Agent ist eine interaktive KI-Komponente innerhalb eines Lern
 **Entwurf und Architektur konversationeller Agenten.** Ein wiederkehrender Faden ist, wie Agenten strukturiert sind, nicht nur welche Modelle sie speisen. Das [[conversational-ai-tutors-framework|Rahmenwerk konversationeller KI-Tutoren]] argumentiert, bewährte ITS-[[ai-technologies|Technologien]] – [[knowledge-tracing|Knowledge Tracing]], Affekterkennung, [[student-modeling|Modellierung von Studierenden]] – sollten generative Tutoren verankern und das diagnostische Rückgrat bewahren, während [[generative-ai|generative KI]] flexiblen Dialog liefert. Multi-Agent-Entwürfe treiben dies weiter: [[mooc-to-maic|MAIC]] ersetzt das „ein Video für N Studierende“ des [[online-teaching-and-learning|MOOC]] durch ein [[llm|LLM]]-getriebenes Klassenzimmer mit Teacher-, Assistant-, Classmate- und Analyzer-Agenten, um [[personalized-learning|personalisiertes Lernen]] im großen Maßstab zu liefern, während [[lecturaagents-multi-agent-teaching|LecturaAgents]] einen [[embodied-learning|verkörperten]] ProfessorAgenten ergänzt, dessen TASA-Algorithmus sichtbare [[teacher-role|Lehr]]handlungen (Handschrift, Hervorhebung) mit Lernendenprofilen ausrichtet. Selbst Eltern-Kind-Tutoring wird in [[paratutor-parent-child-tutoring|ParaTutor]] zum Zwei-Agenten-Problem, wo rollengetrenntes Scaffolding den Elternteil zentral einbezieht, statt einen generischen Chatbot ihn verdrängen zu lassen. Dieselbe rollenbasierte Logik erscheint in [[instructional-agents-multi-agent-course-gen|Instructional Agents]], wo Teaching-Faculty-, Designer-, TA- und Program-Chair-Agenten über ADDIE hinweg zusammenarbeiten, um Kursmaterialien zu erzeugen.
 
 Eine komplementäre Nutzung rollenbasierter Agenten zielt auf [[teacher-education|Lehrkräfte]]praxis statt auf studentisches Lernen: [[educasim-cs1-instructional-practice|Mohne et al. (2026)]] kombinieren pädagogische Studierenden-Personas, Gedächtnis, das im tatsächlichen Kursmaterial verankert ist, und ein LLM-as-a-Judge-Speaker-Oracle, damit unerfahrende Lehrende eine Kleingruppenlektion üben –, 254 optionale Sitzungen mit durchschnittlich etwa 16 Minuten, zu etwa \$0,05–\$0,10 pro Sitzung.
+
+**Ein Orchestrator und spezialisierte Sub-Agenten statt eines allgemeinen Agenten.** [[kozachek-orchestrating-scaffolding-agents-2026|Kozachek und Janson (2026)]] leiten jede Runde an den Sub-Agenten weiter, der für einen Scaffolding-Mechanismus zuständig ist (konzeptuell, prozedural, strategisch, metakognitiv), halten ein Lernendenprofil über Sitzungen hinweg und verankern Antworten in geprüftem Kursmaterial; in ihrer Demonstration sagte die Auslieferungsreihenfolge, nicht nur der Mechanismus, voraus, wie viel Lernende ihren Concept Maps hinzufügten. Das macht Rollentrennung und Sequenzierung zu einem Teil der Architektur statt der Prompt-Formulierung.
 
 **Lehrendes gegenüber lösendem Verhalten.** Ein zentraler empirischer Befund ist, dass Antwortproduktion keine Lernunterstützung ist. [[measuring-llm-tutors-teach-vs-solve|Messen, ob LLM-Tutoren lehren oder lösen]] zeigt, dass Löse- und Pädagogik-Scores auf Tutoring-Benchmarks nur schwach korrelieren (r = 0,421 über acht Modelle), mit dem Argument, Benchmarks müssten pädagogieorientierte Kriterien – Leitfragen, kalibrierte Hinweise, nicht-offenlegendes Scaffolding –, separat berichten. Das richtet sich an der [[stanford-evidence-base-ai-k12-2026|Tutoring-spezifischen gegenüber allgemeiner KI]]-Evidenz aus: Pädagogisch gestaltete Tutoren mit [[guardrails|Leitplanken]] mindern die Prüfungsscore-Rückgänge und das unterdrückte Schlussfolgern, die rohe allgemeine Chatbots erzeugen, und bewahren [[desirable-difficulties|wünschenswerte Schwierigkeiten]] und produktives Ringen, statt sie kurzzuschließen. Doch Benchmarks können überschätzen, wie gut selbst gestützte Tutoren in freier Wildbahn arbeiten. [[rethinking-scaffolding-llm-tutors|Scaffolding in LLM-Tutoren neu denken]] findet, dass echte Studierende die pädagogische Rahmung eines Chatbots häufig umgehen, eine rationale Antwort auf eine Fehlpassung zwischen den Zielen des Agenten und den eigenen des Lernenden –, daher muss Übernahme evaluiert, nicht angenommen werden.
 
@@ -78,6 +85,10 @@ Die Oberfläche des Agenten ist eine eigene Designachse gegenüber seiner Pädag
 - Lan und Chen (2026) schlagen vor, einen von Lehrkräften erstellten Agenten in fünf Schichten aufzuteilen — pädagogische Gestaltung, Interaktion, Fähigkeiten, Orchestrierung und Governance —, jede Entscheidung der Lehrkraft mit dem Mechanismus zu verknüpfen, der sie ausführt, und festzulegen, dass eine Überarbeitung zur betroffenen Schicht zurückkehrt: Die Laufzeitumgebung kann ihre eigene Korrektur nicht autorisieren ([[lan-pedagogical-ai-agents-instructional-proxies-2026|Lan & Chen, 2026]]).
 
 - **Welche Rolle ein Korpus von Agenten tatsächlich ausfüllt:** Über 25 Studien zu generativen Agenten in der Bildung für nachhaltige Entwicklung hinweg wurden 44 Rollenzuweisungen kodiert — dialogischer Tutor in 16, instruktionaler Co-Designer in 12, Szenariogenerator in 7 — und der Dilemma-Gesprächspartner, bei dem das System die Deliberation über einen Wertekonflikt aufrechterhält, kam in einer Studie vor ([[gutierrez-genai-pedagogical-agent-esd-scoping-review-2026|Gutierrez et al., 2026]]).
+
+[[he-metateacher-lite-efl-agents-2026|He et al. (2026)]] berichten ein domänenbewusstes Kompressions- und Hybrid-Routing-Design, das einen EFL-Agenten von 2.150 MB auf 420 MB reduzierte und 83,1 % pädagogische Genauigkeit maß, doch die Ergebnisse waren Systemmetriken und keine Lernendenergebnisse.
+
+- **Das Thema pädagogische und technologische Innovation ist groß, aber die Attribution bleibt dünn.** Ein Scoping-Review von 99 Datensätzen zu LLM-Kreativität und Wissensgenerierung widmet **23** davon pädagogischer und technologischer Innovation. Es umfasst [[pedagogical-agent|pädagogische Agenten]], [[virtual-and-augmented-reality|Virtual- und Augmented-Reality]]-Umgebungen, [[simulation|Simulationsplattformen]] und KI-getriebenes Instruktionsdesign ([[koirala-llm-creativity-knowledge-scoping-2026|Koirala et al. (2026)]]). Seine Warnung betrifft die Evaluationspraxis direkt: Eine Simulations- oder VR-Komponente belegt für sich genommen keinen LLM-Beitrag, und dieses Thema muss getrennt von Ergebnissen auf Lernendenebene gelesen werden. Die Zahl beschreibt zudem Publikationsvolumen statt Evidenzstärke, weil das Review keine kritische Bewertung vornahm.
 
 ## Praktische Anleitung
 

@@ -6,12 +6,16 @@ technology: [adaptive-learning, personalized-learning]
 assessment: [assessment]
 confidence: medium
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-11-13T13:20:00-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/mastery-learning"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -35,6 +39,8 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, neural
 ## Pendahuluan
 
 Pembelajaran penguasaan berpendapat bahwa capaian harus ditahan konstan sementara waktu dan dukungan bervariasi: siswa menempuh unit-unit kecil yang tersusun baik dan menerima umpan balik korektif sampai memenuhi kriteria penguasaan, alih-alih dipindahkan tanpa memedulikan apa yang telah mereka pelajari. Pembingkaian ulang Bloom menjadikan [[formative-assessment|penilaian formatif]] yang sering dan definisi kompetensi yang eksplisit sebagai pusat instruksi, dan justru kombinasi itulah — diagnosis, umpan balik, pendakian yang adaptif — yang diotomatiskan [[adaptive-learning|pembelajaran adaptif]] dan [[intelligent-tutoring|tutoring cerdas]]. AI karena itu memperluas kelayakan pendekatan penguasaan dan mempertajam pertanyaan apakah umpan balik yang dihasilkan terkalibrasi cukup baik untuk mensertifikasinya.
+
+Kinerja tanpa bantuan pada kriteria juga merupakan uji praktis bagi [[deskilling|penurunan keterampilan]].
 
 ## Asal Usul dan Gagasan Inti
 

@@ -11,12 +11,16 @@ confidence: high
 discipline: [cs education, writing education]
 connected_concepts: [generative-ai, llm, prompt-engineering, cs-education, computational-thinking, writing-education, agentic-ai, human-ai-collaboration, ai-literacy, teacher-role, cognitive-offloading]
 connected_articles: [vibe-coding-writing-cs-achievement-2026, gaide-vibe-coding-k12-teachers, vibe-coding-programming-process-visualizer, caee-vibe-coding-simulation-development-engineering-education-2026, prompt-problems-nl-programming-mistakes, code-to-learn-genai-artifact-construction-2026, reshaping-cs-education-genai, flowcode-ai-creative-coding, zimmer-ai-intrapreneurship-faculty-innovation-2026, vibe-coding-design-diversity-2026, ho-invariant-core-faculty-development-2027, lin-teacher-vibe-coding-uncertainty-2026, parlant-teachers-as-makers-genai-2026]
-updated: "2026-11-24T16:43:11-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 translation_of: "concepts/vibe-coding"
-source_updated: "2026-11-24T12:00:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-24"
@@ -59,9 +63,13 @@ Une étude comparative par pensée à voix haute a demandé à 15 enseignants en
 - **Les enseignants en formation initiale cadraient à partir de principes pédagogiques.** Leurs projets construisaient plus souvent quelque chose de nouveau, avec une amplification dans 9 cas sur 15 et une transformation dans 1 cas.
 - **Les experts travaillaient sur le plan structurel plutôt qu'en formulant des invites plus poussées.** Ils menaient des sondes de capacité ciblées, posaient au modèle des questions de clarification, décomposaient l'artefact en modules testables et automatisaient les vérifications.
 
+- **Les artefacts produits par les enseignants peuvent constituer le programme d'études, et pas seulement un outil pour lui.** Une note de position documente cinq artefacts de navigateur en [[open-source|open source]] construits avec l'IA pour la philosophie, le droit, la physique et les mathématiques, et soutient que la prédiction et l'explication — et non la seule manipulation — sont ce qui prouve la compréhension ([[parlant-teachers-as-makers-genai-2026|Parlant, 2026]]).
+
 Cette différence reflète la base de connaissances que chaque groupe apportait, et non un déficit de compétence. C'est pourquoi les auteurs soutiennent que la formation des enseignants devrait intégrer l'expertise pédagogique, contextuelle et technique, au lieu de se limiter à former la compétence en invites.
 
 **La création est un geste d'évaluation, pas seulement une histoire d'accès.** [[ho-invariant-core-faculty-development-2027|Ho (2026)]] en tire la conséquence : si les artefacts ne prouvent plus la pensée qu'ils étaient censés susciter, l'évaluation doit capter le processus, et les preuves de processus exigent une observation prolongée que des effectifs limités ne peuvent fournir. Un outil construit par l'enseignant peut porter les décisions pédagogiques, l'étayage et l'encouragement qu'un produit acheté n'apportera pas, ce qui renvoie le jugement de conception à l'enseignant qui juge l'apprentissage.
+
+C'est une communauté de pratique de six mois, et non l'outil, qui constituait l'intervention pour huit enseignants du primaire : cinq membres fondateurs arrivés en premier et trois membres supplémentaires arrivés par invitation de leurs pairs. Le changement que décrivent les auteurs relève de l'identité plutôt que de la technique, du curateur au créateur, et le progrès visible masquait un lourd retravail : une enseignante a corrigé son application plus de 100 fois alors qu'elle paraissait inchangée ([[noh-curators-creators-vibe-coding-cop-2026|Noh, 2026]]).
 
 ## L'homogénéisation de la conception : l'accès sans la diversité
 

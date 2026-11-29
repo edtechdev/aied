@@ -11,12 +11,16 @@ audience: [instructors, instructional designers, administrators, researchers, le
 page_kind: [evaluation, synthesis]
 confidence: medium
 connected_faqs: [equity-ethics-pedagogical-safety-research, research-gaps-aied, ai-bias-fairness-education]
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/differential-effects-across-learner-groups"
-source_updated: "2026-11-21T08:41:49-05:00"
+source_updated: "2026-11-25T09:35:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -53,6 +57,8 @@ Halaman ini sengaja tidak menduplikasi tetangganya. [[equity-in-ai-education|Kea
 **Studi satu kelompok bukanlah studi efek diferensial.** Sebagian besar literatur di bidang ini mengukur satu kelompok tanpa kelompok pembanding. [[zhang-ai-students-disabilities-meta-analysis-2024|Zhang et al. (2024)]] menggabungkan 29 studi (kuasi-)eksperimen tentang AI untuk siswa penyandang disabilitas dan menemukan efek positif sedang (Hedges' g = 0.588, 95% CI [0.349, 0.826]) — tanpa pembanding neurotipikal. Itu memberi tahu Anda bahwa sebuah intervensi membantu, bukan bahwa intervensi itu membantu kelompok ini secara berbeda.
 
 **Analisis subkelompok biasanya terlalu kecil untuk menjawab pertanyaannya.** [[ai-tutoring-micro-rct-gcse-science-2026|RCT mikro sains GCSE]] luar biasa eksplisit: interaksi perlakuan-menurut-statusnya adalah 0.57 poin (95% CI −2.25 hingga 3.39), dengan estimasi terstratifikasi g = 0.28 (95% CI −0.04 hingga 0.59) untuk satu kelompok dan g = 0.35 (95% CI 0.18 hingga 0.52) untuk kelompok lainnya. Interval subkelompok yang mencakup nol adalah pertanyaan untuk pilot lokal, bukan dasar bagi aturan seluruh kelas.
+
+**Rata-rata dapat membaik sementara distribusinya terbelah.** [[li-visual-ai-equity-tension-2026|Li dkk. (2026)]] menemukan tutor AI visual terstruktur dinilai lebih tinggi dalam kegunaan dan efektivitas yang dipersepsikan daripada chatbot teks, namun data yang sama menunjukkan penilaian lebih rendah dari pembelajar yang memiliki pengalaman chatbot sebelumnya yang tidak nyaman dan dari mereka yang bekerja di tablet atau ponsel alih-alih laptop.
 
 **Atribut demografis biasanya disimulasikan.** Demografi siswa nyata jarang dilekatkan pada masukan model, sehingga audit menyediakan persona sebagai gantinya. [[demographic-signals-llm-student-assessment-2026|Rooein, Benedetto dan Hovy (2026)]] menjalankan enam model yang disetel instruksi pada tiga tugas pendidikan dalam kondisi default model, persona eksplisit, dan riwayat implisit — 192,480 panggilan inferensi — dan menemukan bahwa persona eksplisit maupun riwayat percakapan *implisit* sama-sama menggeser perilaku model. Perbedaan yang mereka buat layak dipertahankan: kesadaran akan perbedaan siswa bisa diinginkan (menyesuaikan umpan balik dengan bahasa pertama seorang siswa), sementara kepekaan yang sama menjadi kerugian ketika ia menggeser penilaian atas karya yang identik.
 

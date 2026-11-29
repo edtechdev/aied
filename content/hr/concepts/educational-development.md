@@ -10,11 +10,15 @@ confidence: high
 institutions: [educational-policy-ai]
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 translation_of: concepts/educational-development
-source_updated: "2026-11-22T12:10:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_note: "*Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -149,6 +153,8 @@ Sudjelovanje i supstancija mogu se kretati u suprotnim smjerovima, a razlog je s
 **Ono što edukatori traže sliči naukovanju više nego obuci.** U okružnoj studiji 22 nastavnika tražila su razvoj koji vode bivši nastavnici koji razumiju razredna ograničenja, jednostranični vodič o tome kada alati pomažu i vrijeme za planiranje da iskoriste jedno ili drugo ([[dangol-relief-or-displacement-teachers-generative-ai-2026|Dangol i sur.]]). Institucije pak biraju graditi kapacitet umjesto da ga kupuju: među onima čija strategija uključuje vještine radne snage, 69 % podiže vještine postojećeg osoblja i nastavnika ([[robert-educause-impact-ai-work-higher-education-2026|EDUCAUSE, 2026.]]).
 
 **Odsutnost razvoja politički je izbor s vidljivim rezultatom.** [[rameskumar-shadow-ai-legitimized-higher-education-2027|Rameskumar i sur.]] intervjuirali su 20 edukatora koji su izgradili vlastita pravila jer smjernice nisu stigle, a [[bodek-prompted-to-explore-microlearning-2026|Bodek]] opisuje model mikroučenja napravljen da stane u vrijeme koje nastavnici doista imaju. Programi koji razvoj tretiraju kao ponovljeni sloj institucionalne podrške, a ne kao jednokratni događaj, izvješćuju o razlici ([[aalhe-capacity-disposition-genai-assessment-2026|AALHE]]).
+
+Edukatori zaobilaze profesionalni razvoj koji čitaju kao nadogradnju alata. U istim intervjuima s edukatorima, studentima i stručnjacima za obrazovni razvoj otpor je izazvala upravo tehnička obuka korak po korak. Kao upotrebljivu sudionici su opisali potporu vezanu uz njihov vlastiti predmet i uz odluke koje već donose, a prihvaćanje je bilo ograničeno opterećenjem i kulturom istraživačkog nagrađivanja koja razvoj poučavanja drži neobveznim ([[krebs-educator-roles-higher-education-interviews-2026|Krebs i sur., 2026.]]). Time se problem prihvaćanja premješta s manjka vještina na problem poticaja, koji nikakav sadržaj radionice ne ispravlja.
 
 **Okruženje mijenja oblik razvoja, ne potrebu za njim.** U medicinskom obrazovanju UI rezidencija razvoj nastavnika i zajedničko učenje tretira kao mehanizam, a ne kao dodatak ([[bursic-ai-residency-education-curriculum-2026|Bursic i sur.]]). Pregled 86 izvora o ranom djetinjstvu razvoj edukatora navodi kao jednu od svoje četiri teme ([[early-childhood-ai-holistic-competencies-review-2026|taj pregled]]). Obnova CTE-a poseže za razvojem nastavnika kada promjena kurikuluma razotkrije prazninu u sposobnosti ([[wang-legacy-curriculum-ai-cte-renewal-2026|Wang]]). A među 146 nastavnika sudjelovanje u profesionalnom razvoju posredovalo je vezu između motivacije i namjeravane upotrebe generativne umjetne inteligencije ([[yuan-teacher-need-satisfaction-genai-2026|Yuan i sur.]]).
 

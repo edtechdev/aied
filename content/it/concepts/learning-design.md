@@ -1,7 +1,7 @@
 ---
 title: Progettazione dell'apprendimento
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-11-29T13:23:43-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role]
 pedagogy: [scaffolding]
@@ -12,6 +12,10 @@ connected_faqs: [top-10-findings-ai-education-instructors, incorporating-ai-lite
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: revision
     date: "2026-09-22"
@@ -37,7 +41,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 translation_of: "concepts/learning-design"
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 connected_concepts: [interpreting-and-applying-aied-research, pedagogical-partnerships, online-teaching-and-learning, curriculum-design, scaffolding, educational-development, teacher-role, ai-literacy, generative-ai, intelligent-tutoring, personalized-learning, adaptive-learning, formative-assessment, higher-ed, k-12, agentic-ai, inclusive-learning, universal-design-for-learning, learning-theories, learning-sciences, learning-gains, behaviorism, educational-technology-developers, pedagogy, stakeholders]
@@ -105,6 +109,8 @@ Una serie MOOC di tre corsi fa del flusso di lavoro del progettista stesso l'ogg
 La progettazione dell'apprendimento è la leva che decide se l'IA produce [[learning-gains|guadagni di apprendimento]] o semplicemente prestazioni gonfiate dall'IA. L'evidenza della knowledge base è coerente su questo punto: **lo stesso strumento IA produce grandi guadagni o danno netto a seconda di come è progettata l'esperienza di apprendimento attorno ad esso.** [[instructional-guidance-genai-learning|Hou et al.]] hanno mostrato che un framework di prompting in cinque passi fondato sulla teoria dell'apprendimento migliorava significativamente gli esiti cognitivi di ordine superiore, mentre il solo accesso all'IA non lo faceva; i framework [[genai-mindtool-generative-learning|mindtool]] e [[airis-cognitively-activated-ai-physics-2026|AIRIS]] preservano il lavoro cognitivo di chi apprende così che risultino guadagni durevoli (anziché efficienza sul compito). Le scelte di progettazione che proteggono i [[learning-gains|guadagni di apprendimento]] — scaffolding che richiede un tentativo dello studente, [[formative-assessment|valutazione formativa]] con misure di esito non assistite, e struttura pedagogica che mantiene chi apprende come agente — rispecchiano il risultato del campo (si veda [[learning-gains|incrementi di apprendimento]]) che l'IA è un forte guadagno quando fa da coach e un danno quando risponde. Viceversa, le lezioni integrate con l'IA mal progettate cadono preda del [[cognitive-offloading|divario prestazioni-apprendimento]], dove il successo apparente maschera l'assenza di apprendimento.
 
 Dove si colloca un esempio rispetto al tentativo dello studente è una di quelle scelte: gli [[worked-examples|esempi risolti]] posti prima di un tentativo forniscono struttura, mentre gli stessi esempi offerti come soluzione sempre disponibile eliminano la pratica che avrebbero dovuto preparare.
+
+Quanto spesso la leva progettuale venga effettivamente usata è misurabile: una revisione sistematica di 71 studi empirici sui chatbot educativi dal 2019 al 2023 ha trovato che l'82% è stato dispiegato senza ancorare il proprio progetto a una teoria educativa o dell'apprendimento formale. Questo rende il progetto non fondato una proprietà del campo dispiegato anziché di prodotti isolati, ed è l'argomento per codificare la pedagogia nel flusso di lavoro invece di lasciarla alla discrezionalità del modello ([[tan-learning-companion-critical-reasoning-2026|Tan, 2026]]).
 
 ## Guida pratica per progettisti e sviluppatori
 

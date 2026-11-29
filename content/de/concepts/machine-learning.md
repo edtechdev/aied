@@ -4,12 +4,16 @@ type: concept
 technology: [ai-technologies, generative-ai, learning-analytics, machine-learning, student-modeling]
 confidence: medium
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-11-18T18:50:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 translation_of: concepts/machine-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -47,7 +51,7 @@ Maschinelles Lernen ist das, was edukative Spuren in umsetzbare Intelligenz verw
 
 Auf der [[knowledge-tracing|Wissensstandsverfolgung]]-Seite zeigen [[pradeesh-outcome-knowledge-tracing-affinity-2026|Pradeesh et al. (2026)]], dass ein rekurrentes Modell auf die eigene Struktur eines [[curriculum-design|Curriculums]] abgestimmt werden kann: Ihr OKT-Modell behandelt Outcome-Based-Education-Kursergebnisse als Wissenskonzepte, koppelt expertenvalidierte OBE-Affinitäts-Zuordnungen (Relationen zwischen Kurs- und Programmergebnissen) mit einem Memory Augmented Neural Network für kreuzergebnishafte Wirkung, und paart ein GRU-Rückgrat mit domänenadaptiven BERT-Embeddings —, erreicht 89.81% AUC und schlägt DKT, DKVMN, EKT und SimpleKT auf Live-Daten eines Ingenieurprogramms.
 
-**Diagnose aus tabellarischen numerischen Antworten.** [[yin-arthur-ai-teaching-assistant-engineering-econ-2026|Yin et al. (2026)]] zeigen, dass gradientenverstärkte Bäume die *Diagnose*seite des Tutorings in einer lange für KI geschlossenen Domäne lösen: Für Calculated Formula Questions in Ingenieurökonomie, wo die handschriftlichen Lösungen der Studierenden keine strukturierten digitalen Daten haben, trainieren sie pro Frage ein dediziertes [[intelligent-tutoring|XGBoost]]-Multi-Label-Rückgrat, um eingereichte Zwischen- und Endergebnisse auf Fehlermarkierungen des Lehrenden-Rasters abzubilden (durchschnittliche Präzision 0.81, Recall 0.79, Genauigkeit 0.65). Random-Masking-Datenaugmentation —, Eingabemerkmale mit variierenden Wahrscheinlichkeiten auf „NaN“ zu maskieren —, bewahrt die logischen Abhängigkeiten tabellarischer Lösungen besser als Interpolationsmethoden wie SMOTE und verbessert die Diagnose signifikant, und das Einschließen von Zwischenantworten hilft am meisten. Es ist Evidenz, dass baumbasierte Modelle plus strukturkturbewusste Augmentation Tutoringsfeedback dort bootstrappen können, wo generativen Methoden Trainingsdaten fehlen.
+**Diagnose aus tabellarischen numerischen Antworten.** [[yin-arthur-ai-teaching-assistant-engineering-econ-2026|Yin et al. (2026)]] zeigen, dass gradientenverstärkte Bäume die *Diagnose*seite des Tutorings in einer lange für KI geschlossenen Domäne lösen. Für Calculated Formula Questions in Ingenieurökonomie, wo die handschriftlichen Lösungen der Studierenden keine strukturierten digitalen Daten haben, trainieren sie pro Frage ein dediziertes [[intelligent-tutoring|XGBoost]]-Multi-Label-Rückgrat, um eingereichte Zwischen- und Endergebnisse auf Fehlermarkierungen des Lehrenden-[[rubrics|Rasters]] abzubilden (durchschnittliche Präzision 0.81, Recall 0.79, Genauigkeit 0.65). Random-Masking-Datenaugmentation —, Eingabemerkmale mit variierenden Wahrscheinlichkeiten auf „NaN“ zu maskieren —, bewahrt die logischen Abhängigkeiten tabellarischer Lösungen besser als Interpolationsmethoden wie SMOTE und verbessert die Diagnose signifikant, und das Einschließen von Zwischenantworten hilft am meisten. Es ist Evidenz, dass baumbasierte Modelle plus strukturkturbewusste Augmentation Tutoringsfeedback dort bootstrappen können, wo generativen Methoden Trainingsdaten fehlen.
 
 Eine feldebenen Sicht der [[reinforcement-learning|RL]]-Teilmenge bietet der [[riedmann-reinforcement-learning-education-review-2026|systematische Review von Riedmann, Schaper & Lugrin (2025)]] von 89 RL-in-der-Bildung-Studien: Er bestätigt, dass RL eine große ML-Linie zur Induktion adaptiver Tutoring- und Gerüstbildungspolitiken ist, findet aber klassische (Q-Learning-)Methoden konsistenter wirksam als Deep RL (61% gegenüber 36% signifikanter Überlegenheit) und vermerkt, dass über die Hälfte der Studien keine statistische Prüfung durchführt —, eine [[research-methods-aied|methodische]] Warnung, die die unten stehenden Validierungsbedenken widerspiegelt.
 

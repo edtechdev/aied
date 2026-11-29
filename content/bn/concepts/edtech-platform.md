@@ -2,7 +2,7 @@
 connected_resources: [lesson-md, liascript, onmicro-ai, teacher-dev]
 title: "এআই শিক্ষায় প্ল্যাটফর্ম"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-25T07:44:06-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 connected_faqs: [designing-educational-ai-software]
 type: concept
 foundations: [ai-education]
@@ -14,9 +14,13 @@ confidence: high
 connected_concepts: [personalized-learning, adaptive-learning, intelligent-tutoring, learning-analytics, student-modeling, knowledge-tracing, automated-assessment, formative-assessment, generative-ai, llm, open-source, ai-literacy, student-experience, teacher-role, k-12, higher-ed, equity-in-ai-education, privacy, governance, culturally-relevant-pedagogy, stem-education, educational-technology-developers]
 connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tutoring-productive-mastery-math-2026, one-click-away-khanmigo-two-year-school-experiment-2026, access-not-enough-ai-tutoring-2026, oatutor-open-source-adaptive-tutor-2023, mooc-to-maic, ai-lms-middle-school-longitudinal, taklif-ai-interest-based-personalized-assignments, edusim-llm-robotic-simulation-education-2026, teachy-mini-generative-social-robot-higher-ed-2026, hypergamification-game-engine-lms, edtech-design-time-generative-ui, lata-ferpa-compliant-local-llm-autograder, vismatic-secure-sandbox-cs-education, learnmate2-llm-adaptive-learning, privacy-aware-classroom-incident-recognition-2026, raza-farooq-aied-review-2020-2025, credentials-carry-evidence-ai-agents-2026, breideband-community-builder-cobi-2026, xai-teachers-trust-edtech-recommendations-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026]
 translation_of: concepts/edtech-platform
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: tencent/hy4-flash:free
     role: translation
     date: "2026-11-25"
@@ -24,6 +28,7 @@ ai_assist:
 ---
 
 *ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।*
+
 > **শিক্ষাপ্রযুক্তি প্ল্যাটফর্ম** — ডিজিটাল ব্যবস্থা, শিক্ষা ব্যবস্থাপনা ব্যবস্থা (LMS), টিউটরিং ব্যবস্থা, এবং [[online-teaching-and-learning|অনলাইন শিক্ষণ]] পরিবেশ, যার মাধ্যমে এআই শিক্ষার্থী ও শিক্ষকদের কাছে পৌঁছায়। [[ai-education|এআই শিক্ষায়]], প্ল্যাটফর্ম হলো *অবকাঠামো স্তর*, যা নির্ধারণ করে কোনো এআই ক্ষমতা শিক্ষার্থীদের কাছে পৌঁছায় কিনা, কীভাবে তা মোতায়েন করা হয় (খোলা বা মালিকানাধীন, সংহত বা পৃথক), এবং কে সেটিতে প্রবেশ, পরিবর্তন ও মূল্যায়ন করতে পারে। গবেষণা প্ল্যাটফর্মগুলোকে একাধিক দিক থেকে পরীক্ষা করে: তাদের নকশা, গ্রহণযোগ্যতা ও নিয়োজনের সীমাবদ্ধতা, তাদের প্রাতিষ্ঠানিক শাসন, এবং তাদের ন্যায়বিচার-সংক্রান্ত প্রভাব।([[access-not-enough-ai-tutoring-2026|Robinson et al., 2026]]) ([[oatutor-open-source-adaptive-tutor-2023|Pardos et al., 2023]])
 
 ## বিবেচনার প্রশ্ন
@@ -71,6 +76,8 @@ ai_assist:
 - **স্বচ্ছতা আগেই নিশ্চিত করা হয়।** 48টি প্ল্যাটফর্ম নীতির একই পর্যালোচনায়, তথ্য সংগ্রহ ও তৃতীয় পক্ষের সাথে ভাগবাটোয়ারা তুলনামূলকভাবে ভালোভাবে প্রকাশিত হয়েছিল, অথচ এআই-নির্দিষ্ট প্রকাশ ও জবাবদিহি পিছিয়ে ছিল, এবং 48টির মধ্যে 16টি প্ল্যাটফর্ম (33%) দৃশ্যমান এআই বৈশিষ্ট্য থাকা সত্ত্বেও অর্থবহ কোনো এআই প্রকাশ করেনি ([[edtech-privacy-deferral-2026|Nair & Greenstadt, 2026]])।
 
 - **LMS API একটি গেম-সংহত প্ল্যাটফর্ম কী মূল্যায়ন করতে পারে তা সীমাবদ্ধ করে।** Blackboard বিষয়বস্তু থেকে খেলাযোগ্য জগৎ তৈরি করা একটি হাইপারগ্যামিফিকেশন পাইলট বহু-বিকল্প বা মুক্ত-প্রশ্ন তৈরি করতে পারেনি, কারণ শিক্ষার্থী-সীমিত টোকেন কোনো প্রশ্নের বিষয়বস্তু ফেরত দেয়নি এবং রানটাইম উত্তর পোস্ট করার কোনো endpoint ছিল না ([[hypergamification-game-engine-lms|Yusubov et al., 2026]])।
+
+একটি প্ল্যাটফর্ম কেবল কী মূল্যায়ন করে তা নয়, মূল্যায়িত কাজ কখন ও কোথায় ঘটবে তাও নিয়ন্ত্রণ করতে পারে: saval.app নকশাতেই কেবল-শ্রেণিকক্ষভিত্তিক, এবং নির্ধারিত টিউটোরিয়ালের সময় প্রশিক্ষক একটি অধিবেশন-নির্দিষ্ট কুইজ কোড চালু করেন। কপি-পেস্ট প্রতিরোধ এবং প্রতিটি অধিবেশনের পরে কোয়েরি করার মতো অডিট ট্রেইল থাকায় সততার প্রশ্নটি কোনো ডিটেক্টর উত্তর দেয় না, বরং সরবরাহের খোলসই তা সরিয়ে দেয় ([[durrani-gamified-pbl-unesco-assessment-2026|Durrani, 2026]])।
 
 - **বিচ্ছিন্নতা ও খরচ হলো প্ল্যাটফর্ম নকশার চলক।** VISMATIC রুটলেস কন্টেইনার — যা JupyterHub-এর বিপরীতে পার্শ্বচলন ও হোস্ট আক্রমণ রোধ করে — কে API-স্তরের প্রক্রিয়া টেলিমেট্রির সাথে যুক্ত করেছে, যা 10 থেকে 20 জন্য রেটেড একটি একক Raspberry Pi 5 নোডে 19 জন শিক্ষার্থী ও 1,880টি লগকৃত ঘটনা চালিয়েছে ([[vismatic-secure-sandbox-cs-education|Arroyo et al. (2026)]])।
 

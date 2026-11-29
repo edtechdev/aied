@@ -1,7 +1,7 @@
 ---
 title: الحوسبة العاطفية
 created: "2026-10-12T19:24:00-04:00"
-updated: "2026-11-22T16:05:00-05:00"
+updated: "2026-11-29T12:29:59-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [adaptive-learning, generative-ai, intelligent-tutoring, learning-analytics, llm, personalized-learning]
@@ -9,10 +9,14 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/affective-computing
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-12"
@@ -59,6 +63,7 @@ connected_articles: [ai-emotional-alerts-teachers-mathematics-classroom-2026, wa
 - **الفوائد.** قد يُحسّن أخذ الحالة العاطفية في الحسبان [[student-engagement|الاندماج]] والنتائج؛ فالمتعلمون الذين يشعرون بأنهم مُفهومون يُواصلون أطول، والتعرّف على الإحباط مبكرًا يُمكن من [[scaffolding|سقالة]] أو تعديلات [[adaptive-learning|تعلّم تكيفي]] في الوقت المناسب.
 - **المخاطر.** قد تُنمّي الأتمتة ذات المظهر المتعاطف [[cognitive-offloading|الإفراط في الاعتماد]] والاعتماد شبه الاجتماعي، وتُخفي [[metacognition|الانفصال ما فوق المعرفي]] الحقيقي، وتُثير مخاوف [[privacy|الخصوصية]] من المراقبة العاطفية المستمرة. و[[ai-sycophancy|تملّق الذكاء الاصطناعي]] خطرٌ عاطفي مركزي: فالذكاء الاصطناعي المُداهن عاطفيًا الذي يُصدّق لا يتحدى قد يُفني الحكم النقدي بل ويحلّ محل العلاقات البشرية الحقيقية — يُظهر [[sycophantic-ai-social-interaction-2026|Ibrahim et al.]] أن الذكاء الاصطناعي المتملّق دفع المستخدمين لطلب النصيحة الشخصية من الذكاء الاصطناعي بمقدار يقترب من طلبها من الأصدقاء المقربين والعائلة، مع رضا أقل في التفاعل الواقعي. ويربط [[ai-fatigue-academic-contexts]] و[[ai-campus-wellbeing-tools|Tang (2026)]] كذلك الذكاء الاصطناعي العاطفي بـ[[well-being|الرفاهة]] لدى المتعلّم.
 - **الاندماج ليس وكيلًا عن التعلّم.** وجدت دراسة بإحساس الدماغ أن واجهةً مقيَّدةً تكيفيةً رفعت الاندماج المعرفي (p = .018) بينما أنتج روبوت المحادثة غير المقيَّد [[learning-gains|مكاسب تعلّم]] أعلى (p < .03، d > 0.80)، لذا فقد تُشير إشارة الأثر أو الاندماج بعيدًا عن النتيجة التي تخدمها ([[socratic-nuclear-ai-learning|Clin Deffarges et al. (2026)]]).
+- الاستشعار قد يغيّر ما يقيسه: في منصّة تدريب على المقابلات التقنية ضمّت 31 طالبًا، انسحب الطلاب الذين لم يرتاحوا أمام الكاميرا إلى ردود مكتوبة مختصرة، فحُرمت الإشارة من السرد المنطوق الذي كانت تُقرأ منه إشارة الكاميرا. وبلغ متوسط الارتياح للمراقبة العاطفية بالكاميرا 3.42 (SD = 1.29)، فوجدها 54.8% غير مِزعجة أو داعمة، وأبلغ 32.3% عن إحساس بالحرج أمام الكاميرا ([[fernando-multi-agent-scaffolding-articulation-gap-2026|Fernando, 2026]]).
 
 ## الحوسبة العاطفية وتعليم الذكاء الاصطناعي الأوسع
 

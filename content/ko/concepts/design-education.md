@@ -1,7 +1,7 @@
 ---
 title: "디자인 교육"
 created: "2026-09-17T14:04:29-04:00"
-updated: "2026-11-07T23:52:36-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [ai-literacy, design-thinking]
 pedagogy: [creativity, professional-training]
@@ -12,10 +12,14 @@ audience: [instructors, instructional designers, curriculum designers, faculty d
 level: [higher ed]
 confidence: high
 translation_of: concepts/design-education
-source_updated: "2026-11-18T10:20:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -54,14 +58,7 @@ connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-m
 - **의도는 태도에 의해 조건화되고 과제 적합성에 의해 형성됩니다.** 중국 대학의 디자인 대학원생 405명을 대상으로 한 설문은 [[technology-acceptance-model|TAM]]–과제–기술 적합성(TTF) 통합 틀로 의도를 모형화했습니다([[chu-design-students-ai-agent-tam-ttf-2026|Chu & Liu (2026)]]). 태도는 의도의 필요 조건이었고(d = 0.132, p < 0.001), 의도가 80%에 이르려면 태도 척도의 22.1%가 필요했습니다. 적합성은 지각된 유용성(0.376)과 사용 용이성(0.185)에 나란히 태도에 β = 0.224로 기여했습니다. 스튜디오 과제의 특성이 적합성을 가장 많이 이끌었으며(β = 0.322), 이는 위의 항목들이 질적으로 서술한 것의 측정된 형태입니다. 학생들이 판단하는 것은 도구가 눈앞의 작업과 맞는지 여부입니다. 지각된 즐거움은 사용 용이성을 높였지만 유용성은 높이지 못했고(β = −0.033, p = 0.483), 모형이 설명한 의도의 R²는 0.150이었습니다.
 - **의존 유형이 프롬프트 역량이 참여로 이어지는지를 결정합니다.** [[han-prompt-literacy-ai-dependence-design-2026|Han and Cao (2026)]]는 40개 기존 학급의 디자인 학생 829명을 설문했습니다. 자기보고된 프롬프트 리터러시는 [[student-engagement|학습 참여]]를 예측했고(β = 0.539), 참여는 창의적 개인 정체성(0.474)보다 [[self-efficacy|창의적 자기효능감]](0.618)을 더 강하게 예측했습니다. 리터러시–참여 연결은 인지적 의존에서만 약해졌으며(B = −0.155, 단순 기울기 0.607과 0.297), 기능적(p = 0.396) 및 정서적(p = 0.941) 의존은 그것을 조절하지 않았습니다.
 
-- **순 효과는 향상이 아니라 분기입니다.** [[ai-mediated-cognitive-divergence-2026|Crolla, Xia & Jiang(2026)]]은 건축 환경 학부의 면담 24건과 32인 교수 설문에 의지하여 *인지 분기*를 서술했습니다: AI는 선행하는 차이를 증폭하여, 더 강한 학생들은 추론을 확장하게 하면서 더 약한 학생들은 형성적 작업을 위임하고 이해 없이 정합적인 산출물을 만들어 냅니다 — 질문 앞에서 무너지는 "능력에 대한 거짓 감각". 가시적 과정을 학습의 주요 증거로 의존해 온 분야에서의 과정 가시성 상실, 그리고 [[desirable-difficulties|바람직한 어려움]]로 기능하는 마찰적 단계들의 침식이 그것을 더합니다. 교수진의 긍정성은 연차가 아니라 [[pedagogy|교수법적]] 관련성을 따랐고(β = 0.534, p = .004), 이 학부의 완화책들은 스튜디오 규모의 집단을 넘어 확장되지 않으며, 이것은 제도화된 과정 증거 요건을 주장합니다. 한계: 단일 기관, n = 32, 교수진 인식.
-- **교란 인식은 단순히 사기를 꺾지 않습니다.** 중국 디자인 학생 568명 사이에서 AI가 디자인 작업의 일부를 대체할 수 있다는 인식은 자가 평정 혁신 역량과 정적으로 연관되었고(β = 0.375), 그 경로는 0.0929의 촉진 초점 경로와 -0.0884의 예방 초점 경로를 거쳐 거의 서로 상쇄되었습니다([[wang-ai-disruption-design-innovation-competence-2026|Wang 외(2026)]]). 모든 측정은 단일 [[self-report-measures|자기 보고]] 차수에서 나왔습니다.
-- **학문들은 어떤 행동이 성과를 내는지에서 다릅니다.** [[same-ai-different-pathways|Shen(2026)]]은 디자인 학생 221명과 경영 학생 222명을 비교하여 [[ai-literacy|AI 리터러시]]가 [[prompt-engineering|프롬프트]] 능숙도와 검증 행동을 모두 예측함을 발견했습니다(p < .001). 검증은 디자인 집단에서는 과제 품질을, 경영에서는 보정 정확도를 직접 예측했습니다 — 감사 같은 분석 기준에 대비되는 개방형 발상 — 그리고 검증은 [[cognitive-offloading|인지 부하 외주화]]에 대한 [[metacognition|메타인지적]] 안전장치로 기능했습니다.
-- **스튜디오 판단은 루브릭이 중재할 때 근사될 수 있습니다.** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar 외(2026)]]는 루브릭 서술자를 반복적으로 정련하여 디자인 포스터 80점에 대한 LLM–인간 정합을 54.75%에서 81.25%로 끌어올렸고, 교수자, 동료 심사자, 지원 심사자 프롬프트는 같은 작품에 대해 인식론적으로 다른 피드백을 만들어 냈습니다. 저자들은 루브릭을 교수법적 의도와 기계 추론 사이의 수정 가능한 인터페이스로 다루며, 환각된 논리에 대비해 [[human-in-the-loop-ai|인간 감독]]을 유지합니다.
-- **학생들은 도구를 단순히 받아들이기보다 협상합니다.** [[t2i-competence-paradox-2026|Liu, Meng & Zhang(2026)]]은 예술 및 디자인 학생 417명을 조사했습니다: 성과 기대, 사회적 영향, 새로움의 가치, 창작 역량이 텍스트–이미지 도구 사용 의도를 예측한 반면 노력 기대는 부적으로 예측되었는데, 지름길 지향적 강좌 과제 사용으로 읽힙니다. 그들의 역량 역설은 창작 역량이 의도를 뒷받침하면서도 학생들이 저자됨과 기술 보존을 저울질하면서 더 선택적 사용을 예측한다는 것입니다 — 과정이 평가 대상인 스튜디오에서의 [[assessment-validity|평가 타당도]] 문제. [[rana-genai-design-thinking-2025|Rana 외(2025)]]는 12주 [[design-thinking|디자인 씽킹]] 강좌의 성찰 112건에서 양립 가능한 결론에 도달했습니다: 이점이 우세했고(86% 긍정 감정), 윤리적 우려가 62%의 부정 감정을 이끌었으며, 비계화된 통합은 학생들을 회의에서 72% 긍정 지향으로 옮겼습니다.
-- **생성형 AI는 워크플로를 돕으면서 창작 자기 신념을 약화할 수 있습니다.** 건축 디자인 실험 36명에서 DALL-E 3 워크플로는 평정된 수행과 인지 부하에서 선례 검색과 대등했으나, 일반적 창작 [[self-efficacy|자기효능감]]은 떨어졌고(DiD = -0.543) 과제 특정 자신감은 유지되었습니다([[caeai-genai-architectural-design-creative-self-efficacy-2026|Xiao et al., 2026]]).
-- **AI 비평은 프롬프트가 아니라 산출물에 묶일 수 있습니다.** [[critsly-design-education-ai-critique-2026|Kadir(2026)]]은 스튜디오 피드백을 디자인, 노트, 핀의 공유 보드와 다섯 가지 경계 지어진 활동을 통해 라우팅하며, 이 연구는 [[learning-gains|학습 향상]]이 아니라 모의된 준비도(109개 꼬리표 중 78%가 분석 이상)를 보고합니다.
-- **과정 루브릭은 AI 검증을 채점 대상으로 만들 수 있습니다.** [[human-ai-collaboration-design-education-rubric-2026|Orhon 외(2026)]]는 네 기준 루브릭인 Merit Report를 제안합니다(큐레이터 의지 문서화 20%, 구축적 번역 20%, 규칙 기반 기술 검증 40%, 동료 감사 20%). 이것은 산출물의 세련됨이 아니라 학생이 문서화한 AI 검증 과정을 채점하며, 저자들이 AI-Validation Knowledge라 부르는 [[tpack|TPACK]] 확장으로 뒷받침됩니다.
+- **스튜디오 판단은 [[rubrics|루브릭]]이 중재할 때 근사될 수 있습니다.** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar 외(2026)]]는 루브릭 서술자를 반복적으로 정련하여 디자인 포스터 80점에 대한 LLM–인간 정합을 54.75%에서 81.25%로 끌어올렸고, 교수자, 동료 심사자, 지원 심사자 프롬프트는 같은 작품에 대해 인식론적으로 다른 피드백을 만들어 냈습니다. 저자들은 루브릭을 교수법적 의도와 기계 추론 사이의 수정 가능한 인터페이스로 다루며, 환각된 논리에 대비해 [[human-in-the-loop-ai|인간 감독]]을 유지합니다.
 
 ## 생성형 AI 시대의 스튜디오와 비평
 

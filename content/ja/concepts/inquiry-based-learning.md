@@ -1,7 +1,7 @@
 ---
 title: 探究学習
 created: "2026-10-10T22:38:10-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [active-learning, inquiry-based-learning, metacognition, problem-based-learning, scaffolding, self-regulated-learning]
@@ -9,10 +9,14 @@ technology: [generative-ai]
 discipline: [stem education]
 confidence: high
 translation_of: concepts/inquiry-based-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -58,7 +62,7 @@ connected_articles: [jiang-chatgpt-inquiry-steam-review-2026, dai-chatbots-probl
 
 IBLの問い駆動で過程に焦点を当てた構造は、生産的なAI利用の自然な居場所です。学生はAIを代替物として*それから*学ぶのではなく、伴走者として*それとともに*学びます。ナレッジベースの証拠は一つの核心的な緊張に収斂します——AIは情報の検索と問いの定式化の摩擦を下げ([[cognitive-offloading|認知的負荷]]を減らし、より深い[[reflection|省察]]を可能にし)うるが、設計上の足場かけがなければ、過度の依存と高次の認知の迂回を招くリスクがあります。促進者の役割、足場かけの設計、評価の技能の明示的な教育が、AIが探究を深めるのか奪うのかを決めるてこなのです。
 
-ある研究は、促進者の隣に道具を加えるのではなく、促進者そのものを置き換えます。4週間の薬理学の科目では、2年次の医学生136人が促進者主導の問題基盤型学習とAI主導の問題基盤型学習に分かれました。両群とも事前・事後の多肢選択テストで有意に伸び、群間差は有意ではありませんでした（p = 0.474）。しかし促進者主導の群は、批判的思考（14.75 対 13.09、p < 0.001）と[[group-work|グループ評価]]のルーブリック（26.51 対 24.74、p = 0.035）で高い得点でした（[[facilitator-vs-ai-mediated-pbl-pharmacology-2026|Shetty and Rao, 2026]]）。探究の成果は種類によって分かれました。内容の知識は置き換えに耐え、推論の過程は耐えなかったのです。促進者がてこであるとは、そういうことです。
+ある研究は、促進者の隣に道具を加えるのではなく、促進者そのものを置き換えます。4週間の薬理学の科目では、2年次の医学生136人が促進者主導の問題基盤型学習とAI主導の問題基盤型学習に分かれました。両群とも事前・事後の多肢選択テストで有意に伸び、群間差は有意ではありませんでした（p = 0.474）。しかし促進者主導の群は、批判的思考（14.75 対 13.09、p < 0.001）と[[group-work|グループ評価]]の[[rubrics|ルーブリック]]（26.51 対 24.74、p = 0.035）で高い得点でした（[[facilitator-vs-ai-mediated-pbl-pharmacology-2026|Shetty and Rao, 2026]]）。探究の成果は種類によって分かれました。内容の知識は置き換えに耐え、推論の過程は耐えなかったのです。促進者がてこであるとは、そういうことです。
 
 ### 生産的な失敗と探究
 

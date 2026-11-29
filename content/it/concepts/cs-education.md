@@ -2,7 +2,7 @@
 connected_resources: [liascript, code-viva]
 title: Educazione informatica
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-11-29T13:19:19-05:00"
 type: concept
 foundations: [ai-literacy, computational-thinking]
 technology: [generative-ai, llm, prompt-engineering]
@@ -11,10 +11,14 @@ discipline: [stem education, cs education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/cs-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-26T10:35:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -132,6 +136,8 @@ Poiché la programmazione è dove l'assistenza dell'IA è più potente, è anche
 L'educazione informatica si collega al [[computational-thinking|pensiero computazionale]], all'[[stem-education|educazione STEM]], alla [[automated-assessment|Valutazione Automatica]], all'[[prompt-engineering|ingegneria dei prompt]], all'[[ai-literacy|alfabetizzazione in materia di IA]], all'[[agentic-ai|IA agentica]], al [[curriculum-design|design del curriculum]], alla [[human-ai-collaboration|collaborazione uomo–IA]], all'[[higher-ed|istruzione superiore]], al [[k-12|K-12]] e alla [[professional-training|formazione professionale]]. Il suo vicino applicato più prossimo è l'[[information-technology|tecnologia dell'informazione]]: l'educazione informatica prende il programma e l'algoritmo come proprio oggetto, mentre l'educazione IT prende il sistema organizzativo distribuito e il giudizio del professionista su di esso — ed è per questo che i due campi dibattono di danni diversi dell'IA, se la generazione di codice eroda la competenza di programmazione contro se la risoluzione dei problemi con l'IA eroda la competenza diagnostica, e pongono domande diverse ai propri laureati, se sappiano costruire un sistema contro se sappiano governare i sistemi che amministrano. È il dominio dove gli strumenti di [[ai-education|AIED]] sono sia usati sia costruiti, rendendolo un banco di prova per il tutoraggio [[intelligent-tutoring|intelligente]], la robotica [[educational-robotics|educativa]], l'apprendimento [[collaborative-learning|collaborativo]], quello [[game-based-learning|basato sul gioco]], e i rischi dell'[[cognitive-offloading|eccessivo affidamento]].
 
 **Una sintesi di 72 studi e il framework VIE.** [[kumar-genai-computing-education-systematic-review-2026|Kumar, Wongsirichot e Nanthaamornphong (2026)]] hanno rivisto la letteratura empirica sull'IA generativa nell'educazione all'informatica e alla programmazione (gennaio 2022 – aprile 2026, 72 studi, 33 sedi) e hanno messo in primo piano esattamente la caratteristica strutturale che rende la disciplina distintiva: l'IA genera il manufatto valutabile stesso, quindi usare lo strumento, apprendere la competenza e essere valutati collassano in una singola battuta. La loro sintesi di 14 temi trova che l'effetto più replicato del campo — i guadagni di efficienza e completamento a breve termine (36 studi) — è anche il più fuorviante: quei guadagni non [[transfer-of-learning|trasferiscono]] alla performance non assistita (21 studi), e la [[prior-knowledge|conoscenza pregressa]] modera se l'assistenza diventi competenza durevole o una stampella. La ricerca sul [[ai-detection|rilevamento]] è esile (3 studi) mentre la riprogettazione dei corsi è relativamente ben evidenziata (25 studi), e la revisione consolida il corpus in tre requisiti di design interdipendenti — Verifica, Implementazione ed Equità — dove l'impegno critico con l'output dell'IA deve essere una componente valutata e osservabile del lavoro dello studente anziché un'aspirazione lasciata alla discrezione dello studente ([[scaffolding]], [[assessment-validity|validità della valutazione]]).
+
+- **La guida istituzionale sul codice è quasi vuota.** Su 27 istituzioni canadesi, [[ho-silent-on-code-genai-guidance-polytechnics-2026|Ho et al. (2026)]] hanno trovato che 12 menzionano il codice, quasi sempre come un tipo di output tra molti, e nessuna nomina un assistente di codifica, stabilisce convenzioni di attribuzione del codice o offre indicazioni specifiche per la valutazione della programmazione.
 
 ## Implicazioni per i docenti di informatica
 

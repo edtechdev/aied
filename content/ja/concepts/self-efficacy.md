@@ -1,7 +1,7 @@
 ---
 title: 自己効力感
 created: "2026-10-10T22:53:47-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [motivation, self-efficacy, self-regulated-learning]
@@ -10,10 +10,14 @@ connected_faqs: [ai-anxiety-wellbeing, study-with-ai]
 audience: [learners]
 confidence: high
 translation_of: concepts/self-efficacy
-source_updated: "2026-11-16T22:50:00-05:00"
+source_updated: "2026-11-27T09:55:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -21,6 +25,7 @@ ai_assist:
 connected_concepts: [learners, self-directed-learning, motivation, self-regulated-learning, student-experience, ai-literacy, agency, educational-robotics, self-report-measures, social-emotional-learning]
 connected_articles: [wang-ai-assisted-blended-teaching-crop-breeding-2026, ai-proof-learning-cognitive-offloading-2026, confident-but-absent-ai-use-absenteeism-2026, thoeni-ai-chatbots-higher-education-expectations-evidence-2026, genai-performance-vs-learning, ai-supported-ementoring-efl-preservice-2026, aigc-affordance-student-self-regulation-2026, oby-chatgpt-use-learning-framework-2026, ai-literacy-career-adaptability-business-2026, remind-robot-mediated-roleplay-antibullying-2026, teacher-education-ai-literacy-sdt-2026, social-robot-study-companions, hcap-human-centric-ai-pedagogy-framework-2026, student-dependency-on-ai-literacy-self-efficacy-2026, stamatoulis-genai-use-patterns-2026, ai-literacy-course-satisfaction-pbl-scale-2026, predicting-attrition-competitive-programming, genai-xr-architectural-design-education-2026, hu-psychological-predictors-continued-chatgpt-use-2026, suria-martinez-academic-self-efficacy-motor-disabilities-2026, niu-genai-children-creative-thinking-cognitive-development-review-2026, ai-speaking-practice-communicative-readiness-2026, faculty-ai-well-being-social-supports-2026, cen-self-efficacy-favorability-2026, jelson-students-chatgpt-essay-writing-2026, kim-overtrust-ai-literacy-2026, somny-ml-self-efficacy-interaction-traces-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, petricini-ai-literacy-communication-equity-2026, jarvie-jiving-llms-programming-self-efficacy-2026, chen-teacher-self-efficacy-ai-collaboration-review-2026]
 ---
+
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
 > **自己効力感**——学習者が課題を首尾よく遂行したり目標を達成したりする能力があるという信念。社会的認知理論（Bandura）に依拠する自己効力感は、動機づけ、努力、持続、そして学習の[[student-engagement|関与]]を形づくります。[[ai-education|教育における AI]]において、自己効力感は二つの仕方で重要です。AI ツールは学習者の自信と自律性を育てることができ（例えば[[feedback|フィードバック]]と[[scaffolding|足場かけ]]を提供することで）、また学習者の AI 自己効力感——AI [[ai-technologies|技術]]を使う自信——は、AI 関連の知識がキャリアに即した備えにどう翻訳されるかを含め、彼らが AI とどれだけ効果的に関わるかに影響します。
@@ -57,6 +62,8 @@ AI支援練習が意欲に関わる不安経路は、自信が高まるにつれ
 - **ロボティクスと[[experiential-learning|実体験に基づく学習]]：** [[remind-robot-mediated-roleplay-antibullying-2026|REMind]]のロボット媒介ロールプレイは、いじめ介入における子どもの自己効力感を育てた。ロボティクスと[[embodied-learning|身体化された学習]]は一般に、課題を観察可能な成果に根づかせることで自信を育てる。
 - **子どもにおける創造的自己効力感：** [[niu-genai-children-creative-thinking-cognitive-development-review-2026|Niu et al. (2026)]]は、6歳から15歳の子どもを対象とした生成AIに関する22件の一次研究の系統的[[meta-analysis-systematic-review|スコーピングレビュー]]において、創造的自己効力感の向上が[[creativity|発散的思考]]や物語的創造性とまとまって生じ、その多くはアイデアと成果物の間の障壁を下げるテキストから画像へのツールを通じていると報告している。彼らは効力感について断言するところまでは踏み込まない。研究デザインは異質であり、レビューは批判的吟味を行っておらず、対象となった研究は障害、低接続性、十分な支援を受けられない学習者についてほぼ言及していない。したがって創造的な自信は、上昇が報告されている成果ではあっても、当該分野が確認した成果ではない。
 - **教師の自己効力感：** [[teacher-ai-competency|教師のAIコンピテンシー]]研究は、[[educational-development|専門能力開発]]が教師のAI活用に対する自信をどのように育てるか、そしてそれが導入と統合にどう影響するかを検討する。[[ai-supported-ementoring-efl-preservice-2026|Ismael, Luo & Li (2026)]]は、AI支援のeメンタリングモデルが教育実習中にEFLの教職課程学生の自己効力感と情動知能を高めるという準実験的証拠を追加した。実験群は両方の指標で対照群より大幅に伸び、群間の効果量は大きく、自己効力感のすべての下位領域で向上が見られた——そして著者らはそれを、AI単独ではなく、構造化された省察サイクルの中でAIを介して行われるメンタリングに帰している。
+
+- **AIに対する教師の自信は、動的で較正された信念である。** 59件の研究の系統的レビュー([[chen-teacher-self-efficacy-ai-collaboration-review-2026|ChenとLiu, 2026]])は、教師のAI自己効力感について検証された標準的な測定を何も見出さず、過信した効力感はより良い協働ではなくAIへの[[cognitive-offloading|過度の依存]]を予測すると警告しています。
 - **フィードバックと自信：** [[ai-feedback-quality|AIフィードバック]]と[[intelligent-tutoring|チュータリング]]は、実行可能で支えとなるフィードバックを提供することで、学習者の自己効力感を育てうる。
 - **AIによる[[problem-solving|問題解決]]におけるエンパワーメント：** [[ai-literacy-course-satisfaction-pbl-scale-2026|Zhu and Kong (2026)]]は、問題解決にAIを用いる際の学生のエンパワーメントが、知覚された[[project-based-learning|プロジェクト型学習]]とAIリテラシー講座の満足度との関係を媒介することを見出した。1,027名の学生を対象としたSEM分析では、PBLが学生に問題解決のためのAI利用を可能にする条件を育て、それが講座満足度を押し上げた——学生のAIに関する自信と能力を育てることが、効果的なAIリテラシー教育の重要な機序であることの証拠である。
 
@@ -84,6 +91,8 @@ AI支援練習が意欲に関わる不安経路は、自信が高まるにつれ
 
 - **行動の痕跡が信号を担いうるが、ラベルが上限を設定する。** 2大学のパイプラインは、相互作用の痕跡から低い自己効力感を検出した。調査実施時点に基づくラベルは学期中間による分割を上回り、MSLQの下位尺度だけでも全尺度と同等にラベル付けできた([[somny-ml-self-efficacy-interaction-traces-2026|Somny, Chouati & Lefevre, 2026]])。
 - **AIのキャリアへの含意は二つの経路に分かれる。** 中国の大学生415名を対象に、[[zhang-ai-career-selfefficacy-2026|Zhang (2026)]]は、肯定的な認識がキャリア計画を通じてキャリア意思決定自己効力感に届く一方、否定的な認識はキャリア不安を通じてのみ届くことを見出した(間接β = −0.184)。
+
+- **支援は、下げようとしている不安を高めうる。** 中国の学生1,012名を対象に、[[cao-writing-self-efficacy-ai-dependency-2026|CaoとPark (2026)]]は、教師の情緒的支援が、書くことの自己効力感が低い場合には学業不安の低さと関連する一方、自己効力感が高い場合には不安の高さと関連し、AI依存への保護的な間接経路は支援が高いところでより弱いことを見出した。
 
 ## よくある誤解
 

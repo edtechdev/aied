@@ -1,7 +1,7 @@
 ---
 title: "Offene Bildung"
 created: "2026-10-28T20:30:00-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 technology: [open-source, generative-ai]
 pedagogy: [active-learning, collaborative-learning]
@@ -13,10 +13,14 @@ level: [higher ed, adult learning]
 confidence: high
 connected_resources: [okstate-ai-oer-case-studies-doers-2026]
 translation_of: concepts/open-education
-source_updated: "2026-11-17T18:50:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-28"
@@ -49,7 +53,7 @@ Die Literatur der KI-Ära in dieser Wissensbasis handelt daher von drei Dingen z
 
 Eine offene Bildungsressource ist Inhalt, der unter einer Lizenz veröffentlicht wird, die Weiternutzung, Bearbeitung, Neumischung und Weitergabe erlaubt. Alles Übrige im Feld ist nachgelagert zu dieser Erlaubnis und zur Pflicht, sie zuzuschreiben. [[gonzalez-miy-active-learning-mentoring-ai-oer-2026|González Miy (2026)]] zeigt, wie diese Pflicht in einem kleinen Projekt aussieht: elf Teilnehmende, die zwei Wochen online arbeiteten, erstellten eine sechsseitige Website, einen [[conversational-ai|Chatbot]], ein Handbuch und fünf Video-Tutorials, veröffentlicht unter CC BY-NC-SA, und das entstandene Paket erreichte hohe Werte bei der Transparenz, aber nur mittlere bei Lizenzierung, Reproduzierbarkeit, Anpassbarkeit und Barrierefreiheit. Dem Namen nach offen, in der Nutzung teilweise offen.
 
-Die Lizenzierungsliteratur ist granular, weil die Fehler granular sind. [[ryu-developing-ai-literacy-oer-2026|Ryu (2026)]] entwickelt eine Rubrik mit sieben Prinzipien zur Prüfung offen lizenzierter KI-Kompetenzmaterialien aus einem gezielten Korpus von 16 Kernaufsätzen, einer Erweiterung um 17 Aufsätze und 36 gezielte Referenzen. [[atenas-oer-digital-public-goods-2026|Atenas, Farrow, Caldwell, Costello und Havemann (2026)]] argumentieren, die Einheit der Governance müsse von der Ressource auf die Infrastruktur übergehen, die sie hostet, denn ein Gemeingut aus einzelnen Dateien ohne gepflegte Plattform sei ein Fragmentierungsproblem und kein Gemeingut.
+Die Lizenzierungsliteratur ist granular, weil die Fehler granular sind. [[ryu-developing-ai-literacy-oer-2026|Ryu (2026)]] entwickelt eine [[rubrics|Rubrik]] mit sieben Prinzipien zur Prüfung offen lizenzierter KI-Kompetenzmaterialien aus einem gezielten Korpus von 16 Kernaufsätzen, einer Erweiterung um 17 Aufsätze und 36 gezielte Referenzen. [[atenas-oer-digital-public-goods-2026|Atenas, Farrow, Caldwell, Costello und Havemann (2026)]] argumentieren, die Einheit der Governance müsse von der Ressource auf die Infrastruktur übergehen, die sie hostet, denn ein Gemeingut aus einzelnen Dateien ohne gepflegte Plattform sei ein Fragmentierungsproblem und kein Gemeingut.
 
 ## Der Kollaps der Generierungskosten und die Wende zu digitalen öffentlichen Gütern
 

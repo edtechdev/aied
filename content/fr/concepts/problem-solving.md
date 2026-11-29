@@ -1,17 +1,21 @@
 ---
 title: Résolution de problèmes
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [cognitive-psychology, problem-solving]
 technology: [generative-ai]
 confidence: medium
 translation_of: concepts/problem-solving
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -65,7 +69,7 @@ Pour les éducateurs, l'ensemble des données probantes penche vers une intégra
 
 ### Connexions avec d'autres concepts
 
-La résolution de problèmes est le résultat appliqué de la [[critical-thinking|pensée critique]] et de la [[computational-thinking|pensée computationnelle]], et se cultive à travers les cadres de l'[[problem-based-learning|apprentissage par problème]] et de l'[[inquiry-based-learning|apprentissage par investigation]]. Elle dépend d'un [[scaffolding|l'étayage]] qui maintient la demande cognitive, de l'[[self-regulated-learning|autorégulation]] et de la surveillance [[metacognition|métacognitive]] pour éviter le [[cognitive-offloading|délestage cognitif]], et de structures [[collaborative-learning|collaboratives]] dans lesquelles humains et IA travaillent ensemble. La [[cognitive-psychology|psychologie cognitive]] et la littérature sur le [[transfer-of-learning|transfert de l'apprentissage]] fournissent le fondement théorique expliquant pourquoi les problèmes générés par l'apprenant et les retours réflexifs produisent des [[learning-gains|gains de résolution de problèmes]] plus durables. Le dosage entre exemples résolus et pratique pour acquérir de telles compétences est lui-même dépendant du contenu : [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger et Carvalho (2025)]] montrent que les compétences généralisables de résolution de problèmes s'apprennent le mieux par une pratique intégrant des exemples (alternant exemples résolus et problèmes), parce que les exemples résolus fournissent l'information inductive nécessaire pour acquérir et généraliser une règle correcte, alors que la pratique pure risque de renforcer des caractéristiques faussement corrélées plutôt que la procédure générale.
+La résolution de problèmes est le résultat appliqué de la [[critical-thinking|pensée critique]] et de la [[computational-thinking|pensée computationnelle]], et se cultive à travers les cadres de l'[[problem-based-learning|apprentissage par problème]] et de l'[[inquiry-based-learning|apprentissage par investigation]]. Elle dépend de l'[[scaffolding|étayage]] qui maintient la demande cognitive, de l'[[self-regulated-learning|autorégulation]] et de la surveillance [[metacognition|métacognitive]] pour éviter le [[cognitive-offloading|délestage cognitif]], et de structures [[collaborative-learning|collaboratives]] dans lesquelles humains et IA travaillent ensemble. La [[cognitive-psychology|psychologie cognitive]] et la littérature sur le [[transfer-of-learning|transfert de l'apprentissage]] fournissent le fondement théorique expliquant pourquoi les problèmes générés par l'apprenant et les retours réflexifs produisent des [[learning-gains|gains de résolution de problèmes]] plus durables. Le dosage entre [[worked-examples|exemples travaillés]] et pratique pour acquérir de telles compétences est lui-même dépendant du contenu : [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger et Carvalho (2025)]] montrent que les compétences généralisables de résolution de problèmes s'apprennent le mieux par une pratique intégrant des exemples (alternant exemples résolus et problèmes), parce que les exemples résolus fournissent l'information inductive nécessaire pour acquérir et généraliser une règle correcte, alors que la pratique pure risque de renforcer des caractéristiques faussement corrélées plutôt que la procédure générale.
 
 ## Simuler la résolution de problèmes collaborative avec des agents LLM
 

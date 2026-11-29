@@ -1,7 +1,7 @@
 ---
 title: "Tutorat intelligent"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 connected_resources: [deeptutor, openmaic, learnharness, ai-tutor-pro-teaching-assistant-pro]
 connected_faqs: [ai-agents-support-students-instructors, developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works, making-simulated-students-behave-like-learners]
@@ -12,10 +12,14 @@ discipline: [stem education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/intelligent-tutoring
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-25T09:35:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -66,6 +70,8 @@ Le plan canonique ne prévoit aucune place pour l'éducateur. Sur 21 études de 
 ## Les ITS face au tutorat fondé sur les LLM
 
 L'émergence des [[llm|LLM]] a créé une tension productive dans le champ du tutorat. Les systèmes tutorat intelligent (ITS) traditionnels offrent précision et transparence — on sait exactement pourquoi le système a pris telle décision — mais manquent de flexibilité. Les tuteurs à base de LLM offrent un dialogue naturel et une connaissance étendue mais peuvent halluciner, sur-étayer, ou court-circuiter entièrement l'apprentissage. La [[research-methods-aied|recherche]] moderne explore de plus en plus des **approches hybrides** combinant des composants structurés d'ITS avec la flexibilité des LLM. [[reddig-maclellan-personalized-feedback-llm-2026|Reddig, Arora & MacLellan (2025)]] le démontrent concrètement dans l'ITS de College Algebra Apprentice Tutor : fournir à GPT-4 la structure d'interface du tuteur et les estimations de compétence issues du traçage bayésien des connaissances [[knowledge-tracing|(BKT)]] dans l'invite a fait passer le diagnostic des erreurs logiques de 40% à 81% sur la factorisation (et l'identification des erreurs globalement à 87.8%) et a produit ~66% d'indices ciblant les erreurs — preuve directe qu'intégrer un LLM dans le cadre structuré d'un ITS ancre la génération, freine les diagnostics hallucinés et produit une rétroaction corrective contextualisée, même si environ un tiers des indices restaient trop généraux, incorrects, ou révélateurs de la réponse.
+
+Les garde-fous sont généralement calibrés sur la mauvaise unité. [[muttineni-llm-tutor-cross-session-leakage-2026|Muttineni et ses collègues (2026)]] montrent que les contrôles par tour et par session laissent tous passer une solution rédigée vers une variante d'exercice renumérotée, parce qu'aucune des valeurs du problème assigné n'y apparaît ; en faisant plutôt correspondre la structure typée de la solution dans la réponse, par apprenant et entre sessions, la fuite a été réduite de 86 % et 82 % tandis que l'achèvement honnête restait à 98 %.
 
 Entraîner la pédagogie dans le modèle est une voie distincte de l'inviter : LearnLM a intégré des données pédagogiques dans le [[llm-training-and-fine-tuning|post-entraînement]] de Gemini, a été préféré par des experts en éducation à GPT-4o (+31%), Claude 3.5 Sonnet (+11%) et Gemini 1.5 Pro de base (+13%), et — parce qu'il a été co-entraîné plutôt qu'affiné après coup — les gains survivent aux versions futures du modèle de base ([[learnlm-improving-gemini-learning|LearnLM Team (2025)]]).
 

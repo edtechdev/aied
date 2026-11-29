@@ -11,10 +11,14 @@ confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-analytics
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-12"
@@ -31,7 +35,7 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
-updated: "2026-11-23T13:15:00-05:00"
+updated: "2026-11-29T12:46:38-05:00"
 connected_concepts: [automation-bias, explainable-ai, knowledge-tracing, student-modeling, formative-assessment, privacy, edtech-platform, student-engagement, ai-ed-evaluation, feedback, higher-ed, k-12, llm, simulating-students, self-report-measures, recommender-systems-and-learning-paths, student-support-and-success, sensor-and-gaze-analytics]
 connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, taufer-human-ai-interaction-haidl-2026, ai-integrated-math-argumentation-teacher-noticing-2026, factria-responsible-institutional-analytics-2026, ai-supported-lecturer-decision-making-2026, villegas-ch-federated-explainable-learning-analytics-2026, llm-interaction-depth-task-quality-recall-2026, learning-analytics-to-educational-interventions-2026, claassen-learning-analytics-genai-learning-design-2026, at-risk-students-ml-prediction, engagement-intensity-learner-modeling, misiejuk-cognitive-offloading-prompting-2026, teaching-feedback-classification-benchmark, wordstream-glass-learning-analytics, trace-course-grade-prediction-2026, student-llm-interaction-taxonomy-review-2026, sc2r-counterfactual-recourse-educational-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, distilling-self-explaining-lm-learning-analytics-2026, lopez-pernas-llm-appropriate-student-support-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, determinants-chatgpt-use-higher-education-2026, mejia-domenzain-ml-findings-teachers-blended-2026, pradeesh-outcome-knowledge-tracing-affinity-2026, an-goel-self-directed-modeling-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, learning-paths-patterns-learning-design-2026, pulla-parsons-problem-tool-2026, a4l-analytics-pipeline, league-ethical-governance-student-data-2026, learning-analytics-genai-secondary-writing-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026, akcapinar-ai-cheating-risk-lms-prediction-2026, thomas-breaking-learning-system-wall-2026, liu-course-integrated-ai-tutoring-rct-2026, kim-ai-embodied-learning-review-2026, liu-teaching-analytics-dashboard-2026, wang-yi-semantic-learning-analytics-moral-reasoning-2026, reding-discussion-boards-tam-ai-analytics-2026, wyszynski-genai-user-input-engineering-statics-2026, konca-digital-traces-critical-online-reasoning-2026, lluch-learning-analytics-self-regulation-2026]
 ---
@@ -85,6 +89,8 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 
 تُؤطَّر تحليلات التعلّم قانونيًا كدورة تبدأ بنشاط المتعلم المنتج للبيانات، التي تُعالج إلى مقاييس ومؤشرات تُترجم بعدها إلى **تدخلات** — ويغذّي التدخل راجعًا نشاط المتعلم لإغلاق الحلقة. خطوة التدخل هي ما يميّز التحليلات عن مجرد الرصد أو التنبؤ: بدونها، تصف التحليلات وتُشير لكنها لا تغيّر التعلم أبدًا. هذه الدورة هي الإطار المنظم لفهم موقع أدوات الذكاء الاصطناعي (لوحات المعلومات، ومولدات التغذية الراجعة، والموصين التوجيهيين) في خط التدفق وأي خطوة تؤتمتها.
 
+وبنَى وكيلان برمجيان أُعطِيا بيانات المقرر نفسها وثلاث مواصفات لوحةَ معلومات عاملة، وأضاف كلاهما عمود مخاطر — «على المسار»، و«تحت المراقبة»، و«في خطر» — لم تطلبه أي مواصفة. وقد أُنشئ العمود في الشيفرة التي دمجت ملفات CSV الستة، فيسبق كل رسم بياني، ولا تلتقي مراجعة الواجهة أبدًا بالقاعدة التي ضبطت عتباته ([[bakharia-hidden-inference-agentic-dashboards-2026|Bakharia, 2026]]).
+
 لوحة المعلومات الموجهة للمتعلم لا تبلغ أكثر من مدى وصولها: في دراسة كتابة للصف التاسع في هونغ كونغ بلغ مصنّف المحفزات macro F1 قيمته 0.757، وفتح نحو ثلث طلاب الـ46 لوحات المعلومات الثلاث لاستخدام الذكاء الاصطناعي التوليدي، ولم تكن فروق المجموعة في النسخ و[[prompt-engineering|المحفزات]] الموجّهة للتعلّم موثوقة ([[learning-analytics-genai-secondary-writing-2026|Fong et al. (2026)]]).
 
 تستطيع التحليلات تدقيق الواجب قبل أن يلتقي به الطالب. في أربع مجموعات تركيز مع 26 طالبًا جامعيًا في العلوم والتقنية والهندسة والرياضيات، تتبّعت المنفعة المُدرَكة لمنتدى المناقشة الطلب المعرفي للمحفّز لا المنصة، ولهذا تكون الاستجابة التصميمية لوحة معلومات معلّم تصنّف مسودة محفّز وتقترح مراجعات لها ([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner and Nugent, 2026]]). وللكشف العائق الثاني المقابل: مطابقة أكثر من 5,000 محفّز مع بنك من 572 سؤالًا تجاوزت عند 121 منها عتبة التشابه 75، وأكد الفحص اليدوي 74 منها باحثةً عن حل، فكان النسخ الحرفي ظاهرًا وإعادة الصياغة غير ظاهرة ([[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski, Barry and Dosse, 2026]]).
@@ -92,6 +98,7 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 الترميز التكراري لبيانات [[qualitative-research|البحث النوعي]] هو نقطة دخول لا حكم: في دراسة من عشرة مشاركين، قرأ بعض المعلمين الترميزات التكرارية كطريقة دخول منتجة، بينما حذر آخرون من أنها تُخفي ردودًا نادرة لكنها حرجة، فيُبقي التصميم كل عرض مجمّع مرتبطًا بالنص الحرفي للطلاب ([[wordstream-glass-learning-analytics|Nguyen et al. (2026)]]).
 
 ## من الوصف إلى التدخل
+
 - **قاعدة الأدلة ليست بعد أدلة تدخّل.** بتوليف أربع دراسات عبر مستويات الطالب والتخصص والمربّي والمؤسسة، يجد [[learning-analytics-genai-learning-design|Rienties وDivjak وLaw (2026)]] أن المجال يغلب عليه التصميم المقطعي و[[self-report-measures|التقرير الذاتي]] والخطاب وحكم الخبراء، ويدعون إلى بحث تدخّلي يختبر الآليات السببية والنتائج الأطول أجلًا والتوزيعية.
 - **أنواع التدخلات ليست قابلة للتبادل.** وجدت مراجعة PRISMA لـ39 دراسة تجريبية وشبه تجريبية أن المحفّزات ترتبط بـ[[self-regulated-learning|التعلّم الذاتي التنظيم]] ونواتج المعرفة، والإشارات بعمليات الانتباه، والدفعات بالانخراط السلوكي، فينبغي اختيار التدخل وفق النتيجة التي يستهدفها ([[rako-prompts-cues-nudges-systematic-review-2026|Rako, Šimić and Rienties, 2026]]).
 
@@ -108,6 +115,8 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 تدخل نتيجة النزاهة نفس الطبقة التنبؤية. يتنبأ [[akcapinar-ai-cheating-risk-lms-prediction-2026|Akçapınar (2026)]] بخطر الغش بمساعدة الذكاء الاصطناعي من الأسابيع الثمانية الأولى من آثار [[video-education|مودل ومشغّل الفيديو]]، محققًا AUC قيمته 0.763 مع الانحدار اللوجستي، ويجادل بأن الإشارة قابلة للاستخدام تحديدًا لأنها تصل قبل الامتحان لا أثناءه. خط مكمل يستهدف *تفسير* التحليلات نفسها. يُنظّم إطار FACTRIA عند [[factria-responsible-institutional-analytics-2026|Marques et al. (2026)]] عوامل التحيز الكامنة وراء مؤشر — خط التدفق والمؤسسة والمقرر والديموغرافيا — ورفع روبوت محادثة يُحرّض على التأمل العوامل الفرعية التي وزنها 11 من أصحاب المصلحة في كل حالة من 1.41 إلى 3.45 (d = 2.15)، ناقلًا إياهم من القراءات المباشرة إلى الشرطية.
 
 - الأثر المجموع لأجل تغذية راجعة والأثر المجموع لأجل درجة سلوكان مختلفان: حين يعلم المتعلّمون أن سجلًا قد يُقيَّم فهم يديرون ما يُظهره، فيقيس السجل عرض التعلّم بقدر ما يقيس التعلّم ([[nakamura-observability-authenticity-paradox-stem-assessment-2026|Nakamura, 2026]]).
+
+ووجد [[lluch-learning-analytics-self-regulation-2026|Lluch Molins and Lindín Soriano (2026)]] أن الطلاب توقّعوا من الموظفين والمؤسسات أن تتصرف بناءً على تحليلات الطلاب المعرّضين للخطر أكثر مما توقّعوا استخدام المعلومة نفسها في قراراتهم، وهو ما يشير إلى فجوة توقعات في التحليلات المقدَّمة بوصفها دعمًا للتنظيم الذاتي.
 
 ## المناهج وتحليل الشبكات
 

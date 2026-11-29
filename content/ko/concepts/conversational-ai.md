@@ -1,16 +1,20 @@
 ---
 title: 대화형 AI
 created: "2026-08-22T04:44:37-04:00"
-updated: "2026-11-08T00:14:58-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [ai-literacy, human-ai-collaboration]
 technology: [conversational-ai, generative-ai, intelligent-tutoring, llm, pedagogical-agent]
 confidence: medium
 translation_of: concepts/conversational-ai
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-11-28T03:30:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -43,6 +47,8 @@ connected_articles: [rho-disengaged-conversational-behaviors-2026, mata-sustaini
 **챗봇에서 튜터링 에이전트로.** 지식베이스는 CAI의 진화를 규칙 기반 FAQ 챗봇에서 [[intelligent-tutoring|튜터링 중심]] [[pedagogical-agent|에이전트]]로 추적합니다. [[conversational-ai-tutors-framework|대화형 AI 튜터 프레임워크]]는 검증된 ITS [[ai-technologies|기술]]([[knowledge-tracing|지식 추적]], 정서 탐지, [[student-modeling|학생 모형화]])가 생성형 튜터를 닻 삼아야 하며, [[generative-ai|생성형 AI]]가 유연한 대화를 제공해야 한다고 주장합니다. [[measuring-llm-tutors-teach-vs-solve|LLM 튜터가 가르치는지 풀어 주는지]]와 [[stanford-evidence-base-ai-k12-2026|튜터링 특정 대 범용 AI]]에 관한 연구는 교수법적으로 설계된 [[guardrails|가드레일]]가 중요함을 보여 줍니다. 원초적 범용 챗봇은 추론을 단축시킬 수 있는 반면, 구조화된 튜터는 [[desirable-difficulties|생산적 고군분투]]를 보존합니다.
 
 문제 기반 및 프로젝트 기반 학습 연구들에 걸쳐, 범용 챗봇은 강좌 플랫폼이나 가상 환자로 맞춤화된 시스템보다 더 큰 통합 효과를 산출했습니다(g = 0.970 대 0.455). 따라서 전달 방식이 맞춤 설계보다 더 중요할 수 있습니다([[chen-pbl-pjbl-genai-meta-analysis-2026|Chen et al. (2026)]]).
+
+맞춤형 시스템이 플랫폼에 호스팅되는 대신 [[curriculum-design|교육과정]]에 맞추어져 있을 때는 반대의 순서가 나타납니다. 중등학생 2,440명을 대상으로 한 플랑드르의 사전 등록 [[rct|무작위 대조 시험]]에서, 범용 챗봇은 전통적 수업과 구별할 수 없는 학습 결과를 낳았습니다(−0.004 SD). 특정 금융 리터러시 모듈을 위해 만들어진 챗봇은 그 결과를 0.126 SD 높였고, 그 차이는 완료를 통해 나타났습니다. 맞춤형 도구는 모듈 완료율을 23.8% 기준선에서 13.2퍼센트 포인트 끌어올렸으나, 범용 도구는 그렇지 못했습니다([[polanco-dewitte-curriculum-tailoring-premium-2025|Polanco-Jiménez & De Witte, 2025]]). 무작위 표본 가운데 완전한 사후 검사 데이터를 제공한 경우는 25.3%에 불과했으므로, 이 추정치는 결측 점수를 어떻게 다루는지에 달려 있습니다. 두 결과는 양립합니다. 통합 [[meta-analysis-systematic-review|메타분석]]은 도구 유형의 평균 효과를 추정하는 반면, 이 시험은 하나의 특정 교육과정에 맞추어 설계할 때의 수익을 측정합니다 — 그리고 그렇지 않았더라면 중도에 그쳤을 학생들을 끌어들인 것은 맞춤형 제공뿐이었습니다.
 
 [[benchmark|벤치마크]]는 스캐폴딩이 얼마나 받아들여지는지를 과장할 수 있습니다. 9개 데이터셋의 대화 9,490건에서 실제 배포의 학생들은 챗봇의 교수법적 틀을 별다른 대인적 비용 없이 우회하여 상호작용을 자신의 목표로 이끌었습니다 — 이는 무관심이 아니라 도구적 [[help-seeking|도움 요청]] 움직임입니다([[rethinking-scaffolding-llm-tutors|Neagu et al. (2026)]]).
 

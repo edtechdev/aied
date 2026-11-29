@@ -8,11 +8,15 @@ ethics: [equity-in-ai-education, ethics]
 confidence: high
 connected_resources: [pressing-prompts]
 translation_of: concepts/critical-pedagogy
-source_updated: "2026-11-21T15:40:00-05:00"
-updated: "2026-11-22T16:05:00-05:00"
+source_updated: "2026-11-24T10:45:00-05:00"
+updated: "2026-11-29T12:46:38-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-12"
@@ -85,6 +89,7 @@ connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multim
 - اِحصِ حلقاتك النقدية. فإن كان الرقم 26.19% يصف ممارستك، فالهدف تحوّل في نمط الاستخدام لا استخدام أقل.
 - اجعل الشراء موضوعًا قابلًا للتعليم: اسأل مع الطلاب من تخدم الأداة المختارة مصالحه، ومن يتحمّل كلفة أخطائها.
 - عامل ثقافة الذكاء الاصطناعي كاستجواب للمنظومة لا ككفاءة فيها فحسب.
+- أعِد تأطير الضرر كبنية لا كفشل من المستخدم. يقرأ [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] الرعاية المُحاكاة مشكلةَ تصميمٍ وحوافز، فيحلّل المتعلّمون الاستبقاء وتحقيق الربح والعلامة التجارية للرفيق بدل لوم أنفسهم على الارتباط بآلة متجاوبة.
 
 - اجعل التبرير هو الأثر القابل للتقويم. في وحدة مقرر استخدمت سير عمل [[benali-genai-academic-writing-2026|Benali and Díaz García (2026)]] في الصياغة والمراجعة والتأمل مع 96 طالبًا في سنتهم الأخيرة ضمن 24 مجموعة، حُصر الذكاء الاصطناعي في قسمين من مقترح بحثي، وكان لا بد من تبرير كل اقتراح ذكاء اصطناعي مقبول أو مرفوض كتابةً. وتصف تقارير الطلاب التأملية عمل التحقق هذا، لا الصياغة، بأنه ما أنتج الموقف النقدي، ولهذا فإن سجل الحكم هو ما ينبغي تقويمه.
 

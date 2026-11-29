@@ -7,12 +7,16 @@ technology: [llm]
 ethics: [culturally-relevant-pedagogy, digital-divide, equity-in-ai-education, global-south, inclusive-learning, multilingual-learning]
 discipline: [language learning]
 confidence: medium
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/multilingual-learning"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -54,6 +58,8 @@ Pembelajaran multibahasa adalah dimensi keadilan inti [[ai-education|AI dalam pe
 ## Keadilan dan pedagogi
 
 AI multibahasa harus melampaui terjemahan untuk mencerminkan [[culturally-relevant-pedagogy|pedagogi yang relevan secara budaya]] — menghasilkan konten yang sesuai secara linguistik dan kontekstual. Studi tentang [[llm-cultural-relevance-k12|relevansi budaya LLM di K-12]] dan [[scaffolding-critical-engagement-genai-minority-students|keterlibatan kritis dengan GenAI di kalangan siswa minoritas]] menunjukkan keselarasan linguistik dan budaya menentukan apakah siswa benar-benar memperoleh manfaat. Jika dibiarkan, bias monolingual AI memperdalam [[digital-divide|kesenjangan digital]] dan melemahkan [[equity-in-ai-education|Keadilan]] di seluruh [[global-south|Global South]].
+
+Sebuah audit atas prinsip-prinsip AI terkait pendidikan di 28 universitas Australia menemukan bahwa tidak satu pun dari 28 universitas itu membahas mahasiswa dari latar belakang non-penutur bahasa Inggris. Satu-satunya penyebutan bahasa adalah penggunaan yang diizinkan di Edith Cowan dan larangan penerjemahan AI di Bond, yang menyerahkan pertanyaan itu kepada mata kuliah individual alih-alih kepada prinsip institusional ([[gu-cultural-sensitivity-ai-principles-2026|Gu, 2026]]).
 
 Translanguaging adalah kemampuan baru [[conversational-ai|chatbot]] generatif yang tidak dimiliki alat bahasa sebelumnya. Dalam [[meta-analysis-systematic-review|tinjauan sistematis]] 24 studi, siswa meminta frasa dan penjelasan kontekstual dalam bahasa sendiri sebagai jembatan ke bahasa target — penggunaan yang diklasifikasikan peninjau sebagai sub-kemampuan baru, bukan kemasan ulang ([[genai-chatbots-language-learning-affordances-review-2026|Lopez & Arabadzhy (2026)]]).
 

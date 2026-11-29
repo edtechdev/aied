@@ -1,7 +1,7 @@
 ---
 title: Valutazione autentica
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 connected_faqs: [redesign-assessment-ai-era, asynchronous-online-courses-ai]
 type: concept
 foundations: [academic-integrity]
@@ -11,10 +11,14 @@ assessment: [assessment, assessment-validity, authentic-assessment, formative-as
 level: [higher ed]
 confidence: high
 translation_of: concepts/authentic-assessment
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-24T09:30:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -94,6 +98,8 @@ La base di conoscenza sostiene che l'autenticità debba essere progettata anzich
 Una seconda modalità di fallimento sta dentro la riprogettazione stessa: attraverso cinque [[pedagogy|metodi di insegnamento]] linguistico online, le tensioni legate all'autenticità dominavano i resoconti degli insegnanti (11 su 20), inclusa la corrosione del realismo del compito — attività riprogettate per essere resistenti all'IA anziché autentiche ([[ai-ethics-tensions-online-pedagogy-2026|Baoyi e Khan (2026)]]).
 
 Il ripiegamento porta un costo probatorio che l'evidenza dei fascicoli rende visibile. [[munoz-misconduct-allegation-evidence-2026|Munoz et al. (2026)]] hanno codificato 1.162 accuse di scorrettezza con IA generativa e hanno trovato che i tipi di evidenza più forti sono generati dall'indagine o dalla supervisione anziché dall'accusa, e che l'evidenza di processo come bozze, incontri di supervisione e presentazioni appare solo dove quelle pratiche già esistono — quindi in una valutazione non riprogettata l'evidenza di processo che questa letteratura raccomanda semplicemente non è disponibile, e i casi poggiano su categorie più deboli. Ciò che la sostituisce è il materiale più debole del loro corpus: l'output dei [[ai-detection|rilevatori]] riceveva le valutazioni probatorie più basse di qualsiasi categoria, e [[hadra-ai-detector-accuracy-efl-2026|Hadra et al. (2026)]] mostrano perché, con un'accuratezza macro di 0,69 (Originality) e 0,61 (Turnitin) su 192 testi, fallimento quasi totale sulla scrittura ibrida umano–IA, e una tendenza borderline a leggere erroneamente il lavoro degli studenti EFL come IA. [[wright-transcription-not-generation-2026|Wright (2026)]] aggiunge la dimensione della progettazione delle regole: i divieti scritti per identità di piattaforma anziché per funzione sono sovrainclusivi per accidente definizionale, quindi un formato vigilato può sanzionare uno studente che non ha fatto la cosa che la regola era progettata a prevenire, ricadendo più duramente sugli studenti che si affidavano agli strumenti di trascrizione per l'[[accessibility|accessibilità]]. Letti insieme, il ripiegamento sostituisce l'evidenza meno probatoria disponibile all'evidenza di processo che una progettazione autentica avrebbe generato in primo luogo.
+
+**La standardizzazione restringe ciò che conta come apprendimento.** [[yarwood-assessment-policy-power-cda-2026|Yarwood (2026)]] legge le politiche di [[assessment|valutazione]] di cinque università britanniche e trova che confini di voto uniformi, moderazione centralizzata ed esiti quantificati privilegiano ciò che è misurabile. Il giudizio interpretativo e la dimostrazione creativa dell'apprendimento restano fuori da quella cornice, quindi i compiti [[authentic-assessment|autentici]] perdono spazio ancora prima che qualcuno ricorra a un rilevatore. La flessibilità sopravvive soprattutto come concessione condizionata: proroghe e considerazione speciale richiedono evidenza formale e approvazione di una commissione anziché operare come diritto pedagogico.
 
 - **Apprendimento autoregolato:** l'agentività dello studente nella valutazione autentica (scelta, autoriflessione, co-progettazione) rispecchia il ciclo [[self-regulated-learning|previsione → prestazione → autoriflessione]], sebbene la riflessione valutata rischi di diventare performativa.
 - **Metacognizione:** la [[metacognition|metacognizione]] è richiesta agli studenti per valutare il proprio lavoro rispetto a rubriche co-progettate; quando l'IA fornisce la rubrica, il feedback e il monitoraggio, la pratica metacognitiva dello studente può essere spiazzata.

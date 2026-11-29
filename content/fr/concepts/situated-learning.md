@@ -1,16 +1,20 @@
 ---
 title: Apprentissage situé
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [constructivist, experiential-learning, learning-theories, situated-learning, sociocultural-learning]
 confidence: high
 translation_of: concepts/situated-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-28T03:30:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -60,6 +64,8 @@ La recherche traite l'apprentissage situé non pas comme une simple théorie abs
 - **Scénarios et actifs réutilisables comme infrastructure.** [[ai-cosmos-agentic-infrastructure-situated-learning-2026|AI Cosmos (2026)]] opérationnalise l'apprentissage situé sous forme de scénario — objectif, agents spécialisés par rôle, connaissances interrogeables et un banc de travail à état — plus une mémoire d'actifs qui conserve les enregistrements de processus et les traces d'expérience avec leur provenance, afin que les scénarios ultérieurs puissent retrouver une pratique antérieure. Deux essais randomisés préenregistrés à trois bras ont trouvé un avantage de 7,0 points de gain d'apprentissage sur un assistant standard en raisonnement juridique (d = 0,56) et une part plus grande atteignant la maîtrise critériée en programmation compétitive (68 % contre 45 %), tandis qu'inviter le même modèle à jouer le rôle d'un enseignant ne produisait aucun bénéfice détectable. C'est un test rare de l'affirmation selon laquelle la situation et l'espace de travail portent davantage de l'apprentissage que l'explication conversationnelle.
 
 L'apprentissage situé se relie étroitement à l'[[embodied-learning|apprentissage incarné]] (tous deux soulignent l'ancrage de la cognition dans le contexte et l'action), à la [[distributed-cognition|cognition distribuée]] (apprentissage réparti entre les personnes, les outils et les contextes), à l'[[experiential-learning|apprentissage expérientiel]] et à la théorie [[constructivist|constructiviste]]. Dans l'éducation à l'IA, il fonde la critique de l'apprentissage décontextualisé et désincarné : une conception de l'IA qui garde les apprenants ancrés dans la pratique authentique préserve la dimension située qu'exige un apprentissage durable.
+
+- **Ancrer le savoir comme couche située d'un guide conversationnel.** Un chatbot GPT-4o ancré dans une base de données curatée du patrimoine industriel de Huwei Sugar Town — éléments marquants, résumés historiques et matériel d'entretien — a été mieux noté que l'application mobile ChatGPT par 186 étudiants universitaires. Il a surpassé le système généraliste sur l'ancrage culturel et la crédibilité (ΔM = 0,65, dz = 0,78), l'interprétation locale (ΔM = 0,56, dz = 0,77) et l'apprentissage perçu du patrimoine (ΔM = 0,51, dz = 0,66), sans différence significative d'utilisabilité ([[yan-domain-grounded-heritage-chatbot-2026|Yan, 2026]]). Ce que la couche située apportait était une connectivité interprétative dans un lieu dont le sens réside dans les relations entre une usine, sa voie ferrée à écartement réduit et les quartiers résidentiels de la ville. L'étude a toutefois mesuré la perception plutôt que l'apprentissage, et a comparé deux applications déployées plutôt que d'isoler l'ancrage lui-même.
 
 ## Idées fausses courantes
 

@@ -1,7 +1,7 @@
 ---
 title: 자동화 편향
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [cognitive-offloading, human-ai-collaboration, ai-literacy]
 pedagogy: [metacognition]
@@ -10,10 +10,14 @@ audience: [instructors, learners, administrators, software developers]
 confidence: high
 connected_faqs: [reducing-over-reliance, verify-ai-output]
 translation_of: concepts/automation-bias
-source_updated: "2026-11-19T09:45:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -78,6 +82,8 @@ connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-di
 
 이제 안전 감독 실험이 인접한 환경에서 그 측정을 제공합니다. 평가자 416명과 문항 3,957개에 걸쳐, 인간의 답보다 모형 후보를 먼저 제시하자 모형이 틀린 문항에서 평가자 정확도가 36.7%에서 20.6%로 떨어진 반면, 모형이 맞힌 문항에서는 정확도가 7.3포인트 올랐습니다([[shi-human-ai-complementarity-safety-2026|Shi 외, 2026]]). 평가자들은 전체적으로는 더 정확해졌지만 정작 잡아내야 할 오류는 덜 잡아내게 되었습니다. 이는 국가 평가 연구 저자들이 의심했던 그대로 편향이 작동하는 것입니다. 기계의 답이 틀을 설정하고, 인간은 그 안에서 조정합니다.
 
+점수가 아니라 내용을 대상으로 한 교사 대상 판본도 이제 실행되었습니다. [[liu-teachers-detect-ai-factual-errors-2026|Liu 외(2026)]]는 303명의 초등 교사에게 심어 놓은 오류가 담긴 AI 답안 12개를 검토하게 했는데, 49.2%는 아무런 표시도 하지 않았으며, d′ = 0.287과 c = 1.105라는 값은 이것이 보지 못한 결과라기보다 표시하지 않은 결과임을 보여 줍니다.
+
 ### 분석 대시보드와 인간 참여형 주장
 
 [[in-the-loop-educational-ai-learning-sciences-2026|루프 안의 교육 AI에 관한 학습과학 고찰(2026)]]은 이 패턴에 일반적 형태를 부여합니다: 대시보드는 클릭으로 참여를 추론하고, 자동 [[writing-education|글쓰기 피드백]]은 논증보다 표면적 특징을 우대하며, 조기 경보 신호등은 궤적을 미리 해석합니다. 자동화 편향은 그 각각을 심화하며, 이 고찰은 [[trust|신뢰]]를 안정된 태도가 아니라 투명성, 지각된 역량, 그리고 의미 있는 재정의 권리에 의해 형성되는 사회기술적 결과로 다룹니다.
@@ -94,13 +100,15 @@ connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-di
 
 학생에게 이 기제는 사고의 공로가 누구에게 돌아가는가에 관한 것입니다. [[polished-artifacts-fragile-engagement-2026|매끄러운 산출물에 관한 CSCL 분석(2026)]]은 사회인지적 줄기를 자동화 편향 — 상황이 정당화하는 것보다 AI에 더 큰 인식론적 역량을 부여하는 것 — 에 두고, 매끄러운 외부 산출물이 종결감을 유도하는 두 번째 줄기와 짝지웁니다. [[page-cognitive-partnership-cycle-human-ai-2026|인지적 파트너십 순환(2026)]]은 반복이 사고를 대체하게 만드는 네 가지 실패 양식 가운데 하나로 자동화 편향을 들며, [[cognitive-offloading|전가]], 이해의 착각, 재귀적 오류 증폭과 나란히 놓습니다. [[eight-mode-ai-engagement-typology-2026|참여 유형론(2026)]]은 그것을 여덟 가지 양식 중 하나로 다룹니다: 모형에게 문헌이 무엇을 말하는지 묻는 것은 오라클 행동이며, 그 특징적 위험은 답을 받아들이는 것입니다.
 
-두 논문은 균형추가 규칙이 아니라 성향이라고 주장합니다. [[assessing-student-drive-framework-2025|Drive 프레임워크(2025)]]는 자동화 편향과 전가 뒤따르는 기술 위축에 대한 인지적 안전장치로 능동적 [[agency|인간 행위성]]을 제안합니다. [[sun-llm-nursing-education-professional-identity-2026|간호학 고찰(2026)]]은 47개국 489편의 연구를 Benner의 기술 습득, 인지 부하 이론, 자동화 편향, Wenger의 정체성 형성을 통해 읽으며, 같은 도구가 역량에 부수적인 작업을 대체하는지 아니면 역량을 구성하는 작업을 대체하는지에 따라 돕기도 하고 해치기도 한다고 결론짓습니다.
+두 논문은 균형추가 규칙이 아니라 성향이라고 주장합니다. [[assessing-student-drive-framework-2025|Drive 프레임워크(2025)]]는 자동화 편향과 전가를 뒤따르는 [[deskilling|기술 위축]]에 대한 인지적 안전장치로 능동적 [[agency|인간 행위성]]을 제안합니다. [[sun-llm-nursing-education-professional-identity-2026|간호학 고찰(2026)]]은 47개국 489편의 연구를 Benner의 기술 습득, 인지 부하 이론, 자동화 편향, Wenger의 정체성 형성을 통해 읽으며, 같은 도구가 역량에 부수적인 작업을 대체하는지 아니면 역량을 구성하는 작업을 대체하는지에 따라 돕기도 하고 해치기도 한다고 결론짓습니다.
 
 ### 편향이 측정되지 않고 위험으로만 언급될 때
 
 지식베이스의 상당 부분은 자동화 편향을 검증 없이 위협 모형에 나열하며, 이 구분은 이 개념이 얼마만큼의 무게를 실을 수 있는지에 중요합니다. [[ahmadfard-interactive-oer-review-2026|상호작용형 OER 고찰(2026)]]은 학습자와 교사의 행위성을 침식하는 되풀이되는 위험 가운데 하나로 그것을 포함시키되, 측정하지 않고 나열합니다. [[alshahrani-health-sciences-ai-use-2026|보건과학 설문(2026)]]은 310명 학생의 [[ethics|윤리적]] 우려를 자동화 편향을 명시적으로 다루는 [[professional-training|전문 훈련]]의 근거로 읽습니다. [[ai-literacy-legal-translation-2026|법률 번역 연구(2026)]]는 오역을 놓치기 쉽게 만드는 자동화 편향과 품질 착각 압력을 지목하며, 교정과 검증을 채점되는 기술로 가르칠 것을 요구합니다. [[morales-cevallos-ai-forensic-science-education-2026|법과학 고찰(2026)]]은 포함된 연구들에서 자동화 편향이 기록되어 있음을 발견하고, 보고된 실패로 구성한 사례 기반 연습을 제안합니다. [[rana-genai-design-thinking-2025|디자인 사고 연구(2025)]]는 그것을 설계 요건으로 바꿉니다: 인간 판단을 중심에 두는 [[scaffolding|비계]]가 전가와 자동화 편향을 모두 막습니다.
 
 또 다른 편향은 사용자가 아니라 산출물에 있습니다. 에콰도르 에스메랄다스에서 교육 및 지역사회 활동가 90명은 이미지 도구가 아프리카계 에콰도르인 참가자의 피부색, 머리카락 질감, 얼굴 특징을 바꾼다고 서술했으며, 한 사람은 그것을 “디지털일지라도 일종의 인종주의”라고 불렀습니다 — 어떤 정확도 지표도 포착하지 못하는 재현의 해악입니다([[medranda-morales-ethnoeducation-ai-literacy-ecuador-2026|Medranda Morales & García Iturralde, 2026]]).
+
+치의학 교육 실험은 동일한 권고에 붙은 출처 레이블만 조작했는데, AI 귀속과 교수진 귀속 조건에서 수용과 수정 비율이 비슷했으며, 추정치가 동등성을 확립하기에는 너무 정밀하지 못했습니다([[surdilovic-diagnostic-deference-ai-faculty-2026|Surdilovic 외(2026)]]).
 
 ## 증거가 얇거나, 혼재하거나, 뒤집히는 곳
 

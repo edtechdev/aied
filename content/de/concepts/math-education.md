@@ -1,7 +1,7 @@
 ---
 title: Mathematikbildung
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-18T18:50:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 pedagogy: [scaffolding]
 technology: [generative-ai, intelligent-tutoring]
@@ -11,10 +11,14 @@ level: [k 12, higher ed]
 confidence: high
 connected_resources: [teacher-dev]
 translation_of: concepts/math-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-24T09:30:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -51,11 +55,13 @@ Mathematikbildung ist ein primäres Gebiet für [[ai-education|KI in der Bildung
 
 **KI-Mathematiktutoring und Scaffolding** ist das größte Cluster, mit vier Artikeln, die untersuchen, wie KI-Tutoren Mathematiklernen unterstützen oder untergraben. **[[kar-mathbuddy-affective-math-tutoring-2025|MathBuddy]]** zeigt, dass das Hinzufügen affektiven Bewusstseins — Erkennen von Emotionen der Lernenden aus Text und Gesichtsausdrücken — einen Vorteil von +23 Prozentpunkten bei der Gewinnrate in Mathematik Tutoring erzeugt, und verbindet sich damit mit [[affective-computing|affective computing]] und [[affective-tutoring|affektivem Tutoring]]. **[[zhang-tutormoments-2026|TutorMoments]]** evaluiert 462 von Lehrenden annotierte Transkripte aus Mathematik-Tutoring der Klassenstufen 2–7 und findet, dass Frontier-Modelle zu Überfürsorglichkeit voreingestellt sind und selten auf Rigorität drängen, selbst wenn Lernende bereit sind — was die Ausrichtung zwischen KI-Hilfsbereitschaft und [[scaffolding|Scaffolding]]-Prinzipien direkt infrage stellt. **[[lak2026-hint-button-unproductive-use|An et al.]]** analysierten 999 Lernende über drei Semester im *Decimal Point* ITS und fanden, dass vorzeitige Hinweisanfragen und oberflächliches Hinweislesen konsistent reduzierte [[learning-gains|Lernzuwächse]] vorhersagen, selbst nach Kontrolle auf [[prior-knowledge|Vorwissen]] — ein Befund, der sich mit [[help-seeking|Hilfesuche]] und [[learning-analytics|Learning Analytics]] verbindet.
 
+In einer registrierten [[rct|RCT]] mit 8.647 Lernenden der Klassenstufen 4–6 an 105 ländlichen Grundschulen in Sichuan, China, erzeugte KI-gesteuertes [[adaptive-learning|adaptives]] CAL keinen Zuwachs in der Mathematikleistung — weder gegenüber einem gematchten nicht-adaptiven Programm noch gegenüber keinem CAL ([[ma-ai-cal-rct-rural-china-2026|Ma et al., 2026]]). Die Mathematikleistung wurde an der Kontrollgruppe z-standardisiert, und der Nulleffekt hielt über Aufgabenschwierigkeit und Haushaltsvermögen hinweg.
+
 **Aufgabendesign, nicht nur Tutoring.** Ledezma et al. (2026) analysierten 158 kodierte Texteinheiten von 13 angehenden Primarstufenlehrkräften und fanden, dass von GenAI entworfene Geometrieaufgaben hohe kognitive Anforderung anstrebten, aber geschlossene Anweisungen formulierten, und eine eine falsche Skala einbettete (4 m als 8 cm gezeichnet, angegeben als 1 m = 4 cm) ([[ledezma-geometry-task-design-genai-preservice-2026|Ledezma et al., 2026]]).
 
 **Wahrnehmungsnotation ist selbst eine Variable des Aufgabendesigns:** [[zhang-perceptual-scaffolding-desirable-difficulties-math-2026|Zhang et al. (2026)]] fanden, dass sich visuelle Hinweisdesigns bei Aufgaben zur Rechenreihenfolge in Scaffolds und wünschenswerte Schwierigkeiten aufteilen. Mit BKT-Modellen, die an 19.952 Datenpunkte von 688 Sechstklässlern angepasst wurden, erwies sich kongruenter Abstand mit neutraler Farbe (CSNC) als konsistenter Scaffold — die einzige Bedingung, die im Posttest vor der Referenz ohne Hinweis lag (B = 0,33, p = .011). Neutraler Abstand mit inkongruenter Farbe (NSIC) erzeugte die niedrigste Raterate (0,190), die höchste Lernrate (0,0379) und die niedrigste Vergessensrate (0,0054).
 
-**Gewinne beim Problemstellen sind oberflächlich.** Mit 57 angehenden Mathematiklehrenden, die Aufgaben zur Bruchdivision vor und mit Gemini stellten, stiegen die Rubrikwerte von 5,95 auf 6,65 von 8. Der Zugewinn lag in Kontext und Sprache, während Aufgabentyp und Lösbarkeit keinen Spielraum hatten, und das Anrufen einer Bedeutung der Bruchdivision stieg von einem Bodenwert von 1,00 auf 1,37 ([[incikabi-fraction-division-problem-posing-genai-2026|Incikabi, 2026]]).
+**Gewinne beim Problemstellen sind oberflächlich.** Mit 57 angehenden Mathematiklehrenden, die Aufgaben zur Bruchdivision vor und mit Gemini stellten, stiegen die [[rubrics|Rubrik]]werte von 5,95 auf 6,65 von 8. Der Zugewinn lag in Kontext und Sprache, während Aufgabentyp und Lösbarkeit keinen Spielraum hatten, und das Anrufen einer Bedeutung der Bruchdivision stieg von einem Bodenwert von 1,00 auf 1,37 ([[incikabi-fraction-division-problem-posing-genai-2026|Incikabi, 2026]]).
 
 **Ein Zufriedenheits-Nachteil.** Ein LLM-Tutor, der durch einen [[productive-failure|produktives-Scheitern]]-Plan gesteuert wurde, statt ihn antworten zu lassen, erhöhte die Strategietreue und erzeugte 2,6 Lösungsversuche pro Sitzung in einer High-School-Studie mit 17 Lernenden, doch die Studierenden bewerteten den produktives-Scheitern-Tutor als weniger hilfreich als eine Baseline ([[puech-pedagogical-steering-llm-productive-failure-2025|Puech et al. (2025)]]).
 
@@ -109,6 +115,7 @@ Mathematikbildung sitzt innerhalb der breiteren Domäne [[stem-education|STEM]] 
 - **Hüten Sie sich vor Fragilität des Oberflächenformats bei KI-Bewertung.** [[representation-robustness-llm-math-problem-solving|Repräsentationssensitivität]] bedeutet, dass äquivalente Probleme KI-Antworten umdrehen können — ein Validitätsrisiko für KI-basiertes Mathematik-Assessment; bevorzugen Sie [[human-in-the-loop-ai|menschliche Prüfung]] bei hochstrapazierter Bewertung.
 - **Nutzen Sie KI, um die Hürde für personalisierte Übung zu senken.** [[ai-powered-personalized-learning-elementary-fractions-2026|Adaptive Plattformen]] verbesserten das Bruchverständnis für Lernende mit Mathematik-Lernschwierigkeiten; setzen Sie KI-adaptive Werkzeuge selektiv für Lernende ein, die differenzierte Unterstützung brauchen.
 - **Behalten Sie die Kontrolle der Lehrkraft über KI-generierte Unterrichtsmaterialien.** [[teacher-control-ai-generation-math-visuals|Kontrolle der Lehrkraft über KI-Visualisierungen]] stützt ein Rahmenwerk, das KI-Effizienz mit pädagogischer Korrektheit ausbalanciert.
+- **Modellierungsaufgaben nach Regulation und Bedarf auswählen.** Der dreirundige Delphi-Panel von [[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya & Yildiz Durak (2026)]] klassifizierte 18 ChatGPT-4o-vermittelte mathematische Modellierungsaktivitäten und ordnete jede nach Modellierungskompetenz, vier Merkmalen sozial geteilter Regulation und dem kollektiven psychologischen Bedürfnis zu, dem sie dient. Wählen Sie sie nach dem Regulationsmerkmal und dem Bedürfnis, das sie speisen, nicht danach, wie beeindruckend die Ausgabe aussieht; die Aktivitäten clustern nach Funktion über Kontextzugang, Modellkonstruktion und Evaluation.
 
 ## Verbreitete Fehlvorstellungen
 

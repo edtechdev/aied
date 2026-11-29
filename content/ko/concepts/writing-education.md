@@ -2,7 +2,7 @@
 connected_resources: [clarity, writing-rhetoric-studies-in-the-loop]
 title: 쓰기
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-07T23:52:37-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading]
 pedagogy: [metacognition]
@@ -12,10 +12,14 @@ level: [higher ed]
 connected_faqs: [writing-instruction-ai-best-practices, developing-ai-tutor]
 confidence: high
 translation_of: concepts/writing-education
-source_updated: "2026-11-17T18:50:00-05:00"
+source_updated: "2026-11-26T10:35:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -44,7 +48,8 @@ connected_videos: [does-ai-make-you-a-better-writer]
 
 ### 쓰기 교육에서의 AI가 연구에 드러나는 방식
 
-- **자동 에세이 채점:** [[automated-essay-scoring|자동화 에세이 채점]] 시스템은 [[choi-anchor-aes-prompting-2025|앵커 기반 AES]]와 [[aiawe-automated-writing-evaluation|AIAWE]]처럼 대규모로 학생의 쓰기를 평가하며, [[assessment-validity|구성 타당성]]과 쓰기의 측정 가능한 특징으로의 환원에 관한 질문을 제기합니다. 스페인어로 된 짧은 논증적 저술(약 150–200단어)에 대해 AI 채점 합의는 루브릭 차원에 따라 급격히 달라집니다([[human-in-the-loop-ai-scoring-national-assessment-2026|Curi et al., 2026)]]). 구조와 등록에 관한 문항 — 서론, 결론, 등록, 명사 일치, 주어-동사 일치 — 은 2025년 판에서 인간 평가자와 기회 보정된 중간 합의에 이르렀고, 미시적 언어 문항(어휘, 통사, 구두점, 연결어, 논증)은 fair-to-slight 범위에 머물렀습니다. 이것은 LLM 지원이 거시적 담론 특징에 가장 방어 가능하며, 저수준 언어 규범은 결정론적 도구나 [[human-in-the-loop-ai|인간 검토]]를 유지해야 함을 시사합니다.
+- **자동 에세이 채점:** [[automated-essay-scoring|자동화 에세이 채점]] 시스템은 [[choi-anchor-aes-prompting-2025|앵커 기반 AES]]와 [[aiawe-automated-writing-evaluation|AIAWE]]처럼 대규모로 학생의 쓰기를 평가하며, [[assessment-validity|구성 타당성]]과 쓰기의 측정 가능한 특징으로의 환원에 관한 질문을 제기합니다. 스페인어로 된 짧은 논증적 저술(약 150–200단어)에 대해 AI 채점 합의는 [[rubrics|루브릭]] 차원에 따라 급격히 달라집니다([[human-in-the-loop-ai-scoring-national-assessment-2026|Curi et al., 2026]]). 구조와 등록에 관한 문항 — 서론, 결론, 등록, 명사 일치, 주어-동사 일치 — 은 2025년 판에서 인간 평가자와 기회 보정된 중간 합의에 이르렀고, 미시적 언어 문항(어휘, 통사, 구두점, 연결어, 논증)은 fair-to-slight 범위에 머물렀습니다. 이것은 LLM 지원이 거시적 담론 특징에 가장 방어 가능하며, 저수준 언어 규범은 결정론적 도구나 [[human-in-the-loop-ai|인간 검토]]를 유지해야 함을 시사합니다.
+- **품질에 의존하는 기울기.** 기본 설정의 GPT와 Llama 채점기는 인간 평정자와 약하게 일치했고(QWK 0.17–0.28 대 인간 간 0.72), 짧고 미숙한 에세이는 후하게, 길고 더 나은 에세이는 사소한 표면 오류 때문에 박하게 채점했습니다([[llms-do-not-grade-essays-like-humans-2026|Mathew 외(2026)]]).
 - **더 큰 모델이 아니라 더 많은 표본을 채점하십시오.** 3–6학년 보편적 선별 연구에서 LLM 비교 판단 점수는 연구자 루브릭과 수렴했고(r = .59–.73), 세 선별 차수를 평균하는 것이 기준 타당성을 높였으며(ELA 척도에 β = .68–.74, 숙련도에 AUC = .82–.86), 더 큰 모델 능력이나 비용은 거의 더하지 않았습니다([[llm-comparative-judgment-writing-screening-2026|Mercer & Reed (2026)]]).
 
 합의는 채점자가 아니라 말뭉치의 속성입니다. [[automated-scoring-marketing-posts-agreement-2026|Li (2026)]]는 학생의 마케팅 게시물 60건을 결정론적 규칙, [[llm|LLM]], 그리고 동등 가중 하이브리드로 채점했습니다. LLM이 ICC(2,1) = .435로 앞섰고 하이브리드의 .266은 규칙의 부정적 편향을 유지했으며, 저품질 앵커 15개를 더하는 것이 LLM을 .846으로 끌어올렸습니다.
@@ -108,6 +113,10 @@ connected_videos: [does-ai-make-you-a-better-writer]
 ### 연결
 
 쓰기 교육은 [[automated-essay-scoring|자동화 에세이 채점]], [[ai-feedback-quality|AI 피드백 품질]], [[academic-integrity|학문적 진실성]], [[cognitive-offloading|인지 부하 외주화]], [[ai-literacy|AI 리터러시]], [[language-learning|언어 학습]], [[formative-assessment|형성평가]], [[peer-assessment|동료 평가]], [[metacognition|메타인지]], [[self-regulated-learning|자기조절 학습]], 그리고 [[higher-ed|고등 교육]]에 연결됩니다. 이곳은 AI의 능력과 위험이 모두 고도로 가시적인 영역으로, AI가 교수법과 [[assessment|평가]], 그리고 저자됨과 [[agency|학습자 주체성]]의 본성 자체를 어떻게 변형하는지 연구하는 풍부한 장입니다.
+
+수정된 초안은 혼자 힘으로 쓴 글의 증거가 아닙니다. [[almashour-algorithmic-fluency-illusion-l2-writing-2026|Almashour et al. (2026)]]는 AI 지원으로 제2언어 초안 108편을 20점 루브릭에서 3.36점 끌어올렸지만, 수정 후의 자신감은 7–14일 뒤 AI 없이 작성한 글과 겨우 .46의 상관을 보였습니다.
+
+학생들이 실제로 긋는 경계는 정책이 긋는 경계보다 더 정교합니다. GAIT 지원 에세이 한 편만 허용하고 나머지는 금지한 1학년 문학 분석 강좌에서, [[lewin-appreciation-struggle-academic-writing-2026|Lewin and Farraj (2026)]]는 영어 전공생 18명을 학기 전과 후에 인터뷰했습니다. 학생들은 이 도구를 멘토이자 목발로 동시에 틀 짓고, 미시 과제에 국한된, 들여다볼 수 있는 제한적 사용만 받아들였습니다. 해석적 주장 세우기, 근거에 기반한 분석, 작가의 목소리는 "위임할 수 없는" 것으로 묘사했습니다. 허용된 에세이에서는 표면적 다듬기가 향상되었지만, 세 편 모두에 대한 교수자 피드백은 계속 논지의 구체성, 증거 선택, 근거 제시로 되돌아갔습니다 — 학생들이 넘겨주기를 거부한 작업이었습니다. 그들의 진술에서 고투는 작가가 되는 일에 방해물이 아니라 그것을 구성하는 요소였습니다.
 
 ## 생성형 AI가 과제에 요구하는 것
 

@@ -1,7 +1,7 @@
 ---
 title: "Institutionelle KI-Infrastruktur"
 created: "2026-11-18T18:45:00-05:00"
-updated: "2026-11-18T18:45:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 connected_resources: [mindrouter, amplify-genai, canvas-mcp]
 technology: [llm, generative-ai, open-source, edtech-platform]
@@ -11,10 +11,14 @@ level: [higher ed, k 12]
 discipline: [information technology]
 confidence: high
 translation_of: concepts/institutional-ai-infrastructure
-source_updated: "2026-11-16T20:30:23-05:00"
+source_updated: "2026-11-23T11:40:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: qwen/qwen4-max:free
     role: translation
     date: "2026-11-18"
@@ -38,7 +42,7 @@ connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, ro
 
 ## Einführung
 
-Institutionen verbrachten die ersten Jahre der [[generative-ai|generativen KI]] damit, Zugang einzukaufen: hier eine [[conversational-ai|Chatbot]]-Lizenz, dort ein Schreibassistent, jeweils mit eigenen Bedingungen und eigenem Datenpfad. Das Ergebnis ist ein Portfolio, das niemand in einem Satz beschreiben kann, und eine Reihe von Fragen (wo ist dieser Prompt hingegangen, wer hat dieses Modell genehmigt, was haben wir ausgegeben), die keine einzelne Stelle beantworten kann.
+Institutionen verbrachten die ersten Jahre der [[generative-ai|generativen KI]] damit, Zugang einzukaufen: hier eine [[conversational-ai|Chatbot]]-Lizenz, dort ein Schreibassistent, jeweils mit eigenen Bedingungen und eigenem Datenpfad. Das Ergebnis ist ein Portfolio, das niemand in einem Satz beschreiben kann, und eine Reihe von Fragen (wo ist dieser Prompt hingegangen, wer hat dieses Modell genehmigt, was haben wir ausgegeben), die keine einzelne Stelle beantworten kann. Das Argument, dass diese Schicht Bedeutung vermittelt statt bloß Werkzeuge bereitzustellen, wird unter [[critiques-of-ai-in-education|Kritik an KI in der Bildung]] entwickelt.
 
 KI als Infrastruktur zu behandeln ist die Antwort. Das bedeutet eine gemeinsame Serving-Schicht, ein Gateway, das die Regeln der Institution auf jede Anfrage anwendet, und genügend Telemetrie, um Kosten, Last und Ausfälle zu sehen. Die Behauptung in der Literatur lautet nicht, dass dies billiger ist. Sie lautet, dass es die Institution zu der Partei macht, die entscheidet — das ist eine andere Art von Behauptung und eine, die schwerer zu prüfen ist.
 
@@ -104,7 +108,7 @@ Der Adoptionsbefund ist derjenige, den Infrastrukturplaner behalten sollten. In 
 
 [[mcnamara-aimcai-continuous-assessment-infrastructure-2026|AIM-CAI]] argumentiert, dass die Evidenz, die zur Interpretation des Lernens nötig ist, bereits existiert, aber über Systeme fragmentiert ist, die einander nicht lesen können. Sein Rahmenwerk hat sechs funktionale Schichten, drei inferenzielle Grenzen, die begrenzen, was eine Momentaufnahme tragen kann, und sieben Governance-Anforderungen, darunter Auditierbarkeit, Unsicherheitsschätzung und menschliche Übersteuerung. Es ist ein Rahmenwerk und kein Deployment, und die Autoren sagen das auch.
 
-[[lata-ferpa-compliant-local-llm-autograder|LaTA]] liefert den engeren Fall: ein lokales Reasoning-Modell, das die [[privacy|FERPA]]-Frage, Studierendenarbeiten an einen Anbieter zu senden, beseitigt, statt sie zu verwalten. Zusammen legen sie nahe, dass Assessment-Infrastruktur kein Feature einer Lernplattform ist, sondern ein eigenes Problem mit eigenem Datenmodell und eigenen Fehlermodi.
+[[lata-ferpa-compliant-local-llm-autograder|LaTA]] liefert den engeren Fall: ein lokales Reasoning-Modell, das die [[privacy|FERPA]]-Frage, Studierendenarbeiten an einen Anbieter zu senden, beseitigt, statt sie zu verwalten. Zusammen legen sie nahe, dass Assessment-Infrastruktur kein Feature einer Lernplattform ist, sondern ein eigenes Problem mit eigenem Datenmodell und eigenen Fehlermodi. Das ist die Infrastrukturebene von [[learning-environments-as-systems|Lernumgebungen als Systemen]]: jene Schicht, die entscheidet, ob ein Werkzeug auf Kursebene überhaupt dauerhaft tragfähig ist.
 
 ## Kosten, Latenz und das Sichtbarkeitsproblem
 
@@ -115,6 +119,8 @@ Gehostete Plattformen auf Schulbezirksebene berichten dieselbe Art von Rechnung:
 ## Souveränität hat eine Gerechtigkeitsdimension
 
 Ein Gateway kann an ein lokales Modell weiterleiten, das die Sprache der Institution schlecht beherrscht, und das daraus entstehende Schweigen ist nicht neutral. Hier treffen sich das Infrastrukturargument und das Argument der [[digital-divide|digitalen Kluft]]: Institutionen mit Clustern und Personal gewinnen Fähigkeit, und die ohne nehmen hin, was der Anbieter zu dem Preis anbietet, den der Anbieter festlegt. Kostenlose Tarife sind wirklich nützlich und wirklich fragil, und das macht ihre Behandlung als Dauerstrategie zu einer Entscheidung darüber, welche Institutionen bedient werden.
+
+**Infrastruktur vermittelt auch Bedeutung.** [[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner und Brezovec (2026)]] behandeln generative KI als bedeutungsvermittelnde Infrastruktur, die Prompts, [[rubrics|Rubriken]], Feedback und Genres in kommunikativ plausible Formen umformatiert, sodass Beschaffung und Audit fragen müssen, welche kommunikativen Stile ein System erkennt, welche Hilfe es normalisiert und ob Erwartungen an Tempo und Schliff schneller driften als die Unterstützung.
 
 ## Implikationen für die Praxis
 

@@ -1,7 +1,7 @@
 ---
 title: Erleben der Studierenden
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [well-being]
@@ -11,10 +11,14 @@ level: [higher ed, k 12]
 connected_faqs: [does-ai-help-students-learn, how-ai-impacts-students, ai-anxiety-wellbeing]
 confidence: high
 translation_of: concepts/student-experience
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -53,6 +57,8 @@ connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competen
 ## Wege, wie KI Studierende beeinflusst
 
 KI beeinflusst Studierende über kognitive, motivationale, [[affective-computing|affektive]], Identitäts-, soziale und Gerechtigkeitsdimensionen. Die Forschung zeigt **positive und negative Effekte in jeder Dimension**, oft gleichzeitig — die Richtung hängt von Gestaltung und Nutzung ab.
+
+Offene Antworten von 2.802 Studierenden ordnen diese Rahmung eher nach Akteur als nach Design neu: 87% der Antworten trugen eine positive und 38,2% eine negative Kodierung über 4.271 Kodierungen hinweg, wobei die positiven an die eigenen Lernbewegungen der Studierenden anknüpften. Allein Genauigkeit zog 794 Antworten bei 98,5% negativ an, und die 120 Antworten zu institutioneller Lehre und Assessment waren zu 85,8% negativ, was die entmutigenden Effekte in der institutionellen Praxis statt im Werkzeug verortet ([[walton-positive-negative-ai-impacts-students-2026|Walton, 2026]]).
 
 ### Kognitive Effekte
 
@@ -96,8 +102,12 @@ Verifikation kann verschieben, wie Studierende die Frage erleben: Eine Bitte, ih
 
 ### Langfristige / Fähigkeits-Effekte
 
+Sechsundneunzig Studierende im Grundstudium bewerteten eine verpflichtende KI-Diskussionsplattform positiv bei Durchschaubarkeit (1,52), Verlässlichkeit (1,22) und Effizienz (1,06), aber neutral bei Attraktivität (0,54) sowie den hedonischen Skalen Stimulation (0,31) und Neuheit (0,48), wobei die Standardabweichungen auf jeder Skala nahe bei oder über einem Skalenpunkt lagen ([[colclasure-student-experience-ai-discussion-boards-2026|Colclasure et al., 2026]]). Diese Spaltung trägt mehr als die Mittelwerte: Eine Plattform kann nutzenswert sein und trotzdem nicht gemocht werden, und eine einzelne Zufriedenheitszahl kann beides nicht auseinanderhalten.
+
 - **Positiv:** KI kann Studierenden helfen, übertragbare Fähigkeiten für einen KI-integrierten Arbeitsplatz aufzubauen — [[lodge-adaptive-capabilities-genai-future-2026|adaptive Fähigkeiten]] wie [[ai-literacy|KI-Kompetenz]], [[distributed-cognition|verteilte Kognition]] und [[metacognition|Metakognition]] —, und Erwartungen an KI-Fähigkeiten-Bereitschaft heben ([[ithaka-sr-ai-skills-college-graduates-2026|KI-Fähigkeiten-Erwartungen an Absolventen]]).
 - **Negativ:** Eine überabhängige oder unreflektierte KI-Erfahrung kann Studierende weniger fähig lassen, ohne KI zu performen, weniger geübt in unabhängigem Denken, und unsicher über die eigenen Fähigkeiten (siehe [[ai-misuse-learning-harm|KI-Missbrauch und Lernschaden]]).
+
+Die Mittelwerte innerhalb eines positiven Profils können verbergen, worüber Studierende klagen. Im Fünf-Dimensionen-Profil des Anatomie-Rahmenwerks erzielte Autonomie mit 3,57 von 5 den niedrigsten Wert unter den Nutzendimensionen, während Informationsüberlastung und kognitiver Druck die häufigste von Studierenden genannte Einschränkung waren, sodass die Kohorte, die die klinische Integration am höchsten bewertete, das Format zugleich als belastend beschrieb ([[ren-generative-ai-regional-anatomy-framework-2026|Ren et al., 2026]]). Eine einzelne Zufriedenheitszahl würde das als Zustimmung berichten.
 
 **Insgesamt:** dasselbe KI-Werkzeug kann Studierende stützen oder untergraben, je nach Gestaltung und Nutzung. Die Leitplanke durchgehend ist, die lernende Person bei der kognitiv wichtigen Arbeit zu halten, während KI für Unterstützung genutzt wird ([[scaffolding|scaffolden, nicht substituieren]]), und auf die volle Spanne der Effekte zu achten — nicht nur auf Performanz. Eine Konfiguration verschiebt, wo die Erfahrung beginnt: Wenn KI die Kurslektüren selbst erzeugt statt bei den Hausaufgaben zu helfen, werden Studierende zu Auditorinnen und Auditoren ihres eigenen [[curriculum-design|Curriculums]]. In [[sidorkin-ai-generated-course-readings-2026|Sidorkins (2026)]] Graduiertenkurs schätzten Studierende die kontextuelle Spezifität und Anpassbarkeit der erzeugten Texte, und 75 Prozent stimmten zu, mehr gelernt zu haben als in einem vergleichbaren Kurs ohne KI-Begleiter, dennoch mussten sie Quellenqualität aus dem Kontext erschließen, weil Wikipedia-Links und peer-reviewte Zitationen in denselben Listen ohne Labels erschienen, und vier von 24 Befragungsteilnehmenden nutzten Abhängigkeitssprache, einschließlich einer, die sich selbst als „somewhat codependent on the AI for reassurance and structure“ beschrieb.
 

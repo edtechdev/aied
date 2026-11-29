@@ -1,7 +1,7 @@
 ---
 title: ビジネス教育
 created: "2026-10-10T22:31:19-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 foundations: [ai-education, curriculum-design]
 technology: [generative-ai]
@@ -9,10 +9,14 @@ discipline: [business education]
 level: [higher ed]
 confidence: high
 translation_of: concepts/business-education
-source_updated: "2026-11-18T05:55:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -52,7 +56,7 @@ connected_articles: [heron-meekins-phronesis-hermeneutic-business-ai-2026, ai-de
 - **ビジネス[[simulation|シミュレーション]]ゲームにおける対話エージェント。** [[conversational-agents-business-simulation-gaming-2026|Wenzel, Geiger, and Liening (2026)]]は、経験的な起業学習に用いられるビジネスシミュレーションゲームにおいて、適応的な教育支援のためのAI強化型の[[conversational-ai|対話エージェント]]（Lara）を開発し評価しました。[[equity-in-ai-education|公平]]性を設計に組み込む立場と[[universal-design-for-learning|ユニバーサルデザイン・フォー・ラーニング]]に依拠し、CAIS-GBL枠組みは、認知的、[[motivation|動機づけ]]的、[[affective-computing|感情的]]、[[sociocultural-learning|社会文化的]]な[[student-engagement|関与]]を標的とし、学生教師とBSG参加者の間での評価は、認知的/[[community-of-inquiry|社会的プレゼンス]]と[[self-regulated-learning|自己調整学習]]の支援に対する肯定的な認識を示しました — これは、[[game-based-learning|シミュレーション基盤]]のビジネス教育において[[formative-assessment|形成的]]なフィードバックを拡張するための一つの模型です。
 - **複雑な応用課題のためのエージェント的GAI。** [[ilieva-agentic-genai-higher-education-2026|Ilievaら (2026)]]は、**電子商取引**コースを中心にAGAI-HE枠組みを開発しました。その学習課題は、ビジネスモデルの比較、市場と運営上の制約の衡量、戦略的な提言の弁護を求めます — これは、プロンプト応答型チャットボットが不得手とする多段階の応用的な作業です。130名の学生による認識調査では、チャットボットもエージェントも、学習の強化、個別化、意思決定支援、ワークフローの組織化において従来型の[[online-teaching-and-learning|eラーニング]]を上回る評価を得ましたが、エージェントとチャットボットの間に有意な差はなく、最も強い支持は三つの様式すべてを組み合わせることに向けられました。ビジネスプログラムにとっての読み取りとしては、採用は[[agentic-ai|エージェント的AI]]という単なる道具の更新ではなく、AIの支援をどう配列し管理するかという[[curriculum-design|インストラクショナルデザイン]]の問題であるということです。
 - **コース内で作られた[[rag|RAG]]チャットボットは成果ではなく期待を動かした。** マーケティング原理のコースで454人の学部生を対象とした一学期の[[rct|ランダム化比較試験]]では、[[thoeni-ai-chatbots-higher-education-expectations-evidence-2026|ThoeniとFryer(2026)]]は、興味、[[self-efficacy|自己効力感]]、関与、試験の成績について、群と時間の有意な交互作用を見出しませんでした。もっとも、学生は週に0.89回ログインし、楽しさを80.4と評価していました。
-- **評価と成績評価の革新は研究が不足しています。** [[mesny-innovative-assessment-grading-management-2026|Mesny, Roberge-Maltais & Galy (2026)]]は、四つの有力な経営教育ジャーナル（AMLE、JME、Management Learning、IJME）にわたる20年間の58本の評価関連論文を調査しました — おおよそ年に3本、多くは2010年と2014年の特集号に掲載されたものです — 学習を形作る上での中心的な役割に比べて、評価と成績評価の研究が不足していることを見出しました。自己評価と[[peer-assessment|相互評価]]が議論を支配しており（コーパスのほぼ半分、主として[[group-work|グループワーク]]の[[summative-assessment|総括的]]な評価のため）、[[authentic-assessment|真正な評価]]は主として技術を媒介とした[[simulation|シミュレーション]]を通じて現れ、しばしば[[experiential-learning|経験学習]]と混同されています。一方、再評価、基準準拠の成績評価、成績評価の廃止（ungrading）はほぼ存在しません。著者らは、経営教育者がこれらの革新に、より積極的に相互的に関わることを促し、プログラムレベルの調整と記録されたTeaching and Learningの学問的成果に裏打ちされた、漸進的な実験（成績を伴わない課題、単一の課題のための再評価、基準準拠のルーブリック）を推奨しています。
+- **評価と成績評価の革新は研究が不足しています。** [[mesny-innovative-assessment-grading-management-2026|Mesny, Roberge-Maltais & Galy (2026)]]は、四つの有力な経営教育ジャーナル（AMLE、JME、Management Learning、IJME）にわたる20年間の58本の評価関連論文を調査しました — おおよそ年に3本、多くは2010年と2014年の特集号に掲載されたものです — 学習を形作る上での中心的な役割に比べて、評価と成績評価の研究が不足していることを見出しました。自己評価と[[peer-assessment|相互評価]]が議論を支配しており（コーパスのほぼ半分、主として[[group-work|グループワーク]]の[[summative-assessment|総括的]]な評価のため）、[[authentic-assessment|真正な評価]]は主として技術を媒介とした[[simulation|シミュレーション]]を通じて現れ、しばしば[[experiential-learning|経験学習]]と混同されています。一方、再評価、基準準拠の成績評価、成績評価の廃止（ungrading）はほぼ存在しません。著者らは、経営教育者がこれらの革新に、より積極的に相互的に関わることを促し、プログラムレベルの調整と記録されたTeaching and Learningの学問的成果に裏打ちされた、漸進的な実験（成績を伴わない課題、単一の課題のための再評価、基準準拠の[[rubrics|ルーブリック]]）を推奨しています。
 - **ビジネスコースの評価の妥当性は、単に格差として指摘されるのではなく、測定可能です。** 初年のFinanceコースの八つのコホート（75,404件の設問成績）では、監督なしの小テストが監督付きの最終試験に対して持つ優位がChatGPT以降に2倍になった一方、監督付きの得点は動きませんでした。著者らは、悪用可能な得点差の60%がすでに実現され、2024年までに70%に達したと推定しています（[[rodriguez-longarela-genai-unsupervised-assessment-finance-2026|Rodríguez Longarela & McGrath, 2026]]）。歪みは計算問題ではなく概念的な設問に現れたため、ビジネススクールがまずそれを確認できるのはコースレベルの成績の重み付けです。
 
 - **ビジネスコースワークの[[automated-assessment|自動採点]]には、コーパス固有の検証が必要です。** BrandSimシミュレーションにおける学生のマーケティング投稿60件において、[[automated-scoring-marketing-posts-agreement-2026|Li (2026)]]は、[[llm|LLM]]が人間の平均値とのICC(2,1) = .435にしか達しなかったことを見出しました — 決定論的なルールでは.091、等加重のハイブリッドでは.266 — 一方、研究者が執筆したアンカーを加えると、学生のスコアを一切変えずにLLMの値は.846に上がりました。

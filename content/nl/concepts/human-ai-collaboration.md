@@ -6,12 +6,16 @@ confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
-updated: "2026-11-29T03:05:00-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 translation_of: "concepts/human-ai-collaboration"
-source_updated: "2026-11-24T13:05:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -105,6 +109,8 @@ Dit maakt mens–AI-samenwerking net zozeer een *pedagogisch* construct als een 
 - **Rolrotatie is een samenwerkingsheffboom die losstaat van de AI.** [[zhu-ai-pair-programming-secondary-2026|Zhu et al. (2026)]] vonden dat het roteren van chauffeur- en navigatorrollen in pairwise programmeren de cognitieve belasting en programmeerangst verlaagde, of er nu AI-ondersteuning aanwezig was of niet, dus een deel van het voordeel komt van de menselijke koppeling en niet van de tool.
 
 - **Competentie als aansprakelijke delegatie.** [[li-human-ai-professional-competence-2026|Li en Torrisi-Steele (2026)]] introduceren Human–AI Professional Competence en vinden, over 560 lerenden en 240 faculteitsleden, dat cognitieve delegatie alleen het niet voorspelt (β = −0,041, p = 0,242) terwijl cognitief eigenaarschap en ervaringsgericht oordeel dat wel doen; docenten scheiden eveneens delegeerbare uitvoering van niet-delegeerbare verificatie en oordeel.
+
+De eenheid van samenwerking wordt ook als een triade in plaats van een dyade beschreven. In die weergave levert het systeem dialogisch responsieve inhoud terwijl de epistemische verantwoordelijkheid bij de mens blijft, en de competentie die dat draagt is generatief–evaluatief redeneren over een derde element waarvan de bijdrage zelf moet worden geëvalueerd ([[conrad-dyad-triad-human-ai-collaboration-2026|Conrad, 2026]]). Het faalpatroon dat daar wordt benoemd is wederzijdse delegatie, waarbij de taak zowel door het systeem wordt ontworpen als door het systeem wordt voltooid en de persoon achterblijft om het resultaat te lezen.
 
 ## Verbanden
 

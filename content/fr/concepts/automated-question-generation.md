@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: "Génération automatisée de questions"
 created: "2026-05-08T10:44:35-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 technology: [adaptive-learning, educational-nlp, generative-ai, llm, personalized-learning]
 assessment: [assessment, automated-assessment, automated-question-generation, educational-measurement, formative-assessment]
@@ -10,10 +10,14 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/automated-question-generation
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -60,7 +64,9 @@ La recherche illustre plusieurs approches :
 - **Les pipelines [[pedagogy|pédagogiques]] :** [[slidesqaqa-pedagogical-question-generation|Génération de questions-réponses à partir de diaporamas]] utilise un pipeline à plusieurs étapes pour produire des questions pédagogiquement solides à partir des supports de cours.
 - **La génération sensible à l'accessibilité :** [[llm-question-generation-deaf-hard-of-hearing-2026|Chen et al.]] conçoivent un système de génération de questions fondé sur les LLM pour les [[inclusive-learning|apprenants sourds et malentendants]], introduisant des stratégies de questions visuelles et émotionnelles qui visent les moments de difficulté visuelle ou émotionnelle dans une vidéo, et affinant itérativement les questions avec la communauté cible pour garantir l'accessibilité linguistique.
 - **Les systèmes fondés sur la RAG avec intervention humaine :** [[code-gen|CODE-GEN]] combine la [[rag|génération augmentée par la recherche documentaire]] et une revue [[human-in-the-loop-ai|avec intervention humaine]] pour produire des évaluations à choix multiples [[automated-assessment|automatisées]].
+- **Les pipelines de transcription à item :** [[cassano-llm-mcq-video-transcripts-2026|Cassano et coll. (2026)]] segmentent les transcriptions vidéo par thème, extraient et classifient les concepts comme essentiels, de soutien ou organisationnels, et génèrent une question à choix multiple par concept essentiel avec GPT-4o. L'invite intègre la liste de contrôle des défauts de rédaction d'items (Item-Writing Flaws), ce qui en fait une contrainte de génération plutôt qu'un filtre appliqué après coup.
 - **Les [[benchmark|référentiels]] et l'évaluation :** [[nsmq-riddles-science-math-benchmark|NSMQ Riddles]] fournit un référentiel d'énigmes scientifiques et mathématiques pour évaluer les systèmes de génération de questions et de raisonnement.
+- **Conditionnée par la copie individuelle :** [[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam, Datta et Chowdhury (2026)]] génèrent des items à partir du devoir d'un seul étudiant plutôt qu'à partir d'un thème, d'un manuel ou d'une banque d'items, avec le niveau de Bloom comme contrainte de séquencement et un contrôle par l'enseignant avant que les questions soient posées. L'ancrage propre à l'étudiant est ce qui distingue cette approche du [[knowledge-tracing|traçage des connaissances]] et des approches liées aux idées fausses : l'item est attaché au travail que l'étudiant a réellement produit. La qualité de l'item est une affirmation distincte, et cette étude ne la teste pas.
 
 ## Validation and quality
 
@@ -68,6 +74,7 @@ Le défi central de l'AQG est le **contrôle de la qualité** :
 
 - **Évaluer le processus de résolution, et non l'énoncé :** [[proiqa-math-item-quality-assessment-2026|ProIQA]] soutient que l'examen de la qualité d'un item devrait suivre ce que fait un expert — simuler la solution — et construit un arbre de raisonnement généré par LLM pour chaque item, vérifié quant à son exactitude mathématique à 90.38–97.80%, puis encode sa structure de dépendance avec un réseau de neurones sur graphe [[machine-learning|d'apprentissage automatique]] en plus d'une vue portant sur le seul énoncé. Il rapporte des gains moyens de 7.5% sur la deuxième meilleure méthode en évaluation des concepts, 6.3% en estimation de la difficulté et 19.5% en évaluation des compétences, et son analyse d'erreurs nomme un mode de défaillance à surveiller : un arbre de raisonnement logiquement correct mais structurellement superficiel fait paraître facile un item difficile.
 - **Le risque d'hallucination :** les LLM peuvent générer des questions factuellement incorrectes. [[generate-then-validate-question-gen|Generate-Then-Validate]] montre qu'une phase de validation dédiée réduit fortement ce risque, et le [[hallucination-risk|risque d'hallucination]] est une préoccupation reconnue partout.
+- **L'extraction de concepts est le véritable goulot d'étranglement :** dans [[cassano-llm-mcq-video-transcripts-2026|Cassano et coll. (2026)]], 15 items générés (5.84%) ont été jugés totalement erronés, et tous provenaient de l'étape antérieure d'extraction de concepts plutôt que de la rédaction des questions ; relire la liste de concepts avant la génération évite donc l'essentiel des dégâts.
 - **Le calibrage de la difficulté :** les questions générées doivent être calibrées sur une difficulté appropriée. La [[llm-difficulty-calibration-programming-exams-2026|recherche sur le calibrage de la difficulté]] montre que les estimations de difficulté de l'IA sont fortement corrélées à la performance des étudiants (par ex. rho ≈ −0.87), ce qui permet une meilleure sélection des items — tout en mettant en garde contre un [[ai-misuse-learning-harm|usage abusif]] à enjeux élevés. [[razavi-powers-item-difficulty-llm-2026|Razavi et Powers (2026)]] prolongent ce travail aux items de mathématiques et de lecture du CM1–CM2 (N = 5170) calibrés selon le modèle IRT de Rasch : les évaluations de difficulté en zéro-coup de GPT-4o étaient modérément à fortement corrélées aux difficultés réelles (r = 0.83 en mathématiques, r = 0.81 en lecture) mais variaient selon le niveau scolaire, alors qu'une approche fondée sur les caractéristiques — caractéristiques cognitives et linguistiques extraites par LLM et introduites dans des modèles arborescents — atteignait des corrélations allant jusqu'à r = 0.87. L'extraction structurée de caractéristiques de cette étude (par ex. complexité syntaxique, [[cognitive-offloading|charge cognitive]], caractère trompeur des distracteurs) et son flux de travail pratique en sept étapes offrent un patron pour calibrer les items générés, tandis que son constat de restriction d'étendue pour les premiers niveaux et ses réserves de généralisabilité mettent en garde contre un usage à enjeux élevés. Le découplage peut être spécifique aux métadonnées : dans une étude de dix semaines en science des données, les étiquettes de difficulté générées suivaient presque parfaitement les niveaux de [[bloom-taxonomy|Bloom]] du modèle tout en restant sans rapport avec la manière dont les étudiants avaient performé ([[student-llm-use-ai-question-difficulty-data-science-2026|An & Wang, 2026]]).
 - **La perception étudiante à grande échelle :** [[johnson-student-ratings-automatically-generated-questions-2025|Johnson et al. (2025)]] ont analysé 5.214.211 séances étudiant-question sur des items à trous auto-générés dans l'entraînement CoachMe de la liseuse VitalSource Bookshelf.
 Les évaluations étaient rares — 3.31 pouces vers le haut et 2.00 pouces vers le bas pour 1.000 séances — et le pouce vers le bas suivait des caractéristiques du générateur, dont l'importance de la phrase (rapport de cotes 2.38), celle de la réponse (1.64) et sa catégorie grammaticale, tandis que les modèles « pouce vers le haut » étaient quasi vides. Seuiller ces deux variables ramènerait ce taux à environ 1.62 pour 1.000 séances, faisant des évaluations étudiantes un signal pratique pour ajuster la génération.
@@ -77,6 +84,8 @@ Les évaluations étaient rares — 3.31 pouces vers le haut et 2.00 pouces vers
 - **La qualité cognitive :** l'[[llm-educational-question-cognitive-depth|évaluation de la profondeur cognitive]] montre que les items générés peuvent pencher vers les niveaux inférieurs de la pensée à moins d'être explicitement conçus pour des objectifs de niveau supérieur.
 - **Les [[rubrics|grilles de rédaction d'items]] passent avant l'alignement.** Vingt-sept items de chimie générés par GPT-4 satisfaisaient en moyenne 87.71% de 22 critères binaires de rédaction d'items, mais seulement 33.33% réduisaient le langage spécialisé et 48.15% équilibraient la longueur des options, et l'alignement sur le niveau de compétence atteignait 25.93% d'accord exact avec la difficulté impliquée par le modèle de Rasch ([[rodemer-ai-generated-mcq-chemistry-assessment-2026|Rodemer et al. (2026)]]). Le contrôle qui compte est la difficulté empirique, non la liste de vérification.
 - **L'étiquetage automatique du niveau cognitif ne se transpose pas aux items générés.** Un classificateur de la taxonomie de Bloom entraîné sur une banque d'items curatée s'effondrait sur les questions générées par IA — macro F1 de 0.88 en distribution à 0.48 et 0.20 hors distribution — parce que les items générés comptent en moyenne bien plus de mots (18.2 contre 9.3) et ne partagent que 10.5% en médiane de leurs verbes déclencheurs de Bloom avec le corpus curaté, contre 35.1% pour un ensemble plus proche ; le réentraînement sur des données hors distribution étiquetées constituait le gain individuel le plus important, avec un seuil d'environ N > 1.000 échantillons étiquetés ([[bloom-classifier-ai-assisted-questions-2026|Castanares et al., 2026]]).
+
+- Gemini-2.5-flash a généré 1 260 distracteurs sémantiques pour 315 problèmes de Parsons en science des données avec Python, et 750 (59.52%) ont passé tous les contrôles d'inclusion : un peu plus de la moitié compilaient, tandis que 90.78% de ceux qui compilaient modifiaient aussi la sortie du programme ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]).
 
 ## Role in adaptive and personalized learning
 

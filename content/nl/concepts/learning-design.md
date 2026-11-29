@@ -11,11 +11,15 @@ level: [higher ed]
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library]
 translation_of: concepts/learning-design
-source_updated: "2026-11-28T16:25:00-05:00"
-updated: "2026-11-29T02:20:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -93,6 +97,8 @@ Een MOOC-reeks van drie cursussen maakt de eigen workflow van de ontwerper tot v
 Learning design is de hefboom die beslist of AI [[learning-gains|leerwinst]] oplevert of slechts door AI opgeblazen prestatie. Het bewijs in de kennisbank is hierin consistent: **dezelfde AI-tool levert grote winst of netto schade op, afhankelijk van hoe de leerervaring eromheen is ontworpen.** [[instructional-guidance-genai-learning|Hou et al.]] toonden aan dat een vijfstappenraamwerk voor prompten op basis van leertheorie de cognitieve uitkomsten van hogere orde significant verbeterde, terwijl toegang tot AI alleen dat niet deed; de raamwerken [[genai-mindtool-generative-learning|mindtool]] en [[airis-cognitively-activated-ai-physics-2026|AIRIS]] behouden het cognitieve werk van de leerling zodat duurzame winst (en niet taakefficiëntie) het resultaat is. Ontwerpkeuzes die [[learning-gains]] beschermen - scaffolding die een poging van de student vereist, [[formative-assessment]] met onafhankelijke uitkomstmaten, en pedagogische structuur die de leerling de handelende partij laat blijven - weerspiegelen de bevinding van het veld (zie [[learning-gains]]) dat AI een sterke winst is wanneer het coacht en schade wanneer het antwoordt. Omgekeerd vallen slecht ontworpen AI-geïntegreerde lessen ten prooi aan de [[cognitive-offloading|prestatie-leerkloof]], waarin schijnbaar succes geen leren verbergt.
 
 Waar een voorbeeld staat ten opzichte van een poging van de student is een van die keuzes: [[worked-examples|uitgewerkte voorbeelden]] vóór een poging bieden structuur, terwijl dezelfde voorbeelden als een doorlopend beschikbare antwoordsleutel juist de oefening wegnemen die ze moesten voorbereiden.
+
+Hoe vaak de ontwerphendel werkelijk wordt gebruikt, is meetbaar: een systematische review van 71 empirische studies naar educatieve chatbots van 2019 tot 2023 vond dat 82% werd ingezet zonder het ontwerp te verankeren in een formele onderwijskundige of leertheorie. Dat maakt niet-onderbouwd ontwerp een eigenschap van het ingezette veld in plaats van van losse producten, en het is het argument om pedagogiek in de workflow te coderen in plaats van die aan de discretie van het model over te laten ([[tan-learning-companion-critical-reasoning-2026|Tan, 2026]]).
 
 ## Praktische begeleiding voor ontwerpers en ontwikkelaars
 

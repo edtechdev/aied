@@ -2,16 +2,20 @@
 connected_resources: [openmaic, primer]
 title: "Simulation"
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 pedagogy: [active-learning, experiential-learning]
 technology: [adaptive-learning, pedagogical-agent, reinforcement-learning]
 confidence: high
 translation_of: concepts/simulation
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -88,7 +92,9 @@ L'apprentissage par simulation comprend désormais des patients, des étudiants 
 
 La majeure partie des travaux sur la conversation simulée demande avec quelle fidélité un agent tient son rôle. [[alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026|Álvarez-Rubio (2026)]] pose la question préalable : ce qu'un [[teacher-role|enseignant]] ne peut pas déléguer du tout, à travers le cycle de simulation du briefing, du scénario et du débriefing. L'article distingue quatre opérations de délégation : l'exécution, la transmission, la facilitation et la prise d'un engagement. L'exécution et la transmission permettent à l'enseignant de corriger un échec ensuite ; la facilitation transfère le jugement sur la structure d'une activité. La quatrième échoue autrement, car la condition essentielle d'un engagement est la responsabilité, comme relation à ceux qui peuvent exiger des raisons. Un agent peut accomplir une fonction de débriefing ; il ne peut pas être la partie qui en répond. Selon cette analyse, un chatbot qui débrieffe aussi bien qu'un humain ne devient jamais responsable, si bien que de meilleures preuves de débriefing ne peuvent pas déplacer la frontière.
 
-Le cadre fonctionne comme un test plutôt que comme un catalogue. Trois questions décident de chaque fonction : ce qui passerait à l'agent, si l'enseignant pourrait corriger un échec, et qui pourrait être appelé à répondre des paroles de l'agent. Une fonction sans réponse à la troisième question n'est pas candidate. Appliqué à la préparation, le test rend six verdicts — le diagnostic et la logistique sont délégables, les objectifs énoncés partiellement délégables, et le contrat de fiction, la sécurité psychologique et les conditions de l'évaluation sont refusés. Dans le débriefing, l'article expose trois postures qu'un agent pourrait tenir — expert, personnage et maïeutique — et rapporte le mode d'échec maïeutique : un agent conçu pour enseigner en ne répondant jamais a laissé les étudiants frustrés. C'est un cadre de conception, non une étude de résultats. Les auteurs déclarent qu'aucune donnée n'a été collectée pour la recherche, et le déploiement rapporté est un pilote lu à travers les observations de l'enseignant lui-même.
+Le cadre fonctionne comme un test plutôt que comme un catalogue. Trois questions décident de chaque fonction : ce qui passerait à l'agent, si l'enseignant pourrait corriger un échec, et qui pourrait être appelé à répondre des paroles de l'agent. Une fonction sans réponse à la troisième question n'est pas candidate. Appliqué à la préparation, le test rend six verdicts — le diagnostic et la logistique sont délégables, les objectifs énoncés partiellement délégables, et le contrat de fiction, la [[pedagogical-safety|sécurité psychologique]] et les conditions de l'évaluation sont refusés. Dans le débriefing, l'article expose trois postures qu'un agent pourrait tenir — expert, personnage et maïeutique — et rapporte le mode d'échec maïeutique : un agent conçu pour enseigner en ne répondant jamais a laissé les étudiants frustrés. C'est un cadre de conception, non une étude de résultats. Les auteurs déclarent qu'aucune donnée n'a été collectée pour la recherche, et le déploiement rapporté est un pilote lu à travers les observations de l'enseignant lui-même.
+
+Que les patients simulés atteignent les résultats affectifs pour lesquels ils sont conçus est une question distincte. [[ismail-affective-domain-ai-healthcare-review-2026|Une revue du domaine affectif dans la formation aux métiers de la santé soutenue par l'IA]] constate une littérature restreinte et des résultats qui sont surtout une confiance [[self-report-measures|auto-déclarée]], peu d'études mesurant la communication observée.
 
 ## Idées fausses courantes
 

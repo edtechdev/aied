@@ -1,7 +1,7 @@
 ---
 title: "শিক্ষণ-এজেন্ট"
 created: "2026-08-08T11:47:01-04:00"
-updated: "2026-11-25T12:38:10-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 connected_faqs: [ai-agents-support-students-instructors]
 type: concept
 pedagogy: [scaffolding, student-ai-interaction]
@@ -13,9 +13,13 @@ confidence: medium
 connected_concepts: [learning-gains, pedagogical-safety, agentic-ai, ai-education, intelligent-tutoring, scaffolding, metacognition, feedback, collaborative-learning, llm, generative-ai, student-experience, knowledge-tracing, self-regulated-learning, human-in-the-loop-ai, cognitive-offloading, benchmark, ai-ed-evaluation, socratic-method, teacher-role, ai-avatars-and-synthetic-instructors]
 connected_articles: [wang-teacher-student-centered-agents-physics-2026, aclime-pedagogical-agents-extended-reality-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, ai-student-engagement-online-learning-review-2025, ai-generated-interactive-fiction-education-2026, embodied-inquiry-ai-facilitator-physics-2026, niari-ai-pedagogical-mediator-collaborative-learning, adversarial-stress-testing-role-playing-agents, teaching-monster-pck-benchmark-2026, structrag-diagram-reasoning-ai-tutoring, chen-teacharena-language-agents-realistic-teaching-2026, mooc-to-maic, rethinking-scaffolding-llm-tutors, lecturaagents-multi-agent-teaching, robot-assisted-language-learning-meta-analysis-2026, measuring-llm-tutors-teach-vs-solve, golrang-propact-pair-programming-2026, conversational-ai-tutors-framework, instructional-agents-multi-agent-course-gen, stanford-evidence-base-ai-k12-2026, paratutor-parent-child-tutoring, agents-that-teach-incidental-learning, ai-tutor-authoring-promptdecipher, educasim-cs1-instructional-practice, conversational-ai-agents-umbrella-review-2026, conversational-agents-novice-programmers-scoping-2025, ba-ai-agents-cscl-review-2026, kim-ai-productive-failure-adult-2026, preferred-scaffolding-ai-mathematical-modeling, llm-adaptive-programming-error-explanations-2026, liao-role-adaptive-ai-companion-book-talk-2026, ethics-training-agents-group-ethics-discussion-2026, teachers-configure-educational-chatbots-2026, agent-type-feedback-style-self-directed-learning-2026, anagnostopoulou-ai-companion-stem-self-efficacy-2026, kozachek-orchestrating-scaffolding-agents-2026, roberts-triggers-regulation-agent-supported-collaborative-learning-2026, koirala-llm-creativity-knowledge-scoping-2026, he-metateacher-lite-efl-agents-2026]
 translation_of: concepts/pedagogical-agent
-source_updated: "2026-11-24T13:05:00-05:00"
+source_updated: "2026-11-27T10:10:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-25"
@@ -23,6 +27,7 @@ ai_assist:
 ---
 
 *ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।*
+
 > **সংশ্লেষণ**: [[pedagogy|শিক্ষাগত]] এজেন্ট হলো এআই-চালিত কথোপকথনমূলক ইন্টারফেস, যা শিখন পরিবেশে অন্তর্ভুক্ত থাকে এবং শিক্ষাগত কৌশল (উদ্দীপনা, বর্ণনা, স্ক্যাফোল্ডিং) ব্যবহার করে [[student-engagement|শিক্ষার্থীর সম্পৃক্ততা]], প্রতিফলন ও অধিজ্ঞানকে সহায়তা করে। নকশাগুলো সাধারণ তথ্য-প্রদানকারী থেকে শুরু করে শিক্ষার্থীর অবস্থার সঙ্গে অভিযোজিত ইন্টারঅ্যাকটিভ সংলাপ-সঙ্গী পর্যন্ত বিস্তৃত।
 
 ## বিবেচনার প্রশ্ন
@@ -77,6 +82,8 @@ ai_assist:
 - **এজেন্টের একটি করপাস আসলে কোন ভূমিকা পূরণ করে:** টেকসই উন্নয়নের জন্য শিক্ষায় জেনারেটিভ এজেন্টের 25টি গবেষণা জুড়ে 44টি ভূমিকা-বণ্টন কোড করা হয়েছিল — 16টিতে সংলাপমূলক টিউটর, 12টিতে শিক্ষাদান-সহ-নকশাকারী, 7টিতে দৃশ্যপট-উৎপাদক — এবং দ্বিধা-সংলাপকারী, যেখানে সিস্টেম একটি মূল্য-দ্বন্দ্ব নিয়ে বিতর্ক বজায় রাখে, একটিতে উপস্থিত ছিল ([[gutierrez-genai-pedagogical-agent-esd-scoping-review-2026|Gutierrez et al., 2026]])।
 
 - **শিক্ষাগত-ও-প্রযুক্তিগত-উদ্ভাবন থিমটি বড় কিন্তু আরোপণ-পাতলা।** এলএলএম সৃজনশীলতা ও জ্ঞান-উৎপাদনের 99টি রেকর্ডের একটি স্কোপিং পর্যালোচনা তার মধ্যে **23**টি শিক্ষাগত ও প্রযুক্তিগত উদ্ভাবনে ব্যয় করে। এটি [[pedagogical-agent|শিক্ষণ-এজেন্ট]], [[virtual-and-augmented-reality|বর্ধিত ও ভার্চুয়াল বাস্তবতা]] পরিবেশ, [[simulation|সিমুলেশন প্ল্যাটফর্ম]] ও এআই-চালিত শিক্ষাদান নকশা কভার করে ([[koirala-llm-creativity-knowledge-scoping-2026|Koirala et al. (2026)]])। এর সতর্কতা সরাসরি মূল্যায়ন অনুশীলনে প্রযোজ্য: একটি সিমুলেশন বা VR উপাদান নিজে থেকে একটি এলএলএম অবদান প্রমাণ করে না, এবং এই থিমটি শিক্ষার্থী-স্তরের ফলাফল থেকে আলাদাভাবে পড়তে হবে। গণনাটি প্রমাণের শক্তি নয়, প্রকাশনার পরিমাণও বর্ণনা করে, কারণ পর্যালোচনাটি কোনো সমালোচনামূলক মূল্যায়ন করেনি।
+
+[[he-metateacher-lite-efl-agents-2026|He et al. (2026)]] একটি ডোমেইন-সচেতন সংকোচন ও হাইব্রিড-রাউটিং নকশার প্রতিবেদন দেন, যা একটি EFL এজেন্টকে 2150 MB থেকে 420 MB-তে নামিয়েছে এবং 83.1% শিক্ষাগত নির্ভুলতা মেপেছে, কিন্তু ফলাফলগুলো ছিল সিস্টেম-মেট্রিক, শিক্ষার্থীর শিখন-ফলাফল নয়।
 
 ## ব্যবহারিক নির্দেশনা
 

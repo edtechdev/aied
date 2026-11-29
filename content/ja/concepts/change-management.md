@@ -1,7 +1,7 @@
 ---
 title: 変革のマネジメント
 created: "2026-10-10T22:31:19-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 foundations: [ai-education]
 connected_faqs: [institutional-ai-policy, faculty-development-ai]
@@ -10,10 +10,14 @@ confidence: medium
 institutions: [change-management]
 connected_resources: [campus-ai-framework, institutional-ai-readiness-pack]
 translation_of: concepts/change-management
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-23T11:40:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -69,6 +73,8 @@ AI教育における変革のマネジメントは、肯定的な示唆と否定
 **[[administrator|管理者]]と[[educational-policy-ai|政策立案者]]にとって**、証拠は、大志を抱いた戦略文書よりも、参加型の統治、基盤への投資、能力の涵養を支持し、国家的な政策を、トップダウンな命令を発するのではなく具体的な教員支援に翻訳することを求めています。**教員にとって**、変革のマネジメントとは、採用者から探究駆動の実験者へと移り、[[pedagogical-partnerships|学生を伴行者として関与させ]]、数か月以内に時代遅れになるかもしれない道具ではなく永続的な教育学的な原則に改革を据えることを意味します — ただし、専門的な発展は、道具の使い方だけではなく完全な設計周期（ニーズの評価、フィードバック）を標的としなければならないという留保を伴い、それは[[dot-framework-survey-2026|DOTの枠組みの調査]]が実証しています。
 
 ある制度的な事例研究は、学部レベルの数学における10年にわたる拡散の軌跡を、個人の主導と同僚によるワークショップから、共同の教員ライセンスと中央の資金提供へとたどっています（[[flipped-classroom-ai-assessment-math-2026|Law, 2026]]）。
+
+[[learning-environments-as-systems|システムとしての学習環境]]が、このための分析枠組みを与えます。ある水準に向けられた変革の取り組みは他の水準にも効果を生むため、ワークロード、調達、政策にまで届かない教員開発プログラムは、新しい実践が生き残るかどうかを決める条件を変えてしまうのです。
 
 コースの再設計には、機関が想定するのではなく予算に組み込むべき費用がかかります。AIを統合したコースの採用には、継続的な調整に入る前に、一コースあたりおよそ15〜20時間の再設計の作業が必要でした（[[packard-thinking-partner-framework-adult-learners-2026|Packardら、2026]]）。
 - **関与は熱意ではなく、能力と性向によって説明される。** 評価実践のための枠組みは、生成 AI の採用が不均等であるのは、抵抗ではなく四つの条件（能力、性向、そしてそれらを取り巻く支援と制約）を反映していると論じ、一回限りのワークショップは語彙を築くが判断は築かないと述べています（[[aalhe-capacity-disposition-genai-assessment-2026|Miller, 2026]]）。欠けている条件を名指すことで、機関は訓練すべきか、資源を配分すべきか、インセンティブを変えるべきかが分かります。

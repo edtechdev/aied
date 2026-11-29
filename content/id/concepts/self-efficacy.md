@@ -10,12 +10,16 @@ audience: [learners]
 confidence: high
 connected_concepts: [learners, self-directed-learning, motivation, self-regulated-learning, student-experience, ai-literacy, agency, educational-robotics, self-report-measures, social-emotional-learning]
 connected_articles: [wang-ai-assisted-blended-teaching-crop-breeding-2026, ai-proof-learning-cognitive-offloading-2026, confident-but-absent-ai-use-absenteeism-2026, thoeni-ai-chatbots-higher-education-expectations-evidence-2026, genai-performance-vs-learning, ai-supported-ementoring-efl-preservice-2026, aigc-affordance-student-self-regulation-2026, oby-chatgpt-use-learning-framework-2026, ai-literacy-career-adaptability-business-2026, remind-robot-mediated-roleplay-antibullying-2026, teacher-education-ai-literacy-sdt-2026, social-robot-study-companions, hcap-human-centric-ai-pedagogy-framework-2026, student-dependency-on-ai-literacy-self-efficacy-2026, stamatoulis-genai-use-patterns-2026, ai-literacy-course-satisfaction-pbl-scale-2026, predicting-attrition-competitive-programming, genai-xr-architectural-design-education-2026, hu-psychological-predictors-continued-chatgpt-use-2026, suria-martinez-academic-self-efficacy-motor-disabilities-2026, niu-genai-children-creative-thinking-cognitive-development-review-2026, ai-speaking-practice-communicative-readiness-2026, faculty-ai-well-being-social-supports-2026, cen-self-efficacy-favorability-2026, jelson-students-chatgpt-essay-writing-2026, kim-overtrust-ai-literacy-2026, somny-ml-self-efficacy-interaction-traces-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, petricini-ai-literacy-communication-equity-2026, jarvie-jiving-llms-programming-self-efficacy-2026, chen-teacher-self-efficacy-ai-collaboration-review-2026]
-updated: "2026-11-24T15:51:30-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/self-efficacy"
-source_updated: "2026-11-16T22:50:00-05:00"
+source_updated: "2026-11-27T09:55:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-24"
@@ -58,6 +62,8 @@ Rute kecemasan yang melaluinya praktik berbantuan AI berhubungan dengan kemauan 
 - **Robotika dan [[experiential-learning|pembelajaran langsung]]:** role-play bermediasi robot dari [[remind-robot-mediated-roleplay-antibullying-2026|REMind]] membangun efikasi diri anak-anak dalam intervensi anti-perundungan; robotika dan [[embodied-learning|pembelajaran terwujud]] umumnya membangun keyakinan dengan membumikan tugas pada hasil yang dapat diamati.
 - **Efikasi diri kreatif pada anak-anak:** [[niu-genai-children-creative-thinking-cognitive-development-review-2026|Niu et al. (2026)]] melaporkan, dalam [[meta-analysis-systematic-review|tinjauan scoping]] sistematis atas 22 studi primer tentang AI generatif dengan anak usia 6 hingga 15 tahun, bahwa keuntungan efikasi diri kreatif mengelompok dengan [[creativity|berpikir divergen]] dan kreativitas naratif, sebagian besar melalui alat teks-ke-gambar yang menurunkan hambatan antara ide dan artefak. Mereka berhenti sebelum mengklaim efikasi: desainnya heterogen, tinjauan itu tidak melakukan penilaian kritis, dan studi-studi yang ditinjau hampir diam tentang disabilitas, konektivitas rendah, dan pembelajar yang kurang terlayani, sehingga keyakinan kreatif adalah hasil yang dilaporkan naik alih-alih yang telah dikonfirmasi bidang ini.
 - **Efikasi diri guru:** penelitian [[teacher-ai-competency|kompetensi AI guru]] mengkaji bagaimana [[educational-development|pengembangan profesional]] membangun keyakinan guru dalam menggunakan AI, yang memengaruhi adopsi dan integrasi. [[ai-supported-ementoring-efl-preservice-2026|Ismael, Luo & Li (2026)]] menambahkan bukti kuasi-eksperimental bahwa model e-mentoring berbantuan AI menaikkan efikasi diri dan kecerdasan emosional calon guru EFL selama praktikum: kelompok eksperimen memperoleh jauh lebih banyak daripada kontrol pada kedua ukuran, dengan efek antar-kelompok yang besar dan keuntungan pada semua subdomain efikasi diri, dan para penulis mengaitkannya pada mentoring yang dimediasi AI di dalam siklus reflektif terstruktur alih-alih pada AI semata.
+
+- **Keyakinan guru terhadap AI adalah keyakinan yang dinamis dan terkalibrasi.** Tinjauan sistematis atas 59 studi ([[chen-teacher-self-efficacy-ai-collaboration-review-2026|Chen dan Liu, 2026]]) tidak menemukan ukuran standar yang tervalidasi untuk efikasi diri AI guru dan memperingatkan bahwa efikasi yang terlalu yakin memprediksi [[cognitive-offloading|ketergantungan berlebih]] pada AI alih-alih kolaborasi yang lebih baik.
 - **Umpan balik dan keyakinan:** [[ai-feedback-quality|umpan balik AI]] dan [[intelligent-tutoring|tutoring]] dapat membangun efikasi diri pembelajar dengan memberikan umpan balik yang dapat ditindaklanjuti dan suportif.
 - **Pemberdayaan dalam [[problem-solving|pemecahan masalah]] dengan AI:** [[ai-literacy-course-satisfaction-pbl-scale-2026|Zhu dan Kong (2026)]] menemukan bahwa pemberdayaan siswa dalam menggunakan AI untuk pemecahan masalah memediasi hubungan antara [[project-based-learning|pembelajaran berbasis proyek]] yang dipersepsikan dan kepuasan dengan mata kuliah literasi AI. Dalam analisis SEM mereka atas 1.027 siswa, PBL menumbuhkan kondisi yang memberdayakan siswa untuk menggunakan AI bagi pemecahan masalah, yang pada gilirannya mendorong kepuasan mata kuliah, bukti bahwa membangun keyakinan dan kapabilitas siswa dengan AI adalah mekanisme kunci pendidikan literasi AI yang efektif.
 
@@ -86,6 +92,8 @@ Efikasi diri terhubung ke [[motivation|motivasi]], [[self-regulated-learning|pem
 - **Jejak perilaku dapat membawa sinyalnya, tetapi label menetapkan batas atasnya.** Pipeline dua universitas mendeteksi efikasi diri rendah dari jejak interaksi; label sesi survei mengalahkan pembelahan tengah semester, dan subskala MSLQ saja memberi label sebaik instrumen lengkapnya ([[somny-ml-self-efficacy-interaction-traces-2026|Somny, Chouati & Lefevre, 2026]]).
 
 - **Implikasi karier AI terbelah menjadi dua jalur.** Di antara 415 mahasiswa Tiongkok, [[zhang-ai-career-selfefficacy-2026|Zhang (2026)]] menemukan persepsi positif mencapai efikasi diri pengambilan keputusan karier melalui perencanaan karier, sementara persepsi negatif mencapainya hanya melalui kecemasan karier (β tidak langsung = −0,184).
+
+- **Dukungan dapat menaikkan kecemasan yang hendak diturunkannya.** Di antara 1.012 siswa Tiongkok, [[cao-writing-self-efficacy-ai-dependency-2026|Cao dan Park (2026)]] menemukan dukungan emosional guru berhubungan dengan kecemasan akademik yang lebih rendah pada efikasi diri menulis yang rendah tetapi kecemasan yang lebih tinggi pada efikasi diri yang tinggi, dengan jalur tidak langsung protektif menuju ketergantungan AI lebih lemah ketika dukungannya tinggi.
 
 ## Miskonsepsi Umum
 

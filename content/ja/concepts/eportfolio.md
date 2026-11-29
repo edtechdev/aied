@@ -1,7 +1,7 @@
 ---
 title: Eポートフォリオ
 created: "2026-10-10T22:31:14-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [generative-ai]
@@ -10,10 +10,14 @@ discipline: [language learning]
 level: [higher ed]
 confidence: high
 translation_of: concepts/eportfolio
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -46,7 +50,7 @@ Eポートフォリオは[[authentic-assessment|真正評価]]および[[formati
 - **[[language-learning|言語学習]]のための ChatGPT + Eポートフォリオ。** [[sutama-chatgpt-eportfolio-speaking-2026|Laksana et al. (2026)]] は EFL スピーキングのために ChatGPT と Eポートフォリオ評価（CEA モデル）を組み合わせました。MANOVA により、スピーキング成績の有意な向上（F(1)=48.554, p<.001）と[[feedback-literacy|フィードバックリテラシー]]の向上（F(1)=16.135, p<.001）が示され、Eポートフォリオはスピーキング能力と、フィードバックを効果的に使う[[metacognition|メタ認知]]的能力の両方を支えていました。
 - **AI 時代の評価戦略としてのポートフォリオ。** [[responsible-assessment-ai-era-stanford-2026|Responsible assessment (2026)]] は、一度きりのテストから**ポートフォリオを使った継続的埋め込み型評価**および能力に基づくアプローチへの移行を主張しています。[[pbl-structural-conditions-ai-2026|Rowe (2026)]] は、成果物が代理指標として崩壊したときの大規模な評価という未解決問題への部分的な答えとして、ポートフォリオ（口頭試問と観察された実践を伴う）を挙げています。
 - **評価可能な学習の痕跡としてのポートフォリオ。** [[learn-framework-responsible-genai-pbl-2026|Uden & Hwang (2026)]] は、**パーソナル学習ポートフォリオ**を LEARN フレームワークの仕組み——AI への依存を透過的かつ監査可能にする評価可能な学習の痕跡（ポートフォリオ、AI 利用の開示）——として用いています。
-- **ハイブリッド学習者のための共生ポートフォリオ。** [[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]] は、ポストヒューマン／ハイブリッド学習者のための**共生ポートフォリオ**を提案しています。5 つの基準（生成的対話、認識論的監査、批判的省察など）からなるルーブリックで評価され、人間 + AI の協働作業を評価する明示的なモデルです。
+- **ハイブリッド学習者のための共生ポートフォリオ。** [[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]] は、ポストヒューマン／ハイブリッド学習者のための**共生ポートフォリオ**を提案しています。5 つの基準（生成的対話、認識論的監査、批判的省察など）からなる[[rubrics|ルーブリック]]で評価され、人間 + AI の協働作業を評価する明示的なモデルです。
 
 ## Eポートフォリオが AI 統合にとって重要である理由
 

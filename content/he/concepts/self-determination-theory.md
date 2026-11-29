@@ -8,11 +8,15 @@ technology: [affective-computing]
 audience: [learners]
 confidence: high
 translation_of: concepts/self-determination-theory
-updated: "2026-11-23T14:30:00-05:00"
-source_updated: "2026-11-22T12:10:00-05:00"
+updated: "2026-11-29T13:13:17-05:00"
+source_updated: "2026-11-24T07:20:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -57,6 +61,8 @@ SDT משמשת יותר ויותר במחקר ב[[research-methods-aied|בינה
 - **זמינות אינה שימוש.** עם 406 סטודנטים בכיתות ה'–ח' שכתבו פעמיים, פעם בלי כלים דיגיטליים ופעם עם GenAI אופציונלי, סיפוק האוטונומיה ירד (Δ = −0.28) בעוד הויסות הממוצע נשאר יציב ומידת השימוש ב-AI לא ניבאה השתייכות לפרופיל ([[schweder-motivational-organization-ai-writing-sdt-2026|Schweder & Grahl (2026)]]).
 
 אוטונומיה, ולא נוחות, נשאה את הרווח המוטיבציוני כאן. ניסוי [[rct|אקראי]] בשלוש זרועות מצא שחונך שמעכב רמזים, ששמר על הלומדים בונים את הפתרון בעצמם, היה הזרוע היחידה שהעלתה מוטיבציה פנימית (2.82 לעומת 2.42), בעוד ש-ChatGPT בלתי-מוגבל, שמספק את התשובה, לא עשה זאת (2.64, p = .076) ([[bassner-performance-learning-dissociation-ai-programming-2026|Bassner et al. (2026)]]).
+
+ברמה הקולקטיבית, [[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya & Yildiz Durak (2026)]] סיווגו 18 פעילויות של מידול מתמטי בתיווך ChatGPT-4o מול אוטונומיה, מיומנות וקרבה קולקטיביות, לצד מאפיינים של [[sociocultural-learning|ויסות חברתי משותף]]. ChatGPT-4o נתפס כיעיל למיומנות ולאוטונומיה אך מוגבל בקרבה, ומעט פעילויות כיוונו אותה ישירות.
 
 מבחן קונפיגורציוני מחדד את הנקודה: מבין 498 סטודנטים לרפואה, שימוש ב-GAI היה קשור רק בחולשה לסיפוק צרכים (β = 0.155) והתברו כבלתי-נחוצים למעורבות גבוהה, בעוד שסיפוק צורך המיומנות היה התנאי המרכזי בקונפיגורציה החזקה ביותר ([[genai-learning-engagement-medical-undergraduates-2026|He et al. (2026)]]).
 

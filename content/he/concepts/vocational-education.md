@@ -1,7 +1,7 @@
 ---
 title: "חינוך והכשרה מקצועיים"
 created: "2026-10-12T20:00:00-04:00"
-updated: "2026-11-23T13:30:00-05:00"
+updated: "2026-11-29T13:13:17-05:00"
 type: concept
 technology: [human-in-the-loop-ai, intelligent-tutoring, simulation]
 assessment: [authentic-assessment]
@@ -11,10 +11,14 @@ audience: [instructors, curriculum designers, institutions]
 level: [adult learning, higher ed]
 confidence: high
 translation_of: concepts/vocational-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -51,6 +55,8 @@ connected_resources: [unesco-2026-integrating-ai-in-tvet-guide]
 השכנים שלו במאגר הידע נבדלים בעיקר בהיקף. [[professional-training|למידה במקום העבודה]] מכסה שדרוג מקום עבודה וארגוני, בעיקר עבור אנשים מועסקים כבר; חינוך מקצועי מכסה גם הכנה מקצועית ראשונית. [[adult-learning|בוגרים]] מכנה מאפייני לומד ולא ספציפיות מקצועית. [[higher-ed|השכלה גבוהה]] מכנה לימודים המעניקים תואר, בעוד חלק גדול מחינוך מקצועי מאורגן על ידי מסגרות הסמכה כמו תקני יחידה של NZQA או EQF. [[stem-education|חינוך STEM]] וחינוך מקצועי חופפים בתחומים טכניים, אך חינוך STEM שואף להבנה קונספטואלית בעוד חינוך מקצועי שואף לפרוצדורה שמישה. [[career-development-and-readiness|פיתוח קריירה ומוכנות]] מכנה את נטיות ההעסקה שחינוך מקצועי נשפט עליהן; חינוך מקצועי מכנה את המערכת ההוראית הנאחזת באחריות להפקתן.
 
 מה שייחודי ב-AI בחינוך מקצועי הוא פער בין מה שהמגזר אומר שהוא רוצה למה שהוא בונה: [[constructivist|תיאוריה קונסטרוקטיביסטית]] מעוגנת רחבה בעוד מערכות ביהביוריסטיות של תרגול-וחוזר שולטות ועיצובי סוכנות-לומד נשארים נדירים. שאלת העיצוב החוזרת אינה האם AI יכול להעביר הוראה, אלא האם הוא יכול לספוג את החלקים בלמידה מקצועית היקרים לאייש — תרחישים ריאליסטיים, משוב timely — משוב בזמן, צדדים שכנגד מגולמים, ראיות בעל-פה — בלי להזיז את הפרקטיקה המייצרת כשירות.
+
+תכנית לימודים שעוקבת אחר כל מה שהכלי מבצע כעת מסתכנת ב[[deskilling|אובדן מיומנות]] של המקצוע שאותו היא מבקשת להפוך למודרני.
 
 ## כיצד AI מופיע בחינוך והכשרה מקצועיים
 

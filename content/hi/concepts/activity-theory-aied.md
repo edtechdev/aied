@@ -1,7 +1,7 @@
 ---
 title: गतिविधि सिद्धांत
 created: "2026-08-26T08:20:00-04:00"
-updated: "2026-11-20T17:32:04-05:00"
+updated: "2026-11-29T13:13:17-05:00"
 type: concept
 foundations: [teacher-role]
 pedagogy: [activity-theory-aied, learning-theories, sociocultural-learning]
@@ -10,10 +10,14 @@ audience: [instructors]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/activity-theory-aied
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-23T11:40:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -69,6 +73,8 @@ AI मौजूदा शैक्षिक गतिविधि प्रण�
 ## गतिविधि सिद्धांत और संबंधित ढाँचे
 
 गतिविधि सिद्धांत [[sociocultural-learning|सामाजिक-सांस्कृतिक]] परिवार के भीतर स्थित है और अक्सर अन्य ढाँचों के साथ जोड़ा या उनके विरुद्ध रखा जाता है: **[[distributed-cognition|वितरित संज्ञान]]** और **[[situated-learning|स्थित सीखना]]** संदर्भ और मध्यस्थता पर इसके बल को साझा करते हैं; **[[community-of-inquiry|जाँच समुदाय]]** और अभ्यास समुदाय इसके सामूहिक उन्मुखीकरण को साझा करते हैं; और **technology-acceptance** मॉडल (जैसे, [[technology-acceptance-model|TAM]]) अपनाने का एक विरोधी, अधिक व्यक्तिगत-विश्वास आधारित विवरण प्रस्तुत करते हैं, जिसे गतिविधि सिद्धांत सामूहिक और संरचनात्मक आयामों को समतल करने के लिए आलोचना करता है। AIED अनुसंधान में, गतिविधि सिद्धांत का उपयोग अक्सर अन्य सिद्धांतों के साथ संयोजित रूप में किया जाता है — जैसे, शिक्षक-PD हस्तक्षेप डिज़ाइन में [[self-determination-theory|स्व-निर्धारण सिद्धांत]] के साथ जोड़ा जाता है, या स्थित-AI-नैतिकता ढाँचों में पारितंत्र प्रणाली सिद्धांत के साथ [[raffaghelli-situated-ai-ethics-2026|(रैफाघेली एट अल., 2026)]]।
+
+गतिविधि सिद्धांत उन प्रणाली-परंपराओं में से एक है जिन पर [[learning-environments-as-systems|सीखने के वातावरण प्रणाली के रूप में]] आधारित है। इसकी गतिविधि प्रणाली — विषय, वस्तु, उपकरण, समुदाय, नियम और श्रम-विभाजन — सबसे पूर्ण रूप से निर्दिष्ट भाग-और-अंतःक्रिया मॉडल है, और यह दावा कि विरोधाभास विकास को चलाते हैं, इसे केवल विवरण नहीं बल्कि एक नैदानिक उपकरण बनाता है।
 
 ## प्रमुख अनुसंधान थीम
 

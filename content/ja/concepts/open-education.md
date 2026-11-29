@@ -1,7 +1,7 @@
 ---
 title: "オープンな教育"
 created: "2026-10-28T20:30:00-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 technology: [open-source, generative-ai]
 pedagogy: [active-learning, collaborative-learning]
@@ -13,10 +13,14 @@ level: [higher ed, adult learning]
 confidence: high
 connected_resources: [okstate-ai-oer-case-studies-doers-2026]
 translation_of: concepts/open-education
-source_updated: "2026-11-17T18:50:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-28"
@@ -49,7 +53,7 @@ connected_articles: [beznosko-local-ai-rag-physics-oer-2026, powell-chatbot-enha
 
 オープンな教育資源とは、再利用、改訂、リミックス、再配布を許すライセンスの下で公開されたコンテンツです。この分野の他のすべては、その許可と、許可を与えた者への帰属の義務の下流にあります。[[gonzalez-miy-active-learning-mentoring-ai-oer-2026|González Miy (2026)]] は、小規模なプロジェクトでその義務がどのような姿をとるかを示しています。二週間にわたりオンラインで作業した 11 名の参加者が、6 ページのサイト、[[conversational-ai|チャットボット]]、マニュアル、5 本のビデオチュートリアルを制作し、CC BY-NC-SA で公開しました。できあがったパッケージは透明性では高い評価を得た一方、ライセンス、再現性、適応性、アクセシビリティでは中程度の評価にとどまりました。名においてはオープン、使用においては部分的にオープンです。
 
-ライセンスの文献が細粒度なのは、失敗が細粒度だからです。[[ryu-developing-ai-literacy-oer-2026|Ryu (2026)]] は、16 本の中核論文、17 本の拡張論文、36 件の的を絞った参照文献からなる目的抽出によるコーパスに基づいて、公然とライセンスされた AI リテラシー教材をレビューするための七原則のルーブリックを構築しています。[[atenas-oer-digital-public-goods-2026|Atenas, Farrow, Caldwell, Costello and Havemann (2026)]] は、統治の単位を資源からそれを収容するインフラへ移すべきだと論じます。維持されたプラットフォームを欠いた個別ファイルのコモンズは、コモンズではなく断片化の問題だからです。
+ライセンスの文献が細粒度なのは、失敗が細粒度だからです。[[ryu-developing-ai-literacy-oer-2026|Ryu (2026)]] は、16 本の中核論文、17 本の拡張論文、36 件の的を絞った参照文献からなる目的抽出によるコーパスに基づいて、公然とライセンスされた AI リテラシー教材をレビューするための七原則の[[rubrics|ルーブリック]]を構築しています。[[atenas-oer-digital-public-goods-2026|Atenas, Farrow, Caldwell, Costello and Havemann (2026)]] は、統治の単位を資源からそれを収容するインフラへ移すべきだと論じます。維持されたプラットフォームを欠いた個別ファイルのコモンズは、コモンズではなく断片化の問題だからです。
 
 ## 生成コストの崩壊とデジタル公共財への転回
 

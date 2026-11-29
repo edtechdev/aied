@@ -1,7 +1,7 @@
 ---
 title: "শিক্ষার্থী সম্পৃক্ততা"
 created: "2026-08-13T05:32:35-04:00"
-updated: "2026-11-25T10:16:07-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [motivation, self-regulated-learning, student-engagement]
@@ -13,9 +13,13 @@ connected_faqs: [asynchronous-online-courses-ai]
 connected_concepts: [learners, pedagogical-partnerships, community-of-inquiry, eportfolio, online-teaching-and-learning, motivation, self-determination-theory, student-experience, learning-analytics, educational-measurement, self-regulated-learning, cognitive-offloading, metacognition, student-modeling, adaptive-learning, research-methods-aied, higher-ed, framing-ai-use-for-students, stakeholders, self-report-measures, productive-failure, reflection]
 connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, rho-disengaged-conversational-behaviors-2026, assigned-ai-preclass-student-engagement-2026, confident-but-absent-ai-use-absenteeism-2026, gai-advocacy-practice-art-education-2026, e3sense-multimodal-learner-engagement-sensing-2026, student-attention-estimation-fairness-2026, ai-student-engagement-online-learning-review-2025, long-ai-higher-ed-engagement-teaching-methods-2026, genai-motivation-engagement-2026, critical-engagement-code-completion, icap-cognitive-engagement-llm-agents, genai-tutor-engagement-patterns, polished-artifacts-fragile-engagement-2026, ai-availability-student-motivation, genai-performance-vs-learning, scaffolding-critical-engagement-genai-minority-students, engagement-intensity-learner-modeling, learning-engagement-assistant-lea, engagement-assessment-video, engagement-forecasting-its, interactive-learning-dashboards-engagement, tts-dialogue-lessons-learner-characteristics-2026, wang-goal-setting-ai-engagement-2026, chatbot-engagement-genai-competency-emotion-2026, student-ai-conversations-cognitive-engagement-2026, gpt4-feedback-student-activation-2026, genai-writing-program-primary-l2-motivation-engagement, ai-ive-pbl-vocational-design-creativity-2026, domain-specific-chatbot-stem-enthusiasm-2025, ai-literacy-learning-engagement-psych-capital-2026, studentbench-ai-human-tutoring-gre-2026, liu-course-integrated-ai-tutoring-rct-2026, eight-mode-ai-engagement-typology-2026, al-nafjan-genai-eap-writing-engagement-2026, reding-discussion-boards-tam-ai-analytics-2026, polanco-dewitte-curriculum-tailoring-premium-2025]
 translation_of: concepts/student-engagement
-source_updated: "2026-11-16T05:34:40-05:00"
+source_updated: "2026-11-28T03:30:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: tencent/hy4-flash:free
     role: translation
     date: "2026-11-25"
@@ -23,6 +27,7 @@ ai_assist:
 ---
 
 *ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।*
+
 > **শিক্ষার্থী সম্পৃক্ততা** — শিখন প্রক্রিয়ায় শিক্ষার্থীর সক্রিয় involvement-এর মাত্রা ও গুণমান, যা বেশিরভাগ ক্ষেত্রে আচরণগত, জ্ঞানগত ও [[affective-computing|আবেগগত]] মাত্রায় বিভক্ত করা হয়। [[ai-education|শিক্ষায় এআই]] গবেষণায় শিক্ষার্থী সম্পৃক্ততা একদিকে একটি প্রধান ফলাফল (এআই টুল কি শিক্ষার্থীদের সম্পৃক্ত রাখে?) এবং অন্যদিকে একটি প্রক্রিয়া (সম্পৃক্ততা কি এআই নকশা ও শিখনের মাঝে মধ্যস্থতা করে?)। ধারণাগতভাবে এটি শিখন নিজের থেকে পৃথক — সম্পৃক্ততা হলো শিখনে অংশগ্রহণ, জ্ঞানগত লাভের প্রমাণ নয় — এবং এটি পরিমাপের জন্য ব্যবহৃত নির্দিষ্ট মেট্রিক থেকেও পৃথক।
 
 ## বিবেচনার প্রশ্ন
@@ -89,6 +94,8 @@ ai_assist:
 - **ন্যায্যতার শর্ত ধরে রাখতে অদৃষ্ট-রাখা বিষয় প্রয়োজন।** একটি মাল্টিমোডাল মনোযোগ অনুমানকারীর লিঙ্গ-লক্ষ্যবাদী নিয়মিতকারক বৈধতা MAE ব্যবধান 0.02 থেকে 0.005 কমিয়েছে, কিন্তু অদৃষ্ট-রাখা বিষয়দের ক্ষেত্রে ব্যবধান ও সবচেয়ে খারাপ-দলের ত্রুটি উভয়ই বাড়িয়েছে, তাই যেকোনো সম্পৃক্ততা-সংবেদন দাবিতে উপদল-সচেতন, পুনরাবৃত্ত বিষয়-স্তরের বৈধতা থাকা আবশ্যক ([[student-attention-estimation-fairness-2026|Fragkiadakis et al. (2026)]])।
 
 - **শিক্ষার্থী-মডেলিং সংকেত হিসেবে সম্পৃক্ততা:** [[engagement-intensity-learner-modeling|শিক্ষার্থী-মডেলিং সংকেত হিসেবে সম্পৃক্ততার তীব্রতা]] অভিযোজিত এআই সিস্টেমে সহায়তা দিতে সম্পৃক্ততার শক্তি ব্যবহার করে, এবং সম্পৃক্ততা মেট্রিককে কেবল মূল্যায়ন-ফলাফল নয়, [[student-modeling|শিক্ষার্থী মডেলিং]] ও [[adaptive-learning|অভিযোজিত শিক্ষণ]]-এর ইনপুট হিসেবে স্থান দেয়।
+
+**সম্পূর্ণকরণই সম্পৃক্ততার পরিমাপ হতে পারে — যদি কাজটি সময়ের সঙ্গে মেলে।** 2,440 জন মাধ্যমিক শিক্ষার্থীর একটি প্রাক-নিবন্ধিত ফ্লেমিশ [[rct|এলোমেলো নিয়ন্ত্রিত পরীক্ষায়]], ড্রপআউটকে উপদ্রবের বদলে ফলাফল হিসেবে দেখা হয়েছিল: মডিউলটি তিনটি তত্ত্বাবধানে 50-মিনিটের পিরিয়ডের ভিতরে মিলে গিয়েছিল, তাই যে শিক্ষার্থী থেমে গিয়েছিল সে সম্পৃক্ততা ছাড়ার সিদ্ধান্তই নিয়েছিল। পাঠ্যক্রম-উপযোগী চ্যাটবটে নিয়োগ 23.8% নিয়ন্ত্রণ ভিত্তিরেখার বিপরীতে সম্পূর্ণকরণ 13.2 শতাংশ-পয়েন্ট বাড়িয়েছিল, যেখানে একটি সাধারণ চ্যাটবট কোনো উল্লেখযোগ্য পরিবর্তন আনেনি। দুই সরঞ্জাম ভিন্ন সম্পূর্ণকারীদেরও নির্বাচন করেছিল। সাধারণ শাখাটি উচ্চতর পূর্ব-অর্জন (0.079 SD, p < 0.001) ও ভিত্তিরেখা আত্মবিশ্বাস (p = 0.007)-সম্পন্ন শিক্ষার্থীদের ধরে রেখেছিল, যেখানে উপযোগী শাখাটি ক্ষমতা-নির্বাচনকে অনেকাংশে নিরপেক্ষ করেছিল (0.032 SD ব্যবধান, p = 0.082) ([[polanco-dewitte-curriculum-tailoring-premium-2025|Polanco-Jiménez এবং De Witte, 2025]])। তাই ভিন্নতামূলক ঝরে পড়া একইসঙ্গে একটি রিপোর্টযোগ্য সম্পৃক্ততা-ফলাফল এবং কেবল সম্পূর্ণকারীদের উপর গণনা করা যেকোনো শিখন-অনুমানের জন্য হুমকি।
 
 ## সম্পৃক্ততা বনাম শিখন
 

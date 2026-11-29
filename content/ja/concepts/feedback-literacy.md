@@ -1,7 +1,7 @@
 ---
 title: フィードバック・リテラシー
 created: "2026-10-10T22:31:13-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, ai-feedback-at-scale]
 foundations: [ai-literacy]
@@ -10,10 +10,14 @@ assessment: [ai-feedback-quality, feedback, feedback-literacy, formative-assessm
 discipline: [writing education]
 confidence: high
 translation_of: concepts/feedback-literacy
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -67,8 +71,10 @@ connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feed
 - **ピアフィードバックとフィードバック・リテラシー：** [[irwin-muller-efl-peer-feedback-literacy|Irwin & Muller（2025）]]は、生成AIをEFLのピアフィードバックの中に位置づけ、話すクラスにおいてフィードバック・リテラシーを訓練し受け入れを可能にし、[[scaffolding-srl-feedback-genai-human-peers|足場づくりの研究]]は生成AIと人間のピアを、自己調整されたフィードバックを育てる点で比較します。
 - **フィードバックは、持続的で参照可能なデータとして蓄積される。** ChatGPTを[[eportfolio|電子ポートフォリオ]]と組み合わせると、話すことの成績とフィードバック・リテラシーが共に向上しました（後者については部分η² = 0.218）。学生が、教員・ピア・AIからの保存されたフィードバックを、一度限りの訂正ではなく、照合すべきデータとして扱ったためです（[[sutama-chatgpt-eportfolio-speaking-2026|Laksana et al.（2026）]]）。
 - **ラーニングアナリティクスと生成AIの[[visualization|ダッシュボード]]におけるフィードバック・リテラシー：** [[jin-genai-learning-analytics-feedback-literacy|Jin et al.（2025）]]は、学生が生成AIの力で動く[[learning-analytics|ラーニングアナリティクス]]フィードバックを、フィードバック・リテラシーの観点からどう知覚するかを調べます。
-- **AIリテラシーと[[assessment|評価設計]]の目標としてのフィードバック・リテラシー：** [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond & Nicholls（2025）]]は、学生がChatGPTの産出をルーブリックに照らして批評するという、成果物よりもプロセスを重視する評価を用いて、フィードバック・心理学的・AIのリテラシーを共に育て、[[learner-centered-feedback-ai|学習者中心のAIフィードバック]]と[[care-full-feedback-genai|配慮のこもったフィードバック設計]]は、フィードバックの品質を学習者が関わる能力に結びつけます。
+- **AIリテラシーと[[assessment|評価設計]]の目標としてのフィードバック・リテラシー：** [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond & Nicholls（2025）]]は、学生がChatGPTの産出を[[rubrics|ルーブリック]]に照らして批評するという、成果物よりもプロセスを重視する評価を用いて、フィードバック・心理学的・AIのリテラシーを共に育て、[[learner-centered-feedback-ai|学習者中心のAIフィードバック]]と[[care-full-feedback-genai|配慮のこもったフィードバック設計]]は、フィードバックの品質を学習者が関わる能力に結びつけます。
 - **フィードバック・リテラシーは教えられ、AIはその練習材料を供給できる。** ある概念的なガイドは、教員が基準をすべて満たすもの、一部満たすもの、まったく満たさないものという評定済みのスペクトルのAI成果物を生成し、モデル化された批評、導かれたクラス分析、独立した評価へと学生を導くことを提案しています（[[ai-feedback-literacy-assessment-as-learning-2026|Pennington and Hock（2026）]]）。
+
+- **フィードバック・リテラシーは、AIフィードバックから自己調整へ至る経路である。** 中国の学部生520人を対象とした2波の研究で、[[yuan-genai-feedback-writing-self-regulation-2026|Yuan（2026）]]は、生成AIフィードバックの利用と後の執筆の自己調整のあいだの関連の32.4%をフィードバック・リテラシーが担っていたのに対し、執筆不安の低下を通じた経路は9.1%であったことを見出しました。
 
 ## フィードバック・リテラシーがなぜ教育におけるAIにとって重要なのか
 

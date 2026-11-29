@@ -1,7 +1,7 @@
 ---
 title: Esperienza dello studente
 created: "2026-10-14T22:40:00-04:00"
-updated: "2026-11-22T11:00:00-05:00"
+updated: "2026-11-29T13:26:08-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [well-being]
@@ -11,10 +11,14 @@ level: [higher ed, k 12]
 connected_faqs: [does-ai-help-students-learn, how-ai-impacts-students, ai-anxiety-wellbeing]
 confidence: high
 translation_of: concepts/student-experience
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -58,6 +62,8 @@ connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competen
 
 L'IA influisce sugli studenti lungo dimensioni cognitive, motivazionali, [[affective-computing|affettive]], identitarie, sociali e di equità. La ricerca indica **impatti positivi e negativi in ogni dimensione**, spesso simultanei — la direzione dipende dalla progettazione e dall'uso.
 
+Le risposte aperte di 2.802 studenti riclassificano quell'inquadratura per attore anziché per progettazione: l'87% delle risposte portava una codifica positiva e il 38,2% una negativa su 4.271 codifiche, con le positive che si attaccavano alle mosse di studio degli studenti stessi. La sola accuratezza ha raccolto 794 risposte, negative al 98,5%, e le 120 risposte su insegnamento e valutazione istituzionali erano negative all'85,8%, il che colloca gli effetti scoraggianti nelle pratiche istituzionali anziché nello strumento ([[walton-positive-negative-ai-impacts-students-2026|Walton, 2026]]).
+
 ### Impatti cognitivi
 
 - **Positivo:** l'IA può [[scaffolding|supportare]] l'apprendimento con [[feedback]], suggerimenti e spiegazioni, favorendo comprensione, pratica e [[help-seeking|ricerca di aiuto]]. Gli studenti possono usare l'IA per [[ai-literacy|imparare a usare bene l'IA]], e gli strumenti ben progettati mantengono chi apprende al lavoro cognitivo (vedi [[does-ai-help-students-learn|L'IA aiuta gli studenti a imparare?]]).
@@ -100,8 +106,12 @@ La verifica può cambiare il modo in cui gli studenti vivono la questione: una r
 
 ### Impatti di lungo periodo / sulle capacità
 
+Novantasei studenti universitari hanno valutato positivamente una piattaforma di discussione con IA obbligatoria su perspicuità (1,52), affidabilità (1,22) ed efficienza (1,06), ma in modo neutro su attrattiva (0,54) e sulle scale edoniche di stimolazione (0,31) e novità (0,48), con deviazioni standard vicine o superiori a un punto di scala su ogni scala ([[colclasure-student-experience-ai-discussion-boards-2026|Colclasure et al., 2026]]). Quella scissione dice più delle medie: una piattaforma può valere la pena di essere usata e non piacere comunque, e un unico valore di soddisfazione non può distinguere le due cose.
+
 - **Positivo:** l'IA può aiutare gli studenti a costruire competenze trasferibili a un luogo di lavoro integrato con l'IA — [[lodge-adaptive-capabilities-genai-future-2026|capacità adattive]] come [[ai-literacy|alfabetizzazione sull'IA]], [[distributed-cognition|cognizione distribuita]] e [[metacognition|metacognizione]] — e innalzare le aspettative sulla preparazione alle competenze in materia di IA ([[ithaka-sr-ai-skills-college-graduates-2026|Aspettative sulle competenze in IA per i laureati]]).
 - **Negativo:** un'esperienza con l'IA eccessivamente dipendente o acritica può lasciare gli studenti meno capaci di performare senza IA, meno pratici nel ragionamento indipendente e incerti sulle proprie capacità (vedi [[ai-misuse-learning-harm|Uso improprio dell'IA e danno all'apprendimento]]).
+
+Le medie dentro un profilo positivo possono nascondere ciò di cui gli studenti si lamentano. Nel profilo a cinque dimensioni del framework di anatomia, l'autonomia otteneva il punteggio più basso tra le dimensioni di beneficio, 3,57 su 5, mentre il sovraccarico informativo e la pressione cognitiva erano la limitazione citata più spesso dagli studenti, così la coorte che valutava più alto l'integrazione clinica descriveva anche il formato come pesante ([[ren-generative-ai-regional-anatomy-framework-2026|Ren et al., 2026]]). Un unico valore di soddisfazione lo riporterebbe come approvazione.
 
 **Nel complesso:** lo stesso strumento di IA può sostenere o minare gli studenti a seconda della progettazione e dell'uso. Il salvaguardia lungo tutto l'arco è mantenere chi apprende al lavoro cognitivamente importante usando l'IA come supporto ([[scaffolding|supporta, non sostituire]]), e occuparsi della gamma completa degli impatti — non solo della performance. Una configurazione sposta dove ha inizio l'esperienza: quando è l'IA a generare le letture del corso anziché ad aiutare con i compiti, gli studenti diventano revisori del proprio [[curriculum-design|curricolo]]. Nel corso di laurea magistrale di [[sidorkin-ai-generated-course-readings-2026|Sidorkin (2026)]], gli studenti apprezzavano la specificità contestuale e l'adattabilità dei testi generati e il 75 per cento concordava di aver imparato più che in un corso comparabile senza un compagno di IA, eppure dovevano inferire la qualità delle fonti dal contesto perché i link a Wikipedia e le citazioni peer-reviewed apparivano nelle stesse liste senza etichette, e quattro dei 24 rispondenti al questionario usavano un linguaggio di dipendenza, tra cui uno che si descriveva come «in qualche modo codipendente dall'IA per la rassicurazione e la struttura».
 
@@ -127,6 +137,7 @@ L'esperienza dello studente si collega all'[[cognitive-offloading|eccesso di dip
 **Per i ricercatori**
 
 - Riporta esplicitamente la dimensione e le ragioni del gruppo dei non utenti; il 32% di un campione di 7.087 studenti è una popolazione, non un residuo.
+
 ## Idee sbagliate comuni
 
 **"Gli studenti che evitano l'IA sono indietro."** Il non-uso è spesso una posizione ragionata anziché una lacuna: un'indagine inter-istituzionale britannica su **7.087 studenti** ha trovato che il **32% non usava affatto la GenAI per studiare**, con i non utenti che citavano il voler fare il lavoro da sé. Trattarlo come un deficit di adozione rovescia il risultato e spinge gli studenti fuori da una scelta difendibile.
@@ -136,4 +147,3 @@ L'esperienza dello studente si collega all'[[cognitive-offloading|eccesso di dip
 **"Se gli studenti sentono che l'IA aiuta, allora aiuta."** Sentirsi aiutati è un dato reale sull'esperienza e un'inferenza inaffidabile sull'esito. Il divario è documentato e gli studenti nel gruppo danneggiato non lo percepiscono in modo affidabile, quindi percezione ed esito vanno raccolti come misure separate anziché l'una al posto dell'altra.
 
 **"L'esperienza dello studente è una preoccupazione soft rispetto agli esiti."** È un indicatore anticipatore dell'adozione e della dichiarazione: gli studenti che sentono che il loro uso è giudicato lo nascondono, e l'uso nascosto è la condizione in cui l'[[reducing-ai-misuse|uso improprio]] e il danno sono meno visibili per l'istituzione.
-

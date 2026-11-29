@@ -1,7 +1,7 @@
 ---
 title: 大規模言語モデル（LLM）
 created: "2026-10-10T22:40:00-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning]
 foundations: [ai-literacy]
@@ -10,10 +10,14 @@ assessment: [automated-assessment]
 ethics: [hallucination-risk, pedagogical-safety]
 confidence: high
 translation_of: concepts/llm
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -41,7 +45,7 @@ connected_articles: [assessing-quality-ai-generated-exams-field-2025, educationa
 LLMは、ほぼすべてのAI教育アプリケーションを支えているため、ナレッジベースで最も多く参照される概念です（60以上の記事）。
 
 - **チュータリング：** [[intelligent-tutoring|AIチューター]]は、対話、説明、[[problem-solving|問題解決]]によるガイダンスにLLMを用います。[[llm-training-and-fine-tuning|学習とファインチューニング]]は、汎用LLMを教育用途に適応させます。
-- **評価：** [[automated-assessment|採点システム]]、[[automated-essay-scoring|エッセイ採点]]、および[[llm-item-difficulty-prediction|項目困難度予測]]はLLMの能力を活用しています。[[razavi-powers-item-difficulty-llm-2026|Razavi and Powers（2026）]]は、GPT-4oがRasch IRTモデルで較正されたK-5の算数・読解項目の困難度を推定できることを示しました（N = 5170）。ゼロショット評価は真の困難度と中程度から強い相関を示しました（算数 r = 0.83、読解 r = 0.81）が、学年によってばらつきがありました。一方、LLMが認知的・言語的特徴を抽出して木ベースモデルに与える特徴量ベースの戦略では、相関は最大 r = 0.87 に達し——これは構造化された特徴抽出が、LLM単体の全体的な判断を上回りうることを示す証拠です。採点文献全体では、42の実証研究（2023–2025）を対象としたPRISMA準拠の[[meta-analysis-systematic-review|系統的レビュー]]が、LLMは詳細なルーブリックを持つ短く構造化された課題では人間の評価者と同等の成績を収めるが、複雑で開放的、あるいは主観的な課題では人間の判断を完全に置き換えられず、また採点の質を決する支配的要因はモデルのバージョンであると結論づけています（[[jukiewicz-chatgpt-teacher-assessment-feedback-2026|Jukiewicz and Wyrwa (2026)]]）。信頼性は項目タイプによっても大きく異なります。[[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat et al.（2026）]]は、ChatGPT-5が薬学試験の客観項目では教員と高い一致を示した（CCC 0.935–1.000）一方、短答（CCC ≈0）とエッセイ（0.341–0.854）項目では信頼できず、ルーブリックを提供しても一致度は一貫して改善しなかったことを見いだしました。
+- **評価：** [[automated-assessment|採点システム]]、[[automated-essay-scoring|エッセイ採点]]、および[[llm-item-difficulty-prediction|項目困難度予測]]はLLMの能力を活用しています。[[razavi-powers-item-difficulty-llm-2026|Razavi and Powers（2026）]]は、GPT-4oがRasch IRTモデルで較正されたK-5の算数・読解項目の困難度を推定できることを示しました（N = 5170）。ゼロショット評価は真の困難度と中程度から強い相関を示しました（算数 r = 0.83、読解 r = 0.81）が、学年によってばらつきがありました。一方、LLMが認知的・言語的特徴を抽出して木ベースモデルに与える特徴量ベースの戦略では、相関は最大 r = 0.87 に達し——これは構造化された特徴抽出が、LLM単体の全体的な判断を上回りうることを示す証拠です。採点文献全体では、42の実証研究（2023–2025）を対象としたPRISMA準拠の[[meta-analysis-systematic-review|系統的レビュー]]が、LLMは詳細な[[rubrics|ルーブリック]]を持つ短く構造化された課題では人間の評価者と同等の成績を収めるが、複雑で開放的、あるいは主観的な課題では人間の判断を完全に置き換えられず、また採点の質を決する支配的要因はモデルのバージョンであると結論づけています（[[jukiewicz-chatgpt-teacher-assessment-feedback-2026|Jukiewicz and Wyrwa (2026)]]）。信頼性は項目タイプによっても大きく異なります。[[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat et al.（2026）]]は、ChatGPT-5が薬学試験の客観項目では教員と高い一致を示した（CCC 0.935–1.000）一方、短答（CCC ≈0）とエッセイ（0.341–0.854）項目では信頼できず、ルーブリックを提供しても一致度は一貫して改善しなかったことを見いだしました。
 
 - **生成された項目ラベルは表面的な形式を追い、困難度は追わない。** 378項目の監査では、LLMのEasy/Medium/Hardラベルが、自己が同時生成したBloom水準（ρ=0.90）および問題文の長さ（15.9語から30.2語）と完全に連動して上昇する一方、7,888件の学生回答に基づく実証的な項目困難度との相関はρ=0.06にすぎませんでした。これは生成時の困難度メタデータが、[[prior-knowledge|既有知識]]への要求ではなく書式を記述していることを示す証拠です（[[student-llm-use-ai-question-difficulty-data-science-2026|An & Wang（2026）]]）。
 

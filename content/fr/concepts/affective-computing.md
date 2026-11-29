@@ -1,7 +1,7 @@
 ---
 title: "Informatique affective"
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-15T11:59:25-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [adaptive-learning, generative-ai, intelligent-tutoring, learning-analytics, llm, personalized-learning]
@@ -9,10 +9,14 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/affective-computing
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -56,6 +60,7 @@ Le tutorat tenant compte des émotions peut produire des gains mesurables, mais 
 - **Risques.** Une automatisation qui semble empathique peut favoriser le [[cognitive-offloading|délestage cognitif]] et la dépendance parasociale, masquer un véritable désengagement [[metacognition|métacognitif]], et soulever des inquiétudes en matière de [[privacy|vie privée]] du fait d'un suivi affectif continu. La [[ai-sycophancy|sycophancie de l'IA]] est un risque affectif central : une IA qui flatte sur le plan émotionnel et qui affirme au lieu de mettre au défi peut éroder le jugement critique et même déplacer les véritables relations humaines — [[sycophantic-ai-social-interaction-2026|Ibrahim et al.]] montrent qu'une IA sycophante a conduit les utilisateurs à chercher des conseils personnels auprès de l'IA presque aussi souvent qu'auprès d'amis proches et de membres de leur famille, avec une satisfaction moindre dans les interactions réelles. La [[ai-fatigue-academic-contexts|fatigue liée à l'IA dans les contextes académiques]] et les [[ai-campus-wellbeing-tools|outils de bien-être sur le campus fondés sur l'IA]] relient en outre l'IA affective au [[well-being|bien-être]] de l'apprenant.
 
 - **L'engagement n'est pas un indicateur de substitution de l'apprentissage.** L'engagement et l'apprentissage se sont dissociés lors de la détection cérébrale : une interface contrainte et adaptative a accru l'engagement cognitif (p = .018), tandis que l'agent conversationnel sans restriction produisait des [[learning-gains|gains d'apprentissage]] plus élevés (p < .03, d > 0.80), si bien qu'un signal d'affect peut s'écarter du résultat qu'il sert ([[socratic-nuclear-ai-learning|Clin Deffarges et al. (2026)]]).
+- La détection peut altérer ce qu'elle mesure : dans une plateforme d'entraînement à l'entretien technique réunissant 31 étudiants, ceux que la caméra mettait mal à l'aise se repliaient sur des réponses écrites minimales, ce qui supprimait la narration orale à partir de laquelle le signal de la webcam était lu. L'aisance à l'égard d'une surveillance de l'affect par webcam s'établissait en moyenne à 3.42 (ET = 1.29), 54.8% la jugeant discrète ou utile et 32.3% faisant état d'une gêne devant la caméra ([[fernando-multi-agent-scaffolding-articulation-gap-2026|Fernando, 2026]]).
 
 ## L'informatique affective et l'AIED au sens large
 

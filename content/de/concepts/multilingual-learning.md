@@ -2,17 +2,21 @@
 connected_resources: [mglearn]
 title: Mehrsprachiges Lernen
 created: "2026-08-19T09:55:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 technology: [llm]
 ethics: [culturally-relevant-pedagogy, digital-divide, equity-in-ai-education, global-south, inclusive-learning, multilingual-learning]
 discipline: [language learning]
 confidence: medium
 translation_of: concepts/multilingual-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -58,6 +62,8 @@ Mehrsprachiges Lernen ist eine zentrale Gerechtigkeitsdimension von [[ai-educati
 ## Gerechtigkeit und Pädagogik
 
 Mehrsprachige KI muss über Übersetzung hinausgehen und [[culturally-relevant-pedagogy|kulturell relevante Pädagogik]] abbilden — Inhalte erzeugen, die sprachlich und kontextuell angemessen sind. Studien zu [[llm-cultural-relevance-k12|LLM-Kulturrelevanz in K-12]] und [[scaffolding-critical-engagement-genai-minority-students|kritischer Auseinandersetzung mit GenAI unter Studierenden mit Minderheitenhintergrund]] zeigen, dass sprachliche und kulturelle Passung darüber entscheidet, ob Lernende tatsächlich profitieren. Unbehandelt vertieft monolinguale Voreingenommenheit in der KI die [[digital-divide|digitale Kluft]] und untergräbt [[equity-in-ai-education|Gerechtigkeit]] im [[global-south|Globalen Süden]].
+
+Eine Prüfung der bildungsbezogenen KI-Grundsätze von 28 australischen Universitäten fand, dass keiner der 28 Studierende aus nicht-englischsprachigen Hintergründen adressiert. Die einzigen Erwähnungen von Sprache waren eine erlaubte Nutzung an der Edith Cowan und ein Verbot von KI-Übersetzung an der Bond, was die Frage einzelnen Kursen statt institutionellen Grundsätzen überlässt ([[gu-cultural-sensitivity-ai-principles-2026|Gu, 2026]]).
 
 Translanguaging ist ein Angebot, das generative [[conversational-ai|Chatbots]] hinzufügen und das frühere Sprachwerkzeuge nicht hatten. In einem [[meta-analysis-systematic-review|systematischen Review]] von 24 Studien forderten Lernende kontextualisierte Phrasen und Erklärungen in ihrer eigenen Sprache als Brücke in die Zielsprache an — eine Nutzung, die die Rezensentinnen und Rezensenten als neue Teil-Angebotsform einstufen statt als umgepackte ([[genai-chatbots-language-learning-affordances-review-2026|Lopez & Arabadzhy (2026)]]).
 

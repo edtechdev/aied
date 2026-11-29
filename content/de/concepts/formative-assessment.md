@@ -1,7 +1,7 @@
 ---
 title: Formatives Assessment
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding]
@@ -11,10 +11,14 @@ connected_faqs: [ai-feedback-at-scale]
 connected_resources: [snorkl, ai-infused-assignment-playbook]
 confidence: high
 translation_of: concepts/formative-assessment
-source_updated: "2026-11-16T22:52:00-05:00"
+source_updated: "2026-11-24T09:30:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -49,11 +53,13 @@ Formatives Assessment ist für [[ai-education|KI in der Bildung]] zentral, weil 
 KI-Systeme generieren modalitätsübergreifend Items für formative Assessments, wobei die Zuverlässigkeit je nach Typ variiert:
 
 - **Multiple-Choice-Fragen:** [[code-gen|Duan et al. (2026)]] zeigt, dass [[agentic-ai|agentische KI]] zuverlässig MCQs zum Verständnis von Programmcode generieren kann, wenn diese über sieben pädagogische Dimensionen hinweg validiert werden — die Erfolgsquoten erreichen **98,6 %** bei der Konzeptübereinstimmung und **79,9 %** bei der Feedbackqualität —, was darauf hindeutet, dass KI bei überprüfbaren Dimensionen am stärksten und bei Dimensionen des didaktischen Urteilsvermögens am schwächsten ist. Dies knüpft an die [[automated-question-generation|automatische Fragengenerierung]] im weiteren Sinne an.
+- **Feedback zu jeder Antwortoption.** [[cassano-llm-mcq-video-transcripts-2026|Cassano et al. (2026)]] konstruieren Multiple-Choice-Items, deren Generierungsprompt die Checkliste für Item-Writing-Flaws einbettet und einen in sich geschlossenen Stamm, eine richtige Antwort, drei Distraktoren sowie kurzes Feedback zu jeder Option liefert.
+- **Verfeinerung statt Erstellung.** In derselben Studie bewerteten sieben Lehrkräfte 257 Items, die aus ihren eigenen MOOC-Videos stammten, und schätzten bis zu 80 % weniger Vorbereitungszeit; sie beschrieben ihre Rolle als das Verfeinern eines brauchbaren Entwurfs statt des Erstellens von Grund auf.
 
 - **Eine einfach generierte Item-Bank liefert kein formatives Signal.** In einem 10-wöchigen Einsatz wurden etwa 70 % der KI-generierten Übungsitems von allen Studierenden richtig beantwortet (p = 1,0), sodass die alle 15 bis 20 Minuten durchgeführten Low-Stakes-Quizze zwar gut angenommen wurden, aber nahezu keine trennscharfen Informationen für die Anpassung des Unterrichts lieferten ([[student-llm-use-ai-question-difficulty-data-science-2026|An & Wang (2026)]]).
 - **Automatisierte Essay-Bewertung:** Multi-Agenten-Frameworks (z. B. MASS) verbessern die Konsistenz gegenüber einzeln eingesetzten [[llm|LLMs]] bei der [[automated-essay-scoring|Essay-Bewertung]], wobei die [[explainable-ai|Interpretierbarkeit]] von Bewertungsentscheidungen in Multi-Agenten-Systemen eine offene Herausforderung bleibt.
 - **Formative Bewertungspipelines:** [[cotal-formative-assessment-scoring-2026|CoTAL]] verbindet Chain-of-Thought-Prompting mit [[active-learning|aktivem Lernen]] und Evidence-Centered Design, um eine generalisierbare Bewertung formativer Lernstandserhebungen mittels Human-in-the-Loop-[[prompt-engineering|Prompt Engineering]] zu erzeugen.
-- **Hochfrequente, [[automated-assessment|automatisch bewertete Assessments]]:** [[automated-formative-assessments-a-level-sciences|Automatisierte formative Assessments in den A-Level-Naturwissenschaften]] untersucht die Wirkung hochfrequenter, automatisch bewerteter formativer Assessments auf [[learning-gains|Lernergebnisse]]. Ein Scoping Review zur automatischen Bewertung von Kurzantworten im [[science-education|Naturwissenschaftsunterricht]] (2017–Anfang 2024) bestätigt, dass dieser formative Anwendungsfall der Kurzantwortbewertung ein Feld mit echter Dynamik ist: Modelle der BERT-Familie dominierten die automatische Bewertung bis 2021, bevor ab ~2022 größere [[llm|LLMs]] über Prompting eingesetzt wurden, und domänenangereicherte, rubrikbasierte sowie Chain-of-Thought-Modelle erzielten die besten Ergebnisse — doch die Forderungen des Reviews nach umfassender Evaluation sowie ungelöste Lücken bei [[bias-mitigation|Fairness]] und Erklärbarkeit mahnen zur Vorsicht, solche Systeme auf unmoderierte [[summative-assessment|summative]] oder High-Stakes-Einsätze auszudehnen ([[auto-marking-short-answer-science-2026|Morley et al., 2026]]).
+- **Hochfrequente, [[automated-assessment|automatisch bewertete Assessments]]:** [[automated-formative-assessments-a-level-sciences|Automatisierte formative Assessments in den A-Level-Naturwissenschaften]] untersucht die Wirkung hochfrequenter, automatisch bewerteter formativer Assessments auf [[learning-gains|Lernergebnisse]]. Ein Scoping Review zur automatischen Bewertung von Kurzantworten im [[science-education|Naturwissenschaftsunterricht]] (2017–Anfang 2024) bestätigt, dass dieser formative Anwendungsfall der Kurzantwortbewertung ein Feld mit echter Dynamik ist: Modelle der BERT-Familie dominierten die automatische Bewertung bis 2021, bevor ab ~2022 größere [[llm|LLMs]] über Prompting eingesetzt wurden, und domänenangereicherte, [[rubrics|rubrikbasierte]] sowie Chain-of-Thought-Modelle erzielten die besten Ergebnisse — doch die Forderungen des Reviews nach umfassender Evaluation sowie ungelöste Lücken bei [[bias-mitigation|Fairness]] und Erklärbarkeit mahnen zur Vorsicht, solche Systeme auf unmoderierte [[summative-assessment|summative]] oder High-Stakes-Einsätze auszudehnen ([[auto-marking-short-answer-science-2026|Morley et al., 2026]]).
 
 - **Ein gamifiziertes Quiz kann Spaß machen, ohne etwas zu lehren.** Vierunddreißig Bachelor-Studierende der Musikwissenschaft bewerteten ein adaptives AI-Quiz im Vergleich zu traditionellem Tutorienunterricht am schlechtesten (M = 2,74 von 5) und teilten sich bei der Frage, ob sie es weiterempfehlen würden, 21 zu 13, wobei die Weiterempfehlung davon abhing, wie sich die Nutzung der App anfühlte (künftige Nutzung 3,52 vs. 1,54), und nicht vom Verständnis des Themas (3,81 vs. 3,62, p = 0,420) ([[lee-ai-music-quiz-disciplinary-thinking-2026|Lee et al. (2026)]]).
 

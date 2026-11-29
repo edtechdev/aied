@@ -2,7 +2,7 @@
 connected_resources: [matt-pocock-skills]
 title: למידה מונחית עצמית
 created: "2026-10-12T20:05:00-04:00"
-updated: "2026-11-23T14:00:00-05:00"
+updated: "2026-11-29T13:13:17-05:00"
 type: concept
 foundations: [agency]
 pedagogy: [lifelong-learning, motivation, self-efficacy, self-regulated-learning]
@@ -10,10 +10,14 @@ technology: [generative-ai]
 level: [higher ed, adult learning]
 confidence: high
 translation_of: concepts/self-directed-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-24T10:25:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -57,6 +61,8 @@ connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoug
 - **האצלת בחירת המטרה אינה זהה לתמיכה בה.** העמוד מתייחס לקביעת המטרה כמעשה הליבה של הלומד, וראיות הבנצ'מרק אומרות שהמודלים עושים אותה אחרת. מול 175 בני אדם, GPT-5, Claude Sonnet 4.5 ו-Qwen3 32B בחרו מחדש את המטרה הקודמת ב-0.93, 0.93 ו-0.94 מהניסיונות, לעומת 0.54 ± 0.18 אצל אנשים. אנטרופיית המטרה הייתה 0.12 עד 0.20 לעומת 1.67 ± 0.14, ופרומפטים של שרשרת-מחשבה ופרסונה לא סגרו את הפער. מערכת שמציעה מה ללמוד הבא משחזרת חיפוש צר יותר מזה של הלומד שהיא מייצגת ([[llm-goal-selection-self-directed-learning-2026|Molinaro et al., 2026]]).
 
 - **שימוש לא-מחשבוני מחליש SDL.** [[genai-thoughtless-use-self-directed-learning-2026|Zhao & Gu (2026)]] מראים שה**שימוש הלא-מחשבוני ב-GenAI** — אימוץ תוצרי AI ללא הערכה ביקורתית — פוגע באופן מובהק ב-SDL של סטודנטים לתואר ראשון הן ישירות והן דרך שחיקת [[self-efficacy|יעילות עצמית]] ו[[motivation|מוטיבציה]] (המודל הסביר 75.3% משונות SDL; TUGA β = −0.42). האפקט השלילי על מוטיבציה היה חזק יותר עבור סטודנטים גברים ועל יעילות עצמית חזק יותר עבור סטודנטות נשים. זה מתחבר לסיכון ה[[cognitive-offloading|הסתמכות]] המופרז יותר המתועד במאגר הידע.
+
+- **כלים כלליים משמשים כעזרי לימוד מונחה-עצמית.** בסקירת היקף של בינה מלאכותית ב[[medical-education|חינוך רפואי]] במדינות בעלות הכנסה נמוכה ובינונית, לומדים בהקשרי הכנסה בינונית-נמוכה ובינונית-גבוהה השתמשו ב-ChatGPT, ב-Google Bard וב-Perplexity ללמידה מונחית עצמית, לניתוח תרחישי מקרה, ליצירת פריטים, למשימות שפה ולתקשורת חינוכית ([[ma-ai-medical-education-lmic-2026|Ma et al. (2026)]]). לומדים בהקשרי הכנסה נמוכה פנו לכלים שיחתיים נגישים כמו Snapchat AI למטלות, להכנה לבחינות ולכתיבה אקדמית.
 
 - **שימוש לא-מודרך בקנה מידה אוכלוסייתי.** בקרב 4,062 סטודנטים ב-136 בתי ספר תיכוניים בגרמניה, השימוש ב-GenAI להשלמת משימות ולמטרות למידה עלה בשני המקרים לאורך שנת לימודים אחת (d = 0.35 ו-0.33), כשרק 5% מהסטודנטים לא השתמשו בכלים מעולם; הישג קודם נמוך יותר ניבא שימוש רב יותר לאחר מכן בכל ששת המקצועות, ובכל זאת אף צורת שימוש לא ניבאה הישג מאוחר יותר ([[scherer-self-directed-genai-use-secondary-2026|Scherer et al. (2026)]]).
 

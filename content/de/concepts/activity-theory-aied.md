@@ -1,7 +1,7 @@
 ---
 title: Aktivitätstheorie
 created: "2026-08-26T08:20:00-04:00"
-updated: "2026-11-18T18:50:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 foundations: [teacher-role]
 pedagogy: [activity-theory-aied, learning-theories, sociocultural-learning]
@@ -10,10 +10,14 @@ audience: [instructors]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/activity-theory-aied
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-23T11:40:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -73,6 +77,8 @@ KI bringt neue **Werkzeuge/vermittelnde Artefakte** in bestehende pädagogische 
 ## Aktivitätstheorie und verwandte Rahmenwerke
 
 Aktivitätstheorie sitzt innerhalb der [[sociocultural-learning|soziokulturellen]] Familie und wird häufig mit anderen Rahmenwerken gepaart oder gegen sie kontrastiert: **[[distributed-cognition|verteilte Kognition]]** und **[[situated-learning|situiertes Lernen]]** teilen ihre Betonung von Kontext und Vermittlung; **[[community-of-inquiry|Community of Inquiry]]** und „communities of practice“ teilen ihre kollektive Ausrichtung; und **Technologieakzeptanz**-Modelle (z. B. [[technology-acceptance-model|TAM]]) bieten ein kontrastierendes, stärker individuell-glaubensorientiertes Konto der Übernahme, das Aktivitätstheorie dafür kritisiert, die kollektiven und strukturellen Dimensionen einzuebnen. In der AIED-Forschung wird Aktivitätstheorie häufig mit anderen Theorien kombiniert — etwa mit [[self-determination-theory|Selbstbestimmungstheorie]] im Design von Interventionen zur Professionalisierung von Lehrkräften, oder mit ökologischer Systemtheorie in Rahmenwerken situierter KI-Ethik [[raffaghelli-situated-ai-ethics-2026|(Raffaghelli et al., 2026)]].
+
+Die Aktivitätstheorie ist eine der Systemtraditionen, auf die [[learning-environments-as-systems|Lernumgebungen als Systeme]] zurückgreift. Ihr Aktivitätssystem — Subjekt, Objekt, Werkzeuge, Gemeinschaft, Regeln, Arbeitsteilung — ist das am vollständigsten spezifizierte Modell von Teilen und Wechselwirkungen, und ihr Insistieren darauf, dass Widersprüche Entwicklung vorantreiben, macht sie zu einem diagnostischen Instrument und nicht nur zu einer Beschreibung.
 
 ## Zentrale Forschungsthemen
 

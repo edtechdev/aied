@@ -1,16 +1,20 @@
 ---
 title: 측정심리를 고려한 AI
 created: "2026-07-28T16:52:03-04:00"
-updated: "2026-11-08T00:14:58-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 technology: [llm]
 assessment: [assessment-validity, automated-assessment, educational-measurement, item-response-theory]
 confidence: medium
 translation_of: concepts/psychometrically-aware-ai
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -26,7 +30,7 @@ connected_articles: [genai-reliance-scale-problem-solving-2026, human-in-the-loo
 ## 생각해 볼 질문들
 
 - AI가 학생의 답안에 점수를 매기고 자신감 있게 들리는 점수를 보고합니다. 그 숫자를 신뢰할 근거는 무엇일까요? 그리고 그 모델이 어떤 측정 기준에 대해서도 보정되지 않았다는 사실을 알게 되면 답이 달라질까요?
-- 이 페이지는 원시 모델 신뢰도를 심리측정적 증거 대신 대체하는 것에 반대합니다. 결과적으로 틀렸던 자신감 있는 AI 출력을 믿었던 경험을 떠올려 보세요. 그 신뢰도는 왜 정당하지 못했으며, '불확실성을 인지하는' 출력은 대신 어떤 모습이었을까요?
+- 원시 모델 신뢰도는 심리측정적 증거를 대신할 수 없습니다. 결과적으로 틀렸던 자신감 있는 AI 출력을 믿었던 경험을 떠올려 보세요. 그 신뢰도는 왜 정당하지 못했으며, '불확실성을 인지하는' 출력은 대신 어떤 모습이었을까요?
 - [[research-methods-aied|연구]]에 따르면 동일한 평가 도구에서 인간과 LLM의 반응 구조가 다릅니다. 이는 모델이 높은 점수를 받으면서도 시험이 의도하는 것과는 다른 무엇인가를 측정할 수 있다는 뜻입니다. AI 채점자를 사용하는 [[teacher-role|교사]]라면, 그 시험이 기계에게는 학생에게와는 '다른 의미'를 갖는다는 것을 어떻게 알아차릴 수 있을까요?
 - 문항 난이도 예측은 LLM을 사용해 문항이 얼마나 어려운지 추정합니다. 읽기 전에 생각해 보세요. '이 문항은 얼마나 어려운가?'라는 질문은 문항에 관한 사실인가요, 아니면 그것에 답하는 사람(또는 모델)에 관한 사실인가요? 그리고 그 모호함은 시험을 보정하는 데 AI를 사용하는 것에 어떤 함의를 갖나요?
 - 보정, 신뢰도, 타당도는 정확한 의미를 갖는 측정 개념입니다. 이 가운데 자신의 평가 실천에서 실제로 숙고해 본 것은 무엇이며, 어디에서 그것들에 대해 한 번도 검증된 적 없는 AI의 출력에 의존하고 있을 수 있을까요?

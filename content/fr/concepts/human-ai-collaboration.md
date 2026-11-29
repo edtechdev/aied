@@ -1,17 +1,21 @@
 ---
 title: "Collaboration humain-IA"
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-11-29T03:05:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
 translation_of: concepts/human-ai-collaboration
-source_updated: "2026-11-24T13:05:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -106,6 +110,8 @@ Cela fait de la collaboration humain-IA une construction *pédagogique* autant q
 
 - **La rotation des rôles est un levier de collaboration indépendant de l'IA.** [[zhu-ai-pair-programming-secondary-2026|Zhu et al. (2026)]] ont constaté que la rotation des rôles pilote-navetteur en programmation en binôme abaissait la charge cognitive et l'anxiété de programmation, que le soutien de l'IA soit présent ou non, si bien qu'une partie du bénéfice appartient à l'appariement humain plutôt qu'à l'outil.
 - **La compétence comme délégation responsable.** [[li-human-ai-professional-competence-2026|Li et Torrisi-Steele (2026)]] introduisent la compétence professionnelle humain–IA et, auprès de 560 apprenants et 240 membres du corps enseignant, constatent que la délégation cognitive seule ne la prédit pas (β = −0,041, p = 0,242) tandis que l'appropriation cognitive et le jugement expérientiel le font ; le corps enseignant distingue pareillement l'exécution délégable de la vérification et du jugement non délégables.
+
+L'unité de collaboration est aussi décrite comme une triade plutôt qu'une dyade. Dans cette conception, le système apporte un contenu qui répond au fil du dialogue tandis que la responsabilité épistémique reste à l'humain, et la compétence qui la porte est un raisonnement génératif–évaluatif sur un troisième élément dont la contribution doit elle-même être évaluée ([[conrad-dyad-triad-human-ai-collaboration-2026|Conrad, 2026]]). Le mode de défaillance nommé est la délégation réciproque, où la tâche est à la fois conçue par le système et réalisée par lui, la personne se retrouvant à lire le résultat.
 
 ## Connexions
 

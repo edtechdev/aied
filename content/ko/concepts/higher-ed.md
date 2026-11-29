@@ -2,7 +2,7 @@
 connected_resources: [pressing-prompts, teacherserver]
 title: 고등 교육
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-07T23:52:37-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 foundations: [academic-integrity, ai-education, educational-development]
 technology: [generative-ai]
@@ -11,10 +11,14 @@ level: [higher ed]
 connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence]
 confidence: high
 translation_of: concepts/higher-ed
-source_updated: "2026-11-18T05:55:00-05:00"
+source_updated: "2026-11-29T08:30:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -60,6 +64,8 @@ connected_articles: [chan-ai-institutionalization-index-global-universities-2026
 
 303명의 학부생에 대한 위계적 회귀에서 지각된 자원과 교사 지원이 AI 리터러시 분산의 29%를, 사전 디지털 역량이 3%, 심리적 장벽이 6%를 설명했습니다(총 R² = 0.39). 기술 [[anxiety-and-stress|불안]]의 연관은 전체 모형에서 양으로 뒤집혔으며, 그것도 비판적 평가와 윤리적 역량에서만 그랬습니다([[ai-literacy-determinants-university-students-2026|Chow 외(2026)]]).
 
+호주 네 대학에서 완료된 설문 8,021건이 낳은 개방형 응답 2,802건 가운데 87%가 긍정적 영향을, 38.2%가 부정적 영향을 서술했으므로, 이득과 비용은 대개 같은 응답 안에서 함께 도착했습니다([[walton-positive-negative-ai-impacts-students-2026|Walton, 2026]]). 무게는 기술이 아니라 행위자에 따라 갈립니다. 긍정은 학생 자신의 학습 행동에 붙었고, 기관의 교수와 평가에 관한 응답 120건은 85.8%가 부정적이었습니다.
+
 교실을 넘어 AI는 기관 자신을 통해 학생에게 도달합니다. 진로 상담, 홍보, 의뢰, 희소한 지원의 배분이 그것이며, [[student-support-and-success|학생 지원과 성공]]이 이것을 독자적인 증거 집합으로 모읍니다. 규모에 관한 그 중심적 주의는 4년간의 무작위 평가(N = 8,708)에서 나옵니다. 등록 알림이 마감 시점을 34퍼센트 포인트 옮긴 반면, 졸업, 학점, GPA는 전혀 움직이지 않았습니다.
 
 ### 대학원 및 전문 교육
@@ -90,7 +96,7 @@ connected_articles: [chan-ai-institutionalization-index-global-universities-2026
 
 ### 평가와 정직성
 
-[[academic-integrity|학문적 진실성]]과 [[ai-assessment-scale-reform|AI 평가 개혁]] 연구는 대학이 AI 활용 능력을 갖춘 학생 집단을 위해 평가를 어떻게 재설계해야 하는지를 다룹니다. [[ai-detection|탐지 중심]] 접근은 [[authentic-assessment|실제적 평가]]와 과정 기반 평가에 자리를 내주고 있습니다. [[fenton-oral-exams-ai-authentic-assessment-2025|구두 시험]], [[roe-assessment-twins-2026|평가 쌍둥이]], [[beyond-detection-authentic-assessment-ai-2025|실제적 평가 재설계]]가 그것입니다. 이 전환은 더 깊은 우려를 반영합니다. AI와 함께 [[ai-tools-academic-work-cheating-2026|학생과 기관이 부정행위를 어떻게 정의하는가]], 그리고 [[assessing-quality-ai-generated-exams-field-2025|AI 생성 평가 자료의 품질]]에 관한 것입니다. 채점의 자동화 자체도 개방형 대학 과제에 대해 성숙해 가고 있습니다. [[pecuchova-automated-grading-open-ended-genai-2026|Pecuchova, Benko와 Drlik(2025)]]는 24개의 소프트웨어 공학 시험 문항에 대한 응답 1,885건에 대해 11개의 GenAI와 문장 임베딩 모형을 벤치마킹했으며, GPTo1만이 두 명의 전문가 인간 채점자와 거의 완벽한 합의에 이르렀습니다(Fleiss' Kappa 0.82). 맥락에 민감한 모형이 참조 기반 모형보다 우수했습니다. 그러나 독점 API 비용으로 인해 저자들은 자원이 제한된 기관에는 인간 참여형 하이브리드 배치를 권고했습니다. 전문 과정 수준에서는 [[olvet-genai-scoring-open-ended-medical-2026|Olvet 외(2026)]]가 [[llm|대규모 언어 모델]](GPT-4)이 pre-clerkship [[medical-education|의학]] 개방형 시험 문항을 채점하는 것이 반복적인 인간 루브릭 개선 후 교수 채점자와 상당함에서 거의 완벽함에 이르는 합의에 도달할 수 있음을(가중 카파 최대 0.94) 보여 주며, 그래도 잔여 불일치를 중재하기 위해 인간을 순환에 남겨 둘 것을 권고합니다. 이 모형 수준 증거를 보완하여, [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat, Das, Bhaumik과 Thambi(2026)]]는 21개 문항의 대학 약학 시험을 ChatGPT-5로 채점하여 객관식 문항에서는 교수와 거의 완벽한 합의(CCC 0.935–1.000)를 얻었으나 단답형과 서술형 문항에서는 신뢰할 만한 합의에 이르지 못했고, 루브릭 제공이 성과를 일관되게 향상시키지는 않았습니다. 이는 대학 평가에서 [[human-in-the-loop-ai|하이브리드, 인간 참여형]] 채점의 근거를 강화합니다.
+[[academic-integrity|학문적 진실성]]과 [[ai-assessment-scale-reform|AI 평가 개혁]] 연구는 대학이 AI 활용 능력을 갖춘 학생 집단을 위해 평가를 어떻게 재설계해야 하는지를 다룹니다. [[ai-detection|탐지 중심]] 접근은 [[authentic-assessment|실제적 평가]]와 과정 기반 평가에 자리를 내주고 있습니다. [[fenton-oral-exams-ai-authentic-assessment-2025|구두 시험]], [[roe-assessment-twins-2026|평가 쌍둥이]], [[beyond-detection-authentic-assessment-ai-2025|실제적 평가 재설계]]가 그것입니다. 이 전환은 더 깊은 우려를 반영합니다. AI와 함께 [[ai-tools-academic-work-cheating-2026|학생과 기관이 부정행위를 어떻게 정의하는가]], 그리고 [[assessing-quality-ai-generated-exams-field-2025|AI 생성 평가 자료의 품질]]에 관한 것입니다. 채점의 자동화 자체도 개방형 대학 과제에 대해 성숙해 가고 있습니다. [[pecuchova-automated-grading-open-ended-genai-2026|Pecuchova, Benko와 Drlik(2025)]]는 24개의 소프트웨어 공학 시험 문항에 대한 응답 1,885건에 대해 11개의 GenAI와 문장 임베딩 모형을 벤치마킹했으며, GPTo1만이 두 명의 전문가 인간 채점자와 거의 완벽한 합의에 이르렀습니다(Fleiss' Kappa 0.82). 맥락에 민감한 모형이 참조 기반 모형보다 우수했습니다. 그러나 독점 API 비용으로 인해 저자들은 자원이 제한된 기관에는 인간 참여형 하이브리드 배치를 권고했습니다. 전문 과정 수준에서는 [[olvet-genai-scoring-open-ended-medical-2026|Olvet 외(2026)]]가 [[llm|대규모 언어 모델]](GPT-4)이 pre-clerkship [[medical-education|의학]] 개방형 시험 문항을 채점하는 것이 반복적인 인간 [[rubrics|루브릭]] 개선 후 교수 채점자와 상당함에서 거의 완벽함에 이르는 합의에 도달할 수 있음을(가중 카파 최대 0.94) 보여 주며, 그래도 잔여 불일치를 중재하기 위해 인간을 순환에 남겨 둘 것을 권고합니다. 이 모형 수준 증거를 보완하여, [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat, Das, Bhaumik과 Thambi(2026)]]는 21개 문항의 대학 약학 시험을 ChatGPT-5로 채점하여 객관식 문항에서는 교수와 거의 완벽한 합의(CCC 0.935–1.000)를 얻었으나 단답형과 서술형 문항에서는 신뢰할 만한 합의에 이르지 못했고, 루브릭 제공이 성과를 일관되게 향상시키지는 않았습니다. 이는 대학 평가에서 [[human-in-the-loop-ai|하이브리드, 인간 참여형]] 채점의 근거를 강화합니다.
 
 세 번째 경로는 과제 자체를 강화합니다. 프롬프트를 교란된 이미지로 제시하자 LLM의 과제 완수 실패가 7.4%에서 55.6%로 높아지고 Tesseract 추출 오류가 100.0%로 밀려났으며, 이는 정직성을 탐지를 대체하는 것이 아니라 보완하는 내용 설계로 다시 틀짓습니다([[airri-machine-resistant-reading-interface-2026|Salaun 외, 2026]]).
 

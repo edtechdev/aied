@@ -1,7 +1,7 @@
 ---
 title: KI-gestützte Bildungsforschung
 created: "2026-10-05T10:45:00-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 foundations: [ai-literacy, human-ai-collaboration, academic-integrity]
 technology: [generative-ai, llm, human-in-the-loop-ai, simulating-students, simulation]
@@ -16,9 +16,13 @@ connected_faqs: [making-simulated-students-behave-like-learners, how-can-ai-assi
 confidence: medium
 contributors: [editor]
 translation_of: concepts/ai-assisted-educational-research
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -106,7 +110,7 @@ Das Prompten von ChatGPT-4o und Copilot erzeugte identische Labels für 33,3 % (
 
 [[zambrano-llm-human-ai-codebook-development-2026|Zambrano et al. (2026)]] vergleichen vier Strategien der Theorieinjektion für die LLM-Codebuchkonstruktion — Atheoretical, Theory Named, Full References Given und Papers Provided — über 12 Codebücher, die von 5 Bewertenden auf 7 Dimensionen beurteilt wurden. Die Theorie zu benennen, ohne ihre Arbeiten bereitzustellen, schlug das Bereitstellen vollständiger Texte bei Nützlichkeit (4,40 gegenüber 3,20 für Full References Given) und Konkretheit (3,80 gegenüber 2,40 für Papers Provided), während vollständige Arbeiten nur bei der theoretischen Ausrichtung gewannen (4,60 gegenüber 3,60) und die vier Modellstufen reproduzierten, trotz Anweisungen, sie zu vermeiden. Menschliche Verfeinerung blieb in beiden Studien wesentlich: Zwei Kodierende führten überlappende GPT-Vorschläge zusammen, und die endgültigen Codebücher landeten bei 11 und 15 Konstrukten, sodass der Arbeitsablauf Zusammenarbeit und nicht Delegation war.
 
-[[zhou-gaiva-human-ai-video-analysis-2026|Zhou et al. (2026)]] liefern die erste Kodierungsevidenz für die Videomodalität, wobei GPT-4o bei der Kodierung von Unterrichtstranskripten Kappa 0,91 für Coordinated Collaboration gegenüber Mensch-Mensch-Kappa 0,83 erreichte. Menschliche Bewertende wandten das Transkriptionsraster zuverlässig an, mit ICC 0,89–0,99 über Genauigkeit, Vollständigkeit und Spezifität in einer doppelt kodierten Teilstichprobe. Das gestufte Design — MLLM-Transkription, gefolgt von transkriptbasierter LLM-Kodierung — trug das Ergebnis, da direkte Videokodierung mit Menschen bestenfalls bei Kappa 0,20 übereinstimmte.
+[[zhou-gaiva-human-ai-video-analysis-2026|Zhou et al. (2026)]] liefern die erste Kodierungsevidenz für die Videomodalität, wobei GPT-4o bei der Kodierung von Unterrichtstranskripten Kappa 0,91 für Coordinated Collaboration gegenüber Mensch-Mensch-Kappa 0,83 erreichte. Menschliche Bewertende wandten das [[rubrics|Transkriptionsraster]] zuverlässig an, mit ICC 0,89–0,99 über Genauigkeit, Vollständigkeit und Spezifität in einer doppelt kodierten Teilstichprobe. Das gestufte Design — MLLM-Transkription, gefolgt von transkriptbasierter LLM-Kodierung — trug das Ergebnis, da direkte Videokodierung mit Menschen bestenfalls bei Kappa 0,20 übereinstimmte.
 
 [[marrone-genai-qualitative-coding-metacognitive-reflections-2026|Marrone et al. (2026)]] berichten den bislang größten Kodierungsfall mit mehreren Stakeholdern und fine-tunten GPT-4o-mini auf 14.100 Studierendenreflexionen, was 18.883 gelabelte Stichproben über eine Schule, eine Universität und ein staatliches Bildungsministerium ergab. Die Genauigkeit war konstruktabhängig: Zielsetzung erreichte 91,28 %, Reflexion über Lernen 67,44 % und Anstrengungsregulation 60,74 %, bei 81,94 % insgesamt im finalen Split. Der neunstufige Co-Design-Arbeitsablauf kostete rund 744 Stunden, davon fast 500 Stunden spezialisierte Algorithmusentwicklung.
 

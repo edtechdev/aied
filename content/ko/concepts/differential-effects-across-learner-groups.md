@@ -1,7 +1,7 @@
 ---
 title: 학습자 집단에 따른 차등적 효과
 created: "2026-09-19T06:20:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, digital-divide, accessibility, neurodiversity, multilingual-learning, bias-mitigation, culturally-relevant-pedagogy]
 technology: [personalized-learning]
@@ -13,10 +13,14 @@ page_kind: [evaluation, synthesis]
 confidence: medium
 connected_faqs: [equity-ethics-pedagogical-safety-research, research-gaps-aied, ai-bias-fairness-education]
 translation_of: concepts/differential-effects-across-learner-groups
-source_updated: "2026-11-21T08:41:49-05:00"
+source_updated: "2026-11-25T09:35:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -53,6 +57,8 @@ connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-vide
 **단일 집단 연구는 차등 효과 연구가 아니다.** 이 영역의 문헌 대부분은 비교 집단의 부재 속에서 하나의 집단을 측정합니다. [[zhang-ai-students-disabilities-meta-analysis-2024|Zhang et al. (2024)]]는 장애 학생을 위한 AI에 대한 29개의 (준)실험 연구를 통합하여 중간 정도의 긍정적 효과(Hedges' g = 0.588, 95% CI [0.349, 0.826])를 발견했습니다. 신경전형 비교자가 없는 상태에서. 이것은 중재가 도움이 되었다고 말할 뿐, 이 집단을 다르게 도왔다고 말하지 않습니다.
 
 **하위 집단 분석은 대개 질문에 답하기에 너무 작다.** [[ai-tutoring-micro-rct-gcse-science-2026|GCSE 과학 마이크로-RCT]]는 예외적으로 명시적입니다: 그 처치×지위 상호작용은 0.57점(95% CI −2.25 ~ 3.39)이었고, 한 집단에 대해 g = 0.28(95% CI −0.04 ~ 0.59), 다른 집단에 대해 g = 0.35(95% CI 0.18 ~ 0.52)의 층화 추정치를 보였습니다. 영과 겹치는 하위 집단 구간은 학급 전체 규칙의 근거가 아니라 지역 파일럿을 위한 질문입니다.
+
+**평균은 개선되면서 분포는 갈라질 수 있다.** [[li-visual-ai-equity-tension-2026|Li et al. (2026)]]는 구조화된 시각적 AI 튜터가 텍스트 챗봇보다 사용성과 지각된 효과성에서 더 높은 평가를 받았지만, 같은 데이터에서 이전 챗봇 경험이 불편했던 학습자와 노트북이 아닌 태블릿이나 휴대폰으로 작업한 학습자에게서는 더 낮은 평가가 나타났음을 발견했습니다.
 
 **인구통계 속성은 대개 모의된다.** 실제 학습자 인구통계는 모델 입력에 거의 부착되지 않으므로, 감사는 대신 페르소나를 제공합니다. [[demographic-signals-llm-student-assessment-2026|Rooein, Benedetto and Hovy (2026)]]는 모델 기본값, 명시적 페르소나, 암묵적 이력 조건 하에서 세 가지 교육 과업에 걸쳐 여섯 개의 지시 튜닝된 모델을 실행했습니다. 192,480회 추론 호출. 그리고 명시적 페르소나와 *암묵적* 대화 이력 둘 다 모델 행동을 움직인다는 것을 발견했습니다. 그들의 구분은 간직할 가치가 있습니다: 학습자 차이에 대한 인식은 바람직할 수 있는 반면(학습자의 모국어에 맞춰 피드백을 조정하는 것), 동일한 민감성은 동일한 작업에 대한 판단을 변화시킬 때는 해악입니다.
 

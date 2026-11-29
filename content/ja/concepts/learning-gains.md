@@ -1,7 +1,7 @@
 ---
 title: 学習成果
 created: "2026-10-10T22:38:12-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 assessment: [assessment]
 audience: [learners]
@@ -11,10 +11,14 @@ connected_faqs: [top-10-findings-ai-education-instructors, research-gaps-aied, d
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-gains
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-24T09:30:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -53,6 +57,8 @@ connected_articles: [absent-cognitive-baseline-2026, ai-assisted-collaborative-l
 ## AI時代の測定問題
 
 このナレッジベースの学習成果研究の中心的テーマは、**生成AIが学習成果を生じさせずに目に見える成績を膨らませうる**——そして、それが見えるかどうかはアウトカム指標の選択によって決まる、というものです。[[generative-ai-reduced-study-time-math|研究]]と[[stromberg-generative-ai-learning-penalty-secondary-2026|大規模な現場データ]]は鋭い乖離を示します。AI利用はAI支援の宿題における得点を改善する一方、監督下・閉書・非支援の測定における得点は*下げます*。[[genai-performance-vs-learning|成績と学習の研究]]と[[young-people-learning-generative-ai-rapid-review-2026|迅速なレビュー]]はそれゆえ、AIに支援された即時の成績と持続的な学習を区別し、非支援条件での総括的な測定([[summative-assessment|総括的評価]]を参照)を真の学習成果の信頼できる信号として扱います。
+
+基準線もまた膨らみうる。39 問の物理の事前テストでは、正答が 2024 年秋から最大 36% 増加し——平均ではおよそ 15%——道具が誤って答えた問題では減少した。したがって事前／事後の比較は、教授が生み出していない伸びを記録しうる（[[smith-online-pretests-generative-ai-physics-2026|Smith et al., 2026]]）。出発点を固定する事前テストには、事後テストと同じ非支援の条件が必要である。
 
 ## 効果に関する研究が示すもの
 
@@ -95,6 +101,8 @@ connected_articles: [absent-cognitive-baseline-2026, ai-assisted-collaborative-l
 - **AIは一部の人々にとって[[teacher-role|教授]]と達成を害しうる。** [[genai-can-harm-teaching-rct-2026|教師向けGenAIのRCT]]は、中央値以下の教師の教える学生が地盤を失った(−0.129 SD)ことを見出しました。
 - **ヒントの乱用はより少ない学習と相関する。** [[lak2026-hint-button-unproductive-use|ヒントボタン研究]]は、生産的でなく使われたヒントが多いほど、学習が少ないことと相関することを示します。
 - **メタ分析に見られるプログラミングの向上は幻想的である。** [[genai-meta-analysis-programming-learning|GenAIとプログラミングのメタ分析]]は、大きな生産性の向上は見られるが有意な学習成果は見られない(g ≈ 0)ことを見出し、課題効率と持続的な学習を切り分けています。
+
+- **大規模な[[adaptive-learning|適応的]]CAL の試験における精密な帰無結果。** 中国の農村部の小学校 105 校の学生 8,647 人を対象に、AI 駆動の適応プログラムは、対応させた非適応版に対して −0.037 SD であり、その区間はおよそ +0.01 SD を超える値を排除していた。CAL をまったく用いない場合との比較では推定値は −0.036 SD で、ベースラインの達成度のどの三分位にも正の効果は見られなかった。通常の CAL は中位の三分位の学生に小さい伸びをもたらした（[[ma-ai-cal-rct-rural-china-2026|Ma et al., 2026]]）。
 
 **条件付き・混合した効果(文脈が方向を決める):**
 - **設計が決定的である。** 同じ種類の道具でも、構成によって強い成果にも純損失にもなりえます([[generative-ai-guardrails-harm-learning|Bastani, 2025]]、[[stanford-evidence-base-ai-k12-2026|Walker (2026)]])。

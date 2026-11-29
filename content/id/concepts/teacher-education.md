@@ -8,12 +8,16 @@ audience: [instructors]
 discipline: [teacher education]
 level: [higher ed, k 12, adult learning]
 confidence: high
-updated: "2026-11-08T14:09:36-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/teacher-education"
-source_updated: "2026-11-24T17:30:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -104,6 +108,7 @@ Di luar konten dan keyakinan, persiapan guru makin banyak memakai **kelas simula
 - **Tutup jeda antara mengutarakan dan menjalankan.** Guru sering mengklaim keterampilan AI operasional tetapi kesulitan menerapkannya secara pedagogis; rancang PD yang bergerak dari pengetahuan ke praktik yang dijalankan ([[teachers-ai-knowledge-genai-lesson-planning-2026|perencanaan pembelajaran]]).
 - **Gunakan praktik simulasi untuk menskalakan persiapan.** Kelas simulasi bergaya [[educasim-cs1-instructional-practice|EducaSim]] memberi calon guru praktik berbiaya rendah dan berfrekuensi tinggi dengan umpan balik — pelengkap bagi coaching langsung yang terbatas.
 - **Tangani keyakinan dan kepercayaan.** [[self-efficacy|efikasi diri]] memprediksi AI-TPACK sementara keyakinan mengajar tradisional yang kuat dapat menjadi penghalang, dan [[trust|kepercayaan]] dibentuk oleh transparansi/keadilan — perhatikan faktor psikologis ini, bukan hanya keterampilan.
+- **Bangun penggunaan yang bertanggung jawab melalui praktik kreatif, bukan paparan.** Di antara 298 calon guru, [[pinto-llorente-responsible-genai-preservice-teachers-2026|Pinto-Llorente, Martín-Sánchez dan Del Moral-Marcos (2026)]] menemukan kreativitas (β = 0.42) dan digital flow (β = 0.37) memprediksi orientasi penggunaan yang bertanggung jawab sementara frekuensi penggunaan GenAI tidak.
 
 - **Mundur dari dilema kelas.** [[preservice-teachers-responsible-genai-2026|Kohnke et al. (2026)]] mewawancarai **17 calon guru** di sebuah universitas Hong Kong dan bekerja mundur dari dilema kelas yang diantisipasi ke kebutuhan desain pendidikan guru. Calon guru mengangkat kekhawatiran tentang **[[academic-integrity|integritas akademik]], privasi, dan pelestarian keterampilan manusia yang esensial** dalam lingkungan yang digerakkan GenAI, menunjuk pada implikasi [[curriculum-design|kurikulum]] yang menenun **etika, [[privacy|privasi]], dan literasi AI** (dengan keterampilan berpikir kritis) di seluruh persiapan guru alih-alih memperlakukan penggunaan yang bertanggung jawab sebagai tambahan.
 

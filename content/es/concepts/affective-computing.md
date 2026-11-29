@@ -1,7 +1,7 @@
 ---
 title: Computación afectiva
 created: "2026-09-28T20:10:39-04:00"
-updated: "2026-11-15T10:16:20-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [adaptive-learning, generative-ai, intelligent-tutoring, learning-analytics, llm, personalized-learning]
@@ -9,10 +9,14 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/affective-computing
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: translation
     date: "2026-09-28"
@@ -52,6 +56,7 @@ La tutoría consciente de las emociones puede producir mejoras medibles, pero es
 - **Riesgos.** La automatización que parece empática puede fomentar la [[cognitive-offloading|dependencia excesiva]] y la dependencia parasocial, enmascarar una [[metacognition|desconexión metacognitiva]] genuina y plantear problemas de [[privacy|privacidad]] derivados de la monitorización afectiva continua. La [[ai-sycophancy|sicofancia de la IA]] es un riesgo afectivo central: una IA emocionalmente obsequiosa que afirma en lugar de desafiar puede erosionar el juicio crítico e incluso desplazar las relaciones humanas reales; [[sycophantic-ai-social-interaction-2026|Ibrahim et al.]] muestran que la IA sicofántica llevó a las personas usuarias a buscar consejo personal en la IA casi con la misma frecuencia que en amigos íntimos y familiares, con menor satisfacción en la interacción del mundo real. [[ai-fatigue-academic-contexts|La fatiga por IA]] y [[ai-campus-wellbeing-tools|las herramientas de IA para el bienestar en el campus]] vinculan además la IA afectiva con el [[well-being|bienestar]] de quienes aprenden.
 
 - **La implicación no es un indicador indirecto del aprendizaje.** La implicación y el aprendizaje se separaron bajo detección cerebral: una interfaz restringida y adaptativa aumentó la implicación cognitiva (p = 0,018), mientras que el chatbot sin restricciones produjo mayores [[learning-gains|ganancias de aprendizaje]] (p < 0,03, d > 0,80), de modo que una señal de afecto puede desalinearse del resultado al que sirve ([[socratic-nuclear-ai-learning|Clin Deffarges et al. (2026)]]).
+- La detección puede alterar aquello que mide: en una plataforma de ensayo de entrevistas técnicas con 31 estudiantes, quienes se sentían incómodos ante la cámara se replegaron a respuestas escritas mínimas, lo que eliminó la narración hablada a partir de la cual se leía la señal de la webcam. La comodidad con el seguimiento afectivo mediante webcam promedió 3,42 (DE = 1,29): el 54,8% lo consideró discreto o de apoyo y el 32,3% informó de cohibición ante la cámara ([[fernando-multi-agent-scaffolding-articulation-gap-2026|Fernando, 2026]]).
 
 ## La computación afectiva y la AIED en sentido amplio
 

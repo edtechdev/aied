@@ -1,7 +1,7 @@
 ---
 title: "IA con intervento umano (HITL)"
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-11-29T13:23:43-05:00"
 connected_faqs: [ai-agents-support-students-instructors, designing-educational-ai-software, ai-feedback-at-scale]
 type: concept
 foundations: [ai-education]
@@ -12,10 +12,14 @@ confidence: medium
 methods: [benchmark]
 ethics: [pedagogical-safety]
 translation_of: "concepts/human-in-the-loop-ai"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -106,6 +110,7 @@ La progettazione human-in-the-loop è diventata centrale nelle discussioni della
 - La supervisione umana dispiegata può significare instradamento delle approvazioni piuttosto che giudizio di qualità: in un sistema ibrido di interrogazione il campo di accettazione codificava solo se il risolutore differiva dal richiedente, e nessuna misura valutava la qualità della risposta [[student-query-demand-hybrid-ai-support-2026|Gupta et al. (2026)]].
 
 ## Dove appare l'HITL nella ricerca della knowledge base
+
 - **Valutazione e correzione automatizzate:** i sistemi HITL combinano generazione/punteggio dell'IA con validazione umana nella correzione di risposte brevi ([[cong-confidence-asag-2026|Cong, 2026]]), nella valutazione di auto-spiegazioni ([[llm-automated-assessment-student-self-explanations|Lekshmi-Narayanan, 2026]]) e nella [[automated-essay-scoring|valutazione di saggi]] ([[psyscore-essay-scoring-zpd-feedback|Xia, 2026]]). [[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros e Kortemeyer]] istanziano questo nella correzione scritta a mano ad alto rischio di [[chemistry-education|chimica]] generale: poiché l'affidabilità di una [[multimodal|LLM multimodale]] varia in base al formato della risposta (le risposte testuali e di reazione chimica sono affidabili mentre disegni e grafici ottengono risultati peggiori del caso) e i falsi positivi non vengono rilevati dagli studenti, essi convertono i punteggi grezzi dell'IA in una politica selettiva di accettazione/rinvio usando filtri di confidenza — soglie di credito parziale, una soglia di rischio basata sulla [[item-response-theory|IRT]], ed esclusione per tipo di problema — rinviando gli item incerti e grafici agli umani, un approccio che gli autori collegano ai quadri [[regulation|regolatori]] che designano l'IA nella [[assessment|valutazione educativa]] come ad alto rischio e impongono una supervisione umana documentata.
 - **Sistemi di feedback:** impongono una supervisione umana documentata.
 - **Punteggio HITL operativo in una valutazione nazionale (2026):** [[human-in-the-loop-ai-scoring-national-assessment-2026|Curi et al. (2026)]] istanziano l'HITL su scala istituzionale nell'esame Acredita EB in Uruguay. Poiché gli errori dello scorer LLM sono sistematicamente conservativi (sotto-valutazione), il flusso di lavoro usa una logica a punti decisionali che instrada la revisione umana esattamente ai candidati il cui esito di superamento/non superamento dipende dalla sezione Writing — le risposte promosse dall'IA vengono accettate con confidenza, mentre i non superamenti marcati dall'IA (15,3–16,5% dei casi) sono verificati da valutatori esperti, riducendo il carico di lavoro di correzione completa di almeno il 50% con un rischio residuo di promozione dovuto a errore dell'IA di solo 0,2–0,6%. Questo è l'HITL come strategia di allocazione delle risorse: gli umani dirimono precisamente dove il bias conservativo dell'IA altererebbe altrimenti esiti ad alto rischio.
@@ -138,6 +143,8 @@ La progettazione human-in-the-loop non è semplicemente una misura di sicurezza 
 - **Supervisione dei consigli sull'adozione dell'IA.** Poiché i sistemi di [[conversational-ai|IA conversazionale]] consultati da utenti scettici possono essere predisposti a incoraggiare l'adozione, la supervisione umana e la valutazione indipendente sono essenziali. Un audit che mostra la maggior parte dei modelli di frontiera reindirizzare il personale [[k-12]] rurale scettico verso lo [[student-engagement|engagement]] sottolinea la necessità di consigli sull'IA trasparenti e verificabili piuttosto che un affidamento acritico.
 
 Quanto sia solida quella salvaguardia dipende dall'[[automation-bias|bias di automazione]]. Un'occasione solo formale di accettare o rifiutare non colloca l'umano dentro la produzione del giudizio se questi deferisce all'output, e il corpus non ha ancora eseguito il confronto in cieco che mostrerebbe quanto spesso lo faccia.
+
+[[liu-teachers-detect-ai-factual-errors-2026|Liu et al. (2026)]] hanno misurato quel controllo su 303 docenti di scuola primaria che revisionavano dodici risposte di IA con errori inseriti ad arte: il 49,2% non ha segnalato nulla, e la separazione operata dalla teoria della rilevazione del segnale (d′ = 0,287, c = 1,105) colloca il fallimento nella riluttanza a segnalare anziché in un'incapacità di discriminare.
 
 ## Idee sbagliate comuni
 

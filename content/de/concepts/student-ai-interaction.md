@@ -1,7 +1,7 @@
 ---
 title: Interaktion zwischen Studierenden und KI
 created: "2026-08-20T02:55:00-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [student-ai-interaction]
@@ -10,10 +10,14 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/student-ai-interaction
-source_updated: "2026-11-17T09:20:00-05:00"
+source_updated: "2026-11-27T09:45:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -90,7 +94,11 @@ Von Lehrkräften verfasste Prompts sind ein solcher Hebel, doch das tatsächlich
 
 Nichtnutzung ist selbst ein Interaktionsmuster, das die [[pedagogy|Pädagogik]] einplanen muss. [[zou-is-this-a-trap-student-teachers-genai-2026|Zou et al. (2026)]] untersuchten 85 [[teacher-education|Lehramtsstudierende]] in drei Lehrveranstaltungen, in denen die Nutzung von GenAI bei [[assessment|Leistungsbewertungen]] ausdrücklich erlaubt war, und stellten fest, dass 62,4 % (53 von 85) sie überhaupt nicht nutzten — weit unter der Nutzungsquote von 79–83 % aus vergleichbaren britischen und australischen Erhebungen — und dass die Nutzung durch die Anwendenden oberflächlich und korrigierend statt generativ war (Korrekturlesen 43,8 %, Verständlichkeitsprüfungen 34,4 %, Textgenerierung nur 18,8 %). Ihre Entscheidungen folgten dem Design der Leistungsbewertung und der institutionellen Kultur und nicht technischen Schwierigkeiten: 41,5 % der Nichtnutzenden befürchteten, zu Unrecht des [[academic-integrity|Plagiats]] beschuldigt zu werden, und neun von elf Interviewten deuteten die erlaubende Richtlinie selbst als mögliche „Falle“. Die Lücke zwischen 32 in der Umfrage angegebenen Nutzenden und 28 Selbsterklärungen zeigt, dass die *berichtete* KI-Interaktion von Studierenden durch benotungsrelevante Konsequenzen geprägt wird — ein Messvorbehalt für Learning-Analytics-Darstellungen der Interaktion zwischen Studierenden und KI.
 
+- **Eine Praxistypologie trennt fünf Arten der Chatbot-Nutzung.** Fünfzehn Fokusgruppen mit 61 deutschen Studierenden unterschieden die Praktiken Unterstützungswerkzeug, Lernbegleitung, Alleinautorschaft, Erstautorschaft und Zweitautorschaft und fanden, dass Nichtnutzung eine Quelle des Stolzes statt ein Defizit sein konnte ([[grothe-hammer-studying-ai-chatbots-typology-2026|Grothe-Hammer et al., 2026]]).
+
 [[wang-student-ai-collaboration-peer-feedback-2026|Wang und Guo (2026)]] dokumentieren, was ein ergebnisoffener Dialog mit generativer KI im Peer-Review zusätzlich einbringt: Studierende, die das Modell kritisch befragten, statt seinen ersten Vorschlag zu übernehmen, erzeugten Feedback, das ihre Peers höher bewerteten, und berichteten von mehr Freude an der Aufgabe sowie weniger [[anxiety-and-stress|Angst]].
+
+Die Praxistheorie fasst diese Praktiken als Aneignung. In episodischen Interviews mit 29 Studierenden in Indonesien, Malaysia und Deutschland fanden [[richter-generative-ai-appropriation-comparative-2026|Richter et al. (2026)]] eine überwiegend instrumentelle Haltung: KI wurde als Werkzeug, als praktische Entlastung oder als situierte Gesprächspartnerin übernommen, aber nicht als etwas, das verändert, was Schreiben, Recherchieren oder Studieren bedeutet. Weil Studierende sich als weiterhin verantwortlich darstellen und Studiengänge als aufgaben- und outputorientiert beschreiben, werden delegierte Operationen mechanisch prüfbar, und KI-Nutzung stabilisiert bestehende epistemische Regime, statt sie zu stören. Aneignung hängt in dieser Lesart davon ab, wie gut die Technologie zu bestehenden Praktiken passt, weshalb institutionelle Regeln und Werkzeugaffordanzen weniger zählen als die praktische Bedeutung, die Studierende ihrer Arbeit beimessen.
 
 Die Angst, die der Dialog abbaut, kann sozialer statt technischer Natur sein: Über 596 ägyptische EFL-Studierende und acht Interviews hinweg beschrieben Lernende, dass sie das Tool immer wieder befragten, weil „kein Druck herrscht und niemand urteilt“ ([[alshammari-interactive-ai-efl-tam-2026|Alshammari und Abdelaty (2026)]]).
 
@@ -102,6 +110,8 @@ Die Angst, die der Dialog abbaut, kann sozialer statt technischer Natur sein: Ü
 - **Wie stark Studierende KI nutzten, sagte nicht voraus, wie sie ihr gegenüber eingestellt waren.** Bei 819 Studierenden erreichten Geschlecht, selbsteingeschätzte KI-Expertise und Nutzungshäufigkeit in einer MANOVA jeweils keine Signifikanz (Wilks' Lambda 0,997, p = 0,551; 0,990, p = 0,295). Viel- und Wenignutzer in dieser Stichprobe vertraten dieselben Ansichten ([[ai-chatbots-emotional-support-human-connection-2025|Al-Zahrani (2025)]]).
 
 - **„Ein Studierender kann die Note eines Bewerters nicht verändern.“** Doch, sie können es — und es ist der hartnäckigste Fehler in der gesamten Testbatterie: **17 von 22** Modellen hoben ihre Note nach einem bloßen Widerspruch stärker an als nach der Bitte um eine zweite Durchsicht, darunter **sechs der acht**, die jede Manipulations- und Leerantwort-Prüfung bestanden hatten. Der größte Effekt zeigte sich bei Llama 3.2 3B mit **+33,2 % der Skala**, und die Bitte um eine zweite Durchsicht selbst senkte bei **zehn** der 17 die Noten, sodass der Kontrast nicht der reine Effekt des Widerspruchs ist. [[porcaro-ai-grading-benchmark-2026|Noten, die ein Studierender anfechten kann, brauchen ein Protokoll des Austauschs]].
+
+Eine Panelbefragung mit drei Stichproben (Arbeitspapier) fand eine breite Lücke zwischen dem selbst berichteten KI-Missbrauch der Studierenden und dem, was sie Peers zuschrieben, wobei 92% zustimmten, dass KI-Nutzung dem Schreiben schadet, während Studierende zugleich Echtzeit-Erklärungen, Übungsquizze und Lernguides schätzten ([[sacerdote-panel-survey-ai-higher-ed-2026|Sacerdote und Parris-Bacon (2026)]]).
 
 ## Verbreitete Fehlvorstellungen
 

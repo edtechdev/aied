@@ -1,7 +1,7 @@
 ---
 title: "Benchmark (riferimento di confronto)"
 created: "2026-10-14T22:03:00-04:00"
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 type: concept
 technology: [generative-ai, llm]
 assessment: [assessment]
@@ -10,10 +10,14 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation, benchmark]
 translation_of: concepts/benchmark
-source_updated: "2026-11-22T12:23:33-05:00"
+source_updated: "2026-11-27T06:02:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -100,6 +104,10 @@ Le classifiche dei rilevatori rispondono a una domanda diversa. La [classifiche 
 Alcuni benchmark esistono per confrontare l'accesso piuttosto che la capacità. [Fab AI](/resources/fab-ai-benchmark-leaderboard/) valuta modelli per l'educazione in paesi a reddito basso e medio su pedagogia, alfabetizzazione di base, educazione speciale e ragionamento visivo, con colonne di prezzo, numero di parametri e open-weight accanto al punteggio. La diffusione, modelli di frontiera sulle ultime novantine e modelli open sotto i 2B tra il 21% e il 43%, rende esplicito il compromesso di dispiegamento.
 
 La distinzione vale la pena di essere mantenuta. Un punteggio in classifica è un'affermazione su un insieme fisso di item e mai sull'aula, e questi tre strumenti discordano su ciò che la misurazione educativa serve a fare.
+
+La composizione dei compiti è la parte che una classifica può nascondere. [[yu-cc-eval-tcsol-benchmark-2026|CC-Eval di Yu]] valuta undici modelli gratuiti o di fascia leggera su sei compiti didattici di pari peso e trova che la dispersione tra i compiti entro uno stesso modello è maggiore di quella tra modelli: cultura e pragmatica andavano da 70,5 a 94,9, mentre il modello migliore raggiungeva l'8,9% nell'individuare lo standard del libro di testo che un brano viola.
+
+[[chowdhury-geodial-multimodal-tutoring-dataset-2026|Chowdhury et al. (2026)]] hanno rilasciato GeoDial, 1.341 dialoghi di geometria tra insegnante e studente in cui circa il 45% dei turni porta evidenziazioni sul diagramma; i modelli sottoposti a fine-tuning miglioravano le parole ma non le evidenziazioni visive.
 
 ## Idee sbagliate comuni
 

@@ -1,16 +1,20 @@
 ---
 title: 상황 학습
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-11-08T00:14:58-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [constructivist, experiential-learning, learning-theories, situated-learning, sociocultural-learning]
 confidence: high
 translation_of: concepts/situated-learning
-source_updated: "2026-10-30T10:20:00-04:00"
+source_updated: "2026-11-28T03:30:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -28,12 +32,12 @@ connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, va
 - 당신이 진정으로 잘할 줄 아는 것 — 기술, 기술직, 장인 작업 — 을 떠올려 보십시오. 그것을 추상적인 지시를 통해서 주로 배웠습니까, 아니면 그 일을 하는 실제 공동체에 참여함으로써 배웠습니까? 그것은 지식이 실제로 어디에 살고 있는지에 대해 무엇을 시사합니까?
 - Lave와 Wenger는 초심자가 '정당한 주변적 참여'를 통해 배운다고 서술합니다. 실천 공동체의 가장자리에서 시작하여 안쪽으로 옮겨가는 것입니다. 그러한 새로 온 사람을 어디서 관찰(혹은 그 역할을)한 적이 있으며, 무엇이 그들을 주변부에서 중심으로 옮겨가게 했습니까?
 - 지식이 실제적 맥락에 '상황화'되어 있다면, 학습을 의도적으로 실제 세계 상황과 분리하는 전통적 교실에, 그리고 맥락이 분리된 내용을 전달하도록 설계된 AI 도구에 그것이 시사하는 바는 무엇입니까?
-- 이 페이지는 상황 학습을 AI를 위한 설계 렌즈로 다룹니다. 적응형 시스템이나 시뮬레이션이 학습을 맥락에서 끌어내기보다 실제적 실천에 뿌리내리게 할 어떤 방법이 있을 수 있습니까?
+- 적응형 시스템이나 시뮬레이션이 학습을 맥락에서 끌어내기보다 실제적 실천에 뿌리내리게 할 어떤 방법이 있을 수 있습니까?
 - AI에 기반한 학습을 실제 맥락에 상황화하는 것을 가로막는 [[research-methods-aied|연구]]가 말하는 장애물은 무엇이며, 그 가운데 어떤 것을 당신이 속한 기관에서 보았습니까?
 
 ## 들어가며
 
-상황 학습은 지식베이스의 [[learning-theories|학습 이론]] 흐름 안에서 활동과 맥락 이론 가운데 하나입니다. 그것은 사회적 구성에 관한 비고츠키적 주제를 받아들이면서, "행하기"와 "배우기"의 긴밀한 통합과 실천 공동체의 중요성에 대한 강한 강조를 더합니다. 교육적 입장으로서 그것은 자신의 현실과 관련된 기술을 습득하고 지식을 자기화하는 데 핵심 요소로서 학습자의 [[sociocultural-learning|사회문화적]] 맥락을 부각함으로써 전통적이고 표준화된 학교 교육에 맞섭니다.
+상황 학습은 [[learning-theories|학습 이론]] 흐름 안에서 활동과 맥락 이론 가운데 하나입니다. 그것은 사회적 구성에 관한 비고츠키적 주제를 받아들이면서, "행하기"와 "배우기"의 긴밀한 통합과 실천 공동체의 중요성에 대한 강한 강조를 더합니다. 교육적 입장으로서 그것은 자신의 현실과 관련된 기술을 습득하고 지식을 자기화하는 데 핵심 요소로서 학습자의 [[sociocultural-learning|사회문화적]] 맥락을 부각함으로써 전통적이고 표준화된 학교 교육에 맞섭니다.
 
 [[ai-education|AI-교육]] 문헌에서 상황 학습은 AI를 위한 설계 렌즈를 제공하기 때문에 중요합니다. [[adaptive-learning|적응형 시스템]], 실제적 시나리오 속에서의 [[intelligent-tutoring|지능형 교수]], 그리고 [[virtual-and-augmented-reality|몰입형]] [[simulation|시뮬레이션]]은 AI 기반 교육을 실제 세계 맥락에 뿌리내리게 할 수 있으며, 상황 학습은 그에 대한 대가로 AI에게 실제적 실천과 복잡성 속에서 의미 있는 닻을 제공합니다. 둘은 널리 상호 보완적으로 다루어지며, [[ethics|윤리]]적 토대를 위해 인간의 안내가 필수적입니다.
 - **자료 자체를 맥락화하는 것이 상황 학습적 조치입니다.** DagFlow-AI는 학생이 직접 밝힌 관심사를 중심으로 통계 데이터셋을 생성하며(한 사례 연구는 기후 변화와 건강에 대한 학생의 관심을 사용했습니다), 학습 목표와 기술 수준은 고정해 둡니다([[arthur-dagflow-agentic-synthetic-data-statistics-2026|Arthur et al., 2026]]). 설명을 학습자에게 맞추는 것이 아니라 *데이터*를 학습자에게 맞추는 것은 실천의 맥락을 상황화가 필요한 대상으로 다룹니다. 저자들은 한계를 인정합니다. 합성 데이터는 데이터 수집, 측정, 연구 설계를 가르칠 수 없으므로, 그 맥락은 학습자에게는 실제적이지만 세계에는 그렇지 않습니다.

@@ -1,7 +1,7 @@
 ---
 title: अध्येताओं के वर्गों में असमान प्रभाव
 created: "2026-09-19T06:20:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:13:17-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, digital-divide, accessibility, neurodiversity, multilingual-learning, bias-mitigation, culturally-relevant-pedagogy]
 technology: [personalized-learning]
@@ -13,10 +13,14 @@ page_kind: [evaluation, synthesis]
 confidence: medium
 connected_faqs: [equity-ethics-pedagogical-safety-research, research-gaps-aied, ai-bias-fairness-education]
 translation_of: concepts/differential-effects-across-learner-groups
-source_updated: "2026-11-21T08:41:49-05:00"
+source_updated: "2026-11-25T09:35:00-05:00"
 translation_note: यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -53,6 +57,8 @@ connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-vide
 **एकल-समूह अध्ययन असमान-प्रभाव अध्ययन नहीं है।** इस क्षेत्र के अधिकांश साहित्य में किसी तुलना समूह के बिना एक समूह को मापा जाता है। [[zhang-ai-students-disabilities-meta-analysis-2024|Zhang et al. (2024)]] ने विकलांग छात्रों के लिए एआई के 29 (अर्ध-)प्रायोगिक अध्यायों को एकत्र किया और एक मध्यम सकारात्मक प्रभाव पाया (Hedges' g = 0.588, 95% CI [0.349, 0.826]) — बिना किसी न्यूरोटिपिकल तुलनाकर्ता के। यह बताता है कि एक हस्तक्षेप ने मदद की, न कि यह कि इसने इस समूह की सहायता भिन्न रूप से की।
 
 **उपसमूह विश्लेषण आमतौर पर प्रश्न का उत्तर देने के लिए बहुत छोटे होते हैं।** [[ai-tutoring-micro-rct-gcse-science-2026|GCSE विज्ञान माइक्रो-RCT]] असाधारण रूप से स्पष्ट है: इसका उपचार-दरा-स्थिति अन्योन्यक्रिया 0.57 अंक (95% CI −2.25 से 3.39) थी, एक समूह के लिए स्तरीकृत अनुमान g = 0.28 (95% CI −0.04 से 0.59) और दूसरे के लिए g = 0.35 (95% CI 0.18 से 0.52)। शून्य को पार करता उपसमूह अंतराल एक स्थानीय पायलटट के लिए प्रश्न है, कक्षा-व्यापी नियम का आधार नहीं।
+
+**औसत सुधर सकता है जबकि वितरण बँट जाता है।** [[li-visual-ai-equity-tension-2026|Li et al. (2026)]] ने पाया कि एक संरचित दृश्य AI ट्यूटर को उपयोग-सुगम्यता और अनुभूत प्रभावशीलता पर टेक्स्ट चैटबॉट से ऊँचा दर्जा मिला, फिर भी उसी डेटा में उन शिक्षार्थियों की कम रेटिंग दिखी जिनका चैटबॉट के साथ पूर्व अनुभव असहज रहा था और जो लैपटॉप के बजाय टैबलेट या फ़ोन पर काम कर रहे थे।
 
 **जनसांख्यिकीय गुण आमतौर पर सिमुलेट किए जाते हैं।** वास्तविक अध्येता जनसांख्यिकी दुर्लभत: मॉडल इनपुट से जुड़ी होती है, इसलिए ऑडिट इसके बजाय व्यक्तित्व-चित्र देते हैं। [[demographic-signals-llm-student-assessment-2026|Rooein, Benedetto और Hovy (2026)]] ने तीन शैक्षणिक कार्यों पर मॉडल-डिफ़ॉल्ट, स्पष्ट-व्यक्तित्व, और अस्पष्ट-इतिहास परिस्थितियों में छह निर्देश-ट्यून किए मॉडल चलाए — 192,480 अनुमान कॉल — और पाया कि स्पष्ट व्यक्तित्व-चित्र और *अस्पष्ट* बातचीत के इतिहास दोनों मॉडल व्यवहार को चलाते हैं। उनका अंतर संरक्षण योग्य है: अध्येता अंतरों की जागरूक वांछनीय हो सकती है (किसी अध्येता की पहली भाषा के लिए प्रतिपुष्टि ढालना), जबकि वही संवेदनशीलता तब हानि है जब वह समान कार्य के निर्णय को बदल दे।
 

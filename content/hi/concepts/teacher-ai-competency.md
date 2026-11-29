@@ -1,7 +1,7 @@
 ---
 title: शिक्षकों की AI योग्यता
 created: "2026-05-08T10:44:35-04:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-11-29T13:13:17-05:00"
 connected_faqs: [faculty-ai-competencies, addressing-common-misconceptions-ai-education, faculty-development-ai]
 type: concept
 foundations: [ai-literacy, educational-development, teacher-role]
@@ -13,10 +13,14 @@ level: [k 12, higher ed]
 confidence: high
 connected_resources: [claw-ed, eduprompts, playlab, teacher-hive, teacherserver]
 translation_of: concepts/teacher-ai-competency
-source_updated: "2026-11-29T02:40:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -161,6 +165,8 @@ connected_articles: [yip-preservice-lesson-planning-genai-judgement-2026, feng-a
 एक मनोमितीय अध्ययन ने Teachers' AI Literacy Scale (TAILS) विकसित किया ताकि [[teacher-education|भाषा शिक्षक शिक्षा]] में विशेष रूप से AI साक्षरता मापी जा सके, ED-AI ढाँचे के छह आयामों को परिचालित करके। यह उपकरण उन मूल्यांकनों में एक अंतराल भरता है जो छात्रों या सामान्य उपयोगकर्ताओं के लिए लिखे गए थे, शिक्षकों के लिए नहीं।
 
 उपकरण परिदृश्य की तब से समीक्षा की गई है। [[assessing-teachers-ai-literacy-measurement-tools-2026|शिक्षक AI साक्षरता मापन उपकरणों के Zainal, Mohd Matore और Maat की 2026 व्यवस्थित समीक्षा]] ने 2019 और 2025 के बीच प्रकाशित 33 उपकरणों का आकलन किया और पाया कि क्षेत्र पद्धतिगत रूप से एकरूप है: 31 (93.9%) कथित आत्मविश्वास के स्व-रिपोर्ट पैमाने हैं, केवल दो (6.1%) ज्ञान का वस्तुनिष्ठ परख करते हैं, और कोई भी प्रदर्शन-आधारित कार्य उपयोग नहीं करता। आंतरिक सुसंगति सर्वाधिक मज़बूत गुणवत्ता क्षेत्र थी (33 में से 28 ग्रेड A पर) और निष्पक्षता सबसे कमज़ोर, जिसमें पाँच उपकरणों (15.2%) ने मापन अपरिवर्तनता या अंतर-मद कार्य संबंधी साक्ष्य रिपोर्ट किया। सामग्री भी तकनीक से पीछे है, क्योंकि 29 उपकरण (87.9%) सामान्य AI अवधारणाओं पर केंद्रित हैं और केवल चार (12.1%), सभी 2025 के, जनरेटिव AI को संबोधित करते हैं।
+
+[[wu-yi-wang-genai-readiness-scale-teachers-2026|Wu, Yi और Wang (2026)]] ने वे बातें शामिल करने के लिए GAIRS-T बनाया जो वे उपकरण छोड़ देते हैं: मानव–AI कार्य-विभाजन और आलोचनात्मक सक्रियता, वे दो आयाम जो बताते हैं कि शिक्षक क्या सौंपता है और क्या जाँचता है। 284 चीनी K-12 शिक्षकों के साथ छह-कारक मॉडल अच्छी तरह फ़िट बैठा (CFI = 0.985, RMSEA = 0.044)।
 
 इस बात के साक्ष्य कि कोई कार्यक्रम योग्यता को हिला सकता है, उपकरण-साहित्य से पतले हैं। [[khayitov-preservice-teacher-ai-competence-quasi-experiment-2026|Khayitov (2026)]] छह उज़्बेक संस्थानों में एक अर्ध-प्रयोग की रिपोर्ट देते हैं जिसमें उच्च स्तर पर प्री-सर्विस शिक्षकों का हिस्सा 13.9% से 47.9% हो गया, पर परिणाम समग्र आवृत्तियों के रूप में रखा गया और हर छात्र का मूल्यांकन उसके अपने प्रशिक्षक ने किया।
 

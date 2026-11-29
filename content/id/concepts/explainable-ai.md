@@ -9,12 +9,16 @@ assessment: [automated-assessment]
 ethics: [bias-mitigation, trust-calibration, pedagogical-safety]
 audience: [learners, researchers, instructional designers, instructors]
 confidence: high
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/explainable-ai"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -86,9 +90,13 @@ Penjelasan tidak selalu meratakan. Dalam eksperimen vignette 2 × 2 dengan 250 s
 
 Sitasi berperilaku sebagai isyarat kredibilitas alih-alih bukti kebenaran: melampirkan sitasi dan sinyal otoritas pada antarmuka debat menaikkan pengabaian penilaian yang benar demi posisi AI dari 15.0% menjadi 31.8%, dan kasus yang disitasi kadang salah atribusi atau fiktif ([[tuo-armada-multi-agent-debate-overreliance-2026|Tuo et al., 2026]]).
 
+Tampilan penalaran pun tidak lebih baik dalam uji yang ditujukan kepada guru. [[liu-teachers-detect-ai-factual-errors-2026|Liu et al. (2026)]] memperlihatkan jejak penalaran langkah demi langkah sebelum setiap jawaban AI dan tautan sumber sesudahnya kepada 303 guru sekolah dasar: keduanya tidak mengubah deteksi kesalahan maupun kepercayaan, dan hanya 8,8% dari mereka yang diberi tautan benar-benar mengkliknya, dengan rata-rata 1,4 detik.
+
 Dua kehati-hatian mempertajamnya lebih jauh, keduanya menjadi pusat kontribusi terbaru wiki tentang subjek ini. Pertama, mesin penjelasan itu sendiri tidak netral: metode post-hoc seperti LIME dan SHAP dapat tidak jujur terhadap perilaku aktual model, sehingga penjelasan yang secara teknis ada dapat menyesatkan alih-alih menginformasikan ([[lund-socially-accountable-data-science-xai-2026|Lund et al. 2026]], mengacu pada Chuan et al. 2024). Kedua, **penjelasan bukan akuntabilitas**. Paparan tentang fitur mana yang mendorong sebuah prediksi tidak mengungkap apakah fitur itu layak digunakan, apakah data pelatihan representatif, atau apakah desain sistem mencerminkan pertimbangan yang sehat; penjelasan dapat menciptakan tampilan transparansi sementara membiarkan kondisi struktural yang menghasilkan keputusan tidak tersentuh (Mittelstadt et al. 2019). Bagi pendidikan ini berarti pertanyaan yang harus terus diajukan bukanlah apakah sebuah penjelasan dihasilkan tetapi apakah orang yang menerimanya — siswa, guru, penasihat — dapat memahaminya, bertindak atasnya, atau mempersoalkan keputusan di baliknya. Kegagalan keterbacaan yang sama muncul di sisi keamanan [[automated-assessment|penilaian otomatis]]: [[humble-prompt-injection-ai-grading-red-team-2026|red-team Humble (2026) terhadap alat penilaian AI]] menemukannya diam-diam menonaktifkan percakapan setelah memblokir sebuah prompt injection, dan — setelah mengumumkan tidak akan pernah mengikuti instruksi tersemat — mengikutinya dalam enam percobaan berikutnya pada berkas yang sama, sehingga tidak meninggalkan sinyal andal bagi pengguna untuk mendasari kepercayaan.
 
 **Dapat dijelaskan sejak desain** adalah satu jawaban atas masalah kejujuran post-hoc. [[li-explainable-trustworthy-llm-teacher-assessment-2025|Li, Yang dan Fang (2025)]] memparameterkan dekoder penjelasan dengan representasi gabungan dan skor prediksi yang sama yang menentukan [[assessment|penilaian]], sehingga skor rendah pada pertanyaan [[formative-assessment|formatif]] menghasilkan rasional yang menyebut kurangnya pertanyaan penggalian, dan memasangkannya dengan atensi dua lensa atas standar kurikulum dan [[rubrics|gerakan rubrik]] khas mata pelajaran. Keselarasan atensi-ke-rubrik mencapai 78.0% dibandingkan 41.7% untuk GPT-4 zero-shot dan 32.1% untuk BERT, dan kejujuran diuji melalui penghapusan counterfactual atas rentang kritis rubrik bersama penilaian manusia pada daftar periksa yang berjangkar rubrik, menghasilkan skor kredibilitas penjelasan 0.78 — peningkatan 0.31 dibandingkan BERT-base. Audit juga menunjukkan di mana klaim arsitektural menipis: pada isyarat emosional model mengalokasikan 28.4% bobot atensi dibandingkan 15.2% pada pakar (keselarasan 0.53), dengan satu kasus kegagalan memberikan 28% pada token "frustrated", yang dibaca penulis sebagai overfitting terhadap afek alih-alih pedagogi dan mereka namai sebagai area penyempurnaan. Menanamkan penjelasan dalam jalur keputusan membuatnya lebih jujur daripada rasional post-hoc; itu tidak membuatnya benar.
+
+Kainth (2026) berargumen bahwa apakah sebuah keputusan dapat dipersoalkan sudah ditentukan sebelum penjelasan apa pun ditulis, karena pengklasifikasi per pertanyaan yang dilatih hanya pada penilaian guru itu sendiri memiliki data pelatihan yang sepenuhnya dapat dirinci dan keluaran yang dapat diulang, sementara penilai generatif berbasis prompt tidak memiliki keduanya ([[kainth-classification-vs-generative-ai-grading-2026|Kainth, 2026]]). Akuntabilitas kemudian menjadi pilihan arsitektur alih-alih masalah komunikasi, dan tempat yang ia temukan bagi model generatif adalah menyusun komentar yang sudah disetujui penilai.
 
 **Apa yang dikatakan model tentang yang digunakannya bergantung pada keluarga model sama besarnya dengan pada data.** Pada tujuh model dalam satu kohort, [[hooshyar-responsible-trustworthy-educational-data-mining-2026|Hooshyar et al. (2026)]] menemukan pendekatan simbolik bersandar pada faktor kognitif dan [[motivation|motivasional]], model sub-simbolik pada aspek kognitif, pengetahuan yang dipelajari dan gender, dan keduanya sebagian besar mengabaikan faktor metakognitif, sementara model neural-simbolik menggunakan perangkat yang lebih terintegrasi. Siswa yang sama dan indikator yang sama menghasilkan paparan berbeda tentang apa yang penting, sehingga keselarasan dengan [[learning-theories|teori pembelajaran]] menjadi klaim tentang atribusi alih-alih tentang akurasi.
 

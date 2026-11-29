@@ -1,7 +1,7 @@
 ---
 title: מוטיבציה
 created: "2026-10-12T20:15:00-04:00"
-updated: "2026-11-23T13:15:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [motivation, self-determination-theory, student-engagement]
@@ -10,10 +10,14 @@ connected_faqs: [ai-anxiety-wellbeing, asynchronous-online-courses-ai]
 audience: [learners]
 confidence: high
 translation_of: concepts/motivation
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -83,7 +87,7 @@ connected_articles: [mirpour-learning-value-self-efficacy-ai-scales-2026, high-s
 
 **מוטיבציית-מורה והתמדה** בוחנת מוטיבציה בקרב חינכים. **[[framing-5-percent-problem-teachers-persistence|Framing the 5 Percent Problem]]** חוקר התמדת-מורים עם כלי-AI, ו**[[teacher-education-ai-literacy-sdt-2026|Chiu et al.]]** מצאו ש[[educational-development|התפתחות-מקצועית]] תומכת-צרכים מטפחת מעורבות-התנהגותית-מתמכת בקהילות-למידה-מקצועית.
 
-- **מוטיבציה בין-תרבותית של מורים-עתידיים:** [[motivation-shape-future-education-ai-switzerland-china|Martínez-Moreno et al. (2026)]] אימתו את סקלת-(D)FIT-Choice עם 416 סטודנטים-למורים בשוויץ ובסין, ומצאו שמורים-שוויצרים מדווחים על תועלת-חברתית ומוטיבציה-פנימית חזקים יותר בעוד שמורים-סיניים מציגים מיומנות-דיגיטלית-נתפסת והתלהבות גבוהה יותר לשילוב-AI — ומדגישים כיצד גורמים-תרבותיים ומערכתיים מעצבים מוטיבציה לעצב את עתיד-החינוך עם AI.
+[[motivational-gain-trumping-cognitive-offloading-2026|Wang, Guo and Gong, 2026]] שקלו את שני צדדיו של המעגל הזה יחד ומצאו אותם כמעט מאוזנים: היכן ששימוש בבינה מלאכותית העלה את מוטיבציית הלומדים ללמוד, ה[[critical-thinking|חשיבה הביקורתית]] השתפרה, והיכן שהוא הפך לתחליף לחשיבה, החשיבה הביקורתית ירדה בערך באותה מידה. זה הופך את הרווח המוטיבציוני לתועלת אמיתית שתלות יכולה לבטל, ולא לסיבה להרפות לגבי הסתמכות-יתר.
 
 - **יעילות-עצמית היא השורש של הנאה-המורים מ-GenAI.** במחקר PLS-SEM של 434 מורים-משמשים, יעילות-עצמית הייתה המשתנה-האקסוגני היחיד של המודל והאפקט הגדול ביותר שלה היה על הנאה-נתפסת (β = 0.805, f² = 1.839), ומזינה תועלת-נתפסת וקלות-שימוש בתורה ([[guillen-curriculum-genai-teacher-competence-2026|Guillén-Gámez et al., 2026)]]).
 
@@ -98,6 +102,8 @@ connected_articles: [mirpour-learning-value-self-efficacy-ai-scales-2026, high-s
 **ויסות מוטיבציוני הוא המבנה הדק ביותר בספרות הזו.** על פני 39 מחקרים, [[pan-generative-ai-student-motivation-sdt-review-2026|Pan, Abuhassna and Jiang (2026)]] מצאו מוטיבציה אוטונומית נמדדת בשני מחקרים, עם ויסות מזוהה ומוטיבציה נשלטת באחד כל אחד, לעומת 17 מחקרים שמודדים צרכים פסיכולוגיים בסיסיים ו-10 שמודדים מעורבות. המחברים מכנים את הפער הבעיה המרכזית של הסקירה, מפני שויסות שואל מדוע סטודנט מונע בעוד שסיפוק צרכים שואל רק האם הסביבה תמכה בו.
 
 ## Connections to related concepts
+
+**שתי אמונות שיושבות בין מוטיבציה לפעולה.** מחקר ה[[mindset|גישת חשיבה]] שואל אם סטודנט קורא קושי כמידע על האסטרטגיה או כמידע על עצמו; הראיות בעידן הבינה המלאכותית כאן מעורבות — סקר אחד מצא שגישת-חשיבה מתפתחת ממתנת איום-קריירה, ואחר לא מצא שום אפקט-מיתון. [[theory-of-planned-behavior|תורת ההתנהגות המתוכננת]] מוסיפה את הצעד שמחקר-המוטיבציה מדלג עליו לעתים קרובות: סטודנט יכול לרצות את התוצאה ובכל זאת לא לפעול, מפני שהכוונה תלויה גם במה שהעמיתים מצפים לו ובאם הפעולה נראית אפשרית.
 
 מוטיבציה היא הבנייה-האם של [[self-determination-theory|תיאוריית ההכרעה העצמית]], שמציינת את הצרכים-הפסיכולוגיים (אוטונומיה, מיומנות, קרבה) שמחזיקים מוטיבציה-פנימית. היא מתחברת ל[[student-experience|חוויית הסטודנט]] כשכבת-החוויה של מעורבות-מוטיבציה, ל[[student-engagement|מעורבות סטודנטים]] כמימד-המדידות שלה, ול[[affective-computing|מחשוב אפקטיבי]] עבור המנגנונים-הרגשיים שמעצבים מוטיבציה. מוטיבציה מתחברת גם ל[[cognitive-offloading|סיבוך-יתר]] (AI מפחית [[desirable-difficulties|מאבק-פרודוקטיבי]]), ל[[self-regulated-learning|למידה עצמית מוסדרת]] (לומדים-מוטיבציה מסדירים-עצמאית), ול[[teacher-role|הוראה]] (מוטיבציה חלה גם על חינכים וגם על סטודנטים).
 

@@ -2,7 +2,7 @@
 connected_resources: [lesson-md, liascript, onmicro-ai, teacher-dev]
 title: "Plateforme edtech"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-15T11:59:25-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 connected_faqs: [designing-educational-ai-software]
 type: concept
 foundations: [ai-education]
@@ -12,10 +12,14 @@ ethics: [equity-in-ai-education]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/edtech-platform
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -78,6 +82,8 @@ Un recensement rare du choix de plateforme déclaré par les éducateurs provien
 
 - **L'API du LMS borne ce qu'une plateforme intégrant un jeu peut évaluer.** Un pilote d'hypergamification qui générait un monde jouable à partir des contenus de Blackboard ne pouvait pas restituer de questions à choix multiples ni de questions ouvertes, parce que des jetons limités à l'étudiant ne renvoyaient aucun contenu de question et qu'aucun point d'accès n'existait pour publier les réponses saisies à l'exécution ([[hypergamification-game-engine-lms|Yusubov et al., 2026]]).
 - **L'isolement et le coût sont des variables de conception de plateforme.** VISMATIC associe des conteneurs sans privilèges root — qui, contrairement à JupyterHub, empêchent le mouvement latéral et la compromission de l'hôte — à une télémétrie de processus au niveau de l'API, en faisant tourner 19 étudiants et 1,880 événements journalisés sur un unique nœud Raspberry Pi 5 calibré pour 10 à 20 ([[vismatic-secure-sandbox-cs-education|Arroyo et al. (2026)]]).
+
+Une plateforme peut gouverner le moment et le lieu où se déroule un travail évalué, et pas seulement ce qu'elle note : saval.app est conçu pour un usage en classe uniquement, et l'enseignant lance un code de quiz propre à la séance pendant un tutorat programmé. Avec la prévention du copier-coller et des journaux auditables interrogeables après chaque séance, la question de l'intégrité est écartée par l'enveloppe de passation plutôt que résolue par un détecteur ([[durrani-gamified-pbl-unesco-assessment-2026|Durrani, 2026]]).
 
 ### Les plates-formes natives d'IA remodèlent l'éducation en ligne
 

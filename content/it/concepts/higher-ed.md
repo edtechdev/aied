@@ -2,7 +2,7 @@
 connected_resources: [pressing-prompts, teacherserver]
 title: Istruzione superiore
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-11-29T13:23:43-05:00"
 type: concept
 foundations: [academic-integrity, ai-education, educational-development]
 technology: [generative-ai]
@@ -11,10 +11,14 @@ level: [higher ed]
 connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence]
 confidence: high
 translation_of: "concepts/higher-ed"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T08:30:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -67,6 +71,8 @@ Il dispiegamento dell'IA al di fuori della classe è diventato una questione di 
 Studi su larga scala sull'[[ai-in-the-wild-college|uso autentico dell'IA da parte degli studenti]] e sulla [[genai-availability-grades-satisfaction|disponibilità della GenAI e la soddisfazione]] documentano come gli studenti usino effettivamente l'IA — rivelando divari tra le politiche istituzionali e la pratica quotidiana. La [[genai-student-experiences-uk-he-survey-2026|ricerca tramite sondaggi]] coglie come gli studenti si orientino nel panorama dell'IA, e studi sul [[generative-ai-reduced-study-time-math|tempo di studio]], sulle [[ithaka-sr-ai-skills-college-graduates-2026|competenze di IA per i laureati]] e sulle [[student-perceptions-ai-study-productivity-2026|percezioni degli studenti sugli strumenti di IA]] mostrano che l'esperienza studentesca dell'IA è mista — efficiente ma spesso più superficiale. Gran parte di questo apprendimento universitario avviene ora online, dove l'[[online-teaching-and-learning|insegnamento e l'apprendimento online]] plasmano sia i benefici dell'IA (personalizzazione scalabile, supporto sempre attivo) sia i suoi rischi ([[academic-integrity|integrità accademica]], [[cognitive-offloading|cognitive offloading]]) per gli studenti universitari. Un approccio esplorativo di ML con analisi SHAP ha esaminato come le percezioni e le caratteristiche demografiche degli studenti si relazionino all'uso accademico previsto di ChatGPT, privilegiando l'[[explainable-ai|interpretabilità]] ([[determinants-chatgpt-use-higher-education-2026|Verma and Kumar, 2026]]). Nell'educazione artistica e al [[design-education|design]], dove l'IA generativa sfida il valore della [[creativity|creatività]] umana, un modello di [[project-based-learning|apprendimento basato su progetti]] con lo [[storytelling-in-education|storytelling digitale]] al centro ha coltivato le capacità emotive, culturali e narrative che all'IA mancano — valutato attraverso uno studio di caso incorporato di 15 settimane con 426 studenti universitari cinesi che hanno tradotto il patrimonio culturale locale in narrazioni [[multimodal|multimodali]] ([[project-based-digital-storytelling-art-design-2026|Tian, 2026]]). Gli usi assistivi e inclusivi della GenAI stanno inoltre rimodellando l'esperienza studentesca per gli studenti con [[inclusive-learning|disabilità]]: [[khlaif-assistive-genai-visually-impaired-2026|Khlaif et al. (2026)]] — uno studio di caso [[qualitative-research|qualitativo]] su 21 studenti universitari ipovedenti in tre università palestinesi — ha rilevato che la GenAI adatta ritmo, contenuti e modalità di erogazione ai profili individuali, semplifica testi complessi e converte i contenuti tra modalità, dando agli studenti un senso di [[agency|autonomia]] e fiducia nella partecipazione in classe, essendo vista come complementare piuttosto che sostitutiva dei docenti.
 
 Una regressione gerarchica su 303 studenti universitari ha trovato che risorse percepite e supporto dell'insegnante spiegavano il 29% della varianza nell'alfabetizzazione all'IA, la competenza digitale pregressa il 3%, il blocco psicologico il 6% (R² totale = 0,39); l'associazione dell'[[anxiety-and-stress|ansia]] tecnologica si invertiva in positiva nel modello completo, solo per la valutazione critica e la competenza etica ([[ai-literacy-determinants-university-students-2026|Chow et al. (2026)]]).
+
+Su 2.802 risposte aperte provenienti da 8.021 questionari completati in quattro università australiane, l'87% descriveva un impatto positivo e il 38,2% uno negativo, quindi guadagno e costo arrivavano di solito nella stessa risposta ([[walton-positive-negative-ai-impacts-students-2026|Walton, 2026]]). Il peso si divide per attore anziché per tecnologia: gli aspetti positivi si collegavano alle mosse di studio degli studenti stessi, mentre le 120 risposte su insegnamento e valutazione istituzionali erano negative nell'85,8% dei casi.
 
 Al di là della classe, l'IA raggiunge gli studenti attraverso l'istituzione stessa — orientamento, outreach, segnalazione e allocazione del supporto scarso — che il [[student-support-and-success|supporto e il successo studentesco]] raccoglie come corpo di evidenza a sé. La sua cautela centrale sulla scala proviene da una valutazione randomizzata quadriennale (N = 8.708) in cui i nudge per la registrazione hanno spostato una scadenza di 34 punti percentuali mentre laurea, crediti e GPA non si sono mossi affatto.
 

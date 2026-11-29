@@ -1,7 +1,7 @@
 ---
 title: Ingenieurbildung
 created: "2026-08-17T10:45:00-04:00"
-updated: "2026-11-18T18:50:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 assessment: [assessment]
@@ -12,10 +12,14 @@ audience: [learners, instructors, faculty developers]
 level: [higher ed]
 confidence: high
 translation_of: concepts/engineering-education
-source_updated: "2026-11-16T22:52:00-05:00"
+source_updated: "2026-11-19T13:45:26-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -51,6 +55,7 @@ Ingenieurbildungsforschung ist unverwechselbar, weil sie an der Schnittstelle vo
 - **Verkörpertes und [[multimodal|multimodales]] Assessment:** [[multimodal-embodied-cognition-oral-explanations-2026|Morphew et al.]] entwickeln ein multimodales Rahmenwerk, das Computer-Vision-Gestenverfolgung mit [[llm|Große Sprachmodelle]]-Analyse der Sprache integriert, um das konzeptionelle Verständnis von Ingenieurstudierenden in Statistik zu bewerten, und zeigen, dass Gesten diagnostischen Beleg über die Sprache hinaus hinzufügen und dass enge Gesten-Sprache-Kopplung kohärentes Verstehen signalisiert.
 - **Arbeitsmarktstransformation:** [[ai-engineering-computing-workforce-grey-literature-2026|Fletcher et al.]] reviewen US-amerikanische Grauliteratur zu KI und dem Ingenieur-/Computing-Arbeitsmarkt, rahmen das „Dual Train Problem“ (schneller Wandel vs. dringende Politik) und empfehlen dauerhafte KI-Kompetenzen, [[ethics|Ethik]] und [[governance|Governance]] und fähigkeitsbasierte Berechtigungen für entstehende Rollen.
 - **Übernahme und Verlass der Studierenden:** [[tam-critical-use-genai-engineering-2026|Nguyen et al.]] erweitern das Technology Acceptance Model um *kritische Nutzung*, um zu modellieren, wie Ingenieur-/CS-Studierende Absichten zur Nutzung von [[generative-ai|GenAI]] bilden und wie diese Absicht Verlass über Verstehens-, Assessment-, Programmier- und Ingenieurprojektaufgaben hinweg vorhersagt — und finden mäßigen, angemessenen Verlass und starke Nutzung für verstehensbezogene Aufgaben, aber begrenzte Nutzung für das Schreiben vollständiger Assessments. [[socio-cognitive-genai-adoption-engineering-2026|Asag & Al Mamun]] integrieren TAM mit [[technology-acceptance-model|UTAUT]], um die Übernahme bangladeschischer Ingenieurstudierender zu modellieren, erklären 64% der Nutzungsvarianz und heben Jobrelevanz, Demonstrierbarkeit von Ergebnissen und subjektive Normen als zentrale Treiber hervor.
+- **Gewohnheit verdrängt die Person:** Gewohnheit, nicht Absicht, sagte vorher, ob philippinische Ingenieurstudierende und Lehrende Menschen seltener um Hilfe baten, sobald GenAI verfügbar war, und die Sorge um akademische Integrität war das einzige Konstrukt, das diese Verdrängung verringerte ([[habit-over-intention-genai-help-seeking-engineering-2026|Pao, Domingo & Bernardo, 2026]]).
 - **[[prompt-engineering|Prompting-Strategie]] sagt Leistung vorher, nicht Nutzungsvolumen:** unter 128 Ingenieurstudierenden im vierten Studienjahr waren AI Query Efficiency und AI-Driven Problem-Solving die stärksten Prädiktoren akademischen Erfolgs und blieben signifikant nach Kontrolle des kumulativen GPA ([[isaza-chatgpt-engineering-prompting-2026|Isaza Dominguez et al. (2026)]]).
 
 - **Die eigenen Metaphern der Studierenden übertreffen, was die Werkzeuge liefern:** [[ai-engineering-education-balancing-act|Kudina (2026)]] fand, dass 100 Ingenieurstudierende LLMs am meisten für Schreibunterstützung, konzeptionelle Klärung und Codieren schätzten, sie aber als „Orakel“ und „Tutor“ rahmten — Autorität und [[personalized-learning|Personalisierung]], die ein probabilistischer Textgenerator nicht liefern kann, ein „grausamer Optimismus“, der von Verifikationsfähigkeiten abhängt, die Studierende noch aufbauen.

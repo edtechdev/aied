@@ -1,7 +1,7 @@
 ---
 title: 학습 성과
 created: "2026-08-09T16:52:03-04:00"
-updated: "2026-11-07T23:52:36-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 assessment: [assessment]
 audience: [learners]
@@ -11,10 +11,14 @@ connected_faqs: [top-10-findings-ai-education-instructors, research-gaps-aied, d
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-gains
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-24T09:30:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -53,6 +57,8 @@ connected_articles: [absent-cognitive-baseline-2026, ai-assisted-collaborative-l
 ## AI 시대의 측정 문제
 
 이 지식베이스의 학습 성과 연구에서 중심 주제는 **생성형 AI가 학습 성과를 내지 않고도 겉보기 수행을 부풀릴 수 있다**는 것이며, 그것이 보이는지 여부는 결과 측정치의 선택에 달려 있다는 것입니다. [[generative-ai-reduced-study-time-math|연구]]와 [[stromberg-generative-ai-learning-penalty-secondary-2026|대규모 현장 데이터]]는 뚜렷한 분기를 보여 줍니다. AI 사용은 AI 지원 숙제의 점수는 높이면서, 감독 하에 폐책으로 보조 없이 치르는 측정치의 점수는 *낮춥니다*. 따라서 [[genai-performance-vs-learning|수행 대 학습 연구]]와 [[young-people-learning-generative-ai-rapid-review-2026|신속 고찰]]은 AI가 지원하는 즉각적 수행과 지속적 학습을 구분하며, 보조 없는 총괄 측정치([[summative-assessment|총괄평가]] 참고)를 진정한 학습 성과의 신뢰할 만한 신호로 다룹니다.
+
+기준선도 부풀려질 수 있습니다. 물리 사전 검사 문항 39개에서 2024년 가을 이후 정답 응답이 최대 36%(평균 약 15%) 늘었고, 도구가 잘못 답한 문항에서는 오히려 감소했으므로, 사전/사후 비교는 교수가 만들어 내지 않은 향상을 기록할 수 있습니다([[smith-online-pretests-generative-ai-physics-2026|Smith et al., 2026]]). 시작점을 고정하는 사전 검사에는 사후 검사와 같은 보조 없는 조건이 필요합니다.
 
 ## 효과 연구가 보여 주는 것
 
@@ -95,6 +101,8 @@ connected_articles: [absent-cognitive-baseline-2026, ai-assisted-collaborative-l
 - **AI는 일부에게 [[teacher-role|교수]]와 성취를 해칠 수 있습니다.** [[genai-can-harm-teaching-rct-2026|교사를 대상으로 한 생성형 AI 무작위 대조 시험]]은 중위값 이하 교사의 학생이 기반을 잃었음을(−0.129 SD) 발견했습니다.
 - **힌트 남용은 적은 학습과 상관됩니다.** [[lak2026-hint-button-unproductive-use|힌트 버튼 연구]]는 생산적이지 않게 사용된 힌트가 많을수록 학습이 적음과 상관함을 보여 줍니다.
 - **메타분석적 프로그래밍 성과는 허상입니다.** [[genai-meta-analysis-programming-learning|생성형 AI와 프로그래밍에 관한 메타분석]]은 생산성의 큰 향상을 발견하지만 유의미한 학습 성과는 없었습니다(g ≈ 0). 이는 과제 효율성과 지속적 학습을 분리합니다.
+
+- **대규모 [[adaptive-learning|적응 학습]]-CAL 시험에서의 정밀한 영(null) 결과.** 중국 농촌 초등학교 105곳의 학생 8,647명을 대상으로, AI 기반 적응형 프로그램은 짝지은 비적응형 버전 대비 −0.037 SD를 기록했고, 신뢰구간은 대략 +0.01 SD를 넘는 값을 배제했습니다. CAL이 전혀 없는 조건과 비교한 추정치는 −0.036 SD였으며, 기저 성취 삼분위 어디에서도 긍정적 효과는 나타나지 않았습니다. 다만 일반 CAL은 중간 삼분위 학생에게 완만한 향상을 냈습니다([[ma-ai-cal-rct-rural-china-2026|Ma et al., 2026]]).
 
 **조건적이고 혼합된 효과(맥락이 방향을 정한다):**
 - **설계가 결정적입니다.** 같은 부류의 도구도 구성 방식에 따라 강한 성과가 되거나 순 손해가 될 수 있습니다([[generative-ai-guardrails-harm-learning|Bastani, 2025]], [[stanford-evidence-base-ai-k12-2026|Walker (2026)]]).

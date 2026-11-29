@@ -11,11 +11,15 @@ ethics: [equity-in-ai-education]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/edtech-platform
-source_updated: "2026-11-14T08:32:58-05:00"
-updated: "2026-11-22T16:05:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
+updated: "2026-11-29T12:46:38-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-12"
@@ -78,6 +82,8 @@ connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tuto
 
 - **واجهة برمجة تطبيقات LMS تُحدّ ما تستطيع منصة مدمجة بالألعاب تقويمه.** لم يستطع نموذج تجريبي شديد التلعيب ولّد عالماً قابلاً للعب من محتوى Blackboard تصوير أسئلة اختيار من متعدد أو مفتوحة النهاية، لأن الرموز ذات النطاق الطالبي لم تُرجع محتوى أسئلة ولم تكن هناك نقطة نهاية لنشر الإجابات وقت التشغيل ([[hypergamification-game-engine-lms|Yusubov et al., 2026]]).
 - **العزل والكلفة متغيران تصميميان للمنصة.** يقترن VISMATIC حاويات بلا جذر — التي تمنع، بخلاف JupyterHub، الحركة الجانبية واختراق المضيف — بتتبُّع العمليات على مستوى واجهة البرمجة، مُشغِّلاً 19 طالباً و1,880 حدثاً مسجلاً على عقدة Raspberry Pi 5 واحدة مُقيَّمة لـ10 إلى 20 ([[vismatic-secure-sandbox-cs-education|Arroyo et al. (2026)]]).
+
+تستطيع المنصة أن تحكم متى وأين يقع العمل المُقوَّم، لا ما تُقيّمه فحسب: فـsaval.app مصمَّم للصفّ وحده، ويُطلق المدرّب رمز اختبار خاصًّا بالجلسة أثناء درس تعليمي مجدول. ومع منع النسخ واللصق وسجلات تدقيق قابلة للاستعلام بعد كل جلسة، يُزال سؤال النزاهة بغلاف التقديم لا يُجاب عنه بكاشف ([[durrani-gamified-pbl-unesco-assessment-2026|Durrani, 2026]]).
 
 ### المنصات الأصلية للذكاء الاصطناعي تُعيد تشكيل التعليم عبر الإنترنت
 

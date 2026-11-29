@@ -1,7 +1,7 @@
 ---
 title: Erkundungsbasiertes Lernen
 created: "2026-08-22T05:55:16-04:00"
-updated: "2026-11-18T18:50:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [active-learning, inquiry-based-learning, metacognition, problem-based-learning, scaffolding, self-regulated-learning]
@@ -9,10 +9,14 @@ technology: [generative-ai]
 discipline: [stem education]
 confidence: high
 translation_of: concepts/inquiry-based-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -62,7 +66,7 @@ Erkundungsbasiertes Lernen zentriert sich auf studierendengesteuerte Fragen und 
 
 Die fragengesteuerte, prozessfokussierte Struktur des IBL ist das natürliche Zuhause produktiver KI-Nutzung: Studierende lernen *mit* KI als Partnerin statt *von* ihr als Ersatz. Die Evidenz der Wissensbasis konvergiert auf eine Kernspannung — KI kann die Friktion von Informationsabruf und Formulierung von Fragen senken (und so [[cognitive-offloading|kognitive Last]] senken und tiefere [[reflection|Reflexion]] ermöglichen), riskiert aber ohne Designbegleitung Überabhängigkeit und das Umgehen höherer Kognition. Die Rolle der Facilitatorin, das Design der Gerüste und das explizite Lehren von Evaluationsfähigkeiten sind die Hebel, die entscheiden, ob KI Erkundung vertieft oder verdrängt.
 
-Eine Studie ersetzt die Facilitatorin, statt ein Werkzeug neben sie zu stellen. In einem vierwöchigen Pharmakologiekurs wurden 136 Medizinstudierende im zweiten Jahr zwischen facilitatorinnengeleiteter und KI-geleiteter problembasierter Lernarbeit aufgeteilt. Beide Arme gewannen signifikant in Prä-/Post-Multiple-Choice-Tests, und der Unterschied zwischen den Gruppen war nicht signifikant (p = 0,474), doch facilitatorinnengeleitete Gruppen punkteten höher beim kritischen Denken (14,75 gegenüber 13,09, p < 0,001) und bei der Rubrik zur [[group-work|Gruppenarbeit]] (26,51 gegenüber 24,74, p = 0,035) ([[facilitator-vs-ai-mediated-pbl-pharmacology-2026|Shetty und Rao, 2026]]). Erkundungsergebnisse teilen sich nach Art: Inhaltswissen überstand die Substitution, der Schlussfolgerungsprozess nicht — genau das heißt es, die Facilitatorin sei der Hebel.
+Eine Studie ersetzt die Facilitatorin, statt ein Werkzeug neben sie zu stellen. In einem vierwöchigen Pharmakologiekurs wurden 136 Medizinstudierende im zweiten Jahr zwischen facilitatorinnengeleiteter und KI-geleiteter problembasierter Lernarbeit aufgeteilt. Beide Arme gewannen signifikant in Prä-/Post-Multiple-Choice-Tests, und der Unterschied zwischen den Gruppen war nicht signifikant (p = 0,474), doch facilitatorinnengeleitete Gruppen punkteten höher beim kritischen Denken (14,75 gegenüber 13,09, p < 0,001) und bei der [[rubrics|Rubrik]] zur [[group-work|Gruppenarbeit]] (26,51 gegenüber 24,74, p = 0,035) ([[facilitator-vs-ai-mediated-pbl-pharmacology-2026|Shetty und Rao, 2026]]). Erkundungsergebnisse teilen sich nach Art: Inhaltswissen überstand die Substitution, der Schlussfolgerungsprozess nicht — genau das heißt es, die Facilitatorin sei der Hebel.
 
 ### Produktives Scheitern und Erkundung
 

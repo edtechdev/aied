@@ -1,7 +1,7 @@
 ---
 title: 工学教育
 created: "2026-10-10T22:58:15-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 assessment: [assessment]
@@ -12,10 +12,14 @@ audience: [learners, instructors, faculty developers]
 level: [higher ed]
 confidence: high
 translation_of: concepts/engineering-education
-source_updated: "2026-11-16T22:52:00-05:00"
+source_updated: "2026-11-19T13:45:26-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -47,6 +51,7 @@ connected_articles: [apostolakis-trusstutor-bench-statics-2026, mechanical-engin
 - **身体化され[[multimodal|マルチモーダル]]な評価：** [[multimodal-embodied-cognition-oral-explanations-2026|Morphew et al.]]は、コンピュータビジョンによるジェスチャー追跡と発話の[[llm|LLM]]分析とを統合するマルチモーダルな枠組みを開発し、工学部学生の統計学の概念的な理解を評価し、ジェスチャーが発話を超えた診断的な証拠を加え、ジェスチャーと発話の緊密な結合が整合した理解を示すことを示します。
 - **労働力の変容：** [[ai-engineering-computing-workforce-grey-literature-2026|Fletcher et al.]]は、AI と工学／計算機の労働力に関する米国のグレー文献を検討し、「二重の列車問題」（急速な変化対緊急の政策）を枠づけ、永続する AI コンピテンシー、[[ethics|倫理]]と[[governance|統治]]、そして新興の役割のためのスキルベースの認証を推奨します。
 - **学生の受容と依存：** [[tam-critical-use-genai-engineering-2026|Nguyen et al.]]は、*批判的な利用*で技術受容モデルを拡張し、工学／CS の学生が[[generative-ai|生成 AI]]を使おうとする意図をどう形成するか、そしてその意図が理解、評価、プログラミング、工学プロジェクトの課題にわたる依存をどう予測するかをモデル化します——理解に関わる課題では中程度で適切な依存と重度の利用が見られる一方、評価の執筆全体では限定的な利用が見られることを見出しました。[[socio-cognitive-genai-adoption-engineering-2026|Asag & Al Mamun]]は、TAM と[[technology-acceptance-model|UTAUT]]を統合してバングラデシュの工学部学生の受容をモデル化し、利用の分散の 64% を説明し、職務との関連性、結果の実証可能性、主観的規範を主要な推進力として強調します。
+- **習慣が人を置き換える：** 習慣は、意図ではなく、生成AIが利用可能になった後にフィリピンの工学部学生と教育者が人に助けを求める回数が減るかどうかを予測しました。そして、その置き換えを減らした唯一の構成概念は、アカデミックインテグリティへの懸念でした（[[habit-over-intention-genai-help-seeking-engineering-2026|Pao, Domingo & Bernardo, 2026]]）。
 - **[[prompt-engineering|プロンプトの方略]]が予測するのは、利用量ではなく成績である。** 128 人の 4 年次工学部学生のうち、AI クエリ効率と AI 駆動の問題解決が学業の成功の最強の予測変数であり、累積 GPA を統制した後も有意なままでした（[[isaza-chatgpt-engineering-prompting-2026|Isaza Dominguez et al. (2026)]]）。
 
 - **学生自身の比喩は道具が届くものを超える：** [[ai-engineering-education-balancing-act|Kudina (2026)]]は、100 人の工学部学生がライティングの支援、概念の明確化、コーディングで LLM を最も重視しながら、それを「神託」と「家庭教師」として捉えたことを見出しました——権威と[[personalized-learning|パーソナライズ]]は、確率的なテキスト生成器が供給できないものです。それは、学生がまだ構築途中である検証スキルに依存する「残酷な楽天主義」です。

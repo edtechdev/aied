@@ -6,12 +6,16 @@ technology: [generative-ai]
 discipline: [science education, stem education]
 confidence: medium
 created: "2026-10-10T22:53:44-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 translation_of: concepts/science-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -62,7 +66,7 @@ AIは、カスタマイズされた身体化された理科の計測器をつく
 
 ## AI採点と評価
 
-AI採点は、高リスクな仕事において急速に進歩しています。[[ai-grading-handwritten-physics-2026|Pathakら]]は、手書きの物理の評価(全国オリンピックとチーム選抜合宿を含む)のスキャンされたページ10,364枚を採点し、高い得点の相関(0.91–0.97)を達成し、人間の採点と同じ5人のチームを復元しました。詳細で物理に固有のルーブリックが与えられれば、AIは採点者の統制のもとで妥当な[[assessment-validity|第二の読み手]]および監査の道具として機能すると論じています。短答の自動マーキングには、より長くより基礎的なトランスフォーマーの系譜があります。[[auto-marking-short-answer-science-2026|Morleyらのスコーピングレビュー]]は21件の研究(2017年〜2024年初め)を対象に、BERT系のモデルが2021年まで短答の理科の問題の自動マーキングを支配し、2022年頃からプロンプティングによってGPTに基づくアプローチが採用されることを見出し、領域のデータ(教科書、ルーブリック、さらなる事前学習)で増強されたモデルが一貫してベースラインを上回ったこと、そして[[educational-measurement|信頼性]]、[[explainable-ai|説明可能性]]、[[bias-mitigation|公平性]]への未解決の脅威が、そのような自動マーカーを[[teacher-role|人間の採点者]]の代替ではなく補助として支持することを論じています。しかし[[omniphys-multimodal-physics-benchmark-2026|Chenら]]のOmniPhys[[benchmark|ベンチマーク]]は、マルチモーダルなLLMが複雑な推論と図の*生成*において依然として重大な隔たりを示すことを明らかにし、深い学問的な能力を定義する本物の、表象を多用する課題における[[automated-assessment|自動化]]された物理の評価を過度に信頼することを戒めています。化学の対応物は形式依存性を鋭くします。[[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros & Kortemeyer]]は、296人の学生の手書きの一般化学の期末試験をマルチモーダルな[[llm|大規模言語モデル（LLM）]]で採点し、文章と化学反応の答えについてはTAとの高い一致を見出した一方、作図と作図表については*無作為より劣る*パフォーマンスを示しました(背景の罫線がAIの視覚を惑わせる)。これは、理科における確実なAI採点が応答の形式によって選択的であり、図形的な項目については一様な「すべてを採点する」アプローチではなく[[human-in-the-loop-ai|人間の採点者]]への信頼に基づく差し戻しを要求するという証拠です。
+AI採点は、高リスクな仕事において急速に進歩しています。[[ai-grading-handwritten-physics-2026|Pathakら]]は、手書きの物理の評価(全国オリンピックとチーム選抜合宿を含む)のスキャンされたページ10,364枚を採点し、高い得点の相関(0.91–0.97)を達成し、人間の採点と同じ5人のチームを復元しました。詳細で物理に固有の[[rubrics|ルーブリック]]が与えられれば、AIは採点者の統制のもとで妥当な[[assessment-validity|第二の読み手]]および監査の道具として機能すると論じています。短答の自動マーキングには、より長くより基礎的なトランスフォーマーの系譜があります。[[auto-marking-short-answer-science-2026|Morleyらのスコーピングレビュー]]は21件の研究(2017年〜2024年初め)を対象に、BERT系のモデルが2021年まで短答の理科の問題の自動マーキングを支配し、2022年頃からプロンプティングによってGPTに基づくアプローチが採用されることを見出し、領域のデータ(教科書、ルーブリック、さらなる事前学習)で増強されたモデルが一貫してベースラインを上回ったこと、そして[[educational-measurement|信頼性]]、[[explainable-ai|説明可能性]]、[[bias-mitigation|公平性]]への未解決の脅威が、そのような自動マーカーを[[teacher-role|人間の採点者]]の代替ではなく補助として支持することを論じています。しかし[[omniphys-multimodal-physics-benchmark-2026|Chenら]]のOmniPhys[[benchmark|ベンチマーク]]は、マルチモーダルなLLMが複雑な推論と図の*生成*において依然として重大な隔たりを示すことを明らかにし、深い学問的な能力を定義する本物の、表象を多用する課題における[[automated-assessment|自動化]]された物理の評価を過度に信頼することを戒めています。化学の対応物は形式依存性を鋭くします。[[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros & Kortemeyer]]は、296人の学生の手書きの一般化学の期末試験をマルチモーダルな[[llm|大規模言語モデル（LLM）]]で採点し、文章と化学反応の答えについてはTAとの高い一致を見出した一方、作図と作図表については*無作為より劣る*パフォーマンスを示しました(背景の罫線がAIの視覚を惑わせる)。これは、理科における確実なAI採点が応答の形式によって選択的であり、図形的な項目については一様な「すべてを採点する」アプローチではなく[[human-in-the-loop-ai|人間の採点者]]への信頼に基づく差し戻しを要求するという証拠です。
 
 ## 教師の認識と批判的な見方
 

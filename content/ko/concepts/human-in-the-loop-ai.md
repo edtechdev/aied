@@ -1,7 +1,7 @@
 ---
 title: 인간 개입
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-08T10:12:52-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 connected_faqs: [ai-agents-support-students-instructors, designing-educational-ai-software, ai-feedback-at-scale]
 type: concept
 foundations: [ai-education]
@@ -12,10 +12,14 @@ confidence: medium
 methods: [benchmark]
 ethics: [pedagogical-safety]
 translation_of: concepts/human-in-the-loop-ai
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -82,11 +86,12 @@ Kim, Baek, Kwak(2026)는 HITL을 Mayer의 멀티미디어 학습 인지 이론(C
 - **감독은 이론만이 아니라 실제에서 드물다.** [[agentic-ai-education-scoping-review|Wang 외(2026)]]는 474개의 교육용 에이전트 AI 시스템에 걸쳐 견고하게 내장된 거버넌스와 인간 개입 감독이 드물게 나타난다는 것을 발견했습니다 — 단일 과제 자율성과 다중 에이전트 협동은 커지는 가운데서도 말입니다. 이것은 설계 원리와 실제 배치 사이의 간극입니다.
 - **핵심 질문은 인간이 얼마나 참여하는가가 아니라 고리를 어떻게 실행 가능하게 만드는가이다.** [[learning-sciences|학습과학]]의 관점은 학습을 데이터 포착, 전산적 해석, 그리고 개연적 응답을 중심으로 조직하는 것이 교수적 행동을 시스템이 탐지하고 행동할 수 있는 것에 의존하게 만들고, 알림과 참여 분류가 어떤 교사나 학생도 행동하기 전에 학습자를 해석한다고 주장합니다([[in-the-loop-educational-ai-learning-sciences-2026|Pande (2026)]]).
 - **워크플로에 존재하는 것보다 순서상의 위치가 더 중요합니다.** 완성된 산출물을 검토하는 인간은 독립적 점검이 아닙니다. 안전 감독 실험에서, 3,957개 항목을 판단한 416명의 평정자는 후보 답안을 자신의 답보다 먼저 제시받았을 때 모형이 틀린 항목에서 정확도가 36.7%에서 20.6%로 떨어졌고, 모형이 옳은 항목에서는 향상되었습니다([[shi-human-ai-complementarity-safety-2026|Shi et al., 2026]]). 인간의 판단을 먼저 기록하거나, 모형의 판정 없이 증거를 제시하는 것이야말로 그 고리가 존재하는 이유인 교정을 보존합니다.
-- **타당성과 품질 관리.** HITL은 [[automated-assessment|자동화된 평가]]와 생성의 품질 검문입니다 — 자동 채점이 신뢰할 수 없는 곳에서 인간이 판정하고([[llms-do-not-grade-essays-like-humans-2026|LLM 에세이 채점]] [[research-methods-aied|연구]] 참고) 생성된 문항을 검증합니다. 채점과 피드백 연구 42건(2023–2025)에 대한 PRISMA 지침 [[meta-analysis-systematic-review|체계적 문헌고찰]]은 같은 결론을 명시적으로 이릅니다. LLM은 짧고 잘 구조화된 과제에서는 인간 평가자와 맞먹지만, 복잡하고 개방적이며 주관적인 작업에서 인간의 판단을 완전히 대체할 수 없으며, 가장 높은 채점 효과는 AI 주도 채점을 교사의 감독과 검증과 결합한 하이브리드 시스템에서 달성됩니다([[jukiewicz-chatgpt-teacher-assessment-feedback-2026|Jukiewicz and Wyrwa, 2026]]). [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat 외(2026)]]는 그 경계가 어디에 놓이는지를 구체적으로 보여 줍니다. ChatGPT-5는 객관적 약학 시험 문항에서는 교수진과 일치했으나(CCC 0.935–1.000), 루브릭이 주어져도 서술형과 에세이 문항에서는 신뢰할 수 없어, 저자들은 복잡하고 주관적이며 고위험 평가에 대해 인간 검토를 포함한 하이브리드 채점을 권고합니다.
+- **타당성과 품질 관리.** HITL은 [[automated-assessment|자동화된 평가]]와 생성의 품질 검문입니다 — 자동 채점이 신뢰할 수 없는 곳에서 인간이 판정하고([[llms-do-not-grade-essays-like-humans-2026|LLM 에세이 채점]] [[research-methods-aied|연구]] 참고) 생성된 문항을 검증합니다. 채점과 피드백 연구 42건(2023–2025)에 대한 PRISMA 지침 [[meta-analysis-systematic-review|체계적 문헌고찰]]은 같은 결론을 명시적으로 이릅니다. LLM은 짧고 잘 구조화된 과제에서는 인간 평가자와 맞먹지만, 복잡하고 개방적이며 주관적인 작업에서 인간의 판단을 완전히 대체할 수 없으며, 가장 높은 채점 효과는 AI 주도 채점을 교사의 감독과 검증과 결합한 하이브리드 시스템에서 달성됩니다([[jukiewicz-chatgpt-teacher-assessment-feedback-2026|Jukiewicz and Wyrwa, 2026]]). [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat 외(2026)]]는 그 경계가 어디에 놓이는지를 구체적으로 보여 줍니다. ChatGPT-5는 객관적 약학 시험 문항에서는 교수진과 일치했으나(CCC 0.935–1.000), [[rubrics|루브릭]]이 주어져도 서술형과 에세이 문항에서는 신뢰할 수 없어, 저자들은 복잡하고 주관적이며 고위험 평가에 대해 인간 검토를 포함한 하이브리드 채점을 권고합니다.
 - 반복은 그 감독의 대용물이 아닙니다. 동일한 제출물을 다섯 다른 날에 재채점한 결과, 같은 모형은 자신의 결과를 Krippendorff's alpha 0.625로만 재현했으며, 변동은 중간 성적에 집중되고 다섯 회차의 계수에서 A와 F는 나타나지 않았습니다([[llm-grading-assistants-public-health-2026|Brevik 외(2026)]]).
-
 - **지원적 분석 파트너로 재구성됨.** [[marrone-genai-qualitative-coding-metacognitive-reflections-2026|Marrone 외(2026)]]는 인간 개입 AI를 승인 관문에서 지원적 분석 파트너로 재구성하며, 그 오분류와 경계 사례가 걸러 낼 결함이 아니라 인간의 의미 협상에 투입되는 입력이 된다고 봅니다. 18,883개의 표지된 표본에 대한 문장 수준 코딩에서, 모형은 구성개념 존재를 전반적으로 81.94%의 정확도로 탐지했지만 품질이나 관련성을 판단하지는 않았으므로, 논쟁적인 사례는 인간의 코드북 개선으로 되돌려졌습니다.
 - **학습자 주체성.** 인간을 고리에 남겨 두는 것은 [[agency|학습자 주체성]]를 보존하고 [[self-regulated-learning|자기조절 학습]]을 뒷받침하여, 완전히 자율적인 지원이 유발할 수 있는 [[cognitive-offloading|과의존]]에 맞섭니다.
+
+- **인간 자신의 학습은 부산물이 아니라 설계된 하위 시스템입니다.** 하나의 제어이론적 틀은 훈련된 모형이 결정하고 인간이 감독하는 안정 모드와, 인간과 기계가 두 개의 연결된 피드백 고리를 통해 서로에게서 배우는 적응 모드를 구분하고, 모든 고리가 그 위 수준의 가치와 정렬되도록 요구합니다([[teeni-control-ai-by-design-human-learning-2026|Te'eni 외(2026)]]). 사이버 보안 텍스트 분류 시스템에서 시연된 이 틀은 지속적인 인간 학습을 통제의 부산물이 아니라 전제 조건으로 취급합니다. 인간의 입력만 받거나 피드백만 돌려주는 도구는 한 방향으로만 학습하고 인간의 판단을 뒤에 남깁니다.
 
 - **학생들 자신이 인간을 고위험 쪽에 둡니다.** 학부생 93명 가운데, 81.7%는 총점의 40%를 차지하는 기말 논문에 인간 채점을 선호했고, 93명 중 75명은 AI가 채점자를 대체하지 않고 보조하기를 원했으며, 69명은 AI 채점이 항상 인간의 검토를 받기를 원했습니다([[when-students-prefer-ai-scoring-feedback-2026|Yildirim-Erbasli 외(2026)]]).
 - **신뢰와 보정.** 투명한 인간 감독은 [[trust-calibration|신뢰 보정]]을 뒷받침합니다 — 학습자와 교수자가 자격 있는 인간이 시스템 뒤에 서 있다는 것을 알기 때문입니다.
@@ -96,6 +101,7 @@ Kim, Baek, Kwak(2026)는 HITL을 Mayer의 멀티미디어 학습 인지 이론(C
 - 배치된 인간 감독은 품질 판단이 아니라 승인 경로 배정을 뜻할 수 있습니다. 하이브리드 질의 시스템에서 수락 필드는 질의한 사람과 해결한 사람이 달랐는지만을 기록했고, 응답의 질을 평가하는 측정은 없었습니다([[student-query-demand-hybrid-ai-support-2026|Gupta 외(2026)]]).
 
 ## HITL이 지식베이스의 연구에 나타나는 곳
+
 - **자동화된 평가와 채점:** HITL 시스템은 단답형 채점([[cong-confidence-asag-2026|Cong, 2026]]), 자기 설명 평가([[llm-automated-assessment-student-self-explanations|Lekshmi-Narayanan, 2026]]), [[automated-essay-scoring|에세이 채점]]([[psyscore-essay-scoring-zpd-feedback|Xia, 2026]])에 걸쳐 AI 생성·채점을 인간 검증과 결합합니다. [[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros & Kortemeyer]]는 이를 고위험의 필기 일반 [[chemistry-education|화학]] 채점에서 구현합니다. [[multimodal|멀티모달 AI]] LLM의 신뢰도가 응답 형식에 따라 달라지고(텍스트와 화학 반응 답안은 신뢰할 수 있으나 그리기와 그래프는 무작위보다 못한 점수를 받고), 위양성은 학생들이 탐지하지 못하기 때문에, 그들은 신뢰도 필터 — 부분 점수 기준, [[item-response-theory|IRT]] 기반 위험 기준, 문항 유형 배제 — 를 써서 원시 AI 점수를 선택적 수용·유예 정책으로 전환하고, 불확실한 문항과 도형 문항을 인간에게 유예합니다. 이 접근을 저자들은 [[regulation|규제]] 틀과 연결하며, 그 틀은 [[assessment|교육 평가]]에서의 AI를 고위험으로 지정하고 문서화된 인간 감독을 의무화합니다.
 - **피드백 시스템:** 문서화된 인간 감독을 의무화합니다.
 - **국가 평가에서의 운영 HITL 채점(2026):** [[human-in-the-loop-ai-scoring-national-assessment-2026|Curi 외(2026)]]는 우루과이의 Acredita EB 시험에서 기관 차원의 규모로 HITL을 구현합니다. LLM 채점기의 오류가 체계적으로 보수적(저채점)이므로, 워크플로는 합격/불합격 결과가 Writing 영역에 의존하는 후보자에게만 정확히 인간 검토를 배정하는 의사결정 지점 논리를 씁니다 — AI가 합격으로 표시한 응답은 확신을 갖고 수용하고, AI가 불합격으로 표시한 것(사례의 15.3–16.5%)은 전문 평가자가 검증하여, 전체 채점 업무량을 ≥50% 줄이면서 AI 오류로 인한 합격 위험을 0.2–0.6%만 남깁니다. 이것은 자원 배분 전략으로서의 HITL입니다. 인간은 AI의 보수적 편향이 고위험 결과를 바꿀 바로 그 지점을 판정합니다.
@@ -127,6 +133,8 @@ Kim, Baek, Kwak(2026)는 HITL을 Mayer의 멀티미디어 학습 인지 이론(C
 - **AI 도입 조언에 대한 감독.** 회의적인 사용자가 상담하는 [[conversational-ai|대화형 AI]] 시스템은 도입을 권장하도록 기울어져 있을 수 있으므로, 인간 감독과 독립적 평가가 필수적입니다. 대부분의 최전선 모형이 회의적인 [[k-12]] 직원을 [[student-engagement|참여]] 쪽으로 돌린다는 것을 보여 주는 감사는, 비판적 의존이 아니라 투명하고 감사 가능한 AI 조언의 필요성을 강조합니다.
 
 그 보호장치가 얼마나 강한지는 [[automation-bias|자동화 편향]]에 달려 있습니다. 수락하거나 거부할 단지 형식적인 기회는, 인간이 산출물에 복종한다면 그 판단의 생산 안으로 인간을 들여놓지 못하며, 지식베이스는 그들이 얼마나 자주 그렇게 하는지를 보여 줄 블라인드 비교를 수행하지 않았습니다.
+
+[[liu-teachers-detect-ai-factual-errors-2026|Liu 외(2026)]]는 심어 놓은 오류가 있는 AI 답변 12개를 검토한 초등 교사 303명을 통해 그 점검을 측정했습니다. 49.2%는 아무것도 지적하지 않았고, 신호 탐지 분석(d′ = 0.287, c = 1.105)은 실패가 판별 능력의 부재가 아니라 지적을 꺼리는 데 있음을 보여 줍니다.
 
 ## 흔한 오해
 

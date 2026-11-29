@@ -11,12 +11,16 @@ confidence: high
 discipline: [cs education, writing education]
 connected_concepts: [generative-ai, llm, prompt-engineering, cs-education, computational-thinking, writing-education, agentic-ai, human-ai-collaboration, ai-literacy, teacher-role, cognitive-offloading]
 connected_articles: [vibe-coding-writing-cs-achievement-2026, gaide-vibe-coding-k12-teachers, vibe-coding-programming-process-visualizer, caee-vibe-coding-simulation-development-engineering-education-2026, prompt-problems-nl-programming-mistakes, code-to-learn-genai-artifact-construction-2026, reshaping-cs-education-genai, flowcode-ai-creative-coding, zimmer-ai-intrapreneurship-faculty-innovation-2026, vibe-coding-design-diversity-2026, ho-invariant-core-faculty-development-2027, lin-teacher-vibe-coding-uncertainty-2026, parlant-teachers-as-makers-genai-2026]
-updated: "2026-11-24T16:52:31-05:00"
+updated: "2026-11-29T13:13:17-05:00"
 translation_of: "concepts/vibe-coding"
-source_updated: "2026-11-24T12:00:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-24"
@@ -59,9 +63,13 @@ ai_assist:
 - **מורים מתלמדים מסגרו באמצעות עקרונות פדגוגיים.** הפרויקטים שלהם בנו לעתים קרובות משהו חדש, עם הגברה (amplification) ב-9 מתוך 15 מקרים וטרנספורמציה ב-1.
 - **מומחים עבדו מבנית ולא על-ידי הנחיה חזקה יותר.** הם הריצו בדיקות יכולת צרות, שאלו את המודל שאלות הבהרה, פירקו את הארטיפקט למודולים בני-בדיקה, ואוטמטו בדיקות.
 
+- **ארטיפקטים שנבנו בידי מורים יכולים להיות תכנית הלימודים עצמה, ולא רק כלי עבורה.** מאמר עמדה מתעד חמישה ארטיפקטים דפדפניים ב[[open-source|קוד פתוח]] שנבנו עם AI לפילוסופיה, משפטים, פיזיקה ומתמטיקה, וטוען שחיזוי בתוספת הסבר — ולא מניפולציה בלבד — הוא מה שמוכיח הבנה ([[parlant-teachers-as-makers-genai-2026|Parlant, 2026]]).
+
 זרימות העבודה הללו התפצלו משום שכל קבוצה הביאה בסיס ידע אחר, לא משום שלקבוצה אחת היה חסר מיומנות. לכן על הכשרת מורים לשלב מומחיות פדגוגית, הקשרית וטכנית במקום להכשיר מיומנות הנחיה בלבד.
 
 **כתיבה היא מהלך הערכה, לא רק סיפור גישה.** [[ho-invariant-core-faculty-development-2027|Ho (2026)]] מסיק את המסקנה: אם ארטיפקטים כבר אינם מעידים על החשיבה שהיו אמורים לעורר, על ההערכה לתפוס את התהליך, וראיות תהליך דורשות תצפית ממושכת שלא ניתן לספק עם מגבלות-הסגל. כלי שבנה מורה יכול לשאת את ההחלטות הפדגוגיות, הפיגום והעידוד שמוצר נרכש לא ישא, ובכך מחזיר את שיפוט העיצוב למרצה ששופט את הלמידה.
+
+קהילת עיסוק בת שישה חודשים, ולא הכלי, הייתה ההתערבות עבור שמונה מורי בית ספר יסודי: חמישה חברים מייסדים שהצטרפו ראשונים ושלושה חברים נוספים שהצטרפו בהזמנת עמיתים. השינוי שהמחברים מתארים הוא של זהות ולא של טכניקה — מ"אוצר" ל"יוצר" — וההתקדמות הנראית לעין הסתירה עבודת תיקון כבדה, כאשר מורה אחת תיקנה את היישום שלה יותר מ-100 פעמים בעודו נראה ללא שינוי ([[noh-curators-creators-vibe-coding-cop-2026|Noh, 2026]]).
 
 ## הומוגניזציה של עיצוב: גישה ללא גיוון
 

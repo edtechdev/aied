@@ -2,17 +2,21 @@
 connected_resources: [mglearn]
 title: बहुभाषी अधिगम
 created: "2026-08-19T09:55:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:13:17-05:00"
 type: concept
 technology: [llm]
 ethics: [culturally-relevant-pedagogy, digital-divide, equity-in-ai-education, global-south, inclusive-learning, multilingual-learning]
 discipline: [language learning]
 confidence: medium
 translation_of: concepts/multilingual-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -54,6 +58,8 @@ connected_articles: [ai-scoring-language-bias-physics, bilingual-llm-lecture-com
 ## न्याय और शिक्षाशास्त्र
 
 बहुभाषी एआई को अनुवाद से आगे बढ़कर [[culturally-relevant-pedagogy|सांस्कृतिक रूप से प्रासंगिक शिक्षाशास्त्र]] को प्रतिबिंबित करना चाहिए — ऐसी सामग्री बनाना जो भाषाई और संदर्भगत रूप से उपयुक्त हो। [[llm-cultural-relevance-k12|के-12 में एलएलएम सांस्कृतिक प्रासंगिकता]] और [[scaffolding-critical-engagement-genai-minority-students|अल्पसंख्यक छात्रों में जनरेटिव एआई के साथ महत्वपूर्ण संलापन]] के अध्ययन दर्शाते हैं कि भाषाई और सांस्कृतिक संरेखण यह निर्धारित करता है कि छात्र वास्तव में लाभान्वित होते हैं या नहीं। संबोधित न किए जाने पर, एआई में एकभाषी पूर्वाग्रह [[digital-divide|डिजिटल विभाजन]] को गहरा करते हैं और [[global-south|वैश्विक दक्षिण]] भर में [[equity-in-ai-education|न्याय]] को कमजोर करते हैं।
+
+28 ऑस्ट्रेलियाई विश्वविद्यालयों के शिक्षा-संबंधी AI सिद्धांतों के एक ऑडिट में पाया गया कि उन 28 में से कोई भी गैर-अंग्रेज़ी-भाषी पृष्ठभूमि वाले विद्यार्थियों को संबोधित नहीं करता। भाषा का एकमात्र उल्लेख एडिथ कॉवन में एक अनुमत उपयोग और बॉन्ड में AI अनुवाद पर प्रतिबंध था, जो इस प्रश्न को संस्थागत सिद्धांत के बजाय व्यक्तिगत पाठ्यक्रमों पर छोड़ देता है ([[gu-cultural-sensitivity-ai-principles-2026|Gu, 2026]])।
 
 ट्रांसलेग्वेजिंग एक उपलब्धता है जो जनरेटिव [[conversational-ai|चैटबॉट]] जोड़ते हैं और पहले के भाषा उपकरणों में नहीं थी। 24 अध्ययनों की [[meta-analysis-systematic-review|व्यवस्थित समीक्षा]] में, शिक्षार्थियों ने अपनी भाषा में संदर्भित वाक्यांश और व्याख्याएँ लक्ष्य भाषा में पुल के रूप में माँगीं, समीक्षक इस उपयोग को पुनः पैकेज किए गए रूप के बजाय नई उप-क्षमता के रूप में वर्गीकृत करते हैं ([[genai-chatbots-language-learning-affordances-review-2026|Lopez और Arabadzhy (2026)]])।
 

@@ -10,11 +10,15 @@ confidence: high
 institutions: [educational-policy-ai, regulation]
 connected_resources: [code-viva, fpds-apps-and-resources, institutional-ai-readiness-pack, process-feedback, student-guide-to-ai, ai-infused-assignment-playbook, designing-university-assessment-ai-2027]
 translation_of: concepts/academic-integrity
-source_updated: "2026-11-24T18:30:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_note: "*Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -155,6 +159,8 @@ Treći put smješten je između otkrivanja i preoblikovanja. [[akcapinar-ai-chea
 Davanje olovke studentima proizvodi strožu granicu od nametanja iste. [[rodak-hire-ai-future-focused-literacy-2026|Rodak (2026.)]] dao je 72 studenta u tri odjeljenja obveznog preddiplomskog kolegija poslovnog pisanja da zajedno napišu politiku kolegija o umjetnoj inteligenciji, a zatim i opis posla za imenovanog pomoćnika. Svaki popis isključio je neobjavljeno kopiranje i lijepljenje, prepuštanje zadataka pomoćniku i izvore koje je umjetna inteligencija izmislila, dok je 81 % angažirao pomoćnika za pitanja za vježbu i lekturu. Te se granice čitaju kao autorstvo, a ne kao usklađenost, i pretvaraju „smijem li koristiti UI“ u „je li to unutar posla“.
 
 **Uokvirivanje čestitosti ima i bihevioralnu dividendi.** [[habit-over-intention-genai-help-seeking-engineering-2026|Pao i sur., 2026]] otkrili su da je briga o akademskoj čestitosti jedini konstrukt koji je smanjio zamjenu traženja pomoći ljudi generativnom umjetnom inteligencijom kod filipinskih studenata inženjerstva, pa edukativni okvir čestitosti čuva ljudsku potporu koju zabrana ostavlja netaknutom.
+
+Pomak oduzima edukatorima vrijeme: preustroj jednog preddiplomskog kolegija iz informacijskih i komunikacijskih tehnologija oko kratkih tjednih online kvizova, predaje nacrta i usmenog izlaganja u 11. tjednu proizveo je znatno povećanje nastavničkog opterećenja. Autori to povećanje tretiraju kao namjerno, a ne slučajno, pritisak koji je njime ublažen nazivaju umorom od umjetne inteligencije te taj umor čitaju kao simptom procjene s visokim ulozima usmjerene na rezultat, a ne kao simptom alata ([[galea-ai-fatigue-compassionate-practice-2026|Galea, 2026.]]).
 
 ## Veze
 

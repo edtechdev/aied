@@ -1,7 +1,7 @@
 ---
 title: "इंटेलिजेंट ट्यूटरिंग"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-20T04:25:00-05:00"
+updated: "2026-11-29T13:13:17-05:00"
 type: concept
 pedagogy: [scaffolding]
 technology: [adaptive-learning, intelligent-tutoring, knowledge-tracing, student-modeling]
@@ -12,10 +12,14 @@ confidence: high
 connected_faqs: [ai-agents-support-students-instructors, developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works, making-simulated-students-behave-like-learners]
 connected_resources: [deeptutor, openmaic, learnharness, ai-tutor-pro-teaching-assistant-pro]
 translation_of: concepts/intelligent-tutoring
-source_updated: "2026-11-17T09:26:00-05:00"
+source_updated: "2026-11-25T09:35:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -54,6 +58,8 @@ AI ट्यूटरिंग में कृत्रिम बुद्ध�
 ## ITS बनाम LLM-आधारित ट्यूटरिंग
 
 [[llm|LLM]] के उदय ने ट्यूटरिंग के क्षेत्र में एक उत्पादक तनाव पैदा किया है। पारंपरिक इंटेलिजेंट ट्यूटरिंग सिस्टम (ITS) सटीकता और पारदर्शिता प्रदान करते हैं — आप ठीक-ठीक जानते हैं कि सिस्टम ने कोई विशेष निर्णय क्यों लिया — लेकिन लचीलेपन की कमी है। LLM ट्यूटर स्वाभाविक संवाद और व्यापक ज्ञान प्रदान करते हैं लेकिन भ्रम कर सकते हैं, अति-स्कैफोल्ड कर सकते हैं, या सीखने को पूरी तरह दरकिनार कर सकते हैं। आधुनिक [[research-methods-aied|अनुसंधान]] तेज़ी से **संकर दृष्टिकोणों** की खोज कर रहा है जो संरचित ITS घटकों को LLM की लचीलेपन के साथ जोड़ते हैं। [[reddig-maclellan-personalized-feedback-llm-2026|Reddig, Arora & MacLellan (2025)]] इसे Apprentice Tutor कॉलेज बीजगणित ITS में ठोस रूप से प्रदर्शित करते हैं: प्रॉम्प्ट के भीतर ट्यूटर के इंटरफ़ेस संरचना और बेज़ियन [[knowledge-tracing|ज्ञान अनुरेखण]] कौशल अनुमानों को GPT-4 को देने से गुणनखंडन पर तार्किक-त्रुटि निदान 40% से 81% तक बढ़ा (और समग्र त्रुटि पहचान 87.8% तक) और ~66% त्रुटि-लक्षित संकेत उत्पन्न हुए — यह प्रत्यक्ष साक्ष्य है कि किसी LLM को ITS के संरचित ढाँचे में एम्बेड करने से जनरेशन आधारभूत होता है, भ्रमपूर्ण निदान कम होते हैं, और संदर्भ-जागरूक सुधारात्मक फीडबैक मिलता है, हालाँकि लगभग एक-तिहाई संकेत अभी भी बहुत सामान्य, गलत, या उत्तर-प्रकट करने वाले रहे।
+
+गार्डरेल आमतौर पर गलत इकाई पर अंशांकित होते हैं। [[muttineni-llm-tutor-cross-session-leakage-2026|Muttineni एट अल. (2026)]] दिखाते हैं कि प्रति-मोड़ और प्रति-सत्र जाँचें पुनः-क्रमांकित अभ्यास-संस्करण को पूरा हल दे देती हैं, क्योंकि उसमें निर्धारित समस्या का कोई भी मान नहीं आता; इसके बजाय उत्तर की टाइप की गई हल-संरचना से, प्रति शिक्षार्थी और सत्रों के पार मिलान करने से वह रिसाव 86% और 82% घटा, जबकि ईमानदार पूर्णता 98% पर बनी रही।
 
 मॉडल में शिक्षण-पद्धति को प्रशिक्षित करना उसे प्रॉम्प्ट करने से एक अलग मार्ग है: LearnLM ने जेमिनी के [[llm-training-and-fine-tuning|पोस्ट-ट्रेनिंग]] में शैक्षणिक डेटा मिश्रित किया, और शिक्षा विशेषज्ञों ने इसे GPT-4o (+31%), Claude 3.5 Sonnet (+11%) और बेस जेमिनी 1.5 प्रो (+13%) के सापेक्ष प्राथमिकता दी — और, क्योंकि इसे बाद में फाइन-ट्यून करने के बजाय सह-प्रशिक्षित किया गया था, यह लाभ भविष्य के बेस-मॉडल रिलीज़ में भी बने रहते हैं ([[learnlm-improving-gemini-learning|LearnLM टीम (2025)]]).
 

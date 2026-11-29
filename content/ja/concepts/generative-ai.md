@@ -1,17 +1,21 @@
 ---
 title: 生成AI
 created: "2026-10-10T22:31:13-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 technology: [intelligent-tutoring, llm, prompt-engineering, rag]
 ethics: [hallucination-risk]
 confidence: high
 translation_of: concepts/generative-ai
-source_updated: "2026-11-16T22:52:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -39,9 +43,9 @@ connected_articles: [genai-learning-motivation-meta-analysis-2026, typology-gene
 
 - **内容生成：** [[llm|LLM]]は教材、例、そして説明を創り出せます。[[book-level-synthetic-textbook-organization|合成された教科書]]、[[courseblueprint-adaptive-video-generation|適応的な動画]]、そして[[ai-generated-instructional-videos-computing-ed|解説動画]]は、教育的な内容生成の幅を示しています。
 - **プラットフォームと言語に依存する授業計画の草案。** AIが生成した理科の授業計画に関する専門家による[[ai-ed-evaluation|AIの評価]]は、内容の品質が一様でも中立的でもないことを示しています。[[karaismailoglu-ai-lesson-plans-science-experts-2026|Karaismailoglu, Surmeli, Yildirim（2026）]]は、11人の[[science-education|理科教育]]専門家に、ChatGPT-4と教育に焦点を当てた道具（Teacher's Buddy）とを、六年生の工学に基づく設計学習（Engineering Design-Based Learning）の段階に対して評定させました。教育に焦点を当てたプラットフォームは、八つの品質基準のすべてで汎用のものを上回りましたが、11人中7人の専門家はなお計画を「修正すれば適用可能」と評するにとどめました。両プラットフォームは、トルコのメルスン向けに地域化を求められたときでさえ、トルコ語のプロンプトよりも英語のプロンプトから教育学的により豊かな産出を生成しました — これは、プロンプトの言語が教材の品質を形づくるという[[digital-divide|デジタル的な公平性]]上の懸念です。
-- **チューリングと対話：** [[intelligent-tutoring|AIチューター・システム]]は対話的な指導に生成AIを用います。[[socratic-method|ソクラテス式の対話]]と[[golrang-propact-pair-programming-2026|協働的なチューリング]]は、[[pedagogy|教育学的]]な相互作用のために生成的な能力を活用します。
+- **チュータリングと対話：** [[intelligent-tutoring|AIチューター・システム]]は対話的な指導に生成AIを用います。[[socratic-method|ソクラテス式の対話]]と[[golrang-propact-pair-programming-2026|協働的なチュータリング]]は、[[pedagogy|教育学的]]な相互作用のために生成的な能力を活用します。
 - **模擬患者と事例の一貫性。** MeduAI-SPプラットフォームからの4,815件の学生とAIのやり取りに複数の専門家が注釈を付けたコーパス（[[ai-standardized-patient-scaffolding-medical-2026|Yang et al.（2026）]]）は、LLMが生成した標準化された患者の応答のうち明確な忠実性の問題を含んでいたのは約0.68%のみであり、段階的な開示は患者のメッセージの約99.3%で臨床的に適切と評されたことを見出しました。これは、生成AIの模擬患者が、構造化されたYAMLによるスクリプティング（qwen-max）の下で、事例の一貫性と探求に依存して時期尚早でない開示を保てるという主張を支えます。それによって、もっともらしさの実演のためだけではなく、成果の研究のための十分に安定した環境になります — そのシステムは学習中に診断と[[summative-assessment|総括的な]]評定を意図的に控えていました。
-- **評価：** [[automated-essay-scoring|エッセイの採点]]、[[automated-assessment|自動採点]]、そして[[formative-assessment|形成的評価]]はますます生成的モデルに依拠しています。[[benchmark|ベンチマーク]]は開かれた課題についてこの移行を裏づけます。[[pecuchova-automated-grading-open-ended-genai-2026|Pecuchova, Benko & Drlik（2025）]]は、文脈に敏感な生成AIモデル（人間の評定者とほぼ完全な一致に達したGPTo1）が、開放式の学生の応答の採点において、硬直した参照の照合に依拠し、有効だが言い回しの異なる答えを誤分類していた初期の文埋め込みのアプローチを大きく上回ったことを見出しました。[[olvet-genai-scoring-open-ended-medical-2026|Olvet et al.（2026）]]はこれを、正式な臨床実習前の[[medical-education|医学]]教育にまで広げました。そこではGPT-4による開放式の問いの採点が、教員との実質的からほぼ完全な評定者間一致（重み付けカッパは最大0.94）に達しました — ただし、人間が三巡にわたってルーブリックを反復的に精緻化し、食い違いを仲裁するためにループにとどまった後に限られました — 一方、最も合成的で総括的なルーブリックの問いは、中程度（κw = 0.54）にとどまりました。これは、生成的な評価の信頼性が、生のモデルと同じくらい、人間によるルーブリックの設計と誤りのパターンの分析によって形づくられるという証拠です。しかし同じ流暢さは、課題の型を越えて一般化しません。[[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat et al.（2026）]]は、ChatGPT-5が客観的な薬学の試験問題では人間の教員と一致した一方（CCC 0.935〜1.000）、短答式（≈0）やエッセイ（0.341〜0.854）の問題では一致せず、構造化されたルーブリックもその隔たりを確実に閉じなかったことを見出しました。
+- **評価：** [[automated-essay-scoring|エッセイの採点]]、[[automated-assessment|自動採点]]、そして[[formative-assessment|形成的評価]]はますます生成的モデルに依拠しています。[[benchmark|ベンチマーク]]は開かれた課題についてこの移行を裏づけます。[[pecuchova-automated-grading-open-ended-genai-2026|Pecuchova, Benko & Drlik（2025）]]は、文脈に敏感な生成AIモデル（人間の評定者とほぼ完全な一致に達したGPTo1）が、開放式の学生の応答の採点において、硬直した参照の照合に依拠し、有効だが言い回しの異なる答えを誤分類していた初期の文埋め込みのアプローチを大きく上回ったことを見出しました。[[olvet-genai-scoring-open-ended-medical-2026|Olvet et al.（2026）]]はこれを、正式な臨床実習前の[[medical-education|医学]]教育にまで広げました。そこではGPT-4による開放式の問いの採点が、教員との実質的からほぼ完全な評定者間一致（重み付けカッパは最大0.94）に達しました — ただし、人間が三巡にわたって[[rubrics|ルーブリック]]を反復的に精緻化し、食い違いを仲裁するためにループにとどまった後に限られました — 一方、最も合成的で総括的なルーブリックの問いは、中程度（κw = 0.54）にとどまりました。これは、生成的な評価の信頼性が、生のモデルと同じくらい、人間によるルーブリックの設計と誤りのパターンの分析によって形づくられるという証拠です。しかし同じ流暢さは、課題の型を越えて一般化しません。[[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat et al.（2026）]]は、薬学教育でも同じパターンを報告しています。客観的な問題では人間の教員の判断とほぼ完全に一致しましたが、短答式やエッセイの問題ではそれに遠く及びませんでした。
 - **リスク：** [[hallucination-risk|幻覚]]、[[cognitive-offloading|過度の依存]]、[[cognitive-offloading|認知的オフローディング]]、そして[[academic-integrity|学術的インテグリティ]]についての懸念は、生成AIの流暢さと[[accessibility|アクセシビリティ]]から具体的に生じます。
 
 - **産出の品質を超えた学習の安全性の問題。** [[ssail-safe-sound-ai-learning-2026|Rahimi（2026）]]は、生成AIが学習者の仕事の品質を高めながら、彼らが行う必要のある認知的作業を代わりに行い得ると論じ、安全性は正確さ、バイアス、あるいはプライバシーではなく、人間の発達の軌道 — 能力を守る学習の安全性と、その発達を支える学習の健全性 — において判断されるべきだとします。
@@ -64,7 +68,7 @@ connected_articles: [genai-learning-motivation-meta-analysis-2026, typology-gene
 
 これらの中心的な筋に加えて、最近の研究は[[governance|制度的]]なもの、相互作用的なもの、そして領域の文脈にわたって証拠基盤を広げています。Qin（2026）は、嶺南大学がデジタルなリベラルアーツの変革の一部として、すべての学部生に生成AIのリテラシーを制度化した様子を記録しています。ChangとLi（2026）は、学生とAIの対話が領域に結びついた認知的な[[student-engagement|関与]]を符号化し、プロンプトの約62%が高次の認知的負荷を反映していることを示しています。Netoと同僚（2026）は、シナリオに基づく医療教育における生成AIを[[meta-analysis-systematic-review|体系的にレビュー]]し、[[prompt-engineering|プロンプト設計]]は指導の仕様として機能するが、指導のフレームワークと整合させられることは稀（34.8%）で、再現可能な詳細で報告されることも稀（34.8%）であることを見出しました。生成AIはまた、練習に基づく[[teacher-education|教員養成]]のための学習者の役割演技のシミュレーションも動かします。[[zhuang-zhang-chatgpt-math-teacher-education-2026|ZhuangとZhang（2025）]]は*Student GPT* — 比の推論に関するよくある[[misconceptions|AIに関する誤概念]]を持つ[[k-12|中学生]]を模倣した、特別に作ったChatGPTチャットボット — を構築し、教員養成課程の数学の教員に、学生の思考を診断することについての手頃で内容に即した練習を与えました。これは、プロンプト設計（文献に基づくプロンプトが狙いとした概念的な誤りを確実に引き出した。0.98対0.40）が、既製品の生成的モデルを有用な教育学的な人格へと導けるという証拠です。
 
-地方の資源の乏しい地区にいる8人の現職の教師を対象とした、生成AIが導く数学の専門能力開発の事例研究では、[[bicer-genai-pd-math-creativity-2026|Bicerら(2026)]]が、数学的な[[creativity|創造性]]、内容の知識、教授学的な内容の知識を、10のモジュールにわたる相互に関連した推論として関与させ、漸進的な足場の撤去とシミュレートされた学生の推論を評価しています。彼らが報告するのは関与のパターンであり、測定された伸びではありません。
+地方の資源の乏しい地区にいる8人の現職の教師を対象とした、生成AIが導く数学の専門能力開発の事例研究では、[[bicer-genai-pd-math-creativity-2026|Bicerら(2026)]]が、数学的な[[creativity|創造性]]、内容の知識、教授学的な内容の知識を、10のモジュールにわたる相互に関連した推論として関与させ、漸進的な足場の撤去とシミュレートされた学生の推論を評価しています。彼らが報告するのは関与のパターンであり、測定された伸びではありません。 博士課程版では、生成AIを単独のワークショップとしてではなく、研究と教育を統合した一つの連続した営みに埋め込みます。大学教員でもある34人のキューバの博士課程候補者のうち、4分の3が少なくとも3週間にわたり文書化された科目の再設計を維持しましたが、自己報告に基づく設計のため、能力の伸びをそれに帰属させることはできません（[[idea-model-doctoral-education-genai-2026|Padrón Alvarez & Estrada Molina, 2026]]）。
 
 [[li-language-educators-genai-review-2026|言語の教育者に関するシステマティックレビュー]]（Li et al. 2026）は、教育者が生成AIを、授業計画、教材の作成、そして作文の支援といった準備のための内容の仕事に最も高く評価する一方、生の教室での利用にはためらい、懸念は[[academic-integrity|学問的な誠実性]]（盗作と[[assessment-validity|評価の妥当性]]）、職業上の置き換え、そして技術ストレスを中心とすることを見出しています。採用は、専門的なアイデンティティ、教育学的、技術的、制度的、そして誠実性の要因によって形づくられ、能力の欠如はエピステーメー、テクネー、そしてプロネーシスに写像されます。
 

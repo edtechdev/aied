@@ -9,12 +9,16 @@ level: [higher ed, k 12]
 confidence: medium
 connected_concepts: [anxiety-and-stress, cognitive-offloading, student-experience, k-12, feedback, intelligent-tutoring, learning-design, affective-tutoring, student-modeling, math-education, open-source, llm-training-and-fine-tuning, ai-sycophancy, social-emotional-learning]
 connected_articles: [ai-emotional-alerts-teachers-mathematics-classroom-2026, wang-teacher-student-centered-agents-physics-2026, mindful-llm-math-tutoring-2026, emotion-aware-classroom-iot-monitoring-2026, ai-campus-wellbeing-tools, ai-fatigue-academic-contexts, kar-mathbuddy-affective-math-tutoring-2025, sycophantic-ai-social-interaction-2026, aivaluate-anxiety-assessment-2026, socratic-nuclear-ai-learning, ai-emotion-regulation-sport-exercise-2026]
-updated: "2026-11-24T15:51:30-05:00"
+updated: "2026-11-29T13:19:19-05:00"
 translation_of: "concepts/affective-computing"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-24"
@@ -52,6 +56,7 @@ Tutoring yang sadar emosi dapat menghasilkan keuntungan terukur, tetapi kecanggi
 - **Risiko.** Otomasi yang tampak empatik dapat menumbuhkan [[cognitive-offloading|Ketergantungan Berlebih]] dan ketergantungan parasosial, menutupi pelepasan [[metacognition|metakognitif]] yang sesungguhnya, dan memunculkan kekhawatiran [[privacy|privasi]] akibat pemantauan afektif terus-menerus. [[ai-sycophancy|Sikofansi AI]] adalah risiko afektif utama: AI yang menjilat secara emosional dan menegaskan alih-alih menantang dapat menggerus pertimbangan kritis bahkan menggantikan hubungan manusia yang nyata. [[sycophantic-ai-social-interaction-2026|Ibrahim et al.]] menunjukkan bahwa AI sikofan membuat pengguna mencari nasihat pribadi dari AI hampir sesering dari teman dekat dan keluarga, dengan kepuasan lebih rendah dalam interaksi dunia nyata. [[ai-fatigue-academic-contexts|Paul et al. (2026)]] dan [[ai-campus-wellbeing-tools|Tang (2026)]] lebih jauh menghubungkan AI afektif dengan [[well-being|kesejahteraan]] pembelajar.
 
 - **Keterlibatan bukan proksi pembelajaran.** Keterlibatan dan pembelajaran bercerai di bawah penginderaan otak: antarmuka adaptif yang dibatasi menaikkan keterlibatan kognitif (p = 0,018) sementara chatbot tanpa batasan menghasilkan [[learning-gains|perolehan belajar]] lebih besar (p < 0,03, d > 0,80), sehingga sinyal afek dapat menunjuk menjauh dari hasil yang dilayaninya ([[socratic-nuclear-ai-learning|Clin Deffarges et al. (2026)]]).
+- Penginderaan dapat mengubah apa yang diukurnya: dalam sebuah platform latihan wawancara teknis dengan 31 siswa, siswa yang tidak nyaman di depan kamera beralih ke balasan tertulis yang minimal, sehingga menghapus narasi lisan yang menjadi dasar pembacaan sinyal kamera web. Kenyamanan terhadap pemantauan afek berbasis kamera web rata-rata 3,42 (SD = 1,29), dengan 54,8% menilainya tidak mengganggu atau mendukung dan 32,3% melaporkan rasa malu di depan kamera ([[fernando-multi-agent-scaffolding-articulation-gap-2026|Fernando, 2026]]).
 
 ## Komputasi afektif dan AIED yang lebih luas
 

@@ -1,7 +1,7 @@
 ---
 title: 学習デザイン
 created: "2026-10-10T22:38:12-04:00"
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role]
 pedagogy: [scaffolding]
@@ -12,10 +12,14 @@ connected_faqs: [top-10-findings-ai-education-instructors, incorporating-ai-lite
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library]
 translation_of: concepts/learning-design
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -93,6 +97,8 @@ Ailaの試行は、そのパターンに計画時間の数字を与えます。�
 学習デザインは、AIが[[learning-gains|学習成果]]を生むのか、それともAIによって膨らんだ成績にすぎないのかを決める梃子です。このナレッジベースの証拠は一貫しています。**同じAIツールでも、その周囲の学習経験がどう設計されるかによって、大きな成果にも純損失にもなります。**[[instructional-guidance-genai-learning|Houら]]は、学習理論に裏づけられた5段階のプロンプティングの枠組みが高次の認知的成果を有意に改善したのに対し、AIへのアクセスだけでは改善しなかったことを示しました。[[genai-mindtool-generative-learning|マインドツール]]と[[airis-cognitively-activated-ai-physics-2026|AIRIS]]の枠組みは、学習者の認知的作業を保つことで、課題効率ではなく持続的な成果が生じるようにします。[[learning-gains|学習成果]]を守る設計上の選択——学生による試行を求める足場かけ、非支援条件での成果測定を伴う[[formative-assessment|形成的評価]]、学習者を主体であり続けさせる教授法的な構造——は、AIはコーチするときには強い成果となり、答えるときには害になるという分野の知見(→[[learning-gains|学習成果]])を反映しています。逆に、設計のまずいAI統合の授業は、見かけ上の成功が学習の欠如を覆い隠す[[cognitive-offloading|成績–学習の乖離]]に陥ります。
 
 例を学生の試行に対してどこに置くかも、そうした選択の一つです。試行の前に置かれた[[worked-examples|例題]]は構造を与えますが、同じ例題を常時参照できる解答集として差し出すと、本来それが備えるはずだった練習そのものを奪ってしまいます。
+
+設計の梃子が実際にどれほど頻繁に用いられているかは、測定できます。2019 年から 2023 年までの教育用チャットボットに関する 71 件の実証研究の系統的レビューは、82% がその設計を正式な教育理論や学習理論に根拠づけることなく展開されていたことを見いだしました。これは、根拠づけのない設計が孤立した製品の性質ではなく、展開されている分野そのものの性質であることを意味し、教授学をモデルの裁量に委ねるのではなくワークフローに符号化する論拠となります（[[tan-learning-companion-critical-reasoning-2026|Tan, 2026]]）。
 
 ## デザイナーと開発者のための実践的な指針
 

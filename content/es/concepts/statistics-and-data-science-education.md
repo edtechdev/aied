@@ -8,12 +8,16 @@ assessment: [assessment-validity]
 discipline: [statistics and data science education]
 confidence: medium
 created: "2026-10-26T21:38:51-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 translation_of: concepts/statistics-and-data-science-education
-source_updated: "2026-11-21T05:39:02-05:00"
+source_updated: "2026-11-29T08:30:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -60,6 +64,8 @@ La frontera no es nítida en los bordes. La programación estadística se sitúa
 ## Los artefactos generados y la cuestión de la validez
 
 La evidencia más incisiva de esta línea es una auditoría de validez de constructo de la práctica de [[retrieval-spacing-interleaving|recuperación]] generada por LLM en tres cursos de ciencia de datos ([[student-llm-use-ai-question-difficulty-data-science-2026|An y Wang, 2026]]). A lo largo de un estudio de 10 semanas, las etiquetas Fácil, Medio y Difícil del modelo siguieron casi a la perfección los niveles de Bloom que había generado junto a las preguntas, y no guardaron relación esencial con el desempeño real del estudiantado en ellas. Las etiquetas describían el formato de las preguntas, no su dificultad, lo que convierte la [[assessment-validity|validez]] en la preocupación operativa: los metadatos de los ítems generados tienen que calibrarse contra los datos de respuesta del estudiantado antes de que un docente confíe en ellos, y la estructura correlacional que los hace *parecer* coherentes la genera el mismo modelo en el mismo paso. El mismo estudio encontró que el estudiantado usaba mucho los [[llm|LLM]] para depurar y para preguntas de concepto y declaraba una satisfacción alta, mientras su beneficio percibido de aprendizaje profundo disminuía a lo largo del semestre: satisfacción y aprendizaje separándose en la misma aula.
+
+Zou, Oliveira y Chee añaden un filtro automatizado en lugar de una etiqueta: de 1.260 distractores escritos por LLM para 315 problemas de Parsons de ciencia de datos, 750 (59,52%) superaron todas las comprobaciones, y el 90,78% de los que compilaban también cambiaban la salida del programa ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]). Cuatro ejemplares validados elevaron la compilabilidad un 10,91% relativo, pero la ganancia solo llegó a la focalización semántica en los distractores basados en lógica; las sustituciones basadas en métodos se quedaron cortas, así que la comprobación necesita el tipo de error como parámetro.
 
 Una segunda línea pregunta qué ocurre con los datos mismos. La generación de datos sintéticos se presenta como una vía hacia la [[personalized-learning|personalización]]: ajustar un conjunto de datos a los intereses de un estudiante, al objetivo de aprendizaje y a su nivel de habilidad es una restricción de tres vías que los conjuntos de datos reales rara vez satisfacen. El diseño que se deriva de ello es hacer que agentes basados en modelos de lenguaje especifiquen un mecanismo explícito de generación de datos (variables, un grafo acíclico dirigido, distribuciones, fórmulas con coeficientes) que después ejecuta un programa, de modo que el proceso sea inspeccionable y reproducible en lugar de un generador opaco. El límite lo declaran los propios autores: los datos sintéticos no pueden sostener conclusiones sobre el mundo ni enseñar la recogida de datos, la medición y el [[research-methods-aied|diseño de estudios]], así que el enfoque complementa los datos reales en lugar de sustituirlos. Ese límite no es accidental para la educación estadística. Es la parte del ciclo que PPDAC coloca en primer y segundo lugar.
 

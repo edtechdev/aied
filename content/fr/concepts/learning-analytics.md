@@ -1,7 +1,7 @@
 ---
 title: "Analytique de l'apprentissage"
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [knowledge-tracing, student-modeling, edtech-platform]
@@ -12,10 +12,14 @@ confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-analytics
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -78,6 +82,8 @@ L'analytique par capteurs et par mouvements oculaires est une seconde famille d'
 
 L'analytique de l'apprentissage est canoniquement formulée comme un cycle qui commence avec l'activité de l'apprenant produisant des données, lesquelles sont traitées en mesures et en indicateurs, puis traduites en **interventions** — et l'intervention se réinjecte dans l'activité de l'apprenant pour refermer la boucle. L'étape d'intervention est ce qui distingue l'analytique de la simple surveillance ou prédiction : sans elle, l'analytique décrit et signale, mais ne change jamais l'apprentissage. Ce cycle est le cadre organisateur permettant de comprendre où se situent les outils d'IA (tableaux de bord, générateurs de rétroaction, recommandeurs prescriptifs) dans le pipeline, et quelle étape ils automatisent.
 
+Deux agents de codage dotés des mêmes données de cours et de trois spécifications ont chacun construit un tableau de bord fonctionnel, et tous deux ont ajouté une colonne de risque — On Track, Monitor et At Risk — qu'aucune spécification ne demandait. La colonne était créée dans le code qui fusionnait les six fichiers CSV, si bien qu'elle précède chaque graphique et qu'une revue de l'interface ne rencontre jamais la règle qui en fixait les seuils ([[bakharia-hidden-inference-agentic-dashboards-2026|Bakharia, 2026]]).
+
 Un tableau de bord tourné vers l'apprenant ne vaut que par sa portée : dans une étude d'écriture menée à Hong Kong en 9e année, un classificateur d'invites a atteint un F1 macro de 0.757, environ un tiers des 46 élèves ont ouvert les trois tableaux de bord d'usage de l'IA générative, et les différences entre groupes en matière de copiage et d'[[prompt-engineering|invites]] orientées vers l'apprentissage n'étaient pas fiables ([[learning-analytics-genai-secondary-writing-2026|Fong et al. (2026)]]).
 
 L'analytique peut auditer le devoir avant qu'un étudiant ne s'y colle. Dans quatre groupes de discussion avec 26 étudiants de premier cycle en STIM, l'utilité perçue d'un forum de discussion suivait la demande cognitive de l'invite plutôt que la plateforme, et c'est pourquoi la réponse de conception est un tableau de bord pour l'enseignant qui classe une invite au brouillon et suggère des révisions ([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner et Nugent, 2026]]). La détection présente l'angle mort symétrique : la confrontation de plus de 5 000 invites à une banque de 572 questions a franchi le seuil de similarité de 75 pour 121 d'entre elles, et la revue manuelle en a confirmé 74 comme relevant de la recherche de solutions, si bien que la copie textuelle était visible et que la paraphrase ne l'était pas ([[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski, Barry et Dosse, 2026]]).
@@ -85,6 +91,7 @@ L'analytique peut auditer le devoir avant qu'un étudiant ne s'y colle. Dans qua
 Un encodage fréquentiel des [[qualitative-research|données qualitatives]] est un point d'entrée, non un verdict : dans une étude réunissant dix participants, certains enseignants lisaient les encodages fréquentiels comme une manière productive d'entrer dans les données, tandis que d'autres avertissaient qu'ils occultent des réponses rares mais critiques ; aussi la conception garde-t-elle chaque vue agrégée reliée au texte littéral des élèves ([[wordstream-glass-learning-analytics|Nguyen et al. (2026)]]).
 
 ## De la description à l'intervention
+
 - **Les données probantes ne sont pas encore des preuves d'intervention.** En synthétisant quatre études aux niveaux des élèves, des disciplines, des éducateurs et des institutions, [[learning-analytics-genai-learning-design|Rienties, Divjak et Law (2026)]] constatent que le champ est dominé par des devis transversaux, des [[self-report-measures|auto-déclarations]], des analyses de discours et des jugements d'experts, et appellent à des recherches interventionnelles testant des mécanismes causaux et des résultats à plus long terme et distributionnels.
 - **Les types d'intervention ne sont pas interchangeables.** Une revue PRISMA de 39 études expérimentales et quasi expérimentales a trouvé que les invites (prompts) sont liées à l'[[self-regulated-learning|autorégulation]] et aux acquis de connaissances, les indices (cues) aux processus attentionnels, et les coups de pouce (nudges) à l'engagement comportemental ; l'intervention doit donc être choisie pour le résultat qu'elle cible ([[rako-prompts-cues-nudges-systematic-review-2026|Rako, Šimić et Rienties, 2026]]).
 
@@ -104,6 +111,8 @@ Un résultat d'intégrité entre dans cette même couche prédictive. [[akcapina
 Une ligne complémentaire cible l'*interprétation* de l'analytique elle-même. Le cadre FACTRIA de [[factria-responsible-institutional-analytics-2026|Marques et al. (2026)]] organise les facteurs de biais derrière un indicateur — de pipeline, institutionnels, de cours et démographiques — et un chatbot de sollicitation réflexive a fait passer les sous-facteurs que 11 parties prenantes soupesaient par cas de 1.41 à 3.45 (d = 2.15), les faisant passer de lectures directes à des lectures conditionnelles.
 
 - Une trace recueillie pour la rétroaction et une trace recueillie pour une note correspondent à des comportements différents : dès que les apprenants savent qu'un enregistrement peut être évalué, ils gèrent ce qu'il montre, si bien que le journal mesure la présentation de l'apprentissage autant que l'apprentissage lui-même ([[nakamura-observability-authenticity-paradox-stem-assessment-2026|Nakamura, 2026]]).
+
+[[lluch-learning-analytics-self-regulation-2026|Lluch Molins et Lindín Soriano (2026)]] ont constaté que les étudiants attendaient du personnel et des institutions qu'ils agissent sur l'analytique des élèves à risque davantage qu'ils ne s'attendaient à mobiliser eux-mêmes ces mêmes informations pour leurs propres décisions, ce qui signale un écart d'attentes dans une analytique présentée comme un soutien à l'autorégulation.
 
 ## Méthodes et analyse de réseaux
 

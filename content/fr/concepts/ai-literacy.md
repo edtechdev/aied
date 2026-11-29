@@ -1,7 +1,7 @@
 ---
 title: "Littératie en IA"
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [academic-integrity, ai-education, ai-literacy, educational-development]
 technology: [generative-ai, llm]
@@ -11,10 +11,14 @@ connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence, faculty-ai-com
 confidence: high
 connected_resources: [education-agent-skills, eduprompts, mglearn, onmicro-ai, playlab, pressing-prompts, student-guide-to-ai, vibes-diy, fpds-apps-and-resources, okstate-ai-oer-case-studies-doers-2026, luddy-ai-teaching-gallery]
 translation_of: concepts/ai-literacy
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -40,6 +44,7 @@ connected_articles: [age-tiered-ai-literacy-guidebooks-2026, ago-prompt-literacy
 connected_videos: [a-new-ai-literacy]
 connected_podcasts: [ai-literacy-output-versus-system, performance-illusion]
 ---
+
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
 
 > **La littératie en IA** — les connaissances, compétences et dispositions critiques nécessaires pour comprendre, évaluer et utiliser efficacement les [[ai-technologies|technologies d'IA]] dans les contextes éducatifs. La littératie en IA s'étend de la compréhension fondamentale du fonctionnement de l'IA à la compétence pratique dans l'usage des outils d'IA, en passant par l'[[ai-ed-evaluation|évaluation critique]] des productions de l'IA et la conscience éthique des implications sociétales de l'IA.
@@ -103,6 +108,8 @@ La vérification disciplinaire élève le même critère d'un cran. [[vega-baudr
 **Le jeu de dimensions dépend de qui est enseigné.** [[feng-ai-literacy-psychological-dimensions-2026|Feng et Carolus (2026)]] ont passé au crible 2642 enregistrements pour retenir 58 études portant sur l'enseignement scolaire et ont trouvé trois construits sous un même nom : six dimensions pour les enseignants, huit pour les étudiants et un ensemble orienté vers la décision pour les administrateurs. Les connaissances et compétences en IA, l'éthique et les implications sociétales, la compétence en IA générative et une dimension psychologique sont partagées par les trois. La dimension psychologique se scinde en éléments cognitifs — le raisonnement dans 20 études, la [[metacognition|métacognition]] dans 8, la préparation cognitive dans 7 — et non cognitifs, avec les attitudes dans 16, le [[self-efficacy|sentiment d'efficacité personnelle]] dans 9, la motivation dans 9 et la préparation émotionnelle dans 6.
 
 Une médiation modérée récente donne à cette thèse de développement un mécanisme. [[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan, Fang et Zou]] ont interrogé 421 étudiants de premier cycle et constaté que la littératie de la [[feedback|rétroaction]] portait 71.98% de l'association entre l'usage de GenAI et la pensée critique auto-déclarée, le chemin direct devenant non significatif une fois le médiateur introduit. La pensée réflexive modérait la structure : à forte réflexion, l'effet passait presque entièrement par la [[feedback-literacy|littératie de la rétroaction]], tandis qu'à faible réflexion l'usage était directement associé à la pensée critique — le schéma qu'un compte rendu purement centré sur les compétences interpréterait à tort comme un bénéfice.
+
+La calibration a un second objet : non seulement la mesure dans laquelle se fier à une production, mais ce que justifie une absence de preuves. Un verdict de nouveauté — « je n'ai trouvé aucun travail antérieur avançant cet argument ; cela semble nouveau » — enveloppe une recherche, une comparaison et une inférence tirée d'une non-détection, et les trois peuvent échouer indépendamment, si bien que la même phrase peut être bien calibrée quant à la recherche et mal calibrée quant à l'affirmation ([[bellingham-novelty-assessment-ai-literacy-2026|Bellingham & Alrofiai, 2026]]). La discipline qu'ils en tirent est la calibration de l'affirmation — chercher davantage ou affirmer moins —, qui transforme une compétence de rédaction d'invites en un jugement sur ce que l'enquête derrière une réponse peut soutenir.
 
 ## Comment la littératie en IA se développe
 

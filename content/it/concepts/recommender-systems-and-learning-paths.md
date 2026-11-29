@@ -1,7 +1,7 @@
 ---
 title: Sistemi di raccomandazione e percorsi di apprendimento
 created: "2026-10-14T22:10:00-04:00"
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 foundations: [curriculum-design]
 technology: [adaptive-learning, knowledge-graph, learning-analytics, personalized-learning]
@@ -12,10 +12,14 @@ audience: [instructors, learners, researchers, instructional designers, software
 level: [higher ed, k 12]
 discipline: [cs education, learning sciences]
 translation_of: concepts/recommender-systems-and-learning-paths
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-26T10:35:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -96,6 +100,8 @@ Le tre pagine concettuali adiacenti coprono terreno adiacente e dovrebbero esser
 La base di evidenze ha una forma costante: forti metriche di ranking offline, deboli evidenze sull'apprendimento. Entrambi gli studi sui sistemi di raccomandazione sopra citati sono valutati su log di interazione storici e lo dichiarano, e gli autori CF–KG chiedono esplicitamente valutazioni degli insegnanti, studi sugli studenti ed esperimenti basati sugli esiti. Il bias di popolarità è sopravvissuto a un obiettivo di addestramento fairness-aware in un sistema, quindi il campo non può ancora indicare una correzione di reranking o regolarizzazione che cambi in modo affidabile l'esposizione, e gli audit di equità restano limitati da ciò che contengono i log degli LMS. Il cold start è affrontato architetturalmente, attraverso la struttura semantica, ma non è verificato su utenti genuinamente nuovi in dispiegamento reale. L'efficienza dei percorsi è meglio documentata, eppure i numeri sull'efficienza poggiano ancora su un solo studio e una sola famiglia di algoritmi, e un percorso più breve non è automaticamente migliore se elimina i [[desirable-difficulties|difficoltà produttive]] di cui uno studente ha bisogno. Il lavoro formale sull'ottimizzazione dei percorsi affina il punto in entrambe le direzioni: garantire un problema difficile dice poco su un corpus particolare, dato che un hill climber ha raggiunto la cima della rubrica sull'[[retrieval-spacing-interleaving|interleaving]] su ogni profilo reale nonostante le prove di NP-completezza, e un percorso valutato 3,54 su una rubrica derivata dalla teoria è pur sempre un percorso che nessuno ha verificato sugli studenti, quindi la qualità della rubrica è un proxy rivolto al progettista dell'evidenza sugli esiti anziché un suo sostituto. Anche il vocabolario è instabile: [[ikram-ai-personalized-learning-review-2026|Ikram e colleghi (2026)]], in una revisione [[meta-analysis-systematic-review|PRISMA]] di 31 articoli indicizzati su Scopus (2013–2025), riportano effetti cognitivi da medi a grandi (g = 0,50–0,70) per i sistemi adattivi abilitati dall'IA, fortemente moderati dalla qualità dell'implementazione e dal [[research-methods-aied|disegno dello studio]].
 
 La stessa letteratura ha cominciato a proporre rimedi al restringimento, pur senza averli ancora verificati. [[najem-behavioral-clustering-adaptive-learning-recommendation-2026|Najem, Zaoui Seghroucheni e Ziti (2026)]] raggruppano 14.003 record di studenti su 12 input comportamentali, psicologici e ambientali auto-riportati in sei profili con K-Means++ e forte separazione (Silhouette 0,62; η² = 0,770 sul voto finale, con un divario medio di 40,17 punti nel punteggio d'esame tra i profili più alto e più basso), quindi mappano i profili su oggetti di apprendimento attraverso un punteggio di affinità combinato con una matrice di mappatura Felder-Silverman e un termine di regolarizzazione della diversità (λ = 0,30) il cui scopo esplicito è impedire a un sistema di raccomandazione di collassare su ciò che un profilo già preferisce. Il disegno è il contributo e l'evidenza non lo è: lo strato di raccomandazione è concettuale, senza dispiegamento né misura degli esiti riportata, e gli autori dichiarano che gli input del clustering sono proxy auto-riportati anziché tracce di interazione degli LMS. È una risposta candidata al divario di regolarizzazione che questa pagina segnala, ancora in attesa della validazione che il campo non ha.
+
+- **La maggior parte dell'accuratezza offline può essere la politica di sequenziamento della piattaforma.** Su otto dataset pubblici, [[jdidou-learning-platform-not-learner-recommender-2026|Jdidou (2026)]] ha trovato che predittori che leggono soltanto l'ultima attività raggiungono 0,81–1,00 dell'accuratezza del metodo migliore (mediana 0,95), lasciando un incremento personalizzato significativo di appena 0,007–0,102 NDCG@10.
 
 ## Idee sbagliate comuni
 

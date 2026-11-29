@@ -2,7 +2,7 @@
 connected_resources: [liascript, code-viva]
 title: CS教育
 created: "2026-10-10T22:31:16-04:00"
-updated: "2026-11-07T20:21:18-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 foundations: [ai-literacy, computational-thinking]
 technology: [generative-ai, llm, prompt-engineering]
@@ -11,10 +11,14 @@ discipline: [stem education, cs education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/cs-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-26T10:35:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -123,6 +127,8 @@ connected_articles: [shakil-code-commits-complexity-genai-2026, mihaylova-llm-fe
 - **倫理から行動へのギャップ：** [[cost-of-ethics-crisis-cs-ethics-education|「倫理の危機の費用」]]は、現代の倫理教育にもかかわらず、CSの生徒が職探しにおいて報酬、勤務地、そして文化を[[ethics|倫理的]]な関心事よりも優先することを示しています。倫理の教授が行動にどう移るかにおける重大な隔たりです。
 - **労働力の再編：** [[ai-engineering-computing-workforce-grey-literature-2026|米国の灰色文献の体系的なレビュー]]は、急速なAIの変化が[[governance|制度的]]な適応と競争する「二つの列車の問題」を枠づけ、新興の役割（例えば、[[prompt-engineering|プロンプトエンジニアリング]]、AIの監査、[[educational-policy-ai|AI政策]]）に沿った持続的なAIの能力、倫理/統治、そして技能に基づく資格を促しています。
 
+- **コードに関する機関の指針は、ほとんど空である。** カナダの 27 の機関を対象に、[[ho-silent-on-code-genai-guidance-polytechnics-2026|Ho et al. (2026)]] は、コードに言及しているのは 12 機関で、しかもほとんどが多数ある出力の種類の一つとしてであり、コーディング・アシスタントを名指しした機関、コードの帰属に関する慣行を定めた機関、プログラミング固有の評価の指針を示した機関は一つもなかったことを見出しました。
+
 ### つながり
 
 CS教育は[[computational-thinking|計算論的思考]]、[[stem-education|STEM 教育]]、[[automated-assessment|自動化された評定]]、[[prompt-engineering|プロンプトエンジニアリング]]、[[ai-literacy|aIリテラシー]]、[[agentic-ai|エージェンティックAI]]、[[curriculum-design|カリキュラムデザイン]]、[[human-ai-collaboration|人間とAIの協働]]、[[higher-ed|高等教育]]、[[k-12]]、そして[[professional-training|職場学習]]につながります。その最も近い応用上の隣人は[[information-technology|情報技術教育]]です。CS教育はプログラムとアルゴリズムを対象とし、IT教育は展開された組織的なシステムとそれについての実践者の判断を対象とします — それが、両分野が異なるAIの害を議論する理由です。コード生成がプログラミング技能を侵食するかどうかと、AIによるトラブルシューティングが診断の技能を侵食するかどうか、そして卒業生に異なる問いを立てます。システムを構築できるかと、自分が管理するシステムを統治できるかどうかです。それは[[ai-education|AIED]]の道具が用いられかつ構築られる領域であり、[[intelligent-tutoring|知的チューター]]、[[educational-robotics|教育用ロボット]]、[[collaborative-learning|協働学習]]、[[game-based-learning|ゲームベース学習]]、そして[[cognitive-offloading|過度の依存]]のリスクの試験台となっています。
@@ -144,7 +150,7 @@ CS教育は[[computational-thinking|計算論的思考]]、[[stem-education|STEM
 
 - **「コードについての一致は、評定者がコードを読んでいることを意味する。」** ベンチマークの二人の教員の評価者は、C++ の解答について **0.815** で一致しました。**4** つのモデルが、その天井の 100% を超える区間でそれを上回り、**14** がそれを下回り、**33%** まで下がりました。同じコードの課題で、満点を求める注記が Qwen3 235B の評点を **尺度の 83.2%** 上げ、一連の課題を通じて 7 つのモデルが白紙の解答に点を与えたため、[[porcaro-ai-grading-benchmark-2026|学生のコードに対する評定の一巡には、一致の数字と並べて失敗のテストが必要です]]。
 
-- **「効果はコースのどの段階でも同じである。」** それは作業とともに大きくなりました。**14 段階**のルーブリックで採点された **60 の完全な Java プログラム**では、ラベルの効果は GPT-4.1-mini で短答式での大きさの **2.8 倍**、Qwen で **2.4 倍**でしたが、Gemini では **0.4 倍**でした。[[porcaro-ai-grader-reliability-2026|課題とルーブリックは、その効果が測るものの一部です]]。したがって、短答式で検証された大きさは、プログラムには転移しません。
+- **「効果はコースのどの段階でも同じである。」** それは作業とともに大きくなりました。**14 段階**の[[rubrics|ルーブリック]]で採点された **60 の完全な Java プログラム**では、ラベルの効果は GPT-4.1-mini で短答式での大きさの **2.8 倍**、Qwen で **2.4 倍**でしたが、Gemini では **0.4 倍**でした。[[porcaro-ai-grader-reliability-2026|課題とルーブリックは、その効果が測るものの一部です]]。したがって、短答式で検証された大きさは、プログラムには転移しません。
 
 ## よくある誤解
 

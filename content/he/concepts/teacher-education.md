@@ -1,7 +1,7 @@
 ---
 title: הכשרת מורים
 created: "2026-10-12T19:00:00-04:00"
-updated: "2026-11-23T13:15:00-05:00"
+updated: "2026-11-29T13:13:17-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 connected_faqs: [faculty-development-ai]
@@ -10,10 +10,14 @@ discipline: [teacher education]
 level: [higher ed, k 12, adult learning]
 confidence: high
 translation_of: concepts/teacher-education
-source_updated: "2026-11-24T17:30:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -111,6 +115,7 @@ connected_articles: [shukla-ai-teacher-education-frameworks-review-2026, bicer-g
 - **צמצום פער ההבעה-מול-הביצוע.** מורים לעתים קרובות טוענים למיומנויות תפעוליות בבינה מלאכותית אך מתקשים ליישם אותן פדגוגית; תכננו פיתוח מקצועי שעובר מידע לפרקטיקה מבוצעת ([[teachers-ai-knowledge-genai-lesson-planning-2026|תכנון שיעורים]]).
 - **שימוש בתרגול מדומי להגדלת הכנה.** כיתות מדומות בסגנון [[educasim-cs1-instructional-practice|EducaSim]] מעניקות למורים בהכשרה תרגול בתדירות גבוהה ובעלות נמוכה עם משוב — משלים לאימון חי מוגבל.
 - **טיפול באמונות ובאמון.** [[self-efficacy|מסוגלות עצמית]] חוזה AI-TPACK בעוד אמונות הוראה מסורתיות חזקות יכולות לשמש כמחסום, ו[[trust|אמון]] נעצב על ידי שקיפות/הוגנות — שימו לב לגורמים הפסיכולוגיים האלה, לא רק לכישורים.
+- **בניית שימוש אחראי דרך תרגול יצירתי, לא דרך חשיפה.** בקרב 298 מורים טרום-שירות, [[pinto-llorente-responsible-genai-preservice-teachers-2026|Pinto-Llorente, Martín-Sánchez and Del Moral-Marcos (2026)]] מצאו שיצירתיות (β = 0.42) וזרימה דיגיטלית (β = 0.37) ניבאו אוריינטציית שימוש אחראי, בעוד שתדירות השימוש ב-GenAI לא ניבאה אותה.
 
 - **נסיגה מדילמות בכיתה.** [[preservice-teachers-responsible-genai-2026|Kohnke et al. (2026)]] ריאיינו **17 מורים טרום-שירות** באוניברסיטה בהונג קונג ועבדו אחורה מדילמות כיתה צפויות לצרכי תכנון הכשרת מורים. מורים טרום-שירות העלו חששות לגבי **[[academic-integrity|יושר אקדמי]], פרטיות, ושימור כישורים אנושיים חיוניים** בסביבה מונעת GenAI, והצביעו על השלכות [[curriculum-design|תכנית לימודים]] הטוות **אתיקה, [[privacy|פרטיות]] ואוריינות בינה מלאכותית** (עם כישורי חשיבה ביקורתית) לאורך הכשרת מורים במקום להתייחס לשימוש אחראי כתוספת.
 - **בינה מלאכותית כממתווך קוגניטיבי בהרהור המורה (2026):** מודל משולש מהגה מבוסס פרקטיקה משתמש בבינה מלאכותית כממתווך בין הרהור מורה פרטני לידע מקצועי משותף בקהילות למידה, ומטפל בכשל הנפוץ של הרהור שלא מתגבש ללמידה מקצועית קולקטיבית ([[reflective-triangle-model-teacher-ai-2026|Nguyen, 2026]]).

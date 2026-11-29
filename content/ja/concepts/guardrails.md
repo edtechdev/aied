@@ -1,7 +1,7 @@
 ---
 title: ガードレール
 created: "2026-10-10T22:38:13-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 technology: [human-in-the-loop-ai, llm, prompt-engineering, rag, reinforcement-learning]
 ethics: [ai-sycophancy, bias-mitigation, pedagogical-safety]
@@ -9,10 +9,14 @@ level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/guardrails
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -54,6 +58,8 @@ connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-f
 ### 1. プロンプトレベルのガードレール(「答えではなくヒント」パターン)
 
 [[generative-ai-guardrails-harm-learning|Bastani]]のGPT Tutorの設計は基礎的なパターンを示しています。プロンプトはモデルに**答えではなくヒントを与える**よう指示し、**[[teacher-role|教員]]が作成した問題固有の情報**(正解、よくある誤り、フィードバックの指針)を埋め込んで、ヒントが正確で検証可能になるようにしています。関連:[[socratic-method|ソクラテス式]]対話と、出力を明かす前に学生の言語化を強いる段階的な[[scaffolding|足場かけ]]の要件。これは[[desirable-difficulties|生産的な悪戦苦闘]]を保全する[[prompt-engineering|プロンプト設計]]の戦略です。
+
+この層の限界は、プロンプトの水準ではなくアーキテクチャの水準にあります。プロンプトで動くチューターは反応的なままで、学習者の知識や目標についての状態を保持せず、カリキュラムではなく単一の課題に縛られます。ガードレールは構造化されていない利用の害を和らげますが、論文は学習への測定された効果をほぼゼロとし、利得はむしろ設計された環境にあると位置づけています（[[khosravi-learning-with-ai-working-alongside-ai-2026|Khosravi, 2026]]）。
 
 ### 2. 知識の接地(RAG)
 

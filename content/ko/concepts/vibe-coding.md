@@ -11,12 +11,16 @@ confidence: high
 discipline: [cs education, writing education]
 connected_concepts: [generative-ai, llm, prompt-engineering, cs-education, computational-thinking, writing-education, agentic-ai, human-ai-collaboration, ai-literacy, teacher-role, cognitive-offloading]
 connected_articles: [vibe-coding-writing-cs-achievement-2026, gaide-vibe-coding-k12-teachers, vibe-coding-programming-process-visualizer, caee-vibe-coding-simulation-development-engineering-education-2026, prompt-problems-nl-programming-mistakes, code-to-learn-genai-artifact-construction-2026, reshaping-cs-education-genai, flowcode-ai-creative-coding, zimmer-ai-intrapreneurship-faculty-innovation-2026, vibe-coding-design-diversity-2026, ho-invariant-core-faculty-development-2027, lin-teacher-vibe-coding-uncertainty-2026, parlant-teachers-as-makers-genai-2026]
-updated: "2026-11-24T16:52:31-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 translation_of: "concepts/vibe-coding"
-source_updated: "2026-11-24T12:00:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-24"
@@ -59,9 +63,13 @@ ai_assist:
 - **예비 교사들은 교수법적 원리를 통해 틀을 잡았습니다.** 그들의 프로젝트는 더 자주 새로운 것을 만들었으며, 15건 중 9건은 증폭(amplification), 1건은 변형(transformation)에 해당했습니다.
 - **전문가들은 더 세게 프롬프팅하기보다 구조적으로 작업했습니다.** 그들은 좁은 범위의 기능 검사(capability probe)를 실행하고, 모델에게 명확화 질문을 던지고, 산출물을 검사 가능한 모듈로 분해하고, 검사를 자동화했습니다.
 
+- **교사가 만든 산출물은 도구일 뿐 아니라 교육과정 자체가 될 수 있습니다.** 한 입장 논문은 철학, 법, 물리학, 수학을 위해 AI로 만든 5개의 [[open-source|오픈 소스]] 브라우저 산출물을 문서화하고, 조작만이 아니라 예측과 설명이 이해를 입증하는 것이라고 주장합니다([[parlant-teachers-as-makers-genai-2026|Parlant, 2026]]).
+
 이러한 작업 흐름의 차이는 한 집단이 기술이 부족해서가 아니라, 각 집단이 서로 다른 지식 기반을 가져왔기 때문이었습니다. 따라서 교사 양성은 프롬프트 기술만 훈련하는 것이 아니라 교수법적, 맥락적, 기술적 전문성을 통합해야 합니다.
 
 **저작은 접근성 이야기만이 아니라 평가 전략입니다.** [[ho-invariant-core-faculty-development-2027|Ho (2026)]]는 그 귀결을 끌어냅니다. 산출물이 더 이상 이끌어내려던 사고를 입증하지 못한다면, 평가는 과정을 포착해야 하며, 과정 증거에는 제한된 인력으로는 공급할 수 없는 장기 관찰이 필요합니다. 교사가 만든 도구는 구매 제품이 담지 않을 교수법적 결정, 비계, 격려를 담을 수 있으며, 이는 학습을 판단하는 교수자에게 설계 판단권을 돌려줍니다.
+
+6개월간의 실천 공동체가 — 도구가 아니라 — 초등 교사 8명에게 개입이었습니다. 5명의 창립 구성원이 먼저 참여했고, 3명이 동료의 권유로 추가로 합류했습니다. 저자들이 서술하는 변화는 기법이 아니라 정체성, 즉 큐레이터에서 창작자로의 변화이며, 눈에 보이는 진전은 대규모 재작업을 가렸습니다. 한 교사는 애플리케이션이 겉으로는 달라진 것이 없어 보이는데도 100번 넘게 고쳤습니다([[noh-curators-creators-vibe-coding-cop-2026|Noh, 2026]]).
 
 ## 설계 동질화: 다양성 없는 접근
 

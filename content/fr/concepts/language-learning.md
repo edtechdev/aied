@@ -2,7 +2,7 @@
 connected_resources: [mglearn]
 title: "Apprentissage des langues"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -12,10 +12,14 @@ level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/language-learning
 connected_faqs: [ai-support-reading-comprehension]
-source_updated: "2026-11-23T12:00:00-05:00"
+source_updated: "2026-11-26T12:50:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -105,6 +109,8 @@ La qualité de la conception, et non la fréquence d'usage, a porté l'effet mot
 La synthèse de Zhang, Aubrey, Wu et Chiu portant sur 48 études contrôlées (N = 5196) constate que le bénéfice de GenAI dépend de sa configuration plutôt que de sa présence. L'usage pour la rétroaction et l'évaluation produisait l'effet le plus important (g = 1.15) contre g = 0.28 pour l'intégration pédagogique, et les modes dirigés par l'apprenant (g = 0.92) surpassaient les modes autonomes (g = 0.34). La lecture ne montrait aucun effet significatif, et le g de 1.48 affiché pour l'expression orale tombait à g = 0.65 une fois trois valeurs extrêmes retirées ([[zhang-genai-l2-learning-meta-analysis-2026|Zhang et al., 2026]]).
 
 Ce qui rend un chatbot pédagogiquement valuable se juge de manière holistique. Une évaluation psychométrique menée auprès de 533 enseignants thaïs en formation initiale, en poste et universitaires a élaboré un réservoir de 47 caractéristiques de conception pour des chatbots de lecture-écriture en langue seconde ludifiés et construits à cette fin, puis l'a resserré à 39 items provisoires ([[wiboolyasarin-ai-chatbots-l2-literacy-2026|Wiboolyasarin et coll., 2026]]). Une structure interprétable à trois composantes — soutien adaptatif et intégré à la classe, motivation ludifiée et suivi des progrès, et contenu pédagogiquement riche et culturellement pertinent — coexistait avec des corrélations factorielles très élevées (0,883–0,926) et échouait aux tests de validité discriminante. Un modèle bifactoriel s'ajustait le mieux : les éducateurs notent une large perception générale de la qualité de conception pédagogique avec des composantes plus petites propres à chaque domaine, si bien que les trois domaines organisent les priorités de conception mais ne constituent pas des sous-échelles validées. L'instrument est provisoire et demande une validation indépendante avant tout usage évaluatif.
+
+Pour l'exactitude écrite, [[monteros-contreras-hybrid-feedback-efl-ecuador-2026|Monteros Campues et Contreras-Falcones (2026)]] n'ont trouvé aucun avantage détectable de la rétroaction ChatGPT plus enseignant sur la rétroaction de l'enseignant seul, sur six semaines et auprès de 41 apprenants de niveau A2. Les deux groupes recevaient une médiation enseignante et les intervalles étaient larges, si bien que le résultat n'établit ni l'équivalence ni l'absence d'un bénéfice.
 
 - **Les données probantes sur les gains d'expression orale avec les chatbots sont inégales selon les fonctionnalités.** Dans la seule synthèse systématique de la question, dix études menées de 2021 à 2024 ont amélioré l'étendue et l'intelligibilité de la manière la plus fiable, tandis que la cohérence n'a été examinée qu'une fois et l'interaction presque jamais ; quatre des dix rapportaient un score holistique unique ([[chatbots-oral-proficiency-efl-systematic-review|Soriano-Gonzalez et Belda-Medina (2026)]]).
 

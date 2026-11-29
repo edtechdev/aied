@@ -1,17 +1,21 @@
 ---
 title: Problemlösen
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [cognitive-psychology, problem-solving]
 technology: [generative-ai]
 confidence: medium
 translation_of: concepts/problem-solving
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -57,11 +61,11 @@ Der doppelte Charakter der KI für Problemlösen ist über Studien konsistent. A
 
 ### Implikationen
 
-Für Lehrende weist die Bilanz der Evidenz auf strukturierte, prozessorientierte Integration: [[prompt-engineering|Prompt-Engineering]]-Training verschiebt Studierende von unfokussierter zu produktiver [[student-ai-interaction|KI-Interaktion]], das Einbetten von KI in kollaborative Untersuchungsaufgaben erbringt dauerhafte [[learning-gains|Gewinne]], und das absichtliche Nutzen von KI-Fehlern als Provokationen verwandelt eine Einschränkung in eine Lerngelegenheit. Für Gestaltende argumentiert der konsistente Befund, dass Effizienz nicht tiefes Lernen ist, für KI, die hinterfragt, herausfordert und gerüstet statt zu antworten. Für Institutionen verlangt verantwortliche Integration, [[generative-ai|GenAI]] mit ausdrücklichem [[ai-literacy|KI-Kompetenz]]-Training und Prüfungsrastern zu paaren, die Argumentieren und Begründung über korrekte Produkte belohnen. Das wiederkehrende Thema über [[cognitive-psychology|kognitionspsychologisch]] begründete Arbeit ist, dass Problemlösen durch anstrengendes Engagement gelernt wird —, und die Rolle der KI sollte sein, jene Mühe zu bewahren, nicht zu tilgen.
+Für Lehrende weist die Bilanz der Evidenz auf strukturierte, prozessorientierte Integration: [[prompt-engineering|Prompt-Engineering]]-Training verschiebt Studierende von unfokussierter zu produktiver [[student-ai-interaction|KI-Interaktion]], das Einbetten von KI in kollaborative Untersuchungsaufgaben erbringt dauerhafte [[learning-gains|Gewinne]], und das absichtliche Nutzen von KI-Fehlern als Provokationen verwandelt eine Einschränkung in eine Lerngelegenheit. Für Gestaltende argumentiert der konsistente Befund, dass Effizienz nicht tiefes Lernen ist, für KI, die hinterfragt, herausfordert und gerüstet statt zu antworten. Für Institutionen verlangt verantwortliche Integration, [[generative-ai|GenAI]] mit ausdrücklichem [[ai-literacy|KI-Kompetenz]]-Training und [[rubrics|Prüfungsrastern]] zu paaren, die Argumentieren und Begründung über korrekte Produkte belohnen. Das wiederkehrende Thema über [[cognitive-psychology|kognitionspsychologisch]] begründete Arbeit ist, dass Problemlösen durch anstrengendes Engagement gelernt wird —, und die Rolle der KI sollte sein, jene Mühe zu bewahren, nicht zu tilgen.
 
 ### Verbindungen zu anderen Konzepten
 
-Problemlösen ist das angewandte Ergebnis [[critical-thinking|kritischen Denkens]] und [[computational-thinking|rechnerischen Denkens]] und wird durch [[problem-based-learning|problembasiertes Lernen]] und [[inquiry-based-learning|forschungsbasiertes Lernen]] kultiviert. Es hängt an [[scaffolding|Gerüstbildung]], die kognitive Anforderung aufrechterhält, an [[self-regulated-learning|Selbstregulation]] und [[metacognition|metakognitiver]] Aufsicht, um [[cognitive-offloading|kognitive Auslagerung]] zu vermeiden, und an [[collaborative-learning|kollaborativen]] Strukturen, in denen Mensch und KI zusammenarbeiten. [[cognitive-psychology|Kognitionspsychologie]] und die Literatur zum [[transfer-of-learning|Lerntransfer]] liefern die theoretische Begründung dafür, warum von Lernenden generierte Probleme und reflektierendes Feedback dauerhaftere [[learning-gains|Problemlösegewinne]] produzieren. Die Bilanz durchgearbeiteter Beispiele gegenüber Übung zum Erwerb solcher Fertigkeiten ist selbst inhaltsabhängig: [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger & Carvalho (2025)]] zeigen, dass generalisierbare Problemlösefertigkeiten am besten durch beispielintegrierte Übung gelernt werden (abwechselnd durchgearbeitete Beispiele und Probleme), weil durchgearbeitete Beispiele die induktiven Informationen liefern, die nötig sind, um eine korrekte Regel zu erwerben und zu generalisieren, während reine Übung riskiert, scheinbar korrelierte Merkmale statt des allgemeinen Verfahrens zu stärken.
+Problemlösen ist das angewandte Ergebnis [[critical-thinking|kritischen Denkens]] und [[computational-thinking|rechnerischen Denkens]] und wird durch [[problem-based-learning|problembasiertes Lernen]] und [[inquiry-based-learning|forschungsbasiertes Lernen]] kultiviert. Es hängt an [[scaffolding|Gerüstbildung]], die kognitive Anforderung aufrechterhält, an [[self-regulated-learning|Selbstregulation]] und [[metacognition|metakognitiver]] Aufsicht, um [[cognitive-offloading|kognitive Auslagerung]] zu vermeiden, und an [[collaborative-learning|kollaborativen]] Strukturen, in denen Mensch und KI zusammenarbeiten. [[cognitive-psychology|Kognitionspsychologie]] und die Literatur zum [[transfer-of-learning|Lerntransfer]] liefern die theoretische Begründung dafür, warum von Lernenden generierte Probleme und reflektierendes Feedback dauerhaftere [[learning-gains|Problemlösegewinne]] produzieren. Die Bilanz [[worked-examples|durchgearbeiteter Beispiele]] gegenüber Übung zum Erwerb solcher Fertigkeiten ist selbst inhaltsabhängig: [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger & Carvalho (2025)]] zeigen, dass generalisierbare Problemlösefertigkeiten am besten durch beispielintegrierte Übung gelernt werden (abwechselnd durchgearbeitete Beispiele und Probleme), weil durchgearbeitete Beispiele die induktiven Informationen liefern, die nötig sind, um eine korrekte Regel zu erwerben und zu generalisieren, während reine Übung riskiert, scheinbar korrelierte Merkmale statt des allgemeinen Verfahrens zu stärken.
 
 ## Kollaboratives Problemlösen mit LLM-Agenten simulieren
 

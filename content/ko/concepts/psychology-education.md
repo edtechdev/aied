@@ -1,7 +1,7 @@
 ---
 title: 심리학 교육
 created: "2026-11-17T06:03:44-05:00"
-updated: "2026-11-17T13:05:00-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [student-ai-interaction]
@@ -12,9 +12,13 @@ confidence: medium
 audience: [instructors, curriculum designers, faculty developers]
 contributors: [editor]
 translation_of: concepts/psychology-education
-source_updated: "2026-11-24T18:20:00-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: qwen/qwen4-max:free
     role: translation
     date: "2026-11-19"
@@ -56,7 +60,7 @@ connected_resources: [integrating-generative-ai-in-psychology-courses]
 
 통계가 세 번째이자 가장 증거가 탄탄한 개입입니다. [[ai-tutor-statistical-programming-adoption-2026|Préau와 동료들]]는 튀빙겐의 심리학 학부생을 위한 한 학기 길이 R 프로그래밍 강좌에 전용 'R-Tutor'를 배치했습니다. 사전 등록된 [[longitudinal-research|종단 설계]]로, 튜터는 답을 주기보다 안내하도록 프롬프트가 설정되었습니다.
 
-한 권의 편집 논문집이 연구별로가 아니라 강좌별로 같은 문제를 다룹니다. [[integrating-generative-ai-in-psychology-courses|심리학 강좌에 생성형 AI 통합하기]]는 Society for the Teaching of Psychology의 스물한 편의 보고를 모아, 교수자가 이제 가르칠 강좌에 따라 배열했습니다. 기초와 횡단, 임상 및 상담, 그리고 통계를 포함한 연구 방법입니다. 각 장은 연구가 아니라 실천자의 보고이며, 증거의 수준도 고르지 않습니다. 그러나 이 책은 여기의 실험 연구 문헌이 주지 못하는 것, 곧 특정 교실에서 실제로 운영된 설계를 제공합니다. 세 가지 약속이 반복해서 나타납니다. 학생들이 도구를 판단할 근거를 갖도록 접근을 단계적으로 마련하고, 검증을 요구하며 이를 드러내고, 그리고 교수자가 도구를 쓰지 말아야 할 때를 판단하는 것을 기대 결과로 다루는 것입니다.
+한 권의 편집 논문집이 연구별로가 아니라 강좌별로 같은 문제를 다룹니다. [[integrating-generative-ai-in-psychology-courses|심리학 강좌에 생성형 AI 통합하기]]는 Society for the Teaching of Psychology의 스물한 편의 보고를 모아, 교수자가 이제 가르칠 강좌에 따라 배열했습니다. 기초와 횡단, 임상 및 상담, 그리고 통계를 포함한 [[research-methods-aied|연구 방법]]입니다. 각 장은 연구가 아니라 실천자의 보고이며, 증거의 수준도 고르지 않습니다. 그러나 이 책은 여기의 실험 연구 문헌이 주지 못하는 것, 곧 특정 교실에서 실제로 운영된 설계를 제공합니다. 세 가지 약속이 반복해서 나타납니다. 학생들이 도구를 판단할 근거를 갖도록 접근을 단계적으로 마련하고, 검증을 요구하며 이를 드러내고, 그리고 교수자가 도구를 쓰지 말아야 할 때를 판단하는 것을 기대 결과로 다루는 것입니다.
 
 ## 임상 및 상담 훈련
 
@@ -83,6 +87,8 @@ connected_resources: [integrating-generative-ai-in-psychology-courses]
 교육 속 AI 연구는 그보다 훨씬 이전에 구축된 소수의 심리학 이론 위에서 돌아갑니다. 그 이름들을 짚는 것이 중요한 이유는, 각 이론이 도구가 도움이 되는지에 대해 서로 다른 예측을 내놓기 때문입니다.
 
 [[cognitive-offloading|인지 부하 외주화]]는 노력을 제거하는 도구가 학습도 함께 제거한다고 말합니다. [[productive-failure|생산적 실패]]는 답 이전의 분투가 바로 교수가 일어나는 지점이라고 말합니다. [[scaffolding|스캐폴딩]]은 도움이 단순히 제공되는 것이 아니라 계획적으로 제공되고 철회되어야 한다고 말합니다. 한 연구가 이 셋을 모두 인용하고도 셋 중 어느 것도 충족하지 못하는 도구를 설계할 수 있습니다. 그래서 이론은 들어가며가 아니라 방법론 절에 속합니다.
+
+세 가지 이론이 더 사람과 집단을 시야에 넣습니다. [[mindset|마인드셋]]은 능력을 고정된 것으로 다루는지 묻고, [[belonging|소속감]]은 학생이 구성원으로 인정받는지 묻고, [[theory-of-planned-behavior|계획행동이론]]은 표명된 의도가 행동이 되는지 묻습니다. 각각은 서로 다른 실패를 설명합니다 — 포기하는 학생, 물러나 버리는 학생, 옳은 말을 하고도 다르게 행동하는 학생 — 그리고 어느 것도 도구의 속성이 아닙니다.
 
 여기서 가장 자주 반복되는 틀은 개인 인지 계열입니다. [[self-regulated-learning|자기조절 학습]]과 [[metacognition|메타인지]], 자기효능감, 동기를 위한 [[self-determination-theory|자기결정이론]], 그리고 [[feedback|피드백]]은 그 [[feedback-literacy|리터러시]] 변형을 통해 등장합니다. 위 절의 연구들은 이 패턴의 전형입니다. 각 연구는 이 계열에서 구성개념 하나를 가져와 기제로 측정하고, 경로가 어느 방향으로 향하는지 보고합니다. Akkurt가 예외이자 더 흥미로운 쪽입니다. 수련생이 명제를 습득하는 대신 실무를 리허설하는 [[situated-learning|상황적]] 설계이기 때문입니다.
 

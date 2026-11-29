@@ -11,12 +11,16 @@ confidence: high
 discipline: [cs education, writing education]
 connected_concepts: [generative-ai, llm, prompt-engineering, cs-education, computational-thinking, writing-education, agentic-ai, human-ai-collaboration, ai-literacy, teacher-role, cognitive-offloading]
 connected_articles: [vibe-coding-writing-cs-achievement-2026, gaide-vibe-coding-k12-teachers, vibe-coding-programming-process-visualizer, caee-vibe-coding-simulation-development-engineering-education-2026, prompt-problems-nl-programming-mistakes, code-to-learn-genai-artifact-construction-2026, reshaping-cs-education-genai, flowcode-ai-creative-coding, zimmer-ai-intrapreneurship-faculty-innovation-2026, vibe-coding-design-diversity-2026, ho-invariant-core-faculty-development-2027, lin-teacher-vibe-coding-uncertainty-2026, parlant-teachers-as-makers-genai-2026]
-updated: "2026-11-24T16:43:11-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 translation_of: "concepts/vibe-coding"
-source_updated: "2026-11-24T12:00:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-24"
@@ -59,9 +63,13 @@ ai_assist:
 - **প্রাক-সেবা শিক্ষকরা শিক্ষাবিজ্ঞানিক নীতি দিয়ে ফ্রেম করেছেন।** তাদের প্রকল্পগুলো বেশিবার একটি নতুন কিছু নির্মাণ করেছে, 15-এর মধ্যে 9টি ক্ষেত্রে বর্ধন এবং 1টিতে রূপান্তর দেখা গেছে।
 - **বিশেষজ্ঞরা বেশি প্রম্পট করে নয়, বরং কাঠামোগতভাবে কাজ করেছেন।** তারা সংকীর্ণ ক্ষমতা-খনান চালিয়েছেন, মডেলকে স্পষ্ট করার প্রশ্ন করেছেন, আর্টিফ্যাক্টকে পরীক্ষাযোগ্য মডিউলে ভেঙেছেন, এবং যাচাই স্বয়ংক্রিয় করেছেন।
 
+- **শিক্ষক-নির্মিত আর্টিফ্যাক্ট কেবল পাঠ্যক্রমের সরঞ্জাম নয়, পাঠ্যক্রম নিজেই হতে পারে।** একটি অবস্থানপত্র দর্শন, আইন, পদার্থবিজ্ঞান ও গণিতের জন্য এআই দিয়ে নির্মিত পাঁচটি [[open-source|ওপেন সোর্স]] ব্রাউজার আর্টিফ্যাক্ট নথিভুক্ত করে এবং যুক্তি দেয় যে বোঝাপড়ার প্রমাণ হলো পূর্বাভাস ও ব্যাখ্যা, কেবল হেরফের নয় ([[parlant-teachers-as-makers-genai-2026|Parlant, 2026]])।
+
 সেই পার্থক্যটি প্রতিটি দলের যে জ্ঞানভিত্তি ছিল তা-ই প্রতিফলিত করে, কোনো দক্ষতা-ঘাটতি নয়। এটিই কারণ লেখকেরা যুক্তি দেন যে শিক্ষক প্রস্তুতিতে প্রম্পট-দক্ষতা শেখানোর বদলে শিক্ষাবিজ্ঞানিক, প্রাসঙ্গিক ও প্রযুক্তিগত বিশেষজ্ঞতা একীভূত করা উচিত।
 
 **লেখার সামর্থ্য কেবল একটি প্রবেশাধিকার-গল্প নয়, মূল্যায়নের একটি দাবি।** [[ho-invariant-core-faculty-development-2027|Ho (2026)]] পরিণতিটি টানেন: যদি আর্টিফ্যাক্টগুলো যে চিন্তা উদ্দীপন করার কথা তার আর প্রমাণ না দেয়, তবে মূল্যায়ন অবশ্যই প্রক্রিয়াটি ধরতে হবে, আর প্রক্রিয়া-প্রমাণের জন্য সম্প্রসারিত পর্যবেক্ষণ দরকার যা সীমিত জনবল সরবরাহ করতে পারে না। শিক্ষক-নির্মিত একটি সরঞ্জাম এমন শিক্ষাবিজ্ঞানিক সিদ্ধান্ত, স্ক্যাফোল্ডিং ও উৎসাহ বহন করতে পারে যা কেনা পণ্য করবে না, যা সিদ্ধান্ত-নকশা সেই প্রশিক্ষকের হাতে ফিরিয়ে দেয় যিনি শিখন বিচার করছেন।
+
+হস্তক্ষেপ ছিল ছয় মাসের একটি কমিউনিটি অব প্র্যাকটিস, সরঞ্জাম নয় — আটজন প্রাথমিক বিদ্যালয়ের শিক্ষকের জন্য, যাদের মধ্যে পাঁচজন প্রতিষ্ঠাতা সদস্য প্রথমে যোগ দেন এবং আরও তিনজন সদস্য সহকর্মীর আমন্ত্রণে যোগ দেন। লেখকরা যে পরিবর্তনটির বর্ণনা দেন তা কৌশল নয়, পরিচয় — কিউরেটর থেকে নির্মাতা — এবং দৃশ্যমান অগ্রগতি ভারী পুনঃকাজ লুকিয়ে রেখেছিল; একজন শিক্ষক তাঁর অ্যাপ্লিকেশন 100 বারেরও বেশি ঠিক করেছিলেন, অথচ তা অপরিবর্তিতই দেখাচ্ছিল ([[noh-curators-creators-vibe-coding-cop-2026|Noh, 2026]])।
 
 ## নকশার সমরূপতা: বৈচিত্র্য ছাড়া প্রবেশাধিকার
 

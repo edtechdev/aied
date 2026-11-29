@@ -1,7 +1,7 @@
 ---
 title: Évaluation par les pairs
 created: "2026-08-13T17:54:24-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, group-work-ai]
 pedagogy: [collaborative-learning, metacognition, self-regulated-learning]
@@ -10,10 +10,14 @@ confidence: high
 discipline: [writing education]
 audience: [learners, instructors]
 translation_of: concepts/peer-assessment
-source_updated: "2026-11-22T11:45:00-05:00"
+source_updated: "2026-11-29T13:40:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -77,6 +81,8 @@ Le modèle de conception dominant garde le pair au centre et ajoute l'IA autour 
 La même implémentation de 2024 a fait l'objet d'un second article qui lit les réflexions pour la manière dont les étudiants décrivaient l'outil plutôt que pour la façon dont ils évaluaient le retour. [[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman et al. (2026)]] ont codé les réflexions de révision des 13 sections et 10 cours, et ont constaté que seule la moitié environ des étudiants adoptait les rôles anthropomorphes que l'invite proposait : tuteur (28,6 %) et collaborateur (23,1 %). Le reste se tournait vers l'outil ou la ressource (9,9 %), les amis ou les pairs (7,7 %), le robot ou l'ordinateur (7,7 %), ou des schémas qui leur étaient propres. Les auteurs lisent ce placement comme le point essentiel : les étudiants placent le chatbot à la périphérie d'une écologie d'écriture dont le centre est l'étudiant, les pairs et l'enseignant.
 
 Le schéma se généralise à l'écriture professionnelle. [[gift-ai-pairr-business-writing-2025|MacArthur et al. (2025)]] ont appliqué PAIRR à un cours d'écriture commerciale de troisième cycle où chacun des cinq devoirs majeurs exigeait un brouillon, une analyse du public, une revue par 2–3 pairs, et une révision (34 des 46 étudiants inscrits ont participé ; 69 % multilingues). Les étudiants valorisaient le retour de l'IA mais le trouvaient parfois trop général, et valorisaient la connaissance contextuelle des pairs — « mes pairs l'ont regardé du point de vue de l'employeur… ChatGPT ne l'a pas fait autant. » Un quart des réflexions codées dans la plus grande étude PAIRR exprimait un scepticisme à l'égard du retour de l'IA ou signalait des inexactitudes, ce que les auteurs interprètent comme le développement de la littératie IA. L'étude est descriptive et propre au cours.
+
+C'est l'adoption, et non la qualité, qui constituait la contrainte déterminante. Un assistant intégré à une plateforme où les apprenants produisent des ressources a généré une rétroaction qui satisfaisait la plupart de ses propres critères de qualité auprès de 433 étudiants, mais les étudiants n'ont révisé que 9 % des 7670 occurrences, et une rétroaction notée sur l'achèvement ne leur donnait aucune raison d'agir dessus ([[pozdniakov-ai-peer-feedback-minimal-adoption-2026|Pozdniakov et al., 2026]]).
 
 ## L'IA générative comme soutien au sein du retour entre pairs et de l'évaluation de groupe
 

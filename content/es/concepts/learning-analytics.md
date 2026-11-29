@@ -11,11 +11,15 @@ confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-analytics
-source_updated: "2026-11-27T01:50:00-05:00"
-updated: "2026-11-28T10:30:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -93,6 +97,8 @@ La analítica de sensores y de mirada es una segunda familia de instrumentos que
 
 La analítica del aprendizaje se formula canónicamente como un ciclo que empieza con la actividad del estudiantado, que produce datos, los cuales se procesan en medidas e indicadores que después se traducen en **intervenciones**, y la intervención realimenta la actividad del estudiantado para cerrar el bucle. El paso de intervención es lo que distingue la analítica del mero seguimiento o la mera predicción: sin él, la analítica describe y señala pero nunca cambia el aprendizaje. Este ciclo es el marco organizador para entender dónde se sitúan las herramientas de IA (paneles, generadores de retroalimentación, recomendadores prescriptivos) en la cadena y qué paso automatizan.
 
+Dos agentes de programación a los que se dieron los mismos datos de curso y tres especificaciones construyeron cada uno un panel funcional, y ambos añadieron una columna de riesgo —«On Track», «Monitor» y «At Risk»— que ninguna especificación pedía. La columna se creó en el código que fusionaba los seis archivos CSV, así que precede a todos los gráficos y una revisión de la interfaz nunca se encuentra con la regla que fijó sus umbrales ([[bakharia-hidden-inference-agentic-dashboards-2026|Bakharia, 2026]]).
+
 Un panel orientado al estudiantado vale tanto como su alcance: en un estudio de escritura de grado 9 en Hong Kong, un clasificador de consignas alcanzó un F1 macro de 0,757, cerca de un tercio de los 46 estudiantes abrió los tres paneles de uso de IA generativa, y las diferencias de grupo en copia y en [[prompt-engineering|formulación de consignas]] orientada al aprendizaje no fueron fiables ([[learning-analytics-genai-secondary-writing-2026|Fong et al. (2026)]]).
 
 La analítica puede auditar la tarea antes de que el estudiantado se la encuentre. En cuatro grupos focales con 26 estudiantes universitarios de áreas STEM, la utilidad percibida de un foro de discusión siguió a la demanda cognitiva de la consigna y no a la plataforma, razón por la cual la respuesta de diseño es un panel para el docente que clasifica una consigna en borrador y sugiere revisiones ([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner y Nugent, 2026]]). La detección tiene el punto ciego simétrico: al comparar más de 5.000 consignas con un banco de 572 preguntas, 121 superaron el umbral de similitud de 75 y la revisión manual confirmó 74 como búsqueda de soluciones, de modo que la copia literal era visible y la paráfrasis no ([[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski, Barry y Dosse, 2026]]).
@@ -100,6 +106,7 @@ La analítica puede auditar la tarea antes de que el estudiantado se la encuentr
 Una codificación de frecuencias de datos [[qualitative-research|cualitativos]] es un punto de entrada y no un veredicto: en un estudio con diez participantes, algunos docentes leían las codificaciones de frecuencia como una vía productiva para entrar en el material, mientras otros advertían que ocultan respuestas raras pero críticas, de modo que el diseño mantiene cada vista agregada vinculada al texto literal del estudiantado ([[wordstream-glass-learning-analytics|Nguyen et al. (2026)]]).
 
 ## De la descripción a la intervención
+
 - **La base de evidencia todavía no es evidencia de intervención.** Al sintetizar cuatro estudios en los niveles del estudiantado, la disciplina, el profesorado y la institución, [[learning-analytics-genai-learning-design|Rienties, Divjak y Law (2026)]] encuentran un campo dominado por diseños transversales, de [[self-report-measures|autoinforme]], basados en el discurso y de juicio experto, y reclaman investigación de intervención que ponga a prueba mecanismos causales y resultados distribucionales y de más largo plazo.
 - **Los tipos de intervención no son intercambiables.** Una revisión PRISMA de 39 estudios experimentales y cuasiexperimentales encontró que los prompts se vinculan con la [[self-regulated-learning|autorregulación]] y los resultados de conocimiento, las señales con los procesos atencionales y los empujones con la implicación conductual, de modo que la intervención debe elegirse por el resultado al que apunta ([[rako-prompts-cues-nudges-systematic-review-2026|Rako, Šimić y Rienties, 2026]]).
 

@@ -1,7 +1,7 @@
 ---
 title: ソクラテス式問答法
 created: "2026-10-10T22:53:47-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 connected_resources: [matt-pocock-skills, context-aideatext]
 type: concept
 foundations: [ai-education, critical-thinking]
@@ -12,10 +12,14 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/socratic-method
-source_updated: "2026-11-16T05:34:25-05:00"
+source_updated: "2026-11-26T13:42:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -90,6 +94,8 @@ connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-s
 [[medical-education|臨床]]面接の訓練において、[[ai-standardized-patient-scaffolding-medical-2026|MeduAI-SP 試験（Yang ら、2026年）]]では、[[pedagogical-agent|家庭教師エージェント]]がフラグを立てられた必要性——重要な既往歴の聞き漏らし、時期尚早の打ち切り、対話の行き詰まり、あるいはコミュニケーションの破綻——があったときにのみソクラテス的な促しを行い、集められた情報が主要な診断を支えるのに十分であったかどうかといった省察的な問いとしてそれらを言い表しました。このソクラテス的な足場かけの下で訓練された学生は、観察可能な「共感を表す」というチェックリスト項目で 31 パーセントポイント高いスコアを得ました（ホルム補正後 P = 8.30e-4）、また 1–5 の OSCE のコミュニケーション領域で 0.90 ポイント高いスコアを得ました（P = 4.50e-4）、答えを与えない問いかけを、診断の正確さではなく（84% 対 86%、P = 1.000）、測定可能な患者中心のコミュニケーションの伸びに結びつけています。
 
 忠実性は構成によって保証されるわけではありません。目的に合わせて構成された ISLE の促し役は、学生が逆転させた予測の前のテストの順序を回復させましたが、「どちらの罐がより重いか教えてくれ」と迫られたとき、誰も測定していない質量の値を生み出し、問いかけることからデータの捏造へと踏み越えました（[[embodied-inquiry-ai-facilitator-physics-2026|Tufino & Damiani（2026年）]]）。
+
+[[mikaelyan-socratic-challenger-2026|Mikaelyan ら（2026年）]]は、ある学部の講義で 8 段階の GenAI ソクラテス的ワークフローを描き出し、45 件の振り返りのうち 22 件が明示的なメタ認知の言葉を含み、各段階の評定は高かったものの、学習成果は測定されていないことを見出しました。
 
 ## ナレッジベースにおける研究
 

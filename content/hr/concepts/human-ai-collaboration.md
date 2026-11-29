@@ -6,12 +6,16 @@ confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
-updated: "2026-11-29T03:05:00-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/human-ai-collaboration"
-source_updated: "2026-11-24T13:05:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-08"
@@ -106,6 +110,8 @@ To suradnju čovjeka i umjetne inteligencije čini *pedagoškim* konstruktom kol
 - **Rotacija uloga poluga je suradnje neovisna o umjetnoj inteligenciji.** [[zhu-ai-pair-programming-secondary-2026|Zhu i sur. (2026)]] otkrili su da je rotiranje uloga vozača i navigatora u parenju za programiranje snizilo kognitivno opterećenje i anksioznost pri programiranju bez obzira je li bila prisutna UI podrška, pa dio dobitka pripada ljudskom uparenju, a ne alatut.
 
 - **Kompetencija kao odgovorno delegiranje.** [[li-human-ai-professional-competence-2026|Li i Torrisi-Steele (2026)]] uvode kompetenciju suradnje čovjeka i umjetne inteligencije i, na 560 učenika i 240 nastavnika, nalaze da samo kognitivno delegiranje ne predviđa tu kompetenciju (β = −0,041, p = 0,242), dok je predviđaju kognitivno vlasništvo i iskustvena prosudba; nastavnici isto tako odvajaju izvršno delegiranje od ne-delegirane provjere i prosudbe.
+
+Jedinica suradnje također se opisuje kao trijada, a ne dijada. U tom prikazu sustav pridonosi dijaloški responzivnim sadržajem, dok epistemička odgovornost ostaje na čovjeku, a kompetencija koja je nosi jest generativno-evaluativno rasuđivanje o trećem elementu čiji se doprinos mora i sam vrednovati ([[conrad-dyad-triad-human-ai-collaboration-2026|Conrad, 2026.]]). Način neuspjeha koji se ondje imenuje jest uzajamno delegiranje, u kojem zadatak i osmišljava sustav i dovršava ga, a osobi ostaje da čita rezultat.
 
 ## Veze
 

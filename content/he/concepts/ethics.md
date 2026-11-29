@@ -1,7 +1,7 @@
 ---
 title: אתיקה
 created: "2026-10-12T19:40:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, institutional-ai-policy]
 type: concept
 foundations: [academic-integrity, ai-literacy]
@@ -9,10 +9,14 @@ ethics: [bias-mitigation, equity-in-ai-education, privacy, pedagogical-safety]
 confidence: high
 institutions: [governance, regulation]
 translation_of: concepts/ethics
-source_updated: "2026-11-21T08:52:26-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -69,9 +73,8 @@ connected_notebooks:
 
 **האתיקה מרכזית לתחום אך לעתים נדירות מהווה תוצאה.** לאורך 394 מחקרי בינה מלאכותית יוצרת בהשכלה גבוהה, אתיקה ויושרה אקדמית היו בין התוצאות שנחקרו פחות מכולן, ושיטות ממשל דווחו בחסר ([[mapping-genai-higher-ed-scoping-review|Lin et al. (2026)]]).
 
-- **מסגרות נורמטיביות אינן מתחלפות.** בין 151 סטודנטים לתואר ראשון בספרד, שוויון מוסרי היה תנאי הכרחי לכוונה להשתמש ב-LLMs להכנה לבחינות (d = 0.338) אך לא חוזה מספיק, בעוד ששיפוטים תוצאתיים (β = 0.350) ודאונטולוגיים (β = 0.329) כן היו — סטודנטים מיישמים מספר מסגרות נורמטיביות ([[ethical-conditions-llm-exam-preparation-2026|Pérez-Portabella et al. (2026)]]).
-- **מבנה רב-ממדי משותף.** ששת הנושאים ב[[bilgic-sever-ethical-dimensions-ai-higher-ed-2026|Bilgiç & Sever]] — החוצים אתיקת נתונים, אתיקת אלגוריתם ואתיקה פדגוגית — יוצרים שרשרת סיבתית מקושרת מעקרונות בסיסיים (שקיפות, אחריות, הוגנות, אוטונומיה) אל תוצאות התנהגותיות, ומדגישים ששימוש אחראי בבינה מלאכותית תלוי במפת-דרכים מוסדית ברורה לא פחות מאשר במודעות אישית.
 - **משמעות אתית עולה עם רמת ההשכלה.** [[licardo-students-ethical-challenges-genai-2026|Licardo & Šindić (2026)]] סקרו 1,299 סטודנטים סלובנים בחינוך יסודי, על-יסודי ובהשכלה גבוהה ומצאו שהחשיבות הנתפסת של אתגרים אתיים בבינה מלאכותית יוצרת עלתה באופן מונוטוני עם הרמה. ידע AI שנמדד בדיווח עצמי וההכרות לא הוסיפו דבר ניתן-לגילוי, ולכן ציר הרמה, ולא הידע הקודם, ארגן את הדאגה האתית.
+- שאלות אתיות גברו עם האמון ולא חסמו אותו, כאשר מחברות ואחריות נעשו דחופות יותר לסטודנטים להוראה שהחלו להישען על המודל. המחקר קורא לאי-הנוחות הזה שיפוט אתי מתפתח, ולכן אי-ודאות גוברת בשאלה מי עיצב מה מסמנת שלב בשותפות ולא התנגדות לאימוץ ([[chimwayange-teacher-genai-partnership-design-technology-2026|Chimwayange, 2026]]).
 
 ## מעקרונות לממשל מוסדי
 

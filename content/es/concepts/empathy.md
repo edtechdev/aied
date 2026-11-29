@@ -1,7 +1,7 @@
 ---
 title: Empatía
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-11-15T10:10:18-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [professional-training, experiential-learning, social-emotional-learning]
@@ -10,11 +10,15 @@ ethics: [pedagogical-safety, privacy]
 audience: [instructors, medical educators, curriculum designers, researchers]
 level: [higher ed, k 12]
 confidence: medium
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_of: concepts/empathy
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-10"
@@ -47,6 +51,8 @@ La IA entra en tres puntos distintos, y confundirlos es la principal fuente de c
 3. **La IA como actor empático.** [[conversational-ai|Chatbots]] que interpretan a pacientes, entrenadores o acompañantes y están diseñados para parecer comprensivos, lo que plantea si la empatía es real, representada o un sustituto del contacto humano.
 
 Los dos primeros se refieren a quien aprende; el tercero, a los sistemas. Una página que los mezcle producirá afirmaciones como «la IA mejora la empatía» que significan tres cosas distintas.
+
+La [[deskilling|pérdida de habilidades]] también alcanza el dominio afectivo, cuando la empatía misma se delega a una máquina.
 
 ## ¿Se puede enseñar la empatía?
 
@@ -81,6 +87,7 @@ La línea de trabajo más reciente pregunta qué le hace la empatía de la IA a 
 Para la educación, esto corta en dos direcciones. Un [[curriculum-design|currículo]] que usa la IA para practicar empatía puede estar construyendo la habilidad; una cultura de campus que deriva el apoyo emocional a los chatbots puede estar erosionando la motivación para usarla. Los dos efectos son compatibles, y nada en la literatura actual los mide juntos.
 
 ## Implicaciones para la práctica
+
 - **Separe las tres preguntas.** Cuando alguien afirme que la IA mejora la empatía, pregunte si se refiere a enseñar a personas, medir a personas o simular empatía. La evidencia es distinta en cada caso.
 - **No acepte la autoeficacia como resultado de empatía.** La confianza es barata y sube tras casi cualquier ensayo; la observación, los pacientes estandarizados o las valoraciones de pacientes son las medidas que importan.
 - **Trate las puntuaciones de visión como lectores secundarios.** La detección de contacto físico es utilizable para la [[formative-assessment|retroalimentación formativa]]; la de sonrisas y de contacto visual no lo es sin un contexto de escenario que el modelo no tiene.

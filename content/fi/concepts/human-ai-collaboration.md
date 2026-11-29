@@ -6,12 +6,16 @@ confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
-updated: "2026-11-29T03:05:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 translation_of: "concepts/human-ai-collaboration"
-source_updated: "2026-11-24T13:05:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-08"
@@ -103,6 +107,8 @@ Tämä tekee ihmisen ja tekoälyn yhteistyöstä *pedagogisen* konstruktin yhtä
 - **Kumppanuus ulottuu itse tutkimusprosessiin, ei vain opiskelijoiden oppimiseen** — [[potter-participatory-design-writing-analytics-2026|Potter et al. (2026)]] antoivat GPT-4o:n luonnostella koodeja ja alustavia teemoja turvallisessa RAG-alustassa, kun kolme ydintutkijaa ja kaksi ulkoista validoijaa säilyttivät tulkitsevan auktoriteetin ja konsolidoivat neljä lopullista teemaa. Hybridityönkulku jakoi tutkijoiden työtä uudelleen sen poistamisen sijaan.
 - **Roolirotaatio on yhteistyövipu riippumaton tekoälystä.** [[zhu-ai-pair-programming-secondary-2026|Zhu et al. (2026)]] havaitsivat, että ohjaajan ja tarkkailijan roolien rotatio pariohjelmoinnissa laski kognitiivista kuormitusta ja ohjelmointiahdistusta silloinkin, kun tekoälytukea ei ollut, joten osa hyödystä kuuluu ihmisten pariaiolle eikä työkalulle.
 - **Kompetenssi on vastuullinen delegointi.** [[li-human-ai-professional-competence-2026|Li ja Torrisi-Steele (2026)]] esittelevät Human–AI Professional Competence -käsitteen ja havaitsivat 560 oppijan ja 240 kouluttajan aineistossa, ettei kognitiivinen delegointi yksin ennusta sitä (β = −0,041, p = 0,242), kun taas kognitiivinen omistajuus ja kokemuspohjainen harkinta ennustavat; kouluttajat erottavat samoin delegoitavissa olevan suorituksen delegoimattomasta varmentamisesta ja harkinnasta.
+
+Yhteistyön yksikkö kuvataan myös triadiksi dyadin sijaan. Siinä kuvauksessa järjestelmä tuottaa dialogisesti responsiivista sisältöä, kun taas episteeminen vastuu jää ihmiselle, ja sitä kantava kompetenssi on generatiivis-evaluatiivinen päättely kolmannesta elementistä, jonka panos on itsessään arvioitava ([[conrad-dyad-triad-human-ai-collaboration-2026|Conrad, 2026]]). Siinä nimetty epäonnistumistapa on vastavuoroinen delegointi, jossa tehtävän sekä suunnittelee että suorittaa järjestelmä ja ihminen jää lukemaan tulosta.
 
 ## Yhteydet
 

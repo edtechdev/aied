@@ -6,12 +6,16 @@ technology: [adaptive-learning, personalized-learning]
 assessment: [assessment]
 confidence: medium
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-11-13T13:20:00-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 translation_of: concepts/mastery-learning
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -36,6 +40,8 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, neural
 
 숙달 학습은 성취를 일정하게 유지하고 시간과 지원은 달라지도록 한다고 봅니다. 학습자는 작고 잘 순서화된 단원들을 거치며, 무엇을 배웠는지와 무관하게 다음으로 넘겨지는 대신 숙달 기준을 충족할 때까지 교정적 피드백을 받습니다. Bloom의 재구성은 빈번한 [[formative-assessment|형성평가]]과 능력에 대한 명시적 정의를 교수의 중심에 놓으며, 바로 이 조합 — 진단, 피드백, 적응적 속도 조절 — 을 [[adaptive-learning|적응 학습]]과 [[intelligent-tutoring|지능형 튜터링]]이 자동화합니다. 따라서 AI는 숙달 접근의 실현 가능성을 넓히는 동시에, 생성된 피드백이 숙달을 인증할 만큼 잘 보정되었는지에 대한 질문을 날카롭게 만듭니다.
 
+기준에서의 무보조 수행은 또한 [[deskilling|탈숙련]]에 대한 실질적 시험입니다.
+
 ## 기원과 핵심 아이디어
 
 Bloom의 숙달 학습은 교수의 목표를 "학생들을 적성에 따라 분류하는 것"에서 "진급 전에 능력을 보장하는 것"으로 재구성했습니다. 전통적 교수가 시간을 고정하고 성취를 변수로 다루는 반면, 숙달 학습은 이를 뒤집습니다. 성취를 일정하게 유지하고 시간, 피드백, 연습이 달라지도록 합니다. 학습자는 작고 잘 순서화된 단원들을 거치며, 결정적으로 숙달 기준에 미치지 못할 때 교정적 피드백을 받습니다. 그렇지 않고 그냥 다음으로 넘어가지 않습니다. 이는 학습자가 진급할 준비가 되었는지 진단하는 빈번하고 부담이 낮은 점검인 [[formative-assessment|형성평가]]을 모델의 심장에 놓으며, 좌석 시간이 아닌 관찰 가능한 수행에 연결된 [[assessment|평가]]의 명확한 개념을 전제로 합니다.
@@ -59,7 +65,7 @@ Bloom의 숙달 학습은 교수의 목표를 "학생들을 적성에 따라 분
 
 - **공유 통제(shared-control) 숙달 학습은 학습자의 과제 선택 전략만큼만 효율적입니다.** 한 시뮬레이션 연구(실행당 1,000명의 [[simulating-students|시뮬레이션 학습자]], 실제 MathTutor 및 DataShop 로그에 맞춰 추정한 AFM과 BKT 매개변수)는 아홉 가지 과제 선택 전략을 비교했습니다. 효율성은 한 자릿수 차이로 달라집니다. 최악의 경우 숙달 손실이 가장 작은 기술을 고르는 위험 회피적 "Minimize Worst Case Loss" 전략은 방정식 풀이에서 30.28배의 과잉 연습을(그래프 해석에서는 28.93배) 낳은 반면, 다른 전략들에서는 평균 1.73 +/- 0.38이었습니다. 표적화된 시스템 제약이 이를 정밀하게 구제합니다. 과제 선택 제약은 과잉 연습을 12.88/14.46배로 줄이고, "Prefer Harder" 편향의 문제 선택은 이를 1.98배로 줄입니다(Cohen's d = 1.86) — 한편 이미 효율적인 전략들은 영향을 받지 않습니다. 설계 시사점: 제약은 전략 인식적이어야 하며, 병리적인 자기 조절자는 보호하되 좋은 전략에는 부담을 주지 말아야 하며, 30배의 과잉 연습에 학생들을 노출해 문제를 발견하기보다 시뮬레이션 우선 재설계가 바람직합니다. ([[simulating-learner-task-selection|Noh, 2026]])
 
-기준 기반 채점(standards-based grading)은 숙달 학습의 평가적 대응물이며, [[mesny-innovative-assessment-grading-management-2026|Mesny, Roberge-Maltais & Galy (2026)]]는 이를 고등교육 교육자들이 채택할 수 있는 "평가를 통한 학습"에 부합하는 다섯 가지 혁신적 실천 중 하나로 식별하지만 — 경영교육 담론에서는 사실상 사라져 있음을 발견합니다. 저자들은 이를 규범적 장벽에 돌립니다. 규준 참조적인 "커브 채점", 외적 신호(순위, 인턴십, 인증), 그리고 학생들의 도구적 사고방식이 모두 숙달 지향적이고 성적 없는 접근에 저항한다는 것입니다. 그들의 권고는 점진적 실험입니다 — 예를 들어 확대하기 전에 단일 과제에 기준 기반 루브릭을 도입하는 것 — 이며, 프로그램 차원의 조율과 문서화된 교수법(Scholarship of [[teacher-role|Teaching]]) 및 학습 증거가 뒷받침되어야 합니다.
+기준 기반 채점(standards-based grading)은 숙달 학습의 평가적 대응물이며, [[mesny-innovative-assessment-grading-management-2026|Mesny, Roberge-Maltais & Galy (2026)]]는 이를 고등교육 교육자들이 채택할 수 있는 "평가를 통한 학습"에 부합하는 다섯 가지 혁신적 실천 중 하나로 식별하지만 — 경영교육 담론에서는 사실상 사라져 있음을 발견합니다. 저자들은 이를 규범적 장벽에 돌립니다. 규준 참조적인 "커브 채점", 외적 신호(순위, 인턴십, 인증), 그리고 학생들의 도구적 사고방식이 모두 숙달 지향적이고 성적 없는 접근에 저항한다는 것입니다. 그들의 권고는 점진적 실험입니다 — 예를 들어 확대하기 전에 단일 과제에 기준 기반 [[rubrics|rubrics]]을 도입하는 것 — 이며, 프로그램 차원의 조율과 문서화된 교수법(Scholarship of [[teacher-role|Teaching]]) 및 학습 증거가 뒷받침되어야 합니다.
 
 ## 흔한 오해
 

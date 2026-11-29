@@ -10,11 +10,15 @@ confidence: high
 institutions: [educational-policy-ai, regulation]
 connected_resources: [code-viva, fpds-apps-and-resources, institutional-ai-readiness-pack, process-feedback, student-guide-to-ai, ai-infused-assignment-playbook, designing-university-assessment-ai-2027]
 translation_of: concepts/academic-integrity
-source_updated: "2026-11-24T18:30:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -155,6 +159,8 @@ Een derde route ligt tussen detectie en herontwerp. [[akcapinar-ai-cheating-risk
 Studenten de pen geven levert een striktere grens op dan er een opleggen. [[rodak-hire-ai-future-focused-literacy-2026|Rodak (2026)]] liet 72 studenten in drie secties van een verplichte bachelorcursus zakelijk schrijven samen het AI-beleid van de cursus schrijven en vervolgens een taakomschrijving schrijven voor een genoemde assistent. Elke lijst sloot niet-gemelde kopieer-en-plak, het laten maken van opdrachten door de assistent en door AI verzonnen bronnen uit, terwijl 81% de assistent inhuurde voor oefenvragen en proeflezen. De lijnen lezen als auteurschap in plaats van naleving, en zij veranderen 'mag ik AI gebruiken' in 'valt dit binnen de opdracht'.
 
 Integriteitsframing heeft ook een gedragsmatig dividend: [[habit-over-intention-genai-help-seeking-engineering-2026|Pao et al. (2026)]] vonden dat bezorgdheid over academische integriteit de enige construct was die de verdranging van hulp zoeken bij mensen door generatieve AI bij Filippijnse technische studenten verminderde, dus een educatief integriteitskader behoudt de menselijke ondersteuning die een verbod onaangeroerd laat.
+
+Deze verschuiving kost docenten tijd: het herbouwen van één bachelorvak ICT rond korte wekelijkse online quizzen, conceptinzendingen en een mondelinge presentatie in week 11 leverde een aanzienlijke toename van de werklast van docenten op. De auteurs behandelen die toename als bewust ontworpen in plaats van bijkomstig, noemen de druk die zij verlichtte AI-vermoeidheid, en lezen die vermoeidheid als een symptoom van een outputgericht beoordelingsontwerp met hoge inzet, niet van de tools ([[galea-ai-fatigue-compassionate-practice-2026|Galea, 2026]]).
 
 ## Verbanden
 

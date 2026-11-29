@@ -2,7 +2,7 @@
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 title: Le développement éducatif
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 connected_faqs: [ai-save-instructor-time, faculty-ai-competencies, faculty-development-ai]
 type: concept
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role, teacher-ai-competency]
@@ -11,10 +11,14 @@ level: [higher ed, k 12]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/educational-development
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -155,6 +159,8 @@ Participation et substance peuvent évoluer en sens opposés, et la raison est s
 **Le contexte change la forme du développement, pas son besoin.** En éducation médicale, une résidence en IA traite le développement des enseignants et l'apprentissage conjoint comme le mécanisme même, et non comme un ajout ([[bursic-ai-residency-education-curriculum-2026|Bursic et al.]]). Une revue de 86 ressources sur la petite enfance identifie le développement des éducateurs comme l'un de ses quatre thèmes ([[early-childhood-ai-holistic-competencies-review-2026|la revue]]). Le renouvellement de l'enseignement technique et professionnel (CTE) recourt au développement des enseignants dès que le changement de programme expose un déficit de compétences ([[wang-legacy-curriculum-ai-cte-renewal-2026|Wang]]). Et parmi 146 enseignants, l'engagement dans le développement professionnel médiatisait le lien entre la motivation et l'intention d'utiliser l'IAG ([[yuan-teacher-need-satisfaction-genai-2026|Yuan et al.]]).
 
 Un exemple travaillé du modèle de cohorte vient d'une bibliothèque universitaire. [[jordan-faculty-ai-oer-creation-2025|Jordan et al. (2025)]] ont versé des bourses à sept enseignants pour un programme de huit semaines combinant quatre semaines d'enseignement, le développement d'un projet autonome et une rétroaction par les pairs, ancré dans les principes d'apprentissage adulte de Knowles et dans le cadre d'invites CLEAR. Les gains étaient modestes en familiarité avec l'IA et plus importants en familiarité avec les REL, et les auteurs traitent la bourse et la convention collective qui a permis de rémunérer les vacataires comme une partie de l'intervention plutôt que comme de l'administration.
+
+Les éducateurs contournent un développement professionnel qu'ils lisent comme une mise à jour d'outil. Dans les mêmes entretiens menés avec des éducateurs, des étudiants et des spécialistes du développement éducatif, la formation à l'IA qui suscitait de la résistance était la démonstration technique pas à pas. Ce que les participants décrivaient comme utilisable était un soutien rattaché à leur propre discipline et aux décisions qu'ils prennent déjà, et l'adoption était bornée par la charge de travail et par une culture de la récompense de la recherche qui traite le développement de l'enseignement comme facultatif ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). Cela déplace le problème de l'adoption : d'un déficit de compétences vers un problème d'incitation, qu'aucun contenu d'atelier ne corrige.
 
 ## Idées fausses courantes
 

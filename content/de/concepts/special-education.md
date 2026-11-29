@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: Sonderpädagogik
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-18T18:50:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [ai-education]
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
@@ -10,10 +10,14 @@ connected_faqs: [ai-disabled-neurodivergent-learners]
 level: [special education, k 12, higher ed]
 confidence: high
 translation_of: concepts/special-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-27T09:55:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -52,6 +56,8 @@ Sonderpädagogik ist eine Domäne, in der KI-Fähigkeit zu Personalisierung und 
 
 **KI für Legasthenie über Detektion, Unterstützung und personalisiertes Lernen hinweg.** Ein interdisziplinärer [[meta-analysis-systematic-review|systematischer Review]] von 2026 (Dabaghi, D'Urso & Sciarrone, PRISMA-geleitet, 2018–2024, n=72) kartiert, wie KI Studierende mit Legasthenie in der Bildung unterstützt, und findet KI genutzt für Detektion, assistive Unterstützung und personalisiertes Lernen –, aber mit diesen Strängen, die parallel statt in Integration evolvieren, stärker getrieben durch technologische Gelegenheit als durch konsolidierte Bildungstheorie. ML-basierte Hilfs-Bildung-Werkzeuge fallen in fünf Bereiche (spezifische Anwendungen, Engagement, Personalisierung, Empfehlung, generische Unterstützung), betonen dennoch technische Leistung und Klassifikationsgenauigkeit, während sie ökologische Validität und praktische Einsatz in Klassenräumen übersehen. Detektionsforschung (EEG, Eye-Tracking, ML-Modelle) priorisiert frühe Intervention und zeigt diagnostisches Versprechen, erfordert aber oft spezialisierte Ausstattung und kontrollierte Umgebungen, was Skalierbarkeit und Barrierefreiheit in typischen Schulumgebungen begrenzt. Offene Herausforderungen schließen begrenzte experimentelle Validierung, Skalierbarkeit, [[ethics|Ethik]]-/Datenschutzbedenken bei sensiblen studentischen Daten, begrenzte Unterstützung und Training für Lehrkräfte und Sprach-/Kulturschranken ein (die meiste Forschung zielt auf englischsprachige Populationen).
 
+**Eine Landkarte des Feldes über sechs Jahrzehnte.** Eine bibliometrische Analyse von 977 in Scopus indexierten Publikationen von 1964 bis 2024 fand, dass der Output nach 2010 stark beschleunigte, konzentriert in den Vereinigten Staaten (12,4 %) und China (9,0 %), wobei technikorientierte Cluster dichter waren als pädagogisch fokussierte ([[nzeyimana-ai-special-education-bibliometric-2026|Nzeyimana und Hussein, 2026]]).
+
 **Kognitive Entlastung für Studierende mit Lernbehinderungen (SWLDs).** [[seung-basham-cognitive-offloading-swld-2026|Seung & Basham (2026)]], ein konzeptueller Review in einer *Learning Disability Quarterly*-Sonderreihe zu KI für Studierende mit LD, rahmen [[generative-ai|GenAI]]-Nutzung für SWLDs durch die Linse der [[cognitive-offloading|kognitiven Entlastung]] neu. Sie argumentieren, dass GenAI je nachdem, wie Entlastungsentscheidungen mit den kognitiven und [[motivation|motivationalen]] Profilen von SWLDs interagieren (Exekutivfunktions- und Arbeitsgedächtnis-Herausforderungen, erhöhte kognitive Last, anstrengungsvermeidende Leistungsziele, geringere akademische Selbstwirksamkeit und aufgeblasene Erwartungen gegenüber GenAI) und mit Instruktionsdesign, eine **kompensatorische Hilfe oder ein Kurzweg** sein kann. Für Lesen und Schreiben kann GenAI Zugang stützen (Textnivellierung, Zusammenfassen, [[multimodal|multimodale]] Ausgaben, Planen, Entwerfen, Revisionsfeedback), während höherstufiges [[student-engagement|Engagement]] bewahrt wird –, aber exzessive Entlastung riskiert, die Verstehens-, Planungs- und Monitoringprozesse zu umgehen, die für diese Lernenden bereits fragil sind, „[[metacognition|metakognitive]] Faulheit" zu fördern und Literalitätsschwierigkeiten über Domänen hinweg zu verschärfen. Das Papier positioniert **instruktionale [[guardrails|Leitplanken]]** als den Schlüssel-moderierenden Faktor und empfiehlt, strategische Entlastung zu [[teacher-role|lehren]], [[ai-literacy|KI-Kompetenz]] aufzubauen, um Vertrauen in Werkzeuge zu kalibrieren, Beherrschungserfahrungen zu sequenzieren, um [[self-efficacy|Selbstwirksamkeit]] aufzubauen, und Aufgaben und Assessment an IEP-Zielen auszurichten, die Kompetenzentwicklung gegenüber Substitution priorisieren. Das erweitert die Sonderpädagogik-Abdeckung der Wissensbasis auf die Gerechtigkeitsdimension der Entlastung: dasselbe Werkzeug, das Barrieren für Zugang senkt, kann, wenn ungesichert, für die Übung einspringen, die SWLDs am meisten brauchen.
 **KI-generierte Interventionsinhalte brauchen Vorgenerierungs-Kontrollen, nicht nur Review.** [[adapted-stories-social-story-intervention-2026|Enkhjargal et al. (2026)]] fanden, dass Praktikerinnen und Praktiker das co-gestaltete Social-Story-Werkzeug als hoch gebrauchstauglich bewerteten (SUS 86.8), seine Bilder dennoch als generisch westlich und seinen Verhaltenstracker als fehlangepasst an zielverbundene klinische Urteilskraft bezeichneten — Einschränkungen, die sie schon vor der Generierung festgelegt hätten.
 
@@ -66,6 +72,8 @@ Sonderpädagogik ist eine Domäne, in der KI-Fähigkeit zu Personalisierung und 
 - **KI nutzen, um Leistungslücken zu schließen (nicht zu verbreitern).** [[adhd-video-segmentation-computing-education|KI-segmentierte Videos]] beseitigten die ADHS-Leistungslücke –, adaptive KI dort einsetzen, wo Evidenz zeigt, dass sie Ergebnisse egalisiert, nicht wo sie bloß automatisiert.
 - **Behinderten-geführtes verkörpertes Design zentrieren.** [[embodied-string-learning-blindness-low-vision-musicians|Blinde/sehbehinderte Musikerinnen und Musiker]]-Forschung zeigt, dass nicht-visuelle, behinderten-geführte Strategien visuelle Standard-Schnittstellen übertreffen –, KI mit der Expertise von Lernenden mit Behinderung bauen und adaptieren.
 - **Gegen epistemische Marginalisierung absichern.** [[genai-minoritized-knowledges-disability|Kritische Perspektiven]] warnen, dass westlich-zentrierte Trainingsdaten behinderten-zentriertes Wissen marginalisieren können –, KI-Inhalte und -Werkzeuge auf epistemische Gerechtigkeit neben [[equity-in-ai-education|Gerechtigkeit]] prüfen.
+
+[[randolph-ai-special-education-replication-2026|Randolph et al. (2026)]] wiederholten die KI-Studie zu IEP-Zielen und fanden, dass der mittlere Vorteil einem Within-Participant-Modell nicht standhielt, bei schlechter Übereinstimmung zwischen ChatGPT- und menschlichen Bewertungen, was davor warnt, KI-entworfene Ziele als gleichwertig mit von Menschen geschriebenen zu behandeln.
 
 ## Verbreitete Fehlvorstellungen
 

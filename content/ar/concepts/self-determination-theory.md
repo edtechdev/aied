@@ -1,7 +1,7 @@
 ---
 title: نظرية تحديد الذات
 created: "2026-10-13T00:04:00-04:00"
-updated: "2026-11-22T16:05:00-05:00"
+updated: "2026-11-29T12:46:38-05:00"
 type: concept
 foundations: [ai-education, teacher-ai-competency]
 pedagogy: [motivation, self-determination-theory]
@@ -9,10 +9,14 @@ technology: [affective-computing]
 audience: [learners]
 confidence: high
 translation_of: concepts/self-determination-theory
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-24T07:20:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-12"
@@ -57,6 +61,8 @@ connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning
 - **الوفرة ليست استخدامًا.** مع 406 طلاب في الصفوف 5–8 كتبوا مرتين، مرة بلا أدوات رقمية ومرة بالذكاء الاصطناعي التوليدي اختياريًا، انخفض إشباع الاستقلالية (Δ = −0.28) بينما بقي متوسط التنظيم مستقرًا، ولم تتنبّأ درجة استخدام الذكاء الاصطناعي بأي عضوية في ملمح ([[schweder-motivational-organization-ai-writing-sdt-2026|Schweder وGrahl (2026)]]).
 
 والاستقلالية، لا السهولة، هي ما حمل مكسب الدافع هنا. فقد وجدت [[rct|تجربة عشوائية مضبوطة]] بثلاثة أذرع أن مدرّساً يحجب التلميحات، فأبقى المتعلّمين يبنون حلّهم بأنفسهم، كان الذراع الوحيد الذي رفع الدافع الجوهري (2.82 مقابل 2.42)، بينما لم يفعله ChatGPT غير المقيَّد الذي يقدّم الإجابة (2.64، p = .076) ([[bassner-performance-learning-dissociation-ai-programming-2026|Bassner et al. (2026)]]).
+
+وعلى المستوى الجماعي، صنّف [[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya & Yildiz Durak (2026)]] 18 نشاطًا في النمذجة الرياضية بوساطة ChatGPT-4o مقابل الاستقلالية والكفاءة والترابط الجماعية، إلى جانب سمات [[sociocultural-learning|التنظيم المشترك اجتماعيًا]]. وقد حُكم على ChatGPT-4o بأنه فعّال في الكفاءة والاستقلالية لكنه محدود في الترابط، وقليلة هي الأنشطة التي استهدفته مباشرة.
 
 ويشتدّ اختبار تكويني بالنقطة: فمن بين 498 طالباً جامعياً في الطب، كان استخدام الذكاء الاصطناعي التوليدي مرتبطاً بإشباع الحاجات ارتباطاً ضعيفاً فقط (β = 0.155) وثبت أنه غير لازم للمشاركة المرتفعة، بينما كان إشباع حاجة الكفاءة الشرط المحوري في أقوى تكوين ([[genai-learning-engagement-medical-undergraduates-2026|He et al. (2026)]]).
 

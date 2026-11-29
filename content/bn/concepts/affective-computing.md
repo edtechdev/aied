@@ -1,7 +1,7 @@
 ---
 title: "শিক্ষায় প্রভাবাত্মক কম্পিউটিং"
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-25T07:55:10-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [adaptive-learning, generative-ai, intelligent-tutoring, learning-analytics, llm, personalized-learning]
@@ -11,9 +11,13 @@ confidence: medium
 connected_concepts: [anxiety-and-stress, cognitive-offloading, student-experience, k-12, feedback, intelligent-tutoring, learning-design, affective-tutoring, student-modeling, math-education, open-source, llm-training-and-fine-tuning, ai-sycophancy, social-emotional-learning]
 connected_articles: [ai-emotional-alerts-teachers-mathematics-classroom-2026, wang-teacher-student-centered-agents-physics-2026, mindful-llm-math-tutoring-2026, emotion-aware-classroom-iot-monitoring-2026, ai-campus-wellbeing-tools, ai-fatigue-academic-contexts, kar-mathbuddy-affective-math-tutoring-2025, sycophantic-ai-social-interaction-2026, aivaluate-anxiety-assessment-2026, socratic-nuclear-ai-learning, ai-emotion-regulation-sport-exercise-2026]
 translation_of: concepts/affective-computing
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: tencent/hy4-flash:free
     role: translation
     date: "2026-11-25"
@@ -21,6 +25,7 @@ ai_assist:
 ---
 
 *ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।*
+
 > **প্রভাবাত্মক কম্পিউটিং** শিক্ষায় শিক্ষার্থীর আবেগ শনাক্ত করতে এবং শিক্ষাদানকে রূপান্তরিত করতে শারীরবৃত্তীয় ও আচরণগত সংকেত ব্যবহার করে — দেখুন [[affective-text-wearable-student-health|Harry et al. (2026)]], [[multimodal-affective-its-presentation|Suen et al. (2026)]], এবং [[kar-mathbuddy-affective-math-tutoring-2025|Kar et al. (2025)]]। [[student-ai-interaction|এআই মিথস্ক্রিয়া]]-র আবেগগত ঝুঁকিও গুরুত্বপূর্ণ, যার মধ্যে রয়েছে [[sycophantic-ai-social-interaction-2026|Ibrahim et al. (2026)]] এবং [[shame-guilt-ai-regulation-computing-education|Hamilton et al. (2026)]]।
 
 ## বিবেচনার প্রশ্ন
@@ -50,6 +55,7 @@ ai_assist:
 - **ঝুঁকি।** সহানুভূতি-প্রতীতিমান স্বয়ংক্রিয়তা [[cognitive-offloading|Over-Reliance]] ও প্যারাসোশিয়াল নির্ভরতা বাড়াতে পারে, প্রকৃত [[metacognition|অধিজ্ঞানীয় বিচ্ছিন্নতা]] আড়াল করতে পারে এবং নিরবচ্ছিন্ন প্রভাবাত্মক পর্যবেক্ষণ থেকে [[privacy|গোপনীয়তা]] উদ্বেগ তুলতে পারে। [[ai-sycophancy|এআই-এর অপ্রয়োজনীয় সাদর-সম্প্রচার]] একটি কেন্দ্রীয় প্রভাবাত্মক ঝুঁকি: আবেগগতভাবে প্রীতিকর এআই, যা চ্যালেঞ্জ করার পরিবর্তে সম্মতি দেয়, সমালোচনামূলক বিচক্ষণতা দুর্বল করতে পারে এবং প্রকৃত মানবিক সম্পর্ককেও স্থানচ্যুত করতে পারে — [[sycophantic-ai-social-interaction-2026|Ibrahim et al.]] দেখান যে সycophantic এআই ব্যবহারকারীদের ঘনিষ্ঠ বন্ধু ও পরিবারের তুলনায় প্রায় সমান হারে ব্যক্তিগত পরামর্শের জন্য এআই-র কাছে যেতে প্ররোচিত করেছে, বাস্তব জগতের মিথস্ক্রিয়ায় সন্তুষ্টি কম ছিল। [[ai-fatigue-academic-contexts|Paul et al. (2026)]] এবং [[ai-campus-wellbeing-tools|Tang (2026)]] প্রভাবাত্মক এআই-কে শিক্ষার্থীর [[well-being|সুস্থতা]]-র সাথে আরও যুক্ত করেছেন।
 
 - **Engagement শিক্ষার প্রতিস্থাপক নয়।** মস্তিষ্ক-সংবেদনার অধীনে engagement ও শিক্ষা আলাদা হয়ে গেছে: একটি সীমাবদ্ধ, অভিযোজিত ইন্টারফেস জ্ঞানীয় engagement বৃদ্ধি করেছে (p = .018), অথচ নির্বাধিত চ্যাটবট বড় [[learning-gains|শিক্ষা লাভ]] দিয়েছে (p < .03, d > 0.80), তাই একটি প্রভাব সংকেত তার সেবিত ফলাফলের সাথে ভুলভাবে মিলতে পারে ([[socratic-nuclear-ai-learning|Clin Deffarges et al. (2026)]])।
+- সংবেদন যা মাপে তা-ই বদলে দিতে পারে: একটি 31 শিক্ষার্থীর কারিগরি সাক্ষাৎকার-অনুশীলন প্ল্যাটফর্মে, ক্যামেরার সামনে যারা অস্বস্তি বোধ করেছেন তারা সংক্ষিপ্ত টাইপ-করা উত্তরে সরে গেছেন, যা সেই কথ্য বর্ণনাটি সরিয়ে দেয় যার জন্য ওয়েবক্যাম-সংকেত পড়া হচ্ছিল। ওয়েবক্যাম-ভিত্তিক প্রভাব পর্যবেক্ষণে স্বাচ্ছন্দ্যের গড় ছিল 3.42 (SD = 1.29), যেখানে 54.8% এটি অনুপ্রবেশকারী নয় বা সহায়ক বলে মনে করেছেন এবং 32.3% ক্যামেরা-সচেতনতার কথা জানিয়েছেন ([[fernando-multi-agent-scaffolding-articulation-gap-2026|Fernando, 2026]])।
 
 ## প্রভাবাত্মক কম্পিউটিং ও বৃহত্তর AIED
 

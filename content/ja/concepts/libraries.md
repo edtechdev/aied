@@ -12,12 +12,16 @@ level: [higher ed, adult learning]
 page_kind: [synthesis]
 confidence: medium
 connected_resources: [public-ai-libraries]
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 translation_of: "concepts/libraries"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-07"
@@ -49,6 +53,8 @@ connected_articles: [kolawole-ai-library-employment-competencies-review-2026, og
 
 この分布が重要なのは、それが、すでに事務的な性格を持っていた仕事の部分、すなわち方向を示す質問、目録のレコード、チャットの記録を自動化しつつ、判断の重い仕事は人間に残している図書館を記述しているからです。これはナレッジベースの他の箇所にある指導の証拠と一致します。推薦システムが最も確信を持てなかったときに呼ばれた埋め込み型の図書館員は、大半が検索の質問ではなく情報源評価の質問を扱いました（[[ai-assisted-seminar-learning-information-literacy-2026|Huang, 2026]]）。
 
+公開アクセスの出版物を対象とした十年にわたる統合的レビューは、その動きを、課題固有の自動化から、対話的な支援と説明責任を伴うサービスへの移行として跡づけています。[[ogungbo-ai-library-services-integrative-review-2026|Ogungbo (2026)]]は五つの傾向を報告しています。応用の範囲の広がり、対話的な支援への期待の高まり、職員と利用者の双方における AI リテラシーへの需要の強まり、地域や機関によるアクセスの不均衡、そして信頼性への監視の強まりです。それらの傾向を支える成果の証拠は薄く——その大半は少数の小規模なサービス評価に基づいており——このレビューは統合的なもので、新しいデータベースの抽出や引用ネットワークを主張していません。
+
 ## 検索層が動く
 
 図書館のディスカバリーシステムは、もはや記録への唯一の経路ではありません。米国の大学学生 236 人の調査では、学術的な検索において検索エンジンが依然として支配的でしたが、生成的 AI は有意な情報源となっており、若い学生と留学生がより多く利用し、頻繁な利用者は答えにいっそう満足していました（[[lund-ai-information-seeking-chatbots-libraries-2026|Lund et al., 2026]]）。行動データは[[self-report-measures|自己報告]]を複雑にします。ある中国の大学では、320 万件の取引を覆う 9 年分の貸出記録が、2023 年 1 月の生成的 AI の転換点において水準の変化も傾向の変化も示さなかった一方、368 人の学生を対象とした並行する調査では、代替的な AI 利用が印刷資料を使い続ける意図の低下と弱く関連していました（[[huang-genai-academic-information-resources-2026|Huang et al., 2026]]）。正直な読み方は、置き換わりは表明された選好においては現実であり、行動においてはむらがあるということです。まさにそれは、図書館が測定でき、コースができない種類の隔たりです。
@@ -58,6 +64,8 @@ connected_articles: [kolawole-ai-library-employment-competencies-review-2026, og
 図書館は、AI の[[curriculum-design|カリキュラム]]を持つ前に AI の指導を担っています。32 研究の系統的レビューは、統合が LibGuides、チュートリアル、ワークショップ、改訂されたモジュールを通じて進んでいることを見出し、32 研究のうち 30 が 2024 年または 2025 年に公表され、11 が米国のものでした（[[mirza-arif-ai-literacy-information-literacy-review-2026|Mirza and Arif, 2026]]）。同じ時期の 1,669 件の出版物に関する科学計量学の地図は、この分野の重心が少数の図書館学の雑誌にあることを示し、*Journal of Academic Librarianship* が最も生産的な掲載誌であり、雑誌の共引用ネットワークの中心ノードでもあります（[[jabeen-lux-ai-information-literacy-scientometric-2026|Jabeen and Lux, 2026]]）。どちらの地図も実践が変わりつつあることを示してはいません。両方とも、文献が効果の証拠よりも速く増えていることを示しています。
 
 調査研究において繰り返し現れる制約は職員の能力である。ナイジェリアの38機関にわたる412名の大学図書館員を対象に、情報リテラシーおよびAI指導における[[student-engagement|学生エンゲージメント]]戦略が調査されており、図書館が求める介入として職員育成が複数のレビューで繰り返し挙げられている([[dada-librarians-information-literacy-ai-nigeria-2026|Dada, 2026]])。実務上の問いは、職員を研修するかどうかではなく、その研修が図書館の実施を決めたサービスに結び付いているかどうかである。
+
+職員配置こそ、レビューが置換の語りと食い違う点である。[[kolawole-ai-library-employment-competencies-review-2026|Kolawole and Osuagwu (2026)]]は、1,684 件の記録を 42 件の研究に絞り込む PRISMA 検索を行い、置換ではなく役割の変容を見いだした。AI 司書という専任の職、レファレンス、指導、メタデータ、管理の業務に吸収された AI の職務、そして AI と[[statistics-and-data-science-education|データリテラシー]]、機械の出力に対する[[critical-thinking|批判的評価]]が中心となる五つの反復的な能力のクラスタである。研修についての知見こそ実践的である。文献は[[professional-training|再技能化]]を期待する一方で、それに対する組織的な支援をほとんど報告していない。
 
 ## AI の問いとしての公共アクセス
 

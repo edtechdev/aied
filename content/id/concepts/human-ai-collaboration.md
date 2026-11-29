@@ -6,12 +6,16 @@ confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
-updated: "2026-11-29T03:05:00-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/human-ai-collaboration"
-source_updated: "2026-11-24T13:05:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -102,6 +106,8 @@ Ini menjadikan kolaborasi manusia–AI sebagai konstruk *pedagogis* sama seperti
 - **Kemitraan meluas ke proses penelitian itu sendiri, bukan hanya pembelajaran siswa** — [[potter-participatory-design-writing-analytics-2026|Potter et al. (2026)]] membiarkan GPT-4o menyusun kode dan tema awal di platform RAG yang aman sementara tiga peneliti inti dan dua validator eksternal mempertahankan otoritas interpretatif, lalu mengonsolidasikan empat tema akhir. Alur kerja hibrida ini mendistribusikan ulang kerja peneliti alih-alih menghapusnya.
 - **Rotasi peran adalah tuas kolaborasi yang independen dari AI.** [[zhu-ai-pair-programming-secondary-2026|Zhu et al. (2026)]] menemukan bahwa memutar peran pengemudi-navigator dalam pair programming menurunkan beban kognitif dan kecemasan pemrograman, dengan atau tanpa dukungan AI, sehingga sebagian manfaat milik pasangan manusia alih-alih alat.
 - **Kompetensi sebagai delegasi yang akuntabel.** [[li-human-ai-professional-competence-2026|Li dan Torrisi-Steele (2026)]] memperkenalkan Human–AI Professional Competence dan, di antara 560 pembelajar dan 240 dosen, menemukan bahwa delegasi kognitif saja tidak memprediksinya (β = -.041, p = .242) sementara kepemilikan kognitif dan penilaian berbasis pengalaman memang memprediksinya; dosen juga memisahkan eksekusi yang dapat didelegasikan dari verifikasi dan penilaian yang tidak dapat didelegasikan.
+
+Unit kolaborasi juga digambarkan sebagai triad alih-alih diad. Dalam uraian itu sistem menyumbang konten yang responsif secara dialogis sementara tanggung jawab epistemik tetap pada manusia, dan kompetensi yang membawanya adalah penalaran generatif–evaluatif tentang elemen ketiga yang kontribusinya harus dievaluasi sendiri ([[conrad-dyad-triad-human-ai-collaboration-2026|Conrad, 2026]]). Mode kegagalan yang disebutkan di sana adalah delegasi timbal balik, ketika tugas dirancang oleh sistem sekaligus diselesaikan olehnya dan orang tersebut hanya membaca hasilnya.
 
 ## Koneksi
 

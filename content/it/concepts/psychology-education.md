@@ -1,7 +1,7 @@
 ---
 title: Educazione alla psicologia
 created: "2026-11-22T11:00:00-05:00"
-updated: "2026-11-22T11:00:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [student-ai-interaction]
@@ -11,10 +11,14 @@ level: [higher ed, graduate]
 confidence: medium
 audience: [instructors, curriculum designers, faculty developers]
 translation_of: concepts/psychology-education
-source_updated: "2026-11-24T18:20:00-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-22"
@@ -56,7 +60,7 @@ La generazione della valutazione è il secondo filone. [[baudin-ai-generated-mcq
 
 La statistica è il terzo, e l'intervento con l'evidenza più forte. [[ai-tutor-statistical-programming-adoption-2026|Préau e colleghi]] hanno introdotto un "R-Tutor" appositamente costruito dentro un corso semestrale di programmazione R per laureandi in psicologia a Tubinga, in un disegno [[longitudinal-research|longitudinale]] preregistrato, con il tutor invitato a guidare piuttosto che a rispondere.
 
-Un volume curato affronta la stessa domanda corso per corso, non studio per studio. [[integrating-generative-ai-in-psychology-courses|Integrare la GenAI nei corsi di psicologia]] raccoglie ventuno contributi della Society for the Teaching of Psychology, organizzati secondo il corso che un docente sta per tenere: fondamentali e trasversali, clinici e di counseling, e metodi di ricerca con statistica. I suoi capitoli sono resoconti di professionisti, non studi, e le loro prove sono disuguali. Tuttavia forniscono ciò che la letteratura sperimentale qui non può, ovvero progetti che hanno funzionato in classi specifiche. Tre impegni ricorrono in essi: scaglionare l'accesso in modo che gli studenti abbiano con cui giudicare lo strumento, richiedere la verifica e renderla visibile, e considerare il giudizio del docente su quando non usare lo strumento come l'esito previsto.
+Un volume curato affronta la stessa domanda corso per corso, non studio per studio. [[integrating-generative-ai-in-psychology-courses|Integrare la GenAI nei corsi di psicologia]] raccoglie ventuno contributi della Society for the Teaching of Psychology, organizzati secondo il corso che un docente sta per tenere: fondamentali e trasversali, clinici e di counseling, e [[research-methods-aied|metodi di ricerca]] con statistica. I suoi capitoli sono resoconti di professionisti, non studi, e le loro prove sono disuguali. Tuttavia forniscono ciò che la letteratura sperimentale qui non può, ovvero progetti che hanno funzionato in classi specifiche. Tre impegni ricorrono in essi: scaglionare l'accesso in modo che gli studenti abbiano con cui giudicare lo strumento, richiedere la verifica e renderla visibile, e considerare il giudizio del docente su quando non usare lo strumento come l'esito previsto.
 
 ## Formazione clinica e counseling
 
@@ -83,6 +87,8 @@ Ognuno di quegli studi riguarda studenti che per caso sono studenti di psicologi
 La ricerca sull'IA nell'educazione gira su un piccolo insieme di teorie psicologiche costruite molto prima di essa. Chiamarle per nome conta, perché ciascuna predice qualcosa di diverso sul fatto che uno strumento aiuti.
 
 La [[cognitive-offloading|esternalizzazione cognitiva]] dice che uno strumento che rimuove sforzo rimuove con esso l'apprendimento. Il [[productive-failure|fallimento produttivo]] dice che la lotta prima della risposta è dove avviene l'istruzione. Lo [[scaffolding|scaffolding]] dice che il supporto deve essere programmato e ritirato, non semplicemente fornito. Uno studio può citare tutte e tre e progettare comunque uno strumento che non ne soddisfa nessuna, ed è per questo che la teoria appartiene alla sezione dei metodi piuttosto che all'introduzione.
+
+Tre altre teorie portano in scena la persona e il gruppo. La [[mindset|mentalità]] chiede se l'abilità è trattata come fissa, l'[[belonging|appartenenza]] chiede se lo studente conta come membro, e la [[theory-of-planned-behavior|teoria del comportamento pianificato]] chiede se un'intenzione dichiarata diventa azione. Ciascuna spiega un fallimento diverso — uno studente che si arrende, uno che si ritira, uno che dice la cosa giusta e ne fa un'altra — e nessuna è una proprietà dello strumento.
 
 I quadri che ricorrono più spesso qui sono quelli della cognizione individuale: l'[[self-regulated-learning|apprendimento autoregolato]] e la [[metacognition|metacognizione]], l'autoefficacia, la [[self-determination-theory|teoria dell'autodeterminazione]] per la motivazione e il [[feedback]] attraverso la sua variante [[feedback-literacy|alfabetizzazione sul feedback]]. Gli studi della sezione precedente sono tipici del pattern: ciascuno prende un costrutto di questa famiglia, lo misura come meccanismo e riporta in quale direzione va il percorso. Akkurt è l'eccezione, e quella più interessante: un disegno [[situated-learning|situato]] in cui un tirocinante prova una pratica piuttosto che acquisisce una proposizione.
 

@@ -1,17 +1,21 @@
 ---
 title: "Apprendimento permanente"
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-22T11:00:00-05:00"
+updated: "2026-11-29T13:23:43-05:00"
 type: concept
 pedagogy: [lifelong-learning, professional-training, scaffolding]
 technology: [adaptive-learning, generative-ai, intelligent-tutoring, llm, personalized-learning]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/lifelong-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -43,6 +47,8 @@ connected_articles: [ai-adult-learning-guidelines-dis2026, ai-guided-learning-au
 ## Introduzione
 
 L'apprendimento permanente si riferisce all'educazione continua lungo tutto l'arco della vita — potenziamento delle competenze, riqualificazione, [[educational-development|sviluppo professionale]] e apprendimento informale oltre i titoli formali. L'IA è sempre più centrale in questo ambito, sia come strumento che supporta chi apprende da adulto sia come forza che modifica le competenze che gli adulti devono aggiornare continuamente.
+
+Se gli adulti conservano ciò che apprendono è la domanda sulla [[deskilling|dequalificazione]] che si pone lungo un'intera carriera.
 
 ## Come l'apprendimento permanente appare nella ricerca
 
@@ -77,6 +83,7 @@ L'apprendimento permanente si collega all'[[adult-learning|adulti che apprendono
 
 - Riportate gli effetti occupazionali per fascia di età anziché come cifra aggregata di sostituzione; il contrasto tra 16% e 8% è il risultato.
 - Studiate dove il lavoro formativo sta scomparendo, poiché è il meccanismo per cui i guadagni attuali diventano carenze future.
+
 ## Idee sbagliate comuni
 
 **"L'esposizione all'IA minaccia soprattutto i compiti di livello base, quindi i lavoratori esperti sono al sicuro."** Il pattern occupazionale inverte parte di questa assunzione mentre il problema dell'expertise è più profondo. Nelle occupazioni statunitensi più esposte all'IA, i lavoratori di età compresa tra **22 e 25 anni hanno visto un calo occupazionale relativo del 16% (ottobre 2022–settembre 2025)** mentre quelli tra **35 e 49 anni sono cresciuti di oltre l'8%** — una protezione legata all'expertise accumulata. Ma il percorso che produce quell'expertise passa attraverso il lavoro di livello base che oggi viene ridotto, quindi la protezione è limitata nel tempo in un modo che la cifra trasversale nasconde. **La rigenerazione dell'expertise è essa stessa a rischio**: se il lavoro formativo scompare, la coorte che sarebbe diventata i professionisti esperti è più piccola.
@@ -84,4 +91,3 @@ L'apprendimento permanente si collega all'[[adult-learning|adulti che apprendono
 **"L'apprendimento permanente significa che gli adulti seguono più corsi."** Frequentare corsi è una sola forma di erogazione di un requisito più ampio: mantenere e ricostruire la competenza man mano che i compiti cambiano. Una forza lavoro che ha bisogno di rigenerazione continua non è a corto di offerta formativa; è a corto delle occasioni di pratica in cui la nuova competenza si forma davvero.
 
 **"L'apprendimento permanente è una responsabilità personale, quindi la progettazione istituzionale è secondaria."** Il problema della rigenerazione è strutturale — riguarda dove il lavoro formativo esista affatto — e gli individui non possono creare il lavoro che il loro stesso sviluppo richiede. Inquadrarlo come motivazione non spiega nulla del calo del 16% concentrato nella parte bassa della distribuzione per età.
-

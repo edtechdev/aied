@@ -1,7 +1,7 @@
 ---
 title: Sud globale
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:23:43-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai]
@@ -9,10 +9,14 @@ ethics: [culturally-relevant-pedagogy, equity-in-ai-education, global-south]
 level: [higher ed, k 12]
 confidence: high
 translation_of: "concepts/global-south"
-source_updated: "2026-11-19T09:45:00-05:00"
+source_updated: "2026-11-24T10:25:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -64,6 +68,8 @@ La ricerca mainstream sull'IA e sulle tecnologie educative è stata storicamente
 - **Evidenze di valutazione scarne e specifiche per strumento dall'istruzione superiore africana:** [[genai-assessment-african-higher-education-review-2026|una revisione sistematica PRISMA 2020]] della ricerca empirica pubblicata tra il 2023 e il 2025 ha individuato solo dieci studi, concentrati in Nigeria e Sudafrica e condotti quasi esclusivamente su ChatGPT, cosicché ciò che si sa sulla riprogettazione della valutazione per l'IA generativa nell'istruzione superiore africana poggia su studi su campioni piccoli, istituzioni singole e [[self-report-measures|autodichiarati]] piuttosto che su [[learning-gains|guadagni di apprendimento]] misurati — gli autori della revisione inquadrano le loro raccomandazioni come direzioni piuttosto che come effetti accertati.
 
 - **L'equità è la dimensione meno studiata dell'intera regione.** Una [[meta-analysis-systematic-review|revisione di scoping]] PRISMA-ScR di 75 studi del Sud globale (2022–2025) ha rilevato che l'equità è la meno esaminata delle sue cinque aree nonostante la sua centralità per l'educazione inclusiva, e ha segnalato un divario tra le posizioni etiche dichiarate dagli studenti e il loro comportamento ([[nguyen-genai-global-south-review-2026|Nguyen & Perkins, 2026]]).
+
+- **La base di evidenza dell'educazione medica è concentrata in due paesi.** Una revisione di scoping sull'IA nell'educazione medica nei paesi a basso e medio reddito ha scremato 8.136 record fino a 33 studi, con solo quattro provenienti da paesi a basso reddito e Cina e India a contribuire con il numero maggiore ([[ma-ai-medical-education-lmic-2026|Ma et al. (2026)]]). Gli autori indicano il proprio [[research-methods-aied|disegno di ricerca]] solo in inglese come causa probabile dello squilibrio, e rinunciano a classificare i paesi per adozione nazionale dell'IA perché gli ambienti politici e l'investimento pubblico non erano stati valutati in modo coerente.
 
 ## Implicazioni
 

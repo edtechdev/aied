@@ -11,12 +11,16 @@ confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 connected_concepts: [learners, pedagogical-partnerships, community-of-inquiry, eportfolio, online-teaching-and-learning, motivation, self-determination-theory, student-experience, learning-analytics, educational-measurement, self-regulated-learning, cognitive-offloading, metacognition, student-modeling, adaptive-learning, research-methods-aied, higher-ed, framing-ai-use-for-students, stakeholders, self-report-measures, productive-failure, reflection]
 connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, rho-disengaged-conversational-behaviors-2026, assigned-ai-preclass-student-engagement-2026, confident-but-absent-ai-use-absenteeism-2026, gai-advocacy-practice-art-education-2026, e3sense-multimodal-learner-engagement-sensing-2026, student-attention-estimation-fairness-2026, ai-student-engagement-online-learning-review-2025, long-ai-higher-ed-engagement-teaching-methods-2026, genai-motivation-engagement-2026, critical-engagement-code-completion, icap-cognitive-engagement-llm-agents, genai-tutor-engagement-patterns, polished-artifacts-fragile-engagement-2026, ai-availability-student-motivation, genai-performance-vs-learning, scaffolding-critical-engagement-genai-minority-students, engagement-intensity-learner-modeling, learning-engagement-assistant-lea, engagement-assessment-video, engagement-forecasting-its, interactive-learning-dashboards-engagement, tts-dialogue-lessons-learner-characteristics-2026, wang-goal-setting-ai-engagement-2026, chatbot-engagement-genai-competency-emotion-2026, student-ai-conversations-cognitive-engagement-2026, gpt4-feedback-student-activation-2026, genai-writing-program-primary-l2-motivation-engagement, ai-ive-pbl-vocational-design-creativity-2026, domain-specific-chatbot-stem-enthusiasm-2025, ai-literacy-learning-engagement-psych-capital-2026, studentbench-ai-human-tutoring-gre-2026, liu-course-integrated-ai-tutoring-rct-2026, eight-mode-ai-engagement-typology-2026, al-nafjan-genai-eap-writing-engagement-2026, reding-discussion-boards-tam-ai-analytics-2026, polanco-dewitte-curriculum-tailoring-premium-2025]
-updated: "2026-11-24T15:51:30-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/student-engagement"
-source_updated: "2026-11-16T05:34:40-05:00"
+source_updated: "2026-11-28T03:30:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-24"
@@ -91,6 +95,8 @@ Ketika postingan dinilai, jumlah postingan tidak dapat memisahkan keterlibatan d
 - **Kendala keadilan membutuhkan subjek yang disisihkan agar bertahan.** Regulator yang menyasar gender pada estimator atensi multimodal memangkas celah MAE validasi dari 0,02 ke 0,005 tetapi menaikkan celah maupun galat kelompok terburuk pada subjek yang disisihkan, sehingga validasi tingkat-subjek yang sadar subkelompok dan diulang harus ada dalam setiap klaim penginderaan keterlibatan ([[student-attention-estimation-fairness-2026|Fragkiadakis et al. (2026)]]).
 
 - **Keterlibatan sebagai sinyal pemodelan pembelajar:** [[engagement-intensity-learner-modeling|Intensitas keterlibatan sebagai sinyal pemodelan pembelajar]] memakai kekuatan keterlibatan untuk menginformasikan sistem AI adaptif, menempatkan metrik keterlibatan sebagai masukan bagi [[student-modeling|pemodelan siswa]] dan [[adaptive-learning|pembelajaran adaptif]] alih-alih semata luaran evaluasi.
+
+**Penyelesaian dapat menjadi ukuran keterlibatan — jika tugasnya cocok dengan waktu.** Dalam [[rct|uji acak]] terdaftar lebih dulu di Flandria dengan 2,440 siswa menengah, putus di tengah jalan diperlakukan sebagai luaran alih-alih gangguan: modulnya muat dalam tiga periode 50 menit yang diawasi, sehingga siswa yang berhenti telah memilih untuk melepaskan diri. Penugasan ke chatbot yang disesuaikan dengan kurikulum menaikkan penyelesaian 13.2 poin persentase terhadap baseline kontrol 23.8%, sementara chatbot generik tidak menghasilkan perubahan yang signifikan. Kedua alat itu juga menyeleksi penyelesai yang berbeda. Lengan generik mempertahankan siswa dengan prestasi awal yang lebih tinggi (0.079 SD, p < 0.001) dan kepercayaan diri baseline (p = 0.007), sedangkan lengan yang disesuaikan sebagian besar menetralkan seleksi kemampuan (perbedaan 0.032 SD, p = 0.082) ([[polanco-dewitte-curriculum-tailoring-premium-2025|Polanco-Jiménez & De Witte, 2025]]). Atrisi diferensial karena itu sekaligus hasil keterlibatan yang layak dilaporkan dan ancaman bagi setiap estimasi pembelajaran yang dihitung hanya pada siswa yang menyelesaikan.
 
 ## Keterlibatan vs. pembelajaran
 

@@ -1,7 +1,7 @@
 ---
 title: Literasi AI
 created: "2026-10-15T10:40:00-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-29T13:19:19-05:00"
 type: concept
 foundations: [academic-integrity, ai-education, ai-literacy, educational-development]
 technology: [generative-ai, llm]
@@ -11,10 +11,14 @@ connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence, faculty-ai-com
 confidence: high
 connected_resources: [education-agent-skills, eduprompts, mglearn, onmicro-ai, playlab, pressing-prompts, student-guide-to-ai, vibes-diy, fpds-apps-and-resources, okstate-ai-oer-case-studies-doers-2026, luddy-ai-teaching-gallery]
 translation_of: "concepts/ai-literacy"
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "*Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -40,6 +44,7 @@ connected_articles: [age-tiered-ai-literacy-guidebooks-2026, ago-prompt-literacy
 connected_videos: [a-new-ai-literacy]
 connected_podcasts: [ai-literacy-output-versus-system, performance-illusion]
 ---
+
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*
 
 > **Literasi AI** — pengetahuan, keterampilan, dan disposisi kritis yang diperlukan untuk memahami, mengevaluasi, dan menggunakan AI [[ai-technologies|teknologi]] secara efektif dalam konteks pendidikan. Literasi AI mencakup pemahaman dasar tentang cara kerja AI, kompetensi praktis dalam menggunakan alat AI, [[ai-ed-evaluation|evaluasi kritis]] terhadap keluaran AI, dan kesadaran etis terhadap implikasi sosial AI.
@@ -103,6 +108,8 @@ Verifikasi disipliner menaikkan taruhan yang sama lebih jauh. [[vega-baudrit-gen
 **Himpunan dimensinya bergantung pada siapa yang diajar.** [[feng-ai-literacy-psychological-dimensions-2026|Feng dan Carolus (2026)]] menyaring 2642 catatan menjadi 58 studi pendidikan sekolah dan menemukan tiga konstruk di bawah satu nama: enam dimensi untuk guru, delapan untuk siswa, dan satu himpunan berorientasi keputusan untuk administrator. Pengetahuan dan keterampilan AI, etika dan implikasi sosial, kompetensi AI generatif, dan dimensi psikologis dimiliki bersama oleh ketiganya. Dimensi psikologis terbelah menjadi elemen kognitif — penalaran di 20 studi, [[metacognition|metakognisi]] di 8, kesiapan kognitif di 7 — dan elemen non-kognitif, dengan sikap di 16, [[self-efficacy|efikasi diri]] di 9, motivasi di 9, dan kesiapan emosional di 6.
 
 Sebuah studi mediasi termoderasi terkini memberi klaim perkembangan itu sebuah mekanisme. [[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan, Fang dan Zou]] menyurvei 421 mahasiswa S1 dan menemukan bahwa literasi [[feedback|umpan balik]] membawa 71.98% dari asosiasi antara penggunaan GenAI dan berpikir kritis yang dilaporkan sendiri, dengan jalur langsung menjadi tidak signifikan begitu mediatornya masuk. Berpikir reflektif memoderasi strukturnya: pada refleksi tinggi efeknya berjalan hampir seluruhnya melalui [[feedback-literacy|literasi umpan balik]], sementara pada refleksi rendah penggunaan berasosiasi langsung dengan berpikir kritis — pola yang akan disalahartikan sebagai manfaat oleh penjelasan yang hanya berisi keterampilan.
+
+Kalibrasi memiliki objek kedua: bukan hanya seberapa jauh mempercayai sebuah keluaran, melainkan apa yang dibenarkan oleh ketiadaan bukti. Putusan kebaruan — "Saya tidak menemukan karya sebelumnya yang membuat argumen ini; tampaknya ini baru" — membungkus sebuah pencarian, sebuah perbandingan, dan sebuah inferensi dari ketiadaan temuan, dan ketiganya dapat gagal secara independen, sehingga kalimat yang sama dapat terkalibrasi baik tentang pencariannya dan terkalibrasi buruk tentang klaimnya ([[bellingham-novelty-assessment-ai-literacy-2026|Bellingham & Alrofiai, 2026]]). Disiplin yang mereka turunkan adalah kalibrasi klaim: cari lebih banyak atau klaim lebih sedikit, yang mengubah keterampilan menyusun prompt menjadi pertimbangan tentang apa yang dapat didukung oleh inkuiri di balik sebuah jawaban.
 
 ## Bagaimana literasi AI dikembangkan
 

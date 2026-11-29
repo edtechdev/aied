@@ -1,7 +1,7 @@
 ---
 title: Lernanalyse
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [knowledge-tracing, student-modeling, edtech-platform]
@@ -12,10 +12,14 @@ confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-analytics
-source_updated: "2026-11-17T09:26:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -57,6 +61,7 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 - **Engagement-Analytics:** [[student-engagement|Engagementmessung]] und [[engagement-intensity-learner-modeling|Intensitätsmodellierung]] quantifizieren, wie Studierende mit KI-Systemen interagieren.
 - **Abschlussquoten können einen Engagementeinbruch verbergen.** In einer gruppenrandomisierten [[higher-ed|Hochschul]]studie ließ ein kursintegrierter [[intelligent-tutoring|KI-Tutor]] die Einreichung von Hausaufgaben unverändert, während die Plattformpartizipation scharf abfiel — Seitenaufrufe um 0,37 Standardabweichungen, aktive Tage um 0,51 —, sodass das Analytics-Signal, das zählte, die Aktivität war, die das Werkzeug verdrängte, nicht die Abschlussmetrik, die flach blieb ([[liu-course-integrated-ai-tutoring-rct-2026|Liu et al. (2026)]]).
 - **Feedback-Analytics:** [[teaching-feedback-classification-benchmark|Feedbackklassifikation]] und [[ai-feedback-quality|Qualitätsbewertung]] analysieren das Feedback, das Studierende erhalten.
+- **Feedback als Evidenz über die Lehre.** Eine retrieval-augmentierte Pipeline verwandelte 6.072 Bewertungsrückmeldungen aus vier Kohorten in curriculumausgerichtete Fehlermuster, die mit einer menschlichen Prüfperson bei 89.1% der Datensätze übereinstimmten, gegenüber 74.7% bei einer von Expertinnen und Experten entworfenen Taxonomie, und das Lehrteam nutzte die Muster, um Kursüberarbeitungen vorzuschlagen ([[hua-curriculum-aligned-feedback-rag-2026|Hua et al., 2026]]).
 - **Netzwerkanalyse:** [[misiejuk-cognitive-offloading-prompting-2026|Co-Occurrence Network Analysis]] und [[epistemic-emotions-collaborative-problem-solving|epistemische Netzwerkanalyse]] legen Interaktionsmuster offen.
 - **Datenschutzspannungen:** [[privacy|Datenschutz]]bedenken wachsen, während Analytics feinkörniger und KI-getriebener werden.
 - **Ein Governance-Review-Rahmenwerk für Daten Studierender.** LEAGUE schlägt sechs Säulen vor — Lawfulness, [[equity-in-ai-education|Equity]], Agency, Governance, Utility und Ethics by Design —, behandelt FERPA- und GDPR-Konformität als Untergrenze und empfiehlt geplante Neubewertung, während die Modelle driften ([[league-ethical-governance-student-data-2026|Varadaraju & Vijayakumar (2026)]]).
@@ -70,6 +75,8 @@ Sensor- und Blickbewegungsanalytik ist eine zweite Instrumentenfamilie, die dies
 ## Der Learning-Analytics-Zyklus
 
 Learning Analytics wird kanonisch als ein Zyklus gefasst, der damit beginnt, dass Lernaktivitäten Daten erzeugen, die zu Kennzahlen und Indikatoren verarbeitet werden, welche anschließend in **Interventionen** übersetzt werden — und die Intervention wirkt auf die Lernaktivität zurück und schließt so den Kreis. Der Interventionsschritt ist das, was Analytics von bloßer Überwachung oder Vorhersage unterscheidet: Ohne ihn beschreiben Analytics und markieren Auffälligkeiten, verändern das Lernen jedoch nie. Dieser Zyklus bildet den Ordnungsrahmen für das Verständnis, wo AI-Werkzeuge (Dashboards, Feedback-Generatoren, präskriptive Empfehlungssysteme) in der Pipeline sitzen und welchen Schritt sie automatisieren.
+
+Zwei Coding-Agenten erhielten dieselben Kursdaten und drei Spezifikationen und bauten jeweils ein funktionierendes Dashboard, und beide ergänzten eine Risikospalte — On Track, Monitor und At Risk —, die keine der Spezifikationen verlangt hatte. Die Spalte entstand in dem Code, der die sechs CSV-Dateien zusammenführte, sodass sie jedem Diagramm vorausgeht und eine Prüfung der Oberfläche nie auf die Regel trifft, die ihre Schwellenwerte festlegte ([[bakharia-hidden-inference-agentic-dashboards-2026|Bakharia, 2026]]).
 
 Ein Dashboard für Lernende ist nur so gut wie seine Reichweite: In einer Studie zum Schreiben in der 9. Klasse in Hongkong erreichte ein Prompt-Klassifikator ein Makro-F1 von 0,757, etwa ein Drittel der 46 Schülerinnen und Schüler öffnete die drei Dashboards zur GenAI-Nutzung, und die Gruppenunterschiede beim Kopieren sowie beim lernorientierten [[prompt-engineering|Prompting]] waren nicht belastbar ([[learning-analytics-genai-secondary-writing-2026|Fong et al. (2026)]]).
 
@@ -97,6 +104,8 @@ Eine ergänzende Forschungsrichtung zielt auf die *Interpretation* der Analytics
 
 - Eine Datenspur, die für Feedback erhoben wird, und eine, die für eine Note erhoben wird, sind unterschiedliche Verhaltensweisen: Sobald Lernende wissen, dass eine Aufzeichnung bewertet werden könnte, steuern sie, was sie zeigt, sodass das Log die Darstellung des Lernens ebenso misst wie das Lernen selbst ([[nakamura-observability-authenticity-paradox-stem-assessment-2026|Nakamura, 2026]]).
 
+[[lluch-learning-analytics-self-regulation-2026|Lluch Molins und Lindín Soriano (2026)]] fanden, dass Studierende stärker erwarteten, dass Lehrende und Institutionen auf Risikoanalysen reagieren, als dass sie dieselben Informationen für eigene Entscheidungen nutzen, was auf eine Erwartungslücke bei Analytics hindeutet, die als Unterstützung der Selbstregulation präsentiert werden.
+
 ## Methoden und Netzwerkanalyse
 
 Netzwerkmethoden sind ein Kernbestandteil der Learning Analytics: Die [[network-analysis|Transition Network Analysis (TNA)]] modelliert zeitliche Abfolgen von Lernhandlungen (z. B. die Revisions- und Chat-Schleifen beim [[conversational-ai|Chatbot]]-gestützten Schreiben), und die [[network-analysis|Epistemic Network Analysis (ENA)]] bildet ab, wie Codes/Konstrukte über Aktivitäten hinweg gemeinsam auftreten — zusammen machen sie den *Prozess* des Lernens und der Lernenden-[[student-ai-interaction|KI-Interaktion]] sichtbar und nicht nur dessen Produkt.([[penny-transition-network-analysis-efl-writing-2026|Woollaston et al., 2026]])([[tracing-genai-literacy-interaction-patterns|Chen et al. (2026)]])
@@ -123,7 +132,7 @@ Netzwerkmethoden sind ein Kernbestandteil der Learning Analytics: Die [[network-
 
 ## Verbindungen
 
-Learning Analytics verbindet sich mit [[knowledge-tracing|Knowledge Tracing]] (der zentralen Analytik), [[formative-assessment|formativem Assessment]] (analyticsgetriebenem Assessment), [[student-modeling|Modellierung der Studierenden]] (der Repräsentation der Lernenden, die Analytics bevölkern), [[privacy|Datenschutz]] (der [[ethics|ethischen]] Beschränkung), und [[edtech-platform|Edtech-Plattform]] (wo Analytics eingesetzt werden). Weil präskriptive Analytics zunehmend an [[simulating-students|simulierten Lernenden]] bewertet werden — wo synthetische Kohorten Studierender echte Kohorten in kontrollierten Tests ersetzen — verbindet sich Learning Analytics auch mit der Simulation von Studierenden.
+Learning Analytics verbindet sich mit [[knowledge-tracing|Knowledge Tracing]] (der zentralen Analytik), [[formative-assessment|formativem Assessment]] (analyticsgetriebenem Assessment), [[student-modeling|Modellierung der Studierenden]] (der Repräsentation der Lernenden, die Analytics bevölkern), [[privacy|Datenschutz]] (der [[ethics|ethischen]] Beschränkung), und [[edtech-platform|Edtech-Plattform]] (wo Analytics eingesetzt werden). Weil präskriptive Analytics zunehmend an [[simulating-students|simulierten Lernenden]] bewertet werden — wo synthetische Kohorten Studierender echte Kohorten in kontrollierten Tests ersetzen — verbindet sich Learning Analytics auch mit der Simulation von Studierenden. Es ist eine der Traditionen, auf die [[learning-environments-as-systems|Lernumgebungen als Systeme]] zurückgreift, und die Schleife, die es schließt, ist diejenige, deren Ausrichtung an der Ebene darüber diese Haltung einfordert.
 
 - **Was Dashboards sichtbar machen, entscheidet, worauf Lehrende handeln.** [[ai-supported-lecturer-decision-making-2026|Köroğlu et al. (2026)]] reviewten 27 empirische Studien (2016–2025) und bauten eine soziotechnische Taxonomie KI-unterstützter Entscheidungsfindung von Dozierenden über acht Entscheidungstypen: unterrichtlich, curricular, Assessment, Feedback, Lernumgebung, emotional, administrativ und ethisch. Learning-Analytics-Dashboards waren das am häufigsten berichtete System, und die Kodierung zeigt Unterstützung konzentriert auf die unterrichtlichen, Feedback- und Assessment-Entscheidungen, die verhaltensbezogene Text- und Log-Daten informieren können, während emotionale, ethische, curriculare und Lernumgebungs-Entscheidungen selten unterstützt wurden. Die Autoren lesen das als Aufmerksamkeitseffekt statt als Fähigkeitsgrenze: weil die Systeme verhaltensbezogene Daten der Studierenden sichtbar und handlungsrelevant machten, fielen Motivation, [[metacognition|Metakognition]], Emotion und Umweltanliegen außerhalb dessen, was die Daten Dozierende zu erwägen einluden.
 

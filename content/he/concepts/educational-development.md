@@ -2,7 +2,7 @@
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 title: פיתוח חינוכי
 created: "2026-10-12T19:30:00-04:00"
-updated: "2026-11-23T10:00:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 connected_faqs: [ai-save-instructor-time, faculty-ai-competencies, faculty-development-ai]
 type: concept
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role, teacher-ai-competency]
@@ -11,10 +11,14 @@ level: [higher ed, k 12]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/educational-development
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -155,6 +159,8 @@ connected_podcasts: [orchestrators-not-sages]
 **ההקשר משנה את צורת הפיתוח, לא את הצורך בו.** בחינוך הרפואי, התמחות AI מתייחסת לפיתוח סגל וללמידה משותפת כמנגנון ולא כתוספת ([[bursic-ai-residency-education-curriculum-2026|Bursic et al.]]). סקירה של 86 מקורות לגיל הרך מזהה פיתוח מחנכים כאחד מארבעת הנושאים שלה ([[early-childhood-ai-holistic-competencies-review-2026|הסקירה]]). חידוש תכניות CTE מגיע לפיתוח סגל ברגע ששינוי התכנית חושף פער יכולת ([[wang-legacy-curriculum-ai-cte-renewal-2026|Wang]]). ובקרב 146 מורים, מעורבות בפיתוח מקצועי תיווכה את הקשר בין מוטיבציה לכוונת שימוש ב-GenAI ([[yuan-teacher-need-satisfaction-genai-2026|Yuan et al.]]).
 
 דוגמה מעובדת של מודל הקוהורטה מגיעה מספרייה אוניברסיטאית. [[jordan-faculty-ai-oer-creation-2025|Jordan et al. (2025)]] שילמו מלגות לשבעה אנשי סגל בתוכנית בת שמונה שבועות ששילבה ארבעה שבועות הוראה, פיתוח פרויקט עצמאי ומשוב עמיתים, מעוגנת בעקרונות למידת המבוגרים של Knowles ובמסגרת ההנחיה CLEAR. הרווחים היו מתונים בהיכרות עם AI וגדולים יותר בהיכרות עם OER, והמחברים מתייחסים למלגה ולהסכם האיגוד שאפשר תשלום למרצים שכירים כחלק מההתערבות ולא כאדמיניסטרציה.
+
+מחנכים עוקפים פיתוח מקצועי שהם קוראים לו עדכון כלים. באותם ראיונות עם מחנכים, סטודנטים ומפתחים חינוכיים, ההדרכה בבינה מלאכותית שעוררה התנגדות הייתה ההדגמה הטכנית. מה שהמשתתפים תיארו כשימושי היה תמיכה הקשורה לתחום הדעת שלהם ולהחלטות שהם כבר מקבלים, והאימוץ הוגבל על ידי עומס עבודה ועל ידי תרבות תגמול-מחקר שמתייחסת לפיתוח הוראה כאל רשות ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). זה מעביר את בעיית האימוץ מגירעון מיומנויות לבעיית תמריצים, שאין כמות תוכן של סדנאות שפותרת אותה.
 
 ## תפיסות מוטעות נפוצות
 

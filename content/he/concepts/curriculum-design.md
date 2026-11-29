@@ -1,7 +1,7 @@
 ---
 title: עיצוב תוכנית לימודים
 created: "2026-10-12T20:55:00-04:00"
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 connected_faqs: [incorporating-ai-literacy]
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role]
@@ -13,10 +13,14 @@ level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
 translation_of: concepts/curriculum-design
-source_updated: "2026-11-28T03:30:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -111,6 +115,8 @@ LearnAI מראה כיצד נראית גרסה מוטמעת: שכבת חשיפה 
 מבנה, ולא ניסוח ההנחיה, הוא מה שהופך ניסוח-עזר של בינה מלאכותית לאמין בייצור: צינור Curriculum-as-Code של [[curriculum-as-code-instructional-design-2026|Paiva (2026)]] גזם בהקשר באופן אגרסיבי והפיק חומרים סעיף-אחר-סעיף לאורך 28 הקשרי פרויקט, וכך קיצר את זמן ההכנה של המרצה מכ-שמונה שעות לשתיים לכל הוראה, ולא השאיר [[hallucination-risk|הזיות]] קונספטואליות או מתמטיות ל[[human-in-the-loop-ai|סקירת אנוש]] לתפוס.
 
 [[lee-ai-convergence-curriculum-korean-university-2026|Lee, Ha & Lee (2026)]] סקרו תוכנית לימודים שלמה במקום לדגום קורסים, והפרידו בין קורסים שמנוסחים במפורש כבינה מלאכותית (1.5%) לבין מועמדים חבויים שכבר הניחו בינה מלאכותית (11.7%), ובכך כימו את פער המנוסח שטיעוני עיצוב מחדש ברמת התוכנית לרוב מאשרים מבלי למדוד.
+
+חלופה שנבנתה בעיצוב שותף שמכוונת לאמצע התואר הפיקה ארבע קטגוריות של יכולת, שנבנו על ידי 16 סטודנטים לתארים ראשון ושני בקורסים, 11 אנשי סגל הוראה ושבעה נציגים מתעשיית טכנולוגיות חינוך בשלוש סדנאות. החוקרים בחרו במילה capabilities ולא skills או competencies, לא הפכו דבר לחובה, והציגו את הרשימה כבסיס לשיחה נוספת ולא כתוצרי למידה להטמעה ([[bearman-capabilities-studying-with-ai-2026|Bearman, 2026]]).
 
 ## קשרים למושגים קשורים
 

@@ -1,7 +1,7 @@
 ---
 title: Riflessione
 created: "2026-11-08T12:00:00-05:00"
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 foundations: [ai-literacy, academic-integrity]
 pedagogy: [reflection, metacognition, self-regulated-learning, scaffolding]
@@ -14,10 +14,14 @@ page_kind: [synthesis]
 connected_faqs: [does-ai-help-students-learn, designing-ai-into-learning, reducing-over-reliance]
 confidence: high
 translation_of: concepts/reflection
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-23T12:00:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-08"
@@ -119,6 +123,8 @@ Per gli insegnanti il costrutto funge anche da [[educational-development|svilupp
 [[teachers-reflective-regulators-cognition-offloading|Ho e Chen (2026)]] aggiungono la prospettiva di processo da 18 insegnanti della Cina continentale e di Hong Kong, le cui narrazioni si risolvono nel riconoscere la necessità di usare la GenAI, redistribuire la cognizione e ri-coinvolgersi riflessivamente dopo l'uso. [[reflective-triangle-model-teacher-ai-2026|Il Modello del Triangolo Riflessivo (2026)]] collega riflessione individuale, riflessione collaborativa e riflessione di comunità in una comunità di apprendimento professionale in un caso di quattro settimane con sei insegnanti, con l'IA come mediatore cognitivo anziché come valutatore.
 
 Anche la preparazione conta indipendentemente dallo strumento. [[metacognitive-training-ai-socratic-scaffolding-preservice-2026|Zhang et al. (2026)]] hanno incrociato la formazione sulle strategie metacognitive con un modulo placebo e un LLM configurato come partner di riflessione [[socratic-method|socratico]] rispetto a strumenti digitali tradizionali, in un disegno 2 × 2 con 60 insegnanti in formazione. Entrambi gli effetti principali erano significativi per la qualità della riflessione scritta al post-test.
+
+La riflessione può anche essere innescata dai limiti dello strumento stesso. In uno studio di caso singolo di tre settimane, [[nuzzo-ai-reflective-partner-tpack-2026|Nuzzo e De Marco (2026)]] hanno seguito un'insegnante di discipline umanistiche della scuola secondaria che progettava una lezione su *Laborintus* di Sanguineti: la lettura della GenAI era fluida ma schiacciava la poesia in categorie generiche, e lo scarto tra plausibilità retorica e precisione ermeneutica ha prodotto ciò che gli autori chiamano dissonanza pedagogica e ri-inquadramento riflessivo. Anziché accettare o scartare l'output, ha ricostruito la scheda di lavoro attorno a «Cosa ha mancato l'IA?», trasformando l'interpretazione generata in un oggetto di scrutinio per gli studenti. La co-agenzia uomo–IA è rimasta asimmetrica per tutto il percorso — il sistema offriva alternative, mentre la responsabilità epistemica e pedagogica restava all'insegnante.
 
 In una mappatura di 26 studi sull'IA nel *service learning*, la riflessione era la fase meno servita — tre studi la raggiungevano e uno copriva tutte e quattro — quindi la fase che trasforma il servizio in apprendimento è quella in cui il supporto IA è più sottile ([[yusuf-service-learning-mapping-2026|Yusuf et al., 2026]]).
 

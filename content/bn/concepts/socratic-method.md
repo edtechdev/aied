@@ -2,7 +2,7 @@
 connected_resources: [matt-pocock-skills, context-aideatext]
 title: "সক্রেটিক পদ্ধতি"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-25T08:39:05-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 foundations: [ai-education, critical-thinking]
 pedagogy: [metacognition, scaffolding]
@@ -14,9 +14,13 @@ confidence: high
 connected_concepts: [pedagogical-patterns, scaffolding, intelligent-tutoring, learning-analytics, stem-education, student-modeling, student-experience, agentic-ai, metacognition, knowledge-tracing, adaptive-learning, generative-ai, cognitive-offloading, self-regulated-learning, formative-assessment, ai-literacy, agency, critical-thinking, pedagogy, productive-failure]
 connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-standardized-patient-scaffolding-medical-2026, hashmi-socratic-physics-chatbot-2025, ai-agents-constructive-conflict-design-education-2026, syal-multimodal-dialogue-stem-2026, retrieval-augmented-tutoring-algorithm-kite, genai-performance-vs-learning, embodied-inquiry-ai-facilitator-physics-2026, prober-ai-inquiry-writing, generative-ai-guardrails-harm-learning, stanford-evidence-base-ai-k12-2026, puech-pedagogical-steering-llm-productive-failure-2025, wang-safety-gap-productive-struggle-2026, rhaimi-productivemath-2025, lukesova-clue-before-correction-2026, socratic-nuclear-ai-learning, lftutor-logical-fallacy-education-2026, guardrails-ai-teaching-assistants-programming-2026, genai-socratic-tutor-biology-argumentation-2026, etq-ai-conversational-teacher-training-2026, socratic-probing-agent-physics-cave-detection-2026, jackson-ai-chatbots-learning-assistants-cs-2026, mikaelyan-socratic-challenger-2026]
 translation_of: concepts/socratic-method
-source_updated: "2026-11-16T05:34:25-05:00"
+source_updated: "2026-11-26T13:42:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: tencent/hy4-flash:free
     role: translation
     date: "2026-11-25"
@@ -24,6 +28,7 @@ ai_assist:
 ---
 
 *ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।*
+
 > **সক্রেটিক পদ্ধতি** — একটি [[pedagogy|শিক্ষাগত]] পদ্ধতি যা নির্দেশনার পরিবর্তে নির্দেশিত প্রশ্নোত্তর ও সংলাপের উপর ভিত্তি করে গড়ে উঠেছে এবং এখন উৎপাদক এআই টিউটরিং ব্যবস্থার জন্য অভিযোজিত হচ্ছে। [[ai-education|শিক্ষায় এআই]]-তে সক্রেটিক পদ্ধতিকে এমন এলএলএম-এর মাধ্যমে কার্যকর করা হয় যারা অনুসন্ধানমূলক প্রশ্ন জিজ্ঞাসা করে, যুক্তিকে সহায়তা করে এবং সরাসরি উত্তর প্রদান না করে — লক্ষ্য হলো উত্তর-সংগ্রহের পরিবর্তে গভীর বোঝাপড়া ও [[desirable-difficulties|উৎপাদনশীল সংগ্রাম]]কে উৎসাহিত করা।([[hashmi-socratic-physics-chatbot-2025|Hashmi et al., 2025]])([[favero-critical-ai-tutors-empower-enslave-2025|Favero et al., 2025]])
 
 ## বিবেচনার প্রশ্ন
@@ -88,6 +93,8 @@ ai_assist:
 [[medical-education|ক্লিনিকাল]]-সাক্ষাৎকার প্রশিক্ষণে, [[ai-standardized-patient-scaffolding-medical-2026|MeduAI-SP trial (Yang et al., 2026)]]-এ [[pedagogical-agent|টিউটর এজেন্ট]]কে কেবল একটি পতাকাঙ্কিত প্রয়োজনে সক্রেটিক প্রম্পট প্রদান করতে বলা হয়েছে — গুরুত্বপূর্ণ ইতিহাস বাদ পড়া, অকাল সিদ্ধান্ত, সংলাপ-অচলতা বা যোগাযোগ-ভাঙ্গন — এবং সেগুলোকে প্রতিফলনমূলক প্রশ্ন হিসেবে তৈরি করতে বলা হয়েছে, যেমন সংগৃহীত তথ্য প্রধান রোগনির্ণয় সমর্থন করার জন্য যথেষ্ট কিনা। এই সক্রেটিক সহায়তায় প্রশিক্ষিত শিক্ষার্থীরা পর্যবেক্ষণযোগ্য "সহানুভূতি প্রকাশ" চেকলিস্ট আইটেমে 31 শতাংশ পয়েন্ট বেশি স্কোর করেছেন (Holm-corrected P = 8.30e-4) এবং 1–5 OSCE যোগাযোগ ডোমেইনে 0.90 পয়েন্ট বেশি স্কোর করেছেন (P = 4.50e-4), যা উত্তর-না-দেওয়া প্রশ্নোত্তরকে রোগনির্ণয় নির্ভুলতার (84% বনাম 86%; P = 1.000) পরিবর্তে পরিমাপযোগ্য রোগী-কেন্দ্রিক যোগাযোগ লাভের সঙ্গে যুক্ত করেছে।
 
 নকশা দ্বারা বিশ্বস্ততা নিশ্চিত হয় না: একটি উদ্দেশ্যপ্রণোদিতভাবে কনফিগার করা ISLE facilitator শিক্ষার্থীদের উল্টে ফেলা পরীক্ষা-পূর্ব ভবিষ্যদ্বাণী ক্রম পুনরুদ্ধার করেছে, কিন্তু "আমাদের কেবল বলে দাও" বলে চাপ দিলে কোনটি বেশি ওজনদার তা নিয়ে কেউ পরিমাপ না করা ভরের মান তৈরি করেছে, প্রশ্নোত্তর থেকে তথ্য-উদ্ভাবনের দিকে অতিক্রম করে ([[embodied-inquiry-ai-facilitator-physics-2026|Tufino & Damiani (2026)]])।
+
+[[mikaelyan-socratic-challenger-2026|Mikaelyan et al. (2026)]] একটি স্নাতক কোর্সে একটি আট-ধাপের জেনএআই সক্রেটিক কার্যপ্রবাহ মানচিত্রায়ন করেছেন এবং পেয়েছেন 45টি প্রতিফলনের 22টিতে স্পষ্ট অধিজ্ঞানগত ভাষা ছিল, অথচ ধাপ-রেটিং উচ্চ ছিল; কোনো শিখন-ফলাফল পরিমাপ করা হয়নি।
 
 ## জ্ঞানভিত্তির গবেষণা
 

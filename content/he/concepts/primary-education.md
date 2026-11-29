@@ -1,17 +1,21 @@
 ---
 title: חינוך יסודי
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-11-23T15:00:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 pedagogy: [scaffolding, game-based-learning, self-regulated-learning, social-emotional-learning]
 technology: [adaptive-learning, intelligent-tutoring, conversational-ai, generative-ai]
 level: [primary education, k 12]
 confidence: medium
 translation_of: concepts/primary-education
-source_updated: "2026-11-22T14:15:40-05:00"
+source_updated: "2026-11-29T08:30:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -114,6 +118,7 @@ connected_articles: [ai-elementary-language-education-review-2026, guo-ai-litera
 - **החליטו היכן הנתונים יישארו לפני שבוחרים את המודל.** [[llm|מודל שפה]] קטן באירוח בית הספר, של 1B עד 13B פרמטרים, נגיש רק ברשת בית הספר עם איסור על תעבורה יוצאת, מחליף עומק חשיבה בפרטיות ארכיטקטונית. המבחן הוא אם המנהיגים יכולים להסביר ולשלוט במה שקורה לנתוני הילדים ([[zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026|Zulfiqar ו-Iqbal, 2026]]).
 
 - **התייחסו למיומנויות, ולא לנגישות, כמנוף ה[[equity-in-ai-education|שוויון]].** בקרב 4,497 תלמידי כיתה ו' בהולנד, אוריינות דיגיטלית ולא עצמת השימוש בבינה מלאכותית שימשה מתווך בין רקע ל[[learning-gains|הישגים]] ([[ai-divide-ses-personality-primary-education-2026|Wang et al., 2026]]).
+- שמונה מורים בבתי ספר יסודיים בדרום קוריאה, עם רקע מועט במדעי המחשב, נפגשו אחת לשבועיים במשך שישה חודשים ועברו מבחירת כלים לבנייה של מחוללי חידונים, אפליקציות לאיסוף נתונים ובני-שיח משלהם ([[noh-curators-creators-vibe-coding-cop-2026|Noh, 2026]]). הם תיארו הכשרה טכנולוגית חד-פעמית כדבר שלא שבו אליו לאחר מכן, וזקפו את השינוי לזכות חוויות הצלחה קטנות ולמקום קבוע שבו אפשר להביא עבודה לא-גמורה.
 
 ## קשרים
 

@@ -1,7 +1,7 @@
 ---
 title: Salvaguardie
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:23:43-05:00"
 type: concept
 technology: [human-in-the-loop-ai, llm, prompt-engineering, rag, reinforcement-learning]
 ethics: [ai-sycophancy, bias-mitigation, pedagogical-safety]
@@ -9,10 +9,14 @@ level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/guardrails
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -58,6 +62,8 @@ La dimostrazione empirica più citata in assoluto è l'[[generative-ai-guardrail
 ### 1. Salvaguardie a livello di prompt (lo schema «indizio, non risposta»)
 
 La progettazione del GPT Tutor di [[generative-ai-guardrails-harm-learning|Bastani]] mostra lo schema fondativo: il prompt istruisce il modello a **dare indizi, non risposte**, ed è arricchito da **informazioni specifiche sul problema redatte dai [[teacher-role|docenti]]** (soluzione corretta, errori comuni, indicazioni sul feedback) così che i suoi indizi siano accurati e verificabili. Correlati: il dialogo [[socratic-method|socratico]] e i requisiti di [[scaffolding]] passo per passo che obbligano lo studente a formulare per iscritto prima di rivelare l'output. Questa è una strategia di [[prompt-engineering|prompt engineering]] che preserva le [[desirable-difficulties|difficoltà desiderabili]].
+
+I limiti di questo livello sono architettonici e non di prompt: un tutor guidato da prompt resta reattivo, non mantiene alcuno stato sulle conoscenze e sugli obiettivi di chi apprende ed è legato a un compito anziché a un curriculum. Le salvaguardie attenuano i danni dell'uso non strutturato, ma il lavoro colloca i loro effetti misurati sull'apprendimento vicino allo zero e individua il guadagno in un ambiente progettato ([[khosravi-learning-with-ai-working-alongside-ai-2026|Khosravi, 2026]]).
 
 ### 2. Ancoraggio alla conoscenza (RAG)
 

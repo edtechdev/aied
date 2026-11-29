@@ -1,7 +1,7 @@
 ---
 title: 学習理論
 created: "2026-10-10T22:38:12-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [behaviorism, learning-theories, metacognition, self-regulated-learning]
@@ -10,10 +10,14 @@ level: [higher ed]
 confidence: high
 connected_faqs: [research-gaps-aied]
 translation_of: concepts/learning-theories
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-24T01:20:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -51,6 +55,8 @@ connected_articles: [yan-agentivism-learning-theory-ai-2026, deceptive-overgener
 
 163件のGenAI研究を対象とした2026年のシステマティックレビューは、文献を5つの理論的伝統にマッピングし、構成主義とコネクティビズムの設計が主流である一方、行動主義の強化に基づく設計は主に初等教育段階の適応型プラットフォームに限られていることを明らかにした([[saranya-pedagogical-practices-genai-learning-theories-2026|Saranya & Saravanan, 2026]])。レビュー担当者は、一次研究が理論名を明示することが稀であったため、記述された実践から各研究の理論を推論したが、このこと自体が、この分野が理論をどのように報告しているかについての知見である。
 
+理論の隙間は、エージェントが求められずに行為するようになると広がる。[[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al. (2026)]]は、教育におけるエージェント型 AI の論文 170 件をコード化し、153 件（90.0%）が学習理論に関与しておらず、6 件（3.5%）が理論を名指しし、164 件（96.5%）が表面的な言及を超える統合を示していないことを見いだした。中核的な枠組みはほとんど存在しないに近い。[[cognitive-offloading|認知負荷]]は 1 件に現れ、スキーマ理論と[[sociocultural-learning|社会文化的理論]]はいずれも 0 件である——それでもこの三つは、エージェントが教授をどうペース配分し、構造化し、媒介すべきかに直接関わる。レビューは、足場かけの予期、自律性の負荷、分散した自律性を、自ら開始するエージェントへ既存の枠組みを拡張するための構成概念として提案している。
+
 ## 学習理論と学習成果
 
 学習理論は最終的にその結果によって評価され、このナレッジベースの[[learning-gains|学習成果]]の概念が理論が証拠と出会う場所です。各理論は、何が学習として*数えられる*か、そしてどう測定されるかについて異なる予測を行います。行動主義は詰め込みとフィードバックの課題における観察可能な成績の向上を予測し、構成主義は新しい問題に転移するより深い理解を予測し、社会文化的な理論は参加と媒介された[[problem-solving|問題解決]]における向上を予測し、認知負荷理論は教授が作業記憶の限界を尊重するときにのみ向上を予測します。したがって、測定の選択が、評価がどの理論の予測を確かめられるかを決めます。AI時代において、AIに支援された成績と非支援の[[learning-gains|学習成果]]の鋭い乖離([[generative-ai-reduced-study-time-math|Rismanchian, 2026]]、[[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg (2026)]]を参照)は、このレンズを通して読むことができます。行動主義的な読みは膨らんだ宿題の得点を成功として見るのに対し、持続的な理解に焦点を当てた構成主義的な読みは、同じ証拠を学習の失敗として見ます。それゆえ、理論を評価と測定された成果につなぐことは、あるAIシステムが実際にどの理論的なレンズを満たすかを決めるために不可欠です。
@@ -79,7 +85,7 @@ connected_articles: [yan-agentivism-learning-theory-ai-2026, deceptive-overgener
 
 ## このナレッジベースがこの束をどう組織しているか
 
-学習理論を抽象的な哲学として扱うのではなく、このナレッジベースはそれぞれを、それを用いる教育におけるAIの研究に接地させます。[[constructivist|構成主義]]と[[behaviorism|行動主義]]のページは、AIの設計が各理論をどう体現するか(あるいは裏切るか)を記録し、認知負荷理論、[[self-regulated-learning|自己調整学習]]、[[metacognition|メタ認知]]、[[transfer-of-learning|学習の転移]]は理論を特定のAIの機構と成果につなぎます。これは、このナレッジベースが[[feedback|フィードバック]]や[[assessment|評価]]のような他の傘の領域を、孤立したページではなく相互作用する概念の整合的な体系として扱うのと同じです。
+学習理論を抽象的な哲学として扱うのではなく、このナレッジベースはそれぞれを、それを用いる教育におけるAIの研究に接地させます。[[constructivist|構成主義]]と[[behaviorism|行動主義]]のページは、AIの設計が各理論をどう体現するか(あるいは裏切るか)を記録し、認知負荷理論、[[self-regulated-learning|自己調整学習]]、[[metacognition|メタ認知]]、[[transfer-of-learning|学習の転移]]は理論を特定のAIの機構と成果につなぎます。これは、このナレッジベースが[[feedback|フィードバック]]や[[assessment|評価]]のような他の傘の領域を、孤立したページではなく相互作用する概念の整合的な体系として扱うのと同じです。境界は述べておく価値があります。[[learning-environments-as-systems|システムとしての学習環境]]は学習理論ではありません。それは学習者の内部で何が起こるかについて何も主張せず、環境を多水準のシステムとして扱い、介入と測定がその中でどう位置づけられるべきかを問います。
 
 ## 学習理論と「AIについての教育」
 
@@ -91,7 +97,7 @@ connected_articles: [yan-agentivism-learning-theory-ai-2026, deceptive-overgener
 
 古典的な系と並んで、このナレッジベースはAIシステムとの学習のために特別に書かれた理論を記録しており、それらは古い理論が開いたままにしている設計上の含意を帯びています。[[yan-agentivism-learning-theory-ai-2026|Agentivism(Yan and Gašević 2026年)]]はその中範囲の例です。それは学習を、課題の成功ではなく人間の能力における持続的な成長として定義し、4つの機構(委譲された主体性、認識論的な監視と検証、再構築的な内面化、支援が減少した下での転移)を名指し、6つの検証可能な命題を述べます。その中には、問題の枠づけ・基準の設定・正当化に対する学習者の責任を保つAI支援が、答えを差し出す支援よりも強い学習を生み出すという命題があります。
 
-[[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed(2026年)]]の**教授法的な共生**はより強い存在論的な主張をします。学習者は、道具に助けられるのではなく混成的な認知を持つ*ポストヒューマン*な存在であり、4つの原理によって組織されています。認知的オフローディングと増幅、認識論的な共構築、メタ認知的な共生、動的なアイデンティティ形成——Symbiotic Portfolioのルーブリックと「Cognitive Choreographer」という[[teacher-role|教師の役割]]として具体化され、明示的に未検証です。
+[[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed(2026年)]]の**教授法的な共生**はより強い存在論的な主張をします。学習者は、道具に助けられるのではなく混成的な認知を持つ*ポストヒューマン*な存在であり、4つの原理によって組織されています。認知的オフローディングと増幅、認識論的な共構築、メタ認知的な共生、動的なアイデンティティ形成——Symbiotic Portfolio の[[rubrics|ルーブリック]]と「Cognitive Choreographer」という[[teacher-role|教師の役割]]として具体化され、明示的に未検証です。
 
 ## よくある誤解
 

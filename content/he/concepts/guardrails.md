@@ -1,7 +1,7 @@
 ---
 title: מעקות בטיחות
 created: "2026-10-12T20:20:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 technology: [human-in-the-loop-ai, llm, prompt-engineering, rag, reinforcement-learning]
 ethics: [ai-sycophancy, bias-mitigation, pedagogical-safety]
@@ -9,10 +9,14 @@ level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/guardrails
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -58,6 +62,8 @@ connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-f
 ### 1. מעקות בטיחות ברמת-הנחיה (דפוס ה"רמז-ולא-תשובה")
 
 עיצוב GPT Tutor של [[generative-ai-guardrails-harm-learning|Bastani]] מראה את הדפוס היסודי: ההנחיה מורה את המודל **לתת רמזים, לא תשובות**, ונזרעת ב**מידע ספציפי-בעיה שנכתב על ידי [[teacher-role|מורים]]** (פתרון נכון, טעויות נפוצות, הדרכת משוב) כדי שהרמזים שלו יהיו מדויקים וניתנים-לבדיקה. קשור: דו-שיח [[socratic-method|סוקרטי]] ודרישות פיגום [[scaffolding|פיגום]] צעד-אחר-צעד שמכריחים ביטוי סטודנטי לפני חשיפת הפלט. זו אסטרטגיה של [[prompt-engineering|הנדסת הנחיות]] שמשמרת [[desirable-difficulties|מאבק פרודוקטיבי]].
+
+גבולות השכבה הזו הם ארכיטקטוניים ולא ברמת-ההנחיה: חונך מונחה נשאר תגובתי, אינו מחזיק מצב לגבי הידע והמטרות של הלומד, וכבול למשימה אחת ולא לתוכנית לימודים. מעקות בטיחות מרככים את נזקי השימוש הבלתי-מובנה, אך המאמר ממקם את השפעותיהם הנמדדות על הלמידה בסמוך לאפס ומוצא את הרווח בסביבה מעוצבת במקומם ([[khosravi-learning-with-ai-working-alongside-ai-2026|Khosravi, 2026]]).
 
 ### 2. עיגון ידע (RAG)
 

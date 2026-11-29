@@ -1,7 +1,7 @@
 ---
 title: Lerntheorien
 created: "2026-08-16T03:36:31-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [behaviorism, learning-theories, metacognition, self-regulated-learning]
@@ -10,10 +10,14 @@ level: [higher ed]
 confidence: high
 connected_faqs: [research-gaps-aied]
 translation_of: concepts/learning-theories
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-24T01:20:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -55,6 +59,8 @@ Mehrere Familien von Lerntheorien tauchen in der Forschung zu KI in der Bildung 
 
 Eine systematische Übersichtsarbeit aus dem Jahr 2026 zu 163 GenAI-Studien ordnet die Literatur fünf Theorietraditionen zu und stellt fest, dass konstruktivistische und konnektivistische Designs dominieren, während behavioristische Verstärkungsdesigns weitgehend auf adaptive Plattformen im Primarbereich beschränkt bleiben ([[saranya-pedagogical-practices-genai-learning-theories-2026|Saranya & Saravanan, 2026]]). Die Verfasserinnen und Verfasser der Übersichtsarbeit erschlossen die Theorie jeder Studie aus der beschriebenen Praxis, da Primärstudien selten eine Theorie benannten — was selbst ein Befund darüber ist, wie das Feld über Theorie berichtet.
 
+Die Theorielücke weitet sich, sobald Agenten handeln, ohne gefragt zu werden. [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al. (2026)]] kodieren 170 Arbeiten zu agentischer KI in der Bildung und finden, dass 153 (90,0%) keine Lerntheorie einbeziehen, 6 (3,5%) eine benennen und 164 (96,5%) keine Integration über eine oberflächliche Erwähnung hinaus zeigen. Zentrale Rahmenwerke fehlen nahezu: [[cognitive-offloading|kognitive Belastung]] erscheint in einer Arbeit, während Schema-Theorie und [[sociocultural-learning|soziokulturelle Theorie]] in keiner erscheinen, obwohl alle drei unmittelbar betreffen, wie ein Agent Unterricht takten, strukturieren und vermitteln sollte. Die Übersicht schlägt Scaffolding-Antizipation, Autonomielast und verteilte Autonomie als Konstrukte vor, um bestehende Rahmenwerke auf Agenten auszudehnen, die initiativ werden.
+
 ## Lerntheorien und Lernzuwächse
 
 Lerntheorien werden letztlich an ihren Ergebnissen bewertet, und das Konzept [[learning-gains|Lernzuwächse]] der Wissensbasis ist der Ort, an dem Theorie auf Evidenz trifft. Jede Theorie macht eine unterschiedliche Vorhersage darüber, was als Lernen *zählt* und wie es zu messen ist: Behaviorismus sagt beobachtbare Leistungszugewinne bei Drill-und-Feedback-Aufgaben voraus; Konstruktivismus sagt tieferes Verständnis voraus, das auf neuartige Probleme überträgt; soziokulturelle Theorie sagt Zugewinne bei Teilhabe und vermitteltem [[problem-solving|Problemlösen]] voraus; und Cognitive Load Theory sagt Zugewinne nur dann voraus, wenn der Unterricht Arbeitsgedächtnisgrenzen respektiert. Das ist der Grund, warum die Messung von Lernzuwächsen theoriebeladen ist — ein Instrument, das auf einer Theorie gebaut ist, erfasst die Zugewinne vielleicht nicht, die eine andere vorhersagt. Im KI-Zeitalter kann die scharfe Divergenz zwischen KI-assistierter Leistung und ungestützten [[learning-gains|Lernzuwächsen]] (siehe [[generative-ai-reduced-study-time-math|Rismanchian (2026)]], [[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg (2026)]]) durch diese Linse gelesen werden: eine behavioristische Lesung sieht aufgeblähte Hausaufgabenwerte als Erfolg, während eine konstruktivistische Lesung, auf dauerhaftes Verständnis fokussiert, dieselbe Evidenz als Versagen zu lernen sieht. Theorien mit Evaluation und gemessenen Ergebnissen zu verbinden ist daher unverzichtbar, um zu entscheiden, welche theoretische Linse ein gegebenes KI-System tatsächlich erfüllt.
@@ -83,7 +89,7 @@ Jüngere theoretische Arbeit erweitert den klassischen Strang in mehrere Richtun
 
 ## Wie die Wissensbasis diesen Strang organisiert
 
-Statt Lerntheorien als abstrakte Philosophie zu behandeln, gründet die Wissensbasis jede in der AIED-Forschung, die sie nutzt. Die Seiten [[constructivist|Konstruktivismus]] und [[behaviorism|Behaviorismus]] dokumentieren, wie KI-Designs jede Theorie verkörpern (oder verraten); Cognitive Load Theory, [[self-regulated-learning|selbstreguliertes Lernen]], [[metacognition|Metakognition]] und [[transfer-of-learning|Lerntransfer]] verbinden Theorie mit spezifischen KI-Mechanismen und -Ergebnissen. Das spiegelt, wie die Wissensbasis andere Dachbereiche wie [[feedback|Feedback]] und [[assessment|Assessment]] behandelt — ein kohärentes System interagierender Konzepte statt isolierter Seiten.
+Statt Lerntheorien als abstrakte Philosophie zu behandeln, gründet die Wissensbasis jede in der AIED-Forschung, die sie nutzt. Die Seiten [[constructivist|Konstruktivismus]] und [[behaviorism|Behaviorismus]] dokumentieren, wie KI-Designs jede Theorie verkörpern (oder verraten); Cognitive Load Theory, [[self-regulated-learning|selbstreguliertes Lernen]], [[metacognition|Metakognition]] und [[transfer-of-learning|Lerntransfer]] verbinden Theorie mit spezifischen KI-Mechanismen und -Ergebnissen. Das spiegelt, wie die Wissensbasis andere Dachbereiche wie [[feedback|Feedback]] und [[assessment|Assessment]] behandelt — ein kohärentes System interagierender Konzepte statt isolierter Seiten. Die Grenze ist es wert, benannt zu werden: [[learning-environments-as-systems|Lernumgebungen als Systeme]] ist keine Lerntheorie. Sie macht keine Aussage darüber, was im Inneren einer lernenden Person geschieht; sie behandelt die Umgebung als mehrstufiges System und fragt, wie Interventionen und Messung darin platziert werden sollten.
 
 ## Lerntheorien und „Bildung über KI“
 
@@ -95,7 +101,7 @@ Lerntheorien erscheinen auch als Inhalt in Curricula zur [[ai-literacy|KI-Kompet
 
 Neben den klassischen Familien dokumentiert die Wissensbasis Theorien, die eigens für das Lernen mit KI-Systemen geschrieben wurden, und diese tragen die Designimplikationen, die die älteren Theorien offen lassen. [[yan-agentivism-learning-theory-ai-2026|Agentivism (Yan und Gašević 2026)]] ist ein Beispiel mittlerer Reichweite: es definiert Lernen als dauerhaftes Wachstum menschlicher Fähigkeit statt als erfolgreichen Aufgabenabschluss, benennt vier Mechanismen (delegierte Handlungsfähigkeit, erkenntnistheoretische Überwachung und Verifikation, rekonstruktive Internalisierung, und Transfer unter reduzierter Unterstützung), und stellt sechs prüfbare Propositionen auf, darunter dass KI-Unterstützung, die die Verantwortung der Lernenden für Problemrahmung, Kriteriensetzung und Rechtfertigung bewahrt, stärkeres Lernen erzeugt als Unterstützung, die Antworten liefert.
 
-[[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]]s **Pädagogische Symbiose** erhebt eine stärkere ontologische Behauptung: die lernende Person ist eine *posthumane* Entität, deren Kognition hybrid ist statt werkzeuggestützt, organisiert durch vier Prinzipien: kognitive Entlastung und Augmentation, erkenntnistheoretische Ko-Konstruktion, metakognitive Symbiose, und dynamische Identitätsbildung; operationalisiert als Symbiotic-Portfolio-Rubrik und eine [[teacher-role|Lehrrolle]] als „Cognitive Choreographer“; sie ist ausdrücklich ungeprüft.
+[[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]]s **Pädagogische Symbiose** erhebt eine stärkere ontologische Behauptung: die lernende Person ist eine *posthumane* Entität, deren Kognition hybrid ist statt werkzeuggestützt, organisiert durch vier Prinzipien: kognitive Entlastung und Augmentation, erkenntnistheoretische Ko-Konstruktion, metakognitive Symbiose, und dynamische Identitätsbildung; operationalisiert als Symbiotic-Portfolio-[[rubrics|Rubrik]] und eine [[teacher-role|Lehrrolle]] als „Cognitive Choreographer“; sie ist ausdrücklich ungeprüft.
 
 ## Verbreitete Fehlvorstellungen
 

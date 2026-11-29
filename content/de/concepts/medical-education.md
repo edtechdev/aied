@@ -1,7 +1,7 @@
 ---
 title: Medizinische und Gesundheitsberufebildung
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-11-07T20:05:54-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [teacher-role]
 technology: [adaptive-learning, simulation]
@@ -11,10 +11,14 @@ audience: [learners, instructors]
 level: [higher ed]
 confidence: high
 translation_of: concepts/medical-education
-source_updated: "2026-11-19T10:16:37-05:00"
+source_updated: "2026-11-24T13:05:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -84,6 +88,12 @@ HPE ist eine hochrelevante, kompetenzbasierte Domäne, in der der Nutzen der KI 
 - **Die Nutzung ist der Lehre davongelaufen.** Unter 310 Gesundheitswissenschaftsstudierenden hatten 90 % ChatGPT genutzt, während 82,6 % keine formale KI-Unterweisung erhalten hatten; die Nutzungshäufigkeit folgte einem höheren GPA, und 61 % berichteten [[ethics|ethische]] Bedenken ([[alshahrani-health-sciences-ai-use-2026|Alshahrani et al., 2026]]).
 
 Die Evidenz aus Subsahara-Afrika macht diese Lücke unter materiellen Einschränkungen konkret. In einer Befragung von 417 Studierenden in sechs Studiengängen der Gesundheitsfachberufe an einer ghanaischen öffentlichen Universität fanden [[ago-prompt-literacy-allied-health-2026|Ago et al. (2026)]], dass 76,3 % (n = 318) zuvor keine Unterweisung in verantwortungsvoller KI-Nutzung erhalten hatten, und die Studierenden nannten bezahlte Abonnements und Internetverbindung unter den Einschränkungen ihrer Nutzung. Was sie verlangten, war Curriculum statt Verbot: KI-Kompetenz und Kapazitätsaufbau erhielten 185 Codes, mehr als drei Viertel der vorgeschlagenen Unterstützungsstrategien.
+
+- **Die Adoption folgt eher dem Einkommensniveau als der Werkzeugverfügbarkeit.** [[ma-ai-medical-education-lmic-2026|Ma et al. (2026)]] filterten 8.136 Datensätze auf 33 Studien zu KI in der medizinischen Bildung in Ländern mit niedrigem und mittlerem Einkommen von März 2015 bis März 2025. Nur vier eingeschlossene Studien stammten aus Ländern mit niedrigem Einkommen, gegenüber fünfzehn aus Ländern mit niedrigerem mittleren und vierzehn mit höherem mittleren Einkommen, wobei China und Indien dominierten. Die Anwendungen folgten den Ressourcen: zugängliche Konversationswerkzeuge wie Snapchat AI für Aufgaben und Prüfungsvorbereitung in Niedrigeinkommenskontexten, allgemeine [[generative-ai|generative KI]] für Fallanalysen und Itemgenerierung in mittleren Einkommenskontexten und spezialisierte Systeme in ressourcenstärkeren.
+
+- **Pflegerische Bereitschaft ist kein pflegerisches Ergebnis.** Innerhalb des kreativitätsbezogenen Bildungsthemas dieses Reviews (**23** Datensätze) ist die klarste interne Unterscheidung die zwischen dem, was ein KI-System produzieren kann, und dem, was Lernende anschließend ohne Hilfe tun können. Die [[nursing-education|Pflege]]-Einträge, die die Autorinnen und Autoren herausheben, messen Assoziationen zwischen Konstrukten wie KI-Kompetenz-Selbstwirksamkeit, Einstellungen und Innovationsdenken, die den Effekt der Nutzung eines LLM nicht evaluieren ([[koirala-llm-creativity-knowledge-scoping-2026|Koirala et al. (2026)]]). Neben der eigenen Evidenzlücke der Disziplin gelesen, bleibt der praktische Test derselbe: Assistierte Leistung muss eine unassistierte Aufgabe überstehen, bevor sie als Lernen zählt.
+
+- **Die Literatur zur Kreativität in den Gesundheitsberufen ist überwiegend nicht experimentell.** Ein PRISMA-ScR-Scoping-Review kartierte LLMs in Kreativität und Wissensgenerierung speziell in medizinischer und gesundheitsbezogener Forschung und Bildung, durchsuchte PubMed, Google Scholar und Dimensions am 7. Mai 2025 und verzeichnete **99** Datensätze ([[koirala-llm-creativity-knowledge-scoping-2026|Koirala et al. (2026)]]). Sein Design-Mix sind 38 Reviews, 20 Surveys, 18 konzeptionelle Beiträge, 16 experimentelle Studien und 7 theoretische Beiträge, sodass 63 der 99 nicht experimentell sind; die Eignung verlangte eine medizinische oder gesundheitsbezogene Anwendung, was es zu einer Karte auf Ebene der Disziplin statt der allgemeinen Bildung macht.
 
 ## Implikationen für Gesundheitsberufebildende
 

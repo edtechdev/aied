@@ -1,17 +1,21 @@
 ---
 title: 問題解決
 created: "2026-10-10T22:45:45-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [cognitive-psychology, problem-solving]
 technology: [generative-ai]
 confidence: medium
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_of: concepts/problem-solving
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -53,11 +57,11 @@ connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, ai-as
 
 ### 含意
 
-教育者にとって、証拠の総体は、構造化されたプロセス志向の統合を指しています。[[prompt-engineering|プロンプトエンジニアリング]]の訓練は生徒を焦点の定まらないAIとの相互作用から生産的な[[student-ai-interaction|AIとの相互作用]]へと移行させ、AIを協働的な探究タスクに埋め込むことは永続的な[[learning-gains|伸び]]をもたらし、AIの誤りを意図的に刺激として使うことは制限を学習の機に変えます。デザイナーにとって、効率性が深い学習と等しくないという一貫した知見は、答えるのではなく問い、挑み、足場を提供するAIを論じています。制度にとって、責任ある統合には、[[generative-ai|GenAI]]を明示的な[[ai-literacy|AIリテラシー]]訓練と、正しい成果物よりも推論と正当化を報いる評価ルーブリックと組み合わせることが求められます。[[cognitive-psychology|認知心理学]]に基づく研究全体に通じる再帰的なテーマは、問題解決は努力を伴う関与を通じて学ばれるということ——そしてAIの役割は、その努力を保つことであって、消し去ることではないということです。
+教育者にとって、証拠の総体は、構造化されたプロセス志向の統合を指しています。[[prompt-engineering|プロンプトエンジニアリング]]の訓練は生徒を焦点の定まらないAIとの相互作用から生産的な[[student-ai-interaction|AIとの相互作用]]へと移行させ、AIを協働的な探究タスクに埋め込むことは永続的な[[learning-gains|伸び]]をもたらし、AIの誤りを意図的に刺激として使うことは制限を学習の機に変えます。デザイナーにとって、効率性が深い学習と等しくないという一貫した知見は、答えるのではなく問い、挑み、足場を提供するAIを論じています。制度にとって、責任ある統合には、[[generative-ai|GenAI]]を明示的な[[ai-literacy|AIリテラシー]]訓練と、正しい成果物よりも推論と正当化を報いる評価[[rubrics|ルーブリック]]と組み合わせることが求められます。[[cognitive-psychology|認知心理学]]に基づく研究全体に通じる再帰的なテーマは、問題解決は努力を伴う関与を通じて学ばれるということ——そしてAIの役割は、その努力を保つことであって、消し去ることではないということです。
 
 ### 他の概念とのつながり
 
-問題解決は、[[critical-thinking|批判的思考]]と[[computational-thinking|計算論的思考]]の応用的な帰結であり、[[problem-based-learning|問題基盤型学習]]と[[inquiry-based-learning|探究学習]]の枠組みを通じて涵養されます。それは、認知的負荷を維持する[[scaffolding|足場かけ]]、[[cognitive-offloading|認知的オフローディング]]を避けるための[[self-regulated-learning|自己調整]]と[[metacognition|メタ認知]]の監視、そして人間とAIが共に働く[[collaborative-learning|協働]]構造に依存しています。[[cognitive-psychology|認知心理学]]と[[transfer-of-learning|学習の転移]]に関する文献は、学習者生成の問題と内省的なフィードバックがなぜより永続的な[[learning-gains|問題解決の伸び]]を生むかの理論的基盤を提供します。このようなスキルを獲得する際の例示と練習のバランスは、それ自体が内容依存です。[[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger & Carvalho (2025)]]は、一般化可能な問題解決スキルは、例を組み込んだ練習(例示と問題を交互に行う練習)を通じて最もよく学ばれることを示しました。なぜなら例示は、正しい規則を獲得し一般化するために必要な帰納的情報を供給するのに対し、純粋な練習は、一般的な手続きではなく見せかけの相関を持つ特徴を強化する危険をはらむからです。
+問題解決は、[[critical-thinking|批判的思考]]と[[computational-thinking|計算論的思考]]の応用的な帰結であり、[[problem-based-learning|問題基盤型学習]]と[[inquiry-based-learning|探究学習]]の枠組みを通じて涵養されます。それは、認知的負荷を維持する[[scaffolding|足場かけ]]、[[cognitive-offloading|認知的オフローディング]]を避けるための[[self-regulated-learning|自己調整]]と[[metacognition|メタ認知]]の監視、そして人間とAIが共に働く[[collaborative-learning|協働]]構造に依存しています。[[cognitive-psychology|認知心理学]]と[[transfer-of-learning|学習の転移]]に関する文献は、学習者生成の問題と内省的なフィードバックがなぜより永続的な[[learning-gains|問題解決の伸び]]を生むかの理論的基盤を提供します。このようなスキルを獲得する際に、練習に混ぜる[[worked-examples|例題]]の量は、それ自体が内容依存です。[[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger & Carvalho (2025)]]は、一般化可能な問題解決スキルは、例を組み込んだ練習(例示と問題を交互に行う練習)を通じて最もよく学ばれることを示しました。なぜなら例示は、正しい規則を獲得し一般化するために必要な帰納的情報を供給するのに対し、純粋な練習は、一般的な手続きではなく見せかけの相関を持つ特徴を強化する危険をはらむからです。
 
 ## LLMエージェントで協働的問題解決をシミュレーションする
 

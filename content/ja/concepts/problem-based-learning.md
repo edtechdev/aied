@@ -1,7 +1,7 @@
 ---
 title: 問題基盤型学習（PBL）
 created: "2026-08-20T06:55:00-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [active-learning, collaborative-learning, scaffolding]
@@ -10,10 +10,14 @@ discipline: [medical education, engineering education]
 level: [higher ed]
 confidence: high
 translation_of: concepts/problem-based-learning
-source_updated: "2026-11-14T12:19:30-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -62,6 +66,8 @@ GenAI支援PBLとプロジェクト型学習をプールする三水準メタ分
 - **段階的なツールの撤去は、最終的な選択を判断課題へと変える。**[[abril-jimenez-human-centred-engineering-genai-2026|Abril-Jimenez et al. (2026)]]では、工学部の2年生105名がGenAIを用いて問題を探究しプロトタイプを構築した後、ツールを意図的に制限し、あらかじめ設定した規準に基づいて解決策を選択した。著者らは、批判的評価を生み出したのはツールではなく、その制限であると評価している。
 
 - **AIはチューターの知識伝達を担えるが、集団学習の社会的調整は担えない。** 4週間の薬理学における準実験で、[[facilitator-vs-ai-mediated-pbl-pharmacology-2026|Shetty & Rao (2026)]]は、AI媒介型PBLがファシリテーター主導型と同等の学業的成果を示すことを見いだした（群間 p = 0.474）。一方、ファシリテーター主導群は集団力学（26.51 対 24.74、p = 0.035）と批判的思考（14.75 対 13.09、p < 0.001）において優位性を保った。
+
+試験得点のエビデンスは今、そうした設計上の議論のすぐ隣に、AIを切り分けることのできない設計のまま置かれている。救急医学の4年次学生121名を対象とした自己対照研究では、2つの教授段階にわたる最終試験の得点は、ChatGPTを併用したPBLで68.97、併用前は60.23であり、平均差は8.74（95% CI 7.16–10.31）、合格率は55.4%から78.5%に上昇した（[[cheng-chatgpt-problem-based-learning-emergency-medicine-2026|Cheng et al., 2026]]）。著者らは、PBLとChatGPTが異なるトピックに対して固定された順序で同時に導入されたことを明言しており、したがって伸びはモデルではなく条件全体に帰属する。
 
 ## PBL と関連する教授法との比較
 

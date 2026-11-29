@@ -1,7 +1,7 @@
 ---
 title: "L'expérience étudiante"
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-15T11:59:25-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [well-being]
@@ -11,10 +11,14 @@ level: [higher ed, k 12]
 connected_faqs: [does-ai-help-students-learn, how-ai-impacts-students, ai-anxiety-wellbeing]
 confidence: high
 translation_of: concepts/student-experience
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -53,6 +57,8 @@ connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competen
 ## Les manières dont l'IA affecte les étudiants
 
 L'IA affecte les étudiants selon les dimensions cognitive, motivationnelle, [[affective-computing|affective]], identitaire, sociale et d'équité. La recherche fait état **d'impacts positifs et négatifs dans chaque dimension**, souvent simultanés — la direction dépend de la conception et de l'usage.
+
+Les réponses ouvertes de 2 802 étudiants réorganisent ce cadrage par acteur plutôt que par conception : 87 % des réponses portaient un codage positif et 38.2 % un codage négatif sur 4 271 codages, les éléments positifs s'attachant aux gestes d'étude des étudiants eux-mêmes. L'exactitude seule a attiré 794 réponses, négatives à 98.5 %, et les 120 réponses portant sur l'enseignement et l'évaluation institutionnels étaient négatives à 85.8 %, ce qui situe les effets décourageants dans les pratiques institutionnelles plutôt que dans l'outil ([[walton-positive-negative-ai-impacts-students-2026|Walton, 2026]]).
 
 ### Impacts cognitifs
 
@@ -98,6 +104,10 @@ La vérification peut changer la manière dont les étudiants vivent la question
 **En résumé :** un même outil d'IA peut soutenir ou saper les étudiants selon sa conception et son usage. Le garde-fou constant est de laisser l'apprenant effectuer le travail cognitivement important tout en utilisant l'IA comme appui ([[scaffolding|étayer, ne pas remplacer]]), et de prendre en compte l'ensemble des impacts — pas seulement la performance. Une configuration change le point où l'expérience commence : lorsque l'IA génère elle-même les lectures du cours plutôt qu'elle n'aide aux devoirs, les étudiants deviennent les auditeurs de leur propre [[curriculum-design|programme]]. Dans le cours de deuxième cycle de [[sidorkin-ai-generated-course-readings-2026|Sidorkin (2026)]], les étudiants ont apprécié la spécificité contextuelle et l'ajustabilité des textes générés et 75 pour cent ont convenu avoir appris davantage que dans un cours comparable sans compagnon d'IA, alors même qu'ils devaient déduire la qualité des sources du contexte parce que les liens vers Wikipédia et les citations évaluées par les pairs apparaissaient dans les mêmes listes sans étiquettes, et que quatre des 24 personnes ayant répondu à l'enquête ont employé un langage de dépendance, l'une se décrivant comme « quelque peu codépendante de l'IA pour se rassurer et se structurer ».
 
 Les résultats les plus longs qu'un étudiant expérimente — qu'il revienne ou non au semestre suivant, accumule des crédits et obtienne son diplôme — sont institutionnels plutôt que pédagogiques, et [[student-support-and-success|le soutien et la réussite des étudiants]] suit la manière dont le soutien par l'IA les affecte : l'achèvement des tâches évolue facilement, la persévération et l'obtention du diplôme bien moins.
+
+Les moyennes à l'intérieur d'un profil positif peuvent masquer ce dont les étudiants se plaignent. Dans le profil à cinq dimensions du cadre d'anatomie, l'autonomie obtenait le score le plus bas des dimensions de bénéfice, à 3.57 sur 5, tandis que la surcharge informationnelle et la pression cognitive étaient la limitation la plus fréquemment nommée par les étudiants, si bien que la cohorte qui évaluait le plus haut l'intégration clinique décrivait aussi le format comme lourd ([[ren-generative-ai-regional-anatomy-framework-2026|Ren et al., 2026]]). Un chiffre de satisfaction unique rapporterait cela comme une approbation.
+
+Quatre-vingt-seize étudiants de premier cycle ont jugé une plateforme obligatoire de discussion par IA positive sur la clarté (1.52), la fiabilité (1.22) et l'efficacité (1.06), mais neutre sur l'attrait (0.54) et les échelles hédoniques de la stimulation (0.31) et de la nouveauté (0.48), les écarts-types étant proches ou supérieurs à un point d'échelle sur chaque échelle ([[colclasure-student-experience-ai-discussion-boards-2026|Colclasure et al., 2026]]). Ce clivage porte plus que les moyennes : une plateforme peut valoir la peine d'être utilisée sans pour autant être appréciée, et un chiffre de satisfaction unique ne peut distinguer les deux.
 
 ## Connexions
 

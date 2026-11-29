@@ -8,10 +8,14 @@ level: [primary education, k 12]
 confidence: medium
 contributors: [editor]
 translation_of: concepts/primary-education
-source_updated: "2026-11-22T14:15:40-05:00"
+source_updated: "2026-11-29T08:30:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
-updated: "2026-11-22T17:00:00-05:00"
+updated: "2026-11-29T12:46:38-05:00"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-22"
@@ -114,6 +118,7 @@ connected_articles: [ai-elementary-language-education-review-2026, guo-ai-litera
 - **قرّر أين تعيش البيانات قبل اختيار النموذج.** نموذج [[llm|لغة]] صغير من 1 إلى 13 مليار معامل مستضاف في مدرسة، يُبلَغ فقط على شبكة المدرسة مع حظر حركة البيانات الصادرة، يفاضل عمق الاستدلال بالخصوصية المعمارية. والاختبار هو هل يستطيع القادة تفسير ما يحدث لبيانات الأطفال والتحكّم فيه ([[zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026|Zulfiqar وIqbal، 2026]]).
 
 - **عامِل المهارات لا الوصول رافعة [[equity-in-ai-education|الإنصاف]].** بين 4,497 طالبًا في الصف السادس في هولندا، توسّطت محو الأمية الرقمية لا كثافة استخدام الذكاء الاصطناعي الصلة بين الخلفية و[[learning-gains|التحصيل]] ([[ai-divide-ses-personality-primary-education-2026|Wang وآخرون، 2026]]).
+- اجتمع ثمانية من معلّمي المرحلة الابتدائية في كوريا الجنوبية، وكانت خلفيتهم في علوم الحاسب ضعيفة، كلّ أسبوعين على مدى ستة أشهر، فانتقلوا من اختيار الأدوات إلى بناء مولّدات اختباراتهم وتطبيقات جمع البيانات وشركاء محادثتهم بأنفسهم ([[noh-curators-creators-vibe-coding-cop-2026|Noh، 2026]]). ووصفوا التدريب التقني لمرة واحدة بأنه شيء لم يعودوا إليه بعدها، وعزوا ذلك التغيّر إلى تجارب نجاح صغيرة وإلى مكان قائم دائمًا يحملون إليه عملهم غير المكتمل.
 
 ## الروابط
 

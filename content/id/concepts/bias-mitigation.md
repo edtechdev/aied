@@ -9,12 +9,16 @@ ethics: [bias-mitigation, equity-in-ai-education, ethics]
 audience: [learners, instructors]
 level: [higher ed, k 12]
 confidence: high
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/bias-mitigation"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-27T01:40:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -84,6 +88,8 @@ Penelitian basis pengetahuan mengilustrasikan beberapa strategi yang saling mele
 - **Audit menyeluruh pipeline:** [[antiskillbench-persona-skills-privacy-2026|audit persona-skills]] dan audit sistematis seperti studi filter paternalistik menunjukkan nilai mengaudit model pada berbagai kondisi identitas sebelum penerapan.
 - **Pengukuran keadilan sebagian besar absen di tempat analisis berskala.** Tinjauan cakupan PRISMA-ScR atas 421 studi yang menerapkan NLP pada evaluasi pengajaran oleh mahasiswa menemukan metrik keadilan formal hanya di 8 studi (1.9%) dan risiko penggunaan institusional di 18, sementara keterbatasan studi muncul di 70.5% dan perlindungan privasi di 42.3%; para penulis membaca kebersamaan itu sebagai adopsi [[llm|LLM]] yang melebarkan repertoar teknis tanpa perolehan proporsional dalam validasi atau pelaporan penggunaan yang bertanggung jawab ([[nlp-student-evaluation-teaching-scoping-review-2026|Eicher & da Silva (2026)]]).
 - **Ukuran kelompok bukan proksi bagi kerugian:** dua dari enam metode keadilan pasca-hoc mengarahkan koreksi ke kelompok yang sudah beruntung karena memakai ukuran kelompok untuk mendefinisikan kerugian; menetapkan ulang kerugian berdasarkan disparitas teramati mengalihkan satu metode tetapi membiarkan yang lain membalik nol prediksi — sebuah batas pada apa yang dapat diklaim mitigasi pasca-hoc ([[fairness-theatre-early-warning-systems-2026|McConvey dkk. (2026)]]).
+
+[[villegas-ch-algorithmic-bias-reweighting-2026|Villegas-Ch dkk. (2026)]] membandingkan pembobotan ulang dengan debiasing adversarial pada dua kumpulan data prediksi dan menemukan bahwa tidak ada yang mendominasi: pelatihan adversarial menaikkan akurasi di ASSISTments sekaligus melebarkan dua ukuran disparitas, dan polanya terbalik di OULAD.
 
 ## Mitigasi di sepanjang pipeline AI
 

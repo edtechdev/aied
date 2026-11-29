@@ -1,7 +1,7 @@
 ---
 title: KI-Avatare und synthetische Lehrkräfte
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 foundations: [human-ai-collaboration, teacher-role, academic-integrity]
 pedagogy: [professional-training, experiential-learning, situated-learning, video-education]
@@ -14,9 +14,13 @@ audience: [instructors, instructional designers]
 confidence: medium
 contributors: [editor]
 translation_of: concepts/ai-avatars-and-synthetic-instructors
-source_updated: "2026-11-16T05:33:47-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -55,7 +59,7 @@ Diese Seite ist nach Rollen gegliedert: welche Rolle der synthetische Mensch ein
 
 **Rollenspielpartner.** [[remind-robot-mediated-roleplay-antibullying-2026|REMind]] lässt Kinder einen Robotik-Avatar als Puppe führen, um Zivilcourage zu üben. ACLIME nennt dies den zweiten Interaktionsmodus: einen Agenten, der eine definierte Rolle für [[situated-learning|situierten]] Dialog hält.
 
-**Assessment-Gesprächspartner.** Der SOPHIE-Judge bewertet Transkripte gegen eine Kommunikationsrubrik. [[voice-based-ai-feedback-interviews-higher-ed-2026|Tamme et al. (2026)]] schlagen einen Sprachagenten vor, der Studierende zu einem Kurs interviewt, statt eine [[self-report-measures|schriftliche Befragung]] durchzuführen.
+**Assessment-Gesprächspartner.** Der SOPHIE-Judge bewertet Transkripte gegen eine [[rubrics|Rubrik]] für Kommunikation. [[voice-based-ai-feedback-interviews-higher-ed-2026|Tamme et al. (2026)]] schlagen einen Sprachagenten vor, der Studierende zu einem Kurs interviewt, statt eine [[self-report-measures|schriftliche Befragung]] durchzuführen.
 
 ## Was die Evidenz stützt, Rolle für Rolle
 

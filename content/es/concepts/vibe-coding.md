@@ -11,12 +11,16 @@ confidence: high
 discipline: [cs education, writing education]
 connected_concepts: [generative-ai, llm, prompt-engineering, cs-education, computational-thinking, writing-education, agentic-ai, human-ai-collaboration, ai-literacy, teacher-role, cognitive-offloading]
 connected_articles: [vibe-coding-writing-cs-achievement-2026, gaide-vibe-coding-k12-teachers, vibe-coding-programming-process-visualizer, caee-vibe-coding-simulation-development-engineering-education-2026, prompt-problems-nl-programming-mistakes, code-to-learn-genai-artifact-construction-2026, reshaping-cs-education-genai, flowcode-ai-creative-coding, zimmer-ai-intrapreneurship-faculty-innovation-2026, vibe-coding-design-diversity-2026, ho-invariant-core-faculty-development-2027, lin-teacher-vibe-coding-uncertainty-2026, parlant-teachers-as-makers-genai-2026]
-updated: "2026-11-28T10:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 translation_of: "concepts/vibe-coding"
-source_updated: "2026-11-27T09:55:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-24"
@@ -64,6 +68,8 @@ Un estudio comparativo de pensamiento en voz alta pidió a 15 docentes en formac
 Esa diferencia refleja la base de conocimientos que aportó cada grupo, no un déficit de habilidad. Por eso los autores sostienen que la preparación docente debería integrar la experiencia pedagógica, contextual y técnica en lugar de limitarse a formar la habilidad de prompting.
 
 **La autoría es una decisión de evaluación, no solo un relato de acceso.** [[ho-invariant-core-faculty-development-2027|Ho (2026)]] extrae la consecuencia: si los artefactos ya no evidencian el pensamiento que debían suscitar, la evaluación tiene que capturar el proceso, y la evidencia del proceso exige una observación prolongada que una plantilla escasa no puede aportar. Una herramienta construida por el profesorado puede incorporar las decisiones pedagógicas, el andamiaje y el aliento que un producto comprado no incorporará, lo que devuelve el juicio de diseño a quien juzga el aprendizaje.
+
+La intervención fue una comunidad de práctica de seis meses y no la herramienta, con ocho docentes de primaria: cinco miembros fundadores que se sumaron primero y tres miembros adicionales que se incorporaron por invitación de sus pares. El cambio que describen los autores es de identidad y no de técnica, de curador a creador, y el progreso visible ocultaba un retrabajo intenso: una docente corrigió su aplicación más de 100 veces mientras esta seguía pareciendo igual ([[noh-curators-creators-vibe-coding-cop-2026|Noh, 2026]]).
 
 ## Homogeneización del diseño: acceso sin diversidad
 

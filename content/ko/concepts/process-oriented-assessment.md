@@ -1,7 +1,7 @@
 ---
 title: 과정 중심 평가
 created: "2026-09-26T06:54:53-04:00"
-updated: "2026-11-08T00:14:58-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 foundations: [academic-integrity]
 pedagogy: [self-regulated-learning]
@@ -13,6 +13,10 @@ confidence: high
 connected_resources: [process-feedback, code-viva, vfwa]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: drafting
     date: "2026-09-26"
@@ -22,7 +26,7 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 translation_of: concepts/process-oriented-assessment
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 connected_concepts: [pedagogical-patterns, assessment, authentic-assessment, ai-detection, assessment-validity, evaluative-judgment, formative-assessment, summative-assessment, feedback, self-assessment, oral-assessment, eportfolio, ai-use-disclosure, self-regulated-learning, academic-integrity, equity-in-ai-education]
 connected_articles: [ahmed-ai-programmatic-assessment-cognitive-development-2026, alam-process-oriented-collaborative-essays-2026, authentic-products-authenticated-processes-2026, beyond-detection-authentic-assessment-ai-2025, black-box-assessment-winstone-2026, drafttrace-ai-writing-analytics-2026, epistemic-ownership-ai-mediated-education-2026, fenton-oral-exams-ai-authentic-assessment-2025, francis-pace-framework-genai-assessment-2026, genai-performance-vs-learning, human-centered-ai-teacher-educators-2026, jelson-students-chatgpt-essay-writing-2026, lasekan-making-learning-visible-genai-assessment-2026, metacognitive-processes-genai-interaction-logs-2026, munoz-misconduct-allegation-evidence-2026, packard-thinking-partner-framework-adult-learners-2026, performance-without-capability-genai-assessment-validity-2026, pinto-student-ownership-ai-agents-code-2026, rubrics-genai-process-based-assessment-2026, salameh-critical-thinking-crisis-higher-ed-review-2026, sharma-judgment-visible-genai-assessment-2026, stepwise-teacher-diagnosis-math-2026, thapa-lewis-process-oriented-assessment-2026, webb-davies-voice-first-written-assessment-2026, weidlich-inference-at-risk-assessment-validity-2026, xian-process-visualization-feedback-news-translation-2026]
@@ -59,7 +63,7 @@ Francis, Rutherford와 Smith는 같은 약속을 채점 가능한 구조로 바�
 
 과정 증거를 위해 선택된 채널은 무엇이 증거될 수 있는지를 바꿉니다. 같은 79명 학생의 생성형 AI 연구에서, 더 높은 깊이의 감시와 계획은 독백(think-aloud) 단위에서 더 흔했고 더 높은 깊이의 조절은 상호작용 로그에서 더 흔했으므로, 어떤 단일 기록도 전체 과정을 포착하지 못합니다([[metacognitive-processes-genai-interaction-logs-2026|Li and Liu (2026)]]). 흔적이 점수와 완전히 달라질 수도 있습니다. 150건의 학생-AI 대화에 걸쳐 41%가 정확히 1.00의 과제 점수를 지녔으나 관찰 가능한 인지 참여는 달랐으므로, 같은 점수가 다른 과정을 숨길 수 있습니다([[epistemic-ownership-ai-mediated-education-2026|Fábrega, 2026)]]). DraftTrace는 AI 통합 글쓰기에 대해 같은 문제에 답합니다. 키스트로크 수준의 과정 측정을 최종 산출물과 AI 상호작용 흔적에 정렬하여, 복사-타자(copy-typing)는 산출물과 과정을 함께 읽을 때만 식별 가능함을 보입니다([[drafttrace-ai-writing-analytics-2026|Chandarana et al. (2026)]]). 이는 이 분야가 여전히 갖추지 못한 행동 흔적 측정의 구체적 사례입니다.
 
-실천자와 틀의 설명들이 산출물들을 채워 줍니다. Uden과 Hwang(2026)의 LEARN 틀은 [[problem-based-learning|문제 기반 학습]] [[assessment|평가]]를 대상으로, 과정 중심 루브릭, 구술 정당화, 단계적 제출, 그리고 [[ai-use-disclosure|AI 사용 공개]]와 함께한 추론 흔적을 요구하고, 학습 저널과 독백 프로토콜을 통한 성찰을 그 흐름의 [[metacognition|메타인지]] 엔진으로 다룹니다. Moganadas와 동료들(2026)은 AI 투명한, 과정 중심 평가를 연구 가능한 다섯 제안 중 하나로 삼아, 금지나 탐지기 사용이 아니라 문서화, 검증, 성찰적 정당화를 요구합니다. Padhy(2026)는 수정 이력, 상호작용 패턴, 과제 수행 시간의 포착을 투명한 공개와 짝지어 권고합니다. Goldstein, Marae-Haj와 Zidan(2026)은 [[trust|신뢰]] 위기 이후 실천에서 같은 산출물들이 나타난다고 보고합니다. 프롬프트 기록, 문서 버전 이력, 감시된 집단 기여, 그리고 물리적 공책에 보관된 성찰적 "여정 저널(journey journals)"이 그것이며, 과제형 쓰기가 더는 학습을 증거할 수 없다는 평범한 발견도 함께 나타났습니다.
+실천자와 틀의 설명들이 산출물들을 채워 줍니다. Uden과 Hwang(2026)의 LEARN 틀은 [[problem-based-learning|문제 기반 학습]] [[assessment|평가]]를 대상으로, 과정 중심 [[rubrics|루브릭]], 구술 정당화, 단계적 제출, 그리고 [[ai-use-disclosure|AI 사용 공개]]와 함께한 추론 흔적을 요구하고, 학습 저널과 독백 프로토콜을 통한 성찰을 그 흐름의 [[metacognition|메타인지]] 엔진으로 다룹니다. Moganadas와 동료들(2026)은 AI 투명한, 과정 중심 평가를 연구 가능한 다섯 제안 중 하나로 삼아, 금지나 탐지기 사용이 아니라 문서화, 검증, 성찰적 정당화를 요구합니다. Padhy(2026)는 수정 이력, 상호작용 패턴, 과제 수행 시간의 포착을 투명한 공개와 짝지어 권고합니다. Goldstein, Marae-Haj와 Zidan(2026)은 [[trust|신뢰]] 위기 이후 실천에서 같은 산출물들이 나타난다고 보고합니다. 프롬프트 기록, 문서 버전 이력, 감시된 집단 기여, 그리고 물리적 공책에 보관된 성찰적 "여정 저널(journey journals)"이 그것이며, 과제형 쓰기가 더는 학습을 증거할 수 없다는 평범한 발견도 함께 나타났습니다.
 
 구체적인 도구가 등장하고 있습니다. [[stepwise-teacher-diagnosis-math-2026|Kim et al. (2026)]]는 [[problem-solving|문제 해결]]을 네 단계와 여덟 가지 진단 하위 기술로 운영화하여, [[llm|LLM]]이 단계별 질문과 루브릭을 생성할 수 있게 했습니다. 다섯 명의 교사와 64명의 학생이 90개 문제와 720개의 하위 질문에 이 시스템을 사용했으며, 평균 System [[usability-research|Usability]] Scale 점수는 83.5였습니다.
 
@@ -70,6 +74,8 @@ Francis, Rutherford와 Smith는 같은 약속을 채점 가능한 구조로 바�
 **과정 흔적은 학습자가 과제에 비추어 읽을 때만 되먹임입니다.** [[xian-process-visualization-feedback-news-translation-2026|Xian 외(2026)]]는 번역 학생 11명에게 Inputlog와 화면 녹화 [[visualization|시각화]] 및 한 번의 30분 성찰 세션을 제공했습니다. 의미 수준 수정의 비중은 18.1%에서 28.4%로 올랐고(t(10) = 4.259, p = 0.002) 총 수정 횟수는 유의미하게 변하지 않아 1,292.91에서 1,052.36으로 줄었습니다(p = 0.248). 흔적은 학생이 더 많이 편집하게 하지 않았고 다르게 편집하게 했으며, 이것이 과정 증거를 옹호하는 하나의 결과입니다.
 
 그 위험에 대한 가장 명확한 진술은 Winstone, Gravett와 Elkington에게서 나옵니다. 그들은 오류를 함께 가치 있게 다루지 않는 과정 평가는 "연기적이 될 위험이 있으며, 학생들이 사후에 선별된 발전 설명을 곁들인 잘 다듬어진 산출물을 제시하도록 부추긴다"고 주장합니다. 그들의 대응은 실수와 방향 전환을 그 자체로 평가에서 인정받도록 만들어, 과정 증거가 사후에 들려주는 이야기가 아니라 대가를 치른 결정의 흔적이 되게 하는 것입니다([[black-box-assessment-winstone-2026|Winstone 외(2026)]]).
+
+[[pinto-student-ownership-ai-agents-code-2026|Pinto et al. (2026)]]은 반대 방향에서 같은 설계에 도달했습니다. 에이전트가 작성한 명세와 생성된 코드 때문에 그들이 출시한 산출물은 더는 학생의 작업을 가리키지 않았습니다. 그들은 학생이 출시하는 것보다 무엇을 명세하고, 검토하며, 설명할 수 있는지를 채점하고, 엔지니어링 과정을 학생이나 에이전트에게 맡기지 않고 도구로 강제할 것을 주장합니다.
 
 ## 진정성 및 채점과 다른 축
 
@@ -84,6 +90,8 @@ Salameh(2026)의 페이드-가시성 매트릭스는 같은 설계 질문에 두
 과정 중심 평가는 통상 탐지의 대안으로 제시되며, 탐지에 관한 증거가 그 이유를 설명합니다. [[ai-detection|탐지]] 문헌은 오류율, 과제 의존성, 그리고 비원어민 및 장애가 있는 작가에 대한 [[bias-mitigation|편향]]을 발견하며, 가장 최근의 연구는 절차적 결론에 이릅니다. 탐지기 점수는 더 면밀한 검토를 촉발할 수 있지만 그것은 판결이 아닙니다. Munoz와 동료들(2026)은 그것이 실천에서 무엇을 대가로 하는지 보여줍니다. 1,162건의 생성형 AI 부정행위 주장을 코딩하여, 그들은 가장 강한 증거 유형들은 조사나 감독에 의해 생산되며, 초안, 감독 회의, 발표 같은 과정 증거는 그러한 실천들이 이미 존재하는 곳에만 나타난다는 것 — 그러므로 재설계되지 않은 평가에서는 단순히 부재한다는 것 — 을 발견했고, 탐지기 산출은 모든 범주 중 가장 낮은 증명력 평점을 받았습니다. 설계적 귀결은 순서입니다. 과정 증거는 사건이 그것을 필요로 하기 전에 존재해야 합니다. 그리고 Weidlich(2026)의 어떤 추론이 위험에 처해 있는지에 관한 추론은 타당성 쪽에서 같은 지점을 지적합니다. 탐지를 통해 평가의 보안을 회복하려는 시도는 학습자에 관한 증거가 아니라 구성 관련이 없는 분산(construct-irrelevant variance)을 도입하기 때문입니다.
 
 루브릭 기준 자체도 궤적을 중심으로 재구성될 수 있습니다. [[rubrics-genai-process-based-assessment-2026|Oviedo와 Díaz(2026)]]는 Biggs의 3P 모형을 세 가지 채점 차원, 주체성과 비판적 감독, 대화적 비계, 인지적 주권으로 읽어, 정적인 결과가 아니라 궤적을 채점하게 합니다.
+
+보고된 실천은 설계 논증을 뒤따르지 못합니다. [[lasekan-making-learning-visible-genai-assessment-2026|Lasekan, Ubilla and Mathew (2026)]]가 부호화한 실천가 게시물 5,091건에서 탐지와 제재는 기록의 43.2%에 나타난 반면, 계획, 점검, 성찰이 함께 나타난 경우는 2.2%에 그쳤습니다.
 
 ## 설계와 업무량의 비용
 

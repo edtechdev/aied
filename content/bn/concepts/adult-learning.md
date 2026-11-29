@@ -1,7 +1,7 @@
 ---
 title: "প্রাপ্তবয়স্ক শিক্ষণ"
 created: "2026-08-06T10:43:53-04:00"
-updated: "2026-11-25T12:21:07-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [professional-training]
@@ -13,9 +13,13 @@ technology: [edtech-platform]
 connected_concepts: [self-directed-learning, online-teaching-and-learning, higher-ed, professional-training, vocational-education, lifelong-learning, inclusive-learning, agency, self-regulated-learning, generative-ai, human-in-the-loop-ai, cognitive-offloading, scaffolding, trust, ai-literacy, equity-in-ai-education, neurodiversity, governance, formative-assessment, rct, active-learning, discipline-specific-aied]
 connected_articles: [ai-adult-learning-guidelines-dis2026, andragogy-cognitive-delegation-genai-2026, ai-lifelong-learning-policy, sovereign-hive-titl-further-education-2026, community-centered-ai-education-adults, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, institutional-governance-ai-universities, generative-ai-enhanced-learning-experiences-for-computational-thinking-a-systema, ai-assisted-se-curriculum-syllabus-analysis-2026, learner-ai-interaction-patterns-oop, dot-framework-survey-2026, kim-ai-productive-failure-adult-2026, kim-ai-andragogy-2026, packard-thinking-partner-framework-adult-learners-2026]
 translation_of: concepts/adult-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:30:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-25"
@@ -23,6 +27,7 @@ ai_assist:
 ---
 
 *ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।*
+
 > **প্রাপ্তবয়স্ক শিক্ষণ** — প্রাপ্তবয়স্কদের শিক্ষাদানের তত্ত্ব ও অনুশীলন (অ্যান্ড্রাগজি), এবং কীভাবে এআই সরঞ্জাম ও প্রযুক্তি প্রাপ্তবয়স্ক শিক্ষার্থীদের [[agency|স্বায়ত্তশাসন]], পূর্ব অভিজ্ঞতা ও বাস্তব-জগতের প্রাসঙ্গিকতাকে সমর্থন করার জন্য নকশা করা যায়। 13টি নিবন্ধে আলোচিত।
 
 ## বিবেচনার প্রশ্ন
@@ -45,6 +50,7 @@ Knowles-এর অ্যান্ড্রাগজিক্যাল মডে�
 - **এআই প্রাপ্তবয়স্ক-শিক্ষণ সরঞ্জামের নকশা নির্দেশিকা।** National AI Institute for Adult Learning and Online Education (AI-ALOE)-এর দীর্ঘমেয়াদি স্থাপনার তথ্যের ভিত্তিতে DIS 2026 নিবন্ধটি [[ai-adult-learning-guidelines-dis2026|19টি অভিজ্ঞতাভিত্তিক নকশা নির্দেশিকা সংশ্লেষ করে]] এআই-চালিত প্রাপ্তবয়স্ক-শিক্ষণ প্রযুক্তির জন্য। সাতটি স্থাপিত ব্যবস্থায় প্রায় 1,600 স্টেকহোল্ডার বিবৃতি থেকে প্রাপ্ত এই নির্দেশিকাগুলো জ্ঞানীয়, সামাজিক ও শিক্ষাদান উপস্থিতি (একটি [[community-of-inquiry|সামাজিক উপস্থিতি]] কাঠামো) জুড়ে বিস্তৃত এবং জোর দেয় যে সরঞ্জামগুলো ব্যস্ত প্রাপ্তবয়স্ক জীবনে মানিয়ে নেওয়া উচিত (মোবাইল-বান্ধব, অফলাইন-সক্ষম), বিষয়বস্তুকে বাস্তব-জগতের সমস্যার সঙ্গে যুক্ত করা উচিত, অর্থপূর্ণভাবে ব্যক্তিগতকরণ করা উচিত, সারগর্ভ সহায়তা ও প্রতিক্রিয়া দেওয়া উচিত এবং তথ্য সম্পর্কে স্বচ্ছ হওয়া উচিত। কোনো একক ব্যবস্থা সব নির্দেশিকা পূরণ করেনি; সেগুলো কভার করতে সম্পূর্ণ AI-ALOE ইকোসিস্টেম প্রয়োজন ছিল।
 
 - **প্রাপ্তবয়স্ক, দূরশিক্ষণ ও আজীবন শিখন প্রসঙ্গ।** [[new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of|Rienties et al.]] দেখান কীভাবে Open University ছয়টি [[design-based-research|নকশা-ভিত্তিক গবেষণা]] গবেষণার মাধ্যমে একটি অন্তর্নির্মিত এআই সহায়ক (AIDA) নকশা ও মূল্যায়ন করেছে; এটি ব্যবহারকারী শিক্ষার্থীরা কোর্সে দ্বিগুণ সময় ব্যয় করেছে, যদিও গবেষণাটি সতর্ক করে যে প্রযুক্তিগত সক্ষমতার সঙ্গে [[governance|শাসন]] ও সাংগঠনিক প্রস্তুতির মিল থাকতে হবে। [[ai-lifelong-learning-policy|থিওডোরা ও তসেলিওস]] প্রাপ্তবয়স্ক ও [[lifelong-learning|দক্ষতা-বৃদ্ধির]] ক্ষেত্রে এআই-এর দ্বৈত ভূমিকে ব্যক্তিগতকৃত, স্কেলযোগ্য শিক্ষার সক্ষমকারী এবং সমতা ও শাসন ঝুঁকির উৎস — উভয়ই হিসেবে চিহ্নিত করেন এবং অন্তর্ভুক্তিমূলক, মানব-কেন্দ্রিক নীতির আহ্বান জানান। [[community-centered-ai-education-adults|মিডওয়েস্টার্ন একটি কেস স্টাডি]] একটি অবহেলিত সম্প্রদায়ের 54 জন প্রাপ্তবয়স্কের জন্য একটি এআই-সাক্ষরতা কর্মসূচি সহ-নকশা করেছে এবং দেখেছে যে সমতামুখী প্রাপ্তবয়স্ক [[ai-education|শিক্ষায় এআই]]-কে শিক্ষার্থীদের মৌলিক [[ai-literacy|ডিজিটাল সাক্ষরতা]] দক্ষতায় যেখানে তারা আছে সেখানেই ধরতে হবে, [[privacy|তথ্য গোপনীয়তা]] নিয়ে [[trust|বিশ্বাস]] গড়তে হবে এবং বাস্তব অভিজ্ঞতার সঙ্গে যুক্ত করতে হবে। [[sovereign-hive-titl-further-education-2026|হেরনের "সার্ভারেন হাইভ" / টিউটর-ইন-দ্য-লুপ কাঠামো]] Further Education-এ GenAI সমতাকে নিছক সরঞ্জাম সরবরাহের বদলে বায়ুমণ্ডলীয় নিয়ন্ত্রণ হিসেবে বিবেচনা করে এবং শিক্ষককে প্রান্তিক ও [[neurodiversity|নিউরোডাইভার্স]] প্রাপ্তবয়স্কদের প্রয়োজনীয় সম্পর্কভিত্তিক ও জ্ঞানীয় সহায়তার কেন্দ্রে স্থাপন করে।
+- Crawford ও Cowling যুক্তি দেন, উচ্চশিক্ষায় জেনারেটিভ এআই-এর তাৎপর্যপূর্ণ প্রভাব প্রতারণা নয়, সামাজিক স্থানচ্যুতি: একটি চ্যাটবট সেই প্রশ্নটি শুষে নেয় যা শিক্ষার্থী সহপাঠী, শিক্ষক, গ্রন্থাগারিক বা উপদেষ্টাকে করতে পারত ([[crawford-social-displacement-andragogy-2026|Crawford, 2026]])। তাঁদের সম্পর্কভিত্তিক অ্যান্ড্রাগজি এর উত্তর দেয় পাঁচটি শর্ত দিয়ে — বিশ্বাস, সহানুভূতি, তাৎপর্যপূর্ণতা, মনস্তাত্ত্বিক নিরাপত্তা ও পারস্পরিকতা — সঙ্গে একটি শিক্ষাদান-কৌশল, যা শিক্ষার্থীদের নিজের উত্তর, একটি এআই-উত্তর ও সহপাঠী-প্রতিক্রিয়া তুলনা করতে এবং কোনটি সাহায্য করেছে তা যুক্তি দিয়ে বলতে দেয়।
 
 ## সম্পর্কিত ধারণার সঙ্গে সংযোগ
 

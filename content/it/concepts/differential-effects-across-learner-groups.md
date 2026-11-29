@@ -12,11 +12,15 @@ page_kind: [evaluation, synthesis]
 confidence: medium
 connected_faqs: [equity-ethics-pedagogical-safety-research, research-gaps-aied, ai-bias-fairness-education]
 translation_of: concepts/differential-effects-across-learner-groups
-updated: "2026-11-24T02:05:00-05:00"
-source_updated: "2026-11-21T08:41:49-05:00"
+updated: "2026-11-29T13:19:19-05:00"
+source_updated: "2026-11-25T09:35:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -57,6 +61,8 @@ Non è deliberatamente un duplicato delle sue vicine. [[equity-in-ai-education|E
 **Uno studio su un singolo gruppo non è uno studio di effetto differenziale.** La maggior parte della letteratura in quest'area misura un gruppo in assenza di un gruppo di confronto. [[zhang-ai-students-disabilities-meta-analysis-2024|Zhang et al. (2024)]] hanno aggregato 29 studi (quasi-)sperimentali sull'IA per studenti con disabilità e trovato un effetto positivo medio (g di Hedges = 0,588, IC 95% [0,349, 0,826]) — senza alcun comparatore neurotipico. Questo ti dice che un intervento ha aiutato, non che abbia aiutato questo gruppo in modo diverso.
 
 **Le analisi di sottogruppo sono di solito troppo piccole per rispondere alla domanda.** Il [[ai-tutoring-micro-rct-gcse-science-2026|micro-RCT di scienze GCSE]] è insolitamente esplicito: la sua interazione trattamento-per-status era di 0,57 punti (IC 95% da −2,25 a 3,39), con stime stratificate di g = 0,28 (IC 95% da −0,04 a 0,59) per un gruppo e g = 0,35 (IC 95% da 0,18 a 0,52) per l'altro. Un intervallo di sottogruppo che si sovrappone allo zero è una domanda per un pilota locale, non una base per una regola valida per tutta la classe.
+
+**Una media può migliorare mentre la distribuzione si divide.** [[li-visual-ai-equity-tension-2026|Li et al. (2026)]] hanno trovato che un tutor visivo strutturato con IA era valutato più alto in usabilità ed efficacia percepita rispetto a un chatbot testuale, eppure gli stessi dati mostravano valutazioni più basse da parte dei discenti con un'esperienza precedente scomoda con i chatbot e di quelli che lavoravano su tablet o telefono anziché su un portatile.
 
 **Gli attributi demografici sono di solito simulati.** La demografia reale dei discenti è raramente collegata agli input del modello, così gli audit forniscono persone simulate al suo posto. [[demographic-signals-llm-student-assessment-2026|Rooein, Benedetto e Hovy (2026)]] hanno eseguito sei modelli instruction-tuned su tre compiti educativi in condizioni predefinite-del-modello, persona-esplicita e storia-implicita — 192.480 chiamate di inferenza — e trovato che sia le persone esplicite sia le storie di conversazione *implicite* muovono il comportamento del modello. La loro distinzione merita di essere conservata: la consapevolezza delle differenze tra discenti può essere desiderabile (aggiustare il feedback per la prima lingua di un discente), mentre la stessa sensibilità è un danno quando sposta il giudizio su lavori identici.
 

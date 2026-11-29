@@ -11,11 +11,15 @@ level: [higher ed]
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library]
 translation_of: concepts/learning-design
-source_updated: "2026-11-28T16:25:00-05:00"
-updated: "2026-11-29T02:20:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 translation_note: "*Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -33,6 +37,7 @@ connected_articles: [roy-aila-lesson-planning-teacher-choices-2026, powerful-lea
 connected_videos: [ai-adapted-learning-designer]
 connected_podcasts: [friction-is-your-friend]
 ---
+
 *Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare.*
 
 > **Læringsdesign** (også kalt *instruksjonsdesign*) - den systematiske prosessen med å skape effektive læringserfaringer gjennom analyse av læringsbehov og design, utvikling, gjennomføring og evaluering av undervisningsmaterialer og -aktiviteter. AI forandrer læringsdesign ved å automatisere innholdsproduksjon, muliggjøre [[adaptive-learning|adaptive læringsløp]], støtte datadrevet iterasjon og forsterke - snarere enn å erstatte - instruksjonsdesignerens rolle.
@@ -92,6 +97,8 @@ En MOOC-serie på tre kurs gjør designerens egen arbeidsflyt til undervisningso
 Læringsdesign er spaken som avgjør om AI gir [[learning-gains|læringsutbytte]] eller bare AI-oppblåst prestasjon. Belegget i kunnskapsbasen er entydig på dette: **det samme AI-verktøyet gir store gevinster eller netto skade, avhengig av hvordan læringserfaringen er designet rundt det.** [[instructional-guidance-genai-learning|Hou et al.]] viste at et femtrinns promptrammeverk forankret i læringsteori forbedret høyereordens kognitive utfall betydelig, mens tilgang til AI alene ikke gjorde det; [[genai-mindtool-generative-learning|tankeverktøy]]- og [[airis-cognitively-activated-ai-physics-2026|AIRIS]]-rammeverkene bevarer elevens kognitive arbeid slik at varige gevinster (snarere enn oppgaveeffektivitet) blir resultatet. Designvalg som beskytter [[learning-gains]] - scaffolding som krever et elevforsøk, [[formative-assessment]] med uassisterte utfallsmål og pedagogisk struktur som holder eleven som aktør - speiler feltets funn (se [[learning-gains]]) om at AI er en sterk gevinst når den veileder og en skade når den svarer. Omvendt faller dårlig designede AI-integrerte leksjoner offer for [[cognitive-offloading|gapet mellom prestasjon og læring]], der tilsynelatende suksess skjuler at ingen læring har funnet sted.
 
 Hvor et eksempel ligger i forhold til studentens forsøk, er ett av disse valgene: [[worked-examples|gjennomarbeidede eksempler]] plassert før et forsøk gir struktur, mens de samme eksemplene tilbudt som en løpende fasit fjerner den øvelsen de skulle forberede.
+
+Hvor ofte designspaken faktisk brukes, lar seg måle: en systematisk gjennomgang av 71 empiriske studier av pedagogiske chatteroboter fra 2019 til 2023 fant at 82 % ble tatt i bruk uten å forankre designet i en formell utdannings- eller læringsteori. Det gjør uforankret design til en egenskap ved det utrullede feltet snarere enn ved enkeltprodukter, og det er argumentet for å kode pedagogikken inn i arbeidsflyten i stedet for å overlate den til modellens skjønn ([[tan-learning-companion-critical-reasoning-2026|Tan, 2026]]).
 
 ## Praktisk veiledning for designere og utviklere
 

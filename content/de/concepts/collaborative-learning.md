@@ -1,7 +1,7 @@
 ---
 title: Kollaboratives Lernen
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-07T20:05:54-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [collaborative-learning, scaffolding]
@@ -11,10 +11,14 @@ audience: [learners]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/collaborative-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-24T08:15:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -98,8 +102,10 @@ Durch iterative soziale Moderation durch drei geschulte Forschende verfeinert, e
 
 ### Das ICAP-Framework: Kollaboration als höchster Engagement-Modus
 
-Kollaboratives Lernen besetzt die Spitze des [[icap-framework|ICAP-Frameworks]] (Interactive–Constructive–Active–Passive): Der *interaktive* Modus — Bedeutung durch Dialog ko-konstruieren, eine Position verteidigen oder gemeinsam lösen — erzeugt die tiefste Wissensveränderung in Chis Taxonomie. Das macht ICAP sowohl zu einer Rechtfertigung kollaborativer Pädagogiken als auch zu einer Designeinschränkung für KI. Eine KI, die Diskussion vermittelt (wie [[spritz-ai-disciplinary-mediation-student-teams-2026|Spritz]] oder [[golrang-propact-pair-programming-2026|ProPACT]] es tun), ist genau dann wertvoll, wenn sie *interaktives* Engagement aufrechterhält; eine KI, die für die Gruppe antwortet oder kognitiven Konflikt glättet, kann Kollaboration auf einen bloß *aktiven* oder *passiven* Modus herunterstufen. ICAP-basierte Annotation (siehe [[icap-cognitive-engagement-llm-agents|erweiterte ICAP-Messung kollaborativen Dialogs]]) und Forschung zum Timing der Facilitierung behandeln beide die Qualität interaktiven Diskurses als interessierendes Ergebnis und gründen kollaboratives Lernen in [[student-engagement|Studierendenengagement]] und der ICAP-Hierarchie.([[icap-cognitive-engagement-llm-agents|Do, 2026]])([[llm-facilitation-timing-online-discussions|Tsirmpas, 2026]])
+Kollaboratives Lernen besetzt die Spitze des [[icap-framework|ICAP-Frameworks]] (Interactive–Constructive–Active–Passive): Der *interaktive* Modus — Bedeutung durch Dialog ko-konstruieren, eine Position verteidigen oder gemeinsam lösen — erzeugt die tiefste Wissensveränderung in Chis Taxonomie. Das macht ICAP sowohl zu einer Rechtfertigung kollaborativer Pädagogiken als auch zu einer Designeinschränkung für KI. Eine KI, die Diskussion vermittelt (wie [[spritz-ai-disciplinary-mediation-student-teams-2026|Spritz]] oder [[golrang-propact-pair-programming-2026|ProPACT]] es tun), ist genau dann wertvoll, wenn sie *interaktives* Engagement aufrechterhält; eine KI, die für die Gruppe antwortet oder kognitiven Konflikt glättet, kann Kollaboration auf einen bloß *aktiven* oder *passiven* Modus herunterstufen. ICAP-basierte Annotation (siehe [[icap-cognitive-engagement-llm-agents|erweiterte ICAP-Messung kollaborativen Dialogs]]) und Forschung zum Timing der Facilitierung behandeln beide die Qualität interaktiven Diskurses als interessierendes Ergebnis und gründen kollaboratives Lernen in [[student-engagement|Studierendenengagement]] und der ICAP-Hierarchie.([[icap-cognitive-engagement-llm-agents|Do et al., 2026]])([[llm-facilitation-timing-online-discussions|Tsirmpas et al., 2026]])
 - **GenAI kann den Moderationsplatz statt des Tutorplatzes einnehmen.** Chen et al. (2026) führten ein 16-wöchiges Quasi-Experiment mit 64 Studierenden im Grundstudium durch, in dem beide Bedingungen einen KI-Agenten und eine strukturierte Plattform hatten und sich nur das Regulierungsgerüst unterschied: ein adaptiver SSRL-Agent gegenüber statischen digitalen Arbeitsblättern ([[chen-genai-team-moderator-cscl-shared-regulation-2026|Chen et al., 2026]]). Die adaptive Gruppe zeigte höhere Partizipationsgleichheit, aber keine höhere Intensität — die Signatur von Umverteilung statt von mehr Gespräch.
+- **Die Initiierung von Regulation überholt die strategische Anpassung.** [[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts et al. (2026)]] setzten einen simulierten metakognitiven Agenten ein, um 14 Gruppen angehender Lehrkräfte während einer 60-minütigen Untersuchung zum Thema Energie anzuleiten; über 58 Prompts hinweg initiierten die Gruppen nach 55 % eine Regulation, adaptierten aber nur in 16 % strategisch, und Prompts zum Fehlen einer geteilten Perspektive wurden am wenigsten angenommen und lösten offene Abwehr aus.
+- **Interaktiv ist nicht automatisch tiefer.** In einem achtwöchigen Quasi-Experiment mit 87 Studierenden im Grundstudium erzielten Paare, die mit einem generativen Multi-Agenten-System arbeiteten, die besten Designprojekte (M = 89,64 gegenüber 86,45 bei Einzelarbeit am selben System). Die Zugewinne im Bewusstsein für kritisches Denken liefen gegenläufig: am größten in Einzelarbeit (M = 0,41), nahezu unverändert in der Peer-Kollaboration (M = 0,06) und leicht negativ in der Bedingung mit KI-Partner (M = −0,04) ([[bjet-many-hands-make-light-work-2026|Chu, Dai und Zhai (2026)]]). Die Konfiguration veränderte, welche Art von Denken aktiviert wurde, nicht wie viel davon.
 
 - **Interaktiv ist nicht automatisch tiefer.** In einem achtwöchigen Quasi-Experiment mit 87 Studierenden im Grundstudium erzielten Paare, die mit einem GenAI-Multiagentensystem arbeiteten, die besten Designprojekte (M = 89.64 gegenüber 86.45 für Einzelarbeit am selben System). Die Zuwächse im kritischen Denkbewusstsein liefen in die andere Richtung: am größten in Einzelarbeit (M = 0.41), nahezu flach bei Peer-Kollaboration (M = 0.06) und leicht negativ in der paarweisen KI-Bedingung (M = -0.04) ([[bjet-many-hands-make-light-work-2026|Chu, Dai und Zhai (2026)]]). Die Konfiguration veränderte, welche Art des Denkens aktiviert wurde, nicht wie viel davon.
 
@@ -124,6 +130,8 @@ Kollaboratives Lernen besetzt die Spitze des [[icap-framework|ICAP-Frameworks]] 
 Peer-Status wird sozial erworben. Mathematische Fähigkeit floss kaum in die Urteile ein. Sieben erfahrene Forschende lösten jeweils etwa zwanzig Minuten lang quadratische Gleichungen mit einem adaptiven LLM-Agenten, der eine auf den Big Five basierende Persona trug, und erläuterten ihre Urteile anschließend in Interviews. Sie bewerteten ihn fast ausschließlich nach seinem Verhalten: Er schuf einen nicht-wertenden Raum, argumentierte tentativ statt verkündend, zeigte angemessene Unvollkommenheit und ließ die Ideen der Lernenden intakt. Für das Design von [[agentic-ai|Agenten]] kehrt dies die übliche Priorität um — ein leistungsfähiger Löser, der als Autorität auftritt, untergräbt den kollaborativen Rahmen, egal wie gut seine Antworten sind ([[lin-ai-peer-collaborative-math-learning-2026|Lin et al., 2026]]).
 
 - Eine direkte metaanalytische Schätzung liegt nun für adaptive Unterstützung vor: Über 83 experimentelle und quasi-experimentelle Studien aus 80 Artikeln (2004–2023) hinweg ergab auf die kollaborative Aktivität zugeschnittene Unterstützung gepoolt g = ,73, 95% CI [,56, ,90], am größten für individuelles Wissen (g = ,93) und am kleinsten für Affekt (g = ,28) ([[gao-adaptive-support-collaborative-learning-meta-2026|Gao et al., 2026]]).
+
+- **Die dem LLM zugewiesene Rolle verändert die Kollaboration, nicht nur die Ausgabe.** Mit 210 angehenden Lehrkräften fanden [[xu-llm-role-configurations-preservice-teachers-2026|Xu, Lu und Yang (2026)]], dass eine unterstützende Rolle die KI-Kompetenz erhöhte und die mentale Belastung senkte, während eine herausfordernde Rolle die Integrationsdichte bei höherem mentalem Aufwand etwa verdoppelte.
 
 ## Verbreitete Fehlvorstellungen
 

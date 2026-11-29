@@ -1,7 +1,7 @@
 ---
 title: Politica sull'IA nell'istruzione
 created: "2026-10-14T22:45:00-04:00"
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-11-29T13:23:43-05:00"
 type: concept
 foundations: [academic-integrity, educational-development]
 ethics: [equity-in-ai-education, ethics]
@@ -12,10 +12,14 @@ confidence: high
 institutions: [governance, regulation]
 connected_resources: [campus-ai-framework, institutional-ai-readiness-pack, campus-ai-development, okstate-ai-oer-case-studies-doers-2026]
 translation_of: "concepts/educational-policy-ai"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -58,7 +62,7 @@ Questa pagina tratta la politica come distinta dalla [[governance|governance]]. 
 
 ## Livelli di politica
 
-La politica si fa a più livelli contemporaneamente, e non si muovono insieme. Gli elenchi puntati qui sotto nominano il livello e la ricerca che lo documenta.
+La politica si fa a più livelli contemporaneamente, e non si muovono insieme. Gli elenchi puntati qui sotto nominano il livello e la ricerca che lo documenta. Quella struttura verticale è l'oggetto degli [[learning-environments-as-systems|ambienti di apprendimento come sistemi]], che considera politica, istituzione, corso e discente come livelli interagenti di un unico ambiente anziché come arene separate — così un permesso nazionale cambia ciò che un'università può finanziare, il che cambia ciò che un dipartimento può richiedere, il che cambia ciò che un docente può stabilire.
 
 - **Politica istituzionale:** l'[[genai-policies-higher-ed-computing|analisi della politica istituzionale]] confronta come le università sviluppano le politiche sull'IA. I [[institutional-change-framework-ai|quadri di cambiamento istituzionale]] forniscono modelli per lo sviluppo della politica. [[qian-governing-genai-higher-ed-policy-2026|Qian (2026)]] ha codificato le pagine principali sull'IA delle 50 università statunitensi classificate più innovative nel 2025 e ha rilevato che solo 6 le inquadravano come una "politica" mentre 44 pubblicavano orientamento, linee guida, principi o hub di risorse, e che 33 su 50 posizionavano gli insegnanti come traduttori primari delle aspettative istituzionali in regole di corso — la politica istituzionale viene deliberatamente scritta come orientamento adattabile a un'interpretazione a livello di corso piuttosto che come regola fissa.
 - **Politica governativa:** la [[ai-lifelong-learning-policy|politica sull'apprendimento permanente]] esamina approcci regolatori a livello nazionale e regionale. Una visione critica, a livello infrastrutturale, dell'IA nel processo decisionale governativo è [[perrotta-zero-shot-governance-2026|Perrotta (2026)]], la cui analisi del prototipo [[llm|LLM]] del servizio civile britannico Redbox mostra come l'IA di uso generale entri nel repertorio professionale della politica attraverso la "governance zero-shot" — modelli di fondazione agnostici al dominio che intervengono nelle decisioni, avvolti in sottili impalcature [[discipline-specific-aied|specifiche di dominio]] [[scaffolding|scaffolding]].
@@ -99,6 +103,8 @@ Il lato degli studenti della regolazione a livello di compito ha la stessa forma
 ### Politica di valutazione: confini, supervisione e superfici di attacco
 
 **Il divario confine–evidenza nella politica sulla valutazione.** Un audit di 30 università sugli orientamenti pubblici per la [[generative-ai|valutazione GenAI]] ([[credential-cognitive-stewardship-ai-assessment|Yao 2026]]) rileva che le politiche istituzionali sono più brave a *classificare* l'uso dell'IA che a spiegare quale evidenza di apprendimento resti valida sotto ciascuna classe: il punteggio medio sul confine di delega (2,47/4) superava il punteggio medio sullo standard di evidenza (1,89/4), le salvaguardie erano sparse (2,75 su 8), e l'orientamento era più chiaro per la sostituzione dell'output finale. Il quadro della *gestione cognitiva* sostiene che le politiche devono rendere visibile la logica di certificazione — cosa gli studenti possono delegare, cosa devono comunque dimostrare, e come le istituzioni proteggono l'evidenza equa — piuttosto che limitarsi a monitorare l'uso dell'IA.
+
+**L'IA sta ai margini della politica sulla valutazione.** [[yarwood-assessment-policy-power-cda-2026|Yarwood (2026)]] legge la politica sulla [[assessment|valutazione]] di cinque università britanniche e rileva che il linguaggio specifico sull'IA è in gran parte assente dai documenti centrali. Dove compare, sta negli orientamenti supplementari ed è inquadrato sul rilevamento della condotta scorretta anziché sull'uso formativo, una posizione marginale che l'autrice tratta come un risultato in sé. L'implicazione per la [[educational-policy-ai|politica]] è che riposizionare l'IA come strumento [[formative-assessment|formativo]] richiede che autorità e responsabilità si muovano insieme. Delegare le decisioni sull'IA ai singoli accademici senza quadri corrispondenti li lascia autogovernarsi a partire dagli orientamenti locali che riescono a trovare.
 
 Su 36 università australiane, 11 finlandesi e 8 di Hong Kong, gli orientamenti GenAI sulla valutazione erano quasi universali mentre le politiche di attribuzione dei voti tacevano su come la performance sia rappresentata ([[nieminen-grading-assessment-reform-2026|Nieminen et al. (2026)]]).
 
@@ -152,6 +158,9 @@ La coordinazione è la capacità di governance più spesso mancante. Il confront
 Una [[meta-analysis-systematic-review|revisione sistematica]] di 65 articoli all'intersezione tra [[ai-education|IA]] e [[social-emotional-learning|apprendimento socio-emotivo]] ([[policy-deficit-ai-sel-2026|Tran, Liu & Nguyen 2026]]) documenta un "deficit di politica": quasi tre quarti degli studi non enunciano alcuna implicazione politica, e quelli che lo fanno spesso mancano di specificità orientata agli attori. La revisione rileva che il [[student-engagement|coinvolgimento]] politico correla con la sede di pubblicazione, a riflettere incentivi accademici che premiano la novità tecnica rispetto alla [[governance|governance]] e alla [[regulation|regolamentazione]]. Essa propone un quadro delle "WH-question" (Chi, Cosa, Perché, Quando/Dove, Come) e uno spostamento dall'"implicazione come ripensamento" all'"implicazione come metodologia" — trattando l'articolazione politica come vincolo di progettazione della ricerca anziché come aggiunta a posteriori.
 
 Lo stesso deficit ha un lato della domanda. [[gillette-partnership-ethics-genai-higher-education-2026|Gillette et al. (2026)]] aggiungono evidenza dal lato della domanda da una facoltà svedese di scienze sociali: il 31% dei partecipanti all'indagine e ai focus group sollevava l'etica senza sollecitazione, la maggior parte voleva più orientamento istituzionale, e le conseguenze ambientali della GenAI erano del tutto assenti dai documenti di politica.
+
+- **Le strategie nazionali si impegnano sulla procedura, non sulla coltivazione.** [[navarro-rubio-national-ai-strategies-critical-literacy-2026|Navarro-Rubio e Rumayor (2026)]] hanno codificato 43 strategie nazionali sull'IA e trovato la riflessività al 25,2% del suo massimo possibile contro una coltivazione al 9,6%, con la creatività che otteneva 1 o meno su 3 nel 95% dei documenti.
+- Nella stessa indagine, gli incentivi della politica nazionale si classificavano ultimi tra i fattori di adozione al 9%, dietro i campioni interni (71%), la formazione del personale (66%) e l'impegno della dirigenza (52%) ([[unesco-ai-higher-education-latin-america-caribbean-2026|Unesco, 2026]]).
 
 ## Implicazioni per la pratica
 

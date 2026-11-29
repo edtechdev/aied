@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: マルチモーダルAI
 created: "2026-10-10T22:45:44-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [ai-education, ai-literacy]
 technology: [generative-ai, intelligent-tutoring, llm, multimodal]
@@ -10,11 +10,15 @@ assessment: [assessment, educational-measurement]
 discipline: [stem education]
 level: [higher ed]
 confidence: high
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_of: concepts/multimodal
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -75,10 +79,10 @@ LLMを基盤とするチューターが、グラフ、力の図、模式図、�
 
 マルチモーダルAIは、評価の*コンテンツ*と、それを採点するために用いられる*シグナル*の両方を広げます。
 
-- **マルチモーダルフィードバックシステム**は、構造化されたテキスト、スライド参照、ストリーミング音声ナレーションを統合します。ある研究では、[[ai-feedback-quality|AIのマルチモーダルフィードバック]]は学習に関しては教育者のフィードバックと同等でありながら、生徒の知覚においてはそれを*有意に上回りました*。([[multimodal-ai-feedback-learning|Zhao, 2026]])
-- **マルチモーダル項目反応推定**は、ファインチューニングされたマルチモーダルLLMを用いて、画像とテキストの問題における予測された選択肢の確率から直接、項目特性曲線（IRT / 3PL）を再構成し、マルチモーダルAIを[[educational-measurement|教育測定]]および[[item-response-theory|項目反応理論]]に結びつけます。([[multimodal-item-parameter-estimation-2026|Ormerod and Kim, 2026]])
-- **教育的な視覚言語モデル評価**と[[mllm-scientific-visualization-literacy|マルチモーダルLLMリテラシー]]は、この分野の評価ツールキットをマルチモーダルな推論と[[visualization|可視化]]に拡張します。([[drawedumath-vlm-struggling-students-2026|Lucy, 2026]])([[mllm-scientific-visualization-literacy|Do et al., 2026]])
-- **手書きの[[chemistry-education|化学]]のマルチモーダル採点は、形式依存的である能力境界を露わにします。** [[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros & Kortemeyer]]は、296人の生徒の手書きによる一般化学の期末試験を、マルチモーダルで推論するLLMを用いて、[[rubrics|ルーブリック]]画像と1ページずつ照合して採点しました。テキストによる解答と化学反応式は確実に採点されました（正規化F1が最高）が、作図とグラフ化は*ランダムより悪く* — 背景のグリッドがAIの視覚を視覚的に妨害し、科学的な図や化学構造式の解釈は依然として困難です — これは、マルチモーダルAIの視覚が表現の多い作業に対して頑健ではないことを裏付けており、図的な項目については[[human-in-the-loop-ai|人間への委譲]]とともに用いるのが最善です（[[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros and Kortemeyer (2026)]]）。
+- **マルチモーダルフィードバックシステム**は、構造化されたテキスト、スライド参照、ストリーミング音声ナレーションを統合します。ある研究では、[[ai-feedback-quality|AIのマルチモーダルフィードバック]]は学習に関しては教育者のフィードバックと同等でありながら、生徒の知覚においてはそれを*有意に上回りました*。([[multimodal-ai-feedback-learning|Zhao et al., 2026]])
+- **マルチモーダル項目反応推定**は、ファインチューニングされたマルチモーダルLLMを用いて、画像とテキストの問題における予測された選択肢の確率から直接、項目特性曲線（IRT / 3PL）を再構成し、マルチモーダルAIを[[educational-measurement|教育測定]]および[[item-response-theory|項目反応理論]]に結びつけます。([[multimodal-item-parameter-estimation-2026|Ormerod et al., 2026]])
+- **教育的な視覚言語モデル評価**と[[mllm-scientific-visualization-literacy|マルチモーダルLLMリテラシー]]は、この分野の評価ツールキットをマルチモーダルな推論と[[visualization|可視化]]に拡張します。([[drawedumath-vlm-struggling-students-2026|Lucy et al., 2026]])([[mllm-scientific-visualization-literacy|Phuoc et al., 2026]])
+- **手書きの[[chemistry-education|化学]]のマルチモーダル採点は、形式依存的である能力境界を露わにします。** [[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros & Kortemeyer]]は、296人の生徒の手書きによる一般化学の期末試験を、マルチモーダルで推論するLLMを用いて、[[rubrics|ルーブリック]]画像と1ページずつ照合して採点しました。テキストによる解答と化学反応式は確実に採点されました（正規化F1が最高）が、作図とグラフ化は*ランダムより悪く* — 背景のグリッドがAIの視覚を視覚的に妨害し、科学的な図や化学構造式の解釈は依然として困難です — これは、マルチモーダルAIの視覚が表現の多い作業に対して頑健ではないことを裏付けており、図的な項目については[[human-in-the-loop-ai|人間への委譲]]とともに用いるのが最善です（[[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros et al., 2026]]）。
 - **構成要素の認識と比較判定は、分離可能なスキルです。** [[cfes-p24-multimodal-slide-auditing-2026|Ma et al.（2026）]]は、六つのマルチメディア学習の原理を可逆的なスライド編集と視覚的等価性のあるシャム統制として表現し、両モデルがすべての操作、原理、修復を再現したこと（8/8）を発見しましたが、重大度の較正は完全に失敗しました（0/8）— 総合スコアではどの層が失敗するかが隠れてしまうでしょう。
 - **公平性の向上は、実在化するように検証されうるものです。** マルチモーダルな注意推定器は視覚のみのベースラインをわずかに上回ったにすぎず、その性別を対象としたMAEギャップ正則化器は検証ギャップを0.02から0.005に削減したにもかかわらず、ホールドアウトされた被験者におけるギャップと最悪群エラーを増大させました — そのため、展開前にサブグループを意識した被験者レベルの反復検証が必要です（[[student-attention-estimation-fairness-2026|Fragkiadakis et al., 2026]]）。
 - **マルチモーダル採点は、項目レベルの採点が遅れている場合でも、選抜の結果を再現しうます。** 10,364ページの手書きによるオリンピックおよび大学の答案を採点したところ、あるLLMは合計点で試験官と一致し（r = 0.93–0.96）、同じ5人の生徒をオリンピックチームに選びましたが、部分一致は70%に達しました：記録用の採点者ではなく、二次読者の証拠が必要です（[[ai-grading-handwritten-physics-2026|Pathak et al., 2026]]）。

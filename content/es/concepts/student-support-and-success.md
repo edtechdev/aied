@@ -1,7 +1,7 @@
 ---
 title: Apoyo y éxito estudiantil
 created: "2026-10-02T01:17:18-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [ai-education, human-ai-collaboration]
 pedagogy: [help-seeking, student-experience, student-engagement]
@@ -15,10 +15,14 @@ level: [higher ed, undergraduate]
 confidence: high
 connected_faqs: [ai-agents-support-students-instructors, institutional-ai-policy]
 translation_of: concepts/student-support-and-success
-source_updated: "2026-11-19T10:16:37-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-07"
@@ -103,15 +107,19 @@ Los sistemas de apoyo actúan sobre los estudiantes, lo que hace que sus modos d
 
 La durabilidad en esta literatura es una propiedad organizacional, no técnica. El programa de CSUN sobrevivió cuatro años porque el canal tenía un dueño central, estaba supervisado conjuntamente por la Office of Undergraduate Studies y la Office of the Registrar, y lo redactaba un único especialista en comunicación para lograr una voz consistente. Su focalización se degradó por una razón igualmente organizacional: como los datos de los estudiantes no estaban centralizados, un recordatorio de ayuda financiera requería que una oficina identificara a quienes no habían presentado la solicitud y que otra transmitiera el subconjunto, y esa fricción era lo bastante onerosa como para que las campañas focalizadas cayeran del 36% de todas las campañas en el año académico 2018-19 al 6% en 2022-23. Dónde reside el trabajo, quién es dueño de los datos y si la coordinación entre unidades es sostenible deciden lo que un sistema de apoyo puede hacer realmente; por eso el trabajo depende de [[change-management|gestión del cambio]], [[governance|gobernanza de la IA]] y [[educational-policy-ai|política educativa sobre IA]] y no del despliegue por sí solo.
 
+La disponibilidad automatizada no es cuidado: la angustia, la discapacidad y las dificultades económicas necesitan interpretación, escalamiento y alguien que responda por la respuesta (Zagami, 2026). Eso hace que una ruta de escalamiento con nombre y una persona a la que se le puedan pedir cuentas por ella formen parte de las condiciones institucionales, y no un recurso de reserva para cuando el sistema falla ([[zagami-connection-requires-refusal-2026|Zagami, 2026]]).
+
 ## Conexiones con conceptos relacionados
 
-El apoyo estudiantil se conecta con [[student-experience|experiencia del estudiantado]] como su contraparte orientada al estudiante —las mismas tecnologías vistas desde el lado del estudiante y no desde el de la institución— y con [[help-seeking|búsqueda de ayuda]] por el mecanismo mediante el cual los estudiantes que necesitan apoyo lo obtienen realmente; tanto el contacto proactivo como los asistentes específicos de un curso intentan reducir el costo de preguntar. [[learning-analytics|Analítica del aprendizaje]] es dueña de la predicción que alimenta la asignación, [[student-modeling|modelado del estudiantado]] y [[knowledge-tracing|seguimiento del conocimiento]] de los modelos que hay debajo, y [[recommender-systems-and-learning-paths|sistemas de recomendación]] de la capa de recomendación. Se conecta con [[well-being|bienestar]] a través de los sistemas de prevención y de salud mental en el campus, con [[career-development-and-readiness|desarrollo]] como el resultado que sigue a la finalización, con [[equity-in-ai-education|equidad]] y [[privacy|privacidad]] a través de los riesgos de actuar sobre puntuaciones, y con [[administrator|administradores]], [[stakeholders|partes interesadas]] y [[change-management|gestión del cambio]] como los roles y procesos que deciden si algo de esto se sostiene. [[learning-gains|Mejoras en el aprendizaje]] es el nodo de medición adyacente: sus resultados son administrativos y no instruccionales, y ambos no se mueven juntos.
+El apoyo estudiantil se conecta con [[student-experience|experiencia del estudiantado]] como su contraparte orientada al estudiante —las mismas tecnologías vistas desde el lado del estudiante y no desde el de la institución— y con [[help-seeking|búsqueda de ayuda]] por el mecanismo mediante el cual los estudiantes que necesitan apoyo lo obtienen realmente; tanto el contacto proactivo como los asistentes específicos de un curso intentan reducir el costo de preguntar. [[learning-analytics|Analítica del aprendizaje]] es dueña de la predicción que alimenta la asignación, [[student-modeling|modelado del estudiantado]] y [[knowledge-tracing|seguimiento del conocimiento]] de los modelos que hay debajo, y [[recommender-systems-and-learning-paths|sistemas de recomendación]] de la capa de recomendación. Se conecta con [[well-being|bienestar]] a través de los sistemas de prevención y de salud mental en el campus, con [[career-development-and-readiness|desarrollo]] como el resultado que sigue a la finalización, con [[equity-in-ai-education|equidad]] y [[privacy|privacidad]] a través de los riesgos de actuar sobre puntuaciones, y con [[administrator|administradores]], [[stakeholders|partes interesadas]] y [[change-management|gestión del cambio]] como los roles y procesos que deciden si algo de esto se sostiene. También se conecta con [[belonging|pertenencia]], el resultado que más intenta producir el trabajo de apoyo, y con la [[pedagogical-safety|seguridad psicológica]] como la condición bajo la cual el estudiantado admite que necesita ayuda en primer lugar.
+
+[[learning-gains|Mejoras en el aprendizaje]] es el nodo de medición adyacente: sus resultados son administrativos y no instruccionales, y ambos no se mueven juntos.
 
 ## Concepciones erróneas
 
 **«Predecir qué estudiantes tendrán dificultades es la intervención.»** La predicción es la entrada al apoyo y no es apoyo. La evidencia las separa de forma deliberada. Un panel de alerta temprana que termina en una puntuación ha añadido medición sin añadir ayuda.
 
-**«Un programa de retención que elevó la persistencia demuestra que la IA funcionó.»** Demuestra que el programa funcionó, y la capa de IA debe evaluarse por separado de la intervención que activa. Un estudio aleatorizado de cuatro años sobre CSUNny, un chatbot de mensajes de texto no generativo de la California State University, Northridge, siguió a **dos cohortes de grado (N = 8.708)** durante **ocho semestres** con **tasas anuales de baja voluntaria que nunca superaron el 4%**: un resultado sólido de receptividad sobre la *mensajería*, y no evidencia de que un sistema generativo o predictivo lograra lo mismo.
+**«Un programa de retención que elevó la persistencia demuestra que la IA funcionó.»** Demuestra que el programa funcionó, y la capa de IA debe evaluarse por separado de la intervención que activa. El ensayo de CSUNny muestra el límite directamente: un estudio aleatorizado de cuatro años sobre este chatbot de mensajes de texto no generativo de la California State University, Northridge siguió a **dos cohortes de grado (N = 8.708)** durante **ocho semestres** con **tasas anuales de baja voluntaria que nunca superaron el 4%**, un resultado sólido de receptividad sobre la *mensajería* y no evidencia de que un sistema generativo o predictivo lograra lo mismo.
 
 **«La escalera de resultados se colapsa: la implicación es la retención.»** Cada peldaño mide algo distinto —adherirse, responder, persistir, completar— y un programa puede mover los peldaños inferiores dejando planos los superiores. Informar la proporción de respuestas como un éxito comete precisamente esa sustitución.
 

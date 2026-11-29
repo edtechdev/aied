@@ -2,7 +2,7 @@
 connected_resources: [clarity, writing-rhetoric-studies-in-the-loop]
 title: "লেখালেখি"
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-25T10:28:10-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading]
 pedagogy: [metacognition]
@@ -15,9 +15,13 @@ confidence: high
 connected_concepts: [automated-essay-scoring, ai-feedback-quality, academic-integrity, cognitive-offloading, ai-literacy, language-learning, higher-ed, metacognition, llm, generative-ai, formative-assessment, peer-assessment, self-regulated-learning, student-experience, feedback-literacy, feedback, discipline-specific-aied, english-education, assessment, agency, reflection]
 connected_articles: [powell-chatbot-enhanced-oer-composition-2026, gunay-ozden-process-genre-ai-writing-2026, wu-lam-genai-writing-assessment-professors-2026, genai-l2-written-feedback-scoping-review-2026, nash-preservice-teachers-classroom-ai-policies-2026, human-in-the-loop-ai-scoring-national-assessment-2026, llm-comparative-judgment-writing-screening-2026, layer-sensitive-cognitive-offloading-writing-2026, coach-not-crutch-ai-writing, llms-do-not-grade-essays-like-humans-2026, pairr-ai-peer-review-2025, posthumanist-ai-literacy-2025, choi-anchor-aes-prompting-2025, aiawe-automated-writing-evaluation, agency-gap-ai-writing, ai-writing-support-stage-ownership-2026, genai-teacher-feedback-comparison, student-rationalization-ai-writing, care-full-feedback-genai, self-referential-l2-writing-llm-assessment, becerra-aicofe-feedback-2026, repeated-ai-writing-feedback-semester, ai-feedback-critical-thinking-writing-2026, marked-pedagogies-linguistic-bias-writing-feedback, bassett-ai-detectors-education-2026, academic-erasure-complexity-ai-writing-2026, lu-ai-multimodal-writing-critical-thinking-2026, student-genai-use-views-writing, genai-writing-program-primary-l2-motivation-engagement, automated-scoring-marketing-posts-agreement-2026, empowerment-ai-assisted-deep-revision-efl-writing-2026, llm-feedback-focus-adaptivity-student-writing-2026, teacher-vs-ai-peer-feedback-l2-writing-2026, genai-writing-performance-meta-analysis-2026, customizing-ai-writing-pedagogy-systematic-review-2026, human-ai-collaboration-academic-writing-2026, zhao-ji-appraisal-human-ai-revisions-2026, engage-to-unlock-productive-friction-genai-2026, genai-srl-l2-writing-scale-2026, ai-peer-feedback-l2-writing-engagement-2026, when-students-prefer-ai-scoring-feedback-2026, biology-undergraduates-ai-enabled-feedback-scientific-writing-2026, tie-responsible-genai-use-academic-writing-review-2026, porcaro-ai-grading-benchmark-2026, porcaro-ai-grader-reliability-2026, jelson-students-chatgpt-essay-writing-2026, al-nafjan-genai-eap-writing-engagement-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, alam-process-oriented-collaborative-essays-2026, webb-davies-voice-first-written-assessment-2026, black-box-assessment-winstone-2026, dumin-ai-research-projects-first-year-writing-2026, malik-chatgpt-cognitive-tool-sociology-writing-2025, lewin-appreciation-struggle-academic-writing-2026]
 translation_of: concepts/writing-education
-source_updated: "2026-11-23T12:00:00-05:00"
+source_updated: "2026-11-26T10:35:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: tencent/hy4-flash:free
     role: translation
     date: "2026-11-25"
@@ -25,6 +29,7 @@ ai_assist:
 ---
 
 *ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।*
+
 > **লেখালেখি** — লেখালেখির শিক্ষাদান, [[assessment|মূল্যায়ন]], [[feedback|প্রতিক্রিয়া]] এবং [[generative-ai|জেনারেটিভ এআই]] কীভাবে লেখার প্রক্রিয়াটিকেই পুনর্গঠিত করে তা অধ্যয়নের জন্য এআই টুলের ব্যবহার। লেখালেখি শিক্ষা হলো এআই-দ্বারা সর্বাধিক প্রভাবিত ক্ষেত্রগুলোর একটি, কারণ এলএলএমগুলো ঠিক সেইসব কাজে পারদর্শী যার উপর লেখালেখির শিক্ষাদান কেন্দ্রীভূত — পাঠ্য উৎপাদন, সংশোধন এবং মূল্যায়ন। এই ক্ষেত্রের [[research-methods-aied|গবেষণা]] [[automated-assessment|স্বয়ংক্রিয় মূল্যায়ন]], এআই প্রতিক্রিয়ার গুণমান, লেখার প্রক্রিয়া সহায়তা, দ্বিতীয় ভাষায় লেখালেখি, শিক্ষায়তনিক সততা এবং এআই কীভাবে লেখা ও লেখক হওয়ার অর্থ পরিবর্তন করে তা নিয়ে বিস্তৃত।
 
 ## বিবেচনার প্রশ্ন
@@ -108,6 +113,8 @@ ai_assist:
 দুটি সাম্প্রতিক সংশ্লেষণ প্রশিক্ষণ-ব্যবস্থা অনুশীলনে কতটা ভালোভাবে অনুসরণ হয় তা যোগ্যতাসহ উপস্থাপন করেছে। 23টি অভিজ্ঞতামূলক কাস্টমাইজেশন গবেষণার একটি পর্যালোচনা ([[customizing-ai-writing-pedagogy-systematic-review-2026|Luo, 2026]]) দেখায় যে লক্ষ্যগুলো লেখার প্রক্রিয়া ও উচ্চ-স্তরের দক্ষতার দিকে সরে গেলেও প্রভাবশালী প্রযুক্তিগত পথ রয়ে গেছে [[prompt-engineering|প্রম্পট ইঞ্জিনিয়ারিং]] (23-এর মধ্যে 13টি গবেষণা), যা উৎপাদনের গুণমান অপটিমাইজ করার লক্ষ্যে, এবং [[learning-theories|শিখন তত্ত্ব]] ইন্টারফেসেই সীমাবদ্ধ যাতে সিস্টেম "বেশিরভাগ ক্ষেত্রেই তত্ত্ব-নিরপেক্ষ" আচরণ করে — এই অমিল ব্যাখ্যা করতে সাহায্য করে যে একই গবেষণাগুলো [[cognitive-offloading|অতি-নির্ভরতা]] ও অগভীর সংশোধন রিপোর্ট করেছে। এর পুনঃসংজ্ঞায়ন হলো কাস্টমাইজেশনকে শব্দচয়নের বদলে স্থাপত্য হিসেবে দেখা: পর্যায়গুলোর ক্রম নির্ধারণ, উত্তর আটকে রাখা, এবং সংশোধন-লুপ তৈরি করা। 53 জন সৌদি ইংরেজি-বিদেশী-ভাষা স্নাতক শিক্ষার্থীর সাথে 11 সপ্তাহ জুড়ে পরীক্ষিত একটি কাঠামোবদ্ধ পাঁচ-অংশের কর্মপ্রবাহ ([[human-ai-collaboration-academic-writing-2026|Alshehri et al., 2026]]) অনুশীলনে বিকল্পটি দেখায় — শিক্ষার্থীরা সমস্যা কাঠামোবদ্ধ করে ও প্রম্পট নকশা করে, খসড়া লেখে, সংশোধন করে, পাণ্ডিত্যপূর্ণ ডাটাবেসের বিপরীতে দাবি ও উদ্ধৃতি যাচাই করে, এবং নিজেদের নির্ভরতা নিয়ন্ত্রণ করে, কী গ্রহণ বা বাতিল করেছে এবং কেন তা লগ করে। সেই অবস্থায় লেখার দক্ষতা ও ডিজিটাল [[critical-thinking|সমালোচনামূলক চিন্তা]] একসাথে বৃদ্ধি পেয়েছে (পোস্টটেস্টে 11.91-এর বিপরীতে 15.23 এবং 56.18-এর বিপরীতে 89.84), অন্যদিকে এআই-বিহীন নিয়ন্ত্রণ গ্রুপ প্রায় অপরিবর্তিত ছিল, যদিও একক-স্থান, আংশিক [[self-report-measures|স্ব-প্রতিবেদিত]] ফলাফলটি প্রমাণিত প্রভাবের বদলে একটি প্রাথমিক ঊর্ধ্বসীমা।
 
 দ্বিতীয়-ভাষার 51টি জেনারেটিভ এআই প্রতিক্রিয়া গবেষণা স্ক্রিনিং করে দেখা গেছে যে লেখার গুণমানের মাপকাঠি প্রায়ই মডেলটিকে যে প্রতিক্রিয়া দিতে বলা হয়েছিল তার সাথে সম্পর্কহীন ছিল, এবং এআই-কে শিক্ষকের প্রতিক্রিয়ার সাথে যুক্ত করা যেকোনো একটি উৎসের চেয়ে ভালো ফল দিয়েছে ([[genai-l2-written-feedback-scoping-review-2026|Crosthwaite & Sun (2026)]])। ওই গবেষণাগুলো অধিকাংশই ইংরেজি, 51-এর মধ্যে 46টি, এবং চীনা ও আরবি হলো প্রধান প্রথম ভাষা।
+
+সংশোধিত খসড়া সহায়তাহীন লেখার প্রমাণ নয়। [[almashour-algorithmic-fluency-illusion-l2-writing-2026|Almashour et al. (2026)]] এআই সহায়তায় 108টি দ্বিতীয়-ভাষার খসড়া 20-পয়েন্টের রুব্রিকে 3.36 পয়েন্ট উন্নীত করেছেন, তবুও সংশোধনের পরের আত্মবিশ্বাস 7–14 দিন পরে এআই ছাড়া লেখা লেখার সঙ্গে মাত্র .46 সম্পর্কযুক্ত ছিল।
 
 এই প্রশিক্ষণ-নয়-রচনা অবস্থান হলো সামগ্রিক "[[coach-not-crutch-ai-writing|ক্রাচের বদলে কোচ]]" সীমানার লেখা-ক্ষেত্রীয় প্রকাশ: যে জ্ঞানগত কার্যকলাপ শিখন উৎপন্ন করে (পরিকল্পনা, খসড়া, মূল্যায়ন, সংশোধন) তা চিহ্নিত করুন এবং এআই-কে এমনভাবে নকশা করুন যাতে সেটি শিক্ষার্থীর কাছ থেকে কেড়ে না নিয়ে সহায়তা করে।
 

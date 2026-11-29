@@ -2,7 +2,7 @@
 connected_resources: [lesson-md, liascript, onmicro-ai, teacher-dev]
 title: एडटेक प्लेटफ़ॉर्म
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-20T17:32:04-05:00"
+updated: "2026-11-29T13:13:17-05:00"
 connected_faqs: [designing-educational-ai-software]
 type: concept
 foundations: [ai-education]
@@ -12,10 +12,14 @@ ethics: [equity-in-ai-education]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/edtech-platform
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -73,6 +77,8 @@ connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tuto
 - **पारदर्शिता आरंभ में ही सीमित होती है।** 48 प्लेटफ़ॉर्म नीतियों के उसी ऑडिट में, डेटा संग्रह और तृतीय-पक्ष साझाकरण तुलनात्मक रूप से अच्छी तरह प्रकट किए गए जबकि एआई-विशिष्ट प्रकटीकरण और जवाबदेही पीछे रह गई, और 48 में से 16 प्लेटफ़ॉर्मों (33%) ने दिखती-दिखती एआई सुविधाओं के बावजूद कोई सार्थक एआई प्रकटीकरण नहीं किया ([[edtech-privacy-deferral-2026|Nair & Greenstadt, 2026]])।
 
 - **LMS API यह सीमित करता है कि कोई गेम-एकीकृत प्लेटफ़ॉर्म क्या आँक सकता है।** एक हाइपरगैमिफ़िकेशन प्रायोगिक प्रयास जिसने Blackboard सामग्री से एक खेलने योग्य विश्व बनाया, वह बहुविकल्पीय या खुले-अंत प्रश्न प्रस्तुत नहीं कर सका, क्योंकि छात्र-सीमित टोकन से कोई प्रश्न सामग्री नहीं मिली और रनटाइम उत्तर भेजने के लिए कोई एंडपॉइंट मौजूद नहीं था ([[hypergamification-game-engine-lms|Yusubov et al., 2026]])।
+
+एक प्लेटफ़ॉर्म यह भी नियंत्रित कर सकता है कि मूल्यांकित कार्य कब और कहाँ होता है, केवल यह नहीं कि वह क्या ग्रेड करता है: saval.app डिज़ाइन से कक्षा-केंद्रित है, और प्रशिक्षक निर्धारित ट्यूटोरियल के दौरान सत्र-विशिष्ट क्विज़ कोड लॉन्च करता है। कॉपी-पेस्ट रोकथाम और हर सत्र के बाद पूछताछ-योग्य ऑडिट ट्रेल्स के साथ, ईमानदारी का प्रश्न डिटेक्टर से उत्तरित होने के बजाय डिलीवरी-आवरण द्वारा हटा दिया जाता है ([[durrani-gamified-pbl-unesco-assessment-2026|Durrani, 2026]])।
 
 - **अलगाव और लागत प्लेटफ़ॉर्म डिज़ाइन के चर हैं।** VISMATIC रूटलेस कंटेनरों — जो, JupyterHub के विपरीत, पार्श्व गति और होस्ट समझौता रोकते हैं — को API-स्तरीय प्रक्रिया टेलीमेट्री के साथ जोड़ता है, और एक ही Raspberry Pi 5 नोड पर 10 से 20 के लिए रेट किए गए नोड पर 19 विद्यार्थी और 1,880 लॉग की गई घटनाएँ चलाता है ([[vismatic-secure-sandbox-cs-education|Arroyo et al. (2026)]])।
 

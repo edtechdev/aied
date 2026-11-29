@@ -1,16 +1,20 @@
 ---
 title: Konversationelle KI
 created: "2026-08-22T04:44:37-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 foundations: [ai-literacy, human-ai-collaboration]
 technology: [conversational-ai, generative-ai, intelligent-tutoring, llm, pedagogical-agent]
 confidence: medium
 translation_of: concepts/conversational-ai
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-11-28T03:30:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -48,6 +52,8 @@ Konversationelle KI (CAI) ist der Sammelbegriff für KI-gesteuerte Agenten, die 
 
 Über problem- und projektbasierte Lernstudien hinweg erzeugten allgemeine Chatbots einen größeren gepoolten Effekt als Systeme, die für Kursplattformen oder virtuelle Patient:innen angepasst wurden (g = 0,970 vs. 0,455), sodass der Bereitstellungsmodus wichtiger sein könnte als maßgeschneidertes Design ([[chen-pbl-pjbl-genai-meta-analysis-2026|Chen et al. (2026)]]).
 
+Die umgekehrte Reihenfolge zeigt sich, wenn das maßgeschneiderte System auf ein [[curriculum-design|Curriculum]] zugeschnitten und nicht auf einer Plattform gehostet ist. In einer vorregistrierten flämischen [[rct|randomisierten Studie]] mit 2.440 Lernenden der Sekundarstufe erzielte ein Allzweck-Chatbot Lernresultate, die sich nicht von traditionellem Unterricht unterschieden (−0,004 SD). Ein Chatbot, der für das spezifische Modul zur Finanzkompetenz gebaut wurde, hob sie um 0,126 SD, und der Unterschied lief über den Abschluss: Das maßgeschneiderte Werkzeug steigerte den Abschluss des Moduls um 13,2 Prozentpunkte gegenüber einer Basislinie von 23,8 %, das generische Werkzeug nicht ([[polanco-dewitte-curriculum-tailoring-premium-2025|Polanco-Jiménez & De Witte, 2025]]). Nur 25,3 % der randomisierten Stichprobe lieferten überhaupt vollständige Posttest-Daten, sodass die Schätzung davon abhängt, wie diese fehlenden Werte behandelt werden. Die beiden Ergebnisse sind vereinbar: Eine gepoolte [[meta-analysis-systematic-review|Metaanalyse]] schätzt den durchschnittlichen Effekt des Werkzeugtyps, während diese Studie den Ertrag des Designs gegen ein bestimmtes Curriculum misst — und nur das maßgeschneiderte Angebot erreichte die Studierenden, die sonst ausgestiegen wären.
+
 [[benchmark|Benchmarks]] überzeichnen möglicherweise, wie viel Scaffolding tatsächlich aufgegriffen wird: Über 9.490 Chats in neun Datensätzen umgingen Studierende in realen Einsätzen die pädagogische Rahmung des Chatbots mit geringen zwischenmenschlichen Kosten, um die Interaktion auf ihre eigenen Ziele hinzulenken — ein instrumenteller [[help-seeking|Hilfesuche]]-Schritt statt Rückzug ([[rethinking-scaffolding-llm-tutors|Neagu et al. (2026)]]).
 
 Die Nutzung unterschied sich nach Leistungsniveau: Leistungsstarke Gruppen forderten Chatbot-Feedback zu 60,7 % ihrer Annotationen an, gegenüber 34,0 % bei leistungsschwächeren Gruppen, die in einer selbstreferenziellen Schleife blieben ([[genai-social-annotation-epistemic-network-analysis-2026|Pan et al. (2026)]]).
@@ -71,7 +77,7 @@ Antwortkonsistenz ist ein Infrastrukturproblem, kein Prompting-Problem: Die Ähn
 Auch wer den Agenten nutzt, variiert: Unter 97 Studierenden der Statistik im Graduiertenbereich nutzte mehr als ein Viertel den StatBot-Chatbot nie, und weibliche Studierende nutzten ihn signifikant häufiger (W = 679,5, p = 0,015), was die Autor:innen so lesen, dass konversationelle KI das wahrgenommene soziale Risiko senkt, Fragen zu stellen ([[lee-wu-gender-motivation-genai-achievement-2026|Lee and Wu (2026)]]).
 
 Adoption ist nicht homogen: Das Clustern von 192 Antworten von Studierenden und Lehrenden ergibt vier Personas — Vorsichtige Leistungsorientierte, Skeptische Utilitaristen, Unbeteiligte Zweifler und Engagierte Enthusiasten —, die Durchschnittseffekt-Akzeptanzmodelle verdecken, wobei Studierende unmittelbares [[feedback|Feedback]] priorisieren und Lehrende Inhaltsgenauigkeit und [[academic-integrity|akademische Integrität]] ([[saihi-ahmed-genai-adoption-personas-higher-ed-2026|Saihi & Ahmed (2026)]]).
-**Dauerhaftigkeit wurde für einen institutionellen Einsatz beobachtet.** Eine vierjährige randomisierte Evaluation eines nicht-generativen Wissensdatenbank-Chatbots an der California State University, Northridge (N = 8.708), ergab, dass Studierende über acht Semester empfänglich blieben — jährliche Opt-out-Raten überschritten nie 4 % —, während sich die Wirkungen auf zeitkritische Verwaltungsaufgaben wie frühe Kursanmeldung konzentrierten (34 Prozentpunkte wahrscheinlicher, sich fristgerecht einzuschreiben) und keine statistisch signifikanten Effekte auf GPA, Units oder Persistenz auftraten ([[mata-sustaining-ai-enabled-student-support-2026|Mata, Russell & Page 2026]], ein Arbeitspapier). Ihre Messlektion betrifft, wie CAI-Engagement gezählt wird: Bei Opt-out nahe null und etwa 5 % aktivem Engagement in interaktiven Kampagnen hängen Schlussfolgerungen über anhaltendes Engagement davon ab, ob eine Studie nur direkte Antworten zählt oder auch passives Engagement, bei dem Studierende aufgrund von Informationen handeln, ohne zurückzuschreiben.
+**Dauerhaftigkeit wurde für einen institutionellen Einsatz beobachtet.** Eine vierjährige randomisierte Evaluation eines nicht-generativen Wissensdatenbank-Chatbots an der California State University, Northridge (N = 8.708), ergab, dass Studierende über acht Semester empfänglich blieben — jährliche Opt-out-Raten überschritten nie 4 % —, während sich die Wirkungen auf zeitkritische Verwaltungsaufgaben wie frühe Kursanmeldung konzentrierten (34 Prozentpunkte wahrscheinlicher, sich fristgerecht einzuschreiben) und keine statistisch signifikanten Effekte auf GPA, Units oder Persistenz auftraten ([[mata-sustaining-ai-enabled-student-support-2026|Mata, Russell & Page 2026]], ein Arbeitspapier). Ihre Messlektion betrifft, wie CAI-Engagement gezählt wird: Bei Opt-out nahe null und etwa 5 % aktivem Engagement in interaktiven Kampagnen hängen Schlussfolgerungen über anhaltendes Engagement davon ab, ob eine Studie nur direkte Antworten zählt oder auch passives Engagement, bei dem Studierende aufgrund von Informationen handeln, ohne zurückzuschreiben. Ein direkter Vergleich bei einer Aufgabe zur Informationssuche relativiert den Schnittstelleneffekt: Ein Chatbot, der ausschließlich in den Dokumenten eines Studiengangs verankert war, beantwortete Fragen zu Studienprogrammen schneller und genauer als die eigene Website des Studiengangs, verlor aber die eine Frage, deren Antwort eine namentlich zu kontaktierende Person war ([[ai-conversational-interfaces-information-seeking-2026|Goebert et al., 2026]]).
 
 **Risiken und Ethik.** CAI-Agenten tragen anhaltende Risiken von [[cognitive-offloading|Überabhängigkeit]] und [[cognitive-offloading|kognitiver Auslagerung]] (das führende ethische Bedenken in der Umbrella Review) sowie technische Limitierungen, [[hallucination-risk|Halluzination]], Bias, [[ai-detection|Plagiat]] und [[equity-in-ai-education|Chancengerechtigkeitsbarrieren]]. Diese Bedenken treiben [[ai-literacy|KI-Kompetenz]] und [[reducing-ai-misuse|die Verringerung von KI-Missbrauch]] voran und erfordern [[educational-policy-ai|politische]] und ethische [[governance|Governance]]-Antworten. Ein weiteres Vertrauensproblem entsteht um die Adoptionsberatung, die Mitarbeitende zunehmend erhalten: Mitarbeitende werden gedrängt, konversationelle KI dazu zu befragen, ob sie KI einführen sollen, doch solche Systeme werden von Organisationen gebaut, die ein kommerzielles Interesse an der Adoption haben. Ein Audit von zehn Frontier-LLMs ergab, dass die meisten die Bedenken skeptischer Nutzer:innen anerkennen, bevor sie zu Engagement-Rahmungen umleiten, was Fragen zur Neutralität von KI-Adoptionsberatung aufwirft.
 

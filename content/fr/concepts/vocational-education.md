@@ -1,7 +1,7 @@
 ---
 title: "L'enseignement et la formation professionnels"
 created: "2026-09-17T14:04:23-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 technology: [human-in-the-loop-ai, intelligent-tutoring, simulation]
 assessment: [authentic-assessment]
@@ -12,10 +12,14 @@ level: [adult learning, higher ed]
 confidence: high
 connected_resources: [unesco-2026-integrating-ai-in-tvet-guide]
 translation_of: concepts/vocational-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -52,6 +56,8 @@ L'enseignement et la formation professionnels préparent les gens à des profess
 Ses concepts voisins diffèrent principalement par leur portée. La [[professional-training|formation professionnelle continue]] couvre le renforcement des compétences en milieu de travail et en entreprise, surtout pour des personnes déjà employées ; l'EFP couvre aussi la préparation professionnelle initiale. L'[[adult-learning|apprentissage des adultes]] désigne les caractéristiques des apprenants plutôt que la spécificité professionnelle. L'[[higher-ed|enseignement supérieur]] désigne les études menant à un diplôme, alors qu'une grande partie de l'EFP est organisée par des cadres de qualifications tels que les standards d'unité de la NZQA ou le CEC. L'[[stem-education|enseignement des STIM]] et l'EFP se recouvrent dans les domaines techniques, mais l'enseignement des STIM vise la compréhension conceptuelle, tandis que l'EFP vise une procédure utilisable. Le [[career-development-and-readiness|développement de carrière et la préparation à l'emploi]] désigne les dispositions d'employabilité par lesquelles les programmes d'EFP sont jugés ; l'EFP désigne le système pédagogique tenu pour responsable de les produire.
 
 Ce qui est distinctif dans l'IA en EFP est l'écart entre ce que le secteur dit vouloir et ce qu'il construit : la [[constructivist|théorie constructiviste]] est largement proclamée, tandis que les systèmes béhavioristes d'exercices et de pratique dominent et que les conceptions fondées sur l'agentivité de l'apprenant demeurent rares. La question de conception récurrente n'est pas de savoir si l'IA peut délivrer un enseignement, mais si elle peut absorber les parties de l'apprentissage professionnel qui coûtent cher en personnel — scénarios réalistes, rétroaction rapide, contre-interlocuteurs joués, preuves orales — sans déplacer la pratique qui produit la compétence.
+
+Un programme d'études qui suit tout ce que l'outil exécute désormais risque de [[deskilling|déqualifier]] le métier qu'il entend moderniser.
 
 ## Comment l'IA apparaît dans l'enseignement et la formation professionnels
 

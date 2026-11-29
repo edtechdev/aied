@@ -10,11 +10,15 @@ connected_faqs: [top-10-findings-ai-education-instructors, research-gaps-aied, d
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-gains
-source_updated: "2026-11-21T02:34:45-05:00"
-updated: "2026-11-22T16:05:00-05:00"
+source_updated: "2026-11-24T09:30:00-05:00"
+updated: "2026-11-29T12:46:38-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -105,6 +109,8 @@ connected_articles: [absent-cognitive-baseline-2026, ai-assisted-collaborative-l
 - **قد يضرّ الذكاء الاصطناعي بـ[[teacher-role|التدريس]] وبالإنجاز لدى بعض الطلاب.** وجدت [[genai-can-harm-teaching-rct-2026|تجربة عشوائية على ذكاء اصطناعي توليدي موجّه للمدرسين]] أن طلاب المدرّسين تحت الوسيط فقدوا أرضيتهم (−0.129 انحراف معياري).
 - **إساءة استخدام التلميح ترتبط بتعلّم أقل.** يُظهر [[lak2026-hint-button-unproductive-use|بحث أزرار التلميح]] أن التلميحات الأكثر، المستخدمة استخداماً غير مثمر، ترتبط بتعلّم أقل.
 - **المكاسب البرمجية التلوية وهمية.** يجد [[genai-meta-analysis-programming-learning|التحليل التلوي للذكاء الاصطناعي التوليدي والبرمجة]] مكاسب إنتاجية كبيرة لكن دون مكسب تعلّم دال (g ≈ 0)، وهو ما يفصل كفاءة المهمة عن التعلّم الدائم.
+
+- **صفر دقيق في تجربة كبيرة [[adaptive-learning|للتعلّم التكيّفي]] بمساعدة الحاسوب.** عبر 8,647 طالبًا في 105 مدارس ابتدائية ريفية في الصين، سجّل برنامج تكيّفي مدفوع بالذكاء الاصطناعي −0.037 انحراف معياري مقابل نسخة غير تكيّفية مماثلة، مع استبعاد فاصل الثقة أي قيمة أعلى من نحو +0.01 انحراف معياري. وأمام غياب أي تعلّم بمساعدة الحاسوب كان التقدير −0.036 انحراف معياري، ولم يُظهر أي ثلث من ثلثيات التحصيل القاعدي أثرًا إيجابيًا؛ أما التعلّم العادي بمساعدة الحاسوب فقد أنتج مكسبًا متواضعًا لطلاب الثلث الأوسط ([[ma-ai-cal-rct-rural-china-2026|Ma et al., 2026]]).
 
 **الآثار المشروطة والمختلطة (يحدّد السياق الاتجاه):**
 - **التصميم حاسم.** قد يكون الصنف نفسه من الأدوات مكسباً قوياً أو ضرراً صافياً بحسب التهيئة ([[generative-ai-guardrails-harm-learning|Bastani, 2025]]، [[stanford-evidence-base-ai-k12-2026|Walker (2026)]]).

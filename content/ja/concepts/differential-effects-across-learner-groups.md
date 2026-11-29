@@ -1,7 +1,7 @@
 ---
 title: 学習者集団間で異なる効果
 created: "2026-10-10T22:31:18-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, digital-divide, accessibility, neurodiversity, multilingual-learning, bias-mitigation, culturally-relevant-pedagogy]
 technology: [personalized-learning]
@@ -13,10 +13,14 @@ page_kind: [evaluation, synthesis]
 confidence: medium
 connected_faqs: [equity-ethics-pedagogical-safety-research, research-gaps-aied, ai-bias-fairness-education]
 translation_of: concepts/differential-effects-across-learner-groups
-source_updated: "2026-11-21T08:41:49-05:00"
+source_updated: "2026-11-25T09:35:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -53,6 +57,8 @@ connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-vide
 **単一集団の研究は差別的な効果の研究ではありません。** この領域の文献の大部分は、対照集団なしに一つの集団を測定します。[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang ら（2024）]]は、障害のある学生に対する AI の（準）実験的研究 29 件を統合し、中程度の正の効果を見出しました（Hedges' g = 0.588, 95% CI [0.349, 0.826]）——神経定型の比較対象はありませんでした。それは介入が助けたことを教えますが、それがこの集団を異なる仕方で助けたことを教えるわけではありません。
 
 **下位集団分析はたいてい、その問いに答えるには小さすぎます。** [[ai-tutoring-micro-rct-gcse-science-2026|GCSE 理科のマイクロ RCT]]は例外的に明示的です。その処置×状況の交互作用は 0.57 点（95% CI −2.25〜3.39）で、層別推定値は一方の集団で g = 0.28（95% CI −0.04〜0.59）、他方の集団で g = 0.35（95% CI 0.18〜0.52）でした。ゼロと重なる下位集団の区間は、学級全体の規則の基盤ではなく、地域のパイロットにとっての問いです。
+
+**平均は改善しても、分布は分かれることがある。** [[li-visual-ai-equity-tension-2026|Li et al.（2026）]]は、構造化された視覚的 AI チューターが、テキストのチャットボットよりもユーザビリティと知覚された有効性で高く評価されることを見出しました。しかし同じデータは、以前のチャットボット体験に不快感を持つ学習者や、ノート PC ではなくタブレットやスマートフォンで作業する学習者からの評価がより低いことも示していました。
 
 **人口統計的属性はたいてい模擬されます。** 本物の学習者の人口統計はめったにモデルの入力に付加されないため、監査は代わりにペルソナを供給します。[[demographic-signals-llm-student-assessment-2026|Rooein, Benedetto and Hovy（2026）]]は、三つの教育課題について、モデル既定・明示的ペルソナ・暗黙の履歴の条件のもとで 6 つのインストラクション調整済みモデルを実行しました——192,480 回の推論呼び出し——そして、明示的なペルソナも*暗黙の*会話履歴もモデルの行動を動かすことを見出しました。彼らの区別は保つ価値があります。学習者の差異についての自覚は望ましくありえます（学習者の第一言語に合わせてフィードバックを調整すること）が、同じ感受性は、同一の課題の判定を移すときには害です。
 

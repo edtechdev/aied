@@ -1,7 +1,7 @@
 ---
 title: 自動評価
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale]
 foundations: [teacher-role]
@@ -11,10 +11,14 @@ ethics: [bias-mitigation]
 audience: [instructors]
 confidence: high
 translation_of: concepts/automated-assessment
-source_updated: "2026-11-18T04:45:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -45,7 +49,7 @@ connected_articles: [stewart-tag-question-categorization-competency-2026, zhao-a
 - **形成的評価:** [[automated-formative-assessments-a-level-sciences|Aレベル理科の自動化]]と[[cotal-formative-assessment-scoring-2026|CoTAL]]は、[[summative-assessment|総括的]]な利用ではなく形成的な利用に焦点を当てています。
 - **大規模なAI生成評価:** [[assessing-quality-ai-generated-exams-field-2025|AI生成試験の質の評価]]は、反復的に洗練され、講座ごとに調整されたAI生成の試験が、[[item-response-theory|IRT]]で測定された質において、専門家が作成した標準化試験の問題と同等の水準(難易度 β̄ = −0.45 対 0.35、識別力 ᾱ = 1.3 対 1.2)を、91の大学の講座にわたって達成することを示しています。これは、自動評価が採点から完全な[[automated-question-generation|問題生成]]へと移行しうるという証拠です。
 - **実践に基づく評価:** [[engagement-assessment-video|動画による関与の評価]]と[[confidence-aware-student-drawing-assessment|作図の評価]]は自動化をテキストを超えて拡張します。
-- **マルチモーダルな試験データとルーブリック:** [[multimodal-exam-obe-rubrics-2026|専門家が設計した成果基盤型教育のルーブリックを伴うマルチモーダルな試験解答データセット]]は、多様な解答様態にわたる基準レベルの自動評価のためのベンチマーク資源を提供し、マルチモーダルな生徒の成果物に関する[[benchmark|ベンチマーク化]]と[[educational-measurement|測定]]の研究を支えます。
+- **マルチモーダルな試験データと[[rubrics|ルーブリック]]:** [[multimodal-exam-obe-rubrics-2026|専門家が設計した成果基盤型教育のルーブリックを伴うマルチモーダルな試験解答データセット]]は、多様な解答様態にわたる基準レベルの自動評価のためのベンチマーク資源を提供し、マルチモーダルな生徒の成果物に関する[[benchmark|ベンチマーク化]]と[[educational-measurement|測定]]の研究を支えます。
 - **神経生理学的な評価:** [[eeg-familiarity-automated-assessment-2026|Nanayakkara & Halloluwa (2026)]]は、脳波に基づく既知性予測(顔対数式)についてML/DLモデルをベンチマーク化し、知識の獲得の直接的で客観的な尺度への一歩としています。重要なことに、標準的な層化交差検証が時間的な漏出を通じて性能を膨らませる(F1が最大0.9853)一方、試行独立のGroup K-Fold妥当性確認では最大値が0.6038 F1まで下がることを示しています——これはすべての自動評価のベンチマーク化にとって[[research-methods-aied|方法論的]]な教訓です。
 
 ### 自動採点

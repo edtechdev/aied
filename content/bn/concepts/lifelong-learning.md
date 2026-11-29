@@ -1,7 +1,7 @@
 ---
 title: "আজীবন শিক্ষা ও এআই"
 created: "2026-05-09T10:44:35-04:00"
-updated: "2026-11-25T08:17:56-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 pedagogy: [lifelong-learning, professional-training, scaffolding]
 technology: [adaptive-learning, generative-ai, intelligent-tutoring, llm, personalized-learning]
@@ -10,9 +10,13 @@ confidence: medium
 connected_concepts: [self-directed-learning, adult-learning, professional-training, personalized-learning, adaptive-learning, self-regulated-learning, metacognition, equity-in-ai-education, higher-ed, educational-development, scaffolding, intelligent-tutoring, cognitive-offloading]
 connected_articles: [ai-adult-learning-guidelines-dis2026, ai-guided-learning-audiovideo-2026, learnity-graphs-lifelong-learning-framework-2026, andragogy-cognitive-delegation-genai-2026, ai-lifelong-learning-policy, community-centered-ai-education-adults, cognitive-commons-ai-expertise-regeneration, kim-ai-andragogy-2026]
 translation_of: concepts/lifelong-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: tencent/hy4-flash:free
     role: translation
     date: "2026-11-25"
@@ -20,6 +24,7 @@ ai_assist:
 ---
 
 *ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।*
+
 > **আজীবন শিক্ষা ও এআই** — আনুষ্ঠানিক শিক্ষার বাইরে নিরবচ্ছিন্ন শিক্ষা ও দক্ষতা উন্নয়নে এআই কীভাবে সহায়তা করে, এবং শিক্ষার্থী ও কর্মক্ষেত্রের শিক্ষাকে এআই কীভাবে পুনর্গঠন করে। এআই প্রাপ্তবয়স্কদের জন্য ব্যক্তিগতকৃত, সহায়ক এবং চাহিদাভিত্তিক শিক্ষাকে আরও সুলভ করতে পারে, আবার এআই-মধ্যস্থিত পরিবেশে স্বায়ত্তশাসন, আত্মনির্দেশনা এবং শিক্ষাপ্রক্রিয়া নিয়ন্ত্রণ করে কে — এই প্রশ্নগুলোও উত্থাপন করে।
 
 ## বিবেচনার প্রশ্ন
@@ -33,6 +38,8 @@ ai_assist:
 ## ভূমিকা
 
 আজীবন শিক্ষা বলতে জীবনব্যাপী নিরবচ্ছিন্ন শিক্ষাকে বোঝায় — দক্ষতা বৃদ্ধি, পুনর্দক্ষতা অর্জন, [[educational-development|পেশাদার উন্নয়ন]], এবং আনুষ্ঠানিক ডিগ্রির বাইরের অনানুষ্ঠানিক শিক্ষা। এআই ক্রমশ এই ক্ষেত্রে কেন্দ্রীয় হয়ে উঠছে, একদিকে এটি প্রাপ্তবয়স্ক শিক্ষার্থীদের সহায়তা করে এমন সরঞ্জাম, অন্যদিকে এমন একটি শক্তি যা প্রাপ্তবয়স্কদের ক্রমাগত হালনাগাদ করতে হবে এমন দক্ষতাগুলোকেই বদলে দেয়।
+
+প্রাপ্তবয়স্করা যা শেখেন তা ধরে রাখেন কি না — এটিই [[deskilling|দক্ষতা-ক্ষয়ের]] প্রশ্ন, যা একটি পূর্ণ কর্মজীবন জুড়ে উত্থাপিত হয়।
 
 ## গবেষণায় আজীবন শিক্ষা কীভাবে প্রকাশ পায়
 

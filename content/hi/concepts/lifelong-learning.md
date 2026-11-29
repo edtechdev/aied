@@ -1,17 +1,21 @@
 ---
 title: "आजीवन शिक्षा"
 created: "2026-05-09T10:44:35-04:00"
-updated: "2026-11-20T04:25:00-05:00"
+updated: "2026-11-29T13:13:17-05:00"
 type: concept
 pedagogy: [lifelong-learning, professional-training, scaffolding]
 technology: [adaptive-learning, generative-ai, intelligent-tutoring, llm, personalized-learning]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/lifelong-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -35,6 +39,8 @@ connected_articles: [ai-adult-learning-guidelines-dis2026, ai-guided-learning-au
 ## परिचय
 
 आजीवन शिक्षा का अर्थ जीवनभर निरंतर शिक्षा है — कौशल-उन्नयन (upskilling), पुनःकौशल-अर्जन (reskilling), [[educational-development|व्यावसायिक विकास]], और औपचारिक डिग्री से परे अनौपचारिक सीख। AI इसके केंद्र में लगातार बढ़ रहा है — एक ओर एक औज़ार के रूप में जो वयस्क शिक्षार्थियों का सहारा देता है, और दूसरी ओर एक शक्ति के रूप में जो उन कौशलों को बदलती रहती है जिन्हें वयस्कों को लगातार अद्यतन करना पड़ता है।
+
+वयस्क जो सीखते हैं उसे बनाए रखते हैं या नहीं, यह [[deskilling|कौशल-क्षय]] का प्रश्न है जो पूरे करियर पर पूछा जाता है।
 
 ## अनुसंधान में आजीवन सीख का रूप
 

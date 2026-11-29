@@ -1,7 +1,7 @@
 ---
 title: "Intégrité académique"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 connected_faqs: [writing-instruction-ai-best-practices, should-we-use-ai-detectors, redesign-assessment-ai-era, reduce-ai-cheating, addressing-common-misconceptions-ai-education, course-ai-policy, verify-ai-output, group-work-ai, asynchronous-online-courses-ai]
 type: concept
 foundations: [ai-literacy]
@@ -11,10 +11,14 @@ confidence: high
 institutions: [educational-policy-ai, regulation]
 connected_resources: [code-viva, fpds-apps-and-resources, institutional-ai-readiness-pack, process-feedback, student-guide-to-ai, ai-infused-assignment-playbook, designing-university-assessment-ai-2027]
 translation_of: concepts/academic-integrity
-source_updated: "2026-11-24T18:30:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -160,6 +164,8 @@ Une troisième voie se situe entre la détection et la refonte. [[akcapinar-ai-c
 Confier le stylo aux étudiants produit une frontière plus stricte que de l'imposer. [[rodak-hire-ai-future-focused-literacy-2026|Rodak (2026)]] a fait coécrire la politique d'IA du cours à 72 étudiants de trois sections d'un cours obligatoire de rédaction professionnelle en commerce, puis leur a fait rédiger un énoncé de travaux pour un assistant nommé. Toutes les listes excluaient le copier-coller non déclaré, le fait de faire faire les travaux par l'assistant et les sources inventées par l'IA, tandis que 81% engageaient l'assistant pour des questions d'entraînement et de la relecture. Ces lignes se lisent comme une question de paternité plutôt que de conformité, et elles transforment « puis-je utiliser l'IA » en « est-ce dans le périmètre du poste ».
 
 Le cadrage en termes d'intégrité a aussi un dividende comportemental : [[habit-over-intention-genai-help-seeking-engineering-2026|Pao et al., 2026]] ont constaté que la préoccupation d'intégrité académique était le seul construit à réduire, chez des étudiants philippins en ingénierie, le déplacement de la recherche d'aide humaine par l'IA générative, si bien qu'un cadrage éducatif de l'intégrité préserve le soutien humain que l'interdiction laisse intact.
+
+Le déplacement coûte du temps aux enseignants : refondre une unité de premier cycle en TIC autour de courts questionnaires en ligne hebdomadaires, de la remise de brouillons et d'une présentation orale en semaine 11 a produit une augmentation considérable de la charge de travail des enseignants. Les auteurs traitent cette augmentation comme intentionnelle plutôt qu'accessoire, nomment la pression qu'elle a soulagée « fatigue liée à l'IA », et lisent cette fatigue comme le symptôme d'une conception d'évaluation à fort enjeu et orientée vers la production, plutôt que des outils ([[galea-ai-fatigue-compassionate-practice-2026|Galea, 2026]]).
 
 ## Connexions
 

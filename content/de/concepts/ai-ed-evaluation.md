@@ -1,7 +1,7 @@
 ---
 title: Evaluation von KI in der Bildung
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-11-18T18:50:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 foundations: [agentic-ai, teacher-role]
 technology: [generative-ai, human-in-the-loop-ai, llm]
@@ -12,10 +12,14 @@ connected_faqs: [top-10-findings-ai-education-instructors, research-gaps-aied, d
 confidence: high
 methods: [benchmark]
 translation_of: concepts/ai-ed-evaluation
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-23T11:40:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -93,7 +97,7 @@ Die Geschwindigkeit der bewerteten Systeme ist eine weitere Einschränkung. [[ai
 
 ## Verbindungen zu verwandten Konzepten
 
-Die Evaluation von KI in der Bildung sitzt im Zentrum der Methoden und Risiken der Wissensbasis. Sie operationalisiert [[assessment-validity|Validität von Assessments]], [[educational-measurement|Bildungsmessung]] und [[benchmark]] innerhalb von [[assessment|Leistungsbeurteilung]] und [[automated-assessment|Automatisiertes Assessment]]. Ihr Ruf nach menschlicher Aufsicht verbindet sie mit [[human-in-the-loop-ai|Human-in-the-Loop-KI]] und [[teacher-role|Lehre]], während ihr Fokus auf Verlässlichkeit sich mit [[hallucination-risk|Halluzinationsrisiko]], [[automated-assessment|Confidence Aware AI Assessment]] und [[trust-calibration|Vertrauenskalibrierung]] verbindet. Die Unterscheidung zwischen der Evaluation von Leistung und der Evaluation von Lernen verweist auf [[genai-performance-vs-learning|Leistung vs. Lernen]] und auf [[student-modeling|Modellierung der Lernenden]]; und die Evaluation pädagogischer Agenten verweist auf [[intelligent-tutoring|Intelligentes Tutoring]], [[llm-training-and-fine-tuning|LLM-Training]] und [[pedagogical-safety|Pädagogische]].
+Die Evaluation von KI in der Bildung sitzt im Zentrum der Methoden und Risiken der Wissensbasis. Sie operationalisiert [[assessment-validity|Validität von Assessments]], [[educational-measurement|Bildungsmessung]] und [[benchmark]] innerhalb von [[assessment|Leistungsbeurteilung]] und [[automated-assessment|Automatisiertes Assessment]]. Ihr Ruf nach menschlicher Aufsicht verbindet sie mit [[human-in-the-loop-ai|Human-in-the-Loop-KI]] und [[teacher-role|Lehre]], während ihr Fokus auf Verlässlichkeit sich mit [[hallucination-risk|Halluzinationsrisiko]], [[automated-assessment|Confidence Aware AI Assessment]] und [[trust-calibration|Vertrauenskalibrierung]] verbindet. Die Unterscheidung zwischen der Evaluation von Leistung und der Evaluation von Lernen verweist auf [[genai-performance-vs-learning|Leistung vs. Lernen]] und auf [[student-modeling|Modellierung der Lernenden]]; und die Evaluation pädagogischer Agenten verweist auf [[intelligent-tutoring|Intelligentes Tutoring]], [[llm-training-and-fine-tuning|LLM-Training]] und [[pedagogical-safety|Pädagogische Sicherheit]]. Die Ebene, auf der diese Evaluation durchgeführt wird – Lernende, Kurs, Einrichtung oder Politik –, ist selbst eine Entscheidung, und sie ist das Thema von [[learning-environments-as-systems|Lernumgebungen als Systeme]].
 
 ## Lernzuwächse bewerten
 

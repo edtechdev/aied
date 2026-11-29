@@ -11,12 +11,16 @@ audience: [instructors, faculty developers]
 level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 translation_of: "concepts/curriculum-design"
-source_updated: "2026-11-28T03:30:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -107,6 +111,8 @@ Een gevolg van modelcapaciteit op curriculumniveau is dat AI-bestendig ontwerp v
 Structuur, niet de formulering van de prompt, maakt AI-conceptteksten betrouwbaar in productie: de Curriculum-as-Code-pijplijn van [[curriculum-as-code-instructional-design-2026|Paiva (2026)]] snoeide context agressief en genereerde materialen sectie voor sectie in 28 projectcontexten, wat de voorbereidingstijd van docenten van ongeveer acht naar twee uur per instructie terugbracht en geen conceptuele of wiskundige [[hallucination-risk|hallucinaties]] achterliet die [[human-in-the-loop-ai|menselijke beoordeling]] had moeten opvangen.
 
 [[lee-ai-convergence-curriculum-korean-university-2026|Lee, Ha & Lee (2026)]] trokken een volledige census van een curriculum in plaats van steekproeven van cursussen, enidden expliciet AI-gearticuleerde cursussen (1,5%) af van latente kandidaten die AI al veronderstelden (11,7%), een kwantificering van de articulatiekloof die programmahervormingsargumenten meestal zonder meting asserten.
+
+Een co-ontworpen alternatief gericht op het midden van een opleiding leverde vier categorieën van bekwaamheid op, opgebouwd door 16 bachelor- en masterstudenten, 11 docent-onderzoekers en zeven vertegenwoordigers uit de onderwijstechnologie-industrie in drie workshops. De onderzoekers kozen het woord *capabilities* in plaats van *skills* of *competenties*, maakten niets verplicht, en boden de lijst aan als een fundament voor verder gesprek in plaats van als uitkomsten om in te bedden ([[bearman-capabilities-studying-with-ai-2026|Bearman, 2026]]).
 
 ## Verbanden met verwante concepten
 

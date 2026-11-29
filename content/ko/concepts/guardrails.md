@@ -1,7 +1,7 @@
 ---
 title: 가드레일
 created: "2026-08-25T08:30:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 technology: [human-in-the-loop-ai, llm, prompt-engineering, rag, reinforcement-learning]
 ethics: [ai-sycophancy, bias-mitigation, pedagogical-safety]
@@ -9,10 +9,14 @@ level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/guardrails
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -54,6 +58,8 @@ connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-f
 ### 1. 프롬프트 층위의 가드레일("답 대신 힌트" 패턴)
 
 [[generative-ai-guardrails-harm-learning|Bastani]] GPT Tutor 설계는 기초적 패턴을 보여 줍니다: 프롬프트가 모형에게 **힌트를 주되 답은 주지 말라**고 지시하고, **[[teacher-role|교사]]가 작성한 문제별 정보**(정답, 흔한 실수, 되먹임 지침)를 주입하여 그 힌트가 정확하고 점검 가능하게 합니다. 관련된 것: [[socratic-method|소크라테스식]] 대화와 산출물을 드러내기 전에 학생의 언어화를 강제하는 단계별 [[scaffolding|스캐폴딩]] 요건. 이것은 [[desirable-difficulties|생산적 투쟁]]을 보존하는 [[prompt-engineering|프롬프트 엔지니어링]] 전략입니다.
+
+이 층위의 한계는 프롬프트 수준이 아니라 구조적입니다: 프롬프트된 교사는 반응적으로 머무르고, 학습자의 지식과 목표에 관한 상태를 지니지 않으며, 교육과정이 아니라 하나의 과제에 묶여 있습니다. 가드레일은 구조화되지 않은 사용의 해악을 완화하지만, 그 논문은 학습에 대한 측정된 효과를 거의 0에 가깝게 두고 이득은 설계된 환경에 있다고 봅니다([[khosravi-learning-with-ai-working-alongside-ai-2026|Khosravi, 2026]]).
 
 ### 2. 지식 근거 확보(RAG)
 

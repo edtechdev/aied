@@ -1,7 +1,7 @@
 ---
 title: 무작위 대조 시험
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-07T23:52:37-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -10,10 +10,14 @@ level: [higher ed]
 confidence: high
 methods: [research-methods-aied]
 translation_of: concepts/rct
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -30,7 +34,7 @@ connected_articles: [roy-aila-lesson-planning-teacher-choices-2026, generative-a
 
 - 어떤 학교가 'AI 도구를 쓴 학생들이 더 높은 점수를 받았다'고 말할 때, 차이가 크더라도 그것이 왜 아직 도구가 그 향상을 일으켰음을 증명하지 못할 수 있습니까?
 - 무작위 배정은 알려진 *그리고 알려지지 않은* 교란 변수를 집단 사이에 균형시킵니다. 읽기 전에, 아무리 잘 짝지어 보이는 두 온전한 학급을 단순히 비교해서는 얻을 수 없는 것을 무작위 배정은 무엇을 이루어 냅니까?
-- 이 페이지는 무작위 대조 시험을 황금 기준이라 부르면서도 실제의 대가를 나열합니다. 인위적 맥락, 시험을 낡게 만드는 빠르게 변하는 AI, 검정력이 부족한 작은 표본, 도움이 되는 도구를 주지 않는 일에 대한 [[ethics|윤리]]적 제약이 그것입니다. 이런 절충 가운데 어느 것이 교육 연구의 머릿기사에서 가장 자주 무시된다고 보십니까?
+- 무작위 대조 시험은 황금 기준이지만 실제의 대가를 수반합니다. 인위적 맥락, 시험을 낡게 만드는 빠르게 변하는 AI, 검정력이 부족한 작은 표본, 도움이 되는 도구를 주지 않는 일에 대한 [[ethics|윤리]]적 제약이 그것입니다. 이런 절충 가운데 어느 것이 교육 연구의 머릿기사에서 가장 자주 무시된다고 보십니까?
 - 참가자 1,174명의 한 무작위 대조 시험은 [[generative-ai|생성형 AI]]가 교육에 기반한 생산성 격차의 약 4분의 3을 메웠음을 발견했습니다. 그러나 잘 운용된 무작위 대조 시험도 인위적 맥락의 좁은 과제에 대해 여전히 이루어질 수 있습니다. 인과 주장을 믿기 전에 *결과 측정치*에 관해 무엇을 점검하겠습니까?
 - 윤리 문제를 직접 생각해 봅시다. [[intelligent-tutoring|AI 튜터]]가 학생의 학습에 도움이 된다고 믿을 진지한 이유가 있다면, 한 학기 동안 교실 절반에 그것을 무작위로 거부하는 것이 방어될 수 있습니까? 원인을 고립시키면서도 윤리적으로 건전한 연구를 어떻게 설계하겠습니까?
 

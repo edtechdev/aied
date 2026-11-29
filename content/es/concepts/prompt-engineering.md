@@ -1,7 +1,7 @@
 ---
 title: Ingeniería de prompts
 created: "2026-09-25T03:54:13-04:00"
-updated: "2026-11-28T13:40:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer]
 type: concept
 foundations: [ai-literacy]
@@ -12,10 +12,14 @@ level: [higher ed]
 confidence: high
 connected_resources: [eduprompts, matt-pocock-skills, pedagogical-promptbook, writing-rhetoric-studies-in-the-loop, elearning-prompt-library]
 translation_of: concepts/prompt-engineering
-source_updated: "2026-11-28T13:25:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-07"
@@ -90,6 +94,7 @@ La ingeniería de prompts es central para el uso eficaz de la [[generative-ai|IA
 
 - **La identidad del modelo, y no la redacción del prompt, impulsa el acuerdo LLM-humano en la codificación.** En la descomposición controlada de [[keith-llm-prompting-human-coding-theory-concepts-essays-2026|Keith et al. (2026)]], el tipo de prompt no fue significativo (F = 1,77, p = 0,136, η² parcial = 0,03) mientras que el factor modelo aportó un η² parcial = 0,19. Añadir definiciones o instrucciones detalladas perjudicó la detección de listados incluso cuando redujo los errores en los juicios de definición correcta, y el precio no siguió a la calidad: Gemini 2.5 Pro costó 178,13 dólares y aun así rindió por debajo de GPT-4.1 Full, de 56,77 dólares.
 - **Inyecte el nombre de la teoría, no sus textos completos.** [[zambrano-llm-human-ai-codebook-development-2026|Zambrano et al. (2026)]] muestran que el prompting con el nombre de la teoría superó a los artículos aportados en utilidad (4,40 frente a 3,20) y concreción (3,80 frente a 2,40), mientras que los textos completos solo ganaron en alineación teórica (4,60 frente a 3,60).
+- Cuatro ejemplares validados elevaron la proporción de distractores de problemas de Parsons que compilaban de 0,5787 a 0,6417, una ganancia relativa del 10,91%, mientras que la divergencia aumentó en los distractores de base lógica (del 30,4% al 34,2%) pero no en los de base metodológica (del 22,1% al 21,3%) ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]).
 
 ## Conexiones con conceptos más amplios
 

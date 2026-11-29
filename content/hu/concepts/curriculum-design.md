@@ -11,12 +11,16 @@ audience: [instructors, faculty developers]
 level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/curriculum-design"
-source_updated: "2026-11-28T03:30:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-08"
@@ -107,6 +111,8 @@ A modellképesség tantervi szintű következménye, hogy az MI-ellenálló terv
 A szerkezet, nem a prompt megfogalmazása az, ami megbízhatóvá teszi az MI-piszkozatkészítést a termelésben: [[curriculum-as-code-instructional-design-2026|Paiva (2026)]] Curriculum-as-Code csővezetéke agresszíven ritkította a kontextust, és szakaszonként generálta az anyagokat 28 projektkontextusban, ami az oktatói felkészülési időt utasításonként nagyjából nyolc óráról két órára csökkentette, és nem hagyott fogalmi vagy matematikai [[hallucination-risk|hallucinációt]], amelyet a [[human-in-the-loop-ai|emberi felülvizsgálatnak]] el kellett volna kapnia.
 
 [[lee-ai-convergence-curriculum-korean-university-2026|Lee, Ha és Lee (2026)]] teljes tantervet vett fel, nem csupán kurzusok mintáját, és elválasztotta a kifejezetten MI-t artikuláló kurzusokat (1,5%) azoktól a latens jelöltektől, amelyek már feltételezték a MI-t (11,7%) — az artikulációs szakadék számszerűsítése, amelyről a programszintű újratervezési érvek általában anélkül állítanak, hogy mérnék.
+
+A képzés közepére célzott, közösen tervezett alternatíva négy képességkategóriát hozott létre: 16 alap- és mesterképzéses hallgató, 11 oktató és hét oktatástechnológiai iparági képviselő építette fel három műhely során. A kutatók a capabilities szót választották a skills vagy a competencies helyett, semmit nem tettek kötelezővé, és a listát a további beszélgetés alapjaként kínálták, nem beágyazandó tanulási eredményekként ([[bearman-capabilities-studying-with-ai-2026|Bearman, 2026]]).
 
 ## Kapcsolódás a rokon fogalmakhoz
 

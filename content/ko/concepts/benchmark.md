@@ -1,7 +1,7 @@
 ---
 title: 벤치마크
 created: "2026-08-09T16:52:03-04:00"
-updated: "2026-11-07T23:52:37-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 technology: [generative-ai, llm]
 assessment: [assessment]
@@ -10,10 +10,14 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation, benchmark]
 translation_of: concepts/benchmark
-source_updated: "2026-11-17T08:35:00-05:00"
+source_updated: "2026-11-27T06:02:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -52,7 +56,8 @@ connected_resources: [gradebench, raid-benchmark-leaderboard, fab-ai-benchmark-l
 
 벤치마크는 [[ai-ed-evaluation|교육 분야 AI 개입 평가]]와 [[assessment-validity|평가 타당도]]에 연결됩니다. 엄밀한 벤치마크가 없다면 [[intelligent-tutoring|AI 튜터링]] 효과에 관한 주장은 검증될 수 없습니다. 벤치마크는 또한 [[bias-mitigation|편향 완화]]과 교차합니다. 벤치마크 설계가 편향을 새기거나 증폭시킬 수 있기 때문입니다. 벤치마크 수행과 실제 세계의 유용성 사이의 긴장은 여러 논문에 걸쳐 다루어지며, [[generative-ai|생성형 AI]] 응용에서의 [[transfer-of-learning|학습의 전이]] 문제에 연결됩니다.
 
-- **시스템이 아니라 지표가 실패할 때:** [[algorag-rag-theoretical-cs-education-2026|AlgoRAG]]는 179개의 이론적 [[cs-education|컴퓨터 과학]] 시험 문항 모두에서 BLEU-4 = 0.0000을 기록한 반면, 여섯 기준의 교수법 루브릭은 0.7620을 주었습니다. 논리적으로 동등한 증명이 표기법, 변수 이름, 증명 전략에서 일상적으로 다르기 때문입니다. 0점은 답의 품질보다 n-gram 중복에 관해 더 많은 것을 말해 주며, 이는 형식적 영역 AIED 시스템의 대표 수치로 표면 지표를 다루는 것에 대한 일반적 반론입니다.
+- **진단 벤치마크는 증거적 과잉 확신을 드러냅니다.** [[llm-cognitive-diagnosis-handwritten-math|MathCog]]에서 평가된 18개 LLM 모두가 교사가 주석을 단 필기 수학 판정 3,036건에서 macro F1 0.5 아래에 머물렀으며, 증거의 강도를 과잉 귀속하고 증거 인용을 날조했습니다. 저자들은 이 실패들을 OverAttr 및 FalseAttr 지표로 정량화합니다.
+- **시스템이 아니라 지표가 실패할 때:** [[algorag-rag-theoretical-cs-education-2026|AlgoRAG]]는 179개의 이론적 [[cs-education|컴퓨터 과학]] 시험 문항 모두에서 BLEU-4 = 0.0000을 기록한 반면, 여섯 기준의 교수법 [[rubrics|루브릭]]은 0.7620을 주었습니다. 논리적으로 동등한 증명이 표기법, 변수 이름, 증명 전략에서 일상적으로 다르기 때문입니다. 0점은 답의 품질보다 n-gram 중복에 관해 더 많은 것을 말해 주며, 이는 형식적 영역 AIED 시스템의 대표 수치로 표면 지표를 다루는 것에 대한 일반적 반론입니다.
 - **구인 수준의 반사실 벤치마크.** CFES-P24는 멀티미디어 학습 원리를 결정적이고 가역적인 슬라이드 변환으로 표현하여, MLLM이 그럴듯한 총체적 평정을 만드는 대신 특정 교수 설계 구인에 반응하는지를 감사합니다. 동결된 파일럿은 구인 인식(연산, 원리, 수리, 증거 국재화)을 8/8로 보였으나 비교 판단(방향 6/8)과 심각도 보정(0/8)은 실패하여, 종합 점수보다 층위화된 점수표를 주장합니다.([[cfes-p24-multimodal-slide-auditing-2026|Ma, 2026]])
 
 - **환각과 에너지를 평가 안에 넣어라, 정확도만이 아니라.** [[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen 외(2026)]]는 [[hallucination-risk|환각]]을 검색된 오픈 라이선스 청크에 대한 함의(entailment)로 채점하여(전문가 판단과 κ = 0.76), 질의당 1.8 mWh를 기록했습니다. 그리고 그들의 제거 실험은 검색을 첫손에 두었습니다. 검색이 없는 지역 LLM은 52.3%로, 55.4%인 TF-IDF 기준선 아래였습니다.
@@ -91,6 +96,10 @@ connected_resources: [gradebench, raid-benchmark-leaderboard, fab-ai-benchmark-l
 어떤 벤치마크는 역량이 아니라 접근을 비교하기 위해 존재합니다. [Fab AI](/resources/fab-ai-benchmark-leaderboard/)는 저소득·중소득 국가의 교육을 위해 교수법, 기초 문해력, SEND, 시각적 추론에 걸쳐 모형을 평가하며, 점수 옆에 가격, 매개변수 수, 공개 가중치 열을 둡니다. 그 격차 — 전선 모형은 90%대 초반, 2B 미만 공개 모형은 21%에서 43% 사이 — 는 배치상의 맞바꿈을 명시적으로 만듭니다.
 
 그 구분은 유지할 가치가 있습니다. 순위표 점수는 고정된 문항 집합에 관한 주장이지 결코 교실에 관한 주장이 아니며, 이 세 기구는 교육 측정이 무엇을 위한 것인지에 대해 서로 다르게 봅니다.
+
+과제 구성은 순위표가 감출 수 있는 부분입니다. [[yu-cc-eval-tcsol-benchmark-2026|Yu의 CC-Eval]]은 여섯 개의 동등 가중치 교수 과제에서 열한 개의 무료 또는 경량 등급 모형에 점수를 매기고, 과제에 걸친 모형 내 편차가 모형 간 편차보다 크다는 것을 발견합니다. 문화와 화용은 70.5에서 94.9까지 분포했고, 가장 좋은 모형조차 한 지문이 위반하는 교과서 기준을 찾아내는 과제에서는 8.9%에 그쳤습니다.
+
+[[chowdhury-geodial-multimodal-tutoring-dataset-2026|Chowdhury 외(2026)]]는 교사–학생 기하 대화 1,341건으로 이루어진 GeoDial을 공개했으며, 대략 45%의 발화 차례가 도형 강조를 담고 있습니다. 미세조정된 모형들은 어휘는 개선했지만 시각적 강조는 개선하지 못했습니다.
 
 ## 흔한 오해
 

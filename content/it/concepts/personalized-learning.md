@@ -1,7 +1,7 @@
 ---
 title: Apprendimento personalizzato
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-11-29T13:23:43-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding]
@@ -10,10 +10,14 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/personalized-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-23T09:46:14-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -113,6 +117,8 @@ Un quarto asse è il *pubblico* anziché il singolo studente: [[bespoke-industry
 La personalizzazione può superare un presentatore umano: in un grande corso online (493 rispondenti), gli studenti hanno collocato i video personalizzati generati dall'IA al di sopra di quelli registrati da umani e non personalizzati (rango medio 2,26 contro 2,69) e l'88,4% ha collocato al primo posto un video personalizzato, contro il 73,8% per quelli registrati da umani ([[personalized-ai-generated-videos-preference-2026|Tomlinson et al. (2026)]]).
 
 La personalizzazione può anche assemblare tutte e tre le variabili dello studente in un'unica pipeline su una piattaforma reale di seconda lingua: [[gharahighehi-personalized-second-language-learner-preferences-2026|Gharahighehi et al. (2026)]] combinano modelli di preferenza, competenza e coinvolgimento sui log di NedBox da 7.346 apprendenti. Essi classificano i materiali con il leggero recommender EASE (AUROC 0,955), riordinano i primi 10 con le stime di competenza DeepIRT (MCC migliore 0,34) e filtrano gli item che una survival forest segnala ad alto rischio di abbandono (C-index 0,662). La difficoltà d'ingresso di ciascun apprendente è fissata al livello la cui probabilità prevista di risposta corretta è più vicina a 0,75.
+
+**L'IA generativa riapre la questione degli stili di apprendimento senza risolverla.** [[nawarathne-genai-learning-styles-2026|Nawarathne, Haddela e Kodagoda (2026)]] hanno esaminato 41 studi che mappano l'IA generativa su VARK, Kolb, Felder-Silverman e Honey & Mumford, e hanno rilevato che il valore sta nella flessibilità multimodale — lo stesso contenuto in più formati contemporaneamente — anziché nell'abbinamento a una preferenza di stile fissa. La revisione registra anche la critica di lunga data secondo cui le teorie degli stili di apprendimento mancano di evidenze empiriche solide.
 
 ## Quanto è forte l'evidenza
 

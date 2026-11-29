@@ -12,11 +12,15 @@ level: [k 12, higher ed]
 confidence: high
 connected_resources: [claw-ed, eduprompts, playlab, teacher-hive, teacherserver]
 translation_of: "concepts/teacher-ai-competency"
-source_updated: "2026-11-29T02:40:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_note: "*Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -163,6 +167,8 @@ Pelatihan tanpa waktu di jadwal tidak mencapai siswa. Tinjauan empat negara iRAI
 Sebuah studi psikometrik mengembangkan Teachers' AI Literacy Scale (TAILS) untuk mengukur literasi AI dalam [[teacher-education|pendidikan guru bahasa]], mengoperasionalkan enam dimensi kerangka ED-AI. Instrumen itu mengisi celah dalam penilaian yang ditulis untuk siswa atau pengguna umum alih-alih untuk guru.
 
 Lanskap instrumen itu sendiri sejak itu telah ditinjau. [[assessing-teachers-ai-literacy-measurement-tools-2026|Tinjauan sistematis Zainal, Mohd Matore dan Maat 2026 atas alat pengukuran literasi AI guru]] membandingkan apa yang sebenarnya diukur skala yang tersedia dan di mana mereka menyimpang, yang merupakan hal pertama yang perlu dibaca sebelum mengadopsi salah satunya.
+
+[[wu-yi-wang-genai-readiness-scale-teachers-2026|Wu, Yi dan Wang (2026)]] membangun GAIRS-T untuk mencakup apa yang ditinggalkan instrumen-instrumen itu: pembagian tugas manusia–AI dan agensi kritis, dua dimensi yang menggambarkan apa yang didelegasikan seorang guru dan apa yang ia periksa. Dengan 284 guru K-12 Tiongkok, model enam faktor itu cocok dengan baik (CFI = 0.985, RMSEA = 0.044).
 
 Bukti bahwa sebuah program dapat menggerakkan kompetensi lebih tipis daripada literatur instrumen. [[khayitov-preservice-teacher-ai-competence-quasi-experiment-2026|Khayitov (2026)]] melaporkan kuasi-eksperimen di enam institusi Uzbekistan yang membuat porsi guru prajabatan pada tingkat tinggi naik dari 13,9% menjadi 47,9%, tetapi hasilnya disimpan sebagai frekuensi agregat dan setiap mahasiswa dinilai oleh pengajarnya sendiri.
 

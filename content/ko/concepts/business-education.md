@@ -1,7 +1,7 @@
 ---
 title: 경영학 교육
 created: "2026-08-20T09:05:00-04:00"
-updated: "2026-11-08T00:14:58-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [ai-education, curriculum-design]
 technology: [generative-ai]
@@ -9,10 +9,14 @@ discipline: [business education]
 level: [higher ed]
 confidence: high
 translation_of: concepts/business-education
-source_updated: "2026-11-18T05:55:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -52,7 +56,7 @@ connected_articles: [heron-meekins-phronesis-hermeneutic-business-ai-2026, ai-de
 - **경영 [[simulation|모의]] 게임 속의 대화형 도구.** [[conversational-agents-business-simulation-gaming-2026|Wenzel, Geiger, and Liening(2026)]]는 경험적 기업가 학습에 쓰이는 경영 시뮬레이션 게임에서 적응적 교수 지원을 위한 AI가 강화한 [[conversational-ai|대화형 도구]](Lara)를 개발하고 평가합니다. [[equity-in-ai-education|형평성]] 우선 설계 입장과 [[universal-design-for-learning|보편적 학습 설계]]에 토대를 두어, CAIS-GBL 틀은 인지적, [[motivation|동기]]적, [[affective-computing|정서적]], [[sociocultural-learning|사회문화적]] [[student-engagement|참여]]를 겨냥하며, 예비 교사와 BSG 참가자들 사이의 평가는 인지적·[[community-of-inquiry|사회적 존재감]]과 [[self-regulated-learning|자기조절 학습]] 지원에 대한 긍정적 인식을 보였습니다. 이는 [[game-based-learning|시뮬레이션 기반]] 경영 교육에서 [[formative-assessment|형성적]] 피드백을 확장하는 모델입니다.
 - **복잡한 응용 과제를 위한 에이전틱 GAI.** [[ilieva-agentic-genai-higher-education-2026|Ilieva et al.(2026)]]는 **전자상거래** 수업을 중심으로 AGAI-HE 틀을 개발합니다. 학습 과제는 사업 모델을 비교하고, 시장과 운영상의 제약을 저울질하며, 전략적 권고를 방어하는 것을 요구합니다. 프롬프트–응답 챗봇이 잘 뒷받침하지 못하는 여러 단계의 응용 작업입니다. 130명의 학생을 대상으로 한 인식 연구에서 챗봇 지원과 에이전트 지원 모두 전통적 [[online-teaching-and-learning|이러닝]]보다 학습 향상, 개인화, 의사결정 지원, 작업 흐름 조직에서 높게 평가되었으나, 에이전트 대 챗봇의 유의미한 차이는 없었고, 가장 강한 지지는 세 가지 양식을 모두 결합하는 데 돌아갔습니다. 경영 프로그램을 위한 읽기는, 도입이 단순한 도구 업그레이드가 아니라 AI 지원이 어떻게 순서 지어지고 통제되는가에 관한 [[curriculum-design|교수설계]] 문제라는 것입니다([[agentic-ai|에이전틱 AI]]).
 - **수업에서 구축한 [[rag|RAG]] 챗봇은 결과가 아니라 기대를 움직였습니다.** 마케팅 원론 수업의 학부생 454명을 대상으로 한 한 학기 [[rct|무작위 시험]]에서, [[thoeni-ai-chatbots-higher-education-expectations-evidence-2026|Thoeni와 Fryer(2026)]]는 흥미, [[self-efficacy|자기효능감]], 참여, 시험 수행에 유의한 집단×시점 효과를 발견하지 못했습니다. 학생들이 주당 0.89회 로그인했고 즐거움을 80.4로 평가했음에도 그러했습니다.
-- **평가와 채점 혁신은 연구가 부족합니다.** [[mesny-innovative-assessment-grading-management-2026|Mesny, Roberge-Maltais & Galy(2026)]]는 네 개의 주요 경영 교육 학술지(AMLE, JME, Management Learning, IJME)에 걸쳐 20년간 평가 관련 글 58편을 조사했습니다. 대략 연 3편으로, 많은 것이 2010년과 2014년의 특별호에 실렸으며, 학습을 형성하는 데 있어 중심적 역할에 비해 평가와 채점이 연구가 부족하다는 것을 발견했습니다. 자기평가와 [[peer-assessment|동료평가]]가 담론을 지배하며(말뭉치의 거의 절반, 주로 [[group-work|모둠 활동]]의 [[summative-assessment|총괄적]] 평가를 위해), [[authentic-assessment|진본 평가]]는 주로 기술이 매개하는 [[simulation|시뮬레이션]]을 통해 나타나고 종종 [[experiential-learning|경험 학습]]과 혼동되며, 재평가와 기준 기반 채점, 그리고 비채점(ungrading)은 사실상 없습니다. 저자들은 경영 교육자들이 이러한 혁신에 더 능동적이고 상호적으로 참여할 것을 촉구하며, 프로그램 단위의 조정과 문서화된 교수학습 장학(Scholarship of Teaching and Learning) 증거로 뒷받침되는 점진적 실험(비채점 과제, 단일 과제에 대한 재평가, 기준 기반 루브릭)을 권고합니다.
+- **평가와 채점 혁신은 연구가 부족합니다.** [[mesny-innovative-assessment-grading-management-2026|Mesny, Roberge-Maltais & Galy(2026)]]는 네 개의 주요 경영 교육 학술지(AMLE, JME, Management Learning, IJME)에 걸쳐 20년간 평가 관련 글 58편을 조사했습니다. 대략 연 3편으로, 많은 것이 2010년과 2014년의 특별호에 실렸으며, 학습을 형성하는 데 있어 중심적 역할에 비해 평가와 채점이 연구가 부족하다는 것을 발견했습니다. 자기평가와 [[peer-assessment|동료평가]]가 담론을 지배하며(말뭉치의 거의 절반, 주로 [[group-work|모둠 활동]]의 [[summative-assessment|총괄적]] 평가를 위해), [[authentic-assessment|진본 평가]]는 주로 기술이 매개하는 [[simulation|시뮬레이션]]을 통해 나타나고 종종 [[experiential-learning|경험 학습]]과 혼동되며, 재평가와 기준 기반 채점, 그리고 비채점(ungrading)은 사실상 없습니다. 저자들은 경영 교육자들이 이러한 혁신에 더 능동적이고 상호적으로 참여할 것을 촉구하며, 프로그램 단위의 조정과 문서화된 교수학습 장학(Scholarship of Teaching and Learning) 증거로 뒷받침되는 점진적 실험(비채점 과제, 단일 과제에 대한 재평가, 기준 기반 [[rubrics|루브릭]])을 권고합니다.
 - **경영 수업의 평가 타당도는 간극으로 지적되는 데 그치지 않고 측정 가능합니다.** 1학년 재무 수업의 여덟 기수(문항 채점 75,404건)에서, 감독 없는 퀴즈가 감독하의 기말고사보다 갖는 우위는 ChatGPT 이후 두 배가 된 반면 감독하의 점수는 움직이지 않았으며, 저자들은 악용 가능한 격차의 60%가 이미 실현되었고 2024년에는 70%에 이르렀다고 추정합니다([[rodriguez-longarela-genai-unsupervised-assessment-finance-2026|Rodríguez Longarela & McGrath, 2026]]). 왜곡은 계산이 아니라 개념 문항에 떨어졌으므로, 수업 단위의 성적 가중치가 경영대가 그것을 처음 볼 수 있는 지점입니다.
 - **경영 학업의 [[automated-assessment|자동 채점]]은 말뭉치별 검증이 필요합니다.** BrandSim 시뮬레이션의 학생 마케팅 게시물 60건에 대해, [[automated-scoring-marketing-posts-agreement-2026|Li(2026)]]는 [[llm|LLM]]이 인간 평균과 ICC(2,1) = .435에만 이르렀음을 발견했습니다. 결정론적 규칙은 .091, 등가중치 하이브리드는 .266이었으며, 연구자가 작성한 앵커를 더하자 학생 점수는 전혀 바뀌지 않은 채 LLM은 .846으로 올랐습니다.
 - **경영학 교육의 한 대안은 주제가 아니라 과정을 채점합니다.** 1학년 비즈니스 분석가 도제 학위 과정에서 채점은 문서화된 반복과 동료 [[collaborative-learning|협력]]을 요구했고, GenAI를 사용한 학생들은 그 반론을 제출하는 대신 그것에 맞서 논쟁했습니다([[alam-process-oriented-collaborative-essays-2026|Alam & Jackson, 2026]]).

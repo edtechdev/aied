@@ -1,7 +1,7 @@
 ---
 title: La docencia
 created: "2026-09-25T03:07:36-04:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [ai-literacy, educational-development, learning-design, teacher-ai-competency]
 pedagogy: [scaffolding]
@@ -11,10 +11,14 @@ level: [k 12, higher ed]
 connected_faqs: [top-10-findings-ai-education-instructors, ai-save-instructor-time, faculty-ai-competencies, faculty-development-ai, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 confidence: high
 translation_of: concepts/teacher-role
-source_updated: "2026-11-25T07:20:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-07"
@@ -109,6 +113,8 @@ Trabajos recientes amplían la metáfora de la orquestación hacia conceptualiza
 Estos roles conectan el trabajo docente con la [[distributed-cognition|cognición distribuida]], el [[situated-learning|aprendizaje situado]], el [[embodied-learning|aprendizaje corporeizado]] y la [[critical-pedagogy|pedagogía crítica]], y reformulan al profesorado como diseñador y guía ético del aprendizaje [[sociocultural-learning|mediado por IA]], y no como un mero usuario.
 
 - **Las decisiones apoyadas en IA se concentran donde hay datos de comportamiento.** [[ai-supported-lecturer-decision-making-2026|Köroğlu et al. (2026)]] revisaron 27 estudios empíricos (2016-2025) e identificaron ocho tipos de decisiones docentes, y encontraron que el apoyo de la IA se concentra en las decisiones de instrucción, [[feedback|retroalimentación]] y [[assessment|evaluación]], mientras que las decisiones curriculares, sobre el entorno de aprendizaje, emocionales, éticas y administrativas apenas recibían apoyo. Los cuadros de mando de la [[learning-analytics|analítica del aprendizaje]] fueron el sistema más común, al procesar texto y datos de registro en indicadores conductuales de rendimiento e implicación; los datos [[multimodal|multimodales]] y basados en la interacción, los sistemas agénticos y los resultados cognitivos, metacognitivos, [[motivation|motivacionales]] y afectivos eran todos comparativamente escasos en los estudios revisados. La lectura práctica para el profesorado es que el espacio de decisión que abre una herramienta de IA está acotado por los datos que muestra, así que elegir una herramienta es también elegir qué decisiones docentes reciben recursos.
+
+La sustitución la rechaza cada grupo al que se pregunta, y lo que se considera delegable es estrecho. Entre 20 participantes procedentes de la docencia, el estudiantado y el desarrollo educativo, la tecnología se enmarcó como asistencia y no como sustitución: la única parte del rol que quienes participaron cederían es la transmisión de información, mientras que el juicio, el diagnóstico y la rendición de cuentas se describieron como en expansión y no como en retroceso ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). La tensión de ese relato es interna a él: las mismas personas describieron el rol como creciente y como más difícil de acotar, lo que no encaja ni con el relato de la sustitución ni con un relato simple de aumento.
 
 ## Cómo debería adaptar el profesorado sus prácticas docentes a la IA
 

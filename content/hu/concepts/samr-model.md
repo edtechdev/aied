@@ -8,12 +8,16 @@ page_kind: [framework]
 audience: [instructors, curriculum designers, researchers]
 level: [k 12, higher ed]
 confidence: high
-updated: "2026-11-08T07:16:46-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/samr-model"
-source_updated: "2026-11-02T09:55:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-08"
@@ -46,7 +50,7 @@ A SAMR a tanulási feladatok technológiai átalakulásának mélységét írja 
 
 A SAMR-t gyakran párosítják az [[icap-framework|ICAP-keretrendszerrel]], mert a kettő illeszkedik: a [[thermomix-genai-education-analogy-2026|Rummel, Nachtigall és Panadero (2026)]] négy, a főzéstől a tanulásig vezető forgatókönyve az ICAP [[student-engagement|elköteleződési]] módjait képezi le a SAMR szintjeire — az ICAP *Passive* a SAMR *Substitution* szintjére, az *Active* az *Augmentation* szintjére, a *Constructive* a *Modification* szintjére, az *Interactive* pedig a *Redefinition* szintjére —, ezzel a passzív delegálástól az interaktív közös konstrukcióig vezető fejlődést szemléltetve.
 
-## Bizonyítékok a tudásbázisból
+## Bizonyítékok a kutatásból
 
 - **Az MI felsőoktatási integrációja nagyrészt fokozatos, nem átalakító.** [[alsheikh-mapping-ai-integration-higher-education-2026|AlSheikh és mtsai. (2026)]] egy PRISMA szisztematikus áttekintésben — amely 959 rekordból szűrt 22 intervenciós tanulmányt vizsgált — a SAMR-modellel osztályozta az MI-integrációt, és azt találta, hogy a tanulmányok többsége a **Substitution vagy az Augmentation** szintre esett, kevesebb a Modification szintre, és csak egyetlen közelítette a Redefinitiont. Az MI-t jellemzően a meglévő gyakorlat javítására vezették be — elsősorban [[automated-assessment|értékelésautomatizálásra]] és [[personalized-learning|személyre szabott tanulási támogatásra]] —, nem pedig a tantervek vagy a [[learning-gains|tanulási eredmények]] újragondolására.
 - **A SAMR gyakori elemzési lencse a GenAI vezérelte [[curriculum-design|tantervi]] változáshoz.** [[rewriting-curriculum-genai-pedagogy-2026|Sabani és mtsai. (2026)]] öt tantervi elmozdulást (statikusból dinamikusba, átadásból képességbe, helyiből [[governance|intézményibe]]) rendel meglévő lencsékhez, köztük a SAMR-hoz és a konstruktív illesztéshez, a modellt arra használva, hogy tisztázza azokat a [[pedagogy|pedagógiai]] mechanizmusokat, amelyekkel a GenAI átformálja a tantervet.
@@ -64,7 +68,7 @@ Három keretrendszert gyakran összekevernek, pedig különböző kérdésekre v
 - **[[tpack|TPACK]]** azt a *tudást* írja le, amelyre a tanárnak szüksége van a technológia hatékony integrálásához — a technológiai, pedagógiai és tartalmi tudás kölcsönhatását, amelyet az MI korszakában AI-TPACK/GenAI-TPACK irányba terjesztettek ki.
 - **A SAMR** azt osztályozza, *milyen mélyen* alakítja át egy technológia a tanulási feladatot, a fokozástól az újradefiniálásig.
 
-A SAMR-t legjobban integrációsmélység-lencseként érthetjük meg, amelyet tervezésre és értékelésre használnak, kiegészítve az elfogadáselméletet (amely a felvételt magyarázza) és a TPACK-et (amely a tanári képességet magyarázza). Az MI korszakában a legtermékenyebben arra használható, hogy megkérdezzük: a generatív MI a meglévő feladatok fokozására szolgál-e, vagy valóban újakat tesz lehetővé — ez a megkülönböztetés végigvonul a tudásbázis értékelési és tantervi kutatásain.
+A SAMR-t legjobban integrációsmélység-lencseként érthetjük meg, amelyet tervezésre és értékelésre használnak, kiegészítve az elfogadáselméletet (amely a felvételt magyarázza) és a TPACK-et (amely a tanári képességet magyarázza). Az MI korszakában a legtermékenyebben arra használható, hogy megkérdezzük: a generatív MI a meglévő feladatok fokozására szolgál-e, vagy valóban újakat tesz lehetővé — ez a megkülönböztetés végigvonul az értékelési és tantervi kutatásokon.
 
 ## Következmények a gyakorlatra
 

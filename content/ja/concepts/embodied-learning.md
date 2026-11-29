@@ -1,17 +1,21 @@
 ---
 title: 身体性に基づく学習
 created: "2026-10-10T22:52:40-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 foundations: [computational-thinking]
 pedagogy: [active-learning, embodied-learning, situated-learning]
 technology: [educational-robotics]
 confidence: high
 translation_of: concepts/embodied-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-21T13:30:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -52,6 +56,7 @@ connected_articles: [fonteles-embodied-learning-human-in-the-loop-multimodal-202
 
 - **設計原理としての身体化された AI。** **E3-HOT 枠組み**は、学習者の認知的エージェンシーと[[critical-thinking|高次の思考]]を支えるために（[[cognitive-offloading|認知的外部化]]を促すのではなく）、AI は*身体性を持つ知性*——状況への埋め込み、身体化された参与、認知的創造——を中心に設計されるべきだと論じ、それは仮想と現実の統合された学習環境の中でです。（[[zhu-e3-hot-embodied-intelligence-sustainable-learning|Zhu (2026)]]）
 - **身体を持たない[[generative-ai|生成 AI]]の限界。** ポスト認知主義の研究は、現在の生成 AI システムは固有受容、マルチモーダルなエージェンシー、身体化された実践を欠いており、状況性、創発、感覚運動的カップリングに根ざした「身体化された AI」を提唱し、人間–[[student-ai-interaction|AI の相互作用]]のための知覚的–[[affective-computing|情動的]]な振付を提案します。（[[videla-embodied-ai-education-choreography|Videla (2026)]]）
+- **エナクティビズムは、認知を構造的カップリングの中に置き直す。** [[videla-why-education-cannot-be-automated-2026|Videla, Ross and Aros（2026）]]は、徹底したエナクティビズムと拡張されたエナクティビズムを展開します。そこでは認知は表象ではなく構成上世界に属するものであり、教育技術は内容を届ける認知の道具ではなく、知覚と共同の行為を拡張する生態的な参加者になります。
 - **身体化、状況づけ、社会的構成。** [[science-education|科学の学習]]では、AI の道具は「媒介する人工物」として機能し、デジタルの実践の共同体と境界横断を可能にし、身体化された真正の探究を現実世界の学際的な文脈につなぎます。（[[li-ai-science-situated-learning-teachers-2025|Li (2025)]]）これは身体化を[[situated-learning|状況づけられた学習]]と[[distributed-cognition|分散認知]]に結びつけます。
 
 身体性に基づく学習は、[[educational-robotics|教育ロボット]]、[[educational-robotics|教育ロボット]]、[[educational-robotics|教育ロボット]]、[[active-learning|アクティブラーニング]]、[[experiential-learning|経験学習]]、[[situated-learning|状況づけられた学習]]、[[distributed-cognition|分散認知]]、[[computational-thinking|計算的思考]]、[[social-emotional-learning|社会情動的学習]]につながります。

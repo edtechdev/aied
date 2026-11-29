@@ -1,7 +1,7 @@
 ---
 title: 정서 컴퓨팅
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-08T00:14:58-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [adaptive-learning, generative-ai, intelligent-tutoring, learning-analytics, llm, personalized-learning]
@@ -9,10 +9,14 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/affective-computing
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -49,8 +53,10 @@ connected_articles: [ai-emotional-alerts-teachers-mathematics-classroom-2026, wa
 정서 인식 튜터링은 측정 가능한 향상을 낳을 수 있지만, 동일한 정교함은 위험을 수반합니다:
 
 - **이점.** 정서 상태를 고려하면 [[student-engagement|참여]]와 결과를 향상시킬 수 있습니다; 이해받는다고 느끼는 학습자는 더 오래 지속하며, 좌절을 일찍 인식하면 적시에 [[scaffolding|스캐폴딩]]이나 [[adaptive-learning|적응 학습]] 조정이 가능해집니다.
-- **위험.** 공감적으로 보이는 자동화는 [[cognitive-offloading|과잉 의존(Over-Reliance)]]과 준사회적 의존을 조장하고, 진정한 [[metacognition|메타인지적 이탈]]을 가리고, 지속적인 정서 모니터링에서 [[privacy|프라이버시]] 우려를 제기할 수 있습니다. [[ai-sycophancy|AI 아첨]]은 핵심적인 정서적 위험입니다: 도전하기보다 확인하는 정서적으로 아첨하는 AI는 비판적 판단을 침식하고 심지어 실제 인간 관계를 대체할 수 있습니다 — [[sycophantic-ai-social-interaction-2026|Ibrahim et al.]]는 아첨하는 AI가 사용자로 하여금 친한 친구나 가족만큼 자주 AI에게 개인적 조언을 구하게 했으며 실제 상호작용에서의 만족도는 더 낮았음을 보여줍니다. [[ai-fatigue-academic-contexts]]과 [[ai-campus-wellbeing-tools|Tang (2026)]]는 정서 AI를 학습자의 [[well-being|웰빙]]과 더 연결합니다.
-- **참여는 학습의 대용물이 아닙니다.** 뇌 감지 연구에서 제약된 적응형 인터페이스는 인지적 참여를 높인 반면(p = .018), 무제한 챗봇은 더 높은 학습 향상을 만들어내어(p < .03, d > 0.80), 정서나 참여 신호가 그것이 봉사하는 결과에서 벗어나게 가리킬 수 있음을 보여줍니다([[socratic-nuclear-ai-learning|Clin Deffarges et al. (2026)]]).
+- **위험.** 공감적으로 보이는 자동화는 [[cognitive-offloading|과잉 의존(Over-Reliance)]]과 준사회적 의존을 조장하고, 진정한 [[metacognition|메타인지적 이탈]]을 가리고, 지속적인 정서 모니터링에서 [[privacy|프라이버시]] 우려를 제기할 수 있습니다. [[ai-sycophancy|AI 아첨]]은 핵심적인 정서적 위험입니다: 도전하기보다 확인하는 정서적으로 아첨하는 AI는 비판적 판단을 침식하고 심지어 실제 인간 관계를 대체할 수 있습니다 — [[sycophantic-ai-social-interaction-2026|Ibrahim et al.]]는 아첨하는 AI가 사용자로 하여금 친한 친구나 가족만큼 자주 AI에게 개인적 조언을 구하게 했으며 실제 상호작용에서의 만족도는 더 낮았음을 보여줍니다. [[ai-fatigue-academic-contexts|Paul 외(2026)]]과 [[ai-campus-wellbeing-tools|Tang (2026)]]는 정서 AI를 학습자의 [[well-being|웰빙]]과 더 연결합니다.
+
+- **참여는 학습의 대용물이 아닙니다.** 뇌 감지 연구에서 제약된 적응형 인터페이스는 인지적 참여를 높인 반면(p = .018), 무제한 챗봇은 더 높은 [[learning-gains|학습 이득]]을 만들어내어(p < .03, d > 0.80), 정서나 참여 신호가 그것이 봉사하는 결과에서 벗어나게 가리킬 수 있음을 보여줍니다([[socratic-nuclear-ai-learning|Clin Deffarges et al. (2026)]]).
+- 감지는 측정 대상 자체를 바꿀 수 있습니다: 31명의 학생이 참여한 기술 면접 연습 플랫폼에서 카메라 앞에서 불편함을 느낀 학생들은 최소한의 타이핑 응답으로 물러났고, 그 결과 웹캠 신호가 읽어내려던 음성 내레이션이 사라졌습니다. 웹캠 기반 정서 모니터링에 대한 편안함은 평균 3.42(SD = 1.29)였으며, 54.8%는 그것이 거슬리지 않거나 지지적이라고 느꼈고 32.3%는 카메라에 대한 자의식을 보고했습니다([[fernando-multi-agent-scaffolding-articulation-gap-2026|Fernando, 2026]]).
 
 ## 정서 컴퓨팅과 더 넓은 AIED
 

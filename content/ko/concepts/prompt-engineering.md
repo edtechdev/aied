@@ -1,7 +1,7 @@
 ---
 title: 프롬프트 엔지니어링
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-28T13:40:00-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer]
 foundations: [ai-literacy]
@@ -12,10 +12,14 @@ level: [higher ed]
 confidence: high
 connected_resources: [eduprompts, matt-pocock-skills, pedagogical-promptbook, writing-rhetoric-studies-in-the-loop, elearning-prompt-library]
 translation_of: concepts/prompt-engineering
-source_updated: "2026-11-28T13:25:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -84,6 +88,7 @@ connected_articles: [ali-grip-goal-responsive-prompting-2026, li-who-benefits-ll
 
 - **LLM–인간 코딩 일치를 이끄는 것은 프롬프트 문구가 아니라 모형 정체성입니다.** [[keith-llm-prompting-human-coding-theory-concepts-essays-2026|Keith 외(2026)]]가 분해를 통제했을 때, 프롬프트 유형은 유의하지 않았고(F = 1.77, p = 0.136, partial η² = .03) 모형 요인은 partial η² = .19를 지녔습니다. 정의나 상세 지시를 더하면 정확한 정의 판단의 오류는 줄었지만 목록 탐지는 오히려 나빠졌고, 가격은 품질을 따르지 않았습니다. Gemini 2.5 Pro는 178.13달러였지만 56.77달러의 GPT-4.1 Full보다 성과가 낮았습니다.
 - **이론의 전문이 아니라 이름을 넣으십시오.** [[zambrano-llm-human-ai-codebook-development-2026|Zambrano 외(2026)]]는 이름 붙인 이론 프롬프트가 제공된 논문보다 유용성(4.40 대 3.20)과 구체성(3.80 대 2.40)에서 앞섰고, 전문은 이론적 정합성에서만 이겼다고(4.60 대 3.60) 보여줍니다.
+- 검증된 예시 네 개는 생성된 Parsons 오답의 컴파일 가능성을 0.5787에서 0.6417로 끌어올려 상대적으로 10.91% 증가했습니다. 한편 논리 기반 오답에서는 괴리가 커졌지만(30.4%에서 34.2%) 방법 기반 오답에서는 그렇지 않았습니다(22.1%에서 21.3%) ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]).
 
 ## 더 넓은 개념들과의 연결
 

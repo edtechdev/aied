@@ -9,12 +9,16 @@ level: [adult learning, higher ed]
 confidence: medium
 methods: [usability-research]
 technology: [edtech-platform]
-updated: "2026-11-24T17:30:28-05:00"
+updated: "2026-11-29T13:19:19-05:00"
 translation_of: "concepts/adult-learning"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:30:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -51,6 +55,7 @@ Berakar pada model andragogi Knowles, pembelajaran orang dewasa mengasumsikan pe
 - **Pedoman desain untuk alat AI pembelajaran orang dewasa.** Berdasarkan data penerapan longitudinal dari National AI Institute for Adult Learning and Online Education (AI-ALOE), makalah DIS 2026 [[ai-adult-learning-guidelines-dis2026|menyintesis 19 pedoman desain berbasis empiris]] untuk teknologi pembelajaran orang dewasa bertenaga AI. Diturunkan dari ~1,600 pernyataan pemangku kepentingan di tujuh sistem yang diterapkan, pedoman itu mencakup kehadiran kognitif, sosial, dan pengajaran ([[community-of-inquiry|kerangka Community of Inquiry]]) serta menekankan alat harus menyesuaikan diri dengan hidup orang dewasa sibuk (ramah seluler, bisa luring), menghubungkan konten dengan masalah dunia nyata, mempersonalisasi secara bermakna, memberi dukungan dan umpan balik substantif, dan transparan soal data. Tak ada satu sistem pun yang memenuhi semua pedoman; ekosistem AI-ALOE penuhlah yang dibutuhkan.
 
 - **Konteks pembelajaran orang dewasa, jarak jauh, dan sepanjang hayat.** [[new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of|Rienties et al.]] menunjukkan bagaimana Open University merancang dan mengevaluasi asisten AI tertanam (AIDA) melalui enam [[design-based-research|studi penelitian berbasis desain]]; siswa yang memakainya menghabiskan waktu dua kali lebih lama di kursus, meski studi itu memperingatkan kapabilitas teknis harus diimbangi [[governance|tata kelola AI]] dan kesiapan organisasi. [[ai-lifelong-learning-policy|Theodora dan Tselios]] membingkai peran ganda AI dalam pembelajaran orang dewasa dan [[lifelong-learning|pembelajaran sepanjang hayat]] sebagai pemungkin pendidikan personal dan terukur sekaligus sumber risiko keadilan dan tata kelola, dengan seruan bagi kebijakan inklusif yang berpusat pada manusia. [[community-centered-ai-education-adults|Studi kasus di Midwest]] merancang bersama program literasi AI untuk 54 orang dewasa di komunitas terlayani minim, menemukan [[ai-education|pendidikan AI]] orang dewasa berorientasi keadilan harus menangani kesenjangan [[ai-literacy|literasi digital]] mendasar, membangun [[trust|kepercayaan]] seputar [[privacy|privasi data]], dan terhubung dengan pengalaman hidup. [[sovereign-hive-titl-further-education-2026|Kerangka "Sovereign Hive" / Tutor-in-the-Loop milik Herron]] memperlakukan keadilan GenAI di Further Education sebagai pengaturan atmosferik, bukan sekadar akses alat, dengan memosisikan pendidik sebagai lokus kepedulian relasional dan kognitif bagi pembelajar dewasa terpinggirkan dan [[neurodiversity|neurodivergen]].
+- Crawford dan Cowling berargumen bahwa efek konsekuensial AI generatif di pendidikan tinggi bukan kecurangan melainkan penggusuran sosial, ketika chatbot menyerap pertanyaan yang seharusnya siswa ajukan kepada teman sekelas, tutor, pustakawan, atau penasihat ([[crawford-social-displacement-andragogy-2026|Crawford, 2026]]). Andragogi relasional mereka menjawabnya dengan lima kondisi — kepercayaan, welas asih, kebermaknaan, rasa aman psikologis, dan mutualitas — plus langkah pengajaran yang meminta siswa membandingkan respons mereka sendiri, respons AI, dan umpan balik rekan, lalu membenarkan mana yang membantu.
 
 ## Koneksi ke konsep terkait
 

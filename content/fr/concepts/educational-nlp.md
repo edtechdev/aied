@@ -1,16 +1,20 @@
 ---
 title: "TAL éducatif"
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 confidence: medium
 technology: [educational-nlp, intelligent-tutoring, student-modeling, knowledge-tracing, adaptive-learning]
 pedagogy: [scaffolding, socratic-method]
 translation_of: concepts/educational-nlp
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-24T09:30:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -69,6 +73,7 @@ Le traitement automatique du langage en éducation applique des méthodes comput
 - **La curation à l'échelle du corpus pour les données de pré-entraînement.** [[garrod-edu-qurating-educational-data-curation-2026|Garrod et al. (2026)]] remplacent un unique score « est-ce éducatif ? » par vingt dimensions de grille inspectables — exactitude factuelle, structure pédagogique, adéquation au niveau et critères de littératie fondamentale, entre autres — et distillent les préférences par paires de GPT-4.1-mini en Edu-QuRaters réutilisables qui recouvrent les préférences des juges hors échantillon à une exactitude moyenne de 0.917, puis étiquettent les 322.25M lignes de FineWeb-Edu-Fortified, où les mélanges filtrés ont élevé l'exactitude sur les [[benchmark|repères]] en aval au-dessus de la référence FineWeb-Edu. Cela marque un rôle pour le TAL éducatif au-delà de l'analyse du langage que produisent les apprenants : le filtrage du texte pédagogique sur lequel d'autres modèles sont entraînés.
 - **Le codage auditable en séparant les assertions de l'interprétation.** [[edubehaviors-auditable-coding-educational-dialogues-2026|Bernado et al. (2026)]] remplacent l'interrogation à étiquette unique par un schéma de 221 assertions lisibles par l'humain — 74 dérivées du corpus, 48 dérivées des construits et 100 contrôles automatiques de présence de mots — qu'un classifieur transparent projette sur l'étiquette de construit, atteignant un macro-F1 de 0.673 et un κ de Cohen de 0.688 sur le corpus de discours enseignant TalkMoves, contre un maximum publié de 0.61 de macro-F1 et 0.58 de κ pour l'interrogation directe, tout en restant derrière un classifieur RoBERTa-base ajusté à 0.76. Exiger un α de Krippendorff ≥ 0.5 n'a conservé que 33 des 74 assertions dérivées du corpus, et une référence fondée sur les seuls mots a obtenu 0.339 de macro-F1 : le gain vient donc d'assertions comportementales apprises plutôt que de la fréquence des mots-clés.
 - **L'étiquetage des concepts à l'échelle.** [[srjudge-knowledge-concept-tagging-2026|Yang et al. (2026)]] scindent l'étiquetage des concepts de connaissance en un pipeline Select–Reason–Judge — un petit modèle présélectionne les concepts candidats, le LLM raisonne sur la présélection, puis juge — ce qui élève l'exactitude de l'étiquetage sur trois repères en rétrécissant l'espace de décision du modèle.
+- **La segmentation et la classification des concepts alimentent la génération d'items.** [[cassano-llm-mcq-video-transcripts-2026|Cassano et al. (2026)]] segmentent les transcriptions de vidéos de MOOC par thème, puis extraient et classent les concepts en Essentiel, Complémentaire ou Organisationnel, chacun portant un titre, un extrait, une explication autonome, des horodatages et une catégorie. La [[automated-question-generation|génération de questions]] s'applique ensuite à l'ensemble essentiel, et les quinze erreurs franches d'items recensées remontaient toutes à l'étape d'extraction.
 - **Les feuilles de réponses manuscrites résistent aux analyseurs existants.** Les dérivations sur plusieurs lignes, la prose et les formules entremêlées, les tableaux dessinés à la main, et le bruit provenant des ratures et des effacements échappent aux référentiels de documents imprimés et d'expressions isolées ; c'est pourquoi le jeu de données HANS, constitué de véritables feuilles de mathématiques de classe de huitième — 5 213 images de réponses issues de 745 élèves, couvrant 18 types de problèmes —, annote ce bruit et soutient un modèle de suppression du bruit qui améliore la reconnaissance ([[hans-handwritten-answer-sheet-parsing-2026|Wu et al. (2026)]]).
 - **La fidélité des entités des transcriptions ASR diffère de l’exactitude lexicale.** En évaluant cinq systèmes de reconnaissance vocale contre une transcription de référence humaine, [[wang-educational-video-transcripts-llm-analysis-2026|Wang, Pritchard et Rosenberg (2026)]] rapportent la première preuve de fidélité d’entités ASR/NER dans cette littérature : les taux d’erreur de mots allaient de 2.43% (TurboScribe) à 15.32% (Vosk), tandis que le codage en sept catégories des entités de référence donnait à GPT-5.5 une exactitude de 0.805 (κ = .726) contre 0.634 (κ = .488) pour spaCy.
 Le WER agrégé seul ne certifie pas la survie des entités à la transcription.

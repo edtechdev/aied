@@ -1,7 +1,7 @@
 ---
 title: "Insegnamento"
 created: "2026-10-14T22:34:00-04:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-11-29T13:26:08-05:00"
 type: concept
 foundations: [ai-literacy, educational-development, learning-design, teacher-ai-competency]
 pedagogy: [scaffolding]
@@ -12,10 +12,14 @@ connected_faqs: [top-10-findings-ai-education-instructors, ai-save-instructor-ti
 
 confidence: high
 translation_of: concepts/teacher-role
-source_updated: "2026-11-25T07:20:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -116,6 +120,8 @@ Lavori recenti espandono la metafora dell'orchestrazione in concettualizzazioni 
 
 - **Il ripristino dell'identità passa attraverso il lavoro relazionale — e il suo costo ricade sulle istituzioni.** Cheeseman, Ndorley e Cai propongono che gli educatori sotto pressione dell'IA rinegozino l'umano intensificando il tutoraggio e la modellizzazione della fatica intellettuale, e che questo sia sostenibile solo dove organico, carico di lavoro e criteri di promozione riconoscono il lavoro relazionale ([[cheeseman-human-in-the-loop-humanness-higher-ed-2026|Cheeseman et al. (2026)]]).
 - **Traduttore della governance in condizioni di classe.** [[socorro-philosophical-leadership-ai-2026|Socorro Márquez, Reyes Ortiz e Torrez Meruvia (2026)]] sintetizzano 137 fonti in un ruolo di *leadership filosofica* con tre fasi: giudizio etico prima dell'uso, guida pedagogica durante, e traduzione delle politiche. Qui il docente converte gli orientamenti sovranazionali — privacy, trasparenza, accountability — in condizioni di prompt, condizioni di valutazione e rifiuti che gli studenti possono vedere applicati. L'esempio pratico della revisione tiene le informazioni personali identificabili fuori dai prompt e rende la modellizzazione esplicita anziché annunciata. Il ruolo è argomentato, non misurato: la revisione non riporta alcun test se la leadership filosofica cambi la pratica.
+
+La sostituzione è rifiutata da ogni gruppo interrogato, e ciò che viene considerato delegabile è ristretto. Su 20 partecipanti tratti da educatori, studenti e sviluppatori educativi, la tecnologia è stata inquadrata come assistenza anziché sostituzione: l'unica parte del ruolo che i partecipanti cederebbero è la trasmissione di informazioni, mentre il giudizio, la diagnosi e la responsabilità erano descritti come in espansione anziché in contrazione ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). La tensione in quel resoconto è interna ad esso: gli stessi partecipanti descrivevano il ruolo come in crescita e come più difficile da delimitare, il che non si addice né alla storia della sostituzione né a una semplice storia di potenziamento.
 
 Questi ruoli collegano il lavoro docente alla [[distributed-cognition|cognizione distribuita]], all'[[situated-learning|apprendimento situato]], all'[[embodied-learning|apprendimento incarnato]] e alla [[critical-pedagogy|pedagogia critica]], e rifigurano il docente come progettista e guida etica dell'apprendimento [[sociocultural-learning|mediato dall'IA]] anziché come mero utilizzatore.
 

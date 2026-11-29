@@ -1,7 +1,7 @@
 ---
 title: Mündliche Prüfung
 created: "2026-09-23T08:35:38-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale]
 type: concept
 foundations: [academic-integrity, critical-thinking]
@@ -14,10 +14,14 @@ connected_resources: [code-viva]
 level: [higher ed]
 confidence: medium
 translation_of: concepts/oral-assessment
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -67,11 +71,15 @@ Die Formate in dieser Literatur umspannen eine breite Palette von Automatisierun
 
 **KI als logistisches Gerüst für live, menschlich überwachte mündliche Prüfungen.** Eine dritte Anordnung behält die Lehrkraft als Prüfende bei und nutzt KI, um paarweises Üben machbar zu machen. In [[onodipe-enhance-not-replace-ai-classroom-2026|den Wirtschaftsstatisikkursen von Onodipe et al. (2025)]] konnten persönliche Einzelgespräche per Zoom nicht alle Studierenden innerhalb des Zeitlimits erreichen, sodass die Studierenden in Breakout-Rooms zu zweit mit einem strukturierten ChatGPT-Prompt arbeiteten, der die Arten von Fragen abdeckte, die die Prüfung stellen würde, während die Lehrkraft durch die Räume rotierte, um die Argumentationswege nachzufragen. Das Papier berichtet die Logistik und die Verringerung der Lehrbelastung, aber keinen Ergebnisvergleich; es ist also ein zu testendes Design statt ein Beleg dafür, dass KI-vermitteltes Üben bewahrt, was eine mündliche Prüfung zertifiziert. Sein Interesse liegt darin, dass es die von Fenton benannte Termin- und Kontaktstundenbeschränkung adressiert, ohne die Durchführung oder die Bewertung zu automatisieren.
 
+Ein Übungsformat gehört in dieses Inventar: In AIView versuchten 31 Informatikstudierende eine 30-minütige technische Interviewsitzung mit einem Multi-Agenten-Prüfer, der seine Fragen sprach und ihre Antworten transkribierte, und bewerteten den Versuch anschließend anhand einer Rubrik. Unter den 14 Personen mit früherer Interviewerfahrung war die Angst während der Übung geringer als die erinnerte Interviewangst (M = 2.26 vs. M = 4.10, d = 1.98), während die mentale Anstrengung bei 2.90 blieb, sodass das Format die Bedrohung wegnahm und nicht die Arbeit ([[fernando-multi-agent-scaffolding-articulation-gap-2026|Fernando, 2026]]).
+
 **Mündliche Evidenz als Verteidigung statt als Prüfung.** [[tool-invariant-framework-agentic-ai|Ein werkzeuginvarianter Prüfungsrahmen]] paart KI-freie Quizze im Klassenraum mit zehnminütigen mündlichen Verteidigungen kommentarbereinigter, KI-unterstützter Arbeit, bewertet nach Code-Verständnis, Methodenverständnis, Terminologie, Interpretation und Verifikation, wobei Verifikation unabhängig von der Gesamtwertung zum Bestehen verlangt ist. Das Design ist argumentiert statt validiert; die eigene Arithmetik des Papiers für 15 Studierende ist zweieinhalb Kontaktstunden pro Aufgabe und etwa 28 Kontaktstunden pro Semester über elf verteidigte Aufgaben.
 
 **Stichprobenartiges Nachfragen statt vollständiger Abdeckung.** Deng (2026) schlägt vor, eine zufällige Auswahl aus den selbst eingereichten Arbeiten der Studierenden von Angesicht zu Angesicht zu prüfen, unter vier Glaubwürdigkeitsbedingungen: mehr als eine fragende Person, aufgezeichnete und überprüfbare Sitzungen, ein Beschwerdeweg und eine beratende Person, die nicht die zertifizierende ist ([[deng-certification-consultation-university-teaching-2026|Deng, 2026]]). Das Design ist argumentiert statt getestet, aber es begegnet der Kontaktstundenmauer durch Stichproben statt dadurch, alles zu prüfen.
 
 Das Interaktionsformat entscheidet, was eine KI-vermittelte Sprechaufgabe zertifizieren kann. Die Dialogaufgaben des Duolingo English Test, 713 davon im Pilotversuch, verlangten Antwortauswahl statt reaktivem Sprechen, was die Rezensentinnen und Rezensenten als Fehlpassung zwischen den kognitiven Anforderungen der Aufgabe und dem Konstrukt argumentieren, das der Test zu messen behauptet ([[ai-second-language-listening-speaking-assessment-2025|Goh & Aryadoust (2025)]]).
+
+Die Vorbereitungskosten, die Vivas selten machen, liegen nicht fest. Eine Design-Science-Studie generierte zehn Fragen pro studierender Person aus deren eigener Abgabe, sequenziert nach Bloom-Stufe und von der Lehrkraft vor der Auslieferung geprüft, auf einer Basis von 83 Datensätzen und einem Piloten mit 15 Studierenden ([[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam et al., 2026]]). Die Machbarkeit ist das, was der Pilot zeigt: Die Fragen wurden vor der Nutzung von der Lehrkraft bearbeitet, und die Studie berichtet keine unabhängige Bewertung ihrer Qualität, sodass die Erstellungskosten sinken, während die Bewertungsqualität ungeprüft bleibt.
 
 ## Angst, Bias, und wen das Format benachteiligt
 
@@ -92,7 +100,7 @@ Kein Format hat in diesem Trade-off einen festen Platz: Die Beobachtbarkeit der 
 Auch die Integritätsbegründung der Mündlichen ist zeitlich begrenzt: [[corbin-ai-glasses-wearable-ai-assessment-2026|Corbin et al. (2026)]] argumentieren, dass KI-Brillen und Ohrstöpsel verdeckte Echtzeit-Hinweise innerhalb eines Live-Viva liefern können, weil tragbare KI weder eine Blickverlagerung noch ein erkennbares Signal erzeugt, sodass interaktive Mündliche nicht länger immun sind.
 
 - **Die Skalendecke ist die Gestaltungsrestriktion.** In einem Workshop mit 73 [[cs-education|Informatik]]-Lehrenden wurde mündliche und interaktive Prüfung als die stärkste verfügbare Evidenz individuellen Verständnisses und als die am wenigsten skalierbare Abhilfe berichtet. Die von Teilnehmenden beschriebenen Abmilderungen waren Verteilung und Stichprobenziehung: geteilte Tutoren-Pools, [[peer-assessment|Peer-Prüfung]] unterhalb einer [[summative-assessment|Abschlussprüfung]] gewichtet, und einen rotierenden Teil der Studierenden aufrufen ([[computing-assessment-genai-workshop-report-2026|Akbar et al., 2026]]).
-- **Maschinell bewertete Gespräche werden nachsichtig, wo der Interviewer Scaffolding leistet.** [[challen-conversational-assessment-chat-exams-2026|Challen und Zilles (2026)]] trennen einen für die Bewertungsrubrik blinden Interviewer von einem verdeckten Bewerter; eine verblindete Neubewertung von 40 Versuchen stimmte zu 35% überein und vergab die Bestnote zweimal, wo der eingesetzte Bewerter sie 20-mal vergab.
+- **Maschinell bewertete Gespräche werden nachsichtig, wo der Interviewer Scaffolding leistet.** [[challen-conversational-assessment-chat-exams-2026|Challen und Zilles (2026)]] trennen einen für die [[rubrics|Bewertungsrubrik]] blinden Interviewer von einem verdeckten Bewerter; eine verblindete Neubewertung von 40 Versuchen stimmte zu 35% überein und vergab die Bestnote zweimal, wo der eingesetzte Bewerter sie 20-mal vergab.
 
 ## Verbreitete Fehlvorstellungen
 

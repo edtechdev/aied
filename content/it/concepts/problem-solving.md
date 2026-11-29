@@ -1,17 +1,21 @@
 ---
 title: Risoluzione dei problemi
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-22T11:00:00-05:00"
+updated: "2026-11-29T13:23:43-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [cognitive-psychology, problem-solving]
 technology: [generative-ai]
 confidence: medium
 translation_of: concepts/problem-solving
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -65,7 +69,7 @@ Per gli educatori, il bilancio delle evidenze punta a un'integrazione strutturat
 
 ### Collegamenti con altri concetti
 
-La risoluzione dei problemi è l'esito applicato del [[critical-thinking|pensiero critico]] e del [[computational-thinking|pensiero computazionale]], ed è coltivata attraverso i framework del [[problem-based-learning|problem-based learning]] e dell'[[inquiry-based-learning|inquiry-based learning]]. Dipende da [[scaffolding|scaffold]] che mantengono la domanda cognitiva, dalla [[self-regulated-learning|supervisione auto-regolativa]] e [[metacognition|metacognitiva]] per evitare il [[cognitive-offloading|carico cognitivo affidato alla macchina]], e da strutture [[collaborative-learning|collaborative]] in cui umano e IA lavorano insieme. La [[cognitive-psychology|psicologia cognitiva]] e la letteratura sul [[transfer-of-learning|trasferimento dell'apprendimento]] forniscono il fondamento teorico del perché i problemi generati dallo studente e il feedback riflessivo producano [[learning-gains|guadagni più durevoli nella risoluzione dei problemi]]. Il bilanciamento tra esempi svolti e pratica per acquisire tali abilità è esso stesso dipendente dal contenuto: [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger & Carvalho (2025)]] mostrano che le abilità generalizzabili di risoluzione dei problemi si apprendono meglio attraverso la pratica integrata con gli esempi (alternando esempi svolti e problemi), perché gli esempi svolti forniscono l'informazione induttiva necessaria per acquisire e generalizzare una regola corretta, mentre la pratica pura rischia di rafforzare caratteristiche correlate in modo spurio anziché la procedura generale.
+La risoluzione dei problemi è l'esito applicato del [[critical-thinking|pensiero critico]] e del [[computational-thinking|pensiero computazionale]], ed è coltivata attraverso i framework del [[problem-based-learning|problem-based learning]] e dell'[[inquiry-based-learning|inquiry-based learning]]. Dipende da [[scaffolding|scaffold]] che mantengono la domanda cognitiva, dall'[[self-regulated-learning|autoregolazione]] e dalla supervisione [[metacognition|metacognitiva]] per evitare il [[cognitive-offloading|carico cognitivo affidato alla macchina]], e da strutture [[collaborative-learning|collaborative]] in cui umano e IA lavorano insieme. La [[cognitive-psychology|psicologia cognitiva]] e la letteratura sul [[transfer-of-learning|trasferimento dell'apprendimento]] forniscono il fondamento teorico del perché i problemi generati dallo studente e il feedback riflessivo producano [[learning-gains|guadagni più durevoli nella risoluzione dei problemi]]. Il numero di [[worked-examples|esempi svolti]] da mescolare con la pratica è esso stesso dipendente dal contenuto: [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger & Carvalho (2025)]] mostrano che le abilità generalizzabili di risoluzione dei problemi si apprendono meglio attraverso la pratica integrata con gli esempi (alternando esempi svolti e problemi), perché gli esempi svolti forniscono l'informazione induttiva necessaria per acquisire e generalizzare una regola corretta, mentre la pratica pura rischia di rafforzare caratteristiche correlate in modo spurio anziché la procedura generale.
 
 ## Simulare la risoluzione collaborativa dei problemi con agenti LLM
 
@@ -91,6 +95,7 @@ La risoluzione dei problemi è l'esito applicato del [[critical-thinking|pensier
 **Per i ricercatori**
 
 - Le simulazioni con agenti specifici per partecipante sono uno strumento forte per studiare la regolazione collaborativa. Riportatele come tali, non come evidenza sulla collaborazione non supervisionata tra studenti.
+
 ## Idee sbagliate comuni
 
 **«Un'IA che aiuta gli studenti a esplorare prospettive li sta aiutando a pensare.»** Lo stesso comportamento sostiene due esiti molto diversi: gli strumenti di IA aiutano gli studenti a esplorare molteplici prospettive e a generare i propri problemi, e possono anche incoraggiare la pigrizia metacognitiva. La domanda che distingue è se è lo studente a fare l'inquadramento o a riceverlo — un sistema che fornisce prospettive candidate ha già svolto il passo generativo che l'esercizio esisteva per richiedere.
@@ -98,4 +103,3 @@ La risoluzione dei problemi è l'esito applicato del [[critical-thinking|pensier
 **«La risoluzione dei problemi è l'obiettivo, quindi porre problemi è un extra.»** Porre problemi è dove si costruisce il transfer, perché richiede a chi apprende di costruire la struttura anziché operare dentro una struttura fornita dal sistema. Un [[curriculum-design|curricolo]] che fornisce sempre e solo problemi ben formati addestra la prestazione su problemi ben formati, che non è la condizione che gli studenti incontrano dopo.
 
 **«Simulare la risoluzione collaborativa dei problemi sostituisce la collaborazione.»** Una simulazione riproduce il pattern di interazione, e l'abilità che si sviluppa è la regolazione di un problema congiunto da parte di partecipanti realmente presenti. Gli agenti specifici per partecipante che modellano collaboratori reali sono uno strumento di ricerca per studiare quella regolazione — utili per ciò che rivelano sul processo, non un modo per dare agli studenti la pratica senza i pari.
-

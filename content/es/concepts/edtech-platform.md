@@ -2,7 +2,7 @@
 connected_resources: [lesson-md, liascript, onmicro-ai, teacher-dev]
 title: Plataforma edtech
 created: "2026-09-28T21:09:18-04:00"
-updated: "2026-11-15T10:15:45-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 connected_faqs: [designing-educational-ai-software]
 type: concept
 foundations: [ai-education]
@@ -12,10 +12,14 @@ ethics: [equity-in-ai-education]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/edtech-platform
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: translation
     date: "2026-09-28"
@@ -73,6 +77,8 @@ Un censo poco habitual de la elección de plataforma según el profesorado proce
 - **La transparencia está concentrada al principio.** En la misma auditoría de 48 políticas de plataformas, la recogida de datos y la cesión a terceros se declaraban relativamente bien, mientras que la divulgación y la rendición de cuentas específicas de la IA iban por detrás, y 16 de 48 plataformas (el 33%) no hacían ninguna divulgación significativa sobre IA pese a tener funciones de IA visibles ([[edtech-privacy-deferral-2026|Nair y Greenstadt, 2026]]).
 
 - **La API del LMS acota lo que una plataforma integrada con un juego puede evaluar.** Un piloto de hipergamificación que generaba un mundo jugable a partir de contenido de Blackboard no pudo mostrar preguntas de opción múltiple ni de respuesta abierta, porque los tokens con alcance de estudiante no devolvían contenido de preguntas y no existía ningún endpoint para publicar respuestas en tiempo de ejecución ([[hypergamification-game-engine-lms|Yusubov et al., 2026]]).
+
+Una plataforma puede gobernar cuándo y dónde ocurre el trabajo evaluado, y no solo qué califica: saval.app está pensada solo para el aula, y quien imparte lanza un código de cuestionario específico de la sesión durante un tutorial programado. Con la prevención de copiar y pegar y registros de auditoría consultables después de cada sesión, la cuestión de la integridad se resuelve por el propio entorno de entrega en lugar de responderse con un detector ([[durrani-gamified-pbl-unesco-assessment-2026|Durrani, 2026]]).
 
 - **El aislamiento y el coste son variables de diseño de la plataforma.** VISMATIC combina contenedores sin raíz —que, a diferencia de JupyterHub, impiden el movimiento lateral y el compromiso del host— con telemetría de procesos a nivel de API, ejecutando 19 estudiantes y 1.880 eventos registrados en un único nodo Raspberry Pi 5 calificado para 10 a 20 ([[vismatic-secure-sandbox-cs-education|Arroyo et al. (2026)]]).
 

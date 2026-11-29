@@ -1,17 +1,21 @@
 ---
 title: 사전 지식
 created: "2026-08-22T01:20:00-04:00"
-updated: "2026-11-07T23:52:37-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [constructivist, learning-theories, metacognition, prior-knowledge, scaffolding]
 technology: [personalized-learning, student-modeling]
 confidence: high
 translation_of: concepts/prior-knowledge
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -56,10 +60,11 @@ connected_articles: [agentic-ai-pedagogical-best-practice-2026, genai-mindtool-g
 - **우회의 위험.** 내용을 미리 가져와 보여 주는 [[agentic-ai-pedagogical-best-practice-2026|능동적 에이전트 AI]]는 학습자가 답을 받기 전에 아는 것을 떠올리거나 통합할 필요 없이 사전 지식을 활성화하는 인출 연습을 우회할 수 있습니다. 이것은 [[agentic-ai|에이전트]]-교육 모범 사례 틀에서 확인된 여섯 가지 교육학적 위험 중 하나이며, 노력이 많이 드는 처리가 지속 가능한 학습을 뒷받침한다는 원리와 함께 [[cognitive-offloading|과잉 의존]] 및 [[desirable-difficulties|바람직한 어려움]]에 직접 연결됩니다.
 - **사전 지식은 결과뿐 아니라 오프로딩의 양상을 만듭니다.** 종합쓰기 연구에서 사전 지식이 많고 오프로딩이 적은 집단은 에세이의 80%를 직접 작성한 반면, 오프로딩이 가장 심한 집단은 2%만 작성했습니다(평균 25.1개의 프롬프트). 프롬프트 양은 노력이 아니라 사전 지식을 반영했습니다([[cognitive-offloading-llm-synthesis-writing|Poquet et al. (2026)]]).
 - **이익의 격차는 누적됩니다.** AI를 생산적으로 사용하는 것이 학습자가 이미 아는 것에 달려 있기 때문에, 사전 지식이 더 강한 학생은 그것을 더 잘 활용하는 반면 초심자는 대체물로 삼을 가능성이 가장 큽니다. 이것은 접근성이 동일할 때도 성취 격차를 넓힐 수 있는 분포적 위험입니다([[lodge-loble-cognitive-offloading-2026|Lodge & Loble (2026)]]).
-- **시동(priming)과 활성화를 설계 기법으로 삼기.** [[genai-mindtool-generative-learning|GenAI 마인드툴 접근법]]은 새로운 내용을 제시하기 전에 질문, AI 생성 시각 자료, 비유(예: "생태계에 대해 이미 알고 있는 것은 무엇인가요?")를 통해 사전 지식과 호기심을 활성화하여 의도적으로 '학습 과제에 시동을 겁니다'. 이는 답 제공 경로가 아니라 인출과 통합의 경로를 모델링하는 것입니다.
-- **학생 모델링과 기억.** AI 시스템은 학습자의 사전 지식 상태와 종단적 기억을 점점 더 모델링하며(예: 튜터링 기억에 사전 지식 상태와 망각 곡선을 통합하는 것), 각 학습자가 이미 아는 것을 바탕으로 간격 반복(spaced repetition)과 적응적 복습을 가능하게 합니다([[nie-personavlm-long-term-personalization-2026|Nie, 2026]]).
+- **시동(priming)과 활성화를 설계 기법으로 삼기.** [[genai-mindtool-generative-learning|GenAI 마인드툴 접근법]]은 새로운 내용을 제시하기 전에 질문, AI 생성 시각 자료, [[metaphors-and-analogies|비유]](예: "생태계에 대해 이미 알고 있는 것은 무엇인가요?")를 통해 사전 지식과 호기심을 활성화하여 의도적으로 '학습 과제에 시동을 겁니다'. 이는 답 제공 경로가 아니라 인출과 통합의 경로를 모델링하는 것입니다.
+- **학생 모델링과 기억.** AI 시스템은 학습자의 사전 지식 상태와 [[longitudinal-research|종단적]] 기억을 점점 더 모델링하며(예: 튜터링 기억에 사전 지식 상태와 망각 곡선을 통합하는 것), 각 학습자가 이미 아는 것을 바탕으로 간격 반복(spaced repetition)과 적응적 복습을 가능하게 합니다([[nie-personavlm-long-term-personalization-2026|Nie, 2026]]).
 - **개인화-적응의 지렛대.** 학습자들은 사전 지식에 따라 크게 다르기 때문에, 적응은 학급 평균의 가정이 아니라 개개인의 실제 현재 상태에서 학습자를 만나도록 조정되어야 합니다. 이것이 [[personalized-learning|개인화 학습]]과 적응적 [[scaffolding|스캐폴딩]]의 핵심 논거입니다.
-- **사전 지식은 적응적 지원을 조절하는 유일한 학습자 특성이었습니다.** 내용을 이미 알고 있던 학습자는 그렇지 않은 학습자보다 더 큰 이득을 얻었고(g = .74, 95% CI [.42, 1.05] 대 g = .63 [.46, .80]), 양쪽 모두 혜택을 받았습니다. 이는 전문성 역전(expertise reversal)이 아니라 적응성이 중복된 도움을 철회하는 것과 부합합니다([[gao-adaptive-support-collaborative-learning-meta-2026|Gao et al., 2026]]).
+- **사전 지식은 적응적 지원을 조절하는 유일한 학습자 특성이었습니다.** 내용을 이미 알고 있던 학습자는 그렇지 않은 학습자보다 더 큰 이득을 얻었고(g = .74, 95% CI [.42, 1.05] 대 g = .63 [.46, .80]), 양쪽 모두 혜택을 받았습니다. 이는 전문성 역전(expertise reversal)이 아니라 [[adaptive-learning|적응성]]이 중복된 도움을 철회하는 것과 부합합니다([[gao-adaptive-support-collaborative-learning-meta-2026|Gao et al., 2026]]).
+- **격차에서 출발하는 틀.** 수학을 위한 [[bridging-instructional-design-framework-math|연결형 교수 설계 틀]]은 문제를 빠진 도구가 아니라 빠진 교수적 기준으로 다루고, 각 디지털 자원을 그것이 기반으로 삼아야 할 사전 지식에 맞추어 배열합니다.
 
 ## 교육용 AI 설계의 시사점
 

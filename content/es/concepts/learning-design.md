@@ -1,7 +1,7 @@
 ---
 title: Diseño de aprendizaje
 created: "2026-09-28T21:03:34-04:00"
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role]
 pedagogy: [scaffolding]
@@ -12,10 +12,14 @@ connected_faqs: [top-10-findings-ai-education-instructors, incorporating-ai-lite
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library]
 translation_of: concepts/learning-design
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-13"
@@ -101,6 +105,8 @@ Una serie de tres cursos MOOC convierte el propio flujo de trabajo de quien dise
 El diseño de aprendizaje es la palanca que decide si la IA produce [[learning-gains|ganancias de aprendizaje]] o apenas un rendimiento inflado por la IA. La evidencia es coherente en esto: **la misma herramienta de IA produce grandes ganancias o un daño neto según cómo se diseñe la experiencia de aprendizaje a su alrededor.** [[instructional-guidance-genai-learning|Hou et al.]] mostraron que un marco de prompts de cinco pasos fundamentado en la teoría del aprendizaje mejoró significativamente los resultados cognitivos de orden superior, mientras que el acceso a la IA por sí solo no lo hizo; los marcos [[genai-mindtool-generative-learning|herramienta mental]] y [[airis-cognitively-activated-ai-physics-2026|AIRIS]] preservan el trabajo cognitivo de quien aprende para que resulten ganancias duraderas y no solo eficiencia en la tarea. Las decisiones de diseño que protegen las [[learning-gains|ganancias de aprendizaje]] (andamiaje que exige un intento del estudiante, [[formative-assessment|evaluación formativa]] con medidas de resultado sin ayuda, y una estructura pedagógica que mantiene a quien aprende como agente) reflejan el hallazgo del campo (véase [[learning-gains|ganancias de aprendizaje]]) de que la IA es una ganancia fuerte cuando entrena y un daño cuando responde. A la inversa, las lecciones con IA mal diseñadas caen en la [[cognitive-offloading|brecha entre rendimiento y aprendizaje]], donde un éxito aparente oculta una ausencia de aprendizaje.
 
 Dónde se sitúa un ejemplo respecto del intento del estudiante es una de esas decisiones: los [[worked-examples|ejemplos resueltos]] colocados antes de un intento aportan estructura, mientras que esos mismos ejemplos ofrecidos como una clave de respuestas permanente eliminan la práctica que debían preparar.
+
+Con qué frecuencia se usa de verdad la palanca del diseño es medible: una revisión sistemática de 71 estudios empíricos sobre chatbots educativos de 2019 a 2023 encontró que el 82% se desplegó sin anclar su diseño en una teoría educativa o de aprendizaje formal. Eso convierte el diseño no fundamentado en una propiedad del campo desplegado y no de productos aislados, y es el argumento para codificar la pedagogía en el flujo de trabajo en lugar de dejarla a la discreción del modelo ([[tan-learning-companion-critical-reasoning-2026|Tan, 2026]]).
 
 ## Orientaciones prácticas para diseñadores y desarrolladores
 

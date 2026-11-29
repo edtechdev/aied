@@ -8,12 +8,16 @@ technology: [generative-ai, simulation, intelligent-tutoring]
 audience: [instructors, learners, researchers]
 level: [higher ed]
 confidence: high
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 translation_of: "concepts/case-based-learning"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-19T13:45:26-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-07"
@@ -57,7 +61,7 @@ connected_articles: [trewren-ai-perioperative-case-based-learning-2026, higashit
 
 そのメカニズムは単なる「現実世界の例」ではありません。事例は現実的でありながら、討議が学生に識別、正当化、比較を求めないなら、ほとんど何も教えないことがあります。より強い設計は、説明の前に問題空間を生み出すために事例を用います。これが[[productive-failure|生産的失敗]]との結びつきです。学生は事例に取り組み、現在のモデルの限界に遭遇し、その後でその空白に対処する指導を受けます。対照事例はこれをさらに鋭くします。二つの事例が重要な特徴において異なるとき、学習者は表面上の物語ではなく、その特徴を見ることができます。78 人の民族的マイノリティの予備課程学生を対象とした 3 週間の GenAI コースの既存研究は、[[teacher-role|教師]]のモデリングと対照事例を用いて、学生を効率的なコピーから批判的な共創へと動かしました（[[scaffolding-critical-engagement-genai-minority-students|Wang and Bian (2026)]]）。これは事例比較の設計であり、法学や経営学における事例基盤型学習の検証ではありませんが、実際の教室でそのメカニズムを示しています。
 
-事例は社会的な次元も持ちます。事例討議は推論を公にするものです。学生は解釈を提案し、代替案を聞き、修正します。教育者の問いが、教科書にはできない仕事をします。だからこそ、事例を要約や講義に置き換えると、内容は保たれても学習は失われうるのです。まただからこそ、学生のために事例の問いに答える AI は、その答えが正確であっても討議を短絡させうるのです。
+事例は社会的な次元も持ちます。事例討議は推論を公にするものです。学生は解釈を提案し、代替案を聞き、修正します。教育者の問いが、教科書にはできない仕事をします。だからこそ、事例を要約や講義に置き換えると、内容は保たれても学習は失われうるのです。まただからこそ、学生のために事例の問いに答える AI は、その答えが正確であっても討議を短絡させうるのです。形式の対比は事例の外にも裏づけがあります。倫理教育のメタアナリシスでは、道徳的な成果は提供が討議に基づくときに改善し、講義のみでは動かなかったことが見出されました（[[ethics-education-meta-analysis-moral-outcomes-2026|Basarkod et al., 2026]]）。
 
 ## AI が変えるもの
 

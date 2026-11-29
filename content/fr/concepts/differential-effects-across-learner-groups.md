@@ -1,7 +1,7 @@
 ---
 title: "Effets différentiels selon les groupes d'apprenants"
 created: "2026-09-19T06:20:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, digital-divide, accessibility, neurodiversity, multilingual-learning, bias-mitigation, culturally-relevant-pedagogy]
 technology: [personalized-learning]
@@ -13,10 +13,14 @@ page_kind: [evaluation, synthesis]
 confidence: medium
 connected_faqs: [equity-ethics-pedagogical-safety-research, research-gaps-aied, ai-bias-fairness-education]
 translation_of: concepts/differential-effects-across-learner-groups
-source_updated: "2026-11-21T08:41:49-05:00"
+source_updated: "2026-11-25T09:35:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-15"
@@ -57,6 +61,8 @@ Elle n'est délibérément pas un doublon de ses voisines. L'[[equity-in-ai-educ
 **Une étude à groupe unique n'est pas une étude d'effets différentiels.** La majeure partie de la littérature dans ce domaine mesure un groupe en l'absence de groupe de comparaison. [[zhang-ai-students-disabilities-meta-analysis-2024|Zhang et al. (2024)]] ont regroupé 29 études (quasi-)expérimentales sur l'IA au service d'élèves en situation de handicap et ont trouvé un effet positif moyen (g de Hedges = 0.588, IC à 95% [0.349, 0.826]) — sans comparateur neurotypique. Cela vous dit qu'une intervention a aidé, non qu'elle a aidé ce groupe différemment.
 
 **Les analyses de sous-groupes sont généralement trop petites pour répondre à la question.** Le [[ai-tutoring-micro-rct-gcse-science-2026|micro-ECR en sciences de niveau GCSE]] est exceptionnellement explicite : son interaction traitement × statut était de 0.57 point (IC à 95% de −2.25 à 3.39), avec des estimations stratifiées de g = 0.28 (IC à 95% de −0.04 à 0.59) pour un groupe et g = 0.35 (IC à 95% de 0.18 à 0.52) pour l'autre. Un intervalle de sous-groupe qui recouvre zéro est une question pour un pilote local, non un fondement pour une règle valant pour toute une classe.
+
+**Une moyenne peut s'améliorer alors que la distribution se scinde.** [[li-visual-ai-equity-tension-2026|Li et al. (2026)]] ont constaté qu'un tuteur visuel structuré par l'IA était mieux noté sur l'utilisabilité et l'efficacité perçue qu'un agent conversationnel textuel, mais les mêmes données montraient des notes plus faibles de la part des apprenants dont l'expérience antérieure des agents conversationnels était inconfortable et de ceux qui travaillaient sur une tablette ou un téléphone plutôt que sur un ordinateur portable.
 
 **Les attributs démographiques sont généralement simulés.** Les données démographiques réelles des apprenants sont rarement jointes aux entrées des modèles, aussi les audits fournissent-ils des personas à la place. [[demographic-signals-llm-student-assessment-2026|Rooein, Benedetto et Hovy (2026)]] ont fait fonctionner six modèles ajustés par instructions sur trois tâches éducatives, dans des conditions de paramètre par défaut, de persona explicite et d'historique implicite — 192,480 appels d'inférence — et ont constaté que tant les personas explicites que les historiques de conversation *implicites* modifient le comportement du modèle. Leur distinction mérite d'être retenue : la conscience des différences entre apprenants peut être souhaitable (ajuster la rétroaction à la langue première d'un apprenant), alors que cette même sensibilité est un tort lorsqu'elle déplace le jugement porté sur des travaux identiques.
 

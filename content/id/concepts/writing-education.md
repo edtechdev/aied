@@ -13,12 +13,16 @@ connected_videos: [does-ai-make-you-a-better-writer]
 confidence: high
 connected_concepts: [automated-essay-scoring, ai-feedback-quality, academic-integrity, cognitive-offloading, ai-literacy, language-learning, higher-ed, metacognition, llm, generative-ai, formative-assessment, peer-assessment, self-regulated-learning, student-experience, feedback-literacy, feedback, discipline-specific-aied, english-education, assessment, agency, reflection]
 connected_articles: [powell-chatbot-enhanced-oer-composition-2026, gunay-ozden-process-genre-ai-writing-2026, wu-lam-genai-writing-assessment-professors-2026, genai-l2-written-feedback-scoping-review-2026, nash-preservice-teachers-classroom-ai-policies-2026, human-in-the-loop-ai-scoring-national-assessment-2026, llm-comparative-judgment-writing-screening-2026, layer-sensitive-cognitive-offloading-writing-2026, coach-not-crutch-ai-writing, llms-do-not-grade-essays-like-humans-2026, pairr-ai-peer-review-2025, posthumanist-ai-literacy-2025, choi-anchor-aes-prompting-2025, aiawe-automated-writing-evaluation, agency-gap-ai-writing, ai-writing-support-stage-ownership-2026, genai-teacher-feedback-comparison, student-rationalization-ai-writing, care-full-feedback-genai, self-referential-l2-writing-llm-assessment, becerra-aicofe-feedback-2026, repeated-ai-writing-feedback-semester, ai-feedback-critical-thinking-writing-2026, marked-pedagogies-linguistic-bias-writing-feedback, bassett-ai-detectors-education-2026, academic-erasure-complexity-ai-writing-2026, lu-ai-multimodal-writing-critical-thinking-2026, student-genai-use-views-writing, genai-writing-program-primary-l2-motivation-engagement, automated-scoring-marketing-posts-agreement-2026, empowerment-ai-assisted-deep-revision-efl-writing-2026, llm-feedback-focus-adaptivity-student-writing-2026, teacher-vs-ai-peer-feedback-l2-writing-2026, genai-writing-performance-meta-analysis-2026, customizing-ai-writing-pedagogy-systematic-review-2026, human-ai-collaboration-academic-writing-2026, zhao-ji-appraisal-human-ai-revisions-2026, engage-to-unlock-productive-friction-genai-2026, genai-srl-l2-writing-scale-2026, ai-peer-feedback-l2-writing-engagement-2026, when-students-prefer-ai-scoring-feedback-2026, biology-undergraduates-ai-enabled-feedback-scientific-writing-2026, tie-responsible-genai-use-academic-writing-review-2026, porcaro-ai-grading-benchmark-2026, porcaro-ai-grader-reliability-2026, jelson-students-chatgpt-essay-writing-2026, al-nafjan-genai-eap-writing-engagement-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, alam-process-oriented-collaborative-essays-2026, webb-davies-voice-first-written-assessment-2026, black-box-assessment-winstone-2026, dumin-ai-research-projects-first-year-writing-2026, malik-chatgpt-cognitive-tool-sociology-writing-2025, lewin-appreciation-struggle-academic-writing-2026]
-updated: "2026-11-24T15:51:30-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/writing-education"
-source_updated: "2026-11-23T12:00:00-05:00"
+source_updated: "2026-11-26T10:35:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-24"
@@ -111,6 +115,8 @@ Dua sintesis terbaru mempersempit seberapa baik panduan rancangan ini diikuti da
 Penyaringan 51 studi bahasa kedua tentang umpan balik GenAI menemukan bahwa ukuran kualitas menulis sering tidak berhubungan dengan umpan balik yang diminta dari model, dan bahwa memadukan AI dengan umpan balik guru mengalahkan masing-masing sumber sendiri ([[genai-l2-written-feedback-scoping-review-2026|Crosthwaite & Sun (2026)]]). Studi-studi itu sangat didominasi bahasa Inggris, yaitu 46 dari 51, dengan bahasa Tionghoa dan Arab sebagai bahasa pertama pembelajar yang dominan.
 
 Sikap melatih-bukan-menyusun ini adalah ungkapan ranah menulis dari batas "[[coach-not-crutch-ai-writing|melatih alih-alih menopang]]" yang menyeluruh: kenali aktivitas kognitif yang menghasilkan pembelajaran (perencanaan, penyusunan draf, evaluasi, revisi) dan rancang AI untuk mendukungnya tanpa mengambilnya dari pembelajar.
+
+Draf yang sudah direvisi bukan bukti menulis tanpa bantuan. [[almashour-algorithmic-fluency-illusion-l2-writing-2026|Almashour dkk. (2026)]] menaikkan 108 draf bahasa kedua sebesar 3,36 poin pada rubrik 20 poin dengan dukungan AI, namun keyakinan pasca-revisi hanya berkorelasi 0,46 dengan tulisan yang dihasilkan tanpa AI 7–14 hari kemudian.
 
 ### Keterkaitan
 

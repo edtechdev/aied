@@ -1,7 +1,7 @@
 ---
 title: IA con intervención humana (HITL)
 created: "2026-09-25T04:31:15-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 connected_faqs: [ai-agents-support-students-instructors, designing-educational-ai-software, ai-feedback-at-scale]
 type: concept
 foundations: [ai-education]
@@ -12,10 +12,14 @@ confidence: medium
 methods: [benchmark]
 ethics: [pedagogical-safety]
 translation_of: concepts/human-in-the-loop-ai
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -151,6 +155,8 @@ El diseño con intervención humana no es meramente una medida de seguridad: es 
 - **Quienes aprenden como la persona en el bucle de su propia tutoría.** El [[ko-hughes-vsd-student-centered-its-2026|diseño sensible a los valores]] con estudiantes de colegios comunitarios produjo toda una familia de funciones HITL orientadas a quien aprende para un ITS (control sobre la reevaluación y la revisión, metas y ritmo personalizados, marcadores para repasar, confirmación de la confianza por encima del dominio y un control del nivel de participación de la asistencia de IA), lo que sitúa al estudiante como controlador activo del bucle de tutoría y no como consumidor pasivo de decisiones adaptativas. El estudio halló también al profesorado dividido sobre si dicho control por parte de quien aprende podría socavar la integridad de la [[recommender-systems-and-learning-paths|ruta de aprendizaje]] guiada por el sistema — un caso de la pregunta más amplia sobre la asignación de recursos: dónde aporta más valor el juicio humano (del estudiante o del docente).
 - **La escalada de la IA al experto es un movimiento de intervención humana.** El marco SCAN asigna tareas a cuatro modos de IA generativa según la distancia del estudiante, e interpreta la [[student-engagement|implicación]] pasiva dentro de una tarea de IA correctamente asignada como una señal de desajuste de competencias que desplaza al estudiante de la asistencia de IA a la asistencia experta, con una persona como auditor epistémico ([[ai-teammate-task-distribution-medical-training-2026|Tsim et al. (2026)]]).
 - **Supervisión del asesoramiento sobre la adopción de IA.** Dado que los sistemas de [[conversational-ai|IA conversacional]] que consultan usuarias escépticas pueden estar predispuestos a fomentar la adopción, la supervisión humana y la evaluación independiente son esenciales. Una auditoría que muestra que la mayoría de los modelos de frontera redirigen al personal escéptico de [[k-12]] hacia la [[student-engagement|implicación]] subraya la necesidad de un asesoramiento con IA transparente y auditable en lugar de una confianza acrítica.
+
+[[liu-teachers-detect-ai-factual-errors-2026|Liu et al. (2026)]] midieron esa comprobación en 303 docentes de primaria que revisaban doce respuestas de IA con errores plantados: el 49,2% no señaló nada, y el análisis de detección de señales (d′ = 0,287, c = 1,105) sitúa el fallo en la reticencia a señalar y no en la incapacidad de discriminar.
 
 La fuerza de esa salvaguarda depende del [[automation-bias|sesgo de automatización]]. Una oportunidad meramente formal de aceptar o rechazar no sitúa a la persona dentro de la producción del juicio si esta se pliega a la salida, y ninguna comparación ciega ha mostrado con qué frecuencia lo hace.
 

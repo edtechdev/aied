@@ -1,7 +1,7 @@
 ---
 title: "L'engagement des étudiants"
 created: "2026-08-13T05:32:35-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [motivation, self-regulated-learning, student-engagement]
@@ -11,10 +11,14 @@ level: [higher ed]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/student-engagement
-source_updated: "2026-11-16T05:34:40-05:00"
+source_updated: "2026-11-28T03:30:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -99,6 +103,8 @@ Lorsque les publications sont notées, un simple décompte de messages ne peut p
 - **Les contraintes d'équité ont besoin de sujets hors échantillon pour tenir.** Le régularisateur ciblé sur le genre d'un estimateur d'attention multimodale a réduit l'écart de MAE sur la validation de 0.02 à 0.005, mais a augmenté à la fois l'écart et l'erreur du pire groupe sur des sujets hors échantillon, si bien qu'une validation répétée au niveau du sujet, sensible aux sous-groupes, a toute sa place dans toute affirmation de détection de l'engagement ([[student-attention-estimation-fairness-2026|Fragkiadakis et al. (2026)]]).
 
 - **L'engagement comme signal de modélisation de l'apprenant :** [[engagement-intensity-learner-modeling|l'intensité de l'engagement comme signal de modélisation de l'apprenant]] utilise la force de l'engagement pour éclairer les systèmes d'IA adaptatifs, positionnant les métriques d'engagement comme des entrées de la [[student-modeling|modélisation de l'apprenant]] et de l'[[adaptive-learning|apprentissage adaptatif]] plutôt que comme de simples sorties d'évaluation.
+
+**L'achèvement peut être la mesure de l'engagement — si la tâche tient dans le temps imparti.** Dans un [[rct|essai]] préenregistré mené en Flandre auprès de 2 440 élèves de l'enseignement secondaire, l'abandon a été traité comme le résultat plutôt que comme une nuisance : le module tenait dans trois périodes supervisées de 50 minutes, si bien qu'un élève qui s'arrêtait avait choisi de se désengager. L'affectation à un chatbot adapté au curriculum a augmenté l'achèvement de 13.2 points de pourcentage, contre une base de contrôle de 23.8 %, tandis qu'un chatbot générique ne produisait aucun changement significatif. Les deux outils retenaient aussi des publics différents : le bras générique gardait les élèves ayant des acquis antérieurs plus élevés (0.079 écart-type, p < 0.001) et une confiance en soi de départ plus élevée (p = 0.007), alors que le bras adapté neutralisait largement la sélection par les aptitudes (une différence de 0.032 écart-type, p = 0.082) ([[polanco-dewitte-curriculum-tailoring-premium-2025|Polanco-Jiménez & De Witte, 2025]]). L'attrition différentielle est donc à la fois un résultat d'engagement qu'il faut rapporter et une menace pour toute estimation d'apprentissage calculée sur les seuls élèves ayant terminé.
 
 ## Engagement contre apprentissage
 

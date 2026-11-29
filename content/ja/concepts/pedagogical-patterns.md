@@ -1,7 +1,7 @@
 ---
 title: 教授法的パターン
 created: "2026-10-10T22:46:00-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [pedagogy, scaffolding]
@@ -11,10 +11,14 @@ level: [higher ed, k 12]
 confidence: high
 connected_faqs: [designing-ai-into-learning]
 translation_of: concepts/pedagogical-patterns
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -99,7 +103,7 @@ AI フィードバックについてのナレッジベースで最も再現さ�
 
 ### AI による批判、そして修正
 
-**証拠：検証済み——重要な帰無結果を伴って。** 下書きし、規準駆動のフィードバックを AI に求め、そのフィードバックを規準と情報源に対して批判的に評価し、修正計画を書き、修正し、省察します。
+**証拠：検証済み——重要な帰無結果を伴って。** 下書きし、[[rubrics|規準]]駆動のフィードバックを AI に求め、そのフィードバックを規準と情報源に対して批判的に評価し、修正計画を書き、修正し、省察します。
 
 120 人の英語専攻学生による制御された 2 × 2 要因実験は、フィルタリングと評価の両方の訓練を受けた群で、ライティングの質の伸びが最大であったことを見出しました（M = 7.92）、他の条件の 6.10、4.56、3.10 に対して。深い修正は 28% から 48% へ上昇し、その優位は新しい話題において、そして AI の支援を取り除いた後も持続しました（[[rethinking-ai-writing-feedback-literacy|Dai, 2026]]）。帰無結果が教訓的な部分です。70 人の学生によるランダム化 3 群実験で、連鎖思考プロンプトを用いた AI フィードバックは、ゼロショットの AI フィードバック（p = .01）と教師フィードバック（p = .008）の両方よりも有意に*高品質*でしたが、この品質上の優位は、より大きな修正の伸びに**翻訳されませんでした**——教師フィードバックは同等の改善を生みました（[[farrokhnia-genai-feedback-student-revisions-2026|Farrokhnia et al., 2026]]）。
 

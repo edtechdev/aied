@@ -1,7 +1,7 @@
 ---
 title: "আত্ম-কার্যকারিতা"
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-25T08:02:20-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [motivation, self-efficacy, self-regulated-learning]
@@ -12,9 +12,13 @@ confidence: high
 connected_concepts: [learners, self-directed-learning, motivation, self-regulated-learning, student-experience, ai-literacy, agency, educational-robotics, self-report-measures, social-emotional-learning]
 connected_articles: [wang-ai-assisted-blended-teaching-crop-breeding-2026, ai-proof-learning-cognitive-offloading-2026, confident-but-absent-ai-use-absenteeism-2026, thoeni-ai-chatbots-higher-education-expectations-evidence-2026, genai-performance-vs-learning, ai-supported-ementoring-efl-preservice-2026, aigc-affordance-student-self-regulation-2026, oby-chatgpt-use-learning-framework-2026, ai-literacy-career-adaptability-business-2026, remind-robot-mediated-roleplay-antibullying-2026, teacher-education-ai-literacy-sdt-2026, social-robot-study-companions, hcap-human-centric-ai-pedagogy-framework-2026, student-dependency-on-ai-literacy-self-efficacy-2026, stamatoulis-genai-use-patterns-2026, ai-literacy-course-satisfaction-pbl-scale-2026, predicting-attrition-competitive-programming, genai-xr-architectural-design-education-2026, hu-psychological-predictors-continued-chatgpt-use-2026, suria-martinez-academic-self-efficacy-motor-disabilities-2026, niu-genai-children-creative-thinking-cognitive-development-review-2026, ai-speaking-practice-communicative-readiness-2026, faculty-ai-well-being-social-supports-2026, cen-self-efficacy-favorability-2026, jelson-students-chatgpt-essay-writing-2026, kim-overtrust-ai-literacy-2026, somny-ml-self-efficacy-interaction-traces-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, petricini-ai-literacy-communication-equity-2026, jarvie-jiving-llms-programming-self-efficacy-2026, chen-teacher-self-efficacy-ai-collaboration-review-2026]
 translation_of: concepts/self-efficacy
-source_updated: "2026-11-16T22:50:00-05:00"
+source_updated: "2026-11-27T09:55:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: tencent/hy4-flash:free
     role: translation
     date: "2026-11-25"
@@ -22,6 +26,7 @@ ai_assist:
 ---
 
 *ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।*
+
 > **আত্ম-কার্যকারিতা** — কোনো কাজ সফলভাবে সম্পাদন করা বা কোনো লক্ষ্য অর্জন করা নিজের সামর্থ্য সম্পর্কে শিক্ষার্থীর বিশ্বাস। সামাজিক জ্ঞান তত্ত্ব (Bandura)-কে ভিত্তি করে, আত্ম-কার্যকারিতা প্রণোদনা, প্রচেষ্টা, অধ্যবসায় এবং শিক্ষণ [[student-engagement|নিয়োজন]]-কে রূপ দেয়। [[ai-education|শিক্ষায় এআই]]-তে আত্ম-কার্যকারিতা দুইভাবে গুরুত্বপূর্ণ: এআই সরঞ্জাম শিক্ষার্থীদের আত্মবিশ্বাস ও স্বায়ত্তশাসন গড়ে তুলতে পারে (উদাহরণস্বরূপ, [[feedback|প্রতিক্রিয়া]] এবং [[scaffolding|সহায়ক কাঠামো]] প্রদানের মাধ্যমে), এবং শিক্ষার্থীদের এআই-সম্পর্কিত আত্ম-কার্যকারিতা — এআই [[ai-technologies|প্রযুক্তি]] ব্যবহারে তাদের আত্মবিশ্বাস — এআই-এর সাথে তারা কতটা কার্যকরভাবে নিয়োজিত হয় তা প্রভাবিত করে, যার মধ্যে রয়েছে এআই-সম্পর্কিত জ্ঞান কীভাবে কর্মজীবন-সংক্রান্ত প্রস্তুতিতে রূপান্তরিত হয়।
 
 ## বিবেচনার প্রশ্ন
@@ -59,6 +64,8 @@ ai_assist:
 - **প্রতিক্রিয়া ও আত্মবিশ্বাস:** [[ai-feedback-quality|এআই প্রতিক্রিয়া]] এবং [[intelligent-tutoring|শিক্ষণ সহায়তা]] কার্যকর ও সহায়ক প্রতিক্রিয়া প্রদানের মাধ্যমে শিক্ষার্থীর আত্ম-কার্যকারিতা গড়ে তুলতে পারে।
 - **এআই [[problem-solving|সমস্যা সমাধান]]-এ ক্ষমতায়ন:** [[ai-literacy-course-satisfaction-pbl-scale-2026|Zhu and Kong (2026)]] পেয়েছেন যে সমস্যা সমাধানে এআই ব্যবহারে শিক্ষার্থীদের ক্ষমতায়ন, অনুভূত [[project-based-learning|প্রকল্প-ভিত্তিক শিক্ষণ]] এবং এআই সাক্ষরতা কোর্সে সন্তুষ্টির মধ্যে সম্পর্ককে মধ্যস্থতা করে। 1,027 শিক্ষার্থীর এসইএম বিশ্লেষণে, প্রকল্প-ভিত্তিক শিক্ষণ এমন পরিস্থিতি গড়ে তুলেছে যা শিক্ষার্থীদের সমস্যা সমাধানে এআই ব্যবহারে ক্ষমতায়ন করেছে, যা আবার কোর্সের সন্তুষ্টিকে চালিত করেছে — এটি প্রমাণ করে যে শিক্ষার্থীদের এআই-এর সাথে আত্মবিশ্বাস ও সামর্থ্য গড়ে তোলা কার্যকর এআই সাক্ষরতা শিক্ষার একটি মূল প্রক্রিয়া।
 
+- **এআই-এ শিক্ষকের আত্মবিশ্বাস একটি গতিশীল, ক্রমাঙ্কিত বিশ্বাস।** 59টি গবেষণার একটি পদ্ধতিগত পর্যালোচনা ([[chen-teacher-self-efficacy-ai-collaboration-review-2026|Chen and Liu, 2026]]) শিক্ষকের এআই আত্ম-কার্যকারিতার কোনো বৈধিত মানক পরিমাপ খুঁজে পায়নি এবং সতর্ক করেছে যে অতি-আত্মবিশ্বাসী কার্যকারিতা ভালো সহযোগিতার বদলে এআই-এর উপর [[cognitive-offloading|অতি-নির্ভরতার]] পূর্বাভাস দেয়।
+
 আত্ম-কার্যকারিতা [[motivation|প্রণোদনা]], [[self-regulated-learning|স্ব-নিয়ন্ত্রিত শিক্ষণ]], [[student-experience|শিক্ষার্থীর অভিজ্ঞতা]], [[ai-literacy|এআই সাক্ষরতা]], [[agency|সংকল্পশক্তি]], এবং [[educational-robotics|শিক্ষামূলক রোবোটিক্স]]-এর সাথে যুক্ত। আত্ম-কার্যকারিতা গড়ে তোলা হলো এআই নিয়োজন ও শিক্ষণকে সমর্থন করার একটি মূল প্রক্রিয়া। আত্ম-কার্যকারিতা প্রায় সম্পূর্ণরূপে [[self-report-measures|স্ব-প্রতিবেদন]] দ্বারা পরিমাপ করা হয়, তাই পর্যবেক্ষিত আচরণের সাথে তার সম্পর্কের ক্ষেত্রে সাধারণ সতর্কতা অবলম্বন করা উচিত।
 
 - **এআইজিসি আত্ম-কার্যকারিতা সরঞ্জাম ও শিক্ষণের মাঝে ধাবক হিসেবে।** [[aigc-affordance-student-self-regulation-2026|Liang et al. (2026)]] পেয়েছেন যে এআই-উৎপাদিত বিষয়বস্তুর অনুভূত সুবিধা এআইজিসি আত্ম-কার্যকারিতা বৃদ্ধি করে (beta = 0.583), যা পরবর্তীতে শিক্ষণ প্রণোদনার (পরোক্ষ প্রভাব 0.329) এবং স্ব-নিয়ন্ত্রিত শিক্ষণের (0.145) পথকে মধ্যস্থতা করে, যার ক্রমিক পথ সুবিধা থেকে আত্ম-কার্যকারিতা থেকে প্রণোদনা থেকে স্ব-[[regulation|নিয়ন্ত্রণ]]-ও উল্লেখযোগ্য (0.173)। এই ফলাফলকে কার্যকর করে তোলা বৈসাদৃশ্য হলো এআই [[assessment|মূল্যায়ন]] প্রতিক্রিয়ার গুণমান আত্ম-কার্যকারিতার পূর্বাভাস দেয়নি (beta = 0.131, n.s.), যদিও এটি সন্তুষ্টির শক্তিশালী পূর্বাভাস দিয়েছে — সরঞ্জামের সাথে আত্মবিশ্বাস তা নির্দেশিত করে গড়ে ওঠে, ভালো ফলাফল গ্রহণ করে নয়।
@@ -83,6 +90,8 @@ ai_assist:
 
 - **আচরণগত চিহ্ন সংকেত বহন করতে পারে, কিন্তু লেবেল সীমা নির্ধারণ করে।** দুটি বিশ্ববিদ্যালয়ের একটি পাইপলাইন মিথস্ক্রিয়া চিহ্ন থেকে কম আত্ম-কার্যকারিতা শনাক্ত করেছে; জরিপ-অবসর লেবেল মধ্যপাঠ্য বিভাজনকে হারিয়েছে, এবং কেবল এমএসএলকিউ উপ-স্কেল একা পুরো যন্ত্রের মতোই ভালো লেবেল করেছে ([[somny-ml-self-efficacy-interaction-traces-2026|Somny, Chouati & Lefevre, 2026]])।
 - **এআই-এর কর্মজীবন প্রভাব দুটি পথে বিভক্ত।** 415 চীনা কলেজ শিক্ষার্থীর মধ্যে, [[zhang-ai-career-selfefficacy-2026|Zhang (2026)]] পেয়েছেন যে ইতিবাচক ধারণা কর্মজীবন পরিকল্পনার মাধ্যমে কর্মজীবন সিদ্ধান্তের আত্ম-কার্যকারিতায় পৌঁছেছে, অথচ নেতিবাচক ধারণা কেবল কর্মজীবন উদ্বেগের মাধ্যমে পৌঁছেছে (পরোক্ষ β = −0.184)।
+
+- **সহায়তা যে উদ্বেগ কমাতে চায়, তা-ই বাড়িয়ে দিতে পারে।** 1,012 চীনা শিক্ষার্থীর মধ্যে [[cao-writing-self-efficacy-ai-dependency-2026|Cao এবং Park (2026)]] পেয়েছেন যে শিক্ষকদের আবেগীয় সহায়তা কম লেখার আত্ম-কার্যকরিতায় কম শিক্ষাগত উদ্বেগের সাথে যুক্ত, কিন্তু বেশি আত্ম-কার্যকরিতায় বেশি উদ্বেগের সাথে, এবং যেখানে সহায়তা বেশি ছিল সেখানে এআই নির্ভরতার দিকে প্রতিরক্ষামূলক পরোক্ষ পথটি দুর্বলতর ছিল।
 
 ## সাধারণ ভুল ধারণা
 

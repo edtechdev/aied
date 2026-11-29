@@ -1,7 +1,7 @@
 ---
 title: "Aprendizaje de adultos"
 created: "2026-09-28T20:20:21-04:00"
-updated: "2026-11-15T10:16:20-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [professional-training]
@@ -11,10 +11,14 @@ confidence: medium
 methods: [usability-research]
 technology: [edtech-platform]
 translation_of: concepts/adult-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:30:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: translation
     date: "2026-09-28"
@@ -47,6 +51,7 @@ Enraizado en el modelo andragógico de Knowles, el aprendizaje de adultos parte 
 - **Directrices de diseño para herramientas de IA de aprendizaje de adultos.** A partir de datos de despliegue longitudinal del National AI Institute for Adult Learning and Online Education (AI-ALOE), el artículo de DIS 2026 [[ai-adult-learning-guidelines-dis2026|sintetiza 19 directrices de diseño fundamentadas empíricamente]] para tecnologías de aprendizaje de adultos impulsadas por IA. Derivadas de unas 1.600 declaraciones de partes interesadas procedentes de siete sistemas desplegados, las directrices abarcan la presencia cognitiva, social y docente (un encuadre de [[community-of-inquiry|Community of Inquiry]]) e insisten en que las herramientas encajen en vidas adultas ocupadas (compatibles con el móvil, utilizables sin conexión), conecten el contenido con problemas del mundo real, personalicen de forma significativa, ofrezcan apoyo y retroalimentación sustantivos y sean transparentes sobre los datos. Ningún sistema cumplía todas las directrices; hacía falta todo el ecosistema de AI-ALOE para cubrirlas.
 
 - **Contextos de aprendizaje adulto, a distancia y a lo largo de la vida.** [[new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of|Rienties et al.]] muestran cómo la Open University diseñó y evaluó un asistente de IA integrado (AIDA) a través de seis estudios de [[design-based-research|investigación basada en el diseño]]; el estudiantado que lo usó dedicó el doble de tiempo al curso, aunque el estudio advierte de que la capacidad técnica debe ir acompañada de [[governance|gobernanza]] y de preparación organizativa. [[ai-lifelong-learning-policy|Theodora y Tselios]] enmarcan el doble papel de la IA en el aprendizaje adulto y el [[lifelong-learning|aprendizaje a lo largo de la vida]] como facilitadora de una educación personalizada y escalable y, a la vez, como fuente de riesgo para la equidad y la gobernanza, y reclaman políticas inclusivas y centradas en las personas. [[community-centered-ai-education-adults|Un estudio de caso del Medio Oeste]] codiseñó un programa de alfabetización en IA para 54 personas adultas de una comunidad desatendida y encontró que una [[ai-education|educación adulta en IA]] orientada a la equidad debe atender a quienes aprenden allí donde están en sus habilidades básicas de [[ai-literacy|alfabetización digital]], generar [[trust|confianza]] en torno a la [[privacy|privacidad de los datos]] y conectar con la experiencia vivida. [[sovereign-hive-titl-further-education-2026|El marco «Sovereign Hive» / Tutor-in-the-Loop de Herron]] trata la equidad de la IA generativa en la educación postobligatoria como una regulación atmosférica y no como una mera provisión de herramientas, y sitúa a quien educa en el centro del apoyo relacional y cognitivo que necesitan las personas adultas marginadas y [[neurodiversity|neurodivergentes]].
+- Crawford y Cowling sostienen que el efecto consecuente de la IA generativa en la educación superior no es el engaño, sino el desplazamiento social: un chatbot absorbe la pregunta que el estudiantado habría planteado a un compañero, a un tutor, a una persona bibliotecaria o a su asesoría ([[crawford-social-displacement-andragogy-2026|Crawford, 2026]]). Su andragogía relacional responde con cinco condiciones —confianza, compasión, sentirse tenido en cuenta, seguridad psicológica y mutualidad—, además de una consigna didáctica que pide al estudiantado comparar su propia respuesta, la de la IA y la retroalimentación de sus pares, y justificar cuál le ayudó.
 
 ## Conexiones con conceptos relacionados
 

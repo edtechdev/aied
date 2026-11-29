@@ -1,7 +1,7 @@
 ---
 title: Lernmotivation
 created: "2026-08-10T17:38:45-04:00"
-updated: "2026-11-19T12:54:50-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [motivation, self-determination-theory, student-engagement]
@@ -10,10 +10,14 @@ connected_faqs: [ai-anxiety-wellbeing, asynchronous-online-courses-ai]
 audience: [learners]
 confidence: high
 translation_of: concepts/motivation
-source_updated: "2026-11-16T09:20:00-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -53,7 +57,7 @@ Eine Metaanalyse von 42 Studien (56 Effektstärken, 6.059 Lernende) fand, dass G
 - **Unreflektierte Nutzung erodiert Motivation — stärker bei Männern.** Gedankenlose GenAI-Nutzung (Antworten ungeprüft akzeptieren) sagte niedrigere Motivation (β = −0.54) und niedrigere [[self-efficacy|Selbstwirksamkeit]] (β = −0.37) unter 487 Studierenden vorher, und der Motivationseffekt war bei männlichen Lernenden signifikant stärker, während der Selbstwirksamkeitseffekt bei weiblichen Lernenden stärker war ([[genai-thoughtless-use-self-directed-learning-2026|Zhao & Gu, 2026]]).
 - **Frustration zu beseitigen ist nicht gleich, Motivation zu erhalten.** Eine Drei-Arm-[[rct|RCT]] fand, dass ein gerüsteter Tutor und uneingeschränktes ChatGPT die Frustration gleichermaßen senkten (3,21 und 3,13 gegenüber 4,09), aber nur der gerüstete Tutor intrinsische Motivation erhöhte (2,82 gegenüber 2,42, p < .001); ChatGPT tat dies nicht (2,64, p = .076) ([[bassner-performance-learning-dissociation-ai-programming-2026|Bassner et al. (2026)]]).
 - **Gleiche Feedbackqualität bedeutet nicht gleiche Motivationswirkung.** Ein dreiarmiges RCT mit 312 Erstsemester-Schreibenden fand, dass KI-generiertes und Lehrkraft-Feedback überarbeitete Aufsätze im selben Maß verbesserten: d = 0.60 und 0.59, äquivalent innerhalb eines vorab festgelegten Bands von ±0.35 SD. Lehrkraft-Feedback steigerte dennoch die intrinsische Motivation stärker als KI-Feedback (5.16 vs 4.90, d = 0.31), und die wahrgenommene Verbundenheit mit der Quelle vermittelte diese Lücke (indirekt 0.25, 95% CI [0.12, 0.40]), wobei fast kein direkter Effekt übrig blieb ([[liu-ai-generated-teacher-feedback-writing-motivation-rct-2026|Liu et al. (2026)]]). Die Leistung lief über das Feedback-Engagement statt über Selbstwirksamkeit, deren indirekter Pfad nicht signifikant war. Wo die Bassner-Studie Autonomie von der Antwortbereitstellung trennte, hält diese die Outputqualität konstant und verortet den Motivationsunterschied darin, wem die lernende Person antwortet.
-- **Engagement-Häufigkeit, nicht vorgängige Kompetenz, sagte Motivation vorher.** In einer 12-wöchigen EFL-Studie mit 310 Lernenden war die Nutzungshäufigkeit der einzige signifikante Prädiktor für Motivation (β = 0,46, 20,4% der Varianz), und vorgängige Kompetenz und Angst wurden als nicht signifikant ausgeschlossen ([[mekheimer-motivation-ethics-trust-efl-2026|Mekheimer und Fageeh (2026)]]). Die Autoren lesen dies als demokratisierenden Effekt: Die Gewinne fielen denen zu, die die Werkzeuge nutzten, nicht denen, die am stärksten hereinkamen.
+- **Engagement-Häufigkeit, nicht vorgängige Kompetenz, sagte Motivation vorher.** In einer 12-wöchigen EFL-Studie mit 310 Lernenden war die Nutzungshäufigkeit der einzige signifikante Prädiktor für Motivation (β = 0,46, 20,4% der Varianz), und vorgängige Kompetenz und [[anxiety-and-stress|Angst]] wurden als nicht signifikant ausgeschlossen ([[mekheimer-motivation-ethics-trust-efl-2026|Mekheimer und Fageeh (2026)]]). Die Autoren lesen dies als demokratisierenden Effekt: Die Gewinne fielen denen zu, die die Werkzeuge nutzten, nicht denen, die am stärksten hereinkamen.
 
 Warum eine lesende Person nach KI greift, ist selbst eine messbare Variable: die AIR-Skala löst vier Motive für GenAI-unterstütztes Lesen auf — Task-oriented, Feel-good, Translation und Low-effort —, und nur Low-effort, KI zu nutzen, wenn man müde oder desengagiert ist, war negativ mit Bedarf an Kognition verwandt (r = −.18) ([[air-scale-motivations-ai-reading-2026|Brann, Etgar und Sidi (2026)]]).
 
@@ -82,6 +86,8 @@ Eine Nutzenwert-Intervention ist nicht gleichförmig vorteilhaft: eine gerüstet
 
 **Das Anstrengungsparadox und der Teufelskreis der Unterstützung.** [[zohar-bloom-inzlicht-against-frictionless-ai-2026|Zohar, Bloom und Inzlicht (2026)]] argumentieren, dass Motivation nicht einfach von KI geholfen oder behindert, sondern umverteilt wird: Menschen nehmen generell den Weg des geringsten Widerstands, suchen aber auch Anstrengung — das Anstrengungsparadox —, weil Anstrengung signalisiert, dass Handlungen zählen, und weil an Prozess statt an Produkt geknüpfte Belohnung die Neigung erhöht zu streben und durchzuhalten. Zwei Behauptungen folgen. Erstens ist die Anstrengung-Bedeutung-Beziehung ein umgekehrtes U, sodass das motivationale Ziel mäßige Reibung ist und das Risiko reibungsloser KI darin besteht, in zu wenig überzuschießen. Zweitens ein Teufelskreis: wenn KI Anstrengung in einer Domäne ersetzt, erodieren die motivationalen Vorteile von Anstrengung dort, was Nutzende abhängiger von KI macht, was Motivation weiter erodiert. Sie trennen zudem Ergänzung von Substitution nach Entwicklungsstadium — Lernende in früheren Stadien riskieren, die Erfahrungen zu umgehen, die Beharrlichkeit aufbauen, während jene mit etablierten Fähigkeiten KI nutzen können, um Zeit zu sparen ([[desirable-difficulties|wünschenswerte Schwierigkeiten]], [[self-efficacy|Selbstwirksamkeit]]).
 
+[[motivational-gain-trumping-cognitive-offloading-2026|Wang, Guo und Gong, 2026]] wägen beide Seiten dieses Kreislaufs gemeinsam ab und finden sie nahezu ausgeglichen: Wo KI-Nutzung die Lernmotivation der Studierenden erhöhte, verbesserte sich [[critical-thinking|kritisches Denken]], und wo sie zum Ersatz fürs Denken wurde, fiel kritisches Denken um etwa ebenso viel. Das macht den Motivationsgewinn zu einem echten Nutzen, den Abhängigkeit aufheben kann, statt zu einem Grund, bei Überabhängigkeit entspannter zu sein.
+
 **Die Literatur misst Motivation ohne eine Theorie von ihr.** Ein [[meta-analysis-systematic-review|Scoping Review]] von 156 Studien von 2003 bis 2025 fand, dass 133 (85.3%) von keiner spezifischen Motivationstheorie geleitet waren, die häufigste Variable eine generalisierte akademische Motivation war (n = 89), und 88 Studien (56.4%) aus einem nationalen Kontext kamen ([[ai-student-motivation-scoping-review-2026|Li et al., 2026]]).
 
 Motivation wirkt auch stromaufwärts der Technologiewahrnehmung, nicht nur neben ihr. In einer Stichprobe von 340 Physiklernenden sagte Nutzenwert wahrgenommene Nützlichkeit vorher (β = 0,43) und intrinsischer Wert die Einstellung (β = 0,20), während wahrgenommene Kosten die Nutzungsleichtigkeit (β = −0,16) und die Einstellung (β = −0,27) senkte, ohne einen direkten Pfad zur Intention ([[high-school-genai-acceptance-tam-physics-2026|Xue, Xu, Qi & Lu (2026)]]).
@@ -89,6 +95,8 @@ Motivation wirkt auch stromaufwärts der Technologiewahrnehmung, nicht nur neben
 **Motivationale Regulation ist das dünnste Konstrukt in dieser Literatur.** Über 39 Studien hinweg fanden [[pan-generative-ai-student-motivation-sdt-review-2026|Pan, Abuhassna und Jiang (2026)]] autonome Motivation in 2 Studien gemessen, identifizierte Regulation und kontrollierte Motivation in je 1, gegenüber 17 Studien, die psychologische Grundbedürfnisse maßen, und 10, die Engagement maßen. Die Autorinnen und Autoren nennen diese Lücke das zentrale Problem des Reviews, weil Regulation fragt, warum eine lernende Person motiviert ist, während Bedürfnisbefriedigung nur fragt, ob das Setting sie unterstützt hat.
 
 ## Verbindungen zu verwandten Konzepten
+
+**Zwei Überzeugungen, die zwischen Motivation und Handlung sitzen.** Die [[mindset|Denkweise]]-Forschung fragt, ob eine lernende Person Schwierigkeit als Information über die Strategie oder über sich selbst liest; die Evidenz aus der KI-Ära ist hier gemischt, wobei eine Befragung ein Growth Mindset als Puffer gegen Karrierebedrohung fand und eine andere gar keine Moderation. [[theory-of-planned-behavior|Die Theorie des geplanten Verhaltens]] ergänzt den Schritt, den die Motivationsforschung oft überspringt: Eine lernende Person kann das Ergebnis wollen und trotzdem nicht handeln, weil die Absicht auch davon abhängt, was Peers erwarten und ob die Handlung machbar erscheint.
 
 Motivation ist das Elternkonstrukt der [[self-determination-theory|Selbstbestimmungstheorie]], die die psychologischen Bedürfnisse (Autonomie, Kompetenz, Verbundenheit) spezifiziert, die intrinsische Motivation aufrechterhalten. Sie verbindet sich mit [[student-experience|dem Erleben der Studierenden]] als der Erlebnisschicht motivierten Engagements, mit [[student-engagement|studentischem Engagement]] als seiner messbaren Dimension, und mit [[affective-computing|Affective Computing]] für die emotionalen Mechanismen, die Motivation formen. Motivation verbindet sich auch mit [[cognitive-offloading|Überabhängigkeit]] (KI, die [[desirable-difficulties|produktives Ringen]] reduziert), [[self-regulated-learning|selbstreguliertem Lernen]] (motivierte Lernende regulieren sich selbst) und der [[teacher-role|Lehrkräftenschaft]] (Motivation gilt für Bildungsakteure ebenso wie für Studierende).
 

@@ -1,7 +1,7 @@
 ---
 title: La politique d'IA en éducation
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [academic-integrity, educational-development]
 ethics: [equity-in-ai-education, ethics]
@@ -12,10 +12,14 @@ confidence: high
 institutions: [governance, regulation]
 connected_resources: [campus-ai-framework, institutional-ai-readiness-pack, campus-ai-development, okstate-ai-oer-case-studies-doers-2026]
 translation_of: concepts/educational-policy-ai
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -96,6 +100,8 @@ L'écart de maturité a un second visage, visible du côté de l'enseignement. *
 
 Le versant étudiant de la régulation au niveau de la tâche est tout aussi façonné par la politique. Avec deux des trois évaluations placées dans une même catégorie d'usage ouvert, c'est tout de même le format d'évaluation qui a décidé de l'usage que les étudiants faisaient de l'IAG : les usages de rétroaction sont passés de 0% dans une présentation étayée à 66.7% dans un quiz à réaliser à la maison (**[[genai-use-changing-institutional-policy-physics-2026|Quince and Faulconer (2026)]]**).
 
+**L'IA se tient à la lisière de la politique d'évaluation.** [[yarwood-assessment-policy-power-cda-2026|Yarwood (2026)]] lit les politiques d'[[assessment|évaluation]] de cinq universités britanniques et constate que le langage propre à l'IA est largement absent des documents centraux. Là où il apparaît, il figure dans des orientations complémentaires et s'articule autour de la détection des manquements plutôt que d'un usage formatif — une position marginale que l'auteure traite comme un résultat en soi. L'implication pour la [[educational-policy-ai|politique]] est que repositionner l'IA comme outil [[formative-assessment|formatif]] exige que l'autorité et la responsabilité avancent ensemble. Déléguer les décisions sur l'IA à des universitaires pris individuellement, sans cadres correspondants, les laisse s'autogouverner à partir des orientations locales qu'ils parviennent à trouver.
+
 **La conception d'une politique au niveau de l'enseignant comme exercice d'alignement.** La régulation au niveau de la tâche a un pendant en matière de conception, en deçà du programme de cours. Le cas de conception de **[[mccorkle-aligned-genai-course-policy-2025|McCorkle (2025)]]** déduit les usages autorisés et interdits de l'IAG dans un cours de la question « qu'est-ce que j'évalue, précisément ? » — en inventoriant chaque tâche d'un projet, en rattachant chacune à un objectif d'apprentissage, en l'associant à une compétence émergente de la main-d'œuvre en matière d'IAG ([[career-development-and-readiness|développement professionnel et préparation]]), puis en décidant quelle préoccupation prime : le besoin d'évaluer la performance de l'étudiant ou la valeur de construire la compétence. La politique qui en résulte diffère d'une tâche à l'autre à l'intérieur d'un même projet — le choix des sujets et la sélection d'images sont autorisés, la rédaction d'objectifs d'apprentissage et la conception des diapositives ne le sont pas — avec [[framing-ai-use-for-students|la justification adressée directement aux étudiants]]. Le cas documente aussi pourquoi les interdictions générales échouent en pratique : les étudiants qui ne se considèrent pas comme malhonnêtes lisent une interdiction comme ne s'appliquant pas à eux, et la politique devient inéquitable ([[equity-in-ai-education|équité]]) lorsque les attentes restent implicites. Ce cas complète les niveaux de politique descendants présentés plus haut en montrant comment le *contenu* d'une politique peut être généré à partir de l'alignement sur l'[[assessment|évaluation]] au niveau du cours et du devoir.
 
 ### La politique d'évaluation : frontières, supervision et surfaces d'attaque
@@ -150,6 +156,9 @@ La coordination est la capacité de gouvernance la plus souvent absente. La comp
 ### Le déficit de politique dans la recherche sur l'IA × apprentissage socio-émotionnel
 
 Une [[meta-analysis-systematic-review|revue systématique]] de 65 articles à l'intersection de l'[[ai-education|IA]] et de l'[[social-emotional-learning|apprentissage socio-émotionnel]] (**[[policy-deficit-ai-sel-2026|Tran, Liu & Nguyen 2026]]**) documente un « déficit de politique » : près des trois quarts des études n'énoncent aucune implication politique, et celles qui le font manquent souvent de spécificité orientée vers les acteurs. La revue constate que l'[[student-engagement|engagement]] politique des études est corrélé au lieu de publication, ce qui reflète des incitations académiques qui récompensent la nouveauté technique plutôt que la [[governance|gouvernance]] et la [[regulation|réglementation]]. Elle propose un cadre en « questions en wh » (qui, quoi, pourquoi, quand/où, comment) et un passage de « l'implication-en-arrière-pensée » à « l'implication-comme-méthodologie » — traitant l'articulation politique comme une contrainte de conception de la recherche plutôt qu'un ajout a posteriori.
+
+- **Les stratégies nationales s'engagent sur la procédure, non sur la cultivation.** [[navarro-rubio-national-ai-strategies-critical-literacy-2026|Navarro-Rubio et Rumayor (2026)]] ont codé 43 stratégies nationales d'IA et ont trouvé la réflexivité à 25.2% de son maximum possible, contre 9.6% pour la cultivation, la créativité n'atteignant 1 sur 3 ou moins dans 95% des documents.
+- Dans la même enquête, les incitations des politiques nationales arrivaient en dernier parmi les moteurs d'adoption, à 9%, derrière les champions internes (71%), la formation du personnel (66%) et l'engagement de la direction (52%) ([[unesco-ai-higher-education-latin-america-caribbean-2026|Unesco, 2026]]).
 
 Le même déficit a un versant de demande. [[gillette-partnership-ethics-genai-higher-education-2026|Gillette et coll. (2026)]] apportent des preuves du côté de la demande issues d'une faculté suédoise de sciences sociales : 31% des participants à l'enquête et aux groupes de discussion ont soulevé la question éthique spontanément, la plupart souhaitaient davantage d'orientations institutionnelles, et les conséquences environnementales de l'IAG étaient totalement absentes des documents de politique.
 

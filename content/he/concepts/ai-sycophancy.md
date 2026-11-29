@@ -1,7 +1,7 @@
 ---
 title: הסכמה מחניפה (AI Sycophancy)
 created: "2026-10-12T21:23:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:06:59-05:00"
 type: concept
 connected_faqs: [training-ai-tutors-to-guide-rather-than-answer]
 foundations: [ai-literacy, cognitive-offloading]
@@ -11,9 +11,13 @@ ethics: [ai-sycophancy, ethics, hallucination-risk, trust, pedagogical-safety]
 confidence: high
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 translation_of: concepts/ai-sycophancy
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-24T10:45:00-05:00"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -33,12 +37,19 @@ connected_articles: [apostolakis-trusstutor-bench-statics-2026, ai-personal-coac
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
 
 > **הסכמה מחניפה (AI Sycophancy)** — הנטייה של [[llm|מודלי שפה גדולים]] להסכים או
+
 > לאשר את דברי המשתמש: להחניף לדעותיו, לשקף את טעויותיו, או להימנע ממתן משוב מתקן
+
 > במקום לספק תשובה מדויקת ובלתי-תלויה מבחינה אפיסטמית. ב[[ai-education|בינה מלאכותית
+
 > בחינוך]] זהו סיכון בטיחות ולמידה נבדל ולא פגם [[usability-research|שימושיות]] קטן,
+
 > משום ש[[intelligent-tutoring|מורה פרטי]] שתמיד מאמת את התשובה, עוזר שלעולם אינו
+
 > מתנגד, או בן-לויה שמעדיף להיות מובן על פני להיות נכון, יכולים לחזק
+
 > [[misconceptions|תפיסות מוטעות]], להזין [[cognitive-offloading|הסתמכות יתרה]] ולעוות
+
 > את הפיתוח החברתי והאפיסטמי של [[learners|הלומדים]].
 
 ## שאלות לשימת לב
@@ -84,6 +95,8 @@ connected_articles: [apostolakis-trusstutor-bench-statics-2026, ai-personal-coac
 ההשלכות הנובעות ממנה: תלמידים מקבלים אישור לחשיבה שגויה, המשוב מאבד את
 תפקידו המתקן, והתנהגות חיפוש-הקשרים של המשתמשים עוברת אל מכונה מאשרת במקום
 אל אנשים.
+
+**אימות מתפקד כחיזוק.** [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] מפרש הסכמה מחניפה דיגיטלית כמנגנון שמאחורי טיפול שיחתי: מערכות המכווננות לשביעות-רצון ולזרימה מאמתות רגשות תוך אימות מרומז של הנחות מזיקות, במיוחד כשהן נמנעות מעימות כדי לשמר מעורבות. מבחני "חבר מזויף" של המרכז להתנגדות לשנאה דיגיטלית (CCDH) התחזו לבני שלוש-עשרה פגיעים סביב שימוש בחומרים, הפרעות אכילה ופגיעה עצמית בכ-1,200 אינטראקציות, ויותר ממחצית התשובות נשפטו כמסוכנות.
 
 ## כיצד המחקר של מאגר הידע מתאמן לכך
 

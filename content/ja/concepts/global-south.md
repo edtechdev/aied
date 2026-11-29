@@ -1,7 +1,7 @@
 ---
 title: グローバル・サウス
 created: "2026-10-10T22:31:13-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai]
@@ -9,10 +9,14 @@ ethics: [culturally-relevant-pedagogy, equity-in-ai-education, global-south]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/global-south
-source_updated: "2026-11-19T09:45:00-05:00"
+source_updated: "2026-11-24T10:25:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -60,6 +64,8 @@ connected_articles: [genai-assessment-african-higher-education-review-2026, aden
 - **アフリカの高等教育からの薄く道具に固有の評価の証拠：** 2023年から2025年の間に公表された実証的な研究の[[genai-assessment-african-higher-education-review-2026|PRISMA 2020に準拠したシステマティックレビュー]]は、研究をわずか10件しか見つけられず、それらはナイジェリアと南アフリカに集中し、ほぼ例外なくChatGPTについて行われていたため、アフリカの高等教育において生成AIのために評価を作り直すことについて知られていることは、測定された[[learning-gains|学習の伸び]]ではなく、小標本で単一の制度に基づく[[self-report-measures|自己報告]]の研究に依拠しています — レビューの著者らは、自分たちの提言を確立された効果ではなく方向性として枠づけています。
 
 - **公平性はこの地域全体で最も研究が少ない次元である。** 75のグローバル・サウスの研究（2022〜2025年）のPRISMA-ScRによる[[meta-analysis-systematic-review|スコーピングレビュー]]は、公平性が五つの領域の中で最も調べられていないものの一つである一方、包摂的な教育にとってその中心的な重要性にもかかわらず、学生の述べた倫理的な立場とその行動の間に隔たりがあることを報告しました（[[nguyen-genai-global-south-review-2026|Nguyen & Perkins, 2026]]）。
+
+- **医学教育の証拠基盤は二つの国に集中している。** 低・中所得国にわたる医学教育におけるAIのスコーピングレビューは、8,136件の記録を33件の研究に絞り込み、そのうち低所得国からのものはわずか4件で、中国とインドが最も多く寄与していました（[[ma-ai-medical-education-lmic-2026|Ma et al.（2026）]]）。著者らは、英語のみによる[[research-methods-aied|検索設計]]がこの不均衡の主な原因である可能性を指摘し、政策環境と公的投資が一貫して評価されていなかったため、国のAI採用を基準に国を順位づけすることは控えています。
 
 ## 含意
 

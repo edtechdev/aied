@@ -8,12 +8,16 @@ technology: [generative-ai, simulation, intelligent-tutoring]
 audience: [instructors, learners, researchers]
 level: [higher ed]
 confidence: high
-updated: "2026-11-18T18:50:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 translation_of: "concepts/case-based-learning"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-19T13:45:26-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-07"
@@ -57,7 +61,7 @@ Fälle sind eine Brücke von abstraktem Wissen zu situiertem Urteil. Sie geben L
 
 Der Mechanismus ist nicht einfach „Beispiele aus der Praxis“. Ein Fall kann realistisch sein und trotzdem sehr wenig lehren, wenn die Diskussion Studierende nie auffordert zu unterscheiden, zu begründen oder zu vergleichen. Die stärkeren Designs nutzen Fälle, um vor der Erklärung einen Problemraum zu schaffen — das ist die Verbindung zu [[productive-failure|Productive Failure]]: Studierende versuchen sich an einem Fall, stoßen an die Grenzen ihres aktuellen Modells und erhalten dann Unterricht, der die Lücke adressiert. Kontrastierende Fälle schärfen dies weiter. Wenn sich zwei Fälle in einem relevanten Merkmal unterscheiden, können Lernende das Merkmal sehen statt der oberflächlichen Geschichte. Die vorliegende Studie eines dreiwöchigen GenAI-Kurses für 78 Lernende aus ethnischen Minderheiten in einem Vorbereitungskurs nutzte Modellierung durch die [[teacher-role|Lehrperson]] mit kontrastierenden Fällen, um Studierende vom effizienten Kopieren zur kritischen Ko-Kreation zu bewegen ([[scaffolding-critical-engagement-genai-minority-students|Wang et al., 2026]]). Das ist ein Fallvergleichsdesign, kein Test fallbasierten Lernens in Jura oder Betriebswirtschaft, aber es zeigt den Mechanismus in einem realen Klassenzimmer.
 
-Fälle tragen auch eine soziale Dimension. Eine Falldiskussion macht Denken öffentlich: Studierende schlagen Interpretationen vor, hören Alternativen und revidieren. Die Fragen der Lehrperson leisten die Arbeit, die ein Lehrbuch nicht leisten kann. Deshalb kann das Ersetzen eines Falls durch eine Zusammenfassung oder eine Vorlesung den Inhalt bewahren und dennoch das Lernen verlieren. Deshalb kann auch eine KI, die die Fragen des Falls für die Studierenden beantwortet, die Diskussion kurzschließen, selbst wenn ihre Antworten korrekt sind.
+Fälle tragen auch eine soziale Dimension. Eine Falldiskussion macht Denken öffentlich: Studierende schlagen Interpretationen vor, hören Alternativen und revidieren. Die Fragen der Lehrperson leisten die Arbeit, die ein Lehrbuch nicht leisten kann. Deshalb kann das Ersetzen eines Falls durch eine Zusammenfassung oder eine Vorlesung den Inhalt bewahren und dennoch das Lernen verlieren. Deshalb kann auch eine KI, die die Fragen des Falls für die Studierenden beantwortet, die Diskussion kurzschließen, selbst wenn ihre Antworten korrekt sind. Der Formatkontrast hat auch außerhalb von Fällen Belege: Eine Metaanalyse zur Ethiklehre fand, dass moralische Ergebnisse sich verbesserten, wenn die Vermittlung diskussionsbasiert war, und sich nicht bewegten, wenn sie ausschließlich als Vorlesung erfolgte ([[ethics-education-meta-analysis-moral-outcomes-2026|Basarkod et al., 2026]]).
 
 ## Was KI verändert
 

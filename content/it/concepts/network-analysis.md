@@ -1,16 +1,20 @@
 ---
 title: Analisi delle reti
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-08T14:09:36-05:00"
+updated: "2026-11-29T13:19:19-05:00"
 type: concept
 technology: [knowledge-graph, learning-analytics]
 confidence: high
 methods: [network-analysis, research-methods-aied]
 translation_of: "concepts/network-analysis"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-23T11:40:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -76,7 +80,8 @@ I metodi di rete sono utilizzati in tutta la base di evidenze della knowledge ba
 1. **Preferire i metodi di processo alle sole metriche di prodotto.** Per valutare se gli strumenti di IA supportano l'apprendimento, modellare come i discenti si impegnano effettivamente (recezione, dialogo, revisione) con metodi di sequenza/rete anziché affidarsi soltanto ai punteggi finali.
 2. **Usare l'ENA per confrontare la strutturazione cognitiva.** Quando ci si chiede come diversi discenti o modalità (umano vs. IA) strutturano il proprio ragionamento, l'ENA fornisce un confronto diretto e visivo delle reti di co-occorrenza — una tecnica adatta alla [[student-modeling|modellazione dello studente]] di come i discenti collegano le idee.
 3. **Validare la codifica automatica.** Con grandi dataset di log, la classificazione basata sugli [[llm|LLM]] è potente ma deve essere verificata rispetto alla codifica umana (riportando l'accordo tra valutatori) prima di interpretare la struttura della rete.
-4. **Progettare per la differenziazione.** L'analisi delle reti rivela spesso che lo *stesso* strumento di IA produce modelli di interazione diversi tra sottogruppi di discenti — informando un design adattivo anziché una valutazione uguale per tutti.
+4. **Trattare l'ambiente come un sistema.** [[learning-environments-as-systems|Gli ambienti di apprendimento come sistemi]] usa i metodi di rete per operazionalizzare l'immagine di parti e interazioni attraverso i livelli.
+5. **Progettare per la differenziazione.** L'analisi delle reti rivela spesso che lo *stesso* strumento di IA produce modelli di interazione diversi tra sottogruppi di discenti — informando un design adattivo anziché una valutazione uguale per tutti.
 
 ## Validazione ENA del dialogo collaborativo simulato
 

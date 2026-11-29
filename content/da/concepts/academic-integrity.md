@@ -10,11 +10,15 @@ confidence: high
 institutions: [educational-policy-ai, regulation]
 connected_resources: [code-viva, fpds-apps-and-resources, institutional-ai-readiness-pack, process-feedback, student-guide-to-ai, ai-infused-assignment-playbook, designing-university-assessment-ai-2027]
 translation_of: concepts/academic-integrity
-source_updated: "2026-11-24T18:30:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 translation_note: "*Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -34,6 +38,7 @@ connected_podcasts: [integrity-designed-not-enforced]
 ---
 
 *Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*
+
 > **Akademisk integritet** - den etiske ramme, der styrer ærligt akademisk arbejde i AI'ens tidsalder. Vidensbasen dokumenterer, hvordan begrebet er blevet omformuleret af [[generative-ai|generativ AI]]: fra et problem med at [[ai-detection|opdage uærligt output]] til et designproblem med at gøre ærligt arbejde synligt, verificerbart og værd at producere. [[research-methods-aied|Forskning]] i akademisk integritet på dette område har udviklet sig fra detektionsfokuserede tilgange mod grundlæggende redesign af evaluering, pædagogisk ledet styring og [[ai-literacy|at lære studerende at bruge AI godt]] snarere end blot at overvåge, om de gør det.
 
 ## Spørgsmål at overveje
@@ -153,6 +158,8 @@ En tredje vej ligger mellem detektion og redesign. [[akcapinar-ai-cheating-risk-
 At give studerende pennen producerer en strengere grænse end at påtvinge en. [[rodak-hire-ai-future-focused-literacy-2026|Rodak (2026)]] lod 72 studerende i tre sektioner af et obligatorisk skrivekursus i erhvervsøkonomi skrive kursets AI-politik sammen og derefter skrive en opgavebeskrivelse for en navngivet assistent. Hver liste udelukkede ikke-deklareret copy-paste, at lade assistenten løse opgaverne, og AI-opdigtede kilder, mens 81 % hyrede assistenten til øvelsesspørgsmål og korrekturlæsning. Linjerne læses som forfatterskab snarere end efterlevelse, og de forvandler "må jeg bruge AI" til "ligger det inden for jobbet."
 
 Integritetsindramning har også en adfærdsmæssig udbytte: [[habit-over-intention-genai-help-seeking-engineering-2026|Pao et al., 2026]] fandt bekymring for akademisk integritet som det eneste konstrukt, der reducerede filippinske ingeniørstudenters fortrængning af menneskelig hjælpssøgning af generativ AI, så en undervisende integritetsramme bevarer den menneskelige støtte, som et forbud efterlader uerørt.
+
+Skiftet koster underviserne tid: at bygge en enkelt bachelorenhed i IKT omkring korte ugentlige onlinequizzer, afleveringer i kladdeform og en mundtlig præsentation i uge 11 gav en betydelig stigning i undervisernes arbejdsbyrde. Forfatterne bag behandler stigningen som tilsigtet snarere end tilfældig, navngiver det pres, den lettede, som AI-træthed og læser trætheden som et symptom på et evalueringsdesign præget af høj indsats og output snarere end på værktøjerne ([[galea-ai-fatigue-compassionate-practice-2026|Galea, 2026]]).
 
 ## Forbindelser
 

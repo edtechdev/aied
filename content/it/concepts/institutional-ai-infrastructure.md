@@ -1,7 +1,7 @@
 ---
 title: Infrastruttura istituzionale per l'IA
 created: "2026-11-22T11:00:00-05:00"
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-11-29T13:23:43-05:00"
 type: concept
 connected_resources: [mindrouter, amplify-genai, canvas-mcp]
 technology: [llm, generative-ai, open-source, edtech-platform]
@@ -12,12 +12,16 @@ discipline: [information technology]
 confidence: high
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-22"
     agent: hermes-agent
 translation_of: concepts/institutional-ai-infrastructure
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-23T11:40:00-05:00"
 translation_note: "Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua."
 connected_concepts: [open-source, rag, privacy, governance, edtech-platform, llm, digital-divide, assessment, shadow-ai, critiques-of-ai-in-education]
 connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aimcai-continuous-assessment-infrastructure-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
@@ -104,7 +108,7 @@ Il riscontro sull'adozione è quello che i pianificatori di infrastruttura dovre
 
 [[mcnamara-aimcai-continuous-assessment-infrastructure-2026|AIM-CAI]] sostiene che l'evidenza necessaria per interpretare l'apprendimento esista già ma sia frammentata fra sistemi che non riescono a leggersi a vicenda. Il suo framework ha sei livelli funzionali, tre confini inferenziali che limitano ciò che un'istantanea può sostenere e sette requisiti di governance tra cui auditabilità, stima dell'incertezza e override umano. È un framework prima che una distribuzione, e gli autori lo dicono.
 
-[[lata-ferpa-compliant-local-llm-autograder|LaTA]] fornisce il caso più stretto: un modello locale di ragionamento che rimuove la domanda [[privacy|FERPA]] sull'invio del lavoro degli studenti a un fornitore piuttosto che gestirlo. Insieme suggeriscono che l'infrastruttura di valutazione non è una funzione di una piattaforma di apprendimento ma un problema separato con il proprio modello dei dati e le proprie modalità di fallimento.
+[[lata-ferpa-compliant-local-llm-autograder|LaTA]] fornisce il caso più stretto: un modello locale di ragionamento che rimuove la domanda [[privacy|FERPA]] sull'invio del lavoro degli studenti a un fornitore piuttosto che gestirlo. Insieme suggeriscono che l'infrastruttura di valutazione non è una funzione di una piattaforma di apprendimento ma un problema separato con il proprio modello dei dati e le proprie modalità di fallimento. Questo è il livello infrastrutturale degli [[learning-environments-as-systems|ambienti di apprendimento come sistemi]]: lo strato che decide se uno strumento a livello di corso possa davvero essere sostenuto.
 
 ## Costo, latenza e il problema della visibilità
 

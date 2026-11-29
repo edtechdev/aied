@@ -1,17 +1,21 @@
 ---
 title: "L'apprentissage tout au long de la vie"
 created: "2026-05-09T10:44:35-04:00"
-updated: "2026-11-15T11:59:25-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 pedagogy: [lifelong-learning, professional-training, scaffolding]
 technology: [adaptive-learning, generative-ai, intelligent-tutoring, llm, personalized-learning]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/lifelong-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -39,6 +43,8 @@ connected_articles: [ai-adult-learning-guidelines-dis2026, ai-guided-learning-au
 ## Introduction
 
 L'apprentissage tout au long de la vie désigne l'éducation continue tout au long de la vie — le renforcement des compétences, la reconversion, le [[educational-development|développement professionnel]] et l'apprentissage informel au-delà des diplômes formels. L'IA y est de plus en plus centrale, à la fois comme outil qui soutient les apprenants adultes et comme force qui transforme les compétences que les adultes doivent continuellement actualiser.
+
+La question de savoir si les adultes retiennent ce qu'ils apprennent est celle de la [[deskilling|déqualification]], posée à l'échelle d'une carrière.
 
 ## Comment l'apprentissage tout au long de la vie apparaît dans la recherche
 

@@ -10,11 +10,15 @@ audience: [instructors, faculty developers, learners]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/teacher-role
-source_updated: "2026-11-25T07:20:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -112,6 +116,8 @@ Viimeaikainen työ laajentaa orkestrointimetaforaa rikkaampiin roolikäsitteisty
 - **Fasilitoija, jonka tehtävä voidaan osittain delegoida.** [[kuhail-great-debaters-ai-facilitators-2026|Kuhail et al. (2026)]] panivat 32 STEM-opiskelijaa väittelemään ihmismoderaattorin, tekoälychatbotin (GPT-4, kehoitettu tiedekunnalta odotetulla käyttäytymisellä: neutraalius, yhtäläinen puheaika, lyhyet ohjeet, aiheessa pysyminen, jatkokysymykset, tilanteen rauhoittaminen) tai molempien vuorollaan alaisuudessa, eivätkä löytäneet merkitsevää eroa tehokkuudessa, nautinnossa, tyytyväisyydessä, hyödyllisyydessä tai uudelleenkäyttöaikomuksessa (t = 0,23-1,30, p = 0,198-0,818). Tekijät lukevat nollatuloksen [[human-ai-collaboration|ihmisen ja tekoälyn yhteistyön]] normalisoitumisena sääntösidonnaisessa keskustelussa, eivät samanarvoisuutena. Reitti uudelleenkäyttöön kuitenkin erosi: ihmismoderoinnissa tyytyväisyys ohjasi käyttöaikomusta, kun taas tekoälymoderoinnissa koettu hyödyllisyys ohjasi (0,806 vastaan 0,495), joten tekoälyn fasilitoima aktiviteetti säilyy osoitetulla hyödyllisyydellä eikä sillä, miten nautittavalta se tuntuu. Käytännön tulkinta on tekoälymoderointi skaalausapuna suurille tai vähäisellä henkilöstöllä toimiville kursseille ihmisen valvonnassa, kun tasa-arvo on vahvistamatta sarkasmin, epäsuoran kielen ja vähemmistöjen viestintätyylien osalta.
 - **Tarkoitusten asettaja, ei vain kompetenssien.** [[fagerlund-competency-agency-purposes-ai-education-2026|Fagerlund et al. (2026)]] haastattelivat 13 suomalaista opettajaa esiopetuksesta yhdeksännelle luokalle siitä, miksi opiskelijoiden pitäisi oppia tekoälystä ja tekoälyllä, ja lukivat heidän kertomuksiaan Biestan kvalifikaation, sosialisaation ja subjektifikaation kautta. Kvalifikaatio oli selkein ja konkreettisin tarkoitus, kattaen tekoälyn sekä oppimisen kohteena että välineenä; sosialisaatio ilmeni myönteisten tekoälyasenteiden viljelynä ja opiskelijoiden valmistamisena tekoälytaitoisiksi tuleviksi työntekijöiksi; subjektifikaatiota, itse määrättyä ja henkilökohtaisesti merkityksellistä sitoutumista, kannatettiin tärkeänä, mutta sen takana ei ollut konkreettisia opetusstrategioita, vaan se nojasi "keskustelemiseen ja pohtimiseen". Tekijät ehdottavat *tietoista tekoälytoimijuutta*, jossa subjektifikaatio on keskiössä ja kompetenssit sen perusta, mikä antaa opetusroolille tarkoituksen asettamisen velvollisuuden: tee "miksi" eksplisiittiseksi, jotta taidot saavat kontekstin sen sijaan, että ne seisoisivat päämäärinä itsessään, ja täydennä teknisiä viitekehyksiä, kuten [[tpack|teknologis-pedagoginen aineenosasisältöosaaminen]], jatkuvalla huomiolla koulutukselliseen tarkoitukseen.
 - **Käyttöönotto ei ole sama vipu kuin suoriutuminen.** Pohjois-Sumatralla 200 opettajan keskuudessa tekoälyn käytöllä ei ollut suoraa vaikutusta opettajan suoriutumiseen (β = 0,112, p = 0,087), kun taas organisatorinen kansalaiskäyttäytyminen välitti sen arvolla β = 0,370, joten juuri työkalun ympärillä tehtävä roolin ulkopuolinen, yhteistyöhön perustuva työ eikä itse työkalu muuntaa käytön suoriutumiseksi ([[ai-use-teacher-performance-north-sumatra-2026|Sherly et al. (2027)]]).
+
+Korvaaminen hylätään jokaisessa kysytyssä ryhmässä, ja se, mikä nähdään delegoitavana, on kapeaa. Aineistossa, joka koottiin 20 opettajan, opiskelijan ja koulutuksen kehittäjän joukosta, teknologia kehystettiin avuksi eikä korvaamiseksi: ainoa roolin osa, jonka osallistujat luovuttaisivat, on tiedon välittäminen, kun taas harkinnan, diagnosoinnin ja vastuuvelvollisuuden kuvattiin laajenevan eikä supistuvan ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). Kuvauksen jännite on sen sisäinen: samat osallistujat kuvasivat roolin kasvavaksi ja vaikeammin rajattavaksi, mikä ei sovi kumpaankaan, ei korvaamistarinaan eikä yksinkertaiseen laajentamistarinaan.
 
 Nämä roolit yhdistävät opettajan työn [[distributed-cognition|hajautettuun kognitioon]], [[situated-learning|sijoitettuun oppimiseen]], [[embodied-learning|kehollistuneeseen oppimiseen]] ja [[critical-pedagogy|kriittiseen pedagogiikkaan]] ja kehystävät opettajan tekoälyn [[sociocultural-learning|välittämän oppimisen]] suunnittelijaksi ja eettiseksi oppaaksi eikä pelkäksi käyttäjäksi.
 

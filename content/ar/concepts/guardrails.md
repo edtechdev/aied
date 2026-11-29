@@ -8,10 +8,14 @@ level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/guardrails
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -24,7 +28,7 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T12:46:38-05:00"
 connected_concepts: [pedagogical-safety, prompt-engineering, rag, human-in-the-loop-ai, llm-training-and-fine-tuning, reinforcement-learning, bias-mitigation, ai-sycophancy, scaffolding, socratic-method, hallucination-risk, cognitive-offloading, k-12, ethics, governance, intelligent-tutoring, misconceptions, trust, llm]
 connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-fidelity-career-2026, scaffolding-student-ai-dialogue-framework-2026, generative-ai-guardrails-harm-learning, eduzone-llm-safety-k12, eduguard-safe-rag-llm-tutor, paternalistic-filter-llm-history-education, singh-eduqwen-pedagogical-rl-2026, tact-pedagogically-adaptive-esl-tutoring, eduframetrap-llm-sycophancy-educational-safety, ai-tutor-authoring-promptdecipher, llm-unlearning-math-privacy, pedagogical-safety-rl, residencyrl-clinical-rl-training-2026, rule-integrated-llm-tutoring-primary-math-2026, instructional-governance-design-computing-education-2026, guardrails-ai-teaching-assistants-programming-2026, instruction-partners-ai-in-action-learning-tour-2026]
 ---
@@ -59,6 +63,8 @@ connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-f
 ### 1. الضوابط على مستوى المطالبات (نمط «تلزم التلميح لا الجواب»)
 
 يُظهر تصميم مدرّس GPT في [[generative-ai-guardrails-harm-learning|Bastani]] النمطَ التأسيسي: فالمطالبة تُوجّه النموذج إلى **إعطاء التلميحات لا الأجوبة**، وتُغذّى بـ**معلومات خاصة بالمشكلة من تأليف [[teacher-role|المعلّم]]** (الحلّ الصحيح، والأخطاء الشائعة، وتوجيه التغذية الراجعة) حتى تكون تلميحاته دقيقةً وقابلةً للفحص. وذو صلة: الحوار [[socratic-method|السقراطي]] ومتطلّبات [[scaffolding|السقالة]] خطوةً بخطوة التي تُجبر الطالب على التعبير قبل كشف المخرَج. وهذه استراتيجية في [[prompt-engineering|هندسة المطالبات]] تحفظ [[desirable-difficulties|الكفاح المُنتج]].
+
+وحدود هذه الطبقة معمارية لا على مستوى المطالبة: فالمدرّس الموجَّه بالمطالبة يظلّ رهن بردّ الفعل، ولا يحتفظ بأي حالة عن معرفة المتعلّم وأهدافه، ومرتبط بمهمة واحدة لا بمنهج. وتُلطّف الضوابط أضرار الاستخدام غير المنظّم، لكن الورقة تضع آثارها المقيسة على التعلّم قريبًا من الصفر، وتحدّد المكسب في بيئة مصمَّمة بدلًا من ذلك ([[khosravi-learning-with-ai-working-alongside-ai-2026|Khosravi, 2026]]).
 
 ### 2. التأسيس المعرفي (RAG)
 

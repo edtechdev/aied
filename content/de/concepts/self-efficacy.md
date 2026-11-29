@@ -1,7 +1,7 @@
 ---
 title: Selbstwirksamkeit
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-07T20:05:54-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [motivation, self-efficacy, self-regulated-learning]
@@ -10,10 +10,14 @@ connected_faqs: [ai-anxiety-wellbeing, study-with-ai]
 audience: [learners]
 confidence: high
 translation_of: concepts/self-efficacy
-source_updated: "2026-11-16T22:50:00-05:00"
+source_updated: "2026-11-27T09:55:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -25,6 +29,7 @@ ai_assist:
 connected_concepts: [learners, self-directed-learning, motivation, self-regulated-learning, student-experience, ai-literacy, agency, educational-robotics, self-report-measures, social-emotional-learning]
 connected_articles: [wang-ai-assisted-blended-teaching-crop-breeding-2026, ai-proof-learning-cognitive-offloading-2026, confident-but-absent-ai-use-absenteeism-2026, thoeni-ai-chatbots-higher-education-expectations-evidence-2026, genai-performance-vs-learning, ai-supported-ementoring-efl-preservice-2026, aigc-affordance-student-self-regulation-2026, oby-chatgpt-use-learning-framework-2026, ai-literacy-career-adaptability-business-2026, remind-robot-mediated-roleplay-antibullying-2026, teacher-education-ai-literacy-sdt-2026, social-robot-study-companions, hcap-human-centric-ai-pedagogy-framework-2026, student-dependency-on-ai-literacy-self-efficacy-2026, stamatoulis-genai-use-patterns-2026, ai-literacy-course-satisfaction-pbl-scale-2026, predicting-attrition-competitive-programming, genai-xr-architectural-design-education-2026, hu-psychological-predictors-continued-chatgpt-use-2026, suria-martinez-academic-self-efficacy-motor-disabilities-2026, niu-genai-children-creative-thinking-cognitive-development-review-2026, ai-speaking-practice-communicative-readiness-2026, faculty-ai-well-being-social-supports-2026, cen-self-efficacy-favorability-2026, jelson-students-chatgpt-essay-writing-2026, kim-overtrust-ai-literacy-2026, somny-ml-self-efficacy-interaction-traces-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, petricini-ai-literacy-communication-equity-2026, jarvie-jiving-llms-programming-self-efficacy-2026, chen-teacher-self-efficacy-ai-collaboration-review-2026]
 ---
+
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
 > **Selbstwirksamkeit** — die Überzeugung einer lernenden Person, fähig zu sein, eine Aufgabe erfolgreich auszuführen oder ein Ziel zu erreichen. Gestützt auf die sozialkognitive Theorie (Bandura) prägt Selbstwirksamkeit Motivation, Anstrengung, Beharrlichkeit und [[student-engagement|Engagement]] im Lernen. In [[ai-education|KI in der Bildung]] ist Selbstwirksamkeit in zweierlei Hinsicht bedeutsam: KI-Werkzeuge können Vertrauen und Autonomie der Lernenden aufbauen (etwa durch [[feedback|Feedback]] und [[scaffolding|Scaffolding]]), und die KI-Selbstwirksamkeit der Lernenden — ihr Vertrauen im Umgang mit KI-[[ai-technologies|Technologien]] — beeinflusst, wie wirksam sie sich mit KI einlassen, einschließlich wie KI-bezogenes Wissen in berufsrelevante Bereitschaft übersetzt.
@@ -61,6 +66,8 @@ Der Angstpfad, über den KI-gestützte Praxis mit Bereitschaft zusammenhängt, k
 - **Robotik und [[experiential-learning|praktisches Lernen]]:** [[remind-robot-mediated-roleplay-antibullying-2026|REMind]]s robotervermitteltes Rollenspiel baute die Selbstwirksamkeit von Kindern in der Intervention gegen Mobbing; Robotik und [[embodied-learning|verkörpertes Lernen]] bauen generell Vertrauen auf, indem sie Aufgaben in beobachtbaren Ergebnissen verankern.
 - **Kreative Selbstwirksamkeit bei Kindern:** [[niu-genai-children-creative-thinking-cognitive-development-review-2026|Niu et al. (2026)]] berichten, in einem [[meta-analysis-systematic-review|systematischen Scoping-Review]] von 22 Primärstudien zu generativer KI mit Kindern von 6 bis 15 Jahren, dass Zugewinne an kreativer Selbstwirksamkeit mit [[creativity|divergentem Denken]] und narrativer Kreativität clustern, meist über Text-zu-Bild-Werkzeuge, die die Barriere zwischen Idee und Artefakt senken. Sie bleiben kurz davor, Wirksamkeit zu behaupten: die Designs sind heterogen, der Review führte keine kritische Bewertung durch, und das Korpus ist nahezu still zu behinderten, schlecht vernetzten und unterversorgten Lernenden, sodass kreatives Vertrauen ein Ergebnis ist, das berichtet wird zu steigen, statt eines, das das Feld bestätigt hat.
 - **Selbstwirksamkeit von Lehrkräften:** Forschung zu [[teacher-ai-competency|KI-Kompetenz von Lehrkräften]] untersucht, wie [[educational-development|professionelle Entwicklung]] das Vertrauen von Lehrkräften im Umgang mit KI aufbaut, was Übernahme und Integration beeinflusst. [[ai-supported-ementoring-efl-preservice-2026|Ismael, Luo & Li (2026)]] fügen quasi-experimentelle Belege hinzu, dass ein KI-gestütztes E-Mentoring-Modell die Selbstwirksamkeit und emotionale Intelligenz angehender EFL-Lehrkräfte während des Praktikums hebt: die Experimentalgruppe gewann bei beiden Maßen erheblich mehr als die Kontrollen, mit einer großen Zwischengruppen-Effektstärke und Zugewinnen über alle Selbstwirksamkeits-Subdomänen —, und die Autoren schreiben sie Mentoring zu, das innerhalb strukturierter reflexiver Zyklen KI-vermittelt ist, statt der KI allein.
+
+- **Das Vertrauen von Lehrkräften in KI ist eine dynamische, kalibrierte Überzeugung.** Ein systematischer Review von 59 Studien ([[chen-teacher-self-efficacy-ai-collaboration-review-2026|Chen und Liu, 2026]]) fand kein validiertes Standardmaß für die KI-Selbstwirksamkeit von Lehrkräften und warnte, dass übersteigertes Selbstwirksamkeitsvertrauen eher [[cognitive-offloading|Überabhängigkeit]] von KI vorhersagt als bessere Zusammenarbeit.
 - **Feedback und Vertrauen:** [[ai-feedback-quality|KI-Feedback]] und [[intelligent-tutoring|Tutoring]] können Selbstwirksamkeit der Lernenden aufbauen, indem sie umsetzbares, unterstützendes Feedback liefern.
 - **Empowerment im KI-[[problem-solving|Problemlösen]]:** [[ai-literacy-course-satisfaction-pbl-scale-2026|Zhu und Kong (2026)]] finden, dass das Empowerment der Studierenden beim Nutzen von KI zum Problemlösen die Beziehung zwischen empfundener [[project-based-learning|projektbasiertem Lernen]] und Zufriedenheit mit einem KI-Kompetenz-Kurs mediiert. In ihrer SEM-Analyse von 1.027 Studierenden förderte PBL Bedingungen, die Studierende ermächtigten, KI zum Problemlösen zu nutzen, was wiederum die Kurszufriedenheit trieb — Beleg, dass das Aufbauen von Vertrauen und Fähigkeit der Studierenden mit KI ein zentraler Mechanismus wirksamer KI-Kompetenzbildung ist.
 
@@ -86,6 +93,8 @@ Selbstwirksamkeit verbindet sich mit [[motivation|Motivation]], [[self-regulated
 **Vertrauen schützt Lernende nicht davor, einem Werkzeug zu sehr zu vertrauen.** Unter 300 Universitätsstudierenden fanden [[kim-overtrust-ai-literacy-2026|Kim, Kim und Zhang (2026)]] akademische Selbstwirksamkeit mit [[trust-calibration|KI-Übervertrauen]] assoziiert (r = 0.230) und es in einem seriellen Mediationsmodell vorhersagend bei B = 0.3901 (95%-KI [0.2190, 0.5612]), was die Hypothese der Autorinnen und Autoren umkehrt. Die produktive Form von Vertrauen ist Vertrauen in das eigene Urteil, und genau das fehlt einem hohen Übervertrauenswert zufolge.
 
 - **Vertrauen erreicht Übernahme teilweise über Kompetenz.** [[isbulan-ai-self-efficacy-acceptance-literacy-2026|Uysal and Ergene (2026)]] testete eine Sequenz an 622 Studierenden in der Türkei. KI-Selbstwirksamkeit sagte die Akzeptanz von KI vorher (B = 0.43, R² = 0.29), und [[ai-literacy|KI-Kompetenz]] trug einen Teil dieses Zusammenhangs (indirektes B = 0.15, 95%-KI [0.12, 0.19]), ohne ihn ganz zu absorbieren. Vertrauen muss auch als Prädiktor der Nutzungsaufnahme veranschlagt werden, nicht nur der Fähigkeit. Das Design ist querschnittlich ohne demografische Kontrollen, sodass Richtung und mediierter Anteil Assoziationen statt Effekte sind.
+
+- **Unterstützung kann die Angst erhöhen, die sie senken soll.** Unter 1.012 chinesischen Studierenden fanden [[cao-writing-self-efficacy-ai-dependency-2026|Cao und Park (2026)]], dass emotionale Unterstützung durch die Lehrkraft bei geringer Schreib-Selbstwirksamkeit mit niedrigerer akademischer Angst verbunden war, bei hoher Selbstwirksamkeit jedoch mit höherer Angst, wobei der schützende indirekte Pfad zur KI-Abhängigkeit schwächer war, wo die Unterstützung hoch war.
 
 - **Nötig für Nützlichkeit, nicht bloß mit ihr korreliert.** [[chu-design-students-ai-agent-tam-ttf-2026|Chu und Liu (2026)]] stellten KI-Selbstwirksamkeit vor die beiden Akzeptanzüberzeugungen von 405 Design-Studierenden im Aufbaustudium und fanden sie als stärkste Antezedenz beider: β = 0.458 auf wahrgenommene Nützlichkeit und β = 0.394 auf [[technology-acceptance-model|wahrgenommene Leichtigkeit der Nutzung]]. Ihre Necessary-Condition-Analyse fügt eine stärkere Behauptungsform hinzu als der Pfad oben. Wirksamkeit war die einzige Bedingung, die als notwendig für wahrgenommene Nützlichkeit identifiziert wurde (d = 0.125, p = 0.015). Nützlichkeit bei 80 %, 90 % und 100 % ihrer Skala erforderte Wirksamkeit bei 10,0 %, 30,0 % und 50,0 %. Vertrauen sitzt damit als Untergrenze unter dem instrumentellen Urteil statt als einer von mehreren Beiträgen. Das Design ist querschnittlich und das Modell erklärt R² = 0.150 der Intention, sodass die Schwellen als innerhalb der Stichprobe zu behandeln sind.
 

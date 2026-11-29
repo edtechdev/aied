@@ -1,7 +1,7 @@
 ---
 title: Usability-Forschung
 created: "2026-08-24T02:15:00-04:00"
-updated: "2026-11-18T18:50:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 connected_faqs: [designing-educational-ai-software]
 research_method: [system development, user study, interviews]
@@ -9,10 +9,14 @@ page_kind: [evaluation]
 confidence: high
 methods: [usability-research]
 translation_of: concepts/usability-research
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -53,9 +57,9 @@ Usability- und UX-Forschung beantworten Fragen wie: Finden Studierende heraus, w
 
 - **Evaluation pädagogischer KI-Lernwerkzeuge.** [[rhaimi-productivemath-2025|ProductiveMath]], [[supplynet-visual-exploratory-learning|SupplyNet]] und [[anvil-ai-educational-animations|pädagogische Animationen]] werden auf Usability und UX hin bewertet.
 - **Mensch-Roboter- und [[conversational-ai|konversationelle KI]]-Interaktion.** [[icub-humanoid-storytelling-llm-hri-2025|Die Studie zum humanoiden Erzähler]] ist eine ausdrückliche Usability-Studie zu [[llm|Große Sprachmodelle]]-gestützter Interaktion; [[conversational-ai-agents-umbrella-review-2026|ein Überblicksreview zu konversationellen KI-Agenten]] benennt Usability und Interaktionsqualität als wiederkehrendes Thema.
-- **Design und Verfeinerung.** Usability-Befunde speisen iteratives Design (siehe [[design-thinking]] und [[learning-design|Lerndesign]]) und verbessern Werkzeuge vor oder neben Wirksamkeitstests.
+- **Design und Verfeinerung.** Usability-Befunde speisen iteratives Design (siehe [[design-thinking|Design-Thinking]] und [[learning-design|Lerndesign]]) und verbessern Werkzeuge vor oder neben Wirksamkeitstests.
 - **Ein Instrument über Kontexte hinweg, und die Decke, die es begrenzt.** [[mendonca-llm-feedback-perceived-usefulness-programming-2026|Mendonça et al. (2026)]] hielten Domäne, Aufgabe und Instrument konstant, während die Bildungsstufe variierte, sodass die Bewertungen von 144 Studierenden zu 893 Feedbackantworten und 237 Berichten Kontexte statt Disziplinen vergleichen — und allein die wahrgenommene Genauigkeit unterschied sich zwischen den Stufen. Die Studie benennt auch die Grenze dieser Art von Nutzungsevaluation: 72.2 bis 86.4 Prozent der Studierenden lagen im Mittel bei mindestens 4 von 5, und die Autoren stellen fest, dass ihre nicht-signifikanten Unterschiede keine Äquivalenz belegen, weil keine Marge vorab festgelegt wurde.
-- **Bewertendendesign als Teil des Befunds berichtet.** [[bespoke-industry-personalized-lecture-videos-2026|Puech et al. (2026)]] ließen 25 domänenpassende Expertinnen und Experten 92 neu erzeugte Vorlesungen an einer Rubrik beurteilen, die bei „der Qualität einer [[online-teaching-and-learning|Standard-MOOC-Vorlesung]]“ verankert war, und wiesen jedes Video einer einzelnen begutachtenden Person zu (k = 1), um das Panel über einen größeren Teil des Korpus zu verteilen, statt wiederholte Bewertungen zu erheben. Der Kompromiss wird modelliert statt verborgen: Ein Random-Intercept-Modell schreibt etwa 35 Prozent der Restvarianz der begutachtenden Person zu (ICC = 0.35), und die Intervalle sind nach begutachtenden Personen geclustert — so kann ein Expertinnen- und Expertenpanel „87 Prozent auf oder über der Schwelle“ mit einem ehrlichen Bereich berichten.
+- **Bewertendendesign als Teil des Befunds berichtet.** [[bespoke-industry-personalized-lecture-videos-2026|Puech et al. (2026)]] ließen 25 domänenpassende Expertinnen und Experten 92 neu erzeugte Vorlesungen an einer [[rubrics|Rubrik]] beurteilen, die bei „der Qualität einer [[online-teaching-and-learning|Standard-MOOC-Vorlesung]]“ verankert war, und wiesen jedes Video einer einzelnen begutachtenden Person zu (k = 1), um das Panel über einen größeren Teil des Korpus zu verteilen, statt wiederholte Bewertungen zu erheben. Der Kompromiss wird modelliert statt verborgen: Ein Random-Intercept-Modell schreibt etwa 35 Prozent der Restvarianz der begutachtenden Person zu (ICC = 0.35), und die Intervalle sind nach begutachtenden Personen geclustert — so kann ein Expertinnen- und Expertenpanel „87 Prozent auf oder über der Schwelle“ mit einem ehrlichen Bereich berichten.
 
 ## Verhältnis zu anderen Forschungsfamilien
 

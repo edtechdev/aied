@@ -1,7 +1,7 @@
 ---
 title: יעילות עצמית
 created: "2026-10-12T19:12:00-04:00"
-updated: "2026-11-23T12:15:00-05:00"
+updated: "2026-11-29T13:13:17-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [motivation, self-efficacy, self-regulated-learning]
@@ -10,10 +10,14 @@ connected_faqs: [ai-anxiety-wellbeing, study-with-ai]
 audience: [learners]
 confidence: high
 translation_of: concepts/self-efficacy
-source_updated: "2026-11-16T22:50:00-05:00"
+source_updated: "2026-11-27T09:55:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -29,6 +33,7 @@ ai_assist:
 connected_concepts: [learners, self-directed-learning, motivation, self-regulated-learning, student-experience, ai-literacy, agency, educational-robotics, self-report-measures, social-emotional-learning]
 connected_articles: [wang-ai-assisted-blended-teaching-crop-breeding-2026, ai-proof-learning-cognitive-offloading-2026, confident-but-absent-ai-use-absenteeism-2026, thoeni-ai-chatbots-higher-education-expectations-evidence-2026, genai-performance-vs-learning, ai-supported-ementoring-efl-preservice-2026, aigc-affordance-student-self-regulation-2026, oby-chatgpt-use-learning-framework-2026, ai-literacy-career-adaptability-business-2026, remind-robot-mediated-roleplay-antibullying-2026, teacher-education-ai-literacy-sdt-2026, social-robot-study-companions, hcap-human-centric-ai-pedagogy-framework-2026, student-dependency-on-ai-literacy-self-efficacy-2026, stamatoulis-genai-use-patterns-2026, ai-literacy-course-satisfaction-pbl-scale-2026, predicting-attrition-competitive-programming, genai-xr-architectural-design-education-2026, hu-psychological-predictors-continued-chatgpt-use-2026, suria-martinez-academic-self-efficacy-motor-disabilities-2026, niu-genai-children-creative-thinking-cognitive-development-review-2026, ai-speaking-practice-communicative-readiness-2026, faculty-ai-well-being-social-supports-2026, cen-self-efficacy-favorability-2026, jelson-students-chatgpt-essay-writing-2026, kim-overtrust-ai-literacy-2026, somny-ml-self-efficacy-interaction-traces-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, petricini-ai-literacy-communication-equity-2026, jarvie-jiving-llms-programming-self-efficacy-2026, chen-teacher-self-efficacy-ai-collaboration-review-2026]
 ---
+
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
 
 > **יעילות עצמית (Self-Efficacy)** — אמונתו של לומד ביכולתו לבצע משימה או להשיג מטרה בהצלחה. בעזרת תורה קוגניטיבית-חברתית (בנדורה), יעילות עצמית מעצבת מוטיבציה, מאמץ, התמדה, ומעורבות בלמידה ו[[student-engagement|מעורבות]]. ב[[ai-education|בינה מלאכותית בחינוך]], יעילות עצמית חשובה בשני אופנים: כלי בינה מלאכותית יכולים לבנות את הביטחון והאוטונומיה של הלומדים (למשל, על ידי מתן [[feedback|משוב]] ו[[scaffolding|פיגום]]), ויעילות העצמית של הלומדים בבינה מלאכותית — ביטחונם בשימוש בטכנולוגיות ה[[ai-technologies|טכנולוגיות]] של הבינה המלאכותית — משפיעה על יעילות המעורבות שלהם עם בינה מלאכותית, כולל על האופן שבו ידע הקשור לבינה מלאכותית מתורגם לכשירות רלוונטית לקריירה.
@@ -69,6 +74,8 @@ connected_articles: [wang-ai-assisted-blended-teaching-crop-breeding-2026, ai-pr
 
 - **ידע הגיע לכוונה דרך אמון, חרדה ויעילות עצמית.** במודל PLS-SEM של 526 סטודנטים לעיצוב, ידע AIGC נתפס היה משויך באופן חיובי לאמון, ליעילות עצמית ולכוונת שימוש ובאופן שלילי לחרדה, ואמון, חרדה ויעילות עצמית כל אחד נשא נתיב עקיף מובהק מידע לכוונה ([[wei-perceived-technological-dependence-genai-2026|Wei et al., 2026]]). החרדה ישבה על הנתיב ולא חסמה אותו.
 
+- **ביטחון המורה בבינה מלאכותית הוא אמונה דינמית ומכוילת.** סקירה שיטתית של 59 מחקרים ([[chen-teacher-self-efficacy-ai-collaboration-review-2026|Chen and Liu, 2026]]) לא מצאה מדד תקף ומקובל ליעילות עצמית של מורים בבינה מלאכותית, והזהירה שיעילות עצמית מוגזמת חוזה [[cognitive-offloading|הסתמכות יתר]] על בינה מלאכותית ולא שיתוף פעולה טוב יותר.
+
 - **"ביטחון נמוך בכתיבה מופיע כבקשה לעזרה."** הוא מופיע כבקשה לפרוזה. במחקר מאמרים מכשור, סולם היעילות העצמית בכתיבה חזה שלילית את סך השאילתות (**-0.258**, SE **0.075**, p < 0.001), והשיוך עבר דרך Translating (**-0.949**) ו-Reviewing (**-0.588**) ולא דרך Planning (**-0.204**) או האצלת המאמר כולו (**-0.016**). סטודנטים שפקפקו בכתיבתם ביקשו מהמודל להפיק ולתקן טקסט; הם לא שאלו אותו על מה לטעון. [[jelson-students-chatgpt-essay-writing-2026|יעילות עצמית חזה את ההסתמכות, וההסתמכות קיבלה צורה מסוימת]].
 
 **ביטחון אינו מגן על לומד מלהישען על כלי יותר מדי.** בקרב 300 סטודנטים אוניברסיטאיים, [[kim-overtrust-ai-literacy-2026|Kim, Kim and Zhang (2026)]] מצאו שיעילות עצמית אקדמית משויכת ל[[trust-calibration|יתר-אמון]] ב-AI (r = 0.230) וחוזה אותו ב-B = 0.3901 (רווח סמך 95% [0.2190, 0.5612]) במודל תיווך טורי, ובכך הופכים את השערת המחברים. הגרסה הפרודוקטיבית של ביטחון היא ביטחון בשיקול הדעת של האדם עצמו, וזה בדיוק מה שציון יתר-אמון גבוה אומר שחסר.
@@ -91,6 +98,8 @@ connected_articles: [wang-ai-assisted-blended-teaching-crop-breeding-2026, ai-pr
 - **שימוש ב-AI רכב עם ביטחון, אך ביטחון לא חזה נוכחות.** בסקר PLS-SEM של 291 סטודנטים פורטוגזים, שימוש כללי ב-AI היה משויך באופן חיובי ליעילות עצמית בלמידה עצמאית (β = 0.266, f² = 0.106). המבנה דוגם כמורכב formative מסדר שני של ארבעת מקורותיו של בנדורה — חוויית שליטה, חוויית עקיפה, שכנוע מילולי, ומצב רגשי. יעילות עצמית בתורה לא חזה היעדרות (β = −0.068, p = 0.276), למרות ששימוש ב-AI היה משויך בנפרד להיעדרות גבוהה יותר (β = 0.148, f² = 0.029). נתיב השימוש ב-AI → יעילות עצמית היה מובהק חזק יותר בקרב גברים מאשר נשים (β = 0.449 מול 0.159; Δβ = −0.289, p = 0.013), תחת אינבריאנטיות מדידה חלקית ([[confident-but-absent-ai-use-absenteeism-2026|Franco et al. (2026)]]).
 
 - **ביטחון לאחר פרוטוקול מובנה עקב אחר המבנה, לא אחר המינון.** ביטחון לאחר הפרוטוקול בפתרון בעיות דומות באופן עצמאי עמד בממוצע על 7.18 בסולם 1–10 (σ = 1.62, n = 217), כשהממוצעים המוסדיים נעים רק בין 6.86 ל-7.52 על פני ארבעה קמפוסים. הוא עקב אחר התועלת הנתפסת של הסבר הבינה המלאכותית (r_s = 0.37) ושל התרגול המשוכפל (r_s = 0.35), באופן חלש יותר אחר ביטחון קודם בבינה מלאכותית (r_s = 0.20), ולא אחר תדירות השימוש (r_s = 0.02, p = 0.749) או GPA עצמי-מדווח (r_s = 0.13, p = 0.064) ([[paul-pair-framework-genai-active-learning-physics-2026|Paul et al., 2026]]). זהו מסלול שליטה — קושי מחובר-מראש, ואז ניסיון עצמאי — ולא יותר זמן בכלי, הבחנה שהייתה חסרה בעמוד. המחקר לא מדד תוצאת למידה, ולכן הוא תוחם את מה שהסטודנטים האמינו.
+
+- **תמיכה יכולה להעלות את החרדה שהיא נועדה להוריד.** בקרב 1,012 סטודנטים סינים, [[cao-writing-self-efficacy-ai-dependency-2026|Cao and Park (2026)]] מצאו שתמיכה רגשית של המורה נקשרה לחרדה אקדמית נמוכה יותר ביעילות עצמית נמוכה בכתיבה אך לחרדה גבוהה יותר ביעילות עצמית גבוהה, כשהנתיב העקיף המגן לתלות ב-AI היה חלש יותר במקום שבו התמיכה הייתה גבוהה.
 
 - **משימות-עיצוב AI פתוחות ממיינות סטודנטים לפי ביטחון קיים.** [[zangari-student-created-ai-agents-codesigned-instruction-2026|Zangari et al. (2026)]] מצאו שהערכה-עצמית של ביצוע התאמה עם אקסטרוברציה (r = 0.262, p < 0.001) בקורס שבו 345 סטודנטים בנו כל אחד [[conversational-ai|סוכן-שיחה]] שילמד עמית, ושסטודנטיות דיווחו על הערכה-עצמית נמוכה משמעותית מעמיתיהן הגברים (Kruskal-Wallis H(2) = 9.87, p < .005). ההיסק לעיצוב שהמחברים מסקים: משימות-יצירתיות שיחתיות ופתוחות מעדיפות את הבטוחים-כבר, ולכן "משימות-עיצוב פתוחות צריכות לכלול פיגום-מספיק כדי לבנות הערכה-עצמית של ביצוע באופן שוויוני על-פני כל סוגי-האישיות" — זהירות שהקצאת-ארטיפקטים שנוצרו-על-ידי-סטודנטים יכולה להרחיב, לא לסגור, פערי-ביטחון אם הפיגום אינו מכוון.
 - **יעילות עצמית מקיימת אינטראקציה עם העדפת פורמט, לא רק עם תוצאות.** מחקר בתוך-נושא מאוזן (97 תלמידי כיתה ט'; תרגול מבוסס חונך מול תרגול מבוסס נייר, תואם-תוכן, של פרשנות ובניית גרפים) מצא שתרגול מבוסס חונך גבר על נייר בסך הכל (t(62.30) = 2.38, p = .020), ו—בניגוד לאינטואיציה — ביטחון עצמי בסיסי נמוך יותר חזה *רווחים גדולים יותר* בשני הפורמטים (t(98.40) = −2.14, p = .035). המבנה המעניין הוא אינטראקציה תלת-צדדית מובהקת של יעילות עצמית × נוחות × פורמט (t(99.84) = −2.58, p = .011): בקרב סטודנטים עם ביטחון עצמי נמוך, נוחות כלפי החונך חוזה רווחים גדולים יותר *בספציפית בתרגול מבוסס חונך*. אפס מערער להנחה שתרגול חונך הוא מעצים מוטיבציונית מעצמו: תרגול ITS לא שיפר באופן מובהק יעילות עצמית [[llm-training-and-fine-tuning|לאחר הדרכה]] מעל נייר — מיוחס להתערבות הקצרה (שתי ישיבות של ~40 דקות). האות המעשי: ביטחון עצמי בסיסי ונוחות טכנולוגית הם קלטים זולים וניתנים לפעולה להקצאת פורמט; תרגול חונך מנצל נוחות קיימת במקום ליצור אותה. ([[cen-self-efficacy-favorability-2026|Cen, 2026]])

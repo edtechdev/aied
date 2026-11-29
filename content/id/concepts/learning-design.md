@@ -11,11 +11,15 @@ level: [higher ed]
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library]
 translation_of: "concepts/learning-design"
-source_updated: "2026-11-28T16:25:00-05:00"
-updated: "2026-11-29T02:20:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_note: "*Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -93,6 +97,8 @@ Rangkaian MOOC tiga kursus menjadikan alur kerja perancang itu sendiri sebagai o
 Desain pembelajaran adalah tuas yang menentukan apakah AI menghasilkan [[learning-gains|perolehan belajar]] atau hanya kinerja yang digelembungkan AI. Bukti dalam basis pengetahuan ini konsisten tentang hal ini: **alat AI yang sama menghasilkan perolehan besar atau kerugian bersih bergantung pada bagaimana pengalaman belajar dirancang di sekitarnya.** [[instructional-guidance-genai-learning|Hou et al.]] menunjukkan bahwa kerangka prompting lima langkah yang berdasar teori pembelajaran secara signifikan memperbaiki hasil kognitif tingkat tinggi, sementara akses ke AI saja tidak; kerangka [[genai-mindtool-generative-learning|mindtool]] dan [[airis-cognitively-activated-ai-physics-2026|AIRIS]] mempertahankan kerja kognitif pembelajar sehingga perolehan yang bertahan lama (bukan efisiensi tugas) yang dihasilkan. Pilihan desain yang melindungi [[learning-gains|perolehan belajar]] - penopangan yang menuntut upaya siswa, [[formative-assessment|penilaian formatif]] dengan ukuran hasil tanpa bantuan, dan struktur pedagogis yang menjaga pembelajar sebagai agennya - mencerminkan temuan bidang ini (lihat [[learning-gains|perolehan belajar]]) bahwa AI adalah perolehan yang kuat ketika ia melatih dan kerugian ketika ia menjawab. Sebaliknya, pelajaran terintegrasi AI yang dirancang buruk jatuh ke dalam [[cognitive-offloading|jurang kinerja-pembelajaran]], di mana keberhasilan yang tampak menutupi ketiadaan pembelajaran.
 
 Di mana sebuah contoh ditempatkan terhadap upaya siswa adalah salah satu pilihan itu: [[worked-examples|contoh yang dikerjakan]] yang diletakkan sebelum upaya memberi struktur, sedangkan contoh yang sama yang disajikan sebagai kunci jawaban yang selalu tersedia justru menghapus latihan yang seharusnya mereka siapkan.
+
+Seberapa sering tuas desain benar-benar digunakan dapat diukur: tinjauan sistematis atas 71 studi empiris tentang chatbot pendidikan dari 2019 hingga 2023 menemukan 82% diterapkan tanpa menambatkan desainnya pada teori pendidikan atau pembelajaran formal. Itu menjadikan desain yang tidak berbasis sebagai sifat bidang yang diterapkan alih-alih produk yang terisolasi, dan itulah alasan untuk mengodekan pedagogi dalam alur kerja alih-alih menyerahkannya pada kebijaksanaan model ([[tan-learning-companion-critical-reasoning-2026|Tan, 2026]]).
 
 ## Panduan praktis bagi perancang dan pengembang
 

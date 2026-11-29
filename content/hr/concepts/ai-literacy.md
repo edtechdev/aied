@@ -1,7 +1,7 @@
 ---
 title: "Pismenost u području umjetne inteligencije"
 created: "2026-10-15T15:48:00-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 type: concept
 foundations: [academic-integrity, ai-education, ai-literacy, educational-development]
 technology: [generative-ai, llm]
@@ -11,10 +11,14 @@ connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence, faculty-ai-com
 confidence: high
 connected_resources: [education-agent-skills, eduprompts, mglearn, onmicro-ai, playlab, pressing-prompts, student-guide-to-ai, vibes-diy, fpds-apps-and-resources, okstate-ai-oer-case-studies-doers-2026, luddy-ai-teaching-gallery]
 translation_of: "concepts/ai-literacy"
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "*Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-15"
@@ -36,6 +40,7 @@ connected_articles: [age-tiered-ai-literacy-guidebooks-2026, ago-prompt-literacy
 connected_videos: [a-new-ai-literacy]
 connected_podcasts: [ai-literacy-output-versus-system, performance-illusion]
 ---
+
 *Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*
 
 > **Pismenost u području umjetne inteligencije (AI literacy)** — znanje, vještine i kritičke dispozicije potrebne za razumijevanje, procjenu i učinkovitu upotrebu umjetne inteligencije [[ai-technologies]] u obrazovnim kontekstima. Pismenost u području umjetne inteligencije obuhvaća temeljno razumijevanje načina na koji umjetna inteligencija funkcionira, praktičnu kompetentnost u upotrebi UI alata, kritičku [[ai-ed-evaluation|procjenu UI]] rezultata i etičku svijest o društvenim implikacijama umjetne inteligencije.
@@ -99,6 +104,8 @@ Verifikacija na razini discipline postavlja još višu letvu. [[vega-baudrit-gen
 **Skup dimenzija ovisi o tome koga se poučava.** [[feng-ai-literacy-psychological-dimensions-2026|Feng i Carolus (2026.)]] su iz 2642 zapisa izdvojili 58 studija o školskom obrazovanju i utvrdili tri konstrukta pod jednim imenom: šest dimenzija za nastavnike, osam za studente i skup usmjeren na odluke za administratore. Znanje i vještine o umjetnoj inteligenciji, etika i društvene implikacije, kompetencija za generativnu umjetnu inteligenciju te psihološka dimenzija zajedničke su svima trima. Psihološka se dimenzija dijeli na kognitivne elemente — rasuđivanje u 20 studija, [[metacognition|metakogniciju]] u 8, kognitivnu spremnost u 7 — i nekognitivne, sa stavovima u 16 studija, [[self-efficacy|samoučinkovitošću]] u 9, motivacijom u 9 i emocionalnom spremnošću u 6.
 
 **Nedavna moderirana medijacija daje tom razvojnom argumentu mehanizam.** [[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan, Fang i Zou]] anketirali su 421 studenta preddiplomskog studija i utvrdili da pismenost o [[feedback|povratnim informacijama]] nosi 71,98 % povezanosti između upotrebe GenAI-ja i samoprocijenjenog kritičkog razmišljanja, dok izravni put postaje neznatan nakon uvođenja medijatora. Reflektivno razmišljanje moderiralo je strukturu: pri visokoj refleksiji učinak je tekao gotovo isključivo kroz [[feedback-literacy|pismenost o povratnim informacijama]], a pri niskoj je refleksiji upotreba bila izravno povezana s kritičkim razmišljanjem — obrazac koji bi okvir zasnovan samo na vještinama pogrešno protumačio kao korist.
+
+Kalibracija ima i drugi objekt: ne samo koliko daleko vjerovati rezultatu, nego i što opravdava odsutnost dokaza. Presuda o novosti — „nisam pronašao prethodni rad koji iznosi taj argument; čini se novim“ — objedinjuje pretragu, usporedbu i zaključak iz nepronalaska, a to troje može zakazati neovisno, pa ista rečenica može biti dobro kalibrirana u pogledu pretrage, a loše kalibrirana u pogledu tvrdnje ([[bellingham-novelty-assessment-ai-literacy-2026|Bellingham i Alrofiai, 2026.]]). Disciplina koju izvode jest kalibracija tvrdnje — pretraži više ili tvrdi manje — što vještinu poticanja pretvara u prosudbu o tome što istraživanje iza odgovora može poduprijeti.
 
 ## Kako se razvija pismenost u području umjetne inteligencije
 

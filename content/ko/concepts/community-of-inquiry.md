@@ -1,7 +1,7 @@
 ---
 title: "탐구 공동체"
 created: "2026-08-23T15:30:00-04:00"
-updated: "2026-11-08T00:14:58-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [online-teaching-and-learning, pedagogy]
@@ -10,10 +10,14 @@ level: [higher ed]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/community-of-inquiry
-source_updated: "2026-11-07T14:45:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -21,6 +25,7 @@ ai_assist:
 connected_concepts: [online-teaching-and-learning, generative-ai, constructivist, pedagogy, critical-thinking, assessment, human-ai-collaboration, student-engagement, llm, ai-literacy, authentic-assessment, trust-calibration]
 connected_articles: [doo-genai-community-of-inquiry-scoping-review-2026, genai-social-annotation-epistemic-network-analysis-2026, reconceptualizing-community-inquiry-generative-ai, ai-communities-of-inquiry-2026, ai-online-education-engagement-satisfaction-2026, reflective-triangle-model-teacher-ai-2026, llm-facilitation-timing-online-discussions]
 ---
+
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
 > **탐구 공동체(CoI)**는 의미 있는 교육 경험을 **인지적 현존**, **사회적 현존**, **교수적 현존**의 역동적 상호작용으로 개념화하는 틀입니다. 컴퓨터 매개 및 온라인 학습 [[research-methods-aied|research]](Garrison, Anderson & Archer, 2000)에서 유래하여, [[online-teaching-and-learning|online and blended]] 탐구 기반 교육을 설계하고 평가하고 연구하는 데 가장 널리 사용되는 모형 중 하나가 되었습니다. [[generative-ai|생성형 AI]] 시대에 이 틀은 재개념화되고 있습니다. 기계가 생산한 담론이 진정한 현존을 모방할 수 있으므로, 현존들은 순수한 인간 활동이 아니라 인간–GenAI 집합체의 사회기술적 성취로 이해되어야 합니다.
@@ -47,7 +52,7 @@ CoI는 [[constructivist|구성주의]]와 듀이적 실용주의 전통에 뿌�
 
 ## 온라인 교수를 위한 틀로서의 CoI
 
-CoI는 [[online-teaching-and-learning|온라인 교수와 학습]]에서 유래했고 거기에 가장 강하게 연관되어 있습니다. 이것은 온라인 수업이 왜 작동하거나 실패하는지를 *진단*하기 위한 어휘를 제공합니다. 비동기 수업의 낮은 [[student-engagement|engagement]]와 고립은 대개 사회적·교수적 현존의 실패이며, 표면적 토론은 종종 약한 인지적 현존을 반영합니다. 이것이 CoI를 온라인 매체가 만들어내는 바로 그 조건들을 위한 실천적 설계 렌즈로 만듭니다. 물리적 공동 현존의 제거, 의도적인 공동체 형성의 필요, 대면 접촉을 대체하는 토론의 구조화입니다. [[generative-ai|생성형 AI]] 시대에, CoI는 또한 온라인 교사들이 가장 어려운 새 질문들에 맞서는 곳입니다. [[llm|대규모 언어 모델]] 에이전트가 게시하고, 중재하고, 응답할 때 누가 "현존"하는 것이며, 기계 생성 담론이 현존들을 모방할 수 있을 때 세 현존을 어떻게 의미 있게 유지하는가가 그것입니다. 따라서 지식 기반의 온라인 교수 페이지는 탐구 공동체를 권장 실천의 사회적 현존과 공동체 형성 줄기의 핵심 틀로 다룹니다.
+CoI는 [[online-teaching-and-learning|온라인 교수와 학습]]에서 유래했고 거기에 가장 강하게 연관되어 있습니다. 이것은 온라인 수업이 왜 작동하거나 실패하는지를 *진단*하기 위한 어휘를 제공합니다. 비동기 수업의 낮은 [[student-engagement|참여]]와 고립은 대개 사회적·교수적 현존의 실패이며, 표면적 토론은 종종 약한 인지적 현존을 반영합니다. 이것이 CoI를 온라인 매체가 만들어내는 바로 그 조건들을 위한 실천적 설계 렌즈로 만듭니다. 물리적 공동 현존의 제거, 의도적인 공동체 형성의 필요, 대면 접촉을 대체하는 토론의 구조화입니다. [[generative-ai|생성형 AI]] 시대에, CoI는 또한 온라인 교사들이 가장 어려운 새 질문들에 맞서는 곳입니다. [[llm|대규모 언어 모델]] 에이전트가 게시하고, 중재하고, 응답할 때 누가 "현존"하는 것이며, 기계 생성 담론이 현존들을 모방할 수 있을 때 세 현존을 어떻게 의미 있게 유지하는가가 그것입니다. 따라서 탐구 공동체는 권장 실천의 사회적 현존과 공동체 형성 줄기의 핵심 틀입니다.
 
 ## 생성 AI 압력 아래의 CoI
 
@@ -70,8 +75,8 @@ GenAI는 현존의 지표들이 주로 인간 학습자와 [[teacher-role|instru
 ## 실천적 함의
 
 - GenAI 관여와 탐구 질 사이의 관계는 **인간의 책임에 조건적**이며 선형적이지 않습니다. 책임이 강할 때 높거나 낮은 GenAI 관여로도 강한 현존이 발생할 수 있고, 책임이 약할 때 둘 중 어느 쪽으로도 약한 현존이 발생합니다.
-- 탐구의 [[assessment|평가]]는 정제된 최종 산출물에서 **과정에 민감한 증거** — [[prompt-engineering|prompting]]과 수정의 흔적, 공개와 귀속 실천, 검증의 움직임, 상호작용 로그 — 로 옮겨가야 합니다. 이것은 지식 기반의 [[authentic-assessment|authentic]], [[process-oriented-assessment|process-revealing]] 평가로의 더 넓은 이동과 탐지 기반 대응으로부터의 이탈과 일치합니다.
-- 교수법적으로, 학습자들은 종종 GenAI 조건 아래 진정한 탐구를 유지하기 위해 명시적인 훈련(예: 각본화된 역할과 GenAI 의사 결정 지점을 동반한 [[simulation|simulation-based]] 연습)이 필요하며 — 교사는 생성된 산출물을 심문하는 방법을 모델링해야 하며, 이것은 [[ai-literacy|AI 리터러시]], [[critical-thinking|critical appraisal]], 보정된 [[trust-calibration|trust]]를 구축하는 데 달려 있습니다.
+- 탐구의 [[assessment|평가]]는 정제된 최종 산출물에서 **과정에 민감한 증거** — [[prompt-engineering|프롬프트 작성]]과 수정의 흔적, 공개와 귀속 실천, 검증의 움직임, 상호작용 로그 — 로 옮겨가야 합니다. 이것은 지식 기반의 [[authentic-assessment|실제적 평가]], [[process-oriented-assessment|과정 중심]] 평가로의 더 넓은 이동과 탐지 기반 대응으로부터의 이탈과 일치합니다.
+- 교수법적으로, 학습자들은 종종 GenAI 조건 아래 진정한 탐구를 유지하기 위해 명시적인 훈련(예: 각본화된 역할과 GenAI 의사 결정 지점을 동반한 [[simulation|모의]] 연습)이 필요하며 — 교사는 생성된 산출물을 심문하는 방법을 모델링해야 하며, 이것은 [[ai-literacy|AI 리터러시]], [[critical-thinking|비판적 사고]], 보정된 [[trust-calibration|신뢰]]를 구축하는 데 달려 있습니다.
 
 ## 흔한 오해
 

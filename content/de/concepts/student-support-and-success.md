@@ -1,7 +1,7 @@
 ---
 title: Unterstützung und Erfolg von Studierenden
 created: "2026-10-01T20:31:35-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [ai-education, human-ai-collaboration]
 pedagogy: [help-seeking, student-experience, student-engagement]
@@ -16,6 +16,10 @@ confidence: high
 connected_faqs: [ai-agents-support-students-instructors, institutional-ai-policy]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -25,7 +29,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 translation_of: concepts/student-support-and-success
-source_updated: "2026-11-19T10:16:37-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 connected_concepts: [higher-ed, student-experience, learning-gains, learning-analytics, student-modeling, knowledge-tracing, recommender-systems-and-learning-paths, help-seeking, well-being, career-development-and-readiness, administrator, stakeholders, change-management, governance, educational-policy-ai, equity-in-ai-education, privacy, human-in-the-loop-ai, rct]
 connected_articles: [cefa-ai-learner-support-review-2026, mata-sustaining-ai-enabled-student-support-2026, chatbot-outreach-course-performance-2026, lopez-pernas-llm-appropriate-student-support-2026, sc2r-counterfactual-recourse-educational-2026, fairness-theatre-early-warning-systems-2026, at-risk-students-ml-prediction, predicting-attrition-competitive-programming, villegas-ch-federated-explainable-learning-analytics-2026, precision-education-student-digital-twins-2026, learning-analytics-to-educational-interventions-2026, course-specific-rag-help-seeking-higher-ed-2026, virtual-tutoring-computer-assisted-learning-takeup-2026, najem-behavioral-clustering-adaptive-learning-recommendation-2026, trace-course-grade-prediction-2026, zhang-ml-student-progress-programming-2026, ai-higher-ed-service-delivery-systematic-review-2026, sposato-ai-educational-leadership-taxonomy-2025, students-at-stake-ai-deployment-risks-2026, ai-campus-wellbeing-tools, shastry-gray-empathy-offloading-2026, coursegraph-cs-course-comparison-2026, credentials-carry-evidence-ai-agents-2026, akcapinar-ai-cheating-risk-lms-prediction-2026, rienties-institutional-ai-assistant-co-design-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, ai-conversational-interfaces-information-seeking-2026]
@@ -99,15 +103,19 @@ Unterstützungssysteme handeln an Studierenden, was ihre Fehlermodi von denen ei
 
 Dauerhaftigkeit ist in dieser Literatur eine organisationelle Eigenschaft, keine technische. Das CSUN-Programm überlebte vier Jahre, weil der Kanal zentral besessen war, gemeinsam überwacht vom Office of Undergraduate Studies und dem Office of the Registrar, und von einer einzelnen Kommunikationsspezialistin für eine konsistente Stimme geschrieben. Sein Targeting zerfiel aus einem ebenso organisationellen Grund: weil Studierendendaten nicht zentralisiert waren, erforderte eine Finanzhilfe-Erinnerung, dass ein Büro Nicht-Einreichende identifizierte und ein anderes die Teilmenge weitergab, und diese Reibung war belastend genug, dass gezielte Kampagnen von 36% aller Kampagnen in AY2018-19 auf 6% bis AY2022-23 fielen. Wo die Arbeit sitzt, wer die Daten besitzt, und ob einheitenübergreifende Koordination nachhaltig ist, entscheiden, was ein Unterstützungssystem tatsächlich tun kann —, weshalb diese Seite [[change-management|Change-Management]], [[governance|KI-Governance]] und [[educational-policy-ai|Bildungspolitik zur KI]] als Facetten trägt statt Einsatz als IT-Entscheidung zu behandeln.
 
+Automatisierte Verfügbarkeit ist keine Fürsorge: Not, Behinderung und Härtefälle brauchen Interpretation, Eskalation und jemanden, der für die Antwort rechenschaftspflichtig ist (Zagami, 2026). Das macht einen benannten Eskalationsweg – und eine Person, die dafür zur Rechenschaft gezogen werden kann – zu einem Teil der institutionellen Bedingungen statt zu einem Rückfall für den Fall, dass das System versagt ([[zagami-connection-requires-refusal-2026|Zagami, 2026]]).
+
 ## Verbindungen zu verwandten Konzepten
 
-Studierendenunterstützung verbindet sich mit [[student-experience|Erleben der Studierenden]] als studierendenzugewandtem Pendant — dieselben Technologien gesehen von der Seite der Studierenden statt der Einrichtung —, und mit [[help-seeking|Hilfesuche]] für den Mechanismus, durch den Studierende, die Unterstützung brauchen, sie tatsächlich erhalten; Ansprache und kursspezifische Assistentinnen sind beides Versuche, die Kosten des Fragens zu senken. [[learning-analytics|Learning Analytics]] besitzt die Vorhersage, die Zuteilung speist, [[student-modeling|Modellierung von Lernenden]] und [[knowledge-tracing|Knowledge Tracing]] die Modelle darunter, und [[recommender-systems-and-learning-paths|Empfehlungssysteme und Lernpfade]] die Empfehlungsschicht. Sie verbindet sich mit [[well-being|Wohlbefinden]] über Campus-Systeme für psychische Gesundheit und Prävention, mit [[career-development-and-readiness|Berufsvorbereitung und Berufsfähigkeit]] als dem Ergebnis, das auf Abschluss folgt, mit [[equity-in-ai-education|Gerechtigkeit in der KI-Bildung]] und [[privacy|Datenschutz]] über die Risiken, auf Werte hin zu handeln, und mit [[administrator|Administration]], [[stakeholders|Akteuren in der KI-Bildung]] und [[change-management|Change-Management]] als den Rollen und Prozessen, die entscheiden, ob irgendetwas davon aufrechterhalten wird. [[learning-gains|Lernzuwächse]] ist der benachbarte Messknoten: die Ergebnisse dieser Seite sind administrativ statt instruktional, und die beiden bewegen sich nicht zusammen.
+Studierendenunterstützung verbindet sich mit [[student-experience|Erleben der Studierenden]] als studierendenzugewandtem Pendant — dieselben Technologien gesehen von der Seite der Studierenden statt der Einrichtung —, und mit [[help-seeking|Hilfesuche]] für den Mechanismus, durch den Studierende, die Unterstützung brauchen, sie tatsächlich erhalten; Ansprache und kursspezifische Assistentinnen sind beides Versuche, die Kosten des Fragens zu senken. [[learning-analytics|Learning Analytics]] besitzt die Vorhersage, die Zuteilung speist, [[student-modeling|Modellierung von Lernenden]] und [[knowledge-tracing|Knowledge Tracing]] die Modelle darunter, und [[recommender-systems-and-learning-paths|Empfehlungssysteme und Lernpfade]] die Empfehlungsschicht. Sie verbindet sich mit [[well-being|Wohlbefinden]] über Campus-Systeme für psychische Gesundheit und Prävention, mit [[career-development-and-readiness|Berufsvorbereitung und Berufsfähigkeit]] als dem Ergebnis, das auf Abschluss folgt, mit [[equity-in-ai-education|Gerechtigkeit in der KI-Bildung]] und [[privacy|Datenschutz]] über die Risiken, auf Werte hin zu handeln, und mit [[administrator|Administration]], [[stakeholders|Akteuren in der KI-Bildung]] und [[change-management|Change-Management]] als den Rollen und Prozessen, die entscheiden, ob irgendetwas davon aufrechterhalten wird. Außerdem verbindet sie sich mit [[belonging|Zugehörigkeit]], dem Ergebnis, das die meiste Unterstützungsarbeit zu erzeugen versucht, und mit [[pedagogical-safety|psychologischer Sicherheit]] als der Bedingung, unter der Studierende überhaupt zugeben, dass sie Hilfe brauchen.
+
+[[learning-gains|Lernzuwächse]] ist der benachbarte Messknoten: seine Ergebnisse sind administrativ statt instruktional, und die beiden bewegen sich nicht zusammen.
 
 ## Verbreitete Fehlvorstellungen
 
 **„Vorherzusagen, welche Studierenden Schwierigkeiten haben werden, ist die Intervention.“** Vorhersage ist der Input für Unterstützung und ist nicht Unterstützung. Der Korpus trennt beides bewusst: Eine Erinnerung zur Anmeldung und ein Bleibeprogramm sind verschiedene Interventionen mit verschiedener Evidenz, und die Forschung legt nahe, dass das eine das andere nicht kauft. Ein Frühwarn-Dashboard, das in einem Score endet, hat Messung hinzugefügt, ohne Hilfe hinzuzufügen.
 
-**„Ein Bleibeprogramm, das die Persistenz erhöht hat, beweist, dass die KI funktioniert hat.“** Es beweist, dass das Programm es getan hat, und die KI-Schicht muss getrennt von der Weitervermittlung bewertet werden, die sie auslöst. Eine vierjährige randomisierte Studie zu CSUNny, einem nicht-generativen Textnachrichten-Chatbot an der California State University, Northridge, begleitete **zwei Bachelor-Kohorten (N = 8.708)** über **acht Semester** mit **jährlichen Opt-out-Raten, die nie 4% überstiegen** — ein starkes Aufnahmeergebnis zum *Messaging* und kein Beleg dafür, dass ein generatives oder prädiktives System dasselbe erreichen würde.
+**„Ein Bleibeprogramm, das die Persistenz erhöht hat, beweist, dass die KI funktioniert hat.“** Es beweist, dass das Programm es getan hat, und die KI-Schicht muss getrennt von der Weitervermittlung bewertet werden, die sie auslöst. Die CSUNny-Studie zeigt die Grenze unmittelbar: eine Opt-out-Rate unter 4% über acht Semester ist ein Ergebnis über *Messaging* und kein Beleg dafür, dass ein generatives oder prädiktives System dasselbe erreichen würde.
 
 **„Die Ergebnisleiter fällt zusammen: Engagement ist Retention.“** Jede Sprosse misst etwas anderes — Einwilligen, Antworten, Verbleiben, Abschließen —, und ein Programm kann die unteren Sprossen bewegen, während die oberen flach bleiben. Den Anteil der Antwortenden als Erfolg zu berichten, begeht genau diese Substitution.
 

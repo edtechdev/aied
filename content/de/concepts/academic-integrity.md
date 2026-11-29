@@ -1,7 +1,7 @@
 ---
 title: Akademische Integrität
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 connected_faqs: [writing-instruction-ai-best-practices, should-we-use-ai-detectors, redesign-assessment-ai-era, reduce-ai-cheating, addressing-common-misconceptions-ai-education, course-ai-policy, verify-ai-output, group-work-ai, asynchronous-online-courses-ai]
 type: concept
 foundations: [ai-literacy]
@@ -11,10 +11,14 @@ confidence: high
 institutions: [educational-policy-ai, regulation]
 connected_resources: [code-viva, fpds-apps-and-resources, institutional-ai-readiness-pack, process-feedback, student-guide-to-ai, ai-infused-assignment-playbook, designing-university-assessment-ai-2027]
 translation_of: concepts/academic-integrity
-source_updated: "2026-11-24T18:30:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -162,6 +166,8 @@ Ein dritter Weg sitzt zwischen Detektion und Neugestaltung. [[akcapinar-ai-cheat
 Studierenden den Stift zu geben erzeugt eine strengere Grenze als ihnen eine aufzuerlegen. [[rodak-hire-ai-future-focused-literacy-2026|Rodak (2026)]] ließ 72 Studierende in drei Abschnitten eines Pflichtkurses für betriebswirtschaftliches Schreiben im Grundstudium die KI-Richtlinie des Kurses mitverfassen und dann einen Leistungsumfang für einen benannten Assistenten schreiben. Jede Liste schloss nicht offengelegtes Kopieren und Einfügen, das Erledigen von Aufgaben durch den Assistenten und KI-erfundene Quellen aus, während 81% den Assistenten für Übungsfragen und Korrekturlesen anheuerten. Die Linien lesen sich als Urheberschaft statt als Compliance, und sie verwandeln „Darf ich KI nutzen" in „Ist das innerhalb der Aufgabe".
 
 Auch das Integritätsframing hat eine Verhaltensdividende: [[habit-over-intention-genai-help-seeking-engineering-2026|Pao et al. (2026)]] fanden, dass die Sorge um akademische Integrität das einzige Konstrukt war, das die Verdrängung menschlicher Hilfesuche durch generative KI bei philippinischen Ingenieurstudierenden reduzierte — ein bildendes Integritätsrahmenwerk bewahrt also die menschliche Unterstützung, die ein Verbot unberührt lässt.
+
+Die Verschiebung kostet Lehrende Zeit: Der Umbau einer grundständigen ICT-Einheit um kurze wöchentliche Online-Quiz, Entwurfseinreichungen und eine mündliche Präsentation in Woche 11 erzeugte einen erheblichen Anstieg der Arbeitslast der Lehrenden. Die Autorinnen und Autoren der Studie behandeln diesen Anstieg als beabsichtigt statt als Nebeneffekt, benennen den Druck, den er linderte, als KI-Müdigkeit, und lesen die Müdigkeit als Symptom eines Assessments mit hohen Einsätzen und Output-Orientierung statt der Werkzeuge ([[galea-ai-fatigue-compassionate-practice-2026|Galea, 2026]]).
 
 ## Verbindungen
 

@@ -6,11 +6,15 @@ technology: [ai-technologies, learning-analytics, multimodal, visualization]
 confidence: medium
 created: "2026-10-14T22:40:00-04:00"
 translation_of: concepts/visualization
-updated: "2026-11-22T11:00:00-05:00"
-source_updated: "2026-11-16T05:34:55-05:00"
+updated: "2026-11-29T13:30:34-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -64,7 +68,7 @@ L'etica e l'affidabilità temperano l'entusiasmo per il contenuto visivo generat
 
 ## Strumenti per slide, comic e viste multiple nella pratica
 
-I sistemi pratici applicano questi principi su larga scala. AISSA combina la punteggio a [[rubrics|rubriche]] basato su LLM con dashboard di learning analytics per erogare feedback automatizzato e iterativo sulle slide delle presentazioni degli studenti, processando 90 presentazioni in 1–3 minuti ciascuna a un costo di centesimi per valutazione con un'elevata [[usability-research|usabilità]] percepita — mentre gli studenti applicavano il feedback in modo selettivo, a volte ignorando raccomandazioni in conflitto con il loro progetto visivo. Nella [[cs-education|formazione alla programmazione]], Flowcode abbina un diagramma di flusso della struttura del codice a una chat orientata all'apprendimento per aiutare i codificatori creativi novizi a comprendere ed estendere esempi trovati, dove la visualizzazione e l'[[desirable-difficulties|attrito produttivo]] indirizzano l'uso dell'IA verso l'apprendimento piuttosto che aggirandolo. Eppure i [[scaffolding|supporti]] visivi non sono universalmente efficaci: [[code-anchor-multi-view-visualization|Sibia (2026)]] ha rilevato che gli studenti spendevano circa il 47% del tempo di sguardo sul codice nonostante i supporti visivi, guidati da agentività, adattamento rappresentazionale e legittimità percepita delle viste metaforiche. Questi risultati sull'[[student-experience|esperienza di chi apprende]] avvertono che il progetto della visualizzazione deve badare ai fattori [[affective-computing|affettivi]] e sociali, non solo alle affordance cognitive.
+I sistemi pratici applicano questi principi su larga scala. AISSA combina la valutazione tramite [[rubrics|rubriche]] basata su LLM con dashboard di learning analytics per erogare feedback automatizzato e iterativo sulle slide delle presentazioni degli studenti, processando 90 presentazioni in 1–3 minuti ciascuna a un costo di centesimi per valutazione con un'elevata [[usability-research|usabilità]] percepita — mentre gli studenti applicavano il feedback in modo selettivo, a volte ignorando raccomandazioni in conflitto con il loro progetto visivo. Nella [[cs-education|formazione alla programmazione]], Flowcode abbina un diagramma di flusso della struttura del codice a una chat orientata all'apprendimento per aiutare i codificatori creativi novizi a comprendere ed estendere esempi trovati, dove la visualizzazione e l'[[desirable-difficulties|attrito produttivo]] indirizzano l'uso dell'IA verso l'apprendimento piuttosto che aggirandolo. Eppure i [[scaffolding|supporti]] visivi non sono universalmente efficaci: [[code-anchor-multi-view-visualization|Sibia et al. (2026)]] ha rilevato che gli studenti spendevano circa il 47% del tempo di sguardo sul codice nonostante i supporti visivi, guidati da agentività, adattamento rappresentazionale e legittimità percepita delle viste metaforiche. Questi risultati sull'[[student-experience|esperienza di chi apprende]] avvertono che il progetto della visualizzazione deve badare ai fattori [[affective-computing|affettivi]] e sociali, non solo alle affordance cognitive.
 
 ## Implicazioni
 

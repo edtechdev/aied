@@ -1,16 +1,20 @@
 ---
 title: ネットワーク分析
 created: "2026-10-10T22:45:44-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 technology: [knowledge-graph, learning-analytics]
 confidence: high
 methods: [network-analysis, research-methods-aied]
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-23T11:40:00-05:00"
 translation_of: concepts/network-analysis
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -72,7 +76,8 @@ connected_articles: [caeai-response-length-ai-ethics-education-2026, penny-trans
 1. **成果のみの指標よりも過程の方法を選ぶ。** AIツールが学習を支援するかどうかを評価するために、最終スコアだけに頼るのではなく、系列／ネットワークの方法で学習者が実際にどう関わるか（受容、対話、修正）をモデル化してください。
 2. **ENAを用いて認知的構造化を比較する。** 異なる学習者やモード（人間対AI）が自身の推論をどう構造化するかを問うとき、ENAは共起ネットワークの直接的で視覚的な比較を提供します — これは、学習者がアイデアをどう結びつけるかの[[student-modeling|学習者モデリング]]に非常によく適合した技法です。
 3. **自動化されたコーディングを検証する。** 大規模なログデータセットにおいて、[[llm|LLM]]ベースの分類は強力ですが、ネットワーク構造を解釈する前に人間のコーディングと照合して検証されなければなりません（符号者間一致を報告してください）。
-4. **差別化のために設計する。** ネットワーク分析は、*同じ*AIツールが学習者のサブ集団間で異なる相互作用パターンを生み出すことをしばしば明らかにします — これは、万人向けの評価ではなく、適応的な設計に情報を与えます。
+4. **環境をシステムとして扱う。** [[learning-environments-as-systems|システムとしての学習環境]]は、部分と相互作用という見方を水準をまたいで操作化するためにネットワークの方法を用います。
+5. **差別化のために設計する。** ネットワーク分析は、*同じ*AIツールが学習者のサブ集団間で異なる相互作用パターンを生み出すことをしばしば明らかにします — これは、万人向けの評価ではなく、適応的な設計に情報を与えます。
 
 ## 模擬された協働対話のENA検証
 

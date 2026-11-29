@@ -12,12 +12,16 @@ level: [higher ed, adult learning]
 page_kind: [synthesis]
 confidence: medium
 connected_resources: [public-ai-libraries]
-updated: "2026-11-15T10:32:41-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 translation_of: "concepts/libraries"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-05"
@@ -49,6 +53,8 @@ Una [[meta-analysis-systematic-review|revisión sistemática]] de 29 estudios pu
 
 La distribución importa porque describe una biblioteca que automatiza las partes de su trabajo que ya eran transaccionales —la pregunta direccional, el registro del catálogo, la transcripción del chat— mientras el trabajo con alta carga de juicio sigue siendo humano. Eso es coherente con la evidencia instruccional: una bibliotecaria integrada a la que se consultaba cuando un recomendador tenía menos confianza atendía sobre todo preguntas de evaluación de fuentes, no preguntas de localización ([[ai-assisted-seminar-learning-information-literacy-2026|Huang, 2026]]).
 
+Una revisión integradora de una década de publicaciones de acceso abierto traza ese movimiento como un desplazamiento desde la automatización específica de tareas hacia la asistencia conversacional y los servicios con rendición de cuentas. [[ogungbo-ai-library-services-integrative-review-2026|Ogungbo (2026)]] informa de cinco tendencias: un conjunto de aplicaciones en ampliación, expectativas crecientes de ayuda conversacional, una mayor demanda de alfabetización en IA entre el personal y las personas usuarias, un acceso desigual entre regiones e instituciones y un escrutinio creciente de la fiabilidad. La evidencia de resultados que respalda esas tendencias es escasa —la mayor parte se apoya en un puñado de evaluaciones de servicio pequeñas— y la revisión es integradora, sin pretender una nueva exportación de bases de datos ni una red de citas.
+
 ## La capa de búsqueda se mueve
 
 El sistema de descubrimiento de la biblioteca ya no es la única ruta hacia el registro. En una encuesta a 236 estudiantes universitarios estadounidenses, los motores de búsqueda siguieron siendo dominantes para la recuperación académica, pero la IA generativa se había convertido en una fuente significativa, con el estudiantado más joven y el internacional más propensos a usarla y el estudiantado de uso intensivo más satisfecho con las respuestas ([[lund-ai-information-seeking-chatbots-libraries-2026|Lund et al., 2026]]). Los datos de comportamiento complican el [[self-report-measures|autoinforme]]: en una universidad china, nueve años de registros de préstamo que cubren 3,2 millones de transacciones no mostraron ningún cambio de nivel ni de tendencia en el punto de ruptura de la IA generativa de enero de 2023, aunque una encuesta paralela a 368 estudiantes encontró que el uso sustitutivo de la IA se asociaba débilmente con una menor intención de seguir usando el formato impreso ([[huang-genai-academic-information-resources-2026|Huang et al., 2026]]). La lectura honesta es que el desplazamiento es real en la preferencia declarada y desigual en la conducta, que es exactamente el tipo de brecha que una biblioteca está en posición de medir y un curso no.
@@ -59,11 +65,14 @@ Las bibliotecas imparten instrucción sobre IA antes de tener un [[curriculum-de
 
 La capacidad del personal es la restricción recurrente en el trabajo de encuesta: se estudió a 412 bibliotecarios académicos de 38 instituciones nigerianas por sus estrategias de [[student-engagement|implicación estudiantil]] en alfabetización informacional e instrucción en IA, y el desarrollo del personal reaparece en las revisiones como la intervención que las bibliotecas solicitan ([[dada-librarians-information-literacy-ai-nigeria-2026|Dada, 2026]]). La pregunta operativa no es si formar al personal, sino si la formación está ligada a un servicio que la biblioteca ha decidido prestar.
 
+La dotación de personal es donde las revisiones discrepan del relato de la sustitución. [[kolawole-ai-library-employment-competencies-review-2026|Kolawole y Osuagwu (2026)]] hicieron una búsqueda PRISMA que redujo 1.684 registros a 42 estudios y encontraron transformación de roles y no reemplazo: puestos dedicados de bibliotecario de IA, tareas de IA absorbidas por el trabajo de referencia, instrucción, metadatos y gestión, y cinco grupos de competencias recurrentes encabezados por la IA y la [[statistics-and-data-science-education|alfabetización en datos]] y la [[critical-thinking|evaluación crítica]] de la salida de las máquinas. Su hallazgo sobre la formación es el práctico: la literatura espera [[professional-training|recualificación]] mientras informa de poco apoyo estructurado para ella.
+
 ## El acceso público como cuestión de IA
 
 La función más antigua de la biblioteca —proporcionar un acceso que las personas no pueden comprar— ha adquirido un nuevo objeto. El piloto [[public-ai-libraries|Bibliotecas públicas de IA]] coloca una estación de trabajo de IA compartida en bibliotecas públicas, da a cada usuario una cuenta separada y cobra a las bibliotecas participantes \$1.000 por kiosco al año. Que el modelo se extienda o no, nombra el argumento de [[equity-in-ai-education|equidad]] con precisión: en una [[digital-divide|brecha digital]] que ahora atraviesa la capacidad de IA, la biblioteca es la institución que puede suministrar acceso compartido y acompañado por personal en lugar de una suscripción por persona.
 
 ## Implicaciones para la práctica
+
 - **Decida qué servicios presta la biblioteca antes de comprar herramientas.** La literatura sobre adopción está llena de pilotos sin responsable; la barrera más citada en las revisiones es la financiación, pero la segunda es la ausencia de capacidad de personal ajustada a un servicio.
 - **Mantenga una vía humana de escalamiento en cualquier servicio de IA.** La evidencia respalda la IA para la localización y el borrador, y al personal humano para el juicio sobre las fuentes; los diseños que borran lo segundo para escalar lo primero eliminan la parte que los usuarios no pueden obtener en otro lugar.
 - **Instrumente el desplazamiento de la búsqueda en lugar de encuestarlo.** Los registros de préstamo y de descubrimiento ya existen; una biblioteca que los empareje con datos de instrucción sabrá más sobre el efecto de la IA de lo que puede mostrar una encuesta estudiantil puntual.

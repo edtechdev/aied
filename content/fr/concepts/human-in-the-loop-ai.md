@@ -1,7 +1,7 @@
 ---
 title: "Humain dans la boucle"
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 connected_faqs: [ai-agents-support-students-instructors, designing-educational-ai-software, ai-feedback-at-scale]
 type: concept
 foundations: [ai-education]
@@ -12,10 +12,14 @@ confidence: medium
 methods: [benchmark]
 ethics: [pedagogical-safety]
 translation_of: concepts/human-in-the-loop-ai
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -136,6 +140,8 @@ La conception avec un humain dans la boucle n'est pas seulement une mesure de s�
 - **Supervision des conseils d'adoption de l'IA.** Parce que les systèmes d'[[conversational-ai|IA conversationnelle]] consultés par des utilisateurs sceptiques peuvent être prédisposés à encourager l'adoption, une supervision humaine et une évaluation indépendante sont essentielles. Un audit montrant que la plupart des modèles de pointe réorientent le personnel sceptique du [[k-12|K-12]] vers l'[[student-engagement|engagement]] souligne la nécessité de conseils sur l'IA transparents et auditables, plutôt qu'une confiance acritique.
 
 La solidité de ce garde-fou dépend du [[automation-bias|biais d'automatisation]]. Une simple opportunité formelle d'accepter ou de rejeter ne place pas l'humain à l'intérieur de la production du jugement s'il s'en remet à la sortie, et aucune comparaison en aveugle n'a montré à quelle fréquence c'est le cas.
+
+[[liu-teachers-detect-ai-factual-errors-2026|Liu et ses collègues (2026)]] ont mesuré ce contrôle auprès de 303 enseignants du primaire examinant douze réponses d'IA contenant des erreurs introduites : 49,2 % n'ont rien signalé, et la décomposition en détection du signal (d′ = 0.287, c = 1.105) situe la défaillance dans une réticence à signaler plutôt que dans une incapacité à discriminer.
 
 ## Idées fausses courantes
 

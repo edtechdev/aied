@@ -1,7 +1,7 @@
 ---
 title: 高等教育
 created: "2026-10-10T22:38:05-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 foundations: [academic-integrity, ai-education, educational-development]
 technology: [generative-ai]
@@ -10,10 +10,14 @@ level: [higher ed]
 connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence]
 confidence: high
 translation_of: concepts/higher-ed
-source_updated: "2026-11-18T05:55:00-05:00"
+source_updated: "2026-11-29T08:30:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -60,6 +64,8 @@ connected_resources: [pressing-prompts, teacherserver]
 
 学部生303名を対象とした階層的回帰分析では、知覚された資源と教師の支援がAIリテラシーの分散の29%を説明し、先行するデジタル能力が3%、心理的ブロックが6%を説明した(合計 R² = 0.39)。技術[[anxiety-and-stress|不安]]の関連はフルモデルでは正に転じたが、それは批判的評価と倫理的能力についてのみであった([[ai-literacy-determinants-university-students-2026|Chow et al. (2026)]])。
 
+オーストラリアの4大学で回収された8,021件の調査から得られた2,802件の自由記述では、87%が肯定的な影響を、38.2%が否定的な影響を述べており、利得と費用は通常、同じ回答のなかに並んで現れた（[[walton-positive-negative-ai-impacts-students-2026|Walton, 2026]]）。その重みは技術ではなく行為者によって分かれる。肯定的な記述は学生自身の学習上の動きに結びつき、機関の教育と評価に関する120件の回答は85.8%が否定的だった。
+
 教室の外でも、AIは機関そのものを通じて学生に届く。アドバイジング、アウトリーチ、取り次ぎ、そして限られた支援の配分であり、[[student-support-and-success|学生支援とサクセス]]はこれを独自のエビデンスの集まりとして扱う。規模に関する中心的な警告は、4年間のランダム化評価(N = 8,708)から来ている。そこでは履修登録のナッジが締切を34パーセントポイント動かした一方で、卒業、単位、GPAはまったく動かなかった。
 
 ### 大学院教育と専門職教育
@@ -90,7 +96,7 @@ connected_resources: [pressing-prompts, teacherserver]
 
 ### 評価とインテグリティ
 
-[[academic-integrity|アカデミック・インテグリティ]]と[[ai-assessment-scale-reform|AI時代の評価改革]]の研究は、AIを使える学生集団に対して大学が評価をどう再設計すべきかに取り組む。[[ai-detection|検出中心]]のアプローチは、[[authentic-assessment|オーセンティック・アセスメント]]とプロセスベースの評価に道を譲りつつあり、そこには[[fenton-oral-exams-ai-authentic-assessment-2025|口述試験]]、[[roe-assessment-twins-2026|アセスメント・ツイン]]、[[beyond-detection-authentic-assessment-ai-2025|オーセンティック・アセスメントの再設計]]が含まれる。この転換はより深い懸念を反映している。すなわち、AIに関して[[ai-tools-academic-work-cheating-2026|学生と機関が不正をどう定義するか]]、そして[[assessing-quality-ai-generated-exams-field-2025|AIが生成した評価素材の質]]である。採点そのものの自動化は、大学の自由記述型の課題について成熟しつつある。[[pecuchova-automated-grading-open-ended-genai-2026|Pecuchova, Benko & Drlik (2025)]]は、ソフトウェア工学の試験24問に対する1,885件の解答で11のGenAIモデルと文埋め込みモデルをベンチマークし、2名の熟練した人間採点者とのほぼ完全な一致に達したのはGPTo1のみであること(Fleiss' Kappa 0.82)、そして文脈依存のモデルが参照ベースのモデルを上回ることを見いだした。しかしそのプロプライエタリAPIのコストから、著者らは資源の制約のある機関にはハイブリッドなhuman-in-the-loop導入を推奨している。専門職プログラムのレベルでは、[[olvet-genai-scoring-open-ended-medical-2026|Olvet et al. (2026)]]が、臨床実習前の[[medical-education|医学]]の自由記述試験問題に対する[[llm|LLM]](GPT-4)の採点が、人間によるルーブリックの反復的な改良を経て教員採点者とのかなり良好からほぼ完全な水準の一致(重み付きカッパ最大0.94)に達しうることを示す一方、残る不一致を裁定するために人間をループに残すことを依然として推奨している。このモデルレベルのエビデンスを補完するものとして、[[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat, Das, Bhaumik & Thambi (2026)]]は21項目の大学薬学試験をChatGPT-5で採点し、客観項目では教員とのほぼ完全な一致(CCC 0.935–1.000)を得たが、短答・論述項目では一致が信頼できず、ルーブリックの提供も一貫して性能を改善しなかったことを明らかにした。これは大学の評価における[[human-in-the-loop-ai|ハイブリッドなhuman-in-the-loop]]採点の論拠を強めるものである。
+[[academic-integrity|アカデミック・インテグリティ]]と[[ai-assessment-scale-reform|AI時代の評価改革]]の研究は、AIを使える学生集団に対して大学が評価をどう再設計すべきかに取り組む。[[ai-detection|検出中心]]のアプローチは、[[authentic-assessment|オーセンティック・アセスメント]]とプロセスベースの評価に道を譲りつつあり、そこには[[fenton-oral-exams-ai-authentic-assessment-2025|口述試験]]、[[roe-assessment-twins-2026|アセスメント・ツイン]]、[[beyond-detection-authentic-assessment-ai-2025|オーセンティック・アセスメントの再設計]]が含まれる。この転換はより深い懸念を反映している。すなわち、AIに関して[[ai-tools-academic-work-cheating-2026|学生と機関が不正をどう定義するか]]、そして[[assessing-quality-ai-generated-exams-field-2025|AIが生成した評価素材の質]]である。採点そのものの自動化は、大学の自由記述型の課題について成熟しつつある。[[pecuchova-automated-grading-open-ended-genai-2026|Pecuchova, Benko & Drlik (2025)]]は、ソフトウェア工学の試験24問に対する1,885件の解答で11のGenAIモデルと文埋め込みモデルをベンチマークし、2名の熟練した人間採点者とのほぼ完全な一致に達したのはGPTo1のみであること(Fleiss' Kappa 0.82)、そして文脈依存のモデルが参照ベースのモデルを上回ることを見いだした。しかしそのプロプライエタリAPIのコストから、著者らは資源の制約のある機関にはハイブリッドなhuman-in-the-loop導入を推奨している。専門職プログラムのレベルでは、[[olvet-genai-scoring-open-ended-medical-2026|Olvet et al. (2026)]]が、臨床実習前の[[medical-education|医学]]の自由記述試験問題に対する[[llm|LLM]](GPT-4)の採点が、人間による[[rubrics|ルーブリック]]の反復的な改良を経て教員採点者とのかなり良好からほぼ完全な水準の一致(重み付きカッパ最大0.94)に達しうることを示す一方、残る不一致を裁定するために人間をループに残すことを依然として推奨している。このモデルレベルのエビデンスを補完するものとして、[[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat, Das, Bhaumik & Thambi (2026)]]は21項目の大学薬学試験をChatGPT-5で採点し、客観項目では教員とのほぼ完全な一致(CCC 0.935–1.000)を得たが、短答・論述項目では一致が信頼できず、ルーブリックの提供も一貫して性能を改善しなかったことを明らかにした。これは大学の評価における[[human-in-the-loop-ai|ハイブリッドなhuman-in-the-loop]]採点の論拠を強めるものである。
 
 第三の道は課題そのものを堅くするものである。プロンプトに摂動を加えた画像として提示すると、LLMの課題遂行の失敗率は7.4%から55.6%に上昇し、Tesseractの抽出エラーは100.0%に達した。これはインテグリティを、検出を置き換えるのではなく補完するコンテンツ設計として捉え直すものである([[airri-machine-resistant-reading-interface-2026|Salaun et al., 2026]])。
 

@@ -6,10 +6,14 @@ foundations: [ai-literacy, human-ai-collaboration]
 technology: [conversational-ai, generative-ai, intelligent-tutoring, llm, pedagogical-agent]
 confidence: medium
 translation_of: concepts/conversational-ai
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-11-28T03:30:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -24,6 +28,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [intelligent-tutoring, pedagogical-agent, generative-ai, llm, student-ai-interaction, ai-literacy, human-ai-collaboration, cognitive-offloading, feedback, metacognition, self-regulated-learning, language-learning, academic-integrity, hallucination-risk, equity-in-ai-education, reducing-ai-misuse, speech-and-voice-technologies, parents-and-families, executive-function]
 connected_articles: [rho-disengaged-conversational-behaviors-2026, mata-sustaining-ai-enabled-student-support-2026, usher-faraon-who-grades-best-2026, llm-agents-5e-esl-grammar-2026, semantic-variability-llm-conversation-assessment-2026, colbran-student-perspectives-genai-chatbots-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, conversational-ai-agents-umbrella-review-2026, conversational-ai-tutors-framework, measuring-llm-tutors-teach-vs-solve, stanford-evidence-base-ai-k12-2026, rethinking-scaffolding-llm-tutors, conversational-agents-novice-programmers-scoping-2025, ba-ai-agents-cscl-review-2026, lee-wu-gender-motivation-genai-achievement-2026, liao-role-adaptive-ai-companion-book-talk-2026, xu-genai-collaborative-space-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, culturally-aware-student-stress-chatbot-2026, studentbench-ai-human-tutoring-gre-2026, pergantis-chatbots-executive-functions-systematic-review-2025, helpcoach-ai-help-seeking-scaffolding-2026, fang-chatbot-psychosocial-extended-use-2025, ai-conversational-interfaces-information-seeking-2026, polanco-dewitte-curriculum-tailoring-premium-2025, yan-domain-grounded-heritage-chatbot-2026]
+updated: "2026-11-29T13:06:16-05:00"
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -50,6 +55,8 @@ connected_articles: [rho-disengaged-conversational-behaviors-2026, mata-sustaini
 **מצ'אטבוטים לסוכני חונכות.** מאגר הידע עוקב אחר ההתפתחות של CAI מצ'אטבוטי שאלות נפוצות מבוססי-כללים ועד [[intelligent-tutoring|ממוקדי חונכות]] של [[pedagogical-agent|סוכנים]]. [[conversational-ai-tutors-framework|מסגרת חונכי הבינה המלאכותית השיחתית]] טוענת ש[[ai-technologies|טכנולוגיות]] ITS מוכחות ([[knowledge-tracing|עקיבה אחר ידע]], זיהוי השפעה, [[student-modeling|מידול סטודנטים]]) צריכות לעגן חונכים יוצרים בעוד [[generative-ai|בינה מלאכותית יוצרת]] מספקת דיאלוג גמיש. מחקר על [[measuring-llm-tutors-teach-vs-solve|האם חונכי LLM מלמדים או פותרים]] ו[[stanford-evidence-base-ai-k12-2026|בינה מלאכותית ספציפית-חונכות מול בינה מלאכותית כללית]] מראה ש[[guardrails|מעקות בטיחות]] מעוצבים פדגוגית חשובים: צ'אטבוטים כלליים גלמיים יכולים לקצר דרך על הנהון בעוד חונכים מובנים שומרים על [[desirable-difficulties|מאבק פרודוקטיבי]].
 
 במחקרי למידה מבוססי-בעיה ומבוססי-פרויקט, צ'אטבוטים כלליים הניבו אפקט מאגרי גדול יותר ממערכות שהותאמו לפלטפורמות קורס או לחולים וירטואליים (g = 0.970 לעומת 0.455), ולכן אולי מצב המסירה חשוב יותר מעיצוב בהתאמה אישית ([[chen-pbl-pjbl-genai-meta-analysis-2026|Chen et al. (2026)]]).
+
+הסדר ההפוך מופיע כשהמערכת הייעודית מותאמת ל[[curriculum-design|תוכנית לימודים]] ולא מתארחת בפלטפורמה. ב[[rct|ניסוי אקראי]] פלמי רשום-מראש עם 2,440 תלמידי תיכון, צ'אטבוט לשימוש כללי הניב תוצאות למידה שאינן נבדלות מהוראה מסורתית (−0.004 SD). צ'אטבוט שנבנה למודול אוריינות פיננסית מסוים העלה אותן ב-0.126 SD, וההבדל עבר דרך השלמה: הכלי המותאם העלה את השלמת המודול ב-13.2 נקודות אחוז לעומת בסיס של 23.8%, והכלי הגנרי לא עשה זאת ([[polanco-dewitte-curriculum-tailoring-premium-2025|Polanco-Jiménez & De Witte, 2025]]). רק 25.3% מהמדגם האקראי סיפקו נתוני פוסט-מבחן מלאים כלשהם, ולכן ההערכה תלויה באופן שבו מטופלים הציונים החסרים. שתי התוצאות מתיישבות: [[meta-analysis-systematic-review|מטא-אנליזה]] מאגדת מעריכה את האפקט הממוצע של סוג הכלי, בעוד הניסוי הזה מודד את התשואה על עיצוב מול תוכנית לימודים אחת מסוימת — ורק ההצעה המותאמת גייסה את הסטודנטים שהיו מפסיקים אחרת.
 
 [[benchmark|מדדים]] עשויים להגזים בכמות הפיגום שנצרכת בפועל: ב-9,490 שיחות בתשעה מערכי נתונים, סטודנטים בפריסות אמיתיות עקפו את המסגור הפדגוגי של הצ'אטבוט בעלות בין-אישית מזערית כדי להוביל את האינטראקציה אל היעדים שלהם — מהלך [[help-seeking|חיפוש עזרה]] אינסטרומנטלי ולא התרחקות ([[rethinking-scaffolding-llm-tutors|Neagu et al. (2026)]]).
 

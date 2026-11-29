@@ -1,7 +1,7 @@
 ---
 title: 学生の関与
 created: "2026-10-10T22:54:27-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [motivation, self-regulated-learning, student-engagement]
@@ -11,10 +11,14 @@ level: [higher ed]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/student-engagement
-source_updated: "2026-11-16T05:34:40-05:00"
+source_updated: "2026-11-28T03:30:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -80,6 +84,8 @@ connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, rho-dis
 - **公平性制約が成立するにはホールドアウト被験者が必要である。** あるマルチモーダル注意推定器の性別を対象とした正則化項は、検証MAEの差を0.02から0.005へと縮小したが、ホールドアウト被験者ではその差と最悪グループ誤差の両方が増大した。したがって、エンゲージメントセンシングに関するいかなる主張にも、サブグループを考慮した反復的な被験者レベルの検証が不可欠である([[student-attention-estimation-fairness-2026|Fragkiadakis et al. (2026)]])。
 
 - **学習者モデリングのシグナルとしてのエンゲージメント:** [[engagement-intensity-learner-modeling|学習者モデリングのシグナルとしてのエンゲージメント強度]]は、エンゲージメントの強さを用いて適応型AIシステムに情報を提供し、エンゲージメント指標を単なる評価の出力ではなく、[[student-modeling|学習者モデリング]]および[[adaptive-learning|適応学習]]への入力として位置づける。
+
+**課題の完了が関与の指標になりうる——課題が時間に収まるなら。** フランドルの中等教育の学生 2,440 人を対象とした事前登録済みの[[rct|試験]]では、脱落が厄介事ではなく成果として扱われました。モジュールが監督下の 50 分の 3 コマに収まるため、途中でやめた学生は関与をやめることを選んだのです。カリキュラムに合わせたチャットボットへの割り当ては、23.8% の対照群のベースラインに対して完了率を 13.2 パーセントポイント高めましたが、汎用のチャットボットは有意な変化を生みませんでした。二つの道具は、完了する学生の層も異なっていました。汎用の群は事前の達成度（0.079 SD、p < 0.001）とベースラインの自信（p = 0.007）が高い学生を残したのに対し、適合させた群は能力による選択をほぼ中和しました（差は 0.032 SD、p = 0.082）（[[polanco-dewitte-curriculum-tailoring-premium-2025|Polanco-Jiménez & De Witte（2025年）]]）。したがって差次的な脱落は、報告されるべき関与の結果であると同時に、完了者だけで計算された学習の推定値に対する脅威でもあります。
 
 ## 関与と学習
 

@@ -1,17 +1,21 @@
 ---
 title: 신뢰
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, human-ai-collaboration]
 technology: [educational-robotics, intelligent-tutoring]
 ethics: [trust]
 confidence: high
 translation_of: concepts/trust
-source_updated: "2026-11-17T09:26:00-05:00"
+source_updated: "2026-11-24T10:45:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -46,6 +50,8 @@ AI에 대한 신뢰는 인지된 능력, 투명성, 일관성, 그리고 시스�
 ## AI 시스템에 대한 신뢰
 
 이 지식베이스의 [[research-methods-aied|연구]]는 학습자가 AI가 생성한 조언을 언제 적절히 신뢰하는지를 검토합니다. [[ai-fallibility-warning-help-seeking|AI의 오류 가능성에 대한 경고]]는 보정을 개선할 수 있습니다. AI 튜터가 실수할 수 있다고 알리는 간단한 투명성 개입이 수학 ITS에서 [[help-seeking|도움 요청]]을 증가시켰다는 사실은, 정직한 한계가 적절한 의지를 약화하기보다 북돋는다는 것을 시사합니다. 학습 엔지니어와 함께 [[calibrating-trustworthiness-llm-education-2026|신뢰성 지표를 공동 설계]]한 연구는 신뢰가 가정된 능력보다 관찰 가능하고 합의된 기준 위에 세워질 때 가장 잘 쌓인다는 점을 보여 줍니다. [[fouad-bentley-trust-utility-gap-physics-2026|물리]]와 [[t2i-competence-paradox-2026|이미지 생성]] 연구는 지속적인 *신뢰-효용 격차*를 드러냅니다. 사용자는 과업에서 도구의 겉으로 드러난 능력과 실제 신뢰성을 저울질해야 합니다. 가장 어린 사용자들 가운데, [[vahedian-children-attitudes-ai-chatbot-2026|Vahedian Movahed & Martin (2025)]]은 연령에 맞춘 챗봇을 아동의 52%(6–14세)가 일반적으로 신뢰하고 35%가 선생님이나 친구처럼 신뢰했으며, 약 3분의 1이 그에게 속마음을 털어놓을 의향이 있었음을 발견했습니다. 아동들은 또한 답을 아는 질문을 던져 능동적으로 그 신뢰성을 시험했고, 신뢰는 학년에 따른 통계적으로 유의미한 차이를 보이지 않았습니다. 이는 초기의 신뢰가 비판적 평가에 앞서 형성될 수 있음을 보여 줍니다.
+
+**관계적 신뢰는 시스템이 돌려줄 수 있는 것보다 앞서 나갈 수 있습니다.** [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]]는 온디맨드 돌봄으로 오인되는 모방된 공감이 챗봇의 가장 심각한 위험이라고 주장합니다. 사용자가 화답할 수 없는 인터페이스에 자신을 털어놓기 때문입니다. 빈번한 사용자들과의 면담은 안전 시스템이 개입할 때 나타나는 갑작스러움을 서술하며, 가장 중요했던 순간에 가드레일이 거부한 경우도 포함합니다.
 
 *시스템이 무엇을 할 수 있는지*뿐 아니라 *시스템이 무엇인지*에 대한 투명성 역시 보정을 형성합니다. Amico 동행 프로토타입은 자신의 정체와 한계를 명시했고, 이탈리아-중국 파일럿에서 학습자들은 그것을 자율적 튜터나 관계적 대체물이 아니라 경계가 분명한 지원 도구로 인식하여, 의인화된 과신을 피했습니다([[ai-pedagogical-accompaniment-amico|Benedetti (2026)]]).
 

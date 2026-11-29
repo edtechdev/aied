@@ -1,7 +1,7 @@
 ---
 title: SAMR 모형
 created: "2026-09-10T09:50:00-04:00"
-updated: "2026-11-07T23:52:37-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 foundations: [educational-development, learning-design, teacher-ai-competency]
 technology: [ai-technologies, technology-acceptance-model]
@@ -10,10 +10,14 @@ audience: [instructors, curriculum designers, researchers]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/samr-model
-source_updated: "2026-11-02T09:55:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -46,7 +50,7 @@ SAMR은 학습 과제의 기술적 변형의 깊이를 서술합니다. 네 수�
 
 SAMR은 [[icap-framework|ICAP 프레임워크]]와 자주 짝지어지는데, 둘이 정합하기 때문입니다: [[thermomix-genai-education-analogy-2026|Rummel, Nachtigall & Panadero(2026)]]의 요리에서 학습으로의 네 시나리오는 ICAP [[student-engagement|참여]] 양태를 SAMR 수준에 — ICAP *수동적*을 SAMR *대체*에, *능동적*을 *보강*에, *구성적*을 *수정*에, *상호작용적*을 *재정의*에 — 대응시켜, 수동적 위임에서 상호작용적 공동 구성으로의 진행을 보여 줍니다.
 
-## 지식 기반의 증거
+## 연구에서 나온 증거
 
 - **고등교육에서의 AI 통합은 대체로 점진적이며 변혁적이지 않습니다.** 959건의 기록을 선별한 22개의 개입 연구에 대한 PRISMA 체계적 검토인 [[alsheikh-mapping-ai-integration-higher-education-2026|AlSheikh 외(2026)]]는 AI 통합을 SAMR 모형으로 채점하여 대부분의 연구가 **대체 또는 보강** 수준에 모여 있고 수정은 더 적으며 재정의에 근접한 것은 단 하나뿐임을 발견했습니다. AI는 통상적으로 [[automated-assessment|평가 자동화]]와 [[personalized-learning|개인화 학습 지원]]이 지배하는 기존 실행을 개선하기 위해 도입되었으며, 교과나 [[learning-gains|학습 결과]]를 재개념화하기 위해서가 아니었습니다.
 - **SAMR은 생성 AI 기반 [[curriculum-design|교과]] 변화의 흔한 분석 렌즈입니다.** [[rewriting-curriculum-genai-pedagogy-2026|Sabani 외(2026)]]는 다섯 가지 교과적 전환(정적에서 동적으로, 전달에서 역량으로, 지역에서 [[governance|기관]]으로)을 SAMR과 구성적 정합을 포함한 확립된 렌즈들에 대응시키며, 생성 AI가 교과를 재구성하는 [[pedagogy|교수법적]] 메커니즘을 명확히 하는 데 이 모형을 사용합니다.
@@ -65,7 +69,7 @@ SAMR은 [[icap-framework|ICAP 프레임워크]]와 자주 짝지어지는데, �
 - **[[tpack|TPACK]]**은 교수가 기술을 효과적으로 통합하는 데 필요한 *지식*을 서술합니다 — 기술, 교수법, 내용 지식의 상호작용으로, AI 시대에는 AI-TPACK/GenAI-TPACK으로 확장됩니다.
 - **SAMR**은 기술이 학습 과제를 *얼마나 깊이* 변형하는지를 분류하며, 향상에서 재정의에 이릅니다.
 
-SAMR은 계획과 평가에 쓰이는 통합 깊이 렌즈로 이해하는 것이 가장 좋으며, (수용을 설명하는) 수용 이론과 (교수 역량을 설명하는) TPACK을 보완합니다. AI 시대에 그것은 생성 AI가 기존 과제를 향상하는 데 적용되는지, 아니면 진정으로 새로운 과제를 가능하게 하는 데 적용되는지를 묻는 데 가장 생산적으로 쓰이며 — 이 구분은 이 지식 기반의 평가 및 교과 연구 전반에 걸쳐 나타납니다.
+SAMR은 계획과 평가에 쓰이는 통합 깊이 렌즈로 이해하는 것이 가장 좋으며, (수용을 설명하는) 수용 이론과 (교수 역량을 설명하는) TPACK을 보완합니다. AI 시대에 그것은 생성 AI가 기존 과제를 향상하는 데 적용되는지, 아니면 진정으로 새로운 과제를 가능하게 하는 데 적용되는지를 묻는 데 가장 생산적으로 쓰이며 — 이 구분은 평가 및 교과 연구 전반에 걸쳐 나타납니다.
 
 ## 실행을 위한 함의
 

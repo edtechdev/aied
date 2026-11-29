@@ -9,10 +9,14 @@ connected_faqs: [ai-anxiety-wellbeing, study-with-ai]
 audience: [learners]
 confidence: high
 translation_of: concepts/self-efficacy
-source_updated: "2026-11-16T22:50:00-05:00"
+source_updated: "2026-11-27T09:55:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -25,10 +29,11 @@ ai_assist:
     role: translation
     date: "2026-11-22"
     agent: hermes-agent
-updated: "2026-11-22T16:05:00-05:00"
+updated: "2026-11-29T12:46:38-05:00"
 connected_concepts: [learners, self-directed-learning, motivation, self-regulated-learning, student-experience, ai-literacy, agency, educational-robotics, self-report-measures, social-emotional-learning]
 connected_articles: [wang-ai-assisted-blended-teaching-crop-breeding-2026, ai-proof-learning-cognitive-offloading-2026, confident-but-absent-ai-use-absenteeism-2026, thoeni-ai-chatbots-higher-education-expectations-evidence-2026, genai-performance-vs-learning, ai-supported-ementoring-efl-preservice-2026, aigc-affordance-student-self-regulation-2026, oby-chatgpt-use-learning-framework-2026, ai-literacy-career-adaptability-business-2026, remind-robot-mediated-roleplay-antibullying-2026, teacher-education-ai-literacy-sdt-2026, social-robot-study-companions, hcap-human-centric-ai-pedagogy-framework-2026, student-dependency-on-ai-literacy-self-efficacy-2026, stamatoulis-genai-use-patterns-2026, ai-literacy-course-satisfaction-pbl-scale-2026, predicting-attrition-competitive-programming, genai-xr-architectural-design-education-2026, hu-psychological-predictors-continued-chatgpt-use-2026, suria-martinez-academic-self-efficacy-motor-disabilities-2026, niu-genai-children-creative-thinking-cognitive-development-review-2026, ai-speaking-practice-communicative-readiness-2026, faculty-ai-well-being-social-supports-2026, cen-self-efficacy-favorability-2026, jelson-students-chatgpt-essay-writing-2026, kim-overtrust-ai-literacy-2026, somny-ml-self-efficacy-interaction-traces-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, petricini-ai-literacy-communication-equity-2026, jarvie-jiving-llms-programming-self-efficacy-2026, chen-teacher-self-efficacy-ai-collaboration-review-2026]
 ---
+
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
 
 > **الكفاءة الذاتية (Self-efficacy)** — إيمان المتعلّم بقدرته على أداء مهمة بنجاح أو تحقيق هدف. واستنادًا إلى النظرية المعرفية الاجتماعية (Bandura)، تُشكّل الكفاءة الذاتية الدافع والجهد والمثابرة وتعلّم [[student-engagement|التفاعل]]. وفي [[ai-education|الذكاء الاصطناعي في التعليم]]، تهمّ الكفاءة الذاتية في وجهين: فأدوات الذكاء الاصطناعي تستطيع بناء ثقة المتعلّمين واستقلاليتهم (مثلًا بتقديم [[feedback|التغذية الراجعة]] و[[scaffolding|السقالة]])، وتؤثر كفاءة المتعلّمين الذاتية في الذكاء الاصطناعي — أي ثقتهم في استخدام [[ai-technologies|تقنياته]] — في مدى فاعلية تفاعلهم معه، بما في ذلك كيفية تحوّل المعرفة المرتبطة بالذكاء الاصطناعي إلى جاهزية ذات صلة بالمسار الوظيفي.
@@ -68,6 +73,8 @@ connected_articles: [wang-ai-assisted-blended-teaching-crop-breeding-2026, ai-pr
 - **التغذية الراجعة والثقة:** يمكن أن تبني [[ai-feedback-quality|تغذية الذكاء الاصطناعي الراجعة]] و[[intelligent-tutoring|التدريس]] كفاءة المتعلّم الذاتية بتقديم تغذية راجعة قابلة للتنفيذ وداعمة.
 - **التمكين في [[problem-solving|حل المشكلات]] باستخدام الذكاء الاصطناعي:** يجد [[ai-literacy-course-satisfaction-pbl-scale-2026|Zhu and Kong (2026)]] أن تمكين الطلاب في استخدام الذكاء الاصطناعي لحل المشكلات يتوسط العلاقة بين [[project-based-learning|التعلّم القائم على المشاريع]] المُدرَك والرضا عن مقرر ثقافة الذكاء الاصطناعي. ففي تحليلهما المعادلات البنيوية لـ1027 طالبًا، عزّز التعلّم القائم على المشاريع الظروف التي مكّنت الطلاب من استخدام الذكاء الاصطناعي لحل المشكلات، وهو ما دفع بدوره الرضا عن المقرر — دليلٌ على أن بناء ثقة الطلاب وقدرتهم مع الذكاء الاصطناعي آلية محورية لتعليم ثقافة الذكاء الاصطناعي الفعّال.
 
+- **ثقة المدرّس في الذكاء الاصطناعي معتقد دينامي مُعاير.** وجدت مراجعة منهجية لـ59 دراسة ([[chen-teacher-self-efficacy-ai-collaboration-review-2026|Chen and Liu, 2026]]) غيابَ أي مقياس معياري مُصدَّق للكفاءة الذاتية للمدرّسين في الذكاء الاصطناعي، وحذّرت من أن الكفاءة الذاتية المفرطة الثقة تتنبأ بـ[[cognitive-offloading|الاعتماد المفرط]] على الذكاء الاصطناعي لا بتعاون أفضل.
+
 وترتبط الكفاءة الذاتية بـ[[motivation|التحفيز]] و[[self-regulated-learning|التعلّم موجّه الذات]] و[[student-experience|تجربة الطالب]] و[[ai-literacy|ثقافة الذكاء الاصطناعي]] و[[agency|فاعلية المتعلّم]] و[[educational-robotics|الروبوتات في التعليم]]. فبناء الكفاءة الذاتية آلية محورية يدعم بها الذكاء الاصطناعي التفاعل والتعلّم. وتُقاس الكفاءة الذاتية كليًا تقريبًا بالتقارير الذاتية ([[self-report-measures|self-report]])، لذا تستحق ارتباطاتها بالسلوك الملاحظ الاحتياط المعتاد.
 
 - **كفاءة AIGC الذاتية كمحور بين الأداة والتعلّم.** يجد [[aigc-affordance-student-self-regulation-2026|Liang et al. (2026)]] أن الميزات المتصوّرة للمحتوى المُولَّد بالذكاء الاصطناعي (AIGC) ترفع كفاءة AIGC الذاتية (beta = 0.583)، وهي التي تتوسط بعد ذلك المسارات إلى دافع التعلّم (أثر غير مباشر 0.329) وإلى التعلّم التنظيم الذاتي (0.145)، مع أهمية المسار التسلسلي من الميزة إلى الكفاءة الذاتية إلى الدافع إلى التنظيم الذاتي (self-[[regulation|تنظيم الذكاء الاصطناعي في التعليم]]) أيضًا (0.173). والتناقض الذي يجعل النتيجة مفيدة هو أن جودة تغذية [[assessment|التقويم]] الراجعة للذكاء الاصطناعي لم تتنبأ *بالكفاءة الذاتية* (beta = 0.131، غير معتبر) مع أنها تنبأت بقوة بالرضا — فالثقة بالأداة تُبنى بتوجيهها، لا بتلقّي مخرج جيد منها.
@@ -91,6 +98,8 @@ connected_articles: [wang-ai-assisted-blended-teaching-crop-breeding-2026, ai-pr
 - **تصل الثقة إلى التبنّي جزئيًا عبر الثقافة.** اختبر [[isbulan-ai-self-efficacy-acceptance-literacy-2026|Uysal and Ergene (2026)]] تسلسلًا على 622 طالبًا في مرحلة البكالوريوس في تركيا. تنبّأت الكفاءة الذاتية في الذكاء الاصطناعي بقبول الذكاء الاصطناعي (B = 0.43، R² = 0.29)، وحملت [[ai-literacy|ثقافة الذكاء الاصطناعي]] جزءًا من ذلك الرابط (B غير مباشر = 0.15، فاصل ثقة 95% [0.12, 0.19]) دون أن تستوعبه كله. وينبغي أيضًا احتساب الثقة متنبّئًا بالتبنّي، لا بالقدرة فقط. والتصميم مقطعي بلا ضوابط ديموغرافية، لذا فالاتجاه والحصة المتوسطة ارتباطات لا آثار.
 
 - **ضرورية للفائدة، لا مجرد مرتبطة بها.** وضع [[chu-design-students-ai-agent-tam-ttf-2026|Chu وLiu (2026)]] الكفاءة الذاتية في الذكاء الاصطناعي أمام معتقدي القبول لدى 405 من طلاب الدراسات العليا في التصميم، فوجدها أقوى سابق لكليهما: β = 0.458 على الفائدة المُدركة وβ = 0.394 على [[technology-acceptance-model|سهولة الاستخدام المُدركة]]. ويضيف تحليلهم للشرط الضروري شكلًا أقوى من الدعوى من المسار أعلاه. فكانت الفاعلية الشرط الوحيد المُحدَّد كضروري للفائدة المُدركة (d = 0.125، p = 0.015). والفائدة عند 80% و90% و100% من مقياسها اقتضت فاعلية عند 10.0% و30.0% و50.0%. فالثقة تقع إذن أرضيةً تحت الحكم الأداتي لا مساهمًا واحدًا بين عدة. والتصميم مقطعي والنموذج يفسّر R² = 0.150 من النية، فتعامل مع العتبات كما هي داخل العينة.
+
+- **قد يرفع الدعم القلقَ الذي يُقصد خفضه.** فمن بين 1,012 طالبًا صينيًا، وجد [[cao-writing-self-efficacy-ai-dependency-2026|Cao and Park (2026)]] أن الدعم العاطفي من المدرّس ارتبط بقلق أكاديمي أدنى عند انخفاض الكفاءة الذاتية في الكتابة، لكنه ارتبط بقلق أعلى عند ارتفاعها، وكان المسار غير المباشر الوقائي نحو الاعتماد على الذكاء الاصطناعي أضعف حيث كان الدعم مرتفعًا.
 
 - **قد تحمل آثار السلوك الإشارة، لكن التسميات تحدد السقف.** كشف خطّ معالجة في جامعتين عن كفاءة ذاتية منخفضة من آثار التفاعل؛ وتفوّقت تسميات مناسبات الاستبيان على تقسيم منتصف الفصل، وسمّى مقياس MSLQ الفرعي وحده بجودة الأداة الكاملة ([[somny-ml-self-efficacy-interaction-traces-2026|Somny, Chouati & Lefevre, 2026]]).
 - **تتفرع الآثار الوظيفية للذكاء الاصطناعي إلى مسارين.** من بين 415 طالبًا صينيًا في المرحلة الجامعية، وجد [[zhang-ai-career-selfefficacy-2026|Zhang (2026)]] أن التصورات الموجبة وصلت إلى الكفاءة الذاتية في اتخاذ القرار الوظيفي عبر التخطيط الوظيفي بينما وصلت التصورات السالبة إليه عبر القلق الوظيفي فقط (β غير مباشر = −0.184).

@@ -10,12 +10,16 @@ technology: [adaptive-learning, generative-ai, llm, personalized-learning, edtec
 ethics: [equity-in-ai-education]
 level: [k 12, higher ed]
 confidence: high
-updated: "2026-11-24T17:30:28-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/edtech-platform"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -77,6 +81,8 @@ Sensus langka atas pilihan platform yang dilaporkan pendidik berasal dari tipolo
 - **Transparansi terkonsentrasi di depan.** Dalam audit yang sama atas 48 kebijakan platform, pengumpulan data dan pembagian kepada pihak ketiga diungkapkan relatif baik sementara pengungkapan khusus AI dan akuntabilitasnya tertinggal, dan 16 dari 48 platform (33%) tidak membuat pengungkapan AI yang bermakna meskipun fitur AI-nya terlihat ([[edtech-privacy-deferral-2026|Nair & Greenstadt, 2026]]).
 
 - **API LMS membatasi apa yang dapat dinilai platform terintegrasi game.** Sebuah pilot hipergamifikasi yang menghasilkan dunia yang dapat dimainkan dari konten Blackboard tidak dapat merender pertanyaan pilihan ganda atau pertanyaan terbuka, karena token berlingkup siswa tidak mengembalikan konten pertanyaan dan tidak ada endpoint untuk memposting jawaban saat runtime ([[hypergamification-game-engine-lms|Yusubov et al., 2026]]).
+
+Sebuah platform dapat mengatur kapan dan di mana pekerjaan yang dinilai berlangsung, bukan hanya apa yang dinilainya: saval.app memang dirancang hanya untuk ruang kelas, dan instruktur meluncurkan kode kuis khusus sesi selama tutorial terjadwal. Dengan pencegahan salin-tempel dan jejak audit yang dapat ditanyakan setelah setiap sesi, pertanyaan integritas dihapus oleh selubung penyampaian alih-alih dijawab oleh detektor ([[durrani-gamified-pbl-unesco-assessment-2026|Durrani, 2026]]).
 
 - **Isolasi dan biaya adalah variabel desain platform.** VISMATIC memasangkan kontainer tanpa root — yang, tidak seperti JupyterHub, mencegah pergerakan lateral dan kompromi host — dengan telemetri proses tingkat API, menjalankan 19 siswa dan 1,880 peristiwa tercatat pada satu node Raspberry Pi 5 yang dinilai untuk 10 hingga 20 ([[vismatic-secure-sandbox-cs-education|Arroyo et al. (2026)]]).
 

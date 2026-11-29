@@ -1,7 +1,7 @@
 ---
 title: "Psychologieausbildung"
 created: "2026-11-18T18:45:00-05:00"
-updated: "2026-11-18T18:45:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [student-ai-interaction]
@@ -11,10 +11,14 @@ level: [higher ed, graduate]
 confidence: medium
 audience: [instructors, curriculum designers, faculty developers]
 translation_of: concepts/psychology-education
-source_updated: "2026-11-24T18:20:00-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: qwen/qwen4-max:free
     role: translation
     date: "2026-11-18"
@@ -56,7 +60,7 @@ Prüfungsgenerierung ist der zweite Strang. [[baudin-ai-generated-mcq-psychology
 
 Statistik ist die dritte und die am besten belegte Intervention. [[ai-tutor-statistical-programming-adoption-2026|Préau und Kollegen]] setzten einen eigens entwickelten „R-Tutor“ in einem semesterlangen R-Programmierkurs für Psychologiestudierende in Tübingen ein, in einem präregistrierten [[longitudinal-research|Längsschnittdesign]], wobei der Tutor per Prompt angewiesen wurde, anzuleiten statt zu antworten.
 
-Ein Sammelband behandelt dieselbe Frage Kurs für Kurs statt Studie für Studie. [[integrating-generative-ai-in-psychology-courses|Integrating Generative AI in Psychology Courses]] versammelt einundzwanzig Berichte der Society for the Teaching of Psychology, geordnet nach dem Kurs, den eine Lehrende als Nächstes unterrichten wird: Grundlagen und Querschnitt, Klinik und Beratung sowie Forschungsmethoden mit Statistik. Die Kapitel sind Praxisberichte und keine Studien, und ihre Evidenz ist ungleich. Doch sie liefern, was die experimentelle Literatur hier nicht kann, nämlich Designs, die in bestimmten Lehrveranstaltungen gelaufen sind. Drei Verpflichtungen kehren in ihnen wieder. Der Zugang wird so gestaffelt, dass Studierende etwas haben, woran sie das Tool messen können. Verifizierung wird verlangt und sichtbar gemacht. Und die Einschätzung der Lehrenden, wann das Tool nicht eingesetzt werden sollte, wird als angestrebtes Ergebnis behandelt.
+Ein Sammelband behandelt dieselbe Frage Kurs für Kurs statt Studie für Studie. [[integrating-generative-ai-in-psychology-courses|Integrating Generative AI in Psychology Courses]] versammelt einundzwanzig Berichte der Society for the Teaching of Psychology, geordnet nach dem Kurs, den eine Lehrende als Nächstes unterrichten wird: Grundlagen und Querschnitt, Klinik und Beratung sowie [[research-methods-aied|Forschungsmethoden]] mit Statistik. Die Kapitel sind Praxisberichte und keine Studien, und ihre Evidenz ist ungleich. Doch sie liefern, was die experimentelle Literatur hier nicht kann, nämlich Designs, die in bestimmten Lehrveranstaltungen gelaufen sind. Drei Verpflichtungen kehren in ihnen wieder. Der Zugang wird so gestaffelt, dass Studierende etwas haben, woran sie das Tool messen können. Verifizierung wird verlangt und sichtbar gemacht. Und die Einschätzung der Lehrenden, wann das Tool nicht eingesetzt werden sollte, wird als angestrebtes Ergebnis behandelt.
 
 ## Klinische und beratungsbezogene Ausbildung
 
@@ -83,6 +87,8 @@ Jede dieser Studien handelt von Studierenden, die zufällig Psychologiestudieren
 Die Forschung zu KI in der Bildung stützt sich auf einen kleinen Satz psychologischer Theorien, die lange vor ihr entstanden sind. Sie zu benennen ist wichtig, denn jede sagt etwas anderes darüber voraus, ob ein Werkzeug hilft.
 
 [[cognitive-offloading|Cognitive Offloading]] besagt, dass ein Werkzeug, das Anstrengung abnimmt, damit auch das Lernen entfernt. [[productive-failure|Productive Failure]] besagt, dass das Ringen vor der Antwort der Ort ist, an dem Unterricht geschieht. [[scaffolding|Scaffolding]] besagt, dass Hilfe geplant und wieder entzogen werden muss, nicht einfach bereitgestellt. Eine Studie kann alle drei zitieren und dennoch ein Werkzeug entwerfen, das keine von ihnen erfüllt — weshalb die Theorie in den Methodenteil gehört und nicht in die Einleitung.
+
+Drei weitere bringen die Person und die Gruppe ins Bild. [[mindset|Denkweise]] fragt, ob Fähigkeit als fest betrachtet wird, [[belonging|Zugehörigkeit]] fragt, ob die studierende Person als Mitglied zählt, und [[theory-of-planned-behavior|die Theorie des geplanten Verhaltens]] fragt, ob aus einer geäußerten Absicht Handlung wird. Jede erklärt ein anderes Scheitern — eine Person, die aufgibt, eine, die sich zurückzieht, eine, die das Richtige sagt und anders handelt —, und keine ist eine Eigenschaft des Werkzeugs.
 
 Die hier am häufigsten wiederkehrenden Rahmen sind individualkognitive: [[self-regulated-learning|selbstreguliertes Lernen]] und [[metacognition|Metakognition]], Selbstwirksamkeit, [[self-determination-theory|Selbstbestimmungstheorie]] für Motivation und [[feedback|Rückmeldung]] über seine [[feedback-literacy|Literacy]]-Variante. Die Studien im Abschnitt oben sind typisch für das Muster: Jede nimmt ein Konstrukt aus dieser Familie, misst es als Mechanismus und berichtet, in welche Richtung der Pfad verläuft. Akkurt ist die Ausnahme und die interessantere: ein [[situated-learning|situiertes]] Design, in dem Auszubildende eine Praxis einüben, statt eine Proposition zu erwerben.
 

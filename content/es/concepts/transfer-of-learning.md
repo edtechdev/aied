@@ -1,7 +1,7 @@
 ---
 title: "Transferencia del aprendizaje"
 created: "2026-09-28T20:20:21-04:00"
-updated: "2026-11-15T10:24:18-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, metacognition, scaffolding, transfer-of-learning]
@@ -9,10 +9,14 @@ technology: [intelligent-tutoring]
 level: [k 12]
 confidence: high
 translation_of: concepts/transfer-of-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: translation
     date: "2026-09-28"
@@ -74,6 +78,8 @@ Un aula protegida también puede enseñar el hábito equivocado: [[shi-genai-exp
 **Delegación sensible a la capa y transferencia.** [[layer-sensitive-cognitive-offloading-writing-2026|Chen (2026)]] pone a prueba directamente la distinción de Salomon, Perkins y Globerson entre «efectos con» y «efectos de» la tecnología en la escritura asistida por [[generative-ai|IA generativa]]: un cuasiexperimento de ocho semanas encontró que la colaboración abierta con IA maximizaba el desempeño en la escritura con apoyo, pero produjo los resultados *más bajos* de transferencia cercana en condiciones independientes sin IA, mientras que un apoyo acotado con reflexión preservaba la competencia independiente. Las capas de delegación más profundas (razonamiento, estructura) predijeron peor transferencia que las capas superficiales (gramática). Es evidencia directa de aula de que las ganancias de rendimiento *con* apoyo no se transfieren al desempeño independiente *sin* apoyo, y de que la profundidad de la delegación, y no solo si se usa IA, da forma a la transferencia.
 
 Un caso complementario, aunque confundido, procede de la [[physics-education|física]]: el rediseño del curso introductorio de física nuclear y de partículas de la Universidad del Ruhr en Bochum ([[ai-particle-physics-education-redesign-2026|Mikhasenko et al., 2026]]) hizo que el estudiantado completara con éxito problemas de investigación colaborativos y ricos en recursos con asistencia de IA, pero ese mismo estudiantado promedió 20,6/80 en un examen escrito convencional sin ayuda, y varios intentos serios no lograron completar cálculos estándar. Los autores lo leen como evidencia de que el desempeño asistido no se transfiere automáticamente al desempeño sin indicaciones, y su remedio es un diseño deliberado: hacer del examen escrito el único factor determinante de la nota, publicar los problemas de clase con antelación para que el tiempo de clase se convierta en discusión preparada, y añadir preparación de prerrequisitos, ejemplos resueltos y consolidación en torno al trabajo exploratorio en el que se permite la IA.
+
+Su imagen especular es la [[deskilling|pérdida de habilidades]], en la que una capacidad nunca llega a formarse o se desvanece por falta de uso.
 
 ## Condiciones que favorecen la transferencia positiva
 

@@ -1,7 +1,7 @@
 ---
 title: "간호 교육"
 created: "2026-09-17T14:04:21-04:00"
-updated: "2026-11-07T23:52:37-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 foundations: [learner-identity]
 pedagogy: [professional-training, self-efficacy]
@@ -13,10 +13,14 @@ level: [higher ed]
 page_kind: [synthesis]
 confidence: high
 translation_of: concepts/nursing-education
-source_updated: "2026-11-07T13:45:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -31,15 +35,16 @@ connected_articles: [hardie-genai-nursing-scoping-review-2026, zhang-nursing-gen
 
 ## 생각해 볼 질문들
 
-- AI 지원 시뮬레이션은 지식과 [[self-efficacy|자기효능감]]를 믿을 만하게 향상하지만, 복잡한 정신운동 기술에 대해서는 일관되지 않고 때로는 부정적 효과를 보입니다. AI가 어디서는 옳은 [[teacher-role|교수자]]이며, 어디서는 방 안에 사람의 육체가 비협상적이어야 합니까?
+- AI 지원 시뮬레이션은 지식과 [[self-efficacy|자기효능감]]을 믿을 만하게 향상하지만, 복잡한 정신운동 기술에 대해서는 일관되지 않고 때로는 부정적 효과를 보입니다. AI가 어디서는 옳은 [[teacher-role|교수자]]이며, 어디서는 방 안에 사람의 육체가 비협상적이어야 합니까?
 - 간호 학생들은 AI를 임상 스트레스 중 정서적 위안으로 묘사합니다. 그것은 설계할 지원입니까, 아니면 관계적 [[sociocultural-learning|도제 제도]]가 자원을 충분히 받지 못하고 있다는 신호입니까?
 - 보건 과학 학생들 사이의 AI 불안은 구직 불안을 따릅니다. AI 리터러시를 가르치는 것이 치료법입니까, 아니면 그것이 [[educational-policy-ai|기관 정책]]이 대신 다루어야 할 위협의 현저성을 높입니까?
+- 간호 AI 교과는 문헌이 무엇을 논하는지에 따라, 또는 임상 현장이 무엇을 지원할 수 있는지에 따라 배열될 수 있습니다. 인프라가 불안정할 때, 프로그램은 윤리와 평가를 깊이 가르치고 저비용 시뮬레이션을 통해 운영 기술에 도달해야 하며, 도구를 기다리지 말아야 합니까?
 
 - 간호 AI 교과는 문헌이 무엇을 논하는지에 따라, 또는 임상 현장이 무엇을 지원할 수 있는지에 따라 배열될 수 있습니다. 인프라가 불안정할 때, 프로그램은 윤리와 평가를 깊이 가르치고 저비용 시뮬레이션을 통해 운영 기술에 도달해야 하며, 도구를 기다리지 말아야 합니까?
 
 ## 들어가며
 
-간호 교육은 임상 관련 지식 기반 중 가장 밀도 높은 경험적 기록을 가진 부분입니다: AI 응용에 대한 체계 전체 검토, AI 기반 시뮬레이션의 [[mixed-methods-research|혼합 방법]] 종합, 학생과 교수진 경험의 [[qualitative-research|질적]] 연구, LLM 연구에 대한 비판적 통합 검토가 나란히 놓입니다. 이것은 간호를 더 넓은 [[ai-education|AI 교육]] 분야가 임상 훈련에 대해 하는 주장들의 유용한 시험 사례로 만듭니다.
+간호 교육은 AI 교육 연구의 임상 갈래로서 가장 밀도 높은 경험적 기록을 가진 부분입니다: AI 응용에 대한 체계 전체 검토, AI 기반 시뮬레이션의 [[mixed-methods-research|혼합 방법]] 종합, 학생과 교수진 경험의 [[qualitative-research|질적]] 연구, LLM 연구에 대한 비판적 통합 검토가 나란히 놓입니다. 이것은 간호를 더 넓은 [[ai-education|AI 교육]] 분야가 임상 훈련에 대해 하는 주장들의 유용한 시험 사례로 만듭니다.
 
 간호는 의학, 약학, 치의학, 제휴 보건을 포함한 여러 프로그램 중 하나로 간호를 다루며 확장 가능한 임상 역량의 공유된 문제에 자신의 설명을 조직하는 [[medical-education|의학 및 보건 전문직 교육]]과 구별되어야 합니다. 간호 문헌은 그 페이지가 담을 수 없는 세 가지를 더합니다: AI의 문서화된 이점이 멈추는 역량 경계; 훈련생이 무엇을 할 수 있는지가 아니라 누가 간호사가 되는지가 문제인 명시적인 *전문적 정체성* 틀 짓기; 그리고 AI가 간호 역할을 대체하는 것에 대한 학생들의 불안과 보건의 디지털 전환의 수용자가 아니라 형성자로서의 간호사에 대한 교수진의 관점이라는 노동력 계층.
 
@@ -47,7 +52,7 @@ connected_articles: [hardie-genai-nursing-scoping-review-2026, zhang-nursing-gen
 
 ## AI가 간호 교육에 나타나는 방식
 
-- **네 가지 응용 영역, 되풀이되는 위험.** [[alrazeeni-transforming-nursing-education-ai-2026|Alrazeeni 외(2026)]]는 28개의 경험적 연구(2010–2025년 4월)를 검토하고 AI 응용을 [[personalized-learning|개인화 학습]], [[simulation|시뮬레이션 기반 훈련]], [[automated-assessment|자동화 평가]], 예측적 [[learning-analytics|분석]]을 갖춘 기관적 [[curriculum-design|교과]] 관리로 묶습니다. 기술적 불평등, 교수진 준비성 공백, 프라이버시와 편향 우려가 되풀이됩니다. 그들의 권고는 구체적입니다 — 응급 치료 훈련에 AI 시뮬레이션을 내장하고, 위험 학습자를 위해 [[adaptive-learning|적응 플랫폼]]을 배치하고, 실시간 [[formative-assessment|형성적]] [[feedback|피드백]]에 자동 도구를 사용하고, 진단 정확도를 영향 측정으로 채택하라는 것 — 6–12개월 다기관 파일럿 안에서 [[learning-gains|학습 결과]]와 신뢰를 추적하며.
+**"AI 지원 시뮬레이션은 간호 역량을 전반적으로 향상한다."** 그 이득은 기록된 경계에서 멈춥니다. AI 지원 시뮬레이션은 지식과 [[self-efficacy|자기효능감]]을 안정적으로 높이지만, 복합 정신운동 기술에는 **일관되지 않거나 때로 부정적인 효과**를 보입니다. 그리고 정신운동 역량은 그것으로 정의되는 전문직에서 주변적 결과가 아닙니다. 지식 향상만을 근거로 시뮬레이션을 도입하는 프로그램은 면허 시험이 측정하는 것과 다른 종점에 대한 증거를 가진 셈입니다.
 
 - **103편 연구로 그린 응용, 태도, 윤리의 지도.** [[hardie-genai-nursing-scoping-review-2026|Hardie 외(2026)]]는 31개국 103편의 논문에서 네 가지 용도(콘텐츠 제작, 시뮬레이션, 개인화 학습과 튜터링, 평가)를 찾았습니다; 59편은 경험적 연구, 44편은 논평이었습니다. 성과 결과는 혼재했고, 채택은 인식된 유용성과 AI 리터러시를 따랐으며, 세 편을 제외한 모든 논평 논문이 윤리적 우려를 제기했는데, 가장 빈번한 것은 프라이버시, 편향, 무결성이었습니다.
 

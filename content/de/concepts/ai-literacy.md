@@ -1,7 +1,7 @@
 ---
 title: KI-Kompetenz
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 foundations: [academic-integrity, ai-education, ai-literacy, educational-development]
 technology: [generative-ai, llm]
@@ -11,10 +11,14 @@ connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence, faculty-ai-com
 confidence: high
 connected_resources: [education-agent-skills, eduprompts, mglearn, onmicro-ai, playlab, pressing-prompts, student-guide-to-ai, vibes-diy, fpds-apps-and-resources, okstate-ai-oer-case-studies-doers-2026, luddy-ai-teaching-gallery]
 translation_of: concepts/ai-literacy
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -40,6 +44,7 @@ connected_articles: [age-tiered-ai-literacy-guidebooks-2026, ago-prompt-literacy
 connected_videos: [a-new-ai-literacy]
 connected_podcasts: [ai-literacy-output-versus-system, performance-illusion]
 ---
+
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
 > **KI-Kompetenz (AI Literacy)** — das Wissen, die Fähigkeiten und die kritischen Haltungen, die nötig sind, um [[ai-technologies|KI-Technologien]] in Bildungskontexten zu verstehen, zu bewerten und wirksam zu nutzen. KI-Kompetenz umfasst grundlegendes Verständnis dafür, wie KI funktioniert, praktische Kompetenz im Umgang mit KI-Werkzeugen, kritische [[ai-ed-evaluation|Bewertung von KI-Ausgaben]] und ethisches Bewusstsein für die gesellschaftlichen Folgen von KI.
@@ -103,6 +108,8 @@ Verifikation im Fach erhöht die Latte weiter. [[vega-baudrit-genai-university-c
 **Der Dimensionssatz hängt davon ab, wer unterrichtet wird.** [[feng-ai-literacy-psychological-dimensions-2026|Feng und Carolus (2026)]] filterten 2642 Datensätze auf 58 Studien zur schulischen Bildung herunter und fanden drei Konstrukte unter einem Namen: sechs Dimensionen für Lehrkräfte, acht für Studierende und einen entscheidungsorientierten Satz für Schulleitungen. KI-Wissen und -Fähigkeiten, Ethik und gesellschaftliche Folgen, generative KI-Kompetenz und eine psychologische Dimension sind in allen drei gemeinsam. Die psychologische Dimension teilt sich in kognitive Elemente — Schlussfolgern in 20 Studien, [[metacognition|Metakognition]] in 8, kognitive Bereitschaft in 7 — und nicht-kognitive, mit Einstellungen in 16, [[self-efficacy|Selbstwirksamkeit]] in 9, Motivation in 9 und emotionaler Bereitschaft in 6.
 
 Eine jüngere moderierte Mediation liefert dieser Entwicklungsaussage einen Mechanismus. [[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan, Fang und Zou]] befragten 421 Studierende und fanden, dass [[feedback|Feedback]]-Kompetenz 71.98% des Zusammenhangs zwischen GenAI-Nutzung und selbstberichtetem kritischem Denken trug, wobei der direkte Pfad nichtsignifikant wurde, sobald der Mediator einging. Reflektierendes Denken moderierte die Struktur: Bei hoher Reflexion lief der Effekt fast vollständig über [[feedback-literacy|Feedback-Kompetenz]], während bei niedriger Reflexion die Nutzung direkt mit kritischem Denken zusammenhing — das Muster, das eine reine Fähigkeitserklärung als Nutzen fehldeuten würde.
+
+Kalibrierung hat ein zweites Objekt: nicht nur, wie weit einer Ausgabe zu vertrauen ist, sondern was eine Abwesenheit von Belegen rechtfertigt. Ein Neuheitsurteil — „Ich habe keine frühere Arbeit gefunden, die dieses Argument macht; es scheint neu zu sein“ — bündelt eine Suche, einen Vergleich und eine Inferenz aus dem Nichtauffinden, und die drei können unabhängig voneinander scheitern, sodass derselbe Satz hinsichtlich der Suche gut und hinsichtlich der Behauptung schlecht kalibriert sein kann ([[bellingham-novelty-assessment-ai-literacy-2026|Bellingham & Alrofiai, 2026]]). Die Disziplin, die sie daraus ableiten, ist die Kalibrierung von Behauptungen: mehr suchen oder weniger behaupten, was eine Prompting-Fähigkeit in ein Urteil darüber verwandelt, was die Untersuchung hinter einer Antwort stützen kann.
 
 ## Wie KI-Kompetenz entwickelt wird
 

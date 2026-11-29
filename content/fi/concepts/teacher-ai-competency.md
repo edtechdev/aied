@@ -12,11 +12,15 @@ level: [k 12, higher ed]
 confidence: high
 connected_resources: [claw-ed, eduprompts, playlab, teacher-hive, teacherserver]
 translation_of: concepts/teacher-ai-competency
-source_updated: "2026-11-29T02:40:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -152,6 +156,7 @@ Suunnittelututkimuksellinen vastaesimerkki kohtelee osaamista tilannesidonnaisen
 - **Omaksumisaikomus kulkee tarpeiden tyydytyksen kautta.** 146 opettajan rakenneyhtälömallissa kompetenssin tarpeen tyydytys ennusti aikomusta käyttää GenAI:ta [[motivation|sisäisen motivaation]] ja ammatillisen kehittämisen sitoutumisen kautta (epäsuora 0,233), kun taas autonomian ja yhteenkuuluvuuden tyydytys eivät ([[yuan-teacher-need-satisfaction-genai-2026|Yuan et al., 2026)]]).
 
 Koulutus ilman lukujärjestyksessä varattua aikaa ei tavoita opiskelijoita. iRAISE:n vuoden 2026 neljän maan katsaus esittää asian rakenteellisesti: opetussuunnitelmilla, opettajankoulutuksella ja materiaaleilla on vain rajallinen vaikutus, elleivät koulut varaa aikaa digitaalisen ja tekoälylukutaidon opettamiseen erillisillä oppitunneilla tai oppiaineiden välisillä projekteilla, mikä pakottaa päättämään, mitä olemassa olevaa sisältöä tai toimintaa vähennetään tai korvataan ([[cerioli-human-centered-ai-literacy-schools-2026|Cerioli, 2026]]). Katsaus sijoittaa koulutuksen myös palkalliseen työaikaan, alkaen opettajankoulutuksesta ja jatkuen uran läpi, eriytyen oppiaineen ja roolin mukaan - ehtoja, jotka kohtelevat kompetenssia työehtona eikä henkilökohtaisena saavutuksena. Kaikissa neljässä tapaustutkimuksessa opettajien itseluottamus eikä työkalun saatavuus ratkaisi, käytettiinkö mitään.
+
 ## Opettajan tekoälyosaamisen mittaaminen
 
 [[guillen-curriculum-genai-teacher-competence-2026|Guillén-Gámez (2026)]] validoi TAM-pohjaisen diagnostiikkamittarin 434 työssä olevalle opettajalle. Käyttäytymisaikomus oli tärkein digitaalisen kompetenssin ennustaja GenAI:n käytölle opetussuunnitelman suunnittelussa, ja itsetehokkuus oli juuritekijä.
@@ -159,6 +164,8 @@ Koulutus ilman lukujärjestyksessä varattua aikaa ei tavoita opiskelijoita. iRA
 Psykometrinen tutkimus kehitti Teachers' AI Literacy Scale (TAILS) -mittarin mittaamaan tekoälylukutaitoa [[teacher-education|kieltenopettajien koulutuksessa]] operationalisoiden ED-AI-kehyksen kuusi ulottuvuutta. Mittari vastaa aukkoon arvioinneissa, jotka on kirjoitettu opiskelijoille tai yleiskäyttäjille eikä opettajille.
 
 Mittaristoa itsessään on sittemmin arvioitu. [[assessing-teachers-ai-literacy-measurement-tools-2026|Zainalin, Mohd Matoren ja Maatin vuoden 2026 systemaattinen katsaus opettajien tekoälylukutaidon mittausvälineistä]] vertailee, mitä saatavilla olevat asteikot todella mittaavat ja missä ne erkanevat, ja se on ensimmäinen luettava ennen välineen käyttöönottoa.
+
+[[wu-yi-wang-genai-readiness-scale-teachers-2026|Wu, Yi ja Wang (2026)]] rakensivat GAIRS-T:n kattamaan sen, minkä nuo instrumentit jättävät ulkopuolelle: ihmisen ja tekoälyn tehtävänjaon ja kriittisen toimijuuden, kaksi ulottuvuutta, jotka kuvaavat, mitä opettaja delegoi ja mitä hän tarkistaa. 284 kiinalaisen K-12-opettajan aineistossa kuusifaktorinen malli sopi hyvin (CFI = 0.985, RMSEA = 0.044).
 
 Näyttö siitä, että ohjelma voi liikuttaa osaamista, on ohuempaa kuin mittarikirjallisuus. [[khayitov-preservice-teacher-ai-competence-quasi-experiment-2026|Khayitov (2026)]] raportoi kvasikokeen kuudessa uzbekistanilaisessa oppilaitoksessa, jossa korkealle tasolle yltävien opettajaopiskelijoiden osuus nousi 13,9 %:sta 47,9 %:iin, mutta tulos pidettiin koostettuina frekvensseinä ja jokaisen opiskelijan arvioi oma opettajansa.
 

@@ -10,12 +10,16 @@ level: [higher ed, k 12]
 confidence: medium
 methods: [benchmark]
 ethics: [pedagogical-safety]
-updated: "2026-11-08T11:16:43-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/human-in-the-loop-ai"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -96,6 +100,7 @@ Desain human-in-the-loop menjadi sentral dalam diskusi basis pengetahuan tentang
 - Pengawasan manusia yang diterapkan dapat berarti perutean persetujuan alih-alih pertimbangan kualitas: dalam sebuah sistem kueri hibrida, kolom penerimaan hanya mengodekan apakah penyelesai berbeda dari penanya, dan tidak ada ukuran yang menilai kualitas jawaban [[student-query-demand-hybrid-ai-support-2026|Gupta et al. (2026)]].
 
 ## Di mana HITL muncul dalam penelitian basis pengetahuan
+
 - **Penilaian dan penilaian otomatis:** sistem HITL menggabungkan generasi/penilaian AI dengan validasi manusia pada penilaian jawaban singkat ([[cong-confidence-asag-2026|Cong, 2026]]), penilaian penjelasan diri ([[llm-automated-assessment-student-self-explanations|Lekshmi-Narayanan, 2026]]), dan [[automated-essay-scoring|penilaian esai]] ([[psyscore-essay-scoring-zpd-feedback|Xia, 2026]]). [[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros & Kortemeyer]] mewujudkannya dalam penilaian kimia umum [[chemistry-education|tulisan tangan]] yang berisiko tinggi: karena keandalan LLM [[multimodal|AI multimodal]] bervariasi menurut format respons (jawaban tekstual dan reaksi kimia dapat diandalkan sementara gambar dan grafik bernilai lebih buruk daripada acak) dan positif palsu tidak terdeteksi oleh siswa, mereka mengubah skor AI mentah menjadi kebijakan terima/tunda yang selektif menggunakan filter keyakinan — ambang kredit parsial, ambang risiko berbasis [[item-response-theory|IRT]], dan pengecualian jenis soal — menunda butir yang tidak pasti dan bergambar kepada manusia, sebuah pendekatan yang dikaitkan penulisnya dengan kerangka [[regulation|regulasi]] yang menetapkan AI dalam [[assessment|penilaian pendidikan]] sebagai berisiko tinggi dan mewajibkan pengawasan manusia yang terdokumentasi.
 - **Sistem umpan balik:** mewajibkan pengawasan manusia yang terdokumentasi.
 - **Penilaian HITL operasional dalam sebuah asesmen nasional (2026):** [[human-in-the-loop-ai-scoring-national-assessment-2026|Curi et al. (2026)]] mewujudkan HITL pada skala institusional dalam ujian Acredita EB di Uruguay. Karena kesalahan penilai LLM secara sistematis konservatif (menilai terlalu rendah), alur kerja itu menggunakan logika titik keputusan yang mengarahkan tinjauan manusia tepat kepada kandidat yang hasil lulus/tidaknya bergantung pada bagian Writing — respons lulus yang ditandai AI diterima dengan keyakinan, sementara kegagalan yang ditandai AI (15.3–16.5% kasus) diverifikasi oleh penilai ahli, memangkas beban penilaian penuh setidaknya 50% dengan risiko residu lolosnya kesalahan AI hanya 0.2–0.6%. Ini adalah HITL sebagai strategi alokasi sumber daya: manusia memutuskan secara presisi di tempat bias konservatif AI jika tidak akan mengubah hasil berisiko tinggi.
@@ -126,6 +131,8 @@ Desain human-in-the-loop bukan sekadar tindakan keselamatan—ia adalah **strate
 - **Pengawasan atas nasihat adopsi AI.** Karena sistem [[conversational-ai|AI percakapan]] yang dikonsultasikan oleh pengguna yang skeptis mungkin cenderung mendorong adopsi, pengawasan manusia dan evaluasi independen sangat penting. Sebuah audit yang menunjukkan sebagian besar model terdepan mengarahkan staf [[k-12]] pedesaan yang skeptis menuju [[student-engagement|keterlibatan]] menggarisbawahi kebutuhan akan nasihat AI yang transparan dan dapat diaudit alih-alih ketergantungan tanpa kritik.
 
 Seberapa kuat pengaman itu bergantung pada [[automation-bias|bias otomasi]]. Kesempatan formal untuk menerima atau menolak tidak menempatkan manusia di dalam produksi pertimbangan jika mereka menuruti keluarannya, dan korpus belum menjalankan perbandingan tersamar yang akan menunjukkan seberapa sering mereka melakukannya.
+
+[[liu-teachers-detect-ai-factual-errors-2026|Liu et al. (2026)]] mengukur pemeriksaan itu pada 303 guru sekolah dasar yang meninjau dua belas jawaban AI dengan kesalahan yang ditanam: 49,2% tidak menandai apa pun, dan pemisahan deteksi sinyal (d′ = 0,287, c = 1,105) menempatkan kegagalan pada keengganan menandai alih-alih pada ketidakmampuan membedakan.
 
 ## Miskonsepsi Umum
 

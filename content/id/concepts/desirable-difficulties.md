@@ -7,12 +7,16 @@ pedagogy: [cognitive-psychology, desirable-difficulties, learning-theories, meta
 connected_faqs: [reducing-over-reliance, study-with-ai]
 
 confidence: high
-updated: "2026-11-08T11:16:43-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/desirable-difficulties"
-source_updated: "2026-11-23T12:00:00-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -57,7 +61,7 @@ Tiga konstruk yang berkerabat menggambarkan zona tempat kesulitan yang diinginka
 
 Kegagalan produktif adalah versi terstruktur dan digerakkan teori dari ide ini: [[productive-failure|kegagalan produktif Kapur]] (PF) memformalkan perjuangan produktif sebagai desain dua fase (generasi & eksplorasi *sebelum* instruksi, lalu konsolidasi & perakitan pengetahuan). Literatur PF era AI memberi basis pengetahuan kosakata desain yang konkret untuk mempertahankan kesulitan yang diinginkan — [[kim-ai-productive-failure-adult-2026|Kim et al. (2026)]] menurunkan prinsip desain AI ([[human-ai-collaboration|kolaborasi manusia-AI]], desain reflektif, dukungan non-direktif) yang mencegah AI menghapus perjuangan itu; [[puech-pedagogical-steering-llm-productive-failure-2025|Puech et al. (2025)]] menunjukkan bahwa tutor [[llm|model bahasa besar]] dapat diarahkan untuk menahan solusi dan memancing beberapa percobaan; [[wang-safety-gap-productive-struggle-2026|Wang & Shan (2026)]] memformalkan "Safety Gap" — divergensi antara kinerja berbantuan AI dan kapabilitas tanpa bantuan — sebagai biaya penghilangan perjuangan; dan [[rhaimi-productivemath-2025|ProductiveMath]] menggunakan AI untuk menurunkan beban merancang masalah PF. Ini semua menunjukkan bahwa prinsip kesulitan yang diinginkan dapat diterjemahkan menjadi pilihan desain AI yang konkret.
 
-Kendala dapat membawa logika desain yang sama di dalam kelas menulis. Dalam unit menulis argumentatif selama sembilan minggu, [[making-ai-annoying-constrained-writing-2026|Konradt, Boote dan Taub (2026)]] memberi empat siswa sekolah menengah chatbot yang dibatasi guru yang mengajukan pertanyaan alih-alih menghasilkan prosa; siswa mendorong balik keluaran AI alih-alih mengonsumsinya, mengembangkan literasi prompt bersama kemajuan argumentasi balasan dan integrasi bukti.
+Kendala dapat membawa logika desain yang sama di dalam kelas menulis. Dalam unit menulis argumentatif selama sembilan minggu, [[making-ai-annoying-constrained-writing-2026|Konradt, Boote dan Taub (2026)]] memberi empat siswa sekolah menengah chatbot yang dibatasi [[teacher-role|guru]] yang mengajukan pertanyaan alih-alih menghasilkan prosa; siswa mendorong balik keluaran AI alih-alih mengonsumsinya, mengembangkan [[prompt-engineering|literasi prompt]] bersama kemajuan argumentasi balasan dan integrasi bukti.
 
 ## Kesulitan yang Diinginkan vs. Gesekan Kognitif vs. Gesekan Produktif
 
@@ -65,12 +69,12 @@ Karena AI dirancang agar tanpa gesekan — seketika menghasilkan ringkasan, meny
 
 | Fitur | Kesulitan yang Diinginkan | Gesekan Produktif / Kognitif |
 |---|---|---|
-| Tujuan utama | Memaksimalkan memori jangka panjang dan transfer pengetahuan | Mencegah [[cognitive-offloading|offloading kognitif]] dan mempertahankan [[active-learning|keterlibatan aktif]] |
+| [[primary-education|Tujuan utama]] | Memaksimalkan memori jangka panjang dan transfer pengetahuan | Mencegah [[cognitive-offloading|offloading kognitif]] dan mempertahankan [[active-learning|keterlibatan aktif]] |
 | Akar ilmiah | Ilmu kognitif & psikologi (Bjork, 1994) | Interaksi Manusia–Komputer (HCI) & desain UX |
 | "Ancaman"-nya | Ilusi kompetensi (merasa tahu karena terasa mudah sekarang) | [[automation-bias|Bias otomasi]] (membiarkan mesin berpikir untuk Anda) |
 | Implementasi AI | Algoritma yang mengatur waktu dan struktur latihan (penjarakan, interleaving, pengambilan kembali) | Pagar pengaman [[conversational-ai|chatbot]] dan penghalang UI yang memaksa pembelajar melakukan pekerjaannya |
 
-**Kesulitan yang diinginkan: pengoptimasi memori.** Dicetuskan oleh Robert dan Elizabeth Bjork (1994), kerangka ini berasal dari [[cognitive-psychology|psikologi kognitif]]. Ide intinya adalah bahwa strategi belajar yang terasa lebih sulit dan memperlambat kinerja awal justru menghasilkan retensi jangka panjang dan [[transfer-of-learning|transfer]] yang lebih baik. Kesulitan yang diinginkan berbicara tentang *bagaimana otak mengodekan dan mengambil kembali informasi*: jika pembelajaran terasa terlalu mudah atau lancar saat itu (seperti membaca ulang buku teks yang disorot), otak kemungkinan tidak melakukan pemrosesan mendalam yang dibutuhkan agar memori melekat. Dalam AI, alat yang menggunakan kerangka ini mengubah *[[pedagogy|pedagogi]]* sesi — misalnya, meminta siswa mengambil kembali dari memori sebelum menawarkan ringkasan (latihan pengambilan kembali), menjadwalkan tinjauan tepat sebelum lupa (penjarakan), atau mencampur jenis masalah (interleaving) alih-alih mengelompokkannya menurut kategori. Menariknya, manfaat strategi penuh usaha ini sendiri bergantung pada konten: [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger & Carvalho (2025)]] menunjukkan bahwa latihan pengambilan kembali terutama memperkuat memori verbatim (dengan menunda lupa), sedangkan memperoleh keterampilan yang dapat digeneralisasi menuntut integrasi contoh yang dikerjakan dengan latihan — sehingga "kesulitan" yang membantu harus dicocokkan dengan jenis pengetahuan yang dipelajari alih-alih diterapkan secara seragam.
+**Kesulitan yang diinginkan: pengoptimasi memori.** Dicetuskan oleh Robert dan Elizabeth Bjork (1994), kerangka ini berasal dari [[cognitive-psychology|psikologi kognitif]]. Ide intinya adalah bahwa strategi belajar yang terasa lebih sulit dan memperlambat kinerja awal justru menghasilkan retensi jangka panjang dan [[transfer-of-learning|transfer]] yang lebih baik. Kesulitan yang diinginkan berbicara tentang *bagaimana otak mengodekan dan mengambil kembali informasi*: jika pembelajaran terasa terlalu mudah atau lancar saat itu (seperti membaca ulang buku teks yang disorot), otak kemungkinan tidak melakukan pemrosesan mendalam yang dibutuhkan agar memori melekat. Dalam AI, alat yang menggunakan kerangka ini mengubah *[[pedagogy|pedagogi]]* sesi — misalnya, meminta siswa mengambil kembali dari memori sebelum menawarkan ringkasan (latihan pengambilan kembali), menjadwalkan tinjauan tepat sebelum lupa (penjarakan), atau mencampur jenis masalah (interleaving) alih-alih mengelompokkannya menurut kategori. Menariknya, manfaat strategi penuh usaha ini sendiri bergantung pada konten: [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger & Carvalho (2025)]] menunjukkan bahwa latihan pengambilan kembali terutama memperkuat memori verbatim (dengan menunda lupa), sedangkan memperoleh keterampilan yang dapat digeneralisasi menuntut integrasi [[worked-examples|contoh yang dikerjakan]] dengan latihan — sehingga "kesulitan" yang membantu harus dicocokkan dengan jenis pengetahuan yang dipelajari alih-alih diterapkan secara seragam.
 
 **Gesekan produktif (kognitif): pagar pengaman keterlibatan.** Kerangka ini berasal dari UX dan desain interaksi, di mana "gesekan" biasanya adalah musuh (checkout sekali klik, pencarian instan). Dalam teknologi pendidikan, gesekan nol berarti pemikiran nol: gesekan produktif memasukkan "polisi tidur" yang disengaja ke dalam perangkat lunak untuk mencegah pengguna mengalihkan kognisi ke mesin. Ia berbicara tentang *interaksi antara manusia dan mesin*, menjaga pengguna tetap terlibat aktif dan mencegah bias otomasi — memercayai keluaran AI secara buta tanpa mengevaluasinya. Dalam AI, alat yang menggunakan kerangka ini mengubah *perilaku dan desainnya* untuk mencegah jalan pintas — misalnya, pagar pengaman [[socratic-method|Sokrates]] yang menahan jawaban langsung dan menanyakan simbol apa yang diperhatikan siswa, titik pemeriksaan usaha yang menolak menghasilkan draf sampai tesis dan kerangka dimasukkan, atau [[feedback|umpan balik]] tertunda yang menuntut komitmen pada jawaban dan penjelasan penalaran sebelum solusinya diungkap.
 

@@ -1,7 +1,7 @@
 ---
 title: Angst und Stress
 created: "2026-08-25T09:40:00-04:00"
-updated: "2026-11-19T12:54:50-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 foundations: [academic-integrity]
 pedagogy: [social-emotional-learning, well-being]
@@ -12,10 +12,14 @@ confidence: high
 connected_faqs: [how-ai-impacts-students, ai-anxiety-wellbeing]
 level: [adult learning]
 translation_of: concepts/anxiety-and-stress
-source_updated: "2026-11-19T09:45:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -69,6 +73,9 @@ Diese Umdeutung hat im Sprechen eine Grenze: Unter 708 [[multilingual-learning|E
 - [[aivaluate-anxiety-assessment-2026|AIvaluate]] untersucht Studierendenangst während KI-vermittelter [[assessment|performanzbasierter Prüfungen]] und zeigt, dass Prüfungsangst fortbesteht und bei der Gestaltung berücksichtigt werden muss.
 - **Moralische Panik und Angst von Lehrenden:** [[moral-panic-genai-classroom|die Rahmung als moralische Panik]] zeigt, dass die Angst von Lehrenden vor GenAI frühere Paniken (Taschenrechner, Suchmaschinen) spiegelt — eine Stressreaktion auf Seiten der [[teacher-role|Lehrkräfte]], die die Unterrichtspolitik prägt.
 - **Der „Zustand der Verletzlichkeit“ von Lehrkräften und das Gefühl, „festzustecken“.** [[farazouli-navigating-uncertainty-teachers-genai-2026|Farazouli et al. (2026)]] erfassen die *Lehrenden*-Seite der KI-Angst direkt: 24 schwedische Universitätslehrende beschrieben das Aufkommen von GAI als alarmierend und überwältigend und berichteten von einem **Zustand der Verletzlichkeit** — geringes Selbstvertrauen, Unsicherheit und Unbehagen aufgrund begrenzten Wissens über die Fähigkeiten von GAI, begrenzter Erfahrung und der Angst, „den Studierenden nicht voraus zu sein“. Lehrkräfte fühlten sich „festgefahren“ zwischen utopischen und dystopischen Diskursen, belastet durch die verstärkte Verantwortung für [[bias-mitigation|Fairness]] und Qualität, und besorgt, sich inkompetent zu fühlen, wenn sie studentische Arbeiten bewerten, die möglicherweise (mit) KI erstellt wurden. Dies rahmt die KI-Angst von Lehrkräften als echte emotionale und professionelle Reaktion auf eine Neukonfiguration der Rolle — nicht als bloßen Widerstand — und plädiert dafür, das Selbstvertrauen und das Wohlbefinden von Lehrkräften zu unterstützen, nicht nur Schulungen zu Tools.
+- **Angst ist nicht die Umkehrung von Bereitschaft.** Zwei Lehrkräftestichproben aus 2026 verorten Angst eher mit Engagement als gegen es: [[pinto-llorente-responsible-genai-preservice-teachers-2026|Pinto-Llorente et al. (2026)]] fanden bei 298 Lehramtsstudierenden eine positive Korrelation mit günstigen Einstellungen (ρ = 0,28) und digitalem Flow (ρ = 0,26), und [[wu-yi-wang-genai-readiness-scale-teachers-2026|Wu et al. (2026)]] fanden nahezu Nullkorrelationen mit Abhängigkeitsangst und Technostress bei 284 K-12-Lehrkräften.
+
+- **Ein lehrkräftebezogenes Stresskonstrukt, das sich von KI-Angst unterscheidet.** [[zhao-genai-stress-scale-k12-teachers-2026|Zhao, Li, Fang & Long (2026)]] entwickelten und validierten in erster Fassung die GenAI-Stress-Skala für chinesische K-12-Lehrkräfte (T-GenAISS) mit 612 Befragten und modellierten GenAI-Stress als transaktionale Bewertung — Anforderungen, die die Ressourcen übersteigen — statt als frei schwebende Angst vor der Technologie. Sieben Dimensionen traten hervor, darunter technologische Abhängigkeit, Arbeitsplatzersetzung, Verletzung der Privatsphäre und Verstöße gegen ethische Grundsätze, sodass das Konstrukt reizgebunden und lehrkräftespezifisch ist statt eine umbenannte Variante der KI-Angst Lernender.
 
 - **Die Version der Entwicklerinnen: Hochstapler-Gefühl und ethisches Unbehagen.** [[educational-development|Akademische Entwickelnde]] an zwei südafrikanischen Einrichtungen sollten institutionelles Vertrauen in Werkzeuge verkörpern, deren Folgen sie selbst noch ausloteten („Ich fühle mich wie eine Hochstaplerin …“), während sie Technologie vermittelten, deren Angemessenheit sie bezweifelten — affektive Arbeit, die das Papier als konstitutiv behandelt, nicht als nebensächlich ([[beyond-the-algorithm-academic-developers-digital-mediators-2026|Sithole, 2026]]).
 - **Antizipatorische Schuld: Bedrängnis, die der Erfahrung vorausgeht.** [[vassallo-ai-guilt-complex-faculty-2026|Vassallo (2026)]] befragte akademisches Personal einer maltesischen Universität (109 Antwortende) und fand, dass sich Schuld über KI an die Furcht vor Übertretung heftet und nicht an deren Erfahrung: Der AI Guilt Index (α = 0.88) bezog seine stärkste Zustimmung aus der Sorge, dass KI-Nutzung die eigene Glaubwürdigkeit untergräbt (34.9%), und dem Gefühl, [[academic-integrity|zu betrügen]] (25.7%), während Reue *nach* der Nutzung zuletzt rangierte (9.2%). Das Paradox ist, dass die kleine Gruppe der Nicht-Nutzenden höhere Schuld berichtete (M = 3.25) als jede Nutzendengruppe (M = 2.32) — weil Vermeidende ihre Ängste nie erproben, kann Vermeidung die Bedrängnis erhalten, die sie verhindern sollte. Schuld war am höchsten unter Berufsanfängerinnen und -anfängern im akademischen Bereich (M = 2.71) und am geringsten unter langjährigen (M = 2.03), und sie verlief mit Verbergen statt mit Ehrlichkeit, korrelierend mit der Begrenzung von KI-Nutzung aus Unbehagen (r = .62) und mit der Vermeidung von Offenlegung gegenüber Kolleginnen und Kollegen (r = .50), aber nicht mit formeller [[ai-use-disclosure|Offenlegung]] (r = .08).
@@ -133,6 +140,7 @@ Die positive Seite: KI-Systeme erkennen und helfen zunehmend, Stress und Angst z
 [[well-being|Wohlbefinden]] ist der breite positive Zustand (emotionale, psychische, soziale Gesundheit), den KI stützen oder untergraben kann. **KI-Angst und Stress** ist das spezifische, messbare Emotionskonstrukt in diesem Raum — es benennt den diskreten negativen Affekt und seine produktiven Nutzungen, und es hat seine eigene eigene Evidenzbasis (Stress durch Prüfungsaufsicht, produktive KI-Angst, KI-getriebene Stresserkennung). Statt mit Wohlbefinden zu konkurrieren, entwickelt diese Seite die Angst-/Stressdimension in der Tiefe und verlinkt stark auf [[well-being|Wohlbefinden]], [[social-emotional-learning|sozial-emotionales Lernen]], [[affective-computing|affective computing]] und [[remote-proctoring|Fernaufsicht bei Prüfungen]].
 
 ## Praktische Orientierung
+
 - **Für Angst gestalten, nicht nur für Integrität.** Prüfungsaufsichts- und KI-Beobachtungssysteme sollten falsche Beschuldigungen und Stress durch Überwachung minimieren, besonders für unerfahrene und vulnerable Studierende; Beobachtung mit zugänglichen Alternativen und klarer Kommunikation paaren.
 - **Produktive Angst nutzen.** Statt KI-Angst nur zu senken, die Verifikation, Überarbeitung und Selbst-[[regulation|Regulation]] stützen, die ängstliche, aber engagierte Studierende bereits zeigen.
 - **KI nutzen, um Stress zu erkennen und zu lindern** — über affective computing, tragbare Sensorik und Campus-Werkzeuge für Wohlbefinden — und dabei den Datenschutz schützen.

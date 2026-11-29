@@ -1,7 +1,7 @@
 ---
 title: 教師教育
 created: "2026-10-10T22:55:24-04:00"
-updated: "2026-11-24T17:30:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 connected_faqs: [faculty-development-ai]
@@ -9,11 +9,15 @@ audience: [instructors]
 discipline: [teacher education]
 level: [higher ed, k 12, adult learning]
 confidence: high
-source_updated: "2026-11-24T17:30:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_of: concepts/teacher-education
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -107,7 +111,8 @@ connected_articles: [shukla-ai-teacher-education-frameworks-review-2026, bicer-g
 - **自信ではなく能力を測ってください。** [[capability-decision-model-teacher-readiness-2026|Mnguni(2026)]]は、自己報告のTPACKと知覚された行動統制がともに一般的な自信を指標している可能性があると論じ、準備の程度を自己報告だけではなく授業設計の課題とプロンプト評価の課題で採点することを提案し、AI-TPACKの能力を態度と意図の上流に置いています。
 - **語ることと行うことの乖離を埋める。** 教師はしばしば操作的な AI スキルを主張しながら、それを教授学的に応用することに苦慮します。知識から実践された行動へと進む PD を設計してください([[teachers-ai-knowledge-genai-lesson-planning-2026|授業計画]])。
 - **模擬的な実践を用いて養成の規模を拡大する。** [[educasim-cs1-instructional-practice|EducaSim]]型の模擬的な教室は、養成中の教師にフィードバックを伴う低コストで高頻度の訓練を与えます——限られた生のコーチングを補うものです。
-- **信念と信頼に取り組む。** [[self-efficacy|自己効力感]]は AI-TPACK を予測し、強い伝統的な教育の信念は障壁になりうます。[[trust|信頼]]は透明性/公平性によって形づくられます——スキルだけでなく、これらの心理的な要因に注意を払ってください。
+- **信念と信頼に取り組む。** [[self-efficacy|自己効力感]]は AI-TPACK を予測し、強い伝統的な教育の信念は障壁になりえます。[[trust|信頼]]は透明性/公平性によって形づくられます——スキルだけでなく、これらの心理的な要因に注意を払ってください。
+- **責任ある利用は、接触ではなく創造的な実践を通じて築く。** 298名の養成前段階の教師の間で、[[pinto-llorente-responsible-genai-preservice-teachers-2026|Pinto-Llorente、Martín-Sánchez、Del Moral-Marcos（2026）]]は、創造性（β = 0.42）とデジタル・フロー（β = 0.37）が責任ある利用の志向を予測した一方、生成AIの利用頻度は予測しなかったことを見出しました。
 
 - **教室の葛藤から遡って考える。** [[preservice-teachers-responsible-genai-2026|Kohnke 他 (2026)]]は、香港のある大学の**17人の養成前段階の教師**にインタビューし、予想される教室での葛藤から教師教育の設計上のニーズへと遡って考えました。養成前段階の教師は、GenAI に駆動された環境における**[[academic-integrity|アカデミック・インテグリティ]]、プライバシー、本質的な人間のスキルの保全**への懸念を提起し、責任ある利用を付加物として扱うのではなく、**倫理、[[privacy|プライバシー]]、AI リテラシー**(批判的思考のスキルとともに)を教師の養成全体に織り込むという[[curriculum-design|カリキュラム]]への示唆を指摘しました。
 - **教師の省察における認知的媒介者としての AI(2026年):** 実践に基づく Reflective Triangle Model は、AI を用いて個人の教師の省察と学習コミュニティにおける共有された専門的知識とを媒介し、省察が集団的な専門的な学びに転換しないというよくある失敗に対処します([[reflective-triangle-model-teacher-ai-2026|Nguyen, 2026]])。

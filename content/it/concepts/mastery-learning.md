@@ -6,12 +6,16 @@ technology: [adaptive-learning, personalized-learning]
 assessment: [assessment]
 confidence: medium
 created: "2026-10-14T22:15:00-04:00"
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-11-29T13:23:43-05:00"
 translation_of: concepts/mastery-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -43,6 +47,8 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, neural
 ## Introduzione
 
 Il mastery learning sostiene che il rendimento dovrebbe essere mantenuto costante mentre tempo e supporto variano: gli studenti lavorano attraverso unità piccole e ben sequenziate e ricevono feedback correttivo fino a soddisfare un criterio di padronanza, anziché essere fatti avanzare a prescindere da ciò che hanno imparato. La riformulazione di Bloom rende la [[formative-assessment|valutazione formativa]] frequente e una definizione esplicita di competenza centrali per l'istruzione, ed è esattamente quella combinazione — diagnosi, feedback, ritmo adattivo — che [[adaptive-learning|i sistemi adattivi]] e [[intelligent-tutoring|il tutoring intelligente]] automatizzano. L'IA allarga quindi la fattibilità degli approcci basati sul mastery e affila la questione se il feedback generato sia calibrato abbastanza bene da certificarlo.
+
+Anche la prestazione non assistita al livello di criterio è la prova pratica per la [[deskilling|dequalificazione]].
 
 ## Origini e idea centrale
 

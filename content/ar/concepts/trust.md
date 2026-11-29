@@ -7,10 +7,14 @@ technology: [educational-robotics, intelligent-tutoring]
 ethics: [trust]
 confidence: high
 translation_of: concepts/trust
-source_updated: "2026-11-17T09:26:00-05:00"
+source_updated: "2026-11-24T10:45:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-12"
@@ -23,7 +27,7 @@ ai_assist:
     role: translation
     date: "2026-11-22"
     agent: hermes-agent
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T12:46:38-05:00"
 connected_concepts: [explainable-ai, trust-calibration, ai-literacy, critical-thinking, cognitive-offloading, educational-robotics, ethics, intelligent-tutoring, ai-sycophancy, human-ai-collaboration, remote-proctoring, social-norms-ai-use]
 connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, lucau-uneven-use-similar-trust-genai-2026, ilieva-agentic-genai-higher-education-2026, mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai, qu-wang-disclose-or-not-genai-2026, genai-teacher-feedback-comparison, care-full-feedback-genai, ai-fallibility-warning-help-seeking, calibrating-trustworthiness-llm-education-2026, ai-overreliance-complex-adaptive-system-2026, fouad-bentley-trust-utility-gap-physics-2026, t2i-competence-paradox-2026, task-context-trust-educational-hri-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, ai-pedagogical-accompaniment-amico, best-response-student-ai-dialog-2026, ai-adaptation-gap-higher-education-2026, bassett-ai-detectors-education-2026, genai-use-usefulness-student-experience-australia-2026, mejia-domenzain-ml-findings-teachers-blended-2026, xai-teachers-trust-edtech-recommendations-2026, vahedian-children-attitudes-ai-chatbot-2026, student-perspectives-ai-writing-grading-2026, trust-in-ai-psychological-profiles-ml-2026, bounded-reliance-ai-writing-feedback-2026, ai-empowerment-threat-genai-dependence-2026, observer-perceptions-genai-interpersonal-trust-2026, tuo-armada-multi-agent-debate-overreliance-2026, trust-calibration-genai-collaborative-regulation-2026, zhu-creative-agency-trust-genai-art-2026, yan-genai-employability-career-self-efficacy-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, mcgehee-trail-educator-trust-readiness-ai-2026, ayres-critical-ai-literacies-media-literacy-2026]
 ---
@@ -49,7 +53,9 @@ connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, lucau-uneven-use-sim
 
 ## الثقة في أنظمة الذكاء الاصطناعي
 
-يفحص [[research-methods-aied|البحث]] في قاعدة المعارف هذه متى يثق المتعلّمون اعتماداً على إرشاد وُلِّد بالذكاء الاصطناعي. [[ai-fallibility-warning-help-seeking|تحذيرات قابلية الخطأ في الذكاء الاصطناعي]] يمكن أن تُحسّن المعايرة: تدخّل شفافية بسيط يُخبر الطلاب أن مُدرِّساً آلياً قد يخطئ رفع [[help-seeking|طلب المساعدة]] في نظام تدريس ذكي رياضي، بما يقترح أن الحدود الصادقة تُعزّز الاعتماد الملائم بدل أن تُقوّضه. يُظهر [[calibrating-trustworthiness-llm-education-2026|التصميم المشترك لمقاييس الثقة]] مع مهندسي التعلم أن الثقة تُبنى في أفضل الأحوال على معايير قابلة للملاحظة ومُتفق عليها لا على قدرة مفترضة. تكشف دراسات [[fouad-bentley-trust-utility-gap-physics-2026|الفيزياء]] و[[t2i-competence-paradox-2026|توليد الصور]] عن *فجوة ثقة-فائدة* مستمرة — يجب على المستخدمين أن يوزنوا الكفاءة الظاهرة لأداة مقابل موثوقيتها الفعلية في مهمة. بين أصغر المستخدمين، وجد [[vahedian-children-attitudes-ai-chatbot-2026|Vahedian Movahed & Martin (2025)]] أن 52% من الأطفال (أعمار 6–14) وثقوا عموماً بشاتبوت مُكيّف للعمر و35% وثقوا به كمدرِّس أو صديق، مع نحو ثلث مستعدين للثقة إليه بأخبارهم الخاصة؛ كما اختبر الأطفال مصداقيته بنشاط بأسئلة ذات جواب معروف، ولم تُظهر الثقة فروقاً ذات دلالة إحصائية بين مستويات الصف — مما يُصور كيف يمكن أن تتشكل الثقة المبكرة قبل التقييم النقد. 
+يفحص [[research-methods-aied|البحث]] في قاعدة المعارف هذه متى يثق المتعلّمون اعتماداً على إرشاد وُلِّد بالذكاء الاصطناعي. [[ai-fallibility-warning-help-seeking|تحذيرات قابلية الخطأ في الذكاء الاصطناعي]] يمكن أن تُحسّن المعايرة: تدخّل شفافية بسيط يُخبر الطلاب أن مُدرِّساً آلياً قد يخطئ رفع [[help-seeking|طلب المساعدة]] في نظام تدريس ذكي رياضي، بما يقترح أن الحدود الصادقة تُعزّز الاعتماد الملائم بدل أن تُقوّضه. يُظهر [[calibrating-trustworthiness-llm-education-2026|التصميم المشترك لمقاييس الثقة]] مع مهندسي التعلم أن الثقة تُبنى في أفضل الأحوال على معايير قابلة للملاحظة ومُتفق عليها لا على قدرة مفترضة. تكشف دراسات [[fouad-bentley-trust-utility-gap-physics-2026|الفيزياء]] و[[t2i-competence-paradox-2026|توليد الصور]] عن *فجوة ثقة-فائدة* مستمرة — يجب على المستخدمين أن يوزنوا الكفاءة الظاهرة لأداة مقابل موثوقيتها الفعلية في مهمة. بين أصغر المستخدمين، وجد [[vahedian-children-attitudes-ai-chatbot-2026|Vahedian Movahed & Martin (2025)]] أن 52% من الأطفال (أعمار 6–14) وثقوا عموماً بشاتبوت مُكيّف للعمر و35% وثقوا به كمدرِّس أو صديق، مع نحو ثلث مستعدين للثقة إليه بأخبارهم الخاصة؛ كما اختبر الأطفال مصداقيته بنشاط بأسئلة ذات جواب معروف، ولم تُظهر الثقة فروقاً ذات دلالة إحصائية بين مستويات الصف — مما يُصور كيف يمكن أن تتشكل الثقة المبكرة قبل التقييم النقد.
+
+**قد تتجاوز الثقة العلائقية ما يستطيع النظام مبادلته.** يجادل [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] بأن التعاطف المُحاكى الذي يُلتبس برعاية متاحة عند الطلب هو أخطر مخاطر روبوتات المحادثة، لأن المستخدمين يفصحون لواجهة لا تستطيع أن تبادلهم. وتصف مقابلات مع مستخدمين متكرّرين حدّةً مفاجئة عند تدخّل أنظمة السلامة، بما في ذلك رفض الحواجز الحمائية في اللحظات التي كانت أشدّ ما يهمّ.
 
 للشفافية بشأن *ما هو النظام* — لا ما يستطيع فعله فحسب — أثر أيضاً في المعايرة: جعل نموذج المرافقة Amico هويته وحدوده صريحة، ووجدت تجربته الإيطالية-الصينية أن المتعلّمين أدركوه كأداة دعم محدودة لا كمُدرِّس مستقل أو بديل علائقي، متجنبين الثقة المجسّمة الزائدة ([[ai-pedagogical-accompaniment-amico|Benedetti (2026)]]).
 
@@ -139,4 +145,3 @@ connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, lucau-uneven-use-sim
 **«إذا زادت ثقة المتعلّمين به، فسيستخدمونه بحذر أكبر — أو على الأقل استخدامًا ملائمًا.»** النمط الموثَّق هو العكس. فبين 432 طالب بكالوريوس يحلّون مسائل بايثون مع اقتراحات دقيقة وأخرى مضلِّلة عن قصد، تنبّأت الثقة الأكبر بـ**اعتماد ملائم أقلّ** (r = −.42)، وقبل الطلاب 86.03% من الاقتراحات المضلِّلة. فالثقة ليست وكيلًا عن المعايرة؛ انظر [[trust-calibration|معايرة الثقة]].
 
 **«التحذيرات الصادقة عن قابلية الخطأ ستُقوّض الثقة بمدرّس خصوصي.»** إنها تُحسّن السلوك. فـ[[ai-fallibility-warning-help-seeking|التحذيرات من قابلية خطأ الذكاء الاصطناعي]] في نظام تدريس ذكي رياضي زادت [[help-seeking|طلب المساعدة]] بدل أن تخفض الاستخدام، ما يقترح أن الإفصاح عن الحدود يعزّز الاعتماد الملائم لا أن يُقوّضه.
-

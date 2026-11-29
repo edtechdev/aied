@@ -1,16 +1,20 @@
 ---
 title: למידה מסתגלת
 created: "2026-10-12T19:40:00-04:00"
-updated: "2026-11-23T13:15:00-05:00"
+updated: "2026-11-29T13:06:59-05:00"
 type: concept
 pedagogy: [scaffolding]
 technology: [cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, student-modeling]
 confidence: high
 translation_of: concepts/adaptive-learning
-source_updated: "2026-11-22T12:23:33-05:00"
+source_updated: "2026-11-24T09:30:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -61,6 +65,8 @@ connected_articles: [adapt-adaptive-lesson-plan-transformer, adaptive-ai-scaffol
 **ההעסקה הפדגוגית, לא היכולת הטכנית, היא מה שמניע הסתגלות.** סקירה בת 15 שנה של 127 מחקרי הוראה פרטית חכמה מוצאת שרוב המערכות נבנו סביב מה שהטכנולוגיה יכולה לעשות ולא סביב עקרון פדגוגי מוצהר,, וקובעת את תשואת ה-ITS הממוצעת בכ-20% לעומת עד 98% בהוראה פרטית אנושית ([[zerkouk-comprehensive-review-its-2025|Zerkouk et al. (2025)]]).
 
 אימוץ, ולא מנגנון ההסתגלות, היה האילוץ המחייב בניסוי אקראי מבוקר בן שנתיים במחוז: קיפול ההרשמה לשלב בודד העלה את האימוץ במפגש הראשון מכ-45% ל-83% על שינויי עיצוב בלבד, ותשואות הכוונה-לטיפול גדלו ככל שהאימוץ עלה ([[virtual-tutoring-computer-assisted-learning-takeup-2026|Oreopoulos et al. (2026)]]).
+
+**התאימו את תנאי-הנגד לפני שמזקפים את ההסתגלות.** בניסוי אקראי מבוקר רשום ([[rct|RCT]]) של 8,647 תלמידים ב-105 בתי ספר יסודיים כפריים בסין, תוכנית CAL מונעת-בינה מלאכותית ו[[adaptive-learning|מסתגלת]] הושוותה לגרסה לא-מסתגלת על פני תוכן, חומרה, לוח זמנים, משחוק ומשוב. ההסתגלות לבדה הניבה -0.037 SD לעומת CAL רגיל, כאשר הרווח בר-הסמך שולל אפקט חיובי משמעותי ([[ma-ai-cal-rct-rural-china-2026|Ma et al., 2026]]).
 
 סקירה מיושרת-PRISMA של 44 מחקרים מוצאת שספרות המעורבות נטתה ל[[student-engagement|מעורבות התנהגותית]] ודלה ביותר במעורבות סוכנית, ומדווחת על אפקט חידושיות — מעורבות מדעיכה לאורך זמן במחקרים אורכיים של ALEKS ו-W-Pal לאחר שחידושיות הכלי דעכה ([[simon-student-engagement-adaptive-learning-2026|Simon, Zeng & Fryer (2026)]]).
 

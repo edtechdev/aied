@@ -12,11 +12,15 @@ level: [k 12, higher ed]
 confidence: high
 connected_resources: [claw-ed, eduprompts, playlab, teacher-hive, teacherserver]
 translation_of: concepts/teacher-ai-competency
-source_updated: "2026-11-29T02:40:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 translation_note: "*Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -157,6 +161,8 @@ Designový protipříklad pojímá kompetenci jako situační, nikoli jako pří
 Psychometrická studie vyvinula Škálu gramotnosti učitelů v oblasti AI (TAILS) k měření gramotnosti v oblasti AI v rámci [[teacher-education|vzdělávání učitelů jazyků]] a operacionalizovala šest dimenzí rámce ED-AI. Nástroj zaplňuje mezeru v hodnoceních psaných pro studenty nebo běžné uživatele, nikoli pro učitele.
 
 Krajina nástrojů byla od té doby přezkoumána. [[assessing-teachers-ai-literacy-measurement-tools-2026|Systematický přehled nástrojů pro měření gramotnosti učitelů v oblasti AI Zainala, Mohd Matore a Maata z roku 2026]] srovnává, co dostupné škály skutečně měří a kde se rozcházejí, což je první věc, kterou je třeba si přečíst před přijetím některé z nich.
+
+[[wu-yi-wang-genai-readiness-scale-teachers-2026|Wu, Yi a Wang (2026)]] vytvořili GAIRS-T, aby pokryli to, co tyto nástroje vynechávají: dělbu úkolů mezi člověkem a AI a kritickou agenturnost, dvě dimenze, které popisují, co učitel deleguje a co kontroluje. Na 284 čínských učitelích K-12 šestifaktorový model sedl dobře (CFI = 0,985, RMSEA = 0,044).
 
 Důkazy, že program dokáže pohnout kompetencí, jsou řidší než literatura o nástrojích. [[khayitov-preservice-teacher-ai-competence-quasi-experiment-2026|Khayitov (2026)]] referuje o kvaziexperimentu v šesti uzbeckých institucích, v němž podíl budoucích učitelů na vysoké úrovni vzrostl z 13,9 % na 47,9 %, ale výsledek zůstal agregovanými frekvencemi a každého studenta hodnotil jeho vlastní vyučující.
 

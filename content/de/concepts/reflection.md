@@ -12,12 +12,16 @@ level: [higher ed, k 12]
 page_kind: [synthesis]
 connected_faqs: [does-ai-help-students-learn, designing-ai-into-learning, reducing-over-reliance]
 confidence: high
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 translation_of: "concepts/reflection"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-23T12:00:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-07"
@@ -47,7 +51,7 @@ Zwei weitere Unterscheidungen ordnen die Literatur. Die erste ist die *Tiefe*: R
 
 ## Wie Reflexion mit Selbsteinschätzung, Metakognition und E-Portfolios zusammenhängt
 
-Die Grenzarbeit ist hier wichtiger als auf den meisten Konzeptseiten, weil vier benachbarte Seiten jeweils einen Teil des Terrains besitzen und Praktikerinnen und Praktiker die Wörter in Rubriken routinemäßig austauschbar verwenden.
+Die Grenzarbeit ist hier wichtiger als auf den meisten Konzeptseiten, weil vier benachbarte Seiten jeweils einen Teil des Terrains besitzen und Praktikerinnen und Praktiker die Wörter in [[rubrics|Rubriken]] routinemäßig austauschbar verwenden.
 
 Was sie **teilen**, ist real. Alle richten die Aufmerksamkeit der lernenden Person auf ihre eigene Arbeit zurück, alle sind mit [[agency|Handlungsfähigkeit der Lernenden]] und Selbstwahrnehmung verbunden, alle lassen sich durch Scaffolding stützen und alle können für eine Note erbracht werden. Jede von ihnen wird im selben Zeitraum auch durch generative KI umgeschrieben, weshalb dieselben Studien über diese Seiten hinweg wiederkehren. Reflexion ist diejenige in der Gruppe, deren Produkt ein *Text* ist, und dort hört die Familienähnlichkeit auf, nützlich zu sein.
 
@@ -115,6 +119,8 @@ Für Lehrkräfte fungiert das Konstrukt zugleich als [[educational-development|p
 [[teachers-reflective-regulators-cognition-offloading|Ho und Chen (2026)]] ergänzen die Prozesssicht von 18 Lehrkräften aus dem chinesischen Kernland und Hongkong, deren Aussagen sich zu drei Mustern fügen: das Erkennen der Notwendigkeit, GenAI zu nutzen, das Umverteilen von Kognition und das reflexive Wieder-Anknüpfen nach der Nutzung. [[reflective-triangle-model-teacher-ai-2026|Das Reflective Triangle Model (2026)]] verbindet Selbstreflexion, kollaborative Reflexion und Gemeinschaftsreflexion in einer professionellen Lerngemeinschaft in einer vierwöchigen Fallstudie mit sechs Lehrkräften, mit KI als kognitiver Vermittlerin statt als Bewerterin.
 
 Vorbereitung zählt zudem unabhängig vom Werkzeug. [[metacognitive-training-ai-socratic-scaffolding-preservice-2026|Zhang et al. (2026)]] stellten in einem 2 × 2-Design mit 60 Lehramtsstudierenden metakognitives Strategietraining gegen ein Placebo-Modul und einen als [[socratic-method|sokratischen]] Reflexionspartner konfigurierten LLM gegen traditionelle digitale Werkzeuge. Beide Haupteffekte waren für die Qualität der schriftlichen Reflexion im Posttest signifikant.
+
+Reflexion kann auch durch die Grenzen des Werkzeugs selbst ausgelöst werden. In einer dreiwöchigen Einzelfallstudie begleiteten [[nuzzo-ai-reflective-partner-tpack-2026|Nuzzo und De Marco (2026)]] eine Lehrkraft der Sekundarstufe aus den Geisteswissenschaften, die eine Unterrichtsstunde zu Sanguinetis *Laborintus* entwarf: Die GenAI-Lesart war flüssig, kollabierte das Gedicht aber in generische Kategorien, und die Lücke zwischen rhetorischer Plausibilität und hermeneutischer Präzision erzeugte, was die Autorinnen und Autoren pädagogische Dissonanz und reflektierende Neurahmung nennen. Statt die Ausgabe zu übernehmen oder zu verwerfen, baute sie das Arbeitsblatt um „Was hat die KI übersehen?“ herum und machte die generierte Interpretation so zum Gegenstand studentischer Prüfung. Die Ko-Agenz von Mensch und KI blieb durchweg asymmetrisch — das System bot Alternativen an, während die epistemische und pädagogische Verantwortung bei der Lehrkraft blieb.
 
 In einer Kartierung von 26 Studien zu KI im Service-Learning war Reflexion die am wenigsten bediente Phase — drei Studien erreichten sie, und eine deckte alle vier ab —, sodass die Phase, die aus Service erst Lernen macht, dort am dünnsten mit KI-Unterstützung versorgt ist ([[yusuf-service-learning-mapping-2026|Yusuf et al., 2026]]).
 

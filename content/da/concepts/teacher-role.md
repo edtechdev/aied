@@ -10,11 +10,15 @@ audience: [instructors, faculty developers, learners]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/teacher-role
-source_updated: "2026-11-25T07:20:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 translation_note: "*Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -38,6 +42,7 @@ connected_podcasts: [teacher-role-curator-of-learning]
 ---
 
 *Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*
+
 > **Undervisning**: hvordan AI omformer underviseres arbejde, identitet og handlingsrum. Med over 50 artikler, der undersøger denne dimension, dokumenterer vidensbasen en grundlæggende forandring: fra eneste vidensautoritet til orkestrator af menneske-AI-læringsmiljøer. Denne side går ud over at beskrive denne forskydning; den detaljerer, hvad lærere faktisk *gør* anderledes, hvordan de kan tilpasse deres praksis, og hvordan de knytter an til [[learning-design|læringsdesign]], [[ai-literacy|AI-kompetence]] og [[academic-integrity|akademisk integritet]].
 
 > Malyn-Smith et al. (2026) kalder dette det mere-menneskelige paradoks: i seks scenarier for 2030, der er samskabt af 20 forskere fra 13 lande, intensiverer AI-mætningen det menneskelige pædagogiske arbejde i stedet for at fortrænge det. Scenarierne beskriver AI som "læringsøkosystemets ventilationsanlæg", noget man kun bemærker, når det svigter.
@@ -115,6 +120,8 @@ Nyere arbejde udvider orkestreringsmetaforen til rigere rollkonceptualiseringer:
 - **Facilitator, hvis funktion kan uddelegeres delvist.** [[kuhail-great-debaters-ai-facilitators-2026|Kuhail et al. (2026)]] lod 32 STEM-studerende debattere under en menneskelig ordstyrer, en AI-chatbot (GPT-4, promptet med de adfærdsmønstre, man forventer af undervisere: neutralitet, lige taletid, korte anvisninger, håndhævelse af emnet, opfølgende spørgsmål, deeskalering) eller begge i tur, og fandt ingen signifikant forskel i effektivitet, fornøjelse, tilfredshed, anvendelighed eller intention om at bruge det igen (t = 0,23 til 1,30, p = 0,198 til 0,818). Forfatterne læser nulresultatet som en normalisering af [[human-ai-collaboration|menneske-AI-samarbejde]] i regelbundne diskussioner, ikke som ækvivalens. Vejen til genbrug var forskellig: under menneskelig ordstyring drev tilfredshed intentionen om at bruge, mens opfattet anvendelighed gjorde det under AI-ordstyring (0,806 mod 0,495), så en AI-faciliteret aktivitet overlever på påvist anvendelighed snarere end på, hvor fornøjelig den føles. Den praktiske læsning er AI-ordstyring som en skaleringshjælp til store eller tyndt bemandede kurser under menneskelig overvågning, med ligestilling uverificeret for sarkasme, indirekte sprog og minoritetskommunikationsstile.
 - **Sætter af formål, ikke kun af kompetencer.** [[fagerlund-competency-agency-purposes-ai-education-2026|Fagerlund et al. (2026)]] interviewede 13 finske lærere fra førskole til 9. klasse om, hvorfor elever skal lære om og med AI, og læste deres redegørelser gennem Biestas kvalificering, socialisering og subjektivering. Kvalificering var det klareste og mest konkrete formål og dækkede AI både som læringsmål og som værktøj for læring; socialisering fremstod som at dyrke gunstige holdninger til AI og forberede eleverne som AI-kompetente fremtidige arbejdstagere; subjektivering, selvbestemt og personligt meningsfuld involvering, blev anerkendt som vigtig, men havde ingen konkrete undervisningsstrategier bag sig og hvilede på "at diskutere og overveje". Forfatterne foreslår *informeret AI-handlingsrum*, med subjektivering i centrum og kompetencer som dens fundament, hvilket giver undervisningsrollen en formålsfastsættende pligt: gør "hvorfor" eksplicit, så færdigheder får kontekst i stedet for at stå som mål i sig selv, og suppler tekniske rammer som [[tpack|teknologisk pædagogisk indholdsviden]] med vedvarende opmærksomhed på uddannelsesmæssigt formål.
 - **Adoption er ikke den samme løftestang som præstation.** Blandt 200 lærere i Nordsumatra havde AI-brug ingen direkte effekt på lærerpræstation (β = 0,112, p = .087), mens organisatorisk medborgerskabsadfærd medierede den ved β = 0,370, så det er det ekstra-rolle, samarbejdsorienterede arbejde omkring værktøjet snarere end værktøjet selv, der omsætter brug til præstation ([[ai-use-teacher-performance-north-sumatra-2026|Sherly et al. (2027)]]).
+
+Erstatning afvises af alle adspurgte grupper, og det, der ses som delegerbart, er snævert. På tværs af 20 deltagere fra undervisere, studerende og uddannelsesudviklere blev teknologi indrammet som bistand snarere end substitution: den eneste del af rollen, deltagerne ville overdrage, er formidling af information, mens dømmekraft, diagnosticering og ansvarlighed blev beskrevet som voksende snarere end skrumpende ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). Spændingen i den fremstilling er indre: de samme deltagere beskrev rollen som voksende og som sværere at afgrænse, hvilket hverken passer med erstatningsfortællingen eller med en simpel forstærkningsfortælling.
 
 - **Oversætter af styring til klasseværelsesbetingelser.** [[socorro-philosophical-leadership-ai-2026|Socorro Márquez, Reyes Ortiz og Torrez Meruvia (2026)]] syntetiserer 137 kilder til en *filosofisk ledelses*rolle med tre faser: etisk dømmekraft før brug, pædagogisk vejledning under den og politikoversættelse. Her omdanner læreren overnational vejledning — privatliv, gennemsigtighed, ansvarlighed — til promptbetingelser, evalueringsbetingelser og afvisninger, som studerende kan se blive håndhævet. Reviewets gennemarbejdede eksempel holder personligt identificerbare oplysninger ude af prompts og gør modelleringen eksplicit frem for annonceret. Rollen er argumenteret frem snarere end målt: reviewet rapporterer ingen test af, om filosofisk ledelse ændrer praksis.
 

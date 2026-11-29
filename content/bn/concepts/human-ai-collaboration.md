@@ -1,7 +1,7 @@
 ---
 title: "মানব-এআই সহযোগিতা"
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-11-29T03:05:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
@@ -10,9 +10,13 @@ pedagogy: [student-ai-interaction]
 connected_concepts: [pedagogical-partnerships, community-of-inquiry, student-ai-interaction, generative-ai, ai-literacy, llm, scaffolding, intelligent-tutoring, teacher-role, higher-ed, k-12, cognitive-offloading, student-experience, metacognition, self-regulated-learning, creativity, chemistry-education, biology-education, human-in-the-loop-ai, agentic-ai, productive-failure]
 connected_articles: [ai-emotional-alerts-teachers-mathematics-classroom-2026, ai-integration-instructional-design-collaboratory-2026, ai-overreliance-complex-adaptive-system-2026, ai-standardized-patient-scaffolding-medical-2026, bjet-many-hands-make-light-work-2026, bounded-reliance-ai-writing-feedback-2026, choi-teacher-ai-interaction-lesson-design-2026, conversational-ai-agents-umbrella-review-2026, dang-human-ai-collaboration-competency-2026, ethics-training-agents-group-ethics-discussion-2026, generative-ai-mediational-agent-sociocultural-2026, haiml-human-centered-ai-metacognitive-model-2026, hao-human-ai-collaborative-problem-solving-cognition, hong-authorship-legitimation-deficit-human-ai-co-creation-2026, human-ai-collaboration-academic-writing-2026, humburg-scistory-ai-supported-inquiry-science-learning-games-2025, iqbal-human-genai-support-essay-revision-2026, kuhail-great-debaters-ai-facilitators-2026, liao-role-adaptive-ai-companion-book-talk-2026, lu-ai-mediated-feedback-feedbackwriter-rct-2026, niari-ai-pedagogical-mediator-collaborative-learning, nixon-social-cost-ai-teammate-2026, ojeda-ramirez-community-based-ai-learning, oppenheimer-llms-collaborative-learning-partners-2026, principal-trait-analysis-human-ai-skills-2026, reichert-human-centered-llm-chatbot-design-teachers-2026, robinson-lesson-study-dialogic-engagement-ai-2026, scan-framework-task-assignment-generative-ai-2025, spritz-ai-disciplinary-mediation-student-teams-2026, student-mental-models-genai, substitution-to-scaffolding-ai-harm-cycle-2026, sun-student-genai-entanglement-literacy-demands-2026, talebzadeh-ai-group-activity-roles-2026, tang-chatbots-learning-design-2026, teacher-ai-collaboration-work-engagement-2026, think-first-chatgpt-later-2026, tuo-armada-multi-agent-debate-overreliance-2026, wang-agentic-translation-education-2026, wang-genai-novice-learner-learning-by-teaching-2026, wang-teacher-ai-co-design-review-2026, wang-tutor-copilot-human-ai-live-tutoring-rct-2024, xu-genai-collaborative-space-2026, zhu-ai-pair-programming-secondary-2026, li-human-ai-professional-competence-2026, koirala-llm-creativity-knowledge-scoping-2026]
 translation_of: concepts/human-ai-collaboration
-source_updated: "2026-11-24T13:05:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-25"
@@ -20,6 +24,7 @@ ai_assist:
 ---
 
 *ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।*
+
 > **মানব-এআই সহযোগিতা** — মানুষ ও মডেলের মধ্যে জ্ঞানীয় শ্রমের বিভাজন — হলো কেন্দ্রীয় মিথস্ক্রিয়া-থিম: [[human-ai-collaboration-trust-expectations|রাজমেরিতা ও অন্যান্য (2026)]], [[humanlike-ai-collaborative-writing|ইয়িন ও অন্যান্য (2026)]], [[genai-mindtool-generative-learning|দাব্বাঘ ও অন্যান্য (2026)]], এবং [[teacher-student-agency-orchestration|বেল্লা ও অন্যান্য (2026)]] বিশ্বাস, এজেন্সি ও পরিপূরক ভূমিকা পরীক্ষা করেন ([[human-in-the-loop-ai|মানব তত্ত্বাবধান]], [[agentic-ai|এজেন্টিক এআই]])। নির্ধারক প্রশ্নটি হলো, এই অংশীদারিত্ব শিক্ষার্থীর নিজের জ্ঞানীয় কাজকে **সংরক্ষণ করে নাকি প্রতিস্থাপন করে** — একই বিন্যাস শিখনকে সহায়তা করতে পারে বা তার বিকল্প হয়ে উঠতে পারে, নির্ভর করে দায়িত্ব কীভাবে ভাগ করা হয় তার উপর।
 
 ## বিবেচনার প্রশ্ন
@@ -99,6 +104,9 @@ ai_assist:
 - **ভূমিকা-ঘূর্ণন এআই থেকে স্বাধীন একটি সহযোগিতা-লিভার।** [[zhu-ai-pair-programming-secondary-2026|ঝু ও অন্যান্য (2026)]] দেখেন জোড়া প্রোগ্রামিংয়ে ড্রাইভার–নেভিগেটর ভূমিকা ঘোরানো জ্ঞানীয় ভার ও প্রোগ্রামিং উদ্বেগ কমিয়েছে, এআই সহায়তা উপস্থিত থাকুক বা না থাকুক, তাই সুবিধার একটি অংশ সরঞ্জামের নয়, বরং মানব জোড়ার।
 
 - **দক্ষতা জবাবদিহিমূলক প্রতিনিধিত্ব হিসেবে।** [[li-human-ai-professional-competence-2026|লি ও তোরিসি-স্টিল (2026)]] Human–AI Professional Competence প্রবর্তন করেন এবং 560 জন শিক্ষার্থী ও 240 জন শিক্ষকমণ্ডলী জুড়ে দেখেন কেবল জ্ঞানীয় প্রতিনিধিত্ব এটি পূর্বাভাস দেয় না (β = −.041, p = .242), অথচ জ্ঞানীয় মালিকানা ও অভিজ্ঞতামূলক বিচার দেয়; শিক্ষকমণ্ডলীও একইভাবে প্রতিনিধিত্বযোগ্য সম্পাদনকে অ-প্রতিনিধিত্বযোগ্য যাচাই ও বিচার থেকে আলাদা করেন।
+
+সহযোগিতার একককে দ্বয়ী নয়, ত্রয়ী হিসেবেও বর্ণনা করা হয়। সেই বিবরণে ব্যবস্থাটি সংলাপমূলকভাবে প্রতিক্রিয়াশীল বিষয়বস্তু যোগ করে, অথচ জ্ঞানতাত্ত্বিক দায়িত্ব মানুষের কাছেই থাকে, এবং তা বহনকারী দক্ষতাটি হলো একটি তৃতীয় উপাদান সম্পর্কে উৎপাদক–মূল্যায়নমূলক যুক্তি, যার অবদান নিজেই মূল্যায়ন করতে হয় ([[conrad-dyad-triad-human-ai-collaboration-2026|Conrad, 2026]])। সেখানে নাম দেওয়া ব্যর্থতার ধরনটি হলো পারস্পরিক প্রতিনিধিত্ব, যেখানে কাজটি ব্যবস্থা দ্বারাই নকশাকৃত ও সম্পন্ন হয় এবং ব্যক্তিকে কেবল ফলাফল পড়ে থাকতে হয়।
+
 ## সংযোগ
 
 মানব-এআই সহযোগিতা যুক্ত হয় [[human-in-the-loop-ai|মানব তত্ত্বাবধান]] (তত্ত্বাবধান), [[agentic-ai|এজেন্টিক এআই]] (স্বায়ত্তশাসন), [[teacher-role|শিক্ষকের ভূমিকা]] (শিক্ষকদের বদলাতে থাকা কাজ), [[scaffolding|স্ক্যাফোল্ডিং]] ও [[metacognition|অধিজ্ঞান]] (সহযোগিতা কীভাবে শিখনকে সহায়তা করে), এবং [[cognitive-offloading|অতি-নির্ভরতা]] (সহযোগিতা প্রতিস্থাপনে পরিণত হলে ব্যর্থতার ধরন) এর সঙ্গে। এটি [[ai-literacy|এআই সাক্ষরতা]], [[self-regulated-learning|স্ব-নিয়ন্ত্রিত শিক্ষণ]], এবং [[student-experience|শিক্ষার্থীর অভিজ্ঞতা]] জুড়ে একটি কেন্দ্রীয় থিম।

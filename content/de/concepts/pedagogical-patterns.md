@@ -1,7 +1,7 @@
 ---
 title: Pädagogische Muster
 created: "2026-09-30T16:20:00-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [pedagogy, scaffolding]
@@ -12,10 +12,14 @@ level: [higher ed, k 12]
 confidence: high
 connected_faqs: [designing-ai-into-learning]
 translation_of: concepts/pedagogical-patterns
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -103,7 +107,7 @@ Eine dritte Auswertung derselben Umsetzung von 2024 fragt, wie Studierende das W
 
 ### KI-Kritik dann Überarbeitung
 
-**Evidenz: getestet — mit einem wichtigen Nullresultat.** Entwerfen, die KI um rubricagesteuertes Feedback prompten, dieses Feedback kritisch gegen die Rubrik und die Quellen bewerten, einen Überarbeitungsplan schreiben, überarbeiten, und reflektieren.
+**Evidenz: getestet — mit einem wichtigen Nullresultat.** Entwerfen, die KI um [[rubrics|Rubrik]]-gesteuertes Feedback prompten, dieses Feedback kritisch gegen die Rubrik und die Quellen bewerten, einen Überarbeitungsplan schreiben, überarbeiten, und reflektieren.
 
 Ein kontrolliertes 2 × 2 faktorielles Experiment mit 120 Englisch-Studierenden fand, dass der Zugewinn an Schreibqualität für die Gruppe am höchsten war, die sowohl im Filtern als auch im Bewerten trainiert war (M = 7.92), gegenüber 6.10, 4.56 und 3.10 für die anderen Bedingungen, wobei tiefe Überarbeitung von 28% auf 48% stieg und der Vorteil bei einem neuen Thema und nach dem Entfernen der KI-Unterstützung fortbestand ([[rethinking-ai-writing-feedback-literacy|Dai, 2026]]). Das Nullresultat ist der lehrreiche Teil: in einem randomisierten Drei-Gruppen-Experiment mit 70 Studierenden war Chain-of-Thought-gepromptetes KI-Feedback signifikant *höherer Qualität* als sowohl Zero-Shot-KI-Feedback (p = .01) als auch Lehrkräftefeedback (p = .008), doch übersetzte sich dieser Qualitätsvorteil **nicht in größere Überarbeitungszugewinne** — Lehrkräftefeedback erzeugte vergleichbare Verbesserung ([[farrokhnia-genai-feedback-student-revisions-2026|Farrokhnia et al., 2026]]).
 

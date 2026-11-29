@@ -1,17 +1,21 @@
 ---
 title: Lebenslanges Lernen
 created: "2026-05-09T10:44:35-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 pedagogy: [lifelong-learning, professional-training, scaffolding]
 technology: [adaptive-learning, generative-ai, intelligent-tutoring, llm, personalized-learning]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/lifelong-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -39,6 +43,8 @@ connected_articles: [ai-adult-learning-guidelines-dis2026, ai-guided-learning-au
 ## Einführung
 
 Lebenslanges Lernen bezieht sich auf kontinuierliche Bildung über das Leben hinweg — Upskilling, Reskilling, [[educational-development|berufliche Entwicklung]] und informelles Lernen über formale Abschlüsse hinaus. KI ist zunehmend zentral dafür, sowohl als Werkzeug, das erwachsene Lernende unterstützt, als auch als Kraft, die verändert, welche Fähigkeiten Erwachsene kontinuierlich aktualisieren müssen.
+
+Ob Erwachsene behalten, was sie lernen, ist die [[deskilling|Dequalifizierung]]sfrage, die über eine Berufslaufbahn hinweg gestellt wird.
 
 ## Wie lebenslanges Lernen in der Forschung erscheint
 

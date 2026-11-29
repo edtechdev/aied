@@ -1,7 +1,7 @@
 ---
 title: "सेंसर और गेज़ एनालिटिक्स"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-20T04:25:00-05:00"
+updated: "2026-11-29T13:13:17-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [student-engagement, self-regulated-learning, embodied-learning]
@@ -12,10 +12,14 @@ ethics: [privacy, bias-mitigation, neurodiversity, equity-in-ai-education]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/sensor-and-gaze-analytics
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -51,7 +55,7 @@ connected_articles: [nissan-nursing-empathy-computer-vision-2026, gaze-informed-
 
 **इलेक्ट्रोएन्सेफलोग्राफी।** EEG उच्च कालिक विभेदन पर खोपड़ी भर में वोल्टेज उतार-चढ़ाव दर्ज करता है। यह इस परिवार का एकमात्र संकेत है जो सीधे प्रांतस्था-गतिविधि तक पहुँचता है, इसीलिए यह मूल्यांकन-अनुसंधान को आकर्षित करता है। व्यावहारिक शैक्षिक प्रणालियाँ सूखे इलेक्ट्रोड और कम चैनल इस्तेमाल करती हैं: E3Sense ने 125 Hz पर चार सूखे EEG चैनल लिए और दो ललाट वाले विश्लेषित किए ([[e3sense-multimodal-learner-engagement-sensing-2026|Anupkrishnan et al., 2026]])। अनुसंधान-स्तरीय उपकरण उल्टा रास्ता लेते हैं: Kosmyna et al. (2025) ने 32-चैनल EEG से उन छात्रों की तुलना की जो [[llm|LLM]], सर्च इंजन या किसी उपकरण के बिना लिख रहे थे, और LLM समूह में सबसे कमज़ोर तंत्रिका संबद्धता पाई ([[your-brain-on-chatgpt-cognitive-debt-essay-writing|Kosmyna et al., 2025]])। वह अध्ययन एकल-चैनल साक्ष्य के बारे में सबसे साफ़ चेतावनी भी है, क्योंकि उसका केंद्रीय दावा ऐसे वैकल्पिक क्रॉसओवर सत्र पर टिका है जिसमें 54 में से केवल 18 प्रतिभागी आए।
 
-**fNIRS हाइपरस्कैनिंग।** एक साथ दो शिक्षार्थियों की रिकॉर्डिंग एक मस्तिष्क की नहीं, अंतर-मस्तिष्क समकालिकता मापती है: [[ai-exemplar-attribution-creativity-education-2026|Xiaoyong et al. (2026)]] ने पाया कि मानव-श्रेय वाले उदाहरणों ने प्रीमोटर समकालिकता और विचार-विशिष्टता बढ़ाई, AI-श्रेय ने उसे घटाया, और दोनों में से कोई व्यवहारिक लाभ हटाए जाने के बाद नहीं टिका।
+**fNIRS हाइपरस्कैनिंग।** एक साथ दो शिक्षार्थियों की रिकॉर्डिंग एक मस्तिष्क की नहीं, अंतर-मस्तिष्क समकालिकता मापती है: [[ai-exemplar-attribution-creativity-education-2026|Xiaoyong et al. (2026)]] ने पाया कि मानव-श्रेय वाले [[rubrics|उदाहरणों]] ने प्रीमोटर समकालिकता और विचार-विशिष्टता बढ़ाई, AI-श्रेय ने उसे घटाया, और दोनों में से कोई व्यवहारिक लाभ हटाए जाने के बाद नहीं टिका।
 
 **इलेक्ट्रोडर्मल एक्टिविटी।** EDA पसीना-ग्रंथि की चालकता मापता है, जो सहानुभूति-तंत्र की उत्तेजना का सूचक है। यह तनाव, प्रयास और भावनात्मक तीव्रता पर प्रतिक्रिया देता है, और इनके बीच भेद नहीं कर सकता। वही संरचना कलाई-पट्टियों में और माथे के उन इलेक्ट्रोडों में दिखती है जिन्हें आई-ट्रैकर फ़्रेम कुछ सेंटीमीटर के अंतर पर स्थिर करता है ([[e3sense-multimodal-learner-engagement-sensing-2026|Anupkrishnan et al., 2026]])।
 

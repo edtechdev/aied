@@ -1,7 +1,7 @@
 ---
 title: デザイン教育
 created: "2026-10-10T22:31:18-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 foundations: [ai-literacy, design-thinking]
 pedagogy: [creativity, professional-training]
@@ -12,10 +12,14 @@ audience: [instructors, instructional designers, curriculum designers, faculty d
 level: [higher ed]
 confidence: high
 translation_of: concepts/design-education
-source_updated: "2026-11-18T10:20:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -64,7 +68,7 @@ connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-m
 
 - **どの行動が報われるかは分野によって異なる。** [[same-ai-different-pathways|Shen (2026)]]はデザイン学生221名とビジネス学生222名を比較し、[[ai-literacy|AIリテラシー]]が[[prompt-engineering|プロンプト作成]]の熟達と検証行動の双方を予測することを見いだした(p < .001)。検証はデザイン群では課題の質を、ビジネス群では較正の正確さを直接予測した。自由な発想と監査的な分析基準という対照である。そして検証は[[cognitive-offloading|認知的オフローディング]]に対する[[metacognition|メタ認知]]的な安全装置として機能した。
 
-- **ルーブリックが媒介するとき、スタジオの判断は近似できる。** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar et al. (2026)]]は、ルーブリックの記述子を反復的に洗練することで、デザインポスター80点におけるLLMと人間の一致率を54.75%から81.25%へ高めた。教員、ピア査読者、助成審査者のプロンプトは、同じ作品に対して認識論的に異なるフィードバックを生んだ。著者らはルーブリックを、教育的意図と機械推論の間の修正可能なインターフェースとみなし、幻覚された根拠に対して[[human-in-the-loop-ai|人間による監督]]を保持する。
+- **[[rubrics|ルーブリック]]が媒介するとき、スタジオの判断は近似できる。** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar et al. (2026)]]は、ルーブリックの記述子を反復的に洗練することで、デザインポスター80点におけるLLMと人間の一致率を54.75%から81.25%へ高めた。教員、ピア査読者、助成審査者のプロンプトは、同じ作品に対して認識論的に異なるフィードバックを生んだ。著者らはルーブリックを、教育的意図と機械推論の間の修正可能なインターフェースとみなし、幻覚された根拠に対して[[human-in-the-loop-ai|人間による監督]]を保持する。
 
 - **学生はツールを単に受け入れるのではなく、交渉する。** [[t2i-competence-paradox-2026|Liu, Meng & Zhang (2026)]]は美術・デザイン学生417名を調査した。性能期待、社会的影響、新規性価値、創造的能力はtext-to-imageツールの利用意図を予測したが、努力期待は負に予測しており、これは近道志向の課題利用と読まれる。彼らの言う能力のパラドックスは、創造的能力が意図を支える一方で、学生が作者性と技能の保持を天秤にかけるため、より選択的な利用を予測することである。プロセスが評価対象となるスタジオにおける[[assessment-validity|評価の妥当性]]の問題だ。[[rana-genai-design-thinking-2025|Rana et al. (2025)]]は12週の[[design-thinking|デザイン思考]]コースにおける112件のリフレクションから、整合的な結論に至った。便益が優勢であり(肯定的感情86%)、倫理的懸念が否定的感情の62%を駆動し、足場かけされた統合は学生を懐疑から72%の肯定的志向へ動かした。
 - **GenAIはワークフローを助ける一方で、創造的な自己信念を弱めうる。** 学生36名による建築デザインの実験では、DALL-E 3のワークフローは評価された遂行度と認知負荷において先行事例検索と同等だったが、課題固有の自信が保たれた一方で、一般的な創造的[[self-efficacy|自己効力感]]は低下した(DiD = −0.543)([[caeai-genai-architectural-design-creative-self-efficacy-2026|Xiao et al., 2026]])。

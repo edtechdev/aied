@@ -1,7 +1,7 @@
 ---
 title: AI 아바타와 합성 교수자
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-11T07:40:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [human-ai-collaboration, teacher-role, academic-integrity]
 pedagogy: [professional-training, experiential-learning, situated-learning, video-education]
@@ -13,10 +13,14 @@ level: [higher ed]
 audience: [instructors, instructional designers]
 confidence: medium
 translation_of: concepts/ai-avatars-and-synthetic-instructors
-source_updated: "2026-11-16T05:33:47-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -55,7 +59,7 @@ AI 아바타는 모형이 구동하는 렌더링 또는 애니메이션된 인�
 
 **역할극 파트너.** [[remind-robot-mediated-roleplay-antibullying-2026|REMind]]는 아동이 로봇 아바타를 조종하여 방관자 개입을 연습하게 합니다. ACLIME은 이것을 두 번째 상호작용 양식이라고 부릅니다: [[situated-learning|상황적]] 대화를 위해 정의된 역할을 맡은 에이전트.
 
-**평가 대화 상대.** SOPHIE 판정자는 의사소통 루브릭에 비추어 전사록을 채점합니다. [[voice-based-ai-feedback-interviews-higher-ed-2026|Tamme 외(2026)]]는 [[self-report-measures|서면 설문]]을 시행하는 대신 강좌에 관해 학생을 면담하는 음성 에이전트를 제안합니다.
+**평가 대화 상대.** SOPHIE 판정자는 의사소통 [[rubrics|루브릭]]에 비추어 전사록을 채점합니다. [[voice-based-ai-feedback-interviews-higher-ed-2026|Tamme 외(2026)]]는 [[self-report-measures|서면 설문]]을 시행하는 대신 강좌에 관해 학생을 면담하는 음성 에이전트를 제안합니다.
 
 ## 증거가 뒷받침하는 것, 역할별로
 

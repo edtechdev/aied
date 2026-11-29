@@ -1,7 +1,7 @@
 ---
 title: Empfehlungssysteme und Lernpfade
 created: "2026-09-16T14:29:36-04:00"
-updated: "2026-11-18T18:50:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [curriculum-design]
 technology: [adaptive-learning, knowledge-graph, learning-analytics, personalized-learning]
@@ -12,10 +12,14 @@ audience: [instructors, learners, researchers, instructional designers, software
 level: [higher ed, k 12]
 discipline: [cs education, learning sciences]
 translation_of: concepts/recommender-systems-and-learning-paths
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-26T10:35:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -89,9 +93,11 @@ Die drei benachbarten Konzeptseiten decken benachbartes Terrain ab und sollten z
 
 ## Risiken und offene Fragen
 
-Die Evidenzbasis hat eine konsistente Form: starke Offline-Ranking-Metriken, schwache Evidenz über Lernen. Beide oben genannten Empfehlungsstudien werden an historischen Interaktionslogs evaluiert und sagen das auch, und die CF-KG-Autoren rufen ausdrücklich zu Assessment durch Lehrkräfte, Studien der lernenden Person und ergebnisbasierten Experimenten auf. Popularitätsbias überlebte in einem System eine fairnessbewusste Trainingszielfunktion, daher kann das Feld noch nicht auf einen Reranking- oder Regularisierungsfix verweisen, der Exposition verlässlich verändert, und Fairness-Audits bleiben begrenzt durch das, was LMS-Logs enthalten. Kaltstart wird architektonisch adressiert, über semantische Struktur, aber nicht an echten neuen Nutzenden im Live-Einsatz getestet. Pfadeffizienz ist besser belegt, doch die Effizienzzahlen ruhen noch auf einer Studie und einer Algorithmenfamilie, und ein kürzerer Pfad ist nicht automatisch besser, wenn er jenes [[desirable-difficulties|produktive Ringen]] entfernt, das eine lernende Person braucht. Die formale Pfadoptimierungsarbeit schärft den Punkt in beide Richtungen: ein hartes Problem zu garantieren sagt wenig über ein bestimmtes Korpus aus, da ein Hill-Climber die Spitze der [[retrieval-spacing-interleaving|Interleaving-]]Rubrik auf jedem echten Profil traf, trotz NP-Vollständigkeitsbeweisen, und ein mit 3.54 auf einer theorieabgeleiteten Rubrik bewerteter Pfad ist immer noch ein Pfad, den niemand an Lernenden getestet hat, weshalb Rubrikqualität ein gestalterzugewandter Stellvertreter für Ergebnisevidenz ist statt ein Ersatz dafür. Das Vokabular ist außerdem instabil: [[ikram-ai-personalized-learning-review-2026|Ikram und Kollegen (2026)]] berichten in einem [[meta-analysis-systematic-review|PRISMA-]]Review von 31 Scopus-indizierten Artikeln (2013–2025) mittlere bis große kognitive Effekte (g = 0.50–0.70) für KI-ermöglichte adaptive Systeme, die stark von Implementierungsqualität und [[research-methods-aied|Studiendesign]] moderiert werden.
+Die Evidenzbasis hat eine konsistente Form: starke Offline-Ranking-Metriken, schwache Evidenz über Lernen. Beide oben genannten Empfehlungsstudien werden an historischen Interaktionslogs evaluiert und sagen das auch, und die CF-KG-Autoren rufen ausdrücklich zu Assessment durch Lehrkräfte, Studien der lernenden Person und ergebnisbasierten Experimenten auf. Popularitätsbias überlebte in einem System eine fairnessbewusste Trainingszielfunktion, daher kann das Feld noch nicht auf einen Reranking- oder Regularisierungsfix verweisen, der Exposition verlässlich verändert, und Fairness-Audits bleiben begrenzt durch das, was LMS-Logs enthalten. Kaltstart wird architektonisch adressiert, über semantische Struktur, aber nicht an echten neuen Nutzenden im Live-Einsatz getestet. Pfadeffizienz ist besser belegt, doch die Effizienzzahlen ruhen noch auf einer Studie und einer Algorithmenfamilie, und ein kürzerer Pfad ist nicht automatisch besser, wenn er jenes [[desirable-difficulties|produktive Ringen]] entfernt, das eine lernende Person braucht. Die formale Pfadoptimierungsarbeit schärft den Punkt in beide Richtungen: ein hartes Problem zu garantieren sagt wenig über ein bestimmtes Korpus aus, da ein Hill-Climber die Spitze der [[retrieval-spacing-interleaving|Interleaving-]][[rubrics|Rubrik]] auf jedem echten Profil traf, trotz NP-Vollständigkeitsbeweisen, und ein mit 3.54 auf einer theorieabgeleiteten Rubrik bewerteter Pfad ist immer noch ein Pfad, den niemand an Lernenden getestet hat, weshalb Rubrikqualität ein gestalterzugewandter Stellvertreter für Ergebnisevidenz ist statt ein Ersatz dafür. Das Vokabular ist außerdem instabil: [[ikram-ai-personalized-learning-review-2026|Ikram und Kollegen (2026)]] berichten in einem [[meta-analysis-systematic-review|PRISMA-]]Review von 31 Scopus-indizierten Artikeln (2013–2025) mittlere bis große kognitive Effekte (g = 0.50–0.70) für KI-ermöglichte adaptive Systeme, die stark von Implementierungsqualität und [[research-methods-aied|Studiendesign]] moderiert werden.
 
 Dieselbe Literatur hat begonnen, Abhilfen gegen Einengung vorzuschlagen, wenn auch noch nicht, sie zu testen. [[najem-behavioral-clustering-adaptive-learning-recommendation-2026|Najem, Zaoui Seghroucheni und Ziti (2026)]] clustern 14,003 Lernendendatensätze an 12 selbst berichteten verhaltensbezogenen, psychologischen und umgebungsbezogenen Eingaben in sechs Profile mit K-Means++ und starker Trennung (Silhouette 0.62; η² = 0.770 bei der Abschlussnote, mit einer Lücke von 40.17 Punkten im mittleren Prüfungsscore zwischen dem höchsten und dem niedrigsten Profil), bilden dann Profile über einen Affinitäts-Score ab auf Lernobjekte, kombiniert mit einer Felder-Silverman-Abbildungsmatrix und einem Diversitäts-Regularisierungsterm (λ = 0.30), dessen ausdrücklicher Zweck es ist, ein Empfehlungssystem daran zu hindern, in das zu kollabieren, was ein Profil bereits bevorzugt. Das Design ist der Beitrag und die Evidenz ist es nicht: die Empfehlungsschicht ist konzeptuell, ohne berichtetes Einsatz- oder Ergebnismaß, und die Autoren stellen fest, dass die Clustering-Eingaben selbst berichtete Stellvertreter statt LMS-Interaktionsspuren sind. Es ist eine Kandidatenantwort auf die Regularisierungslücke, die diese Seite vermerkt, und wartet noch auf die Validierung, an der es dem Feld nach Aussage der Seite mangelt.
+
+- **Ein Großteil der Offline-Genauigkeit ist möglicherweise die Sequenzierungsstrategie der Plattform.** Auf acht öffentlichen Datensätzen fand [[jdidou-learning-platform-not-learner-recommender-2026|Jdidou (2026)]] Prädiktoren, die nichts als die letzte Aktivität lasen und 0,81–1,00 der Genauigkeit der besten Methode erreichten (Median 0,95), was einen signifikanten personalisierten Zugewinn von nur 0,007–0,102 NDCG@10 übrig ließ.
 
 ## Verbreitete Fehlvorstellungen
 

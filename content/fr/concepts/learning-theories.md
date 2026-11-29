@@ -1,7 +1,7 @@
 ---
 title: "Théories de l'apprentissage"
 created: "2026-08-16T03:36:31-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [behaviorism, learning-theories, metacognition, self-regulated-learning]
@@ -10,10 +10,14 @@ level: [higher ed]
 confidence: high
 connected_faqs: [research-gaps-aied]
 translation_of: concepts/learning-theories
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-24T01:20:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -58,6 +62,8 @@ Plusieurs familles de théories de l'apprentissage reviennent dans la recherche 
 - **Contexte et activité d'apprentissage.** L'[[experiential-learning|apprentissage expérientiel]], l'[[active-learning|apprentissage actif]], l'[[project-based-learning|apprentissage par projets]], l'[[collaborative-learning|apprentissage collaboratif]], le [[transfer-of-learning|transfert d'apprentissage]], les [[desirable-difficulties|difficultés souhaitables]] et l'[[embodied-learning|apprentissage incarné]] décrivent les types d'activité et de contexte qui produisent un apprentissage durable.
 
 Une revue systématique de 2026 portant sur 163 études sur l'IA générative cartographie la littérature selon cinq traditions théoriques et constate la dominance des conceptions constructivistes et connectivistes, les conceptions behavioristes de renforcement se limitant largement aux plateformes adaptatives du primaire ([[saranya-pedagogical-practices-genai-learning-theories-2026|Saranya & Saravanan, 2026]]). Ses auteurs ont inféré la théorie de chaque étude à partir de la pratique décrite, parce que les études primaires la nommaient rarement, ce qui est en soi un constat sur la manière dont le champ rapporte la théorie.
+
+L'écart théorique se creuse dès que les agents agissent sans qu'on le leur demande. [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al. (2026)]] codent 170 articles sur l'IA agentique en éducation et constatent que 153 (90,0 %) ne mobilisent aucune théorie de l'apprentissage, que 6 (3,5 %) en nomment une et que 164 (96,5 %) n'en montrent aucune intégration au-delà d'une mention superficielle. Les cadres centraux sont quasi absents : la [[cognitive-offloading|charge cognitive]] apparaît dans un article, tandis que la théorie des schémas et la [[sociocultural-learning|théorie socioculturelle]] n'apparaissent dans aucun, alors que toutes trois portent directement sur la manière dont un agent devrait réguler le rythme, structurer et médiatiser l'enseignement. La revue propose l'anticipation de l'étayage, la charge d'autonomie et l'autonomie distribuée comme construits pour étendre les cadres existants aux agents qui prennent l'initiative.
 
 ## Théories de l'apprentissage et gains d'apprentissage
 

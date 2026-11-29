@@ -1,7 +1,7 @@
 ---
 title: 자기결정이론
 created: "2026-08-10T17:38:45-04:00"
-updated: "2026-11-08T00:14:58-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 foundations: [ai-education, teacher-ai-competency]
 pedagogy: [motivation, self-determination-theory]
@@ -9,10 +9,14 @@ technology: [affective-computing]
 audience: [learners]
 confidence: high
 translation_of: concepts/self-determination-theory
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-24T07:20:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -50,23 +54,25 @@ SDT는 점점 더 학습자 대상 및 교수자 대상 AI 시스템 모두에 �
 
 자율성이, 용이함이 아니라, 여기서 동기 향상을 떠맡았습니다. 세 갈래 [[rct|RCT]]는 학습자가 자기 해결책을 만들어 가도록 유지한 힌트 보류 튜터만이 내재적 동기를 높였으며(2.82 대 2.42), 답을 제공하는 무제한 ChatGPT는 그렇지 않았다는 것을(2.64, p = .076) 발견했습니다([[bassner-performance-learning-dissociation-ai-programming-2026|Bassner et al. (2026)]]).
 
+집단적 수준에서, [[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya & Yildiz Durak (2026)]]는 18개의 ChatGPT-4o 매개 수학적 모델링 활동을 집단적 자율성, 유능감, 관계성에 비추어, 그리고 [[sociocultural-learning|사회적으로 공유된 조절]] 특징과 함께 분류했습니다. ChatGPT-4o는 유능감과 자율성에는 효과적인 것으로 판정되었으나 관계성에서는 제한적이었고, 그것을 직접 겨냥한 활동은 거의 없었습니다.
+
 구성적(배열적) 검증이 그 논점을 날카롭게 합니다. 498명의 의학 학부생 사이에서, GAI 사용은 필요 충족과 약하게만 연관되었고(β = 0.155) 높은 참여에 불필요한 것으로 드러났으며, 유능감 필요 충족이 가장 강한 배열에서의 핵심 조건이었습니다([[genai-learning-engagement-medical-undergraduates-2026|He et al. (2026)]]).
 
 **학습 분위기에서 AI 사용으로 향하는 이중 경로.** [[dual-ai-learning-pathways-sdt-2026|Shen and Arunrugstichai (2026)]]는 SDT를 행동적 참여의 훅 모형과 통합하여, GenAI 사용이 건설적 지원에서 강박적 의존에 이르기까지 하는 이유를 설명합니다. 서로 다른 고등학교 배경과 현재 맥락(중국과 태국)을 가진 **대학생 508명**의 횡단적 설문 자료에서, **고등학교 압력 대 자율성 지지**에 대한 회고적 보고는 학생들이 대학에 들어와 따랐던 두 경로 가운데 어느 쪽인지를 차별적으로 예측했습니다 — 하나는 건설적이고 자율적인 GenAI 사용으로 향하고, 다른 하나는 강박적 의존으로 향합니다. 결과는 횡단적 다집단 분석에 걸쳐 일관되었습니다. 이 모형은 SDT 동기 과정을 AI가 지원하는 학습의 지각된 질에 연결하여, 자율성 지지를 학생을 의존적이 아니라 생산적인 AI 사용으로 이끄는 수단으로 틀짓습니다.
 
-- **언어 학습에서 ChatGPT와 SDT 필요:** [[chatgpt-english-language-learning-malaysia|Annamalai et al. (2026)]]는 말레이시아 대학생 25명과 함께 SDT 렌즈를 사용하여, ChatGPT가 [[language-learning|영어 학습]]에서 자율성, 관계성, 유능감을 지원한다는 것을 발견했습니다 — 문법, 글쓰기, 대화 과제를 향상시키면서 [[teacher-role|교육자]]들이 고차원 훈련에 집중할 수 있게 하는 것입니다.
+**교수자 자신의 AI가 매개하는 실천에 적용된 SDT.** [[claassen-learning-analytics-genai-learning-design-2026|Claassen et al. (2026)]]는 SDT를 교수자들이 [[learning-analytics|학습 분석]]과 생성형 AI를 [[learning-design|학습 설계]]에 통합하는 방식에 대한 해석적 렌즈로 사용하여 — 교수자들의 기본 필요(자율성, 유능감, 관계성)를 지지하는 것이 그들의 설계 작업이 요구하는 창조적 [[problem-solving|문제 해결]]을 북돋운다는 것을 발견했습니다. 그들의 ENA 분석에서 GenAI 사용은 학생의 자기결정을 위한 설계(예: 학생들과 공동으로 [[rubrics|rubrics]]를 만들어 내는 평가 설계)와 연관되어, SDT를 학습자에게서 필요 지지적인 AI가 매개하는 환경을 구축하는 교육자들로 확장합니다.
 
 **교수자 자신의 AI가 매개하는 실천에 적용된 SDT.** [[claassen-learning-analytics-genai-learning-design-2026|Claassen et al. (2026)]]는 SDT를 교수자들이 [[learning-analytics|학습 분석]]과 생성형 AI를 [[learning-design|학습 설계]]에 통합하는 방식에 대한 해석적 렌즈로 사용하여 — 교수자들의 기본 필요(자율성, 유능감, 관계성)를 지지하는 것이 그들의 설계 작업이 요구하는 창조적 [[problem-solving|문제 해결]]을 북돋운다는 것을 발견했습니다. 그들의 ENA 분석에서 GenAI 사용은 학생의 자기결정을 위한 설계(예: 학생들과 공동으로 평가 루브릭을 만들어 내는 것)와 연관되어, SDT를 학습자에게서 필요 지지적인 AI가 매개하는 환경을 구축하는 교육자들로 확장합니다.
 
 교수자 자신에게도 AI 협업은 양면을 지닙니다. 대학 교수자 468명을 대상으로 한 세 차례의 파동 연구는 그것이 심리적 이용 가능성을 통해 업무 참여를 높이는 한편 업무 소외를 통해 그것을 낮추었으며, [[teacher-ai-competency|디지털 역량]]이 첫 경로를 강화하고 두 번째 경로를 약화시켰다는 것을 발견했습니다([[teacher-ai-collaboration-work-engagement-2026|Sun et al. (2026)]]).
 
-공동 행위성 틀은 AI가 매개하는 교육에서 SDT의 도달 범위에 경계를 짓습니다. 그것은 자율성, 유능감, 관계성이 생겨나는 상황을 바꾸지만 권력의 [[equity-in-ai-education|형평성]], 자료 소유권, 책임은 다루지 않은 채 남겨 둡니다. 그것이 저자들이 인간의 인식론적 책임을 이론 바깥의 타협 불가능한 조건으로 설정하는 이유입니다([[reclaiming-epistemic-agency-co-agency-2026|Poudyal (2026)]]).
+**아동의 GenAI 사용에 대한 틀로서의 자율성 지지.** [[family-school-autonomy-support-genai-2026|Fan, Li and Zhang (2026)]]는 책임 있는 사용의 문제를 제한에서 필요 지지로 옮겨, 중요한 구별이 아동 주변의 성인들이 자율성을 통제하기보다 지지하는지 여부라는 것을 논증하며, SDT의 용어로 [[cognitive-offloading|인지 부하 외주화]]의 의존적 형태와 자율적 형태를 구별합니다. 의존적 전가는 [[agency|학습자 주체성]]을 이전하고 내재적 동기를 낮추며, 자율적 전가는 학습자가 인식론적 통제를 유지하는 동안 [[scaffolding|비계처럼]] 떠받칩니다. 이 검토의 두 가지 특징은 SDT 적용에 직접 관련됩니다. 그것은 자율성 지지가 허용이 아님을 주장하며, 현재 지침이 가정하는 가정-학교 조율을 시험되지 않은 가설로 다루어, 가정만, 학교만, 조율된, 그리고 평소 실천 지침을 대조하는 요인 설계 시험만이 구별할 수 있는 가산적, 시너지적, 보완적 버전을 형식화합니다.
 
 **아동의 GenAI 사용에 대한 틀로서의 자율성 지지.** [[family-school-autonomy-support-genai-2026|Fan, Li and Zhang (2026)]]는 책임 있는 사용의 문제를 제한에서 필요 지지로 옮겨, 중요한 구별이 아동 주변의 성인들이 자율성을 통제하기보다 지지하는지 여부라는 것을 논증하며, SDT의 용어로 [[cognitive-offloading|인지 부하 외주화]]의 의존적 형태와 자율적 형태를 구별합니다. 의존적 전가는 [[agency|학습자 주체성]]을 이전하고 내재적 동기를 낮추며, 자율적 전가는 학습자가 인식론적 통제를 유지하는 동안 [[scaffolding|비계처럼]] 떠받칩니다. 이 검토의 두 가지 특징은 SDT 적용에 직접 관련됩니다. 그것은 자율성 지지가 허용이 아님을 주장하며, 현재 지침이 가정하는 가정-학교 조율을 시험되지 않은 가설로 다루어, 가정만, 학교만, 조율된, 그리고 평소 실천 지침을 대조하는 요인 설계 시험만이 구별할 수 있는 가산적, 시너지적, 보완적 버전을 형식화합니다.
 
 ## 관련 개념과의 연결
 
-**세 가지 필요는 생성형 AI 연구에서 고르게 다루어지지 않습니다.** [[pan-generative-ai-student-motivation-sdt-review-2026|Pan, Abuhassna와 Jiang(2026)]]은 39개 연구를 20개 활동 분류에 비추어 코딩하여 14개 활동이 등장함을 발견했고, 유능감 관련 유형이 일곱 개인 반면 자율성은 다섯 개, 관계성은 두 개였습니다. 여섯 활동은 모든 연구에서 빠져 있었고, 그중 대부분은 학생에게 도구를 판단하거나 도전하도록 요구합니다. 도전적인 문제 만들기, 도구의 출력 예상하기, 그 출력을 채점하기, 도구와 논쟁하기가 그것입니다. 관계성은 문헌이 가장 적게 검증하는 필요입니다.
+SDT는 [[motivation|동기]]를 그것의 상위 구인으로 하여 직접 연결되며, 감정을 인식하는 AI 설계를 위해 [[affective-computing|정서 컴퓨팅]]과 [[affective-tutoring|감성 튜터링]]에, 그리고 학습자가 AI가 매개하는 환경을 어떻게 경험하는지에 대해 [[student-experience|학생 경험]]에 연결됩니다. 이론의 자율성에 대한 강조는 [[self-regulated-learning|자기조절 학습]]에 연결되며, 그것의 유능감 차원은 [[self-efficacy-tutoring-learning|Cen et al. (2026)]]과 [[teacher-ai-competency|교수자의 AI 역량]]에 연결됩니다. SDT는 필요 지지적 설계가 AI를 사용하도록 교육자들을 준비시키는 데 전이 가능한 원칙이기 때문에 [[professional-training|직장 학습]]과 [[educational-development|교육 개발]]에 특히 관련됩니다.
 
 SDT는 [[motivation|동기]]를 그것의 상위 구인으로 하여 직접 연결되며, 감정을 인식하는 AI 설계를 위해 [[affective-computing|정서 컴퓨팅]]과 [[affective-tutoring|감성 튜터링]]에, 그리고 학습자가 AI가 매개하는 환경을 어떻게 경험하는지에 대해 [[student-experience|학생 경험]]에 연결됩니다. 이론의 자율성에 대한 강조는 [[self-regulated-learning|자기조절 학습]]에 연결되며, 그것의 유능감 차원은 [[self-efficacy-tutoring-learning|Cen et al. (2026)]]과 [[teacher-ai-competency|교수자의 AI 역량]]에 연결됩니다. SDT는 필요 지지적 설계가 AI를 사용하도록 교육자들을 준비시키는 데 전이 가능한 원칙이기 때문에 [[professional-training|직장 학습]]과 [[educational-development|교육 개발]]에 특히 관련됩니다.
 

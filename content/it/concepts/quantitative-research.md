@@ -1,17 +1,21 @@
 ---
 title: Ricerca quantitativa
 created: "2026-10-14T22:02:00-04:00"
-updated: "2026-11-08T14:09:36-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 assessment: [educational-measurement]
 research_method: [survey, experiment]
 confidence: high
 methods: [quantitative-research, research-methods-aied]
 translation_of: "concepts/quantitative-research"
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -32,7 +36,7 @@ connected_articles: [access-not-enough-ai-tutoring-2026, genai-can-harm-teaching
 
 - "Gli studenti che usano un [[intelligent-tutoring|tutor basato sull'IA]] ottengono punteggi più alti" — prima di leggere, questa è un'affermazione sulla causalità o sulla correlazione, e quale singolo elemento di evidenza convertirebbe l'una nell'altra?
 - Un'indagine trasversale può testare un modello mediazionale complesso eppure non stabilire mai la causalità. Per quale motivo due variabili potrebbero essere correlate in un'indagine anche quando nessuna delle due causa l'altra? Riesci a pensare a un modo in cui si possa essere davvero fuorviati da una tale correlazione nell'educazione?
-- Gli strumenti quantitativi valgono solo quanto ciò che misurano — e la pagina osserva che gli strumenti possono misurare il costrutto sbagliato. Quando compili un questionario auto-riferito su "fiducia" o "coinvolgimento", cosa potrebbe in realtà star catturando, e come lo scopriresti?
+- Gli strumenti quantitativi valgono solo quanto ciò che misurano, e possono misurare il costrutto sbagliato. Quando compili un questionario auto-riferito su "fiducia" o "coinvolgimento", cosa potrebbe in realtà star catturando, e come lo scopriresti?
 - Un RCT assegna casualmente i discenti alle condizioni per stimare un effetto causale. Cosa rende potente l'assegnazione casuale, e quali problemi pratici ed etici emergono quando il "trattamento" è uno strumento di IA potenzialmente utile che viene negato ad alcuni studenti?
 - I disegni longitudinali seguono gli stessi discenti nel tempo — essenziali per distinguere una prestazione gonfiata dall'IA da un apprendimento durevole. Perché un'unica istantanea di punteggi alti non rivelerebbe se l'apprendimento si è realmente verificato?
 - Il lavoro quantitativo fornisce ampiezza e potenza causale; il lavoro qualitativo fornisce profondità e significato. Prima di leggere l'abbinamento, dove pensi che i soli numeri ti abbiano più probabilmente fuorviato su un'affermazione di apprendimento, e quale metodo aggiungeresti per verificarla?
@@ -43,8 +47,12 @@ La ricerca quantitativa abbraccia disegni descrittivi (misurare prevalenza e pat
 
 ## I principali approcci quantitativi
 
+### Disegni longitudinali e panel
+
+La misurazione ripetuta degli stessi discenti trasforma una correlazione in una traiettoria: i modelli panel separano un tratto stabile dal cambiamento specifico dell'occasione, e i modelli di crescita stimano la forma e il ritmo del cambiamento tra le ondate. Le famiglie di disegno, le minacce che mordono negli studi sull'IA (attrito, deriva dello strumento, prestazione assistita) e gli esempi più solidi sono trattati nella pagina sulla [[longitudinal-research|ricerca longitudinale]].
+
 ### Indagini e ricerca correlazionale
-Le indagini trasversali misurano atteggiamenti, percezioni, motivazione, [[self-efficacy|autoefficacia]] e accettazione della tecnologia auto-riferiti, spesso modellati con la regressione o con la modellazione con equazioni strutturali (SEM/PLS-SEM) per testare relazioni e mediatori ipotizzati. Queste dominano il corpus della knowledge base, in particolare per le domande su accettazione, motivazione e meccanismi psicologici. [[acceptance-ai-english-tools-2026|L'accettazione degli strumenti di inglese assistiti dall'IA]] si fonda sul [[technology-acceptance-model|TAM]] con la SEM; [[tian-genai-learning-adoption-pathways-2026|i percorsi di adozione della GenAI]] usano PLS-SEM, fsQCA e importance-performance mapping; l'[[teacher-education-ai-literacy-sdt-2026|alfabetizzazione sull'IA degli insegnanti]] usa questionari con validità fattoriale fondati sulla [[self-determination-theory|teoria dell'autodeterminazione]].
+Le indagini trasversali misurano atteggiamenti, percezioni, motivazione, [[self-efficacy|autoefficacia]] e accettazione della tecnologia auto-riferiti, spesso modellati con la regressione o con la modellazione con equazioni strutturali (SEM/PLS-SEM) per testare relazioni e mediatori ipotizzati. Queste dominano la letteratura, in particolare per le domande su accettazione, motivazione e meccanismi psicologici. [[acceptance-ai-english-tools-2026|L'accettazione degli strumenti di inglese assistiti dall'IA]] si fonda sul [[technology-acceptance-model|TAM]] con la SEM; [[tian-genai-learning-adoption-pathways-2026|i percorsi di adozione della GenAI]] usano PLS-SEM, fsQCA e importance-performance mapping; l'[[teacher-education-ai-literacy-sdt-2026|alfabetizzazione sull'IA degli insegnanti]] usa questionari con validità fattoriale fondati sulla [[self-determination-theory|teoria dell'autodeterminazione]].
 
 - **Punti di forza:** campioni ampi; copertura ampia e a basso costo; test di modelli mediazionali complessi; fattibilità per atteggiamenti difficili da osservare.
 - **Limiti:** i dati trasversali non possono stabilire la causalità; bias da auto-riferimento; il campionamento per convenienza limita la generalizzabilità; i mediatori sono inferiti dalla covarianza, non dalla manipolazione. Si veda [[self-report-measures|misure di autodichiarazione]] per il trattamento di questi limiti sul lato degli strumenti.
@@ -53,6 +61,8 @@ Le indagini trasversali misurano atteggiamenti, percezioni, motivazione, [[self-
 
 ### Ricerca sperimentale e quasi-sperimentale
 Gli esperimenti assegnano casualmente i discenti alle condizioni (ad es. tutor di IA vs. tutor umano, oppure assistito dall'IA vs. non assistito) per stimare gli effetti causali sugli esiti. Gli **studi controllati randomizzati ([[rct|ECA]])** sono il gold standard della validità interna. [[access-not-enough-ai-tutoring-2026|Uno studio randomizzato sul campo di supporto umano più tutoring con IA]] e [[genai-can-harm-teaching-rct-2026|un RCT sull'IA generativa nell'insegnamento]] usano l'assegnazione per isolare gli effetti causali. I disegni **quasi-sperimentali** (pre/post, gruppi abbinati senza randomizzazione) sono più fattibili nelle classi intatte ma più deboli sulle affermazioni causali.
+
+- **Un'etichetta "parziale" può poggiare su un intervallo che sfiora lo zero.** Tra 438 studenti universitari cinesi il percorso diretto dall'uso dell'IA alla prestazione valeva β = 0,18, IC 95% (0,02, 0,34) ([[yuan-ai-assisted-learning-engagement-performance-2026|Yuan et al. (2026)]]).
 
 [[kestin-ai-tutoring-outperforms-active-learning-rct-2025|Kestin et al. (2025)]] adottano invece un crossover within-subject: ogni studente incontra gli stessi contenuti di fisica due volte, una in una lezione in classe di [[active-learning|active learning]] e una tramite il tutor di IA proprio del corso, con pre- e post-test attorno a ciascuna, così che ogni discente funga da proprio controllo e le differenze tra persone si annullino.
 
@@ -66,19 +76,19 @@ I disegni longitudinali seguono gli stessi discenti nel tempo, catturando il cam
 I confronti tra dataset necessitano di un punto di lavoro fisso: un controllo strutturale su dati educativi sintetici ha rilevato che analizzare ogni dataset alla propria soglia invertiva un contrasto che reggeva a un punto condiviso, e che il suo confronto surrogato necessitava solo dei dati sintetici e delle loro permutazioni - una null basata su permutazioni anziché una soglia assoluta ([[synthetic-educational-data-structural-fidelity-2026|Inoue & Yasutake (2026)]]).
 
 ### Quantificazione computazionale e psicometrica
-I metodi quantitativi includono anche la misurazione diretta dei costrutti tramite strumenti — il dominio della [[educational-measurement|misurazione educativa]] e della [[item-response-theory|teoria della risposta agli item]]. Il [[jin-glat-genai-literacy-assessment|GLAT]] della knowledge base è uno strumento quantitativo di 20 item validato con l'IRT; i [[educational-measurement|strumenti di misurazione]] su [[ai-literacy|alfabetizzazione sull'IA]], accettazione e autoefficacia forniscono le scale validate su cui fanno affidamento la ricerca con indagini e quella sperimentale.
+I metodi quantitativi includono anche la misurazione diretta dei costrutti tramite strumenti — il dominio della [[educational-measurement|misurazione educativa]] e della [[item-response-theory|teoria della risposta agli item]]. Il [[jin-glat-genai-literacy-assessment|GLAT]] è uno strumento quantitativo di 20 item validato con l'IRT; i [[educational-measurement|strumenti di misurazione]] su [[ai-literacy|alfabetizzazione sull'IA]], accettazione e autoefficacia forniscono le scale validate su cui fanno affidamento la ricerca con indagini e quella sperimentale.
 
 L'analisi bibliometrica è un'ulteriore famiglia quantitativa: [[sriram-ethical-ai-medical-education-bibliometric-2026|Sriram et al. (2026)]] mappano 1.403 pubblicazioni di [[medical-education|educazione medica]] attraverso reti di co-occorrenza per paese, istituzione e parola chiave, leggendo la forma di una letteratura anziché valutandone gli studi — il che rende la loro conclusione, che la ricerca sulla [[governance|governance]] non ha tenuto il passo con la verifica delle capacità, un'affermazione sul campo e non sull'apprendimento.
 
-## Come appare la ricerca quantitativa nella knowledge base
+## Come appare la ricerca quantitativa nell'educazione con IA
 
-- **Efficacia e affermazioni causali.** RCT e quasi-esperimenti testano se gli strumenti di IA migliorino l'apprendimento ([[access-not-enough-ai-tutoring-2026|Robinson, 2026]], [[genai-can-harm-teaching-rct-2026|Sungu et al. (2026)]], [[adaptive-pretesting-retention|Akgun and Toker (2026)]]).
+- **Efficacia e affermazioni causali.** RCT e quasi-esperimenti testano se gli strumenti di IA migliorino l'apprendimento ([[access-not-enough-ai-tutoring-2026|Robinson et al., 2026]], [[genai-can-harm-teaching-rct-2026]], [[adaptive-pretesting-retention|Akgun et al. (2026)]]).
 
 - **Pre-registrazione e replicazione.** [[chatbot-outreach-course-performance-2026|Meyer et al. (2026)]] dichiarano ipotesi e piano di analisi prima del trial e aggregano il confronto randomizzato su due semestri e due ampi corsi asincroni, così che la stima poggi su un piano fisso e su una replicazione anziché su un singolo campione.
-- **Modellazione dei meccanismi.** SEM/PLS-SEM testano mediatori e moderatori dell'adozione dell'IA e dell'apprendimento ([[tian-genai-learning-adoption-pathways-2026|Tian, 2026]], [[acceptance-ai-english-tools-2026|Wu (2026)]], [[teacher-education-ai-literacy-sdt-2026|Chiu (2026)]]).
+- **Modellazione dei meccanismi.** SEM/PLS-SEM testano mediatori e moderatori dell'adozione dell'IA e dell'apprendimento ([[tian-genai-learning-adoption-pathways-2026|Tian et al. (2026)]], [[acceptance-ai-english-tools-2026|Wu et al. (2026)]], [[teacher-education-ai-literacy-sdt-2026|Chiu et al. (2026)]]).
 
 - **Modelli panel che separano gli effetti within-person da quelli between-person.** [[genai-reliance-human-agency-collaborative-learning-2026|Wu e Lu (2026)]] stimano un modello panel cross-lagged a intercette casuali su tre ondate di dati di scrittura collaborativa, che separa le differenze stabili tra studenti dall'ordine temporale intra-persona — la distinzione che autorizza a leggere un'accresciuta dipendenza come precedente un calo dell'agency percepita piuttosto che come sua semplice concomitanza.
-- **Misurazione e sviluppo di scale.** La knowledge base documenta sviluppo e validazione di strumenti quantitativi ([[jin-glat-genai-literacy-assessment|GLAT]], [[educational-measurement|misurazione educativa]]).
+- **Misurazione e sviluppo di scale.** Lo sviluppo e la validazione di strumenti quantitativi sono ben documentati ([[jin-glat-genai-literacy-assessment|GLAT]], [[educational-measurement|misurazione educativa]]).
 
 - **Prestazione vs. apprendimento durevole.** [[barcaui-chatgpt-cognitive-crutch-knowledge-retention-2025|Barcaui (2025)]] randomizza 120 studenti a studio assistito dall'IA o tradizionale e misura la ritenzione con un test a sorpresa di 20 domande 45 giorni dopo l'intervento, così che l'esito sia ciò che è sopravvissuto al ritardo anziché ciò che è apparso alla fine della sessione.
 
@@ -86,6 +96,8 @@ L'analisi bibliometrica è un'ulteriore famiglia quantitativa: [[sriram-ethical-
 
 - **Punti di forza:** precisione e potenza statistica; generalizzabilità a popolazioni definite; inferenza causale (con disegni sperimentali); copertura efficiente su campioni ampi; natura cumulativa e comparabilità tra studi.
 - **Limiti:** cattura ciò che è misurabile, perdendo spesso processo, significato e contesto (si veda [[qualitative-research|ricerca qualitativa]]); bias da auto-riferimento; gli strumenti possono misurare il costrutto sbagliato (si vedano i [[educational-measurement|problemi di misurazione]]); correlazione senza causalità; può risultare artificiale e lenta rispetto al cambiamento dell'IA.
+
+**Il pooling può fallire alla scala della revisione.** Una revisione PRISMA di 103 studi sull'IA generativa nell'istruzione superiore non ha eseguito alcuna meta-analisi perché disegni, comparatori e misure erano troppo eterogenei, riportando invece un accordo sulla tipologia degli esiti pari a κ = 0,781 ([[generative-ai-higher-education-systematic-review-2026|Hawi e Samaha (2026)]]).
 
 I metodi quantitativi e [[qualitative-research|qualitativi]] sono complementi — il lavoro quantitativo fornisce ampiezza e potenza causale, il lavoro qualitativo fornisce profondità e significato. I [[mixed-methods-research|disegni misti]] li combinano. Si veda [[research-methods-aied|metodi di ricerca nell'AIED]] per il confronto completo tra metodi e i contrasti tra disegni sperimentali, con indagine, qualitativi e altri.
 

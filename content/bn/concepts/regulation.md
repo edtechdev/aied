@@ -1,7 +1,7 @@
 ---
 title: "এআই নিয়ন্ত্রণ"
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-25T15:04:27-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 foundations: [academic-integrity]
 ethics: [equity-in-ai-education, ethics, privacy, pedagogical-safety]
@@ -12,9 +12,13 @@ institutions: [educational-policy-ai, governance]
 connected_concepts: [educational-policy-ai, governance, ethics, privacy, pedagogical-safety, academic-integrity, equity-in-ai-education, higher-ed, k-12, ai-literacy, trust-calibration, legal-issues-and-risks]
 connected_articles: [institutional-change-framework-ai, genai-policies-higher-ed-computing, ai-lifelong-learning-policy, ai-ethics-education-public-discourse, ai-uk-higher-education-policy-2026, oecd-digital-education-outlook-2026, genai-declaration-frameworks-higher-education, genai-assessment-governance, league-ethical-governance-student-data-2026, student-regulatory-awareness-genai, dot-framework-survey-2026, raza-farooq-aied-review-2020-2025, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, wright-transcription-not-generation-2026, li-genai-assessment-language-equity-2026, humble-prompt-injection-ai-grading-red-team-2026, coates-governing-academic-integrity-indicators-2025, watson-rainie-ai-challenge-faculty-survey-2026, edtech-privacy-deferral-2026, wong-sun-agentic-ai-assessment-governance-2026, chan-ai-policy-gap-2026]
 translation_of: concepts/regulation
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-25"
@@ -22,6 +26,7 @@ ai_assist:
 ---
 
 *ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।*
+
 > **এআই নিয়ন্ত্রণ** — শিক্ষাগত পরিবেশে এআই কীভাবে উন্নত ও প্রয়োগ করা হবে তা নিয়ন্ত্রণকারী আইন, নীতি ও শাসন কাঠামো। নিয়ন্ত্রণ সরকারি নীতি, প্রাতিষ্ঠানিক শাসন এবং শিল্পের [[self-regulated-learning|স্ব-নিয়ন্ত্রিত শিক্ষণ]] জুড়ে বিস্তৃত।
 
 ## বিবেচনার প্রশ্ন
@@ -45,6 +50,7 @@ ai_assist:
 - **নিয়ন্ত্রণ হিসেবে নৈতিকতা:** [[ethics|নৈতিক]] কাঠামো ক্রমশ নিয়ন্ত্রক ভূমিকা পালন করছে — [[ai-ethics-education-public-discourse|এআই নৈতিকতা নিয়ে জন আলোচনা]] নীতিগত প্রত্যাশা গঠন করে, এবং [[league-ethical-governance-student-data-2026|শিক্ষার্থী তথ্যের নৈতিক শাসন]] দেখায় কীভাবে নৈতিক নীতিগুলো বাধ্যতামূলক নিয়মে রূপ নেয়।
 - **সমতা ও যুক্তিসঙ্গত-সমন্বয় আইন:** অতিব্যাপক এআই নিয়ম সংবিধিবদ্ধ দায়িত্বের সঙ্গে সংঘর্ষে পড়তে পারে। [[wright-transcription-not-generation-2026|রাইট (2026)]] যুক্তি দেন যে বিষয়বস্তু সৃষ্টি ও ফরম্যাট রূপান্তরের মধ্যে পার্থক্য না করে "[[generative-ai|জেনারেটিভ এআই]]" নিষিদ্ধ করার বিধান এআই প্রতিলিপি সরঞ্জামকেও ধরে ফেলে এবং তা যুক্তরাজ্যের Equality Act 2010, মার্কিন Americans with Disabilities Act এবং অস্ট্রেলিয়ার Disability Discrimination Act 1992-এর অধীন যুক্তিসঙ্গত-সমন্বয়ের দায়িত্ব সক্রিয় করতে পারে — ফলে একটি নিষেধাজ্ঞা খসড়া করা শুধু শিক্ষাগত সততার নয়, নিয়ন্ত্রকও প্রশ্ন হয়ে দাঁড়ায় (দেখুন [[legal-issues-and-risks|আইনি বিষয় ও ঝুঁকি]])। [[li-genai-assessment-language-equity-2026|Li (2026)]] একই সংঘর্ষকে ভাষাগত পটভূমিতে বিস্তৃত করেন: যে মূল্যায়ন নিয়ম বৈধ ভাষা সহায়তা ও মূলগত প্রতিস্থাপনের মধ্যে পার্থক্য করে না, তা ইংরেজিকে অতিরিক্ত ভাষা হিসেবে ব্যবহার করা শিক্ষার্থীদের উপর দল-বাঁকা সম্মতির বোঝা চাপায়, এবং এই সংশোধনের জন্য নির্মিত কাঠামো রক্ষা পায় পরোক্ষ-বৈষম্যের যুক্তি এবং প্রশাসনিক আইনের সেই প্রত্যাশার মাধ্যমে যে সিদ্ধান্তগ্রহণকারী প্রয়োগকৃত নিয়ম, নির্ভর করা প্রমাণ এবং ফলাফল কেন আনুপাতিক ছিল তা বলতে পারেন — যা পুনর্বিবেচনায় একটি প্রশাসনিক সিদ্ধান্তের বিরুদ্ধে চ্যালেঞ্জে প্রযোজ্য মানদণ্ড।
 - **সম্মতি ও জবাবদিহি:** [[student-regulatory-awareness-genai|শিক্ষার্থীদের নিয়ন্ত্রক সচেতনতা]] পরীক্ষা করে শিক্ষার্থীরা সত্যিই এআই নিয়ম জানে ও মেনে চলে কি না, এবং [[dot-framework-survey-2026|প্রযুক্তি-গ্রহণ কাঠামো]] অন্বেষণ করে নিয়ন্ত্রক ও নৈতিক উদ্বেগ কীভাবে গ্রহণের সিদ্ধান্তকে প্রভাবিত করে।
+- **মূল্যায়ন নিয়ন্ত্রণ:** Ofqual (2024) মনে করে, শিক্ষার্থীর কাজের একমাত্র মূল্যায়নকারী হিসেবে কাজ করা একটি এআই সিস্টেম তার নিয়মাবলি মেনে চলে না, এবং EU AI Act শিক্ষার ফলাফল মূল্যায়ন করে এমন সিস্টেমকে উচ্চ-ঝুঁকিপূর্ণ হিসেবে শ্রেণিবদ্ধ করে ([[kainth-classification-vs-generative-ai-grading-2026|Kainth, 2026]])। Kainth উভয়কেই স্বচ্ছতার একটি পরীক্ষা হিসেবে পড়েন — বিষয়-বিশেষজ্ঞদের কাছে দায়বদ্ধতা, গঠন-প্রাসঙ্গিক বৈশিষ্ট্য, পুনরাবৃত্তিযোগ্যতা ও নির্দিষ্টকরণযোগ্য প্রশিক্ষণ-তথ্য — যা প্রতি-প্রশ্ন শ্রেণিবদ্ধকারী পাস করে, অথচ প্রম্পট-চালিত উৎপাদক গ্রেডার ব্যর্থ হয়।
 
 ## শাসন ঘাটতি
 

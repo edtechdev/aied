@@ -11,12 +11,16 @@ audience: [instructors, faculty developers]
 level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 translation_of: "concepts/curriculum-design"
-source_updated: "2026-11-28T03:30:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-08"
@@ -107,6 +111,8 @@ Důsledkem schopnosti modelů na úrovni kurikula je, že design odolný vůči 
 Struktura, nikoli formulace promptu, je to, co činí návrh s AI v produkci spolehlivým: pipeline Curriculum-as-Code [[curriculum-as-code-instructional-design-2026|Paiva (2026)]] agresivně prořezávala kontext a generovala materiály sekci po sekci napříč 28 kontexty projektů, což zkrátilo čas přípravy učitele z přibližně osmi na dvě hodiny na instrukci a nezanechalo žádné koncepční ani matematické [[hallucination-risk|halucinace]], které by musela zachytit [[human-in-the-loop-ai|lidská revize]].
 
 [[lee-ai-convergence-curriculum-korean-university-2026|Lee, Ha a Lee (2026)]] neprováděli vzorkování kurzů, ale sčítali celé kurikulum a oddělili výslovně artikulované kurzy o AI (1,5 %) od latentních kandidátů, které již AI předpokládaly (11,7 %), což je kvantifikace artikulační mezery, kterou argumenty pro přestavbu na úrovni programu obvykle bez měření uvádějí.
+
+Spolunavržená alternativa zaměřená na střed studia přinesla čtyři kategorie schopností, které vytvořilo 16 studentů bakalářského a magisterského studia, 11 akademiků vyučujících a sedm zástupců průmyslu vzdělávacích technologií napříč třemi workshopy. Výzkumníci zvolili slovo schopnosti, nikoli dovednosti nebo kompetence, nic neoznačili za povinné a seznam nabídli jako základ dalšího rozhovoru, nikoli jako výsledky k zabudování ([[bearman-capabilities-studying-with-ai-2026|Bearman, 2026]]).
 
 ## Souvislosti se souvisejícími koncepty
 

@@ -1,7 +1,7 @@
 ---
 title: "Empatia"
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-11-22T11:00:00-05:00"
+updated: "2026-11-29T13:23:43-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [professional-training, experiential-learning, social-emotional-learning]
@@ -12,9 +12,13 @@ level: [higher ed, k 12]
 confidence: medium
 contributors: [editor]
 translation_of: "concepts/empathy"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-10"
@@ -51,6 +55,8 @@ L'IA entra in tre punti distinti, e confonderli è la principale fonte di confus
 3. **L'IA come attore empatico.** Chatbot che interpretano pazienti, coach o compagni e sono progettati per sembrare comprensivi, il che solleva la questione se l'empatia sia reale, messa in scena o un sostituto del contatto umano.
 
 Le prime due riguardano i discenti; la terza riguarda i sistemi. Una pagina che le mescola produrrà affermazioni come «l'IA migliora l'empatia» che significano tre cose diverse.
+
+La [[deskilling|dequalificazione]] raggiunge anche il dominio affettivo, quando l'empatia stessa viene delegata a una macchina.
 
 ## Si può insegnare l'empatia?
 

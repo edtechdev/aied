@@ -12,12 +12,16 @@ level: [higher ed, k 12]
 page_kind: [synthesis]
 connected_faqs: [does-ai-help-students-learn, designing-ai-into-learning, reducing-over-reliance]
 confidence: high
-updated: "2026-11-08T10:12:52-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 translation_of: "concepts/reflection"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-23T12:00:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-08"
@@ -47,7 +51,7 @@ connected_articles: [structured-reflection-ai-explanatory-feedback-2026, 5p-refl
 
 ## 성찰은 자기평가, 메타인지, e-포트폴리오와 어떻게 관계되는가
 
-경계 작업은 대부분의 개념 페이지보다 여기서 더 중요합니다. 인접한 네 페이지가 각각 영역의 일부를 소유하고 있고, 실천가들이 루브릭에서 이 단어들을 일상적으로 혼용하기 때문입니다.
+경계 작업은 대부분의 개념 페이지보다 여기서 더 중요합니다. 인접한 네 페이지가 각각 영역의 일부를 소유하고 있고, 실천가들이 [[rubrics|루브릭]]에서 이 단어들을 일상적으로 혼용하기 때문입니다.
 
 이들이 **공유하는** 것은 실재합니다. 모두 학습자의 주의를 자신의 작업으로 되돌리고, 모두 [[agency|학습자 주체성]]와 자기 인식에 연결되며, 모두 비계가 가능하고 모두 성적을 위해 수행될 수 있습니다. 또한 모두 같은 시기에 생성형 AI에 의해 다시 쓰이고 있으며, 그래서 같은 연구들이 이 페이지들에 걸쳐 되풀이됩니다. 성찰은 그 집단에서 산출물이 *텍스트*인 유일한 항목이며, 바로 그 지점에서 가족 유사성이 더는 유용하지 않게 됩니다.
 
@@ -115,6 +119,8 @@ connected_articles: [structured-reflection-ai-explanatory-feedback-2026, 5p-refl
 [[teachers-reflective-regulators-cognition-offloading|Ho와 Chen(2026)]]은 중국 본토와 홍콩의 교사 18명에게서 과정 관점을 더합니다. 그들의 진술은 GenAI를 사용해야 한다는 필요의 인식, 인지의 재분배, 사용 이후의 성찰적 재참여로 정리됩니다. [[reflective-triangle-model-teacher-ai-2026|성찰 삼각 모델(2026)]]은 교사 6명과의 4주 사례에서 전문적 학습 공동체 전반의 자기 성찰, 협력적 성찰, 공동체 성찰을 연결하며, AI를 평가자가 아니라 인지적 매개자로 둡니다.
 
 준비는 도구와 독립적으로도 중요합니다. [[metacognitive-training-ai-socratic-scaffolding-preservice-2026|Zhang 외(2026)]]은 예비 교사 60명을 대상으로 한 2 × 2 설계에서 메타인지 전략 훈련을 위약 모듈과 교차하고, LLM을 [[socratic-method|소크라테스식]] 성찰 파트너로 구성한 조건과 전통적 디지털 도구를 교차했습니다. 두 주효과 모두 사후 검사에서 글쓰기 성찰의 질에 유의했습니다.
+
+성찰은 도구 자체의 한계에 의해서도 촉발될 수 있습니다. 3주간의 단일 사례 연구에서 [[nuzzo-ai-reflective-partner-tpack-2026|Nuzzo와 De Marco(2026)]]는 Sanguineti의 *Laborintus*에 관한 수업을 설계하는 중등 인문학 교사를 추적했습니다. GenAI의 해석은 유창했지만 시를 일반적인 범주로 환원해 버렸고, 수사적 그럴듯함과 해석적 정밀성 사이의 간극이 저자들이 교수학적 부조화와 성찰적 재구성이라고 부르는 것을 낳았습니다. 그녀는 산출물을 받아들이거나 버리는 대신 "AI가 무엇을 놓쳤는가?"를 중심으로 학습지를 다시 만들었고, 생성된 해석을 학생들이 들여다보는 대상으로 바꾸었습니다. 인간–AI 공동 행위성은 내내 비대칭으로 남았습니다 — 체계는 대안을 제시했지만, 인식론적·교수학적 책임은 교사에게 남았습니다.
 
 AI를 활용한 봉사 학습 연구 26편을 대응시킨 결과, 성찰은 가장 적게 다루어진 국면이었습니다 — 세 편만이 성찰에 이르렀고 네 국면을 모두 다룬 연구는 한 편이었습니다 — 따라서 봉사를 학습으로 바꾸는 국면이 AI 지원이 가장 얇은 곳입니다([[yusuf-service-learning-mapping-2026|Yusuf 등, 2026]]).
 

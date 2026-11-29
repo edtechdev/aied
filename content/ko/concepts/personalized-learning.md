@@ -1,7 +1,7 @@
 ---
 title: 개인화 학습
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-07T23:52:37-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding]
@@ -10,10 +10,14 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/personalized-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-23T09:46:14-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -100,11 +104,13 @@ Bernstein와 Sibia(2026)는 흥미 개인화와 전문성 개인화를 구분합
 
 개인화의 세 번째 축은 *목표*이며, 이것은 AI 기획자가 가장 못 다루는 입력입니다. [[personapath-personalized-learning-paths-2026|Liu 외(2026)]]은 2,000개의 합성 학습자 페르소나를 347개 교재, 4,092개 개념의 선수지식 그래프와 짝지어, 10개의 LLM에게 명시된 목표 단위에 도달하기 위해 학습자가 어떤 지식을 단계별로 공부해야 할지 기획하게 했습니다. 모델들은 구조적으로 건전한 커리큘럼을 만들어 냈습니다 — DeepSeek-V3.1은 선수지식 및 [[hallucination-risk|환각]] 타당성에서 90.9%에 도달 — 하지만 학습자에게 적응하는 데는 실패했습니다: 적응성은 44.7%를 넘지 못했고, DeepSeek-V3.1의 최종 통과율은 기초 교육에서 29.5%, 고등교육에서 14.6%였으며, 페르소나에서 숙달 항목을 제거하면 타당성은 거의 그대로인 채 적응성이 최대 26.1퍼센트 포인트 손실되었습니다. 전체 경로를 한 번에 생성하는 것은 상호작용적으로 하는 것보다 타당성을 최대 30.8포인트 높이는 대신 적응성을 28.8 낮췄습니다. "개인화"라는 주장은 학습자의 상태에 반응한다는 주장이며, 상태 변수는 이 기획자들이 가장 쉽게 없이 할 수 있는 부분입니다 — 이는 위의 측정 우려에 대응하는 계산적 대응물입니다.
 
-네 번째 축은 개별 학습자가 아니라 *청중*입니다: [[bespoke-industry-personalized-lecture-videos-2026|Bespoke]]는 명명된 전문 집단(의료, 금융, 혹은 에너지)을 위해 기존 강의를 재생성하며, 전문가 평가자는 산업 틀 버전을 개인화 깊이에서 0.32포인트 더 높게 매겼고(3.97 대 3.65), 청중 보정은 뒤처졌습니다(3.52). 학습자가 아니라 집단에 맞추는 것은 더 싸고 다루기 쉬운 형태의 개인화이지만, 그것을 측정한 루브릭은 판단된 적합성을 평가한 것이지 학습자 성과를 평가한 것이 아닙니다.
+네 번째 축은 개별 학습자가 아니라 *청중*입니다: [[bespoke-industry-personalized-lecture-videos-2026|Bespoke]]는 명명된 전문 집단(의료, 금융, 혹은 에너지)을 위해 기존 강의를 재생성하며, 전문가 평가자는 산업 틀 버전을 개인화 깊이에서 0.32포인트 더 높게 매겼고(3.97 대 3.65), 청중 보정은 뒤처졌습니다(3.52). 학습자가 아니라 집단에 맞추는 것은 더 싸고 다루기 쉬운 형태의 개인화이지만, 그것을 측정한 [[rubrics|루브릭]]은 판단된 적합성을 평가한 것이지 학습자 성과를 평가한 것이 아닙니다.
 
 개인화가 인간 발표자를 능가할 수 있습니다: 큰 온라인 강의(493명 응답)에서 학생들은 AI 생성 개인화 영상을 비개인화 인간 녹음 영상보다 높게 순위 매겼고(평균 순위 2.26 대 2.69), 88.4%가 어떤 개인화 영상을 1위로, 인간 녹음은 73.8%가 그랬습니다([[personalized-ai-generated-videos-preference-2026|Tomlinson 외(2026)]]).
 
 개인화는 세 학습자 변수를 실제 제2언어 플랫폼에서 하나의 파이프라인으로 조립할 수도 있습니다. [[gharahighehi-personalized-second-language-learner-preferences-2026|Gharahighehi 외(2026)]]는 NedBox 로그 7,346명 학습자의 선호, 숙달도, 참여 모형을 결합합니다. 가벼운 EASE 추천기로 자료 순위를 매기고(AUROC 0.955), 상위 10개를 DeepIRT 숙달도 추정으로 다시 순위 매기며(최고 MCC 0.34), 생존 포레스트가 높은 중도 이탈 위험으로 표시한 항목을 걸러냅니다(C-index 0.662). 각 학습자의 진입 난이도는 정답 확률 예측치가 0.75에 가장 가까운 수준으로 설정됩니다.
+
+**생성형 AI는 학습 양식 문제를 결론 없이 다시 엽니다.** [[nawarathne-genai-learning-styles-2026|Nawarathne, Haddela and Kodagoda (2026)]]는 생성형 AI를 VARK, Kolb, Felder-Silverman, Honey & Mumford에 대응시킨 41개 연구를 검토하여, 그 가치가 고정된 양식 선호를 일치시키는 데 있는 것이 아니라 같은 내용을 여러 형식으로 동시에 제공하는 멀티모달 유연성에 있음을 발견했습니다. 이 검토는 학습 양식 이론이 견고한 실증 근거를 갖추지 못했다는 오래된 비판도 함께 기록합니다.
 
 ## 증거는 얼마나 강한가
 

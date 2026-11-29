@@ -1,7 +1,7 @@
 ---
 title: 학생 시뮬레이션
 created: "2026-08-12T22:10:30-04:00"
-updated: "2026-11-08T00:06:30-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 connected_faqs: [checking-whether-educational-ai-works, making-simulated-students-behave-like-learners, how-can-ai-assist-with-educational-research]
 foundations: [agentic-ai, teacher-role]
@@ -9,10 +9,14 @@ technology: [cognitive-diagnosis, generative-ai, intelligent-tutoring, knowledge
 audience: [instructors]
 confidence: high
 translation_of: concepts/simulating-students
-source_updated: "2026-11-17T11:40:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -107,7 +111,7 @@ CogEvolution은 정적 페르소나가 아니라 인지 역동성을 모델링�
 
 2026년의 두 줄기가 시뮬레이션의 실무적 가치를 날카롭게 합니다. 첫째, **정품 데이터 학생 모형** — [[teachlm-post-training-llms-education|TeachLM]]은 실제 일대일 교사–학생 상호작용 100,000시간(엄격한 익명화와 함께)에 학생 모형을 훈련하여, 튜터 행동의 빠르고 규모 있고 재현 가능한 다중 턴 평가를 가능하게 하는 합성 학습자를 만들어 냅니다; 이것은 순수하게 프롬프트 공학된 학생 시뮬레이터의 낮은 정품성과 다양성을 다룹니다. 둘째, **상호작용적 수업 모의물** — [[educasim-cs1-instructional-practice|EducaSim]]은 생성 에이전트(페르소나, 강의 근거 기억, LLM-as-judge 발화 오라클을 갖춘)를 사용해 훈련 중인 교사를 위해 소집단 분반을 시뮬레이션하고, 실행 가능한 코드와 음성 상호작용에 구조화된 세션 후 되먹임과 [[reflection|자기 성찰]]을 더하여, 거대한 [[online-teaching-and-learning|온라인 강의]] 규모에서 저비용의 긍정적 수용을 얻은 경험적 [[pedagogy|교수 실천]]을 보여 줍니다. 둘은 모두 시뮬레이션이 평가뿐 아니라 실습 교사 준비에도 기여함을 가리킵니다.
 
-세 번째 2026년 줄기는 시뮬레이터가 무엇에 쓰이는지가 아니라 *어떻게* 구축되는지에 관한 것이며, 한 결론으로 수렴합니다: 프롬프트 주기는 훈련이 제거하는 상한을 정합니다. [[swim-student-writing-simulation-2026|SWIM(Do, Kontak와 Sachan, 2026)]]은 학생 글쓰기 시뮬레이션을 숙련도 조건화된 에세이 생성으로 재정식화하고, 루브릭 근거 프롬프트 주기, 실제 점수-에세이 쌍에 대한 감독 미세 조정, 그리고 [[automated-essay-scoring|자동화 에세이 채점]] 유래 Proficiency Alignment Reward를 갖춘 GRPO를 비교하며, 각 생성된 에세이를 목표 특성 프로파일에 대해 Quadratic Weighted Kappa로 점수 매깁니다. 프롬프트 주기는 강력한 상용 모형에게도 제한된 통제를 주었습니다(Claude Sonnet에 대한 최선 평균 특성 QWK 0.577, GPT-5.4에 대해 0.422, 개방형 7B 모형 프롬프트 주기에 대해 0에 가까움), 내용 지향 특성은 형식보다 훨씬 더 잘 정렬했습니다(0.695 대 0.458), 그리고 실제 학생들의 0.58 대비 평균 정규화 Overall 점수 0.74, 중간 길이 실제 학생들의 167단어 대비 304단어로 이상화된 고숙련 집단을 만들어 냈습니다. 감독 미세 조정은 7B 모형을 0.474 ± 0.023으로, GRPO는 0.618 ± 0.005로 옮겼고, 향상은 정책이 결코 훈련하지 않은 두 개의 독립적 채점기에서도 유지되었으며, 훈련된 모형들은 길이 감독 없이 인간 점수와 길이 분포를 회복했습니다; 정품 저숙련 형식이 가장 어려웠는데, 훈련된 모형들은 통사는 회복했으나 철자와 문법 오류를 너무 적게 썼고, 프롬프트 주기는 약점을 주로 피상적 손상을 통해 시뮬레이션했기 때문입니다. 동일한 교훈은 [[misconception-acquisition-dynamics-llms-2026|Liu 외(2026)]]로부터 반대 방향에서 도착하는데, 대수 오개념을 지니도록 세 개의 작은 모형을 지시 조정한 그들은 데이터 *[[writing-education|구성]]*이 결과를 결정했음을 보였습니다. 단일 오개념이 과잉 일반화되어 옳은 풀이를 저하시키다가 옳은 예가 섞일 때까지 그랬고, 여러 오개념은 비용 없이 함께 훈련되었으며, 어떤 오개념도 최종 답 전용 감독으로는 어떤 데이터 규모에서도 획득되지 않아, 단계 수준 풀이 추적이 구속적 요건으로 남았습니다.
+세 번째 2026년 줄기는 시뮬레이터가 무엇에 쓰이는지가 아니라 *어떻게* 구축되는지에 관한 것이며, 한 결론으로 수렴합니다: 프롬프트 주기는 훈련이 제거하는 상한을 정합니다. [[swim-student-writing-simulation-2026|SWIM(Do, Kontak와 Sachan, 2026)]]은 학생 글쓰기 시뮬레이션을 숙련도 조건화된 에세이 생성으로 재정식화하고, [[rubrics|루브릭]] 근거 프롬프트 주기, 실제 점수-에세이 쌍에 대한 감독 미세 조정, 그리고 [[automated-essay-scoring|자동화 에세이 채점]] 유래 Proficiency Alignment Reward를 갖춘 GRPO를 비교하며, 각 생성된 에세이를 목표 특성 프로파일에 대해 Quadratic Weighted Kappa로 점수 매깁니다. 프롬프트 주기는 강력한 상용 모형에게도 제한된 통제를 주었습니다(Claude Sonnet에 대한 최선 평균 특성 QWK 0.577, GPT-5.4에 대해 0.422, 개방형 7B 모형 프롬프트 주기에 대해 0에 가까움), 내용 지향 특성은 형식보다 훨씬 더 잘 정렬했습니다(0.695 대 0.458), 그리고 실제 학생들의 0.58 대비 평균 정규화 Overall 점수 0.74, 중간 길이 실제 학생들의 167단어 대비 304단어로 이상화된 고숙련 집단을 만들어 냈습니다. 감독 미세 조정은 7B 모형을 0.474 ± 0.023으로, GRPO는 0.618 ± 0.005로 옮겼고, 향상은 정책이 결코 훈련하지 않은 두 개의 독립적 채점기에서도 유지되었으며, 훈련된 모형들은 길이 감독 없이 인간 점수와 길이 분포를 회복했습니다; 정품 저숙련 형식이 가장 어려웠는데, 훈련된 모형들은 통사는 회복했으나 철자와 문법 오류를 너무 적게 썼고, 프롬프트 주기는 약점을 주로 피상적 손상을 통해 시뮬레이션했기 때문입니다. 동일한 교훈은 [[misconception-acquisition-dynamics-llms-2026|Liu 외(2026)]]로부터 반대 방향에서 도착하는데, 대수 오개념을 지니도록 세 개의 작은 모형을 지시 조정한 그들은 데이터 *[[writing-education|구성]]*이 결과를 결정했음을 보였습니다. 단일 오개념이 과잉 일반화되어 옳은 풀이를 저하시키다가 옳은 예가 섞일 때까지 그랬고, 여러 오개념은 비용 없이 함께 훈련되었으며, 어떤 오개념도 최종 답 전용 감독으로는 어떤 데이터 규모에서도 획득되지 않아, 단계 수준 풀이 추적이 구속적 요건으로 남았습니다.
 
 382개의 보류된 수학 대화에 대해 일곱 개의 기준 기반 지표로 아홉 개의 시뮬레이션 방법을 기준 측정하면, 프롬프트 주기는 대화 행위(0.6840 대 0.4998), ROUGE-L(0.3212 대 0.1648), 코사인 유사도(0.7390 대 0.5460)에서 미세 조정에 뒤졌습니다. 그러나 시험된 최선의 방법인 8B 모형에 대한 선호 최적화는 감독 미세 조정을 간신히 능가했고 오류에서는 더 나빴으며, 세 명의 튜터로 한 인간 평가가 그 순위를 재현했습니다([[simulated-students-tutoring-dialogues-2026|Scarlatos 외, 2026)]]).
 

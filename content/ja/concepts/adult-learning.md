@@ -1,7 +1,7 @@
 ---
 title: 成人学習者
 created: "2026-10-10T22:05:10-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [professional-training]
@@ -11,10 +11,14 @@ confidence: medium
 methods: [usability-research]
 technology: [edtech-platform]
 translation_of: concepts/adult-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:30:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -44,7 +48,8 @@ Knowlesのアンドラゴジーモデルに根ざし、成人学習は、学習�
 
 - **アンドラゴジーとGenAIによる認知的委任。** [[andragogy-cognitive-delegation-genai-2026|Hyoung (2026)]]は、AIを介した認知的委任のもとでKnowlesの6つのアンドラゴジー的想定を再検討し、見えるAIの助けなしに課題をこなしても、意味のある自己主導の証明にはならないと論じます。同研究は5つの分析次元 — ニーズと目標の所有、委任の統制、認識論的較正、認知的回復可能性と転移、[[motivation|動機づけ]]の自律性 — を導き出し、成人学習を[[cognitive-offloading|認知的オフローディング]]および[[self-regulated-learning|自己調整学習]]と結びつけて、[[generative-ai|生成AI]]の時代に学習者が真に自己主導的であり続けているかどうかを評価します。
 - **AIによる成人学習ツールの設計指針。** 成人学習とオンライン教育のための全米AI研究所(AI-ALOE)の縦断的導入データに基づき、DIS 2026の論文[[ai-adult-learning-guidelines-dis2026|19件の実証に基づく設計指針を統合]]し、AIを活用した成人学習技術のための指針としています。7つの導入済みシステムから集められた約1,600件の関係者の発言から導かれたこの指針は、認知的プレゼンス、社会的プレゼンス、教育的プレゼンス([[community-of-inquiry|探究の共同体]]の枠組み)にわたります。そして、ツールは忙しい成人の生活に収まる(モバイル対応、オフラインでも動作する)べきであり、内容を現実世界の問題に結びつけ、意味ある形でパーソナライズし、実質的な支援とフィードバックを提供し、データについて透明であるべきだと強調します。どの単一のシステムもすべての指針を満たさず、AI-ALOEの生態系全体がそれらを満たすために必要でした。
-- **成人・遠隔・生涯学習の文脈。** [[new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of|Rientiesら]]は、オープン・ユニバーシティが埋め込み型AIアシスタント(AIDA)を6件の[[design-based-research|デザインベースドリサーチ]]研究を通じて設計・評価した方法を示しています。それを使った学生は、講座により長く時間を費やしましたが、この研究は技術的な能力が[[governance|aIガバナンス]]と組織的な即応性に見合ったものでなければならないと注意を促しています。[[ai-lifelong-learning-policy|TheodoraとTselios]]は、成人および[[lifelong-learning|生涯学習]]におけるAIの二面的な役割を、パーソナライズされたスケーラブルな教育を可能にするものであると同時に、公平性とガバナンスのリスクの源でもあるとして位置づけ、包摂的で人間中心の政策を求めています。[[community-centered-ai-education-adults|中西部のケーススタディ]]は、十分なサービスを受けていない地域社会の成人54人を対象にAIリテラシー・プログラムを共同設計し、公平性を志向する成人向け[[ai-education|AI教育]]は、基礎的な[[ai-literacy|デジタルリテラシー]]の格差に取り組み、[[privacy|データのプライバシー]]をめぐって[[trust|信頼]]を築き、生活経験に結びつけなければならないことを見出しました。[[sovereign-hive-titl-further-education-2026|Herronの「ソブリン・ハイヴ」/ Tutor-in-the-Loopの枠組み]]は、継続教育におけるGenAIの公平性を、単なるツールへのアクセスではなく大気の調節として扱い、周縁化された成人学習者や[[neurodiversity|神経多様性のある]]成人学習者にとって、教育者を関係的・認知的配慮の拠点として位置づけています。
+- **成人・遠隔・生涯学習の文脈。** [[new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of|Rientiesら]]は、オープン・ユニバーシティが埋め込み型AIアシスタント(AIDA)を6件の[[design-based-research|デザインベースドリサーチ]]研究を通じて設計・評価した方法を示しています。それを使った学生は、講座により長く時間を費やしましたが、この研究は技術的な能力が[[governance|AIガバナンス]]と組織的な即応性に見合ったものでなければならないと注意を促しています。[[ai-lifelong-learning-policy|TheodoraとTselios]]は、成人および[[lifelong-learning|生涯学習]]におけるAIの二面的な役割を、パーソナライズされたスケーラブルな教育を可能にするものであると同時に、公平性とガバナンスのリスクの源でもあるとして位置づけ、包摂的で人間中心の政策を求めています。[[community-centered-ai-education-adults|中西部のケーススタディ]]は、十分なサービスを受けていない地域社会の成人54人を対象にAIリテラシー・プログラムを共同設計し、公平性を志向する成人向け[[ai-education|AI教育]]は、基礎的な[[ai-literacy|デジタルリテラシー]]の格差に取り組み、[[privacy|データのプライバシー]]をめぐって[[trust|信頼]]を築き、生活経験に結びつけなければならないことを見出しました。[[sovereign-hive-titl-further-education-2026|Herronの「ソブリン・ハイヴ」/ Tutor-in-the-Loopの枠組み]]は、継続教育におけるGenAIの公平性を、単なるツールへのアクセスではなく大気の調節として扱い、周縁化された成人学習者や[[neurodiversity|神経多様性のある]]成人学習者にとって、教育者を関係的・認知的配慮の拠点として位置づけています。
+- Crawford と Cowling は、高等教育における生成AIの重大な帰結は不正行為ではなく社会的置換であり、チャットボットが、学生なら級友・チューター・司書・助言者に投げかけたはずの問いを吸い取ってしまうことだと論じます（[[crawford-social-displacement-andragogy-2026|Crawford, 2026]]）。彼らの関係的アンドラゴジーは、信頼、思いやり、mattering（自分が意味ある存在であること）、心理的安全性、相互性という5つの条件でこれに答え、さらに学生が自分の応答、AIの応答、仲間のフィードバックを比較し、どれが役立ったかを正当化するという教育的な手立てを加えます。
 
 ## 関連する概念とのつながり
 

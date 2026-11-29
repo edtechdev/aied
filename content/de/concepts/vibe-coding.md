@@ -11,12 +11,16 @@ confidence: high
 discipline: [cs education, writing education]
 connected_concepts: [generative-ai, llm, prompt-engineering, cs-education, computational-thinking, writing-education, agentic-ai, human-ai-collaboration, ai-literacy, teacher-role, cognitive-offloading]
 connected_articles: [vibe-coding-writing-cs-achievement-2026, gaide-vibe-coding-k12-teachers, vibe-coding-programming-process-visualizer, caee-vibe-coding-simulation-development-engineering-education-2026, prompt-problems-nl-programming-mistakes, code-to-learn-genai-artifact-construction-2026, reshaping-cs-education-genai, flowcode-ai-creative-coding, zimmer-ai-intrapreneurship-faculty-innovation-2026, vibe-coding-design-diversity-2026, ho-invariant-core-faculty-development-2027, lin-teacher-vibe-coding-uncertainty-2026, parlant-teachers-as-makers-genai-2026]
-updated: "2026-11-24T16:43:11-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 translation_of: "concepts/vibe-coding"
-source_updated: "2026-11-24T12:00:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-24"
@@ -59,9 +63,13 @@ Eine vergleichende Think-aloud-Studie bat 15 angehende Lehrkräfte, 13 Lehrkräf
 - **Angehende Lehrkräfte rahmten über pädagogische Prinzipien.** Ihre Projekte bauten häufig etwas Neues, mit Amplifikation in 9 von 15 Fällen und Transformation in 1.
 - **Expertinnen und Experten arbeiteten strukturell, statt härter zu prompten.** Sie führten schmale Fähigkeitssondierungen durch, fragten das Modell nach klärenden Fragen, zerlegten das Artefakt in testbare Module und automatisierten Prüfungen.
 
+- **Von Lehrkräften erstellte Artefakte können das Curriculum sein, nicht nur ein Werkzeug dafür.** Ein Positionspapier dokumentiert fünf [[open-source|Open-Source]]-Browser-Artefakte, die mit KI für Philosophie, Jura, Physik und Mathematik gebaut wurden, und argumentiert, dass Vorhersage plus Erklärung — nicht Manipulation allein — das ist, was Verständnis belegt ([[parlant-teachers-as-makers-genai-2026|Parlant, 2026]]).
+
 Dieser Unterschied spiegelt die Wissensbasis wider, die jede Gruppe einbrachte, keinen Fähigkeitsdefizit. Die Autoren argumentieren daher, dass die Lehrkräftebildung pädagogische, kontextuelle und technische Expertise integrieren sollte, anstatt Prompting-Fähigkeit allein zu trainieren.
 
 **Autorenschaft ist ein Schritt der Leistungsbewertung, nicht nur eine Frage des Zugangs.** [[ho-invariant-core-faculty-development-2027|Ho (2026)]] zieht die Konsequenz: Wenn Artefakte das Denken, das sie hervorrufen sollten, nicht mehr belegen, muss die Bewertung den Prozess erfassen, und Prozessbelege erfordern eine längere Beobachtung, die eine knappe Personalausstattung nicht leisten kann. Ein von einer Lehrkraft selbst gebautes Werkzeug kann die pädagogischen Entscheidungen, das Scaffolding und die Ermutigung tragen, die ein gekauftes Produkt nicht bietet — das gibt die Gestaltungsentscheidung an die Lehrkraft zurück, die das Lernen beurteilt.
+
+Eine sechsmonatige Community of Practice, nicht das Werkzeug, war die Intervention für acht Grundschullehrkräfte — fünf Gründungsmitglieder, die zuerst beitraten, und drei weitere Mitglieder, die auf Einladung von Kolleginnen und Kollegen dazukamen. Die Veränderung, die die Autorinnen und Autoren beschreiben, ist Identität statt Technik, vom Kuratieren zum Gestalten, und sichtbarer Fortschritt verbarg schwere Nacharbeit: Eine Lehrkraft korrigierte ihre Anwendung mehr als 100 Mal, während sie unverändert aussah ([[noh-curators-creators-vibe-coding-cop-2026|Noh, 2026]]).
 
 ## Homogenisierung des Designs: Zugang ohne Vielfalt
 

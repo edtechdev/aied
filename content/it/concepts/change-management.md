@@ -1,7 +1,7 @@
 ---
 title: Gestione del cambiamento
 created: "2026-10-14T22:03:00-04:00"
-updated: "2026-11-08T11:15:12-05:00"
+updated: "2026-11-29T13:23:43-05:00"
 type: concept
 foundations: [ai-education]
 connected_faqs: [institutional-ai-policy, faculty-development-ai]
@@ -10,10 +10,14 @@ confidence: medium
 institutions: [change-management]
 connected_resources: [campus-ai-framework, institutional-ai-readiness-pack]
 translation_of: concepts/change-management
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-23T11:40:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -35,9 +39,9 @@ connected_articles: [ding-genai-colleague-teacher-depletion-2026, mata-sustainin
 - La gestione del cambiamento è qui descritta come il governo dell'adattamento continuo in condizioni di incertezza, perché l'AI generativa è arrivata nelle aule prima che si accumulassero evidenze pedagogiche. Cosa significa gestire il cambiamento quando non si può aspettare le best practice ma non si può nemmeno scalare responsabilmente innovazioni non testate?
 - Un ostacolo ricorrente è il divario tra l'intento della policy top-down e la realtà dell'aula — ad esempio, policy che incoraggiano la GenAI mentre i programmi dei corsi la vietano, lasciando i docenti a improvvisare. Perché secondo te policy e pratica si distanziano così facilmente attorno all'AI?
 - La [[research-methods-aied|ricerca]] rileva che l'orientamento pedagogico di un docente — ciò che crede che l'AI significhi per la conoscenza disciplinare — è il predittore più forte dell'adozione, mentre le iniziative istituzionali e i dati demografici sono predittori sorprendentemente deboli. Cosa suggerisce questo su dove gli sforzi di cambiamento dovrebbero concentrare la propria energia?
-- La pagina osserva che solo il 7% delle istituzioni ha creato ruoli di leadership senior per l'AI nonostante il 49% consideri l'AI una priorità strategica. Cosa pensi segnali il fatto che un'istituzione chiami qualcosa strategico ma non lo doti di risorse attraverso una leadership dedicata?
+- Quasi la metà delle istituzioni considera l'AI una priorità strategica; solo il 7% ha creato un ruolo di leadership senior dedicato. Cosa pensi segnali il fatto che un'istituzione definisca qualcosa come strategico ma non lo doti di una leadership?
 - Un modello di gioco di coordinamento spiega perché le sole dichiarazioni di policy falliscono: l'[[student-ai-interaction|uso dell'AI da parte degli studenti]] è un processo collettivo di formazione delle norme, e piccoli cambiamenti ben calibrati agli incentivi di valutazione possono innescare rapidi spostamenti a livello di coorte verso un uso responsabile. In che modo il cambiamento degli incentivi di valutazione potrebbe fare più di qualsiasi policy emessa?
-- La pagina avverte che un'adozione frammentata amplia le disparità esistenti — inclusione, equità e sostenibilità sono spesso trascurate anche dove i principi etici fondamentali sono abbracciati. Quali [[learners|studenti]] o istituzioni sospetti che perdano quando il cambiamento è gestito in modo irregolare, e come li manterresti centrali?
+- Un'adozione che procede in modo disomogeneo può lasciare indietro inclusione, equità e sostenibilità, anche dove i principi etici sono sottoscritti. Quali [[learners|studenti]] o istituzioni sospetti che perdano quando il cambiamento è gestito in modo irregolare, e come li manterresti centrali?
 
 ## Introduzione
 
@@ -62,6 +66,8 @@ La scholarship converge su diverse leve di gestione del cambiamento. I **framewo
 
 Un workshop sulle pratiche di valutazione con 73 educatori di informatica fornisce la controparte dal lato dell'aula. Quasi ogni cambiamento descritto dai partecipanti era stato apportato da un singolo docente in un singolo corso senza coordinamento istituzionale — colleghi all'interno dello stesso dipartimento che assumevano posizioni opposte senza nulla che le riconciliasse — e la risposta curricolare per cui il rapporto argomenta non si concluderà in tempo per aiutare gli studenti attualmente iscritti; si è anche osservato che la difficoltà degli incarichi scadeva in un ciclo di circa un semestre, il che rende la calibrazione rispetto alla capacità attuale dei modelli un asset istituzionale deperibile piuttosto che una decisione una tantum ([[computing-assessment-genai-workshop-report-2026|Akbar et al., 2026]]).
 
+**Lo stesso uso dello strumento può innovare o esaurire, e l'istituzione decide quale.** [[ding-genai-colleague-teacher-depletion-2026|Ding et al. (2026)]] hanno intervistato 436 docenti universitari di design e hanno trovato due percorsi significativi dall'uso dell'AI generativa. Uno passa per l'[[self-efficacy|auto-efficacia]] didattica (β = 0,322) e il benessere (β = 0,300) verso un lavoro più innovativo e meno ritiro; l'altro passa per l'ansia da AI (β = 0,268) e lo stress lavorativo (β = 0,262) verso l'opposto. Il supporto organizzativo percepito rafforzava i legami abilitanti (b = 0,153 e b = 0,176), mentre la violazione del contratto psicologico rafforzava quelli che esauriscono (b = 0,171 e b = 0,194). Il supporto non è un extra per il morale: aiuta a decidere quale percorso prende un dispiegamento.
+
 ## Implicazioni
 
 La gestione del cambiamento nell'AI education comporta sia implicazioni positive che negative. **Positivamente**, i framework strutturati offrono alle istituzioni un percorso dalla gestione reattiva delle crisi a una governance proattiva e partecipativa; il [[crompton-governing-genai-higher-ed-delphi-2026|consenso Delphi]] e la [[baroudi-anticipatory-governance-ai-higher-ed-2026|governance anticipatoria]] supportano entrambi il trattamento dell'[[ai-literacy|alfabetizzazione sull'AI]] e dell'[[ethics|etica]] come capacità istituzionali trasversali piuttosto che come regole isolate. **Negativamente**, un'adozione frammentata amplia le disparità esistenti: l'[[adarkwah-genai-unesco-policy-2026|analisi del framework UNESCO]] di 30 università leader rileva che i principi etici fondamentali e di [[governance|governance]] sono ampiamente abbracciati ma l'[[inclusive-learning|inclusione]], l'equità e la [[sustainability|sostenibilità]] (accesso a internet, parità di genere, impatto ambientale) sono spesso trascurate — e le classifiche nazionali di preparedness per l'AI non predicono una policy istituzionale robusta. Il [[league-ethical-governance-student-data-2026|framework LEAGUE]] estende questa preoccupazione ai [[learning-analytics|learning analytics]], sostenendo che la governance deve andare oltre la compliance (FERPA/GDPR) verso liceità, equità, [[agency|agentività]], utilità ed etica by design, esaminando le pratiche sui dati degli studenti in modo trasparente ed educativo.
@@ -71,6 +77,8 @@ Nelle istituzioni dove la strategia corre più avanti dell'infrastruttura il lav
 **Per gli [[administrator|amministratori]] e i [[educational-policy-ai|decisori politici]]**, le evidenze sostengono una governance partecipativa, investimenti infrastrutturali e rafforzamento delle capacità rispetto a documenti di strategia aspirazionali, traducendo la policy nazionale in supporto concreto per i docenti piuttosto che emanando mandati top-down. **Per i docenti**, la gestione del cambiamento significa passare da adottante a sperimentatore guidato dall'indagine, coinvolgendo gli [[pedagogical-partnerships|studenti come partner]] e ancorando la riforma a principi pedagogici durevoli piuttosto che a strumenti che potrebbero essere obsoleti entro mesi — con l'avvertenza che lo sviluppo professionale deve mirare a un ciclo di progettazione completo (valutazione dei bisogni, feedback) piuttosto che al solo uso degli strumenti, come dimostra l'[[dot-framework-survey-2026|indagine sul framework DOT]].
 
 Un case study istituzionale traccia un arco di diffusione lungo un decennio nella matematica undergraduate, passando dall'iniziativa individuale e dai workshop tra pari alle licenze docenti congiunte e al finanziamento centrale ([[flipped-classroom-ai-assessment-math-2026|Law, 2026]]).
+
+[[learning-environments-as-systems|Gli ambienti di apprendimento come sistemi]] fornisce l'apparato analitico per questo: uno sforzo di cambiamento rivolto a un livello produce effetti sugli altri, quindi un programma di sviluppo docente che non tocca carichi di lavoro, approvvigionamenti o policy cambia le condizioni che decidono se la nuova pratica sopravvive.
 
 La riprogettazione di un corso comporta un costo che le istituzioni dovrebbero mettere a budget, non dare per scontato: adottare un corso integrato con l'IA è arrivato a circa 15-20 ore di lavoro di riprogettazione per corso prima di qualsiasi aggiustamento continuo ([[packard-thinking-partner-framework-adult-learners-2026|Packard et al. (2026)]]).
 - **L'engagement si spiega con la capacità e la disposizione, non con l'entusiasmo.** Un framework per la pratica valutativa sostiene che l'adozione disomogenea della GenAI riflette quattro condizioni — capacità, disposizione e i supporti e i vincoli che le circondano — anziché resistenza, e che un singolo workshop costruisce vocabolario ma non giudizio ([[aalhe-capacity-disposition-genai-assessment-2026|Miller, 2026]]). Nominare la condizione mancante dice a un'istituzione se formare, dotare di risorse o cambiare l'incentivo.

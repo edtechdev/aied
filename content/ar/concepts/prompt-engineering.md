@@ -11,11 +11,15 @@ level: [higher ed]
 confidence: high
 connected_resources: [eduprompts, matt-pocock-skills, pedagogical-promptbook, writing-rhetoric-studies-in-the-loop, elearning-prompt-library]
 translation_of: concepts/prompt-engineering
-source_updated: "2026-11-28T13:25:00-05:00"
-updated: "2026-11-28T13:40:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
+updated: "2026-11-29T12:46:38-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-12"
@@ -87,6 +91,7 @@ connected_articles: [ali-grip-goal-responsive-prompting-2026, li-who-benefits-ll
 - **الصياغة كتصميم تقويم.** يحوّل [[ecd-prompts-automated-essay-scoring-2026|Xiong et al. (2026)]] نماذج الطالب والأدلّة والمهمّة في التصميم المرتكز على الأدلّة (ECD) إلى أجزاء من مطالبة التصحيح، مستخرجين خمسة مبادئ — القصد، والتتبّع، والمساءلة، والتكرار، والإنصاف؛ وقد صحّحت مطالباتهم المبنية على ECD المقالات السردية بدقّة أعلى من خطوط الأساس ذات الصفر أمثلة والقليلة الأمثلة وسلسلة التفكير.
 - **هوية النموذج، لا صياغة المطالبة، تقود الاتفاق بين النموذج والمرمّز البشري.** في [[keith-llm-prompting-human-coding-theory-concepts-essays-2026|Keith et al. (2026)]] مع تفكيك مضبوط، لم يكن نوع المطالبة دالًا (F = 1.77, p = 0.136, partial η² = .03) بينما حمل عامل النموذج partial η² = .19. وأضعفت إضافة التعريفات أو التعليمات المفصّلة كشف الإدراج حتى مع خفض الأخطاء في أحكام التعريف الصحيح، ولم يتابع السعر الجودة: كلّف Gemini 2.5 Pro 178.13 دولارًا ومع ذلك كان أدنى من GPT-4.1 Full بتكلفة 56.77 دولارًا.
 - **أدخِل اسم النظرية، لا نصوصها الكاملة.** يُظهر [[zambrano-llm-human-ai-codebook-development-2026|Zambrano et al. (2026)]] أن المطالبة بالنظرية المُسمّاة تفوّقت على الأوراق المُقدَّمة في الفائدة (4.40 مقابل 3.20) والالتزام الملموس (3.80 مقابل 2.40)، بينما فازت النصوص الكاملة بالمواءمة النظرية وحدها (4.60 مقابل 3.60).
+- **التنقيح شبه شامل حين يكون سجل المطالبات هو السجل.** من بين 70 [[teacher-education|معلمًا ما قبل الخدمة]] جُمعت سجلات مطالباتهم، استخدم 67 منهم جولتين إلى أربع لكل درس، مُضيفين نموذج 5E وأدوار المجموعات والتفريع إلى طلب افتتاحي واسع ([[gold-genai-curriculum-design-preservice-2026|Gold, Winn and Marshall Arnold (2026)]]).
 
 ## الروابط بمفاهيم أوسع
 

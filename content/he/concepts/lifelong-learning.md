@@ -1,17 +1,21 @@
 ---
 title: למידה לאורך כל החיים
 created: "2026-10-12T19:06:00-04:00"
-updated: "2026-11-23T14:00:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 pedagogy: [lifelong-learning, professional-training, scaffolding]
 technology: [adaptive-learning, generative-ai, intelligent-tutoring, llm, personalized-learning]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/lifelong-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -43,6 +47,8 @@ connected_articles: [ai-adult-learning-guidelines-dis2026, ai-guided-learning-au
 ## מבוא
 
 למידה לאורך כל החיים מתייחסת לחינוך מתמשך לאורך כל החיים — שדרוג כישורים, הכוונה מחדש לתחום, [[educational-development|התפתחות מקצועית]], ולמידה בלתי-פורמלית מעבר לתוארים פורמליים. בינה מלאכותית הולכת ונעשית מרכזית בנושא, הן ככלי שתומך בלומדים מבוגרים והן ככוח שמשנה את הכישורים שמבוגרים חייבים לעדכן ברציפות.
+
+האם מבוגרים שומרים על מה שהם לומדים היא שאלת [[deskilling|אובדן מיומנות]] הנשאלת לאורך קריירה שלמה.
 
 ## כיצד הלמידה לאורך כל החיים מופיעה במחקר
 

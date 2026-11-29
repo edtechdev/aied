@@ -1,7 +1,7 @@
 ---
 title: 비판적 교수법
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-11-08T00:14:58-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [agency, ai-literacy, critical-thinking, reducing-ai-misuse]
 pedagogy: [critical-pedagogy]
@@ -9,10 +9,14 @@ ethics: [equity-in-ai-education, ethics]
 confidence: high
 connected_resources: [pressing-prompts]
 translation_of: concepts/critical-pedagogy
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-24T10:45:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -36,7 +40,7 @@ connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multim
 
 ## 들어가며
 
-비판적 교수법은 [[critical-thinking|비판적 사고]]과 구별됩니다. 비판적 사고는 인지 기술입니다. 논증을 평가하고, 가정에 의문을 제기하며, 신중하게 추론하는 것으로, 거의 어떤 틀 안에서도 실천될 수 있습니다. 비판적 교수법은 이와 대조적으로 그 기술들을 권력, 정의, [[equity-in-ai-education|형평성]], 사회 변혁의 질문들과 연결하는 *정치적·[[ethics|윤리]]적 입장*입니다. 지식베이스는 둘을 관련되면서도 구별되는 개념으로 다룹니다. 비판적 사고는 "이 추론은 타당한가?"라고 묻고, 비판적 교수법은 "이 교육은 누구를 위해 복무하며, 누구의 지식이 인정되는가?"라고 묻습니다.
+비판적 교수법은 [[critical-thinking|비판적 사고]]과 구별됩니다. 비판적 사고는 인지 기술입니다. 논증을 평가하고, 가정에 의문을 제기하며, 신중하게 추론하는 것으로, 거의 어떤 틀 안에서도 실천될 수 있습니다. 비판적 교수법은 이와 대조적으로 그 기술들을 권력, 정의, [[equity-in-ai-education|형평성]], 사회 변혁의 질문들과 연결하는 *정치적·[[ethics|윤리]]적 입장*입니다. 둘은 관련되지만 구별되는 개념입니다. 비판적 사고는 "이 추론은 타당한가?"라고 묻고, 비판적 교수법은 "이 교육은 누구를 위해 복무하며, 누구의 지식이 인정되는가?"라고 묻습니다.
 
 ## 비판적 교수법과 AI in education
 

@@ -1,17 +1,21 @@
 ---
 title: "Postgraduale Bildung"
 created: "2026-11-18T18:45:00-05:00"
-updated: "2026-11-18T18:45:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 pedagogy: [professional-training, self-regulated-learning, scaffolding, metacognition, collaborative-learning]
 technology: [generative-ai, llm, simulation, intelligent-tutoring, learning-analytics]
 level: [graduate, higher ed]
 confidence: medium
 translation_of: concepts/graduate-education
-source_updated: "2026-11-19T10:16:37-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: qwen/qwen4-max:free
     role: translation
     date: "2026-11-18"
@@ -72,7 +76,7 @@ Auf berufsqualifizierende Abschlüsse entfällt der größte Teil der Evidenz au
 
 - **Simulierte Patienten skalieren den Zugang, nicht die nachgewiesene Fähigkeit.** SOPHIE 2.0 bietet 24 klinische Szenarien über einen Browser-Avatar mit einem LLM-Bewerter. Der Bewerter erreichte gegenüber dem menschlichen Konsens Pearson 0,759 und ICC 0,746, und 92% der 59 Teilnehmenden fanden ihn ansprechend; ohne Kontrollbedingung lassen sich steigende Werte nicht dem Training zuschreiben ([[sophie-clinical-communication-ai-assessment-2026|Hasan, 2026]]).
 
-- **Eine Lernbegleitung zu ersetzen erhält die Testwerte und kostet Prozess.** In einem vierwöchigen Pharmakologiekurs verbesserten sich 136 Medizinstudierende im zweiten Jahr in von Lernbegleitung geleitetem und von KI geleitetem [[problem-based-learning|problembasierten Lernen]] bei Multiple-Choice-Tests gleich stark (p = 0,474). Von Lernbegleitung geleitete Gruppen erzielten beim kritischen Denken höhere Werte, 14,75 gegenüber 13,09 (p < 0,001), und in der Gruppen-Rubrik 26,51 gegenüber 24,74 (p = 0,035) ([[facilitator-vs-ai-mediated-pbl-pharmacology-2026|Shetty and Rao, 2026]]).
+- **Eine Lernbegleitung zu ersetzen erhält die Testwerte und kostet Prozess.** In einem vierwöchigen Pharmakologiekurs verbesserten sich 136 Medizinstudierende im zweiten Jahr in von Lernbegleitung geleitetem und von KI geleitetem [[problem-based-learning|problembasierten Lernen]] bei Multiple-Choice-Tests gleich stark (p = 0,474). Von Lernbegleitung geleitete Gruppen erzielten beim kritischen Denken höhere Werte, 14,75 gegenüber 13,09 (p < 0,001), und in der Gruppen-[[rubrics|Rubrik]] 26,51 gegenüber 24,74 (p = 0,035) ([[facilitator-vs-ai-mediated-pbl-pharmacology-2026|Shetty and Rao, 2026]]).
 
 - **Die Forschung zur klinischen Ausbildung ist nicht bei der Kompetenz angekommen.** Ein [[meta-analysis-systematic-review|Scoping Review]] zur Beratungsausbildung fand 14 Quellen, alle nach 2023 und dominiert von simulierten Klienten. Keine maß Kompetenz, keine prüfte ein Krisenszenario, und die Standardpersona war kulturell neutral, sofern der Prompt keine Kultur angab ([[van-patten-freeman-rath-ai-counselor-education-scoping-2026|Rath, 2026]]).
 

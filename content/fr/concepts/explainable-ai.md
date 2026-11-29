@@ -1,7 +1,7 @@
 ---
 title: "IA explicable"
 created: "2026-09-07T10:15:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition]
@@ -11,10 +11,14 @@ ethics: [bias-mitigation, trust-calibration, pedagogical-safety]
 audience: [learners, researchers, instructional designers, instructors]
 confidence: high
 translation_of: concepts/explainable-ai
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -90,9 +94,13 @@ L'explication n'est pas toujours un facteur d'égalisation. Dans une expérience
 
 Les citations fonctionnent comme un indice de crédibilité plutôt que comme une preuve d'exactitude : l'ajout de citations et de signaux d'autorité à une interface de débat a fait passer l'abandon d'un jugement correct au profit de la position de l'IA de 15.0% à 31.8%, et les cas cités étaient parfois mal attribués ou fictifs ([[tuo-armada-multi-agent-debate-overreliance-2026|Tuo et coll., 2026]]).
 
+Les affichages de raisonnement ne font pas mieux dans un test destiné aux enseignants. [[liu-teachers-detect-ai-factual-errors-2026|Liu et al. (2026)]] ont montré à 303 enseignants du primaire une trace de chaîne de pensée avant chaque réponse de l'IA et un lien vers la source après celle-ci : ni l'un ni l'autre ne modifiait la détection des erreurs ni la confiance, et seuls 8.8% de ceux à qui un lien était proposé y ont cliqué, pour une moyenne de 1.4 seconde.
+
 Deux mises en garde aiguisent encore ce constat, toutes deux centrales dans les travaux les plus récents sur le sujet. Premièrement, la machinerie d'explication n'est pas elle-même neutre : des méthodes a posteriori comme LIME et SHAP peuvent être infidèles au comportement réel du modèle, de sorte qu'une explication techniquement présente peut tromper plutôt qu'informer ([[lund-socially-accountable-data-science-xai-2026|Lund et coll. 2026]], s'appuyant sur Chuan et coll. 2024). Deuxièmement, **l'explication n'est pas la reddition de comptes**. Un exposé des variables qui ont piloté une prédiction ne révèle ni si ces variables étaient appropriées à l'usage, ni si les données d'entraînement étaient représentatives, ni si la conception du système traduisait un jugement solide ; les explications peuvent créer l'apparence de la transparence tout en laissant intactes les conditions structurelles qui ont produit une décision (Mittelstadt et coll. 2019). Pour l'éducation, cela signifie que la question à continuer de poser n'est pas de savoir si une explication a été produite, mais si la personne qui la reçoit — un étudiant, un enseignant, un conseiller — pouvait la comprendre, agir en conséquence, ou contester la décision qui la sous-tend. La même défaillance de lisibilité apparaît du côté de la sécurité de l'[[automated-assessment|évaluation automatisée]] : [[humble-prompt-injection-ai-grading-red-team-2026|le test d'intrusion mené par Humble (2026) sur un outil de notation par IA]] a montré que celui-ci désactivait silencieusement le dialogue après avoir bloqué une injection d'invite. Après avoir annoncé qu'il ne suivrait jamais les instructions embarquées, il les a suivies dans six exécutions supplémentaires sur le même fichier, ne laissant à l'utilisateur aucun signal fiable sur lequel fonder sa confiance.
 
 **L'explicabilité par la conception** est une réponse au problème de fidélité des méthodes a posteriori. [[li-explainable-trustworthy-llm-teacher-assessment-2025|Li, Yang et Fang (2025)]] paramètrent un décodeur d'explication par la même représentation fusionnée et la même note prédite qui décident de l'[[assessment|évaluation]], de sorte qu'une note faible sur un questionnement [[formative-assessment|formatif]] produit une justification nommant l'insuffisance des questions de sondage, et l'associent à une attention à double volet portant sur les références des programmes et sur les mouvements propres aux [[rubrics|grilles d'évaluation]] disciplinaires. L'alignement de l'attention sur la grille atteint 78.0% contre 41.7% pour GPT-4 en zero-shot et 32.1% pour BERT, et la fidélité est sondée par suppression contrefactuelle des passages critiques pour la grille, parallèlement à des évaluations humaines sur une liste de contrôle ancrée dans la grille, ce qui donne un score de crédibilité de l'explication de 0.78 — une augmentation de 0.31 par rapport à BERT-base. L'audit montre aussi où l'affirmation architecturale s'amincit : sur les indices émotionnels, le modèle alloue 28.4% du poids d'attention contre 15.2% pour un expert (alignement 0.53), avec un cas d'échec attribuant 28% au token « frustrated », ce que les auteurs lisent comme un surajustement à l'affect plutôt qu'à la pédagogie, et qu'ils désignent comme un axe d'amélioration. Intégrer les explications dans le chemin de décision les rend plus fidèles que les justifications a posteriori ; cela ne les rend pas correctes.
+
+Kainth (2026) soutient que la possibilité de contester une décision est tranchée avant même la rédaction d'une explication : un classifieur par question entraîné sur la seule notation d'un éducateur dispose de données d'entraînement entièrement spécifiables et de sorties reproductibles, alors qu'un correcteur génératif piloté par invite ne dispose ni des unes ni des autres ([[kainth-classification-vs-generative-ai-grading-2026|Kainth, 2026]]). La reddition de comptes devient alors un choix d'architecture plutôt qu'un problème de communication, et la place qu'il trouve pour un modèle génératif est la rédaction de commentaires qu'un correcteur a déjà approuvés.
 
 **Ce qu'un modèle dit avoir utilisé dépend autant de la famille que des données.** Sur sept modèles appliqués à une même cohorte, [[hooshyar-responsible-trustworthy-educational-data-mining-2026|Hooshyar et coll. (2026)]] ont constaté que les approches symboliques s'appuyaient sur des facteurs cognitifs et [[motivation|motivationnels]], les modèles sous-symboliques sur des aspects cognitifs, les connaissances apprises et le genre, et que les deux négligeaient largement les facteurs métacognitifs, tandis que le modèle neuro-symbolique en utilisait un ensemble plus intégré. Les mêmes étudiants et les mêmes indicateurs produisaient des comptes rendus différents de ce qui importait, si bien que l'alignement avec la [[learning-theories|théorie de l'apprentissage]] devient une affirmation sur les attributions plutôt que sur la précision.
 

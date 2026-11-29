@@ -1,7 +1,7 @@
 ---
 title: 공감
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-11-11T07:40:00-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [professional-training, experiential-learning, social-emotional-learning]
@@ -11,10 +11,14 @@ audience: [instructors, medical educators, curriculum designers, researchers]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/empathy
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-10"
@@ -47,6 +51,8 @@ AI는 서로 다른 세 지점에서 들어오며, 이들을 뒤섞는 것이 �
 3. **공감적 행위자로서의 AI.** 환자, 코치, 동반자를 연기하며 이해하는 듯 보이도록 설계된 [[conversational-ai|챗봇]]으로, 공감이 진짜인지, 수행인지, 인간 접촉의 대체물인지라는 질문을 제기합니다.
 
 처음 둘은 학습자에 관한 것이고, 셋째는 시스템에 관한 것입니다. 이들을 섞는 페이지는 "AI가 공감을 향상시킨다"처럼 세 가지 다른 뜻을 지닌 주장을 만들어 냅니다.
+
+[[deskilling|탈숙련]]은 공감 자체가 기계에 위임될 때 정서적 영역에도 미칩니다.
 
 ## 공감은 가르칠 수 있는가?
 

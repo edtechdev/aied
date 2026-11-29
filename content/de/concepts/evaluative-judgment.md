@@ -1,7 +1,7 @@
 ---
 title: Evaluatives Urteilsvermögen
 created: "2026-09-10T05:58:00-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 foundations: [academic-integrity, critical-thinking]
 pedagogy: [metacognition, self-regulated-learning]
@@ -10,10 +10,14 @@ audience: [instructors, learners, assessment designers]
 level: [higher ed]
 confidence: high
 translation_of: concepts/evaluative-judgment
-source_updated: "2026-11-18T10:20:00-05:00"
+source_updated: "2026-11-22T11:45:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -33,7 +37,7 @@ connected_articles: [ahman-thoren-processes-of-patterning-ai-literacy-2026, ai-i
 ## Fragen zum Nachdenken
 
 - Denken Sie an etwas, das Sie gut beurteilen können. Wie haben Sie dieses Urteil gelernt — explizit gelehrt, oder durch Machen und Vergleichen aufgenommen —, und was bedeutet das dafür, wie es bewertet werden sollte?
-- Eine Rubrik kann mechanisch angewendet oder verstanden werden. Wenn eine studierende Person Kriterien korrekt befolgt, aber nicht sagen kann, warum eine Arbeit die andere schlägt, welche Fähigkeit hat das Assessment dann tatsächlich gemessen?
+- Eine [[rubrics|Rubrik]] kann mechanisch angewendet oder verstanden werden. Wenn eine studierende Person Kriterien korrekt befolgt, aber nicht sagen kann, warum eine Arbeit die andere schlägt, welche Fähigkeit hat das Assessment dann tatsächlich gemessen?
 - Wenn ein [[llm|Sprachmodell]] eine plausible Lösung entwirft, ist die verbleibende Arbeit der lernenden Person weitgehend Urteil: was man behält, was man korrigiert, was man verwirft. Ist das eine verringerte Aufgabe, oder eine anspruchsvollere als das Verfassen des Entwurfs?
 - Eine studierende Person kann einen KI-Vorschlag annehmen, weil er sich gut liest, oder weil er ihrer eigenen Prüfung standhält. Von außen mag die Einreichung identisch aussehen — was würde es einer bewertenden Person erlauben, den Unterschied zu sehen?
 - Ein Experiment an mehreren Standorten fand, dass direktes [[ai-feedback-quality|KI-Feedback]] die größten Überarbeitungszugewinne erbrachte, aber das Risiko passiven Auslagerns von Urteil barg. Was legt dieser Kompromiss nahe, wie Sie Feedback entwerfen würden, das Urteil aufbaut statt es zu umgehen?
@@ -102,6 +106,8 @@ Dieselbe Argumentation lässt eine strukturelle Version zu. [[ahman-thoren-proce
 
 Verdrängung hat eine lehrkörperseitige Version, und sie ist es, was mehrere Schreibprofessorinnen und -professoren dazu brachte, das Auslagern der Benotung ganz abzulehnen. Fünf der vierundzwanzig sagten, Benoten sei die Weise, auf die eine Lehrkraft ihre Lernenden kennenlernt, sodass ihr das Delegieren jenes Verständnisses kostet, nicht nur die Stunden ([[wu-lam-genai-writing-assessment-professors-2026|Wu and Lam (2026)]]). Achtzehn der vierundzwanzig behandelten menschliches Urteil als das, was die Fehler des Werkzeugs fängt und die Rechenschaftspflicht dafür trägt.
 
+Die Vorgabe ist bislang auch im empirischen Bestand nicht umgesetzt. Ein systematischer Review und eine epistemische Netzwerkanalyse von 65 Studien (2022–2026) fanden, dass keine einzige den Lernenden die Kriterien vermittelte, die zur Bewertung von KI-Ausgabe nötig sind; Interventionen regten Pausen, Erklärungen und Konfidenzaussagen an, und Feedback-Kompetenz-Gerüste erschienen in keiner ([[yu-verification-without-criteria-2026|Yu et al. (2026)]]). Die Designs setzten einen Bewertungsstandard voraus, statt einen bereitzustellen.
+
 ## Implikationen für die Praxis
 
 - **Es als Ergebnis benennen.** Wenn das Beurteilen von Arbeitsqualität — einschließlich KI-Ausgabe — das ist, was zählt, schreiben Sie es in die [[learning-gains|Lernziele]] und bewerten Sie es, statt es als Nebenprodukt der Aufgabe zu belassen.
@@ -113,6 +119,8 @@ Verdrängung hat eine lehrkörperseitige Version, und sie ist es, was mehrere Sc
 - **Es mit Prozess und Mündlichem paaren.** Prozessartefakte und kurze mündliche Erklärungen zeigen Urteil in Aktion dort, wo ein endgültiges Produkt es nicht kann, was ein zentraler Grund ist, warum Assessment-Neugestaltung im KI-Zeitalter auf sie setzt.
 
 - **Zurückgehaltenes Urteil mit Sonden auf Verständnisschulden sichtbar machen.** [[judgment-centred-software-engineering-education-2026|Mahmoud (2026)]] definiert vier querschneidende Verpflichtungen — erklären, verifizieren, modifizieren und verantworten —, die zurückgehaltene Kompetenz auf jeder Stufe der KI-Integration sichtbar machen, und schlägt verzögerte Änderungsanfragen, Code-Durchgänge, unabhängig entworfene Tests, Defektlokalisierung und Live-Debugging als Sonden vor, die vergleichen, was erzeugt wurde mit dem, was später demonstriert werden kann. Unter [[agentic-ai|agentischer]] Fähigkeit verschiebt sich das Assessmentziel hin zur Aufsicht — Aufgabenverträge, Berechtigungsgrenzen, Sandboxes, Evaluations-Harnesses, Diff-Review, Rollback und menschliche Verantwortlichkeit —, was Assessment von sichtbarer Autorschaft hin zu sichtbarem Urteil verlagert.
+
+**Das Beurteilen eines Artefakts ist nicht das Beurteilen der lernenden Person.** [[zhang-teachers-judge-creativity-genai-2026|Zhang et al. (2026)]] machen die Unterscheidung für GenAI-unterstützte Arbeit explizit: Die produktbezogenen Urteile von Lehrpersonen über Neuheit, Auflösung, Ästhetik und Affekt — ein gemeinsamer Kern über 654 Lehrpersonen in China und den USA hinweg — beschreiben das Artefakt, nicht den Beitrag der lernenden Person dazu, und beide divergieren, wenn das Artefakt mit KI entsteht. Sie empfehlen, Produktkriterien mit Prozessbelegen zu paaren — Prompts, Überarbeitungsentscheidungen, reflektierende Begründungen —, dieselbe Verschiebung von Output zu [[process-oriented-assessment|prozessorientiertem]] Urteil.
 
 ## Verbreitete Fehlvorstellungen
 

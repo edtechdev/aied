@@ -8,12 +8,16 @@ assessment: [assessment-validity]
 discipline: [statistics and data science education]
 confidence: medium
 created: "2026-10-27T03:55:14-04:00"
-updated: "2026-11-22T11:00:00-05:00"
+updated: "2026-11-29T13:26:08-05:00"
 translation_of: concepts/statistics-and-data-science-education
-source_updated: "2026-11-21T05:39:02-05:00"
+source_updated: "2026-11-29T08:30:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-26"
@@ -60,6 +64,8 @@ Il confine non è netto ai margini. La programmazione statistica si colloca dent
 ## Artefatti generati e la questione della validità
 
 La prova più affilata di questo filone è un audit di validità di costrutto sulla pratica di [[retrieval-spacing-interleaving|recupero]] generata da LLM in tre corsi di data science ([[student-llm-use-ai-question-difficulty-data-science-2026|An & Wang, 2026]]). In uno studio di 10 settimane le etichette Facile, Media e Difficile del modello seguivano quasi perfettamente i livelli di Bloom che aveva generato insieme alle domande, ed erano essenzialmente prive di relazione con come gli studenti si comportavano davvero su di esse. Le etichette descrivevano la formattazione delle domande, non la difficoltà, il che rende la [[assessment-validity|validità]] la preoccupazione operativa: i metadati degli item generati devono essere calibrati rispetto ai dati di risposta degli studenti prima che un docente si fidi, e la struttura correlazionale che li fa *sembrare* coerenti è generata dallo stesso modello nello stesso passaggio. Lo stesso studio ha rilevato che gli studenti usavano pesantemente gli [[llm|LLM]] per il debugging e le domande concettuali e dichiaravano un'elevata soddisfazione, mentre il loro beneficio percepito di apprendimento profondo calava nel corso del semestre — soddisfazione e apprendimento che si separano nella stessa aula.
+
+Zou, Oliveira e Chee aggiungono un filtro automatico anziché un'etichetta: su 1.260 distrattori scritti da un LLM per 315 problemi Parsons di data science, 750 (59,52%) superavano ogni controllo, e il 90,78% di quelli che compilavano modificava anche l'output del programma ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]). Quattro esemplari validati aumentavano la compilabilità del 10,91% in termini relativi, ma il guadagno raggiungeva l'obiettivo semantico solo per i distrattori basati sulla logica; le sostituzioni basate sui metodi scivolavano, quindi il controllo deve avere il tipo di errore come parametro.
 
 Un secondo filone chiede che cosa accade ai dati stessi. La generazione di dati sintetici è presentata come via alla [[personalized-learning|personalizzazione]]: adattare un dataset agli interessi di uno studente, all'obiettivo di apprendimento e al suo livello di competenza è un vincolo a tre vie che i dataset reali raramente soddisfano. Il progetto che ne segue è far specificare ad agenti basati su modelli linguistici un meccanismo generatore di dati esplicito — variabili, un grafo aciclico diretto, distribuzioni, formule con coefficienti — che un programma esegue poi, così che il processo sia ispezionabile e riproducibile anziché un generatore opaco. Il limite è dichiarato dagli autori stessi: i dati sintetici non possono sostenere conclusioni sul mondo né insegnare la raccolta dei dati, la misurazione e il [[research-methods-aied|disegno dello studio]], quindi l'approccio integra i dati reali anziché sostituirli. Quel limite non è accessorio per l'educazione statistica. È la parte del ciclo che PPDAC mette al primo e al secondo posto.
 

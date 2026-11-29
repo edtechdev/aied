@@ -11,11 +11,15 @@ level: [higher ed]
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library]
 translation_of: concepts/learning-design
-source_updated: "2026-11-28T16:25:00-05:00"
-updated: "2026-11-29T02:20:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -93,6 +97,8 @@ Kolmen kurssin MOOC-sarja tekee suunnittelijan omasta työnkulusta opetuksen koh
 Oppimissuunnittelu on vipu, joka ratkaisee, tuottaako tekoäly [[learning-gains|oppimistuloksia]] vai vain tekoälyllä paisutettua suoriutumista. Tietopohjan näyttö on tässä johdonmukaista: **sama tekoälytyökalu tuottaa suuria hyötyjä tai nettovahinkoa riippuen siitä, miten oppimiskokemus on suunniteltu sen ympärille.** [[instructional-guidance-genai-learning|Hou et al.]] osoittivat, että oppimisteoriaan nojaava viisivaiheinen kehotteistusviitekehys paransi merkittävästi korkeamman tason kognitiivisia tuloksia, kun taas pelkkä pääsy tekoälyyn ei; [[genai-mindtool-generative-learning|mindtool]]- ja [[airis-cognitively-activated-ai-physics-2026|AIRIS]]-viitekehykset säilyttävät oppijan kognitiivisen työn, jolloin tuloksena on kestäviä hyötyjä eikä tehtävän tehokkuutta. [[learning-gains|Oppimistuloksia]] suojaavat suunnitteluvalinnat (tuki, joka edellyttää opiskelijan yritystä, [[formative-assessment|formatiivinen arviointi]] ilman apua mitatuin tuloksin ja pedagoginen rakenne, joka pitää oppijan toimijana) heijastavat alan löydöstä (ks. [[learning-gains]]), jonka mukaan tekoäly on vahva hyöty silloin kun se valmentaa ja haitta silloin kun se vastaa. Huonosti suunnitellut tekoälyä integroivat oppitunnit joutuvat sitä vastoin [[cognitive-offloading|suoriutumisen ja oppimisen kuilun]] uhriksi, jossa näennäinen menestys peittää alleen oppimisen puuttumisen.
 
 Se, missä kohdassa esimerkki on suhteessa opiskelijan yritykseen, on yksi näistä valinnoista: ennen yritystä tarjotut [[worked-examples|ratkaistut esimerkit]] antavat rakennetta, kun taas samat esimerkit jatkuvasti saatavilla olevana vastausavaimena poistavat sen harjoituksen, jota niiden oli tarkoitus valmentaa.
+
+Se, kuinka usein suunnitteluvipua todella käytetään, on mitattavissa: systemaattinen katsaus, joka kattoi 71 empiiristä vuosina 2019–2023 tehtyä oppimisrobotteja koskevaa tutkimusta, havaitsi, että 82 % niistä otettiin käyttöön ankkuroimatta suunnitteluaan muodolliseen kasvatus- tai oppimisteoriaan. Tämä tekee ankkuroimattomasta suunnittelusta käyttöön otetun kentän ominaisuuden eikä yksittäisten tuotteiden, ja se on peruste koodata pedagogiikka työnkulkuun sen sijaan, että se jätettäisiin mallin harkintaan ([[tan-learning-companion-critical-reasoning-2026|Tan, 2026]]).
 
 ## Käytännön ohjeita suunnittelijoille ja kehittäjille
 

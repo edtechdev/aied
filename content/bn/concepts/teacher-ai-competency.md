@@ -1,7 +1,7 @@
 ---
 title: "শিক্ষকের এআই সক্ষমতা"
 created: "2026-05-08T10:44:35-04:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 connected_faqs: [faculty-ai-competencies, addressing-common-misconceptions-ai-education, faculty-development-ai]
 type: concept
 foundations: [ai-literacy, educational-development, teacher-role]
@@ -15,9 +15,13 @@ connected_resources: [claw-ed, eduprompts, playlab, teacher-hive, teacherserver]
 connected_concepts: [ai-literacy, educational-development, teacher-role, prompt-engineering, learning-design, scaffolding, metacognition, assessment-validity, equity-in-ai-education, ethics, self-efficacy, human-in-the-loop-ai, agency, cognitive-offloading, educational-policy-ai, ai-education, tpack, teacher-education, pedagogy]
 connected_articles: [yip-preservice-lesson-planning-genai-judgement-2026, feng-ai-literacy-psychological-dimensions-2026, ding-genai-colleague-teacher-depletion-2026, cerioli-human-centered-ai-literacy-schools-2026, wilcoxen-steiner-bell-ai-lesson-planning-2026, ussenbay-chemistry-teachers-ai-professional-development-2026, walkington-teacher-in-loop-personalized-tasks-2026, roy-aila-lesson-planning-teacher-choices-2026, ai-misconceptions-indonesian-k12-teachers-2026, manto-ai-integration-mathematics-education-systematic-review-2026, multimodal-assessment-literacy-l2-teachers-genai-2026, teacher-ai-literacy-professional-development-meta-2026, intelligent-tpack-pd-intervention-hongkong-2025, ailithub-ai-literacy-case-infrastructure-2026, typology-generative-ai-tools-education-2026, generative-ai-k12-teaching-learning-systematic-review-2026, pedagogy-first-technology-second-teacher-knowledge-2026, choi-teacher-ai-interaction-lesson-design-2026, preservice-teachers-responsible-genai-2026, melo-llm-classroom-observation-teach-2026, bondurant-shaughnessy-ai-pedagogies-practice-2026, genai-pd-ai-pck-learning-gain-2026, ai-tpack-teacher-multi-agent-workflow, teacher-ai-teaming-five-levels, teacher-education-ai-literacy-sdt-2026, genai-literacy-training-teacher-education-dbr-2026, rail-ed-genai-literacy-teacher-education, sec-ai-literacy-narrative-review-2026, teacher-ai-adoption-confidence, ai-pedagogical-orientation, ai-literacy-assessment-misalignment, quest-ai-inquiry-preservice-teachers, sangwa-epiq-ai-faculty-readiness-2026, llm-cultural-relevance-k12, institutional-change-framework-ai, teachingcoach-chatbot-instructor-guidance, laidlaw-genai-identity-crisis-faculty-2026, raffaghelli-situated-ai-ethics-2026, guillen-curriculum-genai-teacher-competence-2026, stenalt-good-education-teacher-ai-conceptions-2026, ukraine-ai-literacy-secondary-framework-2026, wang-teacher-ai-co-design-review-2026, talebzadeh-ai-group-activity-roles-2026, xai-teachers-trust-edtech-recommendations-2026, teacher-ai-literacy-prompt-feedback-quality-2026, vassallo-ai-guilt-complex-faculty-2026, mesenhoeller-teachers-ai-differentiation-acceptance-2026, pinto-ai-initial-teacher-training-mathematics-review-2026, watson-rainie-ai-challenge-faculty-survey-2026, ai-integration-instructional-design-collaboratory-2026, assessing-teachers-ai-literacy-measurement-tools-2026, adaptive-ai-model-teacher-educators-2025, physics-faculty-learning-community-ai-2026, authentic-assessments-generative-ai-pilot-2026, teachers-configure-educational-chatbots-2026, capability-decision-model-teacher-readiness-2026, k12-teachers-genai-beliefs-five-countries-2026, teachers-ai-belief-profiles-talis-2024-2026, microlearning-ai-modules-vocational-teacher-education-2026, eduwild-teacher-configured-chatbots-failures-2026, chen-ai-visualization-teaching-competency-scale-2026, bursic-ai-residency-education-curriculum-2026, yuan-teacher-need-satisfaction-genai-2026, white-scandinavian-teachers-genai-attitudes-2026, moreira-choez-explainable-ml-faculty-digital-competence-2026, xiong-teachers-ai-attitudes-chinese-higher-ed-2026, chen-future-faculty-development-ai-2027, ji-judgement-space-dialogic-inquiry-2027, zhou-school-support-teacher-ai-competence-2026, khayitov-preservice-teacher-ai-competence-quasi-experiment-2026]
 translation_of: concepts/teacher-ai-competency
-source_updated: "2026-11-29T02:40:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-25"
@@ -25,6 +29,7 @@ ai_assist:
 ---
 
 *ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।*
+
 > **শিক্ষকের এআই সক্ষমতা** — শিক্ষণ ও শিখনে এআই-কে কার্যকরভাবে, নৈতিকভাবে এবং সমতাভিত্তিকভাবে সংযুক্ত করতে শিক্ষকদের যে জ্ঞান, দক্ষতা ও মনোভাব প্রয়োজন। এটি কেবল প্রযুক্তিগত সরঞ্জাম ব্যবহারের বাইরে গিয়ে [[pedagogy|শিক্ষাগত]] সংযুক্তি, [[assessment|মূল্যায়ন সাক্ষরতা]], নৈতিক বিচারবোধ এবং [[ai-literacy|এআই ভালোভাবে ব্যবহারের]] আত্মবিশ্বাসকে অন্তর্ভুক্ত করে। শিক্ষকের এআই সক্ষমতা হলো [[ai-literacy|এআই সাক্ষরতার]] শিক্ষক-পক্ষীয় প্রতিরূপ, যা [[educational-development|পেশাদার উন্নয়নের]] মাধ্যমে গড়ে ওঠে। এআই-সমৃদ্ধ শ্রেণিকক্ষে [[teacher-role|শিক্ষকের ভূমিকা]] কীভাবে রূপান্তরিত হচ্ছে, তার কেন্দ্রে রয়েছে এই সক্ষমতা।
 
 ## বিবেচনার প্রশ্ন
@@ -147,6 +152,8 @@ ai_assist:
 একটি সাইকোমেট্রিক গবেষণা [[teacher-education|ভাষা শিক্ষক-শিক্ষায়]] এআই সাক্ষরতা মাপতে Teachers' AI Literacy Scale (TAILS) তৈরি করেছে, যা ED-AI কাঠামোর ছয়টি মাত্রা কার্যকর করে। যন্ত্রটি শিক্ষার্থী বা সাধারণ ব্যবহারকারীর জন্য লেখা মূল্যায়নে শিক্ষকের জন্য নয় — এই ফাঁকটি মোকাবিলা করে।
 
 যন্ত্রের পরিসর নিজেই এরপর পর্যালোচিত হয়েছে। [[assessing-teachers-ai-literacy-measurement-tools-2026|Zainal, Mohd Matore ও Maat-এর 2026 শিক্ষক এআই সাক্ষরতা পরিমাপ-সরঞ্জামের পদ্ধতিগত পর্যালোচনা]] তুলনা করে উপলব্ধ স্কেলগুলো সত্যিই কী মাপে এবং কোথায় ভিন্ন হয়, যা একটি গ্রহণের আগে প্রথম পড়ার বিষয়।
+
+[[wu-yi-wang-genai-readiness-scale-teachers-2026|Wu, Yi and Wang (2026)]] সেই যন্ত্রগুলো যা বাদ দেয় তা ঢাকতে GAIRS-T তৈরি করেছেন: মানব–এআই কাজ-বিভাজন ও সমালোচনামূলক সংস্থান — যে দুটি মাত্রা বর্ণনা করে একজন শিক্ষক কী অর্পণ করেন এবং কী যাচাই করেন। 284 জন চীনা K-12 শিক্ষকের ক্ষেত্রে ছয়-উপাদান মডেলটি ভালোভাবে ফিট করেছে (CFI = 0.985, RMSEA = 0.044)।
 
 কোনো কর্মসূচি সক্ষমতা নাড়াতে পারে — এই প্রমাণ যন্ত্র-সাহিত্যের চেয়ে পাতলা। [[khayitov-preservice-teacher-ai-competence-quasi-experiment-2026|Khayitov (2026)]] ছয়টি উজবেক প্রতিষ্ঠানে একটি আধা-পরীক্ষা প্রতিবেদন করেন যেখানে উচ্চ স্তরে প্রাক-সেবা শিক্ষকের অনুপাত 13.9% থেকে 47.9%-এ বেড়েছে, কিন্তু ফলাফল সমষ্টিগত কম্পাঙ্ক হিসেবে রাখা হয়েছে এবং প্রতিটি শিক্ষার্থীকে তাঁদের নিজ নিজ প্রশিক্ষক মূল্যায়ন করেছেন।
 

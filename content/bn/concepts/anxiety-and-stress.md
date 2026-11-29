@@ -1,7 +1,7 @@
 ---
 title: "এআই-দুশ্চিন্তা ও চাপ"
 created: "2026-08-25T09:40:00-04:00"
-updated: "2026-11-25T08:43:55-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 foundations: [academic-integrity]
 pedagogy: [social-emotional-learning, well-being]
@@ -14,9 +14,13 @@ level: [adult learning]
 connected_concepts: [career-development-and-readiness, well-being, remote-proctoring, social-emotional-learning, affective-computing, affective-tutoring, academic-integrity, privacy, student-experience, motivation, self-regulated-learning, ai-literacy, equity-in-ai-education, ethics, teacher-role, assessment, social-norms-ai-use]
 connected_articles: [academic-dishonesty-automated-proctoring-ai-2026, acceptance-ai-english-tools-2026, affective-text-wearable-student-health, ai-anxiety-strategic-regulation-writing-2026, ai-attitude-latent-profiles-career-development-2026, ai-campus-wellbeing-tools, ai-employment-threat-career-anxiety-2026, ai-enabled-course-development-first-year-adjustment-2026, ai-speaking-practice-communicative-readiness-2026, aivaluate-anxiety-assessment-2026, automated-online-exam-proctoring-decade-review-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, chatbots-oral-proficiency-efl-systematic-review, chick-faculty-development-ethical-ai-2026, culturally-aware-student-stress-chatbot-2026, dag-ai-perceptions-career-anxiety-health-2026, duan-ai-anxiety-career-decisions-college-2026, farazouli-navigating-uncertainty-teachers-genai-2026, kim-ai-anxiety-comprehensive-analysis, moral-panic-genai-classroom, mu-ai-competence-ethical-awareness-anxiety-2026, parlant-emotional-micro-interventions-2026, perceived-ai-intelligence-medical-students-mental-health-2026, petricini-ai-literacy-communication-equity-2026, qu-wang-disclose-or-not-genai-2026, school-support-ai-learning-anxiety-control-value-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, teacher-education-ai-literacy-sdt-2026, tischkau-ai-simulated-patient-formats-2026, ustun-ai-anxiety-job-finding-anxiety-2026, vassallo-ai-guilt-complex-faculty-2026, wang-career-adapt-abilities-ai-anxiety-english-2026, watson-rainie-ai-challenge-faculty-survey-2026, zhao-genai-stress-scale-k12-teachers-2026]
 translation_of: concepts/anxiety-and-stress
-source_updated: "2026-11-21T08:41:49-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: tencent/hy4-flash:free
     role: translation
     date: "2026-11-25"
@@ -24,6 +28,7 @@ ai_assist:
 ---
 
 *ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।*
+
 > **দুশ্চিন্তা ও চাপ** — শিক্ষার্থী ও শিক্ষকদের মধ্যে এআই সংহতকরণ যে নেতিবাচক আবেগজনিত অবস্থা সৃষ্টি করতে পারে ([[legal-issues-and-risks|মিথ্যা অভিযোগ]]ের ভয়, নজরদারিজনিত চাপ, দক্ষতা বা [[academic-integrity|সততা]] নিয়ে উদ্বেগ), পাশাপাশি চাপ ও দুশ্চিন্তা শনাক্ত, পর্যবেক্ষণ ও লাঘবের জন্য এআই-এর ইতিবাচক ব্যবহার। এই ধারণাটি বৃহত্তর [[well-being|সুস্থতা]] পরিবারের মধ্যে অবস্থিত এবং [[social-emotional-learning|সামাজিক-আবেগিক শিক্ষণ]] ও [[affective-computing|আবেগ-গণনা]]-এর সঙ্গে ওভারল্যাপ করে, কিন্তু এটি সেই নির্দিষ্ট আবেগ-নির্মাণকে নাম দেয় — এবং এর উৎপাদনমূলক ও ক্ষতিকর দিক দুটোকেই — যা শিক্ষায় এআই-এর [[research-methods-aied|গবেষণা]] এখন সরাসরি অধ্যয়ন করছে।
 
 ## বিবেচনার প্রশ্ন
@@ -63,6 +68,7 @@ ai_assist:
 - [[aivaluate-anxiety-assessment-2026|AIvaluate]] এআই-মধ্যস্থ [[assessment|কর্মক্ষমতা-ভিত্তিক মূল্যায়ন]]-এর সময় শিক্ষার্থীর দুশ্চিন্তা অধ্যয়ন করে, দেখায় যে মূল্যায়ন-দুশ্চিন্তা টিকে থাকে এবং এর জন্য নকশা প্রয়োজন।
 - **নৈতিক আতঙ্ক ও শিক্ষকদের দুশ্চিন্তা:** [[moral-panic-genai-classroom|নৈতিক-আতঙ্ক কাঠামো]] দেখায় যে GenAI নিয়ে শিক্ষকদের দুশ্চিন্তা আগের আতঙ্কের (ক্যালকুলেটর, সার্চ ইঞ্জিন) প্রতিফলন — একটি [[teacher-role|শিক্ষক]]-পক্ষীয় চাপ-প্রতিক্রিয়া যা শ্রেণিকক্ষের নীতিমালা গড়ে তোলে।
 - **শিক্ষকদের "দুর্বলতার অবস্থা" ও "আটকে পড়া"র অনুভূতি।** [[farazouli-navigating-uncertainty-teachers-genai-2026|Farazouli et al. (2026)]] সরাসরি এআই-দুশ্চিন্তার *শিক্ষক* দিকটি ধারণ করেছেন: 24 জন সুইডিশ বিশ্ববিদ্যালয় শিক্ষক GAI-এর আবির্ভাবকে উদ্বেগজনক ও অভিভূতকারী বলে বর্ণনা করেছেন এবং **দুর্বলতার একটি অবস্থা**ের কথা বলেছেন — GAI-এর সামর্থ্য সম্পর্কে সীমিত জ্ঞান, সীমিত অভিজ্ঞতা এবং "শিক্ষার্থীদের আগে থাকতে না পারা"র ভয় দ্বারা চালিত কম আত্মবিশ্বাস, অনিশ্চয়তা ও অস্বস্তি। শিক্ষকেরা ইউটোপিয়ান ও ডিস্টোপিয়ান বক্তৃতার মাঝে "আটকে পড়া"র অনুভব করেছেন, [[bias-mitigation|সুবিচার]] ও গুণমানের জন্য বর্ধিত দায়িত্বে ভারাক্রান্ত হয়েছেন, এবং শিক্ষার্থীদের কাজ এআই দ্বারা সম্ভাব্য (সহ-)উৎপাদিত হতে পারে এমন পরিস্থিতিতে মূল্যায়ন করার সময় অযোগ্য অনুভব নিয়ে উদ্বিগ্ন ছিলেন। এটি শিক্ষকদের এআই-দুশ্চিন্তাকে ভূমিকা-পুনর্গঠনের প্রতি একটি প্রকৃত আবেগিক ও পেশাগত প্রতিক্রিয়া হিসেবে কাঠামো দেয় — কেবল প্রতিরোধ নয় — এবং শিক্ষকদের আত্মবিশ্বাস ও সুস্থতা সমর্থনের পক্ষে যুক্তি দেয়, শুধু সরঞ্জাম প্রশিক্ষণের নয়।
+- **দুশ্চিন্তা প্রস্তুতির বিপরীত নয়।** 2026-এর দুটি শিক্ষক-নমুনা দুশ্চিন্তাকে সম্পৃক্তির বিপরীতে নয়, তার পাশে রাখে: [[pinto-llorente-responsible-genai-preservice-teachers-2026|Pinto-Llorente প্রমুখ (2026)]] 298 জন প্রাক-পরিষেবা শিক্ষকের মধ্যে এটি অনুকূল মনোভাবের (ρ = 0.28) ও ডিজিটাল প্রবাহের (ρ = 0.26) সঙ্গে ধনাত্মকভাবে সম্পর্কিত পেয়েছেন, এবং [[wu-yi-wang-genai-readiness-scale-teachers-2026|Wu প্রমুখ (2026)]] 284 জন K-12 শিক্ষকের মধ্যে নির্ভরতা-দুশ্চিন্তা ও টেকনোস্ট্রেসের সঙ্গে প্রায়-শূন্য সম্পর্ক পেয়েছেন।
 
 - **শিক্ষক-পক্ষীয় একটি চাপ-নির্মাণ যা এআই-দুশ্চিন্তা থেকে পৃথক।** [[zhao-genai-stress-scale-k12-teachers-2026|Zhao, Li, Fang & Long (2026)]] 612 জন উত্তরদাতার ওপর চীনা K-12 শিক্ষকদের জন্য GenAI Stress Scale (T-GenAISS) তৈরি ও প্রাথমিকভাবে বৈধ করেছেন, GenAI চাপকে একটি লেনদেনমূলক মূল্যায়ন — চাহিদা সম্পদের চেয়ে বেশি — হিসেবে মডেল করেছেন, প্রযুক্তির প্রতি মুক্ত-ভাসমান ভয় হিসেবে নয়। সাতটি মাত্রা উঠে এসেছে, যার মধ্যে প্রযুক্তিগত নির্ভরতা, চাকরি প্রতিস্থাপন, গোপনীয়তা লঙ্ঘন ও নীতি-বিরোধিতা রয়েছে, ফলে এই নির্মাণটি উদ্দীপক-নির্ভর ও শিক্ষক-নির্দিষ্ট, শিক্ষার্থী এআই-দুশ্চিন্তার নতুন নামকরণ নয়।
 
@@ -120,6 +126,7 @@ ai_assist:
 [[well-being|সুস্থতা]] হলো বৃহত্তর ইতিবাচক অবস্থা (আবেগিক, মানসিক, সামাজিক স্বাস্থ্য) যা এআই সমর্থন বা দুর্বল করতে পারে। **এআই-দুশ্চিন্তা ও চাপ** হলো সেই ক্ষেত্রের নির্দিষ্ট, পরিমাপযোগ্য আবেগ-নির্মাণ — এটি পৃথক নেতিবাচক আবেগ ও তার উৎপাদনমূলক ব্যবহারকে নাম দেয়, এবং এর নিজস্ব উৎসর্গীকৃত প্রমাণভিত্তি রয়েছে (প্রোক্টরিং চাপ, উৎপাদনমূলক এআই-দুশ্চিন্তা, এআই-চালিত চাপ শনাক্তকরণ)। সুস্থতার সঙ্গে প্রতিদ্বন্দ্বিতা করার বদলে, দুশ্চিন্তা/চাপ মাত্রার নিজস্ব সাহিত্য রয়েছে, যা গভীরভাবে বিকশিত হয়েছে এবং [[well-being|সুস্থতা]], [[social-emotional-learning|সামাজিক-আবেগিক শিক্ষণ]], [[affective-computing|আবেগ-গণনা]] ও [[remote-proctoring|রিমোট প্রোক্টরিং]]-এর সঙ্গে যুক্ত।
 
 ## ব্যবহারিক নির্দেশনা
+
 - **দুশ্চিন্তার জন্য নকশা করুন, শুধু সততার জন্য নয়।** প্রোক্টরিং ও এআই-পর্যবেক্ষণ ব্যবস্থা মিথ্যা অভিযোগ ও নজরদারিজনিত চাপ কমানোর চেষ্টা করবে, বিশেষত অনভিজ্ঞ ও দুর্বল শিক্ষার্থীদের ক্ষেত্রে; পর্যবেক্ষণের সঙ্গে সুগম্য বিকল্প ও স্পষ্ট যোগাযোগ যুক্ত করুন।
 - **উৎপাদনমূলক দুশ্চিন্তা কাজে লাগান।** শুধু এআই-দুশ্চিন্তা কমানোর বদলে, দুশ্চিন্তাগ্রস্ত কিন্তু যুক্ত শিক্ষার্থীরা যে যাচাই, সংশোধন ও আত্ম-[[regulation|নিয়ন্ত্রণ]] প্রদর্শন করেন তা সমর্থন করুন।
 - **চাপ শনাক্ত ও লাঘব করতে এআই ব্যবহার করুন** — আবেগ-গণনা, পরিধেয় সরঞ্জাম ও ক্যাম্পাস সুস্থতা সরঞ্জামের মাধ্যমে — গোপনীয়তা রক্ষা করার সঙ্গে সঙ্গে।

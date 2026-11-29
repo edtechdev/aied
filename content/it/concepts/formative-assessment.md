@@ -1,7 +1,7 @@
 ---
 title: Valutazione formativa
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-11-29T13:23:43-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding]
@@ -11,10 +11,14 @@ connected_faqs: [ai-feedback-at-scale]
 connected_resources: [snorkl, ai-infused-assignment-playbook]
 confidence: high
 translation_of: concepts/formative-assessment
-source_updated: "2026-11-22T11:45:00-05:00"
+source_updated: "2026-11-24T09:30:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -53,6 +57,8 @@ La valutazione formativa è centrale per l'[[ai-education|IA nell'istruzione]] p
 I sistemi di IA generano item di valutazione formativa attraverso modalità diverse, con un'affidabilità che varia secondo il tipo:
 
 - **Domande a scelta multipla:** [[code-gen|Duan (2026)]] mostra che l'[[agentic-ai|IA agentica]] può generare in modo affidabile domande a scelta multipla per la comprensione del codice, se validate su sette dimensioni pedagogiche — i tassi di successo raggiungono il **98,6%** per l'allineamento concettuale e il **79,9%** per la qualità del feedback — il che suggerisce che l'IA è più forte sulle dimensioni verificabili e più debole sulle dimensioni di giudizio didattico. Questo si collega alla [[automated-question-generation|generazione automatizzata di domande]] in senso più ampio.
+- **Feedback allegato a ogni opzione.** [[cassano-llm-mcq-video-transcripts-2026|Cassano et al. (2026)]] costruiscono item a scelta multipla il cui prompt di generazione incorpora la checklist degli Item-Writing Flaws e restituisce uno stem autosufficiente, una risposta corretta, tre distrattori e un breve feedback su ogni opzione.
+- **Rifinitura, non composizione.** Nello stesso studio, sette docenti hanno giudicato 257 item tratti dai propri video MOOC e hanno stimato fino all'80% in meno di tempo di preparazione, descrivendo il proprio ruolo come rifinire una bozza utilizzabile anziché comporre da zero.
 
 - **Una banca di item generati facile non dà alcun segnale formativo.** In un impiego della durata di 10 settimane, circa il 70% degli item di pratica generati dall'IA è stato risposto correttamente da ogni studente (p = 1,0), quindi i quiz a bassa posta in gioco condotti ogni 15-20 minuti sono stati ben accolti ma hanno fornito quasi nessuna informazione discriminante per adattare l'istruzione ([[student-llm-use-ai-question-difficulty-data-science-2026|An & Wang (2026)]]).
 - **Valutazione automatizzata dei saggi:** i framework multi-agente (ad es. MASS) migliorano la coerenza rispetto agli [[llm|LLM]] presi singolarmente nella [[automated-essay-scoring|valutazione dei saggi]], sebbene l'[[explainable-ai|interpretabilità]] delle decisioni di valutazione multi-agente resti una sfida aperta.

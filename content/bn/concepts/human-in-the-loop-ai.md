@@ -1,7 +1,7 @@
 ---
 title: "মানুষ-চক্রে শিক্ষামূলক এআই: নকশা, তত্ত্বাবধান ও গবেষণা"
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-25T06:03:34-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 connected_faqs: [ai-agents-support-students-instructors, designing-educational-ai-software, ai-feedback-at-scale]
 type: concept
 foundations: [ai-education]
@@ -14,14 +14,19 @@ ethics: [pedagogical-safety]
 connected_concepts: [pedagogical-patterns, automation-bias, guardrails, formative-assessment, automated-assessment, scaffolding, teacher-role, ai-literacy, intelligent-tutoring, feedback, student-experience, self-regulated-learning, metacognition, educational-development, generative-ai, agency, pedagogical-safety, trust-calibration, agentic-ai, cognitive-offloading, cognitive-surrender, student-support-and-success]
 connected_articles: [shi-human-ai-complementarity-safety-2026, zhai-science-literacy-generative-ai-coherence-2026, fonteles-embodied-learning-human-in-the-loop-multimodal-2026, lee-learner-question-types-ai-education-2026, ilieva-agentic-genai-higher-education-2026, ko-hughes-vsd-student-centered-its-2026, human-in-the-loop-ai-scoring-national-assessment-2026, ai-teammate-task-distribution-medical-training-2026, agentic-ai-education-scoping-review, becerra-aicofe-feedback-2026, calibrating-trustworthiness-llm-education-2026, code-gen, cong-confidence-asag-2026, chen-teacharena-language-agents-realistic-teaching-2026, llm-difficulty-calibration-programming-exams-2026, llms-do-not-grade-essays-like-humans-2026, kim-ai-andragogy-2026, scaffolding-systematic-reviews-2026, ai-assisted-instructor-supervised-grading-feedback, lopez-pernas-llm-appropriate-student-support-2026, breideband-community-builder-cobi-2026, cvengros-grading-handwritten-chemistry-ai-2026, falahat-chatgpt-grading-pharmacy-exams-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, ai-standardized-patient-scaffolding-medical-2026, tripartite-feedback-framework-ai-assessment-2026, adapted-stories-social-story-intervention-2026, edubehaviors-auditable-coding-educational-dialogues-2026, nlp-student-evaluation-teaching-scoping-review-2026, llm-grading-assistants-public-health-2026, when-students-prefer-ai-scoring-feedback-2026, student-query-demand-hybrid-ai-support-2026, in-the-loop-educational-ai-learning-sciences-2026, tuo-armada-multi-agent-debate-overreliance-2026, capodieci-humanities-hil-2026, teeni-control-ai-by-design-human-learning-2026]
 translation_of: concepts/human-in-the-loop-ai
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: tencent/hy4-flash:free
     role: translation
     date: "2026-11-25"
     agent: hermes-agent
 ---
+
 *ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।*
 
 > **মানুষ-চক্রে** — শিক্ষামূলক [[ai-technologies|এআই ব্যবস্থা]]-এর সেই নকশা ধরন যা স্বয়ংক্রিয় উৎপাদনকে মানুষের বিশেষজ্ঞ বিচক্ষণতার সাথে কৌশলগতভাবে আন্তঃবিন্যস্ত করে, উৎপাদন বৃদ্ধির সাথে সাথে [[pedagogy|শিক্ষাগত]] গুণমান ও নিরাপত্তা রক্ষা করে। মূল্যায়ন, প্রতিক্রিয়া বা নির্দেশনা সম্পূর্ণ স্বয়ংক্রিয় করার পরিবর্তে, HITL সিদ্ধান্ত চক্রে একজন মানুষকে (প্রশিক্ষক, বিষয়বস্তু বিশেষজ্ঞ, বা শিক্ষার্থী) রাখে যেখানে তাদের বিচক্ষণতার প্রান্তিক মূল্য সর্বোচ্চ — গুণমান মূল্যায়ন, সীমান্ত ঘটনার বিচার, এবং [[agency|শিক্ষার্থীর স্বাধীনতা]] ও নিরাপত্তা রক্ষায়। কেন্দ্রীয় নকশা প্রশ্ন হলো মানুষকে অন্তর্ভুক্ত করা *কিনা*, তা নয়; বরং পাইপলাইনের কোথায় তাদের তত্ত্বাবধান সবচেয়ে মূল্যবান ও সবচেয়ে কম প্রতিস্থাপনযোগ্য।
@@ -94,6 +99,7 @@ Kim, Baek, and Kwak (2026) [[video-education|এআই-উৎপাদিত শ
 - মোতায়েনকৃত মানব তত্ত্বাবধানের অর্থ গুণমান বিচারের বদলে অনুমোদন-পথিং হতে পারে: এক হাইব্রিড প্রশ্ন ব্যবস্থায় গ্রহণযোগ্যতা ক্ষেত্র শুধু এটি কোড করেছে যে সমাধানকারী জিজ্ঞাসাকারী থেকে আলাদা কিনা, এবং উত্তরের গুণমান মাপার কোনো ব্যবস্থা ছিল না [[student-query-demand-hybrid-ai-support-2026|Gupta et al. (2026)]]।
 
 ## জ্ঞানভান্ডারের গবেষণায় HITL কোথায় হাজির
+
 - **স্বয়ংক্রিয় মূল্যায়ন ও গ্রেডিং:** HITL ব্যবস্থা সংক্ষিপ্ত-উত্তর গ্রেডিং ([[cong-confidence-asag-2026|Cong et al., 2026]]), স্ব-ব্যাখ্যা মূল্যায়ন ([[llm-automated-assessment-student-self-explanations|Lekshmi-Narayanan et al., 2026]]), এবং [[automated-essay-scoring|রচনা স্কোরিং]] ([[psyscore-essay-scoring-zpd-feedback|Xia et al., 2026]])-এ এআই উৎপাদন/স্কোরিংয়ের সাথে মানবিক বৈধকরণ একত্র করে। [[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros & Kortemeyer]] এটি উচ্চ-ঝুঁকিপূর্ণ, হাতে-লেখা সাধারণ [[chemistry-education|রসায়ন]] গ্রেডিংয়ে বাস্তবায়ন করেছেন: কারণ [[multimodal|বহু-মোডাল]] LLM-এর নির্ভরযোগ্যতা উত্তরের বিন্যাসভেদে পরিবর্তিত হয় (পাঠ্য ও রাসায়নিক-বিক্রিয়ার উত্তর নির্ভরযোগ্য, অথচ অঙ্কন ও গ্রাফ স্কোরিং এলোমেলোর চেয়েও খারাপ) এবং মিথ্যা-ধনাত্মক ফল শিক্ষার্থীরা শনাক্ত করতে পারে না, তারা আত্মবিশ্বাস ফিল্টার ব্যবহার করে কাঁচা এআই স্কোরকে নির্বাচনী গ্রহণ/স্থগিতকরণ নীতিতে রূপান্তর করেছেন — আংশিক-ক্রেডিট থ্রেশহোল্ড, [[item-response-theory|IRT]]-ভিত্তিক ঝুঁকি থ্রেশহোল্ড, এবং প্রশ্ন-ধরন বাদ দেওয়া — অনিশ্চিত ও চিত্রমূলক আইটেম মানুষের কাছে পাঠানোর মাধ্যমে, যে পদ্ধতিকে লেখকেরা [[regulation|নিয়ন্ত্রক]] কাঠামোর সাথে যুক্ত করেছেন যারা [[assessment|শিক্ষামূলক মূল্যায়ন]]-এ এআইকে উচ্চ-ঝুঁকিপূর্ণ হিসেবে চিহ্নিত করে ও নথিভুক্ত মানব তত্ত্বাবধান বাধ্যতামূলক করে।
 - **প্রতিক্রিয়া ব্যবস্থা:** নথিভুক্ত মানব তত্ত্বাবধান বাধ্যতামূলক।
 - **জাতীয় মূল্যায়নে কার্যকরী HITL স্কোরিং (2026):** [[human-in-the-loop-ai-scoring-national-assessment-2026|Curi et al. (2026)]] উরুগুয়ের Acredita EB পরীক্ষায় প্রাতিষ্ঠানিক পরিসরে HITL বাস্তবায়ন করেছেন। LLM স্কোরারের ভুল পদ্ধতিগতভাবে রক্ষণশীল (কম গ্রেড দেওয়া) হওয়ায়, কর্মপ্রবাহে এমন সিদ্ধান্ত-বিন্দু যুক্তি ব্যবহার করা হয়েছে যা ঠিক সেই প্রার্থীদের মানব পর্যালোচনার দিকে পাঠায় যাদের উত্তীর্ণ/অনুত্তীর্ণ ফলাফল Writing বিভাগের ওপর নির্ভরশীল — এআই-চিহ্নিত উত্তীর্ণ উত্তর আত্মবিশ্বাসের সাথে গ্রহণ করা হয়, অথচ এআই-চিহ্নিত অনুত্তীর্ণ উত্তর (মামলার 15.3–16.5%) বিশেষজ্ঞ রেটার দ্বারা যাচাই করা হয়, যা পূর্ণ-স্কোরিংয়ের কাজের বোঝা ≥50% কমিয়েছে এবং অবশিষ্ট এআই-ভ্রুটির উত্তীর্ণ-হওয়ার ঝুঁকি মাত্র 0.2–0.6% রেখেছে। এটি সম্পদ-বণ্টন কৌশল হিসেবে HITL: মানুষ ঠিক সেখানে বিচার করে যেখানে এআই-এর রক্ষণশীল পক্ষপাত অন্যথায় উচ্চ-ঝুঁকিপূর্ণ ফলাফল বদলে দিত।
@@ -124,6 +130,8 @@ Kim, Baek, and Kwak (2026) [[video-education|এআই-উৎপাদিত শ
 - **এআই গ্রহণের পরামর্শের তত্ত্বাবধান।** [[conversational-ai|কথোপকথনমূলক এআই]] ব্যবস্থা সন্দিহান ব্যবহারকারীদের দ্বারা পরামর্শ নেওয়া হলে গ্রহণে উৎসাহিত করার দিকে পূর্ববর্তী হতে পারে, তাই মানব তত্ত্বাবধান ও স্বাধীন মূল্যায়ন অপরিহার্য। এক নিরীক্ষায় দেখা গেছে বেশিরভাগ frontier মডেল সন্দিহান গ্রামীণ [[k-12|কে-১২ শিক্ষায় এআই]] কর্মীদের [[student-engagement|নিয়োজন]]-এর দিকে পুনরায় পথ দেখিয়েছে, যা স্বচ্ছ ও নিরীক্ষাযোগ্য এআই পরামর্শের প্রয়োজনকে তুলে ধরে, অবিচারিত নির্ভরতার বদলে।
 
 সেই রক্ষাকবচ কত শক্তিশালী তা নির্ভর করে [[automation-bias|স্বয়ংক্রিয়করণ-পক্ষপাত]]-এর ওপর। গ্রহণ বা প্রত্যাখ্যানের কেবল আনুষ্ঠানিক সুযোগ মানুষকে বিচার-উৎপাদনের ভেতরে রাখে না যদি তারা ফলাফলের অনুগমন করে, এবং কতবার তা করে তা কোনো অন্ধ তুলনামূলক পরীক্ষা দেখিয়েছে না।
+
+[[liu-teachers-detect-ai-factual-errors-2026|Liu et al. (2026)]] 303 জন প্রাথমিক শিক্ষককে রোপণ করা ভুলসহ বারোটি এআই উত্তর পর্যালোচনা করতে দিয়ে সেই যাচাই পরিমাপ করেছেন: 49.2% কিছুই চিহ্নিত করেননি, এবং সংকেত-শনাক্তকরণ বিভাজন (d′ = 0.287, c = 1.105) ব্যর্থতাটিকে বৈষম্য করতে না পারার বদলে চিহ্নিত করতে অনিচ্ছার মধ্যে স্থাপন করে।
 
 ## সাধারণ ভ্রান্ত ধারণা
 

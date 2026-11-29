@@ -1,7 +1,7 @@
 ---
 title: 센서 및 시선 분석
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-11T07:40:00-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [student-engagement, self-regulated-learning, embodied-learning]
@@ -12,10 +12,14 @@ ethics: [privacy, bias-mitigation, neurodiversity, equity-in-ai-education]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/sensor-and-gaze-analytics
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -51,7 +55,7 @@ AI와 [[embodied-learning|체화 학습]]을 짝지은 23편의 연구에 대한
 
 **뇌전도.** EEG는 높은 시간 해상도로 두피 전압 변동을 기록합니다. 이 계열에서 피질 활동에 직접 도달하는 유일한 신호이며, 그래서 평가 연구를 끌어들입니다. 실용적 교육 시스템은 건식 전극과 적은 채널을 사용합니다: E3Sense는 125 Hz로 네 개의 건식 EEG 채널을 받고 그중 두 개의 전두엽 채널을 분석했습니다([[e3sense-multimodal-learner-engagement-sensing-2026|Anupkrishnan et al., 2026]]). 연구급 장비는 반대 접근을 취합니다: Kosmyna 등(2025)은 32채널 EEG로 [[llm|LLM]], 검색 엔진, 또는 도구 없이 글을 쓰는 학생들을 비교했고, LLM 집단에서 가장 약한 신경 연결성을 발견했습니다([[your-brain-on-chatgpt-cognitive-debt-essay-writing|Kosmyna et al., 2025]]). 그 연구는 단일 채널 증거에 관한 가장 분명한 경고이기도 합니다. 핵심 주장이 54명 참가자 중 18명만 참석한 선택적 교차 세션에 기대고 있기 때문입니다.
 
-**fNIRS 하이퍼스캐닝.** 두 학습자를 동시에 기록하는 것은 한 뇌가 아니라 뇌 간 동기화를 측정합니다: [[ai-exemplar-attribution-creativity-education-2026|Xiaoyong et al. (2026)]]은 인간에게 귀인된 예시가 전운동 동기화와 아이디어 독창성을 높였고, AI 귀인은 그것을 낮췄으며, 어느 행동적 이득도 도구가 철회된 후에는 유지되지 않았음을 발견했습니다.
+**fNIRS 하이퍼스캐닝.** 두 학습자를 동시에 기록하는 것은 한 뇌가 아니라 뇌 간 동기화를 측정합니다: [[ai-exemplar-attribution-creativity-education-2026|Xiaoyong et al. (2026)]]은 인간에게 귀인된 [[rubrics|루브릭 예시]]가 전운동 동기화와 아이디어 독창성을 높였고, AI 귀인은 그것을 낮췄으며, 어느 행동적 이득도 도구가 철회된 후에는 유지되지 않았음을 발견했습니다.
 
 **피부 전도 활동.** EDA는 교감 신경 각성을 가리키는 지표인 땀샘 전도도를 측정합니다. 그것은 스트레스, 노력, 정서적 강도에 반응하며, 그 셋을 구분하지는 못합니다. 같은 구성개념이 손목 밴드와 시선 추적기 프레임으로 몇 센티미터 간격을 두고 고정된 이마 전극에 나타납니다([[e3sense-multimodal-learner-engagement-sensing-2026|Anupkrishnan et al., 2026]]).
 

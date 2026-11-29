@@ -1,7 +1,7 @@
 ---
 title: 생물 교육
 created: "2026-08-19T13:10:00-04:00"
-updated: "2026-11-08T00:14:58-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, human-ai-collaboration]
 technology: [generative-ai]
@@ -9,10 +9,14 @@ discipline: [biology education, stem education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/biology-education
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -35,7 +39,7 @@ connected_articles: [llm-open-ended-questions-biology-statistics-2026, biology-d
 
 ## 들어가며
 
-AI에 관한 생물 교육 연구는 하나의 긴장 주변에 모입니다. AI는 생물 *연구*(AlphaFold, 'omics, 계산 생물학)를 혁명시켰지만, [[generative-ai|생성 AI]] 부정행위, 잘못된 정보, 비판적 사고의 침식에 대한 우려 속에서 생물 *교육*에서의 도입은 신중했습니다. 지식 기반의 생물 관련 문서들은 AI 도구가 실험실 교수 보조로서 어떻게 기능하는지, AI 리터러시가 생물 수업에 어떻게 내장될 수 있는지, 비판적 사고가 AI 시대에 어떻게 보호되어야 하는지, 그리고 전문화된 AI 도구가 현장 작업과 종 동정을 어떻게 지원하는지를 함께 살펴봅니다.
+AI에 관한 생물 교육 연구는 하나의 긴장 주변에 모입니다. 계산적 방법이 생물학적 발견(AlphaFold, 'omics, 계산 생물학)을 변혁한 반면, 교실 실천은 [[generative-ai|생성 AI]] 부정행위, 잘못된 정보, 비판적 사고의 침식에 대한 우려 속에서 신중하게 움직였습니다. 생물 교육 문헌은 AI 도구가 실험실 교수 보조로서 어떻게 기능하는지, AI 리터러시가 생물 수업에 어떻게 내장될 수 있는지, 비판적 사고가 AI 시대에 어떻게 보호되어야 하는지, 그리고 전문화된 AI 도구가 현장 작업과 종 동정을 어떻게 지원하는지를 함께 살펴봅니다.
 
 ### 핵심 연구 주제
 
@@ -43,7 +47,7 @@ AI에 관한 생물 교육 연구는 하나의 긴장 주변에 모입니다. AI
 
 **생물 교과 과정에 내장된 AI 리터러시.** **[[zha-ai-literacy-biology-case-study|Zha et al.]]**는 기계 학습과 신경망 개념을 고등학교 우수 생물 과정에 통합하고, AI 지식의 유의미한 향상과 생물이라는 맥락이 AI 학습을 뒷받침한다는 것을 발견했습니다. 이것은 [[stem-education|STEM 교육]]에 AI 리터러시를 내장해야 한다는 근거이며, 이를 방과 활동으로 밀어내서는 안 된다는 근거입니다. **[[chatgpt-math-biology-challenge-based-learning-2025|Elizondo-García et al.]]**는 생물과 수학 수업에서 **챌린지 기반 학습** 안에 ChatGPT를 사용하며, 학생들이 즉시성을 중시하지만 진실성, [[teacher-role|교사]] 대체, 그리고 기술의 침식을 우려한다는 것을 발견했습니다. 이 연구는 개정된 학문적 진실성 규범과 AI 사용 윤리를 요구합니다.
 
-**AI 시대의 비판적 사고.** **[[critical-thinking-biological-sciences-ai-2025|Papaneophytou & Nicolaou]]**는 AI가 생물 연구를 형성함에 따라 **비판적 사고** — 회의주의, 맥락적 이해, 윤리적 추론 — 가 의도적으로 길러져야 하며, AI 출력을 검증하고 [[equity-in-ai-education|편향]]을 막는 데 [[human-in-the-loop-ai|인간의 감독]]이 여전히 필수불가결하다고 주장합니다. 이것은 지식 기반 전반의 [[reducing-ai-misuse|AI 오용의 감소]]와 [[cognitive-offloading|인지 부하 외주화]] 우려와 연결됩니다.
+**AI 시대의 비판적 사고.** **[[critical-thinking-biological-sciences-ai-2025|Papaneophytou & Nicolaou]]**는 생물 교육이 **비판적 사고** — 회의주의, 맥락적 이해, 윤리적 추론 — 를 명시적 학습 목표로 다루어야 한다고 주장합니다. AI 출력을 검증하고 [[equity-in-ai-education|편향]]을 막는 데 [[human-in-the-loop-ai|인간의 감독]]이 여전히 필수불가결하기 때문입니다. 이것은 지식 기반 전반의 [[reducing-ai-misuse|AI 오용의 감소]]와 [[cognitive-offloading|인지 부하 외주화]] 우려와 연결됩니다.
 
 **교사 양성에서의 소크라테스식 AI 논증 연습.** 예비 생물 교사 124명을 대상으로 한 준실험에서, 사회과학적 쟁업에 대해 ChatGPT-4의 [[socratic-method|소크라테스식 튜터]]가 오프라인 동료 토론에 비해 논증의 질을 높였고(보정 3.91 대 3.21, F(1,121) = 14.23, p < .001), 반론과 반증거 기술에서 가장 큰 이득이 나타났습니다([[genai-socratic-tutor-biology-argumentation-2026|Ergasheva et al., 2026]]).
 

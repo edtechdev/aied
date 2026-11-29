@@ -1,16 +1,20 @@
 ---
 title: Wissensgraph
 created: "2026-08-09T16:55:17-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [ai-education, curriculum-design]
 technology: [generative-ai, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, student-modeling]
 confidence: high
 translation_of: concepts/knowledge-graph
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-19T13:45:26-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -51,7 +55,7 @@ Wissensgraphen sind ein wiederkehrender struktureller Mechanismus in der AIED-[[
 - **Die Algorithmenwahl über dem Graphen verändert Ergebnisse.** In G4L erzeugte das Ausbreiten von Meisterschaft durch einen Evolving Knowledge Space Graph mit Bayesscher Wissensausbreitung +24% gemessenes Wissen (0.717 → 0.887), gegenüber +5% für Knowledge Space Theory und +1% für Weighted Distance Dependent Induction ([[graph-its-adaptive-algorithms-2026|Csépányi-Fürjes & Kovács, 2026]]).
 - **[[cognitive-diagnosis|Kognitive-Diagnose]]-Rahmenwerke** wie [[xie-hillm-cd-2026|HiLLM-CD]] konstruieren Konzeptbäume aus Bildungstexten mithilfe von LLMs und beseitigen damit manuelle Annotation.
 - **Wissensgraph-gestütztes Tutoring:** [[quantum-education-its|ITAS]] nutzt einen Wissensgraphen von Quantenkonzepten (mit expliziten Voraussetzungsbeziehungen), um ein Multi-Agenten-Tutoring-System anzutreiben, und traversiert den Graphen, um die nächsten Themen für kontraintuitives Material auszuwählen.
-- **Curriculum- und Kursmodellierung:** [[coursegraph-cs-course-comparison-2026|CourseGraph]] vergleicht Strukturen von Informatikkursen über Institutionen hinweg mithilfe von Graphenrepräsentationen; [[learnity-graphs-lifelong-learning-framework-2026|Learnity-Graphen]] modellieren [[lifelong-learning|Wege lebenslangen Lernens]].
+- **Curriculum- und Kursmodellierung:** [[coursegraph-cs-course-comparison-2026|CourseGraph]] vergleicht Strukturen von Informatikkursen über Institutionen hinweg mithilfe von Graphenrepräsentationen; [[learnity-graphs-lifelong-learning-framework-2026|Learnity-Graphen]] modellieren [[lifelong-learning|Wege lebenslangen Lernens]]. Auch die Lehre selbst kann ein Kursgraph begründen: In einem virologischen Labormodul antwortete der Assistent ausschließlich aus diesem Graphen und leitete Studierende zwischen Übungsstufen weiter, und die umgestaltete Klasse übertraf eine unveränderte, obwohl alle vier Komponenten gemeinsam eingeführt wurden ([[ai-multifactorial-virology-lab-teaching-2026|Liu et al., 2026]]).
 - **Lernen von Voraussetzungsbeziehungen:** [[proprl-prerequisite-relation-learning|ProPrL]] lernt [[recommender-systems-and-learning-paths|Voraussetzungsbeziehungen]] zwischen Konzepten und formalisiert damit die Kanten, die Wissensgraphen kodieren.
 - **Lernbare Voraussetzungserkennung ersetzt Experten-Priors.** Eine Übersicht von [[xu-graph-knowledge-tracing-survey-2026|Xu et al. (2026)]] findet, dass graphenbasierte Tracer Voraussetzungsstruktur während des Trainings aus Antwortdaten lernen können und damit expertengefertigte Priors ersetzen. GKT parametrisiert eine lernbare Adjazenzmatrix end-to-end, SKT-L lernt Voraussetzungen während des Trainings, PKT wendet L1-Regularisierung an, um spärliche Voraussetzungsgraphen zu gewinnen, die gegen Ground-Truth-Strukturen mit F1-Werten evaluiert werden, und das variationale Bayes-Framework von PSI-KT inferiert gerichtete Voraussetzungsgraphen, die besser mit menschlich annotierten Voraussetzungen übereinstimmen als Basismodelle.
 - **Erkennung von Wissenslücken:** [[knowledge-gap-detection-ai-tas|Erkennung von Wissenslücken]] nutzt graphenbasiertes Schlussfolgern in KI-Lehrassistenten, um zu erkennen, wo Lernenden grundlegende Konzepte fehlen.

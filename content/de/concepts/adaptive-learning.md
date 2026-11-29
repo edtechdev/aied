@@ -1,16 +1,20 @@
 ---
 title: Adaptives Lernen
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 pedagogy: [scaffolding]
 technology: [cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, student-modeling]
 confidence: high
 translation_of: concepts/adaptive-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-24T09:30:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -46,6 +50,8 @@ connected_articles: [adapt-adaptive-lesson-plan-transformer, adaptive-ai-scaffol
 - **Integration in intelligente Tutoring-Systeme:** [[intelligent-tutoring|Intelligente Tutoring-Systeme]] sind die kanonische [[edtech-platform|Lernplattform]] für adaptives Lernen und verbinden Diagnose mit Anpassung.
 - **AutoML-gestützte Profilierung und Diagnose:** Traditionelle Bildungsmodelle haben Mühe, multisource und heterogene Daten zum Lernverhalten zu verarbeiten, was die Lernendenprofilierung und die Entwicklung diagnostischer Modelle einschränkt. Ein personalisiertes Framework zur neuronalen Architektursuche, getrieben von automatisiertem [[machine-learning|maschinellen Lernen]], integriert [[multimodal|multimodale]] Bildungsdaten mit heterogenen Methoden, erzeugt diagnostische Modelle, die auf heterogene Lernendenprofile zugeschnitten sind, und unterstützt eine dynamische statt statische Analyse von Lernprozessen.
 
+- **Abdeckung ist eine Designrandbedingung, kein Nebeneffekt.** [[ayasrah-adaptive-assessment-conceptual-mastery-2026|Ein cluster-randomisiertes Protokoll mit simulationsgestützten Designprüfungen]] fand, dass voraussetzungsgesteuerte adaptive Sequenzierung 6,3 von 8 Konzepten erreichte gegenüber 8,0 bei einer festen Sequenz, sodass das Protokoll die curriculare Abdeckung als explizite Untergrenze setzt, statt die Voraussetzungssteuerung darüber entscheiden zu lassen.
+
 ## Evidenz zur Wirksamkeit
 
 Die Wissensbasis dokumentiert gemischte Evidenz: Adaptive Systeme verbessern Ergebnisse, wenn die Anpassung auf verlässlichen [[student-modeling|Lernendenmodellen]] gründet, schlecht kalibrierte Anpassung kann das Lernen jedoch schädigen. Die [[personalized-learning|Personalisierungsforschung]] unterscheidet wirksame Anpassung von oberflächlicher Anpassung an den Kunden. [[khalifeh-redefining-personalized-learning-ai-2026|Systematische Reviews]] zeigen, dass „adaptive", „personalisierte", „individualisierte" und „maßgeschneiderte" Lernangebote uneinheitlich verwendet werden – die Effektstärken hängen daher stark davon ab, wie Anpassung operationalisiert wird, und das Feld fordert einen einheitlichen Rahmen.
@@ -55,6 +61,8 @@ Ein PRISMA-2020-Review, der 959 Einträge auf 22 Interventionen in der Hochschul
 **Pädagogische Fundierung, nicht technische Leistungsfähigkeit, treibt Anpassung an.** Ein 15-Jahres-Review von 127 Studien zu intelligenten Tutoring-Systemen zeigt, dass die meisten Systeme um das herum gebaut sind, was die Technologie kann, und nicht um ein formuliertes pädagogisches Prinzip; er beziffert den durchschnittlichen Lernzuwachs durch intelligente Tutoring-Systeme auf etwa 20% gegenüber bis zu 98% bei menschlichem Tutoring ([[zerkouk-comprehensive-review-its-2025|Zerkouk et al. (2025)]]).
 
 In einem zweijährigen Distrikt-RCT war die Annahme, nicht der Anpassungsmechanismus, der bindende Engpass: das Zusammenlegen der Anmeldung auf einen einzigen Schritt hob die Annahme in der ersten Sitzung allein durch Designänderungen von etwa 45% auf 83%, und die Zuwächse in der Intention-to-treat-Analyse wuchsen mit steigender Annahme ([[virtual-tutoring-computer-assisted-learning-takeup-2026|Oreopoulos et al. (2026)]]).
+
+- **Erst die Gegenprobe prüfen, dann Adaptivität gutschreiben.** In einem registrierten [[rct|RCT]] mit 8.647 Studierenden an 105 ländlichen chinesischen Grundschulen wurde ein KI-gesteuertes [[adaptive-learning|adaptives]] CAL-Programm mit einer nicht-adaptiven Version an Inhalt, Hardware, Zeitplan, Gamifizierung und Feedback angeglichen. Adaptivität allein ergab −0,037 SD gegenüber regulärem CAL, wobei das Intervall einen bedeutsamen positiven Effekt ausschließt ([[ma-ai-cal-rct-rural-china-2026|Ma et al., 2026]]).
 
 Ein PRISMA-orientierter Review von 44 Studien zeigt, dass die Engagementliteratur hin zu [[student-engagement|behavioralem Engagement]] verzerrt und am dünnsten beim agentischen Engagement ist, und berichtet einen Neuheitseffekt – Engagement nimmt in Längsschnittstudien zu ALEKS und W-Pal ab, sobald die Neuheit des Werkzeugs verblasst ([[simon-student-engagement-adaptive-learning-2026|Simon, Zeng & Fryer (2026)]]).
 
@@ -93,6 +101,8 @@ Adaptives Lernen wird häufig mit [[personalized-learning|personalisiertem Lerne
 - **Adaption anhand von Prozesssequenzen, nicht aggregierter Kennwerte.** [[adaptive-ai-scaffold-collaborative-problem-solving-2026|Wong, Bulathwela & Cukurova (2026)]] gewannen Scaffolding-Regeln durch das Mining der *Reihenfolge* der Dialogbeiträge von 65 Lernenden in Triaden und verlagerten adaptives Lernen damit von aggregierten Verhaltens- oder Leistungsmesswerten hin zu individuellen Prozesssequenzen; maximales Scaffolding erhöhte das aufgabenbezogene Verhalten, aber auch das Scripting, und das Design ist nicht erprobt.
 - **Erkennen übertrifft Umsetzung.** Unter 90 Lehrkräften identifizierten 74 (82,2 %) Lernende mit Anpassungsbedarf, doch nur 50 (55,6 %) hatten überhaupt eine adaptive Maßnahme umgesetzt; das entscheidende Hindernis waren Informationen über die Lernenden, nicht die Technologie, die 12 % nannten ([[hilali-adaptive-learning-challenges-2026|Hilali and Chergui (2026)]]).
 - **Kontrolle ist Teil der Intervention.** Wer die Adaptierung steuert, ist ebenso entscheidend wie das, was adaptiert wird: Über 83 Studien hinweg erzielte die Steuerung durch das System g = 1,05 (95 % CI [0,65; 1,45]) und die Steuerung durch die Lehrperson g = 0,86 [0,46; 1,26] in Bezug auf Wissen, während die Steuerung durch die Lernenden nur g = 0,31 [−0,44; 1,05] erreichte ([[gao-adaptive-support-collaborative-learning-meta-2026|Gao et al., 2026]]).
+
+- **Ein geschlossener Gedächtniskreis koppelt Tutoring an Übung.** [[zhao-deeptutor-agentic-personalized-tutoring-2026|DeepTutor]] speichert einen dreistufigen Spurenwald darüber, wie eine lernende Person irrt, sodass Schwächen, die im Tutoring sichtbar werden, die nächste generierte Frage prägen — für +10,8 % bei personalisierten Metriken und +29,4 % beim allgemeinen agentischen Schlussfolgern.
 
 ## Verbreitete Fehlvorstellungen
 

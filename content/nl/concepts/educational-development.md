@@ -10,11 +10,15 @@ confidence: high
 institutions: [educational-policy-ai]
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 translation_of: concepts/educational-development
-source_updated: "2026-11-22T12:10:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -151,6 +155,8 @@ Deelname en inhoud kunnen tegengesteld bewegen, en de reden is structureel in pl
 **De setting verandert de vorm van de ontwikkeling, niet de behoefte eraan.** In medisch onderwijs behandelt een AI-residency docentontwikkeling en samen leren als het mechanisme in plaats van als toevoeging ([[bursic-ai-residency-education-curriculum-2026|Bursic et al.]]). Een review van 86 bronnen over de vroege kinderjaren noemt ontwikkeling van onderwijsgevenden als een van de vier thema's ([[early-childhood-ai-holistic-competencies-review-2026|de review]]). CTE-vernieuwing grijpt naar docentontwikkeling zodra curriculumverandering een capaciteitskloof blootlegt ([[wang-legacy-curriculum-ai-cte-renewal-2026|Wang]]). En onder 146 docenten medieerde betrokkenheid bij professionalisering het verband tussen motivatie en beoogd GenAI-gebruik ([[yuan-teacher-need-satisfaction-genai-2026|Yuan et al.]]).
 
 Een uitgewerkt voorbeeld van het cohortmodel komt uit een universiteitsbibliotheek. [[jordan-faculty-ai-oer-creation-2025|Jordan et al. (2025)]] betaalden zeven docenten een stipendium voor een programma van acht weken dat vier weken instructie, onafhankelijke projectontwikkeling en peerfeedback combineerde, geworteld in Knowles' principes van volwasseneneducatie en het CLEAR-promptkader. De winst was bescheiden in AI-bekendheid en groter in OER-bekendheid, en de auteurs behandelen het stipendium en de cao-afspraak die het mogelijk maakte adjuncten te betalen als deel van de interventie in plaats van als administratie.
+
+Onderwijsgevenden ontwijken professionele ontwikkeling die zij als een toolupdate lezen. In dezelfde interviews met onderwijsgevenden, studenten en educatieve ontwikkelaars was de AI-training die weerstand opriep de technische walkthrough. Wat deelnemers als bruikbaar beschreven, was ondersteuning die aan hun eigen vak en aan beslissingen die zij al nemen was gekoppeld, en de deelname werd begrensd door werklast en door een cultuur van onderzoeksbeloningen die onderwijsontwikkeling als optioneel behandelt ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). Dat verplaatst het probleem van een vaardigheidstekort naar een prikkelprobleem, dat geen enkele hoeveelheid workshopinhoud oplost.
 
 ## Veelvoorkomende misverstanden
 

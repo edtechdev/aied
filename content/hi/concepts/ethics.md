@@ -1,7 +1,7 @@
 ---
 title: "नैतिकता"
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:13:17-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, institutional-ai-policy]
 type: concept
 foundations: [academic-integrity, ai-literacy]
@@ -9,10 +9,14 @@ ethics: [bias-mitigation, equity-in-ai-education, privacy, pedagogical-safety]
 confidence: high
 institutions: [governance, regulation]
 translation_of: concepts/ethics
-source_updated: "2026-11-21T08:52:26-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -68,7 +72,8 @@ connected_notebooks:
 
 - **नैतिक अनुभूति शैक्षिक स्तर के साथ बढ़ती है।** [[licardo-students-ethical-challenges-genai-2026|Licardo और Šindić (2026)]] ने प्राथमिक, माध्यमिक और उच्च शिक्षा के 1,299 स्लोवेनियाई छात्रों का सर्वेक्षण किया और पाया कि GenAI की नैतिक चुनौतियों का अनुभूत महत्व स्तर के साथ निरंतर बढ़ा। स्व-मूल्यांकित AI ज्ञान और परिचितता से कोई विश्वनीय अंतर नहीं रहा, इसलिए नैतिक चिंता को व्यक्तिगत पूर्व-ज्ञान से नहीं, स्तर के अक्ष से व्यवस्थित किया गया।
 
-**नैतिकता क्षेत्र के केंद्र में है पर शायद ही कभी एक परिणाम है।** 394 GenAI उच्च-शिक्षा अध्ययनों में, नैतिकता और शैक्षणिक सत्यनिष्ठा उन परिणामों में थे जिन्हें सबसे कम लक्षित किया गया, और शासन प्रथाएँ कम रिपोर्ट की गईं ([[mapping-genai-higher-ed-scoping-review|Lin et al. (2026)]])।
+- **नैतिक अनुभूति शैक्षिक स्तर के साथ बढ़ती है।** [[licardo-students-ethical-challenges-genai-2026|Licardo और Šindić (2026)]] ने प्राथमिक, माध्यमिक और उच्च शिक्षा के 1,299 स्लोवेनियाई छात्रों का सर्वेक्षण किया और पाया कि GenAI की नैतिक चुनौतियों का अनुभूत महत्व स्तर के साथ निरंतर बढ़ा। स्व-मूल्यांकित AI ज्ञान और परिचितता से कोई विश्वनीय अंतर नहीं रहा, इसलिए नैतिक चिंता को व्यक्तिगत पूर्व-ज्ञान से नहीं, स्तर के अक्ष से व्यवस्थित किया गया।
+- नैतिक प्रश्न विश्वास के साथ बढ़े, उसे रोका नहीं, क्योंकि जिन पूर्व-सेवा शिक्षकों ने मॉडल पर निर्भर होना शुरू कर दिया था, उनके लिए लेखकत्व और जवाबदेही अधिक दबावपूर्ण हो गई। अध्ययन उस असहजता को विकसित होता हुआ नैतिक निर्णय पढ़ता है, इसलिए किसने क्या डिज़ाइन किया इस बारे में बढ़ती अनिश्चितता सहयोग में एक चरण है, अपनाने का प्रतिरोध नहीं ([[chimwayange-teacher-genai-partnership-design-technology-2026|Chimwayange, 2026]])।
 
 ## सिद्धांतों से संस्थागत शासन तक
 

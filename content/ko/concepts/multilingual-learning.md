@@ -2,17 +2,21 @@
 title: 다중언어 학습
 connected_resources: [mglearn]
 created: "2026-08-19T09:55:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 technology: [llm]
 ethics: [culturally-relevant-pedagogy, digital-divide, equity-in-ai-education, global-south, inclusive-learning, multilingual-learning]
 discipline: [language learning]
 confidence: medium
 translation_of: concepts/multilingual-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -54,6 +58,8 @@ connected_articles: [ai-scoring-language-bias-physics, bilingual-llm-lecture-com
 ## 형평성과 교수법
 
 다중언어 AI는 번역을 넘어 [[culturally-relevant-pedagogy|문화적으로 관련된 교수법]] — 언어적으로 그리고 맥락적으로 적절한 콘텐츠를 생성하는 것 — 을 반영해야 합니다. [[llm-cultural-relevance-k12|K-12에서의 LLM 문화적 관련성]]과 [[scaffolding-critical-engagement-genai-minority-students|소수 학생들의 생성형 AI에 대한 비판적 참여]]에 대한 연구는 언어적, 문화적 정렬이 학생들이 실제로 혜택을 받는지를 규제한다는 것을 보여줍니다. 미해결된 채로 두면, AI의 단일언어 편향은 [[digital-divide|디지털 격차]]를 심화하고 [[global-south|남반구]] 전반에 걸쳐 [[equity-in-ai-education|형평성]]을 훼손합니다.
+
+호주 대학 28곳의 교육 관련 AI 원칙을 감사한 결과, 28곳 가운데 어디도 비영어권 배경 학생을 다루지 않았습니다. 언어가 언급된 곳은 Edith Cowan의 허용된 사용과 Bond의 AI 번역 금지뿐이어서, 이 문제는 기관의 원칙이 아니라 개별 강좌에 맡겨져 있습니다([[gu-cultural-sensitivity-ai-principles-2026|Gu(2026)]]).
 
 언어 간 넘나듦(translanguaging)은 생성형 [[conversational-ai|챗봇]]이 더한 편의성으로, 이전의 언어 도구에는 없던 것입니다. 24편 연구의 [[meta-analysis-systematic-review|체계적 검토]]에서 학습자들은 목표 언어로 건너가기 위한 다리로서 자기 언어로 맥락화된 표현과 설명을 요청했고, 검토자들은 이 사용을 재포장된 것이 아니라 새로운 하위 편의성으로 분류합니다([[genai-chatbots-language-learning-affordances-review-2026|Lopez와 Arabadzhy(2026)]]).
 

@@ -1,7 +1,7 @@
 ---
 title: 自動小論文採点
 created: "2026-10-10T21:52:56-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, llm, prompt-engineering]
@@ -10,10 +10,14 @@ discipline: [writing education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/automated-essay-scoring
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T11:45:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -53,7 +57,7 @@ connected_resources: [moodle-qtype-aitext]
 
 - **説明としての推論の痕跡。** [[xu-explainable-ai-essay-scoring-cot-2026|Xu et al.(2026)]]は、採点の前にIELTSの4つの特性について推論するようQwenのモデルを微調整し、そのうえで試験官の選好に対してPPOを適用しました。平均QWKは0.5253(7B、CoTのみ)から0.5410(72B)へ上がり、フィードバックのBLEUはPPOとCoTによって0.2371から0.2873へ上がりました。規模だけではほとんど寄与せず、7Bから72BでのBLEUの伸びは2.5%でした。
 
-- **採点の目標としての監査可能性。** [[xin-auditable-automated-essay-scoring-2026|Xin(2026)]]は、フィードバック層が弱い特性ごとに小論文内の根拠を添え、教員による見直しのフラグを提示するASAPのパイプラインを構築しました。マクロQWKは0.738で、最良の採点専用モデルの0.739に対する値でした。一方、ルーブリックに根ざしたフィードバックはTrait Recall@2で0.829、有効な根拠の率で0.912に達しましたが、ルーブリックのみのフィードバックは何も引用しませんでした。
+- **採点の目標としての監査可能性。** [[xin-auditable-automated-essay-scoring-2026|Xin(2026)]]は、フィードバック層が弱い特性ごとに小論文内の根拠を添え、教員による見直しのフラグを提示するASAPのパイプラインを構築しました。マクロQWKは0.738で、最良の採点専用モデルの0.739に対する値でした。一方、[[rubrics|ルーブリック]]に根ざしたフィードバックはTrait Recall@2で0.829、有効な根拠の率で0.912に達しましたが、ルーブリックのみのフィードバックは何も引用しませんでした。
 
 - **特性の次元水準の採点は、各次元の背後にあるデータに制約される。** [[automated-essay-scoring-critical-thinking-physics-2026|Firdausi et al.(2026)]]は、EnnisのFRISCO[[critical-thinking|批判的思考]]の枠組みの各次元につき1つの分類器を、106編のインドネシアの高校2年生の物理学の小論文(訓練に83、テストに23。3人の教員の採点者がどの次元でもカッパ0.78〜0.84で一致)で訓練しました。一致は推論ではなく表現に集中していました。二次の重み付けカッパはClarityで0.763、Situationで0.728に達した一方、Focusでは0.374、Reasonでは0.332、Inferenceでは0.227にとどまりました。順序的な信号は観察されたのではなく作られたものでした——合成されたレベル1の小論文(テンプレート生成、元の長さの20〜40%への短縮、キーワードの除去)にLLMによる言い換えを加えることで、Focusは0.028のベースラインからカッパ+0.346持ち上げられ——そして、ある構成では0.652の正確さに達しながらカッパはほぼゼロまたは負でした。つまり、順序的なAESにおいて正確さは使える選択基準ではありません。
 

@@ -12,12 +12,16 @@ level: [higher ed, adult learning]
 page_kind: [synthesis]
 confidence: medium
 connected_resources: [public-ai-libraries]
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 translation_of: "concepts/libraries"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-07"
@@ -49,6 +53,8 @@ Eine [[meta-analysis-systematic-review|systematische Übersicht]] über 29 Studi
 
 Die Verteilung ist wichtig, weil sie eine Bibliothek beschreibt, die die Teile ihrer Arbeit automatisiert, die ohnehin transaktional waren — die Orientierungsfrage, der Katalogdatensatz, das Chat-Transkript —, während die urteilintensive Arbeit menschlich bleibt. Das passt zur instruktionalen Evidenz an anderer Stelle der Wissensbasis: Eine eingebettete Bibliothekarin, die hinzugezogen wurde, als ein Empfehlungssystem am wenigsten zuversichtlich war, bearbeitete überwiegend Fragen der Quellenbewertung, nicht Nachschlagefragen ([[ai-assisted-seminar-learning-information-literacy-2026|Huang, 2026]]).
 
+Eine integrative Übersicht über ein Jahrzehnt offen zugänglicher Publikationen zeichnet diese Bewegung als Verschiebung von aufgabenspezifischer Automatisierung hin zu konversationeller Unterstützung und rechenschaftsfähigen Diensten nach. [[ogungbo-ai-library-services-integrative-review-2026|Ogungbo (2026)]] berichtet fünf Tendenzen: ein breiter werdendes Anwendungsspektrum, steigende Erwartungen an konversationelle Hilfe, eine stärkere Nachfrage nach KI-Kompetenz bei Personal und Nutzenden, ungleichen Zugang über Regionen und Institutionen hinweg und eine wachsende Prüfung der Verlässlichkeit. Die Wirkungsevidenz hinter diesen Tendenzen ist dünn — sie ruht überwiegend auf einer Handvoll kleiner Service-Evaluationen —, und die Übersicht ist integrativ und beansprucht weder einen neuen Datenbankexport noch ein Zitationsnetzwerk.
+
 ## Die Suchebene verschiebt sich
 
 Das Discovery-System der Bibliothek ist nicht mehr der einzige Weg zum Bestand. In einer Befragung von 236 US-amerikanischen Universitätsstudierenden blieben Suchmaschinen für die akademische Recherche dominant, aber generative KI war zu einer bedeutenden Quelle geworden, wobei jüngere und internationale Studierende sie eher nutzten und intensive Nutzende mit den Antworten zufriedener waren ([[lund-ai-information-seeking-chatbots-libraries-2026|Lund et al., 2026]]). Verhaltensdaten verkomplizieren die [[self-report-measures|Selbstauskunft]]: An einer chinesischen Universität zeigten neun Jahre Ausleihdaten mit 3,2 Millionen Transaktionen keine Veränderung von Niveau oder Trend am Bruchpunkt der generativen KI im Januar 2023, obwohl eine parallele Befragung von 368 Studierenden eine substitutive KI-Nutzung schwach mit geringerer Absicht verband, Print weiter zu nutzen ([[huang-genai-academic-information-resources-2026|Huang et al., 2026]]). Die ehrliche Lesart ist, dass Verdrängung in der erklärten Präferenz real und im Verhalten ungleichmäßig ist — genau die Art von Lücke, die eine Bibliothek messen kann und ein Kurs nicht.
@@ -58,6 +64,8 @@ Das Discovery-System der Bibliothek ist nicht mehr der einzige Weg zum Bestand. 
 Bibliotheken tragen KI-Unterweisung, bevor sie ein [[curriculum-design|Curriculum]] dafür haben. Eine systematische Übersicht über 32 Studien fand Integration über LibGuides, Tutorials, Workshops und überarbeitete Module, wobei 30 der 32 Studien 2024 oder 2025 erschienen und 11 aus den Vereinigten Staaten stammten ([[mirza-arif-ai-literacy-information-literacy-review-2026|Mirza und Arif, 2026]]). Eine szientometrische Karte von 1.669 Publikationen im selben Zeitraum zeigt den Schwerpunkt des Feldes in einer kleinen Gruppe bibliothekarischer Zeitschriften, wobei das *Journal of Academic Librarianship* sowohl der produktivste Publikationsort als auch der zentrale Knoten des Ko-Zitationsnetzes ist ([[jabeen-lux-ai-information-literacy-scientometric-2026|Jabeen und Lux, 2026]]). Keine der beiden Karten zeigt sich verändernde Praxis; beide zeigen eine Literatur, die schneller wächst als die Evidenz ihrer Wirkung.
 
 Personalkapazität ist die wiederkehrende Einschränkung in der Befragungsarbeit: 412 wissenschaftliche Bibliothekarinnen und Bibliothekare an 38 nigerianischen Einrichtungen wurden zu ihren Strategien der [[student-engagement|Studierendenansprache]] in Informationskompetenz und KI-Unterweisung untersucht, und Personalentwicklung kehrt in Übersichten als die Intervention, um die Bibliotheken bitten ([[dada-librarians-information-literacy-ai-nigeria-2026|Dada, 2026]]). Die operative Frage ist nicht, ob Personal geschult werden soll, sondern ob die Schulung an einen Dienst gebunden ist, den die Bibliothek zu betreiben beschlossen hat.
+
+Beim Personal widersprechen die Übersichten dem Verdrängungsnarrativ. [[kolawole-ai-library-employment-competencies-review-2026|Kolawole und Osuagwu (2026)]] führten eine PRISMA-Suche durch, die 1.684 Datensätze auf 42 Studien eingrenzte, und fanden Rollentransformation statt Ersatz: eigene Stellen für KI-Bibliothekarinnen und -Bibliothekare, in Referenz-, Unterweisungs-, Metadaten- und Managementarbeit absorbierte KI-Aufgaben und fünf wiederkehrende Kompetenzcluster, angeführt von KI- und [[statistics-and-data-science-education|Datenkompetenz]] sowie [[critical-thinking|kritischer Bewertung]] maschineller Ausgaben. Ihr Trainingsbefund ist der praktische — die Literatur erwartet [[professional-training|Reskilling]] und berichtet zugleich wenig strukturierte Unterstützung dafür.
 
 ## Öffentlicher Zugang als KI-Frage
 

@@ -1,17 +1,21 @@
 ---
 title: Digitale Kluft
 created: "2026-08-13T18:07:54-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13]
 type: concept
 foundations: [ai-education, ai-literacy]
 ethics: [accessibility, equity-in-ai-education]
 confidence: high
 translation_of: concepts/digital-divide
-source_updated: "2026-11-21T10:00:49-05:00"
+source_updated: "2026-11-25T21:00:12-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -62,6 +66,8 @@ Die Wende zur Edge-Inferenz fügt der Kluft erster Ebene eine Hardware-Dimension
 
 - **Öffentliche digitale Dienste reproduzieren die Kluft.** Kenias E-Government-Plattform eCitizen ist überwiegend englischsprachig, bietet nur begrenztes Swahili und eine rein textbasierte Oberfläche, was Jugendliche mit geringer Literalität, sehbehinderte Jugendliche und Jugendliche in ländlichen Regionen ausschließt; Interviews sowie ein Roundtable mit elf Personen zu vier Plattformen der Existenzsicherung (Ajira Digital, KRA iTax, HELB, YEDF) verweisen auf Sprachtechnologien und ein an WCAG 2.1 orientiertes Design als Hebel für Inklusion ([[amol-ai-egovernance-digital-inclusion-2026|Amol & Wanzare (2026)]]).
 
+- **Die Ressourcenlage bestimmt, welche KI ein Klassenzimmer erreicht.** Ein Scoping-Review zu KI in der medizinischen Bildung fand, dass einkommensschwache Settings zugängliche Konversationswerkzeuge wie Snapchat AI für Aufgaben und Prüfungsvorbereitung berichteten, während ressourcenstärkere Settings spezialisierte Systeme einsetzten, darunter Pränatal-Screening-Werkzeuge, virtuelle Falllehrplattformen und klinische Unterstützungssysteme ([[ma-ai-medical-education-lmic-2026|Ma et al. (2026)]]). Berichtete Barrieren — darunter Infrastrukturverfügbarkeit, Netzzugang, Datenschutz und Sprachanpassung — liegen auf der ersten und zweiten Ebene der Kluft und nicht allein in der Modellfähigkeit, was dies ebenso zu einer [[equity-in-ai-education|Gerechtigkeits]]frage wie zu einer technischen macht.
+
 - **Nutzen disaggregieren, nicht nur den Zugang.** [[raut-ai-rural-education-india-2026|Rauts integrativer Review]] berichtet, dass unter ländlichen indischen Jugendlichen im Alter von 14–16 Jahren 85,5 % der Jungen und 79,4 % der Mädchen angaben, ein Smartphone nutzen zu können; die Verfügbarkeit im Haushalt unterschätzt also eine Geschlechterlücke in der praktischen Nutzung.
 
 ## KI vertieft (und kann schließen) Klüfte
@@ -90,6 +96,8 @@ Strukturierter schulischer AI-Unterricht ist ein psychologischer Katalysator, ab
 
 - **Diese Kluft ist möglicherweise flacher als die des Internets.** Ordnet man die Nutzung generativer AI in jedem Land im Jahr 2025 dem Internetjahr mit vergleichbarer Gesamtnutzung zu, war die Bildungskluft in 13 von 16 zuordenbaren Ländern — von insgesamt 35 — kleiner ([[watanabe-genai-education-gap-europe-2026|Watanabe (2026)]]).
 - **Innerhalb des Zugangs liegt eine Fähigkeitsebene.** Dozierende, die ein monatliches Abonnement von 20 \$ selbst bezahlten, berichteten mehr Fehler und eingeschränkte Funktionalität als Kolleginnen und Kollegen mit bezahlten institutionellen Accounts — eine Kluft in dem, was das Werkzeug leisten kann, und nicht darin, ob es erreichbar ist ([[negash-genai-lecturers-somaliland-2026|Negash (2026)]]).
+
+[[kreutz-media-repertoires-2026|Kreutz (2026)]] fasst die dritte Ebene als Eigenschaft der Repertoirestruktur neu: Die KI-Kluft ist die ungleiche Gelegenheit, ein lernbezogenes Medienrepertoire aufzubauen, in dem generative KI mit Lehrbüchern, Fachquellen und sozialer Unterstützung bei der Verifikation kombiniert wird — und nicht allein eine Frage des Zugangs oder der Kompetenz.
 
 ## Verbindungen zu verwandten Konzepten
 

@@ -1,16 +1,20 @@
 ---
 title: "L'IA conversationnelle"
 created: "2026-08-22T04:44:37-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [ai-literacy, human-ai-collaboration]
 technology: [conversational-ai, generative-ai, intelligent-tutoring, llm, pedagogical-agent]
 confidence: medium
 translation_of: concepts/conversational-ai
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-11-28T03:30:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -55,6 +59,8 @@ L'IA conversationnelle (IAC) est le terme parapluie désignant les agents pilot�
 **Des chatbots aux agents tutoraux.** L'IAC a évolué, des chatbots à base de règles répondant à la FAQ vers des [[pedagogical-agent|agents]] axés sur l'[[intelligent-tutoring|tutorat]]. Le [[conversational-ai-tutors-framework|cadre des tuteurs d'IA conversationnelle]] soutient que des [[ai-technologies|Technologies de l'IA]] éprouvées de type STI ([[knowledge-tracing|traçage des connaissances]], détection des affects, [[student-modeling|modélisation de l'apprenant]]) devraient ancrer les tuteurs génératifs tandis que l'[[generative-ai|l'IA générative]] fournit un dialogue flexible. Les recherches sur le fait de [[measuring-llm-tutors-teach-vs-solve|savoir si les tuteurs à base de LLM enseignent ou résolvent]] et sur l'[[stanford-evidence-base-ai-k12-2026|IA spécifique au tutorat par rapport à l'IA générale]] montrent que des [[guardrails|les garde-fous]] conçus pédagogiquement importent : les chatbots généralistes bruts peuvent court-circuiter le raisonnement tandis que les tuteurs structurés préservent les [[desirable-difficulties|difficultés]].
 
 À travers les études sur l'apprentissage par problèmes et par projets, les chatbots généralistes produisaient un effet groupé plus important que les systèmes personnalisés en plateformes de cours ou en patients virtuels (g = 0.970 contre 0.455), si bien que le mode de diffusion pourrait compter davantage que la conception sur mesure ([[chen-pbl-pjbl-genai-meta-analysis-2026|Chen et coll. (2026)]]).
+
+L'ordre inverse apparaît lorsque le système sur mesure est adapté au [[curriculum-design|programme]] plutôt qu'hébergé sur une plateforme. Dans un [[rct|essai contrôlé randomisé]] préenregistré en Flandre auprès de 2 440 élèves du secondaire, un chatbot généraliste produisait des résultats d'apprentissage indiscernables de l'enseignement traditionnel (−0.004 ET). Un chatbot conçu pour le module spécifique de littératie financière les augmentait de 0.126 ET, et la différence passait par l'achèvement : l'outil sur mesure relevait l'achèvement du module de 13.2 points de pourcentage contre une base de 23.8%, et l'outil générique ne le faisait pas ([[polanco-dewitte-curriculum-tailoring-premium-2025|Polanco-Jiménez & De Witte, 2025]]). Seuls 25.3% de l'échantillon randomisé ont fourni des données post-test complètes, si bien que l'estimation dépend du traitement réservé à ces scores manquants. Les deux résultats sont compatibles : une [[meta-analysis-systematic-review|méta-analyse]] regroupée estime l'effet moyen du type d'outil, tandis que cet essai mesure le rendement d'une conception adossée à un programme précis — et seule l'offre sur mesure recrutait les étudiants qui se seraient autrement arrêtés.
 
 Les [[benchmark|repères de référence]] peuvent surestimer la mesure dans laquelle l'étayage est effectivement mobilisé : sur 9,490 conversations réparties dans neuf jeux de données, les étudiants, dans des déploiements réels, contournaient le cadrage pédagogique du chatbot à peu de coût relationnel pour orienter l'interaction vers leurs propres objectifs — un mouvement instrumental de [[help-seeking|recherche d'aide]] plutôt qu'un désengagement ([[rethinking-scaffolding-llm-tutors|Neagu et al. (2026)]]).
 

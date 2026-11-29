@@ -1,17 +1,21 @@
 ---
 title: "Confiance"
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, human-ai-collaboration]
 technology: [educational-robotics, intelligent-tutoring]
 ethics: [trust]
 confidence: high
 translation_of: concepts/trust
-source_updated: "2026-11-17T09:26:00-05:00"
+source_updated: "2026-11-24T10:45:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -50,6 +54,8 @@ La confiance est aussi une victime mesurée, et pas seulement un principe. Dans 
 ## La confiance dans les systèmes d'IA
 
 La [[research-methods-aied|recherche]] examine dans quelles conditions les apprenants accordent une confiance appropriée aux recommandations produites par l'IA. Les [[ai-fallibility-warning-help-seeking|avertissements sur la faillibilité de l'IA]] peuvent améliorer la calibration : une simple intervention de transparence indiquant aux étudiants qu'un tuteur IA peut se tromper a accru la [[help-seeking|recherche d'aide]] dans un système de tutorat intelligent en mathématiques, ce qui suggère que l'honnêteté sur les limites favorise plutôt qu'elle ne mine la dépendance appropriée. La [[calibrating-trustworthiness-llm-education-2026|co-conception de métriques de fiabilité]] avec des ingénieurs de l'apprentissage montre que la confiance se construit le mieux sur des critères observables et convenus que sur une capacité supposée. Les études sur la [[fouad-bentley-trust-utility-gap-physics-2026|physique]] et sur la [[t2i-competence-paradox-2026|génération d'images]] révèlent un *écart confiance-utilité* persistant — les utilisateurs doivent peser la compétence apparente d'un outil contre sa fiabilité réelle dans une tâche donnée. Chez les plus jeunes utilisateurs, [[vahedian-children-attitudes-ai-chatbot-2026|Vahedian Movahed & Martin (2025)]] ont constaté que 52 % des enfants (de 6 à 14 ans) faisaient généralement confiance à un agent conversationnel adapté à leur âge et que 35 % lui faisaient confiance comme à un enseignant ou à un ami, environ un tiers étant disposés à se confier à lui ; les enfants ont aussi activement testé sa crédibilité par des questions dont ils connaissaient la réponse, et la confiance ne montrait aucune différence statistiquement significative selon le niveau scolaire — ce qui illustre comment une confiance précoce peut se former en amont de toute évaluation critique.
+
+**La confiance relationnelle peut dépasser ce qu'un système peut rendre.** [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] soutient que l'empathie simulée prise pour un soin disponible sur demande est le risque de chatbot le plus grave, parce que les utilisateurs se confient à une interface incapable de réciprocité. Des entretiens avec des utilisateurs fréquents décrivent une brusquerie lorsque les systèmes de sécurité interviennent, y compris un rejet par les garde-fous aux moments qui comptaient le plus.
 
 La transparence sur *ce qu'un système est* — et pas seulement sur ce qu'il peut faire — façonne également la calibration : le prototype d'accompagnement Amico rendait explicites son identité et ses limites, et son pilote Italie-Chine a montré que les apprenants le reconnaissaient comme un outil de soutien borné plutôt que comme un tuteur autonome ou un substitut relationnel, évitant ainsi la sur-confiance anthropomorphique ([[ai-pedagogical-accompaniment-amico|Benedetti (2026)]]).
 

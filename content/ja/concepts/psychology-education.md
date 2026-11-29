@@ -1,7 +1,7 @@
 ---
 title: "心理学教育"
 created: "2026-11-19T04:10:00-05:00"
-updated: "2026-11-19T04:10:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [student-ai-interaction]
@@ -11,10 +11,14 @@ level: [higher ed, graduate]
 confidence: medium
 audience: [instructors, curriculum designers, faculty developers]
 translation_of: concepts/psychology-education
-source_updated: "2026-11-24T18:20:00-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: qwen/qwen4-max:free
     role: translation
     date: "2026-11-19"
@@ -56,7 +60,7 @@ connected_resources: [integrating-generative-ai-in-psychology-courses]
 
 統計が3つ目であり、最も証拠のしっかりした介入である。[[ai-tutor-statistical-programming-adoption-2026|Préauら]]は、Tübingenの心理学部生向けの1学期にわたるRプログラミング科目の中で、専用設計の「R-Tutor」を導入した。事前登録された[[longitudinal-research|縦断的デザイン]]であり、チューターには答えるのではなく導くようプロンプトが与えられていた。
 
-一冊の編集論集が、研究ごとではなく科目ごとに同じ問いを扱う。[[integrating-generative-ai-in-psychology-courses|心理学の授業に生成AIを統合する]]は、Society for the Teaching of Psychology の二十一の報告を収め、教員がこれから担当する科目に沿って編成している。基礎と横断、臨床とカウンセリング、そして統計を含む研究方法である。各章は研究ではなく実践者の報告で、証拠の質は一様ではない。だが、ここにある実験的研究文献が提供できないもの、すなわち特定の教室で実際に運用されたデザインを、この論集は提供する。三つの方針が各章に繰り返し現れる。学生がツールを判断する手がかりを持つようにアクセスを段階化すること、検証を求めてそれを可視化すること、そしてツールを使わない場面についての教員の判断を、本来の成果として扱うことである。
+一冊の編集論集が、研究ごとではなく科目ごとに同じ問いを扱う。[[integrating-generative-ai-in-psychology-courses|心理学の授業に生成AIを統合する]]は、Society for the Teaching of Psychology の二十一の報告を収め、教員がこれから担当する科目に沿って編成している。基礎と横断、臨床とカウンセリング、そして統計を含む[[research-methods-aied|研究方法]]である。各章は研究ではなく実践者の報告で、証拠の質は一様ではない。だが、ここにある実験的研究文献が提供できないもの、すなわち特定の教室で実際に運用されたデザインを、この論集は提供する。三つの方針が各章に繰り返し現れる。学生がツールを判断する手がかりを持つようにアクセスを段階化すること、検証を求めてそれを可視化すること、そしてツールを使わない場面についての教員の判断を、本来の成果として扱うことである。
 
 ## 臨床・カウンセリング訓練
 
@@ -83,6 +87,8 @@ connected_resources: [integrating-generative-ai-in-psychology-courses]
 教育におけるAIの研究は、それよりもずっと以前に構築された少数の心理学理論の上で動いている。それらを名指すことは重要である。それぞれが、ツールが役に立つかどうかについて異なる予測をするからである。
 
 [[cognitive-offloading|認知的オフローディング]]は、努力を取り除くツールは学習もともに取り除くと言う。[[productive-failure|生産的失敗]]は、答えの前の苦労こそが指導の生じる場であると言う。[[scaffolding|スキャフォールディング]]は、支援は単に与えるのではなく、計画して与え、引き揚げなければならないと言う。ある研究はこれら3つすべてを引用しながら、そのどれをも満たさないツールを設計することができる。だからこそ理論は序論ではなく方法の節に属するのである。
+
+さらに三つが、個人と集団を視野に入れる。[[mindset|マインドセット]]は能力が固定的に扱われるかどうかを問い、[[belonging|所属感]]は学生が成員として数えられるかどうかを問い、[[theory-of-planned-behavior|計画的行動理論]]は表明された意図が行動になるかどうかを問う。それぞれが異なる失敗を説明する——諦める学生、退いていく学生、正しいことを言いながら別のことをする学生——そしてそのいずれもツールの性質ではない。
 
 ここで最も頻出する枠組みは個人認知系のものである:[[self-regulated-learning|自己調整学習]]と[[metacognition|メタ認知]]、自己効力感、動機づけについては[[self-determination-theory|自己決定理論]]、そして[[feedback|フィードバック]]はその[[feedback-literacy|リテラシー]]という変種を通じて。前節の研究はこのパターンの典型である:それぞれがこの系列から構成概念を1つ取り出し、それをメカニズムとして測定し、経路がどちら向きに走っているかを報告する。Akkurtは例外であり、より興味深い例である:訓練生が命題を習得するのではなく実践をリハーサルする、[[situated-learning|状況的]]なデザインである。
 

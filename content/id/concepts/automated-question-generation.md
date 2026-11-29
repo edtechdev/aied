@@ -8,12 +8,16 @@ assessment: [assessment, automated-assessment, automated-question-generation, ed
 page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
-updated: "2026-11-08T11:03:58-05:00"
+updated: "2026-11-29T13:19:19-05:00"
 translation_of: "concepts/automated-question-generation"
-source_updated: "2026-11-24T09:30:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -54,6 +58,7 @@ Penelitian basis pengetahuan ini menggambarkan beberapa pendekatan:
 - **Sistem berbasis RAG dengan manusia dalam loop:** [[code-gen|CODE-GEN]] menggabungkan [[rag|retrieval-augmented generation]] dengan tinjauan [[human-in-the-loop-ai|manusia dalam loop]] untuk menghasilkan [[automated-assessment|penilaian pilihan ganda]].
 - **Pipeline transkrip-ke-butir:** [[cassano-llm-mcq-video-transcripts-2026|Cassano et al. (2026)]] memsegmentasi transkrip video menurut topik, mengekstrak dan mengklasifikasikan konsep sebagai Esensial, Pendukung, atau Organisasional, serta menghasilkan satu soal pilihan ganda per konsep esensial dengan GPT-4o. Prompt itu menyematkan daftar periksa Item-Writing Flaws, menjadikannya kendala generasi alih-alih filter yang diterapkan setelahnya.
 - **[[benchmark|Tolok ukur]] dan evaluasi:** [[nsmq-riddles-science-math-benchmark|NSMQ Riddles]] menyediakan tolok ukur teka-teki ilmiah/matematis untuk mengevaluasi sistem pembuatan soal dan penalaran.
+- **Dikondisikan pada kiriman individual:** [[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam, Datta dan Chowdhury (2026)]] menghasilkan butir dari tugas milik satu siswa alih-alih dari topik, buku teks, atau bank butir, dengan tingkat Bloom sebagai kendala pengurutan dan gerbang tinjauan dosen sebelum pertanyaan diajukan. Jangkar spesifik-siswa inilah yang memisahkannya dari [[knowledge-tracing|penelusuran pengetahuan]] dan pendekatan terikat miskonsepsi: butir terikat pada karya yang benar-benar dihasilkan siswa. Kualitas butir adalah klaim terpisah, dan studi ini tidak mengujinya.
 
 ## Validasi dan kualitas
 
@@ -74,6 +79,7 @@ Penilaian jarang diberikan - 3.31 jempol ke atas dan 2.00 jempol ke bawah per 1,
 
 - **Rubrik penulisan butir [[rubrics|lulus]] sebelum keselarasan.** Dua puluh tujuh butir kimia hasil GPT-4 memenuhi 87.71% dari 22 kriteria penulisan butir biner secara rata-rata, tetapi hanya 33.33% yang mengurangi bahasa spesialisasi dan 48.15% yang menyeimbangkan panjang opsi, dan keselarasan tingkat kompetensi mencapai kesepakatan eksak 25.93% terhadap kesulitan tersirat Rasch ([[rodemer-ai-generated-mcq-chemistry-assessment-2026|Rodemer et al. (2026)]]). Pemeriksaan yang penting adalah kesulitan empiris, bukan daftar periksa.
 - **Pelabelan otomatis tingkat kognitif tidak beralih ke butir yang dihasilkan.** Pengklasifikasi taksonomi Bloom yang dilatih pada bank butir terkurasi runtuh pada soal yang dihasilkan AI — F1 makro dari 0.88 dalam distribusi menjadi 0.48 dan 0.20 di luarnya — karena butir yang dihasilkan rata-rata jauh lebih banyak kata (18.2 versus 9.3) dan hanya berbagi median 10.5% kata kerja pemicu Bloom dengan korpus terkurasi, berbanding 35.1% untuk kumpulan yang lebih dekat; pelatihan ulang pada data berlabel di luar distribusi merupakan keuntungan tunggal terbesar, pada ambang sekitar N > 1,000 sampel berlabel ([[bloom-classifier-ai-assisted-questions-2026|Castanares et al., 2026]]).
+- Gemini-2.5-flash menghasilkan 1.260 distraktor semantik untuk 315 soal Parsons data-science Python, dan 750 (59,52%) lolos setiap pemeriksaan penyertaan: sedikit lebih dari setengahnya berhasil dikompilasi, sementara 90,78% dari yang berhasil dikompilasi juga mengubah keluaran program ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]).
 
 ## Peran dalam pembelajaran adaptif dan personal
 

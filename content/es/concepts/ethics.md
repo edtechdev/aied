@@ -1,7 +1,7 @@
 ---
 title: Ética
 created: "2026-09-25T03:54:01-04:00"
-updated: "2026-11-28T10:30:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, institutional-ai-policy]
 type: concept
 foundations: [academic-integrity, ai-literacy]
@@ -9,10 +9,14 @@ ethics: [bias-mitigation, equity-in-ai-education, privacy, pedagogical-safety]
 confidence: high
 institutions: [governance, regulation]
 translation_of: concepts/ethics
-source_updated: "2026-11-24T08:38:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -53,6 +57,7 @@ La ética es la columna vertebral normativa de la IA en la educación: cada herr
 [[gillette-partnership-ethics-genai-higher-education-2026|Gillette et al. (2026)]] sostienen, a partir de datos suecos de encuesta y de grupos de discusión, que las instituciones deberían decidir las cuestiones de IA generativa mediante una ética de la colaboración y no desde un marco de trampa, apoyándose en la interdependencia mutua, el respeto a la diversidad, la inclusividad, la rendición de cuentas y el compromiso con la [[sustainability|sostenibilidad]] de Carolyn Merchant: el 31% de las personas participantes planteó la ética de forma espontánea, y la mayoría quería orientaciones institucionales más claras de las que tenía.
 
 ## Dimensiones éticas centrales
+
 - **La ética como algo productivo, y no solo restrictivo.** [[learning-analytics-genai-learning-design|Rienties, Divjak y Law (2026)]] concluyen que la idoneidad ética y la confiabilidad son constitutivas de la calidad educativa: la idoneidad ética predice el equilibrio técnico-artístico en el trabajo creativo, de modo que la ética es una variable de diseño y no una etapa final de cumplimiento.
 
 - **Justicia y sesgo:** la investigación sobre la [[bias-mitigation|mitigación de sesgos]] y la [[equity-in-ai-education|equidad en la IA educativa]] aborda si los sistemas de IA tratan con justicia a todo el estudiantado. Los estudios sobre el [[ai-scoring-language-bias-physics|sesgo lingüístico]] y la [[bias-mitigation|mitigación de sesgos]] documentan desigualdades del mundo real, y la [[marked-pedagogies-linguistic-bias-writing-feedback|investigación sobre la retroalimentación en la escritura]] muestra que personalizar la [[ai-feedback-quality|retroalimentación con IA]] con atributos del estudiantado puede convertirse en sí mismo en un vector de sesgo.
@@ -76,6 +81,7 @@ El uso ético de la IA no es solo una cuestión de principios, sino de cómo las
 - **Los marcos normativos no son intercambiables.** Entre 151 estudiantes de grado españoles, la equidad moral era una condición necesaria para la intención de usar LLM en la preparación de exámenes (d = 0,338) pero no un predictor suficiente, mientras que los juicios consecuencialistas (β = 0,350) y deontológicos (β = 0,329) sí lo eran: el estudiantado aplica varios marcos normativos ([[ethical-conditions-llm-exam-preparation-2026|Pérez-Portabella et al. (2026)]]).
 - **Una estructura multidimensional compartida.** Los seis temas de [[bilgic-sever-ethical-dimensions-ai-higher-ed-2026|Bilgiç y Sever]], que abarcan la ética de los datos, la ética de los algoritmos y la ética pedagógica, forman una cadena causal interconectada que va de los principios fundamentales (transparencia, rendición de cuentas, justicia, autonomía) a los resultados conductuales, lo que subraya que el uso responsable de la IA depende tanto de hojas de ruta institucionales claras como de la conciencia individual.
 - **La prominencia ética crece con el nivel educativo.** [[licardo-students-ethical-challenges-genai-2026|Licardo y Šindić (2026)]] encuestaron a 1.299 estudiantes eslovenos de primaria, secundaria y educación superior y encontraron que la importancia percibida de los desafíos éticos de la IA generativa aumentaba de forma monótona con el nivel. El conocimiento autodeclarado de IA y la familiaridad no añadieron nada detectable, así que el eje del nivel, y no el conocimiento previo, organizaba la preocupación ética.
+- Las preguntas éticas crecieron con la confianza en lugar de bloquearla, ya que la autoría y la rendición de cuentas se volvieron más acuciantes para el profesorado en formación que había llegado a depender del modelo. El estudio lee esa incomodidad como un juicio ético en desarrollo, de modo que la creciente incertidumbre sobre quién diseñó qué marca una etapa de la asociación y no una resistencia a la adopción ([[chimwayange-teacher-genai-partnership-design-technology-2026|Chimwayange, 2026]]).
 
 ## De los principios a la gobernanza institucional
 

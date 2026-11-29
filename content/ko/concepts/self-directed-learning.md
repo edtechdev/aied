@@ -2,7 +2,7 @@
 connected_resources: [matt-pocock-skills]
 title: 자기주도 학습
 created: "2026-08-20T06:35:00-04:00"
-updated: "2026-11-07T23:52:37-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 foundations: [agency]
 pedagogy: [lifelong-learning, motivation, self-efficacy, self-regulated-learning]
@@ -10,10 +10,14 @@ technology: [generative-ai]
 level: [higher ed, adult learning]
 confidence: high
 translation_of: concepts/self-directed-learning
-source_updated: "2026-11-06T09:20:00-05:00"
+source_updated: "2026-11-24T10:25:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -45,10 +49,13 @@ connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoug
 
 - **AI는 SDL을 지원할 수 있습니다.** [[ai-lifelong-learning-policy|AI와 평생 학습]]과 [[self-directed-growth-generative-ai-learning-analytics|GenAI와 학습 분석을 통한 자기주도적 성장]]은 AI 도구가 독립적 탐구를 [[scaffolding|비계처럼 떠받치고]], 요청에 따른 자원을 제공하며, 학습 경로를 개인화하여 학습자의 자율성을 강화할 수 있다는 것을 보여 줍니다. 생성형 AI의 교육적 결과에 관한 [[genai-educational-outcomes-meta-analysis|메타분석적 근거]]와 [[conversational-ai-informal-learning|비형식 학습에서의 대화형 AI]]는 AI가 학습자가 주도하는 자원으로 쓰일 때 긍정적 잠재력이 있음을 시사합니다.
 - **학습자는 신탁이 아니라 생각하는 동료를 원합니다.** 면접한 성인 학습자들은 AI가 답을 공급하기보다 성찰을 촉진하고 검증하기를, 그리고 [[recommender-systems-and-learning-paths|학습 경로]]를 규정하기보다 스스로 통제할 수 있게 두기를 원했습니다([[kim-ai-andragogy-2026|Kim et al. (2026)]]).
-
 - **목표 선택을 위임하는 것은 그것을 지원하는 것과 다릅니다.** 이 페이지는 목표를 세우는 일을 학습자의 핵심 행위로 다루며, 벤치마크 근거는 모형이 그것을 다르게 한다고 말합니다. 인간 175명과 비교해 GPT-5, Claude Sonnet 4.5, Qwen3 32B는 이전 목표를 시행의 0.93, 0.93, 0.94에서 다시 선택했으며, 사람은 0.54 ± 0.18이었습니다. 목표 엔트로피는 0.12에서 0.20인 반면 사람은 1.67 ± 0.14였고, 사고 연쇄와 페르소나 프롬프트는 격차를 좁히지 못했습니다. 다음에 무엇을 배울지 제안하는 시스템은 그것이 대신하는 학습자보다 더 좁은 탐색을 재현합니다([[llm-goal-selection-self-directed-learning-2026|Molinaro 등, 2026]]).
 
 - **무분별한 사용은 SDL을 약화시킵니다.** [[genai-thoughtless-use-self-directed-learning-2026|Zhao & Gu (2026)]]는 **GenAI의 무분별한 사용** — AI 산출물을 비판적 평가 없이 받아들이는 것 — 이 학부생의 SDL에 직접적으로, 그리고 [[self-efficacy|자기효능감]]과 [[motivation|동기]]의 잠식을 통해서도 유의미한 해를 끼친다는 것을 보여 줍니다(모형이 SDL 분산의 75.3%를 설명했습니다. TUGA β = −0.42). 동기에 대한 부정적 효과는 남학생에게서, 자기효능감에 대한 부정적 효과는 여학생에게서 더 강했습니다. 이것은 지식베이스에 기록된 더 넓은 [[cognitive-offloading|과의존]] 위험과 연결됩니다.
+
+- **무분별한 사용은 SDL을 약화시킵니다.** [[genai-thoughtless-use-self-directed-learning-2026|Zhao & Gu (2026)]]는 **GenAI의 무분별한 사용** — AI 산출물을 비판적 평가 없이 받아들이는 것 — 이 학부생의 SDL에 직접적으로, 그리고 [[self-efficacy|자기효능감]]과 [[motivation|동기]]의 잠식을 통해서도 유의미한 해를 끼친다는 것을 보여 줍니다(모형이 SDL 분산의 75.3%를 설명했습니다. TUGA β = −0.42). 동기에 대한 부정적 효과는 남학생에게서, 자기효능감에 대한 부정적 효과는 여학생에게서 더 강했습니다. 이것은 지식베이스에 기록된 더 넓은 [[cognitive-offloading|과의존]] 위험과 연결됩니다.
+
+- **범용 도구는 자기주도적 학습 보조 수단으로 쓰입니다.** 저소득 및 중간소득 국가 전반의 [[medical-education|의학 및 보건 전문직 교육]]에서 AI를 다룬 범위 검토에서, 중하위 및 중상위 소득 국가의 학습자들은 자기주도 학습, 사례 시나리오 분석, 문항 생성, 언어 과제, 교육적 의사소통에 ChatGPT, Google Bard, Perplexity를 사용했습니다([[ma-ai-medical-education-lmic-2026|Ma et al. (2026)]]). 저소득 국가의 학습자들은 과제, 시험 준비, 학술 글쓰기를 위해 Snapchat AI 같은 접근 가능한 대화형 도구를 찾았습니다.
 
 - **대규모에서의 무지도 사용.** 독일 중등학교 136곳의 학생 4,062명을 대상으로 한 연구에서 과제 완수형과 학습 지향형 GenAI 사용은 한 학년 동안 모두 늘었고(d = 0.35와 0.33), 도구를 전혀 쓰지 않은 학생은 5%뿐이었습니다. 낮은 사전 성취는 여섯 교과 모두에서 이후의 더 많은 사용을 예측했지만, 어느 형태의 사용도 이후 성취를 예측하지 못했습니다([[scherer-self-directed-genai-use-secondary-2026|Scherer 등(2026)]]).
 
@@ -70,7 +77,7 @@ SDL이 학습자가 주도하는 방향을 강조하기 때문에, 그것을 보
 - 자기주도를 구성하는 결정들, 즉 무엇을 배울지, 진전을 어떻게 판단할지, 언제 방향을 바꿀지를 AI가 대신할 수 있는 경우에도 보호하십시오. 그 결정을 위임하면 연습이 사라집니다.
 - 사용과 함께 평가를 가르치십시오. 산출물을 사고 없이 받아들이는 것이 생성형 AI가 SDL을 훼손하는 문서화된 기제이기 때문입니다.
 
-**개발자를 위하여**
+**"AI를 쓰지 않는 것은 접근성의 부족을 뜻한다."** AI를 사용하지 않는 학생들이 밝히는 이유는 흔히 접근 장벽이 아니라 스스로 그 일을 해 보고자 하는 긍정적인 교육적 선택입니다. 미사용을 결핍으로 읽는 것은 [[student-experience|학생 경험]] 근거에서 이성적인 입장을 잘못 기술하는 일입니다.
 
 - 학습자의 결정을 기본값으로 정해 두지 말고 보이게 하고 수정 가능하게 만드십시오. 늘 방향을 제공하는 시스템은 길러지고 있는 역량 대신 방향을 제공합니다.
 - 학습자가 자신의 목표와 근거를 진술하는 성찰 지점을 설계에 넣으십시오. 그래야 방향이 학습자에게 남습니다.

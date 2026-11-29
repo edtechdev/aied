@@ -1,7 +1,7 @@
 ---
 title: التقييم الشفهي
 created: "2026-10-12T15:40:00-04:00"
-updated: "2026-11-22T16:05:00-05:00"
+updated: "2026-11-29T12:46:38-05:00"
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale]
 type: concept
 foundations: [academic-integrity, critical-thinking]
@@ -14,6 +14,10 @@ level: [higher ed]
 confidence: medium
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: drafting
     date: "2026-09-23"
@@ -31,7 +35,7 @@ ai_assist:
     date: "2026-11-22"
     agent: hermes-agent
 translation_of: concepts/oral-assessment
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 connected_concepts: [pedagogical-patterns, assessment, authentic-assessment, assessment-validity, academic-integrity, automated-assessment, ai-detection, speech-and-voice-technologies, multimodal, anxiety-and-stress, feedback, higher-ed]
 connected_articles: [ai-second-language-listening-speaking-assessment-2025, corbin-ai-glasses-wearable-ai-assessment-2026, fenton-oral-exams-ai-authentic-assessment-2025, asynchronous-oral-assessment-2026, ai-supported-oral-assessment-tvet-2026, aivaluate-anxiety-assessment-2026, code-review-genai-cs1, multimodal-embodied-cognition-oral-explanations-2026, socratic-tests-conversational-assessment, tool-invariant-framework-agentic-ai, ai-standardized-patient-scaffolding-medical-2026, pgr-students-genai-uses-qualitative-2026, computing-assessment-genai-workshop-report-2026, assessment-feedback-trilemma-model-2026, onodipe-enhance-not-replace-ai-classroom-2026, deng-certification-consultation-university-teaching-2026, webb-davies-voice-first-written-assessment-2026, challen-conversational-assessment-chat-exams-2026]
@@ -75,11 +79,15 @@ connected_resources: [code-viva]
 
 **الذكاء الاصطناعي كسناد لوجستي للشفهي المباشر الخاضع للمراقبة البشرية.** يحافظ ترتيب ثالث على المعلّم بوصفه ممتحنًا ويستخدم الذكاء الاصطناعي لجعل التدرّب الثنائي ممكنًا. في [[onodipe-enhance-not-replace-ai-classroom-2026|صفوف الإحصاء لأونوديبي وآخرين (2025)]]، لم يكن بوسع المقابلات المباشرة الثنائية عبر Zoom أن تبلغ كل طالب ضمن المهلة الزمنية، فعمل الطلاب في أزواج داخل غرف فرعية بموجّه ChatGPT منظَّم يغطي أنواع الأسئلة التي سيطرحها الامتحان، بينما كان المعلّم يتنقّل بين الغرف ليمستر الاستدلال. وتُبلّغ الورقة عن اللوجستيات وعن تخفيف عبء المعلّم لكن لا عن مقارنة نتائج، فهي تصميم ينبغي اختباره لا دليل على أن التدرّب بوساطة الذكاء الاصطناعي يحفظ ما يُصدّقه الشفهي. وموضع اهتمامها أنها تستهدف قيد الجدولة وساعات التلامس الذي يذكره Fenton دون أتمتة التقديم أو التصحيح.
 
+وصيغة تدريبية تنتمي إلى هذا الجرد: في AIView، خاض 31 طالبًا في الحوسبة جلسة مقابلة تقنية مدتها 30 دقيقة مع ممتحن متعدد الوكلاء ينطق أسئلته ويحوّل أجوبتهم إلى نص، ثم سُجّلت المحاولة على سلّم تقدير. ومن بين 14 لديهم خبرة مقابلات سابقة، كان القلق أثناء التدريب أدنى من قلق المقابلة الذي تذكّروه (M = 2.26 مقابل M = 4.10، d = 1.98) بينما بقي الجهد الذهني عند 2.90، فالصيغة أزالت التهديد لا العمل ([[fernando-multi-agent-scaffolding-articulation-gap-2026|Fernando, 2026]]).
+
 **الدليل الشفهي كدفاع لا كامتحان.** فيُقرن [[tool-invariant-framework-agentic-ai|إطار تقييم ثابت تجاه الأداة]] اختبارات داخلية خالية من الذكاء الاصطناعي بدفاعات شفهية من عشر دقائق عن أعمالٍ معانة بالذكاء الاصطناعي ومجرّدة من التعليقات، تُصحَّح على فهم الشيفرة، وفهم المنهج، والمصطلحات، والتفسير، والتحقّق، مع اشتراط التحقّق للنجاح أيًّا كان المجموع. والتصميم مُجادَل به لا مُتحقَّق منه؛ وحسابه الورقي نفسه لخمسة عشر طالبًا ساعتان ونصف من ساعات التلامس لكل مهمة، ونحو ثماني وعشرين ساعة تلامس للفصل الدراسي عبر إحدى عشرة مهمة مدفوعة.
 
 **المعاينة المسحوبة لا التغطية الكاملة.** يقترح Deng (2026) فحص سحب عشوائي من عمل الطالب نفسه وجهًا لوجه، تحت أربعة شروط مصداقية: أكثر من مستكشِفٍ واحد، وجلسات مسجّلة قابلة للتدقيق، ومسار استئناف، ومستشار ليس هو المُصدِّق ([[deng-certification-consultation-university-teaching-2026|Deng, 2026]]). والتصميم مُجادَل به لا مُختبَر، لكنه يلاقي حائط ساعات التلامس بالمعاينة لا بفحص كل شيء.
 
 تحدّد صيغة التفاعل ما تستطيع مهمة تحدّث بوساطة الذكاء الاصطناعي أن تصدّقه. فمهام الحوار في اختبار Duolingo للغة الإنجليزية، 713 منها في التجربة التجريبية، اقتضت اختيار إجابة لا حديثًا تفاعليًا، وهو ما يرى المراجعان أنه يخالف بين الطلب المعرفي للمهمة والبناء الذي يدّعي الاختبار قياسه ([[ai-second-language-listening-speaking-assessment-2025|Goh & Aryadoust (2025)]]).
+
+وكلفة التحضير التي تجعل الشفهي نادرًا ليست ثابتة. فقد ولّدت دراسة في علم التصميم عشرة أسئلة لكل طالب من تسليم ذلك الطالب نفسه، مرتبةً بحسب مستوى بلوم ومراجعةً من المحاضر قبل التقديم، على أساس 83 سجلًا وتجربة تجريبية على 15 طالبًا ([[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam وآخرون، 2026]]). والجدوى هي ما تُظهره التجربة التجريبية: فقد عُدّلت الأسئلة من المحاضر قبل استخدامها، ولا تُفيد الدراسة بأي تقدير مستقل لجودتها، فكلفة الصياغة تنخفض بينما تبقى جودة التقويم غير مختبرة.
 
 ## القلق والتحيّز ومن تُنقصه الصيغة
 

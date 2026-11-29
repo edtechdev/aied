@@ -1,7 +1,7 @@
 ---
 title: "Agent pédagogique"
 created: "2026-08-08T11:47:01-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 connected_faqs: [ai-agents-support-students-instructors]
 type: concept
 pedagogy: [scaffolding, student-ai-interaction]
@@ -11,10 +11,14 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/pedagogical-agent
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-11-27T10:10:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -48,6 +52,7 @@ connected_articles: [wang-teacher-student-centered-agents-physics-2026, aclime-p
 ## Introduction
 
 Un agent pédagogique est un composant d'IA interactif au sein d'un système d'apprentissage qui engage les apprenants par le dialogue, des questions ou des invites pour soutenir les processus cognitifs et [[metacognition|métacognitifs]]. À la différence des [[visualization|tableaux de bord]] passifs ou de la rétroaction statique, les agents pédagogiques emploient des stratégies de tutorat fondées sur les preuves — comme solliciter l'auto-[[assessment|évaluation]] de l'apprenant avant de fournir une [[feedback|rétroaction]], ou [[scaffolding|étayer]] la [[problem-solving|résolution de problèmes]] par un dialogue socratique. Le parapluie couvre désormais tout, d'un [[intelligent-tutoring|tuteur intelligent]] conversationnel unique à des flottes d'[[agentic-ai|agents]] spécialisés par rôle qui font cours, mentorisent, animent la collaboration et orchestrent même la génération de cours, le tout ancré dans des décennies de [[research-methods-aied|recherche]] sur les systèmes de tutorat intelligent.
+- **Une incitation fondée sur des règles peut amorcer la régulation sans adaptation.** [[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts et al. (2026)]] ont testé un agent métacognitif de type magicien d'Oz (MAI) dont les règles par mots-clés incitaient 14 groupes d'enseignants en formation initiale. Les groupes ont initié une régulation après 55 % de ses 58 incitations, mais une adaptation stratégique partagée n'a suivi que dans 9 cas. Les incitations de type cognitif ont été jugées opportunes 82 % du temps, tandis que celles portant sur l'absence de perspective partagée ont été jugées pertinentes 52 % du temps et ont provoqué une attitude défensive.
 
 - **Un agent dont le rôle est la régulation plutôt que l'explication.** Chen et al. (2026) ont construit SSRLAgent pour diagnostiquer l'état de régulation partagée d'un groupe et relancer en conséquence, en maintenant constant un agent de soutien au contenu dans les deux conditions ([[chen-genai-team-moderator-cscl-shared-regulation-2026|Chen et al., 2026]]). Comme les deux bras disposaient d'un agent et d'une plateforme structurée, les gains s'attachent à l'[[adaptive-learning|adaptativité]] des relances de régulation plutôt qu'à la présence d'un agent conversationnel.
 
@@ -83,6 +88,10 @@ La surface de l'agent est un axe de conception distinct de sa pédagogie. [[ai-a
 - Lan et Chen (2026) proposent de scinder un agent conçu par un enseignant en cinq couches — conception pédagogique, interaction, capacité, orchestration et gouvernance — en associant chaque décision de l'enseignant au mécanisme qui l'exécute, et stipulent que toute révision revient à la couche concernée : le système d'exécution ne peut pas autoriser sa propre correction ([[lan-pedagogical-ai-agents-instructional-proxies-2026|Lan et Chen, 2026]]).
 
 - **Ce que remplit réellement un corpus d'agents :** sur 25 études d'agents génératifs dans l'éducation au développement durable, 44 attributions de rôle ont été codées — tuteur dialogique dans 16, co-concepteur pédagogique dans 12, générateur de scénarios dans 7 — et l'interlocuteur du dilemme, où le système entretient une délibération autour d'un conflit de valeurs, n'apparaît que dans une ([[gutierrez-genai-pedagogical-agent-esd-scoping-review-2026|Gutierrez et al., 2026]]).
+
+[[he-metateacher-lite-efl-agents-2026|He et al. (2026)]] rapportent une conception de compression sensible au domaine et de routage hybride qui a réduit un agent d'anglais langue étrangère de 2150 Mo à 420 Mo, avec une exactitude pédagogique mesurée de 83,1 %, mais les résultats étaient des métriques de système plutôt que des résultats d'apprenants.
+
+- **Le thème de l'innovation pédagogique et technologique est vaste mais pauvre en attribution.** Une revue de cadrage de 99 enregistrements sur la créativité et la génération de connaissances par LLM en consacre **23** à l'innovation pédagogique et technologique. Elle couvre les [[pedagogical-agent|agents pédagogiques]], les environnements de [[virtual-and-augmented-reality|réalité augmentée et virtuelle]], les [[simulation|plateformes de simulation]] et la conception pédagogique pilotée par l'IA ([[koirala-llm-creativity-knowledge-scoping-2026|Koirala et al. (2026)]]). Sa mise en garde touche directement la pratique évaluative : un composant de simulation ou de réalité virtuelle ne démontre pas en soi une contribution du LLM, et ce thème doit être lu séparément des résultats au niveau des apprenants. Le décompte décrit d'ailleurs le volume de publications plutôt que la force des preuves, car la revue n'a réalisé aucune appréciation critique.
 
 ## Orientations pratiques
 

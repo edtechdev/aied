@@ -1,7 +1,7 @@
 ---
 title: Regulación de la IA en educación
 created: "2026-09-28T18:22:10-04:00"
-updated: "2026-11-15T10:16:55-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [academic-integrity]
 ethics: [equity-in-ai-education, ethics, privacy, pedagogical-safety]
@@ -10,10 +10,14 @@ level: [higher ed]
 confidence: high
 institutions: [educational-policy-ai, governance]
 translation_of: concepts/regulation
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: translation
     date: "2026-09-28"
@@ -47,6 +51,7 @@ La regulación es la capa legal y de política de la [[governance|gobernanza]] d
 - **La ética como regulación:** los marcos de [[ethics|ética]] cumplen cada vez más funciones regulatorias: el [[ai-ethics-education-public-discourse|discurso público sobre la ética de la IA]] da forma a las expectativas de política, y la [[league-ethical-governance-student-data-2026|gobernanza ética de los datos del estudiantado]] muestra cómo los principios éticos se endurecen hasta convertirse en reglas vinculantes.
 - **Derecho de igualdad y de ajustes razonables:** las reglas de IA demasiado amplias pueden chocar con deberes legales. [[wright-transcription-not-generation-2026|Wright (2026)]] sostiene que las prohibiciones que excluyen la «[[generative-ai|IA generativa]]» sin distinguir la generación de contenido de la conversión de formato alcanzan a las herramientas de transcripción con IA y pueden activar el deber de ajuste razonable de la Equality Act 2010 del Reino Unido, la Americans with Disabilities Act de EE. UU. y la Disability Discrimination Act 1992 de Australia, lo que convierte la redacción de una prohibición en una cuestión regulatoria y no solo de integridad académica (véanse [[legal-issues-and-risks|cuestiones y riesgos legales]]). [[li-genai-assessment-language-equity-2026|Li (2026)]] extiende el mismo choque al origen lingüístico: las reglas de evaluación que no separan el apoyo lingüístico legítimo de la sustitución sustantiva imponen cargas de cumplimiento sesgadas por cohorte al estudiantado que usa el inglés como lengua adicional, y el marco diseñado para corregirlo se defiende mediante un razonamiento de discriminación indirecta más la expectativa del derecho administrativo de que quien decide pueda enunciar la regla aplicada, la evidencia en que se apoyó y por qué el resultado fue proporcionado: el estándar que aplica una impugnación en revisión a una decisión administrativa.
 - **Cumplimiento y rendición de cuentas:** la [[student-regulatory-awareness-genai|conciencia regulatoria del estudiantado]] examina si quienes aprenden conocen y siguen de verdad las reglas de IA, y los [[dot-framework-survey-2026|marcos de adopción tecnológica]] exploran cómo las preocupaciones regulatorias y éticas influyen en las decisiones de adopción.
+- **Regulación de la evaluación:** Ofqual (2024) sostiene que un sistema de IA que actúe como único calificador del trabajo del estudiantado no cumple su normativa, y el Reglamento de IA de la UE clasifica como de alto riesgo los sistemas que evalúan resultados de aprendizaje ([[kainth-classification-vs-generative-ai-grading-2026|Kainth, 2026]]). Kainth interpreta ambos como el establecimiento de una prueba de transparencia —ante expertos de la materia, con características relevantes para el constructo, repetibilidad y datos de entrenamiento especificables— que los clasificadores por pregunta superan y los calificadores generativos guiados por prompt no.
 
 ## La brecha de gobernanza
 

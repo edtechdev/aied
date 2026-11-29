@@ -1,7 +1,7 @@
 ---
 title: אנליטיקת למידה
 created: "2026-10-12T19:10:00-04:00"
-updated: "2026-11-23T12:45:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [knowledge-tracing, student-modeling, edtech-platform]
@@ -12,10 +12,14 @@ confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-analytics
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -76,6 +80,8 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 
 אנליטיקת למידה ממוסגרת קנונית כמחזור שמתחיל בפעילות הלומד המייצרת נתונים, המעובדים למדדים ולאינדיקטורים, שמתורגמים ל**התערבויות** — וההתערבות מוזנת בחזרה לפעילות הלומד כדי לסגור את הלולאה. שלב ההתערבות הוא מה שמבדיל אנליטיקה מניטור או חיזוי בלבד: בלעדיו, אנליטיקה מתארת ומסמנת אך אינה משנה למידה. מחזור זה הוא מסגרת הארגון להבנת המקום שבו כלי בינה מלאכותית (לוחות מחוונים, מחוללי משוב, ממליצים פרסקריפטיביים) יושבים בצינור ואיזה שלב הם מאוטמטים.
 
+שני סוכני קידוד שקיבלו את אותם נתוני קורס ושלושה מפרטים בנו כל אחד לוח מחוונים עובד, ושניהם הוסיפו עמודת סיכון — On Track, Monitor ו-At Risk — שאיש מהמפרטים לא ביקש. העמודה נוצרה בקוד שמיזג את ששת קבצי ה-CSV, ולכן היא קודמת לכל תרשים וביקורת ממשק לעולם אינה פוגשת את הכלל שקבע את הספים שלה ([[bakharia-hidden-inference-agentic-dashboards-2026|Bakharia, 2026]]).
+
 לוח מחוונים המיועד ללומד חזק רק כטווח ההגעה שלו: במחקר כתיבה של כיתה ט' בהונג קונג, מסווג הנחיות הגיע ל-macro F1 של 0.757, כשליש מ-46 התלמידים פתחו את שלושת לוחות המחוונים של שימוש ב-GenAI והבדלי הקבוצה בהעתקה ובהנחיה מוכוונת-למידה של [[prompt-engineering|הנחיה]] לא היו אמינים ([[learning-analytics-genai-secondary-writing-2026|Fong et al. (2026)]]).
 
 אנליטיקה יכולה לבקר את המטלה לפני שהתלמיד נפגש איתה. בארבע קבוצות מיקוד עם 26 סטודנטים ל-STEM, השימושיות הנתפסת של לוח דיון עקבה אחר הדרישה הקוגניטיבית של ההנחיה ולא אחר הפלטפורמה, ולכן תגובת העיצוב היא לוח מחוונים למרצה שמסווג הנחיה טיוטה ומציע תיקונים ([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner and Nugent, 2026]]). לגילוי יש את הכשל המאיר-כאילו: התאמת יותר מ-5,000 הנחיות מול מאגר של 572 שאלות עברה את סף הדמיון 75 ב-121 מקרים, וביקורת יד אישרה 74 כמחפשי-פתרון, ולכן העתקה מילולית הייתה גלויה והפרפרזה לא ([[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski, Barry and Dosse, 2026]]).
@@ -101,6 +107,8 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 שורה משלימה מכוונת אל *הפרשנות* של האנליטיקה עצמה. [[factria-responsible-institutional-analytics-2026|Marques et al. (2026)]] מסגרת FACTRIA מארגנת את גורמי ההטיה שמאחורי אינדיקטור — צינור, מוסד, קורס ודמוגרפיה — וצ'טבוט עם הנחיית רפלקציה העלה את תת-הגורמים ש-11 בעלי עניין שקללו כל מקרה מ-1.41 ל-3.45 (d = 2.15), והזיזם מקריאות ישירות לקריאות מותנות.
 
 - **עקיבה שנאספה למשוב ועקיבה שנאספה לציון הן התנהגויות שונות:** ברגע שלומדים יודעים שרשומה עשויה להיבדק, הם מנהלים את מה שהיא מראה, ולכן היומן מודד את הצגת הלמידה בדיוק כמו הלמידה ([[nakamura-observability-authenticity-paradox-stem-assessment-2026|Nakamura, 2026]]).
+
+[[lluch-learning-analytics-self-regulation-2026|Lluch Molins ו-Lindín Soriano (2026)]] מצאו שסטודנטים ציפו שאנשי הצוות והמוסדות יפעלו על אנליטיקה של סיכון יותר משציפו להשתמש במידע הזה בעצמם לצורך החלטותיהם, מה שמצביע על פער ציפיות באנליטיקה המוצגת כתמיכה ברגולציה עצמית.
 
 ## שיטות וניתוח רשתות
 

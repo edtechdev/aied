@@ -2,7 +2,7 @@
 connected_resources: [master-instructional-design]
 title: 직장 학습
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-08T00:14:58-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 technology: [generative-ai, llm, simulation]
@@ -11,10 +11,14 @@ audience: [instructors, administrators, learners]
 level: [adult learning, higher ed]
 confidence: high
 translation_of: concepts/professional-training
-source_updated: "2026-11-19T09:45:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -54,7 +58,7 @@ connected_articles: [muller-role-prompted-gpt-empathetic-communication-2026, ism
 화학 교사 105명을 대상으로 한 6주 AI 지원 프로그램은 도구 유창성이 아니라 전문성의 연구 측면을 겨냥했습니다. 연구 역량은 사회정서적 점검(r = .664, p < .01) 및 AI 사용 준비도(r = .622, p < .01)와 상관했습니다. 측정된 모든 차원이 사전 검사에서 사후 검사로 향상되었고, Cohen's dz는 0.47에서 0.63 사이였습니다. 교사들의 진술은 AI를 정보 검색 도구로 보는 것에서 자신의 판단에 종속된 비계 도구로 보는 쪽으로 옮아갔습니다. 설계는 단일 집단을 두 번 측정한 것이므로, 그 향상이 시간이나 새로움, 반복 검사가 아니라 프로그램 때문이라고 단정할 수 없습니다([[ussenbay-chemistry-teachers-ai-professional-development-2026|Ussenbay 외(2026)]]).
 
 - **[[discipline-specific-aied|도메인 특정]] 전문성 개발 증거는 얇다.** [[li-language-educators-genai-review-2026|언어 교육자에 대한 체계적 검토]](Li et al. 2026)는 23개 연구 중 단 세 개만이 구조화된 [[educational-development|전문성 개발]]을 보고했지만, 그렇게 한 연구들은 지식, 자신감, 정체성의 향상으로 수렴했습니다. 구조화된 도메인 특정 훈련(기술적 숙련을 실천적 지혜와 짝짓는 것)이 희소하면서도 효과적이라는 증거이며, 전문성 개발은 인식 제고와 윤리에서 도구의 실습 숙달, AI 강화 수업의 공동 설계로 나아가야 한다는 것입니다.
-- **모형 구축으로서의 교사 교육자 전문성 개발:** [[adaptive-ai-model-teacher-educators-2025|Eyal (2025)]]는 22명의 고등교육 교사 교육자가 적응형 AI 리터러시 모형을 공동 설계한 1년 180시간 강좌를 운영하여, 고정된 역량 사다리를 맥락 적합성, 전문적 필요, 역동적 발달이라는 세 상호 연관 축과 20문항 반성적 [[self-assessment|자기 평가]] 질문지로 대체했습니다. 이 설계의 전제는 AI 리터러시가 상황적이라는 것입니다. 자원이 제한된 환경의 예비 교사, 교과 교사, 교장은 각기 다른 역량을 필요로 하므로, 전문성 개발은 표준화된 루브릭이 아니라 역할 특정 판단을 겨냥해야 합니다.
+- **모형 구축으로서의 교사 교육자 전문성 개발:** [[adaptive-ai-model-teacher-educators-2025|Eyal (2025)]]는 22명의 고등교육 교사 교육자가 적응형 AI 리터러시 모형을 공동 설계한 1년 180시간 강좌를 운영하여, 고정된 역량 사다리를 맥락 적합성, 전문적 필요, 역동적 발달이라는 세 상호 연관 축과 20문항 반성적 [[self-assessment|자기 평가]] 질문지로 대체했습니다. 이 설계의 전제는 AI 리터러시가 상황적이라는 것입니다. 자원이 제한된 환경의 예비 교사, 교과 교사, 교장은 각기 다른 역량을 필요로 하므로, 전문성 개발은 표준화된 [[rubrics|루브릭]]이 아니라 역할 특정 판단을 겨냥해야 합니다.
 
 - **기술 직업의 AI 실천은 그 교육 경로를 앞지를 수 있습니다.** 560건 기록 검토(Scopus 426, PubMed 1, IEEE 133)에서 [[morales-cevallos-ai-forensic-science-education-2026|Morales-Cevallos et al. (2026)]]는 실증 연구 21편을 발견했고, 18편은 기술적이며 교육적 연구는 3편뿐이었습니다. 이들의 [[curriculum-design|교육과정]] 논변은 도제 모델의 한계, 기초 요건으로서의 [[ai-literacy|알고리즘 리터러시]], 그리고 반대 심문 아래에서의 [[explainable-ai|설명 가능성]]에 기대고 있습니다; 그러나 이들의 6기둥 프레임워크는 사전에 명시되거나 검증되지 않았고, 유일한 학생 표본인 한국의 K-12 프로그램은 법과학 전문가를 대상으로 한 훈련 개입을 시험하지 않았습니다.
 - **훈련이 겨냥해야 할 것:** 이 분야의 측정 기반은 그것이 기술하는 기술을 뒤따릅니다. 교사 AI 리터러시 도구 33개에 대한 체계적 검토에서, [[assessing-teachers-ai-literacy-measurement-tools-2026|Zainal, Mohd Matore, Maat (2026)]]는 29개(87.9%)가 일반 AI 개념을 겨냥한 반면 단 네 개(12.1%), 모두 2025년에 출판된 것만이 생성형 AI를 다루었다고 발견했습니다. 도구가 훈련이 의도하는 것을 추적한다면, 그 분포는 교수에서의 생성형 AI 역량이 가장 덜 측정되며 가장 시급한 전문성 개발 대상임을 보여 줍니다.

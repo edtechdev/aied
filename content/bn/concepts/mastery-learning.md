@@ -6,13 +6,17 @@ technology: [adaptive-learning, personalized-learning]
 assessment: [assessment]
 confidence: medium
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-11-25T07:34:42-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 connected_concepts: [adaptive-learning, personalized-learning, intelligent-tutoring, knowledge-tracing, student-modeling, self-regulated-learning, formative-assessment, desirable-difficulties, retrieval-spacing-interleaving]
 connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, neural-symbolic-knowledge-tracing, mesny-innovative-assessment-grading-management-2026, crediting-assisted-work-inflates-mastery-2026, simulating-learner-task-selection, schuetze-knowledge-tracing-forgetting-2026]
 translation_of: concepts/mastery-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: tencent/hy4-flash:free
     role: translation
     date: "2026-11-25"
@@ -20,6 +24,7 @@ ai_assist:
 ---
 
 *ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।*
+
 > **আয়ত্তভিত্তিক শিক্ষণ** — একটি [[pedagogy|শিক্ষণপদ্ধতিগত]] কাঠামো, যা Benjamin Bloom দ্বারা আনুষ্ঠানিক রূপ লাভ করেছে, যেখানে [[learners|শিক্ষার্থীরা]] প্রতিটি একক নির্ধারিত দক্ষতা-সীমা প্রদর্শনের পরেই অগ্রসর হন, নির্ধারিত শ্রেণি-সময়সূচি অনুসারে নয়। এটি এই ধারণার উপর নির্ভরশীল যে পর্যাপ্ত সময়, প্রতিক্রিয়া এবং তাদের বর্তমান অবস্থা অনুযায়ী নির্দেশনা পেলে অধিকাংশ শিক্ষার্থী আয়ত্ত অর্জন করতে পারেন। এআই-র টিউটরিং ও অভিযোজিত ব্যবস্থাসমূহ ক্রমাগত শিক্ষার্থীর জ্ঞান মডেলিং, কাজ নির্বাচন এবং দক্ষতা প্রদর্শিত না হওয়া পর্যন্ত অনুশীলন বজায় রেখে এই মডেলকে ক্রমশ কার্যকর করছে।
 
 ## বিবেচনার প্রশ্ন
@@ -33,6 +38,8 @@ ai_assist:
 ## ভূমিকা
 
 আয়ত্তভিত্তিক শিক্ষণের মতে অর্জন স্থির রেখে সময় ও সহায়তা পরিবর্তনশীল হওয়া উচিত: শিক্ষার্থীরা ছোট ও সু-ক্রমান্বিত এককের মাধ্যমে কাজ করেন এবং আয়ত্তের মানদণ্ড পূরণ না করা পর্যন্ত সংশোধনমূলক প্রতিক্রিয়া পেতে থাকেন, যা শিখেছে কি না তা নির্বিশেষে এগিয়ে দেওয়ার পরিবর্তে। Bloom-এর পুনঃরূপায়ণ [[formative-assessment|গঠনমূলক মূল্যায়ন]] এবং দক্ষতার সুস্পষ্ট সংজ্ঞাকে নির্দেশনার কেন্দ্রীয় বিষয় করে তোলে, আর ঠিক এই সংমিশ্রণই — নির্ণয়, প্রতিক্রিয়া, অভিযোজিত গতি — [[adaptive-learning|অভিযোজিত শিক্ষণ]] ও [[intelligent-tutoring|বুদ্ধিমান টিউটরিং]] স্বয়ংক্রিয় করে। তাই এআই আয়ত্তভিত্তিক পদ্ধতির প্রয়োগযোগ্যতা বৃদ্ধি করে এবং উৎপন্ন প্রতিক্রিয়া আয়ত্ত প্রমাণ করার মতো যথাযথ কিনা এই প্রশ্নকে তীক্ষ্ণ করে তোলে।
+
+মানদণ্ডে সহায়তাহীন পারফরম্যান্সই [[deskilling|দক্ষতা-ক্ষয়ের]] ব্যবহারিক পরীক্ষা।
 
 ## উৎপত্তি ও মূল ধারণা
 

@@ -1,7 +1,7 @@
 ---
 title: オンライン教育と学習
 created: "2026-10-10T22:45:47-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading, learning-design]
 pedagogy: [online-teaching-and-learning, pedagogy]
@@ -11,10 +11,14 @@ confidence: high
 connected_resources: [claw-ed, id-toolbox, liascript]
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/online-teaching-and-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -102,7 +106,7 @@ connected_articles: [aggarwal-genai-cybersecurity-2026, ai-adult-learning-guidel
 
 **作者性ではなく所有権を狙う。** [[coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene|Ebrahimzadeh, Shibani and Buckingham Shum]] は、人間と AI の混在した作者性がいくつかの形の妥当性エビデンスを損なうと論じ、**共作者性のインテグリティ**をそれ自体で妥当性エビデンスとして提案します。それは、学生が理解していない AI 生成の内容を提出するときに侵害されます。大規模に理解を確かめるために、彼らは **AI Viva** を報告しています。型と複雑さを制御可能な理解に関する問いを投げかける会話型エージェントで、専門の教育者と評価の専門家によって検証されました。オンラインコースにとって、これは真にスケーラブルな検証の形式であり、誰がその場にいたかではなく、理解についてのエビデンスを生み出します。
 
-**口頭試験をオンラインに移す。** [[asynchronous-oral-assessment-2026|Pentland, Lowenthal and Krier (2026)]] は、プロンプトを just in time で提示し、学生に見直せない短く時間制限のあるウェブカメラの応答を録画させ、埋め込まれたルーブリックに対して採点し、書き起こしは自動生成します。2 つの研究——中級の会計のパイロットとデータ分析のコース——を通じて、学生はこれらの評価で対面の多肢選択試験よりも高い得点を挙げました（2 つ目の研究では有意、1 つ目では正の傾向）。中程度の形式間の相関が収束的妥当性を裏づけ、学生はこれまでと違う準備をし、より能動的な学習ストラテジーを用いたと報告しました。この形式は非同期の問題に直接取り組みます。思考は、学生の選ぶ時点でライブに遂行され、運用コストはコホートの規模とともに増大しません。
+**口頭試験をオンラインに移す。** [[asynchronous-oral-assessment-2026|Pentland, Lowenthal and Krier (2026)]] は、プロンプトを just in time で提示し、学生に見直せない短く時間制限のあるウェブカメラの応答を録画させ、埋め込まれた[[rubrics|ルーブリック]]に対して採点し、書き起こしは自動生成します。2 つの研究——中級の会計のパイロットとデータ分析のコース——を通じて、学生はこれらの評価で対面の多肢選択試験よりも高い得点を挙げました（2 つ目の研究では有意、1 つ目では正の傾向）。中程度の形式間の相関が収束的妥当性を裏づけ、学生はこれまでと違う準備をし、より能動的な学習ストラテジーを用いたと報告しました。この形式は非同期の問題に直接取り組みます。思考は、学生の選ぶ時点でライブに遂行され、運用コストはコホートの規模とともに増大しません。
 
 **推論がまず確約されるよう仕事を順序づける。** [[brcic-effortless-trap-productive-struggle-2026|Brcic and Frljic (2026)]] は、デザインの問いを許可ではなく**配置**として枠づけ、彼らがまとめた因果的エビデンスは、配置だけで結果が反転することを示しています——支援なしの試験で高校生を約 **17%** 悪化させた同じガードレールなしの援助者は、答えを差し控えるよう組み直すと害を及ぼさず、一方で、よく設計された[[intelligent-tutoring|家庭教師]]は学習をおよそ**倍増**させました。彼らの診断は、心に留めておくべきものです。*AI を入れると仕事が努力を要しないものに感じられるなら、それは間違った場所にある。* 運用上、これはオンラインコースが課題の中に書き込める順序を生みます——考え、確約し、AI を使い、批判し、修正し、説明する——そこで、確約の段階こそが残りを評価可能にするものです。なぜなら、ゼロから作られた成果物には問い詰められる改訂履歴がないからです。その下には、このナレッジベースが[[metacognitively-discordant-completion-genai-2026|メタ認知的に不調和な完了]]と名づける状態があります。正しく完全な仕事を提出しながら、理解が訪れたことが決してなかった学生——非同期コースでは、デザインがそれ以上の何かを求めなければ、成功と区別がつきません。
 
@@ -128,6 +132,7 @@ connected_articles: [aggarwal-genai-cybersecurity-2026, ai-adult-learning-guidel
 - **AI耐性のある評価と、監督付き／支援なしの評価を設計する。** オンライン採点では支援を受けた成果物と独力の成果物を区別できないことが多いため、クローズドブック、監督付き、あるいはプロセスを可視化する評価を組み込み、[[ai-misuse-learning-harm|AIの誤用]]を表面化させて抑止する。
 - **AIリテラシーを明示的に教える。** 学生が依存のパターンを認識し、信頼を適切に調整できるようにする（[[ai-literacy|AIリテラシー]]）。オフローディングに対抗するため、[[self-regulated-learning|自己調整]]と[[metacognition|メタ認知]]を育てる。
 - **AIを外付けの追加要素ではなく、学習環境に組み込む。** コースに組み込まれた、目的特化型で文脈に合わせて調整されたアシスタント（[[new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of|AIDA]]など）は、汎用の外部チャットボットを上回る成果を上げ、受容度も高める。
+- **自動化するときは関係的なプレゼンスを保つ。** AIを介した教育における社会的プレゼンス・リテラシーの枠組みは、3つの複合するリスク——課題の自動化が関与を追いやること、共感の減退、効率主導の意思決定への漂流——を名指し、それらを、ツールがどの課題を引き受けてよいかを決めるための評価–特定–調整–テスト–改善のループに変えています（[[dyer-social-presence-literacy-ai-2026|Dyer et al., 2026]]）。
 - **AIのファシリテーションは人間の慎重さに寄せて調整する。** AIで議論をモデレートする場合は、介入を控えめにする設定を選ぶ（[[llm-facilitation-timing-online-discussions|Tsirmpas et al.]]）。
 - **成人の生活上の制約を前提に設計する。** 成人学習者や遠隔学習者には、モバイルアクセス、オフライン対応、非同期での利用可能性を優先する（[[ai-adult-learning-guidelines-dis2026|AI-ALOEガイドライン]]）。
 - **圧縮型の形式に必要なのは再設計であり、圧縮ではない。** 現職教員向けの6週間の非同期大学院コースは、15週間のコースを圧縮するのではなく意図的な再設計を必要とする制度的制約であり、AIとの対話は、教員が対応できない深夜の時間帯にまで指導上のプレゼンスを届ける（[[packard-thinking-partner-framework-adult-learners-2026|Packard et al. (2026)]]）。

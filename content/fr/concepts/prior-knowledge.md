@@ -1,17 +1,21 @@
 ---
 title: Connaissances antérieures
 created: "2026-08-22T01:20:00-04:00"
-updated: "2026-11-15T11:53:51-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [constructivist, learning-theories, metacognition, prior-knowledge, scaffolding]
 technology: [personalized-learning, student-modeling]
 confidence: high
 translation_of: concepts/prior-knowledge
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -49,7 +53,7 @@ L'activation des connaissances antérieures est l'un des résultats les plus rob
 - **Elles ne prédisent pas toujours qui accomplit le travail qui produit l'apprentissage.** Dans une étude de cinq jours sur l'[[learning-by-teaching|apprentissage par l'enseignement]] auprès de 23 tuteurs de collège, les scores aux tests antérieurs n'ont pas prédit la part de réponses de construction de connaissances qu'un tuteur produisait, et les tuteurs à faibles connaissances antérieures qui construisaient des connaissances ont fini statistiquement au niveau de leurs pairs à fortes connaissances antérieures ([[knowledge-building-tutor-learning-2026|Ameen et al., 2026]]).
 - **Elles façonnent l'interprétation.** Les apprenants interprètent l'information nouvelle à travers ce qu'ils croient déjà. Lorsque ces croyances sont fausses ([[misconceptions|idées fausses]]), les connaissances antérieures peuvent *interférer* avec l'apprentissage, ce qui explique pourquoi l'enseignement doit faire émerger et traiter les idées fausses plutôt que de présupposer un point de départ neutre.
 - **Elles animent la modélisation de l'étudiant.** Pour personnaliser, un système d'IA doit estimer l'état de connaissances antérieures de l'apprenant — le fondement du [[knowledge-tracing|traçage des connaissances]], de la modélisation de l'étudiant et du [[scaffolding|étayage]] adaptatif. La qualité de ces estimations détermine si l'adaptation est véritablement utile ou trompeuse.
-- **Le contenu de connaissance détermine quel processus la pratique recrute.** Le fait que l'apprentissage repose sur la mémoire ou sur l'induction est fixé par la structure de connaissances antérieures de la cible : [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger et Carvalho (2025)]] suivent le cadre KLI pour distinguer les composants de connaissance à conditions et réponses constantes (les faits, acquis par la mémoire et la pratique de récupération) de ceux à conditions et réponses variables (les compétences, acquises par l'induction et la généralisation à des entrées nouvelles) — ce qui explique pourquoi le dosage optimal d'exemples résolus et de pratique diffère entre contenu factuel et contenu de compétence.
+- **Le contenu de connaissance détermine quel processus la pratique recrute.** Le fait que l'apprentissage repose sur la mémoire ou sur l'induction est fixé par la structure de connaissances antérieures de la cible : [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger et Carvalho (2025)]] suivent le cadre KLI pour distinguer les composants de connaissance à conditions et réponses constantes (les faits, acquis par la mémoire et la pratique de récupération) de ceux à conditions et réponses variables (les compétences, acquises par l'induction et la généralisation à des entrées nouvelles) — ce qui explique pourquoi le dosage optimal d'[[worked-examples|exemples résolus]] et de pratique diffère entre contenu factuel et contenu de compétence.
 
 ## Les connaissances antérieures à l'ère de l'IA
 
@@ -58,10 +62,11 @@ L'IA générative a fait des connaissances antérieures une considération centr
 - **Le risque de contournement.** L'[[agentic-ai-pedagogical-best-practice-2026|IA agentique proactive]] qui pré-récupère et fait remonter des contenus peut contourner la pratique de récupération qui active les connaissances antérieures — l'apprenant n'a jamais à se rappeler ni à intégrer ce qu'il sait avant de recevoir une réponse. C'est l'un des six risques pédagogiques identifiés dans le cadre de bonnes pratiques pour l'éducation [[agentic-ai|agentique]], et cela rejoint directement l'[[cognitive-offloading|hyper-dépendance]] et le principe des [[desirable-difficulties|difficultés souhaitables]] selon lequel un traitement exigeant soutient l'apprentissage durable.
 - **Les connaissances antérieures façonnent le schéma du délestage, pas seulement les résultats.** Dans une étude d'écriture de synthèse, le groupe à fortes connaissances et faible délestage a rédigé 80 % de sa dissertation, contre 2 % pour le groupe au délestage le plus lourd (moyenne de 25,1 consignes) ; le volume de consignes suivait donc les connaissances antérieures plutôt que l'effort ([[cognitive-offloading-llm-synthesis-writing|Poquet et al. (2026)]]).
 - **L'écart de bénéfice se creuse.** Parce qu'un usage productif de l'IA dépend de ce qu'un apprenant sait déjà, les étudiants dotés de connaissances antérieures plus solides l'exploitent mieux, tandis que les novices sont les plus susceptibles de la traiter comme un substitut — un risque distributionnel qui peut creuser les écarts de réussite même lorsque l'accès est égal ([[lodge-loble-cognitive-offloading-2026|Lodge & Loble (2026)]]).
-- **L'amorçage et l'activation comme conception.** Les [[genai-mindtool-generative-learning|approches GenAI comme mindtool]] « amorcent délibérément la tâche d'apprentissage » en activant les connaissances antérieures et la curiosité par des questions incitatives, des visuels générés par l'IA et des analogies (par ex., « Que savez-vous déjà des écosystèmes ? ») avant d'introduire un contenu nouveau — modélisant la trajectoire de récupération-et-intégration plutôt que celle de la fourniture de réponses.
-- **Modélisation de l'étudiant et mémoire.** Les systèmes d'IA modélisent de plus en plus l'état de connaissances antérieures des apprenants et leur mémoire longitudinale (par ex., en intégrant l'état de connaissances antérieures et les courbes d'oubli dans la mémoire du tutorat), permettant la répétition espacée et la révision adaptative qui s'appuient sur ce que chaque apprenant sait déjà. ([[nie-personavlm-long-term-personalization-2026|Nie et al., 2026]])
+- **L'amorçage et l'activation comme conception.** Les [[genai-mindtool-generative-learning|approches GenAI comme mindtool]] « amorcent délibérément la tâche d'apprentissage » en activant les connaissances antérieures et la curiosité par des questions incitatives, des visuels générés par l'IA et des [[metaphors-and-analogies|analogies]] (par ex., « Que savez-vous déjà des écosystèmes ? ») avant d'introduire un contenu nouveau — modélisant la trajectoire de récupération-et-intégration plutôt que celle de la fourniture de réponses.
+- **Modélisation de l'étudiant et mémoire.** Les systèmes d'IA modélisent de plus en plus l'état de connaissances antérieures des apprenants et leur [[longitudinal-research|mémoire longitudinale]] (par ex., en intégrant l'état de connaissances antérieures et les courbes d'oubli dans la mémoire du tutorat), permettant la répétition espacée et la révision adaptative qui s'appuient sur ce que chaque apprenant sait déjà. ([[nie-personavlm-long-term-personalization-2026|Nie et al., 2026]])
 - **Un levier de personnalisation-adaptation.** Parce que les apprenants diffèrent largement par leurs connaissances antérieures, l'adaptation doit être accordée à l'individu — un argument central en faveur d'un [[personalized-learning|apprentissage personnalisé]] et d'un [[scaffolding|étayage]] adaptatif qui rencontrent les apprenants à leur état réel actuel plutôt qu'à une hypothèse de moyenne de classe.
-- **Les connaissances antérieures étaient la seule caractéristique de l'apprenant à modérer le soutien adaptatif.** Les apprenants qui connaissaient déjà le contenu ont davantage progressé (g = 0,74, IC à 95 % [0,42, 1,05]) que ceux qui ne le connaissaient pas (g = 0,63 [0,46, 0,80]), et les deux groupes en ont bénéficié, ce qui correspond à une adaptativité qui retire l'aide redondante plutôt qu'à un renversement d'expertise ([[gao-adaptive-support-collaborative-learning-meta-2026|Gao et al., 2026]]).
+- **Les connaissances antérieures étaient la seule caractéristique de l'apprenant à modérer le soutien adaptatif.** Les apprenants qui connaissaient déjà le contenu ont davantage progressé (g = 0,74, IC à 95 % [0,42, 1,05]) que ceux qui ne le connaissaient pas (g = 0,63 [0,46, 0,80]), et les deux groupes en ont bénéficié, ce qui correspond à une [[adaptive-learning|adaptativité]] qui retire l'aide redondante plutôt qu'à un renversement d'expertise ([[gao-adaptive-support-collaborative-learning-meta-2026|Gao et al., 2026]]).
+- **Un cadre qui part de l'écart.** [[bridging-instructional-design-framework-math|Un cadre de conception pédagogique de raccordement]] pour les mathématiques traite les critères pédagogiques manquants, et non les outils manquants, comme le problème, et séquence les ressources numériques en fonction des connaissances antérieures que chacune est censée bâtir.
 
 ## Implications pour la conception de l'IA en éducation
 

@@ -1,17 +1,21 @@
 ---
 title: Colaboración humano-IA
 created: "2026-09-28T18:15:22-04:00"
-updated: "2026-11-29T03:05:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
 translation_of: concepts/human-ai-collaboration
-source_updated: "2026-11-24T13:05:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-07"
@@ -108,6 +112,8 @@ Esto convierte la colaboración humano-IA en un constructo *pedagógico* tanto c
 - **Los programas profesionales reorientan la formación desde la producción rutinaria hacia las competencias de colaboración (un protocolo de diseño):** [[wang-agentic-translation-education-2026|Wang (2026)]] propone un marco basado en el diseño para la formación de traductores, construido en torno a un inventario de desplazamiento de tareas (18 subtareas valoradas por su probabilidad de desplazamiento por IA, con etiquetas de procedencia [E]/[P]) y cuatro competencias reorientadas: conocimiento interdisciplinar, orquestación de la IA, juicio estratégico y evaluación crítica de la IA. El marco es un protocolo preregistrado sin datos empíricos aún; su contribución es el método —un análisis de desplazamiento auditable más una vía de codiseño para la reforma curricular—, que se traslada a cualquier programa profesional cuyas tareas rutinarias los sistemas agénticos realizan cada vez más.
 
 - **La rotación de roles es una palanca de colaboración independiente de la IA.** [[zhu-ai-pair-programming-secondary-2026|Zhu et al. (2026)]] encontraron que rotar los roles de conductor y navegante en la programación por parejas reducía la carga cognitiva y la ansiedad ante la programación, tanto si había apoyo de IA como si no, de modo que parte del beneficio pertenece a la pareja humana y no a la herramienta.
+
+La unidad de colaboración también se describe como una tríada y no como una díada. En esa lectura, el sistema aporta contenido dialógicamente responsivo mientras la responsabilidad epistémica permanece en la persona, y la competencia que la sostiene es el razonamiento generativo-evaluativo sobre un tercer elemento cuya contribución debe evaluarse a su vez ([[conrad-dyad-triad-human-ai-collaboration-2026|Conrad, 2026]]). El modo de fallo que se nombra allí es la delegación recíproca, en la que la tarea la diseña el sistema y también la completa, y la persona se queda leyendo el resultado.
 
 - **La competencia como delegación responsable.** [[li-human-ai-professional-competence-2026|Li y Torrisi-Steele (2026)]] presentan la Competencia Profesional Humano-IA y, con 560 personas aprendientes y 240 miembros del profesorado, encuentran que la delegación cognitiva por sí sola no la predice (β = −0,041, p = 0,242), mientras que la propiedad cognitiva y el juicio experiencial sí; el profesorado separa asimismo la ejecución delegable de la verificación y el juicio no delegables.
 

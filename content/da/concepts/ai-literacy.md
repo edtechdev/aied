@@ -1,7 +1,7 @@
 ---
 title: "AI-kompetence"
 created: "2026-10-15T14:48:00-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 foundations: [academic-integrity, ai-education, ai-literacy, educational-development]
 technology: [generative-ai, llm]
@@ -11,10 +11,14 @@ connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence, faculty-ai-com
 confidence: high
 connected_resources: [education-agent-skills, eduprompts, mglearn, onmicro-ai, playlab, pressing-prompts, student-guide-to-ai, vibes-diy, fpds-apps-and-resources, okstate-ai-oer-case-studies-doers-2026, luddy-ai-teaching-gallery]
 translation_of: "concepts/ai-literacy"
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "*Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -40,7 +44,9 @@ connected_articles: [age-tiered-ai-literacy-guidebooks-2026, ago-prompt-literacy
 connected_videos: [a-new-ai-literacy]
 connected_podcasts: [ai-literacy-output-versus-system, performance-illusion]
 ---
+
 *Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*
+
 > **AI-kompetence** — den viden, de færdigheder og de kritiske dispositioner, der skal til for at forstå, vurdere og bruge [[ai-technologies|AI-teknologier]] effektivt i uddannelseskontekster. AI-kompetence spænder over en grundlæggende forståelse af, hvordan AI fungerer, praktisk kompetence i brugen af AI-værktøjer, kritisk [[ai-ed-evaluation|vurdering af AI]]-output og etisk bevidsthed om AI's samfundsmæssige konsekvenser.
 
 ## Spørgsmål at overveje
@@ -102,6 +108,8 @@ Faglig verifikation hæver den samme bjælke yderligere. [[vega-baudrit-genai-un
 **Dimensionssættet afhænger af, hvem der undervises.** [[feng-ai-literacy-psychological-dimensions-2026|Feng og Carolus (2026)]] screenede 2642 poster ned til 58 skolestudier og fandt tre konstrukter under ét navn: seks dimensioner for lærere, otte for studerende og et beslutningsorienteret sæt for administratorer. AI-viden og -færdigheder, etik og samfundsmæssige konsekvenser, generativ-AI-kompetence og en psykologisk dimension er fælles for alle tre. Den psykologiske dimension deler sig i kognitive elementer — ræsonnement i 20 studier, [[metacognition|metakognition]] i 8, kognitiv parathed i 7 — og ikke-kognitive, med holdninger i 16, [[self-efficacy|self-efficacy]] i 9, motivation i 9 og følelsesmæssig parathed i 6.
 
 En ny modereret mediation giver den udviklingspåstand en mekanisme. [[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan, Fang og Zou]] undersøgte 421 bachelorstuderende og fandt, at [[feedback|feedback]]-kompetence bar 71,98 % af sammenhængen mellem GenAI-brug og selvrapporteret kritisk tænkning, hvor den direkte vej blev ikke-signifikant, da mediatoreren kom ind. Refleksiv tænkning modererede strukturen: ved høj refleksion gik effekten næsten helt gennem [[feedback-literacy|feedback-kompetence]], mens brug ved lav refleksion var direkte forbundet med kritisk tænkning — det mønster, en rent færdighedsbaseret forklaring ville fejlfortolke som gavn.
+
+Kalibrering har et andet objekt: ikke blot hvor langt man kan stole på et output, men hvad et fravær af evidens berettiger. En nyhedsdom — "jeg fandt intet tidligere arbejde, der fremfører dette argument; det ser nyt ud" — samler en søgning, en sammenligning og en slutning fra ikke-detektion, og de tre kan fejle uafhængigt, så den samme sætning kan være velkalibreret om søgningen og dårligt kalibreret om påstanden ([[bellingham-novelty-assessment-ai-literacy-2026|Bellingham & Alrofiai, 2026]]). Den disciplin, de udleder, er påstandskalibrering — søg mere eller påstå mindre — som forvandler en promptfærdighed til en dømmekraft om, hvad undersøgelsen bag et svar kan bære.
 
 ## Hvordan AI-kompetence udvikles
 

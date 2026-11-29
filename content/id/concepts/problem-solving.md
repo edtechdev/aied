@@ -8,12 +8,16 @@ technology: [generative-ai]
 confidence: medium
 connected_concepts: [critical-thinking, computational-thinking, collaborative-learning, problem-based-learning, inquiry-based-learning, creativity, scaffolding, self-regulated-learning, cognitive-psychology]
 connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, ai-assisted-collaborative-learning-model-dbr, llm-critical-thinking-teamwork-review, adaptive-ai-scaffold-collaborative-problem-solving-2026, genai-assisted-problem-posing-physics-2026, genai-feedback-design-multisite-experiment, dai-chatbots-problem-posing-primary-2026, llm-computational-thinking-physics-2026, rule-integrated-llm-tutoring-primary-math-2026, rachatasumrit-example-problem-ratio-2026]
-updated: "2026-11-24T15:51:30-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/problem-solving"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-24"
@@ -57,7 +61,7 @@ Bagi pendidik, keseimbangan bukti mengarah pada integrasi terstruktur yang beror
 
 ### Kaitan dengan Konsep Lain
 
-Pemecahan masalah adalah hasil terapan dari [[critical-thinking|berpikir kritis]] dan [[computational-thinking|berpikir komputasional]], serta ditumbuhkan melalui kerangka [[problem-based-learning|pembelajaran berbasis masalah]] dan [[inquiry-based-learning|pembelajaran berbasis inkuiri]]. Ia bergantung pada [[scaffolding|perancah]] yang mempertahankan tuntutan kognitif, pada [[self-regulated-learning|regulasi diri]] dan pengawasan [[metacognition|metakognitif]] untuk menghindari [[cognitive-offloading|pelimpahan kognitif]], serta pada struktur [[collaborative-learning|kolaboratif]] tempat manusia dan AI bekerja bersama. [[cognitive-psychology|Psikologi kognitif]] dan literatur [[transfer-of-learning|transfer belajar]] menyediakan landasan teoretis bagi mengapa masalah yang dihasilkan siswa dan umpan balik reflektif menghasilkan [[learning-gains|keuntungan pemecahan masalah]] yang lebih bertahan. Keseimbangan antara contoh yang dikerjakan versus latihan untuk memperoleh keterampilan semacam itu sendiri bergantung pada konten: [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger & Carvalho (2025)]] menunjukkan keterampilan pemecahan masalah yang dapat digeneralisasi paling baik dipelajari melalui latihan terintegrasi contoh (bergantian antara contoh yang dikerjakan dan masalah), karena contoh yang dikerjakan memasok informasi induktif yang dibutuhkan untuk memperoleh dan menggeneralisasi aturan yang benar, sementara latihan murni berisiko memperkuat fitur yang berkorelasi semu alih-alih prosedur umum.
+Pemecahan masalah adalah hasil terapan dari [[critical-thinking|berpikir kritis]] dan [[computational-thinking|berpikir komputasional]], serta ditumbuhkan melalui kerangka [[problem-based-learning|pembelajaran berbasis masalah]] dan [[inquiry-based-learning|pembelajaran berbasis inkuiri]]. Ia bergantung pada [[scaffolding|perancah]] yang mempertahankan tuntutan kognitif, pada [[self-regulated-learning|regulasi diri]] dan pengawasan [[metacognition|metakognitif]] untuk menghindari [[cognitive-offloading|pelimpahan kognitif]], serta pada struktur [[collaborative-learning|kolaboratif]] tempat manusia dan AI bekerja bersama. [[cognitive-psychology|Psikologi kognitif]] dan literatur [[transfer-of-learning|transfer belajar]] menyediakan landasan teoretis bagi mengapa masalah yang dihasilkan siswa dan umpan balik reflektif menghasilkan [[learning-gains|keuntungan pemecahan masalah]] yang lebih bertahan. Berapa banyak [[worked-examples|contoh yang dikerjakan]] yang dicampurkan dengan latihan itu sendiri bergantung pada konten. [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger & Carvalho (2025)]] menunjukkan bahwa keterampilan pemecahan masalah yang dapat digeneralisasi paling baik dipelajari melalui latihan terintegrasi contoh (bergantian antara contoh yang dikerjakan dan masalah), karena contoh memasok informasi induktif yang dibutuhkan untuk menggeneralisasi aturan yang benar. Latihan murni sebaliknya berisiko memperkuat fitur yang berkorelasi semu alih-alih prosedur umum.
 
 ## Mensimulasikan Pemecahan Masalah Kolaboratif dengan Agen LLM
 

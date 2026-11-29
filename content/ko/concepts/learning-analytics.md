@@ -1,7 +1,7 @@
 ---
 title: 학습 분석
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-08T10:12:52-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [knowledge-tracing, student-modeling, edtech-platform]
@@ -12,10 +12,14 @@ confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-analytics
-source_updated: "2026-11-17T09:26:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -56,6 +60,8 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 - **프라이버시 긴장:** 분석이 더 세밀해지고 AI 기반이 될수록 [[privacy|프라이버시]] 우려도 커집니다.
 - **학생 데이터를 위한 거버넌스 검토 프레임워크.** LEAGUE는 여섯 기둥 — Lawfulness, [[equity-in-ai-education|Equity]], Agency, Governance, Utility, Ethics by Design — 을 제안하며, FERPA와 GDPR 준수를 바닥으로 삼고 모형이 표류함에 따라 정기적 재평가를 권고합니다([[league-ethical-governance-student-data-2026|Varadaraju & Vijayakumar (2026)]]).
 
+- **교수에 관한 증거로서의 피드백.** 검색 증강 파이프라인은 네 코호트의 채점 피드백 6,072건을 교육과정에 정렬된 오류 패턴으로 바꾸었고, 기록의 89.1%에서 인간 검토자와 일치했으며(전문가가 설계한 분류 체계는 74.7%), 교수 팀은 이 패턴을 활용해 강좌 개정을 제안했습니다([[hua-curriculum-aligned-feedback-rag-2026|Hua et al., 2026]]).
+
 센서 및 시선 분석은 같은 학습자 모형에 입력되는 두 번째 도구 계열로, 안구 추적, 뇌파, 피부 전도 활동, 심박수를 활용해 주의, 참여, 인지 부하를 추정합니다([[sensor-and-gaze-analytics|센서 및 시선 분석]]). 그 타당성과 동의 문제는 추적 데이터보다 더 가파릅니다. 측정이 생체적이고, 신체에서 정신 상태로 가는 단계가 하나의 해석이기 때문입니다.
 
 **강좌의 동시성을 모형화하라, 배열만이 아니라.** TRACE는 한 학기의 모든 강좌에 같은 위치 부여(positional encoding)를 주어, 강좌와 성적을 함께 예측하면 성적 예측 오차가 0.1339 MAE로 줄어듭니다 — 성적 전용 트랜스포머 대비 46.4% 감소 — 10년의 기관 데이터에서입니다([[trace-course-grade-prediction-2026|Savala (2026)]]).
@@ -66,6 +72,8 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 
 학습 분석은 전형적으로, 학습자 활동이 데이터를 만들어내고 그것이 측정치와 지표로 처리되며, 다시 **개입**으로 번역되고, 그 개입이 학습자 활동으로 되먹임되어 고리를 닫는 주기로 규정됩니다. 개입 단계야말로 분석을 단순한 감시나 예측과 구분하는 것입니다. 그것이 없으면 분석은 기술하고 표시할 뿐 학습을 결코 바꾸지 않습니다. 이 주기는 AI 도구(대시보드, 피드백 생성기, 처방적 추천기)가 파이프라인의 어디에 놓이고 어느 단계를 자동화하는지를 이해하는 구성 틀입니다.
 
+두 개의 코딩 에이전트에게 같은 강좌 데이터와 세 가지 명세를 주었더니 각각 작동하는 대시보드를 만들었고, 둘 다 어느 명세에서도 요청하지 않은 위험 열(On Track, Monitor, At Risk)을 추가했습니다. 이 열은 여섯 개의 CSV 파일을 병합하는 코드에서 만들어졌으므로 모든 차트보다 앞서 존재하고, 인터페이스 검토에서는 그 임계값을 정한 규칙을 결코 마주치지 못합니다([[bakharia-hidden-inference-agentic-dashboards-2026|Bakharia, 2026]]).
+
 학습자용 대시보드는 그 도달력만큼만 좋습니다. 홍콩 9학년 쓰기 연구에서 프롬프트 분류기는 macro F1 0.757에 도달했고, 46명의 학생 중 약 3분의 1이 생성 AI 활용 대시보드 세 개를 열었으며, 베끼기와 학습 지향적 [[prompt-engineering|프롬프팅]]에서 집단 차이는 신뢰할 만하지 않았습니다([[learning-analytics-genai-secondary-writing-2026|Fong et al. (2026)]]).
 
 분석은 학생이 과제를 만나기 전에 과제를 감사할 수 있습니다. STEM 학부생 26명을 대상으로 한 네 차례의 포커스 그룹에서, 토론 게시판의 지각된 유용성은 플랫폼이 아니라 프롬프트의 인지적 요구를 따라갔습니다. 그래서 설계적 대응은 초안 프롬프트를 분류하고 수정을 제안하는 교수자용 대시보드입니다([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner and Nugent, 2026]]). 탐지에는 거울상의 사각지대가 있습니다. 5,000개가 넘는 프롬프트를 572문항 문항 은행과 대조한 결과 121건이 유사도 임계값 75를 넘었고, 수작업 검토에서 74건이 해답 추구로 확인되었습니다. 따라서 그대로 베끼기는 보였고 바꿔 쓰기는 보이지 않았습니다([[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski, Barry and Dosse, 2026]]).
@@ -73,6 +81,7 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 [[qualitative-research|질적]] 데이터의 빈도 부호화는 진입점이지 판결이 아닙니다. 10명 참가자 연구에서 일부 교수는 빈도 부호화를 생산적인 진입 방법으로 읽은 반면, 다른 이들은 드물지만 결정적인 응답을 가린다고 경고했으므로, 설계는 모든 집계 보기를 학생의 원문 텍스트에 다시 연결해 둡니다([[wordstream-glass-learning-analytics|Nguyen et al. (2026)]]).
 
 ## 기술에서 개입으로
+
 - **증거 기반은 아직 개입 증거가 아닙니다.** 학생, 학문 분야, 교육자, 기관 수준에 걸친 네 연구를 종합하여 [[learning-analytics-genai-learning-design|Rienties, Divjak, Law (2026)]]은 이 분야가 횡단면, [[self-report-measures|자기보고]], 담화 기반, 전문가 판단 설계에 지배되어 있음을 발견하고, 인과 기제와 더 장기적이고 분포적인 결과를 검증하는 개입 연구를 촉구합니다.
 - **개입 유형은 서로 대체 가능하지 않습니다.** 39개 실험 및 준실험 연구에 대한 PRISMA 검토는 프롬프트가 [[self-regulated-learning|자기조절]] 및 지식 성과와, 단서가 주의 과정과, 넛지가 행동적 참여와 연결됨을 발견했습니다. 따라서 개입은 표적하는 성과에 맞게 선택해야 합니다([[rako-prompts-cues-nudges-systematic-review-2026|Rako, Šimić and Rienties, 2026]]).
 
@@ -90,6 +99,8 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 분석 자체의 *해석*을 겨냥하는 상호적 연구도 있습니다. [[factria-responsible-institutional-analytics-2026|Marques et al. (2026)]]의 FACTRIA 프레임워크는 지표 뒤에 놓인 편향 요인을 파이프라인, 기관, 강좌, 인구학적으로 정리하며, 성찰 촉진 챗봇은 사례당 11명의 이해관계자가 저울질한 하위 요인을 1.41에서 3.45로 높여(d = 2.15), 직접적 읽기에서 조건부적 읽기로 옮겼습니다.
 
 - 피드백을 위해 수집된 흔적과 성적을 위해 수집된 흔적은 서로 다른 행동입니다. 학습자는 기록이 평가될 수 있음을 알게 되면 그 기록이 보여 주는 것을 관리하므로, 로그는 학습만큼이나 학습이 제시되는 방식을 측정합니다([[nakamura-observability-authenticity-paradox-stem-assessment-2026|Nakamura, 2026]]).
+
+[[lluch-learning-analytics-self-regulation-2026|Lluch Molins와 Lindín Soriano (2026)]]는 학생들이 위험군 분석을 자신의 결정에 활용하기보다 교직원과 기관이 그 정보에 따라 행동하기를 더 기대했음을 발견했으며, 이는 자기조절 지원으로 제시된 분석에 존재하는 기대 격차를 가리킵니다.
 
 ## 방법과 네트워크 분석
 
@@ -114,7 +125,7 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 
 ## 연결
 
-학습 분석은 [[knowledge-tracing|지식 추적]](핵심 분석), [[formative-assessment|형성평가]](분석 기반 평가), [[student-modeling|학습자 모델링과 적응형 수업]](분석이 채우는 학습자 표상), [[privacy|프라이버시]]([[ethics|윤리]]적 제약), 그리고 [[edtech-platform|교육공학 플랫폼]](분석이 배치되는 곳)과 연결됩니다. 처방적 분석이 점점 더 [[simulating-students|시뮬레이션된 학습자]] — 통제된 시험에서 실제 코호트를 대신하는 합성 학생 집단 — 에서 평가되므로, 학습 분석은 학생 시뮬레이션과도 연결됩니다.
+학습 분석은 [[knowledge-tracing|지식 추적]](핵심 분석), [[formative-assessment|형성평가]](분석 기반 평가), [[student-modeling|학습자 모델링과 적응형 수업]](분석이 채우는 학습자 표상), [[privacy|프라이버시]]([[ethics|윤리]]적 제약), 그리고 [[edtech-platform|교육공학 플랫폼]](분석이 배치되는 곳)과 연결됩니다. 처방적 분석이 점점 더 [[simulating-students|시뮬레이션된 학습자]] — 통제된 시험에서 실제 코호트를 대신하는 합성 학생 집단 — 에서 평가되므로, 학습 분석은 학생 시뮬레이션과도 연결됩니다. 이는 [[learning-environments-as-systems|학습 환경을 시스템으로 보기]]가 기대는 전통 가운데 하나이며, 그것이 닫는 고리는 바로 그 입장이 한 단계 위 수준과의 정렬을 요구하는 고리입니다.
 
 - **AI 분석을 교실 담화로 바꾸는 것 자체가 교사의 기술입니다.** 네 개의 중등 수학 수업에서 한 교사의 47회 전학급 조율은 학생들의 정당화를 선택하고 배열하여 대시보드 산출물을 집단적 논증으로 전환했고, 연구는 네 가지 반복 유형을 명명합니다([[ai-integrated-math-argumentation-teacher-noticing-2026|Lee, Park, Lee (2026)]]).
 

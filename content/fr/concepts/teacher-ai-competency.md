@@ -1,7 +1,7 @@
 ---
 title: "La compétence des enseignants en IA"
 created: "2026-05-08T10:44:35-04:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 connected_faqs: [faculty-ai-competencies, addressing-common-misconceptions-ai-education, faculty-development-ai]
 type: concept
 foundations: [ai-literacy, educational-development, teacher-role]
@@ -13,10 +13,14 @@ level: [k 12, higher ed]
 confidence: high
 connected_resources: [claw-ed, eduprompts, playlab, teacher-hive, teacherserver]
 translation_of: concepts/teacher-ai-competency
-source_updated: "2026-11-29T02:40:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -160,6 +164,8 @@ Une formation sans temps dans l'emploi du temps n'atteint pas les élèves. La r
 Une étude psychométrique a mis au point l'échelle de littératie en IA des enseignants (TAILS) pour mesurer la littératie en IA dans le cadre de la formation des enseignants de [[teacher-education|langues]], en opérationnalisant les six dimensions du cadre ED-AI. L'instrument comble un manque dans les évaluations conçues pour les étudiants ou les utilisateurs généraux plutôt que pour les enseignants.
 
 Le paysage des instruments a lui-même fait l'objet depuis d'une revue. La [[assessing-teachers-ai-literacy-measurement-tools-2026|revue systématique de Zainal, Mohd Matore et Maat (2026) portant sur les outils de mesure de la littératie en IA des enseignants]] compare ce que les échelles disponibles mesurent réellement et où elles divergent, ce qu'il faut lire avant d'en adopter une.
+
+[[wu-yi-wang-genai-readiness-scale-teachers-2026|Wu, Yi et Wang (2026)]] ont construit le GAIRS-T pour couvrir ce que ces instruments laissent de côté : la répartition des tâches entre humain et IA et l'agentivité critique, les deux dimensions qui décrivent ce qu'un enseignant délègue et ce qu'il vérifie. Avec 284 enseignants chinois de la maternelle à la terminale, le modèle à six facteurs s'ajustait bien (CFI = 0.985, RMSEA = 0.044).
 
 Les données probantes montrant qu'un programme peut faire bouger la compétence sont plus minces que la littérature sur les instruments. [[khayitov-preservice-teacher-ai-competence-quasi-experiment-2026|Khayitov (2026)]] rapporte une quasi-expérience dans six établissements ouzbeks où la part des futurs enseignants au niveau élevé est passée de 13.9 % à 47.9 %, mais le résultat est resté sous forme de fréquences agrégées et chaque étudiant a été évalué par son propre formateur.
 

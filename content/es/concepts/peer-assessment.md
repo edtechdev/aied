@@ -1,7 +1,7 @@
 ---
 title: Evaluación entre pares
 created: "2026-09-28T19:11:29-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, group-work-ai]
 pedagogy: [collaborative-learning, metacognition, self-regulated-learning]
@@ -10,10 +10,14 @@ confidence: high
 discipline: [writing education]
 audience: [learners, instructors]
 translation_of: concepts/peer-assessment
-source_updated: "2026-11-22T11:45:00-05:00"
+source_updated: "2026-11-29T13:40:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: translation
     date: "2026-09-28"
@@ -73,6 +77,8 @@ El patrón de diseño dominante mantiene a los pares en el centro y añade la IA
 La misma implementación de 2024 tiene una segunda publicación que lee las reflexiones por cómo describió el estudiantado a la herramienta y no por cómo valoró los comentarios. [[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman et al. (2026)]] codificaron las reflexiones de revisión de las 13 secciones y 10 cursos, y encontraron que solo cerca de la mitad del estudiantado adoptó los roles antropomórficos que ofrecía el prompt: tutor (28,6%) y colaborador (23,1%). El resto recurrió a herramienta o recurso (9,9%), amistades o pares (7,7%), robot u ordenador (7,7%), o a esquemas propios. Los autores leen esa ubicación como el punto: el estudiantado situó el chatbot en la periferia de una ecología de escritura cuyo centro es quien escribe, sus pares y el profesorado.
 
 El patrón se generaliza a la escritura profesional. [[gift-ai-pairr-business-writing-2025|MacArthur et al. (2025)]] aplicaron PAIRR a un curso de escritura empresarial de nivel avanzado en el que cinco tareas principales exigían cada una un borrador, un análisis del público destinatario, una revisión por parte de 2–3 pares y una revisión final (participaron 34 de los 46 estudiantes matriculados; el 69% multilingües). El estudiantado valoraba los comentarios de la IA, pero a veces los encontraba demasiado generales, y valoraba el conocimiento contextual de los pares: «mis compañeros lo miraban desde la perspectiva del empleador… ChatGPT no lo hacía tanto». Una cuarta parte de las reflexiones codificadas en el estudio más amplio de PAIRR expresaba escepticismo sobre los comentarios de la IA o señalaba imprecisiones, lo que los autores leen como desarrollo de la alfabetización en IA. El estudio es descriptivo y específico del curso.
+
+La adopción, y no la calidad, era la restricción efectiva. Un asistente integrado en una plataforma de learnersourcing —en la que el estudiantado genera el material de práctica— produjo retroalimentación que cumplía la mayoría de sus propios criterios de calidad en 433 estudiantes, pero el estudiantado revisó solo el 9% de 7670 instancias, y una retroalimentación calificada por su cumplimiento no les daba ninguna razón para actuar sobre ella ([[pozdniakov-ai-peer-feedback-minimal-adoption-2026|Pozdniakov et al., 2026]]).
 
 ## La IA generativa como andamiaje dentro de los comentarios entre pares y la evaluación en grupo
 

@@ -1,7 +1,7 @@
 ---
 title: Sesgo de automatización
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-28T10:30:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [cognitive-offloading, human-ai-collaboration, ai-literacy]
 pedagogy: [metacognition]
@@ -11,9 +11,13 @@ confidence: high
 connected_faqs: [reducing-over-reliance, verify-ai-output]
 contributors: [editor]
 translation_of: concepts/automation-bias
-source_updated: "2026-11-27T08:50:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -78,6 +82,8 @@ La brecha más aguda está en el punto de juicio. [[human-in-the-loop-ai-scoring
 
 Un experimento de supervisión de seguridad aporta ahora la medición en un contexto adyacente. A lo largo de 416 evaluadores y 3.957 ítems, presentar candidatos del modelo antes de la respuesta humana redujo la exactitud de los evaluadores en los ítems que el modelo erraba del 36,7% al 20,6%, mientras que la exactitud aumentó 7,3 puntos en los ítems que el modelo acertaba ([[shi-human-ai-complementarity-safety-2026|Shi et al., 2026]]). Los evaluadores se volvieron más exactos en conjunto y menos capaces de detectar los errores que debían detectar, que es el sesgo operando como sospechaban los autores del estudio de evaluación nacional: la respuesta de la máquina fija el marco y la persona se ajusta dentro de él.
 
+Una versión dirigida al profesorado se ha aplicado ahora sobre contenidos y no sobre puntuaciones. [[liu-teachers-detect-ai-factual-errors-2026|Liu et al. (2026)]] pidieron a 303 docentes de primaria que revisaran doce respuestas de IA que contenían errores plantados; el 49,2% no señaló ninguno, y d′ = 0,287 frente a c = 1,105 describe más una omisión que una ceguera.
+
 ### Paneles de analítica y la afirmación de la persona en el bucle
 
 [[in-the-loop-educational-ai-learning-sciences-2026|La revisión de ciencias del aprendizaje sobre IA educativa en el bucle (2026)]] da al patrón su forma general: los paneles infieren participación a partir de clics, la [[writing-education|retroalimentación de escritura]] automatizada privilegia los rasgos superficiales sobre la argumentación, y los semáforos de alerta temprana preinterpretan las trayectorias. El sesgo de automatización agrava cada uno de ellos, y la revisión trata la [[trust|confianza]] como un resultado sociotécnico moldeado por la transparencia, la competencia percibida y un derecho sustantivo a anular la decisión, y no como una actitud estable.
@@ -94,7 +100,7 @@ El concepto llega a la canalización de la investigación a través de la anotac
 
 Para el estudiantado, el mecanismo tiene que ver con a quién se le atribuye el pensamiento. [[polished-artifacts-fragile-engagement-2026|El análisis CSCL de los artefactos pulidos (2026)]] fundamenta su vertiente sociocognitiva en el sesgo de automatización —atribuir a la IA una competencia epistémica mayor de la que la situación justifica— y la empareja con una segunda vertiente en la que los productos externos pulidos inducen cierre. [[page-cognitive-partnership-cycle-human-ai-2026|El ciclo de asociación cognitiva (2026)]] incluye el sesgo de automatización entre cuatro modos de fallo que permiten que la iteración sustituya al pensamiento, junto con la [[cognitive-offloading|descarga]], la ilusión de comprensión y la amplificación recursiva del error. [[eight-mode-ai-engagement-typology-2026|La tipología de implicación (2026)]] lo trata como uno de ocho modos: preguntar al modelo qué dice la literatura es una jugada de Oráculo cuyo riesgo característico es aceptar la respuesta.
 
-Dos trabajos sostienen que el contrapeso es una disposición y no una regla. [[assessing-student-drive-framework-2025|El marco Drive (2025)]] propone la [[agency|agencia humana]] activa como salvaguarda cognitiva frente al sesgo de automatización y la atrofia de habilidades que sigue a la descarga. [[sun-llm-nursing-education-professional-identity-2026|La revisión de enfermería (2026)]], que lee 489 estudios de 47 países a través de la adquisición de habilidades de Benner, la teoría de la carga cognitiva, el sesgo de automatización y la formación de identidad de Wenger, concluye que la misma herramienta ayuda o daña según desplace trabajo ajeno a la competencia o constitutivo de ella.
+Dos trabajos sostienen que el contrapeso es una disposición y no una regla. [[assessing-student-drive-framework-2025|El marco Drive (2025)]] propone la [[agency|agencia humana]] activa como salvaguarda cognitiva frente al sesgo de automatización y [[deskilling|la atrofia de habilidades]] que sigue a la descarga. [[sun-llm-nursing-education-professional-identity-2026|La revisión de enfermería (2026)]], que lee 489 estudios de 47 países a través de la adquisición de habilidades de Benner, la teoría de la carga cognitiva, el sesgo de automatización y la formación de identidad de Wenger, concluye que la misma herramienta ayuda o daña según desplace trabajo ajeno a la competencia o constitutivo de ella.
 
 ### Cuando el sesgo se nombra como riesgo en lugar de medirse
 

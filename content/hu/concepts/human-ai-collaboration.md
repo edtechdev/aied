@@ -6,12 +6,16 @@ confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
-updated: "2026-11-29T03:05:00-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/human-ai-collaboration"
-source_updated: "2026-11-24T13:05:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-08"
@@ -100,6 +104,8 @@ Ez az ember–MI együttműködést *pedagógiai* konstrukcióvá teszi épp ann
 
 - **A szerepváltás az MI-tól független együttműködési kar.** [[zhu-ai-pair-programming-secondary-2026|Zhu és mtsai. (2026)]] azt találták, hogy a vezető–navigátor szerepek váltogatása a párprogramozásban csökkentette a kognitív terhelést és a programozási szorongást attól függetlenül, hogy volt-e MI-támogatás, tehát a haszon egy része az emberi párosításnak, nem az eszköznek tulajdonítható.
 - **Kompetencia mint elszámoltatható delegálás.** [[li-human-ai-professional-competence-2026|Li és Torrisi-Steele (2026)]] bevezetik az ember–MI szakmai kompetenciát, és 560 tanuló és 240 oktató körében azt találják, hogy a kognitív delegálás önmagában nem jósolja azt (β = −0,041, p = 0,242), míg a kognitív tulajdon és a tapasztalati ítélet igen; az oktatók hasonlóképpen elkülönítik a delegálható végrehajtást a nem delegálható ellenőrzéstől és ítéletkezeléstől.
+
+Az együttműködés egységét diáddal szemben triádként is leírják. Ebben az értelmezésben a rendszer dialogikusan reagáló tartalommal járul hozzá, miközben az episztemikai felelősség az embernél marad, és az ezt hordozó kompetencia egy harmadik elemről való generatív–értékelő érvelés, amelynek hozzájárulását magát is értékelni kell ([[conrad-dyad-triad-human-ai-collaboration-2026|Conrad, 2026]]). Az ott megnevezett hibamód a kölcsönös delegálás, amikor a feladatot a rendszer tervezi meg és ő is végzi el, az ember pedig a végeredmény olvasására marad.
 
 ## Kapcsolódások
 

@@ -2,7 +2,7 @@
 connected_resources: [writing-rhetoric-studies-in-the-loop]
 title: تخفيف الانحياز
 created: "2026-10-12T18:40:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T12:46:38-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 technology: [generative-ai, llm]
@@ -11,10 +11,14 @@ audience: [learners, instructors]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/bias-mitigation
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-27T01:40:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -91,6 +95,8 @@ connected_faqs: [ai-bias-fairness-education]
 - **التدقيق على مستوى المسار كله:** يُظهر [[antiskillbench-persona-skills-privacy-2026|تدقيق مهارات الشخصيات]] والتدقيقات المنهجية كدراسة المرشّح الأبوي قيمة تدقيق النماذج عبر شروط الهوية قبل النشر.
 - **قياس العدالة غائب إلى حدّ كبير حيث يتوسّع التحليل.** وُجد في مراجعة نطاق PRISMA-ScR لـ 421 دراسة تُطبّق معالجة اللغة الطبيعية على تقييم الطلاب للتدريس مقياس عدالة رسمي في 8 دراسات فقط (1.9%) وخطر استخدام مؤسسي في 18، بينما ظهرت حدود الدراسة في 70.5% وحمايات الخصوصية في 42.3%؛ وقرأ المؤلفان التعايش بوصفه [[llm|تبنّي النماذج اللغوية الكبيرة]] يُوسّع الذخيرة التقنية دون مكاسب متناسبة في التحقّق أو الإبلاغ عن الاستخدام المسؤول ([[nlp-student-evaluation-teaching-scoping-review-2026|Eicher & da Silva (2026)]]).
 - **حجم المجموعة ليس بديلًا عن العائق:** فقد وجّهت اثنتان من ستّ طرائق عدالة لاحقة للحدث تصحيحاتٍ إلى مجموعات متمتّعة بالفعل لأنها استخدمت حجم المجموعة لتعريف العائق؛ وأعاد تخصيص العائق بالتفاوت المرصود توجيه إحدى الطرائق بينما تركت الأخرى تقلب صفر تنبّؤات — حدٌّ لما يمكن أن تدّعيه التخفيفات اللاحقة للحدث ([[fairness-theatre-early-warning-systems-2026|McConvey et al. (2026)]]).
+
+وقارن [[villegas-ch-algorithmic-bias-reweighting-2026|Villegas-Ch et al. (2026)]] إعادة الترجيح بإزالة الانحياز التقابلي في مجموعتَي بيانات تنبؤية، فوجد أن أيًّا منهما لم يتفوّق: فقد رفع التدريب التقابلي الدقة في ASSISTments بينما وسّع مقياسَي تفاوت، وانعكس النمط في OULAD.
 
 ## التخفيف عبر مسار الذكاء الاصطناعي
 

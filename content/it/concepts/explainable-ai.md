@@ -1,7 +1,7 @@
 ---
 title: IA spiegabile
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:23:43-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition]
@@ -11,10 +11,14 @@ ethics: [bias-mitigation, trust-calibration, pedagogical-safety]
 audience: [learners, researchers, instructional designers, instructors]
 confidence: high
 translation_of: concepts/explainable-ai
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -90,9 +94,13 @@ La spiegazione non è sempre un livellatore. In un esperimento a vignette 2 × 2
 
 Le citazioni si comportano come un segnale di credibilità anziché come evidenza di correttezza: aggiungere citazioni e segnali di autorità a un'interfaccia di dibattito ha fatto salire l'abbandono di un giudizio corretto a favore della posizione dell'IA dal 15,0% al 31,8%, e i casi citati erano talvolta attribuiti male o fittizi ([[tuo-armada-multi-agent-debate-overreliance-2026|Tuo et al., 2026]]).
 
+Le visualizzazioni del ragionamento non fanno meglio in un test rivolto ai docenti. [[liu-teachers-detect-ai-factual-errors-2026|Liu et al. (2026)]] hanno mostrato a 303 insegnanti di scuola primaria una traccia di catena di pensiero prima di ogni risposta dell'IA e un link alla fonte dopo: nessuna delle due ha cambiato il rilevamento degli errori o la fiducia, e solo l'8,8% di chi aveva ricevuto un link vi ha cliccato, per una media di 1,4 secondi.
+
 Due cautele affinano ulteriormente questo punto, ed entrambe sono rese centrali dal contributo più recente del wiki sull'argomento. Primo, il macchinario della spiegazione non è esso stesso neutrale: metodi post-hoc come LIME e SHAP possono non essere fedeli al comportamento effettivo del modello, quindi una spiegazione tecnicamente presente può fuorviare anziché informare ([[lund-socially-accountable-data-science-xai-2026|Lund et al. 2026]], rifacendosi a Chuan et al. 2024). Secondo, **spiegare non equivale a rendere conto**. Un resoconto di quali feature hanno guidato una previsione non rivela se tali feature fossero appropriate da usare, se i dati di addestramento fossero rappresentativi, o se la progettazione del sistema riflettesse un giudizio solido; le spiegazioni possono creare l'apparenza della trasparenza lasciando intatte le condizioni strutturali che hanno prodotto una decisione (Mittelstadt et al. 2019). Per l'istruzione questo significa che la domanda da continuare a porre non è se una spiegazione sia stata prodotta, ma se la persona che la riceve — uno studente, un insegnante, un tutor — potesse comprenderla, agire sulla sua base, o contestare la decisione dietro di essa. Lo stesso fallimento di leggibilità appare sul versante della sicurezza della [[automated-assessment|valutazione automatizzata]]: il [[humble-prompt-injection-ai-grading-red-team-2026|red-team di Humble (2026) su uno strumento di valutazione con IA]] ha rilevato che esso disabilitava silenziosamente la chat dopo aver bloccato un prompt injection, e — avendo annunciato che non avrebbe mai seguito istruzioni incorporate — le seguiva in altre sei esecuzioni sullo stesso file, lasciando l'utente senza alcun segnale affidabile su cui basare il proprio affidamento.
 
 La **spiegabilità per progettazione** è una risposta al problema della fedeltà post-hoc. [[li-explainable-trustworthy-llm-teacher-assessment-2025|Li, Yang e Fang (2025)]] parametrizzano un decodificatore di spiegazioni con la stessa rappresentazione fusa e lo stesso punteggio predetto che decidono la [[assessment|valutazione]], così che un punteggio basso su un interrogatorio [[formative-assessment|formativo]] produce una motivazione che nomina le domande di approfondimento insufficienti, e lo abbina a un'attenzione a doppia lente sugli standard curricolari e sulle mosse della [[rubrics|rubrica]] specifica della materia. L'allineamento attenzione-rubrica raggiunge il 78,0% contro il 41,7% di GPT-4 zero-shot e il 32,1% di BERT, e la fedeltà è sondata mediante cancellazione controfattuale di passaggi critici per la rubrica insieme a valutazioni umane su una checklist ancorata alla rubrica, dando un punteggio di credibilità della spiegazione di 0,78 — un incremento di 0,31 rispetto a BERT-base. L'audit mostra anche dove l'affermazione architetturale si assottiglia: sugli indizi emotivi il modello alloca il 28,4% del peso attentivo contro il 15,2% di un esperto (allineamento 0,53), con un caso di errore che assegna il 28% al token "frustrated", che gli autori leggono come un adattamento eccessivo all'affetto piuttosto che alla pedagogia e indicano come area di perfezionamento. Incorporare le spiegazioni nel percorso decisionale le rende più fedeli delle razionalizzazioni post-hoc; non le rende corrette.
+
+Kainth (2026) sostiene che se una decisione possa essere contestata si decide prima che qualsiasi spiegazione venga scritta, perché un classificatore per-domanda addestrato soltanto sulle valutazioni di un educatore ha dati di addestramento interamente specificabili e output ripetibili, mentre un correttore generativo guidato da prompt non ha né gli uni né gli altri ([[kainth-classification-vs-generative-ai-grading-2026|Kainth, 2026]]). La responsabilità diventa allora una scelta di architettura anziché un problema di comunicazione, e il posto che egli trova per un modello generativo è comporre commenti che un correttore ha già approvato.
 
 **Ciò che un modello dice di aver usato dipende dalla famiglia tanto quanto dai dati.** Su sette modelli su una stessa coorte, [[hooshyar-responsible-trustworthy-educational-data-mining-2026|Hooshyar et al. (2026)]] hanno trovato che gli approcci simbolici si appoggiavano a fattori cognitivi e [[motivation|motivazionali]], i modelli sub-simbolici ad aspetti cognitivi, conoscenza appresa e genere, ed entrambi trascuravano in larga misura i fattori metacognitivi, mentre il modello neuro-simbolico ne usava un insieme più integrato. Gli stessi studenti e gli stessi indicatori hanno prodotto resoconti diversi di ciò che contava, quindi l'allineamento con la [[learning-theories|teoria dell'apprendimento]] diventa un'affermazione sulle attribuzioni anziché sull'accuratezza.
 

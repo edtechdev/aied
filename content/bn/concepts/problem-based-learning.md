@@ -1,7 +1,7 @@
 ---
 title: "এআই-যুগে সমস্যাভিত্তিক শিক্ষণ"
 created: "2026-08-20T06:55:00-04:00"
-updated: "2026-11-25T06:17:59-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [active-learning, collaborative-learning, scaffolding]
@@ -13,14 +13,19 @@ connected_concepts: [project-based-learning, case-based-learning, active-learnin
 connected_articles: [chen-pbl-pjbl-genai-meta-analysis-2026, pbl-structural-conditions-ai-2026, educators-engagement-ai-pbl-review-2026, genai-simulate-patient-history-pbl-2026, learn-framework-responsible-genai-pbl-2026, ai-enhanced-pbl-chatgpt-scaffolding-2026, pbl-biomedical-engineering-genai-2026, ai-pbl-computational-thinking-2026, genai-counter-learner-groupthink-2025, dai-chatbots-problem-posing-primary-2026, jiang-chatgpt-inquiry-steam-review-2026, kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, genai-scenario-based-healthcare-education-2026, chen-osman-preservice-physics-tpack-ctd-pbl-2026, facilitator-vs-ai-mediated-pbl-pharmacology-2026]
 connected_faqs: [ai-help-hurt-collaborative-learning]
 translation_of: concepts/problem-based-learning
-source_updated: "2026-11-24T08:15:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: tencent/hy4-flash:free
     role: translation
     date: "2026-11-25"
     agent: hermes-agent
 ---
+
 *ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।*
 
 > **সমস্যাভিত্তিক শিক্ষণ (PBL)** — একটি শিক্ষার্থী-কেন্দ্রিক শিক্ষাবিজ্ঞান যেখানে শিক্ষার্থীরা একটি বাস্তবসম্মত, প্রায়শই দুর্বল-কাঠামোযুক্ত সমস্যা বোঝার ও সমাধানের চেষ্টার মাধ্যমে জ্ঞান ও দক্ষতা অর্জন করে; এখানে সুবিধাকারী নির্দেশনা প্রদানের পরিবর্তে অনুসন্ধানকে পথপ্রদর্শন করেন। এআই-যুগে PBL-এর কাঠামোগত বৈশিষ্ট্য — সমস্যা-চালিত অনুসন্ধান, [[collaborative-learning|সহযোগিতামূলক জ্ঞান নির্মাণ]], নির্দেশনার উপর সুবিধাকারীর ভূমিকা, এবং [[reflection|অধিজ্ঞানাত্মক প্রতিফলন]] — ঠিক সেই শর্তগুলো হিসেবে উঠে এসেছে যার মধ্যে [[generative-ai|উৎপাদক এআই]]-এর সংযোজন শিক্ষামূলকভাবে ফলপ্রসূ হয়, প্রতিস্থাপনমূলক নয়।
@@ -59,6 +64,8 @@ PBL চিকিৎসা শিক্ষায় উদ্ভব হয় (Mc
 - **পরিস্থিতিভিত্তিক PBL-এ GenAI।** [[genai-scenario-based-healthcare-education-2026|Neto and colleagues (2026)]] স্বাস্থ্যসেবা শিক্ষায় GenAI-এর পদ্ধতিগত পর্যালোচনায় পরিস্থিতিভিত্তিক পদ্ধতির মধ্যে সমস্যাভিত্তিক শিক্ষণকেও অন্তর্ভুক্ত করেছেন; তারা পেয়েছেন যে [[prompt-engineering|প্রম্পট নকশা]] শিক্ষানির্দেশমূলক বিনির্দিষ্টকরণ হিসেবে কাজ করে এবং হাইব্রিড মানব-এআই সহযোগিতা সম্পূর্ণ স্বয়ংক্রিয় পদ্ধতির চেয়ে ভালো ফল দেয়। পর্যালোচনাটি PBL প্রসঙ্গে উৎপাদিত বিষয়বস্তুকে শিক্ষানির্দেশমূলক কাঠামোর সাথে আরও দৃঢ়ভাবে সংযোজন এবং আরও পুনরাবৃত্তিযোগ্য প্রম্পট অনুশীলনের প্রয়োজন তুলে ধরে।
 
 - **পর্যায়ক্রমিক প্রত্যাহার চূড়ান্ত পছন্দকে একটি বিচার-কার্যে রূপ দেয়।** [[abril-jimenez-human-centred-engineering-genai-2026|Abril-Jimenez et al. (2026)]]-এ 105 জন দ্বিতীয়-বর্ষের প্রকৌশল শিক্ষার্থী একটি সমস্যা অন্বেষণ ও প্রোটোটাইপ তৈরিতে GenAI ব্যবহার করেছে, তারপর সরঞ্জামগুলো ইচ্ছাকৃতভাবে সীমাবদ্ধ করে এবং মানদণ্ড আগে থেকে নির্ধারণ করে একটি সমাধান বেছে নিয়েছে। লেখকেরা সেই সীমাবদ্ধতাকেই, টুলটিকে নয়, সমালোচনামূলক মূল্যায়নের কৃতিত্ব দেন।
+
+পরীক্ষার স্কোরের প্রমাণ এখন সেই নকশা-যুক্তিগুলোর পাশেই বসে আছে, এমন এক নকশায় যা এআই-কে আলাদা করে দেখতে পারে না। 121 জন চতুর্থ বর্ষের জরুরি চিকিৎসা শিক্ষার্থীর একটি স্ব-নিয়ন্ত্রিত গবেষণায়, দুটি শিক্ষাদান-পর্ব জুড়ে চূড়ান্ত পরীক্ষার স্কোর ছিল ChatGPT-সহ PBL-এ 68.97 বনাম তার আগে 60.23, গড় ব্যবধান 8.74 (95% CI 7.16–10.31), এবং উত্তীর্ণের হার 55.4% থেকে বেড়ে 78.5% হয়েছে ([[cheng-chatgpt-problem-based-learning-emergency-medicine-2026|Cheng et al., 2026]])। লেখকরা স্পষ্ট করেছেন যে PBL ও ChatGPT একসঙ্গে, একটি নির্দিষ্ট ক্রমে, ভিন্ন বিষয়ে প্রবেশ করেছে, তাই এই লাভটি পুরো শর্তের প্রাপ্তি, মডেলের নয়।
 
 - **এআই টিউটরের জ্ঞান প্রদান বহন করতে পারে, কিন্তু দলগত শিক্ষণের সামাজিক নিয়ন্ত্রণ বহন করতে পারে না।** একটি চার-সপ্তাহের ফার্মাকোলজি আধা-পরীক্ষায় [[facilitator-vs-ai-mediated-pbl-pharmacology-2026|Shetty & Rao (2026)]] পেয়েছেন যে এআই-মধ্যস্থ PBL সুবিধাকারী-নেতৃত্বাধীন শিক্ষাগত লাভের সমান (between-group p = 0.474), অথচ সুবিধাকারী-নেতৃত্বাধীন গোষ্ঠী দলগত গতিশীলতা (26.51 বনাম 24.74, p = 0.035) ও সমালোচনামূলক চিন্তা (14.75 বনাম 13.09, p < 0.001)-এ সুবিধা ধরে রেখেছে।
 

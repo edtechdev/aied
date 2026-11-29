@@ -1,7 +1,7 @@
 ---
 title: "Référentiel"
 created: "2026-08-09T16:52:03-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 technology: [generative-ai, llm]
 assessment: [assessment]
@@ -10,10 +10,14 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation, benchmark]
 translation_of: concepts/benchmark
-source_updated: "2026-11-22T12:23:33-05:00"
+source_updated: "2026-11-27T06:02:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -97,6 +101,10 @@ Les classements de détecteurs répondent à une autre question. Le [classement 
 Certains référentiels existent pour comparer l'accès plutôt que la capacité. [Fab AI](/resources/fab-ai-benchmark-leaderboard/) évalue des modèles pour l'éducation dans des pays à revenu faible ou intermédiaire sur la pédagogie, la littératie fondamentale, les besoins éducatifs particuliers et le handicap, ainsi que le raisonnement visuel, avec des colonnes de prix, de nombre de paramètres et de poids ouverts à côté du score. L'écart — les modèles de pointe proches de 90 % et les modèles ouverts de moins de 2B entre 21 % et 43 % — rend l'arbitrage de déploiement explicite.
 
 La distinction mérite d'être conservée. Un score de classement est une affirmation portant sur un ensemble d'items fixe, jamais sur une classe, et ces trois instruments ne s'accordent pas sur ce que l'évaluation éducative a pour but.
+
+La composition des tâches est la part qu'un classement peut masquer. Le [[yu-cc-eval-tcsol-benchmark-2026|CC-Eval de Yu]] note onze modèles gratuits ou de première gamme sur six tâches d'enseignement de poids égal et constate que l'écart entre les tâches au sein d'un même modèle dépasse l'écart entre modèles : la culture et la pragmatique allaient de 70,5 à 94,9, tandis que le meilleur modèle atteignait 8,9 % pour localiser le standard du manuel qu'un passage enfreint.
+
+[[chowdhury-geodial-multimodal-tutoring-dataset-2026|Chowdhury et coll. (2026)]] ont publié GeoDial, 1 341 dialogues de géométrie entre enseignants et étudiants dont environ 45 % des tours portent des surlignages de figure ; les modèles affinés ont amélioré les mots mais pas les surlignages visuels.
 
 ## Idées fausses courantes
 

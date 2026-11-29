@@ -8,12 +8,16 @@ technology: [generative-ai]
 discipline: [medical education, engineering education]
 level: [higher ed]
 confidence: high
-updated: "2026-11-08T13:51:25-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/problem-based-learning"
-source_updated: "2026-11-24T08:15:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -62,6 +66,8 @@ Meta-analisis tiga tingkat yang menggabungkan PBL yang didukung GenAI dengan pem
 - **Penarikan bertahap mengubah pilihan akhir menjadi tugas pertimbangan.** Dalam [[abril-jimenez-human-centred-engineering-genai-2026|Abril-Jimenez et al. (2026)]], 105 siswa teknik tahun kedua menggunakan GenAI untuk mengeksplorasi masalah dan membangun prototipe, lalu memilih solusi dengan alat yang sengaja dibatasi dan kriteria yang ditetapkan lebih dulu. Para penulis mengaitkan evaluasi kritis itu pada pembatasan tersebut, bukan pada alatnya.
 
 - **AI dapat membawa penyampaian pengetahuan tutor tetapi tidak regulasi sosial pembelajaran kelompok.** Dalam kuasi-eksperimen farmakologi selama empat minggu, [[facilitator-vs-ai-mediated-pbl-pharmacology-2026|Shetty & Rao (2026)]] menemukan bahwa PBL yang dimediasi AI menyamai perolehan akademik yang dipimpin fasilitator (p antarkelompok = 0.474), sementara kelompok yang dipimpin fasilitator mempertahankan keunggulan dalam dinamika kelompok (26.51 vs 24.74, p = 0.035) dan berpikir kritis (14.75 vs 13.09, p < 0.001).
+
+Bukti skor ujian kini berdiri di samping argumen-argumen desain itu, dalam desain yang tidak dapat mengisolasi AI. Dalam studi berdesain kendali-diri atas 121 mahasiswa tahun keempat kedokteran gawat darurat, skor ujian akhir lintas dua fase pengajaran adalah 68.97 dengan PBL berbantuan ChatGPT berbanding 60.23 sebelumnya, selisih rata-rata 8.74 (95% CI 7.16–10.31), dan tingkat kelulusan naik dari 55.4% menjadi 78.5% ([[cheng-chatgpt-problem-based-learning-emergency-medicine-2026|Cheng dkk., 2026]]). Para penulis menegaskan bahwa PBL dan ChatGPT masuk bersama-sama, dalam urutan tetap, pada topik yang berbeda, sehingga keuntungannya melekat pada seluruh kondisi alih-alih pada modelnya.
 
 ## PBL vs. pedagogi terkait
 

@@ -2,7 +2,7 @@
 
 title: "La fracture numérique"
 created: "2026-08-13T18:07:54-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13]
 type: concept
 connected_resources: [public-ai-libraries]
@@ -10,10 +10,14 @@ foundations: [ai-education, ai-literacy]
 ethics: [accessibility, equity-in-ai-education]
 confidence: high
 translation_of: concepts/digital-divide
-source_updated: "2026-11-21T10:00:49-05:00"
+source_updated: "2026-11-25T21:00:12-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -64,6 +68,8 @@ Le tournant de l'inférence en périphérie ajoute une dimension matérielle à 
 
 - **Désagréger l'usage, pas seulement l'accès.** La [[raut-ai-rural-education-india-2026|revue intégrative de Raut]] rapporte que parmi les adolescents ruraux indiens de 14 à 16 ans, 85,5 % des garçons et 79,4 % des filles ont dit pouvoir utiliser un smartphone, si bien que la disponibilité du foyer sous-estime un écart de genre dans l'usage concret.
 
+- **Le niveau de ressources détermine quelle IA parvient dans une classe.** Une revue de cadrage de l'IA en éducation médicale a constaté que les contextes à faibles revenus rapportaient des outils conversationnels accessibles, comme Snapchat AI, pour les devoirs et la préparation aux examens, tandis que les contextes mieux dotés déployaient des systèmes spécialisés, dont des outils de dépistage prénatal, des plateformes d'enseignement par cas virtuels et des systèmes de soutien clinique ([[ma-ai-medical-education-lmic-2026|Ma et al. (2026)]]). Les obstacles déclarés — disponibilité de l'infrastructure, accès au réseau, confidentialité des données et adaptation linguistique — relèvent des premier et deuxième niveaux de la fracture plutôt que de la seule capacité des modèles, ce qui fait de cette question une question d'[[equity-in-ai-education|équité]] autant que de technique.
+
 ## L'IA creuse (et peut combler) les fractures
 
 L'IA ajoute de nouvelles couches aux implications d'équité de la technologie. Le biais algorithmique peut affecter de manière disproportionnée les apprenants issus de communautés marginalisées, et la [[ai-literacy|littératie en IA]] — la capacité à comprendre, évaluer de manière critique et atténuer les biais et les risques de l'IA — est elle-même un facteur clé pour déterminer si l'IA élargit ou réduit les écarts. La [[research-methods-aied|recherche]] montre que les éducateurs dotés d'une plus grande littératie en IA sont plus efficaces pour identifier et atténuer les résultats biaisés. La fracture numérique à l'ère de l'IA n'est donc pas simplement un problème technique d'approvisionnement, mais une question de justice et de participation : qui peut accéder à l'IA, qui peut l'utiliser de manière critique, et qui en bénéficie.
@@ -90,6 +96,8 @@ L'enseignement scolaire structuré de l'IA est un catalyseur psychologique mais 
 
 - **Cette fracture est peut-être moins profonde que celle de l'internet.** En appariant l'usage d'IA générative de 2025 de chaque pays à l'année internet où l'usage global était comparable, l'écart éducatif était plus faible dans 13 des 16 pays appariables sur 35 ([[watanabe-genai-education-gap-europe-2026|Watanabe (2026)]]).
 - **Un palier de capacité se niche à l'intérieur de l'accès.** Les enseignants qui payaient eux-mêmes un abonnement mensuel de 20 dollars rapportaient plus d'erreurs et des fonctionnalités restreintes que leurs collègues dotés de comptes institutionnels payants — une fracture dans ce que l'outil peut faire, plutôt que dans sa disponibilité ([[negash-genai-lecturers-somaliland-2026|Negash (2026)]]).
+
+[[kreutz-media-repertoires-2026|Kreutz (2026)]] reformule le troisième niveau comme une propriété de la structure du répertoire : la fracture liée à l'IA est l'inégalité des possibilités de construire un répertoire médiatique lié à l'apprentissage, dans lequel l'IA générative se combine à des manuels, à des sources spécialisées et à un soutien social pour la vérification, plutôt qu'une affaire d'accès ou de compétence seule.
 
 ## Connexions aux concepts associés
 

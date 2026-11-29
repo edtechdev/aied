@@ -2,16 +2,20 @@
 connected_resources: [clarity, pedagogical-promptbook, snorkl]
 title: "Feedback"
 created: "2026-10-14T22:14:00-04:00"
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-11-29T13:23:43-05:00"
 type: concept
 assessment: [ai-feedback-quality, assessment, automated-assessment, feedback, feedback-literacy, formative-assessment, peer-assessment]
 connected_faqs: [developing-ai-tutor, ai-feedback-at-scale]
 confidence: high
 translation_of: "concepts/feedback"
-source_updated: "2026-11-22T12:23:33-05:00"
+source_updated: "2026-11-22T14:15:40-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -89,6 +93,7 @@ L'IA cambia il feedback in tre direzioni conseguenti, ciascuna delle quali alza 
 - **La [[personalized-learning|personalizzazione]] è un vettore di bias.** Tenendo costanti i saggi di ottava, quattro LLM lodavano eccessivamente e trattenevano la critica per gli studenti marcati da razza, lingua o disabilità — così che quali attributi dello studente alimentino un sistema di feedback è una decisione di equità, non neutra ([[marked-pedagogies-linguistic-bias-writing-feedback|Tan, Phalen e Demszky (2026)]]).
 - **Le spiegazioni vanno testate, non date per attendibili.** Per la valutazione della qualità dell'insegnamento basata sulla rubrica, le attribuzioni SHAP indipendenti dal modello si sono rivelate più fedeli delle razionalizzazioni generate dagli LLM: eliminare le frasi classificate in cima spostava le previsioni in modo più coerente, e SHAP si trasferiva tra architetture mentre le auto-spiegazioni degli LLM no ([[shap-llm-rationales-teaching-quality-assessment|Bueno et al., 2026]]).
 - **Richieste di valutazione a carico di chi apprende.** Poiché il feedback dell'IA può essere inaccurato o allucinato, gli studenti devono giudicare se [[trust|fidarsi]] e agire su di esso. È qui che [[feedback-literacy|alfabetizzazione al feedback]] e [[trust-calibration|calibrazione della fiducia]] diventano decisive: [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]] mostrano che solo gli studenti alfabetizzati al feedback convertono il feedback dell'IA in guadagni di [[self-regulated-learning|apprendimento autoregolato]], mentre la [[llm-fallacy-misattribution|LLM fallacy]] coglie come gli studenti possano attribuire eccessivamente al feedback dell'IA il merito della propria competenza.
+- **La critica della rubrica su una bozza della macchina costruisce il giudice.** In una valutazione di psicologia del secondo anno, gli studenti hanno valutato un comunicato stampa redatto da ChatGPT rispetto alla rubrica di correzione prima di revisionarlo; il 94% ha giudicato la copertura di obiettivi e metodi al livello di credito o inferiore, mentre il 92% ne ha promosso lo stile, e un coinvolgimento precoce con la rubrica prediceva revisioni migliori dell'elaborato (d = 0,36) ([[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond e Nicholls, 2025]]).
 
 - **Utilità e autorità sono verdicti separati.** Tredici studenti universitari a cui si disse che ChatGPT aveva valutato il loro scritto trovarono il feedback chiaro e utile, eppure quasi tutti separavano quel giudizio dall'accettare il sistema come valutatore, una scissione di fiducia a due verdicti che rende la trasparenza un intervento istruzionale ([[student-perspectives-ai-writing-grading-2026|AlGhamdi, 2026]]).
 

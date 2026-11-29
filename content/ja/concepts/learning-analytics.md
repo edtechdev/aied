@@ -1,7 +1,7 @@
 ---
 title: ラーニングアナリティクス
 created: "2026-10-10T22:38:09-04:00"
-updated: "2026-11-08T10:12:52-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [knowledge-tracing, student-modeling, edtech-platform]
@@ -12,10 +12,14 @@ confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-analytics
-source_updated: "2026-11-17T09:26:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -53,6 +57,7 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 - **関与のアナリティクス:** [[student-engagement|関与の測定]]と[[engagement-intensity-learner-modeling|強度のモデル化]]が、学生が AI システムとどう相互作用するかを定量化します。
 - **完了率は関与の崩壊を隠しうる。** グループ単位で無作為化された[[higher-ed|大学]]の試験では、コース統合型の[[intelligent-tutoring|AI 家庭教師]]が宿題の提出を変えなかった一方で、プラットフォームへの参加は急落しました。ページ閲覧は 0.37 標準偏差、活動日は 0.51 の低下です。したがって重要だったアナリティクスのシグナルは、平坦なままの完了率ではなく、ツールが置き換えた活動でした（[[liu-course-integrated-ai-tutoring-rct-2026|Liu et al. (2026)]]）。
 - **フィードバックのアナリティクス:** [[teaching-feedback-classification-benchmark|フィードバックの分類]]と[[ai-feedback-quality|質の評価]]が、学生が受け取るフィードバックを分析します。
+- **教授についての証拠としてのフィードバック。** 検索拡張のパイプラインが、4 つのコホートからの 6,072 件の採点フィードバックをカリキュラムに整合した誤りのパターンに変え、人間のレビュー者との一致率は記録の 89.1% で、専門家が設計した分類体系の 74.7% を上回りました。教授チームはそのパターンを用いてコースの改訂を提案しました（[[hua-curriculum-aligned-feedback-rag-2026|Hua et al., 2026]]）。
 - **ネットワーク分析:** [[misiejuk-cognitive-offloading-prompting-2026|共起ネットワーク分析]]と[[epistemic-emotions-collaborative-problem-solving|認識論的ネットワーク分析]]が、相互作用のパターンを明らかにします。
 - **プライバシーの緊張:** アナリティクスがより細かく AI 駆動になるにつれて、[[privacy|プライバシー]]の懸念は増大します。
 - **学生データのためのガバナンス見直しの枠組み。** LEAGUE は 6 つの柱——合法性、[[equity-in-ai-education|公平性]]、主体性、ガバナンス、有用性、設計による倫理——を提案し、FERPA と GDPR の遵守を床とし、モデルがドリフトするにつれ定期的な再評価を推奨しています（[[league-ethical-governance-student-data-2026|Varadaraju & Vijayakumar (2026)]]）。
@@ -67,6 +72,8 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 
 ラーニングアナリティクスは、正典的には、学習者の活動がデータを生み、それが尺度と指標に処理され、**介入**へと翻訳され、そして介入が学習者活動へフィードバックして輪を閉じる、というサイクルとして枠づけられます。介入の段階こそが、アナリティクスを単なる監視や予測から区別するものです。それがなければ、アナリティクスは記述し旗を立てるだけで、学習を変えることはありません。このサイクルは、AI ツール（ダッシュボード、フィードバック生成器、処方的な推薦器）がパイプラインのどこに位置し、どの段階を自動化するかを理解するための組織的な枠組みです。
 
+同じコースのデータと同じ三つの仕様を与えられた二つのコーディングエージェントは、それぞれ動作するダッシュボードを作り上げ、どちらも、どの仕様も要求していなかったリスクの列——On Track、Monitor、At Risk——を加えました。その列は六つの CSV ファイルを統合するコードの中で作られたため、あらゆるグラフに先行し、インターフェースのレビューがその閾値を定めた規則に出会うことはありません（[[bakharia-hidden-inference-agentic-dashboards-2026|Bakharia, 2026]]）。
+
 学習者向けダッシュボードは、その到達範囲と同じ程度にしか優れていません。香港の第 9 学年の執筆研究では、プロンプト分類器はマクロ F1 0.757 に達し、46 人の学生の約 3 分の 1 が 3 つの生成 AI 使用ダッシュボードを開き、写し取りと学習志向の[[prompt-engineering|プロンプティング]]におけるグループ差は信頼できるものではありませんでした（[[learning-analytics-genai-secondary-writing-2026|Fong et al. (2026)]]）。
 
 アナリティクスは、学生が課題に取り組む前にその課題を監査できる。STEM分野の学部生26名を対象とした4回のフォーカスグループでは、ディスカッションボードの知覚有用性はプラットフォームではなくプロンプトの認知的要求水準に沿って変化しており、それゆえ設計上の対応は、作成途中のプロンプトを分類して修正案を提案する教員向けダッシュボードとなっている（[[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner and Nugent, 2026]]）。検出にはこれと鏡像関係にある盲点がある。5,000件を超えるプロンプトを572問の問題バンクと照合したところ、121件が類似度75の閾値を超え、手作業によるレビューで74件が解答を求めるものと確認されたため、逐語的なコピーは可視化されたが言い換えは可視化されなかった（[[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski, Barry and Dosse, 2026]]）。
@@ -74,6 +81,7 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 [[qualitative-research|質的]]データの頻度符号化は入口であり、判定ではありません。10 人の参加者の研究では、ある教師は頻度符号化を生産的な入り方として読み、他の教師はそれが希だが決定的な回答を覆い隠すと警告しました。そのため設計は、すべての集約ビューを学生の原文のテキストに結び戻しています（[[wordstream-glass-learning-analytics|Nguyen et al. (2026)]]）。
 
 ## 記述から介入へ
+
 - **エビデンス基盤はまだ介入のエビデンスではない。** 学生、専門分野、教育者、機関の水準にわたる四つの研究を統合し、[[learning-analytics-genai-learning-design|Rienties, Divjak and Law (2026)]]は、この分野が横断的、[[self-report-measures|自己申告]]、談話ベース、専門家の判断によるデザインに支配されていることを見出し、因果的な機構とより長期的で分配的な成果を検証する介入研究を求めています。
 - **介入の種類は相互に置き換え可能ではありません。** 39件の実験的・準実験的研究を対象としたPRISMAレビューは、[[self-regulated-learning|自己調整]]と知識の成果に結びついたプロンプト、注意の過程に結びついたキュー、行動的エンゲージメントに結びついたナッジを見いだしました。したがって、介入はそれが狙う成果に合わせて選ぶべきです（[[rako-prompts-cues-nudges-systematic-review-2026|Rako, Šimić and Rienties, 2026]]）。
 
@@ -93,6 +101,8 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 補完的な研究系列は、アナリティクス自身の*解釈*を標的にします。[[factria-responsible-institutional-analytics-2026|Marques et al. (2026)]]の FACTRIA 枠組みは、指標の背後にあるバイアス要因——パイプライン、制度的、コース、人口統計——を組織化し、省察を促すチャットボットが、11 人の関係者が 1 件あたり測った下位要因を 1.41 から 3.45 へ引き上げ（d = 2.15）、彼らを直接的な読みから条件的な読みへと移行させました。
 
 - フィードバックのために集められた痕跡と、評点のために集められた痕跡は、別の行動です。学習者が、ある記録が評価されるかもしれないと知ると、その記録が見せるものを管理するようになるため、ログは学習そのものと同じ程度に、学習の提示を測っていることになります（[[nakamura-observability-authenticity-paradox-stem-assessment-2026|Nakamura, 2026]]）。
+
+[[lluch-learning-analytics-self-regulation-2026|Lluch Molins and Lindín Soriano (2026)]]は、学生が、リスクのある学生についてのアナリティクスに職員や機関が行動を起こすことを、同じ情報を自分自身の意思決定に用いることよりも強く期待していることを見いだしました。これは、自己調整の支援として提示されるアナリティクスにおける期待のずれを示しています。
 
 ## 方法とネットワーク分析
 
@@ -120,7 +130,7 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 
 ## つながり
 
-ラーニングアナリティクスは[[knowledge-tracing|知識追跡]]（中核的な分析）、[[formative-assessment|形成的評価]]（アナリティクス駆動の評価）、[[student-modeling|学生モデリング]]（アナリティクスが埋める学習者の表現）、[[privacy|プライバシー]]（[[ethics|倫理]]的な制約）、そして[[edtech-platform|EdTech プラットフォーム]]（アナリティクスが展開される場）と結びついています。処方的なアナリティクスがますます[[simulating-students|シミュレートされた学習者]]で評価されるようになるため——統制された検証で合成の学生コホートが実在のコホートを代替する場面——ラーニングアナリティクスは学生シミュレーションとも結びついています。
+ラーニングアナリティクスは[[knowledge-tracing|知識追跡]]（中核的な分析）、[[formative-assessment|形成的評価]]（アナリティクス駆動の評価）、[[student-modeling|学生モデリング]]（アナリティクスが埋める学習者の表現）、[[privacy|プライバシー]]（[[ethics|倫理]]的な制約）、そして[[edtech-platform|EdTech プラットフォーム]]（アナリティクスが展開される場）と結びついています。処方的なアナリティクスがますます[[simulating-students|シミュレートされた学習者]]で評価されるようになるため——統制された検証で合成の学生コホートが実在のコホートを代替する場面——ラーニングアナリティクスは学生シミュレーションとも結びついています。それは[[learning-environments-as-systems|システムとしての学習環境]]が引き出す伝統の一つであり、それが閉じるループは、その立場が一つ上の水準と整合させることを求めるループです。
 
 - **ダッシュボードが可視にするものが、教師が何に基づいて行動するかを決めます。** [[ai-supported-lecturer-decision-making-2026|Köroğlu et al. (2026)]]は 27 件の実証研究（2016–2025）をレビューし、8 つの意思決定類型にわたる AI 支援の講師の意思決定についての社会技術的な分類法を構築しました。教授的、カリキュラム、評価、フィードバック、学習環境、感情的、管理的、倫理的です。ラーニングアナリティクスダッシュボードが最も頻繁に報告されたシステムであり、符号化は、行動的なテキストとログデータが知らせられる教授的、フィードバック、評価の意思決定への支援の集中を示し、感情的、倫理的、カリキュラム、学習環境の意思決定はほとんど支援されませんでした。著者らはこれを、能力の限界ではなく注意の効果として読みます。システムが行動的な学生データを可視にし実行可能にしたため、動機づけ、[[metacognition|メタ認知]]、感情、環境への関心は、データが講師に検討を招いた範囲の外に落ちました。
 - **AI の分析を教室の談話に変えること自体が、教師の技能である。** 四つの中等数学の授業で、一人の教師の 47 回の全体での編成が、学生の根拠を選び順序づけることでダッシュボードの出力を集合的な議論に変え、研究は反復して現れる四つの型を名指しています（[[ai-integrated-math-argumentation-teacher-noticing-2026|Lee, Park and Lee (2026)]]）。

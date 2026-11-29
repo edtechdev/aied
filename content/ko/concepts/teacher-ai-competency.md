@@ -1,7 +1,7 @@
 ---
 title: 교수자의 AI 역량
 created: "2026-05-08T10:44:35-04:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 connected_faqs: [faculty-ai-competencies, addressing-common-misconceptions-ai-education, faculty-development-ai]
 type: concept
 foundations: [ai-literacy, educational-development, teacher-role]
@@ -13,10 +13,14 @@ level: [k 12, higher ed]
 confidence: high
 connected_resources: [claw-ed, eduprompts, playlab, teacher-hive, teacherserver]
 translation_of: concepts/teacher-ai-competency
-source_updated: "2026-11-29T02:40:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -159,6 +163,8 @@ connected_articles: [yip-preservice-lesson-planning-genai-judgement-2026, feng-a
 한 심리측정 연구는 [[teacher-education|언어 교사 교육]] 안에서 AI 리터러시를 측정하는 교사의 AI 리터러시 척도(TAILS)를 개발하여, ED-AI 프레임워크의 여섯 차원을 실행에 옮겼습니다. 이 도구는 학생이나 일반 사용자를 위해 쓰인 평가가 교사를 위한 평가에서 비어 있는 공백을 다룹니다.
 
 이후 도구의 지형 자체가 검토되었습니다. [[assessing-teachers-ai-literacy-measurement-tools-2026|Zainal, Mohd Matore와 Maat(2026)의 교사 AI 리터러시 측정 도구에 관한 체계적 고찰]]은 사용 가능한 척도들이 실제로 무엇을 측정하고 어디서 갈라지는지를 비교하며, 하나를 채택하기 전에 먼저 읽어야 할 문헌입니다.
+
+[[wu-yi-wang-genai-readiness-scale-teachers-2026|Wu, Yi와 Wang(2026)]]은 그런 도구들이 놓치는 부분을 메우기 위해 GAIRS-T를 구축했습니다: 교사가 무엇을 위임하고 무엇을 점검하는지를 서술하는 두 차원, 즉 인간–AI 과업 분담과 비판적 주체성입니다. 중국 K-12 교사 284명을 대상으로 여섯 요인 모형은 좋은 적합도를 보였습니다(CFI = 0.985, RMSEA = 0.044).
 
 프로그램이 역량을 움직일 수 있다는 증거는 도구 문헌보다 얇습니다. [[khayitov-preservice-teacher-ai-competence-quasi-experiment-2026|Khayitov (2026)]]는 우즈베키스탄의 여섯 기관에 걸친 준실험을 보고하며, 높은 수준에 있는 예비 교사의 비율이 13.9%에서 47.9%로 상승했지만, 결과는 집계된 빈도로 유지되었고 각 학생은 자신의 강사가 평가했습니다.
 

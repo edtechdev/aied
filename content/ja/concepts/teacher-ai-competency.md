@@ -1,7 +1,7 @@
 ---
 title: 教師の AI リテラシー
 created: "2026-10-10T22:55:24-04:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 connected_faqs: [faculty-ai-competencies, addressing-common-misconceptions-ai-education, faculty-development-ai]
 type: concept
 foundations: [ai-literacy, educational-development, teacher-role]
@@ -12,11 +12,15 @@ audience: [faculty developers, learners, instructors]
 level: [k 12, higher ed]
 confidence: high
 connected_resources: [claw-ed, eduprompts, playlab, teacher-hive, teacherserver]
-source_updated: "2026-11-29T02:40:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_of: concepts/teacher-ai-competency
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -158,6 +162,8 @@ connected_articles: [yip-preservice-lesson-planning-genai-judgement-2026, feng-a
 心理測定の研究は、[[teacher-education|言語教師教育]]の中でAIリテラシーを測定する教師のAIリテラシー尺度(TAILS)を開発し、ED-AI枠組みの6つの次元を具体化しました。この測定器具は、学生や一般の利用者向けに書かれた評価の欠落を埋めるものです。
 
 測定器具の状況自体もその後レビューされています。[[assessing-teachers-ai-literacy-measurement-tools-2026|Zainal, Mohd Matore and Maat の2026年の教師AIリテラシー測定器具に関するシステマティックレビュー]]は、入手可能な尺度が実際に何を測り、どこで分岐するかを比較しており、どれかを採用する前にまず読むべきものです。
+
+[[wu-yi-wang-genai-readiness-scale-teachers-2026|Wu、Yi、Wang（2026）]]は、それらの測定器具が取りこぼしているもの——人間とAIの課題分担と批判的な主体性、すなわち教師が何を委ね、何を確認するかを記述する2つの次元——を捉えるために GAIRS-T を構築しました。中国の K-12 教師284名では、6因子モデルは良好に適合しました（CFI = 0.985、RMSEA = 0.044）。
 
 プログラムがコンピテンシーを動かしうるという証拠は、測定器具の文献よりも薄いものです。[[khayitov-preservice-teacher-ai-competence-quasi-experiment-2026|Khayitov (2026)]]は、ウズベキスタンの6つの機関にわたる準実験を報告しており、高い水準にある養成課程の学生の割合は13.9%から47.9%へ上昇しましたが、結果は集計された頻度として保持され、各学生は自分の指導者が評定しました。
 

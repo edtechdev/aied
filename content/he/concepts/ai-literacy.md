@@ -1,7 +1,7 @@
 ---
 title: אוריינות AI
 created: "2026-10-12T19:00:00-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-29T13:06:59-05:00"
 type: concept
 foundations: [academic-integrity, ai-education, ai-literacy, educational-development]
 technology: [generative-ai, llm]
@@ -11,10 +11,14 @@ connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence, faculty-ai-com
 confidence: high
 connected_resources: [education-agent-skills, eduprompts, mglearn, onmicro-ai, playlab, pressing-prompts, student-guide-to-ai, vibes-diy, fpds-apps-and-resources, okstate-ai-oer-case-studies-doers-2026, luddy-ai-teaching-gallery]
 translation_of: concepts/ai-literacy
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -36,6 +40,7 @@ connected_articles: [age-tiered-ai-literacy-guidebooks-2026, ago-prompt-literacy
 connected_videos: [a-new-ai-literacy]
 connected_podcasts: [ai-literacy-output-versus-system, performance-illusion]
 ---
+
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
 
 > **אוריינות AI** — הידע, המיומנויות וההנכיונות הקריטיות הנדרשים כדי להבין, להעריך ולהשתמש ביעילות ב‑AI [[ai-technologies|טכנולוגיות]] בהקשרים חינוכיים. אוריינות AI משתרעת על פני הבנה יסודית של אופן פעולתו של AI, מיומנות מעשית בשימוש בכלי AI, [[ai-ed-evaluation|הערכה קריטית של AI]] של תוצרים, ומודעות אתית למשמעויותיו החברתיות של AI.
@@ -99,6 +104,8 @@ connected_podcasts: [ai-literacy-output-versus-system, performance-illusion]
 **מערך הממדים תלוי במי שמלמדים.** [[feng-ai-literacy-psychological-dimensions-2026|Feng ו-Carolus (2026)]] סיננו 2,642 רשומות ל-58 מחקרי חינוך בית-ספרי ומצאו שלוש בניות תחת שם אחד: שישה ממדים למורים, שמונה לתלמידים ומערך מונחה-החלטה לאנשי מנהל. ידע ומיומנויות AI, אתיקה והשלכות חברתיות, כשירות ב-GenAI וממד פסיכולוגי משותפים לשלושתם. הממד הפסיכולוגי מתפצל ליסודות קוגניטיביים — חשיבה ב-20 מחקרים, [[metacognition|מטא-קוגניציה]] ב-8, מוכנות קוגניטיבית ב-7 — וליסודות לא-קוגניטיביים, ובהם עמדות ב-16, [[self-efficacy|יעילות עצמית]] ב-9, מוטיבציה ב-9 ומוכנות רגשית ב-6.
 
 תיווך מותנה עדכני מעניק לטענת ההתפתחות הזו מנגנון. [[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan, Fang ו-Zou]] סקרו 421 סטודנטים לתואר ראשון ומצאו שאוריינות [[feedback|משוב]] נשאה 71.98% מהקשר בין שימוש ב-GenAI לחשיבה ביקורתית מדווחת-עצמית, כאשר המסלול הישיר הפך לא-מובהק עם כניסת המתווך. חשיבה רפלקטיבית מיתנה את המבנה: ברמת השתקפות גבוהה האפקט עבר כמעט כולו דרך [[feedback-literacy|אוריינות המשוב]], ואילו ברמת השתקפות נמוכה השימוש נקשר ישירות לחשיבה ביקורתית — הדפוס שחשבון של מיומנויות בלבד היה מפרש בטעות כיתרון.
+
+לכיול יש אובייקט שני: לא רק עד כמה לבטוח בפלט, אלא מה חוסר ראיות מצדיק. פסק-דין של חדשנות — "לא מצאתי עבודה קודמת שטוענת את הטיעון הזה; הוא נראה חדש" — אוגד בתוכו חיפוש, השוואה והסקה מאי-גילוי, ושלושתם יכולים להיכשל בנפרד, כך שאותו משפט יכול להיות מכויל היטב לגבי החיפוש ומכויל רע לגבי הטענה ([[bellingham-novelty-assessment-ai-literacy-2026|Bellingham & Alrofiai, 2026]]). הכלל שהם גוזרים ממנה הוא כיול טענות — חפשו יותר או טענו פחות — מה שהופך מיומנות הנחיה לשיפוט לגבי מה שהחקירה שמאחורי התשובה יכולה לתמוך בו.
 
 ## כיצד אוריינות AI מתפתחת
 

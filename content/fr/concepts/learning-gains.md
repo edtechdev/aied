@@ -1,7 +1,7 @@
 ---
 title: "Gains d'apprentissage"
 created: "2026-08-09T16:52:03-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 assessment: [assessment]
 audience: [learners]
@@ -11,10 +11,14 @@ connected_faqs: [top-10-findings-ai-education-instructors, research-gaps-aied, d
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-gains
-source_updated: "2026-11-21T02:34:45-05:00"
+source_updated: "2026-11-24T09:30:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -97,6 +101,8 @@ L'ensemble des données probantes — méta-analyses, essais contrôlés randomi
 - **L'IA centrée sur la rétroaction fonctionne.** [[genai-educational-outcomes-meta-analysis|La rétroaction par l'IA]] figure parmi les applications les plus efficaces de l'IA générative ; [[ai-feedback-critical-thinking-writing-2026|la rétroaction par l'IA en écriture]] améliore la pensée critique lorsqu'elle est associée à un enseignement. Dans une expérience de terrain, [[gpt4-feedback-student-activation-2026|Geschwind et coll. (2026)]] ont montré que les étudiants recevant une rétroaction individuelle de GPT-4 sur des tâches ouvertes présentaient les plus grands gains d'apprentissage de contenu (environ 0,11, p < 0.10 ; montant à 0,16 parmi ceux qui avaient effectivement reçu une rétroaction au préalable) — un effet porté par la fourniture fiable et constante de l'IA plutôt que par une supériorité intrinsèque, puisque les résultats des groupes de pairs égalaient ceux de l'IA lorsqu'une [[peer-assessment|rétroaction par les pairs]] de haute qualité était effectivement délivrée. Les partenaires de critique que sont les grands modèles de langue en écriture étendent ce résultat à une rétroaction itérative et collaborative : [[oppenheimer-llms-collaborative-learning-partners-2026|Oppenheimer, Cash et Connell Pensky (2025)]] ont trouvé des gains significatifs sur un semestre en écriture argumentative, en [[prompt-engineering|ingénierie des invites]] et en qualité de réponse à la rétroaction de l'IA (tous p < .001, environ un écart-type entier par dimension), avec des gains apparaissant même sur des dissertations rédigées sans soutien des grands modèles de langue — la preuve d'une compétence durable plutôt que d'une simple dépendance à l'outil, bien que l'absence de condition témoin limite l'attribution causale.
 - **Des étayages structurés produisent des gains.** [[scaffolding-srl-feedback-genai-human-peers|La rétroaction autorégulée étayée]] et [[learner-ai-interaction-patterns-oop|la conception de l'interaction]] montrent des gains petits mais significatifs lorsque l'IA est conçue pour accompagner.
 - **L'IA dans les contextes collaboratifs et fondés sur les problèmes aide lorsqu'elle est structurée.** [[ai-enhanced-pbl-chatgpt-scaffolding-2026|L'apprentissage par problèmes amélioré par l'IA]], [[ai-assisted-collaborative-learning-model-dbr|l'apprentissage collaboratif assisté par l'IA]] et [[ccct-cooperative-learning-technique|les techniques coopératives conçues par l'IA]] rapportent des gains significatifs.
+
+- **Un résultat nul précis dans un grand essai d'[[adaptive-learning|apprentissage adaptatif]] assisté par ordinateur.** Sur 8 647 élèves de 105 écoles primaires rurales chinoises, un programme adaptatif piloté par l'IA a obtenu -0,037 écart-type face à une version non adaptative appariée, l'intervalle excluant tout effet supérieur à environ +0,01 écart-type. Face à l'absence totale d'enseignement assisté par ordinateur, l'estimation était de -0,036 écart-type, et aucun tertile de réussite initiale ne montrait d'effet positif ; l'enseignement assisté par ordinateur ordinaire produisait toutefois un gain modeste chez les élèves du tertile moyen ([[ma-ai-cal-rct-rural-china-2026|Ma et al., 2026]]).
 
 **Effets négatifs (l'IA peut réduire l'apprentissage ou ne pas l'améliorer) :**
 

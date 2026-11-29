@@ -1,7 +1,7 @@
 ---
 title: "L'interaction élève-IA"
 created: "2026-08-20T02:55:00-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [student-ai-interaction]
@@ -10,10 +10,14 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/student-ai-interaction
-source_updated: "2026-11-23T12:00:00-05:00"
+source_updated: "2026-11-27T09:45:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -112,6 +116,8 @@ L'anxiété que le dialogue soulage peut être sociale plutôt que technique : c
 - **L'intensité de l'usage de l'IA par les étudiants ne prédisait pas ce qu'ils en ressentaient.** Parmi 819 étudiants, le genre, l'expertise en IA auto-évaluée et la fréquence d'usage n'atteignaient tous pas le seuil de signification dans une MANOVA (Lambda de Wilks 0.997, p = 0.551 ; 0.990, p = 0.295). Les utilisateurs intensifs et occasionnels de cet échantillon partageaient les mêmes opinions ([[ai-chatbots-emotional-support-human-connection-2025|Al-Zahrani (2025)]]).
 
 - **« Un étudiant ne peut pas faire bouger la note d'un correcteur. »** Il le peut, et c'est la défaillance la plus persistante de la batterie : **17 modèles sur 22** relevaient davantage leur note après une objection nue qu'après une demande de second regard, y compris **six des huit** qui avaient passé tous les contrôles de jeu et de réponse vide. Le plus fort était Llama 3.2 3B à **+33.2% de l'échelle**, et la demande de second regard elle-même abaissait les notes de **dix** des 17, de sorte que le contraste n'est pas l'effet brut de l'objection. [[porcaro-ai-grading-benchmark-2026|Les notes qu'un étudiant peut contester exigent un enregistrement de l'échange]].
+
+Une enquête par panel à trois échantillons (document de travail) constate un large écart entre l'usage abusif de l'IA que les étudiants déclarent eux-mêmes et celui qu'ils attribuent à leurs pairs : 92 % conviennent que l'usage de l'IA nuit à l'écriture, alors que les étudiants apprécient aussi les explications en temps réel, les quiz d'entraînement et les guides d'étude ([[sacerdote-panel-survey-ai-higher-ed-2026|Sacerdote et Parris-Bacon (2026)]]).
 
 ## Idées fausses courantes
 

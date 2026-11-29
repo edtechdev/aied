@@ -10,11 +10,15 @@ confidence: high
 institutions: [educational-policy-ai]
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 translation_of: "concepts/educational-development"
-source_updated: "2026-11-22T12:10:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_note: "*Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -149,6 +153,8 @@ A részvétel és a tartalom ellentétes irányba mozdulhat, és ennek oka szerk
 **A környezet a fejlesztés formáját változtatja meg, nem a szükségletét.** Az orvosképzésben egy MI-rezidensprogram a tanári fejlesztést és a közös tanulást mechanizmusként kezeli, nem kiegészítésként ([[bursic-ai-residency-education-curriculum-2026|Bursic és mtsai.]]). A 86 kisgyermekkori forrás áttekintése a nevelői fejlesztést a négy témája egyikeként azonosítja ([[early-childhood-ai-holistic-competencies-review-2026|az áttekintés]]). A CTE megújítása akkor nyúl a tanári fejlesztéshez, amikor a tantervi változás felszínre hoz egy képességhiányt ([[wang-legacy-curriculum-ai-cte-renewal-2026|Wang]]). És 146 tanár körében a szakmai fejlődésben való részvétel közvetítette a motiváció és a tervezett GenAI-használat kapcsolatát ([[yuan-teacher-need-satisfaction-genai-2026|Yuan és mtsai.]]).
 
 A kohorszmodell kidolgozott példája egy egyetemi könyvtárból érkezik. [[jordan-faculty-ai-oer-creation-2025|Jordan és mtsai. (2025)]] hét oktatónak fizettek ösztöndíjat egy nyolchetes programért, amely négy hét oktatást, önálló projektfejlesztést és társvisszajelzést kombinált, Knowles felnőttanulási elveire és a CLEAR promptkeretrendszerre építve. A nyereség szerény volt az MI-ismerősségben és nagyobb az OER-ismerősségben, és a szerzők az ösztöndíjat és azt a szakszervezeti megállapodást, amely lehetővé tette az óraadók fizetését, a beavatkozás részének tekintik, nem adminisztrációnak.
+
+Az oktatók megkerülik azt a szakmai fejlődést, amelyet eszközfrissítésként olvasnak. Ugyanazokban az oktatókkal, diákokkal és oktatásfejlesztőkkel készült interjúkban az ellenállást kiváltó MI-képzés a technikai bemutató volt. Amit a résztvevők használhatónak írtak le, az a saját szaktárgyukhoz és a már meghozott döntéseikhez kötött támogatás volt, a felvételt pedig a munkaterhelés és egy olyan kutatási jutalmazási kultúra korlátozta, amely a tanítás fejlesztését opcionálisnak tekinti ([[krebs-educator-roles-higher-education-interviews-2026|Krebs és mtsai., 2026]]). Ez a felvétel problémáját a készséghiánytól az ösztönzők problémájához mozdítja, amit semmilyen mennyiségű műhelytartalom nem javít meg.
 
 ## Gyakori tévhitek
 

@@ -1,17 +1,21 @@
 ---
 title: שיתוף פעולה בין אדם לבינה מלאכותית
 created: "2026-10-12T19:00:00-04:00"
-updated: "2026-11-29T03:05:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
 translation_of: concepts/human-ai-collaboration
-source_updated: "2026-11-24T13:05:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -108,6 +112,8 @@ connected_articles: [ai-emotional-alerts-teachers-mathematics-classroom-2026, ai
 - **רוטציית תפקידים היא מנוף שיתוף פעולה בלתי תלוי בבינה המלאכותית.** [[zhu-ai-pair-programming-secondary-2026|Zhu et al. (2026)]] מצאו שרוטציה של תפקידי נהג–נווט בתכנות בזוג הפחיתה עומס קוגניטיבי וחרדת תכנות בין אם היה סיוע בינה מלאכותית ובין אם לא, ולכן חלק מהתועלת שייך להתאום האנושי ולא לכלי.
 
 - **מיומנות כהאצלת אחריות.** [[li-human-ai-professional-competence-2026|Li and Torrisi-Steele (2026)]] מציגים את מיומנות העבודה המקצועית בין אדם לבינה מלאכותית, ועל פני 560 לומדים ו-240 חברי סגל מוצאים שהאצלה קוגניטיבית בלבד אינה מנבאת אותה (β = −.041, p = .242), בעוד בעלות קוגניטיבית ושיפוט ניסיוני כן; חברי סגל מפרידים באופן דומה בין ביצוע שניתן להאצלה לבין אימות ושיפוט שאינם ניתנים להאצלה.
+
+יחידת שיתוף הפעולה מתוארת גם כשלישייה ולא כזוג. בחשבון הזה המערכת תורמת תוכן מגיב-דיאלוגי בעוד האחריות האפיסטמית נשארת עם האדם, והמיומנות שנושאת אותה היא הסקה יוצרת-מעריכה על רכיב שלישי שתרומתו עצמה חייבת להיות מוערכת ([[conrad-dyad-triad-human-ai-collaboration-2026|Conrad, 2026]]). מצב הכשל הנקוב שם הוא האצלה הדדית, שבו המשימה גם מעוצבת על ידי המערכת וגם מושלמת על ידה, והאדם נותר לקרוא את התוצאה.
 
 ## קשרים
 

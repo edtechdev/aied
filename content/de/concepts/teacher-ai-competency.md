@@ -1,7 +1,7 @@
 ---
 title: KI-Kompetenz von Lehrkräften
 created: "2026-05-08T10:44:35-04:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 connected_faqs: [faculty-ai-competencies, addressing-common-misconceptions-ai-education, faculty-development-ai]
 type: concept
 foundations: [ai-literacy, educational-development, teacher-role]
@@ -13,10 +13,14 @@ level: [k 12, higher ed]
 confidence: high
 connected_resources: [claw-ed, eduprompts, playlab, teacher-hive, teacherserver]
 translation_of: concepts/teacher-ai-competency
-source_updated: "2026-11-29T02:40:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -164,6 +168,8 @@ Eine psychometrische Studie entwickelte die Teachers' AI Literacy Scale (TAILS),
 
 Die Instrumentenlandschaft selbst ist inzwischen reviewt worden. [[assessing-teachers-ai-literacy-measurement-tools-2026|Der systematische Review von Zainal, Mohd Matore und Maat (2026) zu Instrumenten zur Messung von KI-Kompetenz bei Lehrkräften]] vergleicht, was die verfügbaren Skalen tatsächlich messen und wo sie auseinandergehen, was das Erste ist, was man vor der Adoption einer Skala lesen sollte.
 
+[[wu-yi-wang-genai-readiness-scale-teachers-2026|Wu, Yi und Wang (2026)]] entwickelten die GAIRS-T, um abzudecken, was jene Instrumente auslassen: die Aufteilung von Aufgaben zwischen Mensch und KI und kritische Handlungsfähigkeit — die zwei Dimensionen, die beschreiben, was eine Lehrkraft delegiert und was sie prüft. Mit 284 chinesischen K-12-Lehrkräften passte das Sechsfaktorenmodell gut (CFI = 0,985, RMSEA = 0,044).
+
 Die Evidenz, dass ein Programm Kompetenz bewegen kann, ist dünner als die Instrumentenliteratur. [[khayitov-preservice-teacher-ai-competence-quasi-experiment-2026|Khayitov (2026)]] berichtet ein Quasi-Experiment über sechs usbekische Einrichtungen, in dem der Anteil angehender Lehrkräfte auf hohem Niveau von 13,9 % auf 47,9 % stieg, doch das Ergebnis blieb aggregierte Häufigkeiten, und die Bewertung jedes Studierenden erfolgte durch die eigene Lehrkraft.
 
 Messung setzt voraus, dass das Individuum die richtige Einheit ist, und Rollenverteilung schwächt diese Annahme. [[chen-future-faculty-development-ai-2027|Chen et al. (2026)]] verteilen fünf ihrer sieben Lehrrollen über ein Lehrteam und halten grundlegende technische und ethische Kompetenz für alle verbindlich, sodass ein individueller Wert den Anteil eines Beitragenden beschreibt statt die Fähigkeit, auf der der Kurs tatsächlich läuft. Ein Programm, das nur Individuen misst, liest ein gut besetztes Team als eine Gruppe von Teil-Lehrkräften.
@@ -185,6 +191,7 @@ Lehrende können Agentenanweisungen als geordnete Schritte schreiben. Wenn Lehrk
 Schulleitungen können die Bedingungen finanzieren, die Kompetenz nutzbar machen: bezahlte Arbeitszeit, einen Platz im Stundenplan und [[discipline-specific-aied|fachspezifische Unterstützung]]. Der iRAISE-Vergleich fand, dass das Vertrauen der Lehrkräfte entschied, ob Werkzeuge überhaupt genutzt wurden, und Vertrauen folgt Praxis mit Unterstützung statt Training allein.
 
 Fachbereichsleitungen können Kompetenz durch Demonstration bewerten. Selbstauskunftsskalen und Demonstration gehen auseinander, und die hier betrachteten Instrumente messen sehr unterschiedliche Konstrukte, sodass ein Portfolio unterrichteter Lektionen oder benoteter Studierendenarbeiten mehr sagt als eine Bereitschaftsbefragung.
+
 ## Verbreitete Fehlvorstellungen
 
 - **„Prompting-Training macht die Materialien von Lehrkräften besser.“** **Prompting-Training kauft Zeit, nicht bessere Materialien**: In einem **vorregistrierten RCT mit 204 Lehrkräften** fanden Appel, Fervers und Piepenburg (2026), dass ChatGPT die **aufgewendete Zeit** verbesserte, während die Materialqualität nicht folgte. Der Effizienzgewinn ist real, und er ist nicht der Qualitätsgewinn.

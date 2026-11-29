@@ -1,7 +1,7 @@
 ---
 title: Unterschiedliche Effekte zwischen Gruppen von Lernenden
 created: "2026-09-19T06:20:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, digital-divide, accessibility, neurodiversity, multilingual-learning, bias-mitigation, culturally-relevant-pedagogy]
 technology: [personalized-learning]
@@ -13,10 +13,14 @@ page_kind: [evaluation, synthesis]
 confidence: medium
 connected_faqs: [equity-ethics-pedagogical-safety-research, research-gaps-aied, ai-bias-fairness-education]
 translation_of: concepts/differential-effects-across-learner-groups
-source_updated: "2026-11-21T08:41:49-05:00"
+source_updated: "2026-11-25T09:35:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -57,6 +61,8 @@ Sie ist absichtlich keine Dublette ihrer Nachbarseiten. [[equity-in-ai-education
 **Eine Eingruppenstudie ist keine Studie zu unterschiedlichen Effekten.** Der Großteil der Literatur in diesem Bereich misst eine Gruppe ohne Vergleichsgruppe. [[zhang-ai-students-disabilities-meta-analysis-2024|Zhang et al. (2024)]] poolten 29 (quasi-)experimentelle Studien zu KI für Studierende mit Behinderungen und fanden einen mittleren positiven Effekt (Hedges' g = 0.588, 95% CI [0.349, 0.826]) — ohne neurotypische Vergleichsgruppe. Das sagt Ihnen, dass eine Intervention half, nicht dass sie dieser Gruppe anders half.
 
 **Teilgruppenanalysen sind meist zu klein, um die Frage zu beantworten.** Die [[ai-tutoring-micro-rct-gcse-science-2026|GCSE-Micro-RCT in Naturwissenschaften]] ist ungewöhnlich explizit: ihre Treatment-by-Status-Interaktion war 0.57 Notenpunkte (95% CI −2.25 bis 3.39), mit stratifizierten Schätzungen von g = 0.28 (95% CI −0.04 bis 0.59) für die eine Gruppe und g = 0.35 (95% CI 0.18 bis 0.52) für die andere. Ein Teilgruppenintervall, das null überlappt, ist eine Frage für einen lokalen Piloten, keine Grundlage für eine kursweite Regel.
+
+**Ein Durchschnitt kann sich verbessern, während sich die Verteilung aufspaltet.** [[li-visual-ai-equity-tension-2026|Li et al. (2026)]] fanden, dass ein strukturierter visueller KI-Tutor bei Usability und wahrgenommener Wirksamkeit besser bewertet wurde als ein Text-Chatbot, doch dieselben Daten zeigten niedrigere Bewertungen von Lernenden mit unangenehmen früheren Chatbot-Erfahrungen und von jenen, die an einem Tablet oder Smartphone statt an einem Laptop arbeiteten.
 
 **Demografische Attribute werden meist simuliert.** Echte Demografien der Lernenden werden selten an Modelleingaben angehängt, daher liefern Audits stattdessen Personas. [[demographic-signals-llm-student-assessment-2026|Rooein, Benedetto und Hovy (2026)]] fuhren sechs instruktionsabgestimmte Modelle über drei Bildungsaufgaben unter den Bedingungen Modell-Default, explizite Persona und implizite Historie — 192.480 Inferenzaufrufe — und fanden, dass sowohl explizite Personas als auch *implizite* Gesprächshistorien das Modellverhalten bewegen. Ihre Unterscheidung lohnt zu behalten: Bewusstsein für Unterschiede zwischen Lernenden kann wünschenswert sein (Feedback an die Erstsprache einer lernenden Person anzupassen), während dieselbe Sensitivität ein Schaden ist, wenn sie das Urteil über identische Arbeit verschiebt.
 

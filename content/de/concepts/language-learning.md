@@ -1,7 +1,7 @@
 ---
 title: Sprachenlernen
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -11,10 +11,14 @@ level: [higher ed, k 12]
 confidence: high
 connected_resources: [mglearn]
 translation_of: concepts/language-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-26T12:50:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -67,7 +71,7 @@ Ein System auf Diskursebene geht weiter, indem es den Defekt benennt statt den T
 
 Designqualität, nicht Nutzungsfrequenz, trug den Motivationseffekt in einem von Lehrenden gebauten Tutor: Über 74 Undergraduates hinweg, die ein kursbezogenes japanisches GPT nutzten, zeigte die Nutzungsfrequenz außerhalb des Unterrichts keine signifikante Korrelation mit Autonomie, Kompetenz oder Verbundenheit, während Lernende den Tutor hoch für [[self-directed-learning|selbstgesteuertes Lernen]] bewerteten (M = 4,39) und affektive Sicherheit anführten (60,8%) ([[instructor-designed-ai-tutors-foreign-language-sdt-2026|Lee & Kwon, 2026]]).
 
-**GenAI-gestütztes Schreiben auf Primarstufenniveau.** [[genai-writing-program-primary-l2-motivation-engagement|Lu et al. (2026)]] führten ein neunwöchiges Meinungs-Schreibprogramm mit 301 Lernenden der Klassen 5 und 6 in Ostchina durch, wobei acht intakte Klassen zufällig dem Programm oder konventionellem Unterricht zugewiesen wurden. Das Programm hob das ideale L2-Schreib-Selbst der Lernenden (angepasste Mittelwertdifferenz 0,20) und akademische Auftriebskraft (0,17) und steigerte verhaltensbezogenes und emotionales Engagement, bewegte aber weder Wachstumsdenken noch kognitives oder metakognitives Engagement oder rubrikbewertete Organisation –, unter den Schreibdimensionen verbesserte sich nur der Sprachgebrauch. Zwei Merkmale des Designs zählen für Sprachlehrende: Prompting wurde explizit gelehrt, über eine kategorisierte Bank von Prompts, verknüpft mit bestimmten Schreibzielen, und GenAI-Feedback wurde neben dem Vergleich mit Lehrendenfeedback und wiederholter Überarbeitung genutzt. Die Autorschaftsgewinne, die Lernende berichteten, ruhten auf jener Instruktionsstruktur statt auf dem Werkzeug für sich, und die Autoren benennen reduziertes [[metacognition|Selbstmonitoring]] und abkürzungsorientierte Strategien als die dauerhaften Risiken.
+**GenAI-gestütztes Schreiben auf Primarstufenniveau.** [[genai-writing-program-primary-l2-motivation-engagement|Lu et al. (2026)]] führten ein neunwöchiges Meinungs-Schreibprogramm mit 301 Lernenden der Klassen 5 und 6 in Ostchina durch, wobei acht intakte Klassen zufällig dem Programm oder konventionellem Unterricht zugewiesen wurden. Das Programm hob das ideale L2-Schreib-Selbst der Lernenden (angepasste Mittelwertdifferenz 0,20) und akademische Auftriebskraft (0,17) und steigerte verhaltensbezogenes und emotionales Engagement, bewegte aber weder Wachstumsdenken noch kognitives oder metakognitives Engagement oder [[rubrics|rubrikbewertete]] Organisation –, unter den Schreibdimensionen verbesserte sich nur der Sprachgebrauch. Zwei Merkmale des Designs zählen für Sprachlehrende: Prompting wurde explizit gelehrt, über eine kategorisierte Bank von Prompts, verknüpft mit bestimmten Schreibzielen, und GenAI-Feedback wurde neben dem Vergleich mit Lehrendenfeedback und wiederholter Überarbeitung genutzt. Die Autorschaftsgewinne, die Lernende berichteten, ruhten auf jener Instruktionsstruktur statt auf dem Werkzeug für sich, und die Autoren benennen reduziertes [[metacognition|Selbstmonitoring]] und abkürzungsorientierte Strategien als die dauerhaften Risiken.
 
 **GenAI-Grammatikunterricht wirkt über Überarbeitung, nicht über Kommentar.** In einem zehnwöchigen Quasi-Experiment mit 88 äthiopischen EFL-Studierenden steigerten Zyklen aus Entwurf, Prompt, Reflexion und Überarbeitung die Grammatik (η² = 0,499) und das gesamte Schreiben, und die Inhaltswerte stiegen, obwohl der Prompt inhaltliches Feedback ausschloss ([[wordofa-genai-grammar-instruction-efl-2026|Wordofa & Abo, 2026]]).
 
@@ -100,6 +104,10 @@ Designqualität, nicht Nutzungsfrequenz, trug den Motivationseffekt in einem von
 **Übersetzungsstudierende können von der bloßen Oberflächenkorrektur wegbewegt werden.** In einem Kurs zur Nachrichtenübersetzung stellten [[xian-process-visualization-feedback-news-translation-2026|Xian et al. (2026)]] fest, dass die Nutzung von Suchmaschinen von einem Median von 15,6 % auf 27,7 % der Sitzungszeit anstieg (p = 0,020, Holm-korrigiert) und die wissensbasierte Recherche von 7,2 % auf 28,8 % (p = 0,010). Die Nutzung maschineller Übersetzung sank von 28,5 % auf 5,1 %, ohne Signifikanz zu erreichen (p = 0,338), und die interaktive KI-Nutzung blieb bei einem Median von null. Der entscheidende Hebel bestand darin, den Studierenden ihren eigenen Prozess sichtbar zu machen, statt ein Werkzeug zu verbieten.
 
 Die Synthese von 48 kontrollierten Studien (N = 5196) von Zhang, Aubrey, Wu und Chiu zeigt, dass der Nutzen von GenAI von der jeweiligen Konfiguration abhängt und nicht von ihrer bloßen Präsenz. Die Nutzung für Feedback und Leistungsbeurteilung erzielte den größten Effekt (g = 1,15) gegenüber g = 0,28 für die unterrichtliche Integration, und lernendengesteuerte Modi (g = 0,92) übertrafen autonome (g = 0,34). Beim Lesen zeigte sich kein signifikanter Effekt, und der zunächst ausgewiesene Wert von g = 1,48 für das Sprechen sank auf g = 0,65, sobald drei extreme Ausreißer entfernt wurden ([[zhang-genai-l2-learning-meta-analysis-2026|Zhang et al., 2026]]).
+
+Was einen Chatbot pädagogisch wertvoll macht, wird ganzheitlich beurteilt. Eine psychometrische Evaluation mit 533 thailändischen Lehramtsstudierenden, im Dienst befindlichen Lehrkräften und Hochschullehrenden entwickelte einen Pool von 47 Designmerkmalen für gamifizierte, zweckgebundene Lese- und Schreib-Chatbots im L2-Unterricht und engte ihn auf vorläufige 39 Items ein ([[wiboolyasarin-ai-chatbots-l2-literacy-2026|Wiboolyasarin et al., 2026]]). Eine interpretierbare Drei-Komponenten-Struktur — adaptive und im Unterricht integrierte Unterstützung, gamifizierte Motivation und Fortschrittsverfolgung sowie pädagogisch reichhaltige, kulturell relevante Inhalte — koexistierte mit sehr hohen Faktorkorrelationen (0,883–0,926) und scheiterte an den Tests der Diskriminanzvalidität. Ein Bifaktor-Modell passte am besten: Lehrende beurteilen eine breite allgemeine Wahrnehmung pädagogischer Designqualität mit kleineren domänenspezifischen Komponenten, sodass die drei Domänen Designprioritäten ordnen, aber keine validierten Subskalen sind. Das Instrument ist vorläufig und braucht unabhängige Validierung, bevor es evaluativ eingesetzt wird.
+
+Für schriftliche Korrektheit fand [[monteros-contreras-hybrid-feedback-efl-ecuador-2026|Monteros Campues und Contreras-Falcones (2026)]] über sechs Wochen mit 41 A2-Schreibenden keinen erkennbaren Vorteil von ChatGPT-plus-Lehrendenfeedback gegenüber reinem Lehrendenfeedback. Beide Gruppen erhielten Lehrendenmediation, und die Intervalle waren breit, sodass das Ergebnis weder Äquivalenz noch das Fehlen eines Nutzens belegt.
 
 ## Verbreitete Fehlvorstellungen
 

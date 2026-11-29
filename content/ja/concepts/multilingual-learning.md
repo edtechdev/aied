@@ -2,17 +2,21 @@
 connected_resources: [mglearn]
 title: 多言語学習
 created: "2026-10-10T22:45:44-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 technology: [llm]
 ethics: [culturally-relevant-pedagogy, digital-divide, equity-in-ai-education, global-south, inclusive-learning, multilingual-learning]
 discipline: [language learning]
 confidence: medium
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_of: concepts/multilingual-learning
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -54,6 +58,8 @@ connected_articles: [ai-scoring-language-bias-physics, bilingual-llm-lecture-com
 ## 公平性と教育学
 
 多言語AIは翻訳を超えて、[[culturally-relevant-pedagogy|文化的に適切な教育学]]を反映する必要があります — 言語的にそして文脈的に適切なコンテンツを生成することです。[[llm-cultural-relevance-k12|K-12におけるLLMの文化的適切性]]や[[scaffolding-critical-engagement-genai-minority-students|マイノリティ生徒におけるGenAIとの批判的関与]]の研究は、言語的・文化的な整合性が、生徒が実際に利益を得られるかどうかを形づくると示しています。対処されなければ、AIにおける単一言語バイアスは[[digital-divide|デジタルデバイド]]を深め、[[global-south|地球規模の南方諸国]]全体で[[equity-in-ai-education|公平性]]を損ないます。
+
+オーストラリアの28大学の教育関連AI原則を監査した研究は、28のいずれも非英語背景の学生に言及していないことを見出しました。言語への言及は、Edith Cowanでの許可された利用と、BondでのAI翻訳の禁止の2件のみであり、この問いは機関の原則ではなく個々のコースに委ねられています（[[gu-cultural-sensitivity-ai-principles-2026|Gu, 2026]]）。
 
 トランスランゲージングは、生成[[conversational-ai|チャットボット]]が新たに加えた、従来の言語ツールにはなかったアフォーダンスである。24件の研究を対象とした[[meta-analysis-systematic-review|システマティックレビュー]]では、学習者が目標言語への橋渡しとして、自分の言語で文脈に即したフレーズや説明を求めていた——レビュー担当者たちはこの使い方を、既存のものの焼き直しではなく、新たなサブアフォーダンスとして分類している([[genai-chatbots-language-learning-affordances-review-2026|Lopez & Arabadzhy (2026)]])。
 

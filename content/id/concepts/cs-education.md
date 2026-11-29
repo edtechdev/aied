@@ -9,12 +9,16 @@ assessment: [automated-assessment]
 discipline: [stem education, cs education]
 level: [higher ed, k 12]
 confidence: high
-updated: "2026-11-08T11:16:43-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/cs-education"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-26T10:35:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -122,6 +126,8 @@ Karena pemrograman adalah tempat bantuan AI paling kuat, di situ pula mode kegag
 
 - **Kesenjangan etika-ke-perilaku:** [[cost-of-ethics-crisis-cs-ethics-education|"Krisis Biaya Etika"]] menunjukkan mahasiswa CS, meskipun telah mendapat pendidikan etika kontemporer, memprioritaskan kompensasi, lokasi, dan budaya di atas pertimbangan [[ethics|etis]] dalam mencari kerja — kesenjangan kritis dalam bagaimana pengajaran etika bertransfer ke perilaku.
 - **Pembentukan ulang tenaga kerja:** [[ai-engineering-computing-workforce-grey-literature-2026|tinjauan sistematis atas literatur kelabu AS]] membingkai "Masalah Dua Kereta" — perubahan AI yang cepat berlomba dengan adaptasi [[governance|institusional]] — dan mendesak kompetensi AI yang tahan lama, etika/tata kelola, dan kredensial berbasis keterampilan yang selaras dengan peran yang muncul (misalnya, [[prompt-engineering|rekayasa prompt]], audit AI, [[educational-policy-ai|kebijakan AI]]).
+
+- **Panduan institusional tentang kode nyaris kosong.** Di 27 institusi Kanada, [[ho-silent-on-code-genai-guidance-polytechnics-2026|Ho dkk. (2026)]] menemukan 12 menyebut kode, hampir selalu sebagai salah satu jenis keluaran di antara banyak, dan tidak ada yang menamai asisten pemrograman, menetapkan konvensi atribusi kode, atau menawarkan panduan penilaian yang spesifik untuk pemrograman.
 
 ### Koneksi
 

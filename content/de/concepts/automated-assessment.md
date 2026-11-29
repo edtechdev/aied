@@ -1,7 +1,7 @@
 ---
 title: Automatisiertes Assessment
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale]
 foundations: [teacher-role]
@@ -11,10 +11,14 @@ ethics: [bias-mitigation]
 audience: [instructors]
 confidence: high
 translation_of: concepts/automated-assessment
-source_updated: "2026-11-18T04:45:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -49,7 +53,7 @@ connected_articles: [stewart-tag-question-categorization-competency-2026, zhao-a
 - **Formatives Assessment:** [[automated-formative-assessments-a-level-sciences|A-level-Naturwissenschaftsautomatisierung]] und [[cotal-formative-assessment-scoring-2026|CoTAL]] fokussieren auf formativen statt [[summative-assessment|summativen]] Einsatz.
 - **KI-generierte Assessments im großen Maßstab:** [[assessing-quality-ai-generated-exams-field-2025|Assessment KI-generierter Prüfungen]] zeigt, dass iterativ verfeinerte, kurszugeschnittene KI-generierte Prüfungen [[item-response-theory|IRT]]-gemessene Qualität auf Augenhöhe mit von Experten geschriebenen Fragen standardisierter Prüfungen erreichen (Schwierigkeit β̄ = −0,45 gegenüber 0,35; Trennschärfe ᾱ = 1,3 gegenüber 1,2) über 91 Hochschulkurse hinweg – ein Beleg, dass automatisiertes Assessment von der Bewertung zur vollen [[automated-question-generation|Aufgengenerierung]] übergehen kann.
 - **Leistungsassessment:** [[engagement-assessment-video|Video-Engagement-Assessment]] und [[confidence-aware-student-drawing-assessment|Zeichnungs-Assessment]] erweitern die Automatisierung über Text hinaus.
-- **Multimodale Prüfungsdaten und Rubriken:** [[multimodal-exam-obe-rubrics-2026|ein multimodaler Prüfungsantwortdatensatz mit von Experten entworfenen OBE-Rubriken]] (Outcome-Based Education) bietet eine Benchmark-Ressource für automatisiertes Assessment auf Kriterienebene über vielfältige Antwortmodalitäten hinweg und stützt [[benchmark|Benchmarking]]- und [[educational-measurement|Mess]]forschung zu multimodaler studentischer Arbeit.
+- **Multimodale Prüfungsdaten und [[rubrics|Rubriken]]:** [[multimodal-exam-obe-rubrics-2026|ein multimodaler Prüfungsantwortdatensatz mit von Experten entworfenen OBE-Rubriken]] (Outcome-Based Education) bietet eine Benchmark-Ressource für automatisiertes Assessment auf Kriterienebene über vielfältige Antwortmodalitäten hinweg und stützt [[benchmark|Benchmarking]]- und [[educational-measurement|Mess]]forschung zu multimodaler studentischer Arbeit.
 - **Neurophysiologisches Assessment:** [[eeg-familiarity-automated-assessment-2026|Nanayakkara & Halloluwa (2026)]] benchmarken ML-/DL-Modelle für EEG-basierte Vertrautheitsprädiktion (Gesichter gegenüber Mathematikaufgaben) als Schritt hin zu direkten, objektiven Maßen des Wissenserwerbs. Entscheidend zeigen sie, dass standardmäßige stratifizierte Kreuzvalidierung die Leistung durch zeitliches Leckage aufbläht (bis 0,9853 F1), während versuchsunabhängige Group-K-Fold-Validierung den Spitzenwert auf 0,6038 F1 fallen lässt – eine warnende [[research-methods-aied|methodische]] Lehre für alles Benchmarking im automatisierten Assessment.
 
 ### Automatisierte Benotung

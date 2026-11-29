@@ -1,7 +1,7 @@
 ---
 title: دعم الطلاب ونجاحهم
 created: "2026-10-12T16:00:00-04:00"
-updated: "2026-11-22T16:05:00-05:00"
+updated: "2026-11-29T12:46:38-05:00"
 type: concept
 foundations: [ai-education, human-ai-collaboration]
 pedagogy: [help-seeking, student-experience, student-engagement]
@@ -16,6 +16,10 @@ confidence: high
 connected_faqs: [ai-agents-support-students-instructors, institutional-ai-policy]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: drafting
     date: "2026-10-01"
@@ -33,7 +37,7 @@ ai_assist:
     date: "2026-11-22"
     agent: hermes-agent
 translation_of: concepts/student-support-and-success
-source_updated: "2026-11-19T10:16:37-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 connected_concepts: [higher-ed, student-experience, learning-gains, learning-analytics, student-modeling, knowledge-tracing, recommender-systems-and-learning-paths, help-seeking, well-being, career-development-and-readiness, administrator, stakeholders, change-management, governance, educational-policy-ai, equity-in-ai-education, privacy, human-in-the-loop-ai, rct]
 connected_articles: [cefa-ai-learner-support-review-2026, mata-sustaining-ai-enabled-student-support-2026, chatbot-outreach-course-performance-2026, lopez-pernas-llm-appropriate-student-support-2026, sc2r-counterfactual-recourse-educational-2026, fairness-theatre-early-warning-systems-2026, at-risk-students-ml-prediction, predicting-attrition-competitive-programming, villegas-ch-federated-explainable-learning-analytics-2026, precision-education-student-digital-twins-2026, learning-analytics-to-educational-interventions-2026, course-specific-rag-help-seeking-higher-ed-2026, virtual-tutoring-computer-assisted-learning-takeup-2026, najem-behavioral-clustering-adaptive-learning-recommendation-2026, trace-course-grade-prediction-2026, zhang-ml-student-progress-programming-2026, ai-higher-ed-service-delivery-systematic-review-2026, sposato-ai-educational-leadership-taxonomy-2025, students-at-stake-ai-deployment-risks-2026, ai-campus-wellbeing-tools, shastry-gray-empathy-offloading-2026, coursegraph-cs-course-comparison-2026, credentials-carry-evidence-ai-agents-2026, akcapinar-ai-cheating-risk-lms-prediction-2026, rienties-institutional-ai-assistant-co-design-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, ai-conversational-interfaces-information-seeking-2026]
@@ -107,15 +111,19 @@ connected_articles: [cefa-ai-learner-support-review-2026, mata-sustaining-ai-ena
 
 الاستدامة في هذه الأدبيات خاصية تنظيمية لا تقنية. فقد نجا برنامج CSUN أربع سنوات لأن القناة كانت مملوكةً مركزيًا، ومُشرَفًا عليها مجتمعًا من مكتب الدراسات الجامعية الأولى ومكتب المسجّل، ومكتوبةً من أخصائي اتصال واحد من أجل صوت متسق. وتحلّل استهدافه لسبب تنظيمي بالقدر نفسه: فلأن بيانات الطلاب لم تكن مركزية، تطلّب تذكير المساعدة المالية أن يُحدِّد مكتب غير المقدِّمين وأن يُمرِّر مكتب آخر المجموعة الفرعية، وكان ذلك الاحتكاك مُثقِلًا بالقدر الذي هبطت معه الحملات المستهدفة من 36% من كل الحملات في AY2018-19 إلى 6% بحلول AY2022-23. فأين يقبع العمل، ومن يملك البيانات، وهل التنسيق بين الوحدات مستدام — هي ما يقرّر ما يستطيع نظام الدعم أن يفعله فعلًا — وهذا سببُ حمْل هذه الصفحة لـ[[change-management|إدارة التغيير]] و[[governance|حوكمة الذكاء الاصطناعي]] و[[educational-policy-ai|سياسة الذكاء الاصطناعي في التعليم]] كجوانب لا معاملتها النشرَ قرارًا في تقنية المعلومات.
 
+والتوفّر الآلي ليس رعاية: فالضيق والعجز والمشقّة تحتاج تفسيرًا وتصعيدًا وشخصًا مسؤولًا عن الاستجابة (Zagami, 2026). وهذا يجعل مسار تصعيد مسمّى، وشخصًا يمكن مساءلته عنه، جزءًا من الشروط المؤسسية لا خطةً احتياطية لحين فشل النظام ([[zagami-connection-requires-refusal-2026|Zagami, 2026]]).
+
 ## الروابط بمفاهيم ذات صلة
 
-يرتبط دعم الطلاب بـ[[student-experience|تجربة الطالب]] كمقابل مواجه للطالب — وهي التقنيات نفسها تُرى من جانب الطالب لا من جانب المؤسسة — وبـ[[help-seeking|طلب المساعدة]] للآلية التي يحصل بها الطلاب المحتاجون للدعم عليه فعلًا؛ فالتواصل والمساعدون الخاصون بالمقرّر محاولتان كلتاهما لخفض كلفة السؤال. ويملك [[learning-analytics|تحليلات التعلّم]] التنبؤَ الذي يُغذّي التخصيص، و[[student-modeling|نمذجة المتعلّم والتعليم التكيّفي]] و[[knowledge-tracing|تتبّع المعرفة]] النماذج الكامنة تحته، و[[recommender-systems-and-learning-paths|أنظمة التوصية ومسارات التعلّم]] طبقة التوصية. وهو يرتبط بـ[[well-being|الرفاه]] من خلال أنظمة الصحة النفسية والوقاية في الحرم، وبـ[[career-development-and-readiness|التطوير المهني والجاهزية]] كمخرَج يلي الإتمام، وبـ[[equity-in-ai-education|الإنصاف]] و[[privacy|الخصوصية]] من خلال مخاطر التصرّف على أساس الدرجات، وبـ[[administrator|الإداريون]] و[[stakeholders|أصحاب المصلحة]] و[[change-management|إدارة التغيير]] كأدوار وعمليات تقرّر عمّا إذا كان أيٌّ من ذلك سيستدام. و[[learning-gains|مكاسب التعلّم]] هي عقدة القياس المجاورة: فمخرجات هذه الصفحة إدارية لا تعليمية، والاثنتان لا تتحرّكان معًا.
+يرتبط دعم الطلاب بـ[[student-experience|تجربة الطالب]] كمقابل مواجه للطالب — وهي التقنيات نفسها تُرى من جانب الطالب لا من جانب المؤسسة — وبـ[[help-seeking|طلب المساعدة]] للآلية التي يحصل بها الطلاب المحتاجون للدعم عليه فعلًا؛ فالتواصل والمساعدون الخاصون بالمقرّر محاولتان كلتاهما لخفض كلفة السؤال. ويملك [[learning-analytics|تحليلات التعلّم]] التنبؤَ الذي يُغذّي التخصيص، و[[student-modeling|نمذجة المتعلّم والتعليم التكيّفي]] و[[knowledge-tracing|تتبّع المعرفة]] النماذج الكامنة تحته، و[[recommender-systems-and-learning-paths|أنظمة التوصية ومسارات التعلّم]] طبقة التوصية. وهو يرتبط بـ[[well-being|الرفاه]] من خلال أنظمة الصحة النفسية والوقاية في الحرم، وبـ[[career-development-and-readiness|التطوير المهني والجاهزية]] كمخرَج يلي الإتمام، وبـ[[equity-in-ai-education|الإنصاف]] و[[privacy|الخصوصية]] من خلال مخاطر التصرّف على أساس الدرجات، وبـ[[administrator|الإداريون]] و[[stakeholders|أصحاب المصلحة]] و[[change-management|إدارة التغيير]] كأدوار وعمليات تقرّر عمّا إذا كان أيٌّ من ذلك سيستدام. وهو يرتبط أيضًا بـ[[belonging|الانتماء]]، المخرَج الذي تحاول معظم أعمال الدعم إنتاجه، وبـ[[pedagogical-safety|الأمان البيداغوجي والنفسي]] كشرطٍ يُقرّ فيه الطلاب بأنهم يحتاجون المساعدة أصلًا.
+
+و[[learning-gains|مكاسب التعلّم]] هي عقدة القياس المجاورة: فمخرجات هذه الصفحة إدارية لا تعليمية، والاثنتان لا تتحرّكان معًا.
 
 ## المفاهيم الخاطئة الشائعة
 
 **«التنبؤ بالطلاب الذين سيتعثرون هو التدخّل.»** التنبؤ مُدخَل للدعم وليس دعمًا. ويَفصل النص بينهما عن قصد: فتذكير التسجيل وبرنامج الاستبقاء تدخّلان مختلفان بأدلة مختلفة، والبحث يشير إلى أن أحدهما لا يشتري الآخر. ولوحة إنذار مبكر تنتهي بدرجة أضافت قياسًا دون أن تضيف مساعدة.
 
-**«برنامج استبقاء رفع المثابرة يثبت أن الذكاء الاصطناعي نجح.»** إنه يثبت أن البرنامج نجح، ويجب تقويم طبقة الذكاء الاصطناعي منفصلةً عن التواصل الذي تُطلقه. فدراسة عشوائية على مدى أربع سنوات لـCSUNny، وهو روبوت محادثة نصي غير توليدي في جامعة ولاية كاليفورنيا نورثريدج، تابعت **دفعتين من طلاب البكالوريوس (N = 8,708)** عبر **ثمانية فصول دراسية** بـ**معدّلات انسحاب سنوية لم تتجاوز 4% قط** — وهي نتيجة تقبّل قوية تخصّ *المراسلة*، وليست دليلًا على أن نظامًا توليديًا أو تنبؤيًا سيحقق الشيء نفسه.
+**«برنامج استبقاء رفع المثابرة يثبت أن الذكاء الاصطناعي نجح.»** إنه يثبت أن البرنامج نجح، ويجب تقويم طبقة الذكاء الاصطناعي منفصلةً عن التواصل الذي تُطلقه. وتُظهر تجربة CSUNny الحدّ مباشرةً: فمعدّل انسحاب دون 4% عبر ثمانية فصول دراسية نتيجة تخصّ *المراسلة*، وليست دليلًا على أن نظامًا توليديًا أو تنبؤيًا سيحقق الشيء نفسه.
 
 **«سلّم المخرجات ينهار: الانخراط هو الاستبقاء.»** كل درجة تقيس شيئًا مختلفًا — الاشتراك، والاستجابة، والمثابرة، والإتمام — وقد يحرّك برنامج الدرجات الدنيا ويترك العليا مسطّحة. والإبلاغ عن نسبة المستجيبين كنجاح يرتكب ذلك الاستبدال بالضبط.
 

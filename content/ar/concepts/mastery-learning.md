@@ -6,12 +6,16 @@ technology: [adaptive-learning, personalized-learning]
 assessment: [assessment]
 confidence: medium
 created: "2026-10-12T16:42:00-04:00"
-updated: "2026-11-22T16:05:00-05:00"
+updated: "2026-11-29T12:46:38-05:00"
 translation_of: concepts/mastery-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-12"
@@ -43,6 +47,8 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, neural
 ## Introduction
 
 يفترض التعلّم القائم على الإتقان أن التحصيل يجب أن يُثبَّت بينما يتغير الزمن والدعم: فيعمل المتعلّمون في وحدات صغيرة متسلسلة جيدًا ويتلقون تغذية راجعة تصحيحية حتى يستوفوا معيار الإتقان، بدلًا من أن يُنقلوا إلى ما بعد ذلك بغضّ النظر عما تعلّموه. ويجعل إعادة تأطير بلوم [[formative-assessment|التقويم التكويني]] المتكرر وتعريف الكفاءة صراحةً في قلب التعليم، وهذا المزيج بالضبط — التشخيص، والتغذية الراجعة، الوتيرة التكيّفية — هو ما تؤتمته [[adaptive-learning|التعلّم التكيّفي]] و[[intelligent-tutoring|التدريس الذكي]]. ومن ثم يُوسّع الذكاء الاصطناعي جدوى مناهج الإتقان ويُحدّد السؤال حول ما إذا كانت التغذية الراجعة المولّدة معايَرةً بما يكفي لتصديق الإتقان.
+
+الأداء غير المدعوم عند بلوغ المعيار هو أيضًا الاختبار العملي لـ[[deskilling|فقدان المهارة]].
 
 ## Origins and Core Idea
 

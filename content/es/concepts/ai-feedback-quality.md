@@ -1,7 +1,7 @@
 ---
 title: Calidad de la retroalimentación de la IA
 created: "2026-09-28T21:02:41-04:00"
-updated: "2026-11-28T10:30:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale, checking-whether-educational-ai-works]
 type: concept
 foundations: [ai-literacy]
@@ -10,10 +10,14 @@ assessment: [ai-feedback-quality, automated-assessment, feedback, formative-asse
 connected_resources: [my-essay-feedback]
 confidence: high
 translation_of: concepts/ai-feedback-quality
-source_updated: "2026-11-26T04:52:00-05:00"
+source_updated: "2026-11-29T13:40:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -143,7 +147,13 @@ La calidad de la retroalimentación de IA abarca varias dimensiones:
 - **Qué ayuda justo después de que un estudiante diga que está confundido.** En 1.718 interacciones de tutoría naturalistas, la elaboración concreta —analogías, comparaciones, ejemplos resueltos— duplicó las probabilidades de recuperar la comprensión, mientras que las respuestas más largas aumentaron la reconfusión; el ánimo y la disculpa no mostraron asociación detectable ([[sharmin-micro-level-ai-feedback-studychat-tutoring-2026|Sharmin et al. (2026)]]).
 - **La estructura, y no el modelo, aportó la ganancia.** Cuatro fases —elicitación, indagación, reformulación y consolidación— produjeron una ventaja de 5.64 puntos en pensamiento crítico sobre los comentarios del profesorado en un curso de ciencia de datos ([[structured-genai-feedback-critical-thinking-data-science-2026|Yin et al. (2026)]]).
 
+La rendición de cuentas es una dimensión aparte: una retroalimentación que ningún docente puede explicar ni defender señala un adelgazamiento educativo, sea cual sea su exactitud (Zagami, 2026). Un proceso de retroalimentación defendible necesita, por tanto, una persona con nombre que pueda responder del juicio, y no solo un modelo que lo haya producido ([[zagami-connection-requires-refusal-2026|Zagami, 2026]]).
+
 Arquitectura puede importar más que autoría. [[yap-liu-ai-hybrid-feedback-performance-2026|Yap y Liu (2026)]] hicieron que los educadores redactaran retroalimentación basada en reglas a partir de criterios, mapeos de ítems y bandas de desempeño, y luego usaron un modelo solo para ampliarla con retroalimentación prospectiva. Los estudiantes valoraron esa modalidad híbrida igual que la retroalimentación totalmente generada por IA en conjunto, pero los de rendimiento medio prefirieron la versión solo de IA y los de rendimiento alto valoraron más la híbrida.
+
+La adopción de la retroalimentación puede moverse en contra de su calidad en lugar de acompañarla. En una plataforma de learnersourcing, un asistente GPT-4o mini produjo retroalimentación entre pares en su mayoría correcta y bien estructurada en 7.670 casos, pero solo se revisó el 9% (690), y los casos ignorados puntuaron más alto en corrección, mientras que una menor especificidad y un tono menos positivo atraían la revisión ([[pozdniakov-ai-peer-feedback-minimal-adoption-2026|Pozdniakov et al., 2026]]).
+
+El volumen de revisiones no es un indicador indirecto de la calidad. En un experimento de doce semanas con 329 estudiantes, la retroalimentación híbrida con IA produjo el mayor número de revisiones, un 27,5%, frente al 21,1% de la retroalimentación directiva y el 12,1% de la metacognitiva, mientras que el tiempo dedicado a la tarea, la confianza y la calidad del trabajo revisado no difirieron de forma significativa entre condiciones ([[alsaiari-directive-metacognitive-feedback-types-2026|Alsaiari et al., 2026]]).
 
 ## Conexión con conceptos más amplios
 

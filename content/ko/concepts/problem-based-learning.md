@@ -1,7 +1,7 @@
 ---
 title: 문제 기반 학습
 created: "2026-08-20T06:55:00-04:00"
-updated: "2026-11-07T23:52:36-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [active-learning, collaborative-learning, scaffolding]
@@ -10,10 +10,14 @@ discipline: [medical education, engineering education]
 level: [higher ed]
 confidence: high
 translation_of: concepts/problem-based-learning
-source_updated: "2026-11-14T12:19:30-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -62,6 +66,8 @@ GenAI 지원 PBL을 프로젝트 기반 학습과 함께 묶는 3수준 메타 �
 - **단계적 철회는 최종 선택을 판단 과제로 만든다.** [[abril-jimenez-human-centred-engineering-genai-2026|Abril-Jimenez et al. (2026)]]에서 공학 2학년 학생 105명이 GenAI를 사용해 문제를 탐색하고 프로토타입을 만든 뒤, 도구를 의도적으로 제한하고 기준을 미리 설정한 상태에서 해결책을 선택했습니다. 저자들은 비판적 평가를 도구 덕분이 아니라 그 제한 덕분으로 돌립니다.
 
 - **AI는 튜터의 지식 전달은 수행할 수 있지만 집단 학습의 사회적 조절은 하지 못합니다.** 4주간의 약리학 준실험에서, [[facilitator-vs-ai-mediated-pbl-pharmacology-2026|Shetty & Rao (2026)]]는 AI 매개 PBL이 촉진자 주도 집단의 학업 성취 이득과 맞먹었으며(집단 간 p = 0.474), 촉진자 주도 집단은 집단 역학(26.51 대 24.74, p = 0.035)과 비판적 사고(14.75 대 13.09, p < 0.001)에서 이점을 유지했습니다.
+
+이제 시험 점수 증거가 그러한 설계 논증들 옆에 놓입니다 — 다만 AI를 분리할 수 없는 설계에서입니다. 응급의학과 4학년 학생 121명을 대상으로 한 자기 통제 연구에서, 두 교수 단계에 걸친 기말 시험 점수는 ChatGPT 지원 PBL에서 68.97로, 그 이전의 60.23과 대비되었으며 평균 차이는 8.74(95% CI 7.16–10.31)였고, 합격률은 55.4%에서 78.5%로 올랐습니다([[cheng-chatgpt-problem-based-learning-emergency-medicine-2026|Cheng et al., 2026]]). 저자들은 PBL과 ChatGPT가 서로 다른 주제에서 고정된 순서로 함께 투입되었다고 분명히 밝히므로, 그 이득은 모델이 아니라 전체 조건에 붙습니다.
 
 ## PBL과 관련 교수법
 

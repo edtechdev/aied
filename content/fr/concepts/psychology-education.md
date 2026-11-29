@@ -1,7 +1,7 @@
 ---
 title: "Enseignement de la psychologie"
 created: "2026-11-23T14:30:00-05:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [student-ai-interaction]
@@ -11,10 +11,14 @@ level: [higher ed, graduate]
 confidence: medium
 audience: [instructors, curriculum designers, faculty developers]
 translation_of: concepts/psychology-education
-source_updated: "2026-11-24T18:20:00-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -56,7 +60,7 @@ La génération d'évaluations est le second filon. [[baudin-ai-generated-mcq-ps
 
 La statistique est le troisième, et l'intervention la mieux étayée. [[ai-tutor-statistical-programming-adoption-2026|Préau et coll.]] ont déployé un « R-Tutor » construit à cet effet dans un cours de programmation R d'un semestre pour des étudiants de premier cycle en psychologie à Tübingen, dans une [[longitudinal-research|conception longitudinale]] préenregistrée, avec un tuteur invité à guider plutôt qu'à répondre.
 
-Un volume dirigé aborde la même question cours par cours plutôt que étude par étude. [[integrating-generative-ai-in-psychology-courses|Intégrer l'IA générative dans les cours de psychologie]] rassemble vingt et un récits de la Society for the Teaching of Psychology, organisés selon le cours qu'un enseignant s'apprête à donner : fondamentaux et transversaux, cliniques et de counseling, et méthodes de recherche avec statistiques. Ses chapitres sont des comptes rendus de praticiens plutôt que des études, et leur niveau de preuve est inégal. Ils fournissent néanmoins ce que la littérature expérimentale d'ici ne peut pas, à savoir des dispositifs qui ont fonctionné dans des classes particulières. Trois engagements reviennent à travers eux. L'accès est étalé pour que les étudiants aient de quoi juger l'outil. La vérification est exigée et rendue visible. Et le jugement de l'enseignant sur les moments où l'outil ne doit pas être utilisé est considéré comme le résultat visé.
+Un volume dirigé aborde la même question cours par cours plutôt que étude par étude. [[integrating-generative-ai-in-psychology-courses|Intégrer l'IA générative dans les cours de psychologie]] rassemble vingt et un récits de la Society for the Teaching of Psychology, organisés selon le cours qu'un enseignant s'apprête à donner : fondamentaux et transversaux, cliniques et de counseling, et les [[research-methods-aied|méthodes de recherche]] avec statistiques. Ses chapitres sont des comptes rendus de praticiens plutôt que des études, et leur niveau de preuve est inégal. Ils fournissent néanmoins ce que la littérature expérimentale d'ici ne peut pas, à savoir des dispositifs qui ont fonctionné dans des classes particulières. Trois engagements reviennent à travers eux. L'accès est étalé pour que les étudiants aient de quoi juger l'outil. La vérification est exigée et rendue visible. Et le jugement de l'enseignant sur les moments où l'outil ne doit pas être utilisé est considéré comme le résultat visé.
 
 ## Formation clinique et counseling
 
@@ -83,6 +87,8 @@ Chacune de ces études porte sur des étudiants qui se trouvent être en psychol
 La recherche sur l'IA en éducation repose sur un petit ensemble de théories psychologiques antérieures à elle. Les nommer importe, parce que chacune prédit quelque chose de différent sur l'utilité d'un outil.
 
 Le [[cognitive-offloading|délestage cognitif]] dit qu'un outil qui retire l'effort retire l'apprentissage avec lui. L'[[productive-failure|échec productif]] dit que la lutte précédant la réponse est le lieu de l'enseignement. L'[[scaffolding|étayage]] dit que l'aide doit être programmée et retirée, non simplement fournie. Une étude peut citer les trois et pourtant concevoir un outil qui ne satisfait aucune d'elles, raison pour laquelle la théorie appartient à la section méthodes plutôt qu'à l'introduction.
+
+Trois autres amènent la personne et le groupe dans le champ. L'[[mindset|état d'esprit]] demande si la capacité est traitée comme fixe, l'[[belonging|appartenance]] demande si l'étudiant compte comme membre, et la [[theory-of-planned-behavior|théorie du comportement planifié]] demande si une intention déclarée devient action. Chacune explique un échec différent — un étudiant qui abandonne, un qui se retire, un qui dit la bonne chose et fait autrement — et aucune n'est une propriété de l'outil.
 
 Les cadres qui reviennent le plus ici sont ceux de la cognition individuelle : l'[[self-regulated-learning|apprentissage autorégulé]] et la [[metacognition|métacognition]], l'auto-efficacité, la [[self-determination-theory|théorie de l'autodétermination]] pour la motivation, et le [[feedback|feedback]] dans sa variante [[feedback-literacy|littératie]]. Les études de la section précédente sont typiques du schéma : chacune prend un construit de cette famille, le mesure comme mécanisme, et rapporte dans quel sens va le chemin. Akkurt fait exception, et c'est la plus intéressante : une conception [[situated-learning|située]] dans laquelle un stagiaire répète une pratique plutôt qu'il n'acquiert une proposition.
 

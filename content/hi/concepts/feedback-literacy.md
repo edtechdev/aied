@@ -1,7 +1,7 @@
 ---
 title: "फीडबैक साक्षरता"
 created: "2026-08-15T19:02:13-04:00"
-updated: "2026-11-20T18:49:23-05:00"
+updated: "2026-11-29T13:13:17-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, ai-feedback-at-scale]
 foundations: [ai-literacy]
@@ -10,10 +10,14 @@ assessment: [ai-feedback-quality, feedback, feedback-literacy, formative-assessm
 discipline: [writing education]
 confidence: high
 translation_of: concepts/feedback-literacy
-source_updated: "2026-11-20T09:14:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -78,7 +82,7 @@ connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feed
 
 - **स्थायी, परामर्श-योग्य डेटा के रूप में संग्रहीत फीडबैक।** ChatGPT को एक [[eportfolio|ई-पोर्टफोलियो]] के साथ जोड़ने से बोलने का प्रदर्शन और फीडबैक साक्षरता दोनों एक साथ बढ़े (बाद वाले के लिए आंशिक η² = 0.218), क्योंकि छात्रों ने व्याख्याता, सहपाठियों और AI से संग्रहीत फीडबैक को एक बार के सुधार के बजाय मिलाने योग्य डेटा के रूप में देखा ([[sutama-chatgpt-eportfolio-speaking-2026|Laksana et al. (2026)]])।
 
-- **सीखने के विश्लेषण और GenAI [[visualization|डैशबोर्ड]] में फीडबैक साक्षरता:** [[jin-genai-learning-analytics-feedback-literacy|Jin et al. (2025)]] जाँचते हैं कि छात्र GenAI-संचालित [[learning-analytics|लर्निंग एनालिटिक्स]] फीडबैक को फीडबैक-साक्षरता दृष्टिकोण से कैसे समझते हैं।
+- **AI-साक्षरता और [[assessment|मूल्यांकन डिज़ाइन]] के लक्ष्य के रूप में फीडबैक साक्षरता:** [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond और Nicholls (2025)]] एक प्रक्रिया-पर-कृति मूल्यांकन का उपयोग करते हैं जिसमें छात्र फीडबैक, मनोवैज्ञानिक और AI साक्षरताओं को एक साथ बनाने के लिए एक [[rubrics|रूब्रिक]] के विरुद्ध ChatGPT आउटपुट की समीक्षा करते हैं; [[learner-centered-feedback-ai|शिक्षार्थी-केंद्रित AI फीडबैक]] और [[care-full-feedback-genai|सावधानीपूर्वक फीडबैक डिज़ाइन]] फीडबैक की गुणवत्ता को जुड़ने की शिक्षार्थी की क्षमता से जोड़ते हैं।
 
 - **AI-साक्षरता और [[assessment|मूल्यांकन डिज़ाइन]] के लक्ष्य के रूप में फीडबैक साक्षरता:** [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond और Nicholls (2025)]] एक प्रक्रिया-पर-कृति मूल्यांकन का उपयोग करते हैं जिसमें छात्र फीडबैक, मनोवैज्ञानिक और AI साक्षरताओं को एक साथ बनाने के लिए एक रूब्रिक के विरुद्ध ChatGPT आउटपुट की समीक्षा करते हैं; [[learner-centered-feedback-ai|शिक्षार्थी-केंद्रित AI फीडबैक]] और [[care-full-feedback-genai|सावधानीपूर्वक फीडबैक डिज़ाइन]] फीडबैक की गुणवत्ता को जुड़ने की शिक्षार्थी की क्षमता से जोड़ते हैं।
 

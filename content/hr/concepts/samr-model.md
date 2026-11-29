@@ -8,12 +8,16 @@ page_kind: [framework]
 audience: [instructors, curriculum designers, researchers]
 level: [k 12, higher ed]
 confidence: high
-updated: "2026-11-08T07:46:14-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/samr-model"
-source_updated: "2026-11-02T09:55:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-08"
@@ -46,7 +50,7 @@ SAMR opisuje dubinu tehnološke preobrazbe zadataka učenja. Njegove četiri raz
 
 SAMR se često povezuje s [[icap-framework|okvirom ICAP]] jer se dva okvira poravnavaju: četiri scenarija od kuhanja do učenja u radu [[thermomix-genai-education-analogy-2026|Rummela, Nachtigalla i Panadera (2026.)]] preslikavaju ICAP-ove načine [[student-engagement|angažmana]] na razine SAMR-a — ICAP *pasivno* sa SAMR *supstitucijom*, *aktivno* s *nadgradnjom*, *konstruktivno* s *preinakom* i *interaktivno* s *redefinicijom* — ilustrirajući napredovanje od pasivnog delegiranja do interaktivne suizgradnje.
 
-## Dokazi iz baze znanja
+## Dokazi iz istraživanja
 
 - **Integracija umjetne inteligencije u visokom obrazovanju uglavnom je postupna, a ne preobražavajuća.** [[alsheikh-mapping-ai-integration-higher-education-2026|AlSheikh i sur. (2026.)]] u PRISMA sustavnom pregledu 22 intervencijske studije probrane iz 959 zapisa ocijenili su integraciju umjetne inteligencije SAMR modelom i utvrdili da se većina studija zgrupila na razini **supstitucije ili nadgradnje**, manje ih je bilo na preinaci, a samo se jedna približila redefiniciji. Umjetna inteligencija uvođena je uglavnom radi poboljšanja postojeće prakse — uz prevlast [[automated-assessment|automatizacije procjene]] i [[personalized-learning|potpore personaliziranom učenju]] — a ne radi rekonceptualizacije kurikula ili [[learning-gains|ishoda učenja]].
 - **SAMR je uobičajena analitička leća za promjene [[curriculum-design|kurikula]] potaknute generativnom umjetnom inteligencijom.** [[rewriting-curriculum-genai-pedagogy-2026|Sabani i sur. (2026.)]] preslikavaju pet kurikularnih pomaka (od statičnog prema dinamičnom, od prijenosa prema sposobnosti, od lokalnog prema [[governance|institucionalnom]]) na etablirane leće, uključujući SAMR i konstruktivno poravnanje, koristeći model za razjašnjavanje [[pedagogy|pedagoških]] mehanizama kojima generativna umjetna inteligencija preoblikuje kurikul.
@@ -64,7 +68,7 @@ Tri okvira često se poistovjećuju, ali odgovaraju na različita pitanja:
 - **[[tpack|TPACK]]** opisuje *znanje* koje nastavnik treba za djelotvornu integraciju tehnologije — međuigru tehnološkog, pedagoškog i sadržajnog znanja, proširenu u eri umjetne inteligencije na AI-TPACK/GenAI-TPACK.
 - **SAMR** klasificira *koliko duboko* tehnologija preobražava zadatak učenja, od poboljšanja do redefinicije.
 
-SAMR je najbolje razumjeti kao leću dubine integracije koja se rabi u planiranju i vrednovanju, kao dopunu teoriji usvajanja (koja objašnjava prihvaćanje) i TPACK-u (koji objašnjava nastavničku sposobnost). U eri umjetne inteligencije najproduktivnije ga je upotrijebiti za pitanje primjenjuje li se generativna umjetna inteligencija na poboljšanje postojećih zadataka ili na omogućavanje doista novih — razlika koja prožima istraživanja procjene i kurikula u bazi znanja.
+SAMR je najbolje razumjeti kao leću dubine integracije koja se rabi u planiranju i vrednovanju, kao dopunu teoriji usvajanja (koja objašnjava prihvaćanje) i TPACK-u (koji objašnjava nastavničku sposobnost). U eri umjetne inteligencije najproduktivnije ga je upotrijebiti za pitanje primjenjuje li se generativna umjetna inteligencija na poboljšanje postojećih zadataka ili na omogućavanje doista novih — razlika koja prožima istraživanja procjene i kurikula.
 
 ## Implikacije za praksu
 

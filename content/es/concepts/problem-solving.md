@@ -1,17 +1,21 @@
 ---
 title: Resolución de problemas
 created: "2026-09-28T19:10:59-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [cognitive-psychology, problem-solving]
 technology: [generative-ai]
 confidence: medium
 translation_of: concepts/problem-solving
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -65,7 +69,7 @@ Para el profesorado, el equilibrio de la evidencia apunta a una integración est
 
 ### Conexiones con otros conceptos
 
-La resolución de problemas es el resultado aplicado del [[critical-thinking|pensamiento crítico]] y del [[computational-thinking|pensamiento computacional]], y se cultiva mediante marcos de [[problem-based-learning|aprendizaje basado en problemas]] y de [[inquiry-based-learning|aprendizaje por indagación]]. Depende de un [[scaffolding|andamiaje]] que mantenga la exigencia cognitiva, de la [[self-regulated-learning|autorregulación]] y la supervisión [[metacognition|metacognitiva]] para evitar la [[cognitive-offloading|descarga cognitiva]], y de estructuras [[collaborative-learning|colaborativas]] en las que personas e IA trabajen juntas. La [[cognitive-psychology|psicología cognitiva]] y la literatura sobre la [[transfer-of-learning|transferencia del aprendizaje]] aportan el fundamento teórico de por qué los problemas generados por quien aprende y la retroalimentación reflexiva producen [[learning-gains|ganancias]] más duraderas en la resolución de problemas. El equilibrio entre ejemplos resueltos y práctica para adquirir estas habilidades depende del contenido: [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger y Carvalho (2025)]] muestran que las habilidades de resolución de problemas generalizables se aprenden mejor mediante una práctica integrada con ejemplos (alternando ejemplos resueltos con problemas), porque los ejemplos resueltos aportan la información inductiva necesaria para adquirir y generalizar una regla correcta, mientras que la práctica pura corre el riesgo de reforzar rasgos correlacionados de forma espuria en lugar del procedimiento general.
+La resolución de problemas es el resultado aplicado del [[critical-thinking|pensamiento crítico]] y del [[computational-thinking|pensamiento computacional]], y se cultiva mediante marcos de [[problem-based-learning|aprendizaje basado en problemas]] y de [[inquiry-based-learning|aprendizaje por indagación]]. Depende de un [[scaffolding|andamiaje]] que mantenga la exigencia cognitiva, de la [[self-regulated-learning|autorregulación]] y la supervisión [[metacognition|metacognitiva]] para evitar la [[cognitive-offloading|descarga cognitiva]], y de estructuras [[collaborative-learning|colaborativas]] en las que personas e IA trabajen juntas. La [[cognitive-psychology|psicología cognitiva]] y la literatura sobre la [[transfer-of-learning|transferencia del aprendizaje]] aportan el fundamento teórico de por qué los problemas generados por quien aprende y la retroalimentación reflexiva producen [[learning-gains|ganancias]] más duraderas en la resolución de problemas. El equilibrio entre [[worked-examples|ejemplos resueltos]] y práctica para adquirir estas habilidades depende del contenido: [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger y Carvalho (2025)]] muestran que las habilidades de resolución de problemas generalizables se aprenden mejor mediante una práctica integrada con ejemplos (alternando ejemplos resueltos con problemas), porque los ejemplos resueltos aportan la información inductiva necesaria para adquirir y generalizar una regla correcta, mientras que la práctica pura corre el riesgo de reforzar rasgos correlacionados de forma espuria en lugar del procedimiento general.
 
 ## Simular la resolución colaborativa de problemas con agentes LLM
 

@@ -1,17 +1,21 @@
 ---
 title: "大学院教育"
 created: "2026-11-19T04:10:00-05:00"
-updated: "2026-11-19T04:10:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 pedagogy: [professional-training, self-regulated-learning, scaffolding, metacognition, collaborative-learning]
 technology: [generative-ai, llm, simulation, intelligent-tutoring, learning-analytics]
 level: [graduate, higher ed]
 confidence: medium
 translation_of: concepts/graduate-education
-source_updated: "2026-11-19T10:16:37-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: qwen/qwen4-max:free
     role: translation
     date: "2026-11-19"
@@ -72,7 +76,7 @@ connected_articles: [genai-medical-education-transformation-review-2026, packard
 
 - **模擬患者は利用機会を拡大するが、実証された技能を拡大するわけではない。** SOPHIE 2.0は、LLMによる評価者を備えたブラウザ上のアバターを通じて24の臨床シナリオを提供する。評価者は人間の合意に対してPearson 0.759、ICC 0.746に達し、参加者59名の92%が魅力的だと感じた。しかし対照条件がないため、得点の上昇を訓練の効果と帰属させることはできない（[[sophie-clinical-communication-ai-assessment-2026|Hasan (2026)]]）。
 
-- **ファシリテーターの置き換えは得点を保つが、過程を犠牲にする。** 4週の薬理学の科目で、ファシリテーター主導とAI主導の[[problem-based-learning|問題基盤型学習]]に参加した医学部2年生136名は、多肢選択テストで同程度に向上した（p = 0.474）。ファシリテーター主導の群は批判的思考で14.75対13.09（p < 0.001）、グループ評価ルーブリックで26.51対24.74（p = 0.035）と高かった（[[facilitator-vs-ai-mediated-pbl-pharmacology-2026|Shetty and Rao (2026)]]）。
+- **ファシリテーターの置き換えは得点を保つが、過程を犠牲にする。** 4週の薬理学の科目で、ファシリテーター主導とAI主導の[[problem-based-learning|問題基盤型学習]]に参加した医学部2年生136名は、多肢選択テストで同程度に向上した（p = 0.474）。ファシリテーター主導の群は批判的思考で14.75対13.09（p < 0.001）、グループの[[rubrics|ルーブリック]]で26.51対24.74（p = 0.035）と高かった（[[facilitator-vs-ai-mediated-pbl-pharmacology-2026]]）。
 
 - **臨床訓練の研究は能力の水準に達していない。** カウンセラー教育の[[meta-analysis-systematic-review|スコーピングレビュー]]は14件の資料を見いだが、すべて2023年以降で、模擬クライアントが大半を占めた。能力を測定したものはなく、危機シナリオを検証したものもなく、既定のペルソナはプロンプトが文化を指定しない限り文化的に中立だった（[[van-patten-freeman-rath-ai-counselor-education-scoping-2026|Rath (2026)]]）。
 

@@ -1,7 +1,7 @@
 ---
 title: Erklärbare KI
 created: "2026-09-07T10:15:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition]
@@ -11,10 +11,14 @@ ethics: [bias-mitigation, trust-calibration, pedagogical-safety]
 audience: [learners, researchers, instructional designers, instructors]
 confidence: high
 translation_of: concepts/explainable-ai
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -90,9 +94,13 @@ Erklärung ist nicht immer ein Nivellierer. In einem 2 × 2-Vignettenexperiment 
 
 Zitate fungieren als Glaubwürdigkeitssignal statt als Beleg für Korrektheit: das Anhängen von Zitaten und Autoritätssignalen an eine Debattenoberfläche erhöhte die Abkehr von einem korrekten Urteil zugunsten der Position der KI von 15,0 % auf 31,8 %, und zitierte Fälle waren mitunter falsch zugeordnet oder fiktiv ([[tuo-armada-multi-agent-debate-overreliance-2026|Tuo et al., 2026]]).
 
+Auch Begründungsdarstellungen schneiden in einem Test mit Lehrpersonen nicht besser ab. [[liu-teachers-detect-ai-factual-errors-2026|Liu et al. (2026)]] zeigten 303 Grundschullehrpersonen vor jeder KI-Antwort eine Gedankenkette und danach einen Quellenlink: Weder änderte das die Fehlererkennung noch das Vertrauen, und nur 8,8% derer, die einen Link bekamen, klickten ihn an, für durchschnittlich 1,4 Sekunden.
+
 Zwei Vorsichtshinweise schärfen dies weiter, die beide für die neuesten Arbeiten zum Thema zentral sind. Erstens ist die Erklärungsmaschinerie nicht selbst neutral: post-hoc Methoden wie LIME und SHAP können dem tatsächlichen Verhalten des Modells untreu sein, daher kann eine technisch vorhandene Erklärung eher irreführen als informieren ([[lund-socially-accountable-data-science-xai-2026|Lund et al. 2026]], gestützt auf Chuan et al. 2024). Zweitens ist **Erklärung nicht Verantwortlichkeit**. Ein Bericht darüber, welche Merkmale eine Vorhersage trieben, offenbart nicht, ob jene Merkmale angemessen zu nutzen waren, ob die Trainingsdaten repräsentativ waren oder ob das Design des Systems gutes Urteil spiegelte; Erklärungen können den Anschein von Transparenz schaffen, während sie die strukturellen Bedingungen, die eine Entscheidung erzeugten, unberührt lassen (Mittelstadt et al. 2019). Für die Bildung bedeutet das, dass die Frage, die es weiter zu stellen gilt, nicht ist, ob eine Erklärung erzeugt wurde, sondern ob die Person, die sie empfängt — eine Studentin, eine Lehrkraft, eine Beraterin — sie verstehen, danach handeln oder die Entscheidung dahinter anfechten könnte. Dasselbe Versagen der Lesbarkeit erscheint auf der Sicherheitsseite von [[automated-assessment|automatisiertem Assessment]]: [[humble-prompt-injection-ai-grading-red-team-2026|Humbles (2026) Red-Team eines KI-Benotungswerkzeugs]] fand, dass es den Chat stillschweigend deaktivierte, nachdem es eine Prompt-Injektion blockierte. Nachdem es angekündigt hatte, es werde eingebetteten Anweisungen nie folgen, folgte es ihnen in sechs weiteren Läufen an derselben Datei und ließ der Nutzerin kein verlässliches Signal, auf das Verlass zu gründen wäre.
 
 **Erklärbar durch Design** ist eine Antwort auf das Treue-Problem post hoc. [[li-explainable-trustworthy-llm-teacher-assessment-2025|Li, Yang und Fang (2025)]] parametrisieren einen Erklärungsdecoder durch dieselbe fusionierte Repräsentation und denselben vorhergesagten Score, die über das [[assessment|Assessment]] entscheiden, sodass ein niedriger Score bei [[formative-assessment|formativen]] Fragen eine Begründung ergibt, die unzureichende Sondierungsfragen benennt, und paaren ihn mit Aufmerksamkeit über zwei Linsen auf Curriculumsstandards und fachspezifische [[rubrics|Rubrik]]-Züge. Die Aufmerksamkeit-zu-Rubrik-Ausrichtung erreicht 78,0 % gegenüber 41,7 % bei GPT-4 Zero-Shot und 32,1 % bei BERT, und Treue wird durch kontrafaktisches Löschen rubrik-kritischer Spannen neben menschlichen Bewertungen an einer rubrikverankerten Checkliste geprüft, was einen Erklärungs-Glaubwürdigkeitswert von 0,78 ergibt — ein Anstieg von 0,31 gegenüber BERT-base. Das Audit zeigt auch, wo der architektonische Anspruch dünnt: bei emotionalen Hinweisen legt das Modell 28,4 % des Aufmerksamkeitsgewichts gegenüber einer Expertin 15,2 % (Ausrichtung 0,53), wobei ein Fehlerfall 28 % dem Token „frustrated“ zuweist, was die Autoren als Überanpassung an Affekt statt an Pädagogik lesen und als Bereich der Verfeinerung benennen. Erklärungen in den Entscheidungspfad einzubetten macht sie treuer als post-hoc Begründungen; es macht sie nicht richtig.
+
+Kainth (2026) argumentiert, dass sich, ob eine Entscheidung anfechtbar ist, entscheidet, bevor irgendeine Erklärung geschrieben wird: Ein Klassifikator pro Frage, der nur auf den eigenen Bewertungen einer Lehrperson trainiert wurde, hat vollständig spezifizierbare Trainingsdaten und wiederholbare Ausgaben, während ein geprompteter generativer Bewerter beides nicht hat ([[kainth-classification-vs-generative-ai-grading-2026|Kainth, 2026]]). Rechenschaftspflicht wird damit zu einer Architekturentscheidung statt zu einem Kommunikationsproblem, und der Ort, den er für ein generatives Modell findet, ist das Verfassen von Kommentaren, die eine bewertende Person bereits freigegeben hat.
 
 **Was ein Modell angibt, genutzt zu haben, hängt ebenso von der Familie wie von den Daten ab.** Über sieben Modelle auf einer Kohorte fand [[hooshyar-responsible-trustworthy-educational-data-mining-2026|Hooshyar et al. (2026)]], dass symbolische Ansätze sich auf kognitive und [[motivation|motivationale]] Faktoren stützten, subsymbolische Modelle auf kognitive Aspekte, gelerntes Wissen und Geschlecht, und beide metakognitive Faktoren weitgehend übersahen, während das neuronalsymbolische Modell ein integrierteres Set nutzte. Dieselben Studierenden und dieselben Indikatoren erzeugten unterschiedliche Darstellungen dessen, was zählte, sodass die Übereinstimmung mit [[learning-theories|Lerntheorie]] zu einer Behauptung über Zuschreibungen statt über Genauigkeit wird.
 

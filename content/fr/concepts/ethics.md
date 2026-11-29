@@ -1,7 +1,7 @@
 ---
 title: L'éthique
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, institutional-ai-policy]
 type: concept
 foundations: [academic-integrity, ai-literacy]
@@ -9,10 +9,14 @@ ethics: [bias-mitigation, equity-in-ai-education, privacy, pedagogical-safety]
 confidence: high
 institutions: [governance, regulation]
 translation_of: concepts/ethics
-source_updated: "2026-11-21T08:52:26-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -74,6 +78,7 @@ L'usage éthique de l'IA n'est pas seulement une affaire de principes mais aussi
 - **Une structure multidimensionnelle partagée.** Les six thèmes de [[bilgic-sever-ethical-dimensions-ai-higher-ed-2026|Bilgiç & Sever]] — couvrant l'éthique des données, l'éthique des algorithmes et l'éthique pédagogique — forment une chaîne causale interconnectée allant des principes fondamentaux (transparence, responsabilité, équité, autonomie) aux résultats comportementaux, soulignant que l'usage responsable de l'IA dépend autant de feuilles de route institutionnelles claires que de la conscience individuelle.
 
 - **La saillance éthique augmente avec le niveau de formation.** [[licardo-students-ethical-challenges-genai-2026|Licardo et Šindić (2026)]] ont interrogé 1 299 étudiants slovènes de l'enseignement primaire, secondaire et supérieur et ont constaté que l'importance perçue des défis éthiques de l'IA générative augmentait de manière monotone avec le niveau. Les connaissances autoévaluées en IA et la familiarité n'ajoutaient rien de détectable, si bien que c'est l'axe du niveau plutôt que les connaissances préalables qui organisait la préoccupation éthique.
+- Les questions éthiques se sont développées avec la confiance plutôt que de la bloquer, à mesure que la paternité d'œuvre et la responsabilité devenaient plus pressantes pour les futurs enseignants qui en étaient venus à s'appuyer sur le modèle. L'étude lit ce malaise comme le développement du jugement éthique, si bien que l'incertitude croissante sur qui a conçu quoi marque une étape du partenariat plutôt qu'une résistance à l'adoption ([[chimwayange-teacher-genai-partnership-design-technology-2026|Chimwayange, 2026]]).
 
 ## Des principes à la gouvernance institutionnelle
 

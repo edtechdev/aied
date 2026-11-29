@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: プライバシー
 created: "2026-10-10T21:52:28-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13, institutional-ai-policy]
 type: concept
 technology: [learning-analytics, personalized-learning]
@@ -11,10 +11,14 @@ level: [k 12]
 confidence: high
 institutions: [educational-policy-ai, governance, regulation]
 translation_of: concepts/privacy
-source_updated: "2026-11-18T10:35:00-05:00"
+source_updated: "2026-11-24T10:35:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -52,6 +56,8 @@ connected_articles: [stefanile-middle-secondary-ai-guidance-2026, bekos-contextu
 - **自律性がデータ面を拡大する。** エージェント型のフォーム入力システムは、機関のサービスを横断して[[multimodal|マルチモーダル]]な個人知識ベースを維持し、44社の採用サイトから抽出した1,301個の固有フィールドで評価されており、著者らはプライバシー保護型の知識管理、アクセス制御、人間による確認を未解決の導入要件として挙げている（[[large-language-models-teaching-learning-higher-ed|Li et al. (2026)]]）。
 - **セキュリティ、匿名化、データの調達。** 正当に取得されたデータでも、漏洩や不適切な取り扱いがあれば害になりうる。この文献群ではプライバシー保護技術が繰り返し登場する。[[teachlm-post-training-llms-education|TeachLM]]は、セッションごとの同意、内部サーバーでのPII除去、実データで事後学習するチュータリングモデルに対するエンタープライズ級の機密保持という厳格なパイプラインを示し、倫理的に調達された学習者データが可能であると同時に高品質なチュータリングの前提条件であることを示している。[[ai-lms-middle-school-longitudinal|連合学習とエッジAIのアーキテクチャ]]はデータをローカルに保持し、中央での収集を減らす。ブラウザ内推論はこれを最も推し進める。WebLLMチューターは重みをIndexedDBにキャッシュした静的サイトとして動作するため、学生のコード、プロンプト、やり取りの記録が端末の外に出ることはなく、APIキーや呼び出しごとの課金も不要である。ただし[[equity-in-ai-education|公平性]]の面での代償は、新たなハードウェア能力格差である。高速でシームレスな生成は能力の高いクライアント側GPUに依存するためである（[[browser-sized-agents-slm-webllm-tutor-2026|Suvernev et al. (2026)]]）。[[ai-detection|検出]]ツールは並行するデータ取り扱いの事例を加える。[[bassett-ai-detectors-education-2026|Bassett et al. (2026)]]は、検出ベンダーが学生の作品を第三者のサーバーに、ときにはプライバシー基準の弱い海外に保存していることを、漏洩リスクや学生の文章の商業的利用の可能性とともに指摘している。
 - **非識別化は測定可能な検出品質に依存する。** [[ji-de-identification-personally-identifiable-information-2025|Ji et al. (2025)]]は、学生のテキストに対して5つのPII検出構成をベンチマークしている。
+ファインチューニングしたGPT-4o-miniは、100万トークンあたり\$0.92で再現率0.9589に達し、これはAzure AI Languageの100万トークンあたり\$4.90のおよそ6分の1である。
+2段階の検証器は、偽陽性がコーパスの有用性を損なう場面で適合率を0.8893まで引き上げた。また、適合率が低いときの失敗の仕方は意味的に破壊的であり、数学の文章で「Newton」を「David」に置き換えたり、手がかりがナザレである物語でイエス・キリスト、マリア、ヨセフを検出したりする。
 - **書き換えは分析的な価値を失わずに識別可能性を下げられる。** 学生の投稿を内容・構造・文体に分解し、学生を共有しない事例パーティション上で集約するパイプラインは、3つの攻撃者に対する著者帰属リスクを低減しつつ、下流タスクの性能をオリジナルでの訓練から1.8ポイント以内に保った（[[li-authorship-attribution-risk-student-texts-2026|Li et al. (2026)]]）。
 - **監視と監視・プライバシーの緊張関係。** 絶え間ないAIによるモニタリングは、善意によるものであっても侵襲的に感じられうる。[[ai-fatigue-academic-contexts|AI疲労]]、[[remote-proctoring|リモート試験監督]]、[[cognitive-offloading|過度な依存]]に関する研究は、プライバシーを学生の[[well-being|ウェルビーイング]]と結びつける。AIが継続的に見張り追跡するとき、それはデータの流れだけでなく行動や不安をも形づくる。[[harerimana-remote-proctoring-nursing-scoping-2026|Harerimana et al. (2026)]]は、[[remote-proctoring|試験監督]]システムが実際に何を取得するかをカタログ化した――顔画像、本人確認書類、360度のスイープを含む室内スキャン、マイク音声、顔認識、画面録画、ロックダウンイベント、キーストロークとマウスの追跡、さらにモバイル監督ではGPSとセルフィー確認が加わる――そして、包含基準を満たした6件の研究にはプライバシーとアルゴリズムの説明責任がほとんど欠けており、それが隣接する研究から補われていることを見出した。引用されたある調査では回答者の83%が監視への恐れを、58%が不快感を、72%がデータプライバシーへの懸念を表明しており、国境を越えるベンダー契約によってGDPRや南アフリカのPOPIAといった法的手段による制御は限定的であった。そのデータの保持と処理から生じる法的エクスポージャー――管理者は誰か、どのくらい保持されるか、誰がアクセスできるか、同意は真に自発的だったか――は[[legal-issues-and-risks|法的問題とリスク]]で整理されている。
 - **[[sensor-and-gaze-analytics|EEG]]解読は注意を露わにする。** 神経デコーディングはプライバシー問題を行動ログの彼方へ拡張する。[[seeing-cognitive-representations-eeg-reconstruction|Su et al. (2026)]]は、動画による学習中の学習者のEEGから、彼らが見ていたものを再構成しており、解読された表象は並外れて多くを明らかにし、センシティブな神経データのガバナンスは未定のまま残されている。
@@ -60,6 +66,7 @@ connected_articles: [stefanile-middle-secondary-ai-guidance-2026, bekos-contextu
 - **プライバシーは決定されず先送りされる。** edtech専門家への12件のインタビューと48のプラットフォームのプライバシーポリシーの監査は、プライバシーが重要と認識されながらも製品ライフサイクルを通じて後回しにされ、責任がクラウド事業者、ポリシー文書、下流の学校へと委任されていることを示している。これは弱いプライバシーフィードバックが見えないままにし続けるパターンである。というのも、沈黙は安全性の証明のように見えるからだ（[[edtech-privacy-deferral-2026|Nair & Greenstadt, 2026]]）。
 - **試験監督のエビデンス基盤は倫理面で薄い。** 80件の研究のレビューでは、35%がデータセットを開示しておらず、40%が単一のモデルのみを評価し、30%が再現不能で、倫理的問題を扱ったのはわずか25%であった。偽陽性――正常な行動を異常と判定すること――は依然として中核的な信頼性のリスクである（[[automated-online-exam-proctoring-decade-review-2026|Malhotra & Chhabra (2026)]]）。
 - **チャットインターフェースは会話そのものを漏らす。** 42のAIチャットプラットフォームを監査した[[bekos-contextual-leakage-ai-chat-platforms-2026|Bekos et al. (2026)]]は、21が会話タイトルを第三者トラッカーに送信していることを発見し、7つの教育プラットフォームでは平均してそれぞれ約367件のトラッカーリクエストがあり、うち5つが文脈を漏らしていた。
+
 - **能力と権限は別々に失敗する。** 学習者データ保護のためのHypothesis and Theoryフレームワークは、対照的な2つの失敗を挙げる。プライバシー問題を認識していながら対処する権限や承認された代替手段を欠く教師と、保護されたサービスを提供している一方で教師が不要な情報を開示したり裏づけのない推論を受け入れたりする機関である（[[kaziya-learner-data-privacy-governance-2026|Kaziya & Lungu (2026)]]）。これは学習者データを収集・送信・推論・開示する個々の決定を分析単位とし、実証された能力と機関による実行支援を別々に測定する。
 
 ## 子どもの安全とK-12の保護

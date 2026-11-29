@@ -1,7 +1,7 @@
 ---
 title: הערכה עמיתים
 created: "2026-10-12T19:05:00-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, group-work-ai]
 pedagogy: [collaborative-learning, metacognition, self-regulated-learning]
@@ -10,10 +10,14 @@ confidence: high
 discipline: [writing education]
 audience: [learners, instructors]
 translation_of: concepts/peer-assessment
-source_updated: "2026-11-22T11:45:00-05:00"
+source_updated: "2026-11-29T13:40:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -77,6 +81,8 @@ connected_articles: [ai-peer-feedback-l2-writing-engagement-2026, usher-faraon-w
 לאותה הטמעה מ-2024 יש כתיבה שנייה שקוראת את הרפלקציות לפי איך התלמידים תיארו את הכלי ולא לפי איך דירגו את המשוב. [[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman et al. (2026)]] קידדו את רפלקציות השיפוץ של 13 הסקציות ו-10 הקורסים, ומצאו שרק כמחצית מהתלמידים אימצו את התפקידים האנתרופומורפיים שהציעה ההנחיה: חונך (28.6%) ומשתף (23.1%). השאר פנו לכלי או משאב (9.9%), לחברים או עמיתים (7.7%), לרובוט או מחשב (7.7%), או לסכמות משלהם. המחברים קוראים את המיקום הזה כנקודה עצמה: התלמידים מיקמו את הצ'אטבוט בפריפריה של אקולוגיה של כתיבה שמרכזה התלמיד, העמיתים והמרצה.
 
 הדפוס מתכלל לכתיבה מקצועית. [[gift-ai-pairr-business-writing-2025|MacArthur et al. (2025)]] יישמו PAIRR בקורס כתיבה עסקית ברמה מתקדמת שבו חמש משימות מרכזיות דרשו כל אחת טיוטה, ניתוח קהל, סקירת עמיתים על ידי 2–3 עמיתים, ושיפוץ (34 מתוך 46 סטודנטים רשומים השתתפו; 69% רב-לשוניים). התלמידים העריכו משוב AI אך מצאו אותו לעתים כללי מדי, והעריכו את הידע ההקשרי של העמיתים — "העמיתים שלי הסתכלו על זה מנקודת המבט של המעסיק... ChatGPT לא עשה זאת במידה כזו." רבע מהרהורים המקודדים במחקר PAIRR הגדול יותר הביעו סקפטיציזם כלפי משוב AI או ציינו אי-דיוקים, אשר החותמים קוראים כפיתוח אוריינות AI. המחקר תיאורי וספציפי-קורס.
+
+האימוץ, ולא האיכות, היה האילוץ המחייב. עוזר פנימי בפלטפורמת learnersourcing הפיק משוב שענה על רוב קריטריוני האיכות של עצמו בקרב 433 סטודנטים, אך הסטודנטים תיקנו רק 9% מתוך 7670 מופעים, ומשוב שנמדד לפי השלמה לא נתן להם סיבה לפעול לפיו ([[pozdniakov-ai-peer-feedback-minimal-adoption-2026|Pozdniakov et al., 2026]]).
 
 ## GenAI כפיגום בתוך משוב עמיתים והערכה קבוצתית
 

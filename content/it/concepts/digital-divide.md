@@ -1,17 +1,21 @@
 ---
 title: Divario digitale
 created: "2026-10-14T22:10:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:19:19-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13]
 type: concept
 foundations: [ai-education, ai-literacy]
 ethics: [accessibility, equity-in-ai-education]
 confidence: high
 translation_of: "concepts/digital-divide"
-source_updated: "2026-11-21T10:00:49-05:00"
+source_updated: "2026-11-25T21:00:12-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -62,6 +66,8 @@ La svolta dell'inferenza sul dispositivo aggiunge una dimensione hardware al div
 
 - **I servizi digitali pubblici riproducono il divario.** La piattaforma di e-government eCitizen del Kenya è prevalentemente in inglese, con swahili limitato e un'interfaccia solo testuale, il che esclude i giovani a bassa alfabetizzazione, con disabilità visiva e delle zone rurali; interviste più una tavola rotonda di undici persone su quattro piattaforme di sostentamento (Ajira Digital, KRA iTax, HELB, YEDF) indicano le tecnologie linguistiche e un design informato alle WCAG 2.1 come leve di inclusione ([[amol-ai-egovernance-digital-inclusion-2026|Amol & Wanzare (2026)]]).
 
+- **Il livello di risorse determina quale IA arriva in un'aula.** Una revisione di scoping sull'IA nell'educazione medica ha trovato che i contesti a basso reddito riportavano strumenti conversazionali accessibili come Snapchat AI per i compiti e la preparazione agli esami, mentre i contesti con più risorse impiegavano sistemi specializzati, tra cui strumenti di screening prenatale, piattaforme virtuali di insegnamento per casi e sistemi di supporto clinico ([[ma-ai-medical-education-lmic-2026|Ma et al. (2026)]]). Le barriere riportate, tra cui la disponibilità dell'infrastruttura, l'accesso alla rete, la privacy dei dati e l'adattamento linguistico, si collocano al primo e al secondo livello del divario anziché nella sola capacità del modello, il che rende questa una questione di [[equity-in-ai-education|equità]] oltre che tecnica.
+
 - **Disaggregare l'uso, non solo l'accesso.** La [[raut-ai-rural-education-india-2026|revisione integrativa di Raut]] riporta che, tra gli adolescenti rurali indiani di età compresa tra 14 e 16 anni, l'85,5% dei ragazzi e il 79,4% delle ragazze dichiarava di saper utilizzare uno smartphone, quindi la disponibilità domestica sottostima un divario di genere nell'uso pratico.
 
 ## L'IA approfondisce (e può colmare) i divari
@@ -88,6 +94,8 @@ L'istruzione strutturata sull'IA a scuola è un catalizzatore psicologico ma non
 - **La compressione dei modelli è un'altra via verso hardware limitato.** Un tutor adattivo in Nigerian Pidgin ottimizzato su un corpus di 416.343 voci ha mantenuto struttura semantica e coerenza a 8 bit, mentre le versioni a 4 e 5 bit riducevano la latenza di inferenza con una degradazione minima della qualità didattica, e i madrelingua verificavano l'accettabilità culturale anziché affidarsi alle sole metriche ([[multilingual-adaptive-learning-nigeria-2026|Nwogo et al., 2026]]).
 
 - **Una fornitura virtuale non sfugge automaticamente al conto delle attrezzature.** Una [[meta-analysis-systematic-review|revisione sistematica]] di 11 studi su gemelli digitali nell'istruzione superiore STEM ha rilevato costi hardware di \$2.000-\$15.000 per nodo di workstation funzionale in quattro studi, con entità fisiche che limitavano l'accesso a 1-3 studenti simultanei in cinque, e nessuno studio incluso ha prodotto un'analisi di ritorno sull'investimento ([[caee-digital-twins-stem-education-systematic-review-2026|Pelayo-Gonzalez et al. (2026)]]). La revisione [[benchmark|confronta]] quel costo d'ingresso con le strumentazioni fisiche di caratterizzazione, che vanno da \$30.000 a oltre \$150.000.
+
+[[kreutz-media-repertoires-2026|Kreutz (2026)]] riformula il terzo livello come proprietà della struttura del repertorio: il divario dell'IA è l'opportunità diseguale di costruire un repertorio mediale legato all'apprendimento in cui l'IA generativa si combina con libri di testo, fonti specialistiche e supporto sociale per la verifica, anziché il solo accesso o la sola competenza.
 
 - **Questo divario potrebbe essere più superficiale di quello di internet.** Confrontando l'uso dell'IA generativa 2025 di ciascun paese con l'anno di internet con uso complessivo comparabile, il divario educativo era più piccolo in 13 dei 16 paesi confrontabili, su 35 ([[watanabe-genai-education-gap-europe-2026|Watanabe (2026)]]).
 

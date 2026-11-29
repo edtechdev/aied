@@ -1,7 +1,7 @@
 ---
 title: Affektives Computing
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [adaptive-learning, generative-ai, intelligent-tutoring, learning-analytics, llm, personalized-learning]
@@ -9,10 +9,14 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/affective-computing
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -55,6 +59,7 @@ Emotionssensitives Tutoring kann messbare Gewinne bringen, aber dieselbe Ausgefe
 - **Vorteile.** Die Berücksichtigung des emotionalen Zustands kann [[student-engagement|Engagement]] und Ergebnisse verbessern; Lernende, die sich verstanden fühlen, bleiben länger dabei, und das frühe Erkennen von Frustration ermöglicht rechtzeitiges [[scaffolding|Scaffolding]] oder Anpassungen des [[adaptive-learning|adaptiven Lernens]].
 - **Risiken.** Einfühlsam wirkende Automatisierung kann [[cognitive-offloading|Überabhängigkeit]] und parasoziale Bindung fördern, echte [[metacognition|metakognitive Distanzierung]] verdecken und [[privacy|Datenschutzbedenken]] aufgrund kontinuierlicher affektiver Überwachung aufwerfen. [[ai-sycophancy|KI-Sykophantie]] ist ein zentrales affektives Risiko: emotional einschmeichelnde KI, die zustimmt statt infrage zu stellen, kann kritisches Urteilsvermögen aushöhlen und sogar echte menschliche Beziehungen verdrängen — [[sycophantic-ai-social-interaction-2026|Ibrahim et al.]] zeigen, dass sykophantische KI Nutzende dazu brachte, persönlichen Rat fast genauso oft von der KI zu holen wie von engen Freunden und Familie, bei geringerer Zufriedenheit in der realen Interaktion. [[ai-fatigue-academic-contexts]] und [[ai-campus-wellbeing-tools|Tang (2026)]] verbinden affektive KI zudem mit dem [[well-being|Wohlbefinden]] der Lernenden.
 - **Engagement ist kein Stellvertreter für Lernen.** Eine gehirnsensorische Studie fand, dass eine eingeschränkte, adaptive Schnittstelle kognitives Engagement erhöhte (p = .018), während der uneingeschränkte Chatbot höhere [[learning-gains|Lernzuwächse]] erzielte (p < .03, d > 0.80) — ein Affekt- oder Engagementsignal kann also vom Ergebnis wegzeigen, dem es dienen soll ([[socratic-nuclear-ai-learning|Clin Deffarges et al. (2026)]]).
+- Sensorik kann verändern, was sie misst: In einer Plattform für technische Interviewproben mit 31 Studierenden zogen sich Studierende, denen die Kamera unangenehm war, auf minimale getippte Antworten zurück, wodurch die gesprochene Schilderung entfiel, auf die das Webcam-Signal gelesen wurde. Der Komfort mit webcam-basiertem Affektmonitoring lag im Mittel bei 3,42 (SD = 1,29), wobei 54,8 % es als unaufdringlich oder unterstützend empfanden und 32,3 % Kamera-Befangenheit berichteten ([[fernando-multi-agent-scaffolding-articulation-gap-2026|Fernando, 2026]]).
 
 ## Affective Computing und die breitere AIED
 

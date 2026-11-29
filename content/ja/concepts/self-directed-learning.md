@@ -2,7 +2,7 @@
 connected_resources: [matt-pocock-skills]
 title: 自己主導学習
 created: "2026-10-10T22:53:44-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [agency]
 pedagogy: [lifelong-learning, motivation, self-efficacy, self-regulated-learning]
@@ -10,10 +10,14 @@ technology: [generative-ai]
 level: [higher ed, adult learning]
 confidence: high
 translation_of: concepts/self-directed-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-24T10:25:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -50,6 +54,8 @@ connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoug
 - **無思考な利用はSDLを損なう。** [[genai-thoughtless-use-self-directed-learning-2026|Zhao & Gu (2026)]] は、GenAIが返す内容を評価せずに利用することが二つの方向で害を及ぼしたことを示している。すなわち、学部生のSDLを直接低下させ、さらに[[self-efficacy|自己効力感]]と[[motivation|動機づけ]]も侵食した(モデルはSDLの分散の75.3%を説明した。TUGA β = −0.42)。動機づけへの負の影響は男子学生でより強く、自己効力感への負の影響は女子学生でより強かった。これは、より広範な[[cognitive-offloading|過度な依存]]のリスクにつながる。
 
 - **人口規模での指導なしの利用。** ドイツの中等学校136校の生徒4,062人を対象にすると、1学年度の間に課題遂行のためのGenAI利用と学習志向のGenAI利用の双方が増加し(d = 0.35および0.33)、ツールを一度も使わない生徒は5%にとどまった。6科目すべてにおいて、事前の成績が低いほどその後の利用が多いことが予測されたが、いずれの利用形態も後の成績を予測しなかった([[scherer-self-directed-genai-use-secondary-2026|Scherer et al. (2026)]])。
+
+- **汎用のツールは自己主導学習の助けとして機能する。** 低・中所得国の[[medical-education|医学教育]]におけるAIのスコーピングレビューでは、低中所得および高中所得の環境の学習者が、自己主導学習、症例シナリオの分析、項目の生成、言語の課題、教育上のコミュニケーションにChatGPT、Google Bard、Perplexityを用いていた([[ma-ai-medical-education-lmic-2026|Maら(2026)]])。低所得の学習者は、課題、試験準備、学術的な文章作成のために、Snapchat AIのような手軽な対話型ツールに手を伸ばした。
 
 - **認知的オフローディングと委任。** [[andragogy-cognitive-delegation-genai-2026|アンドラゴギーと認知的委任]]および[[learning-by-chatting-genai-impact|GenAIとのチャットによる学習]]は、学習者がSDLに必要とされる努力を伴う処理を迂回するような形で認知的作業をAIに委任しうることを検討している——本来は自律性を支援するツールが陥る失敗モードである。[[critical-thinking-genai-scaffolding|GenAIによる批判的思考の足場かけ]]と[[test-driven-ai-assisted-learning|テスト駆動型AI支援学習]]は、より生産的な設計をモデル化している。
 

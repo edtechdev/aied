@@ -1,7 +1,7 @@
 ---
 title: אפקטים דיפרנציאליים בין קבוצות לומדים
 created: "2026-10-12T20:30:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, digital-divide, accessibility, neurodiversity, multilingual-learning, bias-mitigation, culturally-relevant-pedagogy]
 technology: [personalized-learning]
@@ -13,10 +13,14 @@ page_kind: [evaluation, synthesis]
 confidence: medium
 connected_faqs: [equity-ethics-pedagogical-safety-research, research-gaps-aied, ai-bias-fairness-education]
 translation_of: concepts/differential-effects-across-learner-groups
-source_updated: "2026-11-21T08:41:49-05:00"
+source_updated: "2026-11-25T09:35:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -57,6 +61,8 @@ connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-vide
 **מחקר קבוצה-בודדה אינו מחקר אפקט-דיפרנציאלי.** רוב הספרות בתחום זה מודד קבוצה אחת בהיעדר קבוצת השוואה. [[zhang-ai-students-disabilities-meta-analysis-2024|Zhang et al. (2024)]] צברו 29 מחקרים (קווזי-)אקספירימנטליים של בינה מלאכותית עבור תלמידים עם מוגבלות ומצאו אפקט חיובי בינוני (g של Hedges = 0.588, CI 95% [0.349, 0.826]) — ללא משווה נוירוטיפי. זה אומר לכם שהתערבות עזרה, לא שהיא עזרה לקבוצה זו באופן שונה.
 
 **ניתוחי תת-קבוצות קטנים מדי בדרך כלל לענות על השאלה.** ה[[ai-tutoring-micro-rct-gcse-science-2026|מיקרו-RCT למדעי GCSE]] מפורש במידה יוצאת-דופן: אינטראקציית הטיפול-לפי-סטטוס שלו הייתה 0.57 נקודות (CI 95% −2.25 עד 3.39), עם הערכות שכבתיות של g = 0.28 (CI 95% −0.04 עד 0.59) לקבוצה אחת ו-g = 0.35 (CI 95% 0.18 עד 0.52) לאחרת. מרווח תת-קבוצה שנכנס באפס הוא שאלה לפילוט מקומי, לא בסיס לכלל כלל-כיתתי.
+
+**ממוצע יכול להשתפר בזמן שההתפלגות מתפצלת.** [[li-visual-ai-equity-tension-2026|Li et al. (2026)]] מצאו שחונך חזותי מובנה בבינה מלאכותית זכה לדירוג גבוה יותר בשמישות ובאפקטיביות נתפסת מצ'אטבוט טקסטואלי, ובכל זאת באותם נתונים נראו דירוגים נמוכים יותר בקרב לומדים עם ניסיון קודם לא-נוח בצ'אטבוטים ובקרב מי שעבדו על טאבלט או טלפון ולא על מחשב נייד.
 
 **מאפייני דמוגרפיה מדומים בדרך כלל.** דמוגרפיית לומדים אמיתית מצורפת לעיתים רחוקות לקלטי המודל, ולכן ביקורות מספקות פרסונות במקום זאת. [[demographic-signals-llm-student-assessment-2026|Rooein, Benedetto ו-Hovy (2026)]] הרצו שישה מודלים מכווננים-הנחיה על שלוש משימות חינוכיות תחת תנאי ברירת-מחדל-של-מודל, פרסונה-מפורשת והיסטוריה-מרומזת — 192,480 קריאות היסק — ומצאו שגם פרסונות מפורשות וגם *מרומזות* היסטוריות שיחה מזיזות התנהגות מודל. ההבחנה שלהם שווה שמירה: מודעות להבדלי לומדים עשויה להיות רצויה (התאמת משוב לשפת האם של לומד), בעוד שאותה רגישות היא נזק כאשר היא מזיזה את השיפוט על עבודה זהה.
 

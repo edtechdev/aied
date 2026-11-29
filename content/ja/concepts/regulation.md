@@ -1,7 +1,7 @@
 ---
 title: 教育における AI 規制
 created: "2026-10-10T22:45:44-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [academic-integrity]
 ethics: [equity-in-ai-education, ethics, privacy, pedagogical-safety]
@@ -10,10 +10,14 @@ level: [higher ed]
 confidence: high
 institutions: [educational-policy-ai, governance]
 translation_of: concepts/regulation
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -47,6 +51,7 @@ connected_articles: [institutional-change-framework-ai, genai-policies-higher-ed
 - **規制としての倫理:** [[ethics|倫理]]の枠組みはますます規制的な機能を担っています——[[ai-ethics-education-public-discourse|AI 倫理に関する公共の言説]]は政策の期待を形づくり、[[league-ethical-governance-student-data-2026|学生データの倫理的ガバナンス]]は、倫理原則がどう拘束力のある規則へと硬化するかを示しています。
 - **平等と合理的配慮の法律:** 過剰に包摂的な AI の規則は、法定の義務と衝突しえます。[[wright-transcription-not-generation-2026|Wright（2026）]]は、内容の生成と形式の変換を区別せずに「[[generative-ai|生成 AI]]」を禁じる禁止規定は AI の文字起こしツールを捕捉し、英国 2010 年平等法、米国障害を持つアメリカ人法、オーストラリア 1992 年障害差別法の下で合理的配慮の義務を引き起こしうると論じています——これは、禁止規定の起草を、学問的なインテグリティの問題だけでなく規制の問題にするものです（[[legal-issues-and-risks|法的問題とリスク]]を参照）。[[li-genai-assessment-language-equity-2026|Li（2026）]]は、同じ衝突を言語的背景にまで広げます。正当な言語の支援と実質的な代替とを切り分けない評価規則は、英語を追加言語として用いる学生にコホートに偏った遵守の負担を課し、これを正すために設計された枠組みは、間接的な差別の論理と、決定を下した者が適用された規則、依拠した証拠、そして結果がなぜ均衡していたかを述べられるという行政法上の期待とを通じて擁護されています——それは、審査における異議申し立てが行政決定に適用する基準です。
 - **遵守と説明責任:** [[student-regulatory-awareness-genai|学生の規制に関する意識]]は、学習者が実際に AI の規則を知り従っているかどうかを検討し、[[dot-framework-survey-2026|技術採用の枠組み]]は、規制上および倫理上の懸念が採用の決定にどう影響するかを探究します。
+- **アセスメントの規制:** Ofqual（2024）は、学生の作業を唯一の採点者として行動するAIシステムはその規制に適合しないとしています。また、EU AI法は学習成果を評価するシステムを高リスクとして分類しています（[[kainth-classification-vs-generative-ai-grading-2026|Kainth（2026）]]）。Kainthは両者を、専門家に対する透明性、構成概念に関連する特徴、再現性、そして特定可能な訓練データからなるテストを課すものと読み、そのテストは設問ごとの分類器は通過するが、プロンプトで駆動される生成的な採点者には通らないと述べています。
 
 ## ガバナンスのギャップ
 

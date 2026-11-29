@@ -1,7 +1,7 @@
 ---
 title: Etica
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:23:43-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, institutional-ai-policy]
 type: concept
 foundations: [academic-integrity, ai-literacy]
@@ -9,10 +9,14 @@ ethics: [bias-mitigation, equity-in-ai-education, privacy, pedagogical-safety]
 confidence: high
 institutions: [governance, regulation]
 translation_of: concepts/ethics
-source_updated: "2026-11-21T08:52:26-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -72,6 +76,7 @@ L'uso etico dell'IA non è solo questione di principi ma di come le persone coin
 - **Una struttura multidimensionale condivisa.** I sei temi di [[bilgic-sever-ethical-dimensions-ai-higher-ed-2026|Bilgiç & Sever]] — che spaziano dall'etica dei dati, all'etica degli algoritmi, all'etica pedagogica — formano una catena causale interconnessa che va dai principi fondamentali (trasparenza, responsabilità, equità, autonomia) agli esiti comportamentali, sottolineando che l'uso responsabile dell'IA dipende tanto da percorsi istituzionali chiari quanto dalla consapevolezza individuale.
 
 - **La salienza etica cresce con il livello di istruzione.** [[licardo-students-ethical-challenges-genai-2026|Licardo e Šindić (2026)]] hanno sondato 1.299 studenti sloveni tra scuola primaria, scuola secondaria e istruzione superiore, e hanno rilevato che l'importanza percepita delle sfide etiche della GenAI cresceva monotonicamente con il livello. La conoscenza dell'IA autovalutata e la familiarità non aggiungevano nulla di rilevabile, così che è l'asse del livello, piuttosto che la conoscenza pregressa, a organizzare la preoccupazione etica.
+- **Le domande etiche crescevano con la fiducia anziché bloccarla**, poiché paternità e responsabilità diventavano più urgenti per i futuri insegnanti che erano arrivati a fare affidamento sul modello. Lo studio legge quel disagio come un giudizio etico in formazione, così che l'incertezza crescente su chi abbia progettato cosa segna una fase della partnership anziché una resistenza all'adozione ([[chimwayange-teacher-genai-partnership-design-technology-2026|Chimwayange, 2026]]).
 
 ## Dai principi alla governance istituzionale
 

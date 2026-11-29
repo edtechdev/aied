@@ -1,7 +1,7 @@
 ---
 title: نظريات التعلُّم
 created: "2026-10-12T18:25:00-04:00"
-updated: "2026-11-23T13:15:00-05:00"
+updated: "2026-11-29T12:46:38-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [behaviorism, learning-theories, metacognition, self-regulated-learning]
@@ -10,10 +10,14 @@ level: [higher ed]
 confidence: high
 connected_faqs: [research-gaps-aied]
 translation_of: concepts/learning-theories
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-24T01:20:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-12"
@@ -62,6 +66,8 @@ connected_articles: [yan-agentivism-learning-theory-ai-2026, deceptive-overgener
 - **سياق التعلُّم والنشاط.** [[experiential-learning|التعلّم التجريبي]]، و[[active-learning|التعلُّم النشط]]، و[[project-based-learning|التعلّم القائم على المشاريع]]، و[[collaborative-learning|التعلّم التعاوني]]، و[[transfer-of-learning|نقل التعلّم]]، و[[desirable-difficulties|الصعوبات المرغوبة]]، و[[embodied-learning|التعلّم التجسيدي]] تصف أنواع النشاط والسياق التي تنتج تعلُّمًا دائمًا.
 
 ويرسم تحليل منهجي لـ2026 لـ163 دراسة عن الذكاء الاصطناعي التوليدي خرائط الأدبيات على خمس تقاليد نظرية، فيجد التصاميم البنائية والوصلية مهيمنة، مع حصر تصاميم التعزيز السلوكية في الأساس في المنصّات التكيفية للمرحلة الابتدائية ([[saranya-pedagogical-practices-genai-learning-theories-2026|Saranya & Saravanan, 2026]]). ولأن الدراسات الأولية نادراً ما تسمّي نظرية، استنتج مراجعوها نظرية كل دراسة من الممارسة الموصوفة، وهو ما يُعدّ في حد ذاته نتيجة عن كيفية تقرير الميدان للنظرية.
+
+وتتّسع فجوة النظرية حين تعمل الوكلاء دون أن يُطلب منها ذلك. فرمّز [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al. (2026)]] 170 ورقة عن الذكاء الاصطناعي الوكيلي في التعليم، فوجد أن 153 منها (90.0%) لا تستند إلى أي نظرية تعلّم، وأن 6 (3.5%) تسمّي نظرية واحدة، وأن 164 (96.5%) لا تُظهر تكاملًا يتجاوز ذكرًا سطحيًا. والأطر الجوهرية شبه غائبة: فـ[[cognitive-offloading|الحمل المعرفي]] يظهر في ورقة واحدة، بينما لا تظهر نظرية المخطط ولا [[sociocultural-learning|النظرية الاجتماعية-الثقافية]] في أي منها، مع أن الثلاث تمسّ مباشرة كيفية إيقاع الوكيل للتعليم وبنيته ووساطته. وتقترح المراجعة سقالة الاستباق، وحمل الاستقلالية، والاستقلالية الموزّعة، بوصفها مفاهيم لتوسيع الأطر القائمة على الوكلاء التي تبادر.
 
 ## نظريات التعلُّم ومكاسب التعلُّم
 

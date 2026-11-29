@@ -10,10 +10,14 @@ audience: [learners]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/collaborative-learning
-source_updated: "2026-11-20T09:14:00-05:00"
+source_updated: "2026-11-24T08:15:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-12"
@@ -26,7 +30,7 @@ ai_assist:
     role: translation
     date: "2026-11-22"
     agent: hermes-agent
-updated: "2026-11-22T16:05:00-05:00"
+updated: "2026-11-29T12:46:38-05:00"
 connected_concepts: [pedagogical-patterns, pedagogical-partnerships, group-work, problem-based-learning, online-teaching-and-learning, active-learning, icap-framework, scaffolding, teacher-role, human-in-the-loop-ai, equity-in-ai-education, ai-literacy, k-12, higher-ed, inclusive-learning, neurodiversity, distributed-cognition, self-regulated-learning, project-based-learning, human-ai-collaboration, trust-calibration, pedagogical-agent, student-modeling, student-engagement, pedagogy]
 connected_articles: [nixon-social-cost-ai-teammate-2026, lin-ai-peer-collaborative-mathematics-2026, genai-support-threaten-learning-k20-expert-consensus-2026, chen-pbl-pjbl-genai-meta-analysis-2026, jin-emergent-learner-agency-implicit-hai-2026, adaptive-ai-scaffold-collaborative-problem-solving-2026, genai-counter-learner-groupthink-2025, polished-artifacts-fragile-engagement-2026, epistemic-emotions-collaborative-problem-solving, hingle-collaborative-ai-literacy-2025, neurodivergent-computing-students, teacher-student-agency-orchestration, niari-ai-pedagogical-mediator-collaborative-learning, hao-human-ai-collaborative-problem-solving-cognition, golrang-propact-pair-programming-2026, spritz-ai-disciplinary-mediation-student-teams-2026, academic-league-of-ai-2026, icap-cognitive-engagement-llm-agents, llm-facilitation-timing-online-discussions, ba-ai-agents-cscl-review-2026, wei-perkins-genai-student-collaboration-scoping-2026, astra-multi-agent-tutoring-benchmark-2026, xu-genai-collaborative-space-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, hao-peer-exposure-bridging-social-capital-ai-summaries-2026, chen-zou-genai-group-assessment-agency-2026, ethics-training-agents-group-ethics-discussion-2026, chen-bertopic-ai-online-learning-research-topics-2026, wang-genai-metacognitive-prompting-preconceptions-2026, bjet-many-hands-make-light-work-2026, alam-process-oriented-collaborative-essays-2026, xu-llm-role-configurations-preservice-teachers-2026, roberts-triggers-regulation-agent-supported-collaborative-learning-2026]
 connected_resources: [nowcomment]
@@ -104,6 +108,7 @@ connected_resources: [nowcomment]
 
 يحتل التعلّم التعاوني قمة [[icap-framework|إطار ICAP]] (التفاعلي–البنّاء–النشط–السلبي): الوضع *التفاعلي* — بناء المعنى بالمشاركة عبر الحوار أو الدفاع عن موقف أو الحل المشترك — يُنتج أعمق تغيير معرفي في تصنيف تشي. وهذا يجعل ICAP تبريرًا للبيداغوجيات التعاونية وقيًدا تصميميًا على الذكاء الاصطناعي معًا. والذكاء الاصطناعي الذي يتوسط المناقشة (كما يفعل [[spritz-ai-disciplinary-mediation-student-teams-2026|Spritz]] أو [[golrang-propact-pair-programming-2026|ProPACT]]) قيّم بالتحديد عندما يُبقي المشاركة *تفاعلية*؛ أما الذكاء الاصطناعي الذي يجيب عن المجموعة أو ينقّي الصراع المعرفي فيمكنه خفض التعاون إلى وضع *نشط* أو *سلبي* مجرد. ويعامل كلٌّ من التعليق القائم على ICAP (انظر [[icap-cognitive-engagement-llm-agents|قياس ICAP الممتد للخطاب التعاوني]]) وبحث توقيت التيسير جودة الخطاب التفاعلي كنتيجة ذات أهمية، مؤسّسين التعلّم التعاوني في [[student-engagement|اندماج الطلاب]] والتسلسل الهرمي لـ ICAP.([[icap-cognitive-engagement-llm-agents|Do, 2026]])([[llm-facilitation-timing-online-discussions|Tsirmpas, 2026]])
 - **يمكن لـ GenAI أن يتولّى مقعد المدير لا مقعد المدرّس.** أجرى تشن وزملاءه (2026) تجربة شبه عشوائية بطول 16 أسبوعًا مع 64 طالبًا جامعيًا كان في كلا الشرطين وكيل ذكاء اصطناعي ومنصة مهيكلة، ولم تختلف إلا سقالة التنظيم: وكيل SSRL تكيّفي مقابل أوراق عمل رقمية ثابتة ([[chen-genai-team-moderator-cscl-shared-regulation-2026|تشن وزملاءه، 2026]]). أظهرت المجموعة التكيّفية مساواةً أعلى في المشاركة لكن لا كثافةً أعلى، وهي بصمة إعادة التوزيع لا كثرة الكلام.
+- **بدء التنظيم يتجاوز التكيّف الاستراتيجي.** استخدم [[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts et al. (2026)]] وكيلًا ما وراء معرفي محاكى ليُنبّه 14 مجموعة من معلّمي ما قبل الخدمة خلال استقصاء مدته 60 دقيقة عن الطاقة؛ وعبر 58 تنبيهًا، بدأت المجموعات التنظيم بعد 55% منها لكنها تكيّفت استراتيجيًا في 16% فقط، وكانت التنبيهات بشأن غياب منظور مشترك أقلّ قبولًا، إذ أثارت دفاعية صريحة.
 - **التفاعلي ليس أعمق تلقائياً.** في تجربة شبه عشوائية دامت ثمانية أسابيع مع 87 طالباً جامعياً، أنتجت الثنائيات العاملة بنظام GenAI متعدد الوكلاء أفضل مشاريع التصميم (M = 89.64 مقابل 86.45 للعمل المنفرد على النظام نفسه). وجاءت مكاسب الوعي بالتفكير النقدي في الاتجاه المعاكس: الأكبر للمنفرد (M = 0.41)، وشبه مسطّحة للتعاون بين الأقران (M = 0.06)، وسالبة قليلاً لشرط الذكاء الاصطناعي المزدوج (M = -0.04) ([[bjet-many-hands-make-light-work-2026|تشو وداي وتشاي (2026)]]). فقد غيّر التشكيل نوع التفكير الذي نُشِّط لا مقداره.
 
 ## إرشادات عملية

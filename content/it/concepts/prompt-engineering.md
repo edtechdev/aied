@@ -1,7 +1,7 @@
 ---
 title: Prompt engineering
 created: "2026-10-14T22:50:00-04:00"
-updated: "2026-11-28T13:40:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer]
 foundations: [ai-literacy]
@@ -12,10 +12,14 @@ level: [higher ed]
 confidence: high
 connected_resources: [eduprompts, matt-pocock-skills, pedagogical-promptbook, writing-rhetoric-studies-in-the-loop, elearning-prompt-library]
 translation_of: concepts/prompt-engineering
-source_updated: "2026-11-28T13:25:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -83,6 +87,7 @@ Il prompt engineering è centrale per un uso efficace dell'[[generative-ai|IA ge
 
 - **Il prompting oltre il testo — l'illustrazione scientifica.** Il prompting può generare rapidamente figure di [[chemistry-education|chimica]] molecolare e fisica, ma una resa localmente persuasiva può comunque essere errata o portare un pregiudizio rappresentazionale, per cui gli studenti devono interrogare le [[visualization|visualizzazioni]] generate dall'IA alla luce dei principi chimici anziché fidarsi di esse ([[unesco-ai-guidelines-chemical-education-2026|Li et al. (2026)]]).
 - **Prompting sostenuto da scaffolding:** [[guided-llm-scaffolding-independent-learning|Guided LLM scaffolding]] e [[scaffolding-critical-engagement-genai-minority-students|scaffolding per il coinvolgimento critico]] insegnano il prompting strutturato come intervento di apprendimento
+- Quattro esemplari validati hanno elevato la compilabilità dei distrattori Parsons generati da 0,5787 a 0,6417, un guadagno relativo del 10,91%, mentre la divergenza è aumentata per i distrattori basati sulla logica (dal 30,4% al 34,2%) ma non per quelli basati sul metodo (dal 22,1% al 21,3%) ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]).
 
 - **Prompt di coaching con supporto che svanisce:** in ARPG+, un coach in tempo reale diagnosticava la qualità del prompt su sei dimensioni e riduceva il supporto man mano che cresceva la competenza, portando la qualità finale del prompt a 7,82 contro 5,95 per i template statici e 4,52 senza alcun ausilio ([[ye-arpg-real-time-coaching-llm-prompting-2026|Ye et al. (2026)]]).
 - **La decomposizione dei compiti ha un ottimo:** generare lezioni di formazione per tutor in tre segmenti produceva le lezioni meglio valutate (media 14,67), mentre un passaggio unico otteneva il punteggio più basso (10,67) e cinque segmenti ricadevano al di sotto di tre — una decomposizione moderata batte entrambi gli estremi ([[lin-llm-interactive-lesson-generation|Lin et al. (2025)]]).

@@ -1,7 +1,7 @@
 ---
 title: Educación y formación profesional
 created: "2026-09-28T19:11:07-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 technology: [human-in-the-loop-ai, intelligent-tutoring, simulation]
 assessment: [authentic-assessment]
@@ -11,10 +11,14 @@ audience: [instructors, curriculum designers, institutions]
 level: [adult learning, higher ed]
 confidence: high
 translation_of: concepts/vocational-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-28"
@@ -51,6 +55,8 @@ La educación y formación profesional prepara a las personas para ocupaciones c
 Sus conceptos vecinos difieren sobre todo en alcance. La [[professional-training|formación profesional]] abarca la actualización en el lugar de trabajo y en la empresa, en general para personas ya empleadas; la VET cubre además la preparación ocupacional inicial. El [[adult-learning|aprendizaje de adultos]] designa características de quien aprende y no una especificidad ocupacional. La [[higher-ed|educación superior]] designa estudios que otorgan título, mientras que buena parte de la VET se organiza mediante marcos de cualificaciones como los estándares de unidad de NZQA o el EQF. La [[stem-education|educación STEM]] y la VET se solapan en ámbitos técnicos, pero la educación STEM apunta a la comprensión conceptual y la VET a un procedimiento utilizable. La [[career-development-and-readiness|preparación y desarrollo profesional]] nombra las disposiciones de empleabilidad por las que se juzga a los programas de VET; la VET nombra el sistema instruccional que rinde cuentas por producirlas.
 
 Lo distintivo de la IA en la VET es una brecha entre lo que el sector dice querer y lo que construye: la [[constructivist|teoría constructivista]] se defiende ampliamente mientras que dominan los sistemas conductistas de ejercicio y práctica y los diseños con agencia para quien aprende siguen siendo raros. La pregunta recurrente de diseño no es si la IA puede impartir instrucción, sino si puede absorber las partes del aprendizaje profesional que son caras de dotar de personal (escenarios realistas, retroalimentación oportuna, contrapartes interpretadas por actores, evidencia oral) sin desplazar la práctica que produce competencia.
+
+Un currículo que sigue a lo que la herramienta ya hace corre el riesgo de provocar una [[deskilling|pérdida de habilidades]] en el oficio que pretende modernizar.
 
 ## Cómo aparece la IA en la educación y formación profesional
 

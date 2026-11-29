@@ -11,11 +11,15 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/socratic-method
-updated: "2026-11-23T13:30:00-05:00"
-source_updated: "2026-11-16T05:34:25-05:00"
+updated: "2026-11-29T13:13:17-05:00"
+source_updated: "2026-11-26T13:42:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -98,6 +102,8 @@ connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-s
 באימון [[medical-education|ראיון קליני]], [[ai-standardized-patient-scaffolding-medical-2026|ניסוי MeduAI-SP (Yang et al., 2026)]] הנחה את [[pedagogical-agent|סוכן החונך]] למסור הנחיות סוקרטיות רק על צורך שסומן — היסטוריה מרכזית חסרה, סגירה מוקדמת, מבוי סתום שיחתי, או התפוררות תקשורת — ולנסח אותן כשאלות מהרהרות כמו האם המידע שנאסף הספיק לתמוך באבחנה המובילה. תלמידים שאומנו תחת פיגום סוקרטי זה קיבלו ציונים גבוהים ב-31 נקודות אחוז בפריט נצפה של "הבעת אמפתיה" ברשימת הבדיקה (P מתוקן-הולם = 8.30e-4) ו-0.90 נקודות גבוהות יותר בתחום התקשורת של OSCE בסולם 1–5 (P = 4.50e-4), מה שמקשר שאלה שאינה-נותנת-תשובות לתגמולים מדידים בתקשורת ממורכבת-חולה ולא לדיוק אבחנתי (84% לעומת 86%; P = 1.000).
 
 נאמנות אינה מובטחת על ידי תצורה: מנחה ISLE שהוגדר-למטרה שיחזר את סדר "בדיקה-לפני-חיזוי" שהתלמידים הפכו, אך כאשר נלחץ "פשוט תגידו לנו" איזו פחית שקלה יותר הוא הפיק מסות שאף אחד לא מדד, וחצה משאלה להמצאת נתונים ([[embodied-inquiry-ai-facilitator-physics-2026|Tufino & Damiani (2026)]]).
+
+[[mikaelyan-socratic-challenger-2026|Mikaelyan et al. (2026)]] מיפו זרימת עבודה סוקרטית בת שמונה שלבים של GenAI בקורס אחד לתואר ראשון ומצאו ש-22 מתוך 45 השתקפויות הכילו שפה מטאקוגניטיבית מפורשת, בעוד שדירוגי השלבים היו גבוהים; לא נמדדה תוצאת למידה.
 
 ## מחקר במאגר הידע
 

@@ -1,7 +1,7 @@
 ---
 title: 教育における倫理
 created: "2026-10-10T21:53:10-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, institutional-ai-policy]
 type: concept
 foundations: [academic-integrity, ai-literacy]
@@ -9,10 +9,14 @@ ethics: [bias-mitigation, equity-in-ai-education, privacy, pedagogical-safety]
 confidence: high
 institutions: [governance, regulation]
 translation_of: concepts/ethics
-source_updated: "2026-11-21T08:52:26-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -45,6 +49,7 @@ connected_notebooks:
 [[gillette-partnership-ethics-genai-higher-education-2026|Gillette et al.（2026）]]は、スウェーデンの調査とフォーカスグループのデータから、機関は生成的AIの問いを不正行為の枠組みではなくパートナーシップ倫理を通じて決めるべきだと論じています。そこではキャロリン・マーチャントの相互依存、多様性への尊敬、包摂性、説明責任、長期的な[[sustainability|持続可能性]]への関与が援用されます。参加者の31%が促されずに倫理に言及し、大多数が現状より明確な機関の指針を望んでいました。
 
 ## 主要な倫理の次元
+
 - **倫理は制約的であるだけでなく、生産的である。** [[learning-analytics-genai-learning-design|Rienties、Divjak & Law（2026）]]は、倫理的な適性と信頼性が教育の質を構成するものであると結論づけています。倫理的な適性は創造的な仕事における技術的・芸術的な均衡を予測するのであり、倫理は最終的な順守の段階ではなく設計変数なのです。
 
 - **公平性とバイアス：** [[bias-mitigation|バイアスの緩和]]と[[equity-in-ai-education|公平性]]の研究は、AIシステムがすべての学習者を公平に扱うかどうかを扱います。[[ai-scoring-language-bias-physics|言語バイアス]]と[[bias-mitigation|バイアスの緩和]]の研究は現実の不平等を記録し、[[marked-pedagogies-linguistic-bias-writing-feedback|作文フィードバックの研究]]は、学生の属性を用いて[[ai-feedback-quality|AIフィードバック]]をパーソナライズすること自体がバイアスの経路になり得ることを示しています。
@@ -67,6 +72,7 @@ connected_notebooks:
 - **規範的枠組みは互換ではありません。** 151人のスペイン人学部生のうち、道徳的公平性は試験準備でLLMを使う意図の必要条件でしたが（d = 0.338）、十分な予測変数ではなく、帰結主義的（β = 0.350）と義務論的（β = 0.329）判断はそうでした — 学生は複数の規範的枠組みを適用します（[[ethical-conditions-llm-exam-preparation-2026|Pérez-Portabella et al.（2026）]]）。
 - **共有された多次元構造。** [[bilgic-sever-ethical-dimensions-ai-higher-ed-2026|Bilgiç & Sever]]の6つのテーマ — データ倫理・アルゴリズム倫理・教育学的倫理にまたがるもの — は、基礎的な原理（透明性、説明責任、公平性、自律性）から行動上の帰結へと至る相互接続された因果連鎖を形づくり、責任あるAI利用が個人の意識と同じくらい明確な制度的指針に依存していることを浮き彫りにします。
 - **倫理的顕在性は教育水準とともに高まります。** [[licardo-students-ethical-challenges-genai-2026|Licardo & Šindić（2026）]]は、スロベニアの小・中・高等教育にわたる1,299人の学生を調査し、生成AIの倫理的課題の知覚される重要度が教育水準とともに単調に上昇することを見出しました。自己評価のAI知識や生成AIへの慣れは検出可能なものを何も加えなかったため、先行する知識ではなく、水準という軸が倫理的関心を組織化しているのです。
+- 倫理的な問いは、信頼を妨げるのではなく、信頼とともに増大しました。モデルに頼るようになった職前教師にとって、著作性と説明責任がより切迫したものになったからです。この研究は、その不快さを倫理的判断の発達として読み解いており、誰が何を設計したかについての不確実性の高まりは、採用への抵抗ではなく、パートナーシップの一段階を示すものです（[[chimwayange-teacher-genai-partnership-design-technology-2026|Chimwayange, 2026]]）。
 
 ## 原理から制度的ガバナンスへ
 

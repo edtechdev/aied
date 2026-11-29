@@ -1,7 +1,7 @@
 ---
 title: التعلّم مدى الحياة
 created: "2026-10-12T18:48:00-04:00"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 type: concept
 pedagogy: [lifelong-learning, professional-training, scaffolding]
 technology: [adaptive-learning, generative-ai, intelligent-tutoring, llm, personalized-learning]
@@ -11,6 +11,10 @@ translation_of: concepts/lifelong-learning
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-12"
@@ -19,7 +23,7 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-updated: "2026-11-22T16:05:00-05:00"
+updated: "2026-11-29T12:46:38-05:00"
 connected_concepts: [self-directed-learning, adult-learning, professional-training, personalized-learning, adaptive-learning, self-regulated-learning, metacognition, equity-in-ai-education, higher-ed, educational-development, scaffolding, intelligent-tutoring, cognitive-offloading]
 connected_articles: [ai-adult-learning-guidelines-dis2026, ai-guided-learning-audiovideo-2026, learnity-graphs-lifelong-learning-framework-2026, andragogy-cognitive-delegation-genai-2026, ai-lifelong-learning-policy, community-centered-ai-education-adults, cognitive-commons-ai-expertise-regeneration, kim-ai-andragogy-2026]
 ---
@@ -39,6 +43,8 @@ connected_articles: [ai-adult-learning-guidelines-dis2026, ai-guided-learning-au
 ## المقدمة
 
 يشير التعلّم مدى الحياة إلى التعليم المستمر طوال الحياة — رفع المهارات، وإعادة تأهيلها، و[[educational-development|التطوير التربوي]]، والتعلّم غير الرسمي بعد الشهادات الرسمية. ويحتلّ الذكاء الاصطناعي مركزاً متزايد الأهمية في هذا، كأداةٍ تدعم متعلّمي البالغين وكقوّةٍ تُغيّر المهارات التي يجب على البالغين تحديثها باستمرار.
+
+وما إذا كان البالغون يحتفظون بما يتعلّمونه هو سؤال [[deskilling|فقدان المهارة]] المطروح عبر مسار مهني كامل.
 
 ## كيف يظهر التعلّم مدى الحياة في الأبحاث
 

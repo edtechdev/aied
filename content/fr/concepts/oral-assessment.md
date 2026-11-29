@@ -1,7 +1,7 @@
 ---
 title: "Évaluation orale"
 created: "2026-09-23T08:35:38-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale]
 type: concept
 connected_resources: [code-viva]
@@ -15,9 +15,13 @@ level: [higher ed]
 confidence: medium
 contributors: [editor]
 translation_of: concepts/oral-assessment
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -71,11 +75,15 @@ Les formats de cette littérature s'étendent sur un large éventail d'automatis
 
 **L'IA comme échafaudage logistique pour des oraux en direct supervisés par des humains.** Un troisième dispositif conserve l'enseignant comme examinateur et utilise l'IA pour rendre faisable la répétition en binôme. Dans les cours de statistique pour les affaires d'[[onodipe-enhance-not-replace-ai-classroom-2026|Onodipe et al. (2025)]], les oraux individuels en direct sur Zoom ne pouvaient atteindre chaque étudiant dans la limite de temps, si bien que les étudiants travaillaient en binômes dans des salles de discussion avec une invite ChatGPT structurée couvrant le type de questions que l'examen poserait, tandis que l'enseignant circulait entre les salles pour sonder le raisonnement. L'article rapporte la logistique et la réduction de la charge de l'enseignant, mais aucune comparaison de résultats : c'est donc une conception à tester plutôt qu'une preuve que la répétition médiée par l'IA préserve ce qu'un oral certifie. Son intérêt est qu'il cible la contrainte d'emploi du temps et d'heures de contact que nomme Fenton sans automatiser ni la passation ni la notation.
 
+Un format de répétition a sa place dans cet inventaire : dans AIView, 31 étudiants en informatique ont tenté une séance d'entretien technique de 30 minutes avec un examinateur multi-agents qui énonçait ses questions et transcrivait leurs réponses, puis ont noté la tentative sur une grille. Parmi les 14 ayant une expérience antérieure d'entretien, l'anxiété pendant la pratique était plus faible que l'anxiété d'entretien dont ils se souvenaient (M = 2,26 contre M = 4,10, d = 1,98) tandis que l'effort mental restait à 2,90 : le format retirait donc la menace plutôt que le travail ([[fernando-multi-agent-scaffolding-articulation-gap-2026|Fernando, 2026]]).
+
 **La preuve orale comme défense plutôt que comme examen.** [[tool-invariant-framework-agentic-ai|Un cadre d'évaluation invariant à l'outil]] associe des quiz en classe sans IA à des défenses orales de dix minutes de travaux assistés par l'IA dont les commentaires ont été retirés, notées sur la compréhension du code, la compréhension de la méthode, la terminologie, l'interprétation et la vérification, la vérification étant exigée pour réussir quel que soit le total. La conception est argumentée plutôt que validée ; l'arithmétique propre à l'article pour quinze étudiants est de deux heures et demie de contact par devoir et d'environ vingt-huit heures de contact par semestre sur onze devoirs défendus.
 
 **Un sondage par échantillon, et non une couverture complète.** Deng (2026) propose d'examiner en face à face un tirage aléatoire des travaux soumis par un étudiant, sous quatre conditions de crédibilité : plus d'un interrogateur, des sessions enregistrées et auditables, une voie de recours, et un consultant qui n'est pas le certificateur ([[deng-certification-consultation-university-teaching-2026|Deng, 2026]]). La conception est argumentée plutôt que testée, mais elle franchit le mur des heures de contact en échantillonnant plutôt qu'en examinant tout.
 
 Le format de l'interaction décide de ce qu'une tâche d'expression médiée par l'IA peut certifier. Les tâches de dialogue du Duolingo English Test, au nombre de 713 dans le pilote, exigeaient de sélectionner une réponse plutôt que de produire un échange réactif, ce que les évaluateurs jugent en décalage entre les exigences cognitives de la tâche et le construit que le test prétend mesurer ([[ai-second-language-listening-speaking-assessment-2025|Goh & Aryadoust (2025)]]).
+
+Le coût de préparation qui rend les soutenances rares n'est pas fixe. Une étude en science de la conception a généré dix questions par étudiant à partir de la copie de cet étudiant, séquencées selon les niveaux de Bloom et revues par l'enseignant avant d'être posées, sur une base de 83 enregistrements et un pilote de 15 étudiants ([[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam et al., 2026]]). Le pilote montre la faisabilité : les questions ont été modifiées par l'enseignant avant usage et l'étude ne rapporte aucune évaluation indépendante de leur qualité, si bien que le coût de rédaction baisse tandis que la qualité de l'évaluation reste non testée.
 
 ## Anxiété, biais, et qui le format désavantage
 

@@ -1,16 +1,20 @@
 ---
 title: Ricerca basata sul design
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-11-29T13:19:19-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
 methods: [design-based-research, research-methods-aied]
 translation_of: "concepts/design-based-research"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-23T11:40:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -77,7 +81,7 @@ La DBR scambia il controllo causale degli [[rct|esperimenti]] con l'autenticità
 
 ## Relazione con altri metodi
 
-La DBR è il metodo distintivo delle [[learning-sciences|scienze dell'apprendimento]] — il campo interdisciplinare che studia l'apprendimento e il design degli ambienti di apprendimento, e che tratta la costruzione di un intervento e il suo studio come un'attività unica anziché due. È complementare, non rivale, degli altri metodi di ricerca (si veda [[research-methods-aied|metodi di ricerca nell'AIED]] per il quadro completo). Dove gli [[rct|esperimenti]] stabiliscono la causalità e le indagini [[quantitative-research|quantitative]] stabiliscono l'ampiezza, la DBR stabilisce la *fattibilità e la conoscenza di design* — se un intervento possa essere costruito per funzionare nella pratica autentica e quali principi di design lo sostengano. Si abbina di frequente alla [[usability-research|valutazione dell'usabilità]] (per affinare l'interfaccia) e ai [[qualitative-research|metodi qualitativi]] (per comprendere come gli apprendenti vivano l'intervento). Un programma DBR maturo tipicamente culmina in una [[rct|prova di efficacia]] o in uno studio di [[educational-measurement|misurazione]] che testa su larga scala gli effetti causali dell'intervento sviluppato.
+La DBR è il metodo distintivo delle [[learning-sciences|scienze dell'apprendimento]] — il campo interdisciplinare che studia l'apprendimento e il design degli ambienti di apprendimento, e che tratta la costruzione di un intervento e il suo studio come un'attività unica anziché due. È complementare, non rivale, degli altri metodi di ricerca (si veda [[research-methods-aied|metodi di ricerca nell'AIED]] per il quadro completo). Dove gli [[rct|esperimenti]] stabiliscono la causalità e le indagini [[quantitative-research|quantitative]] stabiliscono l'ampiezza, la DBR stabilisce la *fattibilità e la conoscenza di design* — se un intervento possa essere costruito per funzionare nella pratica autentica e quali principi di design lo sostengano. Si abbina di frequente alla [[usability-research|valutazione dell'usabilità]] (per affinare l'interfaccia) e ai [[qualitative-research|metodi qualitativi]] (per comprendere come gli apprendenti vivano l'intervento). Un programma DBR maturo tipicamente culmina in una [[rct|prova di efficacia]] o in uno studio di [[educational-measurement|misurazione]] che testa su larga scala gli effetti causali dell'intervento sviluppato. I suoi cicli sono anche lo strumento naturale degli [[learning-environments-as-systems|ambienti di apprendimento come sistemi]], dove un intervento introdotto a un livello deve essere ri-studiato sugli altri.
 
 ## Idee sbagliate comuni
 

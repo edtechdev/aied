@@ -1,7 +1,7 @@
 ---
 title: Integrità accademica
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 connected_faqs: [writing-instruction-ai-best-practices, should-we-use-ai-detectors, redesign-assessment-ai-era, reduce-ai-cheating, addressing-common-misconceptions-ai-education, course-ai-policy, verify-ai-output, group-work-ai, asynchronous-online-courses-ai]
 type: concept
 foundations: [ai-literacy]
@@ -11,10 +11,14 @@ confidence: high
 institutions: [educational-policy-ai, regulation]
 connected_resources: [code-viva, fpds-apps-and-resources, institutional-ai-readiness-pack, process-feedback, student-guide-to-ai, ai-infused-assignment-playbook, designing-university-assessment-ai-2027]
 translation_of: concepts/academic-integrity
-source_updated: "2026-11-24T18:30:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -160,6 +164,8 @@ Una terza via si colloca tra rilevamento e riprogettazione. [[akcapinar-ai-cheat
 Dare la penna agli studenti produce un confine più rigoroso che imporlo. [[rodak-hire-ai-future-focused-literacy-2026|Rodak (2026)]] ha fatto co-scrivere la politica d'uso dell'IA del corso a 72 studenti in tre sezioni di un corso universitario obbligatorio di scrittura aziendale, per poi far scrivere a ciascuno un capitolato per un assistente con un nome. Ogni elenco escludeva il copia-incolla non dichiarato, l'affidamento all'assistente dello svolgimento dei compiti e le fonti inventate dall'IA, mentre l'81% assumeva l'assistente per domande di esercitazione e correzione di bozze. Le linee si leggono come paternità anziché come conformità, e trasformano «posso usare l'IA?» in «questo rientra nel lavoro?».
 
 L'inquadratura dell'integrità ha anche un dividendo comportamentale: [[habit-over-intention-genai-help-seeking-engineering-2026|Pao et al., 2026]] hanno rilevato che la preoccupazione per l'integrità accademica era l'unico costrutto che riduceva lo spiazzamento della ricerca di aiuto umano da parte della GenAI negli studenti di ingegneria filippini, quindi un quadro educativo dell'integrità preserva il supporto umano che il divieto lascia intatto.
+
+Il cambiamento costa tempo ai docenti: ricostruire un'unità universitaria di ICT attorno a brevi quiz online settimanali, consegne di bozze e una presentazione orale alla settimana 11 ha prodotto un considerevole aumento del carico di lavoro dei docenti. Gli autori considerano tale aumento intenzionale anziché accidentale, chiamano la pressione alleviata «fatica da IA» e leggono la fatica come sintomo di una progettazione della valutazione ad alta posta e orientata ai prodotti anziché degli strumenti ([[galea-ai-fatigue-compassionate-practice-2026|Galea, 2026]]).
 
 ## Collegamenti
 

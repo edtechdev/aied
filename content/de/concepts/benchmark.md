@@ -1,7 +1,7 @@
 ---
 title: Benchmark (Vergleichsmaßstab)
 created: "2026-08-09T16:52:03-04:00"
-updated: "2026-11-19T01:10:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 technology: [generative-ai, llm]
 assessment: [assessment]
@@ -10,10 +10,14 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation, benchmark]
 translation_of: concepts/benchmark
-source_updated: "2026-11-17T08:35:00-05:00"
+source_updated: "2026-11-27T06:02:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -60,7 +64,8 @@ Benchmarks bilden die Evidenzgrundlage der [[ai-education|Forschung zu KI in der
 
 Benchmarks stehen in Verbindung mit [[ai-ed-evaluation|KI-Bildungsevaluation]] und [[assessment-validity|Beurteilungsvalidität]] — ohne rigorose Benchmarks sind Aussagen über die Wirksamkeit von [[intelligent-tutoring|KI-Tutoring]] nicht überprüfbar. Sie überschneiden sich zudem mit [[bias-mitigation|Bias-Minderung]], da Benchmark-Design Biases kodieren oder verstärken kann. Die Spannung zwischen Benchmark-Leistung und praktischem Nutzen wird in mehreren Artikeln untersucht und verknüpft mit Fragen des [[transfer-of-learning|Lerntransfers]] in Anwendungen [[generative-ai|generativer KI]].
 
-- **Wenn die Metrik und nicht das System das Problem ist:** [[algorag-rag-theoretical-cs-education-2026|AlgoRAG]] erzielte BLEU-4 = 0,0000 auf allen 179 theoretischen [[cs-education|Informatik]]-Prüfungsfragen, während eine pädagogische Rubrik mit sechs Kriterien 0,7620 ergab, denn logisch äquivalente Beweise unterscheiden sich regelmäßig in Notation, Variablennamen und Beweisstrategie. Ein Nullwert sagt mehr über N-Gramm-Überlappung aus als über Antwortqualität — das ist das allgemeine Argument dagegen, Oberflächenmetriken als Leitzahl für AIED-Systeme in formalen Domänen zu behandeln.
+- **Diagnose-Benchmarks legen evidenzielle Überzuversicht offen.** In [[llm-cognitive-diagnosis-handwritten-math|MathCog]] blieben alle 18 evaluierten LLMs unter einem Makro-F1 von 0,5 bei 3.036 von Lehrkräften annotierten Urteilen zu handschriftlicher Mathematik; sie überschätzten die evidenzielle Stärke und erfanden Evidenzzitate — Fehler, die die Autorinnen und Autoren mit den Metriken OverAttr und FalseAttr quantifizieren.
+- **Wenn die Metrik und nicht das System das Problem ist:** [[algorag-rag-theoretical-cs-education-2026|AlgoRAG]] erzielte BLEU-4 = 0,0000 auf allen 179 theoretischen [[cs-education|Informatik]]-Prüfungsfragen, während eine pädagogische [[rubrics|Rubrik]] mit sechs Kriterien 0,7620 ergab, denn logisch äquivalente Beweise unterscheiden sich regelmäßig in Notation, Variablennamen und Beweisstrategie. Ein Nullwert sagt mehr über N-Gramm-Überlappung aus als über Antwortqualität — das ist das allgemeine Argument dagegen, Oberflächenmetriken als Leitzahl für AIED-Systeme in formalen Domänen zu behandeln.
 - **Kontrafaktische Benchmarks auf Konstruktebene.** CFES-P24 drückt Prinzipien des Multimedia-Lernens als deterministische, umkehrbare Folientransformationen aus, um zu prüfen, ob MLLMs auf spezifische Instructional-Design-Konstrukte reagieren, statt plausible Gesamtbewertungen zu produzieren. Ein eingefrorener Pilotlauf zeigte Konstrukterkennung (Operation, Prinzip, Reparatur, Evidenzlokalisierung) bei 8/8, während vergleichendes Urteil (Richtung 6/8) und Schweregrad-Kalibrierung (0/8) scheiterten — ein Argument für mehrschichtige Scorecards statt Gesamtwerten. ([[cfes-p24-multimodal-slide-auditing-2026|Ma et al., 2026]])
 
 - **[[hallucination-risk|Halluzination]] und Energie in der Evaluation verankern, nicht nur Genauigkeit.** [[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen et al. (2026)]] bewerteten Halluzination als Entailment gegenüber den abgerufenen Open-License-Chunks (κ = 0,76 mit Expertenurteil) und protokollierten 1,8 mWh pro Anfrage; ihre Ablation stellte Retrieval an die erste Stelle: Ein lokales LLM ohne Retrieval erreichte 52,3 %, unter der TF-IDF-Baseline von 55,4 %.
@@ -105,6 +110,10 @@ Detector-Leaderboards beantworten eine andere Frage. Das [RAID-Leaderboard](/res
 Manche Benchmarks existieren, um Zugang statt Fähigkeit zu vergleichen. [Fab AI](/resources/fab-ai-benchmark-leaderboard/) evaluiert Modelle für Bildung in Ländern mit niedrigem und mittlerem Einkommen über Pädagogik, grundlegende Literalität, SEND und visuelles Schließen hinweg, mit Spalten für Preis, Parameterzahl und offene Gewichte neben dem Score. Die Spannweite — Frontier-Modelle in den unteren Neunzigern und offene Modelle mit weniger als 2B Parametern zwischen 21 % und 43 % — macht den Einsatz-Trade-off explizit.
 
 Diese Unterscheidung sollte man beibehalten. Ein Leaderboard-Wert ist eine Aussage über einen festen Item-Satz und niemals über ein Klassenzimmer, und diese drei Instrumente sind sich uneinig darüber, wozu Bildungsmessung da ist.
+
+Die Aufgabenkomposition ist der Teil, den ein Leaderboard verbergen kann. [[yu-cc-eval-tcsol-benchmark-2026|Yu's CC-Eval]] bewertet elf Modelle der kostenlosen oder niedrigen Tarifstufe auf sechs gleichgewichteten Lehr-Aufgaben und findet, dass die Streuung innerhalb eines Modells über die Aufgaben hinweg größer ist als die Streuung zwischen den Modellen: Kultur und Pragmatik reichten von 70,5 bis 94,9, während das beste Modell bei der Lokalisierung des Lehrbuchstandards, gegen den eine Passage verstößt, 8,9 % erreichte.
+
+[[chowdhury-geodial-multimodal-tutoring-dataset-2026|Chowdhury et al. (2026)]] veröffentlichten GeoDial, 1.341 Lehrkraft-Schüler-Dialoge zur Geometrie, in denen etwa 45 % der Turns Diagramm-Hervorhebungen tragen; feinabgestimmte Modelle verbesserten die Wörter, aber nicht die visuellen Hervorhebungen.
 
 ## Verbreitete Fehlvorstellungen
 

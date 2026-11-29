@@ -1,7 +1,7 @@
 ---
 title: "La théorie de l'autodétermination"
 created: "2026-08-10T17:38:45-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [ai-education, teacher-ai-competency]
 pedagogy: [motivation, self-determination-theory]
@@ -9,10 +9,14 @@ technology: [affective-computing]
 audience: [learners]
 confidence: high
 translation_of: concepts/self-determination-theory
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-24T07:20:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -58,6 +62,8 @@ Un résultat de classe contrasté montre que ces besoins n'évoluent pas ensembl
 L'autonomie, et non la facilité, portait ici le gain motivationnel. Un [[rct|essai randomisé]] à trois bras a constaté qu'un tuteur qui retient ses indices, laissant les apprenants construire leur propre solution, était le seul bras à augmenter la motivation intrinsèque (2,82 contre 2,42), tandis que ChatGPT sans restriction, qui fournit la réponse, ne le faisait pas (2,64, p = ,076) ([[bassner-performance-learning-dissociation-ai-programming-2026|Bassner et coll. (2026)]]).
 
 Un test configurationnel aiguise le constat : parmi 498 étudiants en médecine de premier cycle, l'usage de l'IA générative n'était que faiblement associé à la satisfaction des besoins (β = 0.155) et s'est révélé inutile pour un engagement élevé, tandis que la satisfaction du besoin de compétence constituait la condition centrale de la configuration la plus forte ([[genai-learning-engagement-medical-undergraduates-2026|He et al. (2026)]]).
+
+À l'échelle collective, [[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya et Yildiz Durak (2026)]] ont classé 18 activités de modélisation mathématique médiées par ChatGPT-4o selon l'autonomie, la compétence et le sentiment d'appartenance collectifs, aux côtés des caractéristiques de [[sociocultural-learning|régulation socialement partagée]]. ChatGPT-4o a été jugé efficace pour la compétence et l'autonomie mais limité sur le sentiment d'appartenance, et peu d'activités le visaient directement.
 
 **Double cheminement du climat d'apprentissage vers l'usage de l'IA.** [[dual-ai-learning-pathways-sdt-2026|Shen et Arunrugstichai (2026)]] intègrent la SDT au modèle Hook de l'engagement comportemental pour expliquer pourquoi l'usage de l'IA générative va d'un soutien constructif à une dépendance compulsive. Dans des données d'enquête transversales portant sur **508 étudiants universitaires** aux origines de lycée et aux contextes actuels différents (Chine et Thaïlande), les déclarations rétrospectives de **pression au lycée contre soutien à l'autonomie** ont prédit différentiellement lequel des deux cheminements les étudiants suivaient à l'université — l'un vers un usage constructif et autonome de l'IA générative, l'autre vers une dépendance compulsive — avec des résultats cohérents dans les analyses multigroupes intercontextuelles. Le modèle relie les processus motivationnels de la SDT à la qualité perçue de l'apprentissage soutenu par l'IA, en faisant du soutien à l'autonomie un levier qui oriente les élèves vers un usage productif plutôt que dépendant de l'IA.
 

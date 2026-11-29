@@ -14,12 +14,16 @@ confidence: medium
 connected_resources: [public-ai-libraries]
 connected_concepts: [information-and-media-literacy, librarians, ai-literacy, digital-divide, governance, generative-ai, higher-ed]
 connected_articles: [kolawole-ai-library-employment-competencies-review-2026, ogungbo-ai-library-services-integrative-review-2026, ayinde-ai-academic-libraries-systematic-review-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026]
-updated: "2026-11-24T15:51:30-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/libraries"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-24"
@@ -49,6 +53,8 @@ Sebuah [[meta-analysis-systematic-review|tinjauan sistematis]] atas 29 studi yan
 
 Distribusi itu penting karena menggambarkan perpustakaan yang mengotomasi bagian-bagian pekerjaannya yang memang sudah transaksional, seperti pertanyaan direktional, catatan katalog, dan transkrip obrolan, sementara pekerjaan yang sarat pertimbangan tetap dilakukan manusia. Hal itu konsisten dengan bukti instruksional: seorang pustakawan tertanam yang dikonsultasikan ketika sistem rekomendasi paling tidak yakin menangani sebagian besar pertanyaan evaluasi sumber, bukan pertanyaan pencarian ([[ai-assisted-seminar-learning-information-literacy-2026|Huang, 2026]]).
 
+Tinjauan integratif selama satu dekade atas publikasi yang dapat diakses terbuka menelusuri pergerakan itu sebagai pergeseran dari otomasi khusus tugas menuju bantuan percakapan dan layanan yang dapat dipertanggungjawabkan. [[ogungbo-ai-library-services-integrative-review-2026|Ogungbo (2026)]] melaporkan lima kecenderungan: makin luasnya rangkaian aplikasi, meningkatnya ekspektasi akan bantuan percakapan, tuntutan yang lebih kuat akan literasi AI di antara staf dan pengguna, akses yang tidak merata di berbagai wilayah dan institusi, serta pengawasan yang tumbuh atas keandalan. Bukti hasil di balik kecenderungan itu tipis — sebagian besarnya bersandar pada segelintir evaluasi layanan berskala kecil — dan tinjauan itu bersifat integratif, tanpa mengklaim ekspor basis data atau jaringan sitasi baru.
+
 ## Lapisan pencarian bergerak
 
 Sistem penemuan perpustakaan bukan lagi satu-satunya rute menuju catatan. Dalam survei terhadap 236 mahasiswa universitas di Amerika Serikat, mesin pencari tetap dominan untuk penelusuran akademik, tetapi AI generatif telah menjadi sumber yang signifikan, dengan mahasiswa yang lebih muda dan internasional lebih mungkin menggunakannya dan pengguna berat lebih puas dengan jawabannya ([[lund-ai-information-seeking-chatbots-libraries-2026|Lund et al., 2026]]). Data perilaku memperumit [[self-report-measures|laporan diri]]: di satu universitas Tiongkok, sembilan tahun catatan peminjaman yang mencakup 3,2 juta transaksi tidak menunjukkan perubahan level atau tren pada titik patah AI generatif Januari 2023, meskipun survei paralel terhadap 368 siswa menemukan penggunaan AI yang substitutif berasosiasi lemah dengan berkurangnya niat untuk terus menggunakan cetak ([[huang-genai-academic-information-resources-2026|Huang et al., 2026]]). Bacaan yang jujur adalah bahwa pergeseran itu nyata dalam preferensi yang dinyatakan dan tidak merata dalam perilaku, yang justru merupakan jenis kesenjangan yang dapat diukur oleh perpustakaan dan tidak dapat diukur oleh sebuah kursus.
@@ -58,6 +64,8 @@ Sistem penemuan perpustakaan bukan lagi satu-satunya rute menuju catatan. Dalam 
 Perpustakaan membawa instruksi AI sebelum mereka memiliki [[curriculum-design|kurikulum]] untuk itu. Sebuah tinjauan sistematis atas 32 studi menemukan integrasi yang berjalan melalui LibGuides, tutorial, lokakarya, dan modul yang direvisi, dengan 30 dari 32 studi diterbitkan pada 2024 atau 2025 dan 11 dari Amerika Serikat ([[mirza-arif-ai-literacy-information-literacy-review-2026|Mirza dan Arif, 2026]]). Sebuah peta scientometrik atas 1.669 publikasi pada periode yang sama menunjukkan pusat gravitasi bidang ini pada sekumpulan kecil jurnal perpustakaan, dengan *Journal of Academic Librarianship* sebagai saluran paling produktif sekaligus simpul pusat jaringan ko-sitasi jurnal ([[jabeen-lux-ai-information-literacy-scientometric-2026|Jabeen dan Lux, 2026]]). Tidak ada peta yang menunjukkan praktik berubah; keduanya menunjukkan literatur yang tumbuh lebih cepat daripada bukti efeknya.
 
 Kapasitas staf adalah kendala yang berulang dalam pekerjaan survei: 412 pustakawan akademik di 38 institusi Nigeria diteliti strategi [[student-engagement|keterlibatan]] siswa mereka dalam literasi informasi dan instruksi AI, dan pengembangan staf berulang di seluruh tinjauan sebagai intervensi yang diminta perpustakaan ([[dada-librarians-information-literacy-ai-nigeria-2026|Dada, 2026]]). Pertanyaan operasionalnya bukan apakah akan melatih staf, melainkan apakah pelatihan itu terikat pada sebuah layanan yang telah diputuskan perpustakaan untuk dijalankan.
+
+Kepegawaian adalah tempat tinjauan-tinjauan itu berbeda dengan narasi penggantian. [[kolawole-ai-library-employment-competencies-review-2026|Kolawole dan Osuagwu (2026)]] menjalankan pencarian PRISMA yang menyempitkan 1.684 rekaman menjadi 42 studi dan menemukan transformasi peran alih-alih penggantian: pos pustakawan AI khusus, tugas AI yang diserap ke dalam pekerjaan rujukan, instruksi, metadata, dan manajemen, serta lima kluster kompetensi yang berulang yang dipimpin oleh literasi AI dan [[statistics-and-data-science-education|literasi data]] serta [[critical-thinking|evaluasi kritis]] atas keluaran mesin. Temuan pelatihan mereka adalah yang praktis — literatur mengharapkan [[professional-training|pelatihan ulang keterampilan]] sementara melaporkan sedikit dukungan terstruktur untuk itu.
 
 ## Akses publik sebagai pertanyaan AI
 

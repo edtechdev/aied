@@ -6,12 +6,16 @@ technology: [adaptive-learning, personalized-learning]
 assessment: [assessment]
 confidence: medium
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-11-18T18:50:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 translation_of: concepts/mastery-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -40,6 +44,8 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, neural
 
 Mastery Learning besagt, dass die Leistung konstant gehalten werden sollte, während Zeit und Unterstützung variieren: Lernende arbeiten kleine, gut sequenzierte Einheiten durch und erhalten korrigierendes Feedback, bis sie ein Mastery-Kriterium erfüllen, statt unabhängig vom Gelernten weitergeschoben zu werden. Blooms Umrahmung macht häufige [[formative-assessment|formatives Prüfen]] und eine ausdrückliche Definition von Kompetenz zum Kern des Unterrichts, und genau diese Kombination — Diagnose, Feedback, adaptives Tempo — automatisieren [[adaptive-learning|adaptives Lernen]] und [[intelligent-tutoring|intelligentes Tutoring]]. KI verbreitert daher die Machbarkeit von Mastery-Ansätzen und verschärft die Frage, ob erzeugtes Feedback gut genug kalibriert ist, um sie zu zertifizieren.
 
+Unterstützte Leistung auf Kriteriumsniveau ohne Hilfsmittel ist auch der praktische Test für [[deskilling|Dequalifizierung]].
+
 ## Ursprung und Kernidee
 
 Blooms Mastery Learning rahmte das Ziel des Unterrichts von „Lernende nach Begabung sortieren“ zu „Kompetenz vor dem Fortschreiten sicherstellen“ um. Wo konventioneller Unterricht Zeit als fix und Leistung als variabel behandelt, kehrt Mastery Learning das um: Leistung wird konstant gehalten, und Zeit, Feedback und Übung dürfen variieren. Lernende arbeiten kleine, gut sequenzierte Einheiten durch und — entscheidend — erhalten korrigierendes Feedback, wenn sie das Mastery-Kriterium verfehlen, statt unabhängig davon weitergeschoben zu werden. Das stellt [[formative-assessment|formatives Prüfen]] ins Herz des Modells — häufige, folgenarme Checks, die diagnostizieren, ob eine lernende Person bereit ist voranzuschreiten — und setzt eine klare Vorstellung von [[assessment|Assessment]] voraus, die an beobachtbarer Leistung statt an Anwesenheitszeit hängt.
@@ -63,7 +69,7 @@ Schließlich warnt die Evidenz davor anzunehmen, KI-erzeugte Unterstützung sei 
 
 - **Mastery Learning mit geteilter Kontrolle ist nur so effizient wie die Aufgabenauswahlstrategie der lernenden Person.** Eine Simulationsstudie (1.000 [[simulating-students|simulierte Lernende]] pro Lauf, AFM- und BKT-Parameter gefittet an echte MathTutor- und DataShop-Logs) verglich neun Aufgabenauswahlstrategien. Die Effizienz variiert um eine Größenordnung: Die risikoaverse Strategie „Minimize Worst Case Loss" — die Fähigkeit zu wählen, deren Verlust im schlechtesten Fall am kleinsten ist — produziert 30.28x Überübung beim Gleichungslösen (28.93x bei der Graphinterpretation), gegenüber 1.73 +/- 0.38 im Schnitt bei den anderen Strategien. Gezielte Systemrandbedingungen retten sie chirurgisch: Aufgabenauswahl-Randbedingungen senken die Überübung auf 12.88/14.46x, und ein Problemauswahl-Bias „Prefer Harder" senkt sie auf 1.98x (Cohens d = 1.86) —, während bereits effiziente Strategien unberührt bleiben. Die Designimplikation: Randbedingungen sollten strategiebewusst sein und pathologische Selbstregulierende schützen, ohne gute zu belasten, und simulations-zuerst-Umgestaltung vermeidet es, Studierende 30x Überübung auszusetzen, um die Lösung zu entdecken. ([[simulating-learner-task-selection|Noh, 2026]])
 
-Standards-based grading ist das Assessment-Gegenstück zu Mastery Learning, und [[mesny-innovative-assessment-grading-management-2026|Mesny, Roberge-Maltais & Galy (2026)]] zählen es zu fünf innovativen Praktiken, die an „assessment for learning“ ausgerichtet sind und die Lehrende in der Hochschulbildung übernehmen könnten — doch sie finden es im Diskurs zur Managementbildung praktisch abwesend. Sie führen das auf normative Barrieren zurück: normbezogenes „grading on a curve“, externe Signalisierung (Rankings, Praktika, Akkreditierung) und die instrumentelle Haltung der Studierenden widerstehen alle mastery-orientierten, notenfreien Ansätzen. Ihre Empfehlung ist inkrementelles Experimentieren — etwa die Einführung standardsbasierter Rubriken für eine einzelne Aufgabe vor der Skalierung —, gestützt auf Koordination auf Programmebene und dokumentierte Belege aus Scholarship of [[teacher-role|Teaching]] und Learning.
+Standards-based grading ist das Assessment-Gegenstück zu Mastery Learning, und [[mesny-innovative-assessment-grading-management-2026|Mesny, Roberge-Maltais & Galy (2026)]] zählen es zu fünf innovativen Praktiken, die an „assessment for learning“ ausgerichtet sind und die Lehrende in der Hochschulbildung übernehmen könnten — doch sie finden es im Diskurs zur Managementbildung praktisch abwesend. Sie führen das auf normative Barrieren zurück: normbezogenes „grading on a curve“, externe Signalisierung (Rankings, Praktika, Akkreditierung) und die instrumentelle Haltung der Studierenden widerstehen alle mastery-orientierten, notenfreien Ansätzen. Ihre Empfehlung ist inkrementelles Experimentieren — etwa die Einführung standardsbasierter [[rubrics|Rubriken]] für eine einzelne Aufgabe vor der Skalierung —, gestützt auf Koordination auf Programmebene und dokumentierte Belege aus Scholarship of [[teacher-role|Teaching]] und Learning.
 
 ## Verbreitete Fehlvorstellungen
 

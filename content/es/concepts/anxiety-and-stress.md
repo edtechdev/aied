@@ -1,7 +1,7 @@
 ---
 title: Ansiedad y estrés
 created: "2026-09-28T20:10:55-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [academic-integrity]
 pedagogy: [social-emotional-learning, well-being]
@@ -12,10 +12,14 @@ confidence: high
 connected_faqs: [how-ai-impacts-students, ai-anxiety-wellbeing]
 level: [adult learning]
 translation_of: concepts/anxiety-and-stress
-source_updated: "2026-11-21T08:41:49-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -68,6 +72,7 @@ Más allá de la supervisión de exámenes, el propio uso de la IA genera ansied
 - [[ai-anxiety-strategic-regulation-writing-2026|Kim (2026)]] encuentra que **la ansiedad ante la IA puede ser productiva**: una mayor ansiedad ante la IA se asoció positivamente con conductas de verificación y revisión (β=0,24, p<0,01), y la capacidad evaluativa predijo una [[student-engagement|implicación]] activa (β=0,46, p<0,001). Los cuatro tipos regulatorios de Kim (Dependencia acrítica 18,7%, Integración selectiva 34,6%, Transformación evaluativa 31,8%, Rechazo estratégico 14,9%) muestran que el escrutinio impulsado por la ansiedad puede transformar al estudiantado en personas usuarias más deliberadas y autorreguladas de la [[generative-ai|IA generativa]], en lugar de adoptantes pasivas. Esto reencuadra la ansiedad ante la IA: de barrera pasa a ser una señal potencialmente útil que fomenta un escrutinio más atento.
 
 Ese reencuadre tiene un límite en la expresión oral: entre 708 [[multilingual-learning|estudiantes de inglés]], el vínculo entre ansiedad al hablar y disposición a comunicarse fue de −0,371 con una autoeficacia oral baja pero de +0,137 con una alta, y solo 55 participantes (7,8%) quedaban por encima del umbral superior de Johnson-Neyman ([[ai-speaking-practice-communicative-readiness-2026|Wang y Li (2026)]]).
+- **La ansiedad no es lo inverso de la preparación.** Dos muestras docentes de 2026 sitúan la ansiedad junto a la implicación en lugar de frente a ella: [[pinto-llorente-responsible-genai-preservice-teachers-2026|Pinto-Llorente et al. (2026)]] encontraron que correlacionaba positivamente con actitudes favorables (ρ = 0,28) y con el flujo digital (ρ = 0,26) en 298 docentes en formación, y [[wu-yi-wang-genai-readiness-scale-teachers-2026|Wu et al. (2026)]] hallaron correlaciones casi nulas con la ansiedad por dependencia y el tecnoestrés en 284 docentes de educación K-12.
 
 - **Una segunda interacción, en la dirección opuesta.** Entre 898 estudiantes universitarios chinos y malayos, la pendiente de la autoeficacia a la disposición fue de 0,24 con ansiedad oral baja y de 0,52 con ansiedad alta, así que la eficacia se convertía en disposición más fácilmente a medida que aumentaba la ansiedad ([[chen-human-ai-conversation-l2-willingness-to-communicate-2026|Chen y Wang, 2026]]).
 - **Un constructo de estrés del lado docente distinto de la ansiedad ante la IA.** [[zhao-genai-stress-scale-k12-teachers-2026|Zhao, Li, Fang y Long (2026)]] desarrollaron y validaron inicialmente la Escala de Estrés por IAG para docentes chinos de K-12 (T-GenAISS) con 612 respondentes, modelando el estrés por IAG como una valoración transaccional —demandas que superan los recursos— y no como un miedo flotante a la tecnología. Surgieron siete dimensiones, entre ellas la dependencia tecnológica, la sustitución laboral, la violación de la privacidad y la transgresión ética, de modo que el constructo está ligado al estímulo y es específico del profesorado en lugar de una instancia renombrada de la ansiedad ante la IA de quien aprende.
@@ -132,6 +137,7 @@ El lado positivo: los sistemas de IA detectan y ayudan a aliviar cada vez más e
 El [[well-being|bienestar]] es el estado positivo amplio (salud emocional, psicológica y social) que la IA puede sostener o socavar. La **ansiedad y el estrés ante la IA** es el constructo emocional específico y medible dentro de ese espacio: nombra el afecto negativo discreto y sus usos productivos, y tiene su propia base de evidencia dedicada (estrés por supervisión de exámenes, ansiedad productiva ante la IA, detección de estrés impulsada por IA). Más que rivalizar con el bienestar, la dimensión de la ansiedad y el estrés tiene su propia literatura, desarrollada en profundidad y enlazada con el [[well-being|bienestar]], el [[social-emotional-learning|aprendizaje socioemocional]], la [[affective-computing|computación afectiva]] y la [[remote-proctoring|supervisión remota de exámenes]].
 
 ## Orientaciones prácticas
+
 - **Diseñar para la ansiedad, no solo para la integridad.** Los sistemas de supervisión de exámenes y de monitorización con IA deberían minimizar las acusaciones falsas y el estrés por vigilancia, especialmente para el estudiantado novato y vulnerable; conviene acompañar la monitorización de alternativas accesibles y una comunicación clara.
 - **Aprovechar la ansiedad productiva.** En lugar de limitarse a reducir la ansiedad ante la IA, apoyar la verificación, la revisión y la [[regulation|autorregulación]] que ya muestran quienes aprenden con ansiedad pero implicados.
 - **Usar la IA para detectar y aliviar el estrés** —mediante la computación afectiva, los dispositivos portátiles y las herramientas de bienestar en el campus—, protegiendo al mismo tiempo la privacidad.

@@ -1,7 +1,7 @@
 ---
 title: "Évaluation authentique"
 created: "2026-08-13T19:55:03-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 connected_faqs: [redesign-assessment-ai-era, asynchronous-online-courses-ai]
 type: concept
 foundations: [academic-integrity]
@@ -11,10 +11,14 @@ assessment: [assessment, assessment-validity, authentic-assessment, formative-as
 level: [higher ed]
 confidence: high
 translation_of: concepts/authentic-assessment
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-24T09:30:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -95,6 +99,8 @@ La littérature sur la refonte plaide pour la conception des tâches plutôt que
 Un second mode d'échec siège à l'intérieur de la refonte elle-même : sur cinq méthodes d'[[pedagogy|enseignement]] des langues en ligne, les tensions liées à l'authenticité dominaient les récits des enseignants (11 sur 20), y compris la corrosion du réalisme des tâches — des activités refondues pour être résistantes à l'IA plutôt qu'authentiques ([[ai-ethics-tensions-online-pedagogy-2026|Baoyi et Khan (2026)]]).
 
 Le repli porte un coût probatoire que les preuves issues des dossiers d'affaires rendent visible. [[munoz-misconduct-allegation-evidence-2026|Munoz et al. (2026)]] ont codé 1,162 allégations de faute liées à l'IA générative, et ont constaté que les types de preuve les plus solides sont produits par l'enquête ou par la surveillance, plutôt que par l'allégation, et que des preuves de processus telles que les brouillons, les entretiens de surveillance et les présentations n'apparaissent que là où ces pratiques existent déjà — si bien que, dans une évaluation non refondue, les preuves de processus que cette littérature recommande ne sont tout simplement pas disponibles, et les affaires reposent sur des catégories plus faibles. Ce qui s'y substitue est le matériau le plus faible de ces dossiers : la [[ai-detection|production des détecteurs]] a attiré les notations probantes les plus faibles de toutes les catégories, et [[hadra-ai-detector-accuracy-efl-2026|Hadra et al. (2026)]] montrent pourquoi, avec une exactitude macro de 0.69 (Originality) et 0.61 (Turnitin) sur 192 textes, un échec quasi total sur l'écriture hybride humain-IA, et une tendance à la limite de la significativité à lire erronément le travail d'étudiants d'anglais langue étrangère comme étant de l'IA. [[wright-transcription-not-generation-2026|Wright (2026)]] ajoute la dimension de la conception des règles : des interdictions rédigées par identité de plateforme plutôt que par fonction sont sur-inclusives par accident définitionnel, si bien qu'un format contrôlé peut sanctionner un étudiant qui n'a pas fait la chose que la règle était conçue pour empêcher, ce qui pèse le plus lourdement sur les étudiants qui s'appuyaient sur des outils de transcription pour des raisons d'[[accessibility|accessibilité]]. Lues ensemble, ces données montrent que le repli substitue aux preuves de processus que la conception authentique aurait générées d'emblée les preuves disponibles les moins probantes.
+
+**La standardisation restreint ce qui compte comme apprentissage.** [[yarwood-assessment-policy-power-cda-2026|Yarwood (2026)]] lit la politique d'[[assessment|évaluation]] de cinq universités britanniques et constate que des seuils de note uniformes, une modération centralisée et des résultats quantifiés privilégient ce qui peut être mesuré. Le jugement interprétatif et la démonstration créative de l'apprentissage se situent hors de ce cadre, si bien que les tâches [[authentic-assessment|authentiques]] perdent de la place avant même que quiconque recoure à un détecteur. La flexibilité ne survit guère que comme concession conditionnelle : les prolongations et les circonstances exceptionnelles exigent des preuves formelles et l'approbation d'une commission, plutôt que de fonctionner comme un droit pédagogique.
 
 - **Apprentissage autorégulé :** l'autonomie de l'étudiant dans l'évaluation authentique (choix, autoréflexion, co-conception) reflète le cycle de l'[[self-regulated-learning|apprentissage autorégulé]] (prévision → performance → autoréflexion), bien que la réflexion notée risque de devenir performative.
 - **Métacognition :** la [[metacognition|la métacognition]] est requise pour que les étudiants évaluent leur travail par rapport à des grilles co-conçues ; lorsque l'IA fournit la grille, la rétroaction et la surveillance, la pratique métacognitive de l'étudiant peut être déplacée.

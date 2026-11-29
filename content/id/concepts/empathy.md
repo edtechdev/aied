@@ -1,7 +1,7 @@
 ---
 title: Empati
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-11-10T23:05:00-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [professional-training, experiential-learning, social-emotional-learning]
@@ -11,10 +11,14 @@ audience: [instructors, medical educators, curriculum designers, researchers]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/empathy
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-10"
@@ -47,6 +51,8 @@ AI masuk pada tiga titik yang berbeda, dan mencampuradukkannya adalah sumber keb
 3. **AI sebagai aktor empatik.** [[conversational-ai|Chatbot]] yang memerankan pasien, pelatih, atau pendamping dan dirancang agar tampak memahami, yang memunculkan pertanyaan apakah empati itu nyata, dipertunjukkan, atau pengganti kontak manusia.
 
 Dua yang pertama tentang pembelajar; yang ketiga tentang sistem. Halaman yang mencampuradukkan keduanya akan menghasilkan klaim seperti "AI meningkatkan empati" yang berarti tiga hal berbeda.
+
+[[deskilling|Penurunan keterampilan]] juga menjangkau domain afektif, ketika empati itu sendiri didelegasikan kepada mesin.
 
 ## Dapatkah empati diajarkan?
 

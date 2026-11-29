@@ -11,12 +11,16 @@ audience: [instructors, faculty developers]
 level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/curriculum-design"
-source_updated: "2026-11-28T03:30:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -107,6 +111,8 @@ Konsekuensi kapabilitas model pada tingkat kurikulum adalah bahwa desain yang ta
 Struktur, bukan frasa prompt, yang membuat penyusunan draf oleh AI dapat diandalkan dalam produksi: pipeline Curriculum-as-Code dari [[curriculum-as-code-instructional-design-2026|Paiva (2026)]] memangkas konteks secara agresif dan menghasilkan materi bagian demi bagian di sepanjang 28 konteks proyek, yang memotong waktu persiapan instruktur dari sekitar delapan menjadi dua jam per instruksi dan tidak menyisakan [[hallucination-risk|halusinasi]] konseptual atau matematis yang harus ditangkap [[human-in-the-loop-ai|tinjauan manusia]].
 
 [[lee-ai-convergence-curriculum-korean-university-2026|Lee, Ha & Lee (2026)]] mensensus seluruh kurikulum alih-alih mengambil sampel mata kuliah, dan memisahkan mata kuliah yang eksplisit mengartikulasikan AI (1,5%) dari kandidat laten yang sudah mengasumsikan AI (11,7%), kuantifikasi kesenjangan artikulasi yang biasanya ditegaskan argumen desain ulang tingkat program tanpa diukur.
+
+Alternatif yang dirancang bersama, ditujukan pada pertengahan program gelar, menghasilkan empat kategori kapabilitas, yang dibangun oleh 16 mahasiswa sarjana dan pascasarjana jalur perkuliahan, 11 akademisi pengajar, dan tujuh perwakilan industri teknologi pendidikan dalam tiga lokakarya. Para peneliti memilih kata kapabilitas alih-alih keterampilan atau kompetensi, tidak menjadikan apa pun sebagai keharusan, dan menawarkan daftar itu sebagai fondasi untuk percakapan lebih lanjut alih-alih luaran yang harus ditanamkan ([[bearman-capabilities-studying-with-ai-2026|Bearman, 2026]]).
 
 ## Koneksi ke konsep terkait
 

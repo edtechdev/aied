@@ -8,12 +8,16 @@ page_kind: [framework]
 audience: [instructors, curriculum designers, researchers]
 level: [k 12, higher ed]
 confidence: high
-updated: "2026-11-08T06:44:50-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 translation_of: "concepts/samr-model"
-source_updated: "2026-11-02T09:55:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-08"
@@ -46,7 +50,7 @@ SAMR popisuje hloubku technologické transformace učebních úkolů. Jeho čty�
 
 SAMR se často páruje s [[icap-framework|rámcem ICAP]], protože se oba překrývají: čtyři scénáře od vaření k učení v [[thermomix-genai-education-analogy-2026|Rummel, Nachtigall & Panadero (2026)]] mapují [[student-engagement|módy zapojení]] ICAP na úrovně SAMR — ICAP *pasivní* na SAMR *substituci*, *aktivní* na *augmentaci*, *konstruktivní* na *modifikaci* a *interaktivní* na *redefinici* — a ilustrují tak postup od pasivního delegování k interaktivnímu spoluvytváření.
 
-## Důkazy ze znalostní báze
+## Důkazy z výzkumu
 
 - **Integrace AI ve vysokoškolském vzdělávání je z velké části přírůstková, nikoli transformativní.** [[alsheikh-mapping-ai-integration-higher-education-2026|AlSheikh et al. (2026)]] v systematickém přehledu PRISMA 22 intervenčních studií vybraných z 959 záznamů hodnotili integraci AI pomocí modelu SAMR a zjistili, že většina studií se shlukuje na úrovni **substituce nebo augmentace**, méně jich bylo u modifikace a jen jedna se blížila redefinici. AI byla obvykle zaváděna ke zlepšení stávající praxe — dominovalo [[automated-assessment|automatizované hodnocení]] a [[personalized-learning|podpora personalizovaného učení]] — nikoli k přerámování kurikula nebo [[learning-gains|výsledků učení]].
 - **SAMR je běžnou analytickou optikou pro změnu [[curriculum-design|kurikula]] řízenou GenAI.** [[rewriting-curriculum-genai-pedagogy-2026|Sabani et al. (2026)]] mapují pět kurikulárních posunů (od statického k dynamickému, od předávání ke schopnosti, od lokálního k [[governance|institucionálnímu]]) na zavedené optiky včetně SAMR a konstruktivního sladění a model používají k objasnění [[pedagogy|pedagogických]] mechanismů, jimiž GenAI přetváří kurikulum.
@@ -64,7 +68,7 @@ Tři rámce se často směšují, ale odpovídají na odlišné otázky:
 - **[[tpack|TPACK]]** popisuje *znalosti*, které učitel potřebuje k efektivní integraci technologií — souhru technologických, pedagogických a obsahových znalostí, v éře AI rozšířenou na AI-TPACK/GenAI-TPACK.
 - **SAMR** klasifikuje, *jak hluboce* technologie proměňuje učební úkol, od obohacení k redefinici.
 
-SAMR je nejlépe chápat jako optiku hloubky integrace užívanou při plánování a hodnocení, která doplňuje teorii přijetí (ta vysvětluje osvojení) a TPACK (ten vysvětluje učitelskou způsobilost). V éře AI se nejproduktivněji používá k otázce, zda se generativní AI uplatňuje k obohacení stávajících úkolů, nebo k umožnění skutečně nových — to je rozlišení, které prostupuje hodnocením a výzkumem kurikula v celé znalostní bázi.
+SAMR je nejlépe chápat jako optiku hloubky integrace užívanou při plánování a hodnocení, která doplňuje teorii přijetí (ta vysvětluje osvojení) a TPACK (ten vysvětluje učitelskou způsobilost). V éře AI se nejproduktivněji používá k otázce, zda se generativní AI uplatňuje k obohacení stávajících úkolů, nebo k umožnění skutečně nových — to je rozlišení, které prostupuje výzkumem hodnocení a kurikula.
 
 ## Důsledky pro praxi
 

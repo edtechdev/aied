@@ -11,12 +11,16 @@ audience: [instructors, faculty developers]
 level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/curriculum-design"
-source_updated: "2026-11-28T03:30:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-08"
@@ -107,6 +111,8 @@ Kurikularna posljedica sposobnosti modela jest da dizajn otporan na umjetnu inte
 Struktura, a ne formulacija poticaja, čini UI izradu nacrta pouzdanom u proizvodnji: tijek rada Curriculum-as-Code [[curriculum-as-code-instructional-design-2026|Paive (2026.)]] agresivno je orezivao kontekst i generirao materijale dio po dio u 28 konteksta projekata, što je skratilo vrijeme pripreme nastavnika s otprilike osam na dva sata po satu nastave i ostavilo bez konceptualnih ili matematičkih [[hallucination-risk|halucinacija]] koje bi [[human-in-the-loop-ai|ljudski pregled]] trebao uhvatiti.
 
 [[lee-ai-convergence-curriculum-korean-university-2026|Lee, Ha i Lee (2026)]] popisali su cijeli kurikulum, umjesto da uzorkuju kolegije, i odvojili izričito artikulirane kolegije o umjetnoj inteligenciji (1,5 %) od latentnih kandidata koji su već pretpostavljali umjetnu inteligenciju (11,7 %), kvantificirajući jaz u artikulaciji koji argumenti redizajna na razini programa obično iznose bez mjerenja.
+
+Sudizajnirana alternativa usmjerena na sredinu studija dala je četiri kategorije sposobnosti, koje je izgradilo 16 studenata preddiplomskog i diplomskog studija, 11 nastavnika i sedam predstavnika industrije obrazovne tehnologije kroz tri radionice. Istraživači su odabrali riječ sposobnosti, a ne vještine ili kompetencije, ništa nisu učinili obveznim i popis su ponudili kao temelj za daljnji razgovor, a ne kao ishode koje treba ugraditi ([[bearman-capabilities-studying-with-ai-2026|Bearman, 2026.]]).
 
 ## Veze s povezanim konceptima
 

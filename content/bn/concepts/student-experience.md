@@ -1,7 +1,7 @@
 ---
 title: "শিক্ষার্থীদের অভিজ্ঞতা"
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-25T06:08:27-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [well-being]
@@ -13,14 +13,19 @@ confidence: high
 connected_concepts: [learners, pedagogical-partnerships, learner-identity, agency, well-being, anxiety-and-stress, social-emotional-learning, remote-proctoring, generative-ai, llm, higher-ed, ai-literacy, cognitive-offloading, equity-in-ai-education, k-12, scaffolding, metacognition, self-regulated-learning, framing-ai-use-for-students, academic-integrity, stakeholders, self-report-measures, student-engagement, social-norms-ai-use, student-support-and-success]
 connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competence-paradox-2026, best-response-student-ai-dialog-2026, chatgpt-perception-online-learning-engagement-2026, ai-tools-academic-work-cheating-2026, genai-student-experiences-uk-he-survey-2026, metacognitively-discordant-completion-genai-2026, ai-generated-interactive-fiction-education-2026, ai-in-the-wild-college, genai-availability-grades-satisfaction, student-rationalization-ai-writing, tracing-genai-literacy-interaction-patterns, misiejuk-cognitive-offloading-prompting-2026, ai-availability-student-motivation, aied-unfinished-mission-bypass, student-mental-models-genai, genai-usage-design-students-survey, spritz-ai-disciplinary-mediation-student-teams-2026, ithaka-sr-ai-skills-college-graduates-2026, student-ai-inquiry-types-cs2-2026, lnenicka-secondary-students-genai-stem-2026, dai-chatbots-problem-posing-primary-2026, bassett-ai-detectors-education-2026, wang-safety-gap-productive-struggle-2026, aivaluate-anxiety-assessment-2026, kim-ai-anxiety-comprehensive-analysis, student-perceptions-ai-study-productivity-2026, teo-ai-adoption-tertiary-meta-analysis-2026, pedlow-genai-selfassessment-2026, dollinger-equitable-assessment-ai-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, genai-use-usefulness-student-experience-australia-2026, genai-motivation-engagement-2026, genai-decision-capability-cognitive-load-2026, genai-professionalization-metaphors-2026, sidorkin-ai-generated-course-readings-2026, mulisa-students-genai-integrity-perspectives-2026, munoz-misconduct-allegation-evidence-2026, wright-transcription-not-generation-2026, sharma-judgment-visible-genai-assessment-2026, harerimana-remote-proctoring-nursing-scoping-2026]
 translation_of: concepts/student-experience
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: tencent/hy4-flash:free
     role: translation
     date: "2026-11-25"
     agent: hermes-agent
 ---
+
 *ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।*
 
 > **শিক্ষার্থী অভিজ্ঞতা** — শিক্ষামূলক পরিবেশে শিক্ষার্থীরা কীভাবে এআই সরঞ্জামকে উপলব্ধি করে, তার সাথে যোগাযোগ করে এবং তার দ্বারা কীভাবে প্রভাবিত হয়। 85-এরও বেশি গবেষণার সাথে, শিক্ষার্থী অভিজ্ঞতা [[ai-education|শিক্ষায় এআই]]-এর সবচেয়ে বেশি গবেষিত মাত্রাগুলোর একটি। এআই শিক্ষার্থীদের উপর ইতিবাচক এবং নেতিবাচক উভয় দিকেই প্রভাব ফেলে, এবং একই সরঞ্জাম তার নকশা ও ব্যবহারের উপর নির্ভর করে সাহায্য ও ক্ষতি উভয়ই করতে পারে।
@@ -47,6 +52,8 @@ ai_assist:
 ## এআই শিক্ষার্থীদের উপর যেভাবে প্রভাব ফেলে
 
 এআই শিক্ষার্থীদের উপর জ্ঞানমূলক, প্রেরণামূলক, [[affective-computing|আবেগপ্রবণ]], পরিচয়, সামাজিক ও ন্যায়বিচারের মাত্রায় প্রভাব ফেলে। গবেষণা নির্দেশ করে যে **প্রতিটি মাত্রায় ইতিবাচক ও নেতিবাচক প্রভাব রয়েছে**, প্রায়শই একই সাথে — দিকটি নির্ভর করে নকশা ও ব্যবহারের উপর।
+
+2,802 জন শিক্ষার্থীর মুক্ত-উত্তর সেই কাঠামোকে নকশার বদলে কর্তা অনুযায়ী পুনর্বিন্যাস করে: 4,271টি কোডিং জুড়ে 87% উত্তর একটি ইতিবাচক কোডিং এবং 38.2% একটি নেতিবাচক কোডিং বহন করেছে, যেখানে ইতিবাচকগুলো শিক্ষার্থীদের নিজেদের পড়াশোনার পদক্ষেপের সঙ্গে যুক্ত। কেবল নির্ভুলতা 794টি উত্তর আকর্ষণ করেছে, 98.5% নেতিবাচক হারে, আর প্রাতিষ্ঠানিক শিক্ষাদান ও মূল্যায়ন নিয়ে 120টি উত্তর 85.8% নেতিবাচক ছিল, যা নিরুৎসাহজনক প্রভাবগুলোকে সরঞ্জামের বদলে প্রাতিষ্ঠানিক অনুশীলনে স্থাপন করে ([[walton-positive-negative-ai-impacts-students-2026|Walton, 2026]])।
 
 ### জ্ঞানমূলক প্রভাব
 
@@ -92,6 +99,10 @@ ai_assist:
 **সামগ্রিকভাবে:** একই এআই সরঞ্জাম নকশা ও ব্যবহারের উপর নির্ভর করে শিক্ষার্থীদের সমর্থন বা দুর্বল করতে পারে। সার্বিক নিরাপত্তা ব্যবস্থা হলো শিক্ষার্থীকে জ্ঞানমূলকভাবে গুরুত্বপূর্ণ কাজটি নিজে করতে রেখে এআইকে সহায়তার জন্য ব্যবহার করা ([[scaffolding|সহায়তা করুন, প্রতিস্থাপন করবেন না]]), এবং শুধুমাত্র কর্মদক্ষতা নয়, প্রভাবের সম্পূর্ণ পরিসরের দিকে নজর দেওয়া। একটি বিন্যাস অভিজ্ঞতার শুরুর জায়গাটি বদলে দেয়: যখন এআই বাড়ির কাজে সাহায্য করার পরিবর্তে কোর্সের পাঠ্যপুস্তক নিজেই তৈরি করে, শিক্ষার্থীরা নিজেদের [[curriculum-design|পাঠ্যক্রম]]-এর নিরীক্ষক হয়ে যান। [[sidorkin-ai-generated-course-readings-2026|Sidorkin's (2026)]] স্নাতক কোর্সে, শিক্ষার্থীরা উত্পাদিত পাঠ্যের প্রসঙ্গ-নির্দিষ্টতা ও সমন্বয়যোগ্যতাকে মূল্য দিয়েছেন এবং 75 শতাংশ একমত হয়েছেন যে তুলনামূলক একটি কোর্সে এআই সঙ্গী ছাড়া তাদের চেয়ে বেশি শিখেছেন, তবুও তাদেরকে উইকিপিডিয়া লিংক ও সমালোচিত-পর্যালোচিত উদ্ধৃতি একই তালিকায় বিনা লেবেলে হাজির হওয়ায় প্রসঙ্গ থেকে উৎসের গুণমান অনুমান করতে হয়েছে, এবং 24 জন জরিপ অংশগ্রহণকারীর মধ্যে চারজন নির্ভরতাসূচক ভাষা ব্যবহার করেছেন, যার একজন নিজেকে "আশ্বাস ও কাঠামোর জন্য এআই-এর উপর কিছুটা সহ-নির্ভরশীল" হিসেবে বর্ণনা করেছেন।
 
 শিক্ষার্থী যে দীর্ঘতম-মেয়াদী ফলাফলগুলো অনুভব করেন — পরবর্তী মেয়াদে ফিরে আসা কিনা, ক্রেডিট সঞ্চয় করা কিনা, এবং স্নাতক হওয়া কিনা — সেগুলো শিক্ষাগত নয়, বরং প্রাতিষ্ঠানিক; [[student-support-and-success|শিক্ষার্থী সহায়তা ও সাফল্য]] দেখায় যে এআই সহায়তা সেগুলোর উপর কীভাবে প্রভাব ফেলে: কাজ সমাপ্তি সহজেই বদলে যায়, অধ্যবসায় ও স্নাতকতা অনেক কম।
+
+একটি ইতিবাচক প্রোফাইলের ভেতরের গড়গুলো শিক্ষার্থীরা কী নিয়ে অভিযোগ করেন তা লুকাতে পারে। অ্যানাটমি কাঠামোর পাঁচ-মাত্রার প্রোফাইলে সুবিধার মাত্রাগুলোর মধ্যে স্বায়ত্তশাসন সর্বনিম্ন স্কোর করেছে — 5-এর মধ্যে 3.57 — অথচ তথ্য-অতিরিক্ত চাপ ও জ্ঞানমূলক চাপ ছিল শিক্ষার্থীদের উল্লেখ করা সবচেয়ে ঘন ঘন সীমাবদ্ধতা, তাই যে দলটি ক্লিনিক্যাল সংহতিকে সর্বোচ্চ রেটিং দিয়েছে তারাই বিন্যাসটিকে ভারী বলে বর্ণনা করেছে ([[ren-generative-ai-regional-anatomy-framework-2026|Ren et al., 2026]])। একটি একক সন্তুষ্টি-সংখ্যা সেটিকে অনুমোদন হিসেবে রিপোর্ট করবে।
+
+ছিয়ানব্বই জন স্নাতক শিক্ষার্থী একটি বাধ্যতামূলক এআই আলোচনা-প্ল্যাটফর্মকে স্পষ্টতা (1.52), নির্ভরযোগ্যতা (1.22) ও দক্ষতায় (1.06) ইতিবাচক রেটিং দিয়েছেন, কিন্তু আকর্ষণীয়তা (0.54) এবং উদ্দীপনা (0.31) ও অভিনবত্বের (0.48) হেডোনিক স্কেলে নিরপেক্ষ থেকেছেন, প্রতিটি স্কেলে মানক বিচ্যুতি এক স্কেল-পয়েন্টের কাছাকাছি বা তার বেশি ([[colclasure-student-experience-ai-discussion-boards-2026|Colclasure et al., 2026]])। এই বিভাজন গড়গুলোর চেয়ে বেশি কিছু বহন করে: একটি প্ল্যাটফর্ম ব্যবহারের যোগ্য হতে পারে এবং তবুও পছন্দের নাও হতে পারে, আর একটি একক সন্তুষ্টি-সংখ্যা এই দুটিকে আলাদা করতে পারে না।
 
 ## সংযোগ
 

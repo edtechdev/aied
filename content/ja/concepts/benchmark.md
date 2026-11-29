@@ -1,7 +1,7 @@
 ---
 title: ベンチマーク
 created: "2026-10-10T21:52:15-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 technology: [generative-ai, llm]
 assessment: [assessment]
@@ -10,10 +10,14 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation, benchmark]
 translation_of: concepts/benchmark
-source_updated: "2026-11-17T08:35:00-05:00"
+source_updated: "2026-11-27T06:02:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -52,7 +56,8 @@ connected_resources: [gradebench, raid-benchmark-leaderboard, fab-ai-benchmark-l
 
 ベンチマークは[[ai-ed-evaluation|AI教育評価]]および[[assessment-validity|評価の妥当性]]と結びつく——厳密なベンチマークがなければ、[[intelligent-tutoring|AIチュータリング]]の効果に関する主張は検証できない。また、ベンチマーク設計はバイアスを埋め込んだり増幅したりしうるため、[[bias-mitigation|バイアス緩和]]とも交差する。ベンチマーク性能と実世界での有用性の間の緊張は複数の記事で検討されており、[[generative-ai|生成AI]]アプリケーションにおける[[transfer-of-learning|学習の転移]]の懸念につながっている。
 
-- **失敗しているのがシステムではなく指標である場合：**[[algorag-rag-theoretical-cs-education-2026|AlgoRAG]]は、179問すべての理論系[[cs-education|計算機科学]]試験問題でBLEU-4 = 0.0000を記録した一方、6基準の教育学的ルーブリックでは0.7620となった。論理的に等価な証明は、記法・変数名・証明戦略がしばしば異なるためである。ゼロというスコアが語るのは解答の質よりもn-gramの重複についてであり、これは形式領域のAIEDシステムにおいて表層的指標を主要な数値として扱うことへの一般的な反論である。
+- **診断ベンチマークは証拠に対する過信を露わにする。** [[llm-cognitive-diagnosis-handwritten-math|MathCog]]では、評価された18のLLMすべてが、教員が注記した3,036件の手書き数学の判定においてマクロF1 0.5を下回り、証拠の強さを過大に帰属し、証拠の引用を捏造した。著者らはこれらの失敗をOverAttrとFalseAttrの指標で定量化している。
+- **失敗しているのがシステムではなく指標である場合：**[[algorag-rag-theoretical-cs-education-2026|AlgoRAG]]は、179問すべての理論系[[cs-education|計算機科学]]試験問題でBLEU-4 = 0.0000を記録した一方、6基準の教育学的[[rubrics|ルーブリック]]では0.7620となった。論理的に等価な証明は、記法・変数名・証明戦略がしばしば異なるためである。ゼロというスコアが語るのは解答の質よりもn-gramの重複についてであり、これは形式領域のAIEDシステムにおいて表層的指標を主要な数値として扱うことへの一般的な反論である。
 - **構成概念レベルの反実仮想ベンチマーク。**CFES-P24は、マルチメディア学習の原理を決定論的かつ可逆的なスライド変換として表現し、MLLMがもっともらしい全体的評価を生成しているのではなく、特定の教授設計上の構成概念に反応しているかを監査する。凍結されたパイロットでは、構成概念の認識（操作、原理、修復、根拠の位置特定）は8/8であった一方、比較判断（方向 6/8）と重大度の較正（0/8）は失敗し、総合スコアよりも階層化されたスコアカードを支持する結果となった。（[[cfes-p24-multimodal-slide-auditing-2026|Ma et al., 2026]]）
 
 - **精度だけでなく、[[hallucination-risk|ハルシネーション]]とエネルギーも評価に組み込む。**[[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen et al. (2026)]]は、検索されたオープンライセンスのチャンクに対する含意関係としてハルシネーションを採点し（専門家判断とのκ = 0.76）、クエリあたり1.8 mWhを記録した。さらにそのアブレーションでは検索が最優先となった。すなわち、検索なしのローカルLLMは52.3%で、TF-IDFベースラインの55.4%を下回った。
@@ -97,6 +102,10 @@ connected_resources: [gradebench, raid-benchmark-leaderboard, fab-ai-benchmark-l
 ベンチマークの中には、能力ではなくアクセスを比較するために存在するものもある。[Fab AI](/resources/fab-ai-benchmark-leaderboard/)は、低・中所得国の教育向けモデルを、教授法、基礎的読み書き能力、SEND、視覚的推論の観点から評価し、スコアの隣に価格、パラメータ数、オープンウェイトの列を並べている。フロンティアモデルが90%台前半、2B未満のオープンモデルが21%から43%という開きは、導入上のトレードオフを明示している。
 
 この区別は保っておく価値がある。リーダーボードのスコアは固定された項目集合についての主張であり、教室についての主張では決してない。そしてこの三つの計測手段は、教育の測定が何のためにあるのかについて一致していない。
+
+課題の構成は、リーダーボードが隠しうる部分である。[[yu-cc-eval-tcsol-benchmark-2026|Yu の CC-Eval]] は、無料または軽量ティアの11モデルを、等しい重みを持つ6つの教授課題で採点し、モデル間のばらつきよりもモデル内の課題間のばらつきの方が大きいことを見出した。文化と語用は70.5から94.9に及び、一方で最良のモデルでも、ある文章がどの教科書基準に違反しているかを特定する課題では8.9%にとどまった。
+
+[[chowdhury-geodial-multimodal-tutoring-dataset-2026|Chowdhury et al. (2026)]] は、教員と生徒の幾何の対話1,341件からなる GeoDial を公開した。ターンのおよそ45%は図のハイライトを伴う。微調整したモデルは言葉を改善したが、視覚的なハイライトは改善しなかった。
 
 ## よくある誤解
 

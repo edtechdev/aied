@@ -1,7 +1,7 @@
 ---
 title: AI 지원 교육 연구
 created: "2026-10-05T10:45:00-04:00"
-updated: "2026-11-11T07:40:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [ai-literacy, human-ai-collaboration, academic-integrity]
 technology: [generative-ai, llm, human-in-the-loop-ai, simulating-students, simulation]
@@ -14,10 +14,14 @@ page_kind: [synthesis]
 connected_faqs: [making-simulated-students-behave-like-learners, how-can-ai-assist-with-educational-research]
 confidence: medium
 translation_of: concepts/ai-assisted-educational-research
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: drafting
     date: "2026-10-05"
@@ -104,7 +108,7 @@ AI 지원 교육 연구는 이 분야가 AI 도구를 자신의 작업에 돌리
 
 [[zambrano-llm-human-ai-codebook-development-2026|Zambrano 외(2026)]]은 LLM 코드북 구성을 위한 네 가지 이론 주입 전략 — 무이론, 이론 명명, 전체 참고문헌 제공, 논문 제공 — 을 7개 차원에서 평가자 5명이 평정한 코드북 12개에 걸쳐 비교합니다. 이론을 명명하되 그 논문을 제공하지 않는 것이 전체 텍스트 제공을 유용성(전체 참고문헌 제공 3.20 대비 4.40)과 구체성(논문 제공 2.40 대비 3.80)에서 앞섰고, 전체 논문은 이론적 정합성(3.60 대비 4.60)에서만 이겼으며 피하라는 지시에도 네 가지 모형 단계를 재현했습니다. 인간의 정련은 두 연구 모두에서 필수로 남았습니다: 코더 두 명이 겹치는 GPT 제안을 병합했고 최종 코드북은 구성개념 11개와 15개로 정리되었으므로, 이 워크플로는 위임이 아니라 협업이었습니다.
 
-[[zhou-gaiva-human-ai-video-analysis-2026|Zhou 외(2026)]]은 최초의 영상 양식 코딩 증거를 제공하며, 교실 전사록에 대한 GPT-4o 코딩이 협력적 협업에서 kappa 0.91에 이르러 인간–인간 kappa 0.83을 웃돌았습니다. 인간 평정자는 전사 루브릭을 안정적으로 적용해 이중 코딩 부분집합에서 정확성, 완전성, 구체성 전반에 ICC 0.89–0.99를 보였습니다. MLLM 전사에 이어 전사 기반 LLM 코딩을 하는 단계적 설계가 결과를 운반했습니다: 직접 영상 코딩은 인간과 기껏해야 kappa 0.20에서 일치했습니다.
+[[zhou-gaiva-human-ai-video-analysis-2026|Zhou 외(2026)]]은 최초의 영상 양식 코딩 증거를 제공하며, 교실 전사록에 대한 GPT-4o 코딩이 협력적 협업에서 kappa 0.91에 이르러 인간–인간 kappa 0.83을 웃돌았습니다. 인간 평정자는 전사 [[rubrics|루브릭]]을 안정적으로 적용해 이중 코딩 부분집합에서 정확성, 완전성, 구체성 전반에 ICC 0.89–0.99를 보였습니다. MLLM 전사에 이어 전사 기반 LLM 코딩을 하는 단계적 설계가 결과를 운반했습니다: 직접 영상 코딩은 인간과 기껏해야 kappa 0.20에서 일치했습니다.
 
 [[marrone-genai-qualitative-coding-metacognitive-reflections-2026|Marrone 외(2026)]]은 지금까지 가장 큰 다중 이해관계자 코딩 사례를 보고하며, 학생 성찰 14,100건에 GPT-4o-mini를 미세 조정해 학교, 대학, 주 교육부에 걸쳐 라벨링된 표본 18,883건을 얻었습니다. 정확성은 구성개념에 의존했습니다: 목표 설정 91.28%, 학습 성찰 67.44%, 노력 조절 60.74%였고 최종 분할에서 전체 81.94%였습니다. 아홉 단계 공동 설계 워크플로는 약 744시간이 들었고, 그중 거의 500시간이 전문 알고리즘 개발 노동이었습니다.
 

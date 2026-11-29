@@ -1,7 +1,7 @@
 ---
 title: "Rechtswissenschaftliche Bildung"
 created: "2026-09-18T05:10:00-04:00"
-updated: "2026-11-18T18:50:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [academic-integrity, critical-thinking, reducing-ai-misuse]
 pedagogy: [career-development-and-readiness, experiential-learning, professional-training, socratic-method]
@@ -15,10 +15,14 @@ audience: [instructors, curriculum designers, administrators, researchers]
 page_kind: [synthesis]
 confidence: medium
 translation_of: concepts/legal-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -63,7 +67,7 @@ Experimentelle Evidenz beginnt einzutreffen: [[xie-genai-mystery-game-legal-educ
 
 ## Was die Richtlinienevidenz zeigt
 
-Gutowski und Hurley bewerten Richtlinien auf fünf Dimensionen mit 0–5-Rubriken: **prohibitiveness**, **permissiveness**, **educational integration**, **transparency and accountability** und **depth**. Ihr Rundblick fand, dass die meisten Law Schools allgemein prohibitive Haltungen einnahmen, oft damit erklärt, sich Zeit zum Studium der Technologie zu kaufen, während fast alle Richtlinien den einzelnen Lehrenden Entscheidungsspielraum vorbehielten. Die Bewertungen von permissiveness und prohibitiveness korrelierten invers, wie erwartet, und die Autoren berichten keinen einzelnen akzeptierten Ansatz: Richtlinien reichen von umfassender Governance bis zu keiner erklärten Richtlinie.
+Gutowski und Hurley bewerten Richtlinien auf fünf Dimensionen mit 0–5-[[rubrics|Rubriken]]: **prohibitiveness**, **permissiveness**, **educational integration**, **transparency and accountability** und **depth**. Ihr Rundblick fand ein überwiegend prohibitives Muster, meist als Pause für das Studium der Technologie gerahmt, während fast jede Richtlinie die letzte Entscheidung den einzelnen Lehrenden überließ. Die Bewertungen von permissiveness und prohibitiveness korrelierten invers, wie erwartet, und die Autoren berichten keinen einzelnen akzeptierten Ansatz: Richtlinien reichen von umfassender Governance bis zu keiner erklärten Richtlinie.
 
 Sie dokumentieren auch, wie dünn die Evidenz des Sektors ist. Die AI-and-legal-education-Befragung der ABA von 2024 zog Antworten von nur 29 Schulen an, etwa 15% der von der ABA zugelassenen Law Schools, sodass sie kaum als repräsentativ behandelt werden kann; und eine LexisNexis-Befragung von 800 Jurastudierenden fand nur 9%, die aktuelle Nutzung generativer KI für ihr Studium berichteten, mit 25%, die planten, sie zu übernehmen. Die Autoren lesen niedrige berichtete Nutzung teils als Antwort auf unklare Regeln, da Klarheit die Angst reduziert, sie zu brechen.
 

@@ -10,11 +10,15 @@ connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence, faculty-ai-com
 confidence: high
 connected_resources: [education-agent-skills, eduprompts, mglearn, onmicro-ai, playlab, pressing-prompts, student-guide-to-ai, vibes-diy, fpds-apps-and-resources, okstate-ai-oer-case-studies-doers-2026, luddy-ai-teaching-gallery]
 translation_of: "concepts/ai-literacy"
-source_updated: "2026-11-28T21:50:00-05:00"
-updated: "2026-11-28T22:05:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-15"
@@ -36,6 +40,7 @@ connected_articles: [age-tiered-ai-literacy-guidebooks-2026, ago-prompt-literacy
 connected_videos: [a-new-ai-literacy]
 connected_podcasts: [ai-literacy-output-versus-system, performance-illusion]
 ---
+
 *Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja.*
 
 > **Tekoälylukutaito** — tiedot, taidot ja kriittiset asenteet, joita tarvitaan ymmärtääkseen, arvioidakseen ja käyttääkseen tehokkaasti tekoälyä [[ai-technologies|tekoälyteknologioita]] koulutuksellisissa konteksteissa. Tekoälylukutaito käsittää perustavanlaatuisen ymmärryksen siitä, miten tekoäly toimii, käytännöllisen osaamisen tekoälytyökalujen käytössä, kriittisen [[ai-ed-evaluation|tekoälyn tuottaman arvioinnin]] ja eettisen tietoisuuden tekoälyn yhteiskunnallisista vaikutuksista.
@@ -99,6 +104,8 @@ Disciplinaarinen verifiointi nostaa samaa rimaa edelleen. [[vega-baudrit-genai-u
 **Viitekehystarjonta on nyt itse ongelma.** [[ai-competence-framework-landscape-2026|Fitsilis (2026)]] vertasi 16 institutionaalisesti hyväksyttyä tekoälykompetenssiviitekehystä koulutusta ja työvoimakehitystä varten ja havaitsi yhteisen ytimen kymmenestä kompetenssialueesta mutta laajaa vaihtelua rakenteessa, etenemisessä ja toimeenpano-ohjeistuksessa — käytännöllinen vaikeus on niiden välinen valinta, ei niiden puute.
 
 **Ulottuvuudet eivät ennusta samaa lopputulosta.** PLS-SEM-kyselyssä 475 muotoiluopiskelijasta Euroopassa, Aasiassa ja Australiassa eettinen tietoisuus ennusti akateemista [[well-being|hyvinvointia]] (β = 0,324) mutta ei koettua oppimissuoritusta, kun taas emotionaalinen mukautuvuus oli suoriutumisen vahvin suora ennustaja (β = 0,322) ([[liang-ai-literacy-facets-creative-higher-education-2026|Liang et al., 2026]]).
+
+Kalibroinnilla on toinenkin kohde: ei vain se, kuinka paljon tuotokseen kannattaa luottaa, vaan se, mitä näytön puuttuminen oikeuttaa. Uutuusarvio — ”en löytänyt aiempaa työtä, joka esittäisi tämän väitteen; se vaikuttaa uudelta” — kokoaa yhteen haun, vertailun ja päätelmän siitä, ettei mitään löytynyt, ja nämä kolme voivat epäonnistua toisistaan riippumatta, joten sama virke voi olla hyvin kalibroitu haun suhteen ja huonosti kalibroitu väitteen suhteen ([[bellingham-novelty-assessment-ai-literacy-2026|Bellingham ja Alrofiai, 2026]]). Heidän johtamansa periaate on väitekalibrointi — hae enemmän tai väitä vähemmän — mikä muuttaa kehotteiden kirjoittamisen taidon arvioksi siitä, mitä vastauksen taustalla oleva tiedustelu voi tukea.
 
 ## Miten tekoälylukutaitoa kehitetään
 

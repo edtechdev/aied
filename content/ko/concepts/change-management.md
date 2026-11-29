@@ -1,7 +1,7 @@
 ---
 title: 변화 관리
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-11-08T00:06:30-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [ai-education]
 connected_faqs: [institutional-ai-policy, faculty-development-ai]
@@ -10,10 +10,14 @@ confidence: medium
 institutions: [change-management]
 connected_resources: [campus-ai-framework, institutional-ai-readiness-pack]
 translation_of: concepts/change-management
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-23T11:40:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -69,6 +73,8 @@ AI 교육에서의 변화 관리는 긍정적·부정적 시사점을 함께 지
 **[[administrator|행정가]]와 [[educational-policy-ai|정책 입안자]]에게**, 증거는 포괄적인 전략 문서보다 참여적 거버넌스, 인프라 투자, 역량 강화를 주장하며, 하향식 명령을 내리는 대신 국가 정책을 구체적인 교원 지원으로 옮길 것을 요구합니다. **교원에게**, 변화 관리는 수용자에서 탐구 중심의 실험자로 옮겨가는 것을 의미합니다. [[pedagogical-partnerships|학생을 파트너로 참여시키며]], 몇 달 안에 구식이 될지 모르는 도구가 아니라 지속적인 교수법 원칙에 개혁을 고정하며 — 그 전제는 전문성 개발이 도구 사용만이 아니라 전체 설계 주기(요구 분석, 피드백)를 겨냥해야 한다는 것으로, [[dot-framework-survey-2026|DOT 체계 조사]]가 보여 주는 바입니다.
 
 한 기관 사례 연구는 학부 수학에서 개별적 이니셔티브와 동료 워크숍에서 공동 교수진 라이선스와 중앙 자금 지원으로 옮겨가는 10년에 걸친 확산의 궤적을 추적합니다([[flipped-classroom-ai-assessment-math-2026|Law, 2026]]).
+
+[[learning-environments-as-systems|학습 환경을 시스템으로 보기]]는 이에 대한 분석틀을 제공합니다. 한 층위를 겨냥한 변화 노력은 다른 층위에서 효과를 낳기 때문에, 업무량, 조달, 정책에는 이르지 못하는 교수진 개발 프로그램은 새로운 실천이 살아남을지를 결정하는 조건을 바꾸게 됩니다.
 
 과정 재설계는 기관이 가정하지 말고 예산에 넣어야 할 비용을 지닙니다. AI 통합 과정을 채택하는 데는 지속적인 조정 이전에 과정당 대략 15에서 20시간의 재설계 작업이 들었습니다([[packard-thinking-partner-framework-adult-learners-2026|Packard 외(2026)]]).
 - **참여는 열의가 아니라 역량과 성향으로 설명됩니다.** 평가 실천을 위한 한 체계는 고르지 않은 GenAI 도입이 저항이 아니라 네 가지 조건 — 역량, 성향, 그리고 그것들을 둘러싼 지원과 제약 — 을 반영한다고 주장하며, 한 번의 워크숍은 어휘는 쌓지만 판단력은 쌓지 못한다고 말합니다([[aalhe-capacity-disposition-genai-assessment-2026|Miller, 2026]]). 결여된 조건을 명명하는 것은 기관이 훈련할지, 자원을 배분할지, 인센티브를 바꿀지를 알려 줍니다.

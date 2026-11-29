@@ -6,12 +6,16 @@ confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
-updated: "2026-11-29T03:05:00-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 translation_of: "concepts/human-ai-collaboration"
-source_updated: "2026-11-24T13:05:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-08"
@@ -107,6 +111,8 @@ Dette gjør menneske-AI-samarbeid til en *pedagogisk* konstruksjon like mye som 
 - **Rotering av roller er en samarbeidsutløser uavhengig av AI-en.** [[zhu-ai-pair-programming-secondary-2026|Zhu et al. (2026)]] fant at å rotere driver–navigator-roller i parprogrammering senket den kognitive belastningen og programmeringsangsten, hvorvidt AI-støtte var til stede eller ikke, så en del av fordelen tilhører det menneskelige paret snarere enn verktøyet.
 
 - **Kompetanse som ansvarlig delegering.** [[li-human-ai-professional-competence-2026|Li og Torrisi-Steele (2026)]] introduserer menneske–AI-profesjonell kompetanse og finner på tvers av 560 elever og 240 fagansatte at kognitiv delegering alene ikke forutsier den (β = −.041, p = .242), mens kognitiv eierskap og erfaringsbasert dømmekraft gjør det; fagansatte skiller likeledes mellom delegerbar utførelse og ikke-delegerbar verifisering og dømmekraft.
+
+Samarbeidsenheten beskrives også som en triade snarere enn en dyade. I den fremstillingen bidrar systemet med dialogisk responsivt innhold mens det epistemiske ansvaret blir hos mennesket, og kompetansen som bærer det, er generativ–evaluativ resonnering om et tredje element hvis bidrag selv må vurderes ([[conrad-dyad-triad-human-ai-collaboration-2026|Conrad, 2026]]). Feilmodusen som navngis der, er gjensidig delegering, der oppgaven både designes av systemet og fullføres av det, og personen blir sittende igjen og lese resultatet.
 
 ## Forbindelser
 

@@ -11,12 +11,16 @@ methods: [ai-ed-evaluation, benchmark]
 connected_resources: [gradebench, raid-benchmark-leaderboard, fab-ai-benchmark-leaderboard]
 connected_concepts: [ai-ed-evaluation, bias-mitigation, human-in-the-loop-ai, formative-assessment, knowledge-tracing, generative-ai, automated-essay-scoring]
 connected_articles: [tutor-case-bench-challenging-behaviors-2026, standardized-assessment-llm-english-proficiency-2026, omniphys-multimodal-physics-benchmark-2026, assessment-latent-structure-human-llm-2026, cdpk-pedagogy-benchmark-llms, jeon-isd-agent-bench-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, authentic-products-authenticated-processes-2026, llm-cognitive-diagnosis-handwritten-math, educlaw-bench-pedagogical-llm-agents-2026, responsible-assessment-ai-era-stanford-2026, anvil-ai-educational-animations, icle-plus-plus-essay-scoring, teaching-monster-pck-benchmark-2026, cfes-p24-multimodal-slide-auditing-2026, diagramir-educational-math-diagram-evaluation, eeg-familiarity-automated-assessment-2026, algorag-rag-theoretical-cs-education-2026, muse-vlm-artistic-image-benchmark-2026, studentbench-ai-human-tutoring-gre-2026, bloom-classifier-ai-assisted-questions-2026, llm-benchmark-secondary-science-topics-2026, llm-tutor-pedagogical-metric-degradation-2026, nkrumah-ai-skill-extraction-engineering-2026, yu-cc-eval-tcsol-benchmark-2026, chowdhury-geodial-multimodal-tutoring-dataset-2026]
-updated: "2026-11-24T15:51:30-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/benchmark"
-source_updated: "2026-11-22T12:23:33-05:00"
+source_updated: "2026-11-27T06:02:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-24"
@@ -98,6 +102,10 @@ Papan peringkat detektor menjawab pertanyaan berbeda. [Papan peringkat RAID](/re
 Sebagian tolok ukur ada untuk membandingkan akses alih-alih kemampuan. [Fab AI](/resources/fab-ai-benchmark-leaderboard/) mengevaluasi model untuk pendidikan di negara berpendapatan rendah dan menengah lintas pedagogi, literasi dasar, SEND, dan penalaran visual, dengan kolom harga, jumlah parameter, dan berbobot terbuka di samping skornya. Sebarannya, model terdepan di awal sembilan puluhan dan model terbuka di bawah 2B antara 21% dan 43%, membuat pertukaran penerapan menjadi eksplisit.
 
 Pembedaan itu layak dipertahankan. Skor papan peringkat adalah klaim tentang kumpulan butir tetap dan tidak pernah tentang kelas, dan ketiga instrumen ini berbeda pendapat tentang tujuan pengukuran pendidikan.
+
+Komposisi tugas adalah bagian yang dapat disembunyikan papan peringkat. [[yu-cc-eval-tcsol-benchmark-2026|CC-Eval Yu]] menilai sebelas model gratis atau tingkat ringan pada enam tugas pengajaran dengan bobot setara dan menemukan sebaran di dalam satu model lintas tugas lebih besar daripada sebaran antar model: budaya dan pragmatik berkisar 70,5 hingga 94,9, sementara model terbaik mencapai 8,9% dalam menemukan standar buku teks yang dilanggar oleh suatu bagian teks.
+
+[[chowdhury-geodial-multimodal-tutoring-dataset-2026|Chowdhury dkk. (2026)]] merilis GeoDial, 1,341 dialog geometri guru–siswa yang sekitar 45% gilirannya membawa sorotan diagram; model yang disetel halus memperbaiki kata-katanya tetapi tidak sorotan visualnya.
 
 ## Miskonsepsi Umum
 

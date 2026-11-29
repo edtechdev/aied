@@ -2,7 +2,7 @@
 title: 교육 기술 개발자
 connected_resources: [playlab]
 created: "2026-09-17T15:20:00-04:00"
-updated: "2026-11-07T23:52:36-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 foundations: [educational-development, learning-design]
 technology: [learning-analytics, edtech-platform, open-source]
@@ -11,10 +11,14 @@ page_kind: [evaluation]
 confidence: high
 methods: [design-based-research]
 translation_of: concepts/educational-technology-developers
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -37,7 +41,7 @@ connected_articles: [oatutor-open-source-adaptive-tutor-2023, moodle-ai-tutoring
 
 ## 들어가며
 
-개발자는 플랫폼보다 한 단계 아래에 위치합니다. [[edtech-platform|교육공학 플랫폼]]은 배포된 시스템, 즉 학교나 대학에 도입된 뒤 그 시스템이 되는 이해관계자를 설명하는 페이지입니다. 이 페이지는 그 시스템이 무엇을 할지 결정하는 사람들에 관한 것입니다. 이 구분이 중요한 이유는 플랫폼 수준의 발견들 — 낮은 채택률, [[equity-in-ai-education|형평성]] 왜곡, 조달 마찰 — 이 대개 학습자를 한 번도 만나본 적 없는 사람이 이전에 내린 설계 선택의 결과이기 때문입니다.
+개발자는 플랫폼보다 한 단계 아래에 위치합니다. [[edtech-platform|교육공학 플랫폼]]은 배포된 시스템과, 그 시스템이 학교나 대학에 도입된 뒤 어떤 이해관계자가 되는지를 설명합니다. 개발자들이 그 시스템이 무엇을 할지 결정합니다. 이 구분이 중요한 이유는 플랫폼 수준의 발견들 — 낮은 채택률, [[equity-in-ai-education|형평성]] 왜곡, 조달 마찰 — 이 대개 학습자를 한 번도 만나본 적 없는 사람이 이전에 내린 설계 선택의 결과이기 때문입니다.
 
 이 역할은 이웃 개념들과도 구분됩니다. [[learning-design|학습 설계]]과 [[curriculum-design|교육과정 설계]]은 알려진 한 집단을 위해 수업을 설계합니다. 반면 기술 개발자는 자신들이 한 번도 만나본 적 없는 사람들이 가르치는, 많은 수업이 사용할 제품을 설계합니다. 이것이 바로 기본값, 설정 가능성, 문서화가 교육적 무게를 갖는 이유입니다. [[educational-development|교육 개발]]는 기관 내부에서 교직원을 지원합니다. 개발자는 그 밖에 있거나 그 곁에 위치하여, 교직원이 이후 도입을 요청받는 도구들을 제공합니다. 그리고 [[design-based-research|설계 기반 연구]]는 이러한 개발자들에게 점점 더 요구되는 증거 기준입니다. 반복적이고 맥락적이며, 그 자체의 한계와 함께 보고됩니다.
 

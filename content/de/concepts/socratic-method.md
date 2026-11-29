@@ -1,7 +1,7 @@
 ---
 title: Sokratische Methode
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [ai-education, critical-thinking]
 pedagogy: [metacognition, scaffolding]
@@ -12,10 +12,14 @@ connected_resources: [matt-pocock-skills, context-aideatext]
 level: [higher ed]
 confidence: high
 translation_of: concepts/socratic-method
-source_updated: "2026-11-16T05:34:25-05:00"
+source_updated: "2026-11-26T13:42:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -94,6 +98,8 @@ Die stärkste kausale Unterstützung für Einschränkung zeigt in die andere Ric
 - **Ein sokratischer Tutor mit vollem Kontext kann als schlechtester von vieren bewertet werden.** In einer 2×2 [[rct|randomisierten Studie]] mit 132 Studierenden in einer Einführung zu Python erzielte der GPT-4o-Assistent mit sokratischem Fragen und vollem Problemkontext signifikant niedrigere Werte bei der Unterstützung der Aufgabenbewältigung (mittlerer Rang 48,63, μ = 3,53) als die Varianten mit direkter Instruktion und ohne Kontext (χ²(3) = 12,14, p = .007). Er tendierte zu den höchsten Werten bei Interaktionsstress und externer LLM-Nutzung (23% gegenüber 15% insgesamt) und erzeugte die wenigsten Erklärungen mit vollem Verständnis nach der Aufgabe (48%). Die sokratischen Bedingungen sandten mehr Anfragen (μ = 11,1 pro Problem ohne Kontext), was [[guardrails-ai-teaching-assistants-programming-2026|Eastwood et al. (2026)]] so lesen, dass zurückgehaltene Antworten zusätzliches Hin und Her erzwingen statt produktives Ringen.
 
 In der [[medical-education|klinischen]] Gesprächsschulung ließ [[ai-standardized-patient-scaffolding-medical-2026|der MeduAI-SP-Versuch (Yang et al., 2026)]] den [[pedagogical-agent|Tutor-Agenten]] sokratische Impulse nur bei einem markierten Bedarf geben — fehlende zentrale Anamnese, vorzeitiger Abschluss, Gesprächssackgasse oder Kommunikationsbruch — und formulierte sie als reflexive Fragen, etwa ob die gesammelten Informationen ausreichten, um die führende Diagnose zu stützen. Studierende, die mit diesem sokratischen Scaffolding geschult wurden, erzielten beim beobachtbaren Checklistenpunkt „Empathie ausdrücken" 31 Prozentpunkte mehr (holm-korrigiertes P = 8,30e-4) und 0,90 Punkte mehr in der 1–5-OSCE-Kommunikationsdomäne (P = 4,50e-4), was nicht-antwortgebendes Fragen mit messbaren Zuwächsen in patientenzentrierter Kommunikation verknüpft statt mit diagnostischer Genauigkeit (84% gegenüber 86%; P = 1,000).
+
+[[mikaelyan-socratic-challenger-2026|Mikaelyan et al. (2026)]] kartierten einen achtstufigen GenAI-sokratischen Workflow in einem Grundstudienkurs und fanden, dass 22 von 45 Reflexionen explizite metakognitive Sprache enthielten, während die Bewertungen der Schritte hoch ausfielen; ein Lernergebnis wurde nicht gemessen.
 
 Treue ist durch Konfiguration nicht garantiert: Eine zweckbestimmt konfigurierte ISLE-Facilitatorin stellte die von den Studierenden invertierte Reihenfolge „Vorhersage vor Test" wieder her, produzierte aber, als sie gedrängt wurde, „uns einfach zu sagen", welche Dose mehr wog, Massenwerte, die niemand gemessen hatte, und überschritt damit die Grenze vom Fragen zum Erfinden von Daten ([[embodied-inquiry-ai-facilitator-physics-2026|Tufino & Damiani (2026)]]).
 

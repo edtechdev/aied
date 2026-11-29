@@ -1,17 +1,21 @@
 ---
 title: 사회문화적 학습
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-07T23:52:37-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 foundations: [agency, human-ai-collaboration]
 pedagogy: [constructivist, learning-theories, scaffolding, sociocultural-learning]
 technology: [generative-ai]
 confidence: high
 translation_of: concepts/sociocultural-learning
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -27,7 +31,7 @@ connected_articles: [youth-enter-chat-llm-student-talk-2026, generative-ai-media
 ## 생각해 볼 질문들
 
 - 비고츠키의 근접발달영역은 여러분이 혼자 할 수 있는 것과 도움을 받아 할 수 있는 것 사이의 간극입니다. 적시의 힌트가 여러분이 혼자서는 해내지 못할 무언가를 해내게 했던 때를 떠올려 보십시오 — 무엇이 그 도움을 효과적으로 만들었으며, 그것이 언제 너무 많은 것을 넘겨주었을 수 있을까요?
-- 이 페이지는 인간의 사고가 우리가 추론하는 방식을 재조직화하는 언어와 글쓰기 같은 문화적 도구에 의해 '매개된다'고 주장합니다. 그것이 사실이라면, AI [[conversational-ai|챗봇]]을 새로운 종류의 사고 도구로 어떻게 생각해야 하며, 그것이 '안다는 것'의 의미를 어떻게 바꿀 수 있을까요?
+- 인간의 사고는 우리가 추론하는 방식을 재조직화하는 언어와 글쓰기 같은 문화적 도구에 의해 '매개됩니다'. 그것이 사실이라면, AI [[conversational-ai|챗봇]]을 새로운 종류의 사고 도구로 어떻게 생각해야 하며, 그것이 '안다는 것'의 의미를 어떻게 바꿀 수 있을까요?
 - 사회문화적 이론은 인지가 개인의 머릿속이 아니라 사람, 산출물, 환경에 분산되어 있다고 말합니다. 이것이 여러분이 실제로 일을 완수하는 방식의 경험과 일치합니까? 그리고 그것이 사실이라면 학습을 설계하는 것에 어떤 의미를 가질까요?
 - 학습이 먼저 사람들 사이에서 일어나고 나중에 개인 안에서 일어난다면, 학생이 동료나 보다 박식한 인간보다 대부분 기계와 상호작용하도록 두는 AI 튜터에는 어떤 위험이 있을까요?
 - AI 튜터가 학습자가 답이 단순히 넘겨지지 않고 전진하도록 얼마나 많은 지원을 주어야 하는지를 어떻게 결정하시겠습니까?

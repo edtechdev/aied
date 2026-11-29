@@ -1,7 +1,7 @@
 ---
 title: "Abruf, Spacing und Interleaving"
 created: "2026-09-18T12:20:00-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 pedagogy: [desirable-difficulties, metacognition, self-regulated-learning, mastery-learning, prior-knowledge, transfer-of-learning]
 foundations: [cognitive-offloading]
@@ -12,10 +12,14 @@ audience: [instructors, learners, instructional designers]
 page_kind: [synthesis]
 confidence: high
 translation_of: concepts/retrieval-spacing-interleaving
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -93,7 +97,7 @@ Die Aufnahme von Interleaving hier beruht daher auf derselben Theoriefamilie wie
 
 - **Kleine Stichproben und einzelne Kontexte.** Die analytische Stichprobe der Pretesting-Studie ist 89 Studierende in einem angewandten Statistik-Kurs, mit 27–34 Studierenden pro Arm; die LLM-Interaktionsstudie hat n = 22 mit einem Eingruppendesign, das keine kausale Behauptung stützt; die Teach-Back-Studie hat 22 Teilnehmende. Die Pretesting-Autoren stellen fest, dass Replikation über Domänen und Aufgabentypen hinweg für Generalisierbarkeit nötig ist.
 - **Kurze oder fehlende Behaltensintervalle.** Die Interaktionstiefestudie testete nur unmittelbaren Abruf, ohne verzögertes Maß, sodass ihr Null eine Null spezifisch für kurzfristige Behaltensleistung ist. Memdoras Behaltensvorteil und die [[llm-interaction-depth-task-quality-recall-2026|LLM-Tiefe-Dissoziation]] gleichermaßen werden nicht über die Wochen verfolgt, die die Spacing-Literatur verlangen würde; das Sieben-Wochen-Fenster der Pretesting-Studie ist das längste verfügbare.
-- **[[self-report-measures|Selbstauskunft]] und Stellvertretermaße.** Die Übungsanstrengung in der Pretesting-Studie ist ein Verhaltensindikator, den zwei Bewertende an einer Rubrik aus Gesprächslogs bewerteten, was die Autoren ausdrücklich als nicht Maß des internen [[motivation|motivationalen]] Zustands vermerken; das LLM-Tiefemaß ist ein schlüsselwortbasierter Stellvertreter, der die Oberflächenform erklärungssuchenden Verhaltens statt seiner Qualität erfasst.
+- **[[self-report-measures|Selbstauskunft]] und Stellvertretermaße.** Die Übungsanstrengung in der Pretesting-Studie ist ein Verhaltensindikator, den zwei Bewertende an einer [[rubrics|Rubrik]] aus Gesprächslogs bewerteten, was die Autoren ausdrücklich als nicht Maß des internen [[motivation|motivationalen]] Zustands vermerken; das LLM-Tiefemaß ist ein schlüsselwortbasierter Stellvertreter, der die Oberflächenform erklärungssuchenden Verhaltens statt seiner Qualität erfasst.
 - **Instrumentierungs- und Modellierungsgrenzen.** [[knowledge-tracing|Knowledge-Tracing]]-Modelle scheitern genau dort, wo Spacing-Entscheidungen sie brauchen, und die Autoren schreiben vergangene Erfolge retroaktivem Fitten des vollständigen Datensatzes zu statt einsatzrealistischer Validierung. Die Karteikartenqualität des bilingualen Begleiters ist unverifiziert gegen Ground Truth, ohne automatisierte Faktenprüfschicht, und er hat überhaupt keine Outcomes-Studie durchgeführt.
 - **Interleaving hat hier im Wesentlichen keine direkte Evidenz.** Es existiert kein Vergleich zwischen geblocktem und interleaved Lernen, nur eine Simulation, in der Interleaving eine wählbare Strategie unter mehreren ist.
 - **Subjektpopulationen und Inhalt.** Die Evidenzbasis konzentriert sich auf [[higher-ed|Hochschulbildung]], auf MINT- und Statistikmaterial und auf Fakten-gegenüber-Fähigkeiten-Unterscheidungen aus Geometrie- und multiplen Regressionsinhalten; Generalisierung auf [[k-12|K-12]]-Settings, auf [[humanities-education|Geisteswissenschaften]] und Schreiben, und auf nichtwestliche Kursräume ist durch diese Studien nicht etabliert.

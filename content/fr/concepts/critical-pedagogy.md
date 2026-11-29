@@ -1,7 +1,7 @@
 ---
 title: "Pédagogie critique"
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [agency, ai-literacy, critical-thinking, reducing-ai-misuse]
 pedagogy: [critical-pedagogy]
@@ -9,10 +9,14 @@ ethics: [equity-in-ai-education, ethics]
 confidence: high
 connected_resources: [pressing-prompts]
 translation_of: concepts/critical-pedagogy
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-11-24T10:45:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -81,6 +85,7 @@ Sous l'angle de la pédagogie critique, les éducateurs ne sont pas des transmet
 - Comptez vos épisodes critiques. Si le chiffre de 26,19 % décrit votre pratique, la cible est un changement de mode d'usage plutôt qu'un usage moindre.
 - Faites des achats un objet enseignable : demandez avec les étudiants quels intérêts sert un outil choisi, et qui supporte le coût de ses erreurs.
 - Traitez la littératie en IA comme une interrogation du système, et pas seulement comme une compétence à l'utiliser.
+- **Recadrez le préjudice comme une structure, et non comme un échec de l'utilisateur.** [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] lit le soin simulé comme un problème de conception et d'incitation, si bien que les apprenants analysent la rétention, la monétisation et l'image de marque des compagnons au lieu de se blâmer de s'attacher à une machine réactive.
 - Faites de la justification l'artefact évaluable. Dans une unité de cours qui a mobilisé le flux de rédaction, de révision et de réflexion de [[benali-genai-academic-writing-2026|Benali et Díaz García (2026)]] avec 96 étudiants de dernière année répartis en 24 groupes, l'IA était cantonnée à deux sections d'une proposition de recherche et chaque suggestion d'IA acceptée ou rejetée devait être justifiée par écrit. Les rapports réflexifs des étudiants décrivent ce travail de vérification, et non la rédaction, comme ce qui a produit la posture critique, ce qui explique que le compte rendu du jugement soit la chose à noter.
 
 **Pour les développeurs et les administrateurs**

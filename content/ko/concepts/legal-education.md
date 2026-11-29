@@ -1,7 +1,7 @@
 ---
 title: 법학 교육
 created: "2026-09-18T05:10:00-04:00"
-updated: "2026-11-08T00:14:58-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 foundations: [academic-integrity, critical-thinking, reducing-ai-misuse]
 pedagogy: [career-development-and-readiness, experiential-learning, professional-training, socratic-method]
@@ -15,10 +15,14 @@ audience: [instructors, curriculum designers, administrators, researchers]
 page_kind: [synthesis]
 confidence: medium
 translation_of: concepts/legal-education
-source_updated: "2026-11-07T13:45:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -39,9 +43,9 @@ connected_articles: [lorteau-sarro-ai-legal-education-2025, gutowski-hurley-gena
 
 ## 들어가며
 
-법학 교육은 고유한 행위 규칙, 고유한 인증 기관, 고유한 관문 시험(gatekeeping examination)을 가진 면허 직역을 위해 학생을 준비시키며, 이 때문에 지식 기반에서 [[educational-policy-ai|교육 정책]], 전문가 [[regulation|교육에서의 AI 규제]]과 평가 타당도가 가장 빈틈없이 교차하는 학문이 됩니다. 이 페이지는 [[medical-education|의학 및 보건 전문직 교육]]과 [[nursing-education|간호 교육]]과 나란히 놓이며, 학교 교과가 아니라 [[professional-training|직장 학습]] 학문으로 자리합니다. 그러나 법학 교육을 구별하게 하는 특징은 절차적입니다. 로스쿨이 결정해야 할 것의 대부분은 AI로 *어떻게* 가르칠까가 아니라, AI를 가지고 실무를 할 졸업생에게 *전문가 윤리 규칙이 무엇을 요구하는가*입니다.
+법학 교육은 고유한 행위 규칙, 고유한 인증 기관, 고유한 관문 시험(gatekeeping examination)을 가진 면허 직역을 위해 학생을 준비시키며, 이 때문에 [[educational-policy-ai|교육 정책]], 전문가 [[regulation|교육에서의 AI 규제]]과 평가 타당도가 가장 빈틈없이 교차하는 학문이 됩니다. 이 학문은 [[medical-education|의학 및 보건 전문직 교육]]과 [[nursing-education|간호 교육]]과 나란히 놓이며, 학교 교과가 아니라 [[professional-training|직장 학습]] 학문으로 자리합니다. 그러나 법학 교육을 구별하게 하는 특징은 절차적입니다. 로스쿨이 결정해야 할 것의 대부분은 AI로 *어떻게* 가르칠까가 아니라, AI를 가지고 실무를 할 졸업생에게 *전문가 윤리 규칙이 무엇을 요구하는가*입니다.
 
-현재 증거 기반은 빈약하고 정책 중심적입니다. 이 페이지를 떠받치는 한 편의 중핵 논문이 있습니다. [[gutowski-hurley-genai-policy-legal-education-2025|Gutowski와 Hurley(2025)]]는 ABA 인증 미국 로스쿨들의 기관별 생성 AI 정책을 조사·비교하고 거버넌스 틀을 제안했습니다. 이 불균형 자체가 하나의 발견이며, 이 페이지는 그것을 감추지 않고 분명히 지적합니다.
+현재 증거 기반은 빈약하고 정책 중심적입니다. 한 편의 실질적인 논문이 무게의 대부분을 지고 있습니다. [[gutowski-hurley-genai-policy-legal-education-2025|Gutowski와 Hurley(2025)]]는 ABA 인증 미국 로스쿨들의 기관별 생성 AI 정책을 조사·비교하고 거버넌스 틀을 제안했습니다. 이 불균형 자체가 하나의 발견이며, 그것은 감추지 않고 분명히 서술됩니다.
 
 실험적 증거가 나오기 시작했습니다. [[xie-genai-mystery-game-legal-education-2026|Xie 등(2026)]]은 법학 학부생 84명을 GenAI가 작성한 추리 역할극 게임 집단 또는 같은 교수자의 강의 집단에 무작위 배정했고, 게임 집단은 지식 및 추론 사후 검사에서 훨씬 높은 점수를 받았습니다(부분 *η*² = 0.566).
 
@@ -57,7 +61,7 @@ connected_articles: [lorteau-sarro-ai-legal-education-2025, gutowski-hurley-gena
 
 ## 정책 증거가 보여 주는 것
 
-Gutowski와 Hurley는 0–5 루브릭으로 정책을 다섯 차원에서 평가합니다. **금지 성향(prohibitiveness)**, **허용 성향(permissiveness)**, **교육적 통합(educational integration)**, **투명성과 책무(transparency and accountability)**, 그리고 **깊이(depth)**입니다. 이들의 조사는 대부분의 로스쿨이 대체로 금지 중심의 입장을 취했다는 것을 발견했는데, 이는 종종 기술을 연구할 시간을 벌기 위한 것으로 설명되었으며, 거의 모든 정책이 개별 교수자의 재량권을 남겨 두었습니다. 예상대로 허용 성향과 금지 성향의 평가는 역상관했고, 저자들은 하나의 합의된 접근법이 없다고 보고합니다. 정책은 포괄적 거버넌스부터 명시된 정책이 전혀 없는 경우까지 걸쳐 있습니다.
+Gutowski와 Hurley는 0–5 [[rubrics|루브릭]]으로 정책을 다섯 차원에서 평가합니다. **금지 성향(prohibitiveness)**, **허용 성향(permissiveness)**, **교육적 통합(educational integration)**, **투명성과 책무(transparency and accountability)**, 그리고 **깊이(depth)**입니다. 이들의 조사는 대부분의 로스쿨이 대체로 금지 중심의 입장을 취했다는 것을 발견했는데, 이는 종종 기술을 연구할 시간을 벌기 위한 것으로 설명되었으며, 거의 모든 정책이 개별 교수자의 재량권을 남겨 두었습니다. 예상대로 허용 성향과 금지 성향의 평가는 역상관했고, 저자들은 하나의 합의된 접근법이 없다고 보고합니다. 정책은 포괄적 거버넌스부터 명시된 정책이 전혀 없는 경우까지 걸쳐 있습니다.
 
 이들은 또한 이 부문의 증거가 얼마나 빈약한지도 기록합니다. ABA의 2024년 AI 및 법학 교육 설문조사는 ABA 인증 로스쿨의 약 15%에 해당하는 29개 교만 응답했으므로 이를 대표적인 것으로 볼 수 없으며, 800명의 법학생을 대상으로 한 LexisNexis 설문조사는 현재 학습에 생성 AI를 사용하고 있다고 응답한 사람이 9%에 불과하고 도입을 계획하는 사람이 25%라고 찾았습니다. 저자들은 낮게 보고된 사용량을 불명확한 규칙에 대한 반응으로 부분적으로 읽는데, 명확성이 규칙을 어길지도 모른다는 두려움을 줄여 주기 때문입니다.
 
@@ -80,13 +84,13 @@ Gutowski와 Hurley는 0–5 루브릭으로 정책을 다섯 차원에서 평가
 
 **전문가 윤리는 졸업생과 함께 이동합니다.** ABA의 기술 역량에 대한 의무와 비밀 유지, 감독, 법정에 대한 정직(candour)에 관한 지침은 이 도구들을 사용하는 실무 변호사에게 적용되며, 로스쿨은 그것을 가르치는 일을 물려받습니다. 이 때문에 이 학문은 지식 기반의 [[ai-use-disclosure|AI 사용 공개]] 작업과 기관이 AI를 잘못 지배할 때 발생하는 [[legal-issues-and-risks|법적 문제와 위험]] 작업에 직접 연결됩니다.
 
-법 맥락 실험에서 재판부 민사 사건의 비전문 의사결정자 186명은 시스템이 자기 입장을 보류했을 때 잘못된 AI 입장에 훨씬 덜 따랐습니다(5.7%에서 8.2%, 42.0%에서 60.5%). 그러나 측정 가능한 판단을 형성하지는 못했습니다. 이는 교정적이라기보다 보호적이며, 법학 학생이 아니라 비전문 의사결정자에게서 측정된 것입니다([[tuo-armada-multi-agent-debate-overreliance-2026|Tuo et al., 2026]]).
+**전문가 윤리는 졸업생과 함께 이동합니다.** ABA의 기술 역량에 대한 의무와 비밀 유지, 감독, 법정에 대한 정직(candour)에 관한 지침은 이 도구들을 사용하는 실무 변호사에게 적용되며, 로스쿨은 그것을 가르치는 일을 물려받습니다. 이 때문에 이 학문은 [[ai-use-disclosure|AI 사용 공개]] 작업과 기관이 AI를 잘못 지배할 때 발생하는 [[legal-issues-and-risks|법적 문제와 위험]] 작업에 직접 연결됩니다.
 
 ## 열린 질문들
 
 - AI 지원 법률 문서 작성 수업은 여전히 면허가 전제하는 분석을 발전시키는가, 아니면 변호사 시험조차 탐지할 수 없는 유창함을 훈련하는가?
 - 예비 독서가 일상적으로 위임된다면 소크라테스식 교수에는 무슨 일이 벌어지며, 교실이 그것에 대해 침묵하는 것은 측정의 문제인가 설계의 문제인가?
-- 법학 교육은 [[ai-education|교육에서의 AI]]를 소송하고 규제할 사람들을 길러 냅니다. 이것이 지식 기반의 법적 위험 작업이 시험될 자연스러운 장소가 되는 것입니까, 아니면 주의가 정책이 가장 시끄러운 로스쿨들로 왜곡되는 것입니까?
+- 법학 교육은 [[ai-education|교육에서의 AI]]를 소송하고 규제할 사람들을 길러 냅니다. 이것이 법적 위험 작업을 시험할 자연스러운 장소가 되는 것입니까, 아니면 주의가 정책이 가장 시끄러운 로스쿨들로 왜곡되는 것입니까?
 
 ## 흔한 오해
 

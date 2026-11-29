@@ -5,12 +5,16 @@ type: concept
 foundations: [ai-literacy, human-ai-collaboration]
 technology: [conversational-ai, generative-ai, intelligent-tutoring, llm, pedagogical-agent]
 confidence: medium
-updated: "2026-11-08T11:03:58-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/conversational-ai"
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-11-28T03:30:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -43,6 +47,8 @@ AI percakapan (CAI) adalah istilah payung untuk agen berbasis AI yang menjalanka
 **Dari chatbot ke agen tutoring.** Basis pengetahuan melacak evolusi CAI dari chatbot FAQ berbasis aturan menuju [[intelligent-tutoring|agen tutoring]] [[pedagogical-agent|pedagogis]]. [[conversational-ai-tutors-framework|Kerangka tutor AI percakapan]] berargumen bahwa [[ai-technologies|teknologi]] ITS yang telah terbukti ([[knowledge-tracing|pelacakan pengetahuan]], deteksi afek, [[student-modeling|pemodelan siswa]]) harus menjadi jangkar bagi tutor generatif sementara [[generative-ai|AI generatif]] memasok dialog yang fleksibel. Penelitian tentang [[measuring-llm-tutors-teach-vs-solve|apakah tutor LLM mengajar atau memecahkan]] dan [[stanford-evidence-base-ai-k12-2026|AI khusus tutoring vs AI umum]] menunjukkan bahwa [[guardrails|pagar pengaman]] yang dirancang secara pedagogis itu penting: chatbot umum yang mentah dapat memutus penalaran sementara tutor terstruktur mempertahankan [[desirable-difficulties|pergulatan produktif]].
 
 Di seluruh studi berbasis masalah dan berbasis proyek, chatbot umum menghasilkan efek gabungan yang lebih besar daripada sistem yang dikustomisasi ke dalam platform kursus atau pasien virtual (g = 0.970 vs. 0.455), sehingga mode penyampaian mungkin lebih penting daripada desain khusus ([[chen-pbl-pjbl-genai-meta-analysis-2026|Chen et al. (2026)]]).
+
+Urutan yang berlawanan muncul ketika sistem yang dibuat khusus disesuaikan dengan [[curriculum-design|kurikulum]] alih-alih dihosting platform. Dalam [[rct|uji coba terkendali acak]] Flandria yang diregistrasi sebelumnya dengan 2,440 siswa sekolah menengah, chatbot serbaguna menghasilkan luaran belajar yang tidak dapat dibedakan dari pengajaran tradisional (−0.004 SD). Chatbot yang dibangun untuk modul literasi keuangan tertentu menaikkannya sebesar 0.126 SD, dan perbedaannya berjalan melalui penyelesaian: alat yang disesuaikan menaikkan penyelesaian modul 13.2 poin persentase terhadap garis dasar 23.8%, sedangkan alat generik tidak ([[polanco-dewitte-curriculum-tailoring-premium-2025|Polanco-Jiménez & De Witte, 2025]]). Hanya 25.3% dari sampel yang diacak memberikan data pascates lengkap, sehingga estimasinya bergantung pada bagaimana skor yang hilang itu diperlakukan. Kedua hasil itu kompatibel: [[meta-analysis-systematic-review|meta-analisis]] gabungan mengestimasi efek rata-rata jenis alat, sementara uji coba ini mengukur imbal hasil dari merancang untuk satu kurikulum tertentu — dan hanya tawaran yang disesuaikan itu yang merekrut siswa yang sebaliknya akan berhenti.
 
 [[benchmark|Tolok ukur]] mungkin melebih-lebihkan seberapa banyak perancah yang benar-benar diambil: di 9,490 percakapan dalam sembilan kumpulan data, siswa dalam penerapan nyata memotong jalan melewati pembingkaian pedagogis chatbot dengan biaya interpersonal yang kecil untuk mengarahkan interaksi menuju tujuan mereka sendiri — langkah [[help-seeking|mencari bantuan]] yang instrumental alih-alih ketidakterlibatan ([[rethinking-scaffolding-llm-tutors|Neagu dkk. (2026)]]).
 

@@ -2,16 +2,20 @@
 connected_resources: [openmaic, primer]
 title: Simulazione
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-13T18:20:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 pedagogy: [active-learning, experiential-learning]
 technology: [adaptive-learning, pedagogical-agent, reinforcement-learning]
 confidence: high
 translation_of: concepts/simulation
-source_updated: "2026-11-04T15:58:10-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -31,8 +35,8 @@ connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernande
 ## Domande da considerare
 
 - Ripensa a una volta in cui hai imparato qualcosa facendola in un ambiente sicuro e a bassa posta in gioco — un laboratorio, un'esercitazione, un simulatore di volo o di gioco. Che cosa ha reso efficace quella pratica, e che cosa potrebbe perdersi se la simulazione fosse troppo realistica o non abbastanza realistica?
-- La pagina sostiene che le simulazioni consentono agli studenti di commettere errori e vedere le conseguenze «senza costo reale». Second te che cosa si guadagna, e che cosa si può perdere, quando il costo di uno sbaglio scende quasi a zero?
-- Se un'IA può simulare pazienti, studenti o partner di conversazione per la pratica, dove tracceresti il confine tra una rehearsal preziosa e una pratica che non si trasferisce all'interazione umana reale?
+- Le simulazioni consentono agli studenti di commettere errori e vedere le conseguenze «senza costo reale». Secondo te che cosa si guadagna, e che cosa si può perdere, quando il costo di uno sbaglio scende quasi a zero?
+- Se un'IA può simulare pazienti, studenti o partner di conversazione per la pratica, dove tracceresti il confine tra una prova preziosa e una pratica che non si trasferisce all'interazione umana reale?
 - Perché la consapevolezza che uno studente ha dei limiti di una simulazione — la sua [[trust|fidatezza]] — potrebbe contare quanto la fedeltà con cui essa modella la realtà?
 - In che modo la stessa tecnologia di simulazione che aiuta qualcuno a imparare potrebbe anche ingannarlo, e che cosa ti servirebbe sapere per distinguere questi due esiti?
 
@@ -43,8 +47,9 @@ La simulazione sta al cuore delle [[experiential-learning|esperienziali]] e dell
 
 ### IA e simulazione
 
-- **Ambienti alimentati dall'IA:** le simulazioni adattive aggiustano difficoltà e scenari allo stato dello studente, collegandosi all'[[adaptive-learning|apprendimento adattivo]] adattivo e al coaching basato sull'[[reinforcement-learning|apprendimento per rinforzo]].
+- **Ambienti alimentati dall'IA:** le simulazioni adattive aggiustano difficoltà e scenari allo stato dello studente, collegandosi all'[[adaptive-learning|apprendimento adattivo]] e al coaching basato sull'[[reinforcement-learning|apprendimento per rinforzo]].
 - **L'[[virtual-and-augmented-reality|ambiente virtuale]] e lo strato di IA sono guadagni separabili.** In un'unità di tre settimane sulla legge di Ohm in classe 9, il rendimento aggiustato era 23,45 su 30 con un laboratorio virtuale supportato dall'IA, 20,51 con lo stesso laboratorio senza IA e 16,57 in un laboratorio fisico ([[li-ahmad-ai-virtual-lab-flipped-physics-2026|Li e Ahmad (2026)]]). Classi intatte sono state assegnate con un docente diverso ciascuna, quindi questo descrive tre sistemazioni d'aula, non l'agente da solo.
+Un modulo di laboratorio di virologia mostra il problema di attribuzione opposto: la sua classe superava la pratica virtuale molto più spesso, ma la simulazione arrivava con un grafo del corso, un assistente fondato sul materiale e un instradamento adattivo, così il suo contributo specifico non può essere isolato ([[ai-multifactorial-virology-lab-teaching-2026|Liu et al., 2026]]).
 
 - **Le simulazioni generate da prompt mettono un laboratorio su misura a portata di mano.** I docenti possono generare modelli eseguibili nel browser sull'argomento di cui il corso ha bisogno a partire da un template di prompt riutilizzabile (slider, animazione, grafici tempo-dipendenti), validando ciascuno due volte — tecnicamente, poi contro la soluzione analitica nota — anziché accettare la simulazione pubblicata più vicina ([[benzion-ai-physics-simulations-virtual-lab|Ben-Zion et al., 2025]]).
 
@@ -58,11 +63,19 @@ La simulazione sta al cuore delle [[experiential-learning|esperienziali]] e dell
 
 - **Rendere la storia controfattuale una caratteristica di prima classe.** Gli agenti [[llm|LLM]] multi-agente contestuali di SupplyNet generano dinamiche di catena di fornitura emergenti dalle decisioni dello studente anziché scritte a copione, e la sua linea temporale ramificata consente agli studenti di rivisitare scelte precedenti senza penalità — 13 partecipanti su 14 l'hanno valutata molto positivamente per il collegamento tra decisioni e performance, contro 3 per la baseline ([[supplynet-visual-exploratory-learning|Li et al. (2026)]]).
 
-- **Dinamiche fondate, non una persona da prompt.** [[adaptive-virtual-patient-psychotherapy-training|Chen et al. (2026)]] hanno parametrizzato le dinamiche di rivelazione di una paziente virtuale a partire da quasi 2.000 ore di trascrizioni reali di psicoterapia, aggiornando poi il livello a ogni turno; su 1.033 turni con 20 clinici la sua rivelazione cresceva con l'empatia e l'esplorazione del terapeuta, mentre una baseline basata sul solo prompt, sullo stesso LLM, restava piatta.
+Il costo e il formato di erogazione sono questioni separabili dalla fedeltà. Un pilota a due coorti ha proposto un caso di paziente LLM a 19 studenti di medicina del primo anno a circa 2 dollari USA per studente a sessione, più un'ora del tempo di un membro della facoltà e di un membro del personale per la sessione di gruppo facilitata ([[tischkau-ai-simulated-patient-formats-2026|Tischkau et al. (2026)]]). L'erogazione di gruppo facilitata e un incontro da soli al laptop non hanno prodotto alcuna differenza rilevabile nei nove item formulati allo stesso modo (r = 0,02-0,11) e mediane composite identiche, quindi ciò che la facilitazione aggiunge non è visibile nelle valutazioni degli studenti.
 
-- **Il gioco di ruolo mette lo studente nella parte.** Laddove gli agenti simulati forniscono la controparte, il gioco di ruolo dà quella parte allo studente. [[remind-robot-mediated-roleplay-antibullying-2026|Sanoubari e colleghi (2026)]] hanno fatto guardare a 18 bambini di 9-10 anni una scena di bullismo interpretata da robot sociali, ragionare sulla posizione di ciascun personaggio, quindi provare a difendersi manovrando un avatar robotico, e hanno riportato guadagni nell'[[self-efficacy|autoefficacia]] autoefficacia percepita nel difendere più credenze meglio calibrate sul fatto che affrontare un bullo lo fermi effettivamente. Il loro inquadramento, il robot-mediated applied drama, mantiene un facilitatore umano nel ruolo del Forum Theatre e confina l'automazione al controllo della narrazione, il che è un promemoria utile del fatto che la parte impegnativa del gioco di ruolo è la riflessione anziché il macchinario. [[lock-integrating-ai-online-learning-higher-ed-2025|Lock, Arteaga e Johnson (2025)]] collocano il gioco di ruolo accanto alla simulazione tra le strategie su cui si basa l'[[online-teaching-and-learning|apprendimento online]] supportato dall'IA.
+- **Dinamiche fondate, non una persona da prompt.** [[adaptive-virtual-patient-psychotherapy-training|Chen et al. (2026)]] hanno parametrizzato le dinamiche di rivelazione di una paziente virtuale a partire da quasi 2.000 ore di trascrizioni reali di psicoterapia, aggiornando poi il livello a ogni turno; su 1.033 turni con 20 clinici la sua rivelazione cresceva con l'[[empathy|empatia]] e l'esplorazione del terapeuta, mentre una baseline basata sul solo prompt, sullo stesso LLM, restava piatta.
+
+- I simulatori di studenti falliscono la prova di fedeltà dove conta: persino il modello con il miglior fine-tuning mancava gli errori che gli studenti reali commettono, e il [[prompt-engineering|prompting]] ha dato i risultati peggiori, così un simulatore va misurato prima che ci si fidi di lui ([[simulated-students-tutoring-dialogues-2026|Scarlatos et al. (2026)]]).
+
+- **Il gioco di ruolo mette lo studente nella parte.** Laddove gli agenti simulati forniscono la controparte, il gioco di ruolo dà quella parte allo studente. [[remind-robot-mediated-roleplay-antibullying-2026|Sanoubari e colleghi (2026)]] hanno fatto guardare a 18 bambini di 9-10 anni una scena di bullismo interpretata da robot sociali, ragionare sulla posizione di ciascun personaggio, quindi provare a difendersi manovrando un avatar robotico, e hanno riportato guadagni nell'[[self-efficacy|autoefficacia]] percepita nel difendere, più credenze meglio calibrate sul fatto che affrontare un bullo lo fermi effettivamente. Il loro inquadramento, il robot-mediated applied drama, mantiene un facilitatore umano nel ruolo del Forum Theatre e confina l'automazione al controllo della narrazione, il che è un promemoria utile del fatto che la parte impegnativa del gioco di ruolo è la riflessione anziché il macchinario. [[lock-integrating-ai-online-learning-higher-ed-2025|Lock, Arteaga e Johnson (2025)]] collocano il gioco di ruolo accanto alla simulazione tra le strategie su cui si basa l'[[online-teaching-and-learning|apprendimento online]] supportato dall'IA.
+
+- **I guadagni di ragionamento sono stati misurati dentro casi scritti a copione.** Una revisione di scoping di trenta studi sulla simulazione clinica basata sull'IA nella [[medical-education|formazione medica]] di primo ciclo ha trovato che ventitré di essi (76,7%) si basavano su pazienti virtuali o chatbot testuali, e i casi erano per lo più delimitati, con elementi di dati preselezionati e variabilità limitata ([[hernandez-ai-clinical-simulation-scoping-2026|Hernández Rincón et al., 2026]]). Quindi i guadagni riportati nel ragionamento clinico descrivono la prestazione dentro uno scenario curato, non la gestione di uno scenario mal definito. Il contributo più duraturo della revisione è l'evidenza di processo: log con marca temporale e trascrizioni hanno esposto una raccolta dati ristretta, ipotesi mai riviste ed eccesso di fiducia dietro prestazioni diagnostiche deboli, che un esame scritto non può vedere.
 
 - **Studenti simulati:** i modelli del comportamento studentesco consentono ai [[research-methods-aied|ricercatori]] e ai progettisti di testare [[intelligent-tutoring|sistemi di tutoring]] e [[curriculum-design|curriculum]] prima della messa in esercizio effettiva, fondando lo [[student-modeling|modellamento dello studente]] e il [[knowledge-tracing|tracciamento delle conoscenze]].
+
+- **I clienti simulati hanno superato l'evidenza.** Una revisione di scoping di 14 fonti sull'IA generativa nella formazione dei counselor ha trovato nei clienti simulati dall'IA l'applicazione dominante, ma nessuno studio misurava la competenza dei tirocinanti, usava una condizione di confronto o testava scenari di crisi e di valutazione del rischio ([[van-patten-freeman-rath-ai-counselor-education-scoping-2026|Van Patten-Freeman et al., 2026]]).
 
 - **Fiducia e fedeltà:** il valore di una simulazione dipende da quanto fedelmente essa modelli il contesto reale — e dalla consapevolezza che lo studente ha dei suoi limiti, collegandosi alla [[trust-calibration|calibrazione della fiducia]].
 
@@ -93,7 +106,9 @@ L'apprendimento basato sulla simulazione include ora pazienti, studenti e partne
 
 La maggior parte del lavoro sulla conversazione simulata chiede quanto fedelmente un agente reciti la sua parte. [[alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026|Álvarez-Rubio (2026)]] pone la domanda precedente: che cosa un [[teacher-role|insegnante]] non può affatto cedere lungo il ciclo della simulazione fatto di briefing, scenario e debriefing. Il paper separa quattro operazioni di delega: esecuzione, trasmissione, facilitazione e assunzione di un impegno. Esecuzione e trasmissione consentono all'insegnante di correggere un fallimento in seguito; la facilitazione cede il giudizio sulla struttura di un'attività. La quarta fallisce diversamente, perché la condizione essenziale di un impegno è la responsabilità come relazione verso coloro che possono chiedere ragioni. Un agente può svolgere una funzione di debriefing; non può essere la parte che ne risponde. Su questa lettura un chatbot che fa debriefing bene quanto un umano non diventa mai responsabile, quindi un'evidenza più forte sul debriefing non può spostare la linea.
 
-Il framework viaggia come test anziché come catalogo. Tre domande decidono qualsiasi funzione: che cosa passerebbe all'agente, se l'insegnante potrebbe correggere un fallimento, e chi potrebbe essere chiamato a rispondere delle parole dell'agente. Una funzione senza risposta alla terza non è candidata. Applicato alla preparazione, il test produce sei verdetti — diagnosi e logistica delegabili, obiettivi dichiarati parzialmente delegabili, e contratto di finzione, sicurezza psicologica e termini della valutazione rifiutati. Nel debriefing il paper espone tre posizioni che un agente potrebbe tenere, esperto, personaggio e maieutica, e riporta la modalità di fallimento maieutica: un agente costruito per insegnare non rispondendo mai ha lasciato gli studenti frustrati. È un framework progettuale, non uno studio sugli esiti. Gli autori dichiarano che nessun dato è stato raccolto per la ricerca, e la messa in esercizio riportata è un pilota letto attraverso le osservazioni dell'insegnante stesso.
+Il framework viaggia come test anziché come catalogo. Tre domande decidono qualsiasi funzione: che cosa passerebbe all'agente, se l'insegnante potrebbe correggere un fallimento, e chi potrebbe essere chiamato a rispondere delle parole dell'agente. Una funzione senza risposta alla terza non è candidata. Applicato alla preparazione, il test produce sei verdetti — diagnosi e logistica delegabili, obiettivi dichiarati parzialmente delegabili, e contratto di finzione, [[pedagogical-safety|sicurezza psicologica]] e termini della valutazione rifiutati. Nel debriefing il paper espone tre posizioni che un agente potrebbe tenere, esperto, personaggio e maieutica, e riporta la modalità di fallimento maieutica: un agente costruito per insegnare non rispondendo mai ha lasciato gli studenti frustrati. È un framework progettuale, non uno studio sugli esiti. Gli autori dichiarano che nessun dato è stato raccolto per la ricerca, e la messa in esercizio riportata è un pilota letto attraverso le osservazioni dell'insegnante stesso.
+
+Se i pazienti simulati raggiungano gli esiti affettivi per cui sono costruiti è una questione separata. [[ismail-affective-domain-ai-healthcare-review-2026|Una revisione del dominio affettivo nell'educazione sanitaria supportata dall'IA]] trova che la letteratura è esigua e che gli esiti sono per lo più [[self-report-measures|autodichiarazioni]] di fiducia, con pochi studi che misurano la comunicazione osservata.
 
 ## Idee sbagliate comuni
 

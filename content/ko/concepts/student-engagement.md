@@ -1,7 +1,7 @@
 ---
 title: 학생 참여
 created: "2026-08-13T05:32:35-04:00"
-updated: "2026-11-08T00:14:58-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [motivation, self-regulated-learning, student-engagement]
@@ -11,10 +11,14 @@ level: [higher ed]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/student-engagement
-source_updated: "2026-11-16T05:34:40-05:00"
+source_updated: "2026-11-28T03:30:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -78,6 +82,8 @@ connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, rho-dis
 - **생리적 감지가 하나의 양상을 더하며, 기저선의 문제도 함께한다.** [[e3sense-multimodal-learner-engagement-sensing-2026|E3Sense]]는 건전극 뇌전도, 시선 추적 안경, 이마 피부전 전극을 머리에 공동 배치하고, 대학 참여자 30명으로부터 5수준 서열 척도로 450개의 구간 수준 참여 평점을 예측합니다. 융합된 [[multimodal|멀티모달 AI]] 표상에 대한 AdaBoost는 가장 흔한 평정을 항상 예측하는 경우의 63.0%에 비해 75.0%의 수준 내 1수준 균형 정확도에 도달했습니다. 그 간극의 좁음이 요점입니다. 수준 내 1수준 인정은 편중된 평정에서 대부분의 점수를 감각 장치 없는 기저선에 넘겨 주며, 학습자에게 참여가 자신에게 무엇을 뜻하는지 묻는 것이 같은 측정을 64.6%에서 71.5%로 옮겼습니다. 이것은 [[self-report-measures|자기보고]] 라벨이 감각 장치만이 아니라 그런 분석이 무엇을 주장할 수 있는지를 결정한다는 증거입니다.
 - **공정성 제약이 유지되려면 제외된 피험자가 필요하다.** 한 멀티모달 주의 추정기의 성별 대상 정칙화 항이 검증 MAE 간극을 0.02에서 0.005로 줄였으나, 제외된 피험자에서는 간극과 최악 집단 오차를 모두 늘렸으므로, 하위집단을 의식한 반복적 피험자 수준 검증이 모든 참여 감지 주장에 포함되어야 합니다([[student-attention-estimation-fairness-2026|Fragkiadakis 외(2026)]]).
 - **학습자 모형화 신호로서의 참여:** [[engagement-intensity-learner-modeling|학습자 모형화 신호로서의 참여 강도]]는 참여 강도를 사용하여 적응형 AI 시스템에 정보를 주며, 참여 지표를 평가 산출물이 아니라 [[student-modeling|학습자 모델링과 적응형 수업]]와 [[adaptive-learning|적응 학습]]에의 투입으로 자리매김합니다.
+
+- **과제가 시간에 맞으면 완료 자체가 참여 지표가 될 수 있습니다.** 사전 등록된 플랑드르 [[rct|무작위 대조 시험]]에 참여한 중등학생 2,440명을 대상으로 한 연구에서, 중도 이탈은 곁가지 문제가 아니라 결과로 취급되었습니다. 모듈이 감독하에 진행되는 50분 수업 세 번 안에 들어맞았으므로, 멈춘 학생은 스스로 참여를 그만두기로 선택한 것이었습니다. 교육과정에 맞춘 챗봇에 배정된 집단은 통제 집단의 23.8% 기저선 대비 완료율을 13.2퍼센트 포인트 높인 반면, 범용 챗봇은 유의미한 변화를 만들어 내지 못했습니다. 두 도구는 완료자 구성도 서로 다르게 선택했습니다. 범용 챗봇 집단은 사전 성취(0.079 SD, p < 0.001)와 기저선 자신감(p = 0.007)이 더 높은 학생을 남긴 반면, 맞춤형 집단은 능력에 따른 선택을 대체로 중화했습니다(0.032 SD 차이, p = 0.082)([[polanco-dewitte-curriculum-tailoring-premium-2025|Polanco-Jiménez와 De Witte, 2025]]). 따라서 차별적 이탈은 보고할 만한 참여 결과인 동시에, 완료자만을 대상으로 계산한 모든 학습 추정치에 대한 위협입니다.
 
 ## 참여 대 학습
 

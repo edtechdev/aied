@@ -1,17 +1,21 @@
 ---
 title: 構成主義
 created: "2026-10-10T21:53:11-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [active-learning, collaborative-learning, experiential-learning, learning-theories, scaffolding, self-regulated-learning]
 technology: [generative-ai]
 confidence: high
 translation_of: concepts/constructivist
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -91,7 +95,10 @@ connected_resources: [vibes-diy]
 - AIは学習者に考えを結びつけるよう促すのか、それとも結びつきを提供するのか。
 - 生成物(要約、対応図、コード、モデル)は学習者の構築の*成果物*なのか、それともその代用物なのか。
 
-これは[[icap-framework|ICAP]]の階層 — 構築的・相互作用的な関与が能動的・受動的を上回る — を映し出しますが、それを鋭くします。道具は、見た目には明らかに「構築的に見える」出力を生み出しながら、学習者を*受動的*または*能動的*な様式に置いたままでありえます。したがって、GenAIの道具を生成的学習のために評価することは、生成的出力が存在するかどうかではなく、構築的な努力が実際にどこで起きているかを精査することを意味します。これは、名目上は構成主義、実際には行動主義という罠が、生成という特定の場合に適用されたものです。[[ai-writes-code-student-writes-model-2026|モデル著者性]](AIがコードを書き、学生がモデルを書く)は、一つの具体的な解決策です。学習者は、AIが表面的な生成物を供給するときでも、*概念的モデル*を構築するのです。
+- **模擬された反対は反対ではない。** 要求に応じて口にできても決して抵抗しない反対の立場は、対話の振り付けを反復する一方で、それを力あるものにするものを差し控えます。それは身体化も、利害も、帰結への曝露も持ちません。したがって人間の他者のように、修復への道を提供しません([[synthetic-position-self-authorship-2026|Du et al.(2026)]])。
+- **比較による内的フィードバック** — 学習者に自分の仕事をAIが生成した[[rubrics|範例]]と比べさせることで、比較という行為そのものが学習を生むようにします。([[ai-internal-feedback-evaluative-judgments|Chen and To, 2026]])
+- **問いの型を意識したプロンプト** — 学習者の問いを構成主義的な役割に分類することで、システムが意図的に学生を情報探索から探求的・対話的な問いへと引き上げられるようにします。促進者と共学習者の意図は自動分類器にとって今も取り違えられやすいため、この設計は、その分類が[[feedback|フィードバック]]や[[scaffolding|足場かけ]]を駆動する前に人間が検証し続けるようにします。([[lee-learner-question-types-ai-education-2026|Lee, 2026]])
+- **評価の基準としてのコミュニティ** — 学習者がAIを設計資源として使いながら自分のコミュニティのために本物の何かを設計し、コミュニティの知識とコミュニティの実践家が、成果を判断する基準として機能します。批判的関与が必要とする限り、限界、拒否、戦略的な非使用の余地が残されます。([[ojeda-ramirez-community-based-ai-learning|Ojeda-Ramirez, Gyles & Peppler(2026)]])
 
 ### 構成主義に根ざした設計上の対応
 

@@ -2,7 +2,7 @@
 connected_resources: [matt-pocock-skills, context-aideatext]
 title: "सकरात पद्धति"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-20T18:49:23-05:00"
+updated: "2026-11-29T13:13:17-05:00"
 type: concept
 foundations: [ai-education, critical-thinking]
 pedagogy: [metacognition, scaffolding]
@@ -12,10 +12,14 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/socratic-method
-source_updated: "2026-11-16T05:34:25-05:00"
+source_updated: "2026-11-26T13:42:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -94,6 +98,8 @@ connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-s
 [[medical-education|नैदानिक]]-साक्षात्कार प्रशिक्षण में, [[ai-standardized-patient-scaffolding-medical-2026|MeduAI-SP परीक्षण (Yang et al., 2026)]] ने [[pedagogical-agent|ट्यूटर एजेंट]] को केवल चिह्नित आवश्यकता पर सकरात प्रॉम्प्ट दिए — प्रमुख इतिहास का अभाव, समय से पहले समापन, संवादगत गतिरोध, या संचार विघ्न — उन्हें विचारमूलक प्रश्नों के रूप में प्रस्तुत किया, जैसे कि सङ्ग्रहीत जानकारी नेतृत्वकर्ता निदान का समर्थन करने के लिए पर्याप्त थी या नहीं। इस सकरात स्कैफोल्डिंग के तहत प्रशिक्षित छात्रों ने प्रेक्षणीय "सहानुभूति व्यक्त करना" चेकलिस्ट मद पर 31 प्रतिशत-अंक अधिक स्कोर किया (Holm-संशोधित P = 8.30e-4) और 1–5 OSCE संचार डोमेन में 0.90 अंक अधिक (P = 4.50e-4), जो उत्तर-न-देने वाले प्रश्नपूछक को मापने योग्य रोगी-केंद्रित संचार लाभों से जोड़ता है, निदानात्मक सटीकता से नहीं (84% बनाम 86%; P = 1.000)।
 
 निष्ठा केवल विन्यास से गारंटी नहीं है: एक उद्देश्य-विन्यस्त ISLE सुविधाकर्ता ने उस परीक्षण-से-पूर्व-पूर्वानुमान क्रम को पुनर्स्थापित किया जिसे छात्रों ने उलट दिया था, फिर भी "बस हमें बताइए" कहकर दबाऊ जाने पर कि कौन-सी डिब्बा अधिक वजनी थी, उसने ऐसे द्रव्यमान मान दिए जिन्हें किसी ने नापा नहीं था — प्रश्नपूछक से कल्पित आँकड़े बनाने की ओर बढ़ गया ([[embodied-inquiry-ai-facilitator-physics-2026|Tufino & Damiani (2026)]]).
+
+[[mikaelyan-socratic-challenger-2026|Mikaelyan et al. (2026)]] ने एक स्नातक पाठ्यक्रम में आठ-चरणीय GenAI सकरात कार्यप्रवाह का मानचित्रण किया और पाया कि 45 प्रतिबिंबों में से 22 में स्पष्ट मेटाकॉग्निटिव भाषा थी, जबकि चरण-रेटिंग उच्च थीं; कोई अधिगम परिणाम नहीं मापा गया।
 
 ## शोध प्रमाण
 

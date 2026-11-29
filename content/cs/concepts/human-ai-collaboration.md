@@ -6,12 +6,16 @@ confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
-updated: "2026-11-29T03:05:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 translation_of: "concepts/human-ai-collaboration"
-source_updated: "2026-11-24T13:05:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-08"
@@ -67,6 +71,7 @@ Důkazy ve znalostní bázi ukazují, že spolupráce člověka s AI je oboustra
 - **Kategorie spoluutváření je v celé mapě nejtenčí.** Napříč 99 záznamy o kreativitě a generování znalostí s LLM přiřazují [[koirala-llm-creativity-knowledge-scoping-2026|Koirala et al. (2026)]] jen **dva** ke spolupráci člověka s AI, a to popisně; kategorie neprokazuje ani převahu, ani škálovatelnost. Jejím obsahem jsou iterativní pracovní postupy, v nichž lidé a systémy generují, vybírají, kontrolují a revidují, plus návrhy na vzájemně propojené „AI vědce“ pod lidským dohledem. Přehled čte tyto návrhy jako odůvodnění dalšího výzkumu, nikoli jako prokázaný přínos, a kontrast se zbytkem mapy je poučný: dominují vědecká kreativita a podpora výzkumu (39), kreativita ve vzdělávání (23) a pedagogické a technologické inovace (23).
 
 To činí ze spolupráce člověka s AI stejně tak *pedagogický* konstrukt jako technický: hodnotu partnerství utváří to, jak učitelé navrhují interakci, jak ji studující regulují a jak systém vyzývá k produktivní angažovanosti, nebo ji odrazuje.
+
 ## Jak se spolupráce člověka s AI objevuje ve výzkumu
 
 - **Důvěra a očekávání:** [[human-ai-collaboration-trust-expectations|Očekávání důvěry]] zkoumají, jak představy studujících o AI určují, zda je spolupráce produktivní, nebo vede k [[cognitive-offloading|nadměrné závislosti]].
@@ -103,6 +108,8 @@ To činí ze spolupráce člověka s AI stejně tak *pedagogický* konstrukt jak
 
 - **Rotace rolí je páko spolupráce nezávislou na AI.** [[zhu-ai-pair-programming-secondary-2026|Zhu et al. (2026)]] zjistili, že rotace rolí řidič–navigátor v párovém programování snižovala kognitivní zátěž a úzkost z programování bez ohledu na to, zda byla přítomna podpora AI, takže část přínosu patří lidskému páru, nikoli nástroji.
 - **Kompetence jako odpovědné delegování.** [[li-human-ai-professional-competence-2026|Li a Torrisi-Steele (2026)]] zavádějí Profesní kompetenci člověka s AI a napříč 560 studujícími a 240 pedagogy zjišťují, že samotné kognitivní delegování ji nepředpovídá (β = −0,041, p = 0,242), zatímco kognitivní vlastnictví a experienční úsudek ano; pedagogové rovněž oddělují delegovatelné provádění od nedelegovatelného ověřování a úsudku.
+
+Jednotkou spolupráce je také trojice, nikoli dyáda. V tomto pojetí systém přispívá dialogicky responzivním obsahem, zatímco epistemická odpovědnost zůstává člověku, a kompetencí, která ji nese, je generativně-hodnoticí uvažování o třetím prvku, jehož příspěvek musí být sám hodnocen ([[conrad-dyad-triad-human-ai-collaboration-2026|Conrad, 2026]]). Pojmenovaným selháním je reciproční delegování, kdy úkol systém navrhne i dokončí a člověku zbývá číst výsledek.
 
 ## Souvislosti
 

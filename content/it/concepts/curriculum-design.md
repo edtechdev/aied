@@ -1,7 +1,7 @@
 ---
 title: Progettazione curricolare
 created: "2026-10-14T22:25:00-04:00"
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-11-29T13:19:19-05:00"
 type: concept
 connected_faqs: [incorporating-ai-literacy]
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role]
@@ -13,10 +13,14 @@ level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
 translation_of: concepts/curriculum-design
-source_updated: "2026-11-28T03:30:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -115,6 +119,8 @@ Una conseguenza a livello curricolare della capacità dei modelli è che la prog
 La struttura, non la formulazione del prompt, è ciò che rende affidabile la redazione assistita dall'IA in produzione: la pipeline Curriculum-as-Code di [[curriculum-as-code-instructional-design-2026|Paiva (2026)]] potava il contesto in modo aggressivo e generava i materiali sezione per sezione attraverso 28 contesti progettuali, cosa che riduceva il tempo di preparazione dell'insegnante da circa otto a due ore per istruzione e non lasciava [[hallucination-risk|allucinazioni]] concettuali o matematiche da catturare per la [[human-in-the-loop-ai|revisione umana]].
 
 [[lee-ai-convergence-curriculum-korean-university-2026|Lee, Ha e Lee (2026)]] hanno censito un intero curricolo anziché campionare corsi, e hanno separato i corsi esplicitamente articolati attorno all'IA (1,5%) dai candidati latenti che presumevano già l'IA (11,7%), una quantificazione del divario di articolazione che gli argomenti di riprogettazione a livello di programma solitamente affermano senza misurarlo.
+
+Un'alternativa co-progettata rivolta alla parte centrale di un percorso di laurea ha prodotto quattro categorie di capacità, costruite da 16 studenti di laurea triennale e magistrale, 11 docenti accademici e sette rappresentanti dell'industria delle tecnologie educative nell'arco di tre workshop. I ricercatori hanno scelto la parola capacità anziché competenze o abilità, non hanno reso obbligatorio nulla, e hanno offerto l'elenco come base per un'ulteriore conversazione anziché come esiti da incorporare ([[bearman-capabilities-studying-with-ai-2026|Bearman, 2026]]).
 
 ## Collegamenti con i concetti correlati
 

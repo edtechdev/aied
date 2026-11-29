@@ -1,7 +1,7 @@
 ---
 title: "MI-írástudás"
 created: "2026-10-15T14:22:00-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 type: concept
 foundations: [academic-integrity, ai-education, ai-literacy, educational-development]
 technology: [generative-ai, llm]
@@ -11,10 +11,14 @@ connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence, faculty-ai-com
 confidence: high
 connected_resources: [education-agent-skills, eduprompts, mglearn, onmicro-ai, playlab, pressing-prompts, student-guide-to-ai, vibes-diy, fpds-apps-and-resources, okstate-ai-oer-case-studies-doers-2026, luddy-ai-teaching-gallery]
 translation_of: "concepts/ai-literacy"
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "*Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-15"
@@ -36,6 +40,7 @@ connected_articles: [age-tiered-ai-literacy-guidebooks-2026, ago-prompt-literacy
 connected_videos: [a-new-ai-literacy]
 connected_podcasts: [ai-literacy-output-versus-system, performance-illusion]
 ---
+
 *Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*
 
 > **MI-írástudás** — a tudás, készségek és kritikai felfogások összessége, amely szükséges ahhoz, hogy megértsük, értékeljük és hatékonyan használjuk az AI [[ai-technologies|technológiáit]] oktatási környezetben. Az MI-írástudás magában foglalja annak alapvető megértését, hogyan működik az AI, az AI-eszközök használatának gyakorlati jártasságát, az AI-kimenetek kritikai [[ai-ed-evaluation|értékelését]], valamint az AI társadalmi következményeinek etikai tudatosságát.
@@ -99,6 +104,8 @@ A tudományágak közötti ellenőrzés még magasabb legyet emeli. [[vega-baudr
 **A dimenziókészlet attól függ, kit tanítanak.** [[feng-ai-literacy-psychological-dimensions-2026|Feng és Carolus (2026)]] 2 642 rekordot szűrt le 58 iskolai oktatási tanulmányra, és egyetlen név alatt három konstruktumot talált: hat dimenziót a tanárok, nyolcat a tanulók, és egy döntésorientált készletet az intézményvezetők számára. Az AI-tudás és -készségek, az etika és a társadalmi következmények, a generatív-AI-kompetencia és egy pszichológiai dimenzió mindháromban közös. A pszichológiai dimenzió kognitív elemekre bomlik — érvelés 20 tanulmányban, [[metacognition|metakogníció]] 8-ban, kognitív felkészültség 7-ben —, valamint nem kognitív elemekre, ahol az attitűdök 16-ban, az [[self-efficacy|önhatékonyság]] 9-ben, a motiváció 9-ben és az érzelmi felkészültség 6-ban szerepel.
 
 Egy friss moderált mediáció mechanizmust ad ehhez a fejlődési állításhoz. [[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan, Fang és Zou]] 421 egyetemistát felmérve azt találta, hogy a [[feedback|visszajelzési]] írástudás hordozta a GenAI-használat és az önbevalláson alapuló kritikus gondolkodás közötti összefüggés 71,98%-át, a közvetlen útvonal pedig a mediátor bevonásával nem szignifikánssá vált. A reflektív gondolkodás moderálta a szerkezetet: magas reflektivitás mellett a hatás szinte teljes egészében a [[feedback-literacy|visszajelzési írástudáson]] keresztül érvényesült, alacsony reflektivitás mellett pedig a használat közvetlenül társult a kritikus gondolkodáshoz — ez az a minta, amelyet egy csak készségekre építő magyarázat tévesen haszonként értelmezne.
+
+A kalibrálásnak van egy második tárgya is: nem csupán az, hogy mennyire bízzunk egy kimenetben, hanem az, hogy mit enged meg a bizonyíték hiánya. Az újdonság-ítélet — „nem találtam korábbi munkát, amely ezt az érvet megfogalmazná; újdonságnak tűnik” — egy keresést, egy összehasonlítást és a nem-detektálásból levont következtetést csomagol egybe, és a három egymástól függetlenül is elbukhat, így ugyanaz a mondat lehet jól kalibrált a keresésre nézve és rosszul kalibrált az állításra nézve ([[bellingham-novelty-assessment-ai-literacy-2026|Bellingham és Alrofiai, 2026]]). Az általuk levezetett fegyelem az állítás kalibrálása — keress többet, vagy állíts kevesebbet —, ami a promptolási készséget azzá az ítéletté alakítja, hogy mit tud alátámasztani a válasz mögötti vizsgálódás.
 
 ## Hogyan fejlődik a MI-írástudás
 

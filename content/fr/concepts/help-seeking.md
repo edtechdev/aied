@@ -1,7 +1,7 @@
 ---
 title: "Recherche d'aide"
 created: "2026-08-06T10:20:04-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [help-seeking, metacognition, scaffolding, self-regulated-learning]
@@ -11,10 +11,14 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/help-seeking
-source_updated: "2026-11-19T09:58:08-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -72,6 +76,8 @@ La **perspective des affordances** explique un mécanisme clé : lorsqu'une inte
 
 Deux indicateurs simples et interprétables — les demandes d'indices prématurées et la lecture superficielle des indices — sont calculables à partir des journaux de tutorat standard et sont associés de manière constante à une réduction des [[learning-gains|gains d'apprentissage]] d'un semestre à l'autre, même après contrôle des [[prior-knowledge|connaissances préalables]]. Cela les rend praticables pour les tableaux de bord de [[learning-analytics|analytique de l'apprentissage]] et de [[visualization|visualisation]], ainsi que pour l'intervention en temps réel, contrairement aux détecteurs complexes de « contournement du système » fondés sur l'apprentissage automatique.([[lak2026-hint-button-unproductive-use|An, 2026]])
 
+Une voie de recherche d'aide peut aussi s'ouvrir entièrement hors du cours. Dans [[lambert-genai-mental-health-support-students-2026|une enquête auprès d'étudiants d'une université britannique]], la raison la plus fréquente invoquée pour utiliser l'IA générative était de recevoir un conseil en cas de détresse émotionnelle, avant les éclairages sur la [[well-being|santé mentale]] et avant l'usage comme thérapeute ou coach personnel — une forme de recherche d'aide que l'enseignant ne voit jamais et ne peut pas étayer. [[lambert-genai-mental-health-support-students-2026|Lambert et ses collègues (2026)]] lisent ce schéma comme une recherche d'aide informelle, concentrée chez les étudiants dont le bien-être est plus faible et chez ceux qui déclarent un handicap. Cela transforme une question de conception en question de devoir de soin : si un outil polyvalent est le lieu où un étudiant confie d'abord sa détresse, le chemin de référence vers un soutien humain doit être visible depuis l'intérieur de cette interaction.
+
 ## Concevoir des systèmes d'IA qui favorisent une recherche d'aide productive
 
 ### Étayer la manière dont les étudiants demandent
@@ -95,6 +101,9 @@ Plutôt que de retirer l'aide, la recherche recommande de repenser la manière d
 - **La disponibilité différée des indices** — exiger un temps d'engagement minimal ou des tentatives de solution avant que les indices (en particulier les indices finals) ne soient accessibles.([[lak2026-hint-button-unproductive-use|An, 2026]])
 - **On grimpe d'autant moins haut dans une échelle d'estompage qu'elle s'élève.** Dans CoMeT, un tuteur qui montait d'un échelon à chaque décision laissée sans réponse et redescendait lorsque l'apprenant la reprenait, seuls 282 des 515 épisodes d'estompage codés suivaient une réponse : le taux de reprise était de 37,0 % après la première demande et de 21,8 % après la troisième ([[adaptive-scaffolding-contingency-comet-tutor-2026|Hou et al. (2026)]]). Retarder l'aide dépend donc d'un apprenant qui continue de répondre à l'invite, et la décroissance mesurée signifie que les échelons supérieurs d'un étayage n'atteignent que peu des étudiants encore bloqués.
 - **Passer du *s'il faut* au *comment*** — la question clé de conception est de savoir comment structurer la délivrance des indices conformément aux principes de lutte productive, et non s'il faut fournir des indices du tout.([[lak2026-hint-button-unproductive-use|An, 2026]])
+- **Un soutien [[meta-analysis-systematic-review|méta-analytique]] à une délivrance contrôlée par l'étudiant.** En regroupant 18 expériences américaines en [[k-12|K-12]], les exemples travaillés (g = 0.324) et les indices à la demande (g = 0.316) étaient significatifs, tandis que les indices juste-à-temps déclenchés automatiquement ne l'étaient pas — bien que les auteurs avertissent que les apprenants les moins autorégulés peuvent exploiter les fonctionnalités à la demande ([[leite-its-k12-meta-analysis-2025|Leite et coll., 2025]]).
+- **La longueur du message est le levier que la recherche sur la délivrance a réellement mesuré.** Dans un cours de programmation en direct, des indices de LLM plus longs prédisaient une moins bonne correction de la soumission suivante, plus de tentatives restantes et une resoumission plus lente, par écart-type de 204,9 caractères sur 14 809 paires étudiant-exercice ([[mihaylova-llm-feedback-live-programming-course-2026|Mihaylova et coll., 2026]]). La [[reading-education|lisibilité]] ne déplaçait presque aucun résultat, si bien que le volume importait plus que la difficulté.
+- **Des indices antérieurs sur la même partie du cours correspondaient à une moindre réussite à l'étape intégrative.** Les étudiants ayant reçu une rétroaction sur les étapes antérieures d'un projet résolvaient leur étape finale dans 95,6 % des cas, contre 98,1 % pour ceux qui n'en avaient pas reçu, soit un coefficient log-odds de −1.096 ([[mihaylova-llm-feedback-live-programming-course-2026|Mihaylova et coll., 2026]]). Les auteurs ne l'interprètent pas comme un préjudice, car les étudiants qui cherchent des indices sont plausiblement ceux qui auraient échoué à cette étape de toute façon, ce qui est une question de [[self-regulated-learning|suivi métacognitif]].
 
 - **Un soutien méta-analytique en faveur d'une délivrance contrôlée par l'étudiant.** En regroupant 18 expériences américaines en K-12, les exemples travaillés (g = 0.324) et les indices à la demande (g = 0.316) étaient significatifs, tandis que les indices automatiques déclenchés juste à temps ne l'étaient pas — les auteurs avertissent toutefois que les apprenants moins autorégulés peuvent exploiter les fonctionnalités à la demande ([[leite-its-k12-meta-analysis-2025|Leite et al., 2025]]).
 
@@ -114,7 +123,7 @@ La recherche d'aide fait partie intégrante de l'[[self-regulated-learning|appre
 
 Les données à l'échelle de la population compliquent le récit de la substitution : parmi 12,191 étudiants PISA 2025 de quatre régions chinoises, un usage plus fréquent de GenAI pour les travaux scolaires allait de pair avec une recherche d'aide académique plus importante (β = 0.169), et non moindre ([[wu-genai-scientific-literacy-china-2026|Wu et al. (2026)]]).
 
-Les journaux mettent la demande sur une horloge et sur l'item. Dans un cours de statique de 215 étudiants, les invites adressées à l'assistant adossé au manuel ChatGPT culminaient le dimanche et le lundi, puis entre 1 h et 3 h du matin, aux heures où les permanences étaient fermées ([[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski, Barry et Dosse, 2026]]). Ce que les étudiants demandent suit la difficulté : dans un cours d'assembleur de troisième cycle, les tentatives avec invite étaient moins susceptibles d'être correctes (OR = 0,35), et les invites métacognitives se concentraient sur les items moyens, où les tentatives avec invite comportaient 3,79 fois plus de chances de succès ([[huang-multi-agent-self-regulated-learning-cs-2026|Huang et al., 2026]]). La difficulté de l'item, plus que la conception des indices, décide si l'aide devient réflexive.
+Les journaux mettent la demande sur une horloge et sur l'item. Dans un cours de statique de 215 étudiants, les invites adressées à l'assistant adossé au manuel ChatGPT culminaient le dimanche et le lundi, puis entre 1 h et 3 h du matin, aux heures où les permanences étaient fermées ([[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski, Barry et Dosse, 2026]]). Ce que les étudiants demandent suit la difficulté : dans un cours d'assembleur de [[graduate-education|troisième cycle]], les tentatives avec invite étaient moins susceptibles d'être correctes (OR = 0,35), et les invites métacognitives se concentraient sur les items moyens, où les tentatives avec invite comportaient 3,79 fois plus de chances de succès ([[huang-multi-agent-self-regulated-learning-cs-2026|Huang et al., 2026]]). La [[item-response-theory|difficulté de l'item]], plus que la conception des indices, décide si l'aide devient réflexive.
 
 ### La recherche d'aide médiée par les grands modèles de langue comme processus en quatre étapes
 
@@ -151,4 +160,6 @@ En [[english-education|rédaction]] entièrement en ligne, la disponibilité de 
 
 La recherche d'aide est généralement étudiée comme une décision — un jugement sur le point de savoir si demander vaut le coût. Une étude PLS-SEM de 2026 portant sur 392 étudiants et éducateurs en ingénierie aux Philippines suggère que, une fois l'[[generative-ai|IA générative]] intégrée, la décision est déjà largement prise : **l'habitude prédisait le déplacement de la recherche d'aide humaine à β = 0,711**, tandis que l'[[technology-acceptance-model|intention comportementale]] la prédisait à β = 0,039, une voie statistiquement indiscernable de zéro. La moitié des utilisateurs de GenAI de cet échantillon (49,6 %) ont déclaré demander moins souvent de l'aide à une personne, et seulement 15,8 % nommaient un humain comme première ressource lorsqu'ils étaient bloqués, contre 30,4 % qui nommaient un outil.
 
-Deux implications en découlent pour la manière dont la recherche d'aide est étayée. Premièrement, les interventions visant les attitudes ou le fait de rendre la demande plus attrayante rivalisent avec une routine déjà automatique — elles doivent viser la routine, non la croyance. Deuxièmement, le seul construit qui *réduisait* le déplacement était la préoccupation d'[[academic-integrity|intégrité académique]] (β = −0,329), ce qui suggère que préserver la consultation humaine passe plus plausiblement par des points de contrôle interpersonnels requis — évaluation par les pairs, soutenance orale, aide supervisée en laboratoire — que par la communication ([[habit-over-intention-genai-help-seeking-engineering-2026|Pao et al., 2026]]).
+Deux implications en découlent pour la manière dont la recherche d'aide est étayée. Premièrement, les interventions visant les attitudes ou le fait de rendre la demande plus attrayante rivalisent avec une routine déjà automatique — elles doivent viser la routine, non la croyance. Deuxièmement, le seul construit qui *réduisait* le déplacement était la préoccupation d'[[academic-integrity|intégrité académique]] (β = −0,329), ce qui suggère que préserver la consultation humaine passe plus plausiblement par des points de contrôle interpersonnels requis — évaluation par les pairs, [[oral-assessment|soutenance orale]], aide supervisée en laboratoire — que par la communication ([[habit-over-intention-genai-help-seeking-engineering-2026|Pao et al., 2026]]).
+
+Cette enquête mesure l'habitude ; les entretiens peuvent dire comment elle se forme. [[traberg-help-becomes-habit-genai-reliance-2026|Traberg et ses collègues (2026)]] décrivent une boucle chez 15 étudiants norvégiens : la friction académique rend l'outil attrayant, une assistance utile répétée abaisse la délibération avant l'usage suivant, et une pratique récurrente assistée par l'IA change ce que représente le travail solitaire. Leurs thèmes — tracer des limites et protéger le soi pensant — montrent des étudiants qui résistent eux-mêmes à la boucle, ce qui place le levier pratique du côté de la disponibilité pendant le travail difficile plutôt que de l'intention.

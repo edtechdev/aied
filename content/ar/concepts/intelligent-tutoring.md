@@ -11,10 +11,14 @@ discipline: [stem education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/intelligent-tutoring
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-25T09:35:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-12"
@@ -27,7 +31,7 @@ ai_assist:
     role: translation
     date: "2026-11-22"
     agent: hermes-agent
-updated: "2026-11-22T16:05:00-05:00"
+updated: "2026-11-29T12:46:38-05:00"
 connected_concepts: [scaffolding, adaptive-learning, cognitive-diagnosis, llm, student-modeling, knowledge-tracing, feedback, ai-feedback-quality, socratic-method, personalized-learning, self-regulated-learning, generative-ai, ai-education, metacognition, pedagogical-safety, privacy, educational-policy-ai, guardrails, k-12, speech-and-voice-technologies]
 connected_articles: [tararina-its-educational-achievement-systematic-review-2026, rai-calibrating-tutor-initiation-2026, rotter-access-timing-scaffolding-2026, west-spark-support-clarity-asynchronous-2026, owston-ai-tutor-pro-pedagogy-privacy-trust-2026, leite-its-k12-meta-analysis-2025, learnlm-eedi-expanded-rct-2026, cen-sonkar-muse-llm-tutors-multi-solution-2026, ai-proof-learning-cognitive-offloading-2026, tutor-case-bench-challenging-behaviors-2026, visual-access-proactive-ai-tutoring-handwritten-math-2026, rho-disengaged-conversational-behaviors-2026, kestin-ai-tutoring-outperforms-active-learning-rct-2025, ai-standardized-patient-scaffolding-medical-2026, ko-hughes-vsd-student-centered-its-2026, prompt-engineering-personalization-ai-teaching-assistant-2026, deceptive-overgeneralization-adaptive-learning-2026, turano-ai-tutoring-not-a-monolith-2026, real-time-ai-feedback-technical-skills-2026, mishra-control-vs-agency-history-2025, making-ai-tutoring-productive-mastery-math-2026, one-click-away-khanmigo-two-year-school-experiment-2026, yasir-llm-tutoring-agents-2026, instructor-designed-ai-tutors-foreign-language-sdt-2026, measuring-llm-tutors-teach-vs-solve, ai-tutoring-quality-k12-methodologies-2026, zhang-tutormoments-2026, graph-its-adaptive-algorithms-2026, adaptive-scaffolding-cognitive-engagement-its, stanford-evidence-base-ai-k12-2026, hazra-safetutors-pedagogical-safety-2026, kar-mathbuddy-affective-math-tutoring-2025, virtual-tutoring-computer-assisted-learning-takeup-2026, learnlm-improving-gemini-learning, teachlm-post-training-llms-education, pradeesh-outcome-knowledge-tracing-affinity-2026, reddig-maclellan-personalized-feedback-llm-2026, schuetze-knowledge-tracing-forgetting-2026, riedmann-reinforcement-learning-education-review-2026, yin-arthur-ai-teaching-assistant-engineering-econ-2026, ai-tutoring-micro-rct-gcse-science-2026, misconception-acquisition-dynamics-llms-2026, studentbench-ai-human-tutoring-gre-2026, guardrails-ai-teaching-assistants-programming-2026, liu-course-integrated-ai-tutoring-rct-2026, guided-ai-tutor-impasse-resolution-2026, lyu-data-driven-redesign-tutoring-2026, regulatutor-long-term-personalized-tutoring-2026, alam-goblins-math-platform-2026, llm-tutors-process-synthesis-2026, worden-foundationalassist-knowledge-tracing-dataset-2026, multi-sourced-ai-tutor-non-native-english-2026, wu-hybrid-human-ai-tutoring-architecture-2026, gnadlinger-educator-perspectives-its-design-2026, asher-llm-tutoring-scaffolded-error-correction-2026, muttineni-llm-tutor-cross-session-leakage-2026]
 ---
@@ -62,6 +66,8 @@ connected_articles: [tararina-its-educational-achievement-systematic-review-2026
 ## أنظمة ITS مقابل التدريس المبني على نماذج اللغة الكبيرة
 
 خلق ظهور [[llm|نماذج اللغة الكبيرة]] توترًا مثمرًا في مجال التدريس. فأنظمة التدريس الذكية (ITS) التقليدية تقدّم الدقة والشفافية — تعرف بالضبط لماذا اتخذ النظام قرارًا معينًا — لكنها تفتقر إلى المرونة. ويقدّم مدرسو نماذج اللغة الكبيرة حوارًا طبيعيًا ومعرفة واسعة لكنهم قد يهلوسون أو يسندون أكثر من اللازم أو يتجاوزون التعلّم كليًا. ويستكشف [[research-methods-aied|البحث]] الحديث بشكل متزايد **مناهج هجينة** تجمع مكونات أنظمة ITS المنظمة بمرونة نماذج اللغة الكبيرة. ويُظهر [[reddig-maclellan-personalized-feedback-llm-2026|Reddig وArora وMacLellan (2025)]] ذلك ملموسًا في نظام ITS Apprentice Tutor College Algebra: إن تزويد GPT-4 ببنية واجهة المدرس وتقديرات مهارة [[knowledge-tracing|تتبع المعرفة]] البايزي داخل الأمر رفع تشخيص الأخطاء المنطقية من 40% إلى 81% في التحليل (وتمييز الأخطاء كليًا إلى 87.8%) وأنتج نحو 66% تلميحات موجّهة بالأخطاء — دليل مباشر على أن تضمين نموذج لغة كبيرة في إطار منظم لأنظمة ITS يؤسس التوليد ويكبح التشخيصات المهلوسة ويُخرج تغذية راجعة تصحيحية واعية بالسياق، مع بقاء نحو ثلث التلميحات عامة أو غير صحيحة أو كاشفة للإجابة أكثر من اللازم.
+
+وتُعايَر الضوابط عادةً على الوحدة الخطأ. ويُظهر [[muttineni-llm-tutor-cross-session-leakage-2026|Muttineni et al. (2026)]] أن الفحوص على مستوى الدور وعلى مستوى الجلسة تُسرّب جميعها حلًّا نموذجيًا إلى نسخة تدريب معاد ترقيمها، لأن أيًّا من قيم المسألة المُسنَدة لا يظهر فيها؛ وأما المطابقة على بنية الحل النمطية في الرد، لكل متعلّم وعبر الجلسات، فقد خفّضت ذلك التسريب بنسبة 86% و82% بينما بقي الإتمام الصادق عند 98%.
 
 تدريب البيداغوجيا على النموذج مسار متميز عن هندسة الأوامر له: مزج LearnLM بيانات بيداغوجية في [[llm-training-and-fine-tuning|التدريب اللاحق]] لـ Gemini، وفضله خبراء التعليم على GPT-4o (+31%) وعلى Claude 3.5 Sonnet (+11%) وعلى Gemini 1.5 Pro الأساسي (+13%)، وبأن المكاسب تصمد أمام إصدارات النموذج الأساسي المستقبلية — لكونه مُدرَّبًا مشاركةً لا مضبوطًا بعد التدريب ([[learnlm-improving-gemini-learning|فريق LearnLM (2025)]]).
 

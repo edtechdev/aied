@@ -1,7 +1,7 @@
 ---
 title: Istruzione speciale
 created: "2026-10-14T22:10:00-04:00"
-updated: "2026-11-08T14:18:00-05:00"
+updated: "2026-11-29T13:26:08-05:00"
 connected_resources: [teacherserver]
 type: concept
 foundations: [ai-education]
@@ -10,10 +10,14 @@ connected_faqs: [ai-disabled-neurodivergent-learners]
 level: [special education, k 12, higher ed]
 confidence: high
 translation_of: concepts/special-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-27T09:55:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -52,6 +56,8 @@ L'istruzione speciale è un dominio in cui la capacità dell'IA di personalizzar
 
 **L'IA per la dislessia attraverso rilevamento, supporto e apprendimento personalizzato.** Una revisione sistematica interdisciplinare del 2026 [[meta-analysis-systematic-review|(revisione sistematica)]] (Dabaghi, D'Urso & Sciarrone, guidata dal PRISMA, 2018–2024, n=72) mappa come l'IA supporta gli studenti con dislessia nell'istruzione, rilevando che l'IA è usata per il rilevamento, il supporto assistivo e l'apprendimento personalizzato — ma con questi filoni che evolvono in parallelo anziché in integrazione, spinti più dall'opportunità tecnologica che da una teoria educativa consolidata. Gli strumenti di aiuto all'istruzione basati su ML ricadono in cinque aree (applicazioni specifiche, impegno, personalizzazione, raccomandazione, supporto generico) eppure enfatizzano la performance tecnica e l'accuratezza della classificazione, trascurando la validità ecologica e l'impiego pratico in classe. La ricerca sul rilevamento (EEG, eye-tracking, modelli ML) privilegia l'intervento precoce e mostra una promessa diagnostica, ma spesso richiede apparecchiature specializzate e ambienti controllati, limitando la scalabilità e l'accessibilità nei contesti scolastici tipici. Le sfide aperte includono la limitata validazione sperimentale, la scalabilità, le preoccupazioni di [[ethics|etica]]/privacy sui dati sensibili degli studenti, il limitato supporto e formazione per gli insegnanti, e le barriere linguistiche e culturali (la maggior parte della ricerca si rivolge a popolazioni anglofone).
 
+**Una mappa di sessant'anni del campo.** Un'analisi bibliometrica di 977 pubblicazioni indicizzate in Scopus dal 1964 al 2024 ha rilevato una produzione in accelerazione netta dopo il 2010, concentrata negli Stati Uniti (12,4%) e in Cina (9,0%), con cluster orientati alla tecnologia più densi di quelli incentrati sulla pedagogia ([[nzeyimana-ai-special-education-bibliometric-2026|Nzeyimana e Hussein, 2026]]).
+
 **Offloading cognitivo per studenti con disturbi dell'apprendimento (SWLDs).** [[seung-basham-cognitive-offloading-swld-2026|Seung & Basham (2026)]], una revisione concettuale in una serie speciale di *Learning Disability Quarterly* sull'IA per studenti con LD, reinquadrano l'uso dell'[[generative-ai|IA generativa]] per gli SWLD attraverso la lente del [[cognitive-offloading|offloading cognitivo]]. Sostengono che l'IA generativa può essere un **aiuto compensativo o una scorciatoia** a seconda di come le decisioni di offloading interagiscono con i profili cognitivi e [[motivation|motivazionali]] degli SWLD (sfide nelle funzioni esecutive e nella memoria di lavoro, carico cognitivo accresciuto, obiettivi di performance che evitano lo sforzo, minore autoefficacia accademica e aspettative gonfiate verso l'IA generativa) e con la progettazione didattica. Per lettura e scrittura, l'IA generativa può sostenere l'accesso con uno scaffold (adeguamento del livello del testo, sintesi, output [[multimodal|AI multimodale]], pianificazione, stesura, feedback di revisione) preservando al tempo stesso l'[[student-engagement|impegno]] di ordine superiore — ma un offloading eccessivo rischia di bypassare i processi di comprensione, pianificazione e monitoraggio che sono già fragili per questi apprendenti, favorendo la "pigrizia [[metacognition|metacognitiva]]" e aggravando le difficoltà di alfabetizzazione tra i domini. L'articolo posiziona le **[[guardrails|protezioni didattiche]]** come fattore moderante chiave e raccomanda di [[teacher-role|insegnare]] l'offloading strategico, costruire l'[[ai-literacy|alfabetizzazione sull'IA]] per calibrare la fiducia negli strumenti, sequenziare le esperienze di padronanza per costruire l'[[self-efficacy|autoefficacia]], e allineare compiti e valutazione agli obiettivi IEP che privilegiano lo sviluppo delle competenze sulla sostituzione. Questo estende la copertura dell'istruzione speciale nella knowledge base alla dimensione di equità dell'offloading: lo stesso strumento che abbassa le barriere all'accesso può, se non sorvegliato, sostituirsi alla pratica di cui gli SWLD hanno più bisogno.
 **I contenuti di intervento generati dall'IA necessitano di controlli prima della generazione, non solo di revisione.** [[adapted-stories-social-story-intervention-2026|Enkhjargal et al. (2026)]] hanno rilevato che i professionisti hanno valutato lo strumento Social Story co-progettato altamente usabile (SUS 86,8) eppure ne hanno definito le immagini genericamente occidentali e il suo tracciatore di comportamenti disallineato dal giudizio clinico legato agli obiettivi — vincoli che avrebbero impostato prima della generazione.
 
@@ -66,6 +72,8 @@ L'istruzione speciale è un dominio in cui la capacità dell'IA di personalizzar
 - **Usare l'IA per ridurre (non allargare) i divari di performance.** I [[adhd-video-segmentation-computing-education|video segmentati dall'IA]] hanno eliminato il divario di performance nell'ADHD — impiegate l'IA adattiva dove l'evidenza mostra che equalizza gli esiti, non dove si limita ad automatizzare.
 - **Centrare il design incarnato guidato dalla disabilità.** La ricerca sui [[embodied-string-learning-blindness-low-vision-musicians|musicisti ciechi/ipovedenti]] mostra che le strategie non visive guidate dalla disabilità superano le interfacce visive predefinite — costruite e adattate l'IA con le competenze degli studenti disabili.
 - **Guardarsi dall'emarginazione epistemica.** Le [[genai-minoritized-knowledges-disability|prospettive critiche]] avvertono che i dati di addestramento occidentocentrici possono emarginare la conoscenza centrata sulla disabilità — verificate contenuti e strumenti di IA per la giustizia epistemica insieme all'[[equity-in-ai-education|equità]].
+
+[[randolph-ai-special-education-replication-2026|Randolph et al. (2026)]] hanno ripetuto lo studio sull'IA per gli obiettivi IEP e hanno rilevato che il vantaggio medio non sopravviveva a un modello entro i partecipanti, con uno scarso accordo tra le valutazioni di ChatGPT e quelle umane, il che mette in guardia dal trattare gli obiettivi redatti dall'IA come equivalenti a quelli scritti da una persona.
 
 ## Idee sbagliate comuni
 

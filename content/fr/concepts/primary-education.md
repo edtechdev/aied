@@ -1,17 +1,21 @@
 ---
 title: "Enseignement primaire"
 created: "2026-11-15T11:52:55-05:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 pedagogy: [scaffolding, game-based-learning, self-regulated-learning, social-emotional-learning]
 technology: [adaptive-learning, intelligent-tutoring, conversational-ai, generative-ai]
 level: [primary education, k 12]
 confidence: medium
 translation_of: concepts/primary-education
-source_updated: "2026-11-22T14:15:40-05:00"
+source_updated: "2026-11-29T08:30:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-15"
@@ -118,6 +122,7 @@ Une carte systématique de la recherche en sciences à l'élémentaire arrive au
 - **Décider où vivent les données avant de choisir le modèle.** Un petit [[llm|modèle de langue]] de 1 à 13 milliards de paramètres hébergé par l'école, joignable seulement sur le réseau scolaire avec trafic sortant interdit, échange de la profondeur de raisonnement contre une confidentialité architecturale. Le test est de savoir si les responsables peuvent expliquer et contrôler ce qu'il advient des données des enfants ([[zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026|Zulfiqar et Iqbal, 2026]]).
 
 - **Traiter les compétences, non l'accès, comme le levier d'[[equity-in-ai-education|équité]].** Chez 4,497 élèves de 6e année aux Pays-Bas, la littératie numérique plutôt que l'intensité de l'usage de l'IA médiatisait le lien entre l'origine et les [[learning-gains|résultats]] ([[ai-divide-ses-personality-primary-education-2026|Wang et al., 2026]]).
+- Huit enseignants du primaire en Corée du Sud, peu formés en informatique, se sont réunis toutes les deux semaines pendant six mois et sont passés de la sélection d'outils à la construction de leurs propres générateurs de quiz, applications de collecte de données et partenaires de conversation ([[noh-curators-creators-vibe-coding-cop-2026|Noh, 2026]]). Ils décrivaient les formations technologiques ponctuelles comme quelque chose vers quoi ils ne revenaient pas ensuite, et attribuaient ce changement à de petites expériences réussies et à un lieu permanent où apporter un travail inachevé.
 
 ## Connexions
 

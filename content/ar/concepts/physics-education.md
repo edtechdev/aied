@@ -10,11 +10,15 @@ audience: [learners, instructors]
 level: [higher ed]
 confidence: high
 translation_of: concepts/physics-education
-source_updated: "2026-11-23T10:40:00-05:00"
-updated: "2026-11-23T13:15:00-05:00"
+source_updated: "2026-11-24T10:35:00-05:00"
+updated: "2026-11-29T12:46:38-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-12"
@@ -35,6 +39,7 @@ connected_concepts: [stem-education, socratic-method, intelligent-tutoring, comp
 connected_articles: [beznosko-local-ai-rag-physics-oer-2026, high-school-genai-acceptance-tam-physics-2026, genai-video-engineering-physics-workflow-2026, wang-teacher-student-centered-agents-physics-2026, omniphys-multimodal-physics-benchmark-2026, benzion-ai-physics-simulations-virtual-lab, hashmi-socratic-physics-chatbot-2025, socratic-ai-physics-tutor-taxonomy-2026, fouad-bentley-trust-utility-gap-physics-2026, becker-chatgpt-typology-physics-2026, llm-computational-thinking-physics-2026, ai-scoring-language-bias-physics, multiagent-classroom-dual-process-physics-teachers-2026, physics-chatbot-epistemological-beliefs-2026, ai-generated-smartphone-circular-motion-lab-2026, genai-ar-physics-simulation-prompt-2026, embodied-inquiry-ai-facilitator-physics-2026, probing-ai-generated-physics-solutions-2026, genai-assisted-problem-posing-physics-2026, airis-cognitively-activated-ai-physics-2026, ai-grading-handwritten-physics-2026, zammel-mllm-kinematics-graph-grading-2026, ai-particle-physics-education-redesign-2026, mechanics-cognitive-diagnostic-physics-2026, physics-students-llm-perceptions-instruction-2026, ai-assisted-physics-lab-report-assessment-2026, physicsmate-bengali-secondary-physics-benchmark-2026, ai-university-physics-education-review-2026, structured-genai-training-physics-problem-solving-rct-2026, kestin-ai-tutoring-outperforms-active-learning-rct-2025, wang-genai-metacognitive-prompting-preconceptions-2026, nauryzbayeva-ai-physics-education-future-engineers-2026, liang-quantum-education-textbooks-2026, hirschenberger-lecture-board-readability-2026, hahn-ai-worked-examples-physics-undergraduate-2026]
 connected_resources: [teacher-dev]
 ---
+
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
 
 > **تعليم الفيزياء** — دراسة كيف يتعلم الطلاب الفيزياء وكيف يُدرّسونها بفعالية أكبر، ممتداً من تدريس [[intelligent-tutoring|السقراطي بالذكاء الاصطناعي]] وتقويم [[computational-thinking|التفكير الحاسوبي]] إلى [[trust|ثقة الطلاب]] وأنماط تبنّيهم للذكاء الاصطناعي وصلاحية التصحيح الآلي وإعداد المدرّسين. وتتميز مقالات تعليم الفيزياء في قاعدة المعارف بخصوصيتها المجالية: إذ تستكشف كيف تتفاعل أدوات الذكاء الاصطناعي مع المطالب المعرفية الفريدة للاستدلال الفيزيائي — التفكير البصري-المكاني، والنمذجة الرياضية، والتفكير في الأنظمة المجرّدة، و[[problem-solving|حل المشكلات]] متعدد الخطوات.
@@ -63,6 +68,8 @@ connected_resources: [teacher-dev]
 **الاستخدام المنظّم، لا مجرد التبنّي.** تصف دراسات التبنّي أعلاه من يستخدم الذكاء الاصطناعي وإلى أي حد يثق به. وثمّة خط بحثي منفصل يسأل عمّا ينبغي أن يفعله التصميم التعليمي بهذا الاستخدام، وقد كانت الأدلة المتعددة المؤسسات عليه شحيحة. أجرى **[[paul-pair-framework-genai-active-learning-physics-2026|Paul et al. (2026)]]** بروتوكول التكرار بالذكاء الاصطناعي في الفيزياء ذا الخطوات الأربع في 11 شعبة جبر وحساب تفاضلي في أربع مؤسسات: تحديد مسألة صعبة، والحصول على شرح وحل من الذكاء الاصطناعي، وطلب مسائل تدريب مشابهة، ثم حلّها باستقلال قبل التحقق.
 
 كانت التصورات متسقة عبر الحُرُم الجامعية. فمن بين 358 طالبًا مسجّلًا، شمل المسح 235 منهم (65.6%)؛ ونسب 90.9% تحسّنًا في الفهم المفاهيمي، ورأى 97.7% أن التدريب المكرَّر مفيد؛ وبلغ متوسط الثقة بعد المشاركة 7.18 على مقياس من 1–10، بمتوسطات مؤسسية تراوحت من 6.86 إلى 7.52؛ وظلّ الموضوع [[qualitative-research|النوعي]] المهيمن بين 60.6% و67.6% في كل موقع. وارتبطت الثقة بهاتين المنفعتين من البروتوكول (r_s = 0.37 و0.35) لا بتواتر استخدام الذكاء الاصطناعي (r_s = 0.02) — وهو المتغيّر الذي تقيسه أدبيات التبنّي عادةً.
+
+**الإلقاء الحواري يضيف سهولة الاستخدام لا التعلّم إلى الأمثلة المحلولة.** حسّن مثالٌ محلول مُقدَّم عبر روبوت محادثة سهولةَ الاستخدام (d = 0.88) مقارنةً بنصّ محاضرة، لكنه لم يختلف عن مثال محلول ساكن مطابق في مكاسب اختبار المفاهيم عبر تسع مجموعات تدريب عشوائية عنقودية في الكهرومغناطيسية، وظلّ المثال الساكن متقدّمًا في المتابعة بعد أربعة أسابيع ([[hahn-ai-worked-examples-physics-undergraduate-2026|Hahn et al. (2026)]]).
 
 **تتبع المعتقدات المعرفية تفضيل سلوك روبوت المحادثة.** في مساق حساب تفاضلي كبير، فضّل 52% من الطلاب روبوت محادثة يبدأ باستقصاء موجّه ويجيب فقط عند الطلب، وسجّلوا درجات أعلى في مجموع EBAPS (p = 0.029) — فروق لم تنجُ من تصحيح Bonferroni، مما يجعل الارتباط إيحائياً لا قاطعاً ([[physics-chatbot-epistemological-beliefs-2026|Sirnoorkar وMamidpalliwar (2026)]]).
 

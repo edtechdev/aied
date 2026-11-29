@@ -1,7 +1,7 @@
 ---
 title: Evaluación oral
 created: "2026-09-28T21:03:34-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale]
 type: concept
 foundations: [academic-integrity, critical-thinking]
@@ -14,10 +14,14 @@ level: [higher ed]
 confidence: medium
 connected_resources: [code-viva]
 translation_of: concepts/oral-assessment
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-13"
@@ -71,11 +75,15 @@ Los formatos de esta literatura abarcan una amplia gama de automatización y sin
 
 **La IA como andamiaje logístico para orales en directo, supervisados por personas.** Una tercera modalidad mantiene al docente como examinador y usa la IA para hacer viable el ensayo por parejas. En los cursos de estadística empresarial de [[onodipe-enhance-not-replace-ai-classroom-2026|Onodipe et al. (2025)]], los orales individuales en directo por Zoom no alcanzaban a todo el estudiantado dentro del límite de tiempo, así que el estudiantado trabajó en parejas en salas de trabajo con un prompt estructurado de ChatGPT que cubría el tipo de preguntas que haría el examen, mientras el docente rotaba por las salas para sondear el razonamiento. El artículo informa de la logística y de la reducción de la carga docente, pero no de ninguna comparación de resultados, así que es un diseño para probar y no evidencia de que el ensayo mediado por IA preserve aquello que certifica un oral. Su interés es que ataca la restricción de programación y de horas de contacto que nombra Fenton sin automatizar ni la administración ni la puntuación.
 
+Un formato de ensayo pertenece a este inventario: en AIView, 31 estudiantes de informática intentaron una sesión de entrevista técnica de 30 minutos con un examinador multiagente que formulaba sus preguntas en voz alta y transcribía sus respuestas, y después puntuó el intento con una rúbrica. Entre los 14 con experiencia previa en entrevistas, la ansiedad durante la práctica fue menor que la ansiedad recordada de sus entrevistas (M = 2,26 frente a M = 4,10, d = 1,98) mientras que el esfuerzo mental se mantuvo en 2,90, de modo que el formato eliminó la amenaza y no el trabajo ([[fernando-multi-agent-scaffolding-articulation-gap-2026|Fernando, 2026]]).
+
 **La evidencia oral como defensa y no como examen.** [[tool-invariant-framework-agentic-ai|Un marco de evaluación invariable respecto a la herramienta]] combina pruebas en clase sin IA con defensas orales de diez minutos de trabajos asistidos por IA a los que se han quitado los comentarios, puntuadas por comprensión del código, entendimiento del método, terminología, interpretación y verificación, con la verificación exigida para aprobar independientemente del total. El diseño se argumenta más que se valida; la propia aritmética del artículo para quince estudiantes son dos horas y media de contacto por tarea y unas veintiocho horas de contacto por semestre repartidas en once tareas defendidas.
 
 **Sondeo por muestreo, no cobertura total.** Deng (2026) propone examinar cara a cara una selección aleatoria del propio trabajo entregado por el estudiantado, bajo cuatro condiciones de credibilidad: más de un examinador, sesiones grabadas y auditables, una vía de apelación y un consultor que no sea el certificador ([[deng-certification-consultation-university-teaching-2026|Deng, 2026]]). El diseño se argumenta y no se pone a prueba, pero resuelve el muro de las horas de contacto mediante el muestreo en lugar de examinar todo.
 
 El formato de interacción decide qué puede certificar una tarea de habla mediada por IA. Las tareas de diálogo del Duolingo English Test, 713 de ellas en el piloto, exigían seleccionar respuestas y no conversar de forma reactiva, lo que según quienes revisaron el examen desalinea las exigencias cognitivas de la tarea con el constructo que el test afirma medir ([[ai-second-language-listening-speaking-assessment-2025|Goh y Aryadoust (2025)]]).
+
+El coste de preparación que hace escasas las vivas no es fijo. Un estudio de ciencia del diseño generó diez preguntas por estudiante a partir de la propia entrega de cada uno, secuenciadas según el nivel de Bloom y revisadas por el docente antes de aplicarlas, sobre una base de 83 registros y un piloto de 15 estudiantes ([[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam et al., 2026]]). Lo que muestra el piloto es la viabilidad: el docente editó las preguntas antes de usarlas y el estudio no informa de ninguna valoración independiente de su calidad, así que el coste de redacción baja mientras la calidad de la evaluación queda sin probar.
 
 ## Ansiedad, sesgo y a quién perjudica el formato
 

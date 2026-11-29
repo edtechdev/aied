@@ -8,12 +8,16 @@ level: [higher ed, k 12]
 confidence: medium
 connected_concepts: [self-directed-learning, adult-learning, professional-training, personalized-learning, adaptive-learning, self-regulated-learning, metacognition, equity-in-ai-education, higher-ed, educational-development, scaffolding, intelligent-tutoring, cognitive-offloading]
 connected_articles: [ai-adult-learning-guidelines-dis2026, ai-guided-learning-audiovideo-2026, learnity-graphs-lifelong-learning-framework-2026, andragogy-cognitive-delegation-genai-2026, ai-lifelong-learning-policy, community-centered-ai-education-adults, cognitive-commons-ai-expertise-regeneration, kim-ai-andragogy-2026]
-updated: "2026-11-24T15:51:30-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/lifelong-learning"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-24"
@@ -35,6 +39,8 @@ ai_assist:
 ## Pendahuluan
 
 Pembelajaran sepanjang hayat merujuk pada pendidikan berkelanjutan sepanjang hidup, yaitu peningkatan keterampilan, pelatihan ulang, [[educational-development|pengembangan profesional]], dan pembelajaran informal di luar gelar formal. AI semakin sentral di sini, baik sebagai alat pendukung pembelajar dewasa maupun sebagai kekuatan yang mengubah keterampilan yang harus terus diperbarui orang dewasa.
+
+Apakah orang dewasa mempertahankan apa yang mereka pelajari adalah pertanyaan [[deskilling|penurunan keterampilan]] yang diajukan sepanjang karier.
 
 ## Bagaimana pembelajaran sepanjang hayat muncul dalam penelitian
 

@@ -1,7 +1,7 @@
 ---
 title: "समापक मूल्यांकन"
 created: "2026-08-19T17:30:00-04:00"
-updated: "2026-11-20T18:49:23-05:00"
+updated: "2026-11-29T13:13:17-05:00"
 type: concept
 foundations: [academic-integrity]
 assessment: [assessment, authentic-assessment, summative-assessment, educational-measurement]
@@ -10,10 +10,14 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/summative-assessment
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T11:45:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -25,6 +29,7 @@ ai_assist:
 connected_concepts: [remote-proctoring, assessment, formative-assessment, authentic-assessment, automated-assessment, assessment-validity, academic-integrity, ai-ed-evaluation, higher-ed, k-12]
 connected_articles: [llm-grading-assistants-public-health-2026, academic-dishonesty-automated-proctoring-ai-2026, automated-online-exam-proctoring-decade-review-2026, fenton-oral-exams-ai-authentic-assessment-2025, stromberg-generative-ai-learning-penalty-secondary-2026, chirikov-ai-grade-inflation-2026, generative-ai-reduced-study-time-math, generative-ai-guardrails-harm-learning, assessing-quality-ai-generated-exams-field-2025, llms-do-not-grade-essays-like-humans-2026, llm-automated-assessment-student-self-explanations, cong-confidence-asag-2026, psyscore-essay-scoring-zpd-feedback, socratic-tests-conversational-assessment, code-review-genai-cs1, responsible-assessment-ai-era-stanford-2026, test-driven-ai-assisted-learning, genai-oop-programming-assessments-2026, brcic-effortless-trap-productive-struggle-2026, ai-vs-human-assessment-efl-tpck-2026, roe-assessment-twins-2026, ai-grading-handwritten-physics-2026, mesny-innovative-assessment-grading-management-2026, cvengros-grading-handwritten-chemistry-ai-2026, vogt-ai-mcq-recognition-medical-assessment-2026]
 ---
+
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
 
 > **समापक मूल्यांकन** — एक इकाई, पाठ्यक्रम या कार्यक्रम के अंत में यह मूल्यांकन करने और प्रमाणित करने के लिए प्रयुक्त मूल्यांकन कि एक शिक्षार्थी ने क्या सीखा है, इसके विपरीत [[formative-assessment|निर्माणात्मक मूल्यांकन]] जो अध्यापन के दौरान सीखने का समर्थन करता है। समापक मूल्यांकन सामान्यतः उच्च-दांव वाली परीक्षाओं के रूप में होता है — लिखित, मौखिक, प्रॉक्टर्ड, या बंद-पुस्तक — जो ग्रेड निर्धारित करती हैं, प्रगति को गेट करती हैं और दक्षता प्रमाणित करती हैं। एआई युग में, समापक मूल्यांकन [[academic-integrity|शैक्षणिक ईमानदारी]] और वैधता पर एक केंद्रीय संघर्षस्थल बन गया है: [[generative-ai|जनरेटिव एआई]] गैर-प्रॉक्टर्ड या घर-पर-करने वाले कार्यों में प्रदर्शन को बढ़ा-चढ़ाकर प्रस्तुत कर सकती है, जिससे समापक प्रारूप की पसंद — और वह एआई-प्रतिस्थापन का प्रतिरोध कैसे करती है — एक महत्वपूर्ण डिज़ाइन निर्णय बन जाती है।
@@ -45,7 +50,7 @@ connected_articles: [llm-grading-assistants-public-health-2026, academic-dishone
 
 ज्ञान आधार का शोध दर्ज करता है कि जनरेटिव एआई ने समापक-मूल्यांकन परिदृश्य को दो दिशाओं में मौलिक रूप से फिर से आकार दिया है: एआई का उपयोग बड़े पैमाने पर परीक्षाओं को **स्कोर** करने के लिए होता है, और छात्र अपनी ही सीखने के परीक्षा-आधारित माप को **चकमा** देने के लिए एआई का उपयोग कर सकते हैं।
 
-- **स्कोरर के रूप में एआई।** समापक मूल्यांकन परीक्षाओं, निबंधों और संक्षिप्त उत्तरों के [[automated-assessment|स्वचालित स्कोरिंग]] पर तेज़ी से निर्भर होता जा रहा है। [[llms-do-not-grade-essays-like-humans-2026|एलएलएम निबंध ग्रेडिंग पर शोध]] पाता है कि [[llm|एलएलएम]] निबंधों को मनुष्यों की तरह ग्रेड नहीं करते, जिससे उच्च-दांव वाली स्वचालित स्कोरिंग के लिए वैधता और निष्पक्षता प्रश्न उठते हैं। [[llm-automated-assessment-student-self-explanations|एलएलएम छात्र स्व-स्पष्टीकरण का मूल्यांकन]] और [[cong-confidence-asag-2026|स्वचालित संक्षिप्त-उत्तर ग्रेडिंग]] समापक संदर्भों में एलएलएम स्कोरिंग की विश्वसनीयता की खोज करती हैं, जबकि [[psyscore-essay-scoring-zpd-feedback|मान्यतात्मक रूप से सजग ढाँचे]] स्वचालित स्कोरिंग को भरोसेमंद और अनुकूली बनाए रखना चाहते हैं। एक 296-छात्र वाली हस्तलिखित सामान्य-[[chemistry-education|रसायन]] परीक्षा दर्शाती है कि चयनित निरीक्षण क्यों आवश्यक है: एक [[multimodal|मल्टीमोडल]] एलएलएम की कुल-स्कोर सहमति टीए ग्रेडिंग के साथ उच्च थी (R² = 0.91) फिर भी आइटम-स्तरीय विश्वसनीयता प्रारूप के अनुसार तीखी भिन्नता दिखाती थी, और असत्य धनात्मक (एआई वास्तव में गलत उत्तरों को श्रेय देते हुए) अक्सर अनदेखे रहते हैं क्योंकि छात्र उन्हें शायद ही चुनौती देते हैं — इसलिए उच्च-दांव उपयोग के लिए एक समान "सब कुछ ग्रेड करो" एआई स्कोरर बिना मनुष्यों तक विश्वास-आधारित डिफरल के बचाव योग्य नहीं है ([[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros and Kortemeyer, 2026]])।
+- **स्कोरर के रूप में एआई।** समापक मूल्यांकन परीक्षाओं, निबंधों और संक्षिप्त उत्तरों के [[automated-assessment|स्वचालित स्कोरिंग]] पर तेज़ी से निर्भर होता जा रहा है। [[llms-do-not-grade-essays-like-humans-2026|एलएलएम निबंध ग्रेडिंग पर शोध]] पाता है कि [[llm|एलएलएम]] निबंधों को मनुष्यों की तरह ग्रेड नहीं करते, जिससे उच्च-दांव वाली स्वचालित स्कोरिंग के लिए वैधता और निष्पक्षता प्रश्न उठते हैं। [[llm-automated-assessment-student-self-explanations|एलएलएम छात्र स्व-स्पष्टीकरण का मूल्यांकन]] और [[cong-confidence-asag-2026|स्वचालित संक्षिप्त-उत्तर ग्रेडिंग]] समापक संदर्भों में एलएलएम स्कोरिंग की विश्वसनीयता की खोज करती हैं, जबकि [[psyscore-essay-scoring-zpd-feedback|मान्यतात्मक रूप से सजग ढाँचे]] स्वचालित स्कोरिंग को भरोसेमंद और अनुकूली बनाए रखना चाहते हैं। एक 296-छात्र वाली हस्तलिखित सामान्य-[[chemistry-education|रसायन]] परीक्षा दर्शाती है कि चयनित निरीक्षण क्यों आवश्यक है: एक [[multimodal|मल्टीमोडल]] एलएलएम की कुल-स्कोर सहमति टीए ग्रेडिंग के साथ उच्च थी (R² = 0.91) फिर भी आइटम-स्तरीय विश्वसनीयता प्रारूप के अनुसार तीखी भिन्नता दिखाती थी, और असत्य धनात्मक (एआई वास्तव में गलत उत्तरों को श्रेय देते हुए) अक्सर अनदेखे रहते हैं क्योंकि छात्र उन्हें शायद ही चुनौती देते हैं — इसलिए उच्च-दांव उपयोग के लिए एक समान "सब कुछ ग्रेड करो" एआई स्कोरर बिना मनुष्यों तक विश्वास-आधारित डिफरल के बचाव योग्य नहीं है ([[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros et al., 2026]])।
 
 - **परीक्षार्थी और स्कोरर एक ही क्षमता हैं।** एक परिचयात्मक Java OOP पाठ्यक्रम के अपने परीक्षणों और परीक्षा पर, छात्र रूब्रिक से ग्रेड करने वाले पाँच 2026 सिस्टम हर मामले में समूह औसत से आगे रहे सिवाय एक के (परीक्षण 1 पर 14.61 बनाम 13.76; परीक्षण 2 पर 14.87 बनाम 13.39)। लंबे कार्यों पर उन्होंने अक्सर पूरे अंक पाए, फिर भी इंटरफ़ेस, अमूर्त कक्षाओं और चित्र-आधारित प्रश्नों में विफल रहे ([[genai-oop-programming-assessments-2026|Lepp और Kaimre (2026)]])।
 

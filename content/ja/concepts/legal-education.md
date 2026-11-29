@@ -1,7 +1,7 @@
 ---
 title: 法学教育
 created: "2026-10-10T22:38:12-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [academic-integrity, critical-thinking, reducing-ai-misuse]
 pedagogy: [career-development-and-readiness, experiential-learning, professional-training, socratic-method]
@@ -15,10 +15,14 @@ audience: [instructors, curriculum designers, administrators, researchers]
 page_kind: [synthesis]
 confidence: medium
 translation_of: concepts/legal-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -58,7 +62,7 @@ connected_articles: [lorteau-sarro-ai-legal-education-2025, gutowski-hurley-gena
 
 ## 政策の証拠が示すもの
 
-Gutowski and Hurleyは、0–5のルーブリックで5つの次元にわたって方針を評価します。**禁止性**、**許容性**、**教育的な統合**、**透明性と説明責任**、そして**深さ**です。彼らの悉皆的な調査は、ほとんどの法科大学院が一般に禁止的な立場を採用したことを見出しました。それはしばしば技術を研究する時間を買うためと説明され、一方ほとんどすべての方針は個別の教員の裁量を留保していました。許容性と禁止性の評価は予想どおり逆相関し、著者らは受け入れられた単一のアプローチは存在しないと報告しています。方針は包括的な統治から方針の明示なしまでに及びます。
+Gutowski and Hurleyは、0–5の[[rubrics|ルーブリック]]で5つの次元にわたって方針を評価します。**禁止性**、**許容性**、**教育的な統合**、**透明性と説明責任**、そして**深さ**です。彼らの悉皆的な調査は、ほとんどの法科大学院が一般に禁止的な立場を採用したことを見出しました。それはしばしば技術を研究する時間を買うためと説明され、一方ほとんどすべての方針は個別の教員の裁量を留保していました。許容性と禁止性の評価は予想どおり逆相関し、著者らは受け入れられた単一のアプローチは存在しないと報告しています。方針は包括的な統治から方針の明示なしまでに及びます。
 
 彼らはまた、この分野の証拠がどれほど薄いかを記録しています。ABAの2024年のAIと法学教育に関する調査は29校からしか回答を得られず、ABA承認の法科大学院のおおよそ15%であったため、代表的なものとして扱うことはほとんどできません。そして800人の法学部学生を対象としたLexisNexisの調査では、学習のために生成AIを現在使っていると報告したのは9%のみで、25%が採用を計画していました。著者らは、報告された利用の低さを一部、不明確な規則への反応として読んでいます。なぜなら、明瞭さはそれを破る恐れを減らすからです。
 

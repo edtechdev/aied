@@ -1,7 +1,7 @@
 ---
 title: "Pendidikan Statistika dan Ilmu Data"
 created: "2026-10-27T03:59:50-04:00"
-updated: "2026-11-08T14:09:36-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [inquiry-based-learning, situated-learning, scaffolding]
@@ -10,10 +10,14 @@ assessment: [assessment-validity]
 discipline: [statistics and data science education]
 confidence: medium
 translation_of: concepts/statistics-and-data-science-education
-source_updated: "2026-11-21T05:39:02-05:00"
+source_updated: "2026-11-29T08:30:00-05:00"
 translation_note: "*Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-26"
@@ -52,6 +56,8 @@ Batasnya tidak bersih di tepi-tepinya. Pemrograman statistika berada di dalam [[
 ## Artefak yang Dihasilkan dan Pertanyaan Validitas
 
 Bukti paling tajam dalam untaian ini adalah audit validitas konstruk atas [[retrieval-spacing-interleaving|latihan pengambilan]] (retrieval practice) yang dihasilkan LLM di tiga mata kuliah ilmu data ([[student-llm-use-ai-question-difficulty-data-science-2026|An & Wang, 2026]]). Sepanjang studi 10 minggu, label Mudah, Sedang, dan Sulit dari model mengikuti tingkat Bloom yang ia hasilkan bersama pertanyaannya hampir sempurna, dan pada dasarnya tidak berhubungan dengan bagaimana siswa sebenarnya berkinerja pada pertanyaan itu. Label-label itu menggambarkan pemformatan pertanyaan, bukan kesulitan, yang menjadikan [[assessment-validity|validitas]] sebagai kekhawatiran yang berlaku: metadata butir hasil generasi harus dikalibrasi terhadap data respons siswa sebelum seorang instruktur mempercayainya, dan struktur korelasional yang membuatnya *tampak* koheren dihasilkan oleh model yang sama pada langkah yang sama. Studi yang sama menemukan siswa menggunakan [[llm|LLM]] secara intensif untuk debugging dan pertanyaan konsep serta melaporkan kepuasan tinggi, sementara manfaat pembelajaran mendalam yang mereka persepsikan menurun sepanjang semester — kepuasan dan pembelajaran bergerak menjauh di ruang kelas yang sama.
+
+Zou, Oliveira dan Chee menambahkan filter otomatis alih-alih label: dari 1,260 distraktor tulisan LLM untuk 315 masalah Parsons ilmu data, 750 (59.52%) lolos setiap pemeriksaan, dan 90.78% dari yang berhasil dikompilasi juga mengubah keluaran program ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]). Empat eksemplar tervalidasi menaikkan kompilabilitas sebesar 10.91% secara relatif, tetapi keuntungan itu mencapai penargetan semantik hanya untuk distraktor berbasis logika; substitusi berbasis metode meleset, sehingga pemeriksaannya memerlukan jenis kesalahan sebagai parameter.
 
 Untaian kedua menanyakan apa yang terjadi pada datanya sendiri. Generasi data sintetis disajikan sebagai rute menuju [[personalized-learning|personalisasi]]: mencocokkan kumpulan data dengan minat siswa, tujuan pembelajaran, dan tingkat keterampilannya adalah kendala tiga arah yang jarang dipenuhi kumpulan data nyata. Desain yang mengikuti dari itu adalah membuat agen model bahasa menetapkan mekanisme penghasil data yang eksplisit — variabel, graf asiklik berarah, distribusi, rumus dengan koefisien — yang kemudian dijalankan oleh sebuah program, sehingga prosesnya dapat diperiksa dan direproduksi alih-alih menjadi generator yang buram. Batasnya dinyatakan oleh para penulisnya sendiri: data sintetis tidak dapat mendukung kesimpulan tentang dunia atau mengajarkan pengumpulan data, pengukuran, dan [[research-methods-aied|desain studi]], sehingga pendekatan ini melengkapi data nyata alih-alih menggantikannya. Batas itu bukan hal sampingan bagi pendidikan statistika. Itu adalah bagian dari siklus yang ditempatkan PPDAC pada urutan pertama dan kedua.
 

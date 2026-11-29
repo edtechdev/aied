@@ -2,7 +2,7 @@
 connected_resources: [deeptutor, openmaic, learnharness, ai-tutor-pro-teaching-assistant-pro]
 title: חונך אינטליגנטי
 created: "2026-10-12T19:02:00-04:00"
-updated: "2026-11-23T10:00:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 connected_faqs: [ai-agents-support-students-instructors, developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works, making-simulated-students-behave-like-learners]
 type: concept
 pedagogy: [scaffolding]
@@ -12,10 +12,14 @@ discipline: [stem education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/intelligent-tutoring
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-25T09:35:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -62,6 +66,8 @@ connected_articles: [tararina-its-educational-achievement-systematic-review-2026
 ## ITS לעומת חונכות מבוססת LLM
 
 הופעתם של [[llm|מודלי שפה גדולים]] יצרה מתח פרודוקטיבי בתחום החונכות. מערכות חונכות אינטליגנטיות (ITS) מסורתיות מציעות דיוק ושקיפות — אתם יודעים בדיוק מדוע המערכת קיבלה החלטה מסוימת — אך חסרות גמישות. חונכי LLM מציעים דיאלוג טבעי וידע רחב אך עלולים להזות, להגזים בפיגום, או לעקוף למידה לחלוטין. [[research-methods-aied|מחקר]] מודרני חוקר בהיקף גובר **גישות היברידיות** המשלבות רכיבי ITS מובנים עם גמישות של LLM. [[reddig-maclellan-personalized-feedback-llm-2026|Reddig, Arora & MacLellan (2025)]] מדגימים זאת באופן קונקרטי במערכת ה-ITS Apprentice Tutor College Algebra: מתן מבנה הממשק של החונך לצד אומדני המיומנות הבסיאניים מ[[knowledge-tracing|עקיבה אחר ידע]] ל-GPT-4 בתוך ההנחיה העלתה את אבחון הטעויות הלוגיות מ-40% ל-81% בפירוק לגורמים (וזיהוי הטעויות בכללותו ל-87.8%) וייצרה רמזים ממוקדי טעות בשיעור של ~66% — ראיה ישירה ששיבוץ LLM במסגרת המובנית של ITS מעניק עיגון ליצירה, מערער אבחונות מוזיות, ומייצר משוב מתקן מודע-הקשר, אף אם כשליש מהרמזים נותרו כלליים מדי, שגויים, או חושפי תשובה.
+
+מעקות בטיחות מכויילים בדרך כלל ליחידה הלא-נכונה. [[muttineni-llm-tutor-cross-session-leakage-2026|Muttineni et al. (2026)]] מראים שבדיקות לכל תור ולכל מפגש משחררות פתרון עובד לווריאנט תרגול ממוספר מחדש, משום שאף אחד מערכי הבעיה שהוקצו אינו מופיע בו; התאמה לפי מבנה הפתרון המוקלד של התגובה, לכל לומד ולאורך מפגשים, צמצמה את הדליפה ב-86% וב-82% בעוד שהשלמה כנה נשארה ב-98%.
 
 אימון פדגוגיה לתוך המודל הוא מסלול שונה מהנחיה עליו: LearnLM ערבבה נתונים פדגוגיים ב[[llm-training-and-fine-tuning|פוסט-אימון]] של Gemini, ומומחי חינוך העדיפו אותה על GPT-4o (+31%), Claude 3.5 Sonnet (+11%) ו-Gemini 1.5 Pro הבסיסי (+13%), ובגלל שאומנה בשיתוף ולא עברה fine-tuning לאחר מכן — השיפורים ישרדו שחרורי מודל בסיס עתידיים ([[learnlm-improving-gemini-learning|LearnLM Team (2025)]]).
 

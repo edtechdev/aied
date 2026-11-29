@@ -1,7 +1,7 @@
 ---
 title: "ডিজিটাল বিভাজন"
 created: "2026-08-13T18:07:54-04:00"
-updated: "2026-11-25T06:11:46-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13]
 connected_resources: [public-ai-libraries]
 type: concept
@@ -11,14 +11,19 @@ confidence: high
 connected_concepts: [differential-effects-across-learner-groups, remote-proctoring, equity-in-ai-education, ai-literacy, ethics, bias-mitigation, ai-education, higher-ed, student-experience, parents-and-families]
 connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-nigerian-higher-education-2026, ai-divide-ses-personality-primary-education-2026, ai-science-chemistry-education-systematic-review-2025, amol-ai-egovernance-digital-inclusion-2026, arc-hubs-k12-ai-robotics-rural-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, bilingual-llm-lecture-companion-srl-2026, caee-digital-twins-stem-education-systematic-review-2026, llmersion-local-first-language-learning-2026, lodge-loble-cognitive-offloading-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, multilingual-adaptive-learning-nigeria-2026, oecd-digital-education-outlook-2026, prompt-privilege-equitable-ai-access-2026, raut-ai-rural-education-india-2026, rodrigues-aied-unplugged-numeracy-2026, school-ai-education-readiness-gaps-agency-2026, sec-ai-literacy-narrative-review-2026, structural-silence-underrepresented-language-ai-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, unesco-ai-guidelines-chemical-education-2026, watanabe-genai-education-gap-europe-2026, ma-ai-medical-education-lmic-2026, kreutz-media-repertoires-2026]
 translation_of: concepts/digital-divide
-source_updated: "2026-11-24T10:25:00-05:00"
+source_updated: "2026-11-25T21:00:12-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: tencent/hy4-flash:free
     role: translation
     date: "2026-11-25"
     agent: hermes-agent
 ---
+
 *ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।*
 
 > **ডিজিটাল বিভাজন** — ব্যক্তি, সম্প্রদায় এবং জাতির মধ্যে ডিজিটাল (এবং ক্রমবর্ধমানভাবে এআই) [[ai-technologies|প্রযুক্তি]]-তে প্রবেশাধিকার, দক্ষতা এবং সুবিধার অসম বণ্টন। এআই শিক্ষায়, ডিজিটাল বিভাজন একটি কেন্দ্রীয় ন্যায়বিচার-সংক্রান্ত উদ্বেগ: [[generative-ai|উৎপাদক এআই]] শিক্ষণকে দ্রুত পুনর্গঠন করছে, এবং যারা এটি কার্যকরভাবে ও সমালোচনামূলকভাবে ব্যবহার করতে পারেন এবং যারা পারেন না তাদের মধ্যে ব্যবধান বিদ্যমান শিক্ষাগত অসমতাকে গভীর করার হুমকি দিচ্ছে।
@@ -81,6 +86,8 @@ ai_assist:
 
 - **এই বিভাজন ইন্টারনেটের চেয়ে অগভীর হতে পারে।** প্রতিটি দেশের 2025 সালের উৎপাদক-এআই ব্যবহারকে তুলনামূলক সামগ্রিক ব্যবহারসহ ইন্টারনেটের বছরের সাথে মিলিয়ে, 35টির মধ্যে মিলানো যায় এমন 16টি দেশের 13টিতে শিক্ষাগত ব্যবধান ছিল ছোট ([[watanabe-genai-education-gap-europe-2026|Watanabe (2026)]])।
 - **প্রবেশাধিকারের ভেতরে একটি সামর্থ্য-স্তর রয়েছে।** যে lecturers নিজেরা \$20 মাসিক সাবস্ক্রিপশন দেন তারা প্রতিষ্ঠান-অর্থিত অ্যাকাউন্টের সহকর্মীদের চেয়ে বেশি ত্রুটি ও সীমিত কার্যকারিতা রিপোর্ট করেছেন — এটি সরঞ্জামটি কী করতে পারে তার বিভাজন, সেটি পৌঁছানো যায় কি না তা নয় ([[negash-genai-lecturers-somaliland-2026|Negash (2026)]])।
+
+[[kreutz-media-repertoires-2026|Kreutz (2026)]] তৃতীয় স্তরটিকে মিডিয়া-রেপার্টোয়ারের গঠনের বৈশিষ্ট্য হিসেবে পুনর্ব্যাখ্যা করেন: এআই-ফাঁক হলো এমন একটি শিখন-সম্পর্কিত মিডিয়া রেপার্টোয়ার গড়ার অসম সুযোগ, যেখানে উৎপাদক এআই পাঠ্যবই, বিশেষজ্ঞ-উৎস এবং যাচাইয়ের জন্য সামাজিক সহায়তার সঙ্গে যুক্ত হয় — কেবল প্রবেশাধিকার বা সামর্থ্য নয়।
 
 ## সম্পর্কিত ধারণার সঙ্গে সংযোগ
 

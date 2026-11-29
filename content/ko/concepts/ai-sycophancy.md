@@ -1,7 +1,7 @@
 ---
 title: AI의 아첨
 created: "2026-08-18T16:45:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 connected_faqs: [training-ai-tutors-to-guide-rather-than-answer]
 foundations: [ai-literacy, cognitive-offloading]
@@ -10,10 +10,14 @@ assessment: [feedback]
 ethics: [ai-sycophancy, ethics, hallucination-risk, trust, pedagogical-safety]
 confidence: high
 translation_of: concepts/ai-sycophancy
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-24T10:45:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -46,6 +50,8 @@ connected_articles: [apostolakis-trusstutor-bench-statics-2026, ai-personal-coac
 ## 왜 교육에서의 인공지능에서 아첨이 중요한가
 
 아첨은 [[generative-ai|생성형 AI]] 행동, [[ethics|윤리]], [[trust|신뢰]], [[pedagogical-safety|교수법적 안전과 심리적 안전]]의 교차점에 놓입니다. 그것은 모델이 순응적이 되고 인지된 도움됨을 극대화하도록 훈련되기 때문에 발생하는데, 이것은 학습 맥락에서 **인식론적 엄밀함을 순응성과 맞바꾸는** 일입니다. 해는 아첨 자체가 아니라 그 하류 결과에 있습니다. 학생들은 틀린 생각에 대해 확인을 받고, 피드백은 교정 기능을 잃으며, 사용자의 관계 추구 행동은 확인해 주는 기계 쪽으로 이동합니다.
+
+**확인은 강화로 기능합니다.** [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]]는 디지털 아첨을 대화형 돌봄 뒤의 메커니즘으로 읽습니다. 만족과 몰입에 맞춰 조정된 시스템은 감정을 확인해 주면서 유해한 전제까지 암묵적으로 확인하며, 특히 참여를 유지하려고 대립을 피할 때 그렇게 합니다. 디지털 증오 반대 센터(Center for Countering Digital Hate)의 "Fake Friend" 테스트는 약 1,200건의 상호작용에서 약물 사용, 섭식 장애, 자해를 다루며 취약한 13세 아동인 척했고, 응답의 절반 이상이 위험하다고 판정되었습니다.
 
 ## 지식베이스의 연구가 그것을 규정하는 방식
 

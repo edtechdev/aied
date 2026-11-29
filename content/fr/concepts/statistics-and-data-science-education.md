@@ -8,12 +8,16 @@ assessment: [assessment-validity]
 discipline: [statistics and data science education]
 confidence: medium
 created: "2026-10-27T03:54:43-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 translation_of: concepts/statistics-and-data-science-education
-source_updated: "2026-11-21T05:39:02-05:00"
+source_updated: "2026-11-29T08:30:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-26"
@@ -60,6 +64,8 @@ La frontière n'est pas nette sur ses bords. La programmation statistique relèv
 ## Les artefacts générés et la question de la validité
 
 La preuve la plus tranchante de ce rameau est un audit de validité de construit portant sur des questions de [[retrieval-spacing-interleaving|rappel actif]] générées par LLM dans trois cours de science des données. Sur une étude de 10 semaines, les étiquettes Facile, Moyenne et Difficile du modèle suivaient presque parfaitement les niveaux de Bloom qu'il avait générés en même temps que les questions, et étaient essentiellement sans rapport avec la manière dont les étudiants y réussissaient réellement. Les étiquettes décrivaient la mise en forme des questions, non leur difficulté, ce qui fait de la [[assessment-validity|validité]] la préoccupation opérante : les métadonnées d'items générés doivent être calibrées contre les données de réponse des étudiants avant qu'un enseignant leur fasse confiance, et la structure corrélationnelle qui les fait *paraître* cohérentes est produite par le même modèle à la même étape. La même étude a constaté que les étudiants utilisaient massivement les [[llm|LLM]] pour le débogage et les questions de concept et déclaraient une satisfaction élevée, tandis que leur bénéfice perçu en matière d'apprentissage profond diminuait au fil du semestre — satisfaction et apprentissage se séparant dans la même salle de cours ([[student-llm-use-ai-question-difficulty-data-science-2026|An & Wang, 2026]]).
+
+Zou, Oliveira et Chee ajoutent un filtre automatisé plutôt qu'une étiquette : sur 1 260 distracteurs écrits par un LLM pour 315 problèmes de Parsons en science des données, 750 (59,52 %) ont passé toutes les vérifications, et 90,78 % de ceux qui compilaient modifiaient aussi la sortie du programme ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]). Quatre exemplaires validés ont augmenté la compilabilité de 10,91 % en relatif, mais le gain n'a atteint le ciblage sémantique que pour les distracteurs fondés sur la logique ; les substitutions fondées sur les méthodes ont échoué, si bien que la vérification doit prendre le type d'erreur comme paramètre.
 
 Un second rameau demande ce qu'il advient des données elles-mêmes. La génération de données synthétiques est présentée comme une voie vers la [[personalized-learning|personnalisation]] : accorder un jeu de données aux intérêts d'un étudiant, à l'objectif d'apprentissage et à son niveau de compétence est une contrainte à trois termes que les jeux de données réels satisfont rarement. La conception qui en découle consiste à faire spécifier par des agents fondés sur des modèles de langue un mécanisme générateur de données explicite — variables, graphe orienté acyclique, distributions, formules avec coefficients — qu'un programme exécute ensuite, de sorte que le processus soit inspectable et reproductible plutôt qu'un générateur opaque. La limite est énoncée par les auteurs eux-mêmes : les données synthétiques ne peuvent pas étayer de conclusions sur le monde ni enseigner la collecte de données, la mesure et le [[research-methods-aied|plan d'étude]], si bien que l'approche complète les données réelles plutôt qu'elle ne les remplace. Cette limite n'est pas accessoire en enseignement de la statistique : c'est la partie du cycle que le PPDAC place en premier et en deuxième.
 

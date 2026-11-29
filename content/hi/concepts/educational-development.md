@@ -2,7 +2,7 @@
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 title: "शैक्षिक विकास"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T13:13:17-05:00"
 connected_faqs: [ai-save-instructor-time, faculty-ai-competencies, faculty-development-ai]
 type: concept
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role, teacher-ai-competency]
@@ -11,10 +11,14 @@ level: [higher ed, k 12]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/educational-development
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-12"
@@ -152,6 +156,8 @@ AI पेशेवर विकास की योजना बना रहे
 **निर्धारण विकास का आकार बदलता है, उसकी आवश्यकता नहीं।** चिकित्सा शिक्षा में एक AI रेज़िडेंसी संकाय विकास और सह-सीखने को अतिरिक्त नहीं, तंत्र मानती है ([[bursic-ai-residency-education-curriculum-2026|बर्सिक सहित]])। 86 प्रारंभिक-बाल्यावस्था संसाधनों की समीक्षा शिक्षक विकास को अपने चार विषयों में से एक मानती है ([[early-childhood-ai-holistic-competencies-review-2026|वह समीक्षा]])। CTE नवीनीकरण शिक्षक विकास की ओर तब पहुँचता है जब पाठ्यक्रम-परिवर्तन क्षमता-अंतराल उजागर करता है ([[wang-legacy-curriculum-ai-cte-renewal-2026|वांग]])। और 146 शिक्षकों में, व्यावसायिक विकास में जुड़ाव ने प्रेरणा और इच्छित जनरेटिव-AI उपयोग के बीच संबंध की मध्यस्थता की ([[yuan-teacher-need-satisfaction-genai-2026|युआन सहित]])।
 
 समूह-मॉडल का एक कृत उदाहरण एक विश्वविद्यालय पुस्तकालय से आता है। [[jordan-faculty-ai-oer-creation-2025|जॉर्डन सहित (2025)]] ने सात संकाय सदस्यों को आठ-सप्ताह के कार्यक्रम के लिए स्टाइपेंड दिया जिसमें चार सप्ताह का निर्देशन, स्वतंत्र परियोजना-विकास और सहकर्मी प्रतिक्रिया थी, जो जॉन नोल्स के वयस्क-अध्ययन सिद्धांतों और CLEAR प्रॉम्प्ट ढाँचे में आधारित था। लाभ AI-परिचितता में मामूली और OER-परिचितता में बड़े थे, और लेखक स्टाइपेंड तथा उस यूनियन समझौते को, जिसने सहायक शिक्षकों को भुगतान योग्य बनाया, प्रशासन के बजाय हस्तक्षेप का हिस्सा मानते हैं।
+
+शिक्षक उस व्यावसायिक विकास को बायपास करते हैं जिसे वे औज़ार-अद्यतन के रूप में पढ़ते हैं। शिक्षकों, विद्यार्थियों और शैक्षिक विकासकर्ताओं के उन्हीं साक्षात्कारों में, जिस AI प्रशिक्षण का प्रतिरोध हुआ वह तकनीकी वॉकथ्रू था। प्रतिभागियों ने जिसे उपयोगी बताया वह उनके अपने विषय और उन निर्णयों से जुड़ा समर्थन था जो वे पहले से लेते हैं, और अपनाने की सीमा कार्यभार तथा उस शोध-पुरस्कार संस्कृति से तय हुई जो शिक्षण-विकास को वैकल्पिक मानती है ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]])। यह अपनाने की समस्या को कौशल-अभाव से प्रोत्साहन-समस्या में बदल देता है, जिसे कार्यशाला की कोई भी मात्रा ठीक नहीं कर सकती।
 
 ## सामान्य भ्रांतियाँ
 

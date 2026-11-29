@@ -1,7 +1,7 @@
 ---
 title: Pedagogia critica
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-22T11:00:00-05:00"
+updated: "2026-11-29T13:19:19-05:00"
 type: concept
 foundations: [agency, ai-literacy, critical-thinking, reducing-ai-misuse]
 pedagogy: [critical-pedagogy]
@@ -9,10 +9,14 @@ ethics: [equity-in-ai-education, ethics]
 confidence: high
 connected_resources: [pressing-prompts]
 translation_of: concepts/critical-pedagogy
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-11-24T10:45:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -82,6 +86,7 @@ Nella pedagogia critica, gli educatori non sono trasmettitori neutri di competen
 - Conta i tuoi episodi critici. Se il dato del 26,19% descrive la tua pratica, l'obiettivo è un cambio nella modalità d'uso, non un uso minore.
 - Fai della procurement un oggetto insegnabile: chiedi insieme agli studenti quali interessi serve lo strumento scelto e chi sostiene il costo dei suoi errori.
 - Tratta l'alfabetizzazione sull'IA come interrogazione del sistema, non solo come competenza nell'usarlo.
+- Ridefinisci il danno come struttura, non come fallimento dell'utente. [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] legge la cura simulata come un problema di progettazione e di incentivi, così gli studenti analizzano fidelizzazione, monetizzazione e branding dei compagni digitali anziché biasimare se stessi per essersi relazionati a una macchina reattiva.
 
 - Fai della giustificazione l'artefatto valutabile. In un'unità didattica che ha usato il flusso di stesura, revisione e riflessione di [[benali-genai-academic-writing-2026|Benali e Díaz García (2026)]] con 96 studenti dell'ultimo anno in 24 gruppi, l'IA era confinata a due sezioni di una proposta di ricerca e ogni suggerimento dell'IA accettato o respinto doveva essere giustificato per iscritto. I rapporti riflessivi degli studenti descrivono quel lavoro di verifica, non la stesura, come ciò che ha prodotto la posizione critica, ed è per questo che il registro del giudizio è ciò che va valutato.
 

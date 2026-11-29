@@ -1,7 +1,7 @@
 ---
 title: Transfer dell'apprendimento
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-08T14:18:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, metacognition, scaffolding, transfer-of-learning]
@@ -9,10 +9,14 @@ technology: [intelligent-tutoring]
 level: [k 12]
 confidence: high
 translation_of: "concepts/transfer-of-learning"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -78,6 +82,8 @@ Un'aula protetta può anche insegnare l'abitudine sbagliata: [[shi-genai-experie
 **Esternalizzazione sensibile al livello e transfer.** [[layer-sensitive-cognitive-offloading-writing-2026|Chen (2026)]] verifica direttamente la distinzione di Salomon, Perkins & Globerson tra "effetti con vs. effetti della tecnologia" nella scrittura assistita da [[generative-ai|GenAI]]: un quasi-esperimento di otto settimane ha rilevato che la collaborazione aperta con l'IA massimizzava la performance nella scrittura assistita ma produceva gli esiti di near-transfer indipendente *più bassi* senza IA, mentre il supporto delimitato con riflessione preservava la competenza indipendente. Livelli di esternalizzazione più profondi (ragionamento, struttura) prevedevano transfer peggiore rispetto ai livelli superficiali (grammatica). Questa è evidenza diretta dalla classe che i guadagni di performance *con* supporto dell'IA non si trasferiscono alla performance indipendente *senza* supporto — e che la profondità della delega, non solo il fatto che l'IA venga usata, plasma il transfer.
 
 Un'istanza complementare, per quanto confusa, viene dalla [[physics-education|fisica]]: la riprogettazione alla Ruhr University Bochum di un corso introduttivo di fisica nucleare e delle particelle ([[ai-particle-physics-education-redesign-2026|Mikhasenko et al., 2026]]) ha visto gli studenti completare con successo problemi di ricerca collaborativi e ricchi di risorse con l'assistenza dell'IA, eppure quegli stessi studenti ottenevano in media 20,6/80 in un esame scritto convenzionale senza aiuti, con diversi tentativi seri incapaci di completare calcoli standard. Gli autori leggono questo come evidenza che la performance assistita non si trasferisce automaticamente alla performance non sollecitata, e il loro rimedio è la progettazione deliberata: rendere l'esame scritto l'unico determinante del voto, rilasciare in anticipo i problemi dei tutorial così che il tempo in classe diventi discussione preparata, e aggiungere preparazione sui prerequisiti, esempi risolti e consolidamento attorno al lavoro esplorativo in cui l'IA è permessa.
+
+Il suo riflesso speculare è la [[deskilling|dequalificazione]], in cui una capacità non si forma mai o si perde per mancanza d'uso.
 
 ## Condizioni che sostengono un transfer positivo
 

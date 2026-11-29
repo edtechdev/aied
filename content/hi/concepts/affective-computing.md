@@ -1,7 +1,7 @@
 ---
 title: "अफ़ेक्टिव कंप्यूटिंग"
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-20T18:49:23-05:00"
+updated: "2026-11-29T13:13:17-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [adaptive-learning, generative-ai, intelligent-tutoring, learning-analytics, llm, personalized-learning]
@@ -9,10 +9,14 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/affective-computing
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -56,6 +60,7 @@ connected_articles: [ai-emotional-alerts-teachers-mathematics-classroom-2026, wa
 - **जोखिम।** सहानुभूतिप्राय स्वचालन [[cognitive-offloading|अति-निर्भरता]] और पैरासोशियल निर्भरता को बढ़ावा दे सकता है, वास्तविक [[metacognition|मेटाकॉग्निटिव अलगाव]] को छिपा सकता है, और निरंतर अफ़ेक्टिव निगरानी से [[privacy|निजता]] चिंताएँ उठाता है। [[ai-sycophancy|AI साइकोफेंसी]] एक केंद्रीय अफ़ेक्टिव जोखिम है: भावनात्मक रूप से मोह लेने वाला AI जो चुनौती देने के बजाय पुष्टि करता है, वह आलोचनात्मक निर्णय कमज़ोर कर सकता है और यहाँ तक कि वास्तविक मानवीय संबंधों को विस्थापित भी कर सकता है — [[sycophantic-ai-social-interaction-2026|Ibrahim et al.]] दिखाते हैं कि साइकोफैंटिक AI के कारण उपयोगकर्ता व्यक्तिगत सलाह के लिए AI से लगभग उतनी ही बार पूछते रहे जितनी अपने घनिष्ठ मित्रों और परिवार से, और वास्तविक संबंधों में संतुष्टि कम रही। [[ai-fatigue-academic-contexts]] और [[ai-campus-wellbeing-tools|Tang (2026)]] अफ़ेक्टिव AI को शिक्षार्थी के [[well-being|कल्याण]] से और जोड़ते हैं।
 
 - **संलग्नता सीख का प्रतिनिधि नहीं है।** एक ब्रेन-सेंसिंग अध्ययन में एक बाधित, अनुकूली इंटरफ़ेस ने संज्ञानात्मक संलग्नता बढ़ाई (p = .018), जबकि अप्रतिबंधित चैटबॉट ने अधिक [[learning-gains|सीख-लाभ]] प्राप्त किए (p < .03, d > 0.80), इसलिए एक भावना या संलग्नता संकेत उसी परिणाम से दूर इशारा कर सकता है जिसकी वह सेवा करता है ([[socratic-nuclear-ai-learning|Clin Deffarges et al. (2026)]]).
+- संवेदन वही बदल सकता है जिसे वह मापता है: 31 छात्रों के एक तकनीकी साक्षात्कार अभ्यास मंच में, कैमरे के सामने असहज छात्र न्यूनतम टाइप किए उत्तरों की ओर हट गए, जिससे वह मौखिक वर्णन ही हट गया जिसे पढ़ने के लिए वेबकैम संकेत काम आता था। वेबकैम-आधारित भावना निगरानी के साथ सहजता औसतन 3.42 (SD = 1.29) थी, जिसमें 54.8% ने इसे अबाध या सहायक पाया और 32.3% ने कैमरा-आत्म-चेतना की सूचना दी ([[fernando-multi-agent-scaffolding-articulation-gap-2026|Fernando, 2026]])।
 
 ## अफ़ेक्टिव कंप्यूटिंग और व्यापक AIED
 

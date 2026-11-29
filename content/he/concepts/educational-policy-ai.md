@@ -1,7 +1,7 @@
 ---
 title: מדיניות חינוכית לבינה מלאכותית
 created: "2026-10-12T20:10:00-04:00"
-updated: "2026-11-23T10:00:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [academic-integrity, educational-development]
 ethics: [equity-in-ai-education, ethics]
@@ -12,10 +12,14 @@ confidence: high
 institutions: [governance, regulation]
 connected_resources: [campus-ai-framework, institutional-ai-readiness-pack, campus-ai-development, okstate-ai-oer-case-studies-doers-2026]
 translation_of: concepts/educational-policy-ai
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -99,6 +103,8 @@ connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, hashem-che
 
 **פער הגבול–ראיה במדיניות הערכה.** ביקורת של 30 אוניברסיטאות של הדרכת הערכה ציבורית [[generative-ai|GenAI]] ([[credential-cognitive-stewardship-ai-assessment|Yao 2026]]) מוצאת שמדיניות מוסדית טובה יותר ב*סיווג* שימוש בינה מלאכותית מאשר בהסבר מהו ראית הלמידה הנשארת תקפה תחת כל מחלקה: ציון גבול-ההאצלה הממוצע (2.47/4) עלה על ציין תקן-הראיה הממוצע (1.89/4), מעקות בטיחות היו דלים (2.75 מתוך 8), וההדרכה הייתה הברורה ביותר לתחלופת פלט-סופי. מסגרת *ניהול קוגניטיבי* טוענת שמדיניות חייבת להפוך את לוגיקת ההסמכה לגלויה — מה שלומדים רשאים להאציל, מה הם חייבים עדיין להדגים, וכיצד מוסדות מגנים על ראיה הוגנת — ולא רק לפקח על שימוש בבינה מלאכותית.
 
+**בינה מלאכותית יושבת בשולי מדיניות ההערכה.** [[yarwood-assessment-policy-power-cda-2026|Yarwood (2026)]] קורא מדיניות [[assessment|הערכה]] מחמש אוניברסיטאות בבריטניה ומצא ששפה ספציפית-לבינה-מלאכותית נעדרת ברובה ממסמכי הליבה. היכן שהיא מופיעה, היא יושבת בהנחיה משלימה וממוסגרת סביב גילוי עבירות ולא סביב שימוש עיצובי — מיקום שולי שהמחבר מתייחס אליו כממצא בעצמו. המשתמע ל[[educational-policy-ai|מדיניות]] הוא שהצבתה מחדש של בינה מלאכותית כ[[formative-assessment|כלי עיצובי]] דורשת שסמכות ואחריות יזוזו יחד. האצלת החלטות בינה מלאכותית לאקדמאים בודדים בלי מסגרות תואמות משאירה אותם שולטים בעצמם מתוך ההנחיה המקומית שימצאו.
+
 ב-36 אוניברסיטאות אוסטרליות, 11 פיניות ו-8 מהונג קונג, הדרכת הערכה ב-GenAI הייתה כמעט אוניברסלית בעוד מדיניות ציונים שקטה לגבי איך ההישג מיוצג ([[nieminen-grading-assessment-reform-2026|Nieminen et al. (2026)]]).
 
 **צורת המדיניות אינה מנבאת את הפרקטיקה.** [[villanueva-ai-vulnerability-assessment-audit-2026|Villanueva (2026)]] מצא שמוסדות עם מנדט, מסגרת והדרכה מתפרסים על פני טווח החשיפה של 53,915 פריטי הערכה אוסטרליים, ולכן מדיניות מרכזית פרסקריפטיבית לא הלכה ביחד עם הערכה פחות פגיעה ל-AI.
@@ -151,6 +157,9 @@ connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, hashem-che
 לאותו גירעון יש גם צד ביקוש. [[gillette-partnership-ethics-genai-higher-education-2026|Gillette et al. (2026)]] מוסיפים ראיה מצד הביקוש מפקולטה למדעי החברה בשוודיה: 31% מהמשתתפים בסקר ובקבוצות המיקוד העלו אתיקה ללא הנחיה, רובם רצו הדרכה מוסדית רבה יותר, וההשלכות הסביבתיות של GenAI נעדרו ממסמכי המדיניות כליל.
 
 גופי מימון יוצרים שכבת מדיניות משלהם: מתוך 46 גופים עם הדרכות AI, 12 הצמידו כללים למימון ספציפית, ואף אחד מאותם מכשירי מימון לא נשא את הוראות הממשל שהצהירו המדיניות הכללית שלהם ([[chan-ai-policy-gap-2026|Chan, 2026]]).
+
+- **אסטרטגיות לאומיות מתחייבות להליך, לא לטיפוח.** [[navarro-rubio-national-ai-strategies-critical-literacy-2026|Navarro-Rubio and Rumayor (2026)]] קידדו 43 אסטרטגיות בינה מלאכותית לאומיות ומצאו רפלקסיביות ב-25.2% מהמקסימום האפשרי שלה לעומת טיפוח ב-9.6%, כאשר יצירתיות נוקדה ב-1 מתוך 3 ומטה ב-95% מהמסמכים.
+- באותו סקר, תמריצי מדיניות לאומית דורגו אחרונים מבין מניעי האימוץ ב-9%, אחרי מובילים פנימיים (71%), הדרכת סגל (66%) ומחויבות הנהלה (52%) ([[unesco-ai-higher-education-latin-america-caribbean-2026|Unesco, 2026]]).
 
 ## השלכות לפרקטיקה
 

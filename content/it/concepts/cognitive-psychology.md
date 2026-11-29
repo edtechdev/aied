@@ -1,16 +1,20 @@
 ---
 title: Psicologia cognitiva
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-08T11:15:12-05:00"
+updated: "2026-11-29T13:19:19-05:00"
 type: concept
 pedagogy: [cognitive-psychology, learning-theories, metacognition]
 technology: [generative-ai, intelligent-tutoring, knowledge-tracing]
 confidence: high
 translation_of: concepts/cognitive-psychology
-source_updated: "2026-11-07T12:10:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -38,7 +42,7 @@ connected_articles: [sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-e
 
 ## Introduzione
 
-La psicologia cognitiva è la tradizione teorica dell'apprendimento che tratta l'apprendimento come un cambiamento delle rappresentazioni mentali interne — concetti, schemi e procedure detenuti in memoria — anziché come un cambiamento del comportamento osservabile. Il suo vocabolario di elaborazione dell'informazione (attenzione, codifica, recupero, memoria di lavoro limitata) ha fornito sia il linguaggio diagnostico per la difficoltà di apprendimento sia l'architettura dietro [[intelligent-tutoring|l'intelligent tutoring]] e il [[knowledge-tracing|tracciamento delle conoscenze]]: sistemi che inferiscono lo stato interno di chi apprende e vi si adattano. Resta il quadro di riferimento per [[metacognition|la metacognizione]], [[desirable-difficulties|le difficoltà desiderabili]] e [[self-regulated-learning|l'apprendimento autoregolato]] in tutta questa knowledge base.
+La psicologia cognitiva è la tradizione teorica dell'apprendimento che tratta l'apprendimento come un cambiamento delle rappresentazioni mentali interne — concetti, schemi e procedure detenuti in memoria — anziché come un cambiamento del comportamento osservabile. Il suo vocabolario di elaborazione dell'informazione (attenzione, codifica, recupero, memoria di lavoro limitata) ha fornito sia il linguaggio diagnostico per la difficoltà di apprendimento sia l'architettura dietro [[intelligent-tutoring|l'intelligent tutoring]] e il [[knowledge-tracing|tracciamento delle conoscenze]]: sistemi che inferiscono lo stato interno di chi apprende e vi si adattano. Resta il quadro di riferimento per [[metacognition|la metacognizione]], [[desirable-difficulties|le difficoltà desiderabili]] e [[self-regulated-learning|l'apprendimento autoregolato]].
 
 [[seeing-cognitive-representations-eeg-reconstruction|Su et al. (2026)]] hanno ricostruito immagini dall'EEG di chi apprende durante video scientifici e hanno rilevato che la fedeltà della rappresentazione seguiva la performance al test (coefficiente di regressione 0,8481, R² = 0,79) — evidenza diretta che una misura della rappresentazione interna può indicizzare la codifica.
 
@@ -54,7 +58,7 @@ La psicologia cognitiva è la tradizione teorica dell'apprendimento che tratta l
 
 ### La discendenza cognitivista dell'AIED
 
-Il cognitivismo è forse la teoria più responsabile dell'esistenza stessa dell'IA nell'educazione. I primi tutor cognitivi (ad esempio i tutor di Anderson basati su ACT-R) [[embodied-learning|incarnavano]] l'assunto che l'apprendimento potesse essere modellato come regole di produzione e che un sistema potesse tracciare quali regole uno studente avesse padroneggiato. Questo ha prodotto l'architettura canonica che definisce tuttora il campo: un modello di dominio, un [[student-modeling|modello dello studente]] che traccia lo stato di conoscenza di chi apprende, e un [[pedagogy|modello pedagogico]] che adatta l'istruzione — tutti di origine cognitivista. Il [[knowledge-tracing|knowledge tracing]] moderno (bayesiano, basato sul deep learning e sull'IRT) e la [[cognitive-diagnosis|diagnosi cognitiva]] proseguono questa tradizione. Lo stesso assunto sorregge [[intelligent-tutoring|l'intelligent tutoring]], [[adaptive-learning|l'apprendimento adattivo]] e [[personalized-learning|l'apprendimento personalizzato]], raggruppati nella knowledge base sotto l'ombrello [[student-modeling|Modellazione dello studente e istruzione adattiva]].
+Il cognitivismo è forse la teoria più responsabile dell'esistenza stessa dell'IA nell'educazione. I primi tutor cognitivi (ad esempio i tutor di Anderson basati su ACT-R) [[embodied-learning|incarnavano]] l'assunto che l'apprendimento potesse essere modellato come regole di produzione e che un sistema potesse tracciare quali regole uno studente avesse padroneggiato. Questo ha prodotto l'architettura canonica che definisce tuttora il campo: un modello di dominio, un [[student-modeling|modello dello studente]] che traccia lo stato di conoscenza di chi apprende, e un [[pedagogy|modello pedagogico]] che adatta l'istruzione — tutti di origine cognitivista. Il [[knowledge-tracing|knowledge tracing]] moderno (bayesiano, basato sul deep learning e sull'IRT) e la [[cognitive-diagnosis|diagnosi cognitiva]] proseguono questa tradizione. Lo stesso assunto sorregge [[intelligent-tutoring|l'intelligent tutoring]], [[adaptive-learning|l'apprendimento adattivo]] e [[personalized-learning|l'apprendimento personalizzato]], raggruppati sotto l'ombrello [[student-modeling|Modellazione dello studente e istruzione adattiva]].
 
 ### Carico cognitivo e progettazione dell'istruzione
 
@@ -79,9 +83,11 @@ Un esperimento del 2026 dà al lato memoria di quel confine una modalità di fal
 ## Implicazioni per la progettazione e la ricerca
 
 1. **Progettare per l'interiorizzazione, non solo per la performance.** L'AIED cognitivista dovrebbe essere valutato sulla capacità di chi apprende di richiamare e applicare la conoscenza *senza* lo strumento — non sulla performance assistita. Questo è il [[ai-misuse-learning-harm|divario tra performance e apprendimento]] e la ragione per misurare il [[transfer-of-learning|trasferimento]] non assistito.
-2. **Rappresentare chi apprende, non solo rispondere.** Associare [[student-modeling|modellazione dello studente]] e [[knowledge-tracing|tracciamento delle conoscenze]] strutturati al dialogo con l'IA, affinché il sistema si adatti alla conoscenza inferita anziché rispondere in modo fluido ma alla cieca. ([[educlaw-bench-pedagogical-llm-agents-2026|Lee, 2026]])
+2. **Rappresentare chi apprende, non solo rispondere.** Associare [[student-modeling|modellazione dello studente]] e [[knowledge-tracing|tracciamento delle conoscenze]] strutturati al dialogo con l'IA, affinché il sistema si adatti alla conoscenza inferita anziché rispondere in modo fluido ma alla cieca. ([[educlaw-bench-pedagogical-llm-agents-2026|Lee et al., 2026]])
 3. **Rispettare i limiti della memoria di lavoro.** Applicare la teoria del carico cognitivo all'esperienza utente dell'IA: ridurre il carico estraneo (attrito, interfacce sovraccariche) preservando l'elaborazione pertinente ([[desirable-difficulties|la lotta produttiva]], la pratica di recupero) anziché minimizzare ogni richiesta cognitiva.
 4. **Calibrare la metacognizione.** Poiché la [[metacognition|metacognizione]] governa quando chi apprende sceglie di scaricare, insegnare la calibrazione (sapere ciò che si è effettivamente in grado di fare senza aiuto) è una risposta cognitivista all'eccessiva dipendenza (si veda il [[cognitive-offloading|cognitive offloading]]).
+
+Lo sviluppo è una questione separata: questi meccanismi sono trattati come stabili, mentre la [[developmental-psychology|psicologia dello sviluppo]] chiede come cambiano con l'età e cosa questo significhi per un uso dell'IA differenziato per fasce d'età.
 
 ## Idee sbagliate comuni
 

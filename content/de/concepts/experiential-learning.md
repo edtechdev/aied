@@ -1,16 +1,20 @@
 ---
 title: Erfahrensorientiertes Lernen
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 pedagogy: [active-learning, embodied-learning, experiential-learning, project-based-learning]
 level: [higher ed]
 confidence: high
 translation_of: concepts/experiential-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -40,7 +44,7 @@ Erfahrensorientiertes Lernen ist eng verwandt mit [[active-learning|Aktives Lern
 
 ## Wie erfahrensorientiertes Lernen in der Forschung der Wissensdatenbank erscheint
 
-- **Notfallsubstitution, mit einem Raster dafür, wie weit sie trägt.** [[ai-personas-fieldwork-experiential-learning-2026|Elhajj et al. (2026)]] dokumentieren eine durch den Konflikt von 2024 im Libanon erzwungene Substitution: Studierende eines Graduiertenkurses zu erfahrensorientiertem Lernen an der Amerikanischen Universität Beirut, die Gemeinschaften für Bedarfsanalysen nicht erreichen konnten, interviewten stattdessen von ChatGPT generierte Stakeholder-Personas. Zwei Bewertende punkteten alle zehn Gruppen-Prompts und fanden die Aufteilung aufschlussreich —, Ausrichtung an Bildungszielen (Mittel 5.00) und Perspektivenvielfalt (4.90) waren stark, während Authentizität und Realismus (4.38) und besonders Gruppendynamik und Kohärenz (3.80, wobei eine 30-Personen-Fokusgruppe in sequenzielle Interviews kollabierte) und Grenzen und Lücken (3.20) schwach waren, letztere weil emotionale Flachheit, fehlender Widerspruch und dünne kulturelle Spezifität in jedem Kontext wiederkehrten. Die Schlussfolgerung der Autoren ist eine Grenze statt ein Urteil: Personas funktionieren als Probe und als Übergangslösung, wo Zugang unmöglich oder unsicher ist, aber nicht dort, wo emotionale Komplexität, kulturelle Spezifität und interpersonelle Dynamik *das* Lernziel sind. Ihre Abhilfe ist strukturell —, simulierte Rollenspiele mit echten Interviews paaren, damit Studierende vergleichen können, und Studierende darin schulen, Persona-Ausgabe auf Bias und Generalisierung zu befragen, statt sie als Feldbeleg zu behandeln.
+- **Notfallsubstitution, mit einem [[rubrics|Raster]] dafür, wie weit sie trägt.** [[ai-personas-fieldwork-experiential-learning-2026|Elhajj et al. (2026)]] dokumentieren eine durch den Konflikt von 2024 im Libanon erzwungene Substitution: Studierende eines Graduiertenkurses zu erfahrensorientiertem Lernen an der Amerikanischen Universität Beirut, die Gemeinschaften für Bedarfsanalysen nicht erreichen konnten, interviewten stattdessen von ChatGPT generierte Stakeholder-Personas. Zwei Bewertende punkteten alle zehn Gruppen-Prompts und fanden die Aufteilung aufschlussreich —, Ausrichtung an Bildungszielen (Mittel 5.00) und Perspektivenvielfalt (4.90) waren stark, während Authentizität und Realismus (4.38) und besonders Gruppendynamik und Kohärenz (3.80, wobei eine 30-Personen-Fokusgruppe in sequenzielle Interviews kollabierte) und Grenzen und Lücken (3.20) schwach waren, letztere weil emotionale Flachheit, fehlender Widerspruch und dünne kulturelle Spezifität in jedem Kontext wiederkehrten. Die Schlussfolgerung der Autoren ist eine Grenze statt ein Urteil: Personas funktionieren als Probe und als Übergangslösung, wo Zugang unmöglich oder unsicher ist, aber nicht dort, wo emotionale Komplexität, kulturelle Spezifität und interpersonelle Dynamik *das* Lernziel sind. Ihre Abhilfe ist strukturell —, simulierte Rollenspiele mit echten Interviews paaren, damit Studierende vergleichen können, und Studierende darin schulen, Persona-Ausgabe auf Bias und Generalisierung zu befragen, statt sie als Feldbeleg zu behandeln.
 - **Cybersicherheits-Labore:** [[genai-cybersecurity-ocr-multimodal-instruction-2025|LLM-unterstützter Cybersicherheitsunterricht]] integriert einen [[generative-ai|generative KI]]-Unterrichtsassistenten in eine virtuelle Laborplattform und stützt handlungsnahen erfahrungsorientierten Fähigkeitsaufbau.
 - **Robotikprojekte:** [[bots-blocks-project-based-robotics-education-2026|Bots and Blocks]] nutzt einen projektbasierten, handlungsnahen Ansatz, um Robotik zu lehren, und adressiert den Mangel an praktischer Erfahrung in klassischen Programmen.
 - **Simulation und verkörpertes Lernen:** [[edusim-llm-robotic-simulation-education-2026|EduSim-LLM]] lässt Anfängerinnen und Anfänger mit simulierten Robotern experimentieren, und [[embodied-learning|verkörperte]] Roboterinteraktion verankert Lernen in direkter Erfahrung.

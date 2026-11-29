@@ -1,7 +1,7 @@
 ---
 title: Metodi di ricerca nell'AIED
 created: "2026-10-14T22:10:00-04:00"
-updated: "2026-11-22T11:00:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 foundations: [ai-education]
 assessment: [educational-measurement]
@@ -12,10 +12,14 @@ confidence: high
 connected_faqs: [research-gaps-aied, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, rct, research-methods-aied]
 translation_of: "concepts/research-methods-aied"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-23T12:00:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -51,6 +55,8 @@ La tensione centrale nella ricerca AIED è che i disegni più forti per l'infere
 
 L'oggetto della pagina è il metodo piuttosto che i risultati. Le [[learning-sciences|scienze dell'apprendimento]] sono il campo sostanziale che questi metodi servono: dove questa pagina tratta di come uno studio dovrebbe essere progettato, misurato e riportato, quella pagina tratta di ciò che il campo ha stabilito su come le persone apprendono e su come dovrebbero essere progettati gli ambienti di apprendimento, e tratta i metodi misti e basati sul progetto come gli approcci caratteristici delle scienze dell'apprendimento piuttosto che come due opzioni tra molte.
 
+Una seconda domanda di inquadramento riguarda il livello di analisi. [[learning-environments-as-systems|Gli ambienti di apprendimento come sistemi]] sostiene che il livello misurato da uno studio — chi apprende, il corso, l'istituzione, la politica — è una decisione teorica con conseguenze, perché gli effetti introdotti a un livello si propagano agli altri; un disegno che misura solo il livello di introduzione può mancare del tutto il meccanismo.
+
 Adiacente a questa pagina è [[ai-assisted-educational-research|AI-Assisted Educational Research]], che tratta dell'IA come strumento del lavoro proprio del campo: ricerca bibliografica, screening, automazione delle revisioni, codifica qualitativa, analisi e scrittura. Il suo ambito include la ricerca dei practitioner come la scholarship of teaching and learning, e resta distinto dai disegni che questa pagina descrive.
 
 [[ai-methodologies-science-education-research-2026|Martin, Rost, Koenen e Graulich (2026)]] sottopongono lo stesso scrutinio alla produzione di conoscenza del campo stesso, usando il problema della misurazione nomica di Chang (2004): misurare una quantità richiede una legge che la metta in relazione con qualcosa di osservabile, e tuttavia quella legge non può essere testata empiricamente senza già conoscere la quantità. Sostengono che le funzioni di misurazione derivate dall'IA, che emergono dai dati di addestramento e dall'ottimizzazione piuttosto che dal ricercatore, possano intensificarlo anziché risolverlo. Tali funzioni possono apparire precise eppure restare epistemicamente opache, quindi il ruolo del ricercatore si sposta verso l'interpretazione e la validazione degli output computazionali. Il loro quadro riflessivo in sette fasi (inquadramento del problema; strumentazione e misurazione; sperimentazione e inferenza basata sulle evidenze; confronti e replicazione; costruzione di norme e consenso; implementazione e le sue conseguenze; e raffinamento continuo) è offerto come ausilio analitico, non come metodo validato, e sostengono che la comparabilità debba estendersi alle popolazioni studentesche nel loro complesso piuttosto che ai sottoinsiemi che un modello serve bene.
@@ -85,6 +91,8 @@ Lo strumento stesso merita uno scrutinio separato. Ciò che un questionario, un'
 - **Esemplari:** [[acceptance-ai-english-tools-2026|Wu (2026)]], [[genai-motivation-engagement-2026|Ahmed and Sultan (2026)]], [[ai-autonomous-learning-accomplishment-2026|Wang and Zhang (2026)]], [[genai-over-reliance-learning-2026|Gao (2026)]], [[ai-use-critical-thinking-medical-students-2026|Arshad (2026)]].
 
 ### Metodi qualitativi
+
+La stessa tradizione può essere estesa all'intero arco di un corso. In uno studio qualitativo esperienziale, [[nouri-ai-research-methodology-students-2026|Nouri, Panahi e Ghalavand (2026)]] hanno raccolto 138 moduli di registrazione dell'esperienza da 14 studenti di Biblioteconomia e Scienze dell'informazione medica lungo un corso di metodi di ricerca di 17 settimane, per poi condurre un'analisi tematica sui resoconti ripetuti e collegati ai partecipanti. Gli studenti hanno descritto l'IA come un compagno di ricerca di supporto che riduceva l'incertezza e li aiutava ad avviare le proposte, segnalando però anche riferimenti fabbricati, un ragionamento indipendente ridotto e l'incertezza se l'uso consentito contasse come supporto all'apprendimento o come imbroglio. Gli autori leggono questo come un mediatore cognitivo che introduce tensione epistemologica ed etica, e sostengono che l'educazione ai metodi di ricerca richieda una guida esplicita alla literacy critica dell'IA, non il solo accesso agli strumenti.
 
 Interviste, focus group e analisi tematica producono resoconti ricchi e contestuali di come studenti e insegnanti vivono gli strumenti di IA, dei significati che vi attribuiscono, e delle tensioni e dei danni che le misure standardizzate non colgono. [[hazra-safetutors-pedagogical-safety-2026|La ricerca sulla sicurezza dei tutor di IA]] e [[ai-changing-teaching-workflows|su come l'IA cambia i flussi di lavoro dell'insegnamento]] si basano pesantemente su evidenze qualitative. Si veda la pagina concetto dedicata alla [[qualitative-research|ricerca qualitativa]] per il trattamento completo degli approcci qualitativi — analisi tematica, grounded theory, fenomenologia/fenomenografia, analisi del discorso, osservazione ed etnografia, studi di caso, e interviste/focus group — ciascuno con [[rubrics|esemplari]] dalla knowledge base.
 

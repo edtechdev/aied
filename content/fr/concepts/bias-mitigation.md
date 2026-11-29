@@ -2,7 +2,7 @@
 connected_resources: [writing-rhetoric-studies-in-the-loop]
 title: "Réduction des biais"
 created: "2026-07-14T10:44:35-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 technology: [generative-ai, llm]
@@ -12,10 +12,14 @@ level: [higher ed, k 12]
 confidence: high
 connected_faqs: [ai-bias-fairness-education]
 translation_of: concepts/bias-mitigation
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-27T01:40:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -86,6 +90,8 @@ La recherche illustre plusieurs stratégies complémentaires :
 - **L'audit de toute la chaîne de traitement :** [[antiskillbench-persona-skills-privacy-2026|l'audit des personas et des compétences]] et des audits systématiques comme l'étude du filtre paternaliste montrent l'intérêt d'auditer les modèles selon diverses conditions d'identité avant le déploiement.
 - **La mesure de l'équité est largement absente là où l'analyse se met à l'échelle.** Une revue de cadrage PRISMA-ScR de 421 études appliquant le TAL à l'évaluation de l'enseignement par les étudiants a trouvé une métrique formelle d'équité dans seulement 8 études (1.9%) et un risque d'usage institutionnel dans 18, alors que les limitations des études apparaissaient dans 70.5% et les protections de la vie privée dans 42.3% ; les auteurs lisent cette coexistence comme l'adoption des [[llm|LLM]] élargissant le répertoire technique sans gains proportionnels en validation ni en reporting sur l'usage responsable ([[nlp-student-evaluation-teaching-scoping-review-2026|Eicher et da Silva (2026)]]).
 - **La taille du groupe n'est pas un indicateur du désavantage :** deux des six méthodes d'équité a posteriori ont orienté les corrections vers des groupes déjà avantagés parce qu'elles utilisaient la taille du groupe pour définir le désavantage ; réattribuer le désavantage selon la disparité observée a réorienté une méthode mais a laissé l'autre ne modifier aucune prédiction — une limite à ce que la réduction a posteriori peut prétendre ([[fairness-theatre-early-warning-systems-2026|McConvey et al. (2026)]]).
+
+[[villegas-ch-algorithmic-bias-reweighting-2026|Villegas-Ch et coll. (2026)]] ont comparé la repondération au débiaisement adverse sur deux jeux de données de prédiction et ont constaté qu'aucun des deux ne dominait : l'entraînement adverse augmentait l'exactitude dans ASSISTments tout en élargissant deux mesures de disparité, et le schéma s'inversait dans OULAD.
 
 ## Mitigation across the AI pipeline
 

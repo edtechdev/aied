@@ -6,12 +6,16 @@ foundations: [learning-design]
 pedagogy: [constructivist, learning-theories, metacognition, prior-knowledge, scaffolding]
 technology: [personalized-learning, student-modeling]
 confidence: high
-updated: "2026-11-08T13:51:25-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/prior-knowledge"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -45,7 +49,7 @@ Aktivasi pengetahuan awal adalah salah satu temuan paling kokoh dalam [[learning
 - **Ia tidak selalu memprediksi siapa yang melakukan kerja yang menggerakkan pembelajaran.** Dalam studi [[learning-by-teaching|belajar-dengan-mengajar]] lima hari bersama 23 tutor sekolah menengah pertama, skor tes sebelumnya tidak memprediksi porsi respons pembangunan pengetahuan yang dihasilkan seorang tutor, dan tutor berpengetahuan awal rendah yang membangun pengetahuan berakhir secara statistik setara dengan rekan berpengetahuan awal tinggi ([[knowledge-building-tutor-learning-2026|Ameen et al., 2026]]).
 - **Ia membentuk penafsiran.** Pembelajar menafsirkan informasi baru melalui apa yang sudah mereka yakini. Ketika keyakinan itu keliru ([[misconceptions|miskonsepsi tentang AI]]), pengetahuan awal dapat *mengganggu* pembelajaran, yang membuat pengajaran harus memunculkan dan menangani miskonsepsi alih-alih mengasumsikan titik awal yang netral.
 - **Ia menggerakkan pemodelan siswa.** Untuk mempersonalisasi, sistem AI harus memperkirakan keadaan pengetahuan awal pembelajar — dasar [[knowledge-tracing|pelacakan pengetahuan]], pemodelan siswa, dan [[scaffolding|perancah]] adaptif. Mutu perkiraan ini menentukan apakah adaptasi benar-benar membantu atau menyesatkan.
-- **Isi pengetahuan menentukan proses mana yang direkrut latihan.** Apakah pembelajaran bergantung pada memori atau pada induksi ditentukan oleh struktur pengetahuan awal sasarannya: [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger & Carvalho (2025)]] mengikuti kerangka KLI dalam membedakan komponen pengetahuan dengan kondisi dan respons konstan (fakta, diperoleh melalui memori dan latihan pengambilan kembali) dari yang memiliki kondisi dan respons variabel (keterampilan, diperoleh melalui induksi dan generalisasi ke masukan baru) — yang menjadi sebab campuran optimal contoh terkerjakan dan latihan berbeda untuk konten fakta versus konten keterampilan.
+- **Isi pengetahuan menentukan proses mana yang direkrut latihan.** Apakah pembelajaran bergantung pada memori atau pada induksi ditentukan oleh struktur pengetahuan awal sasarannya: [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger & Carvalho (2025)]] mengikuti kerangka KLI dalam membedakan komponen pengetahuan dengan kondisi dan respons konstan (fakta, diperoleh melalui memori dan latihan pengambilan kembali) dari yang memiliki kondisi dan respons variabel (keterampilan, diperoleh melalui induksi dan generalisasi ke masukan baru) — yang menjadi sebab campuran optimal [[worked-examples|contoh yang dikerjakan]] dan latihan berbeda untuk konten fakta versus konten keterampilan.
 
 ## Pengetahuan awal di era AI
 
@@ -54,10 +58,11 @@ AI generatif telah menjadikan pengetahuan awal pertimbangan desain yang sentral 
 - **Risiko pelewatan.** [[agentic-ai-pedagogical-best-practice-2026|AI agensik proaktif]] yang mengambil lebih dulu dan menyodorkan konten dapat melewati latihan pengambilan kembali yang mengaktifkan pengetahuan awal — pembelajar tidak pernah perlu mengingat kembali atau mengintegrasikan apa yang mereka ketahui sebelum menerima jawaban. Ini salah satu dari enam risiko pedagogis yang diidentifikasi dalam kerangka praktik terbaik pendidikan [[agentic-ai|agensik]], dan ia terhubung langsung ke [[cognitive-offloading|Ketergantungan Berlebih]] dan prinsip [[desirable-difficulties|kesulitan yang diinginkan]] bahwa pemrosesan penuh usaha menopang pembelajaran yang tahan lama.
 - **Pengetahuan awal membentuk pola pengalihdayaan, bukan hanya hasilnya.** Dalam studi penulisan sintesis, klaster berpengetahuan tinggi dengan pengalihdayaan minimal menulis 80% esainya berbanding 2% bagi klaster dengan pengalihdayaan terberat (rata-rata 25.1 prompt), sehingga volume prompt menjejaki pengetahuan awal alih-alih usaha ([[cognitive-offloading-llm-synthesis-writing|Poquet et al. (2026)]]).
 - **Kesenjangan manfaat berlipat.** Karena penggunaan AI yang produktif bergantung pada apa yang sudah diketahui pembelajar, siswa dengan pengetahuan awal lebih kuat memanfaatkannya lebih baik sementara pemula paling mungkin memperlakukannya sebagai pengganti — risiko distribusional yang dapat melebarkan kesenjangan capaian bahkan ketika aksesnya setara ([[lodge-loble-cognitive-offloading-2026|Lodge & Loble (2026)]]).
-- **Penyalaan awal dan aktivasi sebagai desain.** [[genai-mindtool-generative-learning|Pendekatan mindtool GenAI]] dengan sengaja "menyiapkan tugas belajar" dengan mengaktifkan pengetahuan awal dan rasa ingin tahu melalui pertanyaan pemancing, visual yang dihasilkan AI, dan analogi (mis., "Apa yang sudah Anda ketahui tentang ekosistem?") sebelum memperkenalkan konten baru — memodelkan jalur pengambilan-dan-integrasi alih-alih jalur penyediaan jawaban.
-- **Pemodelan siswa dan memori.** Sistem AI kian memodelkan keadaan pengetahuan awal dan memori longitudinal pembelajar (mis., memasukkan keadaan pengetahuan awal dan kurva lupa ke dalam memori tutoring), yang memungkinkan pengulangan berjarak dan tinjauan adaptif yang membangun di atas apa yang sudah diketahui tiap pembelajar.([[nie-personavlm-long-term-personalization-2026|Nie, 2026]])
+- **Penyalaan awal dan aktivasi sebagai desain.** [[genai-mindtool-generative-learning|Pendekatan mindtool GenAI]] dengan sengaja "menyiapkan tugas belajar" dengan mengaktifkan pengetahuan awal dan rasa ingin tahu melalui pertanyaan pemancing, visual yang dihasilkan AI, dan [[metaphors-and-analogies|analogi]] (mis., "Apa yang sudah Anda ketahui tentang ekosistem?") sebelum memperkenalkan konten baru — memodelkan jalur pengambilan-dan-integrasi alih-alih jalur penyediaan jawaban.
+- **Pemodelan siswa dan memori.** Sistem AI kian memodelkan keadaan pengetahuan awal dan memori [[longitudinal-research|longitudinal]] pembelajar (mis., memasukkan keadaan pengetahuan awal dan kurva lupa ke dalam memori tutoring), yang memungkinkan pengulangan berjarak dan tinjauan adaptif yang membangun di atas apa yang sudah diketahui tiap pembelajar.([[nie-personavlm-long-term-personalization-2026|Nie, 2026]])
 - **Tuas adaptasi yang dipersonalisasi.** Karena pembelajar berbeda jauh dalam pengetahuan awal, adaptasi harus disetel ke individu — argumen inti bagi [[personalized-learning|pembelajaran yang dipersonalisasi]] dan [[scaffolding|perancah]] adaptif yang menemui pembelajar pada keadaan aktualnya alih-alih pada asumsi rata-rata kelas.
-- **Pengetahuan awal adalah satu-satunya karakteristik pembelajar yang memoderasi dukungan adaptif.** Pembelajar yang sudah mengetahui materi memperoleh lebih banyak (g = 0,74; CI 95% [0,42, 1,05]) daripada yang belum (g = 0,63 [0,46, 0,80]), dan keduanya mendapat manfaat, yang cocok dengan adaptivitas yang menarik bantuan redundan alih-alih pembalikan keahlian ([[gao-adaptive-support-collaborative-learning-meta-2026|Gao et al., 2026]]).
+- **Pengetahuan awal adalah satu-satunya karakteristik pembelajar yang memoderasi dukungan adaptif.** Pembelajar yang sudah mengetahui materi memperoleh lebih banyak (g = 0,74; CI 95% [0,42, 1,05]) daripada yang belum (g = 0,63 [0,46, 0,80]), dan keduanya mendapat manfaat, yang cocok dengan [[adaptive-learning|adaptivitas]] yang menarik bantuan redundan alih-alih pembalikan keahlian ([[gao-adaptive-support-collaborative-learning-meta-2026|Gao et al., 2026]]).
+- **Kerangka yang berangkat dari kesenjangan.** [[bridging-instructional-design-framework-math|Kerangka desain instruksional penjembatanan]] untuk matematika memperlakukan kriteria pedagogis yang hilang, bukan alat yang hilang, sebagai masalahnya, dan mengurutkan sumber daya digital terhadap pengetahuan awal yang hendak dibangun oleh masing-masing.
 
 ## Implikasi bagi desain AI dalam pendidikan
 

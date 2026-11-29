@@ -1,7 +1,7 @@
 ---
 title: 環境教育
 created: "2026-10-10T22:31:14-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [inquiry-based-learning, situated-learning, critical-pedagogy]
@@ -11,10 +11,14 @@ institutions: [educational-policy-ai, governance]
 discipline: [environmental education]
 confidence: medium
 translation_of: concepts/environmental-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -47,7 +51,7 @@ connected_articles: [daniel-ai-sustainability-scoping-review-2026, ai-assisted-i
 
 ## AI による環境と気候のトピックの教育
 
-最も強い証拠は、気候変動を社会科学的論争問題として用いた三群の準実験です。構造化された[[inquiry-based-learning|探求]]の課題の中で AI のパートナーと働いた学生は、探求のみの仲間（d = 0.69）と従来の指導（d = 1.88）を意思決定のルーブリックで上回り、最も大きな向上は、学生が最も弱い状態で入った段階——監視と適応的な管理、そして代替案の生成——に見られました。AI 条件は、探求の*代替ではなく追加*であり、データの収集と分析は群をまったく区別しませんでした。これは、AI が証拠の収集ではなくトレードオフについての推論を支えたことを示唆しています。（[[ai-assisted-inquiry-ssi-climate|Gousopoulos (2026)]]）
+最も強い証拠は、気候変動を社会科学的論争問題として用いた三群の準実験です。構造化された[[inquiry-based-learning|探求]]の課題の中で AI のパートナーと働いた学生は、探求のみの仲間（d = 0.69）と従来の指導（d = 1.88）を意思決定の[[rubrics|ルーブリック]]で上回り、最も大きな向上は、学生が最も弱い状態で入った段階——監視と適応的な管理、そして代替案の生成——に見られました。AI 条件は、探求の*代替ではなく追加*であり、データの収集と分析は群をまったく区別しませんでした。これは、AI が証拠の収集ではなくトレードオフについての推論を支えたことを示唆しています。（[[ai-assisted-inquiry-ssi-climate|Gousopoulos (2026)]]）
 
 [[curriculum-design|カリキュラム]]の水準では、AI-SEE フレームワークは、持続可能性のモジュールを後付けするのではなく、四つの柱（知能駆動、グリーンによる力づけ、責任による主導、実践との統合）にわたって AI を[[engineering-education|工学のカリキュラム]]全体に統合します。144 名の学生によるパイロットは、個人的、学問的、職業的、社会的な水準にわたって、持続可能性の意識と行動的な[[student-engagement|関与]]の向上を報告しました。著者たちは、これが単一機関の、自己報告による、単一時点のインタビュー証拠であり、中国の一つの交通プログラムからのものであると注意しています。（[[liu-ai-sustainable-engineering-education-2026|Liu (2026)]]）
 

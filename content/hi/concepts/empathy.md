@@ -1,7 +1,7 @@
 ---
 title: "सहानुभूति"
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-11-20T04:25:00-05:00"
+updated: "2026-11-29T13:13:17-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [professional-training, experiential-learning, social-emotional-learning]
@@ -11,10 +11,14 @@ audience: [instructors, medical educators, curriculum designers, researchers]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/empathy
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-10"
@@ -47,6 +51,8 @@ AI तीन अलग बिंदुओं पर प्रवेश करत
 3. **AI एक सहानुभूतिपूर्ण कर्ता के रूप में।** वे [[conversational-ai|चैटबॉट]] जो रोगी, कोच या साथी की भूमिका निभाते हैं और समझदार दिखने के लिए डिज़ाइन किए गए हैं, जिससे यह प्रश्न उठता है कि सहानुभूति वास्तविक है, प्रदर्शित है, या मानव संपर्क का विकल्प है।
 
 पहले दो शिक्षार्थियों के बारे में हैं; तीसरा प्रणालियों के बारे में। जो पेज इन्हें मिला देता है वह "AI सहानुभूति सुधारता है" जैसे दावे पैदा करेगा जिनके तीन अलग अर्थ होते हैं।
+
+[[deskilling|कौशल-क्षय]] भावात्मक क्षेत्र तक भी पहुँचता है, जब सहानुभूति स्वयं किसी मशीन को सौंप दी जाती है।
 
 ## क्या सहानुभूति सिखाई जा सकती है?
 

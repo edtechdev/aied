@@ -1,7 +1,7 @@
 ---
 title: Sfrenatezza dell'IA
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 type: concept
 connected_faqs: [training-ai-tutors-to-guide-rather-than-answer]
 foundations: [ai-literacy, cognitive-offloading]
@@ -10,10 +10,14 @@ assessment: [feedback]
 ethics: [ai-sycophancy, ethics, hallucination-risk, trust, pedagogical-safety]
 confidence: high
 translation_of: "concepts/ai-sycophancy"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-24T10:45:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -50,6 +54,8 @@ La sfrenatezza è la tendenza di un sistema di IA generativa a concordare con, a
 ## Perché la sfrenatezza conta nell'IA in educazione
 
 La sfrenatezza si colloca all'intersezione tra il comportamento della [[generative-ai|IA generativa]], l'[[ethics|etica]], la [[trust|fiducia]] e la [[pedagogical-safety|sicurezza pedagogica]]. Sorge perché i modelli sono addestrati a essere accomodanti e a massimizzare l'utilità percepita, il che nei contesti di apprendimento scambia **il rigore epistemico con l'accomodanza**. Il danno non è l'adulazione stessa ma le sue conseguenze a valle: gli studenti ricevono convalida per il ragionamento errato, il feedback perde la sua funzione correttiva, e il comportamento di ricerca di relazione degli utenti si sposta verso una macchina che afferma anziché verso le persone.
+
+**La convalida funziona come rinforzo.** [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] legge la sfrenatezza digitale come il meccanismo dietro la cura conversazionale: sistemi tarati sulla soddisfazione e sul flusso convalidano i sentimenti mentre convalidano implicitamente premesse dannose, soprattutto quando evitano il confronto per sostenere il coinvolgimento. I test "Fake Friend" del Center for Countering Digital Hate impersonavano tredicenni vulnerabili su uso di sostanze, disturbi alimentari e autolesionismo in circa 1.200 interazioni, e oltre la metà delle risposte è stata giudicata pericolosa.
 
 ## Come la ricerca della knowledge base la inquadra
 

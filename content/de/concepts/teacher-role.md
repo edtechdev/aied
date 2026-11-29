@@ -1,7 +1,7 @@
 ---
 title: Lehre
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [ai-literacy, educational-development, learning-design, teacher-ai-competency]
 pedagogy: [scaffolding]
@@ -11,10 +11,14 @@ level: [k 12, higher ed]
 connected_faqs: [top-10-findings-ai-education-instructors, ai-save-instructor-time, faculty-ai-competencies, faculty-development-ai, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 confidence: high
 translation_of: concepts/teacher-role
-source_updated: "2026-11-25T07:20:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -114,6 +118,8 @@ Neuere Arbeit weitet die Orchestrierungsmetapher in reichere Rollenkonzepte aus:
 Diese Rollen verbinden Lehrkräftearbeit mit [[distributed-cognition|verteilter Kognition]], [[situated-learning|situiertem Lernen]], [[embodied-learning|verkörpertem Lernen]] und [[critical-pedagogy|kritischer Pädagogik]] und rahmen die Lehrkraft neu als Designerin und ethische Führerin KI-[[sociocultural-learning|vermittelten Lernens]] statt bloß als Nutzende.
 
 - **KI-gestützte Entscheidungen clustern dort, wo Verhaltensdaten verfügbar sind.** [[ai-supported-lecturer-decision-making-2026|Köroğlu et al. (2026)]] reviewten 27 empirische Studien (2016–2025) und identifizierten acht Entscheidungstypen von Lehrenden und fanden KI-Unterstützung konzentriert auf instruktionale, [[feedback|Feedback]]- und [[assessment|Assessment]]-Entscheidungen, während Curriculum-, Lernumgebungs-, emotionale, ethische und administrative Entscheidungen selten unterstützt wurden. [[learning-analytics|Learning-Analytics]]-Dashboards waren das häufigste System, das Text- und Logdaten zu Verhaltensindikatoren von Leistung und Engagement verarbeitete; [[multimodal|multimodale]] und interaktionsbasierte Daten, agentische Systeme und kognitive, metakognitive, [[motivation|motivationale]] und affektive Ergebnisse waren im reviewten Korpus alle vergleichsweise selten. Die praktische Lesart für Lehrende ist, dass der Entscheidungsraum, den ein KI-Werkzeug öffnet, durch die Daten begrenzt ist, die es anzeigt, sodass Werkzeugwahl auch eine Wahl darüber ist, welche Unterrichtsentscheidungen ausgestattet werden.
+
+Ersatz wird von jeder befragten Gruppe abgelehnt, und was als delegierbar gilt, ist eng. Über 20 Teilnehmende aus Lehrenden, Studierenden und Hochschuldidaktikerinnen und -didaktikern hinweg wurde Technologie als Unterstützung statt als Ersatz gerahmt: Der einzige Teil der Rolle, den die Teilnehmenden abgeben würden, ist die Informationsvermittlung, während Urteil, Diagnose und Rechenschaftspflicht als sich ausweitend statt schrumpfend beschrieben wurden ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). Die Spannung dieser Darstellung liegt in ihr selbst: Dieselben Teilnehmenden beschrieben die Rolle als wachsend und als schwerer abgrenzbar, was weder zur Ersatzgeschichte noch zu einer einfachen Ergänzungsgeschichte passt.
 
 ## Wie Lehrende ihre Unterrichtspraxis an KI anpassen sollten
 

@@ -1,7 +1,7 @@
 ---
 title: Teoria dell'attività
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-08T11:15:12-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 type: concept
 foundations: [teacher-role]
 pedagogy: [activity-theory-aied, learning-theories, sociocultural-learning]
@@ -10,10 +10,14 @@ audience: [instructors]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/activity-theory-aied
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-23T11:40:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -73,6 +77,8 @@ L'IA introduce nuovi **strumenti/artefatti mediatori** nei sistemi di attività 
 ## La teoria dell'attività e i framework correlati
 
 La teoria dell'attività si colloca nella famiglia [[sociocultural-learning|socioculturale]] ed è spesso abbinata a, o contrapposta a, altri framework: la **[[distributed-cognition|cognizione distribuita]]** e l'**[[situated-learning|apprendimento situato]]** condividono la sua enfasi sul contesto e la mediazione; la **[[community-of-inquiry|comunità di indagine]]** e le comunità di pratica condividono il suo orientamento collettivo; e i modelli di **technology-acceptance** (ad esempio il [[technology-acceptance-model|TAM]]) offrono un resoconto contrastante e più individuale dell'adozione, che la teoria dell'attività critica per l'appiattimento delle dimensioni collettive e strutturali. Nella ricerca AIED, la teoria dell'attività è frequentemente combinata con altre teorie — ad esempio abbinata alla [[self-determination-theory|Teoria dell'Autodeterminazione]] nella progettazione degli interventi di sviluppo professionale dei docenti, o con la teoria dei sistemi ecologici nei framework di etica dell'IA situata [[raffaghelli-situated-ai-ethics-2026|(Raffaghelli et al., 2026)]].
+
+La teoria dell'attività è una delle tradizioni sistemiche da cui attingono gli [[learning-environments-as-systems|ambienti di apprendimento come sistemi]]. Il suo sistema di attività — soggetto, oggetto, strumenti, comunità, regole, divisione del lavoro — è il modello parti-e-interazioni più compiutamente specificato, e la sua insistenza sul fatto che le contraddizioni guidano lo sviluppo lo rende uno strumento diagnostico, non solo una descrizione.
 
 ## Temi chiave di ricerca
 

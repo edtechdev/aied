@@ -1,7 +1,7 @@
 ---
 title: 교육 분야 AI 개입 평가
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-11-08T00:14:58-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [agentic-ai, teacher-role]
 technology: [generative-ai, human-in-the-loop-ai, llm]
@@ -12,10 +12,14 @@ connected_faqs: [top-10-findings-ai-education-instructors, research-gaps-aied, d
 confidence: high
 methods: [benchmark]
 translation_of: concepts/ai-ed-evaluation
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-23T11:40:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -31,7 +35,7 @@ connected_articles: [tutor-case-bench-challenging-behaviors-2026, vira-bench-ped
 ## 생각해 볼 질문들
 
 - AI 튜터링 도구가 '작동하는지'를 여러분은 어떻게 판단하겠습니까? 대표 정확도 수치를 넘어, 그것이 실제로 학습을 향상한다는 것을 납득시킬 어떤 증거가 필요합니까?
-- 핵심 발견 하나는 신뢰성이 타당성을 보장하지는 않는다는 것입니다. 루브릭과는 높이 일치하면서도 좋은 교수가 무엇인지를 잘못 판단할 수 있습니다. 안정되고 반복 가능한 AI가 왜 여전히 틨릴 수 있습니까?
+- 핵심 발견 하나는 신뢰성이 타당성을 보장하지는 않는다는 것입니다. 루브릭과는 높이 일치하면서도 좋은 교수가 무엇인지를 잘못 판단할 수 있습니다. 안정되고 반복 가능한 AI가 왜 여전히 틀릴 수 있습니까?
 - 평가는 영역에 특정해야 합니다. 한 교과에서 작동하는 벤치마크가 다른 교과에서는 오도할 수 있습니다. 어떤 AI 도구에 관한 빛나는 벤치마크 결과를 볼 때, 그 맥락에 관해 무엇을 점검하겠습니까?
 - 시스템이 판단되는 '정답(ground truth)'은 흔히 논쟁적입니다. 무엇이 옳은 답이나 성적인가는 전문가와 학문 사이에서도 다릅니다. 그 불확실성이 어떤 평가에 대한 신뢰를 어떻게 복잡하게 만듭니까?
 - 연구는 텍스트 기반 LLM 평가자가 언어화된 행동을 특혜하고 암묵적 맥락을 낮게 반영한다고 보여 줍니다. 이른바 '명시적 단서 편향'입니다. 기계가 명백한 것만 보기 때문에 어떤 종류의 좋은 교수를 체계적으로 놓칠 수 있습니까?

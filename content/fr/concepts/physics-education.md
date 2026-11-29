@@ -1,7 +1,7 @@
 ---
 title: "L'enseignement de la physique"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [socratic-method]
@@ -12,10 +12,14 @@ level: [higher ed]
 confidence: high
 connected_resources: [teacher-dev]
 translation_of: concepts/physics-education
-source_updated: "2026-11-23T10:40:00-05:00"
+source_updated: "2026-11-24T10:35:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -31,6 +35,7 @@ ai_assist:
 connected_concepts: [stem-education, socratic-method, intelligent-tutoring, computational-thinking, ai-literacy, trust-calibration, student-experience, assessment-validity, bias-mitigation, equity-in-ai-education, automated-assessment, educational-measurement, learning-analytics, professional-training, simulation, generative-ai, higher-ed, discipline-specific-aied, chemistry-education, biology-education]
 connected_articles: [beznosko-local-ai-rag-physics-oer-2026, high-school-genai-acceptance-tam-physics-2026, genai-video-engineering-physics-workflow-2026, wang-teacher-student-centered-agents-physics-2026, omniphys-multimodal-physics-benchmark-2026, benzion-ai-physics-simulations-virtual-lab, hashmi-socratic-physics-chatbot-2025, socratic-ai-physics-tutor-taxonomy-2026, fouad-bentley-trust-utility-gap-physics-2026, becker-chatgpt-typology-physics-2026, llm-computational-thinking-physics-2026, ai-scoring-language-bias-physics, multiagent-classroom-dual-process-physics-teachers-2026, physics-chatbot-epistemological-beliefs-2026, ai-generated-smartphone-circular-motion-lab-2026, genai-ar-physics-simulation-prompt-2026, embodied-inquiry-ai-facilitator-physics-2026, probing-ai-generated-physics-solutions-2026, genai-assisted-problem-posing-physics-2026, airis-cognitively-activated-ai-physics-2026, ai-grading-handwritten-physics-2026, zammel-mllm-kinematics-graph-grading-2026, ai-particle-physics-education-redesign-2026, mechanics-cognitive-diagnostic-physics-2026, physics-students-llm-perceptions-instruction-2026, ai-assisted-physics-lab-report-assessment-2026, physicsmate-bengali-secondary-physics-benchmark-2026, ai-university-physics-education-review-2026, structured-genai-training-physics-problem-solving-rct-2026, kestin-ai-tutoring-outperforms-active-learning-rct-2025, wang-genai-metacognitive-prompting-preconceptions-2026, nauryzbayeva-ai-physics-education-future-engineers-2026, liang-quantum-education-textbooks-2026, hirschenberger-lecture-board-readability-2026, hahn-ai-worked-examples-physics-undergraduate-2026]
 ---
+
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
 
 > **L'enseignement de la physique (Physics Education)** — l'étude de la manière dont les étudiants apprennent la physique et de la façon de l'enseigner plus efficacement, englobant le tutorat par IA [[intelligent-tutoring|socratique]], l'évaluation de la [[computational-thinking|pensée informatique]], la [[trust|confiance]] des étudiants et les modes d'adoption de l'IA, la validité de la notation automatisée, ainsi que la formation des enseignants. La recherche sur l'enseignement de la physique se distingue par sa spécificité disciplinaire : elle explore la manière dont les outils d'IA interagissent avec les exigences cognitives propres au raisonnement physique — la pensée visuo-spatiale, la modélisation mathématique, la pensée abstraite des systèmes et la [[problem-solving|résolution de problèmes]] en plusieurs étapes.
@@ -59,6 +64,8 @@ La [[research-methods-aied|recherche]] en enseignement de la physique est devenu
 **Un usage structuré, pas seulement une adoption.** Les études d'adoption ci-dessus décrivent qui utilise l'IA et à quel point il lui fait confiance. Un autre courant de recherche demande ce que la conception pédagogique devrait faire de cet usage, et les données probantes multi-établissements à ce sujet étaient rares. **[[paul-pair-framework-genai-active-learning-physics-2026|Paul et coll. (2026)]]** ont appliqué le protocole en quatre étapes Physics AI-Replication dans 11 sections d'algèbre et de calcul différentiel de quatre établissements : identifier un problème difficile, obtenir une explication et une solution de l'IA, demander des exercices similaires, puis les résoudre de façon autonome avant de vérifier.
 
 Les perceptions étaient cohérentes d'un campus à l'autre. Sur 358 étudiants inscrits, 235 ont été interrogés (65.6%); 90.9% attribuaient au protocole une meilleure compréhension conceptuelle et 97.7% jugeaient utile la pratique répliquée; la confiance après l'engagement s'élevait en moyenne à 7.18 sur une échelle de 1–10, avec des moyennes par établissement de 6.86 à 7.52; et le thème [[qualitative-research|qualitatif]] dominant se maintenait entre 60.6% et 67.6% sur chaque site. La confiance suivait ces deux bénéfices du protocole (r_s = 0.37 et 0.35) mais pas la fréquence d'usage de l'IA (r_s = 0.02) — la variable que mesure habituellement la littérature sur l'adoption.
+
+**La livraison conversationnelle ajoute de l'utilisabilité, non de l'apprentissage, aux exemples résolus.** Un exemple résolu livré par chatbot améliorait l'utilisabilité (d = 0,88) par rapport à un script de cours magistral, mais ne différait pas d'un exemple résolu statique apparié sur les gains au test de concepts dans neuf groupes de répétition d'électrodynamique randomisés par grappes, et l'exemple statique menait encore lors du suivi à quatre semaines ([[hahn-ai-worked-examples-physics-undergraduate-2026|Hahn et coll. (2026)]]).
 
 **Les croyances épistémologiques suivent la préférence de comportement du chatbot.** Dans un grand cours de calcul, 52% des étudiants préféraient un chatbot débutant par une enquête guidée et ne répondant que sur demande, et ils obtenaient des scores plus élevés au total EBAPS (p = 0.029) — des différences qui ne résistaient pas à une correction de Bonferroni, ce qui rend l'association suggestive plutôt que concluante ([[physics-chatbot-epistemological-beliefs-2026|Sirnoorkar et Mamidpalliwar (2026)]]).
 

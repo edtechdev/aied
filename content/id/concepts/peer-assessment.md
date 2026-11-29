@@ -8,12 +8,16 @@ assessment: [ai-feedback-quality, formative-assessment, group-work]
 confidence: high
 discipline: [writing education]
 audience: [learners, instructors]
-updated: "2026-11-08T13:51:25-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/peer-assessment"
-source_updated: "2026-11-22T11:45:00-05:00"
+source_updated: "2026-11-29T13:40:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -69,6 +73,8 @@ Pola desain yang dominan menjaga sejawat sebagai pusat dan menambahkan AI di sek
 Implementasi 2024 yang sama memiliki tulisan kedua yang membaca refleksi untuk melihat bagaimana siswa menggambarkan alat itu alih-alih bagaimana mereka menilai umpan baliknya. [[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman dkk. (2026)]] mengkodekan refleksi revisi dari 13 bagian dan 10 mata kuliah, dan menemukan hanya sekitar separuh siswa yang mengadopsi peran antropomorfis yang ditawarkan prompt: tutor (28.6%) dan kolaborator (23.1%). Sisanya memilih alat atau sumber daya (9.9%), teman atau sejawat (7.7%), robot atau komputer (7.7%), atau skema mereka sendiri. Para penulis membaca penempatan itu sebagai intinya: siswa menempatkan chatbot di pinggiran ekologi menulis yang pusatnya adalah siswa, para sejawat, dan instruktur.
 
 Pola itu menggeneralisasi ke penulisan profesional. [[gift-ai-pairr-business-writing-2025|MacArthur et al. (2025)]] menerapkan PAIRR pada mata kuliah penulisan bisnis tingkat atas di mana lima tugas besar masing-masing menuntut draf, analisis audiens, tinjauan sejawat oleh 2–3 sejawat, dan revisi (34 dari 46 siswa terdaftar berpartisipasi; 69% multibahasa). Siswa menghargai umpan balik AI tetapi kadang merasa terlalu umum, dan menghargai pengetahuan kontekstual sejawat — "sejawat saya melihatnya dari perspektif pemberi kerja… ChatGPT tidak begitu melakukannya." Seperempat refleksi terkode dalam studi PAIRR yang lebih besar menyatakan skeptisisme terhadap umpan balik AI atau mencatat ketidakakuratan, yang dibaca para penulis sebagai perkembangan literasi AI. Studi ini deskriptif dan khas mata kuliah.
+
+Adopsi, bukan kualitas, adalah kendala yang mengikat. Sebuah asisten inline dalam platform learnersourcing menghasilkan umpan balik yang memenuhi sebagian besar kriteria kualitasnya sendiri di antara 433 siswa, tetapi siswa hanya merevisi 9% dari 7.670 contoh, dan umpan balik yang dinilai berdasarkan penyelesaian tidak memberi mereka alasan untuk menindaklanjutinya ([[pozdniakov-ai-peer-feedback-minimal-adoption-2026|Pozdniakov dkk., 2026]]).
 
 ## GenAI sebagai perancah di dalam umpan balik sejawat dan penilaian kelompok
 

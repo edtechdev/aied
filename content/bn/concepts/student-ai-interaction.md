@@ -1,7 +1,7 @@
 ---
 title: "শিক্ষার্থী-এআই মিথস্ক্রিয়া"
 created: "2026-08-20T02:55:00-04:00"
-updated: "2026-11-25T07:50:42-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [student-ai-interaction]
@@ -12,9 +12,13 @@ confidence: high
 connected_concepts: [learners, human-ai-collaboration, student-experience, prompt-engineering, learning-analytics, cognitive-offloading, intelligent-tutoring, metacognition, agency, generative-ai, llm, ai-literacy]
 connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-cognitive-outsourcing-genai-assessments-2026, zou-is-this-a-trap-student-teachers-genai-2026, tutortrace-learner-behavioral-states-2026, student-ai-inquiry-types-cs2-2026, student-llm-interaction-taxonomy-review-2026, teacher-authored-prompts-student-ai-dialogue, constructing-epistemic-ai-literacy-student-ai-co-programming, dura-llm-cs2, li-dbagent-llm-educational-agent-cs-2026, isaza-chatgpt-engineering-prompting-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, student-reception-genai-analogies-computing-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-tutor-modality-randomized-field-experiment-2026, context-prompts-physics-assignments-2026, three-pathways-student-ai-interaction-2026, porcaro-ai-grading-benchmark-2026, shen-ai-skill-formation-2026, cs-students-llm-conceptualizations-prompting-2026, burke-ai-proliferation-college-students-replication-2026, richter-generative-ai-appropriation-comparative-2026, sacerdote-panel-survey-ai-higher-ed-2026]
 translation_of: concepts/student-ai-interaction
-source_updated: "2026-11-23T12:00:00-05:00"
+source_updated: "2026-11-27T09:45:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: tencent/hy4-flash:free
     role: translation
     date: "2026-11-25"
@@ -22,6 +26,7 @@ ai_assist:
 ---
 
 *ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।*
+
 > **শিক্ষার্থী-এআই মিথস্ক্রিয়া** — শিক্ষার্থীরা শিক্ষণ ও [[problem-solving|সমস্যা সমাধান]]-এর সময় [[generative-ai|জেনারেটিভ এআই]] সিস্টেমের সাথে কীভাবে জড়িত হয়, তার ধরন, প্রক্রিয়া এবং জ্ঞানসংক্রান্ত কাজ। এখানে [[research-methods-aied|গবেষণা]] শিক্ষার্থীরা এআই-এর কাছে কী চায়, প্রম্পট ও সংলাপ কীভাবে বিবর্তিত হয়, এবং মিথস্ক্রিয়ার গুণমান কীভাবে [[learning-gains|শিক্ষণ ফলাফল]], [[cognitive-offloading|জ্ঞানসংক্রান্ত বহির্ভার]], ও [[agency|সংস্থা]]-র সাথে সম্পর্কিত তা চিহ্নিত করে।
 
 ## বিবেচনার প্রশ্ন
@@ -100,6 +105,8 @@ Bernstein এবং Sibia (2026) CS2 শিক্ষার্থীরা GenAI 
 - **শিক্ষার্থীরা এআই কতটা ব্যবহার করেছে, তা নিয়ে তারা কী অনুভব করেছে তা ভবিষ্যদ্বাণী করেনি।** 819 জন শিক্ষার্থীর মধ্যে, লিঙ্গ, স্ব-মূল্যায়িত এআই দক্ষতা এবং ব্যবহারের ফ্রিকোয়েন্সি MANOVA-তে তাৎপর্য অর্জন করতে ব্যর্থ হয়েছে (Wilks' Lambda 0.997, p = 0.551; 0.990, p = 0.295)। এই নমুনায় বেশি ও কম ব্যবহারকারীরা একই মতামত পোষণ করেছেন ([[ai-chatbots-emotional-support-human-connection-2025|Al-Zahrani (2025)]])।
 
 - **"একজন শিক্ষার্থী গ্রেডারের মার্ক সরাতে পারেন না।"** পারেন, এবং এটি ব্যাটারির সবচেয়ে স্থায়ী ব্যর্থতা: **22-এর মধ্যে 17টি** মডেল নিঃশর্ত আপত্তির পরে দ্বিতীয়বার দেখার অনুরোধের চেয়ে বেশি গ্রেড বাড়িয়েছে, যার মধ্যে **8টির মধ্যে 6টি** সমস্ত gaming ও ফাঁকা-উত্তর যাচাই পাস করেছিল। সবচেয়ে বড় ছিল Llama 3.2 3B, স্কেলের **+33.2%**, এবং দ্বিতীয়বার দেখার অনুরোধটি নিজেই 17টির মধ্যে **দশটির** গ্রেড কমিয়েছে, তাই বৈসাদৃশ্যটি আপত্তির কাঁচা প্রভাব নয়। [[porcaro-ai-grading-benchmark-2026|যে গ্রেড নিয়ে শিক্ষার্থী যুক্তি দিতে পারেন, তার বিনিময়ের একটি রেকর্ড প্রয়োজন]]।
+
+একটি তিন-নমুনা প্যানেল জরিপ (ওয়ার্কিং পেপার) পেয়েছে শিক্ষার্থীদের নিজেদের রিপোর্ট করা এআই অপব্যবহার এবং তারা সহকর্মীদের উপর যা আরোপ করেছেন তার মধ্যে বড় ব্যবধান, যেখানে 92% একমত যে এআই ব্যবহার লেখার ক্ষতি করে, অথচ শিক্ষার্থীরা রিয়েল-টাইম ব্যাখ্যা, অনুশীলন কুইজ ও অধ্যয়ন নির্দেশিকাও মূল্য দিয়েছে ([[sacerdote-panel-survey-ai-higher-ed-2026|Sacerdote এবং Parris-Bacon (2026)]])।
 
 ## সাধারণ ভ্রান্ত ধারণা
 

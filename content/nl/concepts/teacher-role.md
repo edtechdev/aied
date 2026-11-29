@@ -10,11 +10,15 @@ audience: [instructors, faculty developers, learners]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/teacher-role
-source_updated: "2026-11-25T07:20:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -113,6 +117,8 @@ Recent werk verbreedt de orkestratiemetafoor tot rijkere conceptualiseringen van
 Deze rollen verbinden het werk van docenten met [[distributed-cognition|gedistribueerde cognitie]], [[situated-learning|gesitueerd leren]], [[embodied-learning|belichaamd leren]] en [[critical-pedagogy|kritische pedagogie]], en herkaderen de docent als ontwerper en ethische gids van AI-[[sociocultural-learning|gemedieerd leren]] in plaats van louter gebruiker.
 
 - **Door AI ondersteunde beslissingen clusteren waar gedragsdata beschikbaar zijn.** [[ai-supported-lecturer-decision-making-2026|Köroğlu et al. (2026)]] bestudeerden 27 empirische studies (2016 tot 2025) en identificeerden acht typen docentbeslissingen, waarbij AI-ondersteuning geconcentreerd bleek bij beslissingen over instructie, [[feedback]] en [[assessment|beoordeling]], terwijl beslissingen over curriculum, leeromgeving, emotie, ethiek en administratie zelden werden ondersteund. [[learning-analytics]]-dashboards waren het meest voorkomende systeem en verwerkten tekst- en logdata tot gedragsindicatoren van prestatie en betrokkenheid; [[multimodal|multimodale]] en interactiegebaseerde data, agentieke systemen en cognitieve, metacognitieve, [[motivation|motivationele]] en affectieve uitkomsten waren in het bestudeerde corpus allemaal betrekkelijk zeldzaam. De praktische lezing voor docenten is dat de beslissingsruimte die een AI-tool opent, wordt begrensd door de data die ze toont, dus toolkeuze is ook een keuze over welke onderwijsbeslissingen worden ondersteund.
+
+Vervanging wordt door elke bevraagde groep afgewezen, en wat als delegeerbaar wordt gezien is smal. Bij 20 deelnemers, geworven onder onderwijsgevenden, studenten en educatieve ontwikkelaars, werd technologie gekaderd als ondersteuning in plaats van vervanging: het enige deel van de rol dat deelnemers zouden overdragen is informatieoverdracht, terwijl oordeel, diagnose en verantwoording werden beschreven als uitdijend in plaats van krimpend ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). De spanning in dat verslag is intern: dezelfde deelnemers beschreven de rol als groeiend en als moeilijker af te bakenen, wat noch bij het vervangingsverhaal noch bij een simpel augmentatieverhaal past.
 
 ## Hoe docenten hun onderwijspraktijk aan AI aanpassen
 

@@ -1,7 +1,7 @@
 ---
 title: "Lehrkräftebildung"
 created: "2026-08-16T10:55:19-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 connected_faqs: [faculty-development-ai]
@@ -10,10 +10,14 @@ discipline: [teacher education]
 level: [higher ed, k 12, adult learning]
 confidence: high
 translation_of: concepts/teacher-education
-source_updated: "2026-11-24T17:30:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -109,6 +113,7 @@ Ein zentraler Befund über die Lehrkräftebildungsforschung hinweg ist die Lück
 - **Die Artikulieren-vs.-Vollziehen-Lücke schließen.** Lehrkräfte behaupten oft operative KI-Fähigkeiten, kämpfen aber damit, sie pädagogisch anzuwenden; PD gestalten, das von Wissen zu vollzogener Praxis geht ([[teachers-ai-knowledge-genai-lesson-planning-2026|Lektionsplanung]]).
 - **Simulierte Praxis nutzen, um Vorbereitung zu skalieren.** [[educasim-cs1-instructional-practice|EducaSim]]-artige simulierte Klassenzimmer geben Lehrkräften in Ausbildung kostengünstige, hochfrequente Praxis mit Feedback —, eine Ergänzung zu begrenztem Live-Coaching.
 - **Überzeugungen und Vertrauen adressieren.** [[self-efficacy|Selbstwirksamkeit]] sagt AI-TPACK vorher, während starke traditionelle Lehrüberzeugungen eine Barriere sein können, und [[trust|Vertrauen]] wird durch Transparenz/Fairness geformt —, diese psychologischen Faktoren beachten, nicht nur Fähigkeiten.
+- **Verantwortungsvolle Nutzung durch kreative Praxis aufbauen, nicht durch bloße Exposition.** Unter 298 angehenden Lehrkräften fanden [[pinto-llorente-responsible-genai-preservice-teachers-2026|Pinto-Llorente, Martín-Sánchez und Del Moral-Marcos (2026)]], dass Kreativität (β = 0,42) und digitaler Flow (β = 0,37) eine Orientierung auf verantwortungsvolle Nutzung vorhersagten, während die Häufigkeit der GenAI-Nutzung dies nicht tat.
 
 - **Zurückverfolgen von Klassenzimmerdilemmata.** [[preservice-teachers-responsible-genai-2026|Kohnke et al. (2026)]] interviewten **17 angehende Lehrkräfte** an einer Hongkonger Universität und arbeiteten rückwärts von antizipierten Klassenzimmerdilemmata zu Designbedarfen der Lehrkräftebildung. Angehende Lehrkräfte brachten Anliegen über **[[academic-integrity|akademische Integrität]], Datenschutz und Bewahrung essenzieller menschlicher Fähigkeiten** in einer GenAI-getriebenen Umgebung vor, wobei sie auf [[curriculum-design|Curriculum]]implikationen verwiesen, die **Ethik, [[privacy|Datenschutz]] und KI-Kompetenz** (mit kritischen Denkfähigkeiten) über die gesamte Lehrkräftevorbereitung weben, statt verantwortungsvolle Nutzung als Zusatz zu behandeln.
 

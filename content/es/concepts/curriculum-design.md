@@ -1,7 +1,7 @@
 ---
 title: Diseño curricular
 created: "2026-09-25T04:31:16-04:00"
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 connected_faqs: [incorporating-ai-literacy]
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role]
@@ -13,10 +13,14 @@ level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
 translation_of: concepts/curriculum-design
-source_updated: "2026-11-28T03:30:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: translation
     date: "2026-09-25"
@@ -107,6 +111,8 @@ Una consecuencia a nivel de currículo de la capacidad del modelo es que el dise
 Es la estructura, y no la redacción del prompt, lo que hace fiable el borrador con IA en producción: la canalización Curriculum-as-Code de [[curriculum-as-code-instructional-design-2026|Paiva (2026)]] podó el contexto de forma agresiva y generó materiales sección por sección en 28 contextos de proyecto, lo que redujo el tiempo de preparación del profesorado de unas ocho a dos horas por instrucción y no dejó [[hallucination-risk|alucinaciones]] conceptuales ni matemáticas que la [[human-in-the-loop-ai|revisión humana]] tuviera que detectar.
 
 [[lee-ai-convergence-curriculum-korean-university-2026|Lee, Ha y Lee (2026)]] censaron un currículo completo en lugar de muestrear cursos y separaron los cursos explícitamente articulados con IA (1,5%) de los candidatos latentes que ya daban por sentada la IA (11,7%), una cuantificación de la brecha de articulación que los argumentos de rediseño a nivel de programa suelen afirmar sin medir.
+
+Una alternativa codiseñada y orientada al tramo intermedio de un grado produjo cuatro categorías de capacidad, construidas por 16 estudiantes de grado y de posgrado, 11 docentes universitarios y siete representantes del sector de la tecnología educativa a lo largo de tres talleres. El equipo investigador eligió la palabra capacidades y no habilidades o competencias, no estableció nada como obligatorio y ofreció la lista como base para seguir conversando, y no como resultados que incorporar al currículo ([[bearman-capabilities-studying-with-ai-2026|Bearman, 2026]]).
 
 ## Conexiones con conceptos relacionados
 

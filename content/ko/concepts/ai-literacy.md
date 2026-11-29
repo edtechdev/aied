@@ -1,7 +1,7 @@
 ---
 title: AI 리터러시
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [academic-integrity, ai-education, ai-literacy, educational-development]
 technology: [generative-ai, llm]
@@ -11,10 +11,14 @@ connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence, faculty-ai-com
 confidence: high
 connected_resources: [education-agent-skills, eduprompts, mglearn, onmicro-ai, playlab, pressing-prompts, student-guide-to-ai, vibes-diy, fpds-apps-and-resources, okstate-ai-oer-case-studies-doers-2026, luddy-ai-teaching-gallery]
 translation_of: concepts/ai-literacy
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -36,6 +40,7 @@ connected_articles: [age-tiered-ai-literacy-guidebooks-2026, ago-prompt-literacy
 connected_videos: [a-new-ai-literacy]
 connected_podcasts: [ai-literacy-output-versus-system, performance-illusion]
 ---
+
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
 > **AI 리터러시** — 교육적 맥락에서 [[ai-technologies|AI 기술]]을 이해하고, 평가하며, 효과적으로 사용하는 데 필요한 지식, 기술, 비판적 태도입니다. AI 리터러시는 AI가 어떻게 작동하는지에 대한 기초적 이해, AI 도구 사용의 실천적 역량, AI 산출물에 대한 비판적 [[ai-ed-evaluation|평가]], 그리고 AI의 사회적 함의에 대한 윤리적 인식을 포괄합니다.
@@ -99,6 +104,8 @@ AI 리터러시 [[research-methods-aied|연구]]는 서로 연결된 네 가지 
 **차원의 집합은 누구를 가르치느냐에 달려 있습니다.** [[feng-ai-literacy-psychological-dimensions-2026|Feng and Carolus (2026)]]는 2,642건의 기록을 58편의 학교교육 연구로 좁혀, 하나의 이름 아래 세 가지 구성개념이 있음을 발견했습니다. 교사에게는 여섯 차원, 학생에게는 여덟 차원, 관리자에게는 의사결정 지향 집합입니다. AI 지식과 기술, 윤리 및 사회적 함의, 생성형 AI 역량, 그리고 심리적 차원은 세 집단 모두에서 공유됩니다. 심리적 차원은 인지적 요소 — 20편의 연구에서 추론, 8편에서 [[metacognition|초인지]], 7편에서 인지적 준비도 — 와 비인지적 요소로 나뉘며, 태도가 16편, [[self-efficacy|자기효능감]]이 9편, 동기가 9편, 정서적 준비도가 6편입니다.
 
 최근의 조절된 매개 분석은 그 발달 주장에 메커니즘을 부여합니다. [[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan, Fang and Zou]]는 학부생 421명을 조사하여, [[feedback|피드백]] 리터러시가 GenAI 사용과 자기보고 비판적 사고 사이의 연관 가운데 71.98%를 담당하며, 매개 변수가 투입되자 직접 경로는 비유의해졌음을 발견했습니다. 성찰적 사고가 그 구조를 조절했습니다. 성찰 수준이 높을 때 효과는 거의 전적으로 [[feedback-literacy|피드백 리터러시]]를 통해 작동했고, 성찰 수준이 낮을 때는 사용이 비판적 사고와 직접 연관되었습니다 — 기술만 강조하는 설명이라면 이익으로 오독했을 양상입니다.
+
+보정에는 두 번째 대상이 있습니다. 산출물을 얼마나 신뢰할지뿐 아니라, 증거의 부재가 무엇을 정당화하는지입니다. 참신성 판정 — "이 주장을 하는 선행 연구를 찾지 못했으니 참신해 보인다" — 은 검색, 비교, 미탐지로부터의 추론을 한데 묶은 것이며, 이 셋은 각각 독립적으로 실패할 수 있습니다. 따라서 같은 문장이 검색에 관해서는 잘 보정되어 있으면서 그 주장에 관해서는 형편없이 보정되어 있을 수 있습니다([[bellingham-novelty-assessment-ai-literacy-2026|Bellingham & Alrofiai, 2026]]). 그들이 도출하는 규율은 주장 보정, 즉 더 검색하거나 덜 주장하라는 것이며, 이는 프롬프트 기술을 답 뒤의 탐구가 무엇을 뒷받침할 수 있는지에 관한 판단으로 바꿉니다.
 
 ## AI 리터러시는 어떻게 발전하는가
 

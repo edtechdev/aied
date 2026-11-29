@@ -2,7 +2,7 @@
 connected_resources: [clarity, writing-rhetoric-studies-in-the-loop]
 title: "L'écriture"
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading]
 pedagogy: [metacognition]
@@ -12,10 +12,14 @@ level: [higher ed]
 connected_faqs: [writing-instruction-ai-best-practices, developing-ai-tutor]
 confidence: high
 translation_of: concepts/writing-education
-source_updated: "2026-11-23T12:00:00-05:00"
+source_updated: "2026-11-26T10:35:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -108,6 +112,8 @@ Une [[meta-analysis-systematic-review|méta-analyse]] de 2026 ([[genai-writing-p
 ### Concevoir le soutien à l'écriture par l'IA : accompagner, non rédiger
 
 Parce que l'écriture n'a pas de réponse unique correcte, les outils d'écriture assistée par l'IA exigent une conception différente de celle des tuteurs vérifiables par la réponse. Les recommandations de conception (voir l'exemple appliqué du **coach d'écriture IA** dans la FAQ sur la [[developing-ai-tutor|conception d'un tuteur IA]]) visent à préserver la paternité de l'œuvre et l'[[evaluative-judgment|jugement évaluatif]] plutôt qu'à produire un texte fini :
+
+Un brouillon révisé n'est pas une preuve d'écriture non assistée. [[almashour-algorithmic-fluency-illusion-l2-writing-2026|Almashour et al. (2026)]] ont fait gagner 3,36 points sur une grille de 20 points à 108 brouillons en langue seconde grâce au soutien de l'IA, mais la confiance après révision ne corrélait qu'à 0,46 avec une écriture produite sans IA 7 à 14 jours plus tard.
 
 - **Suivre les capacités rédactionnelles, et pas seulement les notes de dissertation.** Le [[student-modeling|modèle de l'apprenant]] d'un coach d'écriture peut suivre l'argumentation (spécificité de la thèse, alignement affirmation-preuves, contre-argumentation), l'organisation, l'intégration des preuves, la révision et le style — afin que la rétroaction cible des capacités qui persistent d'une dissertation à l'autre.
 - **Ancrer la rétroaction dans le devoir.** Récupérer l'énoncé réel, le barème, les lectures du cours, les conventions de citation et de genre, et la politique d'usage de l'IA, afin que la rétroaction porte sur le devoir spécifique plutôt que d'inventer des attentes génériques.

@@ -9,12 +9,16 @@ ethics: [equity-in-ai-education]
 discipline: [language learning, writing education]
 level: [higher ed, k 12]
 confidence: high
-updated: "2026-11-08T11:16:43-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/language-learning"
-source_updated: "2026-11-23T12:00:00-05:00"
+source_updated: "2026-11-26T12:50:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -98,6 +102,8 @@ Kualitas desain, bukan frekuensi penggunaan, yang membawa efek motivasional pada
 Sintesis Zhang, Aubrey, Wu, dan Chiu atas 48 studi terkontrol (N = 5196) menemukan bahwa manfaat GenAI bergantung pada konfigurasi, bukan keberadaannya. Penggunaan untuk umpan balik dan penilaian menghasilkan efek terbesar (g = 1,15) berbanding g = 0,28 untuk integrasi instruksional, dan mode yang diarahkan pembelajar (g = 0,92) mengungguli mode otonom (g = 0,34). Membaca tidak menunjukkan efek signifikan, dan g = 1,48 unggulan untuk berbicara turun menjadi g = 0,65 setelah tiga outlier ekstrem dikeluarkan ([[zhang-genai-l2-learning-meta-analysis-2026|Zhang et al., 2026]]).
 
 Apa yang membuat chatbot bernilai secara pedagogis dinilai secara holistik. Evaluasi psikometrik terhadap 533 guru pra-jabatan Thailand, guru dalam jabatan, dan dosen universitas mengembangkan kumpulan 47 butir fitur desain untuk chatbot membaca-dan-menulis L2 yang dibangun khusus dan digamifikasi, lalu menyempitkannya menjadi 39 butir sementara ([[wiboolyasarin-ai-chatbots-l2-literacy-2026|Wiboolyasarin et al., 2026]]). Struktur tiga komponen yang dapat ditafsirkan, yaitu dukungan adaptif dan terintegrasi kelas, motivasi gamifikasi dan pelacakan kemajuan, serta konten kaya pedagogis dan relevan budaya, berdampingan dengan korelasi faktor yang sangat tinggi (0,883–0,926) dan gagal dalam uji validitas diskriminan. Model bifaktor paling cocok: pendidik menilai persepsi umum yang luas tentang kualitas desain pedagogis dengan komponen spesifik domain yang lebih kecil, sehingga tiga domain itu mengatur prioritas desain tetapi bukan subskala yang tervalidasi. Instrumen ini bersifat sementara dan memerlukan validasi independen sebelum digunakan untuk evaluasi.
+
+Untuk ketepatan menulis, [[monteros-contreras-hybrid-feedback-efl-ecuador-2026|Monteros Campues dan Contreras-Falcones (2026)]] tidak menemukan keunggulan yang dapat dideteksi dari umpan balik ChatGPT-plus-guru dibandingkan umpan balik guru saja selama enam pekan pada 41 penulis tingkat A2. Kedua kelompok menerima mediasi guru dan intervalnya lebar, sehingga hasil itu tidak menetapkan kesetaraan maupun tidak adanya manfaat.
 
 ## Miskonsepsi umum
 

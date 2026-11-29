@@ -9,12 +9,16 @@ audience: [learners, instructors, faculty developers, administrators]
 level: [higher ed]
 connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence]
 confidence: high
-updated: "2026-11-08T11:16:43-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/higher-ed"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T08:30:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -59,6 +63,8 @@ Penerapan AI di luar kelas telah menjadi pertanyaan perlindungan konsumen, dan i
 Studi berskala besar tentang [[ai-in-the-wild-college|penggunaan AI mahasiswa yang autentik]] dan [[genai-availability-grades-satisfaction|ketersediaan dan kepuasan GenAI]] mendokumentasikan bagaimana mahasiswa sebenarnya memakai AI — menyingkap kesenjangan antara kebijakan institusional dan praktik sehari-hari. [[genai-student-experiences-uk-he-survey-2026|Penelitian survei]] menangkap bagaimana mahasiswa menavigasi lanskap AI, dan studi tentang [[generative-ai-reduced-study-time-math|waktu belajar]], [[ithaka-sr-ai-skills-college-graduates-2026|keterampilan AI bagi lulusan]], serta [[student-perceptions-ai-study-productivity-2026|persepsi mahasiswa tentang alat AI]] menunjukkan bahwa pengalaman mahasiswa atas AI bersifat campuran — efisien tetapi sering lebih dangkal. Sebagian besar pembelajaran universitas ini kini berlangsung daring, tempat [[online-teaching-and-learning|pengajaran dan pembelajaran daring]] membentuk manfaat AI (personalisasi yang dapat diskalakan, dukungan yang selalu tersedia) maupun risikonya ([[academic-integrity|integritas akademik]], [[cognitive-offloading|offloading kognitif]]) bagi mahasiswa. Pendekatan ML eksploratif dengan analisis SHAP mengkaji bagaimana persepsi dan demografi mahasiswa berhubungan dengan niat penggunaan ChatGPT akademik, dengan memprioritaskan [[explainable-ai|keterinterpretasian]] ([[determinants-chatgpt-use-higher-education-2026|Verma and Kumar, 2026]]). Dalam pendidikan seni dan [[design-education|desain]], tempat AI generatif menantang nilai [[creativity|kreativitas]] manusia, model [[project-based-learning|pembelajaran berbasis proyek]] dengan [[storytelling-in-education|digital storytelling]] sebagai intinya memupuk kapasitas emosional, kultural, dan naratif yang tidak dimiliki AI — dievaluasi melalui studi kasus tertanam 15 minggu dengan 426 mahasiswa sarjana Tiongkok yang menerjemahkan warisan budaya lokal menjadi narasi [[multimodal|AI multimodal]] ([[project-based-digital-storytelling-art-design-2026|Tian, 2026]]). Penggunaan GenAI yang asistenif dan inklusif juga membentuk ulang pengalaman mahasiswa bagi [[inclusive-learning|pembelajar disabilitas]]: [[khlaif-assistive-genai-visually-impaired-2026|Khlaif dkk. (2026)]] — studi kasus [[qualitative-research|kualitatif]] atas 21 mahasiswa sarjana tunanetra di tiga universitas Palestina — menemukan GenAI menyesuaikan tempo, konten, dan penyampaian dengan profil individual, menyederhanakan teks kompleks, dan mengonversi konten lintas modalitas, memberi pembelajar rasa [[agency|otonomi]] dan keyakinan dalam partisipasi kelas sementara dipandang melengkapi alih-alih menggantikan dosen.
 
 Regresi hierarkis pada 303 mahasiswa sarjana menemukan sumber daya yang dipersepsikan dan dukungan dosen menjelaskan 29% varian literasi AI, kompetensi digital sebelumnya 3%, blok psikologis 6% (total R² = 0.39); asosiasi [[anxiety-and-stress|kecemasan]] teknologi berbalik menjadi positif dalam model penuh, hanya untuk evaluasi kritis dan kompetensi etis ([[ai-literacy-determinants-university-students-2026|Chow dkk. (2026)]]).
+
+Di seluruh 2.802 respons terbuka dari 8.021 survei yang diselesaikan di empat universitas Australia, 87% menggambarkan dampak positif dan 38,2% dampak negatif, sehingga manfaat dan biaya biasanya muncul dalam respons yang sama ([[walton-positive-negative-ai-impacts-students-2026|Walton, 2026]]). Bobotnya terbagi menurut aktor alih-alih menurut teknologi: hal positif melekat pada langkah belajar mahasiswa sendiri, sedangkan 120 respons tentang pengajaran dan penilaian institusional adalah 85,8% negatif.
 
 Di luar kelas, AI menjangkau mahasiswa melalui institusi itu sendiri — pendampingan akademik, penjangkauan, rujukan, dan alokasi dukungan yang langka — yang dikumpulkan [[student-support-and-success|dukungan dan keberhasilan mahasiswa]] sebagai badan bukti tersendiri. Kewaspadaan sentralnya tentang skala datang dari evaluasi acak empat tahun (N = 8,708) di mana dorongan pendaftaran menggeser tenggat waktu sebesar 34 poin persentase sementara kelulusan, kredit, dan IPK tidak bergerak sama sekali.
 

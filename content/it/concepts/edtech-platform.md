@@ -2,7 +2,7 @@
 connected_resources: [lesson-md, liascript, onmicro-ai, teacher-dev]
 title: Piattaforma edtech
 created: "2026-10-14T22:05:00-04:00"
-updated: "2026-11-08T11:33:13-05:00"
+updated: "2026-11-29T13:23:43-05:00"
 connected_faqs: [designing-educational-ai-software]
 type: concept
 foundations: [ai-education]
@@ -12,10 +12,14 @@ ethics: [equity-in-ai-education]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/edtech-platform
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -78,6 +82,8 @@ Un censimento raro della scelta di piattaforma riportata dagli educatori viene d
 
 - **L'API dell'LMS limita ciò che una piattaforma con gioco integrato può valutare.** Un pilota di ipergamificazione che generava un mondo giocabile dai contenuti di Blackboard non poteva rendere domande a scelta multipla o aperte, perché i token con scope studente non restituivano alcun contenuto delle domande e non esisteva un endpoint per inviare le risposte a runtime ([[hypergamification-game-engine-lms|Yusubov et al., 2026]]).
 - **Isolamento e costo sono variabili di design della piattaforma.** VISMATIC abbina container senza privilegi di root — che, a differenza di JupyterHub, impediscono il movimento laterale e la compromissione dell'host — con la telemetria dei processi a livello di API, facendo girare 19 studenti e 1.880 eventi registrati su un singolo nodo Raspberry Pi 5 valutato per 10–20 ([[vismatic-secure-sandbox-cs-education|Arroyo et al. (2026)]]).
+
+Una piattaforma può governare quando e dove avviene il lavoro valutato, non solo che cosa valuta: saval.app è pensata solo per l'aula, e il docente lancia un codice quiz specifico della sessione durante un'esercitazione in calendario. Con la prevenzione del copia e incolla e tracce di audit consultabili dopo ogni sessione, la questione dell'integrità viene rimossa dall'involucro di erogazione anziché risolta da un rilevatore ([[durrani-gamified-pbl-unesco-assessment-2026|Durrani, 2026]]).
 
 ### Le piattaforme AI-native stanno rimodellando l'educazione online
 

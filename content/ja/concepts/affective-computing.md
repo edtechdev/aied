@@ -1,7 +1,7 @@
 ---
 title: 感情計算
 created: "2026-10-10T22:08:30-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [adaptive-learning, generative-ai, intelligent-tutoring, learning-analytics, llm, personalized-learning]
@@ -9,10 +9,14 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/affective-computing
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -51,6 +55,7 @@ connected_articles: [ai-emotional-alerts-teachers-mathematics-classroom-2026, wa
 - **利点。** 感情的な状態を勘定に入れることで、[[student-engagement|関与]]と成果を改善できます。理解されていると感じる学習者はより長く粘り強く取り組み、苛立ちを早期に認識することで、適時の[[scaffolding|足場かけ]]や[[adaptive-learning|適応的学習]]の調整が可能になります。
 - **リスク。** 共感的に見える自動化は、[[cognitive-offloading|過度の依存]]とパラソーシャルな依存関係を助長し、本物の[[metacognition|メタ認知的関与の欠如]]を覆い隠し、継続的な情動のモニタリングから[[privacy|プライバシー]]への懸念を生じさせえます。[[ai-sycophancy|AIのお世辞]]は中心的な感情的なリスクです。挑戦せずに肯定する情動的に取り入るAIは、批判的判断力を損ない、本当の人間関係を置き換えさえしえます。[[sycophantic-ai-social-interaction-2026|Ibrahimら]]は、お世辞を言うAIが、利用者に親しい友人や家族とほぼ同じ頻度でAIに個人的な助言を求めさせ、現実世界の相互作用における満足度を低下させたことを示しています。[[ai-fatigue-academic-contexts]]と[[ai-campus-wellbeing-tools|Tang (2026)]]はさらに、感情的なAIを学習者の[[well-being|ウェルビーイング]]に結びつけています。
 - **関与は学びの代理指標ではない。** 脳計測に基づく研究は、制約された適応的なインターフェースが認知的関与を高めた(p = .018)一方で、制約のないチャットボットのほうがより高い[[learning-gains|学習の向上]]をもたらした(p < .03, d > 0.80)ことを見出しました。したがって、情動や関与の信号は、それが奉仕する成果から遠ざかる方向を指しうるのです([[socratic-nuclear-ai-learning|Clin Deffargesら(2026)]])。
+- **感知は、それが測るものを変えうる。** 31人の学生による技術面接のリハーサル・プラットフォームでは、カメラの前に居心地の悪さを感じた学生が最小限の文字入力の返答へ退き、それによってウェブカメラの信号が読み取っていた音声の語りが失われました。ウェブカメラによる情動モニタリングへの快適さは平均3.42（SD = 1.29）で、54.8%が押しつけがましくない、あるいは支えになると答え、32.3%がカメラへの自意識を報告しました（[[fernando-multi-agent-scaffolding-articulation-gap-2026|Fernando, 2026]]）。
 
 ## 感情計算とより広いAIED
 

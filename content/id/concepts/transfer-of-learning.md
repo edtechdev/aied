@@ -7,12 +7,16 @@ pedagogy: [desirable-difficulties, metacognition, scaffolding, transfer-of-learn
 technology: [intelligent-tutoring]
 level: [k 12]
 confidence: high
-updated: "2026-11-24T17:30:28-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/transfer-of-learning"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -78,6 +82,8 @@ Kelas yang terlindungi juga dapat mengajarkan kebiasaan yang salah: [[shi-genai-
 **Pengalihan yang sensitif terhadap lapisan dan transfer.** [[layer-sensitive-cognitive-offloading-writing-2026|Chen (2026)]] menguji secara langsung pembedaan Salomon, Perkins & Globerson tentang "efek dengan vs. efek dari teknologi" dalam penulisan berbantuan [[generative-ai|GenAI]]: kuasi-eksperimen delapan pekan menemukan kolaborasi AI terbuka memaksimalkan kinerja menulis-terbantu tetapi menghasilkan luaran near-transfer mandiri tanpa AI yang *paling rendah*, sementara dukungan terbatas dengan refleksi mempertahankan kompetensi mandiri. Lapisan pengalihan yang lebih dalam (penalaran, struktur) memprediksi transfer yang lebih buruk daripada lapisan permukaan (tata bahasa). Ini bukti kelas yang langsung bahwa keuntungan kinerja *dengan*-dukungan AI tidak bertransfer ke kinerja mandiri *tanpa*-dukungan — dan bahwa kedalaman delegasi, bukan hanya apakah AI dipakai, membentuk transfer.
 
 Contoh pelengkap, meski terkacaukan, datang dari [[physics-education|fisika]]: redesain mata kuliah fisika nuklir dan partikel pengantar di Ruhr University Bochum ([[ai-particle-physics-education-redesign-2026|Mikhasenko et al., 2026]]) membuat siswa berhasil menyelesaikan masalah riset kolaboratif yang kaya sumber daya dengan bantuan AI, namun siswa yang sama rata-rata memperoleh 20.6/80 pada ujian tertulis tanpa bantuan konvensional, dengan beberapa upaya serius tidak mampu menyelesaikan perhitungan standar. Para penulis membaca ini sebagai bukti bahwa kinerja terbantu tidak otomatis bertransfer ke kinerja tanpa dorongan, dan obat mereka adalah desain yang sengaja: menjadikan ujian tertulis satu-satunya penentu nilai, merilis soal tutorial lebih awal agar waktu kelas menjadi diskusi yang sudah disiapkan, dan menambahkan persiapan prasyarat, contoh kerja, serta konsolidasi di sekitar kerja eksploratif yang mengizinkan AI.
+
+Cerminnya adalah [[deskilling|penurunan keterampilan]], ketika suatu kemampuan tidak pernah terbentuk atau memudar karena tidak dipakai.
 
 ## Kondisi yang mendukung transfer positif
 

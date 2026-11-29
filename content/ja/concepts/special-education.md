@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: 特別支援教育
 created: "2026-10-10T22:54:28-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [ai-education]
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
@@ -10,10 +10,14 @@ connected_faqs: [ai-disabled-neurodivergent-learners]
 level: [special education, k 12, higher ed]
 confidence: high
 translation_of: concepts/special-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-27T09:55:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -48,6 +52,8 @@ connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-c
 
 **ディスレクシアにおける検出・支援・パーソナライズ学習にわたる AI。** 2026年の学際的な[[meta-analysis-systematic-review|システマティックレビュー]]（Dabaghi、D'Urso & Sciarrone、PRISMA 準拠、2018–2024年、n=72）は、AI が教育においてディスレクシアのある学生をいかに支援するかを整理し、検出・支援的サポート・パーソナライズされた学習に AI が用いられていることを見出しました——ただしこれらの流れは統合されるのではなく並行して進化しており、統合された教育理論よりも技術的な機会に駆動されています。機械学習ベースの支援教育ツールは 5 つの領域（特定の応用、動機づけ、パーソナライゼーション、推薦、一般的支援）に分類されますが、技術的な性能と分類精度を重視する一方で、生態学的妥当性や教室での実際の導入を見落としています。検出研究（EEG、視線追跡、機械学習モデル）は早期介入を優先し、診断の見込みを示しますが、専門的な装置と管理された環境を必要とすることが多く、通常の学校環境での拡張性とアクセシビリティを制限しています。未解決の課題には、実験的検証の限界、拡張性、機微な学生データに関する[[ethics|教育における倫理]]/プライバシーの懸念、教員支援と研修の不足、言語的・文化的障壁（研究の大部分は英語圏の集団を対象としています）が含まれます。
 
+**この分野の 60 年間の地図。** 1964 年から 2024 年までの Scopus 収録文献 977 件の計量書誌学的分析は、2010 年以降に成果が急激に加速し、米国（12.4%）と中国（9.0%）に集中しており、教育学志向のクラスターよりも技術志向のクラスターの方が密であることを見出しました（[[nzeyimana-ai-special-education-bibliometric-2026|Nzeyimana and Hussein（2026年）]]）。
+
 **学習障害のある学生（SWLDs）における認知的オフローディング。** AI と学習障害のある学生に関する*Learning Disability Quarterly*の特別シリーズに掲げられた概念レビュー、[[seung-basham-cognitive-offloading-swld-2026|Seung & Basham（2026年）]]は、[[cognitive-offloading|認知的オフローディング]]の視点から SWLDs の[[generative-ai|生成 AI]]利用を再構成します。彼らは、生成 AI が**補償的助言にも近道にもなりうる**と論じます。それは、オフローディングの決定が、SWLDs の認知的・[[motivation|動機づけ的な]]プロファイル（実行機能とワーキングメモリの困難、認知的負荷の高さ、努力回避的な成績目標、学業自己効力感の低さ、生成 AI に対する過大な期待）や授業設計とどう相互作用するかに依存するからです。読み書きについては、生成 AI はアクセスへの足場かけ（テキストの平易化、要約、[[multimodal|マルチモーダルAI]]な出力、計画、下書き、推敲のフィードバック）を行いつつ、高次の[[student-engagement|関与]]を保つことができます——しかし過度のオフローディングは、もともともろいこれらの学習者にとっての理解・計画・モニタリングの過程を迂回するリスクを伴い、「[[metacognition|メタ認知的]]な怠惰」を助長し、領域をまたいで識字の困難を悪化させます。この論文は、**教育的[[guardrails|ガードレール]]**こそが鍵となる調整要因であると位置づけ、戦略的なオフローディングの[[teacher-role|指導]]、ツールへの信頼を適切に較正するための[[ai-literacy|aIリテラシー]]の育成、[[self-efficacy|自己効力感]]を高める達成経験の積み重ね、および技能の発達を代替よりも優先する IEP の目標との整合——を推奨しています。これはオフローディングの公正（equity）の次元に知識ベースの特別教育の射程を広げます。アクセスの障壁を下げるのと同じツールが、無防備なままでは SWLDs が最も必要とする練習の代用品になりうるのです。
 **AI 生成の介入コンテンツには、生成前の統制が必要である——事後の検討だけでは足りません。** [[adapted-stories-social-story-intervention-2026|Enkhjargal ら（2026年）]]は、共同設計されたソーシャルストーリーツールを実践者が高い有用性と評価した（SUS 86.8）にもかかわらず、画像が一般的に西洋的であり、行動トラッカーが目標に紐づいた臨床的判断と不整合であったと述べたことを見出しました——これらは彼らが生成前に設定していたはずの制約です。
 
@@ -62,6 +68,8 @@ connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-c
 - **AI を使って成績差を（広げるのではなく）縮める。** [[adhd-video-segmentation-computing-education|AI で区間分割された動画]]は ADHD の成績差を解消しました——単に自動化するのではなく、成果を均等化するという証拠がある場所に適応的な AI を導入しましょう。
 - **障害当事者が主導する身体的設計を中心に据える。** [[embodied-string-learning-blindness-low-vision-musicians|盲・弱視の音楽家]]の研究は、非視覚的で当事者が主導する戦略が既定の視覚的インターフェースを上回ることを示しています——障害のある学習者の専門性を生かして AI を構築し適応させましょう。
 - **認識論的な周縁化に警戒する。** [[genai-minoritized-knowledges-disability|批判的視点]]は、西洋中心の訓練データが障害を中心とした知を周縁化しうると警告しています——[[equity-in-ai-education|公平性]]と並んで、AI のコンテンツとツールを認識論的公正の観点から監査しましょう。
+
+[[randolph-ai-special-education-replication-2026|Randolph ら（2026年）]]は、IEP の目標に関する AI 研究を再現し、平均の優位は参加者内モデルでは保たれず、ChatGPT と人間の評定の一致も乏しかったことから、AI が起草した目標を人間が書いた目標と同等に扱うことには慎重であるべきだと示しています。
 
 ## よくある誤解
 

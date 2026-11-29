@@ -1,7 +1,7 @@
 ---
 title: "개방형 교육"
 created: "2026-10-28T20:30:00-04:00"
-updated: "2026-11-11T07:40:00-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 technology: [open-source, generative-ai]
 pedagogy: [active-learning, collaborative-learning]
@@ -13,10 +13,14 @@ level: [higher ed, adult learning]
 confidence: high
 connected_resources: [okstate-ai-oer-case-studies-doers-2026]
 translation_of: concepts/open-education
-source_updated: "2026-11-17T18:50:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-28"
@@ -49,7 +53,7 @@ connected_articles: [beznosko-local-ai-rag-physics-oer-2026, powell-chatbot-enha
 
 개방형 교육 자원이란 재사용과 개정, 리믹스, 재배포를 허용하는 라이선스 아래 공개된 콘텐츠입니다. 이 분야의 나머지 모든 것은 그 허가와, 허가한 자에게 표시해야 하는 의무의 하류에 있습니다. [[gonzalez-miy-active-learning-mentoring-ai-oer-2026|González Miy (2026)]]는 작은 프로젝트에서 그 의무가 어떤 모습인지를 보여 줍니다. 2주 동안 온라인으로 작업한 참가자 11명이 6쪽짜리 사이트와 [[conversational-ai|챗봇]], 매뉴얼, 그리고 5개의 영상 튜토리얼을 만들어 CC BY-NC-SA로 공개했고, 그 결과물 묶음은 투명성에서는 높은 점수를 받았지만 라이선스와 재현성, 적응성, 접근성에서는 중간 점수에 머물렀습니다. 이름에서는 개방형, 사용에서는 부분적 개방형입니다.
 
-라이선스 문헌이 세밀한 것은 실패가 세밀하기 때문입니다. [[ryu-developing-ai-literacy-oer-2026|Ryu (2026)]]는 16편의 핵심 논문과 17편의 확장 논문, 36건의 표적 참고문헌으로 구성된 목적 표집 코퍼스에서 공개 라이선스된 AI 리터러시 자료를 검토하기 위한 일곱 원칙의 루브릭을 구축합니다. [[atenas-oer-digital-public-goods-2026|Atenas, Farrow, Caldwell, Costello and Havemann (2026)]]는 거버넌스의 단위를 자원에서 그것을 담는 인프라로 옮겨야 한다고 주장합니다. 유지되는 플랫폼이 없는 개별 파일들의 공유지는 공유지가 아니라 분절의 문제이기 때문입니다.
+라이선스 문헌이 세밀한 것은 실패가 세밀하기 때문입니다. [[ryu-developing-ai-literacy-oer-2026|Ryu (2026)]]는 16편의 핵심 논문과 17편의 확장 논문, 36건의 표적 참고문헌으로 구성된 목적 표집 코퍼스에서 공개 라이선스된 AI 리터러시 자료를 검토하기 위한 일곱 원칙의 [[rubrics|루브릭]]을 구축합니다. [[atenas-oer-digital-public-goods-2026|Atenas, Farrow, Caldwell, Costello and Havemann (2026)]]는 거버넌스의 단위를 자원에서 그것을 담는 인프라로 옮겨야 한다고 주장합니다. 유지되는 플랫폼이 없는 개별 파일들의 공유지는 공유지가 아니라 분절의 문제이기 때문입니다.
 
 ## 생성 비용의 붕괴와 디지털 공공재로의 전환
 

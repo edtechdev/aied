@@ -1,17 +1,21 @@
 ---
 title: Desarrollo y preparación profesional
 created: "2026-09-28T21:03:34-04:00"
-updated: "2026-11-17T15:00:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [anxiety-and-stress, professional-training]
 level: [higher ed, adult learning]
 confidence: high
 translation_of: concepts/career-development-and-readiness
-source_updated: "2026-11-15T09:05:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: translation
     date: "2026-10-04"
@@ -37,7 +41,10 @@ connected_articles: [ai-free-gates-engineering-students-india-2026, boyd-swan-em
 
 A medida que la IA transforma las ocupaciones, el papel de la educación en el desarrollo profesional se ha ampliado desde la acreditación hacia la construcción de la **adaptabilidad**: la capacidad de navegar, ajustarse y prosperar en roles cambiantes. Este concepto conecta la educación con la empleabilidad y enlaza con la [[anxiety-and-stress|ansiedad y el estrés]]: el estudiantado con capacidades de adaptabilidad profesional más sólidas experimenta menos ansiedad ante la IA.
 
+Las afirmaciones sobre la preparación que ignoran la [[deskilling|pérdida de habilidades]] pueden sobrevivir a las habilidades que describen.
+
 ## Cómo aparecen el desarrollo y la preparación profesional en la investigación
+
 - **La adaptabilidad profesional reduce la ansiedad ante la IA.** [[wang-career-adapt-abilities-ai-anxiety-english-2026|Wang (2026)]] muestra que las capacidades de adaptabilidad profesional predicen de forma significativa y negativa la ansiedad ante la IA entre estudiantes de filología inglesa, con unas autoevaluaciones centrales que median parcialmente la relación; el grupo de baja adaptabilidad mostró la mayor ansiedad ante la IA. [[duan-ai-anxiety-career-decisions-college-2026|Duan et al.]] confirman el mecanismo con un modelo de ecuaciones estructurales: la ansiedad ante la IA perjudica las decisiones profesionales en gran medida por una adaptabilidad profesional erosionada (63,35% del efecto total), y la autoeficacia ofreció un amortiguamiento limitado. [[ustun-ai-anxiety-job-finding-anxiety-2026|Üstün y Danacıoğlu]] añaden que la ansiedad ante la IA y las actitudes negativas hacia la IA predicen la ansiedad por encontrar empleo después de graduarse en 1.057 estudiantes, con las mujeres, el estudiantado de ciencias sociales y el de segundo año como los más afectados. [[dag-ai-perceptions-career-anxiety-health-2026|Dağ et al.]] lo extienden al estudiantado de ciencias de la salud (821, r = 0,233). La preparación profesional es, por tanto, un amortiguador validado empíricamente frente a la [[anxiety-and-stress|ansiedad ante la IA relacionada con la carrera]].
 
 - **La preparación se medía por la implicación, no por el nivel de amenaza.** En [[ai-attitude-latent-profiles-career-development-2026|Song et al. (2026)]], el perfil con mayor ansiedad ante la IA seguía informando de la mayor elaboración activa de la carrera (4,222) y de la mayor empleabilidad autopercibida (3,964), junto con el perfil favorable, que no difería significativamente, de modo que el nivel de ansiedad no indexaba la preparación profesional.
@@ -55,6 +62,7 @@ A medida que la IA transforma las ocupaciones, el papel de la educación en el d
 - **Qué espera el profesorado que desplace la IA, y qué no es eso.** En diez entrevistas en un departamento de [[engineering-education|ingeniería]] centrado en la IA, el profesorado discrepó sobre cómo remodelaría el trabajo la IA generativa: nombró la programación, la [[writing-education|escritura]] y el trabajo de información como vulnerables a corto plazo, sin ofrecer evidencia del mercado laboral que respaldara esas expectativas ([[sadik-ai-ready-engineering-talent-faculty-2026|Sadik (2026)]]).
 - **Transiciones laborales.** El estudio sobre las [[post-covid-ict-career-aspirations|aspiraciones profesionales en TIC]] examina cómo cambian las intenciones profesionales del estudiantado en respuesta al cambio tecnológico.
 - **Fundamentación teórica.** El [[kim-ai-anxiety-comprehensive-analysis|análisis integral de la ansiedad ante la IA]] identifica el **miedo a ser reemplazado por la IA** como un factor principal de la ansiedad ante la IA: la dimensión profesional que este concepto aborda de lleno.
+- Parte de la preparación es una actuación que se puede comprar: la entrevista técnica oral es una puerta de entrada al empleo, y el acompañamiento humano para prepararla cuesta entre 150 y 300 dólares por hora, lo que deja el ensayo fuera del alcance de la mayoría del estudiantado mientras las plataformas de programación entrenan algoritmos en silencio. Por eso una plataforma multiagente de ensayo se presenta como medida de equidad, aunque la evidencia es un estudio de laboratorio de 30 minutos sobre usabilidad y estrés, y no sobre resultados de contratación ([[fernando-multi-agent-scaffolding-articulation-gap-2026|Fernando, 2026]]).
 
 ## La preparación profesional como objetivo protector y de desarrollo
 

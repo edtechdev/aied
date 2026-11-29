@@ -1,7 +1,7 @@
 ---
 title: एआई-सहायक शैक्षिक अनुसंधान
 created: "2026-10-05T10:45:00-04:00"
-updated: "2026-11-20T04:25:00-05:00"
+updated: "2026-11-29T13:13:17-05:00"
 type: concept
 foundations: [ai-literacy, human-ai-collaboration, academic-integrity]
 technology: [generative-ai, llm, human-in-the-loop-ai, simulating-students, simulation]
@@ -15,9 +15,13 @@ connected_faqs: [making-simulated-students-behave-like-learners, how-can-ai-assi
 confidence: medium
 contributors: [editor]
 translation_of: concepts/ai-assisted-educational-research
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: drafting
     date: "2026-10-05"
@@ -104,7 +108,7 @@ connected_resources: [learning-design-wiki]
 
 [[zambrano-llm-human-ai-codebook-development-2026|Zambrano एट अल. (2026)]] LLM कोडबुक निर्माण के लिए चार सिद्धांत-इंजेक्शन रणनीतियों की तुलना करते हैं — Atheoretical, Theory Named, Full References Given, और Papers Provided — 5 रेटरों द्वारा 7 आयामों पर आँके गए 12 कोडबुकों में। सिद्धांत का नाम देना, उसके पत्र दिए बिना, उपयोगिता (4.40 बनाम Full References Given के 3.20) और ठोसपन (3.80 बनाम Papers Provided के 2.40) पर पूर्ण पाठ देने से बेहतर रहा, जबकि पूरे पत्र केवल सैद्धांतिक संरेखण (4.60 बनाम 3.60) जीते और निर्देशों से बचने को कहने के बावजूद चार मॉडल-चरणों को दोहरा दिया। दोनों अध्ययनों में मानवीय परिष्करण आवश्यक रहा: दो कोडरों ने अतिव्यापी GPT प्रस्तावों को मिलाया, और अंतिम कोडबुक 11 और 15 निर्माणों पर आकर ठहरीं, इसलिए कार्यप्रवाह सहयोग था, प्रत्यायोजन नहीं।
 
-[[zhou-gaiva-human-ai-video-analysis-2026|Zhou एट अल. (2026)]] पहला वीडियो-माध्यम कोडिंग प्रमाण देते हैं, जिसमें कक्षा-ट्रांसक्रिप्टों की GPT-4o कोडिंग Coordinated Collaboration के लिए kappa 0.91 तक पहुँची जबकि मानव-मानव kappa 0.83 थी। मानव रेटरों ने ट्रांसक्रिप्शन रूब्रिक को विश्वसनीय रूप से लागू किया, दोहरे-कोडेड उपसमुच्चय पर शुद्धता, पूर्णता और विशिष्टता में ICC 0.89–0.99 के साथ। चरणबद्ध डिज़ाइन — पहले MLLM ट्रांसक्रिप्शन, फिर ट्रांसक्रिप्ट-आधारित LLM कोडिंग — परिणाम ले गया, क्योंकि प्रत्यक्ष वीडियो कोडिंग मानवों से अधिकतम kappa 0.20 पर सहमत हुई।
+[[zhou-gaiva-human-ai-video-analysis-2026|Zhou एट अल. (2026)]] पहला वीडियो-माध्यम कोडिंग प्रमाण देते हैं, जिसमें कक्षा-ट्रांसक्रिप्टों की GPT-4o कोडिंग Coordinated Collaboration के लिए kappa 0.91 तक पहुँची जबकि मानव-मानव kappa 0.83 थी। मानव रेटरों ने ट्रांसक्रिप्शन [[rubrics|रूब्रिक]] को विश्वसनीय रूप से लागू किया, दोहरे-कोडेड उपसमुच्चय पर शुद्धता, पूर्णता और विशिष्टता में ICC 0.89–0.99 के साथ। चरणबद्ध डिज़ाइन — पहले MLLM ट्रांसक्रिप्शन, फिर ट्रांसक्रिप्ट-आधारित LLM कोडिंग — परिणाम ले गया, क्योंकि प्रत्यक्ष वीडियो कोडिंग मानवों से अधिकतम kappa 0.20 पर सहमत हुई।
 
 [[marrone-genai-qualitative-coding-metacognitive-reflections-2026|Marrone एट अल. (2026)]] आज तक का सबसे बड़ा बहु-हितधारक कोडिंग केस रिपोर्ट करते हैं, जिसमें 14,100 छात्र-चिंतनों पर GPT-4o-mini को फ़ाइन-ट्यून करके एक विद्यालय, एक विश्वविद्यालय और एक राज्य शिक्षा विभाग में 18,883 लेबल किए नमूने बनाए गए। शुद्धता निर्माण-निर्भर थी: Goal Setting 91.28%, Reflection on Learning 67.44%, और Effort Regulation 60.74%, अंतिम विभाजन पर समग्र 81.94%। नौ-चरणीय सह-डिज़ाइन कार्यप्रवाह की लागत लगभग 744 घंटे रही, जिनमें से लगभग 500 विशेषज्ञ एल्गोरिदम-विकास श्रम थे।
 

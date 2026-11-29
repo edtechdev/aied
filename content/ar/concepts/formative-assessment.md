@@ -10,10 +10,14 @@ connected_faqs: [ai-feedback-at-scale]
 connected_resources: [snorkl, ai-infused-assignment-playbook]
 confidence: high
 translation_of: concepts/formative-assessment
-source_updated: "2026-11-22T11:45:00-05:00"
+source_updated: "2026-11-24T09:30:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-12"
@@ -26,7 +30,7 @@ ai_assist:
     role: translation
     date: "2026-11-22"
     agent: hermes-agent
-updated: "2026-11-22T16:05:00-05:00"
+updated: "2026-11-29T12:46:38-05:00"
 connected_concepts: [pedagogical-patterns, assessment, educational-measurement, automated-assessment, automated-question-generation, assessment-validity, feedback, ai-feedback-quality, feedback-literacy, self-assessment, learning-analytics, personalized-learning, adaptive-learning, scaffolding, self-regulated-learning, human-in-the-loop-ai, intelligent-tutoring, ai-ed-evaluation, summative-assessment, reflection]
 connected_articles: [llm-multi-agent-conversation-assessment-2025, causal-modeling-competency-assessment-2026, nicola-richmond-programwide-assessment-genai-2025, ai-feedback-enactment-workflow-2026, care-full-feedback-genai, feedback-futures-genai, sequenced-ai-feedback-learning, learner-centered-feedback-ai, automated-scoring-learning-diagnosis-mechanism-2026, ai-internal-feedback-evaluative-judgments, cotal-formative-assessment-scoring-2026, automated-formative-assessments-a-level-sciences, ai-generated-feedback-higher-ed, ai-learning-tools-engineering-education-needs, genai-teacher-feedback-comparison, chatgpt-feedback-engagement-genai, code-gen, responsible-assessment-ai-era-stanford-2026, zhan-boud-du-authentic-assessment-scoping-review-2025, automated-grading-linux-bash-examinations-large-language-models, instructor-ai-roles-chatgpt-formative-assessment-2026, fenton-oral-exams-ai-authentic-assessment-2025, roe-assessment-twins-2026, harmogen-ai-assessment-rubric-generation, ai-assisted-instructor-supervised-grading-feedback, adaptive-scaffolding-cognitive-engagement-its, yasar-llms-iterative-pedagogical-design-2026, auto-marking-short-answer-science-2026, gpt4-feedback-student-activation-2026, yin-arthur-ai-teaching-assistant-engineering-econ-2026, mesny-innovative-assessment-grading-management-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, ai-feedback-adaptivity-children-plans-2026, chen-automated-scoring-interpreting-self-regulated-learning-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, mendonca-llm-feedback-perceived-usefulness-programming-2026, zhu-adaptive-teaching-assistance-genai-big-data-2026, student-llm-use-ai-question-difficulty-data-science-2026, mcnamara-aim-cai-continuous-assessment-2026, etq-ai-conversational-teacher-training-2026, assessment-feedback-trilemma-model-2026, lee-ai-music-quiz-disciplinary-thinking-2026, cassano-llm-mcq-video-transcripts-2026]
 ---
@@ -53,6 +57,8 @@ connected_articles: [llm-multi-agent-conversation-assessment-2025, causal-modeli
 تولّد أنظمة الذكاء الاصطناعي بنود تقويم بنّاء عبر أنماط عرض متعددة، مع موثوقية متباينة حسب النوع:
 
 - **أسئلة اختيار من متعدد:** يُظهر [[code-gen|Duan (2026)]] أن [[agentic-ai|الذكاء الاصطناعي الوكيلي]] يستطيع توليد أسئلة الاختيار من متعدد لفهم البرمجة بشكل موثوق عند التحقق منها عبر سبعة أبعاد بيداغوجية — تصل معدلات النجاح إلى **98.6%** لمحاذاة المفاهيم و**79.9%** لجودة التغذية الراجعة — ما يشير إلى أن الذكاء الاصطناعي أقوى ما يكون على الأبعاد القابلة للتحقق وأضعفه على أبعاد الحكم التعليمي. ويتصل هذا بـ [[automated-question-generation|توليد الأسئلة الآلي]] على نطاق أوسع.
+- **تغذية راجعة مرافقة لكل خيار.** يبني [[cassano-llm-mcq-video-transcripts-2026|Cassano et al. (2026)]] بنود اختيار من متعدد يتضمّن محفّز توليدها قائمة «عيوب كتابة البنود» (Item-Writing Flaws)، ويعيد جذرًا مكتفيًا بذاته، وإجابة صحيحة واحدة، وثلاثة مشتّتات، وتغذية راجعة موجزة على كل خيار.
+- **صقل لا تأليف.** في الدراسة نفسها، حكم سبعة مدرّبين على 257 بندًا مأخوذًا من فيديوهاتهم في المقررات المفتوحة الواسعة (MOOC)، وقدّروا توفيرًا في وقت الإعداد يصل إلى 80%، ووصفوا دورهم بأنه صقل مسوّدة صالحة للاستخدام لا تأليف من الصفر.
 - **بنك بنود مولَّد سهل لا يعطي إشارة بنّاءة.** في نشر مدته عشرة أسابيع، أجاب كل طلاب بشكل صحيح على نحو 70% من بنود التدريب المولّدة بالذكاء الاصطناعي (p = 1.0)، فكانت الاختبارات القصيرة التي تُدار كل 15 إلى 20 دقيقة موضع ترحيب لكنها حملت معلومات تمييزية شبه معدومة لتكييف التعليم ([[student-llm-use-ai-question-difficulty-data-science-2026|آن ووانغ (2026)]]).
 - **تصحيح المقالات آليًا:** تحسّن أُطر الوكلاء المتعددين (مثل MASS) الاتساق مقارنة بـ [[llm|LLMs]] المنفردة في [[automated-essay-scoring|تصحيح المقالات]]، رغم أن [[explainable-ai|القابلية للتفسير]] لقرارات التصحيح متعددة الوكلاء تبقى تحديًا مفتوحًا.
 - **خطوط أنابيب التصحيح البنّاء:** يُزاوج [[cotal-formative-assessment-scoring-2026|CoTAL]] تلقين سلسلة الأفكار مع [[active-learning|التعلّم النشط]] والتصميم المتمركز حول الأدلة لإنتاج تصحيح تقويم بنّاء قابل للتعميم مع هندسة التلقين [[prompt-engineering|هندسة التلقين]] بإنسان في الحلقة.

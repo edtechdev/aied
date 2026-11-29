@@ -1,7 +1,7 @@
 ---
 title: Leitplanken
 created: "2026-08-25T08:30:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 technology: [human-in-the-loop-ai, llm, prompt-engineering, rag, reinforcement-learning]
 ethics: [ai-sycophancy, bias-mitigation, pedagogical-safety]
@@ -9,10 +9,14 @@ level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/guardrails
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -58,6 +62,8 @@ Die am häufigsten zitierte empirische Demonstration ist der [[generative-ai-gua
 ### 1. Leitplanken auf Promptebene (das „Hinweis-statt-Antwort“-Muster)
 
 Das [[generative-ai-guardrails-harm-learning|Bastani]]-GPT-Tutor-Design zeigt das fundamentale Muster: der Prompt instruiert das Modell, **Hinweise zu geben, keine Antworten**, und wird mit **von [[teacher-role|Lehrkräften]] verfassten aufgabenspezifischen Informationen** gesät (korrekte Lösung, häufige Fehler, Feedbackanleitung), sodass seine Hinweise akkurat und prüfbar sind. Verwandt: [[socratic-method|sokratischer]] Dialog und schrittweise [[scaffolding|Gerüstbau]]anforderungen, die Artikulation der Studierenden erzwingen, bevor Output offenbart wird. Das ist eine [[prompt-engineering|Prompt-Engineering]]-Strategie, die [[desirable-difficulties|produktives Ringen]] bewahrt.
+
+Die Grenzen dieser Schicht sind architektonisch, nicht auf Promptebene: Ein per Prompt gesteuerter Tutor bleibt reaktiv, hält keinen Zustand über das Wissen und die Ziele der lernenden Person und ist an eine Aufgabe statt an ein Curriculum gebunden. Leitplanken mildern die Schäden unstrukturierter Nutzung, doch die Studie beziffert ihre gemessenen Effekte auf das Lernen als nahe null und verortet den Gewinn stattdessen in einer gestalteten Umgebung ([[khosravi-learning-with-ai-working-alongside-ai-2026|Khosravi, 2026]]).
 
 ### 2. Wissensgrounding (RAG)
 

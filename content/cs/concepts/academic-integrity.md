@@ -10,11 +10,15 @@ confidence: high
 institutions: [educational-policy-ai, regulation]
 connected_resources: [code-viva, fpds-apps-and-resources, institutional-ai-readiness-pack, process-feedback, student-guide-to-ai, ai-infused-assignment-playbook, designing-university-assessment-ai-2027]
 translation_of: concepts/academic-integrity
-source_updated: "2026-11-24T18:30:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 translation_note: "*Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -154,6 +158,8 @@ Třetí cesta leží mezi detekcí a přepracováním. [[akcapinar-ai-cheating-r
 Předání pera studentům vytváří přísnější hranici než její vnucení. [[rodak-hire-ai-future-focused-literacy-2026|Rodak (2026)]] nechal 72 studentů ve třech sekcích povinného kurzu obchodního psaní spoluutvářet kurzovou politiku AI a poté napsat rozsah práce pro jmenovaného asistenta. Každý seznam vyloučil nezveřejněné kopírování a vkládání, nechání asistenta vypracovat úkoly a AI vymyšlené zdroje, zatímco 81 % najalo asistenta na procvičovací otázky a korektury. Tyto hranice se čtou jako autorství, nikoli compliance, a mění „smím použít AI“ na „patří to do té práce“.
 
 Rámování integrity má také behaviorální dividendu: [[habit-over-intention-genai-help-seeking-engineering-2026|Pao et al. (2026)]] zjistili, že starost o akademickou integritu byla jediným konstruktem, který u filipínských inženýrských studentů snižoval vytlačování lidského vyhledávání pomoci generativní AI, takže vzdělávací rámec integrity zachovává lidskou podporu, kterou zákaz nedotýká.
+
+Posun stojí čas vyučujících: přestavba jednoho bakalářského kurzu ICT kolem krátkých týdenních online kvízů, odevzdávaných konceptů a ústní prezentace v 11. týdnu přinesla značný nárůst pracovní zátěže vyučujících. Jeho autoři tento nárůst považují za záměrný, nikoli vedlejší, tlak, jehož tíhu tím zmírnili, nazývají únavou z AI a tuto únavu čtou jako symptom návrhu hodnocení s vysokými sázkami a orientovaného na výkon, nikoli jako symptom nástrojů ([[galea-ai-fatigue-compassionate-practice-2026|Galea, 2026]]).
 
 ## Souvislosti
 

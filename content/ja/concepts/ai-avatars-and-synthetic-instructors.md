@@ -1,7 +1,7 @@
 ---
 title: AIアバターと合成講師
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 foundations: [human-ai-collaboration, teacher-role, academic-integrity]
 pedagogy: [professional-training, experiential-learning, situated-learning, video-education]
@@ -13,10 +13,14 @@ level: [higher ed]
 audience: [instructors, instructional designers]
 confidence: medium
 translation_of: concepts/ai-avatars-and-synthetic-instructors
-source_updated: "2026-11-16T05:33:47-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -55,7 +59,7 @@ AIアバターは、モデルによって駆動される、レンダリングさ
 
 **ロールプレイの相手。** [[remind-robot-mediated-roleplay-antibullying-2026|REMind]]では、子どもたちがロボットのアバターを操って、傍観者の介入をリハーサルします。ACLIME はこれを第2の相互作用モードと呼びます。[[situated-learning|状況的]]な対話のために定義された役割を保持するエージェントです。
 
-**評価の対話者。** SOPHIE の判定者は、コミュニケーションのルーブリックに対してトランスクリプトを採点します。[[voice-based-ai-feedback-interviews-higher-ed-2026|Tamme ら(2026年)]]は、[[self-report-measures|記述式の調査]]を実施する代わりに、科目について学生にインタビューする音声エージェントを提案しています。
+**評価の対話者。** SOPHIE の判定者は、コミュニケーションの[[rubrics|ルーブリック]]に対してトランスクリプトを採点します。[[voice-based-ai-feedback-interviews-higher-ed-2026|Tamme ら(2026年)]]は、[[self-report-measures|記述式の調査]]を実施する代わりに、科目について学生にインタビューする音声エージェントを提案しています。
 
 ## エビデンスが支えるもの——役割ごとに
 

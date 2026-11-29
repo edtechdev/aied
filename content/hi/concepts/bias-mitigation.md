@@ -2,7 +2,7 @@
 connected_resources: [writing-rhetoric-studies-in-the-loop]
 title: "पूर्वाग्रह शमन"
 created: "2026-07-14T10:44:35-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:13:17-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 technology: [generative-ai, llm]
@@ -11,10 +11,14 @@ audience: [learners, instructors]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/bias-mitigation
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-27T01:40:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -84,6 +88,8 @@ connected_faqs: [ai-bias-fairness-education]
 - **पाइपलाइन-व्यापी ऑडिटिंग:** [[antiskillbench-persona-skills-privacy-2026|persona-skills auditing]] और पितृसत्तात्मक फ़िल्टर अध्ययन जैसे व्यवस्थित ऑडिट परिनियोजन से पहले पहचान स्थितियों में मॉडल के ऑडिट का मूल्य दिखाते हैं।
 - **जहाँ विश्लेषण बढ़ता है, वहाँ निष्पक्षता मापन बड़े पैमाने पर अनुपस्थित है।** छात्रों के शिक्षण मूल्यांकन पर NLP लागू करने वाले 421 अध्ययनों के एक PRISMA-ScR स्कोपिंग समीक्षा में केवल 8 अध्ययनों (1.9%) में एक औपचारिक निष्पक्षता मेट्रिक और 18 में संस्थागत-उपयोग जोखिम मिला, जबकि अध्ययन सीमाएँ 70.5% में और गोपनीयता संरक्षण 42.3% में दिखे; लेखक इस सह-अस्तित्व को [[llm|LLM]] अपनाने के रूप में पढ़ते हैं जो तकनीकी रिकॉर्ड को व्यापक बनाता है बिना सत्यापन या उत्तरदायी-उपयोग रिपोर्टिंग में समानुपाती लाभ के ([[nlp-student-evaluation-teaching-scoping-review-2026|Eicher & da Silva (2026)]]).
 - **समूह का आकार हानि का प्रतिनिधि नहीं है:** छह पश्च-निष्पक्षता विधियों में से दो ने सुधार पहले से ही लाभप्राप्त समूहों पर निर्देशित किए क्योंकि उन्होंने हानि को परिभाषित करने के लिए समूह आकार का उपयोग किया; अवलोकित विषमता द्वारा हानि को फिर से असाइन करने से एक विधि को फिर से निर्देशित किया गया लेकिन दूसरी को शून्य भविष्यवाणियाँ फ़्लिप करते हुए छोड़ दिया गया — यह पश्च-शमन के दावों पर एक सीमा है ([[fairness-theatre-early-warning-systems-2026|McConvey et al. (2026)]]).
+
+[[villegas-ch-algorithmic-bias-reweighting-2026|विलेगास-च एट अल. (2026)]] ने दो पूर्वानुमान डेटासेटों में रीवेटिंग की तुलना प्रतिकूल डीबायसिंग से की और पाया कि कोई भी प्रभावी नहीं रहा: प्रतिकूल प्रशिक्षण ने ASSISTments में सटीकता बढ़ाई जबकि दो विषमता-मापों को चौड़ा किया, और OULAD में पैटर्न उलट गया।
 
 ## AI पाइपलाइन में शमन
 

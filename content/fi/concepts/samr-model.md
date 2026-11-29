@@ -8,12 +8,16 @@ page_kind: [framework]
 audience: [instructors, curriculum designers, researchers]
 level: [k 12, higher ed]
 confidence: high
-updated: "2026-11-08T06:59:36-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 translation_of: "concepts/samr-model"
-source_updated: "2026-11-02T09:55:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-08"
@@ -46,11 +50,11 @@ SAMR kuvaa oppimistehtävien teknologisen muutoksen syvyyttä. Sen neljä tasoa 
 
 SAMR yhdistetään usein [[icap-framework|ICAP-viitekehykseen]], koska kaksi linjautuvat: [[thermomix-genai-education-analogy-2026|Rummel, Nachtigall ja Panadero (2026)]] kartoittavat neljä ruoanlaitosta oppimiseen ulottuvaa skenaariota ICAPin [[student-engagement|sitoutumisen]] muodoiksi SAMR-tasoille — ICAPin *Passiivinen* SAMRin *Korvaamiseen*, *Aktiivinen* *Laajentamiseen*, *Konstruktiivinen* *Muokkaamiseen* ja *Interaktiivinen* *Uudelleenmäärittelyyn* — havainnollistaen etenemistä passiivisesta ulkoistamisesta interaktiiviseen yhteisrakentamiseen.
 
-## Näyttö tietopohjasta
+## Näyttö tutkimuksesta
 
 - **Tekoälyn integrointi korkeakoulutuksessa on suurelta osin asteittaista, ei muuttavaa.** [[alsheikh-mapping-ai-integration-higher-education-2026|AlSheikh et al. (2026)]] arvioivat PRISMA-systemaattisessa katsauksessa 22 interventiotutkimusta, jotka oli seulottu 959 tietueesta, tekoälyn integroinnin SAMR-mallilla ja havaitsivat, että useimmat tutkimukset keskittyivät **korvaamisen tai laajentamisen** tasolle, harvemmat muokkaamiseen ja vain yksi lähestyi uudelleenmäärittelyä. Tekoäly tuotiin tyypillisesti parantamaan olemassa olevaa käytäntöä — hallitsevina [[automated-assessment|arvioinnin automatisointi]] ja [[personalized-learning|personoidun oppimisen tuki]] — eikä uudelleenajattelemaan opetussuunnitelmia tai [[learning-gains|oppimistuloksia]].
 - **SAMR on tavallinen analyyttinen linssi GenAI-vetoiselle [[curriculum-design|opetussuunnitelman]] muutokselle.** [[rewriting-curriculum-genai-pedagogy-2026|Sabani et al. (2026)]] kartoittavat viisi opetussuunnitelman siirtymää (staattisesta dynaamiseen, siirtämisestä kyvykkyyteen, paikallisesta [[governance|institutionaaliseen]]) vakiintuneille linsseille, mukaan lukien SAMR ja konstruktiivinen linjaus, ja käyttävät mallia selventämään niitä [[pedagogy|pedagogisia]] mekanismeja, joilla GenAI muovaa opetussuunnitelmaa.
-- **SAMR ja TPACK ankkuroivat opettajien teknologian integraation standardit.** [[crompton-faculty-technology-integration-standards-2026|Crompton et al. (2026)]] sijoittavat kuusi tiedekunnan teknologiastandardia olemassa olevia viitekehyksiä — [[tpack|teknologis-pedagoginen aineenosasisältöosaaminen]], RAT, SAMR, SETI — ja standardeja (ISTE, UNESCO, DigCompEdu) vasten; useimmat niistä kohdistuvat [[k-12]]-kouluttajiin tai vain tiedekuntaroolien [[teacher-role|opetusosaan]], jättäen aukon korkeakoulun tiedekuntakehitykseen.
+- **SAMR ja TPACK ankkuroivat opettajien teknologian integraation standardit.** [[crompton-faculty-technology-integration-standards-2026|Crompton et al. (2026)]] sijoittavat kuusi tiedekunnan teknologiastandardia olemassa olevia viitekehyksiä — [[tpack|TPACK]], RAT, SAMR, SETI — ja standardeja (ISTE, UNESCO, DigCompEdu) vasten; useimmat niistä kohdistuvat [[k-12]]-kouluttajiin tai vain tiedekuntaroolien [[teacher-role|opetusosaan]], jättäen aukon korkeakoulun tiedekuntakehitykseen.
 - **SAMR on jälkihumanistisen kritiikin kohde.** [[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]] kritisoi TPACKia, SAMRia ja [[ai-literacy|tekoälylukutaito]]-malleja siitä, että ne jakavat humanistisen ontologian, joka olettaa rajallisen oppijan, jonka kognitio ei pohjimmiltaan muutu teknologisen välittymisen myötä, ja väittää, etteivät nämä instrumentalistiset viitekehykset voi käsitellä tekoälyn konstitutiivista roolia kognitiossa.
 - **Viitekehys integraatiolle, ei viitekehys vallalle.** [[reclaiming-epistemic-agency-co-agency-2026|Poudyal (2026)]] arvioi SAMRin TPACKin ja muiden integraatioviitekehyksien rinnalla ja toteaa, ettei mikään niistä käsittele oikeudenmukaista valtaa, datan omistajuutta tai vastuuvelvollisuutta, mikä motivoi vaihtoehtoisen ekologisen yhteistoimijuusviitekehyksen.
 - **Myös opiskelijoiden käyttö kartoittuu SAMRiin, ja palaute ulottuu kaikille tasoille.** 31–36 opiskelijan GenAI-ilmoitusten koodaus [[physics-education|fysiikan]] yksikössä sijoitti oppimisen korvaamisen ja laajentamisen väliin, muotoilun korvaamiseen ja tehtävän tekemisen muokkaamisen ja uudelleenmäärittelyn väliin, kun taas palaute — tarkistaminen, selventäminen, varmentaminen — esiintyi kaikilla neljällä tasolla ([[genai-use-changing-institutional-policy-physics-2026|Quince ja Faulconer (2026)]]).
@@ -64,7 +68,7 @@ Kolme viitekehystä sekoitetaan usein, mutta ne vastaavat erillisiin kysymyksiin
 - **[[tpack|TPACK]]** kuvaa sitä *tietoa*, jota opettaja tarvitsee integroidakseen teknologiaa tehokkaasti — teknologisen, pedagogisen ja aineellisen tiedon vuorovaikutus, joka on tekoälyaikakaudella laajennettu AI-TPACKiksi/GenAI-TPACKiksi.
 - **SAMR** luokittelee, *miten syvällisesti* teknologia muuttaa oppimistehtävää parantamisesta uudelleenmäärittelyyn.
 
-SAMR on parasta ymmärtää integraatiosyvyyden linssinä, jota käytetään suunnittelussa ja arvioinnissa ja joka täydentää omaksumisteoriaa (joka selittää käyttöönottoa) ja TPACKia (joka selittää opettajan kyvykkyyttä). Tekoälyaikakaudella sitä käytetään tuottavimmin kysymään, sovelletaanko generatiivista tekoälyä olemassa olevien tehtävien parantamiseen vai aidosti uusien mahdollistamiseen — erottelu, joka kulkee läpi tietopohjan arviointi- ja opetussuunnitelmatutkimuksen.
+SAMR on parasta ymmärtää integraatiosyvyyden linssinä, jota käytetään suunnittelussa ja arvioinnissa ja joka täydentää omaksumisteoriaa (joka selittää käyttöönottoa) ja TPACKia (joka selittää opettajan kyvykkyyttä). Tekoälyaikakaudella sitä käytetään tuottavimmin kysymään, sovelletaanko generatiivista tekoälyä olemassa olevien tehtävien parantamiseen vai aidosti uusien mahdollistamiseen — erottelu, joka kulkee läpi arviointi- ja opetussuunnitelmatutkimuksen.
 
 ## Käytännön seuraukset
 

@@ -10,11 +10,15 @@ institutions: [educational-policy-ai]
 confidence: high
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 translation_of: "concepts/educational-development"
-source_updated: "2026-11-22T12:10:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_note: "*Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -155,6 +159,8 @@ Partisipasi dan substansi dapat bergerak ke arah berlawanan, dan alasannya struk
 **Pengaturannya mengubah bentuk pengembangan, bukan kebutuhannya.** Dalam pendidikan kedokteran, residensi AI memperlakukan pengembangan fakultas dan pembelajaran bersama sebagai mekanismenya alih-alih tambahan ([[bursic-ai-residency-education-curriculum-2026|Bursic et al.]]). Tinjauan atas 86 sumber daya anak usia dini mengidentifikasi pengembangan pendidik sebagai salah satu dari empat temanya ([[early-childhood-ai-holistic-competencies-review-2026|tinjauan itu]]). Pembaruan CTE menjangkau pengembangan fakultas begitu perubahan kurikulum menyingkap celah kapabilitas ([[wang-legacy-curriculum-ai-cte-renewal-2026|Wang]]). Dan di antara 146 guru, keterlibatan dalam pengembangan profesional memediasi tautan antara motivasi dan niat penggunaan GenAI ([[yuan-teacher-need-satisfaction-genai-2026|Yuan et al.]]).
 
 Contoh kerja model kohort datang dari sebuah perpustakaan universitas. [[jordan-faculty-ai-oer-creation-2025|Jordan et al. (2025)]] membayar stipend kepada tujuh anggota fakultas untuk program delapan minggu yang menggabungkan empat minggu instruksi, pengembangan proyek mandiri, dan umpan balik sejawat, berlandaskan prinsip pembelajaran dewasa Knowles dan kerangka prompt CLEAR. Keuntungannya moderat pada keakraban AI dan lebih besar pada keakraban OER, dan para penulis memperlakukan stipend serta kesepakatan serikat yang memungkinkan pengajar tambahan dibayar sebagai bagian dari intervensi alih-alih sebagai administrasi.
+
+Pendidik menghindari pengembangan profesional yang mereka baca sebagai pembaruan alat. Dalam wawancara yang sama dengan pendidik, siswa, dan pengembang pendidikan, pelatihan AI yang menuai resistensi adalah penelusuran teknis langkah demi langkah. Yang digambarkan peserta sebagai dapat digunakan adalah dukungan yang terikat pada mata pelajaran mereka sendiri dan pada keputusan yang sudah mereka ambil, dan penerimaannya dibatasi oleh beban kerja dan oleh budaya imbalan riset yang memperlakukan pengembangan pengajaran sebagai pilihan ([[krebs-educator-roles-higher-education-interviews-2026|Krebs dkk., 2026]]). Itu memindahkan masalah penerimaan dari defisit keterampilan menjadi masalah insentif, yang tidak dapat diperbaiki oleh sebanyak apa pun isi lokakarya.
 
 ## Miskonsepsi Umum
 

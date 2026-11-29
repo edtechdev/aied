@@ -12,11 +12,15 @@ level: [k 12, higher ed]
 confidence: high
 connected_resources: [claw-ed, eduprompts, playlab, teacher-hive, teacherserver]
 translation_of: concepts/teacher-ai-competency
-source_updated: "2026-11-29T02:40:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 translation_note: "*Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -34,6 +38,7 @@ connected_articles: [yip-preservice-lesson-planning-genai-judgement-2026, feng-a
 ---
 
 *Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*
+
 > **Læreres AI-kompetence** - den viden, de færdigheder og de holdninger, lærere har brug for for effektivt, etisk og retfærdigt at integrere AI i undervisning og læring. Det rækker ud over teknisk værktøjsbrug og omfatter [[pedagogy|pædagogisk]] integration, [[assessment|evalueringskompetence]], etisk dømmekraft og selvtillid til at [[ai-literacy|bruge AI godt]]. Læreres AI-kompetence er lærersidens modstykke til [[ai-literacy|AI-kompetence]] og udvikles gennem [[educational-development|professionel udvikling]]. Den er central for, hvordan [[teacher-role|lærerens rolle]] forandres i AI-forstærkede klasseværelser.
 
 ## Spørgsmål at overveje
@@ -159,6 +164,8 @@ Træning uden tid på skemaet når ikke ud til studerende. iRAISE's fireland-gen
 Et psykometrisk studie udviklede Teachers' AI Literacy Scale (TAILS) til at måle AI-kompetence inden for [[teacher-education|sproglæreruddannelse]] og operationaliserede ED-AI-rammens seks dimensioner. Instrumentet udfylder et hul i vurderinger, der retter sig mod studerende eller generelle brugere snarere end mod lærere.
 
 Instrumentlandskabet er siden blevet gennemgået. [[assessing-teachers-ai-literacy-measurement-tools-2026|Zainal, Mohd Matore og Maats systematiske gennemgang fra 2026 af måleværktøjer til læreres AI-kompetence]] bedømte 33 instrumenter offentliggjort mellem 2019 og 2025 og fandt feltet metodisk ensformigt: 31 (93,9 %) er selvrapporteringsskalaer for oplevet selvtillid, kun to (6,1 %) tester viden objektivt, og ingen bruger præstationsbaserede opgaver. Intern konsistens var det stærkeste kvalitetsdomæne (28 af 33 på karakter A) og retfærdighed det svageste, hvor fem instrumenter (15,2 %) rapporterede måleinvariants eller differentiel itemfunktion. Indholdet halter også efter teknologien, da 29 instrumenter (87,9 %) sigter mod generelle AI-begreber, og kun fire (12,1 %), alle fra 2025, behandler generativ AI.
+
+[[wu-yi-wang-genai-readiness-scale-teachers-2026|Wu, Yi og Wang (2026)]] byggede GAIRS-T for at dække det, som disse instrumenter udelader: arbejdsdeling mellem menneske og AI og kritisk agens — de to dimensioner, der beskriver, hvad en lærer delegerer, og hvad læreren kontrollerer. Med 284 kinesiske K-12-lærere passede seksfaktormodellen godt (CFI = 0,985, RMSEA = 0,044).
 
 Evidensen for, at et program kan flytte kompetence, er tyndere end instrumentlitteraturen. [[khayitov-preservice-teacher-ai-competence-quasi-experiment-2026|Khayitov (2026)]] rapporterer et kvasi-eksperiment på tværs af seks usbekiske institutioner, hvor andelen af lærerstuderende på højt niveau steg fra 13,9 % til 47,9 %, men resultatet blev holdt som aggregerede frekvenser, og hver studerende blev vurderet af sin egen underviser.
 

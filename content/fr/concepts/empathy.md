@@ -1,7 +1,7 @@
 ---
 title: "Empathie"
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-11-15T11:51:14-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [professional-training, experiential-learning, social-emotional-learning]
@@ -10,11 +10,15 @@ ethics: [pedagogical-safety, privacy]
 audience: [instructors, medical educators, curriculum designers, researchers]
 level: [higher ed, k 12]
 confidence: medium
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_of: concepts/empathy
 translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-10"
@@ -47,6 +51,8 @@ L'IA intervient en trois points distincts, et les confondre est la principale so
 3. **L'IA comme acteur empathique.** [[conversational-ai|Agents conversationnels]] qui jouent des patients, des coachs ou des compagnons et sont conçus pour sembler compréhensifs, ce qui soulève la question de savoir si l'empathie est réelle, jouée ou un substitut au contact humain.
 
 Les deux premiers concernent les apprenants ; le troisième concerne les systèmes. Une page qui les mélange produira des affirmations comme « l'IA améliore l'empathie » qui signifient trois choses différentes.
+
+La [[deskilling|déqualification]] atteint elle aussi le domaine affectif, lorsque l'empathie elle-même est déléguée à une machine.
 
 ## L'empathie peut-elle s'enseigner ?
 
@@ -81,6 +87,7 @@ La veine la plus récente demande ce que l'empathie de l'IA fait à l'empathie h
 Pour l'éducation, cela coupe dans deux sens. Un [[curriculum-design|programme]] qui utilise l'IA pour pratiquer l'empathie construit peut-être la compétence ; une culture de campus qui oriente le soutien émotionnel vers des agents conversationnels érode peut-être la motivation à l'utiliser. Les deux effets sont compatibles, et rien dans la littérature actuelle ne les mesure ensemble.
 
 ## Implications pour la pratique
+
 - **Séparez les trois questions.** Quand quelqu'un affirme que l'IA améliore l'empathie, demandez s'il entend enseigner aux humains, mesurer les humains ou simuler l'empathie. Les données diffèrent pour chacune.
 - **N'acceptez pas le sentiment d'efficacité personnelle comme résultat d'empathie.** La confiance est bon marché et monte après presque n'importe quelle répétition ; l'observation, les patients standardisés ou l'appréciation des patients sont les mesures qui comptent.
 - **Traitez les scores de vision comme des seconds lecteurs.** La détection du contact physique est utilisable pour une [[formative-assessment|rétroaction formative]] ; la détection du sourire et du contact visuel ne l'est pas, sans le contexte de scénario qu'un modèle n'a pas.

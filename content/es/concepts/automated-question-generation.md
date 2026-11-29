@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: Generación automática de preguntas
 created: "2026-09-28T18:15:33-04:00"
-updated: "2026-11-28T10:30:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 technology: [adaptive-learning, educational-nlp, generative-ai, llm, personalized-learning]
 assessment: [assessment, automated-assessment, automated-question-generation, educational-measurement, formative-assessment]
@@ -10,10 +10,14 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/automated-question-generation
-source_updated: "2026-11-24T09:30:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -62,6 +66,7 @@ La investigación ilustra varios enfoques:
 - **Sistemas basados en RAG y con intervención humana:** [[code-gen|CODE-GEN]] combina la [[rag|generación aumentada por recuperación]] con la revisión [[human-in-the-loop-ai|con intervención humana]] para generar [[automated-assessment|evaluaciones de opción múltiple]].
 - **Cadenas de transcripción a ítem:** [[cassano-llm-mcq-video-transcripts-2026|Cassano et al. (2026)]] segmentan las transcripciones de vídeo por tema, extraen y clasifican los conceptos como esenciales, de apoyo u organizativos, y generan una pregunta de opción múltiple por concepto esencial con GPT-4o. La indicación incorpora la lista de defectos de redacción de ítems (*Item-Writing Flaws*), lo que la convierte en una restricción de generación y no en un filtro aplicado después.
 - **[[benchmark|Puntos de referencia]] y evaluación:** [[nsmq-riddles-science-math-benchmark|NSMQ Riddles]] proporciona un punto de referencia de acertijos científicos y matemáticos para evaluar sistemas de generación de preguntas y de razonamiento.
+- **Condicionada a la entrega individual:** [[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam, Datta y Chowdhury (2026)]] generan ítems a partir del propio trabajo de cada estudiante y no de un tema, un manual o un banco de ítems, con el nivel de Bloom como restricción de secuenciación y una revisión del profesorado como paso previo a la formulación de las preguntas. El anclaje en el trabajo concreto de cada estudiante es lo que distingue este enfoque del [[knowledge-tracing|seguimiento del conocimiento]] y de las aproximaciones ligadas a concepciones erróneas: el ítem se ata al trabajo que el estudiantado ha producido realmente. La calidad del ítem es una afirmación aparte, y este estudio no la pone a prueba.
 
 ## Validación y calidad
 
@@ -81,6 +86,7 @@ El reto central de la AQG es el **control de calidad**:
 - **Calidad cognitiva:** [[llm-educational-question-cognitive-depth|la evaluación de la profundidad cognitiva]] muestra que los ítems generados pueden inclinarse hacia el pensamiento de orden inferior salvo que se diseñen explícitamente para resultados de orden superior.
 
 - **Las [[rubrics|rúbricas]] de redacción de ítems se aprueban antes que la alineación.** Veintisiete ítems de química generados por GPT-4 cumplieron de media el 87,71% de 22 criterios binarios de redacción de ítems, pero solo el 33,33% redujo el lenguaje especializado y el 48,15% equilibró la longitud de las opciones, y la alineación con el nivel de competencia alcanzó un 25,93% de concordancia exacta con la dificultad implícita de Rasch ([[rodemer-ai-generated-mcq-chemistry-assessment-2026|Rodemer et al. (2026)]]). La comprobación que importa es la dificultad empírica, no la lista de verificación.
+- Gemini-2.5-flash generó 1.260 distractores semánticos para 315 problemas de Parsons de ciencia de datos en Python, y 750 (59,52%) superaron todas las comprobaciones de inclusión: algo más de la mitad de ellos compilaba, y el 90,78% de los que compilaban también cambiaban la salida del programa ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]).
 
 - **El etiquetado automático del nivel cognitivo no se transfiere a los ítems generados.** Un clasificador de la taxonomía de Bloom entrenado con un banco de ítems curado se derrumbó ante las preguntas generadas por IA —la F1 macro pasó de 0,88 dentro de la distribución a 0,48 y 0,20 fuera de ella— porque los ítems generados promedian muchas más palabras (18,2 frente a 9,3) y comparten solo una mediana del 10,5% de sus verbos desencadenantes de Bloom con el corpus curado, frente al 35,1% de un conjunto más cercano; reentrenar con datos etiquetados fuera de la distribución fue la mayor ganancia individual, con un umbral de aproximadamente N > 1.000 muestras etiquetadas ([[bloom-classifier-ai-assisted-questions-2026|Castanares et al., 2026]]).
 

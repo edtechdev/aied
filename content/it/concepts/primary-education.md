@@ -1,17 +1,21 @@
 ---
 title: Istruzione primaria
 created: "2026-11-22T11:00:00-05:00"
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-11-29T13:23:43-05:00"
 type: concept
 pedagogy: [scaffolding, game-based-learning, self-regulated-learning, social-emotional-learning]
 technology: [adaptive-learning, intelligent-tutoring, conversational-ai, generative-ai]
 level: [primary education, k 12]
 confidence: medium
 translation_of: concepts/primary-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T08:30:00-05:00"
 translation_note: "Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-22"
@@ -71,6 +75,8 @@ Il sistema non è mai l'intero trattamento. Un insegnante decide chi lo usa, per
 
 - **Un programma di scrittura con [[generative-ai|GenAI]] di nove settimane ha mosso l'affetto, non la profondità.** Con 301 studenti di quinta e sesta elementare nella Cina orientale assegnati per classe, il programma ha aumentato l'io scrittore ideale della seconda lingua e la galleggiabilità accademica e ha migliorato l'uso linguistico. Non ha mosso la mentalità di crescita, l'impegno cognitivo o metacognitivo, né l'organizzazione, e gli effetti erano piccoli: η² parziale di ,030 per la [[motivation|motivazione]] e ,014 per l'uso linguistico ([[genai-writing-program-primary-l2-motivation-engagement|Lu et al., 2026]]).
 
+- **Lo screening della scrittura con confronti tra modelli ha battuto il punteggio con rubriche su larga scala.** Sette LLM hanno giudicato a coppie testi informativi delle classi dalla terza alla sesta elementare anziché rispetto a punteggi assoluti di rubrica; i punteggi convergevano con le valutazioni dei ricercatori (r = ,59–,73), le medie dei punteggi su tre ondate classificavano la competenza in ELA con AUC = ,82–,86, e i modelli più costosi aggiungevano poca validità ([[llm-comparative-judgment-writing-screening-2026|Mercer e Reed, 2026]]).
+
 Il feedback contingente sul tentativo del bambino produce ciò che la guida generica non può, e il guadagno cresce quando un adulto raccoglie ciò che il feedback ha sollevato.
 
 ## Alfabetizzazione sull'IA e uso diretto dei chatbot da parte dei bambini
@@ -84,6 +90,8 @@ Il feedback contingente sul tentativo del bambino produce ciò che la guida gene
 - **Esiste un questionario [[self-assessment|di autovalutazione]] validato per gli anni alti della primaria.** Il Questionario di autovalutazione sull'Alfabetizzazione in IA, di 15 item, copre l'apprendimento dell'IA, come funziona l'IA e la vita con l'IA per le classi dalla quarta alla sesta elementare, con CFI = ,994 e alfa = ,934. I suoi autori dichiarano che misura la competenza percepita, non dimostrata ([[ai-literacy-self-assessment-questionnaire-primary-2025|Thianwan e Srikoon, 2025]]).
 
 L'alfabetizzazione sull'IA qui non è un [[curriculum-design|curricolo]] reso più semplice. Un framework per un bambino di nove anni e uno per un diciassettenne differiscono per natura: il più giovane ha bisogno di storie, [[metaphors-and-analogies|analogie]] e fare, mentre il più grande può criticare un sistema e rendere conto di una decisione.
+
+Gli anni della primaria sono la fascia con la minore evidenza: cinque dei 118 studi esaminati coprono dalla prima infanzia alla primaria inferiore, contro ventisette nella primaria superiore, e nessuno dei nove strumenti validati registra il processo del lavoro con l'IA ([[guo-ai-literacy-developmental-paces-2026|Guo et al., 2026]]).
 
 ## Cosa contiene l'alfabetizzazione sull'IA, e cosa misurano gli studi
 
@@ -103,13 +111,18 @@ Una mappa sistematica della ricerca sulla scienza nelle elementari arriva allo s
 
 - **Conta il lavoro di verifica.** Gli insegnanti del trial di numeracy valorizzavano le liste di esercizi pronte ma indicavano fotografare, aspettare e correggere gli errori di riconoscimento come il costo. Il carico di lavoro era associato negativamente ai guadagni, soprattutto per la domanda mentale, −2,569.
 
+- **Il momento comportamentale resta nelle mani dell'adulto.** In 923 dialoghi ancorati a casi tratti dalla letteratura sull'educazione speciale, il più forte di 11 tutor rispettava un intervento documentato solo nel 43,3% dei piani a lungo termine, ripiegando sulla rassicurazione dove un caso prescriveva di verificare prima il lavoro ([[tutor-case-bench-challenging-behaviors-2026|Park et al., 2026]]).
+
 - **Forma prima di scalare.** Solo il 19,2% dei 302 insegnanti turchi della primaria intervistati aveva avuto formazione sull'IA, e formazione e frequenza d'uso erano le variabili più coerentemente associate a percezioni favorevoli. La disponibilità (M = 3,98) correva ben oltre l'esperienza (M = 3,00) ([[cigerci-primary-teachers-perceptions-ai-mathematics-2026|Ciğerci e Uygun, 2026]]).
 
 - **Proteggi il confine tra conoscenza personale e condivisa.** I piani di lezione generati possono sembrare pratica validata collettivamente senza portare alcuna garanzia della comunità. Il rischio colpisce più duramente i novizi, la cui conoscenza [[pedagogy|pedagogica]] dei contenuti è ancora in formazione ([[webb-pck-genai-2026|Webb et al., 2026]]).
 
+- **Un osservatore IA è un input per il giudizio professionale, non una valutazione.** Su 12 video di classi primarie valutati con il framework TEACH Primary, otto endpoint LLM non hanno superato il 55% di concordanza esatta con gli esperti certificati, le esecuzioni ripetute variavano ampiamente, e i modelli affidabili erano spesso i meno accurati — perché attribuivano peso a indizi verbali espliciti anziché all'[[self-regulated-learning|autoregolazione]] sostenuta dello studente ([[melo-llm-classroom-observation-teach-2026|Melo et al., 2026]]).
+
 - **Decidi dove vivono i dati prima di scegliere il modello.** Un piccolo [[llm|modello linguistico]] ospitato dalla scuola da 1B a 13B parametri, raggiungibile solo sulla rete scolastica con traffico in uscita proibito, scambia profondità di ragionamento per privacy architettonica. La prova è se i leader sanno spiegare e controllare ciò che accade ai dati dei bambini ([[zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026|Zulfiqar e Iqbal, 2026]]).
 
 - **Tratta le competenze, non l'accesso, come leva per l'[[equity-in-ai-education|equità]].** Tra 4.497 studenti di sesta elementare nei Paesi Bassi, l'alfabetizzazione digitale piuttosto che l'intensità d'uso dell'IA media il legame tra background e [[learning-gains|rendimento]] ([[ai-divide-ses-personality-primary-education-2026|Wang et al., 2026]]).
+- Otto insegnanti di primaria in Corea del Sud, con poca formazione in informatica, si sono incontrati ogni due settimane per sei mesi e sono passati dalla scelta di strumenti alla costruzione di propri generatori di quiz, app di raccolta dati e partner conversazionali ([[noh-curators-creators-vibe-coding-cop-2026|Noh, 2026]]). Hanno descritto la formazione tecnologica una tantum come qualcosa a cui non sono più tornati, e hanno attribuito il cambiamento a piccole esperienze riuscite e a un luogo stabile dove portare il lavoro incompiuto.
 
 ## Connessioni
 

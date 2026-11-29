@@ -1,7 +1,7 @@
 ---
 title: "La vie privée"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13, institutional-ai-policy]
 type: concept
 technology: [learning-analytics, personalized-learning]
@@ -11,10 +11,14 @@ confidence: high
 institutions: [educational-policy-ai, governance, regulation]
 connected_resources: [splatworks]
 translation_of: concepts/privacy
-source_updated: "2026-11-18T10:35:00-05:00"
+source_updated: "2026-11-24T10:35:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"

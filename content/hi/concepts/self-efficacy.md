@@ -1,7 +1,7 @@
 ---
 title: स्व-प्रभावशीलता
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-20T18:49:23-05:00"
+updated: "2026-11-29T13:13:17-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [motivation, self-efficacy, self-regulated-learning]
@@ -10,10 +10,14 @@ connected_faqs: [ai-anxiety-wellbeing, study-with-ai]
 audience: [learners]
 confidence: high
 translation_of: concepts/self-efficacy
-source_updated: "2026-11-16T22:50:00-05:00"
+source_updated: "2026-11-27T09:55:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -25,6 +29,7 @@ ai_assist:
 connected_concepts: [learners, self-directed-learning, motivation, self-regulated-learning, student-experience, ai-literacy, agency, educational-robotics, self-report-measures, social-emotional-learning]
 connected_articles: [wang-ai-assisted-blended-teaching-crop-breeding-2026, ai-proof-learning-cognitive-offloading-2026, confident-but-absent-ai-use-absenteeism-2026, thoeni-ai-chatbots-higher-education-expectations-evidence-2026, genai-performance-vs-learning, ai-supported-ementoring-efl-preservice-2026, aigc-affordance-student-self-regulation-2026, oby-chatgpt-use-learning-framework-2026, ai-literacy-career-adaptability-business-2026, remind-robot-mediated-roleplay-antibullying-2026, teacher-education-ai-literacy-sdt-2026, social-robot-study-companions, hcap-human-centric-ai-pedagogy-framework-2026, student-dependency-on-ai-literacy-self-efficacy-2026, stamatoulis-genai-use-patterns-2026, ai-literacy-course-satisfaction-pbl-scale-2026, predicting-attrition-competitive-programming, genai-xr-architectural-design-education-2026, hu-psychological-predictors-continued-chatgpt-use-2026, suria-martinez-academic-self-efficacy-motor-disabilities-2026, niu-genai-children-creative-thinking-cognitive-development-review-2026, ai-speaking-practice-communicative-readiness-2026, faculty-ai-well-being-social-supports-2026, cen-self-efficacy-favorability-2026, jelson-students-chatgpt-essay-writing-2026, kim-overtrust-ai-literacy-2026, somny-ml-self-efficacy-interaction-traces-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, petricini-ai-literacy-communication-equity-2026, jarvie-jiving-llms-programming-self-efficacy-2026, chen-teacher-self-efficacy-ai-collaboration-review-2026]
 ---
+
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
 
 > **स्व-प्रभावशीलता (self-efficacy)** — किसी कार्य को सफलतापूर्वक करने या किसी लक्ष्य को प्राप्त करने की अपनी क्षमता पर शिक्षार्थी का विश्वास। सामाजिक संज्ञानात्मक सिद्धांत (बैंडुरा) पर आधारित यह अवधारणा प्रेरणा, प्रयास, दृढ़ता और सीखने की [[student-engagement|भागीदारी]] को आकार देती है। [[ai-education|शिक्षा में एआई]] के संदर्भ में स्व-प्रभावशीलता दो कारणों से महत्त्वपूर्ण है: एआई उपकरण शिक्षार्थियों का आत्मविश्वास और स्वायत्तता बढ़ा सकते हैं (जैसे कि [[feedback|प्रतिपुष्टि]] और [[scaffolding|मड्गद]] उपलब्ध कराकर), और शिक्षार्थियों की एआई स्व-प्रभावशीलता — एआई [[ai-technologies|तकनीकों]] का उपयोग करने में उनका आत्मविश्वास — यह प्रभावित करती है कि वे एआई के साथ कितनी प्रभावी ढंग से जुड़ते हैं, जिसमें यह भी शामिल है कि एआई-संबंधी ज्ञान करियर-प्रासंगिक तैयारी में किस प्रकार अनुवादित होता है।
@@ -65,6 +70,8 @@ connected_articles: [wang-ai-assisted-blended-teaching-crop-breeding-2026, ai-pr
 
 स्व-प्रभावशीलता [[motivation|प्रेरणा]], [[self-regulated-learning|स्व-नियंत्रित अधिगम]], [[student-experience|छात्र अनुभव]], [[ai-literacy|AI साक्षरता]], [[agency|शिक्षार्थी सक्रियता]], और [[educational-robotics|शिक्षा में रोबोट]] से जुड़ी है। स्व-प्रभावशीलता का निर्माण एक प्रमुख तंत्र है जिसके द्वारा एआई भागीदारी और सीखने का समर्थन करता है। स्व-प्रभावशीलता लगभग पूरी तरह से [[self-report-measures|स्व-रिपोर्ट]] से मापी जाती है, इसलिए प्रेक्षित व्यवहार से उसके संबंधों को सामान्य सावधानी मिलनी चाहिए।
 
+- **AI में शिक्षक का आत्मविश्वास एक गतिशील, अंशांकित विश्वास है।** 59 अध्ययनों की एक व्यवस्थित समीक्षा ([[chen-teacher-self-efficacy-ai-collaboration-review-2026|Chen और Liu, 2026]]) में शिक्षक AI स्व-प्रभावशीलता का कोई मान्य मानक माप नहीं मिला और यह चेतावनी दी गई कि अति-आत्मविश्वासी प्रभावशीलता बेहतर सहयोग के बजाय AI पर [[cognitive-offloading|अति-निर्भरता]] की भविष्यवाणी करती है।
+
 - **उपकरण और सीखने के बीच केंद्र के रूप में AIGC स्व-प्रभावशीलता।** [[aigc-affordance-student-self-regulation-2026|Liang et al. (2026)]] पाते हैं कि एआई-जनित सामग्री की कथित उपलब्धियाँ AIGC स्व-प्रभावशीलता बढ़ाती हैं (beta = 0.583), जो फिर सीखने की प्रेरणा (अप्रत्यक्ष प्रभाव 0.329) और स्व-नियंत्रित सीखने (0.145) के मार्गों को मध्यस्थता करती है, साथ ही उपलब्धता से स्व-प्रभावशीलता से प्रेरणा से स्व-[[regulation|शिक्षा में AI विनियमन]] तक की क्रमिक मार्ग भी महत्त्वपूर्ण (0.173)। निष्कर्ष को उपयोगी बनाने वाला विरोधाभास यह है कि एआई [[assessment|मूल्यांकन]] प्रतिपुष्टि की गुणवत्ता ने स्व-प्रभावशीलता की भविष्यवाणी *नहीं* की (beta = 0.131, n.s.), हालाँकि उसने संतुष्टि की मज़बूत भविष्यवाणी की — उपकरण के साथ आत्मविश्वास उसे निर्देशित करके बनता है, उससे अच्छा आउटपुट प्राप्त करके नहीं।
 - **एक सेमेस्टर लंबे [[rct|RCT]] में उपचार प्रभाव नहीं — आत्मविश्वास पाठ्यक्रम समय के साथ बढ़ा:** [[thoeni-ai-chatbots-higher-education-expectations-evidence-2026|Thoeni and Fryer's (2026)]] के मार्केटिंग के सिद्धांत पाठ्यक्रम में 454 स्नातक छात्रों के यादृच्छिक क्षेत्र प्रयोग में, सभी छात्रों के लिए सेमेस्टर के दौरान स्व-प्रभावशीलता बढ़ी (समय प्रभाव β = 0.099, p = 0.0009, Cohen's ƒ2 = 0.025), जबकि न समूह प्रभाव (p = 0.1162) और न ही समूह × समय अंतःक्रिया (p = 0.5306, d = 0.023) महत्त्वपूर्ण थी, इसलिए [[rag|RAG]] चैटबॉट ने कुछ नहीं जोड़ा। एआई-समर्थित पाठ्यक्रमों में आत्मविश्वास की वृद्धि उपकरण के बजाय पाठ्यक्रम की प्रगति के साथ हो सकती है — एक ऐसी संरचना के लिए आरोप का जोखिम जिसे क्षेत्र लगभग पूरी तरह से [[self-report-measures|स्व-रिपोर्ट]] से मापता है।
 - **आत्मविश्वास व्यवहार के विपरीत जा सकता है।** प्रतिस्पर्धी प्रोग्रामिंग में, जिन छात्रों ने प्रतियोगिता छोड़ दी, उन्होंने सक्रिय साथियों की तुलना में *अधिक* सैद्धांतिक आत्मविश्वास सूचित किया, फिर भी उनमें upsolving और सहकर्मी-वृत्त की आदतें काफ़ी कमज़ोर थीं (p < .001), इसलिए स्व-प्रभावशीलता संकेत अकेले किसी पूर्व-चेतावनी प्रणाली को भ्रमित करेगा ([[predicting-attrition-competitive-programming|Ruhan et al. (2026)]])।
@@ -88,6 +95,8 @@ connected_articles: [wang-ai-assisted-blended-teaching-crop-breeding-2026, ai-pr
 
 - **व्यवहारिक ट्रेस संकेत वहन कर सकते हैं, पर लेबल सीमा तय करते हैं।** दो विश्वविद्यालयों की एक पाइपलाइन ने अंतःक्रिया ट्रेस से कम स्व-प्रभावशीलता का पता लगाया; सर्वेक्षण-अवसर लेबल ने मध्य-सत्र विभाजन को पीछे छोड़ा, और अकेले MSLQ उप-मापक ने पूरे उपकरण जितना अच्छा लेबल किया ([[somny-ml-self-efficacy-interaction-traces-2026|Somny, Chouati & Lefevre, 2026]])।
 - **एआई के करियर निहितार्थ दो मार्गों में बँटते हैं।** 415 चीनी कॉलेज छात्रों में, [[zhang-ai-career-selfefficacy-2026|Zhang (2026)]] ने पाया कि सकारात्मक धारणाएँ करियर निर्णय स्व-प्रभावशीलता तक करियर योजना के माध्यम से पहुँचीं, जबकि नकारात्मक धारणाएँ केवल करियर चिंता के माध्यम से पहुँचीं (अप्रत्यक्ष β = −0.184)।
+
+- **सहायता उस चिंता को बढ़ा सकती है जिसे वह घटाना चाहती है।** 1,012 चीनी छात्रों में, [[cao-writing-self-efficacy-ai-dependency-2026|Cao और Park (2026)]] ने पाया कि शिक्षक का भावनात्मक समर्थन कम लेखन स्व-प्रभावशीलता पर कम शैक्षणिक चिंता से जुड़ा था, परंतु उच्च स्व-प्रभावशीलता पर अधिक चिंता से, और जहाँ समर्थन उच्च था वहाँ AI निर्भरता तक का सुरक्षात्मक अप्रत्यक्ष पथ कमज़ोर था।
 
 ## सामान्य भ्रांतियाँ
 

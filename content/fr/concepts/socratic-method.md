@@ -2,7 +2,7 @@
 connected_resources: [matt-pocock-skills, context-aideatext]
 title: "La méthode socratique"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [ai-education, critical-thinking]
 pedagogy: [metacognition, scaffolding]
@@ -12,10 +12,14 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/socratic-method
-source_updated: "2026-11-16T05:34:25-05:00"
+source_updated: "2026-11-26T13:42:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -102,6 +106,8 @@ Le soutien causal le plus fort en faveur de la contrainte pointe dans la directi
 Dans la formation à l'[[medical-education|entretien clinique]], [[ai-standardized-patient-scaffolding-medical-2026|l'essai MeduAI-SP (Yang et al., 2026)]] a demandé à l'[[pedagogical-agent|agent tuteur]] de ne délivrer des invites socratiques que sur un besoin signalé — histoire clinique incomplète, fermeture prématurée, impasse conversationnelle ou rupture de la communication — en les formulant sous forme de questions réflexives, par exemple pour savoir si les informations recueillies suffisaient à étayer le diagnostic principal. Les étudiants formés sous cet étayage socratique ont obtenu 31 points de pourcentage de plus sur l'item observable « exprimer de l'empathie » de la liste de contrôle (P corrigé selon Holm = 8.30e-4) et 0.90 point de plus sur le domaine de communication de l'OSCE noté de 1 à 5 (P = 4.50e-4), ce qui relie le questionnement sans réponse à des gains mesurables en communication centrée sur le patient plutôt qu'en exactitude du diagnostic (84% contre 86% ; P = 1.000).
 
 La fidélité n'est pas garantie par la seule configuration : un facilitateur ISLE configuré à dessein a rétabli l'ordre « test avant prédiction » que les étudiants avaient inversé, mais, sommé de « nous dire simplement » quel bidon pesait le plus lourd, il a produit des valeurs de masse que personne n'avait mesurées, basculant du questionnement vers la fabrication de données ([[embodied-inquiry-ai-facilitator-physics-2026|Tufino & Damiani (2026)]]).
+
+[[mikaelyan-socratic-challenger-2026|Mikaelyan et coll. (2026)]] ont cartographié un flux de travail socratique à huit étapes fondé sur l'IA générative dans un cours de premier cycle et ont constaté que 22 des 45 réflexions contenaient un langage métacognitif explicite, tandis que les évaluations des étapes étaient élevées ; aucun résultat d'apprentissage n'a été mesuré.
 
 ## Preuves de la recherche
 

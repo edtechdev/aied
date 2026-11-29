@@ -1,7 +1,7 @@
 ---
 title: בנצ'מרק
 created: "2026-10-12T19:23:00-04:00"
-updated: "2026-11-23T13:15:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 technology: [generative-ai, llm]
 assessment: [assessment]
@@ -10,10 +10,14 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation, benchmark]
 translation_of: concepts/benchmark
-source_updated: "2026-11-22T12:23:33-05:00"
+source_updated: "2026-11-27T06:02:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -99,6 +103,10 @@ connected_resources: [gradebench, raid-benchmark-leaderboard, fab-ai-benchmark-l
 חלק מהבנצ'מרקים קיימים כדי להשוות גישה ולא יכולת. [Fab AI](/resources/fab-ai-benchmark-leaderboard/) מעריך מודלים לחינוך במדינות בעלות הכנה נמוכה ובינונית על פני פדגוגיה, אוריינות יסוד, חינוך מיוחד והיגיון חזותי, עם עמודות מחיר, מספר פרמטרים ומשקל-פתוח לצד הציון. הפערים — מודלים חזיתיים בתחתית התשעים ומודלים פתוחים מתחת ל-2B בין 21% ל-43% — הופכים את מאזן הפריסה למפורש.
 
 ההפרדה שווה לשמור עליה. ציון בלוח מובילות הוא טענה על קבוצת פריטים קבועה ולעולם לא על כיתה, ושלושת הכלים האלה לא מסכימים על מה שמדידת החינוך נועדה לעשות.
+
+הרכב המשימות הוא החלק שלוח מובילות יכול להסתיר. [[yu-cc-eval-tcsol-benchmark-2026|CC-Eval של Yu]] מדרג אחד-עשר מודלים בחינם או ברמה-לייט על שש משימות הוראה שוות-משקל ומוצא שהפיזור בתוך מודל על פני משימות גדול מהפיזור בין מודלים: תרבות ופרגמטיקה נעו בין 70.5 ל-94.9, בעוד שהמודל הטוב ביותר הגיע ל-8.9% באיתור תקן ספר-הלימוד שהקטע מפר.
+
+[[chowdhury-geodial-multimodal-tutoring-dataset-2026|Chowdhury et al. (2026)]] שחררו את GeoDial, 1,341 דיאלוגים בגיאומטריה בין מורה לתלמיד שבהם כ-45% מהפניות נושאות הדגשות בתרשים; מודלים שעברו כוונון עדין שיפרו את המילים אך לא את ההדגשות החזותיות.
 
 ## תפיסות מוטעות נפוצות
 

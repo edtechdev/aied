@@ -12,11 +12,15 @@ level: [k 12, higher ed]
 confidence: high
 connected_resources: [claw-ed, eduprompts, playlab, teacher-hive, teacherserver]
 translation_of: "concepts/teacher-ai-competency"
-source_updated: "2026-11-29T02:40:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_note: "*Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -154,6 +158,8 @@ Az órarendi idő nélküli képzés nem ér el a diákokhoz. Az iRAISE 2026-os,
 Egy pszichometriai tanulmány kifejlesztette a Teachers' AI Literacy Scale (TAILS) eszközt, hogy a [[teacher-education|nyelvtanárképzésen]] belül mérje az MI-írástudást, operacionalizálva az ED-AI keretrendszer hat dimenzióját. A műszer azt a hézagot kezeli, hogy az értékeléseket a diákok vagy az általános felhasználók számára írták, nem a tanárok számára.
 
 Az eszközök világát azóta áttekintették. [[assessing-teachers-ai-literacy-measurement-tools-2026|Zainal, Mohd Matore és Maat 2026-os szisztematikus áttekintése a tanári MI-írástudatosság mérőeszközeiről]] 33, 2019 és 2025 között publikált eszközt értékelt, és módszertanilag monotonnak találta a területet: 31 (93,9%) önbevallási skála az észlelt magabiztosságról, csak kettő (6,1%) teszteli objektíven a tudást, és egyik sem használ teljesítményalapú feladatokat. A belső konzisztencia volt a legerősebb minőségi terület (33-ból 28 A osztályú), és a méltányosság a leggyengébb, öt eszköz (15,2%) jelentett mérési invarianciát vagy differenciális tételműködési bizonyítékot. A tartalom is lemarad a technológiától, mivel 29 eszköz (87,9%) általános MI-fogalmakat céloz, és csak négy (12,1%), mind 2025-ből, foglalkozik a generatív MI-vel.
+
+[[wu-yi-wang-genai-readiness-scale-teachers-2026|Wu, Yi és Wang (2026)]] a GAIRS-T-t arra építették, hogy lefedje azt, amit ezek az eszközök kihagynak: az ember–MI feladatmegosztást és a kritikai ügynökséget, azt a két dimenziót, amely leírja, mit delegál és mit ellenőriz a tanár. 284 kínai K-12-es tanárral a hatfaktoros modell jól illeszkedett (CFI = 0,985, RMSEA = 0,044).
 
 Annak bizonyítéka, hogy egy program mozdítani tud a kompetencián, vékonyabb, mint az eszközökről szóló szakirodalom. [[khayitov-preservice-teacher-ai-competence-quasi-experiment-2026|Khayitov (2026)]] kvázi-kísérletről számol be hat üzbég intézményben, ahol a magas szinten lévő tanárjelöltek aránya 13,9%-ról 47,9%-ra nőtt, de az eredmény összesített gyakoriságok maradt, és minden hallgatót a saját oktatója értékelt.
 

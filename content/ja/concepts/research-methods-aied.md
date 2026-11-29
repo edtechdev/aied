@@ -1,7 +1,7 @@
 ---
 title: AIED における研究方法
 created: "2026-10-10T23:03:00-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [ai-education]
 assessment: [educational-measurement]
@@ -12,10 +12,14 @@ confidence: high
 connected_faqs: [research-gaps-aied, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, rct, research-methods-aied]
 translation_of: concepts/research-methods-aied
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-23T12:00:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -42,6 +46,8 @@ connected_articles: [ai-methodologies-science-education-research-2026, access-no
 AIED 研究の中心的な緊張関係は、因果推論にとって最強のデザイン——無作為化実験——が、しばしば本物の AI の道具を現実の教室で用いる最も難しいものであるのに対し、最も真実らしい場面（現場展開、事例研究、ログデータ分析）は因果的な統制が弱くなるということです。単一の方法がこれを解決することはなく、この分野は、方法を横断するトライアンギュレーションと、各デザインがどのような種類の主張を支えうるかについて明示的であることによって前進します。すべての方法はまた、横断的な限界——一般化可能性、測定の妥当性、AI 変化の速さ、再現性、理論の弱い活用——を帯びており、読者はそれを衡量しなければなりません。[[limitations-in-aied-research|aIEd研究の限界]]を参照してください。
 
 このページの主題は、発見ではなく方法です。[[learning-sciences|学習科学]]は、これらの方法が奉仕する実質的な分野です。このページが研究をどう設計・測定・報告すべきかを扱うのに対し、あちらのページは、この分野が人々がどう学ぶか、そして学習環境をどう設計すべきかについて何を確立してきたかを扱い、デザインベースおよび混合方法を、多くの選択肢のうちの二つではなく、学習科学の特徴的なアプローチとして扱っています。
+
+第二の枠づけの問いは、分析の水準です。[[learning-environments-as-systems|システムとしての学習環境]]は、研究が測定する水準——学習者、コース、機関、政策——が、結果を伴う理論的な決定であると論じます。ある水準で導入された効果は他の水準へと波及するため、導入した水準だけを測定するデザインは、メカニズムを完全に見落としうるのです。
 
 このページに隣接するのが[[ai-assisted-educational-research|AI 支援による教育研究]]です。これは、AI がこの分野自身の営みの道具である場合を扱います。文献検索、スクリーニング、レビューの自動化、質的コーディング、分析、執筆です。その射程には、教育と学習の学問（scholarship of teaching and learning）のような実践者による研究も含まれ、このページが記述するデザインとは区別されたままです。
 
@@ -76,11 +82,13 @@ AIED 研究の中心的な緊張関係は、因果推論にとって最強のデ
 
 ### 質的方法
 
-インタビュー、フォーカスグループ、主題分析は、学生と教員が AI の道具をどう経験するか、それにどのような意味を付与するか、そして標準化された測定が取りこぼす緊張と害について、豊かで文脈的な記述を生み出します。[[hazra-safetutors-pedagogical-safety-2026|AI チューターの安全性に関する研究]]と[[ai-changing-teaching-workflows|AI が教授のワークフローをどう変えるか]]は、質的エビデンスに大きく依拠しています。質的アプローチ——主題分析、グラウンデッドセオリー、現象学/フェノメノグラフィ、言説分析、観察とエスノグラフィ、事例研究、インタビュー/フォーカスグループ——の完全な扱いについては、専門の[[qualitative-research|質的研究]]概念ページを参照してください。それぞれにナレッジベースの範例が付されています。
+インタビュー、フォーカスグループ、主題分析は、学生と教員が AI の道具をどう経験するか、それにどのような意味を付与するか、そして標準化された測定が取りこぼす緊張と害について、豊かで文脈的な記述を生み出します。[[hazra-safetutors-pedagogical-safety-2026|AI チューターの安全性に関する研究]]と[[ai-changing-teaching-workflows|AI が教授のワークフローをどう変えるか]]は、質的エビデンスに大きく依拠しています。質的アプローチ——主題分析、グラウンデッドセオリー、現象学/フェノメノグラフィ、言説分析、観察とエスノグラフィ、事例研究、インタビュー/フォーカスグループ——の完全な扱いについては、専門の[[qualitative-research|質的研究]]概念ページを参照してください。それぞれにナレッジベースの[[rubrics|範例]]が付されています。
 
 - **強み:** 深い生態学的・概念的洞察。予期せぬ現象、リスク、メカニズムを浮かび上がらせる。理論構築と、信頼、[[agency|自律性]]、著作性のような争われる構成要素の研究に不可欠。
 - **限界:** 限定的な一般化可能性。解釈的で研究者依存的。小さなサンプル。因果的主張の弱い裏づけ。研究を横断して統合することが難しい発見。
 - **範例:** [[hazra-safetutors-pedagogical-safety-2026|Hazra (2026)]]、[[ai-changing-teaching-workflows|Ler (2026)]]、[[scaffolding-critical-engagement-genai-minority-students|Wang and Bian (2026)]]。
+
+同じ伝統は、コース全体に引き伸ばすこともできます。体験的な質的研究において、[[nouri-ai-research-methodology-students-2026|Nouri、Panahi、Ghalavand（2026）]]は、17週間の研究方法コースを通じて、医学図書館情報学の学生14人から138件の経験登録フォームを収集し、参加者に紐づいた反復記録に対して主題分析を行いました。学生たちはAIを、不確実性を減らし提案の着手を助ける支援的な研究の伴走者として語る一方で、捏造された参考文献、自立した推論の減退、そして許された使用が学習支援なのか不正なのかという不確実性も報告しました。著者らはこれを、認識論的・倫理的な緊張をもたらす認知的媒介物と読み、研究方法教育にはツールへのアクセスだけでなく、明示的な批判的AIリテラシーの指針が必要だと論じています。
 
 ### 混合方法デザイン
 

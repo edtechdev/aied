@@ -1,7 +1,7 @@
 ---
 title: Automatisierte Bewertung von Aufsätzen
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, llm, prompt-engineering]
@@ -10,10 +10,14 @@ discipline: [writing education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/automated-essay-scoring
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T11:45:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -57,7 +61,7 @@ Beim Antwort-auf-Text-Schreiben der oberen Grundschule finden [[correnti-erevise
 
 - **Reasoning-Traces als Erklärung.** [[xu-explainable-ai-essay-scoring-cot-2026|Xu et al. (2026)]] feinjustieren Qwen-Modelle so, dass sie die vier IELTS-Bewertungskriterien argumentativ durchdenken, bevor sie bewerten, und wenden anschließend PPO auf Prüferpräferenzen an. Der durchschnittliche QWK stieg von 0,5253 (7B, nur CoT) auf 0,5410 (72B), während das Feedback-BLEU mit PPO und CoT von 0,2371 auf 0,2873 stieg; die Skalierung allein brachte wenig — 2,5 % BLEU von 7B auf 72B.
 
-- **Auditierbarkeit als Scoring-Ziel.** [[xin-auditable-automated-essay-scoring-2026|Xin (2026)]] entwickelt eine ASAP-Pipeline, deren Feedback-Schicht jedem schwachen Merkmal Belege aus dem Essay zuordnet und ein Review-Flag für Lehrkräfte ausgibt. Der Macro QWK lag bei 0,738 gegenüber 0,739 für den besten reinen Scorer, während rubrikgestütztes Feedback einen Trait Recall@2 von 0,829 und eine Rate gültiger Belege von 0,912 erreichte, wo rein rubrikbasiertes Feedback keinerlei Belege anführte.
+- **Auditierbarkeit als Scoring-Ziel.** [[xin-auditable-automated-essay-scoring-2026|Xin (2026)]] entwickelt eine ASAP-Pipeline, deren Feedback-Schicht jedem schwachen Merkmal Belege aus dem Essay zuordnet und ein Review-Flag für Lehrkräfte ausgibt. Der Macro QWK lag bei 0,738 gegenüber 0,739 für den besten reinen Scorer, während [[rubrics|rubrikgestütztes]] Feedback einen Trait Recall@2 von 0,829 und eine Rate gültiger Belege von 0,912 erreichte, wo rein rubrikbasiertes Feedback keinerlei Belege anführte.
 
 - **Die Bewertung auf Dimensionsebene ist durch die Daten begrenzt, die jeder Dimension zugrunde liegen.** [[automated-essay-scoring-critical-thinking-physics-2026|Firdausi et al. (2026)]] trainierten einen Klassifikator pro Dimension von Ennis' FRISCO-Modell für [[critical-thinking|kritisches Denken]] anhand von 106 Physikaufsätzen indonesischer Elftklässler (83 für das Training, 23 für den Test, wobei drei Lehrkräfte als Rater in jeder Dimension mit einem Kappa von 0,78–0,84 übereinstimmten). Die Übereinstimmung konzentrierte sich auf den Ausdruck statt auf die Argumentation: Das quadratisch gewichtete Kappa erreichte 0,763 für Clarity und 0,728 für Situation, aber nur 0,374 für Focus, 0,332 für Reason und 0,227 für Inference. Das ordinale Signal war künstlich erzeugt, nicht beobachtet. Synthetische Aufsätze der Stufe 1 (aus Vorlagen erstellt, auf 20–40 % ihrer ursprünglichen Länge gekürzt, mit entfernten Schlüsselwörtern) plus LLM-Paraphrasierung hoben Focus um +0,346 Kappa von einem Ausgangswert von 0,028 — und eine Konfiguration erreichte eine Genauigkeit von 0,652 bei einem Kappa nahe null oder im negativen Bereich —, sodass Genauigkeit im ordinalen AES kein brauchbares Auswahlkriterium ist.
 

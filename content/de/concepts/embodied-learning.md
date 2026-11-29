@@ -1,17 +1,21 @@
 ---
 title: Verkörpertes Lernen
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-18T18:50:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 foundations: [computational-thinking]
 pedagogy: [active-learning, embodied-learning, situated-learning]
 technology: [educational-robotics]
 confidence: high
 translation_of: concepts/embodied-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-21T13:30:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -56,6 +60,7 @@ Ein zweiter, theoretischerer Strang der Verkörperungsforschung der Wissensbasis
 
 - **Verkörperte KI als Gestaltungsprinzip.** Das **E3-HOT-Framework** argumentiert, dass KI — um die kognitive Handlungsfähigkeit der Lernenden und ihr [[critical-thinking|höherstufiges Denken]] zu erhalten (statt [[cognitive-offloading|kognitive Auslagerung]] zu fördern) — um *verkörperte Intelligenz* herum gestaltet werden sollte: situative Einbettung, verkörperte Teilnahme und kognitive Erschaffung — innerhalb einer virtuell-realen integrierten Lernumgebung.([[zhu-e3-hot-embodied-intelligence-sustainable-learning|Zhu, 2026]])
 - **Die Grenzen entkörperlichter [[generative-ai|generativer KI]].** Postkognitivistische Forschung argumentiert, dass heutige GenAI-Systeme Propriozeption, multimodale Handlungsfähigkeit und verkörperte Praxis fehlen, und plädiert für eine „verkörperte KI“, die in Situiertheit, Emergenz und sensomotorischer Kopplung gründet, und schlägt eine perzeptiv-[[affective-computing|affektive]] Choreografie für die Mensch-[[student-ai-interaction|KI-Interaktion]] vor.([[videla-embodied-ai-education-choreography|Videla, 2026]])
+- **Der Enaktivismus verlegt Kognition in strukturelle Kopplung.** [[videla-why-education-cannot-be-automated-2026|Videla, Ross und Aros (2026)]] entwickeln einen radikalen und extensiven Enaktivismus, in dem Kognition konstitutiv weltlich statt repräsentational ist, sodass Bildungstechnologien zu ökologischen Teilnehmerinnen und Teilnehmern werden, die Wahrnehmung und gemeinsames Handeln erweitern, statt kognitive Werkzeuge zu sein, die Inhalte liefern.
 - **Verkörperung, Situiertheit und soziale Konstruktion.** Im [[science-education|Naturwissenschaftslernen]] fungieren KI-Werkzeuge als „mediationale Artefakte“, die digitale Praxisgemeinschaften und Grenzüberschreitungen ermöglichen und verkörperte, authentische Untersuchung mit realweltlichen und interdisziplinären Kontexten verbinden.([[li-ai-science-situated-learning-teachers-2025|Li, 2025]]) Das bindet Verkörperung an [[situated-learning|situiertes Lernen]] und [[distributed-cognition|verteilte Kognition]].
 
 Verkörpertes Lernen verbindet sich mit [[educational-robotics|Bildungsrobotik]], [[educational-robotics|Robotik in der Bildung]], [[educational-robotics|robotischen Systemen]], [[active-learning|aktivem Lernen]], [[experiential-learning|erfahrungsbasiertem Lernen]], [[situated-learning|situiertem Lernen]], [[distributed-cognition|verteilter Kognition]], [[computational-thinking|computational thinking]] und [[social-emotional-learning|sozial-emotionalem Lernen]].

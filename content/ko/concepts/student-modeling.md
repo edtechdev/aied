@@ -1,16 +1,20 @@
 ---
 title: 학습자 모델링과 적응형 수업
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-08T00:14:58-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
 translation_of: concepts/student-modeling
-source_updated: "2026-11-05T21:30:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -27,7 +31,7 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal
 
 - 이 페이지가 던지는 포괄적 질문은, 시스템이 학습자가 무엇을 아는지 어떻게 알며 다음에 무엇을 가르쳐야 하는지입니다. 읽기에 앞서 '학습자가 아는 것'을 기계 안에서 표현하려면 어떻게 시작하시겠습니까?
 - 학습자 모델링은 지식 추적(시간에 따른 지식의 추적), 인지 진단(숙달한 기능의 파악), 학생 시뮬레이션(합성 학습자)을 아우릅니다. 각 접근은 무엇을 잘하며, 각각 무엇을 틀리게 볼 위험이 있다고 생각하십니까?
-- 모든 적응형 AI는 학습자에 대한 어떤 모델에 의존합니다. 모델은 그것을 먹여 주는 증거만큼 좋을 뿐이라면, AI 시스템이 학생에 관해 실제로 가지고 있는 증거는 무엇이며, 그들에 관한 어떤 중요한 것은 여전히 보이지 않는다고 생각하십니까?
+- 적응 시스템의 선택은 학습자에 관해 가정하는 것만큼만 좋습니다. 모델은 그것을 먹여 주는 증거만큼 좋을 뿐이라면, AI 시스템이 학생에 관해 실제로 가지고 있는 증거는 무엇이며, 그들에 관한 어떤 중요한 것은 여전히 보이지 않는다고 생각하십니까?
 - 모델은 학생이 무엇을 맞히고 무엇을 틀렸는지는 포착하되 왜 그런지, 혹은 어떻게 느끼는지는 포착하지 못할 수 있습니다. 학습자 모델은 어떤 방식으로 학생을 돕기는커녕 해치는 쪽으로 적응 시스템을 오도할 수 있습니까?
 - 적응형 튜터를 설계한다면 그것의 '당신에 대한 모델'에 무엇이 담기기를 바라시겠습니까? 그리고 무엇을 추정하는 것을 명시적으로 금지하시겠습니까?
 
@@ -107,7 +111,7 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal
 
 위험만 예측하는 학습자 모델은 의사결정 지원에 충분하지 않습니다: 보정된 위험 모델과 이산 행동에 대한 정수계획법 리코스를 결합하면 — 시간, 예산, 불변성, 이용 가능성 제약에 대해 검증된 — 최적화만으로는 실행 불가능한 것을 수락한 데 비해 실행 가능한 간결한 개입 계획이 만들어졌습니다([[sc2r-counterfactual-recourse-educational-2026|Le, Abel과 Laforge(2026)]]).
 
-블랙박스 추정기는 작은 자기 설명 모델로 증류될 수도 있습니다: 2단계 파이프라인은 적합된 추정기와 그 사후 해석을 추정치와 서술을 함께 반환하는 2B 매개변수 "멘티"로 바꾸며, 유창성이 아니라 충실성에 대해 감사됩니다([[distilling-self-explaining-lm-learning-analytics-2026|Pan, 2026]]).
+블랙박스 추정기는 작은 자기 설명 모델로 증류될 수도 있습니다: 2단계 파이프라인은 적합된 추정기와 그 사후 해석을 추정치와 서술을 함께 반환하는 2B 매개변수 "멘티"로 바꾸며, 유창성이 아니라 충실성에 대해 감사됩니다([[distilling-self-explaining-lm-learning-analytics-2026|Pan 외(2026)]]).
 
 ## 다른 개념들과의 연결
 

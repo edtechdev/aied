@@ -1,7 +1,7 @@
 ---
 title: "Formación docente"
 created: "2026-09-28T19:17:40-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 connected_faqs: [faculty-development-ai]
@@ -10,10 +10,14 @@ discipline: [teacher education]
 level: [higher ed, k 12, adult learning]
 confidence: high
 translation_of: concepts/teacher-education
-source_updated: "2026-11-24T17:30:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-13"
@@ -121,6 +125,7 @@ Más allá del contenido y las creencias, la formación docente recurre cada vez
 - **Cerrar la brecha entre articular y ejecutar.** El profesorado suele declarar habilidades operativas de IA pero le cuesta aplicarlas pedagógicamente; diseñe desarrollo profesional que pase del conocimiento a la práctica ejecutada ([[teachers-ai-knowledge-genai-lesson-planning-2026|planificación de clases]]).
 - **Usar la práctica simulada para escalar la preparación.** Las aulas simuladas al estilo de [[educasim-cs1-instructional-practice|EducaSim]] ofrecen a los docentes en formación una práctica frecuente y de bajo costo con retroalimentación, como complemento del acompañamiento en vivo, que es limitado.
 - **Atender las creencias y la confianza.** La [[self-efficacy|autoeficacia]] predice el AI-TPACK mientras que unas creencias fuertes en la enseñanza tradicional pueden ser una barrera, y la [[trust|confianza]] se conforma por la transparencia y la equidad: preste atención a estos factores psicológicos, no solo a las habilidades.
+- **Construir un uso responsable mediante la práctica creativa, no la exposición.** Entre 298 docentes en formación, [[pinto-llorente-responsible-genai-preservice-teachers-2026|Pinto-Llorente, Martín-Sánchez y Del Moral-Marcos (2026)]] encontraron que la creatividad (β = 0,42) y el flujo digital (β = 0,37) predecían una orientación de uso responsable, mientras que la frecuencia de uso de IA generativa no lo hacía.
 
 - **Retroceder desde los dilemas del aula.** [[preservice-teachers-responsible-genai-2026|Kohnke et al. (2026)]] entrevistaron a **17 docentes en formación** de una universidad de Hong Kong y trabajaron hacia atrás desde los dilemas de aula previstos hasta las necesidades de diseño de la formación docente. El profesorado en formación planteó preocupaciones sobre la **[[academic-integrity|integridad académica]], la privacidad y la preservación de habilidades humanas esenciales** en un entorno impulsado por la IA generativa, lo que apunta a implicaciones de [[curriculum-design|currículo]] que entretejen **ética, [[privacy|privacidad]] y alfabetización en IA** (con habilidades de pensamiento crítico) a lo largo de toda la formación docente, en lugar de tratar el uso responsable como un añadido.
 

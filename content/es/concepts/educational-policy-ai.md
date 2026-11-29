@@ -1,7 +1,7 @@
 ---
 title: Política educativa sobre IA
 created: "2026-09-28T18:22:10-04:00"
-updated: "2026-11-28T10:30:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [academic-integrity, educational-development]
 ethics: [equity-in-ai-education, ethics]
@@ -12,10 +12,14 @@ confidence: high
 institutions: [governance, regulation]
 connected_resources: [campus-ai-framework, institutional-ai-readiness-pack, campus-ai-development, okstate-ai-oer-case-studies-doers-2026]
 translation_of: concepts/educational-policy-ai
-source_updated: "2026-11-26T10:35:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -163,6 +167,7 @@ El mismo déficit tiene un lado de demanda. [[gillette-partnership-ethics-genai-
 Los financiadores forman una capa de política propia: de 46 organismos con orientación sobre IA, 12 vincularon reglas específicamente a la financiación, y ninguno de esos instrumentos de financiación recogía las disposiciones de gobernanza que declaraban sus políticas generales ([[chan-ai-policy-gap-2026|Chan, 2026]]).
 
 - **Las estrategias nacionales se comprometen con el procedimiento, no con el cultivo.** [[navarro-rubio-national-ai-strategies-critical-literacy-2026|Navarro-Rubio y Rumayor (2026)]] codificaron 43 estrategias nacionales de IA y encontraron una reflexividad del 25,2% de su máximo posible frente a un 9,6% en cultivo, con la creatividad puntuando en 1 o menos sobre 3 en el 95% de los documentos.
+- En la misma encuesta, los incentivos de la política nacional ocuparon el último lugar entre los impulsores de adopción, con un 9%, por detrás de los campeones internos (71%), la formación del personal (66%) y el compromiso de la dirección (52%) ([[unesco-ai-higher-education-latin-america-caribbean-2026|Unesco, 2026]]).
 
 ## Implicaciones para la práctica
 

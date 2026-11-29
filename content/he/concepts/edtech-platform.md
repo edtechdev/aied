@@ -2,7 +2,7 @@
 connected_resources: [lesson-md, liascript, onmicro-ai, teacher-dev]
 title: פלטפורמת EdTech
 created: "2026-10-12T19:20:00-04:00"
-updated: "2026-11-23T04:42:57-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 connected_faqs: [designing-educational-ai-software]
 type: concept
 foundations: [ai-education]
@@ -12,10 +12,14 @@ ethics: [equity-in-ai-education]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/edtech-platform
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -82,6 +86,8 @@ connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tuto
 
 - **ממשק ה-API של ה-LMS מגביל את מה שפלטפורמה משולבת-משחק יכולה להעריך.** פיילוט היפרגמיפיקציה שייצר עולם ניתן-משחק מתוכן Blackboard לא יכול היה לרנדר שאלות אמריקאיות או פתוחות, מכיוון שאסימונים בטווח-תלמיד לא החזירו תוכן שאלה ולא היה נקודת קצה לפרסום תשובות זמן-הרצה ([[hypergamification-game-engine-lms|Yusubov et al., 2026]]).
 - **בידוד ועלות הם משתני עיצוב פלטפורמה.** VISMATIC משייכת קונטיינרים ללא-שורש — שבניגוד ל-JupyterHub, מונעים תנועה לצד ופגיעה במחשבים — עם טלמטריית תהליכים ברמת-API, ומריצה 19 סטודנטים ו-1,880 אירועים בלוג על צומת Raspberry Pi 5 יחידה מדורגת ל-10 עד 20 ([[vismatic-secure-sandbox-cs-education|Arroyo et al. (2026)]]).
+
+פלטפורמה יכולה למשול גם בשאלה מתי והיכן מתרחשת עבודה נמדדת, ולא רק במה שהיא נותנת ציון: saval.app הוא כיתה-בלבד כברירת מחדל, והמרצה מפעיל קוד חידון ייעודי-למפגש במהלך תרגול מתוזמן. עם מניעת העתקה-והדבקה ויומני ביקורת הניתנים לשאילתה לאחר כל מפגש, שאלת היושרה מוסרת על ידי מעטפת ההעברה במקום להיענות על ידי גלאי ([[durrani-gamified-pbl-unesco-assessment-2026|Durrani, 2026]]).
 
 ### פלטפורמות AI-נייטיביות מעצבות מחדש חינוך מקוון
 

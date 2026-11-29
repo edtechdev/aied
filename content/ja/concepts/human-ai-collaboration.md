@@ -1,17 +1,21 @@
 ---
 title: 人間とAIの協働
 created: "2026-10-10T22:38:05-04:00"
-updated: "2026-11-29T03:05:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
 translation_of: concepts/human-ai-collaboration
-source_updated: "2026-11-24T13:05:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -105,6 +109,8 @@ connected_articles: [ai-emotional-alerts-teachers-mathematics-classroom-2026, ai
 - **役割の交代は、AIとは独立した協働の梃子である。**[[zhu-ai-pair-programming-secondary-2026|Zhu et al. (2026)]]は、ペアプログラミングにおけるドライバーとナビゲーターの役割を交代させると、AI支援の有無にかかわらず認知負荷とプログラミング不安が低下することを見出しました。したがってその利益の一部は道具ではなく人間のペアリングに属しているのです。
 
 - **説明可能な委任としての能力。**[[li-human-ai-professional-competence-2026|Li and Torrisi-Steele (2026)]]はHuman–AI Professional Competenceを導入し、560人の学習者と240人の教員にわたって、認知的な委任だけではそれを予測しない(β = −.041, p = .242)一方で、認知的な所有と経験的判断が予測することを見出しました。教員もまた、委任可能な実行と、委任できない検証と判断を区別しています。
+
+協働の単位は、二者ではなく三者としても記述されます。この説明では、システムが対話的に応答する内容を提供する一方で、認識論的な責任は人間にとどまり、それを担う能力は、その寄与自体が評価されねばならない第三の要素についての生成的・評価的な推論です（[[conrad-dyad-triad-human-ai-collaboration-2026|Conrad, 2026]]）。そこで名づけられている失敗の様式は相互委任であり、課題がシステムによって設計され、かつシステムによって遂行されて、人はその結果を読むだけになります。
 
 ## つながり
 

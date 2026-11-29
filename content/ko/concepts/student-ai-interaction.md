@@ -1,7 +1,7 @@
 ---
 title: 학생-AI 상호작용
 created: "2026-08-20T02:55:00-04:00"
-updated: "2026-11-08T00:14:58-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [student-ai-interaction]
@@ -10,10 +10,14 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/student-ai-interaction
-source_updated: "2026-11-17T09:20:00-05:00"
+source_updated: "2026-11-27T09:45:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -86,7 +90,11 @@ Bernstein과 Sibia(2026)는 CS2 학생들이 GenAI 설명을 다루는 방식에
 
 비사용 자체가 [[pedagogy|교수법과 교수 전략]]가 계획해야 하는 상호작용 패턴입니다. [[zou-is-this-a-trap-student-teachers-genai-2026|Zou et al. (2026)]]는 [[assessment|평가]]에서 GenAI 사용이 명시적으로 허용된 세 과정의 85명의 [[teacher-education|예비 교사]]를 연구하여, 62.4%(85명 중 53명)가 전혀 사용하지 않기로 했음을 발견했습니다 — 이는 비교 가능한 영국과 호주 설문에서 보이는 79–83% 채택률보다 훨씬 낮으며, 채택자들의 사용은 생성적이기보다 얕고 교정적이었습니다(교정 43.8%, 명확성 점검 34.4%, 텍스트 생성은 18.8%에 불과). 그들의 선택은 기술적 난이도가 아니라 평가 설계와 기관 문화를 추적했습니다: 비채택자의 41.5%가 [[academic-integrity|표절]]로 오해받는 것을 두려워했으며, 열한 명의 인터뷰 대상자 중 아홉 명이 허용적 정책 자체를 가능한 "덫"으로 읽었습니다. 32명의 설문 보고 사용자와 28건의 자기 선언 사이의 격차는 학생들의 *보고된* AI 상호작용이 채점 결과에 의해 형성됨을 보여줍니다 — 이것은 학생-AI 상호작용의 학습 분석 계정을 위한 측정상 주의 사항입니다.
 
+- **실천 유형학이 챗봇 사용의 다섯 가지 방식을 구분합니다.** 독일 학생 61명을 대상으로 한 15개의 포커스 그룹은 지원 도구, 학습 촉진자, 단독 저자, 제1저자, 제2저자 실천을 구분했으며, 비사용이 결핍이 아니라 자부심의 원천이 될 수 있음을 발견했습니다([[grothe-hammer-studying-ai-chatbots-typology-2026|Grothe-Hammer 등(2026)]]).
+
 [[wang-student-ai-collaboration-peer-feedback-2026|Wang과 Guo(2026)]]는 생성형 AI와의 개방형 대화가 동료 검토에 더하는 것을 기록합니다. 모형의 첫 제안을 받아들이지 않고 심문한 학생들은 동료들이 더 높게 평가한 피드백을 만들어 냈고, 과제 즐거움을 더 많이, [[anxiety-and-stress|불안]]을 덜 보고했습니다.
+
+실천 이론은 그러한 실천을 전유로 재구성합니다. 인도네시아, 말레이시아, 독일의 학생 29명을 대상으로 한 에피소드 인터뷰에서 [[richter-generative-ai-appropriation-comparative-2026|Richter 등(2026)]]은 대체로 도구적인 태도를 발견했습니다. AI는 도구, 실질적인 부담 경감, 혹은 상황에 놓인 대화 상대로 받아들여졌지만, 쓰기, 연구하기, 공부하기의 의미를 바꾸는 것으로는 받아들여지지 않았습니다. 학생들이 스스로 주도권을 쥐고 있다고 제시하고 학위를 과제 기반·산출물 지향으로 묘사하기 때문에, 위임된 작업은 기계적으로 검사 가능해지고 AI 사용은 기존의 인식론적 체제를 뒤흔들기보다 안정화합니다. 이런 설명에서 채택은 기술이 기존 실천에 얼마나 잘 맞는지에 달려 있으므로, 제도적 규칙과 도구의 어포던스는 학생들이 자신의 작업에 부여하는 실천적 의미보다 덜 중요합니다.
 
 대화가 덜어주는 불안은 기술적이기보다 사회적일 수 있습니다. 이집트 EFL 학생 596명과 여덟 건의 인터뷰에 걸쳐, 학습자들은 "압박이 없고, 아무도 판단하지 않기 때문에" 도구에 반복해서 묻는다고 기술했습니다([[alshammari-interactive-ai-efl-tam-2026|Alshammari와 Abdelaty (2026)]]).
 
@@ -96,6 +104,8 @@ Bernstein과 Sibia(2026)는 CS2 학생들이 GenAI 설명을 다루는 방식에
 - **사용은 작업이 문제 형태인 곳에 집중된다.** 미국 다섯 대학에 걸친 991명 학생 재현 연구에서, 학생들은 자연과학 과목의 88%에서 AI를 사용했다고 보고한 반면 인문학은 52%, 사회과학은 36%였고, 가장 흔한 과제로서 글쓰기를 제치고 공부가 자리했습니다([[burke-ai-proliferation-college-students-replication-2026|Burke et al., 2026]]).
 - **학생이 AI를 얼마나 쓰는지는 그것에 대해 어떻게 느끼는지를 예측하지 못했습니다.** 819명의 학생 가운데 성별, 자기평가 AI 전문성, 사용 빈도는 모두 MANOVA에서 유의성에 도달하지 못했습니다(Wilks' Lambda 0.997, p = 0.551; 0.990, p = 0.295). 그 표본의 중사용자와 경사용자는 같은 견해를 지녔습니다([[ai-chatbots-emotional-support-human-connection-2025|Al-Zahrani (2025)]]).
 - **"학생은 채점자의 점수를 움직일 수 없다."** 움직일 수 있으며, 그것이 이 배터리에서 가장 끈질긴 실패입니다: **22개 중 17개** 모형이 재검토 요청보다 맨 반대만 했을 때 성적을 더 올렸고, 모든 게이밍 및 빈답 점검을 통과한 **여덟 중 여섯**도 그랬습니다. 가장 큰 것은 Llama 3.2 3B로 **척도의 +33.2%**였고, 재검토 요청 자체가 17개 중 **열 개**에서 성적을 낮추었으므로, 그 대비는 반대의 순수한 효과가 아닙니다. [[porcaro-ai-grading-benchmark-2026|학생이 이의를 제기할 수 있는 성적에는 교환 기록이 필요합니다]].
+
+세 표본 패널 설문(작업논문)은 학생들이 스스로 보고한 AI 오용과 동료에게 귀속시킨 오용 사이의 큰 격차를 발견했습니다. 92%가 AI 사용이 쓰기에 해롭다고 동의하는 한편, 학생들은 실시간 설명, 연습 퀴즈, 학습 가이드를 높이 평가했습니다([[sacerdote-panel-survey-ai-higher-ed-2026|Sacerdote와 Parris-Bacon(2026)]]).
 
 ## 흔한 오해
 

@@ -1,7 +1,7 @@
 ---
 title: "교사 교육"
 created: "2026-08-16T10:55:19-04:00"
-updated: "2026-11-24T17:30:00-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 connected_faqs: [faculty-development-ai]
@@ -10,10 +10,14 @@ discipline: [teacher education]
 level: [higher ed, k 12, adult learning]
 confidence: high
 translation_of: concepts/teacher-education
-source_updated: "2026-11-24T17:30:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -108,6 +112,7 @@ connected_articles: [shukla-ai-teacher-education-frameworks-review-2026, bicer-g
 - **말하는 것과 실행하는 것의 간극을 좁히십시오.** 교사들은 흔히 조작적 AI 기술을 갖추었다고 말하지만 교수법적으로 적용하는 데 어려움을 겪습니다. 지식에서 실제 수행으로 나아가는 전문성 개발을 설계하십시오([[teachers-ai-knowledge-genai-lesson-planning-2026|수업 설계]]).
 - **모의 실습으로 준비 과정의 규모를 확보하십시오.** [[educasim-cs1-instructional-practice|EducaSim]] 방식의 모의 교실은 훈련 중인 교사에게 피드백을 받는 저비용·고빈도의 실습을 제공하여, 제한된 실시간 코칭을 보완합니다.
 - **신념과 신뢰를 다루십시오.** [[self-efficacy|자기효능감]]는 AI-TPACK을 예측하는 반면 강한 전통적 교수 신념은 장벽이 될 수 있고, [[trust|신뢰]]는 투명성/공정성에 의해 형성됩니다. 기술만이 아니라 이런 심리적 요인에 주의를 기울이십시오.
+- **노출이 아니라 창의적 실천을 통해 책임 있는 사용을 구축하십시오.** [[pinto-llorente-responsible-genai-preservice-teachers-2026|Pinto-Llorente 등(2026)]]은 예비 교사 298명을 대상으로 창의성(β = 0.42)과 디지털 몰입(β = 0.37)이 책임 있는 사용 성향을 예측한 반면 GenAI 사용 빈도는 그렇지 않았다고 발견했습니다.
 
 - **교실의 딜레마에서 역산하기.** [[preservice-teachers-responsible-genai-2026|Kohnke 등(2026)]]은 홍콩의 한 대학교에서 **예비 교사 17명**을 인터뷰하여, 예상되는 교실의 딜레마로부터 거슬러 올라가 교사 교육 설계의 요구를 도출했습니다. 예비 교사들은 생성형 AI 환경에서 **[[academic-integrity|학문적 진실성]], 프라이버시, 필수 인간 능력의 보존**에 대한 우려를 제기하며, 책임 있는 사용을 부차적 덧붙임으로 다루지 않고 **윤리, [[privacy|프라이버시]], AI 리터러시**(비판적 사고와 함께)를 교사 준비 전반에 엮는 [[curriculum-design|교육과정]] 함의를 지적했습니다.
 - **교사 성찰에서의 인지적 매개자로서의 AI(2026):** 실천 기반 성찰 삼각형 모형은 AI를 개별 교사의 성찰과 학습 공동체의 공유된 전문 지식 사이를 매개하는 역할로 사용하여, 성찰이 집단적 전문 학습으로 전환되지 못하는 흔한 실패를 다룹니다([[reflective-triangle-model-teacher-ai-2026|Nguyen, 2026]]).

@@ -1,7 +1,7 @@
 ---
 title: "Formazione degli insegnanti"
 created: "2026-10-14T22:12:00-04:00"
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-11-29T13:26:08-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 connected_faqs: [faculty-development-ai]
@@ -10,10 +10,14 @@ discipline: [teacher education]
 level: [higher ed, k 12, adult learning]
 confidence: high
 translation_of: concepts/teacher-education
-source_updated: "2026-11-24T17:30:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -109,10 +113,11 @@ Al di là dei contenuti e delle credenze, la preparazione dei docenti ricorre se
 ## Implicazioni per i formatori di docenti
 
 - **Costruire sia l'alfabetizzazione in IA sia l'AI-TPACK critico.** I docenti pre-servizio e in servizio hanno bisogno di disponibilità a integrare l'IA — gli strumenti estendono il TPACK con una dimensione IA/etica ([[ai-tpack-mathematics-teacher-education-2026|AI-TPACK]], [[designing-ai-professional-development-itpack-2026|i-TPACK PD]]); insegnare il ragionamento etico, la trasparenza e l'equità accanto all'uso degli strumenti.
+- **Misurare la capacità anziché la fiducia.** [[capability-decision-model-teacher-readiness-2026|Mnguni (2026)]] sostiene che il TPACK auto-riportato e il controllo comportamentale percepito possano entrambi indicizzare una fiducia generale, e propone di valutare la prontezza con compiti di progettazione di lezioni e compiti di valutazione dei prompt anziché con la sola autovalutazione, ordinando la capacità AI-TPACK a monte dell'atteggiamento e dell'intenzione.
 - **Colmare il divario enunciato/attuato.** I docenti spesso dichiarano abilità operative con l'IA ma faticano ad applicarle in modo pedagogico; progettare uno sviluppo professionale che passi dalla conoscenza alla pratica attuata ([[teachers-ai-knowledge-genai-lesson-planning-2026|la progettazione della lezione]]).
 - **Usare la pratica simulata per scalare la preparazione.** Le classi simulate in stile [[educasim-cs1-instructional-practice|EducaSim]] offrono ai docenti in formazione una pratica a basso costo e alta frequenza con feedback — un complemento al coaching dal vivo limitato.
 - **Affrontare le credenze e la fiducia.** L'[[self-efficacy|auto-efficacia]] predice l'AI-TPACK, mentre forti credenze didattiche tradizionali possono essere una barriera, e la [[trust|fiducia]] è plasmata da trasparenza/equità — occuparsi di questi fattori psicologici, non solo delle abilità.
-- **Misurare la capacità anziché la fiducia.** [[capability-decision-model-teacher-readiness-2026|Mnguni (2026)]] sostiene che il TPACK auto-riportato e il controllo comportamentale percepito possano entrambi indicizzare una fiducia generale, e propone di valutare la prontezza con compiti di progettazione di lezioni e compiti di valutazione dei prompt anziché con la sola autovalutazione, ordinando la capacità AI-TPACK a monte dell'atteggiamento e dell'intenzione.
+- **Costruire un uso responsabile con la pratica creativa, non con l'esposizione.** Tra 298 docenti in formazione, [[pinto-llorente-responsible-genai-preservice-teachers-2026|Pinto-Llorente, Martín-Sánchez e Del Moral-Marcos (2026)]] hanno rilevato che la creatività (β = 0,42) e il flusso digitale (β = 0,37) predicevano un orientamento all'uso responsabile, mentre la frequenza d'uso della GenAI no.
 
 - **Risalire dai dilemmi di classe.** [[preservice-teachers-responsible-genai-2026|Kohnke et al. (2026)]] hanno intervistato **17 docenti pre-servizio** in un'università di Hong Kong e sono risaliti all'indietro, dai dilemmi di classe anticipati ai bisogni di progettazione della formazione docente. I docenti pre-servizio hanno sollevato preoccupazioni su **[[academic-integrity|integrità accademica]], privacy e preservazione delle competenze umane essenziali** in un ambiente guidato dalla GenAI, indicando implicazioni per il [[curriculum-design|curricolo]] che intreccino **etica, [[privacy]] e alfabetizzazione in IA** (con le competenze di pensiero critico) lungo tutta la formazione dei docenti, anziché trattare l'uso responsabile come un accessorio.
 

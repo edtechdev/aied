@@ -10,11 +10,15 @@ confidence: high
 institutions: [educational-policy-ai, regulation]
 connected_resources: [code-viva, fpds-apps-and-resources, institutional-ai-readiness-pack, process-feedback, student-guide-to-ai, ai-infused-assignment-playbook, designing-university-assessment-ai-2027]
 translation_of: concepts/academic-integrity
-source_updated: "2026-11-24T18:30:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -154,6 +158,8 @@ Kolmas reitti asettuu havaitsemisen ja uudelleensuunnittelun väliin. [[akcapina
 Opiskelijoille kynän antaminen tuottaa tiukemman rajan kuin sen asettaminen. [[rodak-hire-ai-future-focused-literacy-2026|Rodak (2026)]] antoi 72 opiskelijalle kolmessa pakollisen kandidaattitason liikekirjoittamisen kurssin osiossa kirjoittaa kurssin tekoälypolitiikka yhdessä ja sen jälkeen laatia työnkuvaus nimetylle avustajalle. Jokainen lista sulki pois ilmoittamattoman kopioi-liitä -työn, avustajan tehtävien suorittamisen puolesta ja tekoälyn keksimät lähteet, kun taas 81 prosenttia palkkasi avustajan harjoituskysymyksiin ja oikolukuun. Rajat luettiin tekijyytenä eikä vaatimustenmukaisuutena, ja ne muuttivat kysymyksen "saanko käyttää tekoälyä" kysymykseksi "kuuluuko tämä työhön".
 
 Rehellisyyskehyslla on myös käyttäytymisellinen osuus: [[habit-over-intention-genai-help-seeking-engineering-2026|Pao et al., 2026]] havaitsivat akateemisen rehellisyyden huolen olevan ainoa konstrukti, joka vähensi filippiiniläisten insinööriopiskelijoiden ihmiseltä pyydetyn avun korvaantumista generatiivisella tekoälyllä, joten opettava rehellisyyskehys säilyttää sen inhimillisen tuen, jonka kielto jätää koskemattomaksi.
+
+Siirtymä maksaa opettajan aikaa: yhden kandidaattitason ICT-yksikön rakentaminen uudelleen lyhyiden viikoittaisten verkkotestien, luonnospalautusten ja viikon 11 suullisen esityksen ympärille tuotti huomattavan lisäyksen opettajan työkuormaan. Sen tekijät pitävät lisäystä tarkoituksellisena eikä satunnaisena, nimeävät sen lievittämän paineen tekoälyväsymykseksi ja lukevat väsymyksen oireeksi korkean panoksen, tuotospainotteisen arviointisuunnittelun eikä työkalujen ([[galea-ai-fatigue-compassionate-practice-2026|Galea, 2026]]).
 
 ## Yhteydet
 

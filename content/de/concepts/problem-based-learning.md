@@ -1,7 +1,7 @@
 ---
 title: Problembasiertes Lernen
 created: "2026-08-20T06:55:00-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [active-learning, collaborative-learning, scaffolding]
@@ -10,10 +10,14 @@ discipline: [medical education, engineering education]
 level: [higher ed]
 confidence: high
 translation_of: concepts/problem-based-learning
-source_updated: "2026-11-14T12:19:30-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -65,6 +69,8 @@ Die Metaanalyse auf drei Ebenen, die GenAI-unterstütztes PBL mit projektbasiert
 - **GenAI in szenariobasiertem PBL.** [[genai-scenario-based-healthcare-education-2026|Neto und Kollegen (2026)]] nehmen problembasiertes Lernen unter die szenariobasierten Ansätze in ihrem systematischen Review zu GenAI in der Bildungsarbeit im Gesundheitswesen auf und finden, dass [[prompt-engineering|Promptdesign]] als Instruktionsspezifikation funktioniert und dass hybride Mensch-KI-Kollaboration vollautomatische Ansätze übertrifft. Der Review betont die Notwendigkeit stärkerer Ausrichtung erzeugter Inhalte an Instruktionsrahmenwerken und reproduzierbarerer Prompting-Praktiken in PBL-Kontexten.
 
 - **Stufenweiser Rückzug macht die abschließende Entscheidung zu einer Urteilsaufgabe.** In [[abril-jimenez-human-centred-engineering-genai-2026|Abril-Jimenez et al. (2026)]] nutzten 105 Studierende der Ingenieurwissenschaften im zweiten Jahr GenAI, um ein Problem zu untersuchen und Prototypen zu bauen, und wählten anschließend eine Lösung aus, wobei die Werkzeuge bewusst eingeschränkt und die Kriterien vorab festgelegt waren. Die Autoren führen die kritische Bewertung auf diese Einschränkung zurück, nicht auf das Werkzeug.
+
+Die Prüfungsergebnisse stehen nun neben diesen Designargumenten, in einem Design, das die KI nicht isolieren kann. In einer selbstkontrollierten Studie mit 121 Studierenden der Notfallmedizin im vierten Studienjahr lagen die Ergebnisse der Abschlussprüfung über zwei Lehrphasen bei 68,97 mit ChatGPT-unterstütztem PBL gegenüber 60,23 davor, eine mittlere Differenz von 8,74 (95%-Konfidenzintervall 7,16–10,31), und die Bestehensquote stieg von 55,4 % auf 78,5 % ([[cheng-chatgpt-problem-based-learning-emergency-medicine-2026|Cheng et al., 2026]]). Die Autoren stellen ausdrücklich klar, dass PBL und ChatGPT gemeinsam, in fester Reihenfolge und zu unterschiedlichen Themen eingeführt wurden, sodass der Zugewinn an der gesamten Bedingung hängt und nicht am Modell.
 
 - **KI kann die Wissensvermittlung der Tutorin oder des Tutors tragen, aber nicht die soziale Regulation des Gruppenlernens.** In einem vierwöchigen pharmakologischen Quasi-Experiment fanden [[facilitator-vs-ai-mediated-pbl-pharmacology-2026|Shetty & Rao (2026)]], dass KI-vermitteltes PBL die akademischen Zugewinne von durch Facilitator:innen geleitetem PBL erreichte (Zwischengruppen-p = 0,474), während von Facilitator:innen geleitete Gruppen Vorteile in Gruppendynamik (26,51 gegenüber 24,74, p = 0,035) und kritischem Denken (14,75 gegenüber 13,09, p < 0,001) behielten.
 

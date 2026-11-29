@@ -1,7 +1,7 @@
 ---
 title: "Umweltbildung"
 created: "2026-09-20T12:40:00-04:00"
-updated: "2026-11-18T18:50:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [inquiry-based-learning, situated-learning, critical-pedagogy]
@@ -11,10 +11,14 @@ institutions: [educational-policy-ai, governance]
 discipline: [environmental education]
 confidence: medium
 translation_of: concepts/environmental-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -51,7 +55,7 @@ Ein dritter, schwächerer Strang behandelt „nachhaltiges Lernen“ als [[pedag
 
 ## Umwelt- und Klimathemen mit KI lehren
 
-Der stärkste Beleg ist ein Drei-Gruppen-Quasi-Experiment, das Klimawandel als sozio-wissenschaftliches Thema nutzt. Studierende, die mit einem KI-Partner innerhalb einer strukturierten [[inquiry-based-learning|Inquiry]]-Aufgabe arbeiteten, übertrafen Inquiry-only-Peers (d = 0,69) und traditionelle Instruktion (d = 1,88) auf einer Entscheidungsfindungsrubrik, mit den größten Zuwächsen auf den Schritten, die Studierende am schwächsten begannen — Überwachung und adaptives Management, und Generierung von Alternativen. Die KI-Bedingung war *zusätzlich zu* Inquiry statt ein Ersatz, und Datenerhebung und -analyse trennten die Gruppen überhaupt nicht, was nahelegt, dass die KI das Schlussfolgern über Trade-offs stützte statt das Sammeln von Belegen.([[ai-assisted-inquiry-ssi-climate|Gousopoulos, 2026]])
+Der stärkste Beleg ist ein Drei-Gruppen-Quasi-Experiment, das Klimawandel als sozio-wissenschaftliches Thema nutzt. Studierende, die mit einem KI-Partner innerhalb einer strukturierten [[inquiry-based-learning|Inquiry]]-Aufgabe arbeiteten, übertrafen Inquiry-only-Peers (d = 0,69) und traditionelle Instruktion (d = 1,88) auf einer [[rubrics|Rubrik]] zur Entscheidungsfindung, mit den größten Zuwächsen auf den Schritten, die Studierende am schwächsten begannen — Überwachung und adaptives Management, und Generierung von Alternativen. Die KI-Bedingung war *zusätzlich zu* Inquiry statt ein Ersatz, und Datenerhebung und -analyse trennten die Gruppen überhaupt nicht, was nahelegt, dass die KI das Schlussfolgern über Trade-offs stützte statt das Sammeln von Belegen.([[ai-assisted-inquiry-ssi-climate|Gousopoulos, 2026]])
 
 Auf [[curriculum-design|Curriculum]]-Ebene integriert das AI-SEE-Rahmenwerk KI über ein [[engineering-education|Ingenieurcurriculum]] hinweg auf vier Säulen (intelligenzgetrieben, grün-befähigt, verantwortungsführend, praxisintegriert), statt als aufgesetztes Nachhaltigkeitsmodul; ein 144-Studierende-Pilot berichtete Zuwächse in Nachhaltigkeitsbewusstsein und verhaltensmäßigem [[student-engagement|Engagement]] über persönliche, akademische, professionelle und soziale Ebenen hinweg. Die Autoren warnen, dass dies eininstitutioneller, selbstberichteter, einzeitpunktiger Interviewbeleg aus einem chinesischen Verkehrstechnikprogramm ist.([[liu-ai-sustainable-engineering-education-2026|Liu, 2026]])
 

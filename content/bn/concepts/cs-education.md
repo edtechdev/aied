@@ -2,7 +2,7 @@
 connected_resources: [liascript, code-viva]
 title: "কম্পিউটার বিজ্ঞান শিক্ষা"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-25T06:08:30-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 foundations: [ai-literacy, computational-thinking]
 technology: [generative-ai, llm, prompt-engineering]
@@ -13,14 +13,19 @@ confidence: high
 connected_concepts: [computational-thinking, vibe-coding, stem-education, information-technology, automated-assessment, prompt-engineering, ai-literacy, agentic-ai, curriculum-design, human-ai-collaboration, higher-ed, k-12, educational-robotics, game-based-learning, generative-ai, intelligent-tutoring, cognitive-offloading, teacher-education, professional-training, ai-education, collaborative-learning, prior-knowledge, scaffolding, assessment-validity]
 connected_articles: [shakil-code-commits-complexity-genai-2026, mihaylova-llm-feedback-live-programming-course-2026, kumar-genai-computing-education-systematic-review-2026, vibe-coding-writing-cs-achievement-2026, tutortrace-learner-behavioral-states-2026, code-review-genai-cs1, dura-llm-cs2, reshaping-cs-education-genai, ase-26-agentic-software-engineering-curriculum, test-driven-ai-assisted-learning, genai-oop-programming-assessments-2026, trust-reliance-ai-education-2026, constructing-epistemic-ai-literacy-student-ai-co-programming, chatgpt-teachable-agent-programming-lbt-2024, llm-programming-support-governance-cs-education, conversational-agents-novice-programmers-scoping-2025, debugtracker-classroom-debugging, llm-automated-grading-programming-comparison-2026, ai-generated-traces-novice-programmers, student-misconceptions-conditionals-loops-taxonomy, jost-llm-programming-education-learning-outcomes, genai-meta-analysis-programming-learning, golrang-propact-pair-programming-2026, critical-engagement-code-completion, suacode-african-students-motivations, cross-cultural-student-perceptions-genai-computing, neurodivergent-computing-students, microbit-robotics-machine-learning-teacher-training-2026, computational-thinking-educational-robotics-secondary-2026, roboblockly-conversational-block-robotics-ct-2026, edusim-llm-robotic-simulation-education-2026, llm-computational-thinking-physics-2026, student-ai-inquiry-types-cs2-2026, chatgpt-qiskit-homework-autogradable-2026, llm-adaptive-programming-error-explanations-2026, soft-barriers-copying-ai-programming-2026, zhang-ml-student-progress-programming-2026, spec-driven-development-ai-agents-sdpbl-2026, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, algorag-rag-theoretical-cs-education-2026, llms-unplugged-teaching-resources-2026, instructional-governance-design-computing-education-2026, judgment-centred-software-engineering-education-2026, llm-graders-computer-science-exams-2026, student-llm-use-cs-subfields-2026, educator-guided-llm-pedagogical-agent-2026, socraticrepair-program-debugging-2026, browser-sized-agents-slm-webllm-tutor-2026, novice-se-students-oversight-genai-2026, porcaro-ai-grading-benchmark-2026, porcaro-ai-grader-reliability-2026, yalwa-genai-programming-education-sustained-use-2026]
 translation_of: concepts/cs-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-26T10:35:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: tencent/hy4-flash:free
     role: translation
     date: "2026-11-25"
     agent: hermes-agent
 ---
+
 *ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।*
 
 > **কম্পিউটার শিক্ষা** — কম্পিউটার [[science-education|বিজ্ঞান শিক্ষা]] এই সাহিত্যে সবচেয়ে বেশি গবেষিত STEM উপক্ষেত্র, যা এআই সরঞ্জাম ও প্রোগ্রামিং কাজের মধ্যে প্রাকৃতিক সামঞ্জস্য থেকে উপকৃত হয়। কোড উৎপাদন, ডিবাগিং সহায়তা এবং স্বয়ংক্রিয় কোড পর্যালোচনা এর প্রধান এআই প্রয়োগ। যেহেতু শিক্ষার্থীরা যে সরঞ্জামগুলো ব্যবহার করে ঠিক সেগুলোই নির্মাণ করতে শেখে, কম্পিউটার বিজ্ঞান শিক্ষা এআই সাক্ষরতা, পাঠ্যক্রম পুনর্নকশা, এজেন্টিক সফটওয়্যার ইঞ্জিনিয়ারিং, এবং প্রকৃত শিখন ও [[cognitive-offloading|অতি-নির্ভরতার]] মধ্যে সীমানা নিয়ে বিতর্কের কেন্দ্রে অবস্থান করে।
@@ -122,6 +127,8 @@ ai_assist:
 কম্পিউটার বিজ্ঞান শিক্ষা [[computational-thinking|গণনামূলক চিন্তা]], [[stem-education|STEM শিক্ষা]], [[automated-assessment|স্বয়ংক্রিয় গ্রেডিং]], [[prompt-engineering|প্রম্পট ইঞ্জিনিয়ারিং]], [[ai-literacy|এআই সাক্ষরতা]], [[agentic-ai|এজেন্টিক এআই]], [[curriculum-design|পাঠ্যক্রম নকশা]], [[human-ai-collaboration|মানব এআই সহযোগিতা]], [[higher-ed|উচ্চশিক্ষা]], [[k-12|কে-১২ শিক্ষায় এআই]], এবং [[professional-training|পেশাগত প্রশিক্ষণ]]-এর সাথে যুক্ত। এর নিকটতম প্রয়োগিক প্রতিবেশী [[information-technology|তথ্য প্রযুক্তি]]: কম্পিউটার বিজ্ঞান শিক্ষা প্রোগ্রাম ও অ্যালগরিদমকে তার বস্তু হিসেবে নেয়, যেখানে তথ্য প্রযুক্তি শিক্ষা মোতায়েনকৃত সাংগঠনিক ব্যবস্থা ও তার সম্পর্কে অনুশীলনকারীর বিচারকে বস্তু হিসেবে নেয় — যার কারণে এই দুই ক্ষেত্র ভিন্ন এআই ক্ষতি নিয়ে বিতর্ক করে, কোড উৎপাদন প্রোগ্রামিং দক্ষতা কমায় কিনা বনাম এআই troubleshooting রোগনির্ণয় দক্ষতা কমায় কিনা, এবং তাদের স্নাতকদের কাছে ভিন্ন প্রশ্ন করে, তারা একটি ব্যবস্থা নির্মাণ করতে পারে কিনা বনাম তারা যে ব্যবস্থাগুলো পরিচালনা করে সেগুলো শাসন করতে পারে কিনা। এটি এমন ক্ষেত্র যেখানে [[ai-education|AIED]] সরঞ্জাম both ব্যবহৃত ও নির্মিত হয়, যা [[intelligent-tutoring|বুদ্ধিমান শিক্ষকতা]], [[educational-robotics|শিক্ষামূলক রোবটিক্স]], [[collaborative-learning|সহযোগিতামূলক শিখন]], [[game-based-learning|খেলা-ভিত্তিক শিখন]], এবং [[cognitive-offloading|অতি-নির্ভরতার]] ঝুঁকির জন্য একটি পরীক্ষাক্ষেত্র।
 
 **72-গবেষণার সংশ্লেষণ ও VIE কাঠামো।** [[kumar-genai-computing-education-systematic-review-2026|Kumar, Wongsirichot and Nanthaamornphong (2026)]] কম্পিউটিং ও প্রোগ্রামিং শিক্ষায় উৎপাদক এআই-এর উপর অভিজ্ঞতামূলক সাহিত্য পর্যালোচনা করেছেন (জানুয়ারি 2022 – এপ্রিল 2026, 72টি গবেষণা, 33টি প্রকাশনা স্থান) এবং ঠিক সেই কাঠামোগত বৈশিষ্ট্যকে সামনে এনেছেন যা শাখাটিকে স্বতন্ত্র করে তোলে। এআই নিজেই মূল্যায়নযোগ্য আর্টিফ্যাক্ট উৎপাদন করে, ফলে সরঞ্জাম ব্যবহার, দক্ষতা শিখন ও মূল্যায়ন একটিমাত্র কী-স্ট্রোকে একীভূত হয়ে যায়। 14টি থিমের তাদের সংশ্লেষণে দেখা গেছে যে ক্ষেত্রের সবচেয়ে বেশি পুনরাবৃত্ত প্রভাব — স্বল্পমেয়াদী দক্ষতা ও সমাপ্তি লাভ (36টি গবেষণা) — একই সাথে সবচেয়ে বিভ্রান্তিকর: সেই লাভগুলো সাহায্য ছাড়া কর্মক্ষমতায় [[transfer-of-learning|স্থানান্তর]] হয় না (21টি গবেষণা), এবং [[prior-knowledge|পূর্ব জ্ঞান]] নির্ধারণ করে যে সহায়তা টেকসই দক্ষতা হয় না ক্রাচ হয়। [[ai-detection|শনাক্তকরণ]] গবেষণা কম (3টি গবেষণা), যেখানে কোর্স পুনর্নকশা তুলনামূলকভাবে ভালোভাবে প্রমাণিত (25টি গবেষণা), এবং পর্যালোচনাটি তার 72টি গবেষণাকে তিনটি পরস্পর-নির্ভর নকশা প্রয়োজনীয়তায় একত্রিত করেছে: যাচাই, বাস্তবায়ন ও ন্যায়বিচার। প্রতিটি এআই আউটপুটের সাথে সমালোচনামূলক নিয়োজিততাকে শিক্ষার্থীর কাজের একটি গ্রেডযোগ্য, পর্যবেক্ষণযোগ্য উপাদান হিসেবে দেখে, শিক্ষার্থীর বিবেচনার উপর ছেড়ে দেওয়া আকাঙ্ক্ষা হিসেবে নয় ([[scaffolding|সহায়তা কাঠামো]], [[assessment-validity|মূল্যায়ন বৈধতা]])।
+
+- **কোড নিয়ে প্রাতিষ্ঠানিক নির্দেশনা প্রায় শূন্য।** কানাডার 27টি প্রতিষ্ঠান জুড়ে [[ho-silent-on-code-genai-guidance-polytechnics-2026|Ho প্রমুখ (2026)]] দেখেন 12টি প্রতিষ্ঠান কোডের উল্লেখ করে, প্রায় সবক্ষেত্রেই বহু আউটপুট-ধরনের মধ্যে একটি হিসেবে, এবং কোনোটিই কোনো কোডিং সহায়কের নাম নেয় না, কোড-অ্যাট্রিবিউশনের রীতি নির্ধারণ করে না, বা প্রোগ্রামিং-নির্দিষ্ট মূল্যায়ন নির্দেশনা দেয় না।
 
 ## কম্পিউটিং প্রশিক্ষকদের জন্য তাৎপর্য
 

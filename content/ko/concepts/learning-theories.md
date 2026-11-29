@@ -1,7 +1,7 @@
 ---
 title: 학습 이론
 created: "2026-08-16T03:36:31-04:00"
-updated: "2026-11-08T00:14:58-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [behaviorism, learning-theories, metacognition, self-regulated-learning]
@@ -10,10 +10,14 @@ level: [higher ed]
 confidence: high
 connected_faqs: [research-gaps-aied]
 translation_of: concepts/learning-theories
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-24T01:20:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -51,6 +55,8 @@ connected_articles: [yan-agentivism-learning-theory-ai-2026, deceptive-overgener
 
 GenAI 연구 163편에 대한 2026년 체계적 검토는 문헌을 다섯 이론 전통 위에 매핑하며, 구성주의적·연결주의적 설계가 지배적이고 행동주의적 강화 설계는 주로 초등 수준 적응형 플랫폼에 국한됨을 발견합니다([[saranya-pedagogical-practices-genai-learning-theories-2026|Saranya & Saravanan, 2026]]). 검토자들은 일차 연구가 이론을 좀처럼 명시하지 않았기 때문에 서술된 실천에서 각 연구의 이론을 추론했으며, 이는 이 분야가 이론을 어떻게 보고하는지에 관한 하나의 발견이기도 합니다.
 
+이론 간극은 에이전트가 요청 없이 행동하기 시작하면 더 벌어집니다. [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman 등(2026)]]은 교육에서의 에이전트형 AI 논문 170편을 코딩하여 153편(90.0%)이 어떤 학습 이론도 다루지 않고, 6편(3.5%)이 이론을 하나 명명하며, 164편(96.5%)이 피상적 언급을 넘는 통합을 보이지 않음을 발견했습니다. 핵심 틀은 거의 부재합니다: [[cognitive-offloading|인지 부하]]는 한 편에 등장하는 반면, 도식 이론과 [[sociocultural-learning|사회문화적 이론]]은 어디에도 등장하지 않는데, 세 가지 모두 에이전트가 교수를 어떻게 조절하고 구조화하고 매개해야 하는지에 직접 관련됩니다. 이 검토는 기존 틀을 스스로 시작하는 에이전트로 확장하기 위한 구성개념으로 비계 예측, 자율성 부하, 분산된 자율성을 제안합니다.
+
 ## 학습 이론과 학습 향상
 
 학습 이론은 궁극적으로 그 결과로 평가되며, 이론이 증거를 만나는 지점이 이 지식베이스의 [[learning-gains|학습 성과]] 개념입니다. 각 이론은 무엇이 학습으로 *간주되는지*, 그것을 어떻게 측정하는지에 대해 다른 예측을 합니다. 행동주의는 암기-피드백 과업에서 관찰 가능한 수행 향상을 예측하고, 구성주의는 새로운 문제로 전이되는 더 깊은 이해를 예측하며, 사회문화 이론은 참여와 매개적 [[problem-solving|문제 해결]]의 향상을 예측하고, 인지 부하 이론은 교수가 작업 기억 한계를 존중할 때만 향상을 예측합니다. 이것이 학습 향상 측정이 이론 의존적인 이유입니다. 한 이론 위에 세워진 도구는 다른 이론이 예측하는 향상을 포착하지 못할 수 있습니다. AI 시대에 AI 보조 수행과 보조 없는 [[learning-gains|학습 향상]] 사이의 날카로운 괴리([[generative-ai-reduced-study-time-math|Rismanchian, 2026]], [[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg (2026)]] 참조)는 이 렌즈를 통해 읽힐 수 있습니다. 행동주의적 읽기는 부풀려진 과제 점수를 성공으로 보는 반면, 지속적 이해에 초점을 맞춘 구성주의적 읽기는 동일한 증거를 학습의 실패로 봅니다. 따라서 이론을 평가와 측정된 결과에 연결하는 것은, 주어진 AI 시스템이 실제로 어떤 이론적 렌즈를 충족하는지를 결정하는 데 필수적입니다.
@@ -79,7 +85,7 @@ GenAI 연구 163편에 대한 2026년 체계적 검토는 문헌을 다섯 이�
 
 ## 이 지식베이스가 이 갈래를 조직하는 방식
 
-이 지식베이스는 학습 이론을 추상 철학으로 다루지 않고, 그것을 사용하는 교육에서의 AI 연구에 각각을 근거 짓습니다. [[constructivist|구성주의]]와 [[behaviorism|행동주의]] 페이지는 AI 설계가 각 이론을 어떻게 구현하는지(또는 배반하는지)를 문서화합니다. 인지 부하 이론, [[self-regulated-learning|자기조절 학습]], [[metacognition|메타인지]], [[transfer-of-learning|학습의 전이]]은 이론을 구체적 AI 메커니즘과 결과에 연결합니다. 이는 이 지식베이스가 [[feedback|피드백]]와 [[assessment|평가]] 같은 다른 상위 영역을 다루는 방식과 같습니다. 고립된 페이지들이 아니라 상호작용하는 개념들의 정합적인 체계로 다룹니다.
+이 지식베이스는 학습 이론을 추상 철학으로 다루지 않고, 그것을 사용하는 교육에서의 AI 연구에 각각을 근거 짓습니다. [[constructivist|구성주의]]와 [[behaviorism|행동주의]] 페이지는 AI 설계가 각 이론을 어떻게 구현하는지(또는 배반하는지)를 문서화합니다. 인지 부하 이론, [[self-regulated-learning|자기조절 학습]], [[metacognition|메타인지]], [[transfer-of-learning|학습의 전이]]은 이론을 구체적 AI 메커니즘과 결과에 연결합니다. 이는 이 지식베이스가 [[feedback|피드백]]와 [[assessment|평가]] 같은 다른 상위 영역을 다루는 방식과 같습니다. 고립된 페이지들이 아니라 상호작용하는 개념들의 정합적인 체계로 다룹니다. 경계를 밝혀 둘 가치가 있습니다: [[learning-environments-as-systems|학습 환경을 시스템으로 보기]]은 학습 이론이 아닙니다. 그것은 학습자 내부에서 일어나는 일에 대해 어떤 주장도 하지 않으며, 환경을 다층위 체계로 다루면서 중재와 측정이 그 안에서 어떻게 배치되어야 하는지를 묻습니다.
 
 ## 학습 이론과 "AI에 관한 교육"
 
@@ -91,7 +97,7 @@ GenAI 연구 163편에 대한 2026년 체계적 검토는 문헌을 다섯 이�
 
 고전적 계열과 더불어, 이 지식베이스는 AI 시스템과의 학습을 위해 특별히 쓰인 이론들을 문서화하며, 이것들은 오래된 이론들이 열어 둔 설계 함의를 담고 있습니다. [[yan-agentivism-learning-theory-ai-2026|에이전티비즘(Yan and Gašević 2026)]]은 중범위 사례입니다. 학습을 성공적 과업 완수가 아니라 인간 능력의 지속적 성장으로 정의하고, 네 메커니즘(위임된 행위성, 인식론적 점검과 검증, 재구성적 내면화, 지원 감소하의 전이)을 명명하며, 여섯 개의 시험 가능한 명제를 진술합니다. 그중 하나는, 문제 구성과 기준 설정, 정당화에 대한 학습자의 책임을 보존하는 AI 지원이 답을 내어 주는 지원보다 더 강한 학습을 낳는다는 것입니다.
 
-[[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]]의 **교수법적 공생**은 더 강한 존재론적 주장을 합니다. 학습자는 도구 보조가 아닌 혼성적 인지를 지닌 *포스트휴먼* 존재이며, 네 원칙 — 인지적 전가와 증강, 인식론적 공동 구성, 메타인지적 공생, 역동적 정체성 형성 — 에 의해 조직됩니다. 이는 공생 포트폴리오 루브릭과 "인지 안무가" [[teacher-role|교사 역할]]로 구현되며, 명시적으로 시험되지 않았습니다.
+[[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]]의 **교수법적 공생**은 더 강한 존재론적 주장을 합니다. 학습자는 도구 보조가 아닌 혼성적 인지를 지닌 *포스트휴먼* 존재이며, 네 원칙 — 인지적 전가와 증강, 인식론적 공동 구성, 메타인지적 공생, 역동적 정체성 형성 — 에 의해 조직됩니다. 이는 공생 포트폴리오 [[rubrics|루브릭]]과 "인지 안무가" [[teacher-role|교사 역할]]로 구현되며, 명시적으로 시험되지 않았습니다.
 
 ## 실천을 위한 함의
 

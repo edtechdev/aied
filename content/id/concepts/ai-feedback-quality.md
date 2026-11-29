@@ -10,12 +10,16 @@ assessment: [ai-feedback-quality, automated-assessment, feedback, formative-asse
 confidence: high
 connected_concepts: [pedagogical-patterns, formative-assessment, automated-assessment, feedback, ai-literacy, cognitive-offloading, bias-mitigation, automated-essay-scoring, assessment-validity, writing-education, higher-ed, teacher-role, feedback-literacy, ai-sycophancy, trust-calibration]
 connected_articles: [lu-ai-mediated-feedback-feedbackwriter-rct-2026, xin-auditable-automated-essay-scoring-2026, mihaylova-llm-feedback-live-programming-course-2026, wu-lam-genai-writing-assessment-professors-2026, genai-l2-written-feedback-scoping-review-2026, ai-feedback-violin-intonation-2026, wraft-automated-writing-evaluation-argumentative-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, luo-eaton-ai-student-feedback-ethics-2026, coach-not-crutch-ai-writing, zhao-learnlens-feedback-educators-loop, melo-llm-classroom-observation-teach-2026, learner-centered-feedback-ai, ai-generated-feedback-higher-ed, teaching-feedback-classification-benchmark, becerra-aicofe-feedback-2026, cong-confidence-asag-2026, choi-anchor-aes-prompting-2025, ai-assistance-discretionary-feedback, sequenced-ai-feedback-learning, eduframetrap-llm-sycophancy-educational-safety, contextual-sycophancy-ai-literacy, genai-educational-outcomes-meta-analysis, marked-pedagogies-linguistic-bias-writing-feedback, gpt4-feedback-student-activation-2026, reddig-maclellan-personalized-feedback-llm-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, teacher-ai-literacy-prompt-feedback-quality-2026, perceptions-teacher-vs-ai-feedback-bias-2026, peer-group-vs-ai-feedback-2026, ai-assisted-physics-lab-report-assessment-2026, llm-feedback-focus-adaptivity-student-writing-2026, risk-adaptive-genai-feedback-programming-2026, real-time-ai-feedback-technical-skills-2026, teacher-vs-ai-peer-feedback-l2-writing-2026, nazaretsky-feedback-source-bias-2025, intelligent-tutoring-mathematics-education-review-2026, agent-type-feedback-style-self-directed-learning-2026, when-students-prefer-ai-scoring-feedback-2026, lin-rag-lesson-generation-tutor-training-2026, evidence-grounded-framework-ai-generated-educational-feedback-2026, llm-feedback-handwritten-mathematics-exam-performance-2026, liu-educational-sycophancy-2026, kim-ai-simbot-nursing-communication-2026, al-washahi-ai-adaptive-feedback-meta-analysis-2026, sharmin-micro-level-ai-feedback-studychat-tutoring-2026, yap-liu-ai-hybrid-feedback-performance-2026]
-updated: "2026-11-24T15:51:30-05:00"
+updated: "2026-11-29T13:19:19-05:00"
 translation_of: "concepts/ai-feedback-quality"
-source_updated: "2026-11-24T10:35:00-05:00"
+source_updated: "2026-11-29T13:40:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-24"
@@ -105,6 +109,7 @@ Bagaimana umpan balik *diproduksi* juga termasuk dalam daftar itu. Dalam sistem 
 Model yang berperan sebagai siswa bukan model yang seharusnya menilai pertemuannya. Dalam [[kim-ai-simbot-nursing-communication-2026|AI SimBot Kim dan Pankhania (2026)]], 98 siswa pralisensi keperawatan mewawancarai pasien virtual berusia 17 tahun yang diperankan GPT-4o, dan umpan balik model itu terbukti tidak akurat dan terlalu positif terhadap rubrik dosen. Peran evaluator berpindah ke O3-mini, yang memberikan penilaian lebih berdasar rubrik, dengan biaya kira-kira lima puluh sen per siswa untuk seluruh pipeline pidato. Kesetiaan persona dan akurasi evaluatif adalah dua syarat terpisah, dan satu penerapan tidak dapat diasumsikan memenuhi keduanya.
 
 - **Perolehan akurasi permukaan tidak mencapai argumentasi.** Meta-analisis PRISMA atas 44 studi (sekitar 28.400 siswa, 19 negara) menemukan efek gabungan sedang untuk sistem umpan balik adaptif (g = 0,42), tetapi dengan gradien curam: tata bahasa dan akurasi permukaan meningkat paling banyak (g = 0,74), sedangkan kualitas argumentasi tidak menunjukkan efek signifikan (g = 0,09) ([[al-washahi-ai-adaptive-feedback-meta-analysis-2026|Al Washahi, 2026]]).
+
 ## Dimensi kualitas
 
 Kualitas umpan balik AI mencakup beberapa dimensi:
@@ -128,6 +133,14 @@ Kualitas umpan balik AI mencakup beberapa dimensi:
 - **Panjang mengungguli setiap sifat pesan terukur lainnya.** Dalam tiga penerapan sistem petunjuk LLM pada mata kuliah pemrograman langsung, setiap simpangan baku 204,9 karakter memprediksi kebenaran kiriman berikutnya lebih rendah (−0,733), sisa percobaan lebih banyak (0,187), dan tunggu lebih lama sebelum mengirim ulang (0,226), sementara tingkat Flesch-Kincaid tidak pasti untuk dua yang pertama ([[mihaylova-llm-feedback-live-programming-course-2026|Mihaylova dkk., 2026]]). Format juga penting, tetapi sebagai pertukaran: petunjuk diagnostik menghasilkan kiriman berikutnya yang benar lebih sering dan lebih sedikit percobaan, serta pengiriman ulang lebih lambat.
 - **Apa yang membantu tepat setelah siswa mengatakan ia bingung.** Dalam 1.718 interaksi tutoring naturalistik, elaborasi konkret, yaitu analogi, perbandingan, dan contoh terkerjakan, menggandakan peluang pemahaman pulih, sementara respons lebih panjang menaikkan kebingungan kembali; dorongan dan permintaan maaf tidak menunjukkan asosiasi terdeteksi ([[sharmin-micro-level-ai-feedback-studychat-tutoring-2026|Sharmin dkk. (2026)]]).
 - **Struktur membawa keuntungannya, bukan modelnya.** Empat fase, yaitu elisitasi, inkuiri, pembingkaian ulang, dan konsolidasi, menghasilkan keunggulan berpikir kritis 5,64 poin atas komentar instruktur dalam mata kuliah sains data ([[structured-genai-feedback-critical-thinking-data-science-2026|Yin dkk. (2026)]]).
+
+Arsitektur dapat lebih penting daripada kepengarangan. [[yap-liu-ai-hybrid-feedback-performance-2026|Yap dan Liu (2026)]] meminta pendidik menyusun umpan balik berbasis aturan dari kriteria, pemetaan butir, dan rentang kinerja, lalu hanya memakai model untuk memperluasnya dengan umpan balik ke depan. Secara keseluruhan siswa menilai umpan balik hibrida itu tidak berbeda dari umpan balik yang sepenuhnya dihasilkan AI, tetapi pembelajar berkinerja sedang lebih menyukai versi AI saja dan pembelajar berkinerja kuat menilai hibrida lebih tinggi.
+
+Volume revisi bukan proksi kualitas. Dalam eksperimen dua belas minggu dengan 329 siswa, umpan balik AI hibrida menghasilkan revisi terbanyak, 27,5%, dibandingkan 21,1% untuk umpan balik direktif dan 12,1% untuk umpan balik metakognitif, sementara waktu pengerjaan, kepercayaan diri, dan kualitas karya yang direvisi tidak berbeda secara signifikan antar kondisi ([[alsaiari-directive-metacognitive-feedback-types-2026|Alsaiari dkk., 2026]]).
+
+Akuntabilitas adalah dimensi tersendiri: umpan balik yang tidak dapat dijelaskan atau dipertahankan oleh pendidik mana pun menandai penipisan pendidikan, seberapa pun akurasinya (Zagami, 2026). Proses umpan balik yang dapat dipertahankan karena itu memerlukan orang yang disebut namanya dan mampu menjamin pertimbangan itu, bukan hanya model yang menghasilkannya ([[zagami-connection-requires-refusal-2026|Zagami, 2026]]).
+
+Pengambilan umpan balik dapat bergerak berlawanan dengan kualitas, bukan seiring dengannya. Dalam sebuah platform learnersourcing, asisten GPT-4o mini menghasilkan umpan balik sejawat yang sebagian besar benar dan terstruktur baik pada 7670 kejadian, namun hanya 9% (690) yang direvisi, dan kejadian yang diabaikan memperoleh skor lebih tinggi pada kebenaran sementara kekhususan yang lebih lemah dan nada yang kurang positif memicu revisi ([[pozdniakov-ai-peer-feedback-minimal-adoption-2026|Pozdniakov dkk., 2026]]).
 
 ## Koneksi ke konsep yang lebih luas
 

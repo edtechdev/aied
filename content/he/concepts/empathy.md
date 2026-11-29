@@ -1,7 +1,7 @@
 ---
 title: אמפתיה
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [professional-training, experiential-learning, social-emotional-learning]
@@ -11,10 +11,14 @@ audience: [instructors, medical educators, curriculum designers, researchers]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/empathy
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -51,6 +55,8 @@ connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, nissan-nur
 3. **בינה מלאכותית כשחקן אמפתי.** [[conversational-ai|צ'אטבוטים]] שמשחקים מטופלים, מאמנים או מלווים ומעוצבים להיראות מבינים, מה שמעלה את השאלה אם האמפתיה אמיתית, מוצגת, או תחליף למגע אנושי.
 
 השניים הראשונים עוסקים בלומדים; השלישי עוסק במערכות. עמוד שמערבב ביניהם יפיק טענות כמו "בינה מלאכותית משפרת אמפתיה" שהן שלושה דברים שונים.
+
+[[deskilling|אובדן מיומנות]] מגיע גם לתחום האפקטיבי, כאשר האמפתיה עצמה מואצלת למכונה.
 
 ## האם אפשר ללמד אמפתיה?
 

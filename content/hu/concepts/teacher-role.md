@@ -10,11 +10,15 @@ audience: [instructors, faculty developers, learners]
 level: [k 12, higher ed]
 confidence: high
 translation_of: "concepts/teacher-role"
-source_updated: "2026-11-25T07:20:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_note: "*Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -108,6 +112,8 @@ A friss munka az összehangolás metaforáját gazdagabb szerepfelfogásokká t�
 Ezek a szerepek a tanári munkát a [[distributed-cognition|elosztott kognícióhoz]], a [[situated-learning|szituált tanuláshoz]], a [[embodied-learning|megtestesült tanuláshoz]] és a [[critical-pedagogy|kritikai pedagógiához]] kapcsolják, és a tanárt az MI-[[sociocultural-learning|közvetített tanulás]] tervezőjeként és etikai vezetőjeként értelmezik újra, nem csupán használójaként.
 
 - **Az MI-támogatott döntések ott csoportosulnak, ahol viselkedési adat áll rendelkezésre.** [[ai-supported-lecturer-decision-making-2026|Köroğlu és mtsai. (2026)]] 27 empirikus tanulmányt (2016-2025) tekintettek át, és nyolc oktatói döntéstípust azonosítottak, azt találva, hogy az MI-támogatás az oktatási, a [[feedback|visszajelzési]] és az [[assessment|értékelési]] döntésekre összpontosul, míg a tantervi, a tanulási környezettel kapcsolatos, az érzelmi, az etikai és az adminisztratív döntéseket ritkán támogatták. A [[learning-analytics|tanuláselemzési]] irányítópultok voltak a leggyakoribb rendszer, szöveget és naplóadatot dolgozva fel a teljesítmény és az elköteleződés viselkedési mutatóivá; a [[multimodal|multimodális]] és interakcióalapú adatok, az ügynöki rendszerek, valamint a kognitív, metakognitív, [[motivation|motivációs]] és affektív kimenetek mind viszonylag ritkák voltak az áttekintett korpuszban. Az oktatók számára a gyakorlati olvasat az, hogy az MI-eszköz által megnyitott döntési teret az általa megjelenített adat határolja, így az eszközválasztás egyben döntés arról is, mely tanítási döntések kapnak erőforrást.
+
+A helyettesítést minden megkérdezett csoport elutasítja, és szűk az, amit delegálhatónak látnak. Húsz résztvevőnél, akiket oktatók, diákok és oktatásfejlesztők köréből vontak be, a technológiát segítségként, nem helyettesítésként keretezték: a szerep egyetlen olyan része, amelyet a résztvevők átadnának, az információátadás, míg az ítéletet, a diagnózist és az elszámoltathatóságot inkább bővülőnek, mint zsugorodónak írták le ([[krebs-educator-roles-higher-education-interviews-2026|Krebs és mtsai., 2026]]). A beszámoló feszültsége belső: ugyanazok a résztvevők a szerepet növekvőként és nehezebben határolhatóként írták le, ami sem a helyettesítési történetbe, sem egy egyszerű bővítési történetbe nem illik.
 
 ## Hogyan igazítsák az oktatók a tanítási gyakorlatukat az MI-hez
 

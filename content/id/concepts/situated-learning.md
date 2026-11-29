@@ -7,12 +7,16 @@ pedagogy: [constructivist, experiential-learning, learning-theories, situated-le
 confidence: high
 connected_concepts: [learner-identity, learning-theories, constructivist, experiential-learning, embodied-learning, distributed-cognition, collaborative-learning, adaptive-learning, personalized-learning, teacher-role, learning-design, ai-education, virtual-and-augmented-reality]
 connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, vargas-situated-learning-ai-review-2024, genai-educational-outcomes-meta-analysis, li-ai-science-situated-learning-teachers-2025, raffaghelli-situated-ai-ethics-2026, vargas-ai-catalyst-situated-learning-2026, panciroli-ai-literacy-episodes-situated-learning, yasar-llms-iterative-pedagogical-design-2026, yan-domain-grounded-heritage-chatbot-2026]
-updated: "2026-11-24T15:51:30-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/situated-learning"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-28T03:30:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-24"
@@ -52,6 +56,8 @@ Penelitian memperlakukan pembelajaran tersituasi bukan sekadar sebagai teori abs
 Pembelajaran tersituasi terhubung erat dengan [[embodied-learning|pembelajaran terwujud]] (keduanya menekankan pelandasan kognisi dalam konteks dan tindakan), [[distributed-cognition|kognisi terdistribusi]] (pembelajaran yang terdistribusi di antara orang, alat, dan konteks), [[experiential-learning|pembelajaran pengalaman]], dan teori [[constructivist|konstruktivisme]]. Dalam pendidikan AI, ia melandasi kritik atas pembelajaran yang terlepas dari konteks dan terlepas dari tubuh: desain AI yang menjaga siswa berjangkar pada praktik autentik memelihara ketersituasian yang dibutuhkan pembelajaran yang tahan lama.
 
 - **Skenario dan aset yang dapat digunakan ulang sebagai infrastruktur.** [[ai-cosmos-agentic-infrastructure-situated-learning-2026|AI Cosmos (2026)]] mengoperasionalkan pembelajaran tersituasi sebagai skenario, yaitu tujuan, agen terspesialisasi per peran, pengetahuan yang dapat dikueri, dan workbench yang stateful, ditambah memori aset yang memelihara catatan proses dan jejak pengalaman beserta provenansnya agar skenario berikutnya dapat mengambil praktik sebelumnya. Dua uji acak tiga-lengan yang terdaftar lebih dulu menemukan keunggulan keuntungan belajar 7,0 poin dibanding asisten biasa dalam penalaran hukum (d = 0,56) dan porsi lebih besar yang mencapai penguasaan kriteria dalam pemrograman kompetitif (68% dibanding 45%), sementara meminta model yang sama untuk bertindak sebagai guru tidak menghasilkan manfaat yang terdeteksi. Ini adalah uji yang jarang atas klaim bahwa situasi dan ruang kerja membawa lebih banyak pembelajaran daripada penjelasan percakapan.
+
+- **Tempatkan pengetahuan sebagai lapisan tersituasi dari pemandu percakapan.** Chatbot GPT-4o yang berakar pada basis data terkurasi warisan industri Huwei Sugar Town — fitur tengara, ringkasan sejarah, dan materi wawancara — dinilai lebih tinggi daripada aplikasi seluler ChatGPT oleh 186 mahasiswa. Ia mengalahkan sistem serbaguna itu pada pembumian budaya dan kredibilitas (ΔM = 0.65, dz = 0.78), interpretasi lokal (ΔM = 0.56, dz = 0.77), dan pembelajaran warisan yang dipersepsikan (ΔM = 0.51, dz = 0.66), tanpa perbedaan kegunaan yang signifikan ([[yan-domain-grounded-heritage-chatbot-2026|Yan, 2026]]). Yang dibeli lapisan tersituasi itu adalah keterhubungan interpretif di sebuah tempat yang maknanya hidup dalam relasi antara pabrik, kereta api rel sempitnya, dan kawasan hunian kota. Namun studi itu mengukur persepsi alih-alih pembelajaran, dan membandingkan dua aplikasi yang sudah diterapkan alih-alih mengisolasi pembumiannya sendiri.
 
 ## Miskonsepsi Umum
 

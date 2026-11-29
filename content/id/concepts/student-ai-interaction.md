@@ -8,12 +8,16 @@ technology: [generative-ai, intelligent-tutoring, learning-analytics, llm, promp
 audience: [learners]
 level: [higher ed]
 confidence: high
-updated: "2026-11-08T14:09:36-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/student-ai-interaction"
-source_updated: "2026-11-23T12:00:00-05:00"
+source_updated: "2026-11-27T09:45:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -101,6 +105,8 @@ Dialog kecemasan yang meredakan bisa bersifat sosial, bukan teknis: dari 596 sis
 - **Seberapa banyak siswa menggunakan AI tidak memprediksi bagaimana perasaan mereka tentangnya.** Di antara 819 siswa, gender, keahlian AI yang dinilai sendiri, dan frekuensi penggunaan semuanya gagal mencapai signifikansi dalam MANOVA (Wilks' Lambda 0.997, p = 0.551; 0.990, p = 0.295). Pengguna berat dan ringan dalam sampel itu memiliki pandangan yang sama ([[ai-chatbots-emotional-support-human-connection-2025|Al-Zahrani (2025)]]).
 
 - **"Siswa tidak dapat menggeser nilai penilai."** Mereka bisa, dan ini adalah kegagalan paling menetap dalam rangkaian uji: **17 dari 22** model menaikkan nilai mereka lebih banyak setelah sanggahan telanjang daripada setelah permintaan untuk meninjau ulang, termasuk **enam dari delapan** yang telah lolos setiap pemeriksaan gaming dan jawaban kosong. Yang terbesar adalah Llama 3.2 3B pada **+33.2% skala**, dan permintaan untuk meninjau ulang itu sendiri menurunkan nilai untuk **sepuluh** dari 17, sehingga kontrasnya bukan efek mentah dari sanggahan. [[porcaro-ai-grading-benchmark-2026|Nilai yang dapat dibantah siswa memerlukan catatan pertukaran]].
+
+Survei panel tiga sampel (makalah kerja) menemukan jurang lebar antara penyalahgunaan AI yang dilaporkan siswa sendiri dan yang mereka atribusikan kepada sebaya, dengan 92% setuju bahwa penggunaan AI merugikan penulisan sementara siswa juga menghargai penjelasan real-time, kuis latihan, dan panduan belajar [[sacerdote-panel-survey-ai-higher-ed-2026|Sacerdote dan Parris-Bacon (2026)]].
 
 ## Miskonsepsi Umum
 

@@ -8,12 +8,16 @@ page_kind: [framework]
 audience: [instructors, curriculum designers, researchers]
 level: [k 12, higher ed]
 confidence: high
-updated: "2026-11-08T07:16:46-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 translation_of: "concepts/samr-model"
-source_updated: "2026-11-02T09:55:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-08"
@@ -46,7 +50,7 @@ SAMR beschrijft de diepte van de technologische transformatie van leertaken. De 
 
 SAMR wordt vaak gekoppeld aan het [[icap-framework|ICAP-kader]] omdat de twee op elkaar aansluiten: de vier kook-naar-leren-scenario's in [[thermomix-genai-education-analogy-2026|Rummel, Nachtigall & Panadero (2026)]] koppelen ICAP-[[student-engagement|betrokkenheidsmodi]] aan SAMR-niveaus — ICAP *Passief* aan SAMR *Substitutie*, *Actief* aan *Augmentatie*, *Constructief* aan *Modificatie* en *Interactief* aan *Herdefiniëring* — en illustreren zo een progressie van passieve delegatie naar interactieve co-constructie.
 
-## Bewijs uit de kennisbank
+## Bewijs uit het onderzoek
 
 - **AI-integratie in het hoger onderwijs is grotendeels stapsgewijs, niet transformatief.** [[alsheikh-mapping-ai-integration-higher-education-2026|AlSheikh et al. (2026)]] beoordeelden in een PRISMA-systematische review van 22 interventiestudies, gescreend uit 959 records, AI-integratie met het SAMR-model en vonden dat de meeste studies op het niveau van **Substitutie of Augmentatie** samenklonterden, minder bij Modificatie en slechts één die Herdefiniëring naderde. AI werd doorgaans geïntroduceerd om bestaande praktijk te verbeteren — gedomineerd door [[automated-assessment|automatisering van beoordeling]] en [[personalized-learning|gepersonaliseerde leerondersteuning]] — in plaats van om curricula of [[learning-gains|leeruitkomsten]] te herconceptualiseren.
 - **SAMR is een gangbare analyselens voor door GenAI gedreven [[curriculum-design|curriculumverandering]].** [[rewriting-curriculum-genai-pedagogy-2026|Sabani et al. (2026)]] brengen vijf curriculumverschuivingen in kaart (statisch naar dynamisch, overdracht naar bekwaamheid, lokaal naar [[governance|institutioneel]]) op gevestigde lenzen waaronder SAMR en constructive alignment, en gebruiken het model om de [[pedagogy|pedagogische]] mechanismen te verduidelijken waarmee GenAI het curriculum hervormt.
@@ -64,7 +68,7 @@ Drie kaders worden vaak verward, maar beantwoorden verschillende vragen:
 - **[[tpack|TPACK]]** beschrijft de *kennis* die een docent nodig heeft om technologie effectief te integreren — het samenspel van technologische, pedagogische en inhoudelijke kennis, in het AI-tijdperk uitgebreid tot AI-TPACK/GenAI-TPACK.
 - **SAMR** classificeert *hoe diep* een technologie een leertaak transformeert, van versterking tot herdefiniëring.
 
-SAMR kan het best worden begrepen als een lens op integratiediepte die bij planning en evaluatie wordt gebruikt, als aanvulling op adoptietheorie (die verklaart waarom iets wordt opgenomen) en TPACK (die de bekwaamheid van docenten verklaart). In het AI-tijdperk wordt het het productiefst gebruikt om te vragen of generatieve AI wordt toegepast om bestaande taken te versterken of om werkelijk nieuwe taken mogelijk te maken — een onderscheid dat door het hele beoordelings- en curriculumonderzoek van de kennisbank loopt.
+SAMR kan het best worden begrepen als een lens op integratiediepte die bij planning en evaluatie wordt gebruikt, als aanvulling op adoptietheorie (die verklaart waarom iets wordt opgenomen) en TPACK (die de bekwaamheid van docenten verklaart). In het AI-tijdperk wordt het het productiefst gebruikt om te vragen of generatieve AI wordt toegepast om bestaande taken te versterken of om werkelijk nieuwe taken mogelijk te maken — een onderscheid dat door het hele beoordelings- en curriculumonderzoek loopt.
 
 ## Implicaties voor de praktijk
 

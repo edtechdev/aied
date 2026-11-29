@@ -2,7 +2,7 @@
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 title: Sviluppo educativo professionale
 created: "2026-10-14T22:10:00-04:00"
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-11-29T13:23:43-05:00"
 connected_faqs: [ai-save-instructor-time, faculty-ai-competencies, faculty-development-ai]
 type: concept
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role, teacher-ai-competency]
@@ -11,10 +11,14 @@ level: [higher ed, k 12]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: "concepts/educational-development"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -154,6 +158,8 @@ Partecipazione e sostanza possono muoversi in direzioni opposte, e la ragione è
 **L'assenza di sviluppo è una scelta politica con un risultato visibile.** [[rameskumar-shadow-ai-legitimized-higher-education-2027|Rameskumar e colleghi]] hanno intervistato 20 educatori che si erano costruiti le proprie regole perché non arrivava alcuna guida, e [[bodek-prompted-to-explore-microlearning-2026|Bodek]] descrive un modello di microlearning costruito per adattarsi al tempo che i docenti hanno davvero. I programmi che trattano lo sviluppo come uno strato ripetuto di supporto istituzionale anziché come un evento singolo riportano la differenza ([[aalhe-capacity-disposition-genai-assessment-2026|AALHE]]).
 
 **Il contesto cambia la forma dello sviluppo, non il bisogno.** Nella formazione medica, una residenza sull'IA tratta lo sviluppo dei docenti e il co-apprendimento come il meccanismo anziché come un'aggiunta ([[bursic-ai-residency-education-curriculum-2026|Bursic et al.]]). Una revisione di 86 risorse sulla prima infanzia identifica lo sviluppo degli educatori come uno dei suoi quattro temi ([[early-childhood-ai-holistic-competencies-review-2026|la revisione]]). Il rinnovamento dell'istruzione tecnico-professionale ricorre allo sviluppo dei docenti quando il cambiamento curricolare espone un divario di capacità ([[wang-legacy-curriculum-ai-cte-renewal-2026|Wang]]). E tra 146 docenti, l'engagement nello sviluppo professionale mediava il legame tra motivazione e intenzione d'uso della GenAI ([[yuan-teacher-need-satisfaction-genai-2026|Yuan et al.]]).
+
+Gli educatori aggirano uno sviluppo professionale che leggono come un aggiornamento di strumenti. Nelle stesse interviste a educatori, studenti e sviluppatori educativi, la formazione sull'IA che suscitava resistenza era la dimostrazione tecnica passo per passo. Ciò che i partecipanti descrivevano come utilizzabile era un supporto legato alla propria materia e alle decisioni che già prendono, e l'adozione era limitata dal carico di lavoro e da una cultura della ricerca che tratta lo sviluppo della didattica come facoltativo ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). Questo sposta il problema dell'adozione da un deficit di competenze a un problema di incentivi, che nessuna quantità di contenuti da workshop risolve.
 
 Un esempio pratico del modello a coorte viene da una biblioteca universitaria. [[jordan-faculty-ai-oer-creation-2025|Jordan et al. (2025)]] hanno pagato sette stipendi per un programma di otto settimane che combinava quattro settimane di istruzione, sviluppo autonomo di un progetto e feedback tra pari, fondato sui principi dell'apprendimento adulto di Knowles e sul framework di prompting CLEAR. I guadagni erano modesti nella familiarità con l'IA e maggiori in quella con gli OER, e gli autori trattano lo stipendio e l'accordo sindacale che permetteva di pagare i docenti a contratto come parte dell'intervento anziché come amministrazione.
 

@@ -1,7 +1,7 @@
 ---
 title: バイアスの緩和
 created: "2026-10-10T21:52:15-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 technology: [generative-ai, llm]
@@ -11,10 +11,14 @@ level: [higher ed, k 12]
 confidence: high
 connected_resources: [writing-rhetoric-studies-in-the-loop]
 translation_of: concepts/bias-mitigation
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-27T01:40:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -86,6 +90,8 @@ connected_faqs: [ai-bias-fairness-education]
 - **パイプライン全体の監査:** [[antiskillbench-persona-skills-privacy-2026|ペルソナ・スキルの監査]]や、父権主義的フィルター研究のような体系的監査は、配備前にアイデンティティ条件を横断してモデルを監査することの価値を示しています。
 - **公平性の測定は、分析がスケールする領域に大きく欠けている。** 学生による授業評価にNLPを応用した421の研究を対象としたPRISMA-ScRのスコーピングレビューは、正式な公平性指標が見られたのはわずか8研究(1.9%)であり、制度的利用のリスクが18研究に現れ、研究の限界は70.5%、プライバシー保護は42.3%に見られました。著者らはこの共存を、[[llm|LLM]]の導入が技術的なレパートリーを広げる一方、検証や責任ある利用の報告には比例した伸びがないことを意味すると読み解いています([[nlp-student-evaluation-teaching-scoping-review-2026|Eicher & da Silva(2026)]])。
 - **集団のサイズは不利さの代理ではない:** 6つの事後的な公平性手法のうち2つは、不利さの定義に集団サイズを用いたため、すでに有利な集団に修正を向けました。観測された格差によって不利さを割り当て直すと、一方の手法は方向を変えましたが、他方は予測を一つも反転させないままでした——これは、事後的な緩和が主張できることの限界です([[fairness-theatre-early-warning-systems-2026|McConvey et al.(2026)]])。
+
+[[villegas-ch-algorithmic-bias-reweighting-2026|Villegas-Ch et al. (2026)]]は、2つの予測データセットで再重み付けと敵対的デバイアスを比較し、どちらも優越しなかったことを見出しました。敵対的訓練はASSISTmentsで精度を上げる一方で2つの格差指標を広げ、OULADではそのパターンが逆転しました。
 
 ## AIパイプライン全体にわたる緩和
 

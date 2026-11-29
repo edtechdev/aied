@@ -1,7 +1,7 @@
 ---
 title: पाठ्यचर्या डिज़ाइन
 created: "2026-06-02T10:44:35-04:00"
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-11-29T13:13:17-05:00"
 type: concept
 connected_faqs: [incorporating-ai-literacy]
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role]
@@ -13,10 +13,14 @@ level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
 translation_of: concepts/curriculum-design
-source_updated: "2026-11-28T03:30:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -107,6 +111,8 @@ K-12 ML गतिविधि डिज़ाइन सतह पर रहत�
 संरचना, प्रॉम्प्ट वाक्यांश नहीं, उत्पादन में एआई मसौदेकरण को विश्वसनीय बनाती है: [[curriculum-as-code-instructional-design-2026|Paiva (2026)]] का Curriculum-as-Code पाइपलाइन ने संदर्भ को आक्रामक रूप से छांटा और 28 परियोजना संदर्भों में अनुभाग-दर-अनुभाग सामग्री उत्पन्न की, जिसने शिक्षक तैयारी समय लगभग आठ से दो घंटे प्रति निर्देश कम किया और [[human-in-the-loop-ai|मानव समीक्षा]] के लिए कोई वैचारिक या गणितीय [[hallucination-risk|मतिभ्रम]] नहीं छोड़ा।
 
 [[lee-ai-convergence-curriculum-korean-university-2026|ली, हा और ली (2026)]] ने पाठ्यक्रमों का नमूना लेने के बजाय पूरे पाठ्यक्रम का गणना किया और स्पष्ट रूप से AI-व्यक्त पाठ्यक्रमों (1.5%) को स्थिर संभावितों (11.7%) से अलग किया जो पहले से AI मानते थे — वह व्याख्यात्मक अंतर का मापन जिसे कार्यक्रम-स्तर के पुनर्डिज़ाइन तर्क आमतौर पर बिना मापे अभिकथित करते हैं।
+
+एक सह-डिज़ाइन विकल्प, जो डिग्री के मध्य की ओर लक्षित था, ने क्षमता की चार श्रेणियाँ उत्पन्न कीं, जिन्हें तीन कार्यशालाओं में 16 स्नातक और स्नातकोत्तर कोर्सवर्क छात्रों, 11 शिक्षण शिक्षाविदों और सात शैक्षिक प्रौद्योगिकी उद्योग प्रतिनिधियों ने मिलकर बनाया। शोधकर्ताओं ने कौशल या योग्यता के बजाय क्षमताएँ शब्द चुना, कुछ भी अनिवार्य नहीं ठहराया, और सूची को अंतर्निहित परिणामों के बजाय आगे की बातचीत के आधार के रूप में प्रस्तुत किया ([[bearman-capabilities-studying-with-ai-2026|Bearman, 2026]])।
 
 ## संबंधित अवधारणाओं से संबंध
 

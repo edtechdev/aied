@@ -8,11 +8,15 @@ discipline: [language learning]
 confidence: medium
 connected_resources: [mglearn]
 translation_of: concepts/multilingual-learning
-updated: "2026-11-24T02:05:00-05:00"
-source_updated: "2026-11-22T12:10:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -58,6 +62,8 @@ connected_articles: [ai-scoring-language-bias-physics, bilingual-llm-lecture-com
 ## שוויון ופדגוגיה
 
 AI רב-לשוני חייב לעבור מעבר לתרגום כדי לשקף [[culturally-relevant-pedagogy|פדגוגיה רלוונטית תרבותית]] — להפיק תוכן שמתאים מבחינה לשונית וקונטקסטואלית. מחקרי [[llm-cultural-relevance-k12|רלוונטיות תרבותית של LLM ב-K-12]] ו[[scaffolding-critical-engagement-genai-minority-students|מעורבות ביקורתית עם GenAI בקרב סטודנטים מיעוט]] מראים שהתאמה לשונית ותרבותית מעצבת האם סטודנטים נהנים בפועל. אם אינה מטופלת, הטיה חד-לשונית ב-AI מעמיקה את ה[[digital-divide|הפער הדיגיטלי]] ומחלשת את [[equity-in-ai-education|השוויון]] ברחבי [[global-south|העולם הגלובלי הדרומי]].
+
+ביקורת של עקרונות הבינה המלאכותית בתחום החינוך ב-28 אוניברסיטאות אוסטרליות מצאה שאף אחד מהעשרים ושמונה אינו מתייחס לסטודנטים מרקע שאינו דובר אנגלית. האזכורים היחידים של שפה היו שימוש מותר ב-Edith Cowan ואיסור על תרגום בבינה מלאכותית ב-Bond, מה שמשאיר את השאלה לקורסים בודדים ולא לעקרון מוסדי ([[gu-cultural-sensitivity-ai-principles-2026|Gu, 2026]]).
 
 טרנסלשונות (translanguaging) היא אפשרות שה[[conversational-ai|צ׳אטבוטים]] הגנרטיביים מוסיפים ושכלי שפה קודמים לא סיפקו. ב[[meta-analysis-systematic-review|סקירה שיטתית]] של 24 מחקרים, לומדים ביקשו ביטויים מוקשרים והסברים בשפתם שלהם כגשר אל שפת היעד — שימוש שהסוקרים מסווגים כאפשרות-משנה חדשה ולא כאריזה מחודשת של אפשרות קיימת ([[genai-chatbots-language-learning-affordances-review-2026|Lopez & Arabadzhy (2026)]]).
 

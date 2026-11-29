@@ -2,7 +2,7 @@
 connected_resources: [liascript, code-viva]
 title: Informatikbildung
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-07T20:05:54-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 foundations: [ai-literacy, computational-thinking]
 technology: [generative-ai, llm, prompt-engineering]
@@ -11,10 +11,14 @@ discipline: [stem education, cs education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/cs-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-26T10:35:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -129,6 +133,8 @@ Weil Programmierung der Ort ist, an dem KI-Unterstützung am mächtigsten ist, s
 
 Informatikbildung verbindet sich mit [[computational-thinking|Computational Thinking]], [[stem-education|MINT-Bildung]], [[automated-assessment|automatisiertem Benoten]], [[prompt-engineering|Prompt-Engineering]], [[ai-literacy|KI-Kompetenz]], [[agentic-ai|agentischer KI]], [[curriculum-design|Curriculum-Design]], [[human-ai-collaboration|Mensch-KI-Kollaboration]], [[higher-ed|Hochschulbildung]], [[k-12]] und [[professional-training|beruflicher Weiterbildung]]. Ihr engster angewandter Nachbar ist [[information-technology|Bildung in Informationstechnik]]: die Informatikbildung nimmt das Programm und den Algorithmus zum Objekt, während die IT-Bildung das eingesetzte organisatorische System und das Urteil der Praktikerin oder des Praktikers darüber zum Objekt nimmt — weshalb die zwei Felder verschiedene KI-Schäden debattieren, ob Codegenerierung Programmierfähigkeit erodiert dagegen, ob KI-Troubleshooting diagnostische Fähigkeit erodiert, und verschiedene Fragen an ihre Absolventinnen und Absolventen stellen, ob sie ein System bauen können dagegen, ob sie die Systeme, die sie administrieren, regieren können. Es ist die Domäne, in der [[ai-education|AIED]]-Werkzeuge sowohl genutzt als auch gebaut werden, was sie zum Testfeld für [[intelligent-tutoring|intelligentes Tutoring]], [[educational-robotics|pädagogische Robotik]], [[collaborative-learning|kollaboratives Lernen]], [[game-based-learning|spielbasiertes Lernen]] und die Risiken von [[cognitive-offloading|Überabhängigkeit]] macht.
 
+- **Institutionelle Leitlinien zu Code sind nahezu leer.** Über 27 kanadische Institutionen hinweg fanden [[ho-silent-on-code-genai-guidance-polytechnics-2026|Ho et al. (2026)]] heraus, dass 12 Code erwähnen, fast immer als eine Ausgabeart unter vielen, und dass keine einen Coding-Assistenten nennt, Konventionen zur Code-Zuschreibung festlegt oder programmierspezifische Bewertungsleitlinien bietet.
+
 **Eine 72-Studien-Synthese und das VIE-Rahmenwerk.** [[kumar-genai-computing-education-systematic-review-2026|Kumar, Wongsirichot und Nanthaamornphong (2026)]] reviewten die empirische Literatur zu generativer KI in Computing- und Programmierbildung (Januar 2022 – April 2026, 72 Studien, 33 Venues) und rückten genau das strukturelle Merkmal in den Vordergrund, das die Disziplin auszeichnet: die KI erzeugt das bewertbare Artefakt selbst, sodass das Nutzen des Werkzeugs, das Lernen der Fähigkeit und das Bewertetwerden in einen Tastendruck kollabieren. Ihre Synthese von 14 Themen findet, dass der am häufigsten replizierte Effekt des Feldes — kurzfristige Effizienz- und Fertigstellungsgewinne (36 Studien) — auch sein irreführendster ist: diese Gewinne [[transfer-of-learning|transferieren]] nicht auf unassistierte Leistung (21 Studien), und [[prior-knowledge|Vorwissen]] moderiert, ob Unterstützung zu dauerhafter Fähigkeit oder einer Krücke wird. [[ai-detection|Detektions]]forschung ist dünn (3 Studien), während Kursneugestaltung vergleichsweise gut belegt ist (25 Studien), und der Review konsolidiert den Korpus in drei interdependente Designanforderungen — Verification, Implementation und Equity —, in denen kritisches Engagement mit KI-Output ein benoteter, beobachtbarer Bestandteil der Studierendenarbeit sein muss statt eine Aspiration, die dem Ermessen der Studierenden überlassen wird ([[scaffolding|Gerüstbau]], [[assessment-validity|Validität von Assessments]]).
 
 ## Folgerungen für Lehrende im Computing
@@ -146,7 +152,7 @@ Informatikbildung verbindet sich mit [[computational-thinking|Computational Thin
 
 - **„Übereinstimmung beim Code bedeutet, dass der Bewertende den Code liest.“** Die zwei bewertenden Lehrpersonen des Benchmarks stimmten bei C++-Antworten mit **0,815** überein: **vier** Modelle übertrafen sie mit einem Intervall über 100 % dieser Obergrenze, und **vierzehn** lagen darunter, bis hinunter zu **33 %**. Bei derselben Code-Aufgabe hob ein Hinweis, der die volle Punktzahl verlangte, die Note von Qwen3 235B um **83,2 % der Skala**, und sieben Modelle der Batterie bewerteten leere Antworten, weshalb [[porcaro-ai-grading-benchmark-2026|ein Bewertungsdurchlauf über Studierendencode Fehlertests neben der Übereinstimmungszahl braucht]].
 
-- **„Der Effekt ist in jeder Phase eines Kurses gleich.“** Er wuchs mit der Arbeit: Bei **60 vollständigen Java-Programmen**, bewertet auf einer **14-stufigen** Rubrik, war der Effekt des Labels **2,8-mal** so groß wie bei kurzen Antworten auf GPT-4.1-mini und **2,4-mal** auf Qwen, allerdings nur **0,4-mal** auf Gemini. [[porcaro-ai-grader-reliability-2026|Aufgabe und Rubrik sind Teil dessen, was der Effekt misst]], sodass eine an kurzen Antworten validierte Größe nicht auf Programme übertragbar ist.
+- **„Der Effekt ist in jeder Phase eines Kurses gleich.“** Er wuchs mit der Arbeit: Bei **60 vollständigen Java-Programmen**, bewertet auf einer **14-stufigen** [[rubrics|Rubrik]], war der Effekt des Labels **2,8-mal** so groß wie bei kurzen Antworten auf GPT-4.1-mini und **2,4-mal** auf Qwen, allerdings nur **0,4-mal** auf Gemini. [[porcaro-ai-grader-reliability-2026|Aufgabe und Rubrik sind Teil dessen, was der Effekt misst]], sodass eine an kurzen Antworten validierte Größe nicht auf Programme übertragbar ist.
 
 ## Verbreitete Fehlvorstellungen
 

@@ -1,7 +1,7 @@
 ---
 title: 협력 학습
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-08T00:14:58-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [collaborative-learning, scaffolding]
@@ -11,10 +11,14 @@ audience: [learners]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/collaborative-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-24T08:15:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -93,8 +97,9 @@ AI 지원 협력 작업에 대해 현재 이용 가능한 유일한 메타분석
 
 ### ICAP 프레임워크: 협력을 최고의 참여 방식으로
 
-협력 학습은 [[icap-framework|ICAP 프레임워크]](Interactive–Constructive–Active–Passive)의 정상을 차지합니다. *상호작용적* 방식 — 대화를 통해 의미를 공동 구성하고, 입장을 방어하고, 함께 문제를 해결하는 것 — 은 Chi의 분류에서 가장 깊은 지식 변화를 산출합니다. 이것은 ICAP을 협력적 교수법의 정당화이자 AI에 대한 설계 제약으로 동시에 만듭니다. ([[spritz-ai-disciplinary-mediation-student-teams-2026|Spritz]]나 [[golrang-propact-pair-programming-2026|ProPACT]]가 그런 것처럼) 토론을 매개하는 AI는 *상호작용적* 참여를 유지하는 바로 그 점에서 가치 있습니다. 집단을 대신해 답하거나 인지적 갈등을 매끄럽게 덮는 AI는 협력을 단순한 *능동적* 또는 *수동적* 방식으로 격하시킬 수 있습니다. ICAP 기반 주석([[icap-cognitive-engagement-llm-agents|협력적 대화 참여의 확장된 ICAP 측정]] 참조)과 촉진 시점 연구는 모두 상호작용적 담론의 질을 관심 대상 결과로 다루며, 협력 학습을 [[student-engagement|학생 참여]]와 ICAP 위계에 뿌리내립니다.([[icap-cognitive-engagement-llm-agents|Do, 2026]])([[llm-facilitation-timing-online-discussions|Tsirmpas, 2026]])
+협력 학습은 [[icap-framework|ICAP 프레임워크]](Interactive–Constructive–Active–Passive)의 정상을 차지합니다. *상호작용적* 방식 — 대화를 통해 의미를 공동 구성하고, 입장을 방어하고, 함께 문제를 해결하는 것 — 은 Chi의 분류에서 가장 깊은 지식 변화를 산출합니다. 이것은 ICAP을 협력적 교수법의 정당화이자 AI에 대한 설계 제약으로 동시에 만듭니다. ([[spritz-ai-disciplinary-mediation-student-teams-2026|Spritz]]나 [[golrang-propact-pair-programming-2026|ProPACT]]가 그런 것처럼) 토론을 매개하는 AI는 *상호작용적* 참여를 유지하는 바로 그 점에서 가치 있습니다. 집단을 대신해 답하거나 인지적 갈등을 매끄럽게 덮는 AI는 협력을 단순한 *능동적* 또는 *수동적* 방식으로 격하시킬 수 있습니다. ICAP 기반 주석([[icap-cognitive-engagement-llm-agents|협력적 대화 참여의 확장된 ICAP 측정]] 참조)과 촉진 시점 연구는 모두 상호작용적 담론의 질을 관심 대상 결과로 다루며, 협력 학습을 [[student-engagement|학생 참여]]와 ICAP 위계에 뿌리내립니다.([[icap-cognitive-engagement-llm-agents|Do 외, 2026]])([[llm-facilitation-timing-online-discussions|Tsirmpas 외, 2026]])
 - **생성형 AI는 튜터 자리가 아니라 사회자 자리를 차지할 수 있습니다.** Chen et al. (2026)은 학부생 64명을 대상으로 16주 준실험을 수행했고, 두 조건 모두 AI 에이전트와 구조화된 플랫폼을 갖추었으며 오직 조절 비계만 달랐습니다. 적응형 SSRL 에이전트 대 정적 디지털 워크시트였습니다([[chen-genai-team-moderator-cscl-shared-regulation-2026|Chen et al., 2026]]). 적응형 집단은 참여의 평등은 높았지만 강도는 높지 않았는데, 이는 더 많은 발화가 아니라 재분배의 특징입니다.
+- **조절 개시가 전략적 적응을 앞지릅니다.** [[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts 외(2026)]]는 시뮬레이션된 메타인지 에이전트로 14개 예비 교사 집단이 에너지에 관한 60분 탐구를 하는 동안 촉구했습니다. 58개의 촉구에 걸쳐 집단은 55% 이후에 조절을 개시했지만 전략적으로 적응한 경우는 16%에 그쳤고, 공유된 관점의 부재에 관한 촉구는 가장 적게 수용되어 노골적인 방어를 불러일으켰습니다.
 - **상호작용적이라고 자동으로 더 깊은 것은 아닙니다.** 학부생 87명을 대상으로 한 8주 준실험에서, 생성형 AI 다중 에이전트 시스템과 함께 작업한 짝은 최고의 설계 프로젝트를 산출했습니다(같은 시스템의 개인 작업 86.45에 대해 M = 89.64). 비판적 사고 자각의 향상은 반대 방향이었습니다. 개인 작업에서 가장 컸고(M = 0.41), 또래 협력에서는 거의 평평했으며(M = 0.06), 짝 AI 조건에서는 약간 부정적이었습니다(M = -0.04)([[bjet-many-hands-make-light-work-2026|Chu, Dai와 Zhai (2026)]]). 구성은 사고의 양이 아니라 어떤 종류의 사고가 활성화되는지를 바꾸었습니다.
 
 ## 실천 지침
@@ -115,6 +120,8 @@ AI 지원 협력 작업에 대해 현재 이용 가능한 유일한 메타분석
 또래로서의 지위는 사회적으로 획득됩니다. 수학적 역량은 판단에 거의 들어가지 않았습니다. 일곱 명의 전문 연구자가 각각 약 20분 동안 Big Five에 기반한 페르소나를 지닌 적응형 LLM 에이전트와 이차방정식을 풀고, 이어 인터뷰에서 자신의 판단을 설명했습니다. 그들은 거의 전적으로 행동으로 에이전트를 평가했습니다. 판단하지 않는 공간을 만들고, 단정하기보다 잠정적으로 추론하고, 적절한 불완전성을 보이며, 학습자의 아이디어를 온전히 남겨 두었습니다. [[agentic-ai|에이전트]] 설계에서 이는 통상의 우선순위를 뒤집습니다. 권위자로 나서는 유능한 풀이자는 답이 아무리 좋아도 협력의 틀을 무너뜨립니다([[lin-ai-peer-collaborative-math-learning-2026|Lin et al., 2026]]).
 
 - 적응형 지원에 대한 직접적인 메타분석 추정치가 이제 존재합니다. 80편의 논문(2004–2023)에 보고된 83개의 실험 및 준실험 연구에 걸쳐, 협력 활동에 맞춘 지원은 g = .73, 95% CI [.56, .90]으로 모였으며, 개인 지식에서 가장 크고(g = .93) 정서에서 가장 작았습니다(g = .28)([[gao-adaptive-support-collaborative-learning-meta-2026|Gao et al., 2026]]).
+
+- **LLM에 부여된 역할은 산출물이 아니라 협력을 바꿉니다.** 예비 교사 210명을 대상으로 [[xu-llm-role-configurations-preservice-teachers-2026|Xu, Lu와 Yang (2026)]]은 지지적 역할이 AI 리터러시를 높이고 정신적 부하를 낮춘 반면, 도전적 역할은 더 높은 정신적 노력에서 통합 밀도를 거의 두 배로 높였다는 것을 발견했습니다.
 
 ## 흔한 오해
 

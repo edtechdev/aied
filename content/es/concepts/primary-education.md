@@ -1,16 +1,20 @@
 ---
 title: "Educación primaria"
 created: "2026-11-15T10:10:19-05:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 pedagogy: [scaffolding, game-based-learning, self-regulated-learning, social-emotional-learning]
 technology: [adaptive-learning, intelligent-tutoring, conversational-ai, generative-ai]
 level: [primary education, k 12]
 confidence: medium
 translation_of: concepts/primary-education
-source_updated: "2026-11-22T14:15:40-05:00"
+source_updated: "2026-11-29T08:30:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-15"
@@ -118,6 +122,7 @@ Un mapa sistemático de la investigación en ciencias de primaria llega al mismo
 - **Decida dónde viven los datos antes de elegir el modelo.** Un [[llm|modelo de lenguaje]] pequeño alojado en la escuela, de 1B a 13B parámetros, accesible solo en la red escolar con el tráfico saliente prohibido, cambia profundidad de razonamiento por privacidad arquitectónica. La prueba es si los líderes pueden explicar y controlar qué ocurre con los datos de los niños ([[zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026|Zulfiqar e Iqbal, 2026]]).
 
 - **Trate las habilidades, no el acceso, como la palanca de [[equity-in-ai-education|equidad]].** Entre 4,497 estudiantes de sexto grado en los Países Bajos, la alfabetización digital, y no la intensidad del uso de IA, medió el vínculo entre el origen y el [[learning-gains|rendimiento]] ([[ai-divide-ses-personality-primary-education-2026|Wang et al., 2026]]).
+- Ocho docentes de primaria de Corea del Sur con escasa formación en ciencias de la computación se reunieron quincenalmente durante seis meses y pasaron de seleccionar herramientas a construir sus propios generadores de cuestionarios, aplicaciones de recolección de datos y compañeros de conversación ([[noh-curators-creators-vibe-coding-cop-2026|Noh, 2026]]). Describieron la formación tecnológica puntual como algo a lo que no volvían después, y atribuyeron el cambio a pequeñas experiencias de éxito y a un espacio estable donde llevar el trabajo inacabado.
 
 ## Conexiones
 

@@ -1,7 +1,7 @@
 ---
 title: Alfabetizzazione sull'IA
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 type: concept
 foundations: [academic-integrity, ai-education, ai-literacy, educational-development]
 technology: [generative-ai, llm]
@@ -11,10 +11,14 @@ connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence, faculty-ai-com
 confidence: high
 connected_resources: [education-agent-skills, eduprompts, mglearn, onmicro-ai, playlab, pressing-prompts, student-guide-to-ai, vibes-diy, fpds-apps-and-resources, okstate-ai-oer-case-studies-doers-2026, luddy-ai-teaching-gallery]
 translation_of: concepts/ai-literacy
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -40,6 +44,7 @@ connected_articles: [age-tiered-ai-literacy-guidebooks-2026, ago-prompt-literacy
 connected_videos: [a-new-ai-literacy]
 connected_podcasts: [ai-literacy-output-versus-system, performance-illusion]
 ---
+
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
 
 > **L'alfabetizzazione sull'IA** — le conoscenze, le abilità e le disposizioni critiche necessarie per comprendere, valutare e usare efficacemente l'[[ai-technologies|IA]] nei contesti educativi. L'alfabetizzazione sull'IA abbraccia la comprensione fondativa di come funziona l'IA, la competenza pratica nell'uso degli strumenti di IA, la [[ai-ed-evaluation|valutazione critica]] degli output dell'IA e la consapevolezza etica delle implicazioni sociali dell'IA.
@@ -103,6 +108,8 @@ La verifica disciplinare alza ulteriormente l'asticella. [[vega-baudrit-genai-un
 **L'insieme delle dimensioni dipende da chi viene istruito.** [[feng-ai-literacy-psychological-dimensions-2026|Feng e Carolus (2026)]] hanno vagliato 2.642 record fino a 58 studi sull'istruzione scolastica e hanno trovato tre costrutti sotto un unico nome: sei dimensioni per gli insegnanti, otto per gli studenti e un insieme orientato alle decisioni per i dirigenti. Conoscenza e competenze sull'IA, etica e implicazioni sociali, competenza sull'IA generativa e una dimensione psicologica sono condivise da tutti e tre. La dimensione psicologica si divide in elementi cognitivi — ragionamento in 20 studi, [[metacognition|metacognizione]] in 8, prontezza cognitiva in 7 — e non cognitivi, con atteggiamenti in 16, [[self-efficacy|auto-efficacia]] in 9, motivazione in 9 e prontezza emotiva in 6.
 
 Una recente mediazione moderata dà a quell'affermazione sullo sviluppo un meccanismo. [[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan, Fang e Zou]] hanno sondato 421 studenti universitari e hanno trovato che l'alfabetizzazione al [[feedback|feedback]] portava il 71,98% dell'associazione tra uso della GenAI e pensiero critico autodichiarato, con il percorso diretto che diventava non significativo una volta inserito il mediatore. Il pensiero riflessivo moderava la struttura: con riflessione alta l'effetto passava quasi interamente attraverso l'[[feedback-literacy|alfabetizzazione al feedback]], mentre con riflessione bassa l'uso era direttamente associato al pensiero critico — il pattern che un resoconto basato solo sulle abilità interpreterebbe erroneamente come beneficio.
+
+La calibrazione ha un secondo oggetto: non solo quanto fidarsi di un output, ma che cosa autorizza l'assenza di evidenze. Un verdetto di novità — "non ho trovato lavori precedenti che sostengano questa argomentazione; sembra nuova" — impacchetta una ricerca, un confronto e un'inferenza da non-rilevamento, e i tre possono fallire in modo indipendente, quindi la stessa frase può essere ben calibrata sulla ricerca e mal calibrata sull'affermazione ([[bellingham-novelty-assessment-ai-literacy-2026|Bellingham & Alrofiai, 2026]]). La disciplina che ne deriva è la calibrazione dell'affermazione: cercare di più o affermare di meno, il che trasforma un'abilità di prompting in un giudizio su ciò che l'indagine dietro una risposta può sostenere.
 
 ## Come si sviluppa l'alfabetizzazione sull'IA
 

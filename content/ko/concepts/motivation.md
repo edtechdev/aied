@@ -1,7 +1,7 @@
 ---
 title: 동기
 created: "2026-08-10T17:38:45-04:00"
-updated: "2026-11-08T00:14:58-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [motivation, self-determination-theory, student-engagement]
@@ -10,10 +10,14 @@ connected_faqs: [ai-anxiety-wellbeing, asynchronous-online-courses-ai]
 audience: [learners]
 confidence: high
 translation_of: concepts/motivation
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -78,7 +82,7 @@ connected_articles: [mirpour-learning-value-self-efficacy-ai-scales-2026, high-s
 
 **노력의 역설과 조력의 악순환.** [[zohar-bloom-inzlicht-against-frictionless-ai-2026|Zohar, Bloom and Inzlicht (2026)]]는 동기가 AI에 단순히 도움받거나 방해받는다기보다 재분배된다고 논합니다. 인간은 일반적으로 가장 저항이 적은 길을 택하지만, 동시에 노력을 추구하기도 합니다 — 이것이 노력의 역설입니다 — 왜냐하면 노력은 행동이 중요하다는 신호이고, 과정에 제품이 아닌 과정에 붙은 보상이 분투하고 인내하려는 경향을 높이기 때문입니다. 두 가지 주장이 뒤따릅니다. 첫째, 노력–의미 관계는 역U자형이므로 동기 표적은 중간 정도의 마찰이며, 마찰 없는 AI의 위험은 그것을 너무 적은 쪽으로 넘어서는 데 있습니다. 둘째, 악순환입니다. AI가 한 영역의 노력을 대체할수록 거기서 노력의 동기적 이득이 침식되고, 그것이 사용자를 AI에 더 의존하게 만들고, 그것이 다시 동기를 더 침식합니다. 그들은 또한 발달 단계별로 보완과 대체를 구분합니다 — 초기 단계의 학습자는 인내심을 키우는 경험들을 우회할 위험이 있는 반면, 확립된 기술을 지닌 이들은 시간을 아끼기 위해 AI를 쓸 수 있습니다([[desirable-difficulties|바람직한 어려움]], [[self-efficacy|자기효능감]]).
 
-[[motivational-gain-trumping-cognitive-offloading-2026|Wang, Guo and Gong, 2026]]은 그 순환의 양쪽을 함께 저울질하여 거의 균형임을 발견합니다. AI 사용이 학생의 학습 동기를 높인 곳에서는 비판적 사고가 향상되었고, 그것이 사고의 대체물이 된 곳에서는 비판적 사고가 그만큼 떨어졌습니다. 따라서 동기적 이득은 의존이 상쇄할 수 있는 실제 이득이지, 과잉 의존에 대해 안심할 이유가 아닙니다.
+[[motivational-gain-trumping-cognitive-offloading-2026|Wang, Guo and Gong, 2026]]은 그 순환의 양쪽을 함께 저울질하여 거의 균형임을 발견합니다. AI 사용이 학생의 학습 동기를 높인 곳에서는 [[critical-thinking|비판적 사고]]가 향상되었고, 그것이 사고의 대체물이 된 곳에서는 비판적 사고가 그만큼 떨어졌습니다. 따라서 동기적 이득은 의존이 상쇄할 수 있는 실제 이득이지, 과잉 의존에 대해 안심할 이유가 아닙니다.
 
 **이 문헌은 동기를 동기에 관한 이론 없이 측정합니다.** 2003년부터 2025년까지의 156개 연구에 대한 [[meta-analysis-systematic-review|범위 고찰]]은 133개(85.3%)가 특정한 동기 이론의 안내를 받지 않았고, 가장 흔한 변수는 일반화된 학업 동기(n = 89)였으며, 88개 연구(56.4%)가 하나의 국가적 맥락에서 나왔음을 발견했습니다([[ai-student-motivation-scoping-review-2026|Li et al. (2026)]]).
 
@@ -87,6 +91,8 @@ connected_articles: [mirpour-learning-value-self-efficacy-ai-scales-2026, high-s
 **동기 조절은 이 문헌에서 가장 얇은 구성 개념입니다.** 39개 연구에 걸쳐 [[pan-generative-ai-student-motivation-sdt-review-2026|Pan, Abuhassna and Jiang (2026)]]는 자율적 동기를 측정한 연구가 2개, 확인된 조절과 통제된 동기를 각각 1개 측정한 반면, 기본 심리적 욕구를 측정한 연구는 17개, 참여를 측정한 연구는 10개임을 발견했습니다. 저자들은 그 간극을 이 검토의 핵심 문제라고 부릅니다. 조절은 학생이 왜 동기 부여되는지를 묻는 반면, 욕구 충족은 환경이 그들을 지지했는지만 묻기 때문입니다.
 
 ## 관련 개념과의 연결
+
+**동기와 행동 사이에 놓인 두 가지 믿음.** [[mindset|마인드셋]] 연구는 학생이 어려움을 전략에 관한 정보로 읽는지 자신에 관한 정보로 읽는지를 묻습니다. 여기서 AI 시대의 증거는 혼재하는데, 한 설문에서는 성장 마인드셋이 진로 위협을 완충했지만 다른 연구에서는 조절 효과가 전혀 없었습니다. [[theory-of-planned-behavior|계획행동이론]]은 동기 연구가 흔히 건너뛰는 단계를 더합니다. 학생은 결과를 바라고도 행동하지 않을 수 있는데, 의도가 또래의 기대와 그 행동이 가능하게 느껴지는지에 따라서도 달라지기 때문입니다.
 
 동기는 [[self-determination-theory|자기결정이론]]의 상위 구성 개념이며, 이 이론은 내재적 동기를 지탱하는 심리적 욕구(자율성, 유능감, 관계성)를 명시합니다. 동기는 동기 부여된 참여의 경험적 층위로서 [[student-experience|학생 경험]]와, 그것의 측정 가능한 차원으로서 [[student-engagement|학생 참여]]와, 그리고 동기를 형성하는 정서적 기제로서 [[affective-computing|정서 컴퓨팅]]과 연결됩니다. 동기는 또한 [[cognitive-offloading|Over-Reliance]](AI가 [[desirable-difficulties|productive struggle]]를 줄이는 것), [[self-regulated-learning|자기조절 학습]](동기 부여된 학습자는 자기 조절을 합니다), [[teacher-role|교수]](동기가 학생뿐 아니라 교육자에게도 적용됩니다)과 연결됩니다.
 

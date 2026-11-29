@@ -1,17 +1,21 @@
 ---
 title: Vertrauen
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, human-ai-collaboration]
 technology: [educational-robotics, intelligent-tutoring]
 ethics: [trust]
 confidence: high
 translation_of: concepts/trust
-source_updated: "2026-11-17T09:26:00-05:00"
+source_updated: "2026-11-24T10:45:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -50,6 +54,8 @@ Vertrauen ist ein messbarer Verlust, nicht nur ein Prinzip. In [[gillette-partne
 ## Vertrauen in KI-Systeme
 
 [[research-methods-aied|Forschung]] in dieser Wissensbasis untersucht, wann Lernende KI-erzeugter Orientierung angemessen vertrauen. [[ai-fallibility-warning-help-seeking|Warnungen über KIs Fehlbarkeit]] können Kalibrierung verbessern: eine einfache Transparenzintervention, die Studierenden sagte, ein KI-Tutor könne Fehler machen, erhöhte [[help-seeking|Hilfesuche]] in einem Mathematik-ITS, was nahelegt, dass ehrliche Grenzen angemessene Verlassenheit eher fördern als untergraben. [[calibrating-trustworthiness-llm-education-2026|Trustworthiness-Metriken mit Learning Engineers mitzuentwerfen]] zeigt, dass Vertrauen am besten auf beobachtbaren, vereinbarten Kriterien aufgebaut wird statt auf angenommener Fähigkeit. [[fouad-bentley-trust-utility-gap-physics-2026|Physik-]] und [[t2i-competence-paradox-2026|Bilderzeugungs]]studien legen eine anhaltende *Vertrauens-Nutzen-Lücke* offen — Nutzende müssen die scheinbare Kompetenz eines Werkzeugs gegen seine tatsächliche Verlässlichkeit bei einer Aufgabe abwägen. Unter den jüngsten Nutzenden fanden [[vahedian-children-attitudes-ai-chatbot-2026|Vahedian Movahed & Martin (2025)]], dass 52% der Kinder (Alter 6–14) einem alterstailorten Chatbot allgemein vertrauten und 35% ihm wie einer Lehrkraft oder einem Freund vertrauten, wobei etwa ein Drittel willens war, sich ihm anzuvertrauen; Kinder testeten seine Glaubwürdigkeit auch aktiv mit Fragen mit bekannter Antwort, und Vertrauen zeigte keine statistisch signifikanten Unterschiede nach Klassenstufe — was illustriert, wie sich frühes Vertrauen vor kritischer Bewertung bilden kann.
+
+**Relationales Vertrauen kann überholen, was ein System zurückgeben kann.** [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] argumentiert, dass simulierte Empathie, die für bedarfsgerechte Fürsorge gehalten wird, das gravierendste Chatbot-Risiko ist, weil Nutzende sich einer Schnittstelle offenbaren, die nicht erwidern kann. Interviews mit häufigen Nutzenden beschreiben eine Abruptheit, wenn Sicherheitssysteme eingreifen, einschließlich der Zurückweisung durch Guardrails in den Momenten, die am meisten zählten.
 
 Transparenz darüber, *was ein System ist* — nicht nur was es kann — formt ebenfalls Kalibrierung: der Amico-Begleitungs-Prototyp machte seine Identität und Grenzen explizit, und sein Italien-China-Pilot fand, dass Lernende es als begrenztes Unterstützungswerkzeug erkannten statt als autonomen Tutor oder relationalen Ersatz, was anthropomorphisches Übervertrauen vermied ([[ai-pedagogical-accompaniment-amico|Benedetti (2026)]]).
 

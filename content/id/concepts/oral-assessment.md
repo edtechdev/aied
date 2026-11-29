@@ -12,12 +12,16 @@ ethics: [trust]
 audience: [instructors, administrators]
 level: [higher ed]
 confidence: medium
-updated: "2026-11-08T13:51:25-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/oral-assessment"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -63,11 +67,15 @@ Format-format dalam korpus mencakup rentang otomasi dan sinkronisitas yang luas,
 
 **AI sebagai perancah logistik untuk penilaian lisan langsung yang dipantau manusia.** Susunan ketiga mempertahankan instruktur sebagai penguji dan memakai AI untuk membuat latihan berpasangan memungkinkan. Dalam [[onodipe-enhance-not-replace-ai-classroom-2026|mata kuliah statistika bisnis Onodipe dkk. (2025)]], penilaian lisan Zoom satu-per-satu langsung tidak dapat menjangkau setiap siswa dalam batas waktu, sehingga siswa bekerja dalam pasangan di ruang breakout dengan prompt ChatGPT terstruktur yang mencakup jenis pertanyaan yang akan diajukan ujian, sementara instruktur berputar antar ruang untuk menyelidiki penalaran. Makalah itu melaporkan logistik dan penurunan beban instruktur tetapi tidak ada perbandingan luaran, sehingga ia adalah desain yang perlu diuji, bukan bukti bahwa latihan dimediasi AI mempertahankan apa yang disertifikasi penilaian lisan. Minatnya adalah ia menargetkan kendala penjadwalan dan jam kontak yang disebut Fenton tanpa mengotomasi penyampaian maupun penskoran.
 
+Format latihan juga termasuk dalam inventaris ini: dalam AIView, 31 mahasiswa komputasi mencoba sesi wawancara teknis selama 30 menit dengan penguji multi-agen yang membacakan pertanyaannya dan mentranskripsikan jawaban mereka, lalu menilai upaya itu dengan rubrik. Di antara 14 orang yang memiliki pengalaman wawancara sebelumnya, kecemasan selama latihan lebih rendah daripada kecemasan wawancara yang mereka ingat (M = 2.26 vs M = 4.10, d = 1.98) sementara usaha mental tetap di 2.90, sehingga format itu menghilangkan ancaman alih-alih beban kerja ([[fernando-multi-agent-scaffolding-articulation-gap-2026|Fernando, 2026]]).
+
 **Bukti lisan sebagai pertahanan, bukan ujian.** [[tool-invariant-framework-agentic-ai|Kerangka penilaian invarian-alat]] memasangkan kuis di kelas tanpa AI dengan pertahanan lisan sepuluh menit atas karya berbantuan AI yang komentarnya dihapus, dinilai berdasarkan pemahaman kode, pemahaman metode, terminologi, interpretasi, dan verifikasi, dengan verifikasi wajib lulus terlepas dari totalnya. Desainnya diargumentasikan, bukan divalidasi; aritmetika makalah itu sendiri untuk lima belas siswa adalah dua setengah jam kontak per tugas dan sekitar dua puluh delapan jam kontak per semester melintasi sebelas tugas yang dipertahankan.
 
 **Penyelidikan sampel, bukan cakupan penuh.** Deng (2026) mengusulkan pemeriksaan undian acak dari karya siswa sendiri secara tatap muka, dengan empat syarat kredibilitas: lebih dari satu penyidik, sesi terekam dan dapat diaudit, jalur banding, dan konsultan yang bukan pemberi sertifikat ([[deng-certification-consultation-university-teaching-2026|Deng, 2026]]). Desain ini diargumentasikan alih-alih diuji, tetapi ia menemui dinding jam kontak dengan mengambil sampel alih-alih memeriksa semuanya.
 
 Format interaksi menentukan apa yang dapat disertifikasi oleh tugas berbicara yang dimediasi AI. Tugas dialog Tes Bahasa Inggris Duolingo, 713 di antaranya dalam uji coba, menuntut pemilihan jawaban alih-alih tuturan reaktif, yang menurut para peninjau membuat tuntutan kognitif tugas tidak selaras dengan konstruk yang diklaim diukur oleh tes tersebut ([[ai-second-language-listening-speaking-assessment-2025|Goh & Aryadoust (2025)]]).
+
+Biaya persiapan yang membuat viva jarang diadakan tidak tetap. Sebuah studi desain-sains menghasilkan sepuluh pertanyaan per siswa dari kiriman siswa itu sendiri, diurutkan menurut tingkat Bloom dan ditinjau dosen sebelum disampaikan, dengan basis 83 rekaman dan uji coba 15 siswa ([[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam dkk., 2026]]). Kelayakan adalah apa yang ditunjukkan uji coba itu: pertanyaan disunting dosen sebelum dipakai dan studi itu tidak melaporkan penilaian independen atas kualitasnya, sehingga biaya penyusunan turun sementara kualitas penilaian tetap belum diuji.
 
 ## Kecemasan, bias, dan siapa yang dirugikan oleh format
 

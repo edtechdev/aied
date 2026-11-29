@@ -1,7 +1,7 @@
 ---
 title: Online-Lehre und -Lernen
 created: "2026-08-20T04:20:00-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading, learning-design]
 pedagogy: [online-teaching-and-learning, pedagogy]
@@ -11,10 +11,14 @@ confidence: high
 connected_resources: [claw-ed, id-toolbox, liascript]
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/online-teaching-and-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -106,7 +110,7 @@ Wenn Aufsicht nicht praktikabel ist und ein Agent die Arbeit erledigen kann, ist
 
 **Eigentum statt Autorschaft adressieren.** [[coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene|Ebrahimzadeh, Shibani und Buckingham Shum]] argumentieren, dass gemischte mensch-KI-Autorschaft mehrere Formen der Validitätsevidenz untergräbt, und schlagen **Coauthorship-Integrität** als Validitätsevidenz eigenen Rechts vor: verletzt, wenn eine oder ein Studierender KI-generierte Inhalte einreicht, die sie oder er nicht versteht. Um Verständnis im Maßstab zu prüfen, berichten sie ein **AI Viva**, einen konversationellen Agenten, der eine hybride Viva-voce-Prüfung mit Verständnisfragen kontrollierbaren Typs und kontrollierbarer Komplexität durchführt, validiert von Bildungsexpertinnen und -experten sowie Assessment-Spezialistinnen und -Spezialisten. Für Online-Kurse ist das eine echt skalierbare Form der Verifikation, und sie produziert Evidenz über Verständnis statt darüber, wer im Raum war.
 
-**Die mündliche Prüfung online bewegen.** [[asynchronous-oral-assessment-2026|Pentland, Lowenthal und Krier (2026)]] liefern Prompts just in time und lassen Studierende kurze, zeitlich begrenzte Webcam-Antworten aufzeichnen, die sie nicht wiederholen können, benotet gegen eingebettete Rubriken mit automatisch generierten Transkripten. Über zwei Studien hinweg – einem Zwischen-Accounting-Piloten und einem Data-Analytics-Kurs – punkteten Studierende höher bei diesen Assessments als bei Multiple-Choice-Prüfungen in Präsenz (signifikant in der zweiten Studie, ein positiver Trend in der ersten), mit moderaten Kreuzformat-Korrelationen, die konvergente Validität stützen; Studierende berichteten, anders vorzubereiten und mehr aktive Lernstrategien zu nutzen. Das Format adressiert das Async-Problem direkt: das Denken wird live zu einem von der oder dem Studierenden gewählten Zeitpunkt vollzogen, zu administrativen Kosten, die nicht mit Kohortengröße skalieren.
+**Die mündliche Prüfung online bewegen.** [[asynchronous-oral-assessment-2026|Pentland, Lowenthal und Krier (2026)]] liefern Prompts just in time und lassen Studierende kurze, zeitlich begrenzte Webcam-Antworten aufzeichnen, die sie nicht wiederholen können, benotet gegen eingebettete [[rubrics|Rubriken]] mit automatisch generierten Transkripten. Über zwei Studien hinweg – einem Zwischen-Accounting-Piloten und einem Data-Analytics-Kurs – punkteten Studierende höher bei diesen Assessments als bei Multiple-Choice-Prüfungen in Präsenz (signifikant in der zweiten Studie, ein positiver Trend in der ersten), mit moderaten Kreuzformat-Korrelationen, die konvergente Validität stützen; Studierende berichteten, anders vorzubereiten und mehr aktive Lernstrategien zu nutzen. Das Format adressiert das Async-Problem direkt: das Denken wird live zu einem von der oder dem Studierenden gewählten Zeitpunkt vollzogen, zu administrativen Kosten, die nicht mit Kohortengröße skalieren.
 
 **Die Arbeit sequenzieren, damit das Schlussfolgern zuerst committet wird.** [[brcic-effortless-trap-productive-struggle-2026|Brcic und Frljic (2026)]] rahmen die Designfrage als **Platzierung** statt als Erlaubnis, und die kausale Evidenz, die sie zusammentragen, zeigt, dass das Ergebnis allein an der Platzierung kippt – derselbe ungesicherte Helfer, der Highschool-Studierende bei einer Prüfung ohne Hilfe etwa **17% schlechter** dastehen ließ, tat keinen Schaden, sobald er umgebaut wurde, Antworten zurückzuhalten, während ein gut konstruierter [[intelligent-tutoring|Tutor]] das Lernen etwa **verdoppelte**. Ihre Diagnose ist die, die man behalten sollte: *wenn das Hineinlassen von KI die Aufgabe mühelos anfühlen lässt, ist sie am falschen Platz.* Operativ ergibt das eine Sequenz, die ein Online-Kurs in die Aufgabe schreiben kann – denken, committen, KI nutzen, kritisieren, revidieren, erklären –, wobei der Commit-Schritt das ist, was den Rest bewertbar macht, weil ein von Null produziertes Artefakt keine Revisionsgeschichte hat, die man befragen könnte. Darunter sitzt ein Zustand, den diese Wissensbasis [[metacognitively-discordant-completion-genai-2026|metakognitiv diskordanten Abschluss]] nennt: korrekte, vollständige Arbeit, eingereicht von einer oder einem Studierenden, die oder der weiß, dass das Verständnis nie ankam, was in einem asynchronen Kurs nicht von Erfolg unterscheidbar ist, außer das Design verlangt etwas mehr.
 
@@ -132,6 +136,7 @@ Welche Kombination eine Lehrkraft auch wählt, eine Einschränkung sollte sie pr
 - **KI-resistente und beaufsichtigte/ohne Hilfe erbrachte Assessments gestalten.** Weil Online-Benotung oft assistierte von unabhängiger Arbeit nicht unterscheiden kann, geschlossen-buch-, beaufsichtigte oder prozessoffenbarende Assessments einschließen, um Missbrauch sichtbar zu machen und zu entmutigen ([[ai-misuse-learning-harm|KI-Missbrauch und Lernschaden]]).
 - **KI-Kompetenz explizit lehren.** Studierenden helfen, Vertrauensmuster zu erkennen und Vertrauen zu kalibrieren ([[ai-literacy|KI-Kompetenz]]); [[self-regulated-learning|Selbstregulation]] und [[metacognition|Metakognition]] aufbauen, um Auslagerung entgegenzuwirken.
 - **KI in die Lernumgebung einbetten, nicht als externen Aufsatz.** Zweckgebaute, kontextuell abgestimmte Assistenten, eingebettet in den Kurs (wie [[new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of|AIDA]]), übertreffen generische externe Chatbots und erhöhen Annahme.
+- **Relationale Präsenz bewahren, wenn automatisiert wird.** Ein Rahmenwerk für soziale Präsenzkompetenz in KI-vermittelter Lehre benennt drei sich verstärkende Risiken — Aufgabenautomatisierung, die Engagement verdrängt, verminderte Empathie und eine Drift zu effizienzgeleiteten Entscheidungen — und verwandelt sie in eine Schleife aus bewerten–identifizieren–anpassen–testen–verfeinern, um zu entscheiden, welche Aufgaben ein Werkzeug übernehmen darf ([[dyer-social-presence-literacy-ai-2026|Dyer et al., 2026]]).
 - **KI-Facilitation auf menschliche Vorsicht kalibrieren.** Bei der Nutzung von KI zur Moderation von Diskussionen Einstellungen bevorzugen, die sparsam intervenieren ([[llm-facilitation-timing-online-discussions|Tsirmpas et al.]]).
 - **Für Einschränkungen erwachsener Leben gestalten.** Für Erwachsene und Fernlernende mobilen Zugang, Offline-Fähigkeit und asynchrone Verfügbarkeit priorisieren ([[ai-adult-learning-guidelines-dis2026|AI-ALOE-Leitlinien]]).
 - **Komprimierte Formate brauchen Neugestaltung, nicht Kompression.** Sechswöchige asynchrone Graduiertenkurse für berufstätige Lehrkräfte sind eine institutionelle Randbedingung, die absichtsvolle Neugestaltung erfordert statt ein aus einem fünfzehnwöchigen Kurs komprimiertes Format, und KI-Dialog trägt Lehrpräsenz in die späten Stunden, die eine Lehrkraft nicht besetzen kann [[packard-thinking-partner-framework-adult-learners-2026|Packard et al. (2026)]].

@@ -1,7 +1,7 @@
 ---
 title: 자동화 에세이 채점
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-08T00:14:58-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, llm, prompt-engineering]
@@ -10,10 +10,14 @@ discipline: [writing education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/automated-essay-scoring
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T11:45:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -53,7 +57,7 @@ connected_resources: [moodle-qtype-aitext]
 
 - **설명은 추론 흔적으로.** [[xu-explainable-ai-essay-scoring-cot-2026|Xu et al. (2026)]]은 Qwen 모델을 미세조정하여 채점 전에 네 가지 IELTS 특성을 거쳐 추론하게 한 뒤, 시험관 선호에 PPO를 적용합니다. 평균 QWK는 0.5253(7B, CoT만)에서 0.5410(72B)으로 올랐고, 피드백 BLEU는 PPO와 CoT로 0.2371에서 0.2873으로 올랐습니다. 규모 자체는 거의 더하지 못했는데, 7B에서 72B로 가도 BLEU는 2.5%였습니다.
 
-- **채점 목표로서의 감사 가능성.** [[xin-auditable-automated-essay-scoring-2026|Xin (2026)]]은 피드백 층이 각 약한 특성에 에세이 증거를 붙이고 교사 검토 플래그를 노출하는 ASAP 파이프라인을 구축합니다. 매크로 QWK는 0.738로, 그 최고의 순수 채점기가 기록한 0.739와 비교되었고, 루브릭에 근거한 피드백은 Trait Recall@2 0.829와 유효 증거율 0.912에 도달한 반면 루브릭 전용 피드백은 아무것도 인용하지 않았습니다.
+- **채점 목표로서의 감사 가능성.** [[xin-auditable-automated-essay-scoring-2026|Xin (2026)]]은 피드백 층이 각 약한 특성에 에세이 증거를 붙이고 교사 검토 플래그를 노출하는 ASAP 파이프라인을 구축합니다. 매크로 QWK는 0.738로, 그 최고의 순수 채점기가 기록한 0.739와 비교되었고, [[rubrics|루브릭]]에 근거한 피드백은 Trait Recall@2 0.829와 유효 증거율 0.912에 도달한 반면 루브릭 전용 피드백은 아무것도 인용하지 않았습니다.
 
 - **차원 수준 특성 채점은 각 차원 뒤에 놓인 자료에 의해 제약된다.** [[automated-essay-scoring-critical-thinking-physics-2026|Firdausi et al. (2026)]]는 인도네시아 11학년 물리 에세이 106편(훈련 83편, 검사 23편, 세 명의 교사 평가자가 모든 차원에서 kappa 0.78–0.84로 합의)에 대해 Ennis의 FRISCO [[critical-thinking|비판적 사고]] 틀의 각 차원에 하나의 분류기를 훈련시켰습니다. 합의는 추론이 아니라 표현에 집중되었습니다. 이차 가중 카파는 Clarity에서 0.763, Situation에서 0.728에 달했으나 Focus는 0.374, Reason은 0.332, Inference는 0.227에 불과했습니다. 서열 신호는 관찰된 것이 아니라 제조되었습니다. 합성 수준 1 에세이(템플릿 생성, 원문 길이의 20–40%로의 축소, 키워드 제거)와 LLM 의역이 Focus를 0.028 기준선에서 +0.346 카파로 끌어올렸고, 한 구성은 0.652의 정확도에 거의 0이거나 음의 카파에 도달하여, 정확도가 서열적 AES에서 사용 가능한 선별 기준이 아님을 보였습니다.
 

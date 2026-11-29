@@ -1,17 +1,21 @@
 ---
 title: 문제 해결
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-11-08T00:14:58-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [cognitive-psychology, problem-solving]
 technology: [generative-ai]
 confidence: medium
 translation_of: concepts/problem-solving
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -27,7 +31,7 @@ connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, ai-as
 ## 생각해 볼 질문들
 
 - 여러분이 잘 해결한 진정으로 어려운 문제 하나를 떠올려 보십시오. 무엇이 그 분투를 생산적으로 만들었으며, 누군가가 단순히 답을 건네주었다면 무엇이 잃혔을까요?
-- 이 페이지는 '인지 부채'를 서술합니다. AI에 추론을 위임하는 것은 이해를 대가로 올바른 산출물을 만들어냅니다. 실제로 이해하지 못한 채 올바른 답을 얻은 적이 있습니까? 나중에 그것의 대가는 무엇이었습니까?
+- '인지 부채'는 그 문제에 이름을 붙입니다. AI에 추론을 위임하는 것은 이해를 대가로 올바른 산출물을 만들어냅니다. 실제로 이해하지 못한 채 올바른 답을 얻은 적이 있습니까? 나중에 그것의 대가는 무엇이었습니까?
 - AI 도구는 학생들이 여러 관점을 탐색하고 자신만의 문제를 생성하도록 돕지만, 동시에 '메타인지적 게으름'을 부추길 수도 있습니다. AI를 사고의 동반자로 삼는 것과 사고의 대체물로 삼는 것을 어떻게 구별하겠습니까?
 - 한 실험은 성찰적 피드백과 하이브리드 피드백이 지연되고 AI가 없는 전이에서 직접적 AI 피드백을 능가함을 발견했습니다. 왜 더 많은 일을 하게 만드는 피드백이 더 오래 지속되는 학습으로 이어질 수 있을까요?
 - [[teacher-role|teaching]] 학생들에게 (주어진 문제를 푸는 것만이 아니라) 자신의 문제를 *제기하는* 법을 가르치는 것이 전이와 자기 학습을 어떻게 떠받칩니까? 질문을 생성하는 것이 질문에 답하는 것보다 더 많이 가르쳐 준 때는 언제였습니까?
@@ -41,7 +45,7 @@ connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, ai-as
 
 ### AI 교육 연구 속의 문제 해결
 
-이 지식베이스의 글들은 구별되지만 수렴하는 렌즈들을 통해 문제 해결에 접근합니다. [[llm-critical-thinking-teamwork-review|A PRISMA systematic review]]는 LLM이 종종 불완전하거나 틀린 응답을 만들어 학생들이 정보를 질문하고, 검증하고, 개선하도록 촉구함을 발견합니다 — 모델의 불완전함을 [[critical-thinking|critical thinking]]과 정신적 독립성을 강화하는 검증과 교정의 순환으로 전환합니다. 문제를 주어진 것으로 대신하지 않고, 다른 작업은 *문제 제기*를 전면에 내세웁니다. [[genai-assisted-problem-posing-physics-2026|학생들이 자신만의 물리 문제를 생성하도록 훈련시키는 것]]은 [[transfer-of-learning|transfer]]와 자기 학습을 떠받치며, [[dai-chatbots-problem-posing-primary-2026|GenAI chatbots]]는 [[inquiry-based-learning|inquiry-based learning]]에서 초등 학생들의 문제 제기 질을 개선하고 인지 부하를 줄였습니다.
+문헌은 구별되지만 수렴하는 렌즈들을 통해 문제 해결에 접근합니다. [[llm-critical-thinking-teamwork-review|A PRISMA systematic review]]는 LLM이 종종 불완전하거나 틀린 응답을 만들어 학생들이 정보를 질문하고, 검증하고, 개선하도록 촉구함을 발견합니다 — 모델의 불완전함을 [[critical-thinking|critical thinking]]과 정신적 독립성을 강화하는 검증과 교정의 순환으로 전환합니다. 문제를 주어진 것으로 대신하지 않고, 다른 작업은 *문제 제기*를 전면에 내세웁니다. [[genai-assisted-problem-posing-physics-2026|학생들이 자신만의 물리 문제를 생성하도록 훈련시키는 것]]은 [[transfer-of-learning|transfer]]와 자기 학습을 떠받치며, [[dai-chatbots-problem-posing-primary-2026|GenAI chatbots]]는 [[inquiry-based-learning|inquiry-based learning]]에서 초등 학생들의 문제 제기 질을 개선하고 인지 부하를 줄였습니다.
 
 스캐폴딩과 평가도 마찬가지로 핵심적입니다. [[adaptive-ai-scaffold-collaborative-problem-solving-2026|Adaptive AI scaffolds]]는 개별 학생들의 과정 패턴을 시퀀스 마이닝하여 도출되며, 협력적 [[math-education|mathematics]] 문제 해결에서 과제 수행을 끌어올립니다 — 비록 최대의 스캐폴딩이 스크립팅 행동도 증가시켰습니다. 구조는 비계 안에 있어야 하며, 단지 존재하는 것만으로는 답 제공으로 무너집니다. 진단, 의도 선택, 제약된 응답 생성으로 구축된 규칙 기반 LLM 튜터는 40개의 실제 5학년 세션 가운데 36개(90%)에서 튜터와 학생을 의도된 발화 순서로 유지했고, 스포일러 방지 및 완성 전용 게이트가 조기 답 제공을 줄였습니다([[rule-integrated-llm-tutoring-primary-math-2026|Looi, Liu and Sun, 2026]]). 저자들의 가장 강한 설계 주장은 감산적입니다: 산술은 튜터의 역할 밖에 남아 학생에게 돌아갔고, 그것은 튜터가 40개 세션 중 4개에서 잘못된 산술을 산출한 뒤였습니다.
 
@@ -53,11 +57,11 @@ connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, ai-as
 
 ### 함의
 
-교육자들에게, 증거의 균형은 구조화되고 과정 지향적인 통합을 가리킵니다. [[prompt-engineering|prompt engineering]] 훈련은 학생들을 초점 없는 [[student-ai-interaction|AI interaction]]에서 생산적인 것으로 옮기며, 협력적 탐구 과제 안에 AI를 내장하는 것은 지속적인 [[learning-gains|gains]]을 산출하고, AI 오류를 의도적으로 자극으로 삼는 것은 한계를 학습 기회로 전환합니다. 설계자들에게, 효율성이 심층 학습과 같지 않다는 일관된 발견은 답하기보다 질문하고, 도전하고, 조력하는 AI를 논증합니다. 제도들에게, 책임 있는 통합은 [[generative-ai|GenAI]]를 명시적인 [[ai-literacy|AI literacy]] 훈련과 올바른 산출물보다 추론과 정당화에 보상하는 평가 루브릭과 짝짓는 것을 요구합니다. [[cognitive-psychology|인지 심리학]]에 기반한 작업 전반에 걸쳐 되돌아오는 주제는 문제 해결이 노력 들이는 참여를 통해 배워진다는 것 — 그리고 AI의 역할은 그 노력을 지키는 데 있어야지, 지우는 데 있어서는 안 된다는 것입니다.
+교육자들에게, 증거의 균형은 구조화되고 과정 지향적인 통합을 가리킵니다. [[prompt-engineering|prompt engineering]] 훈련은 학생들을 초점 없는 [[student-ai-interaction|AI interaction]]에서 생산적인 것으로 옮기며, 협력적 탐구 과제 안에 AI를 내장하는 것은 지속적인 [[learning-gains|gains]]을 산출하고, AI 오류를 의도적으로 자극으로 삼는 것은 한계를 학습 기회로 전환합니다. 설계자들에게, 효율성이 심층 학습과 같지 않다는 일관된 발견은 답하기보다 질문하고, 도전하고, 조력하는 AI를 논증합니다. 제도들에게, 책임 있는 통합은 [[generative-ai|GenAI]]를 명시적인 [[ai-literacy|AI literacy]] 훈련과 올바른 산출물보다 추론과 정당화에 보상하는 평가 [[rubrics|루브릭]]과 짝짓는 것을 요구합니다. [[cognitive-psychology|인지 심리학]]에 기반한 작업 전반에 걸쳐 되돌아오는 주제는 문제 해결이 노력 들이는 참여를 통해 배워진다는 것 — 그리고 AI의 역할은 그 노력을 지키는 데 있어야지, 지우는 데 있어서는 안 된다는 것입니다.
 
 ### 다른 개념들과의 연결
 
-문제 해결은 [[critical-thinking|critical thinking]]과 [[computational-thinking|computational thinking]]의 적용된 결과이며, [[problem-based-learning|problem-based learning]]과 [[inquiry-based-learning|inquiry-based learning]] 프레임워크를 통해 길러집니다. 그것은 인지적 요구를 유지하는 [[scaffolding|스캐폴딩]]에, [[cognitive-offloading|cognitive offloading]]을 피하기 위한 [[self-regulated-learning|self-regulation]]과 [[metacognition|metacognitive]] 감독에, 그리고 인간과 AI가 함께 일하는 [[collaborative-learning|collaborative]] 구조에 의존합니다. [[cognitive-psychology|Cognitive psychology]]와 [[transfer-of-learning|transfer of learning]] 문헌은 왜 학습자가 생성한 문제와 성찰적 피드백이 더 지속적인 [[learning-gains|problem-solving gains]]을 만들어내는지에 대한 이론적 기반을 제공합니다. 그러한 기술의 습득에서 풀이 된 예제 대비 연습의 균형은 그 자체로 내용 의존적입니다. [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger & Carvalho (2025)]]는 일반화 가능한 문제 해결 기술이 예제 통합 연습(풀이 된 예제와 문제를 번갈아 가며)을 통해 가장 잘 배워짐을 보입니다. 왜냐하면 풀이 된 예제는 올바른 규칙을 습득하고 일반화하는 데 필요한 귀납적 정보를 공급하는 반면, 순수한 연습은 일반적 절차가 아니라 허위로 상관된 특징들을 강화할 위험이 있기 때문입니다.
+문제 해결은 [[critical-thinking|critical thinking]]과 [[computational-thinking|computational thinking]]의 적용된 결과이며, [[problem-based-learning|problem-based learning]]과 [[inquiry-based-learning|inquiry-based learning]] 프레임워크를 통해 길러집니다. 그것은 인지적 요구를 유지하는 [[scaffolding|스캐폴딩]]에, [[cognitive-offloading|cognitive offloading]]을 피하기 위한 [[self-regulated-learning|self-regulation]]과 [[metacognition|metacognitive]] 감독에, 그리고 인간과 AI가 함께 일하는 [[collaborative-learning|collaborative]] 구조에 의존합니다. [[cognitive-psychology|Cognitive psychology]]와 [[transfer-of-learning|transfer of learning]] 문헌은 왜 학습자가 생성한 문제와 성찰적 피드백이 더 지속적인 [[learning-gains|problem-solving gains]]을 만들어내는지에 대한 이론적 기반을 제공합니다. 연습과 함께 섞을 [[worked-examples|풀이 예시]]의 수는 그 자체로 내용 의존적입니다. [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger & Carvalho (2025)]]는 일반화 가능한 문제 해결 기술이 예제 통합 연습을 통해 가장 잘 배워짐을 보입니다. 예제는 올바른 규칙을 일반화하는 데 필요한 귀납적 정보를 공급하기 때문입니다. 대신 순수한 연습은 일반적 절차가 아니라 허위로 상관된 특징들을 강화할 위험이 있습니다.
 
 ## LLM 에이전트로 협력적 문제 해결 모의하기
 

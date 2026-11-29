@@ -8,12 +8,16 @@ ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
 connected_faqs: [ai-disabled-neurodivergent-learners]
 level: [special education, k 12, higher ed]
 confidence: high
-updated: "2026-11-24T17:30:28-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/special-education"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-27T09:55:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -52,6 +56,8 @@ Pendidikan khusus adalah domain tempat kapasitas AI untuk personalisasi dan adap
 
 **AI untuk disleksia lintas deteksi, dukungan, dan pembelajaran personalisasi.** Sebuah [[meta-analysis-systematic-review|tinjauan sistematis]] interdisipliner 2026 (Dabaghi, D'Urso & Sciarrone, dipandu PRISMA, 2018–2024, n=72) memetakan bagaimana AI mendukung siswa disleksia dalam pendidikan, menemukan AI digunakan untuk deteksi, dukungan bantu, dan pembelajaran personalisasi — tetapi untaian ini berkembang paralel alih-alih terintegrasi, didorong peluang teknologi lebih dari teori pendidikan terkonsolidasi. Alat bantu pendidikan berbasis ML terbagi ke dalam lima area (aplikasi spesifik, keterlibatan, personalisasi, rekomendasi, dukungan generik) tetapi menekankan kinerja teknis dan akurasi klasifikasi, mengabaikan validitas ekologis dan penerapan praktis di kelas. Penelitian deteksi (EEG, pelacakan mata, model ML) memprioritaskan intervensi dini dan menunjukkan janji diagnostik, tetapi sering memerlukan peralatan khusus dan lingkungan terkontrol, membatasi skalabilitas dan aksesibilitas di sekolah pada umumnya. Tantangan terbuka mencakup validasi eksperimental yang terbatas, skalabilitas, kekhawatiran [[ethics|etika]]/privacy terkait data siswa yang sensitif, dukungan dan pelatihan guru yang terbatas, serta hambatan bahasa/budaya (sebagian besar penelitian menyasar populasi berbahasa Inggris).
 
+**Peta enam dekade bidang ini.** Analisis bibliometrik atas 977 publikasi terindeks Scopus dari 1964 hingga 2024 menemukan keluaran yang melaju tajam setelah 2010, terkonsentrasi di Amerika Serikat (12.4%) dan Tiongkok (9.0%), dengan klaster berorientasi teknologi lebih rapat daripada klaster yang berfokus pada pedagogi ([[nzeyimana-ai-special-education-bibliometric-2026|Nzeyimana dan Hussein, 2026]]).
+
 **Pengalihan kognitif bagi siswa dengan disabilitas belajar (SWLD).** [[seung-basham-cognitive-offloading-swld-2026|Seung & Basham (2026)]], tinjauan konseptual dalam serial khusus *Learning Disability Quarterly* tentang AI bagi siswa dengan LD, membingkai ulang penggunaan [[generative-ai|GenAI]] bagi SWLD melalui lensa [[cognitive-offloading|offloading kognitif]]. Mereka berargumen GenAI dapat menjadi **bantuan kompensatoris atau jalan pintas** tergantung bagaimana keputusan pengalihan berinteraksi dengan profil kognitif dan [[motivation|motivasional]] SWLD (tantangan fungsi eksekutif dan memori kerja, beban kognitif meningkat, tujuan kinerja menghindari usaha, efikasi diri akademik lebih rendah, dan ekspektasi berlebihan terhadap GenAI) serta desain instruksional. Untuk membaca dan menulis, GenAI dapat menjadi perancah akses (penyetaraan tingkat teks, peringkasan, keluaran [[multimodal|AI multimodal]], perencanaan, penyusunan draf, umpan balik revisi) sambil mempertahankan [[student-engagement|keterlibatan]] tingkat tinggi — tetapi pengalihan berlebihan berisiko melewati proses pemahaman, perencanaan, dan pemantauan yang sudah rapuh, menumbuhkan "kemalasan [[metacognition|metakognitif]]" dan memperburuk kesulitan literasi lintas domain. Makalah memposisikan **[[guardrails|pagar pengaman]] instruksional** sebagai faktor moderasi kunci dan merekomendasikan [[teacher-role|pengajaran]] pengalihan strategis, membangun [[ai-literacy|literasi AI]] untuk mengkalibrasi kepercayaan alat, menyusun pengalaman penguasaan untuk membangun [[self-efficacy|efikasi diri]], dan menyelaraskan tugas dan penilaian dengan tujuan IEP yang memprioritaskan pengembangan keterampilan, bukan substitusi. Ini memperluas cakupan pendidikan khusus ke dimensi keadilan pengalihan: alat yang sama yang menurunkan hambatan akses dapat, tanpa penjagaan, menggantikan latihan yang paling dibutuhkan SWLD.
 **Konten intervensi yang dihasilkan AI memerlukan kontrol sebelum generasi, bukan hanya tinjauan.** [[adapted-stories-social-story-intervention-2026|Enkhjargal et al. (2026)]] menemukan praktisi menilai alat Social Story rancangan bersama sangat mudah digunakan (SUS 86.8) namun menyebut gambarnya generik dan berorientasi Barat serta pelacak perilakunya tidak selaras pertimbangan klinis terkait tujuan — batasan yang akan mereka tetapkan sebelum generasi.
 
@@ -66,6 +72,8 @@ Pendidikan khusus adalah domain tempat kapasitas AI untuk personalisasi dan adap
 - **Gunakan AI untuk menutup (bukan melebarkan) kesenjangan kinerja.** [[adhd-video-segmentation-computing-education|Video tersegmentasi AI]] menghilangkan kesenjangan kinerja ADHD — terapkan AI adaptif di tempat bukti menunjukkan AI menyetarakan hasil, bukan sekadar mengotomatiskan.
 - **Pusatkan desain terwujud yang dipimpin penyandang disabilitas.** Penelitian [[embodied-string-learning-blindness-low-vision-musicians|musisi tunanetra/low vision]] menunjukkan strategi nonvisual yang dipimpin penyandang disabilitas mengungguli antarmuka visual bawaan — bangun dan adaptasikan AI dengan keahlian siswa disabilitas.
 - **Cegah peminggiran epistemik.** [[genai-minoritized-knowledges-disability|Perspektif kritis]] memperingatkan bahwa data pelatihan yang berpusat pada Barat dapat meminggirkan pengetahuan yang berpusat pada disabilitas — audit konten dan alat AI untuk keadilan epistemik bersama [[equity-in-ai-education|keadilan]].
+
+[[randolph-ai-special-education-replication-2026|Randolph et al. (2026)]] mengulang studi AI untuk tujuan IEP dan menemukan bahwa keunggulan rata-rata tidak bertahan dalam model dalam-partisipan, dengan kesepakatan yang buruk antara penilaian ChatGPT dan manusia, yang memperingatkan agar tujuan yang ditulis AI tidak diperlakukan setara dengan tujuan yang ditulis manusia.
 
 ## Miskonsepsi umum
 

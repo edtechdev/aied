@@ -1,7 +1,7 @@
 ---
 title: Kritische Pädagogik
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 foundations: [agency, ai-literacy, critical-thinking, reducing-ai-misuse]
 pedagogy: [critical-pedagogy]
@@ -9,10 +9,14 @@ ethics: [equity-in-ai-education, ethics]
 confidence: high
 connected_resources: [pressing-prompts]
 translation_of: concepts/critical-pedagogy
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-24T10:45:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -63,13 +67,15 @@ Kritische Pädagogik unterscheidet sich von [[critical-thinking|Kritischem Denke
 - **Design-Abhilfen allein genügen nicht.** Menschzentrierte Designansätze wie value-sensitive design sind unzureichend: sie lassen die systemischen Treiber – Arbeitsproduktivitäts-Rahmungen und ökonomische Anreize – unberührt, und [[agency|Handlungsfähigkeit]] kann Nullsumme sein, sodass dem Werkzeug übergebene Fähigkeit Fähigkeit ist, die die lernende Person nicht behält ([[emancipatory-ai-learner-flourishing-2026|Prieto & Dimitriadis (2026)]]).
 - **Menschenrechtsbildung als Testfall für KI-Governance als Formierung.** [[kasa-malksoo-ai-human-rights-education-2026|Kasa-Mälksoo (2026)]] arbeitet sich durch den *about, through, for*-Rahmen der Vereinten Nationen in einem rechtswissenschaftlichen Programm und lokalisiert die Schwierigkeit nicht in der Technologie, sondern in der Pädagogik: Studierende reichten polierte schriftliche Arbeiten und polierte Sitzungsdesigns ein, ohne das Engagement, das diese Artefakte belegen sollen, und das kritischste Denken erschien in Schreiben am Kursende statt im Dialog in der Sitzung. Ihre Schlussfolgerung verschiebt die Rolle der Lehrenden, statt sie zu verkleinern – [[governance|KI-Governance]] wird zu einer professionellen Verantwortung, zu deren Anfechtung Studierende ausgebildet werden, und das [[llm|Werkzeug]] wird geleitet statt verboten.
 
+- **Kritik als Werkkorpus.** Die obigen Fragen, auf KI selbst statt auf das Curriculum gerichtet, sind unter [[critiques-of-ai-in-education|Kritik an KI in der Bildung]] versammelt.
+
 ## Bewertung als Ort der Kritik
 
 Kritische Pädagogik gelangt über die Frage in die Bewertung, wessen Interessen eine Neugestaltung dient. [[assessment-redesign-critical-practice-2026|Laidlaw (2026)]] begründet das, indem sie die Theory of Practice Architectures mit kritischer Pädagogik verbindet, sodass eine Bewertungsreform drei Dinge zugleich bewegen muss: die kulturell-diskursive Sprache, die bestimmte Praktiken denkbar macht, die materiell-ökonomischen Arrangements von Werkzeugen und Ressourcen und die sozial-politische Verteilung von Macht. Die Warnung des Rahmenwerks ist konkret. Wenn Ressourcen durch bestehende Machtstrukturen fließen, ohne dass Gerechtigkeit ausdrücklich Beachtung findet, verstärkt eine gut gemeinte Neugestaltung die Ungleichheiten, die sie beheben sollte, was die Schnittstelle von Ressourcen und Macht sowohl zum größten Hebel als auch zum größten Risiko macht. Ihre vierphasige Matrix umfasst kritische Analyse, Interventionsdesign, gerechtigkeitsorientierte Umsetzung und Evaluation, und sie behandelt inkrementelle Veränderung und produktive Spannung als legitime Ergebnisse statt als Scheitern rascher Transformation.
 
 ## Die Rolle der Lehrenden
 
-Unter kritischer Pädagogik sind Lehrende keine neutralen Überträger von KI-Fähigkeiten, sondern kritische Gesprächspartnerinnen und Gesprächspartner und Facilitators, die Lernenden helfen, die Politik der KI zu befragen. Das verbindet sich mit den Konzepten [[teacher-role|Lehre]] und [[ai-literacy|KI-Kompetenz]] der Wissensbasis sowie mit dem weiteren Anliegen [[equity-in-ai-education|Gerechtigkeit]] und [[reducing-ai-misuse|Missbrauch reduzieren]]. Die Aufgabe der Lehrenden ist es, Räume zu kultivieren, in denen Gemeinschaften KI gemeinsam befragen, sich aneignen oder verweigern können – und Bildung einen Ort der Imagination und sozialen Transformation bleiben lassen.  [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss et al. (2026)]] fügen dieser Rolle eine praktische Bedingung hinzu: offene kritische KI-Kompetenz-Arbeit verlangt von Lehrenden nicht, als KI-Expertinnen und -Experten anzukommen, nur bereit zu sein, gemeinsam mit den Lernenden zu erkunden – eine gemeinsame Untersuchung von Lernenden und Lehrkraft eines konkreten Systems, elektronischer „hall passes" (nicht alle davon KI), legte [[misconceptions|Missverständnisse]] offen und arbeitete daran, während sie zugleich technisches Wissen vertiefte. [[miles-prompt-literacy-human-centered-genai-framework-2026|Miles, Haber-Curran und Arar (2026)]] geben dieser Rolle eine konstruktivistische, sorgende Form: sie behandeln [[prompt-engineering|Prompt-Kompetenz]] als rhetorischen, ethischen und reflexiven Prozess statt als technische Optimierungsfähigkeit, und die abschließende Phase des Rahmens lässt Studierende zusammen mit ihrer Lehrkraft eine persönliche KI-Nutzungsrichtlinie co-designen, sodass die Normen, die KI-Nutzung im Klassenraum regeln, von den Menschen verfasst werden, die sie regeln, statt ihnen erteilt zu werden. 
+Unter kritischer Pädagogik sind Lehrende keine neutralen Überträger von KI-Fähigkeiten, sondern kritische Gesprächspartnerinnen und Gesprächspartner und Facilitators, die Lernenden helfen, die Politik der KI zu befragen. Das verbindet sich mit den Konzepten [[teacher-role|Lehre]] und [[ai-literacy|KI-Kompetenz]] der Wissensbasis sowie mit dem weiteren Anliegen [[equity-in-ai-education|Gerechtigkeit]] und [[reducing-ai-misuse|Missbrauch reduzieren]]. Die Aufgabe der Lehrenden ist es, Räume zu kultivieren, in denen Gemeinschaften KI gemeinsam befragen, sich aneignen oder verweigern können – und Bildung einen Ort der Imagination und sozialen Transformation bleiben lassen.  [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss et al. (2026)]] fügen dieser Rolle eine praktische Bedingung hinzu: offene kritische KI-Kompetenz-Arbeit verlangt von Lehrenden nicht, als KI-Expertinnen und -Experten anzukommen, nur bereit zu sein, gemeinsam mit den Lernenden zu erkunden – eine gemeinsame Untersuchung von Lernenden und Lehrkraft eines konkreten Systems, elektronischer „hall passes" (nicht alle davon KI), legte [[misconceptions|Missverständnisse]] offen und arbeitete daran, während sie zugleich technisches Wissen vertiefte. [[miles-prompt-literacy-human-centered-genai-framework-2026|Miles, Haber-Curran und Arar (2026)]] geben dieser Rolle eine konstruktivistische, sorgende Form: sie behandeln [[prompt-engineering|Prompt-Kompetenz]] als rhetorischen, ethischen und reflexiven Prozess statt als technische Optimierungsfähigkeit, und die abschließende Phase des Rahmens lässt Studierende zusammen mit ihrer Lehrkraft eine persönliche KI-Nutzungsrichtlinie co-designen, sodass die Normen, die KI-Nutzung im Klassenraum regeln, von den Menschen verfasst werden, die sie regeln, statt ihnen erteilt zu werden.
 
 ## Verbreitete Fehlvorstellungen
 
@@ -78,6 +84,7 @@ Unter kritischer Pädagogik sind Lehrende keine neutralen Überträger von KI-F�
 - Zählen Sie Ihre kritischen Episoden. Wenn die Kennzahl von 26,19 % Ihre Praxis beschreibt, besteht das Ziel in einer Verlagerung der Nutzungsweise und nicht in einer geringeren Nutzung.
 - Machen Sie die Beschaffung zum Lerngegenstand: Fragen Sie gemeinsam mit den Lernenden, wessen Interessen ein ausgewähltes Tool dient und wer die Kosten seiner Fehler trägt.
 - Behandeln Sie AI Literacy als Befragung des Systems, nicht nur als Kompetenz im Umgang damit.
+- Verlegen Sie den Schaden in die Struktur, nicht in das Scheitern der Nutzenden. [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] liest simulierte Fürsorge als Design- und Anreizproblem, sodass Lernende Retention, Monetarisierung und Begleitmarken analysieren, statt sich selbst dafür zu verurteilen, dass sie sich auf eine responsive Maschine einlassen.
 - Machen Sie die Begründung zum bewertbaren Artefakt. In einer Lehreinheit, die den Workflow aus Entwurf, Überarbeitung und Reflexion von [[benali-genai-academic-writing-2026|Benali und Díaz García (2026)]] mit 96 Studierenden im Abschlussjahr in 24 Gruppen einsetzte, war AI auf zwei Abschnitte eines Forschungsexposés beschränkt, und jeder angenommene oder abgelehnte AI-Vorschlag musste schriftlich begründet werden. Die reflexiven Berichte der Studierenden beschreiben diese Verifikationsarbeit — nicht das Verfassen der Texte — als das, was die kritische Haltung hervorbrachte, weshalb die Dokumentation der Urteilsbildung das ist, was bewertet werden sollte.
 
 **Für Entwickler und Administratoren**

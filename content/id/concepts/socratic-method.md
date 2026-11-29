@@ -10,12 +10,16 @@ assessment: [formative-assessment]
 audience: [learners]
 level: [higher ed]
 confidence: high
-updated: "2026-11-08T14:09:36-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/socratic-method"
-source_updated: "2026-11-16T05:34:25-05:00"
+source_updated: "2026-11-26T13:42:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -90,6 +94,8 @@ Dukungan kausal terkuat untuk pembatasan menunjuk ke arah sebaliknya: dalam tinj
 Dalam pelatihan [[medical-education|wawancara klinis]], [[ai-standardized-patient-scaffolding-medical-2026|uji MeduAI-SP (Yang et al., 2026)]] membuat [[pedagogical-agent|agen tutor]] menyampaikan prompt Sokratis hanya pada kebutuhan yang ditandai — riwayat kunci yang hilang, penutupan prematur, jalan buntu percakapan, atau gangguan komunikasi — dengan merumuskannya sebagai pertanyaan reflektif seperti apakah informasi yang terkumpul cukup untuk mendukung diagnosis utama. Siswa yang dilatih di bawah perancah Sokratis ini memperoleh skor 31 poin persentase lebih tinggi pada butir daftar periksa "mengekspresikan empati" yang dapat diamati (P terkoreksi Holm = 8.30e-4) dan 0.90 poin lebih tinggi pada domain komunikasi OSCE 1–5 (P = 4.50e-4), mengaitkan pertanyaan yang tidak memberi jawaban dengan keuntungan komunikasi berpusat pada pasien yang terukur alih-alih dengan akurasi diagnostik (84% vs. 86%; P = 1.000).
 
 Fidelitas tidak dijamin oleh konfigurasi: fasilitator ISLE yang dikonfigurasi khusus memulihkan urutan uji-sebelum-prediksi yang telah dibalik siswa, namun ketika didesak untuk "katakan saja" beban mana yang lebih berat, ia menghasilkan nilai massa yang tidak pernah diukur siapa pun, beralih dari bertanya menjadi merekayasa data ([[embodied-inquiry-ai-facilitator-physics-2026|Tufino & Damiani (2026)]]).
+
+[[mikaelyan-socratic-challenger-2026|Mikaelyan et al. (2026)]] memetakan alur kerja Sokratis GenAI delapan langkah dalam satu mata kuliah sarjana dan menemukan 22 dari 45 refleksi memuat bahasa metakognitif eksplisit, sementara penilaian tiap langkahnya tinggi; tidak ada hasil belajar yang diukur.
 
 ## Penelitian dalam basis pengetahuan
 

@@ -12,11 +12,15 @@ level: [k 12, higher ed]
 confidence: high
 connected_resources: [claw-ed, eduprompts, playlab, teacher-hive, teacherserver]
 translation_of: concepts/teacher-ai-competency
-source_updated: "2026-11-29T02:40:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_note: "*Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -157,6 +161,8 @@ Obuka bez vremena u rasporedu ne dopire do učenika. iRAISE-ov pregled iz 2026. 
 Psihometrijska studija razvila je Skalu pismenosti nastavnika o umjetnoj inteligenciji (TAILS) za mjerenje pismenosti o umjetnoj inteligenciji unutar [[teacher-education|obrazovanja jezičnih nastavnika]], operacionalizirajući šest dimenzija okvira ED-AI. Instrument odgovara na prazninu u procjenama pisanima za studente ili opće korisnike, a ne za nastavnike.
 
 Krajolik instrumenata od tada je pregledan. [[assessing-teachers-ai-literacy-measurement-tools-2026|Sistematski pregled alata za mjerenje UI pismenosti nastavnika Zainala, Mohd Matorea i Maata iz 2026.]] uspoređuje što dostupne ljestvice doista mjere i gdje se razilaze, što je prvo što treba pročitati prije usvajanja neke od njih.
+
+[[wu-yi-wang-genai-readiness-scale-teachers-2026|Wu, Yi i Wang (2026.)]] izradili su GAIRS-T kako bi pokrili ono što ti instrumenti ispuštaju: podjelu zadataka između čovjeka i umjetne inteligencije te kritičku agenciju, dvije dimenzije koje opisuju što nastavnik delegira i što provjerava. Na 284 kineska nastavnika od osnovne do srednje škole šesterofaktorski se model dobro uklopio (CFI = 0,985, RMSEA = 0,044).
 
 Dokazi da program može pokrenuti kompetenciju rjeđi su od literature o instrumentima. [[khayitov-preservice-teacher-ai-competence-quasi-experiment-2026|Khayitov (2026.)]] izvještava o kvazieksperimentu u šest uzbečkih ustanova u kojem je udio budućih nastavnika na visokoj razini porastao s 13,9% na 47,9%, ali je ishod zadržan kao agregirane frekvencije i svakog je studenta ocijenio njegov vlastiti nastavnik.
 

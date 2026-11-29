@@ -1,7 +1,7 @@
 ---
 title: Búsqueda de ayuda
 created: "2026-09-28T20:10:39-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [help-seeking, metacognition, scaffolding, self-regulated-learning]
@@ -11,10 +11,14 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/help-seeking
-source_updated: "2026-11-19T09:58:08-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -67,6 +71,8 @@ La **perspectiva de las affordances** explica un mecanismo clave: cuando una int
 
 Dos indicadores simples e interpretables —las peticiones prematuras de pistas y la lectura superficial de las pistas— pueden calcularse a partir de los registros estándar de tutoría y se asocian de forma consistente con [[learning-gains|resultados de aprendizaje]] reducidos a lo largo de los semestres, incluso tras controlar el [[prior-knowledge|conocimiento previo]]. Esto los hace prácticos para los [[visualization|paneles]] de [[learning-analytics|analítica del aprendizaje]] y para la intervención en tiempo real, a diferencia de los complejos detectores de «juego del sistema» basados en aprendizaje automático.([[lak2026-hint-button-unproductive-use|An, 2026]])
 
+La búsqueda de ayuda también puede abrirse fuera del curso por completo. En [[lambert-genai-mental-health-support-students-2026|una encuesta con estudiantado de una universidad del Reino Unido]], el motivo más frecuente que dio el estudiantado para usar IA generativa fue pedir consejo cuando se sentía angustiado emocionalmente, por delante de obtener ideas sobre su [[well-being|bienestar]] y de usarla como terapeuta o coach personal: una forma de búsqueda de ayuda que el profesorado nunca ve y no puede andamiar. [[lambert-genai-mental-health-support-students-2026|Lambert y sus colegas (2026)]] leen el patrón como una búsqueda de ayuda informal, concentrada entre el estudiantado con menor bienestar y aquel con una discapacidad declarada. Eso convierte una cuestión de diseño en una de deber de cuidado: si una herramienta de propósito general es donde el estudiantado lleva por primera vez su malestar, la vía de derivación al apoyo humano tiene que ser visible desde dentro de esa interacción.
+
 ## Diseñar sistemas de IA que promuevan una búsqueda de ayuda productiva
 
 ### Andamiar cómo pide ayuda el estudiantado
@@ -90,8 +96,8 @@ Más que eliminar la ayuda, la investigación recomienda rediseñar cómo se ofr
 - **Disponibilidad retrasada de las pistas** — exigir un tiempo mínimo de implicación o intentos de solución antes de que las pistas (especialmente las finales) sean accesibles.([[lak2026-hint-button-unproductive-use|An, 2026]])
 - **Una escalera que se retira se sube menos cuanto más alto llega.** En CoMeT, un tutor que escalaba un peldaño por cada decisión sin respuesta y retrocedía cuando quien aprendía lo aprovechaba, solo 282 de 515 episodios de retirada codificados siguieron a una respuesta: la adopción fue del 37,0% tras la primera petición y del 21,8% tras la tercera ([[adaptive-scaffolding-contingency-comet-tutor-2026|Hou et al. (2026)]]). Retrasar la ayuda depende por tanto de que quien aprende siga respondiendo a la indicación, y el deterioro medido implica que los peldaños posteriores de un andamiaje llegan a pocos de los estudiantes que siguen bloqueados.
 - **Pasar de *si* a *cómo*** — la pregunta clave de diseño es cómo estructurar la entrega de pistas conforme a los principios del esfuerzo productivo, y no si se deben ofrecer pistas.([[lak2026-hint-button-unproductive-use|An, 2026]])
-- **Respaldo metaanalítico a la entrega controlada por el estudiantado.** Al agrupar 18 experimentos estadounidenses de K-12, los ejemplos resueltos (g = 0,324) y las pistas a demanda (g = 0,316) fueron significativos, mientras que las pistas justo a tiempo activadas automáticamente no lo fueron, aunque los autores advierten de que quien regula peor su aprendizaje puede aprovecharse de las funciones a demanda ([[leite-its-k12-meta-analysis-2025|Leite et al., 2025]]).
-- **La longitud del mensaje es la palanca que la investigación sobre la entrega de ayuda ha medido de verdad.** En un curso de programación en vivo, las pistas de LLM más largas predijeron una peor corrección en el siguiente envío, más intentos restantes y un reenvío más lento, por cada desviación estándar de 204,9 caracteres en 14.809 pares estudiante-ejercicio ([[mihaylova-llm-feedback-live-programming-course-2026|Mihaylova et al., 2026]]). La legibilidad apenas movió ningún resultado, así que pesó más el volumen que la dificultad.
+- **Respaldo [[meta-analysis-systematic-review|metaanalítico]] a la entrega controlada por el estudiantado.** Al agrupar 18 experimentos estadounidenses de [[k-12|K-12]], los ejemplos resueltos (g = 0,324) y las pistas a demanda (g = 0,316) fueron significativos, mientras que las pistas justo a tiempo activadas automáticamente no lo fueron, aunque los autores advierten de que quien regula peor su aprendizaje puede aprovecharse de las funciones a demanda ([[leite-its-k12-meta-analysis-2025|Leite et al., 2025]]).
+- **La longitud del mensaje es la palanca que la investigación sobre la entrega de ayuda ha medido de verdad.** En un curso de programación en vivo, las pistas de LLM más largas predijeron una peor corrección en el siguiente envío, más intentos restantes y un reenvío más lento, por cada desviación estándar de 204,9 caracteres en 14.809 pares estudiante-ejercicio ([[mihaylova-llm-feedback-live-programming-course-2026|Mihaylova et al., 2026]]). La [[reading-education|legibilidad]] apenas movió ningún resultado, así que pesó más el volumen que la dificultad.
 - **Las pistas previas sobre la misma parte del curso se asociaron con menos éxito en el paso integrador.** El estudiantado que recibió retroalimentación en pasos anteriores de un proyecto resolvió su paso final el 95,6% de las veces frente al 98,1% de quienes no la recibieron, un coeficiente de log-odds de −1,096 ([[mihaylova-llm-feedback-live-programming-course-2026|Mihaylova et al., 2026]]). Los autores no lo leen como un daño, porque quien busca pistas es verosímilmente quien tendría dificultades allí de todos modos, que es la pregunta sobre [[self-regulated-learning|monitorización]].
 
 ### El problema de la adopción en los tutores basados en LLM
@@ -107,7 +113,7 @@ La búsqueda de ayuda es parte integral del [[self-regulated-learning|aprendizaj
 
 La evidencia a escala poblacional complica el relato de la sustitución: entre 12.191 estudiantes de PISA 2025 en cuatro regiones chinas, un uso más frecuente de IA generativa para las tareas escolares se asoció con más búsqueda de ayuda académica (β = 0,169) y no con menos ([[wu-genai-scientific-literacy-china-2026|Wu et al. (2026)]]).
 
-Los registros sitúan la demanda en un horario y en un ítem. En un curso de Estática con 215 estudiantes, las consultas al asistente del libro de texto respaldado por ChatGPT se concentraban los domingos y los lunes y de nuevo entre la 1 y las 3 de la madrugada, las horas en que las tutorías estaban cerradas ([[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski, Barry y Dosse, 2026]]). Lo que pide el estudiantado sigue a la dificultad: los intentos con prompt en un curso de posgrado de lenguaje ensamblador tenían menos probabilidades de ser correctos (OR = 0,35), y el prompting metacognitivo se concentraba en los ítems de dificultad media, donde los intentos con prompt tenían 3,79 veces las probabilidades de éxito ([[huang-multi-agent-self-regulated-learning-cs-2026|Huang et al., 2026]]). La dificultad del ítem, más que el diseño de las pistas, decide si la ayuda llega a ser reflexiva.
+Los registros sitúan la demanda en un horario y en un ítem. En un curso de Estática con 215 estudiantes, las consultas al asistente del libro de texto respaldado por ChatGPT se concentraban los domingos y los lunes y de nuevo entre la 1 y las 3 de la madrugada, las horas en que las tutorías estaban cerradas ([[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski, Barry y Dosse, 2026]]). Lo que pide el estudiantado sigue a la dificultad: los intentos con prompt en un curso de [[graduate-education|posgrado]] de lenguaje ensamblador tenían menos probabilidades de ser correctos (OR = 0,35), y el prompting metacognitivo se concentraba en los ítems de dificultad media, donde los intentos con prompt tenían 3,79 veces las probabilidades de éxito ([[huang-multi-agent-self-regulated-learning-cs-2026|Huang et al., 2026]]). La [[item-response-theory|dificultad del ítem]], más que el diseño de las pistas, decide si la ayuda llega a ser reflexiva.
 
 ### La búsqueda de ayuda mediada por LLM como proceso de cuatro etapas
 
@@ -144,4 +150,6 @@ En la [[english-education|composición]] totalmente en línea, la disponibilidad
 
 La búsqueda de ayuda se estudia habitualmente como una decisión —un juicio sobre si preguntar merece el costo—. Un estudio PLS-SEM de 2026 con 392 estudiantes de ingeniería y docentes en Filipinas sugiere que, una vez que la [[generative-ai|IA generativa]] está integrada, la decisión ya está tomada en gran medida: **el hábito predijo el desplazamiento de la búsqueda de ayuda humana con β = 0,711**, mientras que la [[technology-acceptance-model|intención conductual]] la predijo con β = 0,039, una vía estadísticamente indistinguible de cero. La mitad de quienes usaban IA generativa en esa muestra (49,6%) declaró pedir ayuda a una persona con menos frecuencia, y solo el 15,8% nombró a una persona como primer recurso cuando se atascaba, frente al 30,4% que nombró una herramienta.
 
-De ahí se derivan dos implicaciones sobre cómo se andamia la búsqueda de ayuda. Primera, las intervenciones orientadas a las actitudes o a hacer más atractivo preguntar compiten con una rutina ya automática: necesitan apuntar a la rutina, no a la creencia. Segunda, el único constructo que *redujo* el desplazamiento fue la preocupación por la [[academic-integrity|integridad académica]] (β = −0,329), lo que sugiere que preservar la consulta humana es más plausible mediante puntos de control interpersonales obligatorios —revisión entre pares, defensa oral, ayuda supervisada en el laboratorio— que mediante mensajes. ([[habit-over-intention-genai-help-seeking-engineering-2026|Pao et al., 2026]])
+De ahí se derivan dos implicaciones sobre cómo se andamia la búsqueda de ayuda. Primera, las intervenciones orientadas a las actitudes o a hacer más atractivo preguntar compiten con una rutina ya automática: necesitan apuntar a la rutina, no a la creencia. Segunda, el único constructo que *redujo* el desplazamiento fue la preocupación por la [[academic-integrity|integridad académica]] (β = −0,329), lo que sugiere que preservar la consulta humana es más plausible mediante puntos de control interpersonales obligatorios —revisión entre pares, [[oral-assessment|defensa oral]], ayuda supervisada en el laboratorio— que mediante mensajes. ([[habit-over-intention-genai-help-seeking-engineering-2026|Pao et al., 2026]])
+
+Esa encuesta mide el hábito; las entrevistas pueden decir cómo se forma. [[traberg-help-becomes-habit-genai-reliance-2026|Traberg y sus colegas (2026)]] describen un bucle en 15 estudiantes noruegos: la fricción académica hace atractiva la herramienta, la asistencia útil repetida reduce la deliberación antes del siguiente uso y la práctica recurrente asistida por IA cambia cómo se siente trabajar en solitario. Sus temas de trazar límites y proteger el yo pensante muestran al estudiantado resistiendo el bucle por sí mismo, lo que sitúa la palanca práctica en la disponibilidad durante el trabajo difícil y no en la intención.

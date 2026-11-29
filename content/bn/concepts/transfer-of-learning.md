@@ -1,7 +1,7 @@
 ---
 title: "শিখনের স্থানান্তর"
 created: "2026-05-07T18:02:28-04:00"
-updated: "2026-11-25T08:11:25-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, metacognition, scaffolding, transfer-of-learning]
@@ -11,9 +11,13 @@ confidence: high
 connected_concepts: [pedagogical-patterns, metacognition, desirable-difficulties, cognitive-offloading, scaffolding, sociocultural-learning, intelligent-tutoring, k-12, self-regulated-learning, learning-theories, productive-failure]
 connected_articles: [yan-agentivism-learning-theory-ai-2026, layer-sensitive-cognitive-offloading-writing-2026, stanford-evidence-base-ai-k12-2026, educational-llm-alignment, cognitive-offloading-speedup-illusion, vibe-compiler-metacognition-genai-agency-2026, learnity-graphs-lifelong-learning-framework-2026, young-people-learning-generative-ai-rapid-review-2026, puech-pedagogical-steering-llm-productive-failure-2025, rachatasumrit-example-problem-ratio-2026, ai-particle-physics-education-redesign-2026, shi-genai-experiential-learning-management-education-2026, ai-speaking-practice-communicative-readiness-2026, aifred-desk-robotic-ai-guidance-2026, cognitive-washout-ai-skill-decay-2026]
 translation_of: concepts/transfer-of-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: tencent/hy4-flash:free
     role: translation
     date: "2026-11-25"
@@ -21,6 +25,7 @@ ai_assist:
 ---
 
 *ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।*
+
 > **শিখনের স্থানান্তর** — কোনো এক প্রসঙ্গে অর্জিত জ্ঞান বা দক্ষতা কতটা স্থায়ী হয় এবং অন্য প্রসঙ্গে প্রয়োগ হয় (যেমন, একটি এআই টুলের সাথে অনুশীলন) (যেমন, টুলটি ছাড়া স্বাধীনভাবে সম্পাদন)। [[ai-education|শিক্ষায় এআই]]-তে স্থানান্তর হলো কেন্দ্রীয় উন্মুক্ত প্রশ্ন: শিক্ষার্থীরা এআই টুল *সহ* যে কর্মক্ষমতা বৃদ্ধি দেখান, তা কি এমন স্থায়ী শিখনে রূপ নেয় যা তারা টুলগুলো *ছাড়া* প্রদর্শন করতে পারেন?
 
 ## বিবেচনার প্রশ্ন
@@ -72,6 +77,8 @@ ai_assist:
 **স্তর-সংবেদনশীল বহির্ভার ও স্থানান্তর।** [[layer-sensitive-cognitive-offloading-writing-2026|Chen (2026)]] সরাসরি Salomon, Perkins & Globerson-এর "প্রযুক্তির সহ প্রভাব বনাম প্রভাব" পার্থক্যকে [[generative-ai|জেনারেটিভ এআই]]-সহায়িত লেখায় পরীক্ষা করেছেন: আট সপ্তাহের আধা-পরীক্ষায় উন্মুক্ত এআই সহযোগিতা সাহায্য-সহ লেখার কর্মক্ষমতা সর্বোচ্চ করেছে, কিন্তু সাহায্য ছাড়া স্বাধীন নিকট-স্থানান্তর ফলাফল *সর্বনিম্ন* হয়েছে, অন্যদিকে সীমাবদ্ধ সাহায্য ও প্রতিফলন স্বাধীন দক্ষতা বজায় রেখেছে। গভীর বহির্ভার স্তর (যুক্তি, কাঠামো) পৃষ্ঠতলের স্তরের (ব্যাকরণ) চেয়ে খারাপ স্থানান্তরের ভবিষ্যদ্বাণী করেছে। এটি সরাসরি শ্রেণীকক্ষের প্রমাণ যে এআই-র *সহ*-সাহায্য কর্মক্ষমতা বৃদ্ধি *প্রভাব*-সাহায্যের স্বাধীন কর্মক্ষমতায় স্থানান্তরিত হয় না — এবং অধিক্ষেপের গভীরতা, শুধু এআই ব্যবহার কি না তা নয়, স্থানান্তরকে রূপ দেয়।
 
 [[physics-education|পদার্থবিজ্ঞান]] থেকে একটি পরিপূরক, যদিও বিভ্রান্তিকর, উদাহরণ এসেছে: Ruhr University Bochum-এ একটি প্রারম্ভিক পারমাণবিক ও কণা পদার্থবিজ্ঞান কোর্সের পুনর্নকশা ([[ai-particle-physics-education-redesign-2026|Mikhasenko et al., 2026]]) শিক্ষার্থীদের এআই-র সাহায্যে সহযোগিতামূলক, সম্পদ-বহুল গবেষণা সমস্যা সফলভাবে সম্পন্ন করিয়েছে, তবুও একই শিক্ষার্থীরা একটি প্রচলিত অসাহায্য লিখিত পরীক্ষায় গড়ে 20.6/80 পেয়েছেন, এবং বেশ কয়েকটি গুরুতর প্রচেষ্টা আদর্শ হিসাব সম্পন্ন করতে ব্যর্থ হয়েছে। লেখকরা একে এই প্রমাণ হিসেবে পড়েছেন যে সাহায্যকৃত কর্মক্ষমতা স্বয়ংক্রিয়ভাবে বিনা প্রম্পটের কর্মক্ষমতায় স্থানান্তরিত হয় না, এবং তাদের প্রতিকার হলো ইচ্ছাকৃত ডিজাইন: লিখিত পরীক্ষাকেই একমাত্র গ্রেড নির্ধারক করা, টিউটরিয়াল সমস্যা আগে প্রকাশ করা যাতে ক্লাসের সময় প্রস্তুত আলোচনায় রূপ নেয়, এবং অন্বেষণমূলক এআই-অনুমোদিত কাজের চারপাশে পূর্বশর্ত প্রস্তুতি, কাজ করা উদাহরণ ও দৃढ़ীকরণ যোগ করা।
+
+এর প্রতিবিম্ব হলো [[deskilling|দক্ষতা-ক্ষয়]] — যেখানে কোনো সক্ষমতা কখনোই গড়ে ওঠে না, বা ব্যবহারের অভাবে ক্ষয়ে যায়।
 
 ## শিখনের ইতিবাচক স্থানান্তর সমর্থনকারী শর্ত
 

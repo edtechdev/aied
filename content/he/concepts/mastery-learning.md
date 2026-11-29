@@ -7,11 +7,15 @@ assessment: [assessment]
 confidence: medium
 created: "2026-10-12T20:45:00-04:00"
 translation_of: concepts/mastery-learning
-source_updated: "2026-11-22T12:10:00-05:00"
-updated: "2026-11-23T14:15:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -43,6 +47,8 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, neural
 ## מבוא
 
 למידת-מיומנות מחזיקה שהישגים צריכים להישמר קבועים בעוד זמן ותמיכה משתנים: לומדים עובדים דרך יחידות-קטנות ומסודרות-היטב ומקבלים משוב-מתקן עד שהם עומדים בקריטריון-המיומנות, במקום להיות מועברים הלאה בלי קשר למה שהם למדו. המסגור-המחדש של Bloom הופך [[formative-assessment|הערכה עיצובית]] נפוץ והגדרה-מפורשת של מיומנות למרכזיים להוראה, וזוהי בדיוק השילוב הזה — אבחון, משוב, קצב-אדפטיבי — ש[[adaptive-learning|למידה מסתגלת]] ו[[intelligent-tutoring|חונך אינטליגנטי]] מאוטומטיות. AI מרחיבה אפוא את ההיתכנות של גישות-המיומנות ומחדדת את השאלה האם משוב-הנוצר מכויל מספיק היטב כדי להסמיך אותה.
+
+ביצוע ללא תמיכה בקריטריון הוא גם המבחן המעשי ל[[deskilling|אובדן מיומנות]].
 
 ## מוצאות והרעיון-המרכזי
 

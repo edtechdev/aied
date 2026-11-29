@@ -1,7 +1,7 @@
 ---
 title: 자동화 평가
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-08T00:06:30-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale]
 foundations: [teacher-role]
@@ -11,10 +11,14 @@ ethics: [bias-mitigation]
 audience: [instructors]
 confidence: high
 translation_of: concepts/automated-assessment
-source_updated: "2026-11-18T04:45:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: revision
     date: "2026-09-22"
@@ -26,6 +30,7 @@ ai_assist:
 connected_concepts: [explainable-ai, remote-proctoring, assessment-validity, formative-assessment, automated-essay-scoring, bias-mitigation, equity-in-ai-education, teacher-role, llm, higher-ed, ai-ed-evaluation, feedback, ai-feedback-quality, psychometrically-aware-ai, trust-calibration, trust, educational-measurement, item-response-theory, human-in-the-loop-ai, adaptive-learning, personalized-learning, summative-assessment]
 connected_articles: [stewart-tag-question-categorization-competency-2026, zhao-ai-supported-grading-rubric-refinement-2026, roy-premise-rubrics-llm-judges-2026, llm-structured-assessment-diagnostic-quality-2026, opraise-automated-marking-ai-assessment-2026, human-in-the-loop-ai-scoring-national-assessment-2026, llm-comparative-judgment-writing-screening-2026, usher-faraon-who-grades-best-2026, assessing-quality-ai-generated-exams-field-2025, automated-formative-assessments-a-level-sciences, cong-confidence-asag-2026, ai-scoring-language-bias-physics, llm-difficulty-calibration-programming-exams-2026, choi-anchor-aes-prompting-2025, cotal-formative-assessment-scoring-2026, automated-grading-linux-bash-examinations-large-language-models, confidence-aware-student-drawing-assessment, diagramir-educational-math-diagram-evaluation, shap-llm-rationales-teaching-quality-assessment, eeg-familiarity-automated-assessment-2026, harmogen-ai-assessment-rubric-generation, ai-assisted-instructor-supervised-grading-feedback, ai-grading-handwritten-physics-2026, auto-marking-short-answer-science-2026, pecuchova-automated-grading-open-ended-genai-2026, cvengros-grading-handwritten-chemistry-ai-2026, falahat-chatgpt-grading-pharmacy-exams-2026, olvet-genai-scoring-open-ended-medical-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, student-perspectives-ai-writing-grading-2026, tripartite-feedback-framework-ai-assessment-2026, humble-prompt-injection-ai-grading-red-team-2026, li-explainable-trustworthy-llm-teacher-assessment-2025, gpt4-handwritten-math-exam-grading-2026, llm-grade-bands-calibration-bias-2026, sophie-clinical-communication-ai-assessment-2026, automated-constructive-assessment-hdr-llm-2026, llm-feedback-focus-adaptivity-student-writing-2026, llm-graders-computer-science-exams-2026, llm-automated-coding-teacher-pck-2026, ai-marking-accuracy-gcse-physics-2026, llm-grading-assistants-public-health-2026, machine-human-marking-agreement-institutions-2026, wargaming-adjudication-ai-judged-grading-2026, porcaro-ai-grading-benchmark-2026, dino-ai-teacher-performance-learner-behavior-review-2026, baumartz-rubric-aes-llm-ensembles-2026, zammel-mllm-kinematics-graph-grading-2026]
 ---
+
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
 > **자동화 평가** — [[formative-assessment|형성적 퀴즈]]에서 고부담 시험에 이르기까지, 학생의 작업을 평가하는 데 AI를 쓰는 것입니다. 자동화 평가는 여러 양식 — 객관식, 단답, 에세이, 코드, 수행 기반 평가 — 에 걸치며, 직접적인 자동 채점에서 점수와 나란히 보정된 불확실성을 보고하는 신뢰도를 아는 시스템에까지 이릅니다.
@@ -48,7 +53,7 @@ connected_articles: [stewart-tag-question-categorization-competency-2026, zhao-a
 - **형성평가:** [[automated-formative-assessments-a-level-sciences|A-level 과학교육 자동화]]와 [[cotal-formative-assessment-scoring-2026|CoTAL]]은 [[summative-assessment|총괄]]보다는 형성적 사용에 초점을 맞춥니다.
 - **규모 있게 AI가 생성한 평가:** [[assessing-quality-ai-generated-exams-field-2025|AI가 생성한 시험의 질 평가]]는 반복적으로 다듬고 강좌에 맞춘 AI 생성 시험이 91개 대학 강좌에 걸쳐 전문가가 작성한 표준화 시험 문항과 견줄 만한 [[item-response-theory|IRT]] 측정 품질을 달성함을 보여 줍니다(난이도 β̄ = −0.45 대 0.35, 변별도 ᾱ = 1.3 대 1.2). 이는 자동화 평가가 채점에서 완전한 [[automated-question-generation|문항 생성]]으로 나아갈 수 있다는 증거입니다.
 - **수행 평가:** [[engagement-assessment-video|영상 참여 평가]]와 [[confidence-aware-student-drawing-assessment|그림 평가]]가 자동화를 텍스트 너머로 확장합니다.
-- **멀티모달 시험 자료와 루브릭:** [[multimodal-exam-obe-rubrics-2026|전문가가 설계한 성과 기반 교육 루브릭이 딸린 멀티모달 시험 답안 데이터셋]]은 다양한 응답 양식에 걸친 준거 수준 자동화 평가를 위한 벤치마크 자원을 제공하여, 멀티모달 학생 작업에 대한 [[benchmark|벤치마킹]]과 [[educational-measurement|측정]] 연구를 뒷받침합니다.
+- **멀티모달 시험 자료와 [[rubrics|루브릭]]:** [[multimodal-exam-obe-rubrics-2026|전문가가 설계한 성과 기반 교육 루브릭이 딸린 멀티모달 시험 답안 데이터셋]]은 다양한 응답 양식에 걸친 준거 수준 자동화 평가를 위한 벤치마크 자원을 제공하여, 멀티모달 학생 작업에 대한 [[benchmark|벤치마킹]]과 [[educational-measurement|측정]] 연구를 뒷받침합니다.
 - **신경생리학적 평가:** [[eeg-familiarity-automated-assessment-2026|Nanayakkara와 Halloluwa(2026)]]는 EEG 기반 친숙도 예측(얼굴 대 수학 방정식)에 ML/DL 모형을 벤치마킹하여, 지식 습득의 직접적이고 객관적인 측정으로 나아가는 한 걸음으로 삼습니다. 결정적으로 이들은 표준적인 층화 교차 검증이 시간적 누출을 통해 성능을 부풀린다는 것(최대 F1 0.9853)을 보여 주며, 시험 독립적 Group K-Fold 검증에서는 정점이 0.6038 F1로 떨어집니다. 이는 모든 자동화 평가 벤치마킹에 대한 교훈적인 [[research-methods-aied|방법론]]적 교훈입니다.
 
 ### 자동화 채점

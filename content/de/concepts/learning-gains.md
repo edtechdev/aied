@@ -1,7 +1,7 @@
 ---
 title: Lerngewinne
 created: "2026-08-09T16:52:03-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 assessment: [assessment]
 audience: [learners]
@@ -11,10 +11,14 @@ connected_faqs: [top-10-findings-ai-education-instructors, research-gaps-aied, d
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-gains
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-24T09:30:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -58,6 +62,8 @@ Zentrale Befunde aus der Wissensbasis:
 
 Ein zentrales Thema in der Lerngewinn-Forschung der Wissensbasis ist, dass **generative KI scheinbare Leistung aufblähen kann, ohne Lerngewinne zu erzeugen** — und dass die Wahl des Ergebnismaßes bestimmt, ob das sichtbar ist. [[generative-ai-reduced-study-time-math|Forschung]] und [[stromberg-generative-ai-learning-penalty-secondary-2026|Felddaten in großem Maßstab]] zeigen eine scharfe Divergenz: KI-Nutzung verbessert Werte bei KI-unterstützten Hausaufgaben, während sie Werte bei beaufsichtigten, buchfreien, unassistierten Maßen *senkt*. [[genai-performance-vs-learning|Leistung-versus-Lernen-Forschung]] und [[young-people-learning-generative-ai-rapid-review-2026|Rapid Reviews]] unterscheiden daher unmittelbare KI-unterstützte Leistung von dauerhaftem Lernen und behandeln unassistierte summative Maße (siehe [[summative-assessment|Summatives Assessment]]) als das verlässliche Signal echter Lerngewinne.
 
+Auch die Ausgangsbasis kann aufgebläht sein. Über 39 Physik-Pretest-Fragen stiegen die korrekten Antworten seit Herbst 2024 um bis zu 36% — im Durchschnitt rund 15% —, mit Rückgängen bei den Fragen, die das Werkzeug falsch beantwortete, sodass ein Prä-/Post-Vergleich einen Zuwachs verzeichnen kann, den der Unterricht nie erzeugt hat ([[smith-online-pretests-generative-ai-physics-2026|Smith et al., 2026]]). Der Pretest, der den Ausgangspunkt festlegt, braucht dieselben unassistierten Bedingungen wie der Posttest.
+
 ## Was die Wirksamkeitsforschung zeigt
 
 Über die [[rct|RCTs]], [[meta-analysis-systematic-review|Metaanalysen]] und Feldstudien der Wissensbasis hinweg entsteht ein konsistentes Bild von **Lernwirksamkeit** (welche KI-Interventionen tatsächlich Lerngewinne erzeugen, und wie groß):
@@ -99,6 +105,8 @@ Das Korpus der Wissensbasis — Metaanalysen, RCTs, Quasiexperimente und Feldstu
 - **KI kann [[teacher-role|Lehren]] und Leistung für manche schaden.** [[genai-can-harm-teaching-rct-2026|Eine lehrkräfteseitige GenAI-RCT]] fand, dass Studierende von Lehrkräften unter dem Median Boden verloren (−0,129 SD).
 - **Hinweismissbrauch korreliert mit weniger Lernen.** [[lak2026-hint-button-unproductive-use|Hinweis-Knopf-Forschung]] zeigt, dass mehr Hinweise, unproduktiv genutzt, mit weniger Lernen korrelieren.
 - **Meta-analytische Programmiergewinne sind illusorisch.** [[genai-meta-analysis-programming-learning|Die GenAI-und-Programmierung-Metaanalyse]] findet große Produktivitätsgewinne, aber keinen signifikanten Lerngewinn (g ≈ 0), und trennt so Aufgabeneffizienz von dauerhaftem Lernen.
+
+- **Ein präziser Nullbefund in einer großen [[adaptive-learning|adaptiven]] CAL-Studie.** Über 8.647 Studierende in 105 ländlichen chinesischen Grundschulen erzielte ein KI-gesteuertes adaptives Programm -0,037 SD gegenüber einer gematchten nicht-adaptiven Version, wobei das Intervall alles über etwa +0,01 SD ausschließt. Gegenüber gar keinem CAL lag die Schätzung bei -0,036 SD, und kein Terzil der Ausgangsleistung zeigte einen positiven Effekt; reguläres CAL erzeugte für Studierende im mittleren Terzil einen bescheidenen Zuwachs ([[ma-ai-cal-rct-rural-china-2026|Ma et al., 2026]]).
 
 **Bedingte und gemischte Effekte (Kontext bestimmt Richtung):**
 - **Design ist entscheidend.** Dieselbe Werkzeugklasse kann ein starker Gewinn oder ein Nettoschaden sein, je nach Konfiguration ([[generative-ai-guardrails-harm-learning|Bastani, 2025]], [[stanford-evidence-base-ai-k12-2026|Walker (2026)]]).

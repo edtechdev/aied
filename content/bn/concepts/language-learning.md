@@ -2,7 +2,7 @@
 connected_resources: [mglearn]
 title: "ভাষা শিক্ষণ"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-25T10:04:54-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -14,9 +14,13 @@ connected_faqs: [ai-support-reading-comprehension]
 connected_concepts: [eportfolio, writing-education, reading-education, ai-literacy, equity-in-ai-education, assessment-validity, bias-mitigation, inclusive-learning, special-education, intelligent-tutoring, generative-ai, student-experience, higher-ed, k-12, discipline-specific-aied, english-education, speech-and-voice-technologies]
 connected_articles: [chatbots-oral-proficiency-efl-systematic-review, student-ai-interaction-consecutive-interpreting-2026, wu-psychological-adaptation-ai-japanese-learning-2026, llm-agents-5e-esl-grammar-2026, gpt-item-generation-l2-listening-2026, bert-discourse-english-teaching-2026, ai-vs-human-assessment-efl-tpck-2026, governing-unseen-ai-literacy-language-teachers-2026, ai-guided-learning-audiovideo-2026, ai-interlocutor-l2-spoken-dialogue, robot-assisted-language-learning-meta-analysis-2026, self-referential-l2-writing-llm-assessment, ai-scoring-language-bias-physics, genai-linguistic-diversity-academic-writing, dyslexlens-dyslexic-learners-ai, tact-pedagogically-adaptive-esl-tutoring, ai-tools-arab-english-classrooms, structural-silence-underrepresented-language-ai-2026, instructor-designed-ai-tutors-foreign-language-sdt-2026, lukesova-clue-before-correction-2026, chatgpt-english-language-learning-malaysia, liu-emerging-tech-tefl-review-2026, wang-goal-setting-ai-engagement-2026, li-language-educators-genai-review-2026, asr-english-speaking-feedback-metacognition-2026, genai-writing-program-primary-l2-motivation-engagement, llmersion-local-first-language-learning-2026, ai-ethics-tensions-online-pedagogy-2026, ai-speaking-practice-communicative-readiness-2026, genai-social-annotation-epistemic-network-analysis-2026, acoustic-lexical-native-language-identification-learners-2026, xian-process-visualization-feedback-news-translation-2026, wordofa-genai-grammar-instruction-efl-2026, zhang-genai-l2-learning-meta-analysis-2026, wiboolyasarin-ai-chatbots-l2-literacy-2026, monteros-contreras-hybrid-feedback-efl-ecuador-2026]
 translation_of: concepts/language-learning
-source_updated: "2026-11-23T12:00:00-05:00"
+source_updated: "2026-11-26T12:50:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: tencent/hy4-flash:free
     role: translation
     date: "2026-11-25"
@@ -24,6 +28,7 @@ ai_assist:
 ---
 
 *ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।*
+
 > **ভাষা শিক্ষণ** — শিক্ষামূলক পরিবেশে দ্বিতীয় ভাষা (L2) অর্জন, লেখার বিকাশ এবং ভাষাগত বৈচিত্র্যকে এআই কীভাবে সমর্থন করে তা নিয়ে অধ্যয়ন। [[ai-education|শিক্ষায় এআই]] [[research-methods-aied|গবেষণা]] কথ্য সংলাপের জন্য এআই সংলাপক, L2 শিক্ষার্থীদের জন্য [[automated-essay-scoring|স্বয়ংক্রিয় লেখা মূল্যায়ন]], পাঠন সহায়তা এবং এআই স্কোরিং ব্যবস্থায় ভাষাগত পক্ষপাত নিয়ে উদ্বেগকে অন্তর্ভুক্ত করে।
 
 ## বিবেচনার প্রশ্ন
@@ -95,6 +100,8 @@ ai_assist:
 **অনুবাদ শিক্ষার্থীদের পৃষ্ঠতলের সংশোধন থেকে সরানো যায়।** একটি সংবাদ অনুবাদ কোর্সে [[xian-process-visualization-feedback-news-translation-2026|Xian et al. (2026)]] দেখেছেন সার্চ-ইঞ্জিন পরামর্শ সেশন সময়ের মধ্যক 15.6% থেকে 27.7%-এ বেড়েছে (p = 0.020, Holm-সংশোধিত) এবং জ্ঞান-ভিত্তিক অনুসন্ধান 7.2% থেকে 28.8%-এ (p = 0.010)। মেশিন অনুবাদ ব্যবহার 28.5% থেকে 5.1%-এ কমেছে কিন্তু তাৎপর্যপূর্ণ হয়নি (p = 0.338), এবং ইন্টারঅ্যাকটিভ এআই ব্যবহার মধ্যক শূন্যেই রয়েছে। প্রভাবকারী উপায় ছিল শিক্ষার্থীদের নিজেদের প্রক্রিয়া দেখানো, কোনো টুল নিষিদ্ধ করা নয়।
 
 Zhang, Aubrey, Wu এবং Chiu-র 48টি নিয়ন্ত্রিত গবেষণার (N = 5196) সংশ্লেষণ দেখায় যে জেনারেটিভ এআই-এর সুবিধা উপস্থিতির ওপর নয়, বিন্যাসের ওপর নির্ভর করে। প্রতিক্রিয়া ও মূল্যায়ন ব্যবহার সবচেয়ে বড় প্রভাব দিয়েছে (g = 1.15), যেখানে শিক্ষামূলক সংহতির ক্ষেত্রে g = 0.28; এবং শিক্ষার্থী-নির্দেশিত ধরণ (g = 0.92) স্বায়ত্তশাসিত ধরণকে (g = 0.34) অতিক্রম করেছে। পাঠনে কোনো উল্লেখযোগ্য প্রভাব ছিল না এবং কথনের শিরোনাম প্রভাব g = 1.48 তিনটি চরম বহির্ভূত মান বাদ দেওয়ার পর g = 0.65-এ নেমে এসেছে ([[zhang-genai-l2-learning-meta-analysis-2026|Zhang et al., 2026]])।
+
+লিখিত নির্ভুলতার ক্ষেত্রে, 41 জন A2 লেখকের সঙ্গে ছয় সপ্তাহ জুড়ে [[monteros-contreras-hybrid-feedback-efl-ecuador-2026|Monteros Campues and Contreras-Falcones (2026)]] দেখেন যে কেবল-শিক্ষকের প্রতিক্রিয়ার তুলনায় ChatGPT-সহ-শিক্ষকের প্রতিক্রিয়ায় কোনো শনাক্তযোগ্য সুবিধা নেই। উভয় দলই শিক্ষকের মধ্যস্থতা পেয়েছিল এবং ব্যবধানগুলো প্রশস্ত ছিল, তাই ফলাফলটি সমতুল্যতাও প্রতিষ্ঠা করে না, সুবিধার অনুপস্থিতিও নয়।
 
 একটি চ্যাটবট শিক্ষাগতভাবে মূল্যবান কিনা তা সামগ্রিকভাবে বিচার করা হয়। 533জন থাই প্রাক-পরিষেবা শিক্ষক, পরিষেবারত শিক্ষক ও বিশ্ববিদ্যালয় প্রভাষকের একটি মনোমিতিক মূল্যায়ন গেমিফাইড, উদ্দেশ্য-নির্মিত L2 পাঠন-ও-লেখন চ্যাটবটের জন্য 47-আইটেমের নকশা-বৈশিষ্ট্য পুল তৈরি করেছে, তারপর একটি অস্থায়ী 39 আইটেমে সংকুচিত করেছে ([[wiboolyasarin-ai-chatbots-l2-literacy-2026|Wiboolyasarin et al., 2026]])। একটি ব্যাখ্যাযোগ্য তিন-উপাদন কাঠামো — অভিযোজিত ও শ্রেণিকক্ষ-সংহত সমর্থন, গেমিফাইড প্রেরণা ও অগ্রগতি ট্র্যাকিং, এবং শিক্ষাগতভাবে সমৃদ্ধ, সাংস্কৃতিকভাবে প্রাসঙ্গিক বিষয়বস্তু — অত্যন্ত উচ্চ ফ্যাক্টর সম্পর্ক (0.883–0.926) এবং বৈষম্যমূলক বৈধতা পরীক্ষায় ব্যর্থতার সাথে সহাবস্থান করেছে। একটি বাইফ্যাক্টর মডেল সবচেয়ে ভালো মানানসই হয়েছে: শিক্ষাবিদরা শিক্ষামূলক নকশা গুণমানের একটি বিস্তৃত সাধারণ ধারণা ছোট ডোমেইন-নির্দিষ্ট উপাদনসহ রেট করেন, তাই তিনটি ডোমেইন নকশা অগ্রাধিকার সংগঠিত করে কিন্তু বৈধ উপমাপক নয়। এই উপকরণটি অস্থায়ী এবং মূল্যায়নমূলক ব্যবহারের আগে স্বাধীন বৈধতা প্রয়োজন।
 

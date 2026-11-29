@@ -1,7 +1,7 @@
 ---
 title: 自己報告尺度
 created: "2026-10-10T22:53:47-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [self-efficacy, student-engagement]
@@ -14,10 +14,14 @@ connected_faqs: [evaluating-ai-interventions-methods, does-ai-help-students-lear
 confidence: high
 methods: [quantitative-research, research-methods-aied, qualitative-research]
 translation_of: concepts/self-report-measures
-source_updated: "2026-11-16T09:58:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -50,7 +54,7 @@ connected_articles: [adaptive-pretesting-retention, ai-literacy-assessment-misal
 
 ## 自己報告が確立できることとできないこと
 
-自己報告は、態度、信念、意図、ツールに対する知覚、感情状態、自己判断による自信や難易度に適している。394件のGenAI高等教育研究を対象としたスコーピングレビューでは、調査尺度が最も多く報告された評価方法であり（269件、68.3%）、テスト/クイズ/ルーブリック（185件、47.0%）や成果物分析（167件、42.4%）を上回った（[[mapping-genai-higher-ed-scoping-review|Lin et al. (2026)]]）。自己報告は行動には適さず、学習をまったく測定できない。何かを学んだという本人の信念それ自体が知覚であり、知覚された学習は[[learning-gains|学習成果]]とは別の量である。
+自己報告は、態度、信念、意図、ツールに対する知覚、感情状態、自己判断による自信や難易度に適している。394件のGenAI高等教育研究を対象としたスコーピングレビューでは、調査尺度が最も多く報告された評価方法であり（269件、68.3%）、テスト/クイズ/[[rubrics|ルーブリック]]（185件、47.0%）や成果物分析（167件、42.4%）を上回った（[[mapping-genai-higher-ed-scoping-review|Lin et al. (2026)]]）。自己報告は行動には適さず、学習をまったく測定できない。何かを学んだという本人の信念それ自体が知覚であり、知覚された学習は[[learning-gains|学習成果]]とは別の量である。
 
 その帰結は、結果の節では似て見えるが強さが異なる、一群の主張です。
 
@@ -75,7 +79,7 @@ connected_articles: [adaptive-pretesting-retention, ai-literacy-assessment-misal
 
 行動の記録は、自己報告の尺度が分けられない学習者を分けることができます。[[cognitive-offloading-llm-synthesis-writing|Poquet ら(2026)]]は、小論文の著者性が 80% から 2% にわたるオフローディングのプロファイルの間で、自己報告された認知負荷に有意な差がないことを見出しました。しかし最も多くオフロードした者たちは、最も高い精神的な要求を報告していました。
 
-[[ai-literacy-assessment-misalignment|教師の AI リテラシーについて平行な自己報告尺度と客観的尺度を構築したある研究]]は、288 人の教師の標本において**自己報告因子と客観的因子の弱い一致（r = 0.07 から r = 0.24）**を見出しました。確認的因子分析は両方の尺度の構成概念妥当性を支持しながら、**自己報告因子と客観的因子の間の低い相関**を示しました。二つの道具は信頼に足るものでした。それらは単に異なるものを測定していたのです。288 人の教師の完全な標本において、客観的因子と自己報告因子の間の相関は r = 0.07 から r = 0.24 にわたり、[[latent-profile-analysis|潜在プロファイル分析]]は、客観的尺度では低く得点しながら自分を高く評定した 43 人の教師を、逆の様態を示した 59 人と対比して見出しました。
+[[ai-literacy-assessment-misalignment|教師の AI リテラシーについて平行な自己報告尺度と客観的尺度を構築したある研究]]は、288 人の教師の標本において**自己報告因子と客観的因子の弱い一致（r = 0.07 から r = 0.24）**を見出しました。確認的因子分析は両方の尺度の構成概念妥当性を支持しながら、**自己報告因子と客観的因子の間の低い相関**を示しました。二つの道具は信頼に足るものでした。それらは単に異なるものを測定していたのです。288 人の教師の完全な標本において、客観的因子と自己報告因子の間の相関は r = 0.07 から r = 0.24 にわたり、[[latent-profile-analysis|潜在プロファイル分析]]は、客観的尺度では低く得点しながら自分を高く評定した 43 人の教師を、逆の様態を示した 59 人と対比して見出しました。二つの項目がその隔たりを作り出しうる。[[martinez-genai-accessibility-minnesota-educators-2026|ミネソタ州の教育者を対象とした調査]]では、83.1% が生成 AI がアクセシビリティに利益をもたらすという記述に賛成した一方、その目的でそれを使っていると報告したのは 31.9% でした。第二の項目は選択式（select-all）であったため、選択しないことは「使っていない」と「その選択肢を見なかった」を混同します——教育者についての発見ではなく、項目の文言の産物です。
 
 [[jin-glat-genai-literacy-assessment|GLAT]]は反対の方向から同じ結論に到達します。83 人の学生を対象とした被験者内研究で、その 20 項目のパフォーマンスベースのテストは[[generative-ai|GenAI]]支援の学習課題におけるパフォーマンスを予測しましたが、**自己報告された ChatGPT リテラシーは予測しませんでした**。著者らの定式化は端的です。この領域の道具は圧倒的に自己報告調査に依拠しており、それは「知覚された力量を実際の力量の代わりに捉え、偏りと過大評価に陥りやすい」のです。
 
@@ -156,6 +160,8 @@ connected_articles: [adaptive-pretesting-retention, ai-literacy-assessment-misal
 - **それについて尋ねるのではなく、ルーブリックに対して行動を評定する。** [[adaptive-pretesting-retention|保持に関する研究]]は、練習の努力を相互作用の記録から導出された行動的な指標として扱い、明示的に内面的な[[motivation|動機づけ]]状態の尺度としては扱いません。
 - **三角測量する。** [[genai-over-reliance-learning-2026|混合手法デザイン]]と[[mixed-methods-research|混合研究法]]一般は、標本の大きさを、一つのデータ源を別のものに対して検証する能力と交換します。[[ai-vocational-education-training-review|職業教育の体系的レビュー]]は不均衡について示唆的であり、検討した量的研究のうち、2 件は自己報告のみに依拠し、5 件は客観的尺度のみを用いたことに留意しています。
 - **関心のある成果を測定する。** 主張が学習についてのものであるなら、[[learning-gains|学習の伸び]]は満足度から推論されるのではなく測定されなければなりません。
+
+- **自己報告を記録と照合する。** [[pinto-student-ownership-ai-agents-code-2026|Pinto et al. (2026)]]は、33 名のソフトウェア工学の学生に自分が何を書いたかを尋ね、その回答を自身のコミット履歴と比較しました。報告された著者性はコミットが宣言する内容と無関係であったため、学生自身の貢献についての説明をその代わりにすることはできませんでした。
 
 ## 自己報告の主張をどう読むか
 

@@ -1,7 +1,7 @@
 ---
 title: "Apprentissage collaboratif"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [collaborative-learning, scaffolding]
@@ -12,10 +12,14 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/collaborative-learning
 connected_resources: [nowcomment]
-source_updated: "2026-11-20T09:14:00-05:00"
+source_updated: "2026-11-24T08:15:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -104,6 +108,7 @@ Affiné par une modération sociale itérative menée par trois chercheurs form�
 
 L'apprentissage collaboratif occupe le sommet du [[icap-framework|cadre ICAP]] (Interactive–Constructive–Active–Passive) : le mode *interactif* — co-construire du sens par le dialogue, défendre une position, ou résoudre conjointement — produit le changement de connaissances le plus profond dans la taxonomie de Chi. Cela fait de l'ICAP à la fois une justification des pédagogies collaboratives et une contrainte de conception pour l'IA. Une IA qui médiatise la discussion (comme le font [[spritz-ai-disciplinary-mediation-student-teams-2026|Spritz]] ou [[golrang-propact-pair-programming-2026|ProPACT]]) est précieuse précisément lorsqu'elle soutient l'engagement *interactif* ; une IA qui répond à la place du groupe ou lisse le conflit cognitif peut faire descendre la collaboration à un simple mode *actif* ou *passif*. L'annotation fondée sur l'ICAP (voir la [[icap-cognitive-engagement-llm-agents|mesure ICAP étendue du dialogue collaboratif]]) et la recherche sur la synchronisation de la facilitation traitent toutes deux la qualité du discours interactif comme le résultat d'intérêt, ancrant l'apprentissage collaboratif dans l'[[student-engagement|engagement étudiant]] et la hiérarchie ICAP. ([[icap-cognitive-engagement-llm-agents|Do, 2026]])([[llm-facilitation-timing-online-discussions|Tsirmpas, 2026]])
 - **L'IA générative peut prendre le siège du modérateur plutôt que celui du tuteur.** Chen et coll. (2026) ont mené une quasi-expérience de 16 semaines auprès de 64 étudiants de premier cycle où les deux conditions disposaient d'un agent d'IA et d'une plateforme structurée, et seule l'étayage de régulation différait : un agent SSRL adaptatif contre des fiches numériques statiques ([[chen-genai-team-moderator-cscl-shared-regulation-2026|Chen et coll., 2026]]). Le groupe adaptatif montrait une plus grande égalité de participation mais pas une intensité plus grande, la signature d'une redistribution plutôt que d'un surcroît de parole.
+- **L'amorçage de la régulation dépasse l'adaptation stratégique.** [[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts et coll. (2026)]] ont utilisé un agent métacognitif simulé pour solliciter 14 groupes d'enseignants en formation initiale pendant une enquête de 60 minutes sur l'énergie ; sur 58 sollicitations, les groupes amorçaient une régulation après 55% mais ne s'adaptaient stratégiquement que dans 16% des cas, et les sollicitations portant sur l'absence de perspective partagée étaient les moins acceptées, suscitant une défensive ouverte.
 - **Interactif n'est pas automatiquement plus profond.** Dans une quasi-expérience de huit semaines auprès de 87 étudiants de premier cycle, les dyades travaillant avec un système multi-agents d'IA générative ont produit les meilleurs projets de conception (M = 89.64 contre 86.45 pour le travail individuel sur le même système). Les gains de conscience de la pensée critique allaient en sens inverse : les plus forts en solo (M = 0.41), quasi nuls en collaboration entre pairs (M = 0.06) et légèrement négatifs pour la condition d'IA appariée (M = -0.04) ([[bjet-many-hands-make-light-work-2026|Chu, Dai et Zhai (2026)]]). La configuration changeait le type de pensée activé plutôt que sa quantité.
 
 ## Practical guidance

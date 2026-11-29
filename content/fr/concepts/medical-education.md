@@ -1,7 +1,7 @@
 ---
 title: "Formation aux professions médicales et de santé"
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [teacher-role]
 technology: [adaptive-learning, simulation]
@@ -11,10 +11,14 @@ audience: [learners, instructors]
 level: [higher ed]
 confidence: high
 translation_of: concepts/medical-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-24T13:05:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -86,10 +90,16 @@ La formation aux professions de santé est un domaine à fort enjeu et fondé su
 
 [[wang-safety-gap-productive-struggle-2026|Wang et Shan (2026)]] nomment l'« écart de sécurité » (safety gap) qui en résulte — la divergence entre la performance assistée par l'IA d'un étudiant et sa capacité non assistée à la vérifier — et préconisent de retenir les solutions, une friction cognitive constructive, et des architectures d'IA [[socratic-method|socratiques]] ou adverses pour la formation clinique à fort enjeu.
 
+- **L'adoption suit davantage le niveau de revenu que la disponibilité des outils.** [[ma-ai-medical-education-lmic-2026|Ma et al. (2026)]] ont passé au crible 8 136 enregistrements pour retenir 33 études sur l'IA dans la formation médicale dans les pays à revenu faible et intermédiaire, de mars 2015 à mars 2025. Quatre études incluses seulement provenaient de pays à faible revenu, contre quinze de pays à revenu intermédiaire de la tranche inférieure et quatorze de la tranche supérieure, la Chine et l'Inde dominant. Les applications suivaient les ressources : des outils conversationnels accessibles comme Snapchat AI pour les devoirs et la préparation d'examens dans les contextes à faible revenu, l'[[generative-ai|IA générative]] d'usage général pour l'analyse de scénarios de cas et la génération d'items dans les contextes à revenu intermédiaire, et des systèmes spécialisés dans les contextes mieux dotés.
+
 - **Ce que les programmes enseignent sur la provenance des données.** [[giancotti-data-provenance-health-ai-curricula-2026|Giancotti et coll. (2026)]] ont codé les programmes publiquement annoncés de 36 programmes américains d'IA en santé et ont constaté que l'éthique était couverte dans 29 (80.6%) mais la provenance des données, au niveau structurel ou des limites des jeux de données, dans seulement 8 (22.2%), aucun programme n'abordant le coût environnemental du calcul et aucun des sept masters n'atteignant le seuil de provenance. Sur 92 enseignants nommés, 76.1% venaient de disciplines informatiques et 3.3% des sciences sociales ou humaines. La lacune a des conséquences cliniques : les défaillances de déploiement par lesquelles l'article s'ouvre ont été introduites en amont, dans la manière dont les données d'entraînement ont été générées ou étiquetées, ce qui est une compétence enseignable que le programme ne semble pas porter.
 - **L'usage a devancé l'instruction.** Parmi 310 étudiants en sciences de la santé, 90% avaient utilisé ChatGPT tandis que 82.6% n'avaient reçu aucune instruction formelle en IA ; la fréquence d'usage allait de pair avec une meilleure GPA, et 61% déclaraient des préoccupations [[ethics|éthiques]] ([[alshahrani-health-sciences-ai-use-2026|Alshahrani et coll., 2026]]).
 
+- **La littérature sur la créativité dans les professions de santé n'est majoritairement pas expérimentale.** Une revue de cadrage PRISMA-ScR a cartographié les LLM dans la créativité et la génération de connaissances spécifiquement dans la recherche et la formation médicales et de santé, en interrogeant PubMed, Google Scholar et Dimensions le 7 mai 2025 et en recensant **99** enregistrements ([[koirala-llm-creativity-knowledge-scoping-2026|Koirala et al. (2026)]]). La répartition des devis est de 38 revues, 20 enquêtes, 18 articles conceptuels, 16 études expérimentales et 7 articles théoriques, si bien que 63 des 99 sont non expérimentales ; l'éligibilité exigeait une application médicale ou de santé, ce qui en fait une carte disciplinaire plutôt qu'une carte de l'éducation générale.
+
 Les données probantes d'Afrique subsaharienne rendent cet écart concret sous contrainte matérielle. En interrogeant 417 étudiants de premier cycle répartis sur six programmes de santé connexes d'une université publique ghanéenne, [[ago-prompt-literacy-allied-health-2026|Ago et al. (2026)]] ont constaté que 76,3 % (n = 318) n'avaient reçu aucun enseignement préalable sur un usage responsable de l'IA, et que les étudiants nommaient les abonnements payants et la connectivité Internet parmi les contraintes pesant sur leur usage. Ce qu'ils demandaient, c'était un curriculum plutôt qu'une interdiction : la littératie en IA et le renforcement des capacités recueillaient 185 codes, plus des trois quarts des stratégies de soutien suggérées.
+
+- **La préparation des infirmiers n'est pas un résultat en soins infirmiers.** Dans le thème de la créativité en formation de cette revue (**23** enregistrements), la distinction interne la plus nette sépare ce qu'un système d'IA peut produire de ce que les apprenants savent faire ensuite sans aide. Les entrées de [[nursing-education|formation en soins infirmiers]] que les auteurs isolent mesurent des associations entre construits — sentiment d'efficacité personnelle en compétence IA, attitudes, état d'esprit d'innovation — qui n'évaluent pas l'effet de l'usage d'un LLM ([[koirala-llm-creativity-knowledge-scoping-2026|Koirala et al. (2026)]]). Lu aux côtés de l'écart de données probantes propre à la discipline, le test pratique reste le même : une performance assistée doit survivre à une tâche non assistée avant de compter comme apprentissage.
 
 ## Implications pour les éducateurs des professions de santé
 

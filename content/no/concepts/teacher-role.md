@@ -10,11 +10,15 @@ audience: [instructors, faculty developers, learners]
 level: [k 12, higher ed]
 confidence: high
 translation_of: "concepts/teacher-role"
-source_updated: "2026-11-25T07:20:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 translation_note: "*Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -111,6 +115,8 @@ Nyere arbeid utvider orkestreringsmetaforen til rikere rollekonseptualiseringer:
 Disse rollene knytter lærerarbeid til [[distributed-cognition]], [[situated-learning]], [[embodied-learning]] og [[critical-pedagogy]], og rammer inn læreren som designer og etisk veileder for AI-[[sociocultural-learning|formidlet læring]] snarere enn bare en bruker.
 
 - **AI-støttede beslutninger klynger seg der atferdsdata er tilgjengelige.** [[ai-supported-lecturer-decision-making-2026|Köroğlu et al. (2026)]] gjennomgikk 27 empiriske studier (2016-2025) og identifiserte åtte typer foreleserbeslutninger, og fant at AI-støtte var konsentrert om undervisnings-, [[feedback]]- og [[assessment]]-beslutninger, mens læreplans-, læringsmiljø-, emosjonelle, etiske og administrative beslutninger sjelden ble støttet. [[learning-analytics]]-dashbord var det vanligste systemet, og behandlet tekst- og loggdata til atferdsindikatorer for prestasjon og engasjement; [[multimodal]] og interaksjonsbaserte data, agentiske systemer og kognitive, metakognitive, [[motivation|motivasjonsmessige]] og affektive utfall var alle forholdsvis sjeldne i korpuset som ble gjennomgått. Den praktiske lesningen for undervisere er at beslutningsrommet et AI-verktøy åpner, er avgrenset av dataene det viser, så verktøyvalg er også et valg av hvilke undervisningsbeslutninger som får ressurser.
+
+Erstatning avvises av hver gruppe som blir spurt, og det som oppfattes som delegerbart, er smalt. På tvers av 20 deltakere hentet fra undervisere, studenter og utdanningsutviklere ble teknologien rammet inn som assistanse snarere enn substitusjon: den eneste delen av rollen deltakerne ville overlate, er informasjonsformidling, mens dømmekraft, diagnose og ansvarlighet ble beskrevet som utvidet snarere enn innskrenket ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). Spenningen i den fremstillingen er intern: de samme deltakerne beskrev rollen som voksende og vanskeligere å avgrense, noe som passer verken med erstatningsfortellingen eller med en enkel forsterkningsfortelling.
 
 ## Hvordan undervisere bør tilpasse undervisningspraksisen sin til AI
 

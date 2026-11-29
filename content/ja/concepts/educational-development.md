@@ -2,7 +2,7 @@
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 title: 教育開発
 created: "2026-10-10T22:31:17-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 connected_faqs: [ai-save-instructor-time, faculty-ai-competencies, faculty-development-ai]
 type: concept
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role, teacher-ai-competency]
@@ -11,10 +11,14 @@ level: [higher ed, k 12]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/educational-development
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -151,6 +155,8 @@ AI の専門職的な開発を計画する教員開発者、学術的な指導�
 **場面は開発の形を変えるが、その必要性は変えない。**医学教育では、AIレジデンシーが教員開発と共同学習を付加物ではなく機構として扱います([[bursic-ai-residency-education-curriculum-2026|Bursicら]])。幼児期の86の資料のレビューは、教育者の開発を4つのテーマのひとつとして同定します([[early-childhood-ai-holistic-competencies-review-2026|そのレビュー]])。CTEの刷新は、カリキュラムの変更が能力の隔たりを露わにしたときに教員開発に手を伸ばします([[wang-legacy-curriculum-ai-cte-renewal-2026|Wang]])。そして146人の教師の間で、専門性開発への関与が、動機づけと意図された生成的AI利用の結びつきを媒介しました([[yuan-teacher-need-satisfaction-genai-2026|Yuanら]])。
 
 コホートモデルの実例は、ある大学図書館から報告されている。[[jordan-faculty-ai-oer-creation-2025|Jordan et al. (2025)]]は、Knowlesの成人学習原理とCLEARプロンプトフレームワークに基づき、4週間の講習、自主的なプロジェクト開発、ピアフィードバックを組み合わせた8週間のプログラムに対して、7名の教員に謝金を支給した。AIへの習熟度の向上は小幅であったのに対し、OERへの習熟度の向上はより大きく、著者らは、謝金および非常勤講師への支払いを可能にした労働組合協定を、事務的な手続きではなく介入の一部として扱っている。
+
+教育者は、道具の更新だと受け取った職能開発を避けて通ります。教育者、学生、教育開発の担当者への同じインタビューの中で、抵抗を招いた AI 研修は技術的な手順の説明でした。参加者が使えると述べたのは、自分の専門科目と、すでに行っている意思決定に結びついた支援であり、その採用は作業負荷と、教育の開発を任意のものとして扱う研究業績の文化によって制限されていました（[[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]）。これは採用の問題を、技能の不足から、どれだけワークショップの内容を積んでも埋まらない誘因の問題へと移します。
 
 ## よくある誤解
 

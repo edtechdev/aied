@@ -1,7 +1,7 @@
 ---
 title: Selbstbewertung
 created: "2026-09-21T11:21:57-04:00"
-updated: "2026-11-18T18:50:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition, self-regulated-learning, scaffolding]
@@ -12,10 +12,14 @@ level: [higher ed]
 connected_faqs: [ai-feedback-at-scale, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education]
 confidence: high
 translation_of: concepts/self-assessment
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:23:33-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -73,6 +77,8 @@ Als Maß genutzt kommt Selbstbewertung üblicherweise als etwas anderes verkleid
 Genauigkeit ist das Schlagzeilenproblem, und die Richtung ist konsistent. Die sauberste Evidenz kommt aus einer Studie, die parallele Selbstauskunfts- und objektive Maße der [[ai-literacy|KI-Kompetenz]] von [[teacher-role|Lehrenden]] innerhalb eines einzigen Rahmenwerks baute. Über 288 K-12-Lehrende hinweg reichten die Korrelationen zwischen den objektiven und den selbstberichteten Faktoren von r = 0,07 bis r = 0,24, und eine [[latent-profile-analysis|Latent-Profile-Analyse]] fand sechs Profile: 43 Lehrende bewerteten sich durchgängig hoch, während sie beim objektiven Maß niedriger abschnitten, 59 zeigten das umgekehrte Muster, und die übrigen Profile häuften sich nahe dem Mittelwert oder spalteten sich nach vorheriger KI-Kompetenzerfahrung. Zwei Maße einer Fähigkeit, von demselben Team am selben Konstrukt gebaut, teilen fast nichts.
 
 Das feldweite Bild passt zu dieser einzelnen Studie. Der [[assessing-teachers-ai-literacy-measurement-tools-2026|Review von Zainal, Mohd Matore und Maat aus dem Jahr 2026 zu Messwerkzeugen der Lehrkraft-KI-Kompetenz]] begutachtete 33 zwischen 2019 und 2025 veröffentlichte Instrumente und fand, dass 31 (93,9%) Selbstauskunftsskalen des wahrgenommenen Vertrauens waren, nur zwei (6,1%) Wissen objektiv testeten, und keines Performanzaufgaben nutzte. Die Lesart der Autoren ist die, an die sich das Maß-Gesicht dieser Seite hält: Ein Selbstauskunfts-Score zeichnet berichtetes Vertrauen auf statt Fähigkeit, daher kann er nicht für Kompetenz einspringen, und sie argumentieren für Performanzaufgaben und [[item-response-theory|Item-Response-Theorie]]-Analyse neben Selbstbewertung, um validierte Fähigkeit von berichtetem Vertrauen zu trennen.
+
+Ein systematischer Review von 67 Studien zu ChatGPT und Kognition macht den Messvorbehalt konkret: Kreatives Denken wurde meist mit direkten Performanzaufgaben gemessen, während kritisches Denken auf [[self-report-measures|Selbstauskunft]] beruhte, sodass die scheinbaren Unterschiede zwischen beiden teils die Instrumentierung widerspiegeln statt die Kognition ([[chatgpt-critical-creative-thinking-review|Li et al. (2026)]]).
 
 Genauigkeit hängt auch davon ab, was geschätzt wird. Eine psychometrische Analyse einer taxonomiebasierten GenAI-Kompetenz-Selbstbewertung mit 158 Universitätsangehörigen und Studierenden fand ein invertiertes Profil, bei dem Antwortende Meisterschaft über das Erschaffen behaupteten, bevor sie die konzeptuellen Grundlagen darunter hatten, und nur eine schwache Korrelation (r = 0,188) zwischen Studierenden- und Akademikerprofilen. Eine Befragung von [[teacher-education|Lehramtsstudierenden]] fand dieselbe Form von der anderen Seite: Fast alle (97,8%) bewerteten kritische Medienanalyse als wichtig, während nur 13,8% sagten, ihre Kursarbeit adressiere sie, und weniger als die Hälfte (44,9%) glaubten, sie hätten die Fähigkeiten, Medieninformationen kritisch zu analysieren. Selbstbewertete Medienkompetenz hinkte der selbstbewerteten Bedeutung hinterher.
 

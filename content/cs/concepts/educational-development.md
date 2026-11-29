@@ -10,11 +10,15 @@ level: [higher ed, k 12]
 confidence: high
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 translation_of: concepts/educational-development
-source_updated: "2026-11-22T12:10:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 translation_note: "*Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -149,6 +153,8 @@ Rozvoj lze organizovat i kolem invariantního jádra a pohyblivé hrany. [[ho-in
 **Prostředí mění podobu rozvoje, nikoli potřebu po něm.** V lékařském vzdělávání pojímá AI rezidence rozvoj akademiků a společné učení jako mechanismus, nikoli přídavek ([[bursic-ai-residency-education-curriculum-2026|Bursic et al.]]). Přehled 86 zdrojů o raném dětství určuje rozvoj pedagogů jako jedno ze svých čtyř témat ([[early-childhood-ai-holistic-competencies-review-2026|přehled]]). Obnova CTE sahá k rozvoji akademiků, jakmile změna kurikula odhalí mezeru v kapacitě ([[wang-legacy-curriculum-ai-cte-renewal-2026|Wang]]). A u 146 učitelů zprostředkovalo zapojení do profesního rozvoje vztah mezi motivací a zamýšleným používáním GenAI ([[yuan-teacher-need-satisfaction-genai-2026|Yuan et al.]]).
 
 Zpracovaný příklad kohortového modelu přichází z univerzitní knihovny. [[jordan-faculty-ai-oer-creation-2025|Jordan et al. (2025)]] vyplatili stipendia sedmi akademikům za osmitýdenní program, který spojil čtyři týdny výuky, samostatný rozvoj projektu a vzájemnou zpětnou vazbu, zakotvený v Knowlesových principech učení dospělých a v promptovém rámci CLEAR. Zisky byly mírné v obeznámenosti s AI a větší v obeznámenosti s OER, a autoři pokládají stipendium a odborovou dohodu, která umožnila honorovat adjunkty, za součást intervence, nikoli administrativy.
+
+Pedagogové se vyhýbají profesnímu rozvoji, který čtou jako aktualizaci nástroje. V týchž rozhovorech s akademiky, studujícími a rozvojovými pracovníky vzbuzovalo odpor školení v AI pojaté jako technický průvodce nástrojem. To, co účastníci popsali jako použitelné, byla podpora svázaná s jejich vlastním oborem a s rozhodnutími, která už dělají, a její osvojení bylo omezeno pracovní zátěží a kulturou odměňování výzkumu, která rozvoj výuky považuje za volitelný ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). To přesouvá problém osvojení od nedostatku dovedností k problému pobídek, který žádné množství obsahu dílen nevyřeší.
 
 ## Časté mylné představy
 

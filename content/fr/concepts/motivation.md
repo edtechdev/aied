@@ -1,7 +1,7 @@
 ---
 title: La motivation
 created: "2026-08-10T17:38:45-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [motivation, self-determination-theory, student-engagement]
@@ -10,10 +10,14 @@ connected_faqs: [ai-anxiety-wellbeing, asynchronous-online-courses-ai]
 audience: [learners]
 confidence: high
 translation_of: concepts/motivation
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -99,6 +103,8 @@ La motivation opère aussi en amont de la perception de la technologie, et pas s
 **La régulation motivationnelle est le construit le plus mince de cette littérature.** Sur 39 études, [[pan-generative-ai-student-motivation-sdt-review-2026|Pan, Abuhassna et Jiang (2026)]] ont trouvé la motivation autonome mesurée dans 2 études, la régulation identifiée et la motivation contrôlée dans 1 chacune, contre 17 études mesurant les besoins psychologiques fondamentaux et 10 mesurant l'engagement. Les auteurs font de cet écart le problème central de leur revue, car la régulation demande *pourquoi* un étudiant est motivé tandis que la satisfaction des besoins demande seulement si le cadre l'a soutenu.
 
 ## Connexions avec les concepts liés
+
+**Deux croyances qui se situent entre la motivation et l'action.** La recherche sur l'[[mindset|état d'esprit]] demande si un étudiant lit la difficulté comme une information sur la stratégie ou sur lui-même ; les preuves de l'ère de l'IA sont ici mitigées, une enquête constatant qu'un état d'esprit de croissance amortit la menace de carrière et une autre ne trouvant aucune modération. La [[theory-of-planned-behavior|théorie du comportement planifié]] ajoute l'étape que la recherche sur la motivation saute souvent : un étudiant peut vouloir le résultat sans agir pour autant, parce que l'intention dépend aussi de ce que ses pairs attendent et de la possibilité ressentie de l'action.
 
 La motivation est le construit parent de l'[[self-determination-theory|autodétermination]], qui spécifie les besoins psychologiques (autonomie, compétence, liens sociaux) qui soutiennent la motivation intrinsèque. Elle se relie à l'[[student-experience|expérience étudiante]] comme couche expérientielle de l'engagement motivé, à l'[[student-engagement|engagement des élèves]] comme sa dimension mesurable, et à l'[[affective-computing|informatique affective]] pour les mécanismes émotionnels qui façonnent la motivation. La motivation se relie aussi à la [[cognitive-offloading|sur-dépendance]] (l'IA réduisant les [[desirable-difficulties|difficultés productives]]), à l'[[self-regulated-learning|apprentissage autorégulé]] (les apprenants motivés s'autorégulent) et au [[teacher-role|rôle de l'enseignant]] (la motivation vaut pour les éducateurs comme pour les élèves).
 

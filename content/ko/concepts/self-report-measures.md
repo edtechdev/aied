@@ -1,7 +1,7 @@
 ---
 title: 자기보고식 측정
 created: "2026-09-12T11:05:00-04:00"
-updated: "2026-11-08T00:06:30-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [self-efficacy, student-engagement]
@@ -14,10 +14,14 @@ connected_faqs: [evaluating-ai-interventions-methods, does-ai-help-students-lear
 confidence: high
 methods: [quantitative-research, research-methods-aied, qualitative-research]
 translation_of: concepts/self-report-measures
-source_updated: "2026-11-16T09:58:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -50,7 +54,7 @@ connected_articles: [adaptive-pretesting-retention, ai-literacy-assessment-misal
 
 ## 자기보고가 확립할 수 있는 것과 없는 것
 
-자기보고는 태도, 신념, 의도, 도구에 대한 지각, 정서 상태, 그리고 자기 판단된 확신이나 어려움에 잘 맞습니다. 생성형 AI 고등교육 연구 394건을 대상으로 한 범위 고찰에서는 설문 척도가 가장 자주 보고된 평가 방법(269건, 68.3%)이었고, 시험·퀴즈·루브릭(185건, 47.0%)과 산출물 분석(167건, 42.4%)이 그 뒤를 이었습니다([[mapping-genai-higher-ed-scoping-review|Lin et al. (2026)]]). 그것은 행동에 빈약하고, 학습은 전혀 측정할 수 없습니다. 어떤 사람이 무언가를 배웠다는 믿음은 그 자체로 하나의 지각이며, 이 지식베이스는 지각된 학습을 [[learning-gains|learning gains]]와 구별되는 양으로 다룹니다.
+자기보고는 태도, 신념, 의도, 도구에 대한 지각, 정서 상태, 그리고 자기 판단된 확신이나 어려움에 잘 맞습니다. 생성형 AI 고등교육 연구 394건을 대상으로 한 범위 고찰에서는 설문 척도가 가장 자주 보고된 평가 방법(269건, 68.3%)이었고, 시험·퀴즈·[[rubrics|루브릭]](185건, 47.0%)과 산출물 분석(167건, 42.4%)이 그 뒤를 이었습니다([[mapping-genai-higher-ed-scoping-review|Lin et al. (2026)]]). 그것은 행동에 빈약하고, 학습은 전혀 측정할 수 없습니다. 어떤 사람이 무언가를 배웠다는 믿음은 그 자체로 하나의 지각이며, 이 지식베이스는 지각된 학습을 [[learning-gains|학습 성과]]와 구별되는 양으로 다룹니다.
 
 그 결과는 결과 절에서 비슷해 보이지만 강도가 다른 일련의 주장들입니다.
 
@@ -75,7 +79,7 @@ connected_articles: [adaptive-pretesting-retention, ai-literacy-assessment-misal
 
 행동 흔적은 자기보고 척도가 구분하지 못하는 학습자들을 구분할 수 있습니다. [[cognitive-offloading-llm-synthesis-writing|Poquet et al. (2026)]]은 에세이 저자성이 80%에서 2%까지 걸친 과도 의존 프로파일들 사이에서 자기보고 인지 부하가 유의하게 다르지 않았음을 발견했으며, 가장 많이 위임한 학습자들은 그럼에도 가장 높은 정신적 요구를 보고했습니다.
 
-[[ai-literacy-assessment-misalignment|자기보고적 측정과 객관적 측정을 병행하여 만든 한 연구]]는 [[teacher-role|교사]] 288명의 표본에서 **자기보고와 객관적 요인 사이의 약한 합치(r = 0.07에서 r = 0.24)**를 발견했으며, 확인적 요인 분석은 두 측정 모두의 구성 타당성을 떠받치면서 **자기보고와 객관적 요인 사이의 낮은 상관**을 보였습니다. 두 도구는 신뢰로웠습니다. 단지 다른 것을 측정했을 뿐입니다. 288명의 전체 표본에서 객관적 요인과 자기보고 요인 사이의 상관은 r = 0.07에서 r = 0.24로 뻗었고, [[latent-profile-analysis|잠재 프로파일 분석]]은 객관적 측정에서는 낮은 점수를 받으면서 자신을 높게 평가한 교사 43명을, 그 반대 패턴을 보인 59명에 대비하여 발견했습니다.
+두 문항만으로도 이 간극을 만들어 낼 수 있습니다. [[martinez-genai-accessibility-minnesota-educators-2026|미네소타 교육자 설문]]에서 83.1%가 생성형 AI가 접근성에 이롭다는 진술에 동의했으나, 그 목적으로 사용한다고 보고한 사람은 31.9%였습니다. 두 번째 문항은 모두 선택 방식이었으므로, 선택하지 않은 응답은 "사용하지 않음"과 "그 선택지를 보지 못함"을 뒤섞습니다. 이는 교육자에 관한 발견이 아니라 문항 표현의 산물입니다. [[ai-literacy-assessment-misalignment|자기보고적 측정과 객관적 측정을 병행하여 만든 한 연구]]는 [[teacher-role|교사]] 288명의 표본에서 **자기보고와 객관적 요인 사이의 약한 합치(r = 0.07에서 r = 0.24)**를 발견했으며, 확인적 요인 분석은 두 측정 모두의 구성 타당성을 떠받치면서 **자기보고와 객관적 요인 사이의 낮은 상관**을 보였습니다. 두 도구는 신뢰로웠습니다. 단지 다른 것을 측정했을 뿐입니다. 288명의 전체 표본에서 객관적 요인과 자기보고 요인 사이의 상관은 r = 0.07에서 r = 0.24로 뻗었고, [[latent-profile-analysis|잠재 프로파일 분석]]은 객관적 측정에서는 낮은 점수를 받으면서 자신을 높게 평가한 교사 43명을, 그 반대 패턴을 보인 59명에 대비하여 발견했습니다.
 
 [[jin-glat-genai-literacy-assessment|GLAT]]는 반대 방향에서 같은 결론에 이릅니다. 그것의 20문항 수행 기반 검사는 83명의 학생을 대상으로 한 피험자 내 연구에서 [[generative-ai|GenAI]] 지원 학습 과제에서의 수행을 예측했으며, **자기보고된 ChatGPT 리터러시는 그렇지 못했습니다**. 저자들의 틀 짓기는 직설적입니다. 이 영역의 도구들은 압도적으로 자기보고 설문에 의존하며, 그것은 "지각된 것이 아니라 실제 역량을 포착하며 편향과 과대평가에 취약합니다."
 
@@ -156,6 +160,8 @@ connected_articles: [adaptive-pretesting-retention, ai-literacy-assessment-misal
 - **묻는 것이 아니라 루브릭에 대해 행동을 채점하십시오.** [[adaptive-pretesting-retention|Retention work]]는 연습 노력을 상호작용 로그에서 도출된 행동 지표로 다루며, 명시적으로 내적 [[motivation|motivational]] 상태의 측정은 아닙니다.
 - **삼각 측정하십시오.** [[genai-over-reliance-learning-2026|Mixed-method designs]]와 [[mixed-methods-research|mixed-methods research]] 일반은 표본 크기를 한 데이터 출처를 다른 것에 대해 점검하는 능력과 교환합니다. [[ai-vocational-education-training-review|a systematic review of vocational education]]은 그 불균형에 대해 교훈적으로, 그것이 검사한 양적 연구들 가운데 2개가 전적으로 자기보고에 의존한 반면 5개는 객관적 측정만을 사용했음을 지적합니다.
 - **여러분이 관심 갖는 결과를 측정하십시오.** 주장이 학습에 관한 것이라면, [[learning-gains|learning gains]]는 만족도에서 추론되는 것이 아니라 측정되어야 합니다.
+
+- **자기보고를 기록과 대조하십시오.** [[pinto-student-ownership-ai-agents-code-2026|Pinto 등(2026)]]은 소프트웨어 공학 학생 33명에게 자신이 무엇을 작성했는지 물은 뒤 그 답을 각자의 커밋 이력과 비교했습니다. 보고된 작성 기여는 커밋이 밝히는 바와 무관했으므로, 학생 자신의 기여 진술은 그것을 대신할 수 없었습니다.
 
 ## 자기보고 주장을 읽는 방법
 

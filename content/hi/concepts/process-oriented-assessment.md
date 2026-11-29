@@ -1,7 +1,7 @@
 ---
 title: प्रोसेस-ओरिएंटेड असेसमेंट
 created: "2026-09-26T06:54:53-04:00"
-updated: "2026-11-20T18:49:23-05:00"
+updated: "2026-11-29T13:13:17-05:00"
 type: concept
 foundations: [academic-integrity]
 pedagogy: [self-regulated-learning]
@@ -13,6 +13,10 @@ confidence: high
 connected_resources: [process-feedback, code-viva, vfwa]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: drafting
     date: "2026-09-26"
@@ -26,7 +30,7 @@ ai_assist:
     date: "2026-11-20"
     agent: hermes-agent
 translation_of: concepts/process-oriented-assessment
-source_updated: "2026-11-20T09:14:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 connected_concepts: [pedagogical-patterns, assessment, authentic-assessment, ai-detection, assessment-validity, evaluative-judgment, formative-assessment, summative-assessment, feedback, self-assessment, oral-assessment, eportfolio, ai-use-disclosure, self-regulated-learning, academic-integrity, equity-in-ai-education]
 connected_articles: [ahmed-ai-programmatic-assessment-cognitive-development-2026, alam-process-oriented-collaborative-essays-2026, authentic-products-authenticated-processes-2026, beyond-detection-authentic-assessment-ai-2025, black-box-assessment-winstone-2026, drafttrace-ai-writing-analytics-2026, epistemic-ownership-ai-mediated-education-2026, fenton-oral-exams-ai-authentic-assessment-2025, francis-pace-framework-genai-assessment-2026, genai-performance-vs-learning, human-centered-ai-teacher-educators-2026, jelson-students-chatgpt-essay-writing-2026, lasekan-making-learning-visible-genai-assessment-2026, metacognitive-processes-genai-interaction-logs-2026, munoz-misconduct-allegation-evidence-2026, packard-thinking-partner-framework-adult-learners-2026, performance-without-capability-genai-assessment-validity-2026, pinto-student-ownership-ai-agents-code-2026, rubrics-genai-process-based-assessment-2026, salameh-critical-thinking-crisis-higher-ed-review-2026, sharma-judgment-visible-genai-assessment-2026, stepwise-teacher-diagnosis-math-2026, thapa-lewis-process-oriented-assessment-2026, webb-davies-voice-first-written-assessment-2026, weidlich-inference-at-risk-assessment-validity-2026, xian-process-visualization-feedback-news-translation-2026]
@@ -63,7 +67,7 @@ connected_articles: [ahmed-ai-programmatic-assessment-cognitive-development-2026
 
 प्रक्रिया-प्रमाण के लिए चुना गया माध्यम यह बदल देता है कि क्या प्रमाणित हो सकता है: उसी 79-छात्र वाली जनरेटिव-AI अध्ययन में, उच्च-गहराई की निगरानी और योजना थिंक-अलाउड इकाइयों में अधिक आम थी जबकि उच्च-गहराई का नियमन इंटरैक्शन लॉग में अधिक आम था, इसलिए कोई एकमात्र अभिलेख पूरी प्रक्रिया को नहीं पकड़ता ([[metacognitive-processes-genai-interaction-logs-2026|ली और लिउ (2026)]])। निशान स्कोर से सीधे भी हट सकते हैं: 150 छात्र-AI संवादों में, 41% में असाइनमेंट स्कोर ठीक 1.00 था जबकि दिखने वाली संज्ञानात्मक भागीदारी भिन्न-भिन्न थी, इसलिए मिलान-कराए गए स्कोर भिन्न प्रक्रियाओं को छिपा सकते हैं ([[epistemic-ownership-ai-mediated-education-2026|फाब्रेगा, 2026]])। ड्राफ्टट्रेस AI-एकीकृत लेखन के लिए इसी समस्या का उत्तर देता है, कुंजीदाब-स्तरीय प्रक्रिया-मापों को अंतिम उत्पाद और AI-इंटरैक्शन निशानों के साथ संरेखित करके, यह दिखाते हुए कि प्रतिलिपि-टाइपिंग की पहचान तभी संभव है जब उत्पाद और प्रक्रिया को साथ पढ़ा जाए ([[drafttrace-ai-writing-analytics-2026|चंदराणा एवं सहयोगी, 2026]]), यह व्यवहार-निशान मापन का एक ठोस उदाहरण है जो इस क्षेत्र में अभी भी नहीं है।
 
-व्यवसायी और ढाँचा-आधारित विवरण कलाकृतियों को भरते हैं। उदेन और ह्वांग (2026) की LEARN ढाँचा, जो [[problem-based-learning|समस्या-आधारित सीखना]] [[assessment|मूल्यांकन]] को लक्षित करता है, प्रक्रिया-केंद्रित रूब्रिक, मौखिक औचित्य प्रस्तुति, चरणबद्ध सबमिशन, और [[ai-use-disclosure|AI-उपयोग प्रकटीकरण]] के साथ तर्क-निशान मांगता है, और सीखने-पत्रिकाओं तथा थिंक-अलाउड प्रोटोकॉल के माध्यम से चिंतन को क्रम के [[metacognition|अंतर्ज्ञानात्मक]] इंजन के रूप में मानता है। मोगनादास और सहयोगी (2026) AI-पारदर्शी, प्रोसेस-ओरिएंटेड मूल्यांकन को पाँच शोध-योग्य प्रस्तावों में से एक बनाते हैं, जिसमें निषेध या डिटेक्टर उपयोग के बजाय दस्तावेज़ीकरण, सत्यापन और विचार-छाँती हुई औचित्य प्रस्तुति आवश्यक है। पाध्य (2026) संशोधन इतिहास, इंटरैक्शन पैटर्न और कार्य-पर-निवेशित समय को दर्ज करने की सिफ़ारिश करते हैं, जो पारदर्शी प्रकटीकरण के साथ जोड़ा गया है। गोल्डस्टीन, मारे-हाज और ज़िदान (2026) एक [[trust|भरोसा]] संकट के बाद व्यवहार से उभरती उसी कलाकृतियों की रिपोर्ट करते हैं: प्रॉम्प्टिंग अभिलेख, दस्तावेज़ संस्करण इतिहास, निगरानी वाले समूह योगदान, और भौतिक नोटबुक में रखे गए विचार-छाँटे "यात्रा-पत्रिका" — उस साधारण पाय के साथ कि घर पर लिखा कार्य अब सीखना का प्रमाण नहीं दे सकता था।
+व्यवसायी और ढाँचा-आधारित विवरण कलाकृतियों को भरते हैं। उदेन और ह्वांग (2026) की LEARN ढाँचा, जो [[problem-based-learning|समस्या-आधारित सीखना]] [[assessment|मूल्यांकन]] को लक्षित करता है, प्रक्रिया-केंद्रित [[rubrics|रूब्रिक]], मौखिक औचित्य प्रस्तुति, चरणबद्ध सबमिशन, और [[ai-use-disclosure|AI-उपयोग प्रकटीकरण]] के साथ तर्क-निशान मांगता है, और सीखने-पत्रिकाओं तथा थिंक-अलाउड प्रोटोकॉल के माध्यम से चिंतन को क्रम के [[metacognition|अंतर्ज्ञानात्मक]] इंजन के रूप में मानता है। मोगनादास और सहयोगी (2026) AI-पारदर्शी, प्रोसेस-ओरिएंटेड मूल्यांकन को पाँच शोध-योग्य प्रस्तावों में से एक बनाते हैं, जिसमें निषेध या डिटेक्टर उपयोग के बजाय दस्तावेज़ीकरण, सत्यापन और विचार-छाँती हुई औचित्य प्रस्तुति आवश्यक है। पाध्य (2026) संशोधन इतिहास, इंटरैक्शन पैटर्न और कार्य-पर-निवेशित समय को दर्ज करने की सिफ़ारिश करते हैं, जो पारदर्शी प्रकटीकरण के साथ जोड़ा गया है। गोल्डस्टीन, मारे-हाज और ज़िदान (2026) एक [[trust|भरोसा]] संकट के बाद व्यवहार से उभरती उसी कलाकृतियों की रिपोर्ट करते हैं: प्रॉम्प्टिंग अभिलेख, दस्तावेज़ संस्करण इतिहास, निगरानी वाले समूह योगदान, और भौतिक नोटबुक में रखे गए विचार-छाँटे "यात्रा-पत्रिका" — उस साधारण पाय के साथ कि घर पर लिखा कार्य अब सीखना का प्रमाण नहीं दे सकता था।
 
 ठोस उपकरण उभर रहा है: [[stepwise-teacher-diagnosis-math-2026|Kim et al. (2026)]] [[problem-solving|समस्या समाधान]] को चार चरणों और आठ निदान उप-कौशल में विभाजित करते हैं, जिससे एक [[llm|बड़े भाषा मॉडल]] किसी चरण-विशिष्ट प्रश्न और मानदंड लिख सकता है; पाँच शिक्षकों और 64 छात्रों ने 90 समस्याओं और 720 उप-प्रश्नों पर इसे आज़माया, औसत [[usability-research|सिस्टम उपयोगिता]] स्केल स्कोर 83.5 के साथ।
 
@@ -74,6 +78,8 @@ connected_articles: [ahmed-ai-programmatic-assessment-cognitive-development-2026
 **प्रक्रिया-निशान तभी प्रतिपुष्टि है जब शिक्षार्थी उसे कार्य के विरुद्ध पढ़े।** [[xian-process-visualization-feedback-news-translation-2026|Xian et al. (2026)]] ने ग्यारह अनुवाद छात्रों को Inputlog और स्क्रीन-रिकॉर्डिंग [[visualization|दृश्यीकरण]] तथा एक ही 30-मिनट का चिंतन सत्र दिया। अर्थ-स्तरीय संशोधनों का हिस्सा 18.1% से 28.4% हुआ (t(10) = 4.259, p = 0.002) जबकि कुल संशोधन सार्थक रूप से नहीं बदले और 1,292.91 से 1,052.36 तक गिरे (p = 0.248)। निशान ने छात्रों से अधिक संपादन नहीं कराया, केवल भिन्न ढंग से कराया, और एक ही परिणाम में यही प्रक्रिया-प्रमाण का तर्क है।
 
 उस जोखिम का सबसे स्पष्ट कथन विंस्टोन, ग्रेवेट और एल्किंगटन से आता है, जो तर्क देते हैं कि त्रुटि को साथ में महत्व दिए बिना प्रक्रिया-मूल्यांकन "प्रदर्शनात्मक बन जाने का जोखिम रखता है, जो छात्रों को एक चिकना-पोला उत्पाद प्रस्तुत करने के लिए प्रोत्साहित करता है जिसके साथ उसके विकास का बाद में सजा-सँवारकर पेश किया गया विवरण हो"। उनका उत्तर यह है कि गलतियों और दिशा-परिवर्तनों को अपने आप में अंक-योग्य बनाया जाए, ताकि प्रक्रिया-प्रमाण उन निर्णयों का निशान हो जिनकी कीमत चुकाई गई, न कि बाद में सुनाई गई कहानी ([[black-box-assessment-winstone-2026|विंस्टोन एवं सहयोगी, 2026]])।
+
+[[pinto-student-ownership-ai-agents-code-2026|Pinto एट अल. (2026)]] विपरीत दिशा से उसी डिज़ाइन तक पहुँचे: एजेंट द्वारा लिखे गए विनिर्देशों और जनरेट किए गए कोड का अर्थ था कि उनका आपूर्त किया गया उत्पाद अब विद्यार्थी के काम का सूचक नहीं रहा। वे तर्क देते हैं कि जो विद्यार्थी निर्दिष्ट करते हैं, समीक्षा करते हैं और समझा सकते हैं उसका मूल्यांकन हो, न कि जो वे आपूर्त करते हैं; और इंजीनियरिंग प्रक्रिया को विद्यार्थियों या एजेंटों पर भरोसा करने के बजाय उपकरणों से लागू कराया जाए।
 
 ## यथार्थवाद और अंकन से एक भिन्न अक्ष
 

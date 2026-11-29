@@ -2,7 +2,7 @@
 connected_resources: [lesson-md, liascript, onmicro-ai, teacher-dev]
 title: エドテック・プラットフォーム
 created: "2026-10-10T22:31:17-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 connected_faqs: [designing-educational-ai-software]
 type: concept
 foundations: [ai-education]
@@ -12,10 +12,14 @@ ethics: [equity-in-ai-education]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/edtech-platform
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -75,6 +79,8 @@ connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tuto
 - **隔離とコストはプラットフォーム設計の変数である。** VISMATIC は、ルートレスのコンテナ——JupyterHub とは異なり、横方向の移動とホストの侵害を防ぐ——を、API 水準のプロセス・テレメトリと対にし、10〜20台分の定格の単一 Raspberry Pi 5 ノード上で19人の学生と1,880件の記録されたイベントを動かしています（[[vismatic-secure-sandbox-cs-education|Arroyo ら（2026）]]）。
 
 ### AI ネイティブなプラットフォームはオンライン教育を再形成している
+
+プラットフォームは、何を採点するかだけでなく、評価される作業がいつ、どこで行われるかを統治できます。saval.app は設計上、教室での利用に限定されており、教員は予定されたチュートリアルの間にセッション固有のクイズ・コードを起動します。コピー・アンド・ペーストの防止と、各セッション後に照会できる監査証跡によって、公正性の問いは検出器によって答えられるのではなく、提供の枠組みそのものによって取り除かれます（[[durrani-gamified-pbl-unesco-assessment-2026|Durrani, 2026]]）。
 
 プラットフォームのパラダイム自体が進化しています。**MAIC**（Massive AI-empowered Course）は、MOOC の「N人の学生に1本のビデオ」モデルを、[[llm|LLM]] 駆動のマルチエージェント教室——「1人の学生にN体のエージェント」——に置き換えます。専門化された [[teacher-role|Teacher]]、Assistant、Classmate、Analyzer の各エージェントを用いて、規模をもってパーソナライズされた適応的な学習を届け、コース制作を約 \$25K/60時間から \$2/30分未満に減らします。([[mooc-to-maic|Yu, 2024]]) 同様に、AI 統合型の LMS 設計は、ワークフロー専用のプラットフォームを超えて、方針で制限された（境界づけられた）AI、形成的なヒント、間隔を空けた復習、教師向け[[visualization|ダッシュボード]]によるリアルタイムの教授支援へと移行することを提案しています。([[ai-lms-middle-school-longitudinal|Etchie and Olutosin, 2026]]) 展開のスペクトルの反対側では、教室に埋め込まれた AI は、実際の物理的環境において実現可能であることを証明しなければなりません。Community Builder（[[breideband-community-builder-cobi-2026|CoBi]]）——[[speech-and-voice-technologies|音声認識]]と言語理解を用いて小集団の協働的な談話を可視化する教室全体のプラットフォーム——は、汎用のマイクと拡張可能なクラウドパイプラインを用いて、騒がしい中学校の教室にわたって正常に展開され、リアルタイムの音声 AI インフラが真正な[[k-12]]の場面で機能しうることを示しました。ただし、インターフェースの不一致（フィードバックが集団レベルか教室レベルかについての教師の見方と学生の見方のずれ）は展開上の摩擦を生み出しました。
 

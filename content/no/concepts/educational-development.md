@@ -10,11 +10,15 @@ confidence: high
 institutions: [educational-policy-ai]
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 translation_of: concepts/educational-development
-source_updated: "2026-11-22T12:10:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 translation_note: "*Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -50,6 +54,7 @@ connected_podcasts: [orchestrators-not-sages]
 Utdanningsutvikling er det profesjonelle og institusjonelle arbeidet der fakultetsansatte bygger evnen til å designe, undervise og vurdere godt - og i AI-tiden er det blitt en forutsetning for at enhver pedagogisk endring skal få effekt. Begrepet spenner over individet ([[ai-literacy|AI-kompetanse]], selvtillit, [[teacher-ai-competency|kompetanse]], holdninger) og institusjonen (standarder, politikk, kvalitetssikring og samsvar mellom uttalte AI-forventninger og faktisk vurderingsdesign). Et tilbakevendende funn i denne kunnskapsbasen er at belegget for effektiv praksis ligger betydelig foran det de fleste institusjoner har implementert, noe som gjør utviklingsarbeid - ikke mer primærforskning - til den bindende begrensningen. [[learning-sciences|læringsvitenskapene]] produserer funnene dette arbeidet bærer: der det feltet empirisk fastslår hvordan mennesker lærer og hvilke design som endrer utfall, er utdanningsutvikling den institusjonelle praksisen som flytter slikt belegg inn i hvordan fakultetet faktisk underviser og vurderer. Arbeidet er likevel avgrenset av en institusjonell kant: utvikling bygger kapasitet hos de ansatte inne i en institusjon, mens verktøyene de deretter bes om å ta i bruk, vanligvis bygges utenfor den av [[educational-technology-developers]], hvis design- og innkjøpsbeslutninger - standardvalg, konfigurerbarhet, hva som overlever finansieringen - kommer inn som begrensninger på programmet snarere enn som produkter av det.
 
 ## Utdanningsutvikling i AI-tiden
+
 - **Etterspørsel er ikke en behovsanalyse.** 345 lærere ved Quebecs CEGEP-er skåret lavest på teknisk forståelse (2.706 av 5), men ba om fagspesifikke praktiske anvendelser og kalte tidligere økter for generelle ([[giachini-ai-literacy-postsecondary-teachers-quebec-2026|Giachini et al. (2026)]]).
 - **Akademikere melder seg frivillig til automatisering og avslører pedagogikk bare når de spørres hva verktøyet kunne gjort.** På tvers av 20 disipliner og 24 land trakk fem åpne spørsmål 737 kommentarer om effektivitet og automatisering mot 305 om institusjonell politikk, mens tilpasning dukket opp i 74 svar om kapabiliteter og i 3 i hvert av barrierespørsmålene ([[sheridan-teaching-academics-genai-plans-2026|Sheridan et al., 2026]]). Begrensningene de navnga var tid, en sammenhengende politikk og finansiert støtte, med profesjonell utvikling og reisebudsjett beskrevet som det første som kuttes; et mindretall leste endringen gjennom arbeidsforholdene og forventet at institusjonene ville bruke den til å redusere det akademiske personalet.
 
@@ -148,6 +153,8 @@ Deltakelse og substans kan bevege seg i motsatte retninger, og årsaken er struk
 **Fravær av utvikling er et policyvalg med et synlig resultat.** [[rameskumar-shadow-ai-legitimized-higher-education-2027|Rameskumar og kolleger]] intervjuet 20 pedagoger som hadde laget egne regler fordi ingen veiledning kom, og [[bodek-prompted-to-explore-microlearning-2026|Bodek]] beskriver en mikrolæringsmodell bygget for å passe tiden fakultetet faktisk har. Programmer som behandler utvikling som ett gjentatt lag av institusjonell støtte snarere enn som en enkelthendelse, rapporterer forskjellen ([[aalhe-capacity-disposition-genai-assessment-2026|AALHE]]).
 
 **Settingen endrer formen på utviklingen, ikke behovet for den.** I medisinsk utdanning behandler en AI-residens fakultetsutvikling og samlæring som mekanismen snarere enn et tillegg ([[bursic-ai-residency-education-curriculum-2026|Bursic et al.]]). En gjennomgang av 86 ressurser for tidlig barndom identifiserer pedagogutvikling som ett av sine fire temaer ([[early-childhood-ai-holistic-competencies-review-2026|gjennomgangen]]). Fornyelse av yrkesfag når fram til fakultetsutvikling når læreplanendring avdekker et kompetansegap ([[wang-legacy-curriculum-ai-cte-renewal-2026|Wang]]). Og blant 146 lærere medierte engasjement i profesjonell utvikling sammenhengen mellom motivasjon og tiltenkt GenAI-bruk ([[yuan-teacher-need-satisfaction-genai-2026|Yuan et al.]]).
+
+Undervisere går utenom profesjonell utvikling de leser som en verktøyoppdatering. I de samme intervjuene med undervisere, studenter og utdanningsutviklere var det den tekniske gjennomgangen av verktøyet som vakte motstand. Det deltakerne beskrev som brukbart, var støtte knyttet til deres eget fag og til beslutninger de allerede tar, og opptaket var begrenset av arbeidsbelastning og av en forskningsbelønningskultur som behandler undervisningsutvikling som valgfritt ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). Det flytter opptaksproblemet fra et ferdighetsunderskudd til et insentivproblem, som ingen mengde workshopinnhold retter opp.
 
 Et gjennomarbeidet eksempel på kohortmodellen kommer fra et universitetsbibliotek. [[jordan-faculty-ai-oer-creation-2025|Jordan et al. (2025)]] betalte sju fakultetsstipender for et åtteukersprogram som kombinerte fire uker med undervisning, selvstendig prosjektutvikling og fagfellevurdering, forankret i Knowles' prinsipper for voksenlæring og CLEAR-promptrammeverket. Gevinstene var moderate i AI-kjennskap og større i OER-kjennskap, og forfatterne behandler stipendet og tariffavtalen som gjorde det mulig å betale timelærere, som en del av intervensjonen snarere enn som administrasjon.
 

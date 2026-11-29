@@ -1,7 +1,7 @@
 ---
 title: Ethik
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, institutional-ai-policy]
 type: concept
 foundations: [academic-integrity, ai-literacy]
@@ -9,10 +9,14 @@ ethics: [bias-mitigation, equity-in-ai-education, privacy, pedagogical-safety]
 confidence: high
 institutions: [governance, regulation]
 translation_of: concepts/ethics
-source_updated: "2026-11-21T08:52:26-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -49,6 +53,7 @@ Ethik ist das normative Rückgrat von KI in der Bildung: jedes KI-Werkzeug, jede
 [[gillette-partnership-ethics-genai-higher-education-2026|Gillette et al. (2026)]] argumentieren anhand schwedischer Umfrage- und Fokusgruppendaten, dass Institutionen Fragen zu generativer KI über eine Partnerschaftsethik statt über einen Betrugsrahmen entscheiden sollten, gestützt auf Carolyn Merchants gegenseitige Interdependenz, Respekt für Vielfalt, Inklusivität, Rechenschaftspflicht und Bindung an langfristige [[sustainability|Nachhaltigkeit]]: 31% der Teilnehmenden brachten Ethik unaufgefordert zur Sprache, und die meisten wünschten sich klarere institutionelle Leitlinien, als sie hatten.
 
 ## Zentrale ethische Dimensionen
+
 - **Ethik als produktiv, nicht nur als Beschränkung.** [[learning-analytics-genai-learning-design|Rienties, Divjak und Law (2026)]] kommen zu dem Schluss, dass ethische Eignung und Vertrauenswürdigkeit konstitutiv für Bildungsqualität sind – ethische Eignung sagt die Balance zwischen Technik und Kunst im kreativen Schaffen vorher, Ethik ist also eine Designvariable und keine letzte Compliance-Stufe.
 
 - **Fairness und Bias:** Forschung zu [[bias-mitigation|Minderung von Bias]] und [[equity-in-ai-education|Gerechtigkeit]] adressiert, ob KI-Systeme alle Lernenden fair behandeln. Studien zu [[ai-scoring-language-bias-physics|Sprachbias]] und [[bias-mitigation|Minderung von Bias]] dokumentieren reale Ungerechtigkeiten, und [[marked-pedagogies-linguistic-bias-writing-feedback|Forschung zu Schreibfeedback]] zeigt, dass die Personalisierung von [[ai-feedback-quality|KI-Feedback]] mit Merkmalen der Studierenden selbst zu einem Vektor für Bias werden kann.
@@ -73,6 +78,7 @@ Ethische KI-Nutzung ist nicht nur eine Frage von Prinzipien, sondern dessen, wie
 - **Eine geteilte multidimensionale Struktur.** Die sechs Themen in [[bilgic-sever-ethical-dimensions-ai-higher-ed-2026|Bilgiç & Sever]] – über Datenethik, Algorithmusethik und pädagogische Ethik hinweg – bilden eine verbundene Kausalkette von fundamentalen Prinzipien (Transparenz, Rechenschaftspflicht, Fairness, Autonomie) zu Verhaltensergebnissen, was unterstreicht, dass verantwortungsvolle KI-Nutzung ebenso sehr von klaren institutionellen Roadmaps abhängt wie von individuellem Bewusstsein.
 
 - **Ethische Salienz steigt mit dem Bildungsniveau.** [[licardo-students-ethical-challenges-genai-2026|Licardo und Šindić (2026)]] befragten 1.299 slowenische Studierende über Primar-, Sekundar- und Hochschulbildung hinweg und fanden, dass die wahrgenommene Bedeutung ethischer Herausforderungen durch generative KI monoton mit dem Niveau stieg. Selbst eingeschätzte KI-Kenntnisse und Vertrautheit fügten nichts Nachweisbares hinzu, sodass nicht das Vorwissen, sondern die Niveauachse ethische Sorge ordnete.
+- Ethische Fragen wuchsen mit dem Vertrauen, statt es zu blockieren, als Urheberschaft und Rechenschaftspflicht für angehende Lehrkräfte dringlicher wurden, die sich auf das Modell zu verlassen begonnen hatten. Die Studie liest dieses Unbehagen als sich entwickelndes ethisches Urteil, sodass wachsende Unsicherheit darüber, wer was entworfen hat, eine Stufe in der Partnerschaft markiert statt Widerstand gegen die Übernahme ([[chimwayange-teacher-genai-partnership-design-technology-2026|Chimwayange, 2026]]).
 
 ## Von Prinzipien zu institutioneller Governance
 

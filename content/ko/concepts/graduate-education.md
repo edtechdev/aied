@@ -1,17 +1,21 @@
 ---
 title: 대학원 교육
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-11-19T10:16:37-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 pedagogy: [professional-training, self-regulated-learning, scaffolding, metacognition, collaborative-learning]
 technology: [generative-ai, llm, simulation, intelligent-tutoring, learning-analytics]
 level: [graduate, higher ed]
 confidence: medium
 translation_of: concepts/graduate-education
-source_updated: "2026-11-19T10:16:37-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: qwen/qwen4-max:free
     role: translation
     date: "2026-11-19"
@@ -72,7 +76,7 @@ connected_articles: [genai-medical-education-transformation-review-2026, packard
 
 - **모의 환자는 접근을 규모화하지만 입증된 기술은 아닙니다.** SOPHIE 2.0은 LLM 심사자를 갖춘 브라우저 아바타를 통해 24개 임상 시나리오를 제공합니다. 심사자는 인간 합의 대비 Pearson 0.759, ICC 0.746에 도달했고, 참가자 59명 중 92%가 몰입감을 느꼈습니다. 통제 조건이 없으므로 점수 상승을 훈련의 결과로 돌릴 수 없습니다([[sophie-clinical-communication-ai-assessment-2026|Hasan, 2026]]).
 
-- **퍼실리테이터 대체는 점수를 보존하고 과정을 희생합니다.** 4주 약리학 강좌에서, 퍼실리테이터 주도 및 AI 주도 [[problem-based-learning|문제기반학습]]의 의대 2학년 136명은 객관식 테스트에서 동등하게 향상했습니다(p = 0.474). 퍼실리테이터 주도 집단은 비판적 사고에서 14.75 대 13.09(p < 0.001), 그룹 루브릭에서 26.51 대 24.74(p = 0.035)로 더 높았습니다([[facilitator-vs-ai-mediated-pbl-pharmacology-2026|Shetty and Rao, 2026]]).
+- **퍼실리테이터 대체는 점수를 보존하고 과정을 희생합니다.** 4주 약리학 강좌에서, 퍼실리테이터 주도 및 AI 주도 [[problem-based-learning|문제기반학습]]의 의대 2학년 136명은 객관식 테스트에서 동등하게 향상했습니다(p = 0.474). 퍼실리테이터 주도 집단은 비판적 사고에서 14.75 대 13.09(p < 0.001), 그룹 [[rubrics|루브릭]]에서 26.51 대 24.74(p = 0.035)로 더 높았습니다([[facilitator-vs-ai-mediated-pbl-pharmacology-2026|Shetty and Rao, 2026]]).
 
 - **임상 훈련 연구는 역량에 도달하지 못했습니다.** 상담자 교육에 대한 [[meta-analysis-systematic-review|범위 검토]]는 14개 출처를 찾았는데, 모두 2023년 이후이며 모의 내담자가 지배적입니다. 어느 것도 역량을 측정하지 않았고, 어느 것도 위기 시나리오를 테스트하지 않았으며, 기본 페르소나는 프롬프트가 문화를 지정하지 않는 한 문화적으로 중립이었습니다([[van-patten-freeman-rath-ai-counselor-education-scoping-2026|Rath, 2026]]).
 

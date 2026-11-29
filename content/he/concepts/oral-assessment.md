@@ -1,7 +1,7 @@
 ---
 title: הערכה בעל-פה
 created: "2026-10-12T19:15:00-04:00"
-updated: "2026-11-23T13:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale]
 type: concept
 foundations: [academic-integrity, critical-thinking]
@@ -14,6 +14,10 @@ level: [higher ed]
 confidence: medium
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -31,7 +35,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 translation_of: concepts/oral-assessment
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 connected_concepts: [pedagogical-patterns, assessment, authentic-assessment, assessment-validity, academic-integrity, automated-assessment, ai-detection, speech-and-voice-technologies, multimodal, anxiety-and-stress, feedback, higher-ed]
 connected_articles: [ai-second-language-listening-speaking-assessment-2025, corbin-ai-glasses-wearable-ai-assessment-2026, fenton-oral-exams-ai-authentic-assessment-2025, asynchronous-oral-assessment-2026, ai-supported-oral-assessment-tvet-2026, aivaluate-anxiety-assessment-2026, code-review-genai-cs1, multimodal-embodied-cognition-oral-explanations-2026, socratic-tests-conversational-assessment, tool-invariant-framework-agentic-ai, ai-standardized-patient-scaffolding-medical-2026, pgr-students-genai-uses-qualitative-2026, computing-assessment-genai-workshop-report-2026, assessment-feedback-trilemma-model-2026, onodipe-enhance-not-replace-ai-classroom-2026, deng-certification-consultation-university-teaching-2026, webb-davies-voice-first-written-assessment-2026, challen-conversational-assessment-chat-exams-2026]
@@ -75,11 +79,15 @@ connected_resources: [code-viva]
 
 **בינה מלאכותית כפיגום לוגיסטי לבחינות עם-פה חיות ומתוצפות.** מסדר שלישי שומר על המרצה כבוחן ומשתמש בבינה מלאכותית כדי לאפשר תרגול בזוגות. ב[[onodipe-enhance-not-replace-ai-classroom-2026|מגמות הסטטיסטיקה העסקית של Onodipe et al. (2025)]], בחינות זום חיות אחד-על-אחד לא הצליחו להגיע לכל תלמיד במסגרת המגבלה הזמנית, ולכן תלמידים עבדו בזוגות בחדרי קבוצה עם הנחיית ChatGPT מובנית שכללה את סוגי השאלות שהמבחן יישאל, בעוד המרצה הסתובב בין החדרים כדי לחקור את ההיגיון. המאמר מדווח על הלוגיסטיקה ועל הפחתת העומס על המרצה אך לא על השוואת תוצאות, ולכן מדובר בעיצוב שיש לבדוק ולא בראיה שתרגול בתיווך בינה מלאכותית שומר על מה שבחינה בעל-פה מעידה עליו. עניינו הוא בכך שהוא מכוון לאילוץ התזמון ושעות הקשר ש-Fenton מכנה, מבלי לאוטומט לא את ההעברה ולא את הניקוד.
 
+פורמט חזרות שייך למלאי הזה: ב-AIView, 31 סטודנטים למחשוב ניסו מפגש ראיון טכני בן 30 דקות עם בוחן רב-סוכני שהקריא את שאלותיו ותמלל את תשובותיהם, ואז ניקד את הניסיון לפי רובריקה. מבין 14 בעלי ניסיון קודם בראיונות, החרדה במהלך התרגול הייתה נמוכה מחרדת הראיון שנזכרה (M = 2.26 לעומת M = 4.10, d = 1.98) בעוד שהמאמץ המנטלי נותר 2.90, ולכן הפורמט הסיר איום ולא עבודה ([[fernando-multi-agent-scaffolding-articulation-gap-2026|Fernando, 2026]]).
+
 **ראיה בעל-פה כהגנה ולא כבחינה.** [[tool-invariant-framework-agentic-ai|מסגרת הערכה חסינת-כלים]] משלבת חידוני כיתה נטולי-בינה מלאכותית עם הגנות בעל-פה בני 10 דקות על עבודה בסיוע בינה מלאכותית שנקראה מהתגובות שלה, הנבדקות על הבנת קוד, הבנת שיטה, טרמינולוגיה, פרשנות ואימות, כאשר האימות נדרש לצורך המעבר ללא קשר לציון הכולל. העיצוב מטען ולא מאומת; החשבון האריתמטי של המאמר עצמו ל-15 סטודנטים הוא שמונה וחצי שעות-קשר למטלה, וכ-28 שעות-קשר לסמסטר על פני אחת-עשרה מטלות מוגנות.
 
 **בחינה לדגימה, לא לכיסוי מלא.** Deng (2026) מציע לבחון דגימה אקראית מתוך העבודה שהגיש התלמיד פנים-אל-פנים, תחת ארבעה תנאי אמינות: יותר מחוקר אחד, מפגשים מוקלטים ונתיני-ביקורת, נתיב ערעור, ויועץ שאינו המעניק את התעודה ([[deng-certification-consultation-university-teaching-2026|Deng, 2026]]). העיצוב מונסח ולא נבדק, אך הוא פותר את קיר שעות הקשר באמצעות דגימה במקום בחינת הכול.
 
 פורמט האינטראקציה קובע מה משימת דיבור מתווכת-AI יכולה להעיד עליו. משימות הדיאלוג של מבחן הדואולינגו לאנגלית, 713 מהן בפילוט, דרשו בחירת תשובה ולא שיחה תגובתית, מה שהסוקרים טוענים שהוא מיישר לא נכון את הדרישות הקוגניטיביות של המשימה עם המבנה שהמבחן מתיימר למדוד ([[ai-second-language-listening-speaking-assessment-2025|Goh & Aryadoust (2025)]]).
+
+עלות ההכנה שהופכת וויוות לנדירות אינה קבועה. מחקר מדע-עיצוב יצר עשר שאלות לכל סטודנט מתוך ההגשה של אותו סטודנט, בסדר שנקבע לפי רמת בלום ובבדיקת המרצה לפני ההעברה, על בסיס של 83 רשומות ופיילוט של 15 סטודנטים ([[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam et al., 2026]]). מה שהפיילוט מראה הוא היתכנות: השאלות נערכו על ידי המרצה לפני השימוש, והמחקר אינו מדווח על דירוג עצמאי של איכותן, ולכן עלות הניסוח יורדת בעוד שאיכות ההערכה נשארת לא-נבדקת.
 
 ## חרדה, הטיה, ומי הפורמט מפלה
 

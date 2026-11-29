@@ -11,12 +11,16 @@ audience: [instructors, faculty developers]
 level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 translation_of: "concepts/curriculum-design"
-source_updated: "2026-11-28T03:30:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-08"
@@ -107,6 +111,8 @@ En læreplanskonsekvens av modellkapasitet er at AI-motstandsdyktig design utlø
 Det er strukturen, ikke promptformuleringen, som gjør AI-utkast pålitelige i produksjon: [[curriculum-as-code-instructional-design-2026|Paiva (2026)]]s Curriculum-as-Code-pipeline beskar konteksten aggressivt og genererte materialer seksjon for seksjon på tvers av 28 prosjektkontekster, noe som kuttet lærerens forberedelsestid fra omtrent åtte til to timer per undervisningsopplegg og ikke etterlot begrepsmessige eller matematiske [[hallucination-risk|hallusinasjoner]] for [[human-in-the-loop-ai|menneskelig gjennomgang]] å fange opp.
 
 [[lee-ai-convergence-curriculum-korean-university-2026|Lee, Ha og Lee (2026)]] tok en fullstendig telling av en hel læreplan snarere enn å ta ut emner som utvalg, og skilte eksplisitt AI-artikulerte emner (1.5 %) fra latente kandidater som allerede forutsatte AI (11.7 %), en kvantifisering av artikulasjonsgapet som argumenter for redesign på programnivå vanligvis påstår uten å måle.
+
+Et samdesignet alternativ rettet mot midten av en grad produserte fire kategorier av kapabilitet, bygget av 16 bachelor- og masterstudenter på kursbaserte programmer, 11 undervisningsansatte og 7 representanter fra utdanningsteknologibransjen på tvers av tre workshoper. Forskerne valgte ordet kapabiliteter framfor ferdigheter eller kompetanser, gjorde ingenting obligatorisk, og tilbød listen som et grunnlag for videre samtale snarere enn som utfall som skal bygges inn ([[bearman-capabilities-studying-with-ai-2026|Bearman, 2026]]).
 
 ## Forbindelser til beslektede begrep
 

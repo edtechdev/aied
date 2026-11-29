@@ -1,16 +1,20 @@
 ---
 title: NLP in der Bildung
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-18T18:50:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 confidence: medium
 technology: [educational-nlp, intelligent-tutoring, student-modeling, knowledge-tracing, adaptive-learning]
 pedagogy: [scaffolding, socratic-method]
 translation_of: concepts/educational-nlp
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-24T09:30:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -49,6 +53,7 @@ Natural Language Processing in der Bildung wendet rechnerische Methoden auf die 
 - **Erzeugter Text trägt seine eigene [[reading-education|Lesbarkeitslast]].** Clark et al. (2026) finden, dass neuere Modelle Konstruktionen übermäßig nutzen, die die Verarbeitungsliteratur mit Verstehenskosten verbindet — niederfrequente n-Gramme, gestapelte Nomina, denominale Verben, lange Dependenzen, reduzierte Objektrelativsätze —, relativ zu ihren eigenen bedeutungserhaltenden Paraphrasen und zu genreabgeglichenen menschlichen Baselines, und führen das Muster auf Post-Training zurück, das Informationsdichte statt Klarheit belohnt ([[clark-ai-generated-language-readability-2026|Clark, 2026]]). Die Messung von Textschwierigkeit gilt daher auch für das, was das Modell schreibt, nicht nur für den lernerorientierten Text, den es vereinfachen soll.
 
 - **Semantische Ähnlichkeit ist ein schwaches Signal für Curriculum-Ausrichtung.** Beim Screening von 3.837 dentalen Ziel–Abstract-Paaren beurteilten Embedding-Retrieval plus eine Prüfung auf natürliche Sprachinferenz 22.9% der Treffer mit hoher Ähnlichkeit (Kosinus 0.90–1.00) als neutral oder widersprüchlich und hoben die von Expertinnen und Experten markierte Genauigkeit von 0.69 auf 0.73 ([[nlp-reading-lists-dental-education-2026|Yasmin et al. (2026)]]).
+- **Segmentierung und Konzeptklassifikation speisen die Item-Generierung.** [[cassano-llm-mcq-video-transcripts-2026|Cassano et al. (2026)]] segmentieren MOOC-Videotranskripte nach Thema und extrahieren und klassifizieren dann Konzepte als essenziell, unterstützend oder organisatorisch, jeweils mit Titel, Auszug, eigenständiger Erklärung, Zeitstempeln und Kategorie. Die [[automated-question-generation|Fragegenerierung]] läuft anschließend auf der essenziellen Menge, und alle fünfzehn offenkundigen Item-Fehler gingen auf den Extraktionsschritt zurück.
 
 - **Diskursebenen-Klassifikation lokalisiert, was Oberflächenmerkmale verpassen.** Ein BERT-Modell, das nur auf seinen letzten vier Transformer-Schichten feinabgestimmt ist, klassifiziert benachbarte Satzpaare als kausal, kontrastiv, progressiv oder inkohärent und gibt den Bruchpunkt als Diagnose aus, wobei es ein mittleres F1 von mindestens 0.891 an 28.736 Satzpaaren erreicht ([[bert-discourse-english-teaching-2026|Wang et al., 2026]]).
 - **Modellierung ganzer Lektionen schlägt Äußerungsebenen-Klassifikation.** Das Bewerten gesamter Lektionstranskripte statt isolierter Äußerungen hob die Erkennung von Schlussfolgerungsketten um 14.2 Prozentpunkte gegenüber dem Stand der Technik diskriminativer Baselines, und das Hinzufügen eines dialektinvarianten kontrastiven Ziels senkte die False Negatives für African American Vernacular English um 18.4 Punkte ([[nspa-neuro-symbolic-pedagogical-alignment-2026|Fang und Liu, 2026]]).

@@ -1,7 +1,7 @@
 ---
 title: Pädagogiken und Lehrstrategien
 created: "2026-08-19T17:45:00-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 connected_faqs: [designing-ai-into-learning]
 type: concept
 foundations: [ai-education, learning-design]
@@ -9,10 +9,14 @@ pedagogy: [pedagogy]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/pedagogy
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:23:33-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -61,6 +65,7 @@ Die Wissensbasis dokumentiert eine reiche Menge einzelner Lehrstrategien und Pä
 Die [[research-methods-aied|Forschung]] untersucht Pädagogik an der Schnittstelle von KI und Lehren auf mehrere Weisen:
 
 - **KI als pädagogischer Agent.** KI-Werkzeuge verkörpern Pädagogiken — ein [[intelligent-tutoring|Tutor]], der auf [[socratic-method|sokratischem Fragen]] aufbaut, fordert Lernende zum Schlussfolgern auf, während ein antwortgenerierender Chatbot zu direkter Bereitstellung neigen kann (siehe [[reducing-ai-misuse|Missbrauch reduzieren]] dazu, warum die pädagogische Haltung bedeutsam ist). Die Literatur zu [[agentic-ai|agentischer KI]] zeigt, dass Agenten, die in Instruktionsdesigntheorie fundiert sind, rohes [[prompt-engineering|Prompting]] übertreffen. [[genai-didactic-pedagogical-mediator-2026|Moganadas et al. (2026)]] rahmen diese Rolle formal neu: statt eines dyadischen Modells aus Lehrkraft und [[student-modeling|Lernendenmodell]] mit GenAI als externem Zusatz oder Bedrohung schlagen sie ein verschachteltes **triadisches Modells aus Lehrkraft, lernender Person und GenAI** vor, in dem GenAI als begrenzter *didaktisch-pädagogischer Mediator* innerhalb eines gemeinsamen didaktischen Vermittlungsraums operiert, der von Einrichtungen und Akteuren bestimmt wird — und daraus fünf erforschbare Propositionen über Lernvermittlung, Verwandlung der Rolle der Lehrkraft, KI-Kompetenz und Handlungsfähigkeit der lernenden Person, KI-transparentes [[process-oriented-assessment|prozessorientiertes Assessment]] und institutionelle [[governance|Governance]] erwachsen.
+- **Fundierung ist strukturell, nicht stilistisch.** Über 25.795 generierte Instruktionsdesign-Szenarien in [[jeon-isd-agent-bench-2026|ISD-Agent-Bench]] übertrafen Agenten, die klassische ISD-Rahmenwerke mit Schlussfolgern kombinierten, sowohl rein theoriebasierte als auch rein technikbasierte Konfigurationen, was zeigt, dass pädagogische Fundierung ein architektonischer Vorteil und kein Prompting-Stil ist.
 - **Pädagogik bestimmt die Wirkung von KI.** Ein wiederkehrender Befund ist, dass *wie* KI genutzt wird ebenso viel zählt wie *ob* sie genutzt wird. [[instructional-guidance-genai-learning|Forschung zu Instruktionsanleitung]] und [[generative-ai-guardrails-harm-learning|RCTs zu Tutoren mit Leitplanken]] zeigen, dass dieselbe KI je nach pädagogischer Hülle schaden oder helfen kann (Hinweise gegenüber Antworten, strukturierte gegenüber offener Nutzung).
 - **Pädagogisches Wissen überwiegt technisches Wissen.** Über 46 Lehrkräfte und 2,832 Lernende sagte pädagogisches KI-Wissen der Lehrkräfte die Wahrnehmungen der Lernenden von KI für das Gemeinwohl und ihre Absicht voraus, KI zu lernen, während technisches Wissen allein unzureichend war — und keines sagte das KI-Wissen der Lernenden voraus ([[pedagogy-first-technology-second-teacher-knowledge-2026|Shen et al. (2026)]]).
 - **Das Auslagern administrativer Arbeit ist, wo KI am klarsten beiträgt.** Ein PRISMA-Review von 28 Studien fand, dass KI am häufigsten Unterrichtsplanung und [[assessment|Assessment-Design]] verbesserte, wobei ihr am meisten berichteter Nutzen die Automatisierung von Benotung, Feedback und Fortschrittsüberwachung war (18 Studien, 64.2%) —, während pädagogische Ausrichtung die am häufigsten genannte Herausforderung war (14) ([[kibar-ilgaz-ai-instructional-design-review-2026|Kibar & Ilgaz (2026)]]).

@@ -1,17 +1,21 @@
 ---
 title: Collaborazione tra esseri umani e IA
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-29T03:05:00-05:00"
+updated: "2026-11-29T13:23:43-05:00"
 type: concept
 confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
 translation_of: concepts/human-ai-collaboration
-source_updated: "2026-11-24T13:05:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -110,6 +114,8 @@ Questo rende la collaborazione tra esseri umani e IA un costrutto *pedagogico* a
 - **La rotazione dei ruoli è una leva di collaborazione indipendente dall'IA.** [[zhu-ai-pair-programming-secondary-2026|Zhu et al. (2026)]] hanno trovato che la rotazione dei ruoli pilota-navigatore nella programmazione in coppia riduceva il carico cognitivo e l'ansia da programmazione sia con sia senza supporto dell'IA, quindi parte del beneficio appartiene all'abbinamento umano anziché allo strumento.
 
 - **La competenza come delega responsabile.** [[li-human-ai-professional-competence-2026|Li e Torrisi-Steele (2026)]] introducono la Professional Competence umano–IA e, su 560 discenti e 240 docenti, trovano che la sola delega cognitiva non la predice (β = −.041, p = .242) mentre la proprietà cognitiva e il giudizio esperienziale sì; anche i docenti separano un'esecuzione delegabile da una verifica e un giudizio non delegabili.
+
+L'unità della collaborazione è descritta anche come una triade anziché una diade. In questa lettura il sistema contribuisce contenuti dialogicamente responsivi mentre la responsabilità epistemica resta all'umano, e la competenza che la sostiene è il ragionamento generativo–valutativo su un terzo elemento il cui contributo deve a sua volta essere valutato ([[conrad-dyad-triad-human-ai-collaboration-2026|Conrad, 2026]]). La modalità di fallimento che vi si nomina è la delega reciproca, in cui il compito è sia progettato sia completato dal sistema e alla persona non resta che leggere il risultato.
 
 ## Connessioni
 

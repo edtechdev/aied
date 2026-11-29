@@ -1,7 +1,7 @@
 ---
 title: AIリテラシー
 created: "2026-10-10T21:52:44-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 foundations: [academic-integrity, ai-education, ai-literacy, educational-development]
 technology: [generative-ai, llm]
@@ -11,10 +11,14 @@ connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence, faculty-ai-com
 confidence: high
 connected_resources: [education-agent-skills, eduprompts, mglearn, onmicro-ai, playlab, pressing-prompts, student-guide-to-ai, vibes-diy, fpds-apps-and-resources, okstate-ai-oer-case-studies-doers-2026, luddy-ai-teaching-gallery]
 translation_of: concepts/ai-literacy
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -36,6 +40,7 @@ connected_articles: [age-tiered-ai-literacy-guidebooks-2026, ago-prompt-literacy
 connected_videos: [a-new-ai-literacy]
 connected_podcasts: [ai-literacy-output-versus-system, performance-illusion]
 ---
+
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
 > **AIリテラシー** — 教育の文脈においてAI[[ai-technologies|技術]]を理解し、評価し、効果的に活用するために必要な知識、技能、批判的な態度のことです。AIリテラシーは、AIの仕組みについての基礎的な理解、AIツールを使いこなす実践的な能力、AIの出力の批判的な[[ai-ed-evaluation|評価]]、そしてAIの社会的な含意についての倫理的な自覚にわたります。
@@ -99,6 +104,8 @@ connected_podcasts: [ai-literacy-output-versus-system, performance-illusion]
 **次元の集合は、誰が教えられるかによって変わります。**[[feng-ai-literacy-psychological-dimensions-2026|Feng and Carolus (2026)]]は、2,642件の記録を58件の学校教育研究に絞り込み、ひとつの名前の下に3つの構成概念があることを見出しました。教師向けの6次元、学生向けの8次元、そして管理者向けの意思決定志向の集合です。AIの知識と技能、倫理と社会的含意、生成的AIの能力、そして心理的な次元は、3つすべてに共有されています。心理的な次元は、認知的な要素(推論が20研究、[[metacognition|メタ認知]]が8、認知的レディネスが7)と、非認知的な要素(態度が16、[[self-efficacy|自己効力感]]が9、動機づけが9、感情的なレディネスが6)に分かれます。
 
 最近の調整媒介分析は、この発達についての主張にメカニズムを与えます。[[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan, Fang and Zou]]は学部生421人を調査し、GenAIの利用と自己申告の批判的思考との関連の71.98%を[[feedback|フィードバック]]・リテラシーが担っており、媒介変数がモデルに入ると直接経路は非有意になったことを見出しました。省察的思考がその構造を調整しました。省察が高いとき、効果はほとんど完全に[[feedback-literacy|フィードバック・リテラシー]]を通じて流れ、省察が低いときには利用が直接的に批判的思考と関連しました。技能だけの説明なら便益と誤読するであろうパターンです。
+
+較正には第二の対象があります。出力をどこまで信頼すべきかだけでなく、証拠がないことが何を正当化するかです。新規性の判定——「この主張を行っている先行研究は見つかりませんでした。したがって新規に見えます」——は、検索と比較と、検出されなかったことからの推論を束ねており、この3つは独立に失敗しうるため、同じ一文が、検索についてはよく較正されていながら、主張についてはひどく較正を欠くことがありえます（[[bellingham-novelty-assessment-ai-literacy-2026|Bellingham & Alrofiai, 2026]]）。彼らが導く規律は主張の較正、すなわち「もっと検索するか、もっと主張を控えるか」であり、これはプロンプトの技能を、答えの背後にある探究が何を支えうるかについての判断へと変えます。
 
 ## AIリテラシーはどう発達するか
 

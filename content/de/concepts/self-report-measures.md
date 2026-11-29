@@ -1,7 +1,7 @@
 ---
 title: Selbstauskunftsmaße
 created: "2026-09-12T11:05:00-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [self-efficacy, student-engagement]
@@ -14,10 +14,14 @@ connected_faqs: [evaluating-ai-interventions-methods, does-ai-help-students-lear
 confidence: high
 methods: [quantitative-research, research-methods-aied, qualitative-research]
 translation_of: concepts/self-report-measures
-source_updated: "2026-11-16T09:58:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -54,7 +58,7 @@ Das ist keine Schwäche, für die man sich entschuldigen müsste. Viele interess
 
 ## Was Selbstauskunft etablieren kann und was nicht
 
-Selbstauskunft ist gut geeignet für Haltungen, Überzeugungen, Absichten, Wahrnehmungen eines Werkzeugs, affektive Zustände, und selbst beurteilte Zuversicht oder Schwierigkeit. Ein Scoping-Review von 394 GenKI-Hochschulstudien fand, dass Erhebungsskalen die am häufigsten berichtete Bewertungsmethode waren (269 Studien, 68,3%), vor Tests/Quizzes/Rubriken (185, 47,0%) und Artefakt-Analyse (167, 42,4%) ([[mapping-genai-higher-ed-scoping-review|Lin et al. (2026)]]). Sie ist schlecht geeignet für Verhalten, und sie kann Lernen überhaupt nicht messen: der Glaube einer Person, etwas gelernt zu haben, ist selbst eine Wahrnehmung, und die Wissensbasis behandelt wahrgenommenes Lernen als von [[learning-gains|Lernzuwächsen]] verschiedene Größe.
+Selbstauskunft ist gut geeignet für Haltungen, Überzeugungen, Absichten, Wahrnehmungen eines Werkzeugs, affektive Zustände, und selbst beurteilte Zuversicht oder Schwierigkeit. Ein Scoping-Review von 394 GenKI-Hochschulstudien fand, dass Erhebungsskalen die am häufigsten berichtete Bewertungsmethode waren (269 Studien, 68,3%), vor Tests/Quizzes/[[rubrics|Rubriken]] (185, 47,0%) und Artefakt-Analyse (167, 42,4%) ([[mapping-genai-higher-ed-scoping-review|Lin et al. (2026)]]). Sie ist schlecht geeignet für Verhalten, und sie kann Lernen überhaupt nicht messen: der Glaube einer Person, etwas gelernt zu haben, ist selbst eine Wahrnehmung, und wahrgenommenes Lernen ist eine von [[learning-gains|Lernzuwächsen]] verschiedene Größe.
 
 Die Folge ist eine Menge von Behauptungen, die in einem Ergebnisteil ähnlich aussehen, sich in ihrer Stärke aber unterscheiden:
 
@@ -79,7 +83,7 @@ Aus Selbstauskunft abgeleitete Profile verhalten sich gleich. [[najem-behavioral
 
 Verhaltensspuren können Lernende trennen, die eine Selbstauskunftsskala nicht kann: [[cognitive-offloading-llm-synthesis-writing|Poquet et al. (2026)]] fanden, dass selbst berichtete kognitive Last sich nicht signifikant über Auslagerungsprofile hinweg unterschied, die von 80% bis 2% an Aufsatzautorenschaft reichten, während die stärksten Auslagerer dennoch die höchste geistige Anstrengung berichteten.
 
-[[ai-literacy-assessment-misalignment|Eine Studie, die parallele Selbstauskunfts- und objektive Maße der KI-Kompetenz von Lehrkräften baute]] fand **schwache Übereinstimmung zwischen dem Selbstauskunfts- und den objektiven Faktoren (r = 0.07 bis r = 0.24)** in einer Stichprobe von 288 Lehrkräften, wobei konfirmatorische Faktorenanalyse die Konstruktvalidität beider Maße stützte und dabei eine **niedrige Korrelation zwischen dem Selbstauskunfts- und den objektiven Faktoren** zeigte. Die beiden Instrumente waren glaubwürdig; sie maßen schlicht verschiedene Dinge. In der vollen Stichprobe von 288 Lehrkräften liefen die Korrelationen zwischen den objektiven und den selbst berichteten Faktoren von r = 0.07 bis r = 0.24, und [[latent-profile-analysis|latente Profilanalyse]] fand 43 Lehrkräfte, die sich selbst hoch bewerteten, während sie im objektiven Maß niedriger abschnitten, gegenüber 59, die das umgekehrte Muster zeigten.
+[[ai-literacy-assessment-misalignment|Eine Studie, die parallele Selbstauskunfts- und objektive Maße der KI-Kompetenz von Lehrkräften baute]] fand **schwache Übereinstimmung zwischen dem Selbstauskunfts- und den objektiven Faktoren (r = 0.07 bis r = 0.24)** in einer Stichprobe von 288 Lehrkräften, wobei konfirmatorische Faktorenanalyse die Konstruktvalidität beider Maße stützte und dabei eine **niedrige Korrelation zwischen dem Selbstauskunfts- und den objektiven Faktoren** zeigte. Die beiden Instrumente waren glaubwürdig; sie maßen schlicht verschiedene Dinge. In der vollen Stichprobe von 288 Lehrkräften liefen die Korrelationen zwischen den objektiven und den selbst berichteten Faktoren von r = 0.07 bis r = 0.24, und [[latent-profile-analysis|latente Profilanalyse]] fand 43 Lehrkräfte, die sich selbst hoch bewerteten, während sie im objektiven Maß niedriger abschnitten, gegenüber 59, die das umgekehrte Muster zeigten. Zwei Items können die Lücke selbst erzeugen: In [[martinez-genai-accessibility-minnesota-educators-2026|einer Befragung von Lehrkräften in Minnesota]] befürworteten 83,1 %, dass generative KI der Zugänglichkeit nützt, während 31,9 % berichteten, sie zu diesem Zweck zu nutzen. Das zweite Item war eine Mehrfachauswahl, sodass ein Nicht-Ankreuzen „nutzt nicht“ mit „hat die Option nicht gesehen“ vermengt — ein Artefakt der Itemformulierung, kein Befund über Lehrkräfte.
 
 [[jin-glat-genai-literacy-assessment|GLAT]] erreicht dieselbe Schlussfolgerung aus der anderen Richtung: sein 20-Item-Leistungstest sagte Leistung bei [[generative-ai|GenAI-]]gestützten Lernaufgaben in einer Intra-Subjekt-Studie mit 83 Lernenden voraus, **während selbst berichtete ChatGPT-Kompetenz es nicht tat**. Die Rahmung der Autoren ist unverblümt — Instrumente in diesem Bereich stützen sich überwältigend auf selbst berichtete Befragungen, „which capture perceived rather than actual competence and are prone to bias and overestimation“.
 
@@ -160,6 +164,8 @@ Die konstruktiven Antworten der Wissensbasis sind konsistent, und keine erforder
 - **Verhalten an einer Rubrik bewerten, statt danach zu fragen.** [[adaptive-pretesting-retention|Arbeit zur Behaltensleistung]] behandelt Übungsanstrengung als Verhaltensindikator, abgeleitet aus Interaktionslogs, ausdrücklich nicht als Maß des internen [[motivation|motivationalen]] Zustands.
 - **Triangulieren.** [[genai-over-reliance-learning-2026|Mixed-Method-Designs]] und [[mixed-methods-research|Mixed-Methods-Forschung]] allgemein handeln Stichprobengröße gegen die Fähigkeit, eine Datenquelle gegen die andere zu prüfen; [[ai-vocational-education-training-review|ein systematischer Review zur Berufsbildung]] ist instruktiv für das Ungleichgewicht, indem er vermerkt, dass unter den von ihm untersuchten quantitativen Studien 2 ausschließlich auf Selbstauskunft bauten, während 5 nur objektive Maße nutzten.
 - **Das Ergebnis messen, um das es geht.** Wenn die Behauptung über Lernen ist, müssen [[learning-gains|Lernzuwächse]] gemessen werden, nicht aus Zufriedenheit erschlossen.
+
+- **Selbstauskünfte gegen den Datensatz prüfen.** [[pinto-student-ownership-ai-agents-code-2026|Pinto et al. (2026)]] fragten 33 Studierende der Softwaretechnik, was sie geschrieben hatten, und verglichen die Antworten mit ihrer eigenen Commit-Historie: die berichtete Urheberschaft stand in keinem Zusammenhang damit, was die Commits ausweisen, sodass die eigene Darstellung ihres Beitrags diesen nicht ersetzen konnte.
 
 ## Wie man eine Selbstauskunftbehauptung liest
 

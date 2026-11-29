@@ -1,7 +1,7 @@
 ---
 title: نقل التعلّم
 created: "2026-10-12T18:36:00-04:00"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, metacognition, scaffolding, transfer-of-learning]
@@ -12,6 +12,10 @@ translation_of: concepts/transfer-of-learning
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-12"
@@ -20,7 +24,7 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-updated: "2026-11-22T16:05:00-05:00"
+updated: "2026-11-29T12:46:38-05:00"
 connected_concepts: [pedagogical-patterns, metacognition, desirable-difficulties, cognitive-offloading, scaffolding, sociocultural-learning, intelligent-tutoring, k-12, self-regulated-learning, learning-theories, productive-failure]
 connected_articles: [yan-agentivism-learning-theory-ai-2026, layer-sensitive-cognitive-offloading-writing-2026, stanford-evidence-base-ai-k12-2026, educational-llm-alignment, cognitive-offloading-speedup-illusion, vibe-compiler-metacognition-genai-agency-2026, learnity-graphs-lifelong-learning-framework-2026, young-people-learning-generative-ai-rapid-review-2026, puech-pedagogical-steering-llm-productive-failure-2025, rachatasumrit-example-problem-ratio-2026, ai-particle-physics-education-redesign-2026, shi-genai-experiential-learning-management-education-2026, ai-speaking-practice-communicative-readiness-2026, aifred-desk-robotic-ai-guidance-2026, cognitive-washout-ai-skill-decay-2026]
 ---
@@ -78,6 +82,8 @@ connected_articles: [yan-agentivism-learning-theory-ai-2026, layer-sensitive-cog
 **الإسناد الحسّاس للطبقات والنقل.** يختبر [[layer-sensitive-cognitive-offloading-writing-2026|تشين (2026)]] تمييز سالومون وبيركنز وغلوبرسون "الآثار مع تقنية مقابل الآثار لدىها" مباشرةً في الكتابة المساعدة بـ [[generative-ai|الذكاء الاصطناعي التوليدي]]: فوجدت تجربة شبه تجريبية مدّتها ثمانية أسابيع أن التعاون المفتوح مع الذكاء الاصطناعي عظّم أداء الكتابة المدعومة لكنه أنتج *أدنى* مخرجات النقل القريب المستقل الخالي من الذكاء الاصطناعي، بينما حفظ الدعم المحدود بالتأمل الكفاءة المستقلة. وتنبأت طبقات الإسناد الأعمق (الاستدلال، والبنية) بنقلٍ أسوأ من الطبقات السطحية (القواعد). وهذا دليل صفّي مباشر على أن مكاسب أداء الذكاء الاصطناعي *مع*-الدعم لا تنتقل إلى الأداء المستقل *لدى*-الدعم — وأن عمق التفويض، لا مجرّد استخدام الذكاء الاصطناعي من عدمه، هو ما يشكّل النقل.
 
 ويأتي مثيلٌ مكمّل، وإن كان مُلتبَساً، من [[physics-education|الفيزياء]]: إذ أرغم إعادة تصميم جامعة بوخوم لـ Ruhr لمقرر تمهيدي في الفيزياء النووية وجزيئاتها ([[ai-particle-physics-education-redesign-2026|ميخاسينكو وزملاؤه، 2026)]] الطلاب على إنجاز مشكلات بحثية تعاونية غنية بالموارد بمساعدة الذكاء الاصطناعي بنجاح، مع أن أولئك الطلاب أنفسهم حقّقوا متوسط 20.6/80 في امتحان كتابي تقليدي غير مساعد، مع عجز عدة محاولات جادة عن إكمال حسابات معيارية. ويقرأ المؤلفون ذلك دليلاً على أن الأداء المساعد لا ينتقل تلقائياً إلى الأداء غير المطلوب، وعلاجهم هو التصميم المقصود: جعل الامتحان الكتابي المحدّد الوحيد للدرجة، وإطلاق المشكلات التعليمية مسبقاً حتى يصير وقت الصفّ نقاشاً مُحضَّراً، وإضافة تحضير متطلّب سابق وأمثلة مُنجَزة وتثبيت حول العمل الاستكشافي المُتاح فيه الذكاء الاصطناعي.
+
+وصورتها المعكوسة هي [[deskilling|فقدان المهارة]]، حيث لا تتشكّل القدرة قطّ أو تتلاشى لعدم الاستخدام.
 
 ## الشروط الداعمة للنقل الإيجابي
 

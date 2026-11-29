@@ -1,7 +1,7 @@
 ---
 title: AI-kompetanse
 created: "2026-10-15T14:22:00-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 foundations: [academic-integrity, ai-education, ai-literacy, educational-development]
 technology: [generative-ai, llm]
@@ -11,10 +11,14 @@ connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence, faculty-ai-com
 confidence: high
 connected_resources: [education-agent-skills, eduprompts, mglearn, onmicro-ai, playlab, pressing-prompts, student-guide-to-ai, vibes-diy, fpds-apps-and-resources, okstate-ai-oer-case-studies-doers-2026, luddy-ai-teaching-gallery]
 translation_of: "concepts/ai-literacy"
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "*Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-15"
@@ -36,6 +40,7 @@ connected_articles: [age-tiered-ai-literacy-guidebooks-2026, ago-prompt-literacy
 connected_videos: [a-new-ai-literacy]
 connected_podcasts: [ai-literacy-output-versus-system, performance-illusion]
 ---
+
 *Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare.*
 
 > **AI-kompetanse** — de kunnskaper, ferdigheter og kritiske holdninger som trengs for å forstå, vurdere og effektivt bruke AI [[ai-technologies]] i utdanningskontekster. AI-kompetanse spenner over grunnleggende forståelse av hvordan AI fungerer, praktisk kompetanse i å bruke AI-verktøy, kritisk [[ai-ed-evaluation|vurdering av AI]]-resultat og etisk bevissthet om AI:s samfunnsmessige konsekvenser.
@@ -99,6 +104,8 @@ Faglig verifisering setter den samme målestokken enda høyere. [[vega-baudrit-g
 **Dimensjonssettet avhenger av hvem som undervises.** [[feng-ai-literacy-psychological-dimensions-2026|Feng og Carolus (2026)]] screenet 2642 oppføringer ned til 58 skolestudier og fant tre konstrukter under ett navn: seks dimensjoner for lærere, åtte for elever og et beslutningsorientert sett for skoleledere. AI-kunnskap og -ferdigheter, etikk og samfunnsmessige konsekvenser, generativ-AI-kompetanse og en psykologisk dimensjon er felles for alle tre. Den psykologiske dimensjonen deler seg i kognitive elementer — resonnering i 20 studier, [[metacognition|metakognisjon]] i 8, kognitiv beredskap i 7 — og ikke-kognitive, med holdninger i 16, [[self-efficacy|mestringstro]] i 9, motivasjon i 9 og emosjonell beredskap i 6.
 
 En fersk moderert mediering gir denne utviklingspåstanden en mekanisme. [[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan, Fang og Zou]] undersøkte 421 bachelorstudenter og fant at [[feedback|tilbakemeldingskompetanse]] bar 71.98 % av sammenhengen mellom GenAI-bruk og selvrapportert kritisk tenkning, mens den direkte banen ble ikke-signifikant da mediatoren kom inn. Refleksiv tenkning modererte strukturen: ved høy refleksjon gikk effekten nesten helt gjennom [[feedback-literacy|tilbakemeldingskompetanse]], mens bruk ved lav refleksjon var direkte assosiert med kritisk tenkning — mønsteret en rent ferdighetsbasert forklaring ville mistolke som en gevinst.
+
+Kalibrering har et andre objekt: ikke bare hvor langt en skal stole på et resultat, men hva fravær av bevis gir grunnlag for. En nyhetsdom — «jeg fant ikke tidligere arbeid som gjør dette argumentet; det fremstår som nytt» — pakker sammen et søk, en sammenligning og en slutning fra fravær av funn, og de tre kan svikte uavhengig, så samme setning kan være godt kalibrert om søket og dårlig kalibrert om påstanden ([[bellingham-novelty-assessment-ai-literacy-2026|Bellingham & Alrofiai, 2026]]). Disiplinen de utleder, er påstandskalibrering, søk mer eller hevd mindre, som gjør en promptferdighet om til en dømmekraft om hva undersøkelsen bak et svar kan understøtte.
 
 ## Hvordan AI-kompetanse utvikles
 

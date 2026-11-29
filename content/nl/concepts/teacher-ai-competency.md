@@ -12,11 +12,15 @@ level: [k 12, higher ed]
 confidence: high
 connected_resources: [claw-ed, eduprompts, playlab, teacher-hive, teacherserver]
 translation_of: concepts/teacher-ai-competency
-source_updated: "2026-11-29T02:40:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -160,6 +164,8 @@ Training zonder roostertijd bereikt studenten niet. De vierlandenreview van iRAI
 Een psychometrische studie ontwikkelde de Teachers' AI Literacy Scale (TAILS) om AI-geletterdheid specifiek binnen [[teacher-education|lerarenopleiding voor talen]] te meten, waarbij de zes dimensies van het ED-AI-kader geoperationaliseerd werden. De ontwikkeling van het instrument vult een leemte in assessments die zich richten op studenten of algemene gebruikers, en ondersteunt de meting van AI-competentie van docenten.
 
 Het instrumentarium zelf is sindsdien gereviewd. [[assessing-teachers-ai-literacy-measurement-tools-2026|Zainal, Mohd Matore en Maat's systematische review uit 2026 van meetinstrumenten voor AI-geletterdheid van docenten]] beoordeelde 33 instrumenten gepubliceerd tussen 2019 en 2025 en vond het veld methodologisch monotoon: 31 (93,9%) zijn zelfrapportageschalen van waargenomen vertrouwen, slechts twee (6,1%) toetsen kennis objectief, en geen enkel gebruikt prestatiegebaseerde taken. Interne consistentie was het sterkste kwaliteitsdomein (28 van 33 op niveau A) en eerlijkheid het zwakste, met vijf instrumenten (15,2%) die bewijs van meetinvariantie of differentieel itemfunctioneren rapporteerden. De inhoud loopt ook achter op de technologie, aangezien 29 instrumenten (87,9%) zich richten op algemene AI-concepten en slechts vier (12,1%), alle uit 2025, op generatieve AI ingaan.
+
+[[wu-yi-wang-genai-readiness-scale-teachers-2026|Wu, Yi en Wang (2026)]] bouwden de GAIRS-T om te dekken wat die instrumenten weglaten: de taakverdeling tussen mens en AI, en kritische agency — de twee dimensies die beschrijven wat een docent delegeert en wat hij controleert. Bij 284 Chinese K-12-docenten paste het zesfactorenmodel goed (CFI = 0,985, RMSEA = 0,044).
 
 Het bewijs dat een programma competentie kan verschuiven is dunner dan de instrumentliteratuur. [[khayitov-preservice-teacher-ai-competence-quasi-experiment-2026|Khayitov (2026)]] rapporteert een quasi-experiment bij zes Oezbeekse instellingen waarbij het aandeel aanstaande docenten op het hoge niveau steeg van 13,9% naar 47,9%, maar de uitkomst bleef bewaard als geaggregeerde frequenties en elke student werd beoordeeld door de eigen docent.
 

@@ -1,7 +1,7 @@
 ---
 title: רווחי למידה
 created: "2026-10-12T22:20:00-04:00"
-updated: "2026-11-23T12:00:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 assessment: [assessment]
 audience: [learners]
@@ -11,10 +11,14 @@ connected_faqs: [top-10-findings-ai-education-instructors, research-gaps-aied, d
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-gains
-source_updated: "2026-11-21T02:34:45-05:00"
+source_updated: "2026-11-24T09:30:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -105,6 +109,8 @@ connected_articles: [absent-cognitive-baseline-2026, ai-assisted-collaborative-l
 - **AI עלול לפגוע ב[[teacher-role|הוראה]] ובהישג עבור חלק.** [[genai-can-harm-teaching-rct-2026|RCT של GenAI המיועד למורים]] מצא שסטודנטים של מורים מתחת-לחציון איבדו קרקע (−0.129 SD).
 - **שימוש לרעה ברמזים מתקשר לפחות למידה.** [[lak2026-hint-button-unproductive-use|מחקר כפתור הרמז]] מראה שיותר רמזים, בשימוש לא-פרודוקטיבי, מתקשרים לפחות למידה.
 - **רווחי התכנות המטא-אנליטיים הם אשלייתיים.** [[genai-meta-analysis-programming-learning|מטא-האנליזה של GenAI-ותכנות]] מוצאת רווחי פרודוקטיביות גדולים אך אין רווח למידה משמעותי (g ≈ 0), המפרידה יעילות-משימה מלמידה מתמשכת.
+
+- **אפס מדויק בניסוי CAL [[adaptive-learning|אדפטיבי]] גדול.** בקרב 8,647 תלמידים ב‑105 בתי ספר יסודיים כפריים בסין, תוכנית אדפטיבית מונעת-בינה מלאכותית השיגה −0.037 סטיות תקן לעומת גרסה לא-אדפטיבית מותאמת, כאשר המרווח שולל כל דבר מעל כ‑+0.01 סטיות תקן. לעומת היעדר CAL כלל, האומדן היה −0.036 סטיות תקן, ואף שלישון הישג בסיס לא הראה אפקט חיובי; CAL רגיל אכן הניב רווח מתון לתלמידים בשלישון האמצעי ([[ma-ai-cal-rct-rural-china-2026|Ma et al., 2026]]).
 
 **השפעות מותנות ומעורבות (ההקשר קובע את הכיוון):**
 - **העיצוב הוא מכריע.** אותה מחלקת כלי יכולה להיות רווח חזק או נזק נטו בהתאם לקונפיגורציה ([[generative-ai-guardrails-harm-learning|Bastani, 2025]], [[stanford-evidence-base-ai-k12-2026|Walker (2026)]]).

@@ -1,7 +1,7 @@
 ---
 title: 教授と教師の役割
 created: "2026-10-10T22:55:24-04:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [ai-literacy, educational-development, learning-design, teacher-ai-competency]
 pedagogy: [scaffolding]
@@ -11,11 +11,15 @@ level: [k 12, higher ed]
 connected_faqs: [top-10-findings-ai-education-instructors, ai-save-instructor-time, faculty-ai-competencies, faculty-development-ai, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 
 confidence: high
-source_updated: "2026-11-25T07:20:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_of: concepts/teacher-role
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -111,6 +115,8 @@ connected_podcasts: [teacher-role-curator-of-learning]
 これらの役割は、教師の仕事を[[distributed-cognition|分散認知]]、[[situated-learning|状況学習]]、[[embodied-learning|身体性に基づく学習]]、[[critical-pedagogy|批判的教育学]]に結びつけ、単なる利用者ではなく AI に[[sociocultural-learning|媒介された学習]]の設計者かつ倫理的な導き手として教師を再枠づけます。
 
 - **AI に支援された決定は、行動のデータが得られるところに集中する。** [[ai-supported-lecturer-decision-making-2026|Köroğlu 他 (2026)]]は、27の実証研究(2016–2025)をレビューし、8つの講師の決定の種類を同定して、AI の支援が指導、[[feedback|フィードバック]]フィードバック、[[assessment|評価]]の決定に集中し、カリキュラム、学習環境、情緒的、倫理的、管理的な決定がめったに支援されていないことを見出しました。[[learning-analytics|ラーニングアナリティクス]]のダッシュボードが最も一般的なシステムで、テキストとログのデータをパフォーマンスと関与の行動指標に処理していました。レビューされたコーパスにおいては、[[multimodal|マルチモーダル]]なデータと相互作用に基づくデータ、主体性を持つシステム、認知的・メタ認知的・[[motivation|動機づけ]]的・情緒的な成果はすべて比較的まれでした。教育者にとっての実践的な読みは、AI の道具が開く決定の空間が、それが表示するデータによって制約されるということです。したがって道具の選択は、どの教育上の決定に資源が与えられているかについての選択でもあるのです。
+
+置き換えは、尋ねられたどの集団からも拒まれ、委譲可能とみなされる範囲は狭いものです。教育者、学生、教育開発者から抽出された20名の参加者では、技術は置換ではなく支援として枠づけられました。参加者が手放すとした役割の部分は情報の伝達だけで、判断、診断、説明責任は縮小するのではなく拡大すると語られています（[[krebs-educator-roles-higher-education-interviews-2026|Krebs 他 (2026)]]）。その説明の緊張は内的なものです。同じ参加者が、役割は拡大しており境界を定めるのが難しくなっていると述べており、これは置き換えの物語にも単純な増強の物語にも当てはまりません。
 
 ## 教育者は AI に合わせて教授の実践をどう適応させるべきか
 

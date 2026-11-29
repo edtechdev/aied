@@ -1,7 +1,7 @@
 ---
 title: Apprendimento multilingue
 created: "2026-10-14T22:40:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:23:43-05:00"
 connected_resources: [mglearn]
 type: concept
 technology: [llm]
@@ -9,10 +9,14 @@ ethics: [culturally-relevant-pedagogy, digital-divide, equity-in-ai-education, g
 discipline: [language learning]
 confidence: medium
 translation_of: concepts/multilingual-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -58,6 +62,8 @@ L'apprendimento multilingue è una dimensione fondativa di equità dell'[[ai-edu
 ## Equità e pedagogia
 
 L'AI multilingue deve andare oltre la traduzione per riflettere una [[culturally-relevant-pedagogy|pedagogia culturalmente rilevante]] — generando contenuti che siano appropriati linguisticamente e contestualmente. Gli studi sulla [[llm-cultural-relevance-k12|rilevanza culturale degli LLM nella K-12]] e sullo [[scaffolding-critical-engagement-genai-minority-students|engagement critico con GenAI tra gli studenti appartenenti a minoranze]] mostrano che l'allineamento linguistico e culturale plasma il fatto che gli studenti ne traggano effettivamente beneficio. Se non affrontato, il bias monolingue nell'AI approfondisce il [[digital-divide|divario digitale]] e mina l'[[equity-in-ai-education|equità]] nel [[global-south|Sud del mondo]].
+
+Un audit dei principi sull'IA legati all'istruzione di 28 università australiane ha trovato che nessuna delle 28 affronta gli studenti di madrelingua non inglese. Le uniche menzioni della lingua erano un uso consentito alla Edith Cowan e un divieto di traduzione con l'IA alla Bond, il che lascia la questione ai singoli corsi anziché al principio istituzionale ([[gu-cultural-sensitivity-ai-principles-2026|Gu, 2026]]).
 
 Il translanguaging è una possibilità che i [[conversational-ai|chatbot]] generativi aggiungono e che gli strumenti linguistici precedenti non offrivano. In una [[meta-analysis-systematic-review|revisione sistematica]] di 24 studi, gli apprendenti chiedevano frasi e spiegazioni contestualizzate nella propria lingua come ponte verso la lingua d'arrivo — un uso che i revisori classificano come una nuova sotto-possibilità anziché come una versione riconfezionata di una esistente ([[genai-chatbots-language-learning-affordances-review-2026|Lopez e Arabadzhy (2026)]]).
 

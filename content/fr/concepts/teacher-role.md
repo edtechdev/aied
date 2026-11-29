@@ -1,7 +1,7 @@
 ---
 title: "L'enseignement"
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [ai-literacy, educational-development, learning-design, teacher-ai-competency]
 pedagogy: [scaffolding]
@@ -12,10 +12,14 @@ connected_faqs: [top-10-findings-ai-education-instructors, ai-save-instructor-ti
 
 confidence: high
 translation_of: concepts/teacher-role
-source_updated: "2026-11-25T07:20:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -113,6 +117,8 @@ Des travaux récents déploient la métaphore de l'orchestration en des conceptu
 Ces rôles relient le travail enseignant à la [[distributed-cognition|cognition distribuée]], à l'[[situated-learning|apprentissage situé]], à l'[[embodied-learning|apprentissage incarné]] et à la [[critical-pedagogy|pédagogie critique]], et recadrent l'enseignant comme un concepteur et un guide éthique de l'[[sociocultural-learning|apprentissage médié par l'IA]] plutôt que comme un simple utilisateur.
 
 - **Les décisions assistées par l'IA se concentrent là où des données comportementales sont disponibles.** [[ai-supported-lecturer-decision-making-2026|Köroğlu et al. (2026)]] ont passé en revue 27 études empiriques (2016–2025) et identifié huit types de décision des enseignants-chercheurs, constatant que le soutien par l'IA se concentrait sur les décisions pédagogiques, de [[feedback|rétroaction]] et d'[[assessment|évaluation]], tandis que les décisions curriculaires, relatives à l'environnement d'apprentissage, émotionnelles, éthiques et administratives étaient rarement soutenues. Les tableaux de bord d'[[learning-analytics|analytiques de l'apprentissage]] constituaient le système le plus courant, traitant les données textuelles et de journal en indicateurs comportementaux de performance et d'engagement ; les données [[multimodal|multimodales]] et interactionnelles, les systèmes agentiques et les résultats cognitifs, métacognitifs, [[motivation|motivationnels]] et affectifs étaient tous comparativement rares dans les études examinées. La lecture pratique pour les enseignants est que l'espace décisionnel qu'un outil d'IA ouvre est borné par les données qu'il affiche, si bien que le choix d'un outil est aussi un choix quant aux décisions d'enseignement qui sont dotées de ressources.
+
+Le remplacement est rejeté par tous les groupes interrogés, et ce qui est jugé délégable est étroit. Sur 20 participants issus des enseignants, des étudiants et des développeurs pédagogiques, la technologie était cadrée comme une assistance plutôt qu'une substitution : la seule part du rôle que les participants céderaient est la transmission d'informations, tandis que le jugement, le diagnostic et la responsabilité étaient décrits comme s'élargissant plutôt que se rétrécissant ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). La tension de ce récit lui est interne : les mêmes participants décrivaient le rôle comme croissant et comme plus difficile à délimiter, ce qui ne correspond ni au récit du remplacement ni à celui d'une simple augmentation.
 
 ## Comment les enseignants devraient adapter leurs pratiques à l'IA
 

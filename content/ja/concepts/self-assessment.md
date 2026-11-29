@@ -1,7 +1,7 @@
 ---
 title: 自己評価
 created: "2026-10-10T22:53:44-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition, self-regulated-learning, scaffolding]
@@ -12,10 +12,14 @@ level: [higher ed]
 connected_faqs: [ai-feedback-at-scale, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education]
 confidence: high
 translation_of: concepts/self-assessment
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:23:33-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -69,6 +73,8 @@ AIはこの技法について3つのことを変えます。項目とルーブ�
 正確さが看板となる問題であり、その方向は一貫しています。最も明快な証拠は、単一の枠組みの中で[[teacher-role|教師]]の[[ai-literacy|AIリテラシー]]の並行する自己報告測定と客観的な測定を構築した研究から来ています。288人のK-12教師にわたって、客観的な要因と自己報告された要因の間の相関はr = 0.07からr = 0.24の範囲であり、[[latent-profile-analysis|潜在プロファイル分析]]は6つのプロファイルを見出しました。43人の教師は客観的な測定ではより低く得点しながら一貫して高く自己を評定し、59人は逆のパターンを示し、残りのプロファイルは平均の近くに集まるか、それまでのAIリテラシーの経験によって分かれました。同じ構築物について同じチームによって構築された、一つの技能の2つの測定が、ほとんど何も共有していないのです。
 
 分野全体の絵はその単一の研究と一致します。[[assessing-teachers-ai-literacy-measurement-tools-2026|教師のAIリテラシー測定道具の2026年のZainal、Mohd Matore、Maatのレビュー]]は、2019年から2025年の間に公表された33件の道具を評価し、31件(93.9%)が知覚された自信についての自己報告尺度であり、2件(6.1%)だけが知識を客観的にテストし、どれもパフォーマンスに基づく課題を用いていないことを見出しました。著者らの読みは、このページの測定の顔が軸にするものです。自己報告の得点は報告された自信を記録するのであって能力ではないため、能力の代わりに立つことはできず、彼らは検証された能力と報告された自信を切り分けるために、自己評価と並んでパフォーマンス課題と[[item-response-theory|項目反応理論]]の分析を主張しています。
+
+ChatGPTと認知に関する67件の研究の系統的レビューは、測定についての注意を具体的に示します。創造的思考はたいてい直接的なパフォーマンス課題で測定された一方、批判的思考は[[self-report-measures|自己報告]]に依拠していたため、両者の見かけの違いは、認知ではなく測定の道具立てを部分的に反映しています([[chatgpt-critical-creative-thinking-review|Liら(2026)]])。
 
 正確さはまた、何が見積もられるかにも依存します。分類に基づくGenAIリテラシーの自己評価の心理測定学的な分析を、大学の職員と学生158人を対象に行ったところ、逆さまのプロファイルが見つかりました。回答者は、その下にある概念的基礎より前に創出の習熟を主張しており、学生と教員のプロファイルの間には弱い相関(r = 0.188)しかありませんでした。[[teacher-education|教員教育]]の学生の調査では、反対側から同じ形が見つかりました。ほぼ全員(97.8%)が批判的なメディア分析は重要だと評定した一方、自分のコースワークがそれに取り組んでいたと述べたのは13.8%だけであり、自分がメディアの情報を批判的に分析する技能を持っていると信じた者は半数未満(44.9%)でした。自己評価されたメディアの能力は、自己評価された重要性から遅れていました。
 

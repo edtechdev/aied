@@ -1,17 +1,21 @@
 ---
 title: Berufsentwicklung und Berufsfähigkeit
 created: "2026-08-25T07:46:00-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [anxiety-and-stress, professional-training]
 level: [higher ed, adult learning]
 confidence: high
 translation_of: concepts/career-development-and-readiness
-source_updated: "2026-11-15T09:05:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -41,6 +45,8 @@ connected_articles: [ai-free-gates-engineering-students-india-2026, boyd-swan-em
 
 Während KI Berufe transformiert, hat sich die Rolle der Bildung in der Berufsentwicklung vom Berechtigen hin zum Aufbau von **Anpassungsfähigkeit** verbreitert — der Fähigkeit, sich in wechselnden Rollen zurechtzufinden, anzupassen und erfolgreich zu sein. Dieses Konzept verbindet Bildung mit Beschäftigungsfähigkeit und verknüpft mit [[anxiety-and-stress|Angst]]: Studierende mit stärkeren Karriere-Adaptabilitäten erleben weniger KI-Angst.
 
+Bereitschaftsaussagen, die [[deskilling|Dequalifizierung]] ignorieren, können die Fähigkeiten überdauern, die sie beschreiben.
+
 ## Wie Berufsentwicklung und Berufsfähigkeit in der Wissensbasis erscheint
 
 - **Karriereanpassungsfähigkeit verringert KI-Angst.** [[wang-career-adapt-abilities-ai-anxiety-english-2026|Wang (2026)]] zeigt, dass Karriere-Anpassungsfähigkeiten bei Anglistik-Studierenden KI-Angst signifikant und negativ vorhersagen, wobei Core Self-Evaluations die Beziehung partiell mediieren; die Gruppe mit geringer Anpassungsfähigkeit wies die höchste KI-Angst auf. [[duan-ai-anxiety-career-decisions-college-2026|Duan et al.]] bestätigen den Mechanismus mittels SEM: KI-Angst beeinträchtigt Karriereentscheidungen größtenteils über eine erodierte Karriereanpassungsfähigkeit (63,35 % des Gesamteffekts), und Selbstwirksamkeit bot nur eine begrenzte Pufferwirkung. [[ustun-ai-anxiety-job-finding-anxiety-2026|Üstün & Danacıoğlu]] ergänzen, dass KI-Angst und negative KI-Einstellungen bei 1.057 Studierenden die Angst vor der Stellensuche nach dem Abschluss vorhersagen, wobei Frauen, Studierende der Sozialwissenschaften und Studierende im zweiten Jahr am stärksten betroffen sind. [[dag-ai-perceptions-career-anxiety-health-2026|Dağ et al.]] erweitern dies auf Studierende der Gesundheitswissenschaften (821, r = 0,233). Karrierebereitschaft ist somit ein empirisch belegter Puffer gegen [[anxiety-and-stress|karrierebezogene KI-Angst]].
@@ -60,6 +66,7 @@ Während KI Berufe transformiert, hat sich die Rolle der Bildung in der Berufsen
 - **Übergänge in der Arbeitswelt.** Die Studie [[post-covid-ict-career-aspirations|ICT-Karriereaspirationen]] untersucht, wie sich die Berufsabsichten von Schülerinnen und Schülern als Reaktion auf technologischen Wandel verändern.
 - **Theoretische Fundierung.** Die [[kim-ai-anxiety-comprehensive-analysis|umfassende Analyse der AI Anxiety]] benennt die **Angst, durch AI ersetzt zu werden**, als einen zentralen Treiber von AI Anxiety — jene Karrieredimension, die dieses Konzept unmittelbar aufgreift.
 - **LLM-Karriereberatung ist standardmäßig westlich geprägt.** Auf die Frage, was Einstiegsstellen im IT-Bereich in zehn afrikanischen Ländern erfordern, berücksichtigten sechs Modelle lokale Ökosysteme, sprachliche Anforderungen und nationale politische Rahmenbedingungen nur in 35,4 % der Fälle — die technischen Ratschläge lassen sich also übertragen, der Kontext nicht ([[eze-llm-career-guidance-african-computing-2026|Eze, Lunn und Berhane, 2026]]).
+- Ein Teil der Bereitschaft ist eine Leistung, die sich kaufen lässt: Das gesprochene Fachinterview ist eine Einstiegshürde, und menschliches Coaching dafür kostet 150–300 US-Dollar pro Stunde, was das Üben für die meisten Studierenden unbezahlbar macht, während Coding-Plattformen Algorithmen in Stille trainieren. Eine Multi-Agenten-Plattform zum Üben wird daher als Gleichstellungsmaßnahme gerahmt, obwohl die Evidenz aus einer 30-minütigen Laborstudie zu Usability und Stress statt zu Einstellungsergebnissen stammt ([[fernando-multi-agent-scaffolding-articulation-gap-2026|Fernando, 2026]]).
 
 ## Berufsfähigkeit als Schutz- und Entwicklungsziel
 

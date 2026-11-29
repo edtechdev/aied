@@ -1,7 +1,7 @@
 ---
 title: 批判的教育学
 created: "2026-10-10T22:31:16-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 foundations: [agency, ai-literacy, critical-thinking, reducing-ai-misuse]
 pedagogy: [critical-pedagogy]
@@ -9,10 +9,14 @@ ethics: [equity-in-ai-education, ethics]
 confidence: high
 connected_resources: [pressing-prompts]
 translation_of: concepts/critical-pedagogy
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-24T10:45:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -54,6 +58,8 @@ connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multim
 
 - **認識論的な権威の再分配。** 共同体に基づくAI学習は、AIの[[student-engagement|関与]]を学習者の生きられた共同体の認識論に根ざづけ、AIシステムを権威ある知識源として位置づけることに挑戦します。（[[ojeda-ramirez-community-based-ai-learning|Ojeda-Ramirez (2026)]]）これには、認識論的な[[llm-training-and-fine-tuning|微調整]]、権威の再分配、そして[[situated-learning|状況づけられた]]見極めが含まれます。
 
+- **批評を一つの仕事のまとまりとして。** 上の問いを、カリキュラムではなくAIそのものに向けたものが、[[critiques-of-ai-in-education|教育における AI への批判]]に集められています。
+
 - **批判的な関与は例外であり規範ではない。** ルーマニアの前期中等教育の研究における42の教室のエピソードにわたって、15（35.71%）はAI依存的で、16（38.10%）はAI増強的で、11（26.19%）だけがAI批判的でした — これは解釈的な自律のための[[voicu-ai-interpretive-cognition-ssh-2026|Voicuの（2026年）]]六地点の発達的–批判的モデルを動機づけるものです。
 
 - **資源の制約下での批判的な実践としてのデジタルな媒介。** [[beyond-the-algorithm-academic-developers-digital-mediators-2026|Sithole（2026年）]]は、南アフリカの歴史的に不利な立場にある制度における[[educational-development|学術的な発達]]に、批判的デジタル教育学を南の脱植民地的な認識論とともに適用し、開発者が制度的なAIのレトリックを「貧しい学校から来る私たちの生徒にとってそれが何を意味するか」という問いを通して濾過することを示しています。彼らの媒介は促進ではなく介入です — 道具を採用するのではなく問い、何が得られ誰の労働が消えるかを尋ね、文脈を設計上の選好ではなく認識論的な原則として扱うのです。著者の分析的な貢献は、[[digital-divide|デジタルな不平等]]を**アルゴリズム的な植民地性**から切り離し、Adamsに従って、AIを脱植民地化する呼びかけが比喩的ではなく物質的であり続けることを主張することにあります。
@@ -83,6 +89,7 @@ connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multim
 - 批判的なエピソードを数えてください。26.19%という数字が自分の実践を説明しているなら、目標は利用を減らすことではなく、利用の様式を転換することです。
 - 調達を教えうる対象にしてください。選ばれた道具が誰の利益に仕えるのか、その誤りのコストを誰が負うのかを、学生とともに問います。
 - AIリテラシーを、そのシステムを使いこなす能力だけでなく、システムを問い直すこととして扱ってください。
+- 害をユーザーの失敗ではなく構造として捉え直してください。[[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]]は、模擬的なケアを設計とインセンティブの問題として読みます。したがって学習者は、応答する機械と関係することに対して自分を責めるのではなく、保持、収益化、コンパニオンのブランディングを分析します。
 - 理由づけを評価対象の成果物にしてください。24グループ96名の最終学年の学生を対象に、[[benali-genai-academic-writing-2026|BenaliとDíaz García(2026)]]の起草・推敲・省察のワークフローを用いたコースの単元では、AIは研究計画書の2つのセクションに限定され、採用したAIの提案も却下した提案も、すべて理由を文章で示すことが求められました。学生の省察レポートは、批判的な構えを生んだのは起草ではなくその検証作業だと述べており、だからこそ評価すべきものは判断の記録なのです。
 
 **開発者・管理者向け**

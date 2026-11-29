@@ -1,7 +1,7 @@
 ---
 title: "সহকর্মী মূল্যায়ন ও এআই"
 created: "2026-08-13T17:54:24-04:00"
-updated: "2026-11-25T05:56:46-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, group-work-ai]
 pedagogy: [collaborative-learning, metacognition, self-regulated-learning]
@@ -12,14 +12,19 @@ audience: [learners, instructors]
 connected_concepts: [pedagogical-patterns, writing-education, formative-assessment, self-assessment, ai-feedback-quality, ai-literacy, self-regulated-learning, metacognition, student-experience, collaborative-learning, academic-integrity, feedback-literacy, feedback, group-work, assessment, scaffolding]
 connected_articles: [ai-peer-feedback-l2-writing-engagement-2026, usher-faraon-who-grades-best-2026, pairr-ai-peer-review-2025, becerra-aicofe-feedback-2026, ai-internal-feedback-evaluative-judgments, learner-centered-feedback-ai, genai-linguistic-diversity-academic-writing, gift-ai-pairr-business-writing-2025, scaffolding-srl-feedback-genai-human-peers, irwin-muller-efl-peer-feedback-literacy, genai-feedback-design-multisite-experiment, chang-genai-peer-feedback-collaborative-argumentation-2026, chen-zou-genai-group-assessment-agency-2026, code-review-genai-cs1, multimodal-affective-its-presentation, hao-peer-exposure-bridging-social-capital-ai-summaries-2026, qu-wang-disclose-or-not-genai-2026, llm-critical-thinking-teamwork-review, ai-agents-peer-learning-discourse, oneill-presumed-effective-meta-analysis-2026, teacher-vs-ai-peer-feedback-l2-writing-2026, issa-teamwork-framework-academic-integrity-2024, stillman-dear-gemini-pairr-critical-ai-literacies-2026]
 translation_of: concepts/peer-assessment
-source_updated: "2026-11-22T11:45:00-05:00"
+source_updated: "2026-11-29T13:40:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: tencent/hy4-flash:free
     role: translation
     date: "2026-11-25"
     agent: hermes-agent
 ---
+
 *ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।*
 
 > **সহকর্মী মূল্যায়ন** — এমন এক অনুশীলন যার মাধ্যমে শিক্ষার্থীরা একে অপরের কাজ মূল্যায়ন করে, গ্রেড দেয় বা [[feedback|প্রতিক্রিয়া]] প্রদান করে; লিখিত সহকর্মী পর্যালোচনা, সহকর্মী গ্রেডিং, সহকর্মী কোড পর্যালোচনা অথবা দলীয় ও টিম মূল্যায়নের মাধ্যমে। [[writing-education|লেখালেখি]] [[pedagogy|শিক্ষণবিধি]]-তে এটি দীর্ঘদিনের একটি সুপ্রতিষ্ঠিত ভালো অনুশীলন: শিক্ষার্থীরা মানদণ্ড-ভিত্তিক প্রতিক্রিয়া গ্রহণ এবং প্রদান—উভয় থেকেই শেখে, এবং ভাগাভাগি করা কাজ নিয়ে সহকর্মীদের আলাপচারিতা গভীর শিক্ষণ, পাঠক-সচেতনতা ও সামাজিক বিকাশের সঙ্গে সম্পর্কিত। এআই-এর যুগে এটি পুনরায় পরীক্ষা-নিরীক্ষার বিষয় হয়ে দাঁড়িয়েছে—একটি একক কার্যকলাপ হিসেবে নয়, বরং [[assessment|মূল্যায়ন নকশা]]-র একটি পছন্দ হিসেবে: [[ai-feedback-quality|এআই-উৎপন্ন প্রতিক্রিয়া]]-র মানবিক পরিপূরক, [[feedback-literacy|প্রতিক্রিয়া-সাক্ষরতা]]-র প্রশিক্ষণক্ষেত্র এবং এমন একটি স্থান যেখানে [[academic-integrity|শিক্ষাগত সততা]] ও [[agency|শিক্ষার্থীর স্বাধীনতা]] পুনরালোচিত হচ্ছে।
@@ -67,6 +72,8 @@ ai_assist:
 একই 2024 বাস্তবায়নের একটি দ্বিতীয় লেখা রয়েছে যা প্রতিক্রিয়া কীভাবে মূল্যায়ন করা হয়েছে তা নয়, বরং শিক্ষার্থীরা টুলটিকে কীভাবে বর্ণনা করেছে তা পড়ে। [[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman et al. (2026)]] 13টি বিভাগ ও 10টি কোর্সের সংশোধন-প্রতিফলন কোড করেছেন এবং পেয়েছেন যে প্রায় অর্ধেক শিক্ষার্থীই প্রম্পটে প্রস্তাবিত মানবরূপী ভূমিকাগুলো গ্রহণ করেছে: শিক্ষক (28.6%) ও সহযোগী (23.1%)। বাকিরা টুল বা সম্পদ (9.9%), বন্ধু বা সহকর্মী (7.7%), রোবোট বা কম্পিউটার (7.7%), অথবা নিজস্ব ধারণা ব্যবহার করেছে। লেখকরা এই অবস্থানকেই মূল বিষয় হিসেবে পড়েছেন: শিক্ষার্থীরা চ্যাটবটটিকে এমন একটি লেখালেখি-পরিস্থিতির প্রান্তে রেখেছে যার কেন্দ্রে আছে শিক্ষার্থী, সহকর্মীরা ও প্রশিক্ষক।
 
 এই ধরণটি পেশাদার লেখালেখিতেও প্রযোজ্য। [[gift-ai-pairr-business-writing-2025|MacArthur et al. (2025)]] PAIRR প্রয়োগ করেছেন একটি উচ্চ-স্তরের ব্যবসায়িক লেখালেখি কোর্সে, যেখানে পাঁচটি প্রধান অ্যাসাইনমেন্টের প্রতিটিতে খসড়া, পাঠক-বিশ্লেষণ, 2–3 জন সহকর্মীর পর্যালোচনা এবং সংশোধন প্রয়োজন ছিল (46 জন নিবন্ধিত শিক্ষার্থীর মধ্যে 34 জন অংশ নিয়েছেন; 69% বহুভাষিক)। শিক্ষার্থীরা এআই প্রতিক্রিয়াকে মূল্য দিয়েছেন কিন্তু কখনো একে খুব সাধারণ মনে করেছেন, এবং সহকর্মীদের প্রসঙ্গগত জ্ঞানকে মূল্য দিয়েছেন—"আমার সহকর্মীরা এটিকে নিয়োগকর্তার দৃষ্টিকোণ থেকে দেখেছেন… ChatGPT তা ততটা করেনি।" বৃহত্তর PAIRR গবেষণায় কোড করা প্রতিফলনের এক-চতুর্থাংশ এআই প্রতিক্রিয়া নিয়ে সংশয় প্রকাশ করেছে বা ভুল উল্লেখ করেছে, যা লেখকরা এআই সাক্ষরতার বিকাশ হিসেবে পড়েছেন। গবেষণাটি বর্ণনামূলক ও কোর্স-নির্দিষ্ট।
+
+গ্রহণ, গুণমান নয়, ছিল মূল সীমাবদ্ধতা। একটি লার্নারসোর্সিং প্ল্যাটফর্মে একটি ইনলাইন সহায়ক যে প্রতিক্রিয়া তৈরি করেছে তা 433 জন শিক্ষার্থী জুড়ে তার নিজের বেশিরভাগ গুণমান-মাপকাঠি পূরণ করেছে, কিন্তু শিক্ষার্থীরা 7670টি ঘটনার মধ্যে মাত্র 9% সংশোধন করেছে, আর সম্পন্নতার ভিত্তিতে গ্রেড করা প্রতিক্রিয়া তাদের তা নিয়ে কাজ করার কোনো কারণ দেয়নি ([[pozdniakov-ai-peer-feedback-minimal-adoption-2026|Pozdniakov et al., 2026]])।
 
 ## সহকর্মী প্রতিক্রিয়া ও দলীয় মূল্যায়নের ভেতরে স্ক্যাফোল্ড হিসেবে জেনএআই
 

@@ -1,7 +1,7 @@
 ---
 title: स्वचालित मूल्यांकन
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-20T04:25:00-05:00"
+updated: "2026-11-29T13:13:17-05:00"
 type: concept
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale]
 foundations: [teacher-role]
@@ -11,6 +11,10 @@ ethics: [bias-mitigation]
 audience: [instructors]
 confidence: high
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: revision
     date: "2026-09-22"
@@ -20,7 +24,7 @@ ai_assist:
     date: "2026-10-14"
     agent: hermes-agent
 translation_of: concepts/automated-assessment
-source_updated: "2026-11-18T04:45:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 connected_concepts: [explainable-ai, remote-proctoring, assessment-validity, formative-assessment, automated-essay-scoring, bias-mitigation, equity-in-ai-education, teacher-role, llm, higher-ed, ai-ed-evaluation, feedback, ai-feedback-quality, psychometrically-aware-ai, trust-calibration, trust, educational-measurement, item-response-theory, human-in-the-loop-ai, adaptive-learning, personalized-learning, summative-assessment]
@@ -49,7 +53,7 @@ connected_articles: [stewart-tag-question-categorization-competency-2026, zhao-a
 - **स्वरूपित मूल्यांकन:** [[automated-formative-assessments-a-level-sciences|A-स्तरीय विज्ञान स्वचालन]] और [[cotal-formative-assessment-scoring-2026|CoTAL]] [[summative-assessment|योगात्मक]] के बजाय स्वरूपित उपयोग पर केंद्रित हैं।
 - **बड़े पैमाने पर AI-निर्मित मूल्यांकन:** [[assessing-quality-ai-generated-exams-field-2025|AI-निर्मित परीक्षाओं का मूल्यांकन]] दिखाता है कि बार-बार परिष्कृत, पाठ्यक्रम-अनुकूलित AI-निर्मित परीक्षाएँ विशेषज्ञ-लिखित मानकीकृत परीक्षा प्रश्नों के बराबर [[item-response-theory|IRT]]-मापित गुणवत्ता प्राप्त करती हैं (कठिनाई β̄ = −0.45 बनाम 0.35; विभेदन ᾱ = 1.3 बनाम 1.2) 91 कॉलेज कक्षाओं में — यह प्रमाण है कि स्वचालित मूल्यांकन स्कोरिंग से पूर्ण [[automated-question-generation|प्रश्न निर्माण]] तक जा सकता है।
 - **प्रदर्शन मूल्यांकन:** [[engagement-assessment-video|वीडियो संलग्नता मूल्यांकन]] और [[confidence-aware-student-drawing-assessment|चित्रांकन मूल्यांकन]] स्वचालन को पाठ से आगे बढ़ाते हैं।
-- **बहु-माध्यम परीक्षा डेटा और रूब्रिक:** [[multimodal-exam-obe-rubrics-2026|विशेषज्ञ-डिज़ाइन किए गए Outcome-Based Education रूब्रिक के साथ एक बहु-माध्यम परीक्षा उत्तर डेटासेट]] विविध प्रतिक्रिया विधाओं में मानदंड-स्तरीय स्वचालित मूल्यांकन के लिए एक बेंचमार्क संसाधन प्रदान करता है, जो बहु-माध्यम छात्र कार्य पर [[benchmark|बेंचमार्किंग]] और [[educational-measurement|मापन]] अनुसंधान का समर्थन करता है।
+- **बहु-माध्यम परीक्षा डेटा और [[rubrics|रूब्रिक]]:** [[multimodal-exam-obe-rubrics-2026|विशेषज्ञ-डिज़ाइन किए गए Outcome-Based Education रूब्रिक के साथ एक बहु-माध्यम परीक्षा उत्तर डेटासेट]] विविध प्रतिक्रिया विधाओं में मानदंड-स्तरीय स्वचालित मूल्यांकन के लिए एक बेंचमार्क संसाधन प्रदान करता है, जो बहु-माध्यम छात्र कार्य पर [[benchmark|बेंचमार्किंग]] और [[educational-measurement|मापन]] अनुसंधान का समर्थन करता है।
 - **तंत्रिका-शारीरिक मूल्यांकन:** [[eeg-familiarity-automated-assessment-2026|Nanayakkara और Halloluwa (2026)]] EEG-आधारित परिचितता पूर्वानुमान (चेहरे बनाम गणितीय समीकरण) के लिए ML/DL मॉडलों का बेंचमार्क करते हैं, जो ज्ञान अर्जन के प्रत्यक्ष, वस्तुनिष्ठ मापों की ओर एक कदम है। महत्वपूर्ण रूप से, वे दिखाते हैं कि मानक स्तरीकृत क्रॉस-वैलिडेशन अस्थायी रिसाव के माध्यम से प्रदर्शन को फुलाता है (0.9853 F1 तक), जबकि परीक्षण-स्वतंत्र Group K-Fold सत्यापन चरम को 0.6038 F1 तक गिरा देता है — यह सभी स्वचालित-मूल्यांकन बेंचमार्किंग के लिए एक चेतावनीपूर्ण [[research-methods-aied|कार्यविधि]] पाठ है।
 
 ### स्वचालित ग्रेडिंग

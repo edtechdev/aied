@@ -6,10 +6,14 @@ foundations: [ai-education, learning-design]
 pedagogy: [constructivist, experiential-learning, learning-theories, situated-learning, sociocultural-learning]
 confidence: high
 translation_of: concepts/situated-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-28T03:30:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-12"
@@ -22,7 +26,7 @@ ai_assist:
     role: translation
     date: "2026-11-22"
     agent: hermes-agent
-updated: "2026-11-22T16:05:00-05:00"
+updated: "2026-11-29T12:46:38-05:00"
 connected_concepts: [learner-identity, learning-theories, constructivist, experiential-learning, embodied-learning, distributed-cognition, collaborative-learning, adaptive-learning, personalized-learning, teacher-role, learning-design, ai-education, virtual-and-augmented-reality]
 connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, vargas-situated-learning-ai-review-2024, genai-educational-outcomes-meta-analysis, li-ai-science-situated-learning-teachers-2025, raffaghelli-situated-ai-ethics-2026, vargas-ai-catalyst-situated-learning-2026, panciroli-ai-literacy-episodes-situated-learning, yasar-llms-iterative-pedagogical-design-2026, yan-domain-grounded-heritage-chatbot-2026]
 ---
@@ -61,6 +65,8 @@ connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, va
 ويرتبط التعلّم الموقَّع ارتباطًا وثيقًا بـ[[embodied-learning|التعلّم المتجسّد]] (كلاهما يشدد على تأصيل الإدراك في السياق والفعل)، و[[distributed-cognition|الإدراك الموزّع]] (التعلّم الموزّع على الناس والأدوات والسياقات)، و[[experiential-learning|التعلّم التجريبي]]، ونظرية [[constructivist|البنائية]]. وفي تعليم الذكاء الاصطناعي يؤسّس نقد التعلّم المفصول عن السياق والمنزوع التجسيد: فتصميم ذكاء اصطناعي يُبقي المتعلّمين مرتكزين في ممارسة أصيلة يحفظ الموقَّعية التي يقتضيها التعلّم الدائم.
 
 - **السيناريوهات والأصول القابلة لإعادة الاستخدام كبنية تحتية.** يشغّل [[ai-cosmos-agentic-infrastructure-situated-learning-2026|AI Cosmos (2026)]] التعلّم الموقَّع بصفته سيناريو — هدف، ووكلاء متخصّصون بالأدوار، ومعرفة قابلة للاستعلام، ومنصة عمل ذات حالة — إضافةً إلى ذاكرة أصول تحفظ سجلات العملية وآثار الخبرة مع مصدرها ليتسنّى للسيناريوهات اللاحقة استرجاع الممارسة السابقة. ووجدت تجربتان عشوائيتان مسجّلتان مسبقًا بثلاث أذرع ميزةً في مكسب التعلّم قدرها 7.0 نقاط على مساعد تقليدي في الاستدلال القانوني (d = 0.56) ونسبةً أكبر بلغت معيار التمكّن في البرمجة التنافسية (68% مقابل 45%)، بينما لم يُنتج تلقين النموذج نفسه ليعمل مدرّسًا أي فائدة قابلة للكشف. وهو اختبار نادر لدعوى أن الموقف ومساحة العمل يحملان من التعلّم أكثر مما يحمله الشرح الحواري.
+
+- **المكان معرفةً، بوصفه الطبقة الموقَّعة في دليل حواري.** روبوت محادثة GPT-4o مؤسَّس على قاعدة بيانات منسّقة لتراث بلدة هووي للسكّر الصناعي — معالم المكان وملخّصات تاريخية ومواد مقابلات — قيّمه 186 طالبًا جامعيًا أعلى من تطبيق ChatGPT للهاتف. وتفوّق على النظام العام في التأصيل الثقافي والمصداقية (ΔM = 0.65، dz = 0.78)، والتفسير المحلي (ΔM = 0.56، dz = 0.77) وتعلّم التراث المُدرَك (ΔM = 0.51، dz = 0.66)، دون فرق معتبر في القابلية للاستخدام ([[yan-domain-grounded-heritage-chatbot-2026|Yan, 2026]]). وما اشترته الطبقة الموقَّعة هو الترابط التفسيري في مكان يعيش معناه في علاقات بين مصنع وسكّته الحديدية الضيّقة وأحياء البلدة السكنية. غير أن الدراسة قاست الإدراك لا التعلّم، وقارنت تطبيقين منشورين بدل عزل التأصيل نفسه.
 
 ## المفاهيم الخاطئة الشائعة
 

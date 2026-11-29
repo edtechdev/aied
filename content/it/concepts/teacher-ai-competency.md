@@ -1,7 +1,7 @@
 ---
 title: "Competenza in IA dei docenti"
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-11-29T13:26:08-05:00"
 connected_faqs: [faculty-ai-competencies, addressing-common-misconceptions-ai-education, faculty-development-ai]
 type: concept
 foundations: [ai-literacy, educational-development, teacher-role]
@@ -13,10 +13,14 @@ level: [k 12, higher ed]
 confidence: high
 connected_resources: [claw-ed, eduprompts, playlab, teacher-hive, teacherserver]
 translation_of: concepts/teacher-ai-competency
-source_updated: "2026-11-29T02:40:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -163,6 +167,8 @@ La formazione senza tempo in calendario non raggiunge gli studenti. La revisione
 Uno studio psicometrico ha sviluppato la Teachers' AI Literacy Scale (TAILS) per misurare l'alfabetizzazione in IA specificamente nell'ambito della [[teacher-education|formazione dei docenti di lingua]], operazionalizzando le sei dimensioni del framework ED-AI. Lo strumento affronta un vuoto nelle valutazioni scritte per studenti o utenti generici anziché per i docenti.
 
 Anche il panorama degli strumenti è stato oggetto di revisione. [[assessing-teachers-ai-literacy-measurement-tools-2026|La revisione sistematica di Zainal, Mohd Matore e Maat (2026) sugli strumenti di misurazione dell'alfabetizzazione in IA dei docenti]] confronta che cosa misurano effettivamente le scale disponibili e dove divergono, che è la prima cosa da leggere prima di adottarne una.
+
+[[wu-yi-wang-genai-readiness-scale-teachers-2026|Wu, Yi e Wang (2026)]] hanno costruito la GAIRS-T per coprire ciò che quegli strumenti lasciano fuori: la divisione dei compiti tra umano e IA e l'agentività critica, le due dimensioni che descrivono che cosa un docente delega e che cosa verifica. Con 284 docenti cinesi della K-12 il modello a sei fattori si adattava bene ai dati (CFI = 0,985, RMSEA = 0,044).
 
 L'evidenza che un programma possa muovere la competenza è più sottile della letteratura sugli strumenti. [[khayitov-preservice-teacher-ai-competence-quasi-experiment-2026|Khayitov (2026)]] riporta un quasi-esperimento in sei istituzioni uzbeke in cui la quota di insegnanti in formazione al livello alto è salita dal 13,9% al 47,9%, ma l'esito è rimasto come frequenze aggregate e ogni studente è stato valutato dal proprio formatore.
 

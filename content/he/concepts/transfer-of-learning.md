@@ -1,7 +1,7 @@
 ---
 title: העברת למידה
 created: "2026-10-12T19:15:00-04:00"
-updated: "2026-11-23T04:42:57-05:00"
+updated: "2026-11-29T13:13:17-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, metacognition, scaffolding, transfer-of-learning]
@@ -9,10 +9,14 @@ technology: [intelligent-tutoring]
 level: [k 12]
 confidence: high
 translation_of: concepts/transfer-of-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -82,6 +86,8 @@ connected_articles: [yan-agentivism-learning-theory-ai-2026, layer-sensitive-cog
 **הוצאה קוגניטיבית רגישה-לשכבות והעברה.** [[layer-sensitive-cognitive-offloading-writing-2026|Chen (2026)]] בודק ישירות את ההבחנה של Salomon, Perkins & Globerson בין "השפעות עם מול השפעות של טכנולוגיה" בכתיבה בסיוע [[generative-ai|GenAI]]: ניסוי כמעט-ניסויי בן שמונה שבועות מצא ששיתוף פעולה פתוח עם AI מיקסם ביצועי כתיבה נתמכים אך הניב את תוצאות ההעברה-הקרובה העצמאיות ללא AI הנמוכות *ביותר*, בעוד שתמיכה חסומה עם השתקפות שמרה על מיומנות עצמאית. שכבות הוצאה עמוקות יותר (היגיון, מבנה) חזו העברה גרועה יותר משכבות שטחיות (דקדוק). זו ראיה ישירה מכיתה שהשיפורים בביצועים הנתמכים *עם* AI אינם מועברים לביצועים העצמאיים *של*-תמיכה — ושעומק ההאצלה, לא רק האם נעשה שימוש ב-AI, מעצב את ההעברה.
 
 מקרה משלים, אם כי מעורב, מגיע מ[[physics-education|פיזיקה]]: בעיצוב מחדש של קורס מבוא לפיזיקה גרעינית וחלקיקים באוניברסיטת Ruhr Bochum ([[ai-particle-physics-education-redesign-2026|Mikhasenko et al., 2026]]), סטודנטים השלימו בהצלחה בעיות מחקר שיתופיות ועשירות-משאבים בסיוע בינה מלאכותית, אך אותם סטודנטים הגיעו לממוצע של 20.6/80 בבחינה כתובה קונבנציונלית ללא סיוע, כאשר מספר נסיונות רציניים לא הצליחו להשלים חישובים סטנדרטיים. המחברים קוראים זאת כראיה שביצועים נתמכים אינם מועברים אוטומטית לביצועים לא-מודרשים, והתרופה שלהם היא עיצוב מכוון: הפיכת הבחינה הכתובה לקובעת הציון היחיד, שחרור בעיות ההדרכה מראש כדי שזמן הכיתה יהפוך לדיון מוכן, והוספת הכנה קדם-דרושה, דוגמאות מעובדות וגיבוש סביב העבודה החקרנית המותרת-AI.
+
+הבבואה שלו היא [[deskilling|אובדן מיומנות]], שבו יכולת אינה נוצרת כלל או דועכת מחוסר שימוש.
 
 ## תנאים שתומכים בהעברה חיובית
 

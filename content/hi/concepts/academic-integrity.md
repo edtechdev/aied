@@ -1,7 +1,7 @@
 ---
 title: "शैक्षणिक ईमानदारी"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T13:13:17-05:00"
 connected_faqs: [writing-instruction-ai-best-practices, should-we-use-ai-detectors, redesign-assessment-ai-era, reduce-ai-cheating, addressing-common-misconceptions-ai-education, course-ai-policy, verify-ai-output, group-work-ai, asynchronous-online-courses-ai]
 type: concept
 foundations: [ai-literacy]
@@ -11,10 +11,14 @@ confidence: high
 institutions: [educational-policy-ai, regulation]
 connected_resources: [code-viva, fpds-apps-and-resources, institutional-ai-readiness-pack, process-feedback, student-guide-to-ai, ai-infused-assignment-playbook, designing-university-assessment-ai-2027]
 translation_of: concepts/academic-integrity
-source_updated: "2026-11-24T18:30:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-12"
@@ -154,6 +158,8 @@ connected_podcasts: [integrity-designed-not-enforced]
 एक तीसरा मार्ग पहचान और पुनर्डिज़ाइन के बीच बैठता है। [[akcapinar-ai-cheating-risk-lms-prediction-2026|अक़पीनार (2026)]] प्रारंभिक-सेमेस्टर [[learning-analytics|LMS निशानों]] से AI-सहायित धोखा जोखिम की भविष्यवाणी 0.763 के AUC के साथ करता है, और आउटपुट को कम-दांव शैक्षणिक मार्गदर्शन के रूप में फ्रेम करता है — अनुस्मारक, असाइनमेंट अनुवर्ती, संक्षिप्त चेक-इन — न कि दुराचार के साक्ष्य के रूप में, स्कोर को ग्रेडिंग और अनुशासनात्मक रिकॉर्ड से अलग रहने का आग्रह करते हुए।
 
 छात्रों को कलम सौंपना उन पर सीमा थोपने से अधिक कड़ी सीमा पैदा करता है। [[rodak-hire-ai-future-focused-literacy-2026|रोडक (2026)]] ने एक अनिवार्य स्नातक व्यवसाय-लेखन पाठ्यक्रम के तीन अनुभागों के 72 छात्रों से पाठ्यक्रम की AI नीति सह-लिखवाई और फिर एक नामित सहायक के लिए कार्य-क्षेत्र लिखवाया। हर सूची ने अप्रकट कॉपी-पेस्ट, सहायक से असाइनमेंट पूरा करवाना और AI-आविष्कृत स्रोतों को बाहर रखा, जबकि 81% ने सहायक को अभ्यास-प्रश्नों और प्रूफ़रीडिंग के लिए नियुक्त किया। ये रेखाएँ अनुपालन के बजाय लेखकत्व के रूप में पढ़ी जाती हैं, और वे "क्या मैं AI का उपयोग कर सकता हूँ" को "क्या यह काम के दायरे में है" में बदल देती हैं।
+
+यह बदलाव शिक्षक का समय लेता है: एक स्नातक ICT इकाई को साप्ताहिक लघु ऑनलाइन क्विज़, मसौदा प्रस्तुतियों और सप्ताह 11 की मौखिक प्रस्तुति के इर्द-गिर्द पुनर्गठित करने से शिक्षक का कार्यभार काफ़ी बढ़ा। इसके लेखक उस वृद्धि को आकस्मिक नहीं बल्कि जानबूझकर मानते हैं, जिस दबाव को उसने हटाया, उसे AI थकान नाम देते हैं, और थकान को उपकरणों का नहीं बल्कि उच्च-दांव, आउटपुट-उन्मुख मूल्यांकन डिज़ाइन का लक्षण पढ़ते हैं ([[galea-ai-fatigue-compassionate-practice-2026|Galea, 2026]])।
 
 ईमानदारी फ्रेमिंग का एक व्यवहारिक लाभ भी है: [[habit-over-intention-genai-help-seeking-engineering-2026|Pao et al., 2026]] ने पाया कि शैक्षणिक ईमानदारी की चिंता एकमात्र निर्माण है जिसने फ़िलीपीन इंजीनियरिंग छात्रों में जनरेटिव-AI द्वारा मानव सहायता-मांग के स्थानांतरण को कम किया, इसलिए एक शिक्षाप्रद ईमानदारी फ्रेम उस मानव सहायता को बनाए रखता है जिसे प्रतिषेध अनस्पर्शित छोड़ देता है।
 

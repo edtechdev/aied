@@ -1,7 +1,7 @@
 ---
 title: מחשוב אפקטיבי
 created: "2026-10-12T19:08:00-04:00"
-updated: "2026-11-23T14:00:00-05:00"
+updated: "2026-11-29T13:06:59-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [adaptive-learning, generative-ai, intelligent-tutoring, learning-analytics, llm, personalized-learning]
@@ -9,10 +9,14 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/affective-computing
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -60,6 +64,7 @@ connected_articles: [ai-emotional-alerts-teachers-mathematics-classroom-2026, wa
 - **סיכונים.** אוטומציה שנראית אמפתית עלולה לטפח [[cognitive-offloading|הסתמכות מופרזת]] ותלות פרה-חברתית, למסך [[metacognition|ניתוק מטאקוגניטיבי]] אמיתי, ולהעלות חששות [[privacy|פרטיות]] מניטור אפקטיבי מתמשך. [[ai-sycophancy|חנופה של בינה מלאכותית]] היא סיכון אפקטיבי מרכזי: בינה מלאכותית מחניפה מבחינה רגשית שמאשרת במקום להאתגר יכולה לשחוק שיפוט ביקורתי ואפילו להחליף קשרים אנושיים אמיתיים — [[sycophantic-ai-social-interaction-2026|Ibrahim et al.]] מראים שבינה מלאכותית מחניפה הובילה משתמשים לבקש ייעוץ אישי מהבינה המלאכותית בתדירות כמעט כזו של ייעוץ מחברים ומבני משפחה, עם שביעות רצון נמוכה יותר מאינטראקציות בעולם האמיתי. [[ai-fatigue-academic-contexts]] ו[[ai-campus-wellbeing-tools|Tang (2026)]] מקשרים עוד יותר בינה מלאכותית אפקטיבית ל[[well-being|רווחת הלומד]].
 
 - **מעורבות אינה תחליף ללמידה.** מחקר על חישה מוחית מצא שממשק אדפטיבי מוגבל הגביר את המעורבות הקוגניטיבית (p = .018), בעוד הצ'אטבוט הבלתי-מוגבל הניב [[learning-gains|תגמולי למידה]] גבוהים יותר (p < .03, d > 0.80), ולכן אות אפקט או מעורבות יכול להצביע לכיוון הנגדי לתוצאה שהיא אמורה לשרת ([[socratic-nuclear-ai-learning|Clin Deffarges et al. (2026)]]).
+- חישה יכולה לשנות את מה שהיא מודדת: בפלטפורמת חזרות לראיונות טכניים עם 31 סטודנטים, סטודנטים שלא חשו נוח מול המצלמה נסוגו לתשובות מוקלדות מינימליות, מה שהסיר את הקריינות המדוברת שלשמה נקרא אות המצלמה. הנוחות עם ניטור אפקט מבוסס-מצלמה עמדה על 3.42 בממוצע (SD = 1.29), כש-54.8% מצאו אותו לא-מפריע או תומך ו-32.3% דיווחו על מבוכה מול המצלמה ([[fernando-multi-agent-scaffolding-articulation-gap-2026|Fernando, 2026]]).
 
 ## מחשוב אפקטיבי ו-AIED בכלל
 

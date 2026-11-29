@@ -11,12 +11,16 @@ confidence: high
 discipline: [cs education, writing education]
 connected_concepts: [generative-ai, llm, prompt-engineering, cs-education, computational-thinking, writing-education, agentic-ai, human-ai-collaboration, ai-literacy, teacher-role, cognitive-offloading]
 connected_articles: [vibe-coding-writing-cs-achievement-2026, gaide-vibe-coding-k12-teachers, vibe-coding-programming-process-visualizer, caee-vibe-coding-simulation-development-engineering-education-2026, prompt-problems-nl-programming-mistakes, code-to-learn-genai-artifact-construction-2026, reshaping-cs-education-genai, flowcode-ai-creative-coding, zimmer-ai-intrapreneurship-faculty-innovation-2026, vibe-coding-design-diversity-2026, ho-invariant-core-faculty-development-2027, lin-teacher-vibe-coding-uncertainty-2026, parlant-teachers-as-makers-genai-2026]
-updated: "2026-11-24T16:52:31-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 translation_of: "concepts/vibe-coding"
-source_updated: "2026-11-24T12:00:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-24"
@@ -59,9 +63,13 @@ Vibe codingの定義は今も流動的です。ある者は広くAI誘導のプ�
 - **職前教師は、教育的原理によって枠組みを設定した。** 彼らのプロジェクトは新しい何かを構築することが多く、15件中9件が増幅、1件が変容に分類された。
 - **専門家は、プロンプトをより丹念に書くのではなく、構造的に取り組んだ。** 彼らは限定的な能力の探査を実行し、モデルに確認質問を投げかけ、成果物をテスト可能なモジュールに分解し、チェックを自動化した。
 
+- **教員が作った成果物は、道具としてだけでなくカリキュラムそのものにもなりうる。** あるポジションペーパーは、哲学、法学、物理学、数学のためにAIで構築された5つの[[open-source|オープンソース]]のブラウザ成果物を記録し、理解を証明するのは操作だけではなく予測と説明の組み合わせであると論じている（[[parlant-teachers-as-makers-genai-2026|Parlant（2026）]]）。
+
 これらの仕事の流れが分かれたのは、あるグループが技能を欠いていたからではなく、各グループが異なる知識基盤を持ち込んだからである。したがって教員養成は、プロンプトの技能だけを訓練するのではなく、教育的、文脈的、技術的な専門性を統合すべきである。
 
 **オーサリングは評価の一手であり、単なるアクセスの話ではない。** [[ho-invariant-core-faculty-development-2027|Ho (2026)]] はその帰結を導いている。すなわち、成果物がもはや引き出すはずだった思考の証拠とならないのであれば、評価はプロセスを捉えなければならず、そのプロセスの証拠には、限られた人員では提供できない長期にわたる観察が必要となる。教員が自作したツールは、購入した製品が担わない教育的判断、足場かけ、励ましを担うことができ、それによって設計上の判断は、学習を評価している教員自身へと戻る。
+
+介入となったのはツールではなく、8名の小学校教員による6か月間の実践コミュニティであった。5名が先に加わった創設メンバー、3名が同僚の招待によって加わった追加のメンバーである。著者らが描く変化は技法ではなくアイデンティティであり、キュレーターからクリエイターへの移行である。そして目に見える進展は重い手戻りを隠していた——ある教員は、見た目が変わらないまま自分のアプリケーションを100回以上修正していた（[[noh-curators-creators-vibe-coding-cop-2026|Noh（2026）]]）。
 
 ## デザインの同質化：多様性のないアクセス
 

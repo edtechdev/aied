@@ -10,11 +10,15 @@ audience: [instructors, faculty developers, learners]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/teacher-role
-source_updated: "2026-11-25T07:20:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 translation_note: "*Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -111,6 +115,8 @@ Nedávná práce rozšiřuje metaforu orchestrace v bohatší pojetí rolí:
 Tyto role spojují práci učitele s [[distributed-cognition|distribuovaným poznáváním]], [[situated-learning|situovaným učením]], [[embodied-learning|ztělesněným učením]] a [[critical-pedagogy|kritickou pedagogikou]] a přetvářejí učitele v designéra a etického průvodce [[sociocultural-learning|učením zprostředkovaného AI]], a ne jen v uživatele.
 
 - **Rozhodnutí podporovaná AI se shlukují tam, kde jsou dostupná behaviorální data.** [[ai-supported-lecturer-decision-making-2026|Köroğlu et al. (2026)]] přezkoumali 27 empirických studií (2016-2025) a identifikovali osm typů rozhodnutí přednášejících, přičemž podpora AI se soustředila na rozhodnutí o výuce, [[feedback|zpětné vazbě]] a [[assessment|hodnocení]], zatímco rozhodnutí o kurikulu, učebním prostředí, emocích, etice a administrativě byla podporována zřídka. [[learning-analytics|Dashboardy learning analytics]] byly nejběžnějším systémem, který zpracovával textová a logová data na behaviorální ukazatele výkonu a angažovanosti; [[multimodal|multimodální]] a na interakci založená data, agentní systémy a kognitivní, metakognitivní, [[motivation|motivační]] a afektivní výsledky byly ve zkoumaném korpusu poměrně vzácné. Praktické čtení pro vyučující je, že rozhodovací prostor, který nástroj AI otevírá, je ohraničen daty, která zobrazuje, takže volba nástroje je také volbou toho, která výuková rozhodnutí budou mít oporu.
+
+Nahrazení odmítá každá dotázaná skupina a to, co je považováno za delegovatelné, je úzké. Napříč 20 účastníky z řad pedagogů, studujících a rozvojových pracovníků byla technologie rámována jako pomoc, nikoli substituce: jedinou částí role, kterou by účastníci předali, je předávání informací, zatímco úsudek, diagnostika a odpovědnost byly popsány jako rostoucí, nikoli zmenšující se ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). Napětí v tomto podání je vnitřní: titíž účastníci popsali roli jako rostoucí a hůře ohraničitelnou, což neodpovídá ani příběhu nahrazení, ani jednoduchému příběhu rozšíření.
 
 ## Jak by vyučující měli přizpůsobit svou výuku AI
 

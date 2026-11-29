@@ -10,11 +10,15 @@ confidence: high
 institutions: [educational-policy-ai, regulation]
 connected_resources: [code-viva, fpds-apps-and-resources, institutional-ai-readiness-pack, process-feedback, student-guide-to-ai, ai-infused-assignment-playbook, designing-university-assessment-ai-2027]
 translation_of: "concepts/academic-integrity"
-source_updated: "2026-11-24T18:30:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
+updated: "2026-11-29T13:19:19-05:00"
 translation_note: "*Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -161,6 +165,8 @@ Menyerahkan pena kepada siswa menghasilkan batas yang lebih ketat daripada memak
 
 Bingkai integritas juga memiliki dividen perilaku: [[habit-over-intention-genai-help-seeking-engineering-2026|Pao et al., 2026]] menemukan bahwa kepedulian integritas akademik adalah satu-satunya konstruk yang mengurangi pergeseran pencarian bantuan manusia oleh GenAI di kalangan mahasiswa teknik Filipina, sehingga bingkai integritas edukatif mempertahankan dukungan manusia yang tidak disentuh larangan.
 
+Pergeseran itu memakan waktu pendidik: membangun ulang satu unit TIK sarjana dengan kuis daring mingguan singkat, pengumpulan draf, dan presentasi lisan pada Minggu 11 menghasilkan peningkatan beban kerja pendidik yang cukup besar. Para penulisnya memperlakukan peningkatan itu sebagai hal yang disengaja, bukan sampingan, menyebut tekanan yang diringankannya sebagai kelelahan AI, dan membaca kelelahan itu sebagai gejala desain penilaian berisiko tinggi yang berorientasi pada keluaran alih-alih sebagai gejala alatnya ([[galea-ai-fatigue-compassionate-practice-2026|Galea, 2026]]).
+
 ## Koneksi
 
 Integritas akademik terhubung dengan [[assessment-validity|validitas penilaian]], [[ai-literacy|literasi AI]], [[ai-detection|deteksi AI]], [[authentic-assessment|penilaian autentik]], [[assessment|penilaian]], [[educational-policy-ai|kebijakan AI pendidikan]], [[regulation|regulasi AI dalam pendidikan]], [[ethics|etika]], dan [[equity-in-ai-education|keadilan]]. Ini adalah dimensi etis dari [[ai-education|AI dalam pendidikan]], tak terpisahkan dari [[cognitive-offloading|Ketergantungan Berlebih]] dan pertanyaan yang lebih luas tentang bagaimana [[generative-ai|AI generatif]] membentuk ulang pembelajaran di [[higher-ed|pendidikan tinggi]] dan [[k-12]].
@@ -207,7 +213,7 @@ Studi Teori Perilaku Terencana pertama tentang niat pelanggaran berbasis GAIT me
 
 **Bahasa integritas dalam kebijakan internasional tidak menetapkan makna operasional, dan itulah temuannya alih-alih celahnya.** [[hashem-cheating-habitus-ai-governance-discourse-2026|Hashem (2026)]] menganalisis empat publikasi UNESCO dan OECD dari 2023 hingga 2026 melalui analisis wacana kritis dan menemukan delapan istilah yang berulang - tanggung jawab, transparansi, kepercayaan, agensi manusia, orisinalitas, autentisitas, penggunaan yang bertanggung jawab, dan augmentasi - yang membawa bobot normatif sambil bergeser acuannya antardokumen. UNESCO membebankan tanggung jawab atas nilai-nilai inti kepada penyedia dan tanggung jawab atas interaksi yang sesuai secara pedagogis kepada pendidik; OECD memindahkan istilah yang sama ke dalam pertimbangan profesional guru.
 
- OECD (2023) mencatat bahwa hingga awal 2024 tidak satu pun dari delapan belas negara yang disurvei memiliki regulasi AI generatif khusus untuk pendidikan dan sembilan telah mendelegasikan tata kelola ke tingkat sekolah. Dibaca melalui non-performatif Ahmed, kosakata itu mengungkapkan ketanggapan etis tanpa mekanisme apa pun untuk mewujudkannya, sehingga tanggung jawab diserukan oleh setiap aktor sekaligus dan tidak terletak pada siapa pun. Hashem menamai hasilnya sebagai **habitus kecurangan** yang berubah: disposisi terhadap partisipasi yang sah yang dikalibrasi ulang di bawah ketidakpastian kronis, terstratifikasi oleh modal akademik yang dibawa siswa, dengan menyontek dan disontek diperlakukan sebagai kondisi yang bersamaan alih-alih alternatif. Semuanya diusulkan dari teks kebijakan, bukan diamati pada siswa.
+OECD (2023) mencatat bahwa hingga awal 2024 tidak satu pun dari delapan belas negara yang disurvei memiliki regulasi AI generatif khusus untuk pendidikan dan sembilan telah mendelegasikan tata kelola ke tingkat sekolah. Dibaca melalui non-performatif Ahmed, kosakata itu mengungkapkan ketanggapan etis tanpa mekanisme apa pun untuk mewujudkannya, sehingga tanggung jawab diserukan oleh setiap aktor sekaligus dan tidak terletak pada siapa pun. Hashem menamai hasilnya sebagai **habitus kecurangan** yang berubah: disposisi terhadap partisipasi yang sah yang dikalibrasi ulang di bawah ketidakpastian kronis, terstratifikasi oleh modal akademik yang dibawa siswa, dengan menyontek dan disontek diperlakukan sebagai kondisi yang bersamaan alih-alih alternatif. Semuanya diusulkan dari teks kebijakan, bukan diamati pada siswa.
 
 Di antara 546 mahasiswa sarjana, integritas menempati peringkat pertama di antara lima dimensi persepsi (3,79 dari 5) dan tidak berbeda menurut program studi, sehingga variasi antardisiplin terletak pada penggunaan AI dan tuntutan keterampilan, bukan pada seberapa penting integritas ([[crisol-moya-integrity-assessment-2026|Crisol Moya et al., 2026]]).
 

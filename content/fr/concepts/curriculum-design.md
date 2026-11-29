@@ -1,7 +1,7 @@
 ---
 title: "La conception de programme d'études"
 created: "2026-06-02T10:44:35-04:00"
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 connected_faqs: [incorporating-ai-literacy]
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role]
@@ -13,10 +13,14 @@ level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
 translation_of: concepts/curriculum-design
-source_updated: "2026-11-28T03:30:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -111,6 +115,8 @@ Une conséquence au niveau du programme de la capacité des modèles est que la 
 C'est la structure, non la formulation du prompt, qui rend fiable la rédaction par l'IA en production : le pipeline Curriculum-as-Code de [[curriculum-as-code-instructional-design-2026|Paiva (2026)]] élaguait agressivement le contexte et générait les matériaux section par section sur 28 contextes de projet, ce qui a réduit le temps de préparation de l'enseignant d'environ huit à deux heures par séquence, et n'a laissé aucune [[hallucination-risk|hallucination]] conceptuelle ou mathématique à la [[human-in-the-loop-ai|revue humaine]].
 
 [[lee-ai-convergence-curriculum-korean-university-2026|Lee, Ha et Lee (2026)]] ont recensé un programme entier plutôt que d'échantillonner des cours, et ont distingué explicitement les cours à IA explicitement articulée (1,5 %) des candidats latents qui supposaient déjà l'IA (11,7 %), une quantification de l'écart d'articulation que les arguments de refonte au niveau du programme affirment généralement sans le mesurer.
+
+Une alternative cocréée visant le milieu d'un diplôme a produit quatre catégories de capacités, élaborées par 16 étudiants de premier cycle et des cycles supérieurs suivant des cours, 11 enseignants universitaires et sept représentants de l'industrie des technologies éducatives au cours de trois ateliers. Les chercheurs ont choisi le mot capacités plutôt que compétences, n'ont rendu aucune d'elles nécessaire, et ont offert la liste comme fondement d'une conversation à poursuivre plutôt que comme des résultats à intégrer ([[bearman-capabilities-studying-with-ai-2026|Bearman, 2026]]).
 
 ## Connexions aux concepts associés
 

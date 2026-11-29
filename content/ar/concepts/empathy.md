@@ -1,7 +1,7 @@
 ---
 title: التعاطف
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-11-22T16:05:00-05:00"
+updated: "2026-11-29T12:46:38-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [professional-training, experiential-learning, social-emotional-learning]
@@ -11,10 +11,14 @@ audience: [instructors, medical educators, curriculum designers, researchers]
 level: [higher ed, k 12]
 confidence: medium
 contributors: [editor]
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_of: concepts/empathy
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-10"
@@ -51,6 +55,8 @@ connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, nissan-nur
 3. **الذكاء الاصطناعي بوصفه فاعلًا متعاطفًا.** [[conversational-ai|روبوتات محادثة]] تؤدّي أدوار المرضى أو المدربين أو الرفاق، ومصمَّمة لتبدو فاهمة، وهو ما يطرح سؤال هل التعاطف حقيقي أم مؤدًّى أم بديل عن التواصل البشري.
 
 ويتعلّق الأولان بالمتعلّمين؛ أما الثالث فيتعلّق بالأنظمة. والصفحة التي تخلط بينها ستنتج ادعاءات من قبيل «الذكاء الاصطناعي يحسّن التعاطف» تعني ثلاثة أشياء مختلفة.
+
+[[deskilling|فقدان المهارة]] يبلغ المجال الوجداني أيضًا، حين يُوكَل التعاطف نفسه إلى آلة.
 
 ## هل يمكن تدريس التعاطف؟
 

@@ -11,12 +11,16 @@ confidence: high
 discipline: [cs education, writing education]
 connected_concepts: [generative-ai, llm, prompt-engineering, cs-education, computational-thinking, writing-education, agentic-ai, human-ai-collaboration, ai-literacy, teacher-role, cognitive-offloading]
 connected_articles: [vibe-coding-writing-cs-achievement-2026, gaide-vibe-coding-k12-teachers, vibe-coding-programming-process-visualizer, caee-vibe-coding-simulation-development-engineering-education-2026, prompt-problems-nl-programming-mistakes, code-to-learn-genai-artifact-construction-2026, reshaping-cs-education-genai, flowcode-ai-creative-coding, zimmer-ai-intrapreneurship-faculty-innovation-2026, vibe-coding-design-diversity-2026, ho-invariant-core-faculty-development-2027, lin-teacher-vibe-coding-uncertainty-2026, parlant-teachers-as-makers-genai-2026]
-updated: "2026-11-24T16:43:11-05:00"
+updated: "2026-11-29T12:46:38-05:00"
 translation_of: "concepts/vibe-coding"
-source_updated: "2026-11-24T12:00:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-24"
@@ -59,9 +63,13 @@ ai_assist:
 - **صياغة المعلّمين قبل الخدمة انطلقت من مبادئ تربوية.** فغالبًا ما كانت مشاريعُهم تبني شيئًا جديدًا، مع تعزيزٍ في 9 من 15 حالةً وتحويلٍ في حالةٍ واحدة.
 - **عمل الخبراء بمنطقٍ بنائيّ لا بزيادة جهد المطالبة.** فنفّذوا مجسّاتِ قدراتٍ ضيّقة، وسألوا النموذجَ أسئلةً استيضاحية، وفكّكوا القطعةَ الفنية إلى وحداتٍ قابلةٍ للاختبار، وأتمتوا عمليّاتِ التحقّق.
 
+- **يمكن أن تكون القطع الفنية التي يصنعها المعلّم هي المنهج نفسه، لا مجرّد أداة له.** توثّق ورقة موقف خمس قطع فنية [[open-source|مفتوحة المصدر]] تعمل في المتصفح، بُنيت بالذكاء الاصطناعي للفلسفة والقانون والفيزياء والرياضيات، وتجادل بأن التنبؤ مع التفسير — لا التلاعب وحده — هو ما يُثبت الفهم ([[parlant-teachers-as-makers-genai-2026|Parlant, 2026]]).
+
 إن هذا الاختلاف يعكس قاعدةَ المعارف التي جاءت بها كلُّ مجموعة، لا نقصًا في المهارة. ولهذا يُجادل المؤلفان بأن إعداد المعلّمين ينبغي أن يدمج الخبرةَ التربوية والسياقية والتقنية بدل الاكتفاء بتدريب مهارة صياغة المطالبات.
 
 **التأليف حركةُ تقويم، لا مجرّد قصةِ وصول.** [[ho-invariant-core-faculty-development-2027|Ho (2026)]] يخلص إلى النتيجة: إن لم تعد القطع الفنية تدلّ على التفكير الذي أُريد استدعاؤه، وجب على التقويم أن يلتقط العملية، وأدلة العملية تحتاج ملاحظةً ممتدةً لا يستطيع الطاقم المحدود توفيرها. فالأداة التي يبنيها المعلّم يمكن أن تحمل القرارات التربوية والسقالات والتشجيع التي لن تحمله منتجات مشتراة، وهو ما يُعيد حكمَ التصميم إلى المعلّم الذي يُقيّم التعلّم.
+
+كان التدخّل في حالة ثمانية معلّمين في المرحلة الابتدائية مجتمعَ ممارسة دام ستة أشهر، لا الأداة: خمسة أعضاء مؤسِّسين انضمّوا أولًا، وثلاثة أعضاء إضافيين انضمّوا بدعوة من أقرانهم. والتغيير الذي يصفه المؤلفون تغييرٌ في الهوية لا في التقنية، من مُنسِّق إلى صانع، وقد حجب التقدّم الظاهر إعادةَ عملٍ ثقيلة، إذ أعادت معلّمة إصلاح تطبيقها أكثر من 100 مرة بينما كان يبدو بلا تغيير ([[noh-curators-creators-vibe-coding-cop-2026|Noh, 2026]]).
 
 ## تجانُس التصميم: وصول بلا تنوّع
 

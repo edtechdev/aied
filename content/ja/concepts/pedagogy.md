@@ -1,7 +1,7 @@
 ---
 title: 教授法と教授戦略
 created: "2026-10-10T22:46:00-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 connected_faqs: [designing-ai-into-learning]
 type: concept
 foundations: [ai-education, learning-design]
@@ -9,10 +9,14 @@ pedagogy: [pedagogy]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/pedagogy
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:23:33-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -57,6 +61,7 @@ connected_articles: [genai-didactic-pedagogical-mediator-2026, pedagogy-first-te
 [[research-methods-aied|研究]]は、AIと教育が交わる領域における教授法を、いくつかの方法で検討する:
 
 - **教育的エージェントとしてのAI。** AIツールは教授法を体現する。[[socratic-method|ソクラテス式問答]]に基づく[[intelligent-tutoring|チューター]]は学習者に推論を促すが、答えを生成するチャットボットは直接的な提供に流れやすい（教授法的な立場がなぜ重要かについては[[reducing-ai-misuse|AIの誤用の削減]]を参照）。[[agentic-ai|エージェンティックAI]]の文献は、エージェントをインストラクショナルデザイン理論に根拠づけることが、素の[[prompt-engineering|プロンプティング]]を上回ることを示している。[[genai-didactic-pedagogical-mediator-2026|Moganadas et al. (2026)]]はこの役割を形式的に捉え直す。GenAIを外部の補助や脅威とみなす教師–[[student-modeling|学習者モデル]]の二者関係ではなく、機関とステークホルダーに統括される共有の教授媒介空間の中で、GenAIが境界づけられた*教授法的媒介者*として機能する、入れ子型の**教師–学習者–GenAI三者モデル**を提案し、学習の媒介、教師役割の変容、AIリテラシーと学習者のエージェンシー、AIに透明な[[process-oriented-assessment|プロセス志向の評価]]、そして組織の[[governance|ガバナンス]]に関する5つの検証可能な命題を導いている。
+- **根拠づけは様式ではなく構造である。** [[jeon-isd-agent-bench-2026|ISD-Agent-Bench]] の 25,795 の生成されたインストラクショナルデザイン・シナリオにわたって、古典的な ISD フレームワークと推論を組み合わせたエージェントは、理論のみの構成と技法のみの構成の双方を上回った。教授法的な根拠づけは、プロンプトの様式ではなくアーキテクチャ上の利点なのである。
 - **教授法がAIの効果を左右する。** 繰り返し得られる知見は、AIを*どう*使うかが、*使うかどうか*と同じくらい重要だということである。[[instructional-guidance-genai-learning|教授ガイダンス研究]]と[[generative-ai-guardrails-harm-learning|ガードレール付きチューターのRCT]]は、同じAIでも教授法的な包み方（ヒントか答えか、構造化された利用か自由な利用か）によって害にも助けにもなることを示している。
 - **教授法的知識は技術的知識を上回る。** 教師46名と学習者2,832名を対象とした研究では、教師の教授法的AI知識が、社会的善のためのAIに対する学習者の認識とAIを学ぼうとする意欲を予測したが、技術的知識だけでは不十分であり、いずれも学習者のAI知識は予測しなかった（[[pedagogy-first-technology-second-teacher-knowledge-2026|Shen et al. (2026)]]）。
 - **管理業務の肩代わりこそ、AIが最も明確に貢献する領域である。** 28件の研究を対象としたPRISMAレビューでは、AIが最も頻繁に高めたのは授業計画と[[assessment|評価設計]]であり、最も多く報告された便益は採点・フィードバック・進捗モニタリングの自動化だった（18件、64.2%）。一方、最も多く挙げられた課題は教授法との整合性だった（14件）（[[kibar-ilgaz-ai-instructional-design-review-2026|Kibar & Ilgaz (2026)]]）。

@@ -12,10 +12,14 @@ level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
 translation_of: concepts/curriculum-design
-source_updated: "2026-11-28T03:30:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-12"
@@ -32,7 +36,7 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-11-29T12:46:38-05:00"
 connected_concepts: [pedagogical-partnerships, business-education, learning-design, ai-literacy, scaffolding, educational-development, teacher-role, higher-ed, k-12, stem-education, cs-education, generative-ai, agentic-ai, metacognition, prompt-engineering, collaborative-learning, pedagogy, recommender-systems-and-learning-paths]
 connected_articles: [ai-assisted-se-curriculum-syllabus-analysis-2026, ai-modeling-problem-generation-platform-2026, ai-particle-physics-education-redesign-2026, ai-video-dual-gatekeeping-2026, ase-26-agentic-software-engineering-curriculum, bursic-ai-residency-education-curriculum-2026, caruana-pre-university-ai-education-slr-2026, computing-assessment-genai-workshop-report-2026, critical-media-literacy-education-2026, curriculum-as-code-instructional-design-2026, finkelstein-principled-ai-education-2025, genai-curriculum-analytics-mapping-higher-ed-2026, hingle-collaborative-ai-literacy-2025, icet-ml-education-trust-2026, ithaka-sr-ai-skills-college-graduates-2026, karaismailoglu-ai-lesson-plans-science-experts-2026, kharbach-k12-ai-literacy-frameworks-scoping-review-2026, learnai-just-in-time-ai-cocreation-university-2026, lee-ai-convergence-curriculum-korean-university-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, mcinnes-salvaging-constructive-alignment-genai-2026, mechanical-engineering-ai-curriculum-2026, niri-steam-ai-literacy-review-2026, refrain-amplify-genai-curriculum-2026, reshaping-cs-education-genai, rewriting-curriculum-genai-pedagogy-2026, rodafinos-llm-curriculum-audit-2026, rook-plumb-genai-curricula-student-insights-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, tracing-genai-literacy-interaction-patterns, workforce-readiness-smart-manufacturing-wrl-2026, ying-genai-journalism-assessment-2026, zhou-constructive-alignment-genai-business-2026, polanco-dewitte-curriculum-tailoring-premium-2025]
 ---
@@ -115,6 +119,8 @@ connected_articles: [ai-assisted-se-curriculum-syllabus-analysis-2026, ai-modeli
 والبنية، لا صياغة التلقين، هي ما يجعل الصياغة بالذكاء الاصطناعي موثوقة في الإنتاج: خط أنابيب Curriculum-as-Code عند [[curriculum-as-code-instructional-design-2026|Paiva (2026)]] قَلَّم السياق بقوة وولّد المواد قسمًا بعد قسم عبر 28 سياق مشروع، ما خفّض وقت إعداد المدرّس من نحو ثماني ساعات إلى ساعتين لكل تعليم ولم يترك أي [[hallucination-risk|هلوسات]] مفاهيمية أو رياضية لـ[[human-in-the-loop-ai|المراجعة البشرية]] لتكتشفها.
 
 [[lee-ai-convergence-curriculum-korean-university-2026|لي وها ولي (2026)]] أجروا إحصاءً لمنهج كامل بدل أخذ عيّنة من المقررات، وفصلوا المقررات المصاغة فيها الذكاء الاصطناعي صراحةً (1.5%) عن المرشَّحات الكامنة التي تفترض الذكاء الاصطناعي أصلًا (11.7%)، وهي كمية لفجوة الصياغة التي تزعمها حجج إعادة التصميم على مستوى البرنامج عادةً دون قياس.
+
+أنتج بديلٌ مُصمَّم بالمشاركة، موجَّه إلى منتصف الدرجة الجامعية، أربع فئات من القدرات، بناه 16 طالبًا في مرحلة البكالوريوس والدراسات العليا و11 أكاديميًا مدرّسًا وسبعة ممثلين عن صناعة تقنيات التعليم عبر ثلاث ورش عمل. وقد اختار الباحثون كلمة القدرات لا المهارات أو الكفاءات، ولم يجعلوا شيئًا منها ضروريًا، وقدّموا القائمة أساسًا لمزيد من الحوار لا مخرجاتٍ تُدمَج في المنهج ([[bearman-capabilities-studying-with-ai-2026|Bearman, 2026]]).
 
 ## الصلات بالمفاهيم ذات الصلة
 

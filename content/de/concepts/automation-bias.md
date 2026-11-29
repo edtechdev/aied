@@ -1,7 +1,7 @@
 ---
 title: Automatisierungsbias
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 foundations: [cognitive-offloading, human-ai-collaboration, ai-literacy]
 pedagogy: [metacognition]
@@ -11,9 +11,13 @@ confidence: high
 connected_faqs: [reducing-over-reliance, verify-ai-output]
 contributors: [editor]
 translation_of: concepts/automation-bias
-source_updated: "2026-11-19T09:45:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -78,6 +82,8 @@ Die deutlichste Lücke zeigt sich am Punkt der Urteilsbildung. [[human-in-the-lo
 
 Ein Experiment zur Sicherheitsaufsicht liefert nun die entsprechende Messung in einem benachbarten Kontext. Über 416 Bewerterinnen und Bewerter sowie 3.957 Items hinweg senkte die Präsentation von Modellvorschlägen vor der menschlichen Antwort die Bewertergenauigkeit bei Items, die das Modell falsch beantwortet hatte, von 36,7 % auf 20,6 %, während die Genauigkeit bei Items, die das Modell richtig beantwortet hatte, um 7,3 Punkte stieg ([[shi-human-ai-complementarity-safety-2026|Shi et al., 2026]]). Die Bewertenden wurden insgesamt genauer und zugleich weniger fähig, jene Fehler zu erkennen, zu deren Erkennung sie eingesetzt waren — genau jener Bias, der sich so auswirkt, wie ihn die Autorinnen und Autoren der nationalen Assessment-Studie vermuteten: Die Maschinenantwort setzt den Rahmen, und der Mensch passt sich innerhalb dieses Rahmens an.
 
+Eine auf Lehrkräfte gerichtete Version wurde nun an Inhalten statt an Scores durchgeführt. [[liu-teachers-detect-ai-factual-errors-2026|Liu et al. (2026)]] ließen 303 Grundschullehrkräfte zwölf KI-Antworten prüfen, in die Fehler eingebaut waren; 49,2 % markierten überhaupt nichts, und d′ = 0,287 gegenüber c = 1,105 beschreibt eher Auslassung als Blindheit.
+
 ### Analytics-Dashboards und der Human-in-the-Loop-Anspruch
 
 [[in-the-loop-educational-ai-learning-sciences-2026|Die lernwissenschaftliche Übersichtsarbeit zu In-the-Loop-Bildungs-KI (2026)]] gibt dem Muster seine allgemeine Form: Dashboards leiten Beteiligung aus Klicks ab, automatisiertes [[writing-education|Schreibfeedback]] bevorzugt Oberflächenmerkmale gegenüber der Argumentation, und Early-Alert-Ampeln deuten Lernverläufe vorab. Der Automation Bias verschärft jeden dieser Effekte, und die Übersichtsarbeit behandelt [[trust|Vertrauen]] als soziotechnisches Ergebnis, das durch Transparenz, wahrgenommene Kompetenz und ein wirksames Recht auf Übersteuerung geprägt wird — und nicht als stabile Einstellung.
@@ -94,13 +100,15 @@ Das Konzept gelangt über die Annotation in die Forschungspipeline. [[ground-tru
 
 Für Lernende dreht sich der Mechanismus darum, wem das Denken zugeschrieben wird. [[polished-artifacts-fragile-engagement-2026|Die CSCL-Analyse polierter Artefakte (2026)]] verankert ihren sozial-kognitiven Strang im Automation Bias — der KI wird eine größere epistemische Kompetenz zugeschrieben, als die Situation rechtfertigt — und verbindet ihn mit einem zweiten Strang, in dem polierte externe Produkte ein Gefühl von Abgeschlossenheit erzeugen. [[page-cognitive-partnership-cycle-human-ai-2026|Der Zyklus der kognitiven Partnerschaft (2026)]] zählt Automation Bias zu vier Fehlermodi, die Iteration an die Stelle des Denkens treten lassen, neben [[cognitive-offloading|Offloading]], der Illusion des Verstehens und rekursiver Fehlerverstärkung. [[eight-mode-ai-engagement-typology-2026|Die Engagement-Typologie (2026)]] behandelt ihn als einen Modus unter acht: das Modell zu fragen, was die Literatur sagt, ist ein Oracle-Zug, dessen charakteristisches Risiko darin besteht, die Antwort zu übernehmen.
 
-Zwei Beiträge argumentieren, dass das Gegengewicht eine Haltung und keine Regel ist. [[assessing-student-drive-framework-2025|Das Drive-Framework (2025)]] schlägt aktive [[agency|menschliche Handlungsfähigkeit]] als kognitive Absicherung gegen Automation Bias und gegen den Kompetenzschwund vor, der auf das Auslagern von Aufgaben folgt. [[sun-llm-nursing-education-professional-identity-2026|Der Übersichtsartikel zur Pflegeausbildung (2026)]] liest 489 Studien aus 47 Ländern durch die Linse von Benners Modell des Fertigkeitserwerbs, der Cognitive Load Theory, dem Automation Bias und Wengers Identitätsformation und kommt zu dem Schluss, dass dasselbe Werkzeug hilft oder schadet — je nachdem, ob es Arbeit ersetzt, die für die Kompetenz nebensächlich ist, oder Arbeit, die sie überhaupt erst konstituiert.
+Zwei Beiträge argumentieren, dass das Gegengewicht eine Haltung und keine Regel ist. [[assessing-student-drive-framework-2025|Das Drive-Framework (2025)]] schlägt aktive [[agency|menschliche Handlungsfähigkeit]] als kognitive Absicherung gegen Automation Bias und gegen die [[deskilling|Dequalifizierung]] vor, die auf das Auslagern von Aufgaben folgt. [[sun-llm-nursing-education-professional-identity-2026|Der Übersichtsartikel zur Pflegeausbildung (2026)]] liest 489 Studien aus 47 Ländern durch die Linse von Benners Modell des Fertigkeitserwerbs, der Cognitive Load Theory, dem Automation Bias und Wengers Identitätsformation und kommt zu dem Schluss, dass dasselbe Werkzeug hilft oder schadet — je nachdem, ob es Arbeit ersetzt, die für die Kompetenz nebensächlich ist, oder Arbeit, die sie überhaupt erst konstituiert.
 
 ### Wenn der Bias als Risiko benannt statt gemessen wird
 
 Ein großer Teil der Literatur führt Automation Bias in einem Bedrohungsmodell auf, ohne ihn zu testen, und der Unterschied ist entscheidend dafür, wie viel Gewicht das Konzept tragen kann. [[ahmadfard-interactive-oer-review-2026|Die interaktive OER-Review (2026)]] zählt ihn zu den wiederkehrenden Risiken, die die Handlungsfähigkeit von Lernenden und Lehrenden untergraben, und führt ihn auf, statt ihn zu messen. [[alshahrani-health-sciences-ai-use-2026|Die gesundheitswissenschaftliche Umfrage (2026)]] deutet die [[ethics|ethischen]] Bedenken von 310 Studierenden als Argument für eine [[professional-training|Berufsausbildung]], die Automation Bias ausdrücklich behandelt. [[ai-literacy-legal-translation-2026|Die Studie zur juristischen Übersetzung (2026)]] fordert, Post-Editing und Verifikation als benotete Fähigkeiten zu lehren, und nennt den Druck durch Automation Bias und Qualitätsillusion, der es leicht macht, Übersetzungsfehler zu übersehen. [[morales-cevallos-ai-forensic-science-education-2026|Die Review zur Forensik (2026)]] findet Automation Bias in ihren eingeschlossenen Studien dokumentiert und schlägt fallbasierte Übungen vor, die auf berichteten Fehlern aufbauen. [[rana-genai-design-thinking-2025|Die Design-Thinking-Studie (2025)]] macht daraus eine Designanforderung: [[scaffolding|Gerüste]], die menschliches Urteilsvermögen ins Zentrum rücken und sowohl der Auslagerung als auch dem Automation Bias entgegenwirken.
 
 Ein anderer Bias liegt in der Ausgabe statt beim Nutzer. In Esmeraldas, Ecuador, beschrieben 90 Bildungs- und Gemeinschaftsakteure, wie Bildwerkzeuge den Hautton, die Haarstruktur und die Gesichtszüge afro-ecuadorianischer Teilnehmender veränderten; eine Person nannte es „eine Form von Rassismus, auch wenn sie digital ist“ — repräsentationaler Schaden, den keine Genauigkeitsmetrik erfasst ([[medranda-morales-ethnoeducation-ai-literacy-ecuador-2026|Medranda Morales & García Iturralde, 2026]]).
+
+Ein Experiment in der Zahnmedizinausbildung variierte nur das Quellenetikett identischer Empfehlungen und fand ähnliche Deferenz- und Korrekturraten bei KI- und Lehrkraftzuschreibung, wobei die Schätzungen zu unpräzise waren, um Äquivalenz zu belegen ([[surdilovic-diagnostic-deference-ai-faculty-2026|Surdilovic et al. (2026)]]).
 
 ## Wo die Evidenz dünn, gemischt oder umgekehrt ist
 

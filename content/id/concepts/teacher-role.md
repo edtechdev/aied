@@ -10,11 +10,15 @@ audience: [instructors, faculty developers, learners]
 level: [k 12, higher ed]
 confidence: high
 translation_of: "concepts/teacher-role"
-source_updated: "2026-11-25T07:20:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_note: "*Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -113,6 +117,8 @@ Peran-peran ini menghubungkan kerja guru dengan [[distributed-cognition|kognisi 
 
 - **Penerjemah tata kelola menjadi kondisi kelas.** [[socorro-philosophical-leadership-ai-2026|Socorro Márquez, Reyes Ortiz dan Torrez Meruvia (2026)]] menyintesis 137 sumber menjadi peran *kepemimpinan filosofis* dengan tiga fase: pertimbangan etis sebelum penggunaan, panduan pedagogis selama penggunaan, dan penerjemahan kebijakan. Di sini guru mengubah panduan supranasional — privasi, transparansi, akuntabilitas — menjadi kondisi prompt, kondisi penilaian, dan penolakan yang dapat siswa saksikan ditegakkan. Contoh kerja tinjauan itu menjaga informasi yang dapat mengidentifikasi pribadi tetap di luar prompt dan membuat pemodelannya eksplisit alih-alih diumumkan. Peran ini diargumentasikan alih-alih diukur: tinjauan itu tidak melaporkan uji apakah kepemimpinan filosofis mengubah praktik.
 - **Keputusan berbantuan AI mengelompok di tempat data perilaku tersedia.** [[ai-supported-lecturer-decision-making-2026|Köroğlu et al. (2026)]] meninjau 27 studi empiris (2016-2025) dan mengidentifikasi delapan jenis keputusan dosen, menemukan dukungan AI terkonsentrasi pada keputusan instruksional, [[feedback|umpan balik]], dan [[assessment|penilaian]] sementara keputusan kurikulum, lingkungan belajar, emosional, etis, dan administratif jarang didukung. Dasbor [[learning-analytics|analitik pembelajaran]] adalah sistem yang paling umum, mengolah data teks dan log menjadi indikator perilaku atas kinerja dan keterlibatan; data [[multimodal|multimodal]] dan berbasis interaksi, sistem agensik, serta luaran kognitif, metakognitif, [[motivation|motivasional]], dan afektif semuanya relatif jarang dalam korpus yang ditinjau. Bacaan praktis bagi instruktur adalah bahwa ruang keputusan yang dibuka alat AI dibatasi oleh data yang ditampilkannya, sehingga pemilihan alat juga merupakan pilihan tentang keputusan mengajar mana yang diberi sumber daya.
+
+Penggantian ditolak oleh setiap kelompok yang ditanya, dan apa yang dipandang dapat didelegasikan bersifat sempit. Di antara 20 peserta yang terdiri atas pendidik, siswa, dan pengembang pendidikan, teknologi dibingkai sebagai bantuan alih-alih substitusi: satu-satunya bagian dari peran yang akan diserahkan peserta adalah transmisi informasi, sementara pertimbangan, diagnosis, dan akuntabilitas digambarkan sebagai meluas alih-alih menyusut ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). Ketegangan dalam kisah itu bersifat internal: peserta yang sama menggambarkan peran itu sebagai tumbuh dan makin sulit dibatasi, yang tidak cocok dengan kisah penggantian maupun kisah augmentasi sederhana.
 
 ## Bagaimana instruktur harus menyesuaikan praktik mengajar mereka dengan AI
 

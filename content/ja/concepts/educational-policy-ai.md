@@ -1,7 +1,7 @@
 ---
 title: 教育におけるAI政策
 created: "2026-10-10T22:26:05-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 foundations: [academic-integrity, educational-development]
 ethics: [equity-in-ai-education, ethics]
@@ -15,11 +15,15 @@ translation_of: concepts/educational-policy-ai
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
     agent: hermes-agent
-source_updated: "2026-11-16T20:30:23-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 connected_concepts: [pedagogical-partnerships, regulation, governance, educational-development, equity-in-ai-education, higher-ed, k-12, academic-integrity, ethics, teacher-ai-competency, framing-ai-use-for-students, summative-assessment, chemistry-education, biology-education, stakeholders, student-support-and-success]
 connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, hashem-cheating-habitus-ai-governance-discourse-2026, gillette-partnership-ethics-genai-higher-education-2026, generative-ai-governance-education-scoping-review-2026, sessional-academics-contract-cheating-digital-misconduct-2026, tench-ai-policy-isnt-a-playbook-2026, gai-advocacy-practice-art-education-2026, nash-preservice-teachers-classroom-ai-policies-2026, human-in-the-loop-ai-scoring-national-assessment-2026, mccorkle-aligned-genai-course-policy-2025, chirikov-regulate-ai-syllabi-2026, chirikov-ai-grade-inflation-2026, crompton-governing-genai-higher-ed-delphi-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, wright-transcription-not-generation-2026, baroudi-anticipatory-governance-ai-higher-ed-2026, institutional-ai-policy-health-informatics-2026, credential-cognitive-stewardship-ai-assessment, adarkwah-genai-unesco-policy-2026, genai-policies-higher-ed-computing, institutional-change-framework-ai, ai-assessment-scale-reform, stanford-evidence-base-ai-k12-2026, ai-uk-higher-education-policy-2026, policy-deficit-ai-sel-2026, agarwal-ethical-values-norms-aied-2026, perrotta-zero-shot-governance-2026, el-salvador-ai-tutoring-selection-claim-2026, watson-rainie-ai-challenge-faculty-survey-2026, li-genai-assessment-language-equity-2026, humble-prompt-injection-ai-grading-red-team-2026, coates-governing-academic-integrity-indicators-2025, genai-use-changing-institutional-policy-physics-2026, genai-pisa-decline-countries-2026, williamson-experimental-futuring-ai-prototyping-governance-2026, pandey-davies-he-governance-administrative-ai-2026, chan-ai-policy-gap-2026, jiang-faculty-development-japan-2027, making-ai-work-for-students-ofs-2026, yarwood-assessment-policy-power-cda-2026]
 ---
@@ -50,7 +54,7 @@ Hashemの実践的な結論は、政策の実施から政策の制定（enactmen
 
 ## 政策の層
 
-政策は複数の水準で同時に作られ、それらは一緒には動きません。以下の箇条書きは、水準とそれを記録した研究を名指します。
+政策は複数の水準で同時に作られ、それらは一緒には動きません。以下の箇条書きは、水準とそれを記録した研究を名指します。この垂直方向の構造は、[[learning-environments-as-systems|システムとしての学習環境]]の主題です。これは政策、機関、コース、学習者を、別々の場ではなく一つの環境の相互作用する水準として扱います——ですから国の許可は大学が何に資金を出せるかを変え、それが学部が何を要求できるかを変え、それが教員が何を設定できるかを変えます。
 
 - **機関の政策:** [[genai-policies-higher-ed-computing|機関の政策分析]]は、大学がどのようにAI政策を策定するかを比較します。[[institutional-change-framework-ai|機関変動の枠組み]]は政策策定のモデルを提供します。[[qian-governing-genai-higher-ed-policy-2026|Qian(2026)]]は、2025年に最も革新的と評価された上位50の米国大学の主要なAI関連ページをコーディングし、それを「政策」として枠づけていたのは6校のみ、44校がガイダンス、指針、原則、リソース集を公開しており、さらに50校中33校が、機関の期待を授業レベルの規則へと翻訳する主体として教員を位置づけていることを見いだしました。つまり、機関の政策は固定された規則ではなく、授業レベルでの解釈のための意図的に柔軟なガイダンスとして書かれているのです。
 - **政府の政策:** [[ai-lifelong-learning-policy|生涯学習政策]]は、国および地域レベルでの規制的アプローチを検討します。政府の政策形成におけるAIの批判的・インフラ水準の見方は[[perrotta-zero-shot-governance-2026|Perrotta(2026)]]によるもので、英国の公務員向け[[llm|大規模言語モデル（LLM）]]試作機であるRedboxの分析を通じて、汎用AIが「ゼロショット・ガバナンス」——領域非依存の基盤モデルが、薄い[[discipline-specific-aied|領域固有]]の[[scaffolding|足場]]に包まれて意思決定に介入すること——によって、どのように政策の専門的なツールキットへ入り込むかを示しています。
@@ -91,13 +95,15 @@ Hashemの実践的な結論は、政策の実施から政策の制定（enactmen
 
 **評価政策における境界とエビデンスのギャップ。** 公開されている[[generative-ai|GenAI]]評価ガイダンスの30大学にわたる監査([[credential-cognitive-stewardship-ai-assessment|Yao 2026]])は、機関の政策はAI利用を*分類*することは、各分類のもとで何の学習のエビデンスがなお有効かを説明することより得意であることを見いだしています。委任の境界スコアの平均(2.47/4)はエビデンス基準スコアの平均(1.89/4)を上回り、安全措置は乏しく(8項目中2.75)、ガイダンスは最終成果物の代替について最も明確でした。*認知的スチュワードシップ*の枠組みは、政策はAI利用を監視するだけでなく、認定の論理を可視にしなければならないと論じます——学習者が何を委任でき、何をなお自ら示さなければならず、機関がどのように公正なエビデンスを守るか、です。
 
+**AI は評価政策の縁に位置する。** [[yarwood-assessment-policy-power-cda-2026|Yarwood（2026）]]は英国の 5 つの大学の[[assessment|評価]]政策を読み、AI に固有の文言が中核の文書にはほとんど見られないことを見出します。それが現れる場合には補足の指針の中にあり、形成的な利用ではなく不正の検出を中心に枠づけられています——著者はこの周辺的な位置そのものを一つの所見として扱います。[[educational-policy-ai|政策]]への含意は、AI を[[formative-assessment|形成的評価]]の道具として位置づけ直すには、権限と説明責任が一緒に動く必要があるということです。整合する枠組みなしに AI の判断を個々の教員に委ねることは、教員が見つけられる地域の指針だけで自己統治させることになります。
+
 オーストラリアの36大学、フィンランドの11大学、香港の8大学を対象とした調査では、GenAIに関するアセスメント指針はほぼすべての大学で整備されていた一方で、成績評価ポリシーは学業達成をどのように表現するかについて沈黙したままであった（[[nieminen-grading-assessment-reform-2026|Nieminen et al. (2026)]]）。
 
 **政策の形式は実践を予測しない。** [[villanueva-ai-vulnerability-assessment-audit-2026|Villanueva (2026)]] は、mandate(義務化)、framework(枠組み)、guidance(指針)という制度類型が、オーストラリアの53,915件の評価項目におけるエクスポージャーの範囲全体にわたって分布していることを見出した。したがって、規範的な中央集権的政策が、AIに対して脆弱性の低い評価を伴うわけではなかった。
 
 **過度に包括的な禁止の表現と、誤って適用される規則。** 規則の適用範囲は、コンプライアンスを超えた帰結を持つ政策決定です。[[wright-transcription-not-generation-2026|Wright(2026)]]は、2023年以降[[higher-ed|高等教育]]全体に書かれてきた包括的な禁止規定が、内容の生成とAIによる形式変換とを区別する技術的な精確さを欠いたまま「生成AI」を禁じていると論じます。光学文字認識、手書き文字認識、音声テキスト変換は、新しい内容を生み出すのではなく、学生がすでに書いたものを推定する認識[[ai-technologies|技術]]です。この読み方では、転記のみの利用を制裁することは、不正行為というより政策の誤用として最もよく特徴づけられ、精確さを欠くことのコストは偏ってかかります。それらのツールに頼る[[equity-in-ai-education|公平性]]上不利な立場の学生や[[inclusive-learning|障害のある学生]]は、過大な誤検知リスクを負い、この負担は[[legal-issues-and-risks|法的問題とリスク]]において、誠実性の問題ではなく合理的配慮の問題として扱われます。
 
-**ツールの一覧ではなく目的に基づく境界。** [[li-genai-assessment-language-equity-2026|Li(2026)]]は、過度に包括的な禁止の表現が欠いている政策の内容を提供します。すなわち、ツールを名指しするのではなく、機能と評価される構成概念によって定義される、支援と代替の線です。ツールの一覧はすぐに陳腐化し、インターフェースを通じたコンプライアンスを促してしまうというのがその議論です。認められる支援とは、アイデアも出典も分析の実質的な並べ替えも加えない、表層への介入です。代替とは、論証や反論を生成すること、学問的な規則を事実に適用すること、分析の流れを組み替えること、引用文献を生成して盛り込むことです。この枠組みは3つの道具として提供されます——共有された簡易テストを備えた作業定義(2人の採点者が同じ行為を同じように特徴づけられるように)、埋め込まれた低リスクの機能には何も不要なものから、外部の言語編集には1行の記述、限定的な着想が明示的に認められている箇所ではおおよそ80〜120語にまで及ぶ、段階づけられた[[ai-use-disclosure|開示]]テンプレート——そして、弱い代理指標(磨き上げられた言葉や急に流暢になった表現、非母語話者らしい言い回し、単一の検知スコア)を、重みを持ちうるエビデンスの種類と並べて示す決定用のルーブリックです。また、AI評価尺度のような大規模な許容的体制が成立しうる条件も述べています。すなわち、特定の課題について利用が明示的に認められていること、学生も採点者も何が評価されるかを知れるように構成概念が再規定されていること、そして開示が実行可能なまま保たれていること、です。
+**ツールの一覧ではなく目的に基づく境界。** [[li-genai-assessment-language-equity-2026|Li(2026)]]は、過度に包括的な禁止の表現が欠いている政策の内容を提供します。すなわち、ツールを名指しするのではなく、機能と評価される構成概念によって定義される、支援と代替の線です。ツールの一覧はすぐに陳腐化し、インターフェースを通じたコンプライアンスを促してしまうというのがその議論です。認められる支援とは、アイデアも出典も分析の実質的な並べ替えも加えない、表層への介入です。代替とは、論証や反論を生成すること、学問的な規則を事実に適用すること、分析の流れを組み替えること、引用文献を生成して盛り込むことです。この枠組みは3つの道具として提供されます——共有された簡易テストを備えた作業定義(2人の採点者が同じ行為を同じように特徴づけられるように)、埋め込まれた低リスクの機能には何も不要なものから、外部の言語編集には1行の記述、限定的な着想が明示的に認められている箇所ではおおよそ80〜120語にまで及ぶ、段階づけられた[[ai-use-disclosure|開示]]テンプレート——そして、弱い代理指標(磨き上げられた言葉や急に流暢になった表現、非母語話者らしい言い回し、単一の検知スコア)を、重みを持ちうるエビデンスの種類と並べて示す決定用の[[rubrics|ルーブリック]]です。また、AI評価尺度のような大規模な許容的体制が成立しうる条件も述べています。すなわち、特定の課題について利用が明示的に認められていること、学生も採点者も何が評価されるかを知れるように構成概念が再規定されていること、そして開示が実行可能なまま保たれていること、です。
 
 **段階的な自動化と義務づけられた人間の監視。** ウルグアイの[[human-in-the-loop-ai-scoring-national-assessment-2026|*Acredita EB*]]国立前期中等教育認定試験は、監視を保った自動化という評価政策の具体的なモデルを提供します。多肢選択式のセクションと既存の手続きは変更せず、AIは筆記セクションにのみ、50〜100本のテキストに対する義務的な較正(キャリブレーション)段階の中で用いられ、2つの刈り込み規則がどの結果に専門家の見直しが必要かを決めます——他の2セクションで合格できない候補者は筆記の見直しを不要とし、3セクションすべてで熟達とされる候補者は0.2%/0.6%という観測された残余リスクのみで合格となります。著者らは、この設計が完全な人間による採点を必要とする筆記答案を少なくとも50%削減できると見積もる一方、「試験結果に関する最終決定は、適切な[[human-in-the-loop-ai|人間の監視]]なしには下されない」という指導原則を保っています。これは上記の境界とエビデンスの研究を、AIがどこで認められるかだけでなく、どの人間のエビデンスと見直しが必須であり続けるかを特定する政策によって補完します。
 
@@ -143,6 +149,9 @@ Hashemの実践的な結論は、政策の実施から政策の制定（enactmen
 同じ欠如には需要側もあります。[[gillette-partnership-ethics-genai-higher-education-2026|Gilletteら(2026)]]は、スウェーデンの社会科学部から需要側の証拠を加えます。調査とフォーカスグループの参加者の31%が促されずに倫理を持ち出し、多くがより多くの機関の指針を望み、genAIの環境への影響は政策文書にまったく現れていませんでした。
 
 資金提供機関はそれ自体が一つの政策層を形成します。AI に関する指針を持つ 46 の機関のうち、12 は資金提供に特化した規則を付けており、それらの資金提供の文書はいずれも、一般方針が述べていた統治の規定を備えていませんでした（[[chan-ai-policy-gap-2026|Chan（2026年）]]）。
+
+- **国の戦略は、涵養ではなく手続きにコミットする。** [[navarro-rubio-national-ai-strategies-critical-literacy-2026|Navarro-Rubio and Rumayor（2026）]]は 43 の国の AI 戦略をコーディングし、再帰性が可能な最大値の 25.2% であるのに対し涵養は 9.6% で、創造性は 95% の文書で 3 点中 1 点以下であったことを見出しました。
+- 同じ調査では、国の政策上の誘因は採用の要因の中で 9% と最下位で、内部の推進者（71%）、職員研修（66%）、経営陣のコミットメント（52%）に後れを取っていました（[[unesco-ai-higher-education-latin-america-caribbean-2026|Unesco, 2026]]）。
 
 ## 実践への示唆
 

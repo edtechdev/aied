@@ -1,7 +1,7 @@
 ---
 title: "এআই শিক্ষায় সমস্যা সমাধান"
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-11-25T07:33:35-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [cognitive-psychology, problem-solving]
@@ -10,9 +10,13 @@ confidence: medium
 connected_concepts: [critical-thinking, computational-thinking, collaborative-learning, problem-based-learning, inquiry-based-learning, creativity, scaffolding, self-regulated-learning, cognitive-psychology]
 connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, ai-assisted-collaborative-learning-model-dbr, llm-critical-thinking-teamwork-review, adaptive-ai-scaffold-collaborative-problem-solving-2026, genai-assisted-problem-posing-physics-2026, genai-feedback-design-multisite-experiment, dai-chatbots-problem-posing-primary-2026, llm-computational-thinking-physics-2026, rule-integrated-llm-tutoring-primary-math-2026, rachatasumrit-example-problem-ratio-2026]
 translation_of: concepts/problem-solving
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: tencent/hy4-flash:free
     role: translation
     date: "2026-11-25"
@@ -20,6 +24,7 @@ ai_assist:
 ---
 
 *ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।*
+
 > **সমস্যা সমাধান** — নovel বা জটিল চ্যালেঞ্জগুলিকে রূপায়ণ, বিশ্লেষণ এবং সমাধানের প্রক্রিয়া — একটি মূল 21শ শতাব্দীর দক্ষতা, যাকে এআই সরঞ্জামগুলি একদিকে বর্ধিত করে এবং অন্যদিকে হুমকির মুখে ফেলে। এখানে পর্যালোচিত গবেষণাগুলিতে generative AI একটি স্ক্যাফোল্ড, একটি সংলাপমূলক সঙ্গী এবং একটি উত্তর-ইঞ্জিন হিসেবে কাজ করে, এবং এর শিক্ষামূলক মূল্য নির্ভর করে শিক্ষার্থীরা প্রধান সিদ্ধান্তগ্রহণকারী হিসেবে থাকেন কিনা অথবা নিজেদের যুক্তি যন্ত্রের হাতে অর্পণ করেন। দক্ষতা এবং গভীরতর জ্ঞানীয় ও নিয়ামক [[student-engagement|নিযুক্তি]]-র মধ্যে এই উত্তেজনাই এআই ও সমস্যা সমাধান সম্পর্কিত বর্তমান [[research-methods-aied|গবেষণা]]-কে সংজ্ঞায়িত করে।
 
 ## বিবেচনার প্রশ্ন
@@ -55,7 +60,7 @@ Generative AI সমস্যা সমাধানে স্পষ্ট সম
 
 ### অন্যান্য ধারণার সাথে সংযোগ
 
-সমস্যা সমাধান হলো [[critical-thinking|সমালোচনামূলক চিন্তা]] ও [[computational-thinking|গণনামূলক চিন্তা]]-র প্রয়োগমূলক ফলাফল, এবং [[problem-based-learning|সমস্যা-ভিত্তিক শিক্ষণ]] ও [[inquiry-based-learning|অনুসন্ধান-ভিত্তিক শিক্ষণ]] কাঠামোর মাধ্যমে লালিত হয়। এটি নির্ভর করে জ্ঞানীয় চাহিদা বজায় রাখা [[scaffolding|স্ক্যাফোল্ডিং]]-এর ওপর, [[cognitive-offloading|জ্ঞানীয় বাইরে-অর্পণ]] এড়াতে [[self-regulated-learning|স্ব-নিয়ন্ত্রণ]] ও [[metacognition|অধি-জ্ঞানীয়]] তত্ত্বাবধানের ওপর, এবং মানব ও এআই একসাথে কাজ করে এমন [[collaborative-learning|সহযোগী]] কাঠামোর ওপর। [[cognitive-psychology|জ্ঞানীয় মনোবিজ্ঞান]] ও [[transfer-of-learning|শিক্ষণের স্থানান্তর]] সাহিত্য তাত্ত্বিক ভিত্তি প্রদান করে কেন শিক্ষার্থী-উৎপন্ন সমস্যা ও প্রতিফলিত প্রতিক্রিয়া অধিক টেকসই [[learning-gains|সমস্যা সমাধানের উন্নতি]] তৈরি করে। এই ধরনের দক্ষতা অর্জনে কাজ করা উদাহরণ ও অনুশীলনের ভারসাম্য নিজেই বিষয়-নির্ভর: [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger & Carvalho (2025)]] দেখিয়েছেন যে সাধারণীকৃত সমস্যা সমাধানের দক্ষতা উদাহরণ-সংহত অনুশীলনের মাধ্যমে সবচেয়ে ভালোভাবে শেখা যায় (কাজ করা উদাহরণ ও সমস্যার পালা বদল), কারণ কাজ করা উদাহরণগুলি সঠিক নিয়ম অর্জন ও সাধারণীকরণের জন্য প্রয়োজনীয় আগমনী তথ্য সরবরাহ করে, whereas বিশুদ্ধ অনুশীলন সাধারণ পদ্ধতির পরিবর্তে মিথ্যা-সংযুক্ত বৈশিষ্ট্যগুলিকে শক্তিশালী করার ঝুঁকি তৈরি করে।
+সমস্যা সমাধান হলো [[critical-thinking|সমালোচনামূলক চিন্তা]] ও [[computational-thinking|গণনামূলক চিন্তা]]-র প্রয়োগমূলক ফলাফল, এবং [[problem-based-learning|সমস্যা-ভিত্তিক শিক্ষণ]] ও [[inquiry-based-learning|অনুসন্ধান-ভিত্তিক শিক্ষণ]] কাঠামোর মাধ্যমে লালিত হয়। এটি নির্ভর করে জ্ঞানীয় চাহিদা বজায় রাখা [[scaffolding|স্ক্যাফোল্ডিং]]-এর ওপর, [[cognitive-offloading|জ্ঞানীয় বাইরে-অর্পণ]] এড়াতে [[self-regulated-learning|স্ব-নিয়ন্ত্রণ]] ও [[metacognition|অধি-জ্ঞানীয়]] তত্ত্বাবধানের ওপর, এবং মানব ও এআই একসাথে কাজ করে এমন [[collaborative-learning|সহযোগী]] কাঠামোর ওপর। [[cognitive-psychology|জ্ঞানীয় মনোবিজ্ঞান]] ও [[transfer-of-learning|শিক্ষণের স্থানান্তর]] সাহিত্য তাত্ত্বিক ভিত্তি প্রদান করে কেন শিক্ষার্থী-উৎপন্ন সমস্যা ও প্রতিফলিত প্রতিক্রিয়া অধিক টেকসই [[learning-gains|সমস্যা সমাধানের উন্নতি]] তৈরি করে। কতগুলো [[worked-examples|কাজ করা উদাহরণ]] অনুশীলনের সঙ্গে মেশাতে হবে তা নিজেই বিষয়-নির্ভর: [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger & Carvalho (2025)]] দেখিয়েছেন যে সাধারণীকৃত সমস্যা সমাধানের দক্ষতা উদাহরণ-সংহত অনুশীলনের মাধ্যমে সবচেয়ে ভালোভাবে শেখা যায় (কাজ করা উদাহরণ ও সমস্যার পালা বদল), কারণ কাজ করা উদাহরণগুলি সঠিক নিয়ম অর্জন ও সাধারণীকরণের জন্য প্রয়োজনীয় আগমনী তথ্য সরবরাহ করে, অথচ বিশুদ্ধ অনুশীলন সাধারণ পদ্ধতির পরিবর্তে মিথ্যা-সংযুক্ত বৈশিষ্ট্যগুলিকে শক্তিশালী করার ঝুঁকি তৈরি করে।
 
 ## এলএলএম এজেন্ট দিয়ে সহযোগী সমস্যা সমাধান অনুকরণ
 

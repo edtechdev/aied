@@ -1,7 +1,7 @@
 ---
 title: Erwachsene Lernende
 created: "2026-08-06T10:43:53-04:00"
-updated: "2026-11-18T18:50:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [professional-training]
@@ -11,10 +11,14 @@ confidence: medium
 methods: [usability-research]
 technology: [edtech-platform]
 translation_of: concepts/adult-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:30:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -49,6 +53,7 @@ Verwurzelt im andragogischen Modell von Knowles geht das Erwachsenenlernen davon
 - **Andragogik und kognitive Delegation durch generative KI.** [[andragogy-cognitive-delegation-genai-2026|Hyoung (2026)]] befragt Knowles' sechs andragogische Annahmen unter KI-vermittelter kognitiver Delegation neu und argumentiert, dass das Erledigen einer Aufgabe ohne sichtbare KI-Hilfe keine sinnvolle Selbststeuerung belege. Er leitet fünf analytische Dimensionen ab – Eigentum an Bedarf und Ziel, Delegationskontrolle, epistemische Kalibrierung, kognitive Wiederherstellbarkeit und Transfer sowie [[motivation|motivationale]] Autonomie – und verbindet so das Erwachsenenlernen mit [[cognitive-offloading|Kognitive Auslagerung]] und [[self-regulated-learning|Selbstreguliertes Lernen]], um zu beurteilen, ob Lernende im Zeitalter der [[generative-ai|Generative KI]] tatsächlich selbstgesteuert bleiben.
 - **Designleitlinien für KI-Werkzeuge der Erwachsenenbildung.** Auf Grundlage längsschnittlicher Einsatzdaten des National AI Institute for Adult Learning and Online Education (AI-ALOE) fasst die DIS-2026-Arbeit [[ai-adult-learning-guidelines-dis2026|19 empirisch fundierte Designleitlinien]] für KI-gestützte Technologien des Erwachsenenlernens zusammen. Abgeleitet aus ~1,600 Aussagen von Beteiligten über sieben eingesetzte Systeme hinweg, erstrecken sich die Leitlinien über kognitive, soziale und Lehrpräsenz (eine Rahmung als [[community-of-inquiry|Community of Inquiry]]) und betonen, dass Werkzeuge in volle erwachsene Leben passen sollten (mobilfreundlich, offlinefähig), Inhalte an reale Probleme anbinden, sinnvoll personalisieren, substanzielle Unterstützung und Feedback bieten und transparent mit Daten umgehen sollten. Kein einzelnes System erfüllte alle Leitlinien; das gesamte AI-ALOE-Ökosystem war nötig, um sie abzudecken.
 - **Kontexte von Erwachsenen-, Fern- und lebenslangem Lernen.** [[new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of|Rienties et al.]] zeigen, wie die Open University einen eingebetteten KI-Assistenten (AIDA) in sechs [[design-based-research|designbasierten Forschungsstudien]] entworfen und evaluiert hat; Studierende, die ihn nutzten, verbrachten doppelt so viel Zeit mit dem Kurs, wenngleich die Studie warnt, dass technische Leistungsfähigkeit durch [[governance|KI-Governance]] und organisatorische Bereitschaft ergänzt werden muss. [[ai-lifelong-learning-policy|Theodora und Tselios]] rahmen die doppelte Rolle von KI im Erwachsenen- und [[lifelong-learning|Lebenslanges Lernen]] als Ermöglicher personalisierter, skalierbarer Bildung und als Quelle von Gerechtigkeits- und Governance-Risiken und fordern eine inklusive, menschzentrierte Politik. [[community-centered-ai-education-adults|Eine Fallstudie aus dem Mittleren Westen]] co-designte ein KI-Kompetenzprogramm für 54 Erwachsene in einer unterversorgten Community und fand, dass gerechtigkeitsorientierte [[ai-education|KI-Bildung]] für Erwachsene fundamentale Lücken der [[ai-literacy|digitalen Kompetenz]] adressieren, [[trust|Vertrauen]] rund um den [[privacy|Datenschutz]] aufbauen und an gelebte Erfahrung anknüpfen muss. [[sovereign-hive-titl-further-education-2026|Herrons „Sovereign Hive" / Tutor-in-the-Loop-Rahmenwerk]] behandelt Gerechtigkeit bei generativer KI in der Weiterbildung als atmosphärische Regulierung statt als bloße Bereitstellung von Werkzeugen und stellt die Lehrenden in den Mittelpunkt der relationalen und kognitiven Unterstützung, die marginalisierte und [[neurodiversity|neurodivergente]] erwachsene Lernende benötigen.
+- Crawford und Cowling argumentieren, dass die folgenreiche Wirkung generativer KI in der Hochschulbildung nicht Betrug ist, sondern soziale Verdrängung, bei der ein Chatbot die Frage absorbiert, die eine lernende Person einem Kommilitonen, einer Tutorin, einer Bibliothekarin oder einem Berater gestellt hätte ([[crawford-social-displacement-andragogy-2026|Crawford, 2026]]). Ihre relationale Andragogik beantwortet das mit fünf Bedingungen – Vertrauen, Mitgefühl, Bedeutsamkeit, psychologische Sicherheit und Wechselseitigkeit – sowie mit einer Lehrhandlung, die Studierende ihre eigene Antwort, eine KI-Antwort und Peer-Feedback vergleichen und begründen lässt, welche geholfen hat.
 
 ## Verbindungen zu verwandten Konzepten
 

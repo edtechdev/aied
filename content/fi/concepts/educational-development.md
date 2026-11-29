@@ -10,11 +10,15 @@ confidence: high
 institutions: [educational-policy-ai]
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 translation_of: concepts/educational-development
-source_updated: "2026-11-22T12:10:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -151,6 +155,8 @@ Osallistuminen ja sisältö voivat liikkua vastakkaisiin suuntiin, ja syy on rak
 **Ympäristö muuttaa kehittämisen muotoa, ei sen tarvetta.** Lääketieteen koulutuksessa tekoälyresidenssi kohtelee opettajakunnan kehittämistä ja yhteisoppimista mekanismina eikä lisäosana ([[bursic-ai-residency-education-curriculum-2026|Bursic et al.]]). Katsaus 86 varhaiskasvatuksen resurssista tunnistaa kasvattajien kehittämisen yhdeksi neljästä teemastaan ([[early-childhood-ai-holistic-competencies-review-2026|katsaus]]). CTE-uudistus tarttuu opettajakunnan kehittämiseen, kun opetussuunnitelman muutos paljastaa kyvykkyyskuilun ([[wang-legacy-curriculum-ai-cte-renewal-2026|Wang]]). Ja 146 opettajan joukossa sitoutuminen ammatilliseen kehittämiseen välitti motivaation ja aiotun GenAI-käytön välistä yhteyttä ([[yuan-teacher-need-satisfaction-genai-2026|Yuan et al.]]).
 
 Kohorttimallista on käytännön esimerkki yliopistokirjastosta. [[jordan-faculty-ai-oer-creation-2025|Jordan et al. (2025)]] maksoivat seitsemälle opettajalle stipendin kahdeksanviikkoisesta ohjelmasta, joka yhdisti neljä viikkoa opetusta, itsenäistä projektityötä ja vertaispalautetta ja nojasi Knowlesin aikuisoppimisen periaatteisiin ja CLEAR-kehoteviitekehykseen. Hyödyt olivat vaatimattomia tekoälyn tuntemuksessa ja suurempia OER-tuntemuksessa, ja tekijät kohtelevat stipendiä ja ammattiliiton sopimusta, joka mahdollisti tuntiopettajien palkitsemisen, osana interventiota eikä hallintona.
+
+Opettajat kiertävät ammatillisen kehittämisen, jonka he lukevat työkalupäivitykseksi. Samoissa opettajien, opiskelijoiden ja koulutuksen kehittäjien haastatteluissa vastustusta herättänyt tekoälykoulutus oli tekninen läpikäynti. Käyttökelpoisena osallistujat kuvasivat tuen, joka sidottiin heidän omaan oppiaineeseensa ja päätöksiin, joita he jo tekevät, ja käyttöönottoa rajasi työkuorma sekä tutkimuspalkitsemisen kulttuuri, joka pitää opetuksen kehittämistä valinnaisena ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). Tämä siirtää käyttöönoton ongelman osaamispuutteesta kannustinongelmaksi, jota mikään määrä työpajasisältöä ei korjaa.
 
 ## Yleiset väärinkäsitykset
 

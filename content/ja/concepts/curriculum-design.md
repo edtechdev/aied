@@ -1,7 +1,7 @@
 ---
 title: カリキュラムデザイン
 created: "2026-10-10T22:12:24-04:00"
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 connected_faqs: [incorporating-ai-literacy]
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role]
@@ -13,10 +13,14 @@ level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
 translation_of: concepts/curriculum-design
-source_updated: "2026-11-28T03:30:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -107,6 +111,8 @@ K-12のML活動デザインは表層にとどまります。ICE-T枠組みの背
 構造であり、プロンプトの言い回しではないものが、本番環境でAIによる起草を確実にします。[[curriculum-as-code-instructional-design-2026|Paiva(2026)]]のCurriculum-as-Codeのパイプラインは、文脈を積極的に剪定し、28のプロジェクト文脈にわたって資料をセクションごとに生成し、教官の準備時間を1回の指導あたり約8時間から2時間に短縮し、[[human-in-the-loop-ai|人間の吟味]]が捉えるべき概念的・数学的な[[hallucination-risk|幻覚]]を残しませんでした。
 
 [[lee-ai-convergence-curriculum-korean-university-2026|Lee, Ha & Lee (2026)]]は、コースを標本化するのでなくカリキュラム全体を調査し、明示的にAIを表明したコース(1.5%)と、すでにAIを前提としていた潜在的後補(11.7%)を分離しました。これは、プログラムレベルの再設計議論がたいてい測定せずに主張する、表明のギャップの定量化です。
+
+学位の中盤を対象にした共同設計の代替案は、4 つの能力のカテゴリーを生み出しました。それは 16 名の学部生と大学院の課程学生、11 名の教育に携わる研究者、そして 7 名の教育テクノロジー産業の代表者が、3 回のワークショップを通じて構築したものです。研究者たちは技能でもコンピテンシーでもなく capabilities という語を選び、何ひとつとして必須のものとせず、その一覧を埋め込むべき成果ではなく、さらなる対話のための土台として提示しました（[[bearman-capabilities-studying-with-ai-2026|Bearman, 2026]]）。
 
 ## 関連する概念とのつながり
 

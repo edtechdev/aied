@@ -10,11 +10,15 @@ audience: [instructors, faculty developers, learners]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/teacher-role
-source_updated: "2026-11-25T07:20:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_note: "*Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -114,6 +118,8 @@ Noviji rad širi metaforu orkestracije u bogatije konceptualizacije uloga:
 - **Ocjenjivanje je mjesto gdje nastavnici upoznaju učenike.** [[wu-lam-genai-writing-assessment-professors-2026|Wu i Lam (2026.)]] izvješćuju da je 5 od 24 profesora ocjenjivanje vidjelo kao način na koji razumiju svoje učenike, pa delegiranje toga umjetnoj inteligenciji uklanja izvor pedagoškog znanja, a ne samo sate.
 
 Te uloge povezuju nastavnički rad s [[distributed-cognition|distribuiranom kognicijom]], [[situated-learning|situiranim učenjem]], [[embodied-learning|utjelovljenim učenjem]] i [[critical-pedagogy|kritičkom pedagogijom]] te preoblikuju nastavnika u dizajnera i etičkog vodiča [[sociocultural-learning|učenja posredovanog]] umjetnom inteligencijom, a ne tek korisnika.
+
+Zamjenu odbija svaka ispitana skupina, a ono što se smatra podobnim za delegiranje usko je. Među 20 sudionika iz redova edukatora, studenata i stručnjaka za obrazovni razvoj tehnologija je uokvirena kao pomoć, a ne kao zamjena: jedini dio uloge koji bi sudionici prepustili jest prijenos informacija, dok su prosudba, dijagnoza i odgovornost opisani kao da se šire, a ne skupljaju ([[krebs-educator-roles-higher-education-interviews-2026|Krebs i sur., 2026.]]). Napetost u tom prikazu unutarnja je: isti su sudionici ulogu opisali kao rastuću i kao sve teže omeđivu, što ne pristaje ni priči o zamjeni ni jednostavnoj priči o pojačanju.
 
 - **Odluke potpomognute umjetnom inteligencijom grupiraju se gdje su dostupni podaci o ponašanju.** [[ai-supported-lecturer-decision-making-2026|Köroğlu i sur. (2026)]] pregledali su 27 empirijskih studija (2016-2025) i identificirali osam vrsta odluka predavača, nalazeći da je podrška umjetne inteligencije koncentrirana na nastavne odluke, odluke o [[feedback|povratnim informacijama]] i [[assessment|procjeni]], dok su odluke o kurikulumu, okruženju učenja, emocijama, etici i administraciji rijetko podržane. Nadzorne ploče [[learning-analytics|analitike učenja]] bile su najčešći sustav, obrađujući tekstualne i zapisničke podatke u bihevioralne pokazatelje izvedbe i angažmana; [[multimodal|multimodalni]] i interakcijski podaci, agentski sustavi te kognitivni, metakognitivni, [[motivation|motivacijski]] i afektivni ishodi bili su razmjerno rijetki u pregledanom korpusu. Praktično čitanje za nastavnike jest da je prostor odluka koji alat umjetne inteligencije otvara omeđen podacima koje prikazuje, pa je odabir alata i izbor o tome koje se nastavne odluke resursno podupiru.
 

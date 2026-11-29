@@ -1,7 +1,7 @@
 ---
 title: Selbstbestimmungstheorie
 created: "2026-08-10T17:38:45-04:00"
-updated: "2026-11-18T18:50:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [ai-education, teacher-ai-competency]
 pedagogy: [motivation, self-determination-theory]
@@ -9,10 +9,14 @@ technology: [affective-computing]
 audience: [learners]
 confidence: high
 translation_of: concepts/self-determination-theory
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-24T07:20:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -53,6 +57,8 @@ Ein gegenteiliges Kursraumergebnis zeigt, dass sich die Bedürfnisse nicht gemei
 - **Verfügbarkeit ist nicht Nutzung.** Mit 406 Studierenden der Klassen 5–8, die zweimal schrieben — einmal ohne digitale Werkzeuge und einmal mit optionaler GenAI —, sank die Autonomiezufriedenheit (Δ = −0,28), während die mittlere Regulation stabil blieb und der Umfang der KI-Nutzung keine Profilzugehörigkeit vorhersagte ([[schweder-motivational-organization-ai-writing-sdt-2026|Schweder & Grahl (2026)]]).
 
 Autonomie, nicht Leichtigkeit, trug hier den motivationalen Gewinn. Ein [[rct|Drei-Arm-RCT]] fand, dass ein Tutor, der Hinweise zurückhielt und Lernende ihre eigene Lösung bauen ließ, der einzige Arm war, der intrinsische Motivation erhöhte (2,82 gegenüber 2,42), während uneingeschränktes ChatGPT, das die Antwort liefert, dies nicht tat (2,64, p = .076) ([[bassner-performance-learning-dissociation-ai-programming-2026|Bassner et al. (2026)]]).
+
+Auf kollektiver Ebene ordneten [[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya & Yildiz Durak (2026)]] 18 ChatGPT-4o-vermittelte mathematische Modellierungsaktivitäten kollektiver Autonomie, Kompetenz und Verbundenheit zu, neben Merkmalen [[sociocultural-learning|sozial geteilter Regulation]]. ChatGPT-4o wurde für Kompetenz und Autonomie als wirksam beurteilt, aber als begrenzt bei Verbundenheit, und nur wenige Aktivitäten zielten direkt darauf.
 
 Ein konfigurativer Test verschärft den Punkt: Unter 498 Medizinstudierenden im Bachelor war die GAI-Nutzung nur schwach mit Bedürfniszufriedenheit assoziiert (β = 0.155) und erwies sich als unnötig für hohes Engagement, während die Zufriedenheit des Kompetenzbedürfnisses die Kernbedingung in der stärksten Konfiguration war ([[genai-learning-engagement-medical-undergraduates-2026|He et al. (2026)]]).
 

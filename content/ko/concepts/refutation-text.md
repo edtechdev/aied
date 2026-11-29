@@ -1,7 +1,7 @@
 ---
 title: 반박 텍스트
 created: "2026-08-26T10:20:00-04:00"
-updated: "2026-11-07T23:52:36-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 pedagogy: [cognitive-psychology, learning-theories, metacognition, scaffolding]
 technology: [generative-ai]
@@ -9,10 +9,14 @@ discipline: [science education]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education]
 translation_of: concepts/refutation-text
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -28,7 +32,7 @@ connected_articles: [ai-tutors-vs-tenacious-myths-personalized-dialogue-2026, ak
 
 ## 생각해 볼 질문들
 
-- 단순히 옳은 답을 제시해서 학생의 잘못된 생각을 '바로잡은' 뒤에, 그 오개념이 나중에 되살아나는 경험을 해보신 적이 있습니까? 이 페이지는 오개념이 지식의 빈틈이 아니라 능동적으로 유지되는 신념이며 일반적인 교수법에 저항한다고 주장합니다. 그런 관점에서 볼 때, 여러분의 교정이 왜 실패했는지에 대해 어떤 다른 설명이 가능합니까?
+- 단순히 옳은 답을 제시해서 학생의 잘못된 생각을 '바로잡은' 뒤에, 그 오개념이 나중에 되살아나는 경험을 해보신 적이 있습니까? 그 신념은 정보가 없어서가 아니라 능동적으로 유지되기 때문에 살아남습니다. 그렇다면 여러분의 교정이 왜 실패했는지에 대해 무엇을 다시 생각하게 됩니까?
 - 반박 텍스트는 오개념을 명시하고, 이를 반박하며, 옳은 개념을 제공합니다. 이는 단지 진리를 제시하는 일반 설명 텍스트와 다릅니다. 옳은 생각만 가르치는 것이 분명히 효과가 없는데, 잘못된 생각을 소리 내어 이름 붙이는 것이 왜 그것을 바꾸는 데 도움이 될 수 있겠습니까?
 - 개인화된 AI 대화가 정적인 반박 텍스트를 능가하는지에 관한 연구 결과는 엇갈립니다. 한 연구에서는 상호작용 대화가 더 크고 더 빠른 신념 변화를 만들어냈지만, 다른 연구에서는 잘 구성된 텍스트가 프롬프트가 주어진 AI 채팅보다 나은 성과를 보였습니다. 이런 상반된 결과를 어떻게 설명할 수 있으며, 그것은 '상호작용이 언제나 더 좋다'는 믿음에 대해 무엇을 말해줍니까?
 - AI는 이제 전문가가 쓴 것과 맞먹는 품질의 효과적인 반박 텍스트를 생성할 수 있고, 구조화된 동료 토론을 위해 오개념까지 생성할 수 있습니다. AI가 생성한 잘못된 생각을 의도적으로 가르치는 데 활용한다는 발상이 여러분에게 위험하게 느껴집니까, 아니면 생산적으로 느껴집니까? 어떤 조건 아래에서 시도해 보시겠습니까?

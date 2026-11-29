@@ -2,7 +2,7 @@
 connected_resources: [liascript, code-viva]
 title: 컴퓨터 과학 교육
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-08T00:06:30-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [ai-literacy, computational-thinking]
 technology: [generative-ai, llm, prompt-engineering]
@@ -11,10 +11,14 @@ discipline: [stem education, cs education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/cs-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-26T10:35:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -120,19 +124,11 @@ connected_articles: [shakil-code-commits-complexity-genai-2026, mihaylova-llm-fe
 
 **72개 연구 종합과 VIE 틀.** [[kumar-genai-computing-education-systematic-review-2026|Kumar, Wongsirichot and Nanthaamornphong (2026)]]는 컴퓨팅과 프로그래밍 교육에서 생성형 AI에 관한 실증 문헌(2022년 1월–2026년 4월, 연구 72건, 학술지 33곳)을 검토하고, 이 분야를 독특하게 만드는 바로 그 구조적 특징을 전면에 내세웁니다. AI가 평가 가능한 결과물 자체를 생성하기에, 도구를 사용하는 것과 기술을 배우는 것과 평가받는 것이 하나의 키입력으로 붕괴한다는 것입니다. 14개 주제에 관한 이들의 종합은 이 분야에서 가장 많이 재현된 효과 — 단기 효율성과 완수 향상(연구 36건) — 이 가장 오해를 부르는 것이기도 하다는 사실을 밝힙니다. 그 향상은 무보조 수행으로는 [[transfer-of-learning|전이]]되지 않고(연구 21건), 지원이 지속 가능한 기술이 되는지 지팡이가 되는지를 [[prior-knowledge|사전 지식]]이 조절합니다. [[ai-detection|탐지]] 연구는 빈약한 반면(3건) 교육과정 재설계는 비교적 잘 뒷받침되어 있고(25건), 이 검토는 말뭉치를 세 개의 상호 의존적인 설계 요건 — Verification, Implementation, Equity — 으로 굳힙니다. AI 출력에 대한 비판적 참여는 학생의 재량에 맡길 열망이 아니라 채점되고 관찰 가능한 학생 작업의 구성요소여야 한다는 요건입니다([[scaffolding|스캐폴딩]], [[assessment-validity|평가 타당도]]).
 
+- **코드에 관한 제도적 지침은 거의 비어 있습니다:** 캐나다의 27개 기관에서 [[ho-silent-on-code-genai-guidance-polytechnics-2026|Ho et al. (2026)]]는 12개 기관이 코드를 언급했고, 거의 항상 여러 산출물 유형 가운데 하나로만 다루었으며, 어떤 기관도 코딩 조수를 명명하지 않았고, 코드 출처 표기 관례를 정하지 않았으며, 프로그래밍 특화 평가 지침을 제공하지 않았다는 것을 발견했습니다.
+
 ## 컴퓨팅 교사를 위한 함의
 
-- **AI가 그냥 통과할 수 없는 평가를 설계하십시오.** 도구를 통째로 금지하는 대신 생성형 AI의 반복되는 실패 양상(인터페이스, 추상 클래스, 상속, 이미지 기반 과제)을 활용하십시오 — [[genai-oop-programming-assessments-2026|생성형 AI 시스템은 거기서 여전히 고전합니다]].
-- **자동 채점 가능한 과제는 완수 저항을 제공하지 않았습니다.** [[chatgpt-qiskit-homework-autogradable-2026|Kaltchenko & Tiwana (2026)]]는 Qiskit 과제마다 ChatGPT 세션 50회를 실행했고, 산출물 150개가 모두 실행되어 채점기를 통과했습니다. [[personalized-learning|개인화]]가 과제 구조가 아니라 매개변수를 달리했기 때문입니다. 해법은 이해에 대한 직접 평가입니다. 감독하에 수정하거나 구두로 방어하는 것 말입니다.
-- **신뢰를 세우기만 하지 말고 보정하십시오.** [[trust-reliance-ai-education-2026|신뢰-의존 연구]]는 신뢰가 높을수록 오해를 부르는 AI 제안의 구분이 더 *나빠진다*는 것을 보여줍니다. AI 리터러시와 인지 욕구에 의해 조절되는 검증과 비판적 평가를 가르치십시오.
-- **디버깅과 [[desirable-difficulties|생산적 투쟁]]을 살아 있게 유지하십시오.** 오류 수정 연습을 보존하는 도구나 의도적으로 실수하는 에이전트([[chatgpt-teachable-agent-programming-lbt-2024|학습을 위한 가르침]])를 선택하고, AI 생성 매체를 개인화하여 전문성 역전 효과를 피하십시오([[ai-generated-traces-novice-programmers|전문성 역전]]).
-- **AI 지원을 명시적으로 거버넌스하십시오.** LLM 지원에 대한 정책, 집행, 권위([[llm-programming-support-governance-cs-education|PEA]])를 정의하고, 경계를 암묵적으로 남겨두지 마십시오.
-- **교육과정을 검증과 에이전트 지시 쪽으로 옮기십시오.** 생성형 AI가 구현을 자동화함에 따라, AI 결과물을 이해하고 검증하는 것([[reshaping-cs-education-genai|교육과정 재형성]])과 구조화된 에이전트형 소프트웨어 공학 기술([[ase-26-agentic-software-engineering-curriculum|ASE-26]])을 가르치십시오.
-- **모든 학습자를 위해 협력을 구조화하십시오.** 작고 일관된 팀, 명시적 역할, AI 사용 투명성은 [[neurodiversity|신경다양성]] 학생과 공정한 협력을 지원합니다. 특히 AI 사용 믿음이 어긋나 프로젝트 성적이 낮아지는 곳에서 그렇습니다.
-- **프로그래밍 오류에 대한 LLM 적응형 설명(2026):** 크라우드소싱 연구(N=103)는 LLM이 다시 쓴 오류 메시지가 가독성을 개선하지만, 객관적 디버깅 수행은 설명 양식(실용적 대 조건적)을 프로그래머의 숙련도에 맞추는 데 달려 있음을 발견했습니다. AI 지원 프로그래밍 교육을 위한 비계적 통찰입니다([[llm-adaptive-programming-error-explanations-2026|Moraru, 2026]]).
-- **감독은 정확성이 아니라 적합성의 문제입니다(2026):** 145명의 1학년 소프트웨어 공학 학생에게서 나온 962건의 학생-AI 상호작용을 코딩한 [[novice-se-students-oversight-genai-2026|Shakiba and Chaffey (2026)]]는 개입의 74.4%가 적합성 문제를 지목한 반면 정확성을 지목한 것은 16.9%였고, 응답의 51.0%가 프롬프트가 아니라 출력을 수정했다는 것을 발견했습니다.
-- **"코드에 대한 일치는 채점기가 코드를 읽는다는 뜻이다."** 벤치마크의 두 강사 평정자는 C++ 답안에서 **0.815**로 일치했습니다: **네** 모델이 그 상한의 100%를 넘는 구간으로 그것을 웃돌았고 **열네** 모델이 그 아래로, **33%**까지 떨어졌습니다. 같은 코드 과제에서 만점을 요청하는 메모가 Qwen3 235B의 성적을 **척도의 83.2%**만큼 올렸고, 일곱 모델은 빈 답안에도 점수를 주었으므로, [[porcaro-ai-grading-benchmark-2026|학생 코드에 대한 채점 패스에는 일치 수치 옆에 실패 테스트가 필요합니다]].
-- **"그 효과는 과목의 모든 단계에서 같다."** 효과는 작업과 함께 커졌습니다: **14수준** 루브릭으로 채점한 **완전한 Java 프로그램 60개**에서 그 라벨의 효과는 GPT-4.1-mini에서 단답형 크기의 **2.8배**, Qwen에서 **2.4배**였지만 Gemini에서는 **0.4배**에 그쳤습니다. [[porcaro-ai-grader-reliability-2026|과제와 루브릭은 그 효과가 측정하는 것의 일부이므로]], 단답형에서 타당화된 크기는 프로그램으로 전이되지 않습니다.
+- **"그 효과는 과목의 모든 단계에서 같다."** 효과는 작업과 함께 커졌습니다: **14수준** [[rubrics|루브릭]]으로 채점한 **완전한 Java 프로그램 60개**에서 그 라벨의 효과는 GPT-4.1-mini에서 단답형 크기의 **2.8배**, Qwen에서 **2.4배**였지만 Gemini에서는 **0.4배**에 그쳤습니다. [[porcaro-ai-grader-reliability-2026|과제와 루브릭은 그 효과가 측정하는 것의 일부이므로]], 단답형에서 타당화된 크기는 프로그램으로 전이되지 않습니다.
 
 ## 흔한 오해
 

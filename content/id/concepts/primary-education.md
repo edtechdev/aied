@@ -8,12 +8,16 @@ level: [primary education, k 12]
 confidence: medium
 connected_concepts: [developmental-psychology, math-education, reading-education, writing-education, digital-divide, equity-in-ai-education, teacher-role, curriculum-design, privacy, assessment]
 connected_articles: [ai-elementary-language-education-review-2026, guo-ai-literacy-developmental-paces-2026, yu-k12-ai-education-ai-literacy-meta-analysis-2026, yim-ai-literacy-primary-schools-review-2025, barokah-ai-elementary-science-review-2026, karampa-students-game-designers-ai-literacy-2026, llm-comparative-judgment-writing-screening-2026, melo-llm-classroom-observation-teach-2026, age-tiered-ai-literacy-guidebooks-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, tutor-case-bench-challenging-behaviors-2026, llm-simulating-student-scientific-thinking-2026, human-ai-complementarity-social-emotional-learning-2026]
-updated: "2026-11-24T14:04:29-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/primary-education"
-source_updated: "2026-11-22T14:15:40-05:00"
+source_updated: "2026-11-29T08:30:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-24"
@@ -107,6 +111,7 @@ Peta sistematis penelitian sains dasar sampai pada masalah yang sama dari korpus
 - **Lindungi batas antara pengetahuan pribadi dan bersama.** Rancangan pelajaran generatif dapat tampak seperti praktik yang divalidasi kolektif sementara tidak membawa jaminan komunitas apa pun. Risikonya paling berat menimpa pemula, yang pengetahuan konten [[pedagogy|pedagogis]]nya masih terbentuk ([[webb-pck-genai-2026|Webb et al., 2026]]).
 - **Putuskan di mana data berada sebelum memilih model.** [[llm|Model bahasa]] kecil di-host sekolah berukuran 1B hingga 13B parameter, hanya dapat dijangkau di jaringan sekolah dengan lalu lintas keluar dilarang, menukar kedalaman penalaran dengan privasi arsitektural. Ujiannya adalah apakah pemimpin dapat menjelaskan dan mengendalikan apa yang terjadi pada data anak ([[zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026|Zulfiqar and Iqbal, 2026]]).
 - **Perlakukan keterampilan, bukan akses, sebagai tuas [[equity-in-ai-education|keadilan]].** Di antara 4.497 siswa kelas 6 di Belanda, literasi digital alih-alih intensitas penggunaan AI memediasi hubungan antara latar belakang dan [[learning-gains|capaian]] ([[ai-divide-ses-personality-primary-education-2026|Wang et al., 2026]]).
+- Delapan guru dasar di Korea Selatan dengan latar belakang ilmu komputer yang minim bertemu dua pekan sekali selama enam bulan dan bergerak dari memilih alat ke membangun generator kuis, aplikasi pengumpulan data, dan mitra percakapan mereka sendiri ([[noh-curators-creators-vibe-coding-cop-2026|Noh, 2026]]). Mereka menggambarkan pelatihan teknologi sekali jalan sebagai sesuatu yang tidak mereka kembali lagi sesudahnya, dan mengaitkan perubahan itu dengan pengalaman sukses kecil serta tempat tetap untuk membawa pekerjaan yang belum selesai.
 
 ## Koneksi
 

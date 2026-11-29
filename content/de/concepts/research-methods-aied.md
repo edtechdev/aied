@@ -1,7 +1,7 @@
 ---
 title: Forschungsmethoden in der AIED
 created: "2026-08-13T05:48:37-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [ai-education]
 assessment: [educational-measurement]
@@ -12,10 +12,14 @@ confidence: high
 methods: [ai-ed-evaluation, benchmark, rct, research-methods-aied]
 connected_faqs: [research-gaps-aied, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, reporting-interpreting-aied-research]
 translation_of: concepts/research-methods-aied
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-23T12:00:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -46,6 +50,8 @@ connected_articles: [ai-methodologies-science-education-research-2026, access-no
 Die zentrale Spannung in der AIED-Forschung besteht darin, dass die stärksten Designs für kausale Inferenz — randomisierte Experimente — mit authentischen KI-Werkzeugen in realen Klassenzimmern oft am schwierigsten durchzuführen sind, während die authentischsten Settings (Feldeinsätze, Fallstudien, Logdatenanalysen) eine schwächere kausale Kontrolle bieten. Keine einzelne Methode löst dieses Problem; das Feld kommt voran, indem es über Methoden hinweg trianguliert und explizit benennt, welche Art von Aussage jedes Design stützen kann. Jede Methode bringt zudem übergreifende Limitationen mit sich — Generalisierbarkeit, Messvalidität, das hohe Tempo des KI-Wandels, Reproduzierbarkeit und schwache Theorienutzung —, die Leserinnen und Leser abwägen müssen; siehe [[limitations-in-aied-research|Limitationen in der AIEd-Forschung]].
 
 Gegenstand sind die Methoden, nicht die Befunde. Die [[learning-sciences|Lernwissenschaften]] sind das inhaltliche Feld, dem diese Methoden dienen. Im Mittelpunkt steht, wie eine Studie konzipiert, gemessen und berichtet werden sollte, während jenes Feld umfasst, was darüber gesichert ist, wie Menschen lernen und wie Lernumgebungen gestaltet werden sollten. Designbasierte und Mixed-Methods-Ansätze werden dabei als die charakteristischen Zugänge der Lernwissenschaften behandelt und nicht als zwei Optionen unter vielen.
+
+Eine zweite Rahmungsfrage ist die Ebene der Analyse. [[learning-environments-as-systems|Lernumgebungen als Systeme]] argumentiert, dass die Ebene, die eine Studie misst — Lernende, Kurs, Einrichtung, Politik —, eine theoretische Entscheidung mit Folgen ist, weil Effekte, die auf einer Ebene eingeführt werden, sich auf die anderen fortpflanzen; ein Design, das nur die Ebene der Einführung misst, kann den Mechanismus vollständig verfehlen.
 
 Ein benachbarter Strang, [[ai-assisted-educational-research|AI-gestützte Bildungsforschung]], behandelt AI als Instrument der eigenen Arbeit des Feldes: Literatursuche, Screening, Review-Automatisierung, qualitative Kodierung, Analyse und Schreiben. Sein Gegenstandsbereich umfasst auch Praxisforschung wie die Scholarship of Teaching and Learning, und er bleibt abgegrenzt von den empirischen Designs, mit denen festgestellt wird, ob AI wirkt.
 
@@ -80,11 +86,13 @@ Das Instrument selbst verdient eine gesonderte, kritische Betrachtung. Was ein F
 
 ### Qualitative Methoden
 
-Interviews, Fokusgruppen und thematische Analyse liefern reichhaltige, kontextbezogene Darstellungen davon, wie Lernende und Lehrkräfte KI-Werkzeuge erleben, welche Bedeutungen sie ihnen zuschreiben und welche Spannungen und Schäden standardisierte Messungen übersehen. [[hazra-safetutors-pedagogical-safety-2026|Forschung zur Sicherheit von KI-Tutoren]] und [[ai-changing-teaching-workflows|wie KI Lehr-Workflows verändert]] stützen sich stark auf qualitative Befunde. Die ausführliche Behandlung findet sich unter [[qualitative-research|qualitative Forschung]]: thematische Analyse, Grounded Theory, Phänomenologie/Phänomenographie, Diskursanalyse, Beobachtungen und Ethnographie, Fallstudien sowie Interviews/Fokusgruppen — jeweils mit exemplarischen Studien.
+Interviews, Fokusgruppen und thematische Analyse liefern reichhaltige, kontextbezogene Darstellungen davon, wie Lernende und Lehrkräfte KI-Werkzeuge erleben, welche Bedeutungen sie ihnen zuschreiben und welche Spannungen und Schäden standardisierte Messungen übersehen. [[hazra-safetutors-pedagogical-safety-2026|Forschung zur Sicherheit von KI-Tutoren]] und [[ai-changing-teaching-workflows|wie KI Lehr-Workflows verändert]] stützen sich stark auf qualitative Befunde. Die ausführliche Behandlung findet sich unter [[qualitative-research|qualitative Forschung]]: thematische Analyse, Grounded Theory, Phänomenologie/Phänomenographie, Diskursanalyse, Beobachtungen und Ethnographie, Fallstudien sowie Interviews/Fokusgruppen — jeweils mit [[rubrics|exemplarischen Studien]].
 
 - **Stärken:** tiefgehende ökologische und konzeptionelle Einsichten; deckt unerwartete Phänomene, Risiken und Mechanismen auf; unverzichtbar für die Theoriebildung und für die Untersuchung umstrittener Konstrukte wie Vertrauen, [[agency|Autonomie]] und Autorschaft.
 - **Einschränkungen:** begrenzte Generalisierbarkeit; interpretativ und von den Forschenden abhängig; kleine Stichproben; schwächere Absicherung von Kausalaussagen; Befunde lassen sich studienübergreifend oft nur schwer zusammenführen.
 - **Beispielstudien:** [[hazra-safetutors-pedagogical-safety-2026|Hazra et al. (2026)]], [[ai-changing-teaching-workflows|Ler (2026)]], [[scaffolding-critical-engagement-genai-minority-students|Wang et al., 2026]].
+
+Dieselbe Tradition lässt sich über einen ganzen Kurs spannen. In einer erfahrungsbasierten qualitativen Studie sammelten [[nouri-ai-research-methodology-students-2026|Nouri, Panahi und Ghalavand (2026)]] 138 Experience Registration Forms von 14 Studierenden der Medizinischen Bibliotheks- und Informationswissenschaft über einen 17-wöchigen Forschungsmethodenkurs und führten dann eine thematische Analyse über die wiederholten, teilnehmendenbezogenen Aufzeichnungen durch. Die Studierenden beschrieben KI als unterstützende Forschungsbegleiterin, die Unsicherheit reduzierte und half, Exposés zu beginnen, berichteten aber zugleich erfundene Literaturangaben, vermindertes eigenständiges Denken und Unsicherheit darüber, ob erlaubte Nutzung als Lernunterstützung oder als Betrug zählte. Die Autorinnen und Autoren lesen dies als kognitive Vermittlerin, die epistemologische und ethische Spannung einführt, und argumentieren, dass die Ausbildung in Forschungsmethodik explizite Anleitung zu kritischer KI-Kompetenz braucht statt bloßem Werkzeugzugang.
 
 ### Mixed-Methods-Designs
 

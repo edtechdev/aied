@@ -1,7 +1,7 @@
 ---
 title: "Anxiété et stress"
 created: "2026-08-25T09:40:00-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [academic-integrity]
 pedagogy: [social-emotional-learning, well-being]
@@ -12,10 +12,14 @@ confidence: high
 connected_faqs: [how-ai-impacts-students, ai-anxiety-wellbeing]
 level: [adult learning]
 translation_of: concepts/anxiety-and-stress
-source_updated: "2026-11-21T08:41:49-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -74,6 +78,7 @@ Ce recadrage a une frontière dans la prise de parole : parmi 708 [[multilingual
 - **La panique morale et l'anxiété des éducateurs :** le [[moral-panic-genai-classroom|cadrage en termes de panique morale]] montre que l'anxiété des enseignants face à GenAI reflète des paniques antérieures (calculatrices, moteurs de recherche) — une réponse de stress du côté de l'[[teacher-role|enseignant]] qui façonne la politique de la classe.
 - **L'« état de vulnérabilité » des enseignants et le sentiment d'être « coincés ».** [[farazouli-navigating-uncertainty-teachers-genai-2026|Farazouli et al. (2026)]] saisissent directement le versant *éducateur* de l'anxiété face à l'IA : 24 enseignants universitaires suédois ont décrit l'émergence de l'IA générative comme alarmante et accablante, et ont rapporté un **état de vulnérabilité** — faible confiance, insécurité et inconfort, dus à une connaissance limitée des capacités de l'IA générative, à une exposition limitée et à la crainte de « ne pas devancer les étudiants ». Les enseignants se sentaient « coincés » entre les discours utopiques et dystopiques, grevés d'une responsabilité amplifiée quant à l'[[bias-mitigation|équité]] et à la qualité, et inquiets de se sentir incompétents lorsqu'ils évaluaient des travaux d'étudiants potentiellement (co-)produits avec l'IA. Cela présente l'anxiété des enseignants face à l'IA comme une réponse émotionnelle et professionnelle authentique à une reconfiguration des rôles — et non comme une simple résistance — et plaide pour soutenir la confiance et le bien-être des enseignants, et pas seulement leur formation aux outils.
 
+- **L'anxiété n'est pas l'inverse de la préparation.** Deux échantillons d'enseignants de 2026 placent l'anxiété du côté de l'engagement plutôt qu'à l'opposé : [[pinto-llorente-responsible-genai-preservice-teachers-2026|Pinto-Llorente et al. (2026)]] l'ont trouvée corrélée positivement aux attitudes favorables (ρ = 0.28) et à la fluidité numérique (ρ = 0.26) chez 298 enseignants en formation initiale, et [[wu-yi-wang-genai-readiness-scale-teachers-2026|Wu et al. (2026)]] ont trouvé des corrélations quasi nulles avec l'anxiété de dépendance et le technostress chez 284 enseignants du primaire et du secondaire.
 - **Un construit de stress du côté des enseignants, distinct de l'anxiété face à l'IA.** [[zhao-genai-stress-scale-k12-teachers-2026|Zhao, Li, Fang & Long (2026)]] ont développé et validé initialement l'échelle de stress GenAI pour les enseignants chinois du primaire et du secondaire (T-GenAISS) auprès de 612 répondants, modélisant le stress GenAI comme une appréciation transactionnelle — des demandes excédant les ressources — plutôt que comme une crainte flottante de la technologie. Sept dimensions ont émergé, dont la dépendance technologique, le remplacement professionnel, la violation de la vie privée et le contre-éthique, si bien que le construit est lié au stimulus et spécifique aux enseignants, et non une instance rebaptisée de l'anxiété face à l'IA des apprenants.
 - **La version du développeur : sentiment d'imposteur et inconfort éthique.** Des [[educational-development|développeurs académiques]] de deux institutions sud-africaines étaient censés incarner la confiance institutionnelle dans des outils dont ils étaient encore en train de cerner les implications (« I feel like an impostor... »), tout en animant des technologies dont ils doutaient qu'elles soient appropriées — un travail affectif que l'article traite comme constitutif, et non accessoire ([[beyond-the-algorithm-academic-developers-digital-mediators-2026|Sithole, 2026]]).
 - **La culpabilité anticipée : une détresse qui précède l'expérience.** [[vassallo-ai-guilt-complex-faculty-2026|Vassallo (2026)]] a interrogé le personnel académique d'une université maltaise (109 répondants) et a constaté que la culpabilité liée à l'IA s'attache à la crainte de la transgression plutôt qu'à son expérience : l'indice de culpabilité liée à l'IA (α = 0.88) tirait son adhésion la plus forte de l'inquiétude que l'usage de l'IA nuise à sa propre crédibilité (34.9%) et du sentiment de [[academic-integrity|tricher]] (25.7%), le remords *après* usage venant en dernier (9.2%). Le paradoxe est que le petit groupe des non-utilisateurs rapportait une culpabilité plus élevée (M = 3.25) que n'importe quel groupe d'utilisateurs (M = 2.32) — parce que ceux qui évitent ne mettent jamais leurs craintes à l'épreuve, l'évitement peut préserver la détresse qu'il était censé prévenir. La culpabilité était la plus élevée parmi les universitaires en début de carrière (M = 2.71) et la plus faible parmi les plus anciens (M = 2.03), et elle suivait la dissimulation plutôt que l'honnêteté, corrélant avec le fait de limiter son usage de l'IA par malaise (r = .62) et avec le fait d'éviter la divulgation à ses collègues (r = .50), mais pas avec la [[ai-use-disclosure|divulgation]] formelle (r = .08).
@@ -138,6 +143,7 @@ Le versant positif : les systèmes d'IA détectent et aident de plus en plus à 
 Le [[well-being|bien-être]] est l'état positif large (santé émotionnelle, psychologique, sociale) que l'IA peut soutenir ou saper. **L'anxiété et le stress liés à l'IA** est le construit émotionnel spécifique et mesurable au sein de cet espace — il nomme l'affect négatif discret et ses usages productifs, et il dispose de son propre corpus de preuves dédié (stress de la surveillance, anxiété productive face à l'IA, détection du stress pilotée par l'IA). Plutôt que de rivaliser avec le bien-être, la dimension de l'anxiété et du stress dispose de sa propre littérature, développée en profondeur et reliée au [[well-being|bien-être]], à l'[[social-emotional-learning|apprentissage socioémotionnel]], à l'[[affective-computing|informatique affective]] et à la [[remote-proctoring|surveillance des examens à distance]].
 
 ## Conseils pratiques
+
 - **Concevoir pour l'anxiété, et pas seulement pour l'intégrité.** Les systèmes de surveillance et de suivi par l'IA devraient minimiser les fausses accusations et le stress de la surveillance, en particulier pour les étudiants novices et vulnérables ; assortir la surveillance d'alternatives accessibles et d'une communication claire.
 - **Exploiter l'anxiété productive.** Plutôt que de seulement réduire l'anxiété face à l'IA, soutenir la vérification, la révision et l'auto-[[regulation|régulation]] que les étudiants anxieux mais engagés manifestent déjà.
 - **Utiliser l'IA pour détecter et soulager le stress** — par l'informatique affective, les objets connectés et les outils de bien-être sur le campus — tout en protégeant la vie privée.

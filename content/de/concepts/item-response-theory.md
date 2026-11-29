@@ -1,16 +1,20 @@
 ---
 title: Item-Response-Theorie
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 technology: [knowledge-tracing, student-modeling]
 assessment: [assessment-validity, educational-measurement, psychometrically-aware-ai]
 confidence: medium
 translation_of: concepts/item-response-theory
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -61,7 +65,7 @@ IRT behandelt Fähigkeit (θ) und Itemparameter (Schwierigkeit, Trennschärfe, m
 - **Schwierigkeit erklären statt sie vorherzusagen.** [[explaining-question-difficulty-natural-language-2026|Cui et al. (2026)]] passen ein 1PL-Rasch-Modell an LLM-Antwortdaten für GSM8K (1.319 Fragen), BBH-structured (1.396) und WinoGrande (1.267) an, mit 5.000 Modellen für GSM8K und WinoGrande sowie 3.811 für BBH-structured. Anschließend lassen sie ein LLM per Prompt natürlichsprachige Hypothesen dafür vorschlagen, warum ein Item schwieriger ist als ein anderes, und selektieren diese mittels L1-regularisierter Regression auf zurückgehaltenen Fragen. Allein auf ungesehenen Fragen eingesetzt, erreichen die ausgewählten Hypothesen R² = 0,373 auf GSM8K, 0,580 auf BBH-structured und 0,090 auf WinoGrande — das beste Ergebnis unter den verglichenen Methoden auf GSM8K und WinoGrande und das zweitbeste auf BBH-structured, wo ein feinabgestimmtes RoBERTa-base 0,646 erreicht. Als zusätzliche Merkmale bringen sie RoBERTa-base auf GSM8K +0,11 (von 0,362 auf 0,468) sowie zwei eingefrorenen Embedding-Modellen +0,19 und +0,18. Eine kausale Untersuchung verändert 50 Testfragen pro Datensatz in Richtung einer Hypothese oder von ihr weg: Bearbeitungen zur Schwierigkeitssteigerung senken die mittlere Genauigkeit auf GSM8K und BBH-structured um 15,27 bzw. 23,88 Prozentpunkte, während Bearbeitungen zur Schwierigkeitssenkung sie um 32,18 bzw. 28,52 erhöhen. Schwierigkeit wird hier aus Modellantworten geschätzt, nicht aus den Antworten menschlicher Testteilnehmender — es handelt sich also um ein Ergebnis zur LLM-Evaluation und zur Psychometrie.
 
 - **Die Simulation von Antwortenden kann erfassen, was die Regression des Stimulus nicht vermag:** Ein feinabgestimmtes [[multimodal|multimodales]] LLM, das die Optionswahl-Wahrscheinlichkeiten von Schülerinnen und Schülern über Fähigkeitsniveaus hinweg reproduziert, approximierte die Schwierigkeit auf zurückgehaltenen Daten mit r = 0,85 — oberhalb der Regressions-Baselines von MathBERT (0,68) und MetaMath (0,75) — und erfasste den Rateparameter c mit 0,48, während die Trennschärfe a schwach blieb (0,31) ([[multimodal-item-parameter-estimation-2026|Ormerod & Kim, 2026]]).
-- **Fehler beim Item-Schreiben als Vorabprüfung für IRT-Parameter:** [[item-writing-flaws-irt-difficulty-2026|Schmucker and Moore (2026)]] prüfen, ob Rubriken zu Item-Writing Flaws (IWF) — eine domänenübergreifende, textbasierte Bewertung, die keine Daten von Lernenden benötigt — die empirisch geschätzte IRT-Schwierigkeit und -Trennschärfe vorhersagen. Anhand von **7.126 Multiple-Choice-Fragen** in [[stem-education|STEM]] (Physik und Chemie, [[math-education|Mathematik]], Lebens- und Geowissenschaften) zeigen sie mithilfe automatisierter, LLM-gestützter Kodierung, dass IWF-Rubriken prädiktive Validität für empirische IRT-Parameter besitzen und damit ein skalierbares Screening vor dem Einsatz bieten, das ressourcenintensive Pilotierungen ergänzt oder teilweise ersetzt.
+- **Fehler beim Item-Schreiben als Vorabprüfung für IRT-Parameter:** [[item-writing-flaws-irt-difficulty-2026|Schmucker and Moore (2026)]] prüfen, ob [[rubrics|Rubriken]] zu Item-Writing Flaws (IWF) — eine domänenübergreifende, textbasierte Bewertung, die keine Daten von Lernenden benötigt — die empirisch geschätzte IRT-Schwierigkeit und -Trennschärfe vorhersagen. Anhand von **7.126 Multiple-Choice-Fragen** in [[stem-education|STEM]] (Physik und Chemie, [[math-education|Mathematik]], Lebens- und Geowissenschaften) zeigen sie mithilfe automatisierter, LLM-gestützter Kodierung, dass IWF-Rubriken prädiktive Validität für empirische IRT-Parameter besitzen und damit ein skalierbares Screening vor dem Einsatz bieten, das ressourcenintensive Pilotierungen ergänzt oder teilweise ersetzt.
 - **IRT-basierte Risikofilterung für selektive KI-Bewertung:** [[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros & Kortemeyer]] passen ein zweiparametrisches logistisches IRT-Modell an KI-bewertete Daten zu handschriftlichen Chemieaufgaben an und definieren das „Risiko“ der Übernahme eines KI-Urteils als die absolute Abweichung zwischen dem normalisierten Punktwert der KI und der IRT-erwarteten Wahrscheinlichkeit einer Punktevergabe (Risiko = |s−p|); werden nur Items innerhalb einer gewählten Toleranz um diesen Bayes'schen Erwartungswert akzeptiert, so werden „überraschende“ KI-Punktwerte zur [[human-in-the-loop-ai|menschlichen Überprüfung]] markiert, wodurch IRT von einem reinen Instrument zur Punkteaggregation zu einem operativen Annahme-/Zurückstellungsmechanismus für [[automated-assessment|automatisierte Bewertung]] wird — einem Mechanismus, der eine ähnliche Übereinstimmung mit der menschlichen Bewertung erreichte wie einfachere Teilkredit-Schwellenwerte, jedoch bei geringerem menschlichem Arbeitsaufwand, auch wenn seine Logik für nicht-technische Zielgruppen weniger transparent ist.
 - **IRT als Kalibrierungsschicht innerhalb eines diagnostischen Modells:** PLCD ergänzt einen IRT-inspirierten Guessing-and-Slipping-Head über den Antworten auf Aufgabenebene und verbessert damit die Qualität der Wahrscheinlichkeitsschätzungen statt der Genauigkeit — der erwartete Kalibrierungsfehler sank auf XES3G5M von 0,071 auf 0,037 —, wodurch IRT zu einer internen Korrektur von Antwortrauschen wird und nicht nur ein Scoring-Modell bleibt ([[process-grounded-language-cognitive-diagnosis-2026|Liu et al. (2026)]]).
 

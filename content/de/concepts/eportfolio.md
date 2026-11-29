@@ -1,7 +1,7 @@
 ---
 title: Elektronisches Portfolio (E-Portfolio)
 created: "2026-08-20T09:00:00-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [generative-ai]
@@ -10,10 +10,14 @@ discipline: [language learning]
 level: [higher ed]
 confidence: high
 translation_of: concepts/eportfolio
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -50,7 +54,7 @@ Die Forschung der Wissensbasis zeigt, dass E-Portfolios zunehmend zentral für p
 - **ChatGPT + E-Portfolio für das [[language-learning|Sprachenlernen]].** [[sutama-chatgpt-eportfolio-speaking-2026|Laksana et al. (2026)]] kombinieren ChatGPT mit E-Portfolio-Assessment (CEA-Modell) für EFL-Sprechen: MANOVA zeigte signifikante Zuwächse in der Sprechleistung (F(1)=48.554, p<.001) und der [[feedback-literacy|Feedback-Kompetenz]] (F(1)=16.135, p<.001), wobei E-Portfolios sowohl die Sprechfähigkeit als auch die [[metacognition|metakognitiven]] Fähigkeiten unterstützen, Feedback wirksam zu nutzen.
 - **Portfolios als Assessmentstrategie des KI-Zeitalters.** [[responsible-assessment-ai-era-stanford-2026|Responsible assessment (2026)]] argumentiert für den Übergang von einmaligem Testen zu **kontinuierlichem eingebettetem Assessment mit Portfolios** und kompetenzbasierten Ansätzen. [[pbl-structural-conditions-ai-2026|Rowe (2026)]] benennt Portfolios (mit mündlichen Prüfungen und beobachteter Praxis) als Teilantworten auf das offene Problem von Assessment im großen Maßstab, wenn der Artefakt-als-Stellvertreter zerbrochen ist.
 - **Portfolios als bewertbare Lernspuren.** [[learn-framework-responsible-genai-pbl-2026|Uden & Hwang (2026)]] nutzen **personal learning portfolios** als LEARN-Rahmenwerk-Mechanismus — bewertbare Lernspuren (Portfolios, Offenlegung der KI-Nutzung), die KI-Verlassenheit transparent und prüfbar machen.
-- **Symbiotische Portfolios für hybride Lernende.** [[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]] schlägt ein **Symbiotic Portfolio** für die post-human/hybride lernende Person vor, bewertet über eine fünfkriteriale Rubrik (Generative Dialogue, Epistemic Auditing, Critical Reflection etc.) — ein explizites Modell zur Evaluation menschlicher+KI-kollaborativer Arbeit.
+- **Symbiotische Portfolios für hybride Lernende.** [[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]] schlägt ein **Symbiotic Portfolio** für die post-human/hybride lernende Person vor, bewertet über eine fünfkriteriale [[rubrics|Rubrik]] (Generative Dialogue, Epistemic Auditing, Critical Reflection etc.) — ein explizites Modell zur Evaluation menschlicher+KI-kollaborativer Arbeit.
 
 ## Warum E-Portfolios für KI-Integration wichtig sind
 

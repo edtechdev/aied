@@ -1,7 +1,7 @@
 ---
 title: L'enseignement des mathématiques
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 pedagogy: [scaffolding]
 technology: [generative-ai, intelligent-tutoring]
@@ -11,10 +11,14 @@ level: [k 12, higher ed]
 confidence: high
 connected_resources: [teacher-dev]
 translation_of: concepts/math-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-24T09:30:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -50,6 +54,8 @@ L'enseignement des mathématiques est devenu un domaine primordial pour la reche
 ### Principaux thèmes de recherche
 
 **Le tutorat mathématique par IA et l'étayage** forment le plus grand regroupement, avec quatre articles examinant comment les tuteurs IA soutiennent ou sapent l'apprentissage des mathématiques. **[[kar-mathbuddy-affective-math-tutoring-2025|MathBuddy]]** démontre que l'ajout d'une sensibilité affective — la détection des émotions de l'élève à partir du texte et des expressions faciales — produit un avantage de +23 points de taux de victoire en tutorat mathématique, reliant l'[[affective-computing|informatique affective]] à l'[[affective-tutoring|étayage affectif]]. **[[zhang-tutormoments-2026|TutorMoments]]** évalue 462 transcriptions annotées par des enseignants issues du tutorat mathématique des niveaux 2 à 7 et constate que les modèles frontière penchent par défaut vers une aide excessive, poussant rarement à la rigueur même lorsque les élèves y sont prêts — remettant directement en cause l'alignement entre l'utilité de l'IA et les principes d'[[scaffolding|étayage]]. **[[lak2026-hint-button-unproductive-use|An et al.]]** ont analysé 999 élèves sur trois semestres dans le tuteur intelligent *Decimal Point*, constatant que les demandes d'indices prématurées et la lecture superficielle des indices prédisent systématiquement une réduction des [[learning-gains|gains d'apprentissage]], même après contrôle du [[prior-knowledge|niveau de connaissances préalables]] — un résultat qui relie la [[help-seeking|recherche d'aide]] aux [[learning-analytics|analytiques d'apprentissage]].
+
+Dans un [[rct|ECR]] enregistré portant sur 8 647 élèves de la 4e à la 6e année dans 105 écoles primaires rurales du Sichuan, en Chine, un enseignement assisté par ordinateur [[adaptive-learning|adaptatif]] piloté par l'IA n'a produit aucun gain de réussite en mathématiques, ni face à un programme non adaptatif apparié ni face à l'absence d'enseignement assisté par ordinateur ([[ma-ai-cal-rct-rural-china-2026|Ma et al., 2026]]). La réussite en mathématiques était standardisée (score z) sur le groupe témoin, et l'absence d'effet tenait quels que soient la difficulté des items et le niveau de richesse des ménages.
 
 **La conception des tâches, et pas seulement le tutorat.** En analysant 158 unités de texte codées issues de 13 futurs enseignants du primaire, Ledezma et al. (2026) ont constaté que les tâches de géométrie conçues par IA générative visaient une forte demande cognitive tout en rédigeant des consignes fermées, et l'une intégrait une échelle erronée (4 m dessinés en 8 cm, énoncés comme 1 m = 4 cm) ([[ledezma-geometry-task-design-genai-preservice-2026|Ledezma et al., 2026]]).
 
@@ -116,6 +122,7 @@ L'enseignement des mathématiques s'inscrit dans le domaine plus large de l'[[st
 - **Se méfier de la fragilité au format de surface dans la notation par IA.** La [[representation-robustness-llm-math-problem-solving|sensibilité à la représentation]] signifie que des problèmes équivalents peuvent inverser les réponses de l'IA — un risque de validité pour l'évaluation mathématique par IA ; préférez la [[human-in-the-loop-ai|revue humaine]] pour les notations à enjeux élevés.
 - **Utiliser l'IA pour abaisser le seuil de la pratique personnalisée.** Les [[ai-powered-personalized-learning-elementary-fractions-2026|plateformes adaptatives]] ont amélioré la compréhension des fractions chez les élèves ayant des difficultés d'apprentissage des mathématiques ; déployez sélectivement les outils adaptatifs par IA pour les apprenants ayant besoin d'un soutien différencié.
 - **Garder l'enseignant aux commandes des supports pédagogiques générés par IA.** Le [[teacher-control-ai-generation-math-visuals|contrôle enseignant des visuels IA]] soutient un cadre qui équilibre l'efficience de l'IA et la justesse pédagogique.
+- **Choisir les tâches de modélisation selon la régulation et le besoin.** Le panel Delphi en trois tours de [[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya & Yildiz Durak (2026)]] a classé 18 activités de modélisation mathématique médiées par ChatGPT-4o, en étiquetant chacune par compétence de modélisation, quatre caractéristiques de régulation sociale partagée et le besoin psychologique collectif qu'elle sert. Choisissez-les selon la caractéristique de régulation et le besoin qu'elles nourrissent, non selon l'impression que produit la sortie ; les activités se regroupent par fonction entre accès au contexte, construction de modèle et évaluation.
 
 ## Idées fausses courantes
 

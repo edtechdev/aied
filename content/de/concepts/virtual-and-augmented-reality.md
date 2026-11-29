@@ -1,7 +1,7 @@
 ---
 title: Virtual und Augmented Reality
 created: "2026-09-13T09:52:00-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 pedagogy: [embodied-learning, professional-training]
 technology: [generative-ai, multimodal, simulation]
@@ -9,10 +9,14 @@ ethics: [accessibility]
 confidence: high
 discipline: [medical education, stem education]
 translation_of: concepts/virtual-and-augmented-reality
-source_updated: "2026-11-16T22:52:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -63,7 +67,7 @@ Ihre Lücken bestimmen die aktuelle Grenze des Musters. Evaluation war objektive
 
 Der klarste Versuch bis heute zu jener fehlenden Messung kommt aus einem beruflichen [[arts-and-media-education|Designatelier]] statt aus einem klinischen Setting. In einem zwölfwöchigen Kurs zu Innengestaltung wurde eine VR-Umgebung (Headsets plus ein 3D-Modellierungswerkzeug) mit einem LLM-gestützten Assistenten, gerendert als digitaler Mensch, gegen konventionellen [[project-based-learning|projektbasierten]] Unterricht verglichen, wobei dem Assistenten je Phase eine klare Rolle zugewiesen wurde –, Ressourcenempfehlung und Aufgabenzerlegung, geschichtetes Fragen mit Wissenslandkarten, simulierte Designeffekte und Fehlererkennung, dann Diskurs-Protokollierung für die Lehrkraft ([[ai-ive-pbl-vocational-design-creativity-2026|Jin et al., 2026]]). Über 63 gültige Antworten hinweg erzeugte die immersive-plus-Agent-Bedingung signifikant höhere Designfähigkeit (η²p = 0,138) und kreative Fähigkeit (η²p = 0,111), kognitives (d = 0,90) und verhaltensbezogenes (d = 0,75) [[student-engagement|Engagement]], und Motivation (d = 0,74) und Zufriedenheit (d = 0,69) –, wobei berichtete [[cognitive-offloading|kognitive Last]] *niedriger*, nicht höher, war (d = −0,52), was die Autoren dem Assistenten zuschreiben, der Such- und fachübergreifenden Integrationsaufwand kürzte. Zwei Grenzen hindern das daran, die Frage zu entscheiden: Ideen-Neuheit und [[affective-computing|affektives]] Engagement bewegten sich nicht, und jedes Ergebnis ist [[self-report-measures|Selbstauskunft]], ohne Artefaktbewertungen oder Headset-Protokolle.
 
-Der Kontrast mit einem vergleichbaren Einsatz im [[design-education|Designunterricht]] ist lehrreich. Ein Architekturatelier, das eine [[generative-ai|GenAI-plus-Multinutzer-XR-Pipeline nutzte, fand *sinkendes]] Design[[self-efficacy|selbstwirksamkeitsvertrauen]] bei den Teams, die sie nutzten, und keinen Vorteil in blinden Expertengremium-Bewertungen. Der Unterschied zwischen beiden ist weniger die Hardware als die Orchestrierung: Die Berufsstudie legte die Phasenstruktur, die Rolle des Assistenten in jeder Phase und die Evaluationsrubrik vor der Intervention fest und maß produktive Fähigkeit getrennt von Ideen-Neuheit.
+Der Kontrast mit einem vergleichbaren Einsatz im [[design-education|Designunterricht]] ist lehrreich. Ein Architekturatelier, das eine [[generative-ai|GenAI]]-plus-Multinutzer-XR-Pipeline nutzte, fand *sinkendes* Vertrauen in die eigene Design-[[self-efficacy|Selbstwirksamkeit]] bei den Teams, die sie nutzten, und keinen Vorteil in blinden Expertengremium-Bewertungen. Der Unterschied zwischen beiden ist weniger die Hardware als die Orchestrierung: Die Berufsstudie legte die Phasenstruktur, die Rolle des Assistenten in jeder Phase und die [[rubrics|Rubrik]] der Evaluation vor der Intervention fest und maß produktive Fähigkeit getrennt von Ideen-Neuheit.
 
 Die lehrkräftegerichtete Version desselben Musters ist jünger und zerbrechlicher. [[luminote-llm-vr-stage-lighting-education-2026|Liang et al. (2026)]] ließen eine Bühnenbeleuchtungslehrkraft ihre Absicht in eine VR-Szene sprechen, mit einem Laserpointer als räumlichem Anker, und ließen ein [[llm|LLM]] sie in von Lehrenden prüfbare räumliche Annotationen, ausführbare Beleuchtungsdemonstrationen und Bedarfs-Jargonerklärungen verwandeln. Über 55 Prompts und 531 generierte Aktionen hinweg war Assistenz am stärksten bei ausdrucksbezogenen, unterbestimmten Zielen (212 von 245 visuellen Effekt-Aktionen angewandt, 86,5%) und am schwächsten bei Anfragen auf Scheinwerferebene, wobei 26 der 28 abgelehnten Aktionen auf direktionale Referenzen wie „linkes Licht“ zurückgingen, die das Modell zum falschen Scheinwerfer auflöste –, Verankerung im räumlichen Bezugsrahmen der Szene, nicht Ausführbarkeit, war die bindende Einschränkung. Lehrende nutzten Vorschläge als einen [[human-in-the-loop-ai|kontrollierbaren Verfeinerungsprozess]] statt als eine Antwort: Auf 127 der 147 abgelehnten oder veränderten Aktionen (86,4%) folgte ein neuer Prompt, und nur auf eine eine manuelle Anpassung. Das warnendste Ergebnis der Studie ist repräsentational –, Annotationen, die Experten-Schlussfolgern externalisierten, richteten sich nicht verlässlich an dem aus, was Novizen verstanden, daher trägt immersive KI-Instruktion sowohl das Verankerungsproblem der Tutoring-Fälle oben als auch ein zweites, dass Lehrendenkompetenz und Lernendenverständnis nicht dasselbe Ziel sind.
 

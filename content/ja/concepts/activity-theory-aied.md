@@ -1,7 +1,7 @@
 ---
 title: アクティビティ理論
 created: "2026-10-10T21:52:23-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 foundations: [teacher-role]
 pedagogy: [activity-theory-aied, learning-theories, sociocultural-learning]
@@ -10,10 +10,14 @@ audience: [instructors]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/activity-theory-aied
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-23T11:40:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -69,6 +73,8 @@ AI は既存の教育活動システムに新たな**道具／媒介物**を持�
 ## アクティビティ理論と関連する枠組み
 
 アクティビティ理論は[[sociocultural-learning|社会文化的]]系譜に属し、しばしば他の枠組みと組み合わせたり、対比されたりします。**[[distributed-cognition|分散認知]]**と**[[situated-learning|状況学習]]**は文脈と媒介を重視する点を共有し、**[[community-of-inquiry|探究の共同体]]**や実践共同体はその集合的な志向を共有します。そして**technology-acceptance**モデル（例：[[technology-acceptance-model|TAM]]）は、受容についてより個人の信念に根ざした対照的な説明を提示し、アクティビティ理論はその集合的・構造的次元の平坦化を批判します。AIED 研究では、アクティビティ理論は他の理論としばしば結合されます——例えば教師の研修介入設計で[[self-determination-theory|自己決定理論]]と組み合わせられたり、状況に埋め込まれた AI 倫理の枠組みで生態学的システム理論と組み合わせられたりします[[raffaghelli-situated-ai-ethics-2026|（Raffaghelli et al., 2026）]]。
+
+アクティビティ理論は、[[learning-environments-as-systems|システムとしての学習環境]]が依拠するシステム論の伝統の一つです。その活動システム——主体、対象、道具、共同体、規則、分業——は、部分と相互作用のモデルとして最も詳細に特定されたものであり、矛盾が発達を駆動するというその主張が、これを単なる記述ではなく診断の道具にしています。
 
 ## 主要な研究テーマ
 

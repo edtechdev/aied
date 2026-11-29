@@ -1,7 +1,7 @@
 ---
 title: Peer-Prüfung
 created: "2026-08-13T17:54:24-04:00"
-updated: "2026-11-18T18:50:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, group-work-ai]
 pedagogy: [collaborative-learning, metacognition, self-regulated-learning]
@@ -10,10 +10,14 @@ confidence: high
 discipline: [writing education]
 audience: [learners, instructors]
 translation_of: concepts/peer-assessment
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T13:40:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -33,7 +37,7 @@ connected_articles: [ai-peer-feedback-l2-writing-engagement-2026, usher-faraon-w
 ## Fragen zum Nachdenken
 
 - Denken Sie an eine Zeit zurück, in der Ihre Arbeit von einer Peer-Person bewertet wurde —, oder Sie die ihre bewerteten. Was haben Sie mehr gelernt: Feedback zu geben oder es zu empfangen, und warum?
-- Warum könnte das Feedback einer Person kontextbewusster und emotional unterstützender sein als KI-Feedback, selbst während KI-Feedback konsistenter und rastergetrieben ist? Wie könnten sich die beiden ergänzen?
+- Warum könnte das Feedback einer Person kontextbewusster und emotional unterstützender sein als KI-Feedback, selbst während KI-Feedback konsistenter und [[rubrics|rastergetrieben]] ist? Wie könnten sich die beiden ergänzen?
 - Peers neigen dazu, starke Arbeit unterzubewerten, und KI neigt dazu, schwache Arbeit aufzublähen. Wenn keines über die gesamte Qualitätsspanne zuverlässig akkurat ist, wofür sollte eine Note von einer der beiden Quellen genutzt werden?
 - Peer-Prüfung hängt stark von [[scaffolding|Gerüstbildung]] und klaren Kriterien ab, und Freundschafts-Bias und soziale [[anxiety-and-stress|Angst]] können untrainiertes Peer-Review schlechter als keines machen. Wie sieht angemessenes Training in Ihrem Kontext tatsächlich aus?
 - Wenn KI Kommentare zu Organisation und Struktur entwerfen kann, macht das Peer-Prüfung überflüssig —, oder befreit es Peers, das spezifische, publikumsbewusste Feedback zu geben, das nur sie geben können?
@@ -73,6 +77,8 @@ Das dominante Gestaltungsmuster hält die Peer-Person zentral und fügt KI um si
 Die gleiche Umsetzung von 2024 hat eine zweite Auswertung, die die Reflexionen daraufhin liest, wie Studierende das Werkzeug beschrieben, statt daraufhin, wie sie das Feedback bewerteten. [[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman et al. (2026)]] kodierten die Überarbeitungsreflexionen der 13 Sektionen und 10 Kurse und fanden, dass nur etwa die Hälfte der Studierenden die anthropomorphen Rollen übernahm, die der Prompt anbot: Tutor (28,6%) und Kollaborateur (23,1%). Die übrigen griffen zu Werkzeug oder Ressource (9,9%), Freunden oder Peers (7,7%), Roboter oder Computer (7,7%) oder eigenen Schemata. Die Autoren lesen diese Verortung als den Punkt: Studierende stellten den Chatbot an die Peripherie einer Schreibökologie, deren Zentrum die studierende Person, die Peers und die Lehrkraft sind.
 
 Das Muster generalisiert auf professionelles Schreiben. [[gift-ai-pairr-business-writing-2025|MacArthur et al. (2025)]] wandten PAIRR auf einen Wirtschaftsschreibkurs im höheren Studienabschnitt an, wo jede von fünf Hauptaufgaben einen Entwurf, eine Publikumsanalyse, Peer-Review durch 2–3 Peers und eine Überarbeitung verlangte (34 von 46 eingeschriebenen Studierenden nahmen teil; 69% mehrsprachig). Studierende schätzten KI-Feedback, fanden es aber manchmal zu allgemein, und schätzten das kontextuelle Wissen der Peers —, „meine Peers betrachteten es aus der Perspektive der Arbeitgebenden … ChatGPT tat das nicht so sehr.“ Ein Viertel der kodierten Reflexionen in der größeren PAIRR-Studie drückte Skepsis über KI-Feedback aus oder bemerkte Inkorrektheiten, was die Autoren als sich entwickelnde KI-Kompetenz lesen. Die Studie ist deskriptiv und kursspezifisch.
+
+Übernahme, nicht Qualität, war die bindende Restriktion. Ein Inline-Assistent in einer Learnersourcing-Plattform erzeugte Feedback, das die meisten seiner eigenen Qualitätskriterien über 433 Studierende hinweg erfüllte, doch Studierende überarbeiteten nur 9 % von 7.670 Fällen, und Feedback, das auf Vollständigkeit benotet wurde, gab ihnen keinen Grund, darauf zu reagieren ([[pozdniakov-ai-peer-feedback-minimal-adoption-2026|Pozdniakov et al., 2026]]).
 
 ## GenAI als Gerüst innerhalb von Peer-Feedback und Gruppenprüfung
 

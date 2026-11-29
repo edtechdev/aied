@@ -1,7 +1,7 @@
 ---
 title: 기관 AI 인프라
 created: "2026-11-12T07:36:15-05:00"
-updated: "2026-11-16T20:30:23-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 connected_resources: [mindrouter, amplify-genai, canvas-mcp]
 technology: [llm, generative-ai, open-source, edtech-platform]
@@ -11,10 +11,14 @@ level: [higher ed, k 12]
 discipline: [information technology]
 confidence: high
 translation_of: concepts/institutional-ai-infrastructure
-source_updated: "2026-11-16T20:30:23-05:00"
+source_updated: "2026-11-23T11:40:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: qwen/qwen4-max:free
     role: translation
     date: "2026-11-19"
@@ -38,7 +42,7 @@ connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, ro
 
 ## 들어가며
 
-기관들은 [[generative-ai|생성형 AI]]의 초기 몇 년간 접근 권한을 구매하는 데 보냈습니다. 여기서는 [[conversational-ai|챗봇]] 라이선스, 저기서는 작문 어시스턴트, 각각 고유한 약관과 고유한 데이터 경로를 가지고 있었습니다. 그 결과는 아무도 한 문장으로 설명할 수 없는 포트폴리오와, 어느 단일 부서도 답할 수 없는 질문들(그 프롬프트는 어디로 갔는가, 누가 이 모델을 승인했는가, 우리는 얼마를 썼는가)입니다.
+기관들은 [[generative-ai|생성형 AI]]의 초기 몇 년간 접근 권한을 구매하는 데 보냈습니다. 여기서는 [[conversational-ai|챗봇]] 라이선스, 저기서는 작문 어시스턴트, 각각 고유한 약관과 고유한 데이터 경로를 가지고 있었습니다. 그 결과는 아무도 한 문장으로 설명할 수 없는 포트폴리오와, 어느 단일 부서도 답할 수 없는 질문들(그 프롬프트는 어디로 갔는가, 누가 이 모델을 승인했는가, 우리는 얼마를 썼는가)입니다. 이 계층이 도구를 전달하는 데 그치지 않고 의미를 매개한다는 논변은 [[critiques-of-ai-in-education|교육에서의 AI에 대한 비판]]에서 전개됩니다.
 
 AI를 인프라로 취급하는 것이 그 대응입니다. 이는 공유 서빙 계층, 모든 요청에 기관의 규칙을 적용하는 게이트웨이, 그리고 비용, 부하, 장애를 볼 수 있을 만큼 충분한 텔레메트리를 의미합니다. 문헌의 주장은 이것이 더 저렴하다는 것이 아닙니다. 기관이 결정하는 주체가 되게 만든다는 것이며, 이는 다른 종류의 주장이자 검증하기 더 어려운 주장입니다.
 
@@ -104,7 +108,7 @@ SPIN의 부하 테스트는 그림의 나머지 절반을 제공합니다. 초�
 
 [[mcnamara-aimcai-continuous-assessment-infrastructure-2026|AIM-CAI]]는 학습을 해석하는 데 필요한 증거가 이미 존재하지만 서로 읽을 수 없는 시스템들에 파편화되어 있다고 주장합니다. 그 프레임워크는 여섯 개의 기능 계층, 스냅샷이 지지할 수 있는 것을 제한하는 세 개의 추론 경계, 감사 가능성, 불확실성 추정, 인간 개입을 포함한 일곱 개의 거버넌스 요구사항을 갖습니다. 배포가 아니라 프레임워크이며, 저자들도 그렇게 말합니다.
 
-[[lata-ferpa-compliant-local-llm-autograder|LaTA]]는 더 좁은 사례를 제공합니다. 학생 과제를 벤더에 보내는 것에 관한 [[privacy|FERPA]] 질문을 관리하는 대신 제거하는 로컬 추론 모델입니다. 둘은 함께 평가 인프라가 학습 플랫폼의 기능이 아니라 자체 데이터 모델과 자체 장애 양식을 가진 별개의 문제임을 시사합니다.
+[[lata-ferpa-compliant-local-llm-autograder|LaTA]]는 더 좁은 사례를 제공합니다. 학생 과제를 벤더에 보내는 것에 관한 [[privacy|FERPA]] 질문을 관리하는 대신 제거하는 로컬 추론 모델입니다. 둘은 함께 평가 인프라가 학습 플랫폼의 기능이 아니라 자체 데이터 모델과 자체 장애 양식을 가진 별개의 문제임을 시사합니다. 이것은 [[learning-environments-as-systems|학습 환경을 시스템으로 보기]]의 인프라 수준입니다. 교과 수준의 도구가 애초에 유지될 수 있는지를 결정하는 계층입니다.
 
 ## 비용, 지연, 그리고 가시성 문제
 
@@ -115,6 +119,8 @@ SPIN의 부하 테스트는 그림의 나머지 절반을 제공합니다. 초�
 ## 주권에는 형평성 차원이 있습니다
 
 게이트웨이는 기관의 언어를 잘 처리하지 못하는 로컬 모델로 라우팅할 수 있으며, 그 결과로 생기는 침묵은 중립적이지 않습니다. 인프라 논변과 [[digital-divide|디지털 격차]] 논변이 여기서 만납니다. 클러스터와 인력을 가진 기관은 역량을 얻고, 그렇지 못한 기관은 벤더가 제시하는 것을 벤더가 정하는 가격으로 흡수합니다. 무료 등급은 진정으로 유용하고 진정으로 취약하며, 따라서 그것을 영구 전략으로 취급하는 것은 어떤 기관이 서비스받을지에 대한 결정입니다.
+
+**인프라는 또한 의미를 매개합니다.** [[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner와 Brezovec(2026)]]은 생성형 AI를, 프롬프트와 [[rubrics|루브릭]], 피드백, 장르를 의사소통적으로 그럴듯한 형태로 재포맷하는 의미 매개 인프라로 다룹니다. 따라서 조달과 감사는 시스템이 누구의 의사소통 양식을 인식하는지, 어떤 도움을 정상화하는지, 그리고 속도와 세련도에 대한 기대가 지원보다 빠르게 표류하는지를 물어야 합니다.
 
 ## 실천을 위한 함의
 

@@ -1,7 +1,7 @@
 ---
 title: "AI अवतार और सिंथेटिक प्रशिक्षक"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-20T04:25:00-05:00"
+updated: "2026-11-29T13:13:17-05:00"
 type: concept
 foundations: [human-ai-collaboration, teacher-role, academic-integrity]
 pedagogy: [professional-training, experiential-learning, situated-learning, video-education]
@@ -13,10 +13,14 @@ level: [higher ed]
 audience: [instructors, instructional designers]
 confidence: medium
 translation_of: concepts/ai-avatars-and-synthetic-instructors
-source_updated: "2026-11-16T05:33:47-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -55,7 +59,7 @@ AI अवतार किसी मॉडल द्वारा संचाल�
 
 **भूमिका-निर्वाह साथी।** [[remind-robot-mediated-roleplay-antibullying-2026|REMind]] में बच्चे एक रोबोटिक अवतार को कठपुतली की तरह चलाकर दर्शक-हस्तक्षेप का पूर्वाभ्यास करते हैं। ACLIME इसे दूसरा अंतःक्रिया-मोड कहता है: [[situated-learning|स्थितिज]] संवाद के लिए परिभाषित भूमिका निभाने वाला एजेंट।
 
-**मूल्यांकन-संवादी।** SOPHIE का न्यायाधीश ट्रांसक्रिप्ट को संचार-रूब्रिक के विरुद्ध आँकता है। [[voice-based-ai-feedback-interviews-higher-ed-2026|Tamme et al. (2026)]] एक आवाज़-एजेंट प्रस्तावित करते हैं जो [[self-report-measures|लिखित सर्वेक्षण]] देने के बजाय छात्रों का पाठ्यक्रम के बारे में साक्षात्कार लेता है।
+**मूल्यांकन-संवादी।** SOPHIE का न्यायाधीश ट्रांसक्रिप्ट को संचार-[[rubrics|रूब्रिक]] के विरुद्ध आँकता है। [[voice-based-ai-feedback-interviews-higher-ed-2026|Tamme et al. (2026)]] एक आवाज़-एजेंट प्रस्तावित करते हैं जो [[self-report-measures|लिखित सर्वेक्षण]] देने के बजाय छात्रों का पाठ्यक्रम के बारे में साक्षात्कार लेता है।
 
 ## साक्ष्य किसका समर्थन करता है, भूमिका-दर-भूमिका
 

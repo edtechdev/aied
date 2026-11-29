@@ -2,7 +2,7 @@
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 title: 교육 개발
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 connected_faqs: [ai-save-instructor-time, faculty-ai-competencies, faculty-development-ai]
 type: concept
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role, teacher-ai-competency]
@@ -11,10 +11,14 @@ level: [higher ed, k 12]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/educational-development
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -150,6 +154,8 @@ connected_podcasts: [orchestrators-not-sages]
 **개발의 부재는 눈에 보이는 결과를 낳는 정책 선택입니다.** [[rameskumar-shadow-ai-legitimized-higher-education-2027|Rameskumar와 동료들]]은 아무 지침도 도착하지 않아 스스로 규칙을 만든 교육자 20명을 인터뷰했고, [[bodek-prompted-to-explore-microlearning-2026|Bodek]]은 교수진이 실제로 가진 시간에 맞추어 만든 마이크로러닝 모형을 서술합니다. 개발을 일회성 행사가 아니라 기관 지원의 반복되는 한 층으로 다루는 프로그램들이 그 차이를 보고합니다([[aalhe-capacity-disposition-genai-assessment-2026|AALHE]]).
 
 **환경은 개발의 형태를 바꾸지, 그 필요를 바꾸지 않습니다.** 의학 교육에서 AI 레지던시는 교수진 개발과 공동 학습을 부가물이 아니라 메커니즘으로 다룹니다([[bursic-ai-residency-education-curriculum-2026|Bursic 등]]). 유아기 자료 86건에 대한 검토는 교육자 개발을 네 가지 주제 가운데 하나로 꼽습니다([[early-childhood-ai-holistic-competencies-review-2026|그 검토]]). CTE 갱신은 교육과정 변화가 역량 격차를 드러내면서 교수진 개발로 손을 뻗습니다([[wang-legacy-curriculum-ai-cte-renewal-2026|Wang]]). 그리고 교사 146명 가운데 전문적 개발 참여가 동기와 GenAI 사용 의도 사이의 연결을 매개했습니다([[yuan-teacher-need-satisfaction-genai-2026|Yuan 등]]).
+
+교육자들은 자신이 도구 업데이트로 읽어 내는 전문성 개발을 우회합니다. 교육자, 학생, 교육 개발자를 대상으로 한 같은 인터뷰에서 저항을 불러일으킨 AI 훈련은 기술적 시연(walkthrough)이었습니다. 참가자들이 쓸 만하다고 서술한 것은 자신의 교과와 이미 내리는 결정에 묶인 지원이었고, 수용은 업무량과 교수 개발을 선택 사항으로 취급하는 연구 보상 문화에 의해 제한되었습니다([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). 이는 수용 문제를 기술 부족에서 인센티브 문제로 옮기며, 어떤 워크숍 콘텐츠도 그것을 고치지 못합니다.
 
 코호트 모형의 실행 사례가 대학 도서관에서 나옵니다. [[jordan-faculty-ai-oer-creation-2025|Jordan 등(2025)]]은 8주 프로그램에 교수진 7명에게 스티펜드를 지급했고, 그 프로그램은 4주 교육, 독립 프로젝트 개발, 동료 피드백을 결합했으며 Knowles의 성인 학습 원리와 CLEAR 프롬프트 프레임워크에 기반했습니다. 이득은 AI 친숙도에서 완만했고 OER 친숙도에서 더 컸으며, 저자들은 스티펜드와 시간강사가 급여를 받을 수 있게 한 노조 협약을 행정이 아니라 개입의 일부로 다룹니다.
 

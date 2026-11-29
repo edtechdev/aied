@@ -6,11 +6,15 @@ foundations: [ai-education, learning-design]
 pedagogy: [constructivist, experiential-learning, learning-theories, situated-learning, sociocultural-learning]
 confidence: high
 translation_of: "concepts/situated-learning"
-updated: "2026-11-22T12:30:00-05:00"
-source_updated: "2026-11-22T12:10:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
+source_updated: "2026-11-28T03:30:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -61,6 +65,8 @@ La ricerca della knowledge base tratta l'apprendimento situato non semplicemente
 L'apprendimento situato si collega strettamente all'[[embodied-learning|apprendimento incarnato]] (entrambi sottolineano l'ancoraggio della cognizione nel contesto e nell'azione), alla [[distributed-cognition|cognizione distribuita]] (apprendimento distribuito fra persone, strumenti e contesti), all'[[experiential-learning|apprendimento esperienziale]] e alla teoria [[constructivist|costruttivista]]. Nell'educazione all'IA fonda la critica all'apprendimento decontestualizzato e disincarnato: una progettazione dell'IA che mantiene chi apprende ancorato nella pratica autentica preserva la situatezza che l'apprendimento durevole richiede.
 
 - **Scenari e asset riutilizzabili come infrastruttura.** [[ai-cosmos-agentic-infrastructure-situated-learning-2026|AI Cosmos (2026)]] operazionalizza l'apprendimento situato come uno scenario — obiettivo, agenti specializzati per ruolo, conoscenza interrogabile e una workbench con stato — più una memoria di asset che conserva registrazioni di processo e tracce di esperienza con la loro provenienza, così che scenari successivi possano recuperare la pratica precedente. Due prove randomizzate preregistrate a tre bracci hanno trovato un vantaggio di 7,0 punti nei guadagni di apprendimento rispetto a un assistente generico nel ragionamento giuridico (d = 0,56) e una quota maggiore che raggiungeva la padronanza criteriale nella programmazione competitiva (68% contro 45%), mentre chiedere allo stesso modello di agire come insegnante non produceva alcun beneficio rilevabile. È un raro test dell'affermazione che la situazione e il workspace portano più apprendimento di quanto faccia la spiegazione conversazionale.
+
+- **Collocare la conoscenza come strato situato di una guida conversazionale.** Un chatbot GPT-4o ancorato a un database curato del patrimonio industriale di Huwei Sugar Town — elementi caratteristici, sintesi storiche e materiale di interviste — è stato valutato al di sopra dell'app ChatGPT per mobile da 186 studenti universitari. Ha superato il sistema generalista nell'ancoraggio culturale e nella credibilità (ΔM = 0,65, dz = 0,78), nell'interpretazione locale (ΔM = 0,56, dz = 0,77) e nell'apprendimento percepito del patrimonio (ΔM = 0,51, dz = 0,66), senza differenze significative di usabilità ([[yan-domain-grounded-heritage-chatbot-2026|Yan, 2026]]). Ciò che lo strato situato ha aggiunto è la connessione interpretativa in un luogo il cui significato vive nelle relazioni tra una fabbrica, la sua ferrovia a scartamento ridotto e i quartieri residenziali della città. Lo studio ha però misurato la percezione anziché l'apprendimento, e ha confrontato due applicazioni in esercizio anziché isolare l'ancoraggio stesso.
 
 ## Idee sbagliate comuni
 

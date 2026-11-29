@@ -7,12 +7,16 @@ ethics: [ai-sycophancy, bias-mitigation, pedagogical-safety]
 level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 translation_of: "concepts/guardrails"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -54,6 +58,8 @@ connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-f
 ### 1. প্রম্পট-স্তরের গার্ডরেল ("উত্তর নয়, সংকেত" ধরন)
 
 [[generative-ai-guardrails-harm-learning|Bastani]] GPT Tutor নকশা ভিত্তিস্থ ধরনটি দেখায়: প্রম্পট মডেলকে নির্দেশ দেয় **উত্তর নয়, সংকেত দিতে**, এবং তাতে **[[teacher-role|শিক্ষক]]-রচিত সমস্যা-নির্দিষ্ট তথ্য** (সঠিক সমাধান, সাধারণ ভুল, প্রতিক্রিয়া-নির্দেশনা) বপন করা থাকে যাতে তার সংকেত নির্ভুল ও যাচাইযোগ্য হয়। সম্পৃক্ত: [[socratic-method|সক্রেটিক]] সংলাপ এবং ধাপে-ধাপে [[scaffolding|স্ক্যাফোল্ডিংয়ের]] শর্ত যা আউটপুট প্রকাশের আগে শিক্ষার্থীর বাচনভঙ্গি বাধ্যতামূলক করে। এটি একটি [[prompt-engineering|প্রম্পট-প্রকৌশল]] কৌশল যা [[desirable-difficulties|উৎপাদনশীল সংগ্রাম]] রক্ষা করে।
+
+এই স্তরের সীমাবদ্ধতা প্রম্পট-স্তরের নয়, স্থাপত্য-সংক্রান্ত: একটি প্রম্পটেড টিউটর প্রতিক্রিয়াশীল থাকে, শিক্ষার্থীর জ্ঞান ও লক্ষ্য সম্পর্কে কোনো অবস্থা ধরে না, এবং পাঠ্যক্রমের বদলে একটি কাজেই বাঁধা। গার্ডরেল অসংগঠিত ব্যবহারের ক্ষতিগুলো নরম করে, কিন্তু গবেষণাপত্রটি শিখনে তাদের পরিমাপিত প্রভাবকে প্রায় শূন্যের কাছাকাছি রাখে এবং লাভটি বরং একটি নকশাকৃত পরিবেশে খুঁজে পায় ([[khosravi-learning-with-ai-working-alongside-ai-2026|Khosravi, 2026]])।
 
 ### 2. জ্ঞান-ভিত্তিকরণ (RAG)
 

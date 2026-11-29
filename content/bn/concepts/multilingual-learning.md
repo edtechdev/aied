@@ -7,12 +7,16 @@ technology: [llm]
 ethics: [culturally-relevant-pedagogy, digital-divide, equity-in-ai-education, global-south, inclusive-learning, multilingual-learning]
 discipline: [language learning]
 confidence: medium
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 translation_of: "concepts/multilingual-learning"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-03"
@@ -54,6 +58,8 @@ connected_articles: [ai-scoring-language-bias-physics, bilingual-llm-lecture-com
 ## সমতা ও শিক্ষাবিদ্যা
 
 বহুভাষিক এআই-কে অনুবাদের বাইরে গিয়ে [[culturally-relevant-pedagogy|সাংস্কৃতিকভাবে প্রাসঙ্গিক শিক্ষাবিদ্যা]] প্রতিফলিত করতে হবে — এমন বিষয়বস্তু তৈরি করা যা ভাষাগতভাবে ও প্রসঙ্গগতভাবে উপযুক্ত। [[llm-cultural-relevance-k12|K-12-এ এলএলএম সাংস্কৃতিক প্রাসঙ্গিকতা]] এবং [[scaffolding-critical-engagement-genai-minority-students|সংখ্যালঘু শিক্ষার্থীদের মধ্যে জেনএআই-এর সঙ্গে সমালোচনামূলক সম্পৃক্তি]]-এর গবেষণা দেখায়, ভাষাগত ও সাংস্কৃতিক সামঞ্জস্যই ঠিক করে শিক্ষার্থীরা আসলে উপকৃত হয় কি না। অমোকাবিলাকৃত অবস্থায় এআই-তে একভাষিক পক্ষপাত [[digital-divide|ডিজিটাল বিভাজন]] গভীর করে এবং [[equity-in-ai-education|সমতা]] [[global-south|গ্লোবাল সাউথ]] জুড়ে ক্ষুণ্ণ করে।
+
+অস্ট্রেলিয়ার 28টি বিশ্ববিদ্যালয়ের শিক্ষা-সংক্রান্ত এআই নীতিমালার একটি নিরীক্ষায় দেখা গেছে যে 28টির একটিও অ-ইংরেজিভাষী পটভূমির শিক্ষার্থীদের কথা বলে না। ভাষার একমাত্র উল্লেখ ছিল এডিথ কাউয়ানে অনুমোদিত একটি ব্যবহার এবং বন্ডে এআই অনুবাদের একটি নিষেধাজ্ঞা, যা প্রশ্নটিকে প্রাতিষ্ঠানিক নীতির বদলে পৃথক কোর্সের হাতে ছেড়ে দেয় ([[gu-cultural-sensitivity-ai-principles-2026|Gu, 2026]])।
 
 ট্রান্সল্যাঙ্গুয়েজিং এমন একটি সক্ষমতা যা জেনারেটিভ [[conversational-ai|চ্যাটবট]] যোগ করে, যা পূর্ববর্তী ভাষা-সরঞ্জামে ছিল না। 24টি গবেষণার একটি [[meta-analysis-systematic-review|পদ্ধতিগত পর্যালোচনায়]] শিক্ষার্থীরা নিজের ভাষায় প্রসঙ্গযুক্ত বাক্যাংশ ও ব্যাখ্যা চেয়েছেন লক্ষ্য-ভাষায় সেতু হিসেবে — পর্যালোচকেরা এই ব্যবহারকে পুনরায় মোড়কজাত নয়, বরং একটি নতুন উপ-সক্ষমতা হিসেবে শ্রেণিবদ্ধ করেন ([[genai-chatbots-language-learning-affordances-review-2026|লোপেজ ও আরাবাধি (2026)]]).
 

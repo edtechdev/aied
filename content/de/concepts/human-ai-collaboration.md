@@ -1,17 +1,21 @@
 ---
 title: Mensch-KI-Zusammenarbeit
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-11-29T03:05:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
 translation_of: concepts/human-ai-collaboration
-source_updated: "2026-11-24T13:05:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -108,6 +112,8 @@ Das macht die Mensch-KI-Zusammenarbeit zu einem ebenso *pädagogischen* wie tech
 - **Partnerschaft erstreckt sich auf den Forschungsprozess selbst, nicht nur auf studentisches Lernen** — [[potter-participatory-design-writing-analytics-2026|Potter et al. (2026)]] ließen GPT-4o Codes und vorläufige Themen in einer sicheren RAG-Plattform entwerfen, während drei Kernforschende und zwei externe Validierende die interpretative Autorität behielten und vier finale Themen konsolidierten. Der hybride Arbeitsablauf verteilte Forschungsarbeit um, statt sie zu entfernen.
 
 - **Rollenrotation ist ein Zusammenarbeitshebel unabhängig von der KI.** [[zhu-ai-pair-programming-secondary-2026|Zhu et al. (2026)]] fanden, dass die Rotation der Driver–Navigator-Rollen im Paarprogrammieren kognitive Last und Programmierangst senkte, ob KI-Unterstützung vorhanden war oder nicht — ein Teil des Nutzens gehört also zum menschlichen Paaren und nicht zum Werkzeug.
+
+Die Einheit der Zusammenarbeit wird auch als Triade statt als Dyade beschrieben. In dieser Darstellung trägt das System dialogisch responsiven Inhalt bei, während die epistemische Verantwortung beim Menschen bleibt, und die Kompetenz, die das trägt, ist generativ-evaluatives Schlussfolgern über ein drittes Element, dessen Beitrag selbst bewertet werden muss ([[conrad-dyad-triad-human-ai-collaboration-2026|Conrad, 2026]]). Der dort benannte Fehlermodus ist die reziproke Delegation, bei der die Aufgabe sowohl vom System entworfen als auch von ihm erledigt wird und die Person nur noch das Ergebnis liest.
 
 - **Kompetenz als rechenschaftspflichtige Delegation.** [[li-human-ai-professional-competence-2026|Li und Torrisi-Steele (2026)]] führen Human–AI Professional Competence ein und finden über 560 Lernende und 240 Lehrende hinweg, dass kognitive Delegation allein sie nicht vorhersagt (β = −,041, p = ,242), während kognitives Eigentum und erfahrungsbasiertes Urteilsvermögen es tun; Lehrende trennen ebenfalls zwischen delegierbarer Ausführung und nicht delegierbarer Verifikation und Beurteilung.
 

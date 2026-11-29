@@ -1,7 +1,7 @@
 ---
 title: כושר AI של המורה
 created: "2026-10-12T21:30:00-04:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-11-29T13:13:17-05:00"
 connected_faqs: [faculty-ai-competencies, addressing-common-misconceptions-ai-education, faculty-development-ai]
 type: concept
 foundations: [ai-literacy, educational-development, teacher-role]
@@ -14,9 +14,13 @@ confidence: high
 connected_resources: [claw-ed, eduprompts, playlab, teacher-hive, teacherserver]
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 translation_of: concepts/teacher-ai-competency
-source_updated: "2026-11-29T02:40:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -40,11 +44,17 @@ connected_articles: [yip-preservice-lesson-planning-genai-judgement-2026, feng-a
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
 
 > **כושר AI של המורה** — הידע, הכישורים והנטיות שהמורים צריכים כדי לשלב בינה
+
 > מלאכותית בהוראה ובלמידה ביעילות, אתית ובדרך משוויונית. הוא מתבסס מעבר לשימוש
+
 > בכלים טכניים וכולל שילוב [[pedagogy|פדגוגי]], אוריינות ב[[assessment|הערכה]],
+
 > שיפוט אתי, והביטחון ל[[ai-literacy|השתמש בבינה מלאכותית היטב]]. כושר AI של המורה
+
 > הוא הנגד בצד-המורה ל[[ai-literacy|אוריינות בינה מלאכותית]], ומפותח דרך
+
 > [[educational-development|התפתחות מקצועית]]. הוא מרכזי לאופן שבו
+
 > [[teacher-role|תפקיד המורה]] משתנה בכיתות המוגברות-בינה מלאכותית.
 
 ## שאלות לשיקול דעת
@@ -171,6 +181,8 @@ connected_articles: [yip-preservice-lesson-planning-genai-judgement-2026, feng-a
 מחקר פסיכומטרי פיתח את Teachers' AI Literacy Scale (TAILS) למדידת אוריינות AI בתוך [[teacher-education|הכשרת מורי שפה]], תוך הפעלה של ששת ממדי מסגרת ED-AI. הכלי מטפל בפער בהערכות שנכתבו לסטודנטים או למשתמשים כלליים ולא למורים.
 
 נוף הכלים עצמו נסקר מאז. [[assessing-teachers-ai-literacy-measurement-tools-2026|הסקירה השיטתית של Zainal, Mohd Matore ו-Maat משנת 2026 על כלי מדידת אוריינות AI של מורים]] משווה מה הסולמות הזמינים מודדים בפועל והיכן הם נבדלים, וזה הדבר הראשון לקרוא לפני אימוץ של אחד מהם.
+
+[[wu-yi-wang-genai-readiness-scale-teachers-2026|Wu, Yi and Wang (2026)]] בנו את GAIRS-T כדי לכסות את מה שהכלים האלה משאירים בחוץ: חלוקת משימות בין אדם ל-AI וסוכנות ביקורתית, שני הממדים שמתארים מה מורה מאציל ומה הוא בודק. עם 284 מורים סיניים ב-K-12 התאים המודל בן ששת הגורמים היטב (CFI = 0.985, RMSEA = 0.044).
 
 הראיות לכך שתוכנית יכולה להזיז כשירות דקות יותר מן הספרות על הכלים. [[khayitov-preservice-teacher-ai-competence-quasi-experiment-2026|Khayitov (2026)]] מדווח על מעין-ניסוי בשש מוסדות אוזבקיים שבו שיעור המורים לפני-שירות ברמה הגבוהה עלה מ-13.9% ל-47.9%, אך התוצאה נשמרה כשכיחויות מצטברות וכל סטודנט הוערך בידי המדריך שלו.
 

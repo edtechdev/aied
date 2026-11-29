@@ -1,16 +1,20 @@
 ---
 title: Netzwerkanalyse
 created: "2026-08-22T01:40:00-04:00"
-updated: "2026-11-18T18:50:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 technology: [knowledge-graph, learning-analytics]
 confidence: high
 methods: [network-analysis, research-methods-aied]
 translation_of: concepts/network-analysis
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-23T11:40:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -76,7 +80,8 @@ Netzwerkmethoden werden über die Evidenzbasis der Wissensbasis hinweg genutzt, 
 1. **Prozessmethoden gegenüber produktbezogenen Metriken bevorzugen.** Um zu evaluieren, ob KI-Werkzeuge Lernen unterstützen, modellieren Sie, wie Lernende tatsächlich engagieren (Aufnahme, Dialog, Überarbeitung), mit Sequenz-/Netzwerkmethoden, statt sich auf abschließende Punktewerte allein zu verlassen.
 2. **ENA nutzen, um kognitive Strukturierung zu vergleichen.** Wenn Sie fragen, wie verschiedene Lernende oder Modi (menschlich gegenüber KI) ihr Schlussfolgern strukturieren, bietet ENA einen direkten, visuellen Vergleich von Ko-Okkurrenz-Netzwerken — eine Technik, die gut zur [[student-modeling|Modellierung von Lernenden]] dafür geeignet ist, wie Lernende Ideen verbinden.
 3. **Automatisierte Codierung validieren.** Bei großen Log-Datensätzen ist [[llm|LLM]]-basierte Klassifikation mächtig, muss aber gegen menschliche Codierung geprüft werden (Inter-Rater-Übereinstimmung berichten), bevor Netzwerkstruktur interpretiert wird.
-4. **Auf Differenzierung hin gestalten.** Netzwerkanalyse offenbart oft, dass *dasselbe* KI-Werkzeug verschiedene Interaktionsmuster über Lernendengruppen hinweg produziert — was adaptives Design informiert statt one-size-fits-all-Evaluation.
+4. **Die Umgebung als System behandeln.** [[learning-environments-as-systems|Lernumgebungen als Systeme]] nutzt Netzwerkmethoden, um das Bild von Teilen und Interaktionen über Ebenen hinweg zu operationalisieren.
+5. **Auf Differenzierung hin gestalten.** Netzwerkanalyse offenbart oft, dass *dasselbe* KI-Werkzeug verschiedene Interaktionsmuster über Lernendengruppen hinweg produziert — was adaptives Design informiert statt one-size-fits-all-Evaluation.
 
 ## ENA-Validierung simulierten kollaborativen Dialogs
 

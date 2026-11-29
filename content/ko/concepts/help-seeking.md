@@ -1,7 +1,7 @@
 ---
 title: 도움 요청
 created: "2026-08-06T10:20:04-04:00"
-updated: "2026-11-08T10:12:52-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [help-seeking, metacognition, scaffolding, self-regulated-learning]
@@ -11,10 +11,14 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/help-seeking
-source_updated: "2026-11-19T09:58:08-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -63,6 +67,8 @@ connected_articles: [leite-its-k12-meta-analysis-2025, taufer-human-ai-interacti
 
 성급한 힌트 요청과 피상적인 힌트 읽기라는 두 가지 간단하고 해석 가능한 지표는 표준 튜터링 로그로부터 계산 가능하며, [[prior-knowledge|선행 지식]]을 통제한 뒤에도 학기를 넘어 줄어든 [[learning-gains|학습 향상]]과 일관되게 연관되어 있습니다. 이것은 복잡한 기계 학습 '시스템 게임' 탐지기와 달리, 그것들을 [[learning-analytics|학습 분석]] [[visualization|대시보드]]와 실시간 개입에 실천적으로 만듭니다.([[lak2026-hint-button-unproductive-use|An, 2026]])
 
+도움 요청의 경로는 강좌 바깥에서도 열릴 수 있습니다. [[lambert-genai-mental-health-support-students-2026|영국 한 대학의 학생들을 대상으로 한 설문]]에서, 학생들이 생성형 AI를 사용한 가장 흔한 이유는 정서적으로 힘들 때의 조언이었으며, [[well-being|정신 건강]]에 대한 통찰보다, 그리고 개인 심리치료사나 코치로 사용하는 것보다 앞섰습니다 — 교수자가 결코 보지 못하고 비계를 세울 수도 없는 도움 요청의 형태입니다. [[lambert-genai-mental-health-support-students-2026|Lambert 외(2026)]]는 이 패턴을 비공식적 도움 요청으로 읽으며, 웰빙이 낮은 학생과 장애를 신고한 학생에게 집중되어 있다고 봅니다. 이는 설계 질문을 돌봄 의무의 질문으로 바꿉니다. 범용 도구가 학생이 고통을 처음 가져가는 곳이라면, 인간 지원으로 가는 의뢰 경로가 그 상호작용 안에서 보여야 합니다.
+
 ## 생산적 도움 요청을 촉진하는 AI 시스템 설계
 
 ### 학생이 묻는 방식을 비계로 세우기
@@ -83,7 +89,7 @@ connected_articles: [leite-its-k12-meta-analysis-2025, taufer-human-ai-interacti
 
 도움을 제거하기보다, 연구는 그것이 전달되는 방식을 재설계할 것을 권고합니다.
 
-- **지연된 힌트 이용 가능성** — 힌트(특히 바닥 힌트)에 접근하기 전에 최소 참여 시간이나 해결 시도를 요구하는 것.([[lak2026-hint-button-unproductive-use|An, 2026]])
+- **지연된 힌트 이용 가능성** — 힌트(특히 바닥 힌트)에 접근하기 전에 최소 참여 시간이나 해결 시도를 요구하는 것.([[lak2026-hint-button-unproductive-use|An et al. (2026)]])
 
 - **비계 사다리는 위로 갈수록 덜 오릅니다.** CoMeT에서, 응답 없는 결정마다 한 칸씩 올리고 학습자가 받아들이면 한 칸 내려가던 튜터에서, 코딩된 페이딩 에피소드 515개 가운데 답이 뒤따른 것은 282개뿐이었습니다. 수용률은 첫 요청 뒤 37.0%, 세 번째 뒤 21.8%였습니다([[adaptive-scaffolding-contingency-comet-tutor-2026|Hou et al. (2026)]]). 따라서 도움을 지연시키는 것은 계속 응답하는 학습자에게 달려 있으며, 측정된 감소는 비계의 뒤쪽 칸이 여전히 막힌 소수의 학생에게만 닿는다는 것을 뜻합니다.
 
@@ -105,7 +111,7 @@ connected_articles: [leite-its-k12-meta-analysis-2025, taufer-human-ai-interacti
 
 모집단 규모의 증거는 대체 이야기를 복잡하게 합니다. 중국 네 개 지역의 PISA 2025 학생 12,191명 가운데, 학교 공부를 위한 GenAI 사용이 더 빈번할수록 학업적 도움 요청이 더 많아졌습니다(β = 0.169). 줄어들지 않았습니다([[wu-genai-scientific-literacy-china-2026|Wu et al. (2026)]]).
 
-로그는 수요를 시계와 문항 위에 놓습니다. 215명 학생의 정역학 강좌에서, 교과서의 ChatGPT 기반 조력자에 대한 프롬프트는 일요일과 월요일에, 그리고 다시 오전 1시에서 3시 사이에 정점을 찍었습니다. 면담 시간이 닫혀 있는 시간대입니다([[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski, Barry, Dosse, 2026]]). 학생들이 요청하는 것은 난이도를 추적합니다. 대학원 어셈블리어 강좌에서 프롬프트를 받은 시도는 정답일 가능성이 더 낮았고(OR = 0.35), 메타인지 프롬프트는 중간 난이도 문항에 집중되었는데, 그곳에서 프롬프트를 받은 시도는 성공 오즈가 3.79배였습니다([[huang-multi-agent-self-regulated-learning-cs-2026|Huang et al., 2026]]). 힌트 설계보다 문항 난이도가 도움이 성찰적으로 바뀌는지를 결정합니다.
+로그는 수요를 시계와 문항 위에 놓습니다. 215명 학생의 정역학 강좌에서, 교과서의 ChatGPT 기반 조력자에 대한 프롬프트는 일요일과 월요일에, 그리고 다시 오전 1시에서 3시 사이에 정점을 찍었습니다. 면담 시간이 닫혀 있는 시간대입니다([[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski, Barry, Dosse, 2026]]). 학생들이 요청하는 것은 난이도를 추적합니다. [[graduate-education|대학원]] 어셈블리어 강좌에서 프롬프트를 받은 시도는 정답일 가능성이 더 낮았고(OR = 0.35), 메타인지 프롬프트는 중간 난이도 문항에 집중되었는데, 그곳에서 프롬프트를 받은 시도는 성공 오즈가 3.79배였습니다([[huang-multi-agent-self-regulated-learning-cs-2026|Huang et al., 2026]]). 힌트 설계보다 [[item-response-theory|문항 난이도]]가 도움이 성찰적으로 바뀌는지를 결정합니다.
 
 ### LLM 매개 도움 요청은 네 단계 과정이다
 
@@ -142,4 +148,6 @@ connected_articles: [leite-its-k12-meta-analysis-2025, taufer-human-ai-interacti
 
 도움 요청은 보통 결정으로 연구됩니다. 묻기가 그 비용을 감수할 가치가 있는지에 대한 판단입니다. 필리핀의 공학 학생과 교육자 392명을 대상으로 한 2026년 PLS-SEM 연구는 [[generative-ai|생성형 AI]]가 일단 자리 잡으면 그 결정이 이미 대부분 내려져 있음을 시사합니다. **습관은 인간 도움 요청의 대체를 β = 0.711로 예측한** 반면, [[technology-acceptance-model|행동 의도]]는 β = 0.039로 예측했습니다. 통계적으로 0과 구별되지 않는 경로입니다. 그 표본의 GenAI 사용자 절반(49.6%)이 사람에게 도움을 덜 자주 요청한다고 보고했고, 막혔을 때 첫 번째 자원으로 인간을 꼽은 사람은 15.8%에 불과했습니다. 도구를 꼽은 30.4%와 대조적입니다.
 
-도움 요청을 어떻게 비계로 세울지에 대해 두 가지 함의가 따릅니다. 첫째, 태도를 겨냥하거나 묻기를 더 매력적으로 만들려는 개입은 이미 자동화된 루틴과 경쟁합니다. 믿음이 아니라 루틴을 겨냥해야 합니다. 둘째, 대체를 *줄인* 유일한 구성 개념은 [[academic-integrity|학문적 진실성]]에 대한 우려였습니다(β = −0.329). 이는 인간과의 상담을 보존하는 일이 메시지 전달보다 필수적인 대인 점검 시점 — 동료 검토, 구술 변론, 감독되는 실습 도움 — 을 통해 더 그럴듯하게 달성됨을 시사합니다.([[habit-over-intention-genai-help-seeking-engineering-2026|Pao et al., 2026]])
+도움 요청을 어떻게 비계로 세울지에 대해 두 가지 함의가 따릅니다. 첫째, 태도를 겨냥하거나 묻기를 더 매력적으로 만들려는 개입은 이미 자동화된 루틴과 경쟁합니다. 믿음이 아니라 루틴을 겨냥해야 합니다. 둘째, 대체를 *줄인* 유일한 구성 개념은 [[academic-integrity|학문적 진실성]]에 대한 우려였습니다(β = −0.329). 이는 인간과의 상담을 보존하는 일이 메시지 전달보다 필수적인 대인 점검 시점 — 동료 검토, [[oral-assessment|구술 변론]], 감독되는 실습 도움 — 을 통해 더 그럴듯하게 달성됨을 시사합니다.([[habit-over-intention-genai-help-seeking-engineering-2026|Pao et al., 2026]])
+
+그 설문은 습관을 측정하며, 인터뷰는 그것이 어떻게 형성되는지를 말해 줄 수 있습니다. [[traberg-help-becomes-habit-genai-reliance-2026|Traberg 외(2026)]]는 노르웨이 학생 15명에 걸친 하나의 고리를 서술합니다. 학업적 마찰이 도구를 매력적으로 만들고, 반복된 유용한 도움이 다음 사용 전의 숙고를 낮추며, 되풀이되는 AI 지원 실습이 혼자 일하는 느낌 자체를 바꿉니다. 경계를 긋기와 사고하는 자기를 보호하기라는 그들의 주제는 학생들이 스스로 그 고리에 저항하고 있음을 보여 주며, 이는 실천적 지렛대를 의도가 아니라 어려운 작업 중의 이용 가능성에 둡니다.

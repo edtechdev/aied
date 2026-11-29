@@ -1,7 +1,7 @@
 ---
 title: "শিক্ষাগত এআই নীতি"
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-25T12:29:21-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 foundations: [academic-integrity, educational-development]
 ethics: [equity-in-ai-education, ethics]
@@ -14,9 +14,13 @@ connected_resources: [campus-ai-framework, institutional-ai-readiness-pack, camp
 connected_concepts: [pedagogical-partnerships, regulation, governance, educational-development, equity-in-ai-education, higher-ed, k-12, academic-integrity, ethics, teacher-ai-competency, framing-ai-use-for-students, summative-assessment, chemistry-education, biology-education, stakeholders, student-support-and-success]
 connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, hashem-cheating-habitus-ai-governance-discourse-2026, gillette-partnership-ethics-genai-higher-education-2026, generative-ai-governance-education-scoping-review-2026, sessional-academics-contract-cheating-digital-misconduct-2026, tench-ai-policy-isnt-a-playbook-2026, gai-advocacy-practice-art-education-2026, nash-preservice-teachers-classroom-ai-policies-2026, human-in-the-loop-ai-scoring-national-assessment-2026, mccorkle-aligned-genai-course-policy-2025, chirikov-regulate-ai-syllabi-2026, chirikov-ai-grade-inflation-2026, crompton-governing-genai-higher-ed-delphi-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, wright-transcription-not-generation-2026, baroudi-anticipatory-governance-ai-higher-ed-2026, institutional-ai-policy-health-informatics-2026, credential-cognitive-stewardship-ai-assessment, adarkwah-genai-unesco-policy-2026, genai-policies-higher-ed-computing, institutional-change-framework-ai, ai-assessment-scale-reform, stanford-evidence-base-ai-k12-2026, ai-uk-higher-education-policy-2026, policy-deficit-ai-sel-2026, agarwal-ethical-values-norms-aied-2026, perrotta-zero-shot-governance-2026, el-salvador-ai-tutoring-selection-claim-2026, watson-rainie-ai-challenge-faculty-survey-2026, li-genai-assessment-language-equity-2026, humble-prompt-injection-ai-grading-red-team-2026, coates-governing-academic-integrity-indicators-2025, genai-use-changing-institutional-policy-physics-2026, genai-pisa-decline-countries-2026, williamson-experimental-futuring-ai-prototyping-governance-2026, pandey-davies-he-governance-administrative-ai-2026, chan-ai-policy-gap-2026, jiang-faculty-development-japan-2027, making-ai-work-for-students-ofs-2026, yarwood-assessment-policy-power-cda-2026]
 translation_of: concepts/educational-policy-ai
-source_updated: "2026-11-24T09:30:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-25"
@@ -24,6 +28,7 @@ ai_assist:
 ---
 
 *ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।*
+
 **শিক্ষাগত এআই নীতি** — শিক্ষাপ্রতিষ্ঠানে এআই ব্যবহার নিয়ন্ত্রণকারী আনুষ্ঠানিক ও [[social-norms-ai-use|অনানুষ্ঠানিক নিয়মাবলি]], জাতীয় আইন থেকে শ্রেণিকক্ষের নির্দেশিকা পর্যন্ত। নীতি গবেষণা প্রাতিষ্ঠানিক শাসন, [[curriculum-design|পাঠ্যক্রম]] নির্দেশনা এবং শিক্ষক প্রস্তুতির প্রয়োজনীয়তা জুড়ে বিস্তৃত।
 
 ## বিবেচনার প্রশ্ন
@@ -143,6 +148,9 @@ PISA 2022-2025-এর একটি দেশ-স্তরের বিশ্ল�
 একই ঘাটতির একটি চাহিদা-দিক আছে। [[gillette-partnership-ethics-genai-higher-education-2026|জিলেট প্রমুখ (2026)]] একটি সুইডিশ সামাজিক বিজ্ঞান অনুষদ থেকে চাহিদা-দিকের প্রমাণ যোগ করেন: জরিপ ও ফোকাস-গ্রুপ অংশগ্রহণকারীদের 31% অপ্রম্পটিতভাবে নৈতিকতা উত্থাপন করেন, বেশিরভাগ আরও প্রাতিষ্ঠানিক নির্দেশিকা চেয়েছিলেন, এবং জেনএআই-এর পরিবেশগত পরিণতি নীতি নথি থেকে সম্পূর্ণ অনুপস্থিত ছিল।
 
 অর্থায়নকারীরা নিজেদের একটি নীতি স্তর গঠন করে: এআই নির্দেশিকাসহ 46টি সংস্থার মধ্যে 12টি নির্দিষ্টভাবে অর্থায়নে নিয়ম সংযুক্ত করেছিল, এবং সেই অর্থায়ন উপকরণগুলির একটিও তাদের সাধারণ নীতিতে উল্লিখিত শাসন বিধান বহন করেনি ([[chan-ai-policy-gap-2026|চ্যান, 2026]])।
+
+- **জাতীয় কৌশলগুলো প্রক্রিয়ায় অঙ্গীকার করে, লালনে নয়।** [[navarro-rubio-national-ai-strategies-critical-literacy-2026|Navarro-Rubio ও Rumayor (2026)]] 43টি জাতীয় এআই কৌশল কোড করেন এবং দেখেন প্রতিফলনশীলতা তার সম্ভাব্য সর্বোচ্চের 25.2%-এ, যেখানে লালন 9.6%-এ, এবং 95% নথিতে সৃজনশীলতা 3-এর মধ্যে 1 বা তার নিচে স্কোর করে।
+- একই সমীক্ষায়, গ্রহণ-চালকদের মধ্যে জাতীয় নীতি-প্রণোদনা 9%-এ সবার শেষে, অভ্যন্তরীণ চ্যাম্পিয়ন (71%), কর্মী-প্রশিক্ষণ (66%) ও ব্যবস্থাপনা-অঙ্গীকারের (52%) পরে ([[unesco-ai-higher-education-latin-america-caribbean-2026|Unesco, 2026]])।
 
 ## অনুশীলনের জন্য তাৎপর্য
 

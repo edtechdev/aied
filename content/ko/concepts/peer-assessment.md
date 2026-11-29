@@ -1,7 +1,7 @@
 ---
 title: 동료 평가
 created: "2026-08-13T17:54:24-04:00"
-updated: "2026-11-07T23:52:37-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, group-work-ai]
 pedagogy: [collaborative-learning, metacognition, self-regulated-learning]
@@ -10,10 +10,14 @@ confidence: high
 discipline: [writing education]
 audience: [learners, instructors]
 translation_of: concepts/peer-assessment
-source_updated: "2026-11-04T17:45:00-05:00"
+source_updated: "2026-11-29T13:40:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -29,7 +33,7 @@ connected_articles: [ai-peer-feedback-l2-writing-engagement-2026, usher-faraon-w
 ## 생각해 볼 질문들
 
 - 여러분의 작업이 동료에게 평가받았거나, 여러분이 동료의 작업을 평가했던 때를 떠올려 보십시오. 피드백을 주는 것과 받는 것 가운데 어디에서 더 많이 배웠으며, 왜 그랬을까요?
-- 왜 학생의 피드백이 AI 피드백보다 맥락을 더 잘 파악하고 정서적으로 더 지지적일 수 있는 반면, AI 피드백은 더 일관적이고 루브릭에 기반할 수 있을까요? 둘은 어떻게 서로를 보완할 수 있을까요?
+- 왜 학생의 피드백이 AI 피드백보다 맥락을 더 잘 파악하고 정서적으로 더 지지적일 수 있는 반면, AI 피드백은 더 일관적이고 [[rubrics|루브릭]]에 기반할 수 있을까요? 둘은 어떻게 서로를 보완할 수 있을까요?
 - 동료는 강한 작업에 낮은 점수를 주는 경향이 있고, AI는 약한 작업에 후한 점수를 주는 경향이 있습니다. 어느 쪽도 전 품질 범위에서 믿을 만하게 정확하지 않다면, 각 출처의 채점은 무엇에 사용되어야 할까요?
 - 동료 평가는 [[scaffolding|스캐폴딩]]과 명확한 기준에 크게 의존하며, 우정 편향과 사회적 [[anxiety-and-stress|불안]]은 훈련받지 않은 동료 검토를 없는 것보다 못하게 만들 수 있습니다. 여러분의 맥락에서 적절한 훈련은 실제로 어떤 모습일까요?
 - AI가 구성과 구조에 관한 논평을 초안으로 작성할 수 있다면, 그것은 동료 평가를 불필요하게 만드는 걸까요? 아니면 동료가 자신들만이 줄 수 있는 구체적이고 독자를 의식한 피드백을 주도록 여유를 주는 걸까요?
@@ -69,6 +73,8 @@ connected_articles: [ai-peer-feedback-l2-writing-engagement-2026, usher-faraon-w
 같은 2024년 구현에는 학생들이 피드백을 어떻게 평정했는지가 아니라 도구를 어떻게 서술했는지에 대해 성찰을 읽는 두 번째 글이 있습니다. [[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman 등(2026)]]은 13개 분반과 10개 강좌의 수정 성찰을 코딩하여, 프롬프트가 제안한 의인화 역할을 채택한 학생이 약 절반뿐임을 발견했습니다. 튜터(28.6%)와 협력자(23.1%)입니다. 나머지는 도구나 자원(9.9%), 친구나 동료(7.7%), 로봇이나 컴퓨터(7.7%), 또는 자신들만의 도식을 택했습니다. 저자들은 그 배치 자체를 요점으로 읽습니다. 학생들은 챗봇을, 학생과 동료와 교수자가 중심인 글쓰기 생태계의 주변에 두었습니다.
 
 그 패턴은 전문 글쓰기로 일반화됩니다. [[gift-ai-pairr-business-writing-2025|MacArthur et al. (2025)]]는 상급 경영 글쓰기 강좌에 PAIRR을 적용했습니다. 다섯 개의 주요 과제가 각각 초안, 독자 분석, 2–3명의 동료 검토, 수정을 요구했습니다(등록 학생 46명 가운데 34명이 참여; 69%가 다중 언어 사용자). 학생들은 AI 피드백을 높이 평가했으나 때로 지나치게 일반적이라고 느꼈고, 동료의 맥락적 지식을 높이 평가했습니다. "제 동료들이 고용주의 관점에서 보았어요… ChatGPT는 그만큼 하지 못했어요." 더 큰 PAIRR 연구의 코딩된 성찰 가운데 4분의 1이 AI 피드백에 대한 회의를 표현하거나 부정확성을 지적했으며, 저자들은 이를 AI 리터러시의 발달로 읽습니다. 이 연구는 기술적이며 특정 강좌에 국한됩니다.
+
+제약이 된 것은 품질이 아니라 채택이었습니다. 학습자 소싱(learnersourcing) 플랫폼의 인라인 어시스턴트는 학생 433명을 대상으로 자체 품질 기준 대부분을 충족하는 피드백을 산출했지만, 학생들은 7670건 가운데 9%만 수정했으며, 완료 여부로 채점되는 피드백은 그것에 따라 행동할 이유를 주지 않았습니다([[pozdniakov-ai-peer-feedback-minimal-adoption-2026|Pozdniakov et al., 2026]]).
 
 ## 동료 피드백과 집단 평가 안에서의 스캐폴딩으로서의 생성형 AI
 

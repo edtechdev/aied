@@ -1,7 +1,7 @@
 ---
 title: Valutazione orale
 created: "2026-10-14T21:57:00-04:00"
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-11-29T13:19:19-05:00"
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale]
 type: concept
 foundations: [academic-integrity, critical-thinking]
@@ -14,6 +14,10 @@ level: [higher ed]
 confidence: medium
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: drafting
     date: "2026-09-23"
@@ -31,7 +35,7 @@ ai_assist:
     date: "2026-11-22"
     agent: hermes-agent
 translation_of: concepts/oral-assessment
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 connected_concepts: [pedagogical-patterns, assessment, authentic-assessment, assessment-validity, academic-integrity, automated-assessment, ai-detection, speech-and-voice-technologies, multimodal, anxiety-and-stress, feedback, higher-ed]
 connected_articles: [ai-second-language-listening-speaking-assessment-2025, corbin-ai-glasses-wearable-ai-assessment-2026, fenton-oral-exams-ai-authentic-assessment-2025, asynchronous-oral-assessment-2026, ai-supported-oral-assessment-tvet-2026, aivaluate-anxiety-assessment-2026, code-review-genai-cs1, multimodal-embodied-cognition-oral-explanations-2026, socratic-tests-conversational-assessment, tool-invariant-framework-agentic-ai, ai-standardized-patient-scaffolding-medical-2026, pgr-students-genai-uses-qualitative-2026, computing-assessment-genai-workshop-report-2026, assessment-feedback-trilemma-model-2026, onodipe-enhance-not-replace-ai-classroom-2026, deng-certification-consultation-university-teaching-2026, webb-davies-voice-first-written-assessment-2026, challen-conversational-assessment-chat-exams-2026]
@@ -75,11 +79,15 @@ I formati nel corpus abbracciano un'ampia gamma di automazione e sincronicità, 
 
 **L'IA come impalcatura logistica per orali dal vivo monitorati dall'umano.** Una terza disposizione mantiene l'insegnante in veste di esaminatore e usa l'IA per rendere fattibile la prova in coppie. Nei [[onodipe-enhance-not-replace-ai-classroom-2026|corsi di statistica aziendale di Onodipe et al. (2025)]], i colloqui Zoom dal vivo uno-a-uno non potevano raggiungere ogni studente entro il limite di tempo, quindi gli studenti hanno lavorato in coppie nelle stanze di breakout con un prompt strutturato di ChatGPT coprente i tipi di domande che l'esame avrebbe posto, mentre l'insegnante ruotava tra le stanze per sondare il ragionamento. L'articolo riporta la logistica e la riduzione del carico del docente ma nessun confronto di esiti, quindi è un progetto da testare anziché una prova che la prova mediata dall'IA preservi ciò che un orale certifica. Il suo interesse è che mira al vincolo di pianificazione e ore di contatto nominato da Fenton senza automatizzare né l'erogazione né il punteggio.
 
+Un formato di esercitazione rientra in questo inventario: in AIView, 31 studenti di informatica hanno affrontato una sessione di colloquio tecnico di 30 minuti con un esaminatore multi-agente che pronunciava le proprie domande e trascriveva le loro risposte, per poi valutare il tentativo su una rubrica. Tra i 14 con esperienza pregressa di colloqui, l'ansia durante l'esercitazione era inferiore all'ansia che ricordavano dei colloqui precedenti (M = 2,26 vs M = 4,10, d = 1,98) mentre lo sforzo mentale restava a 2,90, quindi il formato ha rimosso la minaccia anziché il lavoro ([[fernando-multi-agent-scaffolding-articulation-gap-2026|Fernando, 2026]]).
+
 **L'evidenza orale come difesa anziché esame.** [[tool-invariant-framework-agentic-ai|Un framework di valutazione invariante rispetto agli strumenti]] abbina quiz in classe senza IA a difese orali di dieci minuti di lavori assistiti dall'IA e privati dei commenti, valutate su comprensione del codice, comprensione del metodo, terminologia, interpretazione e verifica, con la verifica richiesta per il superamento a prescindere dal totale. Il progetto è argomentato anziché validato; l'aritmetica dello stesso articolo per quindici studenti è di due ore e mezza di contatto per elaborato e circa ventotto ore di contatto per semestre su undici elaborati difesi.
 
 **Sondaggio campionario, non copertura completa.** Deng (2026) propone di esaminare un estratto casuale del lavoro consegnato dallo studente faccia a faccia, sotto quattro condizioni di credibilità: più di un sondatore, sessioni registrate e verificabili, un percorso di ricorso e un consulente che non è il certificatore ([[deng-certification-consultation-university-teaching-2026|Deng, 2026]]). Il progetto è argomentato anziché testato, ma affronta il muro delle ore di contatto campionando piuttosto che esaminando tutto.
 
 Il formato di interazione decide che cosa può certificare un compito di parlato mediato dall'IA. I compiti dialogici del Duolingo English Test, 713 nel pilota, richiedevano la selezione di una risposta anziché un parlato reattivo, il che, secondo i revisori, disallinea le richieste cognitive del compito dal costrutto che il test dichiara di misurare ([[ai-second-language-listening-speaking-assessment-2025|Goh e Aryadoust (2025)]]).
+
+Il costo di preparazione che rende rari i viva voce non è fisso. Uno studio di design science ha generato dieci domande per studente a partire dall'elaborato dello studente stesso, sequenziate per livello di Bloom e riviste dal docente prima della somministrazione, su una base di 83 record e un pilota di 15 studenti ([[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam et al., 2026]]). Ciò che il pilota mostra è la fattibilità: le domande sono state modificate dal docente prima dell'uso e lo studio non riporta alcuna valutazione indipendente della loro qualità, quindi il costo di stesura scende mentre la qualità della valutazione resta non verificata.
 
 ## Ansia, bias, e chi svantaggia il formato
 

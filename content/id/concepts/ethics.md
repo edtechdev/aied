@@ -7,12 +7,16 @@ foundations: [academic-integrity, ai-literacy]
 ethics: [bias-mitigation, equity-in-ai-education, privacy, pedagogical-safety]
 confidence: high
 institutions: [governance, regulation]
-updated: "2026-11-24T17:30:28-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/ethics"
-source_updated: "2026-11-24T08:38:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -45,6 +49,7 @@ Etika adalah tulang punggung normatif AI dalam pendidikan: setiap alat AI, kebij
 [[gillette-partnership-ethics-genai-higher-education-2026|Gillette dkk. (2026)]] berargumen dari data survei dan kelompok fokus Swedia bahwa institusi sebaiknya memutuskan pertanyaan AI generatif melalui etika kemitraan alih-alih kerangka kecurangan, dengan bersandar pada saling ketergantungan timbal balik Carolyn Merchant, penghormatan terhadap keragaman, inklusivitas, akuntabilitas, dan komitmen pada [[sustainability|keberlanjutan]] jangka panjang: 31% peserta mengangkat etika tanpa diminta, dan sebagian besar menginginkan panduan institusional yang lebih jelas daripada yang mereka miliki.
 
 ## Dimensi etika inti
+
 - **Etika sebagai produktif, bukan hanya restriktif.** [[learning-analytics-genai-learning-design|Rienties, Divjak dan Law (2026)]] menyimpulkan bahwa kecocokan etis dan kepercayaan adalah bagian konstitutif dari kualitas pendidikan — kecocokan etis memprediksi keseimbangan teknis-artistik dalam karya kreatif, sehingga etika adalah variabel desain alih-alih tahap kepatuhan akhir.
 
 - **Keadilan dan bias:** [[bias-mitigation|mitigasi bias]] dan [[equity-in-ai-education|keadilan]] meneliti apakah sistem AI memperlakukan semua pembelajar secara adil. [[ai-scoring-language-bias-physics|Bias bahasa]] dan studi [[bias-mitigation|mitigasi bias]] mendokumentasikan ketidakadilan dunia nyata, dan [[marked-pedagogies-linguistic-bias-writing-feedback|penelitian umpan balik menulis]] menunjukkan bahwa mempersonalisasi [[ai-feedback-quality|umpan balik AI]] dengan atribut siswa dapat sendirinya menjadi vektor bias.
@@ -68,6 +73,7 @@ Penggunaan AI yang etis bukan hanya persoalan prinsip tetapi tentang bagaimana o
 - **Kerangka normatif tidak dapat saling ditukar.** Di antara 151 mahasiswa sarjana Spanyol, keadilan moral merupakan syarat perlu untuk berniat menggunakan LLM dalam persiapan ujian (d = 0.338) tetapi bukan prediktor yang cukup, sementara pertimbangan konsekuensialis (β = 0.350) dan deontologis (β = 0.329) adalah — mahasiswa menerapkan beberapa kerangka normatif ([[ethical-conditions-llm-exam-preparation-2026|Pérez-Portabella dkk. (2026)]]).
 - **Struktur multidimensi yang dibagi.** Enam tema dalam [[bilgic-sever-ethical-dimensions-ai-higher-ed-2026|Bilgiç & Sever]] — yang mencakup etika data, etika algoritma, dan etika pedagogis — membentuk rantai kausal yang saling terhubung dari prinsip dasar (transparansi, akuntabilitas, keadilan, otonomi) ke hasil perilaku, menegaskan bahwa penggunaan AI yang bertanggung jawab bergantung sama besar pada peta jalan institusional yang jelas seperti pada kesadaran individu.
 - **Kesadaran etis naik seiring tingkat pendidikan.** [[licardo-students-ethical-challenges-genai-2026|Licardo & Šindić (2026)]] mensurvei 1.299 siswa Slovenia di jenjang dasar, menengah, dan tinggi dan menemukan bahwa persepsi pentingnya tantangan etis GenAI naik secara monoton seiring tingkat. Pengetahuan AI yang dinilai sendiri dan keakraban dengannya tidak menambahkan apa pun yang terdeteksi, sehingga sumbu tingkat, bukan pengetahuan awal, yang mengorganisasi kekhawatiran etis.
+- Pertanyaan etis tumbuh seiring kepercayaan alih-alih menghalanginya, ketika kepengarangan dan akuntabilitas menjadi lebih mendesak bagi calon guru yang telah bergantung pada model tersebut. Studi itu membaca ketidaknyamanan itu sebagai pertimbangan etis yang sedang berkembang, sehingga meningkatnya ketidakpastian tentang siapa merancang apa menandai sebuah tahap dalam kemitraan alih-alih penolakan terhadap adopsi ([[chimwayange-teacher-genai-partnership-design-technology-2026|Chimwayange, 2026]]).
 
 ## Dari prinsip ke tata kelola institusional
 

@@ -1,16 +1,20 @@
 ---
 title: 項目反応理論
 created: "2026-10-10T22:38:04-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 technology: [knowledge-tracing, student-modeling]
 assessment: [assessment-validity, educational-measurement, psychometrically-aware-ai]
 confidence: medium
 translation_of: concepts/item-response-theory
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -57,7 +61,7 @@ IRT は、能力（θ）と項目パラメータ（難易度、識別力、と�
 - **難易度を予測するのではなく説明する。** [[explaining-question-difficulty-natural-language-2026|Cui et al. (2026)]] は、GSM8K(1,319問)、BBH-structured(1,396問)、WinoGrande(1,267問)に対するLLMの応答記録に1PL Raschモデルを当てはめた。モデル数はGSM8KとWinoGrandeが5,000、BBH-structuredが3,811である。次にLLMにプロンプトを与え、ある項目が別の項目より難しいのはなぜかという自然言語の仮説を提案させ、ホールドアウトした問題に対するL1正則化回帰によってそれらを選択する。未知の問題に対して単独で用いた場合、選択された仮説はGSM8KでR² = 0.373、BBH-structuredで0.580、WinoGrandeで0.090に達し、GSM8KとWinoGrandeでは比較された手法の中で最良、BBH-structuredでは2番目であった(BBH-structuredではファインチューニングしたRoBERTa-baseが0.646に達する)。追加の特徴量として用いると、GSM8KのRoBERTa-baseに+0.11(0.362から0.468)、2つの凍結された埋め込みモデルに+0.19と+0.18を上乗せする。因果プローブでは、各データセットのテスト問題50問を、ある仮説に沿う方向または逆らう方向に編集する。難易度を上げる編集はGSM8KとBBH-structuredで平均正答率をそれぞれ15.27および23.88パーセントポイント低下させ、難易度を下げる編集は32.18および28.52パーセントポイント上昇させる。ここでの難易度は人間の受験者ではなくモデルの応答から推定されているため、これはLLM評価と心理測定学の成果である。
 
 - **回答者のシミュレーションは、刺激の回帰では回復できないものを回復できる：** 能力水準ごとの学生の選択肢選択確率を再現するファインチューニング済み[[multimodal|マルチモーダル]]LLMは、ホールドアウトされた難易度を r = 0.85 で近似し、MathBERT (0.68) および MetaMath (0.75) の回帰ベースラインを上回り、推測パラメータ c を 0.48 で回復した一方、識別力 a は弱いままだった (0.31) ([[multimodal-item-parameter-estimation-2026|Ormerod & Kim, 2026]])。
-- **IRTパラメータの導入前スクリーニングとしての項目作成上の欠陥：** [[item-writing-flaws-irt-difficulty-2026|Schmucker and Moore (2026)]] は、Item-Writing Flaw (IWF) ルーブリック — 学生データを必要としない領域汎用的なテキスト評価 — が、実証的に推定されたIRTの難易度と識別力を予測するかどうかを検証している。[[stem-education|STEM]]（物理科学、[[math-education|数学]]、生命/地球科学）の**7,126問の多肢選択問題**を対象に、LLM支援による自動コーディングを用いて、IWFルーブリックが実証的IRTパラメータに対する予測的妥当性を持つことを示し、資源集約的なパイロットテストを補完し、あるいは部分的に代替するスケーラブルな導入前スクリーニングを提供した。
+- **IRTパラメータの導入前スクリーニングとしての項目作成上の欠陥：** [[item-writing-flaws-irt-difficulty-2026|Schmucker and Moore (2026)]] は、Item-Writing Flaw (IWF) [[rubrics|ルーブリック]] — 学生データを必要としない領域汎用的なテキスト評価 — が、実証的に推定されたIRTの難易度と識別力を予測するかどうかを検証している。[[stem-education|STEM]]（物理科学、[[math-education|数学]]、生命/地球科学）の**7,126問の多肢選択問題**を対象に、LLM支援による自動コーディングを用いて、IWFルーブリックが実証的IRTパラメータに対する予測的妥当性を持つことを示し、資源集約的なパイロットテストを補完し、あるいは部分的に代替するスケーラブルな導入前スクリーニングを提供した。
 - **選択的なAI採点のためのIRTに基づくリスクフィルタリング：** [[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros & Kortemeyer]] は、AIが採点した手書き化学のデータに2パラメータロジスティックIRTモデルを当てはめ、AIの判定を受け入れる「リスク」を、AIの正規化スコアとIRTが期待する加点確率との絶対偏差として定義する (Risk = |s−p|)。このベイズ的期待値に対する許容範囲内にある項目のみを受け入れることで、「意外な」AIスコアを[[human-in-the-loop-ai|人間によるレビュー]]に振り分け、IRTを単なるスコア集計ツールから、[[automated-assessment|自動評価]]における運用上の受理/保留メカニズムへと変える — この手法は、より単純な部分点の閾値と同程度に人間採点との一致を達成しつつ人間の作業負荷を軽減したが、その論理は非技術的な読者には分かりにくい。
 - **診断モデル内部のキャリブレーション層としてのIRT：** PLCDは、演習レベルの応答の上にIRTに着想を得た推測・スリップ（guessing-and-slipping）ヘッドを追加し、正答率ではなく確率の質を改善する — XES3G5Mでは期待キャリブレーション誤差が0.071から0.037に低下した — ことにより、IRTを単なる採点モデルではなく、応答ノイズに対する内部補正として位置づける ([[process-grounded-language-cognitive-diagnosis-2026|Liu et al. (2026)]])。
 

@@ -1,7 +1,7 @@
 ---
 title: 学術的インテグリティ
 created: "2026-10-10T21:52:23-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 connected_faqs: [writing-instruction-ai-best-practices, should-we-use-ai-detectors, redesign-assessment-ai-era, reduce-ai-cheating, addressing-common-misconceptions-ai-education, course-ai-policy, verify-ai-output, group-work-ai, asynchronous-online-courses-ai]
 type: concept
 foundations: [ai-literacy]
@@ -11,10 +11,14 @@ confidence: high
 institutions: [educational-policy-ai, regulation]
 connected_resources: [code-viva, fpds-apps-and-resources, institutional-ai-readiness-pack, process-feedback, student-guide-to-ai, ai-infused-assignment-playbook, designing-university-assessment-ai-2027]
 translation_of: concepts/academic-integrity
-source_updated: "2026-11-24T18:30:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -155,6 +159,8 @@ Benau (2026)は同じ境界に反対の方向から到達します。学術的�
 学生にペンを渡すことは、境界を押しつけるよりも厳しい境界を生みます。[[rodak-hire-ai-future-focused-literacy-2026|Rodak (2026)]]は、必修の学部のビジネスライティングのコースの3つのクラスの学生72人に、コースのAI方策を共同で書き、次に名前のあるアシスタントのための作業範囲を書かせました。すべての一覧が、開示しないコピー・アンド・ペースト、アシスタントに課題を完成させること、AIが捏造した出典を排除した一方、81%が練習問題と校正のためにアシスタントを雇いました。線は遵守ではなく著作として読まれ、「AIを使ってもよいか」を「これは仕事の内側か」に変えるのです。
 
 インテグリティの枠組みには、行動上の収益もあります。[[habit-over-intention-genai-help-seeking-engineering-2026|Pao et al., 2026]]は、学術的インテグリティへの懸念が、フィリピンの工学系学生が生成的AIによって人間に助けを求めることの置き換わりを減らした唯一の構成概念であり、教育的なインテグリティの枠組みは、禁止が手つかずのまま残す人間的な支援を保つことを見出しました。
+
+この転換は教育者の時間を要します。学部のICT科目を、毎週の短いオンライン小テスト、草稿の提出、第11週の口頭発表を軸に組み直したところ、教育者の業務量は相当に増えました。著者らはその増加を付随的なものではなく意図したものとして扱い、それによって和らいだ圧力をAI疲労と名づけ、その疲労を、道具そのものの症状ではなく、高リスクで成果志向の評価設計の症状として読みます（[[galea-ai-fatigue-compassionate-practice-2026|Galea, 2026]]）。
 
 ## つながり
 

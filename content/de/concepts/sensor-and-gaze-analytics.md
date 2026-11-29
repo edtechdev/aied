@@ -1,7 +1,7 @@
 ---
 title: Sensoren und Blickanalyse
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [student-engagement, self-regulated-learning, embodied-learning]
@@ -13,9 +13,13 @@ level: [higher ed, k 12]
 confidence: medium
 contributors: [editor]
 translation_of: concepts/sensor-and-gaze-analytics
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -51,7 +55,7 @@ Ein [[meta-analysis-systematic-review|systematisches Review]] von 23 Studien, di
 
 **Elektroenzephalografie.** EEG zeichnet Spannungsschwankungen über die Kopfhaut mit hoher zeitlicher Auflösung auf. Es ist das einzige Signal dieser Familie, das kortikale Aktivität direkt erreicht, weshalb es Assessment-Forschung anzieht. Praktische Bildungssysteme verwenden Trockenelektroden und wenige Kanäle: E3Sense nahm vier trockene EEG-Kanäle mit 125 Hz ab und analysierte zwei frontale ([[e3sense-multimodal-learner-engagement-sensing-2026|Anupkrishnan et al., 2026]]). Forschungssysteme wählen den entgegengesetzten Weg: Kosmyna et al. (2025) nutzten 32-Kanal-EEG, um Studierende zu vergleichen, die mit einem [[llm|LLM]], einer Suchmaschine oder ohne Werkzeug schrieben, und fanden die schwächste neuronale Konnektivität in der LLM-Gruppe ([[your-brain-on-chatgpt-cognitive-debt-essay-writing|Kosmyna et al., 2025]]). Diese Studie ist zugleich die klarste Warnung vor Ein-Kanal-Evidenz, da ihre zentrale Behauptung auf einer optionalen Crossover-Sitzung beruht, an der nur 18 von 54 Teilnehmenden teilnahmen.
 
-**fNIRS-Hyperscanning.** Zwei Lernende gleichzeitig aufzuzeichnen misst Interbrain-Synchronie, nicht ein einzelnes Gehirn: [[ai-exemplar-attribution-creativity-education-2026|Xiaoyong et al. (2026)]] fanden, dass einem Menschen zugeschriebene Beispiele die prämotorische Synchronie und die Einzigartigkeit der Ideen steigerten, die AI-Zuschreibung sie senkte und keiner der Verhaltensgewinne den Wegfall überdauerte.
+**fNIRS-Hyperscanning.** Zwei Lernende gleichzeitig aufzuzeichnen misst Interbrain-Synchronie, nicht ein einzelnes Gehirn: [[ai-exemplar-attribution-creativity-education-2026|Xiaoyong et al. (2026)]] fanden, dass einem Menschen zugeschriebene [[rubrics|Beispiele]] die prämotorische Synchronie und die Einzigartigkeit der Ideen steigerten, die AI-Zuschreibung sie senkte und keiner der Verhaltensgewinne den Wegfall überdauerte.
 
 **Elektrodermale Aktivität.** EDA misst die Leitfähigkeit der Schweißdrüsen, einen Index sympathischer Erregung. Sie reagiert auf Stress, Anstrengung und emotionale Intensität und kann nicht zwischen ihnen unterscheiden. Dasselbe Konstrukt erscheint in Armbändern und in Stirnelektroden, die durch einen Eye-Tracker-Rahmen wenige Zentimeter auseinander fixiert sind ([[e3sense-multimodal-learner-engagement-sensing-2026|Anupkrishnan et al., 2026]]).
 

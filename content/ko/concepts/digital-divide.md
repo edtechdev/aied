@@ -1,17 +1,21 @@
 ---
 title: 디지털 격차
 created: "2026-08-13T18:07:54-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13]
 type: concept
 foundations: [ai-education, ai-literacy]
 ethics: [accessibility, equity-in-ai-education]
 confidence: high
 translation_of: concepts/digital-divide
-source_updated: "2026-11-21T10:00:49-05:00"
+source_updated: "2026-11-25T21:00:12-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -56,6 +60,8 @@ connected_resources: [public-ai-libraries]
 
 - **사용을 분해하되, 접근만이 아니라.** [[raut-ai-rural-education-india-2026|Raut의 통합적 고찰]]은 인도 농촌 14–16세 청소년 가운데 남학생의 85.5%와 여학생의 79.4%가 스마트폰을 사용할 수 있다고 답했다는 것을 보고하며, 가정 내 가용성이 실질적 사용에서의 성별 간극을 과소평가한다는 점을 시사합니다.
 
+- **자원 수준은 어떤 AI가 교실에 도달하는지를 규정합니다.** 의학교육에서의 AI에 관한 범위 검토는 저소득 환경이 과제와 시험 준비에 Snapchat AI 같은 접근 가능한 대화형 도구를 보고한 반면, 자원이 더 많은 환경은 산전 선별 도구, 가상 사례 교수 플랫폼, 임상 지원 시스템을 포함한 특수 시스템을 배포했음을 발견했습니다([[ma-ai-medical-education-lmic-2026|Ma et al. (2026)]]). 인프라 가용성, 네트워크 접근, 데이터 프라이버시, 언어 적응을 비롯해 보고된 장벽들은 모델 역량만이 아니라 격차의 제1수준과 제2수준에 놓여 있으며, 이는 이것을 기술적 문제만큼이나 [[equity-in-ai-education|형평성]] 문제로 만듭니다.
+
 ## AI는 격차를 심화하고(때로는 좁힐 수 있습니다)
 
 AI는 기술이 지니는 형평성 함의에 새로운 층위를 더합니다. 알고리즘 편향은 소수 공동체 출신 학습자에게 불균형적으로 영향을 미칠 수 있고, 편향과 위험을 이해하고 비판적으로 평가하며 완화하는 능력인 [[ai-literacy|AI 리터러시]]는 AI가 간극을 넓힐지 좁힐지를 좌우하는 핵심 요인입니다. [[research-methods-aied|연구]]에 따르면 AI 리터러시가 높은 교육자는 편향된 결과를 찾아내고 완화하는 데 더 효과적입니다. AI 시대의 디지털 격차는 따라서 단순한 기술 제공의 문제가 아니라 정의와 참여의 문제입니다. 즉, 누가 AI에 접근할 수 있는가, 누가 그것을 비판적으로 사용할 수 있는가, 누가 혜택을 받는가의 문제입니다.
@@ -80,6 +86,8 @@ AI는 기술이 지니는 형평성 함의에 새로운 층위를 더합니다. 
 - **가상 제공은 장비비를 자동으로 벗어나지 못합니다.** STEM 고등교육의 디지털 트윈 연구 11편에 대한 [[meta-analysis-systematic-review|체계적 문헌고찰]]은 네 연구에서 기능성 워크스테이션 노드 하나당 하드웨어 비용이 \$2000-\$15,000에 이르고, 다섯 연구에서 물리적 실체가 동시 사용 인원을 1~3명으로 제한했으며, 포함된 연구 중 투자 대비 수익 분석을 제시한 곳은 없었다고 밝혔습니다([[caee-digital-twins-stem-education-systematic-review-2026|Pelayo-Gonzalez et al. (2026)]]). 이 고찰은 그 진입 비용을 3만 달러에서 15만 달러가 넘는 물리적 특성 분석 장비와 [[benchmark|벤치마크로 견줍니다]].
 - **이 격차는 인터넷의 격차보다 얕을 수 있습니다.** 각국의 2025년 생성형 AI 사용을 전체 사용 수준이 비슷한 인터넷 연도와 맞춘 결과, 대응이 가능했던 16개국 중 13개국에서 교육 격차가 더 작았습니다(35개국 중)([[watanabe-genai-education-gap-europe-2026|Watanabe (2026)]]).
 - **접근 안에도 역량 계층이 있습니다.** 월 20달러의 구독료를 스스로 지불하는 강사들은 유료 기관 계정을 쓰는 동료들보다 더 많은 오류와 제한된 기능을 보고했습니다. 도구에 도달할 수 있는지가 아니라 도구가 무엇을 할 수 있는지에 있는 격차입니다([[negash-genai-lecturers-somaliland-2026|Negash (2026)]]).
+
+[[kreutz-media-repertoires-2026|Kreutz (2026)]]는 제3수준을 미디어 레퍼토리 구조의 속성으로 재구성합니다: AI 격차는 생성형 AI가 교과서, 전문 출처, 검증을 위한 사회적 지원과 결합되는 학습 관련 미디어 레퍼토리를 구축할 기회의 불평등이며, 접근이나 역량만의 문제가 아닙니다.
 
 ## 관련 개념들과의 연결
 

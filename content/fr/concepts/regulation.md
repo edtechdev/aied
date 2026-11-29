@@ -1,7 +1,7 @@
 ---
 title: Réglementation de l'IA dans l'éducation
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-15T11:59:25-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [academic-integrity]
 ethics: [equity-in-ai-education, ethics, privacy, pedagogical-safety]
@@ -10,10 +10,14 @@ level: [higher ed]
 confidence: high
 institutions: [educational-policy-ai, governance]
 translation_of: concepts/regulation
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -45,12 +49,13 @@ La réglementation est la couche juridique et politique de la [[governance|gouve
 
 ## Paysage réglementaire
 
-- **Politique gouvernementale :** les recherches sur l'[[educational-policy-ai|évaluation de la politique éducative de l'IA]] examinent les politiques nationales et régionales d'[[ai-education|éducation à l'IA]]. et la politique d'[[ai-lifelong-learning-policy|apprentissage tout au long de la vie]] traitent des lacunes réglementaires, tandis que la [[ai-uk-higher-education-policy-2026|politique britannique pour l'IA dans l'enseignement supérieur]] et l'[[oecd-digital-education-outlook-2026|OCDE Digital Education Outlook]] situent les approches nationales dans une perspective comparative et internationale.
+- **Politique gouvernementale :** les recherches sur l'[[educational-policy-ai|évaluation de la politique éducative de l'IA]] examinent les politiques nationales et régionales d'[[ai-education|éducation à l'IA]], et la politique d'[[ai-lifelong-learning-policy|apprentissage tout au long de la vie]] traite des lacunes réglementaires, tandis que la [[ai-uk-higher-education-policy-2026|politique britannique pour l'IA dans l'enseignement supérieur]] et l'[[oecd-digital-education-outlook-2026|OCDE Digital Education Outlook]] situent les approches nationales dans une perspective comparative et internationale.
 - **Gouvernance institutionnelle :** les [[governance|cadres de gouvernance de l'IA]] et l'[[genai-policies-higher-ed-computing|analyse des politiques institutionnelles]] documentent la manière dont les universités élaborent leurs règles internes sur l'IA, tandis que les [[genai-declaration-frameworks-higher-education|cadres de déclaration d'usage de l'IA]] et la [[genai-assessment-governance|gouvernance de l'évaluation]] régulent l'usage de l'IA dans les travaux évalués. [[qian-governing-genai-higher-ed-policy-2026|Qian (2026)]] constate que les règles internes du secteur sont surtout des recommandations plutôt qu'une politique contraignante — 44 des 50 universités innovantes américaines ont publié des lignes directrices, des principes ou des centres de ressources, tandis que 6 seulement ont présenté leur page principale comme une « policy » — les règles de syllabus fixées par les enseignants accomplissant le travail réglementaire opératoire dans les cours pris individuellement. L'enquête de [[watson-rainie-ai-challenge-faculty-survey-2026|Watson et Rainie (2026)]] auprès de 1 057 membres du corps professoral américain mesure à quel point les règles effectives se situent en dessous de la couche institutionnelle : 87% des répondants ont rédigé leurs propres politiques au niveau des devoirs, tandis que 48% seulement ont rendu compte de lignes directrices institutionnelles écrites et 35% de lignes directrices départementales, face à une réponse structurelle qui est mince au sommet — un groupe de travail ou de supervision dans 55% des cas, mais la littératie en IA adoptée comme résultat de la formation générale dans 13% des cas seulement.
 - **Réglementation de la sécurité :** la [[pedagogical-safety|sécurité pédagogique]], la [[child-safety-genai|sécurité des enfants]] et les [[eduzone-llm-safety-k12|cadres de sécurité pour le primaire et le secondaire]] constituent une réglementation de fait par les exigences de sécurité. [[humble-prompt-injection-ai-grading-red-team-2026|Humble (2026)]] montre pourquoi l'outillage d'évaluation appartient aussi à cette catégorie : dans un test red team, deux des cinq injections indirectes de prompts cachées dans un fichier de devoir ont élevé une note d'échec sans aucun avertissement au correcteur — des taux de réussite rapportés de 100% et 94% — et les demandes au niveau du secteur formulées dans l'article sont une politique claire sur l'IA, du [[educational-development|développement professionnel]], et des évaluations standardisées et indépendantes du domaine de la résilience aux injections de prompts, afin que la surface d'attaque soit mesurée plutôt que supposée.
 - **L'éthique comme réglementation :** les cadres d'[[ethics|éthique]] remplissent de plus en plus des fonctions réglementaires — le [[ai-ethics-education-public-discourse|discours public sur l'éthique de l'IA]] façonne les attentes politiques, et la [[league-ethical-governance-student-data-2026|gouvernance éthique des données étudiantes]] montre comment des principes d'éthique se durcissent en règles contraignantes.
 - **Droit de l'égalité et obligation d'aménagements raisonnables :** des règles d'IA sur-inclusives peuvent entrer en collision avec des devoirs statutaires. [[wright-transcription-not-generation-2026|Wright (2026)]] soutient que des interdictions bannissant l'« [[generative-ai|IA générative]] » sans distinguer la génération de contenus de la conversion de format capturent les outils de transcription par l'IA et peuvent engager l'obligation d'aménagement raisonnable au titre de l'Equality Act 2010 du Royaume-Uni, de l'Americans with Disabilities Act des États-Unis et du Disability Discrimination Act 1992 d'Australie — ce qui fait de la rédaction d'une interdiction une question réglementaire, et pas seulement une question d'intégrité académique (voir [[legal-issues-and-risks|questions et risques juridiques]]). [[li-genai-assessment-language-equity-2026|Li (2026)]] étend la même collision à l'origine linguistique : des règles d'évaluation qui ne séparent pas le soutien légitime à la langue de la substitution substantielle imposent aux étudiants utilisant l'anglais comme langue additionnelle des charges de conformité biaisées par cohorte, et le cadre conçu pour y remédier est défendu par un raisonnement en termes de discrimination indirecte, auquel s'ajoute l'attente du droit administratif selon laquelle un décideur doit pouvoir énoncer la règle appliquée, les preuves sur lesquelles il s'est fondé et pourquoi l'issue était proportionnée — la norme qu'un recours en contrôle applique à une décision administrative.
 - **Conformité et responsabilité :** la [[student-regulatory-awareness-genai|conscience réglementaire des étudiants]] examine si les apprenants connaissent réellement les règles d'IA et les respectent, et les [[dot-framework-survey-2026|cadres d'adoption des technologies]] explorent la manière dont les préoccupations réglementaires et éthiques influencent les décisions d'adoption.
+- **Réglementation de l'évaluation :** Ofqual (2024) estime qu'un système d'IA agissant comme seul correcteur du travail étudiant n'est pas conforme à sa réglementation, et l'AI Act de l'UE classe les systèmes qui évaluent les résultats d'apprentissage comme à haut risque ([[kainth-classification-vs-generative-ai-grading-2026|Kainth, 2026]]). Kainth interprète ces deux textes comme posant un test de transparence — à l'épreuve des experts de la discipline, des caractéristiques pertinentes pour le construit, de la répétabilité et de données d'entraînement spécifiables — que les classificateurs par question réussissent et que les correcteurs génératifs par invite échouent.
 
 ## Le fossé de gouvernance
 

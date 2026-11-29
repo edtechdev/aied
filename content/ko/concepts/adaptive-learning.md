@@ -1,16 +1,20 @@
 ---
 title: 적응 학습
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-08T00:14:58-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 pedagogy: [scaffolding]
 technology: [cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, student-modeling]
 confidence: high
 translation_of: concepts/adaptive-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-24T09:30:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -42,6 +46,8 @@ connected_articles: [adapt-adaptive-lesson-plan-transformer, adaptive-ai-scaffol
 - **ITS 통합:** [[intelligent-tutoring|지능형 교습 시스템]]은 진단과 적응을 결합한, 전형적인 적응 [[edtech-platform|학습 플랫폼]]입니다.
 - **AutoML 기반 프로파일링과 진단:** 전통적인 교육 모델은 다원적이고 이질적인 학습 행동 데이터를 처리하는 데 어려움을 겪어, 학습자 프로파일링과 진단 모형 개발이 제한됩니다. 자동화된 [[machine-learning|기계 학습]]에 의해 구동되는 개인화된 신경 인지 구조 탐색 프레임워크는 [[multimodal|다중 양상]] 교육 데이터를 이질적 방법과 통합하여 이질적 학습자 프로파일에 맞춘 진단 모형을 생성하고, 학습 과정의 정적이 아닌 동적 분석을 뒷받침합니다.
 
+- **범위는 부수 효과가 아니라 설계 제약입니다.** [[ayasrah-adaptive-assessment-conceptual-mastery-2026|시뮬레이션 기반 설계 점검을 포함한 군집 무작위 프로토콜]]은 선수 조건으로 게이팅된 적응 순서화가 8개 개념 가운데 6.3개에 도달한 반면 고정 순서는 8.0개에 도달했음을 발견했습니다. 따라서 그 프로토콜은 교육과정 범위를 선수 조건 게이팅이 결정하게 두지 않고 명시적 하한으로 설정합니다.
+
 ## 효과성 증거
 
 이 지식 기반은 혼합된 증거를 기록합니다: 적응 시스템은 적응이 신뢰할 만한 [[student-modeling|학생 모델]]에 근거할 때 성과를 개선하지만, 잘못 보정된 적응은 학습을 해칠 수 있습니다. [[personalized-learning|개인화 연구]]는 효과적인 적응을 피상적 맞춤과 구분합니다. [[khalifeh-redefining-personalized-learning-ai-2026|체계적 검토]]는 "적응", "개인화", "개별화", "맞춤" 학습이 일관되지 않게 사용됨을 발견합니다 — 따라서 효과 크기는 적응이 어떻게 조작화되는지에 크게 의존하며, 이 분야는 통일된 프레임워크를 요구합니다.
@@ -51,6 +57,8 @@ connected_articles: [adapt-adaptive-lesson-plan-transformer, adaptive-ai-scaffol
 **적응을 이끄는 것은 기술적 능력이 아니라 교수법적 근거입니다.** 127개 지능형 교습 연구의 15년 검토는 대부분의 시스템이 명시된 교수법 원리보다 기술이 할 수 있는 것 주변에 구축되었음을 발견하고, 인간 교습의 최대 98%에 대비해 평균 ITS 향상을 약 20%로 잡습니다([[zerkouk-comprehensive-review-its-2025|Zerkouk 외(2025)]]).
 
 2년간의 학구 RCT에서 구속적 제약은 적응 메커니즘이 아니라 이용률이었습니다. 수강을 단일 단계로 줄인 것만으로 첫 세션 이용률이 약 45%에서 83%로 올랐고(설계 변경만으로), 이용률이 오르면서 의도-처리 향상도 커졌습니다([[virtual-tutoring-computer-assisted-learning-takeup-2026|Oreopoulos 외(2026)]]).
+
+- **적응성에 공을 돌리기 전에 반사실을 맞추십시오.** 중국 농촌 초등학교 105곳의 학생 8,647명을 대상으로 한 등록된 [[rct|무작위 대조 시험]]에서, AI가 구동하는 [[adaptive-learning|적응 학습]] CAL 프로그램은 내용, 하드웨어, 일정, 게임화, 피드백에서 비적응판과 짝지어졌습니다. 적응성만으로는 일반 CAL 대비 −0.037 SD를 산출했으며, 그 구간은 의미 있는 긍정적 효과를 배제했습니다([[ma-ai-cal-rct-rural-china-2026|Ma et al., 2026]]).
 
 44개 연구에 대한 PRISMA 정합 검토는 참여 문헌이 행동적 참여로 치우쳐 있고 에이전트적 참여에서 가장 얇음을 발견하며, ALEKS와 W-Pal의 종단 연구에서 도구의 새로움이 사라지자 시간이 흐르며 참여가 감소하는 신기성 효과를 보고합니다([[simon-student-engagement-adaptive-learning-2026|Simon, Zeng와 Fryer(2026)]]).
 
@@ -83,6 +91,8 @@ connected_articles: [adapt-adaptive-lesson-plan-transformer, adaptive-ai-scaffol
 - **집합 점수가 아니라 과정 서열로부터의 적응.** [[adaptive-ai-scaffold-collaborative-problem-solving-2026|Wong, Bulathwela와 Cukurova(2026)]]는 삼인조에서 65명 학생의 대화 발화 *순서*를 채굴하여 [[scaffolding|비계]] 규칙을 도출하여, 적응 학습을 집합된 행동이나 수행 척도에서 개별 과정 서열로 옮겼습니다; 최대 비계는 과제 수행 행동을 높였지만 대본화도 높였고, 이 설계는 시험되지 않았습니다.
 - **인식은 실행을 앞섭니다.** 교육자 90명 가운데 74명(82.2%)은 적응이 필요한 학습자를 식별했지만, 적응 조치를 실제로 실행한 것은 50명(55.6%)뿐이었습니다. 구속적 장애물은 기술이 아니라 학습자에 관한 정보였으며, 기술을 지목한 것은 12%였습니다([[hilali-adaptive-learning-challenges-2026|Hilali and Chergui (2026)]]).
 - **통제는 처치의 일부입니다.** 무엇이 적응되는가만큼이나 누가 적응을 통제하는가가 중요합니다. 83개 연구에 걸쳐, 지식에서 시스템 통제는 g = 1.05(95% CI [.65, 1.45]), 교사 통제는 g = .86 [.46, 1.26]을 산출한 반면, 학습자 통제는 g = .31 [−.44, 1.05]에 그쳤습니다([[gao-adaptive-support-collaborative-learning-meta-2026|Gao et al., 2026]]).
+
+- **폐루프 메모리가 교습을 연습과 결합합니다.** [[zhao-deeptutor-agentic-personalized-tutoring-2026|DeepTutor]]는 학생이 어떻게 틀리는지에 대한 3단계 추적 숲을 저장하여, 교습 중 드러난 약점이 다음에 생성되는 문항을 형성하게 하며, 개인화 지표에서 +10.8%, 일반 에이전트 추론에서 +29.4%를 기록했습니다.
 
 ## 이것이 실천에 의미하는 바
 

@@ -12,12 +12,16 @@ confidence: high
 connected_resources: [unesco-2026-integrating-ai-in-tvet-guide]
 connected_concepts: [professional-training, adult-learning, higher-ed, career-development-and-readiness, simulation, authentic-assessment, intelligent-tutoring, human-in-the-loop-ai, cognitive-offloading, self-efficacy]
 connected_articles: [wang-legacy-curriculum-ai-cte-renewal-2026, ai-vocational-education-training-review, ai-ive-pbl-vocational-design-creativity-2026, ai-supported-oral-assessment-tvet-2026, ai-pedagogical-accompaniment-amico, ai-autonomous-learning-accomplishment-2026, astra-atco-training-simulator, crewscaler-ai-upskilling-framework, genai-xr-architectural-design-education-2026, huang-ai-literacy-vocational-problem-solving-2026]
-updated: "2026-11-24T15:51:30-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/vocational-education"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-24"
@@ -43,6 +47,8 @@ Pendidikan dan pelatihan vokasional menyiapkan orang untuk okupasi tertentu, yai
 Konsep tetangganya berbeda terutama dalam cakupan. [[professional-training|Pelatihan profesional]] mencakup peningkatan keterampilan di tempat kerja dan korporat, sebagian besar bagi orang yang sudah bekerja; VET juga mencakup persiapan okupasional awal. [[adult-learning|Pembelajaran orang dewasa]] menamai karakteristik pembelajar, bukan kekhususan okupasional. [[higher-ed|Pendidikan tinggi]] menamai studi pemberi gelar, sedangkan banyak VET diorganisasi oleh kerangka kualifikasi seperti standar unit NZQA atau EQF. [[stem-education|Pendidikan STEM]] dan VET tumpang tindih di ranah teknis, tetapi pendidikan STEM bertujuan pada pemahaman konseptual sementara VET bertujuan pada prosedur yang dapat dipakai. [[career-development-and-readiness|Pengembangan karier dan kesiapan]] menamai disposisi keterkerjayaan yang menjadi dasar penilaian program VET; VET menamai sistem instruksional yang dimintai pertanggungjawaban untuk menghasilkannya.
 
 Yang khas dari AI dalam VET adalah celah antara apa yang dikatakan sektor ini inginkan dan apa yang dibangunnya: [[constructivist|teori konstruktivis]] banyak dianut sementara sistem latihan-dan-praktik behavioris mendominasi dan desain berorientasi agensi pembelajar tetap jarang. Pertanyaan desain yang berulang bukan apakah AI dapat menyampaikan pengajaran, melainkan apakah AI dapat menyerap bagian pembelajaran vokasional yang mahal untuk distafkan, yaitu skenario realistis, umpan balik tepat waktu, lawan bicara yang diperankan, bukti lisan, tanpa menggeser praktik yang menghasilkan kompetensi.
+
+Kurikulum yang mengikuti apa pun yang kini dikerjakan alat berisiko [[deskilling|menurunkan keterampilan]] perdagangan yang hendak dimodernisasikannya.
 
 ## Bagaimana AI Muncul dalam Pendidikan dan Pelatihan Vokasional
 

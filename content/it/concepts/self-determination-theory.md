@@ -1,7 +1,7 @@
 ---
 title: Teoria dell'autodeterminazione
 created: "2026-10-14T21:58:00-04:00"
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 foundations: [ai-education, teacher-ai-competency]
 pedagogy: [motivation, self-determination-theory]
@@ -9,10 +9,14 @@ technology: [affective-computing]
 audience: [learners]
 confidence: high
 translation_of: concepts/self-determination-theory
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-24T07:20:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -57,6 +61,8 @@ Un risultato di classe in contrasto mostra che i bisogni non si muovono insieme:
 - **La disponibilità non è l'uso.** Con 406 studenti delle classi 5–8 che hanno scritto due volte, una senza strumenti digitali e una con la GenAI facoltativa, la soddisfazione dell'autonomia è calata (Δ = −0,28) mentre la regolazione media è rimasta stabile e il grado di uso dell'IA non prediceva alcuna appartenenza a un profilo ([[schweder-motivational-organization-ai-writing-sdt-2026|Schweder e Grahl (2026)]]).
 
 È stata l'autonomia, non la facilità, a portare il guadagno motivazionale in questo caso. Un [[rct|RCT]] a tre bracci ha rilevato che un tutor che tratteneva i suggerimenti, mantenendo i discenti impegnati a costruire la propria soluzione, era l'unico braccio ad aumentare la motivazione intrinseca (2,82 contro 2,42), mentre ChatGPT senza restrizioni, che fornisce la risposta, non lo faceva (2,64, p = ,076) ([[bassner-performance-learning-dissociation-ai-programming-2026|Bassner et al. (2026)]]).
+
+A livello collettivo, [[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya e Yildiz Durak (2026)]] hanno classificato 18 attività di modellizzazione matematica mediate da ChatGPT-4o rispetto ad autonomia, competenza e relazione collettive, insieme a caratteristiche di [[sociocultural-learning|regolazione socialmente condivisa]]. ChatGPT-4o è stato giudicato efficace per competenza e autonomia ma limitato sulla relazione, e poche attività la prendevano direttamente di mira.
 
 Una verifica configurazionale acuisce il punto: tra 498 studenti di medicina del primo anno, l'uso dell'IA generativa era solo debolmente associato alla soddisfazione dei bisogni (β = 0,155) ed è risultato non necessario per un elevato coinvolgimento, mentre la soddisfazione del bisogno di competenza era la condizione centrale nella configurazione più forte ([[genai-learning-engagement-medical-undergraduates-2026|He et al. (2026)]]).
 

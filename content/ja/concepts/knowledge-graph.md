@@ -1,16 +1,20 @@
 ---
 title: 知識グラフ
 created: "2026-10-10T22:38:04-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [ai-education, curriculum-design]
 technology: [generative-ai, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, student-modeling]
 confidence: high
 translation_of: concepts/knowledge-graph
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-19T13:45:26-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -47,7 +51,7 @@ connected_resources: [context-aideatext]
 - **グラフ上のアルゴリズムの選択が結果を変える。** G4L では、進化する知識空間グラフを通じてベイジアン知識伝播によって習熟度を伝播させると、測定された知識が +24%（0.717 → 0.887）となり、知識空間理論では +5%、重み付き距離依存帰納法では +1% となりました（[[graph-its-adaptive-algorithms-2026|Csépányi-Fürjes & Kovács, 2026]]）。
 - **[[cognitive-diagnosis|認知的診断]]の枠組み**は、[[xie-hillm-cd-2026|HiLLM-CD]]のように、LLM を用いて教育テキストから概念の木を構成し、手作業の注釈付けを不要にします。
 - **知識グラフで強化された個別指導：** [[quantum-education-its|ITAS]]は、量子の概念の知識グラフ（明示的な前提条件の関係を含む）を用いてマルチエージェントの個別指導システムを動かし、直観に反する内容のために次に扱う話題を選ぶためにグラフを辿ります。
-- **カリキュラムとコースのモデル化：** [[coursegraph-cs-course-comparison-2026|CourseGraph]]は、グラフ表現を用いて複数の機関にわたる計算機科学（CS）のコース構造を比較します。[[learnity-graphs-lifelong-learning-framework-2026|Learnity グラフ]]は、[[lifelong-learning|生涯学習]]の経路をモデル化します。
+- **カリキュラムとコースのモデル化：** [[coursegraph-cs-course-comparison-2026|CourseGraph]]は、グラフ表現を用いて複数の機関にわたる計算機科学（CS）のコース構造を比較します。[[learnity-graphs-lifelong-learning-framework-2026|Learnity グラフ]]は、[[lifelong-learning|生涯学習]]の経路をモデル化します。コースのグラフは、教授そのものを根拠づけることもできます。ウイルス学の実験モジュールでは、アシスタントはそのグラフのみから回答し、学生を練習の段階の間で振り分けました。再設計されたクラスは変更されていないクラスを上回りましたが、四つの構成要素は同時に導入されていました（[[ai-multifactorial-virology-lab-teaching-2026|Liu et al., 2026]]）。
 - **前提条件の関係の学習：** [[proprl-prerequisite-relation-learning|ProPrL]]は、概念間の[[recommender-systems-and-learning-paths|前提条件の関係]]を学び、知識グラフが符号化する辺を定式化します。
 
 - **学習可能な前提条件の発見が、専門家の事前分布に取って代わる。** [[xu-graph-knowledge-tracing-survey-2026|Xuら（2026年）]]のサーベイの統合は、グラフに基づく追跡器が訓練中に応答データから前提条件の構造を学習し、専門家が作った事前分布に取って代わりうることを見出しています。GKTは学習可能な隣接行列をエンドツーエンドでパラメータ化し、SKT-Lは訓練しながら前提条件を学習し、PKTはL1正則化を適用して疎な前提条件グラフを復元して正解の構造に対してF1スコアで評価し、PSI-KTの変分ベイズの枠組みは、ベースラインのモデルよりも人間が注釈した前提条件によく整合する有向の前提条件グラフを推論します。

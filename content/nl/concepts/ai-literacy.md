@@ -1,7 +1,7 @@
 ---
 title: AI-geletterdheid
 created: "2026-10-15T14:22:00-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 foundations: [academic-integrity, ai-education, ai-literacy, educational-development]
 technology: [generative-ai, llm]
@@ -11,10 +11,14 @@ connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence, faculty-ai-com
 confidence: high
 connected_resources: [education-agent-skills, eduprompts, mglearn, onmicro-ai, playlab, pressing-prompts, student-guide-to-ai, vibes-diy, fpds-apps-and-resources, okstate-ai-oer-case-studies-doers-2026, luddy-ai-teaching-gallery]
 translation_of: "concepts/ai-literacy"
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "*Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -36,6 +40,7 @@ connected_articles: [age-tiered-ai-literacy-guidebooks-2026, ago-prompt-literacy
 connected_videos: [a-new-ai-literacy]
 connected_podcasts: [ai-literacy-output-versus-system, performance-illusion]
 ---
+
 *Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker.*
 
 > **AI-geletterdheid** — de kennis, vaardigheden en kritische disposities die nodig zijn om AI [[ai-technologies]] in onderwijscontexten te begrijpen, te evalueren en effectief te gebruiken. AI-geletterdheid omvat een fundamenteel begrip van hoe AI werkt, praktische bekwaamheid in het gebruik van AI-tools, kritische [[ai-ed-evaluation|evaluatie van AI]]-resultaten en ethisch bewustzijn van de maatschappelijke implicaties van AI.
@@ -99,6 +104,8 @@ Disciplinaire verificatie legt de lat nog hoger. [[vega-baudrit-genai-university
 **De dimensieset hangt af van wie wordt onderwezen.** [[feng-ai-literacy-psychological-dimensions-2026|Feng en Carolus (2026)]] screenden 2642 records tot 58 studies in het schoolonderwijs en vonden drie constructen onder één naam: zes dimensies voor leraren, acht voor leerlingen en een beslissingsgerichte set voor schoolleiders. AI-kennis en -vaardigheden, ethiek en maatschappelijke implicaties, generatieve-AI-competentie en een psychologische dimensie worden door alle drie gedeeld. De psychologische dimensie splitst in cognitieve elementen — redeneren in 20 studies, [[metacognition|metacognitie]] in 8, cognitieve gereedheid in 7 — en niet-cognitieve, met attitudes in 16, [[self-efficacy|zelfeffectiviteit]] in 9, motivatie in 9 en emotionele gereedheid in 6.
 
 Een recente gemodereerde mediatie geeft die ontwikkelingsclaim een mechanisme. [[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan, Fang en Zou]] enquêteerden 421 bachelorstudenten en vonden dat [[feedback|feedbackgeletterdheid]] 71.98% van het verband tussen GenAI-gebruik en zelfgerapporteerd kritisch denken droeg, waarbij het directe pad niet-significant werd zodra de mediator binnenkwam. Reflectief denken modereerde de structuur: bij hoge reflectie liep het effect vrijwel volledig via [[feedback-literacy|feedbackgeletterdheid]], terwijl bij lage reflectie gebruik direct met kritisch denken samenhing — het patroon dat een puur vaardigheidsverklaring als voordeel zou misinterpreteren.
+
+Kalibratie heeft een tweede object: niet alleen hoeveel vertrouwen een output verdient, maar ook wat de afwezigheid van bewijs rechtvaardigt. Een nieuwheidsoordeel — "ik vond geen eerder werk dat dit argument maakt; het lijkt nieuw" — bundelt een zoekactie, een vergelijking en een gevolgtrekking uit niet-detectie, en die drie kunnen onafhankelijk falen, zodat dezelfde zin goed gekalibreerd kan zijn ten aanzien van de zoekactie en slecht ten aanzien van de bewering ([[bellingham-novelty-assessment-ai-literacy-2026|Bellingham & Alrofiai, 2026]]). De discipline die zij daaruit afleiden is claimkalibratie, meer zoeken of minder beweren, wat een promptvaardigheid omzet in een oordeel over wat het onderzoek achter een antwoord kan dragen.
 
 ## Hoe AI-geletterdheid wordt ontwikkeld
 

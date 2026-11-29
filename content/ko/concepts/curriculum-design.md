@@ -1,7 +1,7 @@
 ---
 title: 교육과정 설계
 created: "2026-06-02T10:44:35-04:00"
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 connected_faqs: [incorporating-ai-literacy]
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role]
@@ -13,10 +13,14 @@ level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
 translation_of: concepts/curriculum-design
-source_updated: "2026-11-28T03:30:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -107,6 +111,8 @@ K-12 [[machine-learning|머신러닝]] 활동 설계는 표면에 머물러 있�
 구조가 — 프롬프트 문구가 아니라 — AI 초안 작성을 실제 운영에서 신뢰할 만하게 만드는 것입니다. [[curriculum-as-code-instructional-design-2026|Paiva (2026)]]의 Curriculum-as-Code 파이프라인은 맥락을 적극적으로 가지치기하고 28개 프로젝트 맥락에서 자료를 절차별로 생성하여, 교수의 준비 시간을 지시당 약 8시간에서 2시간으로 줄였고 [[human-in-the-loop-ai|사람이 검토해]] 잡아낼 개념적·수학적 [[hallucination-risk|환각]]을 남기지 않았습니다.
 
 [[lee-ai-convergence-curriculum-korean-university-2026|Lee, Ha & Lee (2026)]]는 표집 강좌가 아니라 교육과정 전체를 조사하여, 명시적으로 AI를 규정한 강좌(1.5%)와 이미 AI를 전제하고 있는 잠재 후보(11.7%)를 구별했습니다. 이는 프로그램 수준의 재설계 논증이 보통 측정 없이 단언하는 명세화 격차에 대한 정량화입니다.
+
+학위 과정의 중간을 겨냥한 공동 설계 대안은 네 가지 역량 범주를 산출했으며, 학부 및 대학원 과정 학생 16명, 교수 11명, 교육기술 업계 대표 7명이 세 차례 워크숍에 걸쳐 그것을 만들었습니다. 연구자들은 기술(skills)이나 능숙도(competencies)가 아니라 역량(capabilities)이라는 단어를 택했고, 어떤 것도 필수로 만들지 않았으며, 그 목록을 내장해야 할 성과가 아니라 추가 논의를 위한 토대로 제시했습니다([[bearman-capabilities-studying-with-ai-2026|Bearman, 2026]]).
 
 ## 관련 개념과의 연결
 

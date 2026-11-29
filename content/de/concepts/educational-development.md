@@ -2,7 +2,7 @@
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 title: Lehr- und Curriculumsentwicklung
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 connected_faqs: [ai-save-instructor-time, faculty-ai-competencies, faculty-development-ai]
 type: concept
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role, teacher-ai-competency]
@@ -11,10 +11,14 @@ level: [higher ed, k 12]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/educational-development
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -155,6 +159,8 @@ Teilnahme und Substanz können sich in entgegengesetzte Richtungen bewegen, und 
 **Das Setting verändert die Gestalt der Entwicklung, nicht ihre Notwendigkeit.** In der medizinischen Bildung behandelt eine KI-Residency Fakultätsentwicklung und Co-Lernen als Mechanismus statt als Zusatz ([[bursic-ai-residency-education-curriculum-2026|Bursic et al.]]). Ein Review von 86 Ressourcen zur frühen Kindheit identifiziert die Entwicklung von Bildungsakteurinnen und -akteuren als eines seiner vier Themen ([[early-childhood-ai-holistic-competencies-review-2026|das Review]]). Die Erneuerung der CTE greift nach Fakultätsentwicklung, sobald eine Curriculumsänderung eine Fähigkeitslücke sichtbar macht ([[wang-legacy-curriculum-ai-cte-renewal-2026|Wang]]). Und unter 146 Lehrkräften vermittelte das Engagement in beruflicher Entwicklung den Zusammenhang zwischen Motivation und beabsichtigter GenAI-Nutzung ([[yuan-teacher-need-satisfaction-genai-2026|Yuan et al.]]).
 
 Ein konkretes Beispiel für das Kohortenmodell stammt aus einer Universitätsbibliothek. [[jordan-faculty-ai-oer-creation-2025|Jordan et al. (2025)]] zahlte sieben Stipendien an Lehrende für ein achtwöchiges Programm, das vier Wochen Unterricht, eigenständige Projektentwicklung und Peer-Feedback verband und auf Knowles' Prinzipien des Erwachsenenlernens sowie dem CLEAR-Prompt-Framework aufbaute. Die Zuwächse an Vertrautheit mit AI waren moderat, die an Vertrautheit mit OER größer, und die Autoren behandeln das Stipendium und die Gewerkschaftsvereinbarung, die eine Bezahlung der Lehrbeauftragten ermöglichte, als Teil der Intervention und nicht als Verwaltungsaufwand.
+
+Bildungsakteurinnen und -akteure umgehen berufliche Entwicklung, die sie als Werkzeug-Update lesen. In denselben Interviews mit Bildungsakteurinnen und -akteuren, Studierenden und in der Hochschuldidaktik Tätigen war die KI-Schulung, die Widerstand auslöste, die technische Schritt-für-Schritt-Einführung. Was Teilnehmende als brauchbar beschrieben, war Unterstützung, die an ihr eigenes Fach und an Entscheidungen gebunden war, die sie ohnehin treffen, und die Inanspruchnahme war durch Arbeitsbelastung und eine Forschungsbelohnungskultur begrenzt, die Lehr-Entwicklung als optional behandelt ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). Das verschiebt das Problem der Inanspruchnahme von einem Kompetenzdefizit zu einem Anreizproblem, das keine Menge an Workshop-Inhalten behebt.
 
 ## Verbreitete Fehlvorstellungen
 

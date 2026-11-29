@@ -1,17 +1,21 @@
 ---
 title: "Primarstufe"
 created: "2026-11-18T18:45:00-05:00"
-updated: "2026-11-18T18:45:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 pedagogy: [scaffolding, game-based-learning, self-regulated-learning, social-emotional-learning]
 technology: [adaptive-learning, intelligent-tutoring, conversational-ai, generative-ai]
 level: [primary education, k 12]
 confidence: medium
 translation_of: concepts/primary-education
-source_updated: "2026-11-15T06:45:00-05:00"
+source_updated: "2026-11-29T08:30:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: qwen/qwen4-max:free
     role: translation
     date: "2026-11-18"
@@ -67,6 +71,8 @@ Das System ist nie die gesamte Behandlung. Eine Lehrkraft entscheidet, wer es nu
 
 - **Ein neunwöchiges [[generative-ai|GenAI]]-Schreibprogramm veränderte Affekt, nicht Tiefe.** Bei 301 Schülerinnen und Schülern der Klassen 5 und 6 im Osten Chinas, die klassenweise zugewiesen wurden, stärkte das Programm das ideale Selbst beim Schreiben in der Zweitsprache sowie die schulische Belastbarkeit und verbesserte den Sprachgebrauch. Es veränderte weder Growth Mindset noch kognitives oder metakognitives Engagement oder die Textorganisation, und die Effekte waren klein: partielles η² von 0,030 für [[motivation|Lernmotivation]] und 0,014 für den Sprachgebrauch ([[genai-writing-program-primary-l2-motivation-engagement|Lu et al., 2026]]).
 
+- **Schreib-Screening durch Modellvergleiche übertraf die Rubrikbewertung im großen Maßstab.** Sieben LLMs beurteilten informative Texte der Klassen 3–6 paarweise statt gegen absolute Rubrikwerte; die Werte konvergierten mit den Einschätzungen der Forschenden (r = 0,59–0,73), gemittelte Werte aus drei Messwellen klassifizierten die ELA-Kompetenz mit AUC = 0,82–0,86, und teurere Modelle fügten kaum Validität hinzu ([[llm-comparative-judgment-writing-screening-2026|Mercer & Reed, 2026]]).
+
 Kontingentes Feedback zum eigenen Versuch eines Kindes leistet etwas, das generische Anleitung nicht leisten kann, und der Zuwachs wächst, wenn eine erwachsene Person aufgreift, was das Feedback angestoßen hat.
 
 ## KI-Kompetenz und die eigene Nutzung von Chatbots durch Kinder
@@ -81,6 +87,8 @@ Kontingentes Feedback zum eigenen Versuch eines Kindes leistet etwas, das generi
 
 KI-Kompetenz ist hier nicht ein vereinfachtes [[curriculum-design|Curriculum]]. Ein Rahmenwerk für eine neunjährige und eines für eine siebzehnjährige Person unterscheiden sich in ihrer Art: Die jüngere Lernende braucht Geschichten, [[metaphors-and-analogies|Analogien]] und eigenes Herstellen, während die ältere ein System kritisieren und eine Entscheidung begründen kann.
 
+Die Grundschuljahre tragen die dünnste Evidenz aller Altersstufen: 5 von 118 geprüften Studien decken die frühe Kindheit bis zur unteren Primarstufe ab, gegenüber 27 in der oberen Primarstufe, und keines der neun validierten Instrumente erfasst den Prozess der Arbeit mit KI ([[guo-ai-literacy-developmental-paces-2026|Guo et al., 2026]]).
+
 ## Was KI-Kompetenz enthält und was die Studien messen
 
 Ein Review von 25 empirischen Primärstudien aus dem Jahr 2025 füllt diese Behauptung inhaltlich: Das Konstrukt, das er kartiert, hat vier Stränge, und sie werden in sehr ungleichen Anteilen unterrichtet. [[yim-ai-literacy-primary-schools-review-2025|Yim und Su (2025)]] fanden digitale Kompetenz für die Interaktion mit KI in 19 der 25 Studien, Computational Thinking in 10, KI-Ethik in 10 und kritische Datenkompetenz in nur 5.
@@ -89,7 +97,7 @@ Eine Programmiereinheit erreicht damit einen von vier Strängen. Der Strang, der
 
 Der Unterricht folgt konstruktionistischer Logik, aber mit Agenten statt mit Papier. Agenten kamen in 15 von 25 Studien vor, softwareorientierte Geräte in 8 und Unplugged-Aktivitäten in 3; Teachable Machine, Jibo, Cozmo und Alexa lassen Kinder ein Modell trainieren, ohne Code zu schreiben. Von den 16 Studien, die ein Rahmenwerk nennen, nutzten 8 Konstruktionismus oder Konstruktivismus und 6 das ARCS-Modell. Die Reviewerinnen und Reviewer stellen die verbreitete Reihenfolge infrage, die regelbasiertes Programmieren vor datengetriebenem Lernen lehrt, weil maschinelles Lernen von einem Kind verlangt, Beispiele zu kuratieren statt Regeln zu schreiben.
 
-Was als Evidenz gilt, ist dünner als das, was unterrichtet wird. Fragebögen kamen in 19 von 25 Studien vor, oft als einmalige Items zu Bereitschaft oder Absicht, und nur 15 von 25 berichteten überhaupt ein Lernergebnis. Interviews (11) und Rubrics für Artefakte (8) waren die Stellen, an denen konzeptionelles Verständnis sichtbar wurde. Das ist die Basis unter der oben genannten validierten [[self-assessment|Selbstbewertung]]-Skala: ein solides Instrument für wahrgenommene Kompetenz in einer Literatur, die nachgewiesene Kompetenz selten prüft.
+Was als Evidenz gilt, ist dünner als das, was unterrichtet wird. Fragebögen kamen in 19 von 25 Studien vor, oft als einmalige Items zu Bereitschaft oder Absicht, und nur 15 von 25 berichteten überhaupt ein Lernergebnis. Interviews (11) und [[rubrics|Rubriken]] für Artefakte (8) waren die Stellen, an denen konzeptionelles Verständnis sichtbar wurde. Das ist die Basis unter der oben genannten validierten [[self-assessment|Selbstbewertung]]-Skala: ein solides Instrument für wahrgenommene Kompetenz in einer Literatur, die nachgewiesene Kompetenz selten prüft.
 
 Eine systematische Kartierung der Forschung zum naturwissenschaftlichen Grundschulunterricht gelangt von einem anderen Korpus aus zum selben Problem. Über 103 Scopus-indexierte Publikationen von 2023 bis Anfang 2026 hinweg fanden [[barokah-ai-elementary-science-review-2026|Barokah, Hermita und Putra (2026)]], dass sich die erfassten Ergebnisse in affektive und regulatorische Bereiche erweiterten, während epistemische Ergebnisse dünn blieben. Nur wenige Studien fragten, ob Kinder Beobachtung von Schlussfolgerung trennen oder die Grenzen einer KI-generierten Aussage beurteilen können. Ihre Warnung zur Leistungsmessung ist spezifisch für diese Altersstufe: Leistungsaufgaben in der oberen Grundschule liefern unvollständige Erklärungen, Zeichnungen und Gesten, und ein Bewertungsschema, das eine entwicklungsförderliche Antwort als falsch markiert, nimmt den formativen Wert weg. Die Beitragenden beider Literaturen konzentrieren sich in China, den Vereinigten Staaten und Hongkong, und der Grundschul-Review ergänzt eine Geschlechterlücke: Jungen berichten mehr Zuversicht und Bereitschaft (Dai et al., 2020, wie bei Yim und Su berichtet).
 
@@ -99,13 +107,18 @@ Eine systematische Kartierung der Forschung zum naturwissenschaftlichen Grundsch
 
 - **Rechnen Sie den Prüfaufwand mit ein.** Lehrkräfte in der Rechenstudie schätzten fertige Übungslisten, nannten aber Fotografieren, Warten und das Korrigieren von Erkennungsfehlern als Preis. Die Arbeitsbelastung war negativ mit den Zuwächsen assoziiert, am deutlichsten bei der mentalen Anforderung, −2,569.
 
+- **Der verhaltensbezogene Moment bleibt bei Erwachsenen.** In 923 fallgestützten Dialogen aus der sonderpädagogischen Literatur erfüllte der stärkste von 11 Tutorinnen und Tutoren eine dokumentierte Intervention nur in 43,3 % der Langzeitpläne und wich auf beruhigende Zusicherungen aus, wo ein Fall zuerst die Überprüfung der Arbeit vorschrieb ([[tutor-case-bench-challenging-behaviors-2026|Park et al., 2026]]).
+
 - **Fortbilden, bevor Sie skalieren.** Nur 19,2 % der 302 befragten türkischen Grundschullehrkräfte hatten überhaupt eine KI-Fortbildung, und Fortbildung sowie Nutzungshäufigkeit waren die Variablen, die am konsistentesten mit positiven Wahrnehmungen zusammenhingen. Die Bereitschaft (M = 3,98) lag deutlich vor der Erfahrung (M = 3,00) ([[cigerci-primary-teachers-perceptions-ai-mathematics-2026|Ciğerci und Uygun, 2026]]).
 
 - **Schützen Sie die Grenze zwischen persönlichem und geteiltem Wissen.** Generierte Unterrichtspläne können wie kollektiv bewährte Praxis aussehen, ohne dass eine Fachgemeinschaft sie verbürgt. Das Risiko trifft am härtesten Novizinnen und Novizen, deren [[pedagogy|pädagogisches]] Inhaltswissen sich noch formt ([[webb-pck-genai-2026|Webb et al., 2026]]).
 
+- **Ein KI-Beobachter ist Input für professionelles Urteil, keine Evaluation.** Bei 12 Videos aus Grundschulklassen, die mit dem TEACH-Primary-Rahmenwerk bewertet wurden, lag die exakte Übereinstimmung von acht LLM-Endpunkten mit zertifizierten Expertinnen und Experten unter 55 %, wiederholte Läufe variierten stark, und die zuverlässigen Modelle waren oft die am wenigsten genauen — weil sie expliziten verbalen Hinweisen mehr Gewicht gaben als anhaltender [[self-regulated-learning|Selbstregulation]] der Schülerinnen und Schüler ([[melo-llm-classroom-observation-teach-2026|Melo et al., 2026]]).
+
 - **Entscheiden Sie, wo die Daten liegen, bevor Sie das Modell wählen.** Ein von der Schule gehostetes kleines [[llm|Sprachmodell]] mit 1B bis 13B Parametern, das nur im Schulnetz erreichbar ist und bei dem ausgehender Datenverkehr untersagt ist, tauscht Reasoning-Tiefe gegen architektonischen Datenschutz. Der Test ist, ob Schulleitungen erklären und kontrollieren können, was mit den Daten der Kinder geschieht ([[zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026|Zulfiqar und Iqbal, 2026]]).
 
 - **Behandeln Sie Kompetenzen, nicht Zugang, als Hebel für [[equity-in-ai-education|Bildungsgerechtigkeit]].** Bei 4.497 Schülerinnen und Schülern der Klasse 6 in den Niederlanden mediierte digitale Kompetenz — nicht die Intensität der KI-Nutzung — den Zusammenhang zwischen Herkunft und [[learning-gains|Leistung]] ([[ai-divide-ses-personality-primary-education-2026|Wang et al., 2026]]).
+- Acht Grundschullehrkräfte in Südkorea mit wenig informatischem Hintergrund trafen sich sechs Monate lang alle zwei Wochen und gingen vom Auswählen von Werkzeugen zum Bau eigener Quizgeneratoren, Datenerfassungs-Apps und Gesprächspartner über ([[noh-curators-creators-vibe-coding-cop-2026|Noh, 2026]]). Einmalige Technikfortbildungen beschrieben sie als etwas, zu dem sie danach nicht zurückkehrten, und sie schrieben den Wandel kleinen Erfolgserlebnissen und einem festen Ort zu, an dem sie unfertige Arbeit mitbringen konnten.
 
 ## Verbindungen
 

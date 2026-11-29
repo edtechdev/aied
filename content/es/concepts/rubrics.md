@@ -1,7 +1,7 @@
 ---
 title: Rúbricas
 created: "2026-11-23T14:15:00-05:00"
-updated: "2026-11-28T10:30:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [academic-integrity, critical-thinking]
 pedagogy: [metacognition, self-regulated-learning, scaffolding]
@@ -11,10 +11,14 @@ ethics: [equity-in-ai-education]
 level: [higher ed]
 confidence: high
 translation_of: concepts/rubrics
-source_updated: "2026-11-27T06:12:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -47,6 +51,8 @@ Las rúbricas siempre han tenido un doble papel. Son un instrumento de medición
 
 La premisa que una rúbrica de producto asume en silencio es que el artefacto lleva la evidencia de la persona que lo hizo. [[rubrics-genai-process-based-assessment-2026|Oviedo y Díaz (2026)]] sostienen que la [[generative-ai|IA generativa]] rompe exactamente esa premisa: como un modelo puede producir por sí solo un resultado fluido y bien estructurado, una puntuación asociada al resultado ya no distingue la competencia de la persona estudiante de la contribución del modelo. Su respuesta es desplazar el objeto de la evaluación del producto al proceso, leyendo el modelo 3P de Biggs de modo que la fase de proceso —antes la menos medida— se convierta en lo principal que una rúbrica tiene que capturar. Se siguen tres dimensiones: la agencia humana y la supervisión crítica, el [[scaffolding|andamiaje]] dialógico ligado al [[prompt-engineering|diseño de prompts]] y la soberanía cognitiva fundamentada en la [[academic-integrity|integridad]] y la transparencia.
 
+[[guo-sophistication-without-clarity-genai-delegation-2026|Guo y sus colegas (2026)]] sitúan la pérdida en un único criterio: la escritura de su estudiantado ganó 14,9 puntos Flesch de legibilidad a lo largo de dos semestres sin intervención de la IA, mientras que respuestas zero-shot del modelo, emparejadas en longitud, a las mismas consignas puntuaron 22,9 puntos por debajo de los textos del estudiantado. Una celda de rúbrica que premia el vocabulario sofisticado paga, por tanto, lo que la delegación sin edición aporta gratis y penaliza la claridad que el curso estaba construyendo, lo que convierte ese criterio en un interruptor de delegación y no en una señal de calidad.
+
 Ese argumento se ha repetido, con variaciones, en la literatura de investigación. [[human-ai-collaboration-design-education-rubric-2026|El informe Merit]] extiende el [[tpack|TPACK]] con una cuarta competencia, el conocimiento de validación de IA, alegando que una rúbrica orientada al proceso solo es tan buena como la capacidad del docente para juzgar una salida probabilística. [[lasekan-making-learning-visible-genai-assessment-2026|Lasekan (2026)]] y [[sharma-judgment-visible-genai-assessment-2026|Sharma (2026)]] convierten la visibilidad del juicio en el problema de diseño: una rúbrica tiene que hacer legible la huella del razonamiento, no solo la afirmación final. El hilo común es que la rúbrica ya no es solo una ayuda para puntuar, sino una especificación de lo que cuenta como trabajo propio de la persona estudiante.
 
 ## Diseñar rúbricas para un trabajo visible por la IA
@@ -64,6 +70,8 @@ Una vez que una rúbrica es legible para una máquina, se convierte en la interf
 Las cifras de fiabilidad en esta literatura son condicionales, y la condición es la rúbrica. [[olvet-genai-scoring-open-ended-medical-2026|Olvet y colegas (2026)]] realizaron tres iteraciones de ingeniería de rúbricas en dos facultades de medicina y alcanzaron un kappa ponderado de hasta 0,94 en tres de cuatro preguntas, mientras que el ítem holístico se quedó en una concordancia moderada, un resultado que encaja con la distinción entre analítico y holístico. [[pecuchova-automated-grading-open-ended-genai-2026|Pecuchova, Benko y Drlik (2025)]] compararon once modelos en 1.885 respuestas abiertas de ingeniería de software y encontraron una concordancia casi perfecta solo para el modelo más potente, con modelos basados en referencias que penalizaban respuestas correctas pero divergentes. [[auto-marking-short-answer-science-2026|Morley y colegas (2026)]] encontraron que los modelos conscientes de la rúbrica, con cadena de pensamiento y aumentados por dominio, funcionaban mejor en la calificación automática de respuestas breves, al tiempo que advertían contra un uso de alto impacto sin mediación. En todos estos estudios el patrón es consistente: lo que calibra es la rúbrica y no el modelo, por lo que la [[human-in-the-loop-ai|supervisión humana]] reaparece como un requisito de diseño y no como una salvaguarda temporal. [[jukiewicz-chatgpt-teacher-assessment-feedback-2026|Jukiewicz y colegas (2026)]] llegan a la misma conclusión desde el lado de la calificación: los modelos igualan a las personas calificadoras en el trabajo cerrado y de respuesta breve, pero no en tareas complejas, abiertas y subjetivas. [[ai-generated-feedback-higher-ed|Grion y colegas (2026)]] encontraron que un LLM que recibía una rúbrica coconstruida y un ejemplo era no inferior a la retroalimentación experta, con la rúbrica haciendo el trabajo de calibración.
 
 La [[yasar-llms-iterative-pedagogical-design-2026|correfinación iterativa de rúbricas]] con GPT-4 elevó la concordancia entre LLM y personas en 80 pósteres de diseño del 54,75% al 81,25%, tratando la rúbrica como una interfaz revisable entre la intención pedagógica y la inferencia de la máquina, y no como un instrumento fijo.
+
+La granularidad de la propia rúbrica fija el techo: en 39.500 ensayos y 144 rúbricas, la concordancia exacta fue del 89% con rúbricas de dos bandas, cayó al 46% con las de cinco bandas y se recuperó hasta el 83% cuando el modelo se mostraba seguro ([[kainth-classification-vs-generative-ai-grading-2026|Kainth, 2026]]). Las rúbricas de grano fino son, por tanto, el límite de lo que un modelo puede calificar con exactitud, de modo que los niveles adicionales compran discriminación que una persona calificadora puede usar, y no concordancia que una máquina pueda reproducir.
 
 ## Ejemplares, trabajos ancla y normación
 

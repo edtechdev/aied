@@ -1,7 +1,7 @@
 ---
 title: 의학 및 보건 전문직 교육
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-11-07T23:52:37-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 foundations: [teacher-role]
 technology: [adaptive-learning, simulation]
@@ -11,10 +11,14 @@ audience: [learners, instructors]
 level: [higher ed]
 confidence: high
 translation_of: concepts/medical-education
-source_updated: "2026-11-19T10:16:37-05:00"
+source_updated: "2026-11-24T13:05:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -76,9 +80,15 @@ connected_articles: [wei-ai-pbl-cbl-medical-dental-meta-analysis-2025, zhu-ai-di
 
 ### 왜 중요한가
 
+- **도입은 도구 가용성보다 소득 수준을 따라갑니다.** [[ma-ai-medical-education-lmic-2026|Ma et al. (2026)]]는 2015년 3월부터 2025년 3월까지 저소득 및 중간소득 국가의 의학 교육에서 AI를 다룬 33개 연구로 8,136건의 기록을 선별했습니다. 포함된 연구 가운데 저소득 국가의 것은 네 건뿐이었고, 중하위 소득 국가 15건과 중상위 소득 국가 14건이 있었으며 중국과 인도가 주를 이루었습니다. 응용은 자원을 따라갔습니다. 저소득 환경에서는 과제와 시험 준비를 위한 Snapchat AI 같은 접근 가능한 대화형 도구, 중간소득 환경에서는 사례 시나리오 분석과 문항 생성을 위한 범용 [[generative-ai|생성형 AI]], 자원이 더 많은 환경에서는 특화된 시스템이 쓰였습니다.
+
 HPE는 고위험이고 역량 기반인 영역으로, AI의 이익(확장 가능한 연습, 적응형 피드백, 시뮬레이션)이 위험([[cognitive-offloading|과의존]], 실습 임상 기술의 침식, 윤리적·안전 우려)과 균형을 이루어야 합니다. 이 지식베이스의 일반 개념들 — [[teacher-role|교수]], [[assessment|평가]], [[feedback|피드백]], [[equity-in-ai-education|형평성]], [[ethics|윤리]] — 은 오류가 환자에게 직접적 결과를 가져오는 보건 전문직에서 특별한 강도로 적용됩니다.
 
+- **보건 전문직 창의성 문헌은 대부분 실험적이지 않습니다.** PRISMA-ScR 스코핑 검토는 의학 및 보건 의료 연구와 교육이라는 범위 안에서 창의성과 지식 생성에 관한 LLM을 살폈으며, 2025년 5월 7일 PubMed, Google Scholar, Dimensions를 검색하여 **99**건의 기록을 차트화했습니다([[koirala-llm-creativity-knowledge-scoping-2026|Koirala et al. (2026)]]). 설계 구성은 검토 38편, 설문 20편, 개념 논문 18편, 실험 연구 16편, 이론 논문 7편이므로 99편 중 63편이 비실험적입니다. 적격성은 의학 또는 보건 의료 응용을 요구했으며, 이는 이 검토를 일반 교육 지도가 아닌 학문 수준의 지도로 만듭니다.
+
 [[wang-safety-gap-productive-struggle-2026|Wang and Shan (2026)]]는 그 결과로 생기는 "안전 간극"을 이름 붙입니다. 학생의 AI 보조 성과와 그것을 검증할 수 있는 무보조 능력 사이의 발산입니다. 그리고 고위험 임상 훈련을 위해 풀이를 보류하고, 건설적인 인지적 마찰을 주며, [[socratic-method|소크라테스적]] 또는 적대적 AI 구조를 처방합니다.
+
+- **간호 준비도는 간호 성과가 아닙니다.** 그 검토의 창의성-교육 주제(**23**건) 안에서 가장 명확한 내부 구분은 AI 시스템이 산출할 수 있는 것과 학습자가 이후 도움 없이 할 수 있는 것 사이에 있습니다. 저자들이 특별히 지목한 [[nursing-education|간호 교육]] 항목들은 AI 역량 자기효능감, 태도, 혁신 마인드셋 같은 구성물 간의 연관을 측정할 뿐, LLM 사용의 효과를 평가하지는 않습니다([[koirala-llm-creativity-knowledge-scoping-2026|Koirala et al. (2026)]]). 해당 학문 자체의 증거 간극과 나란히 읽으면 실천적 시험은 동일하게 남습니다. 도움을 받은 수행은 도움 없는 과제를 통과해야만 학습으로 인정됩니다.
 
 - **교과가 데이터 출처에 대해 가르치는 것.** [[giancotti-data-provenance-health-ai-curricula-2026|Giancotti 외(2026)]]는 미국 보건 AI 프로그램 36개의 공개 광고 교과를 코딩하고, 윤리는 29개(80.6%)에서 다루어지지만 데이터 출처는 구조적 또는 데이터셋 한계 수준에서 8개(22.2%)에만 다루어짐을 발견했습니다. 계산의 환경 비용을 다룬 프로그램은 없었고, 일곱 개 석사 학위 중 출처 기준을 충족한 것은 없었습니다. 명명된 교수 92명 중 76.1%가 계산 학문 출신이고 사회과학이나 인문학 출신은 3.3%였습니다. 이 간극은 임상적으로 중요합니다: 논문이 서두에서 드는 배포 실패는 훈련 데이터가 생성되거나 라벨링된 방식, 즉 상류에서 도입된 것이며, 교과가 담지 않는 것으로 보이는 가르칠 수 있는 역량입니다.
 - **사용이 교육을 앞질렀습니다.** 보건 과학 학생 310명 중 90%가 ChatGPT를 사용한 적이 있지만 82.6%는 공식적인 AI 교육을 받은 적이 없었습니다; 사용 빈도는 더 높은 GPA와 함께 갔고, 61%가 [[ethics|윤리]]적 우려를 보고했습니다([[alshahrani-health-sciences-ai-use-2026|Alshahrani 외, 2026]]).

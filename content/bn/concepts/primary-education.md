@@ -1,7 +1,7 @@
 ---
 title: "প্রাথমিক শিক্ষায় এআই"
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-11-25T07:27:14-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 pedagogy: [scaffolding, game-based-learning, self-regulated-learning, social-emotional-learning]
 technology: [adaptive-learning, intelligent-tutoring, conversational-ai, generative-ai]
@@ -11,9 +11,13 @@ contributors: [editor]
 connected_concepts: [developmental-psychology, math-education, reading-education, writing-education, digital-divide, equity-in-ai-education, teacher-role, curriculum-design, privacy, assessment]
 connected_articles: [ai-elementary-language-education-review-2026, guo-ai-literacy-developmental-paces-2026, yu-k12-ai-education-ai-literacy-meta-analysis-2026, yim-ai-literacy-primary-schools-review-2025, barokah-ai-elementary-science-review-2026, karampa-students-game-designers-ai-literacy-2026, llm-comparative-judgment-writing-screening-2026, melo-llm-classroom-observation-teach-2026, age-tiered-ai-literacy-guidebooks-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, tutor-case-bench-challenging-behaviors-2026, llm-simulating-student-scientific-thinking-2026, human-ai-complementarity-social-emotional-learning-2026]
 translation_of: concepts/primary-education
-source_updated: "2026-11-22T14:15:40-05:00"
+source_updated: "2026-11-29T08:30:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: tencent/hy4-flash:free
     role: translation
     date: "2026-11-25"
@@ -21,6 +25,7 @@ ai_assist:
 ---
 
 *ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।*
+
 > **সংশ্লেষণ:** প্রাথমিক শিক্ষায় এআই মূলত প্রারম্ভিক সাক্ষরতা ও সংখ্যাজ্ঞানে অনুশীলনকে ভিন্নতর করতে, শিক্ষকদের জন্য উপকরণের খসড়া তৈরি করতে এবং শিশুদের প্রশ্ন জিজ্ঞাসা করার জন্য কিছু দিতে ব্যবহৃত হয়। সবচেয়ে নিয়ন্ত্রিত গবেষণাগুলো ছোট লাভ দেখায়, যা মডেলের চেয়ে [[teacher-role|শিক্ষক]]-এর সমন্বয়ের উপর নির্ভর করে; আর [[adaptive-learning|অ্যাডাপটিভিটি]] আলাদা করে দেখার জন্য গড়া একটি পরীক্ষায় এর কোনো সুবিধা পাওয়া যায়নি। প্রমাণভিত্তি টিউটরিং, পড়া, লেখা ও [[ai-literacy|এআই সাক্ষরতা]]-কে সমর্থন করে, এবং শ্রেণি-স্তরে মোতায়েন পাঁচ থেকে এগারো বছর বয়সীদের ক্ষেত্রে ভালো অনুশীলনের অর্থ বদলে দেয়।
 
 ## বিবেচনার প্রশ্ন
@@ -113,6 +118,7 @@ ai_assist:
 - **মডেল বাছাই করার আগে স্থির করুন তথ্য কোথায় থাকবে।** স্কুল-হোস্টেড 1B থেকে 13B প্যারামিটারের ছোট [[llm|ভাষা মডেল]], যা শুধু স্কুল নেটওয়ার্কে পৌঁছানো যায় এবং বাইরের ট্রাফিক নিষিদ্ধ, যুক্তির গভীরতার বদলে স্থাপত্যগত গোপনীয়তা দেয়। পরীক্ষা হলো নেতারা কি শিশুদের তথ্যের সাথে কী ঘটে তা ব্যাখ্যা ও নিয়ন্ত্রণ করতে পারেন ([[zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026|Zulfiqar and Iqbal, 2026]])।
 
 - **প্রবেশাধিকার নয়, দক্ষতাকে [[equity-in-ai-education|সমতা]]-র হাতিয়ার হিসেবে দেখুন।** নেদারল্যান্ডসের 4,497 জন ষষ্ঠ শ্রেণির শিক্ষার্থীর মধ্যে, পটভূমি ও [[learning-gains|অর্জন]]-এর সংযোগে মধ্যস্থতা করেছে ডিজিটাল সাক্ষরতা, এআই ব্যবহারের তীব্রতা নয় ([[ai-divide-ses-personality-primary-education-2026|Wang et al., 2026]])।
+- কম্পিউটার বিজ্ঞানের পটভূমি খুবই কম এমন আটজন প্রাথমিক শিক্ষক দক্ষিণ কোরিয়ায় ছয় মাস ধরে প্রতি দুই সপ্তাহে মিলিত হয়ে সরঞ্জাম বাছাই করা থেকে নিজেদের কুইজ-উৎপাদক, তথ্য-সংগ্রহ অ্যাপ ও কথোপকথনের সঙ্গী নিজেরাই তৈরির দিকে এগিয়েছেন ([[noh-curators-creators-vibe-coding-cop-2026|Noh, 2026]])। তারা এক-বারের প্রযুক্তি প্রশিক্ষণকে এমন কিছু হিসেবে বর্ণনা করেছেন যেখানে তারা পরে আর ফিরে যাননি, আর এই পরিবর্তনের কৃতিত্ব দিয়েছেন ছোট ছোট সফল অভিজ্ঞতা এবং অসমাপ্ত কাজ নিয়ে আসার একটি স্থায়ী জায়গাকে।
 
 ## সংযোগ
 

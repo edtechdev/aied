@@ -1,7 +1,7 @@
 ---
 title: Les garde-fous
 created: "2026-08-25T08:30:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 technology: [human-in-the-loop-ai, llm, prompt-engineering, rag, reinforcement-learning]
 ethics: [ai-sycophancy, bias-mitigation, pedagogical-safety]
@@ -9,10 +9,14 @@ level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/guardrails
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -58,6 +62,8 @@ La démonstration empirique la plus citée est l'[[generative-ai-guardrails-harm
 ### 1. Les garde-fous au niveau de la consigne (le schéma « indice plutôt que réponse »)
 
 La conception du GPT Tutor de [[generative-ai-guardrails-harm-learning|Bastani]] montre le schéma fondateur : la consigne demande au modèle de **donner des indices, pas des réponses**, et est alimentée par des **informations propres au problème, rédigées par des [[teacher-role|enseignants]]** (solution correcte, erreurs fréquentes, indications de rétroaction) afin que ses indices soient exacts et vérifiables. Connexe : le dialogue [[socratic-method|socratique]] et les exigences d'[[scaffolding|étayage]] pas à pas qui obligent l'étudiant à formuler sa pensée avant de révéler la production. C'est une stratégie de [[prompt-engineering|l'ingénierie des invites]] qui préserve les [[desirable-difficulties|difficultés productives]].
+
+Les limites de cette couche sont architecturales plutôt que propres à l'invite : un tuteur piloté par consigne reste réactif, ne conserve aucun état des connaissances et des objectifs de l'apprenant, et est lié à une tâche plutôt qu'à un programme. Les garde-fous atténuent les préjudices d'un usage non structuré, mais l'article situe leurs effets mesurés sur l'apprentissage près de zéro et place le gain dans un environnement conçu à cet effet ([[khosravi-learning-with-ai-working-alongside-ai-2026|Khosravi, 2026]]).
 
 ### 2. L'ancrage des connaissances (RAG)
 

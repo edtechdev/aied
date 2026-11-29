@@ -1,7 +1,7 @@
 ---
 title: センサーと視線分析
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [student-engagement, self-regulated-learning, embodied-learning]
@@ -12,10 +12,14 @@ ethics: [privacy, bias-mitigation, neurodiversity, equity-in-ai-education]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/sensor-and-gaze-analytics
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -51,7 +55,7 @@ AIと[[embodied-learning|身体性に基づく学習]]を組み合わせた23の
 
 **脳波。** EEG は頭皮上の電位変動を高い時間分解能で記録します。この系統で皮質活動に直接到達する唯一のシグナルであり、だからこそ評価研究を惹きつけます。実用的な教育システムは乾式電極と少数のチャンネルを使います。E3Sense は125 Hz で4つの乾式 EEG チャンネルを取り、前頭部の2つを分析しました([[e3sense-multimodal-learner-engagement-sensing-2026|Anupkrishnan et al., 2026]])。研究用の装置は逆のアプローチを取ります。Kosmyna ら(2025年)は32チャンネル EEG を用いて、[[llm|LLM]]、検索エンジン、道具なしのいずれかで書く学生を比較し、LLM群で最も弱い神経結合を見出しました([[your-brain-on-chatgpt-cognitive-debt-essay-writing|Kosmyna et al., 2025]])。この研究はまた、単一チャンネルのエビデンスについての最も明確な警告でもあります。その中心的な主張が、54人の参加者のうち18人だけが出席した任意のクロスオーバー・セッションに依拠しているからです。
 
-**fNIRSハイパースキャニング。** 2人の学習者を同時に記録することで、単一の脳ではなく脳間同期を測定する。[[ai-exemplar-attribution-creativity-education-2026|Xiaoyong et al. (2026)]]は、人間に帰属させた例示が運動前野の同期とアイデアの独自性を高め、AIへの帰属はそれを低下させ、帰属を撤回した後にはいずれの行動上の利得も残らなかったことを見いだした。
+**fNIRSハイパースキャニング。** 2人の学習者を同時に記録することで、単一の脳ではなく脳間同期を測定する。[[ai-exemplar-attribution-creativity-education-2026|Xiaoyong et al. (2026)]]は、人間に帰属させた[[rubrics|例示]]が運動前野の同期とアイデアの独自性を高め、AIへの帰属はそれを低下させ、帰属を撤回した後にはいずれの行動上の利得も残らなかったことを見いだした。
 
 **皮膚電気活動。** EDA は汗腺のコンダクタンスを測り、交感神経性の覚醒の指標です。ストレス、努力、感情の強度に反応し、それらを区別することはできません。同じ構成概念が、ウェアラブルバンドにも、視線追跡装置のフレームによって数センチ離して固定された前頭部の電極にも現れます([[e3sense-multimodal-learner-engagement-sensing-2026|Anupkrishnan et al., 2026]])。
 

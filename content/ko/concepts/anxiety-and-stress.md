@@ -1,7 +1,7 @@
 ---
 title: 불안과 스트레스
 created: "2026-08-25T09:40:00-04:00"
-updated: "2026-11-07T23:52:37-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [academic-integrity]
 pedagogy: [social-emotional-learning, well-being]
@@ -12,10 +12,14 @@ confidence: high
 connected_faqs: [how-ai-impacts-students, ai-anxiety-wellbeing]
 level: [adult learning]
 translation_of: concepts/anxiety-and-stress
-source_updated: "2026-11-19T09:45:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -69,6 +73,9 @@ AI 유발 스트레스의 가장 분명하고 가장 많이 연구된 원천은 
 - **잃어버린 전문적 가치에 대한 두려움, 그리고 그것을 빠져나가는 길.** [[chick-faculty-development-ethical-ai-2026|Chick, Morello & Staffey (2026)]]는 기술적이지 않고 실존적인 교육자 불안을 기록합니다. 열 명의 교수와 직원이 6주 과정의 연수에 들어갔는데, 학업 진정성이 첫째 우려(80%)였고 [[cognitive-offloading|과의존]]이 둘째(70%)였으며, 초기에 생성 AI를 "부정행위 기계", "위협", 혹은 "비인간화하는 힘"으로 묘사했습니다. 한 수학 교수는 정체성 위협을 노골적으로 말했습니다. "저는 제 분야에서 전문성을 개발하는 데 몇 년을 보냈습니다. 이제 기계가 저보다 더 빨리 문제를 풀고 더 잘 풀이를 설명할 수 있어요. 제 가치는 이제 뭔가요?" 구조화되고 안전한 실험은 어휘를 "호기심 많은 조수"와 "창조적 협력자" 쪽으로 옮겼고, 90%가 긍정적 인식을 보고한 채 끝났습니다. 그리고 저자들은 그들이 관찰한 저항이 "기술 공포증이나 완고한 전통주의가 아니라 교육 품질, 형평성, 인간 주체성에 관한 정당한 우려에서 비롯된다"고 명시합니다. 이것은 교육자 불안을 단순한 도덕적 공황으로 읽는 것에 대한 직접적인 균형추입니다.
 
 - **평가를 겨냥한 [[conversational-ai|챗봇]] 지원은 즐거움과 지루함을 바꾸지만 절망감이나 자기효능감은 바꾸지 않습니다.** 144명의 학생을 대상으로 한 실험에서 단순 ChatGPT를 SRL [[scaffolding|스캐폴딩]] 에이전트, 정서적 지원 에이전트와 비교했을 때, 즐거움은 두 스캐폴딩 조건에서만 높아졌고(SRL 스캐폴딩 d = 0.53, 정서적 지원 d = 0.75) 지루함도 두 조건에서만 낮아졌습니다(d = -0.35, -0.67). 단순 ChatGPT는 두 정서 모두에서 유의미한 변화가 없었습니다. 절망감은 단순 ChatGPT를 포함한 모든 조건에서 낮아졌습니다(d = -0.73에서 -1.02). 자기효능감(η2 = 0.001)과 챗봇에 대한 신뢰(η2 = 0.020)는 조건에 따라 다르지 않았으므로, 정서적 설계는 두 정서를 움직였지만 이론이 예측한 동기적 신념은 건드리지 않았습니다([[diordiev-emotional-scaffolding-genai-srl-2026|Diordiev, Stenberdt & Makransky, 2026]]).
+- **준비도는 불안의 반대편이 아닙니다.** 2026년의 두 교사 표본은 불안을 참여의 반대편이 아니라 참여와 함께 놓습니다. [[pinto-llorente-responsible-genai-preservice-teachers-2026|Pinto-Llorente et al. (2026)]]은 예비 교사 298명에서 불안이 우호적 태도(ρ = 0.28)와 디지털 몰입(ρ = 0.26)과 정적으로 상관함을 발견했고, [[wu-yi-wang-genai-readiness-scale-teachers-2026|Wu et al. (2026)]]은 K-12 교사 284명에서 의존 불안 및 테크노스트레스와 거의 0에 가까운 상관을 발견했습니다.
+
+- **AI 불안과 구별되는 교사 쪽 스트레스 구성개념.** [[zhao-genai-stress-scale-k12-teachers-2026|Zhao, Li, Fang & Long (2026)]]는 중국 K-12 교사를 위한 GenAI 스트레스 척도(T-GenAISS)를 612명의 응답자에게 개발하고 초기 타당화했으며, GenAI 스트레스를 기술에 대한 막연한 두려움이 아니라 요구가 자원을 초과하는 거래적 평가로 모형화했습니다. 기술 의존, 직업 대체, 프라이버시 침해, 반윤리성을 포함한 일곱 차원이 나타났으므로, 이 구성개념은 학습자의 AI 불안을 이름만 바꾼 사례가 아니라 자극에 묶인 교사 특유의 것입니다.
 
 **기관의 지원은 안심이 아니라 평가(appraisal)를 통해 불안에 작용한다.** 547명의 중국 학부생을 대상으로 한 두 차례의 파동 설문에서([[school-support-ai-learning-anxiety-control-value-2026|Jiang, Chen & Chen, 2026]])는 지각된 학교 지원이 어떻게 AI 학습 불안과 관련되는지를 통제-가치 평가 — 도구에 대한 학습자의 역량 감각(통제)과 유용성 감각(가치) — 을 통해 추적했습니다. 지원은 더 낮은 불안을 직접 예측했지만, 그 연관의 대부분은 평가를 우회하지 않고 그것을 통해 흘렀습니다. AI 학습 자기효능감을 통해, [[technology-acceptance-model|지각된 유용성]]을 통해, 그리고 자기효능감이 유용성을 먹이고 그것이 다시 불안을 낮추는 순차적 경로를 통해서입니다. 1차 모델은 지원의 *차원*들이 독립적으로 일을 하는 것이 아님을 보여주었습니다. 정보 제공 지원만이 자기효능감으로의 유의미한 경로를 유지했습니다. 그리고 인공 신경망 교차 검증은 자기효능감과 지각된 유용성을 불안의 가장 안정된 예측 변수로 순위 매겼습니다. 시사점은 불안만을 겨냥한 기관의 격려가 학생들이 자신의 능력과 도구의 유용성에 대해 믿는 것을 바꿀 때에만 착륙한다는 것입니다. 일반적인 안심은 불안을 만들어내는 평가를 바꾸지 않습니다.
 

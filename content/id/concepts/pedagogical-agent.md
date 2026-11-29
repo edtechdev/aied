@@ -9,12 +9,16 @@ discipline: [stem education]
 audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
-updated: "2026-11-08T13:51:25-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/pedagogical-agent"
-source_updated: "2026-11-24T13:05:00-05:00"
+source_updated: "2026-11-27T10:10:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -79,6 +83,8 @@ Permukaan agen adalah sumbu desain yang terpisah dari pedagoginya. [[ai-avatars-
 - **Peran apa yang sebenarnya diisi korpus agen:** di seluruh 25 studi agen generatif dalam pendidikan untuk pembangunan berkelanjutan, 44 penetapan peran dikodekan (tutor dialogis pada 16, co-designer instruksional pada 12, generator skenario pada 7), dan interlocutor dilemma, tempat sistem mempertahankan deliberasi atas konflik nilai, muncul pada satu ([[gutierrez-genai-pedagogical-agent-esd-scoping-review-2026|Gutierrez, 2026]]).
 
 - **Tema inovasi pedagogis-dan-teknologis besar tetapi attribution-nya tipis.** Tinjauan scoping atas 99 catatan kreativitas dan pembangkitan pengetahuan LLM mencurahkan **23** di antaranya pada inovasi pedagogis dan teknologis. Tinjauan itu mencakup [[pedagogical-agent|agen pedagogis]], lingkungan [[virtual-and-augmented-reality|realitas tertambah dan virtual]], [[simulation|platform simulasi]] dan desain instruksional berbasis AI ([[koirala-llm-creativity-knowledge-scoping-2026|Koirala, 2026]]). Kehati-hatiannya menyangkut praktik evaluasi secara langsung: komponen simulasi atau VR saja tidak menunjukkan kontribusi LLM, dan tema ini harus dibaca terpisah dari hasil tingkat pembelajar. Jumlahnya juga menggambarkan volume publikasi, bukan kekuatan bukti, karena tinjauan itu tidak melakukan penilaian kritis.
+
+[[he-metateacher-lite-efl-agents-2026|He dkk. (2026)]] melaporkan desain kompresi yang sadar domain dan perutean hibrida yang memangkas agen EFL dari 2150 MB menjadi 420 MB dan mengukur akurasi pedagogis 83.1%, tetapi luarannya adalah metrik sistem alih-alih luaran pembelajar.
 
 ## Panduan praktis
 

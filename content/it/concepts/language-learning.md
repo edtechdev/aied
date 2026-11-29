@@ -2,7 +2,7 @@
 connected_resources: [mglearn]
 title: Apprendimento delle lingue
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-11-29T13:23:43-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -11,10 +11,14 @@ discipline: [language learning, writing education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: "concepts/language-learning"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-26T12:50:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -102,6 +106,10 @@ La qualità della progettazione, non la frequenza d'uso, ha veicolato l'effetto 
 **Gli studenti di traduzione possono essere spostati via dalla correzione superficiale.** In un corso di traduzione giornalistica, [[xian-process-visualization-feedback-news-translation-2026|Xian et al. (2026)]] hanno rilevato la consultazione dei motori di ricerca salire da una mediana del 15,6% al 27,7% del tempo di sessione (p = 0,020, corretto Holm) e la ricerca basata sulla conoscenza dal 7,2% al 28,8% (p = 0,010). L'uso della traduzione automatica è calato dal 28,5% al 5,1% senza raggiungere la significatività (p = 0,338), e l'uso interattivo dell'IA è rimasto a una mediana di zero. La leva era mostrare agli studenti il proprio processo anziché vietare uno strumento.
 
 La sintesi di 48 studi controllati (N = 5196) di Zhang, Aubrey, Wu e Chiu rileva che il beneficio della GenAI dipende dalla configurazione piuttosto che dalla presenza. L'uso per feedback e valutazione ha prodotto l'effetto maggiore (g = 1,15) contro g = 0,28 per l'integrazione didattica, e le modalità guidate da chi apprende (g = 0,92) hanno superato quelle autonome (g = 0,34). La lettura non mostrava alcun effetto significativo, e il valore di rilievo per il parlato g = 1,48 scendeva a g = 0,65 una volta rimossi tre outlier estremi ([[zhang-genai-l2-learning-meta-analysis-2026|Zhang et al., 2026]]).
+
+Per l'accuratezza scritta, [[monteros-contreras-hybrid-feedback-efl-ecuador-2026|Monteros Campues & Contreras-Falcones (2026)]] non hanno rilevato alcun vantaggio del feedback che abbina ChatGPT e insegnante rispetto al solo feedback dell'insegnante nell'arco di sei settimane con 41 scrittori di livello A2. Entrambi i gruppi hanno ricevuto mediazione dell'insegnante e gli intervalli erano ampi, quindi il risultato non stabilisce né l'equivalenza né l'assenza di un beneficio.
+
+Ciò che rende un chatbot pedagogicamente prezioso viene giudicato in modo olistico. Una valutazione psicometrica di 533 tra insegnanti in formazione, insegnanti in servizio e docenti universitari thailandesi ha sviluppato un pool di 47 item sulle caratteristiche di progettazione di chatbot gamificati e finalizzati all'alfabetizzazione L2 nella lettura e nella scrittura, per poi ridurlo a 39 item provvisori ([[wiboolyasarin-ai-chatbots-l2-literacy-2026|Wiboolyasarin et al., 2026]]). Una struttura interpretabile a tre componenti — supporto adattivo e integrato nella classe, motivazione gamificata e tracciamento dei progressi, contenuti pedagogicamente ricchi e culturalmente rilevanti — coesisteva con correlazioni tra fattori molto alte (0,883–0,926) e non superava i test di validità discriminante. Il modello bifattoriale si adattava meglio: gli educatori valutano una percezione generale e ampia della qualità della progettazione pedagogica, con componenti specifiche di dominio più piccole, per cui i tre domini organizzano le priorità di progettazione ma non sono sottoscale validate. Lo strumento è provvisorio e richiede una validazione indipendente prima di qualsiasi uso valutativo.
 
 ## Idee sbagliate comuni
 

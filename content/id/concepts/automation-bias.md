@@ -1,7 +1,7 @@
 ---
 title: "Bias Otomasi"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:19:19-05:00"
 type: concept
 foundations: [cognitive-offloading, human-ai-collaboration, ai-literacy]
 pedagogy: [metacognition]
@@ -10,10 +10,14 @@ audience: [instructors, learners, administrators, software developers]
 confidence: high
 connected_faqs: [reducing-over-reliance, verify-ai-output]
 translation_of: "concepts/automation-bias"
-source_updated: "2026-11-19T09:45:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -78,6 +82,8 @@ Celah paling tajam ada pada titik pertimbangan. [[human-in-the-loop-ai-scoring-n
 
 Sebuah eksperimen pengawasan keselamatan kini memasok pengukuran pada latar yang berdekatan. Di seluruh 416 penilai dan 3,957 item, menyajikan kandidat model sebelum jawaban manusia memangkas akurasi penilai pada item yang dikerjakan model secara salah dari 36.7% menjadi 20.6%, sementara akurasi naik sebesar 7.3 poin pada item yang dikerjakan model secara benar ([[shi-human-ai-complementarity-safety-2026|Shi et al., 2026]]). Para penilai menjadi lebih akurat secara keseluruhan sekaligus lebih kurang mampu menangkap kesalahan yang justru mereka ada di sana untuk menangkapnya, dan itulah bias yang beroperasi sebagaimana dicurigai para penulis asesmen nasional: jawaban mesin menetapkan bingkai, dan manusia menyesuaikan diri di dalamnya.
 
+Versi yang menghadap guru kini telah dijalankan pada konten alih-alih skor. [[liu-teachers-detect-ai-factual-errors-2026|Liu dkk. (2026)]] meminta 303 guru sekolah dasar meninjau dua belas jawaban AI yang mengandung kesalahan yang ditanam; 49,2% sama sekali tidak memberi tanda, dan d′ = 0,287 terhadap c = 1,105 menggambarkan kelalaian alih-alih kebutaan.
+
 ### Dasbor analitik dan klaim manusia-dalam-lingkar
 
 [[in-the-loop-educational-ai-learning-sciences-2026|Tinjauan ilmu pembelajaran tentang AI pendidikan dalam lingkar (2026)]] memberi pola itu bentuk umumnya: dasbor menyimpulkan partisipasi dari klik, [[writing-education|umpan balik menulis]] otomatis mengutamakan ciri permukaan alih-alih argumen, dan lampu lalu lintas peringatan dini menafsirkan lintasan lebih dahulu. Bias otomasi memperkuat masing-masingnya, dan tinjauan itu memperlakukan [[trust|kepercayaan]] sebagai hasil sosioteksnis yang dibentuk oleh transparansi, kompetensi yang dipersepsikan, dan hak yang bermakna untuk membatalkan, bukan sebagai sikap yang stabil.
@@ -94,13 +100,15 @@ Konsep itu mencapai pipeline penelitian melalui anotasi. [[ground-truth-reliabil
 
 Bagi siswa, mekanismenya berkaitan dengan siapa yang dikreditkan atas pemikirannya. [[polished-artifacts-fragile-engagement-2026|Analisis CSCL atas artefak yang mengilap (2026)]] mendasarkan untaian sosio-kognitifnya pada bias otomasi — mengatribusikan kompetensi epistemik yang lebih besar kepada AI daripada yang wajar bagi situasinya — dan memasangkannya dengan untaian kedua di mana produk eksternal yang mengilap memicu penutupan. [[page-cognitive-partnership-cycle-human-ai-2026|Siklus kemitraan kognitif (2026)]] mendaftar bias otomasi di antara empat mode kegagalan yang membuat iterasi menggantikan pemikiran, bersama [[cognitive-offloading|pengalihan]], ilusi pemahaman, dan amplifikasi kesalahan rekursif. [[eight-mode-ai-engagement-typology-2026|Tipologi keterlibatan (2026)]] memperlakukannya sebagai satu mode dari delapan: menanyakan kepada model apa kata literatur adalah gerakan Oracle yang risiko khasnya adalah menerima jawabannya.
 
-Dua makalah berargumen bahwa penyeimbangnya adalah disposisi, bukan aturan. [[assessing-student-drive-framework-2025|Kerangka Drive (2025)]] mengusulkan [[agency|agensi manusia]] yang aktif sebagai pengaman kognitif terhadap bias otomasi dan atrofi keterampilan yang menyusul pengalihan. [[sun-llm-nursing-education-professional-identity-2026|Tinjauan keperawatan (2026)]], yang membaca 489 studi di 47 negara melalui akuisisi keterampilan Benner, teori beban kognitif, bias otomasi, dan pembentukan identitas Wenger, menyimpulkan bahwa alat yang sama membantu atau merugikan tergantung pada apakah ia menggantikan kerja yang asing bagi kompetensi atau kerja yang konstitutif bagi kompetensi itu.
+Dua makalah berargumen bahwa penyeimbangnya adalah disposisi, bukan aturan. [[assessing-student-drive-framework-2025|Kerangka Drive (2025)]] mengusulkan [[agency|agensi manusia]] yang aktif sebagai pengaman kognitif terhadap bias otomasi dan [[deskilling|atrofi keterampilan]] yang menyusul pengalihan. [[sun-llm-nursing-education-professional-identity-2026|Tinjauan keperawatan (2026)]], yang membaca 489 studi di 47 negara melalui akuisisi keterampilan Benner, teori beban kognitif, bias otomasi, dan pembentukan identitas Wenger, menyimpulkan bahwa alat yang sama membantu atau merugikan tergantung pada apakah ia menggantikan kerja yang asing bagi kompetensi atau kerja yang konstitutif bagi kompetensi itu.
 
 ### Ketika bias disebut sebagai risiko alih-alih diukur
 
 Sebagian besar korpus mendaftar bias otomasi dalam model ancaman tanpa mengujinya, dan perbedaan itu penting bagi seberapa besar bobot yang dapat ditanggung konsep ini. [[ahmadfard-interactive-oer-review-2026|Tinjauan OER interaktif (2026)]] memasukkannya di antara risiko berulang yang menggerus agensi pembelajar dan guru, didaftar alih-alih diukur. [[alshahrani-health-sciences-ai-use-2026|Survei ilmu kesehatan (2026)]] membaca kekhawatiran [[ethics|etis]] 310 mahasiswa sebagai alasan untuk [[professional-training|pelatihan profesional]] yang mencakup bias otomasi secara eksplisit. [[ai-literacy-legal-translation-2026|Studi penerjemahan hukum (2026)]] menuntut pasca-sunting dan verifikasi diajarkan sebagai keterampilan yang dinilai, sambil menamai tekanan bias otomasi dan ilusi kualitas yang membuat kesalahan terjemahan mudah terlewat. [[morales-cevallos-ai-forensic-science-education-2026|Tinjauan ilmu forensik (2026)]] menemukan bias otomasi terdokumentasi dalam studi-studi yang disertakannya dan mengusulkan latihan berbasis kasus yang dibangun dari kegagalan yang dilaporkan. [[rana-genai-design-thinking-2025|Studi design thinking (2025)]] mengubahnya menjadi persyaratan desain: [[scaffolding|perancah]] yang menjaga pertimbangan manusia di pusat, menangkal pengalihan sekaligus bias otomasi.
 
 Bias yang berbeda berada pada keluaran, bukan pada pengguna. Di Esmeraldas, Ekuador, 90 pelaku pendidikan dan komunitas menggambarkan alat citra mengubah warna kulit, tekstur rambut, dan ciri wajah peserta Afro-Ekuador, seorang di antaranya menyebutnya "suatu bentuk rasisme, meskipun itu digital" — kerugian representasional yang tidak dicatat metrik akurasi mana pun ([[medranda-morales-ethnoeducation-ai-literacy-ecuador-2026|Medranda Morales & García Iturralde, 2026]]).
+
+Sebuah eksperimen pendidikan kedokteran gigi hanya memanipulasi label sumber pada rekomendasi yang identik dan menemukan tingkat kepatuhan serta koreksi yang berdekatan pada atribusi AI dan fakultas, dengan estimasi yang terlalu tidak presisi untuk menetapkan kesetaraan ([[surdilovic-diagnostic-deference-ai-faculty-2026|Surdilovic dkk. (2026)]]).
 
 ## Ketika buktinya tipis, campur aduk, atau terbalik
 

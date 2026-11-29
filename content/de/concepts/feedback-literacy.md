@@ -1,7 +1,7 @@
 ---
 title: Feedback-Kompetenz
 created: "2026-08-15T19:02:13-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, ai-feedback-at-scale]
 foundations: [ai-literacy]
@@ -10,10 +10,14 @@ assessment: [ai-feedback-quality, feedback, feedback-literacy, formative-assessm
 discipline: [writing education]
 confidence: high
 translation_of: concepts/feedback-literacy
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -75,7 +79,11 @@ Feedback-Kompetenz wird weithin als eine Menge zusammenhängender Fähigkeiten g
 - **Feedback-Kompetenz in Learning Analytics und GenAI-[[visualization|Dashboards]]:** [[jin-genai-learning-analytics-feedback-literacy|Jin et al. (2025)]] untersuchen, wie Studierende GenAI-gestütztes [[learning-analytics|Learning-Analytics]]-Feedback aus einer Feedback-Kompetenz-Perspektive wahrnehmen.
 - **Feedback-Kompetenz als Ziel von KI-Kompetenz- und [[assessment|Assessmentdesign]]:** [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond & Nicholls (2025)]] nutzen ein Prozess-über-Artefakt-Assessment, in dem Studierende ChatGPT-Output gegen eine Rubrik kritisieren, um Feedback-, psychologische und KI-Kompetenzen zusammen aufzubauen; [[learner-centered-feedback-ai|lernendenzentriertes KI-Feedback]] und [[care-full-feedback-genai|Care-full-Feedbackdesign]] verknüpfen Feedbackqualität mit der Fähigkeit der lernenden Person, sich einzulassen.
 
+- **Feedback-Kompetenz als Ziel von KI-Kompetenz- und [[assessment|Assessmentdesign]]:** [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond & Nicholls (2025)]] nutzen ein Prozess-über-Artefakt-Assessment, in dem Studierende ChatGPT-Output gegen eine [[rubrics|Rubrik]] kritisieren, um Feedback-, psychologische und KI-Kompetenzen zusammen aufzubauen; [[learner-centered-feedback-ai|lernendenzentriertes KI-Feedback]] und [[care-full-feedback-genai|Care-full-Feedbackdesign]] verknüpfen Feedbackqualität mit der Fähigkeit der lernenden Person, sich einzulassen.
+
 - **Feedback-Kompetenz lässt sich lehren, und KI kann das Übungsmaterial liefern.** Ein konzeptioneller Leitfaden lässt Lehrende ein benotetes Spektrum an KI-Arbeitsproben erzeugen — die alle, einige und keines der Kriterien erfüllen — und führt Studierende dann durch vorgeführte Kritik, angeleitete Klassenanalyse und selbstständige Evaluation ([[ai-feedback-literacy-assessment-as-learning-2026|Pennington und Hock (2026)]]).
+
+- **Feedback-Kompetenz ist der Weg von KI-Feedback zur Selbstregulation.** In einer Zwei-Wellen-Studie mit 520 chinesischen Undergraduates fand [[yuan-genai-feedback-writing-self-regulation-2026|Yuan (2026)]], dass Feedback-Kompetenz 32,4% des Zusammenhangs zwischen der Nutzung generativer KI-Feedbacks und späterer Schreib-Selbstregulation trug, gegenüber 9,1% über geringere Schreibangst.
 
 ## Warum Feedback-Kompetenz für KI in der Bildung zählt
 

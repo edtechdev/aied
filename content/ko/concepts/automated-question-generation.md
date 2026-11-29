@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: 자동 문항 생성
 created: "2026-05-08T10:44:35-04:00"
-updated: "2026-11-07T23:52:36-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 technology: [adaptive-learning, educational-nlp, generative-ai, llm, personalized-learning]
 assessment: [assessment, automated-assessment, automated-question-generation, educational-measurement, formative-assessment]
@@ -10,10 +10,14 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/automated-question-generation
-source_updated: "2026-11-16T09:58:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -47,12 +51,14 @@ connected_articles: [genai-medical-education-transformation-review-2026, assessi
 - **생성 후 검증(generate-then-validate) 파이프라인:** [[generate-then-validate-question-gen|Generate-Then-Validate]]는 직접 생성 대비 LLM 환각을 62% 줄이는 생성 → 검증 → 정제 루프를 도입하여, [[stem-education|STEM]] 데이터셋에서 89% 정확도와 관련성 23% 향상을 달성합니다. 검증 단계는 무효하거나 저품질 문항을 걸러내고, 실패한 문항은 수정 프롬프트로 재생성을 촉발합니다.
 - **지식 추적 기반 생성:** [[kt4eqg-personalized-question-generation|KT4EQG]]는 [[knowledge-tracing|지식 추적]]의 안내를 받아 일반적인 문항이 아니라 각 학습자의 지식 상태에 맞춘 개인화된 연습 문항을 생성합니다.
 - **진단 레이블로서의 오개념 기반 오답:** [[colearn-agentic-tutor-co-learning-loop-2026|CoLearn (He et al., 2026)]]는 각 오답을 채굴된 단일 오개념에 연결하고 정확히 하나의 정답을 표시하여, 문항이 진단 대상이 내장된 상태로 생성되고 [[llm|대규모 언어 모델]] 호출 없이 결정적으로 채점될 수 있게 합니다 — 저자들의 실제 배포에서 라운드당 약 7.6초와 약 \$0.005가 소요되어, LLM 채점 단답형 라운드의 약 32초와 \$0.015와 대비됩니다. 이 결합은 그 뒤에 놓인 오개념 레이블의 품질만큼만 좋습니다. 채굴된 [[misconceptions|aI에 대한 오개념]]이 대상 오개념과 F1 ≈ 0.56으로 일치했고, 그 문항 선택은 실제로 약한 기술을 0.72의 비율로 다루었습니다.
-- **인지 깊이 인식 생성:** [[llm-educational-question-cognitive-depth|LLM 생성 문항의 인지 깊이 평가]]는 생성된 문항이 [[critical-thinking|고차원 사고]](창조, 평가)를 촉구하는지 아니면 암기만 요구하는지 검토하며, Bloom의 분류법과 [[educational-measurement|교육 측정]]에 연결됩니다.
+- **인지 깊이 인식 생성:** [[llm-educational-question-cognitive-depth|LLM 생성 문항의 인지 깊이 평가]]는 생성된 문항이 [[critical-thinking|고차원 사고]](창조, 평가)를 촉구하는지 아니면 암기만 요구하는지 검토하며, [[bloom-taxonomy|Bloom의 분류법]]과 [[educational-measurement|교육 측정]]에 연결됩니다.
 - **반복 평가를 위한 오류 내장 사례 문제:** [[automated-constructive-assessment-hdr-llm-2026|Takahashi et al. (2026)]]는 학생이 찾아 설명해야 하는 의도적으로 오류가 내장된 짧은 사례로 구성된 새로운 계층적 진단 추론(HDR) 문제를 생성했고, GPT-4o 저작 문항이 내적 일관성(Cronbach's α = 0.78, 둘 다)과 난이도에서 인간 저작 문항과 동등했으며, Fisher의 정확 검정에서 100명 참가자의 점수 분포에 유의한 차이가 없음을 발견했습니다. 이 형식은 [[critical-thinking|고차원 사고]] 요구와 제약된 응답을 짝지어 답이 수렴하고 채점이 재현 가능하게 만듭니다. 생성적 동기는 문항 재사용입니다: 하나의 사례를 재사용하면 기억과 답안 재사용을 유발하지만, 구조적으로 동등하되 맥락적으로 다른 생성 사례는 재측정에서 문항 편향을 억제합니다.
 - **[[pedagogy|교육학적]] 파이프라인:** [[slidesqaqa-pedagogical-question-generation|슬라이드 덱 Q&A 생성]]은 강의 자료로부터 교육학적으로 타당한 문항 생성을 위한 다단계 파이프라인을 사용합니다.
 - **접근성 고려 생성:** [[llm-question-generation-deaf-hard-of-hearing-2026|Chen et al.]]는 [[inclusive-learning|청각장애인 및 난청 학습자]]를 위한 LLM 기반 문항 생성 시스템을 설계하여, 영상 속 시각적 또는 감정적 어려움 순간을 겨냥하는 시각적(Visual) 및 감정(Emotion) 질문 전략을 도입하고, 언어적 접근성을 보장하기 위해 대상 공동체와 반복적으로 문항을 정제합니다.
 - **RAG 기반 인간 참여 시스템:** [[code-gen|CODE-GEN]]은 [[automated-assessment|객관식 평가]] 생성을 위해 [[rag|검색 증강 생성]]과 [[human-in-the-loop-ai|인간 참여(human-in-the-loop)]] 검토를 결합합니다.
+- **전사록에서 문항으로 가는 파이프라인:** [[cassano-llm-mcq-video-transcripts-2026|Cassano 외(2026)]]는 영상 전사록을 주제별로 분할하고, 개념을 필수, 보조, 조직적으로 추출·분류한 뒤, 각 필수 개념마다 GPT-4o로 객관식 문항 하나를 생성합니다. 프롬프트에 Item-Writing Flaws 체크리스트를 내장하여, 사후에 적용하는 필터가 아니라 생성 제약으로 삼습니다.
 - **[[benchmark|벤치마크]]와 평가:** [[nsmq-riddles-science-math-benchmark|NSMQ Riddles]]는 문항 생성과 추론 시스템을 평가하기 위한 과학/수학 수수께끼 벤치마크를 제공합니다.
+- **개별 제출물에 조건화된 생성:** [[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam, Datta와 Chowdhury(2026)]]는 주제나 교재, 문항 은행이 아니라 한 학생 자신의 과제에서 문항을 생성하며, Bloom 수준을 배열 제약으로, 강사의 검토 관문을 질문 전에 둡니다. 이 접근을 [[knowledge-tracing|지식 추적]] 및 오개념 기반 접근과 구분하는 것은 바로 이 학생 특정적 닻입니다: 문항이 학생이 실제로 산출한 작업에 묶입니다. 문항의 품질은 별개의 주장이며, 이 연구는 그것을 검증하지 않습니다.
 
 ## 검증과 품질
 
@@ -63,12 +69,15 @@ AQG의 핵심 과제는 **품질 관리**입니다:
 - **대규모 학생 인식 증거:** [[johnson-student-ratings-automatically-generated-questions-2025|Johnson et al. (2025)]]는 VitalSource Bookshelf 전자책 리더의 CoachMe 연습 기능에서 자동 생성된 빈칸 채우기 문항에 대한 5,214,211건의 학생-문항 세션을 분석했습니다.
 평가는 드물었습니다. 세션 1,000건당 좋아요 3.31건과 싫어요 2.00건이었고, 싫어요는 생성기가 통제하는 특징들 — 문장 중요도(승산비 2.38), 정답 중요도(1.64), 정답의 품사 — 를 추적했으며, 좋아요 모델은 거의 비어 있었습니다. 두 중요도 변수를 임계값으로 처리하면 싫어요 비율이 세션 1,000건당 약 1.62건으로 줄어들어, 학생 최종 사용자 평점이 생성을 조정하는 실용적인 품질 신호가 됩니다.
 
+- **개념 추출이 진짜 병목입니다:** [[cassano-llm-mcq-video-transcripts-2026|Cassano 외(2026)]]에서 생성된 문항 15개(5.84%)가 완전히 틀린 것으로 평정되었고, 그 모두가 문항 작성이 아니라 앞선 개념 추출 단계에서 비롯되었으므로, 생성 전에 개념 목록을 검토하면 피해의 대부분을 잡아낼 수 있습니다.
 - 평균 심리측정 동등성은 문항 수준의 부족을 가릴 수 있습니다: 의학교육 보고서 153건에 대한 [[meta-analysis-systematic-review|범위 검토]]에서 AI 문항 생성이 때로 인간 난이도와 변별력에 부합했으나, 한 생리학 비교에서는 40개의 ChatGPT 문항 중 9개만이 모든 이상 기준을 충족한 반면 교수 문항은 40개 중 19개가 충족했습니다([[genai-medical-education-transformation-review-2026|Zhao et al. (2026)]]).
 - **실제 시험에서의 식별 가능성, 그리고 검토가 실제로 제거하는 것:** [[vogt-ai-mcq-recognition-medical-assessment-2026|Vogt et al. (2026)]]는 AI 생성 객관식 30개와 국가 면허 시험 객관식 30개를 119명의 5학년 [[medical-education|의대생]]이 치르는 채점된 태블릿 기반 시험에 넣었으며, AI 문항은 ChatGPT-4o와 Gemini 1.5 Pro가 강의 자체 자료로 작성하고 전문가 패널이 82%를 수락하고 18.2%를 사용 불가로 제거했습니다. 학생들의 출처 추정은 두 종류의 문항 간에 차이가 없었고, 문항 난이도, 오답 분포, 인식된 교육과정 정렬성은 통계적으로 구별되지 않았습니다 — 이것은 품질 결과가 아닌 *식별(recognition)* 결과이며, 저자들이 이 워크플로의 이점을 문항 작성을 없애는 것이 아니라 초안 작성에서 검토로 교수자의 노력을 옮기는 것이라고 설명하는 이유입니다. 하나의 탐색적 차이만 살아남았습니다: Gemini 문항은 면허 시험 문항보다 어려웠고(p = 0.028), ChatGPT 문항은 그렇지 않았습니다(p = 0.984).
 - **과제 의존성:** 생성 신뢰성은 문항 유형에 따라 다릅니다. [[cong-confidence-asag-2026|단답형 채점]]과 [[self-referential-l2-writing-llm-assessment|분석적 글쓰기 평가]]는 개방형 응답과 글쓰기 문항이 구조화된 문항보다 생성하고 채점하기가 더 어렵다는 것을 보여줍니다.
 - **인지 품질:** [[llm-educational-question-cognitive-depth|인지 깊이 평가]]는 생성 문항이 고차원 결과를 위해 명시적으로 설계되지 않으면 저차원 사고로 치우칠 수 있다는 것을 보여줍니다.
-- **문항 작성 루브릭은 정렬보다 먼저 통과한다.** GPT-4가 생성한 화학 문항 27개는 22개 이분법적 문항 작성 기준을 평균 87.71% 충족했지만, 전문 언어를 줄인 것은 33.33%에 그쳤고 선택지 길이를 균형 있게 맞춘 것은 48.15%였으며, 역량 수준 정렬은 Rasch가 시사하는 난이도와의 정확 일치에서 25.93%에 도달했습니다([[rodemer-ai-generated-mcq-chemistry-assessment-2026|Rodemer et al. (2026)]]). 중요한 점검은 체크리스트가 아니라 경험적 난이도입니다.
+- **난이도 레이블의 분리는 메타데이터에 국한될 수 있습니다.** 10주 데이터 과학 연구에서 생성된 난이도 레이블은 모형 자신의 [[bloom-taxonomy|Bloom]] 수준을 거의 완벽하게 따르면서도 학생들이 실제로 수행한 정도와는 무관하게 남았습니다([[student-llm-use-ai-question-difficulty-data-science-2026|An & Wang, 2026]]).
+- **문항 작성 [[rubrics|루브릭]]은 정렬보다 먼저 통과한다.** GPT-4가 생성한 화학 문항 27개는 22개 이분법적 문항 작성 기준을 평균 87.71% 충족했지만, 전문 언어를 줄인 것은 33.33%에 그쳤고 선택지 길이를 균형 있게 맞춘 것은 48.15%였으며, 역량 수준 정렬은 Rasch가 시사하는 난이도와의 정확 일치에서 25.93%에 도달했습니다([[rodemer-ai-generated-mcq-chemistry-assessment-2026|Rodemer et al. (2026)]]). 중요한 점검은 체크리스트가 아니라 경험적 난이도입니다.
 - **자동 인지 수준 레이블링이 생성 문항에는 전이되지 않는다.** 큐레이션된 문항 은행에서 훈련된 Bloom 분류법 분류기는 AI 생성 문항에서 무너졌습니다 — 분포 내 macro F1 0.88에서 분포 외 0.48과 0.20으로 — 이는 생성 문항이 평균적으로 훨씬 더 많은 단어(18.2 대 9.3)를 쓰고 큐레이션 코퍼스와 Bloom 트리거 동사의 중앙값 10.5%만 공유하기 때문입니다(더 가까운 세트는 35.1%). 레이블 붙은 분포 외 데이터로 재훈련하는 것이 N > 1,000개 정도의 레이블 표본 임계값에서 가장 큰 단일 향상이었습니다([[bloom-classifier-ai-assisted-questions-2026|Castanares et al., 2026]]).
+- Gemini-2.5-flash는 315개의 Python 데이터 과학 Parsons 문제에 대해 1,260개의 의미적 오답을 생성했고, 750개(59.52%)가 모든 포함 기준을 통과했습니다: 절반을 조금 넘는 수가 컴파일되었으며, 컴파일된 것 중 90.78%는 프로그램의 출력도 바꾸었습니다([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]).
 
 ## 적응형 및 개인화 학습에서의 역할
 

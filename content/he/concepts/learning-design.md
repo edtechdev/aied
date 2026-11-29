@@ -1,7 +1,7 @@
 ---
 title: עיצוב למידה
 created: "2026-10-12T19:15:00-04:00"
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role]
 pedagogy: [scaffolding]
@@ -12,10 +12,14 @@ connected_faqs: [top-10-findings-ai-education-instructors, incorporating-ai-lite
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library]
 translation_of: concepts/learning-design
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -102,6 +106,8 @@ connected_podcasts: [friction-is-your-friend]
 לעומת זאת, שיעורים המשולבים-AI המעוצבים בצורה גרועה נופלים קורבן ל[[cognitive-offloading|פער הביצועים-למידה]], שבו הצלחה לכאורה מסתירה אי-למידה.
 
 המקום שבו דוגמה נמצאת ביחס לניסיון של התלמיד הוא אחד מאותם שיקולים: [[worked-examples|דוגמאות פתורות]] המוצבות לפני ניסיון מספקות מבנה, ואילו אותן דוגמאות עצמן, כשהן מוצעות כמפתח תשובות זמין תדיר, מסירות את התרגול שאמורות היו להכין לקראתו.
+
+כמה פעמים משתמשים בפועל במנוף העיצוב ניתן למדידה: סקירה שיטתית של 71 מחקרים אמפיריים על צ'אטבוטים חינוכיים מ-2019 עד 2023 מצאה ש-82% הופעלו בלי לעגן את העיצוב שלהם בתיאוריית חינוך או למידה פורמלית. זה הופך עיצוב לא-מעוגן לתכונה של השדה הפרוס ולא של מוצרים בודדים, וזהו הטיעון להטמיע פדגוגיה בזרימת העבודה במקום להשאיר אותה לשיקול דעתו של המודל ([[tan-learning-companion-critical-reasoning-2026|Tan, 2026]]).
 
 ## הדרכה מעשית למעצבים ולמפתחים
 

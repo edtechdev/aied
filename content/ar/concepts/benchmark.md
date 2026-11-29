@@ -8,12 +8,16 @@ connected_faqs: [reporting-interpreting-aied-research, checking-whether-educatio
 page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation, benchmark]
-source_updated: "2026-11-22T12:23:33-05:00"
-updated: "2026-11-22T16:05:00-05:00"
+source_updated: "2026-11-27T06:02:00-05:00"
+updated: "2026-11-29T12:46:38-05:00"
 translation_of: concepts/benchmark
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-12"
@@ -101,6 +105,10 @@ connected_resources: [gradebench, raid-benchmark-leaderboard, fab-ai-benchmark-l
 وُجدت بعض المعايير المرجعية لمقارنة الوصول لا القدرة. فـ[Fab AI](/resources/fab-ai-benchmark-leaderboard/) يُقيّم نماذج التعليم في الدول منخفضة ومتوسطة الدخل عبر التربوية والمهارات الأساسية للقراءة والكتابة وSEND والاستدلال البصري، مع أعمدة السعر وعدد المعاملات والأوزان المفتوحة بجانب الدرجة. ويجعل الانتشار، النماذج الرائدة في التسعينات الدنيا والنماذج مفتوحة الأوزان دون 2 مليار معامل بين 21% و43%، مفاضلة النشر صريحة.
 
 هذا التمييز يستحق الحفظ. فدرجة لوحة الصدارة دعوى عن مجموعة مفردات ثابتة لا عن صف دراسي أبدًا، وهذه الأدوات الثلاث تختلف حول الغرض من قياس التعليم.
+
+وتركيب المهام هو الجزء الذي تستطيع لوحة الصدارة أن تُخفيه. يُقيّم [[yu-cc-eval-tcsol-benchmark-2026|CC-Eval (Yu, 2026)]] أحد عشر نموذجًا مجانيًّا أو من الطبقة الخفيفة على ست مهام تعليمية متساوية الوزن، فيجد أن التشتّت داخل النموذج الواحد عبر المهام أكبر من التشتّت بين النماذج: فتراوحت الثقافة والتداولية بين 70.5 و94.9، في حين بلغ أفضل نموذج 8.9% في تحديد معيار الكتاب المدرسي الذي يخالفه مقطع ما.
+
+وأصدر [[chowdhury-geodial-multimodal-tutoring-dataset-2026|Chowdhury et al. (2026)]] مجموعة GeoDial، وهي 1,341 حوارًا هندسيًّا بين معلّم وطالب تحمل فيها نحو 45% من الأدوار تظليلًا على الأشكال؛ وقد حسّنت النماذج المضبوطة ضبطًا دقيقًا الكلمات لا التظليلات البصرية.
 
 ## المفاهيم الخاطئة الشائعة
 

@@ -1,7 +1,7 @@
 ---
 title: Curriculum-Design
 created: "2026-06-02T10:44:35-04:00"
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 connected_faqs: [incorporating-ai-literacy]
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role]
@@ -13,10 +13,14 @@ level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
 translation_of: concepts/curriculum-design
-source_updated: "2026-11-28T03:30:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -111,6 +115,8 @@ Eine Konsequenz der Modellfähigkeiten auf Curriculum-Ebene ist, dass KI-resiste
 Struktur, nicht die Formulierung des Prompts, macht KI-Entwürfe im Produktiveinsatz zuverlässig: Die Curriculum-as-Code-Pipeline von [[curriculum-as-code-instructional-design-2026|Paiva (2026)]] beschnitt den Kontext aggressiv und generierte Materialien Abschnitt für Abschnitt über 28 Projektkontexte hinweg, was die Vorbereitungszeit der Lehrperson von etwa acht auf zwei Stunden pro Unterrichtseinheit senkte und keine konzeptionellen oder mathematischen [[hallucination-risk|Halluzinationen]] übrig ließ, die die [[human-in-the-loop-ai|menschliche Prüfung]] hätte abfangen müssen.
 
 [[lee-ai-convergence-curriculum-korean-university-2026|Lee, Ha & Lee (2026)]] erfassten ein gesamtes Curriculum per Zensus, statt Kurse stichprobenartig auszuwählen, und trennten explizit KI-artikulierende Kurse (1,5 %) von latenten Kandidaten, die bereits KI voraussetzten (11,7 %) — eine Quantifizierung der Artikulationslücke, die programmweite Neugestaltungsargumente gewöhnlich behaupten, ohne sie zu messen.
+
+Eine ko-kreierte Alternative, die auf die Mitte eines Studiums zielt, ergab vier Kategorien von Fähigkeiten, erarbeitet von 16 Studierenden in Bachelor- und Masterstudiengängen, 11 Lehrenden und sieben Vertreterinnen und Vertretern der Bildungstechnologie-Industrie in drei Workshops. Die Forschenden wählten bewusst das Wort Capabilities statt Skills oder Kompetenzen, machten nichts davon verbindlich und boten die Liste als Grundlage für weitere Gespräche an statt als umzusetzende Lernergebnisse ([[bearman-capabilities-studying-with-ai-2026|Bearman, 2026]]).
 
 ## Verbindungen zu verwandten Konzepten
 

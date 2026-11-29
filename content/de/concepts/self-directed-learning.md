@@ -2,7 +2,7 @@
 connected_resources: [matt-pocock-skills]
 title: Selbstgesteuertes Lernen
 created: "2026-08-20T06:35:00-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [agency]
 pedagogy: [lifelong-learning, motivation, self-efficacy, self-regulated-learning]
@@ -10,10 +10,14 @@ technology: [generative-ai]
 level: [higher ed, adult learning]
 confidence: high
 translation_of: concepts/self-directed-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-24T10:25:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -54,6 +58,8 @@ Die Forschung dokumentiert beide Seiten der GenAI-SDL-Beziehung.
 - **Gedankenloser Einsatz untergräbt SDL.** [[genai-thoughtless-use-self-directed-learning-2026|Zhao & Gu (2026)]] zeigen, dass der **gedankenlose Einsatz von GenAI** — zu übernehmen, was sie zurückgibt, ohne es zu evaluieren — in zwei Richtungen Schaden anrichtete: Er senkte das SDL von Undergraduates direkt und erodierte zudem [[self-efficacy|Selbstwirksamkeit]] und [[motivation|Motivation]] (das Modell erklärte 75,3% der SDL-Varianz; TUGA β = −0,42). Die negative Wirkung auf Motivation war bei männlichen Studierenden stärker und auf Selbstwirksamkeit stärker bei weiblichen Studierenden. Das verbindet sich mit dem breiteren [[cognitive-offloading|Überabhängigkeitsrisiko]].
 
 - **Ungeführter Einsatz im Bevölkerungsumfang.** Bei 4.062 Lernenden an 136 deutschen Sekundarschulen stiegen aufgabenabschlussorientierter und lernorientierter GenAI-Einsatz beide im Verlauf eines Schuljahres (d = 0,35 und 0,33), wobei nur 5 % der Lernenden die Werkzeuge nie nutzten; geringere Vorleistungen sagten in allen sechs Fächern mehr spätere Nutzung voraus, doch keine der beiden Nutzungsformen sagte spätere Leistungen voraus ([[scherer-self-directed-genai-use-secondary-2026|Scherer et al. (2026)]]).
+
+- **Allgemeine Werkzeuge dienen als selbstgesteuerte Lernhilfen.** In einem Scoping-Review zu KI in der [[medical-education|medizinischen Ausbildung]] über Länder mit niedrigem und mittlerem Einkommen nutzten Lernende in Settings mit niedrigem und oberem mittlerem Einkommen ChatGPT, Google Bard und Perplexity für selbstgesteuertes Lernen, Fall-Szenario-Analysen, Item-Generierung, Sprachaufgaben und bildungsbezogene Kommunikation ([[ma-ai-medical-education-lmic-2026|Ma et al. (2026)]]). Lernende in Ländern mit niedrigem Einkommen griffen zu zugänglichen konversationellen Werkzeugen wie Snapchat AI für Aufgaben, Prüfungsvorbereitung und akademisches Schreiben.
 
 - **Kognitive Auslagerung und Delegation.** [[andragogy-cognitive-delegation-genai-2026|Andragogik und kognitive Delegation]] und [[learning-by-chatting-genai-impact|Lernen durch Chatten mit GenAI]] untersuchen, wie Lernende kognitive Arbeit auf Weisen an KI delegieren können, die die aufwändige Verarbeitung umgehen, die SDL erfordert — ein Versagensmodus ansonsten autonomiestützender Werkzeuge. [[critical-thinking-genai-scaffolding|Kritisches Denken mit GenAI gerüsten]] und [[test-driven-ai-assisted-learning|testgetriebenes KI-unterstütztes Lernen]] modellieren produktivere Designs.
 

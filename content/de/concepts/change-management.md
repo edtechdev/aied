@@ -1,7 +1,7 @@
 ---
 title: Veränderungsmanagement
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 foundations: [ai-education]
 connected_faqs: [institutional-ai-policy, faculty-development-ai]
@@ -9,10 +9,14 @@ level: [higher ed]
 confidence: medium
 institutions: [change-management]
 translation_of: concepts/change-management
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-23T11:40:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -73,6 +77,8 @@ In Institutionen, wo Strategie der Infrastruktur vorausläuft, vervielfacht sich
 **Für [[administrator|Verwaltung]] und [[educational-policy-ai|Politik]] argumentiert die Evidenz für partizipatorische Governance, Infrastrukturinvestition und Kapazitätsaufbau gegenüber aspirativen Strategiedokumenten, und für die Übersetzung nationaler Politik in konkrete Unterstützung von Lehrenden statt des Erlasses von Mandaten von oben. **Für Lehrende** bedeutet Veränderungsmanagement, von Adoptierenden zu erkundungsgetriebenen Experimentierenden überzugehen, [[pedagogical-partnerships|Studierende als Partner]] einzubinden und Reform in dauerhaften pädagogischen Prinzipien zu verankern statt in Werkzeugen, die binnen Monaten obsolet sein können — mit der Einschränkung, dass professionelle Entwicklung einen vollen Designzyklus adressieren muss (Bedarfserhebung, Feedback) statt Werkzeugnutzung allein, wie die [[dot-framework-survey-2026|DOT-Framework-Umfrage]] zeigt.
 
 Eine institutionelle Fallstudie verfolgt einen jahrzehntelangen Diffusionsbogen in der Mathematik des Grundstudiums, von individueller Initiative und Peer-Workshops zu gemeinsamer Fakultätslizenzierung und zentraler Finanzierung ([[flipped-classroom-ai-assessment-math-2026|Law, 2026]]).
+
+[[learning-environments-as-systems|Lernumgebungen als Systeme]] liefert dafür die analytische Grundlage: Eine Veränderungsbemühung, die auf eine Ebene zielt, erzeugt Wirkungen auf den anderen, sodass ein Programm zur Lehrendenentwicklung, das Arbeitsbelastung, Beschaffung oder Politik nie erreicht, die Bedingungen verändert, die darüber entscheiden, ob die neue Praxis überlebt.
 
 Die Umgestaltung eines Kurses verursacht Kosten, die Institutionen einplanen sollten, nicht annehmen: Die Einführung eines KI-integrierten Kurses führte zu etwa 15 bis 20 Stunden Umgestaltungsarbeit pro Kurs, bevor laufende Anpassungen nötig wurden [[packard-thinking-partner-framework-adult-learners-2026|Packard et al. (2026)]].
 - **Engagement erklärt sich aus Kapazität und Disposition, nicht aus Begeisterung.** Ein Rahmenwerk für Assessmentpraxis argumentiert, dass ungleichmäßige GenAI-Einführung vier Bedingungen widerspiegelt — Kapazität, Disposition und die Unterstützungen und Einschränkungen um sie herum —, nicht Widerstand, und dass ein einzelner Workshop Vokabular aufbaut, aber kein Urteil ([[aalhe-capacity-disposition-genai-assessment-2026|Miller, 2026]]). Die fehlende Bedingung zu benennen, sagt einer Institution, ob sie schulen, mit Ressourcen ausstatten oder den Anreiz ändern soll.

@@ -1,7 +1,7 @@
 ---
 title: יושרה אקדמית
 created: "2026-10-12T20:00:00-04:00"
-updated: "2026-11-23T10:00:00-05:00"
+updated: "2026-11-29T13:06:59-05:00"
 connected_faqs: [writing-instruction-ai-best-practices, should-we-use-ai-detectors, redesign-assessment-ai-era, reduce-ai-cheating, addressing-common-misconceptions-ai-education, course-ai-policy, verify-ai-output, group-work-ai, asynchronous-online-courses-ai]
 type: concept
 foundations: [ai-literacy]
@@ -11,10 +11,14 @@ confidence: high
 institutions: [educational-policy-ai, regulation]
 connected_resources: [code-viva, fpds-apps-and-resources, institutional-ai-readiness-pack, process-feedback, student-guide-to-ai, ai-infused-assignment-playbook, designing-university-assessment-ai-2027]
 translation_of: concepts/academic-integrity
-source_updated: "2026-11-24T18:30:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -159,6 +163,8 @@ Benau (2026) מגיע לאותו גבול מהכיוון השני. חלק ניכ
 להעביר לסטודנטים את העט מייצר גבול מחמיר יותר מאשר לכפות אחד. [[rodak-hire-ai-future-focused-literacy-2026|Rodak (2026)]] נתן ל-72 סטודנטים בשלושה מקטעים של קורס חובה בכתיבה עסקית לתואר ראשון לכתוב יחד את מדיניות ה-AI של הקורס, ואז לכתוב תיחום עבודה לעוזר בשם. כל רשימה שללה העתקה-הדבקה לא-מוצהרת, השלמת מטלות בידי העוזר ומקורות מומצאים בידי AI, בעוד 81% שכרו את העוזר לשאלות תרגול והגהה. הקווים נקראו כמחברות ולא כציות, והם הופכים את "מותר לי להשתמש ב-AI" ל"האם זה בתוך התפקיד".
 
 **למיסגור היושרה יש גם תוצאה התנהגותית:** [[habit-over-intention-genai-help-seeking-engineering-2026|Pao et al., 2026]] מצאו שדאגת יושרה אקדמית הייתה המבנה היחיד שהפחית את דחיקת פנייה לאדם לעזרה בידי בינה מלאכותית גנרטיבית בקרב סטודנטים להנדסה בפיליפינים, ולכן מסגור יושרה חינוכי משמר את התמיכה האנושית שאיסור משאיר ללא נגיעה.
+
+השינוי גובה ממחנכים זמן: בנייה מחדש של יחידת הוראה אחת לתואר ראשון בטכנולוגיות מידע ותקשורת (ICT) סביב מבחנים מקוונים קצרים שבועיים, הגשות טיוטה ומצגת בעל-פה בשבוע 11 הניבה עלייה ניכרת בעומס העבודה של המחנכים. המחברים מתייחסים לעלייה הזו כאל מכוונת ולא כמקרית, מכנים את הלחץ שהוקל כ"עייפות AI", וקוראים את העייפות כתסמין של עיצוב הערכה עתיר-סיכון ומוכוון-תוצר ולא של הכלים ([[galea-ai-fatigue-compassionate-practice-2026|Galea, 2026]]).
 
 ## קשרים
 

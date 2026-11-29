@@ -11,12 +11,16 @@ audience: [instructors, faculty developers]
 level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 translation_of: "concepts/curriculum-design"
-source_updated: "2026-11-28T03:30:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-08"
@@ -107,6 +111,8 @@ Opetussuunnitelmatason seuraus mallien kyvykkyydestä on, että tekoälyä vastu
 Rakenne, ei kehotteiden sanamuoto, tekee tekoälyluonnostelusta luotettavaa tuotannossa: [[curriculum-as-code-instructional-design-2026|Paiva (2026)]]:n Curriculum-as-Code-putki karsi kontekstia aggressiivisesti ja tuotti materiaalit osio kerrallaan 28 projektikontekstissa, mikä leikkasi opettajan valmisteluajan noin kahdeksasta kahteen tuntiin opetusta kohden eikä jättänyt käsitteellisiä tai matemaattisia [[hallucination-risk|hallusinaatioita]] [[human-in-the-loop-ai|ihmistarkastuksen]] löydettäviksi.
 
 [[lee-ai-convergence-curriculum-korean-university-2026|Lee, Ha & Lee (2026)]] telakoivat kokonaisen opetussuunnitelman kurssien otannan sijaan ja erottivat eksplisiittisesti tekoälysta puhuvat kurssit (1,5 %) piilevistä kandidaateista, jotka jo olettelivat tekoälyn käyttöä (11,7 %), mittaamisen sille artikulointivajeelle, jota ohjelmatason uudistusargumentit yleensä esittävät ilman mittaamista.
+
+Tutkinnon keskivaiheeseen kohdistuva yhteissuunniteltu vaihtoehto tuotti neljä kyvykkyysluokkaa, jotka rakensivat 16 kandidaatti- ja maisterivaiheen opiskelijaa, 11 opetusta antavaa akateemista työntekijää ja seitsemän koulutusteknologian alan edustajaa kolmessa työpajassa. Tutkijat valitsivat sanan kyvykkyydet sanojen taidot tai kompetenssit sijaan, eivät tehneet mistään pakollista ja tarjosivat luettelon keskustelun jatkamisen perustaksi pikemmin kuin sisällytettäviksi oppimistuloksiksi ([[bearman-capabilities-studying-with-ai-2026|Bearman, 2026]]).
 
 ## Yhteydet liittyviin käsitteisiin
 

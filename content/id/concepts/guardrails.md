@@ -7,12 +7,16 @@ ethics: [ai-sycophancy, bias-mitigation, pedagogical-safety]
 level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/guardrails"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -54,6 +58,8 @@ Demonstrasi empiris tunggal yang paling banyak dikutip adalah [[generative-ai-gu
 ### 1. Pagar pengaman tingkat prompt (pola "petunjuk, bukan jawaban")
 
 Desain GPT Tutor [[generative-ai-guardrails-harm-learning|Bastani]] menunjukkan pola fondasionalnya: prompt menginstruksikan model untuk **memberi petunjuk, bukan jawaban**, dan diisi dengan **informasi spesifik-masalah yang ditulis [[teacher-role|guru]]** (solusi yang benar, kesalahan umum, panduan umpan balik) agar petunjuknya akurat dan dapat diperiksa. Terkait: dialog [[socratic-method|Sokratik]] dan persyaratan [[scaffolding|perancahan]] langkah demi langkah yang memaksa artikulasi siswa sebelum mengungkap keluaran. Ini adalah strategi [[prompt-engineering|rekayasa prompt]] yang mempertahankan [[desirable-difficulties|perjuangan produktif]].
+
+Batas lapisan ini bersifat arsitektural alih-alih tingkat prompt: tutor berbasis prompt tetap reaktif, tidak menyimpan status tentang pengetahuan dan tujuan pembelajar, dan terikat pada satu tugas alih-alih sebuah kurikulum. Pagar pengaman meredam kerugian penggunaan yang tak terstruktur, tetapi makalah itu menempatkan efek terukurnya terhadap pembelajaran mendekati nol dan menemukan keuntungannya justru pada lingkungan yang dirancang ([[khosravi-learning-with-ai-working-alongside-ai-2026|Khosravi, 2026]]).
 
 ### 2. Pembumian pengetahuan (RAG)
 

@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: "স্বয়ংক্রিয় প্রশ্ন-উৎপাদন"
 created: "2026-05-08T10:44:35-04:00"
-updated: "2026-11-25T10:01:39-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 technology: [adaptive-learning, educational-nlp, generative-ai, llm, personalized-learning]
 assessment: [assessment, automated-assessment, automated-question-generation, educational-measurement, formative-assessment]
@@ -12,9 +12,13 @@ methods: [ai-ed-evaluation]
 connected_concepts: [llm, generative-ai, educational-nlp, automated-assessment, automated-essay-scoring, assessment, formative-assessment, adaptive-learning, personalized-learning, knowledge-tracing, student-modeling, rag, human-in-the-loop-ai, educational-measurement, item-response-theory, hallucination-risk, ai-ed-evaluation, benchmark, scaffolding, intelligent-tutoring, ai-education]
 connected_articles: [genai-medical-education-transformation-review-2026, assessing-quality-ai-generated-exams-field-2025, generate-then-validate-question-gen, kt4eqg-personalized-question-generation, llm-question-generation-deaf-hard-of-hearing-2026, llm-educational-question-cognitive-depth, slidesqaqa-pedagogical-question-generation, code-gen, nsmq-riddles-science-math-benchmark, taklif-ai-interest-based-personalized-assignments, llm-difficulty-calibration-programming-exams-2026, self-referential-l2-writing-llm-assessment, cross-dataset-bloom-question-classification, llm-chatbots-cs-multiple-choice, socratic-tests-conversational-assessment, llm-turing-test-italian-legal-exams-2026, razavi-powers-item-difficulty-llm-2026, proiqa-math-item-quality-assessment-2026, colearn-agentic-tutor-co-learning-loop-2026, automated-constructive-assessment-hdr-llm-2026, student-llm-use-ai-question-difficulty-data-science-2026, bloom-classifier-ai-assisted-questions-2026, vogt-ai-mcq-recognition-medical-assessment-2026, rodemer-ai-generated-mcq-chemistry-assessment-2026, islam-human-vs-ai-sba-dental-2026, cassano-llm-mcq-video-transcripts-2026]
 translation_of: concepts/automated-question-generation
-source_updated: "2026-11-24T09:30:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: tencent/hy4-flash:free
     role: translation
     date: "2026-11-25"
@@ -22,6 +26,7 @@ ai_assist:
 ---
 
 *ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।*
+
 > **স্বয়ংক্রিয় প্রশ্ন-উৎপাদন (AQG)** — উৎস উপাদান বা শিক্ষণ লক্ষ্য থেকে স্বয়ংক্রিয়ভাবে [[assessment|শিক্ষামূলক মূল্যায়ন]] আইটেম (বহু-পছন্দ, সংক্ষিপ্ত-উত্তর, ফাঁকা-পূরণ, কোডিং এবং কর্মক্ষমতা প্রশ্ন) তৈরিতে এআই, বিশেষত এনএলপি এবং [[llm|বড় ভাষা মডেল (LLMs)]]-এর ব্যবহার। AQG বৃহৎ পরিসরে মূল্যায়ন সম্ভব করে — [[formative-assessment|গঠনমূলক]] কুইজ, অভিযোজিত অনুশীলন এবং অনুশীলন আইটেম তৈরি করে — কিন্তু আইটেম ধরনভেদে গুণমান নাটকীয়ভাবে পরিবর্তিত হয় এবং কল্পিত বা দুর্বলভাবে ক্রমাঙ্কিত প্রশ্ন এড়াতে যাচাই প্রয়োজন। এটি [[automated-assessment|স্বয়ংক্রিয় মূল্যায়ন]]-এর একটি মূল উপাদান এবং [[adaptive-learning|অভিযোজিত শিক্ষণ]] ও [[personalized-learning|ব্যক্তিগতকরণ]]-এর একটি গুরুত্বপূর্ণ সক্ষমক।
 
 ## বিবেচনার প্রশ্ন
@@ -52,6 +57,7 @@ ai_assist:
 - **RAG-ভিত্তিক, মানব তত্ত্বাবধান-সহ ব্যবস্থা:** [[code-gen|CODE-GEN]] [[rag|পুনরুদ্ধার-বর্ধিত]] উৎপাদনকে [[human-in-the-loop-ai|মানব তত্ত্বাবধান]] পর্যালোচনার সাথে মিলিয়ে [[automated-assessment|বহু-পছন্দের মূল্যায়ন]] তৈরি করে।
 - **প্রতিলিপি-থেকে-আইটেম পাইপলাইন:** [[cassano-llm-mcq-video-transcripts-2026|Cassano et al. (2026)]] ভিডিও প্রতিলিপি বিষয় অনুযায়ী খণ্ডিত করে, ধারণাগুলো Essential, Supporting বা Organizational হিসেবে নিষ্কাশন ও শ্রেণীবদ্ধ করে, এবং GPT-4o দিয়ে প্রতিটি অপরিহার্য ধারণা থেকে একটি করে বহু-পছন্দ প্রশ্ন তৈরি করে। প্রম্পটে Item-Writing Flaws চেকলিস্ট অন্তর্ভুক্ত করা হয়, ফলে এটি পরবর্তীতে প্রয়োগকৃত ফিল্টার নয়, বরং একটি উৎপাদন সীমাবদ্ধতা।
 - **[[benchmark|বেঞ্চমার্ক]] ও মূল্যায়ন:** [[nsmq-riddles-science-math-benchmark|এনএসএমকিউ ধাঁধা]] প্রশ্ন-উৎপাদন ও যুক্তি ব্যবস্থা মূল্যায়নের জন্য বৈজ্ঞানিক/গাণিতিক ধাঁধার একটি বেঞ্চমার্ক প্রদান করে।
+- **ব্যক্তিগত জমার উপর শর্তাধীন:** [[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam, Datta ও Chowdhury (2026)]] একটি বিষয়, পাঠ্যবই বা আইটেম-ব্যাংক থেকে নয়, বরং একজন শিক্ষার্থীর নিজের অ্যাসাইনমেন্ট থেকে আইটেম উৎপন্ন করেন, যেখানে Bloom স্তরকে ক্রমবিন্যাসের সীমা ধরা হয় এবং প্রশ্ন করার আগে একটি শিক্ষক-পর্যালোচনা গেট থাকে। শিক্ষার্থী-নির্দিষ্ট এই অ্যাঙ্করই এটিকে [[knowledge-tracing|জ্ঞান ট্রেসিং]] ও ভুল ধারণা-আবদ্ধ পন্থা থেকে আলাদা করে: আইটেমটি শিক্ষার্থী প্রকৃতপক্ষে যে কাজ তৈরি করেছে তার সঙ্গে বাঁধা। আইটেমের গুণমান আলাদা দাবি, এবং এই গবেষণা তা পরীক্ষা করে না।
 
 ## যাচাই ও গুণমান
 
@@ -73,6 +79,7 @@ AQG-তে প্রধান চ্যালেঞ্জ হলো **গুণ�
 - **আইটেম-লেখার [[rubrics|রুব্রিক]] পর্ব সামঞ্জস্যের আগে আসে।** সাতাশটি GPT-4-উৎপন্ন রসায়ন আইটেম গড়ে 22টি বাইনারি আইটেম-লেখার মানদণ্ডের 87.71% পূরণ করেছে, কিন্তু মাত্র 33.33% বিশেষায়িত ভাষা কমিয়েছে এবং 48.15% বিকল্প দৈর্ঘ্য সামঞ্জস্য করেছে, এবং দক্ষতা-স্তরের সামঞ্জস্য Rasch-নির্দেশিত অসুবিধার সাথে 25.93% নিখুঁত মিলে পৌঁছেছে ([[rodemer-ai-generated-mcq-chemistry-assessment-2026|Rodemer et al. (2026)]])। যে যাচাইটি গুরুত্বপূর্ণ তা হলো প্রান্তিক অসুবিধা, চেকলিস্ট নয়।
 
 - **স্বয়ংক্রিয়ভাবে জ্ঞান-স্তর লেবেল করা উৎপন্ন আইটেমে স্থানান্তরিত হয় না।** একটি কিউরেটেড আইটেম ব্যাংকে প্রশিক্ষিত Bloom taxonomy ক্লাসিফায়ার এআই-উৎপন্ন প্রশ্নে ভেঙে পড়েছে — বণ্টনের ভেতরে macro F1 0.88 থেকে বণ্টনের বাইরে 0.48 ও 0.20 — কারণ উৎপন্ন আইটেমে গড়ে অনেক বেশি শব্দ (18.2 বনাম 9.3) এবং কিউরেটেড কর্পাসের সাথে তাদের Bloom ট্রিগার ক্রিয়াপদের মাত্র মধ্যক 10.5% ভাগ করে, আরেকটি কাছাকাছি সেটের ক্ষেত্রে 35.1%। লেবেলকৃত বণ্টন-বাইরে ডেটা দিয়ে পুনরায় প্রশিক্ষণই বৃহত্তম একক লাভ, প্রায় N > 1,000 লেবেলকৃত নমুনার থ্রেশহোল্ডে ([[bloom-classifier-ai-assisted-questions-2026|Castanares et al., 2026]])।
+- Gemini-2.5-flash 315টি Python ডেটা-সায়েন্স Parsons সমস্যার জন্য 1,260টি অর্থগত বিভ্রান্তিকর বিকল্প উৎপন্ন করেছে, এবং 750টি (59.52%) প্রতিটি অন্তর্ভুক্তি-যাচাই পাস করেছে: অর্ধেকের সামান্য বেশি কম্পাইল হয়েছে, আর যেগুলো কম্পাইল হয়েছে তাদের 90.78% প্রোগ্রামের আউটপুটও বদলে দিয়েছে ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]])।
 
 ## অভিযোজনী ও ব্যক্তিকেন্দ্রিক শিখনে ভূমিকা
 

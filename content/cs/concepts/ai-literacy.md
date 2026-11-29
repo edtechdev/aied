@@ -1,7 +1,7 @@
 ---
 title: "Gramotnost v oblasti AI"
 created: "2026-10-15T15:40:00-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 foundations: [academic-integrity, ai-education, ai-literacy, educational-development]
 technology: [generative-ai, llm]
@@ -11,10 +11,14 @@ connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence, faculty-ai-com
 confidence: high
 connected_resources: [education-agent-skills, eduprompts, mglearn, onmicro-ai, playlab, pressing-prompts, student-guide-to-ai, vibes-diy, fpds-apps-and-resources, okstate-ai-oer-case-studies-doers-2026, luddy-ai-teaching-gallery]
 translation_of: "concepts/ai-literacy"
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "*Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -40,6 +44,7 @@ connected_articles: [age-tiered-ai-literacy-guidebooks-2026, ago-prompt-literacy
 connected_videos: [a-new-ai-literacy]
 connected_podcasts: [ai-literacy-output-versus-system, performance-illusion]
 ---
+
 *Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím.*
 
 > **Gramotnost v oblasti AI** — znalosti, dovednosti a kritické dispozice potřebné k porozumění, hodnocení a efektivnímu používání [[ai-technologies|AI technologie]] ve vzdělávacích kontextech. Gramotnost v oblasti AI zahrnuje základní porozumění toho, jak AI funguje, praktickou kompetenci v používání AI nástrojů, kritické [[ai-ed-evaluation|hodnocení AI]] výstupů a etické povědomí o společenských důsledcích AI.
@@ -103,6 +108,8 @@ Disciplinární verifikace zvedá laťku ještě výše. [[vega-baudrit-genai-un
 **Sada dimenzí závisí na tom, koho učíme.** [[feng-ai-literacy-psychological-dimensions-2026|Feng a Carolus (2026)]] prošli 2642 záznamů a zúžili je na 58 studií školního vzdělávání a našli tři konstrukty pod jedním názvem: šest dimenzí pro učitele, osm pro studenty a rozhodovací sadu pro administrátory. Znalosti a dovednosti v oblasti AI, etika a společenské důsledky, kompetence v generativní AI a psychologická dimenze jsou společné všem třem. Psychologická dimenze se dělí na kognitivní prvky — uvažování ve 20 studiích, [[metacognition|metakognici]] v 8, kognitivní připravenost v 7 — a nekognitivní, s postoji v 16, [[self-efficacy|sebeúčinností]] v 9, motivací v 9 a emoční připraveností v 6.
 
 Nedávná moderovaná mediace dává tomuto vývojovému tvrzení mechanismus. [[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan, Fang a Zou]] dotazovali 421 vysokoškolských studentů a zjistili, že [[feedback|gramotnost ve zpětné vazbě]] nesla 71,98 % souvislosti mezi používáním GenAI a sebeposuzovaným kritickým myšlením, přičemž přímá cesta se po vstupu mediátoru stala nevýznamnou. Reflexivní myšlení moderovalo strukturu: při vysoké reflexi efekt probíhal téměř výhradně přes [[feedback-literacy|gramotnost ve zpětné vazbě]], zatímco při nízké reflexi bylo používání přímo spojeno s kritickým myšlením — vzorec, který by ryze dovednostní výklad mylně četl jako přínos.
+
+Kalibrace má druhý předmět: nejen jak dalece důvěřovat výstupu, ale co ospravedlňuje absence důkazů. Verdikt o novosti — „nenašel jsem žádnou předchozí práci, která by tento argument vznesla; zdá se nový" — spojuje hledání, srovnání a inferenci z nenalezení, a všechny tři mohou selhat nezávisle, takže tatáž věta může být dobře kalibrovaná ohledně hledání a špatně kalibrovaná ohledně tvrzení ([[bellingham-novelty-assessment-ai-literacy-2026|Bellingham & Alrofiai, 2026]]). Disciplína, kterou z toho odvozují, je kalibrace tvrzení — hledej víc, nebo tvrď méně — a mění dovednost promptování v úsudek o tom, co vyšetřování za odpovědí unese.
 
 ## Jak se gramotnost v oblasti AI rozvíjí
 

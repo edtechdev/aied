@@ -1,16 +1,20 @@
 ---
 title: "Apprentissage adaptatif"
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 pedagogy: [scaffolding]
 technology: [cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, student-modeling]
 confidence: high
 translation_of: concepts/adaptive-learning
-source_updated: "2026-11-22T12:23:33-05:00"
+source_updated: "2026-11-24T09:30:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -61,6 +65,8 @@ Une revue PRISMA 2020, qui a passé au crible 959 enregistrements pour retenir 2
 
 C'est l'adoption, et non le mécanisme d'adaptation, qui constituait la contrainte déterminante dans un essai contrôlé randomisé mené sur deux ans dans un district : la réduction de l'inscription à une seule étape a fait passer l'adoption dès la première session d'environ 45% à 83%, sur la seule base de changements de conception, et les gains en intention de traiter ont crû à mesure que l'adoption augmentait ([[virtual-tutoring-computer-assisted-learning-takeup-2026|Oreopoulos et al. (2026)]]).
 
+- **Vérifier le contrefactuel avant de créditer l'adaptativité.** Dans un [[rct|ECR]] enregistré portant sur 8,647 étudiants de 105 écoles primaires rurales de Chine, un programme d'enseignement assisté par ordinateur (CAL) [[adaptive-learning|adaptatif]] piloté par l'IA a été apparié à une version non adaptative sur le contenu, le matériel, l'horaire, la ludification et la rétroaction. L'adaptativité seule a produit -0.037 ET par rapport au CAL ordinaire, l'intervalle excluant un effet positif significatif ([[ma-ai-cal-rct-rural-china-2026|Ma et al., 2026]]).
+
 Une revue conforme à PRISMA de 44 études constate que la littérature sur l'engagement est biaisée vers l'[[student-engagement|engagement comportemental]] et la plus mince sur l'engagement agentique, et rend compte d'un effet de nouveauté — l'engagement déclinant dans le temps dans les études longitudinales portant sur ALEKS et W-Pal, une fois passée la nouveauté de l'outil ([[simon-student-engagement-adaptive-learning-2026|Simon, Zeng & Fryer (2026)]]).
 
 ## L'ère de l'IA : l'adaptation fondée sur les LLM et ses risques
@@ -95,6 +101,7 @@ L'apprentissage adaptatif est fréquemment confondu avec l'[[personalized-learni
 - **Une mémoire en boucle fermée couple le tutorat à la pratique.** [[zhao-deeptutor-agentic-personalized-tutoring-2026|DeepTutor]] stocke une forêt de traces à trois niveaux des erreurs d'un étudiant, ce qui permet aux faiblesses révélées pendant le tutorat de façonner la question générée suivante, soit +10,8 % sur les mesures personnalisées et +29,4 % sur le raisonnement agentique général.
 
 ## Implications pour la pratique
+
 **Pour les enseignants et les concepteurs**
 
 - Définir la maîtrise par ce que vous avez besoin de voir vrai, non par ce que la plateforme peut voir. Le gain d'atteinte de 28,7 points sans amélioration du transfert est le mode de défaillance contre lequel concevoir : si le critère est trois d'affilée, trois d'affilée est ce que vous obtiendrez.

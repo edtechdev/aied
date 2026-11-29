@@ -8,12 +8,16 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 methods: [research-methods-aied]
-updated: "2026-11-08T14:09:36-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/technology-acceptance-model"
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -43,7 +47,7 @@ connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, high-school-genai-ac
 ## Keluarga model
 
 ### Technology Acceptance Model (TAM)
-Diusulkan oleh Davis (1989), TAM menjelaskan adopsi melalui dua keyakinan inti — **Persepsi Kegunaan (PU)** dan **Persepsi Kemudahan Penggunaan (PEOU)** — yang membentuk **Sikap (ATT)** pengguna, lalu **Niat Perilaku (BI)**, lalu penggunaan aktual. Berlandaskan teori sistem informasi (diadaptasi dari Theory of Reasoned Action), TAM telah menjadi kerangka dominan untuk adopsi [[generative-ai|GenAI]] dalam pendidikan. Dalam penelitian GenAI pendidikan, kerangka ini sering diperluas dengan [[ai-literacy|literasi AI]], [[trust|kepercayaan]], pengaruh sosial, [[self-determination-theory|penentuan diri]], dan **penggunaan kritis** untuk menangkap kompleksitas adopsi di luar penyerapan sederhana.
+Diusulkan oleh Davis (1989), TAM menjelaskan adopsi melalui dua keyakinan inti — **Persepsi Kegunaan (PU)** dan **Persepsi Kemudahan Penggunaan (PEOU)** — yang membentuk **Sikap (ATT)** pengguna, lalu **Niat Perilaku (BI)**, lalu penggunaan aktual. Berlandaskan [[learning-environments-as-systems|teori sistem informasi]] (diadaptasi dari Theory of Reasoned Action), TAM telah menjadi kerangka dominan untuk adopsi [[generative-ai|GenAI]] dalam pendidikan. Dalam penelitian GenAI pendidikan, kerangka ini sering diperluas dengan [[ai-literacy|literasi AI]], [[trust|kepercayaan]], pengaruh sosial, [[self-determination-theory|penentuan diri]], dan **penggunaan kritis** untuk menangkap kompleksitas adopsi di luar penyerapan sederhana.
 
 ### UTAUT / UTAUT2 / UTAUT3
 **Unified Theory of Acceptance and Use of Technology** menggabungkan TAM dengan delapan model sebelumnya menjadi empat determinan inti — ekspektasi kinerja, ekspektasi usaha, pengaruh sosial, dan kondisi fasilitasi (dengan UTAUT2 menambahkan motivasi hedonis, nilai harga, dan kebiasaan; UTAUT3 menambahkan keinovasian personal). Basis pengetahuan menerapkan UTAUT pada populasi guru dan siswa: [[mathematics-teachers-chatbot-motivation-2026|guru matematika sekolah menengah Austria]] (UTAUT dengan 448 guru), [[pre-service-science-teachers-ai-perceptions-2026|calon guru sains di Ghana]] (UTAUT + TPB), dan [[tian-genai-learning-adoption-pathways-2026|siswa di Lesotho]] (UTAUT3 + ARCS, menggunakan PLS-SEM dan fsQCA). [[jacome-vasconez-chatgpt-adoption-xai-2026|Jácome-Vásconez et al.]] memperluas UTAUT2 dengan explainable AI (Random Forest, SHAP, NCA, IPMA, K-Means) untuk 522 mahasiswa universitas, menemukan **kebiasaan** sebagai prediktor terkuat niat ChatGPT dan menunjukkan bahwa **ekspektasi usaha adalah kondisi perlu alih-alih pendorong linear** — hasil yang hanya terlihat ketika XAI melengkapi regresi.
@@ -86,7 +90,7 @@ Menambahkan kapabilitas keluarga [[tpack|TPACK]] di samping kerangka keyakinan s
 
 Dalam studi wawancara dua gelombang atas 22 fakultas, mengetahui lebih banyak tentang AI membuat sebagian menjadi lebih hati-hati alih-alih lebih menerima, membalik arah yang diasumsikan model dari pengalaman ke kemudahan penggunaan ([[stalboerger-faculty-perceptions-2026|Stalboerger et al., 2026]]).
 
-Bahkan kemenangan antarmuka yang bersih belum tentu menggerakkan niat: ketika orang dewasa berusia 18 hingga 25 tahun mencari informasi program universitas melalui chatbot berbumi atau situs web program tersebut. Setiap ukuran perseptual mengunggulkan chatbot sementara niat perilaku untuk memakainya lagi tidak berbeda, dan kesiapan teknologi memoderasi besarnya keunggulan, dengan pengguna yang paling tidak nyaman paling sedikit memperoleh manfaat ([[ai-conversational-interfaces-information-seeking-2026|Goebert et al., 2026]]).
+Bahkan kemenangan antarmuka yang bersih belum tentu menggerakkan niat: ketika orang dewasa berusia 18 hingga 25 tahun mencari informasi program universitas melalui [[conversational-ai|chatbot]] berbumi atau situs web program tersebut. Setiap ukuran perseptual mengunggulkan chatbot sementara niat perilaku untuk memakainya lagi tidak berbeda, dan kesiapan teknologi memoderasi besarnya keunggulan, dengan pengguna yang paling tidak nyaman paling sedikit memperoleh manfaat ([[ai-conversational-interfaces-information-seeking-2026|Goebert et al., 2026]]).
 
 ## Batas dan perluasan
 
@@ -100,13 +104,13 @@ Perluasan terbaru membalik arah yang biasa, menempatkan keyakinan motivasional [
 
 **Kegunaan dapat milik pada kumpulan tugas, bukan pada alatnya.** Dalam empat kelompok fokus dengan 26 mahasiswa STEM, papan diskusi yang sama sepadan dengan waktu mereka ketika prompt meminta penerapan atau menunjukkan cara teman sebaya berpikir, dan menjadi pekerjaan rutin ketika meminta penyataan ulang ([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner dan Nugent, 2026]]). Para penulis menyatakan kesimpulannya sebagai klaim TAM: kegunaan yang dipersepsikan melekat pada cara prompt dibangun, bukan pada keberadaan papan diskusi.
 
-**Kesesuaian tugas–teknologi sebagai jalur paralel, dan keniscayaan sebagai pertanyaan terpisah.** Sebagian besar perluasan di atas menambahkan konstruk *di dalam* model keyakinan. Satu kerangka saudara yang jarang dibawa studi TAM adalah Task–Technology Fit, yang menanyakan apakah kapabilitas alat cocok dengan tuntutan tugas spesifik. [[chu-design-students-ai-agent-tam-ttf-2026|Chu dan Liu (2026)]] menggabungkan keduanya pada 405 mahasiswa pascasarjana desain di universitas Tiongkok, dan kesesuaian bertindak sebagai rute kedua menuju sikap alih-alih determinan kegunaan.
+**Kesesuaian tugas–teknologi sebagai jalur paralel, dan keniscayaan sebagai pertanyaan terpisah.** Sebagian besar perluasan di atas menambahkan konstruk *di dalam* model keyakinan. Satu kerangka saudara yang jarang dibawa studi TAM adalah Task–Technology Fit, yang menanyakan apakah kapabilitas alat cocok dengan tuntutan tugas spesifik. [[chu-design-students-ai-agent-tam-ttf-2026|Chu dan Liu (2026)]] menggabungkan keduanya pada 405 mahasiswa [[graduate-education|pascasarjana]] desain di universitas Tiongkok, dan kesesuaian bertindak sebagai rute kedua menuju sikap alih-alih determinan kegunaan.
 
 Karakteristik tugas mengumpan kesesuaian pada β = 0.322 dan karakteristik teknologi pada β = 0.266. Kesesuaian lalu mengumpan sikap pada β = 0.224, di samping persepsi kegunaan (0.376) dan persepsi kemudahan penggunaan (0.185), dan sikap mengumpan niat pada β = 0.388. Efikasi diri membawa koefisien hulu terbesar, 0.458 pada kegunaan dan 0.394 pada kemudahan penggunaan. Kenikmatan yang dipersepsikan menaikkan kemudahan penggunaan (0.220) dan membiarkan kegunaan tak tersentuh (−0.033, p = 0.483) — perpecahan instrumental/afektif yang tidak digambar model klasik.
 
 Tambahan metodologisnya adalah bagian yang lebih mudah dipindahkan. Jaringan perceptron multilapis mereproduksi peringkat kepentingan PLS-SEM pada keempat model. Analisis kondisi perlu kemudian menemukan hanya dua lantai: efikasi diri untuk kegunaan (d = 0.125, p = 0.015) dan sikap untuk niat (d = 0.132, p < 0.001). Sikap pada 22.1%, 34.3%, dan 46.4% skalanya diperlukan untuk niat pada 80%, 90%, dan 100%, sehingga sikap berperilaku sebagai gerbang alih-alih bobot, yang merupakan klaim berbeda dari koefisien jalur 0.388. Kehati-hatiannya ada pada luaran: R² = 0.150 dan Q² = 0.011 untuk niat mengatakan sepuluh jalur yang dihipotesiskan meninggalkan sebagian besar varians di tempat lain.
 
-**Fitur desain di hulu keyakinan, dan kepentingan yang bukan keniscayaan.** [[zhang-ai-enhanced-systems-adoption-ann-nca-2026|Zhang, Xin dan Qing (2026)]] menempatkan enam fitur sistem di depan dua keyakinan TAM untuk 301 mahasiswa universitas Tiongkok, meminjam kerangka stimulus–organisme–respons. Personalisasi dan interaktivitas hanya menggerakkan persepsi kegunaan, sementara kecerdasan dan kelengkapan konten hanya menggerakkan kemudahan penggunaan. Daya tanggap menggerakkan keduanya; antropomorfisme tidak menggerakkan keduanya. Model itu menjelaskan R² = 0.244 niat (SRMR = 0.033), dengan kemudahan penggunaan di depan kegunaan pada niat (β = 0.340 berbanding 0.265). Kepentingan jaringan yang divalidasi silang sepuluh lipat setuju, memeringkat kemudahan penggunaan pada 100% berbanding 84.70% untuk kegunaan.
+**Fitur desain di hulu keyakinan, dan kepentingan yang bukan keniscayaan.** [[zhang-ai-enhanced-systems-adoption-ann-nca-2026|Zhang, Xin dan Qing (2026)]] menempatkan enam fitur sistem di depan dua keyakinan TAM untuk 301 mahasiswa universitas Tiongkok, meminjam kerangka stimulus–organisme–respons. [[personalized-learning|Personalisasi]] dan interaktivitas hanya menggerakkan persepsi kegunaan, sementara kecerdasan dan kelengkapan konten hanya menggerakkan kemudahan penggunaan. Daya tanggap menggerakkan keduanya; antropomorfisme tidak menggerakkan keduanya. Model itu menjelaskan R² = 0.244 niat (SRMR = 0.033), dengan kemudahan penggunaan di depan kegunaan pada niat (β = 0.340 berbanding 0.265). Kepentingan jaringan yang divalidasi silang sepuluh lipat setuju, memeringkat kemudahan penggunaan pada 100% berbanding 84.70% untuk kegunaan.
 
 Analisis kondisi perlu kemudian memisahkan pengaruh dari persyaratan. Kemudahan penggunaan, prediktor berperingkat teratas, gagal sepenuhnya (d = 0, p = 0.592). Kegunaan perlu tetapi kecil (d = 0.027, p = 0.011). Para penulis membaca perpecahan itu sebagai peringatan agar tidak memperlakukan koefisien jalur sebagai lantai. Koefisien yang kuat mengatakan satu unit kemudahan membeli niat secara rata-rata; hanya keniscayaan yang mengatakan apakah keyakinan lain dapat absen.
 
@@ -116,7 +120,11 @@ Kaitan risiko dengan penggunaan juga bergantung pada sistem: di antara 49 sistem
 
 **Ekspektasi kinerja dapat membawa hubungan yang dibaca riset penerimaan sebagai niat menggunakan.** Dalam [[kim-overtrust-ai-literacy-2026|Kim, Kim dan Zhang (2026)]] ekspektasi kinerja memprediksi overtrust AI pada B = 0.6107 dan merupakan mediator pertama yang melaluinya efikasi diri, motivasi intrinsik, dan [[motivation|motivasi ekstrinsik]] mencapai overtrust. Jalur tak langsung yang hanya melalui ekspektasi bersifat positif untuk ketiga prediktor, 0.1355 (95% CI [0.0542, 0.2330]) untuk efikasi diri, sehingga ekspektasi bukan sekadar memprediksi apakah siswa akan menggunakan alat tersebut.
 
+Dalam survei atas 521 mahasiswa sarjana bisnis di Mesir, [[emadeldeen-ai-intention-business-tam-2026|EmadEldeen et al. (2026)]] menemukan sikap sebagai jalur terkuat menuju niat dan kecemasan berasosiasi positif dengan persepsi kemudahan penggunaan — yang dibaca para penulis sebagai kontekstual, bukan pembalikan umum.
+
 ## Miskonsepsi Umum
+
+**Keluarga niat memiliki anggota kedua.** [[theory-of-planned-behavior|Teori perilaku terencana]] mempertahankan apa yang TAM lepaskan: harapan orang-orang yang penting, dan rasa kontrol orang itu atas bertindak sama sekali. Studi di sini sering menggabungkan keduanya, dan penggabungan itu layak dinamai, karena tuasnya berbeda — alat yang tampak berguna bisa tetap tidak terpakai jika siswa menduga teman sebayanya tidak menyetujui atau ragu bahwa mereka dapat mematuhinya tanpa penalti.
 
 - **"Konstruk TAM menjelaskan adopsi."** [[socio-cognitive-genai-adoption-engineering-2026|Asag dan Al Mamun]] mengintegrasikan TAM dengan UTAUT untuk mahasiswa teknik di Bangladesh dan menjelaskan **64% dari** variansnya. Besar sekaligus tidak lengkap: sekitar sepertiga dari apa yang mendorong adopsi berada di luar konstruk penerimaan klasik.
 - **"Model penerimaan tidak perlu modifikasi domain."** Menambahkan **persepsi otonomi artifisial** — seberapa mandiri guru meyakini GenAI dapat menjalankan tugas instruksional yang ditugaskan — dan **penghindaran risiko** pada konstruk klasik mengubah model secara material. Konstruk aslinya dibangun untuk alat tanpa agensi, dan GenAI memiliki agensi yang dipersepsikan.

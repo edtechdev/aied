@@ -1,17 +1,21 @@
 ---
 title: 진로 개발과 준비도
 created: "2026-08-25T07:46:00-04:00"
-updated: "2026-11-08T00:14:58-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [anxiety-and-stress, professional-training]
 level: [higher ed, adult learning]
 confidence: high
 translation_of: concepts/career-development-and-readiness
-source_updated: "2026-11-15T09:05:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -37,6 +41,8 @@ connected_articles: [ai-free-gates-engineering-students-india-2026, boyd-swan-em
 
 AI가 직업을 변화시키면서 교육의 진로 개발에서의 역할은 자격 증명 부여에서 **적응력**을 기르는 쪽으로 넓어졌습니다. 즉, 변화하는 역할들 사이를 항해하고, 조정하며, 성장하는 능량입니다. 이 개념은 교육을 취업 가능성과 연결하고 [[anxiety-and-stress|불안과 스트레스]]와 맺어집니다. 진로 적응력이 더 강한 학생들은 AI 불안을 덜 경험합니다.
 
+[[deskilling|탈숙련]]을 무시하는 준비도 주장은 그것이 서술하는 기술보다 오래 살아남을 수 있습니다.
+
 ## 진로 개발과 준비도가 지식베이스에 나타나는 양상
 
 - **진로 적응력은 AI 불안을 줄입니다.** [[wang-career-adapt-abilities-ai-anxiety-english-2026|Wang(2026)]]은 진로 적응력이 영어 전공자들의 AI 불안을 유의미하게 부적으로 예측하며, 핵심 자아 평가가 그 관계를 부분적으로 매개함을 보입니다. 적응력이 낮은 집단은 가장 높은 AI 불안을 나타냈습니다. [[duan-ai-anxiety-career-decisions-college-2026|Duan et al.]]은 SEM으로 그 기제를 확인합니다. AI 불안이 진로 적응력의 침식을 통해 진로 결정을 크게 손상시키며(전체 효과의 63.35%), 자기효능감은 제한적인 완충 역할만 했습니다. [[ustun-ai-anxiety-job-finding-anxiety-2026|Üstün & Danacıoğlu]]는 AI 불안과 부정적 AI 태도가 1,057명의 학생들 사이에서 졸업 후 취업 불안을 예측하며, 여학생, 사회과학 전공, 2학년이 가장 큰 영향을 받는다고 덧붙였습니다. [[dag-ai-perceptions-career-anxiety-health-2026|Dağ et al.]]는 이를 보건과학 학생들(821명, r = 0.233)로 확장했습니다. 따라서 진로 준비도는 [[anxiety-and-stress|진로 관련 AI 불안]]에 대해 경험적으로 검증된 완충 장치입니다.
@@ -56,6 +62,7 @@ AI가 직업을 변화시키면서 교육의 진로 개발에서의 역할은 �
 - **인력 전이.** [[post-covid-ict-career-aspirations|ICT 진로 포부]] 연구는 기술 변화에 대한 반응으로 학생들의 진로 의도가 어떻게 이동하는지를 살핍니다.
 - **이론적 토대.** [[kim-ai-anxiety-comprehensive-analysis|AI Anxiety 종합 분석]]은 **AI에 의한 대체에 대한 두려움**을 AI 불안의 주요 동인으로 지목합니다. 이것이 이 개념이 정면으로 다루는 진로 차원입니다.
 - **LLM 진로 조언에는 서구적 기본값이 깔려 있습니다.** 아프리카 10개국에서 초급 컴퓨팅 일자리가 무엇을 요구하는지 물었을 때, 여섯 개 모형이 지역 생태계, 언어 요구, 국가 정책을 인식한 것은 35.4%에 불과했습니다. 그래서 기술적 조언은 전이되지만 맥락은 전이되지 않습니다([[eze-llm-career-guidance-african-computing-2026|Eze, Lunn, Berhane(2026)]]).
+- 준비도의 일부는 돈으로 살 수 있는 수행입니다. 말하기 기술 면접은 채용 관문이며, 이에 대한 인간 코칭은 시간당 \$150–\$300에 이르러 대부분의 학생에게 예행연습을 값으로 매겨 배제하는 반면, 코딩 플랫폼은 알고리즘을 조용히 훈련시킵니다. 그래서 다중 에이전트 예행연습 플랫폼은 형평성 조치로 틀이 잡히지만, 그 증거는 채용 결과가 아니라 사용성과 스트레스에 관한 30분짜리 실험실 연구입니다([[fernando-multi-agent-scaffolding-articulation-gap-2026|Fernando, 2026]]).
 
 ## 보호적이면서 발달적인 목표로서의 진로 준비도
 

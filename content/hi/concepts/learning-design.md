@@ -1,7 +1,7 @@
 ---
 title: "सीखने का डिज़ाइन"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-11-29T13:13:17-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role]
 pedagogy: [scaffolding]
@@ -12,10 +12,14 @@ connected_faqs: [top-10-findings-ai-education-instructors, incorporating-ai-lite
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library]
 translation_of: concepts/learning-design
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: revision
     date: "2026-09-22"
@@ -97,6 +101,8 @@ connected_podcasts: [friction-is-your-friend]
 सीखने का डिज़ाइन वह लीवर है जो निर्णय लेता है कि AI [[learning-gains|सीखने के लाभ]] पैदा करता है या केवल AI-फुलाए हुए प्रदर्शन। ज्ञानकोष का साक्ष्य इस पर संगत है: **वही AI उपकरण इस बात पर निर्भर करते हुए कि सीखने का अनुभव इसके इर्द-गिर्द कैसे डिज़ाइन किया जाता है, बड़े लाभ या शुद्ध हानि देता है।** [[instructional-guidance-genai-learning|हौ सहित]] ने दिखाया कि सीखने के सिद्धांत में आधारित एक पाँच-चरण प्रॉम्प्टिंग ढाँचा ने उच्च-क्रम संज्ञानात्मक परिणामों को महत्वपूर्ण रूप से सुधारा, जबकि AI तक अकेले पहुँच ने नहीं; [[genai-mindtool-generative-learning|माइंडटूल]] और [[airis-cognitively-activated-ai-physics-2026|AIRIS]] ढांचे शिक्षार्थी के संज्ञानात्मक काम को संरक्षित करते हैं ताकि टिकाऊ लाभ (कार्य-दक्षता के बजाय) परिणामस्वरूप हों। [[learning-gains|अधिगम लाभ]] की रक्षा करने वाले डिज़ाइन चुनाव — स्कैफ़ोल्डिंग जो एक छात्र प्रयास की आवश्यकता रखता है, असहायित परिणाम मापों के साथ [[formative-assessment|निर्माणकारक मूल्यांकन]], और शिक्षाशास्त्रीय संरचना जो शिक्षार्थी को कारक रखती है — क्षेत्र के उस निष्कर्ष को दर्पण करते हैं ([[learning-gains|अधिगम लाभ]] देखें) कि AI एक मज़बूत लाभ है जब यह कोच करता है और एक हानि जब यह उत्तर देता है। इसके विपरीत, खराब डिज़ाइन किए गए AI-एकीकृत पाठ [[cognitive-offloading|प्रदर्शन-सीखना अंतराल]] का शिकार होते हैं, जहाँ स्पष्ट सफलता किसी सीखने को ढक लेती है।
 
 कोई उदाहरण छात्र के प्रयास के सापेक्ष कहाँ रखा गया है, यह उन्हीं चुनावों में से एक है: प्रयास से पहले रखे गए [[worked-examples|हल किए गए उदाहरण]] ढाँचा देते हैं, जबकि वही उदाहरण यदि लगातार उपलब्ध उत्तर-कुंजी के रूप में दिए जाएँ तो वह अभ्यास ही हटा देते हैं जिसकी तैयारी वे करने वाले थे।
+
+डिज़ाइन-लीवर का वास्तव में कितना उपयोग होता है, यह मापने योग्य है: 2019 से 2023 तक शैक्षिक चैटबॉट्स के 71 अनुभवजन्य अध्ययनों की एक व्यवस्थित समीक्षा ने पाया कि 82% को अपने डिज़ाइन को किसी औपचारिक शैक्षिक या सीखने के सिद्धांत में आधारित किए बिना तैनात किया गया। इससे अ-आधारित डिज़ाइन अलग-अलग उत्पादों की नहीं, तैनात क्षेत्र की संपत्ति बन जाता है, और यही तर्क शिक्षाशास्त्र को मॉडल के विवेक पर छोड़ने के बजाय कार्यप्रवाह में अंतःस्थापित करने का है ([[tan-learning-companion-critical-reasoning-2026|Tan, 2026]])।
 
 ## डिज़ाइनरों और डेवलपरों के लिए व्यावहारिक मार्गदर्शन
 

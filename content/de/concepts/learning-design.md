@@ -1,7 +1,7 @@
 ---
 title: Lerndesign
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role]
 pedagogy: [scaffolding]
@@ -12,10 +12,14 @@ connected_faqs: [top-10-findings-ai-education-instructors, incorporating-ai-lite
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library]
 translation_of: concepts/learning-design
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -97,6 +101,8 @@ Eine dreiteilige MOOC-Reihe macht den eigenen Workflow der Designerin oder des D
 Lerndesign ist der Hebel, der entscheidet, ob KI [[learning-gains|Lernzuwächse]] oder bloß KI-inflationierte Leistung produziert. Die Evidenz der Wissensbasis ist darin konsistent: **dasselbe KI-Werkzeug ergibt große Zuwächse oder Nettoschaden, je nachdem wie die Lernerfahrung um es herum gestaltet wird.** [[instructional-guidance-genai-learning|Hou et al.]] zeigten, dass ein auf Lerntheorie gegründetes fünfstufiges Prompting-Rahmenwerk höherstufige kognitive Ergebnisse signifikant verbesserte, während Zugang zu KI allein es nicht tat; [[genai-mindtool-generative-learning|Mindtool]]- und [[airis-cognitively-activated-ai-physics-2026|AIRIS]]-Rahmenwerke bewahren die kognitive Arbeit der lernenden Person, sodass dauerhafte Zuwächse (statt Aufgabeneffizienz) resultieren. Designentscheidungen, die [[learning-gains|Lernzuwächse]] schützen — Gerüstbau, der einen Studierendenversuch erfordert, [[formative-assessment|Formatives Assessment]] mit unassistierten Ergebnismaßen, und pädagogische Struktur, die die lernende Person als Agenten hält — spiegeln den Befund des Feldes (siehe [[learning-gains|Lerngewinne]]), dass KI ein starker Zuwachs ist, wenn sie coacht, und ein Schaden, wenn sie antwortet. Umgekehrt fallen schlecht gestaltete KI-integrierte Lektionen der [[cognitive-offloading|Leistungs-Lernen-Lücke]] zum Opfer, wo offensichtlicher Erfolg kein Lernen verbirgt.
 
 Wo ein Beispiel im Verhältnis zu einem Versuch der lernenden Person steht, ist eine dieser Entscheidungen: [[worked-examples|ausgearbeitete Beispiele]], die vor einem Versuch stehen, liefern Struktur, während dieselben Beispiele als fortlaufend verfügbare Lösungssammlung angeboten genau die Übung entfernen, die sie vorbereiten sollten.
+
+Wie oft der Designhebel tatsächlich genutzt wird, ist messbar: Eine systematische Übersichtsarbeit zu 71 empirischen Studien zu Bildungs-Chatbots von 2019 bis 2023 fand, dass 82% ohne Verankerung ihres Designs in einer formalen Bildungs- oder Lerntheorie eingesetzt wurden. Das macht unbegründetes Design zu einer Eigenschaft des eingesetzten Feldes statt isolierter Produkte, und es ist das Argument dafür, Pädagogik in den Workflow zu kodieren, statt sie der Diskretion des Modells zu überlassen ([[tan-learning-companion-critical-reasoning-2026|Tan, 2026]]).
 
 ## Praktische Anleitung für Designerinnen, Designer und Entwicklerinnen und Entwickler
 

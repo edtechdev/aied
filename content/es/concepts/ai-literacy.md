@@ -1,7 +1,7 @@
 ---
 title: Alfabetización en IA
 created: "2026-09-25T03:07:36-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [academic-integrity, ai-education, ai-literacy, educational-development]
 technology: [generative-ai, llm]
@@ -11,10 +11,14 @@ connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence, faculty-ai-com
 confidence: high
 connected_resources: [education-agent-skills, eduprompts, mglearn, onmicro-ai, playlab, pressing-prompts, student-guide-to-ai, vibes-diy, fpds-apps-and-resources, okstate-ai-oer-case-studies-doers-2026, luddy-ai-teaching-gallery]
 translation_of: concepts/ai-literacy
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-07"
@@ -48,6 +52,7 @@ connected_articles: [age-tiered-ai-literacy-guidebooks-2026, ago-prompt-literacy
 connected_videos: [a-new-ai-literacy]
 connected_podcasts: [ai-literacy-output-versus-system, performance-illusion]
 ---
+
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
 > **La alfabetización en IA**: los conocimientos, las capacidades y las disposiciones críticas necesarias para comprender, evaluar y usar eficazmente la IA [[ai-technologies|tecnologías de IA]] en contextos educativos. La alfabetización en IA abarca la comprensión fundacional de cómo funciona la IA, la competencia práctica en el uso de herramientas de IA, la [[ai-ed-evaluation|evaluación crítica de la IA]] de sus resultados y la conciencia ética de las implicaciones sociales de la IA.
@@ -111,6 +116,8 @@ Disciplinar la verificación eleva aún más el listón. [[vega-baudrit-genai-un
 **El conjunto de dimensiones depende de a quién se enseña.** [[feng-ai-literacy-psychological-dimensions-2026|Feng y Carolus (2026)]] cribaron 2.642 registros hasta quedarse con 58 estudios de educación escolar y encontraron tres constructos bajo un mismo nombre: seis dimensiones para el profesorado, ocho para el estudiantado y un conjunto orientado a decisiones para la administración. El conocimiento y las habilidades en IA, la ética y las implicaciones sociales, la competencia en IA generativa y una dimensión psicológica son compartidos por los tres. La dimensión psicológica se divide en elementos cognitivos —razonamiento en 20 estudios, [[metacognition|metacognición]] en 8, preparación cognitiva en 7— y no cognitivos, con actitudes en 16, [[self-efficacy|autoeficacia]] en 9, motivación en 9 y preparación emocional en 6.
 
 Una mediación moderada reciente da un mecanismo a esa afirmación sobre el desarrollo. [[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan, Fang y Zou]] encuestaron a 421 estudiantes de grado y encontraron que la [[feedback|alfabetización en retroalimentación]] concentraba el 71,98% de la asociación entre el uso de IA generativa y el pensamiento crítico autoinformado, con la vía directa dejando de ser significativa una vez que entraba el mediador. El pensamiento reflexivo moderó la estructura: con reflexión alta el efecto discurría casi por completo a través de la [[feedback-literacy|alfabetización en retroalimentación]], mientras que con reflexión baja el uso se asociaba directamente con el pensamiento crítico, un patrón que un relato centrado solo en habilidades interpretaría erróneamente como beneficio.
+
+La calibración tiene un segundo objeto: no solo hasta qué punto confiar en una salida, sino qué autoriza una ausencia de evidencia. Un veredicto de novedad —«no encontré trabajos previos que sostengan este argumento; parece novedoso»— combina una búsqueda, una comparación y una inferencia a partir de la no detección, y las tres pueden fallar de forma independiente, de modo que una misma frase puede estar bien calibrada respecto de la búsqueda y mal calibrada respecto de la afirmación ([[bellingham-novelty-assessment-ai-literacy-2026|Bellingham y Alrofiai, 2026]]). La disciplina que extraen es la calibración de la afirmación —buscar más o afirmar menos—, que convierte una habilidad de prompting en un juicio sobre lo que la indagación que hay detrás de una respuesta puede sostener.
 
 ## Cómo se desarrolla la alfabetización en IA
 

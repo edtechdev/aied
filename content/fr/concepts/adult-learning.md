@@ -1,7 +1,7 @@
 ---
 title: "Apprenants adultes"
 created: "2026-08-06T10:43:53-04:00"
-updated: "2026-11-15T11:59:25-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [professional-training]
@@ -11,10 +11,14 @@ confidence: medium
 methods: [usability-research]
 technology: [edtech-platform]
 translation_of: concepts/adult-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:30:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -49,6 +53,7 @@ Ancré dans le modèle andragogique de Knowles, l'apprentissage des adultes supp
 - **Andragogie et délégation cognitive à GenAI.** [[andragogy-cognitive-delegation-genai-2026|Hyoung (2026)]] revisite les six hypothèses andragogiques de Knowles sous l'angle de la délégation cognitive médiée par l'IA, soutenant que réaliser une tâche sans aide visible de l'IA ne prouve pas une autodirection signifiante. Il en dérive cinq dimensions analytiques — propriété du besoin et de l'objectif, contrôle de la délégation, calibration épistémique, récupérabilité et transfert cognitifs, et autonomie [[motivation|motivationnelle]] — reliant l'apprentissage des adultes au [[cognitive-offloading|délestage cognitif]] et à l'[[self-regulated-learning|apprentissage autorégulé]] pour évaluer si les apprenants demeurent authentiquement autodirigés à l'ère de l'[[generative-ai|IA générative]].
 - **Lignes directrices de conception pour les outils d'IA destinés à l'apprentissage des adultes.** S'appuyant sur les données de déploiement longitudinal du National AI Institute for Adult Learning and Online Education (AI-ALOE), l'article de DIS 2026 [[ai-adult-learning-guidelines-dis2026|synthétise 19 lignes directrices de conception empiriquement fondées]] pour les technologies d'apprentissage des adultes pilotées par l'IA. Dérivées d'environ 1,600 déclarations de parties prenantes portant sur sept systèmes déployés, ces lignes directrices couvrent la présence cognitive, sociale et pédagogique (un cadrage en termes de [[community-of-inquiry|communauté d'enquête]]) et insistent sur le fait que les outils doivent s'insérer dans une vie adulte bien remplie (compatibles avec le mobile, fonctionnant hors ligne), relier le contenu à des problèmes du monde réel, personnaliser de manière signifiante, fournir un soutien et une rétroaction substantiels, et être transparents sur les données. Aucun système n'a satisfait à toutes les lignes directrices ; l'écosystème complet de l'AI-ALOE était nécessaire pour les couvrir.
 - **Les contextes de l'apprentissage des adultes, à distance et tout au long de la vie.** [[new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of|Rienties et al.]] montrent comment l'Open University a conçu et évalué un assistant d'IA intégré (AIDA) à travers six études de [[design-based-research|recherche par la conception]] ; les étudiants qui l'utilisaient passaient deux fois plus de temps sur le cours, bien que l'étude avertisse que la capacité technique doit être accompagnée d'une [[governance|gouvernance]] et d'une préparation organisationnelle. [[ai-lifelong-learning-policy|Theodora et Tselios]] présentent le double rôle de l'IA dans l'apprentissage des adultes et l'[[lifelong-learning|apprentissage tout au long de la vie]] comme à la fois un facilitateur d'une éducation personnalisée et extensible et une source de risque d'équité et de gouvernance, appelant à une politique inclusive et centrée sur l'humain. [[community-centered-ai-education-adults|Une étude de cas du Midwest]] a co-conçu un programme de littératie en IA pour 54 adultes d'une communauté mal desservie, constatant qu'une [[ai-education|éducation à l'IA]] orientée vers l'équité pour les adultes doit rencontrer les apprenants là où ils en sont sur les compétences fondamentales de [[ai-literacy|littératie numérique]], bâtir la [[trust|confiance]] autour de la [[privacy|confidentialité des données]], et se relier à l'expérience vécue. Le cadre [[sovereign-hive-titl-further-education-2026|« Sovereign Hive » / Tutor-in-the-Loop de Herron]] traite l'équité de GenAI dans l'enseignement supérieur de formation continue comme une régulation de l'atmosphère plutôt que comme une simple fourniture d'outils, plaçant l'éducateur au centre du soutien relationnel et cognitif dont les adultes marginalisés et [[neurodiversity|neurodivergents]] ont besoin.
+- Crawford et Cowling soutiennent que l'effet conséquent de l'IA générative dans l'enseignement supérieur n'est pas la tricherie mais le déplacement social, où un agent conversationnel absorbe la question qu'un étudiant aurait posée à un camarade, à un tuteur, à un bibliothécaire ou à un conseiller ([[crawford-social-displacement-andragogy-2026|Crawford, 2026]]). Leur andragogie relationnelle y répond par cinq conditions — confiance, compassion, le fait de compter pour autrui (mattering), sécurité psychologique et mutualité —, plus un geste pédagogique qui amène les étudiants à comparer leur propre réponse, une réponse de l'IA et une rétroaction de leurs pairs, puis à justifier laquelle les a aidés.
 
 ## Liens avec les concepts apparentés
 

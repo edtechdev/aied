@@ -11,12 +11,16 @@ confidence: high
 discipline: [cs education, writing education]
 connected_concepts: [generative-ai, llm, prompt-engineering, cs-education, computational-thinking, writing-education, agentic-ai, human-ai-collaboration, ai-literacy, teacher-role, cognitive-offloading]
 connected_articles: [vibe-coding-writing-cs-achievement-2026, gaide-vibe-coding-k12-teachers, vibe-coding-programming-process-visualizer, caee-vibe-coding-simulation-development-engineering-education-2026, prompt-problems-nl-programming-mistakes, code-to-learn-genai-artifact-construction-2026, reshaping-cs-education-genai, flowcode-ai-creative-coding, zimmer-ai-intrapreneurship-faculty-innovation-2026, vibe-coding-design-diversity-2026, ho-invariant-core-faculty-development-2027, lin-teacher-vibe-coding-uncertainty-2026, parlant-teachers-as-makers-genai-2026]
-updated: "2026-11-24T16:52:31-05:00"
+updated: "2026-11-29T13:19:19-05:00"
 translation_of: "concepts/vibe-coding"
-source_updated: "2026-11-24T12:00:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-24"
@@ -59,9 +63,13 @@ ai_assist:
 - **पूर्व-सेवा शिक्षकों ने शैक्षणिक सिद्धांतों के माध्यम से ढाँचा बनाया।** उनकी परियोजनाएँ अधिकतर कुछ नया बनाती थीं, जिनमें 15 में से 9 मामलों में वर्धन और 1 में रूपांतरण दर्ज था।
 - **विशेषज्ञ सामान्य संकेत देने के बजाय संरचनात्मक रूप से काम करते थे।** वे संकीर्ण क्षमता-जाँच चलाते, मॉडल से स्पष्टीकरण प्रश्न पूछते, कृति को परीक्षण योग्य घटकों में विघटित करते, और जाँचों को स्वचालित करते।
 
+- **शिक्षक-निर्मित कृतियाँ पाठ्यक्रम ही हो सकती हैं, केवल उसका उपकरण नहीं।** एक स्थिति-पत्र दर्शन, विधि, भौतिकी और गणित के लिए AI से बनी पाँच [[open-source|ओपन सोर्स]] ब्राउज़र कृतियों का दस्तावेज़ीकरण करता है, और तर्क देता है कि समझ को सिद्ध करने वाला भविष्यवाणी और व्याख्या है — केवल हेरफेर नहीं ([[parlant-teachers-as-makers-genai-2026|Parlant, 2026]])।
+
 वे कार्यप्रवाह इसलिए भिन्न निकले क्योंकि प्रत्येक समूह एक अलग ज्ञान-आधार लाया, इसलिए नहीं कि किसी एक समूह में कौशल की कमी थी। अतः शिक्षक-तैयारी को केवल संकेत-कौशल की ट्रेनिंग देने के बजाय शैक्षणिक, संदर्भ-संबंधी और तकनीकी विशेषज्ञता को एकीकृत करना चाहिए।
 
 **लेखन एक मूल्यांकन चाल है, केवल पहुँच-कहानी नहीं।** [[ho-invariant-core-faculty-development-2027|Ho (2026)]] इसका परिणाम निकालते हैं: यदि कृतियाँ अब वह विचार प्रमाणित नहीं करतीं जिन्हें वे उत्पन्न करना चाहती थीं, तो मूल्यांकन को प्रक्रिया को पकड़ना होगा, और प्रक्रिया-प्रमाण के लिए विस्तारित अवलोकन चाहिए जिसे सीमित स्टाफिंग प्रदान नहीं कर सकती। शिक्षक द्वारा बनाया गया उपकरण वे शैक्षणिक निर्णय, स्कैफ़ोल्डिंग और प्रोत्साहन ले जा सकता है जो खरीदा गया उत्पाद नहीं ले जाता, जो डिज़ाइन-निर्णय को वापस उस शिक्षक को सौंप देता है जो सीखने का न्याय करता है।
+
+आठ प्राथमिक विद्यालय शिक्षकों के लिए हस्तक्षेप उपकरण नहीं, छह महीने का एक अभ्यास-समुदाय था — पाँच संस्थापक सदस्य जो पहले जुड़े और तीन अतिरिक्त सदस्य जो साथियों के निमंत्रण से जुड़े। लेखक जिस बदलाव का वर्णन करते हैं वह तकनीक नहीं, पहचान है — क्यूरेटर से निर्माता तक — और दिखने वाली प्रगति ने भारी पुनर्कार्य छिपाया, एक शिक्षक ने अपना एप्लिकेशन 100 से अधिक बार ठीक किया जबकि वह देखने में अपरिवर्तित लगता रहा ([[noh-curators-creators-vibe-coding-cop-2026|Noh, 2026]])।
 
 ## डिज़ाइन का समरूपीकरण: विविधता के बिना पहुँच
 

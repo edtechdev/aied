@@ -10,11 +10,15 @@ level: [higher ed, k 12]
 confidence: high
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 translation_of: "concepts/educational-development"
-source_updated: "2026-11-22T12:10:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 translation_note: "*Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -34,6 +38,7 @@ connected_podcasts: [orchestrators-not-sages]
 ---
 
 *Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*
+
 > **Uddannelsesudvikling** (også kendt som *underviserudvikling*) betegner de processer, programmer og institutionelle støtteordninger, der hjælper undervisere med at udvikle de færdigheder, den selvtillid og den [[learner-identity|professionelle identitet]], der skal til for at undervise godt med AI. Uddannelsesudvikling spænder over individuel oplæring, redesign af [[curriculum-design|kurrikulum]], ændringer i [[educational-policy-ai|institutionel politik]] og det kulturelle arbejde med at forstå, hvad generativ AI betyder for den akademiske profession.
 
 ## Spørgsmål at overveje
@@ -150,6 +155,8 @@ Deltagelse og substans kan bevæge sig i modsatte retninger, og årsagen er stru
 **Rammen ændrer udviklingens form, ikke behovet for den.** I medicinsk uddannelse behandler en AI-residens underviserudvikling og fælles læring som mekanismen snarere end som et tillæg ([[bursic-ai-residency-education-curriculum-2026|Bursic et al.]]). En gennemgang af 86 ressourcer om tidlig barndom identificerer underviserudvikling som et af sine fire temaer ([[early-childhood-ai-holistic-competencies-review-2026|gennemgangen]]). CTE-fornyelse rækker efter underviserudvikling, når pensumændringer afdækker et kapacitetsgab ([[wang-legacy-curriculum-ai-cte-renewal-2026|Wang]]). Og blandt 146 lærere medierede engagement i professionel udvikling forbindelsen mellem motivation og tilsigtet GenAI-brug ([[yuan-teacher-need-satisfaction-genai-2026|Yuan et al.]]).
 
 Et gennemarbejdet eksempel på kohortemodellen kommer fra et universitetsbibliotek. [[jordan-faculty-ai-oer-creation-2025|Jordan et al. (2025)]] betalte stipendier til syv undervisere for et otteugers program, der kombinerede fire ugers undervisning, selvstændig projektudvikling og peer-feedback, forankret i Knowles' voksenlæringsprincipper og CLEAR-promptrammen. Gevinsterne var beskedne i AI-kendskab og større i OER-kendskab, og forfatterne behandler stipendiet og den overenskomst, der lod adjunkter blive betalt, som en del af interventionen snarere end som administration.
+
+Undervisere går uden om professionel udvikling, som de læser som en værktøjsopdatering. I de samme interviews med undervisere, studerende og uddannelsesudviklere var det den tekniske AI-gennemgang, der vakte modstand. Det, deltagerne beskrev som brugbart, var støtte knyttet til deres eget fag og til de beslutninger, de allerede træffer, og optaget var begrænset af arbejdsbyrde og af en forskningsbelønningskultur, der behandler undervisningsudvikling som valgfri ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). Det flytter optagsproblemet fra en færdighedsmangel til et incitamentsproblem, som ingen mængde workshopindhold løser.
 
 ## Almindelige fejlopfattelser
 

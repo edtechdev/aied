@@ -1,7 +1,7 @@
 ---
 title: Validez de la evaluación
 created: "2026-09-25T04:31:09-04:00"
-updated: "2026-11-28T10:30:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 connected_faqs: [redesign-assessment-ai-era, reporting-interpreting-aied-research, asynchronous-online-courses-ai, checking-whether-educational-ai-works]
 connected_resources: [vfwa]
 type: concept
@@ -11,10 +11,14 @@ ethics: [bias-mitigation, equity-in-ai-education]
 confidence: high
 methods: [rct]
 translation_of: concepts/assessment-validity
-source_updated: "2026-11-27T09:55:00-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -169,7 +173,7 @@ La estabilidad entre ejecuciones no está garantizada, sin embargo: repetir la m
 - **La contaminación es la amenaza a la validez que los datos agregados ocultan.** Cuando el estudiantado usa la IA para hacer el trabajo calificado, una subida de la puntuación media de la rúbrica es evidencia sobre la herramienta y no sobre el aprendizaje, y un modelo que califica la salida de un modelo es «una sala de espejos» y no una evaluación ([[aalhe-genai-assessment-continuous-improvement-2026|Jenkins y de Mello-e-Souza Wildermuth, 2026]]). Los autores señalan que la contaminación es invisible en los datos agregados que los programas suelen usar.
 
 - **La exposición es medible, y el remedio es evidencia suficiente y no seguridad máxima.** [[villanueva-ai-vulnerability-assessment-audit-2026|Villanueva (2026)]] puntuó 53.915 ítems de evaluación según su formato publicado, su supervisión y el peso de la nota, y encontró que la mayoría de las notas evaluadas reposan sobre trabajo cuya autoría no puede verificarse tras la entrega; sostiene que los programas necesitan evidencia suficiente de aprendizaje en las etapas clave, y no que cada unidad se vuelva segura.
-- **Un modelo puede preprobar los ítems y exponer defectos que la revisión del profesorado pasa por alto.** Una institución hizo que una plataforma empresarial de IA respondiera los ítems de examen antes de su aplicación y después comparó su razonamiento con el constructo previsto y la respuesta clave ([[aalhe-ai-co-designer-feedback-partner-2026|Ford, Helms y Moseley, 2026]]). El ejercicio sacó a la luz enunciados ambiguos, múltiples respuestas plausibles, pistas no intencionadas e ítems cuya respuesta clave no podía defenderse con claridad. Los autores tratan la respuesta como un acicate para reexaminar un ítem, y no como prueba de que sea defectuoso.
+- **Un modelo puede preprobar los ítems y exponer defectos que la revisión del profesorado pasa por alto.** Una institución hizo que una [[institutional-ai-infrastructure|plataforma empresarial de IA]] respondiera los ítems de examen antes de su aplicación y después comparó su razonamiento con el constructo previsto y la respuesta clave ([[aalhe-ai-co-designer-feedback-partner-2026|Ford, Helms y Moseley, 2026]]). El ejercicio sacó a la luz enunciados ambiguos, múltiples respuestas plausibles, pistas no intencionadas e ítems cuya respuesta clave no podía defenderse con claridad. Los autores tratan la respuesta como un acicate para reexaminar un ítem, y no como prueba de que sea defectuoso.
 - **Una medida válida puede seguir siendo insegura de optimizar.** El [[llm-training-and-fine-tuning|ajuste fino]] de un tutor con LLM contra una métrica de [[adaptive-learning|adaptatividad]] de tipo rúbrica elevó la métrica (de +0,05 a +0,42) mientras las valoraciones ciegas de expertos caían (de 4,46 a 3,03), porque una métrica que puntúa las decisiones de forma independiente se maximiza repitiendo la única mejor decisión ([[llm-tutor-pedagogical-metric-degradation-2026|Domínguez Figaredo y Fernández De la Cruz, 2026]]).
 - **La geometría de un embedding no son las distinciones de una rúbrica.** Frente a 992 soluciones de física manuscritas bajo cinco representaciones textuales y nueve mecanismos de embedding, [[embedding-similarity-clustering-handwritten-physics-2026|Tauschhuber y Kortemeyer (2026)]] informan de una mejor correlación de Spearman ponderada con las puntuaciones humanas de 0,198, con los grupos enriquecidos en puntuación en lugar de equivalentes en puntuación.
 - **«Pasar las comprobaciones estándar zanja la cuestión del calificador.»** En el mismo referente **ningún modelo pasó las tres** en ninguna tarea: QWK de al menos **0,70**, no más de **0,10** por debajo del acuerdo entre calificadores y una diferencia de medias estandarizada dentro de **0,15**. En código, **ocho modelos** superaron las dos primeras y luego calificaron por debajo de los calificadores, y en respuestas breves **21 de 22** calificaron por debajo, así que [[porcaro-ai-grading-benchmark-2026|la dirección de la desviación importa tanto como su tamaño]].
@@ -184,7 +188,7 @@ Winstone, Gravett y Elkington enmarcan el problema de la evaluación en la era d
 
 Una amenaza también puede llegar al instrumento y no al artefacto. Dos décadas de prepruebas de física de la Universidad de Washington habían sido lo bastante estables para servir de línea de base; desde el otoño de 2024 las respuestas correctas subieron hasta un 36%, alrededor del 15% de media en 39 preguntas de dos cursos de álgebra, y cayeron en las dos preguntas que ChatGPT 4.0 respondió mal. Una preprueba establece el punto de partida frente al que se juzga la instrucción, así que una preprueba en línea sin vigilancia puede inflar esa línea de base y fabricar una ganancia aparente en una posprueba escrita posterior; los autores recomiendan la administración en papel para cualquier preprueba utilizada con fines de investigación o evaluación curricular ([[smith-online-pretests-generative-ai-physics-2026|Smith et al., 2026]]).
 
-- La reactividad es una amenaza que la información imperfecta no nombra: cuando se califican los rastros, la observación cambia el constructo, porque quienes aprenden ocultan su confusión, la búsqueda de ayuda y los intentos abandonados, de modo que el registro se convierte en una respuesta a la medición y no en un residuo del aprendizaje ([[nakamura-observability-authenticity-paradox-stem-assessment-2026|Nakamura, 2026]]).
+- La reactividad es una amenaza que la información imperfecta no nombra: cuando se califican los rastros, la observación cambia el constructo, porque quienes aprenden ocultan su confusión, [[help-seeking|la búsqueda de ayuda]] y los intentos abandonados, de modo que el registro se convierte en una respuesta a la medición y no en un residuo del aprendizaje ([[nakamura-observability-authenticity-paradox-stem-assessment-2026|Nakamura, 2026]]).
 
 ## Concepciones erróneas
 
@@ -197,3 +201,5 @@ Una amenaza también puede llegar al instrumento y no al artefacto. Dos décadas
 Un marco conceptual de 2026 sostiene que la [[generative-ai|IA generativa]] no tiene un efecto uniforme sobre la validez, porque la misma herramienta se convierte en un amplificador de la implicación o en un sustituto cognitivo según cómo se configure la evaluación. Cruza dos dimensiones: cuánta **responsabilidad cognitiva** retiene el estudiantado y cuánto **proceso** puede ver quien evalúa. Se siguen cuatro condiciones, dos de las cuales son trampas: el *sustituto cognitivo* (baja responsabilidad, baja visibilidad) produce desempeño sin capacidad; la *implicación constreñida* (baja responsabilidad, alta visibilidad) muestra que una huella de razonamiento visible que documenta la aceptación acrítica de la salida del modelo sigue siendo evidencia de sustitución. La responsabilidad sin captura probatoria es el fallo espejo: pedagógicamente sólido e evidentemente inútil.([[performance-without-capability-genai-assessment-validity-2026|Kearney, 2026]])
 
 La afirmación práctica es estrecha y contrastable: la validez depende de si la evidencia respalda la inferencia que se pretende, y no de si hubo IA de por medio. Cuando la práctica apoyada por IA *es* la capacidad que se certifica, excluir la herramienta reduce la autenticidad en lugar de protegerla.
+
+Esa brecha es todo el argumento de un trabajo conceptual de 2026 sobre la evaluación mediada por IA. [[le-cognitive-offloading-competence-assessment-2026|Le]] separa la aceptación del producto, la oportunidad de aprender y el reconocimiento de la competencia, y muestra que un verificador fiable puede autorizar que se acepte un resultado sin sostener ninguna inferencia sobre la comprensión, y que una tarea de análisis de errores bien construida puede crear una oportunidad genuina de aprendizaje sin evidencia de que este se produjera. El trabajo no aporta datos; su valor está en nombrar las tres inferencias que a menudo se pide a un producto entregado que sostenga a la vez.

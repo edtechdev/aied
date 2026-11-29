@@ -1,7 +1,7 @@
 ---
 title: 시민 및 정치 교육
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-11T07:40:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, teacher-role]
 pedagogy: [critical-pedagogy, lifelong-learning]
@@ -13,10 +13,14 @@ level: [k 12, higher ed]
 audience: [instructors, curriculum designers, policymakers]
 confidence: low
 translation_of: concepts/civic-and-political-education
-source_updated: "2026-11-11T07:40:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -38,7 +42,7 @@ connected_articles: [civic-education-ai-lesson-plans, nkalanga-digital-borders-c
 
 ## 들어가며
 
-시민 및 정치 교육은 학교가 사람들을 공적 삶에 준비시키는 방식을 다룹니다: 정부 구조, 시민의 권리와 의무, 논쟁적 문제에 대한 공적 추론, 집단적 결정에의 참여, 그리고 공적 논증이 요구하는 [[information-and-media-literacy|정보 기술]]. [[critical-media-literacy-education-2026|Santos-Albardía 외(2025)]]는 그 목표를 도구 숙련이 아니라 참여적이고 비판적인 시민성이라고 서술합니다. [[nkalanga-digital-borders-civic-literacy-2026|Nkalanga(2026)]]는 시민성과 인권이 이미 가르쳐지는 사회과학, 지리, 생활 지도 교과에 그것을 위치시킵니다. 이 페이지는 그 영역을 정의하고 지식베이스가 무엇을 갖고 있는지 기록합니다: 시민 교육 문헌이 아니라 인접한 작업입니다.
+시민 및 정치 교육은 학교가 사람들을 공적 삶에 준비시키는 방식을 다룹니다: 정부 구조, 시민의 권리와 의무, 논쟁적 문제에 대한 공적 추론, 집단적 결정에의 참여, 그리고 공적 논증이 요구하는 [[information-and-media-literacy|정보 기술]]. [[critical-media-literacy-education-2026|Santos-Albardía 외(2025)]]는 그 목표를 도구 숙련이 아니라 참여적이고 비판적인 시민성이라고 서술합니다. [[nkalanga-digital-borders-civic-literacy-2026|Nkalanga(2026)]]는 시민성과 인권이 이미 가르쳐지는 사회과학, 지리, 생활 지도 교과에 그것을 위치시킵니다. 이 영역은 시민 교육 문헌이 아니라 인접한 작업에 의해 정의됩니다.
 
 ## 시민 교육이 다루는 것
 
@@ -70,15 +74,15 @@ connected_articles: [civic-education-ai-lesson-plans, nkalanga-digital-borders-c
 
 프레임워크들은 전반부를 더 잘 다룹니다. Nkalanga는 DigComp 2.1이 [[statistics-and-data-science-education|데이터 리터러시]]와 디지털 안전을 포함하지만 알고리즘 책임성을 역량 영역 밖에 둔다고 지적합니다. 남아프리카의 정보기술 및 사회과학 기준은 디지털 리터러시 내용을 거의 담지 않으며, 지리 교육과정에는 알고리즘 시스템에 관한 내용이 전혀 없습니다. 그 결과는 자신에 관해 내려진 결정을 심문할 수 없는 유능한 도구 사용자입니다.
 
-## 지식베이스가 가진 것, 그리고 갖지 못한 것
+## 증거가 다루는 것, 그리고 다루지 못한 것
 
 관련된 아홉 개의 자료는 이질적입니다. Trust 등이 유일한 대규모 시민 내용 분석을 제공합니다. Nkalanga는 일차 데이터 없이 문서 53개를 종합했습니다. Santos-Albardía 등은 전문가 일곱 명을 면담하고 한 대학의 학생 141명을 설문했습니다. 13명의 교사를 대상으로 한 [[fagerlund-competency-agency-purposes-ai-education-2026|핀란드 면담 연구]]는 [[ai-education|AI 교육]]에 관한 서술에서 자격화가 지배적인 반면 주체화에는 구체적 전략이 없음을 발견했습니다. Zhai 등은 프레임워크를, Rudolph 등은 사설을 제공하며, Muñiz와 Castro Samayoa는 정치 이론에서 민주적 사안을 논증합니다. [[ai-lifelong-learning-policy|Theodora와 Tselios(2026)]]는 [[adult-learning|성인 학습]]이 경제적 필요를 위한 것인지 시민 참여를 위한 것인지 묻습니다. [[generative-ai-governance-education-scoping-review-2026|Elmahjub 외(2026)]]는 민주주의와 법치가 거버넌스 문서 160개 중 92개에 명명되어 있지만 법적 효력은 네 개에 있음을 발견합니다.
 
-지식베이스는 시민 및 정치 교육에 닿는 아홉 개의 자료를 갖고 있으며, 그중 어느 것도 시민 학습을 측정하지 않습니다. 이해관계에 관한 가장 충실한 진술은 연구가 아니라 에세이이며, 이 지식베이스의 어떤 연구도 AI 매개 시민 교육에 노출된 학생이 더 잘 정보를 갖추게 되는지, 더 참여적으로 되는지, 또는 조작에 더 저항하게 되는지를 시험하지 않습니다.
+아홉 개의 자료가 시민 및 정치 교육에 닿으며, 그중 어느 것도 시민 학습을 측정하지 않습니다. 이해관계에 관한 가장 충실한 진술은 연구가 아니라 에세이이며, 이 문헌의 어떤 연구도 AI 매개 시민 교육에 노출된 학생이 더 잘 정보를 갖추게 되는지, 더 참여적으로 되는지, 또는 조작에 더 저항하게 되는지를 시험하지 않습니다.
 
 그 격차는 구체적입니다. 학생이 생성된 주장을 일차 자료에 비추어 검증할 수 있는지, 알고리즘 결정을 식별하고 항소 경로를 찾을 수 있는지, 또는 검토를 견디는 공적 글쓰기를 산출할 수 있는지는 아무것도 측정하지 않습니다. 미디어 리터러시 조사의 준비도 수치는 [[self-report-measures|자기평정]]이므로 역량이 아니라 자신감을 서술합니다.
 
-연구 프로그램에는 시민 지식, 공적 추론, 출처 검증의 기준선 및 사후 측정이 필요할 것이며, 심어 놓은 조작을 포함한 과제를 사용해야 합니다. 참여의 행동 측정, 주장 정확성과 출처 표시에 대해 채점되는 산출 과제, 그리고 학습자가 결정을 서술하는 것이 아니라 이의를 제기할 수 있는지의 검사가 필요할 것입니다. 또한 교실 조건, [[teacher-education|교사 준비]], [[equity-in-ai-education|형평성]] 데이터가 필요하며, 특히 Nkalanga가 컴퓨터 실험실이 없는 약 16,000개 학교를 보고하고 그 부족을 [[global-south|글로벌 사우스]] 형평성 문제로 틀 짓는 남아프리카에서 그러합니다. 그때까지 이 페이지는 한 격차의 지도입니다.
+연구 프로그램에는 시민 지식, 공적 추론, 출처 검증의 기준선 및 사후 측정이 필요할 것이며, 심어 놓은 조작을 포함한 과제를 사용해야 합니다. 참여의 행동 측정, 주장 정확성과 출처 표시에 대해 채점되는 산출 과제, 그리고 학습자가 결정을 서술하는 것이 아니라 이의를 제기할 수 있는지의 검사가 필요할 것입니다. 또한 교실 조건, [[teacher-education|교사 준비]], [[equity-in-ai-education|형평성]] 데이터가 필요하며, 특히 Nkalanga가 컴퓨터 실험실이 없는 약 16,000개 학교를 보고하고 그 부족을 [[global-south|글로벌 사우스]] 형평성 문제로 틀 짓는 남아프리카에서 그러합니다. 그때까지 존재하는 것은 한 격차의 지도입니다.
 
 ## 흔한 오해
 

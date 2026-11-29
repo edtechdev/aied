@@ -1,7 +1,7 @@
 ---
 title: Globaler Süden
 created: "2026-08-18T14:55:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai]
@@ -9,10 +9,14 @@ ethics: [culturally-relevant-pedagogy, equity-in-ai-education, global-south]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/global-south
-source_updated: "2026-11-19T09:45:00-05:00"
+source_updated: "2026-11-24T10:25:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -64,6 +68,8 @@ Mainstream-Forschung zu KI und Bildungstechnologie ist historisch von westlichen
 - **Dünne und werkzeugspezifische Assessment-Belege aus der afrikanischen Hochschulbildung:** [[genai-assessment-african-higher-education-review-2026|Ein systematischer Review nach PRISMA 2020]] empirischer Forschung, die zwischen 2023 und 2025 publiziert wurde, fand nur zehn Studien, konzentriert in Nigeria und Südafrika und fast ausschließlich mit ChatGPT durchgeführt, sodass das, was über die Neugestaltung von Assessment für generative KI in der afrikanischen Hochschulbildung bekannt ist, auf Studien mit kleinen Stichproben, einzelner Institution und [[self-report-measures|Selbstauskunft]] beruht statt auf gemessenen [[learning-gains|Lernzuwächsen]] — die Autoren des Reviews rahmen ihre Empfehlungen als Richtungen statt als gesicherte Effekte.
 
 - **Gerechtigkeit ist die am wenigsten untersuchte Dimension in der Region.** Ein PRISMA-ScR-[[meta-analysis-systematic-review|Scoping-Review]] von 75 Studien aus dem Globalen Süden (2022–2025) fand Gerechtigkeit als am wenigsten untersuchtes seiner fünf Gebiete trotz ihrer Zentralität für inklusive Bildung und berichtete eine Lücke zwischen den von Studierenden angegebenen ethischen Positionen und ihrem Verhalten ([[nguyen-genai-global-south-review-2026|Nguyen & Perkins, 2026]]).
+
+- **Die medizinische Bildungsevidenz konzentriert sich auf zwei Länder.** Ein Scoping Review zu KI in der medizinischen Bildung über Länder mit niedrigem und mittlerem Einkommen sichtete 8.136 Datensätze und reduzierte sie auf 33 Studien, von denen nur vier aus Ländern mit niedrigem Einkommen stammten, während China und Indien die meisten beitrugen ([[ma-ai-medical-education-lmic-2026|Ma et al. (2026)]]). Die Autor:innen führen ihr ausschließlich englischsprachiges [[research-methods-aied|Suchdesign]] als wahrscheinliche Ursache des Ungleichgewichts an und verzichten darauf, Länder nach nationaler KI-Adoption zu ordnen, weil politische Rahmenbedingungen und öffentliche Investitionen nicht einheitlich erfasst wurden.
 
 ## Implikationen
 

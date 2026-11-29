@@ -1,7 +1,7 @@
 ---
 title: 自動化バイアス
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 foundations: [cognitive-offloading, human-ai-collaboration, ai-literacy]
 pedagogy: [metacognition]
@@ -10,10 +10,14 @@ audience: [instructors, learners, administrators, software developers]
 confidence: high
 connected_faqs: [reducing-over-reliance, verify-ai-output]
 translation_of: concepts/automation-bias
-source_updated: "2026-11-19T09:45:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -78,6 +82,8 @@ connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-di
 
 安全監督の実験が、隣接する設定でその測定を新たに提供しています。416人の評価者と3,957項目にわたり、人間の回答の前にモデルの候補を提示したところ、モデルが誤った項目での評価者の正答率は36.7%から20.6%へ下がり、モデルが正しかった項目では正答率が7.3ポイント上昇しました([[shi-human-ai-complementarity-safety-2026|Shi ら(2026年)]])。評価者は全体としてはより正確になりましたが、本来捕捉するためにその場にいた誤りを捕捉する能力は低下しました。これは、全国学力評価の著者らが疑っていたとおりにバイアスが作動している状態です。機械の答えが枠組みを設定し、人間はその内で調整します。
 
+教師を対象とした版が、今や、得点ではなく内容について実施されています。[[liu-teachers-detect-ai-factual-errors-2026|Liu 他（2026）]]は、303 名の小学校教員に、仕込まれた誤りを含む 12 の AI 回答をレビューさせました。49.2% はまったくフラグを立てず、d′ = 0.287 対 c = 1.105 という値は、見えていないというよりも、見落としていることを示しています。
+
 ### 分析ダッシュボードと human-in-the-loop の主張
 
 [[in-the-loop-educational-ai-learning-sciences-2026|ループ内教育AIについての学習科学レビュー(2026年)]]は、このパターンに一般形を与えます。ダッシュボードはクリックから参加を推論し、自動の[[writing-education|執筆フィードバック]]は論証よりも表層的特徴を優先し、早期警告の信号機は軌跡を事前に解釈します。自動化バイアスはそれぞれを複合させ、レビューは[[trust|信頼]]を、安定した態度としてではなく、透明性、知覚された能力、意味のある覆しの権利によって形作られる社会技術的成果として扱います。
@@ -94,13 +100,15 @@ connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-di
 
 学生にとって、このメカニズムは誰が思考の功績を得るかに関わります。[[polished-artifacts-fragile-engagement-2026|洗練された成果物についての CSCL 分析(2026年)]]は、その社会認知的側面を自動化バイアス——状況が正当化する以上に大きな認識的能力をAIに帰属させること——に基礎づけ、洗練された外部の成果物が閉鎖感を誘う第2の側面と対にします。[[page-cognitive-partnership-cycle-human-ai-2026|認知パートナーシップの循環(2026年)]]は、反復が思考の代わりになる4つの失敗様式の中に自動化バイアスを挙げ、[[cognitive-offloading|オフローディング]]、理解の錯覚、再帰的な誤差増幅と並べます。[[eight-mode-ai-engagement-typology-2026|エンゲージメントの類型(2026年)]]はそれを8つのモードの1つとして扱います。モデルに文献が何を言うかを尋ねるのは Oracle の動きであり、その特徴的なリスクは答えを受け入れることです。
 
-2つの論文は、対抗手段が規則ではなく性向だと論じます。[[assessing-student-drive-framework-2025|Drive 枠組み(2025年)]]は、自動化バイアスとオフローディングに続くスキルの萎縮に対する認知的な安全策として、能動的な[[agency|人間の主体性]]を提案します。[[sun-llm-nursing-education-professional-identity-2026|看護のレビュー(2026年)]]は、47か国の489の研究を Benner の技能獲得、認知負荷理論、自動化バイアス、Wenger のアイデンティティ形成を通して読み、同じ道具が、能力にとって外在的な作業を置き換えるのか、それを構成する作業を置き換えるのかによって、助けにも害にもなると結論します。
+2つの論文は、対抗手段が規則ではなく性向だと論じます。[[assessing-student-drive-framework-2025|Drive 枠組み(2025年)]]は、自動化バイアスとオフローディングに続く[[deskilling|技能喪失]]に対する認知的な安全策として、能動的な[[agency|人間の主体性]]を提案します。[[sun-llm-nursing-education-professional-identity-2026|看護のレビュー(2026年)]]は、47か国の489の研究を Benner の技能獲得、認知負荷理論、自動化バイアス、Wenger のアイデンティティ形成を通して読み、同じ道具が、能力にとって外在的な作業を置き換えるのか、それを構成する作業を置き換えるのかによって、助けにも害にもなると結論します。
 
 ### バイアスが測定ではなくリスクとして言及されるとき
 
 コーパスの大きな部分は、自動化バイアスを検証せずに脅威モデルに列挙しており、その区別はこの概念がどれだけの重みを担えるかに影響します。[[ahmadfard-interactive-oer-review-2026|対話型OERのレビュー(2026年)]]は、学習者と教師の主体性を侵食する反復的なリスクの中にそれを含め、測定せずに列挙しています。[[alshahrani-health-sciences-ai-use-2026|健康科学の調査(2026年)]]は、310人の学生の[[ethics|倫理]]的懸念を、自動化バイアスを明示的に扱う[[professional-training|専門的訓練]]の根拠として読みます。[[ai-literacy-legal-translation-2026|法的翻訳の研究(2026年)]]は、ポストエディティングと検証を採点される技能として教えることを求め、誤訳を見逃しやすくする自動化バイアスと品質の錯覚の圧力を名指しします。[[morales-cevallos-ai-forensic-science-education-2026|法科学のレビュー(2026年)]]は、含まれた研究で自動化バイアスが記録されていることを見出し、報告された失敗から構築するケースベースの演習を提案します。[[rana-genai-design-thinking-2025|デザイン思考の研究(2025年)]]はそれを設計要件に変えます。人間の判断を中心に保つ[[scaffolding|足場かけ]]であり、オフローディングと自動化バイアスの双方に対抗します。
 
 別のバイアスは、利用者ではなく出力の側にあります。エクアドルのエスメラルダスでは、90名の教育関係者と地域の関係者が、画像ツールがアフロ・エクアドル系の参加者の肌の色、髪の質感、顔の特徴を変えると述べ、ある人はそれを「たとえデジタルであっても、これは人種差別の一形態だ」と呼びました——どの正確さの指標にも記録されない表象上の害です（[[medranda-morales-ethnoeducation-ai-literacy-ecuador-2026|Medranda Morales & García Iturralde（2026）]]）。
+
+歯学教育の実験では、同一の推薦に対して出所のラベルだけを操作し、AI 帰属と教員帰属の間で、服従率と訂正率が近接していることを見出しました。ただし推定値の精度が低く、等価性を確立するには至っていません（[[surdilovic-diagnostic-deference-ai-faculty-2026|Surdilovic 他（2026）]]）。
 
 ## エビデンスが薄い、混在している、逆転しているところ
 

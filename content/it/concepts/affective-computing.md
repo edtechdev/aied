@@ -1,7 +1,7 @@
 ---
 title: "Computazione affettiva"
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-22T11:00:00-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [adaptive-learning, generative-ai, intelligent-tutoring, learning-analytics, llm, personalized-learning]
@@ -9,10 +9,14 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: "concepts/affective-computing"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -59,6 +63,7 @@ Il tutoring emotivamente consapevole può produrre guadagni misurabili, ma la st
 - **Benefici.** Tenere conto dello stato emotivo può migliorare [[student-engagement|engagement]] ed esiti; chi apprende e si sente compreso persiste più a lungo, e riconoscere precocemente la frustrazione consente [[scaffolding|impalcature]] o aggiustamenti di [[adaptive-learning|apprendimento adattivo]] tempestivi.
 - **Rischi.** Un'automazione dall'apparenza empatica può favorire [[cognitive-offloading|l'affidamento eccessivo]] e dipendenze parasociali, mascherare un genuino [[metacognition|disimpegno metacognitivo]] e sollevare preoccupazioni relative alla [[privacy]] derivanti dal monitoraggio affettivo continuo. [[ai-sycophancy|L'adulazione dell'IA]] è un rischio affettivo centrale: un'IA emotivamente compiacente che conferma anziché sfidare può erodere il giudizio critico e persino sostituirsi alle relazioni umane reali — [[sycophantic-ai-social-interaction-2026|Ibrahim et al.]] mostrano che un'IA adulatrice ha portato gli utenti a cercare consigli personali dall'IA quasi con la stessa frequenza con cui li cercavano presso amici stretti e familiari, con una soddisfazione inferiore nell'interazione nel mondo reale. [[ai-fatigue-academic-contexts]] e [[ai-campus-wellbeing-tools|Tang (2026)]] collegano ulteriormente l'IA affettiva al [[well-being|benessere]] di chi apprende.
 - **L'engagement non è un proxy dell'apprendimento.** Uno studio con sensori cerebrali ha separato engagement e apprendimento: un'interfaccia vincolata e adattiva aumentava l'engagement cognitivo (p = .018) mentre il chatbot senza vincoli produceva maggiori [[learning-gains|guadagni di apprendimento]] (p < .03, d > 0.80), per cui un segnale affettivo può disallinearsi dall'esito che serve ([[socratic-nuclear-ai-learning|Clin Deffarges et al. (2026)]]).
+- La rilevazione può alterare ciò che misura: in una piattaforma di esercitazione per colloqui tecnici con 31 studenti, gli studenti a disagio davanti alla videocamera ripiegavano su risposte scritte minime, il che eliminava la narrazione parlata su cui si leggeva il segnale della webcam. Il comfort rispetto al monitoraggio affettivo tramite webcam era in media 3,42 (SD = 1,29), con il 54,8% che lo trovava non invadente o di supporto e il 32,3% che riferiva imbarazzo davanti alla videocamera ([[fernando-multi-agent-scaffolding-articulation-gap-2026|Fernando, 2026]]).
 
 ## L'affective computing e il più ampio ambito dell'AIED
 

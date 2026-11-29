@@ -12,12 +12,16 @@ connected_faqs: [asynchronous-online-courses-ai]
 methods: [ai-ed-evaluation]
 connected_concepts: [automation-bias, explainable-ai, knowledge-tracing, student-modeling, formative-assessment, privacy, edtech-platform, student-engagement, ai-ed-evaluation, feedback, higher-ed, k-12, llm, simulating-students, self-report-measures, recommender-systems-and-learning-paths, student-support-and-success, sensor-and-gaze-analytics]
 connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, taufer-human-ai-interaction-haidl-2026, ai-integrated-math-argumentation-teacher-noticing-2026, factria-responsible-institutional-analytics-2026, ai-supported-lecturer-decision-making-2026, villegas-ch-federated-explainable-learning-analytics-2026, llm-interaction-depth-task-quality-recall-2026, learning-analytics-to-educational-interventions-2026, claassen-learning-analytics-genai-learning-design-2026, at-risk-students-ml-prediction, engagement-intensity-learner-modeling, misiejuk-cognitive-offloading-prompting-2026, teaching-feedback-classification-benchmark, wordstream-glass-learning-analytics, trace-course-grade-prediction-2026, student-llm-interaction-taxonomy-review-2026, sc2r-counterfactual-recourse-educational-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, distilling-self-explaining-lm-learning-analytics-2026, lopez-pernas-llm-appropriate-student-support-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, determinants-chatgpt-use-higher-education-2026, mejia-domenzain-ml-findings-teachers-blended-2026, pradeesh-outcome-knowledge-tracing-affinity-2026, an-goel-self-directed-modeling-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, learning-paths-patterns-learning-design-2026, pulla-parsons-problem-tool-2026, a4l-analytics-pipeline, league-ethical-governance-student-data-2026, learning-analytics-genai-secondary-writing-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026, akcapinar-ai-cheating-risk-lms-prediction-2026, thomas-breaking-learning-system-wall-2026, liu-course-integrated-ai-tutoring-rct-2026, kim-ai-embodied-learning-review-2026, liu-teaching-analytics-dashboard-2026, wang-yi-semantic-learning-analytics-moral-reasoning-2026, reding-discussion-boards-tam-ai-analytics-2026, wyszynski-genai-user-input-engineering-statics-2026, konca-digital-traces-critical-online-reasoning-2026, lluch-learning-analytics-self-regulation-2026]
-updated: "2026-11-24T15:51:30-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/learning-analytics"
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-24"
@@ -68,6 +72,8 @@ Sensor dan analitik tatapan adalah keluarga instrumen kedua yang memasok model p
 
 Analitik pembelajaran secara kanonis dibingkai sebagai siklus yang dimulai dari aktivitas siswa yang menghasilkan data, yang diproses menjadi ukuran dan indikator yang lalu diterjemahkan menjadi **intervensi** — dan intervensi itu mengalir balik ke aktivitas siswa untuk menutup loop. Langkah intervensi inilah yang membedakan analitik dari pemantauan atau prediksi semata: tanpanya, analitik mendeskripsikan dan menandai tetapi tidak pernah mengubah pembelajaran. Siklus ini adalah kerangka pengorganisasi untuk memahami di mana alat AI (dasbor, pembangkit umpan balik, perekomendasi preskriptif) berada dalam pipeline dan langkah mana yang mereka otomasi.
 
+Dua agen pengodean yang diberi data mata kuliah yang sama dan tiga spesifikasi masing-masing membangun dasbor yang berfungsi, dan keduanya menambahkan kolom risiko, On Track, Monitor, dan At Risk, yang tidak diminta spesifikasi mana pun. Kolom itu dibuat dalam kode yang menggabungkan keenam berkas CSV, sehingga ia mendahului setiap bagan dan tinjauan antarmuka tidak pernah menemui aturan yang menetapkan ambangnya ([[bakharia-hidden-inference-agentic-dashboards-2026|Bakharia, 2026]]).
+
 Dasbor yang dihadapkan ke siswa hanya sebaik jangkauannya: dalam studi menulis kelas 9 di Hong Kong, pengklasifikasi prompt mencapai F1 makro 0,757, sekitar sepertiga dari 46 siswa membuka ketiga dasbor penggunaan GenAI dan perbedaan kelompok dalam penyalinan serta [[prompt-engineering|pemberian prompt]] berorientasi belajar tidak reliabel ([[learning-analytics-genai-secondary-writing-2026|Fong dkk. (2026)]]).
 
 Analitik dapat mengaudit tugas sebelum siswa menemuinya. Dalam empat kelompok fokus dengan 26 mahasiswa STEM, kegunaan yang dirasakan dari papan diskusi mengikuti tuntutan kognitif prompt alih-alih platformnya, dan itu sebabnya respons desainnya adalah dasbor instruktur yang mengklasifikasikan draf prompt dan menyarankan revisi ([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner dan Nugent, 2026]]). Deteksi memiliki titik buta cermin: mencocokkan lebih dari 5.000 prompt dengan bank 572 soal melampaui ambang kemiripan 75 pada 121, dan tinjauan manual mengonfirmasi 74 sebagai pencarian solusi, sehingga penyalinan verbatim terlihat dan parafrasa tidak ([[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski, Barry dan Dosse, 2026]]).
@@ -75,6 +81,7 @@ Analitik dapat mengaudit tugas sebelum siswa menemuinya. Dalam empat kelompok fo
 Pengodean frekuensi atas data [[qualitative-research|kualitatif]] adalah titik masuk, bukan vonis: dalam studi sepuluh partisipan, sebagian instruktur membaca pengodean frekuensi sebagai jalan masuk yang produktif sementara yang lain memperingatkan bahwa itu mengaburkan respons yang jarang namun kritis, sehingga desainnya menjaga setiap pandangan agregat terhubung kembali ke teks siswa verbatim ([[wordstream-glass-learning-analytics|Nguyen dkk. (2026)]]).
 
 ## Dari deskripsi ke intervensi
+
 - **Basis bukti belum merupakan bukti intervensi.** Dengan menyintesis empat studi lintas tingkat siswa, disiplin, pendidik, dan institusi, [[learning-analytics-genai-learning-design|Rienties, Divjak dan Law (2026)]] menemukan bidang ini didominasi desain lintas-seksi, [[self-report-measures|laporan diri]], berbasis wacana, dan pertimbangan ahli, dan menyerukan penelitian intervensi yang menguji mekanisme kausal serta luaran jangka panjang yang distribusional.
 - **Jenis intervensi tidak dapat saling ditukar.** Tinjauan PRISMA atas 39 studi eksperimental dan kuasi-eksperimental menemukan prompt yang terikat pada [[self-regulated-learning|regulasi diri]] dan luaran pengetahuan, isyarat kepada proses atensional, dan dorongan kepada keterlibatan perilaku, sehingga intervensi harus dipilih menurut luaran yang menjadi sasarannya ([[rako-prompts-cues-nudges-systematic-review-2026|Rako, Šimić dan Rienties, 2026]]).
 
@@ -94,6 +101,8 @@ Luaran integritas masuk ke lapisan prediktif yang sama. [[akcapinar-ai-cheating-
 Garis pelengkap menyasar *interpretasi* analitik itu sendiri. Kerangka FACTRIA dari [[factria-responsible-institutional-analytics-2026|Marques dkk. (2026)]] mengorganisasi faktor-faktor pembias di balik suatu indikator - pipeline, institusional, mata kuliah, dan demografis - dan chatbot yang mendorong refleksi menaikkan subfaktor yang ditimbang 11 pemangku kepentingan per kasus dari 1,41 menjadi 3,45 (d = 2,15), menggeser mereka dari pembacaan langsung ke pembacaan bersyarat.
 
 - Jejak yang dikumpulkan untuk umpan balik dan jejak yang dikumpulkan untuk nilai adalah perilaku berbeda: begitu pembelajar tahu suatu catatan mungkin dinilai, mereka mengelola apa yang ditunjukkannya, sehingga log mengukur presentasi pembelajaran sama banyaknya dengan pembelajaran itu ([[nakamura-observability-authenticity-paradox-stem-assessment-2026|Nakamura, 2026]]).
+
+[[lluch-learning-analytics-self-regulation-2026|Lluch Molins dan Lindín Soriano (2026)]] menemukan bahwa mahasiswa lebih mengharapkan staf dan institusi bertindak atas analitik berisiko daripada mengharapkan diri mereka menggunakan informasi yang sama untuk keputusan mereka sendiri, yang menunjuk pada kesenjangan ekspektasi dalam analitik yang disajikan sebagai dukungan regulasi diri.
 
 ## Metode dan analisis jaringan
 

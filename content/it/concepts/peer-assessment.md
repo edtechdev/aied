@@ -1,7 +1,7 @@
 ---
 title: Valutazione tra pari
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-11-29T13:23:43-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, group-work-ai]
 pedagogy: [collaborative-learning, metacognition, self-regulated-learning]
@@ -10,10 +10,14 @@ confidence: high
 discipline: [writing education]
 audience: [learners, instructors]
 translation_of: concepts/peer-assessment
-source_updated: "2026-11-22T11:45:00-05:00"
+source_updated: "2026-11-29T13:40:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -77,6 +81,8 @@ Il pattern progettuale dominante mantiene il pari al centro e aggiunge l'IA atto
 Il pattern si generalizza alla scrittura professionale. [[gift-ai-pairr-business-writing-2025|MacArthur et al. (2025)]] hanno applicato PAIRR a un corso avanzato di scrittura business in cui ciascuno dei cinque compiti principali richiedeva una bozza, un'analisi del pubblico, una revisione tra pari di 2–3 pari, e una revisione finale (hanno partecipato 34 dei 46 studenti iscritti; 69% multilingue). Gli studenti apprezzavano il feedback dell'IA ma talvolta lo trovavano troppo generale, e apprezzavano la conoscenza contestuale dei pari — "i miei pari lo guardavano dalla prospettiva del datore di lavoro… ChatGPT non lo faceva allo stesso modo." Un quarto delle riflessioni codificate nel più ampio studio PAIRR esprimeva scetticismo sul feedback dell'IA o ne notava inesattezze, cosa che gli autori leggono come sviluppo dell'alfabetizzazione sull'IA. Lo studio è descrittivo e specifico del corso.
 
 La stessa implementazione del 2024 ha un secondo resoconto che legge le riflessioni per come gli studenti descrivevano lo strumento anziché per come hanno valutato il feedback. [[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman et al. (2026)]] hanno codificato le riflessioni di revisione delle 13 sezioni e dei 10 corsi, e hanno trovato che solo circa la metà degli studenti adottava i ruoli antropomorfi offerti dal prompt: tutor (28,6%) e collaboratore (23,1%). Il resto ricorreva a strumento o risorsa (9,9%), amici o pari (7,7%), robot o computer (7,7%), o a schemi propri. Gli autori leggono quella collocazione come il punto: gli studenti mettono il chatbot alla periferia di un'ecologia della scrittura il cui centro è lo studente, i pari e il docente.
+
+Il vincolo decisivo era l'adozione, non la qualità. Un assistente integrato in una piattaforma di learnersourcing ha prodotto feedback che rispettava la maggior parte dei propri criteri di qualità su 433 studenti, ma gli studenti hanno revisionato solo il 9% delle 7.670 istanze, e il fatto che il feedback fosse valutato solo per il completamento non dava loro alcuna ragione di intervenire ([[pozdniakov-ai-peer-feedback-minimal-adoption-2026|Pozdniakov et al., 2026]]).
 
 ## La GenAI come scaffolding interno al feedback tra pari e alla valutazione di gruppo
 

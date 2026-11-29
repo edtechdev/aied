@@ -1,7 +1,7 @@
 ---
 title: Empathie
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-11-18T18:55:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [professional-training, experiential-learning, social-emotional-learning]
@@ -11,10 +11,14 @@ audience: [instructors, medical educators, curriculum designers, researchers]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/empathy
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-10"
@@ -47,6 +51,8 @@ KI kommt an drei unterschiedlichen Punkten ins Spiel, und ihre Vermischung ist d
 3. **KI als empathischer Akteur.** [[conversational-ai|Chatbots]], die Patienten, Coaches oder Begleiter spielen und so gestaltet sind, dass sie verständnisvoll wirken, was die Frage aufwirft, ob die Empathie echt, aufgeführt oder ein Ersatz für menschlichen Kontakt ist.
 
 Die ersten beiden betreffen Lernende, die dritte betrifft Systeme. Eine Seite, die sie vermischt, erzeugt Aussagen wie „KI verbessert Empathie“, die drei verschiedene Dinge bedeuten.
+
+[[deskilling|Dequalifizierung]] erreicht auch die affektive Domäne, wenn Empathie selbst an eine Maschine delegiert wird.
 
 ## Lässt sich Empathie lehren?
 

@@ -1,18 +1,22 @@
 ---
 title: 学習の転移
 created: "2026-10-10T22:54:32-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, metacognition, scaffolding, transfer-of-learning]
 technology: [intelligent-tutoring]
 level: [k 12]
 confidence: high
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_of: concepts/transfer-of-learning
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -74,6 +78,8 @@ AIを使う学生は通常、AIが利用可能な課題で**即座の測定可�
 **層に敏感なオフローディングと転移。** [[layer-sensitive-cognitive-offloading-writing-2026|Chen（2026）]]は、Salomon, Perkins & Globersonの「技術と共にある効果対技術の効果」の区別を[[generative-ai|生成AI]]支援の執筆において直接検証しました。8週間の準実験では、開かれたAI協働が支援つき執筆の遂行を最大化した一方、AIなしの独立した近転移の成果は*最も低く*なり、省察を伴う境界づけられた支援は独立したコンピテンシーを保ちました。より深いオフローディングの層（推論、構造）は、表層の層（文法）よりも悪い転移を予測しました。これは、AIの*と共に*ある支援での成績向上が、*それの*支援なしの独立した遂行には転移しないという直接的な教室での証拠です——そして、転移を形づくるのは、AIを使うかどうかだけでなく委任の深さなのです。
 
 [[physics-education|物理学]]からの、混在こそすれ補完的な実例もあります。入門の原子核・素粒子物理学コースのルール大学ボーフムにおける再設計（[[ai-particle-physics-education-redesign-2026|Mikhasenko et al., 2026]]）では、学生はAIの支援を受けて共同の資源豊かな研究問題を無事に完了しましたが、同じ学生たちは従来型の支援なしの筆記試験で平均20.6/80で、幾人かの真剣な試みは標準的な計算を完了できませんでした。著者らはこれを、支援された遂行が促されない遂行に自動的に転移しないという証拠として読み解き、その対処は意図的な設計だとしています。筆記試験を唯一の成績決定要号にすること、チュートリアルの問題を事前に公開して授業時間が準備された議論になるようにすること、そして探索的なAI許可の仕事の周りに前提となる準備、解かれた例、統合を加えることです。
+
+その鏡像が[[deskilling|技能喪失]]であり、能力が形成されないままか、使われないために薄れていく状態です。
 
 ## 正の転移を支える条件
 

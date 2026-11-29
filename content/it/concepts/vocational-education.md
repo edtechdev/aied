@@ -1,7 +1,7 @@
 ---
 title: "Istruzione e Formazione Professionale"
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-22T11:00:00-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 type: concept
 technology: [human-in-the-loop-ai, intelligent-tutoring, simulation]
 assessment: [authentic-assessment]
@@ -11,10 +11,14 @@ audience: [instructors, curriculum designers, institutions]
 level: [adult learning, higher ed]
 confidence: high
 translation_of: "concepts/vocational-education"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -52,13 +56,15 @@ I suoi vicini in questa knowledge base differiscono principalmente per ambito. [
 
 Ciò che è distintivo dell'IA nella VET è un divario tra ciò che il settore dice di volere e ciò che costruisce: la [[constructivist|teoria costruttivista]] è ampiamente professata mentre dominano i sistemi comportamentisti di esercitazione e pratica e i progetti basati sull'agenzia del discente restano rari. La domanda progettuale ricorrente non è se l'IA possa erogare istruzione, ma se possa assorbire le parti dell'apprendimento vocazionale costose da presidiare — scenari realistici, feedback tempestivo, controparti simulate, evidenze orali — senza soppiantare la pratica che produce competenza.
 
+Un curricolo che insegue qualunque cosa lo strumento sappia ormai fare rischia di [[deskilling|dequalificare]] il mestiere che intende modernizzare.
+
 ## Come l'IA appare nell'istruzione e formazione professionale
 
 - **Una base di evidenze giovane, frammentata e geograficamente concentrata.** La prima [[meta-analysis-systematic-review|revisione sistematica]] dell'IA nella VET ([[ai-vocational-education-training-review|Deutscher, 2026]]) ha identificato 26 studi empirici pubblicati tra il 2015 e il 2026 attraverso ERIC, Web of Science ed Elicit sotto le linee guida PRISMA: nove in domini tecnici, nove generali, cinque in amministrazione aziendale e tre in salute. Gli ambienti erano sei in aula, otto online, quattro misti e otto basati su simulazione — e nessuno in un luogo di lavoro, nonostante il carattere lavorativo della VET. Diciassette dei 26 provenivano dall'Asia; solo nove studi condividevano almeno un riferimento e nessuno citava gli altri. Cinque erano esperimenti randomizzati e 21 usavano progetti pre-sperimentali o quasi-sperimentali, misurando per lo più gli esiti immediatamente dopo l'intervento, e solo tre davano ai discenti un ruolo attivo in un progetto potenziato dall'IA. Gli autori avvertono di una "Turing Trap" educativa — usare l'IA per replicare l'istruzione umana piuttosto che aumentare il [[human-in-the-loop-ai|giudizio umano]] — e chiedono casi di fallimento e condizioni al contorno al posto della narrazione del successo prevalente.
 
 - **La simulazione assorbe il ruolo scarso.** [[astra-atco-training-simulator|Chew et al. (2026)]] affronta un vincolo di capacità nella formazione dei controllori del traffico aereo: i *simpilots*, formatori umani specializzati che interpretano sia i piloti sia i controllori in uno spazio aereo simulato. ASTRA sostituisce i sim-piloti con agenti autonomi guidati da [[llm|LLM]], mantenendo la complessità dello scenario e rimuovendo il collo di bottiglia del personale e consentendo pratica [[adaptive-learning|adattiva]] su larga scala. È una descrizione di sistema piuttosto che un trial di efficacia, ma nomina un meccanismo che ricorre nell'IA nella VET: dove l'input scarso è un essere umano qualificato che interpreta una controparte, un agente può ricoprire il ruolo e lasciare che la pratica si espanda.
 
-- **Il lavoro progettuale immersivo, supportato da agenti, può elevare la capacità progettuale — selettivamente.** [[ai-ive-pbl-vocational-design-creativity-2026|Jin (2027)]] specifica AI-IVE-PBL, un modello a quattro dimensioni e cinque fasi (scoperta, visione, modellazione, comunicazione, rifinitura) condotto in VR con un assistente digital-human basato su LLM in un corso di interior design del primo anno presso un college professionale cinese. In un quasi-esperimento a due gruppi di 12 settimane (63 risposte valide; 31 contro 32), la condizione immersiva-agente ha ottenuto punteggi più alti in capacità progettuale (η²p = 0,138) e capacità creativa (η²p = 0,111) sotto ANCOVA, con engagement cognitivo d = 0,90, [[student-engagement|engagement comportamentale]] d = 0,75, motivazione d = 0,74, soddisfazione d = 0,69, e carico cognitivo inferiore (d = −0,52). Il pensiero innovativo e l'engagement affettivo non hanno raggiunto la significatività, attribuito dagli autori a soffitti a breve termine su pattern cognitivi radicati. Ogni esito è [[self-report-measures|auto-riportato]], senza artefatti progettuali o valutazioni di esperti. Letto accanto a [[genai-xr-architectural-design-education-2026|Xiao et al. (2026)]], dove una pipeline [[generative-ai|GenAI]]-più-XR ha prodotto un declino della [[self-efficacy|autoefficacia]] progettuale e nessun vantaggio di un panel in cieco, la differenza sembra meno legata all'hardware che a chi detiene la struttura delle fasi e la [[rubrics|rubrica]].
+- **Il lavoro progettuale immersivo, supportato da agenti, può elevare la capacità progettuale — selettivamente.** [[ai-ive-pbl-vocational-design-creativity-2026|Jin et al. (2027)]] specifica AI-IVE-PBL, un modello a quattro dimensioni e cinque fasi (scoperta, visione, modellazione, comunicazione, rifinitura) condotto in VR con un assistente digital-human basato su LLM in un corso di interior design del primo anno presso un college professionale cinese. In un quasi-esperimento a due gruppi di 12 settimane (63 risposte valide; 31 contro 32), la condizione immersiva-agente ha ottenuto punteggi più alti in capacità progettuale (η²p = 0,138) e capacità creativa (η²p = 0,111) sotto ANCOVA, con engagement cognitivo d = 0,90, [[student-engagement|engagement comportamentale]] d = 0,75, motivazione d = 0,74, soddisfazione d = 0,69, e carico cognitivo inferiore (d = −0,52). Il pensiero innovativo e l'engagement affettivo non hanno raggiunto la significatività, attribuito dagli autori a soffitti a breve termine su pattern cognitivi radicati. Ogni esito è [[self-report-measures|auto-riportato]], senza artefatti progettuali o valutazioni di esperti. Letto accanto a [[genai-xr-architectural-design-education-2026|Xiao et al. (2026)]], dove una pipeline [[generative-ai|GenAI]]-più-XR ha prodotto un declino della [[self-efficacy|autoefficacia]] progettuale e nessun vantaggio di un panel in cieco, la differenza sembra meno legata all'hardware che a chi detiene la struttura delle fasi e la [[rubrics|rubrica]].
 
 - **La valutazione è dove il problema dell'autenticità è più acuto.** [[ai-supported-oral-assessment-tvet-2026|Adams (2026)]] documenta AkoVoice, sperimentato in quattro classi Automotive di Livello 3 e una Engineering di Livello 3, progettato perché l'IA metta in luce l'evidenza della rubrica mentre il valutatore umano giudica. Dei 33 discenti intervistati, 21 (64%) concordavano che il compito vocale fosse realistico e la stessa proporzione diceva che dava un modo chiaro per comunicare ciò che sapevano; nessuno dissentiva sul fatto che parlare in tempo reale si adattasse meglio a questa [[authentic-assessment|valutazione autentica]] rispetto a un portfolio scritto. I conteggi di parole per domande identiche variavano di cinque-otto volte tra discenti senza migliorare l'accuratezza su domande fattuali, e nove discenti che rispondevano in 2-13 parole erano tutti valutati correttamente, il più breve essendo due parole, "3500 kgs", confrontate sul valore. Un ciclo completo di cattura, archiviazione, stesura del giudizio IA e rendicontazione dell'insegnante girava offline su un singolo laptop Windows con 8 GB di memoria grafica (Mistral 7B via Ollama, faster-whisper, Chatterbox), valutando fino a 12 discenti alla volta in un'officina dove l'acciaio strutturale sconfigge il wifi, con registrazioni cifrate e cancellate dopo 90 giorni. L'articolo nota che l'AI Act dell'UE tratta l'IA che valuta gli esiti dell'apprendimento nella formazione professionale come ad alto rischio, mentre la Nuova Zelanda non ha un quadro TVET specifico di settore.
 
@@ -90,6 +96,7 @@ Ciò che è distintivo dell'IA nella VET è un divario tra ciò che il settore d
 **Per i ricercatori**
 
 - Ambientate almeno alcuni studi nei luoghi di lavoro. Un settore definito dall'apprendimento basato sul lavoro la cui base di evidenze non contiene studi nei luoghi di lavoro non ha ancora messo alla prova la propria affermazione centrale.
+
 ## Idee sbagliate comuni
 
 **«La base di evidenze sull'IA nella VET ci dice qualcosa sull'istruzione professionale.»** Ci dice qualcosa su dei proxy di aula, il che è un divario serio e non un dettaglio: **nessuno studio nella base di evidenze sull'IA nella VET è ambientato in un luogo di lavoro**, eppure la VET è *definita* dall'apprendimento basato sul lavoro. Un risultato su uno strumento di IA in un compito commerciale simulato non ha ancora incontrato le condizioni che rendono distintivo il settore — clienti reali, conseguenze reali per la sicurezza, variazione reale nelle attrezzature dei luoghi di lavoro.
@@ -99,4 +106,3 @@ Ciò che è distintivo dell'IA nella VET è un divario tra ciò che il settore d
 **«I discenti faranno un uso eccessivo dell'IA nella formazione pratica.»** L'evidenza dei piloti indica il contrario. I piloti esplorativi (**N = 30**, Italia e Cina, **20 sessioni delimitate**) hanno trovato partecipanti che trattavano il sistema come uno strumento di supporto delimitato, con **nessuna aspettativa riportata di sostituzione o dipendenza**. È esplorativo e piccolo, e suggerisce che l'inquadramento dello strumento da parte dei discenti vocazionali come attrezzatura anziché come autorità è una risorsa su cui vale la pena progettare.
 
 **«L'approvazione dei discenti per un compito simulato significa che ha valutato la cosa giusta.»** Dei **33 discenti intervistati, 21 (64%)** concordavano che il compito vocale fosse realistico e la stessa proporzione diceva che dava un modo chiaro per comunicare ciò che sapevano — e nessuno dissentiva sul fatto che parlare in tempo reale si adattasse a questa [[authentic-assessment|valutazione autentica]]. Realismo e chiarezza comunicativa valgono la pena di essere conosciuti e non sono validità: un compito può sembrare autentico e comunque non campionare la prestazione occupazionale che rappresenta.
-

@@ -1,7 +1,7 @@
 ---
 title: הוראה
 created: "2026-10-12T19:30:00-04:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-11-29T13:13:17-05:00"
 type: concept
 foundations: [ai-literacy, educational-development, learning-design, teacher-ai-competency]
 pedagogy: [scaffolding]
@@ -12,10 +12,14 @@ connected_faqs: [top-10-findings-ai-education-instructors, ai-save-instructor-ti
 
 confidence: high
 translation_of: concepts/teacher-role
-source_updated: "2026-11-25T07:20:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -111,6 +115,8 @@ connected_podcasts: [teacher-role-curator-of-learning]
 התפקידים האלה מחברים עבודת מורה ל[[distributed-cognition|קוגניציה מבוזרת]], [[situated-learning|למידה מוצבת]], [[embodied-learning|למידה מגולמת]], ו[[critical-pedagogy|פדגוגיה ביקורתית]], ומסגרים מחדש את המורה כמעצב ומדריך אתי של למידה [[sociocultural-learning|מתווכת]] AI ולא כמשתמש בלבד.
 
 - **החלטות נתמכות AI מתקבצות היכן שנתונים התנהגותיים זמינים.** [[ai-supported-lecturer-decision-making-2026|Köroğlu ואח' (2026)]] סקרו 27 מחקרים אמפיריים (2016–2025) וזיהו שמונה סוגי החלטת מרצה, ומצאו תמיכת AI ממוקדת בהחלטות הוראה, [[feedback|משוב]] ו[[assessment|הערכה]] בעוד שהחלטות תכנית לימודים, סביבת למידה, רגשיות, אתיות ואדמיניסטרטיביות היו נתמכות לעתים רחוקות. לוחות מחוונים של [[learning-analytics|אנליטיקת למידה]] היו המערכת הנפוצה ביותר, מעבדים נתוני טקסט ויומן לאינדיקטורים התנהגותיים של ביצועים ומעורבות; נתונים [[multimodal|בינה מלאכותית רב-מודאלית]] ומבוססי-אינטראקציה, מערכות סוכניות ותוצאות קוגניטיביות, מטאקוגניטיביות, [[motivation|מוטיבציוניות]] ואפקטיביות היו כולם יחסית-נדירים בקורפוס הנסקר. הקריאה המעשית למנחים היא שמרחב ההחלטה שכלי AI פותח מוגבל על ידי הנתונים שהוא מציג, כך שבחירת כלי היא גם בחירה אילו החלטות הוראה מקבלות משאבים.
+
+החלפה נדחית על ידי כל קבוצה שנשאלה, ומה שנתפס כניתן להאצלה צר. בקרב 20 משתתפים מקרב מחנכים, סטודנטים ומפתחי הוראה, הטכנולוגיה הוצגה כסיוע ולא כתחליף: החלק היחיד בתפקיד שהמשתתפים היו מוכנים למסור הוא העברת מידע, בעוד ששיפוט, אבחון ואחריות תוארו כמתפשטים ולא כמתכווצים ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). המתח בתיאור הזה פנימי לו: אותם משתתפים תיארו את התפקיד כגדל וכקשה יותר לתיחום, מה שמתאים לא לסיפור ההחלפה ולא לסיפור הרחבה פשוט.
 
 ## כיצד על המנחים להתאים את פרקטיקות ההוראה שלהם ל-AI
 

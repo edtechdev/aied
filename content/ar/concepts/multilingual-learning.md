@@ -2,17 +2,21 @@
 connected_resources: [mglearn]
 title: التعلّم متعدّد اللغات
 created: "2026-10-12T19:20:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T12:46:38-05:00"
 type: concept
 technology: [llm]
 ethics: [culturally-relevant-pedagogy, digital-divide, equity-in-ai-education, global-south, inclusive-learning, multilingual-learning]
 discipline: [language learning]
 confidence: medium
 translation_of: concepts/multilingual-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-12"
@@ -58,6 +62,8 @@ connected_articles: [ai-scoring-language-bias-physics, bilingual-llm-lecture-com
 ## الإنصاف والتربويات
 
 يجب أن يتجاوز الذكاء الاصطناعي متعدّد اللغات الترجمة ليعكس [[culturally-relevant-pedagogy|التربويات ذات الصلة الثقافية]] — مُولّدًا محتوى مناسبًا لغويًا وسياقيًا. وتُظهر دراسات [[llm-cultural-relevance-k12|الصلة الثقافية للنماذج اللغوية الكبيرة في ما قبل الروضة حتى الصف الثاني عشر]] و[[scaffolding-critical-engagement-genai-minority-students|الانخراط النقدي مع الذكاء الاصطناعي التوليدي بين الطلاب الأقليات]] أن المواءمة اللغوية والثقافية تشكّل ما إذا كان الطلاب يستفيدون فعلًا. وبدون معالجة، يُعمّق انحياز أحادية اللغة في الذكاء الاصطناعي [[digital-divide|الفجوة الرقمية]] ويُقوّض [[equity-in-ai-education|الإنصاف]] عبر [[global-south|الجنوب العالمي]].
+
+ووجد تدقيق على مبادئ الذكاء الاصطناعي المتعلقة بالتعليم في 28 جامعة أسترالية أن أيًّا من الجامعات الـ28 لا يتناول الطلاب من خلفيات غير ناطقة بالإنجليزية. وكانت الإشارتان الوحيدتان إلى اللغة استخدامًا مسموحًا في جامعة إديث كوان وحظرًا على الترجمة بالذكاء الاصطناعي في جامعة بوند، وهو ما يترك المسألة للمقررات الفردية لا للمبدأ المؤسسي ([[gu-cultural-sensitivity-ai-principles-2026|Gu, 2026]]).
 
 الترجمة التبادلية إتاحة يضيفها الذكاء الاصطناعي التوليدي [[conversational-ai|الحواري]] ولم تكن توفّرها أدوات اللغة السابقة. ففي [[meta-analysis-systematic-review|مراجعة منهجية]] لـ24 دراسة، طلب المتعلّمون عبارات وتفسيرات مسيَّقة بلغتهم الخاصة كجسر إلى اللغة الهدف — وهو استخدام يصنّفه المُراجِعان كإتاحة فرعية جديدة لا كإعادة تغليف لإتاحة قائمة ([[genai-chatbots-language-learning-affordances-review-2026|Lopez & Arabadzhy (2026)]]).
 

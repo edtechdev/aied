@@ -5,12 +5,16 @@ type: concept
 technology: [ai-technologies, learning-analytics, multimodal, visualization]
 confidence: medium
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 translation_of: concepts/visualization
-source_updated: "2026-11-16T05:34:55-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -60,7 +64,7 @@ Ethik und Verlässlichkeit mäßigen die Begeisterung für KI-erzeugte visuelle 
 
 ## Folien-, Comic- und Multi-View-Werkzeuge in der Praxis
 
-Praktische Systeme wenden diese Prinzipien in großem Maßstab an. AISSA kombiniert LLM-basierte [[rubrics|Rubrikbewertung]] mit Learning-Analytics-Dashboards, um automatisiertes, iteratives Feedback zu Präsentationsfolien der Studierenden zu liefern, wobei es 90 Präsentationen in jeweils 1–3 Minuten zu Cent-Kosten pro Evaluation mit hoher wahrgenommener [[usability-research|Usability]] bearbeitet — während Studierende Feedback selektiv anwandten und manchmal Empfehlungen missachteten, die mit ihrem visuellen Design in Konflikt standen. In der [[cs-education|Programmierausbildung]] paart Flowcode ein Code-Struktur-Flussdiagramm mit einem lernorientierten Chat, um angehenden kreativen Programmierenden zu helfen, gefundene Beispiele zu verstehen und zu erweitern, wobei Visualisierung und [[desirable-difficulties|produktive Friktion]] KI-Nutzung hin zum Lernen statt zum Umgehen steuern. Doch visuelle [[scaffolding|Gerüste]] sind nicht universell wirksam: [[code-anchor-multi-view-visualization|Sibia (2026)]] fand, dass Studierende ~47 % der Blickzeit auf Code verwendeten trotz visueller Gerüste, getrieben von Handlungsfähigkeit, repräsentationaler Passung und der wahrgenommenen Legitimität metaphorischer Ansichten. Diese [[student-experience|Lernendenerfahrungs]]-Befunde mahnen zur Vorsicht, dass Visualisierungsdesign auf [[affective-computing|affektive]] und soziale Faktoren achten muss, nicht bloß auf kognitive Ermöglichungen.
+Praktische Systeme wenden diese Prinzipien in großem Maßstab an. AISSA kombiniert LLM-basierte [[rubrics|Rubrikbewertung]] mit Learning-Analytics-Dashboards, um automatisiertes, iteratives Feedback zu Präsentationsfolien der Studierenden zu liefern, wobei es 90 Präsentationen in jeweils 1–3 Minuten zu Cent-Kosten pro Evaluation mit hoher wahrgenommener [[usability-research|Usability]] bearbeitet — während Studierende Feedback selektiv anwandten und manchmal Empfehlungen missachteten, die mit ihrem visuellen Design in Konflikt standen. In der [[cs-education|Programmierausbildung]] paart Flowcode ein Code-Struktur-Flussdiagramm mit einem lernorientierten Chat, um angehenden kreativen Programmierenden zu helfen, gefundene Beispiele zu verstehen und zu erweitern, wobei Visualisierung und [[desirable-difficulties|produktive Friktion]] KI-Nutzung hin zum Lernen statt zum Umgehen steuern. Doch visuelle [[scaffolding|Gerüste]] sind nicht universell wirksam: [[code-anchor-multi-view-visualization|Sibia et al. (2026)]] fand, dass Studierende ~47 % der Blickzeit auf Code verwendeten trotz visueller Gerüste, getrieben von Handlungsfähigkeit, repräsentationaler Passung und der wahrgenommenen Legitimität metaphorischer Ansichten. Diese [[student-experience|Lernendenerfahrungs]]-Befunde mahnen zur Vorsicht, dass Visualisierungsdesign auf [[affective-computing|affektive]] und soziale Faktoren achten muss, nicht bloß auf kognitive Ermöglichungen.
 
 ## Implikationen
 

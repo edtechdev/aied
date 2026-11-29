@@ -1,7 +1,7 @@
 ---
 title: 総括的評価
 created: "2026-10-10T22:55:24-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [academic-integrity]
 assessment: [assessment, authentic-assessment, summative-assessment, educational-measurement]
@@ -9,11 +9,15 @@ level: [higher ed, k 12]
 page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T11:45:00-05:00"
 translation_of: concepts/summative-assessment
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -21,6 +25,7 @@ ai_assist:
 connected_concepts: [remote-proctoring, assessment, formative-assessment, authentic-assessment, automated-assessment, assessment-validity, academic-integrity, ai-ed-evaluation, higher-ed, k-12]
 connected_articles: [llm-grading-assistants-public-health-2026, academic-dishonesty-automated-proctoring-ai-2026, automated-online-exam-proctoring-decade-review-2026, fenton-oral-exams-ai-authentic-assessment-2025, stromberg-generative-ai-learning-penalty-secondary-2026, chirikov-ai-grade-inflation-2026, generative-ai-reduced-study-time-math, generative-ai-guardrails-harm-learning, assessing-quality-ai-generated-exams-field-2025, llms-do-not-grade-essays-like-humans-2026, llm-automated-assessment-student-self-explanations, cong-confidence-asag-2026, psyscore-essay-scoring-zpd-feedback, socratic-tests-conversational-assessment, code-review-genai-cs1, responsible-assessment-ai-era-stanford-2026, test-driven-ai-assisted-learning, genai-oop-programming-assessments-2026, brcic-effortless-trap-productive-struggle-2026, ai-vs-human-assessment-efl-tpck-2026, roe-assessment-twins-2026, ai-grading-handwritten-physics-2026, mesny-innovative-assessment-grading-management-2026, cvengros-grading-handwritten-chemistry-ai-2026, vogt-ai-mcq-recognition-medical-assessment-2026]
 ---
+
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
 > **総括的評価** — 学習者が単元・コース・プログラムの終了時点で何を学んだかを評価し認定するために用いられる評価であり、指導の途中で学習を支援する[[formative-assessment|形成的評価]]とは対照的です。総括的評価は通常、筆記・口述・監督下・閉鎖式などの高リスクな試験の形をとり、成績の付与、進級の判定、能力の認定を行います。AI 時代において、総括的評価は[[academic-integrity|アカデミック・インテグリティ]]と妥当性をめぐる中心的な争点となっています。[[generative-ai|生成 AI]]は監督のない課題や持ち帰り課題での成績を水増しできるため、総括的評価の形式の選択——そしてそれが AI による代行にどう耐えるか——が極めて重要な設計上の決定事項となっています。

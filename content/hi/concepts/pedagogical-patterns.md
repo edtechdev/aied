@@ -1,7 +1,7 @@
 ---
 title: "शिक्षाशास्त्रीय पैटर्न"
 created: "2026-09-30T16:20:00-04:00"
-updated: "2026-11-20T18:49:23-05:00"
+updated: "2026-11-29T13:13:17-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [pedagogy, scaffolding]
@@ -12,6 +12,10 @@ confidence: high
 connected_faqs: [designing-ai-into-learning]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: drafting
     date: "2026-09-30"
@@ -29,7 +33,7 @@ ai_assist:
     date: "2026-11-20"
     agent: hermes-agent
 translation_of: concepts/pedagogical-patterns
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 connected_concepts: [pedagogy, learning-design, scaffolding, feedback, formative-assessment, peer-assessment, ai-feedback-quality, evaluative-judgment, feedback-literacy, human-in-the-loop-ai, oral-assessment, process-oriented-assessment, productive-failure, retrieval-spacing-interleaving, desirable-difficulties, misconceptions, refutation-text, learning-by-teaching, socratic-method, collaborative-learning, cognitive-offloading, metacognition, prompt-engineering, transfer-of-learning, assessment-validity, academic-integrity, ai-literacy, online-teaching-and-learning, higher-ed, k-12]
 connected_articles: [pairr-ai-peer-review-2025, gift-ai-pairr-business-writing-2025, stillman-dear-gemini-pairr-critical-ai-literacies-2026, ai-peer-feedback-l2-writing-engagement-2026, chang-genai-peer-feedback-collaborative-argumentation-2026, rethinking-ai-writing-feedback-literacy, farrokhnia-genai-feedback-student-revisions-2026, guardrails-ai-teaching-assistants-programming-2026, ai-standardized-patient-scaffolding-medical-2026, hashmi-socratic-physics-chatbot-2025, agent-type-feedback-style-self-directed-learning-2026, adaptive-pretesting-retention, barcaui-chatgpt-cognitive-crutch-knowledge-retention-2025, ai-tutor-modality-randomized-field-experiment-2026, rachatasumrit-example-problem-ratio-2026, adaptive-scaffolding-cognitive-engagement-its, structured-reflection-ai-explanatory-feedback-2026, generative-ai-guardrails-harm-learning, guided-llm-scaffolding-independent-learning, preferred-scaffolding-ai-mathematical-modeling, puech-pedagogical-steering-llm-productive-failure-2025, pedagogy-ai-mistakes, kumar-genai-computing-education-systematic-review-2026, lukesova-clue-before-correction-2026, wang-genai-novice-learner-learning-by-teaching-2026, chatgpt-teachable-agent-programming-lbt-2024, explique-teachable-agent-algorithms-546-students-2026, socrates-students-instructors-llms-lbt-2025, code-review-genai-cs1, asynchronous-oral-assessment-2026, aivaluate-anxiety-assessment-2026, ai-supported-oral-assessment-tvet-2026, quantum-education-its, agentic-education-coding, pbl-biomedical-engineering-genai-2026, walkington-teachers-multi-agent-personalized-problem-generation-2026, zhao-learnlens-feedback-educators-loop, humble-prompt-injection-ai-grading-red-team-2026, golrang-propact-pair-programming-2026, cheng-symbiotic-role-design-human-genai-collaboration-2026, paratutor-parent-child-tutoring, ai-tutors-vs-tenacious-myths-personalized-dialogue-2026, akdogan-heat-temperature-conceptual-change-thesis-2025, ai-supported-inquiry-photosynthesis-respiration-2026, ai-enhanced-flipped-classroom-three-year-2026, flipped-learning-genai-design-education-2026, jing-genai-learning-outcomes-higher-ed-meta-analysis-2026, ai-tutor-statistical-programming-adoption-2026, beck-genai-literacy-economics-hands-on, ccct-cooperative-learning-technique, ai-assisted-seminar-learning-information-literacy-2026, alam-process-oriented-collaborative-essays-2026]
@@ -111,7 +115,7 @@ AI प्रतिक्रिया के बारे में ज्ञा�
 
 ### AI आलोचना फिर पुनरीक्षण
 
-**प्रमाण: परीक्षित — एक महत्वपूर्ण शून्य परिणाम के साथ।** मसौदा बनाएँ, रूब्रिक-आधारित प्रतिक्रिया के लिए AI से प्रॉम्प्ट करें, उस प्रतिक्रिया की रूब्रिक और स्रोतों के विरुद्ध आलोचनात्मक आकलन करें, एक पुनरीक्षण योजना लिखें, पुनरीक्षित करें, और चिंतन करें।
+**प्रमाण: परीक्षित — एक महत्वपूर्ण शून्य परिणाम के साथ।** मसौदा बनाएँ, [[rubrics|रूब्रिक]]-आधारित प्रतिक्रिया के लिए AI से प्रॉम्प्ट करें, उस प्रतिक्रिया की रूब्रिक और स्रोतों के विरुद्ध आलोचनात्मक आकलन करें, एक पुनरीक्षण योजना लिखें, पुनरीक्षित करें, और चिंतन करें।
 
 120 अंग्रेज़ी प्रमुख छात्रों के एक नियंत्रित 2 × 2 कारकीय प्रयोग ने पाया कि लेखन-गुणवत्ता लाभ उस समूह के लिए सर्वाधिक था जो फ़िल्टरिंग और आकलन दोनों में प्रशिक्षित था (M = 7.92), बनाम अन्य शर्तों के लिए 6.10, 4.56 और 3.10, गहन पुनरीक्षण 28% से बढ़कर 48% हुआ, और यह लाभ नए विषय पर और AI सहायता हटाए जाने के बाद भी बना रहा ([[rethinking-ai-writing-feedback-literacy|Dai, 2026]])। शून्य ही शिक्षाप्रद हिस्सा है: 70 छात्रों के एक यादृच्छिक तीन-समूह प्रयोग में, चेन-ऑफ-थॉट-प्रॉम्प्टेड AI प्रतिक्रिया zero-shot AI प्रतिक्रिया (p = .01) और शिक्षक प्रतिक्रिया (p = .008) दोनों से उल्लेखनीय रूप से *उच्च गुणवत्ता* थी, फिर भी इस गुणवत्ता लाभ ने **अधिक पुनरीक्षण लाभ में अनुवाद नहीं किया** — शिक्षक प्रतिक्रिया ने तुलनात्मक सुधार उत्पन्न किया ([[farrokhnia-genai-feedback-student-revisions-2026|Farrokhnia et al., 2026]])।
 

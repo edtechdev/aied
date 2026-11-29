@@ -1,7 +1,7 @@
 ---
 title: 自己決定理論
 created: "2026-10-10T22:53:44-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [ai-education, teacher-ai-competency]
 pedagogy: [motivation, self-determination-theory]
@@ -9,10 +9,14 @@ technology: [affective-computing]
 audience: [learners]
 confidence: high
 translation_of: concepts/self-determination-theory
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-24T07:20:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -51,11 +55,13 @@ SDTは、教育におけるAIの[[research-methods-aied|研究]]において、�
 
 配置のテストが要点を鋭くします。498人の医学部の学部生の間で、GAIの使用は欲求の満足と弱くしか結びついておらず(β = 0.155)、高い関与にとって不要であることが証明されました。一方、有能感の欲求の満足が最も強い配置における核心的な条件でした([[genai-learning-engagement-medical-undergraduates-2026|Heら(2026)]])。
 
+集合的な水準では、[[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya & Yildiz Durak (2026)]]が、ChatGPT-4oが媒介する18の数学的モデリング活動を、集合的な自律性、有能感、関係性に照らして分類し、あわせて[[sociocultural-learning|社会的に共有された調整]]の特徴も検討しています。ChatGPT-4oは有能感と自律性には有効と評価されましたが、関係性については限定的で、それを直接狙った活動はほとんどありませんでした。
+
 **学習の気風からAIの使用への二重の経路。** [[dual-ai-learning-pathways-sdt-2026|ShenとArunrugstichai (2026)]]は、SDTを行動的な関与のHookモデルと統合し、GenAIの使用がなぜ建設的な支援から強迫的な依存までにわたるのかを説明します。異なる高校の背景と現在の文脈(中国とタイム)を持つ**508人の大学生**からの横断的な調査データにおいて、**高校の圧力対自律性の支援**の回想的な報告は、学生が大学へと進んだ2つの経路のうちどちらをたどったかを差別的に予測しました。建設的で自律的なGenAIの使用へ向かう経路と、強迫的な依存へ向かう経路です。その結果は、文脈を横断する多群分析を通じて一貫していました。このモデルは、SDTの動機づけの過程をAIが支える学習の知覚された質につなげ、自律性の支援を、学生を生産的なAI使用ではなく依存的な使用へと舵取りする梃子として枠づけます。
 
 - **言語学習におけるChatGPTとSDTの欲求:** [[chatgpt-english-language-learning-malaysia|Annamalaiら(2026)]]は、25人のマレーシアの大学生を対象にSDTのレンズを用い、ChatGPTが[[language-learning|英語の言語学習]]において自律性、関係性、有能感を支えることを見出しました。文法、ライティング、会話の課題を高めながら、[[teacher-role|教育者]]がより高次な訓練に集中できるようにします。
 
-**教師自身のAIが媒介する実践に適用されたSDT。** [[claassen-learning-analytics-genai-learning-design-2026|Claassenら(2026)]]は、教師が[[learning-analytics|学習分析]]と生成AIを[[learning-design|学習の設計]]にどう統合するかについて、SDTを解釈的なレンズとして用いました。教師の基本的な欲求(自律性、有能感、関係性)を支えることが、彼らの設計の仕事が要求する創造的な[[problem-solving|問題解決]]を育てることを見出しました。彼らのENA分析において、GenAIの使用は、学生の自己決定的なあり方のための設計(たとえば学生とともに評価のルーブリックを共創すること)と結びついており、SDTを学習者から、欲求を支えるAIが媒介する環境を構築する教育者へと拡張しています。
+**教師自身のAIが媒介する実践に適用されたSDT。** [[claassen-learning-analytics-genai-learning-design-2026|Claassenら(2026)]]は、教師が[[learning-analytics|学習分析]]と生成AIを[[learning-design|学習の設計]]にどう統合するかについて、SDTを解釈的なレンズとして用いました。教師の基本的な欲求(自律性、有能感、関係性)を支えることが、彼らの設計の仕事が要求する創造的な[[problem-solving|問題解決]]を育てることを見出しました。彼らのENA分析において、GenAIの使用は、学生の自己決定的なあり方のための設計(たとえば学生とともに評価の[[rubrics|ルーブリック]]を共創すること)と結びついており、SDTを学習者から、欲求を支えるAIが媒介する環境を構築する教育者へと拡張しています。
 
 教師自身にとって、AIとの協働は両面に働きます。468人の大学の教師を対象とした3波の研究は、それが心理的な利用可能性を通じて仕事への関与を高める一方、仕事からの疎外を通じてそれを下げることを見出し、[[teacher-ai-competency|デジタル的な能力]]が最初の経路を強め第二の経路を弱めました([[teacher-ai-collaboration-work-engagement-2026|Sunら(2026)]])。
 

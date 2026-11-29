@@ -2,7 +2,7 @@
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 title: Desarrollo educativo
 created: "2026-09-28T18:15:33-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 connected_faqs: [ai-save-instructor-time, faculty-ai-competencies, faculty-development-ai]
 type: concept
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role, teacher-ai-competency]
@@ -11,10 +11,14 @@ level: [higher ed, k 12]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/educational-development
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-07"
@@ -162,6 +166,8 @@ La participación y la sustancia pueden moverse en direcciones opuestas, y la ra
 **El contexto cambia la forma del desarrollo, no la necesidad de él.** En educación médica, una residencia en IA trata el desarrollo del profesorado y el aprendizaje conjunto como el mecanismo y no como un añadido ([[bursic-ai-residency-education-curriculum-2026|Bursic et al.]]). Una revisión de 86 recursos de primera infancia identifica el desarrollo de educadores como uno de sus cuatro temas ([[early-childhood-ai-holistic-competencies-review-2026|la revisión]]). La renovación de la CTE recurre al desarrollo del profesorado cuando el cambio curricular deja al descubierto una brecha de capacidades ([[wang-legacy-curriculum-ai-cte-renewal-2026|Wang]]). Y entre 146 docentes, la participación en el desarrollo profesional medió en el vínculo entre la motivación y la intención de usar IA generativa ([[yuan-teacher-need-satisfaction-genai-2026|Yuan et al.]]).
 
 Un ejemplo práctico del modelo de cohorte viene de una biblioteca universitaria. [[jordan-faculty-ai-oer-creation-2025|Jordan et al. (2025)]] pagaron estipendios a siete docentes por un programa de ocho semanas que combinaba cuatro semanas de instrucción, desarrollo independiente de proyectos y retroalimentación entre pares, basado en los principios de aprendizaje de adultos de Knowles y en el marco de prompts CLEAR. Las ganancias fueron modestas en familiaridad con la IA y mayores en familiaridad con los REA, y los autores consideran el estipendio y el convenio sindical que permitió pagar a los profesores adjuntos parte de la intervención, no de la administración.
+
+El profesorado esquiva el desarrollo profesional que lee como una actualización de herramientas. En las mismas entrevistas con docentes, estudiantado y responsables del desarrollo educativo, la formación en IA que generó resistencia fue el recorrido técnico paso a paso. Lo que los participantes describieron como utilizable era un apoyo ligado a su propia materia y a las decisiones que ya toman, y su adopción estaba acotada por la carga de trabajo y por una cultura de recompensa a la investigación que trata el desarrollo docente como opcional ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). Eso desplaza el problema de la adopción de un déficit de habilidades a un problema de incentivos, que ningún contenido de taller corrige.
 
 ## Concepciones erróneas comunes
 

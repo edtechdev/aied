@@ -1,7 +1,7 @@
 ---
 title: Personalisiertes Lernen
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding]
@@ -10,10 +10,14 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/personalized-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-23T09:46:14-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -104,13 +108,15 @@ Bernstein und Sibia (2026) schärfen eine Unterscheidung zwischen Interessenpers
 
 Eine dritte Achse der Personalisierung ist das *Ziel*, und sie ist die Eingabe, die KI-Planer am schlechtesten behandeln. [[personapath-personalized-learning-paths-2026|Liu et al. (2026)]] paarten 2.000 synthetische Lernendenpersonas mit einem Voraussetzungsgraphen aus 347 Lehrbüchern und 4.092 Konzepten und baten zehn LLMs, Schritt für Schritt zu planen, welches Wissen eine lernende Person studieren sollte, um eine erklärte Zieleinheit zu erreichen. Die Modelle produzierten strukturell solide Curricula — DeepSeek-V3.1 erreichte 90.9% bei Voraussetzungs- und [[hallucination-risk|Halluzinationsvalidität]] —, während sie daran scheiterten, sie an die lernende Person anzupassen: Adaptivität stagnierte bei 44.7%, DeepSeek-V3.1s abschließende Bestehensrate lag bei 29.5% in der Basisbildung und 14.6% in der Hochschulbildung, und das Entfernen des Mastery-Felds aus der Persona kostete bis zu 26.1 Prozentpunkte Adaptivität, während Validität nahezu unverändert blieb. Den gesamten Weg in einem Durchgang statt interaktiv zu generieren erhöhte Validität um bis zu 30.8 Punkte, während es Adaptivität um 28.8 senkte. Die Behauptung „personalisiert" ist eine Behauptung über das Reagieren auf den Zustand einer lernenden Person, und die Zustandsvariable ist der Teil, auf den diese Planer am leichtesten verzichten können —, ein rechnerisches Gegenstück zur Messsorge oben.
 
-Eine vierte Achse ist das *Publikum* statt der individuellen lernenden Person: [[bespoke-industry-personalized-lecture-videos-2026|Bespoke]] regeneriert eine bestehende Vorlesung für eine benannte professionelle Gruppe (Gesundheitswesen, Finanzen oder Energie), und seine Expertenbewertenden bewerteten industrieumrahmte Versionen um 0.32 Punkte höher bei Personalisierungstiefe (3.97 gegenüber 3.65), während Publikumskalibrierung zurückblieb (3.52). Auf eine Kohorte statt auf eine lernende Person zuzuschneiden ist eine günstigere und handhabbarere Form der Personalisierung, aber die Rubrik, die sie maß, bewertete beurteilte Passung, nicht Lernendenergebnisse.
+Eine vierte Achse ist das *Publikum* statt der individuellen lernenden Person: [[bespoke-industry-personalized-lecture-videos-2026|Bespoke]] regeneriert eine bestehende Vorlesung für eine benannte professionelle Gruppe (Gesundheitswesen, Finanzen oder Energie), und seine Expertenbewertenden bewerteten industrieumrahmte Versionen um 0.32 Punkte höher bei Personalisierungstiefe (3.97 gegenüber 3.65), während Publikumskalibrierung zurückblieb (3.52). Auf eine Kohorte statt auf eine lernende Person zuzuschneiden ist eine günstigere und handhabbarere Form der Personalisierung, aber die [[rubrics|Rubrik]], die sie maß, bewertete die eingeschätzte Passung, nicht Lernendenergebnisse.
 
 Personalisierung kann einen menschlichen Vortragenden überwiegen: in einem großen Online-Kurs (493 Antwortende) ordneten Studierende KI-generierte personalisierte Videos über nicht personalsierte menschlich aufgezeichnete (mittlerer Rang 2.26 gegenüber 2.69), und 88.4% ordneten irgendein personalisiertes Video auf Platz eins gegenüber 73.8% für menschlich aufgezeichnete ([[personalized-ai-generated-videos-preference-2026|Tomlinson et al. (2026)]]).
 
 Personalisierung kann außerdem alle drei Lernendenvariablen in einer Pipeline auf einer realen Zweitsprachenplattform zusammenführen: [[gharahighehi-personalized-second-language-learner-preferences-2026|Gharahighehi et al. (2026)]] kombinieren Präferenz-, Kompetenz- und Engagementmodelle über NedBox-Logs von 7.346 Lernenden.
 Sie ordnen Materialien mit dem leichtgewichtigen EASE-Recommender (AUROC 0.955), ordnen die Top 10 per DeepIRT-Kompetenzschätzungen neu (bestes MCC 0.34) und filtern Elemente heraus, die ein Survival Forest als hohes Abbruchrisiko markiert (C-Index 0.662).
 Die Einstiegsschwierigkeit jeder lernenden Person wird auf das Niveau gesetzt, dessen vorhergesagte Wahrscheinlichkeit einer richtigen Antwort am nächsten bei 0.75 liegt.
+
+**Generative KI öffnet die Frage nach den Lernstilen neu, ohne sie zu entscheiden.** [[nawarathne-genai-learning-styles-2026|Nawarathne, Haddela und Kodagoda (2026)]] sichteten 41 Studien, die Generative KI auf VARK, Kolb, Felder-Silverman und Honey & Mumford abbilden, und fanden den Wert in multimodaler Flexibilität — derselbe Inhalt in mehreren Formaten zugleich — statt in der Passung zu einer festen Stilpräferenz. Das Review hält außerdem die langjährige Kritik fest, dass den Lerntheorien zu Lernstilen robuste empirische Evidenz fehlt.
 
 ## Wie stark die Evidenz ist
 

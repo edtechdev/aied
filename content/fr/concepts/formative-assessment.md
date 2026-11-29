@@ -1,7 +1,7 @@
 ---
 title: L'évaluation formative
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding]
@@ -11,10 +11,14 @@ connected_faqs: [ai-feedback-at-scale]
 connected_resources: [snorkl, ai-infused-assignment-playbook]
 confidence: high
 translation_of: concepts/formative-assessment
-source_updated: "2026-11-22T11:45:00-05:00"
+source_updated: "2026-11-24T09:30:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -52,7 +56,9 @@ L'évaluation formative est centrale dans l'[[ai-education|IA en éducation]] pa
 
 Les systèmes d'IA génèrent des items d'évaluation formative selon diverses modalités, avec une fiabilité qui varie selon le type :
 
-- **Les questions à choix multiples :** [[code-gen|Duan (2026)]] montre qu'une [[agentic-ai|IA agentique]] peut générer de manière fiable des QCM pour la compréhension du code lorsqu'ils sont validés selon sept dimensions pédagogiques — les taux de réussite atteignent **98.6%** pour l'alignement conceptuel et **79.9%** pour la qualité de la rétroaction — ce qui suggère que l'IA est la plus forte sur les dimensions vérifiables et la plus faible sur les dimensions relevant du jugement pédagogique. Cela rejoint la [[automated-question-generation|génération automatisée de questions]] de manière plus générale.
+- **Les questions à choix multiples :** [[code-gen|Duan et al. (2026)]] montre qu'une [[agentic-ai|IA agentique]] peut générer de manière fiable des QCM pour la compréhension du code lorsqu'ils sont validés selon sept dimensions pédagogiques — les taux de réussite atteignent **98.6%** pour l'alignement conceptuel et **79.9%** pour la qualité de la rétroaction — ce qui suggère que l'IA est la plus forte sur les dimensions vérifiables et la plus faible sur les dimensions relevant du jugement pédagogique. Cela rejoint la [[automated-question-generation|génération automatisée de questions]] de manière plus générale.
+- **Une rétroaction attachée à chaque option.** [[cassano-llm-mcq-video-transcripts-2026|Cassano et al. (2026)]] construisent des items à choix multiples dont l'invite de génération intègre la liste de contrôle Item-Writing Flaws et renvoie un énoncé autonome, une réponse correcte, trois distracteurs et une brève rétroaction sur chaque option.
+- **Affiner plutôt que composer.** Dans la même étude, sept enseignants ont jugé 257 items tirés de leurs propres vidéos de MOOC et ont estimé une réduction du temps de préparation allant jusqu'à 80%, décrivant leur rôle comme celui d'affiner un brouillon utilisable plutôt que de composer à partir de zéro.
 - **Une banque d'items générés trop faciles ne donne aucun signal formatif.** Lors d'un déploiement de 10 semaines, environ 70% des items d'exercice générés par l'IA recevaient une réponse correcte de la part de tous les étudiants (p = 1.0), si bien que les quiz à faibles enjeux, qui se déroulaient toutes les 15 à 20 minutes, étaient bien accueillis mais ne portaient presque aucune information discriminante pour adapter l'enseignement ([[student-llm-use-ai-question-difficulty-data-science-2026|An & Wang (2026)]]).
 - **La notation automatisée des dissertations :** les cadres multi-agents (par exemple MASS) améliorent la cohérence par rapport à des [[llm|LLM]] isolés pour la [[automated-essay-scoring|notation des dissertations]], bien que l'[[explainable-ai|interprétabilité]] des décisions de notation multi-agents demeure un défi ouvert.
 - **Les pipelines de notation formative :** [[cotal-formative-assessment-scoring-2026|CoTAL]] couple le prompting par chaîne de pensée (Chain-of-Thought) à l'[[active-learning|apprentissage actif]] et à l'Evidence-Centered Design pour produire une notation d'évaluation formative généralisable, avec une [[prompt-engineering|ingénierie des consignes]] impliquant un humain dans la boucle.

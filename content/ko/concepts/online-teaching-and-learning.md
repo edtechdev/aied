@@ -1,7 +1,7 @@
 ---
 title: 온라인 교수와 학습
 created: "2026-08-20T04:20:00-04:00"
-updated: "2026-11-08T10:12:52-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading, learning-design]
 pedagogy: [online-teaching-and-learning, pedagogy]
@@ -11,10 +11,14 @@ confidence: high
 connected_resources: [claw-ed, id-toolbox, liascript]
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/online-teaching-and-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -102,7 +106,7 @@ connected_articles: [aggarwal-genai-cybersecurity-2026, ai-adult-learning-guidel
 
 **저자됨이 아니라 소유권을 표적으로 삼기.** [[coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene|Ebrahimzadeh, Shibani와 Buckingham Shum]]은 혼합된 인간–AI 저자됨이 여러 형태의 타당성 증거를 훼손한다고 논하고, **공동 저자됨 정직성**을 그 자체의 타당성 증거로 제안합니다: 학생이 이해하지 못하는 AI 생성 내용을 제출할 때 위배됩니다. 규모 있는 이해 점검을 위해 이들은 **AI Viva**를 보고합니다 — 통제 가능한 유형과 복잡성의 이해 질문으로 하이브리드 구두 심문을 수행하는 대화형 에이전트로, 전문 교육자와 평가 전문가가 검증했습니다. 온라인 강좌에게 이것은 진정으로 규모 있는 검증 형태이며, 누가 방에 있었는지가 아니라 이해에 관한 증거를 산출합니다.
 
-**구두 시험을 온라인으로 옮기기.** [[asynchronous-oral-assessment-2026|Pentland, Lowenthal과 Krier(2026)]]은 프롬프트를 제때 전달하고 학생이 재방문할 수 없는 간략한 시간 제한 웹캠 응답을 녹음하게 하며, 내장된 루브릭에 대해 채점하고 대화록을 자동 생성합니다. 두 연구 — 중급 회계 파일럿과 데이터 분석 강좌 — 에 걸쳐 학생은 이 평가에서 대면 다지선다 시험보다 더 높은 점수를 받았습니다(두 번째 연구에서 유의미, 첫 번째에서 긍정적 추세), 형식 간 중간 정도의 상관이 수렴 타당성을 뒷받침하며, 학생은 다르게 준비하고 더 능동적인 학습 전략을 썼다고 보고했습니다. 이 형식은 비동기 문제를 직접 다룹니다: 사고가 학생이 고른 시점에 실시간으로 수행되며, 행정 비용은 학급 규모에 따라 늘지 않습니다.
+**구두 시험을 온라인으로 옮기기.** [[asynchronous-oral-assessment-2026|Pentland, Lowenthal과 Krier(2026)]]은 프롬프트를 제때 전달하고 학생이 재방문할 수 없는 간략한 시간 제한 웹캠 응답을 녹음하게 하며, 내장된 [[rubrics|루브릭]]에 대해 채점하고 대화록을 자동 생성합니다. 두 연구 — 중급 회계 파일럿과 데이터 분석 강좌 — 에 걸쳐 학생은 이 평가에서 대면 다지선다 시험보다 더 높은 점수를 받았습니다(두 번째 연구에서 유의미, 첫 번째에서 긍정적 추세), 형식 간 중간 정도의 상관이 수렴 타당성을 뒷받침하며, 학생은 다르게 준비하고 더 능동적인 학습 전략을 썼다고 보고했습니다. 이 형식은 비동기 문제를 직접 다룹니다: 사고가 학생이 고른 시점에 실시간으로 수행되며, 행정 비용은 학급 규모에 따라 늘지 않습니다.
 
 **추론이 먼저 확약되도록 작업을 순서 배열하기.** [[brcic-effortless-trap-productive-struggle-2026|Brcic과 Frljic(2026)]]은 설계 질문을 허용이나 금지가 아니라 **배치**로 틀고, 그들이 모은 인과적 증거는 결과가 배치만으로 뒤집힘을 보여 줍니다 — 고등학교 학생을 비보조 시험에서 약 **17%** 나쁘게 남긴 같은 가드레일 없는 조력자는 답을 주지 않게 재건되자 해를 끼치지 않았고, 잘 공학된 [[intelligent-tutoring|교사]]는 학습을 대략 **두 배**로 만들었습니다. 그들의 진단은 간직할 것입니다: *AI를 들이는 것이 과업을 손쉽게 느껴지게 한다면, 그것은 잘못된 곳에 있습니다.* 작동적으로 이것은 온라인 강좌가 과제에 써 넣을 수 있는 순서를 산출합니다 — 생각하고, 확약하고, AI를 쓰고, 비평하고, 수정하고, 설명하기 — 확약 단계가 나머지를 평가 가능하게 만드는 곳입니다. 처음부터 만들어진 산출물에는 심문할 수정 이력이 없기 때문입니다. 그 아래에는 이 지식베이스가 [[metacognitively-discordant-completion-genai-2026|메타인지적으로 불화하는 완료]]라 이름붙인 상태가 있습니다: 이해가 도달한 적 없다는 것을 아는 학생이 제출한 정확하고 완전한 작업으로, 비동기 강좌에서는 설계가 더 많은 것을 요구하지 않는 한 성공과 구분되지 않습니다.
 
@@ -124,10 +128,11 @@ connected_articles: [aggarwal-genai-cybersecurity-2026, ai-adult-learning-guidel
 
 ## 온라인 교수자와 교수 설계자를 위한 함의
 
-- **AI를 공급만 하지 말고 가드레일을 다십시오.** 학습자의 인지적 작업을 루프 안에 유지하는 답 대신 힌트 [[scaffolding|스캐폴딩]]를 쓰십시오; [[guardrails|가드레일이 적용된]] 교사 RCT는 이것이 가드레일 없는 접근이 야기하는 시험 불이익을 없앤다는 것을 보여 줍니다. 전체 설계 층위([[prompt-engineering|프롬프팅]], [[rag]] 근거 확보, 훈련, QA)는 [[guardrails|가드레일]] 개념을 참조하십시오.
-- **AI에 저항하는 평가와 감독/비보조 평가를 설계하십시오.** 온라인 채점이 종종 보조받은 작업과 독립적 작업을 구분할 수 없으므로, 오용을 드러내고 억제하기 위해 폐쇄 서적, 감독되거나, 과정을 드러내는 평가를 포함하십시오([[ai-misuse-learning-harm|aI의 오용과 학습에 대한 해]]).
+- **AI를 공급만 하지 말고 가드레일을 다십시오.** 학습자의 인지적 작업을 루프 안에 유지하는 답 대신 힌트 [[scaffolding|스캐폴딩]]를 쓰십시오; [[guardrails|가드레일이 적용된]] 교사 RCT는 이것이 가드레일 없는 접근이 야기하는 시험 불이익을 없앤다는 것을 보여 줍니다. 전체 설계 층위([[prompt-engineering|프롬프팅]], [[rag|RAG]] 근거 확보, 훈련, QA)는 [[guardrails|가드레일]] 개념을 참조하십시오.
+- **AI에 저항하는 평가와 감독/비보조 평가를 설계하십시오.** 온라인 채점이 종종 보조받은 작업과 독립적 작업을 구분할 수 없으므로, 오용을 드러내고 억제하기 위해 폐쇄 서적, 감독되거나, 과정을 드러내는 평가를 포함하십시오([[ai-misuse-learning-harm|AI 오용]]).
 - **AI 리터러시를 명시적으로 가르치십시오.** 학생이 의존 패턴을 인식하고 신뢰를 보정하도록 돕고([[ai-literacy|AI 리터러시]]), 오프로딩에 대응하여 [[self-regulated-learning|자기규제]]와 [[metacognition|메타인지]]을 쌓으십시오.
 - **AI를 외부 부착물이 아니라 학습 환경에 내장하십시오.** 강좌에 내장된 목적에 맞춰지고 맥락에 맞춰진 보조 도구([[new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of|AIDA]]처럼)는 범용 외부 챗봇을 능가하고 수용도를 높입니다.
+- **자동화할 때 관계적 현존을 보존하십시오.** AI 매개 교수에서의 사회적 현존 리터러시를 위한 틀은 세 가지 누적되는 위험 — 과업 자동화가 참여를 밀어내는 것, 감소한 공감, 효율이 주도하는 결정으로의 표류 — 을 명명하고, 도구가 어떤 과업을 맡을 수 있는지 결정하기 위한 평가–확인–조정–시험–개선 루프로 그것들을 전환합니다([[dyer-social-presence-literacy-ai-2026|Dyer 등(2026)]]).
 - **AI 촉진을 인간의 신중함 쪽으로 보정하십시오.** 토론을 중재하는 데 AI를 쓸 때는 드물게 개입하는 설정을 선호하십시오([[llm-facilitation-timing-online-discussions|Tsirmpas 등]]).
 - **성인의 삶의 제약에 맞춰 설계하십시오.** 성인과 원격 학습자에게는 모바일 접근, 오프라인 역량, 비동기 가용성을 우선하십시오([[ai-adult-learning-guidelines-dis2026|AI-ALOE 지침]]).
 - **압축 형식은 압축이 아니라 재설계를 필요로 합니다.** 일하는 교사를 위한 6주 비동기 대학원 강좌는 15주 강좌를 압축한 것이 아니라 목적 있는 재설계를 요구하는 제도적 제약이며, AI 대화는 교수자가 인력을 배치할 수 없는 늦은 시간까지 교수적 현존을 나릅니다[[packard-thinking-partner-framework-adult-learners-2026|Packard 등(2026)]].

@@ -1,16 +1,20 @@
 ---
 title: 분산 인지
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-11-07T23:52:37-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [distributed-cognition, embodied-learning, learning-theories, metacognition, situated-learning]
 confidence: high
 translation_of: concepts/distributed-cognition
-source_updated: "2026-11-07T13:45:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -33,7 +37,7 @@ connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, niari
 
 ## 들어가며
 
-이것은 지식 기반의 [[learning-theories|학습 이론]] 계열 안에 있는 학습 이론 개념으로, [[embodied-learning|구현된 학습]], [[situated-learning|상황 학습]], 그리고 [[cognitive-offloading|인지 부하 외주화]]와 밀접하게 관련되어 있습니다. 분산 인지(DCog)는 Edwin Hutchins와 동료들의 연구에서 비롯하여, 기억, 추론, 그리고 [[problem-solving|문제 해결]]과 같은 인지 과정이 단일한 머리 안에 머무르지 않고 여러 행위자와 물질적 시스템에 걸쳐 퍼져 있는 모습을 기술합니다. [[ai-education|AI 교육]]에서 이것이 문제가 되는 까닭은 AI 시스템이 점점 더 사고의 부하 일부를 떠맡는 진정한 인지적 동료로서 기능하기 때문이며, 이는 학습이 실제로 *어디에서* 일어나며 *누구*가 책임지는가라는 질문을 제기합니다.
+이것은 [[learning-theories|학습 이론]] 계열 안에 있는 학습 이론 개념으로, [[embodied-learning|구현된 학습]], [[situated-learning|상황 학습]], 그리고 [[cognitive-offloading|인지 부하 외주화]]와 밀접하게 관련되어 있습니다. 분산 인지(DCog)는 Edwin Hutchins와 동료들의 연구에서 비롯하여, 기억, 추론, 그리고 [[problem-solving|문제 해결]]과 같은 인지 과정이 단일한 머리 안에 머무르지 않고 여러 행위자와 물질적 시스템에 걸쳐 퍼져 있는 모습을 기술합니다. [[ai-education|AI 교육]]에서 이것이 문제가 되는 까닭은 AI 시스템이 점점 더 사고의 부하 일부를 떠맡는 진정한 인지적 동료로서 기능하기 때문이며, 이는 학습이 실제로 *어디에서* 일어나며 *누구*가 책임지는가라는 질문을 제기합니다.
 
 ## AI가 인지의 분산을 어떻게 이동시키는가
 

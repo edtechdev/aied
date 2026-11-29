@@ -2,7 +2,7 @@
 connected_resources: [master-instructional-design]
 title: 職場学習
 created: "2026-10-10T22:45:45-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 technology: [generative-ai, llm, simulation]
@@ -10,11 +10,15 @@ pedagogy: [lifelong-learning]
 audience: [instructors, administrators, learners]
 level: [adult learning, higher ed]
 confidence: high
-source_updated: "2026-11-19T09:45:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_of: concepts/professional-training
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"

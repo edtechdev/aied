@@ -1,7 +1,7 @@
 ---
 title: Valutazione dell'IA in educazione
 created: "2026-10-14T21:56:00-04:00"
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 type: concept
 foundations: [agentic-ai, teacher-role]
 technology: [generative-ai, human-in-the-loop-ai, llm]
@@ -12,10 +12,14 @@ connected_faqs: [top-10-findings-ai-education-instructors, research-gaps-aied, d
 confidence: high
 methods: [benchmark]
 translation_of: "concepts/ai-ed-evaluation"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-23T11:40:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -93,7 +97,7 @@ La velocità dei sistemi valutati è un ulteriore vincolo. [[ai-tutoring-micro-r
 
 ## Collegamenti ai concetti correlati
 
-La valutazione dell'IA in educazione sta al centro dei metodi e dei rischi della knowledge base. Operazionalizza [[assessment-validity|validità della valutazione]], [[educational-measurement|misurazione educativa]] e [[benchmark]] nell'ambito di [[assessment|valutazione]] e [[automated-assessment|valutazione automatizzata]]. Il suo appello alla supervisione umana la collega a [[human-in-the-loop-ai|IA con intervento umano]] e a [[teacher-role|insegnamento]], mentre la sua attenzione all'affidabilità la collega a [[hallucination-risk|rischio di allucinazione]], a [[automated-assessment|Valutazione con IA consapevole della confidenza]] e a [[trust-calibration|calibrazione della fiducia]]. La distinzione tra valutare la performance e valutare l'apprendimento la collega a [[genai-performance-vs-learning|performance vs. apprendimento]] e a [[student-modeling|modellamento dello studente]]; e la valutazione degli agenti pedagogici la collega a [[intelligent-tutoring|tutoraggio intelligente]], [[llm-training-and-fine-tuning|addestramento]] e [[pedagogical-safety|sicurezza pedagogica]].
+La valutazione dell'IA in educazione sta al centro dei metodi e dei rischi della knowledge base. Operazionalizza [[assessment-validity|validità della valutazione]], [[educational-measurement|misurazione educativa]] e [[benchmark|benchmark]] nell'ambito di [[assessment|valutazione]] e [[automated-assessment|valutazione automatizzata]]. Il suo appello alla supervisione umana la collega a [[human-in-the-loop-ai|IA con intervento umano]] e a [[teacher-role|insegnamento]], mentre la sua attenzione all'affidabilità la collega a [[hallucination-risk|rischio di allucinazione]], a [[automated-assessment|Valutazione con IA consapevole della confidenza]] e a [[trust-calibration|calibrazione della fiducia]]. La distinzione tra valutare la performance e valutare l'apprendimento la collega a [[genai-performance-vs-learning|performance vs. apprendimento]] e a [[student-modeling|modellamento dello studente]]; e la valutazione degli agenti pedagogici la collega a [[intelligent-tutoring|tutoraggio intelligente]], [[llm-training-and-fine-tuning|addestramento]] e [[pedagogical-safety|sicurezza pedagogica]]. Il livello al quale quella valutazione viene condotta — discente, corso, istituzione o politica — è esso stesso una decisione, ed è l'oggetto degli [[learning-environments-as-systems|ambienti di apprendimento come sistemi]].
 
 ## Valutare i guadagni di apprendimento
 

@@ -2,7 +2,7 @@
 connected_resources: [liascript, code-viva]
 title: חינוך במדעי המחשב
 created: "2026-10-12T19:31:00-04:00"
-updated: "2026-11-23T12:00:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [ai-literacy, computational-thinking]
 technology: [generative-ai, llm, prompt-engineering]
@@ -11,10 +11,14 @@ discipline: [stem education, cs education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/cs-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-26T10:35:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -133,6 +137,8 @@ connected_articles: [shakil-code-commits-complexity-genai-2026, mihaylova-llm-fe
 חינוך במדעי המחשב מתחבר ל[[computational-thinking|חשיבה חישובית]], ל[[stem-education|חינוך STEM]], ל[[automated-assessment|דירוג אוטומטי]], ל[[prompt-engineering|הנדסת הנחיות]], ל[[ai-literacy|אורייות בבינה מלאכותית]], ל[[agentic-ai|בינה מלאכותית סוכנית]], ל[[curriculum-design|עיצוב תכנית לימודים]], ל[[human-ai-collaboration|שיתוף פעולה בין אדם לבינה מלאכותית]], ל[[higher-ed|השכלה גבוהה]], ל[[k-12|K-12]], ול[[professional-training|הכשרה מקצועית]]. שכנו היישומי הקרוב ביותר הוא [[information-technology|טכנולוגיית מידע]]: חינוך במדעי המחשב מתייחס לתוכנית ולאלגוריתם כעצם, בעוד שחינוך בטכנולוגיית מידע מתייחס למערכת הארגונית המוצבת ולשיפוטו של העוסק עליה — וזו הסיבה ששני התחומים דנים בפגיעות שונות של בינה מלאכותית, האם יצירת קוד שוחקת מיומנות תכנות לעומת האם פתרון בעיות בבינה מלאכותית שוחק מיומנות אבחונית, ושואלים שאלות שונות מבוגריהם, האם הם יכולים לבנות מערכת לעומת האם הם יכולים לשלוט במערכות שהם מנהלים. זהו התחום שבו כלי ה[[ai-education|AIED]] גם משמשים וגם נבנים, מה שהופך אותו למגרש-ניסוי עבור [[intelligent-tutoring|חונכות]], [[educational-robotics|רובוטיקה חינוכית]], [[collaborative-learning|למידה שיתופית]], [[game-based-learning|למידה מבוססת משחק]], והסיכונים של [[cognitive-offloading|הסתמכות מופרזת]].
 
 **סינתזה של 72 מחקרים ומסגרת VIE.** [[kumar-genai-computing-education-systematic-review-2026|Kumar, Wongsirichot and Nanthaamornphong (2026)]] סקרו את הספרות האמפירית על בינה מלאכותית יוצרת בחינוך למחשוב ולתכנות (ינואר 2022 – אפריל 2026, 72 מחקרים, 33 זירות פרסום) והציגו בחזית בדיוק את המאפיין המבני שהופך את התחום לנבדל: הבינה המלאכותית מייצרת את הארטיפקט הנמדד עצמו, ולכן השימוש בכלי, למידת הכישור וההערכה מתמוססים להקשה אחת. הסינתזה שלהם של 14 עקרונות מוצאת שהאפקט המשוחזר ביותר של התחום — רווחי יעילות והשלמה לטווח קצר (36 מחקרים) — הוא גם המטעה ביותר: רווחים אלה אינם [[transfer-of-learning|מועברים]] לביצוע ללא סיוע (21 מחקרים), וה[[prior-knowledge|ידע קודם]] מתאם אם הסיוע הופך לכישור עמיד או למשענת. מחקר ה[[ai-detection|זיהוי]] דל (3 מחקרים) בעוד שעיצוב מחדש של קורס מתועד באופן יחסי היטב (25 מחקרים), והסקירה מגבבת את הקורפוס לשלוש דרישות עיצוב תלויות-הדדיות — אימות, יישום ושוויון — שבהן מעורבות ביקורתית בפלט בינה מלאכותית חייבת להיות רכיב מדורג וניתן-לתצפית של עבודת הסטודנטים ולא שאיפה המושארת לשיקול דעת הסטודנט ([[scaffolding|פיגום]], [[assessment-validity|תוקף ההערכה]]).
+
+- **הנחיה מוסדית על קוד כמעט ריקה.** על פני 27 מוסדות קנדיים, [[ho-silent-on-code-genai-guidance-polytechnics-2026|Ho et al. (2026)]] מצאו ש-12 מהם מזכירים קוד, כמעט תמיד כסוג פלט אחד מבין רבים, ואף אחד אינו נוקב בשם עוזר קידוד, קובע מוסכמות ייחוס-קוד, או מציע הנחיית הערכה ייעודית-לתכנות.
 
 ## השלכות למרצי מחשוב
 

@@ -1,7 +1,7 @@
 ---
 title: פתרון בעיות
 created: "2026-10-12T21:25:00-04:00"
-updated: "2026-11-23T14:00:00-05:00"
+updated: "2026-11-29T13:13:17-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [cognitive-psychology, problem-solving]
@@ -9,9 +9,13 @@ technology: [generative-ai]
 confidence: medium
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 translation_of: concepts/problem-solving
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -31,11 +35,17 @@ connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, ai-as
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
 
 > **פתרון בעיות** — תהליך של ניסוח, ניתוח ופתרון של אתגרים חדשים או מורכבים — הוא
+
 > כושר ליבה של המאה ה-21 שכלי בינה מלאכותית גם מגבירים וגם מאיימים עליו. לאורך
+
 > המאמרים של מאגר הידע, בינה מלאכותית יוצרת פועלת כפיגום, כשותפת דיאלוגית
+
 > וכמנוע-תשובות, והערך החינוכי שלה תלוי בשאלה האם הלומדים נשארים מקבלי-ההחלטות
+
 > העיקריים או שהם מייחדים את ההיגיון שלהם למכונה. המתח הזה בין יעילות
+
 > ל[[student-engagement|מעורבות]] קוגניטיבית ומווסתת עמוקה יותר מגדיר את
+
 > ה[[research-methods-aied|מחקר]] הנוכחי על בינה מלאכותית ופתרון בעיות.
 
 ## שאלות לשימת לב
@@ -155,8 +165,7 @@ connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, ai-as
 [[cognitive-psychology|פסיכולוגיה קוגניטיבית]] וספרות
 [[transfer-of-learning|העברת הלמידה]] מספקות את הבסיס התיאורטי לכך מדוע בעיות
 הנוצרות-על-ידי-הלומד ומשוב מהרהר מייצרים [[learning-gains|רווחים עמידים יותר
-בפתרון בעיות]]. האיזון עצמו בין דוגמות-עבודה לתרגול לרכישת כושרים כאלה תלוי
-בתכנים: [[rachatasumrit-example-problem-ratio-2026|ראצ'טאסומריט, קודינגר וקרוואלו
+בפתרון בעיות]]. השאלה כמה [[worked-examples|דוגמאות פתורות]] לערבב בתרגול היא עצמה תלוית-תוכן: [[rachatasumrit-example-problem-ratio-2026|ראצ'טאסומריט, קודינגר וקרוואלו
 (2025)]] מראים שכושרי פתרון בעיות ניתנים-הכללה נלמדים בצורה הטובה ביותר דרך
 תרגול המשלב-דוגמה (החלפה בין דוגמות-עבודה לבעיות), כי דוגמות-עבודה מספקות את
 המידע האינדוקטיבי הנדרש לרכישה ולהכללה של כלל נכון, בעוד תרגול טהור מסכן לחזק

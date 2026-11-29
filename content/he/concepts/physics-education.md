@@ -1,7 +1,7 @@
 ---
 title: הוראת הפיזיקה
 created: "2026-10-12T22:00:00-04:00"
-updated: "2026-11-23T13:15:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [socratic-method]
@@ -11,10 +11,14 @@ audience: [learners, instructors]
 level: [higher ed]
 confidence: high
 translation_of: concepts/physics-education
-source_updated: "2026-11-23T10:40:00-05:00"
+source_updated: "2026-11-24T10:35:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -35,6 +39,7 @@ connected_concepts: [stem-education, socratic-method, intelligent-tutoring, comp
 connected_articles: [beznosko-local-ai-rag-physics-oer-2026, high-school-genai-acceptance-tam-physics-2026, genai-video-engineering-physics-workflow-2026, wang-teacher-student-centered-agents-physics-2026, omniphys-multimodal-physics-benchmark-2026, benzion-ai-physics-simulations-virtual-lab, hashmi-socratic-physics-chatbot-2025, socratic-ai-physics-tutor-taxonomy-2026, fouad-bentley-trust-utility-gap-physics-2026, becker-chatgpt-typology-physics-2026, llm-computational-thinking-physics-2026, ai-scoring-language-bias-physics, multiagent-classroom-dual-process-physics-teachers-2026, physics-chatbot-epistemological-beliefs-2026, ai-generated-smartphone-circular-motion-lab-2026, genai-ar-physics-simulation-prompt-2026, embodied-inquiry-ai-facilitator-physics-2026, probing-ai-generated-physics-solutions-2026, genai-assisted-problem-posing-physics-2026, airis-cognitively-activated-ai-physics-2026, ai-grading-handwritten-physics-2026, zammel-mllm-kinematics-graph-grading-2026, ai-particle-physics-education-redesign-2026, mechanics-cognitive-diagnostic-physics-2026, physics-students-llm-perceptions-instruction-2026, ai-assisted-physics-lab-report-assessment-2026, physicsmate-bengali-secondary-physics-benchmark-2026, ai-university-physics-education-review-2026, structured-genai-training-physics-problem-solving-rct-2026, kestin-ai-tutoring-outperforms-active-learning-rct-2025, wang-genai-metacognitive-prompting-preconceptions-2026, nauryzbayeva-ai-physics-education-future-engineers-2026, liang-quantum-education-textbooks-2026, hirschenberger-lecture-board-readability-2026, hahn-ai-worked-examples-physics-undergraduate-2026]
 connected_resources: [teacher-dev]
 ---
+
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
 
 > **הוראת הפיזיקה** — המחקר על כך כיצד סטודנטים לומדים פיזיקה וכיצד ללמד אותה ביתר יעילות, ומקיף חונכות [[intelligent-tutoring|סוקרטית]] מבוססת בינה מלאכותית, הערכה של [[computational-thinking|חשיבה חישובית]], [[trust|אמון]] סטודנטים ודפוסי אימוץ בינה מלאכותית, תוקף ניקוד אוטומטי, והכשרת מורים. מאמרי הוראת הפיזיקה במאגר הידע הזה בולטים בספציפיות-התחומית שלהם: הם חוקרים כיצד כלי בינה מלאכותית מתמקקים מול הדרישות הקוגניטיביות הייחודיות של חשיבה פיזיקלית — חשיבה מרחבית-חזותית, מידול מתמטי, חשיבה אבסטרקטית של מערכות, ו[[problem-solving|פתרון בעיות]] רב-שלבי.
@@ -63,6 +68,8 @@ connected_resources: [teacher-dev]
 **שימוש מובנה, לא רק אימוץ.** מחקרי האימוץ לעיל מתארים מי משתמש בבינה מלאכותית וכמה הוא סומך עליה. זרם מחקרי נפרד שואל מה עיצוב ההוראה צריך לעשות עם השימוש הזה, והראיות הרב-מוסדיות על כך היו מועטות. **[[paul-pair-framework-genai-active-learning-physics-2026|Paul et al. (2026)]]** הפעילו את פרוטוקול שכפול-הבינה-המלאכותית בפיזיקה (Physics AI-Replication) בן ארבעת השלבים ב-11 סקציות מבוססות אלגברה וחדו"ם בארבעה מוסדות: זיהוי בעיה קשה, קבלת הסבר ופתרון מבינה מלאכותית, בקשת בעיות תרגול דומות, ואז פתרונן באופן עצמאי לפני הבדיקה.
 
 התפיסות היו עקביות בין הקמפוסים. מתוך 358 סטודנטים רשומים, 235 נשאלו (65.6%); 90.9% זקפו לזכות הפרוטוקול שיפור בהבנה מושגית ו-97.7% מצאו את התרגול המשוכפל מועיל; הביטחון לאחר ההתערבות עמד בממוצע על 7.18 בסולם 1–10, עם ממוצעים מוסדיים בין 6.86 ל-7.52; [[qualitative-research|והנושא האיכותני הדומיננטי]] נשמר בין 60.6% ל-67.6% בכל אתר. הביטחון עקב אחר שני היתרונות האלה של הפרוטוקול (r_s = 0.37 ו-0.35) אך לא אחר תדירות השימוש בבינה מלאכותית (r_s = 0.02) — המשתנה שספרות האימוץ בדרך כלל מודדת.
+
+**מסירה שיחתית מוסיפה שמישות, לא למידה, לדוגמאות פתורות.** דוגמה פתורה שנמסרה דרך צ'אטבוט שיפרה את השמישות (d = 0.88) לעומת תסריט הרצאה, אך לא נבדלה מדוגמה פתורה סטטית מותאמת ברווחי מבחן-מושגים בתשע קבוצות תרגול אקראיות-אשכוליות באלקטרודינמיקה, והדוגמה הסטטית עדיין הובילה במעקב אחרי ארבעה שבועות ([[hahn-ai-worked-examples-physics-undergraduate-2026|Hahn et al. (2026)]]).
 
 **אמונות אפיסטמולוגיות עוקבות אחר העדפת התנהגות צ'אטבוט.** בקורס מבוסס-חשבון דיפרנציאלי גדול, 52% מהסטודנטים העדיפו צ'אטבוט המתחיל בחקירה מונחית ועונה רק כשנשאל, והם השיגו ציונים גבוהים יותר בסך EBAPS (p = 0.029) — הבדלים שלא שרדו תיקון Bonferroni, מה שהופך את השיוך למכרז ולא קונקלסיבי ([[physics-chatbot-epistemological-beliefs-2026|Sirnoorkar and Mamidpalliwar (2026)]]).
 

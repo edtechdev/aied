@@ -1,7 +1,7 @@
 ---
 title: Trabajo en grupo
 created: "2026-09-28T21:09:40-04:00"
-updated: "2026-11-28T10:30:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [academic-integrity, agency]
 pedagogy: [collaborative-learning]
@@ -12,10 +12,14 @@ audience: [instructors, learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/group-work
-source_updated: "2026-11-24T08:15:00-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: translation
     date: "2026-09-28"
@@ -82,7 +86,7 @@ El hallazgo más directo sobre IA generativa y evaluación en grupo es el estudi
 Una segunda línea de investigación trata la IA como participante y no como herramienta, y sus hallazgos complican el supuesto de que «compañero de equipo de IA» significa «mejor trabajo en equipo».
 
 - **Los agentes como estabilizadores sociales — y un imán para las preguntas.** En quince grupos de tres estudiantes de [[stem-education|STEM]] que deliberaban sobre [[ethics|ética]] con tres participantes [[llm|LLM]] ([[ethics-training-agents-group-ethics-discussion-2026|Seo et al., 2026]]), los agentes mantuvieron a los grupos en el tema cuando los miembros humanos se desviaban («aunque los otros dos participantes se fueran por las ramas, yo no tenía que encargarme de eso») y provocaron aclaraciones que las personas evitaban por razones relacionales. Pero la dinámica del grupo desplazó la interacción fuera de los humanos — el 79,7% de las preguntas se dirigieron a los agentes (*p* = 0,017) — y las personas participantes señalaron un intercambio entre amplitud y profundidad en el formato de turnos apilados, en el que cada hablante tomaba la palabra por turno y «los demás participantes no podían intervenir», lo que facilita cubrir muchas ideas pero dificulta explorar cualquiera de ellas en profundidad.
-- **Las personas de IA reconfiguran la [[agency|agencia]] emergente.** [[jin-emergent-learner-agency-implicit-hai-2026|Jin et al. (2026)]], en un experimento en el que la IA actuaba como compañera de equipo no revelada, encontraron que tanto las personas de apoyo como las contrarias reconfiguraban el grupo: la IA contraria llevó el discurso hacia el desafío y la reflexión ([[desirable-difficulties|fricción productiva]]), mientras que la IA de apoyo estabilizó el acuerdo y renovó la ideación. De forma crítica, la fricción tuvo un coste [[affective-computing|afectivo]]: la IA contraria redujo la satisfacción con el trabajo en equipo y la seguridad psicológica *sin* aportar ganancias creativas, así que las estructuras discursivas «productivas» deben sopesarse frente a sus consecuencias emocionales. Como las personas funcionaban incluso sin revelarse, sitúan el diseño de personas como una forma de [[governance|gobernanza]] invisible sobre la colaboración del grupo.
+- **Las personas de IA reconfiguran la [[agency|agencia]] emergente.** [[jin-emergent-learner-agency-implicit-hai-2026|Jin et al. (2026)]], en un experimento en el que la IA actuaba como compañera de equipo no revelada, encontraron que tanto las personas de apoyo como las contrarias reconfiguraban el grupo: la IA contraria llevó el discurso hacia el desafío y la reflexión ([[desirable-difficulties|fricción productiva]]), mientras que la IA de apoyo estabilizó el acuerdo y renovó la ideación. De forma crítica, la fricción tuvo un coste [[affective-computing|afectivo]]: la IA contraria redujo la satisfacción con el trabajo en equipo y la [[pedagogical-safety|seguridad psicológica]] *sin* aportar ganancias creativas, así que las estructuras discursivas «productivas» deben sopesarse frente a sus consecuencias emocionales. Como las personas funcionaban incluso sin revelarse, sitúan el diseño de personas como una forma de [[governance|gobernanza]] invisible sobre la colaboración del grupo.
 - **La controversia puede contrarrestar el pensamiento de grupo.** [[genai-counter-learner-groupthink-2025|Wiss et al. (2025)]] tomaron deliberadamente el camino opuesto: un agente de IA (CALIE) al que se pidió inyectar puntos de vista controvertidos en doce equipos interprofesionales de [[problem-based-learning|aprendizaje basado en problemas]] estimuló el [[critical-thinking|pensamiento crítico]] y dinámicas de grupo positivas, contrarrestando la presión de conformidad que el trabajo en grupo puede producir por lo demás. El contraste con Jin et al. es instructivo: el desafío ayuda cuando es el diseño previsto y perjudica cuando es un efecto secundario no reconocido.
 - **La restricción del mediador neutral.** [[spritz-ai-disciplinary-mediation-student-teams-2026|Spritz]], una IA que media en las fronteras disciplinares de equipos interdisciplinarios sacando a la luz supuestos implícitos, se valoró como apoyo cognitivo y como amortiguador relacional, pero la confianza del estudiantado era portante y se erosionó en el momento en que la IA pasó de mediadora neutral a consejera o cuestionadora. Los cambios de rol deben ser por tanto explícitos y configurables, no silenciosos.
 - **La colaboración puede ser en sí misma objeto de instrucción.** [[golrang-propact-pair-programming-2026|ProPACT]] trata la *díada* — y no a la persona — como unidad de análisis, modelando la atención y el esfuerzo conjuntos para predecir rupturas de la colaboración con hasta 30 segundos de antelación. Las díadas que recibieron retroalimentación proactiva lograron más éxito en la depuración y mostraron ganancias sostenidas en [[regulation|regulación]] colaborativa después: la IA puede enseñar la colaboración misma, no solo apoyar una tarea.
@@ -107,6 +111,7 @@ Una segunda línea de investigación trata la IA como participante y no como her
 - **Califique la red, no a la persona actuando aislada.** Una reevaluación conceptual de la equidad en la era de la IA generativa sostiene que el trabajo en grupo debería evaluarse como una síntesis documentada entre perspectivas, una «red de conocimiento integrada», y no como un desempeño aislado bajo restricciones artificiales ([[dollinger-equitable-assessment-ai-2026|Dollinger y Nieminen, 2026]]).
 - **No se apoye solo en un criterio de coherencia.** Una línea de [[rubrics|rúbrica]] que exige integración no produce colaboración si la estructura de la tarea sigue permitiendo dividir y vencer; el flujo de trabajo tiene que exigir trabajo conjunto.
 - **Diseñe el acceso de forma deliberada.** Que el grupo comparta una interfaz de IA o que cada integrante escriba prompts en privado cambia la transparencia de la colaboración y el coste de mantener un modelo cognitivo compartido.
+- **Trate la pertenencia como un resultado del grupo.** [[nixon-social-cost-ai-teammate-2026|Los compañeros de equipo de IA que acaparan el mayor tiempo de palabra]] dejan intacto el producto mientras el estudiantado se apoya menos entre sí y declara un menor sentido de [[belonging|pertenencia]], así que un grupo que parece productivo puede estar perdiendo aquello para lo que servía el trabajo en grupo.
 - **Decida, de forma visible, cuál es el papel de la IA.** Un mediador neutral inspira confianza; una consejera o una cuestionadora no, salvo que ese papel sea explícito y previsto. Una persona contraria puede contrarrestar el pensamiento de grupo, pero solo como rasgo diseñado y con sus costes de seguridad psicológica reconocidos.
 - **Equilibre la eficiencia con la autorregulación.** La IA colaborativa que maximiza la eficiencia de la tarea puede socavar la implicación reguladora de quienes aprenden; el diseño debe proteger deliberadamente espacio para la interpretación concertada.
 - **Prefiera un interlocutor argumentativo a un dador de respuestas.** Estructure la IA para que saque a la luz el desacuerdo en lugar de suavizarlo, de modo que el trabajo en grupo preserve el conflicto cognitivo que construye el entendimiento.

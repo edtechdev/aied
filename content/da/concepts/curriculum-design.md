@@ -11,12 +11,16 @@ audience: [instructors, faculty developers]
 level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-11-29T12:54:10-05:00"
 translation_of: "concepts/curriculum-design"
-source_updated: "2026-11-28T03:30:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-08"
@@ -107,6 +111,8 @@ En læseplansmæssig konsekvens af modelkapacitet er, at AI-resistent design udl
 Struktur, ikke promptformulering, er det, der gør AI-udkast pålidelige i produktion: [[curriculum-as-code-instructional-design-2026|Paiva (2026)]]s Curriculum-as-Code-pipeline beskærede konteksten aggressivt og genererede materialer sektion for sektion på tværs af 28 projektkontekster, hvilket skar underviserens forberedelsestid fra ca. otte til to timer pr. instruktion og ikke efterlod begrebsmæssige eller matematiske [[hallucination-risk|hallucinationer]] for [[human-in-the-loop-ai|menneskelig gennemgang]] at fange.
 
 [[lee-ai-convergence-curriculum-korean-university-2026|Lee, Ha & Lee (2026)]] foretog optælling af en hel læseplan snarere end at stikprøve kurser og adskilte eksplicit AI-artikulerede kurser (1,5 %) fra latente kandidater, der allerede forudsatte AI (11,7 %), en kvantificering af artikulationsgabet, som argumenter om læseplansmæssig redesign sædvanligvis påstår uden at måle.
+
+Et samdesignet alternativ rettet mod midten af en grad gav fire kategorier af kapacitet, udarbejdet af 16 bachelor- og kandidatstuderende på kursusbaserede uddannelser, 11 undervisere på universitetet og syv repræsentanter fra uddannelsesteknologibranchen på tværs af tre workshops. Forskerne valgte ordet kapaciteter frem for færdigheder eller kompetencer, gjorde intet obligatorisk og tilbød listen som et grundlag for videre samtale snarere end som udfald, der skal indlejres ([[bearman-capabilities-studying-with-ai-2026|Bearman, 2026]]).
 
 ## Forbindelser til relaterede begreber
 

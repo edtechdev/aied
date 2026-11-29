@@ -10,12 +10,16 @@ confidence: high
 institutions: [educational-policy-ai, governance]
 connected_concepts: [educational-policy-ai, governance, ethics, privacy, pedagogical-safety, academic-integrity, equity-in-ai-education, higher-ed, k-12, ai-literacy, trust-calibration, legal-issues-and-risks]
 connected_articles: [institutional-change-framework-ai, genai-policies-higher-ed-computing, ai-lifelong-learning-policy, ai-ethics-education-public-discourse, ai-uk-higher-education-policy-2026, oecd-digital-education-outlook-2026, genai-declaration-frameworks-higher-education, genai-assessment-governance, league-ethical-governance-student-data-2026, student-regulatory-awareness-genai, dot-framework-survey-2026, raza-farooq-aied-review-2020-2025, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, wright-transcription-not-generation-2026, li-genai-assessment-language-equity-2026, humble-prompt-injection-ai-grading-red-team-2026, coates-governing-academic-integrity-indicators-2025, watson-rainie-ai-challenge-faculty-survey-2026, edtech-privacy-deferral-2026, wong-sun-agentic-ai-assessment-governance-2026, chan-ai-policy-gap-2026]
-updated: "2026-11-24T15:51:30-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/regulation"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-24"
@@ -47,6 +51,7 @@ Regulasi adalah lapisan hukum dan kebijakan dari [[governance|tata kelola]] AI: 
 - **Etika sebagai regulasi:** kerangka [[ethics|etika]] makin menjalankan fungsi regulasi: [[ai-ethics-education-public-discourse|wacana publik tentang etika AI]] membentuk ekspektasi kebijakan, dan [[league-ethical-governance-student-data-2026|tata kelola etis data siswa]] menunjukkan bagaimana prinsip etika mengeras menjadi aturan yang mengikat.
 - **Hukum kesetaraan dan penyesuaian yang wajar:** Aturan AI yang terlalu inklusif dapat bertabrakan dengan kewajiban statutori. [[wright-transcription-not-generation-2026|Wright (2026)]] berargumen bahwa larangan yang menghalangi "[[generative-ai|AI generatif]]" tanpa membedakan pembuatan konten dari konversi format menangkap alat transkripsi AI dan dapat mengaktifkan kewajiban penyesuaian yang wajar berdasarkan UK Equality Act 2010, Americans with Disabilities Act AS, dan Disability Discrimination Act 1992 Australia, menjadikan perumusan larangan sebagai pertanyaan regulasi, bukan hanya pertanyaan integritas akademik (lihat [[legal-issues-and-risks|isu dan risiko hukum]]). [[li-genai-assessment-language-equity-2026|Li (2026)]] memperluas tabrakan yang sama ke latar belakang bahasa: aturan penilaian yang tidak memisahkan dukungan bahasa yang sah dari substitusi substantif membebankan kewajiban kepatuhan yang miring kohort pada siswa yang menggunakan bahasa Inggris sebagai bahasa tambahan, dan kerangka yang dirancang untuk memperbaikinya dipertahankan melalui penalaran diskriminasi tidak langsung ditambah ekspektasi hukum administrasi bahwa pengambil keputusan dapat menyatakan aturan yang diterapkan, bukti yang diandalkan, dan mengapa hasilnya proporsional, standar yang diterapkan pada tantangan atas keputusan administratif dalam peninjauan.
 - **Kepatuhan dan akuntabilitas:** [[student-regulatory-awareness-genai|kesadaran regulasi siswa]] mengkaji apakah siswa benar-benar mengetahui dan mengikuti aturan AI, dan [[dot-framework-survey-2026|kerangka adopsi teknologi]] mengeksplorasi bagaimana kekhawatiran regulasi dan etika memengaruhi keputusan adopsi.
+- **Regulasi penilaian:** Ofqual (2024) menegaskan bahwa sistem AI yang bertindak sebagai satu-satunya penilai karya siswa tidak memenuhi regulasinya, dan EU AI Act mengklasifikasikan sistem yang mengevaluasi hasil belajar sebagai berisiko tinggi ([[kainth-classification-vs-generative-ai-grading-2026|Kainth, 2026]]). Kainth membaca keduanya sebagai penetapan uji transparansi kepada pakar bidang, fitur yang relevan dengan konstruk, keterulangan, dan data pelatihan yang dapat ditentukan, yang dilalui pengklasifikasi per pertanyaan dan gagal oleh penilai generatif berbasis prompt.
 
 ## Kesenjangan tata kelola
 

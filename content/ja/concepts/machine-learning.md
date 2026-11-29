@@ -4,12 +4,16 @@ type: concept
 technology: [ai-technologies, generative-ai, learning-analytics, machine-learning, student-modeling]
 confidence: medium
 created: "2026-10-10T22:42:00-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 translation_of: concepts/machine-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -43,7 +47,7 @@ connected_articles: [at-risk-students-ml-prediction, trace-course-grade-predicti
 
 [[knowledge-tracing|知識追跡]]の側面では、[[pradeesh-outcome-knowledge-tracing-affinity-2026|Pradeesh et al.（2026）]]は、再帰モデルを[[curriculum-design|カリキュラム]]固有の構造に合わせて調整できることを示しました。彼らのOKTモデルは、アウトカムベース教育（OBE）の科目成果を知識概念として扱い、専門家が検証したOBEアフィニティ対応（科目成果とプログラム成果の間の関係）をMemory Augmented Neural Networkと結合して成果横断的な影響を捉え、GRUバックボーンとドメイン適応BERT埋め込みを組み合わせることで、AUC 89.81%を達成し、実際の工学プログラムのデータにおいてDKT、DKVMN、EKT、SimpleKTを上回りました。
 
-**表形式の数値回答からの診断。** [[yin-arthur-ai-teaching-assistant-engineering-econ-2026|Yin et al.（2026）]]は、勾配ブースティング木が、長らくAIに閉ざされていた領域におけるチュータリングの*診断*の側面を解くことを示しました。工学的経済学の計算式問題では、学生の手書き解答には構造化されたデジタルデータが欠けているため、彼らは問題ごとに専用の[[intelligent-tutoring|XGBoost]]多ラベルバックボーンを学習させ、提出された途中計算および最終的な数値回答を教員のルーブリック上の誤りラベルに対応づけました（平均適合率0.81、再現率0.79、精度0.65）。ランダムマスキングによるデータ拡張——入力特徴をさまざまな確率で「NaN」にマスクする——は、SMOTEのような補間手法よりも表形式解答の論理的依存関係をよく保ち、診断を有意に改善します。また、途中計算を含めることが最も効果的でした。これは、生成的アプローチに学習データが乏しい場面で、木ベースモデルと構造を意識したデータ拡張がチュータリングのフィードバックを立ち上げられることを示す証拠です。
+**表形式の数値回答からの診断。** [[yin-arthur-ai-teaching-assistant-engineering-econ-2026|Yin et al.（2026）]]は、勾配ブースティング木が、長らくAIに閉ざされていた領域におけるチュータリングの*診断*の側面を解くことを示しました。工学的経済学の計算式問題では、学生の手書き解答には構造化されたデジタルデータが欠けているため、彼らは問題ごとに専用の[[intelligent-tutoring|XGBoost]]多ラベルバックボーンを学習させ、提出された途中計算および最終的な数値回答を教員の[[rubrics|ルーブリック]]上の誤りラベルに対応づけました（平均適合率0.81、再現率0.79、精度0.65）。ランダムマスキングによるデータ拡張——入力特徴をさまざまな確率で「NaN」にマスクする——は、SMOTEのような補間手法よりも表形式解答の論理的依存関係をよく保ち、診断を有意に改善します。また、途中計算を含めることが最も効果的でした。これは、生成的アプローチに学習データが乏しい場面で、木ベースモデルと構造を意識したデータ拡張がチュータリングのフィードバックを立ち上げられることを示す証拠です。
 
 [[reinforcement-learning|RL]]下位分野の俯瞰は、[[riedmann-reinforcement-learning-education-review-2026|Riedmann, Schaper & Lugrin（2025）による89件の教育RL研究の系統的レビュー]]によって提供されます。それはRLが適応的チュータリングと足場かけの方策を誘導する主要な機械学習の系譜であることを確認する一方、古典的手法（Q学習）が深層RLよりも一貫して有効であること（61% 対 36%の有意な優位性）、および過半数の研究が統計的検定を行っていないことを指摘し——これは以下で述べる検証の懸念を反映する[[research-methods-aied|方法論]]上の注意です。
 

@@ -1,7 +1,7 @@
 ---
 title: 영어 교육 (EAP / EFL / ESL)
 created: "2026-08-21T12:30:00-04:00"
-updated: "2026-11-07T23:52:37-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 foundations: [academic-integrity]
 technology: [generative-ai]
@@ -11,10 +11,14 @@ discipline: [english education, language learning, writing education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/english-education
-source_updated: "2026-11-06T03:00:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -54,7 +58,7 @@ connected_faqs: [ai-support-reading-comprehension]
 
 [[language-learning|언어 학습]]은 AI 대화 상대, 발음 도구, 회화 연습을 통해 — 말하고, 쓰고, 문해력 있게 — 어떤 제2/외국어든 습득하기 위한 더 넓은 우산입니다. 영어 교육은 **영어 특정적** 경우이며, 그 안에서 EAP는 **어휘 특정적** 경우입니다.
 
-| 차원 | [[language-learning|언어 학습]] | **영어 교육 (이 페이지)** |
+| 차원 | [[language-learning|언어 학습]] | **영어 교육** |
 |-----------|----------------------|-----------------------------------|
 | 목표 언어 | 어떤 L2든 (프랑스어, 스페인어, 일본어, …) | 영어에 한정 |
 | 초점 | 일반적 L2 습득: [[speech-and-voice-technologies|구어 대화]], 발음, 문해력 | 영어를 목표로 + 학술 영어 어휘 |
@@ -67,7 +71,7 @@ connected_faqs: [ai-support-reading-comprehension]
 
 [[writing-education|쓰기]]은 모든 언어와 학문 분과에 걸쳐 — 구성에서 학술 진실성까지 — 글쓰기를 일반적인 인지적·수사적 기술로 다룹니다. 영어 교육은 구체적으로 **영어**에, 그리고 EAP 안에서는 **학술 어휘**에 초점을 맞춥니다.
 
-| 차원 | [[writing-education|쓰기]] | **영어 교육 (이 페이지)** |
+| 차원 | [[writing-education|쓰기]] | **영어 교육** |
 |-----------|----------------------|-----------------------------------|
 | 범위 | 일반으로서의 글쓰기 (어떤 언어, 어떤 장르든) | 영어를 목표 언어로 + 학술 영어 어휘 |
 | 특징적 관심사 | 구성, 수정, [[agency|학습자 주체성]], 저자성 | EAP 장르, 학술 어휘, L2/EFL 글쓰기, 영어에서의 [[feedback-literacy|피드백 리터러시]] |

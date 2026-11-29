@@ -6,13 +6,17 @@ foundations: [ai-literacy, critical-thinking, human-ai-collaboration]
 technology: [educational-robotics, intelligent-tutoring]
 ethics: [trust]
 confidence: high
-updated: "2026-11-24T02:05:00-05:00"
-source_updated: "2026-11-17T09:26:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
+source_updated: "2026-11-24T10:45:00-05:00"
 translation_of: concepts/trust
 translation_note: 英語ページの自動翻訳です。母語話者による確認はまだ行われていません。
 contributors:
 - editor
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -47,6 +51,8 @@ AIへの信頼は、知覚された力量、透明性、一貫性、そしてシ
 ## AIシステムへの信頼
 
 このナレッジベースの[[research-methods-aied|研究]]は、学習者がAI生成の導きをいつ適切に信頼するかを調べます。[[ai-fallibility-warning-help-seeking|AIの誤りうる性質についての警告]]は較正を改善できます。AIチューターが間違いを犯すかもしれないと学生に告げる簡単な透明性の介入が、数学のITSで[[help-seeking|助けを求めること]]を増やし、正直な限界が適切な依存を損なうのではなく育てることを示唆しています。[[calibrating-trustworthiness-llm-education-2026|信頼性の指標を学習エンジニアと共同設計すること]]は、信頼が想定された能力ではなく観察可能で合意された基準の上に最もよく築かれることを示します。[[fouad-bentley-trust-utility-gap-physics-2026|物理学]]と[[t2i-competence-paradox-2026|画像生成]]の研究は、持続的な*信頼と有用性のギャップ*を明らかにします——ユーザーはツールの見かけの力量を、与えられた課題におけるその実際の信頼性と秤にかけなければなりません。最も若いユーザーの間では、[[vahedian-children-attitudes-ai-chatbot-2026|Vahedian Movahed & Martin（2025）]]は、6〜14歳の子どもの52%が年齢に合わせたチャットボットを一般的に信頼し、35%が教師や友人のように信頼し、約3分の1がそれに打ち明けることを厭わなかったことを見出しました。子どもはまた既知の答えを持つ問いで積極的にその信頼性を試し、信頼は学年レベルの統計的に有意な差を示しませんでした——批判的な評価に先立って初期の信頼がどう形成されうるかを示しています。
+
+**関係的な信頼は、システムが返しうるものを追い越しうる。** [[ayres-critical-ai-literacies-media-literacy-2026|Ayres（2026）]]は、オンデマンドのケアと取り違えられた模擬的な共感が、チャットボットの最も重大なリスクであると論じます。利用者は、応答し返すことのできないインターフェースに自己開示するからです。頻繁な利用者へのインタビューは、安全機構が介入するときの唐突さを描いており、最も重要だった瞬間にガードレールによって拒まれた経験も含まれます。
 
 システムが*何であるか*についての透明性——それが何ができるかだけでなく——もまた較正を形作ります。Amicoの伴走プロトタイプはそのアイデンティティと限界を明示的にし、イタリア・中国のパイロットでは学習者がそれを自律的なチューターや関係的な代替ではなく有界の支援ツールとして認識し、擬人化された過信を避けました（[[ai-pedagogical-accompaniment-amico|Benedetti（2026）]]）。
 

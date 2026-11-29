@@ -6,12 +6,16 @@ type: concept
 foundations: [ai-education, ai-literacy]
 ethics: [accessibility, equity-in-ai-education]
 confidence: high
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/digital-divide"
-source_updated: "2026-11-24T10:25:00-05:00"
+source_updated: "2026-11-25T21:00:12-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -88,6 +92,8 @@ Pengajaran AI terstruktur di sekolah adalah katalis psikologis tetapi bukan peme
 
 - **Kesenjangan ini mungkin lebih dangkal daripada kesenjangan internet.** Dengan mencocokkan penggunaan AI generatif 2025 setiap negara dengan tahun internet yang penggunaan keseluruhannya sebanding, jurang pendidikan lebih kecil di 13 dari 16 negara yang dapat dicocokkan, dari 35 negara ([[watanabe-genai-education-gap-europe-2026|Watanabe (2026)]]).
 
+[[kreutz-media-repertoires-2026|Kreutz (2026)]] membingkai ulang tingkat ketiga sebagai sifat struktur repertoar: kesenjangan AI adalah kesempatan yang tidak setara untuk membangun repertoar media terkait pembelajaran tempat AI generatif dikombinasikan dengan buku teks, sumber spesialis, dan dukungan sosial untuk verifikasi, alih-alih akses atau kompetensi semata.
+
 - **Tingkat kapabilitas berada di dalam akses.** Dosen yang membayar langganan bulanan \$20 sendiri melaporkan lebih banyak galat dan fungsionalitas terbatas daripada kolega pada akun institusional berbayar, sebuah kesenjangan dalam hal apa yang dapat dilakukan alat, bukan apakah ia terjangkau ([[negash-genai-lecturers-somaliland-2026|Negash (2026)]]).
 
 ## Koneksi ke konsep terkait
@@ -114,4 +120,3 @@ Kesenjangan digital adalah kekhawatiran inti penelitian [[equity-in-ai-education
 - **"Jika berjalan di peramban, berarti tersedia."** Sebagian besar alat kuliah LLM mengasumsikan **audio bahasa Inggris satu bahasa dan internet yang andal**, yang justru menyingkirkan kelas yang mencampur bahasa Inggris dengan bahasa rumah. Data UDISE+ India menempatkan akses internet sekolah jauh di bawah level yang diasumsikan itu. Alat yang dibangun di atas infrastruktur yang diasumsikan secara senyap mengecualikan latar dengan kebutuhan terkuat.
 - **"Literasi digital dan penggunaan AI adalah variabel mediasi yang sama."** Sebuah studi atas **4,497 siswa Kelas 6** di Belanda memisahkan **dua jalur mediasi yang berbeda** — penggunaan AI dan literasi digital — yang menghubungkan latar belakang dan kepribadian dengan capaian belajar. Keduanya tidak dapat dipertukarkan, dan intervensi yang menaikkan salah satunya tidak otomatis menaikkan yang lain.
 - **"[[simulation|Simulasi]] menghilangkan hambatan biaya."** Tinjauan sistematis atas **11 studi digital-twin** dalam pendidikan tinggi STEM menemukan biaya perangkat keras **\$2,000-\$15,000** per penyiapan. Laboratorium simulasi dapat mereproduksi tagihan peralatan yang seharusnya dihindarinya, sehingga argumen biaya untuk penyediaan virtual harus diperiksa alih-alih diasumsikan.
-

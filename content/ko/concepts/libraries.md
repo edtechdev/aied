@@ -12,12 +12,16 @@ level: [higher ed, adult learning]
 page_kind: [synthesis]
 confidence: medium
 connected_resources: [public-ai-libraries]
-updated: "2026-11-11T07:40:00-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 translation_of: "concepts/libraries"
-source_updated: "2026-11-11T07:40:00-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-08"
@@ -39,15 +43,17 @@ connected_articles: [kolawole-ai-library-employment-competencies-review-2026, og
 
 ## 들어가며
 
-도서관은 교육 체계에서 언제나 정보 접근 사업을 해 온 부분이며, 그래서 AI는 그곳에 새로움이 아니라 공급망의 변화로 도착합니다. 이 페이지에서 두 문헌이 만납니다. 하나는 도서관을 도입자로 연구합니다. 도서관이 AI로 무엇을 하고 있는지, 무엇이 그것을 막는지, 그리고 그 작업이 기술 서비스, 참고, 장서, 대출, 교육, 직원 개발에 어떻게 분포하는지입니다. 다른 하나는 도서관을 기반 시설로 연구합니다. 학생과 대중이 검색 자체를 만나는 장소이며, 따라서 검색에서 종합으로의 전환이 가장 먼저 감지되는 곳입니다.
+도서관은 교육 체계에서 언제나 정보 접근 사업을 해 온 부분이며, 그래서 AI는 그곳에 새로움이 아니라 공급망의 변화로 도착합니다. 도서관 연구에서는 두 문헌이 만납니다. 하나는 도서관을 도입자로 연구합니다. 도서관이 AI로 무엇을 하고 있는지, 무엇이 그것을 막는지, 그리고 그 작업이 기술 서비스, 참고, 장서, 대출, 교육, 직원 개발에 어떻게 분포하는지입니다. 다른 하나는 도서관을 기반 시설로 연구합니다. 학생과 대중이 검색 자체를 만나는 장소이며, 따라서 검색에서 종합으로의 전환이 가장 먼저 감지되는 곳입니다.
 
-이 페이지는 사람과 그들의 전문적 역할을 다루는 [[librarians|사서]]와, 그들이 가르치는 구성개념을 다루는 [[information-and-media-literacy|정보 리터러시와 미디어 리터러시]]에서 의도적으로 구분됩니다. 이 페이지는 기관에 관한 것입니다. 그 서비스, 그 시스템, 그 인력 모델, 그리고 그 공적 의무입니다.
+이 주제는 사람과 그들의 전문적 역할을 다루는 [[librarians|사서]]와, 그들이 가르치는 구성개념을 다루는 [[information-and-media-literacy|정보 리터러시와 미디어 리터러시]]에서 의도적으로 구분됩니다. 초점은 기관입니다. 그 서비스, 그 시스템, 그 인력 모델, 그리고 그 공적 의무입니다.
 
 ## AI는 도서관 운영에 어떻게 들어오는가
 
 2020년에서 2024년 사이에 발표된 연구 29편에 대한 [[meta-analysis-systematic-review|체계적 고찰]]은 AI 도입을 여섯 차원 — 기술 서비스, 참고 및 정보 서비스, 행정 서비스와 대출, 장서 개발, 정보 리터러시와 이용자 교육, [[educational-development|전문성 개발]]과 협업 — 으로 조직하고, 무게 중심이 참고에 있음을 발견합니다. 방향 안내와 즉답형 참고 질문에 답하기 위한 AI가 검토된 연구의 34.48%에서 나타나고, 목록 작성과 채팅으로 전사된 참고 서비스가 각각 27.58%로 그 뒤를 잇습니다([[ayinde-ai-academic-libraries-systematic-review-2026|Ayinde, Ebiefung과 Oladokun, 2026]]). 같은 고찰은 도입 문헌이 대개 완화하는 내용도 기록합니다. 자금이 연구의 48.28%에서 중대한 장애물로 명명되고, 기술 역량 격차와 빈약한 데이터 품질이 58.62%, 일자리 상실에 대한 두려움이 13.79%입니다.
 
-그 분포가 중요한 이유는, 도서관이 이미 거래적이었던 업무 — 방향 안내 질문, 목록 레코드, 채팅 전사 — 를 자동화하면서 판단이 무거운 업무는 인간에게 남겨 두는 모습을 서술하기 때문입니다. 이는 지식베이스의 다른 곳에 있는 교수 증거와 일치합니다. 추천 시스템이 가장 확신하지 못할 때 호출된, 수업에 배치된 사서는 조회 질문이 아니라 주로 출처 평가 질문을 처리했습니다([[ai-assisted-seminar-learning-information-literacy-2026|Huang, 2026]]).
+그 분포가 중요한 이유는, 도서관이 이미 거래적이었던 업무 — 방향 안내 질문, 목록 레코드, 채팅 전사 — 를 자동화하면서 판단이 무거운 업무는 인간에게 남겨 두는 모습을 서술하기 때문입니다. 이는 교수 증거와 일치합니다. 추천 시스템이 가장 확신하지 못할 때 호출된, 수업에 배치된 사서는 조회 질문이 아니라 주로 출처 평가 질문을 처리했습니다([[ai-assisted-seminar-learning-information-literacy-2026|Huang, 2026]]).
+
+10년에 걸친 공개 접근 출판물의 통합적 고찰(integrative review)은 그 움직임을 과제별 자동화에서 대화형 지원과 책무 있는 서비스로의 전환으로 추적합니다. [[ogungbo-ai-library-services-integrative-review-2026|Ogungbo (2026)]]의 고찰은 다섯 가지 경향을 보고합니다. 응용 범위의 확대, 대화형 지원에 대한 기대 상승, 직원과 이용자 사이의 AI 리터러시 수요 증가, 지역과 기관에 따른 접근의 불균등, 그리고 신뢰성에 대한 감시 강화입니다. 그 경향들을 뒷받침하는 결과 증거는 빈약합니다. 대부분이 소수의 소규모 서비스 평가에 기대고 있으며, 이 고찰은 통합적 고찰이므로 새로운 데이터베이스 내보내기나 인용 네트워크를 주장하지 않습니다.
 
 ## 검색 계층이 움직인다
 
@@ -58,6 +64,8 @@ connected_articles: [kolawole-ai-library-employment-competencies-review-2026, og
 도서관은 AI 교육을 위한 [[curriculum-design|교육과정]]을 갖기 전에 AI 교육을 떠맡습니다. 연구 32편에 대한 체계적 고찰은 통합이 LibGuides, 튜토리얼, 워크숍, 개정된 모듈을 통해 이루어지고 있으며, 32편 가운데 30편이 2024년이나 2025년에 발표되었고 11편이 미국에서 나왔음을 발견했습니다([[mirza-arif-ai-literacy-information-literacy-review-2026|Mirza와 Arif, 2026]]). 같은 시기 출판물 1,669편에 대한 과학계량학적 지도는 이 분야의 무게 중심이 소수의 도서관 학술지에 있음을 보여 주며, *Journal of Academic Librarianship*이 가장 생산적인 출처이자 학술지 동시인용 네트워크의 중심 노드입니다([[jabeen-lux-ai-information-literacy-scientometric-2026|Jabeen과 Lux, 2026]]). 어느 지도도 실천이 바뀌는 것을 보여 주지 않습니다. 둘 다 문헌이 효과의 증거보다 빠르게 성장함을 보여 줍니다.
 
 직원 역량은 설문 연구에서 되풀이되는 제약입니다. 나이지리아 38개 기관의 학술 사서 412명을 대상으로 정보 리터러시와 AI 교육에서의 [[student-engagement|학생 참여]] 전략을 연구했고, 직원 개발은 도서관이 요구하는 개입으로 여러 고찰에 걸쳐 되풀이됩니다([[dada-librarians-information-literacy-ai-nigeria-2026|Dada, 2026]]). 운영상의 질문은 직원을 훈련할지 여부가 아니라 그 훈련이 도서관이 운영하기로 결정한 서비스와 연결되어 있는지입니다.
+
+인력 문제에서 고찰들은 대체 서사와 어긋납니다. [[kolawole-ai-library-employment-competencies-review-2026|Kolawole과 Osuagwu(2026)]]는 PRISMA 검색으로 1,684건의 레코드를 42편의 연구로 좁혔고, 대체가 아니라 역할의 변형을 발견했습니다. 즉 전담 AI 사서 직위, 참고·교육·메타데이터·관리 업무로 흡수된 AI 업무, 그리고 AI와 [[statistics-and-data-science-education|데이터 리터러시]], 기계 산출물에 대한 [[critical-thinking|비판적 평가]]가 이끄는 다섯 가지 되풀이되는 역량 군집입니다. 특히 실용적인 것은 훈련에 관한 발견입니다. 문헌은 [[professional-training|재교육(reskilling)]]을 기대하면서도 그에 대한 구조적 지원은 거의 보고하지 않습니다.
 
 ## 공공 접근이라는 AI 질문
 

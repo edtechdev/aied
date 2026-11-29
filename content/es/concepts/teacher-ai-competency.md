@@ -1,7 +1,7 @@
 ---
 title: "Competencia en IA del profesorado"
 created: "2026-09-28T20:20:21-04:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 connected_faqs: [faculty-ai-competencies, addressing-common-misconceptions-ai-education, faculty-development-ai]
 type: concept
 foundations: [ai-literacy, educational-development, teacher-role]
@@ -13,10 +13,14 @@ level: [k 12, higher ed]
 confidence: high
 connected_resources: [claw-ed, eduprompts, playlab, teacher-hive, teacherserver]
 translation_of: concepts/teacher-ai-competency
-source_updated: "2026-11-29T02:40:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -44,6 +48,7 @@ ai_assist:
 connected_concepts: [ai-literacy, educational-development, teacher-role, prompt-engineering, learning-design, scaffolding, metacognition, assessment-validity, equity-in-ai-education, ethics, self-efficacy, human-in-the-loop-ai, agency, cognitive-offloading, educational-policy-ai, ai-education, tpack, teacher-education, pedagogy]
 connected_articles: [yip-preservice-lesson-planning-genai-judgement-2026, feng-ai-literacy-psychological-dimensions-2026, ding-genai-colleague-teacher-depletion-2026, cerioli-human-centered-ai-literacy-schools-2026, wilcoxen-steiner-bell-ai-lesson-planning-2026, ussenbay-chemistry-teachers-ai-professional-development-2026, walkington-teacher-in-loop-personalized-tasks-2026, roy-aila-lesson-planning-teacher-choices-2026, ai-misconceptions-indonesian-k12-teachers-2026, manto-ai-integration-mathematics-education-systematic-review-2026, multimodal-assessment-literacy-l2-teachers-genai-2026, teacher-ai-literacy-professional-development-meta-2026, intelligent-tpack-pd-intervention-hongkong-2025, ailithub-ai-literacy-case-infrastructure-2026, typology-generative-ai-tools-education-2026, generative-ai-k12-teaching-learning-systematic-review-2026, pedagogy-first-technology-second-teacher-knowledge-2026, choi-teacher-ai-interaction-lesson-design-2026, preservice-teachers-responsible-genai-2026, melo-llm-classroom-observation-teach-2026, bondurant-shaughnessy-ai-pedagogies-practice-2026, genai-pd-ai-pck-learning-gain-2026, ai-tpack-teacher-multi-agent-workflow, teacher-ai-teaming-five-levels, teacher-education-ai-literacy-sdt-2026, genai-literacy-training-teacher-education-dbr-2026, rail-ed-genai-literacy-teacher-education, sec-ai-literacy-narrative-review-2026, teacher-ai-adoption-confidence, ai-pedagogical-orientation, ai-literacy-assessment-misalignment, quest-ai-inquiry-preservice-teachers, sangwa-epiq-ai-faculty-readiness-2026, llm-cultural-relevance-k12, institutional-change-framework-ai, teachingcoach-chatbot-instructor-guidance, laidlaw-genai-identity-crisis-faculty-2026, raffaghelli-situated-ai-ethics-2026, guillen-curriculum-genai-teacher-competence-2026, stenalt-good-education-teacher-ai-conceptions-2026, ukraine-ai-literacy-secondary-framework-2026, wang-teacher-ai-co-design-review-2026, talebzadeh-ai-group-activity-roles-2026, xai-teachers-trust-edtech-recommendations-2026, teacher-ai-literacy-prompt-feedback-quality-2026, vassallo-ai-guilt-complex-faculty-2026, mesenhoeller-teachers-ai-differentiation-acceptance-2026, pinto-ai-initial-teacher-training-mathematics-review-2026, watson-rainie-ai-challenge-faculty-survey-2026, ai-integration-instructional-design-collaboratory-2026, assessing-teachers-ai-literacy-measurement-tools-2026, adaptive-ai-model-teacher-educators-2025, physics-faculty-learning-community-ai-2026, authentic-assessments-generative-ai-pilot-2026, teachers-configure-educational-chatbots-2026, capability-decision-model-teacher-readiness-2026, k12-teachers-genai-beliefs-five-countries-2026, teachers-ai-belief-profiles-talis-2024-2026, microlearning-ai-modules-vocational-teacher-education-2026, eduwild-teacher-configured-chatbots-failures-2026, chen-ai-visualization-teaching-competency-scale-2026, bursic-ai-residency-education-curriculum-2026, yuan-teacher-need-satisfaction-genai-2026, white-scandinavian-teachers-genai-attitudes-2026, moreira-choez-explainable-ml-faculty-digital-competence-2026, xiong-teachers-ai-attitudes-chinese-higher-ed-2026, chen-future-faculty-development-ai-2027, ji-judgement-space-dialogic-inquiry-2027, zhou-school-support-teacher-ai-competence-2026, khayitov-preservice-teacher-ai-competence-quasi-experiment-2026]
 ---
+
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
 > **La competencia en IA del profesorado** — los conocimientos, las habilidades y las disposiciones que el profesorado necesita para integrar la IA en la enseñanza y el aprendizaje de forma eficaz, ética y equitativa. Va más allá del uso técnico de herramientas e incluye la integración [[pedagogy|pedagógica]], la [[assessment|alfabetización evaluativa]], el juicio ético y la confianza para [[ai-literacy|usar bien la IA]]. La competencia en IA del profesorado es la contraparte docente de la [[ai-literacy|alfabetización en IA]] y se desarrolla mediante el [[educational-development|desarrollo profesional]]. Es central para cómo se transforma [[teacher-role|el rol docente]] en las aulas aumentadas por IA.
@@ -167,6 +172,8 @@ La formación sin tiempo en el horario no llega al estudiantado. La revisión de
 Un estudio psicométrico desarrolló la Escala de Alfabetización en IA del Profesorado (TAILS) para medir la alfabetización en IA específicamente en la [[teacher-education|formación de profesorado de idiomas]], operacionalizando las seis dimensiones del marco ED-AI. El instrumento cubre una carencia de evaluaciones escritas para estudiantes o usuarios generales y no para el profesorado.
 
 El panorama de instrumentos se ha revisado desde entonces. [[assessing-teachers-ai-literacy-measurement-tools-2026|La revisión sistemática de Zainal, Mohd Matore y Maat (2026) sobre instrumentos de medición de la alfabetización en IA del profesorado]] compara qué miden realmente las escalas disponibles y dónde divergen, que es lo primero que hay que leer antes de adoptar una.
+
+[[wu-yi-wang-genai-readiness-scale-teachers-2026|Wu, Yi y Wang (2026)]] construyeron el GAIRS-T para cubrir lo que esos instrumentos dejan fuera: la división de tareas entre personas e IA y la agencia crítica, las dos dimensiones que describen qué delega el profesorado y qué comprueba. Con 284 docentes chinos de K-12, el modelo de seis factores ajustó bien (CFI = 0,985, RMSEA = 0,044).
 
 La evidencia de que un programa puede mover la competencia es más escasa que la literatura sobre instrumentos. [[khayitov-preservice-teacher-ai-competence-quasi-experiment-2026|Khayitov (2026)]] informa de un cuasiexperimento en seis instituciones uzbekas en el que la proporción de futuros docentes en el nivel alto pasó del 13,9% al 47,9%, pero el resultado se mantuvo como frecuencias agregadas y cada estudiante fue calificado por su propio docente.
 

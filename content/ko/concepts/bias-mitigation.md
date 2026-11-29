@@ -2,7 +2,7 @@
 connected_resources: [writing-rhetoric-studies-in-the-loop]
 title: 편향 완화
 created: "2026-07-14T10:44:35-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 technology: [generative-ai, llm]
@@ -11,10 +11,14 @@ audience: [learners, instructors]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/bias-mitigation
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-27T01:40:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -85,6 +89,8 @@ connected_faqs: [ai-bias-fairness-education]
 - **파이프라인 전반의 검증:** [[antiskillbench-persona-skills-privacy-2026|페르소나-역량 검증]]과 가부장적 필터 연구 같은 체계적 검증은, 배포 전에 모델을 여러 정체성 조건에 걸쳐 검증하는 것의 가치를 보여 줍니다.
 - **분석이 확장되는 곳에 공정성 측정은 대체로 없습니다.** 교수 평가에 NLP를 적용한 연구 421편에 대한 PRISMA-ScR 범위 고찰은, 공식적인 공정성 지표가 고작 8편(1.9%)에만 있고 기관 활용 위험은 18편에 나타난 반면, 연구 한계는 70.5%, 프라이버시 보호 조치는 42.3%에 서술되어 있다는 것을 발견했습니다. 저자들은 이 공존을 [[llm|LLM]] 도입이 기술적 도구 범위는 넓히면서도 검증이나 책임 있는 활용 보고에서는 비례하는 성과를 내지 못하는 것으로 읽습니다([[nlp-student-evaluation-teaching-scoping-review-2026|Eicher & da Silva (2026)]]).
 - **집단 규모는 불리함의 대리 지표가 아닙니다:** 사후적 공정성 기법 여섯 중 둘은 불리함을 집단 규모로 정의한 탓에 이미 유리한 집단에게 교정을 가했습니다. 관측된 격차에 따라 불리함을 재배정하자 한 기법은 방향을 바로잡았지만, 다른 한 기법은 예측을 뒤집는 사례가 전혀 없었습니다. 이는 사후적 완화가 내세울 수 있는 것의 한계입니다([[fairness-theatre-early-warning-systems-2026|McConvey et al. (2026)]]).
+
+[[villegas-ch-algorithmic-bias-reweighting-2026|Villegas-Ch 외(2026)]]는 두 예측 데이터셋에서 재가중과 적대적 편향 제거를 비교하여 어느 쪽도 우위를 점하지 못했음을 발견했습니다. 적대적 훈련은 ASSISTments에서 정확도를 높이면서 두 가지 격차 척도를 넓혔고, OULAD에서는 그 양상이 뒤집혔습니다.
 
 ## AI 파이프라인 전반에 걸친 완화
 

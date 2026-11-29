@@ -1,7 +1,7 @@
 ---
 title: "Biais d'automatisation"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [cognitive-offloading, human-ai-collaboration, ai-literacy]
 pedagogy: [metacognition]
@@ -9,11 +9,15 @@ ethics: [trust-calibration, automation-bias]
 audience: [instructors, learners, administrators, software developers]
 confidence: high
 translation_of: concepts/automation-bias
-source_updated: "2026-11-19T09:45:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 connected_faqs: [reducing-over-reliance, verify-ai-output]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -78,6 +82,8 @@ L'écart le plus net se situe au point du jugement. [[human-in-the-loop-ai-scori
 
 Une expérience de supervision de sûreté fournit désormais la mesure dans un contexte voisin. Sur 416 évaluateurs et 3,957 éléments, présenter des candidats du modèle avant la réponse humaine a fait chuter l'exactitude des évaluateurs sur les éléments que le modèle avait faux, de 36.7% à 20.6%, tandis que l'exactitude augmentait de 7.3 points sur les éléments que le modèle avait justes ([[shi-human-ai-complementarity-safety-2026|Shi et coll., 2026]]). Les évaluateurs devenaient globalement plus exacts et moins capables de repérer les erreurs qu'ils étaient là pour repérer : c'est le biais à l'œuvre comme les auteurs de l'évaluation nationale le soupçonnaient — la réponse de la machine fixe le cadre, et l'humain s'y ajuste.
 
+Une version destinée aux enseignants a désormais été menée sur du contenu plutôt que sur des notes. [[liu-teachers-detect-ai-factual-errors-2026|Liu et coll. (2026)]] ont fait relire par 303 enseignants du primaire douze réponses d'IA contenant des erreurs introduites ; 49.2% n'ont signalé aucune anomalie, et d′ = 0.287 pour c = 1.105 décrit davantage une omission qu'une cécité.
+
 ### Les tableaux de bord analytiques et l'affirmation d'intervention humaine
 
 [[in-the-loop-educational-ai-learning-sciences-2026|La revue des sciences de l'apprentissage sur l'IA éducative dans la boucle (2026)]] donne au schéma sa forme générale : les tableaux de bord infèrent la participation à partir des clics, la [[writing-education|rétroaction automatisée en écriture]] privilégie les traits de surface sur l'argumentation, et les feux tricolores d'alerte précoce préinterprètent les trajectoires. Le biais d'automatisation aggrave chacun d'eux, et la revue traite la [[trust|confiance]] comme un résultat sociotechnique façonné par la transparence, la compétence perçue et un droit réel de passer outre, plutôt que comme une attitude stable.
@@ -94,13 +100,15 @@ Le concept atteint la chaîne de recherche par l'annotation. [[ground-truth-reli
 
 Pour les étudiants, le mécanisme concerne à qui l'on attribue la pensée. [[polished-artifacts-fragile-engagement-2026|L'analyse CSCL des artefacts polis (2026)]] fonde son volet sociocognitif sur le biais d'automatisation — attribuer à l'IA une compétence épistémique supérieure à ce que la situation justifie — et l'associe à un second volet où des produits externes polis induisent une clôture. [[page-cognitive-partnership-cycle-human-ai-2026|Le cycle de partenariat cognitif (2026)]] classe le biais d'automatisation parmi quatre modes de défaillance qui laissent l'itération se substituer à la pensée, aux côtés du [[cognitive-offloading|déchargement]], de l'illusion de compréhension et de l'amplification récursive des erreurs. [[eight-mode-ai-engagement-typology-2026|La typologie de l'engagement (2026)]] le traite comme un mode parmi huit : demander au modèle ce que dit la littérature est un geste d'Oracle dont le risque caractéristique est d'accepter la réponse.
 
-Deux articles soutiennent que le contrepoids est une disposition plutôt qu'une règle. [[assessing-student-drive-framework-2025|Le cadre Drive (2025)]] propose l'[[agency|agentivité humaine]] active comme garde-fou cognitif contre le biais d'automatisation et contre l'atrophie des compétences qui suit le déchargement. [[sun-llm-nursing-education-professional-identity-2026|La revue en sciences infirmières (2026)]], qui lit 489 études dans 47 pays à travers l'acquisition des compétences de Benner, la théorie de la charge cognitive, le biais d'automatisation et la formation identitaire de Wenger, conclut que le même outil aide ou nuit selon qu'il déplace un travail étranger à la compétence ou constitutif de celle-ci.
+Deux articles soutiennent que le contrepoids est une disposition plutôt qu'une règle. [[assessing-student-drive-framework-2025|Le cadre Drive (2025)]] propose l'[[agency|agentivité humaine]] active comme garde-fou cognitif contre le biais d'automatisation et contre l'[[deskilling|atrophie des compétences]] qui suit le déchargement. [[sun-llm-nursing-education-professional-identity-2026|La revue en sciences infirmières (2026)]], qui lit 489 études dans 47 pays à travers l'acquisition des compétences de Benner, la théorie de la charge cognitive, le biais d'automatisation et la formation identitaire de Wenger, conclut que le même outil aide ou nuit selon qu'il déplace un travail étranger à la compétence ou constitutif de celle-ci.
 
 ### Quand le biais est nommé comme risque plutôt que mesuré
 
 Une part importante de la littérature inscrit le biais d'automatisation dans un modèle de menace sans le tester, et la distinction compte pour le poids que le concept peut porter. [[ahmadfard-interactive-oer-review-2026|La revue des REL interactives (2026)]] le range parmi les risques récurrents qui érodent l'agentivité des apprenants et des enseignants, cité plutôt que mesuré. [[alshahrani-health-sciences-ai-use-2026|L'enquête en sciences de la santé (2026)]] lit les préoccupations [[ethics|éthiques]] de 310 étudiants comme un argument pour une [[professional-training|formation professionnelle]] qui couvre explicitement le biais d'automatisation. [[ai-literacy-legal-translation-2026|L'étude sur la traduction juridique (2026)]] demande que la post-édition et la vérification soient enseignées comme des compétences notées, en nommant les pressions du biais d'automatisation et de l'illusion de qualité qui rendent les erreurs de traduction faciles à manquer. [[morales-cevallos-ai-forensic-science-education-2026|La revue en sciences forensiques (2026)]] trouve le biais d'automatisation documenté dans les études qu'elle inclut et propose des exercices de cas construits à partir de défaillances rapportées. [[rana-genai-design-thinking-2025|L'étude sur la pensée design (2025)]] en fait une exigence de conception : des [[scaffolding|étayages]] qui maintiennent le jugement humain au centre, contrant à la fois le déchargement et le biais d'automatisation.
 
 Un autre biais siège dans la production plutôt que dans l'utilisateur. À Esmeraldas, en Équateur, 90 acteurs éducatifs et communautaires ont décrit des outils d'image modifiant le teint, la texture des cheveux et les traits du visage de participants afro-équatoriens, l'un d'eux évoquant « une forme de racisme, même s'il est numérique » — un préjudice représentationnel qu'aucune métrique d'exactitude n'enregistre ([[medranda-morales-ethnoeducation-ai-literacy-ecuador-2026|Medranda Morales & García Iturralde, 2026]]).
+
+Une expérience en enseignement dentaire n'a manipulé que l'étiquette de la source sur des recommandations identiques et a observé des taux de déférence et de correction proches sous attribution à l'IA et au corps enseignant, avec des estimations trop imprécises pour établir une équivalence [[surdilovic-diagnostic-deference-ai-faculty-2026|Surdilovic et coll. (2026)]].
 
 ## Là où les preuves sont minces, mitigées ou inversées
 

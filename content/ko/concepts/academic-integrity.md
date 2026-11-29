@@ -1,7 +1,7 @@
 ---
 title: 학문적 진실성
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T13:37:50-05:00"
 connected_faqs: [writing-instruction-ai-best-practices, should-we-use-ai-detectors, redesign-assessment-ai-era, reduce-ai-cheating, addressing-common-misconceptions-ai-education, course-ai-policy, verify-ai-output, group-work-ai, asynchronous-online-courses-ai]
 type: concept
 foundations: [ai-literacy]
@@ -11,10 +11,14 @@ confidence: high
 institutions: [educational-policy-ai, regulation]
 connected_resources: [code-viva, fpds-apps-and-resources, institutional-ai-readiness-pack, process-feedback, student-guide-to-ai, ai-infused-assignment-playbook, designing-university-assessment-ai-2027]
 translation_of: concepts/academic-integrity
-source_updated: "2026-11-24T18:30:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -153,6 +157,8 @@ Benau (2026)는 반대 방향에서 같은 경계에 도달합니다. 학문적 
 학생에게 펜을 쥐여주는 것이 경계를 부과하는 것보다 더 엄격한 경계를 낳습니다. [[rodak-hire-ai-future-focused-literacy-2026|Rodak (2026)]]은 필수 학부 경영 글쓰기 강좌 세 분반의 학생 72명에게 강좌 AI 정책을 함께 작성하게 한 뒤, 이름이 지정된 보조 도우미에 대한 업무 범위서를 작성하게 했습니다. 모든 목록이 미공개 복사-붙여넣기, 보조 도우미가 과제를 완수하는 것, AI가 만들어낸 출처를 배제했으며, 81%가 연습 문제와 교정을 위해 보조 도우미를 고용했습니다. 그 경계는 준수가 아니라 저자성으로 읽히며, "AI를 써도 되나"를 "이 일이 그 직무에 속하나"로 바꿉니다.
 
 진실성 프레이밍에는 행동적 배당도 있습니다. [[habit-over-intention-genai-help-seeking-engineering-2026|Pao et al., 2026]]은 학문적 진실성 우려가 필리핀 공대생의 인간 도움 요청을 생성형 AI로 대체하는 것을 줄인 유일한 구성개념임을 발견했습니다. 따라서 교육적인 진실성 틀은 금지가 손대지 않은 채로 두는 인간적 지원을 보존합니다.
+
+이 전환은 교육자의 시간을 요구합니다. 학부 ICT 과목 하나를 매주 짧은 온라인 퀴즈, 초안 제출, 11주차 구두 발표를 중심으로 재구성한 결과 교육자의 업무량이 상당히 늘었습니다. 저자들은 그 증가를 부수적이 아니라 의도된 것으로 다루고, 그것이 완화한 압박을 AI 피로라고 명명하며, 그 피로를 도구 자체가 아니라 고부담·산출물 지향 평가 설계의 증상으로 읽습니다([[galea-ai-fatigue-compassionate-practice-2026|Galea, 2026]]).
 
 ## 연결
 

@@ -1,7 +1,7 @@
 ---
 title: "Formation des enseignants"
 created: "2026-08-16T10:55:19-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 connected_faqs: [faculty-development-ai]
@@ -10,10 +10,14 @@ discipline: [teacher education]
 level: [higher ed, k 12, adult learning]
 confidence: high
 translation_of: concepts/teacher-education
-source_updated: "2026-11-24T17:30:00-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -113,6 +117,7 @@ Au-delà des contenus et des croyances, la préparation des enseignants recourt 
 - **Combler l'écart entre énoncé et mise en œuvre.** Les enseignants déclarent souvent des compétences opérationnelles en IA mais peinent à les appliquer pédagogiquement ; concevez un DP qui aille du savoir à la pratique mise en œuvre ([[teachers-ai-knowledge-genai-lesson-planning-2026|conception de leçons]]).
 - **Utiliser la pratique simulée pour faire passer la préparation à l'échelle.** Les classes simulées de type [[educasim-cs1-instructional-practice|EducaSim]] offrent aux enseignants en formation une pratique à faible coût et à haute fréquence, avec rétroaction — un complément à un accompagnement en direct limité.
 - **Prendre en charge les croyances et la confiance.** L'[[self-efficacy|auto-efficacité]] prédit l'AI-TPACK tandis que de fortes croyances traditionnelles sur l'enseignement peuvent être une barrière, et la [[trust|confiance]] est façonnée par la transparence et l'équité — prêtez attention à ces facteurs psychologiques, et pas seulement aux compétences.
+- **Construire un usage responsable par la pratique créative, et non par l'exposition.** Parmi 298 enseignants en formation initiale, [[pinto-llorente-responsible-genai-preservice-teachers-2026|Pinto-Llorente, Martín-Sánchez et Del Moral-Marcos (2026)]] ont constaté que la créativité (β = 0.42) et le flux numérique (β = 0.37) prédisaient une orientation vers un usage responsable, tandis que la fréquence d'usage de l'IA générative ne le prédisait pas.
 
 - **Revenir sur les dilemmes de classe.** [[preservice-teachers-responsible-genai-2026|Kohnke et al. (2026)]] ont interrogé **17 enseignants en formation initiale** dans une université de Hong Kong et sont remontés, depuis les dilemmes de classe anticipés, jusqu'aux besoins de conception de la formation des enseignants. Les enseignants en formation initiale ont exprimé des préoccupations portant sur l'**[[academic-integrity|intégrité académique]], la [[privacy|confidentialité]] et la préservation des compétences humaines essentielles** dans un environnement marqué par l'IA générative, pointant des implications [[curriculum-design|curriculaires]] qui tissent l'**éthique, la confidentialité et la littératie en IA** (avec des compétences de pensée critique) tout au long de la préparation des enseignants, plutôt que de traiter l'usage responsable comme un supplément.
 - **L'IA comme médiateur cognitif de la réflexion enseignante (2026) :** un modèle triangulaire de la réflexion fondé sur la pratique utilise l'IA pour faire médiation entre la réflexion individuelle de l'enseignant et le savoir professionnel partagé au sein de communautés d'apprentissage, en réponse à l'échec fréquent de la réflexion à se transformer en apprentissage professionnel collectif ([[reflective-triangle-model-teacher-ai-2026|Nguyen, 2026]]).

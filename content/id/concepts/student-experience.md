@@ -11,12 +11,16 @@ connected_faqs: [does-ai-help-students-learn, how-ai-impacts-students, ai-anxiet
 confidence: high
 connected_concepts: [learners, pedagogical-partnerships, learner-identity, agency, well-being, anxiety-and-stress, social-emotional-learning, remote-proctoring, generative-ai, llm, higher-ed, ai-literacy, cognitive-offloading, equity-in-ai-education, k-12, scaffolding, metacognition, self-regulated-learning, framing-ai-use-for-students, academic-integrity, stakeholders, self-report-measures, student-engagement, social-norms-ai-use, student-support-and-success]
 connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competence-paradox-2026, best-response-student-ai-dialog-2026, chatgpt-perception-online-learning-engagement-2026, ai-tools-academic-work-cheating-2026, genai-student-experiences-uk-he-survey-2026, metacognitively-discordant-completion-genai-2026, ai-generated-interactive-fiction-education-2026, ai-in-the-wild-college, genai-availability-grades-satisfaction, student-rationalization-ai-writing, tracing-genai-literacy-interaction-patterns, misiejuk-cognitive-offloading-prompting-2026, ai-availability-student-motivation, aied-unfinished-mission-bypass, student-mental-models-genai, genai-usage-design-students-survey, spritz-ai-disciplinary-mediation-student-teams-2026, ithaka-sr-ai-skills-college-graduates-2026, student-ai-inquiry-types-cs2-2026, lnenicka-secondary-students-genai-stem-2026, dai-chatbots-problem-posing-primary-2026, bassett-ai-detectors-education-2026, wang-safety-gap-productive-struggle-2026, aivaluate-anxiety-assessment-2026, kim-ai-anxiety-comprehensive-analysis, student-perceptions-ai-study-productivity-2026, teo-ai-adoption-tertiary-meta-analysis-2026, pedlow-genai-selfassessment-2026, dollinger-equitable-assessment-ai-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, genai-use-usefulness-student-experience-australia-2026, genai-motivation-engagement-2026, genai-decision-capability-cognitive-load-2026, genai-professionalization-metaphors-2026, sidorkin-ai-generated-course-readings-2026, mulisa-students-genai-integrity-perspectives-2026, munoz-misconduct-allegation-evidence-2026, wright-transcription-not-generation-2026, sharma-judgment-visible-genai-assessment-2026, harerimana-remote-proctoring-nursing-scoping-2026]
-updated: "2026-11-24T15:51:30-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/student-experience"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-24"
@@ -49,6 +53,8 @@ ai_assist:
 ## Cara AI Berdampak pada Siswa
 
 AI memengaruhi siswa di seluruh dimensi kognitif, motivasional, [[affective-computing|afektif]], identitas, sosial, dan keadilan. Penelitian menunjukkan **dampak positif dan negatif pada setiap dimensi**, sering kali secara bersamaan; arahnya bergantung pada desain dan penggunaan.
+
+Respons terbuka dari 2.802 siswa menyusun ulang pembingkaian itu menurut pelaku alih-alih menurut desain: 87% respons membawa pengodean positif dan 38,2% pengodean negatif di antara 4.271 pengodean, dengan yang positif melekat pada langkah belajar siswa sendiri. Akurasi semata menarik 794 respons dengan 98,5% negatif, dan 120 respons tentang pengajaran serta penilaian institusional adalah 85,8% negatif, yang menempatkan efek yang mengecilkan hati pada praktik institusional alih-alih pada alatnya ([[walton-positive-negative-ai-impacts-students-2026|Walton, 2026]]).
 
 ### Dampak kognitif
 
@@ -94,6 +100,10 @@ Verifikasi dapat menggeser cara siswa mengalami pertanyaan itu: permintaan untuk
 **Secara keseluruhan:** alat AI yang sama dapat mendukung atau melemahkan siswa tergantung desain dan penggunaan. Pagar pengaman sepanjang halaman ini adalah menjaga pembelajar tetap mengerjakan kerja yang penting secara kognitif sambil memakai AI sebagai dukungan ([[scaffolding|topang, jangan gantikan]]), dan memperhatikan seluruh rentang dampak, bukan hanya kinerja. Satu konfigurasi menggeser titik awal pengalaman: ketika AI yang menghasilkan bacaan mata kuliah itu sendiri alih-alih membantu pekerjaan rumah, siswa menjadi auditor atas [[curriculum-design|kurikulum]] mereka sendiri. Dalam mata kuliah pascasarjana [[sidorkin-ai-generated-course-readings-2026|Sidorkin (2026)]], siswa menghargai kekhususan kontekstual dan kemampuan penyesuaian teks yang dihasilkan dan 75% setuju bahwa mereka belajar lebih banyak daripada di mata kuliah sebanding tanpa pendamping AI, namun mereka harus menyimpulkan kualitas sumber dari konteks karena tautan Wikipedia dan sitasi tinjauan sejawat muncul dalam daftar yang sama tanpa label, dan empat dari 24 responden survei memakai bahasa ketergantungan, termasuk satu yang menggambarkan dirinya sebagai "agak kodependen pada AI untuk ketenangan dan struktur."
 
 Hasil jangka panjang terlama yang dialami seorang siswa, yaitu apakah mereka kembali pada semester berikutnya, mengumpulkan kredit, dan lulus, bersifat institusional alih-alih instruksional, dan [[student-support-and-success|dukungan dan keberhasilan siswa]] melacak bagaimana dukungan AI memengaruhinya: penyelesaian tugas bergerak dengan mudah, ketekunan dan kelulusan jauh lebih sedikit.
+
+Rata-rata di dalam profil yang positif dapat menyembunyikan apa yang dikeluhkan siswa. Dalam profil lima dimensi kerangka anatomi, otonomi mendapat skor terendah di antara dimensi manfaat pada 3,57 dari 5 sementara kelebihan informasi dan tekanan kognitif adalah keterbatasan yang paling sering disebut siswa, sehingga kohort yang menilai integrasi klinis tertinggi juga menggambarkan format itu sebagai berat ([[ren-generative-ai-regional-anatomy-framework-2026|Ren et al., 2026]]). Satu angka kepuasan akan melaporkannya sebagai persetujuan.
+
+Sembilan puluh enam mahasiswa sarjana menilai platform diskusi AI yang diwajibkan secara positif pada kejelasan (1,52), keandalan (1,22), dan efisiensi (1,06) tetapi netral pada daya tarik (0,54) serta skala hedonis stimulasi (0,31) dan kebaruan (0,48), dengan simpangan baku mendekati atau di atas satu poin skala pada setiap skala ([[colclasure-student-experience-ai-discussion-boards-2026|Colclasure et al., 2026]]). Perpecahan itu membawa lebih banyak makna daripada angka rata-ratanya: sebuah platform bisa layak dipakai dan tetap tidak disukai, dan satu angka kepuasan tidak dapat membedakan keduanya.
 
 ## Keterkaitan
 

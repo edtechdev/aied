@@ -1,7 +1,7 @@
 ---
 title: KI-Regulierung in der Bildung
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-18T18:50:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [academic-integrity]
 ethics: [equity-in-ai-education, ethics, privacy, pedagogical-safety]
@@ -10,10 +10,14 @@ level: [higher ed]
 confidence: high
 institutions: [educational-policy-ai, governance]
 translation_of: concepts/regulation
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -45,12 +49,13 @@ Regulierung ist die rechtliche und politische Schicht der KI-[[governance|Govern
 
 ## Regulierungslandschaft
 
-- **Regierungspolitik:** [[educational-policy-ai|Bildungspolitik zur KI]]-Forschung untersucht nationale und regionale [[ai-education|KI-Bildungs]]-Politik. [[ai-lifelong-learning-policy|Politik zum lebenslangen Lernen]] und KI-Bildung adressieren regulatorische Lücken, während [[ai-uk-higher-education-policy-2026|britische KI-Hochschulpolitik]] und [[oecd-digital-education-outlook-2026|der OECD Digital Education Outlook]] nationale Ansätze in vergleichende und internationale Perspektive setzen.
+- **Regierungspolitik:** [[educational-policy-ai|Bildungspolitik zur KI]]-Forschung untersucht nationale und regionale [[ai-education|KI-Bildungs]]-Politik. [[ai-lifelong-learning-policy|Politik zum lebenslangen Lernen]] adressiert regulatorische Lücken, während [[ai-uk-higher-education-policy-2026|britische KI-Hochschulpolitik]] und [[oecd-digital-education-outlook-2026|der OECD Digital Education Outlook]] nationale Ansätze in vergleichende und internationale Perspektive setzen.
 - **Institutionelle Governance:** [[governance|KI-Governance-Frameworks]] und [[genai-policies-higher-ed-computing|Analyse institutioneller Politik]] dokumentieren, wie Universitäten interne KI-Regeln entwickeln, während [[genai-declaration-frameworks-higher-education|KI-Offenlegungsframeworks]] und [[genai-assessment-governance|Assessment-Governance]] KI-Nutzung in bewerteten Arbeiten regulieren. [[qian-governing-genai-higher-ed-policy-2026|Qian (2026)]] findet, dass die internen Regeln des Sektors meist Orientierung statt bindende Politik sind — 44 von 50 innovativen US-Universitäten veröffentlichten Leitlinien, Prinzipien oder Ressourcen-Hubs, während nur 6 ihre Hauptseite als „Politik“ rahmten —, wobei von Lehrenden gesetzte Syllabus-Regeln die operative Regulierungsarbeit in einzelnen Kursen verrichten. [[watson-rainie-ai-challenge-faculty-survey-2026|Watson und Rainies (2026)]] Befragung von 1.057 US-amerikanischen Fakultätsangehörigen misst, wie weit unter der institutionellen Schicht die wirksamen Regeln sitzen: 87% der Antwortenden schrieben ihre eigenen Richtlinien auf Aufgabenebene, während nur 48% schriftliche institutionelle Leitlinien und 35% fachliche berichteten, gegenüber einer strukturellen Antwort, die oben dünn ist — eine Task Force oder Aufsichtsgruppe in 55% der Fälle, aber KI-Kompetenz als allgemeinbildendes Ergebnis in nur 13% übernommen.
 - **Sicherheitsregulierung:** [[pedagogical-safety|Pädagogische Sicherheit]], [[child-safety-genai|Sicherheit von Kindern]] und [[eduzone-llm-safety-k12|K-12-Sicherheitsframeworks]] repräsentieren De-facto-Regulierung durch Sicherheitsanforderungen. [[humble-prompt-injection-ai-grading-red-team-2026|Humble (2026)]] zeigt, warum Assessment-Werkzeuge ebenfalls in diese Kategorie gehören: In einem Red-Team-Test hoben zwei von fünf indirekten Prompt-Injektionen, die in einer eingereichten Datei versteckt waren, eine durchfallende Note ohne jede Warnung an die Bewertende — berichtete Erfolgsraten von 100% und 94% —, und die Forderungen des Papiers auf Sektorebene sind klare KI-Politik, [[educational-development|professionelle Entwicklung]] und standardisierte, domänenagnostische Assessments der Resilienz gegen Prompt-Injektion, damit die Angriffsfläche gemessen statt angenommen wird.
 - **Ethik als Regulierung:** [[ethics|Ethik]]-Frameworks dienen zunehmend regulatorischen Funktionen — [[ai-ethics-education-public-discourse|öffentlicher Diskurs über KI-Ethik]] prägt Politik-Erwartungen, und [[league-ethical-governance-student-data-2026|ethische Governance von Studierendendaten]] zeigt, wie Ethikprinzipien sich zu bindenden Regeln verhärten.
 - **Gleichstellungs- und Anpassungsrecht:** Überinklusive KI-Regeln können mit gesetzlichen Pflichten kollidieren. [[wright-transcription-not-generation-2026|Wright (2026)]] argumentiert, dass Verbote, die „[[generative-ai|generative KI]]“ untersagen, ohne Inhaltserzeugung von Formatumwandlung zu unterscheiden, KI-Transkriptionswerkzeuge erfassen und die Anpassungspflicht nach dem britischen Equality Act 2010, dem US-amerikanischen Americans with Disabilities Act und dem australischen Disability Discrimination Act 1992 berühren können — was das Formulieren eines Verbots zu einer regulatorischen Frage macht, nicht nur zu einer der akademischen Integrität (siehe [[legal-issues-and-risks|rechtliche Fragen und Risiken]]). [[li-genai-assessment-language-equity-2026|Li (2026)]] weitet dieselbe Kollision auf sprachlichen Hintergrund aus: Assessment-Regeln, die legitime Sprachunterstützung nicht von substantieller Substitution trennen, legen Studierenden, die Englisch als zusätzliche Sprache nutzen, kohorten-schiefe Konformitätslasten auf, und das zur Korrektur entworfene Framework wird durch indirekte Diskriminierungsbegründung plus die verwaltungsrechtliche Erwartung verteidigt, dass eine entscheidende Person die angewandte Regel, die herangezogenen Belege und warum das Ergebnis verhältnismäßig war benennen kann — der Standard, den eine Anfechtung auf Überprüfung an eine Verwaltungsentscheidung anlegt.
 - **Konformität und Rechenschaftspflicht:** [[student-regulatory-awareness-genai|regulatorisches Bewusstsein von Studierenden]] untersucht, ob Lernende KI-Regeln tatsächlich kennen und befolgen, und [[dot-framework-survey-2026|Technologieübernahme-Frameworks]] erkunden, wie regulatorische und ethische Anliegen Übernahmeentscheidungen beeinflussen.
+- **Regulierung von Assessments:** Ofqual (2024) hält fest, dass ein KI-System, das als alleinige Bewertungsinstanz studentischer Arbeiten handelt, seine Regularien nicht erfüllt, und der EU AI Act klassifiziert Systeme, die Lernergebnisse bewerten, als hochriskant ([[kainth-classification-vs-generative-ai-grading-2026|Kainth, 2026]]). Kainth liest beides als einen Test auf Transparenz gegenüber Fachleuten, konstruktrelevante Merkmale, Wiederholbarkeit und spezifizierbare Trainingsdaten, den Klassifikatoren pro Frage bestehen und gepromptete generative Bewertende nicht.
 
 ## Die Governance-Lücke
 

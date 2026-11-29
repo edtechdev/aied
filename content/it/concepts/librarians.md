@@ -1,7 +1,7 @@
 ---
 title: "Bibliotecari"
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-10-31T06:30:00-04:00"
+updated: "2026-11-29T13:23:43-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, academic-integrity, human-ai-collaboration]
 pedagogy: [scaffolding, inquiry-based-learning, collaborative-learning, metacognition]
@@ -12,10 +12,14 @@ audience: [librarians, learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/librarians
-source_updated: "2026-10-25T20:50:00-04:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -41,7 +45,7 @@ connected_articles: [ai-assisted-seminar-learning-information-literacy-2026, gen
 
 ## Introduzione
 
-I bibliotecari sono i professionisti che si collocano tra la domanda di chi apprende e la produzione scientifica: bibliotecari di riferimento e di liaison, specialisti disciplinari, bibliotecari che insegnano — erogando istruzione in alfabetizzazione informativa — e il personale che gestisce collezioni e archivi. Nell'[[ai-education|IA nell'educazione]] vengono nominati molto meno spesso dei [[teacher-role|docenti]] e degli [[administrator|amministratori]], eppure il corpus conferisce loro un ruolo specifico e verificabile. Sono la risposta umana al problema di credibilità che la [[generative-ai|IA generativa]] crea, gli insegnanti che formano il [[evaluative-judgment|giudizio valutativo]] e la strategia di ricerca anziché limitarsi a fornire fonti e — nel caso più forte all'interno della knowledge base — un componente progettato di un sistema di IA piuttosto che un servizio che gli sta accanto.
+I bibliotecari sono i professionisti che si collocano tra la domanda di chi apprende e la produzione scientifica: bibliotecari di riferimento e di liaison, specialisti disciplinari, bibliotecari che insegnano — erogando istruzione in alfabetizzazione informativa — e il personale che gestisce collezioni e archivi. Nell'[[ai-education|IA nell'educazione]] vengono nominati molto meno spesso dei [[teacher-role|docenti]] e degli [[administrator|amministratori]], eppure hanno un ruolo specifico e verificabile. Sono la risposta umana al problema di credibilità che la [[generative-ai|IA generativa]] crea, insegnano l'[[information-and-media-literacy|alfabetizzazione informativa]] e il [[evaluative-judgment|giudizio valutativo]] anziché limitarsi a fornire fonti, e il suo insegnamento dipende da loro, e, nel caso più forte, sono un componente progettato di un sistema di IA anziché un servizio che gli sta accanto.
 
 Questa pagina tratta il ruolo come distinto da quelli adiacenti. Gli [[educational-technology-developers|sviluppatori di tecnologia educativa]] costruiscono i sistemi di reperimento e raccomandazione; i bibliotecari decidono a quali conclusioni quei sistemi non dovrebbero essere ritenuti affidabili. L'[[academic-integrity|integrità accademica]] inquadra l'uso dell'IA in termini di paternità intellettuale e dichiarazione; l'inquadratura del bibliotecario — attribuzione, provenienza, accesso — è adiacente ma più concreta.
 
@@ -53,7 +57,7 @@ Il corpus più ampio aggiunge una domanda su organico ed erogazione. Il [[genai-
 
 ## Dove l'IA era più debole, il bibliotecario si è fatto carico del lavoro
 
-La piattaforma seminariale divideva il lavoro deliberatamente: gli algoritmi gestivano il reperimento su larga scala, gli umani la valutazione in condizioni di incertezza — e i registri mostrano che la divisione funzionava. Su 312 consulenze (10,4 per partecipante), la valutazione delle fonti e della qualità rappresentava il 38,5%, la formazione della strategia di ricerca il 29,2%, la gestione delle citazioni il 18,6% e la navigazione dell'archivio il 13,7%, e il 73,4% riceveva risposta entro sei ore. Gli autori collegano questo direttamente alle prestazioni del modello: il [[recommender-systems-and-learning-paths|motore di raccomandazione]] raggiungeva una precisione di 0,68 e un richiamo di 0,61, in aumento rispetto a una base di confronto booleana a parole chiave (0,52 e 0,48) ma ancora insufficiente per i giudizi di credibilità su brevetti e standard, e la gestione delle interrogazioni in linguaggio naturale rispondeva correttamente al 72,8% delle interrogazioni specifiche di ingegneria. La soddisfazione seguiva lo stesso ordine: l'assistenza del bibliotecario era la più alta, 4,3 su 5,0, davanti alle raccomandazioni (4,1), all'interrogazione (3,9), ai seminari (3,8), ai percorsi di apprendimento (3,6) e al [[knowledge-graph|grafo della conoscenza]] (3,4); le interviste hanno registrato 21 studenti su 30 che citavano la fiducia nella presenza dei bibliotecari. L'uso era eterogeneo: 11 su 30 si affidavano all'IA, 8 ai bibliotecari e 11 usavano entrambi.
+La piattaforma seminariale divideva il lavoro deliberatamente: gli algoritmi gestivano il reperimento su larga scala, gli umani la valutazione in condizioni di incertezza. I registri mostrano che il lavoro si concentrava dove serviva giudizio: la valutazione e il supporto alla ricerca costituivano la maggior parte del carico, e il 73,4% delle richieste riceveva risposta entro sei ore. Gli autori collegano questo direttamente alle prestazioni del modello: il [[recommender-systems-and-learning-paths|motore di raccomandazione]] raggiungeva una precisione di 0,68 e un richiamo di 0,61, in aumento rispetto a una base di confronto booleana a parole chiave (0,52 e 0,48) ma ancora insufficiente per i giudizi di credibilità su brevetti e standard, e la gestione delle interrogazioni in linguaggio naturale rispondeva correttamente al 72,8% delle interrogazioni specifiche di ingegneria. La soddisfazione seguiva lo stesso ordine: l'assistenza del bibliotecario era la più alta, 4,3 su 5,0, davanti alle raccomandazioni (4,1), all'interrogazione (3,9), ai seminari (3,8), ai percorsi di apprendimento (3,6) e al [[knowledge-graph|grafo della conoscenza]] (3,4); le interviste hanno registrato 21 studenti su 30 che citavano la fiducia nella presenza dei bibliotecari. L'uso era eterogeneo: 11 su 30 si affidavano all'IA, 8 ai bibliotecari e 11 usavano entrambi.
 
 La tensione taglia in entrambi i sensi. I casi che l'IA gestiva peggio erano le domande di credibilità, e gli stessi autori della piattaforma concludono che mantenere un esperto umano nel punto di decisione sulla credibilità è la lezione pratica. Ma lo studio è monosede e non randomizzato, i suoi tre componenti non sono mai stati isolati, e gli autori definiscono i risultati "merely preliminary", osservando che la persistenza dei risultati dopo il ritiro del supporto del bibliotecario non è mai stata testata. Se il livello umano fosse la causa dei guadagni o la rete di sicurezza attorno a un sistema di raccomandazione con precisione 0,68 resta una questione aperta.
 

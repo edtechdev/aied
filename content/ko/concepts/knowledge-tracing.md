@@ -1,17 +1,21 @@
 ---
 title: 지식 추적
 created: "2026-06-23T10:44:35-04:00"
-updated: "2026-11-08T00:14:58-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, student-modeling]
 audience: [learners]
 confidence: medium
 translation_of: concepts/knowledge-tracing
-source_updated: "2026-11-05T23:00:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -27,10 +31,10 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, huang-
 ## 생각해 볼 질문들
 
 - 지식 추적은 연습 문제에서의 당신의 수행으로부터 시간에 따른 당신이 아는 것을 모델링하여, 지식이 언제 획득되고 언제 소멸하는지 추적합니다. 당신이 무언가를 진정으로 '아는지' 대 이번에 단지 맞혔는지에 대해 당신의 답이 드러낼 수 있는 것은 무엇입니까?
-- 이 페이지는 '숙달은 정확성이 아니다'라고 경고합니다 — 학습자는 숨겨진 조건이 위반될 때 숙달된 것처럼 보이면서도 기술을 체계적으로 오적용할 수 있습니다. 무언가를 이해한 것처럼 보였지만 실제로는 그렇지 않았던 사람(혹은 자신)을 언제 보셨습니까?
+- 학습자는 숨겨진 조건이 위반될 때 숙달된 것처럼 보이면서도 기술을 체계적으로 오적용할 수 있습니다. 무언가를 이해한 것처럼 보였지만 실제로는 그렇지 않았던 사람(혹은 자신)을 언제 보셨습니까?
 - 지식 추적이 다음에 무엇을 가르칠지 결정하는 적응 시스템에 공급된다면, 모형이 정답을 참된 숙달로 착각하여 학생을 너무 일찍 넘길 때 무엇이 잘못됩니까?
 - 지식 추적은 많은 형태를 취합니다 — 베이지안, 신경망, 하이퍼그래프, 대화 기반, LLM 강화. 설명할 수 있는 투명한 모형과 강력하되 불투명한 모형 사이에 어떤 절충을 예상하십니까?
-- 이 페이지는 지식 추적을 시뮬레이션된 학생과 연결합니다 — 추적이 실제 데이터로부터 일반적으로 추론하는 지식 상태를 생성하는 것. 학습자를 시뮬레이션하는 것이 튜터를 실제 학생을 만나기 전에 시험하는 데 어떻게 도움이 될 수 있습니까?
+- 지식 추적은 또한 시뮬레이션된 학생과 연결됩니다 — 추적이 실제 데이터로부터 일반적으로 추론하는 지식 상태를 생성하는 것입니다. 학습자를 시뮬레이션하는 것이 튜터를 실제 학생을 만나기 전에 시험하는 데 어떻게 도움이 될 수 있습니까?
 - 지식은 시간이 흐르며 소멸하므로, 적응 시스템은 학생이 잊어버린 뒤 과거의 '숙달'을 어떻게 해야 합니까? 지식이 지속된다고 가정하기보다 망각을 위해 어떻게 설계하시겠습니까?
 
 ## 들어가며

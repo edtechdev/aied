@@ -11,11 +11,15 @@ level: [higher ed]
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library]
 translation_of: concepts/learning-design
-source_updated: "2026-11-28T16:25:00-05:00"
-updated: "2026-11-29T02:20:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_note: "*Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -93,6 +97,8 @@ Serija od tri MOOC-a čini vlastiti tijek rada dizajnera predmetom poduke, odvaj
 Oblikovanje učenja poluga je koja odlučuje hoće li umjetna inteligencija dati [[learning-gains|dobitke u učenju]] ili samo umjetnom inteligencijom napuhanu izvedbu. Dokazi baze znanja o tome su dosljedni: **isti alat s umjetnom inteligencijom daje velike dobitke ili neto štetu, ovisno o tome kako je iskustvo učenja oblikovano oko njega.** [[instructional-guidance-genai-learning|Hou i sur.]] pokazali su da je petostupanjski okvir poticanja utemeljen na teoriji učenja znatno poboljšao kognitivne ishode višeg reda, dok sam pristup umjetnoj inteligenciji to nije učinio; okviri [[genai-mindtool-generative-learning|mentalnog alata]] i [[airis-cognitively-activated-ai-physics-2026|AIRIS]] čuvaju kognitivni rad učenika tako da nastaju trajni dobici, a ne samo učinkovitost u zadatku. Dizajnerske odluke koje štite [[learning-gains|Learning Gains]] (postupno skidanje potpore koje zahtijeva pokušaj studenta, [[formative-assessment|Formative Assessment]] s mjerama ishoda bez pomoći i pedagoška struktura koja učenika zadržava kao djelatnog aktera) zrcale nalaz polja (vidi [[learning-gains|Learning Gains]]) da je umjetna inteligencija snažan dobitak kad poučava, a šteta kad daje odgovore. Suprotno tome, loše oblikovane lekcije s integriranom umjetnom inteligencijom upadaju u [[cognitive-offloading|jaz između izvedbe i učenja]], gdje prividni uspjeh prikriva izostanak učenja.
 
 Gdje se primjer nalazi u odnosu na pokušaj studenta jedna je od tih odluka: [[worked-examples|riješeni primjeri]] postavljeni prije pokušaja daju strukturu, dok isti primjeri ponuđeni kao stalno dostupan ključ odgovora uklanjaju vježbu koju su trebali pripremiti.
+
+Koliko se često ta poluga oblikovanja doista rabi može se mjeriti: sustavni pregled 71 empirijske studije obrazovnih chatbotova od 2019. do 2023. pokazao je da je 82 % njih postavljeno bez utemeljenja oblikovanja u formalnoj obrazovnoj ili teoriji učenja. To neosnovano oblikovanje čini svojstvom postavljenog polja, a ne izoliranih proizvoda, i argument je za ugrađivanje pedagogije u tijek rada umjesto prepuštanja diskreciji modela ([[tan-learning-companion-critical-reasoning-2026|Tan, 2026.]]).
 
 ## Praktične smjernice za dizajnere i programere
 

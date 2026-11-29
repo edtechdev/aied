@@ -11,12 +11,16 @@ confidence: high
 discipline: [cs education, writing education]
 connected_concepts: [generative-ai, llm, prompt-engineering, cs-education, computational-thinking, writing-education, agentic-ai, human-ai-collaboration, ai-literacy, teacher-role, cognitive-offloading]
 connected_articles: [vibe-coding-writing-cs-achievement-2026, gaide-vibe-coding-k12-teachers, vibe-coding-programming-process-visualizer, caee-vibe-coding-simulation-development-engineering-education-2026, prompt-problems-nl-programming-mistakes, code-to-learn-genai-artifact-construction-2026, reshaping-cs-education-genai, flowcode-ai-creative-coding, zimmer-ai-intrapreneurship-faculty-innovation-2026, vibe-coding-design-diversity-2026, ho-invariant-core-faculty-development-2027, lin-teacher-vibe-coding-uncertainty-2026, parlant-teachers-as-makers-genai-2026]
-updated: "2026-11-24T16:43:11-05:00"
+updated: "2026-11-29T13:30:34-05:00"
 translation_of: "concepts/vibe-coding"
-source_updated: "2026-11-24T12:00:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-24"
@@ -59,9 +63,13 @@ Uno studio comparativo con think-aloud ha chiesto a 15 insegnanti in formazione,
 - **Gli insegnanti in formazione hanno inquadrato attraverso principi pedagogici.** I loro progetti costruivano più spesso qualcosa di nuovo, con amplificazione in 9 casi su 15 e trasformazione in 1.
 - **Gli esperti hanno lavorato sul piano strutturale piuttosto che promptando più intensamente.** Hanno svolto sonde di capacità ristrette, posto al modello domande di chiarimento, scomposto l'artefatto in moduli testabili e automatizzato i controlli.
 
+- **Gli artefatti creati dagli insegnanti possono essere il curricolo, non solo uno strumento per insegnarlo.** Un position paper documenta cinque artefatti browser [[open-source|open source]] costruiti con l'IA per filosofia, diritto, fisica e matematica, e sostiene che la previsione insieme alla spiegazione — non la sola manipolazione — è ciò che dimostra la comprensione ([[parlant-teachers-as-makers-genai-2026|Parlant, 2026]]).
+
 Quella differenza riflette la base di conoscenze che ogni gruppo portava con sé, non un deficit di competenze. È per questo che gli autori sostengono che la formazione degli insegnanti debba integrare la competenza pedagogica, contestuale e tecnica anziché limitarsi ad allenare la capacità di scrivere prompt.
 
 **Creare è una mossa di valutazione, non solo una storia di accesso.** [[ho-invariant-core-faculty-development-2027|Ho (2026)]] trae la conseguenza: se gli artefatti non documentano più il pensiero che avrebbero dovuto elicitare, la valutazione deve catturare il processo, e l'evidenza del processo richiede un'osservazione prolungata che uno staff limitato non può fornire. Uno strumento costruito da un insegnante può portare le decisioni pedagogiche, lo scaffolding e l'incoraggiamento che un prodotto acquistato non porterà, restituendo il giudizio progettuale al docente che valuta l'apprendimento.
+
+Per otto insegnanti della scuola primaria l'intervento è stata una comunità di pratica di sei mesi, non lo strumento: cinque membri fondatori entrati per primi e tre membri aggiuntivi entrati su invito dei pari. Il cambiamento che gli autori descrivono è di identità più che di tecnica, da curatore a creatore, e il progresso visibile nascondeva un rifacimento pesante, con un'insegnante che ha corretto la propria applicazione più di 100 volte mentre sembrava invariata ([[noh-curators-creators-vibe-coding-cop-2026|Noh, 2026]]).
 
 ## Omogeneizzazione del design: accesso senza diversità
 

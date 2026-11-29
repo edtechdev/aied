@@ -1,7 +1,7 @@
 ---
 title: 학습 설계
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role]
 pedagogy: [scaffolding]
@@ -12,10 +12,14 @@ connected_faqs: [top-10-findings-ai-education-instructors, incorporating-ai-lite
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library]
 translation_of: concepts/learning-design
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: revision
     date: "2026-09-22"
@@ -97,6 +101,8 @@ Aila 시험은 그 양상에 계획 시간 수치를 붙입니다. 무작위 배
 학습 설계는 AI가 [[learning-gains|학습 향상]]을 만들어 내는지 아니면 단지 AI가 부풀린 수행만을 만들어 내는지를 가르는 지렛대입니다. 이 지식베이스의 근거는 이 점에서 일관됩니다. **같은 AI 도구라도 그것을 둘러싼 학습 경험이 어떻게 설계되는가에 따라 큰 향상을 내기도 하고 순손해를 내기도 합니다.** [[instructional-guidance-genai-learning|Hou 등]]은 학습 이론에 기반한 5단계 프롬프트 설계 프레임워크가 상위 수준의 인지적 성과를 유의미하게 개선한 반면 AI에의 접근만으로는 그렇지 않았음을 보여 주었고, [[genai-mindtool-generative-learning|마음도구]]와 [[airis-cognitively-activated-ai-physics-2026|AIRIS]] 프레임워크는 학습자의 인지적 작업을 보존하여 과제 효율이 아니라 지속적인 향상이 만들어지게 합니다. [[learning-gains|학습 성과]]를 보호하는 설계 선택, 즉 학생의 시도를 요구하는 스캐폴딩, 도움을 받지 않은 결과 측정이 동반되는 [[formative-assessment|형성 평가]], 학습자를 행위자로 남겨 두는 교수법적 구조는 이 분야의 발견을 그대로 반영합니다(참고: [[learning-gains|학습 성과]]). AI는 코칭할 때는 강한 향상을, 답을 줄 때는 해가 됩니다. 반대로 잘못 설계된 AI 통합 수업은 겉보기 성공이 학습의 부재를 가리는 [[cognitive-offloading|수행-학습 격차]]에 빠집니다.
 
 예시를 학생의 시도에 대해 어디에 두는가도 그러한 선택 중 하나입니다. 시도 이전에 배치된 [[worked-examples|예제]]는 구조를 제공하지만, 같은 예제를 언제나 볼 수 있는 정답지로 제시하면 그것이 준비하려 했던 연습 자체를 없애 버립니다.
+
+설계 지렛대가 실제로 얼마나 사용되는지는 측정할 수 있습니다. 2019년부터 2023년까지 교육용 챗봇에 관한 71편의 실증 연구를 체계적으로 검토한 결과, 82%가 자신의 설계를 공식적인 교육 이론이나 학습 이론에 닻을 대지 않은 채 배포되었습니다. 이는 근거 없는 설계가 고립된 제품의 속성이 아니라 배포된 분야의 속성임을 뜻하며, 교수법을 모형의 재량에 맡기는 대신 작업 흐름에 부호화해야 하는 이유가 됩니다([[tan-learning-companion-critical-reasoning-2026|Tan, 2026]]).
 
 ## 설계자와 개발자를 위한 실천적 지침
 

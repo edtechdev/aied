@@ -1,7 +1,7 @@
 ---
 title: e-포트폴리오
 created: "2026-08-20T09:00:00-04:00"
-updated: "2026-11-07T23:52:37-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [generative-ai]
@@ -10,10 +10,14 @@ discipline: [language learning]
 level: [higher ed]
 confidence: high
 translation_of: concepts/eportfolio
-source_updated: "2026-11-04T11:20:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -39,14 +43,14 @@ e-포트폴리오는 [[authentic-assessment|실제적 평가]]이자 [[formative
 
 ## AI 시대의 e-포트폴리오
 
-지식베이스의 연구는 e-포트폴리오가 생산적인 AI 통합과 평가 재설계의 중심으로 점점 더 자리 잡고 있음을 보여줍니다.
+연구는 e-포트폴리오가 생산적인 AI 통합과 평가 재설계의 중심으로 점점 더 자리 잡고 있음을 보여줍니다.
 
 - **포트폴리오 평가는 생성형 AI에 상대적으로 강인하다.** [[zhan-boud-du-authentic-assessment-scoping-review-2025|Zhan, Boud & Du (2025)]]는 **사회적 기여 포트폴리오**와 감사 가능한 출처 연쇄를 지닌 공동 창작 결과물을 생성형 AI에 가장 강인한 실제적 평가 형태로 지목합니다. [[beyond-detection-authentic-assessment-ai-2025|Beyond detection (2025)]] 역시 전문가의 실행을 반영하여 추론을 실시간으로 탐구하기 위한 **주석이 달린 포트폴리오 / 구두 변론 / 녹화된 설명**을 권합니다.
 - **AI 지원 포트폴리오 평가.** [[ni-lam-multiliteracies-ai-portfolio-2026|Ni & Lam (2026)]]는 다중 리터러시 발달을 위한 **AI 지원 포트폴리오 평가**에 대한 학생의 인식을 연구하며, AI가 포트폴리오 *과정*(피드백, 초안 작성, 성찰)을 지원하고 학생이 [[ai-feedback-quality|AI 피드백]]을 비판적으로 평가하는 가운데 관여를 높일 수 있음을 보입니다.
 - **[[language-learning|언어 학습]]을 위한 ChatGPT + e-포트폴리오.** [[sutama-chatgpt-eportfolio-speaking-2026|Laksana et al. (2026)]]는 EFL 말하기를 위해 ChatGPT를 e-포트폴리오 평가(CEA 모델)와 결합합니다. MANOVA에서 말하기 수행의 유의미한 향상(F(1)=48.554, p<.001)과 [[feedback-literacy|피드백 리터러시]]의 향상(F(1)=16.135, p<.001)이 나타났으며, e-포트폴리오가 말하기 능력과 피드백을 효과적으로 사용하는 [[metacognition|메타인지]] 능력을 함께 뒷받침했습니다.
 - **AI 시대의 평가 전략으로서의 포트폴리오.** [[responsible-assessment-ai-era-stanford-2026|Responsible assessment (2026)]]는 일회성 시험에서 **포트폴리오를 활용한 지속적 내재 평가**와 역량 기반 접근으로의 전환을 주장합니다. [[pbl-structural-conditions-ai-2026|Rowe (2026)]]는 결과물을 대리물로 삼는 관행이 무너진 상황에서 대규모 평가라는 미해결 문제에 대한 부분적 답으로 포트폴리오(구두와 관찰된 실행과 함께)를 지목합니다.
 - **평가 가능한 학습 흔적으로서의 포트폴리오.** [[learn-framework-responsible-genai-pbl-2026|Uden & Hwang (2026)]]는 **개인 학습 포트폴리오**를 LEARN 틀의 메커니즘으로 사용합니다. 평가 가능한 학습 흔적(포트폴리오, AI 사용 공개)으로서 AI 의존을 투명하고 감사 가능하게 만듭니다.
-- **하이브리드 학습자를 위한 공생 포트폴리오.** [[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]]는 포스트휴먼/하이브리드 학습자를 위한 **공생 포트폴리오(Symbiotic Portfolio)**를 제안하며, 다섯 기준의 루브릭(생성적 대화, 인식론적 감사, 비판적 성찰 등)으로 평가합니다. 인간+AI 협업 작업을 평가하는 명시적 모델입니다.
+- **하이브리드 학습자를 위한 공생 포트폴리오.** [[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]]는 포스트휴먼/하이브리드 학습자를 위한 **공생 포트폴리오(Symbiotic Portfolio)**를 제안하며, 다섯 기준의 [[rubrics|루브릭]](생성적 대화, 인식론적 감사, 비판적 성찰 등)으로 평가합니다. 인간+AI 협업 작업을 평가하는 명시적 모델입니다.
 
 ## e-포트폴리오가 AI 통합에 중요한 이유
 
@@ -60,7 +64,7 @@ e-포트폴리오는 단일 최종 결과물보다 **과정, 성찰, 입증된 �
 - 포트폴리오를 최소 하나의 도움 없는 수행 측정과 짝지으십시오. 그래야 과정 증거와 역량 증거가 모두 기록에 남습니다.
 - AI를 포트폴리오 작업 흐름 *안에서* 초안 피드백에 사용하십시오. 바깥에서 쓰지 마십시오. 인용한 연구가 시험한 구성이 바로 그것입니다.
 
-**개발자에게**
+**"유의미한 다변량 결과는 포트폴리오가 실제 작용 성분이었음을 입증한다."** 그것은 묶음이 성과를 움직였다는 것을 입증할 뿐입니다. 그 연구는 AI 도구, 포트폴리오 구조, 말하기 과제를 결합했으며, 그런 형태의 설계는 어느 구성 요소가 향상을 낳았는지 분리할 수 없습니다. 방어 가능한 주장은 결합에 관한 것이며, [[learning-gains|학습 성과]]에 대한 주의가 여기에도 적용됩니다. 보고된 향상은 재사용되기 전에 특정 구성 요소로 추적되어야 합니다.
 
 - 다듬어진 최종 화면이 아니라 수정 이력과 버전 관리를 위해 설계하십시오. [[pedagogy|교수법]]은 차이에 살아 있습니다.
 - 성찰 프롬프트를 평가 가능할 만큼 구조화하십시오. 구조화되지 않은 성찰은 AI 생성 텍스트가 가장 쉽게 통과하는 지점입니다.

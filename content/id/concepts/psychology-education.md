@@ -12,12 +12,16 @@ audience: [instructors, curriculum designers, faculty developers]
 connected_concepts: [social-sciences-education, humanities-education, ai-literacy, assessment-validity, feedback, self-efficacy, student-ai-interaction]
 connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses]
 connected_resources: [integrating-generative-ai-in-psychology-courses]
-updated: "2026-11-24T14:04:29-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_of: "concepts/psychology-education"
-source_updated: "2026-11-24T18:20:00-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-24"
@@ -56,7 +60,7 @@ Pembangkitan penilaian adalah alur kedua. [[baudin-ai-generated-mcq-psychology-e
 
 Statistika adalah yang ketiga, dan intervensi dengan bukti terkuat. [[ai-tutor-statistical-programming-adoption-2026|Préau dan kolega]] menerapkan "R-Tutor" yang dibangun khusus di dalam mata kuliah pemrograman R sepanjang semester untuk sarjana psikologi di Tübingen, dalam [[longitudinal-research|rancangan longitudinal]] dengan preregistrasi, dengan tutor diminta untuk memandu, bukan menjawab.
 
-Satu jilid hasil suntingan menanggapi pertanyaan yang sama mata kuliah demi mata kuliah, bukan studi demi studi. [[integrating-generative-ai-in-psychology-courses|Mengintegrasikan GenAI dalam Mata Kuliah Psikologi]] mengumpulkan dua puluh satu laporan dari Society for the Teaching of Psychology, disusun menurut mata kuliah yang akan diajarkan seorang instruktur: dasar dan lintas bidang, klinis dan konseling, serta metode penelitian dengan statistik. Bab-babnya adalah laporan praktisi, bukan studi, dan buktinya tidak merata. Namun, bab-bab itu menyediakan apa yang tidak bisa diberikan literatur eksperimental di sini, yaitu rancangan yang berjalan di kelas-kelas tertentu. Tiga komitmen berulang di dalamnya: mengatur akses bertahap agar mahasiswa punya bahan untuk menilai alat itu, mewajibkan verifikasi dan membuatnya terlihat, serta menjadikan pertimbangan instruktur tentang kapan alat tidak dipakai sebagai hasil yang dituju.
+Satu jilid hasil suntingan menanggapi pertanyaan yang sama mata kuliah demi mata kuliah, bukan studi demi studi. [[integrating-generative-ai-in-psychology-courses|Mengintegrasikan GenAI dalam Mata Kuliah Psikologi]] mengumpulkan dua puluh satu laporan dari Society for the Teaching of Psychology, disusun menurut mata kuliah yang akan diajarkan seorang instruktur: dasar dan lintas bidang, klinis dan konseling, serta [[research-methods-aied|metode penelitian]] dengan statistik. Bab-babnya adalah laporan praktisi, bukan studi, dan buktinya tidak merata. Namun, bab-bab itu menyediakan apa yang tidak bisa diberikan literatur eksperimental di sini, yaitu rancangan yang berjalan di kelas-kelas tertentu. Tiga komitmen berulang di dalamnya: mengatur akses bertahap agar mahasiswa punya bahan untuk menilai alat itu, mewajibkan verifikasi dan membuatnya terlihat, serta menjadikan pertimbangan instruktur tentang kapan alat tidak dipakai sebagai hasil yang dituju.
 
 ## Pelatihan klinis dan konseling
 
@@ -83,6 +87,8 @@ Semua studi itu tentang siswa yang kebetulan adalah mahasiswa psikologi. Itulah 
 Penelitian AI dalam pendidikan berjalan di atas seperangkat kecil teori psikologi yang dibangun jauh sebelumnya. Menamainya penting, karena masing-masing memprediksi sesuatu yang berbeda tentang apakah sebuah alat membantu.
 
 [[cognitive-offloading|Offloading kognitif]] mengatakan bahwa alat yang menghilangkan usaha akan menghilangkan pembelajarannya bersamanya. [[productive-failure|Kegagalan produktif]] mengatakan bahwa perjuangan sebelum jawaban itulah tempat instruksi terjadi. [[scaffolding|Perancah]] mengatakan bahwa bantuan harus dijadwalkan dan ditarik kembali, bukan sekadar diberikan. Sebuah studi dapat mengutip ketiganya dan tetap merancang alat yang tidak memenuhi satupun, sebab itu teori termasuk ke bagian metode, bukan pendahuluan.
+
+Tiga teori lain menghadirkan pribadi dan kelompok ke dalam gambaran. [[mindset|Pola pikir]] menanyakan apakah kemampuan diperlakukan sebagai tetap, [[belonging|rasa memiliki]] menanyakan apakah siswa dihitung sebagai anggota, dan [[theory-of-planned-behavior|teori perilaku terencana]] menanyakan apakah niat yang dinyatakan menjadi tindakan. Masing-masing menjelaskan kegagalan yang berbeda, yakni siswa yang menyerah, siswa yang menarik diri, dan siswa yang mengatakan hal yang benar tetapi bertindak sebaliknya, dan tidak satu pun merupakan sifat alat itu.
 
 Bingkai yang paling sering berulang di sini adalah yang berpusat pada kognisi individu: [[self-regulated-learning|regulasi diri]] dan [[metacognition|metakognisi]], efikasi diri, [[self-determination-theory|teori determinasi diri]] untuk motivasi, dan [[feedback|umpan balik]] lewat varian [[feedback-literacy|literasinya]]. Studi-studi di bagian sebelumnya khas bagi pola itu: masing-masing mengambil satu konstruk dari keluarga ini, mengukurnya sebagai mekanisme, dan melaporkan ke arah mana jalurnya berjalan. Akkurt adalah pengecualian, dan yang lebih menarik: rancangan [[situated-learning|tersituasi]] tempat seorang peserta melatih sebuah praktik, bukan memperoleh sebuah proposisi.
 

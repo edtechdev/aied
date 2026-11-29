@@ -1,7 +1,7 @@
 ---
 title: תיאוריות למידה
 created: "2026-10-12T19:40:00-04:00"
-updated: "2026-11-23T13:30:00-05:00"
+updated: "2026-11-29T13:06:16-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [behaviorism, learning-theories, metacognition, self-regulated-learning]
@@ -10,10 +10,14 @@ level: [higher ed]
 confidence: high
 connected_faqs: [research-gaps-aied]
 translation_of: concepts/learning-theories
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-24T01:20:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -58,6 +62,8 @@ connected_articles: [yan-agentivism-learning-theory-ai-2026, deceptive-overgener
 - **הקשר ופעילות למידה.** [[experiential-learning|למידה חווייתית]], [[active-learning|למידה פעילה]], [[project-based-learning|למידה מבוססת פרויקטים]], [[collaborative-learning|למידה שיתופית]], [[transfer-of-learning|העברת למידה]], [[desirable-difficulties|קשיים רצויים]], ו[[embodied-learning|למידה מגולמת]] מתארים את סוגי הפעילות וההקשר המייצרים למידה עמידה.
 
 סקירה שיטתית מ-2026 של 163 מחקרי GenAI ממפה את הספרות על חמש מסורות תיאורטיות ומוצאת שעיצובים קונסטרוקטיביסטיים וקונקטיביסטיים שלטים, בעוד עיצובי חיזוק ביהביוריסטיים מוגבלים בעיקר לפלטפורמות אדפטיביות ברמה יסודית ([[saranya-pedagogical-practices-genai-learning-theories-2026|Saranya & Saravanan, 2026]]). המבקרים של הסקירה הסיקו את התיאוריה של כל מחקר מהפרקטיקה המתוארת, מכיוון שמחקרים ראשוניים נדירות מכונים תיאוריה מפורשת — וזה בעצמו ממצא על אופן שבו השדה מדווח תיאוריה.
+
+פער התיאוריה מתרחב כשסוכנים פועלים בלי שנשאלו. [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al. (2026)]] קידדו 170 מאמרים על בינה מלאכותית סוכנית בחינוך ומצאו ש‑153 (90.0%) אינם עוסקים בתיאוריית למידה כלשהי, 6 (3.5%) נוקבים באחת, ו‑164 (96.5%) אינם מראים אינטגרציה מעבר לאזכור שטחי. מסגרות ליבה כמעט נעדרות: [[cognitive-offloading|עומס קוגניטיבי]] מופיע במאמר אחד, בעוד שתיאוריית סכמה ו[[sociocultural-learning|תיאוריה סוציו-תרבותית]] אינן מופיעות באף אחד, אף שכל השלוש נוגעות ישירות לאופן שבו סוכן צריך לקצב, לבנות ולתווך הוראה. הסקירה מציעה ציפיית פיגום, עומס אוטונומיה ואוטונומיה מבוזרת כמושגים להרחבת מסגרות קיימות לסוכנים שיוזמים.
 
 ## תיאוריות למידה והישגי למידה
 

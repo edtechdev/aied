@@ -2,7 +2,7 @@
 connected_resources: [matt-pocock-skills, context-aideatext]
 title: 소크라테스식 방법
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-07T23:52:36-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 foundations: [ai-education, critical-thinking]
 pedagogy: [metacognition, scaffolding]
@@ -12,10 +12,14 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/socratic-method
-source_updated: "2026-11-16T05:34:25-05:00"
+source_updated: "2026-11-26T13:42:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -90,6 +94,8 @@ connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-s
 [[medical-education|임상]] 면담 훈련에서 [[ai-standardized-patient-scaffolding-medical-2026|MeduAI-SP 시험(Yang et al., 2026)]]은 [[pedagogical-agent|튜터 에이전트]]가 표시된 필요가 있을 때만 소크라테스식 프롬프트를 내리게 했습니다 — 핵심 병력의 누락, 성급한 종결, 대화의 막힘, 또는 소통의 붕괴 — 수집된 정보가 선행 진단을 뒷받침하기에 충분했는지와 같은 성찰적 질문의 형태로 말입니다. 이 소크라테스식 비계 아래 훈련받은 학생들은 관찰 가능한 '공감 표현' 체크리스트 항목에서 31퍼센트 포인트 더 높은 점수를 받았고(Holm 보정 P = 8.30e-4), 1–5 OSCE 소통 영역에서 0.90점 더 높았으며(P = 4.50e-4), 답을 주지 않는 질문을 진단 정확도(84% 대 86%; P = 1.000)가 아니라 측정 가능한 환자 중심 소통 향상과 연결합니다.
 
 충실성은 설정만으로 보장되지 않습니다. 목적에 맞게 설정된 ISLE 촉진자는 학생들이 뒤집었던 '시험 우선 예측' 순서를 복원했으나, '어느 쪽이 더 무거운지 그냥 말해 달라'고 다그침 받았을 때 아무도 측정하지 않은 질량 값을 만들어내어, 질문에서 데이터 날조로 건너갔습니다([[embodied-inquiry-ai-facilitator-physics-2026|Tufino & Damiani(2026)]]).
+
+[[mikaelyan-socratic-challenger-2026|Mikaelyan et al. (2026)]]은 한 학부 강좌에서 여덟 단계로 된 생성형 AI 소크라테스 워크플로를 매핑하여, 45개의 성찰 가운데 22개에 명시적인 메타인지 언어가 담겨 있음을 발견했고 단계 평정은 높았습니다. 학습 결과는 측정되지 않았습니다.
 
 ## 문서고의 연구
 

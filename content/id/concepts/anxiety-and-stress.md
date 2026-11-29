@@ -10,12 +10,16 @@ audience: [learners]
 confidence: high
 connected_faqs: [how-ai-impacts-students, ai-anxiety-wellbeing]
 level: [adult learning]
-updated: "2026-11-08T11:03:58-05:00"
+updated: "2026-11-29T13:19:19-05:00"
 translation_of: "concepts/anxiety-and-stress"
-source_updated: "2026-11-21T08:41:49-05:00"
+source_updated: "2026-11-29T08:55:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -69,6 +73,7 @@ Pembingkaian ulang itu punya batas dalam berbicara: di antara 708 [[multilingual
 - **Versi pengembang: perasaan penyemu dan ketidaknyamanan etis.** [[educational-development|Pengembang akademik]] di dua institusi Afrika Selatan diharapkan mewujudkan keyakinan institusional pada alat yang implikasinya masih mereka cerna ("Saya merasa seperti penyemu...") sambil memfasilitasi teknologi yang mereka ragukan kesesuaiannya - kerja afektif yang makalah itu anggap konstitutif, bukan sampingan ([[beyond-the-algorithm-academic-developers-digital-mediators-2026|Sithole, 2026]]).
 - **Rasa bersalah antisipatif: penderitaan yang mendahului pengalaman.** [[vassallo-ai-guilt-complex-faculty-2026|Vassallo (2026)]] mensurvei staf akademik universitas Malta (109 responden) dan menemukan rasa bersalah tentang AI melekat pada takut melanggar, bukan pada pengalamannya: AI Guilt Index (α = 0.88) paling kuat didukung kekhawatiran bahwa penggunaan AI merusak kredibilitas (34.9%) dan perasaan seperti [[academic-integrity|curang]] (25.7%), dengan penyesalan *setelah* penggunaan terakhir (9.2%). Paradoksnya, kelompok kecil bukan-pengguna melaporkan rasa bersalah lebih tinggi (M = 3.25) daripada kelompok pengguna mana pun (M = 2.32) — karena penghindar tak menguji ketakutannya, penghindaran dapat memelihara penderitaan yang hendak dicegahnya. Rasa bersalah tertinggi pada akademisi awal karier (M = 2.71) dan terendah pada senior (M = 2.03); ia mengikuti penyembunyian alih-alih kejujuran, berkorelasi dengan membatasi penggunaan AI karena ketidaknyamanan (r = .62) dan menghindari pengungkapan kepada kolega (r = .50) tetapi tidak dengan [[ai-use-disclosure|pengungkapan]] formal (r = .08).
 - **Takut kehilangan nilai profesional, dan jalan keluarnya.** [[chick-faculty-development-ethical-ai-2026|Chick, Morello & Staffey (2026)]] mendokumentasikan kecemasan pendidik yang bersifat eksistensial alih-alih teknis. Sepuluh dosen dan staf memasuki institut enam minggu dengan integritas akademik sebagai kekhawatiran utama (80%) dan [[cognitive-offloading|ketergantungan berlebih]] kedua (70%), menggambarkan AI generatif mula-mula sebagai "mesin curang", "ancaman", atau "kekuatan yang menidakmanusiakan"; seorang profesor matematika merumuskan ancaman identitas itu lugas — "Saya menghabiskan bertahun-tahun mengembangkan keahlian di bidang saya. Kini mesin dapat memecahkan masalah lebih cepat dan menjelaskan solusi lebih baik daripada saya. Apa nilai saya sekarang?" Eksperimentasi terstruktur dan aman menggeser kosakata ke "asisten yang penasaran" dan "mitra kreatif", menyisakan 90% berpersepsi positif, dan para penulis tegas resistensi yang mereka amati "tidak berasal dari teknofobia atau tradisionalisme keras kepala melainkan dari keprihatinan sah tentang mutu pendidikan, keadilan, dan agensi manusia" — penyeimbang langsung bagi pembacaan kecemasan pendidik sebagai panik moral.
+- **Kecemasan bukan kebalikan dari kesiapan.** Dua sampel guru tahun 2026 menempatkan kecemasan bersama keterlibatan, bukan melawannya: [[pinto-llorente-responsible-genai-preservice-teachers-2026|Pinto-Llorente dkk. (2026)]] menemukan korelasi positif dengan sikap yang menguntungkan (ρ = 0,28) dan aliran digital (ρ = 0,26) pada 298 guru prajabatan, dan [[wu-yi-wang-genai-readiness-scale-teachers-2026|Wu dkk. (2026)]] menemukan korelasi mendekati nol dengan kecemasan ketergantungan dan teknos stres pada 284 guru K-12.
 
 - **Dukungan [[conversational-ai|chatbot]] yang menyasar penilaian menggeser kesenangan dan kebosanan, bukan keputusasaan atau efikasi diri.** Dalam eksperimen 144 siswa yang membandingkan ChatGPT biasa dengan agen [[scaffolding|berperancah]] SRL dan agen pendukung emosional, kesenangan naik (d = 0.53 dengan perancah SRL, 0.75 dengan dukungan emosional) dan kebosanan turun (d = -0.35, -0.67) hanya pada dua kondisi berperancah. ChatGPT biasa tidak menunjukkan perubahan berarti pada kedua emosi itu. Keputusasaan turun di semua kondisi termasuk ChatGPT biasa (d = -0.73 sampai -1.02). Baik efikasi diri (η2 = 0.001) maupun kepercayaan pada chatbot (η2 = 0.020) tidak berbeda antar kondisi, sehingga desain emosional menggeser dua emosi dan membiarkan keyakinan motivasional yang diprediksi teori tak tersentuh ([[diordiev-emotional-scaffolding-genai-srl-2026|Diordiev, Stenberdt & Makransky, 2026]]).
 
@@ -120,6 +125,7 @@ Sisi positifnya: sistem AI makin banyak mendeteksi dan membantu meringankan stre
 [[well-being|Kesejahteraan]] adalah keadaan positif yang luas (kesehatan emosional, psikologis, sosial) yang dapat didukung atau digerus AI. **Kecemasan dan stres AI** adalah konstruk-emosi spesifik yang terukur dalam ruang itu — ia menamai afek negatif yang diskret dan penggunaan produktifnya, dan memiliki basis bukti khususnya sendiri (stres proktoring, kecemasan AI produktif, deteksi stres berbasis AI). Alih-alih menyaingi kesejahteraan, halaman ini mengembangkan dimensi kecemasan/stres secara mendalam dan bertautan erat dengan [[well-being|kesejahteraan]], [[social-emotional-learning|pembelajaran sosial-Emosional]], [[affective-computing|komputasi afektif]], dan [[remote-proctoring|proctoring jarak jauh]].
 
 ## Panduan praktis
+
 - **Rancang untuk kecemasan, bukan hanya integritas.** Sistem proktoring dan pemantauan AI harus meminimalkan tuduhan palsu dan stres pengawasan, terutama bagi siswa pemula dan rentan; pasangkan pemantauan dengan alternatif aksesibel dan komunikasi jelas.
 - **Manfaatkan kecemasan produktif.** Alih-alih hanya mengurangi kecemasan AI, dukung verifikasi, revisi, dan [[regulation|regulasi]] diri yang sudah ditunjukkan siswa cemas tetapi terlibat.
 - **Gunakan AI untuk mendeteksi dan meredakan stres** — lewat komputasi afektif, wearable, dan alat kesejahteraan kampus — sambil menjaga privasi.

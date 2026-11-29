@@ -11,11 +11,15 @@ level: [higher ed]
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library]
 translation_of: "concepts/learning-design"
-source_updated: "2026-11-28T16:25:00-05:00"
-updated: "2026-11-29T02:20:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_note: "*Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -93,6 +97,8 @@ Egy háromkurzusos MOOC-sorozat magát a tervező munkafolyamatát teszi az okta
 A tanulástervezés az a kar, amely eldönti, hogy a MI [[learning-gains|tanulási nyereséget]] hoz-e, vagy csupán MI-vel felfújt teljesítményt. A tudásbázis bizonyítékai ebben következetesek: **ugyanaz a MI-eszköz nagy nyereséget vagy nettó kárt hoz attól függően, hogyan tervezik köré a tanulási élményt.** [[instructional-guidance-genai-learning|Hou és mtsai.]] megmutatták, hogy a tanuláselméletre alapozott ötlépéses promptolási keretrendszer szignifikánsan javította a magasabb rendű kognitív kimeneteket, míg a puszta MI-hozzáférés nem; a [[genai-mindtool-generative-learning|elmeeszköz]] és az [[airis-cognitively-activated-ai-physics-2026|AIRIS]] keretrendszerek megőrzik a tanuló kognitív munkáját, hogy tartós nyereség (és ne feladathatékonyság) származzon belőle. A [[learning-gains|tanulási nyereséget]] védő tervezési döntések - olyan állványozás, amely megköveteli a diák próbálkozását, [[formative-assessment|formatív értékelés]] segítség nélküli kimenetmérőkkel, és olyan pedagógiai struktúra, amely a tanulót tartja cselekvőként - a terület azon megállapítását tükrözik (lásd [[learning-gains]]), hogy a MI erős nyereség, amikor tanít, és kár, amikor válaszol. Fordítva, a rosszul tervezett, MI-vel integrált órák a [[cognitive-offloading|teljesítmény és tanulás közötti szakadék]] áldozataivá válnak, ahol a látszólagos siker tanulás nélkül takar.
 
 Az, hogy egy példa hol helyezkedik el a diák próbálkozásához képest, e döntések egyike: a próbálkozás előtt adott [[worked-examples|megoldott példák]] szerkezetet adnak, míg ugyanezek a példák folyamatosan elérhető megoldókulcsként kínálva épp azt a gyakorlást veszik el, amelyet elő kellett volna készíteniük.
+
+Mérhető, hogy a tervezési kart milyen gyakran használják valójában: a 2019 és 2023 közötti, 71 empirikus oktatási chatbot-tanulmányt áttekintő szisztematikus áttekintés szerint 82%-ukat anélkül vezették be, hogy tervezésüket formális oktatási vagy tanuláselméletre alapozták volna. Ez a megalapozatlan tervezést a bevezetett terület tulajdonságává teszi, nem elszigetelt termékekévé, és ez az érv amellett, hogy a pedagógiát a munkafolyamatba kódoljuk, ahelyett hogy a modell belátására hagyjuk ([[tan-learning-companion-critical-reasoning-2026|Tan, 2026]]).
 
 ## Gyakorlati útmutatás tervezőknek és fejlesztőknek
 

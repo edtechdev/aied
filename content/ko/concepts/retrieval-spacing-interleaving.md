@@ -1,7 +1,7 @@
 ---
 title: 인출, 간격, 혼합 연습
 created: "2026-09-18T12:20:00-04:00"
-updated: "2026-11-07T23:52:37-05:00"
+updated: "2026-11-29T13:43:28-05:00"
 type: concept
 pedagogy: [desirable-difficulties, metacognition, self-regulated-learning, mastery-learning, prior-knowledge, transfer-of-learning]
 foundations: [cognitive-offloading]
@@ -12,10 +12,14 @@ audience: [instructors, learners, instructional designers]
 page_kind: [synthesis]
 confidence: high
 translation_of: concepts/retrieval-spacing-interleaving
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -89,7 +93,7 @@ connected_articles: [adaptive-pretesting-retention, memdora-ai-spaced-repetition
 
 - **작은 표본과 단일 맥락.** 사전 검사 연구의 분석 표본은 한 응용 통계 과목의 학부생 89명이며, 군당 27–34명입니다. LLM 상호작용 연구는 n = 22에 단일 집단 설계로, 어떤 인과 주장도 지지하지 않습니다. 되돌려 가르치기 연구는 참가자 22명입니다. 사전 검사 연구 저자들은 일반화 가능성을 위해 영역과 과제 유형 전반의 반복이 필요하다고 밝혔습니다.
 - **짧거나 부재한 기억 유지 간격.** 상호작용 깊이 연구는 지연 측정 없이 즉시 회상만 시험했으므로, 그 무의미성(null)은 특정히 단기 기억 유지에 대한 것입니다. Memdora의 기억 유지 우위와 [[llm-interaction-depth-task-quality-recall-2026|LLM 깊이 분리]] 모두 간격 연습 문헌이 요구하는 여러 주에 걸쳐 추적되지 않습니다. 말뭉치에서 가장 긴 것은 사전 검사 연구의 7주 창입니다.
-- **[[self-report-measures|자기 보고]] 및 대리(proxy) 측정.** 사전 검사 연구의 연습 노력은 대화 로그를 두 명의 평가자가 루브릭에 따라 채점한 행동 지표이며, 저자들은 이것이 내적 [[motivation|동기]] 상태의 측정이 아님을 명시적으로 지적합니다. LLM 깊이 측정은 설명 구하기의 표면 형식을 포착하는 키워드 기반 대리 지표이며, 그 질의 측정은 아닙니다.
+- **[[self-report-measures|자기 보고]] 및 대리(proxy) 측정.** 사전 검사 연구의 연습 노력은 대화 로그를 두 명의 평가자가 [[rubrics|루브릭]]에 따라 채점한 행동 지표이며, 저자들은 이것이 내적 [[motivation|동기]] 상태의 측정이 아님을 명시적으로 지적합니다. LLM 깊이 측정은 설명 구하기의 표면 형식을 포착하는 키워드 기반 대리 지표이며, 그 질의 측정은 아닙니다.
 - **계측과 모델링의 한계.** 말뭉치의 [[knowledge-tracing|지식 추적]] 모델들은 일정 결정이 가장 필요한 바로 그 지점에서 실패하며, 저자들은 과거의 성공을 배포 현실적인 검증이 아닌 사후적 전 데이터셋 적합에 돌립니다. 이중 언어 동반자의 플래시카드 품질은 실측 진리(ground truth)에 대해 검증되지 않았으며, 자동 사실 확인 계층도 없고, 결과 연구도 전혀 수행하지 않았습니다.
 - **혼합 연습은 여기에서 사실상 직접 증거가 없습니다.** 위에서 말했듯, 말뭉치에는 묶음 대 혼합 비교가 없으며, 혼합이 여러 전략 중 하나의 선택 가능한 전략인 시뮬레이션만 있습니다.
 - **대상 집단과 내용.** 증거 기반은 [[higher-ed|고등교육]], STEM과 통계 자료, 기하학 및 다중 회귀 내용의 사실 대 기술 구분에 집중되어 있으며, [[k-12|K-12]] 환경, [[humanities-education|인문학]]과 글쓰기, 비서구권 교실로의 일반화는 이 연구들에 의해 확립되지 않았습니다.

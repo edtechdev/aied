@@ -1,7 +1,7 @@
 ---
 title: Studierendenengagement
 created: "2026-08-13T05:32:35-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T13:00:49-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [motivation, self-regulated-learning, student-engagement]
@@ -11,10 +11,14 @@ level: [higher ed]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/student-engagement
-source_updated: "2026-11-16T05:34:40-05:00"
+source_updated: "2026-11-28T03:30:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -84,6 +88,8 @@ Wenn das Posten benotet wird, kann eine Beitragszahl Engagement nicht von Compli
 - **Fairnessrestriktionen brauchen zurückgehaltene Subjekte, um zu halten.** Der geschlechtszielende Regularisierer eines multimodalen Aufmerksamkeitsschätzers senkte die Validierungs-MAE-Lücke von 0.02 auf 0.005, erhöhte aber sowohl die Lücke als auch den Worst-Group-Fehler auf zurückgehaltenen Subjekten, sodass subgruppenbewusste, wiederholte Subjektvalidierung in jede Engagement-Erfassungs-Beanspruchung gehört ([[student-attention-estimation-fairness-2026|Fragkiadakis et al. (2026)]]).
 
 - **Engagement als Lernendenmodellierungssignal:** [[engagement-intensity-learner-modeling|Engagementintensität als Lernendenmodellierungssignal]] nutzt Engagementstärke, um adaptive KI-Systeme zu informieren, und positioniert Engagementmetriken als Inputs für [[student-modeling|Studierendenmodellierung]] und [[adaptive-learning|adaptives Lernen]] statt bloß als Evaluationsergebnisse.
+
+**Completion kann das Engagementsmaß sein – wenn die Aufgabe zur Zeit passt.** In einer vorregistrierten flämischen [[rct|Studie]] mit 2.440 Sekundarschülerinnen und -schülern wurde Dropout als Ergebnis statt als Störfaktor behandelt: Das Modul passte in drei beaufsichtigte 50-Minuten-Einheiten, sodass eine lernende Person, die abbrach, sich gegen Engagement entschieden hatte. Die Zuweisung zu einem curriculumsangepassten Chatbot hob die Completion um 13,2 Prozentpunkte gegenüber einer Kontrollbasis von 23,8 % an, während ein generischer Chatbot keine signifikante Veränderung erzeugte. Die beiden Werkzeuge selektierten zudem unterschiedliche Personen, die abschlossen. Der generische Arm hielt Studierende mit höherer Vorleistung (0,079 SD, p < .001) und höherem Selbstvertrauen zur Baseline (p = .007), während der angepasste Arm die Fähigkeitsselektion weitgehend neutralisierte (ein Unterschied von 0,032 SD, p = .082) ([[polanco-dewitte-curriculum-tailoring-premium-2025|Polanco-Jiménez & De Witte, 2025]]). Differentielle Attrition ist daher sowohl ein berichtbares Engagementergebnis als auch eine Bedrohung für jede Lernschätzung, die allein auf den Personen berechnet wird, die abgeschlossen haben.
 
 ## Engagement vs. Lernen
 

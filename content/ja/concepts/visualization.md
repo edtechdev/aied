@@ -5,13 +5,17 @@ type: concept
 technology: [ai-technologies, learning-analytics, multimodal, visualization]
 confidence: medium
 created: '2026-10-11T03:00:13-04:00'
-updated: "2026-11-19T06:40:00-05:00"
-source_updated: "2026-11-16T05:34:55-05:00"
+updated: "2026-11-29T13:37:50-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_of: concepts/visualization
 translation_note: 英語ページの自動翻訳です。母語話者による確認はまだ行われていません。
 contributors:
 - editor
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
 - model: stepfun/step-5-preview:free
   role: translation
   date: '2026-10-11'
@@ -57,7 +61,7 @@ connected_articles: [interactive-learning-dashboards-engagement, mllm-scientific
 
 ## 実践におけるスライド、コミック、多ビューツール
 
-実践的なシステムはこれらの原則を規模をもって適用します。AISSAは、LLMベースの[[rubrics|ルーブリック採点]]と学習分析ダッシュボードを組み合わせて、学生のプレゼンテーションスライドに対する自動化された反復フィードバックを提供します。各1〜3分で90件のプレゼンテーションを、評価あたり数セントのコストで処理し、高い知覚された[[usability-research|ユーザビリティ]]を実現——一方、学生はフィードバックを選択的に適用し、自分のビジュアルデザインと衝突する推奨を無視することもありました。[[cs-education|プログラミング教育]]では、Flowcodeがコード構造のフローチャートと学習志向のチャットを組み合わせて、初心者のクリエイティブコーダーが見つけた例を理解し拡張するのを助け、可視化と[[desirable-difficulties|生産的な摩擦]]がAI利用を迂回ではなく学習へと向けます。しかし視覚的な[[scaffolding|足場]]が普遍的に有効なわけではありません。[[code-anchor-multi-view-visualization|コードアンカー研究]]では、視覚的足場にもかかわらず学生が注視時間の約47%をコードに費やしていたことがわかり、主体性、表現的な適合性、比喩的な見方の知覚された正当性に駆動されていました。これらの[[student-experience|学習者体験]]の知見は、可視化のデザインが認知的アフォーダンスだけでなく、[[affective-computing|感情的]]で社会的な要素にも配慮しなければならないと戒めています。
+実践的なシステムはこれらの原則を規模をもって適用します。AISSAは、LLMベースの[[rubrics|ルーブリック採点]]と学習分析ダッシュボードを組み合わせて、学生のプレゼンテーションスライドに対する自動化された反復フィードバックを提供します。各1〜3分で90件のプレゼンテーションを、評価あたり数セントのコストで処理し、高い知覚された[[usability-research|ユーザビリティ]]を実現——一方、学生はフィードバックを選択的に適用し、自分のビジュアルデザインと衝突する推奨を無視することもありました。[[cs-education|プログラミング教育]]では、Flowcodeがコード構造のフローチャートと学習志向のチャットを組み合わせて、初心者のクリエイティブコーダーが見つけた例を理解し拡張するのを助け、可視化と[[desirable-difficulties|生産的な摩擦]]がAI利用を迂回ではなく学習へと向けます。しかし視覚的な[[scaffolding|足場]]が普遍的に有効なわけではありません。[[code-anchor-multi-view-visualization|Sibiaら（2026）]]は、視覚的足場にもかかわらず学生が注視時間の約47%をコードに費やしていたことがわかり、主体性、表現的な適合性、比喩的な見方の知覚された正当性に駆動されていました。これらの[[student-experience|学習者体験]]の知見は、可視化のデザインが認知的アフォーダンスだけでなく、[[affective-computing|感情的]]で社会的な要素にも配慮しなければならないと戒めています。
 
 ## 含意
 

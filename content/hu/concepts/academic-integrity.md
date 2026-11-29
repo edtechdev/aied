@@ -10,11 +10,15 @@ confidence: high
 institutions: [educational-policy-ai, regulation]
 connected_resources: [code-viva, fpds-apps-and-resources, institutional-ai-readiness-pack, process-feedback, student-guide-to-ai, ai-infused-assignment-playbook, designing-university-assessment-ai-2027]
 translation_of: "concepts/academic-integrity"
-source_updated: "2026-11-24T18:30:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
+updated: "2026-11-29T13:17:40-05:00"
 translation_note: "*Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -152,6 +156,8 @@ Egy harmadik út a detektálás és az újratervezés között helyezkedik el. [
 Ha a diákok kezébe adjuk a tollat, szigorúbb határ születik, mintha rákényszerítenénk egyet. [[rodak-hire-ai-future-focused-literacy-2026|Rodak (2026)]] 72 hallgatójával egy kötelező alapképzéses üzleti íráskurzus három szekciójában közösen íratta meg a kurzus AI-szabályzatát, majd egy megnevezett asszisztensre vonatkozó feladatmeghatározást. Minden lista kizárta a be nem vallott másolás-beillesztést, azt hogy az asszisztens készítse el a feladatokat, és az AI által kitalált forrásokat, miközben 81% gyakorlókérdésekre és korrektúrára vette igénybe az asszisztenst. A határvonalak szerzőségként, nem megfelelésként olvashatók, és a „használhatok-e AI-t” kérdését „benne van-e ez a munkakörben” kérdéssé alakítják.
 
 Az integritási keretezésnek viselkedési hozama is van: [[habit-over-intention-genai-help-seeking-engineering-2026|Pao és mtsai., 2026]] azt találták, hogy az akadémiai integritásról alkotott aggodalom volt az egyetlen konstruktum, amely csökkentette a philippine-i mérnökhallgatók emberi segítségkérés generatív MI-vel való kiszorítását, tehát a nevelő integritási keret megőrzi azt az emberi támogatást, amelyet a tiltás érintetlenül hagy.
+
+A váltás oktatói időbe kerül: egy alapképzéses ICT-kurzus újraépítése rövid heti online kvízek, vázlatbeadások és egy 11. heti szóbeli előadás köré jelentős növekedést hozott az oktatói munkaterhelésben. A szerzők ezt a növekedést szándékosnak tekintik, nem mellékesnek; az általa enyhített nyomást MI-fáradtságnak nevezik, és a fáradtságot inkább a nagy tétű, kimenetorientált értékelési tervezés tünetének olvassák, mint az eszközök tünetének ([[galea-ai-fatigue-compassionate-practice-2026|Galea, 2026]]).
 
 ## Kapcsolódások
 
