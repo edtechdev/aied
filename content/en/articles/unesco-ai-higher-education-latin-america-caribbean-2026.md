@@ -3,7 +3,7 @@ title: "AI implementation in higher education in Latin America and the Caribbean
 created: "2026-11-29T07:30:00-05:00"
 updated: "2026-11-29T07:30:00-05:00"
 type: article
-published: 2026
+published: "2026"
 venue: "UNESCO IESALC Working Papers (Working Paper 16)"
 sources: ['raw/papers/unesco-ai-higher-education-latin-america-caribbean-2026.md']
 source_depth: full text
