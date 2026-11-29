@@ -1,7 +1,7 @@
 ---
 title: "GradeBench"
 created: "2026-11-18T03:23:03-05:00"
-updated: "2026-11-18T03:23:03-05:00"
+updated: "2026-11-29T16:25:00-05:00"
 type: resource
 summary: "一个公开排行榜，检验前沿模型能否按教师实际勾选的评分项，为真实的大学 STEM 手写答案评分。"
 url: https://gradebench.com/
@@ -27,7 +27,7 @@ connected_concepts: [automated-assessment, assessment-validity, benchmark]
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-GradeBench 就[[automated-assessment|自动化评分]]提出一个狭窄而有用的问题：给定学生的手写答案、教师的评分量规、一份参考答案，以及教师实际勾选的那些评分项，前沿模型会不会选出同样的项？金标签是考试与小测中真实的教师与助教评分项选择，而不是重新评分后的模型输出。
+GradeBench 就[[automated-assessment|自动化评分]]提出一个狭窄而有用的问题：给定学生的手写答案、教师的[[rubrics|评分量规]]、一份参考答案，以及教师实际勾选的那些评分项，前沿模型会不会选出同样的项？金标签是考试与小测中真实的教师与助教评分项选择，而不是重新评分后的模型输出。
 
 ## 你可以用它做什么
 

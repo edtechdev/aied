@@ -1,7 +1,7 @@
 ---
 title: "idstack"
 created: "2026-09-24T05:08:48-04:00"
-updated: "2026-10-09T19:11:12-04:00"
+updated: "2026-11-29T16:25:00-05:00"
 type: resource
 summary: "一套开源的十一个 Claude Code 技能，依据教学设计证据库对课程进行审计，并为每条建议标注证据等级。"
 url: https://idstack.org/
@@ -34,7 +34,7 @@ connected_concepts: [learning-design, design-thinking, online-teaching-and-learn
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-**idstack** 是一套面向循证 [[learning-design|教学设计]]的开源技能合集，共十一个技能，以 Claude Code 插件形式分发，并附带一个配套的 Chrome 侧边栏扩展。这些技能并不代你起草课程，而是对课程进行审计：它们对照修订后的布卢姆分类学对学习目标进行分类，检查目标、活动与评价之间的建构性对齐，标记认知负荷问题，并对照 WCAG 2.1 AA 与通用学习设计（Universal Design for Learning）审查无障碍性。每条建议都带有一个证据等级，从 T1（元分析与随机对照试验）到 T5（专家意见）依次排列。项目声明其引文涵盖十一个研究领域的 108 项同行评议研究；该数字是项目自身的说法，其参考文献以 Markdown 形式公开，审阅者可自行核查。
+**idstack** 是一套面向循证 [[learning-design|教学设计]]的开源技能合集，共十一个技能，以 Claude Code 插件形式分发，并附带一个配套的 Chrome 侧边栏扩展。这些技能并不代你起草课程，而是对课程进行审计：它们对照修订后的[[bloom-taxonomy|布卢姆分类学]]对学习目标进行分类，检查目标、活动与评价之间的建构性对齐，标记认知负荷问题，并对照 WCAG 2.1 AA 与通用学习设计（Universal Design for Learning）审查无障碍性。每条建议都带有一个证据等级，从 T1（元分析与随机对照试验）到 T5（专家意见）依次排列。项目声明其引文涵盖十一个研究领域的 108 项同行评议研究；该数字是项目自身的说法，其参考文献以 Markdown 形式公开，审阅者可自行核查。
 
 课程可通过 Canvas API 连接、IMS Common Cartridge 文件、SCORM 包、创作工具导出的 PDF，或粘贴的文档进入系统。一个共享的项目清单会在多次会话之间记住课程，流水线技能则串联各设计阶段并跳过已完成的工作。评审会对照 Quality Matters 的八项标准与探究社区（Community of Inquiry）框架出具报告，区分教学存在感、社会存在感与认知存在感，然后按严重程度对建议排序。
 

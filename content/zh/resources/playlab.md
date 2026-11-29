@@ -1,7 +1,7 @@
 ---
 title: "Playlab"
 created: "2026-09-22T12:00:00-04:00"
-updated: "2026-11-03T13:20:00-05:00"
+updated: "2026-11-29T16:25:00-05:00"
 type: resource
 summary: "一个非营利的创作平台：教育者在这里构建、分享和评估自己的 AI 应用，应用扎根于自己的课程、运行在自己选择的模型上，并内置了教师可见性。"
 url: https://www.playlab.ai/
@@ -35,7 +35,7 @@ connected_concepts: [ai-literacy, learning-design, generative-ai, rag, human-in-
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-**Playlab** 是一个创作平台，教育者可以在这里构建自己的人工智能应用，而不必从别人做好的模板中挑选。应用以你自己的课程、评分量规和参考资料为依据（[[rag|基于检索增强生成]]），而不是依赖模型的通用知识；它运行在你选定的模型上（Anthropic、OpenAI、Google、Meta），构建过程中成本可见，并且可以利用预映射的 [[knowledge-graph|知识图谱]]（Illustrative Mathematics、OpenSciEd、各州标准与 OER Commons）。
+**Playlab** 是一个创作平台，教育者可以在这里构建自己的人工智能应用，而不必从别人做好的模板中挑选。应用以你自己的课程、[[rubrics|评分量规]]和参考资料为依据（[[rag|基于检索增强生成]]），而不是依赖模型的通用知识；它运行在你选定的模型上（Anthropic、OpenAI、Google、Meta），构建过程中成本可见，并且可以利用预映射的 [[knowledge-graph|知识图谱]]（Illustrative Mathematics、OpenSciEd、各州标准与 OER Commons）。
 
 ## 你可以用它做什么
 构建与改编：可以从零开始，也可以改编社区画廊中的一个（已有数百个应用，其中包含学生自己构建的）。可以针对每个应用调整其行为：图像与语音输入、记忆与个人档案，或者“避免直接给出答案”，这一设置会引导学生自己找到答案，而不是把答案直接交出去。此外还提供：支持导出 Docx 和 Drive 的文档编辑器、Python 执行环境、数学输入和图像处理。教师可以[[human-in-the-loop-ai|查看任何学生的对话]]，自动标记可以暂停某段对话并通知教师。学生名册可通过 Clever、ClassLink 或 Google 单点登录接入。
