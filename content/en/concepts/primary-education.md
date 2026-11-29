@@ -1,7 +1,7 @@
 ---
 title: Primary Education
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-11-22T14:15:40-05:00"
+updated: "2026-11-29T08:30:00-05:00"
 type: concept
 pedagogy: [scaffolding, game-based-learning, self-regulated-learning, social-emotional-learning]
 technology: [adaptive-learning, intelligent-tutoring, conversational-ai, generative-ai]
@@ -110,6 +110,7 @@ A systematic map of elementary science research arrives at the same problem from
 - **Decide where the data lives before choosing the model.** A school-hosted small [[llm|language model]] of 1B to 13B parameters, reachable only on the school network with outbound traffic prohibited, trades reasoning depth for architectural privacy. The test is whether leaders can explain and control what happens to children's data ([[zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026|Zulfiqar and Iqbal, 2026]]).
 
 - **Treat skills, not access, as the [[equity-in-ai-education|equity]] lever.** Among 4,497 Grade 6 students in the Netherlands, digital literacy rather than intensity of AI use mediated the link between background and [[learning-gains|achievement]] ([[ai-divide-ses-personality-primary-education-2026|Wang et al., 2026]]).
+- Eight primary teachers in South Korea with little computer science background met fortnightly for six months and moved from selecting tools to building their own quiz generators, data-collection apps, and conversation partners ([[noh-curators-creators-vibe-coding-cop-2026|Noh, 2026]]). They described one-off technology training as something they did not return to afterward, and credited small successful experiences and a standing place to bring unfinished work with the change.
 
 ## Connections
 

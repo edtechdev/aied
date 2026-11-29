@@ -2,7 +2,7 @@
 connected_resources: [lesson-md, liascript, onmicro-ai, teacher-dev]
 title: Edtech Platform
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-14T08:32:58-05:00"
+updated: "2026-11-29T08:05:00-05:00"
 connected_faqs: [designing-educational-ai-software]
 type: concept
 foundations: [ai-education]
@@ -14,6 +14,12 @@ confidence: high
 reviewed_by: [editor]
 connected_concepts: [personalized-learning, adaptive-learning, intelligent-tutoring, learning-analytics, student-modeling, knowledge-tracing, automated-assessment, formative-assessment, generative-ai, llm, open-source, ai-literacy, student-experience, teacher-role, k-12, higher-ed, equity-in-ai-education, privacy, governance, culturally-relevant-pedagogy, stem-education, educational-technology-developers]
 connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tutoring-productive-mastery-math-2026, one-click-away-khanmigo-two-year-school-experiment-2026, access-not-enough-ai-tutoring-2026, oatutor-open-source-adaptive-tutor-2023, mooc-to-maic, ai-lms-middle-school-longitudinal, taklif-ai-interest-based-personalized-assignments, edusim-llm-robotic-simulation-education-2026, teachy-mini-generative-social-robot-higher-ed-2026, hypergamification-game-engine-lms, edtech-design-time-generative-ui, lata-ferpa-compliant-local-llm-autograder, vismatic-secure-sandbox-cs-education, learnmate2-llm-adaptive-learning, privacy-aware-classroom-incident-recognition-2026, raza-farooq-aied-review-2020-2025, credentials-carry-evidence-ai-agents-2026, breideband-community-builder-cobi-2026, xai-teachers-trust-edtech-recommendations-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-29"
+    agent: hermes-agent
+
 ---
 
 > **Edtech Platform** — the digital systems, learning management systems (LMS), tutoring systems, and [[online-teaching-and-learning|online learning]] environments through which AI is delivered to learners and educators. In [[ai-education|AI in education]], the platform is the *infrastructure layer* that determines whether an AI capability reaches students, how it is deployed (open vs. proprietary, integrated vs. standalone), and who can access, adapt, and evaluate it. Research examines platforms from multiple angles: their design, their take-up and engagement constraints, their institutional governance, and their equity implications.([[access-not-enough-ai-tutoring-2026|Robinson et al., 2026]]) ([[oatutor-open-source-adaptive-tutor-2023|Pardos et al., 2023]])
@@ -63,6 +69,8 @@ A rare census of educator-reported platform choice comes from a 2026 typology bu
 - **Transparency is front-loaded.** In the same audit of 48 platform policies, data collection and third-party sharing were disclosed comparatively well while AI-specific disclosure and accountability lagged, and 16 of 48 platforms (33%) made no meaningful AI disclosure despite visible AI features ([[edtech-privacy-deferral-2026|Nair & Greenstadt, 2026]]).
 
 - **The LMS API bounds what a game-integrated platform can assess.** A hypergamification pilot that generated a playable world from Blackboard content could not render multiple-choice or open-ended questions, because student-scoped tokens returned no question content and no endpoint existed for posting runtime answers ([[hypergamification-game-engine-lms|Yusubov et al., 2026]]).
+
+A platform can govern when and where assessed work happens, not only what it grades: saval.app is classroom-only by design, and the instructor launches a session-specific quiz code during a scheduled tutorial. With copy and paste prevention and audit trails queryable after each session, the integrity question is removed by the delivery envelope rather than answered by a detector ([[durrani-gamified-pbl-unesco-assessment-2026|Durrani, 2026]]).
 
 - **Isolation and cost are platform design variables.** VISMATIC pairs rootless containers — which, unlike JupyterHub, prevent lateral movement and host compromise — with API-level process telemetry, running 19 students and 1,880 logged events on a single Raspberry Pi 5 node rated for 10 to 20 ([[vismatic-secure-sandbox-cs-education|Arroyo et al. (2026)]]).
 

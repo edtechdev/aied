@@ -1,7 +1,7 @@
 ---
 title: Rubrics
 created: "2026-11-22T11:02:33-05:00"
-updated: "2026-11-27T06:12:00-05:00"
+updated: "2026-11-29T08:05:00-05:00"
 type: concept
 foundations: [academic-integrity, critical-thinking]
 pedagogy: [metacognition, self-regulated-learning, scaffolding]
@@ -42,6 +42,8 @@ Rubrics have always done double duty. They are a measurement instrument, part of
 
 The premise a product rubric quietly assumes is that the artifact carries evidence of the person who made it. [[rubrics-genai-process-based-assessment-2026|Oviedo and Díaz (2026)]] argue that [[generative-ai|generative AI]] breaks exactly that premise: because a model can produce a fluent, well-structured result unaided, a score attached to the result no longer distinguishes the student's competence from the model's contribution. Their response is to shift the object of assessment from the product to the process, reading Biggs's 3P model so that the process phase — previously the least measured — becomes the primary thing a rubric has to capture. Three dimensions follow: human agency and critical supervision, dialogic [[scaffolding|scaffolding]] tied to [[prompt-engineering|prompt engineering]], and cognitive sovereignty grounded in [[academic-integrity|integrity]] and transparency.
 
+[[guo-sophistication-without-clarity-genai-delegation-2026|Guo and colleagues (2026)]] locate the loss in a single criterion: their students' writing gained 14.9 Flesch points of readability over two semesters with no AI involved, while length-matched zero-shot model responses to the same prompts scored 22.9 points below the student texts. A rubric cell that rewards sophisticated vocabulary therefore pays for what unedited delegation supplies free and penalizes the clarity the course was building, which makes that criterion a delegation switch rather than a quality signal.
+
 That argument has been repeated, with variations, across the research literature. [[human-ai-collaboration-design-education-rubric-2026|The Merit Report]] extends [[tpack|TPACK]] with a fourth competency, AI-Validation Knowledge, on the grounds that a process-oriented rubric is only as good as the instructor's capacity to judge probabilistic output. [[lasekan-making-learning-visible-genai-assessment-2026|Lasekan (2026)]] and [[sharma-judgment-visible-genai-assessment-2026|Sharma (2026)]] both make the visibility of judgment the design problem: a rubric has to make the reasoning trail legible, not only the final claim. The common thread is that the rubric is no longer only a scoring aid but a specification of what counts as the student's own work.
 
 ## Designing rubrics for AI-visible work
@@ -59,6 +61,8 @@ Once a rubric is machine-readable, it becomes the interface between a model and 
 Reliability figures in this literature are conditional, and the condition is the rubric. [[olvet-genai-scoring-open-ended-medical-2026|Olvet and colleagues (2026)]] ran three iterations of rubric engineering at two medical schools and reached weighted kappa up to 0.94 on three of four questions, while the one holistic item stayed at moderate agreement — a result that maps neatly onto the analytic/holistic distinction. [[pecuchova-automated-grading-open-ended-genai-2026|Pecuchova, Benko and Drlik (2025)]] benchmarked eleven models on 1,885 open-ended software-engineering responses and found almost-perfect agreement only for the strongest model, with reference-based models penalising correct-but-divergent answers. [[auto-marking-short-answer-science-2026|Morley and colleagues (2026)]] found rubric-aware, chain-of-thought and domain-augmented models performed best in short-answer auto-marking, while cautioning against unmediated high-stakes use. Across these studies the pattern is consistent: the rubric, not the model, is what calibrates, which is why [[human-in-the-loop-ai|human oversight]] keeps appearing as a design requirement rather than a temporary safeguard. [[jukiewicz-chatgpt-teacher-assessment-feedback-2026|Jukiewicz and colleagues (2026)]] reach the same conclusion from the grading side: models match human raters on closed and short-answer work, but not on complex, open-ended, subjective tasks. [[ai-generated-feedback-higher-ed|Grion and colleagues (2026)]] found that an LLM given a co-constructed rubric and an exemplar was non-inferior to expert feedback, with the rubric doing the calibrating.
 
 [[yasar-llms-iterative-pedagogical-design-2026|Iterative rubric co-refinement]] with GPT-4 raised LLM–human agreement on 80 design posters from 54.75% to 81.25%, treating the rubric as a revisable interface between pedagogical intent and machine inference rather than a fixed instrument.
+
+The rubric's own granularity sets the ceiling: across 39,500 essays and 144 rubrics, exact agreement ran at 89% on two-band rubrics, fell to 46% on five-band ones, and recovered to 83% where the model was confident ([[kainth-classification-vs-generative-ai-grading-2026|Kainth, 2026]]). Fine-grained rubrics are therefore the boundary of what a model can mark exactly, so the extra levels buy discrimination a human marker can use rather than agreement a machine can reproduce.
 
 ## Exemplars, anchor papers and norming
 

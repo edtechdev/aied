@@ -1,7 +1,7 @@
 ---
 title: "How Do We Write and Implement an Institutional AI Policy?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-11-13T00:25:09-05:00"
+updated: "2026-11-29T08:20:00-05:00"
 connected_faqs: [course-ai-policy, equity-ethics-pedagogical-safety-research, adopting-ai-options-and-issues]
 weight: 65
 type: faq
@@ -16,6 +16,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-10-28"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-29"
     agent: hermes-agent
 ---
 
@@ -100,6 +104,8 @@ Three sentences belong in the document itself: what evidence a finding may rest 
 ## Say what you will measure before you publish
 
 No study measures whether an institution's AI policy changed student behavior, staff practice or learning outcomes. What exists is descriptive. Manikonda and Outlaw find policy language weak and misaligned. Ashiq documents drift. Baroudi names the absence of longitudinal and causal evidence as a gap. Eldredge et al. caution that analyzing public documents creates a visibility bias, so missing privacy or equity language is a finding about published guidance rather than about practice.
+
+The largest descriptive baseline is regional rather than national. [[unesco-ai-higher-education-latin-america-caribbean-2026|UNESCO IESALC's survey]] of 200 higher education institutions across 19 countries in Latin America and the Caribbean found 87% reporting AI in use against 26% with a formal AI strategy, 8% with a dedicated budget and 9% with any formal evaluation mechanism, while 57% monitored nothing at all. Treat those figures as the comparison set for your own institution: adoption without an evaluation mechanism is the modal case, not the outlier.
 
 Two habits follow. Attach an evaluation plan to the policy: what you will measure, when, and who owns the finding. And when a colleague cites another institution's policy as proof that a measure works, check whether the claim is about a document or about an outcome. [[policy-deficit-ai-sel-2026|Tran, Liu and Nguyen (2026)]] reviewed 65 peer-reviewed papers on AI and [[social-emotional-learning|social-emotional learning]] and found nearly three-quarters mentioned no policy implications at all. Of the minority that did, most lacked the actor-specific detail real policymaking needs: who should act, on what, why, when and how.
 

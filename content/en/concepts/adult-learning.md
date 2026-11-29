@@ -1,7 +1,7 @@
 ---
 title: Adult Learners
 created: "2026-08-06T10:43:53-04:00"
-updated: "2026-11-14T08:32:58-05:00"
+updated: "2026-11-29T08:30:00-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [professional-training]
@@ -13,6 +13,12 @@ technology: [edtech-platform]
 reviewed_by: [editor]
 connected_concepts: [self-directed-learning, online-teaching-and-learning, higher-ed, professional-training, vocational-education, lifelong-learning, inclusive-learning, agency, self-regulated-learning, generative-ai, human-in-the-loop-ai, cognitive-offloading, scaffolding, trust, ai-literacy, equity-in-ai-education, neurodiversity, governance, formative-assessment, rct, active-learning, discipline-specific-aied]
 connected_articles: [ai-adult-learning-guidelines-dis2026, andragogy-cognitive-delegation-genai-2026, ai-lifelong-learning-policy, sovereign-hive-titl-further-education-2026, community-centered-ai-education-adults, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, institutional-governance-ai-universities, generative-ai-enhanced-learning-experiences-for-computational-thinking-a-systema, ai-assisted-se-curriculum-syllabus-analysis-2026, learner-ai-interaction-patterns-oop, dot-framework-survey-2026, kim-ai-productive-failure-adult-2026, kim-ai-andragogy-2026, packard-thinking-partner-framework-adult-learners-2026]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-29"
+    agent: hermes-agent
+
 ---
 > **Adult learning** — the theory and practice of educating adults (andragogy), and how AI tools and technologies can be designed to support adult learners' [[agency|autonomy]], prior experience, and real-world relevance. Explored across 13 articles.
 
@@ -36,6 +42,7 @@ Rooted in Knowles's andragogical model, adult learning assumes learners are self
 - **Design guidelines for AI adult-learning tools.** Drawing on longitudinal deployment data from the National AI Institute for Adult Learning and Online Education (AI-ALOE), the DIS 2026 paper [[ai-adult-learning-guidelines-dis2026|synthesizes 19 empirically grounded design guidelines]] for AI-powered adult-learning technologies. Derived from ~1,600 stakeholder statements across seven deployed systems, the guidelines span cognitive, social, and teaching presence (a [[community-of-inquiry|Community of Inquiry]] framing) and emphasize that tools should fit into busy adult lives (mobile-friendly, offline-capable), connect content to real-world problems, personalize meaningfully, provide substantive support and feedback, and be transparent about data. No single system satisfied all guidelines; the full AI-ALOE ecosystem was needed to cover them.
 
 - **Adult, distance, and lifelong learning contexts.** [[new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of|Rienties et al.]] show how the Open University designed and evaluated an embedded AI assistant (AIDA) through six [[design-based-research|design-based research]] studies; students using it spent twice as long on the course, though the study warns that technical capability must be matched by [[governance|governance]] and organizational readiness. [[ai-lifelong-learning-policy|Theodora and Tselios]] frame AI's dual role in adult and [[lifelong-learning|lifelong learning]] as both an enabler of personalized, scalable education and a source of equity and governance risk, calling for inclusive, human-centered policy. [[community-centered-ai-education-adults|A Midwestern case study]] co-designed an AI-literacy program for 54 adults in an underserved community, finding that equity-oriented adult [[ai-education|AI education]] must meet learners where they are on basic [[ai-literacy|digital literacy]] skills, build [[trust|trust]] around [[privacy|data privacy]], and connect to lived experience. [[sovereign-hive-titl-further-education-2026|Herron's "Sovereign Hive" / Tutor-in-the-Loop framework]] treats GenAI equity in Further Education as atmospheric regulation rather than mere provision of tools, placing the educator at the center of the relational and cognitive support marginalized and [[neurodiversity|neurodivergent]] adults need.
+- Crawford and Cowling argue that the consequential effect of generative AI in higher education is not cheating but social displacement, where a chatbot absorbs the question a student would have put to a classmate, tutor, librarian, or adviser ([[crawford-social-displacement-andragogy-2026|Crawford, 2026]]). Their relational andragogy answers it with five conditions, trust, compassion, mattering, psychological safety, and mutuality, plus a teaching move that has students compare their own response, an AI response, and peer feedback and justify which helped.
 
 ## Connections to related concepts
 

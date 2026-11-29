@@ -1,7 +1,7 @@
 ---
 title: Student Support and Success
 created: "2026-10-01T20:31:35-04:00"
-updated: "2026-11-28T16:10:00-05:00"
+updated: "2026-11-29T08:05:00-05:00"
 type: concept
 foundations: [ai-education, human-ai-collaboration]
 pedagogy: [help-seeking, student-experience, student-engagement]
@@ -89,6 +89,8 @@ Support systems act on students, which makes their failure modes different from 
 ## The institutional conditions
 
 Durability in this literature is an organizational property, not a technical one. The CSUN program survived four years because the channel was centrally owned, jointly overseen by the Office of Undergraduate Studies and the Office of the Registrar, and written by a single communication specialist for a consistent voice. Its targeting decayed for an equally organizational reason: because student data was not centralized, a financial-aid reminder required one office to identify non-filers and another to pass the subset along, and that friction was burdensome enough that targeted campaigns fell from 36% of all campaigns in AY2018-19 to 6% by AY2022-23. Where the work sits, who owns the data, and whether cross-unit coordination is sustainable decide what a support system can actually do — which is why the work depends on [[change-management|change management]], [[governance|governance]], and [[educational-policy-ai|educational AI policy]] rather than on deployment alone.
+
+Automated availability is not care: distress, disability and hardship need interpretation, escalation and someone answerable for the response (Zagami, 2026). That makes a named escalation route, and a person who can be called to account for it, part of the institutional conditions rather than a fallback for when the system fails ([[zagami-connection-requires-refusal-2026|Zagami, 2026]]).
 
 ## Connections to related concepts
 

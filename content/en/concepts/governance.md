@@ -1,7 +1,7 @@
 ---
 title: AI Governance
 created: "2026-08-13T18:17:22-04:00"
-updated: "2026-11-28T16:10:00-05:00"
+updated: "2026-11-29T08:05:00-05:00"
 type: concept
 foundations: [ai-education]
 ethics: [ethics, privacy]
@@ -13,6 +13,12 @@ connected_resources: [institutional-ai-readiness-pack, campus-ai-framework, camp
 reviewed_by: [editor]
 connected_concepts: [pedagogical-partnerships, ai-use-disclosure, remote-proctoring, ethics, higher-ed, privacy, bias-mitigation, academic-integrity, ai-literacy, learning-analytics, student-experience, educational-policy-ai, regulation, summative-assessment, ai-misuse-learning-harm, trust-calibration, generative-ai, stakeholders, student-support-and-success]
 connected_articles: [jabeen-trust-but-verify-ai-governance-libraries-2026, chew-ai-content-governance-medical-education-2026, kaze-ai-management-higher-ed-2026, jones-care-ethics-ai-governance-higher-education-2026, generative-ai-governance-education-scoping-review-2026, ai-literacy-sdg-governance-framework-2026, tan-aigem-ai-educational-management-2026, institutional-ai-policy-health-informatics-2026, guided-inquiry-genai-course-policy-2026, learning-analytics-to-educational-interventions-2026, gonsalves-student-non-compliance-ai-declarations-2025, vetter-hidden-cost-disclosure-genai-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, weidlich-inference-at-risk-assessment-validity-2026, crompton-governing-genai-higher-ed-delphi-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, wright-transcription-not-generation-2026, ai-refusal-higher-education-diagnostic-non-use-2026, baroudi-anticipatory-governance-ai-higher-ed-2026, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, leveraging-complex-systems-leading-for-transformative-change, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, beyond-detection-authentic-assessment-ai-2025, genai-policies-higher-ed-computing, genai-declaration-frameworks-higher-education, genai-assessment-governance, ai-uk-higher-education-policy-2026, raza-farooq-aied-review-2020-2025, cognitive-commons-ai-expertise-regeneration, policy-deficit-ai-sel-2026, agarwal-ethical-values-norms-aied-2026, perrotta-zero-shot-governance-2026, genai-higher-ed-agency-responsibility-discourse-2026, instructional-governance-design-computing-education-2026, genai-governance-australian-higher-ed-2026, wong-sun-agentic-ai-assessment-governance-2026, williamson-experimental-futuring-ai-prototyping-governance-2026, li-su-teacher-genai-decision-making-2026, pandey-davies-he-governance-administrative-ai-2026, chan-ai-policy-gap-2026, kaziya-learner-data-privacy-governance-2026, tian-transnational-faculty-development-governance-2027, rodafinos-llm-curriculum-audit-2026, isaifan-ai-governance-quality-assurance-accreditation-2026, sigalapalli-childai-gov-edtech-policy-2026, yarwood-assessment-policy-power-cda-2026, wu-governance-course-policy-2026]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-29"
+    agent: hermes-agent
+
 ---
 
 > **AI governance** — the frameworks, policies, institutional structures, and norms that guide the responsible design, deployment, and use of [[ai-education|artificial intelligence in education]]. Governance spans formal institutional mechanisms (AI steering groups, policies on academic integrity and acceptable use, ethical review) and [[social-norms-ai-use|informal norms]] (faculty guidelines, professional development, cultures of [[ai-literacy|responsible AI use]]). In the AI era, effective governance is a prerequisite for ethical, [[equity-in-ai-education|equitable]], and sustainable adoption of GenAI — it determines whether AI is integrated transparently, with accountability, or adopted reactively in ways that deepen inequities.
@@ -132,6 +138,8 @@ Accreditation is the other operational route: [[isaifan-ai-governance-quality-as
 [[wu-governance-course-policy-2026|Wu (2026)]] traced institutional guidance into 35 course syllabi and found silence and categorical prohibition equally common (11 each), with no syllabus contradicting a specific rule — the gap was uneven articulation, not overt conflict.
 
 The most complete map of one institution type comes from [[libraries|academic libraries]]. [[jabeen-trust-but-verify-ai-governance-libraries-2026|Jabeen, Lux and Encheva (2026)]] review 43 studies from Web of Science and Scopus and sort the literature into six governance clusters across conceptual, institutional, operational and structural levels. What the field can name, it can name well: privacy, bias and transparency dominate. What it struggles to specify is operational accountability — who responds when a system causes harm, and with what procedure. Institutional capacity appears in 33 of the 43 studies against vendor dependence in 8, which is the difference between adopting a tool and governing one.
+
+UNESCO IESALC's survey of 200 higher education institutions across 19 countries in Latin America and the Caribbean found 87% reporting AI in use against 26% with a formal AI strategy, 8% with a dedicated budget and 9% with any evaluation mechanism ([[unesco-ai-higher-education-latin-america-caribbean-2026|Unesco, 2026]]).
 
 ## Common Misconceptions
 

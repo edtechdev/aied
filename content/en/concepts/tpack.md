@@ -1,7 +1,7 @@
 ---
 title: Technological Pedagogical Content Knowledge (TPACK)
 created: "2026-08-14T10:37:25-04:00"
-updated: "2026-11-28T16:10:00-05:00"
+updated: "2026-11-29T08:05:00-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role, teacher-ai-competency]
 technology: [generative-ai]
@@ -12,6 +12,12 @@ reviewed_by: [editor]
 pedagogy: [tpack]
 connected_concepts: [teacher-ai-competency, educational-development, teacher-role, generative-ai, learning-design, ai-literacy, scaffolding, metacognition, higher-ed, k-12, meta-analysis-systematic-review, teacher-education]
 connected_articles: [riandi-chatbot-tpack-ecopedagogy-green-energy-2026, ai-literacy-tpack-preservice-2026, wu-li-evaluation-indicator-ai-certificate-programs-2026, pedagogy-first-technology-second-teacher-knowledge-2026, tpack-genai-inservice-teachers-mediation-2026, reclaiming-epistemic-agency-co-agency-2026, crompton-faculty-technology-integration-standards-2026, edurev-100741-tpack-genai-review, ai-tpack-teacher-multi-agent-workflow, ai-tpack-preservice-math-teachers, choi-teacher-ai-interaction-lesson-design-2026, genai-pd-ai-pck-learning-gain-2026, teacher-ai-teaming-five-levels, teacher-ai-adoption-confidence, teacher-education-ai-literacy-sdt-2026, genai-literacy-training-teacher-education-dbr-2026, rail-ed-genai-literacy-teacher-education, sec-ai-literacy-narrative-review-2026, genai-runaway-object-math-higher-ed, ai-changing-teaching-workflows, sutedjo-faculty-genai-tpack-21-2026, ethically-mediated-ai-tpack-china-2026, ai-training-science-teacher-tpack-distance-2026, ai-literacy-ai-integrated-inquiry-science-teaching-2026, chen-osman-preservice-physics-tpack-ctd-pbl-2026, intelligent-tpack-pd-intervention-hongkong-2025, human-ai-collaboration-design-education-rubric-2026, capability-decision-model-teacher-readiness-2026, digital-competence-ai-responsive-pedagogy-2026, khalil-tpack-preservice-genai-attitudes-2026, shenoy-genai-teacher-professional-development-framework-2026, wang-faculty-aitpack-support-2026]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-29"
+    agent: hermes-agent
+
 ---
 
 > **Technological [[pedagogy|Pedagogical]] Content Knowledge (TPACK)** — the framework (Mishra & Koehler, 2006) describing the integrated knowledge teachers need to use technology effectively in teaching: the interplay of Technological Knowledge (TK), Pedagogical Knowledge (PK), and Content Knowledge (CK), and their intersections. In the AI era, TPACK has been extended to **AI-TPACK** / **GenAI-TPACK**, modeling how teachers integrate generative AI into content-area instruction. It is the dominant theoretical lens for understanding how [[teacher-ai-competency|teacher AI competency]] is structured and built through [[educational-development|professional development]].
@@ -86,6 +92,8 @@ the subject is built.
 - **Validation as a fourth competency.** [[human-ai-collaboration-design-education-rubric-2026|Orhon, Cekerol and Ugur (2026)]] extend the model with **AI-Validation Knowledge** — subjecting probabilistic AI output to discipline-specific verification before treating it as evidence of a legitimate decision — and pair it with a process-oriented [[rubrics|rubric]] for [[design-education|design education]].
 
 The framework also travels into professional learning as the design constraint rather than the outcome. [[riandi-chatbot-tpack-ecopedagogy-green-energy-2026|Riandi and colleagues (2026)]] built a [[conversational-ai|chatbot]] for Indonesian [[secondary-education|junior high]] science teachers that had to hold adaptive TPACK together with ecopedagogical reflection about green energy, while leaving authority over accuracy, appropriateness and ethics with the teacher. The evaluation is preliminary — one cohort, 53 teachers and 64 students, no comparison group — so it demonstrates that the three strands can be designed into one module, not that the design improves teaching.
+
+A counter-position holds that generative AI changes what fills TPACK's categories rather than the categories themselves, so no new domain is needed (Mair, 2026). On that account a prompt encoding pedagogical content knowledge, revised against misconceptions students actually hit, accumulates teaching knowledge instead of requiring a new framework ([[mair-designed-not-delegated-prompt-engineering-2026|Mair, 2026]]).
 
 ## Why It Matters in AI Education
 

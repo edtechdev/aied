@@ -1,7 +1,7 @@
 ---
 title: "Can I Use AI to Grade Student Work Fairly and Reliably?"
 created: "2026-10-30T11:34:03-04:00"
-updated: "2026-11-13T00:25:09-05:00"
+updated: "2026-11-29T08:20:00-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, should-we-use-ai-detectors, checking-whether-educational-ai-works, ai-bias-fairness-education]
 weight: 84
@@ -17,6 +17,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-10-30"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-29"
     agent: hermes-agent
 ---
 
@@ -53,6 +57,8 @@ Choose the lowest rung that addresses your actual constraint. If your marking lo
 Agreement depends on the item type. [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat et al. (2026)]] graded a mixed-format pharmacy examination completed by 16 students and reported concordance with faculty grading between 0.935 and 1.000 for multiple-choice, select-all-that-apply and fill-in-the-blank items. Agreement on subjective open-ended responses was unreliable. Two details matter more than the headline. Correct answers were supplied during grading, which flatters objective-item results, and adding a rubric did not consistently improve agreement, which undercuts the common assumption that a good rubric converts an LLM into a consistent marker. Sixteen students cannot support a claim about your course. The variation inside one examination is the transferable finding: a system that handles your multiple-choice section says nothing about your essays.
 
 Band agreement is moderate and uneven. [[opraise-automated-marking-ai-assessment-2026|The OpRaise report]] examined authentic undergraduate psychology essays and found agreement between AI and human assessors on the UK degree band of 63% at Cambridge, 53% at Nottingham and 35% at Manchester Metropolitan. Marks were compressed toward the middle, with the tails marked least accurately: an essay a human marked 75 was scored several points lower by every AI system, and an essay marked 50 several points higher. That compression is the failure to watch for, because it damages exactly the students at the top and bottom of your distribution while leaving the middle looking fine. This is a project report rather than a peer-reviewed trial, and it is the most useful warning in the evidence base.
+
+How many bands you use sets the ceiling before any prompt does. [[kainth-classification-vs-generative-ai-grading-2026|Kainth (2026)]] reports exact agreement of 89% on two-band rubrics, falling to 46% on five-band rubrics and recovering to 83% where the model was confident, across 39,500 essays and 144 rubrics. Regulation has also begun to bind: Ofqual's 2024 position is that using AI as the sole marker of student work does not comply with its regulations, and the EU AI Act classifies systems that evaluate learning outcomes as high-risk.
 
 Your own marks are an imperfect reference. Instructors disagree with each other, and your previous score on a similar essay is a judgment, not a ground truth. Agreement with one marker establishes consistency with that marker, which is not the same as fairness. Where the stakes justify it, use a second qualified reader to adjudicate difficult cases, and treat a disagreement between the AI and a human marker as a prompt to re-read the work rather than a verdict on which side is right.
 

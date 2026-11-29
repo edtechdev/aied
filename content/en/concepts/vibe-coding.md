@@ -2,7 +2,7 @@
 connected_resources: [vibes-diy, vibe-coding-center, agentic-builds, vibe-coded-classroom-examples]
 title: Vibe Coding
 created: "2026-09-08T01:30:00-04:00"
-updated: "2026-11-27T09:55:00-05:00"
+updated: "2026-11-29T08:05:00-05:00"
 type: concept
 foundations: [agentic-ai, ai-literacy, computational-thinking, human-ai-collaboration, teacher-role]
 technology: [generative-ai, llm, prompt-engineering]
@@ -59,6 +59,8 @@ A comparative think-aloud study asked 15 pre-service teachers, 13 in-service tea
 Those workflows diverged because each group brought a different knowledge base, not because one group lacked skill. Teacher preparation should therefore integrate pedagogical, contextual and technical expertise rather than train prompt skill alone.
 
 **Authoring is an assessment move, not only an access story.** [[ho-invariant-core-faculty-development-2027|Ho (2026)]] draws the consequence: if artifacts no longer evidence the thinking they were meant to elicit, assessment must capture process, and process evidence needs extended observation that limited staffing cannot supply. A teacher-built tool can carry the pedagogical decisions, scaffolding and encouragement a purchased product will not, which returns design judgment to the instructor who is judging the learning.
+
+A six-month community of practice, not the tool, was the intervention for eight primary school teachers, five founding members who joined first and three additional members who joined by peer invitation. The change the authors describe is identity rather than technique, from curator to creator, and visible progress hid heavy rework, with one teacher fixing her application more than 100 times while it looked unchanged ([[noh-curators-creators-vibe-coding-cop-2026|Noh, 2026]]).
 
 ## Design homogenization: access without diversity
 

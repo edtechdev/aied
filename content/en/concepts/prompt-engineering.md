@@ -1,7 +1,7 @@
 ---
 title: Prompt Engineering
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-28T16:10:00-05:00"
+updated: "2026-11-29T08:05:00-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer]
 foundations: [ai-literacy]
@@ -14,6 +14,12 @@ connected_resources: [eduprompts, matt-pocock-skills, pedagogical-promptbook, wr
 reviewed_by: [editor]
 connected_concepts: [pedagogical-patterns, vibe-coding, guardrails, scaffolding, ai-literacy, agentic-ai, metacognition, curriculum-design, cognitive-offloading, writing-education, k-12, generative-ai, learning-design, cs-education, higher-ed, ai-technologies]
 connected_articles: [ali-grip-goal-responsive-prompting-2026, li-who-benefits-llms-prompt-engineering-equity-2026, lei-fan-genai-prompting-strategies-2026, wang-teacher-student-centered-agents-physics-2026, gpt-item-generation-l2-listening-2026, llm-interaction-depth-task-quality-recall-2026, ye-arpg-real-time-coaching-llm-prompting-2026, dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026, prompt-privilege-equitable-ai-access-2026, principal-trait-analysis-human-ai-skills-2026, llms-text-linguistics-teaching-2026, idea-framework-metacognitive-genai-2026, lin-llm-interactive-lesson-generation, aaai2026-prompting-literacy-k12, ase-26-agentic-software-engineering-curriculum, choi-anchor-aes-prompting-2025, guided-llm-scaffolding-independent-learning, learning-to-prompt-adaptive-tutoring, misiejuk-cognitive-offloading-prompting-2026, tracing-genai-literacy-interaction-patterns, unesco-ai-guidelines-chemical-education-2026, isaza-chatgpt-engineering-prompting-2026, student-ai-conversations-cognitive-engagement-2026, yasar-llms-iterative-pedagogical-design-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, miles-prompt-literacy-human-centered-genai-framework-2026, teacher-ai-literacy-prompt-feedback-quality-2026, llm-feedback-focus-adaptivity-student-writing-2026, middle-school-genai-steam-interactions-2026, ecd-prompts-automated-essay-scoring-2026, fang-human-ai-collaboration-patterns-instructional-design-2026, han-prompt-literacy-ai-dependence-design-2026, gold-genai-curriculum-design-preservice-2026, kumar-picprompt-game-prompt-engineering-k12-2026]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-29"
+    agent: hermes-agent
+
 ---
 
 > **Prompt engineering** — the practice of designing and refining inputs to large language models to achieve desired outputs. In education, prompt engineering serves dual roles: as a learner skill (students must learn to prompt effectively) and as a system design lever (developers craft prompts that shape [[intelligent-tutoring|AI tutoring]] behavior).
@@ -79,6 +85,7 @@ Prompt engineering is central to effective [[generative-ai|generative AI]] use i
 
 - **Model identity, not prompt wording, drives LLM–human coding agreement.** In [[keith-llm-prompting-human-coding-theory-concepts-essays-2026|Keith et al. (2026)]] controlled decomposition, prompt type was nonsignificant (F = 1.77, p = 0.136, partial η² = .03) while the model factor carried partial η² = .19. Adding definitions or detailed instructions impaired listing detection even as it lowered errors on correct-definition judgments, and price did not track quality: Gemini 2.5 Pro cost \$178.13 yet underperformed GPT-4.1 Full at \$56.77.
 - **Inject the theory's name, not its full texts.** [[zambrano-llm-human-ai-codebook-development-2026|Zambrano et al. (2026)]] show that named-theory prompting beat supplied papers on usefulness (4.40 vs 3.20) and concreteness (3.80 vs 2.40), while full texts won only theoretical alignment (4.60 vs 3.60).
+- Four validated exemplars raised compilability of generated Parsons distractors from 0.5787 to 0.6417, a 10.91% relative gain, while divergence rose for logic-based distractors (30.4% to 34.2%) but not method-based ones (22.1% to 21.3%) ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]).
 
 ## Connections to broader concepts
 

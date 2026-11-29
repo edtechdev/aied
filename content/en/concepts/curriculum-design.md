@@ -1,7 +1,7 @@
 ---
 title: Curriculum Design
 created: "2026-06-02T10:44:35-04:00"
-updated: "2026-11-28T03:30:00-05:00"
+updated: "2026-11-29T08:05:00-05:00"
 type: concept
 connected_faqs: [incorporating-ai-literacy]
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role]
@@ -15,6 +15,12 @@ connected_resources: [intelligent-textbooks, learning-commons]
 reviewed_by: [editor]
 connected_concepts: [pedagogical-partnerships, business-education, learning-design, ai-literacy, scaffolding, educational-development, teacher-role, higher-ed, k-12, stem-education, cs-education, generative-ai, agentic-ai, metacognition, prompt-engineering, collaborative-learning, pedagogy, recommender-systems-and-learning-paths]
 connected_articles: [ai-assisted-se-curriculum-syllabus-analysis-2026, ai-modeling-problem-generation-platform-2026, ai-particle-physics-education-redesign-2026, ai-video-dual-gatekeeping-2026, ase-26-agentic-software-engineering-curriculum, bursic-ai-residency-education-curriculum-2026, caruana-pre-university-ai-education-slr-2026, computing-assessment-genai-workshop-report-2026, critical-media-literacy-education-2026, curriculum-as-code-instructional-design-2026, finkelstein-principled-ai-education-2025, genai-curriculum-analytics-mapping-higher-ed-2026, hingle-collaborative-ai-literacy-2025, icet-ml-education-trust-2026, ithaka-sr-ai-skills-college-graduates-2026, karaismailoglu-ai-lesson-plans-science-experts-2026, kharbach-k12-ai-literacy-frameworks-scoping-review-2026, learnai-just-in-time-ai-cocreation-university-2026, lee-ai-convergence-curriculum-korean-university-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, mcinnes-salvaging-constructive-alignment-genai-2026, mechanical-engineering-ai-curriculum-2026, niri-steam-ai-literacy-review-2026, refrain-amplify-genai-curriculum-2026, reshaping-cs-education-genai, rewriting-curriculum-genai-pedagogy-2026, rodafinos-llm-curriculum-audit-2026, rook-plumb-genai-curricula-student-insights-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, tracing-genai-literacy-interaction-patterns, workforce-readiness-smart-manufacturing-wrl-2026, ying-genai-journalism-assessment-2026, zhou-constructive-alignment-genai-business-2026, polanco-dewitte-curriculum-tailoring-premium-2025]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-29"
+    agent: hermes-agent
+
 ---
 
 > **Curriculum Design** — the process of planning and structuring what is taught across courses, programs, and institutions, including learning objectives, content sequencing, assessment strategies, and skill progression. In the AI era, curriculum design must balance foundational knowledge with emerging AI competencies, determining not just what students learn but how they learn to work with and critically evaluate AI tools.
@@ -93,6 +99,8 @@ A curriculum-level consequence of model capability is that AI-resistant design e
 Structure, not prompt phrasing, is what makes AI drafting reliable in production: [[curriculum-as-code-instructional-design-2026|Paiva (2026)]]'s Curriculum-as-Code pipeline pruned context aggressively and generated materials section by section across 28 project contexts, which cut instructor preparation time from roughly eight to two hours per instruction and left no conceptual or mathematical [[hallucination-risk|hallucinations]] for [[human-in-the-loop-ai|human review]] to catch.
 
 [[lee-ai-convergence-curriculum-korean-university-2026|Lee, Ha & Lee (2026)]] censused a whole curriculum rather than sampling courses, and separated explicitly AI-articulated courses (1.5%) from latent candidates that already assumed AI (11.7%), a quantification of the articulation gap that program-level redesign arguments usually assert without measuring.
+
+A co-designed alternative aimed at the middle of a degree produced four categories of capability, built by 16 undergraduate and postgraduate coursework students, 11 teaching academics and seven educational technology industry representatives across three workshops. The researchers chose the word capabilities rather than skills or competencies, made nothing necessary, and offered the list as a foundation for further conversation rather than outcomes to embed ([[bearman-capabilities-studying-with-ai-2026|Bearman, 2026]]).
 
 ## Connections to related concepts
 

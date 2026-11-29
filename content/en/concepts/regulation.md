@@ -1,7 +1,7 @@
 ---
 title: AI Regulation in Education
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-14T08:32:58-05:00"
+updated: "2026-11-29T08:05:00-05:00"
 type: concept
 foundations: [academic-integrity]
 ethics: [equity-in-ai-education, ethics, privacy, pedagogical-safety]
@@ -12,6 +12,12 @@ institutions: [educational-policy-ai, governance]
 reviewed_by: [editor]
 connected_concepts: [educational-policy-ai, governance, ethics, privacy, pedagogical-safety, academic-integrity, equity-in-ai-education, higher-ed, k-12, ai-literacy, trust-calibration, legal-issues-and-risks]
 connected_articles: [institutional-change-framework-ai, genai-policies-higher-ed-computing, ai-lifelong-learning-policy, ai-ethics-education-public-discourse, ai-uk-higher-education-policy-2026, oecd-digital-education-outlook-2026, genai-declaration-frameworks-higher-education, genai-assessment-governance, league-ethical-governance-student-data-2026, student-regulatory-awareness-genai, dot-framework-survey-2026, raza-farooq-aied-review-2020-2025, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, wright-transcription-not-generation-2026, li-genai-assessment-language-equity-2026, humble-prompt-injection-ai-grading-red-team-2026, coates-governing-academic-integrity-indicators-2025, watson-rainie-ai-challenge-faculty-survey-2026, edtech-privacy-deferral-2026, wong-sun-agentic-ai-assessment-governance-2026, chan-ai-policy-gap-2026]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-29"
+    agent: hermes-agent
+
 ---
 
 > **AI regulation** — the laws, policies, and governance frameworks that control how AI is developed and deployed in educational settings. Regulation spans government policy, institutional governance, and industry [[self-regulated-learning|self-regulation]].
@@ -37,6 +43,7 @@ Regulation is the legal and policy layer of AI [[governance|governance]]: it set
 - **Ethics as regulation:** [[ethics|ethics]] frameworks increasingly serve regulatory functions — [[ai-ethics-education-public-discourse|public discourse on AI ethics]] shapes policy expectations, and [[league-ethical-governance-student-data-2026|ethical governance of student data]] shows how ethics principles harden into binding rules.
 - **Equalities and reasonable-adjustment law:** Over-inclusive AI rules can collide with statutory duties. [[wright-transcription-not-generation-2026|Wright (2026)]] argues that prohibitions barring "[[generative-ai|generative AI]]" without distinguishing content generation from format conversion capture AI transcription tools and may engage the reasonable-adjustment duty under the UK Equality Act 2010, the US Americans with Disabilities Act and the Australian Disability Discrimination Act 1992 — making the drafting of a prohibition a regulatory question, not only an academic-integrity one (see [[legal-issues-and-risks|legal issues and risks]]). [[li-genai-assessment-language-equity-2026|Li (2026)]] extends the same collision to language background: assessment rules that do not separate legitimate language support from substantive substitution impose cohort-skewed compliance burdens on students using English as an additional language, and the framework designed to correct this is defended through indirect-discrimination reasoning plus the administrative-law expectation that a decision-maker can state the rule applied, the evidence relied on and why the outcome was proportionate — the standard a challenge on review applies to an administrative decision.
 - **Compliance and accountability:** [[student-regulatory-awareness-genai|student regulatory awareness]] examines whether learners actually know and follow AI rules, and [[dot-framework-survey-2026|technology-adoption frameworks]] explore how regulatory and ethical concerns influence adoption decisions.
+- **Assessment regulation:** Ofqual (2024) holds that an AI system acting as sole marker of student work does not comply with its regulations, and the EU AI Act classifies systems that evaluate learning outcomes as high-risk ([[kainth-classification-vs-generative-ai-grading-2026|Kainth, 2026]]). Kainth reads both as setting a test of transparency to subject experts, construct-relevant features, repeatability and specifiable training data that per-question classifiers pass and prompted generative graders fail.
 
 ## The governance gap
 

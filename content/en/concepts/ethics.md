@@ -1,7 +1,7 @@
 ---
 title: Ethics
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-24T08:38:00-05:00"
+updated: "2026-11-29T08:05:00-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, institutional-ai-policy]
 type: concept
 foundations: [academic-integrity, ai-literacy]
@@ -14,6 +14,11 @@ connected_articles: [adarkwah-genai-unesco-policy-2026, agarwal-ethical-values-n
 connected_notebooks:
   - title: "Ethics"
     url: https://notebooklm.link.google/7YQF3FxFIQMa
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-29"
+    agent: hermes-agent
 
 ---
 
@@ -58,6 +63,7 @@ Ethical AI use is not only a matter of principles but of how the people involved
 - **A shared multidimensional structure.** The six themes in [[bilgic-sever-ethical-dimensions-ai-higher-ed-2026|Bilgiç & Sever]] — spanning data ethics, algorithm ethics, and pedagogical ethics — form an interconnected causal chain from fundamental principles (transparency, accountability, fairness, autonomy) to behavioral outcomes, underscoring that responsible AI use depends as much on clear institutional roadmaps as on individual awareness.
 
 - **Ethical salience rises with educational level.** [[licardo-students-ethical-challenges-genai-2026|Licardo & Šindić (2026)]] surveyed 1,299 Slovenian students across primary, secondary and higher education and found perceived importance of GenAI ethical challenges rose monotonically with level. Self-rated AI knowledge and familiarity added nothing detectable, so the level axis rather than prior knowledge organized ethical concern.
+- Ethical questions grew with trust rather than blocking it, as authorship and accountability became more pressing for pre-service teachers who had come to rely on the model. The study reads that discomfort as developing ethical judgment, so rising uncertainty about who designed what marks a stage in the partnership rather than resistance to adoption ([[chimwayange-teacher-genai-partnership-design-technology-2026|Chimwayange, 2026]]).
 
 ## From principles to institutional governance
 

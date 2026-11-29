@@ -1,7 +1,7 @@
 ---
 title: Learning Analytics
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-27T01:50:00-05:00"
+updated: "2026-11-29T08:05:00-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [knowledge-tracing, student-modeling, edtech-platform]
@@ -62,6 +62,8 @@ Sensor and gaze analytics is a second instrument family feeding the same learner
 ## The learning analytics cycle
 
 Learning analytics is canonically framed as a cycle that begins with learner activity producing data, which is processed into measures and indicators that are then translated into **interventions** — and the intervention feeds back into learner activity to close the loop. The intervention step is what distinguishes analytics from mere monitoring or prediction: without it, analytics describe and flag but never change learning. This cycle is the organizing frame for understanding where AI tools (dashboards, feedback generators, prescriptive recommenders) sit in the pipeline and which step they automate.
+
+Two coding agents given the same course data and three specifications each built a working dashboard, and both added a risk column, On Track, Monitor and At Risk, that no specification requested. The column was created in the code that merged the six CSV files, so it precedes every chart and an interface review never meets the rule that set its thresholds ([[bakharia-hidden-inference-agentic-dashboards-2026|Bakharia, 2026]]).
 
 A learner-facing dashboard is only as good as its reach: in a Hong Kong Grade 9 writing study a prompt classifier reached a macro F1 of 0.757, about a third of the 46 students opened the three GenAI-use dashboards and the group differences in copying and learning-oriented [[prompt-engineering|prompting]] were not reliable ([[learning-analytics-genai-secondary-writing-2026|Fong et al. (2026)]]).
 

@@ -1,7 +1,7 @@
 ---
 title: Educational AI Policy
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-26T10:35:00-05:00"
+updated: "2026-11-29T08:05:00-05:00"
 type: concept
 foundations: [academic-integrity, educational-development]
 ethics: [equity-in-ai-education, ethics]
@@ -14,6 +14,12 @@ reviewed_by: [editor]
 connected_resources: [campus-ai-framework, institutional-ai-readiness-pack, campus-ai-development, okstate-ai-oer-case-studies-doers-2026]
 connected_concepts: [pedagogical-partnerships, regulation, governance, educational-development, equity-in-ai-education, higher-ed, k-12, academic-integrity, ethics, teacher-ai-competency, framing-ai-use-for-students, summative-assessment, chemistry-education, biology-education, stakeholders, student-support-and-success]
 connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, hashem-cheating-habitus-ai-governance-discourse-2026, gillette-partnership-ethics-genai-higher-education-2026, generative-ai-governance-education-scoping-review-2026, sessional-academics-contract-cheating-digital-misconduct-2026, tench-ai-policy-isnt-a-playbook-2026, gai-advocacy-practice-art-education-2026, nash-preservice-teachers-classroom-ai-policies-2026, human-in-the-loop-ai-scoring-national-assessment-2026, mccorkle-aligned-genai-course-policy-2025, chirikov-regulate-ai-syllabi-2026, chirikov-ai-grade-inflation-2026, crompton-governing-genai-higher-ed-delphi-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, wright-transcription-not-generation-2026, baroudi-anticipatory-governance-ai-higher-ed-2026, institutional-ai-policy-health-informatics-2026, credential-cognitive-stewardship-ai-assessment, adarkwah-genai-unesco-policy-2026, genai-policies-higher-ed-computing, institutional-change-framework-ai, ai-assessment-scale-reform, stanford-evidence-base-ai-k12-2026, ai-uk-higher-education-policy-2026, policy-deficit-ai-sel-2026, agarwal-ethical-values-norms-aied-2026, perrotta-zero-shot-governance-2026, el-salvador-ai-tutoring-selection-claim-2026, watson-rainie-ai-challenge-faculty-survey-2026, li-genai-assessment-language-equity-2026, humble-prompt-injection-ai-grading-red-team-2026, coates-governing-academic-integrity-indicators-2025, genai-use-changing-institutional-policy-physics-2026, genai-pisa-decline-countries-2026, williamson-experimental-futuring-ai-prototyping-governance-2026, pandey-davies-he-governance-administrative-ai-2026, chan-ai-policy-gap-2026, jiang-faculty-development-japan-2027, making-ai-work-for-students-ofs-2026, yarwood-assessment-policy-power-cda-2026]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-29"
+    agent: hermes-agent
+
 ---
 
 > **Educational AI policy** — the formal and [[social-norms-ai-use|informal rules]] governing AI use in educational institutions, from national legislation to classroom guidelines. Policy research spans institutional governance, [[curriculum-design|curriculum]] mandates, and teacher preparation requirements.
@@ -137,6 +143,7 @@ The same deficit has a demand side. [[gillette-partnership-ethics-genai-higher-e
 Funders form a policy layer of their own: of 46 bodies with AI guidance, 12 attached rules to funding specifically, and none of those funding instruments carried the governance provisions their general policies stated ([[chan-ai-policy-gap-2026|Chan, 2026]]).
 
 - **National strategies commit to procedure, not cultivation.** [[navarro-rubio-national-ai-strategies-critical-literacy-2026|Navarro-Rubio and Rumayor (2026)]] coded 43 national AI strategies and found reflexivity at 25.2% of its possible maximum against cultivation at 9.6%, with creativity scoring at or below 1 of 3 in 95% of documents.
+- In the same survey, national policy incentives ranked last among adoption drivers at 9%, behind internal champions (71%), staff training (66%) and management commitment (52%) ([[unesco-ai-higher-education-latin-america-caribbean-2026|Unesco, 2026]]).
 
 
 ## Implications for Practice
