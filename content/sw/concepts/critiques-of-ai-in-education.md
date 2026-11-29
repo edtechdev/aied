@@ -58,6 +58,14 @@ Kundi la pili hushambulia msamiati badala ya mashine. Wang na Jin wanasoma nyara
 
 Kundi la tatu hubadili uangalihu kutoka zana hadi miundombinu inayozunguka. Watson, Morgner na Brezovec huchukua AI ya kizalishaji kama miundombinu inayopitisha maana, na kuita utendaji wake *uhamishishaji wa kimaana*: kugeuza ombi la elimu — ilani, maelekezo, [[rubrics|rubriki]], swali la mtihani, fanii au sera — kuwa fomu inayokubalika katika mawasiliano ([[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner na Brezovec (2026)]]). Kwa sababu uhamishishaji ni wa kuchagua, unaweza kujumuisha au kutenga. Sehemu tatu zinajirudia: migawanyiko ya ufikiaji na uwezo, kutotambua vizuri kupitia violezo vya jinsi jibu zuri au mwanafunzi mzuri anavyosikika, na mteremko wa kimaadili katika kile ambacho mbinu ya kufundisha inachotazamiwa kuwa. Kutoingiza mara nyingi si marufuku bali ni kushikwa kati ya pande mbili — taasisi zinapandisha matarajio ya kasi, urembo na ufasaha wa misimu ya lugha huku zikikaza mifumo ya uasilia kwa wakati mmoja.
 
+## Nini mantiki ya ubunifu, kwa kuzingatia ushahidi
+
+Kilinganisho cha kijaribio cha ukosoaji huu wa kimawazo ni mapitio ya kimfumo ya makala 170 kuhusu AI inayotenda katika elimu, zilizosimbwa kutoka kwa majina na muhtasari katika vipimo 23 ([[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al. (2026)]]). Matokeo yake upande wa ukosoaji yanaeleza uwanja unaojenga kutoka uwezo wa kiufundi badala ya hitaji lililoandikwa. Karibu nusu ya makala huhalalisha maendeleo kwa kutumia uwezo wa AI (49.4%) au kwa kuongeza ushirikiano (47.6%), wakati usawa unaonekana katika 9.4% tu. Nadharia haipo kwa kiasi kikubwa: 90.0% haihusiani na nadharia yoyote ya kujifunza.
+
+Ubora wa ushahidi ni mwembamba. Ni makala 5 tu (2.9%) zinazokidhi vigezo vya ushahidi madhubuti — muundo wa majaribio au nusu-jaribio, kikundi cha ulinganisho na sampuli ya kutosha; 73.5% hutoa ushahidi hafifu. Vikundi vya ulinganisho vinaonekana katika 11.2% tu ya makala, ukubwa wa athari katika 9.4%, na 61.8% hazitaji changamoto yoyote. Ni 18.2% tu zinazobainisha pengo katika utafiti wa awali kabla ya kupendekeza suluhisho, na 23.5% zinaripoti kushauriana na walimu au wanafunzi.
+
+Jaribio lililobuniwa vizuri pia linaweza kutorudisha kitu. [[rct|RCT]] iliyosajiliwa ya wanafunzi 8,647 katika shule 105 za msingi za vijijini nchini China ililinganisha CAL [[adaptive-learning|inayobadilika]] inayoendeshwa na AI na toleo lisilobadilika lililolinganishwa na bila CAL, na haikupata faida yoyote kwa tawi la AI ([[ma-ai-cal-rct-rural-china-2026|Ma et al. (2026)]]). Sufuri yake sahihi inaonyesha kwamba mbinu madhubuti haihakikishi faida inayostahili kupokelewa.
+
 ## Kuweka ajenda, uvumbuzi wa kughushi na kutarajia kwa majaribio
 
 Wakosaji wengine huangalia ni nani anaye weka vipimo. Fajardo-Ramos, Chiappe na Martínez-Pérez wanadai kwamba teknolojia ya elimu huzalisha mara nyingi "uvumbuzi wa kughushi" — kisasa cha ishara bila mwelekeo wa kielimu — na huuliza kama elimu inaweza kuweka ajenda ya AI badala ya kuendelea kuyipatia ([[fajardo-ramos-teacher-education-ai-agenda-2026|Fajardo-Ramos, Chiappe na Martínez-Pérez (2026)]]). Williamson na wenzake wanasoma mashine ya sera badala ya darasa, wakipitia "kutarajia kwa majaribio" kama namna ya utawala wa kutarajia ambapo mazungumzo yanayolenga mustakabali kuhusu AI huwashwa kwa majaribio ya awali, prototipu na manunuzi ([[williamson-experimental-futuring-ai-prototyping-governance-2026|Williamson na wenzake (2026)]]). Tlili na wenzake wanaweka kando kando usomaji wa matumaini ya kiteknolojia na usomaji wa uhalisi mahususi kuhusu rasilimali za elimu huria, na kukataa kuchagua kati ya hizo ([[tlili-double-edged-sword-oer-generative-ai-2026|Tlili na wenzake (2026)]]).
@@ -69,6 +77,16 @@ Wengine wanasisitiza kesi ya kiraia: kwamba mtindo unaojitawala wa matumizi unat
 Hatua ya pamoja ni kuchukua kupokea kama uamuzi wa kisiasa na wa kifalsafa badala ya uamuzi wa kiufundi. Lengo la pamoja ni elimu liweke ajenda yake. Mahali ukosoaji unapotenganisha ni kile kinachopaswa kuchukua nafasi ya mpangilio wa sasa: maelezo ya enaktivisti yanataka kushiriki kwenye mwili kurejeshwa, maelezo ya mbinu za kufundisha za ujuzi mahususi yanataka nguvu kuonekana, maelezo ya miundombinu yanataka uteuzi kuwa wa kupingika, na maelezo ya uendelevu yanataka thamani ya kujifunza ya kudumu kuwekwa mbele ya ufanisi ([[komodromos-generative-ai-pedagogical-sustainability-2026|Komodromos (2026)]]).
 
 Hoja hizi pia zina hali ya mvutano na ukosaji wa uwanja wenyewe. Matatizo ya mbinu yaliyorekodiwa katika [[limitations-in-aied-research]] — vipimo vya athari vya meta-analysis vilivyozidishwa, kutokuambatana kwa dhana, na kasi matokeo yanavyozea — yanahusu ubora wa ushahidi. Hoja hizi yanahusu malengo ushahidi unayohudumia. Utafiti makini wa swali lisilo sahihi haujibu maswali hayo.
+
+## Athari kwa mazoezi
+
+Hizi zinafuata kutoka kwa hoja zilizo juu, si kutoka kwa wakosoaji, ambao mara nyingi hukataa kuagiza. Kila moja ni swali la kuiweka kwa mazingira yako mwenyewe.
+
+- **Walimu.** Uliza kama chombo hubadilisha kile wanafunzi wanachopaswa kufanya au kasi tu wanayofanya. La kwanza ni uamuzi wa kufundisha; la pili ni uamuzi wa mzigo wa kazi uliovikwa sura ya la kwanza.
+- **Viongozi wa maendeleo ya kitaaluma.** Weka maswali matatu katika mapitio ya kozi: nani aliamua chombo hiki kinastahili kuwa hapa, ni hitaji gani linajibiwa, na kozi inaacha kufundisha nini mara chombo kinapofanya sehemu hiyo.
+- **Watawala.** Dai ushahidi wa hitaji kabla ya ununuzi; katika mapitio ya uwanja wenyewe, uwezo na ushirikiano vilihalalisha maendeleo mara nyingi zaidi kuliko usawa.
+- **Wafanyakazi wa utawala.** Rekodi kwa nini msambazaji au modeli ilichaguliwa mahali ambapo wafanyakazi wanaweza kusoma, kwa kuwa utegemezi wa msambazaji ni hoja kuhusu nani anayeamua.
+- **Watafiti.** Chukua kila ukosoaji kama dhana kuhusu taasisi badala ya msingi wa hoja, na buni tafiti zinazoweza kuonyesha kuwa si kweli.
 
 ## Yasiyotatuliwa na ukosoaji
 

@@ -8,9 +8,9 @@ audience: [learners]
 confidence: high
 connected_faqs: [how-ai-impacts-students]
 level: [adult learning]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 translation_of: "concepts/learner-identity"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -86,7 +86,7 @@ Bản sắc người học là đối tác **hướng đến học sinh** của 
 
 ## Các kết nối
 
-Bản sắc người học kết nối với [[agency]] (bản sắc được thực thi qua việc tạo tác có quyền tự chủ), [[self-efficacy]] (niềm tin về năng lực duy trì bản sắc), [[motivation]] và [[self-determination-theory]] (việc hình thành bản sắc thỏa mãn nhu cầu tự chủ và năng lực), [[student-experience]] và [[student-engagement]], và [[stem-education]] (nơi bản sắc ngành học là một kết quả then chốt và là yếu tố dự báo sự kiên trì). Nó cũng được định hình bởi [[situated-learning]] và [[critical-pedagogy]] (bản sắc như sự tham gia và như sự thương lượng gắn với quyền lực) và kết nối với [[authentic-assessment]] (những nhiệm vụ cho phép người học thể hiện và từ đó đòi lấy một bản sắc). Sự liên quan của nó với [[higher-ed]] và [[k-12]] trải khắp cả trường phổ thông và việc chuẩn bị nghề nghiệp.
+Bản sắc người học kết nối với [[agency]] (bản sắc được thực thi qua việc tạo tác có quyền tự chủ), [[self-efficacy]] (niềm tin về năng lực duy trì bản sắc), [[motivation]] và [[self-determination-theory]] (việc hình thành bản sắc thỏa mãn nhu cầu tự chủ và năng lực), [[student-experience]] và [[student-engagement]], và [[stem-education]] (nơi bản sắc ngành học là một kết quả then chốt và là yếu tố dự báo sự kiên trì). Nó cũng được định hình bởi [[situated-learning]] và [[critical-pedagogy]] (bản sắc như sự tham gia và như sự thương lượng gắn với quyền lực) và kết nối với [[authentic-assessment]] (những nhiệm vụ cho phép người học thể hiện và từ đó đòi lấy một bản sắc). Sự liên quan của nó với [[higher-ed]] và [[k-12]] trải khắp cả trường phổ thông và việc chuẩn bị nghề nghiệp. Hai cấu trúc gần gũi nhất với nó: [[belonging|sự thuộc về]] — liệu một người học có được tính là thành viên của cộng đồng mà bản sắc của cộng đồng ấy được trao cho hay không — và [[mindset|tư duy phát triển]] — liệu năng lực mà bản sắc dựa vào có được xem là có thể phát triển hay không.
 
 ## Những hiểu lầm phổ biến
 

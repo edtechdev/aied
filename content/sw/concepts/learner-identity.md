@@ -1,7 +1,7 @@
 ---
 title: Utambulisho wa Mwanafunzi
 created: "2026-10-13T05:45:00-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 type: concept
 foundations: [agency, learner-identity]
 discipline: [stem education]
@@ -10,7 +10,7 @@ confidence: high
 connected_faqs: [how-ai-impacts-students]
 level: [adult learning]
 translation_of: concepts/learner-identity
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -87,7 +87,7 @@ Utambulisho wa mwanafunzi ni mwenzake **wa upande wa mwanafunzi** wa utambulisho
 
 ## Viungo
 
-Utambulisho wa mwanafunzi unaungana na [[agency]] (utambulisho unatekelezwa kupitia uandishi wa wakala), [[self-efficacy]] (imani za uwezo zinazodumisha utambulisho), [[motivation]] na [[self-determination-theory]] (uundaji wa utambulisho unatimiza mahitaji ya uhuru na uwezo), [[student-experience]] na [[student-engagement]], na [[stem-education]] (ambapo utambulisho wa taaluma ni matokeo muhimu na kitabiri wa kudumu). Pia unaundwa na [[situated-learning]] na [[critical-pedagogy]] (utambulisho kama ushiriki na kama majadiliano yenye nguvu) na unaungana na [[authentic-assessment]] (kazi zinazowaruhusu wanafunzi kutenda na hivyo kudai utambulisho). Uhusiano wake wa [[higher-ed]] na [[k-12]] unahusu shule na maandalizi ya kitaalama.
+Utambulisho wa mwanafunzi unaungana na [[agency]] (utambulisho unatekelezwa kupitia uandishi wa wakala), [[self-efficacy]] (imani za uwezo zinazodumisha utambulisho), [[motivation]] na [[self-determination-theory]] (uundaji wa utambulisho unatimiza mahitaji ya uhuru na uwezo), [[student-experience]] na [[student-engagement]], na [[stem-education]] (ambapo utambulisho wa taaluma ni matokeo muhimu na kitabiri wa kudumu). Pia unaundwa na [[situated-learning]] na [[critical-pedagogy]] (utambulisho kama ushiriki na kama majadiliano yenye nguvu) na unaungana na [[authentic-assessment]] (kazi zinazowaruhusu wanafunzi kutenda na hivyo kudai utambulisho). Uhusiano wake wa [[higher-ed]] na [[k-12]] unahusu shule na maandalizi ya kitaalama. Dhana mbili ziko karibu nayo zaidi: [[belonging|uhusika]] — iwapo mwanafunzi anahesabiwa kama mwanachama wa jumuiya ambayo utambulisho wake unatolewa — na [[mindset|mwelekeo wa mawazo]] — iwapo uwezo ambao utambulisho unategemea unachukuliwa kama unaoweza kukuza.
 
 ## Dhana Potofu za Kawaida
 

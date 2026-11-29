@@ -1,7 +1,7 @@
 ---
 title: 学习设计
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role]
 pedagogy: [scaffolding]
@@ -12,7 +12,7 @@ connected_faqs: [top-10-findings-ai-education-instructors, incorporating-ai-lite
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library]
 translation_of: concepts/learning-design
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -56,7 +56,7 @@ connected_articles: [roy-aila-lesson-planning-teacher-choices-2026, powerful-lea
 
 **人工智能辅助的内容创建**是最直接具有变革性的应用。**[[curriculum-as-code-instructional-design-2026|Curriculum as Code]]**提出一个把生成式人工智能与 LaTeX 和 Python 整合以自动化[[stem-education|STEM]]材料创建的六阶段架构，在 8 个模块与 28 个项目情境上验证，学生质量评分 8.5–9.9/10。**[[instructional-agents-multi-agent-course-gen|Instructional Agents]]**使用一个围绕 ADDIE 模型结构化的多代理框架，由基于角色的代理（教学教师、教学设计者、课程协调者）协作生成完整课程材料。**[[courseblueprint-adaptive-video-generation|CourseBlueprint]]**提供一个结构化的流水线，用于基于课程语料的适应性[[pedagogy|教学]][[video-education|视频生成]]，表明显性的教学结构 — 而非只是人工智能熟练度 — 对教育内容生成至关重要。[[generative-ai|生成式人工智能]]平台还能在其产出的内容中体现学习设计原则：[[ai-modeling-problem-generation-platform-2026|一个生成数学建模问题的人工智能平台]]把既定设计原则与[[rag|检索增强生成]]相结合，通过 ADDIE 方法开发出有教学依据的任务与推荐，这是常规内容生成器所缺乏的。然而，这类人工智能辅助内容与课程生成的回报受教师自身专长所中介：[[choi-teacher-ai-interaction-lesson-design-2026|Choi 等人（2026）]]发现，经验丰富的教师批判性地把人工智能生成的课程想法适配于学生与情境（重新提问并扩充输出），而新手倾向于直接接受人工智能的建议 — 因此人工智能内容工具的教学价值取决于教师的经验与人工智能熟练度，而非工具本身。对[[wang-teacher-ai-co-design-review-2026|教师—人工智能协同设计学习任务]]（Wang、Liu 与 Islam 2026）的系统综述在 28 项研究（2015–2025）上于规模层面确认了这一模式：GenAI 主要用于课程规划、提示生成与创意构想，而主导的协作模式是人工智能作为助手/内容生成者，而非更完整的共同设计者 — 其中效率、响应性、[[creativity]]与[[equity-in-ai-education|公平]]反复作为可供性出现。[[talebzadeh-ai-group-activity-roles-2026|Talebzadeh（2026）]]为小组活动设计锐化了教师专长发现：无论对人工智能熟悉程度如何，经验丰富的教师在人工智能设计的合作活动中比新手产出更丰富、更具协同、更对齐 ZPD 的角色架构，把“教学提示素养”框定为把人工智能输出转化为有效[[collaborative-learning|差异化小组学习]]的杠杆。
 
-Aila 试验为这一模式给出了一个备课时间的数字。在其随机化的小学中，教师用该工具备每周课花 2.51 小时，而不用则花 3.32 小时，然而中位教师只有 21% 到 40% 的课程是从零开始设计的，而这正是从零开始的工具所针对的情形（[[roy-aila-lesson-planning-teacher-choices-2026|Roy 等，2026]]）。
+Aila 试验为这一模式给出了一个备课时间的数字。在其随机化的[[primary-education|小学]]中，教师用该工具备每周课花 2.51 小时，而不用则花 3.32 小时，然而中位教师只有 21% 到 40% 的课程是从零开始设计的，而这正是从零开始的工具所针对的情形（[[roy-aila-lesson-planning-teacher-choices-2026|Roy 等，2026]]）。
 
 生成材料不足之处在于课程契合：七名数学教师给人工智能生成的[[productive-failure|生产性失败]]问题在总体质量上接近人类出的题（M = 17.19 对 17.43/25），但在课程对齐上更低（M = 2.57 对 3.29），因此生成的问题仍需在长度、[[reading-education|阅读水平]]与视觉上编辑（[[rhaimi-productivemath-2025|Rhaimi 等人（2025）]]）。
 
@@ -128,7 +128,7 @@ Fowlin 等人（2026）为决定人工智能在哪里进场增加了一个操作
 
 在 Zhang 及其同事的综述中，设计对效应的调节作用大于技术本身：同样的生成式 AI 能力，在学习者主导时产生 g = 0.92，在自主运行时产生 g = 0.34。因此交互模式是一项设计决策，而不是工具的一项属性（[[zhang-genai-l2-learning-meta-analysis-2026|Zhang 等人，2026]]）。
 
-**一个反思性学习的设计与审计循环。** [[bubnys-sustainable-ai-reflective-learning-2026|Bubnys 等人（2026）]] 提出 SAREL——规定所要的反思能力与一个非 AI 对照项；分配学习者控制以及一条等效的可及路径；要求反思与核验；在学习之外连同公平、工作量与资源使用一起评价；把证据回灌进重新设计——以此把 AI 支持的反思保持为一个比较性的设计问题，而不是采用所带来的假定收益。这五个阶段是一份未经检验的作者提议，用于提出正确的问题，而不是一种被检验过的方法。
+**一个反思性学习的设计与审计循环。** [[bubnys-sustainable-ai-reflective-learning-2026|Bubnys 等人（2026）]] 提出 SAREL——规定所要的反思能力与一个非 AI 对照项；分配[[agency|学习者控制]]以及一条等效的可及路径；要求反思与核验；在学习之外连同公平、工作量与资源使用一起评价；把证据回灌进重新设计——以此把 AI 支持的反思保持为一个比较性的设计问题，而不是采用所带来的假定收益。这五个阶段是一份未经检验的作者提议，用于提出正确的问题，而不是一种被检验过的方法。
 
 **为课程之上与之下的层次而设计。** 一门课程是一个更大系统中的一个层次：其中的学习者带着[[prior-knowledge|先备知识]]与课外义务进入，而周围的机构设定工作量、采购与评估规则。[[learning-environments-as-systems|作为系统的学习环境]]命名了那种把这些层次当作相互作用来对待的立场，于是课程层面所选的工具要对照机构的约束与学习者的实际情况来核查，而不是仿佛课程是封闭的来评价它。
 

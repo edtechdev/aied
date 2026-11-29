@@ -1,7 +1,7 @@
 ---
 title: 학습자 정체성
 created: "2026-08-27T08:10:00-04:00"
-updated: "2026-11-08T00:14:58-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 type: concept
 foundations: [agency, learner-identity]
 discipline: [stem education]
@@ -10,7 +10,7 @@ confidence: high
 connected_faqs: [how-ai-impacts-students]
 level: [adult learning]
 translation_of: concepts/learner-identity
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -82,7 +82,7 @@ connected_articles: [ting-ai-learning-ownership-purpose-2026, guarded-adoption-g
 
 ## 연결
 
-학습자 정체성은 [[agency]](정체성은 행위자적 저자 행위를 통해 행사됩니다), [[self-efficacy]](정체성을 유지하는 유능감 믿음), [[motivation]]과 [[self-determination-theory]](정체성 형성은 자율성과 유능감의 욕구를 충족시킵니다), [[student-experience]]와 [[student-engagement]], 그리고 [[stem-education]](그곳에서 학문적 정체성이 지속의 핵심 결과이자 예측 변수입니다)과 연결됩니다. 이것은 또한 [[situated-learning]]과 [[critical-pedagogy]](참여로서의 정체성, 그리고 권력으로 점철된 협상으로서의 정체성)에 의해 형성되고, [[authentic-assessment]](학습자가 수행하고 따라서 정체성을 주장할 수 있게 하는 과제들)와 연결됩니다. 이의 [[higher-ed]] 및 [[k-12]] 관련성은 학교 교육과 직업적 준비를 모두 아우릅니다.
+학습자 정체성은 [[agency]](정체성은 행위자적 저자 행위를 통해 행사됩니다), [[self-efficacy]](정체성을 유지하는 유능감 믿음), [[motivation]]과 [[self-determination-theory]](정체성 형성은 자율성과 유능감의 욕구를 충족시킵니다), [[student-experience]]와 [[student-engagement]], 그리고 [[stem-education]](그곳에서 학문적 정체성이 지속의 핵심 결과이자 예측 변수입니다)과 연결됩니다. 이것은 또한 [[situated-learning]]과 [[critical-pedagogy]](참여로서의 정체성, 그리고 권력으로 점철된 협상으로서의 정체성)에 의해 형성되고, [[authentic-assessment]](학습자가 수행하고 따라서 정체성을 주장할 수 있게 하는 과제들)와 연결됩니다. 이의 [[higher-ed]] 및 [[k-12]] 관련성은 학교 교육과 직업적 준비를 모두 아우릅니다. 학습자 정체성에 가장 가까이 있는 두 가지 구성 개념이 있습니다. 첫째는 [[belonging|소속감]]으로, 학생이 제공되는 정체성의 공동체 구성원으로 간주되는지를 뜻합니다. 둘째는 [[mindset|마인드셋]]으로, 정체성이 기대는 능력이 발달 가능한 것으로 취급되는지를 뜻합니다.
 
 ## 흔한 오해
 

@@ -8,7 +8,7 @@ assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
 translation_of: concepts/theories-and-frameworks
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ ai_assist:
     role: translation
     date: "2026-11-22"
     agent: hermes-agent
-updated: "2026-11-23T13:15:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 connected_concepts: [bloom-taxonomy, item-response-theory, learning-sciences, learning-theories, limitations-in-aied-research, philosophy-of-ai-in-education, research-methods-aied, technology-acceptance-model, theory-development-aied, tpack, universal-design-for-learning]
 connected_articles: [genai-chatbots-language-learning-affordances-review-2026, ai-game-based-learning-systematic-review-2026, rismanchian-ai-education-four-decades-aixed-2026, educating-minds-generative-ai-2026, activity-theory-teacher-pd-ai-agent-design-2026, activity-theory-teachers-adoption-ai-sem-2026, generativism-learning-theory, learning-with-machines-toward-a-theory-of-epistemic-co-agency, absent-cognitive-baseline-2026, yan-agentivism-learning-theory-ai-2026, ai-literacy-instrument-development-systematic-review-2026, mishra-control-vs-agency-history-2025, wells-genai-research-assistant-sociology-2026]
 ---
@@ -64,7 +64,7 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 - **[[community-of-inquiry|مجتمع الاستقصاء]]** — الحضورات الاجتماعية والمعرفية والتعليمية التي تجعل التجربة عبر الإنترنت ناجحة؛ وهي نظرية للتجربة وإطار تصميم في الوقت ذاته.
 - **[[self-determination-theory|نظرية تحديد الذات]]** — الاستقلالية والكفاءة والانتماء كشروط دافعية سابقة. وهي التفسير الذي يُقدَّم غالبًا عندما يرفع استخدام الذكاء الاصطناعي المشاركة دون رفع التعلّم.
 - **[[cognitive-psychology|المعرفية]]** — معالجة المعلومات، والذاكرة العاملة، والتباعد بين الشعور بالتعلّم والتعلّم الفعلي.
-- **نظرية الإدراك الاجتماعي (الدفء والكفاءة)** — مستوردة من الإدراك الاجتماعي وبحوث الروبوتات الخدمية، وهي تؤطّر كيف يحكم المستخدمون على مصداقية [[agentic-ai|وكيل الذكاء الاصطناعي]]: فالكفاءة المُدركة تنبّأت بمصداقية تغذية ChatGPT الراجعة تنبّؤًا مباشرًا، بينما عمل الدفء عبر التعاطف الشبيه بالبشر فحسب (SEM، 230 طالبًا؛ [[chatgpt-feedback-credibility-perceived-learning|Pérez-López وآخرون (2026)]])
+- **نظرية الإدراك الاجتماعي (الدفء والكفاءة)** — مستوردة من الإدراك الاجتماعي وبحوث الروبوتات الخدمية، وهي تؤطّر كيف يحكم المستخدمون على مصداقية [[agentic-ai|وكيل الذكاء الاصطناعي]]: فالكفاءة المُدركة تنبّأت بمصداقية تغذية ChatGPT الراجعة تنبّؤًا مباشرًا، بينما عمل الدفء عبر [[empathy|التعاطف الشبيه بالبشر]] فحسب (SEM، 230 طالبًا؛ [[chatgpt-feedback-credibility-perceived-learning|Pérez-López وآخرون (2026)]])
 - **اقتُرحت فئة رابعة من الإتاحات ولم تُختبر.** بترميز 24 دراسة مقابل مخطط إتاحات ثلاثي الأجزاء، وجد المراجعون أن الاندماج والسلامة والكفاءة الذاتية لم تنطبق على الفئات التقنية أو [[pedagogy|التربوية]] أو الاجتماعية، فاقترحوا إتاحات عاطفية مؤسَّسة على الحتمية التبادلية عند Bandura ([[genai-chatbots-language-learning-affordances-review-2026|Lopez وArabadzhy (2026)]]).
 
 ## نماذج المتعلّم وعملية التعلّم
@@ -81,7 +81,7 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 
 - **[[tpack|TPACK]]** — معرفة المعلم التي تمزج التقنية والبيداغوجيا والمحتوى؛ وهي الإطار الافتراضي لدراسات الذكاء الاصطناعي الموجهة للمعلمين.
 - **[[bloom-taxonomy|تصنيف بلوم]]** — المفردات المشتركة للطلب المعرفي للمهام، تُستخدم لترميز المفردات ولترتيبها على حد سواء؛ وقد صار في تعليم الذكاء الاصطناعي مشكلة قياس بقدر ما هو مشكلة تصميم.
-- **[[technology-acceptance-model|نماذج التبنّي]]** — النية كدالة للفائدة المُدركة وسهولة الاستخدام. مستخدمة استخدامًا واسعًا إلى حد أن اعتماد المجال على النية بدلًا من السلوك نقد قائم.
+- **[[technology-acceptance-model|نماذج التبنّي]]** — النية كدالة للفائدة المُدركة وسهولة الاستخدام. مستخدمة استخدامًا واسعًا إلى حد أن اعتماد المجال على النية بدلًا من السلوك نقد قائم. [[theory-of-planned-behavior|نظرية السلوك المخطَّط]] هي النصف الآخر من تلك العائلة: فهي تحتفظ بالتوقع الاجتماعي الذي تُسقطه نماذج التبني، وتفسّر فجوات النية والسلوك التي لا تكفي الفائدة المُدركة وحدها لتفسيرها.
 - **نموذج تأكيد التوقّع (ECM)** — الرضا بوصفه تحقق التوقعات السابقة، مع المواصلة لا التبنّي الأول نتيجةً. في تجربة فصل دراسي واحد لمنهج طرق علم الاجتماع مع 24 طالبًا جامعيًا، صنّف 87% Copilot بأنه جيد أو ممتاز وأوصى به 91%، لكن 57% فقط نووا مواصلته ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). والفجوة هي محور النموذج: فالمستخدم الراضي قد يختار مع ذلك عدم العودة، لذا يحتاج الرضا والمواصلة قياسين منفصلين.
 - **[[icap-framework|ICAP]]** — يُرتّب الانخراط على أنه سلبي ونشط وبنّاء وتفاعلي؛ نافع للسؤال عما يتيحه فعلًا [[student-ai-interaction|تفاعل مع الذكاء الاصطناعي]].
 - **[[samr-model|SAMR]]** — من الاستبدال إلى إعادة التعريف. شائع كحكاية نضج، وضعيف كأداة قياس.

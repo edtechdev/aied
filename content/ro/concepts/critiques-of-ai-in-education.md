@@ -58,6 +58,14 @@ Un al doilea grup atacă vocabularul, nu mașinăria. Wang și Jin citesc docume
 
 Un al treilea grup mută atenția de la instrument la infrastructura din jurul său. Watson, Morgner și Brezovec tratează IA generativă ca o infrastructură mediatoare a sensului și-i numesc mecanismul *transducție semantică*: reformatarea unei cerințe educaționale — un prompt, un brief, [[rubrics|o rubrică]], o întrebare de examen, un gen sau o politică — într-o formă plauzibilă din punct de vedere comunicativ ([[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner și Brezovec (2026)]]). Deoarece transducția este selectivă, poate include sau excluze. Trei locuri revin: decalajele de acces și de capabilitate, derecunoașterea prin șabloane despre cum sună un răspuns bun sau un student bun, și deriva normativă a ceea ce este considerată pedagogia. Excluderea este adesea un clește și nu o interdicție — instituțiile cresc așteptările legate de ritm, finisaj și fluență idiomatică, strâns în același timp regimurile de autenticitate.
 
+## Care este justificarea de proiectare, pe baza dovezilor
+
+Omologul empiric al acestor critici conceptuale este o revizuire sistematică a 170 de lucrări despre IA agentică în educație, codificate după titluri și rezumate pe 23 de dimensiuni ([[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al. (2026)]]). Constatările din partea critică descriu un domeniu care pornește de la capacitatea tehnică, nu de la o nevoie documentată. Aproape jumătate dintre lucrări justifică dezvoltarea prin valorificarea capacităților IA (49,4%) sau prin creșterea implicării (47,6%), în timp ce echitatea apare în doar 9,4%. Teoria lipsește în mare măsură: 90,0% nu se raportează la nicio teorie a învățării.
+
+Calitatea dovezilor este subțire. Doar 5 lucrări (2,9%) îndeplinesc criteriile dovezilor puternice — design experimental sau cvasi-experimental, grup de comparație și eșantion adecvat; 73,5% oferă dovezi slabe. Grupurile de comparație apar în doar 11,2% dintre lucrări, mărimile efectului în 9,4%, iar 61,8% nu numesc nicio provocare. Doar 18,2% identifică o lacună în cercetarea anterioară înainte de a propune o soluție, iar 23,5% raportează consultarea profesorilor sau studenților.
+
+Un studiu bine proiectat poate să nu returneze nimic. Un [[rct|RCT]] înregistrat cu 8.647 de elevi din 105 școli primare rurale din China a comparat CAL [[adaptive-learning|adaptiv]] condus de IA cu o versiune neadaptivă pereche și cu absența CAL, și nu a găsit niciun avantaj pentru brațul cu IA ([[ma-ai-cal-rct-rural-china-2026|Ma et al. (2026)]]). Nulul său precis arată că o metodă riguroasă nu garantează un beneficiu care să merite adoptarea.
+
 ## Stabilirea agendei, inovația simulată și proiectarea experimentală a viitorului
 
 Alți critici se uită la cine stabilește termenii. Fajardo-Ramos, Chiappe și Martínez-Pérez susțin că tehnologia educațională produce în mod repetat „inovație simulată” — modernizare simbolică fără direcție pedagogică — și se întreabă dacă educația poate stabili agenda pentru IA în loc să continue să se adapteze la ea ([[fajardo-ramos-teacher-education-ai-agenda-2026|Fajardo-Ramos, Chiappe și Martínez-Pérez (2026)]]). Williamson și colaboratorii studiază mașinăria politicii, nu aula, numind „proiectarea experimentală a viitorului” modul de guvernanță anticipatoare în care vorbirea orientată spre viitor despre IA se transformă în proiecte pilot, prototipuri și achiziții ([[williamson-experimental-futuring-ai-prototyping-governance-2026|Williamson et al. (2026)]]). Tlili și colaboratorii pun față în față o lectură tehnoptimistă și una realist-criticală a resurselor educaționale deschise și refuză să aleagă între ele ([[tlili-double-edged-sword-oer-generative-ai-2026|Tlili et al. (2026)]]).
@@ -69,6 +77,16 @@ Alții susțin argumentul civic: că modelul dominant de utilizare sacrifică pr
 Mișcarea comună este de a trata adoptarea ca o decizie politică și filosofică, nu ca una tehnică. Cerința comună este ca educația să-și stabilească propria agendă. Unde diverg criticile este în ceea ce ar trebui să înlocuiască aranjamentul actual: abordările enactiviste vor ca participarea întrupată să fie restabilită, cele inspirate de pedagogia critică vor ca puterea să devină vizibilă, cele infrastructurale vor ca selecția să fie contestabilă, iar cele privind sustenabilitatea vor ca valoarea durabilă a învățării să fie pusă înaintea eficienței ([[komodromos-generative-ai-pedagogical-sustainability-2026|Komodromos (2026)]]).
 
 Aceste argumente sunt și ele în tensiune cu auto-critica proprie a domeniului. Problemele metodologice documentate în [[limitations-in-aied-research]] — dimensiuni de efect meta-analitice umflate, incoerența constructului, viteza cu care rezultatele îmbătrânesc — vorbesc despre calitatea dovezilor. Aceste argumente vorbesc despre scopurile pentru care sunt folosite dovezile. Un studiu riguros asupra unei întrebări greșite nu le răspunde.
+
+## Implicații pentru practică
+
+Acestea decurg din argumentele de mai sus, nu de la critici, care în mare parte refuză să prescrie. Fiecare este o întrebare de pus propriului context.
+
+- **Profesori.** Întrebați-vă dacă un instrument schimbă ce trebuie să facă studenții sau doar cât de repede fac asta. Prima este o decizie de predare; a doua este o decizie despre volumul de muncă deghizată în prima.
+- **Responsabili de dezvoltarea personalului didactic.** Puneți trei întrebări în revizuirea cursului: cine a decis că acest instrument își are locul aici, la ce nevoie răspunde și ce nu mai predă cursul odată ce instrumentul face acea parte.
+- **Administratori.** Cereți dovezi ale nevoii înainte de achiziție; în revizuirea domeniului însuși, capacitatea și implicarea au justificat dezvoltarea mult mai des decât echitatea.
+- **Personalul de guvernanță.** Consemnați de ce a fost ales un furnizor sau un model acolo unde personalul poate citi, întrucât dependența de furnizori este un argument despre cine decide.
+- **Cercetători.** Tratați fiecare critică ca pe o ipoteză despre instituții, nu ca pe o premisă, și proiectați studii care ar putea-o arăta falsă.
 
 ## Ce nu rezolvă criticile
 

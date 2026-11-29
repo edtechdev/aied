@@ -1,7 +1,7 @@
 ---
 title: "Identité de l'apprenant"
 created: "2026-08-27T08:10:00-04:00"
-updated: "2026-11-15T11:59:25-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 type: concept
 foundations: [agency, learner-identity]
 discipline: [stem education]
@@ -10,7 +10,7 @@ confidence: high
 connected_faqs: [how-ai-impacts-students]
 level: [adult learning]
 translation_of: concepts/learner-identity
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -85,7 +85,7 @@ L'identité de l'apprenant est la contrepartie **tournée vers l'étudiant** de 
 
 ## Connexions
 
-L'identité de l'apprenant se relie à l'[[agency|autonomie]] (l'identité se met en acte par une paternité agissante), au [[self-efficacy|sentiment d'efficacité personnelle]] (les croyances en ses capacités qui soutiennent l'identité), à la [[motivation|motivation]] et à la [[self-determination-theory|théorie de l'autodétermination]] (la formation de l'identité satisfait les besoins d'autonomie et de compétence), à l'[[student-experience|expérience étudiante]] et à l'[[student-engagement|engagement des étudiants]], et à l'[[stem-education|enseignement des STIM]] (où l'identité disciplinaire est un résultat clé et un prédicteur de la persévérance). Elle est aussi façonnée par l'[[situated-learning|apprentissage situé]] et la [[critical-pedagogy|pédagogie critique]] (l'identité comme participation et comme négociation chargée de pouvoir) et se relie à l'[[authentic-assessment|évaluation authentique]] (des tâches qui laissent les apprenants performer et ainsi revendiquer une identité). Sa pertinence pour l'[[higher-ed|enseignement supérieur]] et l'[[k-12|enseignement primaire et secondaire]] couvre à la fois la scolarité et la préparation professionnelle.
+L'identité de l'apprenant se relie à l'[[agency|autonomie]] (l'identité se met en acte par une paternité agissante), au [[self-efficacy|sentiment d'efficacité personnelle]] (les croyances en ses capacités qui soutiennent l'identité), à la [[motivation|motivation]] et à la [[self-determination-theory|théorie de l'autodétermination]] (la formation de l'identité satisfait les besoins d'autonomie et de compétence), à l'[[student-experience|expérience étudiante]] et à l'[[student-engagement|engagement des étudiants]], et à l'[[stem-education|enseignement des STIM]] (où l'identité disciplinaire est un résultat clé et un prédicteur de la persévérance). Elle est aussi façonnée par l'[[situated-learning|apprentissage situé]] et la [[critical-pedagogy|pédagogie critique]] (l'identité comme participation et comme négociation chargée de pouvoir) et se relie à l'[[authentic-assessment|évaluation authentique]] (des tâches qui laissent les apprenants performer et ainsi revendiquer une identité). Sa pertinence pour l'[[higher-ed|enseignement supérieur]] et l'[[k-12|enseignement primaire et secondaire]] couvre à la fois la scolarité et la préparation professionnelle. Deux construits en sont les plus proches : l'[[belonging|appartenance]] — si l'apprenant compte comme membre de la communauté dont l'identité est proposée — et l'[[mindset|état d'esprit]] — si la capacité sur laquelle repose l'identité est traitée comme développable.
 
 ## Idées fausses courantes
 

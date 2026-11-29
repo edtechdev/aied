@@ -58,6 +58,14 @@ En annen klynge angriper ordforrådet snarere enn maskineriet. Wang og Jin leser
 
 En tredje klynge flytter oppmerksomheten fra verktøyet til infrastrukturen rundt det. Watson, Morgner og Brezovec behandler generativ AI som meningsformidlande infrastruktur og gir mekanismen navnet *semantisk transduksjon*: omdanningen av en utdanningsetterspørsel — en prompt, en oppgavetekst, en [[rubrics|rubrikk]], et eksamensspørsmål, en sjanger eller en policy — til en kommunikativt plausibel form ([[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner og Brezovec (2026)]]). Fordi transduksjon er selektiv, kan den inkludere eller ekskludere. Tre steder gjentar seg: tilgangs- og kompetanseklyfter, feilgjenkjenning gjennom maler for hvordan et godt svar eller en god elev lyder, og normativ drift i hva pedagogikk tas for å bety. Ekskluderingen er ofte en tang snarere enn et forbud — institusjoner hever forventningene til tempo, polering og idiomatisk flyt samtidig som de strammer autentisitetsregimene.
 
+## Hva designrasjonalet er, sett mot evidensen
+
+Den empiriske motparten til disse konseptuelle kritikkene er en systematisk gjennomgang av 170 artikler om agentisk AI i utdanning, kodet fra titler og sammendrag langs 23 dimensjoner ([[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al. (2026)]]). Funnene på kritikersiden beskriver et felt som bygger på teknisk kapasitet snarere enn dokumentert behov. Nesten halvparten av artiklene begrunner utvikling med å utnytte AI-kapasiteter (49,4%) eller øke engasjement (47,6%), mens rettferdighet bare forekommer i 9,4%. Teori mangler i stor grad: 90,0% forholder seg ikke til noen læringsteori.
+
+Kvaliteten på evidensen er tynn. Bare 5 artikler (2,9%) oppfyller kriteriene for sterk evidens — eksperimentelt eller kvasi-eksperimentelt design, sammenligningsgruppe og tilstrekkelig utvalg; 73,5% gir svak evidens. Sammenligningsgrupper forekommer i bare 11,2% av artiklene, effektstørrelser i 9,4%, og 61,8% nevner ingen utfordring i det hele tatt. Bare 18,2% identifiserer et hull i tidligere forskning før de foreslår en løsning, og 23,5% rapporterer at de har rådført seg med lærere eller elever.
+
+En godt designet studie kan også gi ingenting. En registrert [[rct|RCT]] med 8 647 elever ved 105 skoler på den kinesiske landsbygda sammenlignet AI-styrt [[adaptive-learning|adaptiv]] CAL med en matchet ikke-adaptiv versjon og med ingen CAL, og fant ingen fordel for AI-gruppen ([[ma-ai-cal-rct-rural-china-2026|Ma et al. (2026)]]). Den presise nullen viser at streng metode ikke garanterer en gevinst som er verdt å ta i bruk.
+
 ## Agendasetting, simulert innovasjon og eksperimentell fremtidsskaping
 
 Andre kritikere ser på hvem som fastsetter vilkårene. Fajardo-Ramos, Chiappe og Martínez-Pérez hevder at utdanningsteknologien gjentatte ganger produserer «simulert innovasjon» — symbolsk modernisering uten pedagogisk retning — og spør om utdanningen kan sette agendaen for AI snarere enn å fortsette å tilpasse seg den ([[fajardo-ramos-teacher-education-ai-agenda-2026|Fajardo-Ramos, Chiappe og Martínez-Pérez (2026)]]). Williamson og kollegaer studerer politikkens maskineri snarere enn klasserommet, og gir navnet «eksperimentell fremtidsskaping» til den antisiperende styringsformen der fremtidsorientert tale om AI omdannes til piloter, prototyper og anskaffelser ([[williamson-experimental-futuring-ai-prototyping-governance-2026|Williamson et al. (2026)]]). Tlili og kollegaer setter en teknoptimistisk og en kritisk-realistisk lesning av åpne læressurser side om side og avstår fra å velge mellom dem ([[tlili-double-edged-sword-oer-generative-ai-2026|Tlili et al. (2026)]]).
@@ -69,6 +77,16 @@ Andre fremmer det samfunnsborgerlige argument: at det dominerende bruksmønstere
 Det fellestrekket er å behandle adopsjon som en politisk og filosofisk avgjørelse snarere enn en teknisk. Det felleskravet er at utdanningen setter sin egen agenda. Kritikkene divergerer når det gjelder hva som skal erstatte dagens ordning: enaktivistiske redegjørelser ønsker legemliggjort deltakelse gjenopprettet, kritisk-pedagogiske redegjørelser vil ha makt gjort synlig, infrastrukturredegjørelser vil gjøre utvalget omstridbart, og bærekraftsredegjørelser vil ha varig læringsverdi satt foran effektivitet ([[komodromos-generative-ai-pedagogical-sustainability-2026|Komodromos (2026)]]).
 
 Disse argumentene står også i spenning til feltets egen selvkritikk. De metodologiske problemene som er dokumentert på [[limitations-in-aied-research]] — oppblåste metaanalytiske effektstørrelser, konstruktinkoherens, hvor raskt funnene aldres — handler om bevisenes kvalitet. Disse argumentene handler om de formålene bevisene tjener. En grundig studie av feil spørsmål besvarer dem ikke.
+
+## Implikasjoner for praksis
+
+Disse følger av argumentene ovenfor, ikke av kritikerne, som stort sett avstår fra å foreskrive. Hver av dem er et spørsmål å stille til sin egen kontekst.
+
+- **Lærere og undervisere.** Spør om et verktøy endrer hva studentene må gjøre eller bare hvor fort de gjør det. Det første er en undervisningsbeslutning; det andre er en arbeidsbelastningsbeslutning kledd som den første.
+- **Faglig utviklingsansvarlige.** Sett tre spørsmål inn i emnegjennomgangen: hvem bestemte at dette verktøyet hører hjemme her, hvilket behov svarer det på, og hva slutter emnet å undervise i når verktøyet gjør den delen.
+- **Administratorer.** Krev evidens for behov før innkjøp; i feltets egen gjennomgang begrunnet kapasitet og engasjement utvikling mye oftere enn rettferdighet gjorde.
+- **Ansatte i styringen.** Dokumenter hvorfor en leverandør eller modell ble valgt, der ansatte kan lese det, siden avhengighet av leverandører er et argument om hvem som bestemmer.
+- **Forskere.** Behandle hver kritikk som en hypotese om institusjoner snarere enn en premiss, og design studier som kunne vise den falsk.
 
 ## Hva kritikkene ikke avgjør
 

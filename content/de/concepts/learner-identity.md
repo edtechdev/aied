@@ -1,7 +1,7 @@
 ---
 title: Identität der Lernenden
 created: "2026-08-27T08:10:00-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 type: concept
 foundations: [agency, learner-identity]
 discipline: [stem education]
@@ -10,7 +10,7 @@ confidence: high
 connected_faqs: [how-ai-impacts-students]
 level: [adult learning]
 translation_of: concepts/learner-identity
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -86,7 +86,7 @@ Identität der Lernenden ist das **Studierenden zugewandte** Pendant zur Identit
 
 ## Verbindungen
 
-Identität der Lernenden verbindet sich mit [[agency|Handlungsfähigkeit]] (Identität wird durch agentische Autorschaft vollzogen), [[self-efficacy|Selbstwirksamkeit]] (Kompetenzüberzeugungen, die Identität aufrechterhalten), [[motivation|Motivation]] und [[self-determination-theory|Selbstbestimmungstheorie]] (Identitätsbildung befriedigt Bedürfnisse nach Autonomie und Kompetenz), [[student-experience|Erleben der Studierenden]] und [[student-engagement|studentischem Engagement]], und [[stem-education|STEM-Bildung]] (wo fachliche Identität ein zentrales Ergebnis und Prädiktor von Persistenz ist). Sie wird auch durch [[situated-learning|situiertes Lernen]] und [[critical-pedagogy|kritische Pädagogik]] geformt (Identität als Partizipation und als machtbeladene Aushandlung) und verbindet sich mit [[authentic-assessment|authentischem Assessment]] (Aufgaben, die Lernenden erlauben zu performen und damit eine Identität zu beanspruchen). Ihre Relevanz für [[higher-ed|Hochschulbildung]] und [[k-12|K-12]] überspannt sowohl Schulbildung als auch professionelle Vorbereitung.
+Identität der Lernenden verbindet sich mit [[agency|Handlungsfähigkeit]] (Identität wird durch agentische Autorschaft vollzogen), [[self-efficacy|Selbstwirksamkeit]] (Kompetenzüberzeugungen, die Identität aufrechterhalten), [[motivation|Motivation]] und [[self-determination-theory|Selbstbestimmungstheorie]] (Identitätsbildung befriedigt Bedürfnisse nach Autonomie und Kompetenz), [[student-experience|Erleben der Studierenden]] und [[student-engagement|studentischem Engagement]], und [[stem-education|STEM-Bildung]] (wo fachliche Identität ein zentrales Ergebnis und Prädiktor von Persistenz ist). Sie wird auch durch [[situated-learning|situiertes Lernen]] und [[critical-pedagogy|kritische Pädagogik]] geformt (Identität als Partizipation und als machtbeladene Aushandlung) und verbindet sich mit [[authentic-assessment|authentischem Assessment]] (Aufgaben, die Lernenden erlauben zu performen und damit eine Identität zu beanspruchen). Ihre Relevanz für [[higher-ed|Hochschulbildung]] und [[k-12|K-12]] überspannt sowohl Schulbildung als auch professionelle Vorbereitung. Am nächsten stehen ihr zwei Konstrukte: [[belonging|Zugehörigkeit]] — ob ein Lernender als Mitglied der Gemeinschaft gilt, deren Identität angeboten wird — und [[mindset|Denkweise]] — ob die Fähigkeit, auf der die Identität beruht, als entwickelbar gilt.
 
 ## Verbreitete Fehlvorstellungen
 

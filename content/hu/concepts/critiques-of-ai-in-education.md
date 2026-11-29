@@ -58,6 +58,14 @@ Egy második csoport nem a gépre, hanem a szókészletre támad. Wang és Jin a
 
 Egy harmadik csoport a figyelmet az eszközről annak körüli infrastruktúrára helyezi át. Watson, Morgner és Brezovec a generatív MI-t jelentés-közvetítő infrastruktúraként kezeli, és mechanizmusát *szemantikus transzdukciónak* nevezi: egy oktatási igény — egy prompt, egy megbízás, a [[rubrics|rubrika]], egy vizsgakérdés, egy műfaj vagy egy politika — kommunikatívan hihető formába való átformálása ([[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner és Brezovec (2026)]]). Mivel a transzdukció szelektív, befogadhat vagy kizárhat. Három hely tér vissza: a hozzáférési és képességi szakadékok, a félreismerés azon sablonokon keresztül, amelyek meghatározzák, hogyan hangzik egy jó válasz vagy egy jó tanuló, és a normatív elcsúszás abban, hogy mit jelent a pedagógia. A kizárás gyakran tilalom helyett kettős nyomás: az intézmények egyszerre emelik a tempóra, a kidolgozottságra és az idiomatikus folyékonyságra vonatkozó elvárásokat, miközben szigorítják az autentikusság rendszereit.
 
+## Mit mond a bizonyíték a tervezési logikáról
+
+E kritikák empirikus megfelelője egy szisztematikus áttekintés 170, az oktatásban használt ágens MI-ről szóló tanulmányról, amelyeket címek és absztraktok alapján 23 dimenzió mentén kódoltak ([[raman-agentic-ai-design-logic-evidence-theory-2026|Raman és mtsai. (2026)]]). Kritikai oldali megállapításai egy olyan mezőt írnak le, amely technikai képességekre, nem pedig dokumentált szükségletre épít. A tanulmányok csaknem fele az MI-képességek kiaknázásával (49,4%) vagy az elköteleződés fokozásával (47,6%) indokolja a fejlesztést, míg a méltányosság csak 9,4%-ban jelenik meg. Az elmélet nagyrészt hiányzik: 90,0% egyetlen tanuláselméletet sem alkalmaz.
+
+A bizonyítékok minősége vékony. Mindössze 5 tanulmány (2,9%) felel meg az erős bizonyíték kritériumainak — kísérleti vagy kvázi-kísérleti elrendezés, összehasonlító csoport és megfelelő minta; 73,5% gyenge bizonyítékot nyújt. Összehasonlító csoportok a tanulmányok mindössze 11,2%-ában jelennek meg, hatásméretek 9,4%-ban, és 61,8% egyáltalán nem nevez meg kihívást. Csak 18,2% azonosít korábbi kutatási hiányt, mielőtt megoldást javasolna, és 23,5% számol be arról, hogy tanárokat vagy diákokat kérdezett meg.
+
+Egy jól megtervezett kísérlet is hozhat semmit. Egy regisztrált [[rct|RCT]] 8 647 tanulóval 105 kínai vidéki általános iskolában összehasonlította a MI-vezérelt [[adaptive-learning|adaptív]] CAL-t egy illesztett nem adaptív változattal és a CAL hiányával, és nem talált előnyt a MI-kar számára ([[ma-ai-cal-rct-rural-china-2026|Ma és mtsai. (2026)]]). Pontos nulleredménye azt mutatja, hogy a szigorú módszer nem garantál bevezetésre érdemes hasznot.
+
 ## Napirend-foglalás, szimulált innováció és kísérleti jövőformálás
 
 Más kritikusok azt vizsgálják, ki szabja meg a feltételeket. Fajardo-Ramos, Chiappe és Martínez-Pérez szerint az oktatástechnológia ismételten „szimulált innovációt” — szimbolikus modernizálást pedagógiai irányítás nélkül — állít elő, és azt kérdezik, képes-e az oktatás megszabni a MI napirendjét, ahelyett, hogy folyamatosan igazodik hozzá ([[fajardo-ramos-teacher-education-ai-agenda-2026|Fajardo-Ramos, Chiappe és Martínez-Pérez (2026)]]). Williamson és munkatársai az osztályterem helyett a politikai machinériát vizsgálják, és „kísérleti jövőformálásnak” nevezik azt az előrevetítő irányítási módot, amelyben az MI-ről szóló jövőorientált beszédet pilotokká, prototípusokká és beszerzésekké alakítanak ([[williamson-experimental-futuring-ai-prototyping-governance-2026|Williamson és mtsai. (2026)]]). Tlili és mtsai. techno-optimista és kritikai-realista olvasatot állítanak egymás mellé a nyílt oktatási forrásokról, és megtagadják a választást közöttük ([[tlili-double-edged-sword-oer-generative-ai-2026|Tlili és mtsai. (2026)]]).
@@ -69,6 +77,16 @@ Mások a polgári ügyet nyomják: hogy a domináns használati minta feláldozz
 A közös lépés az, hogy az elfogadást technikai, nem politikai és filozófiai döntésként kezeljük. A közös követelés az, hogy az oktatás maga szabja meg napirendjét. Ahol a kritikák eltérnek, az az, mi legyen a jelenlegi szerkezet helyett: az enaktivista elképzelések a megtestesült részvétel helyreállítását, a kritikai pedagógiai elképzelések a hatalom láthatóvá tételét, az infrastruktúraelméletek a szelekció vitathatóvá tételét, a fenntarthatósági elképzelések pedig a tartós tanulási érték hatékonyság elé sorolását kívánják ([[komodromos-generative-ai-pedagogical-sustainability-2026|Komodromos (2026)]]).
 
 Ezek az érvek feszültségben állnak a terület önmagával szembeni bírálatával is. A [[limitations-in-aied-research]] oldalon dokumentált módszertani problémák — a puffult metaanalitikus hatásméretek, a konstruktum-inkoherencia, az eredmények gyors elavulása — a bizonyítékok minőségéről szólnak. Ezek az érvek arról szólnak, milyen célokat szolgálnak a bizonyítékok. Egy alapos tanulmány rossz kérdésre nem válaszol rájuk.
+
+## Következmények a gyakorlatra
+
+Ezek a fenti érvekből következnek, nem a kritikusokból, akik többnyire tartózkodnak az előírástól. Mindegyik kérdés a saját környezetéhez.
+
+- **Oktatók.** Kérdezzék meg, hogy egy eszköz megváltoztatja-e, mit kell a diákoknak tenniük, vagy csak azt, milyen gyorsan teszik. Az első tanítási döntés; a második munkaterhelési döntés az első álarcában.
+- **Oktatófejlesztők.** Tegyenek három kérdést a kurzus felülvizsgálatába: ki döntötte el, hogy ez az eszköz ide tartozik, milyen szükségletre válaszol, és mit hagy fel a kurzus tanítani, amint az eszköz átveszi ezt a részt.
+- **Adminisztrátorok.** Közbeszerzés előtt követeljenek bizonyítékot a szükségletre; a mező saját áttekintésében a képesség és az elköteleződés sokkal gyakrabban indokolta a fejlesztést, mint a méltányosság.
+- **Irányítási munkatársak.** Rögzítsék, miért választottak egy szállítót vagy modellt, olyan helyen, ahol a munkatársak elolvashatják, mert a szállítófüggőség arról szóló érv, hogy ki dönt.
+- **Kutatók.** Kezeljék minden kritikát az intézményekre vonatkozó hipotézisként, nem premisszaként, és tervezzenek olyan vizsgálatokat, amelyek cáfolhatnák.
 
 ## Amit a kritikák nem döntenek el
 

@@ -7,9 +7,9 @@ pedagogy: [learning-theories]
 assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 translation_of: "concepts/theories-and-frameworks"
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
@@ -55,7 +55,7 @@ Tyto teorie vysvětlují mechanismy: pojmenovávají části, které odvádějí
 - **[[community-of-inquiry|Komunita zkoumání]]** — sociální, kognitivní a výukové prezence, které činí online zkušenost funkční; zároveň teorie zkušenosti a designový rámec.
 - **[[self-determination-theory|Teorie sebedeterminace]]** — autonomie, kompetence a sounáležitost jako motivační předpoklady. Často je vysvětlením nabízeným tehdy, když používání AI zvyšuje zapojení, ale ne učení.
 - **[[cognitive-psychology|Kognitivismus]]** — zpracování informací, pracovní paměť a rozpor mezi pocitem učení a skutečným učením.
-- **Teorie sociální percepce (vřelost a kompetence)** — převzatá ze sociální kognice a výzkumu servisních robotů, rámuje, jak uživatelé posuzují důvěryhodnost [[agentic-ai|AI agenta]]: vnímaná kompetence přímo predikovala důvěryhodnost zpětné vazby ChatGPT, zatímco vřelost působila jen přes lidsky podobnou empatii (SEM, 230 studentů; [[chatgpt-feedback-credibility-perceived-learning|Pérez-López et al. (2026)]]).
+- **Teorie sociální percepce (vřelost a kompetence)** — převzatá ze sociální kognice a výzkumu servisních robotů, rámuje, jak uživatelé posuzují důvěryhodnost [[agentic-ai|AI agenta]]: vnímaná kompetence přímo predikovala důvěryhodnost zpětné vazby ChatGPT, zatímco vřelost působila jen přes lidsky podobnou [[empathy|empatii]] (SEM, 230 studentů; [[chatgpt-feedback-credibility-perceived-learning|Pérez-López et al. (2026)]]).
 - **Čtvrtá kategorie afordancí byla navržena, nikoli otestována.** Při kódování 24 studií proti třídílnému schématu afordancí recenzenti zjistili, že zapojení, bezpečí a sebeúčinnost nezapadají do technologické, [[pedagogy|pedagogické]] ani sociální kategorie, a navrhli emocionální afordance zakotvené v Bandurově recipročním determinismu ([[genai-chatbots-language-learning-affordances-review-2026|Lopez & Arabadzhy (2026)]]).
 
 ## Modely žáka a procesu učení
@@ -72,7 +72,7 @@ Tyto teorie vysvětlují mechanismy: pojmenovávají části, které odvádějí
 
 - **[[tpack|TPACK]]** — učitelská znalost, která spojuje technologii, pedagogiku a obsah; výchozí rámec pro studie AI zaměřené na učitele.
 - **[[bloom-taxonomy|Bloomova taxonomie]]** — společná slovní zásoba pro kognitivní náročnost údkolů, používaná ke kódování i k jejich řazení; v AI ve vzdělávání se z ní stal stejně měřicí problém jako designový.
-- **[[technology-acceptance-model|Modely přijetí]]** — záměr jako funkce vnímané užitečnosti a snadnosti použití. Používají se natolik široce, že spoléhání oboru na záměr místo chování je trvalou kritikou.
+- **[[technology-acceptance-model|Modely přijetí]]** — záměr jako funkce vnímané užitečnosti a snadnosti použití. Používají se natolik široce, že spoléhání oboru na záměr místo chování je trvalou kritikou. [[theory-of-planned-behavior|teorie plánovaného chování]] je druhá polovina této rodiny: zachovává sociální očekávání, které modely přijetí vypouštějí, a vysvětluje mezery mezi záměrem a chováním, které vnímaná užitečnost sama vysvětlit nedokáže.
 - **[[icap-framework|ICAP]]** — řadí zapojení jako pasivní, aktivní, konstruktivní, interaktivní; užitečný pro otázku, jaký mód [[student-ai-interaction|interakce s AI]] vlastně umožňuje.
 - **Model potvrzování očekávání (ECM)** — spokojenost jako potvrzení předchozích očekávání, s výslednou proměnnou v pokračování užívání, nikoli v počátečním přijetí. V jednosemestrálním pilotu sociologických metod se 24 vysokoškoláky hodnotilo Copilota dobrým nebo vynikajícím u 87 % a 91 % by ho doporučilo, ale pouze 57 % mělo v plánu ho nadále používat ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). Právě v té mezeře model spočívá: spokojený uživatel se může rozhodnout se vrátit nechtít, takže spokojenost a pokračování užívání je třeba měřit odděleně.
 - **[[samr-model|SAMR]]** — od substituce k redefinici. Oblíbený jako příběh zralosti, slabý jako měřicí nástroj.

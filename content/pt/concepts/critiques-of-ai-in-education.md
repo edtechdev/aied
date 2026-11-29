@@ -58,6 +58,14 @@ Um segundo conjunto ataca o vocabulário e não o maquinário. Wang e Jin leem d
 
 Um terceiro conjunto desloca a atenção da ferramenta para a infraestrutura ao seu redor. Watson, Morgner e Brezovec tratam a IA generativa como infraestrutura mediadora de sentido e nomeiam o seu mecanismo como *transdução semântica*: o reformatamento de uma demanda educacional — um prompt, uma instrução breve, [[rubrics|uma rubrica]], uma questão de exame, um gênero ou uma política — em uma forma comunicativamente plausível ([[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner e Brezovec (2026)]]). Como a transdução é seletiva, pode incluir ou excluir. Três lugares voltam a ocorrer: as divisões de acesso e de capacidade, o reconhecimento equivocado por meio de modelos do que soa como uma boa resposta ou um bom estudante, e a deriva normativa no que se entende por pedagogia. A exclusão é frequentemente uma pinça e não uma proibição — as instituições elevam as expectativas quanto ao ritmo, ao acabamento e à fluência idiomática enquanto apertam, ao mesmo tempo, os regimes de autenticidade.
 
+## Qual é a razão de projeto, segundo as evidências
+
+A contrapartida empírica destas críticas conceituais é uma revisão sistemática de 170 artigos sobre IA agêntica na educação, codificados a partir de títulos e resumos em 23 dimensões ([[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al. (2026)]]). Os seus achados do lado crítico descrevem um campo que constrói a partir da capacidade técnica em vez da necessidade documentada. Quase metade dos artigos justifica o desenvolvimento aproveitando capacidades de IA (49,4%) ou aumentando o envolvimento (47,6%), enquanto a equidade aparece em apenas 9,4%. A teoria está em grande parte ausente: 90,0% não se apoiam em nenhuma teoria da aprendizagem.
+
+A qualidade das evidências é tênue. Apenas 5 artigos (2,9%) cumprem os critérios de evidência forte — desenho experimental ou quase experimental, grupo de comparação e amostra adequada; 73,5% fornecem evidência fraca. Grupos de comparação aparecem em apenas 11,2% dos artigos, tamanhos de efeito em 9,4%, e 61,8% não nomeiam qualquer desafio. Apenas 18,2% identificam uma lacuna na investigação anterior antes de propor uma solução, e 23,5% relatam ter consultado professores ou estudantes.
+
+Um ensaio bem desenhado também pode não devolver nada. Um [[rct|RCT]] registado com 8.647 estudantes em 105 escolas primárias rurais chinesas comparou CAL [[adaptive-learning|adaptativo]] conduzido por IA com uma versão não adaptativa emparelhada e com ausência de CAL, e não encontrou vantagem no braço com IA ([[ma-ai-cal-rct-rural-china-2026|Ma et al. (2026)]]). O seu nulo preciso mostra que um método rigoroso não garante um benefício que valha a adoção.
+
 ## Definição da agenda, inovação simulada e prospectiva experimental
 
 Outras críticas olham para quem define os termos. Fajardo-Ramos, Chiappe e Martínez-Pérez argumentam que a tecnologia educacional produz repetidamente “inovação simulada” — modernização simbólica sem direção pedagógica — e perguntam se a educação pode definir a agenda para a IA em vez de continuar se adaptando a ela ([[fajardo-ramos-teacher-education-ai-agenda-2026|Fajardo-Ramos, Chiappe e Martínez-Pérez (2026)]]). Williamson e colegas estudam a maquinaria das políticas, e não a sala de aula, e nomeiam “prospectiva experimental” o modo de governança antecipatória em que o discurso orientado para o futuro sobre a IA se converte em pilotos, protótipos e aquisições ([[williamson-experimental-futuring-ai-prototyping-governance-2026|Williamson et al. (2026)]]). Tlili e colegas colocam lado a lado uma leitura tecno-otimista e uma leitura do realismo crítico sobre os recursos educacionais abertos, e se recusam a escolher entre elas ([[tlili-double-edged-sword-oer-generative-ai-2026|Tlili et al. (2026)]]).
@@ -69,6 +77,16 @@ Outros insistem no argumento cívico: que o padrão dominante de uso abre mão d
 O movimento comum é tratar a adoção como uma decisão política e filosófica, e não técnica. A exigência comum é que a educação defina a sua própria agenda. Onde as críticas divergem é no que deve substituir o arranjo atual: as abordagens enativistas querem restaurar a participação corporificada, as abordagens da pedagogia crítica querem tornar o poder visível, as abordagens da infraestrutura querem tornar a seleção contestável, e as abordagens da sustentabilidade querem pôr o valor duradouro da aprendizagem à frente da eficiência ([[komodromos-generative-ai-pedagogical-sustainability-2026|Komodromos (2026)]]).
 
 Esses argumentos também estão em tensão com a autocrítica do próprio campo. Os problemas metodológicos documentados em [[limitations-in-aied-research]] — tamanhos de efeito meta-analíticos inflacionados, incoerência de construtos, a velocidade com que os achados envelhecem — dizem respeito à qualidade da evidência. Estes argumentos dizem respeito aos propósitos que a evidência serve. Um estudo rigoroso da pergunta errada não lhes responde.
+
+## Implicações para a prática
+
+Decorrem dos argumentos acima, não dos críticos, que em grande parte se recusam a prescrever. Cada uma é uma pergunta a colocar ao seu próprio contexto.
+
+- **Docentes.** Pergunte se uma ferramenta muda o que os estudantes têm de fazer ou apenas a rapidez com que o fazem. A primeira é uma decisão pedagógica; a segunda é uma decisão sobre carga de trabalho disfarçada de primeira.
+- **Responsáveis pela formação docente.** Coloque três perguntas na revisão do curso: quem decidiu que esta ferramenta pertence a este curso, a que necessidade responde, e o que o curso deixa de ensinar quando a ferramenta faz essa parte.
+- **Administradores.** Exija evidência da necessidade antes da aquisição; na revisão do próprio campo, capacidade e envolvimento justificaram o desenvolvimento muito mais vezes do que a equidade.
+- **Equipas de governação.** Registe por que razão um fornecedor ou modelo foi escolhido num local onde o pessoal o possa ler, uma vez que a dependência de fornecedores é um argumento sobre quem decide.
+- **Investigadores.** Trate cada crítica como uma hipótese sobre instituições e não como uma premissa, e desenhe estudos que a pudessem mostrar falsa.
 
 ## O que as críticas não resolvem
 

@@ -8,9 +8,9 @@ audience: [learners]
 confidence: high
 connected_faqs: [how-ai-impacts-students]
 level: [adult learning]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 translation_of: "concepts/learner-identity"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
@@ -86,7 +86,7 @@ Identitet učenika **okrenut je prema studentu** i pandan je identitetu nastavni
 
 ## Veze
 
-Identitet učenika povezuje se s [[agency|djelotvornošću]] (identitet se ostvaruje kroz djelotvorno autorstvo), [[self-efficacy|samoučinkovitošću]] (uvjerenja o kompetentnosti koja održavaju identitet), [[motivation|motivacijom]] i [[self-determination-theory|teorijom samoodređenja]] (oblikovanje identiteta zadovoljava potrebe za autonomijom i kompetentnošću), [[student-experience|iskustvom studenata]] i [[student-engagement|angažmanom studenata]], te [[stem-education|STEM obrazovanjem]] (gdje je disciplinarni identitet ključni ishod i prediktor ustrajanja). Na njega utječu i [[situated-learning|situirano učenje]] i [[critical-pedagogy|kritička pedagogija]] (identitet kao sudjelovanje i kao pregovaranje prožeto moći), a povezuje se i s [[authentic-assessment|autentičnom procjenom]] (zadaci koji učenicima omogućuju izvedbu i time prisvajanje identiteta). Njegova važnost u [[higher-ed|visokom obrazovanju]] i [[k-12|K-12]] obuhvaća i školovanje i profesionalnu pripremu.
+Identitet učenika povezuje se s [[agency|djelotvornošću]] (identitet se ostvaruje kroz djelotvorno autorstvo), [[self-efficacy|samoučinkovitošću]] (uvjerenja o kompetentnosti koja održavaju identitet), [[motivation|motivacijom]] i [[self-determination-theory|teorijom samoodređenja]] (oblikovanje identiteta zadovoljava potrebe za autonomijom i kompetentnošću), [[student-experience|iskustvom studenata]] i [[student-engagement|angažmanom studenata]], te [[stem-education|STEM obrazovanjem]] (gdje je disciplinarni identitet ključni ishod i prediktor ustrajanja). Na njega utječu i [[situated-learning|situirano učenje]] i [[critical-pedagogy|kritička pedagogija]] (identitet kao sudjelovanje i kao pregovaranje prožeto moći), a povezuje se i s [[authentic-assessment|autentičnom procjenom]] (zadaci koji učenicima omogućuju izvedbu i time prisvajanje identiteta). Njegova važnost u [[higher-ed|visokom obrazovanju]] i [[k-12|K-12]] obuhvaća i školovanje i profesionalnu pripremu. Najbliže njoj stoje dva konstrukta: [[belonging|pripadnost]] — računa li se učenik kao član zajednice čiji se identitet nudi — i [[mindset|mentalitet rasta]] — tretira li se sposobnost na kojoj identitet počiva kao razvojna.
 
 ## Uobičajene zablude
 

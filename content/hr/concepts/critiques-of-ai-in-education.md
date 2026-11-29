@@ -58,6 +58,14 @@ Drugi klaster napada vokabular, a ne strojarje. Wang i Jin čitaju političke do
 
 Treći klaster pomiće pozornost s alata na infrastrukturu koja ga okružuje. Watson, Morgner i Brezovec generativnu umjetnu inteligenciju tretiraju kao infrastrukturu koja posreduje značenje, a njezin mehanizam nazivaju *semantičkom transdukcijom*: ponovnim oblikovanjem obrazovnog zahtjeva — poticaja, brifinga, [[rubrics|rubrike]], ispitnog pitanja, žanra ili politike — u komunikativno uvjerljiv oblik ([[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner i Brezovec (2026.)]]). Budući da je transdukcija selektivna, može uključivati ili isključivati. Tri se mjesta ponavljaju: jazovi u pristupu i sposobnostima, neprepoznavanje na temelju predložaka o tome kako zvuči dobar odgovor ili dobar učenik, te normativni pomak u tome što se smatra pedagogijom. Isključivanje je često kliješta, a ne zabrana — ustanove istovremeno podižu očekivanja o tempu, uglađenosti i idiomatskoj tečnosti dok istodobno oštre režime autentičnosti.
 
+## Što dokazi govore o logici dizajna
+
+Empirijski pandan tim konceptualnim kritikama je sustavni pregled 170 radova o agentnoj AI u obrazovanju, kodiranih iz naslova i sažetaka po 23 dimenzije ([[raman-agentic-ai-design-logic-evidence-theory-2026|Raman i sur. (2026.)]]). Nalazi s kritičke strane opisuju polje koje gradi na tehničkoj sposobnosti, a ne na dokumentiranoj potrebi. Gotovo polovica radova opravdava razvoj iskorištavanjem AI sposobnosti (49,4 %) ili povećanjem angažmana (47,6 %), dok se jednakost pojavljuje u samo 9,4 %. Teorija uglavnom izostaje: 90,0 % ne uključuje nikakvu teoriju učenja.
+
+Kvaliteta dokaza je slaba. Samo 5 radova (2,9 %) zadovoljava kriterije jakih dokaza — eksperimentalni ili kvazieksperimentalni dizajn, usporednu skupinu i odgovarajući uzorak; 73,5 % pruža slabe dokaze. Usporedne skupine pojavljuju se u samo 11,2 % radova, veličine učinka u 9,4 %, a 61,8 % ne navodi nijedan izazov. Samo 18,2 % identificira prazninu u prethodnom istraživanju prije nego predloži rješenje, a 23,5 % izvještava da je konzultiralo učitelje ili učenike.
+
+Ni dobro osmišljen pokus ne mora dati ništa. Registrirani [[rct|RCT]] s 8.647 učenika u 105 ruralnih osnovnih škola u Kini usporedio je AI-vođeni [[adaptive-learning|adaptivni]] CAL s odgovarajućom neadaptivnom verzijom i s nikakvim CAL-om te nije našao prednost za AI krak ([[ma-ai-cal-rct-rural-china-2026|Ma i sur. (2026.)]]). Njegov precizni nulti rezultat pokazuje da stroga metoda ne jamči korist koja je vrijedna uvođenja.
+
 ## Postavljanje agende, simulirana inovacija i eksperimentalno oblikovanje budućnosti
 
 Drugi kritičari gledaju tko postavlja uvjete. Fajardo-Ramos, Chiappe i Martínez-Pérez tvrde da obrazovna tehnologija ponovno proizvodi „simuliranu inovaciju“ — simboličnu modernizaciju bez pedagoškog usmjerenja — i pitaju može li obrazovanje postaviti agendu za umjetnu inteligenciju umjesto da se i dalje prilagođava njoj ([[fajardo-ramos-teacher-education-ai-agenda-2026|Fajardo-Ramos, Chiappe i Martínez-Pérez (2026.)]]). Williamson i suradnici proučavaju političko strojarje, a ne učionicu, te „eksperimentalnim oblikovanjem budućnosti“ nazivaju način anticipacijskog upravljanja u kojem se govor usmjeren prema budućnosti o umjetnoj inteligenciji pretvara u pilote, prototipove i nabavu ([[williamson-experimental-futuring-ai-prototyping-governance-2026|Williamson i sur. (2026.)]]). Tlili i suradnici postavljaju tehnoptimističko i kritičko-realističko čitanje otvorenih obrazovnih resursa jedno uz drugo te odbijaju birati između njih ([[tlili-double-edged-sword-oer-generative-ai-2026|Tlili i sur. (2026.)]]).
@@ -69,6 +77,16 @@ Drugi naglašavaju građanski slučaj: da prevladavajući obrazac upotrebe žrtv
 Zajednički je potez tretirati usvajanje kao političku i filozofsku odluku, a ne tehničku. Zajednički je zahtjev da obrazovanje postavi vlastitu agendu. Razilaze se po tome što bi trebalo zamijeniti sadašnje uređenje: enaktivni pristupi žele vratiti utjelovljeno sudjelovanje, pristupi kritičke pedagogije žele učiniti moć vidljivom, infrastrukturni pristupi žele učiniti odabir osporivim, a pristupi održivosti žele staviti trajnu vrijednost učenja ispred učinkovitosti ([[komodromos-generative-ai-pedagogical-sustainability-2026|Komodromos (2026.)]]).
 
 Ti se argumenti također nalaze u tenziji s vlastitom samokritikom područja. Metodološki problemi dokumentirani na stranici [[limitations-in-aied-research]] — napuhane veličine metaanalitičkih učinaka, nekoherencija konstrukta, brzina kojom nalazi stare — tiču se kvalitete dokaza. Ovi se argumenti tiču svrhe kojoj dokaz služi. Rigorozna studija pogrešnog pitanja ne odgovara na njih.
+
+## Implikacije za praksu
+
+Ove slijede iz gornjih argumenata, a ne iz kritika, koje se uglavnom suzdržavaju od propisivanja. Svaka je pitanje koje treba postaviti vlastitom okruženju.
+
+- **Nastavnici.** Pitajte mijenja li alat ono što učenici moraju učiniti ili samo koliko brzo to čine. Prvo je nastavna odluka; drugo je odluka o radnom opterećenju prerušena u prvu.
+- **Razvojni savjetnici za nastavu.** Uvedite tri pitanja u reviziju kolegija: tko je odlučio da ovaj alat ovdje pripada, kojoj potrebi odgovara i što kolegij prestaje poučavati kad alat preuzme taj dio.
+- **Administracija.** Zahtijevajte dokaz potrebe prije nabave; u pregledu samog polja sposobnost i angažman opravdavali su razvoj mnogo češće od jednakosti.
+- **Osoblje za upravljanje.** Zabilježite zašto je odabran dobavljač ili model na mjestu koje osoblje može čitati, jer ovisnost o dobavljaču argument je o tome tko odlučuje.
+- **Istraživači.** Tretirajte svaku kritiku kao hipotezu o institucijama, a ne kao premisu, i osmišljavajte studije koje bi je mogle opovrgnuti.
 
 ## Što kritike ne rješavaju
 

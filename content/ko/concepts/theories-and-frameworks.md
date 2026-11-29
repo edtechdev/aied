@@ -1,7 +1,7 @@
 ---
 title: 이론과 틀
 created: "2026-09-19T05:40:00-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 type: concept
 foundations: [ai-education, theory-development-aied, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]
@@ -9,7 +9,7 @@ assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
 translation_of: concepts/theories-and-frameworks
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -55,7 +55,7 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 - **[[community-of-inquiry|탐구 공동체]]** — 온라인 경험이 작동하게 만드는 사회적·인지적·교수적 존재이며, 경험의 이론이자 동시에 설계 틀입니다.
 - **[[self-determination-theory|자기결정 이론]]** — 동기의 선행 조건으로서의 자율성, 유능감, 관계성. AI 사용이 학습을 높이지 않으면서 참여를 높일 때 흔히 제시되는 설명입니다.
 - **[[cognitive-psychology|인지주의]]** — 정보처리, 작업 기억, 그리고 학습의 느낌과 실제 학습 사이의 괴리.
-- **사회적 지각 이론(따뜻함과 유능함)** — 사회 인지와 서비스 로봇 연구에서 들여온 이론으로, 사용자가 [[agentic-ai|AI 에이전트]]의 신빙성을 어떻게 판단하는지를 틀 짓습니다. 지각된 유능함은 ChatGPT 피드백의 신빙성을 직접 예측한 반면, 따뜻함은 인간다운 공감을 통해서만 작동했습니다(구조방정식, 학생 230명; [[chatgpt-feedback-credibility-perceived-learning|Pérez-López et al. (2026)]]).
+- **사회적 지각 이론(따뜻함과 유능함)** — 사회 인지와 서비스 로봇 연구에서 들여온 이론으로, 사용자가 [[agentic-ai|AI 에이전트]]의 신빙성을 어떻게 판단하는지를 틀 짓습니다. 지각된 유능함은 ChatGPT 피드백의 신빙성을 직접 예측한 반면, 따뜻함은 인간다운 [[empathy|공감]]을 통해서만 작동했습니다(구조방정식, 학생 230명; [[chatgpt-feedback-credibility-perceived-learning|Pérez-López et al. (2026)]]).
 - **네 번째 어포던스 범주는 시험된 것이 아니라 제안되었습니다.** 세 갈래 어포던스 체계에 24편의 연구를 코딩한 검토자들은 참여, 안전, 자기효능감이 기술적, [[pedagogy|교수법적]], 사회적 범주에 들어맞지 않는다는 것을 발견하고, Bandura의 상호 결정론에 근거한 정서적 어포던스를 제안했습니다([[genai-chatbots-language-learning-affordances-review-2026|Lopez & Arabadzhy (2026)]]).
 
 ## 학습자와 학습 과정의 모형
@@ -72,7 +72,7 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 
 - **[[tpack|TPACK]]** — 기술, 교수법, 내용을 혼합하는 교사 지식이며, 교사 대상 AI 연구의 기본 틀입니다.
 - **[[bloom-taxonomy|Bloom의 분류학(Bloom's Taxonomy)]]** — 과제가 요구하는 인지적 수준을 가리키는 공동 어휘로, 문항을 코딩할 때와 배열할 때 모두 쓰입니다. 교육에서의 AI에서는 설계의 문제인 만큼 측정의 문제이기도 합니다.
-- **[[technology-acceptance-model|수용 모형]]** — 지각된 유용성과 사용 용이성의 함수로서의 의도. 이 분야가 행동이 아니라 의도에 의존하는 것이 오래된 비판이 될 만큼 널리 쓰입니다.
+- **[[technology-acceptance-model|수용 모형]]** — 지각된 유용성과 사용 용이성의 함수로서의 의도. 이 분야가 행동이 아니라 의도에 의존하는 것이 오래된 비판이 될 만큼 널리 쓰입니다. [[theory-of-planned-behavior|계획된 행동 이론]]은 그 가족의 나머지 절반입니다. 수용 모형이 버리는 사회적 기대를 유지하며, 지각된 유용성만으로는 설명할 수 없는 의도–행동 격차를 설명합니다.
 - **기대일치 모형(ECM)** — 만족을 사전 기대와의 일치로 보며, 결과를 최초 도입이 아니라 지속 사용으로 둡니다. 학부생 24명이 참여한 한 학기 사회학 방법론 파일럿에서 87%가 Copilot을 좋음 또는 매우 좋음으로 평가했고 91%가 추천하겠다고 했으나, 계속 사용할 의향은 57%뿐이었습니다([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). 이 간극이 모형의 요점입니다. 만족한 사용자도 다시 돌아오기를 거부할 수 있으므로, 만족과 지속 사용에는 별도의 측정이 필요합니다.
 - **[[icap-framework|ICAP]]** — 참여를 수동적·능동적·구성적·상호작용적으로 위계화하며, 한 [[student-ai-interaction|AI 상호작용]]이 실제로 어떤 방식을 제공하는지를 묻는 데 유용합니다.
 - **[[samr-model|SAMR]]** — 대체에서 재정의에 이르는 것. 성숙 서사로서는 인기 있지만, 측정 기구로서는 약합니다.

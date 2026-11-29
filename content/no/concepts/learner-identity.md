@@ -8,9 +8,9 @@ audience: [learners]
 confidence: high
 connected_faqs: [how-ai-impacts-students]
 level: [adult learning]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 translation_of: "concepts/learner-identity"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
 ai_assist:
@@ -86,7 +86,7 @@ Elevidentitet er den **elevrettede** motparten til læreridentitet. Læreridenti
 
 ## Forbindelser
 
-Elevidentitet knyttes til [[agency|handlekraft]] (identitet utøves gjennom handlekraftig forfatterskap), [[self-efficacy]] (kompetanseoppfatninger som opprettholder identitet), [[motivation|motivasjon]] og [[self-determination-theory|selvbestemmelsesteori]] (identitetsdannelse tilfredsstiller behov for autonomi og kompetanse), [[student-experience|elevopplevelse]] og [[student-engagement|engasjement]], og [[stem-education|STEM-utdanning]] (der faglig identitet er et sentralt utfall og en prediktor for utholdenhet). Den formes også av [[situated-learning|situert læring]] og [[critical-pedagogy|kritisk pedagogikk]] (identitet som deltakelse og som maktladet forhandling) og knyttes til [[authentic-assessment|autentisk vurdering]] (oppgaver som lar elevene prestere og dermed gjøre krav på en identitet). Dens relevans for [[higher-ed|høyere utdanning]] og [[k-12|K-12]] spenner over både skolegang og profesjonell forberedelse.
+Elevidentitet knyttes til [[agency|handlekraft]] (identitet utøves gjennom handlekraftig forfatterskap), [[self-efficacy]] (kompetanseoppfatninger som opprettholder identitet), [[motivation|motivasjon]] og [[self-determination-theory|selvbestemmelsesteori]] (identitetsdannelse tilfredsstiller behov for autonomi og kompetanse), [[student-experience|elevopplevelse]] og [[student-engagement|engasjement]], og [[stem-education|STEM-utdanning]] (der faglig identitet er et sentralt utfall og en prediktor for utholdenhet). Den formes også av [[situated-learning|situert læring]] og [[critical-pedagogy|kritisk pedagogikk]] (identitet som deltakelse og som maktladet forhandling) og knyttes til [[authentic-assessment|autentisk vurdering]] (oppgaver som lar elevene prestere og dermed gjøre krav på en identitet). Dens relevans for [[higher-ed|høyere utdanning]] og [[k-12|K-12]] spenner over både skolegang og profesjonell forberedelse. To konstrukter står den nærmest: [[belonging|tilhørighet]] — om en elev regnes som medlem av fellesskapet hvis identitet tilbys — og [[mindset|tankesett]] — om evnen identiteten hviler på, behandles som utviklingsbar.
 
 ## Vanlige misoppfatninger
 

@@ -58,6 +58,14 @@ Toinen ryhmä hyökkää koneen sijaan sanaston kimppuun. Wang ja Jin lukevat UN
 
 Kolmas ryhmä siirtää huomion välineestä ympäröivään infrastruktuuriin. Watson, Morgner ja Brezovec pitävät generatiivista tekoälyä merkitystä välittävänä infrastruktuurina ja nimeävät sen mekanismin *semanttiseksi transduktioksi*: koulutuskysyntä — prompti, tehtävä, [[rubrics|rubriikki]], tenttikysymys, genre tai politiikka — muotoillaan uudelleen kommunikatiivisesti uskottavaan muotoon ([[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner, Brezovec, 2026]]). Koska transduktio on valikoiva, se voi sisällyttää tai rajoittaa. Kolme paikkaa toistuu: pääsyn ja kyvyn kuilut; väärät tunnistamiset siinä, miltä hyvän vastauksen tai hyvän oppilaan tulisi kuulostaa; ja normatiivinen driftaus siinä, mitä opetuskäytäntönä pidetään. Sulkeutuminen on useammin hakkasin kuin kielto — laitokset korottavat odotuksia tahdista, viimeistellyestä muodosta ja idioomaattisesta sujuvuudesta samalla kun kiristävät autenttisuusjärjestelmiä.
 
+## Mitä näyttö kertoo suunnittelun logiikasta
+
+Näiden käsitteellisten kritiikkien empiirinen vastine on systemaattinen katsaus 170:een agenttista tekoälyä koulutuksessa käsittelevään artikkeliin, jotka on koodattu otsikoista ja tiivistelmistä 23 ulottuvuudella ([[raman-agentic-ai-design-logic-evidence-theory-2026|Raman ja kollegat, 2026]]). Sen kritiikkipuolen havainnot kuvaavat alaa, joka rakentaa teknisen kyvykkyyden eikä dokumentoidun tarpeen varaan. Lähes puolet artikkeleista perustelee kehitystä tekoälyn kyvykkyyksien hyödyntämisellä (49,4 %) tai sitoutumisen lisäämisellä (47,6 %), kun taas yhdenvertaisuus esiintyy vain 9,4 %:ssa. Teoria puuttuu suurelta osin: 90,0 % ei käytä mitään oppimisteoriaa.
+
+Näytön laatu on ohutta. Vain 5 artikkelia (2,9 %) täyttää vahvan näytön kriteerit — kokeellinen tai kvasikokeellinen asetelma, vertailuryhmä ja riittävä otos; 73,5 % tarjoaa heikkoa näyttöä. Vertailuryhmiä esiintyy vain 11,2 %:ssa artikkeleista, vaikutuskokoja 9,4 %:ssa ja 61,8 % ei nimeä lainkaan haastetta. Vain 18,2 % tunnistaa aiemman tutkimuksen aukon ennen ratkaisun ehdottamista, ja 23,5 % kertoo konsultoineensa opettajia tai opiskelijoita.
+
+Hyvin suunniteltu koe voi myös tuottaa ei mitään. Rekisteröity [[rct|RCT]], jossa oli 8 647 oppilasta 105 kiinalaisessa maaseutukoulussa, vertasi tekoälyn ohjaamaa [[adaptive-learning|adaptiivista]] CAL:ia vastaavaan ei-adaptiiviseen versioon ja CAL:in puuttumiseen, eikä löytänyt etua tekoälyhaaralle ([[ma-ai-cal-rct-rural-china-2026|Ma ja kollegat, 2026]]). Sen tarkka nollatulos osoittaa, että kurinalainen menetelmä ei takaa hyötyä, jonka käyttöönotto olisi arvoista.
+
 ## Agenda-asetus, simuloitu innovaatio ja kokeellinen tulevaisuus
 
 Muut kriitikot katsovat, kuka asettaa ehdot. Fajardo-Ramos, Chiappe ja Martínez-Pérez väittävät, että koulutusteknologia tuottaa toistuvasti "simuloidun innovaation" — symbolista modernisointia ilman pedagogista suuntaa — ja kysyvät, voiko koulutus asettaa agendan tekoälylle sen sijaan, että jatkaa sopeutumista ([[fajardo-ramos-teacher-education-ai-agenda-2026|Fajardo-Ramos, Chiappe, Martínez-Pérez, 2026]]). Williamson ja kollegat tutkivat politiikkakoneistoa eivätkä luokkaa, nimeten "kokeelliseksi tulevaisuudeksi" ennakoivan hallinnan tapaa, jossa tulevaisuuteen suuntautunut puhe tekoälystä muunnetaan piloteiksi, prototyypeiksi ja hankinnoiksi ([[williamson-experimental-futuring-ai-prototyping-governance-2026|Williamson ja kollegat, 2026]]). Tlili ja kollegat asettavat avoimien koulutusresurssien teknoptimistisen ja kriittis-realistisen lukutavan vierekkäin ja kieltäytyvät valitsemasta niiden väliltä ([[tlili-double-edged-sword-oer-generative-ai-2026|Tlili ja kollegat, 2026]]).
@@ -69,6 +77,16 @@ Muut painottavat kansalaisnäkökulmaa: hallitseva käyttökuvio vaihtaa pois k�
 Yhteinen siirto on kohdella omaksumista poliittisena ja filosofisena päätöksenä eikä teknisenä. Yhteinen vaatimus on, että koulutus asettaa oman agendansa. Kriitikko erimieltyy siinä, mikä tulisi korvata nykyinen järjestely: enaktiiviset lähestymistavat haluavat palauttaa keholisen osallistumisen, kriittisen pedagogiikan lähestymistavat haluavat tehdä vallan näkyväksi, infrastruktuurin lähestymistavat haluavat tehdä valikoimisen kiistattavaksi, ja kestävyyden lähestymistavat haluavat asettaa kestävän oppimisen arvon tehokkuuden edelle ([[komodromos-generative-ai-pedagogical-sustainability-2026|Komodromos, 2026]]).
 
 Nämä argumentit ovat myös jännitteessä kentän oman itsekritiikin kanssa. [[limitations-in-aied-research|evidenssipohjan poikkileikkaavat rajoitukset]] — turvatut meta-analyyttiset vaikutuskoot, rakenteiden epäjohdonmukaisuus, tulosten vanhenemisen nopeus — koskevat evidenssin laatua. Nämä argumentit koskevat sitä, mihin tarkoitukseen evidenssi palvelee. Tarkka tutkimus väärästä kysymyksestä ei vastaa siihen.
+
+## Käytännön seuraukset
+
+Nämä seuraavat yllä olevista argumenteista, eivät kriitikoista, jotka pääosin kieltäytyvät määräämästä. Jokainen on kysymys omaan toimintaympäristöön.
+
+- **Opettajat.** Kysy, muuttaako väline sitä, mitä oppilaiden on tehtävä, vai vain sitä, kuinka nopeasti he sen tekevät. Ensimmäinen on opetuksellinen päätös; jälkimmäinen on työmääräpäätös ensimmäisen valepuvussa.
+- **Opetuksen kehittäjät.** Lisää kurssin tarkasteluun kolme kysymystä: kuka päätti, että tämä väline kuuluu tänne, mihin tarpeeseen se vastaa ja mitä kurssi lakkaa opettamasta, kun väline hoitaa sen osan.
+- **Hallinto.** Vaadi näyttöä tarpeesta ennen hankintaa; alan omassa katsauksessa kyvykkyys ja sitoutuminen perustelivat kehitystä paljon useammin kuin yhdenvertaisuus.
+- **Hallinnon asiantuntijat.** Kirjaa, miksi toimittaja tai malli valittiin, paikkaan, josta henkilöstö voi sen lukea, sillä toimittajariippuvuus on argumentti siitä, kuka päättää.
+- **Tutkijat.** Kohtele jokaista kritiikkiä hypoteesina instituutioista eikä lähtöoletuksena, ja suunnittele tutkimuksia, jotka voisivat osoittaa sen vääräksi.
 
 ## Mitä kritiikki ei ratkaise
 

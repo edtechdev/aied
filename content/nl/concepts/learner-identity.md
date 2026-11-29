@@ -8,9 +8,9 @@ audience: [learners]
 confidence: high
 connected_faqs: [how-ai-impacts-students]
 level: [adult learning]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 translation_of: "concepts/learner-identity"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -86,7 +86,7 @@ De identiteit van de lerende is de **op de student gerichte** tegenhanger van de
 
 ## Verbanden
 
-De identiteit van de lerende hangt samen met [[agency]] (identiteit wordt uitgeoefend door agentisch auteurschap), [[self-efficacy|zelfeffectiviteit]] (bekwaamheidsovertuigingen die identiteit staande houden), [[motivation|motivatie]] en [[self-determination-theory|zelfdeterminatietheorie]] (identiteitsvorming vervult behoeften aan autonomie en competentie), [[student-experience|studentervaring]] en [[student-engagement|betrokkenheid]], en [[stem-education|STEM-onderwijs]] (waar disciplinaire identiteit een kernuitkomst en voorspeller van volharding is). Ze wordt ook gevormd door [[situated-learning|gesitueerd leren]] en [[critical-pedagogy|kritische pedagogiek]] (identiteit als deelname en als machtsbeladen onderhandeling) en hangt samen met [[authentic-assessment|authentieke beoordeling]] (taken die lerenden laten presteren en zo een identiteit laten claimen). De relevantie voor [[higher-ed|hoger onderwijs]] en [[k-12|K-12]] beslaat zowel het schoolonderwijs als de professionele voorbereiding.
+De identiteit van de lerende hangt samen met [[agency]] (identiteit wordt uitgeoefend door agentisch auteurschap), [[self-efficacy|zelfeffectiviteit]] (bekwaamheidsovertuigingen die identiteit staande houden), [[motivation|motivatie]] en [[self-determination-theory|zelfdeterminatietheorie]] (identiteitsvorming vervult behoeften aan autonomie en competentie), [[student-experience|studentervaring]] en [[student-engagement|betrokkenheid]], en [[stem-education|STEM-onderwijs]] (waar disciplinaire identiteit een kernuitkomst en voorspeller van volharding is). Ze wordt ook gevormd door [[situated-learning|gesitueerd leren]] en [[critical-pedagogy|kritische pedagogiek]] (identiteit als deelname en als machtsbeladen onderhandeling) en hangt samen met [[authentic-assessment|authentieke beoordeling]] (taken die lerenden laten presteren en zo een identiteit laten claimen). De relevantie voor [[higher-ed|hoger onderwijs]] en [[k-12|K-12]] beslaat zowel het schoolonderwijs als de professionele voorbereiding. Twee constructen staan er het dichtst bij: [[belonging|verbondenheid]] — of een student geldt als lid van de gemeenschap wier identiteit wordt aangeboden — en [[mindset|mindset]] — of de bekwaamheid waarop die identiteit rust, als ontwikkelbaar wordt beschouwd.
 
 ## Veelvoorkomende misverstanden
 

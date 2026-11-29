@@ -1,7 +1,7 @@
 ---
 title: Теории и фреймворки
 created: "2026-10-13T20:30:00-04:00"
-updated: "2026-11-28T20:20:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 type: concept
 foundations: [ai-education, theory-development-aied, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]

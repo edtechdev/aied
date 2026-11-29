@@ -7,9 +7,9 @@ pedagogy: [learning-theories]
 assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 translation_of: "concepts/theories-and-frameworks"
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -55,7 +55,7 @@ Những lý thuyết này giải thích cơ chế: chúng gọi tên các bộ p
 - **[[community-of-inquiry|Cộng đồng tìm hiểu]]** — các hiện diện xã hội, nhận thức và giảng dạy làm nên một trải nghiệm trực tuyến hiệu quả; vừa là lý thuyết về trải nghiệm vừa là khung thiết kế.
 - **[[self-determination-theory|Thuyết tự quyết]]** — tự chủ, năng lực và sự kết nối như những tiền đề tạo động lực. Thường là lời giải thích được đưa ra khi việc dùng AI làm tăng sự tham gia mà không làm tăng việc học.
 - **[[cognitive-psychology|Thuyết nhận thức]]** — xử lý thông tin, trí nhớ làm việc, và sự phân kỳ giữa cảm giác đang học và việc học thực sự.
-- **Lý thuyết nhận thức xã hội (sự ấm áp và năng lực)** — được nhập từ nhận thức xã hội và nghiên cứu robot dịch vụ, lý thuyết này định khung cách người dùng đánh giá độ tin cậy của một [[agentic-ai|tác tử AI]]: năng lực được nhận thức dự báo trực tiếp độ tin cậy của phản hồi ChatGPT trong khi sự ấm áp chỉ tác động qua sự đồng cảm giống người (SEM, 230 sinh viên; [[chatgpt-feedback-credibility-perceived-learning|Pérez-López và cộng sự (2026)]]).
+- **Lý thuyết nhận thức xã hội (sự ấm áp và năng lực)** — được nhập từ nhận thức xã hội và nghiên cứu robot dịch vụ, lý thuyết này định khung cách người dùng đánh giá độ tin cậy của một [[agentic-ai|tác tử AI]]: năng lực được nhận thức dự báo trực tiếp độ tin cậy của phản hồi ChatGPT trong khi sự ấm áp chỉ tác động qua [[empathy|sự đồng cảm]] giống người (SEM, 230 sinh viên; [[chatgpt-feedback-credibility-perceived-learning|Pérez-López và cộng sự (2026)]]).
 - **Một phạm trù khả năng cung ứng thứ tư đã được đề xuất, chưa được kiểm chứng.** Mã hóa 24 nghiên cứu theo một sơ đồ ba phần về khả năng cung ứng, các nhà tổng quan thấy sự tham gia, an toàn và tự hiệu quả không khớp với các phạm trù công nghệ, [[pedagogy|sư phạm]] hay xã hội, và đề xuất các khả năng cung ứng cảm xúc dựa trên thuyết quyết định tương hỗ của Bandura ([[genai-chatbots-language-learning-affordances-review-2026|Lopez & Arabadzhy (2026)]]).
 
 ## Các mô hình về người học và về quá trình học
@@ -72,7 +72,7 @@ Những lý thuyết này giải thích cơ chế: chúng gọi tên các bộ p
 
 - **[[tpack|TPACK]]** — kiến thức giáo viên hòa trộn công nghệ, sư phạm và nội dung; khuôn khổ mặc định cho các nghiên cứu AI hướng đến giáo viên.
 - **[[bloom-taxonomy|Phân loại của Bloom]]** — từ vựng dùng chung cho yêu cầu nhận thức của nhiệm vụ, dùng để mã hóa mục và sắp xếp chúng; trong AI trong giáo dục nó đã trở thành vấn đề đo lường không kém gì vấn đề thiết kế.
-- **[[technology-acceptance-model|Các mô hình chấp nhận]]** — ý định như một hàm của nhận thức hữu ích và tính dễ dùng. Được dùng rộng đến mức việc lĩnh vực dựa vào ý định thay vì hành vi đã trở thành một phê phán thường trực.
+- **[[technology-acceptance-model|Các mô hình chấp nhận]]** — ý định như một hàm của nhận thức hữu ích và tính dễ dùng. Được dùng rộng đến mức việc lĩnh vực dựa vào ý định thay vì hành vi đã trở thành một phê phán thường trực. [[theory-of-planned-behavior|Lý thuyết hành vi có kế hoạch]] là nửa còn lại của gia đình lý thuyết đó: nó giữ lại kỳ vọng xã hội mà các mô hình chấp nhận bỏ qua, và giải thích những khoảng cách giữa ý định và hành vi mà chỉ nhận thức hữu ích không thể giải thích.
 - **Mô hình xác nhận kỳ vọng (ECM)** — sự hài lòng là xác nhận của các kỳ vọng trước đó, với việc tiếp tục sử dụng thay vì việc chấp nhận ban đầu là kết quả. Trong một đợt thí điểm phương pháp luận xã hội học một học kỳ với 24 sinh viên đại học, 87% đánh giá Copilot tốt hoặc rất tốt và 91% sẽ giới thiệu nó, nhưng chỉ 57% dự định tiếp tục dùng ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). Khoảng cách đó chính là điểm của mô hình: một người dùng hài lòng vẫn có thể từ chối quay lại, nên sự hài lòng và việc tiếp tục cần được đo riêng.
 - **[[icap-framework|ICAP]]** — xếp hạng sự tham gia thành thụ động, chủ động, kiến tạo, tương tác; hữu ích để hỏi một [[student-ai-interaction|tương tác với AI]] thực sự cho phép chế độ nào.
 - **[[samr-model|SAMR]]** — từ thay thế đến tái định nghĩa. Phổ biến như một câu chuyện về độ chín, yếu như một công cụ đo lường.

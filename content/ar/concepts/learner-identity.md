@@ -9,7 +9,7 @@ confidence: high
 connected_faqs: [how-ai-impacts-students]
 level: [adult learning]
 translation_of: concepts/learner-identity
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     role: translation
     date: "2026-11-22"
     agent: hermes-agent
-updated: "2026-11-22T16:05:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 connected_concepts: [learners, agency, self-efficacy, motivation, self-determination-theory, student-experience, student-engagement, stem-education, situated-learning, critical-pedagogy, authentic-assessment, teacher-role, generative-ai, higher-ed, k-12]
 connected_articles: [ting-ai-learning-ownership-purpose-2026, guarded-adoption-genai-higher-education-2026, t2i-competence-paradox-2026, shame-guilt-ai-regulation-computing-education, lodge-adaptive-capabilities-genai-future-2026, elsayed-pedagogical-symbiosis-posthuman-learner, ai-pedagogical-accompaniment-amico, zhan-boud-du-authentic-assessment-scoping-review-2025, paternalistic-filter-llm-history-education, laidlaw-genai-identity-crisis-faculty-2026, teaching-the-teachers-genai-tpk-review-2026, genai-professionalization-metaphors-2026, synthetic-position-self-authorship-2026, vibe-coding-design-diversity-2026, kim-solo-game-development-autoethnography-2026]
 ---
@@ -91,7 +91,7 @@ connected_articles: [ting-ai-learning-ownership-purpose-2026, guarded-adoption-g
 
 ## الصلات
 
-ترتبط هوية المتعلّم بـ[[agency]] (الهوية تُسنَد عبر التأليف الفاعل)، و[[self-efficacy]] (معتقدات الكفاءة التي تُبقي الهوية)، و[[motivation|الدافعية]] و[[self-determination-theory|نظرية تقرير المصير]] (تكوين الهوية يُشبع الحاجات إلى الاستقلال والكفاءة)، و[[student-experience|تجربة الطالب]] و[[student-engagement|اندماج الطلاب]]، و[[stem-education]] (حيث الهوية المجالية نتيجة رئيسية ومُتنبِّئ بالمواصلة). وهي مُشكَّلة أيضًا بـ[[situated-learning|التعلّم الموقوف]] و[[critical-pedagogy|التربوية النقدية]] (الهوية بوصفها مشاركةً وبوصفها تفاوضًا محملًا بالقوة)، وتتصل بـ[[authentic-assessment|التقويم الأصيل]] (المهام التي تسمح للمتعلمين بالأداء وبالتالي المطالبة بهوية). ويمتد صدى [[higher-ed|تعليمها العالي]] و[[k-12|صفيّها من الروضة حتى الصف الثاني عشر]] على كل من التعليم والتحضير المهني.
+ترتبط هوية المتعلّم بـ[[agency]] (الهوية تُسنَد عبر التأليف الفاعل)، و[[self-efficacy]] (معتقدات الكفاءة التي تُبقي الهوية)، و[[motivation|الدافعية]] و[[self-determination-theory|نظرية تقرير المصير]] (تكوين الهوية يُشبع الحاجات إلى الاستقلال والكفاءة)، و[[student-experience|تجربة الطالب]] و[[student-engagement|اندماج الطلاب]]، و[[stem-education]] (حيث الهوية المجالية نتيجة رئيسية ومُتنبِّئ بالمواصلة). وهي مُشكَّلة أيضًا بـ[[situated-learning|التعلّم الموقوف]] و[[critical-pedagogy|التربوية النقدية]] (الهوية بوصفها مشاركةً وبوصفها تفاوضًا محملًا بالقوة)، وتتصل بـ[[authentic-assessment|التقويم الأصيل]] (المهام التي تسمح للمتعلمين بالأداء وبالتالي المطالبة بهوية). ويمتد صدى [[higher-ed|تعليمها العالي]] و[[k-12|صفيّها من الروضة حتى الصف الثاني عشر]] على كل من التعليم والتحضير المهني. أقرب بناءين إلى ذلك: [[belonging|الانتماء]]، أي ما إذا كان الطالب يُعدّ عضوًا في المجتمع الذي تُعرض هويته، و[[mindset|العقلية]]، أي ما إذا كانت القدرة التي تقوم عليها الهوية تُعامَل بوصفها قابلةً للنمو.
 
 ## المفاهيم الخاطئة الشائعة
 

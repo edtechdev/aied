@@ -7,9 +7,9 @@ pedagogy: [learning-theories]
 assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 translation_of: "concepts/theories-and-frameworks"
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -55,7 +55,7 @@ Ini menjelaskan mekanisme: mereka menamai bagian yang melakukan kerja dan mempre
 - **[[community-of-inquiry|Komunitas inkuiri]]** — kehadiran sosial, kognitif, dan pengajaran yang membuat pengalaman daring berhasil; teori tentang pengalaman sekaligus bingkai desain.
 - **[[self-determination-theory|Teori determinasi diri]]** — otonomi, kompetensi, dan keterhubungan sebagai prasyarat motivasional. Sering menjadi penjelasan yang ditawarkan ketika penggunaan AI menaikkan keterlibatan tanpa menaikkan pembelajaran.
 - **[[cognitive-psychology|Kognitivisme]]** — pemrosesan informasi, memori kerja, dan divergensi antara perasaan belajar dan pembelajaran aktual.
-- **Teori persepsi sosial (kehangatan dan kompetensi)** — diimpor dari kognisi sosial dan riset robot layanan, ia membingkai bagaimana pengguna menilai kredibilitas [[agentic-ai|agen AI]]: kompetensi yang dipersepsikan memprediksi kredibilitas umpan balik ChatGPT secara langsung sementara kehangatan hanya bekerja melalui empati yang mirip manusia (SEM, 230 siswa; [[chatgpt-feedback-credibility-perceived-learning|Pérez-López et al. (2026)]]).
+- **Teori persepsi sosial (kehangatan dan kompetensi)** — diimpor dari kognisi sosial dan riset robot layanan, ia membingkai bagaimana pengguna menilai kredibilitas [[agentic-ai|agen AI]]: kompetensi yang dipersepsikan memprediksi kredibilitas umpan balik ChatGPT secara langsung sementara kehangatan hanya bekerja melalui [[empathy|empati]] yang mirip manusia (SEM, 230 siswa; [[chatgpt-feedback-credibility-perceived-learning|Pérez-López et al. (2026)]]).
 - **Kategori afordans keempat diusulkan, bukan diuji.** Mengodekan 24 studi terhadap skema afordans tiga bagian, para peninjau menemukan keterlibatan, keselamatan, dan efikasi diri tidak cocok dengan kategori teknologi, [[pedagogy|pedagogis]], atau sosial, dan mengusulkan afordans emosional yang berlandaskan determinisme timbal balik Bandura ([[genai-chatbots-language-learning-affordances-review-2026|Lopez & Arabadzhy (2026)]]).
 
 ## Model pembelajar dan proses belajar
@@ -72,7 +72,7 @@ Ini menjelaskan mekanisme: mereka menamai bagian yang melakukan kerja dan mempre
 
 - **[[tpack|TPACK]]** — pengetahuan guru yang memadukan teknologi, pedagogi, dan konten; kerangka kerja default bagi studi AI yang berorientasi guru.
 - **[[bloom-taxonomy|Taksonomi Bloom]]** — kosakata bersama untuk tuntutan kognitif tugas, dipakai baik untuk mengodekan butir maupun mengurutkannya; dalam AI di pendidikan ia telah menjadi masalah pengukuran sebanyak menjadi masalah desain.
-- **[[technology-acceptance-model|Model adopsi]]** — niat sebagai fungsi dari kegunaan yang dipersepsikan dan kemudahan penggunaan. Dipakai cukup luas sehingga ketergantungan bidang ini pada niat alih-alih perilaku menjadi kritik yang tetap.
+- **[[technology-acceptance-model|Model adopsi]]** — niat sebagai fungsi dari kegunaan yang dipersepsikan dan kemudahan penggunaan. Dipakai cukup luas sehingga ketergantungan bidang ini pada niat alih-alih perilaku menjadi kritik yang tetap. [[theory-of-planned-behavior|Teori Perilaku Terencana]] adalah separuh lain dari keluarga itu: ia mempertahankan harapan sosial yang dilepaskan model adopsi, dan menjelaskan celah niat–perilaku yang tidak dapat dijelaskan oleh kegunaan yang dipersepsikan saja.
 - **Model konfirmasi-harapan (ECM)** — kepuasan sebagai konfirmasi harapan sebelumnya, dengan kesinambungan penggunaan alih-alih adopsi awal sebagai luarannya. Dalam uji coba metode sosiologi satu semester dengan 24 mahasiswa sarjana, 87% menilai Copilot baik atau sangat baik dan 91% akan merekomendasikannya, tetapi hanya 57% berniat terus menggunakannya ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). Celah itu adalah inti modelnya: pengguna yang puas dapat tetap menolak kembali, sehingga kepuasan dan kesinambungan memerlukan ukuran terpisah.
 - **[[icap-framework|ICAP]]** — memeringkat keterlibatan sebagai pasif, aktif, konstruktif, interaktif; berguna untuk menanyakan mode apa yang sebenarnya diafordanskan oleh [[student-ai-interaction|interaksi AI]].
 - **[[samr-model|SAMR]]** — substitusi hingga redefinisi. Populer sebagai kisah kematangan, lemah sebagai instrumen pengukuran.

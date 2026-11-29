@@ -8,9 +8,9 @@ audience: [learners]
 confidence: high
 connected_faqs: [how-ai-impacts-students]
 level: [adult learning]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 translation_of: "concepts/learner-identity"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
@@ -85,7 +85,7 @@ A tanulói identitás a **diák felé forduló** párja a tanári identitásnak.
 
 ## Kapcsolatok
 
-A tanulói identitás kapcsolódik az [[agency|ügynökséghez]] (az identitás ügynöki szerzőségen keresztül valósul meg), a [[self-efficacy|önhatékonysághoz]] (az identitást fenntartó kompetenciahiedelmek), a [[motivation|motivációhoz]] és a [[self-determination-theory|önmeghatározás-elmélethez]] (az identitásformálódás kielégíti az autonómia és a kompetencia iránti igényeket), a [[student-experience|diákélményhez]] és a [[student-engagement|diákelköteleződéshez]], valamint a [[stem-education|STEM-oktatáshoz]] (ahol a tudományági identitás kulcsfontosságú eredmény és a kitartás előrejelzője). Alakítja a [[situated-learning|helyhez kötött tanulás]] és a [[critical-pedagogy|kritikai pedagógia]] is (az identitás mint részvétel és mint hatalommal telített tárgyalás), és kapcsolódik az [[authentic-assessment|autentikus értékeléshez]] (olyan feladatok, amelyekben a tanulók teljesíthetnek, és ezáltal identitást követelhetnek). A [[higher-ed|felsőoktatásban]] és a [[k-12|K-12-ben]] egyaránt releváns, az iskoláztatástól a szakmai felkészülésig.
+A tanulói identitás kapcsolódik az [[agency|ügynökséghez]] (az identitás ügynöki szerzőségen keresztül valósul meg), a [[self-efficacy|önhatékonysághoz]] (az identitást fenntartó kompetenciahiedelmek), a [[motivation|motivációhoz]] és a [[self-determination-theory|önmeghatározás-elmélethez]] (az identitásformálódás kielégíti az autonómia és a kompetencia iránti igényeket), a [[student-experience|diákélményhez]] és a [[student-engagement|diákelköteleződéshez]], valamint a [[stem-education|STEM-oktatáshoz]] (ahol a tudományági identitás kulcsfontosságú eredmény és a kitartás előrejelzője). Alakítja a [[situated-learning|helyhez kötött tanulás]] és a [[critical-pedagogy|kritikai pedagógia]] is (az identitás mint részvétel és mint hatalommal telített tárgyalás), és kapcsolódik az [[authentic-assessment|autentikus értékeléshez]] (olyan feladatok, amelyekben a tanulók teljesíthetnek, és ezáltal identitást követelhetnek). A [[higher-ed|felsőoktatásban]] és a [[k-12|K-12-ben]] egyaránt releváns, az iskoláztatástól a szakmai felkészülésig. Hozzá két konstruktum áll legközelebb: a [[belonging|kötődés]] — hogy a tanuló annak a közösségnek a tagjának számít-e, amelynek az identitását kínálják — és a [[mindset|szemléletmód]] — hogy az identitás alapjául szolgáló képességet fejleszthetőnek tekintik-e.
 
 ## Gyakori tévhitek
 

@@ -7,9 +7,9 @@ pedagogy: [learning-theories]
 assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 translation_of: "concepts/theories-and-frameworks"
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
@@ -55,7 +55,7 @@ Ezek mechanizmusokat magyaráznak: megnevezik azokat a részeket, amelyek a munk
 - **[[community-of-inquiry|Vizsgálódó közösség]]** — azok a társas, kognitív és tanítási jelenlétek, amelyek működőképessé teszik az online élményt; egyszerre az élmény elmélete és tervezési kerete.
 - **[[self-determination-theory|Önmeghatározás-elmélet]]** — az autonómia, a kompetencia és a kapcsolódás mint motivációs előfeltételek. Gyakran ez a magyarázat, amikor az MI-használat növeli az elköteleződést, de nem növeli a tanulást.
 - **[[cognitive-psychology|Kognitivizmus]]** — információfeldolgozás, munkamemória, valamint a tanulás érzése és a tényleges tanulás közötti eltérés.
-- **Társas észlelés elmélete (melegség és kompetencia)** — a társas kognícióból és a szolgáltatórobot-kutatásból átvett keret, amely megmagyarázza, hogyan ítélik meg a felhasználók egy [[agentic-ai|MI-ügynök]] hitelességét: az észlelt kompetencia közvetlenül jósolta a ChatGPT-visszajelzés hitelességét, míg a melegség csak az emberszerű empátián keresztül hatott (SEM, 230 diák; [[chatgpt-feedback-credibility-perceived-learning|Pérez-López és mtsai. (2026)]]).
+- **Társas észlelés elmélete (melegség és kompetencia)** — a társas kognícióból és a szolgáltatórobot-kutatásból átvett keret, amely megmagyarázza, hogyan ítélik meg a felhasználók egy [[agentic-ai|MI-ügynök]] hitelességét: az észlelt kompetencia közvetlenül jósolta a ChatGPT-visszajelzés hitelességét, míg a melegség csak az emberszerű [[empathy|empátián]] keresztül hatott (SEM, 230 diák; [[chatgpt-feedback-credibility-perceived-learning|Pérez-López és mtsai. (2026)]]).
 - **Egy negyedik affordanciakategóriát javasoltak, de nem teszteltek.** 24 tanulmányt kódolva egy háromrészes affordanciasémához a bírálók azt találták, hogy az elköteleződés, a biztonság és az önhatékonyság nem illeszkedett a technológiai, [[pedagogy|pedagógiai]] vagy társas kategóriákba, és Bandura kölcsönös determinizmusára alapozva érzelmi affordanciákat javasoltak ([[genai-chatbots-language-learning-affordances-review-2026|Lopez és Arabadzhy (2026)]]).
 
 ## A tanuló és a tanulási folyamat modelljei
@@ -72,7 +72,7 @@ Ezek mechanizmusokat magyaráznak: megnevezik azokat a részeket, amelyek a munk
 
 - **[[tpack|TPACK]]** — a tanári tudás, amely a technológiát, a pedagógiát és a tartalmat ötvözi; a tanárokat célzó MI-tanulmányok alapértelmezett keretrendszere.
 - **[[bloom-taxonomy|Bloom-féle taksonómia]]** — a feladatok kognitív igényének közös szókincse, amely egyszerre szolgál a tételek kódolására és sorrendezésére; az MI-oktatásban legalább annyira mérési, mint tervezési problémává vált.
-- **[[technology-acceptance-model|Elfogadási modellek]]** — a szándék az észlelt hasznosság és a használat könnyűségének függvényében. Olyan széles körben használják, hogy a területnek a szándékra, nem pedig a viselkedésre támaszkodása állandó kritika tárgya.
+- **[[technology-acceptance-model|Elfogadási modellek]]** — a szándék az észlelt hasznosság és a használat könnyűségének függvényében. Olyan széles körben használják, hogy a területnek a szándékra, nem pedig a viselkedésre támaszkodása állandó kritika tárgya. A [[theory-of-planned-behavior|tervezett viselkedés elmélete]] e család másik fele: megtartja azt a társas elvárást, amelyet az elfogadási modellek elhagynak, és megmagyarázza a szándék és a viselkedés közötti szakadékokat, amelyeket az észlelt hasznosság önmagában nem tud.
 - **Elvártás-konfirmációs modell (ECM)** — az elégedettség a korábbi elvárások megerősítéseként, a kimenet pedig a folytatás, nem a kezdeti elfogadás. Egy féléves szociológiai módszertani kísérletben 24 egyetemista körében a Copilotot a résztvevők 87%-a jónak vagy kiválóanak ítélte, 91% ajánlaná, de csak 57% akarta továbbra is használni ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). A rés maga a modell lényege: az elégedett felhasználó mégis lemondhat a visszatérésről, ezért az elégedettséget és a folytatást külön kell mérni.
 - **[[icap-framework|ICAP]]** — az elköteleződést passzív, aktív, konstruktív és interaktív szintekbe rendezi; hasznos annak megkérdezésére, milyen módot tesz lehetővé valójában egy [[student-ai-interaction|MI-interakció]].
 - **[[samr-model|SAMR]]** — a helyettesítéstől az újradefiniálásig. Népszerű érettségtörténetként, gyenge mérőműszerként.

@@ -1,14 +1,14 @@
 ---
 title: 理論と枠組み
 created: "2026-10-10T22:54:32-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 type: concept
 foundations: [ai-education, theory-development-aied, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]
 assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_of: concepts/theories-and-frameworks
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
@@ -55,7 +55,7 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 - **[[community-of-inquiry|探究共同体]]** — オンライン体験を成立させる社会的・認知的・教授的なプレゼンス。経験の理論であり、同時に設計の枠組みです。
 - **[[self-determination-theory|自己決定理論]]** — 動機づけの前提条件としての自律性、有能感、関係性。AI使用が学習を高めずに関与を高めるときに、しばしば提示される説明です。
 - **[[cognitive-psychology|認知主義]]** — 情報処理、ワーキングメモリ、学習したという感覚と実際の学習との乖離。
-- **社会的知覚理論（温かさと有能さ）** は、社会的認知とサービスロボット研究から導入された理論で、利用者が[[agentic-ai|AIエージェント]]の信頼性をどう判断するかを枠づけます。知覚された有能さはChatGPTのフィードバックの信頼性を直接予測しましたが、温かさは人間らしい共感を通してのみ働きました（SEM、学生230人。[[chatgpt-feedback-credibility-perceived-learning|Pérez-López et al. (2026)]]）。
+- **社会的知覚理論（温かさと有能さ）** は、社会的認知とサービスロボット研究から導入された理論で、利用者が[[agentic-ai|AIエージェント]]の信頼性をどう判断するかを枠づけます。知覚された有能さはChatGPTのフィードバックの信頼性を直接予測しましたが、温かさは人間らしい[[empathy|共感]]を通してのみ働きました（SEM、学生230人。[[chatgpt-feedback-credibility-perceived-learning|Pérez-López et al. (2026)]]）。
 - **4つ目のアフォーダンスのカテゴリは、検証ではなく提案されました。** 24研究を3部構成のアフォーダンスの枠組みに対して符号化したところ、関与、安全、自己効力感が技術的、[[pedagogy|教授的]]、社会的のいずれのカテゴリにも当てはまらず、レビュアーはBanduraの相互決定論に根ざした感情的アフォーダンスを提案しました([[genai-chatbots-language-learning-affordances-review-2026|Lopez & Arabadzhy(2026)]])。
 
 ## 学習者と学習過程のモデル
@@ -72,7 +72,7 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 
 - **[[tpack|TPACK]]** — テクノロジー、教授法、内容を融合させる教師の知識であり、教師向けAI研究における標準的な枠組み。
 - **[[bloom-taxonomy|ブルームのタキソノミー]]** — 課題の認知的要求のための共有された語彙であり、項目を符号化することと、それらを順序づけることの両方に用いられます。教育におけるAIでは、それは設計上の問題であると同時に、測定上の問題でもあります。
-- **[[technology-acceptance-model|導入モデル]]** — 意図を、知覚された有用性と使いやすさの関数として捉える。この分野が行動ではなく意図に依拠していることが常に批判の対象となるほど、広く用いられている。
+- **[[technology-acceptance-model|導入モデル]]** — 意図を、知覚された有用性と使いやすさの関数として捉える。この分野が行動ではなく意図に依拠していることが常に批判の対象となるほど、広く用いられている。 [[theory-of-planned-behavior|計画的行動理論]]はその家族のもう半分です。導入モデルが捨てる社会的期待を保持し、知覚された有用性だけでは説明できない意図と行動の乖離を説明します。
 - **期待確認モデル（ECM）** — 満足度を事前の期待の確認として捉え、初期の導入ではなく継続利用を結果とする。学部生24人を対象とした1学期間の社会学研究方法のパイロットでは、87%がCopilotを良いまたは優れていると評価し、91%が他者に勧めるとしたが、使い続ける意向を示したのは57%にとどまった（[[wells-genai-research-assistant-sociology-2026|Wells, 2026]]）。この差こそがモデルの要点である。満足したユーザーでも再び使わないという選択はありうるため、満足度と継続利用は別々に測定する必要がある。
 - **[[icap-framework|ICAP]]** — 関与を受動的、能動的、構成的、相互作用的の順に序列化する。[[student-ai-interaction|AIとのインタラクション]]が実際にどの様式を可能にしているかを問う際に有用である。
 - **[[samr-model|SAMR]]** — 代替から再定義まで。成熟度の物語としては人気があるが、測定器具としては弱い。

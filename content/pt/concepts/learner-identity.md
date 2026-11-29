@@ -1,7 +1,7 @@
 ---
 title: Identidade de quem aprende
 created: "2026-08-27T08:10:00-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 type: concept
 foundations: [agency, learner-identity]
 discipline: [stem education]
@@ -10,7 +10,7 @@ confidence: high
 connected_faqs: [how-ai-impacts-students]
 level: [adult learning]
 translation_of: concepts/learner-identity
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -85,7 +85,7 @@ A identidade de quem aprende é a contraparte **voltada ao estudante** da identi
 
 ## Conexões
 
-A identidade de quem aprende se conecta à [[agency|autonomia]] (a identidade é encenada por meio da autoria agêntica), à [[self-efficacy]] (crenças de competência que sustentam a identidade), à [[motivation|motivação]] e à [[self-determination-theory|teoria da autodeterminação]] (a formação de identidade satisfaz necessidades de autonomia e competência), à [[student-experience|experiência do estudante]] e ao [[student-engagement|engajamento do estudante]], e ao [[stem-education|STEM]] (onde a identidade disciplinar é um resultado-chave e um preditor de persistência). Ela também é moldada pela [[situated-learning|aprendizagem situada]] e pela [[critical-pedagogy|pedagogia crítica]] (a identidade como participação e como negociação carregada de poder) e se conecta à [[authentic-assessment|avaliação autêntica]] (tarefas que permitem a quem aprende performar e, assim, reivindicar uma identidade). Sua relevância para o [[higher-ed|ensino superior]] e o [[k-12]] abrange tanto a escolarização quanto a preparação profissional.
+A identidade de quem aprende se conecta à [[agency|autonomia]] (a identidade é encenada por meio da autoria agêntica), à [[self-efficacy]] (crenças de competência que sustentam a identidade), à [[motivation|motivação]] e à [[self-determination-theory|teoria da autodeterminação]] (a formação de identidade satisfaz necessidades de autonomia e competência), à [[student-experience|experiência do estudante]] e ao [[student-engagement|engajamento do estudante]], e ao [[stem-education|STEM]] (onde a identidade disciplinar é um resultado-chave e um preditor de persistência). Ela também é moldada pela [[situated-learning|aprendizagem situada]] e pela [[critical-pedagogy|pedagogia crítica]] (a identidade como participação e como negociação carregada de poder) e se conecta à [[authentic-assessment|avaliação autêntica]] (tarefas que permitem a quem aprende performar e, assim, reivindicar uma identidade). Sua relevância para o [[higher-ed|ensino superior]] e o [[k-12]] abrange tanto a escolarização quanto a preparação profissional. Dois construtos ficam mais próximos dela: [[belonging|pertencimento]] — se um estudante conta como membro da comunidade cuja identidade está em oferta — e [[mindset|mentalidade]] — se a capacidade em que a identidade se apoia é tratada como desenvolvível.
 
 ## Ideias equivocadas comuns
 

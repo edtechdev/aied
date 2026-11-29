@@ -58,6 +58,14 @@ Een tweede cluster valt niet de machinerie maar de woordenschat aan. Wang en Jin
 
 Een derde cluster verschuift de aandacht van het hulpmiddel naar de infrastructuur eromheen. Watson, Morgner en Brezovec behandelen generatieve AI als betekenis-bemiddelende infrastructuur en noemen het mechanisme *semantische transductie*: het herformen van een onderwijsvraag — een prompt, briefing, [[rubrics|rubric]], tentamenopgave, genre of beleid — tot een communicatief aannemelijke vorm ([[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner en Brezovec, 2026]]). Omdat transductie selectief is, kan ze opnemen of uitsluiten. Drie plaatsen keren terug: toegangs- en capaciteitskloven, miskenning via sjablonen van hoe een goed antwoord of een goede student klinkt, en normatieve drift in wat als pedagogiek wordt begrepen. De uitsluiting is vaak een tang in plaats van een verbod — instellingen verhogen de verwachtingen over tempo, polijsting en idiomatische vloeiendheid terwijl ze tegelijk de authenticiteitsregimes aanscherpen.
 
+## Wat de ontwerplogica is, volgens het bewijs
+
+De empirische tegenhanger van deze conceptuele kritieken is een systematische review van 170 papers over agentische AI in het onderwijs, gecodeerd op titel en abstract langs 23 dimensies ([[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al., 2026]]). De bevindingen aan de kritische kant beschrijven een veld dat bouwt op technische capaciteit in plaats van op gedocumenteerde behoefte. Bijna de helft van de papers rechtvaardigt ontwikkeling met het benutten van AI-capaciteiten (49,4%) of het vergroten van betrokkenheid (47,6%), terwijl rechtvaardigheid slechts in 9,4% voorkomt. Theorie ontbreekt grotendeels: 90,0% beroept zich op geen enkele leertheorie.
+
+De kwaliteit van het bewijs is dun. Slechts 5 papers (2,9%) voldoen aan de criteria voor sterk bewijs — experimenteel of quasi-experimenteel ontwerp, vergelijkingsgroep en adequate steekproef; 73,5% levert zwak bewijs. Vergelijkingsgroepen komen in slechts 11,2% van de papers voor, effectgroottes in 9,4%, en 61,8% noemt helemaal geen uitdaging. Slechts 18,2% identificeert een lacune in eerder onderzoek voordat een oplossing wordt voorgesteld, en 23,5% meldt overleg met docenten of studenten.
+
+Een goed opgezette trial kan ook niets opleveren. Een geregistreerde [[rct|RCT]] onder 8.647 leerlingen in 105 plattelandsscholen in China vergeleek AI-gestuurd [[adaptive-learning|adaptief]] CAL met een gematchte niet-adaptieve versie en met geen CAL, en vond geen voordeel voor de AI-arm ([[ma-ai-cal-rct-rural-china-2026|Ma et al., 2026]]). De precieze nuluitkomst laat zien dat een rigoureuze methode geen voordeel garandeert dat het overnemen waard is.
+
 ## Agendabepaling, gesimuleerde innovatie en experimentele toekomstverbeelding
 
 Andere critici kijken naar wie de voorwaarden stelt. Fajardo-Ramos, Chiappe en Martínez-Pérez betogen dat onderwijstechnologie herhaaldelijk 'gesimuleerde innovatie' produceert — symbolische modernisering zonder pedagogische richting — en vragen of het onderwijs de agenda voor AI kan stellen in plaats van zich voortaan aan te passen ([[fajardo-ramos-teacher-education-ai-agenda-2026|Fajardo-Ramos, Chiappe en Martínez-Pérez, 2026]]). Williamson en collega's bestuderen de beleidsmachinerie in plaats van de klas, en noemen 'experimentele toekomstverbeelding' de vorm van anticiperend bestuur waarin toekomstgericht praten over AI wordt omgezet in piloten, prototypen en aanbestedingen ([[williamson-experimental-futuring-ai-prototyping-governance-2026|Williamson et al., 2026]]). Tlili en collega's zetten een techno-optimistische en een kritisch-realistische lezing van open leermaterialen naast elkaar en weigeren tussen die twee te kiezen ([[tlili-double-edged-sword-oer-generative-ai-2026|Tlili et al., 2026]]).
@@ -69,6 +77,16 @@ Anderen dringen op het burgereval: dat het dominante gebruikspatroon afstand doe
 De gedeelde zet is om adoptie als een politieke en filosofische beslissing te behandelen in plaats van een technische. De gedeelde eis is dat het onderwijs zijn eigen agenda stelt. Waar de kritieken uiteenlopen, is wat de huidige ordening moet vervangen: enactivistische benaderingen willen belichaamde participatie hersteld, kritisch-pedagogische benaderingen willen macht zichtbaar gemaakt, infrastructurele benaderingen willen selectie betwistbaar gemaakt, en duurzaamheidsbenaderingen willen blijvende leerwaarde boven efficiëntie gesteld ([[komodromos-generative-ai-pedagogical-sustainability-2026|Komodromos, 2026]]).
 
 Deze argumenten staan ook in spanning met de zelfkritiek van het veld. De methodologische problemen die op [[limitations-in-aied-research]] zijn gedocumenteerd — opgeblazen meta-analytische effectgroottes, incoherentie van constructen, de snelheid waarmee bevindingen verouderen — gaan over de kwaliteit van het bewijs. Deze argumenten gaan over de doeleinden waar het bewijs dient. Een nauwkeurige studie van de verkeerde vraag beantwoordt ze niet.
+
+## Implicaties voor de praktijk
+
+Deze volgen uit de bovenstaande argumenten, niet uit de critici, die veelal weigeren voor te schrijven. Elk is een vraag om aan je eigen situatie te stellen.
+
+- **Docenten.** Vraag of een tool verandert wat studenten moeten doen of alleen hoe snel ze dat doen. Het eerste is een onderwijskundige beslissing; het tweede is een werkbelastingsbeslissing in het gewaad van het eerste.
+- **Faculteitsontwikkelaars.** Neem drie vragen op in de cursusreview: wie heeft besloten dat deze tool hier thuishoort, aan welke behoefte hij voldoet, en wat de cursus niet meer onderwijst zodra de tool dat deel doet.
+- **Bestuurders.** Eis bewijs van behoefte vóór aankoop; in de eigen review van het veld rechtvaardigden capaciteit en betrokkenheid ontwikkeling veel vaker dan rechtvaardigheid.
+- **Governancemedewerkers.** Leg vast waarom een leverancier of model is gekozen, op een plek waar medewerkers het kunnen lezen, want afhankelijkheid van leveranciers is een argument over wie beslist.
+- **Onderzoekers.** Behandel elke kritiek als een hypothese over instellingen in plaats van als een premisse, en ontwerp studies die haar onjuist zouden kunnen tonen.
 
 ## Wat de kritieken niet beslechten
 

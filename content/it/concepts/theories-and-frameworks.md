@@ -1,7 +1,7 @@
 ---
 title: Teorie e quadri di riferimento
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 type: concept
 foundations: [ai-education, theory-development-aied, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]
@@ -9,7 +9,7 @@ assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
 translation_of: "concepts/theories-and-frameworks"
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -59,7 +59,7 @@ Queste spiegano i meccanismi: nominano le parti che fanno il lavoro e prevedono 
 - **[[community-of-inquiry|Community of inquiry]]** — le presenze sociale, cognitiva e didattica che fanno funzionare un'esperienza online; una teoria dell'esperienza e una cornice di progetto allo stesso tempo.
 - **[[self-determination-theory|Teoria dell'autodeterminazione]]** — autonomia, competenza e relazionalità come precondizioni motivazionali. Spesso la spiegazione offerta quando l'uso dell'IA accresce il coinvolgimento senza accrescere l'apprendimento.
 - **[[cognitive-psychology|Cognitivismo]]** — elaborazione dell'informazione, memoria di lavoro, e il divario tra la sensazione di apprendere e l'apprendimento effettivo.
-- **Teoria della percezione sociale (calore e competenza)** — importata dalla cognizione sociale e dalla ricerca sui robot di servizio, inquadra come gli utenti giudicano la credibilità di un [[agentic-ai|agente di IA]]: la competenza percepita prediceva direttamente la credibilità del feedback di ChatGPT mentre il calore operava solo attraverso l'empatia simil-umana (SEM, 230 studenti; [[chatgpt-feedback-credibility-perceived-learning|Pérez-López et al. (2026)]]).
+- **Teoria della percezione sociale (calore e competenza)** — importata dalla cognizione sociale e dalla ricerca sui robot di servizio, inquadra come gli utenti giudicano la credibilità di un [[agentic-ai|agente di IA]]: la competenza percepita prediceva direttamente la credibilità del feedback di ChatGPT mentre il calore operava solo attraverso l'[[empathy|empatia]] simil-umana (SEM, 230 studenti; [[chatgpt-feedback-credibility-perceived-learning|Pérez-López et al. (2026)]]).
 - **Una quarta categoria di affordance è stata proposta, non testata.** Codificando 24 studi rispetto a uno schema di affordance in tre parti, i revisori hanno trovato che coinvolgimento, sicurezza e autoefficacia non rientravano nelle categorie tecnologica, [[pedagogy|pedagogica]] o sociale, e hanno proposto affordance emotive fondate sul determinismo reciproco di Bandura ([[genai-chatbots-language-learning-affordances-review-2026|Lopez & Arabadzhy (2026)]]).
 
 ## Modelli dello studente e del processo di apprendimento
@@ -75,7 +75,7 @@ Queste spiegano i meccanismi: nominano le parti che fanno il lavoro e prevedono 
 ## Quadri di riferimento per insegnamento, integrazione e adozione
 
 - **[[tpack|TPACK]]** — la conoscenza dell'insegnante che fonde tecnologia, pedagogia e contenuto; il quadro di riferimento predefinito per gli studi sull'IA rivolti agli insegnanti.
-- **[[technology-acceptance-model|Modelli di adozione]]** — l'intenzione come funzione dell'utilità percepita e della facilità d'uso. Usati così ampiamente che la dipendenza del campo dall'intenzione anziché dal comportamento è una critica ricorrente.
+- **[[technology-acceptance-model|Modelli di adozione]]** — l'intenzione come funzione dell'utilità percepita e della facilità d'uso. Usati così ampiamente che la dipendenza del campo dall'intenzione anziché dal comportamento è una critica ricorrente. La [[theory-of-planned-behavior|teoria del comportamento pianificato]] è l'altra metà di quella famiglia: conserva l'aspettativa sociale che i modelli di adozione tralasciano e spiega i divari intenzione-comportamento che l'utilità percepita da sola non può spiegare.
 - **[[bloom-taxonomy|Tassonomia di Bloom]]** — il vocabolario condiviso per la domanda cognitiva dei compiti, usato sia per codificare gli item sia per sequenziarli; nell'IA in educazione è diventata tanto un problema di misurazione quanto uno di progettazione.
 - **[[icap-framework|ICAP]]** — classifica il coinvolgimento come passivo, attivo, costruttivo, interattivo; utile per chiedersi quale modalità un'[[student-ai-interaction|interazione con l'IA]] offra effettivamente.
 - **[[samr-model|SAMR]]** — dalla sostituzione alla ridefinizione. Popolare come storia di maturità, debole come strumento di misurazione.

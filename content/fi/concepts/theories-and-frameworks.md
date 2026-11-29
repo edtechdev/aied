@@ -7,9 +7,9 @@ pedagogy: [learning-theories]
 assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 translation_of: "concepts/theories-and-frameworks"
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -55,7 +55,7 @@ Nämä selittävät mekanismeja: ne nimeävät osat, jotka tekevät työn, ja en
 - **[[community-of-inquiry|Tutkiva yhteisö]]** — sosiaalinen, kognitiivinen ja opetuksellinen läsnäolo, joka saa verkkokokemuksen toimimaan; yhtä aikaa kokemuksen teoria ja suunnittelukehys.
 - **[[self-determination-theory|Itsemääräämisteoria]]** — autonomia, kompetenssi ja yhteenkuuluvuus motivoivina edellytyksinä. Usein se selitys, joka tarjotaan, kun tekoälyn käyttö lisää sitoutumista mutta ei oppimista.
 - **[[cognitive-psychology|Kognitivismi]]** — tiedonkäsittely, työmuisti ja oppimisen tunteen ja todellisen oppimisen ero.
-- **Sosiaalisen havaitsemisen teoria (lämpö ja kompetenssi)** — sosiaalisesta kognitiosta ja palvelurobottitutkimuksesta siirrettynä se kehystää, miten käyttäjät arvioivat [[agentic-ai|tekoälyagentin]] uskottavuutta: koettu kompetenssi ennusti ChatGPT:n palautteen uskottavuutta suoraan, kun taas lämpö vaikutti vain ihmisenkaltaisen empatian kautta (SEM, 230 opiskelijaa; [[chatgpt-feedback-credibility-perceived-learning|Pérez-López et al. (2026)]]).
+- **Sosiaalisen havaitsemisen teoria (lämpö ja kompetenssi)** — sosiaalisesta kognitiosta ja palvelurobottitutkimuksesta siirrettynä se kehystää, miten käyttäjät arvioivat [[agentic-ai|tekoälyagentin]] uskottavuutta: koettu kompetenssi ennusti ChatGPT:n palautteen uskottavuutta suoraan, kun taas lämpö vaikutti vain ihmisenkaltaisen [[empathy|empatian]] kautta (SEM, 230 opiskelijaa; [[chatgpt-feedback-credibility-perceived-learning|Pérez-López et al. (2026)]]).
 - **Neljäs affordanssikategoria ehdotettiin, mutta sitä ei testattu.** Koodaamalla 24 tutkimusta kolmiosaiseen affordanssikehikkoon arvioijat havaitsivat, etteivät sitoutuminen, turvallisuus ja itsetehokkuus sopineet teknologisiin, [[pedagogy|pedagogisiin]] tai sosiaalisiin kategorioihin, ja ehdottivat emotionaalisia affordansseja, jotka pohjautuvat Banduran vastavuoroiseen determinismiin ([[genai-chatbots-language-learning-affordances-review-2026|Lopez & Arabadzhy (2026)]]).
 
 ## Oppijan ja oppimisprosessin mallit
@@ -72,7 +72,7 @@ Nämä selittävät mekanismeja: ne nimeävät osat, jotka tekevät työn, ja en
 
 - **[[tpack|TPACK]]** — opettajan tietämys, joka yhdistää teknologian, pedagogiikan ja sisällön; opettajiin kohdistuvien tekoälytutkimusten oletusviitekehys.
 - **[[bloom-taxonomy|Bloomin taksonomia]]** — yhteinen sanasto tehtävien kognitiiviselle kuormalle, jota käytetään sekä kohteiden koodaamiseen että niiden järjestämiseen; tekoälyssä koulutuksessa siitä on tullut yhtä paljon mittaamisongelma kuin suunnittelukysymys.
-- **[[technology-acceptance-model|Omaksumismallit]]** — aikomus koetun hyödyllisyyden ja helppokäyttöisyyden funktiona. Käytetty niin laajasti, että alan nojautuminen aikomukseen käyttäytymisen sijaan on pysyvä kritiikin kohde.
+- **[[technology-acceptance-model|Omaksumismallit]]** — aikomus koetun hyödyllisyyden ja helppokäyttöisyyden funktiona. Käytetty niin laajasti, että alan nojautuminen aikomukseen käyttäytymisen sijaan on pysyvä kritiikin kohde. [[theory-of-planned-behavior|Suunnitellun käyttäytymisen teoria]] on tuon perheen toinen puoli: se säilyttää sen sosiaalisen odotuksen, jonka omaksumismallit pudottavat, ja selittää aikomuksen ja käyttäytymisen väliset kuilut, joita koettu hyödyllisyys yksin ei pysty selittämään.
 - **Odotus-vahvistusmalli (ECM)** — tyytyväisyys aiempien odotusten vahvistumisena, ja tuloksena jatkuvuus pikemminkin kuin alkuun omaksuminen. Yhden lukukauden sosiologian menetelmiin liittyvässä pilotissa, johon osallistui 24 perusopiskelijaa, 87 % arvioi Copilotin hyväksi tai erinomaiseksi ja 91 % suosittelisi sitä, mutta vain 57 % aioi jatkaa sen käyttöä ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). Tuo ero on mallin pointti: tyytyväinen käyttäjä voi silti kieltäytyä palaamasta, joten tyytyväisyys ja jatkuvuus tarvitsevat erilliset mittarit.
 - **[[icap-framework|ICAP]]** — asettaa sitoutumisen järjestykseen passiivinen, aktiivinen, konstruktiivinen, interaktiivinen; hyödyllinen kysyttäessä, mitä tilaa [[student-ai-interaction|tekoälyvuorovaikutus]] todella tarjoaa.
 - **[[samr-model|SAMR]]** — korvaamisesta uudelleenmäärittelyyn. Suosittu kypsyystarinana, heikko mittausinstrumenttina.

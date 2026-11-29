@@ -9,8 +9,8 @@ confidence: high
 connected_faqs: [how-ai-impacts-students]
 level: [adult learning]
 translation_of: concepts/learner-identity
-updated: "2026-11-23T13:30:00-05:00"
-source_updated: "2026-11-14T08:32:58-05:00"
+updated: "2026-11-29T02:20:00-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -90,7 +90,7 @@ connected_articles: [ting-ai-learning-ownership-purpose-2026, guarded-adoption-g
 
 ## קשרים
 
-זהות הלומד מתחברת ל[[agency]] (זהות מופעלת דרך יוצרות סוכנית), ל[[self-efficacy]] (אמונות כשירות שמקיימות זהות), ל[[motivation]] ול[[self-determination-theory]] (התגבשות זהות מספקת צרכי אוטונומיה וכשירות), ל[[student-experience]] ול[[student-engagement]], ול[[stem-education]] (שבה זהות תחומית היא תוצאה מרכזית וחוזה ההתמדה). היא גם מעוצבת על ידי [[situated-learning]] ו[[critical-pedagogy]] (זהות כהשתתפות וכמוודאה נושאית-כוח) ומתחברת ל[[authentic-assessment]] (משימות המאפשרות ללומדים לבצע ובכך לתבוע זהות). הרלוונטיות שלה ב[[higher-ed]] וב[[k-12]] משתרעת על לימודים ועל הכנה מקצועית כאחד.
+זהות הלומד מתחברת ל[[agency]] (זהות מופעלת דרך יוצרות סוכנית), ל[[self-efficacy]] (אמונות כשירות שמקיימות זהות), ל[[motivation]] ול[[self-determination-theory]] (התגבשות זהות מספקת צרכי אוטונומיה וכשירות), ל[[student-experience]] ול[[student-engagement]], ול[[stem-education]] (שבה זהות תחומית היא תוצאה מרכזית וחוזה ההתמדה). היא גם מעוצבת על ידי [[situated-learning]] ו[[critical-pedagogy]] (זהות כהשתתפות וכמוודאה נושאית-כוח) ומתחברת ל[[authentic-assessment]] (משימות המאפשרות ללומדים לבצע ובכך לתבוע זהות). הרלוונטיות שלה ב[[higher-ed]] וב[[k-12]] משתרעת על לימודים ועל הכנה מקצועית כאחד. הקרובים ביותר אליה הם שני מבנים: [[belonging|שייכות]] — האם הלומד נחשב לחבר בקהילה שזהותה מוצעת — ו[[mindset|גישת חשיבה]] — האם היכולת שהזהות נשענת עליה נתפסת כניתנת לפיתוח.
 
 ## תפיסות מוטעות נפוצות
 

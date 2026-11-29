@@ -7,9 +7,9 @@ pedagogy: [learning-theories]
 assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 translation_of: "concepts/theories-and-frameworks"
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
@@ -55,7 +55,7 @@ De förklarar mekanismer: de namnger de delar som gör arbetet och förutsäger 
 - **[[community-of-inquiry|Community of inquiry]]** — de sociala, kognitiva och undervisande närvaron som får en onlineupplevelse att fungera; en teori om upplevelsen och en designram på samma gång.
 - **[[self-determination-theory|Självbestämmandeteorin]]** — autonomi, kompetens och samhörighet som motivationella förutsättningar. Ofta den förklaring som erbjuds när AI-användning höjer engagemanget utan att höja lärandet.
 - **[[cognitive-psychology|Kognitivism]]** — informationsbearbetning, arbetsminne och divergensen mellan känslan av att lära sig och det faktiska lärandet.
-- **Social perceptionsteori (värme och kompetens)** — importerad från social kognition och servicerobotforskning, ramar in hur användare bedömer en [[agentic-ai|AI-agents]] trovärdighet: upplevd kompetens förutsade ChatGPT:s feedbacktrovärdighet direkt medan värme verkade bara genom människolik empati (SEM, 230 studenter; [[chatgpt-feedback-credibility-perceived-learning|Pérez-López m.fl. (2026)]]).
+- **Social perceptionsteori (värme och kompetens)** — importerad från social kognition och servicerobotforskning, ramar in hur användare bedömer en [[agentic-ai|AI-agents]] trovärdighet: upplevd kompetens förutsade ChatGPT:s feedbacktrovärdighet direkt medan värme verkade bara genom människolik [[empathy|empati]] (SEM, 230 studenter; [[chatgpt-feedback-credibility-perceived-learning|Pérez-López m.fl. (2026)]]).
 - **En fjärde affordanskategori föreslogs, men prövades inte.** När granskarna kodade 24 studier mot ett tredelat affordansschema fann de att engagemang, säkerhet och självförmåga inte passade in i de teknologiska, [[pedagogy|pedagogiska]] eller sociala kategorierna, och föreslog emotionella affordanser grundade i Banduras reciproka determinism ([[genai-chatbots-language-learning-affordances-review-2026|Lopez & Arabadzhy (2026)]]).
 
 ## Modeller över eleven och lärandeprocessen
@@ -72,7 +72,7 @@ De förklarar mekanismer: de namnger de delar som gör arbetet och förutsäger 
 
 - **[[tpack|TPACK]]** — lärarkunskapen som blandar teknik, pedagogik och ämne; standardramverket för lärarriktade AI-studier.
 - **[[bloom-taxonomy|Blooms taxonomi]]** — det gemensamma ordförrådet för uppgifters kognitiva krav, använt både för att koda item och för att sekvensera dem; inom AI i utbildningen har den blivit lika mycket ett mätproblem som ett designproblem.
-- **[[technology-acceptance-model|Adoptionsmodeller]]** — intention som funktion av upplevd användbarhet och användarvänlighet. Använda så brett att fältets tilltro till intention snarare än beteende är en stående kritik.
+- **[[technology-acceptance-model|Adoptionsmodeller]]** — intention som funktion av upplevd användbarhet och användarvänlighet. Använda så brett att fältets tilltro till intention snarare än beteende är en stående kritik. [[theory-of-planned-behavior|Teorin om planerat beteende]] är den andra halvan av den familjen: den behåller den sociala förväntan som adoptionsmodellerna släpper, och den förklarar gapen mellan intention och beteende som upplevd användbarhet ensam inte kan förklara.
 - **Förväntansbekräftelsemodellen (ECM)** — tillfredsställelse som bekräftelse av tidigare förväntningar, med fortsatt användning snarare än initial adoption som utfall. I en pilotsociologimetodkurs på ett semester med 24 grundstuderande bedömde 87 % Copilot som bra eller utmärkt och 91 % skulle rekommendera den, men endast 57 % avsåg fortsätta använda den ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). Luckan är modellens poäng: en nöjd användare kan ändå välja att inte återvända, så tillfredsställelse och fortsatt användning behöver separata mått.
 - **[[icap-framework|ICAP]]** — rangordnar engagemang som passivt, aktivt, konstruktivt, interaktivt; användbart för att fråga vilket läge en [[student-ai-interaction|AI-interaktion]] faktiskt medger.
 - **[[samr-model|SAMR]]** — från substitution till omdefiniering. Populärt som mognadsberättelse, svagt som mätinstrument.

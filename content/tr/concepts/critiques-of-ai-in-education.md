@@ -58,6 +58,14 @@ Bu, “öğretmenlerin yerleri alınıyor” iddiasından daha güçlü bir iddi
 
 Üçüncü bir küme, dikkati aracın kendisinden onun çevresindeki altyapıya kaydırır. Watson, Morgner ve Brezovec, üretken YZ'yi anlamı aracılık eden altyapı olarak ele alır ve mekanizmasını *semantik dönüştürme* olarak adlandırır: bir eğitim talebinin — bir istem, brifing, [[rubrics|rubrik]], sınav sorusu, bir tür ya da politika — iletişimsel olarak akla yatkın bir biçime yeniden biçimlendirilmesi ([[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner ve Brezovec (2026)]]). Dönüştürme seçici olduğu için dâhil edebilir ya da dışlayabilir. Üç yer tekrarlanır: erişim ve yetkinlik uçurumları, iyi bir yanıtın ya da iyi bir öğrencinin nasıl olması gerektiğine dair kalıplar yoluyla yanlış tanınma ve pedagojinin ne anlama geldiğine dair normatif kayma. Dışlama çoğu zaman bir yasaktan çok bir kıskaçtır — kurumlar tempoyla, cilayla ve idiomatik akıcılıkla ilgili beklentileri yükseltirken aynı anda otantisite rejimlerini de sıkılaştırır.
 
+## Tasarım gerekçesi, kanıtlar ışığında nedir
+
+Bu kavramsal eleştirilerin ampirik karşılığı, başlık ve özetlerden 23 boyutta kodlanmış, eğitimde ajan YZ üzerine 170 makalenin sistematik derlemesidir ([[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al. (2026)]]). Eleştiri tarafındaki bulguları, belgelenmiş ihtiyaçtan değil teknik kapasiteden inşa eden bir alanı betimler. Makalelerin yaklaşık yarısı geliştirmeyi YZ kapasitelerinden yararlanma (%49,4) veya katılımı artırma (%47,6) ile gerekçelendirirken, eşitlik yalnızca %9,4'te görünür. Kuram büyük ölçüde yoktur: %90,0 hiçbir öğrenme kuramına dayanmaz.
+
+Kanıt kalitesi zayıftır. Yalnızca 5 makale (%2,9) güçlü kanıt ölçütlerini karşılar — deneysel veya yarı deneysel tasarım, karşılaştırma grubu ve yeterli örneklem; %73,5 zayıf kanıt sunar. Karşılaştırma grupları makalelerin yalnızca %11,2'sinde, etki büyüklükleri %9,4'ünde görünür ve %61,8 hiçbir güçlük belirtmez. Bir çözüm önermeden önce önceki araştırmadaki boşluğu tanımlayanların oranı yalnızca %18,2, öğretmenlere veya öğrencilere danıştığını bildirenlerin oranı %23,5'tir.
+
+İyi tasarlanmış bir deneme de hiçbir şey döndürmeyebilir. Çin'in kırsal kesimindeki 105 ilkokulda 8.647 öğrenciyle yürütülen kayıtlı bir [[rct|RCT]], YZ tarafından yürütülen [[adaptive-learning|uyarlanabilir]] CAL'ı eşleştirilmiş uyarlanabilir olmayan bir sürümle ve CAL'sız durumla karşılaştırdı ve YZ kolunda hiçbir üstünlük bulmadı ([[ma-ai-cal-rct-rural-china-2026|Ma et al. (2026)]]). Kesin sıfır sonucu, titiz yöntemin benimsenmeye değer bir yarar garanti etmediğini gösterir.
+
 ## Gündem belirleme, simüle edilmiş yenilik ve deneysel gelecek kurgulama
 
 Diğer eleştirmenler, terimleri kimin belirlediğine bakar. Fajardo-Ramos, Chiappe ve Martínez-Pérez, eğitim teknolojisinin tekrar tekrar “simüle edilmiş yenilik” — pedagojik bir yön olmadan sembolik modernleşme — ürettiğini savunur ve eğitimin YZ'ye sürekli uyum sağlamak yerine YZ için gündemi belirleyip belirleyemeyeceğini sorar ([[fajardo-ramos-teacher-education-ai-agenda-2026|Fajardo-Ramos, Chiappe ve Martínez-Pérez (2026)]]). Williamson ve arkadaşları sınıftan çok politika makinelerini inceler ve YZ hakkındaki geleceğe dönük söylemin pilotlara, prototiplere ve tedarike dönüştürüldüğü öngörücü yönetişim biçimine “deneysel gelecek kurgulama” adını verir ([[williamson-experimental-futuring-ai-prototyping-governance-2026|Williamson ve ark. (2026)]]). Tlili ve arkadaşları ise açık eğitim kaynaklarına dair teknoptimist ve eleştirel gerçekçi okumaları yan yana koyar ve aralarında seçim yapmayı reddeder ([[tlili-double-edged-sword-oer-generative-ai-2026|Tlili ve ark. (2026)]]).
@@ -69,6 +77,16 @@ Diğerleri sivil gerekçeyi vurgular: baskın kullanım biçiminin demokratik va
 Ortak hamle, benimsemeyi teknik bir karar değil, politik ve felsefi bir karar olarak ele almaktır. Ortak talep, eğitimin kendi gündemini belirlemesidir. Eleştirilerin ayrıştığı yer ise mevcut düzenin ne ile değiştirilmesi gerektiğidir: edimsel hesaplar bedenselleşmiş katılımın geri getirilmesini, eleştirel pedagoji hesapları iktidarın görünür kılınmasını, altyapı hesapları seçimin sorgulanabilir kılınmasını, sürdürülebilirlik hesapları ise dayanıklı öğrenme değerinin verimliliğin önüne konmasını ister ([[komodromos-generative-ai-pedagogical-sustainability-2026|Komodromos (2026)]]).
 
 Bu argümanlar aynı zamanda alanın kendi özeleştirisiyle gerilim içindedir. [[limitations-in-aied-research]] sayfasında belgelenen yöntemsel sorunlar — şişirilmiş meta-analitik etki büyüklükleri, yapı tutarsızlığı, bulguların yaşlanma hızı — kanıtın niteliğiyle ilgilidir. Bu argümanlar ise kanıtın hizmet ettiği amaçlarla ilgilidir. Yanlış soruya ilişkin titiz bir çalışma onlara yanıt vermez.
+
+## Uygulama için çıkarımlar
+
+Bunlar yukarıdaki argümanlardan çıkar, çoğunlukla reçete yazmaktan kaçınan eleştirmenlerden değil. Her biri kendi ortamınıza yönelteceğiniz bir sorudur.
+
+- **Öğretim elemanları.** Bir aracın öğrencilerin yapması gerekeni mi değiştirdiğini, yoksa yalnızca ne kadar hızlı yaptıklarını mı değiştirdiğini sorun. İlki bir öğretim kararıdır; ikincisi ilkinin kılığına girmiş bir iş yükü kararıdır.
+- **Akademik gelişim uzmanları.** Ders incelemesine üç soru koyun: bu aracın buraya ait olduğuna kim karar verdi, hangi ihtiyaca yanıt veriyor ve araç o kısmı yaptığında ders neyi öğretmeyi bırakıyor.
+- **Yöneticiler.** Satın alma öncesinde ihtiyaç kanıtı isteyin; alanın kendi derlemesinde kapasite ve katılım, geliştirmeyi eşitlikten çok daha sık gerekçelendirdi.
+- **Yönetişim personeli.** Bir tedarikçinin veya modelin neden seçildiğini personelin okuyabileceği bir yerde kaydedin, çünkü tedarikçiye bağımlılık kimin karar verdiğine dair bir argümandır.
+- **Araştırmacılar.** Her eleştiriyi bir öncül değil kurumlar hakkında bir hipotez olarak ele alın ve onu yanlış çıkarabilecek çalışmalar tasarlayın.
 
 ## Eleştirilerin çözmediği konular
 

@@ -7,9 +7,9 @@ pedagogy: [learning-theories]
 assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 translation_of: "concepts/theories-and-frameworks"
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
@@ -55,7 +55,7 @@ Disse forklarer mekanismer: de navngiver de dele, der gør arbejdet, og forudsig
 - **[[community-of-inquiry|Community of Inquiry]]** — de sociale, kognitive og undervisningsmæssige tilstedeværelser, der får en onlineoplevelse til at fungere; en teori om oplevelsen og en designramme på én gang.
 - **[[self-determination-theory|Selvbestemmelsesteori]]** — autonomi, kompetence og tilhørighed som motiverende forudsætninger. Ofte den forklaring, der tilbydes, når AI-brug øger engagement uden at øge læring.
 - **[[cognitive-psychology|Kognitivisme]]** — informationsbehandling, arbejdshukommelse og divergensen mellem følelsen af at lære og faktisk læring.
-- **Social perceptionsteori (varme og kompetence)** — importeret fra social kognition og servicerobotforskning; den indrammer, hvordan brugere vurderer en [[agentic-ai|AI-agent]]s troværdighed: opfattet kompetence forudsagde direkte ChatGPT's feedbacktroværdighed, mens varme kun virkede gennem menneskelignende empati (SEM, 230 studerende; [[chatgpt-feedback-credibility-perceived-learning|Pérez-López m.fl. (2026)]]).
+- **Social perceptionsteori (varme og kompetence)** — importeret fra social kognition og servicerobotforskning; den indrammer, hvordan brugere vurderer en [[agentic-ai|AI-agent]]s troværdighed: opfattet kompetence forudsagde direkte ChatGPT's feedbacktroværdighed, mens varme kun virkede gennem menneskelignende [[empathy|empati]] (SEM, 230 studerende; [[chatgpt-feedback-credibility-perceived-learning|Pérez-López m.fl. (2026)]]).
 - **En fjerde affordance-kategori blev foreslået, ikke testet.** Ved at kode 24 studier op imod et tredelt affordance-skema fandt reviewerne, at engagement, sikkerhed og self-efficacy ikke passede i de teknologiske, [[pedagogy|pædagogiske]] eller sociale kategorier, og foreslog følelsesmæssige affordances forankret i Banduras reciprokke determinisme ([[genai-chatbots-language-learning-affordances-review-2026|Lopez & Arabadzhy (2026)]]).
 
 ## Modeller over den lærende og læreprocessen
@@ -72,7 +72,7 @@ Disse forklarer mekanismer: de navngiver de dele, der gør arbejdet, og forudsig
 
 - **[[tpack|TPACK]]** — den lærerviden, der forener teknologi, pædagogik og indhold; standardrammen for lærerrettede AI-studier.
 - **[[bloom-taxonomy|Blooms taksonomi]]** — det fælles ordforråd for kognitiv efterspørgsel i opgaver, brugt både til at kode item og til at rækkefølge dem; i AI i uddannelse er det lige så meget blevet et måleproblem som et designproblem.
-- **[[technology-acceptance-model|Adoptionsmodeller]]** — intention som en funktion af opfattet anvendelighed og brugervenlighed. Brugt så bredt, at feltets afhængighed af intention frem for adfærd er en fast kritik.
+- **[[technology-acceptance-model|Adoptionsmodeller]]** — intention som en funktion af opfattet anvendelighed og brugervenlighed. Brugt så bredt, at feltets afhængighed af intention frem for adfærd er en fast kritik. [[theory-of-planned-behavior|teorien om planlagt adfærd]] er den anden halvdel af den familie: den beholder den sociale forventning, som adoptionsmodellerne dropper, og den forklarer intention–adfærd-huller, som opfattet anvendelighed alene ikke kan.
 - **Expectation-confirmation model (ECM)** — tilfredshed som bekræftelse af tidligere forventninger, med fortsat brug snarere end indledende adoption som udfald. I et semesterlangt sociologi-metode-pilotprojekt med 24 bachelorstuderende vurderede 87 % Copilot som god eller fremragende, og 91 % ville anbefale den, men kun 57 % havde til hensigt at blive ved med at bruge den ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). Gabet er modellens pointe: en tilfreds bruger kan stadigvæk afvise at vende tilbage, så tilfredshed og fortsat brug skal måles separat.
 - **[[icap-framework|ICAP]]** — rangerer engagement som passivt, aktivt, konstruktivt, interaktivt; nyttig til at spørge, hvilken tilstand en [[student-ai-interaction|AI-interaktion]] faktisk muliggør.
 - **[[samr-model|SAMR]]** — fra substitution til redefinition. Populær som en modenhedsfortælling, svag som måleinstrument.

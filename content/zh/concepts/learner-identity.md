@@ -1,7 +1,7 @@
 ---
 title: 学习者身份
 created: "2026-08-27T08:10:00-04:00"
-updated: "2026-11-18T03:56:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 type: concept
 foundations: [agency, learner-identity]
 discipline: [stem education]
@@ -10,7 +10,7 @@ confidence: high
 connected_faqs: [how-ai-impacts-students]
 level: [adult learning]
 translation_of: concepts/learner-identity
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -86,7 +86,7 @@ connected_articles: [ting-ai-learning-ownership-purpose-2026, guarded-adoption-g
 
 ## 关联
 
-学习者身份关联于[[agency]]（身份经由能动的创作得以践行）、[[self-efficacy]]（支撑身份的能力信念）、[[motivation]]和[[self-determination-theory]]（身份形成满足自主和能力的需要）、[[student-experience]]和[[student-engagement]]，以及[[stem-education]]（那里学科身份是坚持性的关键结果和预测因子）。它也受[[situated-learning]]和[[critical-pedagogy]]塑造（身份作为参与、作为充满权力的协商），并关联于[[authentic-assessment]]（让学习者表演从而主张身份的任务）。它的[[higher-ed]]和[[k-12]]相关性横跨学校教育和专业准备。
+学习者身份关联于[[agency]]（身份经由能动的创作得以践行）、[[self-efficacy]]（支撑身份的能力信念）、[[motivation]]和[[self-determination-theory]]（身份形成满足自主和能力的需要）、[[student-experience]]和[[student-engagement]]，以及[[stem-education]]（那里学科身份是坚持性的关键结果和预测因子）。它也受[[situated-learning]]和[[critical-pedagogy]]塑造（身份作为参与、作为充满权力的协商），并关联于[[authentic-assessment]]（让学习者表演从而主张身份的任务）。它的[[higher-ed]]和[[k-12]]相关性横跨学校教育和专业准备。有两个概念与它最为贴近：[[belonging|归属感]]——学生是否被视为其所获身份所属共同体的一员——以及[[mindset|思维模式]]——身份所依托的能力是否被视为可发展的。
 
 ## 常见误解
 

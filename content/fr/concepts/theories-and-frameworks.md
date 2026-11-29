@@ -1,7 +1,7 @@
 ---
 title: "Théories et cadres"
 created: "2026-09-19T05:40:00-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 type: concept
 foundations: [ai-education, theory-development-aied, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]
@@ -9,7 +9,7 @@ assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
 translation_of: concepts/theories-and-frameworks
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -59,7 +59,7 @@ Celles-ci expliquent des mécanismes : elles nomment les pièces qui font le tra
 - **La [[community-of-inquiry|communauté d'enquête]]** — les présences sociale, cognitive et pédagogique qui font fonctionner une expérience en ligne ; à la fois une théorie de l'expérience et un cadre de conception.
 - **La [[self-determination-theory|théorie de l'autodétermination]]** — l'autonomie, la compétence et le lien avec autrui comme préconditions motivationnelles. Souvent l'explication avancée lorsque l'usage de l'IA élève l'engagement sans élever l'apprentissage.
 - **Le [[cognitive-psychology|cognitivisme]]** — le traitement de l'information, la mémoire de travail, et la divergence entre le sentiment d'apprendre et l'apprentissage réel.
-- **La théorie de la perception sociale (chaleur et compétence)** — importée de la cognition sociale et de la recherche sur les robots de service, elle cadre la manière dont les usagers jugent la crédibilité d'un [[agentic-ai|agent d'IA]] : la compétence perçue prédisait directement la crédibilité de la rétroaction de ChatGPT, tandis que la chaleur n'agissait qu'à travers une empathie quasi humaine (MES, 230 étudiants ; [[chatgpt-feedback-credibility-perceived-learning|Pérez-López et al. (2026)]]).
+- **La théorie de la perception sociale (chaleur et compétence)** — importée de la cognition sociale et de la recherche sur les robots de service, elle cadre la manière dont les usagers jugent la crédibilité d'un [[agentic-ai|agent d'IA]] : la compétence perçue prédisait directement la crédibilité de la rétroaction de ChatGPT, tandis que la chaleur n'agissait qu'à travers une [[empathy|empathie]] quasi humaine (MES, 230 étudiants ; [[chatgpt-feedback-credibility-perceived-learning|Pérez-López et al. (2026)]]).
 - **Une quatrième catégorie d'affordances a été proposée, pas testée.** En codant 24 études à l'aune d'un schéma d'affordances en trois parties, les auteurs de la revue ont constaté que l'engagement, la sécurité et l'auto-efficacité ne se rangeaient dans les catégories technologique, [[pedagogy|pédagogique]] ni sociale, et ont proposé des affordances émotionnelles ancrées dans le déterminisme réciproque de Bandura ([[genai-chatbots-language-learning-affordances-review-2026|Lopez & Arabadzhy (2026)]]).
 
 ## Modèles de l'apprenant et du processus d'apprentissage
@@ -77,7 +77,7 @@ Celles-ci expliquent des mécanismes : elles nomment les pièces qui font le tra
 - **Le [[tpack|TPACK]]** — le savoir de l'enseignant qui mêle technologie, pédagogie et contenu ; le cadre par défaut des études d'IA tournées vers les enseignants.
 - **La [[bloom-taxonomy|taxonomie de Bloom]]** — le vocabulaire partagé pour la demande cognitive des tâches, utilisé tant pour coder les items que pour les séquencer ; en IA en éducation, elle est devenue un problème de mesure autant que de conception.
 - **Le modèle de confirmation des attentes (ECM)** — la satisfaction comme confirmation des attentes antérieures, pour un résultat de continuité plutôt que d'adoption initiale. Dans un pilote d'un semestre sur les méthodes de sociologie avec 24 étudiants de premier cycle, 87 % ont jugé Copilot bon ou excellent et 91 % le recommanderaient, mais seuls 57 % avaient l'intention de continuer à l'utiliser ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). L'écart est précisément le point du modèle : un utilisateur satisfait peut refuser de revenir, si bien que satisfaction et continuité exigent des mesures distinctes.
-- **Les [[technology-acceptance-model|modèles d'adoption]]** — l'intention comme fonction de l'utilité perçue et de la facilité d'usage perçue. Assez utilisés pour que le recours du champ à l'intention plutôt qu'au comportement constitue une critique récurrente.
+- **Les [[technology-acceptance-model|modèles d'adoption]]** — l'intention comme fonction de l'utilité perçue et de la facilité d'usage perçue. Assez utilisés pour que le recours du champ à l'intention plutôt qu'au comportement constitue une critique récurrente. La [[theory-of-planned-behavior|théorie du comportement planifié]] est l'autre moitié de cette famille : elle conserve l'attente sociale que les modèles d'adoption abandonnent et explique les écarts intention-comportement que l'utilité perçue seule ne peut expliquer.
 - **Le [[icap-framework|cadre ICAP]]** — classe l'engagement en passif, actif, constructif et interactif ; utile pour demander quel mode une [[student-ai-interaction|interaction avec l'IA]] rend réellement possible.
 - **Le [[samr-model|SAMR]]** — de la substitution à la redéfinition. Populaire comme récit de maturité, faible comme instrument de mesure.
 - **La [[universal-design-for-learning|conception universelle de l'apprentissage]], l'[[inclusive-learning|apprentissage inclusif]] et l'[[accessibility|accessibilité]]** — des cadres de conception portant sur qui est servi, et ceux que l'on invoque le plus souvent dans les travaux sur le handicap et l'[[equity-in-ai-education|équité]].

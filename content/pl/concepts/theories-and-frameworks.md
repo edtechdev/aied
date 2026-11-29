@@ -7,9 +7,9 @@ pedagogy: [learning-theories]
 assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 translation_of: "concepts/theories-and-frameworks"
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -55,7 +55,7 @@ Te wyjaśniają mechanizmy: nazywają części, które wykonują pracę, i przew
 - **[[community-of-inquiry|Wspólnota dociekania]]** — obecność społeczna, poznawcza i dydaktyczna, które czynią doświadczenie online skutecznym; teoria doświadczenia i rama projektowa zarazem.
 - **[[self-determination-theory|Teoria autodeterminacji]]** — autonomia, kompetencja i więź jako motywacyjne warunki wstępne. Często wyjaśnienie oferowane, gdy użycie SI podnosi zaangażowanie bez podnoszenia uczenia się.
 - **[[cognitive-psychology|Kognitywizm]]** — przetwarzanie informacji, pamięć robocza i rozbieżność między poczuciem uczenia się a faktycznym uczeniem się.
-- **Teoria percepcji społecznej (ciepło i kompetencja)** — zaimportowana z poznania społecznego i badań nad robotami usługowymi, ujmuje, jak użytkownicy oceniają wiarygodność [[agentic-ai|agenta SI]]: postrzegana kompetencja przewidywała wiarygodność informacji zwrotnej ChatGPT bezpośrednio, a ciepło działało tylko przez empatię podobną do ludzkiej (SEM, 230 studentów; [[chatgpt-feedback-credibility-perceived-learning|Pérez-López i wsp. (2026)]]).
+- **Teoria percepcji społecznej (ciepło i kompetencja)** — zaimportowana z poznania społecznego i badań nad robotami usługowymi, ujmuje, jak użytkownicy oceniają wiarygodność [[agentic-ai|agenta SI]]: postrzegana kompetencja przewidywała wiarygodność informacji zwrotnej ChatGPT bezpośrednio, a ciepło działało tylko przez [[empathy|empatię]] podobną do ludzkiej (SEM, 230 studentów; [[chatgpt-feedback-credibility-perceived-learning|Pérez-López i wsp. (2026)]]).
 - **Czwartą kategorię afordancji zaproponowano, ale nie przetestowano.** Kodując 24 badania wobec trójdzielnego schematu afordancji, recenzenci stwierdzili, że zaangażowanie, bezpieczeństwo i poczucie własnej skuteczności nie pasowały do kategorii technologicznej, [[pedagogy|pedagogicznej]] ani społecznej, i zaproponowali afordancje emocjonalne ugruntowane w determinizmie wzajemnym Bandury ([[genai-chatbots-language-learning-affordances-review-2026|Lopez i Arabadzhy (2026)]]).
 
 ## Modele uczącego się i procesu uczenia się
@@ -72,7 +72,7 @@ Te wyjaśniają mechanizmy: nazywają części, które wykonują pracę, i przew
 
 - **[[tpack|TPACK]]** — wiedza nauczyciela łącząca technologię, pedagogikę i treść; domyślna rama badań nad SI skierowanych do nauczycieli.
 - **[[bloom-taxonomy|Taksonomia Blooma]]** — wspólny słownik zapotrzebowania poznawczego zadań, używany zarówno do kodowania pozycji, jak i do ich sekwencjonowania; w edukacji z SI stała się w równym stopniu problemem pomiaru, co projektowania.
-- **[[technology-acceptance-model|Modele adopcji]]** — intencja jako funkcja postrzeganej użyteczności i łatwości użycia. Używane tak szeroko, że poleganie dziedziny na intencji, a nie zachowaniu, jest stałą krytyką.
+- **[[technology-acceptance-model|Modele adopcji]]** — intencja jako funkcja postrzeganej użyteczności i łatwości użycia. Używane tak szeroko, że poleganie dziedziny na intencji, a nie zachowaniu, jest stałą krytyką. [[theory-of-planned-behavior|Teoria planowanego zachowania]] to druga połowa tej rodziny: zachowuje oczekiwanie społeczne, które modele adopcji porzucają, i wyjaśnia luki między intencją a zachowaniem, których sama postrzegana użyteczność wyjaśnić nie potrafi.
 - **Model potwierdzenia oczekiwań (ECM)** — satysfakcja jako potwierdzenie wcześniejszych oczekiwań, z kontynuacją, a nie pierwotną adopcją jako wynikiem. W jednosemestralnym pilocie z metodologii socjologii na 24 studentach 87% oceniło Copilota jako dobrego lub doskonałego, a 91% poleciłoby go, ale tylko 57% zamierzało nadal z niego korzystać ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). Lupa jest tu sednem modelu: zadowolony użytkownik może mimo to zrezygnować z powrotu, więc satysfakcję i kontynuację trzeba mierzyć osobno.
 - **[[icap-framework|ICAP]]** — szereguje zaangażowanie jako pasywne, aktywne, konstruktywne, interaktywne; przydatny do pytania, jaki tryb faktycznie umożliwia [[student-ai-interaction|interakcja z SI]].
 - **[[samr-model|SAMR]]** — od podstawienia do redefinicji. Popularny jako opowieść o dojrzałości, słaby jako instrument pomiarowy.

@@ -1,7 +1,7 @@
 ---
 title: 学習者アイデンティティ
 created: "2026-10-10T22:38:09-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 type: concept
 foundations: [agency, learner-identity]
 discipline: [stem education]
@@ -10,7 +10,7 @@ confidence: high
 connected_faqs: [how-ai-impacts-students]
 level: [adult learning]
 translation_of: concepts/learner-identity
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -80,7 +80,7 @@ connected_articles: [ting-ai-learning-ownership-purpose-2026, guarded-adoption-g
 
 ## つながり
 
-学習者アイデンティティは[[agency|主体性]]（アイデンティティは主体的な著作性を通じて発現される）、[[self-efficacy|自己効力感]]（アイデンティティを持続させる能力信念）、[[motivation|動機づけ]]と[[self-determination-theory|自己決定理論]]（アイデンティティ形成は自律性と能力の欲求を満たす）、[[student-experience|学生経験]]と[[student-engagement|学生関与]]、そして[[stem-education|STEM 教育]]（学科アイデンティティが主要な成果かつ持続の予測変数である領域）と結びついています。また、[[situated-learning|状況論的学習]]と[[critical-pedagogy|批判的教育学]]（参加としてのアイデンティティ、権力が絡む交渉としてのアイデンティティ）からも形作られ、[[authentic-assessment|真正な評価]]（学習者が遂行し、それによってアイデンティティを主張できる課題）と結びつきます。その[[higher-ed|高等教育]]と[[k-12|K-12]]の関連性は、学校教育と専門的準備の両方にわたります。
+学習者アイデンティティは[[agency|主体性]]（アイデンティティは主体的な著作性を通じて発現される）、[[self-efficacy|自己効力感]]（アイデンティティを持続させる能力信念）、[[motivation|動機づけ]]と[[self-determination-theory|自己決定理論]]（アイデンティティ形成は自律性と能力の欲求を満たす）、[[student-experience|学生経験]]と[[student-engagement|学生関与]]、そして[[stem-education|STEM 教育]]（学科アイデンティティが主要な成果かつ持続の予測変数である領域）と結びついています。また、[[situated-learning|状況論的学習]]と[[critical-pedagogy|批判的教育学]]（参加としてのアイデンティティ、権力が絡む交渉としてのアイデンティティ）からも形作られ、[[authentic-assessment|真正な評価]]（学習者が遂行し、それによってアイデンティティを主張できる課題）と結びつきます。その[[higher-ed|高等教育]]と[[k-12|K-12]]の関連性は、学校教育と専門的準備の両方にわたります。学習者アイデンティティに最も近い構成概念が二つあります。一つは[[belonging|所属感]]で、学生が、提供されるアイデンティティの共同体の一員と見なされるかどうかを指します。もう一つは[[mindset|マインドセット]]で、アイデンティティが依拠する能力が発達可能なものとして扱われるかどうかを指します。
 
 ## よくある誤解
 

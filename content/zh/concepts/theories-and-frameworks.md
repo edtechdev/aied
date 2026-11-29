@@ -1,7 +1,7 @@
 ---
 title: 理论与框架
 created: "2026-09-19T05:40:00-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 type: concept
 foundations: [ai-education, theory-development-aied, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]
@@ -9,7 +9,7 @@ assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
 translation_of: concepts/theories-and-frameworks
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -59,7 +59,7 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 - **[[community-of-inquiry|探究共同体]]** —— 使在线体验得以运作的社会、认知与教学三种存在；既是关于体验的理论，也是设计框架。
 - **[[self-determination-theory|自我决定理论]]** —— 自主、胜任与关联作为动机前提。当 AI 使用提升了参与却未提升学习时，常被拿出来作为解释。
 - **[[cognitive-psychology|认知主义]]** —— 信息加工、工作记忆，以及"学到了的感觉"与实际学习之间的分歧。
-- **社会知觉理论（温暖与胜任）** —— 从社会认知与服务机器人研究中引入，它框定用户如何评判一个[[agentic-ai|人工智能智能体]]的可信度：感知到的胜任直接预测 ChatGPT 反馈的可信度，而温暖只经由类人共情起作用（SEM，230 名学生；[[chatgpt-feedback-credibility-perceived-learning|Pérez-López 等人（2026）]]）。
+- **社会知觉理论（温暖与胜任）** —— 从社会认知与服务机器人研究中引入，它框定用户如何评判一个[[agentic-ai|人工智能智能体]]的可信度：感知到的胜任直接预测 ChatGPT 反馈的可信度，而温暖只经由类人[[empathy|共情]]起作用（SEM，230 名学生；[[chatgpt-feedback-credibility-perceived-learning|Pérez-López 等人（2026）]]）。
 - **第四类可供性被提出，但未被检验。**把 24 项研究对照一套三部分的可供性方案编码后，综述者发现参与、安全与自我效能并不契合技术的、[[pedagogy|教学]]的或社会的类别，于是提出了植根于班杜拉交互决定论的情感可供性（[[genai-chatbots-language-learning-affordances-review-2026|Lopez 与 Arabadzhy（2026）]]）。
 
 ## 关于学习者与学习过程的模型
@@ -76,7 +76,7 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 
 - **[[tpack|TPACK]]** —— 融合技术、教学法与学科内容的教师知识；面向教师的 AI 研究的默认框架。
 - **[[bloom-taxonomy|Bloom 分类学]]** —— 关于任务认知需求的共同词汇，既用于给题目编码，也用于排列题目；在 AI 教育中，它已变得既是一个测量问题，也是一个设计问题。
-- **[[technology-acceptance-model|采纳模型]]** —— 意向作为感知有用性与易用性的函数。用得极广，以至于该领域依赖意向而非行为已成为一项常设批评。
+- **[[technology-acceptance-model|采纳模型]]** —— 意向作为感知有用性与易用性的函数。用得极广，以至于该领域依赖意向而非行为已成为一项常设批评。 [[theory-of-planned-behavior|计划行为理论]]正是这一家族的另一半：它保留了采纳模型所舍弃的社会期待，并解释了单凭感知有用性无法解释的意向—行为落差。
 - **期望确认模型（ECM）** —— 满意度作为先前期望被确认的结果，其结果变量是持续使用而非初次采纳。在一项有 24 名本科生、为期一学期的社会学方法试点中，87% 的人认为 Copilot 良好或优秀，91% 会推荐它，但只有 57% 打算继续使用（[[wells-genai-research-assistant-sociology-2026|Wells，2026]]）。这个落差正是该模型的要点：满意的用户仍可能不再回来，因此满意度与持续使用需要分开测量。
 - **[[icap-framework|ICAP]]** —— 把参与排序为被动、主动、建构、互动；对追问一次[[student-ai-interaction|AI 互动]]实际提供哪种模式很有用。
 - **[[samr-model|SAMR]]** —— 从替代到重定义。作为成熟度故事很流行，作为测量工具则很弱。

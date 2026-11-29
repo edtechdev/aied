@@ -7,9 +7,9 @@ pedagogy: [learning-theories]
 assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 translation_of: "concepts/theories-and-frameworks"
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
@@ -55,7 +55,7 @@ One objašnjavaju mehanizme: imenuju dijelove koji obavljaju posao i predviđaju
 - **[[community-of-inquiry|Zajednica istraživanja]]** — društvena, kognitivna i nastavna prisutnost koje čine da mrežno iskustvo funkcionira; istovremeno teorija iskustva i dizajnerski okvir.
 - **[[self-determination-theory|Teorija samoodređenja]]** — autonomija, kompetentnost i povezanost kao motivacijski preduvjeti. Često objašnjenje koje se nudi kada upotreba umjetne inteligencije podigne angažman, a ne i učenje.
 - **[[cognitive-psychology|Kognitivizam]]** — obrada informacija, radno pamćenje i razilaženje između osjećaja učenja i stvarnog učenja.
-- **Teorija društvene percepcije (toplina i kompetentnost)** — preuzeta iz društvene kognicije i istraživanja uslužnih robota, uokviruje kako korisnici prosuđuju kredibilitet [[agentic-ai|UI agenta]]: percipirana kompetentnost izravno je predviđala kredibilitet povratnih informacija ChatGPT-a, dok je toplina djelovala samo kroz ljudsku empatiju (SEM, 230 studenata; [[chatgpt-feedback-credibility-perceived-learning|Pérez-López i sur. (2026.)]]).
+- **Teorija društvene percepcije (toplina i kompetentnost)** — preuzeta iz društvene kognicije i istraživanja uslužnih robota, uokviruje kako korisnici prosuđuju kredibilitet [[agentic-ai|UI agenta]]: percipirana kompetentnost izravno je predviđala kredibilitet povratnih informacija ChatGPT-a, dok je toplina djelovala samo kroz ljudsku [[empathy|empatiju]] (SEM, 230 studenata; [[chatgpt-feedback-credibility-perceived-learning|Pérez-López i sur. (2026.)]]).
 - **Četvrta kategorija afordancija predložena je, ali nije testirana.** Kodirajući 24 studije prema trodjelnoj shemi afordancija, recenzenti su utvrdili da se angažman, sigurnost i samoučinkovitost ne uklapaju u tehnološku, [[pedagogy|pedagošku]] ni društvenu kategoriju, pa su predložili emocionalne afordancije utemeljene u Bandurinoj recipročnoj determinaciji ([[genai-chatbots-language-learning-affordances-review-2026|Lopez i Arabadzhy (2026.)]]).
 
 ## Modeli učenika i procesa učenja
@@ -72,7 +72,7 @@ One objašnjavaju mehanizme: imenuju dijelove koji obavljaju posao i predviđaju
 
 - **[[tpack|TPACK]]** — nastavničko znanje koje spaja tehnologiju, pedagogiju i sadržaj; zadani okvir za studije o umjetnoj inteligenciji usmjerene na nastavnike.
 - **[[bloom-taxonomy|Bloomova taksonomija]]** — zajednički rječnik za kognitivnu zahtjevnost zadataka, koji se koristi i za kodiranje stavki i za njegov slijed; u umjetnoj inteligenciji u obrazovanju postala je ujedno mjernim i dizajnerskim problemom.
-- **[[technology-acceptance-model|Modeli usvajanja]]** — namjera kao funkcija percipirane korisnosti i lakoće upotrebe. Rabi se dovoljno široko da je oslanjanje područja na namjeru, a ne na ponašanje, stalna kritika.
+- **[[technology-acceptance-model|Modeli usvajanja]]** — namjera kao funkcija percipirane korisnosti i lakoće upotrebe. Rabi se dovoljno široko da je oslanjanje područja na namjeru, a ne na ponašanje, stalna kritika. [[theory-of-planned-behavior|teorija planiranog ponašanja]] druga je polovica te obitelji: zadržava društveno očekivanje koje modeli usvajanja ispuštaju i objašnjava jazove između namjere i ponašanja koje percipirana korisnost sama ne može objasniti.
 - **Model potvrđivanja očekivanja (ECM)** — zadovoljstvo kao potvrda prethodnih očekivanja, s nastavkom kao ishodom, a ne početnim usvajanjem. U pilotu iz sociologije metoda tijekom jednog semestra s 24 studenta preddiplomskog studija, 87 % ih je ocijenilo Copilot dobrim ili odličnim, a 91 % bi ga preporučilo, ali ih je samo 57 % namjeravalo nastaviti koristiti ([[wells-genai-research-assistant-sociology-2026|Wells, 2026.]]). Taj jaz srž je samega modela: zadovoljan korisnik ipak se može odlučiti ne vratiti, pa zadovoljstvo i nastavak trebaju zasebne mjere.
 - **[[icap-framework|ICAP]]** — rangira angažman kao pasivan, aktivan, konstruktivan i interaktivan; koristan za pitanje koji način [[student-ai-interaction|interakcija s umjetnom inteligencijom]] doista omogućuje.
 - **[[samr-model|SAMR]]** — od supstitucije do redefinicije. Popularan kao priča o zrelosti, slab kao mjerni instrument.

@@ -1,7 +1,7 @@
 ---
 title: Theorien und Rahmenwerke
 created: "2026-09-19T05:40:00-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 type: concept
 foundations: [ai-education, theory-development-aied, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]
@@ -9,7 +9,7 @@ assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
 translation_of: concepts/theories-and-frameworks
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -59,7 +59,7 @@ Diese erklären Mechanismen: sie benennen die Teile, die die Arbeit tun, und sag
 - **[[community-of-inquiry|Community of Inquiry]]** — die sozialen, kognitiven und lehrenden Präsenzen, die eine Online-Erfahrung funktionieren lassen; eine Theorie der Erfahrung und ein Designrahmen zugleich.
 - **[[self-determination-theory|Selbstbestimmungstheorie]]** — Autonomie, Kompetenz und Verbundenheit als motivationale Vorbedingungen. Oft die angebotene Erklärung, wenn KI-Nutzung Engagement erhöht, ohne Lernen zu erhöhen.
 - **[[cognitive-psychology|Kognitivismus]]** — Informationsverarbeitung, Arbeitsgedächtnis und die Divergenz zwischen dem Gefühl des Lernens und tatsächlichem Lernen.
-- **Sozialwahrnehmungstheorie (Wärme und Kompetenz)** — importiert aus Sozialkognition und Service-Roboter-Forschung, rahmt sie, wie Nutzende die Glaubwürdigkeit eines [[agentic-ai|KI-Agenten]] beurteilen: wahrgenommene Kompetenz sagte die Feedback-Glaubwürdigkeit von ChatGPT direkt voraus, während Wärme nur über menschenähnliche Empathie wirkte (SEM, 230 Studierende; [[chatgpt-feedback-credibility-perceived-learning|Pérez-López et al. (2026)]]).
+- **Sozialwahrnehmungstheorie (Wärme und Kompetenz)** — importiert aus Sozialkognition und Service-Roboter-Forschung, rahmt sie, wie Nutzende die Glaubwürdigkeit eines [[agentic-ai|KI-Agenten]] beurteilen: wahrgenommene Kompetenz sagte die Feedback-Glaubwürdigkeit von ChatGPT direkt voraus, während Wärme nur über menschenähnliche [[empathy|Empathie]] wirkte (SEM, 230 Studierende; [[chatgpt-feedback-credibility-perceived-learning|Pérez-López et al. (2026)]]).
 - **Eine vierte Affordanz-Kategorie wurde vorgeschlagen, nicht getestet.** Die Reviewer codierten 24 Studien gegen ein dreiteiliges Affordanzschema, fanden, dass Engagement, Sicherheit und Selbstwirksamkeit nicht in die technologischen, [[pedagogy|pädagogischen]] oder sozialen Kategorien passten, und schlugen emotionale Affordanzen vor, die auf Banduras reziprokem Determinismus beruhen ([[genai-chatbots-language-learning-affordances-review-2026|Lopez & Arabadzhy (2026)]]).
 
 ## Modelle der lernenden Person und des Lernprozesses
@@ -76,7 +76,7 @@ Diese erklären Mechanismen: sie benennen die Teile, die die Arbeit tun, und sag
 
 - **[[tpack|TPACK]]** — das Lehrkraftwissen, das Technologie, Pädagogik und Inhalt verschmilzt; das Standardrahmenwerk für lehrkraftseitige KI-Studien.
 - **[[bloom-taxonomy|Blooms Taxonomie]]** — das geteilte Vokabular für die kognitive Anforderung von Aufgaben, das sowohl zum Kodieren von Items als auch zu ihrer Sequenzierung genutzt wird; in der KI in der Bildung ist es ebenso sehr ein Messproblem geworden wie ein Designproblem.
-- **[[technology-acceptance-model|Adoptionsmodelle]]** — Absicht als Funktion von wahrgenommener Nützlichkeit und Nutzungsleichtigkeit. Weit genug genutzt, dass das Vertrauen des Felds auf Absicht statt auf Verhalten eine stehende Kritik ist.
+- **[[technology-acceptance-model|Adoptionsmodelle]]** — Absicht als Funktion von wahrgenommener Nützlichkeit und Nutzungsleichtigkeit. Weit genug genutzt, dass das Vertrauen des Felds auf Absicht statt auf Verhalten eine stehende Kritik ist. [[theory-of-planned-behavior|Die Theorie des geplanten Verhaltens]] ist die andere Hälfte dieser Familie: Sie behält die soziale Erwartung, die Adoptionsmodelle fallen lassen, und erklärt Intentions-Verhaltens-Lücken, die wahrgenommene Nützlichkeit allein nicht erklären kann.
 - **Expectation-confirmation model (ECM)** — Zufriedenheit als Bestätigung vorheriger Erwartungen, mit Weiternutzung statt erstmaliger Adoption als Ergebnisgröße. In einem einsemestrigen Pilotprojekt zu Methoden der Soziologie mit 24 Bachelorstudierenden bewerteten 87% Copilot als gut oder ausgezeichnet und 91% würden ihn weiterempfehlen, aber nur 57% beabsichtigten, ihn weiterzunutzen ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). Die Lücke ist genau der Punkt des Modells: Auch zufriedene Nutzende können sich gegen eine Rückkehr entscheiden, Zufriedenheit und Weiternutzung brauchen also getrennte Messungen.
 - **[[icap-framework|ICAP]]** — ordnet Engagement als passiv, aktiv, konstruktiv, interaktiv; nützlich, um zu fragen, welchen Modus eine [[student-ai-interaction|KI-Interaktion]] tatsächlich ermöglicht.
 - **[[samr-model|SAMR]]** — Substitution bis Redefinition. Populär als Reifegeschichte, schwach als Messinstrument.

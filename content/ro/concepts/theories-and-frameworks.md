@@ -7,9 +7,9 @@ pedagogy: [learning-theories]
 assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 translation_of: "concepts/theories-and-frameworks"
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -55,7 +55,7 @@ Acestea explică mecanisme: numesc părțile care fac munca și prezic ce urmeaz
 - **[[community-of-inquiry|Comunitatea de anchetă]]** — prezențele socială, cognitivă și didactică care fac să funcționeze o experiență online; o teorie a experienței și un cadru de design deodată.
 - **[[self-determination-theory|Teoria autodeterminării]]** — autonomia, competența și relaționarea ca precondiții motivaționale. Adesea explicația oferită atunci când utilizarea IA ridică implicarea fără a ridica învățarea.
 - **[[cognitive-psychology|Cognitivism]]** — procesarea informației, memoria de lucru și divergența dintre sentimentul învățării și învățarea reală.
-- **Teoria percepției sociale (căldură și competență)** — importată din cogniția socială și cercetarea roboților de serviciu, încadrează modul în care utilizatorii judecă credibilitatea unui [[agentic-ai|agent de IA]]: competența percepută a prezis direct credibilitatea feedbackului ChatGPT, în timp ce căldura a acționat doar prin empatia umană (SEM, 230 de studenți; [[chatgpt-feedback-credibility-perceived-learning|Pérez-López et al. (2026)]]).
+- **Teoria percepției sociale (căldură și competență)** — importată din cogniția socială și cercetarea roboților de serviciu, încadrează modul în care utilizatorii judecă credibilitatea unui [[agentic-ai|agent de IA]]: competența percepută a prezis direct credibilitatea feedbackului ChatGPT, în timp ce căldura a acționat doar prin [[empathy|empatia]] umană (SEM, 230 de studenți; [[chatgpt-feedback-credibility-perceived-learning|Pérez-López et al. (2026)]]).
 - **O a patra categorie de afordanță a fost propusă, nu testată.** Codând 24 de studii față de o schemă de afordanță în trei părți, recenzenții au constatat că implicarea, siguranța și autoeficacitatea nu se potriveau categoriilor tehnologice, [[pedagogy|pedagogice]] sau sociale și au propus afordanțe emoționale fundamentate în determinismul reciproc al lui Bandura ([[genai-chatbots-language-learning-affordances-review-2026|Lopez & Arabadzhy (2026)]]).
 
 ## Modele ale învățăcelului și ale procesului de învățare
@@ -72,7 +72,7 @@ Acestea explică mecanisme: numesc părțile care fac munca și prezic ce urmeaz
 
 - **[[tpack|TPACK]]** — cunoașterea profesorului care îmbină tehnologia, pedagogia și conținutul; cadrul implicit pentru studiile despre IA adresate profesorilor.
 - **[[bloom-taxonomy|Taxonomia lui Bloom]]** — vocabularul comun pentru cerința cognitivă a sarcinilor, folosit atât pentru a codifica itemii, cât și pentru a-i secvenția; în IA în educație a devenit la fel de mult o problemă de măsurare ca una de design.
-- **[[technology-acceptance-model|Modelele de adoptare]]** — intenția ca funcție a utilității percepute și a ușurinței de utilizare. Folosite atât de larg încât dependența domeniului de intenție, mai degrabă decât de comportament, este o critică permanentă.
+- **[[technology-acceptance-model|Modelele de adoptare]]** — intenția ca funcție a utilității percepute și a ușurinței de utilizare. Folosite atât de larg încât dependența domeniului de intenție, mai degrabă decât de comportament, este o critică permanentă. [[theory-of-planned-behavior|Teoria comportamentului planificat]] este cealaltă jumătate a acelei familii: păstrează așteptarea socială de care modelele de adoptare renunță și explică decalajele dintre intenție și comportament pe care utilitatea percepută singură nu le poate explica.
 - **Modelul confirmării așteptărilor (ECM)** — satisfacția ca confirmarea așteptărilor anterioare, cu continuarea, nu adoptarea inițială, ca rezultat. Într-un pilot de metodologie sociologică pe un semestru cu 24 de studenți de licență, 87% l-au evaluat Copilot ca bun sau excelent și 91% l-ar recomanda, dar doar 57% aveau intenția să-l continue folosind ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). Decalajul este tocmai ideea modelului: un utilizator satisfăcut poate refuza totuși să se întoarcă, astfel încât satisfacția și continuarea au nevoie de măsuri separate.
 - **[[icap-framework|ICAP]]** — ierarhizează implicarea ca pasivă, activă, constructivă, interactivă; util pentru a întreba ce mod permite de fapt o [[student-ai-interaction|interacțiune cu IA]].
 - **[[samr-model|SAMR]]** — de la substituire la redefinire. Popular ca poveste a maturității, slab ca instrument de măsurare.

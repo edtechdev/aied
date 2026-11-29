@@ -8,9 +8,9 @@ audience: [learners]
 confidence: high
 connected_faqs: [how-ai-impacts-students]
 level: [adult learning]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 translation_of: "concepts/learner-identity"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
@@ -85,7 +85,7 @@ Identita študenta je **protistrana orientovaná na študenta** k identite učit
 
 ## Prepojenia
 
-Identita študenta sa spája s [[agency|agentúrou]] (identita sa uplatňuje agentným autorstvom), [[self-efficacy|sebaúčinnosťou]] (presvedčenia o kompetencii, ktoré udržiavajú identitu), [[motivation|motiváciou]] a [[self-determination-theory|teóriou sebaurčenia]] (formovanie identity uspokojuje potreby autonómie a kompetencie), [[student-experience|skúsenosťou študenta]] a [[student-engagement|angažovanosťou študenta]] a [[stem-education|STEM vzdelávaním]] (kde je disciplinárna identita kľúčovým výsledkom a prediktorom vytrvalosti). Formuje ju tiež [[situated-learning|situované učenie]] a [[critical-pedagogy|kritická pedagogika]] (identita ako účasť a ako mocensky zaťažené vyjednávanie) a spája sa s [[authentic-assessment|autentickým hodnotením]] (úlohy, ktoré študentom umožňujú vystupovať, a tak si nárokovať identitu). Jej relevantnosť pre [[higher-ed|vysoké školstvo]] a [[k-12|K-12]] zahŕňa školskú výučbu aj profesijnú prípravu.
+Identita študenta sa spája s [[agency|agentúrou]] (identita sa uplatňuje agentným autorstvom), [[self-efficacy|sebaúčinnosťou]] (presvedčenia o kompetencii, ktoré udržiavajú identitu), [[motivation|motiváciou]] a [[self-determination-theory|teóriou sebaurčenia]] (formovanie identity uspokojuje potreby autonómie a kompetencie), [[student-experience|skúsenosťou študenta]] a [[student-engagement|angažovanosťou študenta]] a [[stem-education|STEM vzdelávaním]] (kde je disciplinárna identita kľúčovým výsledkom a prediktorom vytrvalosti). Formuje ju tiež [[situated-learning|situované učenie]] a [[critical-pedagogy|kritická pedagogika]] (identita ako účasť a ako mocensky zaťažené vyjednávanie) a spája sa s [[authentic-assessment|autentickým hodnotením]] (úlohy, ktoré študentom umožňujú vystupovať, a tak si nárokovať identitu). Jej relevantnosť pre [[higher-ed|vysoké školstvo]] a [[k-12|K-12]] zahŕňa školskú výučbu aj profesijnú prípravu. Dva konštrukty sú jej najbližšie: [[belonging|spolupatričnosť]] — či sa študent počíta za člena komunity, ktorej identita je ponúkaná — a [[mindset|nastavenie mysle]] — či sa schopnosť, na ktorej identita stojí, považuje za rozvíjateľnú.
 
 ## Časté mylné predstavy
 

@@ -8,9 +8,9 @@ audience: [learners]
 confidence: high
 connected_faqs: [how-ai-impacts-students]
 level: [adult learning]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 translation_of: "concepts/learner-identity"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -86,7 +86,7 @@ Identitas pembelajar adalah padanan **yang menghadap siswa** bagi identitas guru
 
 ## Koneksi
 
-Identitas pembelajar terhubung dengan [[agency|agensi]] (identitas dipentaskan melalui kepengarangan beragen), [[self-efficacy|efikasi diri]] (keyakinan kompetensi yang menopang identitas), [[motivation|motivasi]] dan [[self-determination-theory|teori penentuan diri]] (pembentukan identitas memenuhi kebutuhan akan otonomi dan kompetensi), [[student-experience|pengalaman siswa]] dan [[student-engagement|keterlibatan siswa]], serta [[stem-education|pendidikan STEM]] (tempat identitas disipliner menjadi hasil kunci dan prediktor ketekunan). Ia juga dibentuk oleh [[situated-learning|pembelajaran tersituasi]] dan [[critical-pedagogy|pedagogi kritis]] (identitas sebagai partisipasi dan sebagai negosiasi yang sarat kuasa) dan terhubung dengan [[authentic-assessment|penilaian autentik]] (tugas yang memungkinkan pembelajar tampil dan dengan demikian mengklaim suatu identitas). Relevansinya bagi [[higher-ed|pendidikan tinggi]] dan [[k-12|K-12]] mencakup persekolahan maupun persiapan profesional.
+Identitas pembelajar terhubung dengan [[agency|agensi]] (identitas dipentaskan melalui kepengarangan beragen), [[self-efficacy|efikasi diri]] (keyakinan kompetensi yang menopang identitas), [[motivation|motivasi]] dan [[self-determination-theory|teori penentuan diri]] (pembentukan identitas memenuhi kebutuhan akan otonomi dan kompetensi), [[student-experience|pengalaman siswa]] dan [[student-engagement|keterlibatan siswa]], serta [[stem-education|pendidikan STEM]] (tempat identitas disipliner menjadi hasil kunci dan prediktor ketekunan). Ia juga dibentuk oleh [[situated-learning|pembelajaran tersituasi]] dan [[critical-pedagogy|pedagogi kritis]] (identitas sebagai partisipasi dan sebagai negosiasi yang sarat kuasa) dan terhubung dengan [[authentic-assessment|penilaian autentik]] (tugas yang memungkinkan pembelajar tampil dan dengan demikian mengklaim suatu identitas). Relevansinya bagi [[higher-ed|pendidikan tinggi]] dan [[k-12|K-12]] mencakup persekolahan maupun persiapan profesional. Dua konstruk yang paling dekat dengannya: [[belonging|rasa memiliki]] — apakah pembelajar dihitung sebagai anggota komunitas yang identitasnya ditawarkan — dan [[mindset|pola pikir]] — apakah kemampuan yang menjadi landasan identitas itu diperlakukan sebagai hal yang dapat dikembangkan.
 
 ## Miskonsepsi umum
 

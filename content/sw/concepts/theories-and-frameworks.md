@@ -1,7 +1,7 @@
 ---
 title: Nadharia na Miundo
 created: "2026-10-13T06:12:00-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 type: concept
 foundations: [ai-education, theory-development-aied, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]
@@ -9,7 +9,7 @@ assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
 translation_of: concepts/theories-and-frameworks
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -55,7 +55,7 @@ Hizi zinaeleza mifumo: zinataja sehemu zinazofanya kazi na kutabiri nini kinacho
 - **[[community-of-inquiry|Jamii ya utafiti]]** — uwepo wa kijamii, wa kiakili, na wa ufundishaji unaofanya uzoefu wa mtandaoni ufanye kazi; nadharia ya uzoefu na fremu ya ubuni kwa wakati mmoja.
 - **[[self-determination-theory|Nadharia ya kujitambua]]** — uhuru, uwezo, na uhusiano kama mahitaji ya awali ya motisha. Mara nyingi ni ufafanuzi unaotolewa wakati matumizi ya AI yanaongeza ushiriki bila kuongeza kujifunza.
 - **[[cognitive-psychology|Kanuni ya kiakili]]** — uchakataji wa habari, kumbukumbu ya kazi, na tofauti kati ya hisia ya kujifunza na kujifunza halisi.
-- **Nadharia ya utambuzi wa kijamii (utulivu na uwezo)** — iliyoletwa kutoka kwa utambuzi wa kijamii na utafiti wa roboti za huduma, inaunda jinsi watumiaji wanavyohukumu uaminifu wa [[agentic-ai|wakala wa AI]]: uwezo unaohisiwa ulitabiri uaminifu wa maoni ya ChatGPT moja kwa moja wakati utulivu ulifanya kazi tu kupitia huruma inayofanana na ya binadamu (SEM, wanafunzi 230; [[chatgpt-feedback-credibility-perceived-learning|Pérez-López et al. (2026)]]).
+- **Nadharia ya utambuzi wa kijamii (utulivu na uwezo)** — iliyoletwa kutoka kwa utambuzi wa kijamii na utafiti wa roboti za huduma, inaunda jinsi watumiaji wanavyohukumu uaminifu wa [[agentic-ai|wakala wa AI]]: uwezo unaohisiwa ulitabiri uaminifu wa maoni ya ChatGPT moja kwa moja wakati utulivu ulifanya kazi tu kupitia [[empathy|huruma]] inayofanana na ya binadamu (SEM, wanafunzi 230; [[chatgpt-feedback-credibility-perceived-learning|Pérez-López et al. (2026)]]).
 - **Aina ya nne ya uwezekano ilipendekezwa, haikujaribiwa.** Kwa kusimba masudio 24 dhidi ya mpango wa uwezekano wa sehemu tatu, wakaguzi waligundua ushirikishaji, usalama na kujiamini hakukuendana na makundi ya kiteknolojia, [[pedagogy|kielimu]] au kijamii, na walipendekeza uwezekano wa kihisia unaotegemea uamuzi wa kubadilishana wa Bandura ([[genai-chatbots-language-learning-affordances-review-2026|Lopez na Arabadzhy (2026)]]).
 
 ## Mifano ya mwanafunzi na ya mchakato wa kujifunza
@@ -73,7 +73,7 @@ Hizi zinaeleza mifumo: zinataja sehemu zinazofanya kazi na kutabiri nini kinacho
 - **[[tpack|TPACK]]** — maarifa ya mwalimu yanayochanganya teknolojia, mbinu za kufundisha, na maudhui; mfumo chaguomsingi kwa masomo ya AI yanayowaelekea walimu.
 - **[[bloom-taxonomy|Taksonomia ya Bloom]]** — msamiati wa pamoja wa mahitaji ya kiakili ya kazi, unatumika kusimamisha vipengele na kuvipanga; katika AI katika elimu umegeuka kuwa tatizo la upimaji kama ilivyo la ubunifu.
 - **Mfano wa kuthibitisha matarajio (ECM)** — kuridhika kama uthibitisho wa matarajio ya awali, kwa kuendelea badala ya uandikishi wa mwanzo kama matokeo. Katika jaribio moja la muhula mmoja la mbinu za sosiolojia na wanafunzi 24 wa shahada ya kwanza, 87% waliipima Copilot kuwa nzuri au bora sana na 91% wangelipendekeza, lakini ni 57% pekee walio nia kuendelea kulitumia ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). Pensi hilo ndilo jambo la mfano: mtumiaji anayeridhika anaweza bado kukataa kurudi, kwa hiyo kuridhika na kuendelea vinahitaji vipimo tofauti.
-- **[[technology-acceptance-model|Miundo ya upokeaji]]** — nia kama kazi ya manufaa inayohisiwa na urahisi wa matumizi. Inatumika kwa upana kiasi kwamba utegemezi wa uwanja kwa nia badala ya tabia ni ukosoaji unaodumu.
+- **[[technology-acceptance-model|Miundo ya upokeaji]]** — nia kama kazi ya manufaa inayohisiwa na urahisi wa matumizi. Inatumika kwa upana kiasi kwamba utegemezi wa uwanja kwa nia badala ya tabia ni ukosoaji unaodumu. [[theory-of-planned-behavior|Nadharia ya tabia iliyopangwa]] ni nusu nyingine ya familia hiyo: inahifadhi matarajio ya kijamii ambayo miundo ya upokeaji huiacha, na inaeleza mapengo kati ya nia na tabia ambayo manufaa yanayohisiwa peke yake hayawezi kueleza.
 - **[[icap-framework|ICAP]]** — inapanga ushiriki kama wa kupitisha, hai, wa kujenga, na wa mwingiliano; yenye manufaa kwa kuuliza hali gani ambayo [[student-ai-interaction|mwingiliano wa AI]] huwapa kweli.
 - **[[samr-model|SAMR]]** — uingizwaji hadi ufafanuzi upya. Inajulikana kama hadithi ya ukomavu, dhaifu kama kifaa cha kupima.
 - **[[universal-design-for-learning|Ubuni wa jumla kwa kujifunza]]**, **[[inclusive-learning|kujifunza kwa wote]]**, na **[[accessibility|upatikanaji]]** — fremu za ubuni za nani anayehudumiwa, na zile zinazoitwa mara nyingi zaidi katika kazi ya ulemavu na [[equity-in-ai-education|usawa]].

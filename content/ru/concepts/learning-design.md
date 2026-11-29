@@ -1,7 +1,7 @@
 ---
 title: Дизайн обучения
 created: "2026-10-13T15:00:30-04:00"
-updated: "2026-11-28T20:40:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role]
 pedagogy: [scaffolding]

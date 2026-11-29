@@ -8,9 +8,9 @@ audience: [learners]
 confidence: high
 connected_faqs: [how-ai-impacts-students]
 level: [adult learning]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 translation_of: "concepts/learner-identity"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -85,7 +85,7 @@ Oppijan identiteetti on opettajan identiteetin **opiskelijoihin suuntautuva** va
 
 ## Yhteydet
 
-Oppijan identiteetti liittyy [[agency|toimijuuteen]] (identiteetti toteutuu toimijallisen tekijyyden kautta), [[self-efficacy|itsetehokkuuteen]] (identiteettiä ylläpitäviin kompetenssiuskomuksiin), [[motivation|motivaatioon]] ja [[self-determination-theory|itsemääräämisteoriaan]] (identiteetin muodostuminen tyydyttää autonomian ja kompetenssin tarpeita), [[student-experience|opiskelijakokemukseen]] ja [[student-engagement|opiskelijasitoutumiseen]] sekä [[stem-education|STEM-koulutukseen]] (jossa ainekohtainen identiteetti on keskeinen tulos ja jatkamisen ennustaja). Sitä muovaavat myös [[situated-learning|sijattu oppiminen]] ja [[critical-pedagogy|kriittinen pedagogiikka]] (identiteetti osallistumisena ja valtasuhteita sisältävänä neuvotteluna), ja se liittyy [[authentic-assessment|autenttiseen arviointiin]] (tehtäviin, jotka antavat oppijalle mahdollisuuden suoriutua ja siten vaatia identiteettiä). Sen merkitys [[higher-ed|korkeakoulutuksessa]] ja [[k-12|K-12:ssa]] ulottuu sekä koulutukseen että ammatilliseen valmistautumiseen.
+Oppijan identiteetti liittyy [[agency|toimijuuteen]] (identiteetti toteutuu toimijallisen tekijyyden kautta), [[self-efficacy|itsetehokkuuteen]] (identiteettiä ylläpitäviin kompetenssiuskomuksiin), [[motivation|motivaatioon]] ja [[self-determination-theory|itsemääräämisteoriaan]] (identiteetin muodostuminen tyydyttää autonomian ja kompetenssin tarpeita), [[student-experience|opiskelijakokemukseen]] ja [[student-engagement|opiskelijasitoutumiseen]] sekä [[stem-education|STEM-koulutukseen]] (jossa ainekohtainen identiteetti on keskeinen tulos ja jatkamisen ennustaja). Sitä muovaavat myös [[situated-learning|sijattu oppiminen]] ja [[critical-pedagogy|kriittinen pedagogiikka]] (identiteetti osallistumisena ja valtasuhteita sisältävänä neuvotteluna), ja se liittyy [[authentic-assessment|autenttiseen arviointiin]] (tehtäviin, jotka antavat oppijalle mahdollisuuden suoriutua ja siten vaatia identiteettiä). Sen merkitys [[higher-ed|korkeakoulutuksessa]] ja [[k-12|K-12:ssa]] ulottuu sekä koulutukseen että ammatilliseen valmistautumiseen. Lähimpänä sitä ovat kaksi konstruktia: [[belonging|yhteenkuuluvuus]] — lasketaanko oppija sen yhteisön jäseneksi, jonka identiteettiä tarjotaan — ja [[mindset|ajattelutapa]] — pidetäänkö kykyä, johon identiteetti nojaa, kehitettävänä.
 
 ## Yleiset väärinkäsitykset
 

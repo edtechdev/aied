@@ -7,9 +7,9 @@ pedagogy: [learning-theories]
 assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 translation_of: "concepts/theories-and-frameworks"
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
 ai_assist:
@@ -55,7 +55,7 @@ Disse forklarer mekanismer: de navngir delene som gjør arbeidet og forutsier hv
 - **[[community-of-inquiry|Community of inquiry]]** — de sosiale, kognitive og undervisningsmessige tilstedeværelsene som får en nettbasert opplevelse til å fungere; en teori om opplevelsen og en designramme på samme tid.
 - **[[self-determination-theory|Selvbestemmelsesteori]]** — autonomi, kompetanse og tilhørighet som motivasjonelle forutsetninger. Ofte forklaringen som tilbys når AI-bruk øker engasjementet uten å øke læringen.
 - **[[cognitive-psychology|Kognitivisme]]** — informasjonsbehandling, arbeidsminne og divergensen mellom følelsen av læring og faktisk læring.
-- **Teori om sosial persepsjon (varme og kompetanse)** — importert fra sosial kognisjon og tjenesteroboterforskning, rammer den inn hvordan brukere vurderer troverdigheten til en [[agentic-ai|AI-agent]]: opplevd kompetanse forutsa troverdigheten av ChatGPTs tilbakemelding direkte, mens varme bare virket gjennom menneskelik empati (SEM, 230 elever; [[chatgpt-feedback-credibility-perceived-learning|Pérez-López et al. (2026)]]).
+- **Teori om sosial persepsjon (varme og kompetanse)** — importert fra sosial kognisjon og tjenesteroboterforskning, rammer den inn hvordan brukere vurderer troverdigheten til en [[agentic-ai|AI-agent]]: opplevd kompetanse forutsa troverdigheten av ChatGPTs tilbakemelding direkte, mens varme bare virket gjennom menneskelik [[empathy|empati]] (SEM, 230 elever; [[chatgpt-feedback-credibility-perceived-learning|Pérez-López et al. (2026)]]).
 - **En fjerde affordanskategori ble foreslått, ikke testet.** Ved å kode 24 studier mot et tredelt affordansskjema fant gjennomgangerne at engasjement, trygghet og self-efficacy ikke passet i de teknologiske, [[pedagogy|pedagogiske]] eller sosiale kategoriene, og foreslo emosjonelle affordanser forankret i Banduras gjensidige determinisme ([[genai-chatbots-language-learning-affordances-review-2026|Lopez & Arabadzhy (2026)]]).
 
 ## Modeller for eleven og læringsprosessen
@@ -72,7 +72,7 @@ Disse forklarer mekanismer: de navngir delene som gjør arbeidet og forutsier hv
 
 - **[[tpack|TPACK]]** — lærerkunnskapen som blander teknologi, pedagogikk og fag; standardrammeverket for lærerrettede AI-studier.
 - **[[bloom-taxonomy|Blooms taksonomi]]** — det felles vokabularet for hvor kognitivt krevende oppgaver er, brukt både til å kode enkeltoppgaver og til å sekvensere dem; i AI i utdanning har det blitt like mye et målingsproblem som et designproblem.
-- **[[technology-acceptance-model|Adopsjonsmodeller]]** — intensjon som en funksjon av opplevd nytte og brukervennlighet. Brukt så bredt at feltets avhengighet av intensjon snarere enn atferd er en stående kritikk.
+- **[[technology-acceptance-model|Adopsjonsmodeller]]** — intensjon som en funksjon av opplevd nytte og brukervennlighet. Brukt så bredt at feltets avhengighet av intensjon snarere enn atferd er en stående kritikk. [[theory-of-planned-behavior|Teorien om planlagt atferd]] er den andre halvdelen av den familien: den beholder den sosiale forventningen som adopsjonsmodellene slipper, og den forklarer gapene mellom intensjon og atferd som opplevd nytte alene ikke kan forklare.
 - **Forventningsbekreftelsesmodellen (ECM)** — tilfredshet som bekreftelse av tidligere forventninger, med fortsatt bruk snarere enn førstegangsadopsjon som utfall. I en ett semesters lang pilot i sosiologisk metode med 24 bachelorstudenter vurderte 87 % Copilot som god eller utmerket og 91 % ville anbefale den, men bare 57 % hadde intensjon om å fortsette å bruke den ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). Gapet er modellens poeng: en tilfreds bruker kan likevel velge å ikke komme tilbake, så tilfredshet og fortsatt bruk må måles separat.
 - **[[icap-framework|ICAP]]** — rangerer engasjement som passivt, aktivt, konstruktivt, interaktivt; nyttig for å spørre hvilken modus en [[student-ai-interaction|AI-interaksjon]] faktisk muliggjør.
 - **[[samr-model|SAMR]]** — fra substitusjon til redefinisjon. Populær som en modenhetsfortelling, svak som måleinstrument.

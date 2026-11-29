@@ -1,7 +1,7 @@
 ---
 title: "Identità dello studente"
 created: "2026-10-14T22:05:00-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 type: concept
 foundations: [agency, learner-identity]
 discipline: [stem education]
@@ -10,7 +10,7 @@ confidence: high
 connected_faqs: [how-ai-impacts-students]
 level: [adult learning]
 translation_of: concepts/learner-identity
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -92,7 +92,7 @@ L'identità dello studente è la controparte **verso lo studente** dell'identit�
 
 ## Connessioni
 
-L'identità dello studente si collega all'[[agency|agenzia]] (l'identità si esercita attraverso la paternità agentiva), all'[[self-efficacy|autoefficacia]] (credenze di competenza che sostengono l'identità), alla [[motivation|motivazione]] e all'[[self-determination-theory|autodeterminazione]] (la formazione dell'identità soddisfa i bisogni di autonomia e competenza), all'[[student-experience|esperienza studentesca]] e al [[student-engagement|coinvolgimento degli studenti]], e alle [[stem-education|discipline STEM]] (dove l'identità disciplinare è un esito chiave e un predittore della persistenza). È plasmata anche dalla [[situated-learning|apprendimento situato]] e dalla [[critical-pedagogy|pedagogia critica]] (l'identità come partecipazione e come negoziazione carica di potere) e si collega all'[[authentic-assessment|assessment autentico]] (compiti che permettono agli studenti di performare e dunque di rivendicare un'identità). La sua rilevanza per l'[[higher-ed|istruzione superiore]] e per la [[k-12|scuola K-12]] abbraccia sia la formazione scolastica sia la preparazione professionale.
+L'identità dello studente si collega all'[[agency|agenzia]] (l'identità si esercita attraverso la paternità agentiva), all'[[self-efficacy|autoefficacia]] (credenze di competenza che sostengono l'identità), alla [[motivation|motivazione]] e all'[[self-determination-theory|autodeterminazione]] (la formazione dell'identità soddisfa i bisogni di autonomia e competenza), all'[[student-experience|esperienza studentesca]] e al [[student-engagement|coinvolgimento degli studenti]], e alle [[stem-education|discipline STEM]] (dove l'identità disciplinare è un esito chiave e un predittore della persistenza). È plasmata anche dalla [[situated-learning|apprendimento situato]] e dalla [[critical-pedagogy|pedagogia critica]] (l'identità come partecipazione e come negoziazione carica di potere) e si collega all'[[authentic-assessment|assessment autentico]] (compiti che permettono agli studenti di performare e dunque di rivendicare un'identità). La sua rilevanza per l'[[higher-ed|istruzione superiore]] e per la [[k-12|scuola K-12]] abbraccia sia la formazione scolastica sia la preparazione professionale. Due costrutti le sono più vicini: l'[[belonging|appartenenza]] — se lo studente conta come membro della comunità di cui si offre l'identità — e la [[mindset|mentalità]] — se la capacità su cui l'identità poggia è trattata come sviluppabile.
 
 ## Idee sbagliate comuni
 

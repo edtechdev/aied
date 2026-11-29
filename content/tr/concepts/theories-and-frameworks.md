@@ -8,8 +8,8 @@ assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
 translation_of: concepts/theories-and-frameworks
-source_updated: "2026-11-23T11:40:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -55,7 +55,7 @@ Bunlar mekanizmaları açıklar: işi yapan parçaları adlandırır ve bu parç
 - **[[community-of-inquiry|Soruşma topluluğu]]** — çevrimiçi bir deneyimi işleyen kılan sosyal, bilişsel ve öğretim varlıkları; bir deneyim kuramı ve aynı zamanda bir tasarım çerçevesi.
 - **[[self-determination-theory|Öz-belirleme kuramı]]** — özerklik, yetkinlik ve ilişkililiğin motivasyonel ön koşullar olarak ele alınması. YZ kullanımı öğrenmeyi artırmadan katılımı artırdığında sunulan açıklama çoğu zaman budur.
 - **[[cognitive-psychology|Bilişçilik]]** — bilgi işleme, çalışma belleği ve öğrenme duygusu ile gerçek öğrenme arasındaki ayrım.
-- **Sosyal algı kuramı (sıcaklık ve yetkinlik)**: sosyal biliş ve hizmet robotu araştırmalarından alınmıştır; kullanıcıların bir [[agentic-ai|YZ ajanının]] inandırıcılığını nasıl yargıladığını çerçeveler: algılanan yetkinlik ChatGPT’nin geri bildirim inandırıcılığını doğrudan yordarken sıcaklık yalnızca insan benzeri empati üzerinden etkili olmuştur (SEM, 230 öğrenci; [[chatgpt-feedback-credibility-perceived-learning|Pérez-López ve ark. (2026)]]).
+- **Sosyal algı kuramı (sıcaklık ve yetkinlik)**: sosyal biliş ve hizmet robotu araştırmalarından alınmıştır; kullanıcıların bir [[agentic-ai|YZ ajanının]] inandırıcılığını nasıl yargıladığını çerçeveler: algılanan yetkinlik ChatGPT’nin geri bildirim inandırıcılığını doğrudan yordarken sıcaklık yalnızca insan benzeri [[empathy|empati]] üzerinden etkili olmuştur (SEM, 230 öğrenci; [[chatgpt-feedback-credibility-perceived-learning|Pérez-López ve ark. (2026)]]).
 - **Dördüncü bir olanak kategorisi önerildi, sınanmadı.** 24 çalışmayı üç parçalı bir olanak şemasına göre kodlayan gözden geçirenler, katılım, güvenlik ve öz yeterliliğin teknolojik, [[pedagogy|pedagojik]] veya sosyal kategorilere uymadığını bulmuş ve Bandura’nın karşılıklı belirlenimciliğine dayanan duygusal olanaklar önermiştir ([[genai-chatbots-language-learning-affordances-review-2026|Lopez ve Arabadzhy (2026)]]).
 
 ## Öğrenen ve öğrenme süreci modelleri
@@ -71,7 +71,7 @@ Bunlar mekanizmaları açıklar: işi yapan parçaları adlandırır ve bu parç
 ## Öğretim, bütünleştirme ve benimseme çerçeveleri
 
 - **[[tpack|TPACK]]** — teknolojiyi, pedagojiyi ve içeriği harmanlayan öğretmen bilgisi; öğretmen yönelimli YZ çalışmaları için varsayılan çerçeve.
-- **[[technology-acceptance-model|Benimseme modelleri]]** — niyetin algılanan fayda ve kullanım kolaylığının bir işlevi olarak ele alınması. Alanın davranış yerine niyete dayanmasının kalıcı bir eleştiri olduğu kadar yaygın biçimde kullanılır.
+- **[[technology-acceptance-model|Benimseme modelleri]]** — niyetin algılanan fayda ve kullanım kolaylığının bir işlevi olarak ele alınması. Alanın davranış yerine niyete dayanmasının kalıcı bir eleştiri olduğu kadar yaygın biçimde kullanılır. [[theory-of-planned-behavior|Planlanmış davranış teorisi]] o ailenin diğer yarısıdır: benimseme modellerinin bıraktığı toplumsal beklentiyi korur ve yalnızca algılanan faydanın açıklayamadığı niyet–davranış boşluklarını açıklar.
 - **[[bloom-taxonomy|Bloom Taksonomisi]]** — görevlerin bilişsel talebi için ortak sözlük; hem maddeleri kodlamak hem de dizmek için kullanılır ve eğitimde YZ'de bir tasarım meselesinden çok bir ölçüm meselesi haline gelmiştir.
 - **Beklenti doğrulama modeli (BDM)** — tatminin, önceki beklentilerin doğrulanması olarak ele alınması; sonuç ilk benimsemeden çok sürekliliktir. 24 lisans öğrencisiyle yapılan bir dönemlik sosyoloji yöntemleri pilotunda %87'si Copilot'u iyi ya da mükemmel olarak derecelendirdi ve %91'i onu önerirdi, ancak yalnızca %57'si kullanmaya devam etmeyi düşünüyordu ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). Fark, modelin kendi noktasıdır: memnun bir kullanıcı yine de geri dönmeyi reddedebilir; dolayısıyla tatmin ile süreklilik ayrı ayrı ölçülmelidir.
 - **[[icap-framework|ICAP]]** — katılımı pasif, etkin, yapıcı, etkileşimli olarak sıralar; bir [[student-ai-interaction|YZ etkileşiminin]] gerçekten ne tür bir kip sağladığını sormak için yararlıdır.

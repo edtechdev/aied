@@ -78,6 +78,16 @@ Langkah yang sama ialah memperlakukan adopsi sebagai keputusan politis dan filos
 
 Argumen-argumen ini juga berada dalam ketegangan dengan kritik diri bidang itu sendiri. Masalah metodologis yang didokumentasikan pada [[limitations-in-aied-research]], ukuran efek meta-analitik yang menggelembung, inkoherensi konstruk, kecepatan temuan menjadi usang, adalah soal mutu bukti. Argumen-argumen ini adalah soal tujuan yang dilayani bukti. Studi yang cermat atas pertanyaan yang salah tidak menjawabnya.
 
+## Implikasi bagi Praktik
+
+Hal-hal ini mengikuti argumen di atas, bukan para pengkritik, yang sebagian besar menolak untuk memberi resep. Masing-masing adalah pertanyaan untuk diajukan ke konteks Anda sendiri.
+
+- **Dosen.** Tanyakan apakah sebuah alat mengubah apa yang harus dilakukan mahasiswa atau hanya seberapa cepat mereka melakukannya. Yang pertama adalah keputusan pengajaran; yang kedua adalah keputusan beban kerja yang menyamar sebagai yang pertama.
+- **Pengembang dosen.** Masukkan tiga pertanyaan ke dalam tinjauan mata kuliah: siapa yang memutuskan alat ini pantas berada di sini, kebutuhan apa yang dijawabnya, dan apa yang berhenti diajarkan mata kuliah begitu alat itu mengambil bagian tersebut.
+- **Administrator.** Tuntut bukti kebutuhan sebelum pengadaan; dalam tinjauan bidang itu sendiri, kapabilitas dan keterlibatan membenarkan pengembangan jauh lebih sering daripada ekuitas.
+- **Staf tata kelola.** Catat mengapa seorang vendor atau model dipilih di tempat yang dapat dibaca staf, karena ketergantungan pada penyedia adalah argumen tentang siapa yang memutuskan.
+- **Peneliti.** Perlakukan setiap kritik sebagai hipotesis tentang institusi, bukan sebagai premis, dan rancang studi yang dapat membuktikannya salah.
+
 ## Yang Tidak Diselesaikan oleh Kritik-Kritik Ini
 
 - **Mereka bukan satu alternatif terpadu.** Dari kritik-kritik itu tidak mengikuti program bersama, dan beberapa anjuran saling bertentangan.

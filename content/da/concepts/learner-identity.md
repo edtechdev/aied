@@ -8,9 +8,9 @@ audience: [learners]
 confidence: high
 connected_faqs: [how-ai-impacts-students]
 level: [adult learning]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 translation_of: "concepts/learner-identity"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
@@ -85,7 +85,7 @@ Elevidentitet er den **elevvendte** modpart til læreridentitet. Læreridentitet
 
 ## Forbindelser
 
-Elevidentitet forbinder til [[agency|handlekraft]] (identitet udøves gennem handledygtigt forfatterskab), [[self-efficacy|self-efficacy]] (kompetenceoverbevisninger, der opretholder identitet), [[motivation]] og [[self-determination-theory|selvbestemmelsesteori]] (identitetsdannelse tilfredsstiller behov for autonomi og kompetence), [[student-experience|elevoplevelse]] og [[student-engagement|elevengagement]], og [[stem-education|STEM-undervisning]] (hvor faglig identitet er et centralt udfald og en prædiktor for vedholdenhed). Den formes også af [[situated-learning|situeret læring]] og [[critical-pedagogy|kritisk pædagogik]] (identitet som deltagelse og som magtladet forhandling) og forbinder til [[authentic-assessment|autentisk evaluering]] (opgaver, der lader lærende præstere og dermed gøre krav på en identitet). Dens relevans for [[higher-ed|videregående uddannelse]] og [[k-12|K-12]] spænder over både skolegang og professionel forberedelse.
+Elevidentitet forbinder til [[agency|handlekraft]] (identitet udøves gennem handledygtigt forfatterskab), [[self-efficacy|self-efficacy]] (kompetenceoverbevisninger, der opretholder identitet), [[motivation]] og [[self-determination-theory|selvbestemmelsesteori]] (identitetsdannelse tilfredsstiller behov for autonomi og kompetence), [[student-experience|elevoplevelse]] og [[student-engagement|elevengagement]], og [[stem-education|STEM-undervisning]] (hvor faglig identitet er et centralt udfald og en prædiktor for vedholdenhed). Den formes også af [[situated-learning|situeret læring]] og [[critical-pedagogy|kritisk pædagogik]] (identitet som deltagelse og som magtladet forhandling) og forbinder til [[authentic-assessment|autentisk evaluering]] (opgaver, der lader lærende præstere og dermed gøre krav på en identitet). Dens relevans for [[higher-ed|videregående uddannelse]] og [[k-12|K-12]] spænder over både skolegang og professionel forberedelse. Tættest på den står to konstrukter: [[belonging|tilhørsforhold]] — om en lærende tæller som medlem af det fællesskab, hvis identitet udbydes — og [[mindset|mindset]] — om den evne, identiteten hviler på, behandles som udviklelig.
 
 ## Almindelige fejlopfattelser
 

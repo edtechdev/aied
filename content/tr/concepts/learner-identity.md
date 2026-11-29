@@ -1,7 +1,7 @@
 ---
 title: Öğrenen Kimliği
 created: "2026-10-14T22:00:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 type: concept
 foundations: [agency, learner-identity]
 discipline: [stem education]
@@ -10,7 +10,7 @@ confidence: high
 connected_faqs: [how-ai-impacts-students]
 level: [adult learning]
 translation_of: concepts/learner-identity
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -87,7 +87,7 @@ Kısacası: **öğrenenlerin hareket etmesine izin vermek için özerkliği besl
 
 ## Bağlantılar
 
-Öğrenen kimliği; [[agency]] (kimlik etkin yazarlık yoluyla uygulanır), [[self-efficacy]] (kimliği sürdüren yetkinlik inançları), [[motivation]] ve [[self-determination-theory]] (kimlik oluşumu özerklik ve yetkinlik ihtiyaçlarını doyurur), [[student-experience]] ve [[student-engagement]] ile [[stem-education]] (disiplinsel kimliğin kilit bir çıktı ve kalıcılık öngörücüsü olduğu yer) ile bağlantılıdır. Ayrıca [[situated-learning]] ve [[critical-pedagogy]] (katılım olarak ve güç yüklü bir müzakere olarak kimlik) ile şekillenir ve [[authentic-assessment]] (öğrenenlerin performans sergileyip böylece bir kimlik iddia etmesini olanaklı kılan görevler) ile bağlantılıdır. [[higher-ed]] ve [[k-12]] ilişkinliği hem okul hem de mesleki hazırlığı kapsar.
+Öğrenen kimliği; [[agency]] (kimlik etkin yazarlık yoluyla uygulanır), [[self-efficacy]] (kimliği sürdüren yetkinlik inançları), [[motivation]] ve [[self-determination-theory]] (kimlik oluşumu özerklik ve yetkinlik ihtiyaçlarını doyurur), [[student-experience]] ve [[student-engagement]] ile [[stem-education]] (disiplinsel kimliğin kilit bir çıktı ve kalıcılık öngörücüsü olduğu yer) ile bağlantılıdır. Ayrıca [[situated-learning]] ve [[critical-pedagogy]] (katılım olarak ve güç yüklü bir müzakere olarak kimlik) ile şekillenir ve [[authentic-assessment]] (öğrenenlerin performans sergileyip böylece bir kimlik iddia etmesini olanaklı kılan görevler) ile bağlantılıdır. [[higher-ed]] ve [[k-12]] ilişkinliği hem okul hem de mesleki hazırlığı kapsar. Ona en yakın iki yapı vardır: [[belonging|aidiyet]] — bir öğrencinin, sunulan kimliğin ait olduğu topluluğun üyesi sayılıp sayılmadığı — ve [[mindset|zihniyet]] — kimliğin dayandığı yeteneğin geliştirilebilir sayılıp sayılmadığı.
 
 ## Yaygın yanlış anlamalar
 

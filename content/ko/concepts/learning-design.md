@@ -1,7 +1,7 @@
 ---
 title: 학습 설계
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role]
 pedagogy: [scaffolding]
@@ -12,7 +12,7 @@ connected_faqs: [top-10-findings-ai-education-instructors, incorporating-ai-lite
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library]
 translation_of: concepts/learning-design
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -60,7 +60,7 @@ connected_articles: [roy-aila-lesson-planning-teacher-choices-2026, powerful-lea
 
 **AI 지원 콘텐츠 제작**은 가장 직접적으로 전환적인 적용입니다. **[[curriculum-as-code-instructional-design-2026|Curriculum as Code]]**는 생성형 AI를 LaTeX와 Python과 결합하여 [[stem-education|STEM]] 자료 제작을 자동화하는 6단계 구조를 제시하며, 8개 모듈과 28개의 프로젝트 맥락에 걸쳐 검증되었고 학습자의 품질 평점은 10점 만점에 8.5~9.9점이었습니다. **[[instructional-agents-multi-agent-course-gen|Instructional Agents]]**는 ADDIE 모형을 축으로 구성된 다중 에이전트 프레임워크를 사용하여, 역할 기반 에이전트(담당 교수, 수업 설계자, 강좌 코디네이터)가 협력하여 완결된 강좌 자료를 생성합니다. **[[courseblueprint-adaptive-video-generation|CourseBlueprint]]**는 강좌 말뭉치에 기반한 적응형 [[pedagogy|교수법적]] [[video-education|영상 생성]]을 위한 구조화된 파이프라인을 제공하며, 교육 콘텐츠 생성에 AI 활용 능력이 아니라 명시적인 교수법적 구조가 필수적임을 보여 줍니다. [[generative-ai|생성형 AI]] 플랫폼은 자신이 만들어 내는 콘텐츠에 학습 설계 원칙을 구현할 수도 있습니다. [[ai-modeling-problem-generation-platform-2026|수학적 모델링 문제를 생성하는 AI 기반 플랫폼]]은 확립된 설계 원칙과 [[rag|검색 증강 생성]]을 결합하고, ADDIE 접근을 거쳐 기존의 콘텐츠 생성기가 만들어 내지 못하는 교수법에 기반한 과제와 권고를 산출했습니다. 그러나 이러한 AI 지원 콘텐츠와 수업 생성의 효과는 교수자 자신의 전문성에 따라 좌우됩니다. [[choi-teacher-ai-interaction-lesson-design-2026|Choi 등(2026)]]은 경험이 많은 교수자가 AI가 생성한 수업 아이디어를 학생과 맥락에 맞추어 비판적으로 변용하는 반면(재프롬프트와 산출물 보완), 신규 교수자는 AI의 제안을 그대로 받아들이는 경향이 있음을 발견했습니다. 즉 AI 콘텐츠 도구의 교수법적 가치는 도구가 아니라 교수자의 경험과 AI 활용 능력에 달려 있습니다. 학습 과제의 교수-AI 공동 설계에 대한 [[wang-teacher-ai-co-design-review-2026|체계적 고찰]](Wang, Liu & Islam 2026)은 28개 연구(2015–2025)에 걸쳐 이 양상을 큰 규모에서 확인합니다. GenAI는 주로 수업 계획, 프롬프트 생성, 창조적 아이디어 산출에 쓰이며, 지배적인 협업 양상은 더 완전한 공동 설계자가 아니라 조력자이자 콘텐츠 생성자로서의 AI입니다. 효율성, 응답성, [[creativity|창의성]], [[equity-in-ai-education|형평성]]이 되풀이되는 이점으로 나타납니다. [[talebzadeh-ai-group-activity-roles-2026|Talebzadeh (2026)]]는 모둠 활동 설계에 대한 교수자 전문성의 발견을 더 분명히 합니다. 경험이 많은 교수자는 AI에 익숙한 정도와 무관하게 신규 교수자보다 더 풍부하고 더 시너지적이며 ZPD에 더 잘 맞춘 역할 구성을 AI가 설계한 협력 활동에서 만들어 내며, AI 산출물을 효과적인 [[collaborative-learning|차별화된 모둠 학습]]으로 바꾸는 지렛대가 '교수법적 프롬프트 리터러시'임을 드러냅니다.
 
-Aila 시험은 그 양상에 계획 시간 수치를 붙입니다. 무작위 배정된 초등학교의 교사들은 이 도구로 주당 2.51시간을 수업 준비에 썼고 도구 없이는 3.32시간을 썼지만, 중앙값 교사는 수업의 21%에서 40%만을 처음부터 계획했으며, 이는 처음부터 설계하는 도구가 다루는 사례입니다([[roy-aila-lesson-planning-teacher-choices-2026|Roy et al., 2026]]).
+Aila 시험은 그 양상에 계획 시간 수치를 붙입니다. 무작위 배정된 [[primary-education|초등학교]]의 교사들은 이 도구로 주당 2.51시간을 수업 준비에 썼고 도구 없이는 3.32시간을 썼지만, 중앙값 교사는 수업의 21%에서 40%만을 처음부터 계획했으며, 이는 처음부터 설계하는 도구가 다루는 사례입니다([[roy-aila-lesson-planning-teacher-choices-2026|Roy et al., 2026]]).
 
 생성된 자료가 부족한 지점은 교육과정과의 적합성입니다. 수학 교사 일곱 명은 AI가 생성한 [[productive-failure|생산적 실패]] 문제를 전반적 품질에서는 인간이 만든 문제에 근접하게 평가했으나(25점 만점에 M = 17.19 대 17.43), 교육과정 정렬에서는 더 낮게 평가했습니다(M = 2.57 대 3.29). 따라서 생성된 문제는 길이, [[reading-education|읽기 난이도]], 시각 자료에 대한 수정이 여전히 필요했습니다([[rhaimi-productivemath-2025|Rhaimi 등(2025)]]).
 
@@ -133,7 +133,7 @@ Fowlin 등(2026)은 AI가 어디에 들어갈지를 결정하는 실행적 방�
 
 Zhang과 동료들의 종합에서 기술보다 설계가 효과를 더 크게 조절합니다. 같은 GenAI 역량이 학습자가 주도할 때 g = 0.92를, 그것이 자율적으로 작동할 때 g = 0.34를 냈습니다. 따라서 상호작용 방식은 도구의 속성이 아니라 설계 결정입니다([[zhang-genai-l2-learning-meta-analysis-2026|Zhang 등, 2026]]).
 
-**성찰 학습 설계-감사 순환.** [[bubnys-sustainable-ai-reflective-learning-2026|Bubnys et al. (2026)]]은 SAREL을 제안합니다. 성찰할 역량과 AI가 아닌 비교 조건을 명세하고, 학습자의 통제와 동등한 접근 가능한 경로를 배정하고, 성찰과 검증을 요구하고, 형평성·작업량·자원 사용과 함께 학습을 평가하고, 그 증거를 재설계로 되돌리는 것입니다. 이는 AI 지원 성찰을 채택의 가정된 이득이 아니라 비교적 설계 문제로 유지하는 방법입니다. 다섯 단계는 검증되지 않은 저자 제안으로, 시험된 방법이 아니라 올바른 질문을 구성하기 위해 제시됩니다.
+**성찰 학습 설계-감사 순환.** [[bubnys-sustainable-ai-reflective-learning-2026|Bubnys et al. (2026)]]은 SAREL을 제안합니다. 성찰할 역량과 AI가 아닌 비교 조건을 명세하고, [[agency|학습자의 통제]]와 동등한 접근 가능한 경로를 배정하고, 성찰과 검증을 요구하고, 형평성·작업량·자원 사용과 함께 학습을 평가하고, 그 증거를 재설계로 되돌리는 것입니다. 이는 AI 지원 성찰을 채택의 가정된 이득이 아니라 비교적 설계 문제로 유지하는 방법입니다. 다섯 단계는 검증되지 않은 저자 제안으로, 시험된 방법이 아니라 올바른 질문을 구성하기 위해 제시됩니다.
 
 **강좌 위와 아래의 수준을 위해 설계하십시오.** 강좌는 더 큰 시스템 속의 한 수준입니다. 그 안의 학습자들은 [[prior-knowledge|선행 지식]]과 교실 밖의 의무를 가지고 도착하고, 그것을 둘러싼 기관은 작업량·조달·평가 규칙을 정합니다. [[learning-environments-as-systems|학습 환경으로서의 시스템]]은 그 수준들을 상호작용하는 것으로 다루는 태도를 가리키므로, 강좌 수준에서 고른 도구는 마치 강좌가 닫혀 있는 것처럼 평가되지 않고 기관의 제약과 학습자의 실제 상황에 대고 점검됩니다.
 

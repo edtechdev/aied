@@ -58,6 +58,14 @@ Druhý okruh napadá spíše slovní zásobu než mechaniku. Wang a Jin čtou po
 
 Třetí okruh přesouvá pozornost od nástroje k infrastruktuře kolem něj. Watson, Morgner a Brezovec se k generativní AI staví jako k infrastruktuře zprostředkovávající význam a její mechanismus nazývají *sémantickou transdukcí*: přeformátování vzdělávacího požadavku — promptu, zadání, [[rubrics|rubriky]], zkouškové otázky, žánru či politiky — do komunikačně hodnověrné podoby ([[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner a Brezovec (2026)]]). Protože je transdukce selektivní, může zahrnovat i vylučovat. Tři místa se opakují: nerovnosti v přístupu a schopnostech, nesprávné rozpoznání skrze šablony toho, jak zní dobrá odpověď nebo dobrý student, a normativní posun v tom, čím se pokládá pedagogika. Vyloučení je častěji klestí než zákazem — instituce zvyšují očekávání ohledně tempa, vybroušenosti a idiomatické plynulosti a zároveň utahují režimy autenticity.
 
+## Co o logice návrhu říkají důkazy
+
+Empirickým protějškem těchto koncepčních kritik je systematický přehled 170 článků o agentní AI ve vzdělávání, kódovaných podle názvů a abstraktů ve 23 dimenzích ([[raman-agentic-ai-design-logic-evidence-theory-2026|Raman a kol. (2026)]]). Jeho kritická zjištění popisují obor, který staví na technických možnostech, nikoli na doložené potřebě. Téměř polovina článků odůvodňuje vývoj využitím možností AI (49,4 %) nebo zvýšením zapojení (47,6 %), zatímco rovnost se objevuje jen v 9,4 %. Teorie většinou chybí: 90,0 % se neopírá o žádnou teorii učení.
+
+Kvalita důkazů je slabá. Jen 5 článků (2,9 %) splňuje kritéria silných důkazů – experimentální nebo kvaziexperimentální design, srovnávací skupinu a přiměřený vzorek; 73,5 % poskytuje slabé důkazy. Srovnávací skupiny se objevují jen v 11,2 % článků, velikosti účinku v 9,4 % a 61,8 % neuvádí žádnou výzvu. Jen 18,2 % identifikuje mezeru v předchozím výzkumu, než navrhne řešení, a 23,5 % uvádí, že konzultovalo učitele nebo studenty.
+
+Ani dobře navržený pokus nemusí nic přinést. Registrovaná [[rct|RCT]] s 8 647 studenty ve 105 venkovských čínských základních školách srovnala AI řízenou [[adaptive-learning|adaptivní]] CAL s odpovídající neadaptivní verzí a s žádnou CAL a nenašla výhodu pro AI rameno ([[ma-ai-cal-rct-rural-china-2026|Ma a kol. (2026)]]). Její přesný nulový výsledek ukazuje, že rigorózní metoda nezaručuje přínos, který by stál za přijetí.
+
 ## Stanovení agendy, simulovaná inovace a experimentální konstruování budoucnosti
 
 Další kritici se dívají, kdo určuje podmínky. Fajardo-Ramos, Chiappe a Martínez-Pérez tvrdí, že vzdělávací technologie opakovaně produkuje „simulovanou inovaci“ — symbolickou modernizaci bez pedagogického směřování — a ptá se, zda může vzdělávání stanovit agendu pro AI, místo aby se jí neustále přizpůsobovalo ([[fajardo-ramos-teacher-education-ai-agenda-2026|Fajardo-Ramos, Chiappe a Martínez-Pérez (2026)]]). Williamson a kolegové studují politickou mašinérii spíše než třídu a „experimentální konstruování budoucnosti“ nazývají režimem anticipačního řízení, v němž se budoucí řeč o AI proměňuje v piloty, prototypy a veřejné zakázky ([[williamson-experimental-futuring-ai-prototyping-governance-2026|Williamson a kol. (2026)]]). Tlili a kolegové vedou technooptimalistické a kriticky realistické čtení otevřených vzdělávacích zdrojů současně a odmítají se mezi nimi rozhodnout ([[tlili-double-edged-sword-oer-generative-ai-2026|Tlili a kol. (2026)]]).
@@ -69,6 +77,16 @@ Jiní trvají na občanském argumentu: že dominantní způsob používání ob
 Společným tahem je pokládat přijetí za politické a filozofické rozhodnutí, nikoli technické. Společným požadavkem je, aby si vzdělávání stanovovalo vlastní agendu. Kritiky se rozcházejí v tom, čím by se mělo současné uspořádání nahradit: enaktivní pojetí chtějí obnovit ztělesněnou participaci, pojetí kritické pedagogiky chtějí učinit moc viditelnou, infrastrukturní pojetí chtějí učinit výběr zpochybnitelným a pojetí udržitelnosti chtějí postavit trvalou hodnotu učení před efektivitu ([[komodromos-generative-ai-pedagogical-sustainability-2026|Komodromos (2026)]]).
 
 Tyto argumenty jsou také v napětí s vlastní sebereflexí oboru. Metodické problémy zdokumentované na stránce [[limitations-in-aied-research]] — nafouknuté metaanalytické velikosti efektu, nekoherentnost konstruktů, rychlost, s jakou zjištění stárnou — se týkají kvality důkazů. Tyto argumenty se týkají účelů, kterým důkazy slouží. Důkladná studie špatné otázky na ně neodpovídá.
+
+## Důsledky pro praxi
+
+Tyto závěry plynou z výše uvedených argumentů, nikoli od kritiků, kteří se většinou zdráhají předpisovat. Každý je otázkou, kterou je třeba položit vlastnímu prostředí.
+
+- **Vyučující.** Ptejte se, zda nástroj mění to, co studenti musí udělat, nebo jen jak rychle to udělají. První je rozhodnutí o výuce; druhé je rozhodnutí o pracovní zátěži oblečené jako první.
+- **Rozvoj pedagogických pracovníků.** Zařaďte do revize kurzu tři otázky: kdo rozhodl, že tento nástroj sem patří, jakou potřebu naplňuje a co kurz přestane učit, jakmile nástroj tuto část převezme.
+- **Administrátoři.** Vyžadujte doložení potřeby před nákupem; v přehledu samotného oboru odůvodňovaly vývoj možnosti a zapojení mnohem častěji než rovnost.
+- **Pracovníci governance.** Zaznamenejte, proč byl zvolen daný dodavatel nebo model, na místě, kde si to personál může přečíst, protože závislost na dodavateli je argumentem o tom, kdo rozhoduje.
+- **Výzkumníci.** Berte každou kritiku jako hypotézu o institucích, nikoli jako premisu, a navrhujte studie, které by ji mohly vyvrátit.
 
 ## Co kritiky nerozhodují
 

@@ -8,9 +8,9 @@ audience: [learners]
 confidence: high
 connected_faqs: [how-ai-impacts-students]
 level: [adult learning]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 translation_of: "concepts/learner-identity"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
@@ -87,7 +87,7 @@ Elevidentitet är den **elevvända** motsvarigheten till läraridentitet. Lärar
 
 ## Kopplingar
 
-Elevidentitet kopplar till [[agency|handlingsutrymme]] (identitet utövas genom handlande författarskap), [[self-efficacy]] (kompetensuppfattningar som upprätthåller identitet), [[motivation]] och [[self-determination-theory]] (identitetsbildning tillfredsställer behov av autonomi och kompetens), [[student-experience]] och [[student-engagement]] samt [[stem-education]] (där ämnesmässig identitet är ett centralt utfall och en prediktor för uthållighet). Den formas också av [[situated-learning]] och [[critical-pedagogy]] (identitet som deltagande och som maktladdad förhandling) och kopplar till [[authentic-assessment]] (uppgifter som låter elever prestera och därmed göra anspråk på en identitet). Dess relevans för [[higher-ed]] och [[k-12]] spänner över både skolgång och yrkesförberedelse.
+Elevidentitet kopplar till [[agency|handlingsutrymme]] (identitet utövas genom handlande författarskap), [[self-efficacy]] (kompetensuppfattningar som upprätthåller identitet), [[motivation]] och [[self-determination-theory]] (identitetsbildning tillfredsställer behov av autonomi och kompetens), [[student-experience]] och [[student-engagement]] samt [[stem-education]] (där ämnesmässig identitet är ett centralt utfall och en prediktor för uthållighet). Den formas också av [[situated-learning]] och [[critical-pedagogy]] (identitet som deltagande och som maktladdad förhandling) och kopplar till [[authentic-assessment]] (uppgifter som låter elever prestera och därmed göra anspråk på en identitet). Dess relevans för [[higher-ed]] och [[k-12]] spänner över både skolgång och yrkesförberedelse. Två konstrukt ligger närmast den: [[belonging|tillhörighet]] — om en elev räknas som medlem i den gemenskap vars identitet erbjuds — och [[mindset|tankesätt]] — om förmågan som identiteten vilar på behandlas som utvecklingsbar.
 
 ## Vanliga missuppfattningar
 

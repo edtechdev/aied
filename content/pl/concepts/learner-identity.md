@@ -8,9 +8,9 @@ audience: [learners]
 confidence: high
 connected_faqs: [how-ai-impacts-students]
 level: [adult learning]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 translation_of: "concepts/learner-identity"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -85,7 +85,7 @@ Tożsamość uczącego się jest **zwróconym ku studentowi** odpowiednikiem to�
 
 ## Powiązania
 
-Tożsamość uczącego się łączy się z [[agency|sprawczością]] (tożsamość jest wykonywana przez sprawcze autorstwo), [[self-efficacy|poczuciem własnej skuteczności]] (przekonaniami o kompetencji, które podtrzymują tożsamość), [[motivation|motywacją]] i [[self-determination-theory|teorią autodeterminacji]] (formowanie tożsamości zaspokaja potrzeby autonomii i kompetencji), [[student-experience|doświadczeniem studenta]] i [[student-engagement|zaangażowaniem studenta]] oraz [[stem-education|edukacją STEM]] (gdzie tożsamość dziedzinowa jest kluczowym wynikiem i predyktorem wytrwałości). Kształtują ją też [[situated-learning|uczenie się sytuowane]] i [[critical-pedagogy|pedagogika krytyczna]] (tożsamość jako uczestnictwo i jako negocjacja uwikłana we władzę) i łączy się z [[authentic-assessment|ocenianiem autentycznym]] (zadaniami, które pozwalają uczącym się działać, a tym samym rościć sobie tożsamość). Jej znaczenie dla [[higher-ed]] i [[k-12]] obejmuje zarówno szkołę, jak i przygotowanie zawodowe.
+Tożsamość uczącego się łączy się z [[agency|sprawczością]] (tożsamość jest wykonywana przez sprawcze autorstwo), [[self-efficacy|poczuciem własnej skuteczności]] (przekonaniami o kompetencji, które podtrzymują tożsamość), [[motivation|motywacją]] i [[self-determination-theory|teorią autodeterminacji]] (formowanie tożsamości zaspokaja potrzeby autonomii i kompetencji), [[student-experience|doświadczeniem studenta]] i [[student-engagement|zaangażowaniem studenta]] oraz [[stem-education|edukacją STEM]] (gdzie tożsamość dziedzinowa jest kluczowym wynikiem i predyktorem wytrwałości). Kształtują ją też [[situated-learning|uczenie się sytuowane]] i [[critical-pedagogy|pedagogika krytyczna]] (tożsamość jako uczestnictwo i jako negocjacja uwikłana we władzę) i łączy się z [[authentic-assessment|ocenianiem autentycznym]] (zadaniami, które pozwalają uczącym się działać, a tym samym rościć sobie tożsamość). Jej znaczenie dla [[higher-ed]] i [[k-12]] obejmuje zarówno szkołę, jak i przygotowanie zawodowe. Dwa konstrukty są jej najbliższe: [[belonging|przynależność]] — czy uczący się liczy się jako członek społeczności, której tożsamość jest oferowana — oraz [[mindset|nastawienie]] — czy zdolność, na której opiera się tożsamość, jest traktowana jako rozwijalna.
 
 ## Częste błędne wyobrażenia
 

@@ -7,9 +7,9 @@ pedagogy: [learning-theories]
 assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 translation_of: "concepts/theories-and-frameworks"
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -55,7 +55,7 @@ Deze verklaren mechanismen: ze benoemen de onderdelen die het werk doen en voors
 - **[[community-of-inquiry|Community of inquiry]]** — de sociale, cognitieve en onderwijskundige aanwezigheid die een online-ervaring laat werken; tegelijk een theorie van de ervaring en een ontwerpkader.
 - **[[self-determination-theory|Zelfdeterminatietheorie]]** — autonomie, competentie en verbondenheid als motivationele voorwaarden. Vaak de verklaring die wordt geboden wanneer AI-gebruik de betrokkenheid verhoogt zonder het leren te verhogen.
 - **[[cognitive-psychology|Cognitivisme]]** — informatieverwerking, werkgeheugen en de divergentie tussen het gevoel van leren en werkelijk leren.
-- **Sociale-perceptietheorie (warmte en competentie)** — overgenomen uit de sociale cognitie en het onderzoek naar servicerobots, kadert hoe gebruikers de geloofwaardigheid van een [[agentic-ai|AI-agent]] beoordelen: waargenomen competentie voorspelde de geloofwaardigheid van ChatGPT-feedback rechtstreeks, terwijl warmte alleen via menselijke empathie werkte (SEM, 230 studenten; [[chatgpt-feedback-credibility-perceived-learning|Pérez-López et al. (2026)]]).
+- **Sociale-perceptietheorie (warmte en competentie)** — overgenomen uit de sociale cognitie en het onderzoek naar servicerobots, kadert hoe gebruikers de geloofwaardigheid van een [[agentic-ai|AI-agent]] beoordelen: waargenomen competentie voorspelde de geloofwaardigheid van ChatGPT-feedback rechtstreeks, terwijl warmte alleen via menselijke [[empathy|empathie]] werkte (SEM, 230 studenten; [[chatgpt-feedback-credibility-perceived-learning|Pérez-López et al. (2026)]]).
 - **Een vierde categorie affordances werd voorgesteld, niet getoetst.** Bij het coderen van 24 studies tegen een driedelig affordance-schema vonden de reviewers dat betrokkenheid, veiligheid en zelfeffectiviteit niet in de technologische, [[pedagogy|pedagogische]] of sociale categorieën pasten, en stelden zij emotionele affordances voor, gefundeerd in Bandura's wederzijdse determinisme ([[genai-chatbots-language-learning-affordances-review-2026|Lopez & Arabadzhy (2026)]]).
 
 ## Modellen van de lerende en van het leerproces
@@ -72,7 +72,7 @@ Deze verklaren mechanismen: ze benoemen de onderdelen die het werk doen en voors
 
 - **[[tpack|TPACK]]** — de docentkennis die technologie, pedagogiek en inhoud vermengt; het standaardkader voor docentgerichte AI-studies.
 - **[[bloom-taxonomy|Blooms taxonomie]]** — de gedeelde woordenschat voor de cognitieve eis van taken, gebruikt om items te coderen en om ze te sequenceren; in AI in het onderwijs is het net zozeer een meetprobleem geworden als een ontwerprobleem.
-- **[[technology-acceptance-model|Adoptiemodellen]]** — intentie als functie van waargenomen bruikbaarheid en gebruiksgemak. Zo breed gebruikt dat de neiging van het veld om op intentie in plaats van gedrag te leunen een staande kritiek is.
+- **[[technology-acceptance-model|Adoptiemodellen]]** — intentie als functie van waargenomen bruikbaarheid en gebruiksgemak. Zo breed gebruikt dat de neiging van het veld om op intentie in plaats van gedrag te leunen een staande kritiek is. [[theory-of-planned-behavior|De theorie van gepland gedrag]] is de andere helft van die familie: ze behoudt de sociale verwachting die adoptiemodellen laten vallen, en ze verklaart intentie-gedragsverschillen die waargenomen bruikbaarheid alleen niet kan verklaren.
 - **Expectation-confirmation model (ECM)** — tevredenheid als de bevestiging van eerdere verwachtingen, met continuering in plaats van initiële adoptie als uitkomst. In een pilot van één semester sociologiemethoden met 24 bachelorstudenten beoordeelde 87% Copilot als goed of uitstekend en zou 91% hem aanbevelen, maar slechts 57% nam het voortzetting van gebruik in de intentie op ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). Die kloof is precies het punt van het model: een tevreden gebruiker kan nog weigeren terug te keren, dus tevredenheid en continuering vereisen aparte maten.
 - **[[icap-framework|ICAP]]** — rangschikt betrokkenheid als passief, actief, constructief, interactief; nuttig om te vragen welke modus een [[student-ai-interaction|AI-interactie]] werkelijk mogelijk maakt.
 - **[[samr-model|SAMR]]** — van substitutie tot herdefiniëring. Populair als volwassenheidsverhaal, zwak als meetinstrument.

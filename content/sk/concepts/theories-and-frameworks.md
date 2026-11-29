@@ -7,9 +7,9 @@ pedagogy: [learning-theories]
 assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 translation_of: "concepts/theories-and-frameworks"
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
@@ -55,7 +55,7 @@ Tieto vysvetľujú mechanizmy: pomenúvajú časti, ktoré prácu robia, a predp
 - **[[community-of-inquiry|Komunita skúmania]]** — sociálna, kognitívna a vyučovacia prítomnosť, ktoré robia online skúsenosť funkčnou; teória skúsenosti a zároveň dizajnový rámec.
 - **[[self-determination-theory|Teória sebaurčenia]]** — autonómia, kompetencia a vzťahovosť ako motivačné predpoklady. Často je to vysvetlenie ponúkané vtedy, keď používanie AI zvyšuje angažovanosť bez zvyšovania učenia.
 - **[[cognitive-psychology|Kognitivizmus]]** — spracovanie informácií, pracovná pamäť a divergencia medzi pocitom učenia a skutočným učením.
-- **Teória sociálneho vnímania (vrelosť a kompetencia)** — prebratá zo sociálnej kognície a výskumu servisných robotov, rámuje, ako používatelia posudzujú dôveryhodnosť [[agentic-ai|AI agenta]]: vnímaná kompetencia priamo predikovala dôveryhodnosť spätnej väzby ChatGPT, kým vrelosť pôsobila len cez ľudskú empatiu (SEM, 230 študentov; [[chatgpt-feedback-credibility-perceived-learning|Pérez-López a spol. (2026)]]).
+- **Teória sociálneho vnímania (vrelosť a kompetencia)** — prebratá zo sociálnej kognície a výskumu servisných robotov, rámuje, ako používatelia posudzujú dôveryhodnosť [[agentic-ai|AI agenta]]: vnímaná kompetencia priamo predikovala dôveryhodnosť spätnej väzby ChatGPT, kým vrelosť pôsobila len cez ľudskú [[empathy|empatiu]] (SEM, 230 študentov; [[chatgpt-feedback-credibility-perceived-learning|Pérez-López a spol. (2026)]]).
 - **Štvrtá kategória afordancií bola navrhnutá, nie testovaná.** Pri kódovaní 24 štúdií proti trojdielnej schéme afordancií recenzenti zistili, že angažovanosť, bezpečnosť a sebaúčinnosť nezapadali do technologických, [[pedagogy|pedagogických]] ani sociálnych kategórií, a navrhli emocionálne afordancie zakotvené v Bandurovom recipročnom determinizme ([[genai-chatbots-language-learning-affordances-review-2026|Lopez a Arabadzhy (2026)]]).
 
 ## Modely študenta a procesu učenia
@@ -72,7 +72,7 @@ Tieto vysvetľujú mechanizmy: pomenúvajú časti, ktoré prácu robia, a predp
 
 - **[[tpack|TPACK]]** — vedomosti učiteľa, ktoré spájajú technológiu, pedagogiku a obsah; predvolený rámec pre štúdie AI orientované na učiteľov.
 - **[[bloom-taxonomy|Taxonómia Blooma]]** — spoločná slovná zásoba pre kognitívnu náročnosť úloh, používaná na kódovanie aj na ich poradie; v AI vo vzdelávaní sa stala rovnako meracím problémom ako dizajnovým.
-- **[[technology-acceptance-model|Modely osvojenia]]** — zámer ako funkcia vnímanej užitočnosti a ľahkosti používania. Používajú sa dosť široko na to, aby bola závislosť odboru na zámere namiesto správania trvalou kritikou.
+- **[[technology-acceptance-model|Modely osvojenia]]** — zámer ako funkcia vnímanej užitočnosti a ľahkosti používania. Používajú sa dosť široko na to, aby bola závislosť odboru na zámere namiesto správania trvalou kritikou. [[theory-of-planned-behavior|Teória plánovaného správania]] je druhou polovicou tejto rodiny: zachováva sociálne očakávanie, ktoré modely osvojenia opúšťajú, a vysvetľuje medzery medzi zámerom a správaním, ktoré samotná vnímaná užitočnosť vysvetliť nedokáže.
 - **Model potvrdenia očakávaní (ECM)** — spokojnosť ako potvrdenie predchádzajúcich očakávaní, pričom výsledkom je pokračovanie, nie počiatočné osvojenie. V jednosemesačnom piloti z sociológie s 24 bakalármi hodnotilo 87 % Copilota ako dobrého alebo vynikajúceho a 91 % by ho odporučilo, no len 57 % malo v úmysle ho naďalej používať ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). Medzera je podstatou modelu: spokojný používateľ sa môže stále rozhodnúť nevrátiť sa, takže spokojnosť a pokračovanie treba merať oddelene.
 - **[[icap-framework|ICAP]]** — zoraďuje angažovanosť na pasívnu, aktívnu, konštruktívnu, interaktívnu; užitočný na otázku, aký mód [[student-ai-interaction|interakcia s AI]] skutočne umožňuje.
 - **[[samr-model|SAMR]]** — od substitúcie po redefiníciu. Populárny ako príbeh zrelosti, slabý ako merací nástroj.

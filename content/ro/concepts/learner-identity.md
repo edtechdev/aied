@@ -8,9 +8,9 @@ audience: [learners]
 confidence: high
 connected_faqs: [how-ai-impacts-students]
 level: [adult learning]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-29T02:20:00-05:00"
 translation_of: "concepts/learner-identity"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -86,7 +86,7 @@ Identitatea învățăcelului este omologul **orientat spre student** al identit
 
 ## Conexiuni
 
-Identitatea învățăcelului se leagă de [[agency|agenție]] (identitatea este pusă în act prin autorat agentic), de [[self-efficacy|autoeficacitate]] (convingeri de competență care susțin identitatea), de [[motivation|motivație]] și [[self-determination-theory|teoria autodeterminării]] (formarea identității satisface nevoile de autonomie și competență), de [[student-experience|experiența studentului]] și [[student-engagement|implicarea studentului]] și de [[stem-education|educația STEM]] (unde identitatea disciplinară este un rezultat-cheie și un predictor al persistenței). Este modelată și de [[situated-learning|învățarea situată]] și [[critical-pedagogy|pedagogia critică]] (identitatea ca participare și ca negociere încărcată de putere) și se leagă de [[authentic-assessment|evaluarea autentică]] (sarcini care le permit învățăceilor să performeze și astfel să revendice o identitate). Relevanța ei pentru [[higher-ed|învățământul superior]] și [[k-12|K-12]] acoperă atât școlarizarea, cât și pregătirea profesională.
+Identitatea învățăcelului se leagă de [[agency|agenție]] (identitatea este pusă în act prin autorat agentic), de [[self-efficacy|autoeficacitate]] (convingeri de competență care susțin identitatea), de [[motivation|motivație]] și [[self-determination-theory|teoria autodeterminării]] (formarea identității satisface nevoile de autonomie și competență), de [[student-experience|experiența studentului]] și [[student-engagement|implicarea studentului]] și de [[stem-education|educația STEM]] (unde identitatea disciplinară este un rezultat-cheie și un predictor al persistenței). Este modelată și de [[situated-learning|învățarea situată]] și [[critical-pedagogy|pedagogia critică]] (identitatea ca participare și ca negociere încărcată de putere) și se leagă de [[authentic-assessment|evaluarea autentică]] (sarcini care le permit învățăceilor să performeze și astfel să revendice o identitate). Relevanța ei pentru [[higher-ed|învățământul superior]] și [[k-12|K-12]] acoperă atât școlarizarea, cât și pregătirea profesională. Două constructe îi stau cel mai aproape: [[belonging|apartenență]] — dacă un student contează ca membru al comunității a cărei identitate este oferită — și [[mindset|mentalitate]] — dacă abilitatea pe care se sprijină identitatea este tratată ca dezvoltabilă.
 
 ## Idei greșite frecvente
 
