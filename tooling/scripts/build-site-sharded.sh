@@ -54,8 +54,12 @@ build_shard() {
     for k in "${keep[@]}"; do [ "$l" = "$k" ] && wanted=1; done
     [ "$wanted" = 1 ] || mv "content/$l" "$HOLD/"
   done
-  rm -rf "$out"
-  npx astro build --outDir "$out"
+  # Build into the configured output directory and move it aside afterwards:
+  # a site plugin reads `dist/` during closeBundle, so pointing --outDir
+  # elsewhere breaks it with ENOENT scandir 'dist/'.
+  rm -rf dist "$out"
+  npx astro build
+  mv dist "$out"
   for d in "$HOLD"/*; do
     [ -e "$d" ] || continue
     mv "$d" "content/$(basename "$d")"
@@ -67,7 +71,7 @@ build_shard "$A" "${first[@]}"
 build_shard "$B" "${second[@]}"
 
 rm -rf dist
-cp -a "$A" dist
+mv "$A" dist
 # The second shard's English pages are byte-identical copies of the first's, and its
 # locale directories do not exist in dist yet, so a straight copy is safe.
 cp -a "$B"/. dist/
