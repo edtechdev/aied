@@ -1,7 +1,7 @@
 ---
 title: "Ограничения исследований в области ИИ в образовании"
 created: "2026-10-13T15:08:00-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-28T20:05:00-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [learning-theories]
@@ -12,7 +12,7 @@ confidence: high
 connected_faqs: [research-gaps-aied, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, research-methods-aied]
 translation_of: concepts/limitations-in-aied-research
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-11-24T10:25:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,8 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [interpreting-and-applying-aied-research, research-methods-aied, ai-ed-evaluation, educational-measurement, assessment-validity, benchmark, rct, meta-analysis-systematic-review, ai-education, icap-framework, learning-design, llm, generative-ai, cognitive-offloading, theory-development-aied, critiques-of-ai-in-education]
-connected_articles: [thoeni-ai-chatbots-higher-education-expectations-evidence-2026, ground-truth-reliability-aied, ai-literacy-assessment-misalignment, machines-misread-pedagogical-quality, favero-critical-ai-tutors-empower-enslave-2025, cross-dataset-bloom-question-classification, eeg-familiarity-automated-assessment-2026, weidlich-chatgpt-effect-search-cause-2025, bartos-ai-learning-meta-meta-analysis-2026, oneill-presumed-effective-meta-analysis-2026, prisma-llm-ai-assisted-systematic-reviews-2026, frontier-models-physics-benchmark-audit-2026, ai-supported-instruction-stem-meta-analysis-2026, domain-specific-chatbot-stem-enthusiasm-2025, studentbench-ai-human-tutoring-gre-2026, llm-feedback-focus-adaptivity-student-writing-2026, edubehaviors-auditable-coding-educational-dialogues-2026, nlp-student-evaluation-teaching-scoping-review-2026, synthetic-educational-data-structural-fidelity-2026, digital-competence-ai-responsive-pedagogy-2026, k12-teachers-genai-beliefs-five-countries-2026, hawi-genai-higher-ed-uses-outcomes-risks-2026, automated-essay-scoring-critical-thinking-physics-2026, tischkau-ai-simulated-patient-formats-2026]
+connected_articles: [thoeni-ai-chatbots-higher-education-expectations-evidence-2026, ground-truth-reliability-aied, ai-literacy-assessment-misalignment, machines-misread-pedagogical-quality, favero-critical-ai-tutors-empower-enslave-2025, cross-dataset-bloom-question-classification, eeg-familiarity-automated-assessment-2026, weidlich-chatgpt-effect-search-cause-2025, bartos-ai-learning-meta-meta-analysis-2026, oneill-presumed-effective-meta-analysis-2026, prisma-llm-ai-assisted-systematic-reviews-2026, frontier-models-physics-benchmark-audit-2026, ai-supported-instruction-stem-meta-analysis-2026, domain-specific-chatbot-stem-enthusiasm-2025, studentbench-ai-human-tutoring-gre-2026, llm-feedback-focus-adaptivity-student-writing-2026, edubehaviors-auditable-coding-educational-dialogues-2026, nlp-student-evaluation-teaching-scoping-review-2026, synthetic-educational-data-structural-fidelity-2026, digital-competence-ai-responsive-pedagogy-2026, k12-teachers-genai-beliefs-five-countries-2026, hawi-genai-higher-ed-uses-outcomes-risks-2026, automated-essay-scoring-critical-thinking-physics-2026, tischkau-ai-simulated-patient-formats-2026, ma-ai-medical-education-lmic-2026]
+
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -55,6 +56,8 @@ connected_articles: [thoeni-ai-chatbots-higher-education-expectations-evidence-2
 - **Строгость на уровне синтеза — отдельная ось от строгости первичных исследований.** Мета-анализ может удовлетворять собственным критериям включения и всё равно объединять исследования, различающиеся по дизайну, точности внедрения и мере исходов, ничего из этого не взвешивая: [[ai-supported-instruction-stem-meta-analysis-2026|Doğan и соавторы (2026)]] прямо заявляют, что не использовали формальный инструмент оценки качества и рассматривали критерии включения как порог строгости, поэтому квазиэкспериментальное и рандомизированное исследование вносили равный вклад в объединённую оценку [[stem-education|STEM]]. Тот же обзор показывает связанный риск в отчётности: его гетерогенность приводится как I² = 82,98% при модели фиксированного эффекта и I² = 15,75% при модели случайных эффектов, то есть читатели, берущие одно число гетерогенности без его модели, не могут сказать, насколько непоследователен корпус на самом деле. Оценивайте синтез по тому, как он обработал зависимые размеры эффекта, качество и гетерогенность, а не только по тому, следовал ли он протоколу поиска.
 
 - **Дизайн поиска задаёт числовые заголовки синтеза.** В обзоре с определением границ 195 исследований [[teacher-education|подготовки учителей]] цифровая компетентность и [[tpack|TPACK]] были явными дескрипторами поиска, тогда как проектирование обучения и оценивание не имели эквивалента, поэтому приводимые 46,5% и 1,9% описывают полученный корпус, а не область ([[digital-competence-ai-responsive-pedagogy-2026|Patiño Hernández et al. (2026)]]).
+- **Описательное кодирование не может нести утверждения об эффекте.** Обзор охвата ИИ в медицинском образовании кодировал каждое исследование как благоприятное, неблагоприятное, смешанное или недостаточное по семи измерениям и прямо заявил, что эти символы носят только описательный характер, а не являются оценкой качества или риска смещения ([[ma-ai-medical-education-lmic-2026|Ma и др. (2026)]]). Большинство включённых исследований были поперечными или наблюдательными, а узкий англоязычный синтаксис поиска в PubMed и Web of Science — дополнительная причина того, что его четыре исследования в странах с низким доходом могут описывать поиск в не меньшей степени, чем поле.
+
 - **Малые размеры выборки.** Многие исследования AIED имеют недостаточную мощность — слишком мало участников, чтобы надёжно обнаружить значимые эффекты или поддержать сильные утверждения, которые из них иногда делают.
 - **Аугментация данных может сфабриковать заголовочную метрику.** В автоматическом оценщике эссе, обучающая часть которого содержала работы 83 студентов, сгенерированные ответы уровня 1 — шаблоны, усечение, удаление ключевых слов — подняли согласие по Focus на +0,346 квадратично взвешенной каппы с базового уровня 0,028, так что сильнейший порядковый сигнал опирался на текст, который ни один студент не писал ([[automated-essay-scoring-critical-thinking-physics-2026|Firdausi et al. (2026)]]).
 - **Итоговые оценки могут скрывать изучаемое.** В обзоре по PRISMA 103 исследований [[higher-ed|высшего образования]] 56% сообщали о приростах, обусловленных скаффолдингом или верификацией, а нулевые различия в оценках часто сопровождали реальные изменения в процессе — больше отладки, больше циклов проверки, — поэтому одни оценки не могут сказать, укрепила ли практику [[generative-ai|GenAI]] или выхолостила её ([[hawi-genai-higher-ed-uses-outcomes-risks-2026|Hawi и Samaha (2026)]]).
@@ -68,9 +71,69 @@ connected_articles: [thoeni-ai-chatbots-higher-education-expectations-evidence-2
 - **Стандартизация внутри каждого набора данных может скрыть неверное утверждение о разбросе.** Когда синтетические образовательные когорты стандартизовались по собственной дисперсии, то, что их недельная структура варьировалась в 2,6–4,9 раз меньше, чем у реальных когорт, стало невидимым для приводимой статистики, — рутинная предобработка, по словам авторов, а не гипотетическое опасение ([[synthetic-educational-data-structural-fidelity-2026|Inoue и Yasutake, 2026]]).
 
 - **Разметки, созданные моделью, не являются истиной по определению.** Там, где метки, на которых обучают или которыми оценивают систему, сами произведены языковыми моделями, согласие между разметчиками не может установить валидность: [[edubehaviors-auditable-coding-educational-dialogues-2026|Bernado et al. (2026)]] никогда не валидизировали свои аннотации утверждений против человеческих эталонных меток, а 49 классификаторов-энкодеров, которые они выпускают, наследуют это происхождение и могут быть невалидны там, где приложения различаются по значимым измерениям. Их схема также строго уступала дообученному классификатору, обученному на экспертно размеченных данных (macro-F1 0,673 против 0,76), оставляя размеченные экспертами корпусы целесообразными, когда требуется высокая уверенность.
-
 - **Доказательная база сама распределена неравномерно.** Обзор охвата 407 исследований [[formative-assessment|формативного оценивания]] с поддержкой технологий опирался только на Web of Science и Scopus. Он также исключил 61 запись по языковым критериям, поэтому географический дисбаланс, о котором сообщает поле, может отчасти отражать то, какие площадки индексируются ([[bulut-technology-supported-formative-assessment-2026|Bulut, 2026]]).
 - **Дизайн с тремя условиями отсутствует.** Среди двенадцати рассмотренных исследований GenAI ни одно не измеряло результативность с поддержкой одновременно с непосредственным и отложенным тестом без ИИ с подтверждённым исключением, поэтому приросты с поддержкой никогда не связываются с удержанием ([[wei-assisted-performance-unaided-retention-2026|Wei (2026)]]).
+- **Пробелы в отчётности достаточно велики, чтобы их измерить.** Кодируя заголовки и аннотации 170 статей об агентном ИИ в образовании, [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman и др. (2026)]] трактуют каждое «не указано» как пробел в отчётности, а не как доказанный пробел в дизайне: 60,0% не называют образовательный уровень, а 23,5% не называют предметную область. Среди эмпирических аннотаций 81,5% опускают размер выборки и 71,8% опускают размер эффекта. Лишь 19 статей (11,2%) используют группу сравнения. Поиск использовал одну базу данных (Scopus), англоязычные публикации с 2022 по 2026 год и исключал вторичные исследования во избежание двойного счёта.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 **Осуществимость — это класс исходов, а не преамбула.** Двухкогортный пилот с ИИ-симулированным пациентом привлёк 19 из 72 приглашённых студентов (26%), завершил каждую встречу и опрос (100%) и не завершил ни одной сессии техническим сбоем, — реальные результаты, но исходы осуществимости и приемлемости были определены после сбора данных, а критерии перехода не были заданы заранее ([[tischkau-ai-simulated-patient-formats-2026|Tischkau et al. (2026)]]). Показатель завершения информативен только относительно критериев, зафиксированных заранее; иначе «это запустилось» и «это сработало» — одно и то же предложение.
 

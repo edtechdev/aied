@@ -9,7 +9,7 @@ confidence: high
 discipline: [writing education]
 audience: [learners, instructors]
 translation_of: concepts/peer-assessment
-source_updated: "2026-11-04T17:45:00-05:00"
+source_updated: "2026-11-22T11:45:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -23,6 +23,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, writing-education, formative-assessment, self-assessment, ai-feedback-quality, ai-literacy, self-regulated-learning, metacognition, student-experience, collaborative-learning, academic-integrity, feedback-literacy, feedback, group-work, assessment, scaffolding]
 connected_articles: [ai-peer-feedback-l2-writing-engagement-2026, usher-faraon-who-grades-best-2026, pairr-ai-peer-review-2025, becerra-aicofe-feedback-2026, ai-internal-feedback-evaluative-judgments, learner-centered-feedback-ai, genai-linguistic-diversity-academic-writing, gift-ai-pairr-business-writing-2025, scaffolding-srl-feedback-genai-human-peers, irwin-muller-efl-peer-feedback-literacy, genai-feedback-design-multisite-experiment, chang-genai-peer-feedback-collaborative-argumentation-2026, chen-zou-genai-group-assessment-agency-2026, code-review-genai-cs1, multimodal-affective-its-presentation, hao-peer-exposure-bridging-social-capital-ai-summaries-2026, qu-wang-disclose-or-not-genai-2026, llm-critical-thinking-teamwork-review, ai-agents-peer-learning-discourse, oneill-presumed-effective-meta-analysis-2026, teacher-vs-ai-peer-feedback-l2-writing-2026, issa-teamwork-framework-academic-integrity-2024, stillman-dear-gemini-pairr-critical-ai-literacies-2026]
+
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -32,7 +33,7 @@ connected_articles: [ai-peer-feedback-l2-writing-engagement-2026, usher-faraon-w
 ## Вопросы для размышления
 
 - Вспомните время, когда вашу работу оценивал однокурсник — или вы оценивали его. Чему вы больше научились: даче обратной связи или её получению, и почему?
-- Почему обратная связь студента может быть более контекстно-осведомлённой и эмоционально поддерживающей, чем обратная связь ИИ, даже при том что обратная связь ИИ более последовательна и управляема рубриками? Как они могли бы дополнять друг друга?
+- Почему обратная связь студента может быть более контекстно-осведомлённой и эмоционально поддерживающей, чем обратная связь ИИ, даже при том что обратная связь ИИ более последовательна и основана на [[rubrics|рубриках]]? Как они могли бы дополнять друг друга?
 - Однокурсники склонны занижать оценки сильным работам, а ИИ склонен завышать слабые. Если ни один из источников не является достоверно точным по всему диапазону качеству, для чего следует использовать оценку от любого из них?
 - Взаимное оценивание сильно зависит от [[scaffolding]] и ясных критериев, а смещение в пользу дружбы и социальная [[anxiety-and-stress|тревожность]] могут сделать неподготовленное взаимное рецензирование хуже, чем его отсутствие. Как на самом деле выглядит достаточная подготовка в вашем контексте?
 - Если ИИ может составлять комментарии об организации и структуре, делает ли это взаимное оценивание избыточным — или освобождает однокурсников давать ту конкретную, учитывающую аудиторию обратную связь, которую могут дать только они?
@@ -104,4 +105,5 @@ connected_articles: [ai-peer-feedback-l2-writing-engagement-2026, usher-faraon-w
 - **«Устная защита останавливает работу с ИИ.»** Доля вставленного текста **выросла с 61.0% до 68.1% (p < 0.0001)** после того, как каждая работа CS1 стала предметом **15-минутного устного разбора кода, стоящего 70% оценки**. Поведение, на которое это было нацелено, усилилось — при этом **экзаменационные баллы не снизились, а время на задачу осталось прежним**, и **90% студентов сказали, что разборы их мотивировали**. Вмешательство сработало на понимании, а не на вставке текста.
 - **«Обнаружение списывания — вот для чего нужно [[oral-assessment|устное оценивание]].»** Измеренными результатами были понимание и мотивация, а не сокращение вставленного текста. Судить дизайн по его доле обнаружения — значит неверно прочесть то, чего он достиг.
 - **«Взаимное рецензирование — дешёвая замена обратной связи преподавателя.»** Механизм — [[learning-by-teaching|обучение через преподавание]], и он проявляется даже у машин: дискурс, подобный взаимному обучению, среди более чем **2.4 миллионов ИИ-агентов** был в основном **утверждением, а не исследованием**. Производить критику — иной акт, чем её получать.
+
 - **Рефлексивные взаимные и само-формы как запись, стоящая за групповой оценкой.** [[issa-teamwork-framework-academic-integrity-2024|Issa and Hall (2024)]] использовали одну взаимно-рефлексивную форму на каждого члена команды плюс одну само-рефлексивную форму на студента в аспирантском блоке по управлению бизнес-проектами, наряду с 30-минутной встречей с каждой командой, где членов спрашивали, был ли их вклад оригинальным. Формы не оценивались как обмен обратной связью. Они были поштучными доказательствами, позволявшими преподавателю защитить индивидуальную оценку внутри 40% командного оценивания. Рост оценки в рамках подхода с 27/40 до 31/40 смешан с приходом нового преподавателя, а его заявление о честности не квантифицировано, поэтому переносимая часть — структура учёта, а не размер эффекта.

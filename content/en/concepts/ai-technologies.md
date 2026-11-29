@@ -1,7 +1,7 @@
 ---
 title: Technologies
 created: "2026-08-19T18:10:00-04:00"
-updated: "2026-11-16T05:33:47-05:00"
+updated: "2026-11-28T20:50:00-05:00"
 type: concept
 foundations: [agentic-ai]
 technology: [ai-technologies, educational-nlp, educational-robotics, generative-ai, knowledge-graph, llm, multimodal, prompt-engineering, rag, reinforcement-learning, simulation]
@@ -24,6 +24,8 @@ connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-educat
 ## Introduction
 
 [[ai-education|AI in education]] runs on a specific technical stack, and understanding it matters for [[teacher-role|educators]] and researchers even when they do not build systems themselves — because technical choices shape what AI can and cannot do in the classroom, the risks it carries, and how to evaluate it. The technical layer covers the AI systems, the techniques that adapt and control them, and how it connects to pedagogy, assessment, and evaluation.
+
+**What the term covers.** Artificial intelligence names both a field and a class of systems: software that performs tasks associated with human cognition — classifying, predicting, generating, deciding — by learning statistical patterns from data rather than by following rules written for each case. The words nest, and the nesting is what a practitioner needs. Artificial intelligence is the umbrella; [[machine-learning|machine learning]] is the subset that improves from data; deep learning is machine learning built on many-layered neural networks; [[generative-ai|generative AI]] is the subset that produces text, images, audio or code; and [[llm|large language models]] are the text-producing members of that subset. A claim about "AI" in a classroom almost always means an LLM-backed tool, while artificial general intelligence — systems that would match or exceed human performance across domains — describes a hypothetical that current education research does not test.
 
 ## AI systems in education
 

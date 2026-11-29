@@ -9,7 +9,7 @@ discipline: [chemistry education, stem education, teacher education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/chemistry-education
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -23,6 +23,8 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [stem-education, physics-education, discipline-specific-aied, generative-ai, ai-literacy, assessment, formative-assessment, feedback, human-ai-collaboration, self-regulated-learning, constructivist, personalized-learning, simulation, critical-thinking, reducing-ai-misuse, cognitive-offloading, ethics, educational-policy-ai, teacher-education, philosophy-of-ai-in-education, higher-ed, k-12, agency, biology-education]
 connected_articles: [ai-science-chemistry-education-systematic-review-2025, unesco-ai-guidelines-chemical-education-2026, context-based-ai-secondary-chemistry-2026, ai-supported-experimental-design-chemistry-2026, instructor-ai-roles-chatgpt-formative-assessment-2026, philosophy-experimentation-ai-chemistry-2026, cvengros-grading-handwritten-chemistry-ai-2026]
+
+connected_resources: [teacher-dev]
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -52,6 +54,8 @@ connected_articles: [ai-science-chemistry-education-systematic-review-2025, unes
 **Техническая точность и критическая ИИ-грамотность.** Систематические свидетельства показывают, что [[llm|LLM]] могут определять базовые химические термины, но плохо справляются со строгими количественными задачами и испытывают трудности с пространственным мышлением (например, ЯМР), избыточной уверенностью и чувствительностью к нотации ([[ai-science-chemistry-education-systematic-review-2025|Erümit & Özdemir Sarıalioğlu]]; результаты ChemBench/QCBench в [[unesco-ai-guidelines-chemical-education-2026|перспективе ЮНЕСКО]]). Это делает **оценочное взаимодействие с выдачей ИИ** — опрашивание, проверку и перекрёстную сверку с химическими принципами — центральной учебной целью, соединяясь с [[ai-literacy]], [[critical-thinking]] и [[reducing-ai-misuse]].
 
 **Этика, политика и эпистемический дрейф.** [[unesco-ai-guidelines-chemical-education-2026|Перспектива руководящих принципов ЮНЕСКО]] предупреждает об **эпистемическом дрейфе** — риске того, что непрозрачные алгоритмы уводят исследование от причинного понимания, — и призывает к переходу от доставки содержания к **созданию знания**, критической химической ИИ-грамотности, оцениванию, приоритизирующему человеческое рассуждение, и закрытию глобального [[digital-divide|разрыва в доступе]].
+
+**Эмоциональная обратная связь может усилить ту тревожность, на которую нацелена.** Семестр эмоциональной обратной связи от ИИ на лабораторных занятиях в девятом классе совпал с ростом лабораторной тревожности (F = 4,60) и неизменным ощущением достижений, тогда как класс с исследовательским обучением под руководством преподавателя выиграл (F = 7,92) ([[liu-chemistry-lab-emotional-feedback-2026|Liu et al. (2026)]]).
 
 ### Связи с родственными понятиями
 

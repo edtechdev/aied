@@ -1,7 +1,7 @@
 ---
 title: AI Literacy
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-11-28T20:50:00-05:00"
 type: concept
 foundations: [academic-integrity, ai-education, ai-literacy, educational-development]
 technology: [generative-ai, llm]
@@ -36,6 +36,18 @@ connected_articles: [miller-creative-agency-genai-visual-arts-2026, jordan-facul
 ## Introduction
 
 AI literacy has rapidly emerged as a core competency for learners, educators, and institutions as [[generative-ai|generative AI]] becomes embedded in education. Unlike general digital literacy, AI literacy requires understanding probabilistic systems that can hallucinate, exhibit [[bias-mitigation|bias]], and shift [[agency|agency]] from human to machine — making [[critical-thinking|critical thinking]] and [[cognitive-offloading|Over-Reliance]] central to the construct. Whether that competency frame is sufficient, or whether it enforces a consumer orientation toward AI, is a live critique developed under [[critiques-of-ai-in-education|Critiques of AI in Education]].
+
+## The vocabulary a teacher meets
+
+Vendor material and policy documents use a small set of technical words loosely, and most of the practical questions teachers ask — why a tool cannot know about this term's class, why it invents a citation, why the same prompt gives different answers twice — follow from those words rather than from anything about pedagogy.
+
+- **Model.** A trained pattern-recognition system that turns an input into an output. The [[llm|language models]] behind most classroom tools are trained on very large text collections.
+- **Training data.** What a model learned from; it fixes what the model can represent and carries that material's gaps and dated content, so it cannot know a syllabus it was not trained on unless a product retrieves it.
+- **Training and fine-tuning.** The process that sets a model's behavior, run once and at cost. [[llm-training-and-fine-tuning|Fine-tuning]] adapts a general model to a domain and costs more than [[prompt-engineering|prompting]] or [[rag|retrieval]].
+- **Inference.** One run of a model on an input. It does not learn: a correction in one conversation does not carry to the next unless the product stores it.
+- **Weights and parameters.** The numbers training produced, fixed between runs, so capability changes when the weights do, not when a user asks.
+
+Knowing which of these a claim is about is most of the technical side of AI literacy, and it is the difference between a tool that fails in predictable ways and one that seems mysterious.
 
 ## Dimensions of AI literacy
 

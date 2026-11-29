@@ -10,10 +10,11 @@ level: [higher ed, k 12]
 confidence: high
 discipline: [cs education, writing education]
 connected_concepts: [generative-ai, llm, prompt-engineering, cs-education, computational-thinking, writing-education, agentic-ai, human-ai-collaboration, ai-literacy, teacher-role, cognitive-offloading]
-connected_articles: [vibe-coding-writing-cs-achievement-2026, gaide-vibe-coding-k12-teachers, vibe-coding-programming-process-visualizer, caee-vibe-coding-simulation-development-engineering-education-2026, prompt-problems-nl-programming-mistakes, code-to-learn-genai-artifact-construction-2026, reshaping-cs-education-genai, flowcode-ai-creative-coding, zimmer-ai-intrapreneurship-faculty-innovation-2026, vibe-coding-design-diversity-2026, ho-invariant-core-faculty-development-2027, lin-teacher-vibe-coding-uncertainty-2026]
-updated: "2026-11-24T16:43:11-05:00"
+connected_articles: [vibe-coding-writing-cs-achievement-2026, gaide-vibe-coding-k12-teachers, vibe-coding-programming-process-visualizer, caee-vibe-coding-simulation-development-engineering-education-2026, prompt-problems-nl-programming-mistakes, code-to-learn-genai-artifact-construction-2026, reshaping-cs-education-genai, flowcode-ai-creative-coding, zimmer-ai-intrapreneurship-faculty-innovation-2026, vibe-coding-design-diversity-2026, ho-invariant-core-faculty-development-2027, lin-teacher-vibe-coding-uncertainty-2026, parlant-teachers-as-makers-genai-2026]
+
+updated: "2026-11-28T20:20:00-05:00"
 translation_of: "concepts/vibe-coding"
-source_updated: "2026-11-24T12:00:00-05:00"
+source_updated: "2026-11-27T09:55:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -58,6 +59,8 @@ ai_assist:
 - **Действующие учителя автоматизировали уже знакомые им рутины.** Еженедельные проверки чтения и планшетные рабочие листы были знакомыми проблемами, поэтому их артефакты в основном заменяли существующую практику: 8 из 13 попали в категорию замены.
 - **Будущие учителя опирались на педагогические принципы.** Их проекты чаще создавали нечто новое: усиление в 9 из 15 случаев и трансформация в 1.
 - **Эксперты работали структурно, а не просто интенсивнее промптуя.** Они проводили узкие проверки возможностей, задавали модели уточняющие вопросы, декомпозировали артефакт на тестируемые модули и автоматизировали проверки.
+
+- **Созданные учителями артефакты могут быть самим учебным планом, а не только инструментом для него.** В позиционной статье документируются пять [[open-source|открытых]] браузерных артефактов, созданных с помощью ИИ для философии, права, физики и математики, и утверждается, что понимание доказывают предсказание вместе с объяснением, а не одна лишь манипуляция ([[parlant-teachers-as-makers-genai-2026|Parlant, 2026]]).
 
 Эта разница отражает тот багаж знаний, который каждая группа привнесла, а не дефицит навыка. Именно поэтому авторы утверждают, что подготовка учителей должна интегрировать педагогическую, контекстную и техническую экспертизу, а не сводиться к тренировке одного лишь навыка промптинга.
 

@@ -23,6 +23,8 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [learner-identity, business-education, cs-education, math-education, physics-education, computational-thinking, k-12, higher-ed, intelligent-tutoring, automated-assessment, formative-assessment, personalized-learning, llm, discipline-specific-aied, teacher-education, chemistry-education, biology-education]
 connected_articles: [ai-pedagogical-accompaniment-amico, lnenicka-secondary-students-genai-stem-2026, dai-chatbots-problem-posing-primary-2026, jiang-chatgpt-inquiry-steam-review-2026, niri-steam-ai-literacy-review-2026, bin-bakheet-adaptive-ai-stem-deep-learning-2026, chen-preservice-teachers-chatgpt-lpa-2026, zhang-ct-ai-training-test-2026, liu-tool-tutor-crutch-programming-2026, becker-chatgpt-typology-physics-2026, ai-powered-personalized-learning-elementary-fractions-2026, concept-catalyst-engineering-scaffolds, generative-ai-reduced-study-time-math, avraamidou-ai-colonization-science-education, ai-science-chemistry-education-systematic-review-2025, ai-information-extraction-undergraduate-thesis-2026, simulation-assisted-drone-learning-stem-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, ai-supported-instruction-stem-meta-analysis-2026, caee-digital-twins-stem-education-systematic-review-2026, structured-genai-training-physics-problem-solving-rct-2026, intelligent-tutoring-mathematics-education-review-2026]
+
+connected_resources: [teacher-dev]
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -40,6 +42,8 @@ connected_articles: [ai-pedagogical-accompaniment-amico, lnenicka-secondary-stud
 ## Введение
 
 ### STEM как основная область AIED
+
+Раздел дисциплин делит страницы предметов на четыре кластера — [[humanities-education|гуманитарные науки и искусства]], [[social-sciences-education|социальные науки]], STEM и [[professions-education|профессии]] — и STEM — крупнейший из них с большим отрывом, что само по себе является выводом о том, где накапливаются свидетельства об ИИ в образовании.
 
 - **Математика:** [[math-education|исследование обучения математике]] охватывает [[generative-ai-reduced-study-time-math|влияние GenAI на обучение математике]], [[ai-powered-personalized-learning-elementary-fractions-2026|обучение дробям в начальной школе]] и [[student-math-competence-clustering|кластеризацию компетентности]].
 - **Доказательства по математическим ITS ограничены и условны.** Структурированный нарративный обзор 20 публикаций (2020 — апрель 2026) обнаружил наиболее ясное измеренное преимущество для диагностической [[feedback|обратной связи]] в реальном времени, встроенной в ту же адаптивную систему, но заключил, что интеллектуальный тьюторинг поддерживает обучение математике только когда сочетаются валидное [[student-modeling|моделирование учащегося]], откалиброванный скаффолдинг и педагогическое посредничество, а масштабируемость является технической, а не педагогической ([[intelligent-tutoring-mathematics-education-review-2026|Ogunsakin et al. (2026)]]).

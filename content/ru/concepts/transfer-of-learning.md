@@ -8,7 +8,7 @@ technology: [intelligent-tutoring]
 level: [k 12]
 confidence: high
 translation_of: concepts/transfer-of-learning
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -23,7 +23,6 @@ ai_assist:
 connected_concepts: [pedagogical-patterns, metacognition, desirable-difficulties, cognitive-offloading, scaffolding, sociocultural-learning, intelligent-tutoring, k-12, self-regulated-learning, learning-theories, productive-failure]
 connected_articles: [yan-agentivism-learning-theory-ai-2026, layer-sensitive-cognitive-offloading-writing-2026, stanford-evidence-base-ai-k12-2026, educational-llm-alignment, cognitive-offloading-speedup-illusion, vibe-compiler-metacognition-genai-agency-2026, learnity-graphs-lifelong-learning-framework-2026, young-people-learning-generative-ai-rapid-review-2026, puech-pedagogical-steering-llm-productive-failure-2025, rachatasumrit-example-problem-ratio-2026, ai-particle-physics-education-redesign-2026, shi-genai-experiential-learning-management-education-2026, ai-speaking-practice-communicative-readiness-2026, aifred-desk-robotic-ai-guidance-2026, cognitive-washout-ai-skill-decay-2026]
 ---
-
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
 
@@ -78,6 +77,8 @@ connected_articles: [yan-agentivism-learning-theory-ai-2026, layer-sensitive-cog
 **Разгрузка и перенос, чувствительные к слою.** [[layer-sensitive-cognitive-offloading-writing-2026|Chen (2026)]] непосредственно проверяет различие Саломона, Перкинса и Глоберсона между «эффектами с» и «эффектами от» технологий в письме с помощью [[generative-ai|GenAI]]: восьминедельный квазиэксперимент обнаружил, что открытая коллаборация с ИИ максимизировала выполнение с поддержкой письма, но дала *самые низкие* результаты ближнего переноса при самостоятельной работе без ИИ, тогда как ограниченная поддержка с рефлексией сохраняла самостоятельную компетентность. Более глубокие слои разгрузки (рассуждение, структура) предсказывали худший перенос, чем поверхностные слои (грамматика). Это прямое свидетельство из аудитории, что приросты в выполнении *с* поддержкой ИИ не переносятся на самостоятельное выполнение *без* поддержки — и что глубина делегирования, а не только факт использования ИИ, формирует перенос.
 
 Дополнительный, хотя и смешанный другими факторами, случай исходит из [[physics-education|physics]]: переработка вступительного курса по ядерной физике и физике частиц в Рурском университете г. Бохум ([[ai-particle-physics-education-redesign-2026|Mikhasenko et al., 2026]]) позволила студентам успешно решать совместные исследовательские проблемы, богатые ресурсами, с помощью ИИ, однако те же студенты в среднем набрали 20,6 из 80 на обычном письменном экзамене без помощи, при этом несколько серьёзных попыток не смогли выполнить стандартные вычисления. Авторы читают это как свидетельство, что выполнение с помощью не переносится автоматически на выполнение без запроса, и их средство — сознательное проектирование: сделать письменный экзамен единственным определяющим оценку фактором, публиковать задачи семинаров заранее, чтобы время занятий становилось подготовленным обсуждением, и добавлять подготовку по предпосылкам, разобранные примеры и консолидацию вокруг исследовательской работы с допуском ИИ.
+
+Его зеркальным отражением является [[deskilling|потеря квалификации]] (deskilling), когда способность так и не формируется или угасает из-за отсутствия применения.
 
 ## Условия, поддерживающие положительный перенос
 

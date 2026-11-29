@@ -29,7 +29,7 @@ export const CONCEPT_ALIASES: Record<string, string[]> = {
   'ai-literacy': ['ai competence', 'ai competency', 'AI fluency', 'ai literacy', 'ai literacy activities', 'AI skills', 'artificial intelligence literacy', 'conscious ai use', 'digital literacy', 'responsible ai use', 'teaching ai literacy'],
   'ai-misuse-learning-harm': ['ai misuse', 'AI-induced learning harm', 'harmful AI use', 'learning harm', 'misuse of ai'],
   'ai-sycophancy': ['affirmation bias', 'agreeable AI', 'AI sycophancy', 'flattering AI', 'sycophancy', 'sycophantic', 'sycophantic AI'],
-  'ai-technologies': ['AI systems', 'AI techniques', 'AI technologies'],
+  'ai-technologies': ['AI systems', 'AI techniques', 'AI technologies', 'artificial intelligence', 'the AI stack'],
   'ai-use-disclosure': ['AI acknowledgment', 'AI use disclosure', 'AI use statement', 'declaring AI use', 'disclosure of AI use', 'transparency about AI use'],
   'anxiety-and-stress': ['AI anxiety', 'AI stress', 'AI-induced anxiety', 'academic stress', 'anxiety', 'learner anxiety', 'productive AI anxiety', 'remote proctoring anxiety', 'stress', 'student anxiety', 'surveillance stress', 'test anxiety'],
   'arts-and-media-education': ['art education', 'arts and media education', 'arts education', 'media arts', 'performance education', 'visual arts education'],

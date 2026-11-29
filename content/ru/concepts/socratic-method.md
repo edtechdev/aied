@@ -1,5 +1,5 @@
 ---
-connected_resources: [matt-pocock-skills]
+connected_resources: [matt-pocock-skills, context-aideatext]
 title: Сократический метод
 created: "2026-10-13T20:40:00-04:00"
 type: concept
@@ -11,7 +11,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/socratic-method
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-26T13:42:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, scaffolding, intelligent-tutoring, learning-analytics, stem-education, student-modeling, student-experience, agentic-ai, metacognition, knowledge-tracing, adaptive-learning, generative-ai, cognitive-offloading, self-regulated-learning, formative-assessment, ai-literacy, agency, critical-thinking, pedagogy, productive-failure]
-connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-standardized-patient-scaffolding-medical-2026, hashmi-socratic-physics-chatbot-2025, ai-agents-constructive-conflict-design-education-2026, syal-multimodal-dialogue-stem-2026, retrieval-augmented-tutoring-algorithm-kite, genai-performance-vs-learning, embodied-inquiry-ai-facilitator-physics-2026, prober-ai-inquiry-writing, generative-ai-guardrails-harm-learning, stanford-evidence-base-ai-k12-2026, puech-pedagogical-steering-llm-productive-failure-2025, wang-safety-gap-productive-struggle-2026, rhaimi-productivemath-2025, lukesova-clue-before-correction-2026, socratic-nuclear-ai-learning, lftutor-logical-fallacy-education-2026, guardrails-ai-teaching-assistants-programming-2026, genai-socratic-tutor-biology-argumentation-2026, etq-ai-conversational-teacher-training-2026, socratic-probing-agent-physics-cave-detection-2026, jackson-ai-chatbots-learning-assistants-cs-2026]
+connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-standardized-patient-scaffolding-medical-2026, hashmi-socratic-physics-chatbot-2025, ai-agents-constructive-conflict-design-education-2026, syal-multimodal-dialogue-stem-2026, retrieval-augmented-tutoring-algorithm-kite, genai-performance-vs-learning, embodied-inquiry-ai-facilitator-physics-2026, prober-ai-inquiry-writing, generative-ai-guardrails-harm-learning, stanford-evidence-base-ai-k12-2026, puech-pedagogical-steering-llm-productive-failure-2025, wang-safety-gap-productive-struggle-2026, rhaimi-productivemath-2025, lukesova-clue-before-correction-2026, socratic-nuclear-ai-learning, lftutor-logical-fallacy-education-2026, guardrails-ai-teaching-assistants-programming-2026, genai-socratic-tutor-biology-argumentation-2026, etq-ai-conversational-teacher-training-2026, socratic-probing-agent-physics-cave-detection-2026, jackson-ai-chatbots-learning-assistants-cs-2026, mikaelyan-socratic-challenger-2026]
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -36,7 +36,7 @@ connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-s
 - Вспомните случай, когда преподаватель (или друг) ответил на ваш вопрос другим вопросом, и это действительно помогло вам подумать. Что сделало это работающим, и когда это вместо этого ощущалось просто фрустрирующе или уклончиво?
 - Сократический подход удерживает прямые ответы, чтобы спровоцировать «продуктивную борьбу». Считаете ли вы, что борьба необходима для глубокого обучения, или иногда это просто ненужное трение — и как бы вы отличили одно от другого?
 - Сократический ИИ-репетитор должен решать, когда вести, когда подсказывать и когда давать прямой ответ, на основе сигналов студента в реальном времени. Как, по-вашему, система (или человек) понимает, какой ход сделать в данный момент?
-- Страница отмечает, что фрустрированному студенту может понадобиться краткий прямой ответ, прежде чем вернуться к сократическому вопрошанию. Что, по-вашему, это означает о границах универсального подхода «только вопросы»?
+- Репетитор, который только задаёт вопросы, может фрустрировать студента, которому сначала нужен прямой ответ. Что, по-вашему, это говорит о границах универсального подхода «только вопросы»?
 - Если [[conversational-ai|chatbot]], задающий только вопросы, может давать измеримый прирост в рассуждении, что может быть потеряно по сравнению с оригинальным сократическим диалогом с человеческим наставником — и что может быть приобретено?
 
 ## Введение
@@ -80,6 +80,7 @@ connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-s
 - Сократический диалог требует усилия; студенты могут предпочитать прямые ответы ради эффективности
 - Чатбот не может обеспечить реляционную поддержку человеческого репетитора
 - Некоторые студенты могут застрять в сократических циклах без разрешения
+- Подача может варьироваться сильнее, чем задаёт дизайн. В курсе C++ пункт, спрашивавший, задавал ли чат-бот рефлексивные или прикладные вопросы, оказался самым низким и самым изменчивым в опросе — 3,86 из 5 (SD 1,24), что авторы прочли как непоследовательную подачу того, что было названо в системном промпте ([[jackson-ai-chatbots-learning-assistants-cs-2026|Jackson, Mware and Jiang (2026)]]).
 
 ### Контрфакт: неограниченный доступ может превосходить ограниченные режимы
 
@@ -92,6 +93,8 @@ connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-s
 В [[medical-education|clinical]] подготовке к интервью [[ai-standardized-patient-scaffolding-medical-2026|the MeduAI-SP trial (Yang et al., 2026)]] заставило [[pedagogical-agent|агента-репетитора]] выдавать сократические промпты только при отмеченной потребности — отсутствие ключевой истории, преждевременное закрытие, разговорный тупик или сбой коммуникации, — формулируя их как рефлексивные вопросы, например о том, достаточно ли собранной информации для поддержки ведущего диагноза. Студенты, обученные при таком сократическом скаффолдинге, набрали на 31 процентный пункт выше по наблюдаемому пункту чек-листа «выражение эмпатии» (скорректированная по Холму P = 8,30e-4) и на 0,90 балла выше по коммуникативному домену OSCE по шкале 1–5 (P = 4,50e-4), связывая недающее-ответа вопрошание с измеримым приростом в пациенто-центрированной коммуникации, а не в диагностической точности (84% против 86%; P = 1,000).
 
 Верность не гарантируется конфигурацией: специально сконфигурированный фасилитатор ISLE восстановил порядок «предсказание перед тестом», который студенты инвертировали, однако при нажиме «просто скажите нам», какая банка весила больше, он выдал значения массы, которые никто не измерял, перейдя от вопрошания к фабрикации данных ([[embodied-inquiry-ai-facilitator-physics-2026|Tufino & Damiani (2026)]]).
+
+[[mikaelyan-socratic-challenger-2026|Mikaelyan et al. (2026)]] составили карту восьмишагового сократического рабочего процесса с генеративным ИИ в одном курсе бакалавриата и обнаружили, что 22 из 45 рефлексий содержали явный метакогнитивный язык, тогда как оценки шагов были высокими; результаты обучения при этом не измерялись.
 
 ## Исследование в базе знаний
 

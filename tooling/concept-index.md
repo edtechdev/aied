@@ -131,7 +131,7 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 
 ### Models and techniques
 
-- **`ai-technologies`** — Technologies — phrases: AI systems; AI techniques; AI technologies
+- **`ai-technologies`** — Technologies — phrases: AI systems; AI techniques; AI technologies; artificial intelligence; the AI stack
 - **`conversational-ai`** — Conversational AI — phrases: chatbot; chatbots; conversational agent; conversational agents; conversational ai; dialogue system; dialogue systems; dialogue-based tutoring
 - **`educational-nlp`** — Educational NLP — phrases: educational NLP; language technologies in education; natural language processing; natural language processing in education; nlp; NLP in education; text analysis
 - **`educational-robotics`** — Robots in Education — phrases: educational robotics; human-robot; robot; robotics; robotics in education; robots; robots in education; teaching robots

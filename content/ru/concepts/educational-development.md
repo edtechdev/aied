@@ -1,5 +1,5 @@
 ---
-connected_resources: [education-agent-skills, fpds-apps-and-resources]
+connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 title: Развитие педагогической практики
 created: "2026-10-13T14:30:00-04:00"
 updated: "2026-11-23T17:44:00-05:00"

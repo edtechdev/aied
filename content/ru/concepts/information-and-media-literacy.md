@@ -10,9 +10,9 @@ audience: [librarians, instructors, learners, curriculum designers]
 level: [higher ed, k 12, adult learning]
 page_kind: [synthesis]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-11-28T20:20:00-05:00"
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-25T21:00:12-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed]
-connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026]
+connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026, ayres-critical-ai-literacies-media-literacy-2026, kreutz-media-repertoires-2026]
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -70,6 +70,10 @@ connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif
 **Персонализированный аргумент — нынешняя модель угрозы убеждения.** [[salvi-conversational-persuasiveness-gpt4-2025|Salvi et al. (2025)]] рандомизировали 900 взрослых американцев на десятиминутные онлайн-дебаты против человека или GPT-4 — с указанием или без указания шести обычных демографических полей. Неперсонализированный GPT-4 был статистически неотличим от человеческого оппонента, тогда как персонализированный GPT-4 повышал шансы согласия после дебатов на 81,2% и оказывался более убедительным в 64,4% случаев. Участники опознавали ИИ-оппонента примерно в трёх дебатах из четырёх, однако смещались ещё сильнее, когда считали, что оппонент — ИИ, поэтому распознавание источника не работало как прививка. Манипуляция была невидима в прозе: стилистические измерения мало различались между условиями, указывая на преимущество в том, какие аргументы выбирались, а не в том, как они были написаны.
 
 Данные о программах говорят, что школы не догнали. Экспертные интервью описывают [[teacher-education|подготовку учителей]] как главное ограничение, а не сопротивление студентов, и отстаивают рамку [[critical-pedagogy]], которая трактует оценивание как этическую и совместную практику, а не обучение инструментам. Заказной отчёт для общественных медиа обнаружил, что предложение для 14–19-летних смещается к функциональным навыкам ИИ и уходит от критической оценки, хотя в нём рассмотрено более 40 рамок и опрошено 35 экспертов ([[ai-literacies-young-adults-2025|the AI literacies report, 2025]]).
+
+Аргумент о сплетении двух грамотностей теперь высказан напрямую. [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] трактует критическую ИИ-грамотность как медиаграмотность, а его аудиторный метод — *исповедальный аудит интерфейса* — просит учащихся разбирать транскрипт чат-бота так же, как они разбирали бы рекламу: называя его сигналы, подразумеваемые утверждения, эмоциональные рычаги и вероятные стимулы.
+
+[[kreutz-media-repertoires-2026|Kreutz (2026)]] распространяет подход медиарепертуаров на обучение и утверждает, что аналитической единицей должны быть отношения между медиапрактиками учащегося, а не каждое отдельное медиа; генеративный ИИ выступает одновременно элементом репертуара, диалогическим партнёром и посредником между учащимся и другими источниками.
 
 ## ИИ как защитный инструмент — заявки и оговорки
 

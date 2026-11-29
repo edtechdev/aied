@@ -1,6 +1,6 @@
 ---
 title: Глобальный Юг
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-28T20:20:00-05:00"
 created: "2026-10-13T21:44:00-04:00"
 type: concept
 foundations: [ai-literacy]
@@ -9,7 +9,7 @@ ethics: [culturally-relevant-pedagogy, equity-in-ai-education, global-south]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/global-south
-source_updated: "2026-11-19T09:45:00-05:00"
+source_updated: "2026-11-24T10:25:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -26,7 +26,7 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [differential-effects-across-learner-groups, equity-in-ai-education, generative-ai, culturally-relevant-pedagogy, ai-literacy, higher-ed, k-12, inclusive-learning, technology-acceptance-model, benchmark]
-connected_articles: [genai-assessment-african-higher-education-review-2026, adeniranye-ai-integration-nigerian-higher-education-2026, nguyen-genai-global-south-review-2026, socio-cognitive-genai-adoption-engineering-2026, connected-ai-lesson-planning-vietnam, iks-instruct-dataset-indian-knowledge, nsmq-riddles-science-math-benchmark, genai-minoritized-knowledges-disability, llm-cultural-relevance-k12, genai-integration-constructivist-higher-ed-bangladesh-2026, khlaif-assistive-genai-visually-impaired-2026, culturally-aware-student-stress-chatbot-2026, el-salvador-ai-tutoring-selection-claim-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, ai-ethical-awareness-ghana-students-2026, teachers-contextual-ethical-reasoning-ai-2026, gouroubera-genai-benin-2026]
+connected_articles: [genai-assessment-african-higher-education-review-2026, adeniranye-ai-integration-nigerian-higher-education-2026, nguyen-genai-global-south-review-2026, socio-cognitive-genai-adoption-engineering-2026, connected-ai-lesson-planning-vietnam, iks-instruct-dataset-indian-knowledge, nsmq-riddles-science-math-benchmark, genai-minoritized-knowledges-disability, llm-cultural-relevance-k12, genai-integration-constructivist-higher-ed-bangladesh-2026, khlaif-assistive-genai-visually-impaired-2026, culturally-aware-student-stress-chatbot-2026, el-salvador-ai-tutoring-selection-claim-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, ai-ethical-awareness-ghana-students-2026, teachers-contextual-ethical-reasoning-ai-2026, gouroubera-genai-benin-2026, ma-ai-medical-education-lmic-2026]
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -38,7 +38,7 @@ connected_articles: [genai-assessment-african-higher-education-review-2026, aden
 - Если система ИИ хорошо работает на бенчмарк-тестах, построенных из западных, англоязычных данных, насколько вы можете быть уверены, что она будет работать столь же хорошо для ваших студентов? Что вы хотели бы проверить, прежде чем доверить ей в вашем собственном контексте?
 - Рассмотрите инструмент обучения, обучающие данные и метрики оценки которого были разработаны в Глобальном Севере. Какие предположения о языке, традициях знания и образовательных реальностях он может молча кодировать, — и кого они, скорее всего, будут искажать?
 - Когда изучается внедрение ИИ, чьи классы и институты, как правило, доминируют в базе доказательств? Как это может искажать то, что мы думаем, что знаем о том, «работает» ли ИИ в образовании?
-- Страница аргументирует в пользу трактовки живой эпистемологии обучающихся и их сообществ как авторитетной, а не только как дополнений к западным моделям. Что потребовалось бы для того, чтобы ваша собственная практика или исследование, связанные с ИИ, центрировали локальное знание, а не импортировали его откуда-то ещё?
+- Живую эпистемологию обучающихся и их сообществ следует трактовать как авторитетную, а не просто как дополнение к западным моделям. Что потребовалось бы для того, чтобы ваша собственная практика или исследование, связанные с ИИ, центрировали локальное знание, а не импортировали его откуда-то ещё?
 - Ресурсные ограничения — это повторяющаяся тема в контекстах Глобального Юга. Каким образом обещание недорогой, масштабируемой поддержки ИИ может и закрывать, и расширять существующие разрывы в возможностях, в зависимости от того, как она спроектирована и развёрнута?
 - Как вы могли бы определить, действительно ли технология «внедрялась» в конкретной обстановке потому, что она соответствовала местным условиям, — или потому, что предполагалось, что она переносима? Какие доказательства различали бы эти два случая?
 
@@ -63,6 +63,7 @@ connected_articles: [genai-assessment-african-higher-education-review-2026, aden
 - **Проектирование для местных стрессоров в условиях ресурсных ограничений:** Bashir и Afzal (2026) строят [[culturally-aware-student-stress-chatbot-2026|Sukoon]] как ответ Глобального Юга на документированное несоответствие — чат-боты психического здоровья на [[conversational-ai|разговорном ИИ]], обученные в основном на западных наборах данных и преимущественно на английском языке, тогда как пакистанские студенты одновременно сталкиваются с учебными, финансовыми, семейными и реляционными стрессорами и часто не могут поднимать эмоциональные трудности с [[parents-and-families|родителями]], [[teacher-role|преподавателями]] или сокурсниками из-за стигмы. Практические ограничения авторов столь же поучительны, как и их модель: [[open-source]] [[llm]] с бесплатным доступом через размещённый API для низких требований к ресурсам, лёгкое развёртывание на Flask для региональных университетов, «инструменты доступны, но часто дороги» указано как барьер, и неравный доступ к платным моделям отмечен как общий риск зависимости. Они также отмечают, что классификатор был обучен на общедоступном наборе данных, нерепрезентативном для пакистанских студентов, и обязуются собрать локальные данные DASS-21, прежде чем делать выводы о популяции.
 - **Тонкие и инструмент-специфичные доказательства по оцениванию из высшего образования Африки:** [[genai-assessment-african-higher-education-review-2026|систематический обзор по PRISMA 2020]] эмпирических исследований, опубликованных между 2023 и 2025 годами, нашёл лишь десять исследований, сконцентрированных в Нигерии и Южной Африке и проведённых почти исключительно на ChatGPT, поэтому то, что известно о реконструировании оценивания для генеративного ИИ в высшем образовании Африки, опирается на исследования малых выборок, отдельных институтов и [[self-report-measures|самоотчётов]], а не на измеренные [[learning-gains|приросты в обучении]] — авторы обзора формулируют свои рекомендации как направления, а не как установившиеся эффекты.
 - **Справедливость — это наименее изученное измерение во всём регионе.** [[meta-analysis-systematic-review|Обзорный анализ]] (scoping review) по PRISMA-ScR 75 исследований Глобального Юга (2022–2025) обнаружил, что справедливость является наименее изученной из его пяти областей, несмотря на её центральность для инклюзивного образования, и сообщил о разрыве между заявленными этическими позициями студентов и их поведением ([[nguyen-genai-global-south-review-2026|Nguyen & Perkins, 2026]]).
+- **База доказательств по медицинскому образованию сосредоточена в двух странах.** Обзорный анализ (scoping review) ИИ в медицинском образовании в странах с низким и средним уровнем дохода отсеял 8 136 записей до 33 исследований, из которых лишь четыре пришлись на страны с низким уровнем дохода, а наибольшее число дали Китай и Индия ([[ma-ai-medical-education-lmic-2026|Ma et al. (2026)]]). Авторы называют свой [[research-methods-aied|поисковый дизайн]] только на английском языке вероятной причиной этого дисбаланса и отказываются ранжировать страны по национальному уровню внедрения ИИ, поскольку политические условия и государственные инвестиции оценивались непоследовательно.
 
 ## Следствия
 
