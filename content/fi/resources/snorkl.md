@@ -33,7 +33,7 @@ connected_concepts: [formative-assessment, ai-feedback-quality, feedback, multim
 
 ## Mitä sillä voi tehdä
 
-Opiskelijat tallentavat ääniselityksen piirtäessään valkotaululle. Palaute palaa sekunneissa siihen [[multimodal|multimodaaliseen]] vastaukseen. Opettajat luovat omia aktiviteettejaan tai ammentavat standardeihin linjatusta kirjastosta, joten palautekriteerit seuraavat opetussuunnitelmaa eivätkä toimittajan omaa: FAQ sanoo työkalun tukevan kaikkia K-12-oppiaineita ja -ikäryhmiä ja luettelee 64 palautekieltä, joko opiskelijan puhumana tai opettajan valitsemana. Opettajan kojelauta nostaa esiin luokkatason kuvioita, kuten yleisiä väärinkäsityksiä ja esimerkkisuorituksia; tehtävät lähtevät LMS-linkkinä tai liittymiskoodilla, ja kirjautuminen tapahtuu Googlella, Microsoftilla tai Cleverillä.
+Opiskelijat tallentavat ääniselityksen piirtäessään valkotaululle. Palaute palaa sekunneissa siihen [[multimodal|multimodaaliseen]] vastaukseen. Opettajat luovat omia aktiviteettejaan tai ammentavat standardeihin linjatusta kirjastosta, joten palautekriteerit seuraavat opetussuunnitelmaa eivätkä toimittajan omaa: FAQ sanoo työkalun tukevan kaikkia K-12-oppiaineita ja -ikäryhmiä ja luettelee 64 palautekieltä, joko opiskelijan puhumana tai opettajan valitsemana. Opettajan kojelauta nostaa esiin luokkatason kuvioita, kuten yleisiä väärinkäsityksiä ja [[rubrics|esimerkkisuorituksia]]; tehtävät lähtevät LMS-linkkinä tai liittymiskoodilla, ja kirjautuminen tapahtuu Googlella, Microsoftilla tai Cleverillä.
 
 ## Kenelle se on tarkoitettu
 

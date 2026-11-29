@@ -31,7 +31,7 @@ A válasz szűkebb annál, mint amit a legtöbb termékspecifikáció feltétele
 
 **1.** Írja le, mit dönt el a rendszer, és mit dönt el a tanár. Ez a határvonal lesz az architektúra.
 
-**2.** Többfordulós, szakterület-tudatos interakciót értékeljen valódi [[curriculum-design|tananyagon]], ne egyetlen promptot egy általános biztonsági rubrika ellen.
+**2.** Többfordulós, szakterület-tudatos interakciót értékeljen valódi [[curriculum-design|tananyagon]], ne egyetlen promptot egy általános biztonsági [[rubrics|rubrika]] ellen.
 
 **3.** A válaszokat jóváhagyott tartalomra alapozza, és az ellenőrző komponenst tartsa külön a beszélgetéstől.
 

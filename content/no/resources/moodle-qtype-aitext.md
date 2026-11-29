@@ -34,7 +34,7 @@ connected_concepts: [automated-essay-scoring, ai-feedback-quality, formative-ass
 
 *Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare.*
 
-De fleste AI-integrasjoner for quiz sender hvert svar til et fast vurderingskall. Denne Moodle-spørsmålstypen gjør det motsatte: underviseren skriver vurderingskriteriene. Hvert spørsmål bærer en **prompt** som forteller modellen hvordan svaret skal evalueres, og et valgfritt **vurderingsskjema** som beskriver hvordan poeng gis, slik at en oppgave som «skriv en setning i preteritum» kan angi ti poeng for ingen feil, null for brutt grammatikk og ett poengs trekk per skrivefeil. Modellen returnerer en poengsum og [[feedback|tilbakemelding]], og en underviser kan se tilbakemeldingen ved siden av svaret når den vurderer for hånd.
+De fleste AI-integrasjoner for quiz sender hvert svar til et fast vurderingskall. Denne Moodle-spørsmålstypen gjør det motsatte: underviseren skriver [[rubrics|vurderingskriteriene]]. Hvert spørsmål bærer en **prompt** som forteller modellen hvordan svaret skal evalueres, og et valgfritt **vurderingsskjema** som beskriver hvordan poeng gis, slik at en oppgave som «skriv en setning i preteritum» kan angi ti poeng for ingen feil, null for brutt grammatikk og ett poengs trekk per skrivefeil. Modellen returnerer en poengsum og [[feedback|tilbakemelding]], og en underviser kan se tilbakemeldingen ved siden av svaret når den vurderer for hånd.
 
 ## Hva du kan gjøre med den
 

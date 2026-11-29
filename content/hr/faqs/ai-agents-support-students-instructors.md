@@ -24,7 +24,7 @@ ai_assist:
 
 Demonstracija dobavljača traje četrdeset minuta. Agent čita izvedbeni plan, sastavlja nacrt provjere znanja za sljedeći tjedan, označava troje studenata koji nisu otvorili tekst i nudi da im pošalje e-poštu. Vaš prorektor želi odluku o licenciji do kraja mjeseca.
 
-[[agentic-ai|Agent]] planira, poziva alate, drži kontekst, dijeli rad na podzadatke i prilagođava se kroz izmjene, što je više nego što čini [[conversational-ai|chatbot]]. Studentske i nastavničke uloge koje to otvara stvarne su. Dokazi ne pokazuju da više autonomije proizvodi više učenja: u jedinoj ovdje izravno uspoređenoj studiji agent i chatbot bili su izjednačeni. Stavite autonomiju tamo gdje osoba provjerava rezultat, zadržite planiranje kod učenika i ocijenite kvalitetu poučavanja prema vlastitoj rubrici.
+[[agentic-ai|Agent]] planira, poziva alate, drži kontekst, dijeli rad na podzadatke i prilagođava se kroz izmjene, što je više nego što čini [[conversational-ai|chatbot]]. Studentske i nastavničke uloge koje to otvara stvarne su. Dokazi ne pokazuju da više autonomije proizvodi više učenja: u jedinoj ovdje izravno uspoređenoj studiji agent i chatbot bili su izjednačeni. Stavite autonomiju tamo gdje osoba provjerava rezultat, zadržite planiranje kod učenika i ocijenite kvalitetu poučavanja prema vlastitoj [[rubrics|rubrici]].
 
 ## Kratka verzija
 

@@ -27,7 +27,7 @@ connected_concepts: [automated-assessment, assessment-validity, benchmark]
 
 *Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker.*
 
-GradeBench stelt een gerichte, nuttige vraag over [[automated-assessment|geautomatiseerde beoordeling]]: als een student een handgeschreven antwoord geeft, de docent een rubric heeft, er een referentieoplossing is en de docent bepaalde rubricitems heeft geselecteerd, selecteert een frontiermodel dan dezelfde items? De gouden labels zijn echte rubricselecties van docenten en onderwijsassistenten uit tentamens en quizzes, niet opnieuw beoordeelde modeluitvoer.
+GradeBench stelt een gerichte, nuttige vraag over [[automated-assessment|geautomatiseerde beoordeling]]: als een student een handgeschreven antwoord geeft, de docent een [[rubrics|rubric]] heeft, er een referentieoplossing is en de docent bepaalde rubricitems heeft geselecteerd, selecteert een frontiermodel dan dezelfde items? De gouden labels zijn echte rubricselecties van docenten en onderwijsassistenten uit tentamens en quizzes, niet opnieuw beoordeelde modeluitvoer.
 
 ## Wat u ermee kunt doen
 

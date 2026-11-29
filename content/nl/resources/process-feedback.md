@@ -33,7 +33,7 @@ connected_concepts: [academic-integrity, metacognition, writing-education, self-
 
 ## Wat u ermee kunt doen
 
-Een docent kan een verslag bekijken voor één student of er honderden tegelijk laden vanuit een docentendashboard, en studenten kunnen hun eigen verslagen bekijken en erop [[metacognition|reflecteren]]. Het werkt in Google Docs via een browserextensie, in de eigen schrijfruimte van het project, en in LMS-editors zoals Canvas, met beschikbare LTI-integratie; een verslag kan ook als pdf worden gedownload en op elk platform worden geüpload. Het project publiceert reflectievragen om de zelfbeoordeling van studenten te begeleiden, richtlijnen voor het lezen van patronen in AI-gebruik, en docentengidsen.
+Een docent kan een verslag bekijken voor één student of er honderden tegelijk laden vanuit een docentendashboard, en studenten kunnen hun eigen verslagen bekijken en erop [[reflection|reflecteren]]. Het werkt in Google Docs via een browserextensie, in de eigen schrijfruimte van het project, en in LMS-editors zoals Canvas, met beschikbare LTI-integratie; een verslag kan ook als pdf worden gedownload en op elk platform worden geüpload. Het project publiceert reflectievragen om de zelfbeoordeling van studenten te begeleiden, richtlijnen voor het lezen van patronen in AI-gebruik, en docentengidsen.
 
 ## Voor wie het is
 

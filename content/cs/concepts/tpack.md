@@ -30,8 +30,6 @@ connected_articles: [riandi-chatbot-tpack-ecopedagogy-green-energy-2026, ai-lite
 
 > **Technologické [[pedagogy|pedagogické]] obsahové znalosti (TPACK)** — rámec (Mishra & Koehler, 2006) popisující integrované znalosti, které učitelé potřebují k efektivnímu využívání technologií ve výuce: souhru technologické znalosti (TK), pedagogické znalosti (PK) a obsahové znalosti (CK) a jejich průsečíků. V éře AI byl TPACK rozšířen na **AI-TPACK** / **GenAI-TPACK**, které modelují, jak učitelé integrují generativní AI do výuky v oboru. Je to dominantní teoretická optika pro pochopení toho, jak je strukturována [[teacher-ai-competency|kompetence pedagogů v oblasti AI]] a jak se buduje prostřednictvím [[educational-development|profesního rozvoje]].
 
-Ta dominance je však částečně artefaktem vyhledávání: v PRISMA [[meta-analysis-systematic-review|scoping review]] 195 studií učitelského vzdělávání podporovaného technologiemi byly digitální kompetence, TPACK a DigCompEdu explicitními vyhledávacími deskriptory, takže podíl 46,5 % kompetenčních rámců popisuje získaný korpus, nikoli obor ([[digital-competence-ai-responsive-pedagogy-2026|Patiño Hernández et al. (2026)]]).
-
 ## Otázky k zamyšlení
 
 - TPACK tvrdí, že efektivní výuka s technologiemi není součtem oddělených dovedností (znát svůj předmět + znát výuku + znát nástroj), ale součinem jejich souhry. Vzpomeňte si na hodinu, která s technologií skutečně fungovala. Které kombinace obsahových, pedagogických a technologických znalostí — nikoli některá sama — v ní odváděly práci?
@@ -59,6 +57,7 @@ TPACK tvrdí, že efektivní integrace technologií není součtem oddělených 
 
 - **Rámec dominuje oboru jako výchozí volba a je natahován, aby se vešel.** V přehledu 78 studií [[learning-design|instručního designu]] podporovaného AI vedeném podle PRISMA použilo nějaký pojmenovaný kompetenční rámec jen 19 studií — a TPACK a jeho varianty tvořily **17 z těchto 19**, využívané produktivně jako analytická optika, ale natažené za svůj původní rozsah, protože TPACK nebyl navržen pro schopnosti specifické pro AI. Účelově stavěné rozšíření jsou proto vzácná: **Intelligent-TPACK se objevil jen v pěti studiích**, obvykle ve spojení s [[ai-literacy|gramotností v oblasti AI]] kvůli vývojové progresi ([[spyropoulou-genai-instructional-design-systematic-review-2026|Spyropoulou & Kameas, 2026]]).
 - **Výzkum postupuje bez teorie, zatímco politické rámce zůstávají neotestované.** Tentýž přehled zjistil, že **76 % studií odvozovalo kompetence z praxe bez jakéhokoli teoretického mapování**, a ani DigCompEdu, ani UNESCO rámec kompetencí AI pro učitele nebyl v žádné z 78 studií použit jako analytický rámec — rozpojení běžící oběma směry, protože empirická práce nehromadí sdílený slovník a rámce určené k vedení praxe zůstávají v tomto kontextu empiricky neotestované.
+- Ta dominance je však částečně artefaktem vyhledávání: v PRISMA [[meta-analysis-systematic-review|scoping review]] 195 studií učitelského vzdělávání podporovaného technologiemi byly digitální kompetence, TPACK a DigCompEdu explicitními vyhledávacími deskriptory, takže podíl 46,5 % kompetenčních rámců popisuje získaný korpus, nikoli obor ([[digital-competence-ai-responsive-pedagogy-2026|Patiño Hernández et al. (2026)]]).
 
 ## AI-TPACK a GenAI-TPACK
 

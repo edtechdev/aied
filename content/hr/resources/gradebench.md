@@ -27,7 +27,7 @@ connected_concepts: [automated-assessment, assessment-validity, benchmark]
 
 *Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*
 
-GradeBench postavlja usko, korisno pitanje o [[automated-assessment|automatiziranom ocjenjivanju]]: s obzirom na studentov rukom pisani odgovor, nastavnikovu rubriku, referentno rješenje i stavke rubrike koje je nastavnik doista odabrao, odabire li vrhunski model iste stavke? Zlatne oznake stvarni su odabiri nastavnika i asistenata u rubrikama s ispita i kvizova, a ne ponovno ocijenjeni izlaz modela.
+GradeBench postavlja usko, korisno pitanje o [[automated-assessment|automatiziranom ocjenjivanju]]: s obzirom na studentov rukom pisani odgovor, nastavnikovu [[rubrics|rubriku]], referentno rješenje i stavke rubrike koje je nastavnik doista odabrao, odabire li vrhunski model iste stavke? Zlatne oznake stvarni su odabiri nastavnika i asistenata u rubrikama s ispita i kvizova, a ne ponovno ocijenjeni izlaz modela.
 
 ## Što možete raditi s tim
 

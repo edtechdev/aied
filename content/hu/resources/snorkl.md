@@ -33,7 +33,7 @@ A **Snorkl** K–12-es tantermi eszköz, amely arra kéri a diákokat, hogy magy
 
 ## Mire használható
 
-A diákok hangos magyarázatot vesznek fel, miközben a táblára rajzolnak. A visszajelzés másodperceken belül megérkezik erre a [[multimodal|multimodális]] válaszra. A tanárok saját tevékenységeket készítenek, vagy egy standardokhoz igazított könyvtárból merítenek, így a visszajelzési szempontok a tananyagot követik, nem a szállítót: a GYIK szerint az eszköz minden K–12-es tantárgyat és életkort támogat, és 64 nyelvet sorol fel a visszajelzéshez, akár a diák beszélt nyelvén, akár a tanár által választott nyelven. A tanári irányítópult osztályszintű mintákat hoz felszínre, például gyakori tévképzeteket és mintamegoldásokat; a feladatok LMS-linkkel vagy csatlakozási kóddal mennek ki, Google-, Microsoft- vagy Clever-bejelentkezéssel.
+A diákok hangos magyarázatot vesznek fel, miközben a táblára rajzolnak. A visszajelzés másodperceken belül megérkezik erre a [[multimodal|multimodális]] válaszra. A tanárok saját tevékenységeket készítenek, vagy egy standardokhoz igazított könyvtárból merítenek, így a visszajelzési szempontok a tananyagot követik, nem a szállítót: a GYIK szerint az eszköz minden K–12-es tantárgyat és életkort támogat, és 64 nyelvet sorol fel a visszajelzéshez, akár a diák beszélt nyelvén, akár a tanár által választott nyelven. A tanári irányítópult osztályszintű mintákat hoz felszínre, például gyakori tévképzeteket és [[rubrics|mintamegoldásokat]]; a feladatok LMS-linkkel vagy csatlakozási kóddal mennek ki, Google-, Microsoft- vagy Clever-bejelentkezéssel.
 
 ## Kinek szól
 

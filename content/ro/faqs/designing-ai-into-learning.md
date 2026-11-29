@@ -85,7 +85,7 @@ Dispozitivele sunt guvernate de un criteriu de formare versus [[cognitive-offloa
 
 ## Verifică dacă alinierea este reală
 
-[[mcinnes-salvaging-constructive-alignment-genai-2026|Analiza de discurs a lui McInnes și colegii]] pe 14 materiale de îndrumare pentru învățământ superior avertizează că sfaturile formulate în termeni de eficiență, cum ar fi folosirea IA generativă ca să redactezi rezultate, rubrici și planuri de curs, produc [[assessment|aliniere]] care pare aliniată neglijând jumătatea constructivă. Rezultatele, activitățile și evaluările sunt generate ca elemente discrete, nu ca elemente interdependente.
+[[mcinnes-salvaging-constructive-alignment-genai-2026|Analiza de discurs a lui McInnes și colegii]] pe 14 materiale de îndrumare pentru învățământ superior avertizează că sfaturile formulate în termeni de eficiență, cum ar fi folosirea IA generativă ca să redactezi rezultate, [[rubrics|rubrici]] și planuri de curs, produc [[assessment|aliniere]] care pare aliniată neglijând jumătatea constructivă. Rezultatele, activitățile și evaluările sunt generate ca elemente discrete, nu ca elemente interdependente.
 
 Remediul lor este resecvenționarea. Educatorii ar trebui să înțeleagă alinierea constructivă suficient de bine încât să dirijeze, să interogeze și să respingă rezultatele IA înainte de a delega orice parte din ea, pentru că acceptarea unei suprafețe plauzibile este același eșec evaluativ împotriva căruia îi avertizează cadrele didactice pe studenți. Acolo unde se folosește IA, ei argumentează pentru sisteme limitate instituțional, [[rag|cu regăsire augmentată]], configurate în jurul politicii și standardelor locale de calitate, nu în jurul valorilor implicite generice antrenate pe internet.
 

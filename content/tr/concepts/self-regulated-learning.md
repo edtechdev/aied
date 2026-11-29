@@ -38,7 +38,7 @@ connected_articles: [futterer-srl-genai-support-rct-2026, zhang-ai-self-regulate
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-> Öz düzenlemeli öğrenme (SRL), öğrenenleri bilişsel ve davranışsal eylemlerini başarılı bir biçimde şekillendirebilen ve geliştirebilen etkin katılımcılar olarak tanımlar. YZ araçları SRL gelişimini [[scaffolding|iskeleleyebilir]] ya da uzmanlığı inşa eden düzenleyici talepleri ortadan kaldırarak istemeden ona kısa devre yaptırabilir.([[scheu-mobile-chatbot-journaling-motivation-2026|Scheu, 2026]])([[stanford-evidence-base-ai-k12-2026|Walker, 2026]]) Boylamsal kanıtlar ayrımı keskinleştirir: bir YZ aracı çevresinde yansıtıcı kullanım [[critical-thinking|eleştirel düşünmeyi]] (β = 0,43) öngördü, bilgi kazanımını öngörmedi; araca erişimin tek başına ikisini de değiştirmedi.([[melanou-genai-learning-dynamics-longitudinal-2026|Melanou et al., 2026]])
+> Öz düzenlemeli öğrenme (SRL), öğrenenleri bilişsel ve davranışsal eylemlerini başarılı bir biçimde şekillendirebilen ve geliştirebilen etkin katılımcılar olarak tanımlar. YZ araçları SRL gelişimini [[scaffolding|iskeleleyebilir]] ya da uzmanlığı inşa eden düzenleyici talepleri ortadan kaldırarak istemeden ona kısa devre yaptırabilir.([[scheu-mobile-chatbot-journaling-motivation-2026|Scheu, 2026]])([[stanford-evidence-base-ai-k12-2026|Walker, 2026]]) [[longitudinal-research|Boylamsal]] kanıtlar ayrımı keskinleştirir: bir YZ aracı çevresinde yansıtıcı kullanım [[critical-thinking|eleştirel düşünmeyi]] (β = 0,43) öngördü, bilgi kazanımını öngörmedi; araca erişimin tek başına ikisini de değiştirmedi.([[melanou-genai-learning-dynamics-longitudinal-2026|Melanou et al., 2026]])
 
 ## Üzerinde düşünülmesi gereken sorular
 

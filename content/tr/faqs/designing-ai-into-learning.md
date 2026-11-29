@@ -99,7 +99,7 @@ Aygıtlar, oluşum ile [[cognitive-offloading|yük boşaltma]] arasındaki bir �
 
 ## Hizalamanın gerçek olduğunu denetleyin
 
-[[mcinnes-salvaging-constructive-alignment-genai-2026|McInnes ve arkadaşlarının]] 14 yükseköğretim rehberi üzerindeki söylem analizi, üretken YZ'yi öğrenme çıktıları, rubrikler ve kurs ana hatları taslaklaştırmak için kullanmak gibi verimlilik çerçeveli tavsiyelerin, yapıcı yarıyı ihmal ederken hizalı görünen bir [[assessment|hizalama]] ürettiği uyarısını yapar. Çıktılar, etkinlikler ve değerlendirmeler birbirine bağımlı maddeler olarak değil ayrık maddeler olarak üretilir.
+[[mcinnes-salvaging-constructive-alignment-genai-2026|McInnes ve arkadaşlarının]] 14 yükseköğretim rehberi üzerindeki söylem analizi, üretken YZ'yi öğrenme çıktıları, [[rubrics|rubrik]]ler ve kurs ana hatları taslaklaştırmak için kullanmak gibi verimlilik çerçeveli tavsiyelerin, yapıcı yarıyı ihmal ederken hizalı görünen bir [[assessment|hizalama]] ürettiği uyarısını yapar. Çıktılar, etkinlikler ve değerlendirmeler birbirine bağımlı maddeler olarak değil ayrık maddeler olarak üretilir.
 
 Çareleri yeniden sıralamadır. Eğitimciler, yapıcı hizalamayı, YZ çıktısının herhangi bir parçasını devretmeden önce onu yönlendirecek, sorgulayacak ve reddedecek kadar iyi anlamalıdır; çünkü inandırıcı bir yüzeyi kabul etmek, öğretim elemanlarının öğrencileri uyardığı değerlendirme hatasının aynısıdır. YZ'nin kullanıldığı yerlerde, genel internetle eğitilmiş varsayılanlar yerine yerel politikaya ve kalite standartlarına göre yapılandırılmış, kurumsal olarak sınırlandırılmış [[rag|geri getirimle desteklenmiş]] sistemleri savunurlar.
 

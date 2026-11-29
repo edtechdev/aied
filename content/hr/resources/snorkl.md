@@ -33,7 +33,7 @@ connected_concepts: [formative-assessment, ai-feedback-quality, feedback, multim
 
 ## Što možete raditi s tim
 
-Studenti snimaju glasovno objašnjenje dok crtaju na ploči. Povratna informacija vraća se u nekoliko sekundi na taj [[multimodal]] odgovor. Nastavnici izrađuju vlastite aktivnosti ili crpe iz knjižnice onih usklađenih sa standardima, pa kriteriji povratne informacije slijede kurikul, a ne dobavljača: česta pitanja kažu da alat podržava sve predmete i uzraste u K-12 te navodi 64 jezika za povratnu informaciju, bilo na jeziku koji učenik govori bilo na onom koji nastavnik odabere. Nastavnička nadzorna ploča iznosi obrasce na razini razreda, poput čestih zabluda i primjernih radova; zadaci se šalju poveznicom u LMS-u ili kodom za pridruživanje, uz prijavu preko Googlea, Microsofta ili Clevera.
+Studenti snimaju glasovno objašnjenje dok crtaju na ploči. Povratna informacija vraća se u nekoliko sekundi na taj [[multimodal]] odgovor. Nastavnici izrađuju vlastite aktivnosti ili crpe iz knjižnice onih usklađenih sa standardima, pa kriteriji povratne informacije slijede kurikul, a ne dobavljača: česta pitanja kažu da alat podržava sve predmete i uzraste u K-12 te navodi 64 jezika za povratnu informaciju, bilo na jeziku koji učenik govori bilo na onom koji nastavnik odabere. Nastavnička nadzorna ploča iznosi obrasce na razini razreda, poput čestih zabluda i [[rubrics|primjernih radova]]; zadaci se šalju poveznicom u LMS-u ili kodom za pridruživanje, uz prijavu preko Googlea, Microsofta ili Clevera.
 
 ## Za koga je
 

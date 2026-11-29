@@ -1,7 +1,7 @@
 ---
 title: 可用性研究
 created: "2026-08-24T02:15:00-04:00"
-updated: "2026-11-18T03:14:49-05:00"
+updated: "2026-11-29T14:11:12-05:00"
 type: concept
 connected_faqs: [designing-educational-ai-software]
 research_method: [system development, user study, interviews]
@@ -9,10 +9,14 @@ page_kind: [evaluation]
 confidence: high
 methods: [usability-research]
 translation_of: concepts/usability-research
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -55,7 +59,7 @@ connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivem
 - **人机与 [[conversational-ai|对话式 AI]]互动。** [[icub-humanoid-storytelling-llm-hri-2025|The humanoid storytelling study]] 是对 [[llm|大语言模型（LLM）]] 驱动互动的明确可用性研究；[[conversational-ai-agents-umbrella-review-2026|an umbrella review of conversational AI agents]] 将可用性与互动质量识别为一个反复出现的主题。
 - **设计与精化。** 可用性发现反馈给迭代式设计（见 [[design-thinking|设计思维]] 与 [[learning-design|学习设计]]），在效能测试之前或与之并行改进工具。
 - **一件工具跨情境，及其局限的上限。** [[mendonca-llm-feedback-perceived-usefulness-programming-2026|Mendonça et al. (2026)]] 在领域、任务与工具保持不变的情况下让教育水平变化，因此 144 名学生对 893 条反馈答案和 237 份报告的评价比较的是情境而非学科——只有感知准确率跨水平有别。该研究也指出了这类用户评价的局限：72.2 到 86.4 百分比的学生平均至少给 4 分（满分 5 分），且作者声明其不显著差异不能确立等价，因为没有预先设定边际。
-- **评分者设计被报告为发现的一部分。** [[bespoke-industry-personalized-lecture-videos-2026|Puech et al. (2026)]] 让 25 位领域匹配的专家按锚定于"一堂标准 [[online-teaching-and-learning|MOOC]] 讲座的质量"的评分标准评判 92 个重新生成的讲座，给每个视频指派单一评审（k = 1），以把专家小组铺开到语料的更多部分，而非收集重复评分。这一取舍被建模而非隐藏：一个随机截距模型把约 35 百分比的残差方差归于评审者（ICC = 0.35），且区间按评审者聚类——这样，一个专家小组才能诚实地报告"87 百分比达到或超过门槛"并给出区间。
+- **评分者设计被报告为发现的一部分。** [[bespoke-industry-personalized-lecture-videos-2026|Puech et al. (2026)]] 让 25 位领域匹配的专家按锚定于"一堂标准 [[online-teaching-and-learning|MOOC]] 讲座的质量"的[[rubrics|评分标准]]评判 92 个重新生成的讲座，给每个视频指派单一评审（k = 1），以把专家小组铺开到语料的更多部分，而非收集重复评分。这一取舍被建模而非隐藏：一个随机截距模型把约 35 百分比的残差方差归于评审者（ICC = 0.35），且区间按评审者聚类——这样，一个专家小组才能诚实地报告"87 百分比达到或超过门槛"并给出区间。
 
 ## 与其他研究家族的关系
 

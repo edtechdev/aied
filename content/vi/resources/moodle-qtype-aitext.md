@@ -34,7 +34,7 @@ connected_concepts: [automated-essay-scoring, ai-feedback-quality, formative-ass
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
 
-Phần lớn tích hợp trắc nghiệm AI gửi mọi câu trả lời tới một lệnh chấm cố định. Kiểu câu hỏi Moodle này làm ngược lại: giảng viên viết tiêu chí chấm. Mỗi câu hỏi mang một **prompt** nói cho mô hình biết đánh giá câu trả lời thế nào và một **thang chấm** tùy chọn mô tả cách trao điểm, nên một mục "viết một câu ở thì quá khứ" có thể quy định mười điểm nếu không có lỗi, không điểm nếu ngữ pháp hỏng, và trừ một điểm mỗi lỗi chính tả. Mô hình trả về điểm và [[feedback|phản hồi]], và giảng viên có thể thấy phản hồi đó bên cạnh câu trả lời khi chấm tay.
+Phần lớn tích hợp trắc nghiệm AI gửi mọi câu trả lời tới một lệnh chấm cố định. Kiểu câu hỏi Moodle này làm ngược lại: giảng viên viết [[rubrics|tiêu chí chấm]]. Mỗi câu hỏi mang một **prompt** nói cho mô hình biết đánh giá câu trả lời thế nào và một **thang chấm** tùy chọn mô tả cách trao điểm, nên một mục "viết một câu ở thì quá khứ" có thể quy định mười điểm nếu không có lỗi, không điểm nếu ngữ pháp hỏng, và trừ một điểm mỗi lỗi chính tả. Mô hình trả về điểm và [[feedback|phản hồi]], và giảng viên có thể thấy phản hồi đó bên cạnh câu trả lời khi chấm tay.
 
 ## Bạn có thể làm gì với nó
 

@@ -30,7 +30,7 @@ connected_concepts: [ai-literacy, learning-design, generative-ai, rag, human-in-
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
 
-**Playlab** to platforma twórców, na której edukatorzy budują własne aplikacje SI, zamiast wybierać z cudzego szablonu. Aplikacja jest [[rag|oparta na własnym programie nauczania]], rubrykach i źródłach, a nie na ogólnej wiedzy modelu, działa na wybranym modelu (Anthropic, OpenAI, Google, Meta) z widocznym kosztem podczas budowy i może korzystać z wcześniej zmapowanych [[knowledge-graph|grafów wiedzy]] dla Illustrative Mathematics, OpenSciEd, standardów stanowych i OER Commons.
+**Playlab** to platforma twórców, na której edukatorzy budują własne aplikacje SI, zamiast wybierać z cudzego szablonu. Aplikacja jest [[rag|oparta na własnym programie nauczania]], [[rubrics|rubryk]]ach i źródłach, a nie na ogólnej wiedzy modelu, działa na wybranym modelu (Anthropic, OpenAI, Google, Meta) z widocznym kosztem podczas budowy i może korzystać z wcześniej zmapowanych [[knowledge-graph|grafów wiedzy]] dla Illustrative Mathematics, OpenSciEd, standardów stanowych i OER Commons.
 
 ## Co można z nim zrobić
 

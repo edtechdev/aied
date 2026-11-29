@@ -24,7 +24,7 @@ ai_assist:
 
 Ukázka od dodavatele trvá čtyřicet minut. Agent přečte sylabus, navrhne kvíz na příští týden, označí tři studenty, kteří si neotevřeli četbu, a nabídne, že jim napíše. Vaše prorektorka chce rozhodnutí o licenci do konce měsíce.
 
-[[agentic-ai|Agent]] plánuje, volá nástroje, drží kontext, dělí práci na podúkoly a přizpůsobuje se napříč tahy, což je víc, než dělá [[conversational-ai|chatbot]]. Role na straně studenta a na straně instruktora, které to otevírá, jsou skutečné. Důkazy ale neukazují, že více autonomie produkuje více učení: v jediné studii s přímým srovnáním tady agent a chatbot skončili nerozhodně. Dejte autonomii tam, kde výstup kontroluje člověk, plánování nechte na studentovi a kvalitu výuky skórujte proti vlastní rubrice.
+[[agentic-ai|Agent]] plánuje, volá nástroje, drží kontext, dělí práci na podúkoly a přizpůsobuje se napříč tahy, což je víc, než dělá [[conversational-ai|chatbot]]. Role na straně studenta a na straně instruktora, které to otevírá, jsou skutečné. Důkazy ale neukazují, že více autonomie produkuje více učení: v jediné studii s přímým srovnáním tady agent a chatbot skončili nerozhodně. Dejte autonomii tam, kde výstup kontroluje člověk, plánování nechte na studentovi a kvalitu výuky skórujte proti vlastní [[rubrics|rubrice]].
 
 ## Stručně
 

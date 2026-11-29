@@ -36,7 +36,7 @@ Svaret, du kan give en kollega: i et asynkront kursus skal alt, hvad et klassev�
 
 **2.** Behold én uassisteret måling på enhver bedømmelse, der certificerer kompetence. Fastholdelsesgabet i befolkningsdataene nedenfor lukker sig, når overvågning er på plads.
 
-**3.** Brug [[asynchronous-oral-assessment-2026|asynkron mundtlig bedømmelse]], hvor indsatsen berettiger produktionsarbejdet: prompter just-in-time, korte optagelser, den studerende ikke kan revidere, rubrikker indlejret, transskriptioner genereret automatisk.
+**3.** Brug [[asynchronous-oral-assessment-2026|asynkron mundtlig bedømmelse]], hvor indsatsen berettiger produktionsarbejdet: prompter just-in-time, korte optagelser, den studerende ikke kan revidere, [[rubrics|rubrik]]ker indlejret, transskriptioner genereret automatisk.
 
 **4.** Konfigurér enhver AI, du leverer, til at give hints i stedet for svar, og indlejr den i kurset i stedet for at linke ud til noget generisk.
 

@@ -33,7 +33,7 @@ connected_concepts: [academic-integrity, metacognition, writing-education, self-
 
 ## Mitä sillä voi tehdä
 
-Opettaja voi katsella raporttia yhdestä opiskelijasta tai ladata satoja kerralla opettajan kojelaudalta, ja opiskelijat voivat katsella omia raporttejaan ja [[metacognition|reflektoida]] niitä. Se toimii Google Docsissa selainlaajennuksen kautta, projektin omassa kirjoitustilassa ja LMS-editorissa kuten Canvasissa, LTI-integraation ollessa saatavilla; raportin voi myös ladata PDF:nä ja ladata mille tahansa alustalle. Projekti julkaisee reflektiokehotteita opiskelijan itsearvioinnin ohjaamiseen, ohjeita tekoälyn käyttökuvioiden lukemiseen ja opettajanoppaita.
+Opettaja voi katsella raporttia yhdestä opiskelijasta tai ladata satoja kerralla opettajan kojelaudalta, ja opiskelijat voivat katsella omia raporttejaan ja [[reflection|reflektoida]] niitä. Se toimii Google Docsissa selainlaajennuksen kautta, projektin omassa kirjoitustilassa ja LMS-editorissa kuten Canvasissa, LTI-integraation ollessa saatavilla; raportin voi myös ladata PDF:nä ja ladata mille tahansa alustalle. Projekti julkaisee reflektiokehotteita opiskelijan itsearvioinnin ohjaamiseen, ohjeita tekoälyn käyttökuvioiden lukemiseen ja opettajanoppaita.
 
 ## Kenelle se on tarkoitettu
 

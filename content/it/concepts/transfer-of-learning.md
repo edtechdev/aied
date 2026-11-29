@@ -116,8 +116,6 @@ Il transfer dell'apprendimento si collega alla [[metacognition|metacognizione]] 
 
 ## Idee sbagliate comuni
 
-**"I guadagni nei compiti assistiti dall'IA dimostrano un apprendimento trasferibile."** Il pattern opposto è quello che il corpus trova: **tutti e cinque gli studi** della sintesi qui riportata mostrano un transfer **negativo o nullo** quando l'intervento è l'IA di uso generale — studenti di matematica delle superiori con voti di pratica più alti che ottengono **circa il 17% in meno** agli esami finali a libro chiuso, e uno studio sulla scrittura di saggi in cui l'**83% non è riuscito a ricordare** le proprie citazioni. La performance assistita immediata è la misura di transfer meno trasferibile disponibile.
-
 **"Se uno studente riesce a farlo con l'IA, allora sa farlo."** Questa è la definizione del fallimento, non la sua assenza. Il transfer richiede che la capacità sopravviva alla rimozione del supporto, e gli studi che ne testano la rimozione trovano che la capacità era nello strumento. Un discente che riesce a produrre un manufatto mentre il ragionamento viene svolto altrove è stato addestrato a un'abilità diversa: usare lo strumento.
 
 **"Il transfer viene da modelli più capaci."** Il transfer viene dalle condizioni che lo producono — la generalità della pratica, la variabilità dei contesti e la misura in cui il discente ha generato il ragionamento da sé. La capacità del modello alza il tetto della performance assistita e non fa nulla di particolare per ciò che rimane quando il modello non c'è.

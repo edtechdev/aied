@@ -78,12 +78,6 @@ A interseção da parceria pedagógica com a IA é uma das vertentes da área qu
 
 - **Cocriação em avaliação e IA.** Parcerias entre estudantes e equipe coavaliaram saídas geradas por IA em avaliações de curso e codesenharam critérios de avaliação, melhorando a compreensão dos benefícios e limites da IA e apoiando a [[self-regulated-learning|aprendizagem autorregulada]] ([[williams-ingle-assessment-co-creation-ai-2025|Williams and Ingle, 2025]]).
 
-- **Parceria para preservar a confiança pedagógica.** Diante da incerteza movida pela IA e da \"vergonha da IA\", práticas de parceria que nutrem a *confiança pedagógica* — uma relação de aprendizagem confiante e recíproca, aberta à incerteza e conavegada pelo diálogo — oferecem uma forma de sustentar o núcleo relacional da educação ([[matthews-five-guiding-principles-ai-sap-trust-2025|Matthews, 2025]]).
-
-- **Jovens como codesenhistas de sistemas de IA.** Abordagens de desenho participativo engajam estudantes historicamente minorizados como parceiros no desenho dos sistemas de IA que afetarão suas salas de aula, revelando os valores e os compromissos [[ethics|éticos]] dos estudantes ([[chang-co-designing-ai-youth-relational-privacy-2025|Chang, 2025]]).
-
-- **As realidades vividas dos estudantes como insumo de desenho.** Frameworks como a pedagogia emaranhada iluminam as realidades complexas e \"bagunçadas\" que os estudantes navegam com a IA, argumentando que a política e a orientação deveriam ser codesenhadas com os estudantes à luz de suas experiências vividas, em vez de impostas de cima ([[fawns-entangled-pedagogy-genai-students-2026|Fawns, 2026]]).
-
 Essas vertentes compartilham uma afirmação central: a de que as pessoas que viverão com a [[ai-education|IA na educação]] — os estudantes — precisam ser engajadas de forma significativa em moldá-la, ou as ferramentas, políticas e práticas resultantes correm o risco de não ser confiáveis, de ser iníquas ou de ser ineficazes.
 
 ## Relações com conceitos relacionados

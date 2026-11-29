@@ -27,7 +27,7 @@ connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedb
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
-> **RAG (검색 증강 생성)** — 정보 검색과 텍스트 생성을 결합하여, [[llm|LLM]]이 훈련 데이터에만 의존하지 않고 외부 지식 원천에 근거하여 응답할 수 있게 하는 AI 아키텍처입니다. 교육에서 RAG는 환각을 다루고, [[curriculum-design|커리큘럼]]에 근거한 튜터링을 가능하게 하며, 도메인 특정 [[intelligent-tutoring|AI 튜터]]에 동력을 제공합니다.
+> **RAG (검색 증강 생성)** — 정보 검색과 텍스트 생성을 결합하여, [[llm|LLM]]이 훈련 데이터에만 의존하지 않고 외부 지식 원천에 근거하여 응답할 수 있게 하는 AI 아키텍처입니다. 교육에서 RAG는 [[hallucination-risk|환각]]을 다루고, [[curriculum-design|커리큘럼]]에 근거한 튜터링을 가능하게 하며, 도메인 특정 [[intelligent-tutoring|AI 튜터]]에 동력을 제공합니다.
 
 ## 생각해 볼 질문들
 
@@ -52,11 +52,6 @@ connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedb
 - **커리큘럼에 근거한 검색은 시간에서 두각을 드러내지 못했습니다.** Aila는 Oak National Academy의 품질 검증된 커리큘럼 계획에서 검색하며, 그 시험에서 교사들은 비교 집단 수업 준비 시간의 0.76을 썼습니다([[roy-aila-lesson-planning-teacher-choices-2026|Roy et al., 2026]]). 보고서는 이를 일반 [[generative-ai|ChatGPT]] 시험의 0.69와 비슷하게 읽으므로, 검증된 커리큘럼 콘텐츠에 근거한 것이 두 집단을 구별한 요인이 아니었습니다.
 
 - **안내는 다이얼이고, 근거성은 선호를 얻지 못합니다.** [[levonian-safe-relevant-generative-chats-math-its-2025|Levonian 등(2025)]]은 교육자와 설계자 9명에게 RAG로 답한 수학 질문을 세 가지 프롬프트 안내 수준에 걸쳐 순위 매기게 했습니다. 낮은 안내 응답은 높은 안내보다 쌍대 선호에서 63.8%로 더 선호되었는데, 높은 안내가 가장 근거 있다고 인식되었음에도(0-2 척도에서 평균 0.90) 그랬습니다. 검색 문서 관련성은 인지된 근거성과 상관했지만(r = 0.56, p < 0.001) 선호와는 유의한 관계가 없었습니다. 근거 짓기는 튜터가 말하는 것을 형성하지, 학생이 그것을 선호하는지를 형성하지 않습니다.
-
-- **근거 짓기는 원천 검사만큼만 좋습니다:** 의도적으로 불일치시킨 원천 카드를 알아차린 참가자는 12명 중 1명뿐이었으므로, 출처 라벨은 검증의 초대가 아니라 권위의 인장처럼 작용할 수 있습니다([[veriforge-narrative-drafting-scaffolding-2026|Sun et al. (2026)]]).
-- **근거 짓기는 피드백이 어떻게 평가되는지를 개선했지, 학생이 그것으로 무엇을 하는지는 바꾸지 못했습니다.** AI 검토 도구에 검색을 더하자 두 대학원 글쓰기 코호트에서 지각된 품질(d = 0.45)과 유용성(d = 0.67)이 높아졌지만, 지각된 실행 가능성은 움직이지 않았습니다(d = −0.06)([[hughes-rag-ai-feedback-implementation-2026|Hughes 외(2026)]]).
-- **커리큘럼에 근거한 튜터링:** [[retrieval-augmented-tutoring-algorithm-kite|KITE]]는 관련 커리큘럼 자료를 검색하여 튜터링 응답에 반영함으로써 강좌 콘텐츠와의 정렬을 보장합니다. 검색은 문서 색인 대신 강좌 지식 그래프 위에서도 이루어질 수 있습니다. 바이러스학 실험 모듈에서 어시스턴트는 오직 그 그래프에 근거해서만 답했고, 어시스턴트와 적응적 라우팅, 시뮬레이션으로 가르친 학급이 아무 변화 없는 학급보다 나은 성과를 보였습니다([[ai-multifactorial-virology-lab-teaching-2026|Liu 외, 2026]]).
-- **기관 통제를 위한 사내 배포:** CourseChat은 로컬 벡터 데이터베이스와 Ollama가 서비스하는 8B 모형을 갖춘 로컬 엣지 호스트에서 학부 [[business-education|경영학 교육]]을 위한 다강좌 RAG 튜터를 운영하여, 강좌 자료와 학생 대화를 캠퍼스 인프라에 머물게 합니다. 더 큰 후보 모형들이 지연 게이트를 통과하지 못하면서, 모형 선택은 하드웨어와 서빙을 함께 고려하는 결정이 되었습니다([[on-premises-rag-tutoring-business-education-2026|CourseChat]]).
 
 [[henriksen-rucai-local-first-teaching-assistant-2026|Henriksen (2026)]]은 [[teacher-role|교수]]가 선택한 코퍼스와 프롬프트를 학생 인스턴스에 고정하는, 로컬 우선 방식의 강좌 RAG를 설명합니다. 그래서 공개된 맥락은 고정된 채 남고, 교수는 진행 중인 강좌에서 계속 작업합니다.
 

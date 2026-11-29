@@ -38,7 +38,7 @@ connected_articles: [futterer-srl-genai-support-rct-2026, zhang-ai-self-regulate
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> 自我调节学习（self-regulated learning，SRL）把学习者描述为能以成功的方式塑造并发展自身认知与行为行动的主动参与者。人工智能工具既可以[[scaffolding|为]] SRL 的发展搭支架，也可能通过移除那些建构专长的调节要求，无意中把它短路。（[[scheu-mobile-chatbot-journaling-motivation-2026|Scheu (2026)]]）（[[stanford-evidence-base-ai-k12-2026|Walker (2026)]]）纵向证据使这一区分更锐利：围绕人工智能工具进行反思性使用，能预测[[critical-thinking|批判性思维]]（β = 0.43），但不能预测知识增益，而单纯拥有工具访问权，两者都不改变。（[[melanou-genai-learning-dynamics-longitudinal-2026|Melanou et al. (2026)]]）
+> 自我调节学习（self-regulated learning，SRL）把学习者描述为能以成功的方式塑造并发展自身认知与行为行动的主动参与者。人工智能工具既可以[[scaffolding|为]] SRL 的发展搭支架，也可能通过移除那些建构专长的调节要求，无意中把它短路。（[[scheu-mobile-chatbot-journaling-motivation-2026|Scheu (2026)]]）（[[stanford-evidence-base-ai-k12-2026|Walker (2026)]]）[[longitudinal-research|纵向]]证据使这一区分更锐利：围绕人工智能工具进行反思性使用，能预测[[critical-thinking|批判性思维]]（β = 0.43），但不能预测知识增益，而单纯拥有工具访问权，两者都不改变。（[[melanou-genai-learning-dynamics-longitudinal-2026|Melanou et al. (2026)]]）
 
 ## 值得思考的问题
 
@@ -212,9 +212,9 @@ SRL 理论的一条基础原则是：自我[[regulation|教育中的人工智能
 - **从与教学智能体的对话中编码的坚持性，在 LLM 与人工编码中都对表现呈负向关系。** 在一项针对 107 名[[secondary-education|中学]]英语学习者的对话式评估中，由八种 ChatGPT-4o 配置从聊天记录轮次中检测出的坚持性与任务表现负相关（r = -0.19，p < .001），而一位人工编码者的坚持性计数与这一方向一致，为 r = -0.32（[[ober-persistence-pedagogical-agent-dialogues-2026|Ober 等（2026）]]）。感知到的挑战（r = -0.25）是唯一更强的负向关联，其他构念也呈负向（自我效能 r = -0.15、先前 KSA r = -0.14、兴趣 r = -0.08）。作者把坚持性的表达读作可能的无成效挣扎，并主张在自动化系统把坚持性话语当作投入之前，先区分适应性坚持与不适应的坚持——策略性重试与重复性试错。
 - **GPT-4o 仅凭其知识库就能构建一个理论扎根的 SRL 编码本。** 仅给出对 Zimmerman（2000）与 Winne 和 Hadwin（1998）的引用，GPT-4o 就提出了覆盖 Zimmerman 全部三个阶段与 Winne-Hadwin 四阶段中三个的构念，只缺任务定义阶段，而人工精修把编码本定为 11 个构念（[[zambrano-llm-human-ai-codebook-development-2026|Zambrano 等（2026）]]）。把 15 名学生的 955 条出声思维话语加入提示后，缺口被补上，覆盖了两个模型的所有阶段，并引入了诸如“错误识别”这样扎根于数据的编码。人工精修仍然不可或缺：两位编码者合并了重叠的 GPT 提议（规划对目标设定、监控对评价、结果对过程评价），且没有出现幻觉。
 
-提示自我调节并不等于教授它。在一项为期四次会话、涉及 7–9 年级 371 名学生的随机试验中，与标准 ChatGPT 相比，效用价值提示与认知策略提示都没有改善策略使用、兴趣、努力或领域知识（[[futterer-srl-genai-support-rct-2026|Fütterer 等，2026]]）。这一零结果之所以重要，是因为该干预只是在一个未改动的学习任务上增加了反思提示：真正调节这项工作的是任务与课堂，而不是提示。
+提示自我调节并不等于教授它。在一项为期四次会话、涉及 7–9 年级 371 名学生的[[rct|随机试验]]中，与标准 ChatGPT 相比，效用价值提示与认知策略提示都没有改善策略使用、兴趣、努力或领域知识（[[futterer-srl-genai-support-rct-2026|Fütterer 等，2026]]）。这一零结果之所以重要，是因为该干预只是在一个未改动的学习任务上增加了反思提示：真正调节这项工作的是任务与课堂，而不是提示。
 
-自我报告是证据链上的薄弱环节。在 [[wilder-adhd-ai-interview-eye-tracking-2025|Wilder 与 Stratchan]] 对 46 名 ADHD 学生的研究中，MSLQ 的元认知自我调节分量表没有预测访谈层级（p = 0.312），而一项认知灵活性的表现任务则有预测力。这一发现并不表明自我调节无关紧要；它表明，学习者对自己调节情况的叙述，与其在压力下切换规则的能力，是可以分别测量的。[[executive-function|执行功能]]承载的是能力这一侧。
+自我报告是证据链上的薄弱环节。在 [[wilder-adhd-ai-interview-eye-tracking-2025|Wilder 与 Stratchan]] 对 46 名 [[neurodiversity|ADHD]] 学生的研究中，MSLQ 的元认知自我调节分量表没有预测访谈层级（p = 0.312），而一项认知灵活性的表现任务则有预测力。这一发现并不表明自我调节无关紧要；它表明，学习者对自己调节情况的叙述，与其在压力下切换规则的能力，是可以分别测量的。[[executive-function|执行功能]]承载的是能力这一侧。
 
 ## 常见误解
 

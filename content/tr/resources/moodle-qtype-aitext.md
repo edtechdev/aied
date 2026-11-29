@@ -34,7 +34,7 @@ connected_concepts: [automated-essay-scoring, ai-feedback-quality, formative-ass
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-Çoğu YZ sınav entegrasyonu her yanıtı sabit bir notlandırma çağrısına gönderir. Bu Moodle soru türü tam tersini yapar: değerlendirme ölçütlerini öğretim elemanı yazar. Her soru, modele yanıtı nasıl değerlendireceğini söyleyen bir **istem** ve puanların nasıl verileceğini açıklayan isteğe bağlı bir **puanlama şeması** taşır; böylece "geçmiş zamanda bir cümle yazın" maddesi hatasız için on puan, bozuk dilbilgisi için sıfır ve her yazım hatası için bir puan eksiltme belirtebilir. Model bir puan ve [[feedback|geri bildirim]] döndürür ve bir öğretim elemanı elle notlandırırken bu geri bildirimi yanıtın yanında görebilir.
+Çoğu YZ sınav entegrasyonu her yanıtı sabit bir notlandırma çağrısına gönderir. Bu Moodle soru türü tam tersini yapar: değerlendirme [[rubrics|ölçüt]]lerini öğretim elemanı yazar. Her soru, modele yanıtı nasıl değerlendireceğini söyleyen bir **istem** ve puanların nasıl verileceğini açıklayan isteğe bağlı bir **puanlama şeması** taşır; böylece "geçmiş zamanda bir cümle yazın" maddesi hatasız için on puan, bozuk dilbilgisi için sıfır ve her yazım hatası için bir puan eksiltme belirtebilir. Model bir puan ve [[feedback|geri bildirim]] döndürür ve bir öğretim elemanı elle notlandırırken bu geri bildirimi yanıtın yanında görebilir.
 
 ## Bu kaynakla neler yapılabilir
 

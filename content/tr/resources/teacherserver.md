@@ -35,7 +35,7 @@ connected_concepts: [generative-ai, llm, formative-assessment, teacher-ai-compet
 
 ## Neler yapabilirsiniz
 
-K-12 için: ders planı, çalışma sayfası, [[special-education|IEP hedefi]], matematik sözel problem, okuma etkinliği, fen ders planı ve fen deneyi üreticileri, bir sesletim (phonics) ve okuma koçu, bir Lexile puanı ayarlayıcı, bir [[automated-question-generation|müfredat sınavı yapıcı]], bir tarihsel perspektif üreticisi ve teknoloji etiği senaryoları. Üniversite öğretim üyeleri için: bir metin düzeltmeni, yeniden ifade ettirici, vaka çalışması üreticisi, araştırma fikri üreticisi, [[feedback|ödev geri bildirimi]], tartışma istem metinleri ve bir rubrik üreticisi. Site ayrıca eğitimde YZ üzerine son araştırmaların özetlerini yeniden yayımlar.
+K-12 için: ders planı, çalışma sayfası, [[special-education|IEP hedefi]], matematik sözel problem, okuma etkinliği, fen ders planı ve fen deneyi üreticileri, bir sesletim (phonics) ve okuma koçu, bir Lexile puanı ayarlayıcı, bir [[automated-question-generation|müfredat sınavı yapıcı]], bir tarihsel perspektif üreticisi ve teknoloji etiği senaryoları. Üniversite öğretim üyeleri için: bir metin düzeltmeni, yeniden ifade ettirici, vaka çalışması üreticisi, araştırma fikri üreticisi, [[feedback|ödev geri bildirimi]], tartışma istem metinleri ve bir [[rubrics|rubrik]] üreticisi. Site ayrıca eğitimde YZ üzerine son araştırmaların özetlerini yeniden yayımlar.
 
 ## Notlar
 

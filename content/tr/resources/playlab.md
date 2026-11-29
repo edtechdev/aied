@@ -30,7 +30,7 @@ connected_concepts: [ai-literacy, learning-design, generative-ai, rag, human-in-
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-**Playlab**, eğitimcilerin başkasının şablonu arasından seçmek yerine kendi yapay zeka uygulamalarını oluşturduğu bir içerik üretici platformudur. Bir uygulama, genel model bilgisi yerine kendi müfredatınıza, rubriklerinize ve kaynaklarınıza [[rag|grounded in your own curriculum]] dayanır; seçtiğiniz bir modelde (Anthropic, OpenAI, Google, Meta) çalışır ve maliyet, oluşturma sırasında görünür kalır; ayrıca Illustrative Mathematics, OpenSciEd, eyalet standartları ve OER Commons için önceden eşlenmiş [[knowledge-graph|knowledge graphs]] kaynaklarından yararlanabilir.
+**Playlab**, eğitimcilerin başkasının şablonu arasından seçmek yerine kendi yapay zeka uygulamalarını oluşturduğu bir içerik üretici platformudur. Bir uygulama, genel model bilgisi yerine kendi müfredatınıza, [[rubrics|rubrik]]lerinize ve kaynaklarınıza [[rag|grounded in your own curriculum]] dayanır; seçtiğiniz bir modelde (Anthropic, OpenAI, Google, Meta) çalışır ve maliyet, oluşturma sırasında görünür kalır; ayrıca Illustrative Mathematics, OpenSciEd, eyalet standartları ve OER Commons için önceden eşlenmiş [[knowledge-graph|knowledge graphs]] kaynaklarından yararlanabilir.
 
 ## Bu kaynakla neler yapılabilir
 

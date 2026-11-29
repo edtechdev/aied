@@ -33,7 +33,7 @@ connected_concepts: [formative-assessment, ai-feedback-quality, feedback, multim
 
 ## Hvad du kan gøre med det
 
-Elever optager en stemmeforklaring, mens de tegner på et whiteboard. Feedback returneres inden for sekunder på det [[multimodal]]e svar. Lærere laver deres egne aktiviteter eller trækker på et bibliotek af standardalignerede aktiviteter, så feedbackkriterierne følger pensummet snarere end leverandørens: FAQ'en siger, at værktøjet understøtter alle K-12-fag og -aldre, og lister 64 sprog til feedback, enten på elevens talte sprog eller et læreren vælger. Et lærerdashboard viser mønstre på klasseniveau som typiske misforståelser og eksemplariske svar; opgaver sendes ud via LMS-link eller join-kode, med Google-, Microsoft- eller Clever-login.
+Elever optager en stemmeforklaring, mens de tegner på et whiteboard. Feedback returneres inden for sekunder på det [[multimodal]]e svar. Lærere laver deres egne aktiviteter eller trækker på et bibliotek af standardalignerede aktiviteter, så feedbackkriterierne følger pensummet snarere end leverandørens: FAQ'en siger, at værktøjet understøtter alle K-12-fag og -aldre, og lister 64 sprog til feedback, enten på elevens talte sprog eller et læreren vælger. Et lærerdashboard viser mønstre på klasseniveau som typiske misforståelser og [[rubrics|eksemplariske svar]]; opgaver sendes ud via LMS-link eller join-kode, med Google-, Microsoft- eller Clever-login.
 
 ## Hvem det er til
 

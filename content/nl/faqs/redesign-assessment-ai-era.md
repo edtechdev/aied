@@ -23,7 +23,7 @@ ai_assist:
 
 U hebt waarschijnlijk een opdracht in handen die jarenlang werkte en nu werk teruggeeft dat u niet kunt verdedigen. Het cijfer zegt 8; het product is misschien grotendeels van de tool. Of een student betwist een laag cijfer op gronden die u niet kunt controleren, of uw opleiding herschrijft haar toetsingsbeleid en vraagt u wat er volgend semester in uw vak moet veranderen.
 
-Het korte antwoord: bepaal waarvan het cijfer bewijs moet zijn, zet minstens één stap in de opdracht die de student zonder de tool uitvoert, en laat de rubric betalen voor de redenering en niet alleen voor het product. Een herontwerp dat de tweede en derde stap overslaat, verandert hoe werk wordt gemaakt zonder te veranderen wat het cijfer kan ondersteunen.
+Het korte antwoord: bepaal waarvan het cijfer bewijs moet zijn, zet minstens één stap in de opdracht die de student zonder de tool uitvoert, en laat de [[rubrics|rubric]] betalen voor de redenering en niet alleen voor het product. Een herontwerp dat de tweede en derde stap overslaat, verandert hoe werk wordt gemaakt zonder te veranderen wat het cijfer kan ondersteunen.
 
 ## De korte versie
 

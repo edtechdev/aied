@@ -71,7 +71,7 @@ connected_articles: [guided-inquiry-genai-course-policy-2026, lo-co-creating-cus
 
 - **规模化共同创造，谨慎测量。** 在一门 710 名学生的软件设计课程中，学生为同伴构建了一个[[intelligent-tutoring|AI 导师]]，而不是使用一个。设计自由度是最主要的正面主题（22.3%），指令不清是最大的抱怨（23.7%），但感知学习与测验分数的相关仅在 r = 0.161 至 0.315 之间，且设计没有对照组（[[zangari-student-created-ai-agents-codesigned-instruction-2026|Zangari 等（2026）]]）。构建工具是一种看似可行的教学法，而就这份证据而言尚未被证明，这也是为什么它的理由建立在设计活动上，而不是结果增益上。
 
-- **整班共同设计，由[[self-assessment|自我评估]]来评判。** 一个一年级信息学项目让师生在第一周共同设计课程目标与政策，并在学期中反复回看，由学生依据个人目标、团队目标和一份共享量规给自己和小组评分，而不是依据最终制品（[[maybee-disruptive-partnerships-sap-2025|Maybee、LeGrand 与 Fundator（2025）]]）。
+- **整班共同设计，由[[self-assessment|自我评估]]来评判。** 一个一年级信息学项目让师生在第一周共同设计课程目标与政策，并在学期中反复回看，由学生依据个人目标、团队目标和一份共享[[rubrics|量规]]给自己和小组评分，而不是依据最终制品（[[maybee-disruptive-partnerships-sap-2025|Maybee、LeGrand 与 Fundator（2025）]]）。
 - **评估与 AI 中的共同创造。** 学生—工作人员伙伴关系已共同评估课程作业中的 AI 生成产出，并共同设计评估标准，增进了对 AI 益处与局限的理解，并支持 [[self-regulated-learning|自我调节学习]]（[[williams-ingle-assessment-co-creation-ai-2025|Williams and Ingle (2025)]]）。
 - **以伙伴关系守护教学信任。** 面对 AI 驱动的不确定性与"AI 羞耻"，培育*教学信任*的伙伴关系实践——一种自信、互惠、向不确定性开放并通过对话共同航行的学习关系——提供了维系教育关系核心的一种方式（[[matthews-five-guiding-principles-ai-sap-trust-2025|Matthews (2025)]]）。
 - **青年作为 AI 系统的共同设计者。** 参与式设计方法把历史上被边缘化的学生作为伙伴，参与设计将影响他们课堂的 AI 系统，显现出学生的价值观与 [[ethics|伦理]]承诺（[[chang-co-designing-ai-youth-relational-privacy-2025|Chang (2025)]]）。

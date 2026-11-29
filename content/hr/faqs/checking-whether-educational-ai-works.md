@@ -52,7 +52,7 @@ Dvije obitelji brojeva prevladavaju u ovoj literaturi. Obje mjere koliko vaš iz
 
 **Ocjene slaganja** (QWK, kvadratno ponderirana kapa) mjere koliko se modelove ocjene poklapaju s ljudskima. Model se može poklopiti s ocjenjivačem u konačnoj ocjeni, a biti u krivu o tome zašto, a „zašto“ je dio iz kojega student uči.
 
-Student može doći do pogrešnog odgovora pogrešnim putem koji izgleda kao točan, i nijedna ocjena sličnosti to ne primjećuje. Ako je zaključivanje ono do čega vam je stalo, mjera ga mora čitati: rubrika koju primjenjuje osoba ili provjera napisana za taj određeni korak.
+Student može doći do pogrešnog odgovora pogrešnim putem koji izgleda kao točan, i nijedna ocjena sličnosti to ne primjećuje. Ako je zaključivanje ono do čega vam je stalo, mjera ga mora čitati: [[rubrics|rubrika]] koju primjenjuje osoba ili provjera napisana za taj određeni korak.
 
 Asistent kolegija Linearni upravljački sustavi to izvještava kako treba. Njegova najbolja konfiguracija dosegla je ocjenu sličnosti **0,4093** u odnosu na referentne odgovore, s poboljšanjem pouzdano mjerenim iznad nule, a autori izričito navode da brojevi mjere formulaciju i format ([[lora-finetuned-control-systems-course-qa-2026|Lu i sur., 2026]]). Ocjena nije impresivna, a rad je ipak koristan, jer kaže što ocjena pokriva.
 

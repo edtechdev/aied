@@ -17,10 +17,10 @@ ai_assist:
     role: translation
     date: "2026-11-29"
     agent: hermes-agent
-- model: stepfun/step-5-preview:free
-  role: translation
-  date: '2026-10-11'
-  agent: hermes-agent
+  - model: stepfun/step-5-preview:free
+    role: translation
+    date: '2026-10-11'
+    agent: hermes-agent
 updated: "2026-11-29T13:37:50-05:00"
 connected_concepts: [research-methods-aied, qualitative-research, human-ai-collaboration, student-experience, ai-ed-evaluation, learning-design, design-thinking, intelligent-tutoring]
 connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivemath-2025, supplynet-visual-exploratory-learning, anvil-ai-educational-animations, code-anchor-multi-view-visualization, learn-framework-responsible-genai-pbl-2026, feedback-futures-genai, llm-chatbots-cs-multiple-choice, conversational-ai-agents-umbrella-review-2026]

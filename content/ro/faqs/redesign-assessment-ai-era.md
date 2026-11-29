@@ -23,7 +23,7 @@ ai_assist:
 
 Probabil ții în mână o temă care a funcționat ani de zile și care acum întoarce lucrări pe care nu le poți apăra. Nota spune A; produsul poate fi în mare parte al instrumentului. Sau un student contestă o notă mică pe temeiuri pe care nu le poți verifica, sau programul tău își rescrie politica de evaluare și te întreabă ce ar trebui schimbat în cursul tău până la semestrul următor.
 
-Răspunsul scurt: decide **despre** ce anume trebuie să fie dovadă nota, pune în temă cel puțin o etapă pe care studentul o încheie fără instrument și fă rubrica să plătească raționamentul, nu doar produsul. Regândirea care sare peste a doua și a treia etapă schimbă felul în care se produce munca fără să schimbe ce poate susține nota.
+Răspunsul scurt: decide **despre** ce anume trebuie să fie dovadă nota, pune în temă cel puțin o etapă pe care studentul o încheie fără instrument și fă [[rubrics|rubrica]] să plătească raționamentul, nu doar produsul. Regândirea care sare peste a doua și a treia etapă schimbă felul în care se produce munca fără să schimbe ce poate susține nota.
 
 ## Pe scurt
 

@@ -71,8 +71,8 @@ Una linea parallela misura direttamente la domanda di progettazione. Un framewor
 
 ## Implicazioni per la progettazione e la ricerca
 
-- **Validare l'etichetta, non darla per scontata.** Trattare un livello di Bloom come un'affermazione sulla domanda prevista e verificarla sul comportamento empirico degli item prima di usarlo per ragionamenti di [[assessment-validity|validità]].
-- **Attendersi il degrado del classificatore.** Un classificatore di Bloom è adattato a un corpus: riferire le prestazioni fuori distribuzione accanto all'adattamento in distribuzione, e preferire [[llm|LLM]] con prompting o un riaddestramento su item etichettati del dominio di destinazione.
+- **Validare l'etichetta, non darla per scontata.** Trattare un livello di Bloom come un'affermazione sulla domanda prevista e verificarla sul comportamento empirico degli item prima di usarlo per ragionamenti di validità.
+- **Attendersi il degrado del classificatore.** Un classificatore di Bloom è adattato a un corpus: riferire le prestazioni fuori distribuzione accanto all'adattamento in distribuzione, e preferire LLM con prompting o un riaddestramento su item etichettati del dominio di destinazione.
 - **Valutare il processo, non solo l'artefatto.** Se il prodotto può essere fabbricato dalla macchina, l'evidenza valutabile si sposta sull'interrogazione, l'adattamento e la direzione che l'apprendente applica.
 - **Conservare il vocabolario, abbandonare la scala.** I sei livelli restano un linguaggio condiviso utile per la domanda prevista; la sequenza rigida dal basso verso l'alto è la parte che l'IA ha reso insostenibile.
 - **Usarlo come lente analitica dove calza.** Codificare il lavoro delegato per livello può descrivere ciò che gli apprendenti consegnano a un sistema, come quando gli undergraduates scaricarono sul sistema la maggior parte del lavoro al livello Creare, ma i codici descrivono un comportamento, non un apprendimento ([[student-cognitive-offloading-ai-higher-ed-2026|Piatnitckaia et al., 2026]]).

@@ -11,12 +11,16 @@ confidence: high
 discipline: [cs education, writing education]
 connected_concepts: [generative-ai, llm, prompt-engineering, cs-education, computational-thinking, writing-education, agentic-ai, human-ai-collaboration, ai-literacy, teacher-role, cognitive-offloading]
 connected_articles: [vibe-coding-writing-cs-achievement-2026, gaide-vibe-coding-k12-teachers, vibe-coding-programming-process-visualizer, caee-vibe-coding-simulation-development-engineering-education-2026, prompt-problems-nl-programming-mistakes, code-to-learn-genai-artifact-construction-2026, reshaping-cs-education-genai, flowcode-ai-creative-coding, zimmer-ai-intrapreneurship-faculty-innovation-2026, vibe-coding-design-diversity-2026, ho-invariant-core-faculty-development-2027, lin-teacher-vibe-coding-uncertainty-2026, parlant-teachers-as-makers-genai-2026]
-updated: "2026-11-24T16:52:32-05:00"
+updated: "2026-11-29T14:11:12-05:00"
 translation_of: "concepts/vibe-coding"
-source_updated: "2026-11-24T12:00:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-24"
@@ -57,11 +61,15 @@ ai_assist:
 
 - **在职教师把他们已经熟悉的常规自动化了。** 每周阅读检查和平板作业都是熟悉的问题，所以他们的制品大多取代了既有的做法：13 人中有 8 人属于替代。
 
+- **教师自制的工件可以是课程本身，而不只是课程的工具。** 一篇立场论文记录了五个用 AI 构建的[[open-source|开源]]浏览器工件，分别用于哲学、法律、物理和数学，并主张：证明理解的是预测加上解释——而不只是操作（[[parlant-teachers-as-makers-genai-2026|Parlant（2026）]]）。
+
 - **职前教师通过教学原则来框定问题。** 他们的项目更常构建出新的东西，15 个案例中有 9 个属于增强、1 个属于重新定义。
 
 - **专家以结构化的方式工作，而不是靠更用力地提示。** 他们进行范围狭窄的能力探测，向模型提出澄清性问题，把制品分解为可测试的模块，并把检查自动化。
 
 这些工作流程之所以出现分化，是因为每个群体带来了不同的知识基础，而不是因为某个群体缺乏技能。因此，教师培养应当整合教学的、情境的和技术性的专业知识，而不是只训练提示技能。
+
+干预是一项为期六个月的实践共同体，而不是工具；参与者是八名小学教师——五名最早加入的创始成员，以及三名应同伴邀请而加入的成员。作者所描述的变化是身份而非技术，从策展者变为创造者，而可见的进展掩盖了大量返工：一位教师把她的应用修复了一百多次，而它看上去毫无变化（[[noh-curators-creators-vibe-coding-cop-2026|Noh（2026）]]）。
 
 **创作是一项评估动作，而不只是一个准入故事。** [[ho-invariant-core-faculty-development-2027|Ho（2026）]]由此引出推论：如果制品不再能证明它原本要引出的思考，评估就必须捕捉过程，而过程证据需要有限的人手无法提供的持续观察。教师自建的工具可以承载购买来的产品不会承载的教学决策、脚手架与鼓励，这把设计判断还给了正在评判学习的教师。
 

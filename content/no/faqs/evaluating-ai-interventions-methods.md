@@ -54,7 +54,7 @@ Sviktmodusen er lett å gjenskape. Et [[generative-ai|allmennverktøy]] som innf
 
 Syntesen om [[ai-ed-evaluation|vurdering av AI i utdanning]] anbefaler uassistert læringsgevinst, forsinket retensjon, overføring til en ny oppgave, kvalitet i resonneringen, [[misconceptions|misoppfatninger]], opptak av tilbakemelding og prestasjon i undergrupper. Engasjement, tilfredshet, AI-brukslogger, [[self-efficacy|selvinnsikt]] og [[technology-acceptance-model|opplevd nytteverdi]] er rimelige sekundærmål og dårlige erstatninger for læring. Arbeidsbelastning og tidsbesparelser teller som implementeringsutfall, et annet spørsmål.
 
-Minimumet på klasseromsnivå er en baseline, intervensjonen, et umiddelbart ettermål og et senere uassistert mål. Legg til en sammenligningsbetingelse der du kan: eksisterende praksis, ingen AI, ubegrenset AI mot støttet AI, eller to alternative design. Skår assistert og uassistert prestasjon med separate instrumenter, siden én rubrikk vil blande dem.
+Minimumet på klasseromsnivå er en baseline, intervensjonen, et umiddelbart ettermål og et senere uassistert mål. Legg til en sammenligningsbetingelse der du kan: eksisterende praksis, ingen AI, ubegrenset AI mot støttet AI, eller to alternative design. Skår assistert og uassistert prestasjon med separate instrumenter, siden én [[rubrics|rubrikk]] vil blande dem.
 
 ## Les ethvert tall som en hypotese
 

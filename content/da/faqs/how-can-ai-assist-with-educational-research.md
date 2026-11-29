@@ -38,7 +38,7 @@ Det korte svar til det møde: AI kan tage søgningen, en første screening, tria
 
 **2.** Læg automatiseringen på screeningen. Hold dataudtræk, afstemning og syntese hos mennesker.
 
-**3.** Fastlæg kodebogen og rubrikken, før en automatiseret gennemgang rører ved dataene.
+**3.** Fastlæg kodebogen og [[rubrics|rubrik]]ken, før en automatiseret gennemgang rører ved dataene.
 
 **4.** Beslut, hvad verifikation betyder, og hvem der skriver under. Enighed mellem en model og en koder er et lighedsmål, ikke et kvalitetsresultat.
 

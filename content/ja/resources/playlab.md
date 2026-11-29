@@ -31,7 +31,7 @@ connected_concepts: [ai-literacy, learning-design, generative-ai, rag, human-in-
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
-**Playlab** は、他人のテンプレートから選ぶのではなく、教育者が自分の AI アプリを構築する創作プラットフォームです。アプリは [[rag|自分のカリキュラム]]、ルーブリック、参考文献に基づいており（一般的なモデルの知識ではなく）、自分で選んだモデル（Anthropic、OpenAI、Google、Meta）で動作し、構築中のコストが見えるようになっており、Illustrative Mathematics、OpenSciEd、州の標準、OER Commons 向けにあらかじめマッピングされた [[knowledge-graph|ナレッジグラフ]] を利用できます。
+**Playlab** は、他人のテンプレートから選ぶのではなく、教育者が自分の AI アプリを構築する創作プラットフォームです。アプリは [[rag|自分のカリキュラム]]、[[rubrics|ルーブリック]]、参考文献に基づいており（一般的なモデルの知識ではなく）、自分で選んだモデル（Anthropic、OpenAI、Google、Meta）で動作し、構築中のコストが見えるようになっており、Illustrative Mathematics、OpenSciEd、州の標準、OER Commons 向けにあらかじめマッピングされた [[knowledge-graph|ナレッジグラフ]] を利用できます。
 
 ## できること
 

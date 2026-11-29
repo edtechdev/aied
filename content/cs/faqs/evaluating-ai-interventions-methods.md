@@ -54,7 +54,7 @@ Způsob selhání lze snadno zopakovat. [[generative-ai|Nástroj pro obecné pou
 
 Syntéza [[ai-ed-evaluation|Hodnocení AI ve vzdělávání]] doporučuje přírůstek učení bez podpory, oddálené zapamatování, transfer na nový úkol, kvalitu uvažování, [[misconceptions|mylné představy]], přijetí zpětné vazby a výkon podskupin. Zapojení, spokojenost, záznamy používání AI, [[self-efficacy|sebeúčinnost]] a [[technology-acceptance-model|vnímaná užitečnost]] jsou rozumná sekundární měřítka a špatné náhrady učení. Pracovní zátěž a úspora času se počítají jako výsledky implementace, což je jiná otázka.
 
-Minimem v měřítku třídy je výchozí měření, intervence, bezprostřední měření po intervenci a pozdější měření bez podpory. Kde můžete, přidejte srovnávací podmínku: dosavadní praxi, žádnou AI, neomezenou AI proti AI s vodítky nebo dva alternativní designy. Výkon s podporou a bez podpory skórujte oddělenými nástroji, protože jedna rubrika je smíchá.
+Minimem v měřítku třídy je výchozí měření, intervence, bezprostřední měření po intervenci a pozdější měření bez podpory. Kde můžete, přidejte srovnávací podmínku: dosavadní praxi, žádnou AI, neomezenou AI proti AI s vodítky nebo dva alternativní designy. Výkon s podporou a bez podpory skórujte oddělenými nástroji, protože jedna [[rubrics|rubrik]]a je smíchá.
 
 ## Čtěte každé číslo jako hypotézu
 

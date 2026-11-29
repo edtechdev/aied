@@ -30,7 +30,7 @@ connected_concepts: [ai-literacy, learning-design, generative-ai, rag, human-in-
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
 
-**Playlab** là một nền tảng sáng tạo nơi nhà giáo dục tự xây ứng dụng AI của mình thay vì chọn từ mẫu của người khác. Một ứng dụng được [[rag|dựa trên chính chương trình giảng dạy]], rubric và tài liệu tham chiếu của bạn thay vì kiến thức chung của mô hình, chạy trên một mô hình bạn chọn (Anthropic, OpenAI, Google, Meta) với chi phí hiển thị trong khi bạn xây, và có thể dựa vào những [[knowledge-graph|đồ thị tri thức]] đã được lập bản đồ trước cho Illustrative Mathematics, OpenSciEd, các chuẩn của bang và OER Commons.
+**Playlab** là một nền tảng sáng tạo nơi nhà giáo dục tự xây ứng dụng AI của mình thay vì chọn từ mẫu của người khác. Một ứng dụng được [[rag|dựa trên chính chương trình giảng dạy]], [[rubrics|rubric]] và tài liệu tham chiếu của bạn thay vì kiến thức chung của mô hình, chạy trên một mô hình bạn chọn (Anthropic, OpenAI, Google, Meta) với chi phí hiển thị trong khi bạn xây, và có thể dựa vào những [[knowledge-graph|đồ thị tri thức]] đã được lập bản đồ trước cho Illustrative Mathematics, OpenSciEd, các chuẩn của bang và OER Commons.
 
 ## Bạn có thể làm gì với nó
 

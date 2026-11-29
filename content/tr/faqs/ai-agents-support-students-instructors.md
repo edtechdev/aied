@@ -28,7 +28,7 @@ ai_assist:
 
 Bir satıcı demosu kırk dakika sürüyor. Ajan izlenceyi okuyor, gelecek haftanın kısa sınavını taslaklıyor, okumayı açmamış üç öğrenciyi işaretliyor ve onlara e-posta göndermeyi öneriyor. Rektör yardımcınız ay sonuna kadar bir lisans kararı istiyor.
 
-Bir [[agentic-ai|ajan]] planlar, araçları çağırır, bağlamı korur, işi alt görevlere böler ve turlar boyunca uyum sağlar; bu bir [[conversational-ai|sohbet robotunun]] yaptığından fazlasıdır. Bunun açtığı öğrenci tarafı ve öğretim elemanı tarafı roller gerçektir. Kanıtlar daha fazla özerkliğin daha fazla öğrenme ürettiğini göstermiyor: burada karşılaştırmalı tek çalışmada bir ajan ile bir sohbet robotu berabere kaldı. Özerkliği bir insanın çıktıyı kontrol ettiği yere koyun, planlamayı öğrenende tutun ve öğretim kalitesini kendi ölçütlerinize göre puanlayın.
+Bir [[agentic-ai|ajan]] planlar, araçları çağırır, bağlamı korur, işi alt görevlere böler ve turlar boyunca uyum sağlar; bu bir [[conversational-ai|sohbet robotunun]] yaptığından fazlasıdır. Bunun açtığı öğrenci tarafı ve öğretim elemanı tarafı roller gerçektir. Kanıtlar daha fazla özerkliğin daha fazla öğrenme ürettiğini göstermiyor: burada karşılaştırmalı tek çalışmada bir ajan ile bir sohbet robotu berabere kaldı. Özerkliği bir insanın çıktıyı kontrol ettiği yere koyun, planlamayı öğrenende tutun ve öğretim kalitesini kendi [[rubrics|ölçüt]]lerinize göre puanlayın.
 
 ## Kısa özet
 

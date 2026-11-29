@@ -30,8 +30,6 @@ connected_articles: [riandi-chatbot-tpack-ecopedagogy-green-energy-2026, ai-lite
 
 > **Tehnološko [[pedagogy|pedagoško]] sadržajno znanje (TPACK)** — okvir (Mishra i Koehler, 2006.) koji opisuje integrirano znanje potrebno nastavnicima za djelotvornu upotrebu tehnologije u poučavanju: međuigru tehnološkog znanja (TK), pedagoškog znanja (PK) i sadržajnog znanja (CK) te njihovih sjecišta. U eri umjetne inteligencije TPACK je proširen na **AI-TPACK** / **GenAI-TPACK**, modelirajući kako nastavnici integriraju generativnu umjetnu inteligenciju u poučavanje unutar predmetnog područja. Dominantna je teorijska leća za razumijevanje toga kako je [[teacher-ai-competency|kompetencija nastavnika za umjetnu inteligenciju]] strukturirana i kako se gradi kroz [[educational-development|profesionalni razvoj]].
 
-Ta dominacija dijelom je i artefakt pretraživanja: u PRISMA [[meta-analysis-systematic-review|pregledu opsega]] 195 studija o pripremi nastavnika uz potporu tehnologije digitalna kompetencija, TPACK i DigCompEdu bili su izričiti deskriptori pretraživanja, pa udio od 46,5 % okvira kompetencija opisuje dohvaćeni korpus, a ne područje ([[digital-competence-ai-responsive-pedagogy-2026|Patiño Hernández i sur. (2026.)]]).
-
 ## Pitanja za razmatranje
 
 - TPACK tvrdi da djelotvorno poučavanje uz tehnologiju nije zbroj odvojenih vještina (znati svoj predmet + znati poučavati + znati alat) nego proizvod njihove međuigre. Sjetite se lekcije koja je doista uspjela uz neku tehnologiju. Koje su kombinacije sadržajnog, pedagoškog i tehnološkog znanja — a ne bilo koje pojedinačno — očito obavljale posao?

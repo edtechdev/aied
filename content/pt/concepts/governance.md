@@ -1,7 +1,7 @@
 ---
 title: Governança de IA
 created: "2026-08-13T18:17:22-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T14:10:15-05:00"
 type: concept
 foundations: [ai-education]
 ethics: [ethics, privacy]
@@ -11,7 +11,7 @@ confidence: high
 institutions: [change-management, educational-policy-ai, regulation]
 connected_resources: [institutional-ai-readiness-pack, campus-ai-framework, campus-ai-development]
 translation_of: concepts/governance
-source_updated: "2026-11-16T09:06:00-05:00"
+source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:

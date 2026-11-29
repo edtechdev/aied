@@ -1,7 +1,7 @@
 ---
 title: RAG（检索增强生成）
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-11-29T14:21:00-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning]
 technology: [generative-ai, intelligent-tutoring, knowledge-graph, llm, llm-training-and-fine-tuning, edtech-platform]
@@ -9,7 +9,7 @@ ethics: [hallucination-risk, pedagogical-safety]
 confidence: high
 connected_resources: [gemini-notebook]
 translation_of: concepts/rag
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-11-29T14:21:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -31,7 +31,7 @@ connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedb
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **RAG（检索增强生成）** —— 一种把信息检索与文本生成结合的 AI 架构，使 [[llm|大语言模型]] 能把回应扎根于外部知识来源，而不 solely 依赖训练数据。在教育中，RAG 应对幻觉、使 [[curriculum-design|课程]] 扎根的辅导成为可能，并为领域专用的 [[intelligent-tutoring|AI 导师]] 提供动力。
+> **RAG（检索增强生成）** —— 一种把信息检索与文本生成结合的 AI 架构，使 [[llm|大语言模型]] 能把回应扎根于外部知识来源，而不 solely 依赖训练数据。在教育中，RAG 应对[[hallucination-risk|幻觉]]、使 [[curriculum-design|课程]] 扎根的辅导成为可能，并为领域专用的 [[intelligent-tutoring|AI 导师]] 提供动力。
 
 ## 值得思考的问题
 
@@ -47,16 +47,16 @@ connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedb
 
 ## RAG 在教育中的使用方式
 
-- **扎根度要按领域的标准来评判，而不是按[[usability-research|可用性]]。** 186 名台湾大学生就 24 个配对题项，比较了一个扎根于精选的虎尾文化遗产数据库的 GPT-4o 聊天机器人与 ChatGPT 移动应用。扎根系统在文化扎根度与可信度（ΔM = 0.65，Cohen's dz = 0.78）、参与度与本地解读（ΔM = 0.56，dz = 0.77）以及被感知的[[learning-gains|遗产学习]]（ΔM = 0.51，dz = 0.66）上都占优。可用性没有显著差异（p = 0.089）：被感知的优势在于领域特定的可信度，而不在于系统是否易用（[[yan-domain-grounded-heritage-chatbot-2026|Yan，2026）]]）。这两个系统在界面、模型配置与固定的呈现顺序上也不同，因此这是对已部署应用的比较，而不是对扎根的隔离检验。
-- **带记号感知的领域专用检索：** [[algorag-rag-theoretical-cs-education-2026|AlgoRAG]] 为理论 [[cs-education|计算机科学]] 课程索引了教科书、847 张讲课幻灯片、312 道已解练习题、156 个可用的证明模板与 89 份复杂度工作表，并加入数学实体识别与记号感知的重排序；它在 240 秒超时内（平均 38.0 秒）答出了全部 179 道教师出题的考题，但产出 BLEU-4 = 0.0000 与 0.7620 的量规分数，这同时展示了该架构的价值与用来评判它的指标的局限。
+- **扎根度要按领域的标准来评判，而不是按[[usability-research|可用性]]。** 186 名台湾大学生就 24 个配对题项，比较了一个扎根于精选的虎尾文化遗产数据库的 GPT-4o 聊天机器人与 ChatGPT 移动应用。扎根系统在文化扎根度与可信度（ΔM = 0.65，Cohen's dz = 0.78）、参与度与本地解读（ΔM = 0.56，dz = 0.77）以及被感知的[[learning-gains|遗产学习]]（ΔM = 0.51，dz = 0.66）上都占优。可用性没有显著差异（p = 0.089）：被感知的优势在于领域特定的可信度，而不在于系统是否易用（[[yan-domain-grounded-heritage-chatbot-2026|Yan，2026]]）。这两个系统在界面、模型配置与固定的呈现顺序上也不同，因此这是对已部署应用的比较，而不是对扎根的隔离检验。
+- **带记号感知的领域专用检索：** [[algorag-rag-theoretical-cs-education-2026|AlgoRAG]] 为理论 [[cs-education|计算机科学]] 课程索引了教科书、847 张讲课幻灯片、312 道已解练习题、156 个可用的证明模板与 89 份复杂度工作表，并加入数学实体识别与记号感知的重排序；它在 240 秒超时内（平均 38.0 秒）答出了全部 179 道教师出题的考题，但产出 BLEU-4 = 0.0000 与 0.7620 的[[rubrics|量规]]分数，这同时展示了该架构的价值与用来评判它的指标的局限。
 - **减少幻觉：** [[eduguard-safe-rag-llm-tutor|EduGuard]] 与 [[eduzone-llm-safety-k12|EduZone]] 用 RAG 让 AI 导师的回应保持扎根于已验证的教育内容，减少 [[hallucination-risk|幻觉风险]]。
 
-- **课程知识图谱上的检索：** 除了[[retrieval-augmented-tutoring-algorithm-kite|KITE]]那样在文档索引上检索课程材料，检索也可以在一个课程的[[knowledge-graph|知识图谱]]上运行：在一个病毒学实验室模块中，助手只依据该图谱作答，而使用该助手、自适应路由与模拟授课的班级表现优于一个未改动的班级（[[ai-multifactorial-virology-lab-teaching-2026|Liu 等，2026）]]）。
+- **课程知识图谱上的检索：** 除了[[retrieval-augmented-tutoring-algorithm-kite|KITE]]那样在文档索引上检索课程材料，检索也可以在一个课程的[[knowledge-graph|知识图谱]]上运行：在一个病毒学实验室模块中，助手只依据该图谱作答，而使用该助手、自适应路由与模拟授课的班级表现优于一个未改动的班级（[[ai-multifactorial-virology-lab-teaching-2026|Liu 等，2026]]）。
 
 - **引导是一个旋钮，扎根并不赢得偏好。** [[levonian-safe-relevant-generative-chats-math-its-2025|Levonian 等（2025）]]让九名教育者与设计者对 RAG 回答的数学问题按三档提示引导程度排序：低引导回应在 63.8% 的成对比较中比高引导回应更受偏好，尽管高引导被认为最扎根（0–2 量表上均值 0.90）。检索文档的相关性与被感知的扎根度相关（r = 0.56，p < 0.001），却与偏好没有显著关系——扎根塑造的是辅导系统说什么，而不是学生是否更喜欢它。
 
 - **扎根只与来源检查一样好：** 12 名参与者中只有 1 人注意到一张故意错配的来源卡，因此来源标签可能充当权威印章，而非核验检索材料之邀（[[veriforge-narrative-drafting-scaffolding-2026|Sun 等人（2026）]]）。
-- **扎根改善的是反馈被评判的方式，而不是学生如何使用它。** 在一个 AI 评审工具中加入检索后，两个研究生写作队列中被感知的质量（d = 0.45）与有用性（d = 0.67）上升，而被感知的可操作性没有变化（d = −0.06）（[[hughes-rag-ai-feedback-implementation-2026|Hughes 等（2026）]]）。
+- **扎根改善的是反馈被评判的方式，而不是学生如何使用它。** 在一个 AI 评审工具中加入检索后，两个[[graduate-education|研究生]]写作队列中被感知的质量（d = 0.45）与有用性（d = 0.67）上升，而被感知的可操作性没有变化（d = −0.06）（[[hughes-rag-ai-feedback-implementation-2026|Hughes 等（2026）]]）。
 - **课程扎根的辅导：** [[retrieval-augmented-tutoring-algorithm-kite|KITE]] 检索相关课程材料来为辅导回应提供信息，确保与课程内容对齐。
 - **本地部署以求机构控制：** CourseChat 在本地边缘主机上为本科 [[business-education|商科教育]] 运行一个多课程 RAG 导师，配一个本地向量数据库与一个由 Ollama 服务的 8B 模型，把课程材料与学生对话留在校园基础设施上；当更大的候选模型未通过延迟门槛时，模型选择成了一个软硬兼施的服务决策（[[on-premises-rag-tutoring-business-education-2026|CourseChat]]）。
 - **课程扎根的检索在耗时上并未脱颖而出。** Aila 从 Oak National Academy 经质量保障的课程计划中检索，其试验中的教师备课耗时是对照组的 0.76（[[roy-aila-lesson-planning-teacher-choices-2026|Roy 等（2026）]]）。该报告把这一点解读为与通用 [[generative-ai|ChatGPT]] 试验的 0.69 相近，因此扎根于经核验的课程内容并不是使它们区分开来的因素。

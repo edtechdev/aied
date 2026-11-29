@@ -81,7 +81,7 @@ connected_articles: [beznosko-local-ai-rag-physics-oer-2026, high-school-genai-a
 
 **AI增强教学的教学设计框架。** **[[airis-cognitively-activated-ai-physics-2026|Kuhn等人]]**提出**AIRIS**框架（Activate–Inquire–Reflect with Intelligent Support，即"激活-探究-反思与智能支持"）—— 一个用于物理中认知激活式AI使用的三阶段结构：学生在接触AI前先预测并勾勒预期结果（Activate），把计算与表征步骤委托给AI，同时批判性地将其输出与自己的预测比较（Inquire），随后解释、跨表征检查一致性，并反思AI贡献了什么（Reflect）。该框架基于[[self-regulated-learning|自我调节学习]]、[[cognitive-offloading|认知负荷]]理论、多重外部表征与[[human-ai-collaboration|人机协作]]，把核心挑战定位为[[learning-design|教学设计]]问题而非作弊或工具选择，并呼吁开展"撤销条件"实验，检验移除AI支持后学习是否仍存续。
 
-- **用评分规则教学生批判AI解法。** 二十四个物理导论实验小组在用MAPs引导的反思中批判AI解法时，识别出跳过的数值积分、未定义的记号、以及以定性代替定量的作图；而只解答了相关题目的对照组，要么接受那份光鲜的输出，要么基于自己的错误概念否定它（[[probing-ai-generated-physics-solutions-2026|Borse等人（2026）]]）。
+- **用[[rubrics|评分规则]]教学生批判AI解法。** 二十四个物理导论实验小组在用MAPs引导的反思中批判AI解法时，识别出跳过的数值积分、未定义的记号、以及以定性代替定量的作图；而只解答了相关题目的对照组，要么接受那份光鲜的输出，要么基于自己的错误概念否定它（[[probing-ai-generated-physics-solutions-2026|Borse等人（2026）]]）。
 
 - **能量前概念决定AI成为概念对话还是检索。** [[wang-genai-metacognitive-prompting-preconceptions-2026|Wang等人（2026）]]让十四个职前教师小组在Go-Lab中借助按需调用的[[metacognition|元认知]]聊天机器人学习能量形式与能量守恒。成员对能量前测给出不同答案的小组，提出的问题类型与配对小组相同，但把AI查询协商置于其互动网络的中心，并持续对其回答给出正面或中性评价，而配对小组走的是"先查询后阅读"的线性路径。概念混淆为f = 87对36，案例覆盖率为88.9%对57.1%。
 

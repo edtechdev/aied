@@ -158,8 +158,6 @@ Dentro del panorama metodológico, el metaanálisis y la revisión sistemática 
 
 ## La IA generativa en el aprendizaje por escenarios en ciencias de la salud
 
-- **Revisión PRISMA 2020 de la IA generativa en el aprendizaje por escenarios en ciencias de la salud.** Neto y sus colegas (2026) buscaron sistemáticamente en cinco bases de datos (9 de noviembre de 2025) estudios revisados por pares sobre IA generativa en educación sanitaria basada en escenarios, casos, problemas y [[simulation|simulación]], y cribaron 1.151 registros hasta 23 estudios incluidos, valorados con la Herramienta de Valoración de [[mixed-methods-research|Métodos Mixtos]] (MMAT). Su síntesis temática reveló seis temas transversales anclados en el [[prompt-engineering|diseño de prompts]] como especificación instruccional y documentó lagunas en la estandarización de la validación, en los diseños longitudinales/comparativos y en la cuantificación de la eficiencia: una plantilla para una revisión sistemática rigurosa de la IA generativa [[medical-education|específica de un dominio]].
-
 ## Concepciones erróneas
 
 - **«Un efecto agrupado significativo significa que la intervención funciona.»** [[yu-k12-ai-education-ai-literacy-meta-analysis-2026|El metaanálisis de Yu y colaboradores sobre educación en IA en K-12]] (**16 estudios, 57 tamaños del efecto, g = 0,892**) encontró un efecto grande, aunque los autores lo matizan. Dieciséis estudios son una base estrecha, y un efecto grande sobre esa base es una hipótesis con un intervalo amplio.

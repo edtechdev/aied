@@ -36,7 +36,7 @@ connected_concepts: [generative-ai, llm, formative-assessment, teacher-ai-compet
 
 ## 你能用它做什么
 
-K-12 方面：教案、练习纸、[[special-education|IEP 目标]]、数学应用题、阅读活动、科学教案与科学实验生成器，语音与阅读教练，Lexile 分数调整器，[[automated-question-generation|课程测验生成器]]，历史视角生成器，以及科技伦理情景。高校教师方面：文本校对器、改写工具、案例研究生成器、研究构想生成器、[[feedback|作业反馈]]、讨论提示和量规生成器。该站点还转载近期 AI 教育研究的摘要。
+K-12 方面：教案、练习纸、[[special-education|IEP 目标]]、数学应用题、阅读活动、科学教案与科学实验生成器，语音与阅读教练，Lexile 分数调整器，[[automated-question-generation|课程测验生成器]]，历史视角生成器，以及科技伦理情景。高校教师方面：文本校对器、改写工具、案例研究生成器、研究构想生成器、[[feedback|作业反馈]]、讨论提示和[[rubrics|量规]]生成器。该站点还转载近期 AI 教育研究的摘要。
 
 ## 说明
 

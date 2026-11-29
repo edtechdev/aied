@@ -156,8 +156,6 @@ Dentro da paisagem metodológica, a meta-análise e a revisão sistemática são
 
 ## GenAI na Aprendizagem por Cenários em Saúde
 
-- **Revisão PRISMA 2020 de GenAI na aprendizagem por cenários em saúde.** Neto e colegas (2026) buscaram sistematicamente cinco bases de dados (9 de novembro de 2025) por estudos de GenAI revisados por pares em educação em saúde baseada em cenários, casos, problemas e [[simulation|simulações]], triando 1.151 registros até 23 estudos incluídos avaliados com a [[mixed-methods-research|Ferramenta de Avaliação de Métodos Mistos]] (MMAT). Sua síntese temática trouxe à tona seis temas transversais ancorados no [[prompt-engineering|design de prompt]] como especificação instrucional, e documentou lacunas na padronização da validação, nos designs longitudinais/comparativos e na quantificação da eficiência — um modelo para revisão sistemática rigorosa de GenAI [[medical-education|específica de domínio]].
-
 ## Ideias equivocadas comuns
 
 - **"Um efeito agrupado significativo significa que a intervenção funciona."** [[yu-k12-ai-education-ai-literacy-meta-analysis-2026|A meta-análise de Yu e colegas sobre educação em IA no K-12]] (**16 estudos, 57 tamanhos de efeito, g = 0,892**) encontrou um efeito grande, ainda que os autores o qualifiquem. Dezesseis estudos são uma base estreita, e um efeito grande sobre essa base é uma hipótese com um intervalo amplo.

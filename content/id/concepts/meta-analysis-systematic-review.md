@@ -152,8 +152,6 @@ Dalam lanskap metodologis basis pengetahuan ini, meta-analisis dan tinjauan sist
 
 ## GenAI dalam Pembelajaran Skenario Layanan Kesehatan
 
-- **Tinjauan PRISMA 2020 atas GenAI dalam pembelajaran skenario layanan kesehatan.** Neto dan kolega (2026) menelusuri lima basis data secara sistematis (9 Nov 2025) untuk studi GenAI yang ditelaah sejawat dalam pendidikan layanan kesehatan berbasis skenario, kasus, masalah, dan [[simulation|simulasi]], menyaring 1.151 rekaman menjadi 23 studi yang disertakan dan dinilai dengan [[mixed-methods-research|Mixed Methods]] Appraisal Tool (MMAT). Sintesis tematik mereka memunculkan enam tema lintas bidang yang berpangkal pada [[prompt-engineering|desain prompt]] sebagai spesifikasi instruksional, dan mendokumentasikan celah dalam standardisasi validasi, desain longitudinal/komparatif, serta kuantifikasi efisiensi — sebuah templat bagi tinjauan sistematis GenAI [[medical-education|khas domain]] yang ketat.
-
 ## Miskonsepsi Umum
 
 - **"Efek gabungan yang signifikan berarti intervensinya berhasil."** [[yu-k12-ai-education-ai-literacy-meta-analysis-2026|Meta-analisis Yu dan kolega atas pendidikan AI K-12]] (**16 studi, 57 ukuran efek, g = 0,892**) menemukan efek besar, meskipun para penulis memberi kualifikasi. Enam belas studi adalah basis yang sempit, dan efek besar di atas basis itu adalah hipotesis dengan interval yang lebar.

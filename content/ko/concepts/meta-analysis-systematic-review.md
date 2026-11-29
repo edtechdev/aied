@@ -153,8 +153,6 @@ connected_articles: [edurev-100741-tpack-genai-review, genai-meta-analysis-progr
 
 ## 보건 의료 시나리오 학습에서의 생성형 AI
 
-- **보건 의료 시나리오 학습에서의 생성형 AI에 관한 PRISMA 2020 고찰.** Neto와 동료들(2026)은 시나리오, 사례, 문제, [[simulation|모의]] 기반 보건 의료 교육에 걸쳐 동료 검토된 생성형 AI 연구를 위해 다섯 데이터베이스를 체계적으로 검색하여(2025년 11월 9일), 기록 1,151건을 선별하여 포함 연구 23편으로 줄이고 [[mixed-methods-research|Mixed Methods]] Appraisal Tool(MMAT)로 평가했습니다. 그들의 주제적 종합은 교수 명세로서의 [[prompt-engineering|프롬프트 설계]]에 닻을 둔 여섯 교차 주제를 떠올리게 하고, 검증 표준화, 종단·비교 설계, 효율의 양화에서 공백을 문서화했습니다. 이는 엄밀한 [[medical-education|영역 특정적]] 생성형 AI 체계적 고찰의 틀입니다.
-
 ## 흔한 오해
 
 - **"유의한 풀링 효과는 개입이 작동한다는 뜻이다."** [[yu-k12-ai-education-ai-literacy-meta-analysis-2026|Yu 등이 수행한 K-12 AI 교육 메타분석]](**16개 연구, 57개 효과 크기, g = 0.892**)은 큰 효과를 발견했지만 저자들도 그것을 한정합니다. 16개 연구는 좁은 기반이며, 그 기반 위의 큰 효과는 넓은 구간을 가진 가설입니다.

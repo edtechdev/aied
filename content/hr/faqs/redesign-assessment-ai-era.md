@@ -23,7 +23,7 @@ ai_assist:
 
 Vjerojatno držite zadatak koji je godinama djelovao, a sada vraća radove koje ne možete obraniti. Ocjena kaže pet; proizvod je možda uglavnom alatov. Ili student osporava nisku ocjenu na osnovi koju ne možete provjeriti, ili vaš program prepisuje svoju politiku vrednovanja i pita vas što bi u vašem kolegiju trebalo promijeniti do sljedećeg semestra.
 
-Kratak odgovor: odlučite **o čemu** ocjena treba biti dokaz, stavite barem jedan korak u zadatak koji student dovršava bez alata i neka rubrika plaća za zaključivanje, a ne samo za proizvod. Redizajn koji preskoči drugi i treći korak mijenja način na koji rad nastaje, a ne mijenja ono što ocjena može poduprijeti.
+Kratak odgovor: odlučite **o čemu** ocjena treba biti dokaz, stavite barem jedan korak u zadatak koji student dovršava bez alata i neka [[rubrics|rubrika]] plaća za zaključivanje, a ne samo za proizvod. Redizajn koji preskoči drugi i treći korak mijenja način na koji rad nastaje, a ne mijenja ono što ocjena može poduprijeti.
 
 ## Kratka verzija
 

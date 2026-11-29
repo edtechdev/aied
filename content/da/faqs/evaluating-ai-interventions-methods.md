@@ -54,7 +54,7 @@ Fejlmønsteret er let at reproducere. Et [[generative-ai|generelt værktøj]] in
 
 Syntesen [[ai-ed-evaluation|Evaluering af AI i uddannelse]] anbefaler læringsudbytte uden støtte, forsinket fastholdelse, transfer til en ny opgave, kvalitet i ræsonnementet, [[misconceptions|misforståelser]], brug af feedback og præstation i undergrupper. Engagement, tilfredshed, AI-brugslogge, [[self-efficacy|self-efficacy]] og [[technology-acceptance-model|oplevet anvendelighed]] er rimelige sekundære mål og dårlige erstatninger for læring. Arbejdsbelastning og tidsbesparelser tæller som implementeringsudfald, et andet spørgsmål.
 
-Minimumet på klasserumsniveau er en baseline, interventionen, en umiddelbar eftermåling og en senere måling uden støtte. Tilføj en sammenligningsbetingelse, hvor du kan: nuværende praksis, ingen AI, ubegrænset AI mod AI med stilladsning eller to alternative design. Scor præstation med og uden støtte på separate instrumenter, da én rubrik vil blande dem.
+Minimumet på klasserumsniveau er en baseline, interventionen, en umiddelbar eftermåling og en senere måling uden støtte. Tilføj en sammenligningsbetingelse, hvor du kan: nuværende praksis, ingen AI, ubegrænset AI mod AI med stilladsning eller to alternative design. Scor præstation med og uden støtte på separate instrumenter, da én [[rubrics|rubrik]] vil blande dem.
 
 ## Læs ethvert tal som en hypotese
 

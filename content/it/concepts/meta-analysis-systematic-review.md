@@ -154,8 +154,6 @@ Nel panorama metodologico della base di conoscenza, la meta-analisi e la revisio
 
 ## GenAI nell'apprendimento per scenari in ambito sanitario
 
-- **Revisione PRISMA 2020 di GenAI nell'apprendimento per scenari in ambito sanitario.** Neto e colleghi (2026) hanno cercato sistematicamente in cinque basi di dati (9 novembre 2025) studi peer-reviewed su GenAI nella formazione sanitaria basata su scenari, casi, problem- e [[simulation|simulazione]], selezionando 1.151 record fino a 23 studi inclusi e valutati con il Mixed Methods Appraisal Tool ([[mixed-methods-research|MMAT]]). La loro sintesi tematica ha fatto emergere sei temi trasversali ancorati al [[prompt-engineering|design dei prompt]] come specificazione didattica, e ha documentato lacune nella standardizzazione della validazione, nei disegni longitudinali/comparativi e nella quantificazione dell'efficienza — un modello per una revisione sistematica GenAI rigorosa e specifica di un [[medical-education|dominio]].
-
 ## Idee sbagliate comuni
 
 - **"Un effetto aggregato significativo significa che l'intervento funziona."** [[yu-k12-ai-education-ai-literacy-meta-analysis-2026|La meta-analisi di Yu e colleghi sull'educazione all'IA nella K-12]] (**16 studi, 57 dimensioni dell'effetto, g = 0,892**) ha trovato un effetto grande, che gli autori però qualificano. Sedici studi sono una base ristretta, e un effetto grande su quella base è un'ipotesi con un intervallo ampio.

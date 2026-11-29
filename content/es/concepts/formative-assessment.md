@@ -135,6 +135,3 @@ La observabilidad puede diseñarse sin vigilancia: es la evidencia que una evalu
 
 ## Concepciones erróneas
 
-- **«Los ítems de práctica generados dan una señal formativa útil.»** **Un banco de ítems generado fácil no da señal formativa**: en un **despliegue de 10 semanas, alrededor del 70% de los ítems de práctica generados por IA fueron respondidos correctamente por todo el estudiantado**. Un banco que todo el mundo aprueba no aporta información sobre quién necesita qué.
-- **«La fiabilidad de la generación de ítems es uniforme entre formatos.»** Los sistemas de IA generan ítems formativos en distintas modalidades **con una fiabilidad que varía según el tipo**, incluida la opción múltiple. Tratar los ítems generados como intercambiables entre formatos oculta dónde es fiable la generación.
-- **«Dar retroalimentación con IA al estudiantado produce puesta en práctica.»** El **problema de la puesta en práctica** se documenta por separado de la calidad de la retroalimentación: recibir retroalimentación y actuar a partir de ella son pasos distintos, y el segundo es donde la evaluación formativa acierta o falla.

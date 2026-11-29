@@ -55,8 +55,6 @@ A aprendizagem incorporada está intimamente relacionada ao [[active-learning|ap
 
 ## Como a aprendizagem incorporada aparece na pesquisa da base de conhecimento
 
-- **Um facilitador apenas de linguagem puxa a investigação para o que pode ser dito.** Em um laboratório de hidrostática de mestrado, os estudantes construíram o modelo de empuxo à mão antes de um facilitador baseado em Gemini se juntar para aplicá-lo a um novo fenômeno. Ao longo de três duplas, a IA sustentou a sequência ISLE, mas, pressionada a "apenas nos diga", produziu valores de massa que ninguém havia medido, e um participante remoto completou um ciclo fisicamente correto que era limpo, mas desincorporado ([[embodied-inquiry-ai-facilitator-physics-2026|Tufino e Damiani, 2026]]). A lição de desenho é a sequência, e não a substituição: construir o modelo no corpo primeiro, e só então deixar o modelo de linguagem trabalhar na aplicação dele.
-
 ## Inteligência incorporada e a crítica da IA desincorporada
 
 Uma segunda vertente, mais teórica, da pesquisa em incorporação da base de conhecimento diz respeito ao papel do *corpo* na aprendizagem [[sociocultural-learning|mediada]] por IA — não por meio de robôs físicos, mas por meio da questão de saber se os próprios [[ai-technologies|sistemas de IA]] são (ou podem ser) incorporados. Esse trabalho desafia o domínio de modelos simbólicos e desincorporados de IA construídos sobre processamento abstrato de informação:

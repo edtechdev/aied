@@ -116,7 +116,7 @@ Oferă alternative funcționale. Studenții au nevoie de o cale clară spre spri
 
 **4.** Adaugă o verificare care înregistrează sensul sau decizia studentului, cum ar fi o notă de două propoziții despre o schimbare pe care a acceptat-o sau a respins-o.
 
-**5.** Dacă grila ta notează [[writing-education|calitatea scrierii]], separă acel criteriu de cel conceptual și recitește câte două lucrări din fiecare cu această separare în minte.
+**5.** Dacă [[rubrics|grila]] ta notează [[writing-education|calitatea scrierii]], separă acel criteriu de cel conceptual și recitește câte două lucrări din fiecare cu această separare în minte.
 
 ## Încotro mai departe
 

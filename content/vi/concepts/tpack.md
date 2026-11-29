@@ -30,8 +30,6 @@ connected_articles: [riandi-chatbot-tpack-ecopedagogy-green-energy-2026, ai-lite
 
 > **Kiến thức Nội dung [[pedagogy|Sư phạm]] Công nghệ (TPACK)** — khuôn khổ (Mishra & Koehler, 2006) mô tả kiến thức tích hợp mà giáo viên cần để sử dụng công nghệ hiệu quả trong giảng dạy: sự tương tác giữa Kiến thức Công nghệ (TK), Kiến thức Sư phạm (PK) và Kiến thức Nội dung (CK), cùng các giao điểm của chúng. Trong kỷ nguyên AI, TPACK đã được mở rộng thành **AI-TPACK** / **GenAI-TPACK**, mô hình hóa cách giáo viên tích hợp AI sinh tạo vào việc giảng dạy theo lĩnh vực nội dung. Đây là lăng kính lý thuyết chiếm ưu thế để hiểu cách [[teacher-ai-competency|năng lực AI của giáo viên]] được cấu trúc và được xây dựng qua [[educational-development|phát triển chuyên môn]].
 
-Sự chiếm ưu thế đó một phần cũng là một tạo tác của việc truy xuất: trong một [[meta-analysis-systematic-review|tổng quan phạm vi]] PRISMA trên 195 nghiên cứu giáo dục giáo viên có công nghệ hỗ trợ, năng lực số, TPACK và DigCompEdu là những mô tả tìm kiếm tường minh, nên tỷ lệ 46.5% các khuôn khổ năng lực mô tả tập hợp được truy xuất chứ không mô tả lĩnh vực ([[digital-competence-ai-responsive-pedagogy-2026|Patiño Hernández và cộng sự (2026)]]).
-
 ## Những câu hỏi cần cân nhắc
 
 - TPACK cho rằng giảng dạy hiệu quả với công nghệ không phải là tổng của những kỹ năng riêng lẻ (biết môn học + biết cách dạy + biết công cụ) mà là sản phẩm của sự tương tác giữa chúng. Hãy nghĩ về một bài học thực sự hiệu quả với một công nghệ. Những tổ hợp nào giữa kiến thức nội dung, sư phạm và công nghệ — chứ không phải bất kỳ một loại nào riêng lẻ — dường như đã làm nên công việc?

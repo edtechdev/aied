@@ -30,8 +30,6 @@ connected_articles: [riandi-chatbot-tpack-ecopedagogy-green-energy-2026, ai-lite
 
 > **Teknologinen [[pedagogy|pedagoginen]] aineenosasisältöosaaminen (TPACK)** — viitekehys (Mishra & Koehler, 2006), joka kuvaa integroitunutta tietämystä, jota opettajat tarvitsevat käyttääkseen teknologiaa tehokkaasti opetuksessa: teknologisen tiedon (TK), pedagogisen tiedon (PK) ja sisältötiedon (CK) vuorovaikutus ja niiden leikkauspisteet. Tekoälyaikakaudella TPACKia on laajennettu **AI-TPACKiksi** / **GenAI-TPACKiksi**, joka mallintaa, miten opettajat integroivat generatiivisen tekoälyn ainekohtaiseen opetukseen. Se on hallitseva teoreettinen linssi sen ymmärtämiseen, miten [[teacher-ai-competency|opettajan tekoälykompetenssi]] rakentuu ja miten sitä kehitetään [[educational-development|ammatillisen kehittämisen]] kautta.
 
-Tuo hallitsevuus on myös osittain hankinta-artefakti: PRISMA-[[meta-analysis-systematic-review|kartoittavassa katsauksessa]] 195 teknologiaa tukevasta opettajankoulutustutkimuksesta digitaalinen kompetenssi, TPACK ja DigCompEdu olivat eksplisiittisiä hakusanoja, joten kompetenssiviitekehysten 46,5 %:n osuus kuvaa haettua korpusta eikä alaa ([[digital-competence-ai-responsive-pedagogy-2026|Patiño Hernández et al. (2026)]]).
-
 ## Pohdittavaksi
 
 - TPACK väittää, ettei tehokas teknologian kanssa opettaminen ole erillisten taitojen summa (oman aineen tunteminen + opettamisen tunteminen + työkalun tunteminen) vaan niiden vuorovaikutuksen tulos. Muistele oppituntia, joka todella toimi teknologian kanssa. Mitkä sisällön, pedagogiikan ja teknologian tietämyksen yhdistelmät — eivät mikään yksittäinen niistä — näyttivät tekevän työn?

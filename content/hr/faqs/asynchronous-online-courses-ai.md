@@ -36,7 +36,7 @@ Odgovor koji treba dati kolegi: u asinkronom kolegiju sve što učionica daje be
 
 **2.** Zadržite jedno mjerenje bez pomoći u svakoj procjeni koja potvrđuje kompetenciju. Razlika u zadržavanju znanja u podacima o populaciji u nastavku nestaje kada se uvede nadzor.
 
-**3.** Koristite [[asynchronous-oral-assessment-2026|asinkrono usmeno ocjenjivanje]] tamo gdje ulog opravdava trošak izrade: pitanja u pravom trenutku, kratke snimke koje student ne može naknadno mijenjati, ugrađene rubrike, automatski generirani transkripti.
+**3.** Koristite [[asynchronous-oral-assessment-2026|asinkrono usmeno ocjenjivanje]] tamo gdje ulog opravdava trošak izrade: pitanja u pravom trenutku, kratke snimke koje student ne može naknadno mijenjati, ugrađene [[rubrics|rubrike]], automatski generirani transkripti.
 
 **4.** Konfigurirajte svaku umjetnu inteligenciju koju osiguravate tako da daje naznake umjesto odgovora i ugradite je u kolegij, umjesto da povezujete na nešto generičko.
 

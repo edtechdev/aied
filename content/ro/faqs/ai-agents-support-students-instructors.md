@@ -24,7 +24,7 @@ ai_assist:
 
 Un demo de la furnizor durează patruzeci de minute. Agentul citește programa, redactează testul de săptămâna viitoare, semnalează trei studenți care nu au deschis lectura și se oferă să le scrie un e-mail. Prorectorul tău vrea o decizie de licențiere până la sfârșitul lunii.
 
-Un [[agentic-ai|agent]] planifică, apelează instrumente, păstrează contextul, împarte munca în subsarcini și se adaptează de-a lungul mai multor ture, ceea ce este mai mult decât face un [[conversational-ai|chatbot]]. Rolurile pe partea de student și pe partea de cadru didactic care se deschid astfel sunt reale. Dovezile nu arată că mai multă autonomie produce mai multă învățare: în singurul studiu cap la cap de aici, un agent și un chatbot au fost la egalitate. Pune autonomia acolo unde o persoană verifică rezultatul, păstrează planificarea la învățăcel și evaluează calitatea predării cu propria rubrică.
+Un [[agentic-ai|agent]] planifică, apelează instrumente, păstrează contextul, împarte munca în subsarcini și se adaptează de-a lungul mai multor ture, ceea ce este mai mult decât face un [[conversational-ai|chatbot]]. Rolurile pe partea de student și pe partea de cadru didactic care se deschid astfel sunt reale. Dovezile nu arată că mai multă autonomie produce mai multă învățare: în singurul studiu cap la cap de aici, un agent și un chatbot au fost la egalitate. Pune autonomia acolo unde o persoană verifică rezultatul, păstrează planificarea la învățăcel și evaluează calitatea predării cu propria [[rubrics|rubrică]].
 
 ## Pe scurt
 

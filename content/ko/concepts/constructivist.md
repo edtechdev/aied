@@ -103,7 +103,7 @@ connected_articles: [lee-learner-question-types-ai-education-2026, mishra-contro
 - **건설적 갈등** — 소크라테스식 튜터링의 전통 안에서 학습자의 설계나 추론에 이의를 제기하여 재고와 대안의 더 깊은 구성을 촉구하는 대립적 AI 에이전트.([[ai-agents-constructive-conflict-design-education-2026|Han and Martelaro, 2026]])
 
 - **모의된 반대는 반대가 아니다.** 요구에 따라 말해질 수 있으나 결코 저항하지 않는 반대 입장은 대화의 안무를 연습하면서 그것을 강하게 만드는 것을 삼킵니다. 그것은 구현, 이해관계, 결과에 대한 노출이 없으므로, 인간의 타자와 달리 수선으로 가는 어떤 길도 제공하지 않습니다([[synthetic-position-self-authorship-2026|Du et al. (2026)]]).
-- **비교를 통한 내적 피드백** — 학습자가 자신의 작업을 AI가 생성한 모범 답안과 비교하게 하여, 비교 행위 자체가 학습을 생성하게 하기.([[ai-internal-feedback-evaluative-judgments|Chen and To, 2026]])
+- **비교를 통한 내적 피드백** — 학습자가 자신의 작업을 AI가 생성한 [[rubrics|모범 답안]]과 비교하게 하여, 비교 행위 자체가 학습을 생성하게 하기.([[ai-internal-feedback-evaluative-judgments|Chen and To, 2026]])
 - **질문 유형 인식 프롬프트** — 학습자의 질문을 구성주의적 역할로 분류하여, 시스템이 의도적으로 학생을 정보 추구에서 탐구적이고 대화적인 질의로 격상시킬 수 있게 하여, 질문이 내포하는 인지적 깊이와 무관하게 그것을 반영하기보다 말입니다. 촉진자와 공동 학습자 의도가 자동 분류기에게는 여전히 혼동되기 때문에, 이 설계는 분류가 [[feedback|피드백]]이나 [[scaffolding|스캐폴딩]]을 이끌기 전에 인간이 검증하게 유지합니다.([[lee-learner-question-types-ai-education-2026|Lee, 2026]])
 - **평가 기준으로서의 공동체** — 학습자가 AI를 설계 자원으로 삼아 자신의 공동체를 위한 진짜 무언가를 설계하고, 공동체의 지식과 실천자들이 결과를 심판하는 기준으로 기능하여, 비판적 참여가 요구하는 곳에 한계, 거부, 전략적 비사용의 여지를 남기기.([[ojeda-ramirez-community-based-ai-learning|Ojeda-Ramirez, Gyles & Peppler(2026)]])
 

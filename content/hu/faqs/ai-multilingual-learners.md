@@ -116,7 +116,7 @@ Adjon működő alternatívákat. A diákoknak tiszta út kell az emberi nyelvi 
 
 **4.** Adjon hozzá egy ellenőrzést, amely rögzíti a diák saját jelentését vagy döntését, például egy kétsoros jegyzetet egy elfogadott vagy elutasított változásról.
 
-**5.** Ha a rubrikája az [[writing-education|írás minőségét]] pontozza, válassza szét azt a kritériumot a fogalmitól, és olvasson újra két-két beadást a szétválasztás tudatában.
+**5.** Ha a [[rubrics|rubrikája]] az [[writing-education|írás minőségét]] pontozza, válassza szét azt a kritériumot a fogalmitól, és olvasson újra két-két beadást a szétválasztás tudatában.
 
 ## Hová tovább
 

@@ -36,7 +36,7 @@ A félév elkezdődik, és nem történik semmi egy meghatározott órában. Kit
 
 **2.** Tartson meg egy segítség nélküli mérést minden olyan értékelésben, amely kompetenciát tanúsít. Az alábbi populációs adatokban szereplő megmaradási rés megszűnik, amint a felügyelet bekerül.
 
-**3.** Használjon [[asynchronous-oral-assessment-2026|aszinkron szóbeli értékelést]] ott, ahol a tét indokolja az előállítási munkát: időben érkező promptok, rövid felvételek, amelyeket a hallgató nem tud javítani, beágyazott rubrikák, automatikusan generált átiratok.
+**3.** Használjon [[asynchronous-oral-assessment-2026|aszinkron szóbeli értékelést]] ott, ahol a tét indokolja az előállítási munkát: időben érkező promptok, rövid felvételek, amelyeket a hallgató nem tud javítani, beágyazott [[rubrics|rubrikák]], automatikusan generált átiratok.
 
 **4.** Állítsa be a kiadott MI-t úgy, hogy célzást adjon válasz helyett, és ágyazza be a kurzusba, ne linkeljen ki valami általánosra.
 

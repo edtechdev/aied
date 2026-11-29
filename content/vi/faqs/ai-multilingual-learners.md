@@ -116,7 +116,7 @@ Cung cấp những phương án thay thế khả thi. Sinh viên cần một con
 
 **4.** Thêm một phép kiểm tra ghi lại ý hoặc quyết định của chính sinh viên, chẳng hạn một ghi chú hai câu về một thay đổi họ đã chấp nhận hoặc bác bỏ.
 
-**5.** Nếu rubric của bạn chấm [[writing-education|chất lượng bài viết]], hãy tách tiêu chí đó khỏi tiêu chí khái niệm và đọc lại hai bài nộp mỗi loại với sự tách biệt đó trong đầu.
+**5.** Nếu [[rubrics|rubric]] của bạn chấm [[writing-education|chất lượng bài viết]], hãy tách tiêu chí đó khỏi tiêu chí khái niệm và đọc lại hai bài nộp mỗi loại với sự tách biệt đó trong đầu.
 
 ## Đi tiếp từ đây
 

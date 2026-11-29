@@ -34,7 +34,7 @@ connected_concepts: [automated-essay-scoring, ai-feedback-quality, formative-ass
 
 *Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker.*
 
-De meeste AI-quizintegraties sturen elk antwoord naar één vaste beoordelingsaanroep. Dit Moodle-vraagtype doet het omgekeerde: de docent schrijft de rubriek. Elke vraag bevat een **prompt** die het model vertelt hoe het het antwoord moet beoordelen en een optioneel **beoordelingsschema** dat beschrijft hoe punten worden toegekend, zodat een item 'schrijf een zin in de verleden tijd' tien punten kan geven voor geen fouten, nul voor gebroken grammatica en één punt aftrek per spelfout. Het model geeft een cijfer en [[feedback|feedback]] terug, en een docent kan die feedback naast het antwoord zien bij het handmatig nakijken.
+De meeste AI-quizintegraties sturen elk antwoord naar één vaste beoordelingsaanroep. Dit Moodle-vraagtype doet het omgekeerde: de docent schrijft de [[rubrics|rubriek]]. Elke vraag bevat een **prompt** die het model vertelt hoe het het antwoord moet beoordelen en een optioneel **beoordelingsschema** dat beschrijft hoe punten worden toegekend, zodat een item 'schrijf een zin in de verleden tijd' tien punten kan geven voor geen fouten, nul voor gebroken grammatica en één punt aftrek per spelfout. Het model geeft een cijfer en [[feedback|feedback]] terug, en een docent kan die feedback naast het antwoord zien bij het handmatig nakijken.
 
 ## Wat je ermee kunt doen
 

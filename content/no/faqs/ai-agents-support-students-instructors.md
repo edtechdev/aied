@@ -24,7 +24,7 @@ ai_assist:
 
 En leverandørdemo varer i førti minutter. Agenten leser emneplanen, lager utkast til neste ukes quiz, flagger tre studenter som ikke har åpnet pensum, og tilbyr å sende dem e-post. Prorektoren din vil ha en lisensbeslutning innen månedens slutt.
 
-En [[agentic-ai|agent]] planlegger, kaller verktøy, holder på kontekst, deler arbeidet i deloppgaver og tilpasser seg over flere turer, som er mer enn en [[conversational-ai|chatbot]] gjør. Rollene dette åpner for, på studentsiden og på undervisersiden, er reelle. Belegget viser ikke at mer autonomi gir mer læring: i den ene direkte sammenligningen her endte en agent og en chatbot likt. Legg autonomien der et menneske sjekker utdataene, behold planleggingen hos den som lærer, og mål undervisningskvalitet mot din egen vurderingsmatrise.
+En [[agentic-ai|agent]] planlegger, kaller verktøy, holder på kontekst, deler arbeidet i deloppgaver og tilpasser seg over flere turer, som er mer enn en [[conversational-ai|chatbot]] gjør. Rollene dette åpner for, på studentsiden og på undervisersiden, er reelle. Belegget viser ikke at mer autonomi gir mer læring: i den ene direkte sammenligningen her endte en agent og en chatbot likt. Legg autonomien der et menneske sjekker utdataene, behold planleggingen hos den som lærer, og mål undervisningskvalitet mot din egen [[rubrics|vurderingsmatrise]].
 
 ## Kortversjonen
 

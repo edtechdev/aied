@@ -33,7 +33,7 @@ connected_concepts: [formative-assessment, ai-feedback-quality, feedback, multim
 
 ## Wat u ermee kunt doen
 
-Studenten nemen een gesproken uitleg op terwijl ze op een whiteboard tekenen. Binnen enkele seconden komt feedback terug op dat [[multimodal]]-antwoord. Docenten maken hun eigen activiteiten of putten uit een bibliotheek met op standaarden afgestemde activiteiten, zodat de feedbackcriteria het curriculum volgen en niet de leverancier: de FAQ zegt dat het hulpmiddel alle K-12-vakken en leeftijden ondersteunt, en noemt 64 talen voor feedback, in de gesproken taal van de student of een taal die de docent kiest. Een docentendashboard toont patronen op klasniveau, zoals veelvoorkomende misvattingen en voorbeelden; opdrachten gaan uit via een LMS-link of deelcode, met aanmelden via Google, Microsoft of Clever.
+Studenten nemen een gesproken uitleg op terwijl ze op een whiteboard tekenen. Binnen enkele seconden komt feedback terug op dat [[multimodal]]-antwoord. Docenten maken hun eigen activiteiten of putten uit een bibliotheek met op standaarden afgestemde activiteiten, zodat de feedbackcriteria het curriculum volgen en niet de leverancier: de FAQ zegt dat het hulpmiddel alle K-12-vakken en leeftijden ondersteunt, en noemt 64 talen voor feedback, in de gesproken taal van de student of een taal die de docent kiest. Een docentendashboard toont patronen op klasniveau, zoals veelvoorkomende misvattingen en [[rubrics|voorbeelden]]; opdrachten gaan uit via een LMS-link of deelcode, met aanmelden via Google, Microsoft of Clever.
 
 ## Voor wie het is
 

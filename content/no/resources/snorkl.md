@@ -33,7 +33,7 @@ connected_concepts: [formative-assessment, ai-feedback-quality, feedback, multim
 
 ## Hva du kan gjøre med det
 
-Studenter spiller inn en muntlig forklaring mens de tegner på et whiteboard. Tilbakemeldingen kommer innen sekunder på det [[multimodal|multimodale]] svaret. Lærere lager egne aktiviteter eller bruker et bibliotek med aktiviteter tilpasset standarder, slik at tilbakemeldingskriteriene følger læreplanen snarere enn leverandørens: FAQ-en sier at verktøyet støtter alle fag og aldre i grunnskole og videregående, og lister 64 språk for tilbakemelding, enten på studentens talte språk eller et læreren velger. Et lærerdashbord synliggjør mønstre på klassenivå, som vanlige misoppfatninger og eksempler; oppgaver sendes ut via LMS-lenke eller deltakelseskode, med pålogging fra Google, Microsoft eller Clever.
+Studenter spiller inn en muntlig forklaring mens de tegner på et whiteboard. Tilbakemeldingen kommer innen sekunder på det [[multimodal|multimodale]] svaret. Lærere lager egne aktiviteter eller bruker et bibliotek med aktiviteter tilpasset standarder, slik at tilbakemeldingskriteriene følger læreplanen snarere enn leverandørens: FAQ-en sier at verktøyet støtter alle fag og aldre i grunnskole og videregående, og lister 64 språk for tilbakemelding, enten på studentens talte språk eller et læreren velger. Et lærerdashbord synliggjør mønstre på klassenivå, som vanlige misoppfatninger og [[rubrics|eksempler]]; oppgaver sendes ut via LMS-lenke eller deltakelseskode, med pålogging fra Google, Microsoft eller Clever.
 
 ## Hvem det er for
 

@@ -65,15 +65,6 @@ connected_articles: [incipit-axiom-grounded-scaffolding-literary-creation-2026, 
 - **[[scaffolding|脚手架]]与写作：** [[veriforge-narrative-drafting-scaffolding-2026|Veriforge]] 与 [[visual-query-tracer-declarative-logic-learning|可视化查询追踪]] 把基于图的结构应用于叙事起草与声明式逻辑学习。
 - **人工策展的文学图谱，以及一次审计所揭示的东西：** [[incipit-axiom-grounded-scaffolding-literary-creation-2026|Incipit]] 把文学前提图谱化——1,455 条公理记录、1,464 条到 149 部作品的映射，以及 472 条带类型的关系——由 [[llm|大语言模型]] 提出候选表述，再由人工策展者选取并落地。其重算后的审计与其结构一样有启发性：每个端点都能解析，且不再留下重复或自指链接，但 1,455 条公理中有 1,448 条只映射到一部作品（跨作品复用因而稀疏），情境分类法无法区分它的两种情境类型，且没有任何来源记录留存下来，使该快照无法重建自己的流水线。结构效度不等于解释质量，而一个没有来源记录的策展图谱既无法审计，也无法刷新。
 
-- **可学习的前置发现取代专家先验。** [[xu-graph-knowledge-tracing-survey-2026|Xu 等人（2026）]] 的一项综述综合发现，基于图的追踪器可以在训练中从作答数据中学习前置结构，取代专家手工制定的先验。GKT 端到端地参数化一个可学习的邻接矩阵，SKT-L 在训练中学习前置关系，PKT 施加 L1 正则化以恢复稀疏的前置图，并用 F1 分数对照真值结构加以评估，而 PSI-KT 的变分贝叶斯框架推断出的有向前置图，比基线模型更贴合人工标注的前置关系。
-
-- **知识缺口检测：** [[knowledge-gap-detection-ai-tas|知识缺口检测]] 在AI教学助手中使用基于图的推理，识别学习者缺少基础概念之处。
-- **[[multimodal|多模态]]与可解释的推理：** [[multimodal-knowledge-graph-educational-reasoning|多模态知识图谱]]把图结构延伸到跨内容模态；[[fair-explainable-edu-recommendations|公平且可解释的推荐]]把知识图谱嵌入与序列建模相结合（一种混合的HKG-GRU框架）。
-- **面向资源推荐的教学结构化图谱：** [[hybrid-cf-kg-recommendation-multimodal-teaching-2026|Liu、Sun 与 Song（2026）]]把每个教学资源实体分解为四个教学维度（教学语境、认知层级、技术特性、文化适应性），在这些维度上计算依赖用户的语义相似度，并通过一个感知能力与进度的系数把它与协同过滤融合——把[[pedagogy|教学]]结构直接编码进推荐信号，而非把资源当作消费品对待。
-- **基于本体的知识库：** [[ontology-layered-hybrid-knowledge-model-personalized-elearning-2026|Ivanova（2026）]]提出一种扎根于描述逻辑的分层混合知识库架构，用一个**被映射的本体系统**取代经典ITS的单本体模型——增加了过程性（基于规则）、概率/模糊以及机器学习提取的隐式知识——外加一个用于描述、发现与复用教育本体的元数据框架。
-- **[[scaffolding|支架]]与写作：** [[veriforge-narrative-drafting-scaffolding-2026|Veriforge]] 与 [[visual-query-tracer-declarative-logic-learning|可视化查询追踪]]把基于图的结构应用于叙事起草与声明式逻辑学习。
-- **人工策展的文学图谱，以及一次审计所揭示的：** [[incipit-axiom-grounded-scaffolding-literary-creation-2026|Incipit]] 对文学前提作图——1,455条公理记录、指向149部作品的1,464条映射、472条带类型的关系——由[[llm|语言模型]]提出候选表述，再由人工策展者选取并加以落实。其重新计算的审计与它的结构同样有教益：每个端点都可解析，且不存在重复或自链接，然而1,455条公理中有1,448条恰好映射到一部作品（因此跨作品复用很稀疏），语境分类法无法区分它的两种语境类型，且没有来源记录留存，使这一快照无法重建自身的流水线。结构有效性不等于解释质量，而一个没有来源信息的策展图谱既无法被审计，也无法被刷新。
-
 ## 由LLM驱动的知识图谱构建
 
 近来的研究探索用[[llm|LLM]]从教育内容自动构建知识图谱。[[xie-hillm-cd-2026|HiLLM-CD]]框架使用多智能体LLM流水线生成练习—概念链接与层级概念树，减少对专家标注的依赖。这与[[generative-ai|生成式人工智能]]在课程设计与自动内容组织中的更广泛应用相连，也与[[rag|RAG（检索增强生成）]]（检索增强生成）相连，在那里图结构化的知识可以比扁平相似度检索改善检索质量。

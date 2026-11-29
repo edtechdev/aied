@@ -27,7 +27,7 @@ connected_concepts: [automated-assessment, assessment-validity, benchmark]
 
 *Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare.*
 
-GradeBench stiller et smalt, nyttig spørsmål om [[automated-assessment|automatisert vurdering]]: gitt en students håndskrevne svar, underviserens rubrikk, en referanseløsning og rubrikkelementene underviseren faktisk valgte, velger en frontiermodell de samme elementene? Fasitene er ekte rubrikkvalg gjort av undervisere og undervisningsassistenter på eksamener og quizer, ikke modelldata som er vurdert på nytt.
+GradeBench stiller et smalt, nyttig spørsmål om [[automated-assessment|automatisert vurdering]]: gitt en students håndskrevne svar, underviserens [[rubrics|rubrikk]], en referanseløsning og rubrikkelementene underviseren faktisk valgte, velger en frontiermodell de samme elementene? Fasitene er ekte rubrikkvalg gjort av undervisere og undervisningsassistenter på eksamener og quizer, ikke modelldata som er vurdert på nytt.
 
 ## Hva du kan gjøre med den
 

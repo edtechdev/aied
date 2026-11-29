@@ -36,7 +36,7 @@ Câu trả lời để nói với đồng nghiệp: trong một khóa học khô
 
 **2.** Giữ một phép đo không trợ giúp trong bất kỳ bài đánh giá nào dùng để chứng nhận năng lực. Khoảng cách ghi nhớ trong dữ liệu quần thể dưới đây biến mất khi có giám sát thi.
 
-**3.** Dùng [[asynchronous-oral-assessment-2026|đánh giá nói không đồng bộ]] ở nơi mức rủi ro biện minh cho công sức sản xuất: prompt đúng lúc, bản ghi ngắn mà sinh viên không thể sửa, rubric được nhúng sẵn, bản gỡ băng được tạo tự động.
+**3.** Dùng [[asynchronous-oral-assessment-2026|đánh giá nói không đồng bộ]] ở nơi mức rủi ro biện minh cho công sức sản xuất: prompt đúng lúc, bản ghi ngắn mà sinh viên không thể sửa, [[rubrics|rubric]] được nhúng sẵn, bản gỡ băng được tạo tự động.
 
 **4.** Cấu hình bất kỳ AI nào bạn cung cấp để nó gợi ý thay vì trả lời, và nhúng nó vào khóa học thay vì dẫn ra ngoài tới một thứ chung chung.
 

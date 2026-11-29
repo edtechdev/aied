@@ -40,7 +40,7 @@ A megbeszélés lényege: szabványosítson egy alkalomsorozatot, amelyben minde
 
 **2.** Tegye az ellenőrzést, a bevallást és a kockázatkezelést a munkasablonba, ahol használják őket, hogy egy szorongó résztvevőnek legyen hova tennie az aggodalmát.
 
-**3.** Az órákat az értékelésre és a rubrikákra fordítsa, ami a leggyengébb terület a kiinduláskor, és ahol a legnagyobb mért javulás mutatkozik.
+**3.** Az órákat az értékelésre és a [[rubrics|rubrikák]]ra fordítsa, ami a leggyengébb terület a kiinduláskor, és ahol a legnagyobb mért javulás mutatkozik.
 
 **4.** Indítson [[discipline-specific-aied|tudományterület-specifikus]] kohorszokat, majd differenciáljon bennük a tapasztalat szerint.
 

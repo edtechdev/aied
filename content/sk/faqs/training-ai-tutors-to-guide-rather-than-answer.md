@@ -62,7 +62,7 @@ Z toho vyplývajú dve veci. Očakávajte, že odmenu niekto obíde, pretože š
 
 ## Urobte odmenu dostatočne hustú, aby učila
 
-Odmena za presnú zhodu je príliš riedka, keď má vec, na ktorej vám záleží, viac dimenzií. [[simulation|Simulátor]] písania SWIM ukazuje postup čisto: promptovanie zakotvené v rubrike dosiahlo najlepší priemerný QWK vlastnosti **0,577** s Claude Sonnet a **0,422** s GPT-5.4, takmer nulu pre otvorený 7B model; učenie s učiteľom dosiahlo **0,474 ± 0,023** pre ten 7B model; GRPO s hustou odmenou normalizovanou na vlastnosti dosiahlo **0,618 ± 0,005** pri každej vlastnosti a prompte ([[swim-student-writing-simulation-2026|SWIM, simulácia písania študentov]]).
+Odmena za presnú zhodu je príliš riedka, keď má vec, na ktorej vám záleží, viac dimenzií. [[simulation|Simulátor]] písania SWIM ukazuje postup čisto: promptovanie zakotvené v [[rubrics|rubrike]] dosiahlo najlepší priemerný QWK vlastnosti **0,577** s Claude Sonnet a **0,422** s GPT-5.4, takmer nulu pre otvorený 7B model; učenie s učiteľom dosiahlo **0,474 ± 0,023** pre ten 7B model; GRPO s hustou odmenou normalizovanou na vlastnosti dosiahlo **0,618 ± 0,005** pri každej vlastnosti a prompte ([[swim-student-writing-simulation-2026|SWIM, simulácia písania študentov]]).
 
 Ten rozdiel vytvoril návrh odmeny. Hustý signál normalizovaný na vlastnosti prekonáva presnú zhodu v prostredí s viacerými vlastnosťami, a ak sa vaša odmena aktivuje len pri dokonalej odpovedi, väčšina trénovacieho signálu je ticho.
 

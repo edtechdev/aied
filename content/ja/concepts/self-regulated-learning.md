@@ -34,7 +34,7 @@ connected_articles: [futterer-srl-genai-support-rct-2026, zhang-ai-self-regulate
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
-> 自己調整学習（SRL）は、学習者が自分の認知的・行動的な働きかけを首尾よい仕方で形づくり発展させうる能動的な参加者であると記述します。AI ツールは SRL の発達を[[scaffolding|足場かけ]]することもできれば、専門性を築く調整の要求を取り除くことで、それを不注意に短絡させることもできます。([[scheu-mobile-chatbot-journaling-motivation-2026|Scheu, 2026]])([[stanford-evidence-base-ai-k12-2026|Walker, 2026]]) 縦断的な証拠はその区別を鋭くします。AI ツールを巡る省察的な利用は[[critical-thinking|批判的思考]]を予測しました（β = 0.43）が知識の伸びは予測せず、道具へのアクセスそのものはそのどちらも変えませんでした。([[melanou-genai-learning-dynamics-longitudinal-2026|Melanou et al., 2026]])
+> 自己調整学習（SRL）は、学習者が自分の認知的・行動的な働きかけを首尾よい仕方で形づくり発展させうる能動的な参加者であると記述します。AI ツールは SRL の発達を[[scaffolding|足場かけ]]することもできれば、専門性を築く調整の要求を取り除くことで、それを不注意に短絡させることもできます。([[scheu-mobile-chatbot-journaling-motivation-2026|Scheu, 2026]])([[stanford-evidence-base-ai-k12-2026|Walker, 2026]]) [[longitudinal-research|縦断的]]な証拠はその区別を鋭くします。AI ツールを巡る省察的な利用は[[critical-thinking|批判的思考]]を予測しました（β = 0.43）が知識の伸びは予測せず、道具へのアクセスそのものはそのどちらも変えませんでした。([[melanou-genai-learning-dynamics-longitudinal-2026|Melanou et al., 2026]])
 
 ## 検討すべき問い
 

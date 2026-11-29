@@ -54,7 +54,7 @@ Kiểu thất bại này rất dễ tái diễn. Một [[generative-ai|công c�
 
 Bản tổng hợp [[ai-ed-evaluation|Đánh giá AI trong giáo dục]] khuyến nghị mức tiến bộ học tập không có hỗ trợ, khả năng ghi nhớ sau một thời gian, chuyển giao sang nhiệm vụ mới, chất lượng lập luận, [[misconceptions|những hiểu lầm]], mức độ tiếp nhận phản hồi, và kết quả của từng nhóm. Mức độ tham gia, sự hài lòng, nhật ký dùng AI, [[self-efficacy|niềm tin vào năng lực bản thân]], và [[technology-acceptance-model|mức độ hữu ích được cảm nhận]] là những thước đo phụ hợp lý và là những thứ thay thế kém cho việc học. Khối lượng công việc và thời gian tiết kiệm được tính là kết quả triển khai, một câu hỏi khác.
 
-Mức tối thiểu ở quy mô lớp học là một đường cơ sở, can thiệp, một thước đo ngay sau can thiệp, và một thước đo không có hỗ trợ về sau. Hãy thêm một điều kiện so sánh khi bạn có thể: cách làm hiện có, không dùng AI, dùng AI không hạn chế so với dùng AI có giàn giáo, hoặc hai thiết kế thay thế. Hãy chấm điểm kết quả biểu hiện có hỗ trợ và không có hỗ trợ bằng hai công cụ riêng biệt, vì một rubric duy nhất sẽ trộn lẫn chúng.
+Mức tối thiểu ở quy mô lớp học là một đường cơ sở, can thiệp, một thước đo ngay sau can thiệp, và một thước đo không có hỗ trợ về sau. Hãy thêm một điều kiện so sánh khi bạn có thể: cách làm hiện có, không dùng AI, dùng AI không hạn chế so với dùng AI có giàn giáo, hoặc hai thiết kế thay thế. Hãy chấm điểm kết quả biểu hiện có hỗ trợ và không có hỗ trợ bằng hai công cụ riêng biệt, vì một [[rubrics|rubric]] duy nhất sẽ trộn lẫn chúng.
 
 ## Đọc mọi con số như một giả thuyết
 

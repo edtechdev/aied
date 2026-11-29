@@ -31,7 +31,7 @@ connected_concepts: [ai-literacy, learning-design, generative-ai, rag, human-in-
 
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
 
-O **Playlab** é uma plataforma de criação onde educadores constroem seus próprios aplicativos de IA em vez de escolher entre modelos de outra pessoa. Um aplicativo é [[rag|fundamentado no seu próprio currículo]], rubricas e referências, em vez de no conhecimento geral do modelo, roda em um modelo que você escolhe (Anthropic, OpenAI, Google, Meta) com o custo visível enquanto você constrói, e pode recorrer a [[knowledge-graph|grafos de conhecimento]] já mapeados para Illustrative Mathematics, OpenSciEd, padrões estaduais e OER Commons.
+O **Playlab** é uma plataforma de criação onde educadores constroem seus próprios aplicativos de IA em vez de escolher entre modelos de outra pessoa. Um aplicativo é [[rag|fundamentado no seu próprio currículo]], [[rubrics|rubrica]]s e referências, em vez de no conhecimento geral do modelo, roda em um modelo que você escolhe (Anthropic, OpenAI, Google, Meta) com o custo visível enquanto você constrói, e pode recorrer a [[knowledge-graph|grafos de conhecimento]] já mapeados para Illustrative Mathematics, OpenSciEd, padrões estaduais e OER Commons.
 
 ## O que você pode fazer com ela
 

@@ -64,7 +64,7 @@ A teszt bármelyikükre: az ülés után mit tud a hallgató megtenni, amit kor�
 
 ## Ellenőrizze az ágenst a saját ítéletével szemben
 
-[[zhang-platform-scores-miss-ai-teaching-agents-2026|Nyolc MI-tanítási ágenst telepítettek egy orvosi tantervben]], és a platform által generált pontszámok és egy független szakértői rubrika eltérően rangsorolták őket. A platform által harmadiknak rangsorolt ágens a tanítási minőségben az utolsó lett. A platformpontszámok a hallgatói teljesítményt indexelik, amely olyan okok miatt mozdul, amelyeknek semmi közük a tanításhoz.
+[[zhang-platform-scores-miss-ai-teaching-agents-2026|Nyolc MI-tanítási ágenst telepítettek egy orvosi tantervben]], és a platform által generált pontszámok és egy független szakértői [[rubrics|rubrika]] eltérően rangsorolták őket. A platform által harmadiknak rangsorolt ágens a tanítási minőségben az utolsó lett. A platformpontszámok a hallgatói teljesítményt indexelik, amely olyan okok miatt mozdul, amelyeknek semmi közük a tanításhoz.
 
 Kérdezze meg, mit számol egy irányítópult-szám, ki írta a mögötte álló rubrikát, és hogyan nézne ki egy alacsony pontszám a hallgatói munkában. A [[pedagogical-safety|pedagógiai biztonság]] ugyanabba az áttekintésbe tartozik, mert a [[pedagogical-agent|ágensek]] lánca megnehezíti annak megmondását, melyik komponens elszámoltatható, amikor egy válasz helytelen.
 

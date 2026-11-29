@@ -34,7 +34,7 @@ connected_concepts: [automated-essay-scoring, ai-feedback-quality, formative-ass
 
 *Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja.*
 
-Useimmat tekoälyvisailuintegraatiot lähettävät jokaisen vastauksen kiinteään arvostelukutsuun. Tämä Moodle-kysymystyyppi tekee päinvastoin: opettaja kirjoittaa arviointikriteerit. Jokaisessa kysymyksessä on **kehote**, joka kertoo mallille, miten vastausta arvioidaan, ja valinnainen **pisteytysmalli**, joka kuvaa, miten pisteet myönnetään, joten kohta ”kirjoita lause imperfektissä” voi määrittää kymmenen pistettä virheettömyydestä, nolla rikkoutuneesta kieliopista ja miinus yksi piste jokaisesta kirjoitusvirheestä. Malli palauttaa arvosanan ja [[feedback|palautteen]], ja opettaja voi nähdä palautteen vastauksen vieressä arvostellessaan käsin.
+Useimmat tekoälyvisailuintegraatiot lähettävät jokaisen vastauksen kiinteään arvostelukutsuun. Tämä Moodle-kysymystyyppi tekee päinvastoin: opettaja kirjoittaa [[rubrics|arviointikriteerit]]. Jokaisessa kysymyksessä on **kehote**, joka kertoo mallille, miten vastausta arvioidaan, ja valinnainen **pisteytysmalli**, joka kuvaa, miten pisteet myönnetään, joten kohta ”kirjoita lause imperfektissä” voi määrittää kymmenen pistettä virheettömyydestä, nolla rikkoutuneesta kieliopista ja miinus yksi piste jokaisesta kirjoitusvirheestä. Malli palauttaa arvosanan ja [[feedback|palautteen]], ja opettaja voi nähdä palautteen vastauksen vieressä arvostellessaan käsin.
 
 ## Mitä sillä voi tehdä
 

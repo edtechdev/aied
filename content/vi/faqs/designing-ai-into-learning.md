@@ -85,7 +85,7 @@ Các thiết bị được điều chỉnh bởi một tiêu chí hình thành s
 
 ## Kiểm tra xem sự ăn khớp có thật
 
-[[mcinnes-salvaging-constructive-alignment-genai-2026|Phân tích diễn ngôn của McInnes và các cộng sự]] trên 14 văn bản hướng dẫn giáo dục đại học cảnh báo rằng lời khuyên đóng khung theo hiệu suất, như dùng AI sinh tạo để soạn chuẩn đầu ra, rubric và đề cương khóa học, tạo ra [[assessment|sự ăn khớp]] trông có vẻ ăn khớp trong khi bỏ bê nửa kiến tạo. Chuẩn đầu ra, hoạt động và đánh giá được tạo ra như những hạng mục rời rạc thay vì phụ thuộc lẫn nhau.
+[[mcinnes-salvaging-constructive-alignment-genai-2026|Phân tích diễn ngôn của McInnes và các cộng sự]] trên 14 văn bản hướng dẫn giáo dục đại học cảnh báo rằng lời khuyên đóng khung theo hiệu suất, như dùng AI sinh tạo để soạn chuẩn đầu ra, [[rubrics|rubric]] và đề cương khóa học, tạo ra [[assessment|sự ăn khớp]] trông có vẻ ăn khớp trong khi bỏ bê nửa kiến tạo. Chuẩn đầu ra, hoạt động và đánh giá được tạo ra như những hạng mục rời rạc thay vì phụ thuộc lẫn nhau.
 
 Cách chữa của họ là sắp xếp lại trình tự. Nhà giáo dục cần hiểu sự ăn khớp kiến tạo đủ để chỉ dẫn, chất vấn và từ chối đầu ra của AI trước khi giao phó bất kỳ phần nào, vì chấp nhận một bề mặt có vẻ hợp lý chính là thất bại đánh giá mà giảng viên vẫn cảnh báo sinh viên. Ở nơi dùng AI, họ lập luận cho những hệ thống bị giới hạn bởi thể chế, [[rag|tăng cường truy xuất]], được cấu hình quanh chính sách và chuẩn chất lượng tại chỗ thay vì các mặc định chung huấn luyện trên internet.
 

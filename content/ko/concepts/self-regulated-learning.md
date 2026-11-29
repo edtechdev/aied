@@ -34,7 +34,7 @@ connected_articles: [futterer-srl-genai-support-rct-2026, zhang-ai-self-regulate
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
-> 자기조절 학습(SRL)은 학습자를 자신의 인지적·행동적 행위를 성공적인 방식으로 형성하고 발전시킬 수 있는 능동적 참여자로 규정합니다. AI 도구는 SRL 발달을 [[scaffolding|스캐폴딩]]할 수도 있고, 전문성을 쌓는 조절적 요구를 제거함으로써 뜻밖에 그것을 단락시킬 수도 있습니다.([[scheu-mobile-chatbot-journaling-motivation-2026|Scheu, 2026]])([[stanford-evidence-base-ai-k12-2026|Walker, 2026]]) 종단적 증거는 이 구분을 더 분명하게 합니다. AI 도구를 둘러싼 성찰적 사용은 [[critical-thinking|비판적 사고]]를 예측했지만(β = 0.43) 지식 향상은 예측하지 못했고, 도구 접근만으로는 둘 다 바뀌지 않았습니다.([[melanou-genai-learning-dynamics-longitudinal-2026|Melanou et al., 2026]])
+> 자기조절 학습(SRL)은 학습자를 자신의 인지적·행동적 행위를 성공적인 방식으로 형성하고 발전시킬 수 있는 능동적 참여자로 규정합니다. AI 도구는 SRL 발달을 [[scaffolding|스캐폴딩]]할 수도 있고, 전문성을 쌓는 조절적 요구를 제거함으로써 뜻밖에 그것을 단락시킬 수도 있습니다.([[scheu-mobile-chatbot-journaling-motivation-2026|Scheu, 2026]])([[stanford-evidence-base-ai-k12-2026|Walker, 2026]]) [[longitudinal-research|종단적]] 증거는 이 구분을 더 분명하게 합니다. AI 도구를 둘러싼 성찰적 사용은 [[critical-thinking|비판적 사고]]를 예측했지만(β = 0.43) 지식 향상은 예측하지 못했고, 도구 접근만으로는 둘 다 바뀌지 않았습니다.([[melanou-genai-learning-dynamics-longitudinal-2026|Melanou et al., 2026]])
 
 ## 생각해 볼 질문들
 
@@ -212,8 +212,6 @@ Learning Letters 연구들의 한 묶음(2026)이 중심 긴장으로 수렴합�
 자기조절을 촉구하는 프롬프트는 그것을 가르치는 것과 같지 않습니다. 7–9학년 학생 371명을 대상으로 한 네 차례 세션의 [[rct|무작위 대조 시험]]에서, 유용성 가치 프롬프트도 인지 전략 프롬프트도 표준 ChatGPT에 비해 전략 사용, 흥미, 노력, 영역 지식을 개선하지 못했습니다([[futterer-srl-genai-support-rct-2026|Fütterer 등, 2026]]). 이 무효과가 중요한 이유는 개입이 변하지 않은 학습 과제에 성찰 프롬프트를 더한 것이기 때문입니다. 작업을 조절한 무엇이든 프롬프트가 아니라 과제와 교실에 놓여 있었습니다.
 
 자기보고는 증거에서 약한 고리입니다. [[neurodiversity|ADHD]] 학생 46명을 대상으로 한 [[wilder-adhd-ai-interview-eye-tracking-2025|Wilder와 Stratchan의]] 연구에서, MSLQ 메타인지 자기조절 하위척도는 면접 등급을 예측하지 못했으나(p = 0.312), 인지 유연성의 수행 과제는 예측했습니다. 이 발견은 자기조절이 무관하다는 것을 보여 주는 것이 아닙니다. 학습자가 자신의 조절에 대해 진술하는 것과 압박 속에서 규칙을 전환하는 능력이 별도로 측정 가능함을 보여 줍니다. [[executive-function|실행 기능]]이 능력 쪽을 담당합니다.
-
-자기보고는 증거에서 약한 고리입니다. ADHD 학생 46명을 대상으로 한 [[wilder-adhd-ai-interview-eye-tracking-2025|Wilder와 Stratchan의]] 연구에서, MSLQ 메타인지 자기조절 하위척도는 면접 등급을 예측하지 못했으나(p = 0.312), 인지 유연성의 수행 과제는 예측했습니다. 이 발견은 자기조절이 무관하다는 것을 보여 주는 것이 아닙니다. 학습자가 자신의 조절에 대해 진술하는 것과 압박 속에서 규칙을 전환하는 능력이 별도로 측정 가능함을 보여 줍니다. [[executive-function|실행 기능]]이 능력 쪽을 담당합니다.
 
 ## 흔한 오해
 

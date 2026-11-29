@@ -23,7 +23,7 @@ ai_assist:
 
 Sinulla on luultavasti käsissäsi tehtävä, joka toimi vuosia ja palauttaa nyt työtä, jota et voi puolustaa. Arvosana sanoo A, mutta tuotos voi olla suureksi osaksi työkalun. Tai opiskelija kiistää matalan arvosanan perusteilla, joita et voi tarkistaa, tai koulutusohjelmasi kirjoittaa arviointilinjaustaan uudelleen ja kysyy, mitä kurssillasi pitäisi muuttaa ensi lukukauden alkuun mennessä.
 
-Lyhyt vastaus: päätä, mitä arvosanan on tarkoitus olla näyttöä, laita tehtävään ainakin yksi vaihe, jonka opiskelija tekee ilman työkalua, ja tee arviointikriteeristöstä sellainen, että se maksaa päättelystä eikä vain tuotteesta. Uudelleensuunnittelu, joka jättää toisen ja kolmannen vaiheen väliin, muuttaa sitä, miten työ tuotetaan, muuttamatta sitä, mitä arvosana voi tukea.
+Lyhyt vastaus: päätä, mitä arvosanan on tarkoitus olla näyttöä, laita tehtävään ainakin yksi vaihe, jonka opiskelija tekee ilman työkalua, ja tee [[rubrics|arviointikriteeristö]]stä sellainen, että se maksaa päättelystä eikä vain tuotteesta. Uudelleensuunnittelu, joka jättää toisen ja kolmannen vaiheen väliin, muuttaa sitä, miten työ tuotetaan, muuttamatta sitä, mitä arvosana voi tukea.
 
 ## Lyhyt versio
 

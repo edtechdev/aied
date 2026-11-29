@@ -66,7 +66,7 @@ SDT 在教育中的 AI [[research-methods-aied|研究]] 中日益被用作一面
 
 - **语言学习中的 ChatGPT 与 SDT 需求：** [[chatgpt-english-language-learning-malaysia|Annamalai 等人（2026）]] 以 SDT 透镜研究 25 名马来西亚大学生，发现 ChatGPT 在 [[language-learning|英语学习]] 中支持自主、关联与胜任——增强语法、写作与会话任务，同时让 [[teacher-role|教育者]] 专注于更高阶的培养。
 
-**SDT 应用于教师自身的 AI 中介实践。** [[claassen-learning-analytics-genai-learning-design-2026|Claassen 等人（2026）]] 以 SDT 为解读透镜，考察教师如何把 [[learning-analytics|学习分析]] 与生成式 AI 整合进 [[learning-design|学习设计]]——发现支持教师的基本需求（自主、胜任、关联）能培育其设计工作所需的创造性 [[problem-solving|问题求解]]。在他们的 ENA 分析中，GenAI 使用与为学生的自我决定而设计（例如与学生共同创建评估评分标准）相关联，把 SDT 从学习者延伸到构建需求支持型 AI 中介环境的教育者。
+**SDT 应用于教师自身的 AI 中介实践。** [[claassen-learning-analytics-genai-learning-design-2026|Claassen 等人（2026）]] 以 SDT 为解读透镜，考察教师如何把 [[learning-analytics|学习分析]] 与生成式 AI 整合进 [[learning-design|学习设计]]——发现支持教师的基本需求（自主、胜任、关联）能培育其设计工作所需的创造性 [[problem-solving|问题求解]]。在他们的 ENA 分析中，GenAI 使用与为学生的自我决定而设计（例如与学生共同创建评估[[rubrics|评分标准]]）相关联，把 SDT 从学习者延伸到构建需求支持型 AI 中介环境的教育者。
 
 对教师自身而言，AI 协作是双刃剑：一项对 468 名大学教师的三波研究发现，它通过心理可得性提高工作投入，又通过工作异化降低投入，而 [[teacher-ai-competency|数字胜任力]] 强化了前一条路径、削弱了后一条（[[teacher-ai-collaboration-work-engagement-2026|Sun 等人（2026）]]）。
 

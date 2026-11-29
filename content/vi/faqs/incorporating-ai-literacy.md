@@ -65,7 +65,7 @@ Mẫu đáng để xây một nhiệm vụ quanh nó là đầu ra nghe hợp l�
 
 Hãy coi đó là một năng lực bạn phải dạy, vì nó không đến cùng với kiến thức môn học. Trong tổng hợp về giáo dục máy tính, sinh viên làm *kém hơn* một cách có ý nghĩa khi sửa mã do AI tạo so với các nhiệm vụ [[summative-assessment|thi]] lập trình truyền thống. Đó là bằng chứng trực tiếp rằng việc đánh giá và sửa chữa đầu ra không tự động chuyển dịch từ kỹ năng chuyên ngành nói chung, và rằng nếu không có hướng dẫn, sinh viên sẽ nộp lại bài sai mà không nhận ra. Bài tổng quan gộp điều này vào khung VIE của mình (Verification, Implementation, Equity, tức thẩm định, triển khai, công bằng) và lập luận rằng việc tham gia phê phán nên là một thành phần được chấm điểm, quan sát được trong bài làm của sinh viên, gọi nó là “cơ chế chung nối mọi can thiệp hiệu quả trong kho ngữ liệu”.
 
-Phiên bản thực dụng: một dòng rubric cho lỗi bạn mong họ bắt được, một dòng cho việc sửa, một dòng cho lý lẽ biện minh. Nếu phần phê bình không mang điểm nào, nó sẽ chỉ còn ba câu viết vội trước khi hết giờ.
+Phiên bản thực dụng: một dòng [[rubrics|rubric]] cho lỗi bạn mong họ bắt được, một dòng cho việc sửa, một dòng cho lý lẽ biện minh. Nếu phần phê bình không mang điểm nào, nó sẽ chỉ còn ba câu viết vội trước khi hết giờ.
 
 ## Gắn với lĩnh vực của bạn và lặp lại
 

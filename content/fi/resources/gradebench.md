@@ -27,7 +27,7 @@ connected_concepts: [automated-assessment, assessment-validity, benchmark]
 
 *Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja.*
 
-GradeBench esittää kapean, hyödyllisen kysymyksen [[automated-assessment|automaattisesta arvioinnista]]: kun annetaan opiskelijan käsinkirjoitettu vastaus, opettajan rubriikki, referenssiratkaisu ja ne rubriikkikohdat, jotka opettaja todella valitsi, valitseeko huippumalli samat kohdat? Kultamerkinnät ovat opettajien ja opetusassistenttien todellisia rubriikkivalintoja kokeista ja testeistä, eivät uudelleenarvioitua mallin tuotosta.
+GradeBench esittää kapean, hyödyllisen kysymyksen [[automated-assessment|automaattisesta arvioinnista]]: kun annetaan opiskelijan käsinkirjoitettu vastaus, opettajan [[rubrics|rubriikki]], referenssiratkaisu ja ne rubriikkikohdat, jotka opettaja todella valitsi, valitseeko huippumalli samat kohdat? Kultamerkinnät ovat opettajien ja opetusassistenttien todellisia rubriikkivalintoja kokeista ja testeistä, eivät uudelleenarvioitua mallin tuotosta.
 
 ## Mitä sillä voi tehdä
 

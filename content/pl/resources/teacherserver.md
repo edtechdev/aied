@@ -35,7 +35,7 @@ connected_concepts: [generative-ai, llm, formative-assessment, teacher-ai-compet
 
 ## Co można z nim zrobić
 
-Dla K-12: generatory scenariuszy lekcji, kart pracy, [[special-education|celów IEP]], zadań tekstowych z matematyki, aktywności czytelniczych, scenariuszy lekcji przyrody i eksperymentów przyrodniczych, coach foniki i czytania, korektor wyniku Lexile, [[automated-question-generation|kreator quizów do programu]], generator perspektywy historycznej i scenariusze etyki technologii. Dla wykładowców: korektor tekstu, parafrazer, generator studiów przypadków, generator pomysłów badawczych, [[feedback|informacja zwrotna do zadania]], pytania do dyskusji i generator rubryk. Serwis publikuje też streszczenia najnowszych badań o SI w edukacji.
+Dla K-12: generatory scenariuszy lekcji, kart pracy, [[special-education|celów IEP]], zadań tekstowych z matematyki, aktywności czytelniczych, scenariuszy lekcji przyrody i eksperymentów przyrodniczych, coach foniki i czytania, korektor wyniku Lexile, [[automated-question-generation|kreator quizów do programu]], generator perspektywy historycznej i scenariusze etyki technologii. Dla wykładowców: korektor tekstu, parafrazer, generator studiów przypadków, generator pomysłów badawczych, [[feedback|informacja zwrotna do zadania]], pytania do dyskusji i generator [[rubrics|rubryk]]. Serwis publikuje też streszczenia najnowszych badań o SI w edukacji.
 
 ## Uwagi
 

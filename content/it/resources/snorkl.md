@@ -37,7 +37,7 @@ connected_concepts: [formative-assessment, ai-feedback-quality, feedback, multim
 
 ## Cosa puoi farci
 
-Gli studenti registrano una spiegazione vocale mentre disegnano su una lavagna. Il feedback ritorna in pochi secondi su quella risposta [[multimodal|multimodale]]. I docenti creano le proprie attività o attingono a una libreria di attività allineate agli standard, così i criteri di feedback seguono il programma scolastico anziché quello del fornitore: le FAQ affermano che lo strumento supporta tutte le materie e le fasce d'età K-12 ed elencano 64 lingue per il feedback, nella lingua parlata dallo studente o in una scelta dal docente. La dashboard del docente mette in evidenza schemi a livello di classe, come idee sbagliate comuni ed esempi eccellenti; i compiti vengono assegnati tramite link LMS o codice di accesso, con accesso tramite Google, Microsoft o Clever.
+Gli studenti registrano una spiegazione vocale mentre disegnano su una lavagna. Il feedback ritorna in pochi secondi su quella risposta [[multimodal|multimodale]]. I docenti creano le proprie attività o attingono a una libreria di attività allineate agli standard, così i criteri di feedback seguono il programma scolastico anziché quello del fornitore: le FAQ affermano che lo strumento supporta tutte le materie e le fasce d'età K-12 ed elencano 64 lingue per il feedback, nella lingua parlata dallo studente o in una scelta dal docente. La dashboard del docente mette in evidenza schemi a livello di classe, come idee sbagliate comuni ed [[rubrics|esempi]] eccellenti; i compiti vengono assegnati tramite link LMS o codice di accesso, con accesso tramite Google, Microsoft o Clever.
 
 ## A chi è rivolto
 

@@ -34,7 +34,7 @@ connected_concepts: [automated-essay-scoring, ai-feedback-quality, formative-ass
 
 *Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*
 
-Većina AI integracija u kvizove šalje svaki odgovor na fiksni poziv za ocjenjivanje. Ovaj Moodleov tip pitanja radi obrnuto: nastavnik piše rubriku. Svako pitanje nosi **upit** koji modelu govori kako procijeniti odgovor i neobveznu **shemu ocjenjivanja** koja opisuje kako se dodjeljuju bodovi, pa stavka „napišite rečenicu u prošlom vremenu“ može odrediti deset bodova za bez pogrešaka, nula za slomljenu gramatiku i minus jedan bod za svaku pravopisnu pogrešku. Model vraća ocjenu i [[feedback|povratnu informaciju]], a nastavnik tu povratnu informaciju može vidjeti uz odgovor kad ocjenjuje ručno.
+Većina AI integracija u kvizove šalje svaki odgovor na fiksni poziv za ocjenjivanje. Ovaj Moodleov tip pitanja radi obrnuto: nastavnik piše [[rubrics|rubriku]]. Svako pitanje nosi **upit** koji modelu govori kako procijeniti odgovor i neobveznu **shemu ocjenjivanja** koja opisuje kako se dodjeljuju bodovi, pa stavka „napišite rečenicu u prošlom vremenu“ može odrediti deset bodova za bez pogrešaka, nula za slomljenu gramatiku i minus jedan bod za svaku pravopisnu pogrešku. Model vraća ocjenu i [[feedback|povratnu informaciju]], a nastavnik tu povratnu informaciju može vidjeti uz odgovor kad ocjenjuje ručno.
 
 ## Što možete raditi s njim
 

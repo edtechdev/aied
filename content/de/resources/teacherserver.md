@@ -36,7 +36,7 @@ connected_concepts: [generative-ai, llm, formative-assessment, teacher-ai-compet
 
 ## Was man damit tun kann
 
-Für K–12: Generatoren für Unterrichtsplan, Arbeitsblatt, [[special-education|IEP-Ziel]], Mathematik-Textaufgabe, Leseaktivität, Wissenschafts-Unterrichtsplan und Wissenschafts-Experiment, ein Lese- und Phonics-Coach, ein Lexile-Score-Anpasser, ein [[automated-question-generation|Quiz-Macher für Curricula]], ein Generator historischer Perspektiven und Szenarien zur Technikethik. Für Fakultätsmitglieder: ein Textkorrektor, Paraphrasierer, Fallstudien-Generator, Forschungsideen-Generator, [[feedback|Aufgaben-Feedback]], Diskussionsaufforderungen und ein Rubriken-Generator. Die Website veröffentlicht außerdem Zusammenfassungen aktueller Forschung zu KI in der Bildung.
+Für K–12: Generatoren für Unterrichtsplan, Arbeitsblatt, [[special-education|IEP-Ziel]], Mathematik-Textaufgabe, Leseaktivität, Wissenschafts-Unterrichtsplan und Wissenschafts-Experiment, ein Lese- und Phonics-Coach, ein Lexile-Score-Anpasser, ein [[automated-question-generation|Quiz-Macher für Curricula]], ein Generator historischer Perspektiven und Szenarien zur Technikethik. Für Fakultätsmitglieder: ein Textkorrektor, Paraphrasierer, Fallstudien-Generator, Forschungsideen-Generator, [[feedback|Aufgaben-Feedback]], Diskussionsaufforderungen und ein [[rubrics|Rubrik]]en-Generator. Die Website veröffentlicht außerdem Zusammenfassungen aktueller Forschung zu KI in der Bildung.
 
 ## Anmerkungen
 

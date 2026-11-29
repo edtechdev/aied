@@ -116,7 +116,7 @@ Poskytněte použitelné alternativy. Studenti potřebují jasnou cestu k lidsk�
 
 **4.** Přidejte jednu kontrolu, která zaznamená studentův vlastní význam nebo rozhodnutí, například dvouvětou poznámku o změně, kterou přijal nebo odmítl.
 
-**5.** Pokud vaše rubrika skóruje [[writing-education|kvalitu psaní]], oddělte to kritérium od pojmového a přečtěte znovu dvě odevzdání od každého s tím rozdělením na mysli.
+**5.** Pokud vaše [[rubrics|rubrik]]a skóruje [[writing-education|kvalitu psaní]], oddělte to kritérium od pojmového a přečtěte znovu dvě odevzdání od každého s tím rozdělením na mysli.
 
 ## Kam dál
 

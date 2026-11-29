@@ -54,7 +54,7 @@ A hiba útja könnyen megismételhető. Az új tevékenységek, új visszajelzé
 
 Az [[ai-ed-evaluation|AIED-értékelés]] szintézise a támogatás nélküli tanulási nyereséget, a késleltetett megtartást, az új feladatra való átvitelt, az érvelés minőségét, a [[misconceptions|tévképzetek]] alakulását, a visszajelzés felhasználását és az alcsoportok teljesítményét javasolja. Az elköteleződés, az elégedettség, a MI-használati naplók, a [[self-efficacy|önhatékonyság]] és az [[technology-acceptance-model|észlelt hasznosság]] ésszerű másodlagos mérőszámok, és gyenge helyettesítői a tanulásnak. A munkaterhelés és a megtakarított idő megvalósítási kimenet, ami más kérdés.
 
-Az osztálytermi léptékű minimum a kiindulási mérés, a beavatkozás, egy azonnali utómérés és egy későbbi, támogatás nélküli mérés. Ahol lehet, vegyen fel összehasonlítási feltételt: a jelenlegi gyakorlatot, a MI nélküli helyzetet, a korlátlan MI-t az állványozott MI-vel szemben, vagy két alternatív tervezetet. A támogatott és a támogatás nélküli teljesítményt külön eszközön pontozza, mert egyetlen rubrika összemosná őket.
+Az osztálytermi léptékű minimum a kiindulási mérés, a beavatkozás, egy azonnali utómérés és egy későbbi, támogatás nélküli mérés. Ahol lehet, vegyen fel összehasonlítási feltételt: a jelenlegi gyakorlatot, a MI nélküli helyzetet, a korlátlan MI-t az állványozott MI-vel szemben, vagy két alternatív tervezetet. A támogatott és a támogatás nélküli teljesítményt külön eszközön pontozza, mert egyetlen [[rubrics|rubrika]] összemosná őket.
 
 ## Minden számot hipotézisként olvasson
 

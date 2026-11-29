@@ -54,7 +54,7 @@ Spôsob zlyhania sa dá ľahko zreprodukovať. [[generative-ai|Univerzálny nás
 
 Syntéza [[ai-ed-evaluation|hodnotenia AI vo vzdelávaní]] odporúča zisk v učení bez pomôcok, odložené zapamätanie, prenos na novú úlohu, kvalitu uvažovania, [[misconceptions|mylné predstavy]], prevzatie spätnej väzby a výkon podskupín. Zapojenie, spokojnosť, záznamy používania AI, [[self-efficacy|sebaúčinnosť]] a [[technology-acceptance-model|vnímaná užitočnosť]] sú rozumné sekundárne meradlá a slabé náhrady za učenie. Záťaž a úspora času sa počítajú ako výsledky implementácie, čo je iná otázka.
 
-Minimom na úrovni triedy je východiskové meranie, intervencia, okamžité meranie po nej a neskoršie meranie bez pomôcok. Pridajte porovnávaciu podmienku, kde môžete: existujúca prax, žiadna AI, neobmedzená AI oproti AI s lešením alebo dva alternatívne dizajny. Asistovaný a neasistovaný výkon skórujte na oddelených nástrojoch, lebo jedna rubrika ich zmieša.
+Minimom na úrovni triedy je východiskové meranie, intervencia, okamžité meranie po nej a neskoršie meranie bez pomôcok. Pridajte porovnávaciu podmienku, kde môžete: existujúca prax, žiadna AI, neobmedzená AI oproti AI s lešením alebo dva alternatívne dizajny. Asistovaný a neasistovaný výkon skórujte na oddelených nástrojoch, lebo jedna [[rubrics|rubrika]] ich zmieša.
 
 ## Čítajte každé číslo ako hypotézu
 

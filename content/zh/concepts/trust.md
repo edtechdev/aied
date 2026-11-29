@@ -1,17 +1,21 @@
 ---
 title: 信任
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-11-29T14:11:12-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, human-ai-collaboration]
 technology: [educational-robotics, intelligent-tutoring]
 ethics: [trust]
 confidence: high
 translation_of: concepts/trust
-source_updated: "2026-11-17T09:26:00-05:00"
+source_updated: "2026-11-24T10:45:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -50,6 +54,8 @@ connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, lucau-uneven-use-sim
 ## 对人工智能系统的信任
 
 本知识库的 [[research-methods-aied|研究]] 考察学习者何时恰当地信任人工智能生成的指导。[[ai-fallibility-warning-help-seeking|关于人工智能易错性的警告]] 可以改善校准：一个简单的透明性干预，告诉学生人工智能导师可能会犯错，在一个数学 ITS 中增加了 [[help-seeking|求助行为（Help-Seeking）]]，提示诚实的局限促进而非破坏恰当的依赖。[[calibrating-trustworthiness-llm-education-2026|与学习工程师共同设计可信度指标]] 表明，信任最好建立在可观察、达成共识的标准上，而非被假定的能力上。[[fouad-bentley-trust-utility-gap-physics-2026|物理]] 与 [[t2i-competence-paradox-2026|图像生成]] 研究揭示了一种持久的*信任—效用差距* —— 用户必须在一件工具的表面胜任力与它在某任务上的实际可靠性之间权衡。在最年幼的用户中，[[vahedian-children-attitudes-ai-chatbot-2026|Vahedian Movahed & Martin (2025)]] 发现，52% 的儿童（6–14 岁）总体上信任一个按年龄定制的聊天机器人，35% 像信任教师或朋友那样信任它，约三分之一愿意向它倾诉；儿童还会用已知答案的问题主动测试它的可信度，且信任没有统计显著的年级差异 —— 说明早期的信任可以在批判性评估之前形成。
+
+**关系性信任可能超出系统所能回馈的限度。** [[ayres-critical-ai-literacies-media-literacy-2026|Ayres（2026）]]认为，把模拟的共情误当作随叫随到的关怀，是聊天机器人最严重的风险，因为用户向一个无法回应的界面倾诉。对高频用户的访谈描述了安全系统介入时的突兀——包括在最要紧的时刻被护栏拒之门外。
 
 关于*一个系统是什么* —— 而不只是它能做什么 —— 的透明性，同样塑造校准：Amico 陪伴原型明确了自己的身份与局限，其意大利—中国试点发现，学习者把它认作一种有界的支持工具，而非自主导师或关系性替代，避免了拟人化的过度信任（[[ai-pedagogical-accompaniment-amico|Benedetti (2026)]]）。
 

@@ -1,7 +1,7 @@
 ---
 title: 虚拟现实与增强现实
 created: "2026-09-13T09:52:00-04:00"
-updated: "2026-11-18T03:14:49-05:00"
+updated: "2026-11-29T14:11:12-05:00"
 type: concept
 pedagogy: [embodied-learning, professional-training]
 technology: [generative-ai, multimodal, simulation]
@@ -9,10 +9,14 @@ ethics: [accessibility]
 confidence: high
 discipline: [medical education, stem education]
 translation_of: concepts/virtual-and-augmented-reality
-source_updated: "2026-11-16T22:52:00-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -63,7 +67,7 @@ VR/AR 的理由建立在临场感与 [[embodied-learning|具身性]]之上，而
 
 对那份缺失测量迄今最清晰的尝试，来自一个职业[[arts-and-media-education|设计工作室]]而非临床场景。在一门 12 周的室内设计课程中，一个配有 LLM 支持助手（渲染为数字人）的 VR 环境（头显加 3D 建模工具）与常规的 [[project-based-learning|项目式]]教学作了比较，助手在每个阶段被赋予不同角色——资源推荐与任务分解、带知识图谱的分层提问、模拟设计效果与缺陷检测，然后是供教师使用的对话日志（[[ai-ive-pbl-vocational-design-creativity-2026|Jin 等（2026）]]）。在 63 份有效回答中，沉浸加代理条件产出了显著更高的设计能力（η²p = .138）与创造能力（η²p = .111）、认知（d = 0.90）与行为（d = 0.75）[[student-engagement|参与]]，以及动机（d = 0.74）与满意度（d = 0.69）——而报告的 [[cognitive-offloading|认知负荷]]*更低*而非更高（d = −0.52），作者归因于助手削减了搜索与跨学科整合的努力。两点限制使这未能定案：观念新颖性与 [[affective-computing|情感]]参与没有变化，且每项结果都是 [[self-report-measures|自陈]]，没有制品评分或头显日志。
 
-与一项可比的[[design-education|设计教育]]部署的对比很有教益。一个使用 [[generative-ai|GenAI]] 加多用户 XR 流水线的建筑工作室发现，使用它的团队设计 [[self-efficacy|自我效能]]信心*下降*，且在盲审小组评分中没有优势。两者的差别与其说在硬件，不如说在编排：职业研究在干预之前就固定了阶段结构、助手在每个阶段的角色以及评分量规，并把生产能力与观念新颖性分开测量。
+与一项可比的[[design-education|设计教育]]部署的对比很有教益。一个使用 [[generative-ai|GenAI]] 加多用户 XR 流水线的建筑工作室发现，使用它的团队设计 [[self-efficacy|自我效能]]信心*下降*，且在盲审小组评分中没有优势。两者的差别与其说在硬件，不如说在编排：职业研究在干预之前就固定了阶段结构、助手在每个阶段的角色以及[[rubrics|评分量规]]，并把生产能力与观念新颖性分开测量。
 
 同一模式的教师向版本更年轻、更脆弱。[[luminote-llm-vr-stage-lighting-education-2026|Liang 等（2026）]]让一位舞台灯光教师对着 VR 场景说出意图，以激光笔作为空间锚点，并让 [[llm|大语言模型（LLM）]] 把它变成教师可审阅的空间标注、可执行的灯光演示与按需的术语解释。在 55 个提示与 531 个生成动作中，助手在表达性、欠明确的目标上最强（245 个视觉效果动作中 212 个被应用，86.5%），在灯具级请求上最弱——28 个被拒绝的动作中有 26 个可追溯到"左侧灯"这类方向性指称被模型解析到了错误的灯具——起约束作用的是对场景空间参照系的落地，而非可执行性。教师把建议当作一个 [[human-in-the-loop-ai|可控的精炼过程]]而非答案：147 个被拒绝或修改的动作中有 127 个（86.4%）随后跟了一个新提示，只有 1 个是手动调整。该研究最值得警惕的结果是表征性的——把专家推理外化的标注，并未与新手所理解的可靠对齐，因此沉浸式 AI 教学既带有上述教学案例的落地问题，也带有第二个问题：教师能力与学习者理解并非同一个目标。
 

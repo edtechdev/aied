@@ -41,8 +41,6 @@ connected_podcasts: [teacher-role-curator-of-learning]
 
 > **Poučavanje** - kako umjetna inteligencija preoblikuje rad, identitet i djelotvornost edukatora. S više od 50 članaka koji ispituju tu dimenziju, baza znanja dokumentira temeljnu preobrazbu: od jedinog izvora znanja do orkestratora okruženja učenja u kojima rade ljudi i umjetna inteligencija. Ova stranica nadilazi opis tog pomaka - detaljno opisuje što nastavnici doista *čine* drukčije, kako mogu prilagoditi svoju praksu i kako se povezuju s [[learning-design|oblikovanjem učenja]], [[ai-literacy|pismenošću o umjetnoj inteligenciji]] i [[academic-integrity|akademskom čestitošću]].
 
-> Malyn-Smith i sur. (2026) to nazivaju paradoksom više ljudskosti: u šest scenarija za 2030. koje je suoblikovalo 20 istraživača iz 13 zemalja, zasićenost umjetnom inteligencijom pojačava, a ne istiskuje ljudski pedagoški rad. Scenariji opisuju umjetnu inteligenciju kao „sustav obrade zraka u ekosustavu učenja“ - primjećujete ga samo kad ne radi.
-
 ## Pitanja za razmatranje
 
 - Stranica opisuje nastavnikov pomak „od jedinog izvora znanja do orkestratora okruženja učenja u kojima rade ljudi i umjetna inteligencija“. Što dobivate, a što gubite kao edukator kad prestanete biti glavni izvor sadržaja?

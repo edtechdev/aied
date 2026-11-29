@@ -107,7 +107,7 @@ connected_articles: [lee-learner-question-types-ai-education-2026, mishra-contro
 - **建构性冲突** —— 挑战学习者设计或推理的对抗性AI智能体，促其重新考量并更深入地建构替代方案，秉承苏格拉底式辅导的传统。([[ai-agents-constructive-conflict-design-education-2026|Han and Martelaro, 2026]])
 
 - **模拟的反对不是真正的反对。** 一个可以按需说出、却从不真正反抗的对立立场，排练了对话的编排却扣留了使它有力的东西：它没有具身、没有利害、不承担后果，因此与一个真人他者不同，它不提供任何通往修复的路径（[[synthetic-position-self-authorship-2026|Du等人（2026）]]）。
-- **通过比较的内部反馈** —— 让学习者把自己的作品与AI生成的范例比较，使比较行为本身产生学习。([[ai-internal-feedback-evaluative-judgments|Chen and To, 2026]])
+- **通过比较的内部反馈** —— 让学习者把自己的作品与AI生成的[[rubrics|范例]]比较，使比较行为本身产生学习。([[ai-internal-feedback-evaluative-judgments|Chen and To, 2026]])
 - **问题类型感知的提示** —— 把学习者问题分类为建构主义角色，使系统能刻意把学生从信息寻求提升到探索性、对话式探究，而不是镜像问题表面暗示的任何认知深度。由于促进者与共同学习者的意图对自动分类器而言仍易混淆，这一设计在用它驱动[[feedback|反馈]]或[[scaffolding|脚手架]]之前保留人工验证分类。([[lee-learner-question-types-ai-education-2026|Lee, 2026]])
 - **共同体作为评价标准** —— 学习者用AI作为设计资源，为自己的共同体设计某种真实的东西，而由共同体知识和共同体从业者作为评判结果的标准，为限制、拒绝或策略性不使用留出空间，只要批判性投入要求如此。([[ojeda-ramirez-community-based-ai-learning|Ojeda-Ramirez、Gyles与Peppler（2026）]])
 

@@ -1,7 +1,7 @@
 ---
 title: 学习迁移
 created: "2026-05-07T18:02:28-04:00"
-updated: "2026-11-18T03:15:06-05:00"
+updated: "2026-11-29T14:11:12-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, metacognition, scaffolding, transfer-of-learning]
@@ -9,10 +9,14 @@ technology: [intelligent-tutoring]
 level: [k 12]
 confidence: high
 translation_of: concepts/transfer-of-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -78,6 +82,8 @@ connected_articles: [yan-agentivism-learning-theory-ai-2026, layer-sensitive-cog
 **分层敏感的卸载与迁移。** [[layer-sensitive-cognitive-offloading-writing-2026|Chen（2026）]]在 [[generative-ai|GenAI]] 辅助写作中直接检验了 Salomon、Perkins 与 Globerson 的"伴随效应 vs. 属于效应"之分：一项八周准实验发现，开放式 AI 协作最大化了辅助写作表现，却产出了*最低*的独立无 AI 近迁移结果，而带反思的有界支持保住了独立能力。更深的卸载层（推理、结构）比表层（语法）预测更差的迁移。这是直接的课堂证据：AI 的*伴随*支持表现增益并不迁移到*属于*支持的独立表现——且委派的深度、而不只是是否用了 AI，塑造迁移。
 
 一个互补的（即便混淆了的）实例来自 [[physics-education|物理]]：波鸿鲁尔大学对核物理与粒子物理导论课程的重新设计（[[ai-particle-physics-education-redesign-2026|Mikhasenko et al.，2026]]）让学生成功完成了有 AI 辅助的、资源丰富的协作研究问题，然而同一批学生在传统无辅助笔试上平均只有 20.6/80，几项认真的尝试甚至无法完成标准计算。作者把这读作证据：辅助表现不会自动迁移到未被提示的表现，而他们的补救是刻意设计——让笔试成为唯一的成绩决定因素，提前公布习题使课堂时间成为准备好的讨论，并在探索性的、允许 AI 的工作周围添加先修准备、范例与巩固。
+
+它的镜像则是[[deskilling|去技能化]]：一种能力从未形成，或因缺乏使用而消退。
 
 ## 支持正向迁移的条件
 

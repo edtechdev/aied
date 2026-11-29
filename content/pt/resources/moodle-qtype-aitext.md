@@ -34,7 +34,7 @@ connected_concepts: [automated-essay-scoring, ai-feedback-quality, formative-ass
 
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
 
-A maioria das integrações de questionário com IA envia cada resposta para uma chamada de correção fixa. Este tipo de questão do Moodle faz o contrário: o professor escreve a rubrica. Cada questão traz um **prompt** que diz ao modelo como avaliar a resposta e um **esquema de correção** opcional que descreve como as notas são atribuídas, de modo que um item como “escreva uma frase no passado” pode especificar dez pontos sem erros, zero por gramática quebrada e um ponto a menos por cada erro ortográfico. O modelo devolve uma nota e [[feedback|feedback]], e o professor pode ver esse feedback ao lado da resposta quando corrige à mão.
+A maioria das integrações de questionário com IA envia cada resposta para uma chamada de correção fixa. Este tipo de questão do Moodle faz o contrário: o professor escreve a [[rubrics|rubrica]]. Cada questão traz um **prompt** que diz ao modelo como avaliar a resposta e um **esquema de correção** opcional que descreve como as notas são atribuídas, de modo que um item como “escreva uma frase no passado” pode especificar dez pontos sem erros, zero por gramática quebrada e um ponto a menos por cada erro ortográfico. O modelo devolve uma nota e [[feedback|feedback]], e o professor pode ver esse feedback ao lado da resposta quando corrige à mão.
 
 ## O que você pode fazer com ele
 

@@ -154,8 +154,6 @@ connected_articles: [edurev-100741-tpack-genai-review, genai-meta-analysis-progr
 
 ## 医疗情境学习中的 GenAI
 
-- **医疗情境学习中 GenAI 的 PRISMA 2020 综述。** Neto 及同事（2026）于五个数据库中做了系统检索（2025 年 11 月 9 日），覆盖情境式、案例式、问题式与 [[simulation|模拟式]]医疗教育中经过同行评议的 GenAI 研究，从 1,151 条记录筛出 23 项纳入研究，并使用 [[mixed-methods-research|混合方法]]评价工具（MMAT）进行评价。他们的主题式综合浮现出六个交叉主题，均锚定于作为教学规约的 [[prompt-engineering|提示设计]]，并记录了在验证标准化、纵向／比较设计与效率量化方面的缺口——这是一份严谨的 [[medical-education|领域特异]] GenAI 系统综述的模板。
-
 ## 常见误解
 
 - **“显著的合并效应意味着干预有效。”** [[yu-k12-ai-education-ai-literacy-meta-analysis-2026|Yu 及同事关于 K-12 AI 教育的元分析]]（**16 项研究、57 个效应量、g = 0.892**）发现了一个大效应，尽管作者对其有所限定。十六项研究是一个狭窄的基础，而在这样的基础上得到的大效应，是一个带有很宽区间的假设。

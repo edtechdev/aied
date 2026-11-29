@@ -65,7 +65,7 @@ A minta, amely köré érdemes feladatot építeni: hihető, de tökéletlen kim
 
 Ezt tanított kompetenciaként kezelje, mert nem jár együtt a tantárgyi tudással. A számítástechnika-oktatási szintézisben a hallgatók szignifikánsan *rosszabbul* teljesítettek a MI által generált kód javításában, mint a hagyományos programozási [[summative-assessment|vizsgafeladatokban]]. Ez közvetlen bizonyíték arra, hogy a kimenet értékelése és javítása nem transzferálódik automatikusan az általános szakterületi készségből, és hogy oktatás nélkül a hallgatók észrevétlenül adják be a hibás munkát. Az áttekintés ezt VIE keretrendszerébe illeszti (Verification, Implementation, Equity, azaz ellenőrzés, megvalósítás, méltányosság), és amellett érvel, hogy a kritikai foglalkozás a hallgatói munka értékelt, megfigyelhető összetevője legyen, „a korpusz minden hatékony beavatkozását összekötő közös mechanizmusnak” nevezve azt.
 
-Gyakorlati változat: egy rubrikasor arra a hibára, amelyet elvárt, hogy észrevegyenek, egy a javításra, egy az indoklásra. Ha a bírálat nem ér pontot, három mondatot kap útközben, a kifelé menet.
+Gyakorlati változat: egy [[rubrics|rubrika]]sor arra a hibára, amelyet elvárt, hogy észrevegyenek, egy a javításra, egy az indoklásra. Ha a bírálat nem ér pontot, három mondatot kap útközben, a kifelé menet.
 
 ## Tegye szakterületspecifikussá, és ismételje
 

@@ -33,7 +33,7 @@ connected_concepts: [academic-integrity, metacognition, writing-education, self-
 
 ## Što možete raditi s tim
 
-Nastavnik može pregledati izvještaj za jednog studenta ili učitati stotine odjednom s nastavničke nadzorne ploče, a studenti mogu pregledati vlastite izvještaje i [[metacognition|promisliti]] o njima. Radi u Google Docsu preko proširenja za preglednik, u vlastitom prostoru za pisanje projekta i u uređivačima LMS-a poput Canvasa, uz dostupnu LTI integraciju; izvještaj se može i preuzeti kao PDF i prenijeti na bilo koju platformu. Projekt objavljuje poticaje za promišljanje koji vode studentski samopregled, smjernice za čitanje obrazaca upotrebe umjetne inteligencije i vodiče za nastavnike.
+Nastavnik može pregledati izvještaj za jednog studenta ili učitati stotine odjednom s nastavničke nadzorne ploče, a studenti mogu pregledati vlastite izvještaje i [[reflection|promisliti]] o njima. Radi u Google Docsu preko proširenja za preglednik, u vlastitom prostoru za pisanje projekta i u uređivačima LMS-a poput Canvasa, uz dostupnu LTI integraciju; izvještaj se može i preuzeti kao PDF i prenijeti na bilo koju platformu. Projekt objavljuje poticaje za promišljanje koji vode studentski samopregled, smjernice za čitanje obrazaca upotrebe umjetne inteligencije i vodiče za nastavnike.
 
 ## Za koga je
 

@@ -116,7 +116,7 @@ Bied werkbare alternatieven. Studenten hebben een duidelijke weg nodig naar mens
 
 **4.** Voeg één controle toe die de eigen betekenis of beslissing van de student vastlegt, bijvoorbeeld een notitie van twee zinnen over een wijziging die die accepteerde of verwierp.
 
-**5.** Als uw rubric [[writing-education|schrijfkwaliteit]] scoort, scheid dat criterium dan van het conceptuele en lees twee inleveringen van elk opnieuw met die splitsing in gedachten.
+**5.** Als uw [[rubrics|rubric]] [[writing-education|schrijfkwaliteit]] scoort, scheid dat criterium dan van het conceptuele en lees twee inleveringen van elk opnieuw met die splitsing in gedachten.
 
 ## Waar u verder kunt gaan
 

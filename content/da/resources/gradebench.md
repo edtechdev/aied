@@ -27,7 +27,7 @@ connected_concepts: [automated-assessment, assessment-validity, benchmark]
 
 *Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*
 
-GradeBench stiller et snævert, nyttigt spørgsmål om [[automated-assessment|automatiseret bedømmelse]]: givet en studerendes håndskrevne svar, underviserens rubric, en referenceløsning og de rubric-punkter, underviseren faktisk valgte, vælger en frontier-model så de samme punkter? Guldlabelsene er virkelige rubric-valg truffet af undervisere og undervisningsassistenter på eksamener og quizzes, ikke genbedømt modeloutput.
+GradeBench stiller et snævert, nyttigt spørgsmål om [[automated-assessment|automatiseret bedømmelse]]: givet en studerendes håndskrevne svar, underviserens [[rubrics|rubric]], en referenceløsning og de rubric-punkter, underviseren faktisk valgte, vælger en frontier-model så de samme punkter? Guldlabelsene er virkelige rubric-valg truffet af undervisere og undervisningsassistenter på eksamener og quizzes, ikke genbedømt modeloutput.
 
 ## Hvad du kan gøre med det
 

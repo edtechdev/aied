@@ -85,7 +85,7 @@ Zariadenia sa riadia hľadiskom formovania verzus [[cognitive-offloading|odľah�
 
 ## Overte, či je zladenie skutočné
 
-[[mcinnes-salvaging-constructive-alignment-genai-2026|Diskurzívna analýza McInnesa a kolegov]] zo 14 dokumentov usmernení pre vysoké školy varuje, že rady formulované cez efektivitu, napríklad používanie generatívnej AI na tvorbu výsledkov učenia, hodnotiacich kritérií a osnov kurzu, vytvárajú [[assessment|zladenie]], ktoré vyzerá zladené, ale zanedbáva konštruktívnu polovicu. Výsledky, aktivity a hodnotenia sa generujú ako samostatné položky, nie ako vzájomne závislé.
+[[mcinnes-salvaging-constructive-alignment-genai-2026|Diskurzívna analýza McInnesa a kolegov]] zo 14 dokumentov usmernení pre vysoké školy varuje, že rady formulované cez efektivitu, napríklad používanie generatívnej AI na tvorbu výsledkov učenia, hodnotiacich [[rubrics|kritérií]] a osnov kurzu, vytvárajú [[assessment|zladenie]], ktoré vyzerá zladené, ale zanedbáva konštruktívnu polovicu. Výsledky, aktivity a hodnotenia sa generujú ako samostatné položky, nie ako vzájomne závislé.
 
 Ich liek je zmena poradia. Pedagógovia by mali rozumieť konštruktívnemu zladeniu natoľko, aby dokázali výstup AI viesť, vypočuť a odmietnuť skôr, než mu odovzdajú akúkoľvek časť, pretože prijatie vierohodného povrchu je tá istá chyba hodnotenia, pred ktorou učitelia varujú študentov. Tam, kde sa AI používa, argumentujú za inštitucionálne ohraničené systémy [[rag|rozšírené vyhľadávaním]], nastavené podľa miestnej politiky a štandardov kvality, a nie podľa všeobecných predvolených nastavení trénovaných na internete.
 

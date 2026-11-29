@@ -116,7 +116,7 @@ Osigurajte izvedive alternative. Studentima treba jasan put do ljudske jezične 
 
 **4.** Dodajte jednu provjeru koja bilježi studentovo vlastito značenje ili odluku, poput bilješke od dvije rečenice o promjeni koju je prihvatio ili odbio.
 
-**5.** Ako vaša rubrika boduje [[writing-education|kvalitetu pisanja]], odvojite taj kriterij od pojmovnoga i ponovno pročitajte po dva rada svake vrste imajući tu podjelu na umu.
+**5.** Ako vaša [[rubrics|rubrika]] boduje [[writing-education|kvalitetu pisanja]], odvojite taj kriterij od pojmovnoga i ponovno pročitajte po dva rada svake vrste imajući tu podjelu na umu.
 
 ## Kamo dalje
 

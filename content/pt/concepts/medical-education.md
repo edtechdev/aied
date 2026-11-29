@@ -1,7 +1,7 @@
 ---
 title: "Educação médica e em profissões de saúde"
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T14:10:15-05:00"
 type: concept
 foundations: [teacher-role]
 technology: [adaptive-learning, simulation]
@@ -11,7 +11,7 @@ audience: [learners, instructors]
 level: [higher ed]
 confidence: high
 translation_of: concepts/medical-education
-source_updated: "2026-11-19T10:16:37-05:00"
+source_updated: "2026-11-24T13:05:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:

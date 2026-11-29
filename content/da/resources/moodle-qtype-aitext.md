@@ -34,7 +34,7 @@ connected_concepts: [automated-essay-scoring, ai-feedback-quality, formative-ass
 
 *Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*
 
-De fleste AI-quizintegrationer sender hvert svar til et fast bedømmelseskald. Denne Moodle-spørgsmålstype gør det modsatte: underviseren skriver rubrikken. Hvert spørgsmål bærer en **prompt**, der fortæller modellen, hvordan svaret skal vurderes, og et valgfrit **bedømmelsesskema**, der beskriver, hvordan point tildeles, så et element som »skriv en sætning i datid« kan angive ti point for ingen fejl, nul for brudt grammatik og ét point fratrukket pr. stavefejl. Modellen returnerer en karakter og [[feedback|feedback]], og en underviser kan se den feedback ved siden af svaret, når der bedømmes manuelt.
+De fleste AI-quizintegrationer sender hvert svar til et fast bedømmelseskald. Denne Moodle-spørgsmålstype gør det modsatte: underviseren skriver [[rubrics|rubrik]]ken. Hvert spørgsmål bærer en **prompt**, der fortæller modellen, hvordan svaret skal vurderes, og et valgfrit **bedømmelsesskema**, der beskriver, hvordan point tildeles, så et element som »skriv en sætning i datid« kan angive ti point for ingen fejl, nul for brudt grammatik og ét point fratrukket pr. stavefejl. Modellen returnerer en karakter og [[feedback|feedback]], og en underviser kan se den feedback ved siden af svaret, når der bedømmes manuelt.
 
 ## Hvad du kan gøre med det
 

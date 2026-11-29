@@ -116,7 +116,7 @@ Bieten Sie brauchbare Alternativen. Studierende brauchen einen klaren Weg zu men
 
 **4.** Fügen Sie eine Prüfung hinzu, die die eigene Bedeutung oder Entscheidung der studierenden Person festhält, etwa eine Notiz von zwei Sätzen zu einer Änderung, die sie angenommen oder abgelehnt hat.
 
-**5.** Wenn Ihre Rubrik [[writing-education|Schreibqualität]] benotet, trennen Sie dieses Kriterium vom konzeptuellen und lesen Sie zwei Abgaben von jedem Fall mit dieser Trennung im Kopf erneut.
+**5.** Wenn Ihre [[rubrics|Rubrik]] [[writing-education|Schreibqualität]] benotet, trennen Sie dieses Kriterium vom konzeptuellen und lesen Sie zwei Abgaben von jedem Fall mit dieser Trennung im Kopf erneut.
 
 ## Wohin als Nächstes
 

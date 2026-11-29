@@ -52,7 +52,7 @@ Kaksi lukuperhettä hallitsee tätä kirjallisuutta. Molemmat mittaavat, miten l
 
 **Yksimielisyyspisteet** (QWK, neliöllisesti painotettu kappa) mittaavat, miten lähelle mallin antamat arvosanat osuvat ihmisen antamia. Malli voi osua arvostelijan kanssa loppuarvosanassa ja olla silti väärässä siinä, miksi, ja juuri miksi on se osa, josta opiskelija oppii.
 
-Opiskelija voi päätyä väärään vastaukseen väärää reittiä, joka näyttää oikealta, eikä mikään samankaltaisuuspiste huomaa sitä. Jos päättely on se, mistä välität, mittarin on luettava sitä: ihmisen soveltama arviointikriteeristö tai juuri sille vaiheelle kirjoitettu tarkistus.
+Opiskelija voi päätyä väärään vastaukseen väärää reittiä, joka näyttää oikealta, eikä mikään samankaltaisuuspiste huomaa sitä. Jos päättely on se, mistä välität, mittarin on luettava sitä: ihmisen soveltama [[rubrics|arviointikriteeristö]] tai juuri sille vaiheelle kirjoitettu tarkistus.
 
 Linear Control Systems -kurssin avustaja raportoi tämän oikein. Sen paras konfiguraatio ylsi viitevastauksia vastaan samankaltaisuuspisteeseen **0,4093**, ja parannus mitattiin luotettavasti nollan yläpuolelle, ja kirjoittajat sanovat suoraan, että luvut mittaavat sanamuotoa ja muotoa ([[lora-finetuned-control-systems-course-qa-2026|Lora-hienosäädetty kurssikysymysvastaaja]]). Pistemäärä ei ole vaikuttava ja artikkeli on silti hyödyllinen, koska se kertoo, mitä pistemäärä kattaa.
 

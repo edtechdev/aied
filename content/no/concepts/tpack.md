@@ -30,8 +30,6 @@ connected_articles: [riandi-chatbot-tpack-ecopedagogy-green-energy-2026, ai-lite
 
 > **Teknologisk [[pedagogy|pedagogisk]] fagkunnskap (TPACK)** — rammeverket (Mishra & Koehler, 2006) som beskriver den integrerte kunnskapen lærere trenger for å bruke teknologi effektivt i undervisningen: samspillet mellom teknologisk kunnskap (TK), pedagogisk kunnskap (PK) og faglig kunnskap (CK), og skjæringspunktene mellom dem. I AI-æraen er TPACK utvidet til **AI-TPACK** / **GenAI-TPACK**, som modellerer hvordan lærere integrerer generativ AI i fagundervisning. Det er den dominerende teoretiske linsen for å forstå hvordan [[teacher-ai-competency|læreres AI-kompetanse]] er strukturert og bygget gjennom [[educational-development|profesjonell utvikling]].
 
-Denne dominansen er også delvis en artefakt fra søket: i en PRISMA-[[meta-analysis-systematic-review|scopinggjennomgang]] av 195 teknologistøttede lærerutdanningsstudier var digital kompetanse, TPACK og DigCompEdu eksplisitte søkebegreper, så kompetanserammeverkenes andel på 46.5 % beskriver det gjenfunnede korpuset snarere enn feltet ([[digital-competence-ai-responsive-pedagogy-2026|Patiño Hernández et al. (2026)]]).
-
 ## Spørsmål å vurdere
 
 - TPACK hevder at effektiv undervisning med teknologi ikke er summen av separate ferdigheter (å kunne faget sitt + å kunne undervise + å kunne verktøyet), men produktet av samspillet mellom dem. Tenk på en leksjon som virkelig fungerte med en teknologi. Hvilke kombinasjoner av fag-, pedagogisk og teknologisk kunnskap — ikke noen enkelt av dem — så ut til å gjøre jobben?

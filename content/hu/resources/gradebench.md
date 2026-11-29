@@ -27,7 +27,7 @@ connected_concepts: [automated-assessment, assessment-validity, benchmark]
 
 *Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*
 
-A GradeBench szűk, hasznos kérdést tesz fel az [[automated-assessment|automatizált értékelésről]]: adott egy diák kézzel írt válasza, az oktató rubrikája, egy referencia-megoldás és a rubrikának azok a tételei, amelyeket az oktató ténylegesen kiválasztott — vajon egy frontier modell ugyanazokat a tételeket választja ki? Az arany címkék valódi oktatói és tanársegédi rubrikaválasztások vizsgákról és kvízekekről, nem pedig újraértékelt modellkimenetek.
+A GradeBench szűk, hasznos kérdést tesz fel az [[automated-assessment|automatizált értékelésről]]: adott egy diák kézzel írt válasza, az oktató [[rubrics|rubrikája]], egy referencia-megoldás és a rubrikának azok a tételei, amelyeket az oktató ténylegesen kiválasztott — vajon egy frontier modell ugyanazokat a tételeket választja ki? Az arany címkék valódi oktatói és tanársegédi rubrikaválasztások vizsgákról és kvízekekről, nem pedig újraértékelt modellkimenetek.
 
 ## Mire használható
 

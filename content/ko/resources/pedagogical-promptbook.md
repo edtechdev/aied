@@ -38,7 +38,7 @@ connected_concepts: [learning-design, prompt-engineering, generative-ai, pedagog
 
 **The Pedagogical Promptbook**은 자신의 증거를 지닌 프롬프트를 모읍니다. 각 장은 확립된 실천 하나를 다루어, 그 뒤에 있는 연구를 검토하고, 저자들이 그 연구를 작동하는 프롬프트로 바꾼 반복 과정을 따라가며, 프롬프트의 성능이 어떻게 평가되었는지를 보고한 뒤, 전체 프롬프트와 부수 자료를 인쇄합니다. 이런 구조가 정당성을 대지 않고 유통되는 프롬프트 라이브러리와 이 책을 구분합니다. 독자는 프롬프트가 무엇에 대해 시험되었고 어떻게 바뀌었는지를 보고, 그 증거가 자신의 강좌에 적용되는지를 스스로 판단할 수 있습니다.
 
-장은 단일 교과가 아니라 [[learning-design|교수설계]]와 교수 실천에 걸칩니다. AI 에이전트 프롬프트에 인지적 도제제도를 내장하는 것, 강좌 설계 중 교수법적 의도를 가시적으로 만드는 것, [[generative-ai|생성형 AI]]를 협력적 동료로 다루는 think-pair-share 변형, 예비 교사를 위한 학습 이론가와의 대화 역할극, [[community-of-inquiry|Community of Inquiry]] 포럼 자동 채점기, 튜터링을 위한 [[formative-assessment|형성적]] [[feedback|피드백]] 시스템, 손으로 쓴 수학에 대한 채점 지원, [[authentic-assessment|진정한 평가]]를 위한 역행 설계, ARCS 동기 모형, Bloom의 분류를 통한 구성적 정렬, 출처 평가를 위한 또래 튜터링, Gagné의 학습 조건이 포함됩니다.
+장은 단일 교과가 아니라 [[learning-design|교수설계]]와 교수 실천에 걸칩니다. AI 에이전트 프롬프트에 인지적 도제제도를 내장하는 것, 강좌 설계 중 교수법적 의도를 가시적으로 만드는 것, [[generative-ai|생성형 AI]]를 협력적 동료로 다루는 think-pair-share 변형, 예비 교사를 위한 학습 이론가와의 대화 역할극, [[community-of-inquiry|Community of Inquiry]] 포럼 자동 채점기, 튜터링을 위한 [[formative-assessment|형성적]] [[feedback|피드백]] 시스템, 손으로 쓴 수학에 대한 채점 지원, [[authentic-assessment|진정한 평가]]를 위한 역행 설계, ARCS 동기 모형, [[bloom-taxonomy|Bloom]]의 분류를 통한 구성적 정렬, 출처 평가를 위한 또래 튜터링, Gagné의 학습 조건이 포함됩니다.
 
 ## 사용하기 전에 알아야 할 것
 

@@ -116,7 +116,7 @@ Ofereça alternativas viáveis. Os estudantes precisam de um caminho claro para 
 
 **4.** Acrescente uma verificação que registre o sentido ou a decisão do próprio estudante, como uma nota de duas frases sobre uma mudança que ele aceitou ou rejeitou.
 
-**5.** Se a sua rubrica pontua a [[writing-education|qualidade da escrita]], separe esse critério do conceitual e releia duas entregas de cada tipo com a separação em mente.
+**5.** Se a sua [[rubrics|rubrica]] pontua a [[writing-education|qualidade da escrita]], separe esse critério do conceitual e releia duas entregas de cada tipo com a separação em mente.
 
 ## Para onde ir a seguir
 

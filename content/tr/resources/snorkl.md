@@ -37,7 +37,7 @@ connected_concepts: [formative-assessment, ai-feedback-quality, feedback, multim
 
 ## Neler yapabilirsiniz
 
-Öğrenciler, beyaz tahtada çizerken bir sesli açıklama kaydeder. Geri bildirim, bu [[multimodal|çok kipli]] yanıta saniyeler içinde döner. Öğretmenler kendi etkinliklerini oluşturur veya standartlara uygun bir etkinlik kitaplığından yararlanır; böylece geri bildirim ölçütleri satıcının değil, müfredatı izler: SSS bölümü aracın tüm K-12 konularını ve yaş gruplarını desteklediğini belirtir ve geri bildirim için 64 dil listeler — öğrencinin konuştuğu dilde veya öğretmenin seçtiği bir dilde. Öğretmen panosu, yaygın yanlış kanılar ve örnek çalışmalar gibi sınıf düzeyi örüntüleri ortaya çıkarır; ödevler LMS bağlantısı veya katılım kodu ile gönderilir ve Google, Microsoft veya Clever ile giriş yapılır.
+Öğrenciler, beyaz tahtada çizerken bir sesli açıklama kaydeder. Geri bildirim, bu [[multimodal|çok kipli]] yanıta saniyeler içinde döner. Öğretmenler kendi etkinliklerini oluşturur veya standartlara uygun bir etkinlik kitaplığından yararlanır; böylece geri bildirim [[rubrics|ölçüt]]leri satıcının değil, müfredatı izler: SSS bölümü aracın tüm K-12 konularını ve yaş gruplarını desteklediğini belirtir ve geri bildirim için 64 dil listeler — öğrencinin konuştuğu dilde veya öğretmenin seçtiği bir dilde. Öğretmen panosu, yaygın yanlış kanılar ve örnek çalışmalar gibi sınıf düzeyi örüntüleri ortaya çıkarır; ödevler LMS bağlantısı veya katılım kodu ile gönderilir ve Google, Microsoft veya Clever ile giriş yapılır.
 
 ## Kimin için
 

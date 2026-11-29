@@ -153,8 +153,6 @@ Dans le paysage méthodologique, la méta-analyse et la revue systématique cons
 
 ## L'IA générative dans l'apprentissage par scénarios en santé
 
-- **Revue PRISMA 2020 de l'IA générative dans l'apprentissage par scénarios en santé.** Neto et ses collègues (2026) ont recherché systématiquement dans cinq bases de données (9 novembre 2025) des études évaluées par les pairs sur l'IA générative dans l'enseignement en santé par scénarios, cas, problèmes et [[simulation|simulation]], triant 1 151 références pour aboutir à 23 études incluses évaluées avec le [[mixed-methods-research|méthodes mixtes]] Appraisal Tool (MMAT). Leur synthèse thématique a fait émerger six thèmes transversaux ancrés sur la [[prompt-engineering|conception des invites]] comme spécification pédagogique, et a documenté des lacunes dans la standardisation de la validation, les dispositifs longitudinaux/comparatifs et la quantification de l'efficience — un modèle pour une revue systématique rigoureuse de l'IA générative propre à un [[medical-education|domaine]].
-
 ## Idées fausses courantes
 
 - **« Un effet regroupé significatif signifie que l'intervention fonctionne. »** La [[yu-k12-ai-education-ai-literacy-meta-analysis-2026|méta-analyse de Yu et coll. sur l'éducation à l'IA en K-12]] (**16 études, 57 tailles d'effet, g = 0.892**) trouve un effet important, que les auteurs eux-mêmes nuancent. Seize études constituent une base étroite, et un effet important sur cette base reste une hypothèse à intervalle large.

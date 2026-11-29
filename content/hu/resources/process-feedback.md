@@ -33,7 +33,7 @@ A **Process Feedback** tanulásközpontú alternatíva a [[ai-detection|MI-detek
 
 ## Mire használható
 
-A tanár egy diák jelentését is megnézheti, vagy több százat is betölthet egyszerre egy tanári irányítópultról, a diákok pedig megnézhetik saját jelentéseiket, és [[metacognition|reflektálhatnak]] rájuk. Működik a Google Docsban böngészőbővítményen keresztül, a projekt saját írásterében és olyan LMS-szerkesztőkben, mint a Canvas, elérhető LTI-integrációval; egy jelentés PDF-ként is letölthető és bármely platformra feltölthető. A projekt reflexiós promptokat tesz közzé a diákok önellenőrzésének vezetéséhez, útmutatást a MI-használati minták olvasásához és tanári útmutatókat.
+A tanár egy diák jelentését is megnézheti, vagy több százat is betölthet egyszerre egy tanári irányítópultról, a diákok pedig megnézhetik saját jelentéseiket, és [[reflection|reflektálhatnak]] rájuk. Működik a Google Docsban böngészőbővítményen keresztül, a projekt saját írásterében és olyan LMS-szerkesztőkben, mint a Canvas, elérhető LTI-integrációval; egy jelentés PDF-ként is letölthető és bármely platformra feltölthető. A projekt reflexiós promptokat tesz közzé a diákok önellenőrzésének vezetéséhez, útmutatást a MI-használati minták olvasásához és tanári útmutatókat.
 
 ## Kinek szól
 

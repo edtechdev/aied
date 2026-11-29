@@ -58,7 +58,7 @@ Das Fehlermuster ist leicht zu reproduzieren. Ein [[generative-ai|Allzweckwerkze
 
 Die Synthese zur [[ai-ed-evaluation|AI-Ed-Evaluation]] empfiehlt Lernzuwachs ohne Hilfsmittel, verzögertes Behalten, Transfer auf eine neue Aufgabe, Qualität des Schlussfolgerns, [[misconceptions|Fehlvorstellungen]], Feedback-Übernahme und Teilgruppenleistung. Engagement, Zufriedenheit, KI-Nutzungsprotokolle, [[self-efficacy|Selbstwirksamkeit]] und [[technology-acceptance-model|wahrgenommene Nützlichkeit]] sind vertretbare Sekundärmaße und schlechte Ersatzgrößen für Lernen. Arbeitslast und Zeitersparnis zählen als Implementierungsergebnisse, eine andere Frage.
 
-Das Minimum im Klassenraummaßstab ist eine Baseline, die Intervention, eine unmittelbare Messung danach und eine spätere Messung ohne Hilfsmittel. Fügen Sie eine Vergleichsbedingung hinzu, wo Sie können: bestehende Praxis, keine KI, unbeschränkte KI gegen gescaffoldete KI oder zwei alternative Designs. Bewerten Sie unterstützte und ununterstützte Leistung mit getrennten Instrumenten, da ein einziges Rubric beides vermischen wird.
+Das Minimum im Klassenraummaßstab ist eine Baseline, die Intervention, eine unmittelbare Messung danach und eine spätere Messung ohne Hilfsmittel. Fügen Sie eine Vergleichsbedingung hinzu, wo Sie können: bestehende Praxis, keine KI, unbeschränkte KI gegen gescaffoldete KI oder zwei alternative Designs. Bewerten Sie unterstützte und ununterstützte Leistung mit getrennten Instrumenten, da ein einziges [[rubrics|Rubric]] beides vermischen wird.
 
 ## Lesen Sie jede Zahl als Hypothese
 

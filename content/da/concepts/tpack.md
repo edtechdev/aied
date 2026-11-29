@@ -30,8 +30,6 @@ connected_articles: [riandi-chatbot-tpack-ecopedagogy-green-energy-2026, ai-lite
 
 > **Teknologisk [[pedagogy|pædagogisk]] indholdsviden (TPACK)** — rammen (Mishra & Koehler, 2006), der beskriver den integrerede viden, lærere har brug for for at bruge teknologi effektivt i undervisningen: samspillet mellem teknologisk viden (TK), pædagogisk viden (PK) og indholdsviden (CK) og deres skæringspunkter. I AI-tiden er TPACK blevet udvidet til **AI-TPACK** / **GenAI-TPACK**, som modellerer, hvordan lærere integrerer generativ AI i fagundervisning. Den er den dominerende teoretiske linse til at forstå, hvordan [[teacher-ai-competency|læreres AI-kompetence]] er struktureret og opbygget gennem [[educational-development|professionel udvikling]].
 
-Denne dominans er også delvist en søgningsartefakt: i et PRISMA-[[meta-analysis-systematic-review|scoping review]] af 195 teknologistøttede læreruddannelsesstudier var digital kompetence, TPACK og DigCompEdu eksplicitte søgedeskriptorer, så de 46,5 % andel af kompetencerammer beskriver det indhentede korpus snarere end feltet ([[digital-competence-ai-responsive-pedagogy-2026|Patiño Hernández m.fl. (2026)]]).
-
 ## Spørgsmål at overveje
 
 - TPACK hævder, at effektiv undervisning med teknologi ikke er summen af separate færdigheder (at kende sit fag + at kende undervisning + at kende værktøjet), men produktet af deres samspil. Tænk på en lektion, der for alvor fungerede med en teknologi. Hvilke kombinationer af indholdsmæssig, pædagogisk og teknologisk viden — ikke nogen enkelt af dem — så ud til at gøre arbejdet?

@@ -34,7 +34,7 @@ connected_concepts: [automated-essay-scoring, ai-feedback-quality, formative-ass
 
 *Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*
 
-Majoritatea integrărilor de quiz cu IA trimit fiecare răspuns la un apel fix de notare. Acest tip de întrebare Moodle face invers: instructorul scrie rubrica. Fiecare întrebare poartă un **prompt** care spune modelului cum să evalueze răspunsul și o **schemă de notare** opțională care descrie cum se acordă punctele, așa că un item de tipul „scrie o propoziție la trecut” poate specifica zece puncte pentru nicio greșeală, zero pentru gramatică ruptă și un punct scăzut pentru fiecare greșeală de ortografie. Modelul returnează un punctaj și [[feedback|feedback]], iar un instructor poate vedea acel feedback lângă răspuns când corectează manual.
+Majoritatea integrărilor de quiz cu IA trimit fiecare răspuns la un apel fix de notare. Acest tip de întrebare Moodle face invers: instructorul scrie [[rubrics|rubrica]]. Fiecare întrebare poartă un **prompt** care spune modelului cum să evalueze răspunsul și o **schemă de notare** opțională care descrie cum se acordă punctele, așa că un item de tipul „scrie o propoziție la trecut” poate specifica zece puncte pentru nicio greșeală, zero pentru gramatică ruptă și un punct scăzut pentru fiecare greșeală de ortografie. Modelul returnează un punctaj și [[feedback|feedback]], iar un instructor poate vedea acel feedback lângă răspuns când corectează manual.
 
 ## Ce poți face cu el
 

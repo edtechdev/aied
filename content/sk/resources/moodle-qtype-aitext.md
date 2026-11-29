@@ -34,7 +34,7 @@ connected_concepts: [automated-essay-scoring, ai-feedback-quality, formative-ass
 
 *Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom.*
 
-Väčšina integrácií AI do kvízov posiela každú odpoveď na pevné volanie hodnotenia. Tento typ otázky pre Moodle robí opak: rubriku píše učiteľ. Každá otázka nesie **prompt**, ktorý modelu hovorí, ako odpoveď vyhodnotiť, a voliteľnú **schému hodnotenia**, ktorá opisuje, ako sa prideľujú body, takže položka „napíš vetu v minulom čase“ môže určiť desať bodov za žiadne chyby, nula za pokazenú gramatiku a jeden bod dole za každý preklep. Model vráti známku a [[feedback|spätnú väzbu]] a učiteľ môže túto spätnú väzbu vidieť vedľa odpovede pri ručnom hodnotení.
+Väčšina integrácií AI do kvízov posiela každú odpoveď na pevné volanie hodnotenia. Tento typ otázky pre Moodle robí opak: [[rubrics|rubriku]] píše učiteľ. Každá otázka nesie **prompt**, ktorý modelu hovorí, ako odpoveď vyhodnotiť, a voliteľnú **schému hodnotenia**, ktorá opisuje, ako sa prideľujú body, takže položka „napíš vetu v minulom čase“ môže určiť desať bodov za žiadne chyby, nula za pokazenú gramatiku a jeden bod dole za každý preklep. Model vráti známku a [[feedback|spätnú väzbu]] a učiteľ môže túto spätnú väzbu vidieť vedľa odpovede pri ručnom hodnotení.
 
 ## Čo s ním môžete robiť
 

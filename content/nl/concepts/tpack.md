@@ -30,8 +30,6 @@ connected_articles: [riandi-chatbot-tpack-ecopedagogy-green-energy-2026, ai-lite
 
 > **Technological [[pedagogy|Pedagogical]] Content Knowledge (TPACK)** — het kader (Mishra & Koehler, 2006) dat de geïntegreerde kennis beschrijft die docenten nodig hebben om technologie effectief in het lesgeven te gebruiken: het samenspel van technologische kennis (TK), pedagogische kennis (PK) en inhoudelijke kennis (CK), en hun doorsneden. In het AI-tijdperk is TPACK uitgebreid tot **AI-TPACK** / **GenAI-TPACK**, dat modelleert hoe docenten generatieve AI integreren in vakinhoudelijk onderwijs. Het is de dominante theoretische lens om te begrijpen hoe [[teacher-ai-competency|AI-competentie van docenten]] is gestructureerd en wordt opgebouwd via [[educational-development|professionalisering]].
 
-Die dominantie is ook deels een artefact van het zoeken: in een PRISMA-[[meta-analysis-systematic-review|scopingreview]] van 195 technologisch ondersteunde studies naar lerarenopleidingen waren digitale competentie, TPACK en DigCompEdu expliciete zoekdescriptoren, dus het aandeel van 46,5% competentiekaders beschrijft het opgehaalde corpus in plaats van het veld ([[digital-competence-ai-responsive-pedagogy-2026|Patiño Hernández et al. (2026)]]).
-
 ## Vragen om over na te denken
 
 - TPACK stelt dat effectief lesgeven met technologie niet de som is van afzonderlijke vaardigheden (je vak kennen + lesgeven kennen + de tool kennen), maar het product van hun samenspel. Denk aan een les die met een technologie werkelijk slaagde. Welke combinaties van inhoudelijke, pedagogische en technologische kennis — en niet één ervan alleen — leken het werk te doen?

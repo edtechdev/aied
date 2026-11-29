@@ -57,7 +57,7 @@ O modo de falha é fácil de reproduzir. Uma [[generative-ai|ferramenta de uso g
 
 A síntese [[ai-ed-evaluation|Avaliação em IA Educacional]] recomenda ganho de aprendizagem sem assistência, retenção tardia, transferência para uma nova tarefa, qualidade do raciocínio, [[misconceptions|concepções errôneas]], aproveitamento do feedback e desempenho por subgrupo. Engajamento, satisfação, registros de uso de IA, [[self-efficacy|autoeficácia]] e [[technology-acceptance-model|utilidade percebida]] são medidas secundárias razoáveis e substitutos ruins para a aprendizagem. Carga de trabalho e economia de tempo contam como desfechos de implementação, uma pergunta diferente.
 
-O mínimo em escala de sala de aula é uma linha de base, a intervenção, uma medida posterior imediata e uma medida tardia sem assistência. Acrescente uma condição de comparação onde puder: prática existente, sem IA, IA sem restrições contra IA com scaffolding, ou dois desenhos alternativos. Pontue o desempenho assistido e o sem assistência em instrumentos separados, já que uma única rubrica vai misturar os dois.
+O mínimo em escala de sala de aula é uma linha de base, a intervenção, uma medida posterior imediata e uma medida tardia sem assistência. Acrescente uma condição de comparação onde puder: prática existente, sem IA, IA sem restrições contra IA com scaffolding, ou dois desenhos alternativos. Pontue o desempenho assistido e o sem assistência em instrumentos separados, já que uma única [[rubrics|rubrica]] vai misturar os dois.
 
 ## Leia qualquer número como uma hipótese
 

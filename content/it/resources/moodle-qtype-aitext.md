@@ -34,7 +34,7 @@ connected_concepts: [automated-essay-scoring, ai-feedback-quality, formative-ass
 
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
 
-La maggior parte delle integrazioni di quiz con IA invia ogni risposta a una chiamata di valutazione fissa. Questo tipo di domanda Moodle fa il contrario: il docente scrive la rubrica. Ogni domanda porta un **prompt** che dice al modello come valutare la risposta e uno **schema di punteggio** opzionale che descrive come vengono assegnati i punti, così una voce «scrivi una frase al passato» può specificare dieci punti per nessun errore, zero per grammatica scorretta e un punto in meno per ogni errore di ortografia. Il modello restituisce un voto e un [[feedback|feedback]], e il docente può vedere quel feedback accanto alla risposta quando corregge a mano.
+La maggior parte delle integrazioni di quiz con IA invia ogni risposta a una chiamata di valutazione fissa. Questo tipo di domanda Moodle fa il contrario: il docente scrive la [[rubrics|rubric]]a. Ogni domanda porta un **prompt** che dice al modello come valutare la risposta e uno **schema di punteggio** opzionale che descrive come vengono assegnati i punti, così una voce «scrivi una frase al passato» può specificare dieci punti per nessun errore, zero per grammatica scorretta e un punto in meno per ogni errore di ortografia. Il modello restituisce un voto e un [[feedback|feedback]], e il docente può vedere quel feedback accanto alla risposta quando corregge a mano.
 
 ## Che cosa puoi farci
 

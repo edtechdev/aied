@@ -36,7 +36,7 @@ connected_concepts: [generative-ai, llm, formative-assessment, teacher-ai-compet
 
 ## 이 도구로 할 수 있는 것
 
-K-12용: 수업 계획, 학습지, [[special-education|IEP 목표]], 수학 서술형 문제, 읽기 활동, 과학 수업 계획과 과학 실험 생성기, 파닉스·읽기 코치, Lexile 점수 조정기, [[automated-question-generation|교육과정 퀴즈 제작기]], 역사적 관점 생성기, 기술 윤리 시나리오. 대학 교수자용: 텍스트 교열기, 패러프레이저, 사례 연구 생성기, 연구 아이디어 생성기, [[feedback|과제 피드백]], 토론 질문, 루브릭 생성기. 이 사이트는 AI in education에 관한 최근 연구 요약도 재게시합니다.
+K-12용: 수업 계획, 학습지, [[special-education|IEP 목표]], 수학 서술형 문제, 읽기 활동, 과학 수업 계획과 과학 실험 생성기, 파닉스·읽기 코치, Lexile 점수 조정기, [[automated-question-generation|교육과정 퀴즈 제작기]], 역사적 관점 생성기, 기술 윤리 시나리오. 대학 교수자용: 텍스트 교열기, 패러프레이저, 사례 연구 생성기, 연구 아이디어 생성기, [[feedback|과제 피드백]], 토론 질문, [[rubrics|루브릭]] 생성기. 이 사이트는 AI in education에 관한 최근 연구 요약도 재게시합니다.
 
 ## 참고 사항
 

@@ -116,7 +116,7 @@ Tilby brukbare alternativer. Studenter trenger en klar vei til menneskelig språ
 
 **4.** Legg til én kontroll som registrerer studentens egen mening eller beslutning, for eksempel et notat på to setninger om en endring de godtok eller avviste.
 
-**5.** Hvis rubrikken din vurderer [[writing-education|skrivekvalitet]], skill det kriteriet fra det begrepsmessige og les to innleveringer av hver på nytt med delingen i mente.
+**5.** Hvis [[rubrics|rubrikk]]en din vurderer [[writing-education|skrivekvalitet]], skill det kriteriet fra det begrepsmessige og les to innleveringer av hver på nytt med delingen i mente.
 
 ## Hvor du kan gå videre
 

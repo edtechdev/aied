@@ -36,7 +36,7 @@ Vastaus, jonka voi antaa kollegalle: asynkronisella kurssilla kaikki se, minkä 
 
 **2.** Pidä yksi avustamaton mittaus jokaisessa arvioinnissa, joka todentaa osaamisen. Alla olevan väestödatan pysyvyyskuilu sulkeutuu, kun valvonta otetaan käyttöön.
 
-**3.** Käytä [[asynchronous-oral-assessment-2026|asynkronista suullista arviointia]] siellä, missä panokset oikeuttavat tuotantotyön: juuri oikeaan hetkeen ajoitetut kehotteet, lyhyet tallenteet, joita opiskelija ei voi muokata, upotetut arviointikriteerit ja automaattisesti luodut litteroinnit.
+**3.** Käytä [[asynchronous-oral-assessment-2026|asynkronista suullista arviointia]] siellä, missä panokset oikeuttavat tuotantotyön: juuri oikeaan hetkeen ajoitetut kehotteet, lyhyet tallenteet, joita opiskelija ei voi muokata, upotetut [[rubrics|arviointikriteerit]] ja automaattisesti luodut litteroinnit.
 
 **4.** Määritä kaikki tarjoamasi tekoäly vihjaamaan vastaamisen sijaan ja upota se kurssiin sen sijaan, että linkität johonkin yleiseen.
 

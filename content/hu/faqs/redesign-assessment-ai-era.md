@@ -23,7 +23,7 @@ ai_assist:
 
 Valószínűleg olyan feladatot tart a kezében, amely évekig működött, és most olyan munkát ad vissza, amelyet nem tud megvédeni. A jegy ötös; a termék nagy része talán az eszközé. Vagy egy diák vitatja az alacsony jegyét olyan alapon, amelyet Ön nem tud ellenőrizni, vagy a képzése átírja az értékelési szabályzatát, és azt kérdezi, minek kell megváltoznia a kurzusában a következő félévre.
 
-A rövid válasz: döntse el, mit kell **bizonyítania** a jegynak, tegyen a feladatba legalább egy lépést, amelyet a diák az eszköz nélkül teljesít, és a rubrika a termék helyett az érvelésért fizessen. Az az újratervezés, amely kihagyja a második és a harmadik lépést, megváltoztatja, hogyan készül a munka, anélkül hogy megváltoztatná, mit tud alátámasztani a jegy.
+A rövid válasz: döntse el, mit kell **bizonyítania** a jegynak, tegyen a feladatba legalább egy lépést, amelyet a diák az eszköz nélkül teljesít, és a [[rubrics|rubrika]] a termék helyett az érvelésért fizessen. Az az újratervezés, amely kihagyja a második és a harmadik lépést, megváltoztatja, hogyan készül a munka, anélkül hogy megváltoztatná, mit tud alátámasztani a jegy.
 
 ## A rövid változat
 

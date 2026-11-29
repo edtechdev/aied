@@ -33,7 +33,7 @@ connected_concepts: [academic-integrity, metacognition, writing-education, self-
 
 ## Hvad du kan gøre med det
 
-En underviser kan se en rapport for én studerende eller indlæse hundredvis på én gang fra et lærerdashboard, og studerende kan se deres egne rapporter og [[metacognition|reflektere]] over dem. Det virker i Google Docs gennem en browserudvidelse, i projektets eget skriverum og i LMS-editorer som Canvas, med LTI-integration tilgængelig; en rapport kan også downloades som PDF og uploades til enhver platform. Projektet offentliggør refleksionsprompts til at guide studerendes selvevaluering, vejledning i at læse AI-brugsmønstre og lærerguider.
+En underviser kan se en rapport for én studerende eller indlæse hundredvis på én gang fra et lærerdashboard, og studerende kan se deres egne rapporter og [[reflection|reflektere]] over dem. Det virker i Google Docs gennem en browserudvidelse, i projektets eget skriverum og i LMS-editorer som Canvas, med LTI-integration tilgængelig; en rapport kan også downloades som PDF og uploades til enhver platform. Projektet offentliggør refleksionsprompts til at guide studerendes selvevaluering, vejledning i at læse AI-brugsmønstre og lærerguider.
 
 ## Hvem det er til
 

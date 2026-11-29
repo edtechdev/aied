@@ -2,13 +2,13 @@
 connected_resources: [clarity, pedagogical-promptbook, snorkl]
 title: "Retroalimentação (Feedback)"
 created: "2026-08-15T19:02:13-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-11-29T14:10:15-05:00"
 type: concept
 assessment: [ai-feedback-quality, assessment, automated-assessment, feedback, feedback-literacy, formative-assessment, peer-assessment]
 connected_faqs: [developing-ai-tutor, ai-feedback-at-scale]
 confidence: high
 translation_of: concepts/feedback
-source_updated: "2026-11-18T10:20:00-05:00"
+source_updated: "2026-11-22T14:15:40-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:

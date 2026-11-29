@@ -30,8 +30,6 @@ connected_articles: [riandi-chatbot-tpack-ecopedagogy-green-energy-2026, ai-lite
 
 > **Technological [[pedagogy|Pedagogical]] Content Knowledge (TPACK)** — a keretrendszer (Mishra és Koehler, 2006), amely leírja azt az integrált tudást, amelyre a tanároknak szükségük van a technológia hatékony használatához a tanításban: a technológiai tudás (TK), a pedagógiai tudás (PK) és a tartalmi tudás (CK), valamint metszeteik kölcsönhatását. Az MI korszakában a TPACK-et **AI-TPACK** / **GenAI-TPACK** irányba terjesztették ki, modellezve, hogyan integrálják a tanárok a generatív MI-t a tantárgyi oktatásba. Ez a domináns elméleti lencse annak megértéséhez, hogyan strukturálódik a [[teacher-ai-competency|tanári MI-kompetencia]], és hogyan épül fel a [[educational-development|szakmai fejlesztésen]] keresztül.
 
-Ez a dominancia részben visszakeresési műtermék is: 195 technológiával támogatott tanárképzési tanulmány PRISMA [[meta-analysis-systematic-review|áttekintő vizsgálatában]] a digitális kompetencia, a TPACK és a DigCompEdu explicit keresési leírók voltak, így a kompetenciakeretrendszerek 46,5%-os aránya a visszakeresett korpuszt írja le, nem a területet ([[digital-competence-ai-responsive-pedagogy-2026|Patiño Hernández és mtsai. (2026)]]).
-
 ## Megfontolandó kérdések
 
 - A TPACK szerint a technológiával való hatékony tanítás nem külön készségek összege (a tantárgy ismerete + a tanítás ismerete + az eszköz ismerete), hanem kölcsönhatásuk szorzata. Gondoljon egy órára, amely valóban működött egy technológiával. A tartalmi, pedagógiai és technológiai tudás mely kombinációi — nem pedig bármelyik önmagában — tűntek úgy, hogy a munkát végzik?

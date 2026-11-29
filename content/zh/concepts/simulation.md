@@ -49,9 +49,6 @@ connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernande
 - **AI 驱动的环境：** 自适应模拟依据学习者的状态调整难度与情境，与 [[adaptive-learning|自适应学习]] 和基于 [[reinforcement-learning|强化学习]] 的辅导相关。
 - **[[virtual-and-augmented-reality|虚拟环境]]与 AI 层是可分离的增益。** 在为期三周的九年级欧姆定律单元中，调整后的成绩在配备 AI 的虚拟实验室为 30 分中的 23.45 分，同一实验室不带 AI 为 20.51 分，实体实验室为 16.57 分（[[li-ahmad-ai-virtual-lab-flipped-physics-2026|Li 与 Ahmad（2026）]]）。完整班级被分派且每班配不同教师，因此这描述的是三种课堂安排，而不是智能体本身。一个病毒学实验室模块展示了相反的归因问题：其班级通过虚拟练习的比例高得多，但这个模拟是随一套课程图谱、一个有依据的助手与自适应路由一起到来的，因此它自身的贡献无法被分离出来（[[ai-multifactorial-virology-lab-teaching-2026|Liu 等，2026]]）。
 
-- **AI 驱动的环境：** 自适应模拟依据学习者的状态调整难度与情境，与 [[adaptive-learning|自适应学习]] 和基于 [[reinforcement-learning|强化学习]] 的辅导相关。
-- **[[virtual-and-augmented-reality|虚拟环境]]与 AI 层是可分离的增益。** 在为期三周的九年级欧姆定律单元中，调整后的成绩在配备 AI 的虚拟实验室为 30 分中的 23.45 分，同一实验室不带 AI 为 20.51 分，实体实验室为 16.57 分（[[li-ahmad-ai-virtual-lab-flipped-physics-2026|Li 与 Ahmad（2026）]]）。完整班级被分派且每班配不同教师，因此这描述的是三种课堂安排，而不是智能体本身。
-
 - **提示生成的模拟让定制实验室触手可及。** 教师可以从一个可复用的提示模板生成课程所需主题的、可在浏览器中运行的模型（滑块、动画、时变图），并对每个模型做两次验证——技术层面一次，再对照已知的解析解一次——而不是接受最接近的已发表模拟（[[benzion-ai-physics-simulations-virtual-lab|Ben-Zion et al.，2025]]）。
 
 - **把人类对应方自动化。** [[astra-atco-training-simulator|Chew et al.（2026）]] 用自主的 [[llm|LLM]] 模拟飞行员取代了为空中交通管制模拟配备的专业人类角色扮演者，消除了培训容量的瓶颈；他们微调过的语音管线把新加坡口音航空语音上的词错误率从 107.80% 降到 23.45%，尽管所有评估都在组件层面进行，没有跑过任何学员队列。
@@ -61,8 +58,6 @@ connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernande
 - **把反事实历史当作一等公民功能。** SupplyNet 的情境化多智能体 [[llm|LLM]] 智能体生成从学习者决策中涌现的供应链动力学，而非脚本化的；其分支时间线让学习者无惩罚地重访早先的选择——14 名参与者中有 13 人把它在为"把决策与表现相连"上的评分评得很高，而基线为 3 人（[[supplynet-visual-exploratory-learning|Li et al.（2026）]]）。
 - **有依据的动力学，而非提示出来的人设。** [[adaptive-virtual-patient-psychotherapy-training|Chen et al.（2026）]] 用近 2,000 小时真实心理治疗转录，把一个虚拟病人的披露动力学参数化，然后在每一轮更新该水平；在 20 位临床医生的 1,033 轮中，其披露随治疗师的[[empathy|共情]]与探索而上升，而同一个 LLM 上仅靠提示的基线则保持平坦。
 - **角色扮演让学习者进入那个角色。** 在模拟智能体提供对应方之处，角色扮演则把那个角色交给学习者。[[remind-robot-mediated-roleplay-antibullying-2026|Sanoubari 及同事（2026）]] 让 18 名 9—10 岁的孩子观看由社交机器人上演的霸凌场景，推理每个角色的立场，然后通过操纵一个机器人化身来排练防卫，并报告在防卫的 [[self-efficacy|自我效能]]感上有增益，以及对"与霸凌者对抗是否真能阻止霸凌"的信念得到了更好的校准。他们"由机器人中介的应用戏剧"这一框定，把人类引导者保留在论坛剧场的角色中，并把自动化局限于叙事控制——这提醒我们，角色扮演中要求高的部分是反思，而非机械。[[lock-integrating-ai-online-learning-higher-ed-2025|Lock、Arteaga 与 Johnson（2025）]] 把角色扮演与模拟并列，作为 AI 支持的[[online-teaching-and-learning|在线学习]]所倚赖的策略之一。
-
-- **把反事实历史当作一等公民功能。** SupplyNet 的情境化多智能体 [[llm|LLM]] 智能体生成从学习者决策中涌现的供应链动力学，而非脚本化的；其分支时间线让学习者无惩罚地重访早先的选择——14 名参与者中有 13 人把它在为"把决策与表现相连"上的评分评得很高，而基线为 3 人（[[supplynet-visual-exploratory-learning|Li et al.（2026）]]）。
 
 - **模拟的学习者：** 学生行为模型让 [[research-methods-aied|研究者]]与设计师能在正式部署前测试[[intelligent-tutoring|辅导系统]]与 [[curriculum-design|课程]]，为 [[student-modeling|学习者建模与自适应教学]] 与 [[knowledge-tracing|知识追踪]] 提供依据。
 - **信任与保真度：** 一个模拟的价值取决于它建模真实情境的保真度——也取决于学习者对其局限的意识，与 [[trust-calibration|信任校准]] 相连。
@@ -81,24 +76,13 @@ connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernande
 
 - **模拟的学习者：** 学生行为模型让 [[research-methods-aied|研究者]]与设计师能在正式部署前测试[[intelligent-tutoring|辅导系统]]与 [[curriculum-design|课程]]，为 [[student-modeling|学习者建模与自适应教学]] 与 [[knowledge-tracing|知识追踪]] 提供依据。
 
-- **信任与保真度：** 一个模拟的价值取决于它建模真实情境的保真度——也取决于学习者对其局限的意识，与 [[trust-calibration|信任校准]] 相连。
-- 学生模拟器在真正要紧之处未能通过保真度检验：即便是最好的微调模型也漏掉了真实学生会犯的错误，而提示方法表现最差，因此模拟器必须在被信任之前先被测量（[[simulated-students-tutoring-dialogues-2026|Scarlatos 等（2026）]]）。
-
 - **拟人性是互动的属性，而非模型的属性。** 一旦两个后端都渲染在同一个化身背后，基于文本的拟人性优势就消失了：参与者把商业模型称为自然（54% 对 22%），而沟通表现完全相同；语音、延迟与轮次重塑了对同一对话质量的感知（[[sophie-clinical-communication-ai-assessment-2026|Hasan et al.（2026）]]）。
 - **模拟式学习中的 [[generative-ai|GenAI]]。** [[genai-scenario-based-healthcare-education-2026|Neto 及同事（2026）]] 对医疗教育中情境式、案例式、问题式与模拟式学习里的 GenAI 做了 [[meta-analysis-systematic-review|系统综述]]，发现对高阶认知技能有正向结果，但其他地方的结果不一致，且混合式 [[human-ai-collaboration|人机协作]]胜过完全自动化的方法。[[conversational-agents-business-simulation-gaming-2026|Wenzel、Geiger 与 Liening（2026）]] 为商业模拟游戏中的自适应支持开发了 AI 对话智能体，应对模拟式学习中常见的 [[formative-assessment|形成性]]反馈与结构化反思不足的缺口。
 
 - **"真实性缺口"界定了 AI 模拟能替代什么。** 在 [[medical-education|临床]]模拟中，[[jiang-ai-powered-simulation-nursing-education-2026|Jiang et al.（2026）]] 对 AI 驱动的护理模拟做的 [[mixed-methods-research|混合方法]]系统综述（19 项研究，N=1,253）发现，AI 对认知知识与情感结果有效，但对复杂的心理运动技能则不一致。他们的**真实性缺口**概念——学习者在情感共鸣、非言语线索识别与触觉／体格检查维度上感知到的不足——解释了*为什么* AI 模拟最适合高度结构化的目标（基础沟通、病史采集），并应处于一个**分级模拟连续体**中，把进阶的心理运动与情感复杂的场景交给人类标准化病人与临床实习。技术上的不稳定（例如语音识别延迟）也会增加额外的 [[cognitive-offloading|认知负荷]]与[[anxiety-and-stress|焦虑]]，因此保真度与稳定性本身就是设计杠杆。这与 [[genai-scenario-based-healthcare-education-2026|Neto et al.]] 关于混合人机方法胜过完全自动化的发现相呼应。
 - **教师与 AI 共同设计的模拟。** 在动手型领域中，既支持概念学习又支持胜任力发展的互动模拟很稀缺，而 GenAI 的输出常常缺乏教学法效度。在 [[stem-education|基于无人机的 STEM 教育]]中，嵌在一门其余完全相同的动手课程里的教师—AI 共同设计模拟，被一项跨 30 名中学生的准实验前测—后测设计评估，考察模拟支持的教学是否产出更优的 [[learning-gains|学习结果]]（[[simulation-assisted-drone-learning-stem-2026|Yeung (2026)]]）。另有，[[agentic-ai|多智能体]]辅导 [[benchmark|基准]]如 ASTRA 用模拟的具备社交智能的智能体，来研究 [[cs-education|程序设计入门]]中参与平衡的协作（[[astra-multi-agent-tutoring-benchmark-2026|Oyelere (2026)]]）。
 
-- **模拟中的[[agency|学习者控制]]是被执行的，而非被授予的。** 在一个群体模拟中的 2 × 2 实验（[[learner-agency-ai-simulation-2026|Su、Nair 与 Nagashima 2026]]）给了部分学生参数滑块、给了部分一个可选的对话智能体、给了部分两者；每个条件都有改善，但一旦控制了[[prior-knowledge|先验知识]]，这两种可及性都没有产生可靠的差异（p = .849 与 p = .108）。预测 [[learning-gains|增益]]的是学习者在何处、以多长时间操纵参数：在概念上最复杂的那一课中持续使用滑块与增益正相关，而在较简单的那一课中同样的行为则为负。对模拟构建者而言，其含义是提供控制本身并不是干预——帮助学习者决定改什么、并记录下改了什么，才是。
-
 - **能动性是设计出来的一层，而不是技术的属性。** [[theelen-classroom-simulations-four-layer-framework-2026|Theelen 等人（2026）]]按所代表的实践、模拟的情境、能动性与适应如何分配，以及学习如何被编排来给模拟分类，而不是按沉浸程度。
-
-- **数字孪生是带一张硬件账单的模拟，而这张账单决定了谁能参与。** 一项对 [[engineering-education|工程]]与 STEM [[higher-ed|高等教育]]中 11 项数字孪生研究的 [[meta-analysis-systematic-review|系统综述]]发现，每一项实现都交付了带实时同步的可用原型，但只有三项报告了统计上显著的 [[learning-gains|学习增益]]。物理装置在五项研究中把并发使用上限压到 1—3 名学生，而社交互动的减少是六项研究中被最常提及的教学法挑战（[[caee-digital-twins-stem-education-systematic-review-2026|Pelayo-González et al.（2026）]]）。
-- **基于智能体的模拟可以把一个[[metacognition|元认知]]理论建模为可检验的系统。** 一个以智能体为基础、受数字孪生启发的框架把五级 AMERT 模型与一个 NetLogo 模拟结合，使研究者可以改变学习者原型与任务条件并观察元认知轨迹，不过作者强调其输出是假设生成，而不是关于真实学习者的证据（[[agent-based-digital-twin-metacognition-2026|Guo，2026]]）。模拟成为对一个原本难以观察的理论的虚拟实验室。
-
-- **模拟来访者跑在了证据前面。** 一项对咨询师教育中生成式人工智能的 14 份文献的范围综述发现，AI 模拟来访者是主导应用，但没有一项研究测量受训者的胜任力、使用对照条件，或检验危机与风险评估情境（[[van-patten-freeman-rath-ai-counselor-education-scoping-2026|Van Patten-Freeman 等，2026]]）。
-- **课程才是决定一项模拟价值的单位。** 课程之桥模型（Curricular Bridge Model）论证，模拟的回报取决于经验如何在一个项目中排序——情境复用、推理要求的变异、证据如何喂养进阶——而不是取决于平台保真度（[[herrera-alcaino-simulation-curricular-coherence-2026|Herrera Alcaíno，2026]]）。
 
 ### 关联
 

@@ -34,7 +34,7 @@ connected_concepts: [formative-assessment, ai-feedback-quality, feedback, multim
 
 ## O que você pode fazer com ela
 
-Os estudantes gravam uma explicação em voz alta enquanto desenham em um quadro. O feedback retorna em segundos sobre essa resposta [[multimodal|multimodal]]. Os professores criam suas próprias atividades ou recorrem a uma biblioteca de atividades alinhadas a padrões, de modo que os critérios de feedback seguem o currículo, e não o do fornecedor: o FAQ diz que a ferramenta suporta todas as disciplinas e idades da educação básica, e lista 64 idiomas para o feedback, no idioma falado do estudante ou em um escolhido pelo professor. Um painel do professor revela padrões de turma, como concepções equivocadas comuns e exemplares; as tarefas são distribuídas por link de LMS ou código de entrada, com login via Google, Microsoft ou Clever.
+Os estudantes gravam uma explicação em voz alta enquanto desenham em um quadro. O feedback retorna em segundos sobre essa resposta [[multimodal|multimodal]]. Os professores criam suas próprias atividades ou recorrem a uma biblioteca de atividades alinhadas a padrões, de modo que os critérios de feedback seguem o currículo, e não o do fornecedor: o FAQ diz que a ferramenta suporta todas as disciplinas e idades da educação básica, e lista 64 idiomas para o feedback, no idioma falado do estudante ou em um escolhido pelo professor. Um painel do professor revela padrões de turma, como concepções equivocadas comuns e [[rubrics|exemplar]]es; as tarefas são distribuídas por link de LMS ou código de entrada, com login via Google, Microsoft ou Clever.
 
 ## Para quem é
 

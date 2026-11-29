@@ -116,7 +116,7 @@ Tillhandahåll genomförbara alternativ. Studenter behöver en tydlig väg till 
 
 **4.** Lägg till en kontroll som registrerar studentens egen betydelse eller eget beslut, till exempel en två meningar lång notering om en ändring de accepterade eller avvisade.
 
-**5.** Om din matris poängsätter [[writing-education|skrivkvalitet]], skilj det kriteriet från det begreppsliga och läs om två inlämningar av varje med uppdelningen i åtanke.
+**5.** Om din [[rubrics|matris]] poängsätter [[writing-education|skrivkvalitet]], skilj det kriteriet från det begreppsliga och läs om två inlämningar av varje med uppdelningen i åtanke.
 
 ## Vart du går härnäst
 

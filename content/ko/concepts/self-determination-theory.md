@@ -68,11 +68,7 @@ SDT는 점점 더 학습자 대상 및 교수자 대상 AI 시스템 모두에 �
 
 **아동의 GenAI 사용에 대한 틀로서의 자율성 지지.** [[family-school-autonomy-support-genai-2026|Fan, Li and Zhang (2026)]]는 책임 있는 사용의 문제를 제한에서 필요 지지로 옮겨, 중요한 구별이 아동 주변의 성인들이 자율성을 통제하기보다 지지하는지 여부라는 것을 논증하며, SDT의 용어로 [[cognitive-offloading|인지 부하 외주화]]의 의존적 형태와 자율적 형태를 구별합니다. 의존적 전가는 [[agency|학습자 주체성]]을 이전하고 내재적 동기를 낮추며, 자율적 전가는 학습자가 인식론적 통제를 유지하는 동안 [[scaffolding|비계처럼]] 떠받칩니다. 이 검토의 두 가지 특징은 SDT 적용에 직접 관련됩니다. 그것은 자율성 지지가 허용이 아님을 주장하며, 현재 지침이 가정하는 가정-학교 조율을 시험되지 않은 가설로 다루어, 가정만, 학교만, 조율된, 그리고 평소 실천 지침을 대조하는 요인 설계 시험만이 구별할 수 있는 가산적, 시너지적, 보완적 버전을 형식화합니다.
 
-**아동의 GenAI 사용에 대한 틀로서의 자율성 지지.** [[family-school-autonomy-support-genai-2026|Fan, Li and Zhang (2026)]]는 책임 있는 사용의 문제를 제한에서 필요 지지로 옮겨, 중요한 구별이 아동 주변의 성인들이 자율성을 통제하기보다 지지하는지 여부라는 것을 논증하며, SDT의 용어로 [[cognitive-offloading|인지 부하 외주화]]의 의존적 형태와 자율적 형태를 구별합니다. 의존적 전가는 [[agency|학습자 주체성]]을 이전하고 내재적 동기를 낮추며, 자율적 전가는 학습자가 인식론적 통제를 유지하는 동안 [[scaffolding|비계처럼]] 떠받칩니다. 이 검토의 두 가지 특징은 SDT 적용에 직접 관련됩니다. 그것은 자율성 지지가 허용이 아님을 주장하며, 현재 지침이 가정하는 가정-학교 조율을 시험되지 않은 가설로 다루어, 가정만, 학교만, 조율된, 그리고 평소 실천 지침을 대조하는 요인 설계 시험만이 구별할 수 있는 가산적, 시너지적, 보완적 버전을 형식화합니다.
-
 ## 관련 개념과의 연결
-
-SDT는 [[motivation|동기]]를 그것의 상위 구인으로 하여 직접 연결되며, 감정을 인식하는 AI 설계를 위해 [[affective-computing|정서 컴퓨팅]]과 [[affective-tutoring|감성 튜터링]]에, 그리고 학습자가 AI가 매개하는 환경을 어떻게 경험하는지에 대해 [[student-experience|학생 경험]]에 연결됩니다. 이론의 자율성에 대한 강조는 [[self-regulated-learning|자기조절 학습]]에 연결되며, 그것의 유능감 차원은 [[self-efficacy-tutoring-learning|Cen et al. (2026)]]과 [[teacher-ai-competency|교수자의 AI 역량]]에 연결됩니다. SDT는 필요 지지적 설계가 AI를 사용하도록 교육자들을 준비시키는 데 전이 가능한 원칙이기 때문에 [[professional-training|직장 학습]]과 [[educational-development|교육 개발]]에 특히 관련됩니다.
 
 SDT는 [[motivation|동기]]를 그것의 상위 구인으로 하여 직접 연결되며, 감정을 인식하는 AI 설계를 위해 [[affective-computing|정서 컴퓨팅]]과 [[affective-tutoring|감성 튜터링]]에, 그리고 학습자가 AI가 매개하는 환경을 어떻게 경험하는지에 대해 [[student-experience|학생 경험]]에 연결됩니다. 이론의 자율성에 대한 강조는 [[self-regulated-learning|자기조절 학습]]에 연결되며, 그것의 유능감 차원은 [[self-efficacy-tutoring-learning|Cen et al. (2026)]]과 [[teacher-ai-competency|교수자의 AI 역량]]에 연결됩니다. SDT는 필요 지지적 설계가 AI를 사용하도록 교육자들을 준비시키는 데 전이 가능한 원칙이기 때문에 [[professional-training|직장 학습]]과 [[educational-development|교육 개발]]에 특히 관련됩니다.
 

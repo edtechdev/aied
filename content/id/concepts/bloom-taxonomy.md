@@ -67,8 +67,8 @@ Garis sejajar mengukur pertanyaan desain secara langsung. Kerangka selaras Bloom
 
 ## Implikasi untuk desain dan penelitian
 
-- **Validasi labelnya, jangan mengandaikannya.** Perlakukan tingkat Bloom sebagai klaim tentang tuntutan yang dimaksudkan dan periksa terhadap perilaku butir empiris sebelum menggunakannya untuk argumen [[assessment-validity|validitas]].
-- **Harapkan peluruhan pengelompok.** Pengelompok Bloom dipasang pada sebuah korpus, jadi laporkan kinerja di luar distribusi bersama kecocokan di dalam distribusi, dan utamakan [[llm|LLM]] dengan prompt atau pelatihan ulang pada butir domain target berlabel.
+- **Validasi labelnya, jangan mengandaikannya.** Perlakukan tingkat Bloom sebagai klaim tentang tuntutan yang dimaksudkan dan periksa terhadap perilaku butir empiris sebelum menggunakannya untuk argumen validitas.
+- **Harapkan peluruhan pengelompok.** Pengelompok Bloom dipasang pada sebuah korpus, jadi laporkan kinerja di luar distribusi bersama kecocokan di dalam distribusi, dan utamakan LLM dengan prompt atau pelatihan ulang pada butir domain target berlabel.
 - **Nilai prosesnya, bukan hanya artefaknya.** Jika produk dapat dibuat mesin, bukti yang dapat dinilai bergeser ke interogasi, adaptasi, dan arahan yang diterapkan pembelajar.
 - **Pertahankan kosakatanya, buang tangganya.** Enam tingkat tetap bahasa bersama yang berguna untuk tuntutan yang dimaksudkan; urutan kaku dari bawah ke atas adalah bagian yang dibuat tak tertahankan oleh AI.
 - **Gunakan sebagai lensa analitis di tempat yang cocok.** Mengode tugas delegasi menurut tingkat dapat menggambarkan apa yang diserahkan pembelajar pada sistem, seperti ketika mahasiswa sarjana mengalihdayakan paling banyak pada tingkat Mencipta, tetapi ode itu menggambarkan perilaku, bukan pembelajaran ([[student-cognitive-offloading-ai-higher-ed-2026|Piatnitckaia et al., 2026]]).

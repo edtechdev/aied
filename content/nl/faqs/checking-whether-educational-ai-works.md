@@ -52,7 +52,7 @@ Twee families van getallen domineren deze literatuur. Beide meten hoe dicht uw u
 
 **Overeenstemmingsscores** (QWK, quadratic weighted kappa) meten hoe dicht de cijfers van het model bij die van een mens liggen. Een model kan de beoordelaar op het eindcijfer evenaren en toch fout zitten over het waarom, en het waarom is het deel waarvan een student leert.
 
-Een student kan een fout antwoord bereiken langs een verkeerde route die op een juiste lijkt, en geen enkele gelijkenisscore merkt dat. Als redeneren is wat u belangrijk vindt, moet de maatstaf dat lezen: een rubric die door een persoon wordt toegepast, of een controle die voor die specifieke stap is geschreven.
+Een student kan een fout antwoord bereiken langs een verkeerde route die op een juiste lijkt, en geen enkele gelijkenisscore merkt dat. Als redeneren is wat u belangrijk vindt, moet de maatstaf dat lezen: een [[rubrics|rubric]] die door een persoon wordt toegepast, of een controle die voor die specifieke stap is geschreven.
 
 De cursusassistent voor Linear Control Systems rapporteert dit op de juiste manier. De beste configuratie haalde een gelijkenisscore van **0,4093** tegen referentieantwoorden, waarbij de verbetering betrouwbaar boven nul lag, en de auteurs zeggen ronduit dat de getallen formulering en formaat meten ([[lora-finetuned-control-systems-course-qa-2026|verslag over de cursusassistent Linear Control Systems]]). De score is weinig indrukwekkend en het artikel is toch nuttig, omdat het zegt wat de score dekt.
 

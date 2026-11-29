@@ -65,7 +65,7 @@ Obrazac oko kojeg vrijedi graditi zadatak jest uvjerljiv, ali nesavršen rezulta
 
 Tretirajte to kao kompetenciju koju poučavate, jer ne dolazi sa znanjem predmeta. U sintezi o računalnom obrazovanju studenti su bili značajno *lošiji* u ispravljanju koda koji je generirala umjetna inteligencija nego u tradicionalnim [[summative-assessment|ispitnim]] zadacima programiranja. To je izravan dokaz da se evaluacija i popravak rezultata ne prenose automatski iz opće disciplinarne vještine i da će bez poduke studenti ponovno predati netočan rad, a da to ne primijete. Pregled to uklapa u svoj okvir VIE (Verification, Implementation, Equity) i tvrdi da kritičko bavljenje treba biti ocjenjivana, vidljiva komponenta studentskog rada, nazivajući ga „zajedničkim mehanizmom koji povezuje svaku učinkovitu intervenciju u korpusu“.
 
-Praktična verzija: jedan redak rubrike za pogrešku koju ste očekivali da će uhvatiti, jedan za popravak, jedan za obrazloženje. Ako kritika ne nosi bodove, dobiva tri rečenice na odlasku kroz vrata.
+Praktična verzija: jedan redak [[rubrics|rubrike]] za pogrešku koju ste očekivali da će uhvatiti, jedan za popravak, jedan za obrazloženje. Ako kritika ne nosi bodove, dobiva tri rečenice na odlasku kroz vrata.
 
 ## Učinite to specifičnim za svoje područje i ponavljajte
 

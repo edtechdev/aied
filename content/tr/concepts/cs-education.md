@@ -154,7 +154,7 @@ BS eğitimi; [[computational-thinking|Hesaplamalı düşünme]], [[stem-educatio
 
 - **“Kod üzerinde anlaşma, notlandırıcının kodu okuduğu anlamına gelir.”** Kıyaslamanın iki eğitmen puanlayıcısı C++ yanıtlarında **0,815** düzeyinde anlaştı: **dört** model bu tavanın %100’ünün üzerinde bir aralıkla onları geçti, **on dört** model ise **%33**’e kadar altında kaldı. Aynı kod görevinde tam puan isteyen bir not, Qwen3 235B’nin notunu **ölçeğin %83,2’si** kadar yükseltti ve bataryadaki yedi model boş yanıtlara puan verdi; bu nedenle [[porcaro-ai-grading-benchmark-2026|öğrenci kodu üzerinde bir notlandırma geçişi, anlaşma sayısının yanında başarısızlık testlerine ihtiyaç duyar]].
 
-- **“Etki, bir dersin her aşamasında aynıdır.”** İş büyüdükçe büyüdü: **14 düzeyli** bir rubrikle notlandırılan **60 tam Java programında**, etiketin etkisi GPT-4.1-mini’de kısa yanıt boyutunun **2,8 katı**, Qwen’de **2,4 katı** oldu; Gemini’de ise yalnızca **0,4 katı**. [[porcaro-ai-grader-reliability-2026|Görev ve rubrik, etkinin ölçtüğü şeyin parçasıdır]]; bu nedenle kısa yanıtlarda doğrulanan bir boyut programlara aktarılmaz.
+- **“Etki, bir dersin her aşamasında aynıdır.”** İş büyüdükçe büyüdü: **14 düzeyli** bir [[rubrics|rubrikle]] notlandırılan **60 tam Java programında**, etiketin etkisi GPT-4.1-mini’de kısa yanıt boyutunun **2,8 katı**, Qwen’de **2,4 katı** oldu; Gemini’de ise yalnızca **0,4 katı**. [[porcaro-ai-grader-reliability-2026|Görev ve rubrik, etkinin ölçtüğü şeyin parçasıdır]]; bu nedenle kısa yanıtlarda doğrulanan bir boyut programlara aktarılmaz.
 
 ## Yaygın yanlış anlamalar
 

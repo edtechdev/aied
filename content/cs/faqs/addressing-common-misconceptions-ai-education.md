@@ -284,7 +284,7 @@ Výsledek 94 % nezachycených prací pochází z odevzdaných prací vložených
 
 ### „Dodavatel nám ukázal benchmark a šťastnou případovou studii.“
 
-Zeptejte se, co benchmark měřil a zda se nějaký student se zavřeným nástrojem něco naučil. Skóre v tutorské rubrice a učební zisk ve třídě jsou různá tvrzení a pilot bez srovnávací podmínky vám neřekne, které z nich máte. Stejná skepse platí pro váš vlastní dashboard.
+Zeptejte se, co benchmark měřil a zda se nějaký student se zavřeným nástrojem něco naučil. Skóre v tutorské [[rubrics|rubrice]] a učební zisk ve třídě jsou různá tvrzení a pilot bez srovnávací podmínky vám neřekne, které z nich máte. Stejná skepse platí pro váš vlastní dashboard.
 
 ### „Učitelé prostě potřebují víc školení.“
 

@@ -5,12 +5,16 @@ type: concept
 technology: [ai-technologies, learning-analytics, multimodal, visualization]
 confidence: medium
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-11-18T03:14:47-05:00"
+updated: "2026-11-29T14:11:12-05:00"
 translation_of: concepts/visualization
-source_updated: "2026-11-16T05:34:55-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -64,7 +68,7 @@ connected_articles: [interactive-learning-dashboards-engagement, mllm-scientific
 
 ## 幻灯片、漫画与多视图工具的实践
 
-实用系统把这些原则大规模地付诸实践。AISSA 把基于大语言模型的[[rubrics|评分标准]]评分与学习分析仪表板结合，对学生演示幻灯片交付自动化、迭代的反馈，每次评价在 1–3 分钟内处理 90 份演示，成本以美分计，被感知的[[usability-research|可用性]]很高——而学生选择性地应用反馈，有时无视与其视觉设计冲突的建议。在[[cs-education|编程教育]]中，Flowcode 把一个代码结构流程图与一个面向学习的聊天配对，帮助新手创意编程者理解并扩展找到的范例，其中可视化与[[desirable-difficulties|生产性摩擦]]把 AI 使用导向学习而非绕过。然而视觉[[scaffolding|脚手架]]并非普遍有效：[[code-anchor-multi-view-visualization|Sibia (2026)]]发现尽管有视觉脚手架，学生仍把约 47% 的注视时间花在代码上，其驱动因素是能动性、表示契合度与隐喻视图的被感知正当性。这些[[student-experience|学习者体验]]发现提醒，可视化设计必须顾及[[affective-computing|情感]]与社会因素，而不只是认知可供性。
+实用系统把这些原则大规模地付诸实践。AISSA 把基于大语言模型的[[rubrics|评分标准]]评分与学习分析仪表板结合，对学生演示幻灯片交付自动化、迭代的反馈，每次评价在 1–3 分钟内处理 90 份演示，成本以美分计，被感知的[[usability-research|可用性]]很高——而学生选择性地应用反馈，有时无视与其视觉设计冲突的建议。在[[cs-education|编程教育]]中，Flowcode 把一个代码结构流程图与一个面向学习的聊天配对，帮助新手创意编程者理解并扩展找到的范例，其中可视化与[[desirable-difficulties|生产性摩擦]]把 AI 使用导向学习而非绕过。然而视觉[[scaffolding|脚手架]]并非普遍有效：[[code-anchor-multi-view-visualization|Sibia 等（2026）]]发现尽管有视觉脚手架，学生仍把约 47% 的注视时间花在代码上，其驱动因素是能动性、表示契合度与隐喻视图的被感知正当性。这些[[student-experience|学习者体验]]发现提醒，可视化设计必须顾及[[affective-computing|情感]]与社会因素，而不只是认知可供性。
 
 ## 意义
 

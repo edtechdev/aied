@@ -54,7 +54,7 @@ Modul de eșec este ușor de reprodus. Un [[generative-ai|instrument de uz gener
 
 Sinteza despre [[ai-ed-evaluation|evaluarea în educația cu IA]] recomandă câștigul de învățare fără asistență, retenția întârziată, transferul la o sarcină nouă, calitatea raționamentului, [[misconceptions|concepțiile greșite]], preluarea feedbackului și performanța subgrupurilor. Angajamentul, satisfacția, jurnalele de utilizare a IA, [[self-efficacy|autoeficacitatea]] și [[technology-acceptance-model|utilitatea percepută]] sunt măsuri secundare rezonabile și substituenți slabi pentru învățare. Volumul de muncă și economiile de timp contează ca rezultate de implementare, o întrebare diferită.
 
-Minimul la scară de sală este o măsurătoare de bază, intervenția, o măsurătoare imediată după și o măsurătoare ulterioară fără asistență. Adaugă o condiție de comparație acolo unde poți: practica existentă, fără IA, IA fără restricții față de IA cu sprijin de tip schelă sau două designuri alternative. Notează performanța asistată și cea fără asistență pe instrumente separate, pentru că o singură rubrică le va amesteca.
+Minimul la scară de sală este o măsurătoare de bază, intervenția, o măsurătoare imediată după și o măsurătoare ulterioară fără asistență. Adaugă o condiție de comparație acolo unde poți: practica existentă, fără IA, IA fără restricții față de IA cu sprijin de tip schelă sau două designuri alternative. Notează performanța asistată și cea fără asistență pe instrumente separate, pentru că o singură [[rubrics|rubrică]] le va amesteca.
 
 ## Citește orice număr ca pe o ipoteză
 

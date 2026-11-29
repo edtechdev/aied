@@ -71,8 +71,8 @@ Paralel bir hat, tasarım sorusunu doğrudan ölçer. [[llm|LLM'ler]] için Bloo
 
 ## Tasarım ve araştırma için çıkarımlar
 
-- **Etiketi doğrulayın, varsaymayın.** Bir Bloom düzeyini amaçlanan talep hakkındaki bir iddia olarak ele alın ve [[assessment-validity|geçerlilik]] argümanları için kullanmadan önce ampirik madde davranışına karşı denetleyin.
-- **Sınıflandırıcı bozulmasını bekleyin.** Bir Bloom sınıflandırıcısı bir derleme göre uydurulur; bu nedenle dağılım içi uyumun yanında dağılım dışı performansı raporlayın ve istem metniyle çalışan [[llm|LLM'leri]] ya da etiketlenmiş hedef alan maddeleri üzerinde yeniden eğitimi tercih edin.
+- **Etiketi doğrulayın, varsaymayın.** Bir Bloom düzeyini amaçlanan talep hakkındaki bir iddia olarak ele alın ve geçerlilik argümanları için kullanmadan önce ampirik madde davranışına karşı denetleyin.
+- **Sınıflandırıcı bozulmasını bekleyin.** Bir Bloom sınıflandırıcısı bir derleme göre uydurulur; bu nedenle dağılım içi uyumun yanında dağılım dışı performansı raporlayın ve istem metniyle çalışan LLM'leri ya da etiketlenmiş hedef alan maddeleri üzerinde yeniden eğitimi tercih edin.
 - **Yalnızca ürünü değil süreci değerlendirin.** Ürün makine üretimi olabiliyorsa, değerlendirilebilir kanıt öğrencinin uyguladığı sorgulamaya, uyarlanmaya ve yönlendirmeye kayar.
 - **Sözlüğü koruyun, merdiveni bırakın.** Altı düzey, amaçlanan talep için yararlı ortak bir dil olmaya devam eder; alttan üste katı dizi, YZ'nin savunulamaz kıldığı parçadır.
 - **Uygun olduğu yerde analitik bir mercek olarak kullanın.** Devredilen işi düzeye göre kodlamak, öğrenenlerin bir sisteme ne devrettiğini betimleyebilir — lisans öğrencilerinin en çok Oluşturma düzeyinde dışarı aktardığı gibi — ancak kodlar öğrenmeyi değil davranışı betimler ([[student-cognitive-offloading-ai-higher-ed-2026|Piatnitckaia et al., 2026]]).

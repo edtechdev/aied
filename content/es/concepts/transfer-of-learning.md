@@ -112,8 +112,6 @@ La transferencia del aprendizaje conecta con la [[metacognition|metacognición]]
 
 ## Concepciones erróneas
 
-**«Las ganancias en tareas asistidas por IA demuestran un aprendizaje transferible.»** El patrón que encuentra la evidencia es el contrario: **los cinco estudios** de la síntesis que aquí se reseña muestran **transferencia negativa o nula** cuando la intervención es IA de propósito general —estudiantado de matemáticas de secundaria con mejores calificaciones de práctica que obtuvo **alrededor de un 17% peor** resultado en los exámenes finales sin material, y un estudio de escritura de ensayos en el que **el 83% no logró recordar sus propias citas**. El desempeño asistido inmediato es la medida menos transferible de la que se dispone.
-
 **«Si un estudiante puede hacerlo con la IA, puede hacerlo.»** Esa es la definición del fracaso y no su ausencia. La transferencia exige que la capacidad sobreviva a la retirada del apoyo, y los estudios que prueban esa retirada encuentran que la capacidad estaba en la herramienta. Quien puede producir un artefacto mientras el razonamiento se realiza en otro lugar ha sido entrenado en una habilidad distinta: operar la herramienta.
 
 **«La transferencia proviene de modelos más capaces.»** La transferencia proviene de las condiciones que la producen: la generalidad de la práctica, la variabilidad de los contextos y la medida en que quien aprende generó el razonamiento por sí mismo. La capacidad del modelo eleva el techo del desempeño asistido y no hace nada en particular por lo que queda cuando el modelo ya no está.

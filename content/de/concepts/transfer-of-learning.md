@@ -50,8 +50,6 @@ Bereitschaft ist nicht Transfer: KI-assistierte Sprechpraxis war mit niedrigerer
 
 ### Das Transferparadox
 
-Studierende, die KI nutzen, zeigen typischerweise **unmittelbare, messbare Gewinne** bei den Aufgaben, bei denen KI verfügbar ist. Doch wenn KI entfernt wird:
-
 - werden Effekte **gemischt oder negativ**
 - scheitern Gewinne oft daran, sich auf **nicht bewertete Settings zu übertragen**
 - können Studierende **vom Werkzeug abhängig werden** auf Kosten unabhängigen Schlussfolgerns

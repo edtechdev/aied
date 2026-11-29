@@ -54,7 +54,7 @@ Obrazac neuspjeha lako je reproducirati. [[generative-ai|Alat opće namjene]] uv
 
 Sinteza [[ai-ed-evaluation|Vrednovanje u obrazovanju uz umjetnu inteligenciju]] preporučuje dobitak u učenju bez pomoći, odgođeno zadržavanje, prijenos na novi zadatak, kvalitetu zaključivanja, [[misconceptions|zablude]], prihvaćanje povratne informacije i izvedbu podskupina. Angažman, zadovoljstvo, zapisi upotrebe umjetne inteligencije, [[self-efficacy|samoefikasnost]] i [[technology-acceptance-model|percipirana korisnost]] razumne su sekundarne mjere i slabe zamjene za učenje. Opterećenje i ušteda vremena računaju se kao provedbeni ishodi, što je drugo pitanje.
 
-Najmanji paket na razini učionice jest početno mjerenje, intervencija, neposredno mjerenje nakon intervencije i kasnije mjerenje bez pomoći. Dodajte usporedni uvjet gdje možete: postojeću praksu, nikakvu umjetnu inteligenciju, neograničenu umjetnu inteligenciju nasuprot umjetnoj inteligenciji s postupnom potporom ili dva alternativna dizajna. Bodujte izvedbu s pomoći i bez pomoći odvojenim instrumentima, jer će jedna rubrika to dvoje stopiti.
+Najmanji paket na razini učionice jest početno mjerenje, intervencija, neposredno mjerenje nakon intervencije i kasnije mjerenje bez pomoći. Dodajte usporedni uvjet gdje možete: postojeću praksu, nikakvu umjetnu inteligenciju, neograničenu umjetnu inteligenciju nasuprot umjetnoj inteligenciji s postupnom potporom ili dva alternativna dizajna. Bodujte izvedbu s pomoći i bez pomoći odvojenim instrumentima, jer će jedna [[rubrics|rubrika]] to dvoje stopiti.
 
 ## Čitajte svaki broj kao hipotezu
 

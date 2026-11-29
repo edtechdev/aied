@@ -85,7 +85,7 @@ Az eszközöket a formálódás kontra [[cognitive-offloading|tehermentesítés]
 
 ## Ellenőrizze, hogy az illesztés valódi
 
-[[mcinnes-salvaging-constructive-alignment-genai-2026|McInnes és mtsai diskurzuselemzése]], amely 14 felsőoktatási útmutatót vizsgált, arra figyelmeztet, hogy a hatékonyságra keretezett tanács, például a tanulási eredmények, rubrikák és kurzusvázlatok generatív MI-vel való megírása, olyan [[assessment|illesztést]] termel, amely illesztettnek látszik, miközben elhanyagolja a konstruktív felét. A tanulási eredmények, tevékenységek és értékelések elkülönülő tételekként generálódnak, nem egymástól függőkként.
+[[mcinnes-salvaging-constructive-alignment-genai-2026|McInnes és mtsai diskurzuselemzése]], amely 14 felsőoktatási útmutatót vizsgált, arra figyelmeztet, hogy a hatékonyságra keretezett tanács, például a tanulási eredmények, [[rubrics|rubrikák]] és kurzusvázlatok generatív MI-vel való megírása, olyan [[assessment|illesztést]] termel, amely illesztettnek látszik, miközben elhanyagolja a konstruktív felét. A tanulási eredmények, tevékenységek és értékelések elkülönülő tételekként generálódnak, nem egymástól függőkként.
 
 Orvosságuk az átsorrendezés. Az oktatóknak elég jól kell érteniük a konstruktív illesztést ahhoz, hogy irányítsák, faggassák és elutasítsák a MI kimenetét, mielőtt annak bármely részét delegálják, mert egy hihető felszín elfogadása ugyanaz az értékelési hiba, amelyre az oktatók a diákjaikat figyelmeztetik. Ahol MI-t használnak, intézményileg körülhatárolt, [[rag|visszakereséssel bővített]] rendszereket javasolnak, amelyeket a helyi szabályzat és minőségi standardok köré konfiguráltak, nem általános, interneten tanított alapértelmezéseket.
 

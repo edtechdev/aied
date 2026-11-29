@@ -58,7 +58,7 @@ Başarısızlık kipini yeniden üretmek kolaydır. Yeni etkinlikler, yeni geri 
 
 [[ai-ed-evaluation|YZ Eğitim Değerlendirmesi]] sentezi yardımsız öğrenme kazanımını, gecikmeli kalıcılığı, yeni bir göreve transferi, akıl yürütme kalitesini, [[misconceptions|yanlış anlamaları]], geri bildirim alımını ve alt grup performansını önerir. Katılım, memnuniyet, YZ kullanım günlükleri, [[self-efficacy|öz yeterlik]] ve [[technology-acceptance-model|algılanan yararlılık]] makul ikincil ölçülerdir ve öğrenmenin zayıf ikameleridir. İş yükü ve zaman tasarrufu ise başka bir soru olan uygulama sonucu sayılır.
 
-Sınıf ölçeğindeki asgari tasarım bir başlangıç ölçümü, müdahale, hemen sonrasında bir ölçüm ve daha sonra yardımsız bir ölçümdür. Mümkün olduğunda bir karşılaştırma koşulu ekleyin: mevcut uygulama, YZ yok, kısıtsız YZ'ye karşı iskeleli YZ ya da iki alternatif tasarım. Destekli ve yardımsız performansı ayrı araçlarla puanlayın, çünkü tek bir rubrik ikisini birbirine karıştırır.
+Sınıf ölçeğindeki asgari tasarım bir başlangıç ölçümü, müdahale, hemen sonrasında bir ölçüm ve daha sonra yardımsız bir ölçümdür. Mümkün olduğunda bir karşılaştırma koşulu ekleyin: mevcut uygulama, YZ yok, kısıtsız YZ'ye karşı iskeleli YZ ya da iki alternatif tasarım. Destekli ve yardımsız performansı ayrı araçlarla puanlayın, çünkü tek bir [[rubrics|rubrik]] ikisini birbirine karıştırır.
 
 ## Her sayıyı bir hipotez olarak okuyun
 

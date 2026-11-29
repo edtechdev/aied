@@ -33,7 +33,7 @@ Odgovor za tu sobu, i stanje dokaza u [[higher-ed|visokom obrazovanju]], jest ov
 
 **2.** Neka se obvežu na vlastiti odgovor prije nego što vide odgovor modela.
 
-**3.** Ocjenjujte kritiku, rubrikom koju već rabite za taj zadatak.
+**3.** Ocjenjujte kritiku, [[rubrics|rubrikom]] koju već rabite za taj zadatak.
 
 **4.** Provedite to više od jednom tijekom semestra.
 

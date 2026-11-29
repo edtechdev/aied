@@ -36,7 +36,7 @@ Svaret du ska ge en kollega: i en asynkron kurs måste allt som ett klassrum til
 
 **2.** Behåll ett oassisterat mått på varje bedömning som intygar kompetens. Retentionsgapet i befolkningsdata nedan stängs när övervakning är på plats.
 
-**3.** Använd [[asynchronous-oral-assessment-2026|asynkron muntlig bedömning]] där insatserna motiverar produktionsarbetet: promptar i rätt ögonblick, korta inspelningar som studenten inte kan revidera, rubricar inbyggda, transkript som genereras automatiskt.
+**3.** Använd [[asynchronous-oral-assessment-2026|asynkron muntlig bedömning]] där insatserna motiverar produktionsarbetet: promptar i rätt ögonblick, korta inspelningar som studenten inte kan revidera, [[rubrics|rubric]]ar inbyggda, transkript som genereras automatiskt.
 
 **4.** Konfigurera all AI du tillhandahåller så att den antyder i stället för att svara, och bädda in den i kursen i stället för att länka ut till något generiskt.
 

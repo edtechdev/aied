@@ -40,8 +40,6 @@ connected_podcasts: [teacher-role-curator-of-learning]
 
 > **Nauczanie** - jak SI przekształca pracę, tożsamość i sprawczość edukatorów. Z ponad 50 artykułami badającymi ten wymiar baza wiedzy dokumentuje fundamentalną transformację: od wyłącznego autorytetu wiedzy do orkiestratora środowisk uczenia się człowieka i SI. Ta strona wykracza poza opis tego przesunięcia - szczegółowo pokazuje, co nauczyciele faktycznie robią inaczej, jak mogą dostosować swoją praktykę i jak łączą się z [[learning-design|projektowaniem uczenia się]], [[ai-literacy|kompetencjami w zakresie SI]] i [[academic-integrity|uczciwością akademicką]].
 
-> Malyn-Smith i wsp. (2026) nazywają to paradoksem większej ludzkości: w sześciu scenariuszach na 2030 r., współtworzonych przez 20 badaczy z 13 krajów, nasycenie SI wzmacnia, a nie wypiera ludzką pracę pedagogiczną. Scenariusze opisują SI jako „system wentylacji ekosystemu uczenia się" - zauważasz go dopiero, gdy się psuje.
-
 ## Pytania do rozważenia
 
 - Strona opisuje przesunięcie nauczyciela „od wyłącznego autorytetu wiedzy do orkiestratora środowisk uczenia się człowieka i SI". Co zyskujesz, a co tracisz jako edukator, gdy przestajesz być głównym źródłem treści?

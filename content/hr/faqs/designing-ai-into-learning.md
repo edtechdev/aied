@@ -85,7 +85,7 @@ Uređaji se prosuđuju prema kriteriju oblikovanja nasuprot [[cognitive-offloadi
 
 ## Provjerite je li usklađivanje stvarno
 
-[[mcinnes-salvaging-constructive-alignment-genai-2026|Analiza diskursa McInnes i suradnika]] na 14 dokumenata smjernica za visoko obrazovanje upozorava da savjeti uokvireni učinkovitošću, poput korištenja generativne umjetne inteligencije za izradu ishoda, rubrika i nacrta kolegija, proizvode [[assessment|usklađenost]] koja izgleda usklađeno dok zanemaruje konstruktivnu polovicu. Ishodi, aktivnosti i procjene generiraju se kao zasebne stavke, a ne kao međuovisne.
+[[mcinnes-salvaging-constructive-alignment-genai-2026|Analiza diskursa McInnes i suradnika]] na 14 dokumenata smjernica za visoko obrazovanje upozorava da savjeti uokvireni učinkovitošću, poput korištenja generativne umjetne inteligencije za izradu ishoda, [[rubrics|rubrika]] i nacrta kolegija, proizvode [[assessment|usklađenost]] koja izgleda usklađeno dok zanemaruje konstruktivnu polovicu. Ishodi, aktivnosti i procjene generiraju se kao zasebne stavke, a ne kao međuovisne.
 
 Njihov je lijek promjena slijeda. Edukatori bi trebali razumjeti konstruktivno usklađivanje dovoljno dobro da usmjere, ispitaju i odbiju AI rezultat prije nego što mu povjere bilo koji dio, jer je prihvaćanje uvjerljive površine ista evaluacijska pogreška na koju upozoravaju studente. Ondje gdje se AI rabi, zagovaraju institucionalno omeđene, [[rag|obogaćene dohvatom]] sustave konfigurirane prema lokalnoj politici i standardima kvalitete, a ne generičke zadane postavke trenirane na internetu.
 

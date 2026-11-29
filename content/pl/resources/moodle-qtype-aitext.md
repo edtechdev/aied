@@ -34,7 +34,7 @@ connected_concepts: [automated-essay-scoring, ai-feedback-quality, formative-ass
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
 
-Większość integracji quizów AI wysyła każdą odpowiedź do ustalonego wywołania oceniającego. Ten typ pytania Moodle robi odwrotnie: prowadzący pisze rubrykę. Każde pytanie zawiera **prompt** mówiący modelowi, jak ocenić odpowiedź, oraz opcjonalny **schemat oceniania** opisujący, jak przyznawane są punkty, więc zadanie „napisz zdanie w czasie przeszłym” może określić dziesięć punktów za brak błędów, zero za złamaną gramatykę i jeden punkt mniej za każdy błąd ortograficzny. Model zwraca ocenę i [[feedback|informację zwrotną]], a prowadzący może zobaczyć tę informację obok odpowiedzi przy ocenianiu ręcznym.
+Większość integracji quizów AI wysyła każdą odpowiedź do ustalonego wywołania oceniającego. Ten typ pytania Moodle robi odwrotnie: prowadzący pisze [[rubrics|rubryk]]ę. Każde pytanie zawiera **prompt** mówiący modelowi, jak ocenić odpowiedź, oraz opcjonalny **schemat oceniania** opisujący, jak przyznawane są punkty, więc zadanie „napisz zdanie w czasie przeszłym” może określić dziesięć punktów za brak błędów, zero za złamaną gramatykę i jeden punkt mniej za każdy błąd ortograficzny. Model zwraca ocenę i [[feedback|informację zwrotną]], a prowadzący może zobaczyć tę informację obok odpowiedzi przy ocenianiu ręcznym.
 
 ## Co można z nim zrobić
 

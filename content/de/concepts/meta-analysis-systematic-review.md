@@ -151,8 +151,6 @@ Innerhalb der methodologischen Landschaft der Wissensbasis sind Metaanalyse und 
 
 ## GenAI im szenariobasierten Lernen in Gesundheitsberufen
 
-- **PRISMA-2020-Review zu GenAI im szenariobasierten Lernen in Gesundheitsberufen.** Neto und Kollegen (2026) durchsuchten systematisch fünf Datenbanken (9. Nov. 2025) nach begutachteten GenAI-Studien über szenario-, fall-, problem- und [[simulation|simulationsbasierte]] Gesundheitsberufsbildung, screenten 1,151 Datensätze auf 23 eingeschlossene Studien, bewertet mit dem [[mixed-methods-research|Mixed Methods]] Appraisal Tool (MMAT). Ihre thematische Synthese brachte sechs querschnittende Themen an die Oberfläche, verankert auf [[prompt-engineering|Promptdesign]] als unterrichtliche Spezifikation, und dokumentierte Lücken in Validierungsstandardisierung, Längsschnitt-/Vergleichsdesigns und Effizienzquantifizierung —, eine Vorlage für rigorosen [[medical-education|fachspezifischen]] GenAI-systematischen Review.
-
 ## Verbreitete Fehlvorstellungen
 
 - **„Ein signifikanter gebündelter Effekt bedeutet, dass die Intervention wirkt."** [[yu-k12-ai-education-ai-literacy-meta-analysis-2026|Yu und Kolleginnen und Kollegen kommen in ihrer Metaanalyse zu KI-Bildung in K-12]] (**16 Studien, 57 Effektstärken, g = 0.892**) zu einem großen Effekt, den die Autorinnen und Autoren jedoch qualifizieren. Sechzehn Studien sind eine schmale Basis, und ein großer Effekt über diese Basis ist eine Hypothese mit weitem Intervall.

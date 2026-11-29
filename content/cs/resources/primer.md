@@ -35,7 +35,7 @@ connected_concepts: [simulation, open-source, agentic-ai, learning-design, scaff
 
 ## Co s ním můžete dělat
 
-Rozhovor probíhá po jedné otázce: lekce, úroveň a předchozí znalosti studentů, častá mylná pojetí, přístup instruktora a to, jak bude úspěch hodnocen. Pedagogové mohou mluvit nebo psát a nahrávat sylaby, plány lekcí nebo rubriky. Výsledkem je designový dokument pokrývající cíle, průběh scénáře, postavy, sázky a logiku adaptace, který pedagog upraví a schválí stejně jako plán lekce. Poté jej postaví pět agentů: Intake, Design, Casting Director, Image Generation a Experience Builder, který výsledek sestaví pro jednoho studenta nebo celou třídu.
+Rozhovor probíhá po jedné otázce: lekce, úroveň a předchozí znalosti studentů, častá mylná pojetí, přístup instruktora a to, jak bude úspěch hodnocen. Pedagogové mohou mluvit nebo psát a nahrávat sylaby, plány lekcí nebo [[rubrics|rubrik]]y. Výsledkem je designový dokument pokrývající cíle, průběh scénáře, postavy, sázky a logiku adaptace, který pedagog upraví a schválí stejně jako plán lekce. Poté jej postaví pět agentů: Intake, Design, Casting Director, Image Generation a Experience Builder, který výsledek sestaví pro jednoho studenta nebo celou třídu.
 
 Za běhu stojí proti studentovi tři agenti. Mentor aktivuje předchozí znalosti a odhaluje mylná pojetí. Agent procvičování hraje protějšek v hraní rolí nebo žáka při výkladu, kdy student vysvětlí pojem a na dotazy výklad přepracuje. Agent zpětné vazby pracuje z přepisu, probírá konkrétní momenty a to, jak se učení přenáší za hranice scénáře. Každý agent má postavu ve světě a výukovou vrstvu, která sleduje cíle a shromažďuje důkazy, a pedagog dostává individuální i souhrnné zprávy.
 

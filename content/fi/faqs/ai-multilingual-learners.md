@@ -116,7 +116,7 @@ Tarjoa toimivia vaihtoehtoja. Opiskelijat tarvitsevat selkeän polun inhimillise
 
 **4.** Lisää yksi tarkistus, joka tallentaa opiskelijan oman merkityksen tai päätöksen, kuten kahden lauseen huomautus muutoksesta, jonka hän hyväksyi tai hylkäsi.
 
-**5.** Jos rubriikkisi pisteyttää [[writing-education|kirjoittamisen laatua]], erota se kriteeri käsitteellisestä ja lue kaksi palautusta kummastakin jako mielessäsi.
+**5.** Jos [[rubrics|rubriikki]]si pisteyttää [[writing-education|kirjoittamisen laatua]], erota se kriteeri käsitteellisestä ja lue kaksi palautusta kummastakin jako mielessäsi.
 
 ## Minne seuraavaksi
 

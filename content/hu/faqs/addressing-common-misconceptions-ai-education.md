@@ -284,7 +284,7 @@ A 94%-os észrevétlen eredmény élő online vizsgákba injektált beadásokbó
 
 ### „A szállító mutatott egy benchmarkot és egy boldog esettanulmányt.”
 
-Kérdezze meg, mit mért a benchmark, és tanult-e bármit bármelyik diák csukott eszköz mellett. Egy tutori rubrika pontszáma és egy tantermi tanulási nyereség különböző állítás, és egy összehasonlítási feltétel nélküli pilot nem tudja megmondani, melyik van Önnél. Ugyanez a szkepticizmus érvényes a saját műszerfalára is.
+Kérdezze meg, mit mért a benchmark, és tanult-e bármit bármelyik diák csukott eszköz mellett. Egy tutori [[rubrics|rubrika]] pontszáma és egy tantermi tanulási nyereség különböző állítás, és egy összehasonlítási feltétel nélküli pilot nem tudja megmondani, melyik van Önnél. Ugyanez a szkepticizmus érvényes a saját műszerfalára is.
 
 ### „A tanároknak csak több képzés kell.”
 
