@@ -1,5 +1,5 @@
 ---
-connected_resources: [drawsplat, fpds-apps-and-resources, id-toolbox, idstack, teacher-dev]
+connected_resources: [splatworks, fpds-apps-and-resources, id-toolbox, idstack, teacher-dev]
 title: "অভিগম্যতা"
 created: "2026-08-23T12:00:00-04:00"
 connected_faqs: [designing-educational-ai-software, equity-ethics-pedagogical-safety-research, ai-disabled-neurodivergent-learners]

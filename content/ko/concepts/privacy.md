@@ -1,5 +1,5 @@
 ---
-connected_resources: [drawsplat]
+connected_resources: [splatworks]
 title: 프라이버시
 created: "2026-08-09T07:47:05-04:00"
 updated: "2026-11-24T02:05:00-05:00"
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [remote-proctoring, learning-analytics, personalized-learning, k-12, ethics, regulation, equity-in-ai-education, governance, educational-policy-ai, pedagogical-safety, legal-issues-and-risks, student-experience, student-support-and-success]
-connected_articles: [stefanile-middle-secondary-ai-guidance-2026, bekos-contextual-leakage-ai-chat-platforms-2026, villegas-ch-federated-explainable-learning-analytics-2026, learning-analytics-to-educational-interventions-2026, automated-online-exam-proctoring-decade-review-2026, agentic-literacy-debt, ai-fatigue-academic-contexts, ai-lms-middle-school-longitudinal, child-safety-genai, eduzone-llm-safety-k12, spritz-ai-disciplinary-mediation-student-teams-2026, teachlm-post-training-llms-education, bassett-ai-detectors-education-2026, privacy-preserving-multi-llm-federated-cognitive-diagnosis-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, edtech-privacy-deferral-2026, kaziya-learner-data-privacy-governance-2026, wells-genai-research-assistant-sociology-2026]
+connected_articles: [stefanile-middle-secondary-ai-guidance-2026, bekos-contextual-leakage-ai-chat-platforms-2026, villegas-ch-federated-explainable-learning-analytics-2026, learning-analytics-to-educational-interventions-2026, automated-online-exam-proctoring-decade-review-2026, agentic-literacy-debt, ai-fatigue-academic-contexts, ai-lms-middle-school-longitudinal, child-safety-genai, eduzone-llm-safety-k12, spritz-ai-disciplinary-mediation-student-teams-2026, teachlm-post-training-llms-education, bassett-ai-detectors-education-2026, privacy-preserving-multi-llm-federated-cognitive-diagnosis-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, edtech-privacy-deferral-2026, kaziya-learner-data-privacy-governance-2026, wells-genai-research-assistant-sociology-2026, li-authorship-attribution-risk-student-texts-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -58,6 +58,7 @@ connected_articles: [stefanile-middle-secondary-ai-guidance-2026, bekos-contextu
 
 - **비식별화는 측정 가능한 탐지 품질에 달려 있습니다.** [[ji-de-identification-personally-identifiable-information-2025|Ji 외(2025)]]는 학생 텍스트에서 다섯 가지 PII 탐지 구성을 벤치마크합니다. 미세 조정된 GPT-4o-mini는 100만 토큰당 0.92달러로 재현율 0.9589에 도달해, Azure AI Language의 100만 토큰당 4.90달러의 약 6분의 1이었습니다. 2단계 검증기는 거짓양성이 코퍼스 유용성을 훼손할 상황에서 정밀도를 0.8893으로 끌어올렸으며, 낮은 정밀도의 실패 양상은 의미론적으로 파괴적입니다. 수학 지문에서 "Newton"을 "David"로 바꾸거나, 나사렛이 단서인 이야기에서 예수 그리스도, 마리아, 요셉을 표시하는 식입니다.
 
+- **재작성은 분석적 가치를 잃지 않으면서 식별 가능성을 낮출 수 있습니다.** 학생 게시물을 내용, 구조, 문체로 분해하고 어떤 학생도 공유하지 않는 사례 분할 위에서 집계하는 파이프라인은 세 가지 공격자에 대한 저자 귀속 위험을 줄였으며, 하위 작업 성능을 원본으로 훈련한 경우와 1.8포인트 이내로 유지했습니다([[li-authorship-attribution-risk-student-texts-2026|Li 외(2026)]]).
 - **감시, 그리고 감시와 프라이버시의 긴장.** 끊임없는 AI 감시는 선의라 해도 침해적으로 느껴질 수 있습니다. [[ai-fatigue-academic-contexts|AI 피로]], [[remote-proctoring|원격 감독]], [[cognitive-offloading|과잉 의존]]에 관한 연구는 프라이버시를 학생 [[well-being|웰빙]]에 연결합니다. AI가 지속적으로 지켜보고 추적할 때 그것은 데이터 흐름만이 아니라 행동과 불안을 형성합니다. [[harerimana-remote-proctoring-nursing-scoping-2026|Harerimana 외(2026)]]는 [[remote-proctoring|감독]] 시스템이 실제로 포착하는 것 — 안면 이미지, 신분증 문서, 360도 회전을 포함한 방 스캔, 마이크 오디오, 얼굴 인식, 화면 녹화, 잠금 이벤트, 키스트로크와 마우스 추적, 그리고 모바일 감독이 추가하는 GPS와 셀피 확인 — 을 목록화했고, 포함 기준을 충족한 여섯 연구에서 프라이버시와 알고리즘적 책임성이 거의 나타나지 않음을 발견했습니다. 그 내용은 대신 인접 연구에서 보충되었습니다. 인용된 한 설문에서 응답자의 83%가 감시에 대한 두려움을, 58%가 불편을, 72%가 데이터 프라이버시 우려를 표현했으며, 국경을 넘는 판매업체 계약 탓에 GDPR과 남아프리카 공화국의 POPIA 같은 수단은 제한적인 통제만 제공했습니다. 그 데이터를 보유하고 처리할 때 따르는 법적 노출 — 누가 통제자인지, 얼마나 오래 보관하는지, 누가 접근할 수 있는지, 동의가 진정으로 자발적이었는지 — 은 [[legal-issues-and-risks]]에 정리되어 있습니다.
 
 - **[[sensor-and-gaze-analytics|EEG]] 해독은 주의를 드러냅니다.** 신경 해독은 프라이버시 문제를 행동 로그 너머로 확장합니다. [[seeing-cognitive-representations-eeg-reconstruction|Su 외(2026)]]는 영상 수업 중 학습자의 EEG로부터 그들이 보고 있던 것을 재구성했으며, 이는 해독된 표상이 유난히 많은 것을 드러내게 만들고 민감한 신경 데이터의 거버넌스를 미해결로 남깁니다.

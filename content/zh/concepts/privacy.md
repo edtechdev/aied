@@ -1,5 +1,5 @@
 ---
-connected_resources: [drawsplat]
+connected_resources: [splatworks]
 title: 隐私
 created: "2026-08-09T07:47:05-04:00"
 updated: "2026-11-24T02:05:00-05:00"
@@ -28,7 +28,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [remote-proctoring, learning-analytics, personalized-learning, k-12, ethics, regulation, equity-in-ai-education, governance, educational-policy-ai, pedagogical-safety, legal-issues-and-risks, student-experience, student-support-and-success]
-connected_articles: [stefanile-middle-secondary-ai-guidance-2026, bekos-contextual-leakage-ai-chat-platforms-2026, villegas-ch-federated-explainable-learning-analytics-2026, learning-analytics-to-educational-interventions-2026, automated-online-exam-proctoring-decade-review-2026, agentic-literacy-debt, ai-fatigue-academic-contexts, ai-lms-middle-school-longitudinal, child-safety-genai, eduzone-llm-safety-k12, spritz-ai-disciplinary-mediation-student-teams-2026, teachlm-post-training-llms-education, bassett-ai-detectors-education-2026, privacy-preserving-multi-llm-federated-cognitive-diagnosis-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, edtech-privacy-deferral-2026, kaziya-learner-data-privacy-governance-2026, wells-genai-research-assistant-sociology-2026]
+connected_articles: [stefanile-middle-secondary-ai-guidance-2026, bekos-contextual-leakage-ai-chat-platforms-2026, villegas-ch-federated-explainable-learning-analytics-2026, learning-analytics-to-educational-interventions-2026, automated-online-exam-proctoring-decade-review-2026, agentic-literacy-debt, ai-fatigue-academic-contexts, ai-lms-middle-school-longitudinal, child-safety-genai, eduzone-llm-safety-k12, spritz-ai-disciplinary-mediation-student-teams-2026, teachlm-post-training-llms-education, bassett-ai-detectors-education-2026, privacy-preserving-multi-llm-federated-cognitive-diagnosis-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, edtech-privacy-deferral-2026, kaziya-learner-data-privacy-governance-2026, wells-genai-research-assistant-sociology-2026, li-authorship-attribution-risk-student-texts-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -62,6 +62,7 @@ connected_articles: [stefanile-middle-secondary-ai-guidance-2026, bekos-contextu
 
 - **去标识化取决于可测量的检测质量。** [[ji-de-identification-personally-identifiable-information-2025|Ji 等（2025）]]在学生文本上评测了五种个人身份信息（PII）检测配置。微调后的 GPT-4o-mini 召回率达到 0.9589，成本为每 100 万 token 0.92 美元，约为 Azure AI Language 每 100 万 token 4.90 美元的六分之一。在误报会损害语料可用性的情形下，一个两阶段核验器把精确率提升到 0.8893；而低精确率的失败模式在语义上是破坏性的——把数学段落中的"牛顿"换成"大卫"，或在一个线索是"拿撒勒"的故事里把耶稣基督、马利亚与约瑟标记出来。
 
+- **改写可以在不丢失分析价值的前提下降低可识别性。** 一条把学生帖子分解为内容、结构与风格、并在不共享任何学生的示例分区上聚合的流水线，降低了针对三类攻击者的作者归属风险，同时使下游任务性能与在原始数据上训练的结果相差不超过 1.8 个百分点（[[li-authorship-attribution-risk-student-texts-2026|Li 等（2026）]]）。
 - **监视，以及监视与隐私之间的张力。**持续的 AI 监控 —— 即便出于善意 —— 也可能令人感到侵入。关于[[ai-fatigue-academic-contexts|AI 疲劳]]、[[remote-proctoring|远程监考]]与[[cognitive-offloading|过度依赖]]的研究把隐私与学生的[[well-being|福祉]]联系起来：当 AI 持续注视与追踪时，它塑造的是行为与焦虑，而不只是数据流。[[harerimana-remote-proctoring-nursing-scoping-2026|Harerimana 等（2026）]]编目了[[remote-proctoring|监考]]系统实际采集的内容 —— 面部图像、身份文件、包括 360 度环视的房间扫描、麦克风音频、面部识别、屏幕录制、锁定事件，以及击键与鼠标追踪，移动端监考还增加了 GPS 与自拍核验 —— 并发现，在符合其纳入标准的六项研究中，隐私与算法问责基本缺席，只能由相邻研究补足：一项被引调查中 83% 的受访者表达监视恐惧，58% 感到不适，72% 担忧数据隐私，而跨境供应商合同使 GDPR 与南非 POPIA 等工具所能提供的控制有限。保留与处理这些数据所带来的法律暴露 —— 谁是控制者、保存多久、谁可访问、同意是否真正自愿 —— 在[[legal-issues-and-risks|法律问题与风险]]中有梳理。
 
 - **[[sensor-and-gaze-analytics|脑电图]]解码暴露注意力。**神经解码把隐私问题扩展到行为日志之外：[[seeing-cognitive-representations-eeg-reconstruction|Su 等（2026）]]从学习者在视频教学中的脑电图重建了他们所观看的内容，使解码出的表征异常暴露，而敏感神经数据的治理仍未落定。

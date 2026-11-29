@@ -1,5 +1,5 @@
 ---
-connected_resources: [drawsplat]
+connected_resources: [splatworks]
 title: IA multimodal
 created: "2026-09-28T21:03:34-04:00"
 updated: "2026-11-23T14:15:00-05:00"

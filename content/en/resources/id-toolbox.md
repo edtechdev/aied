@@ -16,7 +16,7 @@ last_verified: "2026-09-20"
 level: [higher ed]
 audience: [instructional designers, faculty developers, educational technology developers]
 confidence: high
-connected_resources: [drawsplat, lesson-md, eduprompts]
+connected_resources: [splatworks, lesson-md, eduprompts]
 reviewed_by: [editor]
 connected_concepts: [learning-design, online-teaching-and-learning, formative-assessment, educational-technology-developers, accessibility]
 ---

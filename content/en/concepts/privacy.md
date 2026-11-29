@@ -1,5 +1,5 @@
 ---
-connected_resources: [drawsplat]
+connected_resources: [splatworks]
 title: Privacy
 created: "2026-08-09T07:47:05-04:00"
 updated: "2026-11-24T10:35:00-05:00"

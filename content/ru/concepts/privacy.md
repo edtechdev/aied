@@ -1,5 +1,5 @@
 ---
-connected_resources: [drawsplat]
+connected_resources: [splatworks]
 title: Приватность
 created: "2026-10-13T20:45:00-04:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13, institutional-ai-policy]

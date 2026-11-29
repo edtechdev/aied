@@ -1,9 +1,9 @@
 ---
-title: "DrawSplat"
+title: "SplatWorks"
 created: "2026-09-20T13:49:11-04:00"
 type: resource
-summary: "Platform peramban gratis berisi alat pengajaran kecil: papan tulis, lembar kerja, slide, dokumen, daftar, peta konsep, kuis, bagan, gambar dan video."
-url: https://drawsplat.org/
+summary: "Rangkaian aplikasi pengajaran gratis berbasis peramban: dokumen kantor, lembar kerja, slide, basis data dan tata letak halaman, papan tulis, LMS, serta alat bersasaran tunggal untuk peta, kuis, gambar, bagan dan video."
+url: https://splatworks.org/
 author_url: https://mguhlin.org/
 author: "Miguel Guhlin"
 foundations: [ai-education]
@@ -12,13 +12,13 @@ assessment: [formative-assessment]
 resource_type: [collection of tools, application]
 access: [free]
 license: "GNU AGPL-3.0-or-later (whiteboard); GPL-3.0-only (SplatWorks apps)"
-last_verified: "2026-09-22"
+last_verified: "2026-11-29"
 level: [k 12]
 audience: [instructors, learners]
 confidence: high
 connected_resources: [id-toolbox]
-translation_of: resources/drawsplat
-source_updated: "2026-10-24T08:37:08-04:00"
+translation_of: resources/splatworks
+source_updated: "2026-11-29T02:50:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -31,32 +31,19 @@ connected_concepts: [visualization, multimodal, formative-assessment, project-ba
 
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*
 
-**DrawSplat** adalah ruang kerja gratis berbasis peramban yang mengumpulkan alat-alat kecil bersasaran
-tunggal untuk pengajaran. Mengajar dengan papan tulis kolaboratif, atau buka lingkungan terfokus:
-**GridSplat** untuk lembar kerja, formula dan bagan, **ShowSplat** untuk slide, **WriteSplat** untuk
-dokumen kelas, **ListSplat** untuk basis data sederhana, plus studio kuis dan kartu hafalan, editor
-gambar, pembuat bagan, editor video dan studio Markdown. Karya dan preferensi tersimpan di penyimpanan
-lokal peramban, dan penyimpanan awan bersifat opt-in.
+**SplatWorks** adalah rangkaian aplikasi pengajaran gratis berbasis peramban, dan situsnya kini menyajikannya sebagai satu platform, bukan lagi sebagai satu papan tulis. Papan tulis DrawSplat masih ada sebagai ruang kerja visual kolaboratif; di sekitarnya ada aplikasi kantor — **WriteSplat** untuk dokumen, **GridSplat** untuk lembar kerja dan bagan, **ShowSplat** untuk slide, **ListSplat** untuk basis data sederhana dan **LayoutSplat** untuk tata letak halaman — ditambah **SplatLMS** untuk kursus, tugas dan kemajuan pelajar, serta studio alat bersasaran tunggal: ConceptSplat, GraphSplat, QuizSplat, ImageSplat, BackdropSplat, ClipSplat, VideoSplat dan MarkdownSplat.
 
 ## Apa yang dapat Anda lakukan dengannya
-- Bangun artefak pelajaran di peramban tanpa pemasangan dan tanpa akun.
-- Gambar dan beri anotasi diagram, lalu ekspor untuk selebaran atau slide.
-- Buat [[visualization|peta konsep]], bagan atau grafik gambar dari data kelas atau CSV.
+- Bangun artefak pelajaran di peramban tanpa pemasangan dan tanpa akun, atau unduh aplikasi desktop untuk bekerja secara luring.
+- Jalankan kursus di SplatLMS: tugas, asesmen dan kemajuan pelajar, dengan tampilan pendidik sudah termasuk.
+- Gambar dan beri anotasi diagram di papan tulis, lalu ekspor untuk selebaran atau slide.
+- Buat [[visualization|peta konsep]], bagan, grafik fungsi atau grafik gambar dari data kelas atau CSV.
 - Bangun kuis, aktivitas tim dan kartu hafalan yang dapat dicetak.
-- Anonimkan atau potong [[multimodal|video]] sebelum dibagikan ke kelas.
+- Edit foto, potongan audio atau [[multimodal|video]] secara lokal sebelum membagikannya ke kelas.
+- Latih kosakata dan mengetik dalam empat permainan — Cipher Chase, Wordfall Reactor, Story Sprint dan Paws & Keys Adventure, yang terakhir dibuat untuk usia 4–9 tahun.
 
 ## Untuk siapa
-
-Guru dan siswa yang membutuhkan alat dengan cepat dan tidak bisa menunggu lisensi distrik, serta sekolah
-yang menginginkan alternatif bergesekan rendah terhadap tumpukan langganan. Situsnya menerbitkan
-pernyataan privasi dan [[accessibility|aksesibilitas]], adendum distrik dan halaman kepatuhan Texas,
-yaitu dokumen yang dibutuhkan sekolah sebelum dapat menyetujui alat peramban.
+Guru dan siswa yang membutuhkan alat dengan cepat dan tidak bisa menunggu lisensi distrik, serta sekolah yang menginginkan alternatif bergesekan rendah terhadap tumpukan langganan: aplikasi kantornya menutupi pekerjaan yang biasanya dilakukan pengolah kata, lembar kerja dan dek slide, di satu tempat dengan satu kisah privasi. Situsnya menerbitkan pernyataan privasi dan [[accessibility|aksesibilitas]], adendum distrik dan halaman kepatuhan Texas, yaitu dokumen yang dibutuhkan sekolah sebelum dapat menyetujui alat peramban.
 
 ## Catatan
-
-Situs produknya tidak menyebut penulis perorangan dan mengarahkan permintaan ke kotak masuk proyek;
-DrawSplat dibangun oleh Miguel Guhlin, yang situsnya mendokumentasikan peluncurannya. Kodenya gratis
-dalam arti lisensi, bukan hanya harga: papan tulisnya GNU AGPL-3.0-or-later dan aplikasi SplatWorks
-GPL-3.0-only, tanpa lisensi per kursi pada perangkat siswa. Alat yang membaca berkas Anda berjalan lokal
-di peramban, sementara penyimpanan awan dan permintaan pengembangan profesional memang mengirim data,
-jadi periksa halaman inventaris penyimpanan sebelum memakainya dengan karya siswa.
+Rangkaian ini gratis dalam dua arti: papan tulis DrawSplat berlisensi GNU AGPL-3.0-or-later dan aplikasi SplatWorks GPL-3.0-only, tanpa lisensi per kursi pada perangkat siswa. Alat yang membaca berkas Anda berjalan lokal di peramban, dan pekerjaan tersimpan ke penyimpanan lokal kecuali penyimpanan awan diaktifkan, jadi periksa halaman inventaris penyimpanan sebelum memakainya dengan karya siswa. Situsnya menjawab di drawsplat.org dan splatworks.org; domain yang lebih baru adalah yang kanonis. Situs Miguel Guhlin mendokumentasikan peluncurannya, sementara situs produk mengarahkan permintaan ke kotak masuk proyek.

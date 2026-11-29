@@ -1,5 +1,5 @@
 ---
-connected_resources: [drawsplat]
+connected_resources: [splatworks]
 title: "بصری نمائندگی"
 type: concept
 technology: [ai-technologies, learning-analytics, multimodal, visualization]

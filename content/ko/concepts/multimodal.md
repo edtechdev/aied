@@ -1,5 +1,5 @@
 ---
-connected_resources: [drawsplat]
+connected_resources: [splatworks]
 title: 멀티모달 AI
 created: "2026-08-09T07:47:05-04:00"
 updated: "2026-11-08T00:14:58-05:00"
@@ -77,7 +77,7 @@ LLM 기반 튜터가 의미가 그래프, 힘의 도표, 개요도, 또는 표�
 - **멀티모달 피드백 시스템**은 구조화된 텍스트, 슬라이드 참조, 스트리밍 오디오 나레이션을 통합합니다. 한 연구에서 [[ai-feedback-quality|AI 멀티모달 피드백]]은 학습 면에서는 교육자의 피드백과 맞먹었고, 학생 인식 면에서는 이를 *상당히 능가*했습니다.([[multimodal-ai-feedback-learning]])
 - **멀티모달 문항 반응 추정**은 미세조정된 멀티모달 LLM을 사용해 이미지-텍스트 문항에서 예측된 선택지 확률로부터 문항 특성 곡선(IRT / 3PL)을 직접 재구성하며, 멀티모달 AI를 [[educational-measurement]]와 [[item-response-theory]]에 연결합니다.([[multimodal-item-parameter-estimation-2026]])
 - **교육용 시각-언어 모델 평가**와 [[mllm-scientific-visualization-literacy|멀티모달 LLM 리터러시]]는 이 분야의 평가 도구를 멀티모달 추론과 [[visualization]]으로 확장합니다.([[drawedumath-vlm-struggling-students-2026]])([[mllm-scientific-visualization-literacy]])
-- **손으로 쓴 [[chemistry-education|화학]]에 대한 멀티모달 채점은 형식 의존적 능력 경계를 드러냅니다:** [[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros & Kortemeyer]]는 296명의 손으로 쓴 일반 화학 기말 한 페이지를 루브릭 이미지에 맞춰 멀티모달 추론 LLM으로 페이지별 채점했고, 텍스트 답안과 화학 반응 방정식은 신뢰롭게 채점했으며(정규화된 F1 최고), 도형과 그래프는 *무작위보다 못하게* 채점했습니다 — 배경 격자가 시각적으로 AI의 시각을 산만하게 하고, 과학 도표와 화학 구조는 여전히 해석하기 어렵습니다 — 이는 멀티모달 AI의 시각이 표상이 풍부한 작업에 견고하지 않으며, 도형 문항에 대한 [[human-in-the-loop-ai|인간에게의 위임]]과 함께 배치하는 것이 최선임을 강화합니다([[cvengros-grading-handwritten-chemistry-ai-2026]]).
+- **손으로 쓴 [[chemistry-education|화학]]에 대한 멀티모달 채점은 형식 의존적 능력 경계를 드러냅니다:** [[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros & Kortemeyer]]는 296명의 손으로 쓴 일반 화학 기말 한 페이지를 [[rubrics|루브릭]] 이미지에 맞춰 멀티모달 추론 LLM으로 페이지별 채점했고, 텍스트 답안과 화학 반응 방정식은 신뢰롭게 채점했으며(정규화된 F1 최고), 도형과 그래프는 *무작위보다 못하게* 채점했습니다 — 배경 격자가 시각적으로 AI의 시각을 산만하게 하고, 과학 도표와 화학 구조는 여전히 해석하기 어렵습니다 — 이는 멀티모달 AI의 시각이 표상이 풍부한 작업에 견고하지 않으며, 도형 문항에 대한 [[human-in-the-loop-ai|인간에게의 위임]]과 함께 배치하는 것이 최선임을 강화합니다([[cvengros-grading-handwritten-chemistry-ai-2026]]).
 - **구성 인식과 비교 판단은 분리 가능한 기술입니다.** [[cfes-p24-multimodal-slide-auditing-2026|Ma et al. (2026)]]는 멀티미디어 학습 원리 여섯 개를 가역적인 슬라이드 수정과 시각적 등가성 대조군으로 표현하고, 두 모델이 모든 연산, 원리, 수리를 복원했으나(8/8) 심각도 보정은 완전히 실패했다는 사실을 발견합니다(0/8) — 종합 점수는 어느 층이 실패하는지를 감춥니다.
 
 - **공정성 향상은 검증을 통해 존재하게 될 수 있습니다.** 멀티모달 주의 추정기는 시각 전용 기준선을 겨우 근소하게 이겼고, 그것의 성별 표적 MAE-격차 정규화 장치는 검증 격차를 0.02에서 0.005로 줄였으나 보류된 피험자에서는 격차와 최악 집단 오류를 늘렸습니다 — 따라서 배치 전에 하위집단 인식적이고 반복되는 피험자 수준의 검증이 요구됩니다([[student-attention-estimation-fairness-2026|Fragkiadakis et al. (2026)]]).

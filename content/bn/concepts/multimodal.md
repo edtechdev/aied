@@ -1,5 +1,5 @@
 ---
-connected_resources: [drawsplat]
+connected_resources: [splatworks]
 title: "মাল্টিমোডাল এআই"
 created: "2026-08-09T07:47:05-04:00"
 updated: "2026-11-25T12:36:54-05:00"

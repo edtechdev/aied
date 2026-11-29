@@ -1,5 +1,5 @@
 ---
-connected_resources: [drawsplat, fpds-apps-and-resources, id-toolbox, idstack, teacher-dev]
+connected_resources: [splatworks, fpds-apps-and-resources, id-toolbox, idstack, teacher-dev]
 updated: "2026-11-24T02:05:00-05:00"
 title: Доступность
 created: "2026-10-13T21:20:00-04:00"

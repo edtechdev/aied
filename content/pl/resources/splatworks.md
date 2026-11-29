@@ -1,9 +1,9 @@
 ---
-title: "DrawSplat"
+title: "SplatWorks"
 created: "2026-09-20T13:49:11-04:00"
 type: resource
-summary: "Bezpłatna platforma przeglądarkowa z małymi narzędziami dydaktycznymi: tablica, arkusze kalkulacyjne, slajdy, dokumenty, listy, mapy pojęć, quizy, wykresy, obrazy i wideo."
-url: https://drawsplat.org/
+summary: "Bezpłatny przeglądarkowy zestaw aplikacji dydaktycznych: dokumenty biurowe, arkusze kalkulacyjne, slajdy, bazy danych i układ stron, tablica, LMS oraz narzędzia do map, quizów, obrazów, wykresów i wideo."
+url: https://splatworks.org/
 author_url: https://mguhlin.org/
 author: "Miguel Guhlin"
 foundations: [ai-education]
@@ -12,13 +12,13 @@ assessment: [formative-assessment]
 resource_type: [collection of tools, application]
 access: [free]
 license: "GNU AGPL-3.0-or-later (whiteboard); GPL-3.0-only (SplatWorks apps)"
-last_verified: "2026-09-22"
+last_verified: "2026-11-29"
 level: [k 12]
 audience: [instructors, learners]
 confidence: high
 connected_resources: [id-toolbox]
-translation_of: resources/drawsplat
-source_updated: "2026-10-24T08:37:08-04:00"
+translation_of: resources/splatworks
+source_updated: "2026-11-29T02:50:00-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -31,20 +31,22 @@ connected_concepts: [visualization, multimodal, formative-assessment, project-ba
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
 
-**DrawSplat** to bezpłatne środowisko w przeglądarce, które zbiera małe narzędzia dydaktyczne o jednym zastosowaniu. Można uczyć z pomocą współdzielonej tablicy albo otworzyć skupione środowisko: **GridSplat** do arkuszy kalkulacyjnych, formuł i wykresów, **ShowSplat** do slajdów, **WriteSplat** do dokumentów klasowych, **ListSplat** do prostych baz danych, a do tego studio quizów i fiszek, edytor obrazów, kreator wykresów, edytor wideo i studio Markdown. Zapisana praca i preferencje żyją w pamięci lokalnej przeglądarki, a zapis w chmurze jest opcjonalny.
+**SplatWorks** to bezpłatny, przeglądarkowy zestaw aplikacji dydaktycznych, który serwis przedstawia teraz jako jedną platformę, a nie pojedynczą tablicę. Tablica DrawSplat nadal jest tu wspólną przestrzenią pracy wizualnej, a wokół niej stoją aplikacje biurowe — **WriteSplat** do dokumentów, **GridSplat** do arkuszy kalkulacyjnych i wykresów, **ShowSplat** do slajdów, **ListSplat** do prostych baz danych i **LayoutSplat** do układu stron — plus **SplatLMS** do kursów, zadań i postępów uczniów oraz studio narzędzi o jednym zastosowaniu: ConceptSplat, GraphSplat, QuizSplat, ImageSplat, BackdropSplat, ClipSplat, VideoSplat i MarkdownSplat.
 
 ## Co można z nim zrobić
 
-- Zbudować artefakt lekcji w przeglądarce, bez instalacji i bez konta.
-- Narysować i opisać diagram, a potem wyeksportować go na materiały lub slajd.
-- Zrobić [[visualization|mapę pojęć]], wykres albo grafikę obrazkową z danych klasowych lub z pliku CSV.
+- Zbudować artefakt lekcji w przeglądarce, bez instalacji i bez konta, albo pobrać aplikacje na komputer do pracy offline.
+- Poprowadzić kurs w SplatLMS: zadania, sprawdziany i postępy uczniów, wraz z widokiem dla nauczyciela.
+- Narysować i opisać diagram na tablicy, a potem wyeksportować go na materiały lub slajd.
+- Zrobić [[visualization|mapę pojęć]], wykres, wykres funkcji lub wykres obrazkowy z danych klasowych lub z pliku CSV.
 - Zbudować quizy, aktywności zespołowe i fiszki do druku.
-- Zanonimizować lub przyciąć [[multimodal|wideo]] przed udostępnieniem go klasie.
+- Edytować zdjęcie, klip audio lub [[multimodal|wideo]] lokalnie, zanim udostępnisz je klasie.
+- Ćwiczyć słownictwo i pisanie na klawiaturze w czterech grach — Cipher Chase, Wordfall Reactor, Story Sprint i Paws & Keys Adventure; ostatnia powstała z myślą o dzieciach w wieku 4–9 lat.
 
 ## Dla kogo
 
-Nauczyciele i studenci, którzy potrzebują narzędzia szybko i nie mogą czekać na licencję okręgową, oraz szkoły, które chcą alternatywy o niskim progu wejścia wobec stosu subskrypcji. Serwis publikuje oświadczenia o prywatności i [[accessibility|dostępności]], aneks okręgowy i stronę zgodności z przepisami Teksasu — to dokumentacja, której szkoła potrzebuje, zanim zatwierdzi narzędzie przeglądarkowe.
+Nauczyciele i uczniowie, którzy potrzebują narzędzia od razu i nie mogą czekać na licencję okręgową, oraz szkoły, które chcą alternatywy o niskim progu wejścia wobec stosu subskrypcji: aplikacje biurowe pokrywają pracę, którą zwykle wykonuje edytor tekstu, arkusz kalkulacyjny i prezentacja — w jednym miejscu i z jedną polityką prywatności. Serwis publikuje oświadczenia o prywatności i [[accessibility|dostępności]], aneks okręgowy i stronę zgodności z przepisami Teksasu, czyli dokumenty, których szkoła potrzebuje, zanim zatwierdzi narzędzie przeglądarkowe.
 
 ## Uwagi
 
-Serwis produktu nie wymienia żadnego autora i kieruje zapytania do skrzynki projektu; DrawSplat zbudował Miguel Guhlin, którego serwis dokumentuje jego premiery. Kod jest wolny w sensie licencji, nie tylko ceny: tablica jest na GNU AGPL-3.0-or-later, a aplikacje SplatWorks na GPL-3.0-only, bez licencji na stanowisko na urządzeniach studentów. Narzędzia czytające pliki działają lokalnie w przeglądarce, natomiast zapis w chmurze i wszelkie prośby o rozwój zawodowy wysyłają dane, więc przed użyciem z pracą studentów warto sprawdzić stronę z inwentarzem przechowywania.
+Zestaw jest bezpłatny w obu sensach: tablica DrawSplat jest na licencji GNU AGPL-3.0-or-later, a aplikacje SplatWorks na GPL-3.0-only, bez licencji na stanowisko na urządzeniach uczniów. Narzędzia czytające pliki działają lokalnie w przeglądarce, a praca zapisuje się w pamięci lokalnej, chyba że włączysz zapis w chmurze, więc przed użyciem z pracami uczniów sprawdź stronę z inwentarzem przechowywania. Serwis odpowiada pod oboma adresami — drawsplat.org i splatworks.org; nowsza domena jest tą kanoniczną. Serwis Miguela Guhlina dokumentuje premiery, a serwis produktu kieruje zapytania do skrzynki projektu.

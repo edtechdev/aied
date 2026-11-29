@@ -1,5 +1,5 @@
 ---
-connected_resources: [drawsplat]
+connected_resources: [splatworks]
 title: 多模态人工智能
 created: "2026-08-09T07:47:05-04:00"
 updated: "2026-11-18T03:14:47-05:00"
@@ -83,7 +83,7 @@ connected_articles: [elkington-human-centred-assessment-value-2026, burriss-mult
 - **多模态反馈系统**整合结构化文本、幻灯片引用与流式音频旁白。在一项研究中，[[ai-feedback-quality|人工智能多模态反馈]]在学习上与教育者反馈相当，而在学生感知上*显著优于*它。（[[multimodal-ai-feedback-learning]]）
 - **多模态项目反应估计**使用微调的多模态大语言模型，直接从图文题上预测的选项概率重建项目特征曲线（IRT / 3PL），把多模态人工智能连接到[[educational-measurement]]与[[item-response-theory]]。（[[multimodal-item-parameter-estimation-2026]]）
 - **教育视觉语言模型评价**与[[mllm-scientific-visualization-literacy|多模态大语言模型素养]]把该领域的评价工具包延伸到多模态推理与[[visualization]]。（[[drawedumath-vlm-struggling-students-2026]]）（[[mllm-scientific-visualization-literacy]]）
-- **多模态对手写[[chemistry-education|化学]]的评分暴露了一种格式依赖的能力边界：** [[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros 与 Kortemeyer]]用一个多模态推理大语言模型，对照评分规则图像逐页评阅 296 名学生的一份手写普通化学期末卷，文本答案与化学反应方程评分可靠（归一化 F1 最高），但绘图与作图*比随机还差* — 背景网格在视觉上分散人工智能视觉，而科学图示/化学结构仍难解释 — 这强化了多模态人工智能的视觉对表征密集的工作并不稳健，最好配以对图形题的[[human-in-the-loop-ai|人工让渡]]来部署（[[cvengros-grading-handwritten-chemistry-ai-2026]]）。
+- **多模态对手写[[chemistry-education|化学]]的评分暴露了一种格式依赖的能力边界：** [[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros 与 Kortemeyer]]用一个多模态推理大语言模型，对照[[rubrics|评分规则]]图像逐页评阅 296 名学生的一份手写普通化学期末卷，文本答案与化学反应方程评分可靠（归一化 F1 最高），但绘图与作图*比随机还差* — 背景网格在视觉上分散人工智能视觉，而科学图示/化学结构仍难解释 — 这强化了多模态人工智能的视觉对表征密集的工作并不稳健，最好配以对图形题的[[human-in-the-loop-ai|人工让渡]]来部署（[[cvengros-grading-handwritten-chemistry-ai-2026]]）。
 - **构念识别与比较判断是可分离的技能。** [[cfes-p24-multimodal-slide-auditing-2026|Ma 等人（2026）]]把六项多媒体学习原则表达为可逆的幻灯片编辑加上视觉等价的假对照，发现两个模型都恢复了每一个操作、原则与修复（8/8），而严重度校准完全失败（0/8） — 一个合成分数会掩盖是哪一层失败。
 - **公平增益可以被验证到存在。** 一个多模态注意力估计器只以微弱优势胜过纯视觉基线，而其针对性别的 MAE 差距正则化器把验证差距从 0.02 切到 0.005，却在留出被试上加大了差距与最差组误差 — 因此需要子群感知的、被试级重复的验证才能在部署前可信（[[student-attention-estimation-fairness-2026|Fragkiadakis 等人（2026）]]）。
 - **多模态评分可以在题目级评分滞后之处复现一种选拔结果。** 对 10,364 页手写奥林匹克与大学试卷评分时，一个大语言模型与阅卷人总分在 r = 0.93–0.96 上匹配，并把同样五名学生放进奥林匹克队，而部分一致只达到 70%：是第二读者证据，而非一个记录在案的评分者（[[ai-grading-handwritten-physics-2026|Pathak 等人（2026）]]）。

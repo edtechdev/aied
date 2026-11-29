@@ -1,6 +1,6 @@
 ---
 title: "IA multimodale"
-connected_resources: [drawsplat]
+connected_resources: [splatworks]
 created: "2026-08-09T07:47:05-04:00"
 updated: "2026-11-23T14:30:00-05:00"
 type: concept

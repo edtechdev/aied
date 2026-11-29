@@ -59,6 +59,8 @@ export default defineConfig({
     '/use-with-ai': '/aied/ai',
     // EduGems was renamed EduPrompts (new domain); keep the old resource URL resolving.
     '/resources/edugems': '/aied/resources/eduprompts',
+    // DrawSplat rebranded as SplatWorks and moved to splatworks.org; keep inbound links alive.
+    '/resources/drawsplat': '/aied/resources/splatworks',
     // The Cognitive Agent Compilation page was consolidated into one survivor
     // page for the same paper; keep the old slug resolving for inbound links.
     '/articles/cognitive-agent-compilation':

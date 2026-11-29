@@ -1,5 +1,5 @@
 ---
-connected_resources: [drawsplat]
+connected_resources: [splatworks]
 updated: "2026-11-28T11:00:00-05:00"
 title: Приватність
 created: "2026-10-13T21:45:00-04:00"

@@ -1,5 +1,5 @@
 ---
-connected_resources: [drawsplat]
+connected_resources: [splatworks]
 title: Мультимодальний ШІ
 created: "2026-10-13T21:30:00-04:00"
 updated: "2026-11-28T11:00:00-05:00"

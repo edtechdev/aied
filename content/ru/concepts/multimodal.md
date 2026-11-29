@@ -1,7 +1,7 @@
 ---
 title: Мультимодальный ИИ
 created: "2026-10-13T20:26:00-04:00"
-connected_resources: [drawsplat]
+connected_resources: [splatworks]
 type: concept
 foundations: [ai-education, ai-literacy]
 technology: [generative-ai, intelligent-tutoring, llm, multimodal]

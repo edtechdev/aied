@@ -1,5 +1,5 @@
 ---
-connected_resources: [drawsplat]
+connected_resources: [splatworks]
 title: "শিখনে ভিজ্যুয়ালাইজেশন ও বহুরূপী কনটেন্ট"
 type: concept
 technology: [ai-technologies, learning-analytics, multimodal, visualization]

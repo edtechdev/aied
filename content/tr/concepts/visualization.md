@@ -1,5 +1,5 @@
 ---
-connected_resources: [drawsplat]
+connected_resources: [splatworks]
 title: Görselleştirme
 type: concept
 technology: [ai-technologies, learning-analytics, multimodal, visualization]
@@ -60,7 +60,7 @@ Etik ve güvenilirlik, YZ üretilmiş görsel içerikle ilgili coşkuyu ölçül
 
 ## Uygulamada Slayt, Çizgi Roman ve Çok Görünümlü Araçlar
 
-Pratik sistemler bu ilkeleri ölçekle uygular. AISSA, LLM tabanlı rubrik puanlamasını öğrenme analitiği gösterge panelleriyle birleştirerek öğrenci sunum slaytları üzerinde otomatik, yinelemeli geri bildirim sunar ve her biri 1–3 dakika sürede 90 sunumu, değerlendirme başına sent düzeyinde maliyetle ve yüksek algılanan [[usability-research|kullanılabilirlik]] ile işler — öğrenciler ise geri bildirimi seçici biçimde uyguladı ve bazen görsel tasarımlarıyla çelişen önerileri göz ardı etti. [[cs-education|kodlama eğitiminde]], Flowcode, acemi yaratıcı kodlayıcıların buldukları örnekleri anlamalarına ve genişletmelerine yardımcı olmak için bir kod yapısı akış şemasını öğrenme odaklı bir sohbetle eşleştirir; burada görselleştirme ve [[desirable-difficulties|üretken sürtünme]], YZ kullanımını atlamaktan çok öğrenmeye doğru yönlendirir. Yine de görsel [[scaffolding|iskeleler]] evrensel olarak etkili değildir: [[code-anchor-multi-view-visualization|Sibia ve ark. (2026)]], öğrencilerin görsel iskelelerin varlığına rağmen bakış sürelerinin ~%47'sini koda ayırdığını buldu; buna faillik, gösterim uyumu ve metaforik görünümlerin algılanan meşruluğu yol açtı. Bu [[student-experience|öğrenen deneyimi]] bulguları, görselleştirme tasarımının yalnızca bilişsel imkânlara değil, [[affective-computing|duygusal]] ve sosyal etmenlere de dikkat etmesi gerektiğini uyarıyor.
+Pratik sistemler bu ilkeleri ölçekle uygular. AISSA, LLM tabanlı [[rubrics|rubrik]] puanlamasını öğrenme analitiği gösterge panelleriyle birleştirerek öğrenci sunum slaytları üzerinde otomatik, yinelemeli geri bildirim sunar ve her biri 1–3 dakika sürede 90 sunumu, değerlendirme başına sent düzeyinde maliyetle ve yüksek algılanan [[usability-research|kullanılabilirlik]] ile işler — öğrenciler ise geri bildirimi seçici biçimde uyguladı ve bazen görsel tasarımlarıyla çelişen önerileri göz ardı etti. [[cs-education|kodlama eğitiminde]], Flowcode, acemi yaratıcı kodlayıcıların buldukları örnekleri anlamalarına ve genişletmelerine yardımcı olmak için bir kod yapısı akış şemasını öğrenme odaklı bir sohbetle eşleştirir; burada görselleştirme ve [[desirable-difficulties|üretken sürtünme]], YZ kullanımını atlamaktan çok öğrenmeye doğru yönlendirir. Yine de görsel [[scaffolding|iskeleler]] evrensel olarak etkili değildir: [[code-anchor-multi-view-visualization|Sibia ve ark. (2026)]], öğrencilerin görsel iskelelerin varlığına rağmen bakış sürelerinin ~%47'sini koda ayırdığını buldu; buna faillik, gösterim uyumu ve metaforik görünümlerin algılanan meşruluğu yol açtı. Bu [[student-experience|öğrenen deneyimi]] bulguları, görselleştirme tasarımının yalnızca bilişsel imkânlara değil, [[affective-computing|duygusal]] ve sosyal etmenlere de dikkat etmesi gerektiğini uyarıyor.
 
 ## Çıkarımlar
 

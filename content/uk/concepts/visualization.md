@@ -1,5 +1,5 @@
 ---
-connected_resources: [drawsplat]
+connected_resources: [splatworks]
 title: Візуалізація
 type: concept
 technology: [ai-technologies, learning-analytics, multimodal, visualization]

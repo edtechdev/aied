@@ -2,7 +2,7 @@
 title: AI multimodale
 created: "2026-10-14T23:10:00-04:00"
 updated: "2026-11-22T12:30:00-05:00"
-connected_resources: [drawsplat]
+connected_resources: [splatworks]
 type: concept
 foundations: [ai-education, ai-literacy]
 technology: [generative-ai, intelligent-tutoring, llm, multimodal]

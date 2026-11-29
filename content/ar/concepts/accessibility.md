@@ -1,5 +1,5 @@
 ---
-connected_resources: [drawsplat, fpds-apps-and-resources, id-toolbox, idstack, teacher-dev]
+connected_resources: [splatworks, fpds-apps-and-resources, id-toolbox, idstack, teacher-dev]
 title: إمكانية الوصول
 created: "2026-10-12T15:50:00-04:00"
 updated: "2026-11-24T02:05:00-05:00"

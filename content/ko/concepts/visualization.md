@@ -1,6 +1,6 @@
 ---
 title: 시각화
-connected_resources: [drawsplat]
+connected_resources: [splatworks]
 type: concept
 technology: [ai-technologies, learning-analytics, multimodal, visualization]
 confidence: medium
@@ -56,7 +56,7 @@ connected_articles: [interactive-learning-dashboards-engagement, mllm-scientific
 
 ## 실제로 쓰이는 슬라이드, 만화, 다중 뷰 도구들
 
-실용적 시스템들은 이러한 원칙을 규모 있게 적용합니다. AISSA는 LLM 기반 루브릭 채점과 학습 분석 대시보드를 결합하여 학생 발표 슬라이드에 대해 자동적이고 반복적인 피드백을 제공하며, 각 1~3분 만에 90개의 발표를 평가 비용 센트 단위로 처리하고 높은 지각된 [[usability-research|사용성]]을 달성합니다 — 다만 학생들은 피드백을 선택적으로 적용하여, 자신의 시각적 설계와 충돌하는 권고는 무시하기도 했습니다. [[cs-education|코딩 교육]]에서 Flowcode는 초보 창조적 코더가 발견한 예시를 이해하고 확장하도록 코드 구조 순서도와 학습 지향 채팅을 짝지어, 시각화와 [[desirable-difficulties|생산적 마찰]]이 AI 사용을 학습 쪽으로 이끕니다. 그러나 시각적 [[scaffolding|비계]]가 보편적으로 효과적인 것은 아닙니다. [[code-anchor-multi-view-visualization]]는 학생들이 시각적 비계가 있음에도 시선 시간의 약 47%를 코드에 썼으며, 이는 주체성, 표상적 적합성, 그리고 은유적 뷰에 대해 지각된 정당성에 의해 움직였습니다. 이러한 [[student-experience|학습자 경험]] 발견들은 시각화 설계가 인지적 가능성뿐 아니라 [[affective-computing|정서적]]·사회적 요인에도 주의를 기울여야 함을 지적합니다.
+실용적 시스템들은 이러한 원칙을 규모 있게 적용합니다. AISSA는 LLM 기반 [[rubrics|루브릭 채점]]과 학습 분석 대시보드를 결합하여 학생 발표 슬라이드에 대해 자동적이고 반복적인 피드백을 제공하며, 각 1~3분 만에 90개의 발표를 평가 비용 센트 단위로 처리하고 높은 지각된 [[usability-research|사용성]]을 달성합니다 — 다만 학생들은 피드백을 선택적으로 적용하여, 자신의 시각적 설계와 충돌하는 권고는 무시하기도 했습니다. [[cs-education|코딩 교육]]에서 Flowcode는 초보 창조적 코더가 발견한 예시를 이해하고 확장하도록 코드 구조 순서도와 학습 지향 채팅을 짝지어, 시각화와 [[desirable-difficulties|생산적 마찰]]이 AI 사용을 학습 쪽으로 이끕니다. 그러나 시각적 [[scaffolding|비계]]가 보편적으로 효과적인 것은 아닙니다. [[code-anchor-multi-view-visualization]]는 학생들이 시각적 비계가 있음에도 시선 시간의 약 47%를 코드에 썼으며, 이는 주체성, 표상적 적합성, 그리고 은유적 뷰에 대해 지각된 정당성에 의해 움직였습니다. 이러한 [[student-experience|학습자 경험]] 발견들은 시각화 설계가 인지적 가능성뿐 아니라 [[affective-computing|정서적]]·사회적 요인에도 주의를 기울여야 함을 지적합니다.
 
 ## 함의
 

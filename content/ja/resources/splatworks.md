@@ -1,10 +1,10 @@
 ---
-title: "DrawSplat"
+title: "SplatWorks"
 created: "2026-10-10T22:09:00-04:00"
-updated: "2026-10-24T08:38:48-04:00"
+updated: "2026-11-29T02:50:00-05:00"
 type: resource
-summary: "小さな教学ツールを集めた無料のブラウザプラットフォーム。ホワイトボード、表計算、スライド、文書、リスト、コンセプトマップ、クイズ、グラフ、画像、動画が使えます。"
-url: https://drawsplat.org/
+summary: "オフィス文書、表計算、スライド、データベース、ページレイアウト、ホワイトボード、LMS、そして地図・クイズ・画像・グラフ・動画のための単機能ツールを備えた、無料でブラウザだけで使える教学アプリのスイートです。"
+url: https://splatworks.org/
 author_url: https://mguhlin.org/
 author: "Miguel Guhlin"
 foundations: [ai-education]
@@ -13,13 +13,13 @@ assessment: [formative-assessment]
 resource_type: [collection of tools, application]
 access: [free]
 license: "GNU AGPL-3.0-or-later (whiteboard); GPL-3.0-only (SplatWorks apps)"
-last_verified: "2026-09-22"
+last_verified: "2026-11-29"
 level: [k 12]
 audience: [instructors, learners]
 confidence: high
 connected_resources: [id-toolbox]
-translation_of: resources/drawsplat
-source_updated: "2026-10-24T08:37:08-04:00"
+translation_of: resources/splatworks
+source_updated: "2026-11-29T02:50:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -27,24 +27,30 @@ ai_assist:
     role: translation
     date: "2026-10-10"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-11-29"
+    agent: hermes-agent
 connected_concepts: [visualization, multimodal, formative-assessment, project-based-learning, accessibility, privacy]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
-**DrawSplat** は、教学のための小さな単機能ツールを集めた、無料でブラウザだけで使えるワークスペースです。協働ホワイトボードで教えることも、目的別の環境を開くこともできます。表計算・数式・グラフの **GridSplat**、スライドの **ShowSplat**、教室向け文書の **WriteSplat**、簡易データベースの **ListSplat**、さらにクイズとフラッシュカードのスタジオ、画像エディタ、グラフ作成ツール、動画エディタ、Markdown スタジオがあります。保存した作業と設定はブラウザのローカルストレージに置かれ、クラウド保存は任意です。
+**SplatWorks** は、無料でブラウザだけで使える教学アプリのスイートであり、サイトは今や単一のホワイトボードではなく一つのプラットフォームとしてこれを提示しています。DrawSplat のホワイトボードは協働のビジュアルワークスペースとして今も残っており、その周りにオフィス系アプリが並びます。文書の **WriteSplat**、表計算とグラフの **GridSplat**、スライドの **ShowSplat**、簡易データベースの **ListSplat**、ページレイアウトの **LayoutSplat**、さらにコース・課題・学習者の進捗のための **SplatLMS**、そして単機能ツールのスタジオ（ConceptSplat、GraphSplat、QuizSplat、ImageSplat、BackdropSplat、ClipSplat、VideoSplat、MarkdownSplat）です。
 
 ## できること
-- インストールもアカウントもなしに、ブラウザだけで授業の教材を作れます。
-- 図を描いて注釈を入れ、配布資料やスライド用に書き出せます。
-- 教室のデータや CSV データから、[[visualization|コンセプトマップ]]、グラフ、絵グラフを作れます。
+- インストールもアカウントも不要で、ブラウザだけで授業の教材を作れます。オフライン作業用にデスクトップアプリをダウンロードすることもできます。
+- SplatLMS でコースを運営できます。課題、評価、学習者の進捗を扱え、教育者向けの画面も含まれます。
+- ホワイトボードで図を描いて注釈を入れ、配布資料やスライド用に書き出せます。
+- 教室のデータや CSV データから、[[visualization|コンセプトマップ]]、グラフ、関数グラフ、絵グラフを作れます。
 - クイズ、チーム活動、印刷できるフラッシュカードを作れます。
-- クラスで共有する前に、[[multimodal|動画]] から個人を特定できる情報を除去したり長さを整えたりできます。
+- クラスで共有する前に、写真、音声クリップ、[[multimodal|動画]] をローカルで編集できます。
+- 4 つのゲームで語彙とタイピングを練習できます — Cipher Chase、Wordfall Reactor、Story Sprint、Paws & Keys Adventure（最後は 4〜9 歳向け）。
 
 ## 対象となる人
 
-すぐに道具が必要で、学区のライセンスを待てない教師と学生、そして複数のサブスクリプションの代わりに手軽な代替を求める学校です。サイトにはプライバシーと [[accessibility|アクセシビリティ]] の表明、学区向けの補足条項、テキサス州のコンプライアンスページが掲載されており、これは学校がブラウザツールを承認する前に必要な書類です。
+すぐに道具が必要で学区のライセンスを待てない教師と学生、そして複数のサブスクリプションを積み上げる代わりに手間のかからない選択肢を求める学校のためのものです。オフィス系アプリは、ワープロ、表計算、スライドがふだん担う作業を、一つの場所と一つのプライバシーの説明でまかないます。サイトにはプライバシーと [[accessibility|アクセシビリティ]] の表明、学区向けの補足条項、テキサス州のコンプライアンスページが掲載されており、これは学校がブラウザツールを承認する前に必要な書類です。
 
 ## 注記
 
-製品サイトには個人名の著者は記載されておらず、問い合わせはプロジェクトの受信箱に案内されます。DrawSplat はミゲル・グーリン（Miguel Guhlin）が構築したもので、彼のサイトに公開の記録があります。コードは価格の面だけでなく、ライセンスの面でも自由です。ホワイトボードは GNU AGPL-3.0-or-later、SplatWorks の各アプリは GPL-3.0-only で、学生の端末に座席ごとのライセンスはかかりません。ファイルを読み取るツールはブラウザ内でローカルに動作しますが、クラウド保存と専門的学習に関する問い合わせはデータを送信するため、学生の課題に使う前にストレージの一覧ページを確認してください。
+このスイートは価格の面でもライセンスの面でも自由です。DrawSplat のホワイトボードは GNU AGPL-3.0-or-later、SplatWorks の各アプリは GPL-3.0-only で、学生の端末に座席ごとのライセンスはかかりません。ファイルを読み取るツールはブラウザ内でローカルに動作し、作業はクラウド保存をオンにしない限りローカルストレージに保存されるので、学生の課題に使う前にストレージの一覧ページを確認してください。サイトは drawsplat.org と splatworks.org の両方で応答し、新しい方のドメインが正規です。Miguel Guhlin のサイトがローンチの記録を載せ、製品サイトは問い合わせをプロジェクトの受信箱に振り分けます。
