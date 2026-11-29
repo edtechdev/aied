@@ -1,7 +1,7 @@
 ---
 title: "How Is AI Impacting Students?"
 created: "2026-08-27T07:59:08-04:00"
-updated: "2026-11-13T00:25:09-05:00"
+updated: "2026-11-29T13:05:00-05:00"
 type: faq
 connected_faqs: [does-ai-help-students-learn, study-with-ai, ai-anxiety-wellbeing, ai-guidance-children-under-13]
 weight: 82
@@ -15,6 +15,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-10-28"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-29"
     agent: hermes-agent
 ---
 
@@ -39,6 +43,8 @@ The short answer, in a form you can repeat to a friend: AI is useful where you n
 AI can [[scaffolding|scaffold]] understanding when it explains, hints, and gives you practice at the level you are working at, and when it keeps you doing the cognitively important part. That version also supports [[help-seeking|help-seeking]], because you can ask a question you would not ask in front of a room ([[does-ai-help-students-learn|Does using AI actually help students learn?]]).
 
 Personalized, immediate, low-stakes support can raise [[motivation|motivation]] and [[student-engagement|engagement]], and [[self-determination-theory|self-determination theory]] explains why the useful version works: it feeds autonomy, competence and relatedness. The useless version does the work and leaves all three untouched. Used well, it can also build the [[ai-literacy|AI literacy]], [[distributed-cognition|distributed cognition]] and [[metacognition|metacognition]] people mean when they talk about readiness for an AI-integrated workplace (see [[lodge-adaptive-capabilities-genai-future-2026|adaptive capabilities]]). None of that comes from using the tool. It comes from what you do while using it. Most students get the good and the bad effects in the same week, which is the argument on [[student-experience|Student Experience]].
+
+How much you like a tool is a separate question from whether it helps. Ninety-six undergraduates rated a required AI discussion platform positive on perspicuity, dependability and efficiency but neutral on attractiveness and enjoyment ([[colclasure-student-experience-ai-discussion-boards-2026|Colclasure et al., 2026]]), and the class split widely on every scale. Plenty of students got real use out of something they did not enjoy, so judge the tool by what it does for the step you are learning and do not read a flat feeling as proof it failed.
 
 ## Keep the step you are trying to learn
 

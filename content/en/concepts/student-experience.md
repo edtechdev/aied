@@ -1,7 +1,7 @@
 ---
 title: Student Experience
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T08:05:00-05:00"
+updated: "2026-11-29T13:05:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [well-being]
@@ -92,6 +92,8 @@ Verification can shift how students experience the question: a request to explai
 **Overall:** the same AI tool can support or undermine students depending on design and use. The guardrail throughout is to keep the learner doing the cognitively important work while using AI for support ([[scaffolding|scaffold, do not substitute]]), and to attend to the full range of impacts — not just performance. One configuration shifts where the experience begins: when AI generates the course readings themselves rather than helping with homework, students become auditors of their own [[curriculum-design|curriculum]]. In [[sidorkin-ai-generated-course-readings-2026|Sidorkin's (2026)]] graduate course, students valued the contextual specificity and adjustability of the generated texts and 75 percent agreed they learned more than in a comparable course without an AI companion, yet they had to infer source quality from context because Wikipedia links and peer-reviewed citations appeared in the same lists without labels, and four of 24 survey respondents used dependence language, including one describing themselves as "somewhat codependent on the AI for reassurance and structure."
 
 The longest-run outcomes a student experiences — whether they return next term, accumulate credits, and graduate — are institutional rather than instructional, and [[student-support-and-success|student support and success]] tracks how AI support affects them: task completion moves readily, persistence and graduation far less so.
+
+Ninety-six undergraduates rated a required AI discussion platform positive on perspicuity (1.52), dependability (1.22) and efficiency (1.06) but neutral on attractiveness (0.54) and the hedonic scales of stimulation (0.31) and novelty (0.48), with standard deviations near or above one scale point on every scale ([[colclasure-student-experience-ai-discussion-boards-2026|Colclasure et al., 2026]]). That split carries more than the averages do: a platform can be worth using and still not be liked, and a single satisfaction figure cannot tell the two apart.
 
 ## Connections
 
