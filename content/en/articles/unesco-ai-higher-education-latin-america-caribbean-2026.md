@@ -1,6 +1,6 @@
 ---
 title: "AI implementation in higher education in Latin America and the Caribbean"
-created: "2026-11-29T07:30:00-05:00"
+created: "2026-11-29T06:40:00-05:00"
 updated: "2026-11-29T07:30:00-05:00"
 type: article
 published: "2026"
